@@ -77,7 +77,7 @@ struct s_142225e70_0;
 
 extern const uint8_t g_14618c640[];
 
-uint128_t sub_142225d90(struct s_142225d90_0 *a1);
+void sub_142225d90(struct s_142225d90_0 *a1);
 void sub_142225e00(struct s_142225e00_0 *a1);
 void sub_142225e70(struct s_142225e70_0 *a1);
 

@@ -20,13 +20,13 @@ int32_t class_146612110::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
     } else {
         v3 = this->f0x18_32;
-        v2 = (rdi & 0xffffffffffffff00) | (uint8_t)((*(uint32_u *)(((char *)(v1)) + ((uint64_t)(v3 >> 5) << 2) + 8) >> (v3 & 0x1f)) & 1);
+        v2 = (rdi & 0xffffffffffffff00) | (uint8_t)((*(uint32_u *)(v1 + ((uint64_t)(v3 >> 5) << 2) + 8) >> (v3 & 0x1f)) & 1);
     }
     v4 = (struct s_145597d90_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v4 == NULL) {
         v5 = 0;
     } else {
-        v6 = ((uint64_t)(sub_144eda820(v4->f0x9c_32)));
+        v6 = sub_144eda820(v4->f0x9c_32);
         if (v6 == 0) {
             v5 = 0;
         } else {

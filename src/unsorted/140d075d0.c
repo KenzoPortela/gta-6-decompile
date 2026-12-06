@@ -68,7 +68,7 @@ void sub_140d075d0(struct s_140d075d0_0 *a1, struct s_140d075d0_1 *a2, uint32_t 
     }
     if (v9 != NULL) {
         a2->f0x10_64 = (uint64_t)v9;
-        if ((int16_t)VCALL(v9, 2)(v9)   <= -1) {
+        if (((int16_t (*)(FD_ANYARGS))VCALL(v9, 2))(v9)   <= -1) {
             a2->f0x8_64 = v4->f0x40_64;
             a2->f0x0_64 = (uint64_t)v9;
         }

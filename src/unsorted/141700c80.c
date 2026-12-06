@@ -4,7 +4,7 @@
 #include "unsorted/1401ad270.h"
 #include "unsorted/141700ee0.h"
 
-int32_t sub_141700c80(struct s_141700c80_0 *a1)
+void sub_141700c80(struct s_141700c80_0 *a1)
 {
     uint128_t v1;
     uint8_t v2;
@@ -36,5 +36,5 @@ int32_t sub_141700c80(struct s_141700c80_0 *a1)
     a1->f0xe4_32 = 0;
     a1->f0xf0_64 = 0;
     a1->f0xf8_8 = 0;
-    return 0;
+    return;
 }

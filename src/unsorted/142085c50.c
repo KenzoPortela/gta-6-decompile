@@ -10,7 +10,7 @@
 void sub_142085c50(struct s_142085c50_0 *a1, uint32_t a2, uint32_t a3)
 {
     struct s_14169b300_0 *v1, *v3, *v18;
-    uint64_t v2, v4, v5, v6, v11, v14, v16, v19;
+    uint64_t v2, v4, v5, v6, v11, v14, v16, v19, v20;
     void *v7, *v8, *v9, *v10, *v12;
     uint32_t v13;
     struct s_140e9df00_0 *v15;
@@ -77,9 +77,10 @@ void sub_142085c50(struct s_142085c50_0 *a1, uint32_t a2, uint32_t a3)
         v19 = (uint64_t)v17 * 3392;
         for (;;) {
             sub_14169b300(v18);
-            if (v19 == 3392) break;
             v18 = (void *)v18 + 3392;
-            v19 = v19 - 3392;
+            v20 = v19 - 3392;
+            if (v19 == 3392) break;
+            v19 = v20;
         }
     }
     if (v1 != NULL) {

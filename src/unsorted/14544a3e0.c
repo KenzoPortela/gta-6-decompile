@@ -5,13 +5,13 @@
 #include "unsorted/1400c8190.h"
 #include "unsorted/1408be9b0.h"
 
-float sub_14544a3e0(struct s_14544a3e0_0 *a1)
+void sub_14544a3e0(struct s_14544a3e0_0 *a1)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
         v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v51, v52, v53, v54, v55, v56, v57, v58, v59,
         v60;
-    float v50, v61;
+    float v50;
 
     sub_14544a780(a1, (void *)a1 + 176);
     v1 = *(uint128_t *)((void *)a1 + 128);
@@ -74,9 +74,8 @@ float sub_14544a3e0(struct s_14544a3e0_0 *a1)
     v58 = v_fadd32x4(v_shuffle32x4(v57, v57, 0, 2, 4, 6), v_shuffle32x4(v57, v57, 1, 3, 5, 7));
     v59 = v_fadd32x4(v_shuffle32x4(v58, v58, 0, 2, 4, 6), v_shuffle32x4(v58, v58, 1, 3, 5, 7));
     v60 = rsqrtps(v59);
-    v61 = f32_max_x86(as_f32((uint32_t)(v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v59) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v60, v60), v59), u128(0x3f0000003f000000, 0x3f0000003f000000)), v60, v60), v59))), v50 + v50);
-    a1->f0x158_f32 = v61;
-    return v61;
+    a1->f0x158_f32 = f32_max_x86(as_f32((uint32_t)(v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v59) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v60, v60), v59), u128(0x3f0000003f000000, 0x3f0000003f000000)), v60, v60), v59))), v50 + v50);
+    return;
 }
 
 void sub_14544a780(struct s_14544a780_0 *a1, struct s_14544a780_1 *a2)

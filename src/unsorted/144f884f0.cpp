@@ -14,12 +14,12 @@ uint64_t sub_144f884f0(struct s_144f884f0_0 *a1)
     uint64_t v3, v4, v5, v6, v7, v8;
 
     v1 = a1->f0x4_32;
-    v2 = (struct class_1462fd480 *)sub_144efc9f0(((void *)(*(uint64_u *)&g_1498d4b30)), v1);
+    v2 = (struct class_1462fd480 *)sub_144efc9f0(*(uint64_u *)&g_1498d4b30, v1);
     v3 = (uint64_t)v2->vt->vf94;
     if (v3 != (uint64_t)class_1462fd480__vf94) {
         v4 = ((fn_t)v3)(v2);
     } else {
-        v4 = class_1462fd480__vf94(v2, v1);
+        v4 = class_1462fd480__vf94(v2);
     }
     if ((uint8_t)v4 != 0 && (a1->f0xa_8 & 0x20) == 0) {
         v5 = 0;
@@ -42,11 +42,12 @@ uint64_t sub_144f884f0(struct s_144f884f0_0 *a1)
     return v5;
 }
 
-int8_t class_1462fd480__vf94(struct class_1462fd480 *self, uint64_t a2)
+int8_t class_1462fd480__vf94(struct class_1462fd480 *self)
 {
+    uint64_t rdx;
     bool v1;
 
-    v1 = (uint32_t)((struct class_1462fd480 *)(self))->vf95(a2)   != 0;
+    v1 = (uint32_t)((struct class_1462fd480 *)(self))->vf95(rdx)   != 0;
     return v1;
 }
 

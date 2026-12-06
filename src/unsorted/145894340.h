@@ -3,10 +3,10 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_145894340_0 s_140a2c830_33
+#define s_145894340_0 s_140a2c830_16
 
 
-struct s_140a2c830_33;
+struct s_140a2c830_16;
 
 float sub_145894340(struct s_145894340_0 *a1);
 

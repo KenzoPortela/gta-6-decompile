@@ -90,7 +90,7 @@ int8_t sub_142d525f0(struct s_142d525f0_0 *a1, struct s_142d49600_1 *a2, struct 
     }
     v2 = sub_1450e52e0(v1 + 16, 233);
     if ((uint32_t)v2 != 0) {
-        if ((uint32_t)sub_144dc06c0((uint32_t)v2) <= 7500) {
+        if ((uint32_t)sub_144dc06c0((uint32_t)v2, 233)   <= 7500) {
             if ((uint8_t)sub_142d49600(a1, a2, 0xc4466f92, a3) != 0) {
                 sub_141774140(&g_147c320e8, *(uint32_u *)&g_14a94b220, *(uint32_u *)&g_14a94af44);
                 return 1;

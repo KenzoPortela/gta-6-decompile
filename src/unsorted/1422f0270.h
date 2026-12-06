@@ -11,7 +11,7 @@ extern "C" {
 struct class_1461aef30;
 struct s_140057810_32;
 
-void sub_1422f03a0(uint64_t a1, void *a2, void *a3);
+uint64_t sub_1422f03a0(uint64_t a1, void *a2, void *a3);
 void sub_1422f03c0(struct class_1461aef30 *a1);
 int8_t sub_1422f03d0(struct class_1461aef30 *a1);
 int8_t sub_1422f03e0(struct class_1461aef30 *a1, struct s_1422f03e0_1 *a2, uint32_t a3);

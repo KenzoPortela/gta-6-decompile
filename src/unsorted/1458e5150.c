@@ -131,9 +131,9 @@ void sub_1458e53c0(struct s_1458e53c0_0 *a1)
     return;
 }
 
-uint128_t sub_1458e53d0(struct s_1458e53d0_0 *a1)
+void sub_1458e53d0(struct s_1458e53d0_0 *a1)
 {
     a1->f0x1178_64 = 0;
     *(uint128_u *)((void *)a1 + 4456) = 0;
-    return 0;
+    return;
 }

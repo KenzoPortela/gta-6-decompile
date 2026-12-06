@@ -7,12 +7,12 @@
 #include "unsorted/1420cdfb0.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_142459b80(uint32_t a1)
+uint64_t sub_142459b80(uint32_t a1)
 {
-    sub_142459ba0(*(uint64_u *)&g_14ab5cdf8 + 2584, a1); return;
+    return sub_142459ba0(*(uint64_u *)&g_14ab5cdf8 + 2584, a1);
 }
 
-void sub_142459ba0(void *a1, int32_t a2)
+uint64_t sub_142459ba0(void *a1, int32_t a2)
 {
     void *v1, *v2, *v3, *v4;
     struct s_1420cdfb0_0 *v5;
@@ -30,5 +30,5 @@ void sub_142459ba0(void *a1, int32_t a2)
         sub_1420cdfb0(v5, 0xffffffff);
         *(uint64_u *)v4 = 0;
     }
-    sub_144d9dab0(v1); return;
+    return sub_144d9dab0(v1);
 }

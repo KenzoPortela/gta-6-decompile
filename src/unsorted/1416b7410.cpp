@@ -37,7 +37,7 @@ void sub_1416b7410(struct s_1416b7410_0 *a1, uint32_t a2, struct s_1416b7410_2 *
     if (((uint8_t)sub_144da28f0(v1) | (uint8_t)v2) != 1) {
         return;
     }
-    v3 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+    v3 = *(ptr_u *)&g_14ab7f658;
     if (v3 == NULL) {
         return;
     }
@@ -49,21 +49,21 @@ void sub_1416b7410(struct s_1416b7410_0 *a1, uint32_t a2, struct s_1416b7410_2 *
     }
     v5 = (struct s_1416b7410_33 *)a3->f0x0_64;
     v6 = sub_1413dadd0(v5);
-    v7 = sub_1424b1650(((struct s_140fccfe0_1 *)(v4)));
+    v7 = sub_1424b1650(v4);
     v8 = a3->f0x24_32;
     if (v5 == NULL) {
         local_130 = 0;
     } else {
-        sub_140a09d40(((struct s_140551590_0 *)(v5)), &local_130);
+        sub_140a09d40(v5, &local_130);
         v9 = v5->f0x15c_32;
         if (v9 != 0x1ffff) {
-            v10 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe2e8));
+            v10 = *(ptr_u *)&g_14abbe2e8;
             v11 = v9 & 0x1ffff;
             v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
             if ((~v12 & v10->f0x30_32) == 0 && (v12 & 0x7fe0000) == (v9 & 0xfffe0000)) {
                 v13 = (void *)v10->f0x0_64;
                 if (v13 != NULL) {
-                    v14 = ((struct s_14000b830_32 *)(*(ptr_u *)(((char *)(v13)) + v11 * v10->f0x8_32 + 32)));
+                    v14 = *(ptr_u *)(v13 + v11 * v10->f0x8_32 + 32);
                     if (v14 == NULL) {
                         v15 = 0;
                     } else {
@@ -77,9 +77,9 @@ void sub_1416b7410(struct s_1416b7410_0 *a1, uint32_t a2, struct s_1416b7410_2 *
     v16 = local_130;
     ((struct class_146239ce0 *)((struct class_146239ce0 *)local_128))->ctor(a1, a2, local_134, a3->f0x10_32, a3->f0x1c_32, a3->f0x20_32, a3->f0x18_32, (uint32_t)v6, (uint32_t)v7, v16, a3->f0x14_32, v8, a3->f0x28_32);
     v3->vt->vf1(v3, local_128, 0);
-    class_146209880__dtor((struct class_146209880 *)local_128);
+    ((struct class_146209880 *)((struct class_146209880 *)local_128))->dtor();
     if (a3->f0x20_32 == 14) {
-        v17 = ((struct class_1463a0480 *)(*(ptr_u *)&g_149dc62b8));
+        v17 = *(ptr_u *)&g_149dc62b8;
         if (v17 != NULL) {
             sub_142f65c70(v17, v16);
         }

@@ -20,7 +20,7 @@ int8_t class_146358a80::vf4(struct s_14004dc20_0 *a2)
     if (((v2 == NULL) | (v1 == NULL)) == 0) {
         v3 = (struct s_14373db00_33 *)sub_144da6540(v1->f0x9c_32);
         if (v3 != NULL) {
-            v4 = sub_142840930(((struct s_1400016d0_33 *)(v3->f0x308_64)), v2);
+            v4 = sub_142840930(v3->f0x308_64, v2);
             if ((uint8_t)v4 != 0) {
                 return 1;
             }

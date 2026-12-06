@@ -28,10 +28,10 @@ void class_146711cb0::vf41(uint64_t a2, uint32_t a3)
         }
     }
     v1 = *(uint32_u *)(this->f0x8_64 + 56);
-    v2 = sub_145100b40(((struct class_146707380 *)(this)));
-    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v3);
+    v2 = sub_145100b40(this);
+    sub_145100b00(this,   &v3);
     if (as_f32((uint32_t)v2) > as_f32((uint32_t)v3)) {
-        ((uint128_t (*)(FD_ANYARGS))sub_143154910)(this, a2,   &v4);
+        sub_143154910(this, a2,   &v4);
         v5 = this->f0x98_32;
         v6 = *(uint32_u *)(this->f0x8_64 + 56);
         v7 = insert128((uint128_t)v6, v5, 32, 32);
@@ -46,18 +46,18 @@ void class_146711cb0::vf41(uint64_t a2, uint32_t a3)
         v16 = v13 < 255 ? v13 : 255;
         v1 = ((~(v14 >> 31) & v14) << 16) | (((~(v15 >> 31) & v15) << 8) | (~(v16 >> 31) & v16));
     }
-    v17 = ((char *)((void *)this)) + 80;
-    sub_145227d00(((struct s_1403805c0_0 *)(v17)), &local_38);
+    v17 = (void *)this + 80;
+    sub_145227d00(v17, &local_38);
     v18 = (void *)local_38;
     if (v18 == NULL) {
         return;
     }
-    if ((uint32_t)VCALL(v18, 6)(v18)   == 20) {
-        if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v17)), 20) != 0) {
-            sub_145100600(((struct s_1403805c0_0 *)(v17)), &local_30);
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v18, 6))(v18)   == 20) {
+        if ((uint8_t)sub_14503fa60(v17, 20) != 0) {
+            sub_145100600(v17, &local_30);
             v19 = local_30;
             if (v19 != 0) {
-                v20 = ((uint64_t)(sub_140c5d260(((void *)(v19 + 448)))));
+                v20 = sub_140c5d260(v19 + 448);
                 *(uint8_t *)(v20 + 648) = v1;
                 *(uint8_t *)(v20 + 649) = (uint8_t)(v1 >> 8);
                 *(uint8_t *)(v20 + 650) = (uint8_t)(v1 >> 16);

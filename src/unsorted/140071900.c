@@ -42,6 +42,7 @@ void *sub_140071940(struct s_1456a39f0_0 *a1, struct s_140071940_1 *a2)
 void sub_140071990(struct s_1456a39f0_0 *a1, struct s_140071990_1 *a2, struct s_140071990_1 *a3)
 {
     int32_t v1, v2;
+    struct s_140071990_1 *v3;
 
     if (a2 == a3) {
         return;
@@ -51,12 +52,14 @@ void sub_140071990(struct s_1456a39f0_0 *a1, struct s_140071990_1 *a2, struct s_
     if (v1 <= v2) {
         if (v1 < v2) {
             sub_1456a39f0(a1, a2, a3);
-            sub_144ed2fc0(a3, a3->f0x34_32 + a2->f0x34_32); return;
+            v3 = a3;
+            sub_144ed2fc0(v3, a3->f0x34_32 + a2->f0x34_32); return;
         }
         sub_1456a39f0(a1, a3, a2);
         sub_144ed2fd0(a2, (uint32_t)(v1 + 1));
     } else {
         sub_1456a39f0(a1, a3, a2);
     }
-    sub_144ed2fc0(a2, a3->f0x34_32 + a2->f0x34_32); return;
+    v3 = a2;
+    sub_144ed2fc0(v3, a3->f0x34_32 + a2->f0x34_32); return;
 }

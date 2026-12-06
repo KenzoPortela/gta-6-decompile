@@ -6,7 +6,7 @@
 
 struct class_146334668 *class_146334668::ctor()
 {
-    this->vt = ((struct class_146334668_vtbl *)((void *)&g_146334668));
+    this->vt = (void *)&g_146334668;
     this->sub_144e37110();
     return this;
 }

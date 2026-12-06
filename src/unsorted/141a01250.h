@@ -60,15 +60,15 @@ struct s_1400016d0_33;
 struct s_140162420_0;
 struct s_1400e0280_47;
 
-uint128_t sub_141a01250(struct s_141a01250_0 *a1, struct s_141a01250_1 *a2);
+void sub_141a01250(struct s_141a01250_0 *a1, struct s_141a01250_1 *a2);
 void sub_141a012f0(void *a1, struct s_141a013d0_1 *a2);
 void sub_141a01300(void *a1, struct s_141a013d0_1 *a2);
 void sub_141a01310(struct s_141a01310_0 *a1, void *a2);
 void sub_141a01350(uint64_t a1, struct s_141a01350_1 *a2);
 void sub_141a01390(struct s_141a01390_0 *a1, void *a2);
 void sub_141a013d0(void *a1, struct s_141a013d0_1 *a2);
-float sub_141a01530(struct s_141a01530_0 *a1);
-float sub_141a017d0(struct s_141a017d0_0 *a1);
+void sub_141a01530(struct s_141a01530_0 *a1);
+void sub_141a017d0(struct s_141a017d0_0 *a1);
 
 #ifdef __cplusplus
 }

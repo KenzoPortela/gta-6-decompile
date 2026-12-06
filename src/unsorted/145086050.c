@@ -41,6 +41,7 @@ uint64_t sub_145086050(struct s_145086050_0 *a1, struct s_145086050_1 *a2, struc
             v8 = 40;
         }
     } else {
+        v4 = v3 != 1;
         switch ((uint64_t)v3) {
         case 0:
             v10 = v3;
@@ -67,7 +68,6 @@ uint64_t sub_145086050(struct s_145086050_0 *a1, struct s_145086050_1 *a2, struc
             __unreachable();
         }
         v7 = v10 + 8;
-        v4 = v3 != 1;
         v8 = 8;
         v9 = v1;
     }

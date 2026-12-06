@@ -11,7 +11,7 @@ extern "C" {
 #define s_1409f6150_32 s_140936bf0_32
 #define s_1409f63d0_0 s_140964080_53
 #define s_1409f5a70_0 s_140663990_34
-#define s_1409f5a70_33 s_140005030_32
+#define s_1409f5a70_32 s_140005030_32
 #define s_1409f5d70_32 s_140936c70_32
 #define s_1409f5d70_33 s_14005bce0_43
 #define s_1409f5d70_34 s_14005bce0_43
@@ -33,14 +33,6 @@ struct s_1409f5a70_16 {
     uint64_t f0x1d870_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1409f5a70_16) == 120952, "");
-struct s_1409f5a70_32 {
-    uint32_t f0x0_32;
-    uint32_t f0x4_32;
-    uint8_t _pad_0x8[120932];
-    uint32_t f0x1d86c_32;
-    uint64_t f0x1d870_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_1409f5a70_32) == 120952, "");
 struct s_1409f5bf0_0 {
     uint8_t _pad_0x0[105129];
     uint8_t f0x19aa9_8;
@@ -232,7 +224,7 @@ struct s_1409f66d0_0;
 
 extern uint64_t g_149a631e0;
 
-void sub_1409f5a40(struct s_1409f5a40_0 *a1);
+int32_t sub_1409f5a40(struct s_1409f5a40_0 *a1);
 struct s_1409f5a70_16 *sub_1409f5a70(struct s_1409f5a70_0 *a1, int32_t a2, struct s_1409f6460_0 *a3);
 uint64_t sub_1409f5bf0(struct s_1409f5bf0_0 *a1, struct s_1409f6460_0 *a2);
 int8_t sub_1409f5c60(struct s_1409f5c60_0 *a1);
@@ -248,9 +240,9 @@ void sub_1409f63b0(struct s_1409f63d0_0 *a1, uint8_t a2, uint8_t a3);
 void sub_1409f63c0(struct s_1409f6400_0 *a1, struct s_1409f6670_1 *a2);
 int32_t sub_1409f63d0(struct s_1409f63d0_0 *a1, uint8_t a2, uint8_t a3);
 __regs_t sub_1409f6400(struct s_1409f6400_0 *a1, struct s_1409f6670_1 *a2);
-float sub_1409f6430(struct s_1409f6430_0 *a1, struct s_1409f6430_1 *a2, float a3);
+void sub_1409f6430(struct s_1409f6430_0 *a1, struct s_1409f6430_1 *a2, float a3);
 int32_t sub_1409f6460(struct s_1409f6460_0 *a1, uint64_t a2);
-uint128_t sub_1409f6670(void *a1, struct s_1409f6670_1 *a2);
+void sub_1409f6670(void *a1, struct s_1409f6670_1 *a2);
 void sub_1409f66d0(struct s_1409f66d0_0 *a1, float a2, float a3, uint8_t a4);
 void *sub_1409f6df0(void *a1, uint16_t a2, uint32_t a3);
 void *sub_1409f6e20(void *a1, uint16_t a2, uint32_t a3);

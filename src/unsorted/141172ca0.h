@@ -20,7 +20,7 @@ struct class_146396d00;
 struct s_141172d20_0;
 struct s_140001440_32;
 
-void sub_141172d20(struct s_141172d20_0 *a1);
+uint64_t sub_141172d20(struct s_141172d20_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -13,6 +13,7 @@ struct class_14670d6f0 { union { struct class_14670d6f0_vtbl *vt; uint64_t f0x0_
 _Static_assert(sizeof(struct class_14670d6f0) == 40, "");
 
 struct class_1466936c0;
+struct class_14670d6f0;
 
 extern const uint8_t g_14670d6f0[];
 

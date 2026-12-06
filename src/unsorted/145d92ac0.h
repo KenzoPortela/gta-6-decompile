@@ -20,21 +20,21 @@ extern uint8_t g_146bc3560[];
 extern uint8_t g_146bc3580[];
 extern uint8_t g_146bc35a0[];
 
-void sub_145d92ac0(void);
-void sub_145d92ad0(void);
-void sub_145d92ae0(void);
-void sub_145d92af0(void);
-void sub_145d92b00(void);
-void sub_145d92b10(void);
-void sub_145d92b20(void);
-void sub_145d92b30(void);
-void sub_145d92b40(void);
-void sub_145d92b50(void);
-void sub_145d92b60(void);
-void sub_145d92b70(void);
-void sub_145d92b80(void);
-void sub_145d92b90(void);
-void sub_145d92ba0(void);
+uint64_t sub_145d92ac0(void);
+uint64_t sub_145d92ad0(void);
+uint64_t sub_145d92ae0(void);
+uint64_t sub_145d92af0(void);
+uint64_t sub_145d92b00(void);
+uint64_t sub_145d92b10(void);
+uint64_t sub_145d92b20(void);
+uint64_t sub_145d92b30(void);
+uint64_t sub_145d92b40(void);
+uint64_t sub_145d92b50(void);
+uint64_t sub_145d92b60(void);
+uint64_t sub_145d92b70(void);
+uint64_t sub_145d92b80(void);
+uint64_t sub_145d92b90(void);
+uint64_t sub_145d92ba0(void);
 
 #ifdef __cplusplus
 }

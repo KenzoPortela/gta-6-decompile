@@ -13,8 +13,8 @@ _Static_assert(sizeof(struct s_140ecad20_0) == 16, "");
 
 struct s_140ecad20_0;
 
-void sub_140ecad20(struct s_140ecad20_0 *a1);
-uint64_t sub_140ecae20(void *a1, void *a2, uint64_t a3, uint64_t a4);
+uint64_t sub_140ecad20(struct s_140ecad20_0 *a1);
+void sub_140ecae20(void *a1, void *a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

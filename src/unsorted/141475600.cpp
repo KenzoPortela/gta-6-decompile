@@ -13,14 +13,14 @@ void sub_141475600(struct class_146306a70 *a1)
     return;
 }
 
-void sub_141475610(struct class_146306a70 *a1)
+uint64_t sub_141475610(struct class_146306a70 *a1)
 {
-    ((struct class_146306a70 *)(a1))->ctor(); return;
+    return ((struct class_146306a70 *)(a1))->ctor();
 }
 
 struct class_146306a70 *class_146306a70::ctor()
 {
     ((struct class_1466d1700 *)((struct class_1466d1700 *)this))->ctor();
-    this->vt = ((struct class_146306a70_vtbl *)((void *)&g_146306a70));
+    this->vt = (void *)&g_146306a70;
     return this;
 }

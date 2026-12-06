@@ -26,7 +26,7 @@ void sub_14545a050(struct s_14545a050_0 *a1)
     uint32_t v1, v3, v4, v5, v10, v12, v14, v15, v16, v21, v23, v25, v26, v27, v32, v34, v36, v37, v38,
         v43, v45, v47, v48, v49, v54;
     void *v2, *v13, *v24, *v35, *v46;
-    uint64_t v6, v11, v17, v22, v28, v33, v39, v44, v50, v55, v56;
+    uint64_t v6, v11, v17, v22, v28, v33, v39, v44, v50, v56, v57;
     struct s_14545a050_32 *v7;
     uint8_t v8, v19, v30, v41, v52;
     uint16_t v9, v20, v31, v42, v53;
@@ -34,6 +34,7 @@ void sub_14545a050(struct s_14545a050_0 *a1)
     struct s_14545a050_35 *v29;
     struct s_14545a050_34 *v40;
     struct s_14545a050_36 *v51;
+    bool v55;
 
     v1 = a1->f0x1850_32;
     v2 = (void *)a1->f0x1860_64;
@@ -180,8 +181,8 @@ void sub_14545a050(struct s_14545a050_0 *a1)
                 }
             }
             v33 = (uint64_t)(v32 >> 4) * 400 + (uint64_t)v24 + (uint64_t)(v32 & 0xf) * 24;
-            if (v33 == (uint64_t)(a1->f0x3690_32 & 0xfffffff) * 400 + a1->f0x36a0_64) break;
             v29 = (struct s_14545a050_35 *)(v33 + 16);
+            if (v33 == (uint64_t)(a1->f0x3690_32 & 0xfffffff) * 400 + a1->f0x36a0_64) break;
             v26 = v32;
         }
     }
@@ -270,8 +271,9 @@ void sub_14545a050(struct s_14545a050_0 *a1)
         if (v48 != v47) {
             v54 = v48 + 1;
             for (;;) {
+                v55 = v54 == v47;
                 if (v54 >= v47) {
-                    if (v54 == v47) break;
+                    if (v55) break;
                 } else if (!sub_overflow_s8(0, *(uint8_t *)(v46 + (uint64_t)(v54 >> 4) * 464 + (v54 & 0xf)))) goto L_b91;
                 v54 = v54 + 1;
             }
@@ -280,10 +282,10 @@ void sub_14545a050(struct s_14545a050_0 *a1)
             v54 = v47;
         }
     L_b91:
-        v55 = v54 & 0xf;
-        v56 = (uint64_t)(v54 >> 4) * 464 + (uint64_t)v46 + (v55 * 9 + v55 * 18 + v55);
-        if (v56 == (uint64_t)(a1->f0x3e80_32 & 0xfffffff) * 464 + a1->f0x3e90_64) break;
-        v51 = (struct s_14545a050_36 *)(v56 + 16);
+        v56 = v54 & 0xf;
+        v57 = (uint64_t)(v54 >> 4) * 464 + (uint64_t)v46 + (v56 * 9 + v56 * 18 + v56);
+        v51 = (struct s_14545a050_36 *)(v57 + 16);
+        if (v57 == (uint64_t)(a1->f0x3e80_32 & 0xfffffff) * 464 + a1->f0x3e90_64) break;
         v48 = v54;
     }
     return;

@@ -10,7 +10,7 @@ extern "C" {
 #define s_144ec1000_35 s_1400f3720_50
 #define s_144ec1000_36 s_1404393b0_37
 #define s_144ec1000_37 s_14028b800_35
-#define s_144ec1000_38 s_14006bd80_33
+#define s_144ec1000_38 s_140036d30_32
 #define s_144ec1000_39 s_140007210_32
 
 

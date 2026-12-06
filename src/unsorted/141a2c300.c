@@ -13,8 +13,7 @@ void class_1461aae90__vf11(uint64_t a1, void *a2)
     v1 = *(uint64_u *)a2;
     if (v1 != 0) {
         v2 = (struct s_141a2c300_32 *)sub_141a2c340(v1);
-        v3 = v2->f0x8_32;
-        v2->f0x8_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v2, 0)(v2, 1);
         }

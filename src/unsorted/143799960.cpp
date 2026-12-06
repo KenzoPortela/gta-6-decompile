@@ -11,7 +11,7 @@ int8_t class_14650bd10::vf5(struct s_140086830_43 *a2)
     uint8_t v2;
     uint32_t v3, v4;
 
-    v1 = ((uint64_t)(sub_140a22e70(((void *)(a2->f0x0_64)), a2->f0x8_8)));
+    v1 = sub_140a22e70(a2->f0x0_64, a2->f0x8_8);
     if (v1 == 0) {
         v2 = 2;
     } else {

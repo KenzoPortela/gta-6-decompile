@@ -6,8 +6,9 @@
 #include "unsorted/1404b6840.h"
 #include "unsorted/144d9a260.h"
 
-void sub_140fc2720(struct s_140fc2720_0 *a1, uint64_t a2)
+void sub_140fc2720(struct s_140fc2720_0 *a1)
 {
+    uint64_t rdx;
     void *v1, *v2, *v3, *v5, *v6, *v7;
     uint64_t v4;
     struct s_140fc2720_32 *v8, *v9;
@@ -20,7 +21,7 @@ void sub_140fc2720(struct s_140fc2720_0 *a1, uint64_t a2)
     v1 = (void *)a1->f0x100_64;
     for (;;) {
         v2 = (void *)a1->f0x20_64;
-        if ((uint8_t)VCALL(v2, 14)(v2, a2, *(uint64_u *)v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 14))(v2, rdx, *(uint64_u *)v1)   != 0) {
             v3 = (void *)a1->f0x100_64;
             v4 = a1->f0xfc_32;
             v5 = v1 + 8;
@@ -36,7 +37,7 @@ void sub_140fc2720(struct s_140fc2720_0 *a1, uint64_t a2)
                     if (v8 != NULL) {
                         v8->f0x1608_64 = 123;
                         sub_1404b6840(v8);
-                        sub_144d9c130(v8);
+                        sub_144d9c130(v8, 48);
                     }
                 continue_b10:
                     v5 = v5 + 8;
@@ -50,7 +51,7 @@ void sub_140fc2720(struct s_140fc2720_0 *a1, uint64_t a2)
             if (v11 != NULL) {
                 v11->f0x1608_64 = 123;
                 sub_1404b6840(v11);
-                sub_144d9c130(v11);
+                sub_144d9c130(v11, 48);
             }
         } else {
             v1 = v1 + 8;

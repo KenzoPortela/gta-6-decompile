@@ -6,23 +6,24 @@
 
 void sub_1455c0b00(struct s_1455c0b00_0 *a1)
 {
-    void *v1, *v4, *v5;
-    uint32_t v2;
-    uint64_t v3;
+    void *v1, *v5, *v6;
+    uint32_t v2, v7;
+    uint64_t v3, v4;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 4;
+        v4 = 0;
         do {
-            v4 = v1 + v3;
-            if (*(uint64_u *)(v4 + 8) != 0) {
-                v5 = *(ptr_u *)v4;
-                *(uint32_u *)v5 = *(uint32_u *)v5 - 1;
+            v5 = v1 + v4;
+            if (*(uint64_u *)(v5 + 8) != 0) {
+                v6 = *(ptr_u *)v5;
+                v7 = atomic_add32((uint64_t)v6, 0xffffffff);
             }
-            v3 = v3 + 16;
-            *(uint128_u *)v4 = 0;
-        } while ((uint64_t)v2 << 4 != v3);
+            v4 = v4 + 16;
+            *(uint128_u *)v5 = 0;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;

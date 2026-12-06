@@ -22,8 +22,7 @@ void sub_141b649d0(struct s_141b649d0_0 *a1)
     }
     a1->f0x2a8_32 = 1;
     a1->f0x2ac_32 = 0xffffffff;
-    v4 = a1->f0x2a8_32;
-    a1->f0x2a8_32 = v4 == 1 ? 4 : v4;
+    v4 = atomic_cas32((uint64_t)&a1->f0x2a8_32, 1, 4);
 L_b5:
     if (v2 != 5) {
         a1->f0x310_8 = 5;

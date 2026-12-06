@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_14281f6e0_1 s_1400016d0_33
-#define s_14281f740_32 s_140001440_32
+#define s_14281f740_16 s_140001440_32
 #define s_14281f780_32 s_1400016d0_32
 #define s_14281f7e0_32 s_140001440_32
 #define s_14281f7e0_33 s_140082570_33
@@ -17,6 +17,7 @@ extern "C" {
 
 struct class_1462f97f0;
 struct s_1400016d0_33;
+struct s_140001440_32;
 struct s_1400016d0_33;
 
 extern const uint8_t g_1462f97f0[];

@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1406ec9c0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140007210.h"
 #include "unsorted/14004bc60.h"
 #include "unsorted/140137840.h"
@@ -37,30 +37,29 @@ struct s_1406eca30_0 *sub_1406eca30(struct s_1406eca30_0 *a1, uint64_t a2, void 
     return a1;
 }
 
-void class_14659e8a0::vf1()
+int8_t class_14659e8a0::vf1()
 {
-    struct s_1406eca40_32 *v1;
-    struct s_1406eca40_33 *v2;
-    struct s_1406eca40_34 *v3;
-    uint64_t v4, v5, v6;
+    uint64_t v1, v5, v6, v7;
+    struct s_1406eca40_32 *v2;
+    struct s_1406eca40_33 *v3;
+    struct s_1406eca40_34 *v4;
 
     this->f0x40_32 = 0;
-    if ((uint8_t)this->vf5() == 0) {
-        v1 = (struct s_1406eca40_32 *)this->f0x38_64;
-        v2 = (struct s_1406eca40_33 *)this->f0x30_64;
-        v3 = (struct s_1406eca40_34 *)v1->f0x0_64;
-        v4 = v1->f0x8_64;
-        v5 = 1;
-        for (;;) {
-            v6 = v3->f0x8_64;
-            if ((uint8_t)sub_144f9f8e0(v2->f0x8_64, *(uint8_t *)(v6 + 28), (v6 & 0xffffffffffffff00) | *(uint8_t *)(v6 + 29), v4, (uint32_t)(v5 - 1)) == 0) break;
-            this->f0x40_32 = v5;
-            if ((uint8_t)this->vf5() == 0) {
-                v5 = (uint32_t)v5 + 1;
-            } else {
-                break;
-            }
-        }
+    v1 = this->vf5();
+    if ((uint8_t)v1 == 0) {
+        v2 = (struct s_1406eca40_32 *)this->f0x38_64;
+        v3 = (struct s_1406eca40_33 *)this->f0x30_64;
+        v4 = (struct s_1406eca40_34 *)v2->f0x0_64;
+        v5 = v2->f0x8_64;
+        v6 = 1;
+        do {
+            v7 = v4->f0x8_64;
+            v1 = sub_144f9f8e0(v3->f0x8_64, *(uint8_t *)(v7 + 28), (v7 & 0xffffffffffffff00) | *(uint8_t *)(v7 + 29), v5, (uint32_t)(v6 - 1));
+            if ((uint8_t)v1 == 0) break;
+            this->f0x40_32 = v6;
+            v1 = this->vf5();
+            v6 = (uint32_t)v6 + 1;
+        } while ((uint8_t)v1 == 0);
     }
-    return;
+    return v1;
 }

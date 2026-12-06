@@ -4,16 +4,18 @@
 #include "unsorted/14001ae10.h"
 #include "unsorted/1410f20f0.h"
 
-struct class_1463ea6c0 *class_1463ea6c0::ctor(struct s_14001b020_1 *a2, struct s_1410f20f0_2 *a3)
+struct class_1463ea6c0 *class_1463ea6c0::ctor(struct s_14001b020_1 *a2, struct s_1410f20f0_2 *a3, uint64_t x1)
 {
     struct class_1463ea6c0 *self = this;
+    uint32_t v1, v2;
     uint8_t local_18[12];
 
-    *(uint32_u *)&local_18[8] = a2->f0x8_32;
+    v1 = a2->f0x8_32;
+    *(uint32_u *)&local_18[8] = v1;
     *(uint64_u *)local_18 = a2->f0x0_64;
-    ((struct class_1463ea560 *)((struct class_1463ea560 *)self))->ctor(((struct s_14001b020_1 *)(local_18)), a3);
-    *(uint32_u *)&g_149df7388 = *(uint32_u *)&g_149df7388 + 1;
+    ((struct class_1463ea560 *)((struct class_1463ea560 *)self))->ctor(local_18, a3, (uint64_t)((uint8_t)v1));
+    v2 = atomic_add32((uint64_t)&g_149df7388, 1);
     self->f0x18_64 = (uint64_t)&self->f0x18_64;
-    self->vt = ((struct class_1463ea6c0_vtbl *)((void *)&g_1463ea6c0));
+    self->vt = (void *)&g_1463ea6c0;
     return self;
 }

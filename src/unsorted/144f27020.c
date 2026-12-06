@@ -103,13 +103,11 @@ void sub_144f27020(struct s_144f27020_0 *a1, void *a2)
     sub_144f273c0(a1); return;
 }
 
-uint64_t sub_144f272f0(struct s_144f272f0_0 *a1, void *a2)
+void sub_144f272f0(struct s_144f272f0_0 *a1, void *a2)
 {
     uint128_t v1;
-    int32_t v2;
+    int32_t v2, v6;
     uint32_t v3, v4, v5;
-    uint64_t v6;
-    uint8_t v7;
 
     v1 = *(uint128_t *)a2;
     v2 = a1->f0x130_32;
@@ -124,7 +122,7 @@ uint64_t sub_144f272f0(struct s_144f272f0_0 *a1, void *a2)
         v5 = v4;
     } else {
         if (v2 != 3) {
-            v6 = (uint32_t)v2;
+            v6 = v2;
             goto L_b3;
         }
         v5 = 3;
@@ -136,15 +134,14 @@ uint64_t sub_144f272f0(struct s_144f272f0_0 *a1, void *a2)
         v6 = v5;
     }
 L_b3:
-    if ((((uint32_t)(v1 >> 32) == -1) | ((int32_t)v6 < 2)) == 0) {
+    if ((((uint32_t)(v1 >> 32) == -1) | (v6 < 2)) == 0) {
         sub_144f27520(a1, 1);
         v6 = a1->f0x130_32;
     }
-    v7 = (int32_t)v6 < 1;
-    if ((((uint32_t)v1 == -1) | v7) == 0) {
-        return sub_144f27520(a1, 0);
+    if ((((uint32_t)v1 == -1) | (v6 < 1)) == 0) {
+        sub_144f27520(a1, 0); return;
     }
-    return (v6 & 0xffffffffffffff00) | v7;
+    return;
 }
 
 void sub_144f273c0(struct s_144f273c0_0 *a1)
@@ -189,24 +186,23 @@ void sub_144f273c0(struct s_144f273c0_0 *a1)
     return;
 }
 
-uint64_t sub_144f27520(struct s_144f27520_0 *a1, uint32_t a2)
+void sub_144f27520(struct s_144f27520_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v2, v3, v6;
-    void *v4, *v5;
+    uint64_t v1, v2, v5;
+    void *v3, *v4;
 
     v1 = a2;
     v2 = (int64_t)(int32_t)a1->f0x130_32 - 1;
     a1->f0x130_32 = v2;
-    v3 = v2 << 4;
-    v4 = (void *)a1 + v3;
-    v5 = (void *)a1 + (v1 << 4);
-    *(uint128_t *)v5 = *(uint128_t *)v4;
-    *(uint128_t *)(v5 + 64) = *(uint128_t *)(v4 + 64);
-    *(uint128_t *)(v5 + 128) = *(uint128_t *)(v4 + 128);
-    v6 = (uint64_t)a1 + ((uint64_t)(uint32_t)v2 << 2) + 288;
-    *(uint32_u *)((void *)a1 + (v1 << 2) + 288) = *(uint32_u *)v6;
-    *(uint32_u *)v6 = 0;
-    return v3;
+    v3 = (void *)a1 + (v2 << 4);
+    v4 = (void *)a1 + (v1 << 4);
+    *(uint128_t *)v4 = *(uint128_t *)v3;
+    *(uint128_t *)(v4 + 64) = *(uint128_t *)(v3 + 64);
+    *(uint128_t *)(v4 + 128) = *(uint128_t *)(v3 + 128);
+    v5 = (uint64_t)a1 + ((uint64_t)(uint32_t)v2 << 2) + 288;
+    *(uint32_u *)((void *)a1 + (v1 << 2) + 288) = *(uint32_u *)v5;
+    *(uint32_u *)v5 = 0;
+    return;
 }
 
 void sub_144f27590(void *a1, void *a2, void *a3, void *a4, uint64_t a5)

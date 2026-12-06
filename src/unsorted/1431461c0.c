@@ -22,7 +22,7 @@ void sub_1431461c0(struct s_1431461c0_0 *a1, struct s_14512af20_0 *a2)
     v1 = (void *)a1 + 2848;
     for (;;) {
         v2 = *(ptr_u *)v1;
-        if ((uint32_t)VCALL(v2, 1)(v2)   != 0) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2)   != 0) {
             v1 = (void *)v2 + 8;
         } else {
             break;

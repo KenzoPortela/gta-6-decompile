@@ -8,7 +8,7 @@
 #include "unsorted/1406b78b0.h"
 #include "unsorted/1452398e0.h"
 
-void sub_1406b8420(struct s_1406b8420_0 *a1, uint64_t a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11, uint8_t a12)
+void *sub_1406b8420(struct s_1406b8420_0 *a1, uint64_t a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11, uint8_t a12)
 {
     uint128_t v1;
     uint32_t v2, v20, v21, v29, v30, v35, v36, v37, v40;
@@ -160,5 +160,5 @@ void sub_1406b8420(struct s_1406b8420_0 *a1, uint64_t a2, void *a3, uint64_t a4,
     *(uint128_t *)((void *)a1 + 288) = *(uint128_t *)v42;
     *(uint128_t *)((void *)a1 + 304) = *(uint128_t *)a3;
     a1->f0x150_8 = v22;
-    return;
+    return v42;
 }

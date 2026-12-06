@@ -3,22 +3,21 @@
 #include "unsorted/143df3e80.h"
 #include "unsorted/140040870.h"
 
-uint64_t sub_143df3e80(void *a1, double a2)
+void sub_143df3e80(void *a1, double a2)
 {
-    uint64_t v1;
-
-    v1 = *(uint64_u *)a1;
-    *(double_u *)a1 = a2;
-    return v1;
+    (void)(atomic_xchg64((uint64_t)a1, as_u64(a2)));
+    return;
 }
 
-void sub_143df3e90(struct s_143df3e90_0 *a1)
+void *sub_143df3e90(struct s_143df3e90_0 *a1)
 {
     struct s_143df3e90_32 *v1;
     uint128_t v2;
+    void *v3;
 
     v1 = (struct s_143df3e90_32 *)a1->f0x0_64;
-    ((uint64_t (*)(FD_ANYARGS))sub_143df3e80)(v1->f0x0_64, v1->f0x8_64,   &v2);
-    *(uint64_u *)a1->f0x8_64 = v2;
-    return;
+    sub_143df3e80(v1->f0x0_64, v1->f0x8_64,   &v2);
+    v3 = (void *)a1->f0x8_64;
+    *(uint64_u *)v3 = v2;
+    return v3;
 }

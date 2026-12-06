@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/14599a920.h"
 #include "unsorted/140de50d0.h"
+#include "unsorted/1414f2170.h"
 #include "unsorted/14166a740.h"
 #include "unsorted/141a0d960.h"
 #include "unsorted/141a7be30.h"
@@ -9,7 +10,8 @@
 void sub_14599a920(void *a1, void *a2, uint32_t a3)
 {
     struct s_14599a920_32 *v1;
-    void *v2, *v3;
+    void *v2;
+    struct class_14636a0d0 *v3;
     uint64_t local_30;
     uint128_t local_28;
 
@@ -24,17 +26,17 @@ void sub_14599a920(void *a1, void *a2, uint32_t a3)
     }
     if (a3 <= 3) {
         local_30 = (uint64_t)v2;
-        v3 = (void *)sub_141a7be30(&local_30);
+        v3 = (struct class_14636a0d0 *)sub_141a7be30(&local_30);
         if (v3 != NULL) {
             if ((uint8_t)sub_14599a9b0(v1->f0x1e0_64, v1->f0x1e8_16, v3, a3) == 0) {
-                VCALL(v3, 0)(v3, 1); return;
+                v3->vt->vf0(v3, 1); return;
             }
         }
     }
     return;
 }
 
-int8_t sub_14599a9b0(void *a1, uint16_t a2, void *a3, uint32_t a4)
+int8_t sub_14599a9b0(void *a1, uint16_t a2, struct class_14636a0d0 *a3, uint32_t a4)
 {
     uint64_t v1, v6, v8;
     void *v2, *v3, *v4, *v7;

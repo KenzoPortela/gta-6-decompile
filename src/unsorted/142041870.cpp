@@ -6,5 +6,5 @@
 
 uint64_t class_1464ec400::vf4(struct s_14003d350_40 *a2)
 {
-    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_14109ad30)(a2, this->f0x8_32)));
+    return sub_14109ad30(a2, this->f0x8_32);
 }

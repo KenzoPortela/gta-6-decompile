@@ -25,12 +25,15 @@ void *sub_1410eefb0(struct s_1410eefb0_0 *a1, void *a2)
         return a2;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-    if (((v4 >> 17) & 0x3ff) == v1 >> 22 && (v5 = v3->f0x30_32, (v4 & v5) == v5)) {
-        v6 = (void *)v3->f0x0_64;
-        if (v6 != NULL) {
-            local_18 = *(uint128_t *)(v6 + (uint32_t)v2 * v3->f0x8_32 + 112);
-            sub_144dc3790(&local_18, a2);
-            return a2;
+    if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
+        v5 = v3->f0x30_32;
+        if ((v4 & v5) == v5) {
+            v6 = (void *)v3->f0x0_64;
+            if (v6 != NULL) {
+                local_18 = *(uint128_t *)(v6 + (uint32_t)v2 * v3->f0x8_32 + 112);
+                sub_144dc3790(&local_18, a2);
+                return a2;
+            }
         }
     }
     *(uint128_t *)a2 = 0;

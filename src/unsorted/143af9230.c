@@ -20,7 +20,7 @@
 void sub_143af9230(struct s_143af9230_0 *a1)
 {
     struct s_143af9230_32 *v1;
-    uint64_t v2, v5, v7, v10, v12, v20, v22, v27, v28, v29, v30, v31;
+    uint64_t v2, v5, v7, v10, v12, v20, v22, v28, v29, v31, v32, v33;
     struct s_143af9230_34 *v3;
     struct s_143af9230_35 *v4;
     struct s_143af9230_45 *v6;
@@ -28,7 +28,7 @@ void sub_143af9230(struct s_143af9230_0 *a1)
     struct s_143af9230_38 *v9;
     struct s_143af9230_48 *v11;
     uint8_t v14, v16, v24;
-    void *v15, *v25;
+    void *v15, *v25, *v27, *v30;
     struct s_143af9230_39 *v17;
     struct s_143af9230_40 *v18;
     struct s_143af9230_43 *v19;
@@ -156,24 +156,26 @@ void sub_143af9230(struct s_143af9230_0 *a1)
                 if (v26 == 0) {
                     *(uint32_u *)&local_158[92] = v19->f0x7c_32;
                 } else {
-                    v27 = 0;
+                    v27 = (void *)v19 + 24;
+                    v28 = ((int64_t)v26 << 2) + ((int64_t)v26 << 3);
+                    v29 = 0;
                     do {
-                        v28 = (uint64_t)v19 + 24 + v27;
-                        v29 = (uint64_t)local_1e8 + v27;
-                        *(uint32_u *)(v29 + 144) = *(uint32_u *)(v28 + 8);
-                        *(uint64_u *)(v29 + 136) = *(uint64_u *)v28;
-                        v27 = v27 + 12;
-                    } while ((uint64_t)(((int64_t)v26 << 2) + ((int64_t)v26 << 3)) != v27);
+                        v30 = v27 + v29;
+                        v31 = (uint64_t)local_1e8 + v29;
+                        *(uint32_u *)(v31 + 144) = *(uint32_u *)(v30 + 8);
+                        *(uint64_u *)(v31 + 136) = *(uint64_u *)v30;
+                        v29 = v29 + 12;
+                    } while (v28 != v29);
                     *(uint32_u *)&local_158[92] = v19->f0x7c_32;
                     if (*(uint32_u *)&local_158[88] != 0) {
-                        v30 = (uint64_t)local_158;
-                        v31 = 0;
+                        v32 = (uint64_t)local_158;
+                        v33 = 0;
                         do {
-                            *(uint32_u *)v30 = 0x4047f1e7;
+                            *(uint32_u *)v32 = 0x4047f1e7;
                             sub_145067ea0(local_178);
-                            v31 = v31 + 1;
-                            v30 = v30 + 12;
-                        } while (v31 < *(uint32_u *)&local_158[88]);
+                            v33 = v33 + 1;
+                            v32 = v32 + 12;
+                        } while (v33 < *(uint32_u *)&local_158[88]);
                     }
                 }
                 sub_14536c280(local_f8);

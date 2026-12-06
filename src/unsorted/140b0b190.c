@@ -7,9 +7,9 @@
 
 void sub_140b0b190(struct s_140b0b190_0 *a1)
 {
-    void *v1, *v2, *v3, *v4, *v7;
+    void *v1, *v2, *v3, *v4, *v8;
     uint32_t v5;
-    uint64_t v6, v8;
+    uint64_t v6, v7, v9;
 
     if (a1 == NULL) {
         return;
@@ -44,21 +44,22 @@ void sub_140b0b190(struct s_140b0b190_0 *a1)
     a1->f0x388_64 = 0;
     v5 = a1->f0x234_32;
     if (v5 != 0) {
-        v6 = 0;
+        v6 = (uint64_t)v5 << 3;
+        v7 = 0;
         for (;;) {
-            v7 = *(ptr_u *)((void *)a1 + v6 + 568);
-            if (v7 != NULL) {
-                sub_1404c30c0(v7, 224);
+            v8 = *(ptr_u *)((void *)a1 + v7 + 568);
+            if (v8 != NULL) {
+                sub_1404c30c0(v8, 224);
             }
-            v6 = v6 + 8;
-            if ((uint64_t)v5 << 3 == v6) break;
+            v7 = v7 + 8;
+            if (v6 == v7) break;
         }
     }
     a1->f0x230_64 = 17;
     if (a1->f0x22a_16 != 0) {
-        v8 = a1->f0x220_64;
-        if (v8 != 0) {
-            sub_144d9c130(v8);
+        v9 = a1->f0x220_64;
+        if (v9 != 0) {
+            sub_144d9c130(v9);
         }
     }
     sub_1404c30c0(a1, 2336); return;

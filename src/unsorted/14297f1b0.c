@@ -14,9 +14,9 @@
 #include "unsorted/145b93570.h"
 #include "unsorted/145c37470.h"
 
-void sub_14297f1b0(void)
+int32_t sub_14297f1b0(void)
 {
-    sub_14297f4c0(); return;
+    return sub_14297f4c0();
 }
 
 void sub_14297f1c0(void)
@@ -42,11 +42,11 @@ struct class_14659e650 *sub_14297f1f0(void)
     return *(ptr_u *)&g_146953d00;
 }
 
-void sub_14297f200(void)
+struct s_14297f200_16 *sub_14297f200(void)
 {
-    struct s_14297f200_32 *v1;
+    struct s_14297f200_16 *v1;
 
-    v1 = (struct s_14297f200_32 *)sub_144d9c160(112);
+    v1 = (struct s_14297f200_16 *)sub_144d9c160(112, 16);
     if (v1 != NULL) {
         v1->f0x0_64 = 0;
         v1->f0x8_32 = 0;
@@ -63,7 +63,7 @@ void sub_14297f200(void)
         *(uint64_u *)((void *)v1 + 96) = 0xff7fffffff7fffff;
         *(uint64_u *)((void *)v1 + 104) = 0xff7fffffff7fffff;
     }
-    return;
+    return v1;
 }
 
 uint128_t sub_14297f270(uint128_t a1, struct s_14297f270_1 *a2)
@@ -93,16 +93,16 @@ struct class_14659e650 *sub_14297f2c0(void)
     return *(ptr_u *)&g_146953990;
 }
 
-void sub_14297f2d0(void)
+struct s_14297f2d0_16 *sub_14297f2d0(void)
 {
-    struct s_14297f2d0_32 *v1;
+    struct s_14297f2d0_16 *v1;
 
-    v1 = (struct s_14297f2d0_32 *)sub_144d9c160(6);
+    v1 = (struct s_14297f2d0_16 *)sub_144d9c160(6, 2);
     if (v1 != NULL) {
         v1->f0x0_32 = 0;
         v1->f0x4_16 = 0;
     }
-    return;
+    return v1;
 }
 
 struct class_14659e650 *sub_14297f300(void)
@@ -120,9 +120,9 @@ struct class_14659e650 *sub_14297f320(void)
     return *(ptr_u *)&g_1469537b0;
 }
 
-void sub_14297f330(void)
+uint64_t sub_14297f330(void)
 {
-    sub_144d9c160(16); return;
+    return sub_144d9c160(16, 16);
 }
 
 void sub_14297f340(struct s_14297f340_0 *a1)
@@ -167,15 +167,15 @@ struct class_14659e650 *sub_14297f450(void)
     return *(ptr_u *)&g_1469536f0;
 }
 
-void sub_14297f460(void)
+struct s_145c375c0_0 *sub_14297f460(void)
 {
     struct s_145c375c0_0 *v1;
 
-    v1 = (struct s_145c375c0_0 *)sub_144d9c160(280);
+    v1 = (struct s_145c375c0_0 *)sub_144d9c160(280, 8);
     if (v1 != NULL) {
         sub_145c375c0(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_14297f490(uint64_t a1, struct s_145c375c0_0 *a2)
@@ -196,10 +196,10 @@ struct class_14659e650 *sub_14297f4b0(void)
     return *(ptr_u *)&g_146953340;
 }
 
-void sub_14297f4c0(void)
+int32_t sub_14297f4c0(void)
 {
     sub_145c374c0();
     sub_145c37540();
     sub_145c37540();
-    sub_145c374c0(); return;
+    return sub_145c374c0();
 }

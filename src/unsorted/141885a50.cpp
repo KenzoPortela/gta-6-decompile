@@ -8,26 +8,26 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144eb7510.h"
 
-void class_1465c4690::vf6()
+struct s_141885a50_16 *class_1465c4690::vf6()
 {
     uint32_t v1;
-    struct s_141885a50_34 *v2;
+    struct s_141885a50_16 *v2;
 
-    v1 = *(uint32_u *)(((char *)(sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64))))) + 156);
-    v2 = (struct s_141885a50_34 *)sub_144eb7510(((struct s_14019bd30_0 *)(*(uint64_u *)(sub_144da10f0(v1) + 1640))), 268);
+    v1 = *(uint32_u *)(sub_144db7a60(this->f0x10_64) + 156);
+    v2 = (struct s_141885a50_16 *)sub_144eb7510(*(uint64_u *)(sub_144da10f0(v1) + 1640), 268);
     if (v2 == NULL) {
-        return;
+        return v2;
     }
-    sub_141885aa0(*(uint32_u *)(v2->f0x10_64 + 156)); return;
+    return sub_141885aa0(*(uint32_u *)(v2->f0x10_64 + 156));
 }
 
-void sub_141885aa0(uint32_t a1)
+uint64_t sub_141885aa0(uint32_t a1)
 {
     uint64_t v1;
 
     v1 = sub_144e6ea40(a1);
     if (v1 == 0) {
-        return;
+        return v1;
     }
-    sub_1402191e0(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v1))))), 0x4f6b4097); return;
+    return sub_1402191e0(sub_144e6e9f0(v1), 0x4f6b4097);
 }

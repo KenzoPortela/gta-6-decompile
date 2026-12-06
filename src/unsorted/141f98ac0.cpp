@@ -7,7 +7,7 @@
 #include "unsorted/140886360.h"
 #include "unsorted/140886720.h"
 
-void class_146287e90::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *a3)
+uint64_t class_146287e90::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *a3)
 {
     struct s_141f98ac0_32 *v1;
     uint32_t v2, v6, v7, v8, v11;
@@ -20,7 +20,7 @@ void class_146287e90::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *a3)
     v2 = a2->f0x118_32;
     v3 = (uint64_t)v2 & 0x1ffff;
     if (v3 != 0x1ffff) {
-        v4 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
+        v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v4 == NULL) {
             v5 = 0;
         } else {
@@ -36,7 +36,7 @@ void class_146287e90::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *a3)
             v8 = 0x1ffff;
         } else {
             v9 = v1->f0x30_8;
-            v10 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v9 << 3))));
+            v10 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v9 << 3));
             v11 = (uint32_t)(((uint64_t)v1 - v10->f0x0_64) / v10->f0x8_32) & 0x1ffff;
             v8 = (((uint32_t)v9 & 0x1f) << 17) | v11 | ((*(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2)) << 5) & 0xffc00000);
         }
@@ -44,5 +44,5 @@ void class_146287e90::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *a3)
     }
     a2->f0x16c_8 = a2->f0x16c_8 | 2;
     a3->f0x0_32 = 1;
-    sub_140886c70(a3, this->f0x130_32, this->f0x134_32); return;
+    return sub_140886c70(a3, this->f0x130_32, this->f0x134_32);
 }

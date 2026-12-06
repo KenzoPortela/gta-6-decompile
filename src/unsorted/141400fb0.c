@@ -15,13 +15,13 @@
 int32_t sub_141400fb0(struct s_141400fb0_0 *a1)
 {
     uint64_t rsi;
-    uint64_t v1, v2, v3, v4, v5, v12, v14, v16, v18;
+    uint64_t v1, v2, v3, v4, v5, v12, v14, v16, v18, v19;
     uint32_t v6, v10;
     struct s_141400fb0_32 *v7;
     struct s_141400fb0_34 *v8;
     struct s_141400fb0_33 *v9;
     int32_t v11, v13, v15, v17;
-    bool v19;
+    bool v20;
 
     v1 = sub_141401180(a1, 0.3f);
     v2 = (rsi & 0xffffffffffffff00) | 1;
@@ -31,7 +31,7 @@ int32_t sub_141400fb0(struct s_141400fb0_0 *a1)
     v3 = sub_144f3aef0(a1->f0x9c_32);
     if (v3 != 0) {
         v4 = sub_1450e52e0(v3 + 16, 54);
-        v5 = sub_144dc06c0((uint32_t)v4);
+        v5 = sub_144dc06c0((uint32_t)v4, 54);
         if ((uint32_t)v4 != 0 && (uint32_t)v5 < 3000) {
             return 0;
         }
@@ -93,15 +93,16 @@ int32_t sub_141400fb0(struct s_141400fb0_0 *a1)
             if (v17 < 1) {
                 v2 = 0;
             } else {
-                v18 = 0;
+                v18 = (int64_t)v17 - 1;
+                v19 = 0;
                 for (;;) {
-                    v19 = (uint32_t)*(uint16_u *)((void *)v9 + (v18 << 2) + 290) << 16 == 0x120000;
-                    v2 = (v2 & 0xffffffffffffff00) | (uint8_t)v19;
-                    if (v19) {
+                    v20 = (uint32_t)*(uint16_u *)((void *)v9 + (v19 << 2) + 290) << 16 == 0x120000;
+                    v2 = (v2 & 0xffffffffffffff00) | (uint8_t)v20;
+                    if (v20) {
                         return v2;
                     }
-                    if ((uint64_t)((int64_t)v17 - 1) != v18) {
-                        v18 = v18 + 1;
+                    if (v18 != v19) {
+                        v19 = v19 + 1;
                     } else {
                         break;
                     }

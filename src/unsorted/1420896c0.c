@@ -5,17 +5,21 @@
 #include "unsorted/1417cba80.h"
 #include "unsorted/144e3f120.h"
 
-void sub_1420896c0(struct s_1420896c0_0 *a1, uint32_t a2)
+int32_t sub_1420896c0(struct s_1420896c0_0 *a1, uint32_t a2)
 {
     uint32_t v1, v2;
+    uint64_t v3;
 
     v1 = a2 + *(uint32_u *)&g_14abbef40;
     v2 = a1->f0xecc_32;
     if (v2 != 0) {
-        if ((uint8_t)sub_144e3f250(v2, v1) == 0) {
-            return;
+        v3 = sub_144e3f250(v2, v1);
+        if ((uint8_t)v3 == 0) {
+            return v3;
         }
+    } else {
+        v3 = v2;
     }
     a1->f0xecc_32 = v1;
-    return;
+    return v3;
 }

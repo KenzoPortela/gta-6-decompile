@@ -10,9 +10,9 @@
 
 uint64_t class_1465f8980::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_140140740_3 *a4)
 {
-    uint64_t v1, v2, v3, v5, v6;
-    void *v4;
-    uint8_t v7;
+    uint64_t v1, v2, v3, v7, v8;
+    void *v4, *v5, *v6;
+    uint8_t v9;
     uint32_t local_34;
     uint32_t local_30;
     uint32_t local_2c;
@@ -29,29 +29,31 @@ uint64_t class_1465f8980::vf11(uint64_t a2, struct s_140140740_2 *a3, struct s_1
     if ((uint32_t)v3 == (uint32_t)sub_144e66270(*(uint32_u *)v4)) {
         v1 = 20;
     } else {
-        sub_144dd3330(((void *)(*(uint32_u *)v2)), &local_2c);
-        v1 = sub_1406abcf0(((struct s_1406ab8d0_32 *)(((char *)((void *)this)) + 256)), ((struct class_1465f9120 *)(this)), local_2c, 0);
+        v5 = (void *)this + 256;
+        sub_144dd3330(*(uint32_u *)v2, &local_2c);
+        v1 = sub_1406abcf0(v5, this, local_2c, 0);
         if ((uint32_t)v1 != 0) {
             return v1;
         }
         if ((uint32_t)sub_144e66270(*(uint32_u *)v4) != 0) {
-            sub_144dd3330(((void *)(*(uint32_u *)v4)), &local_30);
-            v1 = sub_1406abcf0(((struct s_1406ab8d0_32 *)(((char *)((void *)this)) + 312)), ((struct class_1465f9120 *)(this)), local_30, 0);
+            v6 = (void *)this + 312;
+            sub_144dd3330(*(uint32_u *)v4, &local_30);
+            v1 = sub_1406abcf0(v6, this, local_30, 0);
             if ((uint32_t)v1 != 0) {
                 return v1;
             }
         }
-        sub_144dd3330(((void *)(*(uint32_u *)(v2 + 12))), &local_34);
+        sub_144dd3330(*(uint32_u *)(v2 + 12), &local_34);
         this->f0x21c_32 = local_34;
-        v5 = this->f0x38_64;
-        v6 = v5 & 0xc000000000;
-        this->f0x227_8 = (((v5 & 0x30000000000) == 0x10000000000) << 2) | (this->f0x227_8 & 0xfa) | (v6 == 0x4000000000);
-        this->f0x228_8 = (v5 & 0xc0000000000) == 0x40000000000;
+        v7 = this->f0x38_64;
+        v8 = v7 & 0xc000000000;
+        this->f0x227_8 = (((v7 & 0x30000000000) == 0x10000000000) << 2) | (this->f0x227_8 & 0xfa) | (v8 == 0x4000000000);
+        this->f0x228_8 = (v7 & 0xc0000000000) == 0x40000000000;
         this->f0x20c_32 = *(uint16_u *)(v2 + 4);
         this->f0x214_32 = *(uint16_u *)(v2 + 10);
-        v7 = *(uint8_t *)(v2 + 16);
-        this->f0x224_8 = (uint8_t)(v7 - 1) < 16 ? (uint32_t)v7 : 16;
-        if (v6 != 0x4000000000) {
+        v9 = *(uint8_t *)(v2 + 16);
+        this->f0x224_8 = (uint8_t)(v9 - 1) < 16 ? (uint32_t)v9 : 16;
+        if (v8 != 0x4000000000) {
             v1 = 0;
         } else {
             this->f0xf9_8 = this->f0xf9_8 & 0xf7;

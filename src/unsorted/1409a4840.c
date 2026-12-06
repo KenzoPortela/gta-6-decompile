@@ -7,8 +7,9 @@ float sub_1409a4840(struct s_1409a4840_0 *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4;
     uint32_t v5;
-    float v6, v8, v9, v10, v11;
+    float v6, v10, v11, v12, v13;
     uint8_t v7;
+    bool v8, v9;
 
     v1 = sub_1409a4920(a1->f0x0_32);
     v2 = sub_1409a4920(a1->f0x4_32);
@@ -18,22 +19,24 @@ float sub_1409a4840(struct s_1409a4840_0 *a1, void *a2)
     v5 = a1->f0x0_32;
     v6 = a1->f0xc_f32;
     v7 = v5 == a1->f0x4_32;
+    v8 = !f32_unordered(v6, 100.0f);
+    v9 = !f32_lessgreater(v6, 100.0f);
     if (v5 != 1) {
-        if ((v7 & (!f32_lessgreater(v6, 100.0f) & !f32_unordered(v6, 100.0f))) == 0) {
-            v8 = as_f32((uint32_t)v_shuffle32x4(v4, v4, 1, 1, 3, 3));
-            v9 = as_f32((uint32_t)v4) * v8;
-            v10 = as_f32((uint32_t)v_shuffle64x2(v4, v4, 1, 2));
-            v11 = a1->f0x8_f32 * 0.02f * f32_fma(v10, v8 + as_f32((uint32_t)v4), v9);
-            return f32_fma(f32_fma(v9, v10, -v11), as_f32((uint32_t)v2) * 10.0f * v6, as_f32((uint32_t)v1) * 1000.0f * v11) * a1->f0x14_f32;
+        if ((v7 & (v9 & v8)) == 0) {
+            v10 = as_f32((uint32_t)v_shuffle32x4(v4, v4, 1, 1, 3, 3));
+            v11 = as_f32((uint32_t)v4) * v10;
+            v12 = as_f32((uint32_t)v_shuffle64x2(v4, v4, 1, 2));
+            v13 = a1->f0x8_f32 * 0.02f * f32_fma(v12, v10 + as_f32((uint32_t)v4), v11);
+            return f32_fma(f32_fma(v11, v12, -v13), as_f32((uint32_t)v2) * 10.0f * v6, as_f32((uint32_t)v1) * 1000.0f * v13) * a1->f0x14_f32;
         }
     }
     a1->f0x8_32 = 0;
     v4 = *(uint128_t *)a2;
-    v8 = as_f32((uint32_t)v_shuffle32x4(v4, v4, 1, 1, 3, 3));
-    v9 = as_f32((uint32_t)v4) * v8;
-    v10 = as_f32((uint32_t)v_shuffle64x2(v4, v4, 1, 2));
-    v11 = a1->f0x8_f32 * 0.02f * f32_fma(v10, v8 + as_f32((uint32_t)v4), v9);
-    return f32_fma(f32_fma(v9, v10, -v11), as_f32((uint32_t)v2) * 10.0f * v6, as_f32((uint32_t)v1) * 1000.0f * v11) * a1->f0x14_f32;
+    v10 = as_f32((uint32_t)v_shuffle32x4(v4, v4, 1, 1, 3, 3));
+    v11 = as_f32((uint32_t)v4) * v10;
+    v12 = as_f32((uint32_t)v_shuffle64x2(v4, v4, 1, 2));
+    v13 = a1->f0x8_f32 * 0.02f * f32_fma(v12, v10 + as_f32((uint32_t)v4), v11);
+    return f32_fma(f32_fma(v11, v12, -v13), as_f32((uint32_t)v2) * 10.0f * v6, as_f32((uint32_t)v1) * 1000.0f * v13) * a1->f0x14_f32;
 }
 
 float sub_1409a4920(int32_t a1)

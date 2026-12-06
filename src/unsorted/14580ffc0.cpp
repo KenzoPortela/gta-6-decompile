@@ -7,22 +7,22 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/14583afa0.h"
 
-int8_t sub_14580ffc0(struct class_14655d1a0 *a1, void *a2)
+void sub_14580ffc0(struct class_14655d1a0 *a1, void *a2)
 {
-    uint64_t v1;
+    void *v1;
     struct class_14655d0b0 *v2;
 
-    v1 = *(uint64_u *)(*(uint64_u *)a2 + 16);
-    if (v1 == 0x97d4e296cbede33a) {
+    if (*(uint64_u *)(*(uint64_u *)a2 + 16) == 0x97d4e296cbede33a) {
+        v1 = a2 + 8;
         v2 = (struct class_14655d0b0 *)sub_144f97130(64);
-        *(uint128_t *)(((char *)((void *)v2)) + 48) = 0;
-        v2->vt = ((struct class_14655d0b0_vtbl *)((void *)&g_14655d0b0));
-        *(v256_u *)(((char *)((void *)v2)) + 8) = v256(0, 0, 0, 0);
-        *(v256_u *)(((char *)((void *)v2)) + 25) = v256(0, 0, 0, 0);
+        *(uint128_t *)((void *)v2 + 48) = 0;
+        v2->vt = (void *)&g_14655d0b0;
+        *(v256_u *)((void *)v2 + 8) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)v2 + 25) = v256(0, 0, 0, 0);
         a1->f0x28_64 = (uint64_t)v2;
-        sub_145810040(((struct s_145810040_0 *)(((char *)(a2)) + 8)), v2);
+        sub_145810040(v1, v2);
     }
-    return v1 == 0x97d4e296cbede33a;
+    return;
 }
 
 void sub_145810040(struct s_145810040_0 *a1, struct class_14655d0b0 *a2)

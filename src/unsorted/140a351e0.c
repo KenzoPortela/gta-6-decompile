@@ -18,7 +18,7 @@ void sub_140a351f0(void *a1, struct s_140a351f0_1 *a2)
 
     local_15 = 0;
     local_14 = 0xffffffff;
-    if ((uint8_t)VCALL(a1, 10)(a1, &local_15, &local_14, a2)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 10))(a1, &local_15, &local_14, a2)   != 0) {
         VCALL(a1, 7)(a1, a2->f0x0_32, a2->f0x8_32, local_14);
     }
     return;

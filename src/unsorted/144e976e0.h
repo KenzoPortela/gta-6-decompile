@@ -10,10 +10,19 @@ extern "C" {
 #define s_144e98100_0 s_14005acb0_0
 #define s_144e97870_32 s_14005acb0_32
 #define s_144e97940_0 s_14005acb0_32
-#define s_144e97a10_32 s_14005acb0_32
+#define s_144e97a10_16 s_14005acb0_32
 #define s_144e98100_32 s_14005acb0_32
 #define s_144e97770_32 s_141761750_0
 
+struct s_144e97a10_32 {
+    uint8_t _pad_0x0[4];
+    uint32_t f0x4_32;
+    uint64_t f0x8_64;
+    uint8_t _pad_0x10[12];
+    uint32_t f0x1c_32;
+    uint64_t f0x20_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_144e97a10_32) == 40, "");
 
 struct s_14005acb0_0;
 struct s_14005acb0_0;

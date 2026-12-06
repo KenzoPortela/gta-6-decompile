@@ -12,7 +12,7 @@ void *class_1466e1a90::vf1(void *a2)
     struct s_1420b73e0_32 *v4, *v6;
 
     if (this->f0x40_8 != 0) {
-        v1 = ((char *)((void *)this)) + 32;
+        v1 = (void *)this + 32;
     } else {
         v1 = (void *)this->f0x10_64;
     }
@@ -24,10 +24,10 @@ void *class_1466e1a90::vf1(void *a2)
             break;
         }
         v3 = v3 - 8;
-        v4 = ((struct s_14004cb50_0 *)(*(ptr_u *)v3));
+        v4 = *(ptr_u *)v3;
         v5 = *(ptr_u *)(*(uint64_u *)(v4->f0x10_64 + ((uint64_t)(v4->f0xc_32 - 1) << 3)) + 8);
-        if ((uint8_t)VCALL(v5, 12)(v5, a2)   != 0) {
-            v6 = ((struct s_14004cb50_0 *)(*(ptr_u *)v3));
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 12))(v5, a2)   != 0) {
+            v6 = *(ptr_u *)v3;
             v7 = *(ptr_u *)*(uint64_u *)(v6->f0x10_64 + ((uint64_t)(v6->f0xc_32 - 1) << 3));
             VCALL(v7, 4)(v7, a2);
             break;

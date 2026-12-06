@@ -6,17 +6,18 @@
 #include "unsorted/140f2c230.h"
 #include "unsorted/1423329e0.h"
 
-void sub_141f6bcd0(struct s_140f2c230_0 *a1, struct s_141f6bcd0_1 *a2)
+uint64_t sub_141f6bcd0(struct s_140f2c230_0 *a1, struct s_141f6bcd0_1 *a2)
 {
+    uint64_t v1;
     uint32_t local_28;
     uint32_t local_24;
 
     VCALL(a2, 1)(a2, &local_24);
     sub_140f2c220(&local_28);
     if (local_24 == local_28) {
-        sub_142332f80(a1, __noarg);
+        v1 = sub_142332f80(a1, __noarg);
     } else {
-        sub_140f2c230(a1, a2);
+        v1 = sub_140f2c230(a1, a2);
     }
-    return;
+    return v1;
 }

@@ -28,7 +28,7 @@ uint64_t class_146694360__vf1(void)
 
 struct class_14659e650 *class_146694360__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd8858));
+    return *(ptr_u *)&g_146dd8858;
 }
 
 uint64_t class_146694360__vf3(void)
@@ -61,17 +61,17 @@ uint64_t class_146694360__vf4(void)
     return ((fn_t)v1)();
 }
 
-void sub_1448bef60(void)
+struct class_146694330 *sub_1448bef60(void)
 {
     struct class_146694330 *v1;
 
-    v1 = (struct class_146694330 *)sub_144d9c160(120);
+    v1 = (struct class_146694330 *)sub_144d9c160(120, 8);
     if (v1 != NULL) {
         ((struct class_14671b360 *)((struct class_14671b360 *)v1))->ctor();
-        v1->vt = ((struct class_146694330_vtbl *)((void *)&g_146694330));
+        v1->vt = (void *)&g_146694330;
         ((struct class_14671f220 *)((struct class_14671f220 *)((uint64_t)v1 + 56)))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_1448befb0(uint64_t a1, struct class_146694330 *a2)
@@ -80,17 +80,17 @@ void sub_1448befb0(uint64_t a1, struct class_146694330 *a2)
         return;
     }
     ((struct class_14671b360 *)((struct class_14671b360 *)a2))->ctor();
-    a2->vt = ((struct class_146694330_vtbl *)((void *)&g_146694330));
+    a2->vt = (void *)&g_146694330;
     ((struct class_14671f220 *)((struct class_14671f220 *)((uint64_t)a2 + 56)))->ctor(); return;
 }
 
 struct class_146694330 *class_146694330::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_146694330_vtbl *)((void *)&g_146694330));
-    (*(uint64_u *)((char *)(this) + 0x38)) = (uint64_t)&g_14671f220;
+    this->vt = (void *)&g_146694330;
+    this->f0x38_64 = (uint64_t)&g_14671f220;
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 120);
     }
     return this;
 }
@@ -112,7 +112,7 @@ uint64_t class_146694330__vf1(void)
 
 struct class_14659e650 *class_146694330__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd8838));
+    return *(ptr_u *)&g_146dd8838;
 }
 
 uint64_t class_146694330__vf3(void)

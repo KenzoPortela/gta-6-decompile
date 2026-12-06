@@ -12,10 +12,10 @@ void class_1461de710::vf10()
     uint128_t xmm2;
     struct s_1448559c0_32 *v1;
 
-    ((void (*)(FD_ANYARGS))class_146682670__vf10)((struct class_146682670 *)this, rdx, xmm2);
+    ((struct class_146682670 *)((struct class_146682670 *)this))->vf10((uint64_t)(rdx), (uint64_t)(xmm2));
     v1 = (struct s_1448559c0_32 *)this->f0xe0_64;
     if (v1 != NULL) {
-        if (!(1.0f > as_f32((uint32_t)sub_1407aebe0(((struct s_1407aebe0_0 *)(this)))))) {
+        if (!(1.0f > as_f32((uint32_t)sub_1407aebe0(this)))) {
             this->f0xe8_64 = v1->f0x25_64;
             this->f0xf0_8 = v1->f0x2d_8 != 0;
         } else {

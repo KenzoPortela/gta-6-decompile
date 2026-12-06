@@ -2,14 +2,14 @@
 #include "imports.h"
 #include "unsorted/14093dc20.h"
 
-void sub_14093dc20(void *a1, int32_t a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6)
+uint64_t sub_14093dc20(void *a1, int32_t a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6)
 {
-    void *v1, *v2, *v4, *v6, *v7, *v10, *v16;
+    void *v1, *v2, *v4, *v6, *v7, *v10, *v17;
     struct s_14093dc20_32 *v3;
-    uint16_t v5;
-    uint64_t v8, v13, v14;
-    int64_t v9, v15;
-    uint32_t v11, v12;
+    uint16_t v5, v12;
+    uint64_t v8, v14, v15;
+    int64_t v9, v16;
+    uint32_t v11, v13;
     uint64_t local_48;
 
     v1 = (void *)a6;
@@ -43,31 +43,34 @@ void sub_14093dc20(void *a1, int32_t a2, uint32_t a3, uint32_t a4, uint64_t a5, 
         v7 = v4;
     }
     *(uint32_u *)v2 = v11;
-    if (v3->f0x8_16 == a4) {
-        v12 = v5;
-        *(uint32_u *)v1 = v12;
-        return;
+    v12 = v3->f0x8_16;
+    if (v12 == a4) {
+        v13 = v5;
+        v14 = v12;
+        *(uint32_u *)v1 = v13;
+        return v14;
     }
-    v13 = (uint64_t)v5 * 52 + (uint64_t)v4 - (uint64_t)v7;
-    if ((int64_t)v13 < 1) {
-        v12 = (uint32_t)(((uint64_t)v7 - (uint64_t)v4) >> 2) * 0xc4ec4ec5;
-        *(uint32_u *)v1 = v12;
-        return;
+    v14 = (uint64_t)v5 * 52 + (uint64_t)v4 - (uint64_t)v7;
+    if ((int64_t)v14 < 1) {
+        v13 = (uint32_t)(((uint64_t)v7 - (uint64_t)v4) >> 2) * 0xc4ec4ec5;
+        *(uint32_u *)v1 = v13;
+        return v14;
     }
-    v14 = (v13 >> 2) * 0x4ec4ec4ec4ec4ec5;
-    v15 = v14;
+    v15 = (v14 >> 2) * 0x4ec4ec4ec4ec4ec5;
+    v16 = v15;
     do {
-        v14 = v14 >> 1;
-        v16 = v7 + v14 * 52;
-        if ((uint8_t)sub_14093dd50((uint16_t)a4, *(uint16_u *)(v16 + 2)) == 0) {
-            v14 = ~v14 + v15;
-            v7 = v16 + 52;
+        v15 = v15 >> 1;
+        v17 = v7 + v15 * 52;
+        v14 = sub_14093dd50((uint16_t)a4, *(uint16_u *)(v17 + 2));
+        if ((uint8_t)v14 == 0) {
+            v15 = ~v15 + v16;
+            v7 = v17 + 52;
         }
-        v15 = v14;
-    } while (v15 > 0);
-    v12 = (uint32_t)(((uint64_t)v7 - (uint64_t)v4) >> 2) * 0xc4ec4ec5;
-    *(uint32_u *)v1 = v12;
-    return;
+        v16 = v15;
+    } while (v16 > 0);
+    v13 = (uint32_t)(((uint64_t)v7 - (uint64_t)v4) >> 2) * 0xc4ec4ec5;
+    *(uint32_u *)v1 = v13;
+    return v14;
 }
 
 int8_t sub_14093dd50(uint16_t a1, uint16_t a2)

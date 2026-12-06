@@ -16,6 +16,7 @@ extern "C" {
 #define s_143ed1af0_0 s_14001b020_1
 #define s_143ed1af0_33 s_140080c20_0
 #define s_143ed1b90_32 s_140014650_34
+#define s_143ed1eb0_33 s_143ed1eb0_32
 #define s_143ed23e0_0 s_143ed22e0_0
 #define s_143ed2700_0 s_143ed22e0_0
 #define s_143ed24b0_0 s_143ed2440_0
@@ -60,17 +61,8 @@ struct s_143ed1af0_34 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_143ed1af0_34) == 24, "");
 struct s_143ed1eb0_32 {
-    union {
-        struct __attribute__((packed)) {
-            uint8_t _pad_0x0[16];
-            uint32_t f0x10_32;
-            uint8_t _pad_0x14[4];
-        };
-        struct __attribute__((packed)) {
-            uint8_t _pad1_0x0[16];
-            uint64_t f0x10_64;
-        };
-    };
+    uint8_t _pad_0x0[16];
+    uint64_t f0x10_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_143ed1eb0_32) == 24, "");
 struct s_143ed2230_1 {
@@ -165,7 +157,6 @@ _Static_assert(sizeof(struct s_143ed2e50_32) == 32, "");
 #define s_143ed1b90_0 class_14655f280
 #define s_143ed1eb0_1 class_14655f280
 #define s_143ed2e50_1 class_14655f280
-#define s_143ed1eb0_33 class_1465a28b0
 
 struct class_14655f210;
 struct class_14655f280;
@@ -191,7 +182,7 @@ struct s_143ed22e0_0;
 struct s_140b44990_0;
 struct s_1453de3f0_1;
 
-void class_14655f2f0__vf11(void);
+uint64_t class_14655f2f0__vf11(void);
 int32_t sub_143ed19d0(struct s_143ed19d0_0 *a1);
 int32_t sub_143ed1a60(struct s_1453de3f0_1 *a1, uint16_t a2);
 void sub_143ed1a80(struct s_143ed1a80_0 *a1, struct s_143ed1af0_1 *a2);
@@ -206,10 +197,10 @@ struct s_143ed2470_0 *sub_143ed2470(struct s_143ed2470_0 *a1);
 struct s_143ed24b0_0 *sub_143ed24b0(struct s_143ed24b0_0 *a1, struct s_143ed24b0_1 *a2);
 void sub_143ed25a0(struct s_143ed25a0_0 *a1);
 void class_14655f210__vf2(void);
-int32_t sub_143ed26a0(struct s_143ed26a0_0 *a1);
+void sub_143ed26a0(struct s_143ed26a0_0 *a1);
 void sub_143ed2700(struct s_143ed2700_0 *a1);
 void sub_143ed2780(struct s_143ed2780_0 *a1);
-void class_14655f280__vf11(void);
+uint64_t class_14655f280__vf11(void);
 
 #ifdef __cplusplus
 }

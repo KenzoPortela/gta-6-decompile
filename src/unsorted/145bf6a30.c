@@ -28,23 +28,23 @@ struct s_145bf6a30_0 *sub_145bf6a30(struct s_145bf6a30_0 *a1)
     return a1;
 }
 
-void sub_145bf6af0(struct s_145bf6af0_0 *a1)
+uint64_t sub_145bf6af0(struct s_145bf6af0_0 *a1)
 {
     uint64_t v1, v2, v3, v4, v5, v6;
 
     a1->f0x0_64 = 0;
     a1->f0x8_32 = 0;
     *(uint128_u *)((void *)a1 + 16) = 0;
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v1);
+    sub_144fc2180(0, &g_14678d1bb,   &v1);
     a1->f0x40_32 = v1;
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v2);
+    sub_144fc2180(0, &g_14678d1bb,   &v2);
     a1->f0x44_32 = v2;
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v3);
+    sub_144fc2180(0, &g_14678d1bb,   &v3);
     a1->f0x48_32 = v3;
     sub_14079e350((void *)a1 + 80, &g_14678d1bb);
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v4);
+    sub_144fc2180(0, &g_14678d1bb,   &v4);
     a1->f0x60_32 = v4;
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v5);
+    sub_144fc2180(0, &g_14678d1bb,   &v5);
     a1->f0x64_32 = v5;
     a1->f0x68_64 = 0;
     *(uint64_u *)((void *)a1 + 112) = 0x300000003;
@@ -53,9 +53,9 @@ void sub_145bf6af0(struct s_145bf6af0_0 *a1)
     a1->f0x199_8 = 0;
     a1->f0x19c_64 = 0;
     a1->f0x1a4_8 = 0;
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v6);
+    sub_144fc2180(0, &g_14678d1bb,   &v6);
     a1->f0x1a8_32 = v6;
     a1->f0x1ac_64 = 0x1000000;
     a1->f0x1c0_64 = 0;
-    return;
+    return v6;
 }

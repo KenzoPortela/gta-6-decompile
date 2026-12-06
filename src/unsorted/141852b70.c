@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/141852b70.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140007b80.h"
 #include "unsorted/1400fb700.h"
 #include "unsorted/14016d020.h"
@@ -72,7 +71,7 @@ void sub_141852bb0(struct s_141852bb0_0 *a1, uint32_t a2, uint8_t a3, void *a4)
             v6 = (void *)VCALL(a4, 5)(a4);
             v7 = (void *)VCALL(&v5->f0x8_64, 4)((void *)v5 + 8);
             v8 = VCALL(v7, 1)(v7);
-            if ((uint8_t)VCALL(v6, 7)(v6, v8)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 7))(v6, v8)   != 0) {
                 return;
             }
         }

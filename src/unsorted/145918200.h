@@ -6,8 +6,8 @@ extern "C" {
 
 struct class_1465f6d90;
 
-void class_146195020__vf1(void);
-void sub_145918210(void);
+uint64_t class_146195020__vf1(void);
+uint64_t sub_145918210(void);
 
 #ifdef __cplusplus
 }

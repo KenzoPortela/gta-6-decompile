@@ -10,10 +10,10 @@ void sub_143d82a70(void)
 {
     struct s_143d74e50_0 *v1;
 
-    v1 = ((struct class_146546b40 *)(*(ptr_u *)&g_1493f35d8));
+    v1 = *(ptr_u *)&g_1493f35d8;
     if (v1 != NULL) {
         ((struct class_146546b40 *)(v1))->sub_143d74e50();
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 184);
     }
     *(uint64_u *)&g_1493f35d8 = 0;
     return;

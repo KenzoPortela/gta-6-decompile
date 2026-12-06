@@ -9,7 +9,7 @@
 int32_t sub_145f33810(struct s_145f33810_0 *a1, uint8_t a2, uint64_t a3)
 {
     uint64_t rsi;
-    uint32_t v1;
+    uint32_t v1, v6;
     struct s_145f33810_32 *v2;
     struct s_145f33810_33 *v3;
     struct s_145f33810_34 *v4;
@@ -32,8 +32,9 @@ int32_t sub_145f33810(struct s_145f33810_0 *a1, uint8_t a2, uint64_t a3)
         if (v4 != NULL) {
             v5 = (struct s_145f33810_35 *)v4->f0x28_64;
             if (v5 != NULL) {
+                v6 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
                 if ((uint8_t)sub_140fe1230(a1, v5->f0x10_64, (a3 & 0xffffffffffffff00) | 1) != 0) {
-                    return ((uint64_t)v1 & 0xffffffffffffff00) | 1;
+                    return v6;
                 }
             }
         }

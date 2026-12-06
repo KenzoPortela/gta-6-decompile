@@ -25,7 +25,7 @@ void *sub_142008930(struct s_142008930_0 *a1, void *a2)
         v3 = v3 - 8;
         v4 = *(ptr_u *)v3;
         v5 = *(ptr_u *)(*(uint64_u *)(v4->f0x10_64 + ((uint64_t)(v4->f0xc_32 - 1) << 3)) + 8);
-        if ((uint8_t)VCALL(v5, 12)(v5)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 12))(v5)   != 0) {
             v6 = *(ptr_u *)v3;
             v7 = *(ptr_u *)*(uint64_u *)(v6->f0x10_64 + ((uint64_t)(v6->f0xc_32 - 1) << 3));
             VCALL(v7, 4)(v7, a2);

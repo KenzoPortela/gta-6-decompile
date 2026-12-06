@@ -10,7 +10,7 @@ void *sub_145f00cb0(void *a1)
 
     if (a1 != NULL) {
         sub_14402f270(local_14);
-        v1 = (uint8_t)VCALL(a1, 1)(a1, local_14)   != 0 ? a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, local_14)   != 0 ? a1 : NULL;
     } else {
         v1 = NULL;
     }

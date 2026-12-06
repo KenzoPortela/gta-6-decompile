@@ -21,7 +21,7 @@ int32_t sub_145073a70(uint8_t a1)
     }
     v2 = *(ptr_u *)&g_1498c1588;
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 1)(v2, 0x38e933fa)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, 0x38e933fa)   != 0) {
             if ((uint8_t)sub_140831790() != 0) {
                 return v1;
             }

@@ -23,14 +23,13 @@ uint64_t sub_145453850(void *a1)
     v7 = v2 - 1;
     do {
         v8 = v7 & 0x1ffff;
-        if ((((~*(uint32_u *)(v3 + ((uint64_t)v8 << 2)) & v4) != 0) | (v5 == NULL)) != 0) goto continue_14545389d;
+        if ((((~*(uint32_u *)(v3 + ((uint64_t)v8 << 2)) & v4) != 0) | (v5 == NULL)) != 0) goto continue_b3;
         v9 = v5 + v8 * v6;
-        if (*(uint8_t *)(v9 + 472) == 0) {
-            if ((uint8_t)sub_140a5c950(*(uint64_u *)(v9 + 32), *(uint16_u *)(v9 + 40), a1) != 0) {
-                return (uint64_t)v9;
-            }
+        if (*(uint8_t *)(v9 + 472) != 0) goto continue_b3;
+        if ((uint8_t)sub_140a5c950(*(uint64_u *)(v9 + 32), *(uint16_u *)(v9 + 40), a1) != 0) {
+            return (uint64_t)v9;
         }
-    continue_14545389d:
+    continue_b3:
         v7 = v7 - 1;
     } while (v7 != -1);
     return 0;

@@ -11,8 +11,8 @@ int32_t sub_145ed1250(struct s_145ed1250_0 *a1, uint8_t a2)
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3, v5;
-    struct s_145ed1250_32 *v4;
+    uint64_t v3, v4, v6;
+    struct s_145ed1250_32 *v5;
 
     if (a1 == NULL) {
         return 0;
@@ -22,18 +22,19 @@ int32_t sub_145ed1250(struct s_145ed1250_0 *a1, uint8_t a2)
         return 0;
     }
     v2 = (void *)a1->f0x20_64;
-    v3 = 0;
+    v3 = ((uint64_t)v1 << 2) - 4;
+    v4 = 0;
     for (;;) {
-        v4 = *(ptr_u *)&g_14ab7f650;
-        v5 = sub_142fcbc40(sub_1400ff260(v4->f0xd0_64, v4->f0xd8_16, *(uint32_u *)(v2 + v3)), a2);
-        if ((uint8_t)v5 != 0) {
-            return v5;
+        v5 = *(ptr_u *)&g_14ab7f650;
+        v6 = sub_142fcbc40(sub_1400ff260(v5->f0xd0_64, v5->f0xd8_16, *(uint32_u *)(v2 + v4)), a2);
+        if ((uint8_t)v6 != 0) {
+            return v6;
         }
-        if (((uint64_t)v1 << 2) - 4 != v3) {
-            v3 = v3 + 4;
+        if (v3 != v4) {
+            v4 = v4 + 4;
         } else {
             break;
         }
     }
-    return v5;
+    return v6;
 }

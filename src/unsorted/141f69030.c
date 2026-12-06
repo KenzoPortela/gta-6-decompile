@@ -11,7 +11,7 @@ void sub_141f69030(struct s_141f69030_0 *a1)
 {
     void *v1, *v7;
     int32_t v2;
-    int64_t v3;
+    int64_t v3, v8;
     uint64_t v4, v5;
     struct s_141f69030_32 *v6;
 
@@ -29,14 +29,15 @@ void sub_141f69030(struct s_141f69030_0 *a1)
         if ((uint8_t)sub_1422620d0(v6) != 0) {
             sub_1422625b0(v6);
             sub_145507240(v6->f0x8_64);
-            sub_144d9c130(v6);
+            sub_144d9c130(v6, 64);
             v7 = (void *)(a1->f0x20_64 + v5);
             memmove(v7 - 8, v7, v4 + ((uint64_t)a1->f0x1c_32 << 3));
             a1->f0x1c_32 = a1->f0x1c_32 - 1;
         }
-        if (v3 < 2) break;
-        v3 = v3 - 1;
         v4 = v4 + 8;
+        v8 = v3 - 1;
+        if (v3 < 2) break;
+        v3 = v8;
     }
     sub_144d9dab0(v1); return;
 }

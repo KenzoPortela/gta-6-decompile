@@ -15,7 +15,7 @@ int8_t class_14650d170::vf5(struct s_140086830_43 *a2)
     uint64_t v3;
     uint8_t v4;
 
-    v1 = (struct s_145d940f0_32 *)sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8);
+    v1 = (struct s_145d940f0_32 *)sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
     v2 = (struct s_145d940f0_33 *)sub_144e58980(v1->f0x9c_32);
     if (v2 != NULL) {
         v3 = sub_1450e1ce0(v2->f0x9c_32, v1, 1, 1, 0);

@@ -41,15 +41,15 @@ int32_t sub_143dfffe0(void *a1, struct s_143dfffe0_1 *a2)
     return sub_143e000a0(*(uint8_t *)a1, v4);
 }
 
-void sub_143e00070(struct s_143e00070_0 *a1)
+int32_t sub_143e00070(struct s_143e00070_0 *a1)
 {
     struct s_143e00070_32 *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = (struct s_143e00070_32 *)a1->f0x0_64;
     v2 = sub_143dfffe0(v1->f0x0_64, v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v2;
-    return;
+    return v2;
 }
 
 int32_t sub_143e000a0(int8_t a1, int8_t a2)
@@ -57,13 +57,13 @@ int32_t sub_143e000a0(int8_t a1, int8_t a2)
     return a1 >= a2 ? (uint32_t)(a1 > a2) : 0xffffffff;
 }
 
-void sub_143e000c0(struct s_143e000c0_0 *a1)
+int32_t sub_143e000c0(struct s_143e000c0_0 *a1)
 {
     struct s_143e000c0_32 *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = (struct s_143e000c0_32 *)a1->f0x0_64;
     v2 = sub_143e000a0(*(uint8_t *)v1->f0x0_64, v1->f0x8_8);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v2;
-    return;
+    return v2;
 }

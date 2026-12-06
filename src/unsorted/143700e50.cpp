@@ -9,21 +9,21 @@
 #include "unsorted/144f39a00.h"
 #include "unsorted/145072460.h"
 
-void class_1464d7230::vf71(struct s_1401af510_1 *a2, void *a3)
+uint64_t class_1464d7230::vf71(struct s_1401af510_1 *a2, void *a3)
 {
     void *v1, *v6;
     struct s_143700e50_33 *v2;
     struct s_143700e50_34 *v3;
-    uint32_t v4, v7, v8, v9;
+    uint32_t v4, v7, v8;
     struct s_143700e50_35 *v5;
 
     class_146488ca0__vf71((struct class_146488ca0 *)this, a2, a3);
     v1 = (void *)sub_144f3a1d0(*(uint32_u *)(*(uint64_u *)a3 + 156));
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     if (a2->f0xb0_8 != 1) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (struct s_143700e50_33 *)sub_144f3a0a0(v1);
     if (v2 != NULL) {
@@ -51,12 +51,12 @@ void class_1464d7230::vf71(struct s_1401af510_1 *a2, void *a3)
         v6 = v5->f0x634_8 != 0 ? (void *)&g_1464ec064 : (void *)&g_1464ec060;
     }
     if (a2->f0xb0_8 == 0) {
-        v8 = this->f0x980_32;
+        v1 = (void *)(uint64_t)this->f0x980_32;
     } else {
-        v9 = *(uint32_u *)v6;
-        this->f0x980_32 = v9;
-        v8 = v9;
+        v8 = *(uint32_u *)v6;
+        this->f0x980_32 = v8;
+        v1 = (void *)(uint64_t)v8;
     }
-    a2->f0x78_32 = v8;
-    return;
+    a2->f0x78_32 = (uint32_t)(uint64_t)v1;
+    return (uint64_t)v1;
 }

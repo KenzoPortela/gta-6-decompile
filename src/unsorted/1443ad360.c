@@ -7,10 +7,10 @@
 
 struct s_1443ad360_0 *sub_1443ad360(struct s_1443ad360_0 *a1, struct s_1443ad360_1 *a2)
 {
-    void *v1, *v3, *v4, *v6, *v8;
+    void *v1, *v3, *v5, *v8, *v10;
     uint32_t v2;
-    uint64_t v5;
-    v256_t v7, v9;
+    uint64_t v4, v6, v7;
+    v256_t v9, v11;
 
     v1 = (void *)a1 + 32;
     a1->f0x10_64 = (uint64_t)v1;
@@ -20,29 +20,31 @@ struct s_1443ad360_0 *sub_1443ad360(struct s_1443ad360_0 *a1, struct s_1443ad360
         return a1;
     }
     v3 = (void *)a2->f0x10_64;
+    v4 = (uint64_t)v2 * 144;
     if (v2 >= 7) {
-        v4 = (void *)sub_144d9c140(16, ((uint64_t)v2 << 4) + ((uint64_t)v2 << 7));
-        if (v4 == NULL) {
-            v4 = v1;
+        v5 = (void *)sub_144d9c140(16, ((uint64_t)v2 << 4) + ((uint64_t)v2 << 7));
+        if (v5 == NULL) {
+            v5 = v1;
         }
-        a1->f0x10_64 = (uint64_t)v4;
+        a1->f0x10_64 = (uint64_t)v5;
         a1->f0x0_32 = v2;
-        v1 = v4;
+        v1 = v5;
     }
-    v5 = 0;
+    v6 = v4 + (uint64_t)v3;
+    v7 = 0;
     do {
-        v6 = v3 + v5;
-        v7 = *(v256_u *)v6;
-        v8 = v1 + v5;
-        *(v256_u *)(v8 + 32) = *(v256_u *)(v6 + 32);
-        *(v256_u *)v8 = v7;
-        v9 = *(v256_u *)(v6 + 96);
-        *(v256_u *)(v8 + 64) = *(v256_u *)(v6 + 64);
-        *(v256_u *)(v8 + 96) = v9;
-        *(uint16_u *)(v8 + 128) = *(uint16_u *)(v6 + 128);
-        *(uint8_t *)(v8 + 130) = *(uint8_t *)(v6 + 130);
-        v5 = v5 + 144;
-    } while ((uint64_t)v6 + 144 != (uint64_t)v2 * 144 + (uint64_t)v3);
+        v8 = v3 + v7;
+        v9 = *(v256_u *)v8;
+        v10 = v1 + v7;
+        *(v256_u *)(v10 + 32) = *(v256_u *)(v8 + 32);
+        *(v256_u *)v10 = v9;
+        v11 = *(v256_u *)(v8 + 96);
+        *(v256_u *)(v10 + 64) = *(v256_u *)(v8 + 64);
+        *(v256_u *)(v10 + 96) = v11;
+        *(uint16_u *)(v10 + 128) = *(uint16_u *)(v8 + 128);
+        *(uint8_t *)(v10 + 130) = *(uint8_t *)(v8 + 130);
+        v7 = v7 + 144;
+    } while ((uint64_t)v8 + 144 != v6);
     a1->f0x4_32 = v2;
     return a1;
 }

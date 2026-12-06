@@ -34,7 +34,10 @@ void sub_1458954b0(uint64_t a1, struct s_1458954b0_1 *a2)
     }
     v7 = *(ptr_u *)&g_14abb6918;
     v8 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)(v6 & 0x1ffff) << 2));
-    if ((~v8 & v7->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v6 & 0xfffe0000)) {
+    if ((~v8 & v7->f0x30_32) != 0) {
+        return;
+    }
+    if ((v8 & 0x7fe0000) != (v6 & 0xfffe0000)) {
         return;
     }
     if (v2 != NULL && v7->f0x0_64 != 0) {

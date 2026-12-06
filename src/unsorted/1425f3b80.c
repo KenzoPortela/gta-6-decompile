@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1425f3b80.h"
 
-uint128_t sub_1425f3b80(uint8_t a1, uint8_t a2, void *a3, void *a4)
+void sub_1425f3b80(uint8_t a1, uint8_t a2, void *a3, void *a4)
 {
     bool v1;
     uint32_t v2, v5;
@@ -31,5 +31,5 @@ uint128_t sub_1425f3b80(uint8_t a1, uint8_t a2, void *a3, void *a4)
     v8 = v_shuffle32x4(v_shuffle32x4(v3, v4, 0, 4, -1, -1), 0x3f800000, 0, 1, 5, 4);
     *(uint64_u *)a3 = v_fmuladd32x4(v7, 0, v_fmuladd32x4(v6, 0, v8));
     *(uint64_u *)a4 = v_fmuladd32x4(v7, 0x3f80000000000000, v_fmuladd32x4(v6, 0x3f800000, v8));
-    return v7;
+    return;
 }

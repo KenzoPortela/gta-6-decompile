@@ -67,14 +67,14 @@ void sub_145211e10(struct s_145211e10_0 *a1)
     return;
 }
 
-void class_1461dde10__vf8(struct class_1461dde10 *self)
+uint64_t class_1461dde10__vf8(struct class_1461dde10 *self)
 {
     struct s_1409519a0_0 *v1;
 
     v1 = (struct s_1409519a0_0 *)sub_144da31b0((void *)self + 40);
     if (v1 != NULL) {
-        sub_1409519a0(v1, 1, 0x7585d45d);
+        v1 = (struct s_1409519a0_0 *)sub_1409519a0(v1, 1, 0x7585d45d);
     }
     self->f0x65_8 = 0;
-    return;
+    return (uint64_t)v1;
 }

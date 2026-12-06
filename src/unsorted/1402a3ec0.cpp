@@ -3,13 +3,13 @@
 #include "unsorted/1402a3ec0.h"
 #include "unsorted/1402297e0.h"
 
-void class_14667eec0::vf17()
+uint64_t class_14667eec0::vf17()
 {
-    void *v1;
+    struct class_14667f0c0 *v1;
 
-    v1 = (void *)this->f0x130_64;
+    v1 = (struct class_14667f0c0 *)this->f0x130_64;
     if (v1 == NULL) {
-        return;
+        return 1;
     }
-    VCALL(v1, 11)(v1); return;
+    return v1->vt->vf11__purecall(v1);
 }

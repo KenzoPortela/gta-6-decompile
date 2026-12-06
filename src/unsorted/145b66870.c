@@ -222,6 +222,6 @@ int32_t sub_145b66870(struct s_140872980_1 *a1, uint8_t a2, void *a3)
     v4 = *(uint32_u *)a3;
     *(uint32_u *)&g_1469ece7c = v3 <= v2 ? v2 : v3;
     v1->f0x28_32 = v4;
-    sub_140ddc770();
+    sub_140ddc770(__noarg);
     return (uint32_t)v2 | 0x80000000;
 }

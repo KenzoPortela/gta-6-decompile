@@ -22,10 +22,10 @@ _Static_assert(sizeof(struct class_14620ce20_vtbl) == 1152, "");
 #define FD_FIELDS_class_14620ce20 FD_FIELDS_class_14620ae90
 struct class_14620ce20 { union { struct class_14620ce20_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14620ce20 
 #ifdef __cplusplus
-int32_t vf86(struct s_140001440_32 *a2); struct class_14620ce20 * ctor(uint64_t a2, float a3, void *a4); uint64_t vf57(); void * vf59(void *a2); void vf140();
+int32_t vf86(struct s_140001440_32 *a2); struct class_14620ce20 * ctor(uint64_t a2, float a3, void *a4); struct class_14620ce20 * vf140(); uint64_t vf57(); void * vf59(void *a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14620ce20) == 1040, "");
+_Static_assert(sizeof(struct class_14620ce20) == 1640, "");
 
 struct class_14620ce20;
 struct s_141fa0080_2;

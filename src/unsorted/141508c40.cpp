@@ -21,7 +21,7 @@ struct class_146247250 *class_146247250::vf1()
     v3 = this->f0xb8_32;
     v4 = this->f0xbc_32;
     if (v3 != 0x1ffff) {
-        v5 = ((struct s_140002320_36 *)(*(ptr_u *)&g_14abb6918));
+        v5 = *(ptr_u *)&g_14abb6918;
         v6 = v3 & 0x1ffff;
         v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
         if ((~v7 & v5->f0x30_32) == 0 && (v7 & 0x7fe0000) == (v3 & 0xfffe0000)) {

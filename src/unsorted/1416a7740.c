@@ -5,16 +5,17 @@
 
 void sub_1416a7740(void *a1, uint16_t a2)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a2 != 0) {
-        v1 = 0;
+        v1 = (uint32_t)a2 << 5;
+        v2 = 0;
         do {
-            v2 = (uint64_t)a1 + v1 + 24;
-            sub_1416a7780(*(uint32_u *)v2);
-            *(uint32_u *)v2 = 0;
-            v1 = v1 + 32;
-        } while ((uint32_t)a2 << 5 != v1);
+            v3 = (uint64_t)a1 + v2 + 24;
+            sub_1416a7780(*(uint32_u *)v3);
+            *(uint32_u *)v3 = 0;
+            v2 = v2 + 32;
+        } while (v1 != v2);
     }
     return;
 }

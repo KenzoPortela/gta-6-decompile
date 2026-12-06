@@ -18,7 +18,7 @@ void class_1465b1380::vf11()
         return;
     }
     v1 = (void *)this->f0x20_64;
-    if ((uint8_t)VCALL(v1, 1)(v1, 0x2f96ebcd)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x2f96ebcd)   == 0) {
         return;
     }
     v2 = (void *)this->f0x20_64;

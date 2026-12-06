@@ -48,7 +48,7 @@ struct s_14515bc70_0;
 struct s_14515bc70_1;
 
 void *sub_14515ba70(struct s_14515ba70_0 *a1, uint32_t a2);
-int32_t sub_14515bc60(void *a1, uint32_t a2, struct class_14663fbb0 *a3);
+void sub_14515bc60(void *a1, uint32_t a2, struct class_14663fbb0 *a3);
 void *sub_14515bc70(struct s_14515bc70_0 *a1, struct s_14515bc70_1 *a2, uint32_t a3);
 void *sub_14515bd50(void *a1, uint32_t a2);
 

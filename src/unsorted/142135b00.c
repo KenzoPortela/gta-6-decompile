@@ -15,7 +15,7 @@ void sub_142135b00(struct s_142135b00_0 *a1)
     uint32_t v2, v7;
     struct s_142135b00_32 *v3;
     int8_t v4;
-    uint128_t v5, v6, v8, v13, v14;
+    uint128_t v5, v6, v8, v13, v14, v15;
     uint8_t v9;
     float v10, v11, v12;
     uint64_t local_50;
@@ -45,13 +45,14 @@ void sub_142135b00(struct s_142135b00_0 *a1)
             v11 = as_f32(rsqrtss(as_u32(v10)));
             a1->f0x99_8 = v9 | 0x80;
             v12 = v11 * -0.5f * f32_fma(v11, v10 * v11, -3.0f);
+            v13 = insert128(v5, as_u32(v12 * as_f32((uint32_t)v5)), 0, 32);
             if (v10 > 0.0f) {
-                v13 = insert128(v5, as_u32(v12 * as_f32((uint32_t)v6)), 0, 32);
+                v14 = insert128(v5, as_u32(v12 * as_f32((uint32_t)v6)), 0, 32);
             } else {
-                v13 = 0;
+                v14 = 0;
             }
-            v14 = (uint128_t)(uint32_t)-(int32_t)(0.0f < v10) & insert128(v5, as_u32(v12 * as_f32((uint32_t)v5)), 0, 32);
-            v2 = (uint32_t)as_u128(atan2f(v14 ^ u128(0x8000000080000000, 0x8000000080000000), v13));
+            v15 = (uint128_t)(uint32_t)-(int32_t)(0.0f < v10) & v13;
+            v2 = (uint32_t)as_u128(atan2f(v15 ^ u128(0x8000000080000000, 0x8000000080000000), v14));
             a1->f0x90_32 = v2;
             return;
         }

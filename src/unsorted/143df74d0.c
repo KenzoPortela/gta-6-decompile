@@ -1,20 +1,23 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143df74d0.h"
-#include "unsorted/140003ab0.h"
-#include "unsorted/140007210.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1401175d0.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1407c5f70.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/14157b7b0.h"
 
-void sub_143df74d0(struct s_143df74d0_0 *a1)
+struct s_140aeb590_16 *sub_143df74d0(struct s_143df74d0_0 *a1)
 {
-    a1->f0x8_64 = sub_140aeb590(0, 32, &g_14abc3cb0);
-    return;
+    struct s_140aeb590_16 *v1;
+
+    v1 = (struct s_140aeb590_16 *)sub_140aeb590(0, 32, &g_14abc3cb0);
+    a1->f0x8_64 = (uint64_t)v1;
+    return v1;
 }
 
-void sub_143df7500(void *a1)
+struct s_140aeb590_16 *sub_143df7500(void *a1)
 {
     uint64_t v1, v4, v5, v6, v7;
     struct s_143df7500_32 *v2, *v3;
@@ -48,6 +51,5 @@ void sub_143df7500(void *a1)
             v2 = (struct s_143df7500_32 *)local_8;
         }
     }
-    sub_143df74d0((void *)v2 + 8);
-    return;
+    return (struct s_140aeb590_16 *)sub_143df74d0((void *)v2 + 8);
 }

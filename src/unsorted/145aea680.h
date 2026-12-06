@@ -9,20 +9,21 @@ extern "C" {
 #define s_145aea8d0_1 s_1400016d0_33
 #define s_145aeaa00_1 s_1400016d0_33
 #define s_145aeaba0_0 s_1400016d0_33
-#define s_145aeaa00_0 s_1401774e0_36
-#define s_145aeaa00_32 s_1401774e0_36
 #define s_145aea870_32 s_14025f410_34
 #define s_145aea870_33 s_1400778c0_32
 #define s_145aea8d0_32 s_140001550_32
 #define s_145aea8d0_33 s_1402f34d0_38
 #define s_145aea8d0_34 s_140003a10_33
 #define s_145aea8d0_36 s_140647330_36
-#define s_145aea8d0_37 s_14047a810_33
+#define s_145aea8d0_37 s_14047a810_16
 #define s_145aea8d0_38 s_140003a10_33
 #define s_145aea9f0_0 s_140004850_16
+#define s_145aeaba0_32 s_140032520_53
 
+#define s_145aeaa00_0 class_1463ca1c0
+#define s_145aeaa00_32 class_1463ca1c0
 #define s_145aea8d0_35 class_1463e5de0
-#define s_145aeaba0_32 class_1463e5de0
+#define s_145aeaba0_16 class_1463e5de0
 #define s_145aea7e0_0 class_1466adfa0
 
 struct class_1466adfa0;

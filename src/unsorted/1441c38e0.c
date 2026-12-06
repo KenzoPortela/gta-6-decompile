@@ -7,15 +7,15 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/1457a9730.h"
 
-void sub_1441c38e0(void)
+void *sub_1441c38e0(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(48);
+    v1 = (void *)sub_144d9c160(48, 8);
     if (v1 != NULL) {
         sub_1441c3960(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1441c3910(uint64_t a1, void *a2)

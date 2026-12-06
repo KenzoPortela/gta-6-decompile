@@ -2,17 +2,17 @@
 #include "imports.h"
 #include "unsorted/1445af630.h"
 #include "unsorted/1407d4d30.h"
-#include "unsorted/144596410.h"
+#include "unsorted/1445af610.h"
 
-void class_146638ef0::vf8(struct s_1407d6e00_0 *a2)
+int32_t class_146638ef0::vf8(struct s_1407d6e00_0 *a2)
 {
     struct s_1445af630_32 *v1, *v2, *v3, *v9;
-    uint32_t v4, v7, v8, v10, v13, v14;
+    uint32_t v4, v7, v8, v10, v13, v14, v15;
     uint64_t v5, v11;
     void *v6, *v12;
 
     v1 = (struct s_1445af630_32 *)a2->f0x418_64;
-    v2 = ((struct s_1407d4d30_32 *)(((char *)((void *)a2)) + 80));
+    v2 = (void *)a2 + 80;
     v3 = v1 == NULL ? v2 : v1;
     v3->f0x29_8 = 0;
     v4 = v3->f0x4c_32;
@@ -24,8 +24,8 @@ void class_146638ef0::vf8(struct s_1407d6e00_0 *a2)
         v1 = (struct s_1445af630_32 *)a2->f0x418_64;
     }
     v6 = (void *)v3->f0x60_64;
-    v7 = *(uint8_t *)(((char *)(v6)) + (uint32_t)v5);
-    v8 = *(uint8_t *)(((char *)(v6)) + (uint32_t)(v5 + 1));
+    v7 = *(uint8_t *)(v6 + (uint32_t)v5);
+    v8 = *(uint8_t *)(v6 + (uint32_t)(v5 + 1));
     v3->f0x4c_32 = (uint32_t)v5 + 2;
     v9 = v1 != NULL ? v1 : v2;
     this->f0x10_16 = (v8 << 8) | v7;
@@ -38,9 +38,10 @@ void class_146638ef0::vf8(struct s_1407d6e00_0 *a2)
         v11 = v9->f0x4c_32;
     }
     v12 = (void *)v9->f0x60_64;
-    v13 = *(uint8_t *)(((char *)(v12)) + (uint32_t)v11);
-    v14 = *(uint8_t *)(((char *)(v12)) + (uint32_t)(v11 + 1));
-    v9->f0x4c_32 = (uint32_t)v11 + 2;
-    this->f0x8_16 = (v14 << 8) | v13;
-    return;
+    v13 = (uint32_t)v11 + 2;
+    v14 = *(uint8_t *)(v12 + (uint32_t)v11);
+    v15 = *(uint8_t *)(v12 + (uint32_t)(v11 + 1));
+    v9->f0x4c_32 = v13;
+    this->f0x8_16 = (v15 << 8) | v14;
+    return v13;
 }

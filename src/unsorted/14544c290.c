@@ -65,9 +65,9 @@ void sub_14544c290(struct class_14633bd80 *a1)
 
 void sub_14544c3d0(struct s_14544c3d0_0 *a1)
 {
-    void *v1, *v4, *v5;
+    void *v1, *v5, *v6;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     if (a1->f0x0_32 == 0) {
         return;
@@ -75,15 +75,16 @@ void sub_14544c3d0(struct s_14544c3d0_0 *a1)
     v1 = (void *)a1->f0x18_64;
     v2 = a1->f0x14_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 4;
+        v4 = 0;
         do {
-            v4 = v1 + v3;
-            if (*(uint8_t *)(v4 + 10) == 0) {
-                v5 = *(ptr_u *)v4;
-                VCALL(v5, 2)(v5);
+            v5 = v1 + v4;
+            if (*(uint8_t *)(v5 + 10) == 0) {
+                v6 = *(ptr_u *)v5;
+                VCALL(v6, 2)(v6);
             }
-            v3 = v3 + 16;
-        } while ((uint64_t)v2 << 4 != v3);
+            v4 = v4 + 16;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x18_64;
     }
     a1->f0x0_32 = 0;

@@ -63,7 +63,7 @@ struct s_140fc2ce0_0;
 
 void sub_140fc2cd0(struct s_140fc2ce0_0 *a1, uint32_t a2);
 void sub_140fc2ce0(struct s_140fc2ce0_0 *a1, uint32_t a2);
-void sub_140fc2d80(struct class_1465cf020 *a1);
+uint64_t sub_140fc2d80(struct class_1465cf020 *a1);
 
 #ifdef __cplusplus
 }

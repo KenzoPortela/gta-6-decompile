@@ -111,8 +111,7 @@ int8_t sub_144834530(struct s_144834530_0 *a1)
         }
     }
     v23 = *(ptr_u *)(*(uint64_u *)&local_7004[12] + 120);
-    v24 = v23->f0x0_32;
-    v23->f0x0_32 = v24 - 1;
+    v24 = atomic_add32((uint64_t)v23, 0xffffffff);
     if (v24 == 0x80000001) {
         SetEvent(v23->f0x8_64);
     }

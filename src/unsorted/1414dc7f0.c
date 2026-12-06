@@ -5,7 +5,7 @@
 #include "unsorted/14084e5a0.h"
 #include "unsorted/1414dc8d0.h"
 
-uint64_t sub_1414dc7f0(void *a1, void *a2, void *a3, void *a4)
+void *sub_1414dc7f0(void *a1, void *a2, void *a3, void *a4)
 {
     uint128_t v1, v2;
     uint128_t local_48;
@@ -19,7 +19,7 @@ uint64_t sub_1414dc7f0(void *a1, void *a2, void *a3, void *a4)
     v2 = *(uint128_t *)a2;
     local_48 = *(uint128_t *)a3;
     local_38 = v2;
-    return sub_1414dc850(a1, &local_38, &local_48, &local_28, &local_18);
+    return (void *)sub_1414dc850(a1, &local_38, &local_48, &local_28, &local_18);
 }
 
 void *sub_1414dc850(void *a1, struct s_1414dc850_1 *a2, void *a3, void *a4, uint64_t a5)

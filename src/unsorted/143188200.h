@@ -94,7 +94,7 @@ struct s_1408658b0_1;
 
 extern uint8_t g_149aaf100;
 
-void sub_143188200(struct s_143188200_0 *a1, struct s_143188200_1 *a2);
+uint64_t sub_143188200(struct s_143188200_0 *a1, struct s_143188200_1 *a2);
 
 #ifdef __cplusplus
 }

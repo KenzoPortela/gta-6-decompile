@@ -5,18 +5,18 @@
 #include "unsorted/143b63360.h"
 #include "unsorted/144f924c0.h"
 
-void sub_1413c9aa0(struct s_1413c9aa0_0 *a1)
+struct s_1413c9ad0_0 *sub_1413c9aa0(struct s_1413c9aa0_0 *a1)
 {
     struct s_1413c9ad0_0 *v1;
 
     v1 = (struct s_1413c9ad0_0 *)sub_144f93d60(a1->f0x24_32, a1->f0x28_64, 119);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_1413c9ad0(v1); return;
+    return sub_1413c9ad0(v1);
 }
 
-void sub_1413c9ad0(struct s_1413c9ad0_0 *a1)
+uint64_t sub_1413c9ad0(struct s_1413c9ad0_0 *a1)
 {
     uint64_t v1;
     uint32_t v2;
@@ -30,5 +30,5 @@ void sub_1413c9ad0(struct s_1413c9ad0_0 *a1)
         }
         a1->f0x18_64 = v1;
     }
-    return;
+    return v1;
 }

@@ -73,11 +73,11 @@ extern uint64_t g_14a9228b0;
 extern uint32_t g_14a9228b8;
 extern uint64_t g_14a9228c8;
 
-void sub_1401614a0(struct s_1401614a0_0 *a1, uint32_t a2, struct s_1401614a0_2 *a3);
-void sub_1401616a0(struct s_142e6a960_0 *a1);
+uint64_t sub_1401614a0(struct s_1401614a0_0 *a1, uint32_t a2, struct s_1401614a0_2 *a3);
+void sub_1401616a0(struct s_142e6a960_0 *a1, uint64_t a2);
 void sub_1401616b0(struct s_1401616b0_0 *a1);
 void sub_1401616d0(struct s_1401616d0_0 *a1);
-void sub_1401617b0(struct s_1401617b0_0 *a1, uint32_t a2, void *a3);
+uint64_t sub_1401617b0(struct s_1401617b0_0 *a1, uint32_t a2, void *a3);
 void sub_140161950(struct s_140161950_0 *a1);
 void sub_1401619a0(struct s_142e6a960_0 *a1);
 

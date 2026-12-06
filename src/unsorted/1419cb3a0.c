@@ -84,11 +84,13 @@ void sub_1419cb490(struct class_146663950 *a1)
     uint32_t v1;
 
     v1 = (int32_t)(a1->f0xd0_32 << 7) >> 25;
-    if (v1 > 57 || !(((uint64_t)0x200000000010080 >> ((uint64_t)v1 & 0x3f)) & 1)) {
-        sub_1419cb690(a1);
-        sub_1419cb800(a1); return;
+    if (v1 <= 57) {
+        if (((uint64_t)0x200000000010080 >> ((uint64_t)v1 & 0x3f)) & 1) {
+            return;
+        }
     }
-    return;
+    sub_1419cb690(a1);
+    sub_1419cb800(a1); return;
 }
 
 int8_t sub_1419cb4e0(uint32_t a1)
@@ -200,7 +202,10 @@ void sub_1419cb690(struct class_146663950 *a1)
         v6 = *(ptr_u *)&g_14abb6918;
         v7 = v5 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-        if ((~v8 & v6->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v5 & 0xfffe0000)) {
+        if ((~v8 & v6->f0x30_32) != 0) {
+            return;
+        }
+        if ((v8 & 0x7fe0000) != (v5 & 0xfffe0000)) {
             return;
         }
         v9 = (void *)v6->f0x0_64;

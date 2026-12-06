@@ -4,7 +4,7 @@
 #include "unsorted/140032130.h"
 #include "unsorted/140040120.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/14014bac0.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/140b7b6b0.h"
 #include "unsorted/141c02f00.h"
@@ -15,7 +15,7 @@
 struct s_1429dd970_0 *sub_1429dd970(struct s_1429dd970_0 *a1, struct s_1429dd970_1 *a2, struct s_1429dd970_2 *a3)
 {
     void *v1;
-    struct s_141c03350_0 *v2;
+    struct s_140aeb590_16 *v2;
     uint32_t v3;
     uint64_t v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v18;
     struct s_1429dd970_32 *v17;
@@ -28,7 +28,7 @@ struct s_1429dd970_0 *sub_1429dd970(struct s_1429dd970_0 *a1, struct s_1429dd970
     uint64_t local_30;
 
     v1 = (void *)a3->f0x0_64;
-    v2 = (struct s_141c03350_0 *)sub_140aeb590(a3->f0x8_16, 0, a2->f0x0_64);
+    v2 = (struct s_140aeb590_16 *)sub_140aeb590(a3->f0x8_16, 0, a2->f0x0_64);
     if (v2 == NULL) {
         v3 = 0xffffffff;
     } else {
@@ -43,7 +43,7 @@ struct s_1429dd970_0 *sub_1429dd970(struct s_1429dd970_0 *a1, struct s_1429dd970
         if (((v6 > 0xffffff) | ((uint64_t)&local_70 < v5)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v6 >> 9)) = 1;
             v4 = *(uint64_u *)&g_14abce178;
-            v2 = (struct s_141c03350_0 *)local_70;
+            v2 = (struct s_140aeb590_16 *)local_70;
         }
     }
     local_78 = (uint64_t)v2;

@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/140283d30.h"
 
-void class_14663e450::vf11(uint8_t a2)
+struct s_140283d30_16 *class_14663e450::vf11(uint8_t a2)
 {
-    uint64_t v1;
+    struct s_140283d30_16 *v1;
 
-    v1 = *(uint64_u *)(this->f0x80_64 + 32) + 228;
-    *(uint8_t *)v1 = *(uint8_t *)v1 + ((a2 - 1) | 1);
-    return;
+    v1 = ((struct s_140283d30_16 *)(*(ptr_u *)(this->f0x80_64 + 32)));
+    v1->f0xe4_8 = v1->f0xe4_8 + ((a2 - 1) | 1);
+    return v1;
 }

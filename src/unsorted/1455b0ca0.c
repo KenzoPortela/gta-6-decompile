@@ -10,6 +10,7 @@ int32_t sub_1455b0ca0(struct s_1455b0ca0_0 *a1)
     uint64_t v5;
     uint32_t v6;
     uint128_t v8, v9;
+    bool v10;
 
     v1 = as_f32(a1->f0x4_32);
     v2 = a1->f0x8_f32;
@@ -25,7 +26,8 @@ int32_t sub_1455b0ca0(struct s_1455b0ca0_0 *a1)
             v8 = *(uint128_u *)v4;
             v9 = v_shuffle32x4(v8, v8, 1, 1, 3, 3);
             if (!(v2 > v7)) {
-                if (f32_lessgreater(v7, v2) || f32_unordered(v7, v2) || !(v1 > as_f32((uint32_t)v9))) goto continue_b7;
+                v10 = f32_unordered(v7, v2);
+                if (f32_lessgreater(v7, v2) || v10 || !(v1 > as_f32((uint32_t)v9))) goto continue_b7;
             }
             v2 = v7;
             v1 = as_f32((uint32_t)v9);

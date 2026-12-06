@@ -88,6 +88,7 @@ struct s_140025f40_2;
 struct s_140025f40_2;
 struct s_144547f80_0;
 
+extern const uint8_t g_146768f98[];
 extern uint8_t g_149e2feec;
 extern uint8_t g_149e2fefc;
 
@@ -95,7 +96,7 @@ void sub_144546f50(struct class_14662bf00 *a1, struct s_144546f50_1 *a2);
 void sub_144547030(struct class_14662bf00 *a1, struct s_144547030_1 *a2, uint32_t a3);
 void sub_144547490(struct class_14662bf00 *a1, struct s_144547490_1 *a2);
 int32_t sub_144547cd0(struct s_144547cd0_0 *a1);
-float sub_144547d70(struct s_144547d70_0 *a1, struct s_144547d70_1 *a2, struct s_144547d70_2 *a3);
+void sub_144547d70(struct s_144547d70_0 *a1, struct s_144547d70_1 *a2, struct s_144547d70_2 *a3);
 float sub_144547dc0(uint128_t a1, uint128_t a2, uint128_t a3);
 float sub_144547de0(struct class_14662bf00 *a1, void *a2);
 int32_t sub_144547f80(struct s_144547f80_0 *a1);

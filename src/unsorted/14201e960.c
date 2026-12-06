@@ -60,7 +60,7 @@ void sub_14201e960(struct s_14201e960_0 *a1, uint8_t a2)
             local_80a8 = *(uint128_t *)local_80b8;
             v9 = (void *)a1->f0x18_64;
             if (v9 == NULL) goto continue_b16;
-            if ((uint8_t)VCALL(v9, 8)(v9, &local_80a8)   == 0) goto continue_b16;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 8))(v9, &local_80a8)   == 0) goto continue_b16;
             v10 = *(uint32_u *)local_80b8;
             local_8098 = *(uint64_u *)&local_80b8[4];
             if ((uint8_t)sub_144e3bf50(v10, &local_8098, 1.0f) == 0) {
@@ -80,7 +80,7 @@ void sub_14201e960(struct s_14201e960_0 *a1, uint8_t a2)
             local_80a8 = *(uint128_t *)local_80b8;
             v13 = (void *)a1->f0x18_64;
             if (v13 == NULL) goto continue_b7;
-            if ((uint8_t)VCALL(v13, 8)(v13, &local_80a8)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 8))(v13, &local_80a8)   != 0) {
                 v7 = v7 | (uint8_t)sub_144f61840(v12, 0, (__clobbered_r8 & 0xffffffffffffff00) | 1, 0);
             }
         continue_b7:

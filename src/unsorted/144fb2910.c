@@ -11,13 +11,13 @@
 
 void sub_144fb2910(uint64_t a1)
 {
-    uint64_t v1, v13, v16;
+    uint64_t v1, v13, v16, v17;
     uint32_t v2;
     struct s_1404b8950_0 *v3;
-    void *v4, *v11, *v12, *v15;
+    void *v4, *v8, *v11, *v12, *v15;
     struct s_144fb2910_32 *v5;
     uint16_t v6, v9, v10, v14;
-    struct s_144fb2910_33 *v7, *v8;
+    struct s_144fb2910_33 *v7;
     uint32_t local_44;
 
     v1 = a1 & 0xfffffffffffffff0;
@@ -35,14 +35,14 @@ void sub_144fb2910(uint64_t a1)
                 return;
             }
             v7 = *(ptr_u *)&g_1492de6d0;
-            v8 = v7;
+            v8 = (void *)v7 + (uint64_t)v6 * 24;
             for (;;) {
                 local_44 = 0x1d632ba1;
-                v9 = v8->f0x10_16;
+                v9 = v7->f0x10_16;
                 if (v9 == 0) goto continue_144fb29ce;
                 v10 = v5->f0x300_16;
                 v11 = (void *)v5->f0x2f8_64;
-                v12 = (void *)v8->f0x8_64;
+                v12 = (void *)v7->f0x8_64;
                 v13 = (uint32_t)v9 << 3;
                 do {
                     if ((uint8_t)sub_14010b190(v11, v10, *(uint32_u *)v12) != 0) {
@@ -53,9 +53,9 @@ void sub_144fb2910(uint64_t a1)
                     v13 = v13 - 8;
                 } while (v13 != 0);
             continue_144fb29ce:
-                sub_1404b8950(v3, v8->f0x0_32, &local_44, 0x8000);
-                v8 = (void *)v8 + 24;
-                if ((uint64_t)v8 == (uint64_t)v7 + (uint64_t)v6 * 24) {
+                sub_1404b8950(v3, v7->f0x0_32, &local_44, 0x8000);
+                v7 = (void *)v7 + 24;
+                if (v7 == v8) {
                     return;
                 }
             }
@@ -64,11 +64,12 @@ void sub_144fb2910(uint64_t a1)
     v14 = *(uint16_u *)&g_1492de6d8;
     if (v14 != 0) {
         v15 = *(ptr_u *)&g_1492de6d0;
-        v16 = 0;
+        v16 = (uint64_t)((uint32_t)v14 << 3) * 3;
+        v17 = 0;
         do {
-            sub_1404b8950(v3, *(uint32_u *)(v15 + v16), &g_1466e2508, 0x8000);
-            v16 = v16 + 24;
-        } while ((uint64_t)((uint32_t)v14 << 3) * 3 != v16);
+            sub_1404b8950(v3, *(uint32_u *)(v15 + v17), &g_1466e2508, 0x8000);
+            v17 = v17 + 24;
+        } while (v16 != v17);
     }
     return;
 }

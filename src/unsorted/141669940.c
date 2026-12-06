@@ -7,7 +7,6 @@
 #include "unsorted/14002eb40.h"
 #include "unsorted/1400955c0.h"
 #include "unsorted/1400c8190.h"
-#include "unsorted/140115100.h"
 #include "unsorted/14014ede0.h"
 #include "unsorted/1401936f0.h"
 #include "unsorted/1401f6780.h"
@@ -54,7 +53,7 @@ void sub_141669940(struct s_141669940_0 *a1, struct s_141669940_1 *a2)
         if (v5 > 0.0f) {
             v6 = *(uint32_u *)(sub_144da3240(a1->f0x40_64) + 156);
             if (sub_144d9f7c0(v6) != 0) {
-                ((uint128_t (*)(FD_ANYARGS))sub_1452f0250)(__noarg, __noarg, 1,   &v7);
+                sub_1452f0250(__noarg, __noarg, 1,   &v7);
                 if (v5 > as_f32((uint32_t)v7)) {
                     return;
                 }

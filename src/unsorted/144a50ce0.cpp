@@ -21,7 +21,7 @@ int32_t class_1466cbc60::vf106()
     }
     v3 = (struct class_1463cbb20 *)this->f0x160_64;
     if (v3 != NULL) {
-        if ((uint8_t)v3->vt->vf3(v3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))v3->vt->vf3)(v3)   != 0) {
             v4 = (struct class_1463cbb20 *)this->f0x160_64;
             if (((uint32_t)v4->f0x10_16 & 0xfffb) != 0 || (v4->f0x804_8 & 0x40) != 0) {
                 return v1;

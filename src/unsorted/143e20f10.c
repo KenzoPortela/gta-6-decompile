@@ -13,28 +13,20 @@
 #include "unsorted/1455c6c80.h"
 #include "unsorted/145dbee60.h"
 
-uint64_t sub_143e20f10(void *a1, uint64_t a2)
+void sub_143e20f10(void *a1, uint64_t a2)
 {
-    uint64_t v1, v3, v4, v5;
-    uint8_t v2, v6;
+    uint64_t v1, v2, v3;
 
     *(uint64_u *)a1 = a2;
     v1 = *(uint64_u *)&g_14abce178;
-    v2 = v1 <= a2;
-    if (((v1 + 0x1fffff >= a2) & v2) != 1) {
-        v3 = (v1 & 0xffffffffffffff00) | v2;
-    } else {
-        v4 = *(uint64_u *)&g_14abce1e8;
-        v5 = (uint64_t)a1 - v4;
-        v6 = (uint64_t)a1 < v4;
-        if (((v5 > 0xffffff) | v6) != 0) {
-            v3 = (v1 & 0xffffffffffffff00) | v6;
-        } else {
-            v3 = *(uint64_u *)&g_14abce1f8;
-            *(uint8_t *)(v3 + (v5 >> 9)) = 1;
+    if (((v1 + 0x1fffff >= a2) & (v1 <= a2)) == 1) {
+        v2 = *(uint64_u *)&g_14abce1e8;
+        v3 = (uint64_t)a1 - v2;
+        if (((v3 > 0xffffff) | ((uint64_t)a1 < v2)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v3 >> 9)) = 1;
         }
     }
-    return v3;
+    return;
 }
 
 void sub_143e20f60(struct s_143e20f60_0 *a1)

@@ -26,7 +26,7 @@ int32_t class_14650b480::vf5(struct s_140086830_43 *a2)
     uint8_t local_148[11];
     uint8_t local_138[258];
 
-    v1 = (struct s_14379b900_32 *)sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8);
+    v1 = (struct s_14379b900_32 *)sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
     v2 = (rbx & 0xffffffffffffff00) | 2;
     if (v1 == NULL) {
         return v2;
@@ -35,18 +35,18 @@ int32_t class_14650b480::vf5(struct s_140086830_43 *a2)
     if (v3 == NULL) {
         return v2;
     }
-    v4 = ((char *)((void *)v3)) + 288;
-    if ((uint32_t)sub_144e92640(((struct s_1404e0980_0 *)(v4)), 132) == -1) {
-        if ((uint32_t)sub_144e92640(((struct s_1404e0980_0 *)(v4)), 133) == -1) {
+    v4 = (void *)v3 + 288;
+    if ((uint32_t)sub_144e92640(v4, 132) == -1) {
+        if ((uint32_t)sub_144e92640(v4, 133) == -1) {
             return v2;
         }
         *(uint32_u *)&local_148[7] = 0;
         *(uint64_u *)local_148 = 0;
-        v5 = sub_14466ede0(v3, ((struct s_14001b020_1 *)(local_148)), local_14c);
+        v5 = sub_14466ede0(v3, local_148, local_14c);
     } else {
         *(uint32_u *)&local_148[7] = 0;
         *(uint64_u *)local_148 = 0;
-        v5 = sub_140330c10(v3, ((struct s_14001b020_1 *)(local_148)), local_14c);
+        v5 = sub_140330c10(v3, local_148, local_14c);
     }
     if ((uint8_t)v5 == 0) {
         return v2;
@@ -69,8 +69,8 @@ int32_t class_14650b480::vf5(struct s_140086830_43 *a2)
         *(v256_u *)&local_138[216] = v256(0, 0, 0, 0);
         *(v256_u *)&local_138[226] = v256(0, 0, 0, 0);
         sub_144ed0120(local_138, 0, v1);
-        sub_144ed0120(local_138, 1, sub_140a22e50(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8));
-        sub_142e8ba40(this->f0x14_32, ((struct s_1400704c0_1 *)(local_138)), &local_150);
+        sub_144ed0120(local_138, 1, sub_140a22e50(*(uint64_u *)a2->f0x0_64, a2->f0x8_8));
+        sub_142e8ba40(this->f0x14_32, local_138, &local_150);
         v7 = as_f32(local_150);
     }
     if (*(float_u *)&local_148[4] >= v7) {

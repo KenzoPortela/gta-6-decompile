@@ -10,7 +10,7 @@ void sub_145edd9f0(struct s_145edd9f0_0 *a1)
 {
     uint32_t v1;
     struct s_144e510e0_0 *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     a1->f0xc28_64 = 48;
     a1->f0xa98_64 = 48;
@@ -22,9 +22,10 @@ void sub_145edd9f0(struct s_145edd9f0_0 *a1)
         for (;;) {
             sub_144e710b0(v2);
             sub_144e510e0(v2);
-            if (v3 == 48) break;
             v2 = (void *)v2 + 48;
-            v3 = v3 - 48;
+            v4 = v3 - 48;
+            if (v3 == 48) break;
+            v3 = v4;
         }
     }
     a1->f0x0_64 = 48;

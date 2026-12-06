@@ -6,7 +6,7 @@
 #include "unsorted/1408e0b80.h"
 #include "unsorted/14194ede0.h"
 
-int8_t sub_1419fe440(struct s_1419fe440_0 *a1)
+void sub_1419fe440(struct s_1419fe440_0 *a1)
 {
     uint64_t rax;
     void *v1, *v4, *v10;
@@ -16,14 +16,14 @@ int8_t sub_1419fe440(struct s_1419fe440_0 *a1)
     uint128_t v6, v7, v11, v13, v14, v15, v16, v17, v18, v19;
     struct s_1419fe440_34 *v12;
     uint32_t v20;
-    uint8_t v21, v22, v23;
+    uint8_t v21, v22;
     uint8_t local_48[64];
 
     a1->f0x864_32 = 0;
     if (a1->f0xaec_32 != 0) {
         v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
         if (v1 != NULL) {
-            ((uint64_t (*)(FD_ANYARGS))sub_14194ede0)(v1, 21, 0, 0,   &rax);
+            sub_14194ede0(v1, 21, 0, 0,   &rax);
         }
         a1->f0xaec_32 = 0;
     }
@@ -64,7 +64,7 @@ int8_t sub_1419fe440(struct s_1419fe440_0 *a1)
                 *(uint128_t *)&local_48[48] = v17;
                 v8 = (uint64_t)local_48;
             }
-            ((void (*)(FD_ANYARGS))sub_1419fe600)(a1, v8,   &rax);
+            sub_1419fe600(a1, v8,   &rax);
         }
     }
     v20 = a1->f0x58_32;
@@ -73,15 +73,14 @@ int8_t sub_1419fe440(struct s_1419fe440_0 *a1)
         v21 = 2;
     } else {
         v22 = a1->f0x60_8;
-        v21 = v22;
         a1->f0x58_32 = v20 & *(uint32_u *)&g_1499a8120;
         if (v22 == 0) {
-            return v21;
+            return;
         }
+        v21 = v22;
     }
-    v23 = v21 - 1;
-    a1->f0x60_8 = v23;
-    return v23;
+    a1->f0x60_8 = v21 - 1;
+    return;
 }
 
 void sub_1419fe600(struct s_1419fe600_0 *a1, void *a2)

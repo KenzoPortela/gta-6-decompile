@@ -16,7 +16,7 @@ void class_1465b26a0::vf10(uint64_t a2, uint8_t a3, uint8_t a4)
     if (a3 == 0) {
         a2 = (uint32_t)sub_140685b30((uint32_t)a2);
     }
-    ((struct class_1465b24e0 *)((struct class_1465b24e0 *)this))->vf10(a2, __noarg, a4); return;
+    ((struct class_1465b24e0 *)((struct class_1465b24e0 *)this))->vf10(a2, 0, a4); return;
 }
 
 void class_1465b24e0::vf10(uint32_t a2, uint64_t a3, uint8_t a4)
@@ -64,7 +64,7 @@ void class_1465b2600::vf10(uint64_t a2, uint8_t a3, uint8_t a4)
     if (a3 == 0) {
         a2 = (uint32_t)sub_140685c00((uint32_t)a2);
     }
-    ((struct class_1465b24e0 *)((struct class_1465b24e0 *)this))->vf10(a2, __noarg, a4); return;
+    ((struct class_1465b24e0 *)((struct class_1465b24e0 *)this))->vf10(a2, 0, a4); return;
 }
 
 int32_t sub_140685c00(int32_t a1)

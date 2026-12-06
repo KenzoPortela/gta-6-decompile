@@ -11,5 +11,5 @@ uint128_t class_14634ce60::vf3(uint64_t a2, uint128_t a3)
     if (v1 == NULL) {
         return 0xc2b40000;
     }
-    return ((uint128_t)(((uint128_t (*)(FD_ANYARGS))sub_140aca120)(a3, v1)));
+    return sub_140aca120(a3, v1);
 }

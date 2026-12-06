@@ -40,7 +40,7 @@ void sub_143d19df0(struct s_143d19df0_0 *a1)
     v1 = sub_144f9a0f0(a1->f0x8_64, a1->f0x28_64);
     local_1078 = *(uint128_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 112);
     sub_144dc3790(&local_1078, local_1068);
-    ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_1068,   &v2);
+    sub_144ea5f40(local_1068,   &v2);
     v3 = a1->f0x28_64;
     if ((*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 180) & 0x3e) != 20) {
         if (v3 == 0) {

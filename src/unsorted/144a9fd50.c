@@ -66,12 +66,15 @@ void sub_144a9fd50(struct s_144a9fd50_0 *a1, uint8_t a2)
                 v10 = *(ptr_u *)&g_14abbe2e8;
                 v11 = v9 & 0x1ffff;
                 v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
-                if ((~v12 & v10->f0x30_32) == 0 && (v12 & 0x7fe0000) == (v9 & 0xfffe0000)) {
-                    v13 = v11 * v10->f0x8_32 + v10->f0x0_64;
-                    sub_142da4250(v7, v13); return;
+                if ((~v12 & v10->f0x30_32) == 0) {
+                    if ((v12 & 0x7fe0000) == (v9 & 0xfffe0000)) {
+                        v13 = v11 * v10->f0x8_32 + v10->f0x0_64;
+                        sub_142da4250(v7, v13); return;
+                    }
                 }
             }
-            sub_142da4250(v7, 0); return;
+            v13 = 0;
+            sub_142da4250(v7, v13); return;
         }
         v14 = (struct s_144a9fd50_36 *)sub_140651480(*(uint64_u *)&g_14ab56e30, v3, 0x20043, 0, 1, 5);
         if (v14 == NULL) {

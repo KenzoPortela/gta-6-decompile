@@ -3,7 +3,7 @@
 #include "unsorted/145eb8b20.h"
 #include "unsorted/140096e60.h"
 
-void sub_145eb8b20(struct s_145eb8b20_0 *a1)
+uint64_t sub_145eb8b20(struct s_145eb8b20_0 *a1)
 {
     void *v1;
 
@@ -12,5 +12,5 @@ void sub_145eb8b20(struct s_145eb8b20_0 *a1)
         std__Xbad_function_call(v1);
         __trap("bp");
     }
-    VCALL(v1, 2)(v1); return;
+    return VCALL(v1, 2)(v1);
 }

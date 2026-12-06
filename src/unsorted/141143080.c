@@ -12,7 +12,7 @@ uint64_t sub_141143080(uint32_t a1, uint8_t a2)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_1411430b0)(v1->f0x8_64, a2);
+    return sub_1411430b0(v1->f0x8_64, a2);
 }
 
 void sub_1411430b0(struct s_1411430c0_0 *a1, uint8_t a2)

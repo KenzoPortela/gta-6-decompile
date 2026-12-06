@@ -14,7 +14,7 @@ extern "C" {
 
 struct class_14651a0e0;
 
-uint64_t sub_1438ae890(struct class_14651a0e0 *a1);
+void sub_1438ae890(struct class_14651a0e0 *a1);
 
 #ifdef __cplusplus
 }

@@ -9,8 +9,9 @@
 
 struct s_145b015c0_0 *sub_145b015c0(struct s_145b015c0_0 *a1, struct s_145b01640_1 *a2)
 {
-    struct s_14011a080_0 *v1, *v3;
+    struct s_14011a080_0 *v1;
     uint32_t v2;
+    void *v3;
 
     if ((void *)a2 == a1) {
         return a1;
@@ -18,12 +19,12 @@ struct s_145b015c0_0 *sub_145b015c0(struct s_145b015c0_0 *a1, struct s_145b01640
     v1 = (struct s_14011a080_0 *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = v1;
+        v3 = (void *)v1 + (uint64_t)v2 * 40;
         do {
-            sub_14011a080(v3);
-            sub_144fefc30((void *)v3 + 4);
-            v3 = (void *)v3 + 40;
-        } while ((uint64_t)v3 != (uint64_t)v1 + (uint64_t)v2 * 40);
+            sub_14011a080(v1);
+            sub_144fefc30((void *)v1 + 4);
+            v1 = (void *)v1 + 40;
+        } while (v1 != v3);
         v1 = (struct s_14011a080_0 *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;

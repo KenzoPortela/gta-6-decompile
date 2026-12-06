@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/141cfc1e0.h"
 #include "unsorted/1405d87b0.h"
+#include "unsorted/14074e060.h"
 #include "unsorted/14078c500.h"
 
 int8_t sub_141cfc1e0(struct s_141cfc1e0_0 *a1, uint32_t a2, int32_t a3)
@@ -9,10 +10,10 @@ int8_t sub_141cfc1e0(struct s_141cfc1e0_0 *a1, uint32_t a2, int32_t a3)
     struct s_141cfc1e0_32 *v1;
     struct s_141cfc1e0_33 *v2;
     uint32_t v3, v12, v13;
-    void *v4, *v5, *v10, *v11, *v16, *v17, *v19;
-    uint64_t v6, v7, v8, v9, v15;
+    void *v4, *v5, *v10, *v11, *v16, *v18, *v19, *v21;
+    uint64_t v6, v7, v8, v9, v15, v17;
     uint8_t v14;
-    int32_t v18, v20;
+    int32_t v20, v22;
 
     v1 = (struct s_141cfc1e0_32 *)sub_14078c500(a1, a2);
     if (v1 == NULL) {
@@ -66,22 +67,24 @@ int8_t sub_141cfc1e0(struct s_141cfc1e0_0 *a1, uint32_t a2, int32_t a3)
     if (v13 == 0) {
         return v14;
     }
-    v15 = 0;
+    v15 = (uint64_t)v13 << 5;
+    v16 = (void *)a1 + 8;
+    v17 = 0;
     do {
-        if ((uint64_t)a1 + 8 + v15 == (uint64_t)v1) goto continue_141cfc2e5;
-        v16 = (void *)a1 + v15;
-        v17 = v16 + 20;
-        v18 = *(uint32_u *)v17;
-        if (v18 >= (int32_t)(uint32_t)(v9 >> 3)) {
-            *(uint32_u *)v17 = v18 - 1;
-        }
-        v19 = v16 + 28;
+        if ((uint64_t)v16 + v17 == (uint64_t)v1) goto continue_141cfc2e5;
+        v18 = (void *)a1 + v17;
+        v19 = v18 + 20;
         v20 = *(uint32_u *)v19;
         if (v20 >= (int32_t)(uint32_t)(v9 >> 3)) {
             *(uint32_u *)v19 = v20 - 1;
         }
+        v21 = v18 + 28;
+        v22 = *(uint32_u *)v21;
+        if (v22 >= (int32_t)(uint32_t)(v9 >> 3)) {
+            *(uint32_u *)v21 = v22 - 1;
+        }
     continue_141cfc2e5:
-        v15 = v15 + 32;
-    } while ((uint64_t)v13 << 5 != v15);
+        v17 = v17 + 32;
+    } while (v15 != v17);
     return v14;
 }

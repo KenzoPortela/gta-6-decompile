@@ -22,15 +22,17 @@ int32_t class_1464b8990__vf50(uint64_t a1, void *a2)
             v4 = v2->f0x3b8_32;
             if (v4 >= 1) {
                 v5 = 0;
-                do {
-                    if ((uint32_t)*(uint16_u *)((void *)v2 + (v5 << 2) + 850) << 16 == 0x100000) {
-                        if (sub_144f3ea40(v2->f0x650_64, 16) == 0) break;
-                        return 1;
-                    }
+                for (;;) {
+                    if ((uint32_t)*(uint16_u *)((void *)v2 + (v5 << 2) + 850) << 16 == 0x100000) break;
                     v5 = v5 + 1;
-                } while ((uint64_t)v4 != v5);
+                    if ((uint64_t)v4 == v5) goto L_b9;
+                }
+                if (sub_144f3ea40(v2->f0x650_64, 16) != 0) {
+                    return 1;
+                }
             }
         }
+    L_b9:
         if ((uint8_t)sub_144f47580(v1, 0, 0) == 0) {
             v3 = 65;
         } else {

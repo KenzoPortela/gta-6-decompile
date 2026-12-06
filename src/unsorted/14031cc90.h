@@ -125,7 +125,7 @@ extern uint8_t g_14aac19cd;
 int8_t sub_14031cc90(void);
 void sub_14031cca0(void);
 void sub_14031ccd0(void);
-float sub_14031cdc0(void);
+void sub_14031cdc0(void);
 void sub_14031cde0(void);
 void sub_14031cee0(void);
 int32_t sub_14031d0b0(void *a1, void *a2, void *a3);

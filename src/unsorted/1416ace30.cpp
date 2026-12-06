@@ -14,9 +14,10 @@
 
 void class_14655be00::dtor()
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14;
+    uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v10, v11, v12, v13, v14, v15;
+    void *v9;
 
-    this->vt = ((struct class_14655be00_vtbl *)((void *)&g_14655be00));
+    this->vt = (void *)&g_14655be00;
     v1 = this->f0x1b0_64;
     if (v1 != 0) {
         sub_144d9c130(v1);
@@ -64,53 +65,54 @@ void class_14655be00::dtor()
     if (v8 != 0) {
         sub_144d9c130(v8);
     }
+    v9 = (void *)this + 1040;
     this->f0x430_32 = 0;
     this->f0x438_64 = 0;
     this->f0x424_32 = 0;
-    v9 = this->f0x428_64;
-    if (v9 != 0) {
-        sub_144d9c130(v9);
+    v10 = this->f0x428_64;
+    if (v10 != 0) {
+        sub_144d9c130(v10);
     }
     this->f0x420_32 = 0;
     this->f0x428_64 = 0;
-    sub_145ede260(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 1040)));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 1024)));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 1008)));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 992)));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 976)));
-    sub_145ede370(((struct s_140af7c60_0 *)(((char *)((void *)this)) + 656)));
-    sub_145ede6d0(((struct s_145ede6d0_0 *)(((char *)((void *)this)) + 496)));
+    sub_145ede260(v9);
+    sub_1403c9020((void *)this + 1024);
+    sub_1403c9020((void *)this + 1008);
+    sub_1403c9020((void *)this + 992);
+    sub_1403c9020((void *)this + 976);
+    sub_145ede370((void *)this + 656);
+    sub_145ede6d0((void *)this + 496);
     sub_145efedf0(this->f0x1e0_64, this->f0x1ea_16);
     sub_145efee40(this->f0x1d0_64, this->f0x1da_16);
     sub_145efee90(this->f0x1c0_64, this->f0x1ca_16);
     if (this->f0x1ba_16 != 0) {
-        v10 = this->f0x1b0_64;
-        if (v10 != 0) {
-            sub_144d9c130(v10);
-        }
-    }
-    if (this->f0x1aa_16 != 0) {
-        v11 = this->f0x1a0_64;
+        v11 = this->f0x1b0_64;
         if (v11 != 0) {
             sub_144d9c130(v11);
         }
     }
-    if (this->f0x19a_16 != 0) {
-        v12 = this->f0x190_64;
+    if (this->f0x1aa_16 != 0) {
+        v12 = this->f0x1a0_64;
         if (v12 != 0) {
             sub_144d9c130(v12);
         }
     }
-    if (this->f0x18a_16 != 0) {
-        v13 = this->f0x180_64;
+    if (this->f0x19a_16 != 0) {
+        v13 = this->f0x190_64;
         if (v13 != 0) {
             sub_144d9c130(v13);
         }
     }
-    if (this->f0x17a_16 != 0) {
-        v14 = this->f0x170_64;
+    if (this->f0x18a_16 != 0) {
+        v14 = this->f0x180_64;
         if (v14 != 0) {
             sub_144d9c130(v14);
+        }
+    }
+    if (this->f0x17a_16 != 0) {
+        v15 = this->f0x170_64;
+        if (v15 != 0) {
+            sub_144d9c130(v15);
         }
     }
     ((struct class_14655c9a0 *)((struct class_14655c9a0 *)this))->dtor(); return;

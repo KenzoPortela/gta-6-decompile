@@ -8,13 +8,13 @@
 #include "unsorted/144e6a3a0.h"
 #include "unsorted/1454a7930.h"
 
-void sub_14062eb90(struct s_14062eb90_0 *a1)
+int32_t sub_14062eb90(struct s_14062eb90_0 *a1)
 {
     struct s_14073c5a0_0 *v1;
 
     v1 = (struct s_14073c5a0_0 *)sub_1454a7930();
     sub_14062ebc0(v1, a1->f0x8_64);
-    sub_144e6a4b0(a1->f0x8_64, 0xffffffff); return;
+    return sub_144e6a4b0(a1->f0x8_64, 0xffffffff);
 }
 
 uint64_t sub_14062ebc0(struct s_14073c5a0_0 *a1, struct s_14073c5a0_2 *a2)

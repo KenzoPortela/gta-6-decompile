@@ -32,7 +32,7 @@ int32_t sub_141ffa030(struct s_141ffa030_0 *a1, void *a2)
     if ((uint8_t)v1 != 0) {
         return v2;
     }
-    ((uint64_t (*)(FD_ANYARGS))sub_144f8c880)(a1,   &v3);
+    sub_144f8c880(a1,   &v3);
     v4 = (void *)a1 + 1424;
     v5 = *(float_u *)&g_14a15e018;
     v6 = *(ptr_u *)&g_14ab56e38;
@@ -55,7 +55,7 @@ int32_t sub_141ffa030(struct s_141ffa030_0 *a1, void *a2)
     }
     v10 = (uint8_t)sub_1451ed070();
     if (v10 != 0) {
-        ((void (*)(FD_ANYARGS))sub_14265bfd0)(  &v8);
+        sub_14265bfd0(  &v8);
     }
     v11 = a1->f0x5b8_32;
     local_68 = *(uint128_t *)v4;

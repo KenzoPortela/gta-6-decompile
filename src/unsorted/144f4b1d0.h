@@ -22,7 +22,7 @@ struct s_140070090_0;
 struct s_140070090_0;
 struct s_140070090_0;
 
-void sub_144f4b1d0(struct s_1400bc280_0 *a1, uint64_t a2, uint64_t a3);
+int32_t sub_144f4b1d0(struct s_1400bc280_0 *a1, uint64_t a2, uint64_t a3);
 void sub_144f4b210(struct s_1400bc280_0 *a1, uint32_t a2, uint64_t a3);
 int32_t sub_144f4b260(struct s_144f4b260_0 *a1, uint32_t a2);
 void sub_144f4b2e0(struct s_144f4b2e0_0 *a1, uint32_t a2);

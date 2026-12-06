@@ -12,15 +12,16 @@ void sub_145a82400(void)
 void sub_145a82410(void)
 {
     uint32_t v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     v1 = *(uint32_u *)&g_149162d28;
     if (v1 != 0) {
-        v2 = 0;
+        v2 = (uint64_t)v1 << 2;
+        v3 = 0;
         for (;;) {
-            sub_1439fa0a0(*(uint32_u *)(g_149162d2c + v2));
-            v2 = v2 + 4;
-            if ((uint64_t)v1 << 2 == v2) break;
+            sub_1439fa0a0(*(uint32_u *)(g_149162d2c + v3));
+            v3 = v3 + 4;
+            if (v2 == v3) break;
         }
     }
     *(uint32_u *)&g_149162d28 = 0;

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140874490.h"
 
-int32_t sub_140874490(struct s_140874490_0 *a1, struct s_140874490_1 *a2)
+void sub_140874490(struct s_140874490_0 *a1, struct s_140874490_1 *a2)
 {
     a1->f0x10_32 = 0;
     a2->f0x10_32 = 0;
@@ -28,5 +28,5 @@ int32_t sub_140874490(struct s_140874490_0 *a1, struct s_140874490_1 *a2)
     a2->f0x150_32 = 0;
     a1->f0x170_32 = 0;
     a2->f0x170_32 = 0;
-    return 0;
+    return;
 }

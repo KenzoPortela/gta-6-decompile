@@ -34,7 +34,8 @@ void sub_1432817b0(void *a1)
     uint64_t v3, v6, v7;
     int32_t v4;
     uint8_t v5, v8;
-    uint16_t v9;
+    void *v9;
+    uint16_t v10;
     uint64_t local_58;
     uint8_t local_50[12];
 
@@ -61,8 +62,9 @@ void sub_1432817b0(void *a1)
             v7 = sub_143281790();
             v8 = 0;
         }
-        v9 = (uint32_t)v7 - (uint32_t)sub_144fc4fe0(v8);
-        sub_1456c88b0(g_1484be240 + (uint64_t)(uint32_t)v4 * 752, v9, v2, v8);
+        v9 = (void *)g_1484be240 + (uint64_t)(uint32_t)v4 * 752;
+        v10 = (uint32_t)v7 - (uint32_t)sub_144fc4fe0(v8);
+        sub_1456c88b0(v9, v10, v2, v8);
         a1 = (void *)local_58;
         *(ptr_u *)(a1 + ((int64_t)v4 << 3)) = v2;
     continue_b4:

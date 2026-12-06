@@ -14,7 +14,7 @@ struct class_1465e2470;
 
 extern const uint8_t g_146765f20[];
 
-void sub_145af5800(struct s_145af5850_0 *a1);
+uint64_t sub_145af5800(struct s_145af5850_0 *a1);
 __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

@@ -52,7 +52,7 @@ struct s_140c3e380_1;
 struct s_140c3e3d0_0;
 struct s_140c3e380_1;
 
-void sub_140c3e380(struct s_140c3e380_0 *a1, struct s_140c3e380_1 *a2);
+int8_t sub_140c3e380(struct s_140c3e380_0 *a1, struct s_140c3e380_1 *a2);
 void sub_140c3e3d0(struct s_140c3e3d0_0 *a1, uint64_t a2);
 int8_t class_146545ed0__vf2_off1(struct s_140c3e490_0 *a1);
 void sub_140c3e630(void *a1);

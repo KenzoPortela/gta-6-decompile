@@ -97,7 +97,6 @@ struct s_1403873b0_32;
 #define s_1423980e0_0 class_1461c3ae0
 struct class_1461c3ae0;
 
-extern uint64_t g_1468784a8;
 extern uint64_t g_146a75f88;
 
 void sub_142397330(struct s_142397330_0 *a1);

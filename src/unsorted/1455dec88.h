@@ -27,17 +27,19 @@ extern "C" {
 #define s_1455df190_33 s_140001830_35
 
 
-int32_t sub_1455dec88(uint64_t a1);
+extern const uint8_t g_145f41090[];
+
+void sub_1455dec88(void);
 void sub_1455decf8(void);
-int32_t sub_1455ded5c(void);
+void sub_1455ded5c(void);
 int32_t sub_1455dedd0(void);
 int32_t sub_1455dee44(void);
-int32_t sub_1455deec8(void);
-int32_t sub_1455def5c(void);
-int32_t sub_1455deff0(uint64_t a1);
+void sub_1455deec8(void);
+void sub_1455def5c(void);
+int32_t sub_1455deff0(void);
 int32_t sub_1455df064(void);
 int32_t sub_1455df0e8(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4);
-int32_t sub_1455df190(uint64_t a1, uint64_t a2);
+int32_t sub_1455df190(void);
 
 #ifdef __cplusplus
 }

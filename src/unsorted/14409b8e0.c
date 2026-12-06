@@ -6,10 +6,10 @@
 #include "unsorted/14114d230.h"
 #include "unsorted/14409b610.h"
 
-void sub_14409b8e0(struct s_14114d230_0 *a1, struct s_14409b8e0_1 *a2)
+int32_t sub_14409b8e0(struct s_14114d230_0 *a1, struct s_14409b8e0_1 *a2)
 {
     uint32_t v1;
 
     v1 = a2->f0x4_32;
-    sub_14114d220(a1, (v1 >> 11) & 1 ? (uint64_t)a2 + ((uint64_t)(v1 & 0x1f) << 2) + ((uint64_t)((v1 >> 5) & 0x3f) << 2) + 12 : 0); return;
+    return sub_14114d220(a1, (v1 >> 11) & 1 ? (uint64_t)a2 + ((uint64_t)(v1 & 0x1f) << 2) + ((uint64_t)((v1 >> 5) & 0x3f) << 2) + 12 : 0, (uint8_t)v1);
 }

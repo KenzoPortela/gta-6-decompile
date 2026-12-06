@@ -8,7 +8,7 @@ extern "C" {
 
 extern const uint8_t g_1463da690[];
 
-void sub_1453b0d60(void *a1);
+uint64_t sub_1453b0d60(void *a1);
 
 #ifdef __cplusplus
 }

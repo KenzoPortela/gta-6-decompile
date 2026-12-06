@@ -74,7 +74,7 @@ __regs_t sub_1441d3ad0(struct s_1441d3ad0_0 *a1)
     while (a1->f0x50_64 != 0) {
         sub_1441d3b30(a1, a1->f0x40_64);
     }
-    ((void * (*)(FD_ANYARGS))sub_144d9dab0)(v1,   &v2,   &v3);
+    sub_144d9dab0(v1,   &v2,   &v3);
     if ((a1->f0x90_8 & 1) != 0) {
         sub_1441d3c20(a1);
         a1->f0x90_8 = a1->f0x90_8 & 0xfe;

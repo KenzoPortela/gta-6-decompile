@@ -9,7 +9,7 @@
 #include "unsorted/1452a2530.h"
 #include "unsorted/1452a2590.h"
 
-void sub_14296fbc0(struct s_14296fbc0_0 *a1)
+uint64_t sub_14296fbc0(struct s_14296fbc0_0 *a1)
 {
     struct s_14296fbc0_32 *v1;
     uint8_t local_418[148];
@@ -26,6 +26,5 @@ void sub_14296fbc0(struct s_14296fbc0_0 *a1)
         v1->f0x120_32 = *(uint32_u *)&g_14abbef40;
     }
     sub_1452a2430(local_f0);
-    sub_1452a2430(local_290);
-    return;
+    return sub_1452a2430(local_290);
 }

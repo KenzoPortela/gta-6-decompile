@@ -3,11 +3,11 @@
 #include "unsorted/145336970.h"
 #include "unsorted/140435530.h"
 
-float sub_145336970(struct s_145336970_0 *a1)
+void sub_145336970(struct s_145336970_0 *a1)
 {
-    uint8_t v1, v2, v7, v14, v19, v23, v24, v31;
+    uint8_t v1, v2, v7, v14, v19, v23, v24, v30;
     uint32_t v3, v9;
-    float v4, v5, v6, v10, v11, v12, v15, v16, v17, v20, v21, v22, v25, v26, v27, v30;
+    float v4, v5, v6, v10, v11, v12, v15, v16, v17, v20, v21, v22, v25, v26, v27;
     uint128_t v8, v13, v18, v28, v29;
 
     v1 = a1->f0x65_8;
@@ -101,9 +101,8 @@ float sub_145336970(struct s_145336970_0 *a1)
         v28 = a1->f0x4c_32;
     }
     v29 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v28, v18, 0, 4, 2, 3), v13, 0, 1, 4, 3), v8, 0, 1, 2, 4);
-    v30 = as_f32((uint32_t)v28) * (v22 * as_f32((uint32_t)v18) * (as_f32((uint32_t)v13) * as_f32((uint32_t)v8)));
-    v31 = movemask32x4(v_fcmp_olt32x4(v_fmax_x86_32x4(v29 ^ u128(0x8000000080000000, 0x8000000080000000), v29), u128(0x358637bd358637bd, 0x358637bd358637bd)));
-    a1->f0x64_8 = ((v31 & 1) << 4) | (((v31 & 2) >> 1 << 2) | (((v31 & 4) >> 2 << 1) | ((v31 >> 3) | (v24 & 0xe0))) | ((1e-6f > f32_max_x86(as_f32(as_u32(v22) ^ 0x80000000), v22)) << 3));
-    a1->f0x5c_f32 = v30;
-    return v30;
+    v30 = movemask32x4(v_fcmp_olt32x4(v_fmax_x86_32x4(v29 ^ u128(0x8000000080000000, 0x8000000080000000), v29), u128(0x358637bd358637bd, 0x358637bd358637bd)));
+    a1->f0x64_8 = ((v30 & 1) << 4) | (((v30 & 2) >> 1 << 2) | (((v30 & 4) >> 2 << 1) | ((v30 >> 3) | (v24 & 0xe0))) | ((1e-6f > f32_max_x86(as_f32(as_u32(v22) ^ 0x80000000), v22)) << 3));
+    a1->f0x5c_f32 = as_f32((uint32_t)v28) * (v22 * as_f32((uint32_t)v18) * (as_f32((uint32_t)v13) * as_f32((uint32_t)v8)));
+    return;
 }

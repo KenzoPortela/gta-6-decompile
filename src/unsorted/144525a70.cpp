@@ -9,18 +9,20 @@
 void class_1466263c0::vf26()
 {
     struct s_144525a70_32 *v1;
-    uint8_t local_28[25];
+    uint128_t local_28;
+    uint64_t local_18;
+    uint8_t local_10;
 
     v1 = (struct s_144525a70_32 *)this->f0x4b8_64;
     if (v1 != NULL) {
         if (v1->f0x63_8 == 0 && v1->f0x61_8 == 0 && v1->f0x62_8 == 0) {
-            *(uint128_t *)local_28 = 0;
-            *(uint64_u *)&local_28[16] = 0xffffffff00000000;
-            *(uint8_t *)&local_28[24] = 0;
-            sub_1401272f0(v1, ((uint64_t)(local_28)));
+            local_28 = 0;
+            local_18 = 0xffffffff00000000;
+            local_10 = 0;
+            sub_1401272f0(v1);
         }
     }
     this->f0x4b8_64 = 0;
-    sub_144ddab30(((char *)((void *)this)) + 1120);
+    sub_144ddab30((void *)this + 1120);
     return;
 }

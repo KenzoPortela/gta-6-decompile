@@ -6,11 +6,11 @@
 void sub_145304c60(struct s_145304c60_0 *a1, void *a2)
 {
     if (a2 != NULL) {
-        if ((uint8_t)VCALL(a2, 0)(a2, 0x299c2d7b)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, 0x299c2d7b)   != 0) {
             a1->f0x38_64 = (uint64_t)a2;
             return;
         }
-        if ((uint8_t)VCALL(a2, 0)(a2, 0x64156488)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, 0x64156488)   != 0) {
             a1->f0x38_64 = (uint64_t)a2;
             return;
         }

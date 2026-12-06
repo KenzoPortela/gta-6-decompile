@@ -25,9 +25,8 @@ void sub_14034c5f0(struct s_14034c5f0_0 *a1, void *a2)
     v4 = a1->f0x10_64;
     for (;;) {
         *(uint32_u *)a2 = (uint32_t)v4 & 0x1ffff;
-        v5 = a1->f0x10_64;
+        v5 = atomic_cas64((uint64_t)&a1->f0x10_64, v4, ((v4 & 0xfffffffc00000000) | 0x3fffe0000) + (((v4 + 0x3fffe0000) & 0x3fffe0000) | v3) + 0x20000);
         v6 = v4 == v5;
-        a1->f0x10_64 = v6 ? ((v4 & 0xfffffffc00000000) | 0x3fffe0000) + (((v4 + 0x3fffe0000) & 0x3fffe0000) | v3) + 0x20000 : v5;
         if (v4 != v5) {
             v4 = v6 ? v4 : v5;
         } else {

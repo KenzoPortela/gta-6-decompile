@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
-struct s_1420ab810_32 {
+struct s_1420ab810_16 {
     uint32_t f0x0_32;
     uint8_t _pad_0x4[4];
     uint8_t f0x8_8;
@@ -20,9 +20,11 @@ struct s_1420ab810_32 {
     uint64_t f0x50_64;
     uint32_t f0x58_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1420ab810_32) == 92, "");
+_Static_assert(sizeof(struct s_1420ab810_16) == 92, "");
 
-void sub_1420ab810(void);
+struct s_1420ab810_16;
+
+struct s_1420ab810_16 *sub_1420ab810(void);
 
 #ifdef __cplusplus
 }

@@ -7,13 +7,14 @@ extern "C" {
 #define s_14210dd90_0 s_1411d1260_0
 #define s_14210dd90_33 s_140001440_34
 #define s_14210dd90_34 s_140007210_32
+#define s_14210dd90_35 s_14210dd90_16
 
-struct s_14210dd90_35 {
+struct s_14210dd90_16 {
     uint8_t _pad_0x0[1532];
     uint32_t f0x5fc_32;
     uint32_t f0x600_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14210dd90_35) == 1540, "");
+_Static_assert(sizeof(struct s_14210dd90_16) == 1540, "");
 
 struct class_146663950;
 

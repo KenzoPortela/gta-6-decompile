@@ -30,15 +30,18 @@ int32_t class_1464a90c0::vf50(void *a2)
         v3 = this->f0x9b8_32;
         v4 = (uint64_t)v3 & 0x1ffff;
         if (v4 != 0x1ffff) {
-            v5 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3))));
+            v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
             if (v5 != NULL) {
                 v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
-                if (((v6 >> 17) & 0x3ff) == v3 >> 22 && (v7 = v5->f0x30_32, (v6 & v7) == v7) && v5->f0x0_64 != 0) {
-                    v8 = v2;
-                    if (v8 == -1) {
-                        return 807;
+                if (((v6 >> 17) & 0x3ff) == v3 >> 22) {
+                    v7 = v5->f0x30_32;
+                    if ((v6 & v7) == v7 && v5->f0x0_64 != 0) {
+                        v8 = v2;
+                        if (v8 == -1) {
+                            return 807;
+                        }
+                        return ((struct class_1464a7070 *)((struct class_1464a7070 *)this))->vf50(a2);
                     }
-                    return ((struct class_1464a7070 *)((struct class_1464a7070 *)this))->vf50(a2);
                 }
             }
         }

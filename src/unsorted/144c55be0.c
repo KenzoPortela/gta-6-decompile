@@ -43,7 +43,7 @@ void *sub_144c55be0(struct class_146707560 *a1)
             sub_140240750(local_28, &local_20, v6, 1, 0);
             v7 = (struct s_144c55be0_34 *)local_20;
             if (v7 != NULL) {
-                if ((uint32_t)VCALL(v7, 6)(v7)   == 29) {
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v7, 6))(v7)   == 29) {
                     return sub_144894470(v7->f0x108_32, v7->f0x110_64, v5->f0x18_32);
                 }
             }

@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/1425f2a60.h"
 
-float sub_1425f2a60(struct s_1425f2a60_0 *a1, struct s_1425f2a60_1 *a2)
+void sub_1425f2a60(struct s_1425f2a60_0 *a1, struct s_1425f2a60_1 *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v16, v18, v19, v20, v21, v22,
         v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38;
-    uint32_t v15, v40, v41;
+    uint32_t v15, v40;
     float v17, v39;
 
     v1 = *(uint128_t *)((void *)a1 + 784);
@@ -59,7 +59,6 @@ float sub_1425f2a60(struct s_1425f2a60_0 *a1, struct s_1425f2a60_1 *a2)
     *(uint128_u *)((void *)a2 + 100) = v_shuffle32x4(v_fmul32x4(v_fmul32x4(v_shuffle32x4(v35, v35, 0, 0, 0, 0), v_add32x4(v_shl32x4(v32, 23), u128(0x3f8000003f800000, 0x3f8000003f800000))), v_fmuladd32x4(v33, v_fmuladd32x4(v33, v_fmuladd32x4(v33, v_fmuladd32x4(v33, u128(0x3c5dbe693c5dbe69, 0x3c5dbe693c5dbe69), u128(0x3d5509f93d5509f9, 0x3d5509f93d5509f9)), u128(0x3e773cc53e773cc5, 0x3e773cc53e773cc5)), u128(0x3f3168b33f3168b3, 0x3f3168b33f3168b3)), u128(0x3f8000163f800016, 0x3f8000163f800016))), v_fmuladd32x4(u128(0xc0000000c0000000, 0xc0000000c0000000), v_shuffle32x4(v36, v36, 0, 0, 0, 0), u128(0x3f8000003f800000, 0x3f8000003f800000)), 0, 1, 2, 7);
     a2->f0x84_32 = v40;
     a2->f0x8c_32 = a1->f0x39c_32;
-    v41 = a1->f0x3b0_32;
-    a2->f0x90_32 = v41;
-    return as_f32(v41);
+    a2->f0x90_32 = a1->f0x3b0_32;
+    return;
 }

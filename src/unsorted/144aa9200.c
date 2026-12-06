@@ -60,7 +60,7 @@ int32_t sub_144aa9200(uint64_t a1, struct s_144aa9200_1 *a2, uint32_t a3, uint32
                     v9 = (struct s_144aa9200_38 *)v7->f0x30_64;
                     if (v9 == NULL) {
                         v5 = 0;
-                    } else if ((uint8_t)VCALL(v9, 1)(v9, 0xe58db361)   == 0) {
+                    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 1))(v9, 0xe58db361)   == 0) {
                         v5 = 0;
                     } else {
                         v5 = v9->f0x20_32;

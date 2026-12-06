@@ -64,7 +64,7 @@ extern uint64_t g_146cb3990;
 void sub_1441c3bf0(uint64_t a1, struct s_1441c3bf0_1 *a2);
 void sub_1441c3ca0(struct s_1441c3ca0_0 *a1);
 struct class_14659e650 *sub_1441c3e00(void);
-void sub_1441c3e10(void);
+void *sub_1441c3e10(void);
 void sub_1441c3e40(uint64_t a1, void *a2);
 void sub_1441c3e50(uint64_t a1, struct s_1441c3ca0_0 *a2);
 void *sub_1441c3e60(void *a1);

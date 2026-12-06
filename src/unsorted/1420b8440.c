@@ -31,7 +31,7 @@ void sub_1420b8440(struct class_1465b6020 *a1)
         if (v13 == NULL) {
             return;
         }
-        if ((uint8_t)VCALL(v13, 1)(v13, 0x1f13c983)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 1))(v13, 0x1f13c983)   == 0) {
             return;
         }
         v14 = (void *)a1->f0x910_64;

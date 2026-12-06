@@ -14,11 +14,11 @@ uint64_t sub_144f240a0(uint32_t a1, void *a2, uint32_t a3)
     if (a1 == 0) {
         return 0;
     }
-    v1 = a2;
+    v1 = a2 + ((uint64_t)a1 << 3);
     do {
-        v2 = *(ptr_u *)v1;
+        v2 = *(ptr_u *)a2;
         v3 = v2->f0x44_32;
-        if (v3 == 0) goto continue_144f240e5;
+        if (v3 == 0) goto continue_b6;
         v4 = (void *)v2->f0x48_64;
         v5 = (uint64_t)v3 * 104;
         do {
@@ -28,8 +28,8 @@ uint64_t sub_144f240a0(uint32_t a1, void *a2, uint32_t a3)
             v4 = v4 + 104;
             v5 = v5 - 104;
         } while (v5 != 0);
-    continue_144f240e5:
-        v1 = v1 + 8;
-    } while ((uint64_t)v1 != (uint64_t)a2 + ((uint64_t)a1 << 3));
+    continue_b6:
+        a2 = a2 + 8;
+    } while (a2 != v1);
     return 0;
 }

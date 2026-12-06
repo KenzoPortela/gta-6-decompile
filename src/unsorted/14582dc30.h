@@ -6,7 +6,7 @@ extern "C" {
 
 extern v256_t g_14997835c;
 
-int32_t sub_14582dc30(void);
+void sub_14582dc30(void);
 
 #ifdef __cplusplus
 }

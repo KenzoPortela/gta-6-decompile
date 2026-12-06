@@ -35,8 +35,8 @@ struct class_1462f3cf0;
 #define s_1427ed100_0 class_1462f3cf0
 struct class_1462f3cf0;
 
-void sub_1427ed0d0(uint64_t a1, struct class_1462ece30 *a2);
-void sub_1427ed0e0(struct class_1462ece30 *a1);
+uint64_t sub_1427ed0d0(uint64_t a1, struct class_1462ece30 *a2);
+uint64_t sub_1427ed0e0(struct class_1462ece30 *a1);
 void sub_1427ed100(struct s_1427ed100_0 *a1);
 
 #ifdef __cplusplus

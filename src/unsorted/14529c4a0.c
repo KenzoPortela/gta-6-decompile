@@ -36,7 +36,7 @@ int8_t sub_14529c4a0(struct s_14529c4a0_0 *a1, struct s_14529c4a0_1 *a2)
     uint8_t local_28[8];
 
     local_29 = *(uint8_t *)&g_147f0a3f1;
-    if ((uint8_t)VCALL(a2, 0)(a2, 0xff548203)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, 0xff548203)   == 0) {
         return local_29;
     }
     v1 = (struct s_14529c4a0_32 *)sub_1450a3ad0(a2);

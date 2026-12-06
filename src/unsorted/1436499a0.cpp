@@ -13,7 +13,7 @@ void class_1464838d0::vf3(struct s_1402018a0_1 *a2, struct s_14004d4a0_0 *a3)
 
     local_11 = 0;
     if ((uint8_t)sub_1406570e0(a3, this->f0x8_32, this->f0xc_32, &local_11) != 0 || this->f0x10_8 == 0) {
-        sub_14025cea0(((struct s_1400199d0_0 *)(a2->f0x50_64)), this->f0x18_32, local_11); return;
+        sub_14025cea0(a2->f0x50_64, this->f0x18_32, local_11); return;
     }
     return;
 }

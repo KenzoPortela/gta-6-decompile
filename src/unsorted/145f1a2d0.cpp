@@ -13,7 +13,7 @@ struct class_14663f008 *class_14663f008::ctor(struct class_14663f008 *a2)
     struct s_14503e5b0_0 *v3;
 
     this->f0x8_32 = 1;
-    this->vt = ((struct class_14663f008_vtbl *)((void *)&g_14663f008));
+    this->vt = (void *)&g_14663f008;
     v1 = (void *)a2->f0x10_64;
     if (v1 != NULL) {
         VCALL(v1, 1)(v1);

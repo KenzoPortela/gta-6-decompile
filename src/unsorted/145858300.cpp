@@ -12,13 +12,13 @@
 struct class_146647100 *class_146647100::ctor()
 {
     ((struct class_146647b40 *)((struct class_146647b40 *)this))->ctor();
-    this->vt = ((struct class_146647100_vtbl *)((void *)&g_146647100));
-    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
-    sub_1458583a0(((struct s_141728790_0 *)(((char *)((void *)this)) + 48)));
-    sub_1458583c0(((struct s_1458583c0_0 *)(((char *)((void *)this)) + 80)));
+    this->vt = (void *)&g_146647100;
+    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
+    sub_1458583a0((void *)this + 48);
+    sub_1458583c0((void *)this + 80);
     this->f0xf0_32 = 0;
     this->f0xf4_16 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 256) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 256) = v256(0, 0, 0, 0);
     this->f0x120_32 = 0;
     this->f0x128_64 = (uint64_t)&g_14671a010;
     this->f0x130_64 = 0;

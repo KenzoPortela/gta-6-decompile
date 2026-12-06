@@ -22,14 +22,14 @@ int32_t class_1464ecf70::vf1(uint64_t a2, void *a3)
         if (v3 == -1) {
             v2 = 0;
         } else {
-            v4 = ((uint64_t)(sub_144fdec90(((struct s_14012eab0_0 *)(v1->f0x38_64)))));
-            sub_144ed0120(a3, v3, ((void *)(v4)));
+            v4 = sub_144fdec90(v1->f0x38_64);
+            sub_144ed0120(a3, v3, v4);
             v2 = ((uint64_t)v3 & 0xffffffffffffff00) | (uint8_t)(v4 != 0);
         }
         v5 = this->f0xc_32;
         if (v5 != -1) {
-            v6 = ((uint64_t)(sub_1407dddb0(((struct class_1462f8a10 *)(v1->f0x40_64)))));
-            ((void (*)(FD_ANYARGS))sub_144ed0120)(a3, v5, v6,   &v7);
+            v6 = sub_1407dddb0(v1->f0x40_64);
+            sub_144ed0120(a3, v5, v6,   &v7);
             v2 = (v7 & 0xffffffffffffff00) | ((v6 != 0) | (uint8_t)v2);
         }
     }

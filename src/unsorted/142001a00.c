@@ -102,6 +102,7 @@ void sub_142001a00(struct s_142001a00_0 *a1, void *a2, struct s_142001a00_2 *a3,
                 *(ptr_u *)(v22 + 32) = v11;
             }
         }
+        v6 = v6 + 1;
         sub_14549f490(local_88);
         v1 = *(ptr_u *)local_88;
         v23 = *(uint32_u *)&local_88[8];
@@ -109,7 +110,6 @@ void sub_142001a00(struct s_142001a00_0 *a1, void *a2, struct s_142001a00_2 *a3,
         if (((v23 >= *(int32_u *)&local_88[16]) & (v23 < v24)) == 0) break;
         v4 = v23;
         v5 = v24;
-        v6 = v6 + 1;
     }
     return;
 }

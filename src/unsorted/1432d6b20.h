@@ -32,6 +32,7 @@ struct class_1463e8910 * deleting_dtor(uint32_t a2); void sub_1432d6e90();
 _Static_assert(sizeof(struct class_1463e8910) == 48, "");
 #define s_1432d6e90_0 class_1463e8910
 
+struct class_1463df760;
 struct class_1463e2b10;
 struct class_1463e8910;
 struct class_14659e650;

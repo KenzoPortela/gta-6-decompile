@@ -10,9 +10,9 @@ int8_t sub_1407ce880(void)
     return 1;
 }
 
-int32_t sub_1407ce890(void)
+void sub_1407ce890(void)
 {
-    uint32_t v1, v3;
+    uint32_t v1;
     uint64_t v2;
 
     v1 = *(uint32_u *)&g_147c18b8c;
@@ -24,7 +24,6 @@ int32_t sub_1407ce890(void)
         } while (v1 != v2);
     }
     *(uint32_u *)&g_147c18b8c = 0;
-    v3 = *(uint32_u *)&g_14957f1c4;
-    *(uint32_u *)&g_14957f1c4 = 0;
-    return v3;
+    (void)(atomic_xchg32((uint64_t)&g_14957f1c4, 0));
+    return;
 }

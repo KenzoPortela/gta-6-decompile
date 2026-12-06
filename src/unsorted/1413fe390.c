@@ -3,7 +3,7 @@
 #include "unsorted/1413fe390.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140064f50.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1407c5f70.h"
 #include "unsorted/1407c62b0.h"
 #include "unsorted/140aeb590.h"
@@ -20,10 +20,10 @@ uint64_t sub_1413fe390(struct s_1413fe390_0 *a1, struct s_1413fe390_1 *a2, uint6
 {
     struct s_1413fe390_32 *v1;
     struct s_1413fe390_33 *v2;
-    uint64_t v3, v6, v12, v13, v17, v18, v19, v22;
+    uint64_t v3, v6, v12, v13, v17, v18, v22;
     struct s_1413fe390_34 *v4;
     uint32_t v5, v9, v10, v15, v21, v24;
-    void *v7, *v14;
+    void *v7, *v14, *v19;
     struct s_1413fe390_36 *v8, *v11;
     struct s_1413fe390_38 *v16;
     bool v20;
@@ -93,14 +93,14 @@ uint64_t sub_1413fe390(struct s_1413fe390_0 *a1, struct s_1413fe390_1 *a2, uint6
                         if ((uint8_t)sub_1407c62b0(((uint32_t)v18 & 3) == 1 ? (uint64_t)&g_14abc4750 : v18 & 0xfffffffffffffff8, v16) == 0) goto continue_b9;
                     }
                     if ((*(uint8_t *)&local_58[8] & 1) != 0 && (*(uint8_t *)v7 & 0x20) == 0) goto continue_b9;
-                    v19 = sub_1413fe8a0(v7, v4);
-                    v20 = v19 == 0;
+                    v19 = (void *)sub_1413fe8a0(v7, v4);
+                    v20 = v19 == NULL;
                     if (v20) {
                         *(uint32_u *)&local_68[4] = 0xffffffff;
                     } else {
                         *(uint32_u *)&local_68[4] = (uint32_t)sub_145171ec0(v19);
                     }
-                    local_48 = v19;
+                    local_48 = (uint64_t)v19;
                     *(ptr_u *)local_58 = v1;
                     v21 = v1->f0x8_32;
                     if (v21 == v1->f0xc_32) {
@@ -130,13 +130,13 @@ uint64_t sub_1413fe390(struct s_1413fe390_0 *a1, struct s_1413fe390_1 *a2, uint6
                 } while (v3 < *(uint32_u *)local_68);
             }
             v25 = local_6d;
+            v3 = (v3 & 0xffffffffffffff00) | v25;
             if (v25 == 0) break;
             v26 = (struct s_1413fe390_35 *)a1->f0x18_64;
             if ((v26->f0x10_8 & 0x10) == 0) break;
             v2 = (struct s_1413fe390_33 *)v2->f0x20_64;
             *(uint64_u *)&local_58[8] = ((uint64_t)v26 & 0xffffffffffffff00) | 1;
             if (v2 == NULL) break;
-            v3 = (v3 & 0xffffffffffffff00) | v25;
         }
     }
     if (v1 != NULL) {

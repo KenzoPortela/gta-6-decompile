@@ -88,7 +88,7 @@ int8_t sub_14128cb60(struct class_1465a04e0 *a1)
             if ((uint8_t)v10 == 0) continue;
             v11 = a1->f0x498_64;
             if (v11 != 0) {
-                ((void (*)(FD_ANYARGS))sub_144d9c130)(v11,   &v10);
+                sub_144d9c130(v11,   &v10);
             }
             a1->f0x498_64 = 0;
             a1->f0x4a0_32 = 0;

@@ -62,7 +62,7 @@ _Static_assert(sizeof(struct class_14668abd0_vtbl) == 152, "");
     };
 struct class_14668a4f0 { union { struct class_14668a4f0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14668a4f0 
 #ifdef __cplusplus
-float vf7(); struct class_14668a4f0 * ctor(struct s_1410d9580_1 *a2, void *a3); struct class_14668a4f0 * deleting_dtor(uint32_t a2); uint128_t vf0(); uint64_t vf5(); uint64_t vf6(); void sub_144897270(struct s_140005a50_0 *a2); void vf1(uint32_t a2, uint64_t a3); void vf18(void *a2);
+float vf7(); int8_t vf18(void *a2); struct class_14668a4f0 * ctor(struct s_1410d9580_1 *a2, void *a3); struct class_14668a4f0 * deleting_dtor(uint32_t a2); uint128_t vf0(); uint64_t vf1(uint32_t a2, uint64_t a3); uint64_t vf5(); uint64_t vf6(); void sub_144897270(struct s_140005a50_0 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14668a4f0) == 320, "");
@@ -76,7 +76,7 @@ _Static_assert(sizeof(struct class_14668a4f0) == 320, "");
     uint8_t _pad_0xf2[30];
 struct class_14668abd0 { union { struct class_14668abd0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14668abd0 
 #ifdef __cplusplus
-float vf7(); int8_t vf6(); struct class_14668abd0 * ctor(struct s_1410d88b0_1 *a2, void *a3); struct class_14668abd0 * deleting_dtor(uint32_t a2); uint128_t vf0(); void vf1(uint32_t a2, uint32_t a3);
+float vf7(); int8_t vf6(); struct class_14668abd0 * ctor(struct s_1410d88b0_1 *a2, void *a3); struct class_14668abd0 * deleting_dtor(uint32_t a2); uint128_t vf0(); uint64_t vf1(uint32_t a2, uint32_t a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14668abd0) == 272, "");
@@ -232,7 +232,7 @@ int32_t sub_140233b20(struct s_140233b20_0 *a1, struct s_140233b20_1 *a2);
 void sub_140233c80(struct s_140233c80_0 *a1, uint64_t a2, uint64_t a3, uint128_t a4);
 uint64_t sub_140233cc0(struct s_140233cc0_0 *a1, uint64_t a2, uint64_t a3);
 int32_t sub_140233f40(uint64_t a1);
-void class_14668abd0__vf18(struct class_14668abd0 *self, void *a2);
+int8_t class_14668abd0__vf18(struct class_14668abd0 *self, void *a2);
 int32_t sub_140233f60(uint32_t a1);
 int32_t sub_140233f80(uint8_t a1);
 int32_t sub_140233fb0(uint32_t a1);

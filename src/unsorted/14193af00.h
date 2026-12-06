@@ -19,7 +19,7 @@ struct s_14193af00_0;
 struct s_140609a20_1;
 struct s_140113f50_32;
 
-void sub_14193af00(struct s_14193af00_0 *a1);
+int32_t sub_14193af00(struct s_14193af00_0 *a1);
 int8_t sub_14193b100(struct s_14193b100_0 *a1, uint32_t a2);
 int8_t sub_14193b150(struct s_14193b150_0 *a1, uint32_t a2);
 

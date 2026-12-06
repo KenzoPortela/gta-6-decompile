@@ -15,14 +15,14 @@ uint64_t sub_1452ffc50(uint32_t a1)
     if (v2 != (uint64_t)class_146309160__vf3) {
         return ((fn_t)v2)(v1, a1, class_146309160__vf3);
     }
-    return class_146309160__vf3((struct class_146309160 *)v1, a1);
+    return class_146309160__vf3((struct class_146309160 *)v1, a1, 128);
 }
 
 uint64_t class_146309160__vf3(struct class_146309160 *self, uint32_t a2)
 {
-    uint32_t v1, v3, v5, v6;
-    void *v2, *v4;
-    uint64_t v7;
+    uint32_t v1, v4, v6, v7;
+    void *v2, *v3, *v5;
+    uint64_t v8;
 
     if (a2 == 0) {
         return 0;
@@ -32,20 +32,21 @@ uint64_t class_146309160__vf3(struct class_146309160 *self, uint32_t a2)
         return 0;
     }
     v2 = *(ptr_u *)((void *)self - 48);
-    v3 = v1;
+    v3 = (void *)self - 176;
+    v4 = v1;
     for (;;) {
-        v4 = v2 + (uint64_t)v3 * 12;
-        if (*(uint32_u *)v4 == a2) break;
-        v5 = *(uint32_u *)(v4 + 8);
-        if (v5 == -1) {
+        v5 = v2 + (uint64_t)v4 * 12;
+        if (*(uint32_u *)v5 == a2) break;
+        v6 = *(uint32_u *)(v5 + 8);
+        if (v6 == -1) {
             return 0;
         }
-        v3 = v5;
+        v4 = v6;
     }
-    v6 = *(uint32_u *)(v4 + 4) & 0x3fffff;
-    if (v6 != 0x3fffff) {
-        v7 = *(uint64_u *)sub_144da24a0((void *)self - 176, ((*(uint32_u *)((void *)self - 164) & 0x3f) << 22) | v6);
-        return v7;
+    v7 = *(uint32_u *)(v5 + 4) & 0x3fffff;
+    if (v7 != 0x3fffff) {
+        v8 = *(uint64_u *)sub_144da24a0(v3, ((*(uint32_u *)((void *)self - 164) & 0x3f) << 22) | v7);
+        return v8;
     }
     return 0;
 }

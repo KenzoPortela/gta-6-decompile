@@ -49,14 +49,14 @@ void sub_1452ec7a0(struct class_146501de0 *a1)
                 a1->f0xba_8 = a1->f0xba_8 & 0x7f;
             }
         } else {
-            if (v5 != 0) goto L_1452ec854;
+            if (v5 != 0) goto L_b5;
             a1->f0xba_8 = a1->f0xba_8 & 0x7f;
         }
     }
     if ((v5 | ((uint32_t)sub_1452ec9d0(8193, v2) != -1)) == 0) {
         a1->f0xba_8 = a1->f0xba_8 & 0x7f;
     }
-L_1452ec854:
+L_b5:
     if ((a1->f0x99_8 & 7) == 4) {
         if (*(uint8_t *)(sub_144f2b4a0() + 99) == 0) {
             a1->f0xba_8 = a1->f0xba_8 & 0x7f;

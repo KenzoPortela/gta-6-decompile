@@ -54,12 +54,12 @@ int8_t sub_1412dac60(struct s_1412dac60_0 *a1, struct s_1412dac60_1 *a2)
     } else {
         a1->f0xb140_32 = 0;
         v13 = a1->f0xb26f_8;
+        v11 = v13;
         if (v13 < 0) {
             a1->f0xabf4_32 = 0;
         }
         v9 = 0;
         v10 = 0;
-        v11 = v13;
         v12 = (void *)a1 + 0xb26f;
     }
     v14 = (v11 & 0x5f) | (v9 | v10);

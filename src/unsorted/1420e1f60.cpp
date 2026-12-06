@@ -16,7 +16,7 @@ int32_t class_146616ef0::vf4(struct s_14004dc20_0 *a2)
     struct s_144ef6ee0_0 *v14;
     uint128_t local_28;
 
-    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
+    v1 = sub_144e6ea00(a2, this->f0x10_32);
     if (v1 == 0) {
         v2 = 0;
     } else {
@@ -31,9 +31,9 @@ int32_t class_146616ef0::vf4(struct s_14004dc20_0 *a2)
         v11 = this->f0x1e_8 == 0 ? v10 : v10 | 0x400000000;
         v12 = this->f0x1f_8 == 0 ? v11 : v11 | 0x80010000;
         v13 = this->f0x20_8;
-        v14 = ((struct s_14057d2e0_33 *)(*(ptr_u *)(*(uint64_u *)&g_14a9ec5b0 + 24)));
+        v14 = *(ptr_u *)(*(uint64_u *)&g_14a9ec5b0 + 24);
         local_28 = 0;
-        v15 = (uint32_t)sub_144ef66d0(v14, ((void *)(v1)), v13 == 0 ? v12 : v12 | 0x400000000000, 0, __unset(stack_28), __unset(stack_30));
+        v15 = (uint32_t)sub_144ef66d0(v14, v1, v13 == 0 ? v12 : v12 | 0x400000000000, 0, __unset(stack_28), __unset(stack_30));
         if ((int32_t)v15 < this->f0x14_8) {
             v2 = 0;
         } else {

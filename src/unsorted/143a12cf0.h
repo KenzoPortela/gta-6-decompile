@@ -80,7 +80,7 @@ struct s_1417642e0_57;
 struct s_14035ca10_32;
 struct s_140006d10_37;
 
-uint64_t sub_143a12cf0(struct s_143a12cf0_0 *a1, struct s_143a12cf0_1 *a2, uint64_t a3, struct s_143a12cf0_3 *a4, uint64_t a5, uint64_t a6, uint64_t a7);
+void sub_143a12cf0(struct s_143a12cf0_0 *a1, struct s_143a12cf0_1 *a2, uint64_t a3, struct s_143a12cf0_3 *a4, uint64_t a5, uint64_t a6, uint64_t a7);
 
 #ifdef __cplusplus
 }

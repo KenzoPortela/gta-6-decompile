@@ -98,7 +98,7 @@ void class_1462e6510::vf46(struct s_140118050_0 *a2, uint32_t a3, uint32_t a4, u
                 v20 = 0;
                 do {
                     if ((*(uint8_t *)(((char *)((void *)v15)) + (v20 << 2) + 446) & 1) != 0) {
-                        sub_144e74b90(((void *)(*(uint64_u *)(((char *)((void *)v15)) + (v20 << 3) + 160))), (__clobbered_rdx & 0xffffffffffffff00) | 16, (__clobbered_r8 & 0xffffffffffffff00) | 255, ((uint64_t)(local_148)));
+                        sub_144e74b90(((void *)(*(uint64_u *)(((char *)((void *)v15)) + (v20 << 3) + 160))), (__clobbered_rdx & 0xffffffffffffff00) | 16, (__clobbered_r8 & 0xffffffffffffff00) | 255);
                     }
                     v20 = v20 + 1;
                 } while (v19 != v20);

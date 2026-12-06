@@ -9,5 +9,5 @@
 void class_146730050::vf0(uint64_t a2, uint64_t a3)
 {
     ((struct class_14663e700 *)((struct class_14663e700 *)this))->vf0(a2, a3);
-    sub_141ca1e80(((struct s_14130e080_0 *)(((char *)((void *)this)) + 64)), a2, ((fn_t)(a3))); return;
+    sub_141ca1e80((void *)this + 64, a2, a3); return;
 }

@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_144ff8b20_32 s_1408a01b0_33
+#define s_144ff8b20_32 s_1408a01b0_16
 
 
 int8_t sub_144ff8b20(uint32_t a1);

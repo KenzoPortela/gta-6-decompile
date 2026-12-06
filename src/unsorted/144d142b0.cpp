@@ -9,16 +9,17 @@
 
 struct class_14674acb0 *class_14674acb0::vf2(uint32_t a2)
 {
-    void *v1, *v2;
+    struct class_14663bde0 *v1;
+    struct class_14663bde0 *v2;
 
-    this->vt = ((struct class_14674acb0_vtbl *)((void *)&g_14674acb0));
+    this->vt = (void *)&g_14674acb0;
     this->f0x40_64 = (uint64_t)&g_14674ad80;
     v1 = *(ptr_u *)&g_14abcc310;
-    VCALL(v1, 12)(v1, this->f0x58_64);
+    v1->vt->vf12__purecall(v1, this->f0x58_64);
     ((struct class_14663e320 *)((struct class_14663e320 *)this))->ctor_4();
     if (a2 != 0) {
         v2 = *(ptr_u *)&g_14abcc310;
-        VCALL(v2, 12)(v2, this);
+        v2->vt->vf12__purecall(v2, this);
     }
     return this;
 }

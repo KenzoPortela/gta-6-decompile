@@ -11,7 +11,7 @@
 #include "unsorted/141e0a510.h"
 #include "unsorted/14253df80.h"
 
-int32_t sub_140f03270(struct s_140f03270_0 *a1, uint128_t a2, uint32_t a3)
+void sub_140f03270(struct s_140f03270_0 *a1, uint128_t a2, uint32_t a3)
 {
     struct s_140f03270_33 *v1;
     uint64_t v2;
@@ -48,5 +48,5 @@ int32_t sub_140f03270(struct s_140f03270_0 *a1, uint128_t a2, uint32_t a3)
     v1->f0x10a0_64 = 0;
     v1->f0x10a8_8 = 0;
     v1->f0x124c_8 = 0;
-    return 0;
+    return;
 }

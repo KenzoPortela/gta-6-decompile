@@ -18,8 +18,11 @@ void sub_1409b35f0(struct s_1409b35f0_0 *a1, uint8_t a2)
     return;
 }
 
-void sub_1409b3630(struct s_1409b3630_0 *a1, uint8_t a2)
+int32_t sub_1409b3630(struct s_1409b3630_0 *a1, uint8_t a2)
 {
-    a1->f0x20_32 = a1->f0x20_32 | ((uint32_t)1 << (a2 & 0x1f));
-    return;
+    uint32_t v1, v2;
+
+    v1 = (uint32_t)1 << (a2 & 0x1f);
+    v2 = atomic_or32((uint64_t)&a1->f0x20_32, v1);
+    return v1;
 }

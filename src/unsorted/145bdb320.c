@@ -9,7 +9,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_145bdb320(struct class_146627820 *a1, struct s_145bdb320_1 *a2)
+uint64_t sub_145bdb320(struct class_146627820 *a1, struct s_145bdb320_1 *a2)
 {
     void *v1;
     uint32_t v2, v4;
@@ -27,7 +27,7 @@ void sub_145bdb320(struct class_146627820 *a1, struct s_145bdb320_1 *a2)
             if (v5 != 0 && v5 != *(uint64_u *)(*(uint64_u *)(a1->f0x2750_64 + (v3 << 3)) + 1392)) goto continue_b7;
             v6 = a2->f0x10_64;
             if (v6 == 0 || a1->f0x3070_64 == v6) {
-                sub_1401272f0(*(uint64_u *)(a1->f0x2750_64 + (v3 << 3)), a2);
+                sub_1401272f0(*(uint64_u *)(a1->f0x2750_64 + (v3 << 3)));
                 v4 = a1->f0x274c_32;
             }
         continue_b7:
@@ -36,7 +36,7 @@ void sub_145bdb320(struct class_146627820 *a1, struct s_145bdb320_1 *a2)
     }
     sub_141dd5eb0(a1, 2, 0xffffffff);
     *(uint128_u *)((void *)a1 + 0x30fc) = 0;
-    sub_144d9dab0(v1); return;
+    return sub_144d9dab0(v1);
 }
 
 void sub_145bdb3e0(struct class_146627820 *a1)
@@ -60,7 +60,7 @@ void sub_145bdb3e0(struct class_146627820 *a1)
         if (v6 == 0) {
             v2 = v3;
         } else {
-            sub_144d9c130(v6);
+            sub_144d9c130(v6, 4);
             v2 = a1->f0x2740_32;
         }
         if (v2 == 0) break;

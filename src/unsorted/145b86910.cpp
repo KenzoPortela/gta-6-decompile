@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/145b86910.h"
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140d078b0.h"
 #include "unsorted/141125d10.h"
@@ -25,7 +25,7 @@ void class_1467321f0::vf11(uint64_t a2, struct s_145b86910_2 *a3)
     v1 = a3->f0x0_32 & 0x1f;
     if (v1 != 10) {
         if (v1 != 12) {
-            sub_141126550(((struct s_140aa0d40_1 *)(a3)), local_2d, ((char *)((void *)this)) + 64);
+            sub_141126550(a3, local_2d, (void *)this + 64);
             goto L_b4;
         }
         v2 = a3->f0x10_64;
@@ -45,11 +45,11 @@ void class_1467321f0::vf11(uint64_t a2, struct s_145b86910_2 *a3)
         }
         this->f0x40_64 = (uint64_t)v5 + 128;
     } else {
-        sub_141126550(((struct s_140aa0d40_1 *)(a3)), local_2d, ((char *)((void *)this)) + 64);
+        sub_141126550(a3, local_2d, (void *)this + 64);
     }
 L_b4:
     if ((uint32_t)a2 != 1) {
-        sub_140d3fc30(((struct s_140d3fc30_0 *)(((char *)((void *)a3)) + 32)), &local_2e, &local_2c);
+        sub_140d3fc30((void *)a3 + 32, &local_2e, &local_2c);
         if (local_2e == 1) {
             this->f0x50_32 = local_2c;
         }

@@ -5,8 +5,8 @@
 #include "unsorted/144e3af50.h"
 #include "unsorted/144fefc30.h"
 
-void class_146704570::vf16()
+int32_t class_146704570::vf16()
 {
     sub_144e3af50(((char *)((void *)this)) + 156);
-    sub_144fefc30(((char *)((void *)this)) + 152); return;
+    return sub_144fefc30(((char *)((void *)this)) + 152);
 }

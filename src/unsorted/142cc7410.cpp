@@ -25,11 +25,11 @@ uint64_t class_1463651e0::vf19(struct s_14004dc20_0 *a2)
     if (v3 != 2) {
         v2 = (struct s_142cc7410_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | v3);
     } else {
-        v2 = (struct s_142cc7410_33 *)sub_144eb7510(((struct s_14019bd30_0 *)(*(uint64_u *)(sub_144da10f0(v1->f0x9c_32) + 1616))), 362);
+        v2 = (struct s_142cc7410_33 *)sub_144eb7510(*(uint64_u *)(sub_144da10f0(v1->f0x9c_32) + 1616), 362);
         if (v2 != NULL) {
-            v4 = *(uint32_u *)(((char *)((void *)v2)) + 520);
+            v4 = *(uint32_u *)((void *)v2 + 520);
             if (!((v4 >> 9) & 1)) {
-                *(uint32_u *)(((char *)((void *)v2)) + 520) = v4 | 0x200;
+                *(uint32_u *)((void *)v2 + 520) = v4 | 0x200;
             }
         }
     }

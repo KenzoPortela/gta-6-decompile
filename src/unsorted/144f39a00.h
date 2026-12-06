@@ -145,7 +145,7 @@ void *sub_144f3a1d0(uint32_t a1);
 void *sub_144f3a220(uint32_t a1);
 int8_t sub_144f3a280(struct s_144f3a280_0 *a1);
 void sub_144f3a3f0(struct class_1461fb5e0 *a1);
-void class_1461fb7d0__vf5(struct class_1461fb7d0 *self, struct s_144f3a5b0_1 *a2, uint8_t a3);
+uint64_t class_1461fb7d0__vf5(struct class_1461fb7d0 *self, struct s_144f3a5b0_1 *a2, uint8_t a3);
 
 #ifdef __cplusplus
 }

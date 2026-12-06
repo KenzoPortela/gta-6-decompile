@@ -22,7 +22,7 @@ void sub_14455af10(struct s_14455af10_0 *a1)
             a1->f0x60_64 = 0;
             return;
         }
-        if ((uint8_t)VCALL(v3, 3)(v3, 1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 3))(v3, 1)   != 0) {
             return;
         }
         v3 = (void *)a1->f0x60_64;

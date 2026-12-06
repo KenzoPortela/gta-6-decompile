@@ -4,18 +4,19 @@
 
 float sub_144e686a0(uint32_t a1, void *a2)
 {
-    uint64_t v1, v3;
-    uint32_t v2;
+    uint64_t v1, v2, v4;
+    uint32_t v3;
 
     if (a1 != 0) {
         v1 = a1;
-        v2 = 0;
+        v2 = (v1 << 2) + (v1 << 4);
         v3 = 0;
+        v4 = 0;
         for (;;) {
-            v2 = as_u32(as_f32(v2) + *(float_u *)(a2 + v3));
-            v3 = v3 + 20;
-            if ((v1 << 2) + (v1 << 4) == v3) {
-                return as_f32(v2);
+            v3 = as_u32(as_f32(v3) + *(float_u *)(a2 + v4));
+            v4 = v4 + 20;
+            if (v2 == v4) {
+                return as_f32(v3);
             }
         }
     }

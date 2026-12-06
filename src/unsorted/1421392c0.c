@@ -30,7 +30,10 @@ int8_t sub_1421392c0(uint32_t a1)
         v3 = (struct s_1421392c0_34 *)sub_144eb3640(a1);
         if (v3 != NULL && v3->f0x3e27_8 == 0) {
             v4 = v2->f0x2b_8;
-            if (v4 > 10 || !(((uint32_t)1952 >> ((uint32_t)v4 & 0x1f)) & 1)) {
+            if (v4 > 10) {
+                return 0;
+            }
+            if (!(((uint32_t)1952 >> ((uint32_t)v4 & 0x1f)) & 1)) {
                 return 0;
             }
         }

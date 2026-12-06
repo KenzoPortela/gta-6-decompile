@@ -53,7 +53,7 @@ struct class_146500670;
 struct s_1400016d0_33;
 
 int8_t sub_144fc2800(uint8_t a1);
-int8_t sub_144fc2810(struct class_146500670 *a1, uint8_t a2);
+void sub_144fc2810(struct class_146500670 *a1, uint8_t a2);
 void *sub_144fc2820(uint32_t a1, void *a2);
 
 #ifdef __cplusplus

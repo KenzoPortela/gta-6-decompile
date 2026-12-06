@@ -10,8 +10,8 @@ extern "C" {
 #define s_142e050f0_40 s_1409a12c0_33
 #define s_142e050f0_41 s_140127da0_36
 #define s_142e050f0_42 s_1400019e0_34
+#define s_142e053a0_16 s_1409a12c0_33
 #define s_142e053a0_32 s_140001440_32
-#define s_142e053a0_33 s_1409a12c0_33
 #define s_142e05400_0 s_1400095e0_32
 
 struct s_142e050f0_0 {
@@ -57,11 +57,12 @@ _Static_assert(sizeof(struct s_142e053a0_0) == 16, "");
 struct s_142e050f0_0;
 struct s_1400016d0_33;
 struct s_142e053a0_0;
+struct s_1409a12c0_33;
 struct s_1400095e0_32;
 
-void sub_142e050f0(struct s_142e050f0_0 *a1, uint32_t a2, struct s_142e050f0_2 *a3);
-void sub_142e053a0(struct s_142e053a0_0 *a1);
-void sub_142e05400(struct s_142e05400_0 *a1, uint32_t a2);
+int32_t sub_142e050f0(struct s_142e050f0_0 *a1, uint32_t a2, struct s_142e050f0_2 *a3);
+struct s_142e053a0_16 *sub_142e053a0(struct s_142e053a0_0 *a1);
+int32_t sub_142e05400(struct s_142e05400_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

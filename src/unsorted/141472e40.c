@@ -11,9 +11,10 @@
 
 void sub_141472e40(struct s_141472e40_0 *a1, struct s_141472e40_1 *a2, uint128_t a3)
 {
-    uint32_t v1, v3, v5;
+    uint32_t v1, v3, v6;
     uint64_t v2;
-    int64_t v4;
+    void *v4;
+    int64_t v5;
     uint32_t local_50;
     uint32_t local_4c;
 
@@ -31,12 +32,13 @@ void sub_141472e40(struct s_141472e40_0 *a1, struct s_141472e40_1 *a2, uint128_t
     } else {
         v3 = a1->f0xc14_32;
         if (v3 != -1) {
-            v4 = v3;
+            v4 = (void *)a1 + 544;
+            v5 = v3;
             for (;;) {
-                ((void (*)(FD_ANYARGS))sub_145761940)((void *)a1 + 544, v4, a3,   &a3);
-                v5 = a1->f0xc14_32;
-                if (((as_f32((uint32_t)a3) > 0.0f) & (v5 != -1)) == 0) break;
-                v4 = v5;
+                sub_145761940(v4, v5, a3,   &a3);
+                v6 = a1->f0xc14_32;
+                if (((as_f32((uint32_t)a3) > 0.0f) & (v6 != -1)) == 0) break;
+                v5 = v6;
             }
         }
     }

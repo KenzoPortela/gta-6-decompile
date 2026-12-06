@@ -6,7 +6,7 @@
 
 int32_t sub_1418e7220(void)
 {
-    if ((uint8_t)sub_1455dca58() == 0) {
+    if ((uint8_t)sub_1455dca58(10)   == 0) {
         return 0;
     }
     return sub_1418e7250();

@@ -14,7 +14,7 @@ void sub_1401da390(void *a1)
     }
     v1 = *(ptr_u *)&g_14712b5f8;
     if (v1 != NULL) {
-        if ((uint8_t)v1->vt->vf25(v1, a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))v1->vt->vf25)(v1, a1)   != 0) {
             sub_140093420(*(uint64_u *)&g_14712b5f8, a1); return;
         }
     }

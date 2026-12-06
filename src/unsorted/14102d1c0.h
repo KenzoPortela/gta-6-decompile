@@ -15,12 +15,11 @@ struct s_14102d1c0_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14102d1c0_0) == 30, "");
 
-struct s_14102d1c0_0;
+struct class_1461ecf98;
 struct s_140004430_0;
 
 extern uint64_t g_1491884f0;
 
-void sub_14102d1c0(struct s_14102d1c0_0 *a1, struct s_14102d1c0_1 *a2);
 
 #ifdef __cplusplus
 }

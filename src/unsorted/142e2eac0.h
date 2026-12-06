@@ -16,7 +16,7 @@ extern "C" {
 #define s_142e2ee90_33 s_140001550_32
 #define s_142e2ee90_34 s_14000b5b0_33
 #define s_142e2ee90_35 s_140001440_34
-#define s_142e2ee90_36 s_140003ab0_36
+#define s_142e2ee90_36 s_140001140_32
 #define s_142e2ee90_37 s_140001440_34
 #define s_142e2ee90_38 s_140003a10_33
 #define s_142e2ee90_39 s_140003fc0_33
@@ -53,12 +53,12 @@ extern const uint8_t g_146168480[];
 void sub_142e2eac0(void);
 void sub_142e2ee90(struct s_142e2ee90_0 *a1);
 void sub_142e2f850(struct s_142e2f850_0 *a1);
-uint64_t sub_142e2fd00(struct s_142e2fd00_0 *a1);
+void sub_142e2fd00(struct s_142e2fd00_0 *a1);
 void sub_142e2fdc0(struct s_142e2fdc0_0 *a1);
 void sub_142e2ffd0(struct s_142e2ffd0_0 *a1);
 float sub_142e302d0(struct s_142e302d0_0 *a1);
 int8_t sub_142e30340(uint8_t a1, uint32_t a2);
-uint64_t sub_142e30360(uint32_t a1, struct s_142e30360_1 *a2);
+void sub_142e30360(uint32_t a1, struct s_142e30360_1 *a2);
 int8_t sub_142e30a00(void *a1);
 
 #ifdef __cplusplus

@@ -10,7 +10,7 @@ void sub_1432ebc00(void *a1, void *a2)
 
 void *sub_1432ebc20(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0x457cda12)   != 0 ? a1 : NULL;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x457cda12)   != 0 ? a1 : NULL;
 }
 
 void *sub_1432ebc50(void *a1)

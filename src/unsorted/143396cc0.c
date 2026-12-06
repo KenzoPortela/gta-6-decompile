@@ -583,7 +583,7 @@ void sub_143397a30(struct s_143397a30_0 *a1)
     v9 = (void *)v1 + 112;
     local_58 = *(uint128_t *)v9;
     sub_144dc3790(&local_58, local_48);
-    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_48, 0,   &v10);
+    sub_144e75ec0(local_48, 0,   &v10);
     v11 = v7->f0x130_f32;
     if (as_f32((uint32_t)v10) > v11 * v11) {
         return;
@@ -628,11 +628,10 @@ void sub_143397a30(struct s_143397a30_0 *a1)
     return;
 }
 
-uint64_t sub_143397c60(struct s_143397c60_0 *a1)
+void sub_143397c60(struct s_143397c60_0 *a1)
 {
-    uint64_t v1, v4, v5, v6, v7;
+    uint64_t v1, v3, v4, v5;
     struct s_143397c60_32 *v2;
-    uint8_t v3;
     uint8_t local_89;
     uint8_t local_88[48];
     uint8_t local_58[24];
@@ -642,29 +641,25 @@ uint64_t sub_143397c60(struct s_143397c60_0 *a1)
     *(uint128_t *)local_58 = *(uint128_u *)a1;
     v2 = (struct s_143397c60_32 *)sub_140058310(local_58, v1, &local_89, 0, 0, 0);
     if (v2 == NULL) {
-        return (uint64_t)v2;
+        return;
     }
     sub_144e911f0(v2, local_88, (void *)a1 + 32);
-    v3 = a1->f0x70_8;
-    v2->f0x42b_8 = v3;
-    if (a1->f0x64_32 < 3) {
-        v4 = ((uint64_t)v2 & 0xffffffffffffff00) | v3;
-    } else {
-        v5 = 32;
-        v6 = 0;
+    v2->f0x42b_8 = a1->f0x70_8;
+    if (a1->f0x64_32 >= 3) {
+        v3 = 32;
+        v4 = 0;
         do {
-            v7 = a1->f0x68_64 + v5;
-            *(uint128_t *)local_88 = *(uint128_t *)(v7 - 32);
-            *(uint128_t *)&local_88[16] = *(uint128_t *)(v7 - 16);
-            *(uint128_t *)&local_88[32] = *(uint128_t *)v7;
+            v5 = a1->f0x68_64 + v3;
+            *(uint128_t *)local_88 = *(uint128_t *)(v5 - 32);
+            *(uint128_t *)&local_88[16] = *(uint128_t *)(v5 - 16);
+            *(uint128_t *)&local_88[32] = *(uint128_t *)v5;
             sub_1408c3170(v2, local_88);
-            v6 = v6 + 1;
-            v4 = a1->f0x64_32 / 3;
-            v5 = v5 + 48;
-        } while (v6 < v4);
+            v4 = v4 + 1;
+            v3 = v3 + 48;
+        } while (v4 < a1->f0x64_32 / 3);
     }
     if (local_89 != 0) {
-        return sub_140b6c9d0(v2);
+        sub_140b6c9d0(v2); return;
     }
-    return v4;
+    return;
 }

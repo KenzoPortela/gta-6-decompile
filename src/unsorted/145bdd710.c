@@ -7,12 +7,12 @@
 #include "unsorted/144d9f7c0.h"
 #include "unsorted/144f136d0.h"
 
-float sub_145bdd710(void *a1, void *a2, uint8_t a3, uint128_t a4, uint64_t a5, uint64_t a6)
+void sub_145bdd710(void *a1, void *a2, uint8_t a3, uint128_t a4, uint64_t a5, uint64_t a6)
 {
     struct s_145bdd710_33 *v1;
     uint64_t v2;
     bool v3;
-    float v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v15;
+    float v4, v5, v6, v7, v8, v9, v10, v11, v12, v13;
     struct s_145bdd710_32 *v14;
 
     v1 = (struct s_145bdd710_33 *)a5;
@@ -62,7 +62,6 @@ float sub_145bdd710(void *a1, void *a2, uint8_t a3, uint128_t a4, uint64_t a5, u
         }
     }
     *(float_u *)a1 = v11 * *(float_u *)a1;
-    v15 = v13 * *(float_u *)a2;
-    *(float_u *)a2 = v15;
-    return v15;
+    *(float_u *)a2 = v13 * *(float_u *)a2;
+    return;
 }

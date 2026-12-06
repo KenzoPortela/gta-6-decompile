@@ -11,7 +11,7 @@ int8_t sub_1443c0df0(void *a1, void *a2, void *a3, uint128_t a4)
     uint128_t local_48;
 
     local_48 = *(uint128_t *)a1;
-    if ((uint8_t)VCALL(a3, 22)(a3, &local_48)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 22))(a3, &local_48)   == 0) {
         local_58 = *(uint128_t *)a1;
         VCALL(a3, 27)(a3, &local_58, &local_68);
     } else {

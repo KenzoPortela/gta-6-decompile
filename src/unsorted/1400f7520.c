@@ -9,8 +9,8 @@ uint64_t sub_1400f7520(uint8_t a1, struct s_1400f7520_1 *a2)
     uint64_t v2;
 
     v1 = (a1 >> 2) & 3;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
-        if (__builtin_expect(!!(v1 != 1), 0)) {
+    if (v1 != 0) {
+        if (v1 != 1) {
             if (v1 != 2) {
                 return 0;
             }

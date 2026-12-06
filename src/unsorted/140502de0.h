@@ -40,6 +40,7 @@ extern "C" {
 #define s_14050b3f0_0 s_1400fb5b0_0
 #define s_14050b7e0_0 s_14050b3f0_0
 #define s_140f3d010_0 s_1401afbd0_36
+#define s_1415498b0_0 s_140014c60_34
 #define s_1418950b0_0 s_1405054d0_0
 #define s_1427f50f0_0 s_1406ac9c0_0
 #define s_1436dcc30_0 s_14016e410_2
@@ -165,6 +166,7 @@ struct s_1400fb5b0_0;
 struct s_14050b590_0;
 struct s_1400fb5b0_0;
 struct s_1401afbd0_36;
+struct s_140014c60_34;
 struct s_1405054d0_0;
 struct s_1406ac9c0_0;
 struct s_14016e410_2;
@@ -236,7 +238,7 @@ uint64_t sub_140508870(void *a1, uint64_t a2, uint8_t a3);
 void sub_1405088f0(struct s_1405088f0_0 *a1, uint8_t a2);
 int32_t sub_140508910(struct s_140508910_0 *a1);
 int8_t sub_140508940(void *a1, uint8_t a2);
-int8_t sub_140508970(void *a1, uint64_t a2);
+void sub_140508970(void *a1, uint64_t a2);
 int32_t sub_1405089a0(struct s_1405089a0_0 *a1);
 uint64_t sub_1405089d0(struct s_1405089d0_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4);
 void *sub_140508c80(void);
@@ -251,7 +253,7 @@ void sub_140508df0(struct s_140508df0_0 *a1, uint32_t a2);
 void sub_140508e20(struct s_140508e20_0 *a1, uint32_t a2);
 void sub_140508e50(struct s_140508e50_0 *a1, uint32_t a2, struct s_140508e50_2 *a3, uint32_t a4, uint64_t a5);
 int8_t sub_140508e80(struct s_140508e80_0 *a1);
-void sub_140508ec0(struct s_140508ec0_0 *a1, uint32_t a2);
+uint64_t sub_140508ec0(struct s_140508ec0_0 *a1, uint32_t a2);
 int32_t sub_140508ef0(struct s_140508ef0_0 *a1, uint16_t a2, uint8_t a3);
 void sub_140508f30(void *a1, void *a2, uint64_t a3, uint32_t a4);
 void sub_140509740(struct s_140509740_0 *a1);
@@ -272,9 +274,9 @@ void sub_14050a400(void *a1, struct s_14050a400_1 *a2, uint8_t a3, uint8_t a4);
 int8_t sub_14050a870(struct s_14050a870_0 *a1);
 int8_t sub_14050a880(struct s_14050a880_0 *a1);
 void sub_14050a8b0(struct s_14050a8b0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5);
-void sub_14050ac40(struct s_14050ac40_0 *a1, void *a2);
+uint64_t sub_14050ac40(struct s_14050ac40_0 *a1, void *a2);
 uint64_t sub_14050ac80(struct s_14050ac80_0 *a1, void *a2);
-uint128_t sub_14050acd0(struct s_14050acd0_0 *a1, uint32_t a2, void *a3, uint8_t a4);
+void sub_14050acd0(struct s_14050acd0_0 *a1, uint32_t a2, void *a3, uint8_t a4);
 void sub_14050ad60(struct s_14050ad60_0 *a1, void *a2);
 struct s_14050b2e0_0 *sub_14050b2e0(struct s_14050b2e0_0 *a1);
 void sub_14050b320(struct s_14050b320_0 *a1, uint32_t a2);

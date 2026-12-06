@@ -14,7 +14,7 @@ struct s_1400016d0_33;
 
 extern v128_t g_14999eee0;
 
-void sub_1404a98e0(struct s_1404a98f0_0 *a1);
+int32_t sub_1404a98e0(struct s_1404a98f0_0 *a1);
 int32_t sub_1404a98f0(struct s_1404a98f0_0 *a1);
 void sub_1404a9aa0(void *a1, void *a2);
 void sub_1404a9ad0(void *a1, void *a2);

@@ -3,7 +3,7 @@
 #include "unsorted/145f316f0.h"
 #include "unsorted/140096e60.h"
 
-void sub_145f316f0(void *a1, struct s_145f316f0_1 *a2)
+void *sub_145f316f0(void *a1, struct s_145f316f0_1 *a2)
 {
     void *v1;
 
@@ -11,5 +11,5 @@ void sub_145f316f0(void *a1, struct s_145f316f0_1 *a2)
     if (v1 != NULL) {
         *(uint128_t *)(v1 + 384) = *(uint128_t *)a1;
     }
-    return;
+    return v1;
 }

@@ -73,7 +73,7 @@ struct class_14652b870;
 extern uint32_t g_14927f8a8;
 extern uint32_t g_14927f8b0;
 
-uint64_t sub_1452e9080(void);
+void sub_1452e9080(void);
 int32_t sub_1452e94d0(int32_t a1, struct s_1452e94d0_1 *a2, uint64_t a3);
 int32_t sub_1452e99d0(struct s_1452e99d0_0 *a1, struct s_1452e99d0_1 *a2);
 int32_t sub_1452e9ac0(struct s_1452e9ac0_0 *a1, struct s_1452e9ac0_1 *a2);

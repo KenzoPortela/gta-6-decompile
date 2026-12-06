@@ -4,13 +4,13 @@
 #include "unsorted/140204a00.h"
 #include "unsorted/144da7570.h"
 
-void sub_145591150(void *a1, void *a2, struct s_144da75c0_2 *a3)
+uint64_t sub_145591150(void *a1, void *a2, struct s_144da75c0_2 *a3)
 {
     uint64_t v1;
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 24);
     if (v1 != (uint64_t)sub_144da75c0) {
-        ((fn_t)v1)(a1, a2, a3, sub_144da75c0); return;
+        return ((fn_t)v1)(a1, a2, a3, sub_144da75c0);
     }
-    sub_144da75c0(a1, a2, a3); return;
+    return sub_144da75c0(a1, a2, a3, 192);
 }

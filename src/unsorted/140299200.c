@@ -3,9 +3,9 @@
 #include "unsorted/140299200.h"
 #include "unsorted/1400bcb20.h"
 
-void sub_140299200(void)
+int8_t sub_140299200(void)
 {
-    sub_140299210(); return;
+    return sub_140299210();
 }
 
 int8_t sub_140299210(void)

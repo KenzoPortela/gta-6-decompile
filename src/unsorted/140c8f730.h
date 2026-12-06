@@ -29,7 +29,7 @@ extern "C" {
 #define s_140c900f0_36 s_140003fc0_0
 #define s_140c903f0_32 s_140002320_36
 #define s_140c903f0_33 s_1401648f0_32
-#define s_140c903f0_34 s_140141710_33
+#define s_140c903f0_34 s_1401416f0_16
 
 struct s_140c8f740_34 {
     uint32_t f0x0_32;

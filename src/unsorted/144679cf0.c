@@ -41,7 +41,7 @@ void sub_144679cf0(struct s_144679cf0_0 *a1, void *a2)
     v3 = (struct s_144679cf0_33 *)sub_144ecfea0(sub_144d9f7c0(v2));
     v4 = v3->f0x10_32;
     local_a8 = *(uint128_t *)v3;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_a8, v4, 1,   &v5);
+    sub_144edcc50(&local_a8, v4, 1,   &v5);
     local_b8 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_b8, local_88);
     v6 = sub_1443bb710(local_88, v5, local_78);

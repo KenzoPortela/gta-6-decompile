@@ -14,7 +14,7 @@ int8_t sub_1409de500(void)
     return 1;
 }
 
-int32_t class_146546b40::sub_1409de520()
+void class_146546b40::sub_1409de520()
 {
     this->f0x38f8_64 = (uint64_t)sub_143d82ab0;
     this->f0x3900_32 = 0;
@@ -32,5 +32,5 @@ int32_t class_146546b40::sub_1409de520()
     this->f0x3a50_32 = 0;
     this->f0x3a54_16 = 4101;
     this->f0x3a50_16 = 1;
-    return 0;
+    return;
 }

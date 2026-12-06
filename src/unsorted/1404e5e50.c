@@ -5,13 +5,13 @@
 #include "unsorted/144f5d9a0.h"
 #include "unsorted/1452d88f0.h"
 
-int32_t sub_1404e5e50(struct s_1404e5e50_0 *a1, void *a2)
+void sub_1404e5e50(struct s_1404e5e50_0 *a1, void *a2)
 {
     uint32_t v1, v3, v5;
     int32_t v2, v7;
     void *v4, *v6;
 
-    v1 = (uint32_t)VCALL(a2, 41)(a2);
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 41))(a2);
     v2 = v1 < 21 ? v1 : 21;
     v3 = v2 * 5;
     if (a1->f0x10_32 < v3) {
@@ -36,5 +36,5 @@ int32_t sub_1404e5e50(struct s_1404e5e50_0 *a1, void *a2)
     }
     a1->f0x14_32 = 0;
     a1->f0x4_32 = 0;
-    return 0;
+    return;
 }

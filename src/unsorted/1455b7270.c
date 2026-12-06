@@ -6,7 +6,7 @@
 
 int32_t sub_1455b7270(struct s_1455b7270_0 *a1, struct s_1455b7270_1 *a2, int32_t a3)
 {
-    uint32_t v1;
+    uint32_t v1, v6;
     int32_t v2, v3, v4, v5;
 
     if (a3 == -1 && a1->f0x21_8 != 0) {
@@ -25,8 +25,9 @@ int32_t sub_1455b7270(struct s_1455b7270_0 *a1, struct s_1455b7270_1 *a2, int32_
     if ((int32_t)a1->f0x14_32 >= v4) {
         v5 = v3 + a2->f0x14_32;
         if ((int32_t)a1->f0x18_32 <= v5) {
+            v6 = ((uint64_t)(uint32_t)v4 & 0xffffffffffffff00) | 1;
             if ((int32_t)a1->f0x1c_32 >= v5) {
-                return ((uint64_t)(uint32_t)v4 & 0xffffffffffffff00) | 1;
+                return v6;
             }
         }
     }

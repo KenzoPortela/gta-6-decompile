@@ -22,13 +22,16 @@ void sub_14026cce0(uint32_t a1)
         v6 = *(ptr_u *)&g_14ab7f648;
         v7 = v5 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-        if ((v5 ^ v8) <= 0x1ffff && (v9 = v6->f0x30_32, (v8 & v9) == v9)) {
-            v10 = (void *)v6->f0x0_64;
-            if (v10 != NULL) {
-                v11 = v10 + v7 * v6->f0x8_32;
-                if ((uint32_t)sub_1454b6840(v11) == 1) {
-                    v12 = v11 + 112;
-                    *(uint8_t *)v12 = *(uint8_t *)v12 & 0xfb;
+        if ((v5 ^ v8) <= 0x1ffff) {
+            v9 = v6->f0x30_32;
+            if ((v8 & v9) == v9) {
+                v10 = (void *)v6->f0x0_64;
+                if (v10 != NULL) {
+                    v11 = v10 + v7 * v6->f0x8_32;
+                    if ((uint32_t)sub_1454b6840(v11) == 1) {
+                        v12 = v11 + 112;
+                        *(uint8_t *)v12 = *(uint8_t *)v12 & 0xfb;
+                    }
                 }
             }
         }

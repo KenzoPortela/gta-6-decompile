@@ -16,7 +16,7 @@ void class_1465d1d40::vf9(struct s_1402018a0_1 *a2)
     if (v1 != NULL) {
         v2 = v1->f0x10_32;
         if (v2 != 0) {
-            sub_14042fa70(((struct s_1400199d0_0 *)(a2->f0x50_64)), v2, this->f0x50_32); return;
+            sub_14042fa70(((struct class_14633aab0 *)(a2->f0x50_64)), v2, this->f0x50_32); return;
         }
     }
     return;

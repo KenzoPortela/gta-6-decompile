@@ -10,7 +10,7 @@ uint64_t class_146629350::vf70(int32_t a2, void *a3)
 
     v1 = this->f0x690_64;
     if (v1 != 0) {
-        return sub_14240e6d0(((void *)(v1)), (uint32_t)a2, a3);
+        return sub_14240e6d0(v1, (uint32_t)a2, a3);
     }
     return 0;
 }

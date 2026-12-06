@@ -18,10 +18,10 @@
 
 void sub_14573d2d0(struct s_14573d2d0_0 *a1, struct s_14573d2d0_1 *a2)
 {
-    void *v1, *v4, *v5, *v6, *v12, *v15, *v18;
-    uint64_t v2, v3, v10, v11, v17;
-    uint16_t v7, v19;
-    struct s_14573d2d0_32 *v8, *v20;
+    void *v1, *v4, *v5, *v6, *v12, *v15, *v17, *v20;
+    uint64_t v2, v3, v10, v11, v18, v19;
+    uint16_t v7, v21;
+    struct s_14573d2d0_32 *v8, *v22;
     int32_t v9, v13;
     uint32_t v14, v16;
     uint8_t local_58[24];
@@ -73,19 +73,21 @@ void sub_14573d2d0(struct s_14573d2d0_0 *a1, struct s_14573d2d0_1 *a2)
         } while (v2 < a2->f0x10_16);
         if ((uint16_t)v3 != 0) {
             v16 = *(uint32_u *)&local_58[8];
-            v17 = 0;
+            v17 = (void *)a1 + 88;
+            v18 = (uint32_t)(uint16_t)(v16 + ((uint16_t)v16 == 0)) << 4;
+            v19 = 0;
             do {
-                v18 = v1 + v17;
-                sub_14573d490((void *)a1 + 88, *(uint64_u *)(v18 + 8), *(uint64_u *)v18);
-                v17 = v17 + 16;
-            } while ((uint32_t)(uint16_t)(v16 + ((uint16_t)v16 == 0)) << 4 != v17);
+                v20 = v1 + v19;
+                sub_14573d490(v17, *(uint64_u *)(v20 + 8), *(uint64_u *)v20);
+                v19 = v19 + 16;
+            } while (v18 != v19);
         }
     }
     if (a1->f0x58_8 == 0) {
-        v19 = a1->f0x68_16;
-        if (v19 != 0) {
-            v20 = (struct s_14573d2d0_32 *)a1->f0x60_64;
-            sub_14573d500(v20, (void *)v20 + ((uint32_t)v19 << 5), v19);
+        v21 = a1->f0x68_16;
+        if (v21 != 0) {
+            v22 = (struct s_14573d2d0_32 *)a1->f0x60_64;
+            sub_14573d500(v22, (void *)v22 + ((uint32_t)v21 << 5), v21);
         }
         a1->f0x58_8 = 1;
     }
@@ -177,7 +179,7 @@ void sub_14573d500(struct s_1435ff8f0_1 *a1, void *a2, uint64_t a3)
     return;
 }
 
-void *sub_14573d670(struct s_14573d670_0 *a1, void *a2)
+void sub_14573d670(struct s_14573d670_0 *a1, void *a2)
 {
     struct s_14573d670_0 *v1, *v2, *v10;
     uint64_t v3, v6, v15, v18, v20;
@@ -188,7 +190,7 @@ void *sub_14573d670(struct s_14573d670_0 *a1, void *a2)
     void *v16;
 
     if ((((void *)&a1->f0x20_32 == a2) | (a1 == a2)) != 0) {
-        return a2;
+        return;
     }
     v1 = a1;
     v2 = (void *)a1 + 32;
@@ -257,11 +259,11 @@ void *sub_14573d670(struct s_14573d670_0 *a1, void *a2)
             v16 = (void *)a1 + 26;
         }
         *(uint16_u *)v16 = (uint16_t)(v5 >> 16);
+        v4 = (void *)v4 + 32;
+        v3 = v3 - 32;
         if ((void *)&v2->f0x20_32 == a2) break;
         v1 = v2;
         v2 = (void *)v2 + 32;
-        v3 = v3 - 32;
-        v4 = (void *)v4 + 32;
     }
-    return a2;
+    return;
 }

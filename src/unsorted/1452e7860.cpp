@@ -26,9 +26,9 @@ void sub_1452e7860(struct s_1452e7860_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
     uint64_t rdi;
     uint64_t rbx;
     struct s_1452e7860_32 *v1;
-    uint64_t v2, v3;
-    uint16_t v4;
-    uint128_t v5;
+    uint64_t v2, v3, v4, v6;
+    uint16_t v5;
+    uint128_t v7;
     uint8_t local_b8[8];
     uint8_t local_b0[64];
     uint8_t local_70[56];
@@ -54,27 +54,29 @@ void sub_1452e7860(struct s_1452e7860_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
         return;
     }
     v2 = sub_1452e7a80(a1);
+    v3 = (v2 + 15) & 0xfffffffffffffff0;
     __chkstk();
-    v3 = (uint64_t)local_b8 - ((v2 + 15) & 0xfffffffffffffff0);
-    ((struct class_1461ecb50 *)((struct class_1461ecb50 *)local_b0))->ctor(v3, v2);
-    v4 = (uint16_t)sub_1452e79e0(((struct s_14002eb40_47 *)(a1->f0x38_64)));
+    v4 = (uint64_t)local_b8 - v3;
+    ((struct class_1461ecb50 *)((struct class_1461ecb50 *)local_b0))->ctor(v4, v2);
+    v5 = (uint16_t)sub_1452e79e0(a1->f0x38_64);
+    v6 = (uint32_t)(((uint64_t)v5 << 3) + 15) & 0xfffffff0;
     __chkstk();
-    v5 = *(uint128_t *)&g_149fee650;
+    v7 = *(uint128_t *)&g_149fee650;
     *(uint32_u *)&local_70[24] = *(uint32_u *)&g_149fee660;
-    *(uint128_u *)&local_70[8] = v5;
+    *(uint128_u *)&local_70[8] = v7;
     *(uint32_u *)&local_70[44] = 0;
-    *(uint64_u *)&local_70[48] = v3 - ((uint32_t)(((uint64_t)v4 << 3) + 15) & 0xfffffff0);
-    *(uint32_u *)&local_70[40] = v4;
+    *(uint64_u *)&local_70[48] = v4 - v6;
+    *(uint32_u *)&local_70[40] = v5;
     *(uint64_u *)local_70 = 0x200000002;
     *(uint64_u *)&local_70[28] = 0x3a83126f3f000000;
-    if ((uint32_t)sub_140516410(a1, ((struct class_1461ecb50 *)(local_b0)), ((struct s_1400856c0_33 *)(local_70)), 0) == 0) {
+    if ((uint32_t)sub_140516410(a1, local_b0, local_70, 0) == 0) {
         if ((a1->f0x1c_8 & 0x40) != 0) {
             local_38 = 0;
-            sub_141297be0(a1, ((uint64_t)(&local_38)));
+            sub_141297be0(a1, &local_38);
         }
-        sub_1405169c0(v1, ((uint64_t)(local_70)));
+        sub_1405169c0(v1, local_70);
     }
-    sub_1452e7a40(((struct class_1461ecb50 *)(local_b0)));
+    sub_1452e7a40(local_b0);
     ((struct class_146187c20 *)((struct class_146187c20 *)local_b0))->dtor();
     sub_140515b00(v1, 0);
     return;

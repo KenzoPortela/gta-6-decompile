@@ -20,13 +20,15 @@ void sub_144c78e10(struct s_144c78e10_0 *a1)
     v2 = *(ptr_u *)&g_14abbe8c8;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((~v4 & v2->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
-        v5 = (void *)v2->f0x0_64;
-        if (v5 != NULL) {
-            v6 = v5 + v3 * v2->f0x8_32;
-            sub_142696ee0(*(uint64_u *)(sub_144e258f0(v6) + 368));
-            v7 = v6 + 236;
-            *(uint32_u *)v7 = (*(uint32_u *)v7 & 0xfffdffff) | ((uint32_t)a1->f0x4_8 << 17);
+    if ((~v4 & v2->f0x30_32) == 0) {
+        if ((v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
+            v5 = (void *)v2->f0x0_64;
+            if (v5 != NULL) {
+                v6 = v5 + v3 * v2->f0x8_32;
+                sub_142696ee0(*(uint64_u *)(sub_144e258f0(v6) + 368));
+                v7 = v6 + 236;
+                *(uint32_u *)v7 = (*(uint32_u *)v7 & 0xfffdffff) | ((uint32_t)a1->f0x4_8 << 17);
+            }
         }
     }
     return;

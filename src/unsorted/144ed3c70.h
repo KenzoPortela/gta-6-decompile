@@ -18,7 +18,7 @@ struct class_1461dcb20;
 struct s_144ed3d60_0;
 struct s_140a6eb60_34;
 
-int32_t sub_144ed3d60(struct s_144ed3d60_0 *a1);
+void sub_144ed3d60(struct s_144ed3d60_0 *a1);
 
 #ifdef __cplusplus
 }

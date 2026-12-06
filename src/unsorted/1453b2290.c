@@ -12,7 +12,7 @@ void sub_1453b2290(struct s_1453b2290_0 *a1, void *a2)
     uint64_t v2, v3, v6, v7, v9, v10, v13, v14, v17, v18;
     void *v4, *v5;
 
-    if ((uint8_t)VCALL(a1, 12)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 12))(a1)   == 0) {
         return;
     }
     v1 = 0;

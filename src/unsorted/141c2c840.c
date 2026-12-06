@@ -22,7 +22,7 @@ int32_t sub_141c2c840(struct s_140d383a0_0 *a1, struct s_141c2c840_1 *a2)
     if (v3 != 0) {
         v4 = sub_14068e100(v3 + 1232, 13);
         if ((uint32_t)v4 != 0) {
-            if ((uint32_t)sub_144dc06c0((uint32_t)v4) <= 499) {
+            if ((uint32_t)sub_144dc06c0((uint32_t)v4, 13)   <= 499) {
                 return v2;
             }
         }

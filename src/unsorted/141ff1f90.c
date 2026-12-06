@@ -16,9 +16,9 @@ int32_t sub_141ff1f90(struct class_1463c04f0 *a1)
     if (v1 == NULL) {
         v2 = 1;
     } else {
-        if ((uint8_t)VCALL(v1, 1)(v1, 0x77b14c55)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x77b14c55)   == 0) {
             v3 = (void *)a1->f0x270_64;
-            if ((uint8_t)VCALL(v3, 1)(v3, 0xeb46971f)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0xeb46971f)   == 0) {
                 v2 = 1;
                 sub_144ecf9b0();
                 return v2;

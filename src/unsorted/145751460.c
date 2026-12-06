@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/145751460.h"
 
-int32_t sub_145751460(void *a1, uint32_t a2, void *a3, void *a4)
+void sub_145751460(void *a1, uint32_t a2, void *a3, void *a4)
 {
     void *v1;
     uint64_t v2;
@@ -22,5 +22,5 @@ int32_t sub_145751460(void *a1, uint32_t a2, void *a3, void *a4)
     }
     *(uint32_u *)a3 = *(uint32_u *)v1;
     *(uint32_u *)a4 = *(uint32_u *)(a1 + v2);
-    return v2;
+    return;
 }

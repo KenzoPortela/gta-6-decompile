@@ -2,12 +2,13 @@
 #include "imports.h"
 #include "unsorted/14404a430.h"
 
-void sub_14404a430(struct s_14404a430_0 *a1, void *a2, void *a3, uint64_t a4)
+uint64_t sub_14404a430(struct s_14404a430_0 *a1, void *a2, void *a3, uint64_t a4)
 {
     uint8_t v1;
     uint128_t v2;
     float v3;
     uint16_t v4;
+    uint32_t v5;
 
     if (a1->f0x3_8 == 3) {
         if (a1->f0x0_16 != 1) {
@@ -23,10 +24,11 @@ void sub_14404a430(struct s_14404a430_0 *a1, void *a2, void *a3, uint64_t a4)
         v4 = 256;
     } else {
         if (a4 != 0xa054b50bf8b62de9) {
-            return;
+            return 0xa054b50bf8b62de9;
         }
         v4 = 512;
     }
-    a1->f0x6_16 = v4 | ((uint32_t)a1->f0x6_16 & 0xfffffcff);
-    return;
+    v5 = v4 | ((uint32_t)a1->f0x6_16 & 0xfffffcff);
+    a1->f0x6_16 = v5;
+    return v5;
 }

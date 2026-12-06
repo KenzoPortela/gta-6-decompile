@@ -13,7 +13,7 @@ void sub_14212b9c0(struct s_144ea3f30_0 *a1, struct s_14212b9c0_1 *a2, uint32_t 
 {
     struct s_14212b9c0_32 *v1;
     struct s_14212b9c0_33 *v2, *v3;
-    uint32_t v4;
+    uint32_t v4, v5;
     uint64_t local_20;
 
     v1 = (struct s_14212b9c0_32 *)a2->f0x50_64;
@@ -29,15 +29,14 @@ void sub_14212b9c0(struct s_144ea3f30_0 *a1, struct s_14212b9c0_1 *a2, uint32_t 
         return;
     }
     if (v2 != NULL) {
-        v2->f0x30_32 = v2->f0x30_32 + 1;
+        v4 = atomic_add32((uint64_t)&v2->f0x30_32, 1);
         v3 = (struct s_14212b9c0_33 *)v1->f0x1d8_64;
     }
     if (v3 != NULL) {
-        v4 = v3->f0x30_32;
-        v3->f0x30_32 = v4 - 1;
-        if (v4 == 1) {
+        v5 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
+        if (v5 == 1) {
             sub_144e3f350(v3);
-            sub_144d9c130(v3);
+            sub_144d9c130(v3, 64);
         }
     }
     v1->f0x1d8_64 = (uint64_t)v2;

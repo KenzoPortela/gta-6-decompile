@@ -33,12 +33,14 @@ void sub_140abfae0(struct s_140abfae0_0 *a1, struct s_140abfae0_1 *a2)
     v6 = v5 < 15;
     if (!v6) {
         v7 = (uint32_t)(uint8_t)v1 - 94;
-        if (v7 > 30 || !(((uint32_t)0x7800003f >> (v7 & 0x1f)) & 1)) {
-            v8 = v2;
-            v9 = v3;
-            goto L_b4;
+        if (v7 <= 30) {
+            if (((uint32_t)0x7800003f >> (v7 & 0x1f)) & 1) goto L_b3;
         }
+        v8 = v2;
+        v9 = v3;
+        goto L_b4;
     }
+L_b3:
     v8 = (v2 + 3) & 0xfffffffffffffffc;
     v10 = (v3 + 3) & 0xfffffffc;
     a2->f0x10_64 = v8;

@@ -278,8 +278,8 @@ extern uint8_t g_1497df4f8[];
 extern uint8_t g_1497df520[];
 extern uint8_t g_1497df878;
 
-uint64_t sub_1415d5ff0(uint8_t a1, uint8_t a2);
-uint64_t sub_1415d6110(uint32_t a1, uint8_t a2, struct s_1415d6110_2 *a3, uint64_t a4, uint32_t a5, uint8_t a6, uint8_t a7, uint8_t a8, uint8_t a9, uint8_t a10, uint8_t a11, uint8_t a12);
+void sub_1415d5ff0(uint8_t a1, uint8_t a2);
+void sub_1415d6110(uint32_t a1, uint8_t a2, struct s_1415d6110_2 *a3, uint64_t a4, uint32_t a5, uint8_t a6, uint8_t a7, uint8_t a8, uint8_t a9, uint8_t a10, uint8_t a11, uint8_t a12);
 
 #ifdef __cplusplus
 }

@@ -23,10 +23,13 @@ int32_t class_1465c66c0::vf4(struct s_1400fabc0_1 *a2)
         return 0;
     }
     v2 = (struct s_1400fabc0_32 *)sub_144e6ea20(((struct s_14004dc20_0 *)(a2)), 1);
-    if (v2 == NULL || !(((uint32_t)28 >> (v2->f0x30_32 & 0x1f)) & 1)) {
+    if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_1400fabc0_33 *)sub_144eb3780(v2->f0x9c_32);
+    if (!(((uint32_t)28 >> (v2->f0x30_32 & 0x1f)) & 1)) {
+        return 0;
+    }
+    v3 = (struct s_1400fabc0_33 *)((uint64_t (*)(FD_ANYARGS))sub_144eb3780)(v2->f0x9c_32, 28);
     if (v3 == NULL) {
         return 0;
     }

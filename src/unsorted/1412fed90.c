@@ -57,7 +57,7 @@ int32_t sub_1412feea0(void *a1, uint128_t a2, void *a3, int32_t a4)
     struct s_1412feea0_32 *v1;
     uint32_t v2;
     int32_t v3;
-    uint64_t v4, v5;
+    uint64_t v4, v5, v6;
     uint8_t local_2078[72];
     uint32_t local_2030;
     uint32_t local_202c;
@@ -84,8 +84,9 @@ int32_t sub_1412feea0(void *a1, uint128_t a2, void *a3, int32_t a4)
                 *(uint64_u *)(a3 + ((int64_t)(int32_t)v2 << 3)) = v5;
                 v2 = v2 + 1;
             }
+            v6 = v4 + 1;
             if (((v4 < (uint32_t)v3) & ((int32_t)v2 < a4)) == 0) break;
-            v4 = v4 + 1;
+            v4 = v6;
         }
     }
     return v2;

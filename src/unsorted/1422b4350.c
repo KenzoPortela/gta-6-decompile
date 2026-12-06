@@ -14,12 +14,12 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_1422b4350(struct s_1422b4350_0 *a1)
+uint64_t sub_1422b4350(struct s_1422b4350_0 *a1)
 {
     void *v1, *v4, *v19, *v24;
     int32_t v2, v18;
     uint32_t v3, v21, v23;
-    uint64_t v5, v8, v17, v22, v25, v29, v38;
+    uint64_t v5, v8, v17, v22, v25, v29, v38, v39;
     struct s_1422b4350_32 *v6;
     struct s_1422b4350_33 *v7, *v12, *v13;
     bool v9, v30;
@@ -60,9 +60,8 @@ void sub_1422b4350(struct s_1422b4350_0 *a1)
                 for (;;) {
                     v7 = (struct s_1422b4350_33 *)v6->f0x8_64;
                     if (v7 == NULL) continue;
-                    v8 = v7->f0x20_64;
+                    v8 = atomic_cas64((uint64_t)&v7->f0x20_64, (uint64_t)&v6->f0x8_64, 0);
                     v9 = (uint64_t)&v6->f0x8_64 == v8;
-                    v7->f0x20_64 = v9 ? 0 : v8;
                     if ((uint64_t)&v6->f0x8_64 == (v9 ? (uint64_t)&v6->f0x8_64 : v8)) {
                         v10 = (struct s_1422b4350_34 *)v6->f0x20_64;
                         for (; v10 != NULL; v10 = v10->f0x0_64) {
@@ -141,9 +140,8 @@ L_b35:
                 for (;;) {
                     v28 = (struct s_1422b4350_40 *)v26->f0x8_64;
                     if (v28 == NULL) continue;
-                    v29 = v28->f0x20_64;
+                    v29 = atomic_cas64((uint64_t)&v28->f0x20_64, (uint64_t)&v26->f0x8_64, 0);
                     v30 = (uint64_t)&v26->f0x8_64 == v29;
-                    v28->f0x20_64 = v30 ? 0 : v29;
                     if ((uint64_t)&v26->f0x8_64 == (v30 ? (uint64_t)&v26->f0x8_64 : v29)) {
                         v31 = (struct s_1422b4350_41 *)v26->f0x20_64;
                         for (; v31 != NULL; v31 = v31->f0x0_64) {
@@ -187,7 +185,7 @@ L_b35:
                     if (v38 == 0) break;
                 }
             continue_b59:
-                sub_144d9c130(v26);
+                sub_144d9c130(v26, 48);
                 v23 = v23 - 1;
                 v26 = v27;
             } while (v26 != NULL);
@@ -202,8 +200,8 @@ L_b35:
     *(uint64_u *)&g_147f00518 = 0;
     *(uint64_u *)&g_1474fa5c0 = 0;
     *(uint64_u *)&g_147bc7eb8 = 0;
-    sub_142a53a50((void *)a1 + 0x85be8);
+    v39 = sub_142a53a50((void *)a1 + 0x85be8);
     *(uint64_u *)&g_1478aef30 = 0;
     *(uint64_u *)&g_1474fc250 = 0;
-    return;
+    return v39;
 }

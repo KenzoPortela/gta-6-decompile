@@ -10,7 +10,7 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/144ef6380.h"
 
-uint64_t sub_1453d4640(struct s_1453d4640_0 *a1, struct s_1453d4640_1 *a2, int32_t a3, uint8_t a4)
+void sub_1453d4640(struct s_1453d4640_0 *a1, struct s_1453d4640_1 *a2, int32_t a3, uint8_t a4)
 {
     uint32_t v1, v5, v6, v7, v8, v12;
     struct s_1453d4640_32 *v2;
@@ -37,7 +37,8 @@ uint64_t sub_1453d4640(struct s_1453d4640_0 *a1, struct s_1453d4640_1 *a2, int32
             if (v6 == 0x1ffff) goto continue_b2;
             v7 = v6 & 0x1ffff;
             v8 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v7 << 2));
-            if ((~v8 & v2->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b2;
+            if ((~v8 & v2->f0x30_32) != 0) goto continue_b2;
+            if ((v8 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b2;
             v9 = (void *)v2->f0x0_64;
             if (v9 == NULL) goto continue_b2;
             v10 = v9 + v7 * v2->f0x8_32;
@@ -53,5 +54,5 @@ uint64_t sub_1453d4640(struct s_1453d4640_0 *a1, struct s_1453d4640_1 *a2, int32
         a1 = (void *)a1 + 40;
         v3 = v3 + 1;
     } while (v3 != 32);
-    return sub_144d9dab0(&g_14abcdcd8);
+    sub_144d9dab0(&g_14abcdcd8); return;
 }

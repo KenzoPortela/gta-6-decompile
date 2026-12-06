@@ -12,7 +12,7 @@ int8_t class_146281cb0::vf112(uint64_t a2, struct s_140003c30_33 *a3)
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = ((uint64_t)(sub_145245780(((struct class_14626b050 *)(this)))));
+    v1 = sub_145245780(this);
     if (v1 != 0) {
         a3->f0x10_8 = (a3->f0x10_8 & 0xe7) | 0x10;
         local_38 = *(uint128_t *)(v1 + 112);

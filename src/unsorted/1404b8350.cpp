@@ -6,10 +6,12 @@
 #include "unsorted/1400092e0.h"
 #include "unsorted/14002d3d0.h"
 #include "unsorted/14002d460.h"
+#include "unsorted/140062dd0.h"
 #include "unsorted/140062f20.h"
 #include "unsorted/140062fc0.h"
 #include "unsorted/140118560.h"
 #include "unsorted/1401379f0.h"
+#include "unsorted/1401bc740.h"
 #include "unsorted/14021e9d0.h"
 #include "unsorted/14039d290.h"
 #include "unsorted/140a173f0.h"
@@ -46,13 +48,13 @@ struct class_146677730 *sub_1404b8350(struct class_1466784a0 *a1, struct s_1404b
         v5->vt = ((struct class_146677730_vtbl *)((void *)&g_146677730));
     }
     sub_144ff2000(((struct class_146676580 *)(v5)), ((void *)(*(uint64_u *)a1->f0x28_64)));
-    if (__builtin_expect(!!(v3 != -1), 0)) {
+    if (v3 != -1) {
         v6 = ((uint64_t)(sub_1404b88a0(v3)));
     } else {
         v6 = 0;
     }
     sub_1404b87b0(v5, insert128(0x3f800000, as_u32(1.0f / v2), 0, 32), 0, 0, v6);
-    if (__builtin_expect(!!(a2->f0x0_32 != 0), 0)) {
+    if (a2->f0x0_32 != 0) {
         v5->f0xd0_8 = ((a2->f0x4_8 >> 1) & 4) | (v5->f0xd0_8 & 0xfb);
         v7 = a2->f0x4_32;
         sub_14039d7d0(((struct class_146676680 *)(v5)), a2->f0x0_32, ((uint64_t)v7 & 0xffffffffffffff00) | (((uint8_t)v7 & 4) >> 2), ((uint64_t)v7 & 0xffffffffffffff00) | ((uint8_t)v7 & 1), ((uint8_t)v7 & 2) >> 1, (v7 >> 3) & 1, 0);
@@ -76,7 +78,7 @@ struct class_146677730 *sub_1404b8350(struct class_1466784a0 *a1, struct s_1404b
             sub_144ff2930(((struct class_146676680 *)(v5)), ((struct class_146676680 *)(v9)), 1);
             sub_144ff2930(((struct class_146676680 *)(v5)), ((struct class_146676680 *)(a4)), 1);
             v11 = (struct class_146675a20 *)sub_1401379f0(40);
-            ((struct class_146675a20 *)(v11))->ctor(v5);
+            ((struct class_146675a20 *)(v11))->ctor(((struct class_14668b560 *)(v5)));
             sub_144ea31c0(((struct class_146676680 *)(v5)), ((struct class_146675d60 *)(v11)));
             v12 = (struct class_146675a80 *)sub_1401379f0(56);
             ((struct class_146675a80 *)(v12))->ctor(((struct class_146676680 *)(a4)), a3);
@@ -92,12 +94,12 @@ struct class_146677730 *sub_1404b8350(struct class_1466784a0 *a1, struct s_1404b
     sub_144ff2930(((struct class_146676680 *)(v5)), ((struct class_146676680 *)(a3)), 1);
     sub_144ff2930(((struct class_146676680 *)(v5)), ((struct class_146676680 *)(v9)), 1);
     v14 = (struct class_146675a20 *)sub_1401379f0(40);
-    ((struct class_146675a20 *)(v14))->ctor(v5);
+    ((struct class_146675a20 *)(v14))->ctor(((struct class_14668b560 *)(v5)));
     sub_144ea31c0(((struct class_146676680 *)(v5)), ((struct class_146675d60 *)(v14)));
     v15 = (struct class_146675a80 *)sub_1401379f0(56);
     ((struct class_146675a80 *)(v15))->ctor(((struct class_146676680 *)(a4)), a3);
     sub_144ea31c0(((struct class_146676680 *)(v5)), ((struct class_146675d60 *)(v15)));
-    if (__builtin_expect(!!(v8), 0)) {
+    if (v8) {
         return v5;
     }
     v16 = (struct s_1404b8350_33 *)sub_1404b8780(a1->f0xd4_32, ((void *)(a1->f0xd8_64)), a3);
@@ -107,7 +109,7 @@ struct class_146677730 *sub_1404b8350(struct class_1466784a0 *a1, struct s_1404b
     return v5;
 }
 
-struct class_146675a20 *class_146675a20::ctor(void *a2)
+struct class_146675a20 *class_146675a20::ctor(struct class_14668b560 *a2)
 {
     ((struct class_14668b200 *)((struct class_14668b200 *)this))->ctor();
     this->vt = ((struct class_146675a20_vtbl *)((void *)&g_146675a20));
@@ -118,6 +120,7 @@ struct class_146675a20 *class_146675a20::ctor(void *a2)
 struct class_146675a80 *class_146675a80::ctor(struct class_146676680 *a2, void *a3)
 {
     struct class_146675a50 *v1;
+    uint32_t v2;
 
     ((struct class_14668b200 *)((struct class_14668b200 *)this))->ctor();
     this->vt = ((struct class_146675a80_vtbl *)((void *)&g_146675a80));
@@ -126,7 +129,7 @@ struct class_146675a80 *class_146675a80::ctor(struct class_146676680 *a2, void *
     this->f0x20_64 = (uint64_t)v1;
     this->f0x28_64 = (uint64_t)a3;
     this->f0x30_8 = 0;
-    v1->f0x18_32 = v1->f0x18_32 + 1;
+    v2 = atomic_add32((uint64_t)&v1->f0x18_32, 1);
     return this;
 }
 
@@ -138,18 +141,19 @@ struct class_146675a50 *class_146675a50::ctor(struct class_146676680 *a2)
     return this;
 }
 
-void class_14668b200::sub_1404b8700(struct class_146676680 *a2)
+uint64_t class_14668b200::sub_1404b8700(struct class_146676680 *a2)
 {
-    uint32_t v1;
+    struct class_14668b200 *self = this;
+    uint32_t v1, v3;
+    uint64_t v2;
 
-    this->f0x18_32 = this->f0x18_32 + 1;
-    sub_144ea3190(((struct class_146675d60 *)(this)), a2);
-    v1 = this->f0x18_32;
-    this->f0x18_32 = v1 - 1;
-    if (__builtin_expect(!!(v1 == 1), 0)) {
-        this->vt->vf0_deleting_dtor(this, 1); return;
+    v1 = atomic_add32((uint64_t)&self->f0x18_32, 1);
+    v2 = sub_144ea3190(((struct class_146675d60 *)(self)), a2);
+    v3 = atomic_add32((uint64_t)&self->f0x18_32, 0xffffffff);
+    if (v3 == 1) {
+        return self->vt->vf0_deleting_dtor(self, 1);
     }
-    return;
+    return v2;
 }
 
 struct class_1466762d0 *class_1466762d0::ctor(struct class_1466784a0 *a2, void *a3)
@@ -225,9 +229,9 @@ void *sub_1404b88a0(uint32_t a1)
     struct class_1466777f0 *v1, *v4;
     uint64_t v2, v3;
 
-    if (__builtin_expect(!!(a1 != 1), 0)) {
+    if (a1 != 1) {
         if (a1 != 0) {
-            if (__builtin_expect(!!(a1 != 2), 1)) {
+            if (a1 != 2) {
                 return NULL;
             }
             v1 = (struct class_1466777f0 *)sub_1401379f0(24);
@@ -248,7 +252,7 @@ void *sub_1404b88a0(uint32_t a1)
         }
     } else {
         v1 = (struct class_1466777f0 *)sub_1401379f0(24);
-        if (__builtin_expect(!!(v1 == NULL), 0)) {
+        if (v1 == NULL) {
             return NULL;
         }
         v2 = 0;

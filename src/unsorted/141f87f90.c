@@ -11,6 +11,7 @@ void sub_141f87f90(struct s_141f87f90_0 *a1)
     uint32_t v1;
     uint64_t v2;
     float v3;
+    bool v4;
 
     if (a1->f0x13f_8 != 1) {
         return;
@@ -22,7 +23,8 @@ void sub_141f87f90(struct s_141f87f90_0 *a1)
     v2 = sub_144e6ea40(v1);
     if (v2 != 0) {
         v3 = as_f32((uint32_t)sub_1401ff510(sub_144e6e9f0(v2), 0x386a21bf));
-        if (v3 == 0.0f) {
+        v4 = f32_unordered(v3, 0.0f);
+        if (!f32_lessgreater(v3, 0.0f) && !v4) {
             a1->f0x13f_8 = 0;
         }
     }

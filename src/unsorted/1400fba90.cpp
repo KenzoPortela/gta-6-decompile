@@ -42,7 +42,7 @@ int32_t class_146209ce0::vf18(struct s_140001440_32 *a2)
                         v6 = v6 + 1;
                         if ((uint64_t)v5 == v6) goto L_b3;
                     }
-                    if (sub_144f3ea40(((struct s_14019bd30_0 *)(v4->f0x650_64)), 105) != 0) {
+                    if (sub_144f3ea40(((struct class_146628a10 *)(v4->f0x650_64)), 105) != 0) {
                         return v1;
                     }
                 }

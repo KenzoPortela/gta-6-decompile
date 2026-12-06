@@ -35,7 +35,7 @@ int32_t class_1465c7930::vf13()
         return 0;
     }
     if (*(uint8_t *)(this->f0x8_64 + 16) == 1) {
-        if ((uint8_t)sub_140567be0(((struct s_1402018a0_1 *)(sub_14523f890(v1)))) == 0) {
+        if ((uint8_t)sub_140567be0(sub_14523f890(v1)) == 0) {
             v3 = (rsi & 0xffffffffffffff00) | 1;
             if (this->f0x30_8 != 1) {
                 return v3;

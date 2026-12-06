@@ -23,9 +23,9 @@ void sub_143c29a00(uint64_t a1)
         return;
     }
     v2 = *(ptr_u *)local_40;
-    v3 = v2;
+    v3 = v2 + ((uint64_t)v1 << 2);
     do {
-        v4 = sub_144da24a0(&g_14a024230, *(uint32_u *)v3);
+        v4 = sub_144da24a0(&g_14a024230, *(uint32_u *)v2);
         if (v4 == 0) goto continue_b9;
         v5 = *(ptr_u *)v4;
         if (v5 == NULL) goto continue_b9;
@@ -42,7 +42,7 @@ void sub_143c29a00(uint64_t a1)
             v8 = v8 + 1;
         } while (v6 != v8);
     continue_b9:
-        v3 = v3 + 4;
-    } while ((uint64_t)v3 != (uint64_t)v2 + ((uint64_t)v1 << 2));
+        v2 = v2 + 4;
+    } while (v2 != v3);
     return;
 }

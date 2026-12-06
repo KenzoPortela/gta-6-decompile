@@ -24,7 +24,7 @@ void sub_1410ef3c0(void *a1, uint32_t a2)
     v1 = a2 << 15;
     v2 = v1 + 0x7fff;
     *(uint16_u *)a1 = v2;
-    if (__builtin_expect(!!(a2 == 0), 0)) {
+    if (a2 == 0) {
         v3 = *(uint32_u *)&g_1499ac2d0;
         v4 = *(uint32_u *)&g_1499ac2d4;
         for (;;) {
@@ -32,9 +32,8 @@ void sub_1410ef3c0(void *a1, uint32_t a2)
                 v5 = v2;
                 goto L_b6;
             }
-            v6 = *(uint32_u *)&g_1499ac2d4;
+            v6 = atomic_cas32((uint64_t)&g_1499ac2d4, (uint32_t)v4, (uint32_t)(v4 + 1));
             v7 = (uint32_t)v4 == v6;
-            *(uint32_u *)&g_1499ac2d4 = v7 ? (uint32_t)(v4 + 1) : v6;
             v8 = v7 ? v4 : (uint64_t)v6;
             if ((uint32_t)v4 == v6) {
                 v9 = (uint64_t)(uint32_t)v8 * 592;
@@ -90,9 +89,8 @@ void sub_1410ef3c0(void *a1, uint32_t a2)
                 v5 = v2;
                 goto L_b6;
             }
-            v13 = *(uint32_u *)&g_1499abac4;
+            v13 = atomic_cas32((uint64_t)&g_1499abac4, (uint32_t)v12, (uint32_t)(v12 + 1));
             v14 = (uint32_t)v12 == v13;
-            *(uint32_u *)&g_1499abac4 = v14 ? (uint32_t)(v12 + 1) : v13;
             v8 = v14 ? v12 : (uint64_t)v13;
             if ((uint32_t)v12 != v13) {
                 v12 = v8;
@@ -130,9 +128,8 @@ L_b6:
                 v19 = v21;
             } else {
                 v22 = v19 + 1;
-                v23 = *(uint32_u *)&g_1499d12e8;
+                v23 = atomic_cas32((uint64_t)&g_1499d12e8, (uint32_t)v19, v22);
                 v24 = (uint32_t)v19 == v23;
-                *(uint32_u *)&g_1499d12e8 = v24 ? v22 : v23;
                 v25 = v24 ? v19 : (uint64_t)v23;
                 if ((uint32_t)v19 == v23) {
                     v26 = (uint32_t)v25 & v18;

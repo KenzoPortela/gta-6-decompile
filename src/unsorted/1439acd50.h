@@ -11,7 +11,7 @@ extern "C" {
 #define s_1439acd50_0 class_1462e6510
 struct class_1462e6510;
 
-void sub_1439acd50(struct s_1439acd50_0 *a1);
+uint64_t sub_1439acd50(struct s_1439acd50_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -34,9 +34,8 @@ void sub_1450a7300(struct s_1450a7300_0 *a1, struct s_1450a7300_1 *a2)
             if ((uint32_t)v6 == v5) {
                 return;
             }
-            v7 = a1->f0x14_32;
+            v7 = atomic_cas32((uint64_t)&a1->f0x14_32, (uint32_t)v6, (uint32_t)(v6 + 1));
             v8 = (uint32_t)v6 == v7;
-            a1->f0x14_32 = v8 ? (uint32_t)(v6 + 1) : v7;
             v9 = v8 ? v6 : (uint64_t)v7;
             if ((uint32_t)v6 != v7) {
                 v6 = v9;

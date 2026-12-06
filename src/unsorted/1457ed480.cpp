@@ -9,11 +9,11 @@
 void class_1463e5cc0::dtor()
 {
     uint32_t v1, v3;
-    uint64_t v2, v5, v8, v9, v10, v11, v14, v16, v17, v18;
-    void *v4, *v7, *v13, *v15;
+    uint64_t v2, v5, v8, v9, v10, v11, v14, v15, v17, v18, v19;
+    void *v4, *v7, *v13, *v16;
     uint16_t v6, v12;
 
-    this->vt = ((struct class_1463e5cc0_vtbl *)((void *)&g_1463e5cc0));
+    this->vt = (void *)&g_1463e5cc0;
     v1 = this->f0x434_32;
     if (v1 != 0) {
         v2 = 0;
@@ -71,32 +71,33 @@ void class_1463e5cc0::dtor()
     v12 = this->f0xea_16;
     if (v12 != 0) {
         v13 = (void *)this->f0xe0_64;
-        v14 = 0;
+        v14 = (uint64_t)((uint32_t)v12 << 3) * 3;
+        v15 = 0;
         do {
-            v15 = ((char *)(v13)) + v14;
-            VCALL(v15, 3)(v15, 0);
-            v14 = v14 + 24;
-        } while ((uint64_t)((uint32_t)v12 << 3) * 3 != v14);
+            v16 = v13 + v15;
+            VCALL(v16, 3)(v16, 0);
+            v15 = v15 + 24;
+        } while (v14 != v15);
         if (v13 != NULL) {
-            sub_144d9c130(((uint64_t)(v13)));
+            sub_144d9c130(v13);
         }
     }
     if (this->f0x8a_16 != 0) {
-        v16 = this->f0x80_64;
-        if (v16 != 0) {
-            sub_144d9c130(v16);
-        }
-    }
-    if (this->f0x62_16 != 0) {
-        v17 = this->f0x58_64;
+        v17 = this->f0x80_64;
         if (v17 != 0) {
             sub_144d9c130(v17);
         }
     }
+    if (this->f0x62_16 != 0) {
+        v18 = this->f0x58_64;
+        if (v18 != 0) {
+            sub_144d9c130(v18);
+        }
+    }
     this->f0x14_32 = 0;
-    v18 = this->f0x18_64;
-    if (v18 != 0) {
-        sub_144d9c130(v18);
+    v19 = this->f0x18_64;
+    if (v19 != 0) {
+        sub_144d9c130(v19);
     }
     this->f0x10_32 = 0;
     this->f0x18_64 = 0;

@@ -54,14 +54,11 @@ struct s_144f21ca0_0 *sub_144f21c80(struct s_144f21ca0_0 *a1, struct s_144f21ca0
     return a1;
 }
 
-double sub_144f21ca0(struct s_144f21ca0_0 *a1, struct s_144f21ca0_1 *a2)
+void sub_144f21ca0(struct s_144f21ca0_0 *a1, struct s_144f21ca0_1 *a2)
 {
-    uint64_t v1;
-
     a1->f0x0_64 = a2->f0x0_64;
-    v1 = a2->f0x8_64;
-    a1->f0x8_64 = v1;
-    return as_f64(v1);
+    a1->f0x8_64 = a2->f0x8_64;
+    return;
 }
 
 void *sub_144f21cc0(struct s_144f21d00_0 *a1)
@@ -107,7 +104,7 @@ void *sub_144f21d20(void *a1)
         v1 = NULL;
     } else {
         sub_140093230(local_14);
-        v1 = (uint8_t)VCALL(a1, 3)(a1, local_14)   != 0 ? a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1, local_14)   != 0 ? a1 : NULL;
     }
     return v1;
 }
@@ -129,7 +126,7 @@ void sub_144f21d60(struct class_1461a8ef0 *a1, void *a2, void *a3)
     }
     v2 = (uint64_t)a1->vt->vf8;
     if (v2 != (uint64_t)sub_1451005c0) {
-        v3 = (uint32_t)((fn_t)v2)(a1)   - 1;
+        v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v2))(a1)   - 1;
     } else {
         v3 = 0;
     }
@@ -173,13 +170,13 @@ void sub_144f21e60(struct class_1461a8ef0 *a1, void *a2, uint64_t a3, uint64_t a
         v4 = ((fn_t)v3)(a1);
         v2 = (void *)(uint64_t)a1->vt;
     } else {
-        v4 = sub_144f21f00();
+        v4 = sub_144f21f00(0);
     }
     v5 = *(uint64_u *)(v2 + 32);
     if (v5 != (uint64_t)sub_144f21f10) {
         v6 = ((fn_t)v5)();
     } else {
-        v6 = sub_144f21f10();
+        v6 = sub_144f21f10(16);
     }
     sub_144f21f20(a1, (uint32_t)v6, (uint32_t)v4, a2, a3, a4, v1);
     return;
@@ -266,11 +263,11 @@ void sub_144f22010(struct class_1461a8ef0 *a1, uint32_t a2, uint32_t a3, void *a
     return;
 }
 
-int32_t sub_144f22110(void *a1, void *a2)
+void sub_144f22110(void *a1, void *a2)
 {
     *(uint32_u *)a2 = 0;
     *(uint32_u *)a1 = 0;
-    return 0;
+    return;
 }
 
 int32_t sub_144f22120(struct class_1461a8ef0 *self)
@@ -280,7 +277,7 @@ int32_t sub_144f22120(struct class_1461a8ef0 *self)
 
     v1 = (uint64_t)self->vt->vf8;
     if (v1 != (uint64_t)sub_1451005c0) {
-        v2 = (uint32_t)((fn_t)v1)(self)   != 0;
+        v2 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(self)   != 0;
     } else {
         v2 = 1;
     }

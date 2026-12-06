@@ -6,10 +6,10 @@
 
 struct class_146472180 *class_146472180::ctor(uint64_t a2)
 {
-    this->vt = ((struct class_146472180_vtbl *)((void *)&g_146472180));
+    this->vt = (void *)&g_146472180;
     this->f0x18_64 = a2;
     this->f0x10_64 = 0;
     this->f0x8_32 = 0;
-    sub_14222f810(((struct class_146195670 *)(this)));
+    sub_14222f810(this);
     return this;
 }

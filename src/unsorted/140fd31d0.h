@@ -96,12 +96,12 @@ extern const uint8_t g_1461f7b20[];
 extern const uint8_t g_146545980[];
 
 uint64_t sub_140fd31d0(void *a1, uint64_t a2, uint32_t a3, struct class_146545980 *a4);
-void sub_140fd3300(struct s_140fd3300_0 *a1, uint64_t a2, struct s_140fd3300_2 *a3);
+uint64_t sub_140fd3300(struct s_140fd3300_0 *a1, uint64_t a2, struct s_140fd3300_2 *a3);
 void sub_140fd3350(struct s_140fd3350_0 *a1, uint64_t a2);
-void class_146545980__vf1_off1(struct s_140fd33a0_0 *a1);
+int32_t class_146545980__vf1_off1(struct s_140fd33a0_0 *a1);
 struct s_140fd3640_0 *sub_140fd3640(struct s_140fd3640_0 *a1);
-int32_t sub_140fd36e0(struct s_140fd36e0_0 *a1);
-int32_t sub_140fd3710(struct s_140fd3710_0 *a1);
+void sub_140fd36e0(struct s_140fd36e0_0 *a1);
+void sub_140fd3710(struct s_140fd3710_0 *a1);
 void sub_140fd37b0(struct s_140fd37b0_0 *a1);
 void *sub_140fd3b60(void *a1);
 void *sub_140fd3bb0(void *a1);

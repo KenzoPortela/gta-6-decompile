@@ -3,7 +3,7 @@
 #include "unsorted/142bf4b20.h"
 #include "unsorted/140adf130.h"
 
-void sub_142bf4b20(void *a1)
+uint64_t sub_142bf4b20(void *a1)
 {
     uint8_t local_98[136];
 
@@ -22,6 +22,5 @@ void sub_142bf4b20(void *a1)
     *(uint64_u *)&local_98[120] = 0x3e80000000000000;
     *(uint64_u *)&local_98[96] = 8;
     *(uint16_u *)&local_98[104] = 1;
-    sub_140adf130(*(uint64_u *)a1, local_98);
-    return;
+    return sub_140adf130(*(uint64_u *)a1, local_98);
 }

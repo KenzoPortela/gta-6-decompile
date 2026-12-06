@@ -1,17 +1,19 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1422a35e0.h"
+#include "unsorted/1401ebae0.h"
 #include "unsorted/14076bde0.h"
 #include "unsorted/141b1c010.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/144fc9930.h"
 #include "unsorted/144fd8e70.h"
 
-void sub_1422a35e0(void)
+struct s_144fd9d80_16 *sub_1422a35e0(void)
 {
     void *v1, *v3, *v4, *v6, *v7, *v8;
     uint32_t v2;
     uint64_t v5, v9, v10;
+    struct s_144fd9d80_16 *v11;
     uint64_t local_50;
     uint64_t local_48;
 
@@ -57,7 +59,7 @@ void sub_1422a35e0(void)
     *(uint64_u *)&g_1474f75b8 = 0;
     *(uint32_u *)&g_1474f75b0 = 0;
     sub_144fc9930(&local_48, 0);
-    sub_144fd9d80(local_48);
+    v11 = (struct s_144fd9d80_16 *)sub_144fd9d80(local_48);
     *(uint64_u *)&g_1474f75b8 = 0;
-    return;
+    return v11;
 }

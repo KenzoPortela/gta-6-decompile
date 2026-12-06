@@ -19,14 +19,14 @@ uint64_t sub_144975bd0(struct s_144efb860_0 *a1)
 struct class_146699240 *class_146699240::ctor(struct class_146696f80 *a2, struct s_140034e90_1 *a3)
 {
     ((struct class_146699e40 *)((struct class_146699e40 *)this))->ctor(a2, a3);
-    this->vt = ((struct class_146699240_vtbl *)((void *)&g_146699240));
+    this->vt = (void *)&g_146699240;
     return this;
 }
 
 struct class_146699240 *class_146699240::ctor_2(struct class_146696f80 *a2, struct s_140034e90_1 *a3)
 {
     ((struct class_146699e40 *)((struct class_146699e40 *)this))->ctor_2(a2, a3);
-    this->vt = ((struct class_146699240_vtbl *)((void *)&g_146699240));
+    this->vt = (void *)&g_146699240;
     return this;
 }
 
@@ -34,8 +34,8 @@ int8_t sub_144975c20(struct s_144975c20_0 *a1, struct class_1462feb60 *a2, uint3
 {
     uint8_t v1;
 
-    v1 = *(uint8_t *)(sub_144975c70(((struct class_146696f80 *)(*(uint64_u *)(a1->f0x3b30_64 + 8)))) + a3 + 48);
-    a2->vt = ((struct class_1462feb60_vtbl *)((void *)&g_1462feb60));
+    v1 = *(uint8_t *)(sub_144975c70(*(uint64_u *)(a1->f0x3b30_64 + 8)) + a3 + 48);
+    a2->vt = (void *)&g_1462feb60;
     a2->f0x8_64 = v1 != 255 ? (uint64_t)a1 : 0;
     a2->f0x10_8 = v1;
     return v1;

@@ -13,12 +13,10 @@ void sub_142982290(struct s_140f480d0_1 *a1, struct s_140f480d0_2 *a2)
 
     if (*(int32_u *)&g_147bba4d8 < 0) {
         v1 = *(uint32_u *)&g_147bba4d4;
-        v2 = *(uint32_u *)&g_147bba4d8;
-        *(uint32_u *)&g_147bba4d8 = v2 + 1;
+        v2 = atomic_add32((uint64_t)&g_147bba4d8, 1);
         v3 = (v2 & 0x7fffffff) + v1;
     } else {
-        v4 = *(uint32_u *)&g_147bba4d4;
-        *(uint32_u *)&g_147bba4d4 = v4 + 1;
+        v4 = atomic_add32((uint64_t)&g_147bba4d4, 1);
         v3 = v4;
     }
     if (v3 > 127) {

@@ -51,7 +51,7 @@ _Static_assert(sizeof(struct s_142431750_32) == 21, "");
 struct s_142431750_0;
 struct s_142431750_1;
 
-int32_t sub_142431750(struct s_142431750_0 *a1, struct s_142431750_1 *a2);
+void sub_142431750(struct s_142431750_0 *a1, struct s_142431750_1 *a2);
 
 #ifdef __cplusplus
 }

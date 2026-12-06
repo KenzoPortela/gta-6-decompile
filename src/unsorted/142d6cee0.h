@@ -31,8 +31,8 @@ extern "C" {
 struct s_141cc48e0_0;
 struct s_1407300f0_34;
 
-void sub_142d6cee0(struct s_142d6cee0_0 *a1, uint64_t a2, uint64_t a3, uint128_t a4);
-void sub_142d6d1b0(struct s_142d6d1b0_0 *a1, uint64_t a2, uint64_t a3, uint128_t a4);
+void sub_142d6cee0(struct s_142d6cee0_0 *a1, void *a2, uint64_t a3, uint128_t a4);
+void sub_142d6d1b0(struct s_142d6d1b0_0 *a1, uint8_t a2, uint8_t a3, uint128_t a4);
 int32_t sub_142d6d1e0(int32_t a1, int32_t a2);
 void sub_142d6d200(void *a1, void *a2, uint64_t a3);
 

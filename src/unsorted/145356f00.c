@@ -12,7 +12,7 @@
 #include "unsorted/144f3fde0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145356f00(void *a1, struct s_145356f00_1 *a2, struct s_145356f00_2 *a3, void *a4, uint64_t a5)
+uint64_t sub_145356f00(void *a1, struct s_145356f00_1 *a2, struct s_145356f00_2 *a3, void *a4, uint64_t a5)
 {
     uint64_t v1, v2, v13;
     uint8_t v3, v10, v12;
@@ -20,7 +20,8 @@ void sub_145356f00(void *a1, struct s_145356f00_1 *a2, struct s_145356f00_2 *a3,
     float v5, v30, v31;
     void *v6, *v7, *v14;
     uint128_t v8, v9, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v32;
-    uint32_t v11;
+    uint32_t v11, v34;
+    bool v33;
     uint128_t local_e8;
     uint128_t local_d8;
 
@@ -38,7 +39,7 @@ void sub_145356f00(void *a1, struct s_145356f00_1 *a2, struct s_145356f00_2 *a3,
     }
     v6 = (void *)a2->f0x18_64;
     if (v6 == NULL) {
-        return;
+        return v1;
     }
     v7 = v6 + ((a2->f0x36_16 > 1 ? v1 + 1 : 0) << 5);
     v8 = *(uint128_t *)v7;
@@ -84,18 +85,23 @@ void sub_145356f00(void *a1, struct s_145356f00_1 *a2, struct s_145356f00_2 *a3,
             local_d8 = v25;
             if ((uint8_t)sub_1435a2740(&local_d8, &local_e8) == 0) goto L_b19;
         }
-        ((uint64_t (*)(FD_ANYARGS))sub_1453572d0)(  &v32);
-        if (f32_lessgreater(as_f32((uint32_t)v32), 0.0f) || f32_unordered(as_f32((uint32_t)v32), 0.0f)) {
+        v1 = sub_1453572d0(  &v32);
+        v33 = f32_unordered(as_f32((uint32_t)v32), 0.0f);
+        if (f32_lessgreater(as_f32((uint32_t)v32), 0.0f) || v33) {
             *(uint32_u *)v14 = 0;
         }
-        return;
+        return v1;
     }
 L_b19:
     *(uint32_u *)v14 = 0;
-    if ((a3->f0x30_32 & 0xc0) == 128) {
+    v34 = a3->f0x30_32 & 0xc0;
+    if (v34 != 128) {
+        v1 = v34;
+    } else {
         *(uint32_u *)a4 = *(uint32_u *)a4 + 1;
+        v1 = v34;
     }
-    return;
+    return v1;
 }
 
 uint64_t sub_1453572d0(void)

@@ -21,7 +21,9 @@ void sub_145e6b880(struct class_14665cbc0 *a1)
     if (v3 != NULL && v3->f0x898_64 != 0) {
         v4 = (struct s_145e6b880_34 *)sub_1450ed6c0(v2);
         v5 = v3->f0x10_32;
-        if (v4 == NULL || (v5 & 0x20) == 0) {
+        if (v4 == NULL) {
+            v6 = v5;
+        } else if ((v5 & 0x20) == 0) {
             v6 = v5;
         } else if (v4->f0x14c_8 == 0) {
             v6 = v5;

@@ -38,11 +38,11 @@ extern uint32_t g_147c32298;
 void sub_140bdfc70(struct s_140bdfc70_0 *a1);
 int32_t sub_140bdfe00(void *a1, void *a2, uint8_t a3);
 int8_t sub_140bdfe20(struct s_140bdfe20_0 *a1, void *a2);
-uint64_t sub_140bdfe80(struct s_145268800_0 *a1, void *a2, void *a3);
+void sub_140bdfe80(struct s_145268800_0 *a1, void *a2, void *a3);
 void sub_140bdff70(struct s_140bdff70_0 *a1, struct s_140bdff70_1 *a2);
 int8_t sub_140be00b0(void *a1, void *a2, void *a3, void *a4, uint64_t a5);
 void sub_140be0260(struct s_140be0260_0 *a1, struct s_140be0260_1 *a2, uint8_t a3);
-uint64_t sub_140be0310(struct s_140be0310_0 *a1, struct s_140be0310_1 *a2, int32_t a3, uint128_t a4);
+void sub_140be0310(struct s_140be0310_0 *a1, struct s_140be0310_1 *a2, int32_t a3, uint128_t a4);
 
 #ifdef __cplusplus
 }

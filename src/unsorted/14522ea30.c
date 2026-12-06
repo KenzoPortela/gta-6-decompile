@@ -53,7 +53,7 @@ void sub_14522ea30(void)
                     v9 = *(ptr_u *)v5;
                     v10 = *(uint64_u *)(v9 + 176);
                     if (v10 != (uint64_t)sub_144f6f700) {
-                        if ((uint8_t)((fn_t)v10)(v5)   == 0) goto continue_b14;
+                        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v10))(v5)   == 0) goto continue_b14;
                         v7 = *(ptr_u *)v6;
                         v11 = v7->f0x1e_16;
                         v9 = *(ptr_u *)v5;
@@ -101,7 +101,7 @@ void sub_14522ea30(void)
     sub_144d9dab0(&g_14ab565e8); return;
 }
 
-void class_1461d7e60__vf2(struct class_1461d7e60 *self)
+uint64_t class_1461d7e60__vf2(struct class_1461d7e60 *self)
 {
-    sub_140392ca0(self->f0x68_64); return;
+    return sub_140392ca0(self->f0x68_64);
 }

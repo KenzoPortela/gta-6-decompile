@@ -16,17 +16,18 @@ void sub_141b10d80(struct s_141b10d80_0 *a1, struct s_141b10dd0_1 *a2)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     if (a1 != NULL) {
         v1 = a1->f0x14_32;
         if (v1 != 0) {
             v2 = (void *)a1->f0x18_64;
-            v3 = 0;
+            v3 = (uint64_t)v1 << 2;
+            v4 = 0;
             do {
-                sub_141b10dd0(*(uint32_u *)(v2 + v3), a2);
-                v3 = v3 + 4;
-            } while ((uint64_t)v1 << 2 != v3);
+                sub_141b10dd0(*(uint32_u *)(v2 + v4), a2);
+                v4 = v4 + 4;
+            } while (v3 != v4);
         }
     }
     return;

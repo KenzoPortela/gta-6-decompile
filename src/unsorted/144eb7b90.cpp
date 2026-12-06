@@ -34,7 +34,7 @@ int8_t class_1466784a0::vf2()
         v9 = 16;
     }
     this->f0x8_16 = v9 | v8;
-    sub_144eb7c20(this);
+    sub_144eb7c20(this, __noarg);
     return 1;
 }
 

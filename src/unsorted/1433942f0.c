@@ -42,10 +42,10 @@ void sub_143394310(struct s_143394310_0 *a1)
     struct s_143394310_35 *v6;
     struct s_143394310_36 *v7;
     uint64_t v8;
-    uint128_t v9, v12, v13, v16, v20;
+    uint128_t v9, v12, v13, v16, v21;
     float v10, v14, v15;
     struct s_143394310_37 *v11;
-    uint32_t v17, v18, v19;
+    uint32_t v17, v18, v19, v20;
     uint8_t local_108[20];
     uint8_t local_e8[20];
     uint128_t local_c8;
@@ -81,7 +81,7 @@ void sub_143394310(struct s_143394310_0 *a1)
     }
     local_b8 = *(uint128_t *)((void *)v1 + 112);
     sub_144dc3790(&local_b8, local_a8);
-    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_a8, 0,   &v9);
+    sub_144e75ec0(local_a8, 0,   &v9);
     v10 = *(float_u *)(v8 + 20);
     if (as_f32((uint32_t)v9) > v10 * v10) {
         return;
@@ -114,19 +114,20 @@ void sub_143394310(struct s_143394310_0 *a1)
     v17 = *(uint32_u *)(v8 + 12);
     v18 = (uint32_t)sub_14010e490(v2, *(uint32_u *)(v8 + 16));
     if (v18 != -1) {
-        *(uint32_u *)local_98 = *(uint32_u *)(v8 + ((uint64_t)(*(uint32_u *)(v8 + 8) != 0) << 3));
+        v19 = *(uint32_u *)(v8 + ((uint64_t)(*(uint32_u *)(v8 + 8) != 0) << 3));
+        *(uint32_u *)local_98 = v19;
         *(ptr_u *)&local_98[8] = v2;
         *(uint32_u *)&local_98[16] = v18;
         *(uint128_t *)&local_98[32] = 0;
         *(uint32_u *)&local_98[48] = v16;
-        sub_143394570(local_98);
+        sub_143394570(local_98, (uint8_t)v19);
     }
-    if ((uint8_t)VCALL(v1, 81)(v1)   != 0) {
-        v19 = *(uint32_u *)(v8 + ((uint64_t)(*(uint32_u *)(v8 + 4) != 0) << 2));
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 81))(v1)   != 0) {
+        v20 = *(uint32_u *)(v8 + ((uint64_t)(*(uint32_u *)(v8 + 4) != 0) << 2));
         sub_140057c80(local_98, v1, v17, 0, 0);
-        v20 = *(uint128_t *)&local_98[48];
-        *(uint32_u *)local_108 = v19;
-        local_c8 = v20;
+        v21 = *(uint128_t *)&local_98[48];
+        *(uint32_u *)local_108 = v20;
+        local_c8 = v21;
         sub_140691710(local_e8, v1, &local_c8);
     }
     sub_143394570(local_108);

@@ -9,7 +9,7 @@ void class_1465c7020::dtor()
 {
     struct s_1412fc3b0_0 *v1;
 
-    this->vt = ((struct class_1465c7020_vtbl *)((void *)&g_1465c7020));
+    this->vt = (void *)&g_1465c7020;
     v1 = (struct s_1412fc3b0_0 *)this->f0x8_64;
     if (v1 == NULL) {
         return;

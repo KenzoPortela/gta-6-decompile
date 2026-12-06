@@ -21,7 +21,7 @@ int32_t class_14665ade0::vf28()
     uint64_t v3, v4;
     struct s_1453b2fa0_0 *v5;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = this->f0x1f4_f32;
     if (v1 > 0.0f) {
         if (this->f0xd8_f32 >= v1) {
@@ -55,12 +55,12 @@ void sub_1411c60d0(struct class_14665ade0 *a1)
     v1 = (struct s_1411c60d0_32 *)a1->f0x10_64;
     v2 = sub_14526f780(v1->f0x9c_32);
     if (v2 != 0) {
-        v3 = (struct s_1411c60d0_33 *)sub_145451d80(((void *)(v2)));
+        v3 = (struct s_1411c60d0_33 *)sub_145451d80(v2);
         if (v3 != NULL && (int32_t)v3->f0x34_32 < 0) {
             return;
         }
     }
-    sub_1411c6130(((struct s_140007210_32 *)(((char *)((void *)a1)) + 400)), v1); return;
+    sub_1411c6130((void *)a1 + 400, v1); return;
 }
 
 void sub_1411c6130(struct s_1411c6130_0 *a1, void *a2)

@@ -4,6 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140080df0.h"
 #include "unsorted/1400b28f0.h"
+#include "unsorted/1401d85a0.h"
 #include "unsorted/140229980.h"
 #include "unsorted/140668d50.h"
 #include "unsorted/140a36880.h"
@@ -82,8 +83,8 @@ int32_t sub_145e6b980(struct s_145e6b980_0 *a1, uint8_t a2, uint64_t a3)
         rdi = 0;
         return rdi;
     }
+    rdi = (rdi & 0xffffffffffffff00) | 1;
     if (sub_140d149e0(a1, local_35, local_36, 1, 1, 0) != 0) {
-        rdi = (rdi & 0xffffffffffffff00) | 1;
         return rdi;
     }
     rdi = 0;

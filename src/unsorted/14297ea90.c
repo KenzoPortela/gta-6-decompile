@@ -28,7 +28,7 @@ void sub_14297ea90(void)
             if (v7 != 0) {
                 sub_144d9c130(v7);
             }
-            sub_144d9c130(v6);
+            sub_144d9c130(v6, 16);
             v5 = *(uint32_u *)&g_1491ace34;
             v2 = *(ptr_u *)&g_1491ace38;
         continue_b6:

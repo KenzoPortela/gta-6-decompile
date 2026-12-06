@@ -6,15 +6,15 @@
 #include "unsorted/142a95d60.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142a95e60(void)
+struct s_142a95f60_0 *sub_142a95e60(void)
 {
     struct s_142a95f60_0 *v1;
 
-    v1 = (struct s_142a95f60_0 *)sub_144d9c160(88);
+    v1 = (struct s_142a95f60_0 *)sub_144d9c160(88, 8);
     if (v1 != NULL) {
         sub_142a95f60(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_142a95e90(uint64_t a1, struct s_142a95f60_0 *a2)
@@ -27,44 +27,46 @@ void sub_142a95e90(uint64_t a1, struct s_142a95f60_0 *a2)
 
 void sub_142a95ea0(uint64_t a1, struct s_142a95ea0_1 *a2)
 {
-    uint16_t v1, v4, v8;
-    struct s_142a95ea0_32 *v2, *v3;
-    uint64_t v5, v6, v7;
+    uint16_t v1, v5, v10;
+    struct s_142a95ea0_32 *v2, *v4;
+    uint64_t v3, v6, v7, v8, v9;
 
     v1 = a2->f0x2a_16;
     if (v1 != 0) {
         v2 = (struct s_142a95ea0_32 *)a2->f0x20_64;
-        v3 = v2;
+        v3 = ((uint32_t)v1 << 6) + (uint64_t)v2;
+        v4 = v2;
         do {
-            v4 = v3->f0xa_16;
-            if (v4 == 0) goto continue_b7;
-            v5 = v3->f0x0_64;
-            v6 = 0;
+            v5 = v4->f0xa_16;
+            if (v5 == 0) goto continue_b7;
+            v6 = v4->f0x0_64;
+            v7 = (uint64_t)v5 * 40;
+            v8 = 0;
             do {
-                sub_142a95d30(v5 + v6);
-                v6 = v6 + 40;
-            } while ((uint64_t)v4 * 40 != v6);
-            if (v5 != 0) {
-                sub_144d9c130(v5);
+                sub_142a95d30(v6 + v8);
+                v8 = v8 + 40;
+            } while (v7 != v8);
+            if (v6 != 0) {
+                sub_144d9c130(v6);
             }
         continue_b7:
-            v3 = (void *)v3 + 64;
-        } while ((uint64_t)v3 != ((uint32_t)v1 << 6) + (uint64_t)v2);
+            v4 = (void *)v4 + 64;
+        } while ((uint64_t)v4 != v3);
         if (v2 != NULL) {
             sub_144d9c130(v2);
         }
     }
     if (a2->f0x1a_16 != 0) {
-        v7 = a2->f0x10_64;
-        if (v7 != 0) {
-            sub_144d9c130(v7);
+        v9 = a2->f0x10_64;
+        if (v9 != 0) {
+            sub_144d9c130(v9);
         }
     }
-    v8 = a2->f0xa_16;
-    if (v8 == 0) {
+    v10 = a2->f0xa_16;
+    if (v10 == 0) {
         return;
     }
-    sub_142a95d60(a2->f0x0_64, v8); return;
+    sub_142a95d60(a2->f0x0_64, v10); return;
 }
 
 struct s_142a95f60_0 *sub_142a95f60(struct s_142a95f60_0 *a1)

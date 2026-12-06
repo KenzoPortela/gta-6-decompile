@@ -12,7 +12,7 @@ extern "C" {
 extern uint32_t g_1468bd13c;
 extern uint32_t g_1468bd190;
 
-float sub_1401a7930(uint32_t a1, void *a2, void *a3);
+void sub_1401a7930(uint32_t a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

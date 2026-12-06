@@ -6,7 +6,7 @@
 #include "unsorted/144795490.h"
 #include "unsorted/145104ea0.h"
 
-void *sub_141e269f0(struct s_141e269f0_0 *a1, void *a2, void *a3)
+void sub_141e269f0(struct s_141e269f0_0 *a1, void *a2, void *a3)
 {
     uint32_t v1, v4, v5, v6;
     struct s_141e269f0_32 *v2;
@@ -25,7 +25,7 @@ void *sub_141e269f0(struct s_141e269f0_0 *a1, void *a2, void *a3)
             if (v2->f0x0_32 == 0x4f74f9c8) {
                 v3 = (void *)&g_149e49890;
                 *(ptr_u *)a2 = v3;
-                return v3;
+                return;
             }
         }
     }
@@ -48,23 +48,23 @@ void *sub_141e269f0(struct s_141e269f0_0 *a1, void *a2, void *a3)
     if (v6 == 0) {
         v3 = NULL;
         *(ptr_u *)a2 = v3;
-        return v3;
+        return;
     }
     v7 = *(ptr_u *)(a1->f0x0_64 + ((0x4f74f9c8 % (uint64_t)v6) << 3));
     if (v7 == NULL) {
         v3 = NULL;
         *(ptr_u *)a2 = v3;
-        return v3;
+        return;
     }
     while (v7->f0x0_32 != 0x4f74f9c8) {
         v7 = (struct s_141e269f0_33 *)v7->f0x30_64;
         if (v7 == NULL) {
             v3 = NULL;
             *(ptr_u *)a2 = v3;
-            return v3;
+            return;
         }
     }
     v3 = (void *)v7 + 8;
     *(ptr_u *)a2 = v3;
-    return v3;
+    return;
 }

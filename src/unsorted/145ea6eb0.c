@@ -8,6 +8,7 @@
 
 void sub_145ea6eb0(void)
 {
+    uint64_t rdx;
     uint64_t r8;
     uint64_t v1, v2, v3, v4;
     uint32_t v5;
@@ -15,7 +16,7 @@ void sub_145ea6eb0(void)
     if (*(uint32_u *)&g_146dd5858 != -1) {
         return;
     }
-    v1 = sub_145229610(0, __noarg, r8);
+    v1 = sub_145229610(0, rdx, r8);
     if ((uint8_t)sub_140176120(0) != 0 || (uint8_t)v1 == 0) {
         v2 = sub_145229610(1, __noarg, __noarg);
         if ((uint8_t)sub_140176120(1) != 0 || (uint8_t)v2 == 0) {

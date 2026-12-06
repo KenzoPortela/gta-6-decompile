@@ -95,7 +95,7 @@ struct s_140698270_32;
 struct s_140070090_0;
 
 int8_t sub_143f2ea50(void *a1);
-void sub_143f2ea70(void *a1);
+int8_t sub_143f2ea70(void *a1);
 int8_t sub_143f2ea90(void);
 int8_t sub_143f2eab0(void);
 int8_t sub_143f2ead0(void *a1, struct s_1402b5780_2 *a2);

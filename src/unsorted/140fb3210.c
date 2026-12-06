@@ -3,43 +3,41 @@
 #include "unsorted/140fb3210.h"
 #include "unsorted/1401ce240.h"
 
-uint64_t sub_140fb3210(void *a1, void *a2, uint32_t a3, float a4)
+void sub_140fb3210(void *a1, void *a2, uint32_t a3, float a4)
 {
     void *v1;
-    uint64_t v2, v4, v5, v6;
-    struct s_140fb3210_32 *v3;
+    struct s_140fb3210_32 *v2;
+    uint32_t v3;
+    uint64_t v4, v5, v6;
 
     v1 = a2 + ((uint64_t)(a3 >> 16) << 3);
-    v2 = *(uint16_u *)(v1 + 4);
-    v3 = *(ptr_u *)(a1 + (v2 << 3));
-    if (v3 == NULL) {
-        return v2;
+    v2 = *(ptr_u *)(a1 + ((uint64_t)*(uint16_u *)(v1 + 4) << 3));
+    if (v2 == NULL) {
+        return;
     }
-    v2 = VCALL(v3, 1)(v3);
-    if ((uint32_t)v2 > 6) {
-        return v2;
+    v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2);
+    if (v3 > 6) {
+        return;
     }
-    v4 = (uint32_t)v2;
-    v2 = *(int32_u *)(g_14676d77c + (v4 << 2)) + (uint64_t)g_14676d77c;
-    switch (v4) {
+    switch ((uint64_t)v3) {
     case 0:
-        v5 = v3->f0x30_64;
-        v6 = (uint32_t)*(uint16_u *)(v1 + 2) << 4;
+        v4 = v2->f0x30_64;
+        v5 = (uint32_t)*(uint16_u *)(v1 + 2) << 4;
         break;
     case 1: case 3: case 4:
-        return v2;
+        return;
     case 2:
-        v2 = ((uint32_t)*(uint16_u *)(v1 + 2) << 2) + v3->f0x30_64;
-        *(float_u *)v2 = a4;
-        return v2;
+        v6 = ((uint32_t)*(uint16_u *)(v1 + 2) << 2) + v2->f0x30_64;
+        *(float_u *)v6 = a4;
+        return;
     case 5: case 6:
-        v5 = v3->f0x30_64;
-        v6 = (uint32_t)*(uint16_u *)(v1 + 2) << 6;
+        v4 = v2->f0x30_64;
+        v5 = (uint32_t)*(uint16_u *)(v1 + 2) << 6;
         break;
     default:
         __unreachable();
     }
-    v2 = v5 + v6 + 12;
-    *(float_u *)v2 = a4;
-    return v2;
+    v6 = v4 + v5 + 12;
+    *(float_u *)v6 = a4;
+    return;
 }

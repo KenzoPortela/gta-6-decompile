@@ -7,6 +7,7 @@ extern "C" {
 #define s_141283950_36 s_140285ff0_33
 #define s_141283950_38 s_140285ff0_33
 #define s_141284050_0 s_140285ff0_33
+#define s_141284080_16 s_140285ff0_33
 #define s_141283170_40 s_140eaf320_0
 #define s_141283730_32 s_140eaf320_0
 #define s_141283870_34 s_140eaf320_0
@@ -29,9 +30,6 @@ extern "C" {
 #define s_141283950_37 s_1402adb90_32
 #define s_141283950_39 s_1400ea170_0
 #define s_141284080_0 s_1401ca7b0_38
-#define s_141284080_16 s_140596da0_48
-#define s_141284080_32 s_140596da0_48
-#define s_1412841e0_32 s_1412841e0_16
 
 struct s_1412836d0_0 {
     union {
@@ -120,7 +118,7 @@ struct s_141283870_0;
 struct s_140eb6670_0;
 struct s_140285ff0_33;
 struct s_1401ca7b0_38;
-struct s_140596da0_48;
+struct s_140285ff0_33;
 struct s_1412841e0_16;
 
 extern const uint8_t g_14617e060[];

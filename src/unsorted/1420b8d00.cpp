@@ -14,7 +14,7 @@ void class_1465b7930::sub_1420b8d00()
     uint32_t v7;
     uint128_t v8, v9, v11;
 
-    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(1,   &v1);
+    sub_144ed0ab0(1,   &v1);
     v2 = (struct class_1466458d0 *)this->f0x8_64;
     v3 = this->f0x29c_8;
     if ((v3 & 0x10) == 0) {
@@ -30,7 +30,7 @@ void class_1465b7930::sub_1420b8d00()
     }
     v7 = (uint32_t)v1 - this->f0x23c_32;
     if (v7 <= v2->f0xfc_32) {
-        v8 = *(uint128_t *)(((char *)((void *)this)) + 352);
+        v8 = *(uint128_t *)((void *)this + 352);
         v9 = v_shuffle32x4(v_fmul32x4(v8, v8), 0, 0, 1, 2, 7);
         v10 = v2->f0x100_f32;
         v11 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));

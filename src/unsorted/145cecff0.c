@@ -8,8 +8,8 @@
 struct s_145cecff0_0 *sub_145cecff0(struct s_145cecff0_0 *a1, struct s_145cecff0_1 *a2)
 {
     uint32_t v1;
-    void *v2, *v5, *v7;
-    uint64_t v3, v4, v6;
+    void *v2, *v5, *v8;
+    uint64_t v3, v4, v6, v7;
 
     if ((void *)a2 == a1) {
         return a1;
@@ -35,14 +35,15 @@ struct s_145cecff0_0 *sub_145cecff0(struct s_145cecff0_0 *a1, struct s_145cecff0
         a1->f0x0_32 = v1;
     }
     v5 = (void *)a1->f0x8_64;
-    v6 = 0;
+    v6 = (uint64_t)v1 << 3;
+    v7 = 0;
     do {
-        v7 = v5 + v6;
-        if (v7 != NULL) {
-            *(uint64_u *)v7 = *(uint64_u *)(v2 + v6);
+        v8 = v5 + v7;
+        if (v8 != NULL) {
+            *(uint64_u *)v8 = *(uint64_u *)(v2 + v7);
         }
-        v6 = v6 + 8;
-    } while ((uint64_t)v1 << 3 != v6);
+        v7 = v7 + 8;
+    } while (v6 != v7);
     a1->f0x4_32 = v1;
     return a1;
 }

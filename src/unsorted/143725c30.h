@@ -3,17 +3,17 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_143725c40_0 s_14080e220_1
+#define s_143725c40_0 s_140a4e3c0_0
 #define s_143725cd0_0 s_1410d76a0_0
-#define s_143725cd0_32 s_140003ab0_36
-#define s_143725cd0_33 s_140003ab0_36
-#define s_143725da0_1 s_142049160_32
+#define s_143725cd0_32 s_140001140_32
+#define s_143725cd0_33 s_140001140_32
+#define s_143725da0_1 s_142049160_16
 
 
 struct class_14659e650;
-struct s_14080e220_1;
+struct s_140a4e3c0_0;
 struct s_1410d76a0_0;
-struct s_142049160_32;
+struct s_142049160_16;
 
 extern uint64_t g_146b910c8;
 

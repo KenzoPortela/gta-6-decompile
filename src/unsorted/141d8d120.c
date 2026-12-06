@@ -10,11 +10,15 @@
 int8_t sub_141d8d120(struct class_1466605f0 *a1, struct s_141d8d6d0_1 *a2)
 {
     uint8_t v1;
+    uint32_t v2;
+    void *v3;
 
     if ((a1->f0xa9e_8 & 0x20) != 0) {
         v1 = 1;
     } else {
-        sub_141d8d6d0(a1, a2, sub_141910af0(a1->f0x128_64, a1->f0x5e0_32), (void *)a1 + 1328);
+        v2 = a1->f0x5e0_32;
+        v3 = (void *)a1 + 1328;
+        sub_141d8d6d0(a1, a2, sub_141910af0(a1->f0x128_64, v2), v3);
         sub_1446411d0(a1, (void *)a1 + 1392);
         v1 = (a1->f0xa9e_8 & 0x20) >> 5;
     }

@@ -38,7 +38,7 @@ uint64_t sub_141a9c030(struct s_141cebc00_0 *a1, uint32_t a2)
 
     v1 = sub_14332f7d0(a2);
     if ((uint8_t)v1 == 0) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_141cebc00)(a1, 0x87217f52, a2, 0);
+        return sub_141cebc00(a1, 0x87217f52, a2, 0);
     }
     return   v1;
 }

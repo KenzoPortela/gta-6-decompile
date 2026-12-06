@@ -27,7 +27,7 @@ struct s_14001a900_33;
 struct s_143b6ff70_2;
 
 void *sub_145316d80(struct s_1405d0b60_1 *a1, struct s_145316d80_1 *a2, void *a3, uint128_t a4);
-int8_t sub_145316e70(uint64_t a1, uint32_t a2, void *a3, uint128_t a4);
+int8_t sub_145316e70(uint64_t a1, uint32_t a2, int64_t a3, uint128_t a4);
 void sub_145317020(void *a1, void *a2, int32_t a3);
 
 #ifdef __cplusplus

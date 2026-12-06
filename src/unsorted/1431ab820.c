@@ -69,10 +69,10 @@ int32_t sub_1431ab900(struct s_144d9e2f0_0 *a1, struct s_144d9e2f0_0 *a2, uint12
     if (a2 == NULL) {
         return v1;
     }
-    ((void (*)(FD_ANYARGS))sub_1431ab830)(a2,   &v2);
-    ((void (*)(FD_ANYARGS))sub_1431ab870)(a2,   &v3);
-    ((void (*)(FD_ANYARGS))sub_1431ab830)(a1,   &v4);
-    ((void (*)(FD_ANYARGS))sub_1431ab870)(a1,   &v5);
+    sub_1431ab830(a2,   &v2);
+    sub_1431ab870(a2,   &v3);
+    sub_1431ab830(a1,   &v4);
+    sub_1431ab870(a1,   &v5);
     v6 = sub_1431ab8b0(a3, v4, v5);
     v7 = sub_1431ab8b0(a3, v2, v3);
     if ((uint8_t)v6 == 0) {
@@ -117,7 +117,8 @@ int8_t sub_1431aba00(struct s_1431ab810_0 *a1, struct s_1431aba00_1 *a2, uint128
     v6 = NULL;
     for (;;) {
         v7 = v1->f0x20_64;
-        if (v7 == 1 || v7 == 0xffffffffffffffe0 - (uint64_t)v1) break;
+        if (v7 == 1) break;
+        if (v7 == 0xffffffffffffffe0 - (uint64_t)v1) break;
         v8 = (void *)v1 + 32 + v7 + (uint64_t)(uint32_t)((int32_t)(v4 + *(uint32_u *)&local_68[12]) % v5) * 80;
         v6 = (uint8_t)sub_1431ab900(v8, v6, a3) != 0 ? v8 : v6;
         sub_14549f490(local_68);

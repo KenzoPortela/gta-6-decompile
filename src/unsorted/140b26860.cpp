@@ -5,12 +5,15 @@
 #include "unsorted/144e24670.h"
 #include "unsorted/1458b3ee0.h"
 
-void class_1466cda00::vf5()
+uint64_t class_1466cda00::vf5()
 {
-    if ((uint8_t)sub_140b26890(*(uint32_u *)(this->f0x8_64 + 156)) != 0) {
-        sub_1458b3ee0(((void *)(this->f0x10_64))); return;
+    uint64_t v1;
+
+    v1 = sub_140b26890(*(uint32_u *)(this->f0x8_64 + 156));
+    if ((uint8_t)v1 != 0) {
+        return sub_1458b3ee0(this->f0x10_64);
     }
-    return;
+    return v1;
 }
 
 int8_t sub_140b26890(uint32_t a1)

@@ -17,7 +17,7 @@ void sub_145a9fdf0(struct s_145a9fdf0_0 *a1, uint32_t a2)
     local_1c = a2;
     ((struct class_14630f5d0 *)(v1))->ctor(a1->f0x13f8_64, &local_1c, 1);
     local_28 = (uint64_t)v1;
-    if ((uint8_t)sub_141b17990(((struct class_14630f5b0 *)(a1)), v1) == 0) {
+    if ((uint8_t)sub_141b17990(a1, v1) == 0) {
         sub_142a814a0(&local_28);
     }
     return;

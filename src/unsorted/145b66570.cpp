@@ -19,12 +19,12 @@
 struct class_1463ddc10 *class_1463ddc10::ctor(uint64_t a2)
 {
     ((struct class_1463dd760 *)((struct class_1463dd760 *)this))->ctor(a2, 1, 1);
-    this->vt = ((struct class_1463ddc10_vtbl *)((void *)&g_1463ddc10));
-    sub_1451d17a0(((struct s_140031a00_35 *)(((char *)((void *)this)) + 1920)));
+    this->vt = (void *)&g_1463ddc10;
+    sub_1451d17a0((void *)this + 1920);
     this->f0xeb4_32 = 0xfffcffff;
     *(uint16_u *)&g_148527b10 = (uint16_t)sub_1408e8930(0x1609ab73, 0);
     *(uint16_u *)&g_148527b12 = (uint16_t)sub_1408e8930(0xd93947d3, 0);
-    sub_145b665e0();
+    sub_145b665e0(211);
     return this;
 }
 
@@ -39,8 +39,8 @@ void sub_145b665e0(void)
     uint8_t local_58[12];
     uint8_t local_48[10];
 
-    v1 = (struct s_140cc94e0_1 *)sub_141adcc20(((void *)("standard_emissive_lightmap")), 0);
-    v2 = (struct s_140cc94e0_1 *)sub_141adcc20(((void *)("standard_emissive_lightmap_v2")), 0);
+    v1 = (struct s_140cc94e0_1 *)sub_141adcc20("standard_emissive_lightmap", 0);
+    v2 = (struct s_140cc94e0_1 *)sub_141adcc20("standard_emissive_lightmap_v2", 0);
     v3 = *(uint16_u *)&g_149ab399a;
     v4 = *(uint16_u *)&g_14909ebc0;
     v5 = *(uint8_t *)&g_149c3d7e4;
@@ -53,13 +53,13 @@ void sub_145b665e0(void)
     v6->f0x5_8 = 0;
     *(ptr_u *)local_58 = v6;
     *(uint32_u *)&local_58[8] = 1;
-    v7 = sub_1415f2230(((void *)("draw")));
-    sub_145b666d0(v1, (uint8_t)v7, ((struct s_140038110_0 *)(local_48)), ((uint64_t)(local_58)));
+    v7 = sub_1415f2230("draw");
+    sub_145b666d0(v1, (uint8_t)v7, local_48, local_58);
     *(ptr_u *)local_58 = v6;
     *(uint32_u *)&local_58[8] = 1;
-    v8 = sub_1415f2230(((void *)("draw")));
-    sub_145b666d0(v2, (uint8_t)v8, ((struct s_140038110_0 *)(local_48)), ((uint64_t)(local_58)));
-    sub_144d9c130(((uint64_t)(v6))); return;
+    v8 = sub_1415f2230("draw");
+    sub_145b666d0(v2, (uint8_t)v8, local_48, local_58);
+    sub_144d9c130(v6); return;
 }
 
 void sub_145b666d0(struct s_140cc94e0_1 *a1, uint8_t a2, struct s_145b666d0_2 *a3, uint64_t a4)
@@ -75,12 +75,12 @@ void sub_145b666d0(struct s_140cc94e0_1 *a1, uint8_t a2, struct s_145b666d0_2 *a
     v1 = a3->f0x0_64;
     *(uint128_t *)local_48 = 0;
     local_58 = v1;
-    sub_141d65570(((struct s_140057970_32 *)(local_48)), 1);
-    v2 = ((struct s_140038110_0 *)(*(ptr_u *)&local_48[8]));
+    sub_141d65570(local_48, 1);
+    v2 = *(ptr_u *)&local_48[8];
     v2->f0x8_16 = local_50;
     v2->f0x0_64 = local_58;
     *(ptr_u *)local_30 = v2;
     *(uint32_u *)&local_30[8] = 1;
-    sub_1415f21c0(a1, a2, 256, ((uint64_t)(local_30)), a4);
-    sub_144d9c130(((uint64_t)(v2))); return;
+    sub_1415f21c0(a1, a2, 256, local_30, a4);
+    sub_144d9c130(v2); return;
 }

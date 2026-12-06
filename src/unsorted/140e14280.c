@@ -6,7 +6,7 @@
 
 void sub_140e14280(void *a1, struct s_140e14280_1 *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint128_t local_48;
     uint128_t local_38;
 
@@ -17,15 +17,14 @@ void sub_140e14280(void *a1, struct s_140e14280_1 *a2)
     return;
 }
 
-uint128_t sub_140e142d0(void *a1, void *a2, float a3)
+void sub_140e142d0(void *a1, void *a2, float a3)
 {
-    uint128_t v1, v2, v3, v4, v5;
+    uint128_t v1, v2, v3, v4;
 
     v1 = *(uint64_u *)a2;
     v2 = v_shuffle64x2(v1, v1, 0, 0);
     v3 = (uint128_t)as_u32(a3);
     v4 = v_shuffle32x4(v3, v3, 0, 0, 0, 0);
-    v5 = v_shuffle32x4(v_fsub32x4(v2, v4), v_fadd32x4(v2, v4), 0, 5, 6, 3);
-    *(uint128_u *)a1 = v5;
-    return v5;
+    *(uint128_u *)a1 = v_shuffle32x4(v_fsub32x4(v2, v4), v_fadd32x4(v2, v4), 0, 5, 6, 3);
+    return;
 }

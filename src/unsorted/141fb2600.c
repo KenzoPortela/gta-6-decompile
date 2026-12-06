@@ -21,7 +21,7 @@ int8_t sub_141fb2600(void *a1, void *a2, uint64_t a3, void *a4, uint64_t a5, uin
         if (v1 != NULL) {
             *(uint128_t *)local_78 = *(uint128_u *)v1;
         } else {
-            if ((uint32_t)VCALL(v4, 12)(v4, v3, v2, local_78, 16)   != 16) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 12))(v4, v3, v2, local_78, 16)   != 16) {
                 return 0;
             }
             a3 = (uint32_t)a3;
@@ -47,7 +47,7 @@ int8_t sub_141fb2600(void *a1, void *a2, uint64_t a3, void *a4, uint64_t a5, uin
             return 1;
         }
         v10 = v8 - v9;
-        v11 = sub_144d9c160(v10);
+        v11 = sub_144d9c160(v10, 1);
         v12 = *(uint64_u *)a2;
         if (v12 == v11) {
             if (v11 != 0) {

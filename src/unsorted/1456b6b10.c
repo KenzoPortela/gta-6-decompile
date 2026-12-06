@@ -82,11 +82,11 @@ void sub_1456b6c20(struct s_140787b50_0 *a1, uint32_t a2, uint64_t a3, uint32_t 
 
 void sub_1456b6c80(struct s_1456b6c80_0 *a1, struct s_1456b6c80_1 *a2, void *a3, uint64_t a4, uint32_t a5)
 {
-    uint32_t v1, v4, v10, v11;
-    uint64_t v2, v5;
-    void *v3, *v6, *v8;
-    struct s_1456b6c80_32 *v7;
-    struct s_1456b6c80_33 *v9;
+    uint32_t v1, v4, v9, v12, v13;
+    uint64_t v2, v5, v6;
+    void *v3, *v7, *v10;
+    struct s_1456b6c80_32 *v8;
+    struct s_1456b6c80_33 *v11;
 
     v1 = a5;
     a2->f0x0_64 = 0;
@@ -100,32 +100,31 @@ void sub_1456b6c80(struct s_1456b6c80_0 *a1, struct s_1456b6c80_1 *a2, void *a3,
     v3 = (void *)a1->f0x20_64;
     v4 = (uint32_t)sub_14185a690(a1->f0x18_32, v3, *(uint32_u *)a3);
     v5 = (uint64_t)(v4 >> 4) * 400 + (uint64_t)v3 + (uint64_t)(v4 & 0xf) * 24;
+    v6 = v4 != -1 ? v5 + 16 : 0;
     if (v4 == -1) {
         return;
     }
-    v6 = (void *)(v5 + 32);
-    v7 = *(ptr_u *)v6;
-    if (v7 == NULL) {
+    v7 = (void *)(v5 + 32);
+    v8 = *(ptr_u *)v7;
+    if (v8 == NULL) {
         return;
     }
-    if ((int32_t)v7->f0x8_32 < 1) {
+    if ((int32_t)v8->f0x8_32 < 1) {
         return;
     }
-    v7->f0x8_32 = v7->f0x8_32 + 1;
-    v8 = *(ptr_u *)((v4 != -1 ? v5 + 16 : 0) + 8);
-    v9 = *(ptr_u *)v6;
-    if (v8 != NULL) {
-        sub_14038ada0(v8, a4, a2, v1);
+    v9 = atomic_add32((uint64_t)&v8->f0x8_32, 1);
+    v10 = *(ptr_u *)(v6 + 8);
+    v11 = *(ptr_u *)v7;
+    if (v10 != NULL) {
+        sub_14038ada0(v10, a4, a2, v1);
     }
-    if (v9 != NULL) {
-        v10 = v9->f0x8_32;
-        v9->f0x8_32 = v10 - 1;
-        if (v10 == 1) {
-            VCALL(v9, 1)(v9);
-            v11 = v9->f0xc_32;
-            v9->f0xc_32 = v11 - 1;
-            if (v11 == 1) {
-                VCALL(v9, 2)(v9); return;
+    if (v11 != NULL) {
+        v12 = atomic_add32((uint64_t)&v11->f0x8_32, 0xffffffff);
+        if (v12 == 1) {
+            VCALL(v11, 1)(v11);
+            v13 = atomic_add32((uint64_t)&v11->f0xc_32, 0xffffffff);
+            if (v13 == 1) {
+                VCALL(v11, 2)(v11); return;
             }
         }
     }

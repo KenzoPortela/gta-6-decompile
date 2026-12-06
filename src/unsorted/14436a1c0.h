@@ -6,7 +6,7 @@ extern "C" {
 #define s_14436a380_2 s_1401037d0_1
 #define s_14436a380_34 s_14001de10_33
 #define s_14436a500_2 s_14018e6d0_33
-#define s_14436a560_3 s_14018f440_32
+#define s_14436a560_3 s_14018f440_16
 #define s_14436a560_34 s_14001de10_33
 
 struct s_14436a380_3 {
@@ -38,10 +38,10 @@ struct class_146696f80;
 struct s_1401037d0_1;
 struct s_14436a380_3;
 struct s_14018e6d0_33;
-struct s_14018f440_32;
+struct s_14018f440_16;
 
-uint128_t sub_14436a1c0(float a1, uint128_t a2, void *a3);
-uint128_t sub_14436a200(void *a1, uint128_t a2, uint128_t a3);
+void sub_14436a1c0(float a1, uint128_t a2, void *a3);
+void sub_14436a200(void *a1, uint128_t a2, uint128_t a3);
 void sub_14436a380(void *a1, struct class_146696f80 *a2, struct s_14436a380_2 *a3, struct s_14436a380_3 *a4);
 void sub_14436a560(void *a1, struct class_146696f80 *a2, struct s_14436a380_2 *a3, struct s_14436a560_3 *a4);
 

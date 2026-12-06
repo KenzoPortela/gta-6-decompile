@@ -24,11 +24,11 @@ void sub_140350100(void *a1, struct s_140350100_1 *a2, uint8_t a3)
     sub_140350150(a1, v3, a3); return;
 }
 
-uint128_t sub_140350150(void *a1, struct s_140350210_0 *a2, uint8_t a3)
+void sub_140350150(void *a1, struct s_140350210_0 *a2, uint8_t a3)
 {
     *(uint128_t *)a1 = 0;
     if (a2 == NULL) {
-        return 0;
+        return;
     }
-    return sub_1403501b0(a2, a1, a3);
+    sub_1403501b0(a2, a1, a3); return;
 }

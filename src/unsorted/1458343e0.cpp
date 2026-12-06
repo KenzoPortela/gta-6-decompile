@@ -28,13 +28,13 @@ void class_14668bca0::vf5(uint64_t a2)
     v3 = (struct s_144e29fc0_0 *)v2->f0x80_64;
     v4 = (struct s_1458343e0_34 *)sub_144e29fc0(v3);
     v5 = v4->f0x14_32;
-    *(ptr_u *)local_88 = ((char *)((void *)v4)) + 24;
+    *(ptr_u *)local_88 = (void *)v4 + 24;
     *(uint32_u *)&local_88[8] = v5;
-    *(uint64_u *)&local_88[16] = ((uint64_u)(class_146354540__vf1((struct class_146354540 *)v1)));
-    *(uint64_u *)&local_88[24] = ((uint64_u)(sub_144e29fc0(v3)));
+    *(uint64_u *)&local_88[16] = class_146354540__vf1((struct class_146354540 *)v1);
+    *(uint64_u *)&local_88[24] = sub_144e29fc0(v3);
     *(uint64_u *)&local_88[32] = v2->f0xa8_64;
-    ((struct class_14668b450 *)((struct class_14668b450 *)local_60))->ctor(((void *)(a2)), v1, ((struct s_1401811e0_34 *)(((char *)((void *)this)) + 280)));
-    sub_145834480(((struct s_141c746a0_0 *)(((char *)((void *)this)) + 64)), ((struct class_14668b450 *)(local_60)), local_88);
+    ((struct class_14668b450 *)((struct class_14668b450 *)local_60))->ctor(a2, v1, (void *)this + 280);
+    sub_145834480((void *)this + 64, local_60, local_88);
     return;
 }
 
@@ -60,6 +60,6 @@ void sub_145834480(struct s_145834480_0 *a1, struct class_14668b450 *a2, void *a
     *(uint32_u *)&local_48[56] = a1->f0xb8_32;
     *(uint128_u *)&local_48[32] = *(uint128_u *)a3;
     *(uint8_t *)&local_48[64] = 0;
-    sub_141aee3d0(v1->f0x94_32, v1->f0x154_32, a2, ((struct s_141aee3d0_3 *)(local_48)));
+    sub_141aee3d0(v1->f0x94_32, v1->f0x154_32, a2, local_48);
     return;
 }

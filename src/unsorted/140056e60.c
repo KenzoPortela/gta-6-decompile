@@ -26,7 +26,7 @@ uint64_t sub_140056e60(uint64_t a1, void *a2, uint32_t a3, uint64_t a4, uint64_t
     *(ptr_u *)&local_78[40] = (void *)sub_142495820;
     *(ptr_u *)&local_78[48] = (void *)sub_1408d04c0;
     *(ptr_u *)&local_78[56] = (void *)sub_140004380;
-    if (__builtin_expect(!!(a4 == 0), 0)) {
+    if (a4 == 0) {
         ((fn_t)v1)(local_78, sub_140004380, sub_1408d04c0);
     } else {
         ((fn_t)v1)(a4, local_78, sub_1408d04c0);

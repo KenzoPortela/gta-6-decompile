@@ -39,5 +39,5 @@ void sub_143049ab0(struct class_1463bc7c0 *a1, uint32_t a2, uint64_t a3)
     if (v1 != NULL) {
         sub_140a00f00(v1, a1->f0x100_32, (a3 & 0xffffffffffffff00) | a1->f0x104_8, 0);
     }
-    sub_14546c910(((struct s_1401774e0_36 *)(a1)), 1); return;
+    sub_14546c910(a1, 1); return;
 }

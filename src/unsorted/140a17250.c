@@ -61,7 +61,7 @@ void sub_140a17380(struct s_140a17390_0 *a1, void *a2)
 struct s_140a17390_0 *sub_140a17390(struct s_140a17390_0 *a1, void *a2)
 {
     uint16_t v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v4;
 
     if (a1->f0x0_64 == 0) {
         return a1;
@@ -75,14 +75,15 @@ struct s_140a17390_0 *sub_140a17390(struct s_140a17390_0 *a1, void *a2)
     if (v2 == 0) {
         return a1;
     }
-    v3 = 0;
+    v3 = (uint64_t)((uint32_t)v1 << 6) - 64;
+    v4 = 0;
     for (;;) {
         if (v2 != 0) {
-            sub_14269be70(v2 + v3);
+            sub_14269be70(v2 + v4);
         }
-        if ((uint64_t)((uint32_t)v1 << 6) - 64 == v3) break;
+        if (v3 == v4) break;
         v2 = a1->f0x0_64;
-        v3 = v3 + 64;
+        v4 = v4 + 64;
     }
     return a1;
 }

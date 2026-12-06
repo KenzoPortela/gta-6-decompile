@@ -6,48 +6,64 @@
 #include "unsorted/142680800.h"
 #include "unsorted/1451f20f0.h"
 
-void class_146535930::vf181()
+uint64_t class_146535930::vf181()
 {
-    struct s_140a6dc50_32 *v1, *v3;
-    uint8_t v2;
+    uint64_t rax;
+    struct s_140a6dc50_32 *v1, *v5;
+    uint8_t v2, v4;
+    uint64_t v3;
+    uint32_t v6;
 
     if ((this->f0x1b9_8 & 0x10) != 0) {
         v1 = (struct s_140a6dc50_32 *)this->f0x48_64;
-        v2 = (v1 == NULL) | ((this->f0x154_8 & 1) == 0);
-        if (v2 != 0) {
-            return;
+        v2 = (this->f0x154_8 & 1) == 0;
+        v3 = (rax & 0xffffffffffffff00) | v2;
+        v4 = (v1 == NULL) | v2;
+        if (v4 != 0) {
+            return v3;
         }
-        VCALL(v1, 24)(v1, v2); return;
+        return VCALL(v1, 24)(v1, v4);
     }
-    sub_1451f36e0(((struct s_14002cd70_0 *)(this)), 1);
+    sub_1451f36e0(this, 1,   &rax);
     if ((this->f0x154_8 & 0x30) != 0) {
         v1 = (struct s_140a6dc50_32 *)this->f0x48_64;
-        v2 = (v1 == NULL) | ((this->f0x154_8 & 1) == 0);
-        if (v2 != 0) {
-            return;
+        v2 = (this->f0x154_8 & 1) == 0;
+        v3 = (rax & 0xffffffffffffff00) | v2;
+        v4 = (v1 == NULL) | v2;
+        if (v4 != 0) {
+            return v3;
         }
-        VCALL(v1, 24)(v1, v2); return;
+        return VCALL(v1, 24)(v1, v4);
     }
-    if ((uint8_t)this->vt->vf169(this)   != 0) {
+    rax = this->vt->vf169(this);
+    if ((uint8_t)rax != 0) {
         v1 = (struct s_140a6dc50_32 *)this->f0x48_64;
-        v2 = (v1 == NULL) | ((this->f0x154_8 & 1) == 0);
-        if (v2 != 0) {
-            return;
+        v2 = (this->f0x154_8 & 1) == 0;
+        v3 = (rax & 0xffffffffffffff00) | v2;
+        v4 = (v1 == NULL) | v2;
+        if (v4 != 0) {
+            return v3;
         }
-        VCALL(v1, 24)(v1, v2); return;
+        return VCALL(v1, 24)(v1, v4);
     }
-    if ((uint8_t)sub_14268e3b0(((struct s_14002cd70_0 *)(this))) == 0 && (this->f0x154_8 & 1) != 0) {
-        v3 = (struct s_140a6dc50_32 *)this->f0x48_64;
-        if (v3 != NULL) {
-            if (((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1) {
-                VCALL(v3, 103)(v3, this);
+    rax = sub_14268e3b0(this);
+    if ((uint8_t)rax == 0 && (this->f0x154_8 & 1) != 0) {
+        v5 = (struct s_140a6dc50_32 *)this->f0x48_64;
+        if (v5 != NULL) {
+            v6 = v5->f0x30_32;
+            if (((uint32_t)28 >> (v6 & 0x1f)) & 1) {
+                rax = VCALL(v5, 103)(v5, this);
+            } else {
+                rax = v6;
             }
         }
     }
     v1 = (struct s_140a6dc50_32 *)this->f0x48_64;
-    v2 = (v1 == NULL) | ((this->f0x154_8 & 1) == 0);
-    if (v2 != 0) {
-        return;
+    v2 = (this->f0x154_8 & 1) == 0;
+    v3 = (rax & 0xffffffffffffff00) | v2;
+    v4 = (v1 == NULL) | v2;
+    if (v4 != 0) {
+        return v3;
     }
-    VCALL(v1, 24)(v1, v2); return;
+    return VCALL(v1, 24)(v1, v4);
 }

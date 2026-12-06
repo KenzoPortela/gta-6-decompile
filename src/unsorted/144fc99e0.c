@@ -15,8 +15,8 @@ void sub_144fc99e0(struct s_144fc99e0_0 *a1, struct s_144fc99e0_1 *a2, uint8_t a
     struct s_144fc99e0_33 *v1;
     uint32_t v2, v3;
     void *v4;
-    uint64_t v5;
-    struct s_144fc99e0_34 *v6;
+    uint64_t v5, v6;
+    struct s_144fc99e0_34 *v7;
 
     if (a3 == 0 || a2->f0x70_8 == 0) {
         sub_144fc9a80(a1, a2); return;
@@ -32,15 +32,16 @@ void sub_144fc99e0(struct s_144fc99e0_0 *a1, struct s_144fc99e0_1 *a2, uint8_t a
     }
     v3 = a2->f0x20_32;
     v4 = (void *)v1->f0x10_64;
-    v5 = 0;
+    v5 = (uint64_t)v2 << 3;
+    v6 = 0;
     do {
-        v6 = *(ptr_u *)(v4 + v5);
-        if (v6->f0x96_8 <= 1 && v6->f0x80_32 == v3) {
+        v7 = *(ptr_u *)(v4 + v6);
+        if (v7->f0x96_8 <= 1 && v7->f0x80_32 == v3) {
             sub_14011b340(a1, a2);
             sub_144fc9a80(a1, a2); return;
         }
-        v5 = v5 + 8;
-    } while ((uint64_t)v2 << 3 != v5);
+        v6 = v6 + 8;
+    } while (v5 != v6);
     sub_144fc9a80(a1, a2); return;
 }
 

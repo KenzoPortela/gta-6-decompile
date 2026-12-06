@@ -15,10 +15,10 @@ int8_t sub_1442a9280(struct class_14640b1a0 *a1, struct s_1442a9280_1 *a2)
 {
     uint32_t v1;
     struct s_1442a9280_33 *v2;
-    int32_t v3, v7, v11, v15, v19;
-    void *v4, *v8, *v12, *v16, *v20;
-    uint64_t v5, v9, v13, v17, v21;
-    bool v6, v10, v14, v18, v22;
+    int32_t v3, v8, v13, v18, v23;
+    void *v4, *v9, *v14, *v19, *v24;
+    uint64_t v5, v6, v10, v11, v15, v16, v20, v21, v25, v26;
+    bool v7, v12, v17, v22, v27;
 
     if (a2 == NULL) {
         return 0;
@@ -29,105 +29,110 @@ int8_t sub_1442a9280(struct class_14640b1a0 *a1, struct s_1442a9280_1 *a2)
     }
     switch ((uint64_t)v1) {
     case 0:
-        v2 = (struct s_1442a9280_33 *)((struct class_14640b1a0 *)(a1))->vf0();
+        v2 = (struct s_1442a9280_33 *)((struct class_14640b1a0 *)(a1))->vf0((uint64_t)(208));
         v3 = v2->f0x4_32;
         if (v3 == 0) {
             return 0;
         }
         v4 = (void *)v2->f0x8_64;
-        v5 = 0;
+        v5 = (int64_t)v3 * 320 - 320;
+        v6 = 0;
         for (;;) {
-            v6 = *(uint64_u *)(((char *)(v4)) + v5 + 128) == (uint64_t)a2;
-            v2 = (struct s_1442a9280_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v6);
-            if (v6) {
+            v7 = *(uint64_u *)(v4 + v6 + 128) == (uint64_t)a2;
+            v2 = (struct s_1442a9280_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v7);
+            if (v7) {
                 return (uint64_t)v2;
             }
-            if ((uint64_t)((int64_t)v3 * 320 - 320) != v5) {
-                v5 = v5 + 320;
+            if (v5 != v6) {
+                v6 = v6 + 320;
             } else {
                 break;
             }
         }
         return (uint64_t)v2;
     case 1:
-        v2 = (struct s_1442a9280_33 *)((struct class_146636ac0 *)((struct class_146636ac0 *)a1))->vf24();
-        v7 = v2->f0x4_32;
-        if (v7 == 0) {
+        v2 = (struct s_1442a9280_33 *)((struct class_146636ac0 *)((struct class_146636ac0 *)a1))->vf24((uint64_t)(208));
+        v8 = v2->f0x4_32;
+        if (v8 == 0) {
             return 0;
         }
-        v8 = (void *)v2->f0x8_64;
-        v9 = 0;
+        v9 = (void *)v2->f0x8_64;
+        v10 = (int64_t)v8 * 464 - 464;
+        v11 = 0;
         for (;;) {
-            v10 = *(uint64_u *)(((char *)(v8)) + v9) == (uint64_t)a2;
-            v2 = (struct s_1442a9280_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v10);
-            if (v10) {
+            v12 = *(uint64_u *)(v9 + v11) == (uint64_t)a2;
+            v2 = (struct s_1442a9280_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v12);
+            if (v12) {
                 return (uint64_t)v2;
             }
-            if ((uint64_t)((int64_t)v7 * 464 - 464) != v9) {
-                v9 = v9 + 464;
+            if (v10 != v11) {
+                v11 = v11 + 464;
             } else {
                 break;
             }
         }
         return (uint64_t)v2;
     case 2:
-        v2 = (struct s_1442a9280_33 *)sub_144ffa940(a1);
-        v11 = v2->f0x4_32;
-        if (v11 == 0) {
+        v2 = (struct s_1442a9280_33 *)sub_144ffa940(a1, 208);
+        v13 = v2->f0x4_32;
+        if (v13 == 0) {
             return 0;
         }
-        v12 = (void *)v2->f0x8_64;
-        v13 = 0;
+        v14 = (void *)v2->f0x8_64;
+        v15 = (int64_t)v13 * 208 - 208;
+        v16 = 0;
         for (;;) {
-            v14 = *(uint64_u *)(((char *)(v12)) + v13) == (uint64_t)a2;
-            v2 = (struct s_1442a9280_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v14);
-            if (v14) {
+            v17 = *(uint64_u *)(v14 + v16) == (uint64_t)a2;
+            v2 = (struct s_1442a9280_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v17);
+            if (v17) {
                 return (uint64_t)v2;
             }
-            if ((uint64_t)((int64_t)v11 * 208 - 208) != v13) {
-                v13 = v13 + 208;
+            if (v15 != v16) {
+                v16 = v16 + 208;
             } else {
                 break;
             }
         }
         return (uint64_t)v2;
     case 3:
-        v2 = (struct s_1442a9280_33 *)sub_142a60f90(a1);
-        v15 = v2->f0x4_32;
-        if (v15 == 0) {
+        v2 = (struct s_1442a9280_33 *)sub_142a60f90(a1, 208);
+        v18 = v2->f0x4_32;
+        if (v18 == 0) {
             return 0;
         }
-        v16 = (void *)v2->f0x8_64;
-        v17 = 0;
+        v19 = (void *)v2->f0x8_64;
+        v20 = (int64_t)v18 * 176 - 176;
+        v21 = 0;
         for (;;) {
-            v18 = *(uint64_u *)(((char *)(v16)) + v17) == (uint64_t)a2;
-            v2 = (struct s_1442a9280_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v18);
-            if (v18) {
+            v22 = *(uint64_u *)(v19 + v21) == (uint64_t)a2;
+            v2 = (struct s_1442a9280_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v22);
+            if (v22) {
                 return (uint64_t)v2;
             }
-            if ((uint64_t)((int64_t)v15 * 176 - 176) != v17) {
-                v17 = v17 + 176;
+            if (v20 != v21) {
+                v21 = v21 + 176;
             } else {
                 break;
             }
         }
         return (uint64_t)v2;
     case 4:
-        v2 = (struct s_1442a9280_33 *)sub_144ded1e0(a1);
-        v19 = v2->f0x4_32;
-        if (v19 == 0) {
+        v2 = (struct s_1442a9280_33 *)sub_144ded1e0(a1, 208);
+        v23 = v2->f0x4_32;
+        if (v23 == 0) {
             return 0;
         }
-        v20 = (void *)v2->f0x8_64;
-        v21 = 0;
+        v24 = (void *)v2->f0x8_64;
+        v25 = (int64_t)v23 * 112 - 112;
+        v26 = 0;
         for (;;) {
-            v22 = *(uint64_u *)(((char *)(v20)) + v21 + 80) == (uint64_t)a2;
-            v2 = (struct s_1442a9280_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v22);
-            if (v22) {
+            v27 = *(uint64_u *)(v24 + v26 + 80) == (uint64_t)a2;
+            v2 = (struct s_1442a9280_33 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v27);
+            if (v27) {
                 return (uint64_t)v2;
             }
-            if ((uint64_t)((int64_t)v19 * 112 - 112) != v21) {
-                v21 = v21 + 112;
+            if (v25 != v26) {
+                v26 = v26 + 112;
             } else {
                 break;
             }

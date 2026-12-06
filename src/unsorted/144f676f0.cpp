@@ -6,10 +6,10 @@
 #include "unsorted/1402190d0.h"
 #include "unsorted/144d9dab0.h"
 
-void class_14654fde0::vf20()
+uint64_t class_14654fde0::vf20()
 {
     uint64_t v1;
-    uint32_t v2;
+    uint32_t v2, v4;
     void *v3;
 
     v1 = (uint64_t)this->vt->vf15;
@@ -18,18 +18,19 @@ void class_14654fde0::vf20()
     } else {
         sub_144f67760(this, 0);
     }
-    sub_140004b40(((struct s_140004b40_0 *)(&g_1498c1950)));
+    sub_140004b40(&g_1498c1950);
     v2 = *(uint32_u *)&g_1498c1944;
     v3 = *(ptr_u *)&g_1498c1948;
-    *(uint32_u *)&g_1498c1944 = v2 + 1;
-    *(ptr_u *)(((char *)(v3)) + ((uint64_t)v2 << 3)) = this;
-    sub_144d9dab0(((struct s_140004b40_0 *)(&g_1498c1950))); return;
+    v4 = v2 + 1;
+    *(uint32_u *)&g_1498c1944 = v4;
+    *(ptr_u *)(v3 + ((uint64_t)v2 << 3)) = this;
+    return sub_144d9dab0(&g_1498c1950, (uint8_t)v4);
 }
 
-void sub_144f67760(struct class_14654fde0 *a1, uint64_t a2)
+uint64_t sub_144f67760(struct class_14654fde0 *a1, uint64_t a2)
 {
     a1->f0x8_64 = a2;
-    sub_144f67770(((struct class_14654fd20 *)(a1))); return;
+    return sub_144f67770(a1);
 }
 
 uint64_t sub_144f67770(struct class_14654fd20 *a1)

@@ -39,15 +39,15 @@ void sub_1444814a0(void *a1, uint128_t a2)
     *(uint64_u *)&local_158[32] = 0;
     *(uint64_u *)&local_158[40] = 0x3f800000;
     local_128 = *(uint128_t *)a1;
-    sub_144ea6fe0(((struct class_1466d3c90 *)(local_108)), &local_128, local_158, &local_118);
+    sub_144ea6fe0(local_108, &local_128, local_158, &local_118);
     *(uint32_u *)local_158 = 0;
     *(uint64_u *)&local_158[8] = 0;
-    sub_1453b7790(((struct s_14075cca0_32 *)(local_158)));
+    sub_1453b7790(local_158);
     sub_1433f4640(local_108);
     sub_14201e770(local_108, 0);
     while (*(uint32_u *)local_158 != 0) {
-        sub_1453b77c0(((struct s_14075cca0_32 *)(local_158)));
+        sub_1453b77c0(local_158);
     }
-    class_146719690__dtor((struct class_146719690 *)local_108);
+    ((struct class_146719690 *)((struct class_146719690 *)local_108))->dtor();
     return;
 }

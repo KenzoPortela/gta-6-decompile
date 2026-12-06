@@ -7,6 +7,7 @@
 #include "unsorted/140073030.h"
 #include "unsorted/1401a32b0.h"
 #include "unsorted/1402ad250.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1406dea10.h"
 #include "unsorted/14079a840.h"
 #include "unsorted/140aeb590.h"
@@ -60,7 +61,7 @@ void sub_144bebe60(uint64_t a1, uint32_t a2, uint64_t a3)
             *(uint128_t *)local_1058 = *(uint128_t *)*(uint64_u *)&local_108c[12];
             v8 = (void *)v7->f0x10_64;
             if (v8 == NULL) goto continue_b22;
-            if ((uint8_t)VCALL(v8, 8)(v8, local_1058)   == 0) goto continue_b22;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 8))(v8, local_1058)   == 0) goto continue_b22;
             v9 = v6->f0x24_32;
             if (v9 == 0) goto continue_b22;
             v10 = v6->f0x28_64;
@@ -73,9 +74,9 @@ void sub_144bebe60(uint64_t a1, uint32_t a2, uint64_t a3)
                 v13 = v12->f0xc_32;
                 if (v13 == 0) goto continue_b21;
                 v14 = (void *)v12->f0x10_64;
-                v15 = v14;
+                v15 = v14 + (uint64_t)v13 * 24;
                 do {
-                    v16 = *(ptr_u *)(v15 + 16);
+                    v16 = *(ptr_u *)(v14 + 16);
                     if (v16 == NULL) goto continue_b20;
                     v17 = v16->f0x18_16;
                     if (v17 == 0) goto continue_b20;
@@ -101,8 +102,8 @@ void sub_144bebe60(uint64_t a1, uint32_t a2, uint64_t a3)
                         v19 = v24;
                     } while (v17 != v19);
                 continue_b20:
-                    v15 = v15 + 24;
-                } while ((uint64_t)v15 != (uint64_t)v14 + (uint64_t)v13 * 24);
+                    v14 = v14 + 24;
+                } while (v14 != v15);
             continue_b21:
                 v10 = *(uint64_u *)&local_108c[44] + 8;
             } while (v10 != *(uint64_u *)&local_108c[36]);

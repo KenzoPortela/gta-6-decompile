@@ -7,9 +7,9 @@
 #include "unsorted/144fc9930.h"
 #include "unsorted/144fd8e70.h"
 
-int32_t sub_141c9c0c0(struct s_141c9c0c0_0 *a1, struct s_141c9c0c0_1 *a2)
+void sub_141c9c0c0(struct s_141c9c0c0_0 *a1, struct s_141c9c0c0_1 *a2)
 {
-    uint64_t v1, v2, v3, v4, v5, v6;
+    uint64_t v1, v2, v3, v4, v5, v6, v7;
     uint64_t local_30;
 
     v1 = a2->f0x0_64;
@@ -26,11 +26,12 @@ int32_t sub_141c9c0c0(struct s_141c9c0c0_0 *a1, struct s_141c9c0c0_1 *a2)
             sub_144fd9d80(local_30);
             a1->f0x8_64 = 0;
             a1->f0x0_32 = 0;
+            v5 = v2 << 2;
             sub_144fc9930(&local_30, 0);
-            v5 = sub_144d9c140(4, v2 << 2);
+            v6 = sub_144d9c140(4, v5);
             sub_144fd9d80(local_30);
-            a1->f0x8_64 = v5;
-            if (v5 == 0) {
+            a1->f0x8_64 = v6;
+            if (v6 == 0) {
                 __trap("bp");
             }
             a1->f0x0_32 = (uint32_t)(v1 >> 32);
@@ -41,15 +42,15 @@ int32_t sub_141c9c0c0(struct s_141c9c0c0_0 *a1, struct s_141c9c0c0_1 *a2)
     }
     a1->f0x0_64 = v3;
     a2->f0x0_64 = 0;
-    v6 = a1->f0x8_64;
+    v7 = a1->f0x8_64;
     sub_144fc9930(&local_30, 0);
-    if (v6 != 0) {
-        sub_144d9c130(v6);
+    if (v7 != 0) {
+        sub_144d9c130(v7);
     }
     sub_144fd9d80(local_30);
     a1->f0x8_64 = 0;
     a1->f0x8_64 = a2->f0x8_64;
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
-    return 0;
+    return;
 }

@@ -42,7 +42,7 @@ struct s_14013edf0_0;
 
 extern uint64_t g_14765ed18;
 
-uint32_t sub_14013edf0(struct s_14013edf0_0 *a1, void *a2, void *a3, void *a4);
+void sub_14013edf0(struct s_14013edf0_0 *a1, void *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

@@ -9,21 +9,21 @@ struct class_14633ec90 *class_14633ec90::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 32);
     }
     return this;
 }
 
 struct class_14659e650 *class_14633ec90__vf4(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_1469c79e8));
+    return *(ptr_u *)&g_1469c79e8;
 }
 
 void class_14633ec90::dtor()
 {
     void *v1;
 
-    this->vt = ((struct class_14633ec90_vtbl *)((void *)&g_14633ec90));
+    this->vt = (void *)&g_14633ec90;
     v1 = (void *)this->f0x10_64;
     if (v1 == NULL) {
         return;

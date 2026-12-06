@@ -164,7 +164,7 @@ void sub_1451d3fb0(struct s_1451d3fb0_0 *a1)
         v56 = (float)(int64_t)(uint64_t)v52;
         v54 = insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v15 / v56)), 0, 32);
         if (v5 == 0) {
-            ((int8_t (*)(FD_ANYARGS))sub_1450c4da0)((void *)v53 + 112, v54,   &v57);
+            sub_1450c4da0((void *)v53 + 112, v54,   &v57);
             v58 = *(uint32_u *)(v53->f0x10_64 + 24);
             sub_145213d30(v58, v57, 0);
             return;
@@ -172,7 +172,7 @@ void sub_1451d3fb0(struct s_1451d3fb0_0 *a1)
         v59 = (uint128_t)as_u32(1.0f / v56);
         v55 = v_fmin_x86_32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v_fmul32x4(v16, v_shuffle32x4(v59, v59, 0, 0, 0, 0)));
     }
-    ((int8_t (*)(FD_ANYARGS))sub_1450c4da0)((void *)v53 + 112, v54,   &v60);
+    sub_1450c4da0((void *)v53 + 112, v54,   &v60);
     sub_145213d30(*(uint32_u *)(v53->f0x10_64 + 24), v60, 0);
     if (v5 == 0) {
         return;
@@ -185,16 +185,16 @@ void sub_1451d3fb0(struct s_1451d3fb0_0 *a1)
     v63 = v61->f0x44_32;
     v64 = v61->f0x48_32;
     v65 = v61->f0x4c_32;
-    ((int8_t (*)(FD_ANYARGS))sub_1450c4da0)((void *)v53 + 128, v55,   &v66);
+    sub_1450c4da0((void *)v53 + 128, v55,   &v66);
     sub_145213d30(v62, v66, 0);
     if (*(uint32_u *)(v53->f0x10_64 + 64) != 0) {
-        ((int8_t (*)(FD_ANYARGS))sub_1450c4da0)((void *)v53 + 144, v_shuffle32x4(v55, v55, 1, 1, 3, 3),   &v67);
+        sub_1450c4da0((void *)v53 + 144, v_shuffle32x4(v55, v55, 1, 1, 3, 3),   &v67);
         sub_145213d30(v63, v67, 0);
         if (*(uint32_u *)(v53->f0x10_64 + 64) != 0) {
-            ((int8_t (*)(FD_ANYARGS))sub_1450c4da0)((void *)v53 + 160, v_shuffle64x2(v55, v55, 1, 2),   &v68);
+            sub_1450c4da0((void *)v53 + 160, v_shuffle64x2(v55, v55, 1, 2),   &v68);
             sub_145213d30(v64, v68, 0);
             if (*(uint32_u *)(v53->f0x10_64 + 64) != 0) {
-                ((int8_t (*)(FD_ANYARGS))sub_1450c4da0)((void *)v53 + 176, v_shuffle32x4(v55, v55, 3, 3, 7, 7),   &v57);
+                sub_1450c4da0((void *)v53 + 176, v_shuffle32x4(v55, v55, 3, 3, 7, 7),   &v57);
                 v58 = v65;
                 sub_145213d30(v58, v57, 0);
             }

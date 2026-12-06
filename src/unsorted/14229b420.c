@@ -5,14 +5,13 @@
 #include "unsorted/140004380.h"
 #include "unsorted/140004870.h"
 #include "unsorted/140148d00.h"
-#include "unsorted/140148d10.h"
 #include "unsorted/141c86590.h"
 #include "unsorted/1422a29e0.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f2aa50.h"
 #include "unsorted/144f97130.h"
 
-uint64_t sub_14229b420(struct class_14619bac0 *a1, uint64_t a2)
+uint64_t sub_14229b420(struct class_14619bac0 *a1, void *a2)
 {
     struct s_141c86590_16 *v1;
     uint32_t v2;
@@ -54,7 +53,7 @@ uint64_t sub_14229b420(struct class_14619bac0 *a1, uint64_t a2)
         v3 = a1->f0x3c_32 - 1;
     }
     v5->f0xf08_16 = v8 + 1;
-    *(uint64_u *)(v9 + ((uint64_t)(uint16_t)v8 << 3)) = a2;
+    *(ptr_u *)(v9 + ((uint64_t)(uint16_t)v8 << 3)) = a2;
     v4->f0xf6_8 = 1;
     v10 = *(uint64_u *)(a1->f0x40_64 + (v3 << 3)) + 232;
     v11 = *(ptr_u *)v10;
@@ -63,7 +62,7 @@ uint64_t sub_14229b420(struct class_14619bac0 *a1, uint64_t a2)
         if (v12 != 0) {
             ((fn_t)v12)(((uint64_t)v11 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v11);
+        sub_144d9c130(v11, 104);
     }
     v13 = (struct s_14229b420_36 *)sub_144f97130(104);
     if (v13 != NULL) {

@@ -10,10 +10,10 @@ uint64_t sub_145006230(struct s_145006230_0 *a1)
     uint128_t xmm0;
     uint128_t ymm0h;
     v256_t v1, v2, v3;
-    uint32_t v4, v5, v6, v16, v19;
+    uint32_t v4, v5, v6, v16, v20;
     uint16_t v7, v11;
-    void *v8, *v9, *v10, *v12, *v18;
-    uint64_t v13, v15, v17;
+    void *v8, *v9, *v10, *v12, *v19;
+    uint64_t v13, v15, v17, v18;
     uint8_t v14;
 
     v1 = concat256_128(ymm0h, xmm0);
@@ -57,17 +57,18 @@ uint64_t sub_145006230(struct s_145006230_0 *a1)
         return v15;
     }
     v15 = a1->f0x10_64;
-    v17 = 0;
+    v17 = ((uint64_t)v16 << 3) + ((uint64_t)v16 << 4);
+    v18 = 0;
     do {
-        v18 = (void *)(v15 + v17);
-        if (*(uint8_t *)(v18 + 16) != 0) goto continue_145006317;
-        v19 = *(uint32_u *)v18;
-        if (v19 > 38 || !(((uint64_t)0x5000800018 >> ((uint64_t)v19 & 0x3f)) & 1)) {
+        v19 = (void *)(v15 + v18);
+        if (*(uint8_t *)(v19 + 16) != 0) goto continue_145006317;
+        v20 = *(uint32_u *)v19;
+        if (v20 > 38 || !(((uint64_t)0x5000800018 >> ((uint64_t)v20 & 0x3f)) & 1)) {
             return v15;
         }
     continue_145006317:
-        v17 = v17 + 24;
-    } while (((uint64_t)v16 << 3) + ((uint64_t)v16 << 4) != v17);
+        v18 = v18 + 24;
+    } while (v17 != v18);
     a1->f0xf9_8 = a1->f0xf9_8 | 1;
     return v15;
 }

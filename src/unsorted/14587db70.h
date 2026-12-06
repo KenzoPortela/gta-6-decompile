@@ -60,7 +60,7 @@ extern v256_t g_14ab5cf90;
 extern v256_t g_14ab5cfb8;
 
 void sub_14587db70(void);
-int32_t sub_14587dbc0(void);
+void sub_14587dbc0(void);
 void sub_14587dd60(void);
 void sub_14587df00(void *a1);
 void sub_14587df10(void *a1);

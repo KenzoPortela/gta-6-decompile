@@ -15,11 +15,11 @@ uint64_t sub_145b63750(void)
     uint64_t local_28;
     uint64_t local_20;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_14685fc50));
+    v1 = *(ptr_u *)&g_14685fc50;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_14685fc50)), ((uint64_t)(sub_1422e17c0)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_1422e17d0)), ((uint64_t)(sub_1422e1800)), ((uint64_t)(sub_1422e1820)));
-        ((struct class_14659e650 *)(v1))->sub_1410424f0(1);
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_14685fc50, sub_1422e17c0);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_1422e17d0, sub_1422e1800, sub_1422e1820);
+        ((struct class_14659e650 *)(v1))->sub_1410424f0(1, (uint64_t)(0), (uint64_t)(sub_1422e1820));
         local_20 = 0;
         sub_145b637e0(&local_20);
         local_28 = 0;

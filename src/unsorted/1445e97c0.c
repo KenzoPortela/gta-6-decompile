@@ -25,8 +25,10 @@ void sub_1445e97c0(void *a1, struct s_1453f0c50_0 *a2, struct s_1445e97c0_2 *a3,
     struct s_1445e97c0_35 *v5, *v9;
     uint32_t v6, v13, v16, v17;
     struct s_1445e97c0_36 *v7;
-    void *v8, *v10, *v14, *v15;
+    void *v8, *v10;
     struct s_1445e97c0_37 *v12;
+    struct class_14663bde0 *v14;
+    struct class_14663bde0 *v15;
     uint8_t local_79[9];
     uint8_t local_70[40];
     uint64_t local_48;
@@ -88,9 +90,9 @@ void sub_1445e97c0(void *a1, struct s_1453f0c50_0 *a2, struct s_1445e97c0_2 *a3,
                         v10 = (void *)v5->f0x8_64;
                     }
                     v14 = *(ptr_u *)&g_14abcc310;
-                    VCALL(v14, 12)(v14, v10);
+                    v14->vt->vf12__purecall(v14, v10);
                     v15 = *(ptr_u *)&g_14abcc310;
-                    VCALL(v15, 12)(v15, v5);
+                    v15->vt->vf12__purecall(v15, v5);
                     v4 = *(ptr_u *)&local_79[1];
                     v1 = (struct s_1445e97c0_32 *)a5;
                     a4 = *(ptr_u *)&local_70[32];

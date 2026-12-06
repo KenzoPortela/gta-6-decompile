@@ -16,7 +16,7 @@ struct class_146698710;
 struct s_1408bbac0_0;
 
 void sub_1408bbac0(struct s_1408bbac0_0 *a1, uint64_t a2, struct class_146698710 *a3);
-uint128_t sub_1408bbad0(void *a1);
+void sub_1408bbad0(void *a1);
 
 #ifdef __cplusplus
 }

@@ -27,7 +27,7 @@ extern uint32_t g_1492a7f4c;
 extern uint64_t g_1492a7f50;
 extern uint64_t g_149c3e1a8;
 
-uint64_t sub_143bdd9b0(uint32_t a1);
+void sub_143bdd9b0(uint32_t a1);
 void sub_143bdd9f0(uint32_t a1);
 void sub_143bddc10(struct s_143bddc10_0 *a1);
 void sub_143bddca0(uint32_t a1);

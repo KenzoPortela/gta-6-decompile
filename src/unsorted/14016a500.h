@@ -171,7 +171,7 @@ extern uint8_t g_1492e1a70[];
 extern uint32_t g_1492e1a78;
 
 void sub_14016a500(struct s_14016a500_0 *a1);
-uint64_t sub_14016a970(struct s_14016a970_0 *a1);
+void sub_14016a970(struct s_14016a970_0 *a1);
 void sub_14016afe0(struct s_14016afe0_0 *a1);
 void sub_14016b380(void *a1, void *a2);
 void sub_14016b3d0(struct s_14016b3d0_0 *a1);

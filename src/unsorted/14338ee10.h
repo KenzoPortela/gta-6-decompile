@@ -51,7 +51,7 @@ struct s_14338f020_38 {
 _Static_assert(sizeof(struct s_14338f020_38) == 1733, "");
 
 void sub_14338ee10(void *a1);
-uint64_t sub_14338ee30(void *a1);
+void sub_14338ee30(void *a1);
 void sub_14338f020(void *a1);
 
 #ifdef __cplusplus

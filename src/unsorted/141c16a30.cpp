@@ -7,17 +7,17 @@
 #include "unsorted/145549030.h"
 #include "unsorted/145953540.h"
 
-void class_1461b1180::vf8()
+uint64_t class_1461b1180::vf8()
 {
     struct s_141c16a30_32 *v1;
-    uint64_t v2, v4, v6, v7;
+    uint64_t v2, v4, v6, v7, v8;
     uint32_t v3;
     void *v5;
     uint8_t local_79[89];
 
     v1 = (struct s_141c16a30_32 *)sub_14169da90(this->f0x18_32);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (uint64_t)local_79 & 0xfffffffffffffff0;
     if (v2 != 0) {
@@ -29,22 +29,23 @@ void class_1461b1180::vf8()
     v3 = v1->f0xc_32;
     if (v3 == 0) {
         v4 = (uint64_t)sub_145955790;
-        ((fn_t)v4)(v2);
-        return;
+        v1 = (struct s_141c16a30_32 *)((fn_t)v4)(v2);
+        return (uint64_t)v1;
     }
     v5 = (void *)v1->f0x10_64;
-    v6 = 0;
+    v6 = (uint64_t)v3 << 3;
+    v7 = 0;
     do {
-        v7 = *(uint64_u *)(((char *)(v5)) + v6);
-        if (v7 != 0) {
-            ((fn_t)*(uint64_u *)&local_79[65])(v2, v7);
+        v8 = *(uint64_u *)(v5 + v7);
+        if (v8 != 0) {
+            v1 = (struct s_141c16a30_32 *)((fn_t)*(uint64_u *)&local_79[65])(v2, v8);
         }
-        v6 = v6 + 8;
-    } while ((uint64_t)v3 << 3 != v6);
+        v7 = v7 + 8;
+    } while (v6 != v7);
     v4 = *(uint64_u *)&local_79[81];
     if (v4 == 0) {
-        return;
+        return (uint64_t)v1;
     }
-    ((fn_t)v4)(v2);
-    return;
+    v1 = (struct s_141c16a30_32 *)((fn_t)v4)(v2);
+    return (uint64_t)v1;
 }

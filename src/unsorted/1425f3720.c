@@ -59,8 +59,8 @@ void sub_1425f3720(uint32_t a1)
     }
     if (a1 == 8) {
         sub_1432be020(&g_147659998);
-        sub_1432be420();
-        sub_1425f38f0(); return;
+        sub_1432be420(152);
+        sub_1425f38f0(152); return;
     }
     if (a1 != 1) {
         return;
@@ -71,7 +71,7 @@ void sub_1425f3720(uint32_t a1)
     sub_1425d3440();
     sub_14290fe90();
     sub_1425e28e0();
-    ((void (*)(FD_ANYARGS))sub_1428ec130)(  &v1);
+    sub_1428ec130(  &v1);
     sub_14290a210(v1);
     sub_1428e6280();
     sub_1428f9ea0();
@@ -127,7 +127,7 @@ void sub_1425f3890(void)
 uint64_t sub_1425f38f0(void)
 {
     sub_145a7ec90();
-    return ((uint64_t (*)(FD_ANYARGS))sub_1425f3910)();
+    return sub_1425f3910();
 }
 
 void sub_1425f3910(void)

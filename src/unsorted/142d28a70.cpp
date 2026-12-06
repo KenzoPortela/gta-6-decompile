@@ -12,8 +12,8 @@ struct class_14636c920 *class_14636c920::vf4()
 
     v1 = (struct class_14636c920 *)sub_144f97130(48);
     v2 = (void *)this->f0x8_64;
-    ((struct class_14636c920 *)(v1))->ctor(((void *)((uint8_t)VCALL(v2, 2)(v2, 0xb657904c)   != 0 ? (uint64_t)v2 : 0)));
-    *(uint128_u *)(((char *)((void *)v1)) + 32) = *(uint128_u *)(((char *)((void *)this)) + 32);
+    ((struct class_14636c920 *)(v1))->ctor(((uint8_t (*)(FD_ANYARGS))VCALL(v2, 2))(v2, 0xb657904c)   != 0 ? (uint64_t)v2 : 0);
+    *(uint128_u *)((void *)v1 + 32) = *(uint128_u *)((void *)this + 32);
     v1->f0x10_32 = this->f0x10_32;
     v1->f0x14_8 = this->f0x14_8;
     v1->f0x15_8 = this->f0x15_8;

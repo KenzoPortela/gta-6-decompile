@@ -33,10 +33,12 @@ void sub_142ef7710(struct s_142ef7710_0 *a1)
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) != 0) {
         v3 = ((uint32_t)v1->f0x28_8 << 12) | 0xa0;
+        *(uint32_u *)local_90 = 0x20000;
     } else {
         sub_1455db994();
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) != 0) {
             v3 = ((uint32_t)v1->f0x28_8 << 12) | 0xa0;
+            *(uint32_u *)local_90 = 0x20000;
         } else {
             sub_1455db994();
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -44,37 +46,37 @@ void sub_142ef7710(struct s_142ef7710_0 *a1)
                 v3 = ((uint32_t)v1->f0x28_8 << 12) | 0xa0;
                 if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) != 0) {
                     *(uint32_u *)local_90 = 0x20000;
-                    goto L_b6;
+                } else {
+                    sub_1455db994();
+                    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) != 0) {
+                        *(uint32_u *)local_90 = 0x20000;
+                    } else {
+                        sub_1455db994();
+                        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) != 0) {
+                            *(uint32_u *)local_90 = 0x20000;
+                        } else {
+                            sub_1455db994();
+                            v4 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
+                            *(uint32_u *)local_90 = 0x20000;
+                            if (v4->f0x8_8 == 0) {
+                                sub_1455db994();
+                            }
+                        }
+                    }
                 }
-                sub_1455db994();
-                if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) != 0) {
-                    *(uint32_u *)local_90 = 0x20000;
-                    goto L_b6;
-                }
-                sub_1455db994();
-                if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) != 0) {
-                    *(uint32_u *)local_90 = 0x20000;
-                    goto L_b6;
-                }
-                sub_1455db994();
-                v4 = ((struct s_140003a10_33 *)(*(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
+            } else {
+                v3 = ((uint32_t)v1->f0x28_8 << 12) | 0xa0;
                 *(uint32_u *)local_90 = 0x20000;
-                if (v4->f0x8_8 != 0) goto L_b6;
-                sub_1455db994();
-                goto L_b6;
             }
-            v3 = ((uint32_t)v1->f0x28_8 << 12) | 0xa0;
         }
     }
-    *(uint32_u *)local_90 = 0x20000;
-L_b6:
     *(uint64_u *)&local_90[4] = 0x840004;
     *(uint32_u *)&local_90[32] = 0;
     *(uint128_u *)&local_90[16] = 0;
     *(v256_u *)&local_90[72] = v256(0, 0, 0, 0);
     *(v256_u *)&local_90[40] = v256(0, 0, 0, 0);
     *(v256_u *)&local_90[88] = v256(0, 0, 0, 0);
-    v5 = (struct class_146625d90 *)sub_144f93d60(v2->f0x24_32, ((void *)(v2->f0x28_64)), 5);
+    v5 = (struct class_146625d90 *)sub_144f93d60(v2->f0x24_32, v2->f0x28_64, 5);
     if (v5 == NULL) {
         v5 = (struct class_146625d90 *)sub_144f97130(144);
         ((struct class_146625d90 *)(v5))->ctor_2();
@@ -82,7 +84,7 @@ L_b6:
         sub_1417aabd0(v2, v5);
     }
     v5->f0x8_32 = v3;
-    sub_140aed820(((struct s_1403d4aa0_0 *)(((char *)((void *)v5)) + 16)), ((struct s_140aed820_1 *)(local_90)));
+    sub_140aed820((void *)v5 + 16, local_90);
     sub_140f139d0(v2);
     *(uint32_u *)&local_90[100] = 0;
     v6 = *(uint64_u *)&local_90[104];

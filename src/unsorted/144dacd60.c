@@ -3,7 +3,7 @@
 #include "unsorted/144dacd60.h"
 #include "unsorted/144dacd70.h"
 
-void sub_144dacd60(void)
+int8_t sub_144dacd60(void)
 {
-    sub_144dacd70(); return;
+    return sub_144dacd70();
 }

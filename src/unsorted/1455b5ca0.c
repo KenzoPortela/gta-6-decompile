@@ -5,9 +5,9 @@
 
 void *sub_1455b5ca0(struct s_1455b5ca0_0 *a1, uint64_t a2, void *a3)
 {
-    uint32_t v1, v2, v3, v7;
+    uint32_t v1, v2, v3, v8, v9;
     uint64_t v4, v5;
-    bool v6;
+    bool v6, v7;
 
     *(uint32_u *)a3 = 0;
     v1 = a1->f0x58_32 - 1;
@@ -18,18 +18,18 @@ void *sub_1455b5ca0(struct s_1455b5ca0_0 *a1, uint64_t a2, void *a3)
     v3 = v1;
     for (;;) {
         v4 = a1->f0x10_64 + ((uint64_t)v2 << 3);
-        v5 = *(uint64_u *)v4;
+        v5 = atomic_cas64(v4, 0, a2);
         v6 = v5 == 0;
-        *(uint64_u *)v4 = v6 ? a2 : v5;
+        v7 = -v5 == 0;
         if ((v6 ? 0 : v5) == a2) break;
-        if (-v5 == 0) {
-            a1->f0x64_32 = a1->f0x64_32 + 1;
+        if (v7) {
+            v8 = atomic_add32((uint64_t)&a1->f0x64_32, 1);
             *(uint32_u *)a3 = v2;
             return (void *)(v2 * a1->f0x20_32 + a1->f0x18_64);
         }
-        v7 = v2 + 1;
-        if (v7 < a1->f0x58_32) {
-            v2 = v7;
+        v9 = v2 + 1;
+        if (v9 < a1->f0x58_32) {
+            v2 = v9;
         } else {
             v2 = 1;
         }

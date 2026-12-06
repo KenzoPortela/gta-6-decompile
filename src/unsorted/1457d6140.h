@@ -18,7 +18,7 @@ extern uint64_t g_147c36270;
 
 __regs_t sub_1457d6140(struct s_1457d61d0_0 *a1);
 void sub_1457d61d0(struct s_1457d61d0_0 *a1);
-uint64_t sub_1457d6270(struct s_1457d6270_0 *a1);
+void sub_1457d6270(struct s_1457d6270_0 *a1);
 void *sub_1457d6310(void *a1, void *a2);
 void sub_1457d6320(uint32_t a1, uint32_t a2);
 

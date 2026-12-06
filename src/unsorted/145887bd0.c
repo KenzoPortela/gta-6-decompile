@@ -9,7 +9,6 @@
 #include "unsorted/140668840.h"
 #include "unsorted/140983660.h"
 #include "unsorted/140a57930.h"
-#include "unsorted/140ca40b0.h"
 #include "unsorted/1411069c0.h"
 #include "unsorted/1412aeda0.h"
 #include "unsorted/141505be0.h"
@@ -20,6 +19,7 @@
 #include "unsorted/141fb2e70.h"
 #include "unsorted/14242a590.h"
 #include "unsorted/1425bef70.h"
+#include "unsorted/1428fa520.h"
 #include "unsorted/144d9dab0.h"
 #include "unsorted/1452db090.h"
 #include "unsorted/1457bcdd0.h"
@@ -37,7 +37,7 @@
 #include "unsorted/145cd5990.h"
 #include "unsorted/145cd5cf0.h"
 
-void sub_145887bd0(void)
+uint64_t sub_145887bd0(void)
 {
     uint8_t local_268[40];
     uint8_t local_240[40];
@@ -62,7 +62,7 @@ void sub_145887bd0(void)
     sub_1412aeda0(local_1f0, sub_145cd48f0, &g_14765a550);
     sub_1412aeda0(local_1c8, sub_145cd50b0, &g_147659ca0);
     sub_1412aeda0(local_1a0, sub_145830180, &g_147b94518);
-    sub_141b92100(local_178, sub_145cd4f60);
+    sub_141b92100(local_178, sub_145cd4f60, 24);
     sub_1412aeda0(local_150, sub_145955790, *(uint64_u *)&g_149aae578);
     sub_1412aeda0(local_128, sub_145cd5cf0, &g_14765a048);
     sub_1412aeda0(local_100, sub_145cd5990, &g_14ab46590);
@@ -71,9 +71,8 @@ void sub_145887bd0(void)
     sub_1412aeda0(local_88, sub_145cd5430, &g_147b95900);
     sub_1412aeda0(local_60, sub_145cd5900, &g_147b97a60);
     sub_1412aeda0(local_38, sub_141bd8d90, &g_149588660);
-    sub_145887d90(local_268);
-    sub_144d9dab0(&g_147659a58);
-    return;
+    sub_145887d90(local_268, 144, 96);
+    return sub_144d9dab0(&g_147659a58);
 }
 
 void sub_145887d90(struct s_1452db2e0_0 *a1)

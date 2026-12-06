@@ -7,10 +7,10 @@
 
 void class_1461fb430::vf16(struct s_140001550_33 *a2)
 {
-    uint32_t v1, v5, v6, v9, v10;
-    struct s_1417f6620_32 *v2, *v3;
-    uint64_t v4, v8, v11;
-    void *v7;
+    uint32_t v1, v6, v7, v11, v12;
+    struct s_1417f6620_32 *v2;
+    void *v3, *v4, *v8, *v13;
+    uint64_t v5, v9, v10;
 
     if (this->f0x28_32 != 1) {
         return;
@@ -20,31 +20,33 @@ void class_1461fb430::vf16(struct s_140001550_33 *a2)
         return;
     }
     v2 = (struct s_1417f6620_32 *)this->f0x38_64;
-    v3 = v2;
-    v4 = a2->f0x4_32;
+    v3 = (void *)a2 + 8;
+    v4 = (void *)v2 + (uint64_t)v1 * 24;
+    v5 = a2->f0x4_32;
     for (;;) {
-        v5 = v3->f0xc_32;
-        if (v5 == 0) {
-            v6 = v4;
+        v6 = v2->f0xc_32;
+        if (v6 == 0) {
+            v7 = v5;
         } else {
-            v7 = (void *)v3->f0x10_64;
-            v8 = 0;
+            v8 = (void *)v2->f0x10_64;
+            v9 = (uint64_t)v6 << 2;
+            v10 = 0;
             do {
-                v9 = *(uint32_u *)(((char *)(v7)) + v8);
-                v10 = v4 + 1;
-                v8 = v8 + 4;
-                a2->f0x4_32 = v10;
-                v11 = (uint64_t)a2 + 8 + (uint64_t)(uint32_t)v4 * 12;
-                *(uint32_u *)v11 = 0x2deefadd;
-                *(uint32_u *)(v11 + 4) = v9;
-                *(uint16_u *)(v11 + 8) = 7940;
-                v4 = v10;
-            } while ((uint64_t)v5 << 2 != v8);
-            v6 = v10;
+                v11 = *(uint32_u *)(v8 + v10);
+                v12 = v5 + 1;
+                v10 = v10 + 4;
+                a2->f0x4_32 = v12;
+                v13 = v3 + (uint64_t)(uint32_t)v5 * 12;
+                *(uint32_u *)v13 = 0x2deefadd;
+                *(uint32_u *)(v13 + 4) = v11;
+                *(uint16_u *)(v13 + 8) = 7940;
+                v5 = v12;
+            } while (v9 != v10);
+            v7 = v12;
         }
-        v3 = ((struct s_1403b6c20_1 *)(((char *)((void *)v3)) + 24));
-        if ((uint64_t)v3 == (uint64_t)v2 + (uint64_t)v1 * 24) break;
-        v4 = v6;
+        v2 = (void *)v2 + 24;
+        if (v2 == v4) break;
+        v5 = v7;
     }
     return;
 }

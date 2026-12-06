@@ -18,7 +18,7 @@ float class_146681e90::vf14(void *a2)
     uint8_t local_58[8];
     uint128_t local_48;
 
-    v1 = *(uint128_u *)(((char *)((void *)this)) + 76);
+    v1 = *(uint128_u *)((void *)this + 76);
     local_88 = *(uint64_u *)a2;
     local_78 = v1;
     sub_1451b8960(&local_78, &local_90, &local_88);
@@ -39,12 +39,11 @@ float class_146681e90::vf14(void *a2)
     return as_f32(v4);
 }
 
-uint128_t sub_1451b8960(void *a1, void *a2, void *a3)
+void sub_1451b8960(void *a1, void *a2, void *a3)
 {
-    uint128_t v1, v2;
+    uint128_t v1;
 
     v1 = *(uint32_u *)a1;
-    v2 = v_fmul32x4(v_fadd32x4(v_sitof32x4(*(uint128_u *)a3), u128(0x3f0000003f000000, 0x3f0000003f000000)), v_shuffle32x4(v1, v1, 0, 0, 0, 0));
-    *(uint64_u *)a2 = v2;
-    return v2;
+    *(uint64_u *)a2 = v_fmul32x4(v_fadd32x4(v_sitof32x4(*(uint128_u *)a3), u128(0x3f0000003f000000, 0x3f0000003f000000)), v_shuffle32x4(v1, v1, 0, 0, 0, 0));
+    return;
 }

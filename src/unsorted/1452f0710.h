@@ -230,7 +230,7 @@ extern uint32_t g_149247e48;
 
 void sub_1452f0710(struct class_1465261c0 *a1, void *a2);
 void sub_1452f1170(void *a1, void *a2);
-float sub_1452f1180(struct s_1452f1180_0 *a1);
+void sub_1452f1180(struct s_1452f1180_0 *a1);
 void sub_1452f12f0(struct s_1452f12f0_0 *a1, struct s_1452f12f0_1 *a2);
 void sub_1452f1420(struct s_1452f1420_0 *a1);
 void sub_1452f1560(struct s_1452f1560_0 *a1);

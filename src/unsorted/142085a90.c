@@ -27,7 +27,7 @@ int8_t sub_142085a90(struct s_142085a90_0 *a1)
         sub_145227d10(v4 + 32, &local_48);
         v5 = (struct s_142085a90_32 *)local_48;
         if (v5 != NULL) {
-            if ((uint8_t)VCALL(v5, 18)(v5)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 18))(v5)   != 0) {
                 v6 = v5->f0x110_32;
                 v7 = (uint64_t)v6 & 0x1ffff;
                 if (v7 != 0x1ffff) {

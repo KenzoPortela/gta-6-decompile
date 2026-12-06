@@ -43,9 +43,7 @@ struct s_140a5c2e0_1 {
             uint64_t f0x90_64;
             uint8_t _pad_0x98[84];
             uint32_t f0xec_32;
-            uint64_t f0xf0_64;
-            uint64_t f0xf8_64;
-            uint64_t f0x100_64;
+            uint8_t _pad_0xf0[24];
             uint64_t f0x108_64;
         };
         struct __attribute__((packed)) {
@@ -102,6 +100,8 @@ struct s_140a5c2e0_32;
 struct s_140a5c4a0_0;
 struct s_140a5c4a0_1;
 struct s_140a5c4e0_1;
+
+extern const uint8_t g_14676a244[];
 
 void sub_140a5c2e0(struct s_140a5c2e0_0 *a1, struct s_140a5c2e0_1 *a2);
 void sub_140a5c3b0(void *a1, struct s_140a5c3b0_1 *a2);

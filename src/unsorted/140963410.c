@@ -7,10 +7,8 @@ void sub_140963410(struct s_140963420_0 *a1)
     sub_140963420(a1); return;
 }
 
-int8_t sub_140963420(struct s_140963420_0 *a1)
+void sub_140963420(struct s_140963420_0 *a1)
 {
-    uint8_t v1;
-
     *(uint64_u *)a1 = 0x3f800000;
     *(uint64_u *)((void *)a1 + 8) = 0;
     *(uint64_u *)((void *)a1 + 16) = 0x3f80000000000000;
@@ -39,7 +37,6 @@ int8_t sub_140963420(struct s_140963420_0 *a1)
     *(v256_u *)((void *)a1 + 320) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 352) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 408) = v256(0, 0, 0, 0);
-    v1 = (a1->f0x1b8_8 & 0xfc) + 1;
-    a1->f0x1b8_8 = v1;
-    return v1;
+    a1->f0x1b8_8 = (a1->f0x1b8_8 & 0xfc) + 1;
+    return;
 }

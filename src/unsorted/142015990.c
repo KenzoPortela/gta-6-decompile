@@ -3,7 +3,7 @@
 #include "unsorted/142015990.h"
 #include "unsorted/144e74ba0.h"
 
-void sub_142015990(float a1)
+uint64_t sub_142015990(float a1)
 {
     uint128_t v1;
     uint128_t local_28;
@@ -11,6 +11,5 @@ void sub_142015990(float a1)
 
     v1 = (uint128_t)as_u32(a1);
     local_28 = v_shuffle32x4(v1, v1, 0, 0, 0, 0);
-    sub_144e76110(local_18, &local_28);
-    return;
+    return sub_144e76110(local_18, &local_28);
 }

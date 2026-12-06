@@ -11,7 +11,7 @@ extern "C" {
 #define s_1439df400_35 s_140002320_36
 
 
-void sub_1439df400(float a1, void *a2, uint64_t a3);
+int32_t sub_1439df400(float a1, void *a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

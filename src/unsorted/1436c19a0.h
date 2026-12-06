@@ -148,12 +148,12 @@ void sub_1436c2a90(struct s_1436c2a90_0 *a1, uint32_t a2);
 void sub_1436c2af0(struct s_1436c2af0_0 *a1);
 void sub_1436c2ce0(struct s_1436c2ce0_0 *a1, struct s_1436c2ce0_1 *a2);
 void sub_1436c2d00(uint64_t a1, uint32_t a2, uint32_t a3);
-void sub_1436c2d50(struct s_1436c2d50_0 *a1);
-void sub_1436c2d80(struct s_1436c2d80_0 *a1);
+uint64_t sub_1436c2d50(struct s_1436c2d50_0 *a1);
+uint64_t sub_1436c2d80(struct s_1436c2d80_0 *a1);
 void sub_1436c2d90(struct s_1436c2d90_0 *a1, void *a2);
 void sub_1436c2db0(struct s_1436c2db0_0 *a1);
 void sub_1436c2ee0(struct s_1436c2ee0_0 *a1, struct s_1436c2ee0_1 *a2);
-void sub_1436c2f30(struct s_1436c2f30_0 *a1);
+uint64_t sub_1436c2f30(struct s_1436c2f30_0 *a1);
 
 #ifdef __cplusplus
 }

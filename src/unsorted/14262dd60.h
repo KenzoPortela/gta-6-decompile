@@ -69,13 +69,13 @@ extern uint8_t g_1476d03ba;
 extern uint8_t g_1476d1d9b[];
 extern uint8_t g_1476d1da7[];
 
-void sub_14262dd60(uint32_t a1);
+uint64_t sub_14262dd60(uint32_t a1);
 void sub_14262ddc0(uint32_t a1);
-void sub_14262dde0(void);
-void sub_14262de10(void);
-void sub_14262de40(void);
+uint64_t sub_14262dde0(void);
+int32_t sub_14262de10(void);
+int32_t sub_14262de40(void);
 int32_t sub_14262de50(uint32_t a1);
-uint128_t sub_14262de60(void);
+void sub_14262de60(void);
 void sub_14262deb0(uint32_t a1, uint64_t a2, uint32_t a3, uint32_t a4);
 void sub_14262e1e0(void);
 uint64_t class_146203b30__vf8(void);

@@ -60,7 +60,7 @@ extern const uint8_t g_146560818[];
 void sub_144eac4a0(struct s_144eac830_0 *a1, struct s_141c17f00_1 *a2, struct s_144eac4a0_2 *a3, uint32_t a4);
 int32_t sub_144eac4f0(uint8_t a1);
 void *sub_144eac510(struct s_141c17f00_1 *a1, uint32_t a2);
-void sub_144eac600(struct s_144eac600_0 *a1);
+uint64_t sub_144eac600(struct s_144eac600_0 *a1);
 struct s_144eac830_0 *sub_144eac830(struct s_144eac830_0 *a1, void *a2, void *a3, int32_t a4, uint32_t a5);
 
 #ifdef __cplusplus

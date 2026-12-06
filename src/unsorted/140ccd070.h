@@ -43,7 +43,7 @@ void sub_140ccde00(struct s_140ccde00_0 *a1, uint32_t a2);
 void sub_140ccde60(uint32_t a1);
 void sub_140ccdee0(uint32_t a1);
 void sub_140ccdfb0(uint32_t a1);
-int32_t sub_140cce120(uint32_t a1);
+void sub_140cce120(uint32_t a1);
 void sub_140cce2e0(uint32_t a1);
 
 #ifdef __cplusplus

@@ -13,8 +13,9 @@
 #include "unsorted/142370940.h"
 #include "unsorted/142880c60.h"
 
-void class_1462fb0c0::vf1()
+uint64_t class_1462fb0c0::vf1()
 {
+    uint64_t v1;
     uint32_t local_18;
     uint32_t local_14;
 
@@ -31,6 +32,7 @@ void class_1462fb0c0::vf1()
     this->f0x2c_32 = local_18;
     this->f0x30_32 = *(uint32_u *)&g_14ab46140;
     this->f0x34_32 = *(uint32_u *)&g_14ab46144;
-    this->f0x38_64 = ror64(sub_14220f2f0(), 32);
-    return;
+    v1 = ror64(sub_14220f2f0(), 32);
+    this->f0x38_64 = v1;
+    return v1;
 }

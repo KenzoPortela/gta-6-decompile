@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/140080df0.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/140d47ec0.h"
 #include "unsorted/144406750.h"
 #include "unsorted/144da10f0.h"
@@ -27,7 +27,7 @@ int8_t class_146612d10::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_145e4b7c0_34 *)sub_1452e3580(((struct s_14019bd30_0 *)(v2->f0x650_64)));
+    v3 = (struct s_145e4b7c0_34 *)sub_1452e3580(v2->f0x650_64);
     if (v3 != NULL) {
         v4 = sub_144f982f0(v3->f0x7d4_32);
         if ((uint8_t)v4 != 0) {

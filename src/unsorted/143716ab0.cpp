@@ -24,11 +24,11 @@ int8_t class_1464f9770::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return (v1 != NULL) & (uint8_t)rbp;
     }
-    if ((uint8_t)sub_140e8c730(((struct s_1400016d0_33 *)(v1))) == 0) {
+    if ((uint8_t)sub_140e8c730(v1) == 0) {
         rbp = 0;
         return (v1 != NULL) & (uint8_t)rbp;
     }
-    v2 = ((struct s_1400016d0_33 *)(*(ptr_u *)&g_14ab56e38));
+    v2 = *(ptr_u *)&g_14ab56e38;
     rbp = (rbp & 0xffffffffffffff00) | 1;
     if (v2 == NULL) {
         return (v1 != NULL) & (uint8_t)rbp;

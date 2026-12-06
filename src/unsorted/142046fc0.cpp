@@ -21,7 +21,7 @@ int32_t class_1464f8690::vf4(struct s_14004dc20_0 *a2)
             return 0;
         }
         if ((uint8_t)(v2->f0xfa_8 - 9) < 3) {
-            v3 = ((uint64_t)(sub_144e587b0(a2, this->f0x14_32)));
+            v3 = sub_144e587b0(a2, this->f0x14_32);
             return (uint32_t)((v3 == (uint64_t)v2) | (v3 == 0));
         }
     }

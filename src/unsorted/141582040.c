@@ -43,10 +43,10 @@ void sub_1415820b0(struct s_1415820b0_0 *a1)
     return;
 }
 
-int32_t sub_141582150(void *a1)
+void sub_141582150(void *a1)
 {
     *(uint8_t *)(a1 + 9) = 0;
     *(uint8_t *)(a1 + 25) = 3;
     *(uint8_t *)(a1 + 41) = 0;
-    return 0;
+    return;
 }

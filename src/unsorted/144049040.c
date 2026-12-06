@@ -9,7 +9,7 @@
 #include "unsorted/1428d4d50.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_144049040(void)
+uint64_t sub_144049040(void)
 {
     *(ptr_u *)&g_14999e9f0 = (void *)&g_146186898;
     if (*(int32_u *)&g_14999f018 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
@@ -20,5 +20,5 @@ void sub_144049040(void)
             sub_1455db934(&g_14999f018);
         }
     }
-    sub_1428d5060(&g_14999eff0, &g_14999e9f0); return;
+    return sub_1428d5060(&g_14999eff0, &g_14999e9f0);
 }

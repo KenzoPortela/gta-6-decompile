@@ -5,9 +5,12 @@
 #include "unsorted/140068c00.h"
 #include "unsorted/144ad4d70.h"
 
-void sub_144ad4d50(struct s_144ad4d50_0 *a1, struct s_144ad4d50_1 *a2)
+int32_t sub_144ad4d50(struct s_144ad4d50_0 *a1, struct s_144ad4d50_1 *a2)
 {
+    uint32_t v1;
+
     sub_144ad4d70(a1);
-    a2->f0x2c_32 = a1->f0x70_32;
-    return;
+    v1 = a1->f0x70_32;
+    a2->f0x2c_32 = v1;
+    return v1;
 }

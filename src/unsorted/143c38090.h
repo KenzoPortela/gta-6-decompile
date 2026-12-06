@@ -23,7 +23,7 @@ struct s_143c38370_1;
 
 void sub_143c38090(void *a1, void *a2, void *a3, uint128_t a4, uint32_t a5, uint32_t a6);
 int32_t sub_143c381c0(void *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint64_t a6);
-int8_t sub_143c38370(uint64_t a1, struct s_143c38370_1 *a2);
+void sub_143c38370(uint64_t a1, struct s_143c38370_1 *a2);
 void sub_143c38390(void *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6);
 
 #ifdef __cplusplus

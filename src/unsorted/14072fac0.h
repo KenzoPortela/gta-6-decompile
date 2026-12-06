@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/1400773e0.h"
 #define s_14072fac0_32 s_1400019e0_34
-#define s_14072fc80_32 s_140096f50_198
+#define s_14072fc80_32 s_140096f50_193
 #define s_14072fc80_33 s_140002320_36
 #define s_1407300f0_0 s_14072fcf0_0
 #define s_14072fcf0_34 s_14005feb0_0
@@ -49,7 +49,7 @@ _Static_assert(sizeof(struct class_146370b90_vtbl) == 8, "");
 #define FD_FIELDS_class_146370b90 FD_FIELDS_class_1466c7160 \
     union { \
         struct __attribute__((packed)) { \
-            uint8_t _pad_0x410[20480]; \
+            uint8_t _pad_0x668[19880]; \
             uint32_t f0x5410_32; \
             uint8_t _pad_0x5414[12]; \
             uint16_t f0x5420_16; \
@@ -65,7 +65,7 @@ _Static_assert(sizeof(struct class_146370b90_vtbl) == 8, "");
             uint32_t f0x548c_32; \
         }; \
         struct __attribute__((packed)) { \
-            uint8_t _pad1_0x410[20567]; \
+            uint8_t _pad1_0x668[19967]; \
             uint64_t f0x5467_64; \
             uint8_t _pad1_0x546f[18]; \
             uint64_t f0x5481_64; \

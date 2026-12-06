@@ -15,7 +15,7 @@ struct class_1465c7690 *class_1465c7690::vf3(uint32_t a2)
 
     ((struct class_1465c7620 *)((struct class_1465c7620 *)this))->ctor();
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a945390));
+        v1 = *(ptr_u *)&g_14a945390;
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);

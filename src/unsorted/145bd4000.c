@@ -12,7 +12,7 @@ void sub_145bd4000(uint32_t a1)
     if (a1 != 32) {
         return;
     }
-    v1 = (void *)sub_144d9c160(16);
+    v1 = (void *)sub_144d9c160(16, 8);
     *(uint128_u *)v1 = 0;
     *(ptr_u *)&g_149fd6828 = v1;
     sub_141dcf6a0(v1); return;

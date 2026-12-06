@@ -14,7 +14,7 @@
 #include "unsorted/1424cec10.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_141bbcf60(struct s_1424d02e0_0 *a1, struct s_14196add0_1 *a2)
+uint64_t sub_141bbcf60(struct s_1424d02e0_0 *a1, struct s_14196add0_1 *a2)
 {
     struct s_141351ab0_0 *v1;
 
@@ -26,5 +26,5 @@ void sub_141bbcf60(struct s_1424d02e0_0 *a1, struct s_14196add0_1 *a2)
             sub_1424d02e0(a1, v1);
         }
     }
-    sub_144d9dab0(&g_14a9e7c50); return;
+    return sub_144d9dab0(&g_14a9e7c50);
 }

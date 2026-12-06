@@ -12,7 +12,7 @@ struct class_14620e290 *class_14620e290::ctor(uint32_t a2, uint32_t a3)
     this->f0x1c_8 = this->f0x1c_8 & 0xe0;
     this->f0x20_8 = this->f0x20_8 & 0xf0;
     this->f0x10_32 = 0xbf583dd6;
-    this->vt = ((struct class_14620e290_vtbl *)((void *)&g_14620e290));
+    this->vt = (void *)&g_14620e290;
     this->f0x28_32 = a2;
     this->f0x2c_32 = a3;
     return this;

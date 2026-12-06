@@ -28,11 +28,11 @@ void *sub_140068730(struct s_140068730_0 *a1)
 {
     int32_t v1;
     struct s_140068730_32 *v2;
-    uint64_t v3;
-    uint32_t v4, v5, v6;
-    void *v7, *v8;
-    struct s_144f02e30_0 *v9;
-    struct s_140068730_33 *v10;
+    uint64_t v3, v4;
+    uint32_t v5, v6, v7;
+    void *v8, *v9;
+    struct s_144f02e30_0 *v10;
+    struct s_140068730_33 *v11;
 
     if (a1 == NULL) {
         return NULL;
@@ -42,26 +42,28 @@ void *sub_140068730(struct s_140068730_0 *a1)
         return NULL;
     }
     v2 = *(ptr_u *)&g_14abb6918;
-    v3 = 0;
+    v3 = ((int64_t)v1 << 3) + ((int64_t)v1 << 5);
+    v4 = 0;
     do {
-        v4 = *(uint32_u *)((void *)a1 + v3 + 5336);
-        if (v4 == 0x1ffff) goto continue_1400687bf;
-        v5 = v4 & 0x1ffff;
-        v6 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v5 << 2));
-        if ((~v6 & v2->f0x30_32) != 0 || (v6 & 0x7fe0000) != (v4 & 0xfffe0000)) goto continue_1400687bf;
-        v7 = (void *)v2->f0x0_64;
-        if (v7 == NULL) goto continue_1400687bf;
-        v8 = v7 + v5 * v2->f0x8_32;
-        v9 = (struct s_144f02e30_0 *)sub_144f02de0(*(uint32_u *)(v8 + 156));
-        if (v9 == NULL) goto continue_1400687bf;
-        v10 = (struct s_140068730_33 *)sub_144f02e30(v9, 0);
-        if (v10 != NULL) {
-            if (sub_144f3a220(v10->f0xe80_32) == (uint64_t)v8) {
-                return v8;
+        v5 = *(uint32_u *)((void *)a1 + v4 + 5336);
+        if (v5 == 0x1ffff) goto continue_b8;
+        v6 = v5 & 0x1ffff;
+        v7 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v6 << 2));
+        if ((~v7 & v2->f0x30_32) != 0) goto continue_b8;
+        if ((v7 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_b8;
+        v8 = (void *)v2->f0x0_64;
+        if (v8 == NULL) goto continue_b8;
+        v9 = v8 + v6 * v2->f0x8_32;
+        v10 = (struct s_144f02e30_0 *)sub_144f02de0(*(uint32_u *)(v9 + 156));
+        if (v10 == NULL) goto continue_b8;
+        v11 = (struct s_140068730_33 *)sub_144f02e30(v10, 0);
+        if (v11 != NULL) {
+            if (sub_144f3a220(v11->f0xe80_32) == (uint64_t)v9) {
+                return v9;
             }
         }
-    continue_1400687bf:
-        v3 = v3 + 40;
-    } while ((uint64_t)(((int64_t)v1 << 3) + ((int64_t)v1 << 5)) != v3);
+    continue_b8:
+        v4 = v4 + 40;
+    } while (v3 != v4);
     return NULL;
 }

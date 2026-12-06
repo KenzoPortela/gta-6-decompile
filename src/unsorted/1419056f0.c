@@ -16,7 +16,7 @@ void sub_1419056f0(void *a1)
 
     sub_1419057b0(&local_20);
     sub_140433170(&local_18);
-    v1 = (struct class_1466fdb10 *)sub_144d9c160(96);
+    v1 = (struct class_1466fdb10 *)sub_144d9c160(96, 8);
     v2 = (void *)local_18;
     if (v1 == NULL) {
         *(ptr_u *)a1 = v1;
@@ -47,7 +47,7 @@ void sub_1419057b0(void *a1)
 {
     struct class_14674b040 *v1;
 
-    v1 = (struct class_14674b040 *)sub_144d9c160(8);
+    v1 = (struct class_14674b040 *)sub_144d9c160(8, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_14674b040;
     }

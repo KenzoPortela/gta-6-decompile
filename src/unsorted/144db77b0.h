@@ -11,10 +11,10 @@ extern "C" {
 
 struct class_14633bc60;
 
-void sub_144db77b0(struct class_14633bc60 *a1, int8_t a2);
+int32_t sub_144db77b0(struct class_14633bc60 *a1, int8_t a2);
 void *sub_144db7840(void *a1);
 uint64_t sub_144db7870(void *a1);
-void sub_144db78b0(void *a1, uint8_t a2);
+int32_t sub_144db78b0(void *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

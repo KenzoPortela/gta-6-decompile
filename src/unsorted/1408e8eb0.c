@@ -10,12 +10,12 @@
 #include "unsorted/1451d7000.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1408e8eb0(struct s_140369a80_0 *a1)
+int8_t sub_1408e8eb0(struct s_140369a80_0 *a1)
 {
-    sub_1408e8ec0(a1); return;
+    return sub_1408e8ec0(a1);
 }
 
-void sub_1408e8ec0(struct s_140369a80_0 *a1)
+int8_t sub_1408e8ec0(struct s_140369a80_0 *a1)
 {
     sub_140369a80(a1, 16, 1);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -27,5 +27,5 @@ void sub_1408e8ec0(struct s_140369a80_0 *a1)
         sub_142618030(0, 0, 0);
     }
     sub_1426183f0();
-    sub_145004160(); return;
+    return sub_145004160();
 }

@@ -4,7 +4,6 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1406ca770.h"
 #include "unsorted/140f6c860.h"
-#include "unsorted/14130c490.h"
 #include "unsorted/14172ef40.h"
 #include "unsorted/1418b7760.h"
 #include "unsorted/1418d3870.h"
@@ -59,26 +58,26 @@ float sub_1418d37a0(uint8_t a1)
 {
     uint128_t v1;
 
-    ((uint64_t (*)(FD_ANYARGS))sub_1418d37c0)(a1,   &v1);
+    sub_1418d37c0(a1,   &v1);
     return as_f32((uint32_t)v1) * as_f32((uint32_t)v1);
 }
 
-uint64_t sub_1418d37c0(uint64_t a1)
+void sub_1418d37c0(uint64_t a1)
 {
-    return (uint64_t)&g_1492e1620;
+    return;
 }
 
 float sub_1418d37e0(uint8_t a1)
 {
     uint128_t v1;
 
-    ((uint64_t (*)(FD_ANYARGS))sub_1418d3800)(a1,   &v1);
+    sub_1418d3800(a1,   &v1);
     return as_f32((uint32_t)v1) * as_f32((uint32_t)v1);
 }
 
-uint64_t sub_1418d3800(uint64_t a1)
+void sub_1418d3800(uint64_t a1)
 {
-    return (uint64_t)&g_1492e1620;
+    return;
 }
 
 uint128_t sub_1418d3820(uint64_t a1, void *a2)

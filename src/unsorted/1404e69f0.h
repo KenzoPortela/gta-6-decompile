@@ -141,14 +141,14 @@ extern uint64_t g_14a92d680;
 extern uint64_t g_14ab56078;
 extern uint8_t g_14ab56090[];
 
-void sub_1404e69f0(struct s_1404e69f0_0 *a1, struct s_1404e69f0_1 *a2);
+uint64_t sub_1404e69f0(struct s_1404e69f0_0 *a1, struct s_1404e69f0_1 *a2);
 void *sub_1404e6ec0(void);
 void sub_1404e6ed0(struct s_1404e6ed0_0 *a1);
 void *sub_1404e7010(void);
 void *sub_1404e7080(void);
 void sub_1404e70f0(void *a1, struct s_1404e70f0_1 *a2);
 void sub_1404e7310(struct s_1404e7310_0 *a1);
-void sub_1404e7570(struct s_1404e7570_0 *a1, struct s_1404e7570_1 *a2);
+uint64_t sub_1404e7570(struct s_1404e7570_0 *a1, struct s_1404e7570_1 *a2);
 void sub_1404e76f0(struct s_1404e76f0_0 *a1);
 void sub_1404e7be0(struct s_1404e7be0_0 *a1, struct s_1404e7be0_1 *a2, uint64_t a3, uint64_t a4);
 

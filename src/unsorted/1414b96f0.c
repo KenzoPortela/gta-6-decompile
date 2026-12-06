@@ -8,44 +8,47 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1454fd3b0.h"
 
-void sub_1414b96f0(struct s_1414b96f0_0 *a1)
+uint64_t sub_1414b96f0(struct s_1414b96f0_0 *a1)
 {
-    int32_t v1, v7;
-    uint64_t v2, v3;
-    struct s_1414b96f0_32 *v4;
-    struct s_1414b96f0_33 *v5, *v6;
+    uint64_t v1, v3, v4;
+    int32_t v2, v8;
+    struct s_1414b96f0_32 *v5;
+    struct s_1414b96f0_33 *v6, *v7;
 
-    a1->f0x68_32 = (uint32_t)sub_1454fd3b0(*(uint64_u *)&g_149dc6240, a1->f0x8_32);
+    v1 = sub_1454fd3b0(*(uint64_u *)&g_149dc6240, a1->f0x8_32);
+    a1->f0x68_32 = v1;
     a1->f0x79_8 = 0;
-    v1 = a1->f0x60_32;
-    if (v1 < 1) {
-        return;
+    v2 = a1->f0x60_32;
+    if (v2 < 1) {
+        return v1;
     }
-    v2 = (int64_t)v1 + 1;
+    v3 = (int64_t)v2 + 1;
     do {
-        v3 = (uint64_t)a1 + (v2 << 3) + 16;
-        v4 = *(ptr_u *)v3;
-        v5 = (struct s_1414b96f0_33 *)v4->f0x8_64;
-        if (v5 != NULL) {
-            if ((uint8_t)VCALL(v5, 1)(v5)   != 0) {
+        v4 = (uint64_t)a1 + (v3 << 3) + 16;
+        v5 = *(ptr_u *)v4;
+        v6 = (struct s_1414b96f0_33 *)v5->f0x8_64;
+        if (v6 != NULL) {
+            v1 = VCALL(v6, 1)(v6);
+            if ((uint8_t)v1 != 0) {
                 if (a1->f0x79_8 == 0) {
-                    if (v4->f0x10_f32 > 0.0f) {
+                    if (v5->f0x10_f32 > 0.0f) {
                         a1->f0x79_8 = 1;
                     }
                 }
-                v6 = (struct s_1414b96f0_33 *)v4->f0x8_64;
-                if (v6 == NULL) goto continue_b8;
-                sub_14019c380(v6, a1);
+                v7 = (struct s_1414b96f0_33 *)v5->f0x8_64;
+                if (v7 == NULL) goto continue_b8;
+                sub_14019c380(v7, a1);
                 goto continue_b8;
             }
         }
-        sub_142cb9910(v4);
-        sub_144d9c130(v4);
-        v7 = a1->f0x60_32;
-        a1->f0x60_32 = v7 - 1;
-        *(uint64_u *)v3 = *(uint64_u *)((void *)a1 + ((int64_t)v7 << 3) + 24);
+        sub_142cb9910(v5);
+        sub_144d9c130(v5, 24);
+        v8 = a1->f0x60_32;
+        a1->f0x60_32 = v8 - 1;
+        v1 = *(uint64_u *)((void *)a1 + ((int64_t)v8 << 3) + 24);
+        *(uint64_u *)v4 = v1;
     continue_b8:
-        v2 = v2 - 1;
-    } while (v2 > 1);
-    return;
+        v3 = v3 - 1;
+    } while (v3 > 1);
+    return v1;
 }

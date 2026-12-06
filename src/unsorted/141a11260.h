@@ -142,7 +142,7 @@ extern const uint8_t g_146659830[];
 int32_t sub_141a112d0(struct class_1466546c0 *a1);
 uint64_t sub_141a11360(uint32_t a1);
 void sub_141a11390(struct class_1466546c0 *a1);
-void sub_141a11410(struct class_1466546c0 *a1);
+uint64_t sub_141a11410(struct class_1466546c0 *a1);
 
 #ifdef __cplusplus
 }

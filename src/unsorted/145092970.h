@@ -22,7 +22,7 @@ struct s_140050480_35;
 struct s_1400095e0_32;
 
 void sub_145092970(struct s_145092970_0 *a1, struct class_14646f650 *a2);
-void class_146514960__vf20(struct class_146514960 *self, struct class_14646f650 *a2);
+uint64_t class_146514960__vf20(struct class_146514960 *self, struct class_14646f650 *a2);
 int8_t sub_145092b60(struct class_146514960 *a1, uint8_t a2);
 uint64_t sub_145092b80(struct class_14646f330 *a1, struct class_146514960 *a2, struct s_145092b80_2 *a3);
 

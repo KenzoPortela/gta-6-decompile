@@ -32,7 +32,7 @@ void sub_1444db940(struct s_1444db940_0 *a1, struct s_1444db940_1 *a2, uint128_t
         *(uint64_u *)local_68 = v1;
         *(uint64_u *)&local_68[8] = v2;
         if (v1 != 0) {
-            if (sub_140350170(((struct s_1404372d0_0 *)(local_68))) != 0) {
+            if (sub_140350170(local_68) != 0) {
                 v3 = a6;
                 v4 = a5;
                 local_38 = 0;
@@ -52,11 +52,11 @@ void sub_1444dba00(void *a1, void *a2, void *a3, float a4, uint32_t a5, uint32_t
     struct s_1444dba00_32 *v4, *v5;
     int32_t v6;
     float v7;
-    uint32_t v8;
+    uint32_t v8, v15;
     struct s_1444dba00_33 *v9;
-    uint64_t v10, v11, v12, v14;
-    bool v13;
-    void *v15, *v16;
+    uint64_t v10, v11, v12, v13, v16;
+    bool v14;
+    void *v17, *v18;
     uint64_t local_1e0;
     uint8_t local_1d8[305];
     uint128_t local_98;
@@ -72,7 +72,7 @@ void sub_1444dba00(void *a1, void *a2, void *a3, float a4, uint32_t a5, uint32_t
         if ((uint64_t)v1 == 0) {
             v2 = NULL;
         } else {
-            v2 = (struct s_1408a52a0_0 *)sub_140d35050(((struct s_1404372d0_0 *)(local_1d8)));
+            v2 = (struct s_1408a52a0_0 *)sub_140d35050(local_1d8);
         }
     }
     v3 = *(uint128_u *)a2;
@@ -84,7 +84,7 @@ void sub_1444dba00(void *a1, void *a2, void *a3, float a4, uint32_t a5, uint32_t
         if ((uint64_t)v3 == 0) {
             v4 = NULL;
         } else {
-            v5 = (struct s_1444dba00_32 *)sub_140350170(((struct s_1404372d0_0 *)(local_1d8)));
+            v5 = (struct s_1444dba00_32 *)sub_140350170(local_1d8);
             if (v5 == NULL) {
                 v4 = NULL;
             } else {
@@ -137,8 +137,8 @@ void sub_1444dba00(void *a1, void *a2, void *a3, float a4, uint32_t a5, uint32_t
     *(uint128_t *)&local_1d8[128] = 0;
     local_78 = *(uint128_t *)a3;
     sub_1452fe1a0(local_1d8, &local_78);
-    sub_14126a770(((struct s_140fdecc0_1 *)(local_1d8)), v4);
-    v9 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
+    sub_14126a770(local_1d8, v4);
+    v9 = *(ptr_u *)&g_14ab56668;
     *(float_u *)&local_1d8[212] = a4;
     *(uint32_u *)&local_1d8[64] = v8;
     *(float_u *)&local_1d8[92] = v7;
@@ -146,26 +146,26 @@ void sub_1444dba00(void *a1, void *a2, void *a3, float a4, uint32_t a5, uint32_t
     for (;;) {
         if ((uint32_t)v10 == 0x1fffe) break;
         v11 = (uint64_t)(uint32_t)v10 << 2;
-        v12 = v9->f0x20_64;
-        v13 = v10 == v12;
-        v9->f0x20_64 = v13 ? (*(uint32_u *)(v9->f0x28_64 + v11) & 0x1ffff) | (v10 & 0xffffffff00000000) : v12;
-        if (v10 == v12) {
-            v9->f0x10_32 = v9->f0x10_32 + 1;
-            v14 = v9->f0x28_64 + v11;
-            *(uint32_u *)v14 = *(uint32_u *)v14 | v9->f0x30_32;
-            v15 = (void *)v9->f0x0_64;
-            if (v15 == NULL) break;
-            v16 = ((char *)(v15)) + v9->f0x8_32 * (uint32_t)v10;
+        v12 = (*(uint32_u *)(v9->f0x28_64 + v11) & 0x1ffff) | (v10 & 0xffffffff00000000);
+        v13 = atomic_cas64((uint64_t)&v9->f0x20_64, v10, v12);
+        v14 = v10 == v13;
+        if (v10 == v13) {
+            v15 = atomic_add32((uint64_t)&v9->f0x10_32, 1);
+            v16 = v9->f0x28_64 + v11;
+            *(uint32_u *)v16 = *(uint32_u *)v16 | v9->f0x30_32;
+            v17 = (void *)v9->f0x0_64;
+            if (v17 == NULL) break;
+            v18 = v17 + v9->f0x8_32 * (uint32_t)v10;
             if (v9->f0x18_64 != 0) {
-                sub_14004c030(v9, v16);
+                sub_14004c030(v9, v18);
             }
-            ((struct class_1466a6a90 *)((struct class_1466a6a90 *)v16))->ctor(((struct s_140fdecc0_1 *)(local_1d8)), 0);
-            local_1e0 = (uint64_t)v16;
-            *(uint32_u *)(((char *)(v16)) + 1008) = v6;
+            ((struct class_1466a6a90 *)((struct class_1466a6a90 *)v18))->ctor(local_1d8, 0);
+            local_1e0 = (uint64_t)v18;
+            *(uint32_u *)(v18 + 1008) = v6;
             sub_141465d40(v2, &local_1e0);
             return;
         }
-        v10 = v13 ? v10 : v12;
+        v10 = v14 ? v10 : v13;
     }
     __trap("bp");
 }

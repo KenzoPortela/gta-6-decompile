@@ -5,9 +5,9 @@
 #include "unsorted/1400738c0.h"
 #include "unsorted/140155f70.h"
 
-void sub_140674e50(struct s_140674e50_0 *a1)
+int8_t sub_140674e50(struct s_140674e50_0 *a1)
 {
-    sub_140674e60(a1->f0x9c_32); return;
+    return sub_140674e60(a1->f0x9c_32);
 }
 
 int8_t sub_140674e60(uint32_t a1)
@@ -22,7 +22,7 @@ int8_t sub_140674e60(uint32_t a1)
     if (v2 != 0) {
         v3 = *(uint8_t *)(g_14abbf41c + v1);
         if (v3 != 255) {
-            if (__builtin_expect(!!(*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v2 * (a1 & 0x1ffff) + v3) << 1)) != 0xffff), 0)) {
+            if (*(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)(v2 * (a1 & 0x1ffff) + v3) << 1)) != 0xffff) {
                 v4 = *(ptr_u *)(g_14abbf3e0 + v1);
                 return *(uint64_u *)(v4 + ((uint32_t)v3 << 4)) != 0;
             }

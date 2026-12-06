@@ -4,13 +4,13 @@
 #include "unsorted/1449400b0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_144940410(void)
+struct s_1449400b0_0 *sub_144940410(void)
 {
     struct s_1449400b0_0 *v1;
 
-    v1 = (struct s_1449400b0_0 *)sub_144d9c160(16);
+    v1 = (struct s_1449400b0_0 *)sub_144d9c160(16, 4);
     if (v1 != NULL) {
         sub_1449400b0(v1);
     }
-    return;
+    return v1;
 }

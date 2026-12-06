@@ -25,26 +25,26 @@ extern uint8_t g_146a65438[];
 extern uint8_t g_146a65458[];
 extern uint8_t g_146a65478[];
 
-void sub_145d1bd80(void);
-void sub_145d1bd90(void);
-void sub_145d1bda0(void);
-void sub_145d1bdb0(void);
-void sub_145d1bdc0(void);
-void sub_145d1bdd0(void);
-void sub_145d1bde0(void);
-void sub_145d1bdf0(void);
-void sub_145d1be00(void);
-void sub_145d1be10(void);
-void sub_145d1be20(void);
-void sub_145d1be30(void);
-void sub_145d1be40(void);
-void sub_145d1be50(void);
-void sub_145d1be60(void);
-void sub_145d1be70(void);
-void sub_145d1be80(void);
-void sub_145d1be90(void);
-void sub_145d1bea0(void);
-void sub_145d1beb0(void);
+uint64_t sub_145d1bd80(void);
+uint64_t sub_145d1bd90(void);
+uint64_t sub_145d1bda0(void);
+uint64_t sub_145d1bdb0(void);
+uint64_t sub_145d1bdc0(void);
+uint64_t sub_145d1bdd0(void);
+uint64_t sub_145d1bde0(void);
+uint64_t sub_145d1bdf0(void);
+uint64_t sub_145d1be00(void);
+uint64_t sub_145d1be10(void);
+uint64_t sub_145d1be20(void);
+uint64_t sub_145d1be30(void);
+uint64_t sub_145d1be40(void);
+uint64_t sub_145d1be50(void);
+uint64_t sub_145d1be60(void);
+uint64_t sub_145d1be70(void);
+uint64_t sub_145d1be80(void);
+uint64_t sub_145d1be90(void);
+uint64_t sub_145d1bea0(void);
+uint64_t sub_145d1beb0(void);
 
 #ifdef __cplusplus
 }

@@ -282,7 +282,7 @@ _Static_assert(sizeof(struct class_1463de920_vtbl) == 184, "");
     uint64_t f0x7a8_64;
 struct class_1463dd810 { union { struct class_1463dd810_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463dd810 
 #ifdef __cplusplus
-struct class_1463dd810 * ctor(uint64_t a2, uint32_t a3); struct class_1463dd810 * ctor_2(uint64_t a2, uint32_t a3); struct class_1463dd810 * deleting_dtor(uint32_t a2); struct s_140655840_16 * vf11(); void * vf22(struct s_140096f50_146 *a2); void * vf3();
+struct class_1463dd810 * ctor(uint64_t a2, uint32_t a3); struct class_1463dd810 * ctor_2(uint64_t a2, uint32_t a3); struct class_1463dd810 * deleting_dtor(uint32_t a2); struct s_140655840_16 * vf11(); struct s_140655840_16 * vf11(uint64_t x1); void * vf22(struct s_140096f50_141 *a2); void * vf3();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463dd810) == 1968, "");
@@ -305,7 +305,7 @@ _Static_assert(sizeof(struct class_1463dd810) == 1968, "");
     };
 struct class_1463de920 { union { struct class_1463de920_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463de920 
 #ifdef __cplusplus
-struct class_1463de920 * ctor(uint64_t a2, struct class_1463ddb40 *a3); struct class_1463de920 * deleting_dtor(uint32_t a2); void vf11(); void vf13(); void vf16(); void vf17();
+int8_t vf17(); struct class_1463de920 * ctor(uint64_t a2, struct class_1463ddb40 *a3); struct class_1463de920 * deleting_dtor(uint32_t a2); struct s_14032b530_0 * vf13(); struct s_140655840_16 * vf11(); uint64_t vf16();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463de920) == 11232, "");
@@ -469,7 +469,6 @@ _Static_assert(sizeof(struct s_140209050_38) == 9, "");
 struct class_1463dd810;
 struct class_1463de920;
 struct s_140031a00_0;
-struct s_140031a00_38;
 
 extern uint8_t g_146ba7cd0;
 extern uint16_t g_1476504c6;
@@ -681,7 +680,7 @@ void sub_140206640(void);
 void sub_140206a40(void);
 void sub_140206d50(void);
 void sub_140206ea0(uint8_t a1);
-struct s_140209050_16 *sub_140209050(float a1, float a2);
+void sub_140209050(float a1, float a2);
 void sub_1402094e0(void);
 
 #ifdef __cplusplus

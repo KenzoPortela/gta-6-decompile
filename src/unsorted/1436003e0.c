@@ -31,7 +31,7 @@ uint64_t sub_1436003e0(void *a1, uint32_t a2)
         if (v11 == NULL) goto continue_b5;
         do {
             v12 = (struct s_1436003e0_32 *)v11->f0x8_64;
-            sub_144d9c130(v11);
+            sub_144d9c130(v11, 16);
             v9 = v9 - 1;
             v11 = v12;
         } while (v11 != NULL);

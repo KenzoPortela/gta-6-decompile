@@ -34,5 +34,5 @@ int8_t sub_14109f300(uint32_t a1)
     if (v1 == NULL) {
         return 1;
     }
-    return sub_1401e8110(v1->f0x500_32, ((void *)(v1->f0x508_64)), 0x9c33b954);
+    return sub_1401e8110(v1->f0x500_32, v1->f0x508_64, 0x9c33b954);
 }

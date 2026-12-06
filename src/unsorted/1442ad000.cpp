@@ -7,15 +7,15 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/1458207d0.h"
 
-void sub_1442ad000(void)
+struct class_1465d1350 *sub_1442ad000(void)
 {
     struct class_1465d1350 *v1;
 
-    v1 = (struct class_1465d1350 *)sub_144d9c160(40);
+    v1 = (struct class_1465d1350 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         ((struct class_1465d1350 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_1442ad030(uint64_t a1, struct class_1465d1350 *a2)
@@ -29,7 +29,7 @@ void sub_1442ad030(uint64_t a1, struct class_1465d1350 *a2)
 struct class_1465d1350 *class_1465d1350::ctor()
 {
     ((struct class_1465d10c0 *)((struct class_1465d10c0 *)this))->ctor();
-    this->vt = ((struct class_1465d1350_vtbl *)((void *)&g_1465d1350));
+    this->vt = (void *)&g_1465d1350;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

@@ -16,9 +16,9 @@ void sub_1458777b0(uint64_t a1, struct class_14647d260 *a2)
 struct class_14647d260 *class_14647d260::ctor()
 {
     ((struct class_14647d1d0 *)((struct class_14647d1d0 *)this))->ctor();
-    this->vt = ((struct class_14647d260_vtbl *)((void *)&g_14647d260));
+    this->vt = (void *)&g_14647d260;
     this->f0x18_8 = 0;
     this->f0x1c_32 = 0xffffffff;
-    *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
+    *(uint128_u *)((void *)this + 32) = 0;
     return this;
 }

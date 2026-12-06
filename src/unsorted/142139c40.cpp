@@ -6,15 +6,16 @@
 #include "unsorted/145307e30.h"
 #include "unsorted/1458b3ee0.h"
 
-void class_1466cda00::vf12()
+uint64_t class_1466cda00::vf12()
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     v1 = sub_144e24670(*(uint32_u *)(this->f0x8_64 + 156));
     if (v1 != 0) {
-        if ((uint32_t)sub_1453085a0(((struct s_14012eab0_0 *)(v1 + 2448))) != 1) {
-            return;
+        v2 = sub_1453085a0(v1 + 2448);
+        if ((uint32_t)v2 != 1) {
+            return v2;
         }
     }
-    sub_1458b3ee0(((void *)(this->f0x10_64))); return;
+    return sub_1458b3ee0(this->f0x10_64);
 }

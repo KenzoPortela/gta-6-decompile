@@ -22,8 +22,8 @@ extern uint32_t g_147c22a64;
 extern uint64_t g_147c22a68;
 extern uint64_t g_147c22d70;
 
-void sub_1413bd000(uint64_t a1, struct s_1413bd000_1 *a2, struct s_1413bd000_2 *a3, uint128_t a4, uint8_t a5, uint32_t a6);
-void sub_1413bd090(uint64_t a1, float a2, float a3, uint8_t a4);
+uint64_t sub_1413bd000(uint64_t a1, struct s_1413bd000_1 *a2, struct s_1413bd000_2 *a3, uint128_t a4, uint8_t a5, uint32_t a6);
+uint64_t sub_1413bd090(uint64_t a1, float a2, float a3, uint8_t a4);
 
 #ifdef __cplusplus
 }

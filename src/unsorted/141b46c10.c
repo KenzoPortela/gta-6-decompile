@@ -97,8 +97,8 @@ int8_t sub_141b46d10(struct s_141b46d10_0 *a1, struct s_141b46d10_1 *a2)
 int32_t sub_141b46d90(struct s_141b46d90_0 *a1, struct s_141b46d90_1 *a2)
 {
     uint64_t rsi;
-    uint64_t v1, v10;
-    uint32_t v2, v3, v9;
+    uint64_t v1, v11;
+    uint32_t v2, v3, v9, v10;
     struct s_141b46d90_32 *v4;
     uint16_t v5;
     struct s_141b46d90_33 *v6;
@@ -138,12 +138,13 @@ int32_t sub_141b46d90(struct s_141b46d90_0 *a1, struct s_141b46d90_1 *a2)
         return 0;
     }
     v9 = v8->f0x30_32;
+    v10 = v9 & 0x2001;
     if ((v9 >> 13) & 1) {
-        v10 = 0;
+        v11 = 0;
     } else {
-        v10 = sub_14510c600();
+        v11 = sub_14510c600();
     }
-    if ((((v9 & 0x2001) == 8192) | (uint8_t)v10) != 0) {
+    if (((v10 == 8192) | (uint8_t)v11) != 0) {
         return v2;
     }
     return 0;

@@ -5,7 +5,7 @@
 
 int8_t sub_141f88620(uint32_t a1, struct s_1401eac40_0 *a2, uint64_t a3)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v5;
     bool v3;
     uint8_t v4;
 
@@ -18,12 +18,13 @@ int8_t sub_141f88620(uint32_t a1, struct s_1401eac40_0 *a2, uint64_t a3)
             if (v3) {
                 return v4;
             }
+            v5 = v1 - 72;
+            a2 = (void *)a2 + 72;
             if (v1 == 0) {
                 return v4;
             }
-            a2 = (void *)a2 + 72;
             a3 = (uint32_t)a3;
-            v1 = v1 - 72;
+            v1 = v5;
         }
     }
     return 0;

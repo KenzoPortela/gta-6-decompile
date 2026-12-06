@@ -6,9 +6,9 @@
 #include "unsorted/140019da0.h"
 #include "unsorted/144f9fd70.h"
 
-void sub_14203fde0(struct class_1464a6520 *a1, struct s_14203fde0_1 *a2)
+int32_t sub_14203fde0(struct class_1464a6520 *a1, struct s_14203fde0_1 *a2)
 {
-    uint32_t v1, v5, v6;
+    uint32_t v1, v5, v6, v7;
     uint64_t v2, v3;
     struct s_14203fde0_32 *v4;
     uint8_t local_28[16];
@@ -32,6 +32,7 @@ void sub_14203fde0(struct class_1464a6520 *a1, struct s_14203fde0_1 *a2)
     *(uint128_t *)((void *)a2 + 16) = *(uint128_t *)local_28;
     a2->f0x2c_32 = a1->f0x24_32;
     sub_140019da0(a1->f0x444_32, local_28);
-    a2->f0x28_32 = *(uint32_u *)local_28;
-    return;
+    v7 = *(uint32_u *)local_28;
+    a2->f0x28_32 = v7;
+    return v7;
 }

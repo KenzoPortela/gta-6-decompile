@@ -43,7 +43,7 @@ struct s_14229d3e0_16 *sub_14229d3e0(struct class_14619bac0 *a1, uint64_t a2, ui
         if (v3 != 0) {
             ((fn_t)v3)(((uint64_t)v2 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 104);
     }
     v4 = (struct s_14229d3e0_33 *)sub_144f97130(104);
     if (v4 != NULL) {

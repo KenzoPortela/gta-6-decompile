@@ -21,7 +21,7 @@
 int8_t sub_1413ab740(struct s_1413ab740_0 *a1, struct s_1413ab740_1 *a2, float a3, float a4, uint32_t a5, uint8_t a6, uint32_t a7, uint32_t a8)
 {
     float v1, v2, v3, v68, v73, v74;
-    uint8_t v4, v16, v28, v30, v42, v60;
+    uint8_t v4, v16, v28, v30, v42, v60, v75;
     struct s_1413ab740_33 *v5;
     bool v6, v67;
     void *v7, *v13, *v24, *v32, *v39, *v50, *v57, *v71;
@@ -122,7 +122,7 @@ int8_t sub_1413ab740(struct s_1413ab740_0 *a1, struct s_1413ab740_1 *a2, float a
                 sub_1455db994();
                 v21 = v14->f0x12ea_16;
                 v22 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                v14->f0x12ea_16 = v21 + 1;
+                v14->f0x12ea_16 = (uint32_t)v21 + 1;
                 if (v22->f0x8_8 != 0) {
                     v23 = v21;
                 } else {
@@ -307,7 +307,7 @@ L_b11:
         }
     }
     v69 = (struct s_1413ab740_55 *)a2->f0x8_64;
-    if (!(v68 > as_f32((uint32_t)VCALL(v69, 6)(v69)))) {
+    if (!(v68 > as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v69, 6))(v69)))) {
         return 0;
     }
     if (!v67) {
@@ -325,8 +325,9 @@ L_b11:
     v73 = f32_max_x86(as_f32((uint32_t)v72), as_f32((uint32_t)v_shuffle32x4(v72, v72, 1, 1, 3, 3)));
     v74 = as_f32((uint32_t)v_shuffle64x2(v72, v72, 1, 2));
     if (v2 > v73 * v74) {
+        v75 = 1;
         if (v1 > f32_max_x86(v73, v74)) {
-            return 1;
+            return v75;
         }
     }
     return 0;

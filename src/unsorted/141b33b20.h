@@ -12,7 +12,7 @@ extern "C" {
 #define s_141b33b80_37 s_140001440_32
 #define s_141b33b80_38 s_140019090_34
 #define s_141b33b80_39 s_140001440_32
-#define s_141b33b80_40 s_1401f7500_104
+#define s_141b33b80_40 s_1401f7500_101
 
 struct s_141b33b80_33 {
     uint64_t f0x0_64;

@@ -26,9 +26,9 @@ void *class_1463162d0__vf1(uint64_t a1, void *a2)
 
 struct class_1463162d0 *class_1463162d0::vf5(uint32_t a2)
 {
-    sub_140c1b950(((char *)((void *)this)) + 8);
+    sub_140c1b950((void *)this + 8);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }

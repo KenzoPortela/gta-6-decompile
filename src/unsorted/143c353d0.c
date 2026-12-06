@@ -37,7 +37,7 @@ void sub_143c353d0(struct s_143c353d0_0 *a1)
     }
     v5 = v4->f0x30_8;
     if (v5 == 2) {
-        sub_141d291e0(v4); return;
+        sub_141d291e0(v4, 0); return;
     }
     if (v5 == 4) {
         sub_141363ea0(v4, 0); return;

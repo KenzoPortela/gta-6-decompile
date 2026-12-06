@@ -6,8 +6,8 @@ extern "C" {
 #define s_140291920_32 s_1400016d0_32
 
 
-void class_1465adf70__vf32(void);
-void sub_140291920(void);
+int8_t class_1465adf70__vf32(void);
+int8_t sub_140291920(void);
 
 #ifdef __cplusplus
 }

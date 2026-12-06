@@ -14,9 +14,9 @@ void class_14670de80::vf40(struct class_1463cd830 *a2, uint32_t a3)
     uint64_t local_30;
 
     if (a3 == 0) {
-        sub_145100c20(((struct class_1463cda20 *)(this->f0x48_64)), &local_30);
+        sub_145100c20(this->f0x48_64, &local_30);
         if (local_30 != 0) {
-            v1 = sub_145100b40(((struct class_146707380 *)(this)));
+            v1 = sub_145100b40(this);
             v2 = (struct s_145100c20_0 *)this->f0x48_64;
             sub_145100c20(v2, &local_30);
             v3 = insert128(v1, as_u32(as_f32((uint32_t)v1) + (float)*(double_u *)(local_30 + 40)), 0, 32);

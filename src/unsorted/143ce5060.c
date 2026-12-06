@@ -10,10 +10,10 @@ void sub_143ce5060(uint64_t a1, uint64_t a2, uint64_t a3)
     sub_143ce5100(a1, a2, a3); return;
 }
 
-void sub_143ce5070(struct s_143ce5070_0 *a1)
+uint64_t sub_143ce5070(struct s_143ce5070_0 *a1)
 {
     struct s_143ce5070_32 *v1;
-    uint64_t v2, v3, v4, v5;
+    uint64_t v2, v3, v4, v5, v6;
     uint64_t local_20;
     uint64_t local_18;
 
@@ -30,6 +30,7 @@ void sub_143ce5070(struct s_143ce5070_0 *a1)
         }
     }
     sub_143ce5060(&local_18, v1->f0x8_64, v1->f0x10_64);
-    *(uint64_u *)a1->f0x8_64 = local_18;
-    return;
+    v6 = local_18;
+    *(uint64_u *)a1->f0x8_64 = v6;
+    return v6;
 }

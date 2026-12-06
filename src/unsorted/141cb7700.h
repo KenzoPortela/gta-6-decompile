@@ -3,15 +3,15 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_141cb7700_33 s_140096f50_41
+#define s_141cb7700_33 s_140096f50_37
 #define s_141cb7700_34 s_140218410_32
 #define s_141cb7700_35 s_1401648f0_34
 #define s_141cb7700_38 s_14001de10_33
-#define s_141cb7700_39 s_14018f440_32
+#define s_141cb7700_39 s_14018f440_16
 #define s_141cb7700_40 s_140218410_32
-#define s_141cb7700_43 s_14018f440_32
-#define s_141cb7700_44 s_14018f440_32
-#define s_141cb7700_45 s_14018f440_32
+#define s_141cb7700_43 s_14018f440_16
+#define s_141cb7700_44 s_14018f440_16
+#define s_141cb7700_45 s_14018f440_16
 
 struct s_141cb7700_0 {
     union {

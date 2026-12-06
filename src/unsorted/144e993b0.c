@@ -152,9 +152,8 @@ void sub_144e99580(struct s_144e99580_0 *a1, struct s_144e99580_1 *a2, struct s_
                 v10 = v12;
             } else {
                 v13 = v10 + 1;
-                v14 = v6->f0x8_32;
+                v14 = atomic_cas32((uint64_t)&v6->f0x8_32, (uint32_t)v10, v13);
                 v15 = (uint32_t)v10 == v14;
-                v6->f0x8_32 = v15 ? v13 : v14;
                 v16 = v15 ? v10 : (uint64_t)v14;
                 if ((uint32_t)v10 == v14) {
                     v17 = (uint32_t)v16 & v9;

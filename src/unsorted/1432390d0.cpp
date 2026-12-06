@@ -26,15 +26,15 @@ void sub_1432390d0(void)
         do {
             v2 = v1 << 3;
             v3 = *(ptr_u *)(*(uint64_u *)&g_14a94d9d0 + v2);
-            v4 = (uint8_t)VCALL(v3, 4)(v3)   != 0;
+            v4 = ((uint8_t (*)(FD_ANYARGS))VCALL(v3, 4))(v3)   != 0;
             v5 = (float)*(int32_u *)(v4 ? (uint64_t)&g_1499fecf8 : (uint64_t)&g_1492d7924);
             v6 = (float)*(int32_u *)(v4 ? (uint64_t)&g_1499fecfc : (uint64_t)&g_1492d7928);
-            v7 = (struct s_1451d1b40_0 *)sub_14073b020(((void *)(*(uint64_u *)(*(uint64_u *)&g_14a94d9d0 + v2))));
+            v7 = (struct s_1451d1b40_0 *)sub_14073b020(*(uint64_u *)(*(uint64_u *)&g_14a94d9d0 + v2));
             *(uint64_u *)local_80 = 0;
             *(float_u *)&local_80[8] = v5;
             *(float_u *)&local_80[12] = v6;
             *(uint64_u *)&local_80[16] = 0x3f80000000000000;
-            sub_1451d1b40(v7, ((struct s_140001830_35 *)(local_80)));
+            sub_1451d1b40(v7, local_80);
             v8 = *(ptr_u *)(*(uint64_u *)&g_14a94d9d0 + v2);
             VCALL(v8, 3)(v8);
             v1 = v1 + 1;

@@ -8,6 +8,6 @@ int8_t class_146312440::vf89(uint64_t a2)
 {
     bool v1;
 
-    v1 = sub_142a3d1e0(this->f0x16c_32, ((void *)(this->f0x170_64))) == a2;
+    v1 = sub_142a3d1e0(this->f0x16c_32, this->f0x170_64) == a2;
     return v1;
 }

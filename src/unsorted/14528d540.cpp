@@ -4,7 +4,7 @@
 #include "unsorted/14002c9d0.h"
 #include "unsorted/1425e2b20.h"
 
-int16_t class_1465210e0::sub_14528d540(struct s_1425e3500_1 *a2, uint32_t a3, uint32_t a4)
+void class_1465210e0::sub_14528d540(struct s_1425e3500_1 *a2, uint32_t a3, uint32_t a4)
 {
     uint8_t v1;
     uint32_t v2, v3;
@@ -19,8 +19,8 @@ int16_t class_1465210e0::sub_14528d540(struct s_1425e3500_1 *a2, uint32_t a3, ui
     v2 = this->f0x30_32;
     v3 = this->f0xf0_32 / this->f0xfc_32 * a4 + a3;
     if (v2 != 0) {
-        v4 = ((struct s_14528d540_32 *)(*(ptr_u *)(this->f0x28_64 + ((uint64_t)(v3 % v2) << 3))));
-        for (; v4 != NULL; v4 = ((struct s_14528d540_32 *)(v4->f0x8_64))) {
+        v4 = *(ptr_u *)(this->f0x28_64 + ((uint64_t)(v3 % v2) << 3));
+        for (; v4 != NULL; v4 = v4->f0x8_64) {
             if (v3 == v4->f0x0_32) {
                 a2->f0x0_32 = v4->f0x4_32;
                 break;
@@ -34,11 +34,11 @@ int16_t class_1465210e0::sub_14528d540(struct s_1425e3500_1 *a2, uint32_t a3, ui
         class_1465210e0__vf25(this, local_48, v3);
     }
     v6 = *(uint128_t *)&local_48[16];
-    *(uint128_t *)(((char *)((void *)a2)) + 16) = *(uint128_t *)local_48;
-    *(uint128_t *)(((char *)((void *)a2)) + 32) = v6;
+    *(uint128_t *)((void *)a2 + 16) = *(uint128_t *)local_48;
+    *(uint128_t *)((void *)a2 + 32) = v6;
     a2->f0x30_32 = (a4 << 16) | (uint16_t)a3;
     a2->f0x38_8 = (v1 & 0xfc) + 1;
-    return a3;
+    return;
 }
 
 void *class_1465210e0__vf25(struct class_1465210e0 *self, void *a2, uint32_t a3)
@@ -81,6 +81,6 @@ void *class_1465210e0__vf24(struct class_1465210e0 *self, void *a2, uint32_t a3,
     v12 = insert128(__clobbered_xmm2, as_u32(f32_fma(v4, as_f32((uint32_t)v10), f32_fma(v8, -0.5f, v9))), 0, 32);
     v13 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v12, insert128(0x3f000000, as_u32(v5 + f32_fma(-v4, as_f32((uint32_t)v7), -(v4 + (float)(int64_t)(uint64_t)(a4 * v1)))), 0, 32), 0, 4, 2, 3), (uint128_t)as_u32(v11 * -0.5f), 0, 1, 4, 3), v12, 0, 1, 2, 4);
     *(uint128_t *)a2 = v13;
-    *(uint128_t *)(((char *)(a2)) + 16) = v_fadd32x4(v13, v_shuffle32x4(v_shuffle32x4((uint128_t)as_u32(v4), (uint128_t)as_u32(v4), 0, 0, 0, 0), (uint128_t)as_u32(v11), 0, 1, 4, 3));
+    *(uint128_t *)(a2 + 16) = v_fadd32x4(v13, v_shuffle32x4(v_shuffle32x4((uint128_t)as_u32(v4), (uint128_t)as_u32(v4), 0, 0, 0, 0), (uint128_t)as_u32(v11), 0, 1, 4, 3));
     return a2;
 }

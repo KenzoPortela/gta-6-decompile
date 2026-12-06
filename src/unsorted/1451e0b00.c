@@ -39,7 +39,7 @@ void *sub_1451e0b00(struct s_1451e0b00_0 *a1)
                             if ((v12 & 0x10) != 0 || ((*(uint8_t *)(v11 + 278) != 0 || (*(uint8_t *)(v11 + 282) & 8) == 0) && (v12 & 8) == 0)) {
                                 return v11;
                             }
-                            return ((uint64_t (*)(FD_ANYARGS))sub_140323c20)(a1);
+                            return sub_140323c20(a1);
                         }
                         v6 = v10;
                     }
@@ -54,5 +54,5 @@ void *sub_1451e0b00(struct s_1451e0b00_0 *a1)
     if ((v12 & 0x10) != 0 || ((*(uint8_t *)(v11 + 278) != 0 || (*(uint8_t *)(v11 + 282) & 8) == 0) && (v12 & 8) == 0)) {
         return v11;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_140323c20)(a1);
+    return sub_140323c20(a1);
 }

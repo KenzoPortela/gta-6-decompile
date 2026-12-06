@@ -9,8 +9,9 @@
 void sub_1445571b0(struct s_1445571b0_0 *a1)
 {
     uint64_t v1, v3, v4, v5, v7;
-    void *v2, *v6, *v9;
+    void *v2, *v6;
     struct s_14503e5c0_0 *v8;
+    struct class_14663bde0 *v9;
     struct s_14503e5c0_0 *v10;
 
     v1 = a1->f0x18_64;
@@ -40,7 +41,7 @@ void sub_1445571b0(struct s_1445571b0_0 *a1)
         } while (v5 != v7);
         if (a1->f0x40_64 >= 3) {
             v9 = *(ptr_u *)&g_14abcc310;
-            VCALL(v9, 12)(v9, a1->f0x48_64);
+            v9->vt->vf12__purecall(v9, a1->f0x48_64);
         }
     }
     a1->f0x40_64 = 0;

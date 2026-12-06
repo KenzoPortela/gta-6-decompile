@@ -7,11 +7,11 @@
 #include "unsorted/1451c08a0.h"
 #include "unsorted/14000ae60.h"
 
-void class_1463cd2d0::vf22(uint64_t a2)
+int32_t class_1463cd2d0::vf22(uint64_t a2)
 {
     sub_14076e890(this);
     this->vt->vf16(this);
-    sub_1451c04d0(((struct class_1463cd210 *)(this)));
+    ((struct class_1463cd210 *)(this))->sub_1451c04d0();
     this->vt->vf17(this, a2);
-    ((struct class_1463cd210 *)(this))->sub_1451c08a0(); return;
+    return ((struct class_1463cd210 *)(this))->sub_1451c08a0();
 }

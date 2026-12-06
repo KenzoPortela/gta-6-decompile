@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14082fee0.h"
-#include "unsorted/1407c5f70.h"
+#include "unsorted/1407c62f0.h"
 #include "unsorted/140830040.h"
 #include "unsorted/143345820.h"
 #include "unsorted/1453f3510.h"
@@ -27,9 +27,9 @@ int32_t sub_14082fee0(struct s_14082fee0_0 *a1, uint64_t a2, uint32_t a3, void *
             }
             v4 = (void *)a1->f0x60_64;
             v5 = (struct s_14082fee0_32 *)a1->f0x50_64;
-            v6 = v4;
+            v6 = v4 + ((uint64_t)v3 << 3);
             do {
-                v7 = *(uint32_u *)v6;
+                v7 = *(uint32_u *)v4;
                 if ((int32_t)v7 <= -1) goto continue_b10;
                 v8 = (struct s_14082fee0_33 *)v5->f0x148_64;
                 v9 = v5->f0x144_32;
@@ -50,13 +50,13 @@ int32_t sub_14082fee0(struct s_14082fee0_0 *a1, uint64_t a2, uint32_t a3, void *
                     a2 = (uint32_t)a2;
                 }
                 if (v15->f0x34_32 == (uint32_t)a2) {
-                    v16 = a3 + *(uint32_u *)(v6 + 4);
+                    v16 = a3 + *(uint32_u *)(v4 + 4);
                     goto L_b3;
                 }
             continue_b10:
-                v6 = v6 + 8;
+                v4 = v4 + 8;
                 r14 = 0;
-            } while ((uint64_t)v6 != (uint64_t)v4 + ((uint64_t)v3 << 3));
+            } while (v4 != v6);
             return 0;
         }
     }

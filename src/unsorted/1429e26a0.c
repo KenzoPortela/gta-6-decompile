@@ -10,9 +10,9 @@ void sub_1429e26a0(uint32_t a1, float a2, uint32_t a3, uint8_t a4, uint8_t a5, u
 {
     uint64_t v1;
     struct s_1429e26a0_32 *v2;
-    uint8_t v3;
-    uint128_t v4;
-    uint32_t v5;
+    uint8_t v3, v4;
+    uint128_t v5;
+    uint32_t v6;
     uint128_t local_68;
     uint128_t local_58;
 
@@ -57,18 +57,19 @@ void sub_1429e26a0(uint32_t a1, float a2, uint32_t a3, uint8_t a4, uint8_t a5, u
         v2 = (struct s_1429e26a0_32 *)&g_14a4a8290;
     }
     v2->f0x0_32 = a1;
-    v3 = a7;
-    v4 = insert128(insert128(insert128(0xffffffff, (uint32_t)a4, 32, 32), (uint32_t)a5, 64, 32), (uint32_t)a6, 96, 32);
+    v3 = a5;
+    v4 = a7;
+    v5 = insert128(insert128(insert128(0xffffffff, (uint32_t)a4, 32, 32), (uint32_t)v3, 64, 32), (uint32_t)a6, 96, 32);
     local_68 = *(uint128_t *)(v1 + 112);
-    sub_144dc3790(&local_68, &local_58);
-    v5 = *(uint32_u *)&g_14abbef40;
+    sub_144dc3790(&local_68, &local_58, v3);
+    v6 = *(uint32_u *)&g_14abbef40;
     *(uint128_t *)((void *)v2 + 16) = local_58;
-    v2->f0x20_32 = v5;
+    v2->f0x20_32 = v6;
     v2->f0x24_32 = as_u32(a2);
     v2->f0x28_32 = a3;
     v2->f0x2c_8 = 0;
-    v2->f0x2d_32 = pshufb(v4, 0xc080400) & u128(0x101010101010101, 0x101010101010101);
-    v2->f0x31_8 = v3;
+    v2->f0x2d_32 = pshufb(v5, 0xc080400) & u128(0x101010101010101, 0x101010101010101);
+    v2->f0x31_8 = v4;
     return;
 }
 

@@ -16,7 +16,7 @@ void sub_1428cb9b0(uint32_t a1, void *a2, uint64_t a3)
     }
     v1 = (struct s_1428cb9b0_32 *)sub_144f8eca0();
     v2 = (void *)v1->f0x10_64;
-    if ((uint8_t)VCALL(v2, 74)(v2, v1, a1, a2, a3)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 74))(v2, v1, a1, a2, a3)   != 0) {
         *(uint32_u *)&g_149c3e0b4 = *(uint32_u *)&g_149c3e0b4 + 1;
         return;
     }

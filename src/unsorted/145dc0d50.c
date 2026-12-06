@@ -30,8 +30,8 @@ void sub_145dc0d50(struct s_145dc0d50_0 *a1, struct s_145dc0d50_1 *a2, void *a3)
             v11 = ((v9 >> 16) ^ v9) & v3;
             v12 = (void *)(v10 + (v11 << 4));
             v13 = *(uint32_u *)v12 & 0x3fffff;
+            v14 = v13 == 0x3fffff;
             if ((uint8_t)(v13 != 0x3fffff ? (uint32_t)((v4 == v13) & v7) : (uint32_t)v5) == 0) {
-                v14 = v13 == 0x3fffff;
                 do {
                     if ((v14 & 1) == 0) goto continue_145dc0e93;
                     if (a1->f0x4_32 == v1 * 75 / 100) {

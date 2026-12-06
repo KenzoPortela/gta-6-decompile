@@ -98,15 +98,17 @@ int8_t sub_141a21eb0(struct s_141a21eb0_0 *a1)
         v2 = *(ptr_u *)&g_14abb6918;
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-        if ((~v4 & v2->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
-            v5 = (void *)v2->f0x0_64;
-            if (v5 != NULL) {
-                v6 = (struct s_141a21eb0_33 *)sub_144e23bb0(*(uint32_u *)(v5 + v3 * v2->f0x8_32 + 156));
-                if (v6 != NULL) {
-                    v7 = 1;
-                    v8 = v6->f0x10_32;
-                    if ((v8 & 4) != 0 || ((v8 & 1) != 0 && v6->f0x230_32 != 0)) {
-                        return v7;
+        if ((~v4 & v2->f0x30_32) == 0) {
+            if ((v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
+                v5 = (void *)v2->f0x0_64;
+                if (v5 != NULL) {
+                    v6 = (struct s_141a21eb0_33 *)sub_144e23bb0(*(uint32_u *)(v5 + v3 * v2->f0x8_32 + 156));
+                    if (v6 != NULL) {
+                        v7 = 1;
+                        v8 = v6->f0x10_32;
+                        if ((v8 & 4) != 0 || ((v8 & 1) != 0 && v6->f0x230_32 != 0)) {
+                            return v7;
+                        }
                     }
                 }
             }
@@ -117,15 +119,17 @@ int8_t sub_141a21eb0(struct s_141a21eb0_0 *a1)
         v10 = *(ptr_u *)&g_14abb6918;
         v11 = v9 & 0x1ffff;
         v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
-        if ((~v12 & v10->f0x30_32) == 0 && (v12 & 0x7fe0000) == (v9 & 0xfffe0000)) {
-            v13 = (void *)v10->f0x0_64;
-            if (v13 != NULL) {
-                v14 = (struct s_141a21eb0_35 *)sub_144e23bb0(*(uint32_u *)(v13 + v11 * v10->f0x8_32 + 156));
-                if (v14 != NULL) {
-                    v7 = 1;
-                    v15 = v14->f0x10_32;
-                    if ((v15 & 4) != 0 || ((v15 & 1) != 0 && v14->f0x230_32 != 0)) {
-                        return v7;
+        if ((~v12 & v10->f0x30_32) == 0) {
+            if ((v12 & 0x7fe0000) == (v9 & 0xfffe0000)) {
+                v13 = (void *)v10->f0x0_64;
+                if (v13 != NULL) {
+                    v14 = (struct s_141a21eb0_35 *)sub_144e23bb0(*(uint32_u *)(v13 + v11 * v10->f0x8_32 + 156));
+                    if (v14 != NULL) {
+                        v7 = 1;
+                        v15 = v14->f0x10_32;
+                        if ((v15 & 4) != 0 || ((v15 & 1) != 0 && v14->f0x230_32 != 0)) {
+                            return v7;
+                        }
                     }
                 }
             }
@@ -138,7 +142,10 @@ int8_t sub_141a21eb0(struct s_141a21eb0_0 *a1)
     v17 = *(ptr_u *)&g_14abb6918;
     v18 = v16 & 0x1ffff;
     v19 = *(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2));
-    if ((~v19 & v17->f0x30_32) != 0 || (v19 & 0x7fe0000) != (v16 & 0xfffe0000)) {
+    if ((~v19 & v17->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v19 & 0x7fe0000) != (v16 & 0xfffe0000)) {
         return 0;
     }
     v20 = (void *)v17->f0x0_64;
@@ -186,7 +193,7 @@ uint64_t sub_141a22030(struct s_141a22030_0 *a1, struct s_141a22030_1 *a2)
     do {
         v8 = sub_1457fa570(v3, (uint32_t)v1, (uint32_t)v5);
         v9 = *(ptr_u *)(a1->f0x60_64 + (v5 << 3));
-        v10 = (uint8_t)VCALL(v9, 6)(v9, __noarg, (uint32_t)v5)   ^ (uint32_t)v1;
+        v10 = ((uint8_t (*)(FD_ANYARGS))VCALL(v9, 6))(v9, __noarg, (uint32_t)v5)   ^ (uint32_t)v1;
         v11 = sub_1458e3020(v3, v10);
         if ((uint8_t)v8 == 0 || (uint8_t)v11 == 0) goto continue_b12;
         v12 = sub_140300cf0(a1->f0x60_64, a1->f0x68_16, (uint32_t)v5);

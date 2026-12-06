@@ -16,12 +16,14 @@ void sub_14183bcf0(void *a1, uint32_t a2, float a3)
 
 void sub_14183bd10(void *a1, uint32_t a2, uint32_t a3)
 {
-    struct s_14017c310_0 *v1;
+    void *v1;
+    struct s_14017c310_0 *v2;
     uint32_t local_1c;
 
-    v1 = (struct s_14017c310_0 *)sub_144e6e9f0(a1);
+    v1 = a1 + 0x4280;
+    v2 = (struct s_14017c310_0 *)sub_144e6e9f0(a1);
     local_1c = a2;
-    sub_14183bd50(a1 + 0x4280, &local_1c, a3, v1);
+    sub_14183bd50(v1, &local_1c, a3, v2);
     return;
 }
 

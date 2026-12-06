@@ -8,13 +8,13 @@ void sub_143312f10(struct s_143312f20_0 *a1, void *a2)
     sub_143312f20(a1, a2, a2 + 2); return;
 }
 
-void *sub_143312f20(struct s_143312f20_0 *a1, void *a2, void *a3)
+void sub_143312f20(struct s_143312f20_0 *a1, void *a2, void *a3)
 {
     int32_t v1;
     void *v2, *v3, *v4, *v5;
 
     if (a2 == a3) {
-        return a2;
+        return;
     }
     v1 = a1->f0xc_32;
     v2 = (void *)a1 + ((int64_t)v1 << 1);
@@ -27,5 +27,5 @@ void *sub_143312f20(struct s_143312f20_0 *a1, void *a2, void *a3)
         v4 = v4 + 2;
     }
     a1->f0xc_32 = v1 - (uint32_t)(((uint64_t)a3 - (uint64_t)a2) >> 1);
-    return a2;
+    return;
 }

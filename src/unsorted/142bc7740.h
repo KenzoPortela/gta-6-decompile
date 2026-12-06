@@ -26,7 +26,7 @@ _Static_assert(sizeof(struct s_142bc77c0_33) == 24, "");
 extern uint32_t g_14abcda8c;
 extern uint32_t g_14abcdb20;
 
-void sub_142bc7740(void);
+uint64_t sub_142bc7740(void);
 uint128_t sub_142bc77c0(void);
 
 #ifdef __cplusplus

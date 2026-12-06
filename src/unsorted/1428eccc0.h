@@ -47,14 +47,14 @@ struct s_14005d3e0_0;
 
 extern uint8_t g_14765a150[];
 
-float sub_1428eccc0(struct s_1428eccc0_0 *a1, struct s_1428eccc0_1 *a2);
-double sub_1428ece50(struct s_1428ece50_0 *a1, struct s_1428ece50_1 *a2);
-uint128_t sub_1428eced0(struct s_1428eced0_0 *a1, struct s_1428eced0_1 *a2, struct s_1428eced0_2 *a3);
+void sub_1428eccc0(struct s_1428eccc0_0 *a1, struct s_1428eccc0_1 *a2);
+void sub_1428ece50(struct s_1428ece50_0 *a1, struct s_1428ece50_1 *a2);
+void sub_1428eced0(struct s_1428eced0_0 *a1, struct s_1428eced0_1 *a2, struct s_1428eced0_2 *a3);
 float sub_1428ecf80(uint128_t a1, uint128_t a2, uint128_t a3, void *a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8);
 float sub_1428ed040(uint128_t a1, float a2, float a3, uint128_t a4);
 float sub_1428ed0a0(uint128_t a1, uint128_t a2, uint128_t a3);
 float sub_1428ed0c0(float a1, float a2, float a3);
-uint128_t sub_1428ed0e0(struct s_1428ed0e0_0 *a1, void *a2, float a3);
+void sub_1428ed0e0(struct s_1428ed0e0_0 *a1, void *a2, float a3);
 void sub_1428ed1b0(int32_t a1, void *a2, float a3);
 
 #ifdef __cplusplus

@@ -15,9 +15,8 @@ void *sub_140071a10(void)
             break;
         }
         v3 = ctz64(v1);
-        v4 = *(uint64_u *)&g_149975a08;
+        v4 = atomic_cas64((uint64_t)&g_149975a08, v1, v1 & ~((uint64_t)1 << (v3 & 0x3f)));
         v5 = v1 == v4;
-        *(uint64_u *)&g_149975a08 = v5 ? v1 & ~((uint64_t)1 << (v3 & 0x3f)) : v4;
         if (v1 == v4) {
             v2 = (void *)g_1499753c0 + ((uint32_t)v3 << 5);
             break;

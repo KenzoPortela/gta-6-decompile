@@ -54,7 +54,7 @@
 #include "unsorted/1456e7cf0.h"
 #include "unsorted/1456e7d10.h"
 
-void sub_1459d5a00(void)
+void *sub_1459d5a00(void)
 {
     struct s_1459d5a00_32 *v1;
     void *v2;
@@ -182,8 +182,7 @@ void sub_1459d5a00(void)
     *(ptr_u *)&local_a0[24] = (void *)sub_140004380;
     sub_1459d6020(local_a0, local_80);
     sub_1459d5eb0();
-    sub_1459d5ed0(local_1b0, local_1d8, local_1f8, local_238, local_c8, local_e8, local_108, local_128, local_148, local_168, local_188, local_218);
-    return;
+    return (void *)sub_1459d5ed0(local_1b0, local_1d8, local_1f8, local_238, local_c8, local_e8, local_108, local_128, local_148, local_168, local_188, local_218);
 }
 
 void sub_1459d5eb0(void)
@@ -193,7 +192,7 @@ void sub_1459d5eb0(void)
     return;
 }
 
-void sub_1459d5ed0(struct s_1459d5ed0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12)
+void *sub_1459d5ed0(struct s_1459d5ed0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12)
 {
     void *v1, *v2, *v3, *v4, *v5, *v6, *v7, *v8;
 
@@ -241,7 +240,7 @@ void sub_1459d5ed0(struct s_1459d5ed0_0 *a1, void *a2, void *a3, void *a4, uint6
     if (v1 != NULL) {
         *(v256_u *)&g_149e461b0 = *(v256_u *)v1;
     }
-    return;
+    return v1;
 }
 
 void sub_1459d6020(struct s_1459d6020_0 *a1, struct s_1459d6020_1 *a2)

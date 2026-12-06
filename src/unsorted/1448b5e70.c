@@ -4,9 +4,9 @@
 #include "unsorted/14005c400.h"
 #include "unsorted/14108dca0.h"
 
-void class_146678340__vf5(uint64_t a1, struct s_14108dca0_0 *a2)
+uint64_t class_146678340__vf5(uint64_t a1, struct s_14108dca0_0 *a2)
 {
     uint128_t xmm1;
 
-    sub_14108dca0(a2, xmm1); return;
+    return sub_14108dca0(a2, xmm1);
 }

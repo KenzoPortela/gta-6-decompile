@@ -10,7 +10,7 @@ int32_t sub_1404b49d0(struct s_1404b49d0_0 *a1, uint32_t a2, uint8_t a3, uint8_t
 {
     uint8_t v1, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18;
     void *v2;
-    uint32_t v3;
+    uint32_t v3, v19;
 
     v1 = a5;
     if (a3 == 0 && a1->f0xc0_32 == a2) {
@@ -187,6 +187,7 @@ L_b68:
     if (v6 != 0) {
         return 0;
     }
+    v19 = ((uint64_t)v2 & 0xffffffffffffff00) | 1;
     sub_1405e8640(a1, 1);
-    return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
+    return v19;
 }

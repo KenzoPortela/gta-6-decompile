@@ -10,7 +10,7 @@ uint64_t sub_140556f60(void *a1, uint32_t a2)
     struct s_140556f60_32 *v4;
     uint8_t v5;
 
-    if (__builtin_expect(!!(a2 == 0), 0)) {
+    if (a2 == 0) {
         v1 = 0;
     } else {
         v2 = *(ptr_u *)&g_14800a288;

@@ -92,8 +92,8 @@ extern uint32_t g_149588b28;
 
 void sub_14053cd50(struct s_14053cd50_0 *a1, struct s_14053cd50_1 *a2);
 int8_t sub_14053cf10(struct s_14053cf10_0 *a1);
-uint64_t sub_14053cf50(struct s_14053cf50_0 *a1);
-uint64_t sub_14053cfb0(struct s_14053cfb0_0 *a1);
+void sub_14053cf50(struct s_14053cf50_0 *a1);
+void sub_14053cfb0(struct s_14053cfb0_0 *a1);
 int8_t sub_14053d020(struct s_140b07760_0 *a1);
 void sub_14053d060(struct s_14053d060_0 *a1);
 void sub_14053d0e0(struct s_14053d0e0_0 *a1, struct s_14053d0e0_1 *a2);

@@ -38,7 +38,7 @@ struct class_1465e8420 *class_1465e8420::vf1()
         v5 = NULL;
     }
     v1->f0x18_64 = (uint64_t)v5;
-    *(uint128_t *)(((char *)((void *)v1)) + 32) = *(uint128_t *)(((char *)((void *)this)) + 32);
+    *(uint128_t *)((void *)v1 + 32) = *(uint128_t *)((void *)this + 32);
     v1->f0x30_32 = this->f0x30_32;
     return v1;
 }

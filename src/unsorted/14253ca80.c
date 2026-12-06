@@ -4,7 +4,7 @@
 #include "unsorted/14159ea90.h"
 #include "unsorted/144e404f0.h"
 
-void sub_14253ca80(struct s_14253ca80_0 *a1)
+uint64_t sub_14253ca80(struct s_14253ca80_0 *a1)
 {
     uint128_t v1, v2;
     uint64_t v3;
@@ -20,6 +20,5 @@ void sub_14253ca80(struct s_14253ca80_0 *a1)
     sub_144e43930(a1->f0x0_64, &local_70);
     v3 = local_70;
     local_68 = v2;
-    sub_14159ea90(v3, &local_58, &local_68, v1, &local_48, 0, 0, 0, 0);
-    return;
+    return sub_14159ea90(v3, &local_58, &local_68, v1, &local_48, 0, 0, 0, 0);
 }

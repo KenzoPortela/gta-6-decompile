@@ -7,15 +7,15 @@
 #include "unsorted/1412db420.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142257060(void)
+struct s_142257110_0 *sub_142257060(void)
 {
     struct s_142257110_0 *v1;
 
-    v1 = (struct s_142257110_0 *)sub_144d9c160(40);
+    v1 = (struct s_142257110_0 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         sub_142257110(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_142257090(uint64_t a1, struct s_142257110_0 *a2)
@@ -29,8 +29,8 @@ void sub_142257090(uint64_t a1, struct s_142257110_0 *a2)
 void sub_1422570a0(uint64_t a1, struct s_1422570a0_1 *a2)
 {
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3, v5;
+    void *v2, *v5;
+    uint64_t v3, v4, v6;
 
     sub_1403c9020((void *)a2 + 24);
     v1 = a2->f0x12_16;
@@ -38,17 +38,18 @@ void sub_1422570a0(uint64_t a1, struct s_1422570a0_1 *a2)
         return;
     }
     v2 = (void *)a2->f0x8_64;
-    v3 = 0;
+    v3 = (uint32_t)v1 << 6;
+    v4 = 0;
     do {
-        v4 = v2 + v3;
-        if (*(uint16_u *)(v4 + 50) == 0) goto continue_b5;
-        v5 = *(uint64_u *)(v4 + 40);
-        if (v5 != 0) {
-            sub_144d9c130(v5);
+        v5 = v2 + v4;
+        if (*(uint16_u *)(v5 + 50) == 0) goto continue_b5;
+        v6 = *(uint64_u *)(v5 + 40);
+        if (v6 != 0) {
+            sub_144d9c130(v6);
         }
     continue_b5:
-        v3 = v3 + 64;
-    } while ((uint32_t)v1 << 6 != v3);
+        v4 = v4 + 64;
+    } while (v3 != v4);
     if (v2 != NULL) {
         sub_144d9c130(v2); return;
     }

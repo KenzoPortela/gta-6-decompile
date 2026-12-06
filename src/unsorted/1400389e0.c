@@ -3,13 +3,13 @@
 #include "unsorted/1400389e0.h"
 #include "unsorted/14002cd70.h"
 
-void sub_1400389e0(struct s_1400389e0_0 *a1, void *a2, uint64_t a3)
+void sub_1400389e0(struct s_1400389e0_0 *a1, void *a2)
 {
     void *v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11;
     uint128_t local_28;
 
-    VCALL(a1, 11)(a1, &local_28, a3);
+    VCALL(a1, 11)(a1, &local_28);
     v1 = (void *)a1->f0x8_64;
     v2 = VCALL(v1, 17)(v1);
     v3 = local_28;

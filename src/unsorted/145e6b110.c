@@ -67,7 +67,7 @@ void sub_145e6b110(struct class_1466605f0 *a1, uint32_t a2)
         v13 = v_fmuladd32x4(v_fneg32x4(v12), v6, u128(0x8000000080000000, 0x8000000080000000));
     }
     v14 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v7, v7, 4, 12, 5, 13, 6, 14, 7, 15), 16));
-    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v5->f0x8_64,   &v15);
+    sub_144dd13d0(v5->f0x8_64,   &v15);
     v16 = (uint32_t)sub_14464fae0(v15, 100.0f);
     v17 = local_70;
     local_68 = v_fmuladd32x4(v_shuffle64x2(v14, v14, 1, 3), 0x4200000042000000, v7);

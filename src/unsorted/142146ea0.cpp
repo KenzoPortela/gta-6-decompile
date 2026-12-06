@@ -4,7 +4,7 @@
 #include "unsorted/14119fa40.h"
 #include "unsorted/14544ed30.h"
 
-void class_14670b330::vf44()
+int32_t class_14670b330::vf44()
 {
     uint64_t v1, v2;
 
@@ -12,5 +12,5 @@ void class_14670b330::vf44()
     v2 = sub_14544ed30((uint32_t)v1, 16);
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v2;
     this->f0x98_8 = 0;
-    return;
+    return v2;
 }

@@ -63,7 +63,7 @@ int8_t sub_141f82b90(struct s_141f82b90_0 *a1, struct s_141f82b90_1 *a2)
     }
 L_b13:
     v9 = *(ptr_u *)&g_14a9b33c0;
-    if ((uint8_t)v9->vt->vf13(v9, v5, 0x9f385242)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))v9->vt->vf13)(v9, v5, 0x9f385242)   == 0) {
         return 0;
     }
     v10 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + v3;

@@ -5,7 +5,7 @@
 
 void sub_1401bc100(uint64_t a1, struct s_1401bc100_1 *a2, uint32_t a3)
 {
-    if (__builtin_expect(!!(a3 != 1), 0)) {
+    if (a3 != 1) {
         a2->f0x18_64 = a2->f0x18_64 + 1;
     }
     return;

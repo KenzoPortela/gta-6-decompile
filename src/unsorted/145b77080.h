@@ -90,7 +90,7 @@ extern const uint8_t g_1465a7c30[];
 
 struct s_145b77230_0 *sub_145b77230(struct s_145b77230_0 *a1);
 struct s_145b77250_0 *sub_145b77250(struct s_145b77250_0 *a1);
-uint128_t sub_145b77270(struct s_145b77270_0 *a1);
+void sub_145b77270(struct s_145b77270_0 *a1);
 struct s_145b77290_0 *sub_145b77290(struct s_145b77290_0 *a1);
 struct s_145b77310_0 *sub_145b77310(struct s_145b77310_0 *a1);
 struct s_145b77340_0 *sub_145b77340(struct s_145b77340_0 *a1);

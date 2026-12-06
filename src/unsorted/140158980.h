@@ -49,7 +49,7 @@ struct s_140151590_0;
 
 extern uint64_t g_1499ab010;
 
-void sub_140158980(struct s_140158980_0 *a1, uint32_t a2, void *a3);
+uint64_t sub_140158980(struct s_140158980_0 *a1, uint32_t a2, void *a3);
 void sub_140158b00(void *a1);
 
 #ifdef __cplusplus

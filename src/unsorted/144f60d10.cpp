@@ -18,7 +18,7 @@ struct class_146699e40 *class_1462e6510::vf29(uint32_t a2, void *a3)
         v2 = class_1462e6510__vf21(this);
     }
     if (v2 == 0) {
-        v3 = (struct s_145026220_0 *)sub_144e25a00(((struct class_146568df0 *)(this->f0xf0_64)));
+        v3 = (struct s_145026220_0 *)sub_144e25a00(this->f0xf0_64);
         if (v3 == NULL) {
             return v3;
         }
@@ -30,5 +30,5 @@ struct class_146699e40 *class_1462e6510::vf29(uint32_t a2, void *a3)
             v3 = (struct s_145026220_0 *)class_1462e6510__vf21(this);
         }
     }
-    return ((struct class_146699e40 *)(sub_145026220(v3, a2, a3)));
+    return sub_145026220(v3, a2, a3);
 }

@@ -39,14 +39,13 @@ int32_t sub_145613ed0(uint64_t a1, uint64_t a2, void *a3, uint64_t a4)
     v1->f0x10_64 = a4;
     v1->f0x18_64 = 0;
     v1->f0x20_64 = 0;
-    v4 = (uint32_t)sub_1455ddda8(a1, v1, 0, a2, ((uint64_t)(sub_145614330)));
+    v4 = (uint32_t)sub_1455ddda8(a1, v1, 0, a2, sub_145614330);
     if (v4 > -1) {
         v5 = 0;
     } else {
         v6 = (struct s_145613ed0_33 *)v1->f0x20_64;
         if (v6 != NULL) {
-            v7 = v6->f0xc_32;
-            v6->f0xc_32 = v7 - 1;
+            v7 = atomic_add32((uint64_t)&v6->f0xc_32, 0xffffffff);
             if (v7 == 1) {
                 VCALL(v6, 1)(v6, v7);
             }

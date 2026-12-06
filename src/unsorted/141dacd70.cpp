@@ -12,7 +12,7 @@ struct class_1462eac30 *class_1462eac30::ctor()
     uint8_t local_68[59];
     uint8_t local_2d[29];
 
-    sub_144fc2180(0, ((void *)("Foliage Detector")));
+    sub_144fc2180(0, "Foliage Detector");
     *(uint64_u *)&local_68[42] = 0x5520716d715f606e;
     *(uint64_u *)&local_68[50] = 0x97b6c7267657177;
     *(uint64_u *)&local_68[32] = 0x175b5c555c5e6036;
@@ -26,7 +26,7 @@ struct class_1462eac30 *class_1462eac30::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 26);
-    this->vt = ((struct class_1462eac30_vtbl *)((void *)&g_146727710));
+    this->vt = (void *)&g_146727710;
     this->f0x8_32 = 0x57a74d11;
     sub_141279100(this, local_2d, 1);
     if (*(uint8_t *)&local_68[58] == 1) {
@@ -36,6 +36,6 @@ struct class_1462eac30 *class_1462eac30::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = ((struct class_1462eac30_vtbl *)((void *)&g_1462eac30));
+    this->vt = (void *)&g_1462eac30;
     return this;
 }

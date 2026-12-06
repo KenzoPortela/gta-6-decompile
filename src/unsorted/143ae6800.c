@@ -25,7 +25,7 @@
 
 void sub_143ae6800(struct s_143ae6800_0 *a1)
 {
-    uint64_t v1, v4, v5, v20;
+    uint64_t v1, v4, v5, v20, v21;
     struct s_143ae6800_32 *v2;
     uint32_t v3, v11;
     uint8_t v6;
@@ -36,8 +36,8 @@ void sub_143ae6800(struct s_143ae6800_0 *a1)
     struct s_143ae6800_35 *v13;
     struct s_143ae6800_36 *v14;
     int32_t v19;
-    struct s_143ae6800_37 *v21;
-    struct s_1402895d0_0 *v22;
+    struct s_143ae6800_37 *v22;
+    struct s_1402895d0_0 *v23;
     uint8_t local_40a8[48];
     uint128_t local_4078;
     uint8_t local_4068[64];
@@ -106,16 +106,17 @@ void sub_143ae6800(struct s_143ae6800_0 *a1)
     if (v19 < 1) {
         return;
     }
-    v20 = 0;
+    v20 = (uint64_t)(uint32_t)v19 << 4;
+    v21 = 0;
     do {
-        v21 = (struct s_143ae6800_37 *)sub_145310cd0(*(uint64_u *)(*(uint64_u *)(local_40a8 + v20 + 128) - 1780));
-        if (v21 == NULL) goto continue_b21;
-        v22 = (struct s_1402895d0_0 *)sub_144da0df0(v21->f0x9c_32);
-        if (v22 != NULL) {
-            sub_1402895d0(v22);
+        v22 = (struct s_143ae6800_37 *)sub_145310cd0(*(uint64_u *)(*(uint64_u *)(local_40a8 + v21 + 128) - 1780));
+        if (v22 == NULL) goto continue_b21;
+        v23 = (struct s_1402895d0_0 *)sub_144da0df0(v22->f0x9c_32);
+        if (v23 != NULL) {
+            sub_1402895d0(v23);
         }
     continue_b21:
-        v20 = v20 + 16;
-    } while ((uint64_t)(uint32_t)v19 << 4 != v20);
+        v21 = v21 + 16;
+    } while (v20 != v21);
     return;
 }

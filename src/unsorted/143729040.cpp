@@ -29,13 +29,13 @@ int8_t class_1464ece90::vf1(struct s_14004dc20_0 *a2, void *a3)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_143729040_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v2->f0x650_64)), 442);
+    v3 = (struct s_143729040_34 *)sub_144f3ea40(v2->f0x650_64, 442);
     if (v3 != NULL) {
         v4 = (struct s_14534beb0_0 *)v3->f0x3e0_64;
         if (v4 != NULL) {
-            v5 = ((uint64_t)(sub_14534beb0(v4)));
+            v5 = sub_14534beb0(v4);
             if (v5 != 0) {
-                sub_144ed0120(a3, this->f0xc_32, ((void *)(v5)));
+                sub_144ed0120(a3, this->f0xc_32, v5);
                 return 1;
             }
         }

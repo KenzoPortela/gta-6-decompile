@@ -5,14 +5,13 @@
 #include "unsorted/14042de80.h"
 #include "unsorted/1455ea160.h"
 #include "unsorted/1456136d0.h"
-uint64_t std__basic_streambuf_char_struct_std_char_traits_char__Pninc(FD_ANYARGS);
 
 int32_t std__basic_stringbuf_Tb77902bc::vf3(uint32_t a2)
 {
-    uint64_t v1, v2, v5, v6, v8, v9;
+    uint64_t v1, v2, v5, v8, v9;
     bool v3;
     void *v4, *v7;
-    uint32_t v10, v11, v12;
+    uint32_t v6, v10, v11, v12;
     uint8_t local_38[32];
 
     if ((this->f0x70_8 & 2) != 0) {
@@ -43,7 +42,7 @@ int32_t std__basic_stringbuf_Tb77902bc::vf3(uint32_t a2)
     } else {
         v6 = 32;
     }
-    v7 = (void *)sub_1456136d0(v6, 0);
+    v7 = (void *)sub_1456136d0();
     if (v7 == NULL) {
         ((struct class_146623640 *)((struct class_146623640 *)local_38))->ctor_4();
         _CxxThrowException(local_38, &g_1467e1988);
@@ -53,7 +52,7 @@ int32_t std__basic_stringbuf_Tb77902bc::vf3(uint32_t a2)
     this->f0x68_64 = v8 + 1;
     *(ptr_u *)this->f0x20_64 = v7;
     *(uint64_u *)this->f0x40_64 = v8;
-    *(uint32_u *)this->f0x58_64 = (uint32_t)(uint64_t)v7 - (uint32_t)v8 + (uint32_t)v6;
+    *(uint32_u *)this->f0x58_64 = (uint32_t)(uint64_t)v7 - (uint32_t)v8 + v6;
     if ((this->f0x70_8 & 4) == 0) {
         v9 = *(uint64_u *)this->f0x38_64 - (uint64_t)v4 + (uint64_t)v7;
         v10 = (uint32_t)this->f0x68_64 - (uint32_t)v9;

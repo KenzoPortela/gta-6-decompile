@@ -41,7 +41,7 @@ int8_t sub_1411d47d0(struct class_146399310 *a1)
                 v1 = 0;
             } else if ((uint8_t)sub_1451ad1b0(a1) != 0) {
                 v1 = 0;
-            } else if ((uint8_t)a1->vt->vf16(a1)   != 0) {
+            } else if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf16)(a1)   != 0) {
                 v1 = 0;
             } else {
                 v3 = sub_1452dd4c0(a1->f0xb1b4_32, a1->f0xb1b8_32);

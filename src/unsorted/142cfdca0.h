@@ -46,7 +46,7 @@ void sub_142cfdca0(void);
 void sub_142cfdf30(void);
 void sub_142cfe780(uint64_t a1);
 void sub_142cfe7c0(void);
-void sub_142cfe7d0(struct s_142cfe7d0_0 *a1);
+uint64_t sub_142cfe7d0(struct s_142cfe7d0_0 *a1);
 void sub_142cfe7e0(struct s_142cfe7e0_0 *a1);
 void sub_142cfe7f0(void);
 int8_t sub_142cfe860(void);

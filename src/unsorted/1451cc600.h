@@ -38,7 +38,7 @@ void *sub_1451cc760(void);
 int8_t sub_1451cc770(struct s_1451cc770_0 *a1);
 uint64_t sub_1451cc780(uint64_t a1);
 void *sub_1451cc790(void);
-int8_t sub_1451cc7a0(uint64_t a1, uint8_t a2);
+int8_t sub_1451cc7a0(void *a1, uint8_t a2);
 void *sub_1451cc7d0(void);
 int8_t sub_1451cc7e0(uint16_t a1, uint64_t a2, uint8_t a3);
 uint128_t sub_1451cc800(uint128_t a1, struct s_1451cc800_1 *a2);

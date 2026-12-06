@@ -41,12 +41,13 @@ int8_t sub_14134ea40(void *a1, struct s_14134ea40_1 *a2)
 int32_t sub_14134eac0(struct s_14134eac0_0 *a1, uint8_t a2)
 {
     uint32_t v1;
-    uint64_t v2, v3, v9, v10, v12;
+    uint64_t v2, v3, v10, v11, v13;
     struct s_14134eac0_32 *v4;
     uint8_t v5, v8;
     struct s_14134eac0_33 *v6;
     uint16_t v7;
-    void *v11;
+    bool v9;
+    void *v12;
 
     if (a1 != NULL) {
         v1 = a1->f0x9c_32;
@@ -66,31 +67,32 @@ int32_t sub_14134eac0(struct s_14134eac0_0 *a1, uint8_t a2)
             } else {
                 v8 = 0;
             }
-            v9 = sub_144dd11b0(v1);
-            if ((((uint8_t)v9 ^ 1) | (((uint8_t)v7 & 1) == 0)) != 0) {
-                v10 = (uint32_t)v9;
+            v9 = ((uint8_t)v7 & 1) == 0;
+            v10 = sub_144dd11b0(v1);
+            if ((((uint8_t)v10 ^ 1) | v9) != 0) {
+                v11 = (uint32_t)v10;
             } else {
-                v10 = (v3 & 0xffffffffffffff00) | (((uint8_t)v2 & a2) ^ 1);
+                v11 = (v3 & 0xffffffffffffff00) | (((uint8_t)v2 & a2) ^ 1);
             }
         } else {
-            v10 = (uint32_t)sub_144dd11b0(v1);
+            v11 = (uint32_t)sub_144dd11b0(v1);
             v8 = 0;
         }
         if ((uint8_t)sub_144da28f0(v1) != 0) {
-            v11 = (void *)sub_140c24aa0(a1);
-            if (v11 != NULL) {
-                v12 = VCALL(v11, 32)(v11);
+            v12 = (void *)sub_140c24aa0(a1);
+            if (v12 != NULL) {
+                v13 = VCALL(v12, 32)(v12);
                 if ((v5 | v8) != 0) {
-                    return (v10 & 0xffffffffffffff00) | 1;
+                    return (v11 & 0xffffffffffffff00) | 1;
                 }
-                return (v10 & 0xffffffffffffff00) | ((uint8_t)v10 | (uint8_t)v12);
+                return (v11 & 0xffffffffffffff00) | ((uint8_t)v11 | (uint8_t)v13);
             }
         }
-        v12 = 0;
+        v13 = 0;
         if ((v5 | v8) != 0) {
-            return (v10 & 0xffffffffffffff00) | 1;
+            return (v11 & 0xffffffffffffff00) | 1;
         }
-        return (v10 & 0xffffffffffffff00) | ((uint8_t)v10 | (uint8_t)v12);
+        return (v11 & 0xffffffffffffff00) | ((uint8_t)v11 | (uint8_t)v13);
     }
     return 0;
 }

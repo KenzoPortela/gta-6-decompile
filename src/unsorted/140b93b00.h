@@ -91,9 +91,9 @@ struct class_1463cd390;
 int32_t sub_140b93c40(uint32_t a1, uint8_t a2, void *a3);
 int8_t sub_140b93cc0(struct class_1466ccde0 *a1, void *a2, void *a3, struct s_140b93d90_2 *a4);
 int8_t sub_140b93d90(struct class_1466ccde0 *a1, uint32_t a2, struct s_140b93d90_2 *a3);
-void sub_140b94380(void *a1);
+uint64_t sub_140b94380(void *a1);
 int8_t sub_140b94390(uint32_t a1, uint32_t a2, uint32_t a3);
-void sub_140b943c0(struct class_1466ccde0 *a1, uint8_t a2);
+uint64_t sub_140b943c0(struct class_1466ccde0 *a1, uint8_t a2);
 int32_t sub_140b944c0(struct s_140b944c0_0 *a1, uint32_t a2, struct s_140b944c0_2 *a3, int32_t a4);
 
 #ifdef __cplusplus

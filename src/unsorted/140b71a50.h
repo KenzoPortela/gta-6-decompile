@@ -24,6 +24,7 @@ extern "C" {
 #define s_140b71d80_34 s_14003eee0_32
 #define s_140b71d80_36 s_140001440_34
 #define s_140b71d80_37 s_140001440_34
+#define s_140b722b0_16 s_140003730_35
 #define s_140b722b0_33 s_140003730_35
 #define s_140b722f0_33 s_140003730_35
 #define s_140b72610_32 s_140001550_32
@@ -137,9 +138,8 @@ int8_t sub_140b71cc0(struct s_140b71cc0_0 *a1, struct class_14652c520 *a2);
 int32_t sub_140b71d80(struct class_14652c520 *a1);
 int8_t sub_140b721d0(void *a1);
 int8_t sub_140b721f0(void *a1);
-void sub_140b72270(struct class_14652c220 *self);
 void sub_140b722b0(void *a1, uint32_t a2);
-float sub_140b722f0(struct s_140b722f0_0 *a1);
+void sub_140b722f0(struct s_140b722f0_0 *a1);
 int32_t sub_140b72310(void *a1, uint128_t a2, uint128_t a3, uint128_t a4);
 int8_t sub_140b72420(void);
 int8_t sub_140b72440(void *a1, uint128_t a2);

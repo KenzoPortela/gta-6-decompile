@@ -11,7 +11,7 @@ struct class_146696f80;
 
 extern const v256_t g_14614f7a0;
 
-void sub_14003a4c0(void *a1, struct s_144f64640_0 *a2, struct s_1447b4280_0 *a3, uint64_t a4, uint64_t a5);
+int8_t sub_14003a4c0(void *a1, struct s_144f64640_0 *a2, struct s_1447b4280_0 *a3, uint64_t a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

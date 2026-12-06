@@ -27,15 +27,15 @@ struct s_1400016d0_33;
 struct s_1401a3360_32;
 struct s_1401a3360_32;
 
-void sub_142cc3ee0(uint64_t a1);
+struct s_142cc4360_0 *sub_142cc3ee0(uint64_t a1);
 void sub_142cc3f00(struct s_142cc3f00_0 *a1);
 int8_t sub_142cc3fb0(uint32_t a1);
 void *sub_142cc3fe0(struct s_142cc3fe0_0 *a1, uint8_t a2);
 void sub_142cc4130(void *a1);
 void sub_142cc41e0(struct s_142cc41e0_0 *a1, uint64_t a2);
 void sub_142cc4350(void *a1);
-void sub_142cc4360(struct s_142cc4360_0 *a1);
-void sub_142cc43b0(struct s_142cc43b0_0 *a1, void *a2);
+uint64_t sub_142cc4360(struct s_142cc4360_0 *a1);
+int32_t sub_142cc43b0(struct s_142cc43b0_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

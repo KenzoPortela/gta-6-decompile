@@ -58,7 +58,7 @@ void sub_141a2fc80(struct s_141a2fc80_0 *a1)
             if (v7 != NULL) {
                 v7->f0x18_8 = v7->f0x18_8 & 0x9f;
             }
-            sub_1415a7a10(v6->f0x8_64, ((struct s_140003c30_33 *)(&g_14ab440c8)));
+            sub_1415a7a10(v6->f0x8_64, &g_14ab440c8);
         }
     }
     a1->f0x94_8 = a1->f0x94_8 & 0xdf;

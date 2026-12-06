@@ -23,7 +23,7 @@ int8_t sub_140faffe0(uint32_t a1, uint32_t a2)
 
 float sub_140fb0030(void *a1, uint32_t a2)
 {
-    if (__builtin_expect(!!(a2 > 18), 0)) {
+    if (a2 > 18) {
         return 1.0f;
     }
     return *(float_u *)(a1 + (uint64_t)a2 * 12 + 228);

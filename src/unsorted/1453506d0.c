@@ -41,13 +41,13 @@ int8_t sub_1453506d0(struct s_1453506d0_0 *a1, uint8_t a2)
     v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
-    ((void (*)(FD_ANYARGS))sub_1453508c0)(a1,   &v8);
+    sub_1453508c0(a1,   &v8);
     if (a2 != 0) {
         if (!(as_f32((uint32_t)v7) > as_f32((uint32_t)v8) * as_f32((uint32_t)v8)) && a1->f0x30_8 != 3) {
             return 0;
         }
     } else {
-        ((void (*)(FD_ANYARGS))sub_145350880)(a1,   &v9);
+        sub_145350880(a1,   &v9);
         if (!(as_f32((uint32_t)v7) > as_f32((uint32_t)v8) * as_f32((uint32_t)v8))) {
             return 0;
         }

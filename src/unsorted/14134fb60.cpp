@@ -4,9 +4,12 @@
 #include "unsorted/14052f7a0.h"
 #include "unsorted/140628640.h"
 
-void class_146197250::vf15(void *a2)
+int32_t class_146197250::vf15(void *a2)
 {
-    *(uint128_t *)(((char *)((void *)this)) + 16) = *(uint128_t *)a2;
-    this->f0x8_32 = *(uint32_u *)&g_14999aaa8;
-    return;
+    uint32_t v1;
+
+    *(uint128_t *)((void *)this + 16) = *(uint128_t *)a2;
+    v1 = *(uint32_u *)&g_14999aaa8;
+    this->f0x8_32 = v1;
+    return v1;
 }

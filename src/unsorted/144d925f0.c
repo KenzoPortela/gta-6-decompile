@@ -3,13 +3,13 @@
 #include "unsorted/144d925f0.h"
 #include "unsorted/1410c9e20.h"
 
-void sub_144d925f0(struct s_144d925f0_0 *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint32_t a7)
+uint64_t sub_144d925f0(struct s_144d925f0_0 *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint32_t a7)
 {
-    uint64_t v1, v8, v10, v12;
+    uint64_t v1, v8, v10, v12, v19;
     void *v2, *v11;
     uint32_t v3, v7, v13, v14, v15, v16, v17, v18;
     struct s_144d925f0_32 *v4;
-    int32_t v5, v6, v19;
+    int32_t v5, v6, v20;
     int64_t v9;
 
     v1 = a5;
@@ -46,13 +46,13 @@ void sub_144d925f0(struct s_144d925f0_0 *a1, void *a2, void *a3, uint64_t a4, ui
     v16 = *(uint32_u *)v2;
     v17 = v3 - v16;
     v18 = v15 < v17 ? v15 : v17;
-    VCALL(&a1->f0x248_64, 1)(a1, (void *)v4 + 24, v8, v1 + ((uint64_t)v16 << 3), v18);
+    v19 = VCALL(&a1->f0x248_64, 1)(a1, (void *)v4 + 24, v8, v1 + ((uint64_t)v16 << 3), v18);
     *(uint32_u *)v2 = *(uint32_u *)v2 + v18;
     v4->f0xbc_32 = v4->f0xbc_32 - v18;
-    v19 = v18 + v4->f0xb8_32;
-    v4->f0xb8_32 = v19;
-    if (v19 >= (int32_t)a1->f0x17c_32) {
+    v20 = v18 + v4->f0xb8_32;
+    v4->f0xb8_32 = v20;
+    if (v20 >= (int32_t)a1->f0x17c_32) {
         *(uint32_u *)a3 = *(uint32_u *)a3 + 1;
     }
-    return;
+    return v19;
 }

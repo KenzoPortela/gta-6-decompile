@@ -18,13 +18,13 @@ void sub_142d07560(void)
     v1 = *(ptr_u *)&g_147c2ee68;
     if (v1 != NULL) {
         sub_145c0d630(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 40);
     }
     v2 = *(ptr_u *)&g_1492d8310;
     *(uint64_u *)&g_147c2ee68 = 0;
     if (v2 != NULL) {
         sub_1421b9400(v2);
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 56);
     }
     *(uint64_u *)&g_1492d8310 = 0;
     sub_1459bc3a0(&g_147c2ee70); return;

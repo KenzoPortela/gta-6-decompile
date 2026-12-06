@@ -51,9 +51,8 @@ void sub_140ac6f10(uint32_t a1)
     v1 = *(uint32_u *)&g_149e713e8;
     for (;;) {
         if ((v1 & 0x1ff0000) == 0) {
-            v2 = *(uint32_u *)&g_149e713e8;
+            v2 = atomic_cas32((uint64_t)&g_149e713e8, v1, v1 + 1);
             v3 = v1 == v2;
-            *(uint32_u *)&g_149e713e8 = v3 ? v1 + 1 : v2;
             if (v1 == v2) {
                 sub_140b89000(a1, &g_14a9f3f08, &g_14a9f49b4);
                 sub_140323580(&g_149e713e8); return;
@@ -61,9 +60,8 @@ void sub_140ac6f10(uint32_t a1)
             v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
         } else {
             v4 = v1;
-            v5 = *(uint32_u *)&g_149e713e8;
+            v5 = atomic_cas32((uint64_t)&g_149e713e8, v1, v1 + 256);
             v6 = v1 == v5;
-            *(uint32_u *)&g_149e713e8 = v6 ? v1 + 256 : v5;
             if (v1 != v5) {
                 v1 = v6 ? v4 : (uint64_t)v5;
                 continue;
@@ -76,9 +74,8 @@ void sub_140ac6f10(uint32_t a1)
                     pause();
                     v8 = *(uint64_u *)&g_149e713f0;
                 } else {
-                    v10 = *(uint64_u *)&g_149e713f0;
+                    v10 = atomic_cas64((uint64_t)&g_149e713f0, (uint64_t)v8, (uint64_t)(v8 + -4294967296));
                     v11 = v8 == v10;
-                    *(uint64_u *)&g_149e713f0 = v11 ? v8 + -4294967296 : v10;
                     v12 = v11 ? v8 : v10;
                     if (v8 == v12) goto L_b16;
                     v8 = v12;
@@ -91,9 +88,8 @@ void sub_140ac6f10(uint32_t a1)
                 for (; v13 <= 4294967295; v13 = local_38) {
                     if ((uint8_t)sub_140006180(&g_149e713f0, 1, &local_38) != 0) goto L_b16;
                 }
-                v14 = *(uint64_u *)&g_149e713f0;
+                v14 = atomic_cas64((uint64_t)&g_149e713f0, (uint64_t)v13, (uint64_t)(v13 + -4294967296));
                 v15 = v13 == v14;
-                *(uint64_u *)&g_149e713f0 = v15 ? v13 + -4294967296 : v14;
                 v13 = v15 ? v13 : v14;
             } while (local_38 != (uint64_t)v13);
         L_b16:

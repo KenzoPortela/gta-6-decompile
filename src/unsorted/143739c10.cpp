@@ -29,7 +29,7 @@ void class_1464ed350::vf1(void *a2)
     }
     v4 = sub_141de4e00(v1);
     if (v4 != 0) {
-        sub_1418a3f80(((struct class_14638e010 *)(VCALL(a2, 2)(a2))), ((void *)(v4)));
+        sub_1418a3f80(VCALL(a2, 2)(a2), v4);
     }
     return;
 }

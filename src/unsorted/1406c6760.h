@@ -157,7 +157,7 @@ extern v256_t g_14a91d630;
 extern uint64_t g_14a9228d8;
 extern uint64_t g_14a9228e8;
 
-void sub_1406c6760(struct s_1406c6760_0 *a1);
+uint64_t sub_1406c6760(struct s_1406c6760_0 *a1);
 void sub_1406c7050(struct s_145379190_0 *a1);
 uint64_t sub_1406c7060(void);
 void sub_1406c7070(struct s_1406c7070_0 *a1, uint64_t a2, uint64_t a3);

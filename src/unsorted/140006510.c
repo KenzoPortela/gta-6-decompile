@@ -2,18 +2,21 @@
 #include "imports.h"
 #include "unsorted/140006510.h"
 
-void sub_140006510(uint64_t a1, uint64_t a2, uint64_t a3, uint32_t a4)
+uint64_t sub_140006510(void)
 {
-    sub_140006520(a2, a3, a4); return;
+    return ((uint64_t (*)(FD_ANYARGS))sub_140006520)(__noarg, __noarg, __noarg);
 }
 
-uint64_t sub_140006520(uint64_t a1, uint64_t a2, uint64_t a3)
+uint64_t sub_140006520(void)
 {
+    uint64_t rcx;
+    uint64_t rdx;
+    uint64_t r8;
     uint64_t v1;
 
-    v1 = ((fn_t)*(uint64_u *)&g_146793d40)(a1, a2, a3, 0);
-    if (__builtin_expect(!!((uint32_t)v1 == -1), 0)) {
-        v1 = (uint32_t)-(int32_t)((uint32_t)((fn_t)*(uint64_u *)&g_146793ca0)()   != 0x2733);
+    v1 = ((fn_t)*(uint64_u *)&g_146793d40)(rcx, rdx, r8, 0);
+    if ((uint32_t)v1 == -1) {
+        v1 = (uint32_t)-(int32_t)(((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_146793ca0))()   != 0x2733);
     }
     return v1;
 }

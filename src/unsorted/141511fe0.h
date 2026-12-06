@@ -19,7 +19,7 @@ extern uint8_t g_14856e490;
 
 int8_t sub_141511fe0(void);
 void sub_141512000(void);
-float sub_1415120b0(void);
+void sub_1415120b0(void);
 
 #ifdef __cplusplus
 }

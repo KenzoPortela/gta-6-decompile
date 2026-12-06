@@ -17,8 +17,8 @@ void sub_145593b90(struct s_145593b90_0 *a1, uint32_t a2, void *a3, float a4, ui
 
     v1 = as_f32(a5);
     if (!(1e-6f > v1)) {
-        v2 = v_fmuladd32x4(0, *(uint128_u *)(((char *)(a3)) + 32), v_fmuladd32x4(0, *(uint128_u *)(((char *)(a3)) + 16), v_fmuladd32x4(0, *(uint128_t *)a3, *(uint128_u *)(((char *)(a3)) + 48))));
-        v3 = (struct s_145593b90_33 *)sub_14508c000(((void *)(a1->f0x108_64)), ((void *)(*(uint64_u *)(a1->f0x2f8_64 + 8))), a2);
+        v2 = v_fmuladd32x4(0, *(uint128_u *)(a3 + 32), v_fmuladd32x4(0, *(uint128_u *)(a3 + 16), v_fmuladd32x4(0, *(uint128_t *)a3, *(uint128_u *)(a3 + 48))));
+        v3 = (struct s_145593b90_33 *)sub_14508c000(a1->f0x108_64, *(uint64_u *)(a1->f0x2f8_64 + 8), a2);
         ((struct class_14667c180 *)((struct class_14667c180 *)local_90))->ctor_6(a1, a2);
         *(uint32_u *)&local_90[40] = *(uint32_u *)&local_90[40] + 1;
         if (v3->f0x24_32 != 0) {
@@ -31,7 +31,7 @@ void sub_145593b90(struct s_145593b90_0 *a1, uint32_t a2, void *a3, float a4, ui
             do {
                 v9 = v9 + 1;
                 *(uint128_t *)v8 = v_fmuladd32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), v_fsub32x4(*(uint128_t *)v8, v7), v7);
-                v8 = ((char *)(v8)) + 16;
+                v8 = v8 + 16;
             } while (v9 < v3->f0x24_32);
         }
     }

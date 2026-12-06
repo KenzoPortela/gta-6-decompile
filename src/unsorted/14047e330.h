@@ -14,7 +14,7 @@ extern "C" {
 extern uint8_t g_148770341[];
 extern uint8_t g_148770346;
 
-void class_1463dd9c0__vf18(void);
+uint64_t class_1463dd9c0__vf18(void);
 void sub_14047e3b0(void);
 
 #ifdef __cplusplus

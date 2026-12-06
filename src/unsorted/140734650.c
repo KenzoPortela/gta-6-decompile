@@ -8,11 +8,14 @@
 void sub_140734650(void *a1, uint32_t a2)
 {
     struct s_140734650_32 *v1;
+    void *v2, *v3;
 
     v1 = (struct s_140734650_32 *)sub_144f99da0(a2);
+    v2 = a1 + 184;
+    v3 = a1 + 232;
     while (v1 != NULL) {
-        sub_1453ab2d0(v1, 0, a1 + 184);
-        sub_1453ab2d0(v1, 0, a1 + 232);
+        sub_1453ab2d0(v1, 0, v2);
+        sub_1453ab2d0(v1, 0, v3);
         v1 = (struct s_140734650_32 *)sub_144f99dc0(v1->f0x9c_32);
     }
     return;

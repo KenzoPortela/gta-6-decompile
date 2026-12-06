@@ -16,13 +16,13 @@ void sub_145a35a10(void)
     struct s_145a35a10_32 *v1;
     struct s_145a35a10_33 *v2;
 
-    v1 = ((struct class_14651c9a0 *)(*(ptr_u *)&g_1499a9f80));
+    v1 = *(ptr_u *)&g_1499a9f80;
     if (v1->f0x5a0_8 == 1) {
         ((struct class_14651c9a0 *)(v1))->sub_141cd6f80();
         ((struct class_14651c9a0 *)(v1))->sub_141cd6fa0();
     }
-    v2 = ((struct s_1429e0890_38 *)(*(ptr_u *)&g_14a02dfb8));
-    sub_141cd6f60(((struct s_145180ce0_0 *)(v2->f0x468_64)), v2->f0x7cc_8);
+    v2 = *(ptr_u *)&g_14a02dfb8;
+    sub_141cd6f60(v2->f0x468_64, v2->f0x7cc_8);
     ((struct class_14655cec0 *)(*(uint64_u *)&g_14a02dfb8))->sub_140695e60();
     sub_140695e30(); return;
 }

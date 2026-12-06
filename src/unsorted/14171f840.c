@@ -30,7 +30,7 @@ void sub_14171f840(struct s_14171f840_0 *a1)
         if ((uint8_t)sub_14171f910(v3->f0xbb8_64) != 0) {
             v4 = (void *)(sub_14171f960(*(uint32_u *)v2) + 256);
             v5 = *(ptr_u *)v4;
-            if ((uint8_t)VTCALL(v5, 2)(v4, v5)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VTCALL(v5, 2))(v4, v5)   == 0) {
                 sub_14171f900(&local_14);
                 sub_14171f9b0(a1->f0x8_64, local_14, 1); return;
             }

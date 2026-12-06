@@ -6,43 +6,45 @@
 #include "unsorted/144dd7160.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_14647c350::vf1(struct s_14004dc20_0 *a2)
+uint64_t class_14647c350::vf1(struct s_14004dc20_0 *a2)
 {
     struct s_14203d370_32 *v1;
-    struct s_14203d370_33 *v2;
-    uint32_t v3, v6, v8, v10;
-    uint64_t v4, v5;
-    uint8_t v7;
-    bool v9;
+    uint32_t v2, v3, v7, v9, v11;
+    uint64_t v4, v5, v6;
+    uint8_t v8;
+    bool v10;
 
     v1 = (struct s_14203d370_32 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    v2 = (struct s_14203d370_33 *)sub_144dd7540(v1->f0x9c_32);
-    if (v2 == NULL) {
-        return;
+    v1 = (struct s_14203d370_32 *)sub_144dd7540(v1->f0x9c_32);
+    if (v1 == NULL) {
+        return (uint64_t)v1;
     }
-    if ((this->f0x14_32 | this->f0x10_32) == 0) {
-        return;
+    v2 = this->f0x14_32 | this->f0x10_32;
+    if (v2 == 0) {
+        return v2;
     }
     v3 = 0;
     do {
-        v4 = (uint64_t)(v3 >> 5) << 2;
-        if (!((*(uint32_u *)(((char *)((void *)this)) + v4 + 16) >> (v3 & 0x1f)) & 1)) goto continue_b5;
-        v5 = (uint64_t)v2 + v4 + 16;
-        v6 = *(uint32_u *)v5;
-        v7 = this->f0x18_8;
-        v8 = (uint32_t)1 << ((uint8_t)v3 & 0x1f);
-        v9 = (v6 & v8) != 0;
-        if ((uint8_t)v9 == v7) goto continue_b5;
-        v10 = (-(uint32_t)v7 & v8) | (~v8 & v6);
-        *(uint32_u *)v5 = v10;
-        if ((v2->f0x28_64 | v2->f0x18_64) != 0) {
-            ((fn_t)v2->f0x30_64)(((char *)((void *)v2)) + 24, v3, v10, v9);
+        v4 = v3 >> 5;
+        v5 = v4 << 2;
+        if (!((*(uint32_u *)((void *)this + v5 + 16) >> (v3 & 0x1f)) & 1)) goto continue_b5;
+        v6 = (uint64_t)v1 + v5 + 16;
+        v7 = *(uint32_u *)v6;
+        v8 = this->f0x18_8;
+        v9 = (uint32_t)1 << ((uint8_t)v3 & 0x1f);
+        v10 = (v7 & v9) != 0;
+        if ((uint8_t)v10 == v8) goto continue_b5;
+        v11 = (-(uint32_t)v8 & v9) | (~v9 & v7);
+        *(uint32_u *)v6 = v11;
+        v4 = *(uint64_u *)((void *)v1 + 40) | *(uint64_u *)((void *)v1 + 24);
+        if (v4 != 0) {
+            v4 = ((fn_t)*(uint64_u *)((void *)v1 + 48))((void *)v1 + 24, v3, v11, v10);
         }
     continue_b5:
         v3 = v3 + 1;
     } while (v3 != 49);
-    return;
+    return v4;
 }

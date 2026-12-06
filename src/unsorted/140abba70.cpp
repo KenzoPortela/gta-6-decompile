@@ -4,7 +4,7 @@
 #include "unsorted/1406feaa0.h"
 #include "unsorted/1453896f0.h"
 
-void class_146590010::vf90(uint64_t a2, uint64_t a3)
+uint64_t class_146590010::vf90(uint64_t a2, uint64_t a3)
 {
     struct class_146590010 *self = this;
     void *v1, *v2, *v4, *v5, *v10, *v15, *v18, *v22;
@@ -25,8 +25,8 @@ void class_146590010::vf90(uint64_t a2, uint64_t a3)
     v3 = self->f0x1b0_64 * 832;
     v4 = (void *)self->f0x1a8_64;
     *(ptr_u *)&local_98[40] = v2;
-    v5 = ((char *)(v4)) + v3;
-    if (*(uint8_t *)(((char *)(v5)) - 15) == 0 && *(uint8_t *)(((char *)(v5)) - 13) == 1) {
+    v5 = v4 + v3;
+    if (*(uint8_t *)(v5 - 15) == 0 && *(uint8_t *)(v5 - 13) == 1) {
         v6 = self->f0x9b90_64;
         v7 = 0xc00000;
         v8 = (uint32_t)a3 < 24 ? (uint32_t)a3 : 24;
@@ -48,46 +48,46 @@ void class_146590010::vf90(uint64_t a2, uint64_t a3)
             }
         }
     }
-    VCALL(&self->f0x1250_64, 3)(((char *)((void *)self)) + 4688, v7, v6);
+    VCALL(&self->f0x1250_64, 3)((void *)self + 4688, v7, v6);
     if (self->f0x12b0_8 == 0) {
         self->f0x12b0_8 = 1;
         self->f0x12b4_32 = v8;
-        *(v256_u *)(((char *)((void *)self)) + 4712) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)self + 4712) = v256(0, 0, 0, 0);
         self->f0x1286_64 = 0;
-        *(v256_u *)(((char *)((void *)self)) + 4752) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)self + 4752) = v256(0, 0, 0, 0);
     }
     self->vt->vf84(self, 0);
     if (a3 != 0) {
         *(uint64_u *)&local_98[24] = a3;
-        *(ptr_u *)&local_98[56] = ((char *)((void *)self)) + 9584;
+        *(ptr_u *)&local_98[56] = (void *)self + 9584;
         v13 = 0;
         do {
             v14 = v13 != 0;
             if (v14 && self->f0x12b0_8 == 0) {
                 self->f0x12b0_8 = 1;
                 self->f0x12b4_32 = v8;
-                *(v256_u *)(((char *)((void *)self)) + 4712) = v256(0, 0, 0, 0);
+                *(v256_u *)((void *)self + 4712) = v256(0, 0, 0, 0);
                 self->f0x1286_64 = 0;
-                *(v256_u *)(((char *)((void *)self)) + 4752) = v256(0, 0, 0, 0);
+                *(v256_u *)((void *)self + 4752) = v256(0, 0, 0, 0);
             }
             if ((uint32_t)v8 == 0) goto continue_b12;
             v15 = (void *)((v13 << 5) + *(uint64_u *)&local_98[32]);
             *(uint64_u *)&local_98[48] = (uint32_t)v8;
             v16 = 0;
             do {
-                v17 = ((struct s_1406ff280_3 *)(*(ptr_u *)&local_98[56]));
-                sub_145392750(((char *)((void *)self)) + 4688, v17, 22, v15, 8, 0, (uint32_t)v16);
+                v17 = *(ptr_u *)&local_98[56];
+                sub_145392750((void *)self + 4688, v17, 22, v15, 8, 0, (uint32_t)v16);
                 v18 = (void *)self->vt->vf23(self);
                 local_a0 = 0;
                 VCALL(v18, 7)(v18, &local_9c, &local_a0);
                 v19 = v_sitof32x4(v_zext8to32x4(local_9c));
                 *(uint128_t *)local_98 = v_fmul32x4(v_shuffle32x4(v19, v19, 2, 1, 4, 7), u128(0x3b8080813b808081, 0x3b8080813b808081));
-                sub_145392750(((char *)((void *)self)) + 4688, v17, 8, local_98, 4, 0, 0);
+                sub_145392750((void *)self + 4688, v17, 8, local_98, 4, 0, 0);
                 v16 = v16 + 1;
-                v15 = ((char *)(v15)) + 32;
+                v15 = v15 + 32;
             } while (*(uint64_u *)&local_98[48] != v16);
         continue_b12:
-            sub_1453924a0(((struct s_1406fedf0_0 *)(((char *)((void *)self)) + 4688)));
+            sub_1453924a0((void *)self + 4688);
             ((fn_t)*(uint64_u *)((uint64_t)self->vt + ((uint64_t)v14 << 3) + 792))(self);
             self->vt->vf107__purecall(self, (uint32_t)(v8 << 1) * 3, (uint32_t)v8);
             v20 = *(uint64_u *)&local_98[24];
@@ -97,9 +97,8 @@ void class_146590010::vf90(uint64_t a2, uint64_t a3)
         } while (v13 < v20);
     }
     if (self->vt->vf26(self)   != 0) {
-        sub_14538b810(((struct s_14538b810_0 *)(self->vt->vf26(self))), 1);
+        sub_14538b810(self->vt->vf26(self), 1);
     }
     v22 = *(ptr_u *)&local_98[40];
-    VCALL(v22, 2)(v22, 8);
-    return;
+    return VCALL(v22, 2)(v22, 8);
 }

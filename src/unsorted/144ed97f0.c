@@ -58,11 +58,11 @@ void *sub_144ed9880(struct s_144ed9880_0 *a1)
     return (void *)a1;
 }
 
-uint128_t sub_144ed98a0(struct s_144ed98a0_0 *a1, struct s_144ed98a0_1 *a2)
+void sub_144ed98a0(struct s_144ed98a0_0 *a1, struct s_144ed98a0_1 *a2)
 {
     struct s_144ed98a0_32 *v1;
     struct s_144ed9a80_0 *v2;
-    uint128_t v3, v4, v9, v10;
+    uint128_t v3, v4, v9;
     uint16_t v5;
     uint64_t v6;
     void *v7;
@@ -92,9 +92,8 @@ uint128_t sub_144ed98a0(struct s_144ed98a0_0 *a1, struct s_144ed98a0_1 *a2)
     *(uint128_t *)(v6 + 16) = v3;
     *(uint128_t *)(v6 + 32) = v4;
     *(uint128_t *)(v6 + 48) = *(uint128_t *)((void *)a2 + 208);
-    v10 = *(uint128_t *)((void *)a2 + 224);
-    *(uint128_t *)(v6 + 64) = v10;
-    return v10;
+    *(uint128_t *)(v6 + 64) = *(uint128_t *)((void *)a2 + 224);
+    return;
 }
 
 void sub_144ed99d0(struct s_144ed9a80_0 *a1, struct s_144ed9ac0_1 *a2, void *a3, void *a4)

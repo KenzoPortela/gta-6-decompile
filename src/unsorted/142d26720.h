@@ -71,7 +71,7 @@ void *sub_142d267e0(uint64_t a1, void *a2);
 void *sub_142d26870(void *a1, void *a2);
 struct class_1463711e0 *sub_142d26c10(struct class_1463711e0 *a1, uint32_t a2);
 int8_t class_14636d420__vf1(uint64_t a1, uint32_t a2);
-void sub_142d26e30(void);
+struct class_146371040 *sub_142d26e30(void);
 void sub_142d26e80(uint64_t a1, struct class_146371040 *a2);
 
 #ifdef __cplusplus

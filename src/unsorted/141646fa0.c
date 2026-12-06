@@ -52,7 +52,7 @@ void sub_141647040(struct s_141647040_0 *a1, struct s_141647070_1 *a2)
 int8_t sub_141647070(struct s_141647070_0 *a1, struct s_141647070_1 *a2)
 {
     uint16_t v1;
-    void *v2, *v3, *v6, *v8;
+    void *v2, *v3, *v6, *v8, *v14;
     uint32_t v4, v5, v7, v9, v10, v11, v12, v13;
     uint16_t local_54;
     uint32_t local_50;
@@ -64,9 +64,9 @@ int8_t sub_141647070(struct s_141647070_0 *a1, struct s_141647070_1 *a2)
     }
     v2 = (void *)a1->f0x30_64;
     *(ptr_u *)&local_4c[4] = (void *)a1 + 48;
-    v3 = v2;
+    v3 = v2 + ((uint64_t)v1 << 3);
     do {
-        v4 = (uint32_t)sub_1451d0aa0(*(uint32_u *)(*(uint64_u *)a1->f0x10_64 + ((uint64_t)*(uint32_u *)v3 << 4) + 8));
+        v4 = (uint32_t)sub_1451d0aa0(*(uint32_u *)(*(uint64_u *)a1->f0x10_64 + ((uint64_t)*(uint32_u *)v2 << 4) + 8));
         v5 = *(uint32_u *)(a2->f0x90_64 + ((uint64_t)(v4 % a2->f0x98_32) << 2));
         if (v5 == -1) {
             sub_1423c8af0(*(uint64_u *)&local_4c[4]);
@@ -100,9 +100,10 @@ int8_t sub_141647070(struct s_141647070_0 *a1, struct s_141647070_1 *a2)
         sub_1423c8af0(*(uint64_u *)&local_4c[4]);
         return 0;
     continue_14164714b:
+        v14 = v2 + 4;
         sub_1451d0a60(local_4c, v13, v12);
-        sub_144fefc40(v3 + 4, *(uint32_u *)local_4c, (__clobbered_r8 & 0xffffffffffff0000) | 17);
-        v3 = v3 + 8;
-    } while ((uint64_t)v3 != (uint64_t)v2 + ((uint64_t)v1 << 3));
+        sub_144fefc40(v14, *(uint32_u *)local_4c, (__clobbered_r8 & 0xffffffffffff0000) | 17);
+        v2 = v2 + 8;
+    } while (v2 != v3);
     return 1;
 }

@@ -18,14 +18,14 @@ struct class_146559860 *class_146559860::ctor()
     v256_t v1;
 
     v1 = *(v256_t *)&g_1461790c0;
-    this->vt = ((struct class_146559860_vtbl *)((void *)&g_146559860));
+    this->vt = (void *)&g_146559860;
     this->f0x8_8 = 0;
     this->f0xc_64 = 0x3f80000042200000;
-    *(uint128_u *)(((char *)((void *)this)) + 20) = 0;
-    *(v256_u *)(((char *)((void *)this)) + 36) = v1;
-    *(uint64_u *)(((char *)((void *)this)) + 68) = 0xc00000003f800000;
-    *(uint64_u *)(((char *)((void *)this)) + 76) = 0x3f8000003f800000;
+    *(uint128_u *)((void *)this + 20) = 0;
+    *(v256_u *)((void *)this + 36) = v1;
+    *(uint64_u *)((void *)this + 68) = 0xc00000003f800000;
+    *(uint64_u *)((void *)this + 76) = 0x3f8000003f800000;
     this->f0x54_64 = 0x3e6b851f3e99999a;
-    sub_145a6ef30(((struct s_14001b020_1 *)(((char *)((void *)this)) + 92)));
+    sub_145a6ef30((void *)this + 92);
     return this;
 }

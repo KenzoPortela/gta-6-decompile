@@ -20,7 +20,7 @@ void *class_14668a250::vf11(void *a2, uint64_t a3)
     v3 = as_f32((uint32_t)v2) / (float)(int32_t)this->f0x18_32;
     v4 = insert128(v2, as_u32(v3 - f32_round_trunc(v3)), 0, 32);
     local_38 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v4, 0x3f800000, 0, 4, 2, 3), 0x3f800000, 0, 1, 4, 3), v4, 0, 1, 2, 4);
-    sub_140ad3510(((struct s_14001b8c0_0 *)(&local_38)));
+    sub_140ad3510(&local_38);
     *(uint32_u *)a2 = pshufb(v_ftosi_rtz32x4(v_fmin_x86_32x4(v_fmax_x86_32x4(v_fmuladd32x4(u128(0x437f0000437f0000, 0x437f0000437f0000), v_shuffle32x4(local_38, 0x3f800000, 0, 1, 2, 4), u128(0x3f0000003f000000, 0x3f0000003f000000)), 0), u128(0x437f0000437f0000, 0x437f0000437f0000))), 0xc080400);
     return a2;
 }

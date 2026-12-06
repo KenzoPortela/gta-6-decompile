@@ -15,7 +15,7 @@ uint64_t sub_141a1cda0(struct s_141a1cda0_0 *a1, uint32_t a2, uint32_t a3, void 
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    uint64_t v1, v2, v3, v5, v6;
+    uint64_t v1, v2, v3, v5, v6, v8, v9;
     uint16_t v4;
     int64_t v7;
     uint64_t local_38;
@@ -42,16 +42,18 @@ uint64_t sub_141a1cda0(struct s_141a1cda0_0 *a1, uint32_t a2, uint32_t a3, void 
         v6 = 0;
         v7 = 0;
     } else {
+        v8 = (uint32_t)v4 << 4;
         __chkstk();
-        v5 = (uint64_t)&local_38 - ((uint32_t)v4 << 4);
+        v5 = (uint64_t)&local_38 - v8;
         v6 = v5;
         v7 = v4;
     }
+    v9 = v5 - 32;
     sub_1452a5da0(a1, v6, *(uint16_u *)(v3 + 6), v7);
     *(uint64_u *)(v5 - 16) = v2;
     *(uint64_u *)(v5 - 48) = v6;
     *(uint8_t *)(v5 - 40) = 0;
     *(uint8_t *)(v5 - 24) = 1;
-    *(uint8_t *)(v5 - 32) = 1;
+    *(uint8_t *)v9 = 1;
     return sub_141085f30(a1, a2, a3, a4, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), __unset(stack_48));
 }

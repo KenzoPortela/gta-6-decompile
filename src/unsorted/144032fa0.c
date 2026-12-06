@@ -5,17 +5,20 @@
 #include "unsorted/14402cc00.h"
 #include "unsorted/144033040.h"
 
-void class_14658dff0__vf1(uint64_t a1, void *a2)
+int8_t class_14658dff0__vf1(uint64_t a1, void *a2)
 {
-    uint32_t v1;
+    uint64_t v1, v3;
+    uint32_t v2;
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_144033040(&local_14);
-    v1 = *(uint32_u *)a2;
-    if (local_14 != v1) {
-        local_18 = v1;
-        class_14658df30__vf1((struct class_14658df30 *)__noarg, &local_18);
+    sub_144033040(&local_14,   &v1);
+    v2 = *(uint32_u *)a2;
+    if (local_14 == v2) {
+        v3 = (v1 & 0xffffffffffffff00) | 1;
+    } else {
+        local_18 = v2;
+        v3 = class_14658df30__vf1((struct class_14658df30 *)__noarg, &local_18);
     }
-    return;
+    return v3;
 }

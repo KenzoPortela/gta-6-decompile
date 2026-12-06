@@ -78,11 +78,11 @@ extern v256_t g_14753eca0;
 extern uint64_t g_14753ecc0;
 extern uint64_t g_14765b168;
 
-uint128_t sub_1423df890(void);
+void sub_1423df890(void);
 void *sub_1423df8c0(uint32_t a1);
 int8_t sub_1423df8e0(uint32_t a1, uint32_t a2);
 int8_t sub_1423df950(struct s_1423df950_0 *a1);
-int32_t sub_1423dfcf0(void);
+void sub_1423dfcf0(void);
 
 #ifdef __cplusplus
 }

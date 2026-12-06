@@ -19,7 +19,7 @@
 #include "unsorted/145bea400.h"
 #include "unsorted/145db1390.h"
 
-void sub_143d97fe0(void)
+uint64_t sub_143d97fe0(void)
 {
     uint64_t v1, v4;
     uint32_t v2, v3;
@@ -52,13 +52,13 @@ void sub_143d97fe0(void)
     if ((*(uint64_u *)&g_14983d6e8 | *(uint64_u *)&g_14983d6d8) == 0) {
         v3 = *(uint32_u *)&g_14983d6d0;
     } else {
-        v3 = (uint32_t)((fn_t)*(uint64_u *)&g_14983d6f0)(&g_14983d6d8);
+        v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_14983d6f0))(&g_14983d6d8);
     }
     *(uint32_u *)&g_14983d6f8 = (uint32_t)sub_141849450(v3 + v2, 0);
     atexit(sub_143d981d0);
     v4 = 0;
     do {
-        sub_143d981e0(((struct s_143d981e0_0 *)(((char *)((void *)&g_14983e708)) + v4)));
+        sub_143d981e0((void *)&g_14983e708 + v4);
         v4 = v4 + 48;
     } while (v4 != 0x6000);
     *(uint32_u *)&g_149844708 = 0;
@@ -69,5 +69,5 @@ void sub_143d97fe0(void)
     *(uint64_u *)&g_149844728 = 0xffffffff00000000;
     *(uint32_u *)&g_149844738 = 0;
     *(uint32_u *)&g_149844744 = 1000;
-    return;
+    return 0xffffffff00000000;
 }

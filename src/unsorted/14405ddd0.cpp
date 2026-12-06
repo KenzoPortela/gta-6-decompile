@@ -6,28 +6,28 @@
 #include "unsorted/1411a1c30.h"
 #include "unsorted/14405ded0.h"
 
-void class_1465a1900::vf2(uint64_t a2, uint64_t a3)
+int8_t class_1465a1900::vf2(uint64_t a2, uint64_t a3)
 {
-    struct s_14405ddd0_32 *v1;
-    struct s_14405ddd0_33 *v2;
-    uint32_t v3;
-    void *v4;
+    uint64_t v1;
+    struct s_14405ddd0_32 *v2;
+    struct s_14405ddd0_33 *v3;
+    uint32_t v4;
+    void *v5;
 
-    if ((uint8_t)this->vf4() == 0) {
-        v1 = (struct s_14405ddd0_32 *)this->f0x30_64;
-        v2 = (struct s_14405ddd0_33 *)this->f0x38_64;
-        v3 = this->f0x40_32 + 1;
-        for (;;) {
-            this->f0x40_32 = v3;
-            if ((uint8_t)this->vf4() != 0) break;
-            v4 = *(ptr_u *)(v2->f0x0_64 + 8);
-            if ((uint8_t)sub_144060300(v1->f0x8_64, *(uint8_t *)(((char *)(v4)) + 28), (a3 & 0xffffffffffffff00) | *(uint8_t *)(((char *)(v4)) + 29), v2->f0x8_64, v3) != 0) {
-                v3 = v3 + 1;
-                a3 = __clobbered_r8;
-            } else {
-                break;
-            }
-        }
+    v1 = this->vf4();
+    if ((uint8_t)v1 == 0) {
+        v2 = (struct s_14405ddd0_32 *)this->f0x30_64;
+        v3 = (struct s_14405ddd0_33 *)this->f0x38_64;
+        v4 = this->f0x40_32 + 1;
+        do {
+            this->f0x40_32 = v4;
+            v1 = this->vf4();
+            if ((uint8_t)v1 != 0) break;
+            v5 = *(ptr_u *)(v3->f0x0_64 + 8);
+            v1 = sub_144060300(v2->f0x8_64, *(uint8_t *)(v5 + 28), (a3 & 0xffffffffffffff00) | *(uint8_t *)(v5 + 29), v3->f0x8_64, v4);
+            v4 = v4 + 1;
+            a3 = __clobbered_r8;
+        } while ((uint8_t)v1 != 0);
     }
-    return;
+    return v1;
 }

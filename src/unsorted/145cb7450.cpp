@@ -16,8 +16,8 @@ struct class_146203ac0 *class_146203ac0::ctor(void *a2, uint32_t a3, uint32_t a4
     v3 = a7;
     v4 = (void *)a8;
     ((struct class_1463973c0 *)((struct class_1463973c0 *)this))->ctor();
-    this->vt = ((struct class_146203ac0_vtbl *)((void *)&g_146203ac0));
-    *(uint128_u *)(((char *)((void *)this)) + 64) = *(uint128_u *)a2;
+    this->vt = (void *)&g_146203ac0;
+    *(uint128_u *)((void *)this + 64) = *(uint128_u *)a2;
     this->f0x50_32 = 0;
     this->f0x54_32 = a3;
     this->f0x58_32 = a4;
@@ -25,8 +25,8 @@ struct class_146203ac0 *class_146203ac0::ctor(void *a2, uint32_t a3, uint32_t a4
     this->f0x68_32 = v2;
     this->f0x6c_32 = 0;
     this->f0xa8_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 152) = 0;
+    *(uint128_u *)((void *)this + 152) = 0;
     this->f0xac_32 = v3;
-    *(uint128_u *)(((char *)((void *)this)) + 176) = *(uint128_u *)v4;
+    *(uint128_u *)((void *)this + 176) = *(uint128_u *)v4;
     return this;
 }

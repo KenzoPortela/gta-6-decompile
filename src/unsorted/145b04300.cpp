@@ -10,10 +10,10 @@ void sub_145b04300(void)
     struct class_14639a6d8 *v1;
 
     if (*(uint64_u *)&g_14a922be0 == 0) {
-        v1 = (struct class_14639a6d8 *)sub_144d9c160(32);
+        v1 = (struct class_14639a6d8 *)sub_144d9c160(32, 8);
         if (v1 != NULL) {
             ((struct class_14639a6d8 *)(v1))->ctor();
-            v1->vt = ((struct class_14639a6d8_vtbl *)((void *)&g_14639a6d8));
+            v1->vt = (void *)&g_14639a6d8;
         }
         *(ptr_u *)&g_14a922be0 = v1;
     }
@@ -22,9 +22,9 @@ void sub_145b04300(void)
 
 struct class_14639a6d8 *class_14639a6d8::ctor()
 {
-    this->vt = ((struct class_14639a6d8_vtbl *)((void *)&g_14639a6d8));
+    this->vt = (void *)&g_14639a6d8;
     this->f0x1f_8 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    *(uint128_u *)((void *)this + 8) = 0;
     this->f0x18_32 = 0;
     return this;
 }

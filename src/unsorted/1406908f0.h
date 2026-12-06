@@ -17,7 +17,7 @@ _Static_assert(sizeof(struct class_14667aa60_vtbl) == 104, "");
     uint8_t _pad_0xc[4];
 struct class_14633de10 { union { struct class_14633de10_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14633de10 
 #ifdef __cplusplus
-void vf3(); void vf4(struct s_1406947a0_33 *a2);
+struct class_14633de10 * vf3(); uint64_t vf4(struct s_1406947a0_33 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14633de10) == 16, "");
@@ -59,7 +59,7 @@ extern const uint8_t g_14667aa60[];
 extern uint8_t g_147c17eb8[];
 extern uint8_t g_149e4eac8[];
 
-void sub_140690900(struct s_144ffe2e0_0 *a1, struct class_14633de10 *a2);
+uint64_t sub_140690900(struct s_144ffe2e0_0 *a1, struct class_14633de10 *a2);
 struct s_1406909c0_0 *sub_1406909c0(struct s_1406909c0_0 *a1);
 void sub_140690a10(struct class_14633bd80 *a1);
 

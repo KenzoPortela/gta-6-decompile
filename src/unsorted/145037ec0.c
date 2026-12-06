@@ -66,7 +66,7 @@ void sub_145037f70(struct s_145037f70_0 *a1, uint64_t a2)
     uint64_t v2, v7;
     uint32_t v3, v4;
     struct s_145037f70_33 *v5;
-    bool v6;
+    bool v6, v25;
     struct s_145037f70_35 *v8;
     struct s_145037f70_36 *v9;
     struct s_145037f70_37 *v10;
@@ -132,7 +132,7 @@ void sub_145037f70(struct s_145037f70_0 *a1, uint64_t a2)
     v17 = (void *)a1 + 112;
     local_88 = *(uint128_t *)v17;
     sub_144dc3790(&local_88, local_68);
-    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_68, 0,   &v18);
+    sub_144e75ec0(local_68, 0,   &v18);
     v19 = v10->f0xc_f32;
     if (as_f32((uint32_t)v18) > v19 * v19) {
         return;
@@ -158,7 +158,8 @@ void sub_145037f70(struct s_145037f70_0 *a1, uint64_t a2)
         }
     }
     v24 = as_f32((uint32_t)v_shuffle64x2(v20, v20, 1, 2));
-    if (v24 == -1000000.0f) {
+    v25 = f32_unordered(v24, -1000000.0f);
+    if (!f32_lessgreater(v24, -1000000.0f) && !v25) {
         local_98 = *(uint128_t *)v17;
         sub_144dc3790(&local_98, &local_a8);
         v20 = local_a8;

@@ -17,7 +17,7 @@ void sub_143ce3f70(uint64_t a1, void *a2, void *a3)
     return;
 }
 
-void sub_143ce3fb0(struct s_143ce3fb0_0 *a1)
+void *sub_143ce3fb0(struct s_143ce3fb0_0 *a1)
 {
     void *v1, *v8;
     uint64_t v2, v3, v4, v5;
@@ -47,5 +47,5 @@ void sub_143ce3fb0(struct s_143ce3fb0_0 *a1)
     v8 = (void *)a1->f0x8_64;
     *(v256_u *)(v8 + 16) = *(v256_u *)&local_78[16];
     *(v256_u *)v8 = v7;
-    return;
+    return v8;
 }

@@ -94,11 +94,12 @@ int8_t sub_1407ebc40(void)
 
 void sub_1407ebcb0(void)
 {
-    int32_t v1, v2, v5, v6, v9, v10;
-    uint64_t v3, v7, v11;
-    struct s_1453e4340_0 *v4;
-    struct s_1453e4340_0 *v8;
+    int32_t v1, v2, v7, v8, v13, v14;
+    uint32_t v3, v9, v16;
+    uint64_t v4, v5, v10, v11, v15, v17;
+    struct s_1453e4340_0 *v6;
     struct s_1453e4340_0 *v12;
+    struct s_1453e4340_0 *v18;
     uint32_t local_28;
     uint32_t local_24;
 
@@ -108,42 +109,48 @@ void sub_1407ebcb0(void)
     v1 = local_24;
     v2 = local_28;
     if (v2 > v1) {
-        v3 = 0;
+        v3 = v2 - v1;
+        v4 = ((int64_t)v1 << 3) + 5535281424;
+        v5 = 0;
         do {
-            v4 = *(ptr_u *)(((int64_t)v1 << 3) + 5535281424 + (v3 << 3));
-            if (v4 != NULL) {
-                sub_1453e4340(v4);
+            v6 = *(ptr_u *)(v4 + (v5 << 3));
+            if (v6 != NULL) {
+                sub_1453e4340(v6);
             }
-            v3 = v3 + 1;
-        } while ((uint32_t)(v2 - v1) != (uint32_t)v3);
+            v5 = v5 + 1;
+        } while (v3 != (uint32_t)v5);
     }
     sub_144fc44c0(&local_24, &local_28, 4);
-    v5 = local_24;
-    v6 = local_28;
-    if (v6 > v5) {
-        v7 = 0;
+    v7 = local_24;
+    v8 = local_28;
+    if (v8 > v7) {
+        v9 = v8 - v7;
+        v10 = ((int64_t)v7 << 3) + 5535281520;
+        v11 = 0;
         do {
-            v8 = *(ptr_u *)(((int64_t)v5 << 3) + 5535281520 + (v7 << 3));
-            if (v8 != NULL) {
-                sub_1453e4340(v8);
+            v12 = *(ptr_u *)(v10 + (v11 << 3));
+            if (v12 != NULL) {
+                sub_1453e4340(v12);
             }
-            v7 = v7 + 1;
-        } while ((uint32_t)(v6 - v5) != (uint32_t)v7);
+            v11 = v11 + 1;
+        } while (v9 != (uint32_t)v11);
     }
     sub_144fc44c0(&local_24, &local_28, 2);
-    v9 = local_24;
-    v10 = local_28;
-    if (v10 <= v9) {
+    v13 = local_24;
+    v14 = local_28;
+    if (v14 <= v13) {
         return;
     }
-    v11 = 0;
+    v15 = ((int64_t)v13 << 3) + 5535281552;
+    v16 = v14 - v13;
+    v17 = 0;
     do {
-        v12 = *(ptr_u *)(((int64_t)v9 << 3) + 5535281552 + (v11 << 3));
-        if (v12 != NULL) {
-            sub_1453e4340(v12);
+        v18 = *(ptr_u *)(v15 + (v17 << 3));
+        if (v18 != NULL) {
+            sub_1453e4340(v18);
         }
-        v11 = v11 + 1;
-    } while ((uint32_t)(v10 - v9) != (uint32_t)v11);
+        v17 = v17 + 1;
+    } while (v16 != (uint32_t)v17);
     return;
 }
 

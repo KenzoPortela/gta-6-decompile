@@ -32,7 +32,7 @@ int32_t sub_1450e05b0(struct s_1450e05b0_0 *a1)
             v5 = sub_1450e05b0(v2);
         }
     } else {
-        v5 = class_1464801c0__vf37((struct class_1464801c0 *)v2);
+        v5 = class_1464801c0__vf37((struct class_1464801c0 *)v2, 48);
     }
     if ((uint8_t)v5 != 0) {
         return v1;

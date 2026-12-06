@@ -48,7 +48,7 @@ struct s_141a1f610_0;
 struct s_141a1f610_1;
 struct s_140817c70_0;
 
-float sub_141a1f610(struct s_141a1f610_0 *a1, struct s_141a1f610_1 *a2);
+void sub_141a1f610(struct s_141a1f610_0 *a1, struct s_141a1f610_1 *a2);
 void sub_141a1f700(struct s_141a1f700_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

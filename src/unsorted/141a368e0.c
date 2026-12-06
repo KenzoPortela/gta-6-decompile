@@ -23,7 +23,7 @@
 #include "unsorted/145cd7d10.h"
 #include "unsorted/145cd7d30.h"
 
-void sub_141a368e0(void)
+uint64_t sub_141a368e0(void)
 {
     uint64_t v1, v2, v3;
 
@@ -97,5 +97,5 @@ void sub_141a368e0(void)
     atexit(sub_14293fe50);
     *(ptr_u *)&g_147bb7e00 = (void *)&g_146302d30;
     *(uint32_u *)&g_147bb7e08 = 0;
-    return;
+    return (uint64_t)&g_146302d30;
 }

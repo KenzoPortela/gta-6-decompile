@@ -3,8 +3,8 @@
 #include "unsorted/144863fe0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140007210.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/14003c8e0.h"
-#include "unsorted/14006bd80.h"
 #include "unsorted/140d2f620.h"
 #include "unsorted/141472500.h"
 #include "unsorted/141dca0c0.h"
@@ -49,15 +49,15 @@ void sub_144864030(struct s_144864030_0 *a1, struct s_144864030_1 *a2)
     return;
 }
 
-void sub_1448640a0(struct s_1448640a0_0 *a1)
+struct s_1448640a0_16 *sub_1448640a0(struct s_1448640a0_0 *a1)
 {
-    struct s_1448640a0_32 *v1;
+    struct s_1448640a0_16 *v1;
 
-    v1 = (struct s_1448640a0_32 *)a1->f0x8_64;
+    v1 = (struct s_1448640a0_16 *)a1->f0x8_64;
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_14242ca40(v1->f0x3c_32); return;
+    return sub_14242ca40(v1->f0x3c_32);
 }
 
 void sub_1448640c0(struct s_1448640c0_0 *a1, void *a2)
@@ -128,15 +128,15 @@ void sub_144864120(struct s_144864120_0 *a1, uint64_t a2)
     }
 }
 
-void sub_1448641b0(struct s_1448641b0_0 *a1)
+struct s_1448641b0_16 *sub_1448641b0(struct s_1448641b0_0 *a1)
 {
-    struct s_1448641b0_32 *v1;
+    struct s_1448641b0_16 *v1;
 
-    v1 = (struct s_1448641b0_32 *)a1->f0x8_64;
+    v1 = (struct s_1448641b0_16 *)a1->f0x8_64;
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_14242a280(v1->f0x3c_32); return;
+    return sub_14242a280(v1->f0x3c_32);
 }
 
 void sub_1448641d0(uint64_t a1, uint32_t a2, uint32_t a3)

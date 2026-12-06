@@ -45,7 +45,7 @@ struct class_146387240 { union { struct class_146387240_vtbl *vt; uint64_t f0x0_
 struct class_146387240 * ctor(struct class_14638b460 *a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146387240) == 1040, "");
+_Static_assert(sizeof(struct class_146387240) == 1640, "");
 #define FD_FIELDS_class_14638b460 \
     union { \
         struct __attribute__((packed)) { \
@@ -104,7 +104,7 @@ extern const uint8_t g_14638ca50[];
 extern uint64_t g_146a3f268;
 extern uint64_t g_147c82058;
 
-void sub_142e59c20(void);
+struct class_14638b460 *sub_142e59c20(void);
 void sub_142e59c50(uint64_t a1, struct class_14638b460 *a2);
 struct class_14659e650 *class_14638b460__vf8(void);
 

@@ -23,7 +23,7 @@ int32_t sub_1450c9620(struct s_1450c9620_0 *a1)
         if (*(uint8_t *)&g_149aa53b8 != 1) {
             v3 = v1;
         } else {
-            v3 = ((int8_t (*)(FD_ANYARGS))sub_14501aca0)(a1->f0x8_32, v2,   &v4);
+            v3 = sub_14501aca0(a1->f0x8_32, v2,   &v4);
             a1->f0x0_32 = v4;
         }
     } else {

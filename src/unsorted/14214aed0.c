@@ -3,10 +3,10 @@
 #include "unsorted/14214aed0.h"
 #include "unsorted/1411a7b70.h"
 
-void sub_14214aed0(void *a1, struct s_14214aed0_1 *a2)
+int8_t sub_14214aed0(void *a1, struct s_14214aed0_1 *a2)
 {
     struct s_1411a7bb0_0 *v1;
 
     v1 = (struct s_1411a7bb0_0 *)a2->f0x40_64;
-    sub_1411a7bb0(v1, *(uint8_t *)a1); return;
+    return sub_1411a7bb0(v1, *(uint8_t *)a1);
 }

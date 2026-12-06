@@ -10,13 +10,13 @@
 #include "unsorted/145245390.h"
 #include "unsorted/1452453e0.h"
 
-float sub_142004280(struct s_142004280_0 *a1, struct s_142004280_1 *a2, struct s_142004280_2 *a3)
+void sub_142004280(struct s_142004280_0 *a1, struct s_142004280_1 *a2, struct s_142004280_2 *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v34, v35, v36, v37, v38, v39, v40, v41,
         v42, v43, v44, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58;
     uint32_t v32, v33;
-    float v45, v46, v59;
+    float v45, v46;
     uint128_t local_288;
     uint128_t local_278;
     uint128_t local_268;
@@ -74,9 +74,9 @@ float sub_142004280(struct s_142004280_0 *a1, struct s_142004280_1 *a2, struct s
     v38 = v_shuffle32x4(v36, v36, 1, 0, 7, 7);
     v39 = v_fadd32x4(v37, v38);
     v40 = v_fadd32x4(v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v38, v37), v39, 0, 4, 1, 5), v_shuffle32x4(v35, v39, 2, 1, 5, 7), 2, 1, 4, 6), *(uint128_u *)a2);
-    ((void (*)(FD_ANYARGS))sub_145245350)(__noarg, v33, v32,   &v41);
+    sub_145245350(__noarg, v33, v32,   &v41);
     sub_1451580f0(&local_1a8, a2, 0.0f, v41);
-    ((void (*)(FD_ANYARGS))sub_145245350)(&local_1a8, v32, v33,   &v42);
+    sub_145245350(&local_1a8, v32, v33,   &v42);
     v43 = local_1a8;
     v44 = v_fmul32x4(v43, v43);
     v45 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v44, v44, 0, 2, 4, 6), v_shuffle32x4(v44, v44, 1, 3, 5, 7)));
@@ -109,7 +109,6 @@ float sub_142004280(struct s_142004280_0 *a1, struct s_142004280_1 *a2, struct s
     v57 = v_fadd32x4(v_shuffle32x4(v56, v56, 0, 2, 4, 6), v_shuffle32x4(v56, v56, 1, 3, 5, 7));
     v58 = rsqrtps(v57);
     *(uint128_t *)a3 = v_shuffle32x4(v_fmuladd32x4(v54, *(uint128_u *)local_1d8, v47), v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v57) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v58, v58), v57), u128(0x3f0000003f000000, 0x3f0000003f000000)), v58, v58), v57), 0, 1, 2, 7);
-    v59 = 1.0f - as_f32((uint32_t)v54);
-    a3->f0x20_f32 = v59;
-    return v59;
+    a3->f0x20_f32 = 1.0f - as_f32((uint32_t)v54);
+    return;
 }

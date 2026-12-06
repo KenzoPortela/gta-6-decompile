@@ -4,7 +4,7 @@
 #include "unsorted/140052c00.h"
 #include "unsorted/1450b59f0.h"
 
-int8_t sub_143743290(struct s_143743290_0 *a1, uint8_t a2)
+void sub_143743290(struct s_143743290_0 *a1, uint8_t a2)
 {
     uint32_t v1, v2;
 
@@ -12,7 +12,7 @@ int8_t sub_143743290(struct s_143743290_0 *a1, uint8_t a2)
     v2 = a2;
     if (v1 >> 16 != v2) {
         a1->f0x30_32 = (v2 << 16) | (uint16_t)v1;
-        return sub_1450b6bd0(a1);
+        sub_1450b6bd0(a1, (uint8_t)v1); return;
     }
-    return a2;
+    return;
 }

@@ -4,7 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/1440907b0.h"
-#define s_144094270_32 s_140108a20_32
 
 #define FD_SLOTS_class_1465a3980 FD_SLOTS_class_1465a3800
 struct class_1465a3980_vtbl { FD_SLOTS_class_1465a3980 } __attribute__((packed));
@@ -31,7 +30,7 @@ struct class_1465a3980;
 
 extern const uint8_t g_1465a3980[];
 
-void sub_1440941c0(void);
+struct class_1465a3980 *sub_1440941c0(void);
 void sub_144094220(uint64_t a1, struct class_1465a3980 *a2);
 
 #ifdef __cplusplus

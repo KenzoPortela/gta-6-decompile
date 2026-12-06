@@ -6,20 +6,20 @@
 
 void sub_1420bb740(struct s_1420bb740_0 *a1)
 {
-    void *v1, *v3, *v4, *v6, *v7, *v9, *v11, *v13, *v14, *v16, *v17, *v19;
+    void *v1, *v4, *v6, *v7, *v9, *v11, *v14, *v16, *v17, *v19;
     uint32_t v2, v12;
-    uint64_t v5, v8, v10, v15, v18, v20;
+    uint64_t v3, v5, v8, v10, v13, v15, v18, v20;
 
     v1 = (void *)a1->f0x18_64;
     v2 = a1->f0x10_32;
     if (v2 != 0) {
-        v3 = v1 + 48;
-        v4 = v1;
+        v3 = (uint64_t)v2 * 656 + (uint64_t)v1;
+        v4 = v1 + 48;
         do {
             v5 = 0;
-            v6 = v3;
+            v6 = v4;
             do {
-                v7 = v4 + v5;
+                v7 = v1 + v5;
                 if (sub_overflow_s8(0, *(uint8_t *)v7)) goto continue_b8;
                 *(uint8_t *)v7 = 128;
                 *(uint32_u *)(v6 - 4) = 0;
@@ -41,9 +41,9 @@ void sub_1420bb740(struct s_1420bb740_0 *a1)
                 v5 = v5 + 1;
                 v6 = v6 + 40;
             } while (v5 != 16);
+            v1 = v1 + 656;
             v4 = v4 + 656;
-            v3 = v3 + 656;
-        } while ((uint64_t)v4 != (uint64_t)v2 * 656 + (uint64_t)v1);
+        } while ((uint64_t)v1 != v3);
         v1 = (void *)a1->f0x18_64;
     }
     a1->f0x14_32 = 0;
@@ -55,13 +55,13 @@ void sub_1420bb740(struct s_1420bb740_0 *a1)
     v11 = (void *)a1->f0x8_64;
     v12 = a1->f0x0_32;
     if (v12 != 0) {
-        v13 = v11 + 48;
-        v14 = v11;
+        v13 = (uint64_t)v12 * 656 + (uint64_t)v11;
+        v14 = v11 + 48;
         do {
             v15 = 0;
-            v16 = v13;
+            v16 = v14;
             do {
-                v17 = v14 + v15;
+                v17 = v11 + v15;
                 if (sub_overflow_s8(0, *(uint8_t *)v17)) goto continue_b19;
                 *(uint8_t *)v17 = 128;
                 *(uint32_u *)(v16 - 4) = 0;
@@ -83,9 +83,9 @@ void sub_1420bb740(struct s_1420bb740_0 *a1)
                 v15 = v15 + 1;
                 v16 = v16 + 40;
             } while (v15 != 16);
+            v11 = v11 + 656;
             v14 = v14 + 656;
-            v13 = v13 + 656;
-        } while ((uint64_t)v14 != (uint64_t)v12 * 656 + (uint64_t)v11);
+        } while ((uint64_t)v11 != v13);
         v11 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;

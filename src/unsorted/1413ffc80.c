@@ -33,7 +33,7 @@ int32_t sub_1413ffc80(struct s_1413ffc80_0 *a1, struct s_1413ffc80_1 *a2, uint32
             v2 = (uint8_t)sub_142d01cd0(v3, a1->f0x0_64, a1->f0x8_64, a3) != 0 ? (uint32_t)0 : 34;
             return v2;
         }
-        ((void (*)(FD_ANYARGS))sub_140a903e0)(v4->f0x60_64, a2, 0, 1,   &v5);
+        sub_140a903e0(v4->f0x60_64, a2, 0, 1,   &v5);
         v6 = (uint32_t)sub_141a2eee0((v4->f0x294_8 & 4) >> 2, v5);
         if (v6 == 0 || (v7 = a1->f0x10_32, ((v7 != -1) & (v6 < v7)) != 0) || v6 > a1->f0x14_32) {
             return 33;

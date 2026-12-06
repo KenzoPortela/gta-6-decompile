@@ -19,7 +19,7 @@ void sub_1449130c0(struct s_1449130c0_0 *a1, struct s_1449130c0_1 *a2, uint32_t 
         if (v2 == NULL) {
             v3 = v1->f0x128_32;
         } else {
-            v3 = (uint32_t)VCALL(v2, 1)(v2);
+            v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2);
         }
         v4 = *(uint128_t *)((void *)v1 + 256);
         local_28 = v_fmuladd32x4(v_shuffle32x4((uint128_t)v3, (uint128_t)v3, 0, 0, 0, 0), v_fsub32x4(*(uint128_t *)((void *)v1 + 272), v4), v4);

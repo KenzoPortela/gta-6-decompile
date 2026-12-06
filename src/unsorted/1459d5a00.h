@@ -73,9 +73,9 @@ extern uint64_t g_149fe5f90;
 extern uint64_t g_149fe5fe0;
 extern uint64_t g_149fe6048;
 
-void sub_1459d5a00(void);
+void *sub_1459d5a00(void);
 void sub_1459d5eb0(void);
-void sub_1459d5ed0(struct s_1459d5ed0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12);
+void *sub_1459d5ed0(struct s_1459d5ed0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12);
 void sub_1459d6020(struct s_1459d6020_0 *a1, struct s_1459d6020_1 *a2);
 void sub_1459d61a0(void);
 void sub_1459d6410(void);

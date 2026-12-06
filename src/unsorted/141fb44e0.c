@@ -6,12 +6,12 @@
 #include "unsorted/141fb4330.h"
 #include "unsorted/144d9dcb0.h"
 
-float sub_141fb44e0(struct s_141fb44e0_0 *a1, struct s_141fb44e0_1 *a2, uint64_t a3, int32_t a4, uint32_t a5)
+void sub_141fb44e0(struct s_141fb44e0_0 *a1, struct s_141fb44e0_1 *a2, uint64_t a3, int32_t a4, uint32_t a5)
 {
     int32_t v1;
     uint16_t v2;
     uint64_t v3, v4;
-    float v5, v6, v7;
+    float v5, v6;
 
     v1 = a5;
     v2 = *(uint16_u *)&g_147b94532;
@@ -29,8 +29,7 @@ float sub_141fb44e0(struct s_141fb44e0_0 *a1, struct s_141fb44e0_1 *a2, uint64_t
     v6 = (float)a4;
     a2->f0x10_f32 = v6;
     a2->f0x14_f32 = v5;
-    v7 = 1.0f / v5;
     a2->f0x18_f32 = 1.0f / v6;
-    a2->f0x1c_f32 = v7;
-    return v7;
+    a2->f0x1c_f32 = 1.0f / v5;
+    return;
 }

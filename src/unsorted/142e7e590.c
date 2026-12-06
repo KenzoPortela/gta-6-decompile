@@ -9,7 +9,7 @@
 #include "unsorted/1459fba10.h"
 #include "unsorted/145d15e10.h"
 
-void sub_142e7e590(struct s_142e7e590_0 *a1, uint32_t a2)
+uint64_t sub_142e7e590(struct s_142e7e590_0 *a1, uint32_t a2)
 {
     struct s_142e7e590_32 *v1;
     struct s_142e7e590_33 *v2, *v4;
@@ -34,9 +34,8 @@ void sub_142e7e590(struct s_142e7e590_0 *a1, uint32_t a2)
         v6 = v1->f0x50_64;
         for (;;) {
             v4->f0x0_16 = (uint16_t)(v6 >> 32);
-            v7 = v1->f0x50_64;
+            v7 = atomic_cas64((uint64_t)&v1->f0x50_64, v6, (uint32_t)(v6 + 1) | (((v6 & 0xffff000000000000) | v5) + 0x1000000000000));
             v8 = v6 == v7;
-            v1->f0x50_64 = v8 ? (uint32_t)(v6 + 1) | (((v6 & 0xffff000000000000) | v5) + 0x1000000000000) : v7;
             if (v6 != v7) {
                 v6 = v8 ? v6 : v7;
             } else {
@@ -73,24 +72,24 @@ void sub_142e7e590(struct s_142e7e590_0 *a1, uint32_t a2)
     v16 = (uint64_t)(v10 & 0xfffffff) * 272;
     v17 = (uint64_t)((uint32_t)v12 >> 4) * 272 + (uint8_t)((uint32_t)v12 << 4);
     if (v17 == v16) {
-        sub_144d9dab0(v9); return;
+        return sub_144d9dab0(v9);
     }
     v18 = *(ptr_u *)(v11 + (v17 + 16) + 8);
     ((fn_t)v18->f0x2b8_64)(((uint64_t)v18 + 375) & 0xfffffffffffffff0, a2, v18, v16);
     if ((uint32_t)v12 == v14) {
         sub_1459fba10((void *)v1 + 1408, v14);
-        sub_144d9dab0(v9); return;
+        return sub_144d9dab0(v9);
     }
     v19 = v12;
     do {
         if (!sub_overflow_s8(0, *(uint8_t *)(v11 + (uint64_t)(v19 >> 4) * 272 + (v19 & 0xf)))) {
             v14 = v19;
             sub_1459fba10((void *)v1 + 1408, v14);
-            sub_144d9dab0(v9); return;
+            return sub_144d9dab0(v9);
         }
         v20 = v19 + 1;
         v19 = v20;
     } while (v14 != v19);
     sub_1459fba10((void *)v1 + 1408, v14);
-    sub_144d9dab0(v9); return;
+    return sub_144d9dab0(v9);
 }

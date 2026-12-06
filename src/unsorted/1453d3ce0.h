@@ -8,20 +8,20 @@ extern "C" {
 #define s_1453d3ce0_42 s_1407c6060_32
 #define s_1453d3ce0_46 s_1407c6060_32
 #define s_1453d3ce0_48 s_1407c6060_32
-#define s_1453d3ce0_32 s_1407c6060_34
 #define s_1453d3ce0_33 s_1407c6060_34
-#define s_1453d3ce0_34 s_1407c6060_36
 #define s_1453d3ce0_40 s_1407c6060_36
-#define s_1453d3ce0_37 s_1407c6060_37
 #define s_1453d3ce0_41 s_1407c6060_37
 #define s_1453d3ce0_36 s_1407c62f0_0
 #define s_1453d3ce0_39 s_1407c62f0_32
 #define s_1453d3ce0_0 s_14082fee0_0
+#define s_1453d3ce0_32 s_14082fee0_32
+#define s_1453d3ce0_34 s_14082fee0_33
+#define s_1453d3ce0_37 s_14082fee0_34
 #define s_1453d3ce0_35 s_140014c20_0
 #define s_1453d3ce0_45 s_14005bce0_43
 #define s_1453d3ce0_47 s_140007210_32
 #define s_1453d3ce0_49 s_1407c6060_39
-#define s_1453d3ce0_50 s_140003ab0_36
+#define s_1453d3ce0_50 s_140001140_32
 #define s_1453d3ce0_51 s_1407c6060_39
 #define s_1453d3ce0_52 s_1407c6060_39
 

@@ -16,7 +16,7 @@ struct s_145ab3db0_0 *sub_145ab3db0(struct s_145ab3db0_0 *a1)
     return a1;
 }
 
-uint128_t sub_145ab3de0(void)
+void sub_145ab3de0(void)
 {
     *(uint64_u *)&g_149e47710 = 0;
     *(v256_u *)&g_149e476f0 = v256(0, 0, 0, 0);
@@ -24,5 +24,5 @@ uint128_t sub_145ab3de0(void)
     *(uint32_u *)&g_149e47718 = 0;
     *(uint16_u *)&g_149e4771c = 0xffff;
     *(uint16_u *)&g_149e4771e = 0;
-    return 0;
+    return;
 }

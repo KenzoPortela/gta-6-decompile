@@ -51,7 +51,7 @@ int8_t class_1464fa850::vf4(struct s_14004dc20_0 *a2)
     if (v5 >= *(uint16_u *)&g_14a951d10) {
         return 0;
     }
-    v7 = ((struct s_140225460_33 *)(*(ptr_u *)(*(uint64_u *)&g_14a951d08 + ((uint64_t)v5 << 3))));
+    v7 = *(ptr_u *)(*(uint64_u *)&g_14a951d08 + ((uint64_t)v5 << 3));
     if (v7 == NULL || (v7->f0xbc_32 & v6) == 0) {
         v4 = 0;
     }

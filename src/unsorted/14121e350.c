@@ -45,7 +45,7 @@ int8_t sub_14121e400(struct s_144e6e530_1 *a1, struct s_140329f40_0 *a2, struct 
     struct class_146600350 *v1;
     uint16_t v2;
     void *v3;
-    uint64_t v4, v5;
+    uint64_t v4, v5, v6;
 
     v1 = (struct class_146600350 *)a3->f0x8_64;
     if (v1 != NULL) {
@@ -59,15 +59,16 @@ int8_t sub_14121e400(struct s_144e6e530_1 *a1, struct s_140329f40_0 *a2, struct 
         return 1;
     }
     v3 = (void *)a3->f0x20_64;
-    v4 = 0;
+    v4 = ((uint64_t)v2 << 2) - 4;
+    v5 = 0;
     for (;;) {
-        v5 = sub_140329f40(a2, *(uint32_u *)(v3 + v4));
-        if ((uint8_t)v5 != 0) break;
-        if (((uint64_t)v2 << 2) - 4 != v4) {
-            v4 = v4 + 4;
+        v6 = sub_140329f40(a2, *(uint32_u *)(v3 + v5));
+        if ((uint8_t)v6 != 0) break;
+        if (v4 != v5) {
+            v5 = v5 + 4;
         } else {
             break;
         }
     }
-    return (uint8_t)v5 ^ 1;
+    return (uint8_t)v6 ^ 1;
 }

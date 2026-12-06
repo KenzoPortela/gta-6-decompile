@@ -12,7 +12,7 @@ uint64_t class_14639d600::vf18()
     if (v1 == NULL) {
         v2 = 0x1000000;
     } else {
-        v2 = (uint32_t)VCALL(v1, 18)(v1)   | 0x1000000;
+        v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 18))(v1)   | 0x1000000;
     }
     return v2;
 }

@@ -4,10 +4,10 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140bc0b90.h"
 
-void class_14661ab90__vf4(void)
+int32_t class_14661ab90__vf4(void)
 {
     struct s_1443f43b0_32 *v1;
 
     v1 = *(ptr_u *)&g_14a9b3e18;
-    sub_140bc3240(v1->f0xbf4_32, v1->f0xbf8_64, 0x7f30cfa3); return;
+    return sub_140bc3240(v1->f0xbf4_32, v1->f0xbf8_64, 0x7f30cfa3);
 }

@@ -6,13 +6,14 @@
 #include "unsorted/14032c090.h"
 #include "unsorted/1451e8ce0.h"
 
-void sub_1420ca440(void *a1, struct s_1451e8ce0_0 *a2, uint8_t a3)
+int32_t sub_1420ca440(void *a1, struct s_1451e8ce0_0 *a2, uint8_t a3)
 {
     uint64_t v1;
     uint32_t v2;
     void *v3, *v4, *v5;
 
-    if ((uint16_t)sub_1451e8ce0(a2) != 0) {
+    v1 = sub_1451e8ce0(a2);
+    if ((uint16_t)v1 != 0) {
         v1 = sub_14032c0d0(a2);
         v2 = (uint32_t)1 << ((uint8_t)v1 & 0x1f);
         v3 = a1 + ((uint64_t)((uint32_t)v1 >> 5) << 2);
@@ -21,5 +22,5 @@ void sub_1420ca440(void *a1, struct s_1451e8ce0_0 *a2, uint8_t a3)
         v5 = v3 + 44;
         *(uint32_u *)v5 = *(uint32_u *)v5 | v2;
     }
-    return;
+    return v1;
 }

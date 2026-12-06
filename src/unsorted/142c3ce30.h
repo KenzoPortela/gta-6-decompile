@@ -502,7 +502,7 @@ extern uint8_t g_149aa2994;
 extern uint32_t g_149aa2998;
 
 int8_t sub_142c3cea0(struct s_142c3cea0_0 *a1, uint32_t a2, uint8_t a3);
-void sub_142c3cf40(void *a1);
+uint64_t sub_142c3cf40(void *a1);
 void sub_142c3d040(struct class_146345ef0 *a1);
 int8_t class_146345ef0__vf1(uint64_t a1, uint32_t a2);
 void *class_146345ef0__vf2(uint64_t a1, void *a2);

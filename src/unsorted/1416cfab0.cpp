@@ -9,9 +9,9 @@ struct class_14647aa60 *class_14647aa60::ctor()
 
     v1 = *(v256_t *)&g_146172ac0;
     this->f0x8_64 = 0;
-    this->vt = ((struct class_14647aa60_vtbl *)((void *)&g_14647aa60));
-    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 48) = v1;
+    this->vt = (void *)&g_14647aa60;
+    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 48) = v1;
     this->f0x50_64 = 0x3fe66666bf800000;
     this->f0x58_32 = 0;
     this->f0x5c_16 = 0;

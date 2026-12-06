@@ -8,12 +8,12 @@
 
 void class_1466792b0::vf2(struct s_140014c20_0 *a2)
 {
-    uint32_t v1, v12;
-    uint8_t v2, v5, v8, v13, v15;
-    struct s_145122590_32 *v3, *v9, *v14;
+    uint32_t v1, v7, v14, v18;
+    uint8_t v2, v5, v6, v11, v15, v17;
+    struct s_145122590_32 *v3, *v10, *v16;
     struct s_145122590_33 *v4;
-    uint64_t v6, v10, v16;
-    void *v7, *v11, *v17;
+    uint64_t v8, v12, v19;
+    void *v9, *v13, *v20;
 
     v1 = a2->f0x8_32;
     if (v1 == 0x10004) {
@@ -25,33 +25,35 @@ void class_1466792b0::vf2(struct s_140014c20_0 *a2)
             v3 = (struct s_145122590_32 *)this->f0x8_64;
             v4 = (struct s_145122590_33 *)v3->f0x28_64;
             v5 = v4->f0x18_8;
+            v6 = v5;
             if ((v2 & 2) != 0) {
                 v4->f0x18_8 = v5 & 0xfd;
             }
-            v6 = 72;
+            v7 = (v2 & 8) == 0 ? (uint32_t)((v2 >> 2) & 1) : 2;
+            v8 = 72;
             do {
-                v7 = ((char *)((void *)this)) + v6;
-                ((fn_t)*(uint64_u *)(((char *)(v7)) - 16))(v4, v3, *(uint32_u *)v7, *(uint64_u *)(((char *)(v7)) - 8), (v2 & 8) == 0 ? (uint32_t)((v2 >> 2) & 1) : 2);
-                v6 = v6 + 24;
-            } while (v6 != 744);
-            v8 = v5;
+                v9 = (void *)this + v8;
+                ((fn_t)*(uint64_u *)(v9 - 16))(v4, v3, *(uint32_u *)v9, *(uint64_u *)(v9 - 8), v7);
+                v8 = v8 + 24;
+            } while (v8 != 744);
         } else {
-            v9 = (struct s_145122590_32 *)this->f0x8_64;
-            v4 = (struct s_145122590_33 *)v9->f0x28_64;
-            v8 = v4->f0x18_8;
-            v10 = 72;
+            v10 = (struct s_145122590_32 *)this->f0x8_64;
+            v11 = (v2 >> 2) & 1;
+            v4 = (struct s_145122590_33 *)v10->f0x28_64;
+            v6 = v4->f0x18_8;
+            v12 = 72;
             do {
-                v11 = ((char *)((void *)this)) + v10;
-                ((fn_t)*(uint64_u *)(((char *)(v11)) - 16))(v4, v9, *(uint32_u *)v11, *(uint64_u *)(((char *)(v11)) - 8), (v2 >> 2) & 1);
-                v10 = v10 + 24;
-            } while (v10 != 744);
+                v13 = (void *)this + v12;
+                ((fn_t)*(uint64_u *)(v13 - 16))(v4, v10, *(uint32_u *)v13, *(uint64_u *)(v13 - 8), v11);
+                v12 = v12 + 24;
+            } while (v12 != 744);
         }
     } else {
-        v12 = v1 + 0xff000000;
-        if (v12 <= 4) {
-            switch ((uint64_t)v12) {
+        v14 = v1 + 0xff000000;
+        if (v14 <= 4) {
+            switch ((uint64_t)v14) {
             case 0: case 4:
-                sub_144ea36a0(((struct class_146675d60 *)(this))); return;
+                sub_144ea36a0(this); return;
             case 1:
                 this->f0x28_8 = this->f0x28_8 | 4;
                 return;
@@ -67,25 +69,26 @@ void class_1466792b0::vf2(struct s_140014c20_0 *a2)
         if (v1 != 0x10003) {
             return;
         }
-        v13 = this->f0x28_8;
-        if ((v13 & 1) == 0) {
+        v15 = this->f0x28_8;
+        if ((v15 & 1) == 0) {
             return;
         }
-        v14 = (struct s_145122590_32 *)this->f0x8_64;
-        v4 = (struct s_145122590_33 *)v14->f0x28_64;
-        v15 = v4->f0x18_8;
-        if ((v13 & 2) != 0) {
-            v4->f0x18_8 = v15 & 0xfd;
+        v16 = (struct s_145122590_32 *)this->f0x8_64;
+        v4 = (struct s_145122590_33 *)v16->f0x28_64;
+        v17 = v4->f0x18_8;
+        v6 = v17;
+        if ((v15 & 2) != 0) {
+            v4->f0x18_8 = v17 & 0xfd;
         }
-        v16 = 72;
+        v18 = (v15 & 8) == 0 ? (uint32_t)((v15 >> 2) & 1) : 2;
+        v19 = 72;
         do {
-            v17 = ((char *)((void *)this)) + v16;
-            ((fn_t)*(uint64_u *)(((char *)(v17)) - 16))(v4, v14, *(uint32_u *)v17, *(uint64_u *)(((char *)(v17)) - 8), (v13 & 8) == 0 ? (uint32_t)((v13 >> 2) & 1) : 2);
-            v16 = v16 + 24;
-        } while (v16 != 744);
-        v8 = v15;
+            v20 = (void *)this + v19;
+            ((fn_t)*(uint64_u *)(v20 - 16))(v4, v16, *(uint32_u *)v20, *(uint64_u *)(v20 - 8), v18);
+            v19 = v19 + 24;
+        } while (v19 != 744);
     }
     this->f0x28_8 = this->f0x28_8 & 0xfd;
-    v4->f0x18_8 = v8;
+    v4->f0x18_8 = v6;
     return;
 }

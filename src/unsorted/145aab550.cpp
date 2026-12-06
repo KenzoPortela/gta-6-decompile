@@ -20,7 +20,7 @@ struct class_146506420 *class_146506420::ctor()
 {
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
     this->f0x10_32 = 0;
-    this->vt = ((struct class_146506420_vtbl *)((void *)&g_146506420));
+    this->vt = (void *)&g_146506420;
     this->f0x20_64 = 0;
     this->f0x28_32 = 0;
     this->f0x4c_32 = 0;
@@ -35,11 +35,11 @@ struct class_146506420 *class_146506420::ctor()
     return this;
 }
 
-int32_t sub_145aab5f0(struct class_146506420 *a1)
+void sub_145aab5f0(struct class_146506420 *a1)
 {
     a1->f0x18_64 = 0;
     a1->f0x2c_64 = 0;
-    *(uint128_t *)(((char *)((void *)a1)) + 64) = 0;
+    *(uint128_t *)((void *)a1 + 64) = 0;
     a1->f0x50_32 = 0;
-    return 0;
+    return;
 }

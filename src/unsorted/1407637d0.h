@@ -8,7 +8,6 @@ extern "C" {
 #define s_1407638d0_32 s_1400016d0_33
 #define s_1407638d0_35 s_1400016d0_33
 #define s_1407638d0_36 s_1400016d0_33
-#define s_1407638d0_0 s_1401774e0_36
 #define s_1407638d0_33 s_140001440_34
 
 #define FD_SLOTS_class_146673230 FD_SLOTS_class_1463fa7c0
@@ -26,7 +25,7 @@ struct class_146673230 {
         struct __attribute__((packed)) { uint8_t _at_class_1465304f0_base[256]; struct class_1465304f0 class_1465304f0_base; };
     };
 #ifdef __cplusplus
-int32_t vf118(int32_t a2, uint32_t a3); int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf28(); struct class_146673230 * ctor(void *a2, struct s_145bf6240_1 *a3); struct class_146673230 * deleting_dtor(uint32_t a2); struct class_146673230 * vf4(); void vf31(); void vf59(uint64_t a2, struct s_142c39990_2 *a3);
+int32_t vf118(int32_t a2, uint32_t a3); int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf28(); int8_t vf59(uint64_t a2, struct s_142c39990_2 *a3); struct class_146673230 * ctor(void *a2, struct s_145bf6240_1 *a3); struct class_146673230 * deleting_dtor(uint32_t a2); struct class_146673230 * vf4(); void vf31();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146673230) == 2936, "");
@@ -55,6 +54,7 @@ struct s_1407638d0_34 {
     uint16_t f0x232_16;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1407638d0_34) == 564, "");
+#define s_1407638d0_0 class_1463ca1c0
 #define s_140763880_0 class_1466dff70
 
 struct class_146673230;

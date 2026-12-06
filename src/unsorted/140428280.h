@@ -45,7 +45,7 @@ extern uint8_t g_148d7aa94[];
 
 void sub_140428280(struct s_140428280_0 *a1, struct s_140006b10_0 *a2, void *a3, struct s_140428280_3 *a4);
 void sub_140428380(struct s_140428410_1 *a1, uint32_t a2, uint32_t a3);
-uint128_t sub_1404283b0(void *a1, void *a2, void *a3);
+void sub_1404283b0(void *a1, void *a2, void *a3);
 void sub_140428410(struct s_140428410_0 *a1, struct s_140428410_1 *a2, int32_t a3, int32_t a4, uint8_t a5);
 
 #ifdef __cplusplus

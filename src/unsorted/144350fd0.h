@@ -136,7 +136,7 @@ extern uint64_t g_146ce1568;
 void sub_1443510e0(struct s_1443510e0_0 *a1);
 struct class_14659e650 *class_1465e8fc0__vf1(void);
 void sub_144351280(uint64_t a1, struct class_1465e5e10 *a2);
-void sub_1443513a0(void);
+struct class_1465e5e00 *sub_1443513a0(void);
 void sub_1443513d0(uint64_t a1, struct class_1465e5e00 *a2);
 struct class_14659e650 *class_1465e5e00__vf1(void);
 void sub_144351530(uint64_t a1, struct class_1465e5df0 *a2);

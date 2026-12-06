@@ -10,9 +10,9 @@
 #include "unsorted/144dc9ff0.h"
 #include "unsorted/145821ae0.h"
 
-void sub_145bafdd0(uint64_t a1, uint64_t a2, void *a3)
+int8_t sub_145bafdd0(uint64_t a1, uint64_t a2, void *a3)
 {
-    sub_145bafde0(a3 + 1688); return;
+    return sub_145bafde0(a3 + 1688);
 }
 
 int8_t sub_145bafde0(struct s_145bafde0_0 *a1)

@@ -4,5 +4,5 @@
 
 void *sub_1432e93f0(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0x6a646b6a)   != 0 ? a1 : NULL;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x6a646b6a)   != 0 ? a1 : NULL;
 }

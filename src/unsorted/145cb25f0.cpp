@@ -16,7 +16,7 @@ void sub_145cb25f0(void)
 {
     struct s_145cb25f0_32 *v1;
 
-    v1 = (struct s_145cb25f0_32 *)((struct class_1465f4800 *)(*(uint64_u *)&g_14a924088))->sub_14180e380(((void *)("VehReflections")), 8, 0, 0, 0xffffffff);
+    v1 = (struct s_145cb25f0_32 *)((struct class_1465f4800 *)(*(uint64_u *)&g_14a924088))->sub_14180e380("VehReflections", 8, 0, 0, 0xffffffff);
     *(uint16_u *)&g_14aa341ec = (uint16_t)sub_144eef150(*(uint64_u *)(*(uint64_u *)&g_14a924088 + 24), v1);
     sub_14083fcd0(v1->f0x7d4_32, 1, 1);
     sub_14180e2b0(v1, (uint32_t)*(int16_u *)&g_14aa36924, 1, 1, 0xffff, 0xffff);

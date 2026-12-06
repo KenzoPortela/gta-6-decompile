@@ -16,11 +16,11 @@ void sub_144952ac0(struct class_146546510 *a1)
 
 void sub_144952ad0(void)
 {
-    sub_143ddf020(((struct s_14082fee0_0 *)(&g_149fed498))); return;
+    sub_143ddf020(&g_149fed498); return;
 }
 
 struct class_146546510 *class_146546510::ctor_4()
 {
-    this->vt = ((struct class_146546510_vtbl *)((void *)&g_146546510));
+    this->vt = (void *)&g_146546510;
     return this;
 }

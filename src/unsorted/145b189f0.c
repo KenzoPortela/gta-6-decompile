@@ -38,7 +38,7 @@ void sub_145b189f0(void)
     *(uint8_t *)&g_147b9a7fa = v4;
     *(uint8_t *)&g_147b9a7d1 = 0;
     *(uint8_t *)&g_147b9a7fb = 0;
-    sub_14140f340(local_48);
+    sub_14140f340(local_48, (uint8_t)v2);
     v5 = *(ptr_u *)&g_147b9a818;
     v6 = *(uint8_t *)&g_1469483c0;
     *(uint32_u *)&local_48[16] = *(uint32_u *)&g_147b9a7cc;

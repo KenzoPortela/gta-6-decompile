@@ -7,9 +7,8 @@ void class_1463ce850__vf23(uint64_t a1, struct s_140878850_1 *a2)
 {
     uint32_t v1;
 
-    v1 = a2->f0x228_32;
-    a2->f0x228_32 = v1 - 1;
-    if (__builtin_expect(!!(v1 == 1), 0)) {
+    v1 = atomic_add32((uint64_t)&a2->f0x228_32, 0xffffffff);
+    if (v1 == 1) {
         VCALL(a2, 0)(a2, 1); return;
     }
     return;

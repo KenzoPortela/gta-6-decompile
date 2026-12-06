@@ -64,7 +64,7 @@ struct s_145a10500_0;
 struct s_145a10530_0;
 struct s_145a10530_1;
 
-void sub_145a10500(struct s_145a10500_0 *a1);
+int32_t sub_145a10500(struct s_145a10500_0 *a1);
 int32_t sub_145a10530(struct s_145a10530_0 *a1, struct s_145a10530_1 *a2);
 int32_t sub_145a105d0(int32_t a1, int32_t a2);
 

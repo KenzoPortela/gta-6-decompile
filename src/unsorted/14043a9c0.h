@@ -15,7 +15,7 @@ struct s_14043a9c0_0;
 
 extern const uint8_t g_1465049a0[];
 
-void sub_14043a9c0(struct s_14043a9c0_0 *a1);
+void *sub_14043a9c0(struct s_14043a9c0_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -11,7 +11,7 @@ void *class_1463536a0::vf12(void *a2)
 
     v1 = (struct s_142cb64c0_32 *)this->f0x68_64;
     if (v1 == NULL) {
-        *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 480);
+        *(uint128_t *)a2 = *(uint128_t *)((void *)this + 480);
     } else {
         v2 = (void *)v1->f0x18_64;
         if (v2 != NULL) {

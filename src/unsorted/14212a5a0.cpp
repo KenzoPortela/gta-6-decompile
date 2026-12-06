@@ -12,7 +12,7 @@ struct class_14669aaf0 *class_14669aaf0::ctor()
 {
     struct class_14669aaf0 *self = this;
     ((struct class_1465e5e40 *)((struct class_1465e5e40 *)self))->ctor(4);
-    self->vt = ((struct class_14669aaf0_vtbl *)((void *)&g_14669aaf0));
+    self->vt = (void *)&g_14669aaf0;
     ((struct class_14669ab70 *)((struct class_14669ab70 *)&self->f0x2060_64))->ctor();
     self->f0x2060_64 = (uint64_t)&g_14669fda0;
     return self;

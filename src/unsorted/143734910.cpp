@@ -28,7 +28,7 @@ int8_t class_1464ee580::vf6(struct s_14004dc20_0 *a2)
     if (sub_1453df200(v1->f0x30_8) != 0) {
         v2 = (void *)VCALL(v1, 45)(v1, 1);
         if (v2 != NULL) {
-            v3 = (struct s_1416f5440_0 *)sub_1452cd000(((struct class_1461d2350 *)(VCALL(v2, 44)(v2))), 0xe61709e7);
+            v3 = (struct s_1416f5440_0 *)sub_1452cd000(VCALL(v2, 44)(v2), 0xe61709e7);
             if (v3 != NULL) {
                 sub_1416f53f0(v3, 0x2a3133cd);
                 return 1;

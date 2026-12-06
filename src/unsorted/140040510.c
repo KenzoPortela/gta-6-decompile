@@ -13,7 +13,7 @@ int32_t sub_140040510(uint32_t a1, uint32_t a2, uint32_t a3)
     v2 = *(uint32_u *)&g_14927f9a0;
     v3 = a1 + a3 + (v1 >= v2 ? v2 : v1) - *(uint32_u *)(*(uint64_u *)&g_14abb6918 + 16) + *(uint32_u *)&g_14927f9b0;
     v4 = ~(v3 >> 31) & v3;
-    if (__builtin_expect(!!(v4 - a2 - 26 < 0xfffffff0), 0)) {
+    if (v4 - a2 - 26 < 0xfffffff0) {
         v5 = (int64_t)(int32_t)(v4 - 10) * 1717986919;
         v6 = ((uint32_t)((int64_t)v5 >> 34) + (uint32_t)(v5 >> 63)) * 10;
     } else {

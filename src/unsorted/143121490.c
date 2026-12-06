@@ -58,7 +58,7 @@ int8_t sub_143121490(struct s_143121490_0 *a1, struct s_143121490_1 *a2)
             v11 = v9->f0x6_8;
         }
         v12 = v10 - 1;
-        ((int8_t (*)(FD_ANYARGS))sub_1406ee0b0)(a1, v12, v9, v9->f0x4_16, v11,   &v13);
+        sub_1406ee0b0(a1, v12, v9, v9->f0x4_16, v11,   &v13);
         if ((int32_t)v12 > 33) {
             v7 = v13;
             break;

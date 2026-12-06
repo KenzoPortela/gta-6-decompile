@@ -29,7 +29,7 @@ struct s_1402751f0_32;
 extern uint64_t g_146a1dfc0;
 
 struct class_14659e650 *class_1463768a0__vf31(void);
-uint128_t sub_142d1b070(void *a1, void *a2);
+void sub_142d1b070(void *a1, void *a2);
 
 #ifdef __cplusplus
 }

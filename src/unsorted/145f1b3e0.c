@@ -3,7 +3,7 @@
 #include "unsorted/145f1b3e0.h"
 #include "unsorted/1406feaa0.h"
 
-uint128_t sub_145f1b3e0(struct s_145f1b3e0_0 *a1, struct s_145f1b3e0_0 *a2)
+void sub_145f1b3e0(struct s_145f1b3e0_0 *a1, struct s_145f1b3e0_0 *a2)
 {
     struct s_145f1b3e0_0 *v1, *v5;
     uint64_t v2, v3, v4;
@@ -16,7 +16,7 @@ uint128_t sub_145f1b3e0(struct s_145f1b3e0_0 *a1, struct s_145f1b3e0_0 *a2)
     if (v1 == NULL) {
         a1->f0x0_64 = (uint64_t)a2;
         a2->f0x28_64 = (uint64_t)a1;
-        return 0;
+        return;
     }
     v2 = a2->f0x48_64;
     v3 = v2;
@@ -26,7 +26,7 @@ uint128_t sub_145f1b3e0(struct s_145f1b3e0_0 *a1, struct s_145f1b3e0_0 *a2)
         if (v5 == NULL) {
             *(ptr_u *)v4 = a2;
             a2->f0x28_64 = (uint64_t)v1;
-            return 0;
+            return;
         }
         v1 = v5;
         v3 = v3 << 1;
@@ -35,5 +35,5 @@ uint128_t sub_145f1b3e0(struct s_145f1b3e0_0 *a1, struct s_145f1b3e0_0 *a2)
     a2->f0x0_64 = (uint64_t)v1;
     v1->f0x8_64 = (uint64_t)a2;
     *(ptr_u *)a2->f0x8_64 = a2;
-    return 0;
+    return;
 }

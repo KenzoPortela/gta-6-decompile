@@ -7,15 +7,15 @@
 #include "unsorted/1416f7e30.h"
 #include "unsorted/141705aa0.h"
 
-void class_14634dd10::vf19(struct s_140afadc0_1 *a2)
+uint64_t class_14634dd10::vf19(struct s_140afadc0_1 *a2)
 {
     struct s_1416f7e30_0 *v1;
     uint64_t v2;
 
-    sub_1416f7e30(((struct s_1402112f0_0 *)(a2->f0x108_64)), this);
+    sub_1416f7e30(a2->f0x108_64, this);
     v1 = (struct s_1416f7e30_0 *)a2->f0x108_64;
     v2 = this->sub_1416f7de0();
-    sub_141705f10(v1, this->f0xc_32, (uint32_t)v2); return;
+    return sub_141705f10(v1, this->f0xc_32, (uint32_t)v2);
 }
 
 uint64_t class_14634dd10::sub_1416f7de0()

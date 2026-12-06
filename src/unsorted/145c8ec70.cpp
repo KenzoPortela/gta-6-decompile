@@ -7,11 +7,11 @@
 #include "unsorted/142205bd0.h"
 #include "unsorted/144f136d0.h"
 
-void sub_145c8ec70(struct s_145c8ec70_0 *a1)
+struct s_145c8ec70_16 *sub_145c8ec70(struct s_145c8ec70_0 *a1)
 {
-    struct s_145c8ec70_32 *v1;
+    struct s_145c8ec70_16 *v1;
 
-    v1 = (struct s_145c8ec70_32 *)sub_141ba9d40();
+    v1 = (struct s_145c8ec70_16 *)sub_141ba9d40();
     if (v1 != NULL) {
         ((struct class_1466c7160 *)((struct class_1466c7160 *)v1))->ctor();
         v1->f0x10_32 = 0;
@@ -23,5 +23,5 @@ void sub_145c8ec70(struct s_145c8ec70_0 *a1)
         v1->f0x10_32 = 0x9b5b1221;
         v1->f0x0_64 = (uint64_t)&g_146187600;
     }
-    return;
+    return v1;
 }

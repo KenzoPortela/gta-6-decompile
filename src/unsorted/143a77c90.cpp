@@ -15,5 +15,5 @@ int32_t class_146526770::vf1(uint32_t a2)
         }
         v1 = 0x4520;
     }
-    return (uint32_t)(*(uint8_t *)(((char *)((void *)this)) + v1 + 205) == 5);
+    return (uint32_t)(*(uint8_t *)((void *)this + v1 + 205) == 5);
 }

@@ -103,6 +103,7 @@ int32_t vf21(void *a2); int32_t vf22(void *a2); int8_t vf3(void *a2); void vf23(
 _Static_assert(sizeof(struct class_1461bea00) == 168, "");
 
 struct class_1461bc040;
+struct class_1461bea00;
 
 extern const uint8_t g_1461bc040[];
 extern const uint8_t g_1461bea00[];
@@ -112,7 +113,7 @@ extern const uint8_t g_1461beb00[];
 extern const uint8_t g_1461beb10[];
 extern const uint8_t g_1461beb20[];
 
-void sub_1419e5ec0(void);
+struct class_1461bea00 *sub_1419e5ec0(void);
 
 #ifdef __cplusplus
 }

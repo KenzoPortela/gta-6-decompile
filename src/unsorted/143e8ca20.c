@@ -6,11 +6,12 @@
 #include "unsorted/143e9f2f0.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_143e8ca20(struct s_143e8ca20_0 *a1)
+uint64_t sub_143e8ca20(struct s_143e8ca20_0 *a1)
 {
     struct s_143e8ca20_32 *v1;
-    void *v2;
-    uint64_t v3;
+    uint8_t v2;
+    void *v3;
+    uint64_t v4;
     uint128_t local_28;
 
     if ((int32_t)a1->f0x10_32 < 0) {
@@ -18,9 +19,10 @@ void sub_143e8ca20(struct s_143e8ca20_0 *a1)
     }
     sub_140004b40(&g_14aad44e0);
     v1 = (struct s_143e8ca20_32 *)a1->f0x0_64;
-    v2 = (void *)v1->f0x18_64;
+    v2 = v1->f0x20_32;
+    v3 = (void *)v1->f0x18_64;
     local_28 = *(uint128_u *)((void *)v1 + 8);
-    v3 = sub_143e9f2f0(v1->f0x0_32, &local_28, v2);
-    *(uint64_u *)a1->f0x8_64 = (uint8_t)v3;
-    sub_144d9dab0(&g_14aad44e0); return;
+    v4 = sub_143e9f2f0(v1->f0x0_32, &local_28, v3, v2);
+    *(uint64_u *)a1->f0x8_64 = (uint8_t)v4;
+    return sub_144d9dab0(&g_14aad44e0);
 }

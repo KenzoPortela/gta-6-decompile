@@ -139,7 +139,7 @@ void sub_142f7f8a0(struct s_142f7f8a0_0 *a1, struct s_144d9e2f0_0 *a2, uint32_t 
         v12 = *(ptr_u *)local_d0;
         if (v12 != NULL) {
             v13 = (void *)((a1->f0x10_8 & 1) == 0 ? (uint64_t)v12 + 584 : (uint64_t)v12 + 536);
-            if ((uint32_t)VCALL(v12, 5)(v12)   != 3) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v12, 5))(v12)   != 3) {
                 v14 = 0;
             } else {
                 v14 = v12->f0x360_32;

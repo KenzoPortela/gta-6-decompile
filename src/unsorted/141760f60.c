@@ -5,13 +5,13 @@
 #include "unsorted/140450a80.h"
 #include "unsorted/144fc2180.h"
 
-void sub_141760f60(struct s_141760f60_0 *a1)
+int32_t sub_141760f60(struct s_141760f60_0 *a1)
 {
-    uint64_t v1;
+    int64_t v1;
 
     v1 = sub_141760f90(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v1;
-    return;
+    return v1;
 }
 
 int32_t sub_141760f90(struct s_141760f90_0 *a1)

@@ -78,10 +78,10 @@ void class_1465294b0::sub_141308460(struct s_1400548c0_2 *a2, struct s_1400548c0
         self->f0x700_64 = a4->f0x18_64;
     }
     self->f0x70c_32 = 0;
-    v10 = ((char *)((void *)self)) + 1816;
+    v10 = (void *)self + 1816;
     v11 = (void *)self->f0x710_64;
     if (v10 != v11 && v11 != NULL) {
-        sub_144d9c130(((uint64_t)(v11)));
+        sub_144d9c130(v11);
     }
     self->f0x710_64 = (uint64_t)v10;
     self->f0x708_32 = 8;
@@ -90,5 +90,5 @@ void class_1465294b0::sub_141308460(struct s_1400548c0_2 *a2, struct s_1400548c0
 
 void sub_141308700(struct class_1465294b0 *a1)
 {
-    sub_14509b3e0(((struct class_146186300 *)(a1))); return;
+    sub_14509b3e0(a1); return;
 }

@@ -21,7 +21,7 @@ void sub_142c0ebe0(uint32_t a1)
         v1 = *(ptr_u *)&g_147efff10;
         if (v1 != NULL) {
             sub_14591efb0(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 56);
         }
         *(uint64_u *)&g_147efff10 = 0;
     } else {

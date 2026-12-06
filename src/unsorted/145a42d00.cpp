@@ -9,7 +9,7 @@
 
 struct class_146720290 *class_146720290::ctor()
 {
-    this->vt = ((struct class_146720290_vtbl *)((void *)&g_146720290));
+    this->vt = (void *)&g_146720290;
     this->f0x8_64 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -26,8 +26,8 @@ struct class_146720290 *class_146720290::ctor()
     this->f0x48_64 = (uint64_t)&g_146720420;
     this->f0x50_32 = 0;
     this->f0x58_64 = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 96) = 0x400000003f4ccccd;
-    *(uint64_u *)(((char *)((void *)this)) + 104) = 0x404000003dcccccd;
-    *(v256_u *)(((char *)((void *)this)) + 112) = v256(0, 0, 0, 0);
+    *(uint64_u *)((void *)this + 96) = 0x400000003f4ccccd;
+    *(uint64_u *)((void *)this + 104) = 0x404000003dcccccd;
+    *(v256_u *)((void *)this + 112) = v256(0, 0, 0, 0);
     return this;
 }

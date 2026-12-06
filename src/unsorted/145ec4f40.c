@@ -19,7 +19,7 @@ void sub_145ec4f40(void)
         if (v2 != NULL) {
             sub_1412da940((void *)v2 + 16);
             sub_142bf1700(v2->f0x0_64, v2->f0xa_16);
-            sub_144d9c130(v2);
+            sub_144d9c130(v2, 40);
         }
     }
     *(uint64_u *)&g_147c21ab0 = 0;

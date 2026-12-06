@@ -27,12 +27,12 @@ uint64_t class_146533e80::vf5()
     }
     v5 = (struct class_1465314b0 *)sub_144f97130(8);
     if (v5 != NULL) {
-        v5->vt = ((struct class_1465314b0_vtbl *)((void *)&g_1465314b0));
+        v5->vt = (void *)&g_1465314b0;
     }
     self->f0x18_64 = (uint64_t)v5;
     v6 = (struct class_1465314b0 *)sub_144f97130(8);
     if (v6 != NULL) {
-        v6->vt = ((struct class_1465314b0_vtbl *)((void *)&g_1465314b0));
+        v6->vt = (void *)&g_1465314b0;
     }
     self->f0x10_64 = (uint64_t)v6;
     self->f0x8_32 = 3;

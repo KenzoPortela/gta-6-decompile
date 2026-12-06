@@ -18,7 +18,7 @@ void sub_1451d8830(struct s_1451d8830_0 *a1)
     v2 = (void *)a1 + 848;
     do {
         if (((uint8_t)(a1->f0x334_32 + (uint32_t)v1) & 3) != 0) goto continue_b2;
-        if ((uint8_t)VCALL(v2, 2)(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 2))(v2)   != 0) {
             VCALL(v2, 4)(v2, &local_48);
             v3 = *(uint32_u *)&g_1492dcfc4;
             local_58 = local_48;

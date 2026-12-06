@@ -31,7 +31,7 @@ void sub_14552f650(struct s_14552f650_0 *a1, struct s_14552f650_1 *a2)
         v3 = *(ptr_u *)(v2 + ((uint64_t)(uint32_t)v1 << 4));
         v1 = v3->f0x28_16;
         if (v3->f0x16_8 != 0) continue;
-        if ((uint8_t)VCALL(v3, 10)(v3, a2, v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 10))(v3, a2, v2)   != 0) {
             sub_140133910(a1, v3);
         }
     }
@@ -42,7 +42,7 @@ void sub_14552f650(struct s_14552f650_0 *a1, struct s_14552f650_1 *a2)
         v6 = *(ptr_u *)(v5 + ((uint64_t)(uint32_t)v4 << 4));
         v4 = v6->f0x2a_16;
         if (v6->f0x16_8 != 0 || v6->f0x18_32 == v6->f0x20_32) continue;
-        if ((uint8_t)VCALL(v6, 10)(v6, a2, v5)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 10))(v6, a2, v5)   != 0) {
             sub_140133910(a1, v6);
         }
     }
@@ -54,7 +54,7 @@ void sub_14552f650(struct s_14552f650_0 *a1, struct s_14552f650_1 *a2)
         v10 = *(ptr_u *)(v9 + 48);
         v7 = *(uint16_u *)(v9 + 72);
         if (v10->f0x16_8 != 0) continue;
-        if ((uint8_t)VCALL(v10, 10)(v10, a2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 10))(v10, a2)   != 0) {
             sub_140133910(a1, v10);
         }
     }

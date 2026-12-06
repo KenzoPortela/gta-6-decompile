@@ -9,5 +9,5 @@ void class_1461fc9a0::vf4(uint8_t a2)
     if (a2 == 0) {
         return;
     }
-    sub_144d9c130(((uint64_t)(this))); return;
+    sub_144d9c130(this, 48); return;
 }

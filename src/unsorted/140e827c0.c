@@ -13,7 +13,7 @@ int8_t sub_140e827d0(struct s_140e827d0_0 *a1)
     uint64_t v1;
 
     if (a1 != NULL) {
-        if ((uint8_t)VCALL(a1, 1)(a1, 0x77b14c55)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0x77b14c55)   != 0) {
             v1 = VCALL(a1, 1)(a1, 0x77b14c55);
             if ((uint8_t)v1 != 0) {
                 return a1->f0x278_8 & 1;

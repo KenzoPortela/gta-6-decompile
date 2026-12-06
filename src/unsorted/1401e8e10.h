@@ -221,7 +221,7 @@ _Static_assert(sizeof(struct class_146522430_vtbl) == 48, "");
     };
 struct class_146522430 { union { struct class_146522430_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146522430 
 #ifdef __cplusplus
-struct class_146522430 * ctor(); struct class_146522430 * vf0(uint32_t a2); uint64_t vf5(); void ctor_2(); void vf1(uint64_t a2); void vf2(void *a2, struct s_1415c77e0_2 *a3, struct s_1403ddab0_33 *a4); void vf3(); void vf4();
+struct class_146522430 * ctor(); struct class_146522430 * vf0(uint32_t a2); uint64_t vf3(); uint64_t vf5(); void ctor_2(); void vf1(uint64_t a2); void vf2(void *a2, struct s_1415c77e0_2 *a3, struct s_1403ddab0_33 *a4); void vf4();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146522430) == 7524, "");
@@ -229,13 +229,15 @@ struct s_1401e8e10_1 {
     union {
         struct __attribute__((packed)) {
             uint64_t f0x0_64;
-            uint64_t f0x8_64;
-            uint8_t _pad_0x10[24];
+            uint32_t f0x8_32;
+            uint8_t _pad_0xc[28];
             uint64_t f0x28_64;
             uint32_t f0x30_32;
             uint8_t _pad_0x34[4];
             union { uint32_t f0x38_32; float f0x38_f32; };
-            uint8_t _pad_0x3c[392];
+            uint8_t _pad_0x3c[96];
+            uint32_t f0x9c_32;
+            uint8_t _pad_0xa0[292];
             union { uint32_t f0x1c4_32; float f0x1c4_f32; };
             uint8_t _pad_0x1c8[28];
             union { uint32_t f0x1e4_32; float f0x1e4_f32; };
@@ -243,7 +245,9 @@ struct s_1401e8e10_1 {
             union { uint32_t f0x204_32; float f0x204_f32; };
             uint8_t _pad_0x208[28];
             union { uint32_t f0x224_32; float f0x224_f32; };
-            uint8_t _pad_0x228[28];
+            uint8_t _pad_0x228[4];
+            uint8_t f0x22c_8;
+            uint8_t _pad_0x22d[23];
             union { uint32_t f0x244_32; float f0x244_f32; };
             uint8_t _pad_0x248[28];
             union { uint32_t f0x264_32; float f0x264_f32; };
@@ -282,7 +286,9 @@ struct s_1401e8e10_1 {
             uint8_t _pad_0x485[3];
         };
         struct __attribute__((packed)) {
-            uint8_t _pad1_0x0[772];
+            uint8_t _pad1_0x0[8];
+            uint64_t f0x8_64;
+            uint8_t _pad1_0x10[756];
             uint64_t f0x304_64;
             uint8_t _pad1_0x30c[8];
             uint64_t f0x314_64;

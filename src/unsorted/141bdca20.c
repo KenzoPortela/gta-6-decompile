@@ -2,8 +2,11 @@
 #include "imports.h"
 #include "unsorted/141bdca20.h"
 
-void sub_141bdca20(void *a1)
+int32_t sub_141bdca20(void *a1)
 {
-    *(uint32_u *)a1 = *(uint32_u *)&g_146859060;
-    return;
+    uint32_t v1;
+
+    v1 = *(uint32_u *)&g_146859060;
+    *(uint32_u *)a1 = v1;
+    return v1;
 }

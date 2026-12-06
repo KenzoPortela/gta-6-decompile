@@ -3,8 +3,19 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_14583d120_32 s_140809480_39
+#define s_14583d120_16 s_140809480_39
 
+struct s_14583d120_32 {
+    uint8_t _pad_0x0[4];
+    uint32_t f0x4_32;
+    uint32_t f0x8_32;
+    uint8_t f0xc_8;
+    uint8_t _pad_0xd[1];
+    uint8_t f0xe_8;
+    uint8_t f0xf_8;
+    uint8_t f0x10_8;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14583d120_32) == 17, "");
 struct s_14583d180_0 {
     uint8_t _pad_0x0[80];
     uint64_t f0x50_64;

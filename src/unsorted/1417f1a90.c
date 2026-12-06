@@ -22,15 +22,17 @@ void sub_1417f1a90(struct s_1417f1ad0_0 *a1, uint128_t a2)
 int8_t sub_1417f1ad0(struct s_1417f1ad0_0 *a1, float a2, void *a3)
 {
     struct s_141396aa0_1 *v1;
-    uint128_t v2;
+    void *v2;
+    uint128_t v3;
 
     v1 = (struct s_141396aa0_1 *)sub_1452cb850(a1);
     if (v1 != NULL) {
+        v2 = (void *)a1 + 1792;
         if (a1->f0x70c_8 == 0) {
             sub_141396aa0(a1, v1);
         }
-        ((void (*)(FD_ANYARGS))sub_1452cb890)((void *)a1 + 1792, __noarg,   &v2);
-        *(float_u *)a3 = as_f32((uint32_t)v2) * f32_min_x86(f32_max_x86(a2, 0.0f), 1.0f);
+        sub_1452cb890(v2, __noarg,   &v3);
+        *(float_u *)a3 = as_f32((uint32_t)v3) * f32_min_x86(f32_max_x86(a2, 0.0f), 1.0f);
     }
     return v1 != NULL;
 }

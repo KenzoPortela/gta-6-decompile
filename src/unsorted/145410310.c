@@ -21,7 +21,7 @@ void sub_145410310(struct s_145410310_0 *a1, struct s_145410310_1 *a2)
 {
     uint16_t v1, v9, v15, v21, v32, v43, v49, v54;
     uint64_t v2, v3, v5, v6, v10, v11, v13, v14, v16, v17, v19, v20, v22, v23, v25, v26, v29, v30, v31,
-        v33, v35, v36, v38, v41, v44, v45, v47, v48, v50, v52, v53, v55;
+        v33, v35, v36, v38, v41, v44, v45, v47, v48, v50, v52, v53, v55, v57;
     struct s_145410310_34 *v4, *v12, *v18, *v24, *v34, *v46, *v51, *v56;
     struct s_145410310_32 *v7;
     void *v8, *v28, *v42;
@@ -131,7 +131,7 @@ void sub_145410310(struct s_145410310_0 *a1, struct s_145410310_1 *a2)
         v37 = (struct s_145410310_39 *)a2->f0x10_64;
         v38 = *(uint64_u *)(v37->f0x0_64 + 32);
         if (v38 != (uint64_t)sub_14503f490) {
-            if ((uint8_t)((fn_t)v38)(v37, sub_14503f490)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v38))(v37, sub_14503f490)   != 0) {
                 v39 = (struct s_145410310_39 *)a2->f0x10_64;
                 if (v39->f0xd0_8 == 1) {
                     VCALL(a1, 26)(a1, *(uint16_u *)&g_14875a04e, v39->f0x70_64);
@@ -179,9 +179,10 @@ void sub_145410310(struct s_145410310_0 *a1, struct s_145410310_1 *a2)
     }
     if (v54 != 0) {
         v56 = (struct s_145410310_34 *)a1->f0x8_64;
+        v57 = (uint32_t)v54 >> 2;
         sub_144da8e30(v56, v54, v53, 64);
         sub_144da8e20(v56, v54, 0);
-        *(uint16_u *)((void *)v56 + ((uint64_t)((uint32_t)v54 >> 2) << 1) + 0x70c0) = 0;
+        *(uint16_u *)((void *)v56 + (v57 << 1) + 0x70c0) = 0;
     }
     return;
 }

@@ -23,7 +23,8 @@ uint64_t sub_1430a9330(uint32_t a1)
         return 0;
     }
     v3 = 0;
-    while ((uint32_t)*(uint16_u *)((void *)v1 + (v3 << 2) + 850) << 16 != 0x1640000) {
+    for (;;) {
+        if ((uint32_t)*(uint16_u *)((void *)v1 + (v3 << 2) + 850) << 16 == 0x1640000) break;
         v3 = v3 + 1;
         if ((uint64_t)v2 == v3) {
             return 0;

@@ -5,13 +5,13 @@
 #include "unsorted/140095400.h"
 #include "unsorted/140450a80.h"
 
-void sub_1459a82a0(struct s_1459a82a0_0 *a1)
+uint64_t sub_1459a82a0(struct s_1459a82a0_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_1459a82c0(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = v1;
-    return;
+    return v1;
 }
 
 uint64_t sub_1459a82c0(struct s_1459a82c0_0 *a1)

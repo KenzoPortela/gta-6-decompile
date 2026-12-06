@@ -17,7 +17,8 @@ int8_t sub_144be75b0(struct s_144be75b0_0 *a1, uint8_t a2)
     struct s_144f02e30_0 *v1;
     struct s_144be75b0_32 *v2;
     uint64_t v3;
-    struct s_144be75b0_33 *v4;
+    uint8_t v4;
+    struct s_144be75b0_33 *v5;
     uint8_t local_28[16];
 
     if (a1 == NULL) {
@@ -29,10 +30,11 @@ int8_t sub_144be75b0(struct s_144be75b0_0 *a1, uint8_t a2)
         if (v2 != NULL) {
             v3 = sub_144e23ca0(v2->f0xe80_32, a1);
             if (((a2 ^ 1) | (uint8_t)v3) == 0) goto L_b7;
+            v4 = 1;
             if ((uint8_t)v3 == 0) {
                 return 0;
             }
-            return 1;
+            return v4;
         }
     }
     if (a2 == 0) {
@@ -40,9 +42,9 @@ int8_t sub_144be75b0(struct s_144be75b0_0 *a1, uint8_t a2)
     }
 L_b7:
     sub_144f92f10(local_28, a1);
-    v4 = (struct s_144be75b0_33 *)sub_145042180(local_28);
-    if (v4 != NULL) {
-        if (sub_144f92f40(v4->f0xc_32, v4->f0x10_64, v4->f0x1c_32) == (uint64_t)a1) {
+    v5 = (struct s_144be75b0_33 *)sub_145042180(local_28);
+    if (v5 != NULL) {
+        if (sub_144f92f40(v5->f0xc_32, v5->f0x10_64, v5->f0x1c_32) == (uint64_t)a1) {
             sub_1450422a0(local_28);
             return 1;
         }

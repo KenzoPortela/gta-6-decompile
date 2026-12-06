@@ -7,7 +7,7 @@
 #include "unsorted/140127220.h"
 #include "unsorted/1411b0bc0.h"
 
-int32_t sub_1411b0b30(struct s_1411b0b30_0 *a1, uint32_t a2)
+void sub_1411b0b30(struct s_1411b0b30_0 *a1, uint32_t a2)
 {
     sub_1411b0bc0(a1, 1);
     a1->f0x58_32 = 0;
@@ -19,5 +19,5 @@ int32_t sub_1411b0b30(struct s_1411b0b30_0 *a1, uint32_t a2)
     a1->f0x38_32 = *(uint32_u *)&g_14abbef40;
     a1->f0x5c_32 = a2;
     a1->f0x60_32 = 0;
-    return 0;
+    return;
 }

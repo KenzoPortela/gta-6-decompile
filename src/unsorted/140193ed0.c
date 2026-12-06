@@ -29,12 +29,12 @@ void sub_140193ed0(struct s_140193ed0_0 *a1, struct s_140193ed0_1 *a2)
         v1 = *(uint64_u *)local_48;
         if (v1 == 0) {
             v3 = (void *)a1->f0x0_64;
-            v4 = (uint32_t)VCALL(v3, 30)(v3, a1->f0x8_32);
+            v4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v3, 30))(v3, a1->f0x8_32);
             if (v4 != -1) {
                 v5 = (void *)a1->f0x0_64;
                 VCALL(v5, 6)(v5, a2, 0);
                 v6 = (void *)a2->f0x0_64;
-                if (v4 < (int32_t)VCALL(v6, 30)(v6, a2->f0x8_32)) break;
+                if (v4 < ((int32_t (*)(FD_ANYARGS))VCALL(v6, 30))(v6, a2->f0x8_32)) break;
             }
             a2->f0x0_64 = 0;
             a2->f0x8_32 = 0xffffffff;

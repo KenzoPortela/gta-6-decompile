@@ -6,12 +6,13 @@
 #include "unsorted/1401a32b0.h"
 #include "unsorted/14074f8a0.h"
 
-void sub_143ef6550(struct s_143ef6550_0 *a1)
+void *sub_143ef6550(struct s_143ef6550_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_143ef6550_32 *v2;
     struct s_143ef6550_33 *v5;
     uint128_t v6;
+    void *v7;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -28,6 +29,7 @@ void sub_143ef6550(struct s_143ef6550_0 *a1)
     v5 = (struct s_143ef6550_33 *)v2->f0x10_64;
     v6 = sub_140750f40(v5->f0x8_32, v5->f0xc_32);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v6;
-    return;
+    v7 = (void *)a1->f0x8_64;
+    *(uint32_u *)v7 = v6;
+    return v7;
 }

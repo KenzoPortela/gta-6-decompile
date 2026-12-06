@@ -42,12 +42,14 @@ void *sub_144fd5b80(uint64_t a1, uint32_t a2)
     v7 = *(ptr_u *)&g_14abbe2e8;
     v8 = v6 & 0x1ffff;
     v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
-    if ((~v9 & v7->f0x30_32) == 0 && (v9 & 0x7fe0000) == (v6 & 0xfffe0000)) {
-        v10 = (void *)v7->f0x0_64;
-        if (v10 != NULL) {
-            v11 = (void *)sub_144eaa5a0(*(uint32_u *)(v10 + v8 * v7->f0x8_32 + 156));
-            if (v11 != NULL) {
-                return v11;
+    if ((~v9 & v7->f0x30_32) == 0) {
+        if ((v9 & 0x7fe0000) == (v6 & 0xfffe0000)) {
+            v10 = (void *)v7->f0x0_64;
+            if (v10 != NULL) {
+                v11 = (void *)sub_144eaa5a0(*(uint32_u *)(v10 + v8 * v7->f0x8_32 + 156));
+                if (v11 != NULL) {
+                    return v11;
+                }
             }
         }
     }

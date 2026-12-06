@@ -19,7 +19,7 @@ void class_1465c8d00::vf15()
     bool v4;
     struct s_143850e30_0 *v5;
 
-    v1 = (struct s_1442fe1b0_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
+    v1 = (struct s_1442fe1b0_32 *)sub_144db7a60(this->f0x10_64);
     if (v1 == NULL) {
         return;
     }

@@ -41,10 +41,10 @@ extern uint8_t g_149a2fb54[];
 extern uint8_t g_149a2fb58[];
 extern uint8_t g_149a2fb59[];
 
-void sub_1441ccec0(void);
-void sub_1441ccf10(void);
-void sub_1441ccf60(void);
-void sub_1441ccf70(void *a1, void *a2, uint64_t a3, uint64_t a4);
+int32_t sub_1441ccec0(void);
+int32_t sub_1441ccf10(void);
+uint64_t sub_1441ccf60(void);
+uint64_t sub_1441ccf70(void *a1, void *a2, uint64_t a3, uint64_t a4);
 int8_t sub_1441ccfb0(void *a1, uint64_t a2, void *a3);
 int32_t sub_1441cd3a0(uint32_t a1);
 void *sub_1441cd450(uint32_t a1);

@@ -25,7 +25,7 @@ void *sub_1459ac220(struct s_1459ac220_0 *a1)
         *(uint128_t *)local_28 = *(uint128_u *)a1;
         v2 = (struct s_1459ac220_33 *)sub_141a0d9a0(v1->f0x20_64, local_28);
         if (v2 != NULL) {
-            if ((uint16_t)VCALL(v2, 1)(v2)   == 6) {
+            if (((uint16_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2)   == 6) {
                 v3 = (struct s_1459ac220_34 *)v2->f0x60_64;
                 if (v3 == NULL) {
                     return NULL;

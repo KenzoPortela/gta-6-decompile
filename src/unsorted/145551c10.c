@@ -109,7 +109,7 @@ void sub_145551c10(struct s_145551c10_0 *a1)
         }
         if (v6 == v5) {
             v24 = v5;
-            goto continue_b33;
+            goto continue_b34;
         }
         v24 = v6 + 1;
         for (;;) {
@@ -121,7 +121,7 @@ void sub_145551c10(struct s_145551c10_0 *a1)
             } else if (!sub_overflow_s8(0, *(uint8_t *)(v4 + (uint64_t)(v24 >> 4) * 2960 + (v24 & 0xf)))) break;
             v24 = v24 + 1;
         }
-    continue_b33:
+    continue_b34:
         v25 = (uint64_t)(v24 & 0xf) * 184 + ((uint64_t)(v24 >> 4) * 2960 + (uint64_t)v4);
         v9 = (struct s_145551c10_33 *)(v25 + 16);
         v6 = v24;

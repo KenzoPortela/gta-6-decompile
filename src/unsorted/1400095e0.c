@@ -83,8 +83,8 @@ uint64_t sub_1400095e0(struct s_1400095e0_0 *a1, void *a2)
     *(uint32_u *)(v13 + 0x11178) = (uint32_t)sub_144e3a780(v15, v16, 0);
     v17 = v14->f0x10_16;
     *(uint32_u *)(v13 + 0x1117c) = (uint32_t)sub_144e3a780(v17, v16, 0);
-    *(uint32_u *)(v13 + 0x11180) = (uint32_t)sub_144e3a820(v15, 0);
-    *(uint32_u *)(v13 + 0x11184) = (uint32_t)sub_144e3a820(v17, 0);
+    *(uint32_u *)(v13 + 0x11180) = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e3a820)(v15, 0, 0);
+    *(uint32_u *)(v13 + 0x11184) = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_144e3a820)(v17, 0, 0);
     v18 = *(uint64_u *)(v14->f0x18_64 + 32);
     *(uint64_u *)(v13 + 0x11188) = v18;
     *(uint64_u *)(v13 + 0x11190) = 0;

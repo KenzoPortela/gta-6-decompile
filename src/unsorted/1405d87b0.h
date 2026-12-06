@@ -33,10 +33,10 @@ struct s_1405d8860_0;
 struct s_1405d8860_0;
 struct s_1405d8860_0;
 
-uint128_t sub_1405d87b0(struct s_1405d87b0_0 *a1);
+void sub_1405d87b0(struct s_1405d87b0_0 *a1);
 uint64_t sub_1405d8850(struct s_14078c500_0 *a1, uint32_t a2);
 uint64_t sub_1405d8860(struct s_1405d8860_0 *a1);
-uint128_t sub_1405d8870(struct s_1405d8870_0 *a1);
+void sub_1405d8870(struct s_1405d8870_0 *a1);
 
 #ifdef __cplusplus
 }

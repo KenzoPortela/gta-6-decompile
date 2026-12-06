@@ -23,17 +23,17 @@ int32_t class_1463569e0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = ((uint64_t)(sub_144f01400(v1->f0x9c_32)));
+    v2 = sub_144f01400(v1->f0x9c_32);
     if (v2 == 0) {
         return 0;
     }
-    v3 = (struct s_14204b620_33 *)sub_14060bdf0(((struct s_1402112f0_0 *)(v2 + 16)), 0);
+    v3 = (struct s_14204b620_33 *)sub_14060bdf0(v2 + 16, 0);
     if (v3 == NULL) {
         return 0;
     }
     v4 = (struct s_14204b620_34 *)sub_144da10f0(v3->f0x9c_32);
     if (v4 != NULL) {
-        v5 = (struct s_14204b620_35 *)sub_1452e3580(((struct s_14019bd30_0 *)(v4->f0x650_64)));
+        v5 = (struct s_14204b620_35 *)sub_1452e3580(v4->f0x650_64);
         if (v5 != NULL) {
             v6 = sub_141b880e0(v5->f0x480_8, v5->f0x498_32);
             if ((uint32_t)v6 == this->f0x10_32) {

@@ -14,12 +14,17 @@ void sub_1445c2b90(struct s_1445c2b90_0 *a1, struct class_14663fa58 *a2, void *a
 {
     uint64_t v1, v2, v9, v10, v11, v12, v14, v15, v16, v18, v20, v22, v24, v27, v29, v30, v31, v33;
     struct s_1445c2b90_32 *v3;
-    void *v4, *v13, *v17, *v19, *v21, *v23, *v26, *v28, *v32, *v34;
+    void *v4, *v13, *v21, *v23, *v34;
     struct class_14663fa58 *v5;
     bool v6;
     struct s_1445c2b90_33 *v7;
     uint32_t v8;
+    struct class_14663bde0 *v17;
+    struct class_14663bde0 *v19;
     struct s_14503e5c0_0 *v25;
+    struct class_14663bde0 *v26;
+    struct class_14663bde0 *v28;
+    struct class_14663bde0 *v32;
     uint8_t local_70[24];
 
     v1 = a1->f0xe0_64;
@@ -69,13 +74,13 @@ void sub_1445c2b90(struct s_1445c2b90_0 *a1, struct class_14663fa58 *a2, void *a
                 v16 = *(uint64_u *)v13;
                 if (v16 != 0) {
                     v17 = *(ptr_u *)&g_14abcc310;
-                    v18 = VCALL(v17, 11)(v17, v16, v15);
+                    v18 = v17->vt->vf11__purecall(v17, v16, v15);
                     *(uint64_u *)v13 = v18;
                     goto L_b28;
                 }
                 v19 = *(ptr_u *)&g_14abcc310;
                 *(uint32_u *)local_70 = 2;
-                v20 = VCALL(v19, 14)(v19, v13, v15, local_70);
+                v20 = v19->vt->vf14__purecall(v19, v13, v15, local_70);
                 *(uint64_u *)v13 = v20;
                 a2->f0x28_64 = v14;
                 goto L_b29;
@@ -99,13 +104,13 @@ void sub_1445c2b90(struct s_1445c2b90_0 *a1, struct class_14663fa58 *a2, void *a
                 if (v22 == 0) {
                     v26 = *(ptr_u *)&g_14abcc310;
                     *(uint32_u *)local_70 = 2;
-                    v27 = VCALL(v26, 14)(v26, v21, 0, local_70);
+                    v27 = v26->vt->vf14__purecall(v26, v21, 0, local_70);
                     v14 = 0;
                     *(uint64_u *)v21 = v27;
                     goto L_b28;
                 }
                 v28 = *(ptr_u *)&g_14abcc310;
-                v29 = VCALL(v28, 11)(v28, v22, 0);
+                v29 = v28->vt->vf11__purecall(v28, v22, 0);
                 v30 = 0;
                 *(uint64_u *)v21 = v29;
                 a2->f0x28_64 = v30;
@@ -118,7 +123,7 @@ void sub_1445c2b90(struct s_1445c2b90_0 *a1, struct class_14663fa58 *a2, void *a
             goto L_b29;
         }
         v32 = *(ptr_u *)&g_14abcc310;
-        VCALL(v32, 12)(v32, v22);
+        v32->vt->vf12__purecall(v32, v22);
         v33 = 0;
         v14 = 0;
         *(uint64_u *)v21 = v33;

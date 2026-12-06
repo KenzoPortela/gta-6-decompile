@@ -53,7 +53,9 @@ struct s_14002ca80_1 {
             uint8_t f0xe2_8;
             uint8_t _pad_0xe3[21];
             uint64_t f0xf8_64;
-            uint8_t _pad_0x100[296];
+            uint8_t _pad_0x100[168];
+            uint64_t f0x1a8_64;
+            uint8_t _pad_0x1b0[120];
             uint8_t f0x228_8;
         };
         struct __attribute__((packed)) {

@@ -153,7 +153,7 @@ void *class_1461adb50__vf1(uint64_t a1, void *a2);
 void sub_142317650(void *a1);
 void sub_142317660(void *a1);
 int8_t class_1461adb50__vf0(uint64_t a1, void *a2);
-int32_t sub_1423176b0(struct s_1423176b0_0 *a1, uint32_t a2, void *a3, void *a4);
+void sub_1423176b0(struct s_1423176b0_0 *a1, uint32_t a2, void *a3, void *a4);
 int8_t class_1461ac800__vf0(uint64_t a1, void *a2);
 void *class_1461ac800__vf1(uint64_t a1, void *a2);
 int8_t class_1461acb10__vf0(uint64_t a1, void *a2);

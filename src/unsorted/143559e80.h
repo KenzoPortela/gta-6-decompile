@@ -16,7 +16,9 @@ struct class_146515440 * ctor(uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146515440) == 288, "");
 
-void class_1464714b0__vf1(uint64_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5);
+struct class_146515440;
+
+struct class_146515440 *class_1464714b0__vf1(uint64_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

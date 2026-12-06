@@ -20,16 +20,16 @@
 #include "unsorted/145311f50.h"
 #include "unsorted/1455db8cc.h"
 
-float sub_141b9c1c0(struct class_14665a4f0 *a1, uint32_t a2)
+void sub_141b9c1c0(struct class_14665a4f0 *a1, uint32_t a2)
 {
     struct s_141b9c1c0_33 *v1;
-    uint32_t v2, v5, v15, v19, v21, v23, v25, v26, v27, v29;
+    uint32_t v2, v5, v15, v19, v21, v23, v25, v26, v27;
     void *v3, *v6;
     struct s_1451d0260_0 *v4;
     uint64_t v7;
     struct s_141b9c1c0_35 *v8, *v14;
-    bool v9, v13, v24;
-    float v10, v12, v28;
+    bool v9, v12, v13, v24;
+    float v10;
     struct s_141b9c1c0_36 *v11;
     struct s_141b9c1c0_37 *v16;
     struct s_141b9c1c0_38 *v17;
@@ -67,8 +67,8 @@ float sub_141b9c1c0(struct class_14665a4f0 *a1, uint32_t a2)
                     v10 = 0.0f;
                 }
             }
-            v12 = *(float_u *)&g_14a950a3c;
-            v13 = (~(uint8_t)sub_144efb3a0(a2, 0) & !(v12 > v10)) != 0;
+            v12 = !(*(float_u *)&g_14a950a3c > v10);
+            v13 = (~(uint8_t)sub_144efb3a0(a2, 0) & v12) != 0;
             v14 = v13 ? v8 : NULL;
             if (!v13 && !v9) {
                 v15 = v8->f0xc_32;
@@ -113,25 +113,22 @@ float sub_141b9c1c0(struct class_14665a4f0 *a1, uint32_t a2)
                         }
                         v24 = v23 < 0x4e20;
                         v25 = 0x4e20;
-                        v26 = as_u32(v12);
                         *(uint32_u *)v6 = v24 ? v23 : v25;
-                        return as_f32(v26);
+                        return;
                     }
                 }
             }
         }
     }
 L_b25:
-    v27 = v5 < 5000 ? v5 : 5000;
+    v26 = v5 < 5000 ? v5 : 5000;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v28 = *(float_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4768) * 1000.0f;
-    v29 = f32_to_i64_trunc(v28);
-    v24 = v27 < v29;
-    v25 = v27 - v29;
+    v27 = f32_to_i64_trunc(*(float_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4768) * 1000.0f);
+    v24 = v26 < v27;
+    v25 = v26 - v27;
     v23 = 0;
-    v26 = as_u32(v28);
     *(uint32_u *)v6 = v24 ? v23 : v25;
-    return as_f32(v26);
+    return;
 }

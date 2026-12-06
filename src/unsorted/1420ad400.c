@@ -99,10 +99,10 @@ uint64_t sub_1420ad400(struct s_1420ad400_0 *a1, struct s_1420ad400_1 *a2, struc
                 rax = (void *)((v24 & 0xffffffffffffff00) | 1);
             L_b34:
                 v16 = v16 + 1;
+                v12 = v12 + 32;
                 if (v16 >= v14) {
                     return ((uint64_t)rax & 0xffffffffffffff00) | ((uint8_t)(uint64_t)rax & 1);
                 }
-                v12 = v12 + 32;
                 v13 = (uint8_t)(uint64_t)rax;
             }
         }
@@ -129,10 +129,10 @@ uint64_t sub_1420ad400(struct s_1420ad400_0 *a1, struct s_1420ad400_1 *a2, struc
                     rax = (void *)((v32 & 0xffffffffffffff00) | 1);
                 }
                 v26 = v26 + 1;
+                v25 = v25 + 32;
                 if (v26 >= v27) {
                     return ((uint64_t)rax & 0xffffffffffffff00) | ((uint8_t)(uint64_t)rax & 1);
                 }
-                v25 = v25 + 32;
             }
         }
         if (v11 == 0) {
@@ -159,6 +159,7 @@ uint64_t sub_1420ad400(struct s_1420ad400_0 *a1, struct s_1420ad400_1 *a2, struc
                 }
                 v41 = (void *)a3->f0x8_64;
                 v42 = (uint32_t)v40;
+                v33 = v33 + 32;
                 a3->f0x4_32 = v40 + 1;
                 *(uint32_u *)(v41 + (v42 << 2)) = v34;
                 v34 = v34 + 1;
@@ -166,7 +167,6 @@ uint64_t sub_1420ad400(struct s_1420ad400_0 *a1, struct s_1420ad400_1 *a2, struc
                     rax = (void *)((v42 & 0xffffffffffffff00) | 1);
                     return ((uint64_t)rax & 0xffffffffffffff00) | ((uint8_t)(uint64_t)rax & 1);
                 }
-                v33 = v33 + 32;
             }
         }
         v43 = 0;
@@ -201,10 +201,10 @@ uint64_t sub_1420ad400(struct s_1420ad400_0 *a1, struct s_1420ad400_1 *a2, struc
                 rax = (void *)((v53 & 0xffffffffffffff00) | 1);
             }
             v44 = v44 + 1;
+            v43 = v43 + 32;
             if (v44 >= v45) {
                 return ((uint64_t)rax & 0xffffffffffffff00) | ((uint8_t)(uint64_t)rax & 1);
             }
-            v43 = v43 + 32;
         }
     }
     rax = NULL;

@@ -38,9 +38,8 @@ void sub_140a124e0(struct s_140a124e0_0 *a1, uint32_t a2, uint8_t a3)
     v6 = (uint64_t)v4 + ((int64_t)v3 << 6) + 44;
     v7 = *(float_u *)v6;
     for (;;) {
-        v8 = *(float_u *)v6;
+        v8 = as_f32(atomic_cas32(v6, as_u32(v7), as_u32(v7 + v5)));
         v9 = as_u32(v7) == as_u32(v8);
-        *(float_u *)v6 = v9 ? v7 + v5 : v8;
         if (as_u32(v7) != as_u32(v8)) {
             v7 = as_f32((uint32_t)(v9 ? (uint64_t)as_u32(v7) : (uint64_t)as_u32(v8)));
         } else {

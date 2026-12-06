@@ -61,7 +61,7 @@ struct s_14362c5a0_34;
 extern const uint8_t g_14647af60[];
 
 struct s_14362c150_0 *sub_14362c150(struct s_14362c150_0 *a1);
-uint128_t sub_14362c180(struct s_14362c180_0 *a1);
+void sub_14362c180(struct s_14362c180_0 *a1);
 void sub_14362c1e0(struct s_14362c1e0_0 *a1);
 void sub_14362c360(struct class_14647af60 *a1);
 void sub_14362c3a0(struct class_14647af60 *a1);

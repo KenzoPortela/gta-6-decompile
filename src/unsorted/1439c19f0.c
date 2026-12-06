@@ -47,7 +47,7 @@ __regs_t sub_1439c19f0(struct s_1439c19f0_0 *a1, struct s_1439c19f0_1 *a2)
     if ((a1->f0x5_8 & 1) != 0) {
         return __tailcall(sub_140999a30(a1, 2));
     }
-    v5 = ((int32_t (*)(FD_ANYARGS))sub_1439c1aa0)(v2,   &xmm0);
+    v5 = sub_1439c1aa0(v2,   &xmm0);
     if ((uint8_t)v5 == 0) {
         v2 = (struct s_1439c1aa0_0 *)sub_144e23920(a2->f0x9c_32);
         if ((uint8_t)(uint64_t)v2 != 0 || (uint8_t)v4 != 1) {
@@ -120,9 +120,9 @@ void sub_1439c1c50(void *a1)
     v1 = sub_1450bea70(1, 0);
     sub_140d85c60(a1, 0, (uint32_t)v1, 0);
     v2 = sub_1450bea70(1, (__clobbered_rdx & 0xffffffffffffff00) | 1);
-    sub_140d85c60(a1, __noarg, (uint32_t)v2, 0);
+    sub_140d85c60(a1, 1, (uint32_t)v2, 0);
     v3 = sub_1450bea70(1, (__clobbered_rdx & 0xffffffffffffff00) | 2);
-    sub_140d85c60(a1, __noarg, (uint32_t)v3, 0);
+    sub_140d85c60(a1, 2, (uint32_t)v3, 0);
     v4 = sub_1450bea70(1, (__clobbered_rdx & 0xffffffffffffff00) | 3);
-    sub_140d85c60(a1, __noarg, (uint32_t)v4, 0); return;
+    sub_140d85c60(a1, 3, (uint32_t)v4, 0); return;
 }

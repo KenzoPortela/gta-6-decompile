@@ -24,7 +24,7 @@ extern uint32_t g_14a15dfc8;
 extern v128_t g_14a15dfd0;
 extern uint32_t g_14a15dfe0;
 
-uint64_t sub_1411d3110(uint64_t a1, uint64_t a2);
+uint64_t sub_1411d3110(void *a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

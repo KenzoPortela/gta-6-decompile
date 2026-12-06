@@ -6,14 +6,14 @@
 #include "unsorted/14108ad20.h"
 #include "unsorted/144e8b4f0.h"
 
-void sub_145d549c0(struct s_145d549c0_0 *a1)
+struct s_145d549c0_16 *sub_145d549c0(struct s_145d549c0_0 *a1)
 {
-    struct s_145d549c0_32 *v1;
+    struct s_145d549c0_16 *v1;
     float v2;
 
-    v1 = (struct s_145d549c0_32 *)sub_14108d5b0(a1->f0x48_32, 0);
+    v1 = (struct s_145d549c0_16 *)sub_14108d5b0(a1->f0x48_32, 0);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     sub_144e90590(v1, a1->f0x40_64, a1->f0x4c_32, 0, 0);
     sub_140b6c670(v1, a1);
@@ -23,5 +23,5 @@ void sub_145d549c0(struct s_145d549c0_0 *a1)
     sub_144e90390(v1, 0xf997622b, a1->f0x54_32);
     sub_144e90390(v1, 0xcce74bd9, a1->f0x58_32);
     sub_144e90390(v1, 0xd30a036b, a1->f0x5c_32);
-    sub_140b6c9d0(v1); return;
+    return sub_140b6c9d0(v1);
 }

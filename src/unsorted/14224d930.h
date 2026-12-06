@@ -44,8 +44,8 @@ extern uint32_t g_14684bb40;
 
 int8_t class_14619a240__vf0(uint64_t a1, void *a2);
 void *class_14619a240__vf1(uint64_t a1, void *a2);
-void sub_14224da30(struct s_14224da30_0 *a1, uint64_t a2, uint64_t a3, uint8_t a4, uint32_t a5);
-void class_146199ec0__vf26(uint64_t a1, struct s_142a47430_0 *a2);
+uint64_t sub_14224da30(struct s_14224da30_0 *a1, uint64_t a2, uint64_t a3, uint8_t a4, uint32_t a5);
+uint64_t class_146199ec0__vf26(uint64_t a1, struct s_142a47430_0 *a2);
 void *class_146199ec0__vf1(uint64_t a1, void *a2);
 void sub_14224dc20(void *a1);
 void sub_14224dc30(void *a1);

@@ -48,15 +48,15 @@ struct class_14659e650 *sub_143611680(void)
     return *(ptr_u *)&g_146b5b868;
 }
 
-void sub_143611690(void)
+struct s_1436116e0_0 *sub_143611690(void)
 {
     struct s_1436116e0_0 *v1;
 
-    v1 = (struct s_1436116e0_0 *)sub_144d9c160(40);
+    v1 = (struct s_1436116e0_0 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         sub_1436116e0(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1436116c0(uint64_t a1, struct s_1436116e0_0 *a2)

@@ -11,7 +11,7 @@ void sub_1448a57b0(void)
     return;
 }
 
-int32_t sub_1448a57d0(void)
+void sub_1448a57d0(void)
 {
     uint64_t v1;
 
@@ -23,5 +23,5 @@ int32_t sub_1448a57d0(void)
     *(uint8_t *)&g_149fe6060 = 0;
     *(uint16_u *)&g_149fe6070 = 0;
     *(uint16_u *)&g_149fe6078 = 0;
-    return 0;
+    return;
 }

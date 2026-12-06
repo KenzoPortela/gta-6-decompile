@@ -7,7 +7,7 @@
 int8_t class_146661d20::vf3(uint8_t a2)
 {
     this->f0x28_32 = this->f0x24_32;
-    sub_1452fb440(((struct s_140406f40_0 *)(((char *)((void *)this)) + 28)));
+    sub_1452fb440((void *)this + 28);
     this->f0x30_32 = 0;
     this->f0x34_32 = a2;
     this->f0x9_8 = a2;

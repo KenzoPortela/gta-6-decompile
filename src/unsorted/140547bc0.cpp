@@ -14,9 +14,9 @@ void sub_140547bc0(struct class_1466d1ac0 *a1)
     return;
 }
 
-void sub_140547bd0(struct class_1466d1ac0 *a1)
+uint64_t sub_140547bd0(struct class_1466d1ac0 *a1)
 {
-    ((struct class_1466d1ac0 *)(a1))->ctor(); return;
+    return ((uint64_t)(((struct class_1466d1ac0 *)(a1))->ctor()));
 }
 
 void sub_140547be0(struct class_1466d24d0 *a1, void *a2)
@@ -27,9 +27,9 @@ void sub_140547be0(struct class_1466d24d0 *a1, void *a2)
     return;
 }
 
-void sub_140547bf0(struct class_1466d24d0 *a1, void *a2)
+uint64_t sub_140547bf0(struct class_1466d24d0 *a1, void *a2)
 {
-    ((struct class_1466d24d0 *)(a1))->ctor(a2); return;
+    return ((uint64_t)(((struct class_1466d24d0 *)(a1))->ctor(a2)));
 }
 
 void sub_140547c00(struct class_1466d2390 *a1, void *a2)
@@ -40,9 +40,9 @@ void sub_140547c00(struct class_1466d2390 *a1, void *a2)
     return;
 }
 
-void sub_140547c10(struct class_1466d2390 *a1, void *a2)
+uint64_t sub_140547c10(struct class_1466d2390 *a1, void *a2)
 {
-    ((struct class_1466d2390 *)(a1))->ctor(a2); return;
+    return ((uint64_t)(((struct class_1466d2390 *)(a1))->ctor(a2)));
 }
 
 struct class_1466d1ac0 *class_1466d1ac0::ctor()

@@ -22,12 +22,9 @@ void sub_14121ba90(struct s_144f1f360_0 *a1, struct s_14121ba90_1 *a2, uint32_t 
     return;
 }
 
-float sub_14121bae0(struct s_14121bae0_0 *a1, struct s_14121bae0_1 *a2)
+void sub_14121bae0(struct s_14121bae0_0 *a1, struct s_14121bae0_1 *a2)
 {
-    uint32_t v1;
-
     a1->f0x16c_32 = a2->f0x0_32;
-    v1 = a2->f0x4_32;
-    a1->f0x170_32 = v1;
-    return as_f32(v1);
+    a1->f0x170_32 = a2->f0x4_32;
+    return;
 }

@@ -47,6 +47,7 @@ uint64_t sub_144f6aa10(struct s_144f6aa10_0 *a1)
             v8 = f32_to_i64_trunc(*(float_u *)(*(uint64_u *)(a1->f0x8_64 + ((uint64_t)*(uint16_u *)(v13 - 8) << 3)) + v7));
         }
         v14 = v6 == 0x7f3a6aa9;
+        v11 = v14;
         if (v6 != 0x7f3a6aa9) {
             v15 = 0;
             v16 = v6;
@@ -74,7 +75,6 @@ uint64_t sub_144f6aa10(struct s_144f6aa10_0 *a1)
             v10 = 0;
         }
         v9 = v16;
-        v11 = v14;
     L_b11:
         if (v9 == 0x81cc67b3) {
             v2 = 2;

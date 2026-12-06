@@ -163,7 +163,7 @@ void sub_1446688f0(struct class_14665cbc0 *a1)
             a1->f0x25c_8 = a1->f0x25c_8 | 1;
         }
     }
-    sub_14191d9b0(v1, 0.0);
+    sub_14191d9b0(v1, 0.0, 1);
     v25 = v1->f0x9c_32;
     if ((uint8_t)sub_144e23920(v25) != 0) {
         v26 = v25;
@@ -178,8 +178,10 @@ void sub_1446688f0(struct class_14665cbc0 *a1)
             if (v28 != 0x1ffff) {
                 v29 = *(ptr_u *)&g_14abb6918;
                 v30 = *(uint32_u *)(v29->f0x28_64 + ((uint64_t)(v28 & 0x1ffff) << 2));
-                if ((~v30 & v29->f0x30_32) == 0 && (v30 & 0x7fe0000) == (v28 & 0xfffe0000) && v29->f0x0_64 != 0) {
-                    a1->f0x218_32 = 0x1ffff;
+                if ((~v30 & v29->f0x30_32) == 0) {
+                    if ((v30 & 0x7fe0000) == (v28 & 0xfffe0000) && v29->f0x0_64 != 0) {
+                        a1->f0x218_32 = 0x1ffff;
+                    }
                 }
             }
         }

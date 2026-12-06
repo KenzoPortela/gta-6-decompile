@@ -12,7 +12,7 @@ int8_t sub_140bd1690(struct class_146517f10 *a1, struct s_140bd1690_1 *a2)
 {
     uint64_t v1, v3;
     uint32_t v2;
-    uint8_t v4;
+    uint8_t v4, v6;
     void *v5;
 
     v1 = sub_144f3aef0(a2->f0x9c_32);
@@ -34,8 +34,9 @@ int8_t sub_140bd1690(struct class_146517f10 *a1, struct s_140bd1690_1 *a2)
         return 0;
     }
     v5 = (void *)a1->f0x2e0_64;
+    v6 = 1;
     if (((v5 != NULL) & (v5 != a2)) == 0) {
         return 0;
     }
-    return 1;
+    return v6;
 }

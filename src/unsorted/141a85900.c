@@ -7,12 +7,14 @@
 void sub_141a85900(struct s_141a85900_0 *a1)
 {
     struct s_141a85900_32 *v1;
+    void *v2;
 
     v1 = (struct s_141a85900_32 *)a1->f0x3f0_64;
     if (v1 == NULL) {
         return;
     }
-    sub_141a85930(a1->f0x638_64, a1->f0x640_32, v1->f0x8_32); return;
+    v2 = (void *)a1->f0x638_64;
+    sub_141a85930(v2, a1->f0x640_32, v1->f0x8_32); return;
 }
 
 float sub_141a85930(void *a1, uint32_t a2, uint32_t a3)

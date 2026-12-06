@@ -23,6 +23,7 @@ extern "C" {
 #define s_142c87080_32 s_1404f5a40_32
 #define s_142c87080_34 s_140a6bc70_35
 #define s_142f86630_0 s_1400016d0_33
+#define s_144ecf9b0_16 s_140f1af60_33
 
 struct s_142c86c20_32 {
     uint8_t _pad_0x0[208];
@@ -72,6 +73,7 @@ struct s_14001cf20_0;
 struct class_1462e6510;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
+struct s_140f1af60_33;
 
 extern uint32_t g_149aa30d8;
 extern uint32_t g_149aa30dc;

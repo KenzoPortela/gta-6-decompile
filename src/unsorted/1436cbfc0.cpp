@@ -8,26 +8,26 @@
 #include "unsorted/1436cbf50.h"
 #include "unsorted/144f97130.h"
 
-void class_146625c00::vf4(struct s_1436cc020_0 *a2)
+uint64_t class_146625c00::vf4(struct s_1436cc020_0 *a2)
 {
-    sub_1436cbff0(a2, this->f0x8_32, this->f0xc_32); return;
+    return sub_1436cbff0(a2, this->f0x8_32, this->f0xc_32);
 }
 
 struct class_14659e650 *class_146625c00__vf5(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146d31a10));
+    return *(ptr_u *)&g_146d31a10;
 }
 
-void sub_1436cbff0(struct s_1436cc020_0 *a1, uint32_t a2, uint32_t a3)
+struct s_1436cbff0_16 *sub_1436cbff0(struct s_1436cc020_0 *a1, uint32_t a2, uint32_t a3)
 {
-    struct s_1436cbff0_32 *v1;
+    struct s_1436cbff0_16 *v1;
 
-    v1 = (struct s_1436cbff0_32 *)sub_1436cc020(a1);
+    v1 = (struct s_1436cbff0_16 *)sub_1436cc020(a1);
     if (v1 != NULL) {
         v1->f0x0_32 = a2;
         v1->f0x4_32 = a3;
     }
-    return;
+    return v1;
 }
 
 void *sub_1436cc020(struct s_1436cc020_0 *a1)

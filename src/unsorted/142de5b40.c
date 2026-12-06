@@ -20,7 +20,7 @@
 #include "unsorted/1452247f0.h"
 #include "unsorted/145855100.h"
 
-void sub_142de5b40(struct class_14637ca10 *a1, void *a2, uint64_t a3)
+void sub_142de5b40(struct class_14637ca10 *a1, void *a2)
 {
     uint64_t v1, v39, v40;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
@@ -38,7 +38,7 @@ void sub_142de5b40(struct class_14637ca10 *a1, void *a2, uint64_t a3)
     uint128_t local_b8;
     uint8_t local_a8[4];
 
-    v1 = a1->vt->vf71(a1, a2, a3);
+    v1 = a1->vt->vf71(a1);
     if (v1 == 0) {
         return;
     }
@@ -175,7 +175,7 @@ void sub_142de5fd0(struct class_14637ca10 *a1, uint8_t a2)
         *(uint8_t *)local_58 = v3;
         *(uint8_t *)&local_58[1] = v5;
         *(uint16_u *)&local_58[2] = v4;
-        sub_1406ccf10(local_58);
+        sub_1406ccf10(local_58, v5, (uint8_t)v4);
         a1->f0x160_32 = 0;
     }
     v6 = *(ptr_u *)&g_14ab56e38;

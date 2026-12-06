@@ -34,10 +34,10 @@ int32_t class_1465cb010::vf4(struct s_14002dec0_36 *a2)
     if (sub_144f96a30(a2->f0x80_64) == 0) {
         return 0;
     }
-    if (sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0) == 0) {
+    if (sub_144e6ea00(a2, 0) == 0) {
         return 0;
     }
-    v1 = (struct s_14108e700_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
+    v1 = (struct s_14108e700_32 *)sub_144e6ea00(a2, 0);
     if (this->f0x10_8 == 1) {
         if (sub_1454f3a40(v1->f0x9c_32) == 0) {
             return 0;

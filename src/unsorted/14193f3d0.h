@@ -211,7 +211,7 @@ int32_t sub_14193f4d0(struct s_14193f4d0_0 *a1, struct s_1418b1770_2 *a2);
 int8_t sub_14193f670(struct s_14193fa00_0 *a1, struct s_14193fa00_1 *a2);
 int8_t sub_14193f690(struct s_14193f690_0 *a1, struct s_14193fc40_1 *a2);
 void sub_14193f6d0(struct s_14193f6d0_0 *a1, uint32_t a2);
-int32_t sub_14193f740(struct s_14193f740_0 *a1, uint32_t a2);
+void sub_14193f740(struct s_14193f740_0 *a1, uint32_t a2);
 int32_t sub_14193f770(uint32_t a1, void *a2);
 int32_t sub_14193f800(struct s_14193f8b0_0 *a1, struct s_14193f860_0 *a2, void *a3);
 int32_t sub_14193f860(struct s_14193f860_0 *a1);

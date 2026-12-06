@@ -4,7 +4,7 @@
 #include "unsorted/1410d9b40.h"
 #include "unsorted/144f97130.h"
 
-void sub_145ceed40(void)
+struct class_146335b00 *sub_145ceed40(void)
 {
     struct class_146335b00 *v1;
 
@@ -14,5 +14,5 @@ void sub_145ceed40(void)
         v1->f0x10_64 = 0;
         v1->vt = (void *)&g_146335b00;
     }
-    return;
+    return v1;
 }

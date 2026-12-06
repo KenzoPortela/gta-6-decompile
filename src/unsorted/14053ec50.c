@@ -7,10 +7,10 @@
 #include "unsorted/140828960.h"
 #include "unsorted/143651030.h"
 
-void sub_14053ec50(struct s_14053ec50_0 *a1, void *a2, uint8_t a3)
+uint64_t sub_14053ec50(struct s_14053ec50_0 *a1, void *a2, uint8_t a3)
 {
     uint32_t v1, v2, v3, v4, v7;
-    uint64_t v5, v9;
+    uint64_t v5, v9, v10;
     void *v6, *v8;
 
     v1 = a1->f0x1c_32;
@@ -23,7 +23,7 @@ void sub_14053ec50(struct s_14053ec50_0 *a1, void *a2, uint8_t a3)
     v3 = a1->f0x1c_32;
     if (v3 == a1->f0x18_32) {
         v4 = v3 >> 1;
-        sub_143651030((void *)a1 + 24, (v3 > 1 ? v4 : 1) + v3, v4);
+        ((void (*)(FD_ANYARGS))sub_143651030)((void *)a1 + 24, (v3 > 1 ? v4 : 1) + v3, v4);
         v5 = a1->f0x1c_32;
     } else {
         v5 = v3;
@@ -39,19 +39,23 @@ void sub_14053ec50(struct s_14053ec50_0 *a1, void *a2, uint8_t a3)
     if (a3 == 0) {
         if (v7 != 0) {
             for (;;) {
-                sub_1408296c0(*(uint64_u *)v8, *(uint64_u *)(v8 + 8));
+                v10 = sub_1408296c0(*(uint64_u *)v8, *(uint64_u *)(v8 + 8));
                 v8 = v8 + 16;
                 if ((uint64_t)v8 == v9) break;
             }
+        } else {
+            v10 = v7;
         }
-    } else if (v7 != 0) {
+    } else if (v7 == 0) {
+        v10 = v7;
+    } else {
         for (;;) {
-            sub_14053ed60(*(uint64_u *)v8, *(uint64_u *)(v8 + 8));
+            v10 = sub_14053ed60(*(uint64_u *)v8, *(uint64_u *)(v8 + 8));
             v8 = v8 + 16;
             if ((uint64_t)v8 == v9) break;
         }
     }
-    return;
+    return v10;
 }
 
 struct s_14053ed20_0 *sub_14053ed20(struct s_14053ed20_0 *a1, uint32_t a2, uint8_t a3)

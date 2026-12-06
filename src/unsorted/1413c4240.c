@@ -3,11 +3,10 @@
 #include "unsorted/1413c4240.h"
 #include "unsorted/145515110.h"
 
-void sub_1413c4240(uint64_t a1, void *a2)
+int32_t sub_1413c4240(uint64_t a1, void *a2)
 {
     uint64_t local_8;
 
     local_8 = a1;
-    sub_145515110(&g_14abbd4d0, &local_8, a2, 0);
-    return;
+    return sub_145515110(&g_14abbd4d0, &local_8, a2, 0);
 }

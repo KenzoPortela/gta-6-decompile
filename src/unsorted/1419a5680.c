@@ -10,28 +10,29 @@
 #include "unsorted/1450caf90.h"
 #include "unsorted/1450cb0e0.h"
 
-void sub_1419a5680(struct s_1419a5730_1 *a1, void *a2)
+uint64_t sub_1419a5680(struct s_1419a5730_1 *a1, void *a2)
 {
-    uint32_t v1;
-    uint64_t v2;
+    uint64_t v1;
+    uint32_t v2;
     void *v3;
 
-    if ((uint8_t)VCALL(a2, 3)(a2, 205)   == 0) {
-        return;
+    v1 = VCALL(a2, 3)(a2, 205);
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
-    v1 = *(uint32_u *)&g_14a020ec4;
-    if (v1 == *(uint32_u *)&g_14a020ec0) {
-        sub_1419a5780(&g_14a020ec0, (v1 > 1 ? v1 >> 1 : 1) + v1);
-        v2 = *(uint32_u *)&g_14a020ec4;
+    v2 = *(uint32_u *)&g_14a020ec4;
+    if (v2 == *(uint32_u *)&g_14a020ec0) {
+        sub_1419a5780(&g_14a020ec0, (v2 > 1 ? v2 >> 1 : 1) + v2);
+        v1 = *(uint32_u *)&g_14a020ec4;
     } else {
-        v2 = v1;
+        v1 = v2;
     }
     v3 = *(ptr_u *)&g_14a020ec8;
-    *(uint32_u *)&g_14a020ec4 = v2 + 1;
+    *(uint32_u *)&g_14a020ec4 = v1 + 1;
     if (v3 != NULL) {
-        sub_1419a5730(v3 + (uint64_t)(uint32_t)v2 * 48, a1, a2); return;
+        return sub_1419a5730(v3 + (uint64_t)(uint32_t)v1 * 48, a1, a2);
     }
-    return;
+    return v1;
 }
 
 int8_t class_146323560__vf3(uint64_t a1, uint32_t a2)

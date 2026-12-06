@@ -18,7 +18,7 @@ void sub_140527b80(void)
     void *v1;
     uint64_t v2;
     struct s_140527b80_32 *v3;
-    uint32_t v4;
+    uint32_t v4, v6;
     int32_t v5;
 
     if (*(uint32_u *)&g_148564294 == 0) {
@@ -28,12 +28,11 @@ void sub_140527b80(void)
     v2 = 0;
     do {
         v3 = *(ptr_u *)v1;
-        v4 = v3->f0x20_32;
+        v4 = atomic_add32((uint64_t)&v3->f0x20_32, 1);
         v5 = v4 + 1;
-        v3->f0x20_32 = v5;
         if (!((v4 == -1) | ((v5 < 0) ^ add_overflow_s32(v4, 1)))) {
             sub_1402a1be0(v3->f0x28_64, 1);
-            v3->f0x24_32 = v3->f0x24_32 - 1;
+            v6 = atomic_add32((uint64_t)&v3->f0x24_32, 0xffffffff);
         }
         sub_140527be0(*(uint64_u *)v1);
         v2 = v2 + 1;

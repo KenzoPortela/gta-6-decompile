@@ -191,5 +191,5 @@ uint64_t sub_145224180(struct s_145224180_0 *a1)
     v56 = v55 + ((uint32_t)(uint16_t)v54 << 4);
     *(ptr_u *)v56 = a1;
     *(uint32_u *)(v56 + 8) = 4;
-    return sub_144d9dab0(v3);
+    return sub_144d9dab0(v3, __noarg);
 }

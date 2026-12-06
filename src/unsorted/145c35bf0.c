@@ -21,15 +21,15 @@
 
 void sub_145c35bf0(struct s_145c35bf0_0 *a1, uint64_t a2)
 {
-    void *v1, *v3, *v5, *v8;
+    void *v1, *v3, *v6, *v9;
     uint16_t v2;
-    uint64_t v4;
-    struct s_14056eb30_0 *v6;
+    uint64_t v4, v5;
     struct s_14056eb30_0 *v7;
-    struct s_14056eb30_0 *v9;
+    struct s_14056eb30_0 *v8;
     struct s_14056eb30_0 *v10;
     struct s_14056eb30_0 *v11;
     struct s_14056eb30_0 *v12;
+    struct s_14056eb30_0 *v13;
     uint64_t local_270;
     uint8_t local_268[20];
     uint8_t local_250[20];
@@ -50,21 +50,22 @@ void sub_145c35bf0(struct s_145c35bf0_0 *a1, uint64_t a2)
     v2 = a1->f0x128_16;
     if (v2 != 0) {
         v3 = (void *)a1->f0x120_64;
-        v4 = 0;
+        v4 = (uint32_t)v2 << 3;
+        v5 = 0;
         for (;;) {
-            v5 = *(ptr_u *)(v3 + v4);
-            if (v5 == v1) {
+            v6 = *(ptr_u *)(v3 + v5);
+            if (v6 == v1) {
                 sub_144fb0750(v1);
                 return;
             }
-            if (((v5 == NULL) | (v1 == NULL)) == 0) {
-                if ((uint32_t)strcmp(v5, v1) == 0) {
+            if (((v6 == NULL) | (v1 == NULL)) == 0) {
+                if ((uint32_t)strcmp(v6, v1) == 0) {
                     sub_144fb0750(v1);
                     return;
                 }
             }
-            v4 = v4 + 8;
-            if ((uint32_t)v2 << 3 == v4) break;
+            v5 = v5 + 8;
+            if (v4 == v5) break;
         }
     }
     sub_141b83c60((void *)a1 + 288, &local_270);
@@ -110,40 +111,40 @@ void sub_145c35bf0(struct s_145c35bf0_0 *a1, uint64_t a2)
         sub_141d49b50(local_148, 260, a2);
         a2 = (uint64_t)local_148;
     }
-    v6 = (struct s_14056eb30_0 *)sub_140643cd0();
-    if ((uint8_t)sub_14056eb10(v6, a2, "zmt") == 0) {
-        v7 = (struct s_14056eb30_0 *)sub_140643cd0();
-        if ((uint8_t)sub_14056eb10(v7, a2, "meta") != 0) {
-            v8 = (void *)"meta";
+    v7 = (struct s_14056eb30_0 *)sub_140643cd0();
+    if ((uint8_t)sub_14056eb10(v7, a2, "zmt") == 0) {
+        v8 = (struct s_14056eb30_0 *)sub_140643cd0();
+        if ((uint8_t)sub_14056eb10(v8, a2, "meta") != 0) {
+            v9 = (void *)"meta";
         } else {
-            v9 = (struct s_14056eb30_0 *)sub_140643cd0();
-            if ((uint8_t)sub_14056eb10(v9, a2, "pso.meta") != 0) {
-                v8 = (void *)"pso.meta";
+            v10 = (struct s_14056eb30_0 *)sub_140643cd0();
+            if ((uint8_t)sub_14056eb10(v10, a2, "pso.meta") != 0) {
+                v9 = (void *)"pso.meta";
             } else {
-                v10 = (struct s_14056eb30_0 *)sub_140643cd0();
-                if ((uint8_t)sub_14056eb10(v10, a2, "xml") != 0) {
-                    v8 = (void *)"xml";
+                v11 = (struct s_14056eb30_0 *)sub_140643cd0();
+                if ((uint8_t)sub_14056eb10(v11, a2, "xml") != 0) {
+                    v9 = (void *)"xml";
                 } else {
-                    v11 = (struct s_14056eb30_0 *)sub_140643cd0();
-                    if ((uint8_t)sub_14056eb10(v11, a2, "json") != 0) {
-                        v8 = (void *)"json";
+                    v12 = (struct s_14056eb30_0 *)sub_140643cd0();
+                    if ((uint8_t)sub_14056eb10(v12, a2, "json") != 0) {
+                        v9 = (void *)"json";
                     } else {
-                        v12 = (struct s_14056eb30_0 *)sub_140643cd0();
-                        if ((uint8_t)sub_14056eb10(v12, a2, &g_14678d1bb) == 0) {
+                        v13 = (struct s_14056eb30_0 *)sub_140643cd0();
+                        if ((uint8_t)sub_14056eb10(v13, a2, &g_14678d1bb) == 0) {
                             sub_145c36050(local_268);
                             v1 = (void *)local_270;
                             sub_144fb0750(v1);
                             return;
                         }
-                        v8 = (void *)&g_14678d1bb;
+                        v9 = (void *)&g_14678d1bb;
                     }
                 }
             }
         }
     } else {
-        v8 = (void *)"zmt";
+        v9 = (void *)"zmt";
     }
-    if ((uint8_t)sub_145c35fd0(a2, v8, local_268) == 0) {
+    if ((uint8_t)sub_145c35fd0(a2, v9, local_268) == 0) {
         sub_145c36050(local_268);
         v1 = (void *)local_270;
         sub_144fb0750(v1);

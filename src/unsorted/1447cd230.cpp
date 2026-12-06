@@ -8,7 +8,7 @@ int8_t class_14667b360::vf14(uint16_t a2)
 {
     struct s_1447cd230_32 *v1;
 
-    v1 = ((struct s_140003c30_33 *)(*(ptr_u *)(this->f0x70_64 + ((uint64_t)a2 << 3))));
+    v1 = *(ptr_u *)(this->f0x70_64 + ((uint64_t)a2 << 3));
     if (v1 == NULL) {
         return 0;
     }

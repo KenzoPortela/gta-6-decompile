@@ -52,7 +52,7 @@ struct s_14001cf20_0;
 extern const uint8_t g_146485400[];
 extern const uint8_t g_146485420[];
 
-void sub_14367d460(void);
+struct class_146485420 *sub_14367d460(void);
 void sub_14367d490(uint64_t a1, struct class_146485420 *a2);
 uint64_t sub_14367d4a0(void);
 struct class_14659e650 *class_146485400__vf1(void);

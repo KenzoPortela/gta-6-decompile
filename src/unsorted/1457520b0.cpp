@@ -7,13 +7,13 @@
 #include "unsorted/141332950.h"
 #include "unsorted/144d9dab0.h"
 
-void class_1462b07f0::vf7()
+uint64_t class_1462b07f0::vf7()
 {
     void *v1;
 
     sub_1413328d0(this);
-    v1 = ((char *)((void *)this)) + 216;
-    sub_140004b40(((struct s_140004b40_0 *)(v1)));
-    sub_141332950(this, ((struct s_141332950_1 *)(((char *)((void *)this)) + 120)));
-    sub_144d9dab0(((struct s_140004b40_0 *)(v1))); return;
+    v1 = (void *)this + 216;
+    sub_140004b40(v1);
+    sub_141332950(this, (void *)this + 120);
+    return sub_144d9dab0(v1);
 }

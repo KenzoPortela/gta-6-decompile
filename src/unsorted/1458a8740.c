@@ -11,18 +11,18 @@
 #include "unsorted/1425d5260.h"
 #include "unsorted/1457d85f0.h"
 
-void sub_1458a8740(uint64_t a1, struct s_1458a8740_1 *a2, struct s_1458a8740_2 *a3, uint32_t a4)
+uint64_t sub_1458a8740(uint64_t a1, struct s_1458a8740_1 *a2, struct s_1458a8740_2 *a3, uint32_t a4)
 {
     void *v1;
 
     v1 = (void *)a2->f0x40_64;
-    sub_1458a8770((uint64_t)a4 * 56 + a3->f0x30_64, a2->f0x50_32, a2->f0x48_64, v1); return;
+    return sub_1458a8770((uint64_t)a4 * 56 + a3->f0x30_64, a2->f0x50_32, a2->f0x48_64, v1);
 }
 
-void sub_1458a8770(struct s_1458a8770_0 *a1, uint128_t a2, void *a3, void *a4)
+uint64_t sub_1458a8770(struct s_1458a8770_0 *a1, uint128_t a2, void *a3, void *a4)
 {
     uint8_t v1;
-    uint32_t v2, v6, v7, v8, v10, v13, v14;
+    uint32_t v2, v6, v7, v8, v10, v13;
     uint64_t v3;
     int32_t v4, v5;
     void *v9;
@@ -35,10 +35,10 @@ void sub_1458a8770(struct s_1458a8770_0 *a1, uint128_t a2, void *a3, void *a4)
     v2 = a1->f0x0_32;
     v3 = sub_1457d8610(v2, v1);
     if (0.0f >= as_f32((uint32_t)a2)) {
-        return;
+        return v3;
     }
     if ((uint8_t)v3 == 0) {
-        return;
+        return v3;
     }
     v4 = a1->f0x8_32;
     v5 = v4 < 9 ? v4 : 9;
@@ -67,14 +67,14 @@ void sub_1458a8770(struct s_1458a8770_0 *a1, uint128_t a2, void *a3, void *a4)
     v13 = a1->f0x34_32;
     if (v13 < 4) {
         sub_1425d5190(v12, *(uint32_u *)(a3 + ((uint64_t)v13 << 2)), a1->f0x2c_32, a1->f0x30_32, (uint32_t)a2);
-        v14 = a1->f0x34_32;
+        v3 = a1->f0x34_32;
     } else {
-        v14 = v13;
+        v3 = v13;
     }
-    if ((v14 & 0xfffffffc) == 4) {
-        sub_1425d5260(v12, *(uint32_u *)(a3 + ((uint64_t)v14 << 2)), a1->f0x2c_32, a1->f0x30_32, (uint32_t)a2);
+    if (((uint32_t)v3 & 0xfffffffc) == 4) {
+        v3 = sub_1425d5260(v12, *(uint32_u *)(a3 + ((uint64_t)(uint32_t)v3 << 2)), a1->f0x2c_32, a1->f0x30_32, (uint32_t)a2);
     }
-    return;
+    return v3;
 }
 
 void sub_1458a8920(struct s_1458a8920_0 *a1, uint32_t a2, void *a3)
@@ -85,17 +85,10 @@ void sub_1458a8920(struct s_1458a8920_0 *a1, uint32_t a2, void *a3)
     return;
 }
 
-uint128_t sub_1458a8950(struct s_1458a8950_0 *a1, uint128_t a2)
+void sub_1458a8950(struct s_1458a8950_0 *a1, uint128_t a2)
 {
-    float v1;
-    uint128_t v2;
-
-    v1 = a1->f0x44_f32;
-    if (!(v1 > as_f32((uint32_t)a2))) {
-        v2 = (uint128_t)as_u32(v1);
-    } else {
-        v2 = ~insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)a2))), 0, 32);
-        a1->f0x44_32 = v2;
+    if (a1->f0x44_f32 > as_f32((uint32_t)a2)) {
+        a1->f0x44_32 = ~insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)a2))), 0, 32);
     }
-    return v2;
+    return;
 }

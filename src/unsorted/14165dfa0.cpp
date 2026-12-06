@@ -15,7 +15,7 @@ struct class_14646f810 *class_14646f810::deleting_dtor(uint32_t a2)
     struct s_14165dfa0_32 *v3;
     uint32_t v4;
 
-    self->vt = ((struct class_14646f810_vtbl *)((void *)&g_14646f810));
+    self->vt = (void *)&g_14646f810;
     v1 = self->f0x6a8_64;
     if (v1 != 0) {
         sub_144d9c130(v1);
@@ -27,15 +27,14 @@ struct class_14646f810 *class_14646f810::deleting_dtor(uint32_t a2)
     }
     v3 = (struct s_14165dfa0_32 *)self->f0x140_64;
     if (v3 != NULL) {
-        v4 = v3->f0x8_32;
-        v3->f0x8_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1);
         }
     }
     ((struct class_14646d8b0 *)((struct class_14646d8b0 *)self))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(self)));
+        sub_144d9c130(self, 208);
     }
     return self;
 }

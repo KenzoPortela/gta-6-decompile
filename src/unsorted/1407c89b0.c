@@ -17,17 +17,16 @@
 #include "unsorted/144fdb460.h"
 #include "unsorted/14501bbd0.h"
 
-uint128_t sub_1407c89b0(struct s_1407c89b0_0 *a1, uint8_t a2)
+void sub_1407c89b0(struct s_1407c89b0_0 *a1, uint8_t a2)
 {
-    uint128_t xmm0;
     struct s_1407c89b0_32 *v1;
     struct s_1407c89b0_33 *v2;
     void *v3, *v4;
-    uint64_t v5, v8;
-    struct s_1407c89b0_36 *v6;
-    int8_t v7;
-    struct s_1407c89b0_35 *v9;
-    struct s_14103fa80_0 *v10;
+    struct s_1407c89b0_36 *v5;
+    int8_t v6;
+    uint64_t v7;
+    struct s_1407c89b0_35 *v8;
+    struct s_14103fa80_0 *v9;
 
     v1 = (struct s_1407c89b0_32 *)a1->f0x8_64;
     v2 = (struct s_1407c89b0_33 *)sub_144da6540(v1->f0x9c_32);
@@ -38,19 +37,18 @@ uint128_t sub_1407c89b0(struct s_1407c89b0_0 *a1, uint8_t a2)
     }
     if (*(uint8_t *)(v3 + 4736) != 1 || *(uint8_t *)(v3 + 4737) == 1) {
         v4 = (void *)a1 + 3936;
-        if (__builtin_expect(!!((uint8_t)sub_14501bbd0(a1->f0xfc0_32, a1->f0x1010_8) != 0), 0)) {
-            v5 = ((int32_t (*)(FD_ANYARGS))sub_140769570)(v1,   &xmm0);
-            if ((uint8_t)v5 != 0 && a1->f0x16bc_8 >= 192) {
-                return xmm0;
+        if ((uint8_t)sub_14501bbd0(a1->f0xfc0_32, a1->f0x1010_8) != 0) {
+            if ((uint8_t)sub_140769570(v1) != 0 && a1->f0x16bc_8 >= 192) {
+                return;
             }
-            v6 = (struct s_1407c89b0_36 *)sub_144de7c70(a1->f0xfc0_32);
-            v7 = a1->f0x16b0_8;
-            if (v7 < 0) {
-                a1->f0x16b0_8 = v7 & 0x7f;
-                if (v6 != NULL) {
-                    v8 = sub_144fa0d70(v6->f0x9c_32);
-                    if (v8 != 0) {
-                        *(uint128_t *)(v8 + 96) = 0;
+            v5 = (struct s_1407c89b0_36 *)sub_144de7c70(a1->f0xfc0_32);
+            v6 = a1->f0x16b0_8;
+            if (v6 < 0) {
+                a1->f0x16b0_8 = v6 & 0x7f;
+                if (v5 != NULL) {
+                    v7 = sub_144fa0d70(v5->f0x9c_32);
+                    if (v7 != 0) {
+                        *(uint128_t *)(v7 + 96) = 0;
                     }
                 }
             }
@@ -62,20 +60,20 @@ uint128_t sub_1407c89b0(struct s_1407c89b0_0 *a1, uint8_t a2)
                 sub_14351a0c0(a1);
             }
         }
-        if (__builtin_expect(!!((uint8_t)sub_141039b80(v1) != 0), 0)) {
+        if ((uint8_t)sub_141039b80(v1) != 0) {
             sub_1407c8cc0(a1, a2);
             if (a2 != 0) {
-                v9 = (struct s_1407c89b0_35 *)sub_144da6540(v1->f0x9c_32);
-                if (__builtin_expect(!!(v9 == NULL), 0)) {
-                    v10 = NULL;
+                v8 = (struct s_1407c89b0_35 *)sub_144da6540(v1->f0x9c_32);
+                if (v8 == NULL) {
+                    v9 = NULL;
                 } else {
-                    v10 = (struct s_14103fa80_0 *)v9->f0x10b0_64;
+                    v9 = (struct s_14103fa80_0 *)v8->f0x10b0_64;
                 }
-                sub_141041590(v10, 1);
-                sub_14103fa80(v10);
+                sub_141041590(v9, 1);
+                sub_14103fa80(v9);
             }
         }
-        if (__builtin_expect(!!(a1->f0x13d1_8 == 1), 0)) {
+        if (a1->f0x13d1_8 == 1) {
             sub_14351a0d0(a1, 0, 0, 0);
             a1->f0x13d4_32 = 0;
         }
@@ -110,29 +108,29 @@ uint128_t sub_1407c89b0(struct s_1407c89b0_0 *a1, uint8_t a2)
         a1->f0x13d2_8 = 0;
         a1->f0x1678_32 = 0;
         sub_1407c8c80(a1);
-        return sub_1407c8c60(a1);
+        sub_1407c8c60(a1); return;
     }
-    return xmm0;
+    return;
 }
 
-uint128_t sub_1407c8c60(struct s_1407c8c60_0 *a1)
+void sub_1407c8c60(struct s_1407c8c60_0 *a1)
 {
     a1->f0x1344_8 = 0;
     *(uint128_t *)((void *)a1 + 4944) = 0;
-    return 0;
+    return;
 }
 
-uint128_t sub_1407c8c80(struct s_1407c8c80_0 *a1)
+void sub_1407c8c80(struct s_1407c8c80_0 *a1)
 {
     a1->f0x12e0_16 = 0;
     *(uint128_t *)((void *)a1 + 4816) = 0;
-    return 0;
+    return;
 }
 
-int32_t sub_1407c8ca0(struct s_1407c8ca0_0 *a1)
+void sub_1407c8ca0(struct s_1407c8ca0_0 *a1)
 {
     a1->f0xe33_16 = 0;
     a1->f0xe35_8 = 0;
     a1->f0xe37_8 = 0;
-    return 0;
+    return;
 }

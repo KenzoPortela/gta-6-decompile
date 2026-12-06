@@ -8,10 +8,9 @@ extern "C" {
 #define s_1450507e0_0 s_1400b3550_1
 
 
-struct s_140101200_32;
 struct s_1400b3550_1;
 
-struct s_145050780_16 *sub_145050780(struct s_1450507e0_0 *a1, void *a2, void *a3);
+void sub_145050780(struct s_1450507e0_0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

@@ -17,7 +17,7 @@ extern uint64_t g_1474f8b38;
 extern uint64_t g_149e24df0;
 
 void sub_1422af6a0(struct s_1422af6a0_0 *a1, uint64_t a2);
-void sub_1422af960(void *a1);
+uint64_t sub_1422af960(void *a1);
 
 #ifdef __cplusplus
 }

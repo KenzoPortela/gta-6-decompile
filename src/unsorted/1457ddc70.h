@@ -52,7 +52,7 @@ void sub_1457ddc70(struct s_1457ddc70_0 *a1);
 void sub_1457ddd50(struct s_1457ddd50_0 *a1);
 uint64_t sub_1457dddf0(uint32_t a1);
 uint64_t sub_1457dde40(void);
-int8_t sub_1457ddfb0(struct s_1457ddfb0_0 *a1, struct s_1457ddfb0_1 *a2);
+void sub_1457ddfb0(struct s_1457ddfb0_0 *a1, struct s_1457ddfb0_1 *a2);
 
 #ifdef __cplusplus
 }

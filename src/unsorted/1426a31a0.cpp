@@ -5,12 +5,12 @@
 #include "unsorted/14086fec0.h"
 #include "unsorted/141a9dbc0.h"
 
-void class_146214eb0::class_1462adee0__vf140_off1()
+struct class_146214eb0 *class_146214eb0::class_1462adee0__vf140_off1()
 {
-    struct s_1426a31a0_32 *v1;
+    struct s_1426a31a0_16 *v1;
     uint32_t local_14;
 
-    v1 = (struct s_1426a31a0_32 *)sub_140871a00();
+    v1 = (struct s_1426a31a0_16 *)sub_140871a00();
     if (v1 != NULL) {
         local_14 = this->f0xc0_32;
         ((struct class_146214eb0 *)((struct class_146214eb0 *)v1))->ctor(&local_14);
@@ -18,5 +18,5 @@ void class_146214eb0::class_1462adee0__vf140_off1()
         v1->f0x10_32 = 6;
         v1->f0xb8_64 = this->f0xb8_64;
     }
-    return;
+    return v1;
 }

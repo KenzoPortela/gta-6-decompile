@@ -22,7 +22,7 @@ struct s_14018a7e0_32;
 struct s_1459baad0_0;
 
 void sub_1459ba9b0(void);
-uint64_t sub_1459baad0(struct s_1459baad0_0 *a1, struct s_145543660_0 *a2);
+void sub_1459baad0(struct s_1459baad0_0 *a1, struct s_145543660_0 *a2);
 
 #ifdef __cplusplus
 }

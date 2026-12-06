@@ -115,7 +115,7 @@ struct s_1400016d0_33;
 
 void sub_143d12610(struct s_143d12610_0 *a1, struct s_143d12680_1 *a2);
 void sub_143d12680(struct s_143d12680_0 *a1, struct s_143d12680_1 *a2);
-int8_t sub_143d12710(struct s_143d12710_0 *a1, struct s_143d12710_1 *a2);
+void sub_143d12710(struct s_143d12710_0 *a1, struct s_143d12710_1 *a2);
 void sub_143d127f0(uint32_t a1, uint32_t a2);
 __regs_t sub_143d12880(struct s_143d12880_0 *a1, uint32_t a2);
 void sub_143d12a40(struct s_143d12a40_0 *a1, struct s_1406ca320_0 *a2);
@@ -124,7 +124,7 @@ int32_t sub_143d12cc0(struct s_1406ca320_0 *a1, uint32_t a2);
 void sub_143d12d10(struct s_143d12d10_0 *a1, uint32_t a2);
 void sub_143d12d80(struct s_143d12d80_0 *a1, struct s_143d12d80_1 *a2);
 void sub_143d131d0(struct s_143d131d0_0 *a1, struct s_143d131d0_1 *a2);
-int8_t sub_143d132e0(struct s_143d132e0_0 *a1, struct s_143d132e0_1 *a2);
+void sub_143d132e0(struct s_143d132e0_0 *a1, struct s_143d132e0_1 *a2);
 __regs_t sub_143d13430(struct s_143d13430_0 *a1);
 
 #ifdef __cplusplus

@@ -11,7 +11,7 @@ struct class_146218dc0 *class_146218dc0::ctor(uint32_t a2, uint32_t a3)
 
     local_c = a2;
     ((struct class_146218940 *)((struct class_146218940 *)this))->ctor(&local_c, a3);
-    this->vt = ((struct class_146218dc0_vtbl *)((void *)&g_146218dc0));
+    this->vt = (void *)&g_146218dc0;
     this->f0x10_32 = 51;
     return this;
 }

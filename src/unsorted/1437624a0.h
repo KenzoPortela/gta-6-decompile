@@ -85,7 +85,7 @@ struct s_1437624a0_0;
 struct s_1437624a0_0;
 
 void sub_1437624a0(struct s_1437624a0_0 *a1);
-void sub_1437625e0(void);
+struct s_145c709a0_0 *sub_1437625e0(void);
 void sub_143762610(uint64_t a1, struct s_145c709a0_0 *a2);
 void sub_143762620(uint64_t a1, struct s_1437624a0_0 *a2);
 

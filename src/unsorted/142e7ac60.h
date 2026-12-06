@@ -52,7 +52,7 @@ extern uint64_t g_147ed0458;
 
 void sub_142e7ac60(struct s_142e7ac60_0 *a1);
 int8_t sub_142e7acd0(struct s_142e7acd0_0 *a1);
-void sub_142e7ad10(uint64_t a1);
+int8_t sub_142e7ad10(uint64_t a1);
 void sub_142e7adc0(uint64_t a1, struct s_142e7adc0_1 *a2);
 void sub_142e7ae30(void);
 

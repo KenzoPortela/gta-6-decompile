@@ -28,7 +28,9 @@ int8_t sub_141921be0(void *a1, struct s_141921be0_1 *a2, struct s_141921be0_2 *a
     if (!v4 && v3 == 0) {
         return 0;
     }
-    if (v4 || v3 != 1) {
+    if (v4) {
+        v5 = v2;
+    } else if (v3 != 1) {
         v5 = v2;
     } else {
         v5 = sub_141921c50(a1 + 1360);

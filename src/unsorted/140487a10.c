@@ -4,9 +4,9 @@
 #include "unsorted/14000ae60.h"
 #include "unsorted/140229100.h"
 
-void sub_140487a10(void)
+int8_t sub_140487a10(void)
 {
-    sub_140487a30(*(uint64_u *)(*(uint64_u *)&g_14a9e88c0 + 0xb4f0)); return;
+    return sub_140487a30(*(uint64_u *)(*(uint64_u *)&g_14a9e88c0 + 0xb4f0));
 }
 
 int8_t sub_140487a30(uint64_t a1)

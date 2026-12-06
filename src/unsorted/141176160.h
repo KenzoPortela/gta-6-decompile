@@ -28,8 +28,8 @@ struct s_1411762a0_0;
 struct s_1411762c0_0;
 
 void sub_141176160(struct s_141176160_0 *a1, uint128_t a2);
-float sub_1411762a0(struct s_1411762a0_0 *a1, float a2);
-uint128_t sub_1411762c0(struct s_1411762c0_0 *a1, float a2);
+void sub_1411762a0(struct s_1411762a0_0 *a1, float a2);
+void sub_1411762c0(struct s_1411762c0_0 *a1, float a2);
 
 #ifdef __cplusplus
 }

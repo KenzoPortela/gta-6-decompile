@@ -8,13 +8,15 @@
 
 void class_146398d60::sub_145d21ef0()
 {
-    uint32_t v1;
+    void *v1;
+    uint32_t v2;
 
-    sub_140beb460(((struct s_1409ab5e0_0 *)(((char *)((void *)this)) + 0x2918)));
-    sub_141ae3910(((struct s_141ae3910_0 *)(((char *)((void *)this)) + 9136)));
-    v1 = this->f0x2928_32;
-    if (v1 != -1) {
-        sub_1400771a0(v1); return;
+    v1 = (void *)this + 9136;
+    sub_140beb460((void *)this + 0x2918);
+    sub_141ae3910(v1);
+    v2 = this->f0x2928_32;
+    if (v2 != -1) {
+        sub_1400771a0(v2); return;
     }
     return;
 }

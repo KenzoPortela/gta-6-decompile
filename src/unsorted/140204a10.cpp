@@ -13,9 +13,9 @@
 #include "unsorted/1450cc250.h"
 #include "unsorted/1450cc2d0.h"
 
-void sub_140204a10(struct s_140204a20_0 *a1, struct s_140204a20_1 *a2)
+uint64_t sub_140204a10(struct s_140204a20_0 *a1, struct s_140204a20_1 *a2)
 {
-    sub_140204a20(a1, a2); return;
+    return ((uint64_t)(sub_140204a20(a1, a2)));
 }
 
 struct class_146676580 *sub_140204a20(struct s_140204a20_0 *a1, struct s_140204a20_1 *a2)
@@ -30,7 +30,7 @@ struct class_146676580 *sub_140204a20(struct s_140204a20_0 *a1, struct s_140204a
     }
     sub_144ff2000(v2, ((void *)(a2->f0x8_64)));
     sub_140204b70(v2, ((struct s_1400189b0_35 *)(sub_1450cc250(a2, a1->f0x8_32, ((struct s_140005030_32 *)(((char *)((void *)a1)) + 16))))));
-    sub_144ff2930(((struct class_146676680 *)(v2)), ((struct class_146676680 *)(sub_144ff1d80(((struct s_1409f8970_34 *)(((char *)((void *)a1)) + (int32_t)a1->f0xc_32 + 12)), ((struct s_144ff1d80_1 *)(a2))))), 1);
+    sub_144ff2930(((struct class_146676680 *)(v2)), sub_144ff1d80(((struct s_1409f8970_34 *)(((char *)((void *)a1)) + (int32_t)a1->f0xc_32 + 12)), ((struct s_144ff1d80_1 *)(a2))), 1);
     return v2;
 }
 
@@ -47,9 +47,9 @@ struct class_146676580 *class_146676580::ctor(void *a2)
     return this;
 }
 
-void sub_140204af0(void *a1, uint32_t a2, uint32_t a3, uint64_t a4)
+uint64_t sub_140204af0(void *a1, uint32_t a2, uint32_t a3, uint64_t a4)
 {
-    ((fn_t)*(uint64_u *)a1)(a2, a3, a4, a4); return;
+    return ((fn_t)*(uint64_u *)a1)(a2, a3, a4, a4);
 }
 
 uint64_t sub_140204b00(uint32_t a1, uint32_t a2, struct s_1450cc2d0_0 *a3)
@@ -79,20 +79,19 @@ uint64_t sub_140204b50(uint32_t a1, uint32_t a2)
 void sub_140204b70(struct class_146676580 *a1, struct s_140204b70_1 *a2)
 {
     struct s_140204b70_1 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = (struct s_140204b70_1 *)a1->f0x40_64;
     if (v1 == a2) {
         return;
     }
     if (a2 != NULL) {
-        a2->f0x10_32 = a2->f0x10_32 + 1;
+        v2 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
         v1 = (struct s_140204b70_1 *)a1->f0x40_64;
     }
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
-        if (v2 == 1) {
+    if (v1 != NULL) {
+        v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+        if (v3 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
     }

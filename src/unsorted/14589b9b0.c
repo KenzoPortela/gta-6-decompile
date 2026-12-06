@@ -20,8 +20,8 @@ struct s_14589b9b0_0 *sub_14589b9b0(struct s_14589b9b0_0 *a1)
                 a1->f0x4_32 = v5;
                 v4 = v5;
             }
-            if (v4 == 0) break;
             v3 = v3 + 64;
+            if (v4 == 0) break;
         }
     }
     if ((uint64_t)a1 + 32 != (uint64_t)v1 && v1 != NULL) {

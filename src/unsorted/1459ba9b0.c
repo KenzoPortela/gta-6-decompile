@@ -80,14 +80,13 @@ void sub_1459ba9b0(void)
     }
 }
 
-uint64_t sub_1459baad0(struct s_1459baad0_0 *a1, struct s_145543660_0 *a2)
+void sub_1459baad0(struct s_1459baad0_0 *a1, struct s_145543660_0 *a2)
 {
     uint32_t v1;
 
     v1 = a1->f0xbc_32;
     if (v1 != 0) {
-        a2 = (struct s_145543660_0 *)sub_145543660(a2, v1);
-        a1->f0xd0_64 = (uint64_t)a2;
+        a1->f0xd0_64 = sub_145543660(a2, v1);
     }
-    return (uint64_t)a2;
+    return;
 }

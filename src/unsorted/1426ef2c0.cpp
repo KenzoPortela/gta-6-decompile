@@ -56,7 +56,7 @@ int32_t class_14621b180::vf86(struct s_140291880_0 *a2)
         if (v6 == 0x1ffff) {
             return 163;
         }
-        v7 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe8c8));
+        v7 = *(ptr_u *)&g_14abbe8c8;
         v8 = v6 & 0x1ffff;
         v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
         if ((~v9 & v7->f0x30_32) != 0) {
@@ -71,16 +71,16 @@ int32_t class_14621b180::vf86(struct s_140291880_0 *a2)
         if (v12 == NULL) {
             return 163;
         }
-        v13 = ((char *)(v12)) + v8 * v7->f0x8_32;
-        v14 = (struct s_1426ef2c0_35 *)sub_144f855e0(*(uint32_u *)(((char *)(v13)) + 156));
+        v13 = v12 + v8 * v7->f0x8_32;
+        v14 = (struct s_1426ef2c0_35 *)sub_144f855e0(*(uint32_u *)(v13 + 156));
         if (v14 != NULL) {
             if (v14->f0x1e0_8 == 31) {
                 return 526;
             }
         }
-        v15 = *(uint8_t *)(((char *)(v13)) + 250);
+        v15 = *(uint8_t *)(v13 + 250);
         if (v15 <= 6 && ((uint32_t)98 >> ((uint32_t)v15 & 0x1f)) & 1) {
-            if ((uint8_t)VCALL(v13, 144)(v13, 1, v10, v11)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 144))(v13, 1, v10, v11)   != 0) {
                 return 527;
             }
         }

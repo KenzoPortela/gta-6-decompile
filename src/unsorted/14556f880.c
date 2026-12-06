@@ -35,7 +35,11 @@ int32_t sub_14556f880(uint32_t a1)
         return v3;
     }
     v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
-    if (((v6 >> 17) & 0x3ff) != v2 >> 22 || (v7 = v5->f0x30_32, (v6 & v7) != v7)) {
+    if (((v6 >> 17) & 0x3ff) != v2 >> 22) {
+        return v3;
+    }
+    v7 = v5->f0x30_32;
+    if ((v6 & v7) != v7) {
         return v3;
     }
     v8 = (void *)v5->f0x0_64;

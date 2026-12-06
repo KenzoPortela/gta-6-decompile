@@ -6,7 +6,7 @@ extern "C" {
 #define s_1416fb160_32 s_140001440_32
 #define s_1416fb160_33 s_1405d1950_33
 #define s_1416fb160_34 s_140001440_34
-#define s_1416fb160_35 s_140096f50_198
+#define s_1416fb160_35 s_140096f50_193
 
 #define FD_SLOTS_class_1466173d0 \
     fn_t vf0; \

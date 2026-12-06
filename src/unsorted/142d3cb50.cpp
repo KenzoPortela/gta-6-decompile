@@ -5,6 +5,7 @@
 #include "unsorted/140004ce0.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/14040ae40.h"
+#include "unsorted/1410ea7d0.h"
 #include "unsorted/1414f2170.h"
 #include "unsorted/141773b30.h"
 #include "unsorted/141bab940.h"
@@ -17,16 +18,17 @@ uint64_t class_1463721f0__vf11(uint64_t a1, uint64_t a2, struct s_142d3cb50_2 *a
     struct s_142d3cb50_34 *v2;
     struct s_142d3cb50_35 *v3;
     uint32_t v4, v8, v9, v12;
-    uint64_t v5, v7, v15;
+    uint64_t v5, v7;
     struct s_142d3cb50_38 *v6;
     uint8_t v10;
     struct s_142d3cb50_37 *v11;
     uint128_t v13, v14;
+    struct class_146663950 *v15;
     uint128_t local_240;
     uint64_t local_230;
     uint8_t local_228[312];
 
-    v1 = (struct s_142d3cb50_33 *)sub_1414f2700(((void *)(a3->f0x0_64)), a3->f0x8_32);
+    v1 = (struct s_142d3cb50_33 *)sub_1414f2700(a3->f0x0_64, a3->f0x8_32);
     if (v1 == NULL) {
         return 0;
     }
@@ -45,7 +47,7 @@ uint64_t class_1463721f0__vf11(uint64_t a1, uint64_t a2, struct s_142d3cb50_2 *a
     v4 = *(uint32_u *)&local_228[64];
     v5 = (uint64_t)v4 & 0x1ffff;
     if (v5 != 0x1ffff) {
-        v6 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3))));
+        v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
         if (v6 == NULL) {
             v7 = 0;
         } else {
@@ -58,7 +60,7 @@ uint64_t class_1463721f0__vf11(uint64_t a1, uint64_t a2, struct s_142d3cb50_2 *a
     }
     if (v7 != (uint64_t)v3) {
         v10 = v3->f0x30_8;
-        v11 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v10 << 3))));
+        v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v10 << 3));
         v12 = (uint32_t)(((uint64_t)v3 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;
         *(uint32_u *)&local_228[64] = (((uint32_t)v10 & 0x1f) << 17) | ((*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2)) << 5) & 0xffc00000) | v12;
     }
@@ -77,6 +79,6 @@ uint64_t class_1463721f0__vf11(uint64_t a1, uint64_t a2, struct s_142d3cb50_2 *a
         *(uint128_u *)&local_228[184] = v14;
     }
     *(uint32_u *)&local_228[308] = 0x40000000;
-    v15 = ((uint64_t)(sub_141bab940(((struct s_1417731a0_1 *)(local_228)))));
-    return v15;
+    v15 = (struct class_146663950 *)sub_141bab940(local_228);
+    return (uint64_t)v15;
 }

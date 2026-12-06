@@ -13,7 +13,7 @@ void class_1463def10::sub_140f1f880()
     int32_t v10, v12;
 
     v1 = self->f0x190_8;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         v2 = 0;
         v3 = 3;
         v4 = 0x3f800000;
@@ -25,10 +25,10 @@ void class_1463def10::sub_140f1f880()
     v5 = self->f0x254_f32;
     v6 = self->f0x1ec_f32;
     v7 = self->f0x1e8_f32;
-    *(uint128_u *)(((char *)((void *)self)) + 260) = *(uint128_u *)&self->f0x240_64;
+    *(uint128_u *)((void *)self + 260) = *(uint128_u *)&self->f0x240_64;
     self->f0x114_32 = self->f0x250_32;
     self->f0x118_32 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v5 < v7), (uint128_t)as_u32(v7), (uint128_t)as_u32(f32_min_x86(v6, v5)));
-    *(uint128_u *)(((char *)((void *)self)) + 284) = *(uint128_u *)&self->f0x258_64;
+    *(uint128_u *)((void *)self + 284) = *(uint128_u *)&self->f0x258_64;
     self->f0x12c_64 = self->f0x268_64;
     v8 = self->f0x169_8;
     self->f0xd4_64 = self->f0x240_64;

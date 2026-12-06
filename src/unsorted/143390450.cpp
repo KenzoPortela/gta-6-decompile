@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/143390450.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/1400095e0.h"
 #include "unsorted/1400f0220.h"
 #include "unsorted/14010e490.h"
@@ -31,27 +30,27 @@ void sub_143390450(struct s_143390450_0 *a1, uint32_t a2, void *a3, void *a4, ui
     *(uint32_u *)a3 = 0xffffffff;
     *(uint128_t *)a4 = 0;
     *(uint64_u *)v1 = 0;
-    *(uint64_u *)(((char *)(v1)) + 8) = 0x3f80000000000000;
+    *(uint64_u *)(v1 + 8) = 0x3f80000000000000;
     if (a1 == NULL) {
         return;
     }
     ((struct class_1463e2020 *)((struct class_1463e2020 *)local_c0))->ctor_117();
     for (;;) {
-        if ((uint8_t)sub_144e681a0(a1->f0x9c_32, ((struct s_144e68240_1 *)(local_c0))) == 0) break;
-        if ((uint8_t)sub_145577ad0(((void *)(*(uint64_u *)&local_c0[32]))) == 0) {
-            if ((uint8_t)sub_145577af0(((void *)(*(uint64_u *)&local_c0[32]))) == 0) continue;
+        if ((uint8_t)sub_144e681a0(a1->f0x9c_32, local_c0) == 0) break;
+        if ((uint8_t)sub_145577ad0(*(uint64_u *)&local_c0[32]) == 0) {
+            if ((uint8_t)sub_145577af0(*(uint64_u *)&local_c0[32]) == 0) continue;
         }
-        v2 = (struct s_143390450_32 *)sub_1432eb090(((void *)(*(uint64_u *)&local_c0[32])));
-        v3 = (struct s_143390450_33 *)sub_1432eb0b0(((void *)(*(uint64_u *)&local_c0[32])));
-        v4 = (struct s_143390450_34 *)sub_145577b10(((void *)(*(uint64_u *)&local_c0[32])));
-        v5 = (struct s_143390450_35 *)sub_144e3b040(((void *)(*(uint64_u *)&local_c0[32])));
+        v2 = (struct s_143390450_32 *)sub_1432eb090(*(uint64_u *)&local_c0[32]);
+        v3 = (struct s_143390450_33 *)sub_1432eb0b0(*(uint64_u *)&local_c0[32]);
+        v4 = (struct s_143390450_34 *)sub_145577b10(*(uint64_u *)&local_c0[32]);
+        v5 = (struct s_143390450_35 *)sub_144e3b040(*(uint64_u *)&local_c0[32]);
         v6 = v2->f0x4_32;
         if (v6 == 0) continue;
         v7 = (void *)v2->f0x8_64;
         v8 = 0;
         do {
             v9 = v8 << 2;
-            if (*(uint32_u *)(((char *)(v7)) + v9) != a2) goto continue_14339053f;
+            if (*(uint32_u *)(v7 + v9) != a2) goto continue_14339053f;
             *(uint32_u *)a3 = (uint32_t)sub_14010e490(a1, *(uint32_u *)(v3->f0x8_64 + v9));
             if (v4->f0x4_32 > (uint32_t)v8) {
                 *(uint128_t *)a4 = *(uint128_t *)(v4->f0x8_64 + (v8 << 4));

@@ -3,10 +3,6 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140f6c4d0_0 s_140a04100_32
-#define s_140f6c500_0 s_140a04100_32
-#define s_140f6c570_0 s_140a04100_32
-#define s_140f6c5b0_0 s_140a04100_32
 #define s_140f6c4d0_32 s_140f6c420_32
 #define s_140f6c500_32 s_140f6c420_32
 #define s_140f6c570_32 s_140f6c420_32
@@ -34,13 +30,21 @@ struct s_140f6c5b0_32 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140f6c5b0_32) == 80, "");
+#define s_140f6c4d0_0 class_146188630
+#define s_140f6c500_0 class_146188630
+#define s_140f6c570_0 class_146188630
+#define s_140f6c5b0_0 class_146188630
 
 struct s_140f6c490_2;
-struct s_140a04100_32;
-struct s_140a04100_32;
+#define s_140f6c4d0_0 class_146188630
+struct class_146188630;
+#define s_140f6c500_0 class_146188630
+struct class_146188630;
 struct s_140069d60_32;
-struct s_140a04100_32;
-struct s_140a04100_32;
+#define s_140f6c570_0 class_146188630
+struct class_146188630;
+#define s_140f6c5b0_0 class_146188630
+struct class_146188630;
 struct s_14000cce0_40;
 struct s_14002cc50_32;
 

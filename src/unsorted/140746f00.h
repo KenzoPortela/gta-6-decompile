@@ -26,7 +26,7 @@ struct s_140746f50_0;
 struct s_140746f50_0;
 
 uint128_t sub_140746f00(struct s_140746f00_0 *a1, struct s_140746f00_0 *a2);
-int8_t sub_140746f50(struct s_140746f50_0 *a1, struct s_140746f50_1 *a2);
+void sub_140746f50(struct s_140746f50_0 *a1, struct s_140746f50_1 *a2);
 
 #ifdef __cplusplus
 }

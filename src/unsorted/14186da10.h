@@ -18,8 +18,8 @@ struct s_14186db00_0;
 struct s_14186db00_0;
 
 void sub_14186da10(void *a1, struct s_14186db00_0 *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint8_t a6);
-float sub_14186db00(struct s_14186db00_0 *a1, float a2);
-float sub_14186db40(struct s_14186db40_0 *a1, struct s_14186db40_1 *a2);
+void sub_14186db00(struct s_14186db00_0 *a1, float a2);
+void sub_14186db40(struct s_14186db40_0 *a1, struct s_14186db40_1 *a2);
 
 #ifdef __cplusplus
 }

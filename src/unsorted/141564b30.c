@@ -10,7 +10,7 @@ uint64_t sub_141564b30(uint32_t a1)
     uint32_t local_14;
 
     sub_144f61f00(&local_14);
-    return ((uint64_t (*)(FD_ANYARGS))sub_141564b60)(sub_144f61f30(local_14), a1);
+    return sub_141564b60(sub_144f61f30(local_14), a1);
 }
 
 void sub_141564b60(struct s_141564b60_0 *a1, uint32_t a2)

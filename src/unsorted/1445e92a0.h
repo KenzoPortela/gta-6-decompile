@@ -36,7 +36,7 @@ struct s_140ea9c60_2;
 struct s_14041fc70_0;
 struct s_1445e9400_0;
 
-void class_14663e700__vf9(uint64_t a1, uint64_t a2, struct s_1445e92d0_2 *a3);
+uint64_t class_14663e700__vf9(uint64_t a1, uint64_t a2, struct s_1445e92d0_2 *a3);
 void sub_1445e9400(struct s_1445e9400_0 *a1);
 void sub_1445e9500(struct class_14663e700 *a1, void *a2, void *a3);
 

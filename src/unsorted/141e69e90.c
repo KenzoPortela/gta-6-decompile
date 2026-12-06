@@ -3,12 +3,11 @@
 #include "unsorted/141e69e90.h"
 #include "unsorted/1413c6c50.h"
 
-int32_t sub_141e69e90(void)
+void sub_141e69e90(void)
 {
     uint128_t v1, v2;
     uint64_t v3;
     v256_t v4, v5;
-    uint32_t v6;
 
     *(uint64_u *)&g_14a9b121c = 0;
     memset(g_14a9b1238, 0, 1024);
@@ -59,7 +58,6 @@ int32_t sub_141e69e90(void)
         v3 = v3 + 8;
     } while (v3 != 256);
     *(uint32_u *)&g_14a9b121c = 0;
-    v6 = *(uint32_u *)&g_14a9b1220;
-    *(uint32_u *)&g_14a9b1220 = 0;
-    return v6;
+    (void)(atomic_xchg32((uint64_t)&g_14a9b1220, 0));
+    return;
 }

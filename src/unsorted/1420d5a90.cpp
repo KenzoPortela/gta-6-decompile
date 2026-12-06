@@ -15,7 +15,7 @@ struct class_1465f8a70 *class_1465f8a70::ctor()
     uint64_t v1, v2;
 
     ((struct class_1465f9120 *)((struct class_1465f9120 *)self))->ctor_2();
-    self->vt = ((struct class_1465f8a70_vtbl *)((void *)&g_1465f8a70));
+    self->vt = (void *)&g_1465f8a70;
     self->f0x128_32 = 0;
     self->f0x144_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -38,9 +38,9 @@ struct class_1465f8a70 *class_1465f8a70::ctor()
     }
     self->f0x15c_64 = 0xffffffffffffffff;
     self->f0x164_64 = 0x3f8000003f800000;
-    *(uint64_u *)(((char *)((void *)self)) + 364) = 0xffffffff00000000;
-    *(uint64_u *)(((char *)((void *)self)) + 372) = 0x3f800000;
-    sub_144ddb0d0(((char *)((void *)self)) + 380);
+    *(uint64_u *)((void *)self + 364) = 0xffffffff00000000;
+    *(uint64_u *)((void *)self + 372) = 0x3f800000;
+    sub_144ddb0d0((void *)self + 380);
     self->f0x17e_64 = 0xffffffffffffffff;
     self->f0x186_8 = 255;
     self->f0x187_64 = 0xa8000ffffff0000;

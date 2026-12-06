@@ -4,19 +4,20 @@
 #include "unsorted/140095400.h"
 #include "unsorted/140450a80.h"
 
-void sub_140d3af00(struct s_140d3af00_0 *a1)
+int8_t sub_140d3af00(struct s_140d3af00_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_140d3af30(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v1;
-    return;
+    return v1;
 }
 
 int8_t sub_140d3af30(struct s_140d3af30_0 *a1)
 {
     void *v1;
     int8_t v2;
+    bool v3;
 
     if (a1 == NULL) {
         return 1;
@@ -28,7 +29,8 @@ int8_t sub_140d3af30(struct s_140d3af30_0 *a1)
     }
     do {
         v2 = *(uint8_t *)v1;
+        v3 = v2 == 0;
         v1 = v1 + 1;
     } while (((v2 != 0) & (v2 < 33)) != 0);
-    return v2 == 0;
+    return v3;
 }

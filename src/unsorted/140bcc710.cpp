@@ -4,7 +4,7 @@
 #include "unsorted/14040df00.h"
 #include "unsorted/14512c530.h"
 
-void class_1465368d0::vf15(void *a2, void *a3, void *a4)
+int32_t class_1465368d0::vf15(void *a2, void *a3, void *a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
@@ -13,7 +13,7 @@ void class_1465368d0::vf15(void *a2, void *a3, void *a4)
     uint128_t local_78;
     uint128_t local_68;
 
-    v1 = v_shuffle32x4(0, *(uint128_u *)(((char *)((void *)this)) + 32), 4, 5, 6, 3);
+    v1 = v_shuffle32x4(0, *(uint128_u *)((void *)this + 32), 4, 5, 6, 3);
     v2 = v_fmul32x4(v1, u128(0x3f22f9833f22f983, 0x3f22f9833f22f983));
     v3 = (v2 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3f0000003f000000, 0x3f0000003f000000);
     v4 = v_ftosi_rtz32x4(v_fadd32x4(v2, v3));
@@ -38,7 +38,7 @@ void class_1465368d0::vf15(void *a2, void *a3, void *a4)
     v23 = v_shuffle32x4(v_shuffle32x4(v15, v14, 2, 6, 3, 7), 0, 0, 1, 2, 7);
     v24 = v_fmuladd32x4(v23, v20, v_fmul32x4(v21, v18));
     v25 = v_fmuladd32x4(v_fneg32x4(v18), v23, v_fmul32x4(v21, v20));
-    v26 = *(uint128_t *)(((char *)((void *)this)) + 16);
+    v26 = *(uint128_t *)((void *)this + 16);
     v27 = v_fsub32x4(*(uint128_t *)a2, v26);
     v28 = v_shuffle32x4(v_fmul32x4(v22, v27), 0, 0, 1, 2, 7);
     v29 = v_shuffle32x4(v_fmul32x4(v24, v27), 0, 0, 1, 2, 7);
@@ -52,10 +52,9 @@ void class_1465368d0::vf15(void *a2, void *a3, void *a4)
     v37 = v_shuffle32x4(v_fmul32x4(v25, v34), 0, 0, 1, 2, 7);
     v38 = v_fadd32x4(v_shuffle32x4(v37, v36, 0, 2, 4, 6), v_shuffle32x4(v37, v36, 1, 3, 5, 7));
     v39 = v_fadd32x4(v_shuffle32x4(v35, v36, 0, 2, 4, 6), v_shuffle32x4(v35, v36, 1, 3, 5, 7));
-    v40 = *(uint128_t *)(((char *)((void *)this)) + 48);
+    v40 = *(uint128_t *)((void *)this + 48);
     local_88 = v33;
     local_68 = v40;
     local_78 = v_fsub32x4(v_fadd32x4(v_shuffle32x4(v39, v38, 0, 2, 4, 6), v_shuffle32x4(v39, v38, 1, 3, 5, 7)), v33);
-    sub_14512c530(((struct s_14001b8c0_0 *)(&local_88)), ((struct s_14001b8c0_0 *)(&local_78)), ((struct s_14001b8c0_0 *)(&local_68)), a4, 0);
-    return;
+    return sub_14512c530(&local_88, &local_78, &local_68, a4, 0);
 }

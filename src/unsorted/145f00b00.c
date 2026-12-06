@@ -7,7 +7,7 @@
 void sub_145f00b00(struct s_145f00b00_0 *a1, struct s_145f00b00_1 *a2)
 {
     uint32_t v1;
-    uint64_t v2, v9, v10;
+    uint64_t v2, v9, v10, v11;
     void *v3, *v4, *v5, *v7, *v8;
     int32_t v6;
 
@@ -40,17 +40,18 @@ void sub_145f00b00(struct s_145f00b00_0 *a1, struct s_145f00b00_1 *a2)
     v8 = v4 + 176;
     *(uint32_u *)v8 = v6;
     if (v6 != 0) {
-        v9 = 0;
-        do {
-            *(uint32_u *)(v7 + v9) = *(uint32_u *)((void *)a2 + v9 + 48);
-            v9 = v9 + 4;
-        } while ((uint64_t)((int64_t)v6 << 2) != v9);
-        v10 = *(int32_u *)v8;
-    } else {
+        v9 = (int64_t)v6 << 2;
         v10 = 0;
+        do {
+            *(uint32_u *)(v7 + v10) = *(uint32_u *)((void *)a2 + v10 + 48);
+            v10 = v10 + 4;
+        } while (v9 != v10);
+        v11 = *(int32_u *)v8;
+    } else {
+        v11 = 0;
     }
     *(ptr_u *)v5 = v7;
-    *(uint64_u *)(v4 + 40) = v10;
+    *(uint64_u *)(v4 + 40) = v11;
     *(uint64_u *)(v4 + 184) = a2->f0xb8_64;
     return;
 }

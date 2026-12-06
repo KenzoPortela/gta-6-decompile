@@ -19,11 +19,11 @@ void class_1463cdc30::vf11()
         *(uint32_u *)local_68 = 0x3f800000;
         *(uint32_u *)&local_68[20] = 0x3f800000;
         *(uint32_u *)&local_68[40] = 0x3f800000;
-        sub_1450fe130(((struct class_1463cdad0 *)(this->f0x18_64)), &local_70);
-        sub_143133fe0(v1, ((struct s_1403831d0_37 *)(local_70)), ((struct s_14029a420_1 *)(local_68)));
+        sub_1450fe130(this->f0x18_64, &local_70);
+        sub_143133fe0(v1, local_70, local_68);
         v2 = *(v256_u *)local_68;
-        *(v256_u *)(((char *)((void *)this)) + 544) = *(v256_u *)&local_68[32];
-        *(v256_u *)(((char *)((void *)this)) + 512) = v2;
+        *(v256_u *)((void *)this + 544) = *(v256_u *)&local_68[32];
+        *(v256_u *)((void *)this + 512) = v2;
     }
     return;
 }

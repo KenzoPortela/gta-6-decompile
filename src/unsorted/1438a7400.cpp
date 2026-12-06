@@ -10,7 +10,7 @@
 void sub_1438a7400(void)
 {
     *(ptr_u *)&g_149e38c60 = (void *)&g_146517ef0;
-    sub_1403c9020(((struct s_140008d40_0 *)(&g_149e38ea8)));
-    sub_1403c9020(((struct s_140008d40_0 *)(&g_149e38e98)));
+    sub_1403c9020(&g_149e38ea8);
+    sub_1403c9020(&g_149e38e98);
     ((struct class_146727710 *)((struct class_146727710 *)&g_149e38c60))->dtor(); return;
 }

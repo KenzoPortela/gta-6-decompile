@@ -16,11 +16,11 @@
 #include "unsorted/144fd8e70.h"
 #include "unsorted/1450cc300.h"
 
-void sub_145b40250(void)
+uint64_t sub_145b40250(void)
 {
     sub_140004b40(&g_148fdca58);
     sub_145b40430();
-    sub_144d9dab0(&g_148fdca58); return;
+    return sub_144d9dab0(&g_148fdca58);
 }
 
 void sub_145b40280(void)

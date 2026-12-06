@@ -5,11 +5,11 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_140bbcf40_1 s_140214180_32
 #define s_140bbd890_1 s_140214180_32
-#define s_140bbc9b0_33 s_14023e510_32
-#define s_140bbcc00_32 s_14023e510_32
-#define s_140bbccc0_33 s_14023e510_32
-#define s_140bbd500_35 s_14023e510_32
-#define s_140bbd940_32 s_14023e510_32
+#define s_140bbc9b0_33 s_14023e510_16
+#define s_140bbcc00_32 s_14023e510_16
+#define s_140bbccc0_33 s_14023e510_16
+#define s_140bbd500_35 s_14023e510_16
+#define s_140bbd940_32 s_14023e510_16
 #define s_140bbcf40_0 s_140392f60_0
 #define s_140bbd890_0 s_140392f60_0
 #define s_140bbd890_32 s_140747fe0_32
@@ -131,7 +131,7 @@ void sub_140bbc9b0(struct s_140bbc9b0_0 *a1);
 int32_t sub_140bbcb80(struct s_140bbcb80_0 *a1, uint32_t a2, uint32_t a3);
 void *sub_140bbcc00(struct s_140bbcc00_0 *a1, uint8_t a2);
 uint64_t sub_140bbcc40(struct s_140bbcc40_0 *a1, uint64_t a2);
-uint64_t sub_140bbcc90(struct s_14526ac10_0 *a1, uint64_t a2);
+uint64_t sub_140bbcc90(struct s_14526ac10_0 *a1);
 int8_t sub_140bbccc0(struct s_140bbccc0_0 *a1, struct s_140bbcdc0_1 *a2, uint32_t a3);
 uint64_t sub_140bbcd70(void *a1);
 int32_t sub_140bbcdc0(uint32_t a1, struct s_140bbcdc0_1 *a2, struct s_140bbcdc0_2 *a3);
@@ -140,7 +140,7 @@ int32_t sub_140bbcea0(struct s_140bbcea0_0 *a1, struct s_144c5f590_1 *a2, uint32
 void sub_140bbcf40(struct s_140bbcf40_0 *a1, struct s_140bbcf40_1 *a2, void *a3, void *a4, uint8_t a5);
 int32_t sub_140bbd130(uint32_t a1, uint32_t a2);
 int32_t sub_140bbd500(struct s_140bbd500_0 *a1);
-uint64_t sub_140bbd740(void *a1, uint8_t a2, uint8_t a3, uint8_t a4);
+void sub_140bbd740(void *a1, uint8_t a2, uint8_t a3, uint8_t a4);
 int8_t sub_140bbd7b0(struct s_140bbd7b0_0 *a1, struct s_140bbd7b0_1 *a2, struct s_140bbcf40_1 *a3, float a4, uint32_t a5, uint32_t a6, uint8_t a7, uint8_t a8, uint8_t a9);
 void sub_140bbd890(struct s_140bbd890_0 *a1, struct s_140bbd890_1 *a2, uint32_t a3, void *a4, uint64_t a5);
 void sub_140bbd940(struct s_140bbd940_0 *a1);

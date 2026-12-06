@@ -8,8 +8,8 @@ uint64_t sub_143bb6840(uint32_t a1)
 {
     struct s_143bb6840_32 *v1;
     uint16_t v2;
-    void *v3, *v5;
-    uint64_t v4;
+    void *v3, *v6;
+    uint64_t v4, v5;
 
     v1 = *(ptr_u *)&g_14929b300;
     if (v1 == NULL) {
@@ -20,13 +20,14 @@ uint64_t sub_143bb6840(uint32_t a1)
         return 0;
     }
     v3 = (void *)v1->f0x88_64;
-    v4 = 0;
+    v4 = (uint32_t)v2 << 3;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)(v3 + v4);
-        if (v5 != NULL && *(uint32_u *)v5 == a1) {
-            return (uint64_t)v5;
+        v6 = *(ptr_u *)(v3 + v5);
+        if (v6 != NULL && *(uint32_u *)v6 == a1) {
+            return (uint64_t)v6;
         }
-        v4 = v4 + 8;
-    } while ((uint32_t)v2 << 3 != v4);
+        v5 = v5 + 8;
+    } while (v4 != v5);
     return 0;
 }

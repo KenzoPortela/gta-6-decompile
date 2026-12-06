@@ -14,7 +14,7 @@ void sub_1422a5cb0(uint64_t a1, struct s_1422a5cb0_1 *a2)
     uint64_t v1;
     uint64_t local_18;
 
-    sub_1422625b0(((struct s_141f69030_32 *)(((char *)((void *)a2)) + 448)));
+    sub_1422625b0((void *)a2 + 448);
     v1 = a2->f0x1c8_64;
     sub_144fc9930(&local_18, 0);
     if (v1 != 0) {

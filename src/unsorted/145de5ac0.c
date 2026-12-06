@@ -14,7 +14,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145de5d40.h"
 
-void sub_145de5ac0(void)
+uint64_t sub_145de5ac0(void)
 {
     void *v1;
     uint64_t v2, v3, v4, v5;
@@ -78,5 +78,5 @@ void sub_145de5ac0(void)
     if (v5 == 0) {
         *(uint32_u *)&g_1499aaba4 = 0;
     }
-    return;
+    return v5;
 }

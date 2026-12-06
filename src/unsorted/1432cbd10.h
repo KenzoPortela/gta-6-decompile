@@ -33,6 +33,8 @@ _Static_assert(sizeof(struct s_1432cbe70_0) == 32, "");
 #define s_1432cbea0_0 class_1463e3db0
 
 struct class_1463e3db0;
+struct class_1463e3e00;
+struct class_1463e3e50;
 struct class_14659e650;
 struct s_1400b3550_1;
 struct s_14091c510_34;
@@ -44,14 +46,14 @@ extern uint64_t g_146afba50;
 
 void *sub_1432cbd10(uint32_t a1, uint64_t a2, struct s_1432cbd10_2 *a3);
 struct class_14659e650 *class_1463e3d60__vf8(void);
-void sub_1432cbd40(void);
-void sub_1432cbd70(void);
-void sub_1432cbda0(void);
+struct class_1463e3e50 *sub_1432cbd40(void);
+struct class_1463e3e00 *sub_1432cbd70(void);
+struct class_1463e3db0 *sub_1432cbda0(void);
 void sub_1432cbdd0(uint64_t a1, struct class_1463e3db0 *a2);
 struct class_14659e650 *class_1463e3db0__vf8(void);
 int32_t sub_1432cbe40(struct s_1432cbe40_0 *a1, uint64_t a2, struct s_1432cbd10_2 *a3);
 int32_t sub_1432cbe70(struct s_1432cbe70_0 *a1, uint64_t a2, struct s_1432cbd10_2 *a3);
-int8_t sub_1432cbea0(struct class_1463e3db0 *a1);
+void sub_1432cbea0(struct class_1463e3db0 *a1);
 void sub_1432cbf50(uint32_t a1, uint64_t a2, struct s_1432cbd10_2 *a3, uint32_t a4, uint32_t a5);
 
 #ifdef __cplusplus

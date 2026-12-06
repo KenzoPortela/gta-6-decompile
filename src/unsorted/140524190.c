@@ -4,7 +4,7 @@
 
 void sub_140524190(uint32_t a1)
 {
-    uint32_t v1;
+    uint32_t v1, v4;
     struct s_140524190_32 *v2;
     uint64_t v3;
 
@@ -16,7 +16,7 @@ void sub_140524190(uint32_t a1)
     for (; v2 != NULL; v2 = v2->f0x8_64) {
         if (v2->f0x0_32 == a1) {
             v3 = *(uint64_u *)&g_148d3bd30 + (uint64_t)v2->f0x4_16 * 40 + 32;
-            *(uint32_u *)v3 = *(uint32_u *)v3 + 1;
+            v4 = atomic_add32(v3, 1);
             break;
         }
     }

@@ -23,7 +23,7 @@ struct s_1400364b0_33;
 struct s_140032520_39;
 struct s_140037f30_1;
 
-void sub_145cabf20(struct s_145cabf20_0 *a1, struct s_145cabf20_1 *a2, struct s_145cabf20_2 *a3, struct s_145cabf20_3 *a4, uint16_t a5, uint8_t a6);
+uint64_t sub_145cabf20(struct s_145cabf20_0 *a1, struct s_145cabf20_1 *a2, struct s_145cabf20_2 *a3, struct s_145cabf20_3 *a4, uint16_t a5, uint8_t a6);
 
 #ifdef __cplusplus
 }

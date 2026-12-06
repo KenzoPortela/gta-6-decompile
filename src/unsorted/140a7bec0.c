@@ -15,7 +15,7 @@ void sub_140a7bec0(struct s_140a7bec0_0 *a1, struct s_140a7bec0_1 *a2)
     void *v1, *v4, *v15, *v18;
     struct s_140a7bec0_33 *v2;
     int32_t v3, v16, v17;
-    uint64_t v5, v10, v11, v13, v14, v21;
+    uint64_t v5, v10, v11, v13, v14, v21, v22;
     struct s_140a7bec0_32 *v6;
     uint32_t v7;
     uint16_t v8;
@@ -110,9 +110,10 @@ void sub_140a7bec0(struct s_140a7bec0_0 *a1, struct s_140a7bec0_1 *a2)
             v21 = (uint16_t)v7;
             for (;;) {
                 sub_140a7c190(a1, v20);
-                if (v21 == 1) break;
                 v20 = (void *)v20 + 12;
-                v21 = v21 - 1;
+                v22 = v21 - 1;
+                if (v21 == 1) break;
+                v21 = v22;
             }
         }
         if (v8 != 0 && v9 != NULL) {
@@ -199,7 +200,7 @@ void sub_140a7c190(struct s_140a7c190_0 *a1, struct s_140a7c190_1 *a2)
     if (v11 != 0) {
         sub_144d9c130(v11);
     }
-    sub_144d9c130(v8);
+    sub_144d9c130(v8, 40);
     a1->f0x10_32 = a1->f0x10_32 - 1;
     return;
 }

@@ -16,9 +16,9 @@
 int32_t sub_142026590(struct class_146411980 *a1, float a2, struct s_142026590_2 *a3, void *a4)
 {
     struct s_142026590_32 *v1;
-    uint32_t v2, v4, v9;
+    uint32_t v2, v4, v9, v10;
     struct s_142026590_33 *v3;
-    uint128_t v5, v10;
+    uint128_t v5, v11;
     uint64_t v6;
     int32_t v7;
     struct s_142026590_34 *v8;
@@ -61,8 +61,9 @@ int32_t sub_142026590(struct class_146411980 *a1, float a2, struct s_142026590_2
     }
     v8 = (struct s_142026590_34 *)sub_144ecfea0(a3);
     v9 = v8->f0x10_32;
+    v10 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
     local_28 = *(uint128_t *)v8;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_28, v9, 1,   &v10);
-    *(uint32_u *)a4 = v10;
-    return ((uint64_t)a1 & 0xffffffffffffff00) | 1;
+    sub_144edcc50(&local_28, v9, 1,   &v11);
+    *(uint32_u *)a4 = v11;
+    return v10;
 }

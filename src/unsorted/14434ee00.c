@@ -6,7 +6,7 @@
 #include "unsorted/1440aa8b0.h"
 #include "unsorted/144348ea0.h"
 
-void sub_14434ee00(struct s_14434ee00_0 *a1, struct s_1440ab850_0 *a2)
+uint64_t sub_14434ee00(struct s_14434ee00_0 *a1, struct s_1440ab850_0 *a2)
 {
-    sub_144348ea0(a2, 0x13b19567, a1->f0x8_32); return;
+    return sub_144348ea0(a2, 0x13b19567, a1->f0x8_32);
 }

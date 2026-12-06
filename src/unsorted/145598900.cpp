@@ -17,8 +17,8 @@ int32_t class_146600d10::vf4(struct s_14004dc20_0 *a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = ((uint64_t)(sub_144e6ea20(a2, this->f0x10_32)));
-    v2 = ((uint64_t)(sub_144e6ea20(a2, this->f0x14_32)));
+    v1 = sub_144e6ea20(a2, this->f0x10_32);
+    v2 = sub_144e6ea20(a2, this->f0x14_32);
     if (v1 == 0 || v2 == 0) {
         return 0;
     }

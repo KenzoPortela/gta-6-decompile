@@ -5,14 +5,14 @@
 #include "unsorted/1400738c0.h"
 #include "unsorted/140155f70.h"
 
-void sub_144113120(struct s_144113140_0 *a1)
+uint64_t sub_144113120(struct s_144113140_0 *a1)
 {
-    sub_144113140(a1); return;
+    return sub_144113140(a1);
 }
 
-void sub_144113130(struct s_144113130_0 *a1)
+uint64_t sub_144113130(struct s_144113130_0 *a1)
 {
-    sub_1401577c0(a1->f0x9c_32); return;
+    return sub_1401577c0(a1->f0x9c_32);
 }
 
 uint64_t sub_144113140(struct s_144113140_0 *a1)

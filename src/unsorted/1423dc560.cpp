@@ -34,18 +34,18 @@ int8_t class_1466d3c90::vf23(struct s_140005a50_0 *a2, struct s_140005a50_0 *a3,
         return 0;
     }
     local_68 = *(uint128_t *)a2;
-    if ((uint8_t)this->vt->vf22(this, &local_68)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf22)(this, &local_68)   != 0) {
         local_78 = *(uint128_t *)a3;
-        if ((uint8_t)this->vt->vf22(this, &local_78)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf22)(this, &local_78)   != 0) {
             return 0;
         }
     }
-    v1 = *(uint128_t *)(((char *)((void *)this)) + 64);
-    v2 = *(uint128_t *)(((char *)((void *)this)) + 112);
+    v1 = *(uint128_t *)((void *)this + 64);
+    v2 = *(uint128_t *)((void *)this + 112);
     v3 = a2->f0x0_32;
-    v4 = *(uint128_t *)(((char *)((void *)this)) + 80);
+    v4 = *(uint128_t *)((void *)this + 80);
     v5 = a2->f0x4_32;
-    v6 = *(uint128_t *)(((char *)((void *)this)) + 96);
+    v6 = *(uint128_t *)((void *)this + 96);
     v7 = a2->f0x8_32;
     v8 = a3->f0x0_32;
     v9 = a3->f0x8_32;
@@ -56,7 +56,7 @@ int8_t class_1466d3c90::vf23(struct s_140005a50_0 *a2, struct s_140005a50_0 *a3,
     local_88 = v12;
     local_158 = u128(0x3f8000003f800000, 0x3f8000003f800000);
     local_148 = u128(0x4000000040000000, 0x4000000040000000);
-    v13 = sub_1419a5410(((struct s_140014c20_0 *)(&local_98)), ((struct s_140014c20_0 *)(&local_88)), &local_148, &local_158, ((uint64_t)(&local_168)), ((uint64_t)(&local_178)), ((uint64_t)(&local_188)), ((uint64_t)(&local_198)));
+    v13 = sub_1419a5410(&local_98, &local_88, &local_148, &local_158, &local_168, &local_178, &local_188, &local_198);
     if ((uint32_t)v13 != 0) {
         v14 = local_188;
         if ((v_fcmp_ole32x4(0, v14) & v_fcmp_ole32x4(v14, u128(0x3f8000003f800000, 0x3f8000003f800000)) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
@@ -72,12 +72,12 @@ int8_t class_1466d3c90::vf23(struct s_140005a50_0 *a2, struct s_140005a50_0 *a3,
     local_e8 = u128(0x3f8000003f800000, 0x3f8000003f800000);
     local_f8 = v12;
     local_108 = v_fadd32x4(v10, u128(0x3f800000, 0x0));
-    v13 = sub_1419a5390(((struct s_140014c20_0 *)(&local_108)), &local_f8, &local_e8, &local_1a8);
+    v13 = sub_1419a5390(&local_108, &local_f8, &local_e8, &local_1a8);
     if ((uint8_t)v13 == 0) {
         local_118 = u128(0x3f8000003f800000, 0x3f8000003f800000);
         local_128 = v12;
         local_138 = v_fadd32x4(v10, u128(0x80000000bf800000, 0x8000000080000000));
-        v13 = sub_1419a5390(((struct s_140014c20_0 *)(&local_138)), &local_128, &local_118, &local_1a8);
+        v13 = sub_1419a5390(&local_138, &local_128, &local_118, &local_1a8);
         if ((uint8_t)v13 == 0) {
             return 0;
         }

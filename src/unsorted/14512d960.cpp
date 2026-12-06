@@ -29,7 +29,7 @@ void class_146208550::sub_14512d980(uint64_t a2)
         v4 = (void *)sub_144d9c140(8, v2 << 3);
         memcpy(v4, v3, (uint64_t)v1 << 3);
         if (v3 != NULL) {
-            sub_144d9c130(((uint64_t)(v3)));
+            sub_144d9c130(v3);
         }
         this->f0x3a_16 = a2;
         this->f0x30_64 = (uint64_t)v4;

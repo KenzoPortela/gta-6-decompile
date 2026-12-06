@@ -52,6 +52,7 @@ int8_t sub_140bd1b80(struct s_140bd1b80_0 *a1)
 int8_t sub_140bd1c70(struct s_14203a720_0 *a1, struct s_140bd1c70_1 *a2)
 {
     struct s_140bd1c70_32 *v1;
+    uint8_t v2;
 
     if ((uint8_t)sub_14548f220(a2->f0x20_64) == 0) {
         return 0;
@@ -59,8 +60,9 @@ int8_t sub_140bd1c70(struct s_14203a720_0 *a1, struct s_140bd1c70_1 *a2)
     if ((uint8_t)sub_14203a720(a1, a2) == 0) {
         v1 = (struct s_140bd1c70_32 *)sub_1450bb780(a2->f0x9c_32);
         if (v1 != NULL) {
+            v2 = 1;
             if ((v1->f0x10_8 & 4) != 0) {
-                return 1;
+                return v2;
             }
         }
     }

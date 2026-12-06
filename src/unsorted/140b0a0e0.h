@@ -10,7 +10,7 @@ struct class_146480ed0;
 struct class_1464818d0;
 struct s_140804ee0_0;
 
-uint128_t sub_140b0a100(struct s_140804ee0_0 *a1);
+void sub_140b0a100(struct s_140804ee0_0 *a1);
 
 #ifdef __cplusplus
 }

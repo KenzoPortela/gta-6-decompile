@@ -5,24 +5,24 @@
 #include "unsorted/142a4e410.h"
 #include "unsorted/142a54a80.h"
 
-void sub_142a54e60(struct s_142a54ac0_0 *a1, struct s_142a54e60_1 *a2)
+uint64_t sub_142a54e60(struct s_142a54ac0_0 *a1, struct s_142a54e60_1 *a2)
 {
-    uint32_t v1;
-    uint64_t v2;
+    uint64_t v1, v2;
     struct s_142a4eba0_0 *v3;
     struct s_142a54e60_32 *v4;
     uint32_t local_1c;
 
-    v1 = (uint32_t)sub_142a54ac0(a1, a2->f0x0_32);
-    if (v1 != -1) {
-        v2 = (uint64_t)a1 + ((uint64_t)v1 << 3) + 40;
+    v1 = sub_142a54ac0(a1, a2->f0x0_32);
+    if ((uint32_t)v1 != -1) {
+        v2 = (uint64_t)a1 + ((uint64_t)(uint32_t)v1 << 3) + 40;
         v3 = *(ptr_u *)v2;
         local_1c = a2->f0x4_32;
         sub_142a4eba0(v3, &local_1c);
         v4 = *(ptr_u *)v2;
-        if ((uint8_t)sub_142a4ec50(v4->f0x1c_32, v4->f0x20_64) == 0) {
+        v1 = sub_142a4ec50(v4->f0x1c_32, v4->f0x20_64);
+        if ((uint8_t)v1 == 0) {
             v4->f0x1a8_32 = 0;
         }
     }
-    return;
+    return v1;
 }

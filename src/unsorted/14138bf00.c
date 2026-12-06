@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14138bf00.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1407c5f70.h"
 #include "unsorted/1407cd470.h"
 #include "unsorted/140aeb590.h"
@@ -11,7 +11,7 @@
 #include "unsorted/145171ef0.h"
 #include "unsorted/1453c7f30.h"
 
-void sub_14138bf00(struct s_14138bf00_0 *a1)
+uint64_t sub_14138bf00(struct s_14138bf00_0 *a1)
 {
     struct s_14138bf00_32 *v1;
     uint64_t v2, v4, v5, v7, v8, v9;
@@ -45,21 +45,21 @@ void sub_14138bf00(struct s_14138bf00_0 *a1)
     }
     v9 = sub_14138bfe0(v6, v3);
     *(uint64_u *)a1->f0x8_64 = v9;
-    return;
+    return v9;
 }
 
 uint64_t sub_14138bfe0(struct s_14138bfe0_0 *a1, struct s_14138bfe0_1 *a2)
 {
     uint32_t v1, v4, v10, v34, v35, v38;
     struct s_14138bfe0_32 *v2;
-    uint64_t v3, v5, v7, v9, v11, v12, v13, v14, v16, v17, v18, v19, v21, v24, v25, v26, v27, v28, v29,
-        v30, v31, v32, v36, v41, v42, v43, v44, v46, v49, v50, v51, v52, v53, v54, v55, v56;
+    uint64_t v3, v5, v7, v9, v12, v13, v14, v16, v17, v18, v19, v21, v24, v25, v26, v27, v28, v29, v30,
+        v31, v32, v36, v41, v42, v43, v44, v46, v49, v50, v51, v52, v53, v54, v55, v56;
     struct s_14138bfe0_33 *v6, *v15, *v33;
     struct s_14138bfe0_34 *v8, *v37, *v40;
+    struct s_140aeb590_16 *v11, *v39;
     void *v20, *v45;
     uint128_t v22, v47;
     struct s_14138bfe0_35 *v23;
-    struct s_1453c7f30_0 *v39;
     struct s_14138bfe0_36 *v48;
     uint8_t local_80[24];
 
@@ -94,10 +94,10 @@ uint64_t sub_14138bfe0(struct s_14138bfe0_0 *a1, struct s_14138bfe0_1 *a2)
                 v9 = 1;
             }
             v10 = v9 + v7;
-            v11 = sub_140aeb590(v10, v10, &g_14abc3cb0);
-            v2->f0x10_64 = v11;
+            v11 = (struct s_140aeb590_16 *)sub_140aeb590(v10, v10, &g_14abc3cb0);
+            v2->f0x10_64 = (uint64_t)v11;
             v12 = *(uint64_u *)&g_14abce178;
-            if (v12 <= v11 && v12 + 0x1fffff >= v11) {
+            if (v12 <= (uint64_t)v11 && v12 + 0x1fffff >= (uint64_t)v11) {
                 v13 = *(uint64_u *)&g_14abce1e8;
                 v14 = (uint64_t)&v2->f0x10_64 - v13;
                 if ((uint64_t)&v2->f0x10_64 >= v13 && v14 <= 0xffffff) {
@@ -162,8 +162,8 @@ uint64_t sub_14138bfe0(struct s_14138bfe0_0 *a1, struct s_14138bfe0_1 *a2)
                 v32 = 0;
                 do {
                     v33 = (struct s_14138bfe0_33 *)a1->f0x10_64;
-                    sub_1453c7f30(v2->f0x10_64, v32, (void *)v33 + v33->f0x10_32 * (uint32_t)v32 + 40);
                     v34 = v32 + 1;
+                    sub_1453c7f30(v2->f0x10_64, v32, (void *)v33 + v33->f0x10_32 * (uint32_t)v32 + 40);
                     v32 = v34;
                 } while ((uint32_t)v7 != v34);
             }
@@ -179,7 +179,7 @@ uint64_t sub_14138bfe0(struct s_14138bfe0_0 *a1, struct s_14138bfe0_1 *a2)
                     } while ((uint32_t)v9 != v38);
                 }
             } else {
-                v39 = (struct s_1453c7f30_0 *)v2->f0x10_64;
+                v39 = (struct s_140aeb590_16 *)v2->f0x10_64;
                 v40 = (struct s_14138bfe0_34 *)a2->f0x10_64;
                 if (v40 != NULL) {
                     v41 = v40->f0x28_64;

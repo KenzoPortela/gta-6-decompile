@@ -13,10 +13,10 @@
 #include "unsorted/1451181c0.h"
 #include "unsorted/14593ffa0.h"
 
-void class_146203eb0::vf5()
+uint64_t class_146203eb0::vf5()
 {
-    sub_14599c2c0(((struct s_1401da720_35 *)(((char *)((void *)this)) + 48)));
-    sub_14599c2c0(((struct s_1401da720_35 *)(((char *)((void *)this)) + 80))); return;
+    sub_14599c2c0((void *)this + 48);
+    return sub_14599c2c0((void *)this + 80);
 }
 
 uint64_t sub_14599c2c0(struct s_14599c2c0_0 *a1)
@@ -59,7 +59,7 @@ uint64_t sub_14599c2c0(struct s_14599c2c0_0 *a1)
             v2 = sub_1409b3190(&local_58, &local_68);
             if ((uint8_t)v2 == 0) {
                 local_78 = v6;
-                v2 = ((uint64_t)(sub_141a15bc0(((char *)((void *)a1)) + 16, &local_78)));
+                v2 = sub_141a15bc0((void *)a1 + 16, &local_78);
             }
         }
     }

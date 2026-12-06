@@ -37,11 +37,11 @@ int32_t class_1464fb1b0::vf4(struct s_14004dc20_0 *a2)
     if (((v4 == NULL) | ((v3->f0x10_8 & 0x20) == 0)) != 0) {
         return 0;
     }
-    sub_144e40a00(((struct class_14653e240 *)(sub_1450bb780(v4->f0x9c_32))), &local_38);
-    sub_144e40a00(((struct class_14653e240 *)(sub_1450bb780(v1->f0x9c_32))), &local_48);
-    local_58 = *(uint128_t *)(((char *)((void *)v4)) + 112);
+    sub_144e40a00(sub_1450bb780(v4->f0x9c_32), &local_38);
+    sub_144e40a00(sub_1450bb780(v1->f0x9c_32), &local_48);
+    local_58 = *(uint128_t *)((void *)v4 + 112);
     sub_144dc3790(&local_58, &local_78);
-    local_68 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+    local_68 = *(uint128_t *)((void *)v1 + 112);
     sub_144dc3790(&local_68, &local_88);
     v5 = v_fsub32x4(local_38, local_48);
     if (1e-6f > as_f32((uint32_t)v5 & 0x7fffffff)) {

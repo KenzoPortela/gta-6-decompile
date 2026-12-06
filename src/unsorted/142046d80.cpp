@@ -34,7 +34,7 @@ int8_t class_1464f8930::vf4(struct s_14004dc20_0 *a2)
                 v6 = 0xffffffff;
                 return ((uint32_t)v6 == this->f0x14_32) & v5;
             }
-            if (sub_145234b10(((struct s_1402ee3f0_37 *)(v4))) != 0) {
+            if (sub_145234b10(v4) != 0) {
                 v6 = v4->f0x5fc_32;
             } else {
                 v7 = (struct s_142046d80_35 *)sub_1403a7840(v2, 0);

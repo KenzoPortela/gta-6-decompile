@@ -61,7 +61,7 @@ void sub_145a28590(struct s_145a28590_0 *a1)
         v2 = v1 << 3;
         v3 = *(ptr_u *)(a1->f0x28_64 + v2);
         if (v3 == NULL) goto continue_b4;
-        if ((uint32_t)VCALL(v3, 8)(v3)   == 3) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 8))(v3)   == 3) {
             sub_141747f60(*(uint64_u *)(a1->f0x28_64 + v2));
         }
     continue_b4:

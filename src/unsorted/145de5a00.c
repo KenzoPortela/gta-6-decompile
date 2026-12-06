@@ -3,17 +3,17 @@
 #include "unsorted/145de5a00.h"
 #include "unsorted/1406d14d0.h"
 
-void sub_145de5a00(void)
+uint64_t sub_145de5a00(void)
 {
-    sub_1406d14d0(&g_146cacc00); return;
+    return sub_1406d14d0(&g_146cacc00);
 }
 
-void sub_145de5a10(void)
+uint64_t sub_145de5a10(void)
 {
-    sub_1406d14d0(&g_146cacc20); return;
+    return sub_1406d14d0(&g_146cacc20);
 }
 
-void sub_145de5a20(void)
+uint64_t sub_145de5a20(void)
 {
-    sub_1406d14d0(&g_146cacc40); return;
+    return sub_1406d14d0(&g_146cacc40);
 }

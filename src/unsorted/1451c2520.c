@@ -14,6 +14,7 @@ int32_t sub_1451c2520(struct class_1466be710 *a1, uint8_t a2, uint8_t a3)
     uint32_t v3, v5;
     struct s_1451c2520_33 *v4;
     uint8_t v6;
+    bool v7;
 
     v1 = (struct s_1451c2520_32 *)a1->f0x270_64;
     v2 = (void *)v1 + 208;
@@ -28,7 +29,8 @@ int32_t sub_1451c2520(struct class_1466be710 *a1, uint8_t a2, uint8_t a3)
         v5 = v4->f0x30_32;
         v6 = *(uint8_t *)(a1->f0x270_64 + 678);
         if ((v6 & 4) == 0 && (v6 & 1) == 0) {
-            if (((uint8_t)v5 & 0x40) != 0 || (((int8_t)v5 < 0) & a2) != 0) break;
+            v7 = (int8_t)v5 < 0;
+            if (((uint8_t)v5 & 0x40) != 0 || (v7 & a2) != 0) break;
         }
         if (((uint8_t)v5 & 0x20) != 0 || ((uint8_t)((v5 >> 11) & 1) & a3) != 0) break;
     continue_1451c25a1:

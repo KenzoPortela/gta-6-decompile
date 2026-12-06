@@ -137,8 +137,8 @@ extern const uint8_t g_146305830[];
 extern const uint8_t g_146305860[];
 
 uint64_t sub_140f0fcb0(void *a1, uint64_t a2, uint32_t a3, struct class_146303260 *a4);
-void sub_140f0fde0(struct s_140f0fde0_0 *a1, uint64_t a2, struct s_140f0fde0_2 *a3);
-void class_146303260__vf1_off1(struct s_140f0fea0_0 *a1);
+uint64_t sub_140f0fde0(struct s_140f0fde0_0 *a1, uint64_t a2, struct s_140f0fde0_2 *a3);
+uint64_t class_146303260__vf1_off1(struct s_140f0fea0_0 *a1);
 void sub_140f0fe50(struct s_140f0fe50_0 *a1, uint64_t a2);
 void sub_140f0fea0(struct s_140f0fea0_0 *a1);
 int32_t sub_140f10420(void *a1, uint32_t a2, uint32_t a3);

@@ -15,8 +15,8 @@ uint64_t sub_145537290(struct s_145537290_0 *a1, void *a2, void *a3, void *a4)
     uint64_t local_30;
 
     v1 = *(uint8_t *)a2;
+    v2 = v1;
     if (v1 != 0) {
-        v2 = v1;
         a2 = a2 + 1;
         for (;;) {
             if ((*(uint8_t *)(g_1465a05b0 + v2) & 1) != 0) break;

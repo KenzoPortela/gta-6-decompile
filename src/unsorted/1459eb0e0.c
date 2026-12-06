@@ -18,7 +18,7 @@ void sub_1459eb0e0(uint32_t a1)
         }
         v1 = sub_1459eb190();
         sub_141af2a80(&g_1478cb690, 2, (uint32_t)v1);
-        *(uint32_u *)&g_1478cb6c0 = (uint32_t)sub_1459eb1a0(2);
+        *(uint32_u *)&g_1478cb6c0 = (uint32_t)sub_1459eb1a0(2, 2);
         v2 = (void *)&g_1478cb6b8;
         v3 = (void *)&g_1478cb6bc;
         v4 = (void *)&g_1478cb6c4;

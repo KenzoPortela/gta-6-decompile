@@ -13,8 +13,8 @@ struct s_1401bd0b0_0;
 #define s_145a21c20_0 class_1464029b0
 struct class_1464029b0;
 
-uint64_t sub_145a21ba0(struct s_145a21ba0_0 *a1, struct s_14096b6e0_1 *a2, void *a3);
-uint64_t sub_145a21c20(struct s_145a21c20_0 *a1, struct s_14096b6e0_1 *a2, void *a3);
+void sub_145a21ba0(struct s_145a21ba0_0 *a1, struct s_14096b6e0_1 *a2, void *a3);
+void sub_145a21c20(struct s_145a21c20_0 *a1, struct s_14096b6e0_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

@@ -20,77 +20,77 @@ void *sub_1403cb4c0(uint32_t a1)
     }
     switch ((uint64_t)a1) {
     case 0:
-        v1 = (void *)sub_144f97130(32);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(32, 88);
         if (v1 != NULL) {
-            class_146681060__ctor((struct class_146681060 *)v1);
+            ((struct class_146681060 *)((struct class_146681060 *)v1))->ctor();
             return v1;
         }
         break;
     case 1:
-        v1 = (void *)sub_144f97130(16);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(16, 88);
         if (v1 != NULL) {
-            class_1466810b0__ctor((struct class_1466810b0 *)v1);
+            ((struct class_1466810b0 *)((struct class_1466810b0 *)v1))->ctor();
             return v1;
         }
         break;
     case 2:
-        v1 = (void *)sub_144f97130(16);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(16, 88);
         if (v1 != NULL) {
-            class_146681100__ctor((struct class_146681100 *)v1);
+            ((struct class_146681100 *)((struct class_146681100 *)v1))->ctor();
             return v1;
         }
         break;
     case 3:
-        v1 = (void *)sub_144f97130(24);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(24, 88);
         if (v1 != NULL) {
-            class_146681150__ctor((struct class_146681150 *)v1);
+            ((struct class_146681150 *)((struct class_146681150 *)v1))->ctor();
             return v1;
         }
         break;
     case 4:
-        v1 = (void *)sub_144f97130(16);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(16, 88);
         if (v1 != NULL) {
             ((struct class_1466811a0 *)((struct class_1466811a0 *)v1))->ctor();
             return v1;
         }
         break;
     case 5:
-        v1 = (void *)sub_144f97130(16);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(16, 88);
         if (v1 != NULL) {
             ((struct class_1466811f0 *)((struct class_1466811f0 *)v1))->ctor();
             return v1;
         }
         break;
     case 6:
-        v1 = (void *)sub_144f97130(24);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(24, 88);
         if (v1 != NULL) {
             ((struct class_146681240 *)((struct class_146681240 *)v1))->ctor();
             return v1;
         }
         break;
     case 7:
-        v1 = (void *)sub_144f97130(48);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(48, 88);
         if (v1 != NULL) {
             ((struct class_146681290 *)((struct class_146681290 *)v1))->ctor();
             return v1;
         }
         break;
     case 8:
-        v1 = (void *)sub_144f97130(160);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(160, 88);
         if (v1 != NULL) {
             ((struct class_146681330 *)((struct class_146681330 *)v1))->ctor();
             return v1;
         }
         break;
     case 9:
-        v1 = (void *)sub_144f97130(32);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(32, 88);
         if (v1 != NULL) {
             ((struct class_1466812e0 *)((struct class_1466812e0 *)v1))->ctor();
             return v1;
         }
         break;
     case 10:
-        v1 = (void *)sub_144f97130(16);
+        v1 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(16, 88);
         if (v1 != NULL) {
             ((struct class_146681380 *)((struct class_146681380 *)v1))->ctor();
             return v1;

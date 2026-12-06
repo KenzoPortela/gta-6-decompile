@@ -54,7 +54,8 @@ void sub_142557070(void *a1, struct s_142557070_1 *a2)
         v13 = sub_144edcff0(v12 + 5136, 0);
         v10 = (struct s_1406d4bc0_1 *)sub_144f3e830(a2, (uint32_t)v13, 0);
         if (v10 != NULL) {
-            sub_1406d4bc0(a1, v10, 0); return;
+            v11 = 0;
+            sub_1406d4bc0(a1, v10, v11); return;
         }
     }
     v14 = (struct s_142557070_35 *)sub_144ef6690(a2->f0x20_64);

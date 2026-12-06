@@ -7,7 +7,7 @@
 void sub_142073fd0(struct s_142073fd0_0 *a1, uint32_t a2)
 {
     struct s_142073fd0_32 *v1, *v2, *v4, *v14;
-    uint64_t v3, v6, v7, v11, v15;
+    uint64_t v3, v6, v7, v11, v15, v16;
     struct s_143aa2bb0_1 *v5;
     void *v8, *v9, *v10, *v12;
     uint16_t v13;
@@ -62,9 +62,10 @@ L_b7:
         v15 = (uint64_t)v13 * 0x2818;
         for (;;) {
             sub_143aa2a40(v14);
-            if (v15 == 0x2818) break;
             v14 = (void *)v14 + 0x2818;
-            v15 = v15 - 0x2818;
+            v16 = v15 - 0x2818;
+            if (v15 == 0x2818) break;
+            v15 = v16;
         }
     }
     if (v1 != NULL) {

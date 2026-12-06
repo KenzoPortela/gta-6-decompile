@@ -8,10 +8,10 @@ extern "C" {
 #define s_1433f2890_2 s_14132c260_43
 #define s_1433f2890_32 s_140055dd0_32
 #define s_1433f2890_33 s_14003d350_38
-#define s_1433f2890_34 s_140becc00_33
+#define s_1433f2890_34 s_140c91f00_32
 #define s_1433f2890_35 s_140001440_34
 #define s_1433f2ad0_32 s_140002320_36
-#define s_1433f2ad0_33 s_140becc00_33
+#define s_1433f2ad0_33 s_140c91f00_32
 
 struct s_1433f29a0_32 {
     uint64_t f0x0_64;

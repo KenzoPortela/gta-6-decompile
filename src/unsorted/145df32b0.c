@@ -20,7 +20,7 @@ int32_t sub_145df32b0(void *a1)
             sub_1455db934(&g_149a625e4);
         }
     }
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a1,   &v1);
+    sub_144fc2180(0, a1,   &v1);
     if ((uint32_t)v1 == (*(uint8_t *)&g_149a625c0 == 0 ? (uint32_t)0 : 0xa857a2a2)) {
         v2 = 0;
     } else {

@@ -99,11 +99,11 @@ struct s_14031bc70_0;
 
 extern uint8_t g_146d7aad0[];
 
-uint64_t sub_14031a940(struct class_1463e5de0 *a1, struct s_14031a940_1 *a2);
+void sub_14031a940(struct class_1463e5de0 *a1, struct s_14031a940_1 *a2);
 void *sub_14031b040(void *a1);
-void class_14667b360__vf1(void);
+uint64_t class_14667b360__vf1(void);
 int32_t sub_14031b0b0(struct s_14031b0b0_0 *a1, void *a2, struct s_14031b0b0_2 *a3, void *a4);
-int8_t sub_14031b360(void *a1, void *a2, struct s_14031b360_2 *a3, void *a4);
+void sub_14031b360(void *a1, void *a2, struct s_14031b360_2 *a3, void *a4);
 uint64_t sub_14031bc70(struct s_14031bc70_0 *a1, uint32_t a2);
 void sub_14031be00(struct class_1463e5de0 *a1, void *a2, void *a3, void *a4);
 

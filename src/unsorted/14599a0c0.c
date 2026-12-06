@@ -27,23 +27,24 @@
 
 void sub_14599a0c0(struct s_14599a400_1 *a1)
 {
-    uint32_t v1;
+    uint32_t v1, v3;
     uint64_t v2;
-    void *v3;
+    void *v4;
 
     v1 = *(uint32_u *)&g_14ab4446c;
     if (v1 != *(uint32_u *)&g_14ab44468) {
         v2 = v1;
     } else {
-        sub_14599a130((v1 > 1 ? v1 >> 1 : 1) + v1);
+        v3 = v1 >> 1;
+        sub_14599a130((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_14ab4446c;
     }
-    v3 = *(ptr_u *)&g_14ab44470;
+    v4 = *(ptr_u *)&g_14ab44470;
     *(uint32_u *)&g_14ab4446c = v2 + 1;
-    if (v3 == NULL) {
+    if (v4 == NULL) {
         return;
     }
-    sub_14599a400(v3 + (uint64_t)(uint32_t)v2 * 72, a1); return;
+    sub_14599a400(v4 + (uint64_t)(uint32_t)v2 * 72, a1); return;
 }
 
 void sub_14599a130(uint32_t a1)
@@ -203,7 +204,7 @@ struct s_14599a400_0 *sub_14599a400(struct s_14599a400_0 *a1, struct s_14599a400
     *(v256_u *)((void *)a1 + 32) = v256(0, 0, 0, 0);
     *(v256_u *)a1 = v256(0, 0, 0, 0);
     v1 = (struct s_14599a400_1 *)a2->f0x0_64;
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, (int8_t)a2->f0xf_8 < 0 ? (uint64_t)a2 : (v1 == NULL ? (uint64_t)&g_14678d1bb : (uint64_t)v1),   &v2);
+    sub_144fc2180(0, (int8_t)a2->f0xf_8 < 0 ? (uint64_t)a2 : (v1 == NULL ? (uint64_t)&g_14678d1bb : (uint64_t)v1),   &v2);
     a1->f0x40_32 = v2;
     a1->f0x44_32 = 0x3fffff;
     v3 = *(ptr_u *)&g_149e58218;

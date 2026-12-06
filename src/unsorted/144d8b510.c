@@ -4,7 +4,7 @@
 #include "unsorted/140095400.h"
 #include "unsorted/1400c8190.h"
 
-void sub_144d8b510(struct s_144d8b510_0 *a1, struct s_144d8b510_1 *a2, struct s_144d8b510_2 *a3, struct s_144d8b510_3 *a4, uint32_t a5)
+int8_t sub_144d8b510(struct s_144d8b510_0 *a1, struct s_144d8b510_1 *a2, struct s_144d8b510_2 *a3, struct s_144d8b510_3 *a4, uint32_t a5)
 {
     uint32_t v1, v8, v9, v10, v11, v16, v17, v18, v19, v20, v25, v26, v27, v28, v29, v34, v35, v36, v37,
         v38, v43, v44, v45, v46, v47, v50, v51, v54, v57, v58;
@@ -162,5 +162,5 @@ L_b30:
         v60 = v62;
     }
     *(uint8_t *)(v56 + v1 + 1) = v60;
-    return;
+    return v60;
 }

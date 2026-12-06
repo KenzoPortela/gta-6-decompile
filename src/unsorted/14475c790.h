@@ -20,23 +20,6 @@ extern "C" {
 #define s_14475d9d0_34 s_1400016d0_33
 #define s_14475dc30_32 s_1400016d0_33
 #define s_14475df30_32 s_1400016d0_33
-#define s_14475c8f0_0 s_1401774e0_36
-#define s_14475cde0_0 s_1401774e0_36
-#define s_14475ce10_0 s_1401774e0_36
-#define s_14475d0c0_0 s_1401774e0_36
-#define s_14475d160_0 s_1401774e0_36
-#define s_14475d1d0_0 s_1401774e0_36
-#define s_14475d450_0 s_1401774e0_36
-#define s_14475d4f0_0 s_1401774e0_36
-#define s_14475d540_0 s_1401774e0_36
-#define s_14475d5e0_0 s_1401774e0_36
-#define s_14475d600_0 s_1401774e0_36
-#define s_14475d6b0_0 s_1401774e0_36
-#define s_14475d7e0_0 s_1401774e0_36
-#define s_14475d860_0 s_1401774e0_36
-#define s_14475d9d0_0 s_1401774e0_36
-#define s_14475dc30_0 s_1401774e0_36
-#define s_14475dd60_0 s_1401774e0_36
 #define s_14475d600_33 s_1402ee3f0_37
 #define s_14475c8f0_33 s_140084350_37
 #define s_14475c8f0_34 s_1400019e0_34
@@ -86,6 +69,23 @@ struct s_14475d960_32 {
 _Static_assert(sizeof(struct s_14475d960_32) == 2208, "");
 #define s_14475d4f0_32 class_14632f570
 #define s_14475d540_32 class_14632f570
+#define s_14475c8f0_0 class_1463ca1c0
+#define s_14475cde0_0 class_1463ca1c0
+#define s_14475ce10_0 class_1463ca1c0
+#define s_14475d0c0_0 class_1463ca1c0
+#define s_14475d160_0 class_1463ca1c0
+#define s_14475d1d0_0 class_1463ca1c0
+#define s_14475d450_0 class_1463ca1c0
+#define s_14475d4f0_0 class_1463ca1c0
+#define s_14475d540_0 class_1463ca1c0
+#define s_14475d5e0_0 class_1463ca1c0
+#define s_14475d600_0 class_1463ca1c0
+#define s_14475d6b0_0 class_1463ca1c0
+#define s_14475d7e0_0 class_1463ca1c0
+#define s_14475d860_0 class_1463ca1c0
+#define s_14475d9d0_0 class_1463ca1c0
+#define s_14475dc30_0 class_1463ca1c0
+#define s_14475dd60_0 class_1463ca1c0
 #define s_14475df30_0 class_1463fa7c0
 #define s_14475c790_32 class_146628a10
 #define s_14475c860_32 class_146628a10
@@ -97,8 +97,11 @@ _Static_assert(sizeof(struct s_14475d960_32) == 2208, "");
 #define s_14475d390_0 class_1466716f0
 
 struct class_1466716f0;
-struct s_1401774e0_36;
+#define s_14475c8f0_0 class_1463ca1c0
+struct class_1463ca1c0;
 struct s_140001440_32;
+
+extern const uint8_t g_14676c720[];
 
 struct class_1466716f0 *class_1466716f0__vf4(void);
 int8_t sub_14475c8f0(struct s_14475c8f0_0 *a1);

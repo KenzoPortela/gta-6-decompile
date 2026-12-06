@@ -5,12 +5,12 @@
 #include "unsorted/144dc06d0.h"
 #include "unsorted/144ec8b40.h"
 
-void class_1461a6c40__vf7(void)
+int8_t class_1461a6c40__vf7(void)
 {
     uint32_t v1;
 
     v1 = *(uint32_u *)(sub_140353470() + 452);
-    sub_1403534a0(v1); return;
+    return sub_1403534a0(v1);
 }
 
 uint64_t sub_140353470(void)

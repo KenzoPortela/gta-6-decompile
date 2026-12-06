@@ -20,7 +20,7 @@
 #include "unsorted/1456cca50.h"
 #include "unsorted/145723950.h"
 
-void sub_14532f2d0(struct s_14532f2d0_0 *a1, uint16_t a2)
+uint64_t sub_14532f2d0(struct s_14532f2d0_0 *a1, uint16_t a2)
 {
     uint64_t v1, v5, v11, v15, v16, v17, v20;
     uint32_t v2, v21, v22;
@@ -50,7 +50,7 @@ void sub_14532f2d0(struct s_14532f2d0_0 *a1, uint16_t a2)
         *(uint32_u *)local_54 = 0;
     }
     if ((int32_t)a1->f0x94_32 < 1) {
-        sub_1405ed890(a1); return;
+        return sub_1405ed890(a1);
     }
     local_50 = (uint64_t)a1;
     v6 = 0;
@@ -113,5 +113,5 @@ void sub_14532f2d0(struct s_14532f2d0_0 *a1, uint16_t a2)
     continue_b17:
         v6 = v6 + 1;
     } while (v6 < (int32_t)a1->f0x94_32);
-    sub_1405ed890(a1); return;
+    return sub_1405ed890(a1);
 }

@@ -9,11 +9,12 @@
 #include "unsorted/140734810.h"
 #include "unsorted/14495e7e0.h"
 
-void sub_140a291b0(struct s_140a291b0_0 *a1)
+void *sub_140a291b0(struct s_140a291b0_0 *a1)
 {
     struct s_140a291b0_32 *v1;
     uint64_t v2, v3, v4, v5;
     uint128_t v6;
+    void *v7;
     uint64_t local_10;
 
     v1 = (struct s_140a291b0_32 *)a1->f0x0_64;
@@ -31,8 +32,9 @@ void sub_140a291b0(struct s_140a291b0_0 *a1)
     }
     ((void (*)(FD_ANYARGS))sub_140a29250)(v3 + 8, v1->f0x8_32,   &v6);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v6;
-    return;
+    v7 = (void *)a1->f0x8_64;
+    *(uint32_u *)v7 = v6;
+    return v7;
 }
 
 void sub_140a29250(struct s_140a29260_0 *a1, uint32_t a2)
@@ -52,7 +54,7 @@ void sub_140a29260(struct s_140a29260_0 *a1, uint32_t a2)
             return;
         }
         v3 = *(ptr_u *)v2;
-        if ((uint32_t)VTCALL(v3, 1)(v2, v3, a2)   != 0) {
+        if (((uint32_t (*)(FD_ANYARGS))VTCALL(v3, 1))(v2, v3, a2)   != 0) {
             return;
         }
     }

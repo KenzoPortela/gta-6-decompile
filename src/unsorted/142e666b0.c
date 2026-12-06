@@ -136,16 +136,14 @@ void sub_142e66800(struct s_142e66800_0 *a1, void *a2, uint32_t a3)
     return;
 }
 
-float sub_142e668c0(struct s_142e668c0_0 *a1)
+void sub_142e668c0(struct s_142e668c0_0 *a1)
 {
     uint128_t v1;
-    uint32_t v2;
 
     v1 = *(uint64_u *)&g_147ec85cc;
     a1->f0x60_64 = v_fmul32x4(v_shuffle32x4(v1, v1, 1, 0, 6, 7), 0x3e8e38e4447a0000);
-    v2 = *(uint32_u *)&g_147ec85d4;
-    a1->f0x68_32 = v2;
-    return as_f32(v2);
+    a1->f0x68_32 = *(uint32_u *)&g_147ec85d4;
+    return;
 }
 
 void sub_142e668f0(struct s_142e666b0_0 *a1)
@@ -153,14 +151,16 @@ void sub_142e668f0(struct s_142e666b0_0 *a1)
     sub_142e666b0(a1); return;
 }
 
-uint64_t sub_142e66900(struct s_142e66900_0 *a1, void *a2, uint32_t a3, uint8_t a4, uint64_t a5)
+void sub_142e66900(struct s_142e66900_0 *a1, void *a2, uint32_t a3, uint8_t a4, uint64_t a5)
 {
     uint64_t v1;
+    uint8_t v2;
 
     v1 = a5;
+    v2 = a4 ^ 1;
     sub_142e66800(a1, a2, a3);
-    if (((a1->f0xc_32 == 0) & (a4 ^ 1)) == 0) {
+    if (((a1->f0xc_32 == 0) & v2) == 0) {
         sub_14081c8b0(a1, a2);
     }
-    return sub_140294db0(a1, a2, v1);
+    sub_140294db0(a1, a2, v1); return;
 }

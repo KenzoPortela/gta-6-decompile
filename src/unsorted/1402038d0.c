@@ -5,8 +5,8 @@
 void sub_1402038d0(void *a1, void *a2)
 {
     uint8_t v1, v2;
-    uint64_t v3, v6, v7;
-    void *v4, *v5;
+    uint64_t v3, v4, v7, v8;
+    void *v5, *v6;
 
     *(uint8_t *)a2 = *(uint8_t *)a1;
     v1 = *(uint8_t *)(a1 + 1);
@@ -14,22 +14,23 @@ void sub_1402038d0(void *a1, void *a2)
     v2 = *(uint8_t *)(a1 + 40);
     *(uint8_t *)(a2 + 40) = v2;
     if (v1 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)((uint32_t)v1 << 2) * 3;
+        v4 = 0;
         do {
-            v4 = a1 + v3;
-            v5 = a2 + v3;
-            *(uint64_u *)(v5 + 4) = *(uint64_u *)(v4 + 4);
-            *(uint32_u *)(v5 + 12) = *(uint32_u *)(v4 + 12);
-            v3 = v3 + 12;
-        } while ((uint64_t)((uint32_t)v1 << 2) * 3 != v3);
+            v5 = a1 + v4;
+            v6 = a2 + v4;
+            *(uint64_u *)(v6 + 4) = *(uint64_u *)(v5 + 4);
+            *(uint32_u *)(v6 + 12) = *(uint32_u *)(v5 + 12);
+            v4 = v4 + 12;
+        } while (v3 != v4);
     }
-    if (__builtin_expect(!!(v2 != 0), 0)) {
-        v6 = 0;
+    if (v2 != 0) {
+        v7 = 0;
         for (;;) {
-            v7 = v6 << 3;
-            *(uint64_u *)(a2 + v7 + 44) = *(uint64_u *)(a1 + v7 + 44);
-            v6 = v6 + 1;
-            if (v2 == v6) break;
+            v8 = v7 << 3;
+            *(uint64_u *)(a2 + v8 + 44) = *(uint64_u *)(a1 + v8 + 44);
+            v7 = v7 + 1;
+            if (v2 == v7) break;
         }
     }
     return;

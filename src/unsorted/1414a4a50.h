@@ -73,7 +73,7 @@ void sub_1414a4c30(uint32_t a1, uint64_t a2);
 void sub_1414a4e20(uint32_t a1);
 void sub_1414a5010(void *a1, uint32_t a2);
 uint64_t sub_1414a5070(void);
-uint64_t sub_1414a50f0(void);
+void sub_1414a50f0(void);
 
 #ifdef __cplusplus
 }

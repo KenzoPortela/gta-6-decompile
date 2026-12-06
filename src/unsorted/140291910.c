@@ -4,15 +4,15 @@
 #include "unsorted/140001000.h"
 #include "unsorted/14014c9a0.h"
 
-void class_1465adf70__vf32(void)
+int8_t class_1465adf70__vf32(void)
 {
-    sub_140291920(); return;
+    return sub_140291920();
 }
 
-void sub_140291920(void)
+int8_t sub_140291920(void)
 {
     struct s_140291920_32 *v1;
 
     v1 = *(ptr_u *)&g_14a9b3e18;
-    sub_14014c9a0(v1->f0xe94_32, v1->f0xe98_64, 0x68cacb26); return;
+    return sub_14014c9a0(v1->f0xe94_32, v1->f0xe98_64, 0x68cacb26);
 }

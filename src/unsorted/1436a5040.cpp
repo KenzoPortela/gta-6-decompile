@@ -17,7 +17,7 @@ int8_t class_1464ce790::vf86()
     if (v2 == 0x1ffff) {
         return 0;
     }
-    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
+    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
         return 0;
     }
@@ -29,9 +29,9 @@ int8_t class_1464ce790::vf86()
     if ((v4 & v5) == v5) {
         v6 = (void *)v3->f0x0_64;
         if (v6 != NULL) {
-            v7 = ((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32;
-            if (*(uint8_t *)(((char *)(v7)) + 48) == 4) {
-                v8 = sub_144f51b50(*(uint32_u *)(((char *)(v7)) + 156));
+            v7 = v6 + (uint32_t)v2 * v3->f0x8_32;
+            if (*(uint8_t *)(v7 + 48) == 4) {
+                v8 = sub_144f51b50(*(uint32_u *)(v7 + 156));
                 if ((uint8_t)v8 != 0) {
                     return 1;
                 }

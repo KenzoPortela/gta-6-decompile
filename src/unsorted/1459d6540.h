@@ -11,7 +11,6 @@ extern uint64_t g_146853723;
 extern uint64_t g_1468537e9;
 extern uint64_t g_146853845;
 extern uint64_t g_1468538a1;
-extern uint64_t g_146853978;
 
 uint64_t sub_1459d6540(void);
 uint64_t sub_1459d6590(void);

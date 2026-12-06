@@ -5,8 +5,8 @@
 
 struct class_1461f66f0 *class_1461f66f0::ctor()
 {
-    this->vt = ((struct class_1461f66f0_vtbl *)((void *)&g_1461f66f0));
-    *(uint64_u *)(((char *)((void *)this)) + 8) = 0x40800000;
+    this->vt = (void *)&g_1461f66f0;
+    *(uint64_u *)((void *)this + 8) = 0x40800000;
     this->f0x10_64 = 0x200000000;
     this->f0x18_32 = 0;
     this->f0x20_64 = 0;

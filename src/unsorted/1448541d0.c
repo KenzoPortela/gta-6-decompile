@@ -9,11 +9,11 @@
 #include "unsorted/1451fe0b0.h"
 #include "unsorted/14520aef0.h"
 
-uint64_t sub_1448541d0(struct s_1448541d0_0 *a1, uint128_t a2)
+void sub_1448541d0(struct s_1448541d0_0 *a1, uint128_t a2)
 {
     struct s_1448541d0_32 *v1;
-    uint64_t v2, v3, v6, v9, v13, v15, v17, v20, v21, v22, v23, v25, v26, v28, v30;
-    uint32_t v4, v7, v14, v16, v18, v24, v32;
+    uint64_t v2, v3, v6, v9, v13, v15, v17, v20, v21, v22, v25, v26, v28, v30;
+    uint32_t v4, v7, v14, v16, v18, v23, v24, v32;
     struct s_1448541d0_33 *v5;
     void *v8, *v10, *v11, *v19, *v27, *v29;
     uint128_t v12;
@@ -70,7 +70,7 @@ uint64_t sub_1448541d0(struct s_1448541d0_0 *a1, uint128_t a2)
     v16 = a1->f0x14_32;
     if (f32_lessgreater(as_f32((uint32_t)a2), 1.0f) || f32_unordered(as_f32((uint32_t)a2), 1.0f)) {
         if (v16 == 0) {
-            return v16;
+            return;
         }
         v17 = (uint64_t)&local_88;
         v18 = 1;
@@ -89,18 +89,17 @@ uint64_t sub_1448541d0(struct s_1448541d0_0 *a1, uint128_t a2)
                 break;
             }
         }
-        v21 = -(uint64_t)v16;
     } else {
         if (v16 == 0) {
-            return v16;
+            return;
         }
-        v22 = 0;
-        v23 = (uint64_t)&local_88;
-        v24 = 1;
-        v21 = v16;
+        v21 = 0;
+        v22 = (uint64_t)&local_88;
+        v23 = 1;
+        v24 = v16;
         do {
-            v25 = v22 * 104;
-            while ((*(uint32_u *)v23 & v24) == 0) {
+            v25 = v21 * 104;
+            while ((*(uint32_u *)v22 & v23) == 0) {
                 v26 = a1->f0x18_64 + v25;
                 v27 = (void *)(v26 + 96);
                 if (*(uint64_u *)v27 != 0) {
@@ -126,15 +125,15 @@ uint64_t sub_1448541d0(struct s_1448541d0_0 *a1, uint128_t a2)
             continue_b30:
                 v32 = (uint32_t)v28 - 1;
                 a1->f0x14_32 = v32;
-                if (v32 <= (uint32_t)v22) {
-                    return v32;
+                if (v32 <= (uint32_t)v21) {
+                    return;
                 }
-                v21 = v32;
+                v24 = v32;
             }
-            v22 = v22 + 1;
-            v23 = (uint64_t)local_a8 + ((uint64_t)((uint32_t)v22 >> 5) << 2) + 32;
-            v24 = (uint32_t)1 << ((uint8_t)v22 & 0x1f);
-        } while (v22 < (uint32_t)v21);
+            v21 = v21 + 1;
+            v22 = (uint64_t)local_a8 + ((uint64_t)((uint32_t)v21 >> 5) << 2) + 32;
+            v23 = (uint32_t)1 << ((uint8_t)v21 & 0x1f);
+        } while (v21 < v24);
     }
-    return v21;
+    return;
 }

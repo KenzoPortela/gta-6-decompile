@@ -5,14 +5,14 @@
 #include "unsorted/140c182c0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143760e50(void)
+struct s_143760e50_16 *sub_143760e50(void)
 {
-    struct s_143760e50_32 *v1;
+    struct s_143760e50_16 *v1;
 
-    v1 = (struct s_143760e50_32 *)sub_144d9c160(72);
+    v1 = (struct s_143760e50_16 *)sub_144d9c160(72, 8);
     if (v1 != NULL) {
         sub_140c182c0(v1);
         v1->f0x40_64 = 0;
     }
-    return;
+    return v1;
 }

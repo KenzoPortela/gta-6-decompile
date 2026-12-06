@@ -8,7 +8,7 @@ extern "C" {
 
 
 void sub_1421c1910(uint32_t a1);
-void sub_1421c1a00(void);
+uint64_t sub_1421c1a00(void);
 void sub_1421c1b40(void);
 void sub_1421c1c80(void);
 

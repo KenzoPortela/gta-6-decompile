@@ -11,5 +11,5 @@ void sub_141ff3db0(struct s_141ff3db0_0 *a1, struct s_141ff3db0_1 *a2)
     v1 = a2->f0x4_32;
     a1->f0x90_16 = v1;
     a1->f0x90_32 = ((uint32_t)a2->f0x6_16 << 16) | v1;
-    sub_1450bd540(a1); return;
+    sub_1450bd540(a1, (uint8_t)v1); return;
 }

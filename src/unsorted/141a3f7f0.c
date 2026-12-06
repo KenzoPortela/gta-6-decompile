@@ -17,7 +17,7 @@ void sub_141a3f7f0(void)
     return;
 }
 
-uint64_t sub_141a3f830(uint32_t a1, uint32_t a2)
+void sub_141a3f830(uint32_t a1, uint32_t a2)
 {
     uint64_t rax;
     uint32_t v1, v3, v4;
@@ -25,9 +25,8 @@ uint64_t sub_141a3f830(uint32_t a1, uint32_t a2)
     uint8_t local_8[8];
 
     *(uint64_u *)local_8 = rax;
-    v1 = *(uint32_u *)&g_147450d50;
+    v1 = atomic_cas32((uint64_t)&g_147450d50, 0, 1);
     v2 = v1 == 0;
-    *(uint32_u *)&g_147450d50 = v2 ? 1 : v1;
     if ((uint32_t)(v2 ? 0 : (uint64_t)v1) == 1) {
         v3 = 8;
         do {
@@ -36,16 +35,15 @@ uint64_t sub_141a3f830(uint32_t a1, uint32_t a2)
                 if (*(uint32_u *)&local_8[4] >= v3) break;
                 *(uint32_u *)&local_8[4] = *(uint32_u *)&local_8[4] + 1;
             }
-            v4 = *(uint32_u *)&g_147450d50;
+            v4 = atomic_cas32((uint64_t)&g_147450d50, 0, 1);
             v5 = v4 == 0;
-            *(uint32_u *)&g_147450d50 = v5 ? 1 : v4;
             v3 = shl32(v3, (uint8_t)(v3 < 1024));
         } while ((uint32_t)(v5 ? 0 : (uint64_t)v4) == 1);
     }
     *(uint32_u *)&g_147450d60 = a1;
     *(uint32_u *)&g_147450d64 = a2;
     *(uint32_u *)&g_147450d50 = 0;
-    return *(uint64_u *)local_8;
+    return;
 }
 
 uint64_t sub_141a3f8a0(uint32_t a1, uint32_t a2)
@@ -56,9 +54,8 @@ uint64_t sub_141a3f8a0(uint32_t a1, uint32_t a2)
     uint8_t local_8[8];
 
     *(uint64_u *)local_8 = rax;
-    v1 = *(uint32_u *)&g_147450d50;
+    v1 = atomic_cas32((uint64_t)&g_147450d50, 0, 1);
     v2 = v1 == 0;
-    *(uint32_u *)&g_147450d50 = v2 ? 1 : v1;
     if ((uint32_t)(v2 ? 0 : (uint64_t)v1) == 1) {
         v3 = 8;
         do {
@@ -67,9 +64,8 @@ uint64_t sub_141a3f8a0(uint32_t a1, uint32_t a2)
                 if (*(uint32_u *)&local_8[4] >= v3) break;
                 *(uint32_u *)&local_8[4] = *(uint32_u *)&local_8[4] + 1;
             }
-            v4 = *(uint32_u *)&g_147450d50;
+            v4 = atomic_cas32((uint64_t)&g_147450d50, 0, 1);
             v5 = v4 == 0;
-            *(uint32_u *)&g_147450d50 = v5 ? 1 : v4;
             v3 = shl32(v3, (uint8_t)(v3 < 1024));
         } while ((uint32_t)(v5 ? 0 : (uint64_t)v4) == 1);
     }

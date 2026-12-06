@@ -11,10 +11,10 @@
 #include "unsorted/14176b9a0.h"
 #include "unsorted/14551cc70.h"
 
-void class_146519440::vf30()
+uint64_t class_146519440::vf30()
 {
     sub_1418f4880(this);
-    sub_1408ff6b0(((struct class_14632f570 *)(this))); return;
+    return sub_1408ff6b0(this);
 }
 
 void sub_1418f4880(struct class_146519440 *a1)
@@ -33,11 +33,11 @@ void sub_1418f4880(struct class_146519440 *a1)
     if (v2 == NULL) {
         return;
     }
-    sub_14176b9a0(v2, ((struct class_146402ad0 *)(((char *)((void *)a1)) + 448)));
+    sub_14176b9a0(v2, (void *)a1 + 448);
     v3 = (struct s_1401a1390_0 *)a1->f0x230_64;
     if (v3 != NULL) {
         sub_1401a1390(v3);
-        v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_1490900a8));
+        v4 = *(ptr_u *)&g_1490900a8;
         sub_14551cc70(v4, v3);
         if (v4->f0x18_64 != 0) {
             sub_140189080(v4, v3);

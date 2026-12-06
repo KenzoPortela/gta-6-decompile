@@ -4,7 +4,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145f3fadc.h"
 
-void sub_144d992ec(void)
+int32_t sub_144d992ec(void)
 {
-    atexit(sub_145f3fadc); return;
+    return atexit(sub_145f3fadc);
 }

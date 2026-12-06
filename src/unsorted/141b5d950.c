@@ -8,6 +8,7 @@
 #include "unsorted/1401167b0.h"
 #include "unsorted/140521ee0.h"
 #include "unsorted/140a88df0.h"
+#include "unsorted/140f18690.h"
 #include "unsorted/1416d4220.h"
 #include "unsorted/143a09220.h"
 #include "unsorted/145585a50.h"
@@ -18,9 +19,9 @@ void sub_141b5d950(struct s_141b5d950_0 *a1)
 {
     int32_t v1, v11, v12, v19, v21;
     void *v2, *v13;
-    uint64_t v3, v5, v6, v7, v8, v9, v16, v18, v22, v26, v27, v28;
+    uint64_t v3, v5, v6, v7, v8, v9, v16, v18, v22, v26, v27, v29;
     struct s_141b5d950_32 *v4;
-    uint32_t v10, v15, v17, v23, v24;
+    uint32_t v10, v15, v17, v23, v24, v28, v30;
     int64_t v14;
     struct s_141b5d950_33 *v20;
     uint8_t v25;
@@ -109,9 +110,9 @@ void sub_141b5d950(struct s_141b5d950_0 *a1)
                         v25 = (uint8_t)v24 & 0x1f;
                         v26 = v24 >> 5 << 2;
                         v27 = *(uint64_u *)&g_14ab4e868 + v26;
-                        *(uint32_u *)v27 = *(uint32_u *)v27 & rol32(0xfffffffe, v25);
-                        v28 = *(uint64_u *)&g_14ab4e870 + v26;
-                        *(uint32_u *)v28 = *(uint32_u *)v28 | shl32(1, v25);
+                        v28 = atomic_and32(v27, rol32(0xfffffffe, v25));
+                        v29 = *(uint64_u *)&g_14ab4e870 + v26;
+                        v30 = atomic_or32(v29, shl32(1, v25));
                         v17 = *(uint32_u *)&g_14ab509c0;
                     }
                 }

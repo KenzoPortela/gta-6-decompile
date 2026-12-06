@@ -7,14 +7,14 @@
 #include "unsorted/1409c93d0.h"
 #include "unsorted/141338810.h"
 
-void sub_1441117a0(struct s_1441117c0_0 *a1)
+uint64_t sub_1441117a0(struct s_1441117c0_0 *a1)
 {
-    sub_1441117c0(a1); return;
+    return sub_1441117c0(a1);
 }
 
-void sub_1441117b0(struct s_1441117b0_0 *a1)
+uint64_t sub_1441117b0(struct s_1441117b0_0 *a1)
 {
-    sub_141338810(a1->f0x9c_32); return;
+    return sub_141338810(a1->f0x9c_32);
 }
 
 uint64_t sub_1441117c0(struct s_1441117c0_0 *a1)

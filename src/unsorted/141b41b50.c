@@ -8,7 +8,7 @@
 #include "unsorted/144a62550.h"
 #include "unsorted/144a62590.h"
 
-int32_t sub_141b41b50(struct s_141b41b50_0 *a1, uint8_t a2)
+void sub_141b41b50(struct s_141b41b50_0 *a1, uint8_t a2)
 {
     uint32_t v1;
     uint32_t local_34;
@@ -35,5 +35,5 @@ int32_t sub_141b41b50(struct s_141b41b50_0 *a1, uint8_t a2)
     *(uint64_u *)((void *)a1 + 100) = 0x7f7fffff40600000;
     *(v256_u *)((void *)a1 + 16) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 48) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

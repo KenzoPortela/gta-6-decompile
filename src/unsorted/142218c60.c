@@ -66,9 +66,8 @@ void sub_142218cc0(struct s_142218cc0_0 *a1)
             pause();
             v6 = a1->f0x40_64;
         } else {
-            v8 = a1->f0x40_64;
+            v8 = atomic_cas64((uint64_t)&a1->f0x40_64, (uint64_t)v6, (uint64_t)(v6 + -4294967296));
             v9 = v6 == v8;
-            a1->f0x40_64 = v9 ? v6 + -4294967296 : v8;
             v10 = v9 ? v6 : v8;
             if (v6 == v10) {
                 return;
@@ -81,9 +80,8 @@ void sub_142218cc0(struct s_142218cc0_0 *a1)
     local_28 = v11;
     for (;;) {
         if (v11 > 4294967295) {
-            v12 = a1->f0x40_64;
+            v12 = atomic_cas64((uint64_t)&a1->f0x40_64, (uint64_t)v11, (uint64_t)(v11 + -4294967296));
             v13 = v11 == v12;
-            a1->f0x40_64 = v13 ? v11 + -4294967296 : v12;
             v11 = v13 ? v11 : v12;
             if (local_28 == (uint64_t)v11) break;
             local_28 = v11;

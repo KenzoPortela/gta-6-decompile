@@ -3,7 +3,7 @@
 #include "unsorted/14046abc0.h"
 #include "unsorted/14003e7a0.h"
 
-int8_t class_146514850::sub_14046abc0()
+void class_146514850::sub_14046abc0()
 {
     this->f0x5d_8 = 0;
     sub_14046ac00(((struct s_14046ac00_0 *)(((char *)((void *)this)) + 24)));
@@ -12,7 +12,7 @@ int8_t class_146514850::sub_14046abc0()
     this->f0x41_8 = 255;
     this->f0x5e_8 = this->f0x5e_8 & 0x70;
     this->f0x5f_8 = this->f0x5f_8 & 0xfe;
-    return 255;
+    return;
 }
 
 void sub_14046ac00(struct s_14046ac00_0 *a1)

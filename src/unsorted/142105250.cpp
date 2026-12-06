@@ -3,7 +3,7 @@
 #include "unsorted/142105250.h"
 #include "unsorted/140347ca0.h"
 
-void class_146642180::vf4()
+int32_t class_146642180::vf4()
 {
-    sub_140347f20(((uint64_t)this & 0xffffffffffffff00) | this->f0x10_8); return;
+    return sub_140347f20(((uint64_t)this & 0xffffffffffffff00) | this->f0x10_8);
 }

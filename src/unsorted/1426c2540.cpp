@@ -21,7 +21,7 @@ int32_t class_14628fba0::vf55(struct s_1400016d0_33 *a2)
             return 63;
         }
     }
-    v1 = (struct s_1426c2540_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v1 = (struct s_1426c2540_32 *)sub_145245780(this);
     if (v1 == NULL) {
         return 19;
     }
@@ -32,7 +32,7 @@ int32_t class_14628fba0::vf55(struct s_1400016d0_33 *a2)
     if (v2 == NULL) {
         return 33;
     }
-    if ((uint8_t)sub_1454387e0(((struct s_1409f1ff0_33 *)(v2))) != 0 || (v2->f0x10_8 & 1) != 0) {
+    if ((uint8_t)sub_1454387e0(v2) != 0 || (v2->f0x10_8 & 1) != 0) {
         v3 = 99;
     } else {
         v3 = 33;

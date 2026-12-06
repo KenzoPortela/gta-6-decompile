@@ -7,12 +7,12 @@
 #include "unsorted/144c0e140.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_144bf2bc0(struct s_144bf2bc0_0 *a1)
+uint64_t sub_144bf2bc0(struct s_144bf2bc0_0 *a1)
 {
     if ((int32_t)a1->f0x10_32 < 0) {
         *(uint64_u *)a1->f0x0_64 = 0xece8cf69d3b02227;
     }
     sub_140004b40(&g_14aad44e0);
     sub_144c0e140();
-    sub_144d9dab0(&g_14aad44e0); return;
+    return sub_144d9dab0(&g_14aad44e0);
 }

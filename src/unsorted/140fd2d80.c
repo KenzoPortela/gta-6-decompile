@@ -41,16 +41,16 @@
 #include "unsorted/1453830b0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140fd2d80(struct s_140fd2d90_0 *a1)
+int8_t sub_140fd2d80(struct s_140fd2d90_0 *a1)
 {
-    sub_140fd2d90(a1); return;
+    return sub_140fd2d90(a1);
 }
 
-void sub_140fd2d90(struct s_140fd2d90_0 *a1)
+int8_t sub_140fd2d90(struct s_140fd2d90_0 *a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3, v8, v9, v10, v11, v12;
+    uint64_t v3, v8, v9, v10, v11, v12, v14;
     struct s_140fd2d90_35 *v4, *v5;
     struct s_140fd2d90_38 *v6;
     struct s_140fd2d90_39 *v7;
@@ -59,10 +59,10 @@ void sub_140fd2d90(struct s_140fd2d90_0 *a1)
     uint64_t local_98;
     uint8_t local_90[16];
 
-    v1 = (uint32_t)sub_1451005c0();
+    v1 = (uint32_t)sub_1451005c0(0);
     local_9c = v1;
     if (v1 != 0) {
-        if ((uint8_t)sub_1452ed8f0() != 0) {
+        if ((uint8_t)sub_1452ed8f0(0)   != 0) {
             sub_14359aa90(67);
             sub_14359a680();
         }
@@ -137,7 +137,7 @@ L_b13:
         sub_14359a6b0();
     }
     sub_1400c4de0(1);
-    sub_145003da0();
+    v14 = sub_145003da0();
     sub_14249d1a0(local_98, 0x7d7134f2);
-    return;
+    return v14;
 }

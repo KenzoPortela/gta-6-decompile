@@ -8,8 +8,8 @@
 struct s_145ec6130_0 *sub_145ec6130(struct s_145ec6130_0 *a1, struct s_145ec6130_1 *a2)
 {
     uint32_t v1;
-    void *v2, *v3, *v5;
-    uint64_t v4;
+    void *v2, *v3, *v6;
+    uint64_t v4, v5;
 
     *(uint128_u *)a1 = 0;
     v1 = a2->f0x4_32;
@@ -19,14 +19,15 @@ struct s_145ec6130_0 *sub_145ec6130(struct s_145ec6130_0 *a1, struct s_145ec6130
     v2 = (void *)a2->f0x8_64;
     sub_1418d8b20(a1, v1);
     v3 = (void *)a1->f0x8_64;
-    v4 = 0;
+    v4 = (uint64_t)v1 << 2;
+    v5 = 0;
     do {
-        v5 = v3 + v4;
-        if (v5 != NULL) {
-            *(uint32_u *)v5 = *(uint32_u *)(v2 + v4);
+        v6 = v3 + v5;
+        if (v6 != NULL) {
+            *(uint32_u *)v6 = *(uint32_u *)(v2 + v5);
         }
-        v4 = v4 + 4;
-    } while ((uint64_t)v1 << 2 != v4);
+        v5 = v5 + 4;
+    } while (v4 != v5);
     a1->f0x4_32 = v1;
     return a1;
 }

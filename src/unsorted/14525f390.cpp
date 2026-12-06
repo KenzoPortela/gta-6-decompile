@@ -5,5 +5,5 @@
 
 void *class_146568df0::vf38()
 {
-    return ((char *)((void *)this)) + 0x9bb8;
+    return (void *)this + 0x9bb8;
 }

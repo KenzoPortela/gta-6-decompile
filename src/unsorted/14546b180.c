@@ -12,11 +12,11 @@
 void sub_14546b180(void)
 {
     struct s_14546b180_32 *v1;
-    uint32_t v2, v4, v9, v10, v12, v16;
+    uint32_t v2, v4, v9, v10, v12, v13, v15, v18;
     void *v3, *v5;
     struct s_14546b180_33 *v6;
-    uint64_t v7, v8, v11, v13, v14;
-    bool v15;
+    uint64_t v7, v8, v11, v14, v16;
+    bool v17;
 
     v1 = *(ptr_u *)&g_1499fc910;
     if (v1 == NULL) {
@@ -42,22 +42,22 @@ void sub_14546b180(void)
             v6 = *(ptr_u *)&g_1499fc910;
             sub_1455060a0(v6, v5);
         } else {
-            ((void (*)(FD_ANYARGS))sub_140ad9180)(v5,   &v7,   &v8);
+            sub_140ad9180(v5,   &v7,   &v8);
             sub_140ad7960(v5);
             v6 = *(ptr_u *)&g_1499fc910;
             v9 = ((uint64_t)v5 - v6->f0x0_64) / v6->f0x8_32;
             v10 = (*(uint32_u *)(v6->f0x28_64 + ((uint64_t)v9 << 2)) & (uint32_t)v8) | v9;
             v11 = v6->f0x20_64;
             v12 = v10 < (uint32_t)v8 ? (uint32_t)(v10 + v7) : (v9 & 0x1ffff) | (uint32_t)v7;
-            v6->f0x10_32 = v6->f0x10_32 - 1;
-            v13 = v12 & 0x1ffff;
+            v13 = atomic_add32((uint64_t)&v6->f0x10_32, 0xffffffff);
+            v14 = v12 & 0x1ffff;
+            v15 = v12 & (uint32_t)v8;
             for (;;) {
-                *(uint32_u *)(v6->f0x28_64 + (v13 << 2)) = ((uint32_t)v11 & 0x1ffff) | (v12 & (uint32_t)v8);
-                v14 = v6->f0x20_64;
-                v15 = v11 == v14;
-                v6->f0x20_64 = v15 ? ((v11 & 0xffffffff00000000) | v13) + 0x100000000 : v14;
-                if (v11 != v14) {
-                    v11 = v15 ? v11 : v14;
+                *(uint32_u *)(v6->f0x28_64 + (v14 << 2)) = ((uint32_t)v11 & 0x1ffff) | v15;
+                v16 = atomic_cas64((uint64_t)&v6->f0x20_64, v11, ((v11 & 0xffffffff00000000) | v14) + 0x100000000);
+                v17 = v11 == v16;
+                if (v11 != v16) {
+                    v11 = v17 ? v11 : v16;
                 } else {
                     break;
                 }
@@ -67,8 +67,8 @@ void sub_14546b180(void)
             sub_140189080(v6, v5);
         }
     continue_b6:
-        v16 = v2 + 1;
-        v2 = v16;
+        v18 = v2 + 1;
+        v2 = v18;
     } while (v2 < v1->f0xc_32);
     return;
 }

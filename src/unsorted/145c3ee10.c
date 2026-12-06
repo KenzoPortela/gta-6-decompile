@@ -35,7 +35,7 @@ void sub_145c3ee10(void)
     sub_144f86dc0(&g_149d27000);
     sub_144f86dc0(&g_149d27038);
     sub_144f86dc0(&g_149d27070);
-    sub_145c3efb0();
+    sub_145c3efb0(112);
     *(uint64_u *)&g_149d27270 = 0;
     *(uint64_u *)&g_149d27278 = 0xffffffff00000000;
     *(uint32_u *)&g_149d27280 = 0;

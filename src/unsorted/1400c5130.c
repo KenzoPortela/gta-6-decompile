@@ -61,7 +61,7 @@ void sub_1400c5130(struct s_1400c5130_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
             v2->f0x1280_8 = 1;
             goto L_b12;
         }
-        if (lshr64(0x2000000000002000, v4) & 1) goto L_1400c521c;
+        if (lshr64(0x2000000000002000, v4) & 1) goto L_b7;
         if (a2 == 43) {
             v12 = (void *)*(uint64_t __seg_gs *)0x58;
             v13 = *(ptr_u *)v12;
@@ -105,7 +105,7 @@ void sub_1400c5130(struct s_1400c5130_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
         *(uint8_t *)v19 = *(uint8_t *)v19 | 0x10;
         goto L_b12;
     }
-L_1400c521c:
+L_b7:
     v20 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2424;
     if (a3 != 3) {
         *(uint32_u *)v20 = 1;

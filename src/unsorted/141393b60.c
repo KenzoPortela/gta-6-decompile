@@ -67,7 +67,7 @@ void sub_141393bb0(uint64_t a1, uint64_t a2, struct s_141393bb0_2 *a3, struct s_
     v4 = (struct s_141393bb0_36 *)sub_144e6b070();
     if (v4 != NULL) {
         v5 = (struct s_141393bb0_37 *)v4->f0x8_64;
-        if ((uint16_t)(v5->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v5->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_b8[4] = v4->f0x1c_16;
             *(uint32_u *)local_b8 = v4->f0x18_32;
             v3->f0x121a4_8 = 1;
@@ -77,7 +77,7 @@ void sub_141393bb0(uint64_t a1, uint64_t a2, struct s_141393bb0_2 *a3, struct s_
     v6 = (struct s_141393bb0_38 *)sub_1401a50c0();
     if (v6 != NULL) {
         v7 = (struct s_141393bb0_39 *)v6->f0x8_64;
-        if ((uint16_t)(v7->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v7->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_b8[4] = v6->f0x1c_16;
             *(uint32_u *)local_b8 = v6->f0x18_32;
             v3->f0x121a4_8 = 1;

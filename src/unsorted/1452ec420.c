@@ -15,6 +15,7 @@ int8_t sub_1452ec420(struct s_1452ec420_0 *a1)
     struct s_1452ec420_33 *v5;
     struct s_1452ec420_34 *v6;
     float v11;
+    bool v12;
 
     v1 = a1->f0x18_16;
     if (v1 == 0) {
@@ -38,7 +39,8 @@ int8_t sub_1452ec420(struct s_1452ec420_0 *a1)
         v9 = v6->f0x50_64 + ((uint32_t)(uint8_t)v7 << 4);
         v10 = *(ptr_u *)(v4->f0x8_64 + ((uint64_t)*(uint16_u *)(v9 - 8) << 3));
         v11 = *(float_u *)(v10 + *(uint16_u *)(v8 + (uint64_t)*(uint16_u *)v8 * 24 + (uint64_t)*(uint16_u *)(v9 - 6) * 24 + 12));
-        if (v11 != 0.0f) {
+        v12 = f32_unordered(v11, 0.0f);
+        if (f32_lessgreater(v11, 0.0f) || v12) {
             return 1;
         }
     continue_b5:

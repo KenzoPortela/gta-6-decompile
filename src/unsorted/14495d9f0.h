@@ -20,7 +20,7 @@ struct s_1400535c0_35;
 struct s_14495da10_0;
 
 float sub_14495d9f0(struct s_14495d9f0_0 *a1);
-void sub_14495da10(struct s_14495da10_0 *a1);
+void *sub_14495da10(struct s_14495da10_0 *a1);
 
 #ifdef __cplusplus
 }

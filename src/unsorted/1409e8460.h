@@ -72,7 +72,7 @@ void sub_1409e8460(void *a1, uint128_t a2, uint128_t a3, void *a4, uint32_t a5);
 void sub_1409e8490(void *a1, uint128_t a2, uint128_t a3, void *a4, uint32_t a5);
 void sub_1409e84d0(struct s_1409e84d0_0 *a1, uint128_t a2, uint128_t a3, void *a4, uint32_t a5);
 int8_t sub_1409e8540(struct s_1409e8540_0 *a1, float a2, float a3, struct s_1409e8540_3 *a4);
-uint128_t sub_1409e8620(struct s_1409e8620_0 *a1, struct s_1409e8620_1 *a2);
+void sub_1409e8620(struct s_1409e8620_0 *a1, struct s_1409e8620_1 *a2);
 
 #ifdef __cplusplus
 }

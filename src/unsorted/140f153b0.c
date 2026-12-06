@@ -3,7 +3,7 @@
 #include "unsorted/140f153b0.h"
 #include "unsorted/140f154c0.h"
 
-void sub_140f153b0(struct s_140f153b0_0 *a1)
+uint64_t sub_140f153b0(struct s_140f153b0_0 *a1)
 {
     sub_140f154c0((void *)a1 + 8);
     a1->f0x80_32 = 0;
@@ -35,5 +35,5 @@ void sub_140f153b0(struct s_140f153b0_0 *a1)
     sub_140f154c0((void *)a1 + 44);
     a1->f0xa4_64 = 0xa00000009;
     a1->f0x78_64 = 0xffffffffffffffff;
-    return;
+    return 0xa00000009;
 }

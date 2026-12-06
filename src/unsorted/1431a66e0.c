@@ -21,8 +21,8 @@ void sub_1431a66e0(struct s_1431a66e0_0 *a1)
             a1->f0x14_32 = v4;
             v3 = v4;
         }
-        if (v3 == 0) break;
         v2 = v2 + 8;
+        if (v3 == 0) break;
     }
     return;
 }

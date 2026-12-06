@@ -7,18 +7,17 @@
 #include "unsorted/140bdd040.h"
 #include "unsorted/144db7a60.h"
 
-void class_1465cf120::vf15()
+uint64_t class_1465cf120::vf15()
 {
     struct s_140cb1b00_32 *v1;
-    uint64_t v2;
 
-    v1 = (struct s_140cb1b00_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
+    v1 = (struct s_140cb1b00_32 *)sub_144db7a60(this->f0x10_64);
     if (v1 != NULL) {
-        v2 = ((uint64_t)(sub_14074f4f0(v1->f0x9c_32)));
-        if (v2 != 0) {
-            sub_140bdd200(((void *)(v2)));
-            sub_140bdd250(((void *)(v2))); return;
+        v1 = (struct s_140cb1b00_32 *)sub_14074f4f0(v1->f0x9c_32);
+        if (v1 != NULL) {
+            sub_140bdd200(v1);
+            return sub_140bdd250(v1);
         }
     }
-    return;
+    return (uint64_t)v1;
 }

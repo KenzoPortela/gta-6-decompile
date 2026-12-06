@@ -17,12 +17,12 @@ void sub_142262fd0(struct s_142262fd0_0 *a1)
     }
     switch ((uint64_t)v1) {
     case 0:
-        sub_142263020(a1);
+        sub_142263020(a1, 64);
         v2 = 0;
         a1->f0x58_8 = v2;
         return;
     case 1:
-        sub_140d5caf0(a1);
+        sub_140d5caf0(a1, 64);
         break;
     case 2:
         break;

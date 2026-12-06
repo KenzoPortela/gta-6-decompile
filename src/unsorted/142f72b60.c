@@ -8,7 +8,7 @@
 #include "unsorted/145ced400.h"
 #include "unsorted/145d22df0.h"
 
-void sub_142f72b60(struct s_145d22df0_0 *a1)
+struct class_1463a3bd0 *sub_142f72b60(struct s_145d22df0_0 *a1)
 {
     struct class_1463a3bd0 *v1;
     uint64_t v2;
@@ -26,5 +26,5 @@ void sub_142f72b60(struct s_145d22df0_0 *a1)
     if (v2 != 0) {
         sub_144d9c130(v2);
     }
-    return;
+    return v1;
 }

@@ -5,7 +5,7 @@
 #include "unsorted/140b69900.h"
 #include "unsorted/144b92ba0.h"
 
-void sub_14076fe20(struct s_14076fe20_0 *a1, uint128_t a2, void *a3, uint64_t a4)
+void sub_14076fe20(struct s_14076fe20_0 *a1, uint128_t a2, void *a3)
 {
     uint64_t rax;
     uint8_t v1, v10;
@@ -28,7 +28,7 @@ void sub_14076fe20(struct s_14076fe20_0 *a1, uint128_t a2, void *a3, uint64_t a4
     v7 = f32_max_x86(as_f32((uint32_t)v4) * v5->f0xc_f32, as_f32((uint32_t)a2));
     v8 = insert128(v4, as_u32(v7), 0, 32);
     if ((as_f32((uint32_t)v4) > 1e-6f && v7 >= v6) || (a1->f0x1c4_8 & 2) != 0) {
-        sub_144b92ba0(a1, v8);
+        ((void (*)(FD_ANYARGS))sub_144b92ba0)(a1, v8, __noarg);
         ((void (*)(FD_ANYARGS))sub_140b6a2b0)((void *)a1 + 408, v8, a1->f0x1bc_32, *(uint32_u *)(a1->f0x0_64 + 24), 1,   &v5);
         v9 = a1->f0x198_f32;
         if (v9 >= v6) {

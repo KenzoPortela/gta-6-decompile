@@ -99,14 +99,14 @@ struct s_1400485b0_0;
 struct class_146683b30;
 struct s_1400016d0_33;
 
-uint64_t sub_1402ba4e0(struct s_1402ba4e0_0 *a1, void *a2, void *a3);
-uint64_t sub_1402ba570(struct s_1402ba570_0 *a1);
+void sub_1402ba4e0(struct s_1402ba4e0_0 *a1, void *a2, void *a3);
+void sub_1402ba570(struct s_1402ba570_0 *a1);
 void sub_1402ba5a0(struct s_1402ba5a0_0 *a1, struct s_1402ba5a0_1 *a2, struct s_1402ba5a0_2 *a3);
-uint128_t sub_1402ba850(void *a1, void *a2, void *a3);
+void sub_1402ba850(void *a1, void *a2, void *a3);
 int32_t sub_1402ba870(void *a1, uint32_t a2, float a3);
 uint64_t sub_1402baa20(struct s_1402baa20_0 *a1, void *a2);
 float sub_1402bac90(struct s_1402bac90_0 *a1);
-uint64_t sub_1402bacd0(struct s_1402ba570_0 *a1);
+void sub_1402bacd0(struct s_1402ba570_0 *a1);
 
 #ifdef __cplusplus
 }

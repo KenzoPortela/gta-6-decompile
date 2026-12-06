@@ -44,7 +44,7 @@ int32_t sub_141912080(struct s_141912080_0 *a1, struct s_14004dc20_0 *a2)
             v6 = (((v4 >> 22) ^ ((v9 >> 17) & 0x3ff)) | ((v9 & v8) ^ v8)) == 0 ? v7->f0x8_32 * (uint32_t)v5 + v7->f0x0_64 : 0;
         }
     }
-    if ((uint8_t)VCALL(a1, 11)(a1, v3, v6)   == 0 || v3->f0x11c4_32 != 1) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 11))(a1, v3, v6)   == 0 || v3->f0x11c4_32 != 1) {
         return 0;
     }
     v10 = a1->f0x14_f32;

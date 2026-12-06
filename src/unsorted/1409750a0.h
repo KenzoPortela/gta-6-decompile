@@ -112,7 +112,7 @@ extern uint8_t g_147c324b2;
 
 void sub_1409750a0(void);
 void sub_140975160(void);
-int8_t sub_1409754c0(struct s_1409754c0_0 *a1);
+void sub_1409754c0(struct s_1409754c0_0 *a1);
 
 #ifdef __cplusplus
 }

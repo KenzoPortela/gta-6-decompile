@@ -92,16 +92,14 @@ void sub_143995e40(struct s_143995e40_0 *a1, uint128_t a2, uint64_t a3, uint128_
                 for (;;) {
                 continue_b10:
                     if ((v21 & 0x10000ff) == 0) {
-                        v22 = v20->f0x90_32;
+                        v22 = atomic_cas32((uint64_t)&v20->f0x90_32, v21, v21 | 0x1000000);
                         v23 = v21 == v22;
-                        v20->f0x90_32 = v23 ? v21 | 0x1000000 : v22;
                         if (v21 == v22) break;
                         v21 = v23 ? (uint64_t)v21 : (uint64_t)v22;
                     } else {
                         v24 = v21;
-                        v25 = v20->f0x90_32;
+                        v25 = atomic_cas32((uint64_t)&v20->f0x90_32, v21, v21 + 0x10000);
                         v26 = v21 == v25;
-                        v20->f0x90_32 = v26 ? v21 + 0x10000 : v25;
                         if (v21 != v25) {
                             v21 = v26 ? v24 : (uint64_t)v25;
                             continue;
@@ -114,9 +112,8 @@ void sub_143995e40(struct s_143995e40_0 *a1, uint128_t a2, uint64_t a3, uint128_
                                 pause();
                                 v28 = v20->f0xa0_64;
                             } else {
-                                v30 = v20->f0xa0_64;
+                                v30 = atomic_cas64((uint64_t)&v20->f0xa0_64, (uint64_t)v28, (uint64_t)(v28 + -4294967296));
                                 v31 = v28 == v30;
-                                v20->f0xa0_64 = v31 ? v28 + -4294967296 : v30;
                                 v32 = v31 ? v28 : v30;
                                 if (v28 == v32) {
                                     v21 = v24;
@@ -135,9 +132,8 @@ void sub_143995e40(struct s_143995e40_0 *a1, uint128_t a2, uint64_t a3, uint128_
                                     goto continue_b10;
                                 }
                             }
-                            v34 = v20->f0xa0_64;
+                            v34 = atomic_cas64((uint64_t)&v20->f0xa0_64, (uint64_t)v33, (uint64_t)(v33 + -4294967296));
                             v35 = v33 == v34;
-                            v20->f0xa0_64 = v35 ? v33 + -4294967296 : v34;
                             v33 = v35 ? v33 : v34;
                         } while (*(uint64_u *)local_a8 != (uint64_t)v33);
                         v21 = v24;

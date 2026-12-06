@@ -23,7 +23,8 @@ struct class_1461ac310 * ctor(); struct class_1461ac310 * deleting_dtor(uint32_t
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461ac310) == 533584, "");
 #define FD_FIELDS_class_1461ac360 FD_FIELDS_class_146625370 \
-    uint8_t _pad_0x30[16]; \
+    uint64_t f0x30_64;  \
+    uint8_t _pad_0x38[8]; \
     uint64_t f0x40_64;
 struct class_1461ac360 { union { struct class_1461ac360_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461ac360 
 #ifdef __cplusplus
@@ -36,8 +37,11 @@ struct s_140447880_32 {
     uint8_t _pad_0x8[24];
     uint64_t f0x20_64;
     uint16_t f0x28_16;
+    uint16_t f0x2a_16;
+    uint8_t _pad_0x2c[4];
+    uint64_t f0x30_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140447880_32) == 42, "");
+_Static_assert(sizeof(struct s_140447880_32) == 56, "");
 #define s_140447880_0 class_1461ac310
 #define s_140447880_1 class_1461ac360
 

@@ -15,7 +15,7 @@ int32_t sub_141a37eb0(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, ui
     uint64_t local_50;
     uint64_t local_48;
 
-    if ((uint8_t)VCALL(a1, 5)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1)   == 0) {
         v1 = 0;
     } else {
         v2 = a10;

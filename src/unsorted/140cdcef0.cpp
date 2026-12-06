@@ -6,7 +6,7 @@
 #include "unsorted/142a2c580.h"
 #include "unsorted/145359c80.h"
 
-void sub_140cdcef0(struct class_1463100a0 *a1)
+uint64_t sub_140cdcef0(struct class_1463100a0 *a1)
 {
     uint8_t local_21[1];
     uint8_t local_20[32];
@@ -15,13 +15,14 @@ void sub_140cdcef0(struct class_1463100a0 *a1)
     *(ptr_u *)&local_20[8] = (void *)sub_142a2e430;
     *(ptr_u *)&local_20[16] = (void *)sub_140004380;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_145359c80(a1, ((uint64_t)(local_20)));
-    return;
+    return sub_145359c80(a1, local_20);
 }
 
-void class_1463100a0::vf50()
+uint64_t class_1463100a0::vf50()
 {
-    sub_140cdcef0(this);
+    uint64_t v1;
+
+    v1 = sub_140cdcef0(this);
     this->f0x1e0_8 = 1;
-    return;
+    return v1;
 }

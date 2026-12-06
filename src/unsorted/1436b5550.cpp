@@ -25,19 +25,19 @@ void class_1464af460::vf76()
         return;
     }
     sub_141ba96c0(v1, 323);
-    sub_141ba96c0(((struct s_141b0e410_0 *)(this->f0x1f0_64)), 324);
-    sub_141ba96c0(((struct s_141b0e410_0 *)(this->f0x1f0_64)), 322);
+    sub_141ba96c0(this->f0x1f0_64, 324);
+    sub_141ba96c0(this->f0x1f0_64, 322);
     v2 = (struct s_1436b5550_32 *)sub_144f200a0(this->f0x58_32);
     if (v2 == NULL) {
         return;
     }
     v3 = (struct s_1436b5550_33 *)sub_144da10f0(v2->f0x9c_32);
     if (v3 != NULL) {
-        v4 = (struct s_1436b5550_34 *)sub_1407f0910(((struct s_14019bd30_0 *)(v3->f0x650_64)));
+        v4 = (struct s_1436b5550_34 *)sub_1407f0910(v3->f0x650_64);
         if (v4 != NULL) {
             if (0.0f >= v4->f0x378_f32) {
-                sub_1422db830(((void *)(this->f0x1f0_64)));
-                sub_1456c66e0(((struct class_14619fa10 *)(this->f0x1f0_64)), ((void *)("~BLIP_STYLE_PSI_STAMINA_LOW~"))); return;
+                sub_1422db830(this->f0x1f0_64);
+                sub_1456c66e0(this->f0x1f0_64, "~BLIP_STYLE_PSI_STAMINA_LOW~"); return;
             }
         }
     }

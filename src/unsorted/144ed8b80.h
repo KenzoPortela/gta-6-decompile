@@ -106,7 +106,7 @@ extern uint32_t g_147c1755c;
 extern uint32_t g_147c17568;
 extern uint32_t g_147c175a4;
 
-void sub_144ed8b80(void);
+int32_t sub_144ed8b80(void);
 int32_t sub_144ed8ee0(uint8_t a1);
 void sub_144ed8f00(struct s_144ed8f00_0 *a1, struct s_144ed8f00_1 *a2);
 int32_t sub_144ed8f60(uint8_t a1, int8_t a2);
@@ -117,11 +117,11 @@ void sub_144ed9070(struct s_144ed9070_0 *a1, struct s_144ed9070_1 *a2);
 int8_t sub_144ed9290(uint8_t a1);
 void sub_144ed92a0(struct s_144ed92a0_0 *a1, uint8_t a2);
 int8_t sub_144ed92b0(uint8_t a1);
-uint128_t sub_144ed92c0(struct s_144ed92c0_0 *a1, uint128_t a2);
-int16_t sub_144ed92d0(struct s_144ed92d0_0 *a1, struct s_144ed92d0_1 *a2);
+void sub_144ed92c0(struct s_144ed92c0_0 *a1, uint128_t a2);
+void sub_144ed92d0(struct s_144ed92d0_0 *a1, struct s_144ed92d0_1 *a2);
 int16_t sub_144ed97a0(float a1);
-uint128_t sub_144ed97b0(struct s_144ed97b0_0 *a1, uint128_t a2);
-uint128_t sub_144ed97d0(struct s_144ed97d0_0 *a1, uint128_t a2);
+void sub_144ed97b0(struct s_144ed97b0_0 *a1, uint128_t a2);
+void sub_144ed97d0(struct s_144ed97d0_0 *a1, uint128_t a2);
 
 #ifdef __cplusplus
 }

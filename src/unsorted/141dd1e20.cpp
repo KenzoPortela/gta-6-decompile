@@ -22,14 +22,14 @@ struct class_14618dfd0 *class_14618dfd0::ctor_2(uint64_t a2)
         }
     }
     this->f0x8_64 = (uint64_t)&g_146d7a568;
-    *(uint128_u *)(((char *)((void *)this)) + 16) = 0;
+    *(uint128_u *)((void *)this + 16) = 0;
     this->f0x20_64 = 0;
     this->f0x28_64 = 576;
     this->f0x30_64 = 0;
     this->f0x38_8 = 0;
-    this->vt = ((struct class_14618dfd0_vtbl *)((void *)&g_1461d17f0));
+    this->vt = (void *)&g_1461d17f0;
     sub_1415dd880(this, a2, 32);
-    this->vt = ((struct class_14618dfd0_vtbl *)((void *)&g_14618dfd0));
+    this->vt = (void *)&g_14618dfd0;
     this->f0x40_64 = 0;
     this->f0x4c_32 = a2;
     v1 = (uint32_t)(a2 + 31) >> 5;

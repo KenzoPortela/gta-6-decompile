@@ -4,14 +4,14 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
-struct s_14182a030_32 {
+struct s_14182a030_16 {
     uint8_t _pad_0x0[2032];
     uint32_t f0x7f0_32;
     uint8_t _pad_0x7f4[44];
     uint32_t f0x820_32;
     uint32_t f0x824_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14182a030_32) == 2088, "");
+_Static_assert(sizeof(struct s_14182a030_16) == 2088, "");
 struct s_14182a0b0_32 {
     union {
         struct __attribute__((packed)) {
@@ -40,6 +40,7 @@ _Static_assert(sizeof(struct s_14182a0b0_32) == 2132, "");
 
 struct class_1463d21c0;
 struct class_146699ce0;
+struct s_14182a030_16;
 
 
 #ifdef __cplusplus

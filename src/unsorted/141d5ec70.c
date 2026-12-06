@@ -14,7 +14,7 @@ void sub_141d5ec70(struct class_1463c1d50 *a1)
     v1 = (struct s_141d5ec70_33 *)sub_144d9f7c0(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v1 != NULL) {
         v2 = (void *)v1->f0x27d0_64;
-        if ((uint8_t)VCALL(v2, 15)(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 15))(v2)   != 0) {
             sub_140210950(*(uint64_u *)(sub_141d5ecd0(a1->f0x18_64) + 80), 0xe9d8d00a, 0xadd23fff); return;
         }
     }

@@ -12,13 +12,13 @@
 int32_t class_1466077f0::vf4(struct s_14004dc20_0 *a2)
 {
     struct s_14441f860_32 *v1;
-    uint64_t v2, v5, v10;
+    uint64_t v2, v5, v10, v11;
     struct s_14441f860_33 *v3;
     uint32_t v4, v8;
     struct s_14441f860_34 *v6;
     uint16_t v7;
     void *v9;
-    bool v11;
+    bool v12;
 
     v1 = (struct s_14441f860_32 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
@@ -71,7 +71,7 @@ int32_t class_1466077f0::vf4(struct s_14004dc20_0 *a2)
     default:
         __unreachable();
     }
-    v6 = ((struct s_140014c20_0 *)(*(ptr_u *)(((char *)((void *)v3)) + v5)));
+    v6 = *(ptr_u *)((void *)v3 + v5);
     if (v6 == NULL) {
         return 0;
     }
@@ -81,14 +81,15 @@ int32_t class_1466077f0::vf4(struct s_14004dc20_0 *a2)
     }
     v8 = v6->f0x8_32;
     v9 = (void *)this->f0x18_64;
-    v10 = 0;
+    v10 = (uint64_t)v7 - 1;
+    v11 = 0;
     v2 = 0;
     for (;;) {
-        v11 = v8 == *(uint32_u *)(((char *)(v9)) + (v10 << 2));
-        v2 = (v2 & 0xffffffffffffff00) | (uint8_t)v11;
-        if (v11) goto L_b17;
-        if ((uint64_t)v7 - 1 != v10) {
-            v10 = v10 + 1;
+        v12 = v8 == *(uint32_u *)(v9 + (v11 << 2));
+        v2 = (v2 & 0xffffffffffffff00) | (uint8_t)v12;
+        if (v12) goto L_b17;
+        if (v10 != v11) {
+            v11 = v11 + 1;
         } else {
             break;
         }

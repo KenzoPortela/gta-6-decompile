@@ -7,21 +7,22 @@ void sub_1424a4a70(struct s_1424a4a70_0 *a1)
 {
     uint32_t v1;
     void *v2;
-    float v3, v5;
-    uint64_t v4;
+    uint64_t v3, v5;
+    float v4, v6;
 
     a1->f0x48_32 = 0;
     v1 = a1->f0x4_32;
     if (v1 != 0) {
         v2 = (void *)a1->f0x8_64;
-        v3 = 0.0f;
-        v4 = 0;
+        v3 = ((uint64_t)v1 << 2) + ((uint64_t)v1 << 4);
+        v4 = 0.0f;
+        v5 = 0;
         do {
-            v5 = v3 + *(float_u *)(v2 + v4);
-            v4 = v4 + 20;
-            v3 = v5;
-        } while (((uint64_t)v1 << 2) + ((uint64_t)v1 << 4) != v4);
-        a1->f0x48_f32 = v5;
+            v6 = v4 + *(float_u *)(v2 + v5);
+            v5 = v5 + 20;
+            v4 = v6;
+        } while (v3 != v5);
+        a1->f0x48_f32 = v6;
     }
     return;
 }

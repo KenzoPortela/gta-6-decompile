@@ -43,7 +43,7 @@ void sub_142f55700(struct s_142f55700_0 *a1, uint64_t a2)
     if (v7 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v7, 3)(v7)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 3))(v7)   == 0) {
         return;
     }
     if (a2 == 0) {

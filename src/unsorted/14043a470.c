@@ -11,29 +11,34 @@
 
 void sub_14043a470(struct s_14043a470_0 *a1, struct class_146187b70 *a2)
 {
-    struct class_146187b70 *v1, *v2;
+    void *v1;
+    struct class_146187b70 *v2, *v4;
+    uint32_t v3;
 
-    v1 = (struct class_146187b70 *)a1->f0x10_64;
-    if (v1 != NULL) {
-        sub_1404d7cc0(v1, a1->f0x0_32);
-    }
-    sub_1452d2550((void *)a1 + 8, a2);
+    v1 = (void *)a1 + 8;
     v2 = (struct class_146187b70 *)a1->f0x10_64;
-    if (v2 == NULL) {
+    if (v2 != NULL) {
+        v3 = a1->f0x0_32;
+        sub_1404d7cc0(v2, v3);
+    }
+    sub_1452d2550(v1, a2);
+    v4 = (struct class_146187b70 *)a1->f0x10_64;
+    if (v4 == NULL) {
         return;
     }
-    sub_14043a4d0(v2, a1->f0x0_32); return;
+    sub_14043a4d0(v4, a1->f0x0_32); return;
 }
 
 void sub_14043a4d0(struct s_14043a4d0_0 *a1, int32_t a2)
 {
     void *v1;
     uint64_t v2;
+    uint8_t v3;
 
     v1 = (void *)a1 + 104;
     sub_140004b40(v1);
     v2 = (uint64_t)a1 + a2 + 136;
-    *(uint8_t *)v2 = *(uint8_t *)v2 + 1;
+    v3 = atomic_add8(v2, 1);
     if ((int32_t)a1->f0x10_32 < a2) {
         a1->f0x10_32 = a2;
         sub_14043a520(a1, (uint32_t)a2);

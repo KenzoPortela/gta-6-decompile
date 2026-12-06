@@ -10,10 +10,10 @@ void *class_1463e56e0::vf4(void *a2)
     uint64_t v5, v8, v14, v15;
     float v13, v16, v17;
 
-    v1 = *(uint128_t *)(((char *)((void *)this)) + 16);
-    v2 = *(uint128_t *)(((char *)((void *)this)) + 32);
-    v3 = *(uint128_t *)(((char *)((void *)this)) + 48);
-    v4 = *(uint128_t *)(((char *)((void *)this)) + 64);
+    v1 = *(uint128_t *)((void *)this + 16);
+    v2 = *(uint128_t *)((void *)this + 32);
+    v3 = *(uint128_t *)((void *)this + 48);
+    v4 = *(uint128_t *)((void *)this + 64);
     v5 = *(uint64_u *)&g_146df5b88;
     v6 = v_fsub32x4(v3, v1);
     v7 = v_fsub32x4(v4, v1);

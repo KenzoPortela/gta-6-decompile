@@ -49,20 +49,21 @@ _Static_assert(sizeof(struct class_1463ea000_vtbl) == 56, "");
     };
 struct class_1463e9fb0 { union { struct class_1463e9fb0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463e9fb0 
 #ifdef __cplusplus
-struct class_1463e9fb0 * deleting_dtor(uint64_t a2); void sub_14151fdb0(); void vf4(); void vf6();
+struct class_1463e9fb0 * deleting_dtor(uint64_t a2); struct class_1463ea000 * sub_14151fdb0(); uint64_t vf4(); void vf6();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463e9fb0) == 80, "");
 #define FD_FIELDS_class_1463ea000 FD_FIELDS_class_1466c7160
 struct class_1463ea000 { union { struct class_1463ea000_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463ea000 
 #ifdef __cplusplus
-int32_t vf4(); struct class_1463ea000 * deleting_dtor(uint32_t a2);
+int32_t vf4(); int32_t vf4(uint64_t x1); struct class_1463ea000 * deleting_dtor(uint32_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1463ea000) == 1040, "");
+_Static_assert(sizeof(struct class_1463ea000) == 1640, "");
 #define s_14151fdb0_0 class_1463e9fb0
 
 struct class_1463e9fb0;
+struct class_1463ea000;
 
 extern const uint8_t g_1463ea000[];
 

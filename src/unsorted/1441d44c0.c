@@ -39,7 +39,7 @@ void sub_1441d44c0(struct s_1441d44c0_0 *a1)
     v1 = (void *)((uint64_t)(uint32_t)sub_1404e0d90(a1->f0x11f_8) * 88 + 0x149a46ba0);
     sub_140004b40(v1);
     if ((uint8_t)sub_1453be990(a1->f0x11e_8) != 0) {
-        if ((uint8_t)VCALL(a1, 5)(a1)   == 2) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1)   == 2) {
             v2 = a1->f0x110_32;
             v3 = VCALL(a1, 6)(a1);
             local_20 = v2;
@@ -82,31 +82,31 @@ void sub_1441d4590(struct s_1441d4590_0 *a1)
 
 void *sub_1441d4660(uint64_t a1)
 {
-    struct s_1441d4660_32 *v1, *v3;
-    uint64_t v2;
+    struct s_1441d4660_32 *v1, *v4;
+    uint8_t v2;
+    uint64_t v3;
 
     v1 = *(ptr_u *)&g_149a46d48;
+    v2 = 1;
     if (v1 == NULL) {
-        v2 = 0;
-        v3 = NULL;
-        return (void *)(1 != 0 ? 0 : (v2 > a1 ? 0 : (uint64_t)v3));
+        v3 = 0;
+        return (void *)(v2 != 0 ? 0 : (v3 > a1 ? (uint64_t)0 : 0));
     }
-    v3 = NULL;
+    v4 = NULL;
     do {
         if (v1->f0x40_64 < a1) {
             v1 = (struct s_1441d4660_32 *)(v1->f0x28_64 & 0xfffffffffffffffe);
         } else {
-            v3 = v1;
+            v4 = v1;
             v1 = (struct s_1441d4660_32 *)v1->f0x30_64;
         }
     } while (v1 != NULL);
-    if (v3 != NULL) {
-        v2 = v3->f0x40_64;
-        return (void *)(0 != 0 ? 0 : (v2 > a1 ? 0 : (uint64_t)v3));
+    if (v4 != NULL) {
+        v3 = v4->f0x40_64;
+        return (void *)(0 != 0 ? 0 : (v3 > a1 ? 0 : (uint64_t)v4));
     }
-    v2 = 0;
-    v3 = NULL;
-    return (void *)(1 != 0 ? 0 : (v2 > a1 ? 0 : (uint64_t)v3));
+    v3 = 0;
+    return (void *)(v2 != 0 ? 0 : (v3 > a1 ? (uint64_t)0 : 0));
 }
 
 void sub_1441d46c0(struct s_1441d46c0_0 *a1, struct s_1441d46c0_1 *a2)
@@ -280,8 +280,7 @@ void sub_1441d48c0(struct s_1441d48c0_0 *a1)
     v12 = (struct s_1441d48c0_35 *)a1->f0xf0_64;
     if (v12 != NULL) {
         v12->f0x4_32 = 0xffffffff;
-        v13 = v12->f0x0_32;
-        v12->f0x0_32 = v13 == 1 ? 4 : v13;
+        v13 = atomic_cas32((uint64_t)v12, 1, 4);
         sub_1441d4aa0(a1);
         a1->f0xf0_64 = 0;
     }

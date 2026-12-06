@@ -16,7 +16,7 @@ __regs_t sub_142391060(struct s_142391060_0 *a1)
     uint128_t v5;
     struct s_14235b9b0_0 *v6;
 
-    if ((uint32_t)VCALL(a1, 15)(a1)   != 0) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 15))(a1)   != 0) {
         v1 = *(ptr_u *)a1->f0x20_64;
         if (v1 != NULL) {
             v2 = sub_1432423a0(*(uint64_u *)&g_14aae3b68, 0);

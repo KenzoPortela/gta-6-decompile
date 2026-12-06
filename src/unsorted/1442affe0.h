@@ -36,7 +36,9 @@ struct class_1465d0e90 * ctor(); uint64_t vf1(struct s_1442b0010_1 *a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465d0e90) == 32, "");
 
-void sub_1442affe0(void);
+struct class_1465d0e90;
+
+struct class_1465d0e90 *sub_1442affe0(void);
 
 #ifdef __cplusplus
 }

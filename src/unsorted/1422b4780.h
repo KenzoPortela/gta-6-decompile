@@ -200,8 +200,8 @@ extern uint64_t g_147bc7e90;
 
 void sub_1422b4780(void);
 void sub_1422b4800(void);
-uint64_t sub_1422b4830(struct s_1422b4830_0 *a1);
-uint128_t sub_1422b4910(void *a1, uint32_t a2);
+void sub_1422b4830(struct s_1422b4830_0 *a1);
+void sub_1422b4910(void *a1, uint32_t a2);
 void sub_1422b4940(struct s_1422b4940_0 *a1, uint32_t a2);
 void sub_1422b49a0(struct s_1422b5120_0 *a1, uint32_t a2);
 void sub_1422b49d0(void *a1);
@@ -220,8 +220,8 @@ void sub_1422b5030(struct s_1422b5030_0 *a1);
 void sub_1422b50a0(struct s_1422b50a0_0 *a1);
 void sub_1422b50e0(void *a1);
 void sub_1422b5120(struct s_1422b5120_0 *a1);
-uint128_t sub_1422b52c0(void *a1);
-int32_t sub_1422b5300(struct s_1422b5300_0 *a1);
+void sub_1422b52c0(void *a1);
+void sub_1422b5300(struct s_1422b5300_0 *a1);
 void sub_1422b5450(void);
 
 #ifdef __cplusplus

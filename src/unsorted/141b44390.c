@@ -6,9 +6,9 @@
 
 void sub_141b44390(struct s_141b44390_0 *a1, void *a2)
 {
-    void *v1, *v4, *v7;
+    void *v1, *v4, *v6, *v7;
     uint32_t v2, v10, v11;
-    uint64_t v3, v5, v6, v8, v9, v12;
+    uint64_t v3, v5, v8, v9, v12;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
@@ -17,20 +17,20 @@ void sub_141b44390(struct s_141b44390_0 *a1, void *a2)
         v4 = v1;
     } else {
         v5 = (uint64_t)v2 << 3;
-        v4 = v1;
-        v6 = v5;
+        v6 = v1 + v5;
         for (;;) {
-            v7 = *(ptr_u *)v4;
+            v7 = *(ptr_u *)v1;
             v8 = VCALL(v7, 0)(v7);
-            if ((uint32_t)v8 == (uint32_t)VCALL(a2, 0)(a2)) break;
-            if (v6 == 8) {
-                v4 = v1 + v5;
+            if ((uint32_t)v8 == ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2)) break;
+            if (v5 == 8) {
+                v1 = v6;
                 break;
             }
-            v4 = v4 + 8;
-            v6 = v6 - 8;
+            v1 = v1 + 8;
+            v5 = v5 - 8;
         }
         v3 = a1->f0x4_32;
+        v4 = v1;
         v1 = (void *)a1->f0x8_64;
     }
     v9 = (uint32_t)v3;

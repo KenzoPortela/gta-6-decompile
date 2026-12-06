@@ -51,7 +51,7 @@ uint64_t sub_141830910(uint32_t a1);
 uint64_t sub_141830920(uint32_t a1);
 void *sub_141830990(uint32_t a1);
 float sub_141830a00(struct s_141830a00_0 *a1, void *a2, uint32_t a3, struct s_141830a00_3 *a4);
-uint64_t sub_141830af0(struct class_1463c9130 *a1, void *a2, struct s_141830af0_2 *a3);
+void sub_141830af0(struct class_1463c9130 *a1, void *a2, struct s_141830af0_2 *a3);
 
 #ifdef __cplusplus
 }

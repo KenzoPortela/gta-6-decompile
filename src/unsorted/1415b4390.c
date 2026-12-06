@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1415b4390.h"
 
-int8_t sub_1415b4390(struct s_1415b4390_0 *a1)
+void sub_1415b4390(struct s_1415b4390_0 *a1)
 {
     a1->f0xb_8 = 1;
     a1->f0xd_16 = 257;
@@ -11,5 +11,5 @@ int8_t sub_1415b4390(struct s_1415b4390_0 *a1)
     a1->f0x13_8 = 1;
     a1->f0x0_64 = 0x101010101010101;
     a1->f0x8_16 = 257;
-    return 1;
+    return;
 }

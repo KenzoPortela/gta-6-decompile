@@ -4,8 +4,8 @@
 #include "unsorted/140014c20.h"
 #include "unsorted/1400f0e10.h"
 #include "unsorted/14023cba0.h"
+#include "unsorted/140521ee0.h"
 #include "unsorted/1406578a0.h"
-#include "unsorted/1407b2b00.h"
 #include "unsorted/144892980.h"
 #include "unsorted/144eda870.h"
 #include "unsorted/145227760.h"
@@ -44,7 +44,7 @@ void sub_143160cd0(struct s_143160cd0_0 *a1, uint32_t a2, uint128_t a3)
     sub_1402499a0(v1, &local_40, a2, 1, 0);
     v2 = (struct s_143160cd0_33 *)local_40;
     if (v2 != NULL) {
-        if ((uint32_t)VCALL(v2, 6)(v2)   == 2) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 2) {
             v2->f0x100_8 = 1;
             sub_14065dcf0(v2, 1);
             if (as_f32((uint32_t)a3) >= 0.0f) {

@@ -6,7 +6,7 @@ extern "C" {
 
 extern const v256_t g_1461623c0;
 
-void sub_1427fb0b0(void);
+void *sub_1427fb0b0(void);
 
 #ifdef __cplusplus
 }

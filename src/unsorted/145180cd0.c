@@ -36,8 +36,7 @@ void sub_145180ce0(struct s_145180ce0_0 *a1, uint8_t a2, uint8_t a3, struct s_14
     }
     v5 = a1->f0x28_64 + ((uint64_t)(uint32_t)*(int8_t *)(v1 + 16) << 4);
     if (*(uint32_u *)v5 != 0) {
-        v6 = *(uint32_u *)v5;
-        *(uint32_u *)v5 = v6 + 0x80000000;
+        v6 = atomic_add32(v5, 0x80000000);
         if (v6 != 0) {
             sub_1401784d0(*(uint64_u *)(v5 + 8));
         }

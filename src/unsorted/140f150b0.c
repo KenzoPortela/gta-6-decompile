@@ -69,7 +69,7 @@ void sub_140f15130(struct s_140f15130_0 *a1)
         v4 = a1->f0x20_16;
         v5 = (struct s_140f15130_33 *)sub_1454382e0(a1->f0x18_64, v4, v3);
         if (v5 == NULL) goto continue_b11;
-        if ((uint8_t)VCALL(v5, 3)(v5, v4, v3)   == 0) goto continue_b11;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 3))(v5, v4, v3)   == 0) goto continue_b11;
         v6 = v5->f0x58_32;
         if (v6 == 0x1ffff) goto continue_b11;
         v7 = *(ptr_u *)&g_14abb6918;

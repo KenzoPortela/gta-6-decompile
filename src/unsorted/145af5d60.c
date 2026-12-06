@@ -10,7 +10,7 @@
 #include "unsorted/1436cda50.h"
 #include "unsorted/145aa7750.h"
 
-void sub_145af5d60(void *a1)
+int8_t sub_145af5d60(void *a1)
 {
     uint16_t v1;
 
@@ -21,10 +21,10 @@ void sub_145af5d60(void *a1)
     }
     *(uint64_u *)&g_1499aaca0 = 0;
     *(uint32_u *)&g_1499aaca8 = 0;
-    sub_145af5db0(a1); return;
+    return sub_145af5db0(a1);
 }
 
-void sub_145af5db0(void *a1)
+int8_t sub_145af5db0(void *a1)
 {
     uint8_t local_a8[9];
     uint8_t local_90[127];
@@ -35,8 +35,7 @@ void sub_145af5db0(void *a1)
     *(uint64_u *)&local_90[8] = 0;
     *(uint32_u *)&local_90[120] = 0;
     *(uint32_u *)&local_90[123] = 0;
-    sub_141621a70(local_a8, a1, "zmt", local_90);
-    return;
+    return sub_141621a70(local_a8, a1, "zmt", local_90);
 }
 
 void sub_145af5e10(struct s_145af5e10_0 *a1)

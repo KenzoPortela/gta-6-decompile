@@ -121,7 +121,7 @@ void sub_144834f00(void *a1, void *a2, void *a3, float a4, uint64_t a5, uint64_t
 void sub_1448355b0(void *a1, void *a2, struct s_1448355b0_2 *a3, struct s_1448355b0_3 *a4, uint64_t a5, uint64_t a6);
 void sub_144835f10(void *a1, uint8_t a2, void *a3, void *a4, uint32_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12);
 void sub_144836120(void *a1, void *a2, void *a3, uint128_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12);
-void sub_1448363f0(void);
+uint64_t sub_1448363f0(void);
 
 #ifdef __cplusplus
 }

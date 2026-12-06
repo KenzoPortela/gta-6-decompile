@@ -95,7 +95,7 @@ int32_t sub_140876cc0(struct s_140876f40_0 *a1, struct s_140876cc0_1 *a2)
     uint32_t local_14;
 
     local_14 = a2->f0x10_32;
-    sub_140876f40(a1, &local_14, 1);
+    ((uint64_t (*)(FD_ANYARGS))sub_140876f40)(a1, &local_14, 1, 0);
     v1 = local_14;
     if (a2->f0x10_32 != v1) {
         a2->f0x10_32 = v1;

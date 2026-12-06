@@ -10,12 +10,12 @@
 
 struct s_143d3f240_0 *sub_143d3f240(struct s_143d3f240_0 *a1)
 {
-    uint32_t v1, v6, v7, v9;
+    uint32_t v1, v6, v7, v9, v10, v12;
     void *v2, *v3;
     struct s_14537bff0_0 *v4;
     struct s_143d3f240_32 *v5;
-    uint64_t v8, v10, v11;
-    bool v12;
+    uint64_t v8, v11, v13;
+    bool v14;
 
     v1 = a1->f0x14_32;
     if (v1 == 0) {
@@ -23,9 +23,9 @@ struct s_143d3f240_0 *sub_143d3f240(struct s_143d3f240_0 *a1)
         return a1;
     }
     v2 = (void *)a1->f0x18_64;
-    v3 = v2;
+    v3 = v2 + ((uint64_t)v1 << 3);
     do {
-        v4 = *(ptr_u *)v3;
+        v4 = *(ptr_u *)v2;
         if (v4 == NULL) goto continue_b7;
         sub_14537bff0(v4);
         v5 = *(ptr_u *)&g_149fd66a8;
@@ -33,15 +33,15 @@ struct s_143d3f240_0 *sub_143d3f240(struct s_143d3f240_0 *a1)
         v7 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
         v8 = v5->f0x20_64;
         v9 = v7 < 0xfffe0000 ? v7 + 0x20000 : (v6 & 0x1ffff) | 0x20000;
-        v5->f0x10_32 = v5->f0x10_32 - 1;
-        v10 = v9 & 0x1ffff;
+        v10 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
+        v11 = v9 & 0x1ffff;
+        v12 = v9 & 0xfffe0000;
         for (;;) {
-            *(uint32_u *)(v5->f0x28_64 + (v10 << 2)) = ((uint32_t)v8 & 0x1ffff) | (v9 & 0xfffe0000);
-            v11 = v5->f0x20_64;
-            v12 = v8 == v11;
-            v5->f0x20_64 = v12 ? ((v8 & 0xffffffff00000000) | v10) + 0x100000000 : v11;
-            if (v8 != v11) {
-                v8 = v12 ? v8 : v11;
+            *(uint32_u *)(v5->f0x28_64 + (v11 << 2)) = ((uint32_t)v8 & 0x1ffff) | v12;
+            v13 = atomic_cas64((uint64_t)&v5->f0x20_64, v8, ((v8 & 0xffffffff00000000) | v11) + 0x100000000);
+            v14 = v8 == v13;
+            if (v8 != v13) {
+                v8 = v14 ? v8 : v13;
             } else {
                 break;
             }
@@ -50,8 +50,8 @@ struct s_143d3f240_0 *sub_143d3f240(struct s_143d3f240_0 *a1)
             sub_140189080(v5, v4);
         }
     continue_b7:
-        v3 = v3 + 8;
-    } while ((uint64_t)v3 != (uint64_t)v2 + ((uint64_t)v1 << 3));
+        v2 = v2 + 8;
+    } while (v2 != v3);
     a1->f0x14_32 = 0;
     return a1;
 }

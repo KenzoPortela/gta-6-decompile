@@ -42,7 +42,7 @@ void sub_144a9efc0(struct s_144a9efc0_0 *a1, uint32_t a2, uint128_t a3, uint128_
     do {
         v6 = (struct s_144a9efc0_34 *)sub_144f2e340(v4->f0x28_64, v5);
         if (v6 == NULL) goto continue_b12;
-        if ((uint32_t)VCALL(v6, 8)(v6, v5)   != 3) goto continue_b12;
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v6, 8))(v6, v5)   != 3) goto continue_b12;
         v7 = v6->f0x50_f32;
         if (!(as_f32((uint32_t)a3) >= v7)) goto continue_b12;
         v8 = v6->f0x4c_f32;

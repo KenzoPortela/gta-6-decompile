@@ -17,7 +17,7 @@
 #include "unsorted/1451e3e90.h"
 #include "unsorted/1452b3070.h"
 
-void sub_1420f83d0(struct s_1420f83d0_0 *a1)
+uint64_t sub_1420f83d0(struct s_1420f83d0_0 *a1)
 {
     struct s_1420f83d0_32 *v1, *v6, *v7;
     uint128_t v2, v11, v13;
@@ -42,14 +42,15 @@ void sub_1420f83d0(struct s_1420f83d0_0 *a1)
     v4 = (void *)a1 + 2480;
     sub_1450de3c0(v4, v2, *(uint32_u *)&g_14abbef40);
     v5 = (void *)a1 + 2016;
-    if (sub_144da31b0(v5) != 0) {
+    v6 = (struct s_1420f83d0_32 *)sub_144da31b0(v5);
+    if (v6 != NULL) {
         v6 = (struct s_1420f83d0_32 *)a1->f0xa30_64;
         if (v6 == NULL || (v6->f0x4_32 & 0xc000) == 0x4000) {
-            sub_1409519a0(sub_144da31b0(v5), 1, 0x7585d45d); return;
+            return sub_1409519a0(sub_144da31b0(v5), 1, 0x7585d45d);
         }
     } else {
         if (!((a1->f0x9b4_f32 - as_f32((uint32_t)v2)) * *(float_u *)&g_14abbef54 > 4.0f)) {
-            return;
+            return (uint64_t)v6;
         }
         v7 = (struct s_1420f83d0_32 *)a1->f0xa30_64;
         if (v7 != NULL) {
@@ -63,7 +64,7 @@ void sub_1420f83d0(struct s_1420f83d0_0 *a1)
                     v9 = as_f32((uint32_t)sub_144d9ff70(&g_149e2fb78, a1->f0x9b4_32));
                     v10 = as_f32((as_u32(v9) & 0x7fffff) | 0x3f800000);
                     *(uint32_u *)&local_3d8[332] = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v9 + -1e-5f), insert128(__clobbered_xmm4, as_u32(f32_fma(v10, f32_fma(v10, -0.34484765f, 2.024681f), (float)(int32_t)((as_u32(v9) >> 23) - 127) + -1.6749035f) * 6.0206003f), 0, 32), u128(0xc2c80000c2c80000, 0xc2c80000c2c80000));
-                    ((void (*)(FD_ANYARGS))sub_1451e3e90)(0x5474a27d, (*(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 64) + 1664) & 0x10) >> 4,   &v11);
+                    sub_1451e3e90(0x5474a27d, (*(uint8_t *)(*(uint64_u *)(a1->f0x8_64 + 64) + 1664) & 0x10) >> 4,   &v11);
                     *(uint32_u *)&local_5e[18] = v11;
                     sub_1404a72c0(a1->f0x8_64, *(uint64_u *)(a1->f0xa30_64 + 528), v5, local_3d8, 1);
                     if (sub_144da31b0(v5) != 0 && (*(uint32_u *)(a1->f0xa30_64 + 4) & 0xc000) == 0x4000) {
@@ -76,7 +77,7 @@ void sub_1420f83d0(struct s_1420f83d0_0 *a1)
             }
         }
         a1->f0x9bc_8 = a1->f0x9bc_8 | 2;
-        sub_1450de3c0(v4, 0.0, *(uint32_u *)&g_14abbef40);
+        v6 = (struct s_1420f83d0_32 *)sub_1450de3c0(v4, 0.0, *(uint32_u *)&g_14abbef40);
     }
-    return;
+    return (uint64_t)v6;
 }

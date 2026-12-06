@@ -58,10 +58,10 @@ L_1443f2268:
     if (v7 == NULL || v6 == NULL || v5 == NULL || v8 == NULL) {
         return 0;
     }
-    ((uint128_t (*)(FD_ANYARGS))sub_1452f0250)(__noarg, __noarg, 0,   &v9);
+    sub_1452f0250(__noarg, __noarg, 0,   &v9);
     v10 = *(float_u *)(v6->f0x928_64 + 40);
-    local_78 = *(uint128_t *)(((char *)((void *)v1)) + 112);
-    sub_144dc3790(&local_78, local_88);
+    local_78 = *(uint128_t *)((void *)v1 + 112);
+    sub_144dc3790(&local_78, local_88, 0);
     if ((v7->f0x10_8 & 1) == 0) {
         v11 = this->f0x14_f32;
     } else {
@@ -70,7 +70,7 @@ L_1443f2268:
             return 0;
         }
     }
-    ((void (*)(FD_ANYARGS))sub_144f4f180)(v5, local_88,   &v12);
+    sub_144f4f180(v5, local_88, 0,   &v12);
     v13 = 1.0f / as_f32((uint32_t)v9);
     v14 = v10 + *(float_u *)&local_88[4];
     if ((v10 + *(float_u *)local_88) * v13 > v11) {

@@ -11,7 +11,7 @@ struct class_1461fe2f0 *class_1461fe2f0::ctor_3()
     struct s_145a29df0_32 *v1;
     struct s_145a29df0_33 *v2;
 
-    this->vt = ((struct class_1461fe2f0_vtbl *)((void *)&g_1461fe2f0));
+    this->vt = (void *)&g_1461fe2f0;
     this->f0x8_32 = 0x3000;
     this->f0x20_32 = 2;
     v1 = (struct s_145a29df0_32 *)sub_144f97130(8);

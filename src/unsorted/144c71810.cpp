@@ -12,6 +12,6 @@ struct class_146704030 *sub_144c71810(uint64_t a1)
 
     v1 = (struct class_146704030 *)sub_144f97130(552);
     ((struct class_146704030 *)(v1))->ctor(a1);
-    sub_144c541b0(((struct class_146705a30 *)(v1)));
+    sub_144c541b0(v1);
     return v1;
 }

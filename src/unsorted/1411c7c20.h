@@ -60,7 +60,7 @@ void sub_1411c7d60(struct s_1411c7d60_0 *a1, struct s_1411c7d60_1 *a2);
 void sub_1411c7e60(struct s_1411c7e60_0 *a1, struct s_1411c7e60_1 *a2);
 int32_t sub_1411c80e0(struct s_1411c80e0_0 *a1, void *a2, struct s_1411c80e0_2 *a3);
 void *sub_1411c8590(struct s_1411c8590_0 *a1, struct s_1411c8590_1 *a2);
-int32_t sub_1411c89d0(struct s_1411c89d0_0 *a1, void *a2);
+void sub_1411c89d0(struct s_1411c89d0_0 *a1, void *a2);
 void sub_1411c8bb0(uint32_t a1);
 
 #ifdef __cplusplus

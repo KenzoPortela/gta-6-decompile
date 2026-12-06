@@ -19,11 +19,11 @@ int32_t class_1465ef080::vf4(struct s_14002fbc0_0 *a2)
     uint128_t local_48;
     uint128_t local_38;
 
-    v1 = ((uint64_t)(sub_1451f5350(a2->f0xc0_64)));
+    v1 = sub_1451f5350(a2->f0xc0_64);
     if (v1 != 0) {
-        v2 = (struct s_1437419c0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
+        v2 = (struct s_1437419c0_32 *)sub_144e6ea00(a2, 0);
         if (v2 != NULL) {
-            local_48 = *(uint128_t *)(((char *)((void *)v2)) + 112);
+            local_48 = *(uint128_t *)((void *)v2 + 112);
             sub_144dc3790(&local_48, &local_38);
             v3 = atan2f(v2->f0x44_32, v2->f0x54_32);
             v4 = this->f0x10_64;

@@ -15,21 +15,21 @@
 #include "unsorted/14434ee00.h"
 #include "unsorted/145847d90.h"
 
-void sub_14434ed30(struct s_14434ed30_0 *a1, struct s_1440ab850_0 *a2)
+uint64_t sub_14434ed30(struct s_14434ed30_0 *a1, struct s_1440ab850_0 *a2)
 {
     uint64_t v1;
 
     ((struct class_1465e7ba0 *)((struct class_1465e7ba0 *)a1))->vf2(a2);
     v1 = sub_1401b5d70(a1->f0x40_32);
-    sub_14434ed70(a2, (uint32_t)v1); return;
+    return sub_14434ed70(a2, (uint32_t)v1);
 }
 
 struct class_14659e650 *class_1465e7c20__vf3(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146ce2a10));
+    return *(ptr_u *)&g_146ce2a10;
 }
 
-void sub_14434ed70(struct s_1440ab850_0 *a1, uint32_t a2)
+uint64_t sub_14434ed70(struct s_1440ab850_0 *a1, uint32_t a2)
 {
     uint32_t v1;
     uint32_t local_48;
@@ -46,6 +46,5 @@ void sub_14434ed70(struct s_1440ab850_0 *a1, uint32_t a2)
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;
     *(uint32_u *)&local_40[8] = v1;
     local_48 = v1;
-    sub_14016cf50(a1, 0x13b19567, ((uint64_t)(&local_48)), ((uint64_t)(sub_144348e90)), ((uint64_t)(local_30)), 0x53a83bf, 0x53a83bf);
-    return;
+    return sub_14016cf50(a1, 0x13b19567, &local_48, sub_144348e90, local_30, 0x53a83bf, 0x53a83bf);
 }

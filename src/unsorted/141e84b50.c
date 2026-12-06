@@ -29,7 +29,7 @@ void sub_141e84b50(struct s_141e84b50_0 *a1, void *a2, float a3, uint8_t a4)
                     if (a4 == 0) {
                         v4 = (void *)a1 + (uint64_t)v2 * 24 + 2080;
                         v5 = *(ptr_u *)v4;
-                        v6 = (uint32_t)sub_1451fcdb0(v5);
+                        v6 = (uint32_t)sub_1451fcdb0(v5, 184);
                         if (v6 == 0) goto L_141e84bf8;
                         if (v5 == NULL) goto L_141e84bf8;
                         v7 = 0;
@@ -54,7 +54,7 @@ void sub_141e84b50(struct s_141e84b50_0 *a1, void *a2, float a3, uint8_t a4)
                 }
                 v12 = (void *)a1 + (uint64_t)v2 * 24 + 2080;
                 v13 = *(ptr_u *)v12;
-                v14 = (uint32_t)sub_1451fcdb0(v13);
+                v14 = (uint32_t)sub_1451fcdb0(v13, 184);
                 if (v14 == 0) goto L_141e84bf8;
                 if (v13 == NULL) goto L_141e84bf8;
                 v15 = 0;
@@ -79,7 +79,7 @@ void sub_141e84b50(struct s_141e84b50_0 *a1, void *a2, float a3, uint8_t a4)
         L_141e84c27:
             v20 = (void *)a1 + (uint64_t)v2 * 24 + 2080;
             v21 = *(ptr_u *)v20;
-            v22 = (uint32_t)sub_1451fcdb0(v21);
+            v22 = (uint32_t)sub_1451fcdb0(v21, 184);
             if (v22 == 0) goto L_141e84bf8;
             if (v21 == NULL) goto L_141e84bf8;
             v23 = 0;

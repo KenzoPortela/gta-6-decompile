@@ -47,7 +47,7 @@ void sub_1451185f0(struct s_1451185f0_0 *a1, struct s_144e28fc0_0 *a2, struct s_
     *(v256_u *)local_78 = v256(0, 0, 0, 0);
     *(ptr_u *)local_78 = a3;
     sub_145118820(local_90, a3);
-    if ((uint32_t)VCALL(a3, 7)(a3)   == 0) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a3, 7))(a3)   == 0) {
         sub_14025d0b0(local_90, a3);
         return;
     }

@@ -13,7 +13,7 @@ void sub_14266fd10(void *a1, void *a2, struct s_14266fd10_2 *a3)
     int32_t v4, v6, v10;
     uint32_t v5, v7, v8;
 
-    if ((uint8_t)VCALL(a3, 7)(a3)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 7))(a3)   == 0) {
         v1 = *(uint16_u *)&g_149096d18;
         if (v1 == 0) {
             return;

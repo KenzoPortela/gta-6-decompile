@@ -3,7 +3,7 @@
 #include "unsorted/14405dcd0.h"
 #include "unsorted/140037fc0.h"
 
-void sub_14405dcd0(void *a1, struct s_14405dcd0_1 *a2, uint64_t a3)
+uint64_t sub_14405dcd0(void *a1, struct s_14405dcd0_1 *a2, uint64_t a3)
 {
     uint64_t v1;
 
@@ -12,5 +12,5 @@ void sub_14405dcd0(void *a1, struct s_14405dcd0_1 *a2, uint64_t a3)
     } else {
         v1 = a2->f0x0_64;
     }
-    VCALL(a1, 51)(a1, a2, v1, a3); return;
+    return VCALL(a1, 51)(a1, a2, v1, a3);
 }

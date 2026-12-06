@@ -13,13 +13,15 @@ void sub_141de4920(struct s_141de4920_0 *a1, void *a2, uint32_t a3, int64_t a4, 
 {
     uint32_t v1;
     int64_t v2, v3;
+    bool v4;
     uint8_t local_29;
 
     v1 = a5;
     v2 = (int32_t)sub_140d15860(a1, a3);
     v3 = a4 - v2;
+    v4 = v3 < 0;
     if (a4 <= v2) {
-        if (v3 < 0) {
+        if (v4) {
             sub_1411fc840(a1, a2, a3, v2 - a4, v1, 0);
         } else {
             *(uint32_u *)a2 = *(uint32_u *)&g_14ab3cd80;

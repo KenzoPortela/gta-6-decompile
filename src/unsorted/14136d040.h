@@ -17,8 +17,8 @@ extern uint64_t g_149e40820;
 extern uint8_t g_149e40828[];
 
 void sub_14136d040(struct s_14136d040_0 *a1);
-uint128_t sub_14136d080(struct s_14136d080_0 *a1, void *a2);
-uint128_t sub_14136d0a0(uint32_t a1, void *a2);
+void sub_14136d080(struct s_14136d080_0 *a1, void *a2);
+void sub_14136d0a0(uint32_t a1, void *a2);
 void sub_14136d120(void *a1, void *a2);
 
 #ifdef __cplusplus

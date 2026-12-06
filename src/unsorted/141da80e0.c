@@ -9,16 +9,16 @@
 #include "unsorted/1456fdce0.h"
 #include "unsorted/145a90320.h"
 
-void sub_141da80e0(struct s_141da80e0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint8_t a6)
+uint64_t sub_141da80e0(struct s_141da80e0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint8_t a6)
 {
-    uint32_t v1, v3, v7, v8, v9;
-    void *v2, *v11, *v14, *v17, *v19, *v20;
+    uint32_t v1, v3, v7, v8, v9, v10;
+    void *v2, *v12, *v15, *v18, *v20, *v21;
     struct s_141da80e0_32 *v4;
     struct s_141da80e0_33 *v5;
-    uint8_t v6, v12;
-    uint64_t v10, v13, v15;
-    uint16_t v16;
-    struct s_141da80e0_34 *v18;
+    uint8_t v6, v13;
+    uint64_t v11, v14, v16, v22;
+    uint16_t v17;
+    struct s_141da80e0_34 *v19;
     uint8_t local_dc[12];
     uint8_t local_ce[14];
     uint8_t local_c0[18];
@@ -39,49 +39,51 @@ void sub_141da80e0(struct s_141da80e0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
             v6 = (v4->f0x12_8 >> 1) & 0xf;
             v7 = lshr32((uint32_t)v5->f0x38_16, v6);
             v8 = lshr32((uint32_t)v5->f0x3a_16, v6);
-            if (v7 + (v7 == 0) == a4 && v8 + (v8 == 0) == v1) {
-                return;
+            v9 = v8 + (v8 == 0);
+            if (v7 + (v7 == 0) == a4 && v9 == v1) {
+                return v9;
             }
         }
     }
     sub_145a904d0(a1, local_c0, local_dc);
-    v9 = *(uint32_u *)&local_c0[12];
-    v10 = ((v9 & 0xf) << 6) + ((uint64_t)(v9 >> 4) * 1040 + *(uint64_u *)local_c0);
-    v11 = (void *)(v10 + 24);
+    v10 = *(uint32_u *)&local_c0[12];
+    v11 = ((v10 & 0xf) << 6) + ((uint64_t)(v10 >> 4) * 1040 + *(uint64_u *)local_c0);
+    v12 = (void *)(v11 + 24);
     sub_14501f4a0(local_ce, 87, (uint16_t)a4, (uint16_t)v1, 1, 0, 255, 1, 1);
-    v12 = *(uint8_t *)&local_ce[13];
+    v13 = *(uint8_t *)&local_ce[13];
     local_78 = 0;
     *(uint64_u *)&local_dc[4] = a3;
-    *(uint8_t *)&local_ce[13] = v12 | 3;
-    v13 = (a3 & 0xffff0000) | (uint64_t)(a3 >> 16);
-    *(uint64_u *)v11 = sub_140cc24a0(a3, 0, *(uint64_u *)v11, local_ce, &local_78, 0, 0, 1, 128);
-    *(uint8_t *)&local_ce[13] = v12 & 0xfc;
-    v14 = (void *)(v10 + 64);
-    *(uint64_u *)v14 = sub_140cc24a0(v13, 0, *(uint64_u *)v14, local_ce, &local_78, 0, 0, 1, 0);
+    *(uint8_t *)&local_ce[13] = v13 | 3;
+    v14 = (a3 & 0xffff0000) | (uint64_t)(a3 >> 16);
+    *(uint64_u *)v12 = sub_140cc24a0(a3, 0, *(uint64_u *)v12, local_ce, &local_78, 0, 0, 1, 128);
+    *(uint8_t *)&local_ce[13] = v13 & 0xfc;
+    v15 = (void *)(v11 + 64);
+    *(uint64_u *)v15 = sub_140cc24a0(v14, 0, *(uint64_u *)v15, local_ce, &local_78, 0, 0, 1, 0);
     *(uint8_t *)&local_ce[11] = *(uint8_t *)&local_ce[11] & 0xfe;
     if (a6 == 0) {
-        v15 = 0;
+        v16 = 0;
     } else {
-        v15 = sub_140cc24a0(*(uint64_u *)&local_dc[4], 0, *(uint64_u *)(v10 + 32), local_ce, &local_78, 0, 0, 1, 0);
+        v16 = sub_140cc24a0(*(uint64_u *)&local_dc[4], 0, *(uint64_u *)(v11 + 32), local_ce, &local_78, 0, 0, 1, 0);
     }
-    v16 = a5;
-    *(uint64_u *)(v10 + 32) = v15;
-    sub_14501f4a0(local_96, 20, (uint16_t)a4, v16, 1, 0, 255, 1, 1);
+    v17 = a5;
+    *(uint64_u *)(v11 + 32) = v16;
+    sub_14501f4a0(local_96, 20, (uint16_t)a4, v17, 1, 0, 255, 1, 1);
     *(uint8_t *)&local_96[13] = *(uint8_t *)&local_96[13] | 2;
     local_68 = 0;
-    v17 = (void *)(v10 + 48);
-    v18 = (struct s_141da80e0_34 *)sub_141d962a0(a3, 0, *(uint64_u *)v17, local_96, &local_68, 0);
-    *(ptr_u *)v17 = v18;
+    v18 = (void *)(v11 + 48);
+    v19 = (struct s_141da80e0_34 *)sub_141d962a0(a3, 0, *(uint64_u *)v18, local_96, &local_68, 0);
+    *(ptr_u *)v18 = v19;
     *(uint64_u *)local_c0 = 0;
     *(uint32_u *)&local_c0[8] = 4095;
     *(uint8_t *)&local_c0[12] = 0;
     *(uint16_u *)&local_c0[16] = 1;
-    v19 = (void *)(v10 + 56);
-    *(uint64_u *)v19 = sub_145708f40(v18->f0x8_64, local_c0, *(uint64_u *)v19);
-    sub_14501f4a0(local_a4, 87, (uint16_t)a4, v16, 1, 0, 255, 1, 1);
+    v20 = (void *)(v11 + 56);
+    *(uint64_u *)v20 = sub_145708f40(v19->f0x8_64, local_c0, *(uint64_u *)v20);
+    sub_14501f4a0(local_a4, 87, (uint16_t)a4, v17, 1, 0, 255, 1, 1);
     *(uint8_t *)&local_a4[13] = *(uint8_t *)&local_a4[13] | 3;
     local_88 = 0;
-    v20 = (void *)(v10 + 72);
-    *(uint64_u *)v20 = sub_140cc24a0(v13, 0, *(uint64_u *)v20, local_a4, &local_88, 0, 0, 1, 0);
-    return;
+    v21 = (void *)(v11 + 72);
+    v22 = sub_140cc24a0(v14, 0, *(uint64_u *)v21, local_a4, &local_88, 0, 0, 1, 0);
+    *(uint64_u *)v21 = v22;
+    return v22;
 }

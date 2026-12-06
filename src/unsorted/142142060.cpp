@@ -20,14 +20,14 @@ uint64_t class_1466e1e30::vf28()
     }
     v1 = ((uint8_t)*(uint32_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824) & 1) == 0;
     if (v1) {
-        sub_140004b40(((struct s_140004b40_0 *)(&g_14a95dc00)));
+        sub_140004b40(&g_14a95dc00);
         sub_144fab4b0(1);
     }
     v2 = (void *)this->f0x20_64;
     v3 = VCALL(v2, 28)(v2);
     if (v1) {
         sub_144da28d0(1);
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14a95dc00)));
+        sub_144d9dab0(&g_14a95dc00);
     }
     return v3;
 }

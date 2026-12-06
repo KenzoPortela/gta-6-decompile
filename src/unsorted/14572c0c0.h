@@ -56,8 +56,8 @@ struct s_14572c0c0_0 *sub_14572c0c0(struct s_14572c0c0_0 *a1, struct s_14572c0c0
 struct s_14572c170_0 *sub_14572c170(struct s_14572c170_0 *a1, struct s_141cd5620_1 *a2);
 struct s_14572c1c0_0 *sub_14572c1c0(struct s_14572c1c0_0 *a1, struct s_14572c1c0_1 *a2);
 struct s_14572c320_0 *sub_14572c320(struct s_14572c320_0 *a1, struct s_14572c3f0_1 *a2);
-int32_t sub_14572c370(struct s_14572c370_0 *a1, struct s_14572c370_1 *a2);
-int32_t sub_14572c3f0(struct s_14572c3f0_0 *a1, struct s_14572c3f0_1 *a2);
+void sub_14572c370(struct s_14572c370_0 *a1, struct s_14572c370_1 *a2);
+void sub_14572c3f0(struct s_14572c3f0_0 *a1, struct s_14572c3f0_1 *a2);
 
 #ifdef __cplusplus
 }

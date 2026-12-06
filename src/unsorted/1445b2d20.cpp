@@ -19,7 +19,7 @@ void *class_146637640__vf1(uint64_t a1, void *a2, struct s_1445b2d20_2 *a3)
     if (v2 != NULL) {
         ((struct class_146632a80 *)(v2))->ctor();
     }
-    v3 = (struct s_1445b2d20_32 *)sub_140284bd0(((struct s_140180f00_0 *)(a3)), ((struct class_14663fbb0 *)(v2)));
+    v3 = (struct s_1445b2d20_32 *)sub_140284bd0(a3, v2);
     if (v3 == NULL) {
         *(uint64_u *)a2 = 0;
     } else {

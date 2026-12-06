@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/14078bc30.h"
 #define s_142ebcfe0_32 s_1400b2bd0_32
-#define s_142ebcfe0_33 s_1400b2cf0_1
+#define s_142ebcfe0_33 s_1400b2bd0_32
 #define s_142ebb4d0_32 s_1408fa530_32
 #define s_142ebb410_32 s_14095c9d0_1
 #define s_142ebae30_0 s_140cee0b0_3
@@ -109,6 +109,16 @@ struct class_146396840;
 struct class_1463968e0;
 struct class_146396980;
 struct class_146396a60;
+struct class_1463971a0;
+struct class_1463971c0;
+struct class_1463971e0;
+struct class_146397200;
+struct class_146397220;
+struct class_146397240;
+struct class_146397260;
+struct class_146397280;
+struct class_146397310;
+struct class_146397330;
 struct s_140cee0b0_3;
 #define s_142ebb500_0 class_1463968e0
 struct class_1463968e0;
@@ -137,33 +147,33 @@ int32_t sub_142ebb360(void *a1, uint32_t a2, int32_t a3);
 void sub_142ebb500(struct s_142ebb500_0 *a1, uint32_t a2, uint64_t a3);
 int8_t class_1463968e0__vf0(uint64_t a1, uint32_t a2);
 void *sub_142ebb540(uint64_t a1, void *a2);
-void class_1463968e0__vf13(void);
-void class_1463968e0__vf14(void);
+struct class_146397220 *class_1463968e0__vf13(void);
+struct class_146397240 *class_1463968e0__vf14(void);
 int8_t class_146396980__vf0(uint64_t a1, uint32_t a2);
 void *class_146396980__vf1(uint64_t a1, void *a2);
-void class_146396980__vf13(void);
-void class_146396980__vf14(void);
+struct class_146397260 *class_146396980__vf13(void);
+struct class_146397280 *class_146396980__vf14(void);
 int32_t sub_142ebb990(int64_t a1, int64_t a2);
 void sub_142ebba90(struct s_142ebba90_0 *a1, uint64_t a2);
 void sub_142ebbdc0(void *a1, void *a2, uint64_t a3);
 int8_t class_146396760__vf0(uint64_t a1, uint32_t a2);
 void *class_146396760__vf1(uint64_t a1, void *a2);
-void class_146396760__vf13(void);
-void class_146396760__vf14(void);
+struct class_1463971a0 *class_146396760__vf13(void);
+struct class_1463971c0 *class_146396760__vf14(void);
 int8_t class_1463966c0__vf0(uint64_t a1, uint32_t a2);
 void *class_1463966c0__vf1(uint64_t a1, void *a2);
 int8_t class_146396840__vf0(uint64_t a1, uint32_t a2);
 void *class_146396840__vf1(uint64_t a1, void *a2);
-void class_146396840__vf13(void);
-void class_146396840__vf14(void);
+struct class_1463971e0 *class_146396840__vf13(void);
+struct class_146397200 *class_146396840__vf14(void);
 int8_t class_146396b00__vf0(uint64_t a1, uint32_t a2);
 void *class_146396b00__vf1(uint64_t a1, void *a2);
 struct s_142ebcfc0_0 *sub_142ebcfc0(struct s_142ebcfc0_0 *a1, struct class_146396a60 *a2);
 void sub_142ebcfe0(struct class_146396a60 *a1);
 int8_t class_146396a60__vf0(uint64_t a1, uint32_t a2);
 void *class_146396a60__vf1(uint64_t a1, void *a2);
-void class_146396a60__vf13(void);
-void class_146396a60__vf14(void);
+struct class_146397310 *class_146396a60__vf13(void);
+struct class_146397330 *class_146396a60__vf14(void);
 
 #ifdef __cplusplus
 }

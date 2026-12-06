@@ -26,12 +26,12 @@
 #include "unsorted/141d6edc0.h"
 #include "unsorted/142391d70.h"
 
-void sub_1423989e0(float a1, float a2)
+uint64_t sub_1423989e0(float a1, float a2)
 {
     struct class_146195790 *v1;
     struct s_1423989e0_32 *v2;
     v256_t v3, v4, v5, v6, v7, v9, v10, v11, v13, v15, v16, v17, v18;
-    uint64_t v8, v14;
+    uint64_t v8, v14, v19;
     uint128_t v12;
     uint8_t local_750[1260];
     uint8_t local_260[376];
@@ -190,6 +190,6 @@ void sub_1423989e0(float a1, float a2)
     v1->vt->vf8(v1, local_750);
     *(ptr_u *)local_750 = (void *)&g_14655b9a0;
     *(ptr_u *)&local_750[1104] = (void *)&g_14655b9b0;
-    sub_1403c9020(local_e8);
-    return;
+    sub_1403c9020(local_e8,   &v19);
+    return v19;
 }

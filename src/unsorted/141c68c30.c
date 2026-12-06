@@ -29,7 +29,7 @@ void sub_141c68c30(struct s_141c68c30_0 *a1, struct s_141c68c30_0 *a2, uint64_t 
         v1 = a2;
         for (;;) {
             if ((int64_t)a3 < 1) {
-                sub_142d0c630(a1, a2);
+                sub_142d0c630(a1, a2, 171);
                 v2 = (uint64_t)a2 - (uint64_t)a1;
                 if (v2 < 13) {
                     return;

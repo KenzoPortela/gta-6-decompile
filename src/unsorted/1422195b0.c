@@ -3,16 +3,16 @@
 #include "unsorted/1422195b0.h"
 #include "unsorted/140006180.h"
 
-void sub_1422195b0(void *a1)
+int32_t sub_1422195b0(void *a1)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     v1 = 0;
     do {
-        CloseHandle(*(uint64_u *)(a1 + (v1 << 3)));
+        v2 = CloseHandle(*(uint64_u *)(a1 + (v1 << 3)));
         v1 = v1 + 1;
     } while (v1 != 127);
-    return;
+    return v2;
 }
 
 void sub_1422195e0(void)

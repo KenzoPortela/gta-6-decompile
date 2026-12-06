@@ -23,7 +23,7 @@ int8_t sub_14226d700(struct s_14226d700_0 *a1, void *a2)
         v2 = (void *)v1->f0x18_64;
         v3 = VCALL(v2, 0)(v2, 0x1180f0b8);
         if ((uint8_t)v3 != 0) {
-            v4 = *(uint128_t *)(((char *)(v2)) + 32);
+            v4 = *(uint128_t *)(v2 + 32);
             *(uint128_t *)a2 = v_fadd32x4(v4, v4);
             return 1;
         }
@@ -76,7 +76,7 @@ uint64_t sub_14226d750(struct s_14226d750_0 *a1, uint128_t a2, struct s_142a7486
     return v2;
 }
 
-void sub_14226da30(struct class_146197590 *a1, struct s_140c9dc90_0 *a2)
+int32_t sub_14226da30(struct class_146197590 *a1, struct s_140c9dc90_0 *a2)
 {
     uint128_t local_78;
     uint128_t local_68;
@@ -91,6 +91,5 @@ void sub_14226da30(struct class_146197590 *a1, struct s_140c9dc90_0 *a2)
     sub_140c9dcd0(a2, &local_58);
     local_78 = local_48;
     local_68 = 0;
-    sub_142a72030(a2, 0, &local_68, &local_78, 0);
-    return;
+    return sub_142a72030(a2, 0, &local_68, &local_78, 0);
 }

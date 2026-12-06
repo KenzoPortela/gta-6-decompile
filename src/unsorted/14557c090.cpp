@@ -23,7 +23,7 @@ int8_t class_1464f90b0::vf4(struct s_14004dc20_0 *a2)
         if (v2 != NULL) {
             v3 = (struct s_14557c090_34 *)v2->f0x898_64;
             if (((v3 != NULL) & (v2->f0x10_8 >> 5)) == 1) {
-                sub_144e40a00(((struct class_14653e240 *)(sub_1450bb780(v3->f0x9c_32))), &local_18);
+                sub_144e40a00(sub_1450bb780(v3->f0x9c_32), &local_18);
                 v4 = local_18;
                 v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
                 v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));

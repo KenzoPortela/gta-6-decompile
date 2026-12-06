@@ -15,10 +15,10 @@ void class_14670ed50::vf40(uint64_t a2, uint32_t a3)
     if (a3 != 0) {
         return;
     }
-    sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_10);
+    sub_145227d00((void *)this + 80, &local_10);
     v1 = (struct s_144c7e580_32 *)local_10;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 17)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   != 0) {
             if (sub_144dd0bd0(v1->f0x110_32) != 0) {
                 sub_143153c20(v1, 1, 0);
             }

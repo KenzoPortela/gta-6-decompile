@@ -36,8 +36,8 @@ void *sub_145b4dbc0(struct s_140d170d0_1 *a1, uint64_t a2, uint128_t a3, uint32_
             v3 = (void *)a7;
             if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v3)) & 7) != 0) {
                 local_98 = *(uint128_t *)v3;
-                sub_14060d1c0(((struct s_14060d1c0_0 *)(local_88)), &local_98);
-                sub_14342b880(v1, ((struct s_1401013c0_1 *)(local_88)));
+                sub_14060d1c0(local_88, &local_98);
+                sub_14342b880(v1, local_88);
             }
         }
         v4 = (void *)a6;
@@ -63,9 +63,9 @@ void *sub_145b4dbc0(struct s_140d170d0_1 *a1, uint64_t a2, uint128_t a3, uint32_
         *(uint64_u *)local_88 = v15;
         *(uint64_u *)&local_88[8] = (uint64_t)(v15 >> 64);
         if ((uint64_t)v15 != 0) {
-            v16 = (struct s_145b4dbc0_33 *)sub_140350170(((struct s_1404372d0_0 *)(local_88)));
+            v16 = (struct s_145b4dbc0_33 *)sub_140350170(local_88);
             if (v16 != NULL && v16->f0x30_8 == 2) {
-                v17 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe8c8));
+                v17 = *(ptr_u *)&g_14abbe8c8;
                 v18 = (uint32_t)(((uint64_t)v16 - v17->f0x0_64) / v17->f0x8_32) & 0x1ffff;
                 v1->f0x9e8_32 = (*(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2)) & 0xfffe0000) | v18;
             }

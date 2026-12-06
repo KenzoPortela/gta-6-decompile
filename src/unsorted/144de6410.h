@@ -220,7 +220,7 @@ int32_t sub_144de6690(struct s_144de7250_0 *a1, uint32_t a2, float a3, uint32_t 
 int32_t sub_144de6710(uint32_t a1);
 void sub_144de6730(struct s_144de7250_0 *a1, float a2, float a3, float a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
 void sub_144de6a20(struct s_144de7250_0 *a1, struct s_144de6a20_1 *a2, void *a3, uint64_t a4, uint64_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint64_t a10);
-uint128_t sub_144de7060(uint32_t a1, float a2, void *a3, struct s_144de7060_3 *a4);
+void sub_144de7060(uint32_t a1, float a2, void *a3, struct s_144de7060_3 *a4);
 int8_t sub_144de70f0(uint32_t a1);
 int8_t sub_144de7120(uint32_t a1);
 int8_t sub_144de7130(uint32_t a1);

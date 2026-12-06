@@ -15,5 +15,5 @@ int32_t class_146355660::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    return ((int32_t)(((int32_t (*)(FD_ANYARGS))sub_142cfd3b0)(v1, this->f0x10_32, this->f0x14_32)));
+    return sub_142cfd3b0(v1, this->f0x10_32, this->f0x14_32);
 }

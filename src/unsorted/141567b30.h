@@ -80,8 +80,8 @@ uint64_t sub_141567b30(struct s_141567b30_0 *a1);
 uint64_t sub_141567d50(struct s_1451edce0_0 *a1, uint32_t a2);
 void sub_141567d70(struct s_141567d70_0 *a1);
 void sub_141567dc0(struct s_141567dc0_0 *a1, struct s_1416c61d0_1 *a2);
-void sub_141567e40(struct s_141567e40_0 *a1, struct s_141567e40_1 *a2, uint32_t a3, uint32_t a4);
-uint64_t sub_141567f70(struct s_141567f70_0 *a1, struct s_144db62b0_0 *a2, uint32_t a3, uint32_t a4, uint8_t a5);
+uint64_t sub_141567e40(struct s_141567e40_0 *a1, struct s_141567e40_1 *a2, uint32_t a3, uint32_t a4);
+void sub_141567f70(struct s_141567f70_0 *a1, struct s_144db62b0_0 *a2, uint32_t a3, uint32_t a4, uint8_t a5);
 int32_t sub_141568160(struct s_141568160_0 *a1);
 void sub_141568340(void *a1);
 

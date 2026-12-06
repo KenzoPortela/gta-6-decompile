@@ -54,10 +54,10 @@ void sub_140be8400(struct s_140be8400_0 *a1)
         sub_1452e2b10(v6, a1->f0x248_16);
     }
     a1->f0x250_64 = 0;
-    sub_1452a2430(((char *)((void *)a1)) + 472);
-    sub_1452a2430(((char *)((void *)a1)) + 448);
-    sub_1452a2430(((char *)((void *)a1)) + 424);
-    sub_1452a2430(((char *)((void *)a1)) + 400);
+    sub_1452a2430((void *)a1 + 472);
+    sub_1452a2430((void *)a1 + 448);
+    sub_1452a2430((void *)a1 + 424);
+    sub_1452a2430((void *)a1 + 400);
     v7 = (struct s_1452e2b10_0 *)a1->f0x188_64;
     if (v7 != NULL) {
         sub_1452e2b10(v7, a1->f0x180_16);
@@ -73,27 +73,27 @@ void sub_140be8400(struct s_140be8400_0 *a1)
         sub_1452e2b10(v9, a1->f0x160_16);
     }
     a1->f0x168_64 = 0;
-    sub_1452a2430(((char *)((void *)a1)) + 344);
-    sub_1452a2430(((char *)((void *)a1)) + 328);
-    sub_1452a2430(((char *)((void *)a1)) + 312);
-    sub_1452a2430(((char *)((void *)a1)) + 296);
-    sub_1452a2430(((char *)((void *)a1)) + 264);
-    sub_1452a2430(((char *)((void *)a1)) + 240);
-    sub_1452a2430(((char *)((void *)a1)) + 216);
-    sub_1452a2430(((char *)((void *)a1)) + 192);
-    sub_1452a2430(((char *)((void *)a1)) + 168);
-    sub_1452a2430(((char *)((void *)a1)) + 144);
-    sub_1452a2430(((char *)((void *)a1)) + 120);
-    sub_1452a2430(((char *)((void *)a1)) + 96);
-    sub_1452a2430(((char *)((void *)a1)) + 72);
-    sub_1452a2430(((char *)((void *)a1)) + 48);
-    sub_1452a2430(((char *)((void *)a1)) + 24);
+    sub_1452a2430((void *)a1 + 344);
+    sub_1452a2430((void *)a1 + 328);
+    sub_1452a2430((void *)a1 + 312);
+    sub_1452a2430((void *)a1 + 296);
+    sub_1452a2430((void *)a1 + 264);
+    sub_1452a2430((void *)a1 + 240);
+    sub_1452a2430((void *)a1 + 216);
+    sub_1452a2430((void *)a1 + 192);
+    sub_1452a2430((void *)a1 + 168);
+    sub_1452a2430((void *)a1 + 144);
+    sub_1452a2430((void *)a1 + 120);
+    sub_1452a2430((void *)a1 + 96);
+    sub_1452a2430((void *)a1 + 72);
+    sub_1452a2430((void *)a1 + 48);
+    sub_1452a2430((void *)a1 + 24);
     sub_1452a2430(a1); return;
 }
 
 void sub_140be8690(void *a1)
 {
-    sub_140be86a0(((struct s_140be86b0_0 *)(((char *)(a1)) + 816))); return;
+    sub_140be86a0(a1 + 816); return;
 }
 
 void sub_140be86a0(struct s_140be86b0_0 *a1)

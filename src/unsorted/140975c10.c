@@ -30,46 +30,47 @@ void sub_140975c10(struct s_140975c10_0 *a1)
 int32_t sub_140975c70(uint64_t a1)
 {
     uint64_t rsi;
-    uint32_t v1;
-    uint64_t v2, v3;
-    uint16_t v4, v5;
+    uint32_t v1, v2, v7;
+    uint64_t v3, v4;
+    uint16_t v5, v6;
 
     if ((uint32_t)a1 == 0) {
         __trap("bp");
     }
     v1 = a1 - 0x10000;
+    v2 = v1 >> 16;
     if (v1 > 0x9c3ffff) {
         __trap("bp");
     }
-    v2 = (uint64_t)(v1 >> 16) << 1;
-    if (*(uint16_u *)(g_14a49c560 + v2) != (uint16_t)a1) {
+    v3 = (uint64_t)v2 << 1;
+    if (*(uint16_u *)(g_14a49c560 + v3) != (uint16_t)a1) {
         __trap("bp");
     }
-    v3 = v2 + (uint64_t)g_14a49d8e8;
-    v4 = *(uint16_u *)v3;
-    v5 = v4 - 1;
-    *(uint16_u *)v3 = v5;
-    if (v4 == 1) {
-        sub_140975cd0((uint32_t)a1);
+    v4 = v3 + (uint64_t)g_14a49d8e8;
+    v5 = atomic_add16(v4, 0xffff);
+    v6 = v5 - 1;
+    v7 = (rsi & 0xffffffffffff0000) | v6;
+    if (v5 == 1) {
+        ((void (*)(FD_ANYARGS))sub_140975cd0)((uint32_t)a1, 96);
     }
-    return (rsi & 0xffffffffffff0000) | v5;
+    return v7;
 }
 
 void sub_140975cd0(uint32_t a1)
 {
-    uint32_t v1, v5, v6, v7, v9, v11;
-    uint64_t v2, v3, v4, v10, v12;
+    uint32_t v1, v2, v5, v6, v7, v9, v11;
+    uint64_t v3, v4, v10, v12;
     bool v8;
 
     if (a1 == 0) {
         __trap("bp");
     }
     v1 = a1 - 0x10000;
+    v2 = v1 >> 16;
     if (v1 > 0x9c3ffff) {
         __trap("bp");
     }
-    v2 = v1 >> 16;
-    v3 = v2 << 1;
+    v3 = (uint64_t)v2 << 1;
     v4 = v3 + (uint64_t)g_14a49c560;
     if (*(uint16_u *)v4 != (uint16_t)a1) {
         __trap("bp");
@@ -78,10 +79,9 @@ void sub_140975cd0(uint32_t a1)
     v5 = *(uint32_u *)&g_14a49ec70;
     for (;;) {
         *(uint16_u *)(g_14a49d8e8 + v3) = v5;
-        v6 = (v5 & 0xffff0000) + v2 + 0x10000;
-        v7 = *(uint32_u *)&g_14a49ec70;
+        v6 = (v5 & 0xffff0000) + (uint64_t)v2 + 0x10000;
+        v7 = atomic_cas32((uint64_t)&g_14a49ec70, v5, v6);
         v8 = v5 == v7;
-        *(uint32_u *)&g_14a49ec70 = v8 ? v6 : v7;
         v9 = v8 ? (uint64_t)v5 : (uint64_t)v7;
         if (v5 != v9) {
             v5 = v9;
@@ -90,8 +90,7 @@ void sub_140975cd0(uint32_t a1)
         }
     }
     v10 = sub_144e4ba80() << 32;
-    v11 = *(uint32_u *)&g_1490a17f0;
-    *(uint32_u *)&g_1490a17f0 = v11 + 1;
+    v11 = atomic_add32((uint64_t)&g_1490a17f0, 1);
     v12 = (uint32_t)(uint8_t)v11 << 4;
     *(uint64_u *)(g_1490a1808 + v12) = v6 | v10;
     *(uint32_u *)(g_1490a1800 + v12) = a1;

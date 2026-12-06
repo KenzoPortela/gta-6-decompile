@@ -7,10 +7,10 @@
 #include "unsorted/14336d9f0.h"
 #include "unsorted/144e3ab00.h"
 
-void sub_142016140(struct s_142016140_0 *a1, struct s_142016140_1 *a2)
+uint64_t sub_142016140(struct s_142016140_0 *a1, struct s_142016140_1 *a2)
 {
     struct s_142016140_32 *v1;
-    uint64_t v2, v3, v4, v5, v6, v8;
+    uint64_t v2, v3, v4, v5, v6, v8, v9;
     struct s_142016140_34 *v7;
     uint8_t local_18[8];
 
@@ -36,11 +36,11 @@ void sub_142016140(struct s_142016140_0 *a1, struct s_142016140_1 *a2)
     if (v5 == 0) {
         *(uint16_u *)&local_18[4] = v7->f0x16_16;
         *(uint32_u *)local_18 = v7->f0x12_32;
-        ((fn_t)v6)(v8, local_18, 1, 0);
+        v9 = ((fn_t)v6)(v8, local_18, 1, 0);
     } else {
         *(uint16_u *)&local_18[4] = v7->f0x16_16;
         *(uint32_u *)local_18 = v7->f0x12_32;
-        ((fn_t)v6)(v5, v8, local_18, 1, 0);
+        v9 = ((fn_t)v6)(v5, v8, local_18, 1, 0);
     }
-    return;
+    return v9;
 }

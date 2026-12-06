@@ -25,7 +25,7 @@ struct s_145884070_0 *sub_145884070(struct s_145884070_0 *a1, struct s_145884070
 void sub_1458840c0(struct s_1458840c0_0 *a1, struct s_1458840c0_1 *a2)
 {
     uint16_t v1, v2, v7;
-    uint64_t v3, v4, v5, v9;
+    uint64_t v3, v4, v5, v9, v10;
     void *v6, *v8;
 
     v1 = a1->f0x8_16;
@@ -57,11 +57,12 @@ void sub_1458840c0(struct s_1458840c0_0 *a1, struct s_1458840c0_1 *a2)
         return;
     }
     v8 = (void *)a2->f0x0_64;
-    v9 = 0;
+    v9 = (uint32_t)v7 << 4;
+    v10 = 0;
     for (;;) {
-        *(uint128_u *)(v4 + v9) = *(uint128_u *)(v8 + v9);
-        v9 = v9 + 16;
-        if ((uint32_t)v7 << 4 == v9) {
+        *(uint128_u *)(v4 + v10) = *(uint128_u *)(v8 + v10);
+        v10 = v10 + 16;
+        if (v9 == v10) {
             return;
         }
     }

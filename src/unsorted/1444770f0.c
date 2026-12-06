@@ -14,11 +14,11 @@
 
 int32_t sub_1444770f0(uint32_t a1, uint32_t a2, uint8_t a3)
 {
-    void *v1, *v12, *v15, *v17;
+    void *v1, *v12, *v16, *v18;
     struct s_1444770f0_34 *v2, *v8;
-    uint8_t v3, v16, v18;
+    uint8_t v3, v17, v19;
     uint32_t v4, v7, v9, v11;
-    uint64_t v5, v13, v14;
+    uint64_t v5, v13, v14, v15;
     struct s_1444770f0_35 *v6;
     struct s_1444770f0_37 *v10;
 
@@ -53,27 +53,28 @@ int32_t sub_1444770f0(uint32_t a1, uint32_t a2, uint8_t a3)
                 v9 = 0;
             } else {
                 v12 = (void *)v10->f0x10_64;
-                v13 = 0;
+                v13 = (uint64_t)v11 << 2;
+                v14 = 0;
                 v9 = 0;
                 do {
-                    v14 = sub_144471150(*(uint32_u *)(v12 + v13), a2, a3);
-                    v13 = v13 + 4;
-                    v9 = v9 + (uint8_t)v14;
-                } while ((uint64_t)v11 << 2 != v13);
+                    v15 = sub_144471150(*(uint32_u *)(v12 + v14), a2, a3);
+                    v14 = v14 + 4;
+                    v9 = v9 + (uint8_t)v15;
+                } while (v13 != v14);
             }
         }
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
-        v15 = (void *)*(uint64_t __seg_gs *)0x58;
-        v16 = *(uint8_t *)(*(uint64_u *)(v15 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-        *(uint8_t *)(*(uint64_u *)v15 + 4528) = v3;
-        if (v16 == 0) {
+        v16 = (void *)*(uint64_t __seg_gs *)0x58;
+        v17 = *(uint8_t *)(*(uint64_u *)(v16 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
+        *(uint8_t *)(*(uint64_u *)v16 + 4528) = v3;
+        if (v17 == 0) {
             sub_1455db994();
-            v17 = (void *)*(uint64_t __seg_gs *)0x58;
-            v18 = *(uint8_t *)(*(uint64_u *)(v17 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-            *(uint32_u *)(*(uint64_u *)v17 + 4532) = v4;
-            if (v18 != 0) {
+            v18 = (void *)*(uint64_t __seg_gs *)0x58;
+            v19 = *(uint8_t *)(*(uint64_u *)(v18 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
+            *(uint32_u *)(*(uint64_u *)v18 + 4532) = v4;
+            if (v19 != 0) {
                 *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4536) = v5;
                 return v9;
             }

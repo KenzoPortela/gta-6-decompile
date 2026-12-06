@@ -23,9 +23,9 @@ int8_t class_1463ccba0::vf11(void *a2, uint8_t a3)
         v11 = 0x42c80000;
     }
     v12 = v_shuffle32x4(v_shuffle32x4(v2, v11, 0, 1, 4, 3), v2, 0, 1, 2, 4);
-    if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v12 ^ u128(0x8000000080000000, 0x8000000080000000), v10)) & 7) == 0), 0)) {
+    if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v12 ^ u128(0x8000000080000000, 0x8000000080000000), v10)) & 7) == 0) {
         v13 = movemask32x4(v_fcmp_ole32x4(v10, v12));
-        if (__builtin_expect(!!((~(uint8_t)v13 & 7) == 0), 0)) {
+        if ((~(uint8_t)v13 & 7) == 0) {
             return 1;
         }
     }

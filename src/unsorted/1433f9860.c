@@ -36,21 +36,23 @@ void sub_1433f9860(void *a1, uint32_t a2, struct s_1433f9860_2 *a3)
             v5 = (uint64_t)(uint32_t)v2 << 3;
             v6 = (void *)a3 + v5;
             v7 = a3;
-            do {
+            for (;;) {
                 if (v7->f0x0_64 != v3) goto continue_1433f98e2;
-                if (v7 == v6 || (~((uint64_t)v7 - (uint64_t)a3) & 0x7fffffff8) == 0) break;
-                goto continue_b11;
+                if (v7 == v6) break;
+                if ((~((uint64_t)v7 - (uint64_t)a3) & 0x7fffffff8) != 0) goto continue_b12;
+                break;
             continue_1433f98e2:
+                if (v5 == 8) break;
                 v7 = (void *)v7 + 8;
                 v5 = v5 - 8;
-            } while (v5 != 0);
+            }
             v8 = (uint32_t)v2 + 1;
             a3->f0x40_32 = v8;
             *(uint64_u *)v6 = v3;
             if ((uint32_t)v2 == 7) break;
             v2 = v8;
         }
-    continue_b11:
+    continue_b12:
         sub_144db7670(local_48);
     } while (*(uint8_t *)&local_48[33] == 0);
     return;

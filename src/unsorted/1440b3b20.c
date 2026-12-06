@@ -32,7 +32,7 @@ uint64_t sub_1440b3b20(struct s_1440b3b20_0 *a1)
     }
     if ((uint8_t)sub_145000130(v1) != 0) {
         v4 = sub_141967a40(v1);
-        return ((uint64_t (*)(FD_ANYARGS))sub_14402af40)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 368), v4);
+        return sub_14402af40(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 368), v4);
     }
     v3 = (struct s_1440b3b20_36 *)sub_140651480(*(uint64_u *)&g_14ab56e30, a1, 30, 0, 1, 5);
     if (v3 == NULL) {

@@ -7,7 +7,8 @@
 void sub_1450a9ce0(struct s_1450a9ce0_0 *a1, uint32_t a2, uint8_t a3)
 {
     uint128_t xmm1;
-    struct s_1450a9ce0_32 *v1, *v2;
+    struct s_1450a9ce0_32 *v1, *v3;
+    void *v2;
     uint32_t local_2c;
 
     local_2c = xmm1;
@@ -15,11 +16,12 @@ void sub_1450a9ce0(struct s_1450a9ce0_0 *a1, uint32_t a2, uint8_t a3)
     if (v1 == NULL) {
         return;
     }
+    v2 = (void *)a1 + 8;
     sub_1418d4970(v1, a2);
-    v2 = (struct s_1450a9ce0_32 *)a1->f0x0_64;
-    if (v2->f0x124_32 != 0 && v2->f0x134_32 != 0) {
-        if ((v2->f0x10_64 | v2->f0x0_64) != 0) {
-            sub_1418d4850(v2, &local_2c, a1->f0x8_32, a3);
+    v3 = (struct s_1450a9ce0_32 *)a1->f0x0_64;
+    if (v3->f0x124_32 != 0 && v3->f0x134_32 != 0) {
+        if ((v3->f0x10_64 | v3->f0x0_64) != 0) {
+            sub_1418d4850(v3, &local_2c, *(uint32_u *)v2, a3);
         }
     }
     return;

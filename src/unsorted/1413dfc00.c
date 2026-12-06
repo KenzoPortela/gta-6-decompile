@@ -36,9 +36,9 @@
 #include "unsorted/1452f71a0.h"
 #include "unsorted/14536abf0.h"
 
-void sub_1413dfc00(struct s_1413dfc10_0 *a1, struct s_1413dfce0_1 *a2)
+int8_t sub_1413dfc00(struct s_1413dfc10_0 *a1, struct s_1413dfce0_1 *a2)
 {
-    sub_1413dfc10(a1, a2); return;
+    return sub_1413dfc10(a1, a2);
 }
 
 int8_t sub_1413dfc10(struct s_1413dfc10_0 *a1, struct s_1413dfce0_1 *a2)
@@ -57,18 +57,17 @@ int8_t sub_1413dfc10(struct s_1413dfc10_0 *a1, struct s_1413dfce0_1 *a2)
     v3 = *(uint32_u *)&g_14abb3364;
     for (;;) {
         if ((uint32_t)v3 == v2) break;
-        v4 = *(uint32_u *)&g_14abb3364;
+        v4 = atomic_cas32((uint64_t)&g_14abb3364, (uint32_t)v3, (uint32_t)(v3 + 1));
         v5 = (uint32_t)v3 == v4;
-        *(uint32_u *)&g_14abb3364 = v5 ? (uint32_t)(v3 + 1) : v4;
         v6 = v5 ? (uint64_t)(uint32_t)v3 : (uint64_t)v4;
         if ((uint32_t)v3 == v4) {
+            v1 = v6 * 3;
             v7 = v6 * 24;
             *(uint128_u *)(g_14abb3368 + v7) = *(uint128_u *)a2;
             v8 = v7 + (uint64_t)g_14abb3378;
             *(uint32_u *)v8 = 0x1ffff;
             if (a1 == NULL) {
                 v9 = 0x1ffff;
-                v1 = v6 * 3;
             } else {
                 v10 = a1->f0x30_8;
                 v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v10 << 3));

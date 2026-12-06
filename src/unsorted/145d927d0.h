@@ -13,14 +13,14 @@ extern uint8_t g_146bc2fc0[];
 extern uint8_t g_146bc2fe0[];
 extern uint8_t g_146bc3000[];
 
-void sub_145d927d0(void);
-void sub_145d927e0(void);
-void sub_145d927f0(void);
-void sub_145d92800(void);
-void sub_145d92810(void);
-void sub_145d92820(void);
-void sub_145d92830(void);
-void sub_145d92840(void);
+uint64_t sub_145d927d0(void);
+uint64_t sub_145d927e0(void);
+uint64_t sub_145d927f0(void);
+uint64_t sub_145d92800(void);
+uint64_t sub_145d92810(void);
+uint64_t sub_145d92820(void);
+uint64_t sub_145d92830(void);
+uint64_t sub_145d92840(void);
 
 #ifdef __cplusplus
 }

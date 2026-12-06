@@ -33,7 +33,7 @@ struct s_1400e8c30_0;
 
 extern const uint8_t g_1463ea0c0[];
 
-void sub_1432c4f70(void);
+struct class_1463ea0c0 *sub_1432c4f70(void);
 void sub_1432c4fa0(uint64_t a1, struct class_1463ea0c0 *a2);
 struct s_1432c5060_0 *sub_1432c5060(struct s_1432c5060_0 *a1);
 

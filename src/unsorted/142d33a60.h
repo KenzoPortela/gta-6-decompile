@@ -79,7 +79,7 @@ void *sub_142d33af0(void *a1, uint32_t a2);
 int32_t sub_142d33b40(struct s_142d33b40_0 *a1, void *a2, uint32_t a3);
 uint64_t sub_142d33c50(struct s_14504fd40_0 *a1);
 void *sub_142d33c80(void *a1, uint32_t a2);
-void sub_142d33cd0(void);
+struct class_146374b30 *sub_142d33cd0(void);
 int8_t class_146374b30__vf1(uint64_t a1, uint32_t a2);
 void *class_146374b30__vf2(uint64_t a1, void *a2);
 

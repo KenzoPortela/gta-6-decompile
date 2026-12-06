@@ -23,7 +23,7 @@ uint64_t class_1463cda90::sub_1431358b0()
             sub_140004380();
             VCALL(v6, 14)(v6, this->f0x18_64);
             v7 = (void *)(this->f0x30_64 + v5);
-            memmove(((char *)(v7)) - 8, v7, v4 + ((uint64_t)this->f0x2c_32 << 3));
+            memmove(v7 - 8, v7, v4 + ((uint64_t)this->f0x2c_32 << 3));
             this->f0x2c_32 = this->f0x2c_32 - 1;
             v2 = VCALL(v6, 0)(v6, (this->f0x10_8 & 2) == 0);
             if (v3 > 1) {

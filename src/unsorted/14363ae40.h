@@ -168,7 +168,7 @@ uint64_t sub_14363ae90(struct s_14363ae90_0 *a1, struct class_14647fa30 *a2, uin
 int8_t class_146480360__vf0(uint64_t a1, uint32_t a2);
 void *class_146480360__vf1(uint64_t a1, void *a2);
 void sub_14363b8a0(struct class_1464801c0 *a1, uint32_t a2, void *a3, struct s_14363b8a0_3 *a4);
-void sub_14363c2f0(void *a1);
+int8_t sub_14363c2f0(void *a1);
 int8_t sub_14363c300(struct s_14363c300_0 *a1, struct s_1408e1a40_1 *a2);
 
 #ifdef __cplusplus

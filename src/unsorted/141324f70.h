@@ -105,7 +105,7 @@ extern uint8_t g_14a95e674[];
 extern uint32_t g_14a95e680;
 
 void sub_141324f70(struct s_141324f70_0 *a1, uint64_t a2);
-uint64_t sub_1413258c0(void *a1, void *a2, uint64_t a3, uint64_t a4, uint8_t a5, uint8_t a6, uint8_t a7, uint8_t a8);
+void sub_1413258c0(void *a1, void *a2, uint64_t a3, uint64_t a4, uint8_t a5, uint8_t a6, uint8_t a7, uint8_t a8);
 int32_t sub_141325980(uint32_t a1, uint32_t a2, struct s_141325980_2 *a3, void *a4, uint32_t a5);
 void sub_141325bf0(struct s_141325bf0_0 *a1, struct s_14095b900_0 *a2);
 uint64_t sub_141325de0(void *a1);

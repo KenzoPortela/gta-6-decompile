@@ -9,7 +9,7 @@
 
 void sub_145b83a90(struct s_145b83a90_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v4, v5, v9;
+    uint64_t v1, v4, v5, v9, v10;
     uint32_t v2;
     void *v3, *v6;
     struct s_1450caf90_0 *v7;
@@ -38,14 +38,15 @@ void sub_145b83a90(struct s_145b83a90_0 *a1, uint32_t a2)
                 sub_1450cb0e0(v8, v3);
             }
             *(uint64_u *)v3 = 0;
-            if (v4 == 8) break;
             v3 = v3 + 8;
-            v4 = v4 - 8;
+            v9 = v4 - 8;
+            if (v4 == 8) break;
+            v4 = v9;
         }
     }
-    v9 = a1->f0x8_64;
-    if (v9 != 0) {
-        sub_144d9c130(v9);
+    v10 = a1->f0x8_64;
+    if (v10 != 0) {
+        sub_144d9c130(v10);
     }
     a1->f0x8_64 = v1;
     a1->f0x0_32 = a2;

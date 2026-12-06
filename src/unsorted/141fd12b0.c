@@ -37,7 +37,10 @@ int32_t sub_141fd12b0(uint32_t a1, int32_t a2)
     v5 = *(ptr_u *)&g_14abbe2e8;
     v6 = v4 & 0x1ffff;
     v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-    if ((~v7 & v5->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v4 & 0xfffe0000)) {
+    if ((~v7 & v5->f0x30_32) != 0) {
+        return 0xffffffff;
+    }
+    if ((v7 & 0x7fe0000) != (v4 & 0xfffe0000)) {
         v8 = 0xffffffff;
     } else {
         v9 = (void *)v5->f0x0_64;

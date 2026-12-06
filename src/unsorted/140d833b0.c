@@ -34,7 +34,7 @@ void sub_140d833d0(struct s_140d833d0_0 *a1, uint32_t a2)
     uint32_t local_4c;
     uint64_t local_48;
 
-    if (__builtin_expect(!!(a1->f0xe7_8 != 1), 0)) {
+    if (a1->f0xe7_8 != 1) {
         return;
     }
     v1 = a1->f0xc_32;
@@ -103,10 +103,10 @@ void sub_140d833d0(struct s_140d833d0_0 *a1, uint32_t a2)
                             v27 = ctz32(v26);
                             local_4c = v12;
                             v28 = *(uint32_u *)(v25 + (uint64_t)v27 * 12) & 0x3fffff;
-                            if (__builtin_expect(!!((uint8_t)(v28 != 0x3fffff ? (uint32_t)((v11 == v28) & v21) : (uint32_t)v12) == 1), 0)) {
+                            if ((uint8_t)(v28 != 0x3fffff ? (uint32_t)((v11 == v28) & v21) : (uint32_t)v12) == 1) {
                                 v29 = v8 << 4;
                                 v30 = v27 | (v19 << 4);
-                                if (__builtin_expect(!!(v30 == v29), 0)) {
+                                if (v30 == v29) {
                                     v31 = v29;
                                 } else {
                                     v32 = v30;
@@ -146,12 +146,12 @@ void sub_140d833d0(struct s_140d833d0_0 *a1, uint32_t a2)
                     v42 = (v19 << 4) | v40;
                     *(uint8_t *)(v22 + v40) = v18;
                     *(uint32_u *)&g_148fe3d74 = v39 + 1;
-                    if (__builtin_expect(!!(v42 == v41), 0)) {
+                    if (v42 == v41) {
                         v43 = v41;
                     } else {
                         v44 = v42;
                         do {
-                            if (__builtin_expect(!!(!sub_overflow_s8(0, *(uint8_t *)(v17 + (uint64_t)(v44 >> 4) * 208 + (v44 & 0xf)))), 1)) {
+                            if (!sub_overflow_s8(0, *(uint8_t *)(v17 + (uint64_t)(v44 >> 4) * 208 + (v44 & 0xf)))) {
                                 v43 = v44;
                                 goto L_b41;
                             }

@@ -34,9 +34,11 @@ float sub_14575c9d0(struct s_14575c9d0_0 *a1, struct s_140079270_0 *a2, struct s
             v9 = f32_fma(v8, v7, v6 * v5);
             v1 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v9 < v4), (uint128_t)as_u32(v6), (uint128_t)as_u32(v5));
             if (v4 > v9) {
-                return atan2f(v1 ^ u128(0x8000000080000000, 0x8000000080000000), v8);
+                v2 = (uint128_t)as_u32(v8);
+                return atan2f(v1 ^ u128(0x8000000080000000, 0x8000000080000000), v2);
             }
-            return atan2f(v1 ^ u128(0x8000000080000000, 0x8000000080000000), v7);
+            v2 = (uint128_t)as_u32(v7);
+            return atan2f(v1 ^ u128(0x8000000080000000, 0x8000000080000000), v2);
         }
         v10 = (struct s_14575c9d0_34 *)sub_144de7c70(v3->f0x60_32);
         if (v10 == NULL) {
@@ -48,9 +50,11 @@ float sub_14575c9d0(struct s_14575c9d0_0 *a1, struct s_140079270_0 *a2, struct s
             v9 = f32_fma(v8, v7, v6 * v5);
             v1 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v9 < v4), (uint128_t)as_u32(v6), (uint128_t)as_u32(v5));
             if (v4 > v9) {
-                return atan2f(v1 ^ u128(0x8000000080000000, 0x8000000080000000), v8);
+                v2 = (uint128_t)as_u32(v8);
+                return atan2f(v1 ^ u128(0x8000000080000000, 0x8000000080000000), v2);
             }
-            return atan2f(v1 ^ u128(0x8000000080000000, 0x8000000080000000), v7);
+            v2 = (uint128_t)as_u32(v7);
+            return atan2f(v1 ^ u128(0x8000000080000000, 0x8000000080000000), v2);
         }
         v11 = (struct s_140079270_0 *)sub_144d9f7c0(v10->f0x9c_32);
         if (v11 == NULL) {

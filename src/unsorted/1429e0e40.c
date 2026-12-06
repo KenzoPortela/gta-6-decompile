@@ -55,7 +55,11 @@ int8_t sub_1429e0e40(void)
         v8 = *(ptr_u *)&g_149df7898;
         v2 = 1;
     }
-    if ((v8->f0x1434_32 | v8->f0xa0c_32) == 0 && (v9 = *(uint64_u *)&g_149df78a0, (v9->f0x534_32 | v9->f0x28c_32) == 0)) {
+    if ((v8->f0x1434_32 | v8->f0xa0c_32) != 0) {
+        return v2;
+    }
+    v9 = *(ptr_u *)&g_149df78a0;
+    if ((v9->f0x534_32 | v9->f0x28c_32) == 0) {
         v10 = *(ptr_u *)&g_14ab6c898;
         if (v10 == NULL) {
             sub_145bd9220();

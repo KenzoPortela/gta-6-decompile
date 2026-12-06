@@ -6,9 +6,9 @@
 #include "unsorted/1400aea90.h"
 #include "unsorted/1453c0060.h"
 
-void class_14646ecf0__vf12(uint64_t a1, struct s_14076ff90_1 *a2, uint64_t a3, void *a4)
+int8_t class_14646ecf0__vf12(uint64_t a1, struct s_14076ff90_1 *a2, uint64_t a3, void *a4)
 {
-    uint8_t v1;
+    uint8_t v1, v4;
     struct s_14076ff90_32 *v2;
     void *v3;
 
@@ -23,10 +23,11 @@ void class_14646ecf0__vf12(uint64_t a1, struct s_14076ff90_1 *a2, uint64_t a3, v
             if (*(uint32_u *)(v3 + (int64_t)*(int32_u *)(*(uint64_u *)&g_14ab6c900 + 12) * 48 + 484) < 2) {
                 v1 = 2;
             } else {
-                v1 = (uint8_t)VCALL(v3, 13)(v3);
+                v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(v3, 13))(v3);
             }
         }
     }
-    *(uint16_u *)a4 = ((uint32_t)*(uint16_u *)a4 & 0xffff8000) | (uint8_t)((uint32_t)1 << (v1 & 0x1f)) | 0x1fe0;
-    return;
+    v4 = (uint32_t)1 << (v1 & 0x1f);
+    *(uint16_u *)a4 = ((uint32_t)*(uint16_u *)a4 & 0xffff8000) | v4 | 0x1fe0;
+    return v4;
 }

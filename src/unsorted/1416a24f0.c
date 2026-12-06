@@ -27,7 +27,10 @@ int8_t sub_1416a24f0(struct s_144db62b0_0 *a1, uint32_t a2, uint32_t a3, uint32_
         return 0;
     }
     v4 = (uint32_t)sub_1451ede30(sub_144db62b0(a1), a2);
-    if ((int32_t)v4 < 0 || v4 >= v3->f0x18_16) {
+    if ((int32_t)v4 < 0) {
+        return 0;
+    }
+    if (v4 >= v3->f0x18_16) {
         return 0;
     }
     v5 = v3->f0x10_64 + ((uint64_t)v4 << 5);

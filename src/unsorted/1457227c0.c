@@ -12,7 +12,7 @@ void sub_1457227c0(struct s_1457227c0_0 *a1, void *a2)
 {
     void *v1;
     struct s_1457227c0_32 *v2, *v3;
-    uint64_t v4;
+    struct s_143a01940_16 *v4;
 
     v1 = (void *)a1 + 640;
     sub_140004b40(v1);
@@ -32,12 +32,12 @@ void sub_1457227c0(struct s_1457227c0_0 *a1, void *a2)
                 break;
             }
         }
-        v4 = sub_143a01940((void *)a1 + 576, v2);
+        v4 = (struct s_143a01940_16 *)sub_143a01940((void *)a1 + 576, v2);
     } else {
-        v4 = sub_145722790((void *)a1 + 576);
+        v4 = (struct s_143a01940_16 *)sub_145722790((void *)a1 + 576);
     }
-    if (v4 != 0) {
-        sub_144d9c130(v4);
+    if (v4 != NULL) {
+        sub_144d9c130(v4, 16);
     }
     sub_144d9dab0(v1); return;
 }

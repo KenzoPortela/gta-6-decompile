@@ -13,10 +13,10 @@
 
 int32_t sub_144895ea0(uint32_t a1, uint32_t a2)
 {
-    uint32_t v1, v2;
-    struct s_144895ea0_32 *v3;
-    struct s_140240750_0 *v4;
-    struct s_144895ea0_33 *v5;
+    uint32_t v1, v2, v3, v5, v8, v9;
+    struct s_144895ea0_32 *v4;
+    struct s_140240750_0 *v6;
+    struct s_144895ea0_33 *v7;
     uint64_t local_20;
 
     if (((a2 == 0) | (a1 == 0)) != 0) {
@@ -26,27 +26,35 @@ int32_t sub_144895ea0(uint32_t a1, uint32_t a2)
     v1 = (uint32_t)sub_145f2c180(a1);
     if (v1 == -1) {
         v2 = 0;
+        sub_144d9dab0(&g_149fd6498);
+        v3 = v2;
     } else {
-        v3 = *(ptr_u *)(((v1 & 0xf) << 4) + ((uint64_t)(v1 >> 4) * 272 + *(uint64_u *)&g_149fd6490) + 24);
-        if (v3 == NULL) {
-            v2 = 0;
+        v4 = *(ptr_u *)(((v1 & 0xf) << 4) + ((uint64_t)(v1 >> 4) * 272 + *(uint64_u *)&g_149fd6490) + 24);
+        if (v4 == NULL) {
+            v5 = 0;
         } else {
-            v4 = (struct s_140240750_0 *)v3->f0x48_64;
-            if (v4 == NULL) {
-                v2 = 0;
-            } else {
-                sub_140240750(v4, &local_20, a2, 1, 0);
-                v5 = (struct s_144895ea0_33 *)local_20;
-                if (v5 == NULL) {
-                    v2 = 0;
-                } else if ((uint32_t)VCALL(v5, 6)(v5)   != 28) {
-                    v2 = 0;
-                } else {
-                    v2 = v5->f0x128_32;
+            v6 = (struct s_140240750_0 *)v4->f0x48_64;
+            if (v6 != NULL) {
+                sub_140240750(v6, &local_20, a2, 1, 0);
+                v7 = (struct s_144895ea0_33 *)local_20;
+                if (v7 == NULL) {
+                    v5 = 0;
+                    sub_144d9dab0(&g_149fd6498);
+                    return v5;
                 }
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v7, 6))(v7)   != 28) {
+                    v8 = 0;
+                    sub_144d9dab0(&g_149fd6498);
+                    return v8;
+                }
+                v9 = v7->f0x128_32;
+                sub_144d9dab0(&g_149fd6498);
+                return v9;
             }
+            v5 = 0;
         }
+        sub_144d9dab0(&g_149fd6498);
+        v3 = v5;
     }
-    sub_144d9dab0(&g_149fd6498);
-    return v2;
+    return v3;
 }

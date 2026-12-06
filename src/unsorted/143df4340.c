@@ -26,11 +26,11 @@ int16_t sub_143df4340(void *a1)
     return *(uint16_u *)((((uint32_t)v4 & 3) != 1 ? v4 & 0xfffffffffffffff8 : (uint64_t)&g_14abc4750) + 112);
 }
 
-void sub_143df43d0(struct s_143df43d0_0 *a1)
+int32_t sub_143df43d0(struct s_143df43d0_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_143df4340(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = (uint32_t)v1;
-    return;
+    return v1;
 }

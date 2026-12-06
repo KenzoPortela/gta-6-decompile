@@ -29,12 +29,13 @@ int32_t sub_141656a30(struct s_141656ab0_0 *a1, void *a2, struct s_144dece10_1 *
 int32_t sub_141656ab0(struct s_141656ab0_0 *a1, uint64_t a2, struct s_145302dc0_1 *a3, void *a4, uint64_t a5, uint32_t a6, uint8_t a7)
 {
     uint64_t rbp;
-    uint32_t v1, v2, v8, v10, v11, v14, v15, v18;
-    void *v3, *v4, *v16;
-    uint64_t v5, v13, v17;
+    uint32_t v1, v2, v8, v10, v11, v14, v17, v20;
+    void *v3, *v4, *v18;
+    uint64_t v5, v13, v19;
     uint8_t v6, v7;
     struct s_141656ab0_32 *v9;
     int32_t v12;
+    bool v15, v16;
     uint128_t local_a8;
     uint128_t local_98;
     uint128_t local_88;
@@ -88,30 +89,32 @@ int32_t sub_141656ab0(struct s_141656ab0_0 *a1, uint64_t a2, struct s_145302dc0_
         } while (v13 != 128);
         if (((v10 < v8) | ((int32_t)v8 < 0)) != 0) {
             v14 = a1->f0x38_32;
-            if (v12 != -1 && (((int32_t)v14 > -1) & (v11 >= v14)) == 0) {
-                v15 = a6;
+            v15 = (int32_t)v14 > -1;
+            v16 = v11 >= v14;
+            if (v12 != -1 && (v15 & v16) == 0) {
+                v17 = a6;
                 local_78 = *(uint128_t *)v3;
                 local_88 = *(uint128_t *)a4;
-                sub_141656d30((int64_t)v12 * 752 + 5534862992, a1, a2, a3, &local_88, &local_78, v15, v7);
+                sub_141656d30((int64_t)v12 * 752 + 5534862992, a1, a2, a3, &local_88, &local_78, v17, v7);
                 v1 = v12;
             }
         }
     } else {
-        v16 = (void *)&g_149e75171;
-        v17 = 0;
-        while (*(uint8_t *)v16 == 1) {
-            if (v17 == 127) {
+        v18 = (void *)&g_149e75171;
+        v19 = 0;
+        while (*(uint8_t *)v18 == 1) {
+            if (v19 == 127) {
                 sub_144d9dab0(&g_149e8c698);
                 return v1;
             }
-            v16 = v16 + 752;
-            v17 = v17 + 1;
+            v18 = v18 + 752;
+            v19 = v19 + 1;
         }
-        v18 = a6;
+        v20 = a6;
         local_98 = *(uint128_t *)v3;
         local_a8 = *(uint128_t *)a4;
-        sub_141656d30(v16 - 737, a1, a2, a3, &local_a8, &local_98, v18, v7);
-        v1 = v17;
+        sub_141656d30(v18 - 737, a1, a2, a3, &local_a8, &local_98, v20, v7);
+        v1 = v19;
     }
     sub_144d9dab0(&g_149e8c698);
     return v1;

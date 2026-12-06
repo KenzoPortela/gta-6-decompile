@@ -64,7 +64,7 @@ int32_t sub_145d28790(struct s_145d28790_0 *a1)
                 *(uint8_t *)&local_50[8] = 0;
                 sub_14027f860(local_50, v4);
                 v5 = sub_14526ac60(local_50);
-                ((void (*)(FD_ANYARGS))sub_144de8220)(local_50,   &v1);
+                sub_144de8220(local_50,   &v1);
                 if ((uint8_t)v5 == 0) {
                     local_54 = 0;
                     return local_54;
@@ -77,7 +77,7 @@ int32_t sub_145d28790(struct s_145d28790_0 *a1)
                 *(uint8_t *)&local_50[8] = 0;
                 sub_14027f860(local_50, v6);
                 v7 = sub_14526ac60(local_50);
-                ((void (*)(FD_ANYARGS))sub_144de8220)(local_50,   &v1);
+                sub_144de8220(local_50,   &v1);
                 if ((uint8_t)v7 == 0) {
                     local_54 = 0;
                     return local_54;
@@ -145,7 +145,9 @@ int32_t sub_145d28790(struct s_145d28790_0 *a1)
                 v20 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v18 >> 17) & 0x1f) << 3));
                 if (v20 == NULL) goto continue_b21;
                 v21 = *(uint32_u *)(v20->f0x28_64 + (v19 << 2));
-                if (((v21 >> 17) & 0x3ff) != v18 >> 22 || (v22 = v20->f0x30_32, (v21 & v22) != v22)) goto continue_b21;
+                if (((v21 >> 17) & 0x3ff) != v18 >> 22) goto continue_b21;
+                v22 = v20->f0x30_32;
+                if ((v21 & v22) != v22) goto continue_b21;
                 v23 = (void *)v20->f0x0_64;
                 if (v23 == NULL) goto continue_b21;
                 v24 = (struct s_141316e80_0 *)sub_141316d60(v23 + (uint32_t)v19 * v20->f0x8_32, v12);

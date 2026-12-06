@@ -35,7 +35,7 @@ void sub_1433ea1e0(struct s_1433dd9e0_1 *a1, struct s_1433ea1e0_1 *a2, void *a3,
     if (v3 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v3, 1)(v3, 0x81e24e66, (uint32_t)v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0x81e24e66, (uint32_t)v2)   == 0) {
         return;
     }
     v4 = sub_1441c0730(a2);

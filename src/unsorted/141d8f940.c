@@ -8,18 +8,18 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1455db8cc.h"
 
-int32_t sub_141d8f940(uint32_t a1)
+void sub_141d8f940(uint32_t a1)
 {
     uint128_t xmm5;
     uint128_t ymm5h;
-    uint32_t v1, v2, v3, v4, v5, v6, v7, v35;
-    uint64_t v8, v9, v10, v11, v15, v19, v21, v23, v26;
+    uint32_t v1, v2, v3, v4, v5, v6, v7;
+    uint64_t v8, v9, v10, v11, v15, v19, v21, v23, v24, v27;
     struct s_141d8f940_33 *v12, *v16, *v20;
     void *v13, *v14;
     uint8_t v17;
     struct s_141d8f940_36 *v18;
-    v256_t v22, v24, v25, v29, v30, v31, v33, v34;
-    uint128_t v27, v28, v32;
+    v256_t v22, v25, v26, v30, v31, v32, v34, v35;
+    uint128_t v28, v29, v33;
 
     v1 = a1 - 1;
     v2 = *(uint32_u *)&g_147129108;
@@ -84,26 +84,26 @@ int32_t sub_141d8f940(uint32_t a1)
     v21 = *(uint64_u *)&g_147129118;
     v22 = concat256_128(ymm5h, xmm5);
     v23 = v2 > v7 ? v2 : v7;
-    v24 = zext256_64(v23 - 1);
-    v25 = xor256(v_shuffle64x4(v24, v24, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
-    v26 = 0;
-    v27 = u128(0x300000002, 0x100000000);
-    v28 = u128(0x700000006, 0x500000004);
+    v24 = (v23 + 7) & 0xfffffffffffffff8;
+    v25 = zext256_64(v23 - 1);
+    v26 = xor256(v_shuffle64x4(v25, v25, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
+    v27 = 0;
+    v28 = u128(0x300000002, 0x100000000);
+    v29 = u128(0x700000006, 0x500000004);
     do {
-        v29 = v_shuffle64x4(zext256_64(v26), zext256_64(v26), 0, 0, 0, 0);
-        v30 = concat256_128(v_truncsats32to16x8(v_sgt64x4(xor256(or256(v29, v256(0x7, 0x6, 0x5, 0x4)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v25)), v_truncsats32to16x8(v_sgt64x4(xor256(or256(v29, v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v25)));
-        v31 = xor256(v_shuffle64x4(v30, v30, 0, 2, 1, 3), v_eq32x8(v22, v22));
-        v32 = ((uint128_t)v_truncsats32to16x4(extract128_256(v31, 128)) << 64) | v_truncsats32to16x4(trunc128_256(v31));
-        v33 = v_shl32x8(v_zext16to32x8(v_shuffle32x4(v32, v32, 0, 2, 1, 3)), 31);
-        __unknown("unlifted vpmaskmovd mem=rw",   v21,   v26,   v27,   trunc128_256(v33),   v28,   extract128_256(v33, 128));
-        v26 = v26 + 8;
-        v34 = v_add32x8(concat256_128(v28, v27), v256(0x800000008, 0x800000008, 0x800000008, 0x800000008));
-        v27 = trunc128_256(v34);
-        v28 = extract128_256(v34, 128);
-    } while (((v23 + 7) & 0xfffffffffffffff8) != v26);
+        v30 = v_shuffle64x4(zext256_64(v27), zext256_64(v27), 0, 0, 0, 0);
+        v31 = concat256_128(v_truncsats32to16x8(v_sgt64x4(xor256(or256(v30, v256(0x7, 0x6, 0x5, 0x4)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v26)), v_truncsats32to16x8(v_sgt64x4(xor256(or256(v30, v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v26)));
+        v32 = xor256(v_shuffle64x4(v31, v31, 0, 2, 1, 3), v_eq32x8(v22, v22));
+        v33 = ((uint128_t)v_truncsats32to16x4(extract128_256(v32, 128)) << 64) | v_truncsats32to16x4(trunc128_256(v32));
+        v34 = v_shl32x8(v_zext16to32x8(v_shuffle32x4(v33, v33, 0, 2, 1, 3)), 31);
+        __unknown("unlifted vpmaskmovd mem=rw",   v21,   v27,   v28,   trunc128_256(v34),   v29,   extract128_256(v34, 128));
+        v27 = v27 + 8;
+        v35 = v_add32x8(concat256_128(v29, v28), v256(0x800000008, 0x800000008, 0x800000008, 0x800000008));
+        v28 = trunc128_256(v35);
+        v29 = extract128_256(v35, 128);
+    } while (v24 != v27);
 L_b12:
     *(uint32_u *)&g_14712910c = 0;
-    v35 = *(uint32_u *)&g_147129110;
-    *(uint32_u *)&g_147129110 = 0;
-    return v35;
+    (void)(atomic_xchg32((uint64_t)&g_147129110, 0));
+    return;
 }

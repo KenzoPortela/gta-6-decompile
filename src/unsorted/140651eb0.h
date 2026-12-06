@@ -69,7 +69,7 @@ extern uint32_t g_14993b8c4;
 extern uint64_t g_14993b8c8;
 
 uint64_t sub_140651eb0(void *a1, uint64_t a2, uint32_t a3, struct class_146528920 *a4);
-void sub_140652080(struct s_140652080_0 *a1, uint64_t a2, struct s_140652080_2 *a3);
+uint64_t sub_140652080(struct s_140652080_0 *a1, uint64_t a2, struct s_140652080_2 *a3);
 void sub_140652100(struct s_140652100_0 *a1, uint64_t a2);
 void sub_140652150(struct s_140652150_0 *a1, uint64_t a2);
 

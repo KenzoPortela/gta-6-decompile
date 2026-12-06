@@ -10,16 +10,16 @@
 #include "unsorted/1450c0ec0.h"
 #include "unsorted/1450c0ef0.h"
 
-void sub_140673d20(struct s_140673d20_0 *a1, struct s_140673d20_1 *a2)
+struct s_140673d20_16 *sub_140673d20(struct s_140673d20_0 *a1, struct s_140673d20_1 *a2)
 {
-    struct s_140673d20_32 *v1;
+    struct s_140673d20_16 *v1;
 
     a1->f0x210_64 = a2->f0x0_64;
     a1->f0x1d0_64 = a2->f0x8_64;
-    v1 = (struct s_140673d20_32 *)sub_140673d60(((struct s_140055dd0_32 *)(a2->f0x10_64)), ((char *)((void *)a1)) + 120);
+    v1 = (struct s_140673d20_16 *)sub_140673d60(((struct s_140055dd0_32 *)(a2->f0x10_64)), ((char *)((void *)a1)) + 120);
     v1->f0x6f0_64 = (uint64_t)a1;
     a1->f0x8_64 = (uint64_t)v1;
-    return;
+    return v1;
 }
 
 void *sub_140673d60(struct s_140673d60_0 *a1, void *a2)

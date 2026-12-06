@@ -13,7 +13,7 @@ void sub_1415a3df0(struct class_1466988f0 *a1, void *a2)
     struct s_1415a3df0_34 *v1;
     void *v2;
     struct s_1415a3df0_37 *v3;
-    uint32_t v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17;
+    uint32_t v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18;
 
     v1 = (struct s_1415a3df0_34 *)a1->f0x20_64;
     v2 = *(ptr_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152);
@@ -70,8 +70,9 @@ void sub_1415a3df0(struct class_1466988f0 *a1, void *a2)
     } else {
         v16 = v15;
     }
-    v17 = (v16 & 0xffffdfff) | (v10 & 0x1000) | ((uint32_t)(uint8_t)sub_1415a4040(a1) << 13);
-    *(uint32_u *)a2 = ((-(uint32_t)(uint8_t)sub_1415a3ff0(a1) ^ v16) & 0x4000) ^ v17;
+    v17 = v10 & 0x1000;
+    v18 = (v16 & 0xffffdfff) | v17 | ((uint32_t)(uint8_t)sub_1415a4040(a1) << 13);
+    *(uint32_u *)a2 = ((-(uint32_t)(uint8_t)sub_1415a3ff0(a1) ^ v16) & 0x4000) ^ v18;
     return;
 }
 

@@ -13,7 +13,7 @@ void sub_142006950(struct s_142006950_0 *a1, struct s_142006950_1 *a2, uint32_t 
     struct s_142006950_33 *v4;
     uint128_t v5, v6;
     float v7, v8, v9, v10, v11, v12, v13, v14, v15;
-    bool v16;
+    bool v16, v17, v18;
 
     v1 = (void *)a5;
     if (a2->f0x2c_8 != 0) {
@@ -51,16 +51,18 @@ void sub_142006950(struct s_142006950_0 *a1, struct s_142006950_1 *a2, uint32_t 
     } else {
         v15 = 0.0f;
     }
-    if (v12 == 0.0f) {
-        if (v15 == 0.0f) {
-            v16 = !(as_f32((uint32_t)((uint128_t)as_u32(v9 - v10) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) > as_f32(as_u32(v13 - v14) & 0x7fffffff));
-            v2 = !v16;
+    v16 = f32_unordered(v12, 0.0f);
+    if (!f32_lessgreater(v12, 0.0f) && !v16) {
+        v17 = f32_unordered(v15, 0.0f);
+        if (!f32_lessgreater(v15, 0.0f) && !v17) {
+            v18 = !(as_f32((uint32_t)((uint128_t)as_u32(v9 - v10) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) > as_f32(as_u32(v13 - v14) & 0x7fffffff));
+            v2 = !v18;
             *(uint8_t *)v1 = v2;
             return;
         }
     }
-    v16 = !(v12 > v15);
-    v2 = !v16;
+    v18 = !(v12 > v15);
+    v2 = !v18;
     *(uint8_t *)v1 = v2;
     return;
 }

@@ -5,7 +5,7 @@
 #include "unsorted/140004b40.h"
 #include "unsorted/140018d40.h"
 #include "unsorted/140066af0.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/140215850.h"
 #include "unsorted/14047ee80.h"
 #include "unsorted/144d9dab0.h"
@@ -24,7 +24,7 @@ void class_1461fcaf0::vf37(uint32_t a2)
         return;
     }
     v1 = ((char *)((void *)this)) + ((uint64_t)a2 << 3) + 32;
-    v2 = ((struct s_1401774e0_36 *)(*(ptr_u *)v1));
+    v2 = ((struct class_1463ca1c0 *)(*(ptr_u *)v1));
     if (v2 == NULL) {
         return;
     }

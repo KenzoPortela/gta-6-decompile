@@ -40,7 +40,7 @@ extern uint8_t g_148d3bc48;
 extern uint64_t g_148d3bc70;
 
 void sub_145bbf220(void);
-uint64_t sub_145bbf270(void);
+void sub_145bbf270(void);
 void sub_145bbf2d0(void *a1);
 void sub_145bbf330(struct s_145bbf330_0 *a1);
 void sub_145bbf350(void);

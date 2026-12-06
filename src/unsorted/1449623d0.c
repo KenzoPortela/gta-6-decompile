@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1449623d0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1401175d0.h"
 
 void sub_1449623d0(struct s_1449623d0_0 *a1, uint64_t a2)
@@ -9,12 +9,13 @@ void sub_1449623d0(struct s_1449623d0_0 *a1, uint64_t a2)
     return;
 }
 
-void sub_1449623f0(struct s_1449623f0_0 *a1)
+void *sub_1449623f0(struct s_1449623f0_0 *a1)
 {
     struct s_1449623f0_32 *v1;
     uint64_t v2, v4, v5;
     struct s_1449623f0_33 *v3;
     uint128_t v6;
+    void *v7;
     uint64_t local_10;
 
     v1 = (struct s_1449623f0_32 *)a1->f0x0_64;
@@ -30,8 +31,9 @@ void sub_1449623f0(struct s_1449623f0_0 *a1)
             v3 = (struct s_1449623f0_33 *)local_10;
         }
     }
-    ((void (*)(FD_ANYARGS))sub_1449623d0)(v3->f0x10_64, v1->f0x8_32,   &v6);
+    sub_1449623d0(v3->f0x10_64, v1->f0x8_32,   &v6);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v6;
-    return;
+    v7 = (void *)a1->f0x8_64;
+    *(uint32_u *)v7 = v6;
+    return v7;
 }

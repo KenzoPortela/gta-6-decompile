@@ -2,26 +2,17 @@
 #include "imports.h"
 #include "unsorted/142a77210.h"
 
-int8_t sub_142a77210(void *a1, void *a2)
+void sub_142a77210(void *a1, void *a2)
 {
     uint128_t v1;
-    uint32_t v2, v6;
-    uint8_t v3, v4, v7;
-    void *v5;
+    void *v2;
 
     v1 = *(uint128_t *)a2;
-    v2 = movemask32x4(v_fcmp_oeq32x4(v1, 0));
-    v3 = ~(uint8_t)v2;
-    if ((v3 & 3) == 0) {
-        v4 = v3;
-    } else {
-        v5 = a1 + 16;
-        v6 = movemask32x4(v_fcmp_oeq32x4(v1, *(uint128_u *)v5));
-        v7 = ~(uint8_t)v6;
-        v4 = v7;
-        if ((v7 & 3) != 0) {
-            *(uint128_t *)v5 = v1;
+    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, 0)) & 3) != 0) {
+        v2 = a1 + 16;
+        if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, *(uint128_u *)v2)) & 3) != 0) {
+            *(uint128_t *)v2 = v1;
         }
     }
-    return v4;
+    return;
 }

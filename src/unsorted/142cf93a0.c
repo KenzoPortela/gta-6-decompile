@@ -23,16 +23,17 @@
 
 float sub_142cf93a0(struct s_142cf93a0_0 *a1, struct s_142cf94b0_0 *a2)
 {
-    uint128_t v1, v2, v3, v4;
-    float v5;
+    uint128_t v1, v2, v3, v5;
+    float v4, v6;
 
     v1 = sub_142cf9430(a1->f0x58_64);
     if (!(as_f32((uint32_t)v1) >= 0.0f)) {
         v2 = sub_1401fed40(a1->f0x2f8_32, a1->f0x350_32);
-        ((void (*)(FD_ANYARGS))sub_142cf94b0)(a2,   &v3);
-        ((void (*)(FD_ANYARGS))sub_142cf94e0)(*(uint32_u *)(a1->f0x58_64 + 156),   &v4);
-        v5 = as_f32((uint32_t)v3) * as_f32((uint32_t)v2) * (as_f32((uint32_t)v4) * as_f32((uint32_t)sub_142cf9580(a1->f0x58_64)));
-        v1 = insert128(v3, as_u32(v5 * as_f32((uint32_t)sub_142cf9600())), 0, 32);
+        sub_142cf94b0(a2,   &v3);
+        v4 = as_f32((uint32_t)v3) * as_f32((uint32_t)v2);
+        sub_142cf94e0(*(uint32_u *)(a1->f0x58_64 + 156),   &v5);
+        v6 = v4 * (as_f32((uint32_t)v5) * as_f32((uint32_t)sub_142cf9580(a1->f0x58_64)));
+        v1 = insert128(v3, as_u32(v6 * as_f32((uint32_t)sub_142cf9600())), 0, 32);
     }
     return as_f32((uint32_t)v1);
 }

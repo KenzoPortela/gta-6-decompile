@@ -198,7 +198,7 @@ void *sub_140f5f150(uint32_t a1);
 void sub_140f5f1c0(struct s_140f5f1c0_0 *a1);
 void sub_140f5f200(struct s_140f5f200_0 *a1);
 void sub_140f5f2e0(void *a1, struct s_140f5f2e0_1 *a2);
-void sub_140f5f5d0(struct s_140f5f5d0_0 *a1, struct s_140f5f9c0_1 *a2, struct s_140f5f5d0_2 *a3);
+uint64_t sub_140f5f5d0(struct s_140f5f5d0_0 *a1, struct s_140f5f9c0_1 *a2, struct s_140f5f5d0_2 *a3);
 void sub_140f5f7c0(void *a1);
 void sub_140f5f800(struct s_140f5f800_0 *a1);
 void sub_140f5f830(struct s_140f5f830_0 *a1, struct s_140f5f830_1 *a2, uint8_t a3);

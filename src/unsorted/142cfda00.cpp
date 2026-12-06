@@ -44,7 +44,7 @@ int32_t class_14634d550::vf27(uint64_t a2, uint64_t a3)
                 if ((uint32_t)a3 != 0) {
                     return 0;
                 }
-                sub_141fd3bf0(this, a2, a3);
+                sub_141fd3bf0(this, a2, a3, &g_1467534f0);
                 return 0;
             case 3:
                 if ((uint32_t)a3 == 1) {
@@ -75,7 +75,7 @@ int32_t class_14634d550::vf27(uint64_t a2, uint64_t a3)
         }
     } else {
         this->f0x235_8 = 0;
-        sub_14546c910(((struct s_1401774e0_36 *)(this)), 0);
+        sub_14546c910(this, 0);
         v1 = 0;
     }
     return v1;

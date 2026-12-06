@@ -13,7 +13,7 @@
 int8_t sub_141b71230(struct class_1465b5bc0 *a1, struct s_141b71230_1 *a2, struct s_1422099f0_1 *a3)
 {
     bool v1, v13;
-    uint32_t v2, v8, v10, v12;
+    uint32_t v2, v8, v10, v12, v14;
     uint64_t v3, v4, v5, v6, v7, v9, v11;
     uint32_t local_48;
     uint32_t local_40;
@@ -54,7 +54,7 @@ int8_t sub_141b71230(struct class_1465b5bc0 *a1, struct s_141b71230_1 *a2, struc
     } else {
         v10 = a1->f0x110_32;
         v11 = a1->vt->vf7(a1);
-        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(a1->vt->vf8(a1), 4, __noarg, 1653, 0xb4896040, 51, (uint32_t)v11, v10);
+        sub_1402675a0(a1->vt->vf8(a1), 4, __noarg, 1653, 0xb4896040, 51, (uint32_t)v11, v10);
         sub_1457d1ec0(&g_146dd5b28, 1, 1653, 0x5bd70b18);
     }
     if (a2->f0x0_32 == 2) {
@@ -62,11 +62,11 @@ int8_t sub_141b71230(struct class_1465b5bc0 *a1, struct s_141b71230_1 *a2, struc
     }
     a2->f0x0_32 = 1;
     a2->f0x4_32 = 0xffffffff;
-    v12 = a2->f0x0_32;
+    v12 = atomic_cas32((uint64_t)a2, 1, 2);
     v13 = v12 == 1;
-    a2->f0x0_32 = v13 ? 2 : v12;
+    v14 = v13 ? 1 : (uint64_t)v12;
     if (v12 != 1) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, (uint32_t)(v13 ? 1 : (uint64_t)v12));
+        sub_1402675a0(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v14);
     }
     return 0;
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14203c650.h"
 #include "unsorted/14000aa70.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140034db0.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/140066af0.h"
@@ -25,8 +25,8 @@ void class_14647d560::vf1(struct s_14004dc20_0 *a2, struct s_1402018a0_1 *a3)
     uint64_t v4;
     uint32_t v6;
 
-    sub_140210930(((struct s_1400199d0_0 *)(a3->f0x50_64)), 0x3ad920e5, this->f0x8_8);
-    sub_140210930(((struct s_1400199d0_0 *)(a3->f0x50_64)), 0x34538908, this->f0x9_8);
+    sub_140210930(a3->f0x50_64, 0x3ad920e5, this->f0x8_8);
+    sub_140210930(a3->f0x50_64, 0x34538908, this->f0x9_8);
     v1 = (struct class_1462e6510 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
         return;
@@ -40,17 +40,16 @@ void class_14647d560::vf1(struct s_14004dc20_0 *a2, struct s_1402018a0_1 *a3)
         v4 = 0x31c7fec4;
         v5 = NULL;
     } else {
-        sub_14521d3d0(v2, ((struct s_140075a70_38 *)(*(uint64_u *)(((char *)(class_1462e6510__vf36(v1))) + 136))), 0, 0, 1);
+        sub_14521d3d0(v2, *(uint64_u *)(class_1462e6510__vf36(v1) + 136), 0, 0, 1);
         v3 = (struct s_140210930_0 *)a3->f0x50_64;
         v4 = 0x31c7fec4;
         v5 = v2;
     }
     sub_1402f0770(v3, v4, v5);
-    v6 = v2->f0x30_32;
-    v2->f0x30_32 = v6 - 1;
+    v6 = atomic_add32((uint64_t)&v2->f0x30_32, 0xffffffff);
     if (v6 == 1) {
         sub_144e3f350(v2);
-        sub_144d9c130(((uint64_t)(v2))); return;
+        sub_144d9c130(v2, 64); return;
     }
     return;
 }

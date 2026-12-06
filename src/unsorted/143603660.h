@@ -8,6 +8,7 @@ extern "C" {
 #define s_143603660_32 class_146628a10
 
 struct class_1465d15b0;
+struct class_1466503a0;
 
 
 #ifdef __cplusplus

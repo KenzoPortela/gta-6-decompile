@@ -48,24 +48,24 @@ uint64_t sub_141a35900(struct s_141a35900_0 *a1)
         }
         v7 = *(uint128_t *)(a1->f0x18_64 + 48);
         if (v3 != NULL) {
-            if ((uint32_t)VCALL(v3, 6)(v3, a1)   != 1) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3, a1)   != 1) {
                 return 4;
             }
         }
         if (v5 != NULL) {
-            if ((uint32_t)VCALL(v5, 6)(v5, a1)   != 1) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 6))(v5, a1)   != 1) {
                 return 5;
             }
             v7 = *(uint128_t *)(v5 + 16);
         }
         if (v4 != NULL) {
-            if ((uint32_t)VCALL(v4, 6)(v4, a1)   != 1) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4, a1)   != 1) {
                 return 6;
             }
             v7 = *(uint128_t *)(v4 + 16);
         }
         if (v6 != NULL) {
-            if ((uint32_t)VCALL(v6, 6)(v6, a1)   != 1) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v6, 6))(v6, a1)   != 1) {
                 return 5;
             }
             v7 = *(uint128_t *)(v6 + 64);

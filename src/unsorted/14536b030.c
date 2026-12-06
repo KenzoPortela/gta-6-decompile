@@ -8,9 +8,9 @@
 #include "unsorted/14536b190.h"
 #include "unsorted/14536b740.h"
 
-void sub_14536b030(struct class_146699e40 *a1, void *a2)
+void *sub_14536b030(struct class_146699e40 *a1, void *a2)
 {
-    void *v1;
+    void *v1, *v14;
     int16_t v2;
     uint32_t v3, v7, v8, v10, v11, v12;
     uint128_t v4, v5, v9, v13;
@@ -22,7 +22,7 @@ void sub_14536b030(struct class_146699e40 *a1, void *a2)
 
     v1 = (void *)(uint64_t)a1->vt;
     *(ptr_u *)&local_d8[24] = a2;
-    v2 = (uint16_t)((struct class_146699e40_vtbl *)v1)->vf5(a1, 0);
+    v2 = ((uint16_t (*)(FD_ANYARGS))((struct class_146699e40_vtbl *)v1)->vf5)(a1, 0);
     if (v2 >= 1) {
         v3 = 0;
         v4 = 0;
@@ -53,8 +53,9 @@ void sub_14536b030(struct class_146699e40 *a1, void *a2)
             v12 = v3 + 1;
             if ((uint16_t)v12 == (uint16_t)v2) {
                 v13 = rcpps(v4);
-                *(uint128_t *)*(uint64_u *)&local_d8[24] = v_fcmp_une32x4(v4, v4 ^ u128(0x8000000080000000, 0x8000000080000000)) & v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v4, v13, u128(0xbf800000bf800000, 0xbf800000bf800000))), v13, v13), v5);
-                return;
+                v14 = *(ptr_u *)&local_d8[24];
+                *(uint128_t *)v14 = v_fcmp_une32x4(v4, v4 ^ u128(0x8000000080000000, 0x8000000080000000)) & v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v4, v13, u128(0xbf800000bf800000, 0xbf800000bf800000))), v13, v13), v5);
+                return v14;
             }
             v3 = v12;
         }
@@ -62,6 +63,7 @@ void sub_14536b030(struct class_146699e40 *a1, void *a2)
     v4 = 0;
     v5 = 0;
     v13 = rcpps(v4);
-    *(uint128_t *)*(uint64_u *)&local_d8[24] = v_fcmp_une32x4(v4, v4 ^ u128(0x8000000080000000, 0x8000000080000000)) & v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v4, v13, u128(0xbf800000bf800000, 0xbf800000bf800000))), v13, v13), v5);
-    return;
+    v14 = *(ptr_u *)&local_d8[24];
+    *(uint128_t *)v14 = v_fcmp_une32x4(v4, v4 ^ u128(0x8000000080000000, 0x8000000080000000)) & v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v4, v13, u128(0xbf800000bf800000, 0xbf800000bf800000))), v13, v13), v5);
+    return v14;
 }

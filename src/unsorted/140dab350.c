@@ -13,9 +13,9 @@ void sub_140dab350(struct s_140dab350_0 *a1, uint32_t a2)
     struct s_140dab350_32 *v1;
     uint16_t v2, v20, v23, v26;
     void *v3, *v9, *v12, *v15, *v16, *v25;
-    uint64_t v4, v5, v7, v10, v13, v14, v21, v22, v24, v27;
+    uint64_t v4, v5, v7, v10, v13, v14, v21, v22, v24, v27, v28;
     struct s_140dab350_33 *v6, *v8;
-    uint32_t v11, v28, v29;
+    uint32_t v11, v29, v30;
     struct s_140dab350_34 *v17;
     int32_t v18;
     uint8_t v19;
@@ -88,7 +88,8 @@ void sub_140dab350(struct s_140dab350_0 *a1, uint32_t a2)
         v18 = v17->f0x8_32;
         if (v18 < 0) goto continue_b32;
         v19 = movemask64x2(v_eq64x2(v_zext32to64x2(v17->f0x0_64), v_zext32to64x2(a1->f0x0_64)));
-        if ((v19 & 1) == 0 || v19 >> 1 == 0 || (uint32_t)v18 != a1->f0x8_32) goto continue_b32;
+        if ((v19 & 1) == 0) goto continue_b32;
+        if (v19 >> 1 == 0 || (uint32_t)v18 != a1->f0x8_32) goto continue_b32;
         v20 = v14 - 1;
         v1->f0x1420_16 = v20;
         *(uint64_u *)v16 = *(uint64_u *)(v15 + ((uint64_t)v20 << 3));
@@ -111,23 +112,24 @@ void sub_140dab350(struct s_140dab350_0 *a1, uint32_t a2)
             v25 = (void *)v1->f0x1418_64;
             v26 = v1->f0x1420_16;
             if (v26 != 0) {
-                v27 = 0;
+                v27 = (uint64_t)v26 << 3;
+                v28 = 0;
                 do {
-                    *(uint64_u *)(v24 + v27 + 8) = *(uint64_u *)(v25 + v27);
-                    v27 = v27 + 8;
-                } while ((uint64_t)v26 << 3 != v27);
+                    *(uint64_u *)(v24 + v28 + 8) = *(uint64_u *)(v25 + v28);
+                    v28 = v28 + 8;
+                } while (v27 != v28);
                 v25 = (void *)v1->f0x1418_64;
             }
             if (v25 == NULL) {
-                v28 = v26;
+                v29 = v26;
             } else {
                 sub_144d9c130(v25);
-                v28 = v1->f0x1420_16;
+                v29 = v1->f0x1420_16;
             }
-            v29 = v28 + 1;
+            v30 = v29 + 1;
             v1->f0x1418_64 = v24;
-            v1->f0x1420_16 = v29;
-            v14 = v29;
+            v1->f0x1420_16 = v30;
+            v14 = v30;
         }
     continue_b32:
         v13 = v13 + 1;

@@ -7,10 +7,10 @@
 #include "unsorted/1408f4670.h"
 #include "unsorted/1452a1570.h"
 
-uint128_t sub_145720c90(struct s_145720c90_0 *a1, void *a2)
+void sub_145720c90(struct s_145720c90_0 *a1, void *a2)
 {
     float v1, v2, v7, v8, v9, v10;
-    uint128_t v3, v5, v6, v11, v13;
+    uint128_t v3, v5, v6, v11;
     bool v4;
     void *v12;
 
@@ -54,7 +54,6 @@ uint128_t sub_145720c90(struct s_145720c90_0 *a1, void *a2)
     sub_140677900(a1, v12, 0);
     sub_140677900(a1, (void *)a1 + 16, 0);
     *(uint128_t *)((void *)a1 + 7280) = *(uint128_t *)&a1->f0x10_32;
-    v13 = *(uint128_t *)v12;
-    *(uint128_t *)((void *)a1 + 7248) = v13;
-    return v13;
+    *(uint128_t *)((void *)a1 + 7248) = *(uint128_t *)v12;
+    return;
 }

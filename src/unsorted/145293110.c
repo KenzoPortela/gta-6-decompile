@@ -12,5 +12,5 @@ int32_t sub_145293110(void *a1)
 
 void *sub_145293130(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0x68cd1601)   != 0 ? a1 : NULL;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x68cd1601)   != 0 ? a1 : NULL;
 }

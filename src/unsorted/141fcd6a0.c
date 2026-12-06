@@ -7,9 +7,9 @@
 
 void sub_141fcd6a0(uint32_t a1)
 {
-    void *v1, *v2, *v5;
+    void *v1, *v2, *v6;
     uint32_t v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     if (a1 < 101) {
         v1 = (void *)&g_147c1cd08;
@@ -20,14 +20,15 @@ void sub_141fcd6a0(uint32_t a1)
     if (*(uint32_u *)&g_147c1ccfc != 0) {
         v3 = *(uint32_u *)&g_147c1ccfc;
         if (v3 != 0) {
-            v4 = 0;
+            v4 = (uint64_t)v3 << 2;
+            v5 = 0;
             do {
-                v5 = v1 + v4;
-                if (v5 != NULL) {
-                    *(uint32_u *)v5 = *(uint32_u *)(v2 + v4);
+                v6 = v1 + v5;
+                if (v6 != NULL) {
+                    *(uint32_u *)v6 = *(uint32_u *)(v2 + v5);
                 }
-                v4 = v4 + 4;
-            } while ((uint64_t)v3 << 2 != v4);
+                v5 = v5 + 4;
+            } while (v4 != v5);
             v2 = *(ptr_u *)&g_147c1cd00;
         }
     }

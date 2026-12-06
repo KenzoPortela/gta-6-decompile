@@ -16,7 +16,7 @@ uint64_t sub_14032c100(struct s_14032c100_0 *a1, void *a2)
 
     do {
         v1 = *(uint32_u *)a2;
-        if (__builtin_expect(!!(v1 >= a1->f0x110_16), 0)) {
+        if (v1 >= a1->f0x110_16) {
             v2 = NULL;
             break;
         }

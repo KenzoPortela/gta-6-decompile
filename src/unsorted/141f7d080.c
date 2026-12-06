@@ -12,7 +12,7 @@ __regs_t sub_141f7d080(struct s_141f7d080_0 *a1)
     uint128_t v1;
     struct s_141f7d080_32 *v2;
 
-    ((void (*)(FD_ANYARGS))sub_1413b4310)(a1, 9,   &v1);
+    sub_1413b4310(a1, 9,   &v1);
     v2 = (struct s_141f7d080_32 *)a1->f0x28_64;
     if (v2 != NULL) {
         v2 = (struct s_141f7d080_32 *)sub_144ef6280(v2->f0x9c_32);

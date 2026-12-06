@@ -16,12 +16,12 @@
 #include "unsorted/1451ed0d0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_141416b90(struct class_146516590 *a1)
+uint64_t sub_141416b90(struct class_146516590 *a1)
 {
     struct s_141416b90_32 *v1;
     struct s_141416b90_33 *v2;
     uint32_t v3;
-    struct s_141416b90_34 *v4;
+    struct s_141416b90_16 *v4;
 
     v1 = (struct s_141416b90_32 *)a1->f0x10_64;
     v2 = (struct s_141416b90_33 *)sub_144db7b80(v1->f0x9c_32);
@@ -30,16 +30,17 @@ void sub_141416b90(struct class_146516590 *a1)
     } else {
         v3 = (int32_t)v2->f0x10_32 < 0 ? (uint32_t)0xdeb4e13e : 0xb26c7241;
     }
-    if ((uint8_t)sub_141416c20(v1) != 0) {
-        v4 = (struct s_141416b90_34 *)sub_1450f21c0(*(uint32_u *)(a1->f0x10_64 + 156));
+    v4 = (struct s_141416b90_16 *)sub_141416c20(v1);
+    if ((uint8_t)(uint64_t)v4 != 0) {
+        v4 = (struct s_141416b90_16 *)sub_1450f21c0(*(uint32_u *)(a1->f0x10_64 + 156));
         if (v4 != NULL) {
             v4->f0x778_8 = 1;
             v4->f0x77c_32 = v3;
             v4->f0x780_32 = 1000;
-            return;
+            return (uint64_t)v4;
         }
     }
-    return;
+    return (uint64_t)v4;
 }
 
 int8_t sub_141416c20(struct s_141416c20_0 *a1)

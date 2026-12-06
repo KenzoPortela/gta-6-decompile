@@ -30,7 +30,7 @@ int8_t sub_143e00120(struct s_143e00120_0 *a1, void *a2)
     return v1;
 }
 
-void sub_143e00180(struct s_143e00180_0 *a1)
+int8_t sub_143e00180(struct s_143e00180_0 *a1)
 {
     struct s_143e00180_32 *v1;
     uint64_t v2;
@@ -38,5 +38,5 @@ void sub_143e00180(struct s_143e00180_0 *a1)
     v1 = (struct s_143e00180_32 *)a1->f0x0_64;
     v2 = sub_143e00120(v1->f0x0_64, v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v2;
-    return;
+    return v2;
 }

@@ -11,11 +11,11 @@
 void sub_140128760(struct s_140128760_0 *a1)
 {
     struct s_1454b2fb0_0 *v1;
-    uint64_t v2;
+    void *v2;
 
     v1 = (struct s_1454b2fb0_0 *)sub_144fd4840(a1->f0x16_16);
     if ((uint8_t)sub_1454b2fb0(v1) == 0) {
-        v2 = sub_140f3ae40(0xffffffff);
+        v2 = (void *)sub_140f3ae40(0xffffffff);
         a1->f0x16_16 = (uint16_t)sub_140f3ae10(v2);
     }
     return;

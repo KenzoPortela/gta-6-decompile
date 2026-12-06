@@ -19,8 +19,8 @@ void class_1466865e0::vf42(uint32_t a2, uint32_t a3)
     if (v1 != NULL) {
         v2 = (struct s_14597d370_0 *)sub_1406663a0(v1->f0x9c_32);
         if (v2 != NULL) {
-            sub_1454f86a0(((struct s_140005030_32 *)(&local_28)), a3, 0);
-            sub_1454f86a0(((struct s_140005030_32 *)(&local_30)), a2, 0);
+            sub_1454f86a0(&local_28, a3, 0);
+            sub_1454f86a0(&local_30, a2, 0);
             sub_14597d370(v2, local_30, local_28);
         }
     }

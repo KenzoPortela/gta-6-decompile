@@ -148,7 +148,7 @@ extern uint8_t g_146c57560[];
 
 void sub_140a02000(struct s_140a02000_0 *a1, struct s_140a02380_1 *a2);
 void sub_140a02030(struct s_140a02030_0 *a1, struct s_140a02030_1 *a2);
-uint64_t sub_140a02170(struct s_140a02170_0 *a1, struct s_140a02170_1 *a2);
+void sub_140a02170(struct s_140a02170_0 *a1, struct s_140a02170_1 *a2);
 struct s_140a02380_0 *sub_140a02380(struct s_140a02380_0 *a1, struct s_140a02380_1 *a2);
 void *sub_140a033c0(void *a1);
 uint64_t class_14655b780__vf1(void);

@@ -3,9 +3,8 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140b9f420_1 s_1400199d0_0
-#define s_140b9f420_32 s_140034e90_1
 #define s_140b9f200_0 s_140117d30_32
+#define s_140b9f420_1 s_14020d810_34
 #define s_140b9f420_0 s_140b9dd00_0
 #define s_140b9eda0_0 s_140b9e800_0
 #define s_140b9f010_1 s_140b9e800_0
@@ -20,6 +19,7 @@ extern "C" {
 #define s_140b9fa00_0 s_140b9f0b0_0
 #define s_140b9f200_32 s_140082570_33
 #define s_140b9f200_33 s_14004cb50_0
+#define s_140b9f420_32 s_140001140_32
 #define s_140b9f420_33 s_140001440_32
 #define s_140b9fa00_32 s_1401d4770_37
 
@@ -108,7 +108,7 @@ struct s_140b9f0b0_0;
 struct s_140b9e800_0;
 struct s_140117d30_32;
 struct s_140b9dd00_0;
-struct s_1400199d0_0;
+struct s_14020d810_34;
 struct s_140b9f0b0_0;
 
 extern const uint8_t g_1463d0f70[];
@@ -128,7 +128,7 @@ int32_t sub_140b9f010(struct s_140b9f0b0_0 *a1, struct s_140b9f010_1 *a2, void *
 int8_t sub_140b9f0b0(struct s_140b9f0b0_0 *a1, struct s_140b9f0b0_1 *a2);
 void *sub_140b9f200(struct s_140b9f200_0 *a1, void *a2);
 void *sub_140b9f2a0(void);
-void sub_140b9f420(struct s_140b9f420_0 *a1, struct s_140b9f420_1 *a2, uint128_t a3, uint32_t a4, uint32_t a5, uint32_t a6);
+uint64_t sub_140b9f420(struct s_140b9f420_0 *a1, struct s_140b9f420_1 *a2, uint128_t a3, uint32_t a4, uint32_t a5, uint32_t a6);
 int32_t sub_140b9fa00(struct s_140b9fa00_0 *a1, void *a2);
 
 #ifdef __cplusplus

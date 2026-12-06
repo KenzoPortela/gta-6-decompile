@@ -64,7 +64,7 @@ void sub_142121cf0(void)
     *(uint32_u *)&g_14a9f3c58 = v19;
     v21 = v20 * v17;
     v22 = v_select32x4(insert128(v19, (uint32_t)-(int32_t)(v21 < 0.0f), 0, 32), (uint128_t)as_u32(f32_fma(-v20, v17, -0.0f)), insert128(v19, as_u32(v21), 0, 32));
-    ((int8_t (*)(FD_ANYARGS))sub_1450c3c60)(&g_14a9f3c10, sub_144d9ff70(&g_14a9f3bd8, insert128(v22, as_u32(as_f32((uint32_t)v22) * 10.0f), 0, 32)),   &v23);
+    sub_1450c3c60(&g_14a9f3c10, sub_144d9ff70(&g_14a9f3bd8, insert128(v22, as_u32(as_f32((uint32_t)v22) * 10.0f), 0, 32)),   &v23);
     *(uint32_u *)&g_14a9f3c54 = v23;
     *(uint8_t *)&g_14a9f3c7c = *(uint8_t *)&g_14a9f3c7c + 1;
     return;

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1422e5390.h"
 
-void sub_1422e5390(void)
+int32_t sub_1422e5390(void)
 {
-    return;
+    return 232;
 }

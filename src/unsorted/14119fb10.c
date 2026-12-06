@@ -13,7 +13,7 @@ int8_t sub_14119fb10(struct s_14119fb10_0 *a1, void *a2)
     if (a1 == NULL) {
         return 0;
     }
-    if ((uint32_t)VCALL(a1, 6)(a1)   - 2 > 2) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1)   - 2 > 2) {
         return 0;
     }
     v1 = a1->f0x110_32;

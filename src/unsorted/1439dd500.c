@@ -7,8 +7,8 @@
 
 void sub_1439dd500(uint32_t a1, uint128_t a2)
 {
-    uint32_t v1;
-    uint64_t v2;
+    uint32_t v1, v3;
+    uint64_t v2, v4;
 
     if ((uint8_t)sub_1439dd580(a1) == 0) {
         return;
@@ -17,13 +17,15 @@ void sub_1439dd500(uint32_t a1, uint128_t a2)
     if (v1 == 0) {
         return;
     }
-    v2 = 0;
+    v2 = (uint64_t)v1 * 656;
+    v3 = ~insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)a2))), 0, 32);
+    v4 = 0;
     do {
-        if (*(uint32_u *)(g_14a226cbc + v2) == a1) {
-            *(uint32_u *)(g_14a226d44 + v2) = ~insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)a2))), 0, 32);
+        if (*(uint32_u *)(g_14a226cbc + v4) == a1) {
+            *(uint32_u *)(g_14a226d44 + v4) = v3;
         }
-        v2 = v2 + 656;
-    } while ((uint64_t)v1 * 656 != v2);
+        v4 = v4 + 656;
+    } while (v2 != v4);
     return;
 }
 
@@ -33,8 +35,7 @@ int8_t sub_1439dd580(uint64_t a1)
     uint8_t v2;
     uint64_t v3;
 
-    v1 = *(uint32_u *)&g_149188b80;
-    *(uint32_u *)&g_149188b80 = v1 + 1;
+    v1 = atomic_add32((uint64_t)&g_149188b80, 1);
     if (v1 != 0) {
         __trap("bp");
     }
@@ -44,8 +45,7 @@ int8_t sub_1439dd580(uint64_t a1)
         v3 = (uint32_t)(a1 - 0x10000) >> 16;
         v2 = *(uint16_u *)(g_14a49c560 + (v3 << 1)) == (uint16_t)a1;
     }
-    v4 = *(uint32_u *)&g_149188b80;
-    *(uint32_u *)&g_149188b80 = v4 - 1;
+    v4 = atomic_add32((uint64_t)&g_149188b80, 0xffffffff);
     if (v4 != 1) {
         __trap("bp");
     }

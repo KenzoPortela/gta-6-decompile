@@ -14,11 +14,12 @@ void sub_140769610(void)
 void class_14651c9a0::sub_140769620()
 {
     uint64_t v1, v2;
+    uint32_t v3;
 
     this->f0x968_64 = 0x500000005;
     sub_1451ee600();
     v1 = (int32_t)this->f0x968_32;
     v2 = (uint64_t)this + (v1 << 4) + 2464;
-    *(uint32_u *)v2 = *(uint32_u *)v2 + 1;
+    v3 = atomic_add32(v2, 1);
     sub_1402b5780(((struct class_146186550 *)(this)), *(uint32_u *)(((char *)((void *)this)) + (v1 << 2) + 2416), 0); return;
 }

@@ -20,5 +20,5 @@ void sub_145cd3d00(uint64_t a1, struct s_145cd3d00_1 *a2)
     if (v2 != 0) {
         sub_144d9c130(v2);
     }
-    sub_144d9c130(a2); return;
+    sub_144d9c130(a2, 72); return;
 }

@@ -10,7 +10,7 @@ uint64_t class_1463f0480::vf1()
     this->f0x1b4_32 = 0;
     this->f0x1a8_32 = 0;
     sub_1459a32a0(this);
-    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_1459a3290)(this)));
+    return sub_1459a3290(this);
 }
 
 void sub_1459a3290(struct s_1459a3290_0 *a1)
@@ -29,21 +29,22 @@ void sub_1459a32a0(struct s_1459a32a0_0 *a1)
 void class_1463efe40::vf1()
 {
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    void *v2, *v5;
+    uint64_t v3, v4;
 
     v1 = this->f0x18_16;
     if (v1 == 0) {
         return;
     }
     v2 = (void *)this->f0x10_64;
-    v3 = 0;
+    v3 = (uint32_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(((char *)(v2)) + v3);
-        if (v4 != NULL) {
-            VCALL(v4, 1)(v4);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 != NULL) {
+            VCALL(v5, 1)(v5);
         }
-        v3 = v3 + 8;
-    } while ((uint32_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return;
 }

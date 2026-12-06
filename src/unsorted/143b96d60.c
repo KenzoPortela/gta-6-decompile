@@ -13,7 +13,7 @@
 #include "unsorted/144e9d8c0.h"
 #include "unsorted/145da4ad0.h"
 
-void sub_143b96d60(struct s_145da4ad0_0 *a1, struct s_143b96d60_1 *a2, struct s_143b96d60_2 *a3, uint64_t a4)
+int8_t sub_143b96d60(struct s_145da4ad0_0 *a1, struct s_143b96d60_1 *a2, struct s_143b96d60_2 *a3, uint64_t a4)
 {
     struct s_143b96d60_32 *v1;
     struct s_1419b8030_0 *v2;
@@ -21,17 +21,17 @@ void sub_143b96d60(struct s_145da4ad0_0 *a1, struct s_143b96d60_1 *a2, struct s_
     uint32_t v4;
 
     if (a3 == NULL) {
-        sub_145da4ad0(a1, a2, a3, a4); return;
+        return sub_145da4ad0(a1, a2, a3, a4);
     }
     if (a3->f0x30_8 != 3) {
-        sub_145da4ad0(a1, a2, a3, a4); return;
+        return sub_145da4ad0(a1, a2, a3, a4);
     }
     v1 = (struct s_143b96d60_32 *)sub_144dd7510(a3->f0x9c_32);
     a4 = (uint32_t)a4;
     if (v1 == NULL) {
-        sub_145da4ad0(a1, a2, a3, a4); return;
+        return sub_145da4ad0(a1, a2, a3, a4);
     }
-    if ((uint8_t)VCALL(a2, 1)(a2, 0xa4c39ac1, a3, a4)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0xa4c39ac1, a3, a4)   != 0) {
         if (a2->f0x8c_8 == 1) {
             v2 = (struct s_1419b8030_0 *)sub_144e9dbe0(v1->f0x9c_32);
             if (v2 != NULL) {
@@ -49,5 +49,5 @@ void sub_143b96d60(struct s_145da4ad0_0 *a1, struct s_143b96d60_1 *a2, struct s_
             }
         }
     }
-    sub_145da4ad0(a1, a2, a3, a4); return;
+    return sub_145da4ad0(a1, a2, a3, a4);
 }

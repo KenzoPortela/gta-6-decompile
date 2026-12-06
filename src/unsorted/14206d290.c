@@ -13,8 +13,7 @@ void sub_14206d290(void)
     }
     sub_140004b40(&g_1491874b8);
     if (*(uint8_t *)&g_1491874d8 == 0) {
-        v1 = *(uint32_u *)&g_14ab42df8;
-        *(uint32_u *)&g_14ab42df8 = v1 - 1;
+        v1 = atomic_add32((uint64_t)&g_14ab42df8, 0xffffffff);
         if (v1 == 0x80000001) {
             SetEvent(*(uint64_u *)&g_14ab42e00);
         }

@@ -4,12 +4,9 @@
 #include "unsorted/1401035a0.h"
 #include "unsorted/141345a80.h"
 
-uint128_t sub_143b16c90(struct s_143b16c90_0 *a1)
+void sub_143b16c90(struct s_143b16c90_0 *a1)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_t *)&g_14abb6900;
-    *(uint128_t *)((void *)a1 + 8208) = v1;
+    *(uint128_t *)((void *)a1 + 8208) = *(uint128_t *)&g_14abb6900;
     a1->f0x2020_32 = 0xffffffff;
-    return v1;
+    return;
 }

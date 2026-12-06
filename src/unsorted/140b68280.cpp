@@ -19,7 +19,7 @@ int32_t class_1462a8ca0::vf53(struct s_1400016d0_33 *a2, void *a3)
     uint32_t v4, v5, v6;
 
     v1 = sub_144e72530(a2->f0x9c_32);
-    if ((uint8_t)sub_140b68330(a2, ((struct class_14626b050 *)(this)), (uint32_t)v1) != 0) {
+    if ((uint8_t)sub_140b68330(a2, this, (uint32_t)v1) != 0) {
         return 3;
     }
     v2 = (struct s_144fe0120_1 *)this->vt->vf62(this);
@@ -32,7 +32,7 @@ int32_t class_1462a8ca0::vf53(struct s_1400016d0_33 *a2, void *a3)
         if ((uint8_t)sub_144e52850(v4) == 0) {
             return 0;
         }
-        v2 = (struct s_144fe0120_1 *)sub_140acaf90(((struct s_14003d350_38 *)(*(uint64_u *)(((char *)(sub_144da6540(v4))) + 1008))));
+        v2 = (struct s_144fe0120_1 *)sub_140acaf90(*(uint64_u *)(sub_144da6540(v4) + 1008));
         *(ptr_u *)a3 = v2;
         if (v2 == NULL) {
             return 0;

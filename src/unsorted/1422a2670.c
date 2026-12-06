@@ -4,10 +4,10 @@
 #include "unsorted/142597300.h"
 #include "unsorted/144d9eda0.h"
 
-void sub_1422a2670(void)
+int8_t sub_1422a2670(void)
 {
     struct s_1422a2670_32 *v1;
 
     v1 = (struct s_1422a2670_32 *)sub_144d9eda0();
-    sub_142597300(v1->f0x1670c_32, v1->f0x16710_64); return;
+    return sub_142597300(v1->f0x1670c_32, v1->f0x16710_64);
 }

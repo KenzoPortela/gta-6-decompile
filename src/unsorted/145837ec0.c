@@ -33,7 +33,7 @@ int32_t sub_145837f40(struct s_145837f40_0 *a1, uint32_t a2, uint32_t a3, uint32
     uint8_t v1, v5;
     uint64_t v2, v3, v4, v7, v8;
     uint16_t v6;
-    uint32_t v9, v10;
+    uint32_t v9, v10, v11;
     uint8_t local_70[14];
     uint8_t local_60[14];
     uint8_t local_50[14];
@@ -51,8 +51,9 @@ int32_t sub_145837f40(struct s_145837f40_0 *a1, uint32_t a2, uint32_t a3, uint32
     v7 = sub_141af5440(local_60, v1, a4);
     v8 = a1->f0x6_64;
     v9 = (uint32_t)v7 * a3;
+    v10 = (v5 != 3 ? (uint32_t)v6 : 1) * (uint32_t)v3;
     *(uint64_u *)local_70 = a1->f0x0_64;
     *(uint64_u *)&local_70[6] = v8;
-    v10 = (uint32_t)sub_141af5440(local_70, a2, a4) + v9 + (v5 != 3 ? (uint32_t)v6 : 1) * (uint32_t)v3;
-    return v10;
+    v11 = (uint32_t)sub_141af5440(local_70, a2, a4) + v9 + v10;
+    return v11;
 }

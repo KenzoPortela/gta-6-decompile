@@ -7,7 +7,7 @@
 #include "unsorted/145104ea0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145e6e3a0(void)
+int32_t sub_145e6e3a0(void)
 {
     uint8_t local_1c[8];
 
@@ -20,5 +20,5 @@ void sub_145e6e3a0(void)
     *(uint32_u *)&g_149e498a8 = (*(uint32_u *)&g_149e498a8 & 0xfffffff0) | (*(uint32_u *)&local_1c[4] & 0xf);
     sub_145105bc0(&g_149e498a4, local_1c);
     *(uint64_u *)&g_149e498b0 = 0xffffffff00000000;
-    atexit(sub_144795760); return;
+    return atexit(sub_144795760);
 }

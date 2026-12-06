@@ -222,10 +222,10 @@ struct s_140de0f50_1;
 struct s_140de1b70_1;
 
 void sub_140de04e0(void *a1, struct s_140de04e0_1 *a2);
-uint128_t sub_140de0a40(void *a1, struct s_140de0a40_1 *a2);
+void sub_140de0a40(void *a1, struct s_140de0a40_1 *a2);
 void sub_140de0a70(uint64_t a1, void *a2, void *a3);
 void sub_140de0cc0(struct s_140de0cc0_0 *a1, void *a2);
-uint64_t sub_140de0f50(struct s_140de0f50_0 *a1, struct s_140de0f50_1 *a2, int32_t a3);
+void sub_140de0f50(struct s_140de0f50_0 *a1, struct s_140de0f50_1 *a2, int32_t a3);
 void sub_140de1b70(void *a1, struct s_140de1b70_1 *a2);
 
 #ifdef __cplusplus

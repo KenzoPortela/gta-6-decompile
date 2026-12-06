@@ -15,8 +15,9 @@ int32_t sub_14553bcc0(uint64_t a1)
     }
     v2 = *(ptr_u *)&g_147c228c0;
     v3 = 0;
-    for (; *(uint64_u *)v2 != a1; v2 = (uint64_t)v2 + 16) {
+    while (*(uint64_u *)v2 != a1) {
         v3 = v3 + 1;
+        v2 = v2 + 16;
         if (v1 == v3) {
             return 0xffffffff;
         }

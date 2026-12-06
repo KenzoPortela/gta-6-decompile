@@ -30,10 +30,13 @@ void sub_144f5d9d0(struct s_1400c5130_0 *a1, struct s_144f5d9d0_1 *a2)
     sub_144f5dc60(); return;
 }
 
-void sub_144f5da20(uint32_t a1)
+struct s_144f5da20_16 *sub_144f5da20(uint32_t a1)
 {
-    *(uint32_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 1900) = a1;
-    return;
+    struct s_144f5da20_16 *v1;
+
+    v1 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+    v1->f0x76c_32 = a1;
+    return v1;
 }
 
 void sub_144f5da40(struct s_144f5db00_0 *a1)
@@ -48,34 +51,35 @@ uint64_t sub_144f5da70(struct s_144f5db00_0 *a1)
 {
     uint64_t rax;
     uint64_t r8;
-    uint32_t v1;
-    uint64_t v2, v4, v5, v6;
-    v256_t v3;
+    uint64_t v1, v3, v5, v6;
+    uint32_t v2;
+    v256_t v4;
     uint8_t local_28[32];
 
-    v1 = ((uint64_t)a1 & 0xffffffffffffff00) | (uint8_t)(*(uint64_u *)&g_14a942d10 != 0);
+    v1 = (rax & 0xffffffffffffff00) | 1;
+    v2 = ((uint64_t)a1 & 0xffffffffffffff00) | (uint8_t)(*(uint64_u *)&g_14a942d10 != 0);
     if (*(uint64_u *)&g_14a942d00 == 0) {
-        v2 = v1;
+        v3 = v2;
     } else {
-        v2 = (r8 & 0xffffffffffffff00) | 1;
+        v3 = (r8 & 0xffffffffffffff00) | 1;
     }
-    if ((uint8_t)v2 == 0) {
-        return (rax & 0xffffffffffffff00) | 1;
+    if ((uint8_t)v3 == 0) {
+        return v1;
     }
-    v3 = *(v256_u *)&g_14a942d00;
-    *(v256_u *)local_28 = v3;
-    v4 = *(uint64_u *)&local_28[24];
-    if (v4 != (uint64_t)sub_142015940) {
-        v5 = ((fn_t)v4)(local_28, a1, v2);
+    v4 = *(v256_u *)&g_14a942d00;
+    *(v256_u *)local_28 = v4;
+    v5 = *(uint64_u *)&local_28[24];
+    if (v5 != (uint64_t)sub_142015940) {
+        v1 = ((fn_t)v5)(local_28, a1, v3);
     } else {
         v6 = *(uint64_u *)local_28;
         if (v6 != (uint64_t)sub_144f5db00) {
-            v5 = ((fn_t)v6)(trunc128_256(v3), a1, v2);
+            v1 = ((fn_t)v6)(trunc128_256(v4), a1, v3);
         } else {
-            v5 = sub_144f5db00(a1);
+            v1 = sub_144f5db00(a1);
         }
     }
-    return v5;
+    return v1;
 }
 
 uint64_t sub_144f5db00(struct s_144f5db00_0 *a1)
@@ -158,7 +162,7 @@ void sub_144f5dc60(void)
         v8 = 0xfffffffd;
         v9 = *(uint8_t *)(*(uint64_u *)(v10 + (v11 << 3)) + 8);
     } else {
-        v12 = sub_144f5de40();
+        v12 = sub_144f5de40(32);
         v9 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
         if ((uint8_t)v12 == 0) goto L_b5;
         v8 = 0xffffffef;

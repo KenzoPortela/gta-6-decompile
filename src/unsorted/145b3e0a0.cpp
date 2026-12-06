@@ -18,8 +18,8 @@ void sub_145b3e0a0(uint64_t a1, struct class_14655bb80 *a2)
 
 struct class_14655bb80 *class_14655bb80::ctor()
 {
-    this->vt = ((struct class_14655bb80_vtbl *)((void *)&g_14655bb80));
-    sub_145b3e140(((struct s_1457b2430_0 *)(((char *)((void *)this)) + 8)));
+    this->vt = (void *)&g_14655bb80;
+    sub_145b3e140((void *)this + 8);
     this->f0x98_64 = 0;
     this->f0xa0_32 = 0;
     this->f0xa8_64 = 0;
@@ -30,6 +30,6 @@ struct class_14655bb80 *class_14655bb80::ctor()
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
         this->f0xb8_32 = 0;
     }
-    sub_145a2fed0(((struct s_145a2fed0_0 *)(((char *)((void *)this)) + 192)));
+    sub_145a2fed0((void *)this + 192);
     return this;
 }

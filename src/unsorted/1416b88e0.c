@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1416b88e0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/1400fb700.h"
 #include "unsorted/1403dbdf0.h"
 #include "unsorted/144dd57c0.h"
@@ -12,12 +12,12 @@
 
 void sub_1416b88e0(struct s_1416b88e0_0 *a1)
 {
-    uint64_t v1, v7;
+    uint64_t v1, v8;
     uint32_t v2;
-    void *v3;
+    void *v3, *v6;
     uint8_t v4;
     struct s_1452bc090_0 *v5;
-    uint128_t v6;
+    uint128_t v7;
     uint64_t local_60;
     uint8_t local_58[32];
     uint8_t local_38[32];
@@ -43,15 +43,16 @@ void sub_1416b88e0(struct s_1416b88e0_0 *a1)
     }
     if (a1->f0x108_32 == -1) {
         if (v4 != 0) {
+            v6 = (void *)a1 + 248;
             local_60 = (uint64_t)sub_145896190;
             sub_144dd57c0(local_38, a1, 0, &local_60, 8);
             *(ptr_u *)&local_38[24] = (void *)sub_145896050;
-            v6 = *(uint128_u *)local_38;
-            v7 = *(uint64_u *)&local_38[16];
+            v7 = *(uint128_u *)local_38;
+            v8 = *(uint64_u *)&local_38[16];
             *(uint64_u *)&local_58[24] = *(uint64_u *)&local_38[24];
-            *(uint64_u *)&local_58[16] = v7;
-            *(uint128_u *)local_58 = v6;
-            sub_1403dbe00(v3, (void *)a1 + 248, 0xf301e135, local_58, 1, 0);
+            *(uint64_u *)&local_58[16] = v8;
+            *(uint128_u *)local_58 = v7;
+            sub_1403dbe00(v3, v6, 0xf301e135, local_58, 1, 0);
         }
     }
     return;

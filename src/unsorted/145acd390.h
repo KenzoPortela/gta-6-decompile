@@ -14,13 +14,14 @@ extern "C" {
 #define s_145acd5d0_32 s_140001830_35
 #define s_145acd900_32 s_140003340_34
 #define s_145acd900_33 s_140003340_34
+#define s_1400ff260_0 s_1400262f0_0
 #define s_1401503e0_0 s_14012d550_32
 #define s_140fd6b60_0 s_1400016d0_33
 #define s_145acdeb0_0 s_1412eab00_33
 
 
 struct class_1466e07f0;
-struct s_1400ff260_0;
+struct s_1400262f0_0;
 struct s_14012d550_32;
 struct s_1400016d0_33;
 struct s_14012d550_32;

@@ -16,14 +16,14 @@ void sub_145b49080(uint64_t a1, struct class_1465a7d80 *a2)
 
 struct class_1465a7d80 *class_1465a7d80::ctor()
 {
-    this->vt = ((struct class_1465a7d80_vtbl *)((void *)&g_1465a7d80));
+    this->vt = (void *)&g_1465a7d80;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
-        *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
         this->f0x28_32 = 0;
     }
-    *(uint128_u *)(((char *)((void *)this)) + 48) = 0;
+    *(uint128_u *)((void *)this + 48) = 0;
     return this;
 }

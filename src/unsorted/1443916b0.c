@@ -7,7 +7,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/145f0a4a0.h"
 
-void sub_1443916b0(struct s_1443916b0_0 *a1, void *a2, uint32_t a3, uint32_t a4, uint8_t a5)
+void sub_1443916b0(struct s_1443916b0_0 *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint8_t a5)
 {
     uint8_t v1;
     uint32_t v2, v7, v10, v11, v13, v15;
@@ -20,16 +20,18 @@ void sub_1443916b0(struct s_1443916b0_0 *a1, void *a2, uint32_t a3, uint32_t a4,
         v3 = (void *)a1->f0x210_64;
         v4 = v3;
         v5 = (uint64_t)v2 << 2;
-        do {
-            if (*(uint32_u *)v4 == 0xf5d26b83) {
-                v6 = (uint64_t)v4 - (uint64_t)v3;
-                if ((uint32_t)(v6 >> 2) == -1) break;
-                sub_1401b6060((uint64_t)(uint32_t)(v6 >> 2) * 80 + a1->f0x70_64, a2); return;
-            }
+        while (*(uint32_u *)v4 != 0xf5d26b83) {
+            if (v5 == 4) goto L_b6;
             v4 = v4 + 4;
             v5 = v5 - 4;
-        } while (v5 != 0);
+        }
+        v6 = (uint64_t)v4 - (uint64_t)v3;
+        if ((uint32_t)(v6 >> 2) != -1) {
+            v7 = v6 >> 2;
+            sub_1401b6060((uint64_t)v7 * 80 + a1->f0x70_64, a2); return;
+        }
     }
+L_b6:
     v7 = a1->f0x6c_32;
     if (v2 != a1->f0x208_32) {
         v8 = v2;

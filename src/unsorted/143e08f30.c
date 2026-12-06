@@ -15,8 +15,8 @@ void sub_143e08f30(struct s_143e08f30_0 *a1, uint64_t a2)
 {
     uint32_t v1, v4;
     struct s_143e08f30_33 *v2;
-    uint64_t v3, v6;
-    void *v5, *v7, *v8, *v9, *v10;
+    uint64_t v3, v7;
+    void *v5, *v6, *v8, *v9, *v10, *v11;
 
     sub_140004b40(&g_1498c1858);
     v1 = a1->f0x284_32;
@@ -37,23 +37,24 @@ void sub_143e08f30(struct s_143e08f30_0 *a1, uint64_t a2)
         sub_1455db994();
     }
     v5 = (void *)*(uint64_t __seg_gs *)0x58;
-    v6 = *(uint64_u *)v5 + 5208;
-    v7 = (void *)(*(uint64_u *)(g_14abc3c38 + ((int64_t)*(int32_u *)v6 << 3)) + 136);
-    sub_140004b40(v7);
+    v6 = (void *)a1 + 640;
+    v7 = *(uint64_u *)v5 + 5208;
+    v8 = (void *)(*(uint64_u *)(g_14abc3c38 + ((int64_t)*(int32_u *)v7 << 3)) + 136);
+    sub_140004b40(v8);
     if (*(uint8_t *)(*(uint64_u *)(v5 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
-        v8 = (void *)*(uint64_t __seg_gs *)0x58;
-        v9 = *(ptr_u *)(*(uint64_u *)v8 + 5232);
-        if (*(uint8_t *)(*(uint64_u *)(v8 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+        v9 = (void *)*(uint64_t __seg_gs *)0x58;
+        v10 = *(ptr_u *)(*(uint64_u *)v9 + 5232);
+        if (*(uint8_t *)(*(uint64_u *)(v9 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
     } else {
-        v9 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5232);
+        v10 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5232);
     }
-    sub_140c18c80(v9 + 5512, v4, *(uint8_t *)(*(uint64_u *)(g_14abc3c38 + ((int64_t)*(int32_u *)v6 << 3)) + 129) & 1);
-    sub_144d9dab0(v7);
-    v10 = (void *)(a1->f0x288_64 + v3 * 328);
-    *(uint32_u *)(v10 + 8) = 0;
-    sub_141583730((void *)a1 + 640, v10);
+    sub_140c18c80(v10 + 5512, v4, *(uint8_t *)(*(uint64_u *)(g_14abc3c38 + ((int64_t)*(int32_u *)v7 << 3)) + 129) & 1);
+    sub_144d9dab0(v8);
+    v11 = (void *)(a1->f0x288_64 + v3 * 328);
+    *(uint32_u *)(v11 + 8) = 0;
+    sub_141583730(v6, v11);
     sub_144d9dab0(&g_1498c1858); return;
 }

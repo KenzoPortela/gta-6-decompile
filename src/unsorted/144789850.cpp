@@ -26,7 +26,7 @@ void *class_146679dd0::vf1(void *a2)
         v2 = (struct class_146677170 *)sub_144f97130(32);
         if (v2 != NULL) {
             *(v256_u *)v2 = v256(0, 0, 0, 0);
-            v2->vt = ((struct class_146677170_vtbl *)((void *)&g_146677170));
+            v2->vt = (void *)&g_146677170;
         }
         v2->f0x8_32 = this->f0x8_32;
         v2->f0xc_8 = this->f0xc_8;

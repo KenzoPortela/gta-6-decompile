@@ -11,13 +11,12 @@ void sub_140073cd0(struct s_140073cd0_0 *a1)
     uint8_t v4;
     struct s_140073cd0_32 *v5;
 
-    v1 = *(uint32_u *)&g_149096cf0;
+    v1 = atomic_add32((uint64_t)&g_149096cf0, 1);
     v2 = v1 + 1;
-    *(uint32_u *)&g_149096cf0 = v2;
     if (v2 > 350) {
         return;
     }
-    if (__builtin_expect(!!(a1 == NULL), 0)) {
+    if (a1 == NULL) {
         v3 = 0x1ffff;
     } else {
         v4 = a1->f0x30_8;

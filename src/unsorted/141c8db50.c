@@ -11,8 +11,9 @@ void sub_141c8db50(struct s_141c8db50_0 *a1)
 {
     struct s_141c8db50_32 *v1;
     struct s_141c8db50_34 *v2;
-    void *v3, *v4, *v6, *v8;
+    void *v3, *v4, *v8;
     uint32_t v5;
+    struct class_14663bde0 *v6;
     struct s_141c8db50_33 *v7;
     struct s_141c8db50_35 *v9;
     struct s_14503e5c0_0 *v10;
@@ -27,11 +28,10 @@ void sub_141c8db50(struct s_141c8db50_0 *a1)
             a1->f0x10_64 = *(uint64_u *)(a1->f0x10_64 + 40);
             v3 = (void *)(v2->f0x18_64 & 0xfffffffffffffffc);
             v4 = v3 + 8;
-            v5 = *(uint32_u *)v4;
-            *(uint32_u *)v4 = v5 - 1;
+            v5 = atomic_add32((uint64_t)v4, 0xffffffff);
             if (v5 == 1) {
                 v6 = *(ptr_u *)&g_14abcc310;
-                VCALL(v6, 12)(v6, v3);
+                v6->vt->vf12__purecall(v6, v3);
             }
             sub_1445c9970(v2);
             if (a1->f0x10_64 == 0) break;

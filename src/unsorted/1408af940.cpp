@@ -52,22 +52,20 @@ struct s_1408afa30_0 *sub_1408afa10(struct s_1408afa30_0 *a1)
     return a1;
 }
 
-uint128_t sub_1408afa30(struct s_1408afa30_0 *a1)
+void sub_1408afa30(struct s_1408afa30_0 *a1)
 {
-    uint128_t v1;
-
-    v1 = sub_1408afa50(a1);
+    sub_1408afa50(a1);
     a1->f0x30_16 = 0;
     a1->f0x32_8 = 0;
-    return v1;
+    return;
 }
 
-uint128_t sub_1408afa50(void *a1)
+void sub_1408afa50(void *a1)
 {
     *(uint64_u *)a1 = 0;
     *(uint128_t *)(((char *)(a1)) + 16) = 0;
     *(uint128_u *)(((char *)(a1)) + 27) = 0;
-    return 0;
+    return;
 }
 
 struct class_146699ce0 *class_146699ce0::ctor()

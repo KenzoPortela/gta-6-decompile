@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140c0f450.h"
 
-uint128_t sub_1457d5ea0(struct s_1457d5ea0_0 *a1, struct s_1457d5ea0_1 *a2)
+void sub_1457d5ea0(struct s_1457d5ea0_0 *a1, struct s_1457d5ea0_1 *a2)
 {
     uint32_t v1, v4;
     uint8_t v2;
@@ -27,5 +27,5 @@ uint128_t sub_1457d5ea0(struct s_1457d5ea0_0 *a1, struct s_1457d5ea0_1 *a2)
     *(uint64_u *)((void *)a1 + 64) = 0;
     *(uint64_u *)((void *)a1 + 72) = 0x3f800000;
     *(uint128_t *)((void *)a1 + 80) = 0;
-    return 0;
+    return;
 }

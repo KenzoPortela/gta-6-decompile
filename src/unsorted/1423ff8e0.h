@@ -164,12 +164,15 @@ _Static_assert(sizeof(struct s_142401340_34) == 47, "");
 struct s_142401ca0_1 {
     union { uint64_t f0x0_64; double f0x0_f64; };
     union { uint64_t f0x8_64; double f0x8_f64; };
-    uint8_t _pad_0x10[20];
+    uint64_t f0x10_64;
+    uint64_t f0x18_64;
+    uint8_t _pad_0x20[4];
     uint32_t f0x24_32;
-    uint8_t _pad_0x28[4];
+    uint32_t f0x28_32;
     uint8_t f0x2c_8;
+    uint16_t f0x2d_16;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_142401ca0_1) == 45, "");
+_Static_assert(sizeof(struct s_142401ca0_1) == 47, "");
 
 struct s_140003fc0_0;
 struct s_1409d8bb0_32;
@@ -210,7 +213,7 @@ void sub_142400120(void);
 void sub_142400130(struct s_142400130_0 *a1);
 void sub_1424004c0(struct s_1424004c0_0 *a1);
 void sub_142400590(struct s_142400590_0 *a1);
-uint128_t sub_1424005f0(struct s_1424005f0_0 *a1);
+void sub_1424005f0(struct s_1424005f0_0 *a1);
 void sub_142400670(struct s_142400670_0 *a1, uint32_t a2, uint32_t a3);
 void sub_142400810(uint32_t a1);
 void sub_142400c80(struct s_142400c80_0 *a1, struct s_142400c80_1 *a2);

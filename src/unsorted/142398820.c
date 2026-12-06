@@ -36,21 +36,23 @@ uint128_t sub_142398820(struct s_142398820_0 *a1)
         }
         v8 = a1->f0x24_f32;
         if (!(a1->f0x2c_f32 >= v8)) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_1423989e0)(v1, v8);
+            v4 = (uint128_t)as_u32(v8);
+            return sub_1423989e0(v1, v4);
         }
         if (!(v8 >= a1->f0x28_f32)) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_1423989e0)(v1, v8);
+            v4 = (uint128_t)as_u32(v8);
+            return sub_1423989e0(v1, v4);
         }
         v4 = (uint128_t)as_u32(v8);
     }
     v9 = a1->f0x20_f32;
     v10 = v9 - as_f32((uint32_t)v4);
     if (f32_max_x86(f32_max_x86(1.0f, f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v9) ^ u128(0x8000000080000000, 0x8000000080000000))), v9)), f32_max_x86(as_f32((uint32_t)v4 ^ 0x80000000), as_f32((uint32_t)v4))) * 1e-12f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v10) ^ u128(0x8000000080000000, 0x8000000080000000))), v10)) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_1423989e0)(v1, v4);
+        return sub_1423989e0(v1, v4);
     }
     v11 = *(ptr_u *)&g_149e24da8;
     sub_1414f55e0(local_4c);
     sub_141517f60(v11, (void *)a1 + 36, local_4c, 2);
     a1->f0x20_32 = a1->f0x24_32;
-    return ((uint64_t (*)(FD_ANYARGS))sub_1423989e0)(v1, v4);
+    return sub_1423989e0(v1, v4);
 }

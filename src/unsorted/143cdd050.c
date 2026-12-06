@@ -4,7 +4,7 @@
 #include "unsorted/140003fc0.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_143cdd050(struct s_143cdd050_0 *a1, struct s_143cdd050_1 *a2)
+void sub_143cdd050(struct s_143cdd050_0 *a1, struct s_143cdd050_1 *a2)
 {
     uint32_t v1, v2, v7;
     void *v3, *v8, *v9;
@@ -38,17 +38,17 @@ int32_t sub_143cdd050(struct s_143cdd050_0 *a1, struct s_143cdd050_1 *a2)
             v3 = (void *)a2->f0x8_64;
             v4 = (uint64_t)v7 * 3;
         }
-        v8 = (void *)a1->f0x8_64;
-        v9 = v3;
+        v8 = v3 + (v4 << 3);
+        v9 = (void *)a1->f0x8_64;
         do {
-            if (v8 != NULL) {
-                *(uint32_u *)v8 = *(uint32_u *)v9;
-                *(uint128_u *)(v8 + 4) = *(uint128_u *)(v9 + 4);
-                *(uint32_u *)(v8 + 20) = *(uint32_u *)(v9 + 20);
+            if (v9 != NULL) {
+                *(uint32_u *)v9 = *(uint32_u *)v3;
+                *(uint128_u *)(v9 + 4) = *(uint128_u *)(v3 + 4);
+                *(uint32_u *)(v9 + 20) = *(uint32_u *)(v3 + 20);
             }
+            v3 = v3 + 24;
             v9 = v9 + 24;
-            v8 = v8 + 24;
-        } while ((uint64_t)v9 != (uint64_t)v3 + (v4 << 3));
+        } while (v3 != v8);
         v2 = a2->f0x4_32;
     }
 L_b14:
@@ -64,5 +64,5 @@ L_b14:
     a1->f0x8_64 = a2->f0x8_64;
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
-    return 0;
+    return;
 }

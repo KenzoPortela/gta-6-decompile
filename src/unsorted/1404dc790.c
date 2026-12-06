@@ -3,12 +3,11 @@
 #include "unsorted/1404dc790.h"
 #include "unsorted/1404dc970.h"
 
-float sub_1404dc790(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
+void sub_1404dc790(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
 {
     uint128_t v1, v6, v7, v8, v10, v11, v14, v15;
     void *v2, *v3, *v4, *v9;
-    int32_t v5, v12, v13, v16, v18, v19;
-    float v17;
+    int32_t v5, v12, v13, v16, v17, v18;
     uint128_t local_a8;
     uint128_t local_98;
     uint128_t local_88;
@@ -40,16 +39,15 @@ float sub_1404dc790(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint
     v15 = v_shuffle32x4(v11, v11, 3, 3, 7, 7);
     *(uint32_u *)v3 = ~(v13 >> 31) & v13;
     v16 = f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v14, (uint32_t)-(int32_t)(as_f32((uint32_t)v14) < 0.0f), 0, 32), 0xbf000000, 0x3f000000)) + as_f32((uint32_t)v14));
-    v17 = as_f32((uint32_t)v_select32x4(insert128(v15, (uint32_t)-(int32_t)(as_f32((uint32_t)v15) < 0.0f), 0, 32), 0xbf000000, 0x3f000000)) + as_f32((uint32_t)v15);
-    v18 = f32_to_i32_trunc(v17);
+    v17 = f32_to_i32_trunc(as_f32((uint32_t)v_select32x4(insert128(v15, (uint32_t)-(int32_t)(as_f32((uint32_t)v15) < 0.0f), 0, 32), 0xbf000000, 0x3f000000)) + as_f32((uint32_t)v15));
     *(uint32_u *)v2 = (v5 < v16 ? v5 : v16) - *(uint32_u *)v4;
-    v19 = (v5 < v18 ? v5 : v18) - *(uint32_u *)v3;
-    *(uint32_u *)v9 = v19;
-    if (((*(int32_u *)v3 < v5) & ((*(int32_u *)v4 < v5) & (*(int32_u *)v2 > 0)) & (v19 > 0)) == 0) {
+    v18 = (v5 < v17 ? v5 : v17) - *(uint32_u *)v3;
+    *(uint32_u *)v9 = v18;
+    if (((*(int32_u *)v3 < v5) & ((*(int32_u *)v4 < v5) & (*(int32_u *)v2 > 0)) & (v18 > 0)) == 0) {
         *(uint32_u *)v9 = 0;
         *(uint32_u *)v2 = 0;
         *(uint32_u *)v3 = 0;
         *(uint32_u *)v4 = 0;
     }
-    return v17;
+    return;
 }

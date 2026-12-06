@@ -225,9 +225,9 @@ struct s_14000b810_32;
 struct s_140799f90_1;
 struct s_14007b980_0;
 
-uint128_t sub_141568460(uint32_t a1);
+void sub_141568460(uint32_t a1);
 int32_t sub_141568800(struct s_141568800_0 *a1, uint32_t a2, struct s_141568800_2 *a3, uint8_t a4);
-int32_t sub_141568b60(struct s_141568b60_0 *a1);
+void sub_141568b60(struct s_141568b60_0 *a1);
 int8_t sub_141568ba0(struct s_141568ba0_0 *a1, struct s_145271670_0 *a2, uint32_t a3, uint32_t a4, uint32_t a5);
 void sub_141568ca0(struct s_141568ca0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 int32_t sub_141568d80(struct s_141568d80_0 *a1, struct s_141568d80_1 *a2);

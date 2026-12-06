@@ -19,7 +19,7 @@
 void sub_1404e1730(uint32_t a1)
 {
     struct s_1404e1730_33 *v1;
-    uint64_t v2, v6, v7, v11, v12, v13, v15;
+    uint64_t v2, v6, v7, v11, v12, v13, v15, v17;
     uint16_t v3, v10, v14;
     struct s_1404e1730_35 *v4;
     struct s_1404e1730_36 *v5, *v8, *v16;
@@ -76,9 +76,10 @@ void sub_1404e1730(uint32_t a1)
     if (v14 != 0) {
         v15 = *(uint32_u *)&g_149fd6428;
         v16 = (struct s_1404e1730_36 *)v4->f0x12a8_64;
+        v17 = (uint32_t)v14 >> 2;
         sub_144d9dcc0(v16, v14, *(uint64_u *)&g_149fd6420, (v15 << 2) + (v15 << 3), 12, 0);
         sub_144d9dcb0(v16, v14, 0);
-        *(uint16_u *)((void *)v16 + ((uint64_t)((uint32_t)v14 >> 2) << 1) + 0x6200) = 0;
+        *(uint16_u *)((void *)v16 + (v17 << 1) + 0x6200) = 0;
     }
     return;
 }

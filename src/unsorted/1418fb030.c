@@ -3,10 +3,10 @@
 #include "unsorted/1418fb030.h"
 #include "unsorted/1403b4de0.h"
 
-int8_t sub_1418fb030(struct s_1418fb030_0 *a1, struct s_1418fb030_1 *a2)
+void sub_1418fb030(struct s_1418fb030_0 *a1, struct s_1418fb030_1 *a2)
 {
     uint64_t v1, v7;
-    uint8_t v2, v3, v5, v6, v9;
+    uint8_t v2, v3, v5, v6;
     uint32_t v4, v8;
 
     v1 = a2->f0x0_64;
@@ -45,10 +45,9 @@ int8_t sub_1418fb030(struct s_1418fb030_0 *a1, struct s_1418fb030_1 *a2)
     v8 = a2->f0x38_32;
     a1->f0x64_32 = v8;
     a1->f0x30c_32 = v8;
-    v9 = a2->f0x3c_8;
-    a1->f0x10_8 = v9;
+    a1->f0x10_8 = a2->f0x3c_8;
     a1->f0x14_32 = a2->f0x40_32;
-    return v9;
+    return;
 }
 
 float sub_1418fb150(float a1, float a2)

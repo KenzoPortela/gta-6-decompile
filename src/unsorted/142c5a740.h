@@ -10,7 +10,7 @@ struct class_146344fb0;
 
 extern uint32_t g_149aa2a8c;
 
-float sub_142c5a740(struct class_146344fb0 *a1);
+void sub_142c5a740(struct class_146344fb0 *a1);
 
 #ifdef __cplusplus
 }

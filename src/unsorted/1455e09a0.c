@@ -14,7 +14,7 @@ int32_t sub_1455e09a0(void)
     local_18 = 0xfffffffffffffffe;
     shadow_3 = 0;
     sub_1455ddff0();
-    v1 = (uint32_t)sub_1455de048();
+    v1 = (uint32_t)sub_1455de048(&g_145f411e0, &g_145f411f0);
     if (v1 < 0) {
         v2 = v1;
     } else {
@@ -34,7 +34,7 @@ int32_t sub_1455e0a34(void)
     local_18 = 0xfffffffffffffffe;
     shadow_1 = 0;
     sub_1455ddff0();
-    v1 = (uint32_t)sub_1455de048();
+    v1 = (uint32_t)sub_1455de048(&g_145f411e0, &g_145f411f0);
     if (v1 < 0) {
         v2 = v1;
     } else {

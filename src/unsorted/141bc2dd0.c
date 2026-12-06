@@ -11,9 +11,9 @@
 #include "unsorted/14501f4a0.h"
 #include "unsorted/145204e60.h"
 
-void sub_141bc2dd0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 *a3, uint32_t a4, uint64_t a5, uint64_t a6)
+int8_t sub_141bc2dd0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 *a3, uint32_t a4, uint64_t a5, uint64_t a6)
 {
-    sub_141bc2de0(a1, a2, a3, a4, a5, a6); return;
+    return sub_141bc2de0(a1, a2, a3, a4, a5, a6);
 }
 
 int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 *a3, uint32_t a4, uint16_t a5, uint8_t a6)
@@ -24,10 +24,10 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
     uint8_t v4, v7, v26, v28, v43;
     uint32_t v5, v15, v19, v30, v31, v35, v40, v49;
     int32_t v6, v9, v14, v16, v18, v20, v22, v23;
-    int64_t v8, v10, v12, v44;
+    int64_t v8, v10, v12, v44, v59;
     void *v11, *v33, *v34, *v38, *v39, *v51, *v55;
     uint64_t v13, v17, v21, v24, v25, v27, v29, v45, v46, v47, v48, v50, v52, v53, v54, v56, v57, v58,
-        v59, v60;
+        v60, v61;
     uint8_t local_178[120];
     uint8_t local_fc[84];
     uint8_t local_a8[37];
@@ -140,9 +140,9 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
             v32 = a3->f0x18_16;
             v33 = (void *)a3->f0x10_64;
             v34 = (void *)sub_144d9c140(8, (int64_t)(int32_t)v30 << 3);
-            ((uint64_t (*)(FD_ANYARGS))memcpy)(v34, v33, (uint32_t)v32 << 3,   &v1);
+            memcpy(v34, v33, (uint32_t)v32 << 3,   &v1);
             if (v33 != NULL) {
-                ((void (*)(FD_ANYARGS))sub_144d9c130)(v33,   &v1);
+                sub_144d9c130(v33,   &v1);
             }
             a3->f0x1a_16 = v30;
             a3->f0x10_64 = (uint64_t)v34;
@@ -157,9 +157,9 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
             v37 = a3->f0x8_16;
             v38 = (void *)a3->f0x0_64;
             v39 = (void *)sub_144d9c140(8, (int64_t)(int32_t)v31 << 3);
-            ((uint64_t (*)(FD_ANYARGS))memcpy)(v39, v38, (uint32_t)v37 << 3,   &v1);
+            memcpy(v39, v38, (uint32_t)v37 << 3,   &v1);
             if (v38 != NULL) {
-                ((void (*)(FD_ANYARGS))sub_144d9c130)(v38,   &v1);
+                sub_144d9c130(v38,   &v1);
             }
             a3->f0xa_16 = v31;
             a3->f0x0_64 = (uint64_t)v39;
@@ -247,12 +247,13 @@ int8_t sub_141bc2de0(uint8_t a1, struct s_141bc2de0_1 *a2, struct s_141bc2de0_2 
             __unknown("unlifted vpmaskmovd mem=rw",   v1,   u128(0xfffffffefffffffe, 0xfffffffefffffffe),   u128(0xffffffffffffffff, 0xffffffffffffffff),   u128(0xfffffffefffffffe, 0xfffffffefffffffe),   0);
         }
         if (v9 >= 1) {
-            v59 = 0;
+            v59 = v10 > 1 ? v10 : 1;
+            v60 = 0;
             do {
-                v60 = v59 << 2;
-                *(uint32_u *)((void *)v1 + v60 + 1544) = *(uint32_u *)(local_178 + v60 + 124);
-                v59 = v59 + 1;
-            } while ((uint64_t)(v10 > 1 ? v10 : 1) != v59);
+                v61 = v60 << 2;
+                *(uint32_u *)((void *)v1 + v61 + 1544) = *(uint32_u *)(local_178 + v61 + 124);
+                v60 = v60 + 1;
+            } while ((uint64_t)v59 != v60);
         }
         v43 = 0;
     }

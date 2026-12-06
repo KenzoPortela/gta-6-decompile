@@ -61,7 +61,7 @@ struct s_140066da0_32;
 extern const uint8_t g_1463772c4[];
 
 int32_t sub_14180f5a0(struct s_14180f5a0_0 *a1, void *a2, void *a3, uint128_t a4, uint64_t a5);
-uint128_t sub_14180f6f0(void *a1, void *a2, void *a3);
+void sub_14180f6f0(void *a1, void *a2, void *a3);
 float sub_14180f710(struct s_14180f710_0 *a1, void *a2, uint128_t a3);
 void sub_14180fab0(struct s_14180fab0_0 *a1, struct s_14180fab0_1 *a2);
 void sub_14180fc40(struct s_14180fc40_0 *a1, struct s_14180fc40_1 *a2);

@@ -4,7 +4,7 @@
 #include "unsorted/14011a500.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_14011a030(struct s_14011a030_0 *a1)
+void sub_14011a030(struct s_14011a030_0 *a1)
 {
     uint64_t v1;
 
@@ -21,5 +21,5 @@ int32_t sub_14011a030(struct s_14011a030_0 *a1)
     a1->f0x48_32 = 0;
     a1->f0x40_32 = 0;
     a1->f0x44_16 = 0;
-    return 0;
+    return;
 }

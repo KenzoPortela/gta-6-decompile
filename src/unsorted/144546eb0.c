@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/144546eb0.h"
 
-void class_14662ff10__vf2(void)
+uint64_t class_14662ff10__vf2(void)
 {
-    return;
+    return 0x791cff45;
 }

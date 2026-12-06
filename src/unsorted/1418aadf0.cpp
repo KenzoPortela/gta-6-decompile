@@ -14,16 +14,16 @@
 #include "unsorted/1452cbb00.h"
 #include "unsorted/145750940.h"
 
-void class_1463445a0::vf31()
+uint64_t class_1463445a0::vf31()
 {
     struct s_1418aadf0_32 *v1;
     struct s_1418aaea0_1 *v2;
     struct s_1418aaea0_1 *v3;
     void *v4;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     if (this->f0x27e_8 != 0) {
-        sub_144ecf9b0(); return;
+        return sub_144ecf9b0();
     }
     v1 = (struct s_1418aadf0_32 *)this->f0x10_64;
     if (v1 != NULL) {
@@ -46,7 +46,7 @@ void class_1463445a0::vf31()
         sub_1413f9c50(this);
     }
     ((struct class_146342a00 *)((struct class_146342a00 *)this))->vf147();
-    sub_144ecf9b0(); return;
+    return sub_144ecf9b0();
 }
 
 void sub_1418aaea0(struct class_1463445a0 *a1, struct s_1418aaea0_1 *a2)
@@ -61,7 +61,7 @@ void sub_1418aaea0(struct class_1463445a0 *a1, struct s_1418aaea0_1 *a2)
     v1 = (void *)a2->f0x348_64;
     if (v1 == NULL) {
         v2 = a2->f0x11ca_8;
-        v3 = ((char *)((void *)a2)) + 4554;
+        v3 = (void *)a2 + 4554;
         *(uint8_t *)v3 = v2 & 0xfc;
     } else {
         VCALL(v1, 11)(v1);
@@ -70,17 +70,17 @@ void sub_1418aaea0(struct class_1463445a0 *a1, struct s_1418aaea0_1 *a2)
         a2->f0x11ca_8 = v5;
         if (v4 == NULL) {
             v6 = v5;
-            v3 = ((char *)((void *)a2)) + 4554;
+            v3 = (void *)a2 + 4554;
             *(uint8_t *)v3 = v6 & 0xfc;
         } else {
             VCALL(v4, 11)(v4);
             v7 = (void *)a2->f0x348_64;
             a2->f0x11ca_8 = a2->f0x11ca_8 & 0xfd;
             if (v7 == NULL) {
-                v3 = ((char *)((void *)a2)) + 4554;
+                v3 = (void *)a2 + 4554;
             } else {
                 VCALL(v7, 11)(v7);
-                v3 = ((char *)((void *)a2)) + 4554;
+                v3 = (void *)a2 + 4554;
             }
         }
     }

@@ -28,14 +28,14 @@ void *sub_1400601e0(void *a1, void *a2, void *a3, void *a4)
         v6 = *(ptr_u *)&g_14ab42e68;
         v7 = ((uint64_t)v4 << 2) + ((uint64_t)v4 << 3);
         do {
-            if (v6->f0x0_32 != v1) goto continue_140060262;
+            if (v6->f0x0_32 != v1) goto continue_b7;
             v8 = (struct s_1400601e0_34 *)sub_1439ccc50(v6->f0x4_32, a2, 0);
             if (v8 != NULL) {
                 *(uint32_u *)a3 = v6->f0x4_32;
                 *(uint8_t *)a4 = v6->f0x8_8;
                 return (void *)v8->f0x8_64;
             }
-        continue_140060262:
+        continue_b7:
             v6 = (void *)v6 + 12;
             v7 = v7 - 12;
         } while (v7 != 0);

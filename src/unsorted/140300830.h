@@ -109,7 +109,7 @@ extern uint64_t g_147c2f570;
 extern uint16_t g_147c2f578;
 
 int8_t sub_140300830(struct s_140300830_0 *a1, struct s_140300b20_1 *a2);
-uint128_t sub_1403008b0(uint16_t a1, uint16_t a2, void *a3);
+void sub_1403008b0(uint16_t a1, uint16_t a2, void *a3);
 int32_t sub_1403008d0(struct s_140300980_0 *a1, void *a2);
 void sub_140300980(struct s_140300980_0 *a1, void *a2);
 void sub_1403009b0(struct s_1403009b0_0 *a1, void *a2);
@@ -133,7 +133,7 @@ void sub_140300ff0(struct s_140301100_0 *a1, void *a2, struct s_140300ff0_2 *a3)
 uint64_t sub_140301080(void *a1, uint16_t a2);
 uint64_t sub_140301090(void *a1, uint16_t a2);
 void *sub_1403010a0(void *a1, uint16_t a2, uint32_t a3);
-int32_t sub_140301100(struct s_140301100_0 *a1, void *a2, uint32_t a3, uint32_t a4, uint64_t a5);
+void sub_140301100(struct s_140301100_0 *a1, void *a2, uint32_t a3, uint32_t a4, uint64_t a5);
 int8_t sub_140301180(void *a1, void *a2);
 
 #ifdef __cplusplus

@@ -33,7 +33,7 @@ void sub_1433e6ca0(struct s_1433e6ca0_0 *a1, struct s_1433dd9e0_1 *a2)
     }
     v5 = *(ptr_u *)&g_14ab7f748;
     v6 = *(uint128_t *)(v5->f0x0_64 + (v2 & 0x7fff) * v5->f0x8_32);
-    ((__regs_t (*)(FD_ANYARGS))sub_14075e560)(a1,   &v7);
+    sub_14075e560(a1,   &v7);
     v8 = (uint32_t)v7;
     v9 = (uint128_t)as_u32(as_f32((uint32_t)v7) * 0.63661975f);
     v10 = v_shuffle32x4(v9, v9, 0, 0, 0, 0);

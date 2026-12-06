@@ -14,10 +14,10 @@ extern uint16_t g_147f028d1;
 extern uint8_t g_147f028d2;
 extern uint8_t g_147f028d3;
 
-uint128_t sub_1430134e0(void);
+void sub_1430134e0(void);
 void sub_143013500(uint8_t a1);
 __regs_t sub_1430135f0(void *a1);
-uint128_t sub_143013620(void);
+void sub_143013620(void);
 
 #ifdef __cplusplus
 }

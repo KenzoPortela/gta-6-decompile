@@ -92,7 +92,7 @@ void sub_14208a730(struct s_14208a730_0 *a1, struct s_14208a730_1 *a2, struct s_
     if (1e-6f > as_f32((uint32_t)v25)) {
         return;
     }
-    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(a1->f0x8_64,   &v26);
+    sub_144dd13d0(a1->f0x8_64,   &v26);
     v27 = *(uint32_u *)&g_14abbef4c;
     v28 = (void *)(v2 + 56);
     v29 = *(ptr_u *)v28;
@@ -110,7 +110,7 @@ void sub_14208a730(struct s_14208a730_0 *a1, struct s_14208a730_1 *a2, struct s_
                 v35 = *(float_u *)&local_98[8] - *(float_u *)&local_108[8];
                 if (0.0f > v35) {
                     if (as_f32((uint32_t)((uint128_t)as_u32(v35) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) > 3.0f) {
-                        ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(a1->f0x8_64,   &v36);
+                        sub_144dd13d0(a1->f0x8_64,   &v36);
                         v37 = insert128(v36, as_u32(as_f32((uint32_t)v36) * f32_min_x86(0.0f, v35)), 0, 32);
                         v31 = v_fadd32x4(v31, v_shuffle32x4(v37, v37, -1, -1, 4, -1));
                     }

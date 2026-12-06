@@ -151,19 +151,19 @@ extern uint32_t g_14a9f49c0;
 extern uint32_t g_14a9f49c4;
 extern uint32_t g_14a9f49c8;
 
-int8_t sub_140c9b750(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4);
+int8_t sub_140c9b750(uint8_t a1, uint8_t a2, uint8_t a3, uint128_t a4);
 void sub_140c9b760(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4);
 void sub_140c9b7f0(uint32_t a1, uint64_t a2, uint64_t a3, uint128_t a4);
 void sub_140c9b850(void);
 void sub_140c9b8e0(uint64_t a1);
 void sub_140c9b980(void);
 void sub_140c9ba60(void);
-uint64_t sub_140c9bb60(struct s_140c9bb60_0 *a1, uint64_t a2);
+void sub_140c9bb60(struct s_140c9bb60_0 *a1, uint64_t a2);
 void sub_140c9c200(uint32_t a1, uint64_t a2, uint64_t a3, uint128_t a4);
 void sub_140c9c3d0(void);
 void sub_140c9c6d0(uint32_t a1);
 void sub_140c9cc30(void);
-int32_t sub_140c9d1b0(struct s_140c9d1b0_0 *a1);
+void sub_140c9d1b0(struct s_140c9d1b0_0 *a1);
 void sub_140c9d210(uint32_t a1);
 
 #ifdef __cplusplus

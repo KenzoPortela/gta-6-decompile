@@ -21,7 +21,7 @@ struct s_1458955a0_0;
 
 extern const v256_t g_14617ac20;
 
-void sub_145895570(void);
+struct s_1458955a0_0 *sub_145895570(void);
 struct s_1458955a0_0 *sub_1458955a0(struct s_1458955a0_0 *a1);
 
 #ifdef __cplusplus

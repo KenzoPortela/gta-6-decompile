@@ -8,6 +8,7 @@ void sub_14420f0a0(struct s_14420f0a0_0 *a1, struct s_1450bc1b0_1 *a2, struct s_
 {
     float v1, v10;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9;
+    bool v11;
     uint128_t local_48;
 
     if (((a3 == NULL) | (a2 == NULL)) != 0) {
@@ -26,7 +27,8 @@ void sub_14420f0a0(struct s_14420f0a0_0 *a1, struct s_1450bc1b0_1 *a2, struct s_
     }
     v10 = a1->f0xbd0_f32;
     if (!(a4 > v10)) {
-        if (v10 != a4) {
+        v11 = f32_unordered(v10, a4);
+        if (f32_lessgreater(v10, a4) || v11) {
             return;
         }
         if (!(a1->f0xbd4_f32 > v1)) {

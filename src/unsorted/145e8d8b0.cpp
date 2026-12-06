@@ -23,7 +23,7 @@ float class_1466dcaa0::vf145()
     }
     v2 = (struct class_1463cbb20 *)this->f0x9a0_64;
     if (v2 != NULL) {
-        if ((uint8_t)v2->vt->vf3(v2, 0.0)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))v2->vt->vf3)(v2, 0.0)   != 0) {
             if ((this->f0x494_8 & 4) == 0) {
                 return 0.25f;
             }

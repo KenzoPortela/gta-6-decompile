@@ -15,11 +15,11 @@ void sub_1438ae560(struct s_1438ae560_0 *a1)
     uint8_t local_d0[200];
 
     v1 = a1->f0x20_32;
-    local_e8 = *(uint128_u *)(((char *)((void *)a1)) + 16);
+    local_e8 = *(uint128_u *)((void *)a1 + 16);
     local_f8 = *(uint128_u *)a1;
-    ((struct class_146258ac0 *)((struct class_146258ac0 *)local_d0))->ctor(((struct s_14007c4d0_32 *)(&local_f8)), ((struct s_14007c4d0_32 *)(&local_e8)), v1);
-    v2 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+    ((struct class_146258ac0 *)((struct class_146258ac0 *)local_d0))->ctor(&local_f8, &local_e8, v1);
+    v2 = *(ptr_u *)&g_14ab7f658;
     v2->vt->vf1(v2, local_d0, 0, v1);
-    class_146209880__dtor((struct class_146209880 *)local_d0);
+    ((struct class_146209880 *)((struct class_146209880 *)local_d0))->dtor();
     return;
 }

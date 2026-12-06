@@ -11,7 +11,7 @@
 #include "unsorted/144e74b90.h"
 #include "unsorted/1453587f0.h"
 
-void sub_1416f8750(struct s_1416f8750_0 *a1)
+uint64_t sub_1416f8750(struct s_1416f8750_0 *a1)
 {
     struct s_1416f8750_32 *v1;
     struct s_1453588a0_0 *v2;
@@ -21,20 +21,21 @@ void sub_1416f8750(struct s_1416f8750_0 *a1)
     uint8_t local_48[9];
     uint64_t local_38;
 
-    if ((uint8_t)VCALL(a1, 49)(a1)   == 0) {
-        return;
+    v1 = (struct s_1416f8750_32 *)VCALL(a1, 49)(a1);
+    if ((uint8_t)(uint64_t)v1 == 0) {
+        return (uint64_t)v1;
     }
     v1 = (struct s_1416f8750_32 *)sub_1416f8d90(a1);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (struct s_1453588a0_0 *)a1->f0x48_64;
     sub_1453588a0(v2, local_48);
     if (*(uint32_u *)(*(uint64_u *)local_48 + 1084) != 8) {
         sub_1453588a0(v2, &local_38);
         if (*(int8_t *)(local_38 + 1174) >= 0) {
-            VCALL(a1, 53)(a1, v1);
-            return;
+            v1 = (struct s_1416f8750_32 *)VCALL(a1, 53)(a1, v1);
+            return (uint64_t)v1;
         }
     }
     v3 = (struct s_1416f8750_35 *)sub_144d9fa40(v1->f0x9c_32);
@@ -46,17 +47,17 @@ void sub_1416f8750(struct s_1416f8750_0 *a1)
         *(uint64_u *)local_48 = v4 != v5;
         v6 = v3->f0x190_32;
         if (v6 == 0) {
-            VCALL(a1, 53)(a1, v1);
-            return;
+            v1 = (struct s_1416f8750_32 *)VCALL(a1, 53)(a1, v1);
+            return (uint64_t)v1;
         }
         v7 = 0;
         do {
             if ((*(uint8_t *)((void *)v3 + (v7 << 2) + 446) & 1) != 0) {
-                sub_144e74b90(*(uint64_u *)((void *)v3 + (v7 << 3) + 160), (__clobbered_rdx & 0xffffffffffffff00) | 16, (__clobbered_r8 & 0xffffffffffffff00) | 255, local_48);
+                sub_144e74b90(*(uint64_u *)((void *)v3 + (v7 << 3) + 160), (__clobbered_rdx & 0xffffffffffffff00) | 16, (__clobbered_r8 & 0xffffffffffffff00) | 255);
             }
             v7 = v7 + 1;
         } while (v6 != v7);
     }
-    VCALL(a1, 53)(a1, v1);
-    return;
+    v1 = (struct s_1416f8750_32 *)VCALL(a1, 53)(a1, v1);
+    return (uint64_t)v1;
 }

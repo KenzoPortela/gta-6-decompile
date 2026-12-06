@@ -13,12 +13,12 @@
 
 void class_1461ced80::vf9(struct s_1407cb700_1 *a2)
 {
-    uint32_t v1, v4, v6, v7, v10;
+    uint32_t v1, v4, v6, v7, v11;
     struct s_1407cb700_32 *v2;
     void *v3, *v8;
     struct s_1407cb700_33 *v5;
-    uint64_t v9;
-    struct s_1407cb700_34 *v11;
+    uint64_t v9, v10;
+    struct s_1407cb700_34 *v12;
     uint8_t local_1078[12];
     uint8_t local_1068[48];
     uint8_t local_1038[4104];
@@ -49,18 +49,19 @@ void class_1461ced80::vf9(struct s_1407cb700_1 *a2)
     v7 = *(uint32_u *)&local_1078[8];
     if (v7 != 0) {
         v8 = *(ptr_u *)local_1078;
-        v9 = 0;
+        v9 = (uint64_t)v7 << 2;
+        v10 = 0;
         do {
-            v10 = *(uint32_u *)(((char *)(v8)) + v9);
-            if ((~v10 & 0x3fffff) == 0) goto continue_b7;
-            v11 = (struct s_1407cb700_34 *)sub_144da24a0(this, v10);
-            if (v11 == NULL) goto continue_b7;
+            v11 = *(uint32_u *)(((char *)(v8)) + v10);
+            if ((~v11 & 0x3fffff) == 0) goto continue_b7;
+            v12 = (struct s_1407cb700_34 *)sub_144da24a0(this, v11);
+            if (v12 == NULL) goto continue_b7;
             if ((v2->f0x24_32 & 0xc00) == 1024) {
-                v11->f0x24_8 = v11->f0x24_8 - 1;
+                v12->f0x24_8 = v12->f0x24_8 - 1;
             }
         continue_b7:
-            v9 = v9 + 4;
-        } while ((uint64_t)v7 << 2 != v9);
+            v10 = v10 + 4;
+        } while (v9 != v10);
     }
     v2->f0x25_8 = v2->f0x25_8 & 0xfd;
     sub_144e529a0(((struct s_1400ca9a0_35 *)(local_1068)));

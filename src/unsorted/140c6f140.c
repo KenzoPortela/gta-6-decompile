@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140c6f140.h"
 
-int8_t sub_140c6f140(struct s_140c6f140_0 *a1, void *a2, uint8_t a3, uint8_t a4, uint8_t a5, uint8_t a6)
+void sub_140c6f140(struct s_140c6f140_0 *a1, void *a2, uint8_t a3, uint8_t a4, uint8_t a5, uint8_t a6)
 {
     uint8_t v1, v2;
     uint32_t v3;
@@ -25,5 +25,5 @@ int8_t sub_140c6f140(struct s_140c6f140_0 *a1, void *a2, uint8_t a3, uint8_t a4,
     }
     a1->f0x8_32 = v3;
     a1->f0x1f_8 = 0;
-    return v2;
+    return;
 }

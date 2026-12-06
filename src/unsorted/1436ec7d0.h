@@ -16,11 +16,11 @@ extern "C" {
 #define s_1436ec8d0_32 class_1463b5c60
 #define s_1436ecad0_0 class_1464a8b10
 
+struct class_1463b0070;
 struct class_1464a8b10;
 struct s_1400016d0_33;
 struct s_1400ff690_0;
 struct s_1401013c0_1;
-struct s_14016a970_34;
 #define s_1436ec7d0_2 class_1463b5c60
 struct class_1463b5c60;
 struct s_140001550_33;

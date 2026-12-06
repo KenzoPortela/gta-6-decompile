@@ -10,8 +10,8 @@ double class_146635500::vf49()
     uint64_t v1, v2;
     uint8_t local_28[24];
 
-    if ((uint8_t)sub_140ddebc0(((struct class_14663d2d0 *)(this)), 0) != 0) {
-        this->sub_1445b1ae0(((struct s_14192a8d0_0 *)(local_28)));
+    if ((uint8_t)sub_140ddebc0(this, 0) != 0) {
+        this->sub_1445b1ae0(local_28);
         v1 = (uint64_t)local_28;
     } else {
         v2 = this->vt->vf3(this);

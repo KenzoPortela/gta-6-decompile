@@ -7,7 +7,7 @@ uint64_t class_1461cbe70::vf5(uint32_t a2)
 {
     void *v1;
 
-    v1 = (void *)sub_142a85120(((void *)(this->f0x8_64)));
+    v1 = (void *)sub_142a85120(this->f0x8_64);
     if (v1 == NULL) {
         return 0;
     }
@@ -23,7 +23,7 @@ void *sub_142a85120(void *a1)
         v1 = NULL;
     } else {
         sub_1422f3890(local_14);
-        v1 = (uint8_t)VCALL(a1, 0)(a1, local_14)   != 0 ? a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, local_14)   != 0 ? a1 : NULL;
     }
     return v1;
 }

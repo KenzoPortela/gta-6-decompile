@@ -26,13 +26,13 @@ void sub_14150b080(void)
 void sub_14150b0c0(uint32_t a1, uint8_t a2)
 {
     uint32_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v14, v15, v17, v18, v19, v20, v21, v22,
-        v23, v25, v26, v31, v32, v33, v34, v36, v41;
+        v23, v25, v26, v31, v32, v33, v34, v36, v42;
     struct s_14150b0c0_35 *v13;
-    void *v16, *v27, *v28, *v37, *v39;
+    void *v16, *v27, *v28, *v37, *v40;
     struct s_14150b0c0_32 *v24;
     struct s_14150b0c0_33 *v29;
     struct s_14150b0c0_34 *v30;
-    uint64_t v35, v38, v40;
+    uint64_t v35, v38, v39, v41;
     uint64_t local_58;
     uint64_t local_50;
     uint64_t local_48;
@@ -63,17 +63,19 @@ void sub_14150b0c0(uint32_t a1, uint8_t a2)
                 v13 = *(ptr_u *)&g_14abbe2e8;
                 v14 = v12 & 0x1ffff;
                 v15 = *(uint32_u *)(v13->f0x28_64 + ((uint64_t)v14 << 2));
-                if ((~v15 & v13->f0x30_32) == 0 && (v15 & 0x7fe0000) == (v12 & 0xfffe0000)) {
-                    v16 = (void *)v13->f0x0_64;
-                    if (v16 != NULL) {
-                        sub_1450df6c0(v16 + v14 * v13->f0x8_32, 0);
-                        v17 = v8 + 1;
-                        sub_142bf9c60(0);
-                        if (v17 < v6) {
-                            v8 = v17;
-                            goto continue_b40;
+                if ((~v15 & v13->f0x30_32) == 0) {
+                    if ((v15 & 0x7fe0000) == (v12 & 0xfffe0000)) {
+                        v16 = (void *)v13->f0x0_64;
+                        if (v16 != NULL) {
+                            sub_1450df6c0(v16 + v14 * v13->f0x8_32, 0);
+                            v17 = v8 + 1;
+                            sub_142bf9c60(0);
+                            if (v17 < v6) {
+                                v8 = v17;
+                                goto continue_b40;
+                            }
+                            break;
                         }
-                        break;
                     }
                 }
             }
@@ -119,36 +121,37 @@ void sub_14150b0c0(uint32_t a1, uint8_t a2)
                                 v36 = *(uint32_u *)&g_147c1cc94;
                                 v37 = *(ptr_u *)&g_147c1cc98;
                                 if (v36 != 0) {
-                                    v38 = 0;
+                                    v38 = (uint64_t)v36 << 2;
+                                    v39 = 0;
                                     do {
-                                        v39 = (void *)(v35 + v38);
-                                        if (v39 != NULL) {
-                                            *(uint32_u *)v39 = *(uint32_u *)(v37 + v38);
+                                        v40 = (void *)(v35 + v39);
+                                        if (v40 != NULL) {
+                                            *(uint32_u *)v40 = *(uint32_u *)(v37 + v39);
                                         }
-                                        v38 = v38 + 4;
-                                    } while ((uint64_t)v36 << 2 != v38);
+                                        v39 = v39 + 4;
+                                    } while (v38 != v39);
                                 }
                                 if (v37 != NULL) {
                                     local_50 = v35;
                                     sub_144d9c130(v37);
-                                    v40 = *(uint32_u *)&g_147c1cc94;
+                                    v41 = *(uint32_u *)&g_147c1cc94;
                                 } else {
-                                    v40 = v36;
+                                    v41 = v36;
                                 }
                                 *(uint64_u *)&g_147c1cc98 = v35;
                                 *(uint32_u *)&g_147c1cc90 = v34;
                             } else {
-                                v40 = v31;
+                                v41 = v31;
                                 v35 = *(uint64_u *)&g_147c1cc98;
                             }
-                            *(uint32_u *)&g_147c1cc94 = v40 + 1;
+                            *(uint32_u *)&g_147c1cc94 = v41 + 1;
                             if (v35 != 0) {
-                                *(uint32_u *)(v35 + ((uint64_t)(uint32_t)v40 << 2)) = v33 | v32;
+                                *(uint32_u *)(v35 + ((uint64_t)(uint32_t)v41 << 2)) = v33 | v32;
                             }
-                            v41 = v20 + 1;
+                            v42 = v20 + 1;
                             sub_142bf9c60(v18);
-                            if (v41 < v6) {
-                                v20 = v41;
+                            if (v42 < v6) {
+                                v20 = v42;
                                 goto continue_b14;
                             }
                             return;

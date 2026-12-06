@@ -10,7 +10,7 @@ void sub_141b9a270(struct s_141b9a270_0 *a1, uint64_t a2)
 {
     int32_t v1;
     void *v2, *v6;
-    uint64_t v3, v4, v5, v8;
+    uint64_t v3, v4, v5, v8, v9;
     struct s_1414eb7c0_0 *v7;
 
     v1 = a1->f0x244_32;
@@ -37,10 +37,11 @@ void sub_141b9a270(struct s_141b9a270_0 *a1, uint64_t a2)
                 sub_14199c040(v2, v8 + v3);
             }
         }
+        v9 = v4 - 1;
+        v3 = v3 - 8;
         if (v1 + v4 - 1 < 2) break;
         a2 = (uint32_t)a2;
-        v3 = v3 - 8;
-        v4 = v4 - 1;
+        v4 = v9;
     }
     return;
 }

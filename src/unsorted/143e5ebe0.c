@@ -19,13 +19,11 @@ int8_t sub_143e5ebe0(void)
         }
     }
     v1 = *(ptr_u *)&g_14a02dfb8;
-    v2 = v1->f0x828_16;
-    v1->f0x828_16 = v2 - 1;
+    v2 = atomic_add16((uint64_t)&v1->f0x828_16, 0xffff);
     if (v2 == 1) {
         sub_1402b5780(v1, v1->f0x7dc_32, 0);
     }
-    v3 = v1->f0x838_16;
-    v1->f0x838_16 = v3 - 1;
+    v3 = atomic_add16((uint64_t)&v1->f0x838_16, 0xffff);
     if (v3 == 1) {
         sub_1402b5780(v1, v1->f0x7e0_32, 0);
     }

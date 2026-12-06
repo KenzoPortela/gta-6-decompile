@@ -24,7 +24,7 @@ extern "C" {
 #define s_1415b10b0_34 s_14097b940_34
 #define s_1415b10b0_35 s_140003a10_33
 #define s_1415b10b0_36 s_1415b0580_36
-#define s_1415b1af0_33 s_140003ab0_36
+#define s_1415b1af0_33 s_140001140_32
 #define s_1415b1f80_0 s_140822e30_0
 #define s_1415b1f80_2 s_14001b8c0_0
 #define s_1415b2020_0 s_1400e24b0_2
@@ -71,8 +71,8 @@ void sub_1415b0ec0(void *a1, struct class_14669a6e0 *a2, struct s_1415b0ec0_2 *a
 void *sub_1415b1050(struct class_146699e40 *a1, void *a2, uint8_t a3);
 void sub_1415b10b0(void *a1, void *a2);
 void sub_1415b15c0(void *a1, void *a2, uint64_t a3);
-void sub_1415b1af0(void *a1, void *a2, void *a3, uint64_t a4);
-float sub_1415b1f80(struct s_1415b1f80_0 *a1, void *a2, struct s_1415b1f80_2 *a3);
+uint64_t sub_1415b1af0(void *a1, void *a2, void *a3, uint64_t a4);
+void sub_1415b1f80(struct s_1415b1f80_0 *a1, void *a2, struct s_1415b1f80_2 *a3);
 void sub_1415b2020(struct s_1415b2020_0 *a1, void *a2);
 
 #ifdef __cplusplus

@@ -106,7 +106,7 @@ _Static_assert(sizeof(struct s_1459f6c00_32) == 505, "");
 extern uint32_t g_1474dbbe4;
 extern uint64_t g_1474dbbf8;
 
-int32_t sub_1459f6c00(void);
+void sub_1459f6c00(void);
 
 #ifdef __cplusplus
 }

@@ -29,8 +29,8 @@ struct s_144988ef0_0;
 struct class_1466d0d20;
 struct s_144adae20_1;
 
-void sub_144adad50(struct s_144adad50_0 *a1, struct s_144adad50_1 *a2, uint64_t a3, uint128_t a4);
-int32_t sub_144adae20(struct s_144adae20_0 *a1, struct s_144adae20_1 *a2, uint64_t a3);
+uint64_t sub_144adad50(struct s_144adad50_0 *a1, struct s_144adad50_1 *a2, uint64_t a3, uint128_t a4);
+void sub_144adae20(struct s_144adae20_0 *a1, struct s_144adae20_1 *a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

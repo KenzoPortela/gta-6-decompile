@@ -51,7 +51,7 @@ void sub_141f724c0(void)
         if ((uint8_t)sub_1405dc830(0x2348b998, 35) != 0) {
             sub_145320c60(*(uint64_u *)&g_149e25ed8, 0xd34ec8a, 1.0f);
             v5 = *(ptr_u *)&g_149e25ed8;
-            ((void (*)(FD_ANYARGS))sub_142428cf0)(8,   &v6);
+            sub_142428cf0(8, 138,   &v6);
             sub_145320c60(v5, 0x16fa0105, v6);
         }
     } else {

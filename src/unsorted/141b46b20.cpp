@@ -20,10 +20,10 @@ struct class_1463e4200 *class_1463e9780::sub_141b46b20()
     }
     v2 = *(uint64_u *)&g_1485683b0;
     if (v2 == 0) {
-        v2 = ((uint64_t)(sub_145d4d470()));
+        v2 = sub_145d4d470();
     }
     local_14 = v1 != NULL ? (uint32_t)(uint64_t)v1 - *(uint32_u *)&g_14ab83ec0 : 0;
-    sub_145d14050(((struct s_140003fc0_0 *)(v2 + 16)), &local_14);
+    sub_145d14050(v2 + 16, &local_14);
     *(uint8_t *)(v2 + 34) = 1;
     *(uint8_t *)(v2 + 33) = *(uint8_t *)(v2 + 32);
     *(uint8_t *)(v2 + 36) = 1;

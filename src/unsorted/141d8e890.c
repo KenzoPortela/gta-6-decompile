@@ -3,18 +3,18 @@
 #include "unsorted/141d8e890.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_141d8e890(void)
+void sub_141d8e890(void)
 {
     uint32_t v1, v2, v4, v6;
     void *v3, *v5;
 
     v1 = *(uint32_u *)&g_148010bd0;
     if (v1 == 0) {
-        return v1;
+        return;
     }
     v2 = *(uint32_u *)&g_148010bd4;
     if (v1 <= v2) {
-        return v1;
+        return;
     }
     if (v2 == 0) {
         v3 = *(ptr_u *)&g_148010bd8;
@@ -34,5 +34,5 @@ int32_t sub_141d8e890(void)
     }
     *(ptr_u *)&g_148010bd8 = v5;
     *(uint32_u *)&g_148010bd0 = v6;
-    return v6;
+    return;
 }

@@ -11,10 +11,10 @@ void *class_1465bc330::vf3(void *a2)
     uint128_t local_58;
     uint128_t local_48;
 
-    sub_14037fea0(((struct class_1465bbed0 *)(((char *)((void *)this)) + 64)), ((uint64_t)(&local_48)));
-    sub_14037fea0(((struct class_1465bbed0 *)(((char *)((void *)this)) + 384)), ((uint64_t)(&local_58)));
+    sub_14037fea0((void *)this + 64);
+    sub_14037fea0((void *)this + 384);
     v1 = v_fadd32x4(local_48, local_58);
-    sub_14037fea0(((struct class_1465bbed0 *)(((char *)((void *)this)) + 224)), ((uint64_t)(&local_68)));
+    sub_14037fea0((void *)this + 224);
     *(uint128_t *)a2 = v_fmul32x4(v1, local_68);
     return a2;
 }

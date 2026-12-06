@@ -39,8 +39,10 @@ void sub_1414a4810(struct s_1414a4810_0 *a1)
 
 void sub_1414a48c0(struct s_1414a48c0_0 *a1)
 {
+    uint32_t v1;
+
     if (a1->f0x58_8 == 0) {
-        a1->f0x54_32 = a1->f0x54_32 + 1;
+        v1 = atomic_add32((uint64_t)&a1->f0x54_32, 1);
         a1->f0x58_8 = 1;
     }
     return;

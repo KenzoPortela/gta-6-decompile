@@ -46,7 +46,7 @@ void sub_140c65070(void *a1, void *a2, void *a3)
     v23 = v_shuffle32x4(v_fmul32x4(v22, v22), 0, 0, 1, 2, 7);
     v24 = v_fadd32x4(v_shuffle32x4(v23, v23, 0, 2, 4, 6), v_shuffle32x4(v23, v23, 1, 3, 5, 7));
     v25 = v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7));
-    if (__builtin_expect(!!(!(as_f32((uint32_t)v25) > 0.0025000002f)), 0)) {
+    if (!(as_f32((uint32_t)v25) > 0.0025000002f)) {
         v26 = (uint64_t)(uint32_t)v14 * 0x5cdcfaa7 + (v14 >> 32);
         v27 = (uint64_t)(uint32_t)v26 * 0x5cdcfaa7 + (v26 >> 32);
         v28 = (uint64_t)(uint32_t)v27 * 0x5cdcfaa7 + (v27 >> 32);

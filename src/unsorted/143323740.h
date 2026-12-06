@@ -110,7 +110,7 @@ extern uint8_t g_1485688f8;
 
 void sub_1433237d0(struct class_1463f1b30 *a1);
 void sub_143323840(struct s_143323840_0 *a1);
-int32_t sub_143323bd0(struct s_143323bd0_0 *a1);
+void sub_143323bd0(struct s_143323bd0_0 *a1);
 uint64_t class_1463f1ac0__vf6(void);
 uint64_t class_1463f1ac0__vf7(void);
 void *sub_143323eb0(struct s_143323eb0_0 *a1);

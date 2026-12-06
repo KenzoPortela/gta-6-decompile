@@ -10,8 +10,8 @@
 struct class_1465f7c40 *class_1465f7c40::ctor()
 {
     ((struct class_1465f9120 *)((struct class_1465f9120 *)this))->ctor_2();
-    this->vt = ((struct class_1465f7c40_vtbl *)((void *)&g_1465f7c40));
-    sub_14097abc0(((struct s_14097abc0_0 *)(((char *)((void *)this)) + 256)));
-    *(uint128_t *)(((char *)((void *)this)) + 352) = 0;
+    this->vt = (void *)&g_1465f7c40;
+    sub_14097abc0((void *)this + 256);
+    *(uint128_t *)((void *)this + 352) = 0;
     return this;
 }

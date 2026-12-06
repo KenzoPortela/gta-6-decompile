@@ -56,7 +56,7 @@ struct s_1401807d0_0;
 extern uint8_t g_1485687c1;
 
 void sub_14179d4f0(struct s_14179d4f0_0 *a1, struct s_14179d4f0_1 *a2);
-void sub_14179d570(void *a1);
+uint64_t sub_14179d570(void *a1);
 uint64_t sub_14179d5d0(struct s_14179d5f0_0 *a1);
 uint64_t sub_14179d5e0(struct s_14179d5f0_0 *a1);
 uint64_t sub_14179d5f0(struct s_14179d5f0_0 *a1);

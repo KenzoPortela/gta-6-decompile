@@ -13,7 +13,7 @@ int8_t class_1461b0e10__vf1(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    ((void (*)(FD_ANYARGS))sub_1422f3140)(&local_14,   &v1);
+    sub_1422f3140(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
@@ -30,12 +30,12 @@ void *class_1461b0e10__vf2(uint64_t a1, void *a2)
     return a2;
 }
 
-void class_1461b0e10::vf7()
+int8_t class_1461b0e10::vf7()
 {
     uint64_t v1;
 
     v1 = sub_145ca0b10();
-    sub_1422cee40(this->f0x8_32, (uint32_t)v1, this->f0xc_32); return;
+    return sub_1422cee40(this->f0x8_32, (uint32_t)v1, this->f0xc_32);
 }
 
 void sub_1422f3140(void *a1)

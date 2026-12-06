@@ -8,7 +8,7 @@
 #include "unsorted/144db6f00.h"
 #include "unsorted/144df2420.h"
 
-float sub_142021010(struct s_142021010_0 *a1, struct s_142021010_1 *a2, struct s_142021010_2 *a3, struct s_142021010_3 *a4, uint64_t a5, uint32_t a6)
+void sub_142021010(struct s_142021010_0 *a1, struct s_142021010_1 *a2, struct s_142021010_2 *a3, struct s_142021010_3 *a4, uint64_t a5, uint32_t a6)
 {
     void *v1, *v78;
     uint128_t v2, v3, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
@@ -17,7 +17,7 @@ float sub_142021010(struct s_142021010_0 *a1, struct s_142021010_1 *a2, struct s
         v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v72, v73, v74, v75, v76, v77, v79, v80,
         v81, v82, v83, v84, v85, v86, v88, v90, v92, v94, v95, v96, v97, v98;
     uint64_t v4, v71, v87, v89, v93;
-    uint32_t v91;
+    float v91;
     uint128_t local_1d8;
     uint128_t local_1c8;
     uint128_t local_1b8;
@@ -149,9 +149,9 @@ float sub_142021010(struct s_142021010_0 *a1, struct s_142021010_1 *a2, struct s
             }
             sub_144db6f00(a3, local_1a8, a1->f0x178_32);
             v90 = v_shuffle64x2(v88, v88, 1, 2);
-            v91 = as_u32(f32_fma(as_f32((uint32_t)v77), as_f32((uint32_t)v90), -(*(float_u *)&local_1a8[8] * a4->f0xe4_f32)) + *(float_u *)(*(uint64_u *)(a4->f0x8_64 + 2344) + 40));
-            a4->f0xd0_32 = v91;
-            return as_f32(v91);
+            v91 = f32_fma(as_f32((uint32_t)v77), as_f32((uint32_t)v90), -(*(float_u *)&local_1a8[8] * a4->f0xe4_f32)) + *(float_u *)(*(uint64_u *)(a4->f0x8_64 + 2344) + 40);
+            a4->f0xd0_32 = as_u32(v91);
+            return;
         }
     }
     if ((uint32_t)sub_144e05fa0(a2->f0x8_64) == 0) {
@@ -168,7 +168,7 @@ float sub_142021010(struct s_142021010_0 *a1, struct s_142021010_1 *a2, struct s
     v96 = (uint32_t)v95;
     v97 = v_fmuladd32x4(v_shuffle32x4(v95, v95, 2, 2, 6, 6), *(uint128_u *)&local_118[32], v_fmuladd32x4(v_shuffle32x4(v95, v95, 1, 1, 5, 5), *(uint128_u *)&local_118[16], v_fmuladd32x4(v_shuffle32x4(v96, v96, 0, 0, 0, 0), *(uint128_t *)local_118, *(uint128_u *)&local_118[48])));
     v98 = v_shuffle64x2(v97, v97, 1, 2);
-    v91 = as_u32(as_f32((uint32_t)v98) - a4->f0xb8_f32);
-    a4->f0xd0_32 = v91;
-    return as_f32(v91);
+    v91 = as_f32((uint32_t)v98) - a4->f0xb8_f32;
+    a4->f0xd0_32 = as_u32(v91);
+    return;
 }

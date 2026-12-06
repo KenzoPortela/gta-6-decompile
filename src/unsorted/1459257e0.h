@@ -18,7 +18,7 @@ struct s_1459257e0_0;
 struct s_140183fc0_32;
 struct s_140003fc0_0;
 
-void sub_1459257e0(struct s_1459257e0_0 *a1);
+uint64_t sub_1459257e0(struct s_1459257e0_0 *a1);
 uint64_t sub_145925880(void);
 uint64_t sub_145925890(void);
 void *sub_1459258a0(void);

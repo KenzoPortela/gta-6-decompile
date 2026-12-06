@@ -6,9 +6,9 @@
 #include "unsorted/1406894d0.h"
 #include "unsorted/14517c090.h"
 
-float sub_145599f70(struct s_145599f70_0 *a1, struct s_145599f70_1 *a2, struct s_145599f70_2 *a3)
+void sub_145599f70(struct s_145599f70_0 *a1, struct s_145599f70_1 *a2, struct s_145599f70_2 *a3)
 {
-    float v1, v4, v7;
+    float v1, v4;
     uint128_t v2, v3, v5, v6;
 
     if (a2 == NULL) {
@@ -29,7 +29,6 @@ float sub_145599f70(struct s_145599f70_0 *a1, struct s_145599f70_1 *a2, struct s
         v6 = (uint32_t)v5;
         v4 = as_f32((uint32_t)v_fmin_x86_32x4(v_fmin_x86_32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), v_shuffle32x4(v5, v5, 1, 1, 5, 5)), v_shuffle32x4(v5, v5, 2, 2, 6, 6)));
     }
-    v7 = f32_min_x86(0.007f, f32_min_x86(v1, v4) * 0.05f);
-    a1->f0x60_f32 = v7;
-    return v7;
+    a1->f0x60_f32 = f32_min_x86(0.007f, f32_min_x86(v1, v4) * 0.05f);
+    return;
 }

@@ -5,7 +5,7 @@
 
 uint64_t sub_1401cdab0(uint8_t a1)
 {
-    if (__builtin_expect(!!(a1 == 0), 1)) {
+    if (a1 == 0) {
         return sub_1401cdad0();
     }
     if (a1 == 1) {

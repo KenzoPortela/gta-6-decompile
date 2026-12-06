@@ -40,28 +40,25 @@ int32_t sub_141482270(struct s_141482430_0 *a1, struct s_141482270_1 *a2)
     return v1;
 }
 
-int8_t sub_1414822d0(void *a1, uint8_t a2)
+void sub_1414822d0(void *a1, uint8_t a2)
 {
-    bool v1;
-
-    v1 = a1 != NULL;
-    if ((((a2 & 4) == 0) & v1) == 1) {
+    if ((((a2 & 4) == 0) & (a1 != NULL)) == 1) {
         *(uint8_t *)&g_14958865a = 1;
     }
-    return v1;
+    return;
 }
 
 int32_t sub_1414822f0(struct s_141482430_0 *a1, struct s_1414822f0_1 *a2)
 {
     struct s_1414822f0_32 *v1;
     struct s_1414822f0_33 *v2;
-    uint64_t v3, v7, v13, v14, v17, v19, v22;
-    uint32_t v4, v8, v15, v16;
-    void *v5, *v6, *v11, *v12;
-    struct s_1414822f0_34 *v9;
-    int32_t v10;
-    v256_t v18;
-    uint128_t v20, v21;
+    uint64_t v3, v7, v8, v14, v15, v18, v20, v23;
+    uint32_t v4, v9, v16, v17;
+    void *v5, *v6, *v12, *v13;
+    struct s_1414822f0_34 *v10;
+    int32_t v11;
+    v256_t v19;
+    uint128_t v21, v22;
     uint8_t local_58[64];
 
     v1 = (struct s_1414822f0_32 *)a2->f0x20_64;
@@ -80,51 +77,52 @@ int32_t sub_1414822f0(struct s_141482430_0 *a1, struct s_1414822f0_1 *a2)
         }
         v5 = (void *)v2->f0x18_64;
         v6 = *(ptr_u *)&g_14ab83ec0;
-        v7 = 0;
+        v7 = (uint64_t)v4 << 2;
+        v8 = 0;
         for (;;) {
-            v8 = *(uint32_u *)(v5 + v7);
-            v9 = v6 + v8;
-            if (*(uint64_u *)((v8 != 0 ? (uint64_t)v9 : (uint64_t)v8) + 32) == v3) break;
-            v7 = v7 + 4;
-            if ((uint64_t)v4 << 2 == v7) {
+            v9 = *(uint32_u *)(v5 + v8);
+            v10 = v6 + v9;
+            if (*(uint64_u *)((v9 != 0 ? (uint64_t)v10 : (uint64_t)v9) + 32) == v3) break;
+            v8 = v8 + 4;
+            if (v7 == v8) {
                 return 0;
             }
         }
     } else {
-        v10 = v2->f0x14_32 - 1;
-        if (v10 < 0) {
+        v11 = v2->f0x14_32 - 1;
+        if (v11 < 0) {
             return 0;
         }
-        v11 = (void *)v2->f0x18_64;
-        v12 = *(ptr_u *)&g_14ab83ec0;
-        v13 = 0;
-        v14 = (uint32_t)v10;
+        v12 = (void *)v2->f0x18_64;
+        v13 = *(ptr_u *)&g_14ab83ec0;
+        v14 = 0;
+        v15 = (uint32_t)v11;
         for (;;) {
-            v15 = (uint32_t)(v13 + v14) >> 1;
-            v16 = *(uint32_u *)(v11 + ((uint64_t)v15 << 2));
-            v9 = v12 + v16;
-            v17 = *(uint64_u *)((v16 != 0 ? (uint64_t)v9 : (uint64_t)v16) + 32);
-            if (v17 == v3) break;
-            if (v17 > v3) {
-                v14 = v15 - 1;
+            v16 = (uint32_t)(v14 + v15) >> 1;
+            v17 = *(uint32_u *)(v12 + ((uint64_t)v16 << 2));
+            v10 = v13 + v17;
+            v18 = *(uint64_u *)((v17 != 0 ? (uint64_t)v10 : (uint64_t)v17) + 32);
+            if (v18 == v3) break;
+            if (v18 > v3) {
+                v15 = v16 - 1;
             } else {
-                v13 = v15 + 1;
+                v14 = v16 + 1;
             }
-            if ((int32_t)v13 > (int32_t)v14) {
+            if ((int32_t)v14 > (int32_t)v15) {
                 return 0;
             }
         }
     }
-    if (v9 != NULL && v9->f0x19_8 == 1) {
-        v18 = *(v256_u *)((void *)a2 + 64);
-        v19 = *(uint32_u *)(v9->f0x10_64 + 52);
+    if (v10 != NULL && v10->f0x19_8 == 1) {
+        v19 = *(v256_u *)((void *)a2 + 64);
+        v20 = *(uint32_u *)(v10->f0x10_64 + 52);
         *(v256_u *)&local_58[16] = *(v256_u *)((void *)a2 + 80);
-        *(v256_u *)local_58 = v18;
-        v20 = *(uint128_t *)((void *)a2 + 112);
-        v21 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v20, v20, 4, 12, 5, 13, 6, 14, 7, 15), 16));
-        *(uint128_t *)&local_58[48] = v_fmuladd32x4(v_shuffle64x2(v21, v21, 1, 3), 0x4200000042000000, v20);
-        v22 = sub_141482430(a1, local_58, v19);
-        return v22;
+        *(v256_u *)local_58 = v19;
+        v21 = *(uint128_t *)((void *)a2 + 112);
+        v22 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v21, v21, 4, 12, 5, 13, 6, 14, 7, 15), 16));
+        *(uint128_t *)&local_58[48] = v_fmuladd32x4(v_shuffle64x2(v22, v22, 1, 3), 0x4200000042000000, v21);
+        v23 = sub_141482430(a1, local_58, v20);
+        return v23;
     }
     return 0;
 }

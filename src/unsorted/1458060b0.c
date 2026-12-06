@@ -8,7 +8,7 @@
 void sub_1458060b0(void *a1, uint32_t a2)
 {
     struct s_1458060b0_32 *v1;
-    uint64_t v2, v3, v4;
+    uint64_t v2, v3, v4, v6;
     uint16_t v5;
 
     if (a2 == 0) {
@@ -40,9 +40,10 @@ void sub_1458060b0(void *a1, uint32_t a2)
         if (v5 != 0) {
             sub_141a0b990(*(uint64_u *)((void *)v1 - 28), v5);
         }
-        if (v2 == 112) break;
         v1 = (void *)v1 + 112;
-        v2 = v2 - 112;
+        v6 = v2 - 112;
+        if (v2 == 112) break;
+        v2 = v6;
     }
     if (a1 != NULL) {
         sub_144d9c130(a1); return;

@@ -43,41 +43,43 @@ void *sub_145867a40(struct s_145867a40_0 *a1, struct s_145867a40_1 *a2)
 
 void sub_145867ac0(struct s_145867ac0_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v2, v5, v6, v8, v10;
-    uint32_t v3;
-    void *v4, *v7, *v9;
+    uint64_t v1, v2, v3, v6, v8, v12;
+    uint32_t v4;
+    void *v5, *v7, *v9, *v10, *v11;
     uint64_t local_38;
 
     v1 = a2;
+    v2 = (v1 << 3) + (v1 << 5);
     sub_144fc9930(&local_38, 0);
-    v2 = sub_144d9c140(8, (v1 << 3) + (v1 << 5));
+    v3 = sub_144d9c140(8, v2);
     sub_144fd9d80(local_38);
-    v3 = a1->f0x4_32;
-    if (v3 != 0) {
-        v4 = (void *)a1->f0x8_64;
-        v5 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 5);
-        v6 = 0;
+    v4 = a1->f0x4_32;
+    if (v4 != 0) {
+        v5 = (void *)a1->f0x8_64;
+        v6 = ((uint64_t)v4 << 3) + ((uint64_t)v4 << 5);
+        v7 = v5 + 16;
+        v8 = 0;
         do {
-            v7 = (void *)(v2 + v6);
-            if (v7 != NULL) {
-                v8 = (uint64_t)v4 + 16 + v6;
-                *(uint32_u *)v7 = *(uint32_u *)(v8 - 16);
-                v9 = (void *)(v8 - 8);
-                *(uint64_u *)(v7 + 8) = *(uint64_u *)v9;
-                *(uint64_u *)v9 = 0;
-                *(uint8_t *)(v7 + 32) = *(uint8_t *)(v8 + 16);
-                *(uint128_u *)(v7 + 16) = *(uint128_u *)v8;
+            v9 = (void *)(v3 + v8);
+            if (v9 != NULL) {
+                v10 = v7 + v8;
+                *(uint32_u *)v9 = *(uint32_u *)(v10 - 16);
+                v11 = v10 - 8;
+                *(uint64_u *)(v9 + 8) = *(uint64_u *)v11;
+                *(uint64_u *)v11 = 0;
+                *(uint8_t *)(v9 + 32) = *(uint8_t *)(v10 + 16);
+                *(uint128_u *)(v9 + 16) = *(uint128_u *)v10;
             }
-            v6 = v6 + 40;
-        } while (v5 != v6);
-        v10 = 0;
+            v8 = v8 + 40;
+        } while (v6 != v8);
+        v12 = 0;
         do {
-            sub_144fb0750(*(uint64_u *)(v4 + v10 + 8));
-            v10 = v10 + 40;
-        } while (v5 != v10);
+            sub_144fb0750(*(uint64_u *)(v5 + v12 + 8));
+            v12 = v12 + 40;
+        } while (v6 != v12);
     }
     sub_145507240(a1->f0x8_64);
-    a1->f0x8_64 = v2;
+    a1->f0x8_64 = v3;
     a1->f0x0_32 = a2;
     return;
 }

@@ -19,8 +19,8 @@ struct s_1400763f0_34;
 #define s_140a8b990_0 class_146208640
 struct class_146208640;
 
-int8_t sub_140a8b920(struct s_140a8b920_0 *a1, struct s_140a8b920_1 *a2, uint32_t a3);
-int32_t sub_140a8b990(struct s_140a8b990_0 *a1, uint64_t a2);
+int8_t sub_140a8b920(struct s_140a8b920_0 *a1, struct s_140a8b920_1 *a2, uint64_t a3);
+int32_t sub_140a8b990(struct s_140a8b990_0 *a1);
 
 #ifdef __cplusplus
 }

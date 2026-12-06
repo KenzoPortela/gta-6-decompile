@@ -12,10 +12,10 @@ void sub_140c89be0(void)
     if ((uint8_t)sub_1406618e0(*(uint32_u *)(*(uint64_u *)&g_1499aad30 + 0x39a8), 2) == 0) {
         return;
     }
-    ((struct class_1461f7b18 *)(*(uint64_u *)&g_14763b418))->sub_140c89c20(); return;
+    ((struct class_1461f7b18 *)(*(uint64_u *)&g_14763b418))->sub_140c89c20((uint64_t)(2)); return;
 }
 
-void class_1461f7b18::sub_140c89c20()
+void class_1461f7b18::sub_140c89c20(uint64_t x1)
 {
     uint32_t v1, v3, v4, v6, v7, v8;
     uint64_t v2, v10;
@@ -32,7 +32,7 @@ void class_1461f7b18::sub_140c89c20()
     do {
         v4 = *(uint32_u *)(this->f0x28_64 + (v2 << 2));
         if (v4 == 0x1ffff) goto continue_b8;
-        v5 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe8c8));
+        v5 = *(ptr_u *)&g_14abbe8c8;
         v6 = v4 & 0x1ffff;
         v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
         if ((~v7 & v5->f0x30_32) != 0) goto continue_b8;
@@ -41,12 +41,12 @@ void class_1461f7b18::sub_140c89c20()
         v9 = (void *)v5->f0x0_64;
         if (v9 == NULL) goto continue_b8;
         v10 = v6 * v5->f0x8_32;
-        v11 = ((char *)(v9)) + v10;
-        if (*(uint64_u *)(((char *)(v11)) + 40) != 0 && (*(uint32_u *)(((char *)(v11)) + 180) & 0x3e) == 24) {
+        v11 = v9 + v10;
+        if (*(uint64_u *)(v11 + 40) != 0 && (*(uint32_u *)(v11 + 180) & 0x3e) == 24) {
             VCALL(v11, 64)(v11, 3, v5, v8);
             v10 = __clobbered_rdx;
         }
-        sub_140c89cd0(((struct s_140c89cd0_0 *)(v11)), v10);
+        sub_140c89cd0(v11, v10);
         v3 = this->f0x24_32;
     continue_b8:
         v2 = v2 + 1;

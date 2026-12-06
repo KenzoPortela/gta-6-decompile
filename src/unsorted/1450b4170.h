@@ -34,7 +34,7 @@ struct s_140c20630_33;
 struct s_142e52620_0;
 
 int32_t sub_1450b4170(struct s_1450b4170_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4, uint64_t a5);
-float sub_1450b4440(void *a1, void *a2, void *a3, struct s_1450b4440_3 *a4, uint64_t a5, uint32_t a6, uint32_t a7, uint8_t a8, uint64_t a9);
+void sub_1450b4440(void *a1, void *a2, void *a3, struct s_1450b4440_3 *a4, uint64_t a5, uint32_t a6, uint32_t a7, uint8_t a8, uint64_t a9);
 
 #ifdef __cplusplus
 }

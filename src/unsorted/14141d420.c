@@ -25,27 +25,28 @@ void sub_14141d420(struct s_14141d420_0 *a1)
 
 void sub_14141d460(struct s_14141d460_0 *a1)
 {
-    void *v1, *v4;
+    void *v1, *v5;
     uint32_t v2;
-    uint64_t v3;
-    struct s_14141d460_32 *v5;
+    uint64_t v3, v4;
+    struct s_14141d460_32 *v6;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 3;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(v1 + v3);
-            if (v4 == NULL) goto continue_b6;
-            sub_144e510e0(v4 + 56);
-            v5 = *(ptr_u *)&g_1499ff038;
-            sub_1455060a0(v5, v4);
-            if (v5->f0x18_64 != 0) {
-                sub_140189080(v5, v4);
+            v5 = *(ptr_u *)(v1 + v4);
+            if (v5 == NULL) goto continue_b6;
+            sub_144e510e0(v5 + 56);
+            v6 = *(ptr_u *)&g_1499ff038;
+            sub_1455060a0(v6, v5);
+            if (v6->f0x18_64 != 0) {
+                sub_140189080(v6, v5);
             }
         continue_b6:
-            v3 = v3 + 8;
-        } while ((uint64_t)v2 << 3 != v3);
+            v4 = v4 + 8;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;

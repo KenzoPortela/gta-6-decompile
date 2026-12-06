@@ -6,24 +6,24 @@
 #include "unsorted/1409517a0.h"
 #include "unsorted/144da31b0.h"
 
-void class_146681970::vf7()
+uint64_t class_146681970::vf7()
 {
     struct s_1409519a0_0 *v1;
 
     sub_144ff4660(this);
-    v1 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 368)));
+    v1 = (struct s_1409519a0_0 *)sub_144da31b0((void *)this + 368);
     if (v1 != NULL) {
         sub_1409519a0(v1, 1, 0x7585d45d);
     }
     this->sub_144ff45a0();
-    this->sub_144ff45e0(); return;
+    return this->sub_144ff45e0();
 }
 
 void class_146681970::sub_144ff45a0()
 {
     struct s_1409519a0_0 *v1;
 
-    v1 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 400)));
+    v1 = (struct s_1409519a0_0 *)sub_144da31b0((void *)this + 400);
     if (v1 != NULL) {
         sub_1409519a0(v1, 1, 0x7585d45d);
     }
@@ -36,7 +36,7 @@ uint64_t class_146681970::sub_144ff45e0()
     uint8_t v1, v3, v4;
     uint64_t v2;
 
-    if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 368))) == 0) {
+    if (sub_144da31b0((void *)this + 368) == 0) {
         if (this->f0x1ff_8 == 1) {
             this->f0x1ff_8 = 0;
             v1 = *(uint8_t *)&g_149e50da0;
@@ -45,7 +45,7 @@ uint64_t class_146681970::sub_144ff45e0()
             }
         }
     }
-    v2 = sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 400)));
+    v2 = sub_144da31b0((void *)this + 400);
     if (v2 == 0) {
         if (this->f0x1a0_8 == 1) {
             this->f0x1a0_8 = 0;
@@ -70,17 +70,17 @@ void sub_144ff4660(struct s_144ff4660_0 *a1)
     uint64_t local_10;
 
     local_10 = a1->f0x30_64;
-    v1 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(&local_10)));
+    v1 = (struct s_1409519a0_0 *)sub_144da31b0(&local_10);
     if (v1 != NULL) {
         sub_1409519a0(v1, 1, 0x7585d45d);
     }
     local_10 = a1->f0x38_64;
-    v2 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(&local_10)));
+    v2 = (struct s_1409519a0_0 *)sub_144da31b0(&local_10);
     if (v2 != NULL) {
         sub_1409519a0(v2, 1, 0x7585d45d);
     }
     local_10 = a1->f0x40_64;
-    v3 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(&local_10)));
+    v3 = (struct s_1409519a0_0 *)sub_144da31b0(&local_10);
     if (v3 != NULL) {
         sub_1409519a0(v3, 1, 0x7585d45d); return;
     }

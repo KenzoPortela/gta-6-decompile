@@ -13,7 +13,7 @@ void sub_141e1fe50(struct s_141e1fe50_0 *a1, void *a2, struct s_145917f70_1 *a3,
     void *v3, *v8;
     uint64_t v4;
     struct s_141e1fe50_32 *v5;
-    int64_t v9;
+    int64_t v9, v10;
 
     v1 = a5;
     v2 = a1->f0x3a0_32;
@@ -45,8 +45,9 @@ void sub_141e1fe50(struct s_141e1fe50_0 *a1, void *a2, struct s_145917f70_1 *a3,
                 for (;;) {
                     v5 = *(ptr_u *)(v8 + (v9 << 3) - 8);
                     if (v5 != NULL) break;
+                    v10 = v9 + 1;
                     if (v9 >= v6) break;
-                    v9 = v9 + 1;
+                    v9 = v10;
                 }
                 v4 = v9 - 1;
             }

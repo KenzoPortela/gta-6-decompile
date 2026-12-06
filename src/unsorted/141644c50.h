@@ -28,7 +28,7 @@ struct class_14663e7d0;
 struct class_14663e700;
 
 void sub_141644c50(struct class_14663e7d0 *a1, void *a2);
-void sub_141644c60(struct class_14663e7d0 *a1, struct s_141645130_0 *a2);
+uint64_t sub_141644c60(struct class_14663e7d0 *a1, struct s_141645130_0 *a2);
 void sub_141644d00(struct class_14663e7d0 *a1, void *a2, uint64_t a3, int32_t a4);
 
 #ifdef __cplusplus

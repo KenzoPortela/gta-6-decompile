@@ -7,20 +7,20 @@
 
 void sub_14312c690(void)
 {
-    void *v1, *v3, *v4, *v6, *v7, *v9, *v11, *v13;
+    void *v1, *v4, *v6, *v7, *v9, *v11, *v13;
     uint32_t v2;
-    uint64_t v5, v8, v10, v12, v14;
+    uint64_t v3, v5, v8, v10, v12, v14;
 
     v1 = *(ptr_u *)&g_148003060;
     v2 = *(uint32_u *)&g_148003058;
     if (v2 != 0) {
-        v3 = v1 + 88;
-        v4 = v1;
+        v3 = (uint64_t)v2 * 1936 + (uint64_t)v1;
+        v4 = v1 + 88;
         do {
             v5 = 0;
-            v6 = v3;
+            v6 = v4;
             do {
-                v7 = v4 + v5;
+                v7 = v1 + v5;
                 if (sub_overflow_s8(0, *(uint8_t *)v7)) goto continue_b13;
                 *(uint8_t *)v7 = 128;
                 *(uint32_u *)(v6 - 4) = 0;
@@ -58,9 +58,9 @@ void sub_14312c690(void)
                 v5 = v5 + 1;
                 v6 = v6 + 120;
             } while (v5 != 16);
+            v1 = v1 + 1936;
             v4 = v4 + 1936;
-            v3 = v3 + 1936;
-        } while ((uint64_t)v4 != (uint64_t)v2 * 1936 + (uint64_t)v1);
+        } while ((uint64_t)v1 != v3);
         v1 = *(ptr_u *)&g_148003060;
     }
     *(uint32_u *)&g_14800305c = 0;

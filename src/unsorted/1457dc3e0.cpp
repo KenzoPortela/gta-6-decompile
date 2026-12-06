@@ -4,7 +4,7 @@
 #include "unsorted/140007b80.h"
 #include "unsorted/142010290.h"
 
-void class_1463e91c0::vf1(uint64_t a2, struct s_140007b80_0 *a3)
+uint64_t class_1463e91c0::vf1(uint64_t a2, struct s_140007b80_0 *a3)
 {
     uint64_t v1, v2, v3, v4;
     void *v5;
@@ -21,7 +21,7 @@ void class_1463e91c0::vf1(uint64_t a2, struct s_140007b80_0 *a3)
     if ((uint8_t)v4 != 0) {
         v5 = (void *)this->f0x10_64;
         *(v256_u *)local_38 = *(v256_u *)a3;
-        VCALL(v5, 1)(v5, a2, local_38);
+        v4 = VCALL(v5, 1)(v5, a2, local_38);
     }
-    return;
+    return v4;
 }

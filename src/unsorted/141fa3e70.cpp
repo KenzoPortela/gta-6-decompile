@@ -27,31 +27,36 @@ struct class_14624bdc0 *class_14624bdc0::vf1()
     if (v3 == 0x1ffff) {
         v4 = NULL;
     } else {
-        v5 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
+        v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v5 == NULL) {
             v4 = NULL;
         } else {
             v6 = *(uint32_u *)(v5->f0x28_64 + (v3 << 2));
-            if (((v6 >> 17) & 0x3ff) != v2 >> 22 || (v7 = v5->f0x30_32, (v6 & v7) != v7)) {
+            if (((v6 >> 17) & 0x3ff) != v2 >> 22) {
                 v4 = NULL;
             } else {
-                v4 = (struct s_141fa3e70_33 *)((uint32_t)v3 * v5->f0x8_32 + v5->f0x0_64);
+                v7 = v5->f0x30_32;
+                if ((v6 & v7) != v7) {
+                    v4 = NULL;
+                } else {
+                    v4 = (struct s_141fa3e70_33 *)((uint32_t)v3 * v5->f0x8_32 + v5->f0x0_64);
+                }
             }
         }
     }
     ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
-    v1->vt = ((struct class_14624bdc0_vtbl *)((void *)&g_1462d4500));
-    v8 = *(v256_u *)(((char *)((void *)this)) + 192);
-    *(v256_u *)(((char *)((void *)v1)) + 160) = *(v256_u *)(((char *)((void *)this)) + 160);
-    *(v256_u *)(((char *)((void *)v1)) + 192) = v8;
+    v1->vt = (void *)&g_1462d4500;
+    v8 = *(v256_u *)((void *)this + 192);
+    *(v256_u *)((void *)v1 + 160) = *(v256_u *)((void *)this + 160);
+    *(v256_u *)((void *)v1 + 192) = v8;
     v1->f0x10_32 = 439;
-    v1->vt = ((struct class_14624bdc0_vtbl *)((void *)&g_14624bdc0));
+    v1->vt = (void *)&g_14624bdc0;
     v1->f0xe0_32 = 0x1ffff;
     if (v4 == NULL) {
         v9 = 0x1ffff;
     } else {
         v10 = v4->f0x30_8;
-        v11 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v10 << 3))));
+        v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v10 << 3));
         v12 = (uint32_t)(((uint64_t)v4 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;
         v9 = (((uint32_t)v10 & 0x1f) << 17) | v12 | ((*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2)) << 5) & 0xffc00000);
     }

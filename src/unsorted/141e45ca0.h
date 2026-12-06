@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/140068800.h"
-#define s_141e45ca0_33 s_140a4d440_36
+#define s_141e45ca0_33 s_140a4d440_35
 #define s_141e45ca0_34 s_141e45ca0_32
 
 #define FD_SLOTS_class_146376ca0 FD_SLOTS_class_146370a90
@@ -17,7 +17,7 @@ _Static_assert(sizeof(struct class_146376ca0_vtbl) == 256, "");
     uint32_t f0x54_32;
 struct class_146376ca0 { union { struct class_146376ca0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146376ca0 
 #ifdef __cplusplus
-int8_t vf11(struct s_145570210_1 *a2, uint64_t a3, void *a4); void vf2(uint64_t a2, struct s_141e45ca0_2 *a3);
+int8_t vf11(struct s_145570210_1 *a2, uint64_t a3, void *a4); uint64_t vf2(uint64_t a2, struct s_141e45ca0_2 *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146376ca0) == 88, "");

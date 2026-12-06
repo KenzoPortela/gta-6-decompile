@@ -19,7 +19,7 @@ int32_t class_1463ecce0__vf0(void)
 
 struct class_1463ecd40 *class_1463ecd40::ctor(uint32_t a2)
 {
-    this->vt = ((struct class_1463ecd40_vtbl *)((void *)&g_1463ecd40));
+    this->vt = (void *)&g_1463ecd40;
     this->f0x10_32 = a2;
     this->f0x8_8 = 1;
     return this;

@@ -14,7 +14,7 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144e71130.h"
 
-void class_1463d6040::vf2()
+uint64_t class_1463d6040::vf2()
 {
     void *v1;
     uint64_t v2, v3, v4, v5;
@@ -45,14 +45,15 @@ void class_1463d6040::vf2()
             } while (v2 < this->f0xac_16);
         }
     }
-    if ((uint8_t)sub_1409c7420(*(uint32_u *)(this->f0x10_64 + 156), 0x2000c) != 0) {
-        return;
+    v5 = sub_1409c7420(*(uint32_u *)(this->f0x10_64 + 156), 0x2000c);
+    if ((uint8_t)v5 != 0) {
+        return v5;
     }
     v5 = sub_144e6ea40(*(uint32_u *)(this->f0x10_64 + 156));
     if (v5 == 0) {
-        return;
+        return v5;
     }
-    v6 = (struct s_140066b50_0 *)sub_144e6e9f0(((void *)(v5)));
+    v6 = (struct s_140066b50_0 *)sub_144e6e9f0(v5);
     v7 = (uint8_t)sub_140066b50(v6, 0xaae03544);
     local_2a = v7;
     sub_1404dccd0(v6, &local_28, 0x1e9d0df4);
@@ -67,12 +68,12 @@ void class_1463d6040::vf2()
             sub_140264ac0(v6, 0xaae03544, &local_2a, v9);
             local_29 = (uint8_t)sub_140066b50(v6, 0x624cc3e3);
             sub_140264ac0(v6, 0x624cc3e3, &local_29, v9);
-            sub_1404b52b0(v6, 0x1e9d0df4, &local_28, v9);
-            return;
+            v5 = sub_1404b52b0(v6, 0x1e9d0df4, &local_28, v9);
+            return v5;
         }
     }
     sub_1402191e0(v6, 0xaae03544);
     sub_1402191e0(v6, 0x624cc3e3);
-    sub_140d7dd50(v6, 0x1e9d0df4);
-    return;
+    v5 = sub_140d7dd50(v6, 0x1e9d0df4);
+    return v5;
 }

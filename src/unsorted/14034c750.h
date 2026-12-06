@@ -27,8 +27,8 @@ extern uint64_t g_149845630;
 extern uint64_t g_149845638;
 extern uint64_t g_149845640;
 
-void sub_14034c750(void);
-void sub_14034c770(uint8_t a1);
+uint64_t sub_14034c750(void);
+uint64_t sub_14034c770(uint8_t a1);
 void sub_14034c7a0(uint8_t a1, uint8_t a2);
 void sub_14034c800(uint8_t a1, uint8_t a2);
 void sub_14034c890(void);

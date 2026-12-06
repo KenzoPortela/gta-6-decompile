@@ -169,7 +169,10 @@ int32_t sub_142e43010(struct s_142e43010_0 *a1, struct s_142e43010_1 *a2)
     v6 = *(ptr_u *)&g_14abbe8c8;
     v7 = v4 & 0x1ffff;
     v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-    if ((~v8 & v6->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v4 & 0xfffe0000)) {
+    if ((~v8 & v6->f0x30_32) != 0) {
+        return (uint64_t)v5;
+    }
+    if ((v8 & 0x7fe0000) != (v4 & 0xfffe0000)) {
         return (uint64_t)v5;
     }
     v9 = (void *)v6->f0x0_64;

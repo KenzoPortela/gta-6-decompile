@@ -14,7 +14,7 @@ struct class_14662d130 { union { struct class_14662d130_vtbl *vt; uint64_t f0x0_
 __regs_t vf2(); int8_t vf24(); struct class_14662d130 * ctor(uint64_t a2); struct class_14662d130 * deleting_dtor(uint32_t a2); uint128_t vf1(); uint64_t vf15(int32_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14662d130) == 1040, "");
+_Static_assert(sizeof(struct class_14662d130) == 1640, "");
 #define s_144541a40_32 class_146628a10
 
 struct class_14662d130;
@@ -23,9 +23,9 @@ extern const uint8_t g_14662d130[];
 extern uint64_t g_149e497f8;
 
 uint64_t class_146630210__vf1(uint64_t a1, uint64_t a2);
-void sub_144541b00(void);
+uint64_t sub_144541b00(void);
 uint64_t sub_144541b10(void);
-void class_146630210__vf5(uint64_t a1, uint8_t a2);
+uint64_t class_146630210__vf5(uint64_t a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

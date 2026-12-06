@@ -15,7 +15,7 @@ uint64_t sub_140689220(uint32_t a1);
 uint64_t sub_140689230(uint32_t a1);
 void sub_140689250(void *a1, uint32_t a2);
 void sub_140689280(void *a1, void *a2);
-void sub_140689300(void *a1, uint64_t a2);
+void sub_140689300(void *a1);
 
 #ifdef __cplusplus
 }

@@ -18,9 +18,8 @@ void sub_1427f9f70(void)
     v2 = *(ptr_u *)&g_1478b0080;
     do {
         if (v2 != NULL) {
-            v3 = v2->f0x20_64;
+            v3 = atomic_cas64((uint64_t)&v2->f0x20_64, (uint64_t)&g_1478b0080, 0);
             v4 = v3 == (uint64_t)&g_1478b0080;
-            v2->f0x20_64 = v4 ? 0 : v3;
             if ((v4 ? (uint64_t)&g_1478b0080 : v3) != (uint64_t)&g_1478b0080) continue;
             v5 = *(ptr_u *)&g_1478b0098;
             for (; v5 != NULL; v5 = v5->f0x0_64) {
@@ -57,9 +56,8 @@ void sub_1427fa010(void)
     v2 = *(ptr_u *)&g_1478b00a0;
     do {
         if (v2 != NULL) {
-            v3 = v2->f0x20_64;
+            v3 = atomic_cas64((uint64_t)&v2->f0x20_64, (uint64_t)&g_1478b00a0, 0);
             v4 = v3 == (uint64_t)&g_1478b00a0;
-            v2->f0x20_64 = v4 ? 0 : v3;
             if ((v4 ? (uint64_t)&g_1478b00a0 : v3) != (uint64_t)&g_1478b00a0) continue;
             v5 = *(ptr_u *)&g_1478b00b8;
             for (; v5 != NULL; v5 = v5->f0x0_64) {

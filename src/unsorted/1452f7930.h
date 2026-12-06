@@ -64,8 +64,8 @@ extern uint8_t g_149e504f8[];
 extern uint32_t g_149e504fc;
 
 void sub_1452f7930(struct s_1452f7930_0 *a1);
-uint128_t sub_1452f7d10(void *a1);
-uint128_t sub_1452f7d60(struct s_1452f7d60_0 *a1);
+void sub_1452f7d10(void *a1);
+void sub_1452f7d60(struct s_1452f7d60_0 *a1);
 void sub_1452f7d80(struct s_1452f7d80_0 *a1);
 int32_t sub_1452f8650(uint64_t a1);
 

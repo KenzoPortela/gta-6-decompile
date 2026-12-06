@@ -3,7 +3,7 @@
 #include "unsorted/1400c3f00.h"
 #include "unsorted/14000c2b0.h"
 
-void sub_1400c3f00(struct s_1400c3f00_0 *a1)
+uint64_t sub_1400c3f00(struct s_1400c3f00_0 *a1)
 {
-    return;
+    return a1->f0x38_64;
 }

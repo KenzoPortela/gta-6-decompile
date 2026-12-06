@@ -28,7 +28,7 @@ int8_t sub_140c181f0(struct s_140c181f0_0 *a1, void *a2)
                 return 1;
             }
         }
-        return sub_144ebbed0(a1);
+        return sub_144ebbed0(a1, 1);
     }
     return 0;
 }

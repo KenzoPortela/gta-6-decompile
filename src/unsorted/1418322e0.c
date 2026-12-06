@@ -5,13 +5,13 @@
 #include "unsorted/141832460.h"
 #include "unsorted/144dc06e0.h"
 
-uint64_t sub_1418322e0(struct s_1418322e0_0 *a1, void *a2, float a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7)
+void sub_1418322e0(struct s_1418322e0_0 *a1, void *a2, float a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7)
 {
-    uint128_t v1, v5, v6, v7, v10, v12, v13, v14, v15;
+    uint128_t v1, v5, v6, v7, v9, v11, v13, v14, v15, v16;
     void *v2, *v3;
     uint64_t v4;
-    float v8, v9, v11;
-    uint32_t v16;
+    float v8, v10, v12;
+    uint32_t v17;
     uint128_t local_a8;
     uint128_t local_98;
     uint128_t local_88;
@@ -26,15 +26,17 @@ uint64_t sub_1418322e0(struct s_1418322e0_0 *a1, void *a2, float a3, void *a4, u
     v6 = v_fsub32x4(v5, v1);
     v7 = atan2f(as_f32((uint32_t)v1) - as_f32((uint32_t)v5), v_shuffle32x4(v6, v6, 1, 1, 3, 3));
     v8 = as_f32((uint32_t)v7) + a3;
-    v9 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v8), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
-    v10 = fmodf(v9 + v8, 6.2831855f);
-    v11 = as_f32((uint32_t)v10) - v9;
-    v12 = v_select32x4(insert128(v10, (uint32_t)-(int32_t)(v11 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v10, as_u32(v11), 0, 32));
-    v13 = v_select32x4(insert128(v7, (uint32_t)-(int32_t)(v8 <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= 3.1415927f + v8), insert128(v7, as_u32(v8), 0, 32), v12), v12);
-    v14 = cosf(v13);
-    v15 = as_u128(sinf(v13)) ^ u128(0x8000000080000000, 0x8000000080000000);
-    *(uint128_t *)a4 = v_shuffle32x4(v_shuffle32x4(v15, v14, 0, 4, -1, -1), v15, 0, 1, -1, 4);
-    v16 = a1->f0x9c_32;
+    v9 = insert128(v7, as_u32(v8), 0, 32);
+    v10 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v8), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
+    v11 = fmodf(v10 + v8, 6.2831855f);
+    v12 = as_f32((uint32_t)v11) - v10;
+    v13 = v_select32x4(insert128(v11, (uint32_t)-(int32_t)(v12 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v11, as_u32(v12), 0, 32));
+    v14 = v_select32x4(insert128(v7, (uint32_t)-(int32_t)(v8 <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= 3.1415927f + v8), v9, v13), v13);
+    v15 = cosf(v14);
+    v16 = as_u128(sinf(v14)) ^ u128(0x8000000080000000, 0x8000000080000000);
+    *(uint128_t *)a4 = v_shuffle32x4(v_shuffle32x4(v16, v15, 0, 4, -1, -1), v16, 0, 1, -1, 4);
+    v17 = a1->f0x9c_32;
     local_a8 = *(uint128_t *)((void *)a1 + 80);
-    return sub_141832460(&local_a8, v16, v2, v3, v4);
+    sub_141832460(&local_a8, v17, v2, v3, v4);
+    return;
 }

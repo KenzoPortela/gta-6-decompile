@@ -3,9 +3,9 @@
 #include "unsorted/140981a70.h"
 #include "unsorted/1403b4de0.h"
 
-uint128_t sub_140981a70(struct s_140981a70_0 *a1)
+void sub_140981a70(struct s_140981a70_0 *a1)
 {
-    uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15;
+    uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14;
 
     v1 = a1->f0x80_32;
     v2 = v_shuffle32x4(v1, v1, 0, 0, 0, 0);
@@ -24,7 +24,6 @@ uint128_t sub_140981a70(struct s_140981a70_0 *a1)
     *(uint128_t *)((void *)a1 + 512) = v_select32x4(v_fcmp_oeq32x4(v11, 0), u128(0xccbebc20ccbebc20, 0xccbebc20ccbebc20), v_fmuladd32x4(v_fmuladd32x4(v11, v12, u128(0xbf800000bf800000, 0xbf800000bf800000)), v12, v_fneg32x4(v12)));
     v13 = v_fmuladd32x4(v6, *(uint128_u *)((void *)a1 + 432), v_fmuladd32x4(v4, *(uint128_u *)((void *)a1 + 416), v_fmul32x4(v2, *(uint128_u *)((void *)a1 + 400))));
     v14 = rcpps(v13);
-    v15 = v_select32x4(v_fcmp_oeq32x4(v13, 0), u128(0xccbebc20ccbebc20, 0xccbebc20ccbebc20), v_fmuladd32x4(v_fmuladd32x4(v13, v14, u128(0xbf800000bf800000, 0xbf800000bf800000)), v14, v_fneg32x4(v14)));
-    *(uint128_t *)((void *)a1 + 528) = v15;
-    return v15;
+    *(uint128_t *)((void *)a1 + 528) = v_select32x4(v_fcmp_oeq32x4(v13, 0), u128(0xccbebc20ccbebc20, 0xccbebc20ccbebc20), v_fmuladd32x4(v_fmuladd32x4(v13, v14, u128(0xbf800000bf800000, 0xbf800000bf800000)), v14, v_fneg32x4(v14)));
+    return;
 }

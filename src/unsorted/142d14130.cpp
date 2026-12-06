@@ -6,6 +6,6 @@
 
 void class_146302420::vf3(struct class_1465468e0 *a2)
 {
-    sub_1416511d0(((struct class_146393b60 *)(a2)), this->f0x8_32);
+    sub_1416511d0(a2, this->f0x8_32);
     ((struct class_1465468e0 *)(a2))->vf3(this->f0xc_32); return;
 }

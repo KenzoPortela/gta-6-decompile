@@ -7,9 +7,9 @@
 #include "unsorted/144eda0b0.h"
 #include "unsorted/144f857b0.h"
 
-void sub_140675ad0(void)
+int8_t sub_140675ad0(void)
 {
-    sub_140675ae0(); return;
+    return sub_140675ae0();
 }
 
 int8_t sub_140675ae0(void)
@@ -20,11 +20,11 @@ int8_t sub_140675ae0(void)
     struct s_140675ae0_33 *v4, *v5;
 
     v1 = *(ptr_u *)&g_14ab56e38;
-    if (__builtin_expect(!!(v1 == NULL), 0)) {
+    if (v1 == NULL) {
         v2 = 0;
     } else {
         v3 = sub_144f862e0();
-        if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
+        if ((uint8_t)v3 != 0) {
             v2 = 1;
         } else {
             v4 = (struct s_140675ae0_33 *)sub_144eda700(v1->f0x9c_32);

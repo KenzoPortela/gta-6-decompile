@@ -11,7 +11,7 @@ int32_t sub_140e9ca40(void *a1, struct s_140e9ca40_1 *a2)
     void *v7;
     uint128_t local_58;
 
-    if (__builtin_expect(!!(a2->f0x4_32 == 0), 1)) {
+    if (a2->f0x4_32 == 0) {
         v1 = (rsi & 0xffffffffffffff00) | 1;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
@@ -25,8 +25,8 @@ int32_t sub_140e9ca40(void *a1, struct s_140e9ca40_1 *a2)
         if (v7 == NULL) goto continue_b6;
         v3 = (v3 & 0xffffffffffffff00) | ((uint8_t)v3 | *(uint8_t *)v6);
         local_58 = *(uint128_t *)a1;
-        if ((uint8_t)VCALL(v7, 22)(v7, &local_58)   == 0) goto continue_b6;
-        if (__builtin_expect(!!(*(uint8_t *)v6 != 1), 1)) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 22))(v7, &local_58)   == 0) goto continue_b6;
+        if (*(uint8_t *)v6 != 1) {
             v1 = 0;
             return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
         }

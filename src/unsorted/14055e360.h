@@ -19,7 +19,7 @@ struct s_14055e360_0;
 
 extern uint64_t g_14929c490;
 
-void sub_14055e360(struct s_14055e360_0 *a1, void *a2);
+uint64_t sub_14055e360(struct s_14055e360_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

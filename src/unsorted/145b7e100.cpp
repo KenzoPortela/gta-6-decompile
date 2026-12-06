@@ -17,7 +17,7 @@ struct class_1463ea0e0 *class_1463ea0e0::ctor()
 {
     uint64_t v1, v2;
 
-    this->vt = ((struct class_1463ea0e0_vtbl *)((void *)&g_1463ea0e0));
+    this->vt = (void *)&g_1463ea0e0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

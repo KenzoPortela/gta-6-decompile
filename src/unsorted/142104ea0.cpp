@@ -16,7 +16,7 @@ int8_t class_146642420::vf4()
     float v5;
     uint8_t v7;
 
-    v1 = ((uint64_t)(sub_14520d610()));
+    v1 = sub_14520d610();
     v2 = (struct s_142104ea0_32 *)sub_145073c10();
     if (v1 == 0) {
         return 0;

@@ -10,15 +10,15 @@
 #include "unsorted/144fb0750.h"
 #include "unsorted/1457988c0.h"
 
-void sub_1422ccbb0(void)
+struct class_14619cf10 *sub_1422ccbb0(void)
 {
     struct class_14619cf10 *v1;
 
-    v1 = (struct class_14619cf10 *)sub_144d9c160(424);
+    v1 = (struct class_14619cf10 *)sub_144d9c160(424, 8);
     if (v1 != NULL) {
         ((struct class_14619cf10 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_1422ccbe0(uint64_t a1, struct class_14619cf10 *a2)
@@ -32,7 +32,7 @@ void sub_1422ccbe0(uint64_t a1, struct class_14619cf10 *a2)
 void sub_1422ccbf0(uint64_t a1, struct s_1422ccbf0_1 *a2)
 {
     a2->f0x158_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(((void *)(a2->f0x168_64)));
+    sub_144fb0750(a2->f0x168_64);
     ((struct class_14630f060 *)((struct class_14630f060 *)a2))->dtor(); return;
 }
 
@@ -48,19 +48,22 @@ uint64_t sub_1422ccc40(uint64_t a1, uint32_t a2)
 
 struct class_14619cf10 *class_14619cf10::ctor()
 {
-    ((struct class_14630f060 *)((struct class_14630f060 *)this))->ctor();
-    this->vt = ((struct class_14619cf10_vtbl *)((void *)&g_14619cf10));
-    this->f0x8_64 = (uint64_t)&g_14619d0f8;
-    this->f0x10_64 = (uint64_t)&g_14619d108;
-    this->f0x18_64 = (uint64_t)&g_14619d118;
-    this->f0x20_64 = (uint64_t)&g_14619d128;
-    this->f0x28_64 = (uint64_t)&g_14619d138;
-    *(uint128_u *)(((char *)((void *)this)) + 352) = 0;
-    this->f0x158_64 = (uint64_t)&g_146317120;
-    this->f0x170_32 = 0;
-    this->f0x174_8 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 376) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 385) = v256(0, 0, 0, 0);
-    this->f0x148_32 = this->f0x148_32 | 8;
-    return this;
+    struct class_14619cf10 *self = this;
+    uint32_t v1;
+
+    ((struct class_14630f060 *)((struct class_14630f060 *)self))->ctor();
+    self->vt = (void *)&g_14619cf10;
+    self->f0x8_64 = (uint64_t)&g_14619d0f8;
+    self->f0x10_64 = (uint64_t)&g_14619d108;
+    self->f0x18_64 = (uint64_t)&g_14619d118;
+    self->f0x20_64 = (uint64_t)&g_14619d128;
+    self->f0x28_64 = (uint64_t)&g_14619d138;
+    *(uint128_u *)((void *)self + 352) = 0;
+    self->f0x158_64 = (uint64_t)&g_146317120;
+    self->f0x170_32 = 0;
+    self->f0x174_8 = 0;
+    *(v256_u *)((void *)self + 376) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)self + 385) = v256(0, 0, 0, 0);
+    v1 = atomic_or32((uint64_t)&self->f0x148_32, 8);
+    return self;
 }

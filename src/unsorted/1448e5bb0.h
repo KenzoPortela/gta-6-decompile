@@ -30,7 +30,7 @@ void sub_1448e5d10(void *a1, struct s_1448e5d10_1 *a2, uint32_t a3, uint32_t a4)
 void sub_1448e5fe0(void *a1, struct s_1448e5fe0_1 *a2, uint32_t a3, uint32_t a4);
 int32_t sub_1448e6050(struct s_1448e6050_0 *a1, void *a2);
 void sub_1448e60f0(void *a1, void *a2, void *a3, void *a4, uint64_t a5);
-uint128_t sub_1448e61b0(void *a1, void *a2, void *a3, void *a4);
+void sub_1448e61b0(void *a1, void *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

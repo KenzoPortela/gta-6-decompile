@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14415ce70.h"
 
-uint128_t sub_14415ce70(void *a1)
+void sub_14415ce70(void *a1)
 {
     *(v256_t *)(a1 + 480) = v256(0, 0, 0, 0);
     *(v256_t *)(a1 + 448) = v256(0, 0, 0, 0);
@@ -56,5 +56,5 @@ uint128_t sub_14415ce70(void *a1)
     *(uint64_u *)(a1 + 248) = 0xff7fffffff7fffff;
     *(uint64_u *)(a1 + 368) = 0xff7fffffff7fffff;
     *(uint64_u *)(a1 + 376) = 0xff7fffffff7fffff;
-    return 0;
+    return;
 }

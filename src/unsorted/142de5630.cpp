@@ -14,18 +14,18 @@ struct class_14637c770 *class_14637c770::ctor_2(struct s_1400016d0_33 *a2, void 
     ((struct class_14637d140 *)((struct class_14637d140 *)self))->ctor();
     ((struct class_14637ff80 *)((struct class_14637ff80 *)&self->f0x70_64))->ctor();
     self->f0xb0_32 = 0;
-    *(uint128_t *)(((char *)((void *)self)) + 160) = 0;
+    *(uint128_t *)((void *)self + 160) = 0;
     self->f0x70_64 = (uint64_t)&g_146383270;
-    *(v256_u *)(((char *)((void *)self)) + 192) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)self + 192) = v256(0, 0, 0, 0);
     self->f0xe8_16 = 256;
-    *(v256_u *)(((char *)((void *)self)) + 240) = v256(0, 0, 0, 0);
-    self->vt = ((struct class_14637c770_vtbl *)((void *)&g_14637c770));
+    *(v256_u *)((void *)self + 240) = v256(0, 0, 0, 0);
+    self->vt = (void *)&g_14637c770;
     self->f0xe0_64 = (uint64_t)&g_14637c9d0;
     self->f0x110_64 = 0;
     self->f0x120_64 = 2;
-    *(uint128_t *)(((char *)((void *)self)) + 400) = 0;
-    *(uint128_u *)(((char *)((void *)self)) + 410) = 0;
+    *(uint128_t *)((void *)self + 400) = 0;
+    *(uint128_u *)((void *)self + 410) = 0;
     sub_1413f9fc0(self);
-    sub_142ddd2d0(((struct class_14637ffa0 *)(((char *)((void *)self)) + 112)), a2, a3);
+    sub_142ddd2d0((void *)self + 112, a2, a3);
     return self;
 }

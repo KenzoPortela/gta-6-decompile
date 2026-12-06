@@ -21,21 +21,22 @@ int32_t sub_14172f600(struct s_14172f600_0 *a1)
 
 int32_t sub_14172f660(uint32_t a1, void *a2)
 {
-    uint64_t v1, v3;
-    void *v2;
+    uint64_t v1, v4;
+    void *v2, *v3;
 
     if (a1 == 0) {
         return (uint32_t)(((uint64_t)a2 - (uint64_t)a2) >> 3) * 0x38e38e39;
     }
     v1 = a1;
-    v2 = a2;
-    v3 = (v1 << 3) + (v1 << 6);
+    v2 = a2 + v1 * 72;
+    v3 = a2;
+    v4 = (v1 << 3) + (v1 << 6);
     do {
-        if (*(uint32_u *)(v2 + 52) <= 1) {
-            return (uint32_t)(((uint64_t)v2 - (uint64_t)a2) >> 3) * 0x38e38e39;
+        if (*(uint32_u *)(v3 + 52) <= 1) {
+            return (uint32_t)(((uint64_t)v3 - (uint64_t)a2) >> 3) * 0x38e38e39;
         }
-        v2 = v2 + 72;
-        v3 = v3 - 72;
-    } while (v3 != 0);
-    return (uint32_t)(((uint64_t)a2 + v1 * 72 - (uint64_t)a2) >> 3) * 0x38e38e39;
+        v3 = v3 + 72;
+        v4 = v4 - 72;
+    } while (v4 != 0);
+    return (uint32_t)(((uint64_t)v2 - (uint64_t)a2) >> 3) * 0x38e38e39;
 }

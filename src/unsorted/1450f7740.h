@@ -25,7 +25,7 @@ extern "C" {
 #define s_1450f7740_51 s_14003aff0_32
 #define s_1450f7740_52 s_1405e4a60_38
 #define s_1450f7740_54 s_1445b5d80_1
-#define s_1450f7740_55 s_1400bf940_32
+#define s_1450f7740_55 s_1400bf940_16
 
 struct s_1450f7740_0 {
     uint64_t f0x0_64;

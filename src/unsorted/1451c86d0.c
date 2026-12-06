@@ -17,11 +17,14 @@ void sub_1451c86d0(struct s_1451c86d0_0 *a1, void *a2)
         v2 = *(ptr_u *)&g_14a943c70;
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-        if ((v1 ^ v4) <= 0x1ffff && (v5 = v2->f0x30_32, (v4 & v5) == v5)) {
-            v6 = (void *)v2->f0x0_64;
-            if (v6 != NULL) {
-                *(uint128_t *)a2 = *(uint128_t *)(v6 + v3 * v2->f0x8_32 + 16);
-                return;
+        if ((v1 ^ v4) <= 0x1ffff) {
+            v5 = v2->f0x30_32;
+            if ((v4 & v5) == v5) {
+                v6 = (void *)v2->f0x0_64;
+                if (v6 != NULL) {
+                    *(uint128_t *)a2 = *(uint128_t *)(v6 + v3 * v2->f0x8_32 + 16);
+                    return;
+                }
             }
         }
     }

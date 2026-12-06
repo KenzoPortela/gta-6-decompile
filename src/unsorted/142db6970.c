@@ -9,7 +9,7 @@
 #include "unsorted/142db7730.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_142db6970(uint64_t a1, void *a2, uint64_t a3, uint64_t a4, uint32_t a5, uint32_t a6)
+uint64_t sub_142db6970(uint64_t a1, void *a2, uint64_t a3, uint64_t a4, uint32_t a5, uint32_t a6)
 {
     uint32_t v1, v2, v5;
     uint64_t v3;
@@ -56,6 +56,5 @@ void sub_142db6970(uint64_t a1, void *a2, uint64_t a3, uint64_t a4, uint32_t a5,
     *(ptr_u *)&local_60[8] = (void *)sub_142db7730;
     *(ptr_u *)&local_60[16] = (void *)sub_1403a85f0;
     *(ptr_u *)&local_60[24] = (void *)sub_140004380;
-    sub_1402e5b80(v5, local_60);
-    return;
+    return sub_1402e5b80(v5, local_60);
 }

@@ -10,12 +10,12 @@
 
 struct class_146568c90 *class_146568c90::deleting_dtor(uint32_t a2)
 {
-    void *v1;
+    struct class_14663bde0 *v1;
 
     this->dtor();
     if (a2 != 0) {
         v1 = *(ptr_u *)&g_14abcc310;
-        VCALL(v1, 12)(v1, this);
+        v1->vt->vf12__purecall(v1, this);
     }
     return this;
 }
@@ -24,7 +24,7 @@ void class_146568c90::dtor()
 {
     struct s_140048b50_0 *v1;
 
-    this->vt = ((struct class_146568c90_vtbl *)((void *)&g_146568c90));
+    this->vt = (void *)&g_146568c90;
     v1 = (struct s_140048b50_0 *)this->f0x10_64;
     if (v1 != NULL) {
         sub_140048b50(v1);

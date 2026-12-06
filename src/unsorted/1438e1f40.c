@@ -21,7 +21,7 @@ void sub_1438e1f40(void *a1, struct s_1438e1f40_1 *a2)
     } else {
         v2 = 0;
         for (;;) {
-            if ((uint16_t)VCALL(a2, 129)(a2, (uint32_t)v2)   != 0xffff) break;
+            if (((uint16_t (*)(FD_ANYARGS))VCALL(a2, 129))(a2, (uint32_t)v2)   != 0xffff) break;
             v3 = (uint32_t)v2 + 1;
             if (v1 == (uint16_t)v3) {
                 v4 = 0;

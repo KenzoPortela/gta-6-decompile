@@ -31,9 +31,11 @@ int32_t vf6(struct s_143732270_1 *a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1464eef90) == 24, "");
 
+struct class_1464eef90;
+
 extern const uint8_t g_1464eef90[];
 
-void sub_143732210(void);
+struct class_1464eef90 *sub_143732210(void);
 
 #ifdef __cplusplus
 }

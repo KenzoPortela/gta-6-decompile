@@ -13,7 +13,6 @@ extern "C" {
 struct class_146495c20;
 struct s_1400016d0_33;
 
-void class_146495c20__vf63(struct class_146495c20 *self, struct s_1436ba510_1 *a2);
 
 #ifdef __cplusplus
 }

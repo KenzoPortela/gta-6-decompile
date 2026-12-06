@@ -6,7 +6,7 @@
 #include "unsorted/140299220.h"
 #include "unsorted/1403d2990.h"
 
-void sub_144787660(struct s_1403d2990_1 *a1, struct s_1403d2990_0 *a2)
+uint64_t sub_144787660(struct s_1403d2990_1 *a1, struct s_1403d2990_0 *a2)
 {
-    sub_1403d2990(a2, a1); return;
+    return sub_1403d2990(a2, a1);
 }

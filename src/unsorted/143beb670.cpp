@@ -3,7 +3,7 @@
 #include "unsorted/143beb670.h"
 #include "unsorted/142bea8f0.h"
 
-void class_14633eef0::vf3(struct s_143beb670_1 *a2)
+int32_t class_14633eef0::vf3(struct s_143beb670_1 *a2)
 {
     uint32_t v1;
 
@@ -11,5 +11,5 @@ void class_14633eef0::vf3(struct s_143beb670_1 *a2)
     if (v1 != 0) {
         *(uint16_u *)(a2->f0x8_64 + 136) = v1;
     }
-    return;
+    return v1;
 }

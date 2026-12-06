@@ -38,7 +38,7 @@ void sub_143313de0(struct s_143313de0_0 *a1, struct s_143313de0_1 *a2)
         a1->f0x28_32 = v3 + (v3 == 0);
         return;
     }
-    if ((uint8_t)VCALL(a1, 5)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1)   == 0) {
         return;
     }
     v4 = sub_1450c9710(a1->f0x8_8);

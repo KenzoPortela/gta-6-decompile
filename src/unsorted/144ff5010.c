@@ -11,9 +11,10 @@
 void sub_144ff5010(struct s_144ff5010_0 *a1, uint128_t a2, uint8_t a3, void *a4)
 {
     uint8_t v1, v4, v7, v10;
-    uint64_t v2, v3, v6, v9;
+    uint64_t v2, v3, v6, v9, v11, v12;
     uint32_t v5, v8;
-    uint8_t local_a8[9];
+    uint32_t local_a8;
+    uint8_t local_a0;
     uint8_t local_98[41];
     uint8_t local_68[12];
     uint8_t local_5c[4];
@@ -40,8 +41,8 @@ void sub_144ff5010(struct s_144ff5010_0 *a1, uint128_t a2, uint8_t a3, void *a4)
     *(uint8_t *)&local_98[8] = 7;
     *(uint32_u *)local_98 = a2;
     *(uint8_t *)&local_98[24] = 2;
-    *(uint32_u *)local_a8 = a2;
-    *(uint8_t *)&local_a8[8] = 7;
+    local_a8 = a2;
+    local_a0 = 7;
     *(uint64_u *)&local_98[16] = a3;
     *(uint8_t *)&local_98[40] = 8;
     *(ptr_u *)&local_98[32] = a4;
@@ -52,7 +53,7 @@ void sub_144ff5010(struct s_144ff5010_0 *a1, uint128_t a2, uint8_t a3, void *a4)
             if ((*(uint8_t *)((void *)a1 + (v6 << 2) + 444) & 4) == 0) goto continue_b9;
             v7 = *(uint8_t *)((void *)a1 + v6 + 408);
             if (v7 == 255 || v7 == 0) {
-                sub_144e74b90(*(uint64_u *)((void *)a1 + (v6 << 3) + 160), (__clobbered_rdx & 0xffffffffffffff00) | 2, 0, local_a8);
+                sub_144e74b90(*(uint64_u *)((void *)a1 + (v6 << 3) + 160), (__clobbered_rdx & 0xffffffffffffff00) | 2, 0);
             }
         continue_b9:
             v6 = v6 + 1;
@@ -64,7 +65,7 @@ void sub_144ff5010(struct s_144ff5010_0 *a1, uint128_t a2, uint8_t a3, void *a4)
                 if ((*(uint8_t *)((void *)a1 + (v9 << 2) + 444) & 0x10) == 0) goto continue_b16;
                 v10 = *(uint8_t *)((void *)a1 + v9 + 408);
                 if (v10 == 0 || v10 == 255) {
-                    sub_144e74b90(*(uint64_u *)((void *)a1 + (v9 << 3) + 160), (__clobbered_rdx & 0xffffffffffffff00) | 4, 0, local_98);
+                    sub_144e74b90(*(uint64_u *)((void *)a1 + (v9 << 3) + 160), (__clobbered_rdx & 0xffffffffffffff00) | 4, 0);
                 }
             continue_b16:
                 v9 = v9 + 1;
@@ -75,7 +76,8 @@ void sub_144ff5010(struct s_144ff5010_0 *a1, uint128_t a2, uint8_t a3, void *a4)
     a1->f0x414_32 = 0;
     if (v4 != 0) {
         QueryPerformanceCounter(local_98);
-        *(uint64_u *)v3 = *(uint64_u *)v3 + (*(uint64_u *)local_98 - v2);
+        v11 = *(uint64_u *)local_98 - v2;
+        v12 = atomic_add64(v3, v11);
     }
     return;
 }

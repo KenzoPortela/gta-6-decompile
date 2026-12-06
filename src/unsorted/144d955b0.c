@@ -16,7 +16,7 @@ void sub_144d955b0(void *a1, struct s_144d955b0_1 *a2)
 {
     void *v1, *v3, *v4, *v7;
     uint16_t v2, v9;
-    uint64_t v5, v6, v8, v10, v12, v13;
+    uint64_t v5, v6, v8, v10, v12, v13, v14;
     struct s_1459bc3a0_0 *v11;
 
     v1 = (void *)sub_144fb5bf0(a1, 0xffffffff);
@@ -73,11 +73,12 @@ void sub_144d955b0(void *a1, struct s_144d955b0_1 *a2)
     if (v9 == 0) {
         sub_144fb0750(v1); return;
     }
-    v13 = 0;
+    v13 = (uint32_t)v9 << 3;
+    v14 = 0;
     do {
-        sub_144fb0750(*(uint64_u *)(v3 + v13));
-        v13 = v13 + 8;
-    } while ((uint32_t)v9 << 3 != v13);
+        sub_144fb0750(*(uint64_u *)(v3 + v14));
+        v14 = v14 + 8;
+    } while (v13 != v14);
     if (v3 != NULL) {
         sub_144d9c130(v3);
     }

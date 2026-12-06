@@ -7,7 +7,7 @@
 void sub_141eb9280(struct s_141eb9280_0 *a1)
 {
     struct s_14375f780_0 *v1, *v2, *v6;
-    uint64_t v3, v7;
+    uint64_t v3, v7, v8;
     void *v4;
     uint16_t v5;
 
@@ -37,9 +37,10 @@ void sub_141eb9280(struct s_141eb9280_0 *a1)
         v7 = (uint64_t)((uint32_t)v5 << 5) * 3;
         for (;;) {
             sub_14375f780(v6);
-            if (v7 == 96) break;
             v6 = (void *)v6 + 96;
-            v7 = v7 - 96;
+            v8 = v7 - 96;
+            if (v7 == 96) break;
+            v7 = v8;
         }
     }
     if (v1 != NULL) {

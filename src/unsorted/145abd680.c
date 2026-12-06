@@ -6,23 +6,23 @@
 uint64_t sub_145abd680(struct s_145abd680_0 *a1, uint32_t a2, uint32_t a3)
 {
     if (a2 == 2) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_145abd6d0)(a1, 3);
+        return sub_145abd6d0(a1, 3);
     }
     if (a2 == 4) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_145abd6d0)(a1, 2);
+        return sub_145abd6d0(a1, 2);
     }
     if (a2 == 5) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_145abd6d0)(a1, 4);
+        return sub_145abd6d0(a1, 4);
     }
     if (a2 == 6) {
         if (a3 == 3) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_145abd6d0)(a1, 2);
+            return sub_145abd6d0(a1, 2);
         }
         if ((int32_t)a1->f0x1d8_32 >= 2) {
             return   a2;
         }
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_145abd6d0)(a1, 1);
+    return sub_145abd6d0(a1, 1);
 }
 
 void sub_145abd6d0(struct s_145abd6d0_0 *a1, int32_t a2)

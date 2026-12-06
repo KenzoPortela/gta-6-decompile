@@ -3,13 +3,15 @@
 #include "unsorted/142968860.h"
 #include "unsorted/1401efca0.h"
 
-void sub_142968860(void *a1)
+uint64_t sub_142968860(void *a1)
 {
     struct s_142968860_32 *v1;
+    uint32_t v2;
 
     v1 = *(ptr_u *)a1;
-    if ((v1->f0xa4_32 & 0xfffe) != 0x7ffe) {
-        VCALL(v1, 52)(v1); return;
+    v2 = v1->f0xa4_32 & 0xfffe;
+    if (v2 != 0x7ffe) {
+        return VCALL(v1, 52)(v1);
     }
-    return;
+    return v2;
 }

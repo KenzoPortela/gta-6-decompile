@@ -5,7 +5,6 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_14467cb40_1 s_1400016d0_33
 #define s_14467cb40_34 s_1400016d0_33
-#define s_14467cb40_0 s_1401774e0_36
 #define s_14467cb40_33 s_14001cf20_0
 #define s_14467cb40_36 s_140003c30_33
 
@@ -15,6 +14,7 @@ struct s_14467cb40_35 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14467cb40_35) == 4224, "");
 #define s_14467cb40_32 class_14632f570
+#define s_14467cb40_0 class_1463ca1c0
 #define s_14467cb40_37 class_146628a10
 #define s_14467cb40_38 class_146628a10
 

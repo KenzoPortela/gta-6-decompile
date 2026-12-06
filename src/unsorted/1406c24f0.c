@@ -24,7 +24,7 @@ uint64_t sub_1406c2510(uint32_t a1, uint64_t a2)
     if (a1 != 0) {
         v1 = *(ptr_u *)&g_149e40a68;
         v2 = (struct s_1406c2510_33 *)sub_1400ff260(v1->f0x158_64, v1->f0x160_16, a1);
-        if (__builtin_expect(!!(v2 != NULL), 0)) {
+        if (v2 != NULL) {
             a2 = v2->f0x60_64;
             return a2;
         }

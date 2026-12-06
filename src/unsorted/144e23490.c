@@ -6,7 +6,7 @@
 #include "unsorted/144e23510.h"
 #include "unsorted/145573480.h"
 
-void sub_144e23490(struct s_144e23490_0 *a1, uint32_t a2, void *a3)
+uint64_t sub_144e23490(struct s_144e23490_0 *a1, uint32_t a2, void *a3)
 {
     void *v1;
     uint64_t v2, v3, v4;
@@ -21,7 +21,7 @@ void sub_144e23490(struct s_144e23490_0 *a1, uint32_t a2, void *a3)
     }
     v4 = *(uint64_u *)(v1 + 280);
     if (v4 != (uint64_t)class_146696f80__vf35) {
-        ((fn_t)v4)(a1, (uint32_t)v3, a3); return;
+        return ((fn_t)v4)(a1, (uint32_t)v3, a3);
     }
-    sub_144e23510((void *)a1 + 16, (uint32_t)v3, a3); return;
+    return sub_144e23510((void *)a1 + 16, (uint32_t)v3, a3);
 }

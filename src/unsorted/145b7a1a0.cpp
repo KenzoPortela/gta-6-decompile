@@ -22,10 +22,10 @@ uint64_t sub_145b7a1a0(void)
     uint64_t local_28;
     uint64_t local_20;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146a93e18));
+    v1 = *(ptr_u *)&g_146a93e18;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146a93e18)), ((uint64_t)(sub_14067edf0)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_141fee950)), ((uint64_t)(sub_145ed1840)), ((uint64_t)(sub_1457980f0)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146a93e18, sub_14067edf0);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_141fee950, sub_145ed1840, sub_1457980f0);
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_1419bea10());
         ((struct class_14659e650 *)(v1))->sub_1410424f0(1);
         local_20 = 0;

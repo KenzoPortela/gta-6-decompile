@@ -9,7 +9,7 @@
 struct class_1463ecb00 *class_1463ecb00::ctor(struct s_140051d40_34 *a2, struct s_140051d40_34 *a3)
 {
     this->f0x8_8 = 0;
-    this->vt = ((struct class_1463ecb00_vtbl *)((void *)&g_1463ecb00));
+    this->vt = (void *)&g_1463ecb00;
     if (a3 == NULL || a2 == NULL) {
         return this;
     }

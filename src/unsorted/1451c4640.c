@@ -53,7 +53,7 @@ void sub_1451c4640(void)
                     v9 = *(ptr_u *)v5;
                     v10 = *(uint64_u *)(v9 + 176);
                     if (v10 != (uint64_t)sub_144f6f700) {
-                        if ((uint8_t)((fn_t)v10)(v5)   == 0) goto continue_b9;
+                        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v10))(v5)   == 0) goto continue_b9;
                         v7 = *(ptr_u *)v6;
                         v11 = v7->f0x1e_16;
                         v9 = *(ptr_u *)v5;

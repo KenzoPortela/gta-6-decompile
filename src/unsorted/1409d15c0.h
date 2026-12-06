@@ -144,7 +144,6 @@ float sub_1409d1e60(struct s_1409d1e60_0 *a1, struct class_1466279e0 *a2);
 float sub_1409d1ed0(struct s_1409d1ed0_0 *a1, struct class_1466279e0 *a2);
 void sub_1409d1f80(struct s_1409d1f80_0 *a1, struct class_1466279e0 *a2);
 double sub_1409d2030(struct s_1409d2030_0 *a1);
-uint64_t sub_1409d2080(struct class_146627e80 *self);
 void *sub_1409d2090(uint16_t a1);
 void sub_1409d20b0(uint32_t a1, void *a2, void *a3);
 void sub_1409d2190(struct s_1409d2190_0 *a1, struct s_1409d2190_1 *a2);

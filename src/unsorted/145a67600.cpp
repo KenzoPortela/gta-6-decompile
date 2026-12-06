@@ -15,10 +15,10 @@ struct class_146719d90 *class_146719d90::ctor()
 {
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
-    this->vt = ((struct class_146719d90_vtbl *)((void *)&g_146719d90));
-    *(v256_u *)(((char *)((void *)this)) + 24) = v256(0, 0, 0, 0);
+    this->vt = (void *)&g_146719d90;
+    *(v256_u *)((void *)this + 24) = v256(0, 0, 0, 0);
     this->f0x38_32 = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 60) = 0x43480000;
-    *(uint64_u *)(((char *)((void *)this)) + 68) = 0;
+    *(uint64_u *)((void *)this + 60) = 0x43480000;
+    *(uint64_u *)((void *)this + 68) = 0;
     return this;
 }

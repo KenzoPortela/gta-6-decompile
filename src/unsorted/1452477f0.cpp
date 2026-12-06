@@ -6,27 +6,28 @@
 int8_t class_146516450::vf1()
 {
     int32_t v1;
-    uint64_t v2;
-    uint8_t v3;
-    uint16_t v4;
+    uint64_t v2, v3;
+    uint8_t v4;
+    uint16_t v5;
 
     v1 = this->f0x298_32;
     if (v1 == 0) {
         return 0;
     }
     if (v1 >= 1) {
-        v2 = 0;
-        v3 = v1;
+        v2 = (uint64_t)(uint32_t)v1 - 1;
+        v3 = 0;
+        v4 = v1;
         for (;;) {
-            v4 = *(uint16_u *)(((char *)((void *)this)) + (v2 << 2) + 152);
-            v3 = v4 != 0xffff;
-            if (v4 == 0xffff) {
-                return v3;
+            v5 = *(uint16_u *)((void *)this + (v3 << 2) + 152);
+            v4 = v5 != 0xffff;
+            if (v5 == 0xffff) {
+                return v4;
             }
-            if ((uint64_t)(uint32_t)v1 - 1 == v2) {
-                return v3;
+            if (v2 == v3) {
+                return v4;
             }
-            v2 = v2 + 1;
+            v3 = v3 + 1;
         }
     }
     return 1;

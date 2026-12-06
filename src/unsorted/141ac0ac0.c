@@ -1,12 +1,13 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141ac0ac0.h"
+#include "unsorted/14001cc30.h"
 #include "unsorted/14044e720.h"
 #include "unsorted/140d04d10.h"
 
 void sub_141ac0ac0(void *a1)
 {
-    struct class_146729ae0 *v1;
+    struct s_141ac0ac0_32 *v1;
     uint32_t v2;
     int32_t v3;
     void *v4;
@@ -31,7 +32,7 @@ void sub_141ac0ac0(void *a1)
                 if (v3 <= -1) {
                     sub_140d05660(v4, v1);
                 }
-                v1->vt->vf2(v1, 1); return;
+                VCALL(v1, 2)(v1, 1); return;
             }
             v1->f0x8_32 = (uint32_t)v3 | 0x800000;
         } else if (((uint32_t)v3 & 0x70000000) != 0x30000000) {

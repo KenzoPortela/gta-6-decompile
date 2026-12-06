@@ -47,7 +47,7 @@ struct s_14079f5f0_0;
 
 int32_t sub_14079f5f0(struct s_14079f5f0_0 *a1);
 void sub_14079f760(uint64_t a1, struct s_14079f760_1 *a2);
-int32_t sub_14079f780(struct s_14079f780_0 *a1);
+void sub_14079f780(struct s_14079f780_0 *a1);
 int32_t sub_14079f7c0(uint32_t a1);
 void sub_14079f800(struct s_14079f800_0 *a1);
 void sub_14079f860(void *a1, uint64_t a2);

@@ -9,17 +9,18 @@
 #include "unsorted/1452be290.h"
 #include "unsorted/145805860.h"
 
-void class_14634e060::vf18(struct s_1400016d0_33 *a2)
+uint64_t class_14634e060::vf18(struct s_1400016d0_33 *a2)
 {
     struct s_141a01190_32 *v1, *v4;
     struct s_141a01200_2 *v2;
     uint32_t v3;
+    uint64_t v5;
 
     v1 = (struct s_141a01190_32 *)this->f0x28_64;
     if (v1 == NULL) {
         v2 = NULL;
     } else {
-        v3 = (uint32_t)VCALL(v1, 1)(v1);
+        v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1);
         if (v3 == 1) {
             v4 = (struct s_141a01190_32 *)this->f0x28_64;
             v2 = NULL;
@@ -34,10 +35,11 @@ void class_14634e060::vf18(struct s_1400016d0_33 *a2)
     }
     v4 = NULL;
 L_b3:
-    if ((uint8_t)sub_141a01200(0, v4, v2) != 0) {
-        sub_145805860(a2); return;
+    v5 = sub_141a01200(0, v4, v2);
+    if ((uint8_t)v5 != 0) {
+        return sub_145805860(a2);
     }
-    return;
+    return v5;
 }
 
 int8_t sub_141a01200(struct s_141a01200_0 *a1, void *a2, struct s_141a01200_2 *a3)
@@ -56,10 +58,10 @@ int8_t sub_141a01200(struct s_141a01200_0 *a1, void *a2, struct s_141a01200_2 *a
     }
     if (a2 != NULL) {
         rax = (rax & 0xffffffffffffff00) | 1;
-        if (*(uint8_t *)(((char *)(a2)) + 181) != 0) {
+        if (*(uint8_t *)(a2 + 181) != 0) {
             return rax;
         }
-        if (*(uint8_t *)(((char *)(a2)) + 188) != 0) {
+        if (*(uint8_t *)(a2 + 188) != 0) {
             return rax;
         }
     }

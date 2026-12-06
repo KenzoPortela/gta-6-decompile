@@ -12,7 +12,7 @@ uint64_t class_14669a6e0::vf42(uint32_t a2)
     uint8_t v7;
     uint32_t v8;
 
-    v1 = sub_144e05fa0(((struct class_146699e40 *)(this->f0x8_64)));
+    v1 = sub_144e05fa0(this->f0x8_64);
     v2 = (void *)this->f0x10_64;
     v3 = VCALL(v2, 22)(v2);
     v4 = this->f0x8_64;
@@ -23,7 +23,7 @@ uint64_t class_14669a6e0::vf42(uint32_t a2)
         if (v7 != 1) {
             v8 = 0;
         } else {
-            v8 = (uint16_t)VCALL(v5, 126)(v5, v6, v7, 0);
+            v8 = ((uint16_t (*)(FD_ANYARGS))VCALL(v5, 126))(v5, v6, v7, 0);
         }
     } else {
         if (((uint8_t)v3 & (v4 != 0)) == 1 && v5 != NULL) {

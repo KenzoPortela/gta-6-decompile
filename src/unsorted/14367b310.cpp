@@ -8,15 +8,15 @@
 #include "unsorted/143654ba0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14367b310(void)
+struct class_146485740 *sub_14367b310(void)
 {
     struct class_146485740 *v1;
 
-    v1 = (struct class_146485740 *)sub_144d9c160(56);
+    v1 = (struct class_146485740 *)sub_144d9c160(56, 8);
     if (v1 != NULL) {
         ((struct class_146485740 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_14367b340(uint64_t a1, struct class_146485740 *a2)
@@ -30,8 +30,8 @@ void sub_14367b340(uint64_t a1, struct class_146485740 *a2)
 struct class_146485740 *class_146485740::ctor()
 {
     this->f0x18_64 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
-    this->vt = ((struct class_146485740_vtbl *)((void *)&g_146485740));
+    *(uint128_u *)((void *)this + 8) = 0;
+    this->vt = (void *)&g_146485740;
     ((struct class_146485720 *)((struct class_146485720 *)((uint64_t)this + 32)))->ctor();
     return this;
 }
@@ -40,14 +40,14 @@ struct class_146485740 *class_146485740::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 56);
     }
     return this;
 }
 
 struct class_14659e650 *class_146485740__vf4(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b76ca8));
+    return *(ptr_u *)&g_146b76ca8;
 }
 
 void class_146485740::vf5(struct s_1400763f0_34 *a2, void *a3)
@@ -63,24 +63,25 @@ void class_146485740::dtor()
 {
     void *v1;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
-    this->vt = ((struct class_146485740_vtbl *)((void *)&g_146485740));
+    this->vt = (void *)&g_146485740;
     ((struct class_146485720 *)((struct class_146485720 *)((uint64_t)this + 32)))->dtor();
-    this->vt = ((struct class_146485740_vtbl *)((void *)&g_146488c70));
+    this->vt = (void *)&g_146488c70;
     v1 = (void *)this->f0x18_64;
     v2 = this->f0x14_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 4;
+        v4 = 0;
         do {
-            sub_140164010(((void *)(*(uint64_u *)(((char *)(v1)) + v3))));
-            v3 = v3 + 16;
-        } while ((uint64_t)v2 << 4 != v3);
+            sub_140164010(*(uint64_u *)(v1 + v4));
+            v4 = v4 + 16;
+        } while (v3 != v4);
         v1 = (void *)this->f0x18_64;
     }
     this->f0x14_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     this->f0x10_32 = 0;
     this->f0x18_64 = 0;

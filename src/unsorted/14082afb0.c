@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/14082afb0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/1400720b0.h"
 #include "unsorted/140180fe0.h"
@@ -30,7 +29,7 @@ void sub_14082afb0(struct s_14082afb0_0 *a1, uint32_t a2, uint32_t a3, uint64_t 
     struct s_14082afb0_34 *v4;
     struct s_14082afb0_36 *v6;
     struct s_14082afb0_33 *v8;
-    void *v11;
+    struct class_14663bde0 *v11;
     uint8_t local_168[16];
     uint8_t local_158[12];
     uint8_t local_148[296];
@@ -72,7 +71,7 @@ L_b2:
     v10 = *(uint64_u *)&local_148[256];
     if (v9 == 0) {
         v11 = *(ptr_u *)&g_14abcc310;
-        VCALL(v11, 12)(v11, v10);
+        v11->vt->vf12__purecall(v11, v10);
         return;
     }
     v12 = v9 < 9 ? (uint64_t)local_148 : v10;
@@ -87,16 +86,16 @@ L_b2:
             }
         }
         *(uint8_t *)v12 = *(uint8_t *)v12 & 0xe0;
+        v12 = v12 + 32;
         v15 = v13 + 1;
         if (v15 >= *(uint32_u *)&local_158[8]) {
             v10 = *(uint64_u *)&local_148[256];
             break;
         }
-        v12 = v12 + 32;
         v13 = v15;
     }
     v11 = *(ptr_u *)&g_14abcc310;
-    VCALL(v11, 12)(v11, v10);
+    v11->vt->vf12__purecall(v11, v10);
     return;
 }
 
@@ -149,9 +148,11 @@ void sub_14082b210(struct s_14082b210_0 *a1, uint32_t a2, struct s_14082b210_2 *
     uint64_t v1, v7, v16, v20, v21;
     struct s_14082b210_32 *v2, *v5;
     struct s_14082b210_33 *v3;
-    void *v4, *v6, *v10, *v11, *v12, *v13, *v14, *v22;
+    void *v4, *v6, *v12, *v13, *v14, *v22;
     struct s_14082b210_34 *v8;
     uint32_t v9, v18, v23;
+    struct class_14663bde0 *v10;
+    struct class_14663bde0 *v11;
     struct s_14082b210_35 *v15;
     struct s_14082b210_36 *v17;
     struct s_14082b210_38 *v19;
@@ -193,9 +194,9 @@ void sub_14082b210(struct s_14082b210_0 *a1, uint32_t a2, struct s_14082b210_2 *
                         v6 = (void *)v2->f0x8_64;
                     }
                     v10 = *(ptr_u *)&g_14abcc310;
-                    VCALL(v10, 12)(v10, v6);
+                    v10->vt->vf12__purecall(v10, v6);
                     v11 = *(ptr_u *)&g_14abcc310;
-                    VCALL(v11, 12)(v11, v2);
+                    v11->vt->vf12__purecall(v11, v2);
                 }
             }
             a3->f0xb0_64 = (uint64_t)v5;

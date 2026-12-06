@@ -9,7 +9,7 @@ extern "C" {
 #define s_14389e0a0_34 s_140038eb0_34
 #define s_14389e0a0_36 s_1434feaf0_33
 #define s_14389e0a0_37 s_1400fabc0_32
-#define s_14389e0a0_38 s_1400bdef0_34
+#define s_14389e0a0_38 s_1400bdef0_16
 #define s_14389e0a0_39 s_140003c30_33
 
 struct s_14389e0a0_35 {
@@ -35,7 +35,7 @@ _Static_assert(sizeof(struct s_14389e0a0_35) == 884, "");
 struct class_1461bf888;
 struct s_140001440_32;
 
-uint64_t sub_14389e0a0(struct s_14389e0a0_0 *a1, struct s_1402ca230_0 *a2);
+void sub_14389e0a0(struct s_14389e0a0_0 *a1, struct s_1402ca230_0 *a2);
 
 #ifdef __cplusplus
 }

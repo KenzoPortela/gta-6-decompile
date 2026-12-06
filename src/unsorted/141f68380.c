@@ -12,9 +12,8 @@ void sub_141f68380(uint32_t a1, uint32_t a2)
     int32_t v8;
     uint32_t local_14;
 
-    v1 = *(uint32_u *)&g_147447d00;
+    v1 = atomic_cas32((uint64_t)&g_147447d00, 0, 1);
     v2 = v1 == 0;
-    *(uint32_u *)&g_147447d00 = v2 ? 1 : v1;
     if ((uint32_t)(v2 ? 0 : (uint64_t)v1) == 1) {
         v3 = 8;
         for (;;) {
@@ -25,11 +24,10 @@ void sub_141f68380(uint32_t a1, uint32_t a2)
                 v4 = v4 + 1;
                 local_14 = v4;
             }
-            v5 = *(uint32_u *)&g_147447d00;
+            v5 = atomic_cas32((uint64_t)&g_147447d00, 0, 1);
             v6 = v5 == 0;
-            *(uint32_u *)&g_147447d00 = v6 ? 1 : v5;
-            if ((uint32_t)(v6 ? 0 : (uint64_t)v5) != 1) break;
             v3 = shl32(v3, (uint8_t)(v3 < 1024));
+            if ((uint32_t)(v6 ? 0 : (uint64_t)v5) != 1) break;
         }
     }
     if (*(uint32_u *)&g_147448d08 != 256) {

@@ -16,7 +16,7 @@ void class_146202ad0::vf2()
         v3 = (uint64_t)v1 * 224;
         do {
             sub_140136e90(v2);
-            v2 = ((struct s_140136120_0 *)(((char *)((void *)v2)) + 224));
+            v2 = (void *)v2 + 224;
             v3 = v3 - 224;
         } while (v3 != 0);
     }

@@ -5,12 +5,12 @@
 int8_t sub_140349160(struct s_140349160_0 *a1, struct s_140349160_1 *a2)
 {
     uint8_t v1;
-    uint8_t v2;
+    int8_t v2;
     uint16_t v3;
 
     v1 = 1;
     v2 = a1->f0x680_64;
-    if (__builtin_expect(!!((v2 & 4) == 0), 1)) {
+    if ((v2 & 4) == 0) {
         return v1;
     }
     v3 = a1->f0x688_16;

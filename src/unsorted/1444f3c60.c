@@ -16,10 +16,11 @@
 
 int8_t sub_1444f3c60(struct s_1444f3c60_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v2, v3, v5, v8, v9;
+    uint64_t v1, v2, v3, v5, v8, v10;
     struct s_1444f3c60_32 *v4;
     bool v6;
     struct s_1444f3c60_33 *v7;
+    uint8_t v9;
     uint32_t local_18c;
     uint8_t local_188[305];
     uint128_t local_48;
@@ -81,12 +82,13 @@ int8_t sub_1444f3c60(struct s_1444f3c60_0 *a1, uint32_t a2)
         local_18c = 0xffffffff;
         sub_143d67490(v7->f0x78_64, &local_18c, local_188);
         v8 = sub_144a05200(local_18c);
+        v9 = 1;
         if ((uint32_t)v8 == 4) {
-            return 1;
+            return v9;
         }
     } else {
-        v9 = sub_1450c9900(v7, (uint32_t)v5);
-        if ((uint8_t)v9 != 0) {
+        v10 = sub_1450c9900(v7, (uint32_t)v5);
+        if ((uint8_t)v10 != 0) {
             return 1;
         }
     }

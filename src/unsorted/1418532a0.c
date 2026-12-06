@@ -5,13 +5,13 @@
 #include "unsorted/1451cabb0.h"
 #include "unsorted/1457cbc00.h"
 
-void sub_1418532a0(void *a1)
+struct s_1457cbc00_0 *sub_1418532a0(void *a1)
 {
     struct s_1457cbc00_0 *v1;
 
     v1 = (struct s_1457cbc00_0 *)sub_1451cada0(*(uint32_u *)(*(uint64_u *)a1 + 156));
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_1457cbc00(v1); return;
+    return sub_1457cbc00(v1);
 }

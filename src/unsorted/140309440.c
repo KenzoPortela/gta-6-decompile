@@ -35,7 +35,7 @@ void *sub_140309440(struct class_14619acd0 *a1)
         if (v9 == 6) {
             return (void *)(v3 + 84);
         }
-        if ((uint8_t)VCALL(v5, 5)(v5)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 5))(v5)   == 0) {
             if (v9 != 0) {
                 return (void *)(v3 + 56);
             }

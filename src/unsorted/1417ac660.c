@@ -42,7 +42,7 @@ void sub_1417ac6d0(void *a1, struct s_1417ac6d0_1 *a2)
     VCALL(a1, 15)(a1, local_28);
     a2->f0x0_64 = *(uint64_u *)local_28;
     a2->f0x8_32 = *(uint32_u *)&local_28[8];
-    a2->f0x20_32 = (uint32_t)VCALL(a1, 34)(a1);
+    a2->f0x20_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 34))(a1);
     a2->f0x24_32 = 0;
     return;
 }

@@ -10,7 +10,7 @@
 #include "unsorted/145979a40.h"
 #include "unsorted/145eb1860.h"
 
-uint128_t sub_14451eae0(struct s_14451eae0_0 *a1)
+void sub_14451eae0(struct s_14451eae0_0 *a1)
 {
     struct s_145eb1860_0 *v1;
     struct s_14259ed20_0 *v2;
@@ -59,9 +59,9 @@ uint128_t sub_14451eae0(struct s_14451eae0_0 *a1)
         sub_14259ed20((void *)v2 + 32);
         sub_14259ed20((void *)v2 + 16);
         sub_14259ed20(v2);
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 72);
         a1->f0xf0_64 = 0;
     }
     a1->f0x90_64 = 0;
-    return sub_141620050((void *)a1 + 80);
+    sub_141620050((void *)a1 + 80); return;
 }

@@ -22,8 +22,8 @@ void sub_1456fa3e0(struct s_1456fa3e0_0 *a1)
     v3 = a1->f0x50_64;
     v4 = (struct s_14154d240_1 *)sub_144fc0550(v1);
     if (v4 != NULL) {
-        if ((uint8_t)sub_14154d220(a1, v4) != 0 && v2 == v3) {
-            sub_14154d240(a1, v4); return;
+        if ((uint8_t)sub_14154d220(a1, v4, 0)   != 0 && v2 == v3) {
+            sub_14154d240(a1, v4, 0); return;
         }
     }
     return;

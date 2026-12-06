@@ -4,7 +4,7 @@
 #include "unsorted/14043b7d0.h"
 #include "unsorted/141da8740.h"
 
-void sub_145b94c00(struct class_1465f48b0 *a1)
+int8_t sub_145b94c00(struct class_1465f48b0 *a1)
 {
-    sub_141da8740(a1); return;
+    return sub_141da8740(a1);
 }

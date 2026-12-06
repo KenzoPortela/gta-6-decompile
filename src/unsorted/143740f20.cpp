@@ -10,9 +10,9 @@ int8_t class_1465eede0::vf4(struct s_14004dc20_0 *a2)
 {
     struct s_143740f20_32 *v1;
     uint16_t v2;
-    struct s_143740f20_33 *v3, *v6;
+    struct s_143740f20_33 *v3;
     uint32_t v4, v5, v9, v11;
-    void *v7;
+    void *v6, *v7;
     struct s_143740f20_34 *v8;
     uint64_t v10;
 
@@ -40,9 +40,9 @@ int8_t class_1465eede0::vf4(struct s_14004dc20_0 *a2)
         }
         return 0;
     }
-    v6 = (struct s_143740f20_33 *)v3->f0x20_64;
-    v7 = (void *)this->f0x10_64;
-    v3 = v6;
+    v3 = (struct s_143740f20_33 *)v3->f0x20_64;
+    v6 = (void *)this->f0x10_64;
+    v7 = (void *)v3 + ((uint64_t)v5 << 3);
     v4 = 0;
     do {
         v8 = (struct s_143740f20_34 *)v3->f0x0_64;
@@ -50,7 +50,7 @@ int8_t class_1465eede0::vf4(struct s_14004dc20_0 *a2)
         v9 = *(uint32_u *)v8->f0x10_64;
         v10 = 1;
         do {
-            v11 = *(uint32_u *)(((char *)(v7)) + (v10 << 2) - 4);
+            v11 = *(uint32_u *)(v6 + (v10 << 2) - 4);
             v4 = (v11 == v9) + v4;
             if (v10 >= v2) break;
             v10 = v10 + 1;
@@ -59,8 +59,8 @@ int8_t class_1465eede0::vf4(struct s_14004dc20_0 *a2)
             return 0;
         }
     continue_b10:
-        v3 = ((struct s_143740f20_33 *)(((char *)((void *)v3)) + 8));
-    } while ((uint64_t)v3 != (uint64_t)v6 + ((uint64_t)v5 << 3));
+        v3 = (void *)v3 + 8;
+    } while (v3 != v7);
     if (v4 == v2) {
         return 1;
     }

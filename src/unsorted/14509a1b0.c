@@ -11,7 +11,7 @@
 #include "unsorted/144f27ff0.h"
 #include "unsorted/1452b9690.h"
 
-void sub_14509a1b0(struct class_14633bc60 *a1)
+int32_t sub_14509a1b0(struct class_14633bc60 *a1)
 {
     uint64_t rbx;
     void *v1, *v4, *v12;
@@ -74,8 +74,7 @@ L_b2:
     *(ptr_u *)&local_38[16] = (void *)sub_140004380;
     *(ptr_u *)&local_38[24] = (void *)sub_140004380;
     sub_144f280d0(v13, local_38);
-    sub_144e746e0(a1, 0);
-    return;
+    return sub_144e746e0(a1, 0);
 }
 
 void sub_14509a2c0(struct s_14509a2c0_0 *a1, uint8_t a2)

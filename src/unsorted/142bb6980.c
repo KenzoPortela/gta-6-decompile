@@ -102,8 +102,7 @@ void sub_142bb6af0(void)
 
     v1 = *(ptr_u *)&g_14800a028;
     if (v1 != NULL) {
-        v2 = v1->f0x8_32;
-        v1->f0x8_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
@@ -111,8 +110,7 @@ void sub_142bb6af0(void)
     }
     v3 = *(ptr_u *)&g_14800a030;
     if (v3 != NULL) {
-        v4 = v3->f0x8_32;
-        v3->f0x8_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1);
         }

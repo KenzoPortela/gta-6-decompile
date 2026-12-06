@@ -101,9 +101,8 @@ L_b7:
                         v34 = v30;
                     } else {
                         v36 = v34 + 1;
-                        v37 = a1->f0x78_32;
+                        v37 = atomic_cas32((uint64_t)&a1->f0x78_32, (uint32_t)v34, v36);
                         v38 = (uint32_t)v34 == v37;
-                        a1->f0x78_32 = v38 ? v36 : v37;
                         v34 = v38 ? v34 : (uint64_t)v37;
                         if (v38) {
                             v39 = (uint64_t)((uint32_t)v34 & v33) << 2;

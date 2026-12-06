@@ -6,8 +6,8 @@
 
 void class_1465f4440::vf3()
 {
-    if ((uint8_t)this->vt->vf13(this)   == 0) {
-        sub_144e8abe0(((struct s_140b96f50_2 *)(((char *)((void *)this)) + 360)));
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf13)(this)   == 0) {
+        sub_144e8abe0((void *)this + 360);
     }
     this->f0x1b0_64 = 0;
     this->f0x1b8_8 = 0;

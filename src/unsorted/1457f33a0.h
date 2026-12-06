@@ -19,7 +19,7 @@ struct s_140070be0_0;
 struct s_140003fc0_0;
 struct s_141c808c0_0;
 
-uint64_t sub_1457f34b0(struct s_1457f34b0_0 *a1);
+void sub_1457f34b0(struct s_1457f34b0_0 *a1);
 void sub_1457f34f0(struct s_1457f34f0_0 *a1);
 void sub_1457f3530(struct s_1457f3530_0 *a1);
 void sub_1457f35a0(struct s_1457f35a0_0 *a1);

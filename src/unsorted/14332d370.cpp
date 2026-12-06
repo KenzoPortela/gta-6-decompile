@@ -14,7 +14,7 @@ int32_t class_1463ed040__vf0(void)
 
 struct class_1463ed0a0 *class_1463ed0a0::ctor()
 {
-    this->vt = ((struct class_1463ed0a0_vtbl *)((void *)&g_1463ed0a0));
+    this->vt = (void *)&g_1463ed0a0;
     this->f0x8_8 = 1;
     return this;
 }
@@ -26,7 +26,7 @@ int32_t class_1463ed0a0__vf0(void)
 
 struct class_1463ed100 *class_1463ed100::ctor()
 {
-    this->vt = ((struct class_1463ed100_vtbl *)((void *)&g_1463ed100));
+    this->vt = (void *)&g_1463ed100;
     this->f0x8_8 = 1;
     return this;
 }

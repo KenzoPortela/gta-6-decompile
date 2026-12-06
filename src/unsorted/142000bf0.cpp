@@ -12,18 +12,18 @@ void class_1463d2340::vf20(struct s_142000bf0_1 *a2)
     uint32_t v1, v2;
     struct s_142000bf0_35 *v3;
 
-    if ((uint32_t)VCALL(a2, 1)(a2)   != 14) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2)   != 14) {
         return;
     }
     if (a2->f0x18_8 != 1) {
         return;
     }
     if (a2->f0x19_8 == 1) {
-        v1 = *(uint32_u *)(((char *)(sub_14036f160(((void *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 56) + 152)))))) + 156);
-        sub_14128acf0(((struct class_1462064c0 *)(sub_144e29d40(v1))), 1); return;
+        v1 = *(uint32_u *)(sub_14036f160(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 56) + 152)) + 156);
+        sub_14128acf0(sub_144e29d40(v1), 1); return;
     }
     if (a2->f0x1a_8 == 1) {
-        v2 = *(uint32_u *)(((char *)(sub_14036f160(((void *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 56) + 152)))))) + 156);
+        v2 = *(uint32_u *)(sub_14036f160(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 56) + 152)) + 156);
         v3 = (struct s_142000bf0_35 *)sub_144e63d10(v2);
         if (v3 != NULL) {
             v3->f0x234_32 = v3->f0x234_32 | 0x4000020;

@@ -6,10 +6,10 @@
 #include "unsorted/143211990.h"
 #include "unsorted/144e6abc0.h"
 
-void sub_1432194e0(void *a1)
+uint64_t sub_1432194e0(void *a1)
 {
     struct s_1432194e0_32 *v1;
-    uint64_t v2, v4, v5;
+    uint64_t v2, v4, v5, v7;
     struct s_1432194e0_33 *v3;
     bool v6;
     uint64_t local_20;
@@ -28,11 +28,12 @@ void sub_1432194e0(void *a1)
         }
     }
     v6 = v1->f0x8_32 != 0;
-    if (sub_144e6be00() != 0) {
+    v7 = sub_144e6be00();
+    if (v7 != 0) {
         if (v3->f0x11_8 != (uint8_t)v6) {
-            sub_143211c20(sub_144e6be00(), v6);
+            v7 = sub_143211c20(sub_144e6be00(), v6);
             v3->f0x11_8 = v6;
         }
     }
-    return;
+    return v7;
 }

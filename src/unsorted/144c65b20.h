@@ -16,7 +16,7 @@ struct class_146706740 * ctor(uint64_t a2); struct class_146706740 * deleting_dt
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146706740) == 152, "");
 
-void sub_144c65b20(uint64_t a1);
+uint64_t sub_144c65b20(uint64_t a1);
 
 #ifdef __cplusplus
 }

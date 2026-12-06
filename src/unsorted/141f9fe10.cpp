@@ -30,7 +30,7 @@ int32_t class_1462121d0::vf86(struct s_140001440_32 *a2)
     } else if ((uint8_t)sub_1450db1b0(v1) != 0) {
         v5 = 1;
     } else {
-        v5 = (uint8_t)sub_1426e8d50(this, ((struct s_1426e8d50_1 *)(sub_144fa1860(v1)))) != 0 ? (uint32_t)1 : 107;
+        v5 = (uint8_t)sub_1426e8d50(this, sub_144fa1860(v1)) != 0 ? (uint32_t)1 : 107;
     }
     return v5;
 }

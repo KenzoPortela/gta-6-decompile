@@ -5,7 +5,7 @@
 #include "unsorted/1435d19d0.h"
 #include "unsorted/143e549e0.h"
 
-void sub_143e54a10(struct s_143e54a10_0 *a1, uint32_t a2, void *a3)
+uint64_t sub_143e54a10(struct s_143e54a10_0 *a1, uint32_t a2, void *a3)
 {
     uint64_t v1;
 
@@ -13,5 +13,5 @@ void sub_143e54a10(struct s_143e54a10_0 *a1, uint32_t a2, void *a3)
     if (v1 != 0) {
         *(uint64_u *)(*(uint64_u *)a3 + 168) = v1;
     }
-    return;
+    return v1;
 }

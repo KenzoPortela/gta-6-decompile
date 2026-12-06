@@ -31,7 +31,7 @@ void sub_1450ebfe0(struct s_1450ebfe0_0 *a1, struct s_1450ebfe0_1 *a2)
     uint32_t v1, v5, v9;
     int32_t v2;
     uint64_t v3;
-    int64_t v4;
+    int64_t v4, v10;
     void *v6, *v7, *v8;
 
     v1 = a2->f0x4_32;
@@ -57,9 +57,10 @@ void sub_1450ebfe0(struct s_1450ebfe0_0 *a1, struct s_1450ebfe0_1 *a2)
             a1->f0x190_32 = a1->f0x190_32 - 1;
             v5 = v9;
         }
-        if (v4 < 2) break;
         v3 = v3 - 24;
-        v4 = v4 - 1;
+        v10 = v4 - 1;
+        if (v4 < 2) break;
+        v4 = v10;
     }
     return;
 }

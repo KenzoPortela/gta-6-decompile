@@ -21,7 +21,7 @@ void sub_1437ebc10(void *a1, uint32_t a2)
     } else {
         sub_1453c8340(local_28, "%d_Network", v1);
         v3 = *(uint64_u *)local_28;
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(int8_t *)&local_28[15] < 0 ? (uint64_t)local_28 : (v3 != 0 ? v3 : (uint64_t)&g_14678d1bb),   &v4);
+        sub_144fc2180(0, *(int8_t *)&local_28[15] < 0 ? (uint64_t)local_28 : (v3 != 0 ? v3 : (uint64_t)&g_14678d1bb),   &v4);
         sub_1403c9020(local_28);
         v2 = v4;
     }

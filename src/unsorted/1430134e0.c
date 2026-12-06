@@ -11,11 +11,11 @@
 #include "unsorted/144fc2180.h"
 #include "unsorted/145a79f60.h"
 
-uint128_t sub_1430134e0(void)
+void sub_1430134e0(void)
 {
     *(uint32_u *)&g_147f028d0 = 0;
     *(uint128_t *)&g_147f028c0 = 0;
-    return 0;
+    return;
 }
 
 void sub_143013500(uint8_t a1)
@@ -77,13 +77,11 @@ __regs_t sub_1430135f0(void *a1)
     return __regs(  v1,   xmm0);
 }
 
-uint128_t sub_143013620(void)
+void sub_143013620(void)
 {
-    uint128_t v1;
-
     *(uint128_t *)&g_147f028a0 = 0;
     *(uint32_u *)&g_147f028af = 0;
-    v1 = sub_1430134e0();
+    sub_1430134e0();
     *(uint8_t *)&g_147f028b3 = 0;
-    return v1;
+    return;
 }

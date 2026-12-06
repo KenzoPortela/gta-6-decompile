@@ -3,7 +3,7 @@
 #include "unsorted/14566b7eb.h"
 #include "unsorted/144d8f4b0.h"
 
-int32_t sub_14566b7eb(void *a1, struct s_14566b7eb_1 *a2, uint64_t a3)
+void sub_14566b7eb(void *a1, struct s_14566b7eb_1 *a2, uint64_t a3)
 {
     uint128_t ymm10h;
     uint128_t ymm11h;
@@ -131,5 +131,5 @@ int32_t sub_14566b7eb(void *a1, struct s_14566b7eb_1 *a2, uint64_t a3)
     *(v256_u *)(a1 + 32) = v111;
     *(v256_u *)(a1 + 64) = v112;
     *(v256_u *)(a1 + 96) = v113;
-    return 1;
+    return;
 }

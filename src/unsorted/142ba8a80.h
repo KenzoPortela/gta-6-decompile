@@ -21,8 +21,10 @@ struct class_14633baa0;
 struct s_140003340_34;
 struct s_1400ff730_0;
 
+extern const uint8_t g_146752ae0[];
+
 void *sub_142ba8da0(struct s_142ba8da0_0 *a1);
-void sub_142ba8dc0(struct s_142ba8dc0_0 *a1, uint64_t a2);
+uint64_t sub_142ba8dc0(struct s_142ba8dc0_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

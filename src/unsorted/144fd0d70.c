@@ -11,7 +11,7 @@ uint64_t sub_144fd0d70(uint32_t a1, uint8_t a2, void *a3)
     if ((~a1 & 0x3fffff) != 0) {
         v1 = (a2 & 7) - 1;
         if (v1 <= 2) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_144d9edb0)(*(uint32_u *)(*(uint64_u *)(g_146522390 + ((uint64_t)v1 << 3)) + 8), a3, a1);
+            return sub_144d9edb0(*(uint32_u *)(*(uint64_u *)(g_146522390 + ((uint64_t)v1 << 3)) + 8), a3, a1);
         }
     }
     return   a1;

@@ -13,7 +13,7 @@ int8_t sub_1459cf940(struct s_1411254c0_0 *a1, void *a2)
     uint128_t local_48;
     uint8_t local_38[16];
 
-    ((void (*)(FD_ANYARGS))sub_1411254c0)(a1,   &v1);
+    sub_1411254c0(a1,   &v1);
     v2 = insert128(v1, as_u32(as_f32((uint32_t)v1) + 0.2f), 0, 32);
     local_48 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_48, local_38);
@@ -31,7 +31,7 @@ int8_t sub_1459cf9a0(void *a1, void *a2, uint128_t a3, uint128_t a4)
     if (a2 != NULL) {
         v1 = (struct s_141668e50_1 *)VCALL(a2, 1)(a2);
         if (v1 == NULL) {
-            if ((uint8_t)VCALL(a2, 19)(a2)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 19))(a2)   == 0) {
                 v2 = 0;
                 v3 = __clobbered_rcx;
                 return v2 & v3;

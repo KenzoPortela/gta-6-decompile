@@ -14,7 +14,7 @@ extern const uint8_t g_14619ef48[];
 extern const uint8_t g_14619ef58[];
 extern const uint8_t g_14619ef68[];
 
-void sub_145bc63f0(void);
+struct class_14619eba0 *sub_145bc63f0(void);
 
 #ifdef __cplusplus
 }

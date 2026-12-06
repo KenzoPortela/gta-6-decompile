@@ -224,7 +224,7 @@ void sub_1428d4f40(void);
 void sub_1428d4f50(void);
 void sub_1428d4fd0(struct s_1428d4fd0_0 *a1);
 void sub_1428d5050(struct s_1428d4fd0_0 *a1);
-void sub_1428d5060(struct s_1428d5060_0 *a1, struct s_1428d5060_1 *a2);
+struct s_1428d5060_0 *sub_1428d5060(struct s_1428d5060_0 *a1, struct s_1428d5060_1 *a2);
 struct s_1428d50a0_0 *sub_1428d50a0(struct s_1428d50a0_0 *a1, uint64_t a2, void *a3);
 void sub_1428d50c0(struct s_1428d50c0_0 *a1, void *a2, uint64_t a3, void *a4);
 void sub_1428d5100(struct s_1428d5100_0 *a1);

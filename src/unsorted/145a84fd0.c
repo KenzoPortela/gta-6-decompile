@@ -11,7 +11,7 @@
 void sub_145a84fd0(uint32_t a1)
 {
     uint32_t v1, v3, v4, v9, v10, v11, v12, v15, v16, v17, v18, v25, v26;
-    void *v2, *v7, *v22, *v28, *v29, *v33, *v34;
+    void *v2, *v7, *v22, *v28, *v29, *v33, *v34, *v35;
     uint64_t v5, v6, v14, v19, v21, v23, v27, v30, v31, v32;
     uint128_t v8, v24;
     struct s_145a84fd0_32 *v13;
@@ -73,7 +73,7 @@ void sub_145a84fd0(uint32_t a1)
             *(uint8_t *)(v7 + v27) = *(uint8_t *)(v7 + v26);
             v29 = v7 + v27 * 96;
             *(uint32_u *)(v29 + 16) = *(uint32_u *)(v28 + 16);
-            sub_145a85210(v29 + 24, v28 + 24, v27);
+            sub_145a85210(v29 + 24, v28 + 24);
             *(uint8_t *)(v29 + 104) = *(uint8_t *)(v28 + 104);
             v2 = *(ptr_u *)&g_14a4acad8;
             v3 = v5;
@@ -90,19 +90,20 @@ void sub_145a84fd0(uint32_t a1)
     v31 = v4;
     *(uint8_t *)(v31 + v30) = 128;
     v32 = v31 * 96 + v30;
+    v33 = (void *)(v32 + 24);
     *(uint32_u *)(v32 + 28) = 0;
-    v33 = (void *)(v32 + 32);
-    v34 = *(ptr_u *)v33;
-    if (v32 + 40 != (uint64_t)v34 && v34 != NULL) {
-        sub_144d9c130(v34);
+    v34 = (void *)(v32 + 32);
+    v35 = *(ptr_u *)v34;
+    if (v32 + 40 != (uint64_t)v35 && v35 != NULL) {
+        sub_144d9c130(v35);
     }
-    *(uint32_u *)(v32 + 24) = 2;
-    *(uint64_u *)v33 = 0;
+    *(uint32_u *)v33 = 2;
+    *(uint64_u *)v34 = 0;
     *(uint32_u *)&g_14a4acad4 = *(uint32_u *)&g_14a4acad4 - 1;
     return;
 }
 
-struct s_145a85210_0 *sub_145a85210(struct s_145a85210_0 *a1, struct s_145a85270_1 *a2, uint64_t a3)
+struct s_145a85210_0 *sub_145a85210(struct s_145a85210_0 *a1, struct s_145a85270_1 *a2)
 {
     void *v1, *v2;
 

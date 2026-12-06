@@ -5,12 +5,12 @@
 #include "unsorted/1407d4d30.h"
 #include "unsorted/1416d7e00.h"
 
-float sub_141336800(struct class_1466314a8 *a1, struct s_141336800_1 *a2, struct s_141336800_2 *a3, uint128_t a4)
+void sub_141336800(struct class_1466314a8 *a1, struct s_141336800_1 *a2, struct s_141336800_2 *a3, uint128_t a4)
 {
     uint64_t v1, v2, v3, v4, v8;
     uint128_t v5;
     uint32_t v6;
-    float v7, v9, v10;
+    float v7, v9;
     uint32_t local_7c;
     uint128_t local_78;
     uint128_t local_68;
@@ -36,7 +36,6 @@ float sub_141336800(struct class_1466314a8 *a1, struct s_141336800_1 *a2, struct
         } while (v1 < a1->f0x1c_16);
     }
     v9 = a2->f0x28_f32;
-    v10 = a3->f0x28_f32 - v9;
-    a1->f0x28_f32 = f32_fma(v10, as_f32((uint32_t)a4), v9);
-    return v10;
+    a1->f0x28_f32 = f32_fma(a3->f0x28_f32 - v9, as_f32((uint32_t)a4), v9);
+    return;
 }

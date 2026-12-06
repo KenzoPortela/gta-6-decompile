@@ -5,14 +5,14 @@
 #include "unsorted/141a33b30.h"
 #include "unsorted/141b36c20.h"
 
-void sub_142852b40(void *a1)
+struct s_142852b40_16 *sub_142852b40(void *a1)
 {
-    struct s_142852b40_32 *v1;
+    struct s_142852b40_16 *v1;
 
-    v1 = (struct s_142852b40_32 *)sub_141b36c20(*(uint32_u *)a1);
+    v1 = (struct s_142852b40_16 *)sub_141b36c20(*(uint32_u *)a1);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v1->f0x14d_8 = 1;
-    sub_141a33b30((void *)v1 + 16, 0, 0xea6ea8e6); return;
+    return sub_141a33b30((void *)v1 + 16, 0, 0xea6ea8e6);
 }

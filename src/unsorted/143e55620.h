@@ -16,7 +16,7 @@ struct s_1401774e0_33;
 #define s_143e55620_1 class_1462e68f0
 struct class_1462e68f0;
 
-float sub_143e55620(struct s_143e55620_0 *a1, struct s_143e55620_1 *a2);
+void sub_143e55620(struct s_143e55620_0 *a1, struct s_143e55620_1 *a2);
 
 #ifdef __cplusplus
 }

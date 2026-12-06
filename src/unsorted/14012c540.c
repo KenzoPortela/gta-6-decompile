@@ -23,7 +23,7 @@
 #include "unsorted/1453fe500.h"
 #include "unsorted/14547cdc0.h"
 
-int8_t sub_14012c540(struct s_14012c540_0 *a1, struct s_14012c540_1 *a2, int32_t a3, uint8_t a4)
+void sub_14012c540(struct s_14012c540_0 *a1, struct s_14012c540_1 *a2, int32_t a3, uint8_t a4)
 {
     void *v1, *v57, *v111;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
@@ -40,7 +40,7 @@ int8_t sub_14012c540(struct s_14012c540_0 *a1, struct s_14012c540_1 *a2, int32_t
     struct s_140554b30_0 *v58;
     uint64_t v89, v109, v110, v151;
     struct s_14012c540_35 *v108;
-    uint8_t v112, v113, v114, v115, v116, v117, v118, v168;
+    uint8_t v112, v113, v114, v115, v116, v117, v118;
     struct s_14547cdc0_0 *v119;
     struct s_14012c540_34 *v120;
     uint8_t local_188[128];
@@ -342,10 +342,9 @@ int8_t sub_14012c540(struct s_14012c540_0 *a1, struct s_14012c540_1 *a2, int32_t
         *(uint128_t *)v1 = v2;
     }
 L_b42:
-    v168 = ~(uint8_t)movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v2, u128(0xb727c5acb727c5ac, 0xb727c5acb727c5ac)), 0) & v_fcmp_ole32x4(0, v_fadd32x4(v2, u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac))));
-    if ((v168 & 7) == 0) {
+    if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v2, u128(0xb727c5acb727c5ac, 0xb727c5acb727c5ac)), 0) & v_fcmp_ole32x4(0, v_fadd32x4(v2, u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac)))) & 7) == 0) {
         *(uint64_u *)v1 = 0x3f8000003f800000;
         *(uint64_u *)(v1 + 8) = 0x3f8000003f800000;
     }
-    return v168;
+    return;
 }

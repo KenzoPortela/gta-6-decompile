@@ -10,6 +10,7 @@ void sub_140656070(void *a1, void *a2, uint64_t a3)
     struct s_140656070_32 *v1;
     uint64_t v2, v3, v4;
     uint8_t v5;
+    uint32_t v6;
     uint32_t local_4c;
     uint128_t local_48;
     uint8_t local_38[32];
@@ -23,8 +24,7 @@ void sub_140656070(void *a1, void *a2, uint64_t a3)
     v3 = 192;
     for (;;) {
         v4 = v1->f0x20_64 + v2;
-        v5 = *(uint8_t *)v4;
-        *(uint8_t *)v4 = v5 == 0 ? 1 : v5;
+        v5 = atomic_cas8(v4, 0, 1);
         if ((uint8_t)-v5 == 0) break;
         if (v3 == 2047) {
             *(uint16_u *)a1 = 0xfffe;
@@ -33,7 +33,7 @@ void sub_140656070(void *a1, void *a2, uint64_t a3)
         v2 = v2 + 1696;
         v3 = v3 + 1;
     }
-    v1->f0x30_32 = v1->f0x30_32 + 1;
+    v6 = atomic_add32((uint64_t)&v1->f0x30_32, 1);
     *(uint16_u *)a1 = v3;
     local_4c = 0x1ffff;
     local_48 = 0;

@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_140140f80_35 s_140001440_32
-#define s_140140f80_36 s_140003ab0_36
+#define s_140140f80_36 s_140001140_32
 
 #define FD_SLOTS_class_14633cc60 \
     fn_t vf0; \
@@ -85,7 +85,7 @@ _Static_assert(sizeof(struct class_14633cc60_vtbl) == 56, "");
     };
 struct class_14633cc60 { union { struct class_14633cc60_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14633cc60 
 #ifdef __cplusplus
-float sub_145007ab0(struct s_1400095e0_32 *a2); int8_t vf3(); struct class_14633cc60 * deleting_dtor(uint32_t a2); void sub_140140f80(uint64_t a2, float a3, void *a4, uint64_t a5); void sub_1401412a0(struct s_1400095e0_32 *a2); void sub_145007880(struct s_1400095e0_32 *a2); void sub_145008010(struct s_1400095e0_32 *a2); void sub_1454a67a0(struct s_1400095e0_32 *a2, uint64_t a3, uint128_t a4); void vf4(float a2, float a3, uint32_t a4); void vf5(void *a2, struct s_1400095e0_32 *a3);
+int32_t vf4(float a2, float a3, uint32_t a4); int8_t vf3(); struct class_14633cc60 * deleting_dtor(uint32_t a2); void sub_140140f80(uint64_t a2, float a3, void *a4, uint64_t a5); void sub_1401412a0(struct s_1400095e0_32 *a2); void sub_145007880(struct s_1400095e0_32 *a2); void sub_145007ab0(struct s_1400095e0_32 *a2); void sub_145008010(struct s_1400095e0_32 *a2); void sub_1454a67a0(struct s_1400095e0_32 *a2, uint64_t a3, uint128_t a4); void vf5(void *a2, struct s_1400095e0_32 *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14633cc60) == 348, "");

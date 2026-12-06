@@ -7,23 +7,23 @@
 #include "unsorted/1415be210.h"
 #include "unsorted/1436cc4c0.h"
 
-void class_146625a80::vf4(struct class_1464de9c0 *a2)
+uint64_t class_146625a80::vf4(struct class_1464de9c0 *a2)
 {
-    sub_1436cc560(a2, this->f0x8_64); return;
+    return sub_1436cc560(a2, this->f0x8_64);
 }
 
 struct class_14659e650 *class_146625a80__vf5(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146d318f8));
+    return *(ptr_u *)&g_146d318f8;
 }
 
-void sub_1436cc560(struct s_1415be210_0 *a1, uint64_t a2)
+struct s_1436cc560_16 *sub_1436cc560(struct s_1415be210_0 *a1, uint64_t a2)
 {
-    struct s_1436cc560_32 *v1;
+    struct s_1436cc560_16 *v1;
 
-    v1 = (struct s_1436cc560_32 *)sub_1415be210(a1);
+    v1 = (struct s_1436cc560_16 *)sub_1415be210(a1);
     if (v1 != NULL) {
         v1->f0x40_64 = a2;
     }
-    return;
+    return v1;
 }

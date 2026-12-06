@@ -4,7 +4,7 @@
 #include "unsorted/1403c9020.h"
 #include "unsorted/141bc6450.h"
 
-void sub_143e26330(uint64_t a1, struct s_143e26330_1 *a2)
+uint64_t sub_143e26330(uint64_t a1, struct s_143e26330_1 *a2)
 {
     uint16_t v1;
 
@@ -12,5 +12,5 @@ void sub_143e26330(uint64_t a1, struct s_143e26330_1 *a2)
     if (v1 != 0) {
         sub_141bc6450(a2->f0x20_64, v1);
     }
-    sub_1403c9020(a2); return;
+    return sub_1403c9020(a2);
 }

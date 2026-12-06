@@ -42,7 +42,7 @@ void sub_144aac4f0(struct s_144aac4f0_0 *a1, uint32_t a2)
         do {
             v8 = (struct s_144aac4f0_34 *)sub_144f2e340(v4->f0x28_64, v6);
             if (v8 == NULL) goto continue_b8;
-            if ((uint32_t)VCALL(v8, 8)(v8)   == 3) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v8, 8))(v8)   == 3) {
                 sub_140682120(v8->f0x20_64, (uint16_t)a2);
                 return;
             }

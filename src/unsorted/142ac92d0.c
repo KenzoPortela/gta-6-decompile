@@ -5,15 +5,15 @@
 #include "unsorted/142ac8fc0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142ac92d0(void)
+void *sub_142ac92d0(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(64);
+    v1 = (void *)sub_144d9c160(64, 8);
     if (v1 != NULL) {
         sub_142ac93c0(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_142ac9300(uint64_t a1, void *a2)
@@ -26,8 +26,8 @@ void sub_142ac9300(uint64_t a1, void *a2)
 
 void sub_142ac9310(uint64_t a1, struct s_142ac9310_1 *a2)
 {
-    uint64_t v1, v2, v5, v8;
-    void *v3, *v6, *v7;
+    uint64_t v1, v2, v5, v6, v9;
+    void *v3, *v7, *v8;
     uint32_t v4;
 
     a2->f0x34_32 = 0;
@@ -47,19 +47,20 @@ void sub_142ac9310(uint64_t a1, struct s_142ac9310_1 *a2)
     v3 = (void *)a2->f0x18_64;
     v4 = a2->f0x14_32;
     if (v4 != 0) {
-        v5 = 0;
+        v5 = (uint64_t)v4 * 24;
+        v6 = 0;
         do {
-            v6 = v3 + v5;
-            *(uint32_u *)(v6 + 12) = 0;
-            v7 = v6 + 16;
-            v8 = *(uint64_u *)v7;
-            if (v8 != 0) {
-                sub_144d9c130(v8);
+            v7 = v3 + v6;
+            *(uint32_u *)(v7 + 12) = 0;
+            v8 = v7 + 16;
+            v9 = *(uint64_u *)v8;
+            if (v9 != 0) {
+                sub_144d9c130(v9);
             }
-            *(uint32_u *)(v6 + 8) = 0;
-            *(uint64_u *)v7 = 0;
-            v5 = v5 + 24;
-        } while ((uint64_t)v4 * 24 != v5);
+            *(uint32_u *)(v7 + 8) = 0;
+            *(uint64_u *)v8 = 0;
+            v6 = v6 + 24;
+        } while (v5 != v6);
         v3 = (void *)a2->f0x18_64;
     }
     a2->f0x14_32 = 0;

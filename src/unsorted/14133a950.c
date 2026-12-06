@@ -24,16 +24,16 @@
 #include "unsorted/1457522f0.h"
 #include "unsorted/145eb1740.h"
 
-uint64_t sub_14133a950(struct s_14133a950_0 *a1)
+void sub_14133a950(struct s_14133a950_0 *a1)
 {
     struct s_14133a950_32 *v1;
-    uint64_t v2, v12, v23;
+    uint64_t v2, v10, v12;
     uint32_t v3, v5, v6, v15, v16, v18, v19;
     struct s_14133a950_33 *v4;
     struct s_14133a950_34 *v7;
     struct s_14133acd0_0 *v8;
     int64_t v9, v22;
-    void *v10, *v11;
+    void *v11;
     struct s_14133a950_35 *v13;
     struct s_14133a950_36 *v14;
     struct s_14133a950_37 *v17;
@@ -78,13 +78,13 @@ uint64_t sub_14133a950(struct s_14133a950_0 *a1)
             } while (v2 < v1->f0x5_8);
         }
     }
-    v10 = (void *)sub_144e7e0f0(sub_144ddb100(2), 0xe44b0965, 2);
-    if (v10 == NULL) {
-        return (uint64_t)v10;
+    v10 = sub_144e7e0f0(sub_144ddb100(2), 0xe44b0965, 2);
+    if (v10 == 0) {
+        return;
     }
-    v11 = v10 + 8;
+    v11 = (void *)(v10 + 8);
     if (*(uint32_u *)v11 == 0) {
-        return (uint64_t)v10;
+        return;
     }
     v12 = 0;
     do {
@@ -130,10 +130,9 @@ uint64_t sub_14133a950(struct s_14133a950_0 *a1)
             v22 = v22 + 1;
         } while (v22 < (int32_t)a1->f0x840_32);
     continue_b34:
-        v23 = *(uint32_u *)v11;
         v12 = v12 + 1;
-    } while (v12 < v23);
-    return v23;
+    } while (v12 < *(uint32_u *)v11);
+    return;
 }
 
 void sub_14133ac30(struct s_14133ac30_0 *a1, struct s_14133ac30_1 *a2)
@@ -342,7 +341,7 @@ int32_t sub_14133af30(struct s_140f3d620_0 *a1, void *a2)
     return v8;
 }
 
-int32_t sub_14133b050(struct s_14133b050_0 *a1)
+void sub_14133b050(struct s_14133b050_0 *a1)
 {
     uint32_t v1, v3, v5, v6, v7, v8, v12, v13, v17, v18, v20;
     uint64_t v2, v9, v11, v14, v15, v16, v19, v21;
@@ -425,7 +424,7 @@ int32_t sub_14133b050(struct s_14133b050_0 *a1)
     *(uint64_u *)((void *)a1 + 72) = 0xbff0000000000000;
     a1->f0x60_32 = 0;
     *(uint128_u *)((void *)a1 + 80) = 0;
-    return 0;
+    return;
 }
 
 void *sub_14133b240(void)

@@ -86,7 +86,7 @@ void sub_1403dea00(struct s_1403dea00_0 *a1, struct s_1403dea00_1 *a2, uint64_t 
     }
     v3 = *(uint64_u *)(g_14876fd50 + ((uint64_t)a2->f0x4_32 << 3));
     if ((a2->f0x0_8 & 2) != 0) {
-        v4 = sub_145250410();
+        v4 = ((uint64_t (*)(FD_ANYARGS))sub_145250410)(80);
     } else {
         v4 = 0;
     }

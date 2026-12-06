@@ -11,11 +11,6 @@ extern "C" {
 #define s_144f4caa0_32 s_140121f20_32
 #define s_144f4caa0_34 s_1402a4600_36
 
-struct s_144f4c870_32 {
-    uint8_t _pad_0x0[40];
-    uint64_t f0x28_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_144f4c870_32) == 48, "");
 #define s_144f4c7a0_0 class_14652ba50
 #define s_144f4c870_0 class_14652ba50
 #define s_144f4c940_0 class_14652ba50

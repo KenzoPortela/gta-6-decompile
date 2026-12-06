@@ -12,7 +12,7 @@
 #include "unsorted/145245390.h"
 #include "unsorted/1452453e0.h"
 
-float sub_1403d0fe0(struct s_1403d0fe0_0 *a1, struct s_1403d0fe0_1 *a2, struct s_1403d0fe0_2 *a3)
+void sub_1403d0fe0(struct s_1403d0fe0_0 *a1, struct s_1403d0fe0_1 *a2, struct s_1403d0fe0_2 *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41,
@@ -21,7 +21,7 @@ float sub_1403d0fe0(struct s_1403d0fe0_0 *a1, struct s_1403d0fe0_1 *a2, struct s
         v86, v87, v88, v89, v90, v91, v92, v93, v94, v95, v96, v97, v98, v99, v100, v101, v102, v103,
         v104, v105, v107;
     uint32_t v28, v29;
-    float v43, v44, v45, v64, v108;
+    float v43, v44, v45, v64;
     uint64_t v83, v84, v106;
     uint128_t local_218;
     uint128_t local_208;
@@ -196,7 +196,6 @@ float sub_1403d0fe0(struct s_1403d0fe0_0 *a1, struct s_1403d0fe0_1 *a2, struct s
         v64 = as_f32((uint32_t)v107);
     }
     *(uint128_t *)a3 = v_shuffle32x4(v_fadd32x4(v63, v62), v_fcmp_uge32x4(v56, 0) & v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v56) & v_fmul32x4(v58, v56), 0, 1, 2, 7);
-    v108 = 1.0f - v64;
-    a3->f0x20_f32 = v108;
-    return v108;
+    a3->f0x20_f32 = 1.0f - v64;
+    return;
 }

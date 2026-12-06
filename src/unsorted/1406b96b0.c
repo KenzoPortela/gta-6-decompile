@@ -60,12 +60,10 @@ void sub_1406b96b0(struct s_1406b96b0_0 *a1, struct s_1406b96b0_1 *a2)
         do {
             v10 = *(ptr_u *)(v7 + 8);
             if (v10 == NULL) goto continue_b9;
-            v11 = v10->f0x8_32;
-            v10->f0x8_32 = v11 - 1;
+            v11 = atomic_add32((uint64_t)&v10->f0x8_32, 0xffffffff);
             if (v11 != 1) goto continue_b9;
             VCALL(v10, 1)(v10);
-            v12 = v10->f0xc_32;
-            v10->f0xc_32 = v12 - 1;
+            v12 = atomic_add32((uint64_t)&v10->f0xc_32, 0xffffffff);
             if (v12 == 1) {
                 VCALL(v10, 2)(v10, a2);
             }

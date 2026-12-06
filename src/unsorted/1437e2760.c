@@ -100,9 +100,8 @@ int32_t sub_1437e2990(void)
     uint32_t v1, v2;
 
     do {
-        v1 = *(uint32_u *)&g_148fe3d6c;
+        v1 = atomic_add32((uint64_t)&g_148fe3d6c, 1);
         v2 = v1 + 1;
-        *(uint32_u *)&g_148fe3d6c = v2;
     } while (v1 == -1);
     return v2;
 }

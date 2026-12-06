@@ -67,7 +67,7 @@
 #include "unsorted/145cee140.h"
 #include "unsorted/145cee190.h"
 
-void sub_145c712a0(void)
+uint64_t sub_145c712a0(void)
 {
     uint64_t v1, v2;
 
@@ -405,5 +405,5 @@ void sub_145c712a0(void)
     *(ptr_u *)&g_14abce390 = (void *)&g_147bdca90;
     *(ptr_u *)&g_147bdca98 = (void *)&g_147bdca80;
     *(uint64_u *)&g_147bdca88 = v2;
-    return;
+    return (uint64_t)&g_147bdca80;
 }

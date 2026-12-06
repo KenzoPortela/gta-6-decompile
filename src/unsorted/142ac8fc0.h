@@ -65,7 +65,7 @@ struct s_142ac9270_0;
 
 extern uint64_t g_1469a1538;
 
-void sub_142ac8fc0(void);
+struct s_142ac9270_0 *sub_142ac8fc0(void);
 void sub_142ac8ff0(uint64_t a1, struct s_142ac9270_0 *a2);
 void sub_142ac9000(uint64_t a1, struct s_142ac9000_1 *a2);
 void sub_142ac9140(struct s_142ac9140_0 *a1);

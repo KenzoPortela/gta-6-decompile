@@ -5,12 +5,12 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/141af5b20.h"
 
-void sub_144963110(void *a1, void *a2)
+uint64_t sub_144963110(void *a1, void *a2)
 {
-    sub_141b003e0(a1, a2); return;
+    return sub_141b003e0(a1, a2);
 }
 
-void sub_144963120(void *a1)
+uint64_t sub_144963120(void *a1)
 {
     void *v1;
     uint64_t v2, v4, v5;
@@ -32,6 +32,5 @@ void sub_144963120(void *a1)
         }
     }
     *(v256_u *)local_28 = *(v256_u *)(v1 + 8);
-    sub_144963110(v3->f0x10_64, local_28);
-    return;
+    return sub_144963110(v3->f0x10_64, local_28);
 }

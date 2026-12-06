@@ -29,7 +29,7 @@ struct s_14016a240_1;
 
 extern uint8_t g_14abbef50[];
 
-int32_t sub_14016a240(struct s_14016a240_0 *a1, struct s_14016a240_1 *a2, void *a3);
+void sub_14016a240(struct s_14016a240_0 *a1, struct s_14016a240_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

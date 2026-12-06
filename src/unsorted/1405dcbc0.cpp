@@ -5,9 +5,9 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144ead3c0.h"
 
-void class_14660af10::vf4(struct s_14004dc20_0 *a2)
+int8_t class_14660af10::vf4(struct s_14004dc20_0 *a2)
 {
-    sub_1405dcbe0(((struct s_1405dcbe0_0 *)(sub_144e6ea00(a2, this->f0x10_32)))); return;
+    return sub_1405dcbe0(((struct s_1405dcbe0_0 *)(sub_144e6ea00(a2, this->f0x10_32))));
 }
 
 int8_t sub_1405dcbe0(struct s_1405dcbe0_0 *a1)

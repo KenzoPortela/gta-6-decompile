@@ -38,11 +38,11 @@ void sub_140031d50(struct s_140031d50_0 *a1, struct s_140031d50_1 *a2)
         v5 = sub_1400b6b80(v4);
         v6 = (v4 == NULL) | (a1->f0x30_8 != 2);
         if (v6 == 0) {
-            if ((uint16_t)VCALL(v4, 13)(v4, v6)   != 0) {
+            if (((uint16_t (*)(FD_ANYARGS))VCALL(v4, 13))(v4, v6)   != 0) {
                 v7 = (struct s_140031d50_34 *)a1->f0x20_64;
                 v8 = VCALL(v7, 12)(v7);
                 v9 = (struct s_140031d50_34 *)a1->f0x20_64;
-                v10 = (uint16_t)VCALL(v9, 13)(v9);
+                v10 = ((uint16_t (*)(FD_ANYARGS))VCALL(v9, 13))(v9);
             } else {
                 v10 = 0;
                 v8 = 0;

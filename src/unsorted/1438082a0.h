@@ -6,8 +6,8 @@ extern "C" {
 #define s_1438085a0_0 s_140129c60_0
 #define s_143808610_0 s_140129c60_0
 #define s_1438082a0_0 s_1400189b0_35
-#define s_143808310_32 s_140becc00_33
-#define s_143808370_32 s_140becc00_33
+#define s_143808310_32 s_140c91f00_32
+#define s_143808370_32 s_140c91f00_32
 #define s_1438083d0_0 s_140007b80_0
 #define s_1438083d0_32 s_140001440_32
 #define s_143808460_0 s_140007b80_0
@@ -86,9 +86,9 @@ struct s_140129c60_0;
 struct s_140129c60_0;
 struct s_143808610_1;
 
-void sub_1438082a0(struct s_1438082a0_0 *a1);
-void sub_143808310(struct s_143808310_0 *a1);
-void sub_143808370(struct s_143808370_0 *a1);
+uint64_t sub_1438082a0(struct s_1438082a0_0 *a1);
+uint64_t sub_143808310(struct s_143808310_0 *a1);
+uint64_t sub_143808370(struct s_143808370_0 *a1);
 void sub_1438083d0(struct s_1438083d0_0 *a1, uint32_t a2);
 void sub_143808430(uint32_t a1, struct s_143808430_1 *a2, uint32_t a3);
 void sub_143808460(struct s_143808460_0 *a1, uint32_t a2);

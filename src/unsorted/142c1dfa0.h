@@ -35,7 +35,7 @@ extern uint64_t g_1469e9300;
 void sub_142c1dfa0(struct s_142c1dfa0_0 *a1);
 struct class_14659e650 *class_146348810__vf1(void);
 struct class_14659e650 *sub_142c1e010(void);
-void sub_142c1e020(void);
+struct s_142c1e070_0 *sub_142c1e020(void);
 void sub_142c1e050(uint64_t a1, struct s_142c1e070_0 *a2);
 void sub_142c1e060(uint64_t a1, struct s_142c1dfa0_0 *a2);
 struct s_142c1e070_0 *sub_142c1e070(struct s_142c1e070_0 *a1);

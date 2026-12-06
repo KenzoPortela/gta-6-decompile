@@ -51,7 +51,7 @@ int32_t sub_142e3f6c0(struct s_142e3f6c0_0 *a1, void *a2, uint32_t a3, uint8_t a
     } else {
         v10 = v8;
         for (;;) {
-            if ((uint16_t)VCALL(v1, 129)(v1, (uint32_t)v10)   != 0xffff) break;
+            if (((uint16_t (*)(FD_ANYARGS))VCALL(v1, 129))(v1, (uint32_t)v10)   != 0xffff) break;
             v11 = (uint32_t)v10 + 1;
             if (v9 == (uint16_t)v11) {
                 return v5;

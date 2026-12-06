@@ -28,10 +28,10 @@ int8_t sub_14159fdc0(void *a1, uint8_t a2)
 
 int32_t sub_14159fe20(struct s_14159fe20_0 *a1, void *a2)
 {
-    void *v1, *v9;
+    void *v1, *v7, *v8;
     uint32_t v2, v3, v5;
-    struct s_14159fe20_32 *v4, *v7;
-    uint64_t v6, v8;
+    struct s_14159fe20_32 *v4;
+    uint64_t v6;
 
     v1 = (void *)a1 + 32;
     sub_140004b40(v1);
@@ -44,20 +44,19 @@ int32_t sub_14159fe20(struct s_14159fe20_0 *a1, void *a2)
     v4 = (struct s_14159fe20_32 *)a1->f0x8_64;
     v5 = *(uint32_u *)a2;
     v6 = (uint64_t)v2 << 3;
-    v7 = v4;
-    v8 = v6;
-    while (v7->f0x4_32 != v5) {
-        if (v8 == 8) {
+    v7 = (void *)v4 + v6;
+    while (v4->f0x4_32 != v5) {
+        if (v6 == 8) {
             v3 = 0;
             sub_144d9dab0(v1);
             return v3;
         }
-        v7 = (void *)v7 + 8;
-        v8 = v8 - 8;
+        v4 = (void *)v4 + 8;
+        v6 = v6 - 8;
     }
-    v3 = ((uint64_t)a2 & 0xffffffffffffff00) | v7->f0x0_8;
-    v9 = (void *)v7 + 8;
-    memmove(v7, v9, (void *)v4 + v6 - (uint64_t)v9);
+    v3 = ((uint64_t)a2 & 0xffffffffffffff00) | v4->f0x0_8;
+    v8 = (void *)v4 + 8;
+    memmove(v4, v8, v7 - (uint64_t)v8);
     a1->f0x4_32 = a1->f0x4_32 - 1;
     sub_144d9dab0(v1);
     return v3;

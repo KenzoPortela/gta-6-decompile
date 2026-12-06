@@ -24,8 +24,8 @@ struct s_1404e9720_34;
 
 extern const uint8_t g_1464e9db0[];
 
-void sub_1459c2e80(uint64_t a1, struct s_141a289f0_2 *a2, struct s_145072400_1 *a3);
-void sub_1459c2ef0(uint64_t a1, struct s_141a289f0_2 *a2, struct s_145072400_1 *a3);
+struct class_1464e9db0 *sub_1459c2e80(uint64_t a1, struct s_141a289f0_2 *a2, struct s_145072400_1 *a3);
+struct class_1464e9db0 *sub_1459c2ef0(uint64_t a1, struct s_141a289f0_2 *a2, struct s_145072400_1 *a3);
 
 #ifdef __cplusplus
 }

@@ -128,7 +128,7 @@ void sub_141b23560(struct s_141b23560_0 *a1, void *a2, uint32_t a3, uint32_t a4,
         }
     } else {
         v23 = *(ptr_u *)&g_149ce23a8;
-        v24 = (uint32_t)sub_1451fcdb0(v23);
+        v24 = (uint32_t)sub_1451fcdb0(v23, 222);
         if (v24 != 0 && v23 != NULL) {
             v25 = 0;
             v26 = v24 - 1;
@@ -181,7 +181,9 @@ void sub_141b238b0(struct s_141b238b0_0 *a1, uint32_t a2)
 
 struct s_141b238f0_0 *sub_141b238f0(struct s_141b238f0_0 *a1, uint8_t a2)
 {
-    a1->f0x14_32 = a1->f0x14_32 & rol32(0xfffffffe, a2 & 0x1f);
+    uint32_t v1;
+
+    v1 = atomic_and32((uint64_t)&a1->f0x14_32, rol32(0xfffffffe, a2 & 0x1f));
     return a1;
 }
 
@@ -270,8 +272,8 @@ void sub_141b23910(struct s_141b23910_0 *a1, int32_t a2, uint32_t a3)
     return;
 }
 
-int32_t sub_141b23b90(void *a1, int32_t a2, uint8_t a3)
+void sub_141b23b90(void *a1, int32_t a2, uint8_t a3)
 {
     *(uint8_t *)(a1 + a2) = a3;
-    return a2;
+    return;
 }

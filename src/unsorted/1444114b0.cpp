@@ -39,7 +39,7 @@ int8_t class_14660ddf0::vf4(struct s_14004dc20_0 *a2)
     }
     v5 = sub_144eb3780(v4->f0x9c_32);
     if (v5 != 0) {
-        if ((uint32_t)sub_1450e1d80(((struct s_1404e0980_0 *)(v5 + 64)), v1) != -1) {
+        if ((uint32_t)sub_1450e1d80(v5 + 64, v1) != -1) {
             v6 = (struct s_14501bf10_0 *)sub_144dd7540(v1->f0x9c_32);
             if (v6 != NULL) {
                 v7 = sub_14501bf10(v6);

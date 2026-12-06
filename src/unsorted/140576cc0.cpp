@@ -3,18 +3,20 @@
 #include "unsorted/140576cc0.h"
 #include "unsorted/140017050.h"
 
-void sub_140576cc0(struct s_140576cc0_0 *a1, uint32_t a2, uint32_t a3)
+uint64_t sub_140576cc0(struct s_140576cc0_0 *a1, uint32_t a2, uint32_t a3)
 {
-    void *v1;
+    uint64_t v1;
+    void *v2;
 
-    if (((struct class_146650370 *)((struct class_146650370 *)a1))->vf1(a2) != 0) {
-        return;
+    v1 = ((struct class_146650370 *)((struct class_146650370 *)a1))->vf1(a2, (uint64_t)(0));
+    if (v1 != 0) {
+        return v1;
     }
-    v1 = (void *)(*(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)((uint32_t)a1->f0x146_8 & 0x1f) * 0x8ad0 + 0x8ab8) + ((uint32_t)a1->f0x144_16 & 0x7ff) * *(uint32_u *)&g_14ab73a88);
-    VCALL(v1, 9)(v1, a2, a3, 0); return;
+    v2 = (void *)(*(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)((uint32_t)a1->f0x146_8 & 0x1f) * 0x8ad0 + 0x8ab8) + ((uint32_t)a1->f0x144_16 & 0x7ff) * *(uint32_u *)&g_14ab73a88);
+    return VCALL(v2, 9)(v2, a2, a3, 0);
 }
 
-uint64_t class_146650370::vf1(uint32_t a2)
+uint64_t class_146650370::vf1(uint32_t a2, uint64_t x1)
 {
     uint32_t v1;
     void *v2;

@@ -105,7 +105,7 @@ extern v128_t g_149fef200;
 void sub_140b62c70(struct class_1461efe00 *a1, void *a2, uint32_t a3);
 void sub_140b62d40(struct s_140b62d40_0 *a1, void *a2, int32_t a3, uint128_t a4);
 void sub_140b62e10(struct class_1466508f0 *a1);
-int8_t sub_140b63250(struct class_1466508f0 *a1);
+void sub_140b63250(struct class_1466508f0 *a1);
 void sub_140b63dd0(struct class_1461efe00 *a1, struct s_140b63dd0_1 *a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint64_t a7, uint64_t a8);
 
 #ifdef __cplusplus

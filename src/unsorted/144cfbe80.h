@@ -18,7 +18,7 @@ extern "C" {
 #define s_144cfbfa0_35 s_1400095a0_32
 #define s_144cfbfa0_36 s_1400095a0_32
 #define s_144cfbfa0_37 s_1400095a0_32
-#define s_144cfc7b0_1 s_140003ab0_36
+#define s_144cfc7b0_1 s_140001140_32
 
 struct s_144cfbfa0_32 {
     uint8_t _pad_0x0[32];
@@ -35,7 +35,7 @@ struct class_146727630;
 struct s_140b21df0_0;
 #define s_144cfbfa0_1 class_146696f80
 struct class_146696f80;
-struct s_140003ab0_36;
+struct s_140001140_32;
 struct s_140937e50_1;
 struct s_140937e50_1;
 

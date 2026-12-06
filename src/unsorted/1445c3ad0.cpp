@@ -6,18 +6,19 @@
 #include "unsorted/1445bba60.h"
 #include "unsorted/14587df60.h"
 
-void class_146638348::vf0(uint32_t a2)
+struct class_146638360 *class_146638348::vf0(uint32_t a2)
 {
-    void *v1, *v2;
+    struct class_146638360 *v1;
+    struct class_14663bde0 *v2;
 
-    v1 = ((char *)((void *)this)) - 24;
-    *(ptr_u *)v1 = (void *)&g_146638358;
-    *(ptr_u *)(((char *)((void *)this)) - 8) = (void *)&g_146638320;
-    this->vt = ((struct class_146638348_vtbl *)((void *)&g_146638348));
-    ((struct class_146638360 *)((struct class_146638360 *)v1))->dtor();
+    v1 = (void *)this - 24;
+    v1->vt = (void *)&g_146638358;
+    *(ptr_u *)((void *)this - 8) = (void *)&g_146638320;
+    this->vt = (void *)&g_146638348;
+    ((struct class_146638360 *)(v1))->dtor();
     if (a2 != 0) {
         v2 = *(ptr_u *)&g_14abcc310;
-        VCALL(v2, 12)(v2, v1);
+        v2->vt->vf12__purecall(v2, v1);
     }
-    return;
+    return v1;
 }

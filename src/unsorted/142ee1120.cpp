@@ -5,7 +5,7 @@
 #include "unsorted/142eb46e0.h"
 #include "unsorted/144fcb2d0.h"
 
-void class_1463974a0::vf10(void *a2, int32_t a3, uint64_t a4, uint8_t a5)
+void *class_1463974a0::vf10(void *a2, int32_t a3, uint64_t a4, uint8_t a5)
 {
     uint64_t v1, v2;
     void *v3;
@@ -26,6 +26,5 @@ void class_1463974a0::vf10(void *a2, int32_t a3, uint64_t a4, uint8_t a5)
         v2 = a3;
         v3 = (void *)"%s %d (0x%08x)";
     }
-    sub_144fcb2d0(a2, v2, v3, v1);
-    return;
+    return (void *)sub_144fcb2d0(a2, v2, v3, v1);
 }

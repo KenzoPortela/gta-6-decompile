@@ -10,12 +10,12 @@ struct class_1465372f0 *sub_14587b340(uint64_t a1, void *a2)
     struct class_1465372f0 *v1;
     uint8_t v2;
 
-    v1 = ((struct class_1465372f0 *)(*(ptr_u *)a2));
+    v1 = *(ptr_u *)a2;
     v2 = v1->f0x10_8;
     v1->f0x8_64 = a1;
-    *(uint128_u *)(((char *)((void *)v1)) + 24) = 0;
+    *(uint128_u *)((void *)v1 + 24) = 0;
     v1->f0x28_64 = 0;
-    v1->vt = ((struct class_1465372f0_vtbl *)((void *)&g_1465372f0));
+    v1->vt = (void *)&g_1465372f0;
     v1->f0x10_8 = (v2 & 0xfc) | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 48;
     sub_14587b390(v1);

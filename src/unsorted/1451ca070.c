@@ -8,16 +8,16 @@
 #include "unsorted/1450c1db0.h"
 #include "unsorted/14520b510.h"
 
-float sub_1451ca070(struct s_1451ca070_0 *a1)
+void sub_1451ca070(struct s_1451ca070_0 *a1)
 {
     float v1, v2, v5, v64, v65;
     uint128_t v3, v4, v13, v15, v16, v18, v24, v28, v30, v32, v34, v35, v37, v39, v41, v43, v45, v47,
         v49, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v66, v67, v68, v69, v70, v71,
-        v73, v74, v75, v76, v87;
+        v73, v74, v75, v76;
     uint64_t v6, v7, v8, v9, v10, v11, v12, v14, v17, v19, v20, v21, v23, v25, v27, v29, v31, v33, v36,
-        v38, v40, v42, v44, v46, v48, v51, v78, v79, v80, v83, v86, v88;
+        v38, v40, v42, v44, v46, v48, v51, v78, v79, v80, v83, v85, v86;
     v256_t v22, v72, v77, v81, v82;
-    uint32_t v26, v84, v85;
+    uint32_t v26, v84;
     void *v50;
     uint8_t local_6a8[32];
     uint8_t local_688[608];
@@ -228,19 +228,16 @@ float sub_1451ca070(struct s_1451ca070_0 *a1)
     a1->f0x3b4_32 = a1->f0x124e8_32;
     a1->f0x3b8_32 = a1->f0x12514_32;
     a1->f0x3bc_32 = a1->f0x12540_32;
-    v85 = a1->f0x1256c_32;
-    a1->f0x3c0_32 = v85;
-    v86 = sub_144ea6020(0);
+    a1->f0x3c0_32 = a1->f0x1256c_32;
+    v85 = sub_144ea6020(0);
+    if (v85 != 0) {
+        sub_1403042e0(v85 + 672, (void *)a1 + 964);
+    }
+    v86 = sub_144ea6020(1);
     if (v86 == 0) {
-        v87 = v85;
-    } else {
-        v87 = sub_1403042e0(v86 + 672, (void *)a1 + 964);
+        return;
     }
-    v88 = sub_144ea6020(1);
-    if (v88 == 0) {
-        return as_f32((uint32_t)v87);
-    }
-    return sub_1403042e0(v88 + 672, (void *)a1 + 964);
+    sub_1403042e0(v86 + 672, (void *)a1 + 964); return;
 }
 
 void sub_1451cab60(void *a1, struct s_1451cab60_1 *a2, uint32_t a3, uint32_t a4)

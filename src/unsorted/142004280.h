@@ -12,7 +12,7 @@ struct s_140280d40_32;
 struct s_140280d40_32;
 struct s_1401fc5c0_126;
 
-float sub_142004280(struct s_142004280_0 *a1, struct s_142004280_1 *a2, struct s_142004280_2 *a3);
+void sub_142004280(struct s_142004280_0 *a1, struct s_142004280_1 *a2, struct s_142004280_2 *a3);
 
 #ifdef __cplusplus
 }

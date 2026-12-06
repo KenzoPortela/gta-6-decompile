@@ -16,7 +16,7 @@ void sub_140cfe3e0(void *a1, uint64_t a2, void *a3, uint32_t a4)
     if (a2 <= 19) {
         sub_140cfe4c0(a1, a2, *(uint64_u *)a3); return;
     }
-    if (__builtin_expect(!!(a4 == 0), 0)) {
+    if (a4 == 0) {
         local_38 = *(uint128_u *)a3;
         sub_140cfe6b0(a1, a2, &local_38);
         local_48 = *(uint128_u *)a3;
@@ -140,9 +140,10 @@ void sub_140cfe630(void *a1, uint64_t a2, uint64_t a3, void *a4, uint64_t a5)
     v1 = (void *)a5;
     v2 = a3 - 1;
     v3 = v2 >> 1;
-    if (__builtin_expect(!!((((uint32_t)a3 & 1) | (v3 ^ a2)) != 0), 0)) {
+    if ((((uint32_t)a3 & 1) | (v3 ^ a2)) != 0) {
         if (v3 <= a2) {
-            sub_143a6f2b0(a1, a2, a2, a4, v1); return;
+            v2 = a2;
+            sub_143a6f2b0(a1, v2, a2, a4, v1); return;
         }
         v4 = a2;
         do {

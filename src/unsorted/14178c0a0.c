@@ -6,17 +6,17 @@
 #include "unsorted/143dfde10.h"
 #include "unsorted/145517fb0.h"
 
-void sub_14178c0a0(struct s_14178c0a0_0 *a1)
+void *sub_14178c0a0(struct s_14178c0a0_0 *a1)
 {
     void *v1;
 
     sub_14178c0d0(a1);
     v1 = (void *)a1->f0x8_64;
     *(uint32_u *)v1 = *(uint32_u *)v1 != -1;
-    return;
+    return v1;
 }
 
-void sub_14178c0d0(struct s_14178c0d0_0 *a1)
+int32_t sub_14178c0d0(struct s_14178c0d0_0 *a1)
 {
     struct s_14178c0d0_32 *v1;
     struct s_14178c0d0_33 *v2;
@@ -33,5 +33,5 @@ void sub_14178c0d0(struct s_14178c0d0_0 *a1)
         v4 = sub_145517fb0(v2, (void *)v1 + 8);
     }
     *(uint32_u *)a1->f0x8_64 = v4;
-    return;
+    return v4;
 }

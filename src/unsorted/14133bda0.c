@@ -180,10 +180,12 @@ uint64_t sub_14133c000(struct s_14133c000_0 *a1, uint64_t a2)
     }
     if (v1 + 0x1fffff < a2) {
         v2 = a2 - *(uint64_u *)&g_1498c41b0;
-        if (v2 > 0xffffff || !((*(uint32_u *)(g_1498c41b8 + (v2 >> 21 << 2)) >> (((uint32_t)v2 >> 16) & 0x1f)) & 1)) {
-            return sub_14133c0b0((void *)a1 + 256, a2);
+        if (v2 <= 0xffffff) {
+            if ((*(uint32_u *)(g_1498c41b8 + (v2 >> 21 << 2)) >> (((uint32_t)v2 >> 16) & 0x1f)) & 1) {
+                return sub_143e20570(a1->f0x1100_64, a1->f0x1108_64, a2, 184);
+            }
         }
-        return sub_143e20570(a1->f0x1100_64, a1->f0x1108_64, a2);
+        return sub_14133c0b0((void *)a1 + 256, a2);
     }
     if (a1->f0x50_64 > a2) {
         v3 = (struct s_14133c160_0 *)a1->f0x48_64;
@@ -196,34 +198,35 @@ uint64_t sub_14133c000(struct s_14133c000_0 *a1, uint64_t a2)
 
 uint64_t sub_14133c0b0(void *a1, uint64_t a2)
 {
-    uint64_t v1, v2, v3, v6;
-    uint32_t v4;
-    void *v5;
+    uint64_t v1, v2, v3, v4, v7;
+    uint32_t v5;
+    void *v6;
 
     v1 = *(uint64_u *)&g_14abce198 >> 16;
     v2 = (a2 - *(uint64_u *)&g_14abce178) >> 16;
-    if (v2 >= v1 && *(uint8_t *)(*(uint64_u *)&g_14abce1b8 + (v2 - v1)) == 0) {
+    v3 = v2 - v1;
+    if (v2 >= v1 && *(uint8_t *)(*(uint64_u *)&g_14abce1b8 + v3) == 0) {
         return 0;
     }
-    v3 = a2 & 0xffffffffffffc000;
-    if (*(uint64_u *)(v3 + 24) != (uint64_t)a1) {
+    v4 = a2 & 0xffffffffffffc000;
+    if (*(uint64_u *)(v4 + 24) != (uint64_t)a1) {
         return 0;
     }
-    v4 = *(uint32_u *)v3;
-    if (v4 == 0) {
+    v5 = *(uint32_u *)v4;
+    if (v5 == 0) {
         return 0;
     }
-    v5 = (void *)(a2 - (a2 - v3 - 304) % v4);
-    v6 = *(uint64_u *)v5;
-    if (v6 == 0) {
+    v6 = (void *)(a2 - (a2 - v4 - 304) % v5);
+    v7 = *(uint64_u *)v6;
+    if (v7 == 0) {
         return 0;
     }
-    if (((v6 >= v3 + 0x4000) | (v6 < v3)) == 1) {
+    if (((v7 >= v4 + 0x4000) | (v7 < v4)) == 1) {
         for (;;) {
-            if (*(uint64_u *)v5 != 0xcccccccccccccccc) {
-                return (uint64_t)v5;
+            if (*(uint64_u *)v6 != 0xcccccccccccccccc) {
+                return (uint64_t)v6;
             }
-            v5 = v5 + 8;
+            v6 = v6 + 8;
         }
     }
     return 0;

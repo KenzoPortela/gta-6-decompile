@@ -23,7 +23,6 @@ struct s_140003fc0_0;
 struct s_1400155c0_1;
 struct s_141d8cbc0_33;
 
-void sub_144224c30(struct class_1465b7dc0 *self);
 void sub_144224f10(uint64_t a1, struct s_144224f10_1 *a2);
 void sub_144224f20(struct s_144224f20_0 *a1, struct s_144224f20_1 *a2, void *a3);
 void sub_144225220(uint64_t a1, struct s_144225220_1 *a2);

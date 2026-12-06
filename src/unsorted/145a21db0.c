@@ -10,7 +10,7 @@
 #include "unsorted/144ec11e0.h"
 #include "unsorted/1452247f0.h"
 
-void sub_145a21db0(struct class_1461f7d50 *a1)
+uint64_t sub_145a21db0(struct class_1461f7d50 *a1)
 {
     struct s_145224ba0_1 *v1;
     struct s_145a21db0_33 *v2;
@@ -18,7 +18,7 @@ void sub_145a21db0(struct class_1461f7d50 *a1)
 
     v1 = (struct s_145224ba0_1 *)sub_144eb3750(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v1 == NULL || (uint64_t)v1 != *(uint64_u *)&g_14ab56e38) {
-        return;
+        return (uint64_t)v1;
     }
     sub_145224aa0(local_48, v1);
     v2 = (struct s_145a21db0_33 *)sub_144ec2d10(*(uint32_u *)(a1->f0x10_64 + 156));
@@ -27,6 +27,6 @@ void sub_145a21db0(struct class_1461f7d50 *a1)
             sub_140417e80(*(uint64_u *)&g_14a9b3e18, 0x32511354, local_48);
         }
     }
-    sub_140417e80(*(uint64_u *)&g_14a9b3e18, 0x27b72dd8, local_48);
-    return;
+    v1 = (struct s_145224ba0_1 *)sub_140417e80(*(uint64_u *)&g_14a9b3e18, 0x27b72dd8, local_48);
+    return (uint64_t)v1;
 }

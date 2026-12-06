@@ -29,10 +29,13 @@ void sub_1458ca8c0(int32_t a1)
     sub_1458ca920(); return;
 }
 
-void sub_1458ca920(void)
+int32_t sub_1458ca920(void)
 {
-    *(uint32_u *)&g_14928d7b8 = *(uint32_u *)&g_14abbef40;
-    return;
+    uint32_t v1;
+
+    v1 = *(uint32_u *)&g_14abbef40;
+    *(uint32_u *)&g_14928d7b8 = v1;
+    return v1;
 }
 
 void sub_1458ca930(struct s_1458ca930_0 *a1)

@@ -25,7 +25,7 @@ int32_t sub_1419a93b0(void *a1, struct s_1419a93b0_1 *a2, uint8_t a3)
     uint8_t local_58[56];
 
     ((struct class_1463e2020 *)((struct class_1463e2020 *)local_58))->ctor_55();
-    if ((uint8_t)sub_144e681a0(a2->f0x9c_32, ((struct s_144e68240_1 *)(local_58))) == 0 || a2->f0xfa_8 != 0) {
+    if ((uint8_t)sub_144e681a0(a2->f0x9c_32, local_58) == 0 || a2->f0xfa_8 != 0) {
         return 0;
     }
     v1 = a2->f0x9c_32;
@@ -34,7 +34,7 @@ int32_t sub_1419a93b0(void *a1, struct s_1419a93b0_1 *a2, uint8_t a3)
         return 0;
     }
     if (a3 == 0) {
-        if (((uint64_t)(sub_14503f360(((struct s_1404e0980_0 *)(v2 + 64))))) != (uint64_t)a1) {
+        if (sub_14503f360(v2 + 64) != (uint64_t)a1) {
             return 0;
         }
     }
@@ -47,7 +47,7 @@ int32_t sub_1419a93b0(void *a1, struct s_1419a93b0_1 *a2, uint8_t a3)
     if ((uint8_t)sub_144f1bda0(a2->f0x68_32) != 0) {
         return 0;
     }
-    if ((uint8_t)VCALL(a2, 144)(a2, 1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 144))(a2, 1)   != 0) {
         return 0;
     }
     if ((uint8_t)sub_14502f040(a2, 0) != 0) {
@@ -71,10 +71,10 @@ int32_t sub_1419a93b0(void *a1, struct s_1419a93b0_1 *a2, uint8_t a3)
 struct class_1463e2020 *class_1463e2020::ctor_55()
 {
     this->f0x8_64 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
+    *(uint128_u *)((void *)this + 24) = 0;
     this->f0x28_64 = 0;
     this->f0x30_32 = 0xdc29aa14;
-    this->vt = ((struct class_1463e2020_vtbl *)((void *)&g_1463e2020));
+    this->vt = (void *)&g_1463e2020;
     this->f0x10_32 = 86;
     return this;
 }

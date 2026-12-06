@@ -65,7 +65,7 @@ extern uint32_t g_149dc5588;
 void sub_141306b80(void);
 void sub_141306b90(void);
 void sub_141306fe0(uint32_t a1, uint32_t a2);
-void sub_141307020(struct s_141307020_0 *a1);
+int32_t sub_141307020(struct s_141307020_0 *a1);
 float sub_1413070e0(void *a1, uint32_t a2);
 
 #ifdef __cplusplus

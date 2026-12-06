@@ -29,7 +29,7 @@ struct s_1402537f0_1;
 struct s_1402537f0_2;
 struct s_1400f62e0_33;
 
-void class_1466e2430__vf15(uint64_t a1, struct s_1402537f0_1 *a2, struct s_1402537f0_2 *a3, struct s_1402537f0_3 *a4);
+uint64_t class_1466e2430__vf15(uint64_t a1, struct s_1402537f0_1 *a2, struct s_1402537f0_2 *a3, struct s_1402537f0_3 *a4);
 
 #ifdef __cplusplus
 }

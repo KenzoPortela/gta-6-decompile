@@ -10,9 +10,9 @@ int8_t class_1463e45f0::vf4()
     uint32_t v2;
     uint8_t v3;
     struct s_1432c8070_33 *v4;
-    float v5, v8, v9;
-    uint64_t v6;
-    void *v7;
+    float v5, v9, v10;
+    uint64_t v6, v7;
+    void *v8;
 
     v1 = (struct s_1432c8070_32 *)this->f0x10_64;
     v2 = v1->f0x1c_32;
@@ -24,21 +24,22 @@ int8_t class_1463e45f0::vf4()
         if (!(v5 > v4->f0x0_f32)) {
             v3 = 0;
         } else {
-            v6 = 1;
-            v7 = ((char *)((void *)v4)) + 24;
-            v8 = v5;
+            v6 = 2 - (uint64_t)v2;
+            v7 = 1;
+            v8 = (void *)v4 + 24;
+            v9 = v5;
             for (;;) {
-                if (2 - (uint64_t)v2 + v6 == 1) {
-                    v6 = v2;
+                if (v6 + v7 == 1) {
+                    v7 = v2;
                     break;
                 }
-                v9 = *(float_u *)v7;
-                v6 = v6 + 1;
-                if (!(v9 > v8)) break;
-                v7 = ((char *)(v7)) + 12;
-                v8 = v9;
+                v10 = *(float_u *)v8;
+                v7 = v7 + 1;
+                if (!(v10 > v9)) break;
+                v8 = v8 + 12;
+                v9 = v10;
             }
-            v3 = v6 >= v2;
+            v3 = v7 >= v2;
         }
     }
     return v3;

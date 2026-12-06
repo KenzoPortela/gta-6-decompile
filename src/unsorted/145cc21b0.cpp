@@ -35,7 +35,7 @@ int32_t class_1465321e0::vf86(struct s_1400016d0_33 *a2)
         if (v3 == 0x1ffff) {
             v4 = NULL;
         } else {
-            v5 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
+            v5 = *(ptr_u *)&g_14abb6918;
             v6 = v3 & 0x1ffff;
             v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
             if ((~v7 & v5->f0x30_32) != 0) {
@@ -50,9 +50,9 @@ int32_t class_1465321e0::vf86(struct s_1400016d0_33 *a2)
         if ((uint8_t)sub_144fe0120(a2, v4, 1, (__clobbered_r9 & 0xffffffffffffff00) | 1, 1, 1) != 0) {
             v1 = 91;
         } else {
-            v9 = ((uint64_t)(sub_144f01400(a2->f0x9c_32)));
+            v9 = sub_144f01400(a2->f0x9c_32);
             if (v9 != 0) {
-                v10 = (struct s_144f3add0_0 *)sub_144f01450(((struct s_1402112f0_0 *)(v9 + 16)));
+                v10 = (struct s_144f3add0_0 *)sub_144f01450(v9 + 16);
                 if (v10 != NULL) {
                     if ((uint8_t)sub_144f3ad40(v10) != 0) {
                         return 13;

@@ -37,8 +37,8 @@ struct s_141bbaa90_0;
 struct class_146384d40;
 
 void sub_141bba9c0(struct s_141bba9c0_0 *a1);
-int32_t sub_141bbaa90(struct s_141bbaa90_0 *a1);
-int32_t sub_141bbab10(struct s_141bbab10_0 *a1, uint32_t a2);
+void sub_141bbaa90(struct s_141bbaa90_0 *a1);
+void sub_141bbab10(struct s_141bbab10_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

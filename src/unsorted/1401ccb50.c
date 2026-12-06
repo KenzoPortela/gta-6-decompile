@@ -2,13 +2,13 @@
 #include "imports.h"
 #include "unsorted/1401ccb50.h"
 
-uint128_t sub_1401ccb50(void *a1, void *a2, struct s_1401ccb50_2 *a3)
+void sub_1401ccb50(void *a1, void *a2, struct s_1401ccb50_2 *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
         v40, v41, v42, v43;
 
-    if (__builtin_expect(!!(a3->f0x714_8 != 1), 0)) {
+    if (a3->f0x714_8 != 1) {
         v1 = *(uint128_t *)((void *)a3 + 1360);
         v2 = *(uint128_t *)((void *)a3 + 240);
         v3 = *(uint128_t *)((void *)a3 + 208);
@@ -58,5 +58,5 @@ uint128_t sub_1401ccb50(void *a1, void *a2, struct s_1401ccb50_2 *a3)
     }
     *(uint128_t *)a1 = v31;
     *(uint128_t *)a2 = v32;
-    return v32;
+    return;
 }

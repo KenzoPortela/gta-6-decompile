@@ -4,13 +4,13 @@
 #include "unsorted/140006410.h"
 #include "unsorted/1451d2260.h"
 
-void sub_145a3e880(void *a1, struct s_1451d2260_0 *a2)
+int32_t sub_145a3e880(void *a1, struct s_1451d2260_0 *a2)
 {
-    sub_145a3e890(a1, a2); return;
+    return sub_145a3e890(a1, a2);
 }
 
-void sub_145a3e890(void *a1, struct s_1451d2260_0 *a2)
+int32_t sub_145a3e890(void *a1, struct s_1451d2260_0 *a2)
 {
     sub_1451d2260(a2, a1 + 8, 4);
-    sub_1451d2260(a2, a1 + 12, 16); return;
+    return sub_1451d2260(a2, a1 + 12, 16);
 }

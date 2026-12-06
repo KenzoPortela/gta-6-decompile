@@ -7,7 +7,7 @@
 void class_1465a95e0::vf7(uint32_t a2, uint8_t a3)
 {
     uint32_t v1, v2, v4;
-    uint64_t v3, v6;
+    uint64_t v3, v6, v7;
     void *v5;
 
     if (a2 > 10) {
@@ -30,11 +30,12 @@ void class_1465a95e0::vf7(uint32_t a2, uint8_t a3)
     v4 = *(uint32_u *)(g_1499f9ab4 + v3);
     if (v4 != 0) {
         v5 = *(ptr_u *)(g_1499f9ab8 + v3);
-        v6 = 0;
+        v6 = (uint64_t)v4 << 2;
+        v7 = 0;
         do {
-            sub_140835b70(((struct class_146629d10 *)(this)), *(uint32_u *)(((char *)(v5)) + v6), a3);
-            v6 = v6 + 4;
-        } while ((uint64_t)v4 << 2 != v6);
+            sub_140835b70(((struct class_146629d10 *)(this)), *(uint32_u *)(((char *)(v5)) + v7), a3);
+            v7 = v7 + 4;
+        } while (v6 != v7);
     }
     return;
 }

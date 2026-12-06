@@ -26,8 +26,8 @@ void sub_140a87ea0(struct s_140a87ea0_0 *a1)
             v4 = a1->f0x1c_32;
         }
         v3 = v3 + 1;
-        if (v3 >= v4) break;
         v2 = v2 + 8;
+        if (v3 >= v4) break;
     }
     return;
 }

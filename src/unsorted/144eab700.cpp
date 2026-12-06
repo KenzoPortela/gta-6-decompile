@@ -6,36 +6,38 @@
 #include "unsorted/140134e10.h"
 #include "unsorted/144e40400.h"
 
-void class_1466d16a0::sub_144eab700()
+int32_t class_1466d16a0::sub_144eab700()
 {
-    uint32_t v1, v2, v9;
-    uint64_t v3, v8;
-    void *v4, *v6, *v7;
-    int32_t v5;
+    struct class_1466d16a0 *self = this;
+    uint32_t v1, v2, v3, v11, v12;
+    uint64_t v4, v10;
+    void *v5, *v7, *v8, *v9;
+    int32_t v6;
 
-    v1 = this->f0x29778_32;
-    this->f0x29778_32 = v1 + 1;
-    if (v1 >= this->f0x29744_32) {
-        return;
+    v1 = atomic_add32((uint64_t)&self->f0x29778_32, 1);
+    v2 = self->f0x29744_32;
+    if (v1 >= v2) {
+        return v2;
     }
-    v2 = v1;
+    v3 = v1;
     do {
-        v3 = this->f0x29748_64 + ((uint64_t)(~v2 + this->f0x29744_32) << 4);
-        v4 = (void *)sub_144e40400(*(uint32_u *)v3);
-        if (v4 == NULL) goto continue_b5;
-        v5 = *(uint32_u *)(v3 + 4);
-        v6 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)v4 + 56) + ((uint64_t)(uint32_t)v5 << 3));
-        v7 = ((char *)(v4)) + (int64_t)v5 * 12 + 8;
-        v8 = *(uint64_u *)(*(uint64_u *)v6 + 48);
-        if (v8 != (uint64_t)class_1466d1590__vf6) {
-            ((fn_t)v8)(v6, v4, v7);
+        v4 = self->f0x29748_64 + ((uint64_t)(~v3 + self->f0x29744_32) << 4);
+        v5 = (void *)sub_144e40400(*(uint32_u *)v4);
+        if (v5 == NULL) goto continue_b5;
+        v6 = *(uint32_u *)(v4 + 4);
+        v7 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)v5 + 56) + ((uint64_t)(uint32_t)v6 << 3));
+        v8 = v5 + (int64_t)v6 * 12 + 8;
+        v9 = *(ptr_u *)v7;
+        v10 = *(uint64_u *)(v9 + 48);
+        if (v10 != (uint64_t)class_1466d1590__vf6) {
+            ((fn_t)v10)(v7, v5, v8);
         } else {
-            class_1466d1590__vf6(((uint64_t)((struct class_1466d1590 *)__noarg)), __noarg, v7);
+            class_1466d1590__vf6((struct class_1466d1590 *)__noarg, v9, v8);
         }
     continue_b5:
-        v9 = this->f0x29778_32;
-        this->f0x29778_32 = v9 + 1;
-        v2 = v9;
-    } while (v2 < this->f0x29744_32);
-    return;
+        v11 = atomic_add32((uint64_t)&self->f0x29778_32, 1);
+        v12 = self->f0x29744_32;
+        v3 = v11;
+    } while (v3 < v12);
+    return v12;
 }

@@ -5,17 +5,19 @@
 #include "unsorted/140062f20.h"
 #include "unsorted/1404b8350.h"
 
-void class_146675a50::vf2(struct s_140004ce0_1 *a2)
+uint64_t class_146675a50::vf2(struct s_140004ce0_1 *a2)
 {
     uint32_t v1;
+    void *v2;
 
     v1 = a2->f0x8_32;
     if (v1 == 0x1000f) {
-        *(uint8_t *)a2->f0x0_64 = 1;
-        return;
+        v2 = (void *)a2->f0x0_64;
+        *(uint8_t *)v2 = 1;
+        return (uint64_t)v2;
     }
     if (v1 == 0x1000c || v1 == 0x110015) {
-        ((struct class_14668b200 *)(this))->sub_1404b8700(((struct class_146676680 *)(*(uint64_u *)a2->f0x0_64))); return;
+        return ((struct class_14668b200 *)(this))->sub_1404b8700(*(uint64_u *)a2->f0x0_64);
     }
-    return;
+    return v1;
 }

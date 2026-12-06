@@ -8,7 +8,7 @@ extern "C" {
 #define s_142b66c30_34 s_140003a10_33
 #define s_142b66c30_35 s_140003fc0_33
 #define s_142b66c30_36 s_140003a10_33
-#define s_142b66c30_37 s_141643740_34
+#define s_142b66c30_37 s_142b51f40_0
 #define s_142b66c30_38 s_141288c50_33
 #define s_142b66c30_39 s_1400065c0_32
 #define s_142b66c30_40 s_140158c60_2

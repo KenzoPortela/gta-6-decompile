@@ -73,10 +73,10 @@ int8_t sub_144a5cac0(void *a1, struct s_144a5cac0_1 *a2);
 void sub_144a5cb30(void *a1, uint128_t a2);
 int32_t sub_144a5cb70(struct s_145098110_0 *a1, struct s_144a5cb70_1 *a2);
 int32_t sub_144a5cc00(struct s_145098110_0 *a1, struct s_144a5cc00_1 *a2);
-struct s_144a5cc90_1 *sub_144a5cc90(struct s_144a5cc90_0 *a1, struct s_144a5cc90_1 *a2);
+void sub_144a5cc90(struct s_144a5cc90_0 *a1, struct s_144a5cc90_1 *a2);
 void sub_144a5cdb0(void *a1, int64_t a2, uint64_t a3, struct class_1466cdbb0 *a4);
 void sub_144a5cff0(struct s_144a5cff0_0 *a1, struct s_144a5cff0_1 *a2);
-void *sub_144a5d160(struct s_144a5d160_0 *a1, void *a2);
+void sub_144a5d160(struct s_144a5d160_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

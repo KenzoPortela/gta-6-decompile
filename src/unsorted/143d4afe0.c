@@ -6,7 +6,7 @@
 #include "unsorted/14120ab50.h"
 #include "unsorted/14120abc0.h"
 
-void sub_143d4afe0(struct s_143d4afe0_0 *a1)
+uint64_t sub_143d4afe0(struct s_143d4afe0_0 *a1)
 {
     struct s_143d4afe0_32 *v1;
     float v2;
@@ -20,7 +20,7 @@ void sub_143d4afe0(struct s_143d4afe0_0 *a1)
     VCALL(v1, 76)(v1, &local_68, 0, 0, 0, 0, 1, 0, 1, 1, 1);
     v3 = (struct s_14120abc0_0 *)sub_14120ab50(a1->f0x30_32);
     if (v3 != NULL) {
-        sub_14120abc0(v3, a1->f0x0_64, (__clobbered_r8 & 0xffffffffffffff00) | 1, 0, 1);
+        v3 = (struct s_14120abc0_0 *)sub_14120abc0(v3, a1->f0x0_64, (__clobbered_r8 & 0xffffffffffffff00) | 1, 0, 1);
     }
-    return;
+    return (uint64_t)v3;
 }

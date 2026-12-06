@@ -10,7 +10,7 @@
 void sub_145827610(void)
 {
     uint16_t v1;
-    uint64_t v2;
+    uint64_t v2, v6;
     struct s_145827610_32 *v3;
     uint32_t v4, v5;
 
@@ -42,8 +42,9 @@ void sub_145827610(void)
             sub_1403658c0(&g_14a9f69e0, (uint32_t)v2);
         }
     L_b5:
+        v6 = v2 - 1;
         if (v2 + 1 < 2) break;
-        v2 = v2 - 1;
+        v2 = v6;
     }
     sub_144d9dab0(&g_14a9fbde8); return;
 }

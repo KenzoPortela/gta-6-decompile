@@ -37,19 +37,20 @@ int32_t sub_14132b8a0(struct s_1453f7240_0 *a1, void *a2, uint32_t a3)
 
 int32_t sub_14132b930(void *a1, uint16_t a2, uint32_t a3)
 {
-    uint64_t v1, v3;
-    uint32_t v2;
+    uint64_t v1, v2, v4;
+    uint32_t v3;
 
     if (a2 != 0) {
-        v1 = 0;
+        v1 = (uint32_t)a2 << 3;
         v2 = 0;
+        v3 = 0;
         for (;;) {
-            v3 = v1 + 8;
-            v2 = v2 + (*(uint32_u *)(*(uint64_u *)(a1 + v1) + 16) == a3);
-            if ((uint32_t)a2 << 3 == v3) {
-                return v2;
+            v4 = v2 + 8;
+            v3 = v3 + (*(uint32_u *)(*(uint64_u *)(a1 + v2) + 16) == a3);
+            if (v1 == v4) {
+                return v3;
             }
-            v1 = v3;
+            v2 = v4;
         }
     }
     return 0;

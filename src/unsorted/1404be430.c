@@ -23,7 +23,7 @@ void sub_1404be430(struct s_1404be430_0 *a1)
     if (v2 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v2, 1)(v2, 0xbf99a174)   != 0 && v2->f0xd8_64 != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, 0xbf99a174)   != 0 && v2->f0xd8_64 != 0) {
         if ((uint8_t)sub_1404be500(a1) == 0) {
             v3 = *(uint32_u *)&g_14875c064;
             if (v3 != *(uint32_u *)&g_14875c060) {

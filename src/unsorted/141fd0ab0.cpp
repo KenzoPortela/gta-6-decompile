@@ -54,7 +54,7 @@ int8_t class_146342a00::sub_141fd0ab0()
     }
     v8 = (void *)this->f0x2e0_64;
     if (v8 != NULL) {
-        if ((uint8_t)VCALL(v8, 0)(v8, 0x6b5eea68)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0x6b5eea68)   != 0) {
             v9 = this->vt->vf148__purecall(this);
             if ((uint8_t)v9 != 0) {
                 return 1;

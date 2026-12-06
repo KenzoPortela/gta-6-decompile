@@ -16,9 +16,11 @@ struct class_146509be0 { union { struct class_146509be0_vtbl *vt; uint64_t f0x0_
 struct class_146509be0 * ctor(); struct class_146509be0 * deleting_dtor(uint32_t a2); void dtor();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146509be0) == 1040, "");
+_Static_assert(sizeof(struct class_146509be0) == 1640, "");
 
-void sub_143780dd0(void);
+struct class_146509be0;
+
+struct class_146509be0 *sub_143780dd0(void);
 
 #ifdef __cplusplus
 }

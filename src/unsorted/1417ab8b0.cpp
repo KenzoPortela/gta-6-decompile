@@ -40,7 +40,7 @@ int32_t class_1461a9290::vf9(uint8_t a2)
             if ((uint8_t)sub_1422fff80(v2, &local_20) == 0) {
                 v1 = NULL;
             } else {
-                sub_142300060(((struct s_1400df830_33 *)(local_20)));
+                sub_142300060(local_20);
             }
         }
     }

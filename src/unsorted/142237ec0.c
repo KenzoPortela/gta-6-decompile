@@ -13,10 +13,10 @@
 int32_t sub_142237ec0(struct s_142237ec0_0 *a1, struct s_142237ec0_1 *a2, float a3, void *a4)
 {
     uint128_t v1, v6, v7, v11, v12, v13, v14, v15;
-    float v2, v3, v4, v8, v17, v18;
+    float v2, v3, v4, v8, v16, v18, v19, v20;
     uint64_t v5, v10;
     struct s_144e40a00_0 *v9;
-    uint32_t v16;
+    uint32_t v17;
     uint128_t local_a8;
     uint128_t local_98;
     uint8_t local_88[16];
@@ -59,15 +59,17 @@ int32_t sub_142237ec0(struct s_142237ec0_0 *a1, struct s_142237ec0_1 *a2, float 
     if ((v5 >> 16) & 1) {
         return 0;
     }
+    v16 = v3 - v4;
     if ((~a1->f0xa4_32 & 0x7ffe) != 0) {
-        v16 = a1->f0xa0_32;
-        if ((uint8_t)sub_144d9d7a0((uint16_t)v16, v16 >> 16) != 0) {
-            v17 = 1.0f;
-            v18 = 0.5f;
-            return v17 + v18 > as_f32(as_u32(v3 - v4) & 0x7fffffff) ? (uint32_t)0 : 38;
+        v17 = a1->f0xa0_32;
+        if ((uint8_t)sub_144d9d7a0((uint16_t)v17, v17 >> 16) != 0) {
+            v18 = 1.0f;
+            v19 = 0.5f;
+            return v18 + v19 > as_f32(as_u32(v16) & 0x7fffffff) ? (uint32_t)0 : 38;
         }
     }
-    v18 = f32_min_x86(2.9f, f32_sqrt(v8) * as_f32((uint32_t)as_u128(tanf(0.5235988f))));
-    v17 = 1.5f;
-    return v17 + v18 > as_f32(as_u32(v3 - v4) & 0x7fffffff) ? (uint32_t)0 : 38;
+    v20 = f32_sqrt(v8);
+    v19 = f32_min_x86(2.9f, v20 * as_f32((uint32_t)as_u128(tanf(0.5235988f))));
+    v18 = 1.5f;
+    return v18 + v19 > as_f32(as_u32(v16) & 0x7fffffff) ? (uint32_t)0 : 38;
 }

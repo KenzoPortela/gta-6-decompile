@@ -7,12 +7,12 @@
 
 struct class_14663e220 *sub_142155a30(struct class_14663e220 *a1, uint32_t a2)
 {
-    void *v1;
+    struct class_14663bde0 *v1;
 
     ((struct class_14663e220 *)(a1))->ctor_2();
     if (a2 != 0) {
         v1 = *(ptr_u *)&g_14abcc310;
-        VCALL(v1, 12)(v1, a1);
+        v1->vt->vf12__purecall(v1, a1);
     }
     return a1;
 }

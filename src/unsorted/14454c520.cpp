@@ -87,7 +87,7 @@ void class_14662af30::vf2()
     local_c8 = xmm8;
     local_d8 = xmm7;
     local_e8 = xmm6;
-    v1 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
+    v1 = *(uint32_u *)(sub_140007d70(this->f0x40_64) + 156);
     v2 = (struct s_144ec2da0_0 *)sub_144ec2d10(v1);
     if (v2 == NULL) {
         v3 = *(uint64_u *)(this->f0x48_64 + 16);
@@ -120,5 +120,5 @@ void class_14662af30::vf2()
     local_4b0 = v3 + 76;
     local_498 = u128(0x8000000080000000, 0x8000000080000000);
     local_520 = (uint64_t)local_10e;
-    __indirect_jump(0x14454c773,   local_4a8,   local_4a0,   v5,   0,   v3,   v5,   ((char *)((void *)this)) + 104,   local_4b0,   0x14454c773,   &g_146768fdc);
+    __indirect_jump(0x14454c773,   local_4a8,   local_4a0,   v5,   0,   v3,   v5,   (void *)this + 104,   local_4b0,   0x14454c773,   &g_146768fdc);
 }

@@ -74,6 +74,8 @@ struct s_144325780_33 {
 _Static_assert(sizeof(struct s_144325780_33) == 8, "");
 
 struct class_14659e650;
+struct class_1465d31a0;
+struct class_1465d3200;
 struct s_14004dc20_0;
 struct s_14002dec0_36;
 struct s_140001440_32;
@@ -84,12 +86,12 @@ extern uint64_t g_146cbe308;
 
 int32_t class_1465d3260__vf4(uint64_t a1, struct s_1443256e0_1 *a2);
 void sub_144325780(struct s_144325780_0 *a1);
-void sub_144325810(void);
+struct class_1465d3200 *sub_144325810(void);
 int8_t class_1465d3200__vf1(uint64_t a1, uint32_t a2);
 void *class_1465d3200__vf2(uint64_t a1, void *a2);
 int32_t class_1465d3200__vf4(uint64_t a1, struct s_14004dc20_0 *a2);
 struct class_14659e650 *class_1465d3200__vf10(void);
-void sub_1443258e0(void);
+struct class_1465d31a0 *sub_1443258e0(void);
 int8_t class_1465d31a0__vf1(uint64_t a1, uint32_t a2);
 void *class_1465d31a0__vf2(uint64_t a1, void *a2);
 int32_t class_1465d31a0__vf4(uint64_t a1, struct s_14004dc20_0 *a2);

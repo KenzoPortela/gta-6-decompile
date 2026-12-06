@@ -28,12 +28,15 @@ void *sub_14175ee50(struct s_14175ee50_0 *a1, uint8_t a2)
         v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v4 != NULL) {
             v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-            if (((v5 >> 17) & 0x3ff) == v2 >> 22 && (v6 = v4->f0x30_32, (v5 & v6) == v6)) {
-                v7 = (void *)v4->f0x0_64;
-                if (v7 != NULL) {
-                    local_48 = *(uint128_t *)(v7 + (uint32_t)v3 * v4->f0x8_32 + 112);
-                    sub_144dc3790(&local_48, &local_28);
-                    v1 = local_28;
+            if (((v5 >> 17) & 0x3ff) == v2 >> 22) {
+                v6 = v4->f0x30_32;
+                if ((v5 & v6) == v6) {
+                    v7 = (void *)v4->f0x0_64;
+                    if (v7 != NULL) {
+                        local_48 = *(uint128_t *)(v7 + (uint32_t)v3 * v4->f0x8_32 + 112);
+                        sub_144dc3790(&local_48, &local_28);
+                        v1 = local_28;
+                    }
                 }
             }
         }
@@ -68,7 +71,8 @@ void *sub_14175ef10(struct s_14175ef10_0 *a1, void *a2, uint8_t a3)
             v7 = *(ptr_u *)&g_14abb6918;
             v8 = v6 & 0x1ffff;
             v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
-            if ((~v9 & v7->f0x30_32) != 0 || (v9 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b14;
+            if ((~v9 & v7->f0x30_32) != 0) goto continue_b14;
+            if ((v9 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b14;
             v10 = (void *)v7->f0x0_64;
             if (v10 == NULL) goto continue_b14;
             v11 = v10 + v8 * v7->f0x8_32;
@@ -84,10 +88,10 @@ void *sub_14175ef10(struct s_14175ef10_0 *a1, void *a2, uint8_t a3)
             v14 = v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7));
             v15 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));
             v16 = ((as_f32(v4) > as_f32((uint32_t)v15)) | (v3 == NULL)) != 0;
+            v3 = v16 ? v11 : v3;
             if (!v16) {
                 v15 = v4;
             }
-            v3 = v16 ? v11 : v3;
             v4 = v15;
         continue_b14:
             v17 = v2 + 1;

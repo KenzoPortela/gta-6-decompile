@@ -26,7 +26,7 @@ void sub_140866a30(struct s_140866a30_0 *a1)
     v3 = (void *)a1->f0x8_64;
     if (v3 != NULL) {
         sub_140866ae0(*(uint64_u *)v3);
-        sub_144d9c130(v3); return;
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 216); return;
     }
     return;
 }

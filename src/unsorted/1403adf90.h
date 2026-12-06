@@ -181,12 +181,29 @@ struct s_1403aedc0_0 {
     uint64_t f0x8_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1403aedc0_0) == 16, "");
-struct s_1403aedc0_32 {
+struct s_1403aedc0_16 {
     uint8_t _pad_0x0[8];
     uint64_t f0x8_64;
     uint32_t f0x10_32;
     uint32_t f0x14_32;
     uint64_t f0x18_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1403aedc0_16) == 32, "");
+struct s_1403aedc0_32 {
+    union {
+        struct __attribute__((packed)) {
+            uint64_t f0x0_64;
+            uint32_t f0x8_32;
+            uint32_t f0xc_32;
+            uint32_t f0x10_32;
+            uint32_t f0x14_32;
+            uint64_t f0x18_64;
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad1_0x0[8];
+            uint64_t f0x8_64;
+        };
+    };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1403aedc0_32) == 32, "");
 struct s_1403aef50_32 {
@@ -542,14 +559,14 @@ int8_t sub_1403ae680(int8_t a1);
 int8_t sub_1403ae6d0(uint64_t a1);
 void sub_1403ae6e0(struct s_1403ae6e0_0 *a1, uint32_t a2);
 void sub_1403ae7e0(struct class_14646e990 *a1);
-int32_t sub_1403aea70(uint8_t a1, struct s_1403aea70_1 *a2, struct s_1403aea70_2 *a3, uint8_t a4);
+void sub_1403aea70(uint8_t a1, struct s_1403aea70_1 *a2, struct s_1403aea70_2 *a3, uint8_t a4);
 void sub_1403aedc0(struct s_1403aedc0_0 *a1, uint32_t a2);
 void sub_1403aef50(int8_t a1, struct s_1403aef50_1 *a2, uint64_t a3);
-void sub_1403af0b0(struct s_1403af0b0_0 *a1, struct s_1403af0b0_1 *a2, struct s_1403af0b0_2 *a3, void *a4, uint8_t a5);
+int8_t sub_1403af0b0(struct s_1403af0b0_0 *a1, struct s_1403af0b0_1 *a2, struct s_1403af0b0_2 *a3, void *a4, uint8_t a5);
 __regs_t sub_1403afa00(struct s_1403afa00_0 *a1, void *a2, void *a3);
 void sub_1403b00a0(struct s_1403b00a0_0 *a1);
 void sub_1403b0180(struct s_1403b0180_0 *a1, struct class_14646e990 *a2, void *a3, uint32_t a4, uint64_t a5);
-int32_t sub_1403b1570(struct s_1403b1570_0 *a1, struct s_1403b1570_1 *a2);
+void sub_1403b1570(struct s_1403b1570_0 *a1, struct s_1403b1570_1 *a2);
 
 #ifdef __cplusplus
 }

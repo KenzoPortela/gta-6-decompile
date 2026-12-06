@@ -9,7 +9,7 @@ struct class_146677e40 *class_146677e40::vf0(uint32_t a2)
 {
     this->ctor_2();
     if (a2 != 0) {
-        sub_14021e940(((struct class_14668b560 *)(this)));
+        sub_14021e940(this);
     }
     return this;
 }

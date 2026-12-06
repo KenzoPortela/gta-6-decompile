@@ -22,7 +22,7 @@ int8_t sub_1407e69b0(struct s_1407e69b0_0 *a1)
     struct s_1407e69b0_32 *v2, *v7;
     struct s_1407e69b0_33 *v3;
     struct s_1407e69b0_34 *v4;
-    uint32_t v5, v10;
+    uint32_t v5, v10, v12;
     uint128_t v6;
     uint64_t v8, v11;
     uint8_t v9;
@@ -53,7 +53,7 @@ int8_t sub_1407e69b0(struct s_1407e69b0_0 *a1)
             if ((uint8_t)sub_144dd12a0(v9, *(uint32_u *)(v8 + 156), &local_ac) != 0) {
                 v10 = local_ac;
                 v11 = *(uint64_u *)(*(uint64_u *)(g_14a951468 + ((uint64_t)v9 << 3)) + 16) + ((uint64_t)(v10 >> 5) << 2);
-                *(uint32_u *)v11 = *(uint32_u *)v11 | ((uint32_t)1 << ((uint8_t)v10 & 0x1f));
+                v12 = atomic_or32(v11, (uint32_t)1 << ((uint8_t)v10 & 0x1f));
             }
         }
     }

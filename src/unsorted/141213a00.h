@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_141213a00_0 s_140095400_0
-#define s_141213a00_35 s_140096f50_41
+#define s_141213a00_35 s_140096f50_37
 
 struct s_141213a00_32 {
     uint8_t _pad_0x0[16];
@@ -24,8 +24,8 @@ _Static_assert(sizeof(struct s_141213a00_34) == 64, "");
 
 struct s_140095400_0;
 
-void sub_141213a00(struct s_141213a00_0 *a1);
-uint64_t sub_141213a90(void *a1);
+void *sub_141213a00(struct s_141213a00_0 *a1);
+void *sub_141213a90(void *a1);
 
 #ifdef __cplusplus
 }

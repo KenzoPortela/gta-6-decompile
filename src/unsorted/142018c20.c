@@ -9,7 +9,7 @@
 #include "unsorted/144e74ba0.h"
 #include "unsorted/144e8b4f0.h"
 
-uint128_t sub_142018c20(struct s_142018c20_0 *a1, uint64_t a2)
+void sub_142018c20(struct s_142018c20_0 *a1, uint64_t a2)
 {
     float v1, v2;
     uint8_t v3;
@@ -39,7 +39,7 @@ uint128_t sub_142018c20(struct s_142018c20_0 *a1, uint64_t a2)
         a1->f0x178_32 = v6;
         a1->f0x17c_8 = 1;
         a1->f0x180_32 = (uint32_t)v_shuffle32x4(v13, v13, 2, 3, 4, 5) ^ 0x80000000;
-        return ((uint64_t (*)(FD_ANYARGS))sub_140958e70)(a1, a2);
+        sub_140958e70(a1, a2); return;
     }
-    return (uint128_t)as_u32(v1);
+    return;
 }

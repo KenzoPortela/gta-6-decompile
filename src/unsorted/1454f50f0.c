@@ -21,9 +21,8 @@ int8_t sub_1454f50f0(struct s_1454f50f0_0 *a1)
     }
     if ((uint32_t)v5 != (uint32_t)(v1 >> 32)) {
         if (v1 == 0xffffffff00000000) {
-            v6 = a1->f0x0_64;
+            v6 = atomic_cas64((uint64_t)a1, 0xffffffff00000000, (v5 << 32) + 1);
             v7 = v6 == 0xffffffff00000000;
-            a1->f0x0_64 = v7 ? (v5 << 32) + 1 : v6;
             if (v6 == 0xffffffff00000000) {
                 a1->f0x10_32 = 1;
                 return 1;

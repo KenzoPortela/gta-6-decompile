@@ -12,5 +12,5 @@ uint64_t sub_1448e86f0(void *a1, struct s_1448e86f0_1 *a2)
     if (v1 == NULL) {
         return   (uint64_t)a1;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_14021e9c0)(v1, *(uint8_t *)a1);
+    return sub_14021e9c0(v1, *(uint8_t *)a1);
 }

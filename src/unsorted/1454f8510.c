@@ -13,9 +13,9 @@ void sub_1454f8510(struct class_1466236e8 *a1)
     struct s_1454f8510_32 *v1;
     int32_t v2, v5, v8, v10;
     uint16_t v3, v6;
-    uint64_t v4, v7, v9, v13;
+    uint64_t v4, v7, v9, v12, v14;
     void *v11;
-    float v12, v14;
+    float v13, v15;
     uint8_t local_68[37];
 
     sub_14111faa0(a1);
@@ -48,14 +48,15 @@ void sub_1454f8510(struct class_1466236e8 *a1)
     v10 = a1->f0x20_32;
     if (v10 >= 1) {
         v11 = (void *)a1->f0x18_64;
-        v12 = 0.0f;
-        v13 = 0;
+        v12 = (int64_t)v10 * 112;
+        v13 = 0.0f;
+        v14 = 0;
         do {
-            v14 = v12 + *(float_u *)(v11 + v13 + 96);
-            v13 = v13 + 112;
-            a1->f0xac_f32 = v14;
-            v12 = v14;
-        } while ((uint64_t)((int64_t)v10 * 112) != v13);
+            v15 = v13 + *(float_u *)(v11 + v14 + 96);
+            v14 = v14 + 112;
+            a1->f0xac_f32 = v15;
+            v13 = v15;
+        } while (v12 != v14);
     }
     return;
 }

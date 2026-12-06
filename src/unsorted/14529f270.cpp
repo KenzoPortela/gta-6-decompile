@@ -14,7 +14,7 @@ __regs_t class_1463fabe0::vf3()
     struct s_14529f2d0_0 *v1;
 
     if (this->f0xf5_8 == 1) {
-        sub_14529f2e0(((struct s_140188910_0 *)(sub_144fe39f0(*(uint32_u *)(this->f0x458_64 + 156)))));
+        sub_14529f2e0(sub_144fe39f0(*(uint32_u *)(this->f0x458_64 + 156)));
         xmm0 = __clobbered_xmm0;
     }
     v1 = (struct s_14529f2d0_0 *)sub_1450572a0(*(uint32_u *)(this->f0x458_64 + 156));
@@ -33,5 +33,5 @@ void sub_14529f2d0(struct s_14529f2d0_0 *a1)
 void sub_14529f2e0(struct s_14529f2e0_0 *a1)
 {
     a1->f0x64_32 = 0;
-    sub_14529f2f0(((struct class_146377e70 *)(a1))); return;
+    sub_14529f2f0(a1); return;
 }

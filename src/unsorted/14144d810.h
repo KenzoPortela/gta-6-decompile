@@ -108,8 +108,8 @@ struct class_1461fd800;
 struct s_14144d810_0;
 struct s_14144d810_0;
 
-void sub_14144d810(struct s_14144d810_0 *a1);
-void sub_14144d920(struct s_140054d50_0 *a1, void *a2);
+int32_t sub_14144d810(struct s_14144d810_0 *a1);
+int32_t sub_14144d920(struct s_140054d50_0 *a1, void *a2);
 void sub_14144d940(struct s_14144d940_0 *a1);
 
 #ifdef __cplusplus

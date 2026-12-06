@@ -29,7 +29,8 @@ void sub_14058ec70(struct class_1461f5dd0 *a1)
             }
             if ((uint8_t)sub_145bb93a0(v1, 0.66f) != 0) {
                 if ((a1->f0x3d_8 & 1) != 0) {
-                    sub_145309ff0(a1, 9); return;
+                    v4 = 9;
+                    sub_145309ff0(a1, v4); return;
                 }
                 if ((int8_t)a1->f0x38_8 > -1) {
                     v4 = 4 - (uint32_t)(uint8_t)sub_14114fdc0(v1);
@@ -47,8 +48,10 @@ void sub_14058ec70(struct class_1461f5dd0 *a1)
     }
     if (!v2) {
         if ((uint8_t)sub_14149f390(v1, 0, 0) != 0) {
-            sub_145309ff0(a1, 5); return;
+            v4 = 5;
+            sub_145309ff0(a1, v4); return;
         }
     }
-    sub_145309ff0(a1, 1); return;
+    v4 = 1;
+    sub_145309ff0(a1, v4); return;
 }

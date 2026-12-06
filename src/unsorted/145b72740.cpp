@@ -3,60 +3,67 @@
 #include "unsorted/145b72740.h"
 #include "unsorted/14056e730.h"
 
-void class_1463a0480::vf20()
+uint64_t class_1463a0480::vf20()
 {
-    sub_145b72750(((struct s_14056f380_0 *)(((char *)((void *)this)) + 24))); return;
+    return sub_145b72750((void *)this + 24);
 }
 
-void sub_145b72750(struct s_145b72750_0 *a1)
+uint64_t sub_145b72750(struct s_145b72750_0 *a1)
 {
-    int32_t v1, v6, v7;
-    void *v2, *v5, *v8;
-    uint64_t v3;
+    int32_t v1, v7, v8;
+    void *v2, *v6, *v9;
+    uint64_t v3, v5;
     struct s_145b72750_32 *v4;
-    int64_t v9;
+    int64_t v10;
 
     v1 = a1->f0x38_32;
     if (v1 <= 0) {
-        return;
+        return (uint32_t)v1;
     }
     v2 = (void *)a1->f0x30_64;
     v3 = 0;
     for (;;) {
-        v4 = ((struct s_145b72750_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
-        if (v4 != NULL) break;
+        v4 = *(ptr_u *)(v2 + (v3 << 3));
+        if (v4 != NULL) {
+            v5 = (uint32_t)v1;
+            break;
+        }
         v3 = v3 + 1;
         if ((uint32_t)v1 == v3) {
-            return;
+            return (uint32_t)v1;
         }
     }
     for (;;) {
-        v5 = (void *)v4->f0x8_64;
-        if (v5 != NULL) {
-            if ((uint8_t)VCALL(v5, 1)(v5, 0)   == 0) {
-                VCALL(v5, 14)(v5);
+        v6 = (void *)v4->f0x8_64;
+        if (v6 != NULL) {
+            v5 = VCALL(v6, 1)(v6, 0);
+            if ((uint8_t)v5 == 0) {
+                v5 = VCALL(v6, 14)(v6);
             }
         }
         v4 = (struct s_145b72750_32 *)v4->f0x10_64;
         if (v4 == NULL) {
-            v6 = a1->f0x38_32;
-            v7 = v3 + 1;
-            if (v7 < v6) {
-                v8 = (void *)a1->f0x30_64;
-                v9 = (int64_t)v7 + 1;
+            v7 = a1->f0x38_32;
+            v8 = v3 + 1;
+            if (v8 >= v7) {
+                v5 = (uint32_t)v7;
+            } else {
+                v9 = (void *)a1->f0x30_64;
+                v10 = (int64_t)v8 + 1;
                 for (;;) {
-                    v4 = ((struct s_145b72750_32 *)(*(ptr_u *)(((char *)(v8)) + (v9 << 3) - 8)));
+                    v4 = *(ptr_u *)(v9 + (v10 << 3) - 8);
                     if (v4 != NULL) break;
-                    if (v9 < v6) {
-                        v9 = v9 + 1;
+                    if (v10 < v7) {
+                        v10 = v10 + 1;
                     } else {
                         break;
                     }
                 }
-                v3 = v9 - 1;
+                v3 = v10 - 1;
+                v5 = v7;
             }
         }
         if (v4 == NULL) break;
     }
-    return;
+    return v5;
 }

@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142fcb800.h"
+#include "unsorted/14001cc30.h"
 #include "unsorted/1400ff260.h"
 #include "unsorted/140117760.h"
 #include "unsorted/1404f4ef0.h"
@@ -18,9 +19,9 @@ void sub_142fcb800(struct s_142fcae80_0 *a1, uint128_t a2, uint32_t a3)
     sub_142fcb970(a1, a2, a3); return;
 }
 
-void sub_142fcb840(struct s_142fcb840_0 *a1)
+uint64_t sub_142fcb840(struct s_142fcb840_0 *a1)
 {
-    ((fn_t)a1->f0x0_64)((int32_t)a1->f0x8_32 + a1->f0x10_64); return;
+    return ((fn_t)a1->f0x0_64)((int32_t)a1->f0x8_32 + a1->f0x10_64);
 }
 
 void sub_142fcb860(struct s_142fcb860_0 *a1, float a2)

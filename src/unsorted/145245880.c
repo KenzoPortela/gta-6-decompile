@@ -9,7 +9,7 @@ int32_t sub_145245880(struct s_145245880_0 *a1)
     uint64_t v1;
 
     if ((a1->f0x28_8 & 2) != 0) {
-        if ((uint8_t)VCALL(a1, 24)(a1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 24))(a1)   == 0) {
             return 1;
         }
     }
@@ -17,7 +17,7 @@ int32_t sub_145245880(struct s_145245880_0 *a1)
     if (v1 == (uint64_t)sub_14503f490) {
         return 1;
     }
-    if ((uint8_t)((fn_t)v1)(a1)   == 0 || a1->f0x98_8 != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))((fn_t)v1))(a1)   == 0 || a1->f0x98_8 != 0) {
         return 1;
     }
     return 369;

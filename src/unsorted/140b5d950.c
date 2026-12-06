@@ -6,7 +6,7 @@
 uint64_t sub_140b5d950(uint64_t a1, uint32_t a2)
 {
     if (a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 96);
     }
     return a1;
 }

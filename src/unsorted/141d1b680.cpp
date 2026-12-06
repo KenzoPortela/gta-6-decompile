@@ -23,7 +23,7 @@ void class_14662bde0::vf33()
     } else {
         v4 = 0;
         for (;;) {
-            if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v4 >> 4) * 8208 + (v4 & 0xf)))) break;
+            if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v4 >> 4) * 8208 + (v4 & 0xf)))) break;
             v5 = v4 + 1;
             if (v3 == v5) {
                 v4 = v3;
@@ -34,18 +34,18 @@ void class_14662bde0::vf33()
     }
     v6 = (uint64_t)(v4 >> 4) * 8208 + ((v4 & 0xf) << 9);
     if (v6 == (uint64_t)(v1 & 0xfffffff) * 8208) {
-        sub_145a9ef80(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 104))); return;
+        sub_145a9ef80((void *)this + 104); return;
     }
-    v7 = ((struct s_140050480_35 *)(((char *)(v2)) + (v6 + 16)));
+    v7 = v2 + (v6 + 16);
     do {
         if (v7->f0x14_32 != 0) {
-            v8 = ((struct s_14110d270_1 *)(((char *)((void *)v7)) + 32));
+            v8 = (void *)v7 + 32;
             v9 = 0;
             for (;;) {
                 sub_1419c9450(v8);
                 v9 = v9 + 1;
+                v8 = (void *)v8 + 80;
                 if (v9 >= v7->f0x14_32) break;
-                v8 = ((struct s_14110d270_1 *)(((char *)((void *)v8)) + 80));
             }
         }
         if (v4 == v3) {
@@ -59,7 +59,7 @@ void class_14662bde0::vf33()
                     v10 = v3;
                     break;
                 }
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(((char *)(v2)) + (uint64_t)(v10 >> 4) * 8208 + (v10 & 0xf)))) break;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v10 >> 4) * 8208 + (v10 & 0xf)))) break;
             v10 = v10 + 1;
         }
     continue_b13:
@@ -67,5 +67,5 @@ void class_14662bde0::vf33()
         v7 = (struct s_141d1b680_32 *)(v11 + 16);
         v4 = v10;
     } while (v11 != (uint64_t)(this->f0x68_32 & 0xfffffff) * 8208 + this->f0x70_64);
-    sub_145a9ef80(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 104))); return;
+    sub_145a9ef80((void *)this + 104); return;
 }

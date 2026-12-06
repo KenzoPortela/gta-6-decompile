@@ -28,7 +28,7 @@ void *sub_145e75cf0(struct s_145e75cf0_0 *a1, uint32_t a2, uint64_t a3)
     v4 = (struct s_145e75cf0_34 *)sub_14019bd30(*(uint64_u *)(sub_144fe39f0(v2) + 128));
     sub_1454f86a0(&local_20, v3, 0);
     for (; v4 != NULL; v4 = v4->f0x20_64) {
-        if ((uint8_t)VCALL(v4, 81)(v4, local_20, a3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 81))(v4, local_20, a3)   != 0) {
             return (void *)v4;
         }
         if (v4->f0x68_32 == 0) break;

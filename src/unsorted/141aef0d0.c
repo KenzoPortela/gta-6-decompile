@@ -20,11 +20,11 @@ struct s_141aef0d0_0 *sub_141aef0d0(struct s_141aef0d0_0 *a1)
     a1->f0x80_32 = 0;
     a1->f0x90_8 = 0;
     sub_144e523e0((void *)a1 + 184, 1);
-    sub_141aef150(a1);
+    sub_141aef150(a1, 1);
     return a1;
 }
 
-int32_t sub_141aef150(struct s_141aef150_0 *a1)
+void sub_141aef150(struct s_141aef150_0 *a1)
 {
     *(uint128_t *)((void *)a1 + 192) = 0;
     a1->f0xd8_32 = 0;
@@ -43,5 +43,5 @@ int32_t sub_141aef150(struct s_141aef150_0 *a1)
     *(uint128_t *)((void *)a1 + 112) = 0;
     a1->f0x80_32 = 0;
     a1->f0x90_8 = 0;
-    return 0;
+    return;
 }

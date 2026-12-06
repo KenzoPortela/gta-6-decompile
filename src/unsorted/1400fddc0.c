@@ -9,7 +9,7 @@ void sub_1400fddc0(struct s_1400fddc0_0 *a1)
     uint32_t v3;
 
     v1 = (struct s_1400fddc0_32 *)a1->f0x1b8_64;
-    if (__builtin_expect(!!((int32_t)a1->f0x134_32 < 2), 0)) {
+    if ((int32_t)a1->f0x134_32 < 2) {
         v2 = (struct s_1400fddc0_33 *)a1->f0x138_64;
         if (v1->f0x10_32 >= a1->f0x130_32 - 1) {
             v3 = v2->f0x48_32;

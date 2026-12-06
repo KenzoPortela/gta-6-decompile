@@ -12,11 +12,11 @@
 void sub_140686150(struct s_140686150_0 *a1, struct s_1403b6550_0 *a2)
 {
     struct s_140686150_33 *v1, *v4, *v9;
-    void *v2, *v14, *v17;
-    uint32_t v3, v10, v13, v16;
-    uint64_t v5, v6, v7, v8, v11, v15, v18;
+    void *v2, *v14, *v18;
+    uint32_t v3, v10, v13, v17;
+    uint64_t v5, v6, v7, v8, v11, v15, v16, v19, v20;
     int32_t v12;
-    struct s_140686150_32 *v19;
+    struct s_140686150_32 *v21;
     uint64_t local_60;
     uint8_t local_58[32];
     uint8_t local_38[32];
@@ -79,11 +79,12 @@ void sub_140686150(struct s_140686150_0 *a1, struct s_1403b6550_0 *a2)
             v13 = a1->f0x93c_32;
             if (v13 != 0) {
                 v14 = (void *)a1->f0x940_64;
-                v15 = 0;
+                v15 = (uint64_t)v13 << 3;
+                v16 = 0;
                 for (;;) {
-                    sub_140686300(*(uint64_u *)(v14 + v15));
-                    v15 = v15 + 8;
-                    if ((uint64_t)v13 << 3 == v15) break;
+                    sub_140686300(*(uint64_u *)(v14 + v16));
+                    v16 = v16 + 8;
+                    if (v15 == v16) break;
                 }
             }
         } else {
@@ -91,19 +92,20 @@ void sub_140686150(struct s_140686150_0 *a1, struct s_1403b6550_0 *a2)
             if (v12 < 4) {
                 a1->f0x4b_8 = a1->f0x4b_8 | 0x80;
             } else {
-                v16 = a1->f0x93c_32;
-                if (v16 == 0) {
+                v17 = a1->f0x93c_32;
+                if (v17 == 0) {
                     return;
                 }
-                v17 = (void *)a1->f0x940_64;
-                v18 = 0;
+                v18 = (void *)a1->f0x940_64;
+                v19 = (uint64_t)v17 << 3;
+                v20 = 0;
                 do {
-                    v19 = *(ptr_u *)(v17 + v18);
-                    if ((v19->f0x6b_8 & 0x10) != 0) {
-                        sub_140686300(v19);
+                    v21 = *(ptr_u *)(v18 + v20);
+                    if ((v21->f0x6b_8 & 0x10) != 0) {
+                        sub_140686300(v21);
                     }
-                    v18 = v18 + 8;
-                } while ((uint64_t)v16 << 3 != v18);
+                    v20 = v20 + 8;
+                } while (v19 != v20);
             }
         }
     }

@@ -11,7 +11,7 @@ uint64_t sub_141737fb0(uint32_t a1, void *a2, void *a3, void *a4)
     struct s_141737fb0_32 *v4;
     uint64_t v11;
     uint8_t v12;
-    uint32_t v13;
+    uint32_t v13, v15;
     void *v14;
     uint32_t local_3c;
 
@@ -40,7 +40,7 @@ uint64_t sub_141737fb0(uint32_t a1, void *a2, void *a3, void *a4)
             v13 = local_3c;
             v4 = *(ptr_u *)(*(uint64_u *)(g_14a951468 + ((uint64_t)v12 << 3)) + 16);
             v14 = (void *)v4 + ((uint64_t)(v13 >> 5) << 2);
-            *(uint32_u *)v14 = *(uint32_u *)v14 | ((uint32_t)1 << ((uint8_t)v13 & 0x1f));
+            v15 = atomic_or32((uint64_t)v14, (uint32_t)1 << ((uint8_t)v13 & 0x1f));
         }
     }
     return (uint64_t)v4;

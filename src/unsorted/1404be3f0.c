@@ -9,7 +9,7 @@ void sub_1404be3f0(struct s_1404be3f0_0 *a1, uint64_t a2)
     uint32_t v1, v3;
     struct s_1404be3f0_32 *v2;
 
-    if (__builtin_expect(!!(a2 == 0), 0)) {
+    if (a2 == 0) {
         v1 = 0x1ffff;
     } else {
         v2 = *(ptr_u *)&g_14ab7f648;

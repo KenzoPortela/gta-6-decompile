@@ -13,7 +13,7 @@ void sub_1403c99a0(struct s_1403c99a0_0 *a1, struct s_1403c99a0_1 *a2, void *a3)
     uint64_t v5, v8, v9;
 
     v1 = a1->f0x708_64;
-    if (__builtin_expect(!!(!((v1 >> 9) & 1)), 1)) {
+    if (!((v1 >> 9) & 1)) {
         return;
     }
     v2 = a2->f0x30_8;
@@ -50,7 +50,7 @@ void sub_1403c99a0(struct s_1403c99a0_0 *a1, struct s_1403c99a0_1 *a2, void *a3)
         }
     }
     v7 = (int16_t)a1->f0x724_16;
-    if (__builtin_expect(!!((v1 >> 10) & 1), 0)) {
+    if ((v1 >> 10) & 1) {
         v8 = v7;
         v9 = (v5 & 0xffffffffffffff00) | 1;
     } else {

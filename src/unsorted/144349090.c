@@ -9,7 +9,7 @@
 #include "unsorted/144348e90.h"
 #include "unsorted/144349100.h"
 
-void sub_144349090(struct s_1440ab850_0 *a1)
+uint64_t sub_144349090(struct s_1440ab850_0 *a1)
 {
     uint32_t local_34;
     uint8_t local_30[12];
@@ -22,6 +22,5 @@ void sub_144349090(struct s_1440ab850_0 *a1)
     *(uint32_u *)&local_30[8] = 0;
     local_34 = 0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_14016cf50(a1, 0x46ff0074, &local_34, sub_144348e90, local_20, 0xff06455f, 0xff06455f);
-    return;
+    return sub_14016cf50(a1, 0x46ff0074, &local_34, sub_144348e90, local_20, 0xff06455f, 0xff06455f);
 }

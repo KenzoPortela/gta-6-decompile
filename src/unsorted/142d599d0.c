@@ -68,7 +68,7 @@ int32_t sub_142d599d0(struct s_142d599d0_0 *a1, struct s_142d599d0_1 *a2)
             if ((uint32_t)v11 == 0) {
                 v10 = 0xa55932ea;
             } else {
-                v12 = (uint32_t)sub_144dc06c0((uint32_t)v11);
+                v12 = (uint32_t)sub_144dc06c0((uint32_t)v11, 27);
                 v10 = v12 <= *(uint32_u *)&g_14a94b1dc ? 0xa55932ea : (v12 >= *(uint32_u *)&g_14a94af00 ? (uint32_t)0xa55932ea : 0xd1178384);
             }
         }
@@ -139,7 +139,10 @@ void sub_142d59bc0(uint32_t a1)
     v4 = *(ptr_u *)&g_14abb6918;
     v5 = v3 & 0x1ffff;
     v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-    if ((~v6 & v4->f0x30_32) != 0 || (v6 & 0x7fe0000) != (v3 & 0xfffe0000)) {
+    if ((~v6 & v4->f0x30_32) != 0) {
+        return;
+    }
+    if ((v6 & 0x7fe0000) != (v3 & 0xfffe0000)) {
         return;
     }
     v7 = (void *)v4->f0x0_64;

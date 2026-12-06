@@ -28,7 +28,7 @@ void class_1463445a0::vf162()
     v1 = (struct s_141337b90_32 *)this->f0x20_64;
     if (((v1 == NULL) | (this->f0x68_32 == 0)) == 0) {
         if ((v1->f0xd0_32 & 0x7ff) == 340) {
-            sub_141337bc0(((struct class_146344b20 *)(v1))); return;
+            sub_141337bc0(v1); return;
         }
     }
     return;
@@ -71,7 +71,7 @@ void sub_141337bc0(struct s_141337bc0_0 *a1)
         return;
     }
     v4 = (void *)v3->f0x28_64;
-    if (*(uint32_u *)(((char *)(v4)) + 4) != 8) {
+    if (*(uint32_u *)(v4 + 4) != 8) {
         return;
     }
     v5 = *(uint32_u *)&g_149fefaf8;
@@ -81,23 +81,23 @@ void sub_141337bc0(struct s_141337bc0_0 *a1)
     }
     v6 = *(ptr_u *)&g_149fefb00;
     v7 = v5 - 1;
-    v8 = ((char *)((void *)a1)) + 360;
+    v8 = (void *)a1 + 360;
     v9 = v7 & 0x60f4436d;
     for (;;) {
         v10 = v9 << 3;
-        v11 = *(uint32_u *)(((char *)(v6)) + v10);
+        v11 = *(uint32_u *)(v6 + v10);
         if (v11 == 0) break;
         if (v11 != 0x60f4436d) goto continue_141337c85;
-        sub_14013dc10(((struct s_140003fc0_0 *)(&g_149fefaf8)), ((struct s_1400155c0_1 *)(local_70)), &local_74);
+        sub_14013dc10(&g_149fefaf8, local_70, &local_74);
         v12 = *(uint32_u *)(*(uint64_u *)local_70 + ((uint64_t)*(uint32_u *)&local_70[12] << 3) + 4);
-        if ((int32_t)v12 < 0 || !((*(uint32_u *)(((char *)(v4)) + ((uint64_t)(v12 >> 5) << 2) + 24) >> (v12 & 0x1f)) & 1)) break;
+        if ((int32_t)v12 < 0 || !((*(uint32_u *)(v4 + ((uint64_t)(v12 >> 5) << 2) + 24) >> (v12 & 0x1f)) & 1)) break;
         v13 = (struct s_141337bc0_34 *)sub_1404e8ac0(a1->f0x128_32);
         if (v13 == NULL) break;
         v14 = (struct s_141337bc0_35 *)v13->f0x780_64;
         if (v14 == NULL) break;
         v15 = sub_144e6ea40(*(uint32_u *)v1);
         if (v15 == 0) break;
-        v16 = (struct s_140140130_0 *)sub_144e6e9f0(((void *)(v15)));
+        v16 = (struct s_140140130_0 *)sub_144e6e9f0(v15);
         if ((uint8_t)sub_140140130(v16, 0xe8a967b, local_70) == 0) break;
         a1->f0x23c_8 = 1;
         local_74 = 0;
@@ -127,15 +127,15 @@ void sub_141337bc0(struct s_141337bc0_0 *a1)
                             if (v26 <= 5) {
                                 v27 = a1->f0x1c8_32;
                                 v28 = v27 == 5 ? 0 : v27 + 1;
-                                v29 = ((char *)(v8)) + ((int64_t)v28 << 4);
+                                v29 = v8 + ((int64_t)v28 << 4);
                                 *(ptr_u *)v29 = v23;
-                                *(float_u *)(((char *)(v29)) + 8) = v25;
+                                *(float_u *)(v29 + 8) = v25;
                                 a1->f0x1c8_32 = v28;
                                 a1->f0x1d0_32 = v26 + 1;
                             }
                         }
                         v30 = (struct s_141337bc0_37 *)v14->f0x8_64;
-                        v31 = (struct s_141337bc0_38 *)sub_1450a9ee0(((void *)(v30->f0x20_64)), v30->f0x28_16, v24);
+                        v31 = (struct s_141337bc0_38 *)sub_1450a9ee0(v30->f0x20_64, v30->f0x28_16, v24);
                         if (v31 == NULL || v31->f0x4_32 != 8) {
                             v22 = v24;
                         } else {
@@ -158,14 +158,14 @@ void sub_141337bc0(struct s_141337bc0_0 *a1)
             v34 = a1->f0x1cc_32 + 1;
             v35 = 0.0f;
             do {
-                v36 = v35 + *(float_u *)(((char *)(v8)) + ((int64_t)(int32_t)(v34 - (mulhi_s32((uint32_t)v34, 0x2aaaaaab) + (uint32_t)((uint64_t)((int64_t)v34 * 715827883) >> 63)) * 6) << 4) + 8);
+                v36 = v35 + *(float_u *)(v8 + ((int64_t)(int32_t)(v34 - (mulhi_s32((uint32_t)v34, 0x2aaaaaab) + (uint32_t)((uint64_t)((int64_t)v34 * 715827883) >> 63)) * 6) << 4) + 8);
                 v34 = v34 + 1;
                 v17 = v17 - 1;
                 v35 = v36;
             } while (v17 != 0);
             a1->f0x15c_f32 = v36;
         }
-        sub_1417ae930(a1, v14, ((void *)(v14->f0x28_64)));
+        sub_1417ae930(a1, v14, v14->f0x28_64);
         return;
     continue_141337c85:
         v9 = (uint32_t)((v10 + 8) >> 3) & v7;

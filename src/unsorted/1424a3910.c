@@ -3,7 +3,7 @@
 #include "unsorted/1424a3910.h"
 #include "unsorted/140003fc0.h"
 #include "unsorted/140164010.h"
-#include "unsorted/1404ddc90.h"
+#include "unsorted/14037fba0.h"
 #include "unsorted/14130d2d0.h"
 #include "unsorted/144d9a260.h"
 
@@ -16,16 +16,17 @@ void sub_1424a3920(struct s_1424a3920_0 *a1)
 {
     void *v1;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 4;
+        v4 = 0;
         do {
-            sub_140164010(*(uint64_u *)(v1 + v3));
-            v3 = v3 + 16;
-        } while ((uint64_t)v2 << 4 != v3);
+            sub_140164010(*(uint64_u *)(v1 + v4));
+            v4 = v4 + 16;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
@@ -42,15 +43,15 @@ struct class_1465a1960 *sub_1424a3990(void)
     return *(ptr_u *)&g_14689bf60;
 }
 
-void sub_1424a39a0(void)
+void *sub_1424a39a0(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(40);
+    v1 = (void *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         sub_14130d2e0(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1424a39d0(uint64_t a1, void *a2)

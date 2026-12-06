@@ -17,8 +17,8 @@ void sub_1404d36f0(struct s_1404d36f0_0 *a1, uint32_t a2, struct s_1404d36f0_2 *
 {
     uint32_t v1;
     int64_t v2;
-    void *v3;
-    uint64_t v4, v5;
+    void *v3, *v5;
+    uint64_t v4, v6;
     uint64_t local_90;
     uint32_t local_84;
     uint8_t local_80[56];
@@ -47,12 +47,13 @@ void sub_1404d36f0(struct s_1404d36f0_0 *a1, uint32_t a2, struct s_1404d36f0_2 *
     *(ptr_u *)local_48 = local_80;
     *(uint32_u *)&local_48[8] = 7;
     v4 = sub_1404d3af0(v3 + 8, a2, a3, local_48, a4, v1);
+    v5 = (void *)a1 + 752;
     sub_1404d3910(a1->f0x300_64, a2, (uint32_t)v4);
     sub_1404d39a0(a3->f0x8_64, &local_84);
-    sub_1404d3920((void *)a1 + 752, a2, local_84);
-    v5 = v2 * 272;
-    *(uint8_t *)(*(uint64_u *)(a1->f0x150_64 + 32) + v5 + 36) = a4;
-    *(uint8_t *)(*(uint64_u *)(a1->f0x150_64 + 32) + v5 + 37) = v1;
+    sub_1404d3920(v5, a2, local_84);
+    v6 = v2 * 272;
+    *(uint8_t *)(*(uint64_u *)(a1->f0x150_64 + 32) + v6 + 36) = a4;
+    *(uint8_t *)(*(uint64_u *)(a1->f0x150_64 + 32) + v6 + 37) = v1;
     a1->f0x8e0_8 = a1->f0x8e0_8 & 0xfe;
     return;
 }
@@ -63,10 +64,10 @@ void sub_1404d3910(void *a1, uint32_t a2, uint32_t a3)
     return;
 }
 
-int32_t sub_1404d3920(void *a1, int32_t a2, uint32_t a3)
+void sub_1404d3920(void *a1, int32_t a2, uint32_t a3)
 {
     *(uint32_u *)(a1 + ((int64_t)a2 << 2) + 296) = a3;
-    return a2;
+    return;
 }
 
 void sub_1404d3930(struct s_1404d3930_0 *a1, void *a2, uint32_t a3, uint32_t a4)

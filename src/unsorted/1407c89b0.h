@@ -40,10 +40,10 @@ struct class_146419660;
 struct s_1407c8c80_0;
 struct s_1407c8ca0_0;
 
-uint128_t sub_1407c89b0(struct s_1407c89b0_0 *a1, uint8_t a2);
-uint128_t sub_1407c8c60(struct s_1407c8c60_0 *a1);
-uint128_t sub_1407c8c80(struct s_1407c8c80_0 *a1);
-int32_t sub_1407c8ca0(struct s_1407c8ca0_0 *a1);
+void sub_1407c89b0(struct s_1407c89b0_0 *a1, uint8_t a2);
+void sub_1407c8c60(struct s_1407c8c60_0 *a1);
+void sub_1407c8c80(struct s_1407c8c80_0 *a1);
+void sub_1407c8ca0(struct s_1407c8ca0_0 *a1);
 
 #ifdef __cplusplus
 }

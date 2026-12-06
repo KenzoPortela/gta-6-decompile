@@ -22,9 +22,9 @@ void class_1465c0d60::sub_140ef4450(uint8_t a2)
     v4 = v1->f0x0_f32;
     v5 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v3 < v4), (uint128_t)as_u32(v4), (uint128_t)as_u32(f32_min_x86(v1->f0x4_f32, v3)));
     *(uint32_u *)v2 = v5;
-    ((void (*)(FD_ANYARGS))sub_14548ee10)(((char *)((void *)this)) + 56, v5, this->f0x90_32, 1.0f, 1,   &v6);
+    sub_14548ee10((void *)this + 56, v5, this->f0x90_32, 1.0f, 1,   &v6);
     *(uint32_u *)this->f0x88_64 = v6;
-    *(uint128_t *)(((char *)((void *)this)) + 112) = *(uint128_t *)this->f0x60_64;
+    *(uint128_t *)((void *)this + 112) = *(uint128_t *)this->f0x60_64;
     return;
 }
 
@@ -45,8 +45,8 @@ void class_1465c0d60::sub_140ef44d0(uint8_t a2)
     } else {
         v3 = this->f0x74_f32 > v2->f0x4_f32;
     }
-    v4 = *(uint8_t *)(((char *)(sub_145073c10())) + 2952);
-    v5 = ((uint64_t)(sub_140a0ec90(this)));
+    v4 = *(uint8_t *)(sub_145073c10() + 2952);
+    v5 = sub_140a0ec90(this);
     if (v4 != 0) {
         this->f0x90_32 = 0;
         return;
@@ -55,7 +55,7 @@ void class_1465c0d60::sub_140ef44d0(uint8_t a2)
         this->f0x90_32 = 0;
         return;
     }
-    this->sub_140ef4670(((struct s_140008a30_3 *)(local_38)), ((struct s_140008a30_3 *)(local_48)));
+    this->sub_140ef4670(local_38, local_48);
     v6 = *(float_u *)local_38;
     v7 = *(float_u *)this->f0x88_64;
     if (v6 >= v7) {

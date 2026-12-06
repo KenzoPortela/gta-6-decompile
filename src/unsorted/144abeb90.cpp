@@ -8,7 +8,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145ac3c40.h"
 
-void sub_144abeb90(void)
+int32_t sub_144abeb90(void)
 {
     uint64_t v1;
 
@@ -19,5 +19,5 @@ void sub_144abeb90(void)
     ((struct class_1466ceb40 *)((struct class_1466ceb40 *)&g_14a922ff0))->ctor();
     atexit(sub_144abec00);
     ((struct class_1466d00d0 *)((struct class_1466d00d0 *)&g_14a9230a0))->ctor();
-    atexit(sub_144abec10); return;
+    return atexit(sub_144abec10);
 }

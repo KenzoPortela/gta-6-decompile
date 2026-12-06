@@ -23,7 +23,7 @@ void *sub_1418f4500(void *a1, void *a2, uint32_t a3)
 
     v1 = a2 + ((uint64_t)(a3 >> 16) << 3);
     v2 = *(ptr_u *)(a1 + ((uint64_t)*(uint16_u *)(v1 + 4) << 3));
-    v3 = (uint32_t)VCALL(v2, 1)(v2);
+    v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2);
     if (v3 == 5) {
         return (void *)(((uint32_t)*(uint16_u *)(v1 + 2) << 4) + v2->f0x20_64);
     }

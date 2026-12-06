@@ -9,10 +9,10 @@
 int8_t sub_142041f30(struct s_142041f30_0 *a1, void *a2)
 {
     uint32_t v1, v2, v5, v9, v14, v15, v16, v18, v24;
-    void *v3, *v6, *v10, *v17, *v23;
+    void *v3, *v6, *v11, *v17, *v23;
     struct s_142041f30_35 *v4;
     int32_t v7;
-    uint64_t v8, v11, v19, v20, v26;
+    uint64_t v8, v10, v19, v20, v26;
     struct s_142041f30_32 *v12, *v13;
     struct s_142041f30_33 *v21, *v22;
     struct s_142041f30_34 *v25;
@@ -64,9 +64,9 @@ int8_t sub_142041f30(struct s_142041f30_0 *a1, void *a2)
     v5 = v7;
 L_b6:
     v9 = *(uint32_u *)local_4c;
-    v10 = (void *)a1->f0x60_64;
-    v11 = v9 % v5;
-    v12 = *(ptr_u *)(v10 + (v11 << 3));
+    v10 = v9 % v5;
+    v11 = (void *)a1->f0x60_64;
+    v12 = *(ptr_u *)(v11 + (v10 << 3));
     v13 = v12;
     while (v13 != NULL) {
         if (v9 == v13->f0x0_32) {
@@ -81,7 +81,7 @@ L_b6:
     a1->f0x70_32 = v15;
     if (v15 != v5 || a1->f0x77_8 == 0) {
         v16 = v9;
-        v17 = v10;
+        v17 = v11;
     } else {
         v18 = (uint32_t)sub_1400f6200(v5);
         v19 = (uint64_t)v18 << 3;
@@ -89,7 +89,7 @@ L_b6:
         memset(v17, 0, v19);
         v20 = 0;
         do {
-            v21 = *(ptr_u *)(v10 + (v20 << 3));
+            v21 = *(ptr_u *)(v11 + (v20 << 3));
             while (v21 != NULL) {
                 v22 = (struct s_142041f30_33 *)v21->f0x10_64;
                 v23 = v17 + ((uint64_t)(v21->f0x0_32 % v18) << 3);
@@ -100,17 +100,17 @@ L_b6:
             v20 = v20 + 1;
         } while (v20 != v5);
         a1->f0x68_32 = v18;
-        if (v10 == NULL) {
+        if (v11 == NULL) {
             v16 = v9;
             v24 = v18;
         } else {
-            sub_144d9c130(v10);
+            sub_144d9c130(v11);
             v16 = *(uint32_u *)local_4c;
             v24 = a1->f0x68_32;
         }
         a1->f0x60_64 = (uint64_t)v17;
-        v11 = v16 % v24;
-        v12 = *(ptr_u *)(v17 + (v11 << 3));
+        v10 = v16 % v24;
+        v12 = *(ptr_u *)(v17 + (v10 << 3));
     }
     v25 = (struct s_142041f30_34 *)sub_144f97130(24);
     if (v25 != NULL) {
@@ -118,7 +118,7 @@ L_b6:
         v25->f0x8_64 = 0;
         v25->f0x10_64 = (uint64_t)v12;
     }
-    v26 = v11 << 3;
+    v26 = v10 << 3;
     *(ptr_u *)(v17 + v26) = v25;
     a2 = *(ptr_u *)&local_4c[4];
     v13 = *(ptr_u *)(a1->f0x60_64 + v26);

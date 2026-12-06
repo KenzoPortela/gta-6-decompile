@@ -24,7 +24,7 @@ extern uint8_t g_147bdd6e8[];
 extern uint32_t g_147bdd6ec;
 extern uint64_t g_147bdd6f0;
 
-uint64_t sub_140fcf6b0(void);
+void sub_140fcf6b0(void);
 void *sub_140fcf960(void *a1, uint64_t a2);
 void sub_140fcf970(uint32_t a1);
 

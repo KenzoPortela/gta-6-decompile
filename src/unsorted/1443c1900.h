@@ -56,7 +56,7 @@ struct s_1400016d0_33;
 
 uint128_t sub_1443c1900(struct s_1443c1900_0 *a1, struct s_1443c1900_1 *a2);
 int8_t sub_1443c1e50(struct s_1443c1e50_0 *a1, struct s_1443c1e50_1 *a2);
-uint64_t sub_1443c1f20(struct s_1443c1f20_0 *a1, void *a2, void *a3, void *a4);
+void sub_1443c1f20(struct s_1443c1f20_0 *a1, void *a2, void *a3, void *a4);
 void sub_1443c1fb0(struct s_1443c1fb0_0 *a1, uint128_t a2);
 
 #ifdef __cplusplus

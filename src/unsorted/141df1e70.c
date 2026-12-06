@@ -8,9 +8,10 @@
 void sub_141df1e70(struct s_141df1e70_0 *a1, struct s_141df1e70_1 *a2)
 {
     uint32_t v1, v3, v4, v7, v8, v9, v10, v11;
-    uint64_t v2, v5, v12, v13, v17;
-    struct s_141df1e70_32 *v6, *v14;
-    void *v15, *v16;
+    uint64_t v2, v5, v13, v14, v18;
+    struct s_141df1e70_32 *v6, *v15;
+    uint8_t v12;
+    void *v16, *v17;
     uint32_t local_64;
     uint32_t local_60;
     uint32_t local_5c;
@@ -37,12 +38,13 @@ void sub_141df1e70(struct s_141df1e70_0 *a1, struct s_141df1e70_1 *a2)
     v9 = a2->f0x2c_32;
     v10 = a2->f0x30_32;
     v11 = a2->f0x38_32;
+    v12 = (v5 != 0) & (v2 != 0);
     local_5c = v9;
     local_60 = v10;
     local_64 = v11;
-    v12 = 0;
+    v13 = 0;
     do {
-        if (((v5 != 0) & (v2 != 0)) == 0) {
+        if (v12 == 0) {
             if ((uint8_t)sub_144fc2ca0(v7) != 0 && (v6->f0x0_64 == 0 || v6->f0x8_64 == 0)) {
                 if ((uint8_t)sub_144fc2ca0(v6->f0x10_32) != 0) goto L_b5;
             }
@@ -57,20 +59,20 @@ void sub_141df1e70(struct s_141df1e70_0 *a1, struct s_141df1e70_1 *a2)
         if (v10 != v6->f0x30_32) goto continue_b16;
         if (v11 != v6->f0x38_32) goto continue_b16;
         sub_14255c2f0(a1, a2);
-        v13 = a1->f0x4_32;
-        v14 = (struct s_141df1e70_32 *)a1->f0x8_64;
-        v15 = (void *)v14 + v12 * 72;
-        v16 = v15 + 72;
-        v17 = v13 * 72;
-        if ((uint64_t)v16 != (uint64_t)v14 + v17) {
-            memmove(v15, v16, (v17 - ((v12 << 3) + (v12 << 6)) - 144) / 72 * 72 + 72);
-            v13 = a1->f0x4_32;
+        v14 = a1->f0x4_32;
+        v15 = (struct s_141df1e70_32 *)a1->f0x8_64;
+        v16 = (void *)v15 + v13 * 72;
+        v17 = v16 + 72;
+        v18 = v14 * 72;
+        if ((uint64_t)v17 != (uint64_t)v15 + v18) {
+            memmove(v16, v17, (v18 - ((v13 << 3) + (v13 << 6)) - 144) / 72 * 72 + 72);
+            v14 = a1->f0x4_32;
         }
-        a1->f0x4_32 = (uint32_t)v13 - 1;
+        a1->f0x4_32 = (uint32_t)v14 - 1;
         return;
     continue_b16:
-        v12 = v12 + 1;
+        v13 = v13 + 1;
         v6 = (void *)v6 + 72;
-    } while (v1 != v12);
+    } while (v1 != v13);
     return;
 }

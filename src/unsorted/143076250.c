@@ -10,19 +10,18 @@
 #include "unsorted/144da28f0.h"
 #include "unsorted/145073ad0.h"
 #include "unsorted/1452fec40.h"
-#include "unsorted/1452feca0.h"
 
 uint64_t sub_143076250(struct class_1463c0050 *a1)
 {
     uint64_t v1, v3, v4, v5, v7, v8;
-    struct s_1452feca0_0 *v2, *v6;
+    struct class_1463c0040 *v2, *v6;
 
     v1 = sub_144da28f0(*(uint32_u *)(a1->f0x10_64 + 156));
     if ((uint8_t)v1 == 0 || a1->f0x778_32 == 31) {
         return v1;
     }
     if ((uint8_t)sub_145073ad0(1, 1, 0) == 0) {
-        v2 = (struct s_1452feca0_0 *)a1->f0x1e0_64;
+        v2 = (struct class_1463c0040 *)a1->f0x1e0_64;
         v1 = sub_1452fec40(a1->f0xd0_32, v2, 0);
         if ((uint8_t)v1 == 0) {
             return v1;
@@ -42,7 +41,7 @@ uint64_t sub_143076250(struct class_1463c0050 *a1)
         }
         v5 = 0x40000000000000;
     } else {
-        v6 = (struct s_1452feca0_0 *)a1->f0x1e0_64;
+        v6 = (struct class_1463c0040 *)a1->f0x1e0_64;
         v7 = a1->f0x3f0_64;
         if ((uint8_t)sub_1409cca30(v6, v7) == 0) {
             v1 = sub_1452fec40(a1->f0xd0_32, v6, 0);

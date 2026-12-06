@@ -11,7 +11,7 @@ void class_1463d8fe0::dtor(uint64_t a2)
     void *v1, *v2;
     struct s_1452e2b10_0 *v3;
 
-    this->vt = ((struct class_1463d8fe0_vtbl *)((void *)&g_1463d8fe0));
+    this->vt = (void *)&g_1463d8fe0;
     v1 = (void *)this->f0x2e8_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);

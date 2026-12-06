@@ -41,14 +41,14 @@
 #include "unsorted/145d27f20.h"
 #include "unsorted/145d27f30.h"
 
-void sub_141abc730(void)
+int32_t sub_141abc730(void)
 {
     uint64_t v1, v2, v4;
     v256_t v3, v5;
 
     v1 = 0;
     do {
-        sub_141abcea0(((struct s_141abcea0_0 *)(((char *)((void *)&g_149e1db60)) + v1)));
+        sub_141abcea0((void *)&g_149e1db60 + v1);
         v1 = v1 + 216;
     } while (v1 != 0x6c00);
     atexit(sub_143048470);
@@ -229,5 +229,5 @@ void sub_141abc730(void)
     *(uint32_u *)&g_147f04964 = 1000;
     *(uint32_u *)&g_147f04968 = 0x3dd0e561;
     ((struct class_1463c1160 *)((struct class_1463c1160 *)&g_1499fc8a0))->ctor();
-    atexit(sub_143048b30); return;
+    return atexit(sub_143048b30);
 }

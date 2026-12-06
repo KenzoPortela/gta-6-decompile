@@ -10,6 +10,7 @@ void sub_1440ede80(void)
     struct s_1440ede80_32 *v1;
     struct s_1440ede80_33 *v2;
     struct s_1440ede80_34 *v3;
+    uint8_t v4;
 
     v1 = *(ptr_u *)&g_14ab56e38;
     if (v1 != NULL) {
@@ -17,7 +18,7 @@ void sub_1440ede80(void)
         if (v2 != NULL) {
             v3 = (struct s_1440ede80_34 *)v2->f0x1068_64;
             if (v3 != NULL) {
-                v3->f0x6cd_8 = v3->f0x6cd_8 + 1;
+                v4 = atomic_add8((uint64_t)&v3->f0x6cd_8, 1);
             }
         }
     }

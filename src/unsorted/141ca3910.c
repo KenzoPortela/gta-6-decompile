@@ -12,7 +12,7 @@ void sub_141ca3910(struct s_141ca3910_0 *a1, struct s_141ca3910_1 *a2, struct s_
     uint128_t v1;
 
     if (a3 != NULL) {
-        ((void (*)(FD_ANYARGS))sub_1459b03a0)(a3, a2->f0x9c_32,   &v1);
+        sub_1459b03a0(a3, a2->f0x9c_32,   &v1);
         if (as_f32((uint32_t)v1) >= 0.0f) {
             return;
         }

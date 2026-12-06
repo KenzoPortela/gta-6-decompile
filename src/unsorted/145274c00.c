@@ -15,13 +15,13 @@
 void sub_145274c00(struct s_145274c00_0 *a1)
 {
     struct s_145274c00_32 *v1;
-    void *v2, *v6, *v7, *v17, *v21;
+    void *v2, *v6, *v7, *v18, *v22, *v25;
     struct s_145274df0_0 *v3;
     struct s_1400746e0_0 *v4;
-    uint32_t v5, v9, v10, v11, v12, v16, v19, v20, v23, v24, v25, v26, v27;
+    uint32_t v5, v9, v10, v11, v12, v13, v17, v20, v21, v24, v26, v27, v28, v29;
     struct s_145274c00_34 *v8;
-    uint64_t v13, v14, v15;
-    uint128_t v18, v22;
+    uint64_t v14, v15, v16;
+    uint128_t v19, v23;
     uint32_t local_44;
 
     if (*(uint8_t *)&g_149fd62ef != 1) {
@@ -48,9 +48,9 @@ void sub_145274c00(struct s_145274c00_0 *a1)
         return;
     }
     v6 = (void *)v1->f0x30_64;
-    v7 = v6;
+    v7 = v6 + ((uint64_t)v5 << 3);
     do {
-        v8 = *(ptr_u *)(*(uint64_u *)v7 + 224);
+        v8 = *(ptr_u *)(*(uint64_u *)v6 + 224);
         if ((v8->f0x122_8 & 2) == 0) goto L_b17;
         local_44 = 0xffffffff;
         sub_1400746e0(v4, v8->f0x110_32, &local_44);
@@ -59,39 +59,41 @@ void sub_145274c00(struct s_145274c00_0 *a1)
         v10 = *(uint32_u *)&g_149fd62f0;
         if (v10 == 0) goto L_b17;
         v11 = v8->f0x124_32;
-        v12 = v11 >> 20;
-        v13 = ((v11 >> 9) & 0x7ff) | ((uint32_t)v8->f0x122_16 >> 2 << 11) | ((uint64_t)v12 << 25);
-        v14 = ((v11 >> 28) ^ v13) * 0xff51afd7ed558ccd;
-        v15 = ((v14 >> 33) ^ v14) * 0xc4ceb9fe1a85ec53;
-        v16 = (v15 >> 33) ^ v15;
-        v17 = *(ptr_u *)&g_149fd62f8;
-        v18 = (uint8_t)v16 & 0x7f;
-        v19 = v16 >> 7;
+        v12 = v10 - 1;
+        v13 = v11 >> 20;
+        v14 = ((v11 >> 9) & 0x7ff) | ((uint32_t)v8->f0x122_16 >> 2 << 11) | ((uint64_t)v13 << 25);
+        v15 = ((v11 >> 28) ^ v14) * 0xff51afd7ed558ccd;
+        v16 = ((v15 >> 33) ^ v15) * 0xc4ceb9fe1a85ec53;
+        v17 = (v16 >> 33) ^ v16;
+        v18 = *(ptr_u *)&g_149fd62f8;
+        v19 = (uint8_t)v17 & 0x7f;
+        v20 = v17 >> 7;
         for (;;) {
-            v20 = v19 & (v10 - 1);
-            v21 = v17 + (uint64_t)v20 * 272;
-            v22 = *(uint128_t *)v21;
-            v23 = movemask8x16(v_eq8x16(v22, v_shuffle8x16(v18, v18, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-            if (v23 != 0) {
-                v24 = (uint16_t)v23;
+            v21 = v20 & v12;
+            v22 = v18 + (uint64_t)v21 * 272;
+            v23 = *(uint128_t *)v22;
+            v24 = movemask8x16(v_eq8x16(v23, v_shuffle8x16(v19, v19, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+            if (v24 != 0) {
+                v25 = v22 + 16;
+                v26 = (uint16_t)v24;
                 do {
-                    v25 = ctz32(v24);
-                    if (*(uint64_u *)(v21 + 16 + (v25 << 4)) != v13) goto continue_145274dca;
-                    v26 = (v20 << 4) | v25;
-                    if (v26 == -1) goto L_b17;
-                    sub_145274df0(v3, *(uint32_u *)(v17 + (uint64_t)(v26 >> 4) * 272 + ((v25 & 0xf) << 4) + 24), v12, v9);
+                    v27 = ctz32(v26);
+                    if (*(uint64_u *)(v25 + (v27 << 4)) != v14) goto continue_145274dca;
+                    v28 = (v21 << 4) | v27;
+                    if (v28 == -1) goto L_b17;
+                    sub_145274df0(v3, *(uint32_u *)(v18 + (uint64_t)(v28 >> 4) * 272 + ((v27 & 0xf) << 4) + 24), v13, v9);
                     goto L_b17;
                 continue_145274dca:
-                    v27 = (v24 - 1) & v24;
-                    v24 = v27;
-                } while (v24 != 0);
+                    v29 = (v26 - 1) & v26;
+                    v26 = v29;
+                } while (v26 != 0);
             }
-            if (movemask8x16(v_select8x16(v22, v_neg8x16(v22), v22) & v_ne8x16(v22, 0)) != 0) break;
-            v19 = v20 + 1;
+            if (movemask8x16(v_select8x16(v23, v_neg8x16(v23), v23) & v_ne8x16(v23, 0)) != 0) break;
+            v20 = v21 + 1;
         }
     L_b17:
-        v7 = v7 + 8;
-    } while ((uint64_t)v7 != (uint64_t)v6 + ((uint64_t)v5 << 3));
+        v6 = v6 + 8;
+    } while (v6 != v7);
     return;
 }
 

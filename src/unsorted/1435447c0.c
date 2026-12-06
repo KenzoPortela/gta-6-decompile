@@ -125,7 +125,7 @@ void sub_1435447c0(void *a1, struct s_1435447c0_1 *a2, uint128_t a3, uint8_t a4,
             v63 = (struct s_1435447c0_33 *)sub_144edcb10(v6);
             v64 = v63->f0x10_32;
             local_e8 = *(uint128_t *)v63;
-            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_e8, v64, 1,   &v65);
+            sub_144edcc50(&local_e8, v64, 1,   &v65);
             v66 = as_u128(sinf(v65)) ^ u128(0x8000000080000000, 0x8000000080000000);
             v67 = v_shuffle32x4(v_shuffle32x4(v66, as_u128(cosf(v65)), 0, 4, -1, -1), v66, 0, 1, -1, 4);
             v68 = v_shuffle32x4(v_fmul32x4(v67, v67), 0, 0, 1, 2, 7);

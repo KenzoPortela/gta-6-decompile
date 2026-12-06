@@ -15,7 +15,7 @@ int32_t sub_140e76d90(struct s_140e76d90_0 *a1, struct s_140e76d90_1 *a2)
         a2->f0x0_64 = a1->f0x108_64;
         v2 = a1->f0x110_32;
         v3 = (void *)a1 + 276;
-    } else if ((uint8_t)VCALL(v1, 4)(v1)   == 0) {
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 4))(v1)   == 0) {
         a2->f0x0_64 = a1->f0x108_64;
         v2 = a1->f0x110_32;
         v3 = (void *)a1 + 276;

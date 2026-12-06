@@ -30,7 +30,7 @@ int32_t class_146375b70__vf38(uint64_t a1, uint64_t a2, struct s_142d2fc30_2 *a3
         if (v4 != NULL) {
             return sub_142549b80(0xffffffff, v4);
         }
-        ((void * (*)(FD_ANYARGS))sub_142d2d040)(a3->f0x0_64, a3->f0x8_32, 0xf463a63d,   &v5);
+        sub_142d2d040(a3->f0x0_64, a3->f0x8_32, 0xf463a63d,   &v5);
         v2 = (VCALL(v1, 5)(v1, &local_48)   & 0xffffffffffffff00) | 1;
         if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, local_48)) & 7) != 0) {
             local_38 = local_48;

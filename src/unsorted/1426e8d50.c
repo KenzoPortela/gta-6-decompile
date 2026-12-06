@@ -120,7 +120,12 @@ int32_t sub_1426e8d50(struct class_1462121d0 *a1, struct s_1426e8d50_1 *a2)
         v20 = *(ptr_u *)&g_14abbe8c8;
         v21 = v19 & 0x1ffff;
         v22 = *(uint32_u *)(v20->f0x28_64 + ((uint64_t)v21 << 2));
-        if ((~v22 & v20->f0x30_32) != 0 || (v22 & 0x7fe0000) != (v19 & 0xfffe0000)) {
+        if ((~v22 & v20->f0x30_32) != 0) {
+            v4 = (v7 & 0xffffffffffffff00) | 1;
+            a1 = NULL;
+            return (v4 & 0xffffffffffffff00) | (((uint8_t)v4 | (uint8_t)(uint64_t)a1) & 1);
+        }
+        if ((v22 & 0x7fe0000) != (v19 & 0xfffe0000)) {
             v4 = (v7 & 0xffffffffffffff00) | 1;
             a1 = NULL;
             return (v4 & 0xffffffffffffff00) | (((uint8_t)v4 | (uint8_t)(uint64_t)a1) & 1);

@@ -41,7 +41,7 @@ struct class_14619c500;
 
 extern const uint8_t g_14619c500[];
 
-void sub_1416b4410(void);
+struct class_14619c500 *sub_1416b4410(void);
 
 #ifdef __cplusplus
 }

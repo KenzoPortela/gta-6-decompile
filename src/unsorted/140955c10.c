@@ -11,7 +11,7 @@ void sub_140955c10(struct s_140955c10_0 *a1, struct s_140955c10_1 *a2)
     struct s_140955c10_0 *v2;
     int64_t v3;
     struct s_140955c10_32 *v5;
-    uint64_t v6, v7;
+    uint64_t v6, v7, v8;
 
     v1 = a1->f0x4000_32;
     if (v1 < 1) {
@@ -27,8 +27,9 @@ void sub_140955c10(struct s_140955c10_0 *a1, struct s_140955c10_1 *a2)
         if ((a2->f0x29_8 & 2) != 0) {
             if ((uint8_t)sub_1404ae1a0(v5, a2->f0x10_32) == 0) goto continue_b6;
         }
-        v7 = VCALL(a2, 1)(a2);
-        sub_140871790(*(uint32_u *)((v6 & 0xfffffffffffffff0) + 156), v7);
+        v7 = v6 & 0xfffffffffffffff0;
+        v8 = VCALL(a2, 1)(a2);
+        sub_140871790(*(uint32_u *)(v7 + 156), v8);
         v4 = a1->f0x4000_32;
     continue_b6:
         v3 = v3 + 1;

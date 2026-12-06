@@ -9,15 +9,15 @@ struct class_1463998b0 *class_1463998b0::ctor_3(struct class_1463998b0 *a2)
 {
     uint8_t v1, v2, v3, v4, v5, v6, v7, v8;
 
-    this->vt = ((struct class_1463998b0_vtbl *)((void *)&g_1463998b0));
+    this->vt = (void *)&g_1463998b0;
     this->f0x10_64 = 0;
-    *(uint128_t *)(((char *)((void *)this)) + 32) = *(uint128_t *)(((char *)((void *)a2)) + 32);
-    *(uint128_t *)(((char *)((void *)this)) + 48) = *(uint128_t *)(((char *)((void *)a2)) + 48);
+    *(uint128_t *)((void *)this + 32) = *(uint128_t *)((void *)a2 + 32);
+    *(uint128_t *)((void *)this + 48) = *(uint128_t *)((void *)a2 + 48);
     this->f0x40_32 = a2->f0x40_32;
-    *(uint128_u *)(((char *)((void *)this)) + 72) = 0;
+    *(uint128_u *)((void *)this + 72) = 0;
     this->f0x58_32 = a2->f0x58_32;
     this->f0x5c_32 = a2->f0x5c_32;
-    *(uint128_t *)(((char *)((void *)this)) + 96) = 0;
+    *(uint128_t *)((void *)this + 96) = 0;
     this->f0x70_64 = 0x1ffff;
     this->f0x78_64 = 0x7f7fffff;
     this->f0x80_32 = a2->f0x80_32;

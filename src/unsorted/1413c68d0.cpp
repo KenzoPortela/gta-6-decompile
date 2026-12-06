@@ -14,38 +14,39 @@
 void class_1463254e0::vf1(void *a2)
 {
     uint16_t v1, v4;
-    struct s_1413c68d0_32 *v2, *v3;
-    struct s_1413c68d0_34 *v5, *v6;
+    struct s_1413c68d0_32 *v2;
+    void *v3, *v6;
+    struct s_1413c68d0_34 *v5;
     uint8_t local_50[8];
     uint8_t local_48[32];
 
     v1 = this->f0x10_16;
     if (v1 != 0) {
         v2 = (struct s_1413c68d0_32 *)this->f0x8_64;
-        v3 = v2;
+        v3 = (void *)v2 + ((uint64_t)v1 << 3);
         do {
             sub_140019da0(*(uint32_u *)(*(uint64_u *)a2 + 16), local_50);
-            sub_1413c6ad0(v3->f0x0_32, v3->f0x4_32, *(uint32_u *)local_50);
-            sub_1413c6a20(((struct s_1401ff740_32 *)(*(uint64_u *)a2)), v3->f0x0_64, 1);
-            v3 = ((struct s_140196350_32 *)(((char *)((void *)v3)) + 8));
-        } while ((uint64_t)v3 != (uint64_t)v2 + ((uint64_t)v1 << 3));
+            sub_1413c6ad0(v2->f0x0_32, v2->f0x4_32, *(uint32_u *)local_50);
+            sub_1413c6a20(*(uint64_u *)a2, v2->f0x0_64, 1);
+            v2 = (void *)v2 + 8;
+        } while (v2 != v3);
     }
     v4 = this->f0x20_16;
     if (v4 != 0) {
         v5 = (struct s_1413c68d0_34 *)this->f0x18_64;
-        v6 = v5;
+        v6 = (void *)v5 + ((uint64_t)v4 << 3);
         do {
             sub_140019da0(*(uint32_u *)(*(uint64_u *)a2 + 16), local_50);
-            sub_1413c69d0(v6->f0x0_32, v6->f0x4_32, *(uint32_u *)local_50);
-            sub_1413c6a20(((struct s_1401ff740_32 *)(*(uint64_u *)a2)), v6->f0x0_64, 0);
-            v6 = ((struct s_140196350_32 *)(((char *)((void *)v6)) + 8));
-        } while ((uint64_t)v6 != (uint64_t)v5 + ((uint64_t)v4 << 3));
+            sub_1413c69d0(v5->f0x0_32, v5->f0x4_32, *(uint32_u *)local_50);
+            sub_1413c6a20(*(uint64_u *)a2, v5->f0x0_64, 0);
+            v5 = (void *)v5 + 8;
+        } while (v5 != v6);
     }
     *(ptr_u *)local_48 = local_50;
     *(ptr_u *)&local_48[8] = (void *)sub_142ad7d20;
     *(ptr_u *)&local_48[16] = (void *)sub_1401167b0;
     *(ptr_u *)local_50 = this;
     *(ptr_u *)&local_48[24] = (void *)sub_140004380;
-    sub_1413f4d30(this->f0x38_32, this->f0x3c_32, this->f0x30_16, a2, ((uint64_t)(local_48)));
+    sub_1413f4d30(this->f0x38_32, this->f0x3c_32, this->f0x30_16, a2, local_48);
     return;
 }

@@ -61,7 +61,7 @@ struct class_146515f60 { union { struct class_146515f60_vtbl *vt; uint64_t f0x0_
 struct class_146515f60 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146515f60) == 1040, "");
+_Static_assert(sizeof(struct class_146515f60) == 1640, "");
 struct s_143866800_38 {
     uint8_t _pad_0x0[72];
     uint64_t f0x48_64;
@@ -143,13 +143,13 @@ extern const uint8_t g_146515f60[];
 void sub_143866800(struct s_143866800_0 *a1);
 void sub_143866b70(struct s_143866b70_0 *a1, struct s_143866b70_1 *a2);
 void sub_143866da0(struct s_143866da0_0 *a1, struct s_143866da0_1 *a2, void *a3);
-void sub_143867130(struct s_143867130_0 *a1);
-void sub_143867320(void *a1);
-void sub_143867330(void *a1);
+uint64_t sub_143867130(struct s_143867130_0 *a1);
+int32_t sub_143867320(void *a1);
+int32_t sub_143867330(void *a1);
 void sub_143867340(uint32_t a1, uint8_t a2, void *a3);
 void sub_1438673f0(struct s_1438673f0_0 *a1);
-void sub_143867590(struct s_143867590_0 *a1);
-void sub_143867600(struct s_143867600_0 *a1);
+uint64_t sub_143867590(struct s_143867590_0 *a1);
+uint64_t sub_143867600(struct s_143867600_0 *a1);
 void sub_1438676f0(struct s_1438676f0_0 *a1, struct s_1438676f0_1 *a2, void *a3);
 void sub_143867ab0(void *a1);
 void sub_143867b50(void *a1);

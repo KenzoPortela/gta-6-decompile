@@ -34,7 +34,7 @@ int8_t sub_141523fd0(struct s_141523fd0_0 *a1, struct s_141523fd0_1 *a2, uint8_t
         if (a4 == 0) {
             return 0;
         }
-        v3 = sub_144ebbed0(a2);
+        v3 = sub_144ebbed0(a2, 0);
         if ((uint8_t)v3 != 0) {
             return 1;
         }

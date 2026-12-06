@@ -9,7 +9,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1457509f0.h"
 
-void class_14670d500__vf1(uint64_t a1, uint64_t a2, uint32_t a3)
+struct class_1463cf220 *class_14670d500__vf1(uint64_t a1, uint64_t a2, uint32_t a3)
 {
     struct class_1463cf220 *v1;
     uint64_t local_20;
@@ -17,9 +17,9 @@ void class_14670d500__vf1(uint64_t a1, uint64_t a2, uint32_t a3)
     v1 = (struct class_1463cf220 *)sub_144f97130(80);
     if (v1 != NULL) {
         local_20 = 0;
-        ((struct class_1463cf220 *)(v1))->ctor(((void *)(a2)), a3, 0, ((uint64_t)(&local_20)));
+        ((struct class_1463cf220 *)(v1))->ctor(a2, a3, 0, &local_20);
     }
-    return;
+    return v1;
 }
 
 struct class_1463cf220 *class_1463cf220::ctor(void *a2, uint32_t a3, struct s_1441adc40_0 *a4, uint64_t a5)
@@ -27,16 +27,16 @@ struct class_1463cf220 *class_1463cf220::ctor(void *a2, uint32_t a3, struct s_14
     void *v1, *v2, *v3, *v4;
 
     v1 = (void *)a5;
-    ((struct class_1463cf160 *)((struct class_1463cf160 *)this))->ctor(((uint64_t)(a2)), a3);
-    v2 = ((char *)((void *)this)) + 32;
-    this->vt = ((struct class_1463cf220_vtbl *)((void *)&g_1463cf220));
-    sub_140a16ed0(((struct s_140a16ed0_0 *)(v2)));
+    ((struct class_1463cf160 *)((struct class_1463cf160 *)this))->ctor(a2, a3);
+    v2 = (void *)this + 32;
+    this->vt = (void *)&g_1463cf220;
+    sub_140a16ed0(v2);
     this->f0x38_64 = 0;
     this->f0x40_16 = 1;
     this->f0x42_8 = 0;
     this->f0x44_64 = 0xffffffff00000000;
     if (a4 != NULL) {
-        sub_1457509f0(((struct s_1457509f0_0 *)(v2)), a4);
+        sub_1457509f0(v2, a4);
         v3 = (void *)this->f0x38_64;
     } else {
         v3 = NULL;

@@ -31,28 +31,19 @@ struct s_140938f80_32 {
     uint8_t f0x16f4_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140938f80_32) == 5877, "");
-struct s_140939030_1 {
-    uint64_t f0x0_64;
-    uint8_t _pad_0x8[20];
-    union { uint32_t f0x1c_32; float f0x1c_f32; };
-    uint8_t _pad_0x20[132];
-    uint32_t f0xa4_32;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_140939030_1) == 168, "");
 
 struct s_140938ac0_0;
 struct s_140073760_0;
 struct s_1400016d0_33;
 struct s_140938f80_32;
-struct s_140939030_1;
 
 extern uint32_t g_14ab3cbc4;
 
 void sub_140938ac0(struct s_140938ac0_0 *a1, struct s_140938ac0_1 *a2, uint32_t a3, float a4, uint64_t a5, uint8_t a6, uint8_t a7, uint64_t a8);
 void sub_140938f80(void *a1, struct s_140938fd0_0 *a2);
 void *sub_140938fd0(struct s_140938fd0_0 *a1);
-int32_t sub_140939010(struct s_140939010_0 *a1, void *a2);
-void sub_140939030(uint8_t a1, struct s_140939030_1 *a2, uint8_t a3, uint64_t a4);
+void sub_140939010(struct s_140939010_0 *a1, void *a2);
+void sub_140939030(uint8_t a1, void *a2, uint8_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

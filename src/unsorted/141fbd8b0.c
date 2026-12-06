@@ -4,11 +4,11 @@
 #include "unsorted/141033690.h"
 #include "unsorted/144d9a260.h"
 
-void sub_141fbd8b0(void)
+struct class_14631a880 *sub_141fbd8b0(void)
 {
     struct class_14631a880 *v1;
 
-    v1 = (struct class_14631a880 *)sub_144d9c160(56);
+    v1 = (struct class_14631a880 *)sub_144d9c160(56, 8);
     if (v1 != NULL) {
         v1->f0x10_32 = 0;
         v1->f0x18_64 = 0;
@@ -19,5 +19,5 @@ void sub_141fbd8b0(void)
         v1->f0x30_32 = 0;
         v1->f0x34_8 = 0;
     }
-    return;
+    return v1;
 }

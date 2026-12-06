@@ -8,14 +8,16 @@
 #include "unsorted/144f200a0.h"
 #include "unsorted/145072460.h"
 
-void class_1464cb930::vf71(struct s_1401af510_1 *a2, void *a3)
+int32_t class_1464cb930::vf71(struct s_1401af510_1 *a2, void *a3)
 {
     struct s_1406f9770_1 *v1;
+    uint64_t v2;
 
     class_146488ca0__vf71((struct class_146488ca0 *)this, a2, a3);
     v1 = ((struct s_1400016d0_33 *)(*(ptr_u *)&g_14ab56e38));
-    if ((uint8_t)sub_1406f9770(((struct s_140001440_32 *)(sub_144f200a0(this->f0x58_32))), v1) != 0) {
+    v2 = sub_1406f9770(((struct s_140001440_32 *)(sub_144f200a0(this->f0x58_32))), v1);
+    if ((uint8_t)v2 != 0) {
         a2->f0x171_8 = 0;
     }
-    return;
+    return v2;
 }

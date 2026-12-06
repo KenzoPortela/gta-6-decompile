@@ -7,9 +7,11 @@
 #include "unsorted/14003c8e0.h"
 #include "unsorted/1400708d0.h"
 #include "unsorted/1401167b0.h"
+#include "unsorted/140670e00.h"
 #include "unsorted/140bccb60.h"
 #include "unsorted/140bccbe0.h"
 #include "unsorted/140d95330.h"
+#include "unsorted/140ec2a50.h"
 #include "unsorted/14192ce10.h"
 #include "unsorted/141acdb30.h"
 #include "unsorted/141c69b70.h"
@@ -55,7 +57,8 @@ uint64_t sub_14447f0e0(uint32_t a1, uint32_t a2, uint64_t a3, uint32_t a4)
     uint64_t v4, v10, v13, v14;
     struct s_14447f0e0_35 *v5, *v11;
     struct s_14447f0e0_36 *v9, *v12;
-    void *v15, *v16, *v17, *v18;
+    void *v15, *v16, *v18;
+    struct s_140ec2a50_0 *v17;
     uint64_t local_118;
     uint64_t local_110;
     uint32_t local_104;
@@ -155,7 +158,7 @@ uint64_t sub_14447f0e0(uint32_t a1, uint32_t a2, uint64_t a3, uint32_t a4)
         v18 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5240);
         VCALL(v18, 4)(v18);
         *(uint64_u *)local_100 = 1;
-        v17 = (void *)sub_140bccbe0(2);
+        v17 = (struct s_140ec2a50_0 *)sub_140bccbe0(2);
         sub_140bccb60(v17, local_100, 8);
     }
     return (uint64_t)v17;

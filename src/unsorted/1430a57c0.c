@@ -17,14 +17,15 @@ int8_t sub_1430a57c0(struct s_1430a57c0_0 *a1, struct s_1402a3840_0 *a2)
 {
     struct s_140878bb0_1 *v1;
     struct s_1430a57c0_33 *v2;
-    void *v3;
+    void *v3, *v4;
 
     v1 = (struct s_140878bb0_1 *)sub_140c05760(a1);
     if (v1 != NULL) {
         v2 = (struct s_1430a57c0_33 *)sub_144d9f7c0(*(uint32_u *)(a1->f0x10_64 + 156));
+        v3 = (void *)v2 + 8144;
         sub_140e61090(a2, v1);
-        v3 = (void *)a1->f0x290_64;
-        VCALL(v3, 9)(v3, a2, (void *)v2 + 8144, v2->f0x2698_32, 0, 0, 0);
+        v4 = (void *)a1->f0x290_64;
+        VCALL(v4, 9)(v4, a2, v3, v2->f0x2698_32, 0, 0, 0);
         sub_1432028a0(a2, a1->f0x280_64);
         sub_1432028f0(a2, (void *)a1 + 1264);
         sub_1402a3840(a2, 0.0, 1, 0);

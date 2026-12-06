@@ -19,7 +19,7 @@ struct s_140c2f4d0_0;
 struct s_140c2f4d0_1;
 struct s_1410a1400_0;
 
-void sub_1410a1400(struct s_1410a1400_0 *a1);
+int8_t sub_1410a1400(struct s_1410a1400_0 *a1);
 int8_t sub_1410a1430(struct s_140c2f4d0_0 *a1, struct s_140c2f4d0_1 *a2);
 
 #ifdef __cplusplus

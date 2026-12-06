@@ -67,6 +67,7 @@ uint64_t sub_14198c850(struct s_1409f21f0_1 *a1)
 {
     void *v1;
     struct s_14198c850_32 *v2;
+    uint32_t v3;
     uint8_t local_18[16];
 
     v1 = (void *)sub_1409f21f0(local_18, a1, 0xf264d14a);
@@ -75,7 +76,7 @@ uint64_t sub_14198c850(struct s_1409f21f0_1 *a1)
         v2->f0x18_8 = 0;
         sub_14198c890(v2);
         v1 = *(ptr_u *)local_18;
-        *(uint32_u *)v1 = *(uint32_u *)v1 - 1;
+        v3 = atomic_add32((uint64_t)v1, 0xffffffff);
     }
     return (uint64_t)v1;
 }

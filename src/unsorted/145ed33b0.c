@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/145ed33b0.h"
 
-uint128_t sub_145ed33b0(void *a1, void *a2, void *a3)
+void sub_145ed33b0(void *a1, void *a2, void *a3)
 {
     void *v1, *v2, *v3, *v4;
-    uint128_t v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21;
+    uint128_t v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20;
 
     v1 = a1 + 176;
     *(uint64_u *)v1 = 0x3f800000;
@@ -34,10 +34,9 @@ uint128_t sub_145ed33b0(void *a1, void *a2, void *a3)
     v18 = v_fmuladd32x4(v15, v12, v_fmul32x4(v16, v14));
     v19 = v_fmuladd32x4(v_fneg32x4(v14), v17, v_fmul32x4(v13, v12));
     v20 = v_fmuladd32x4(v_fneg32x4(v17), v15, v_fneg32x4(v_fmuladd32x4(v13, v16, u128(0xbf800000bf800000, 0xbf800000bf800000))));
-    v21 = v_shuffle32x4(v19, v_shuffle32x4(v20, v18, 0, 5, 2, 3), 4, 5, 2, 3);
-    *(uint128_t *)v1 = v21;
+    *(uint128_t *)v1 = v_shuffle32x4(v19, v_shuffle32x4(v20, v18, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)v2 = v_shuffle32x4(v18, v_shuffle32x4(v19, v20, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)v3 = v_shuffle32x4(v20, v_shuffle32x4(v18, v19, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)v4 = v11;
-    return v21;
+    return;
 }

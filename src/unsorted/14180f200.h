@@ -8,7 +8,7 @@ extern "C" {
 #define s_14180f2f0_32 s_140001550_32
 #define s_14180f2f0_33 s_1400e7bc0_33
 #define s_14180f2f0_35 s_140001550_33
-#define s_14180f2f0_36 s_1400044d0_32
+#define s_14180f2f0_36 s_1400044d0_16
 
 struct s_14180f200_0 {
     uint8_t _pad_0x0[8];
@@ -41,10 +41,10 @@ struct s_14180f200_0;
 struct s_1401bc110_34;
 struct s_140001440_32;
 
-uint128_t sub_14180f200(struct s_14180f200_0 *a1);
+void sub_14180f200(struct s_14180f200_0 *a1);
 void sub_14180f2b0(void *a1, uint128_t a2);
-uint128_t sub_14180f2d0(struct s_14180f2d0_0 *a1, float a2);
-float sub_14180f2f0(struct s_14180f2f0_0 *a1, float a2, void *a3);
+void sub_14180f2d0(struct s_14180f2d0_0 *a1, float a2);
+void sub_14180f2f0(struct s_14180f2f0_0 *a1, float a2, void *a3);
 
 #ifdef __cplusplus
 }

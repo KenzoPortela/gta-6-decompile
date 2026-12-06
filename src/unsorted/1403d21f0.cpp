@@ -12,7 +12,7 @@ int8_t class_14626b050::vf110(struct s_140001440_32 *a2)
 {
     struct s_1403d21f0_32 *v1;
 
-    if (__builtin_expect(!!(this->f0x158_8 != 1), 1)) {
+    if (this->f0x158_8 != 1) {
         return sub_1403d2260(((struct class_1467149b0 *)(this)), a2);
     }
     if ((uint8_t)sub_144e238f0(a2->f0x9c_32) == 0) {
@@ -39,7 +39,7 @@ int8_t sub_1403d2260(struct class_1467149b0 *a1, void *a2)
     local_19 = 0;
     local_1a = 0;
     local_1b = 0;
-    if ((uint8_t)a1->vt->vf136(a1, a2, &local_19, &local_1a, &local_1b, 1, 1, 1)   == 0 || (local_1a == 0 && local_1b == 0)) {
+    if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf136)(a1, a2, &local_19, &local_1a, &local_1b, 1, 1, 1)   == 0 || (local_1a == 0 && local_1b == 0)) {
         v1 = a1->vt->vf132(a1, a2);
         v2 = a1->vt->vf133(a1, a2);
         return (uint8_t)v2 | (uint8_t)v1;

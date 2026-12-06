@@ -29,7 +29,7 @@ int8_t class_1464ecff0::vf1(struct s_14004dc20_0 *a2, void *a3)
     }
     v3 = this->f0x10_32;
     v4 = (void *)(v2 + 1232);
-    v5 = ((uint64_t)(sub_14525b1e0(v4, v3)));
+    v5 = sub_14525b1e0(v4, v3);
     if (v5 == 0) {
         return 0;
     }
@@ -44,7 +44,7 @@ int8_t class_1464ecff0::vf1(struct s_14004dc20_0 *a2, void *a3)
     if (v10 == -1 || (int32_t)v9 >= v10) {
         v11 = this->f0x20_32;
         if (v11 == -1 || (int32_t)v9 <= v11) {
-            sub_144ed0120(a3, this->f0xc_32, ((void *)(v5)));
+            sub_144ed0120(a3, this->f0xc_32, v5);
             return 1;
         }
     }

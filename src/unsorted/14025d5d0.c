@@ -3,14 +3,14 @@
 #include "unsorted/14025d5d0.h"
 #include "__w/1/s/Source/Shared/http_call_wrapper_internal.h"
 
-void sub_14025d5d0(void)
+int8_t sub_14025d5d0(void)
 {
-    sub_14025d5e0(); return;
+    return sub_14025d5e0();
 }
 
-void sub_14025d5e0(void)
+int8_t sub_14025d5e0(void)
 {
-    sub_14025d5f0(); return;
+    return sub_14025d5f0();
 }
 
 int8_t sub_14025d5f0(void)

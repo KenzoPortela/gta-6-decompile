@@ -3,12 +3,12 @@
 #include "unsorted/144930930.h"
 #include "unsorted/14001ae10.h"
 
-void sub_144930930(struct s_144930930_0 *a1, struct s_144930930_1 *a2)
+struct s_144930930_16 *sub_144930930(struct s_144930930_0 *a1, struct s_144930930_1 *a2)
 {
-    struct s_144930930_32 *v1;
+    struct s_144930930_16 *v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21;
 
-    v1 = (struct s_144930930_32 *)a2->f0x50_64;
+    v1 = (struct s_144930930_16 *)a2->f0x50_64;
     if (v1 != NULL) {
         v2 = a1->f0x8_32;
         v3 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
@@ -36,5 +36,5 @@ void sub_144930930(struct s_144930930_0 *a1, struct s_144930930_1 *a2)
         }
         *(uint128_t *)((void *)v1 + 3248) = v4;
     }
-    return;
+    return v1;
 }

@@ -7,7 +7,8 @@ extern "C" {
 #define s_14220ec10_0 s_140004b40_0
 #define s_14220d0d0_0 s_1400f1680_0
 #define s_14220e120_0 s_140141730_0
-#define s_14220ea70_32 s_140148d10_119
+#define s_14220ea70_16 s_140147100_32
+#define s_14220ea70_32 s_140147100_32
 #define s_14220eb20_32 s_141bf2af0_1
 #define s_14220cf60_0 s_142208970_0
 #define s_14220d050_0 s_142208970_0
@@ -269,7 +270,7 @@ void sub_14220d160(void *a1, struct s_14220d160_1 *a2);
 int32_t sub_14220d450(uint64_t a1, uint64_t a2);
 uint64_t sub_14220d4a0(void);
 int8_t sub_14220d4c0(uint8_t a1, void *a2, void *a3);
-uint64_t sub_14220d5b0(uint32_t a1, uint8_t a2, void *a3, void *a4, uint64_t a5);
+void sub_14220d5b0(uint32_t a1, uint8_t a2, void *a3, void *a4, uint64_t a5);
 int8_t sub_14220d6f0(uint8_t a1);
 int8_t sub_14220d710(uint8_t a1, void *a2);
 int32_t sub_14220d740(void);
@@ -279,7 +280,7 @@ uint64_t sub_14220d7d0(void);
 void sub_14220d820(void);
 int8_t sub_14220d920(uint64_t a1, uint8_t a2, void *a3);
 int8_t sub_14220d970(void);
-void sub_14220d980(void);
+uint64_t sub_14220d980(void);
 int32_t sub_14220d990(uint8_t a1);
 int32_t sub_14220d9b0(uint32_t a1, struct s_14220d9b0_1 *a2);
 int32_t sub_14220da60(uint32_t a1, uint32_t a2);

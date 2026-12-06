@@ -17,11 +17,11 @@
 void sub_144be15b0(struct s_144be15b0_0 *a1, uint64_t a2, uint32_t a3, void *a4, uint8_t a5, uint32_t a6)
 {
     uint128_t xmm1;
-    uint128_t v1, v9;
+    uint128_t v1, v10;
     uint8_t v2;
     struct s_140b79f20_1 *v3;
     int32_t v4;
-    uint64_t v5, v6, v7, v8;
+    uint64_t v5, v6, v7, v8, v9;
     uint64_t local_5c0;
     uint128_t local_5b8;
     uint8_t local_5a8[16];
@@ -67,12 +67,13 @@ void sub_144be15b0(struct s_144be15b0_0 *a1, uint64_t a2, uint32_t a3, void *a4,
     sub_1450e1440(&local_598[32], 0);
     sub_140ecb270(local_568);
     local_5c0 = 0;
+    v9 = v5 | v6 | v7;
     local_5b8 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_5b8, local_5a8);
-    v9 = *(uint128_u *)&local_598[24];
+    v10 = *(uint128_u *)&local_598[24];
     *(uint64_u *)&local_598[16] = *(uint64_u *)&local_598[40];
-    *(uint128_t *)local_598 = v9;
-    sub_14152d830(local_568, v3, a1, local_598, 0x3dcccccd, local_5a8, 0, &local_5c0, 0, v5 | v6 | v7, 0, 0);
+    *(uint128_t *)local_598 = v10;
+    sub_14152d830(local_568, v3, a1, local_598, 0x3dcccccd, local_5a8, 0, &local_5c0, 0, v9, 0, 0);
     sub_141ac9120(local_568, 0, 0);
     sub_1404b6960(local_568);
     return;

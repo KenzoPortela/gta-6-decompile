@@ -43,7 +43,7 @@ int8_t sub_141287ac0(struct s_141287ac0_0 *a1, void *a2, void *a3, uint32_t a4)
             v5 = (void *)v7;
             goto continue_b9;
         }
-        if ((uint8_t)VCALL(v5, 12)(v5, v1, a2)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 12))(v5, v1, a2)   == 0) {
             if ((uint8_t)sub_140d0d350(a1, a2) == 0 || (int8_t)v1->f0xed_8 < 0) {
                 v8 = 26;
             } else {

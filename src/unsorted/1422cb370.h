@@ -6,9 +6,10 @@ extern "C" {
 #define s_1422cb370_0 s_140158c60_2
 
 
+struct class_14630f060;
 struct s_140158c60_2;
 
-void sub_1422cb370(struct s_1422cb370_0 *a1, uint32_t a2);
+struct class_14630f060 *sub_1422cb370(struct s_1422cb370_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

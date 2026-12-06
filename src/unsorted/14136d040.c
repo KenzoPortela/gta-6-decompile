@@ -20,21 +20,17 @@ void sub_14136d040(struct s_14136d040_0 *a1)
     return;
 }
 
-uint128_t sub_14136d080(struct s_14136d080_0 *a1, void *a2)
+void sub_14136d080(struct s_14136d080_0 *a1, void *a2)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_t *)a2;
-    *(uint128_t *)((void *)a1 + 96) = v1;
+    *(uint128_t *)((void *)a1 + 96) = *(uint128_t *)a2;
     a1->f0xd8_16 = 1;
-    return v1;
+    return;
 }
 
-uint128_t sub_14136d0a0(uint32_t a1, void *a2)
+void sub_14136d0a0(uint32_t a1, void *a2)
 {
     struct s_14136d0a0_32 *v1;
     void *v2;
-    uint128_t v3;
     uint128_t local_48;
     uint128_t local_38;
     uint128_t local_28;
@@ -44,16 +40,15 @@ uint128_t sub_14136d0a0(uint32_t a1, void *a2)
         v2 = *(ptr_u *)&g_14ab56e38;
         if (v2 != NULL) {
             local_48 = *(uint128_t *)(v2 + 112);
-            v3 = sub_144dc3790(&local_48, a2);
-            return v3;
+            sub_144dc3790(&local_48, a2);
+            return;
         }
     }
     sub_140f37030(a1, a2);
     local_38 = *(uint128_t *)a2;
     sub_14136d120(&local_28, &local_38);
-    v3 = local_28;
-    *(uint128_t *)a2 = v3;
-    return v3;
+    *(uint128_t *)a2 = local_28;
+    return;
 }
 
 void sub_14136d120(void *a1, void *a2)
@@ -74,11 +69,11 @@ void sub_14136d120(void *a1, void *a2)
         local_48 = *(uint128_t *)a2;
         if ((uint8_t)sub_1405bd320(v3, &local_48) != 0) break;
         v2 = v2 + 1;
+        v1 = v1 + 48;
         if (v2 >= *(uint16_u *)&g_149e40828) {
             *(uint128_t *)a1 = *(uint128_t *)a2;
             return;
         }
-        v1 = v1 + 48;
     }
     v4 = *(uint64_u *)(v3 + 36);
     v5 = *(uint32_u *)(v3 + 32);

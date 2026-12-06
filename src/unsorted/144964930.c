@@ -6,10 +6,11 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/140229980.h"
 
-void sub_144964930(struct s_144964930_0 *a1)
+void *sub_144964930(struct s_144964930_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_144964930_32 *v2;
+    void *v5;
     uint64_t local_40;
     uint128_t local_38;
     uint128_t local_28;
@@ -27,6 +28,7 @@ void sub_144964930(struct s_144964930_0 *a1)
     }
     local_38 = *(uint128_t *)(v2->f0x10_64 + 64);
     sub_14022bfc0(&local_38, &local_28);
-    *(uint128_u *)a1->f0x8_64 = local_28;
-    return;
+    v5 = (void *)a1->f0x8_64;
+    *(uint128_u *)v5 = local_28;
+    return v5;
 }

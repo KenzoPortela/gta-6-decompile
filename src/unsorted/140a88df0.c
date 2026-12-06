@@ -45,16 +45,16 @@ void sub_140a88e20(struct s_140a88e20_0 *a1, void *a2)
     sub_144d9dab0(v1); return;
 }
 
-uint64_t sub_140a88eb0(void *a1)
+void sub_140a88eb0(void *a1)
 {
     uint32_t v1, v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = (uint32_t)(((uint64_t)a1 - *(uint64_u *)&g_14ab4e860) >> 4) * 0xb6db6db7;
     v2 = *(uint32_u *)&g_14ab4e880 <= v1 ? 0xffff : v1 & 0xffff;
     v3 = ((uint64_t)(v2 >> 6) << 3) + (uint64_t)g_14ab50930;
-    *(uint64_u *)v3 = *(uint64_u *)v3 | ((uint64_t)1 << ((uint8_t)v2 & 0x3f));
-    return (uint64_t)&g_14ab4e7d0;
+    v4 = atomic_or64(v3, (uint64_t)1 << ((uint8_t)v2 & 0x3f));
+    return;
 }
 
 void sub_140a88ec0(struct s_140a88ec0_0 *a1, struct s_140a88ec0_1 *a2)
@@ -66,7 +66,7 @@ void sub_140a88ec0(struct s_140a88ec0_0 *a1, struct s_140a88ec0_1 *a2)
     if (v1 != NULL) {
         v1->f0x8_64 = (uint64_t)a2;
     }
-    if (__builtin_expect(!!(a1->f0x0_64 == 0), 0)) {
+    if (a1->f0x0_64 == 0) {
         a1->f0x0_64 = (uint64_t)a2;
     }
     a1->f0x10_32 = a1->f0x10_32 + 1;

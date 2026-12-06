@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1448a0e30.h"
 
-uint128_t sub_1448a0e30(void *a1, void *a2)
+void sub_1448a0e30(void *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9;
 
@@ -21,5 +21,5 @@ uint128_t sub_1448a0e30(void *a1, void *a2)
     *(uint128_t *)(a1 + 352) = 0;
     *(v256_u *)(a1 + 160) = v256(0, 0, 0, 0);
     *(v256_u *)(a1 + 176) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

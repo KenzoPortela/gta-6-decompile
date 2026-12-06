@@ -262,10 +262,10 @@ void sub_142ab2710(struct s_142ab2710_0 *a1, struct s_142ab2710_1 *a2, uint8_t a
             v17 = (uint64_t)(uint32_t)v15 * 0x5cdcfaa7 + (v15 >> 32);
             *(uint64_u *)&g_146df5b88 = v17;
             if (v16 >= 1) {
-                v18 = 0;
+                v18 = f32_to_i32_trunc((float)v16 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v17 & 0x7fff));
+                v19 = 0;
                 do {
-                    v19 = (uint64_t)local_2278 + ((uint64_t)(uint32_t)((int32_t)(f32_to_i32_trunc((float)v16 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v17 & 0x7fff)) + v18) % v16) << 3) + 528;
-                    v20 = *(ptr_u *)v19;
+                    v20 = *(ptr_u *)(local_2278 + ((uint64_t)(uint32_t)((int32_t)(v18 + v19) % v16) << 3) + 528);
                     if (v20 == NULL) goto continue_b26;
                     v21 = v20->f0x9c_32;
                     if ((uint8_t)sub_140ef1420(a2->f0x9c_32, v21, 1) == 0) goto continue_b26;
@@ -273,13 +273,13 @@ void sub_142ab2710(struct s_142ab2710_0 *a1, struct s_142ab2710_1 *a2, uint8_t a
                     if (v22 == 0) goto continue_b26;
                     v23 = sub_1450e52e0(v22 + 16, 248);
                     if ((uint32_t)v23 == 0) goto continue_b26;
-                    v24 = sub_144dc06c0((uint32_t)v23);
+                    v24 = sub_144dc06c0((uint32_t)v23, 248);
                     if ((uint32_t)v24 <= *(uint32_u *)&g_14a94b11c) {
                         if ((uint8_t)sub_141774370(v20, local_2238, 0) != 0) goto L_b40;
                     }
                 continue_b26:
-                    v25 = (uint32_t)v18 + 1;
-                    v18 = v25;
+                    v25 = (uint32_t)v19 + 1;
+                    v19 = v25;
                 } while ((uint32_t)v16 != v25);
             }
         }
@@ -290,17 +290,17 @@ void sub_142ab2710(struct s_142ab2710_0 *a1, struct s_142ab2710_1 *a2, uint8_t a
         v28 = (uint64_t)(uint32_t)v26 * 0x5cdcfaa7 + (v26 >> 32);
         *(uint64_u *)&g_146df5b88 = v28;
         if (v27 >= 1) {
-            v29 = 0;
+            v29 = f32_to_i32_trunc((float)v27 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v28 & 0x7fff));
+            v30 = 0;
             do {
-                v30 = (uint64_t)local_2278 + ((uint64_t)(uint32_t)((int32_t)(f32_to_i32_trunc((float)v27 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v28 & 0x7fff)) + v29) % v27) << 3) + 528;
-                v20 = *(ptr_u *)v30;
+                v20 = *(ptr_u *)(local_2278 + ((uint64_t)(uint32_t)((int32_t)(v29 + v30) % v27) << 3) + 528);
                 if (v20 == NULL) goto continue_b32;
                 if ((uint8_t)sub_140ef1420(a2->f0x9c_32, v20->f0x9c_32, 1) != 0) {
                     if ((uint8_t)sub_141774370(v20, local_2238, 0) != 0) goto L_b40;
                 }
             continue_b32:
-                v31 = (uint32_t)v29 + 1;
-                v29 = v31;
+                v31 = (uint32_t)v30 + 1;
+                v30 = v31;
             } while ((uint32_t)v27 != v31);
         }
         v32 = 0;

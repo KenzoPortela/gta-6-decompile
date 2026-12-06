@@ -6,8 +6,8 @@
 
 struct class_1466d1530 *class_1466d1530::ctor()
 {
-    this->vt = ((struct class_1466d1530_vtbl *)((void *)&g_1466d1530));
+    this->vt = (void *)&g_1466d1530;
     this->f0x22_16 = 0;
-    sub_1405debc0(((char *)((void *)this)) + 48);
+    sub_1405debc0((void *)this + 48);
     return this;
 }

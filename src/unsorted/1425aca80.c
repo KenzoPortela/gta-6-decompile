@@ -47,9 +47,11 @@ int32_t sub_1425aca80(uint32_t a1, uint32_t a2, uint32_t a3)
         v11 = v1 + (v1 == 0);
         for (;;) {
             v12 = v4 + 1;
-            if (v12 != a3 && !((*(uint32_u *)(local_88 + ((uint64_t)(v12 >> 5) << 2) + 56) >> (v12 & 0x1f)) & 1)) {
-                v4 = v12;
-                break;
+            if (v12 != a3) {
+                if (!((*(uint32_u *)(local_88 + ((uint64_t)(v12 >> 5) << 2) + 56) >> (v12 & 0x1f)) & 1)) {
+                    v4 = v12;
+                    break;
+                }
             }
             v4 = v12 == v1 ? 0 : v12;
             if (v11 == 1) break;

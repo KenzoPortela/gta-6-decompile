@@ -5,8 +5,8 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_144f5de60_36 s_140004430_0
 #define s_144f5d9d0_1 s_1435a6030_1
+#define s_144f5da20_16 s_1400c4de0_33
 #define s_144f5da20_32 s_140001550_32
-#define s_144f5da20_33 s_1400c4de0_33
 #define s_144f5db00_0 s_14078b230_32
 #define s_144f5db00_32 s_140001550_32
 #define s_144f5db00_33 s_140031a00_38
@@ -59,10 +59,11 @@ _Static_assert(sizeof(struct s_144f5de60_33) == 4800, "");
 
 struct s_1400c5130_0;
 struct s_1435a6030_1;
+struct s_1400c4de0_33;
 struct s_14078b230_32;
 
 void sub_144f5d9d0(struct s_1400c5130_0 *a1, struct s_144f5d9d0_1 *a2);
-void sub_144f5da20(uint32_t a1);
+struct s_144f5da20_16 *sub_144f5da20(uint32_t a1);
 void sub_144f5da40(struct s_144f5db00_0 *a1);
 uint64_t sub_144f5da70(struct s_144f5db00_0 *a1);
 uint64_t sub_144f5db00(struct s_144f5db00_0 *a1);

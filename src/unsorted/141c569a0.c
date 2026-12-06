@@ -35,7 +35,8 @@ void sub_141c569a0(struct s_141c569a0_0 *a1, void *a2)
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
         if ((~v8 & v6->f0x30_32) != 0) goto continue_b8;
         v9 = v8 & 0x7fe0000;
-        if (v9 == (v5 & 0xfffe0000) && v7 * v6->f0x8_32 + v6->f0x0_64 == (uint64_t)a2) {
+        if (v9 != (v5 & 0xfffe0000)) goto continue_b8;
+        if (v7 * v6->f0x8_32 + v6->f0x0_64 == (uint64_t)a2) {
             sub_145939230(a1, v2, (v2->f0x58_8 & 0xf9) | 2, ((uint64_t)v9 & 0xffffffffffffff00) | 1);
             a1->f0x1440_8 = 1;
             v3 = a1->f0x1b4_32;

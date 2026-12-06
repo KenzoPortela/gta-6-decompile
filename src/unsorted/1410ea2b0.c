@@ -31,7 +31,7 @@ int32_t sub_1410ea2b0(struct s_1410ea2b0_0 *a1, struct s_14096b6e0_0 *a2, struct
         if (v2 != 0x6686685c) {
             if ((uint8_t)v3 == 0) {
                 if (a6 != 0) {
-                    if ((uint8_t)VCALL(a1, 81)(a1)   == 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 81))(a1)   == 0) {
                         if (VCALL(a1, 82)(a1)   != 0) {
                             if (sub_144e258f0(a1) != 0 || a1->f0x30_8 != 4 || (int8_t)a1->f0x101_8 > -1) {
                                 sub_1406e2d90(a1, 1);

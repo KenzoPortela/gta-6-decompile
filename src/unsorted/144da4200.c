@@ -22,40 +22,42 @@ void sub_144da4200(struct s_144da4200_0 *a1, uint32_t a2)
 
 void sub_144da4240(struct s_144da4240_0 *a1, int32_t a2)
 {
-    int32_t v1, v6, v8;
+    int32_t v1, v7, v9;
     void *v2;
-    uint64_t v3, v5, v7, v9, v10;
-    uint32_t v4;
+    uint64_t v3, v4, v6, v8, v10, v11;
+    uint32_t v5, v12;
 
     v1 = a1->f0x14_32;
     if (v1 == 0) {
         return;
     }
     v2 = (void *)a1->f0x0_64;
-    v3 = 0;
-    v4 = a2 >= v1 ? v1 : a2;
+    v3 = (uint64_t)(uint32_t)v1 << 6;
+    v4 = 0;
+    v5 = a2 >= v1 ? v1 : a2;
     do {
-        v5 = v3 + 64;
-        v6 = v4 - *(uint32_u *)(v2 + v3 + 16);
-        v3 = v5;
+        v6 = v4 + 64;
+        v7 = v5 - *(uint32_u *)(v2 + v4 + 16);
         v4 = v6;
-    } while ((uint64_t)(uint32_t)v1 << 6 != v3);
-    if (v6 < 1) {
+        v5 = v7;
+    } while (v3 != v4);
+    if (v7 < 1) {
         return;
     }
-    v7 = 16;
-    v8 = v6;
-    v9 = 1;
+    v8 = 16;
+    v9 = v7;
+    v10 = 1;
     do {
-        v10 = a1->f0x0_64 + v7;
-        if (*(uint32_u *)v10 == 0) {
-            *(uint32_u *)v10 = 1;
-            SetEvent(*(uint64_u *)(v10 + 8));
-            v8 = v8 - 1;
+        v11 = a1->f0x0_64 + v8;
+        if (*(uint32_u *)v11 == 0) {
+            *(uint32_u *)v11 = 1;
+            v12 = v9 - 1;
+            SetEvent(*(uint64_u *)(v11 + 8));
+            v9 = v12;
         }
-        if (v9 >= (uint32_t)v1) break;
-        v7 = v7 + 64;
-        v9 = v9 + 1;
-    } while (v8 > 0);
+        if (v10 >= (uint32_t)v1) break;
+        v8 = v8 + 64;
+        v10 = v10 + 1;
+    } while (v9 > 0);
     return;
 }

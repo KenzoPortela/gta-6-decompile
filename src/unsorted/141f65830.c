@@ -22,8 +22,7 @@ int8_t sub_141f65830(struct s_141f65830_0 *a1, struct s_141f65830_1 *a2)
     v5 = *(uint8_t *)(v3 + 16);
     if (v5 >= 0) {
         v6 = v1->f0x28_64 + ((int64_t)v5 << 4);
-        v7 = *(uint32_u *)v6;
-        *(uint32_u *)v6 = v7 - 1;
+        v7 = atomic_add32(v6, 0xffffffff);
         if (v7 == 0x80000001) {
             SetEvent(*(uint64_u *)(v6 + 8));
         }

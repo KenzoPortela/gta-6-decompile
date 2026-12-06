@@ -5,9 +5,10 @@
 
 int32_t sub_142f00e00(struct s_142f00e00_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v3, v5, v7, v8;
+    uint32_t v1, v3, v5, v8, v9;
     uint64_t v2, v4;
     uint8_t v6;
+    void *v7;
 
     if (((a2 == 0) | (a1 == NULL)) != 0) {
         return 0;
@@ -22,16 +23,17 @@ int32_t sub_142f00e00(struct s_142f00e00_0 *a1, uint32_t a2)
     v5 = *(uint32_u *)(v2 + (v4 << 3));
     v6 = v5 != 0;
     if (((v5 == a2) | (v5 == 0)) == 0) {
+        v7 = (void *)(v2 + 8);
         do {
-            v4 = (uint32_t)((v2 + 8 + (v4 << 3) - v2) >> 3) & v3;
-            v7 = *(uint32_u *)(v2 + (v4 << 3));
-            v6 = v7 != 0;
-        } while (v7 != 0 && v7 != a2);
+            v4 = (uint32_t)(((uint64_t)v7 + (v4 << 3) - v2) >> 3) & v3;
+            v8 = *(uint32_u *)(v2 + (v4 << 3));
+            v6 = v8 != 0;
+        } while (v8 != 0 && v8 != a2);
     }
     if (v6 == 0) {
-        v8 = 0;
+        v9 = 0;
     } else {
-        v8 = *(uint32_u *)(v2 + (v4 << 3) + 4);
+        v9 = *(uint32_u *)(v2 + (v4 << 3) + 4);
     }
-    return v8;
+    return v9;
 }

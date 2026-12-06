@@ -1,12 +1,14 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1418a17c0.h"
+#include "unsorted/140151c40.h"
 #include "unsorted/1402bc310.h"
 #include "unsorted/140d07710.h"
+#include "unsorted/1418a1310.h"
 #include "unsorted/1420ffef0.h"
 #include "unsorted/143173e90.h"
 
-uint64_t sub_1418a17c0(struct s_1418a17c0_0 *a1, void *a2, struct class_146636410 *a3, uint8_t a4, uint64_t a5)
+uint64_t sub_1418a17c0(struct s_1418a17c0_0 *a1, void *a2, struct s_1418a17c0_2 *a3, uint8_t a4, uint64_t a5)
 {
     struct s_1418a17c0_32 *v1, *v4;
     struct s_1420ffef0_0 *v2;

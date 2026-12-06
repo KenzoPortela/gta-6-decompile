@@ -72,7 +72,7 @@ void class_1463372a0__vf5(uint64_t a1, struct s_145bc2ea0_1 *a2, uint64_t a3, st
     if (v10 == NULL) {
         return;
     }
-    ((void (*)(FD_ANYARGS))sub_145bc3410)(v10, v9,   &v11);
+    sub_145bc3410(v10, v9,   &v11);
     if ((uint8_t)sub_1452c83d0(a2->f0x15f0_8) == 0) {
         return;
     }

@@ -22,10 +22,10 @@ int8_t class_14654f550::vf18()
     uint64_t local_38;
     uint32_t local_30;
 
-    v1 = ((char *)((void *)this)) + 328;
-    if ((uint8_t)sub_1441e19a0(((struct class_1465b58a0 *)(v1)), ((struct s_140001830_35 *)(sub_1403744e0(sub_1419db790()))), 0x27060001) != 0) {
-        if ((uint8_t)sub_1441e1a30(((struct class_1465b58a0 *)(v1)), 0x7530, ((char *)((void *)this)) + 320, ((struct s_140005030_32 *)(((char *)((void *)this)) + 300))) != 0) {
-            v2 = sub_1455f02c0(*(uint64_u *)(this->f0x1a8_64 + 16), ((char *)((void *)this)) + 436, this->f0x160_64);
+    v1 = (void *)this + 328;
+    if ((uint8_t)sub_1441e19a0(v1, sub_1403744e0(sub_1419db790()), 0x27060001) != 0) {
+        if ((uint8_t)sub_1441e1a30(v1, 0x7530, (void *)this + 320, (void *)this + 300) != 0) {
+            v2 = sub_1455f02c0(*(uint64_u *)(this->f0x1a8_64 + 16), (void *)this + 436, this->f0x160_64);
             if ((int32_t)v2 > -1) {
                 return 1;
             }

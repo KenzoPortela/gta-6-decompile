@@ -14,9 +14,9 @@ void class_1465f8c50::vf15()
     if (v1 != 0xffff) {
         v2 = *(ptr_u *)&g_14ab73aa0;
         if (v2 != NULL) {
-            v3 = *(ptr_u *)(((char *)(v2)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
+            v3 = *(ptr_u *)(v2 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
             if (v3 != NULL) {
-                sub_144de2690(((struct class_1465f7e20 *)(((char *)(v3)) + v1 * *(uint32_u *)&g_14ab73a88))); return;
+                sub_144de2690(v3 + v1 * *(uint32_u *)&g_14ab73a88); return;
             }
         }
     }

@@ -7,13 +7,13 @@ extern "C" {
 #define s_14523da40_33 s_1400193b0_32
 #define s_14523dc00_32 s_1400193b0_32
 #define s_14523dcc0_1 s_140001550_33
-#define s_14523dcc0_36 s_1407c4390_34
+#define s_14523dcc0_36 s_1403b4f50_33
 #define s_14523dcc0_37 s_140001550_33
-#define s_14523dcc0_38 s_1407c4390_34
+#define s_14523dcc0_38 s_1403b4f50_33
 #define s_14523dcc0_39 s_140001550_33
 #define s_14523dcc0_40 s_1400193b0_32
 #define s_14523dcc0_41 s_1400193b0_32
-#define s_14523dcc0_44 s_1407c4390_34
+#define s_14523dcc0_44 s_1403b4f50_33
 #define s_14523dcc0_45 s_1400193b0_32
 #define s_14523dcc0_46 s_140001550_33
 

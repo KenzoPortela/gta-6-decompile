@@ -12,7 +12,7 @@ int8_t class_14671a4f0::vf2()
     uint8_t v2;
     uint64_t v3;
 
-    v1 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
+    v1 = *(ptr_u *)&g_14ab56e38;
     if (v1 != NULL) {
         if ((uint8_t)sub_144ecebe0(v1->f0x9c_32) != 0) {
             v2 = this->f0x10_8;

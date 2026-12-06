@@ -9,7 +9,7 @@ void sub_1422e5ca0(uint64_t a1, struct class_146546f70 *a2)
 {
     if (a2 != NULL) {
         ((struct class_1461ae730 *)((struct class_1461ae730 *)a2))->ctor();
-        a2->vt = ((struct class_146546f70_vtbl *)((void *)&g_146546f70));
+        a2->vt = (void *)&g_146546f70;
     }
     return;
 }

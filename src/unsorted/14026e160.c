@@ -101,7 +101,7 @@ void sub_14026e160(void *a1, struct s_14026e160_1 *a2, uint32_t a3)
                 a1 = (void *)local_50;
                 v1 = local_54;
                 v17 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                v9->f0x12ea_16 = v16 + 1;
+                v9->f0x12ea_16 = (uint32_t)v16 + 1;
                 if (v17->f0x8_8 != 0) {
                     v18 = v16;
                 } else {
@@ -136,7 +136,7 @@ L_b5:
                 if (a2->f0x156_8 != 2) {
                     *(uint128_t *)a1 = 0;
                 } else {
-                    sub_1400389e0(a2, a1, v1);
+                    ((void (*)(FD_ANYARGS))sub_1400389e0)(a2, a1, __noarg);
                 }
             } else if (((uint8_t)(v1 >> 16) & 2) != 0) {
                 v23 = *(uint128_t *)(v22 + 384);

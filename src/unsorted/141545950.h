@@ -72,7 +72,7 @@ struct s_141545950_0;
 struct s_141545ae0_0;
 struct s_1400016d0_33;
 
-void sub_141545950(struct s_141545950_0 *a1, struct s_141545b30_1 *a2);
+int32_t sub_141545950(struct s_141545950_0 *a1, struct s_141545b30_1 *a2);
 void sub_141545ae0(struct s_141545ae0_0 *a1, struct s_141545b30_1 *a2);
 
 #ifdef __cplusplus

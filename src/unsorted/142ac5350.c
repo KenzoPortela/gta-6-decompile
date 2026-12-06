@@ -5,12 +5,12 @@
 #include "unsorted/140f3de40.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142ac5350(void)
+struct s_142ac5350_16 *sub_142ac5350(void)
 {
-    struct s_142ac5350_32 *v1;
+    struct s_142ac5350_16 *v1;
     uint64_t v2;
 
-    v1 = (struct s_142ac5350_32 *)sub_144d9c160(264);
+    v1 = (struct s_142ac5350_16 *)sub_144d9c160(264, 8);
     if (v1 != NULL) {
         v2 = 0;
         do {
@@ -19,5 +19,5 @@ void sub_142ac5350(void)
         } while (v2 != 256);
         v1->f0x100_32 = 0;
     }
-    return;
+    return v1;
 }

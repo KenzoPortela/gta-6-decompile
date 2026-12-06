@@ -63,7 +63,8 @@ void *sub_1446a5a50(void *a1, uint32_t a2, struct s_1446a5a50_2 *a3, struct s_14
         v9 = *(ptr_u *)&g_14abb6918;
         v10 = v8 & 0x1ffff;
         v11 = *(uint32_u *)(v9->f0x28_64 + ((uint64_t)v10 << 2));
-        if ((~v11 & v9->f0x30_32) != 0 || (v11 & 0x7fe0000) != (v8 & 0xfffe0000)) goto continue_b14;
+        if ((~v11 & v9->f0x30_32) != 0) goto continue_b14;
+        if ((v11 & 0x7fe0000) != (v8 & 0xfffe0000)) goto continue_b14;
         v12 = (void *)v9->f0x0_64;
         if (v12 == NULL) goto continue_b14;
         v13 = v12 + v10 * v9->f0x8_32;
@@ -97,11 +98,11 @@ void *sub_1446a5a50(void *a1, uint32_t a2, struct s_1446a5a50_2 *a3, struct s_14
         v25 = v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7));
         v26 = v_fadd32x4(v_shuffle32x4(v25, v25, 0, 2, 4, 6), v_shuffle32x4(v25, v25, 1, 3, 5, 7));
         v27 = (v_fcmp_uge32x4(v26, v5) & u128(0x8000000080000000, 0x8000000080000000)) == 0;
+        v6 = v27 ? (uint64_t)v13 : v6;
         if (!v27) {
             v26 = v5;
         }
         v5 = v26;
-        v6 = v27 ? (uint64_t)v13 : v6;
     continue_b14:
         v7 = v7 + 1;
         v4 = v4 + 40;

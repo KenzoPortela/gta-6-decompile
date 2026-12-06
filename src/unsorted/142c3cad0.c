@@ -72,7 +72,7 @@ void sub_142c3cad0(struct class_146345ef0 *a1, uint8_t a2)
                 if (v17 == NULL) goto continue_b21;
                 do {
                     v18 = (struct s_142c3cad0_34 *)v17->f0x10_64;
-                    sub_144d9c130(v17);
+                    sub_144d9c130(v17, 24);
                     v14 = v14 - 1;
                     v17 = v18;
                 } while (v17 != NULL);
@@ -138,7 +138,7 @@ void sub_142c3cad0(struct class_146345ef0 *a1, uint8_t a2)
                 if (v35 == NULL) goto continue_b43;
                 do {
                     v36 = (struct s_142c3cad0_35 *)v35->f0x10_64;
-                    sub_144d9c130(v35);
+                    sub_144d9c130(v35, 24);
                     v32 = v32 - 1;
                     v35 = v36;
                 } while (v35 != NULL);

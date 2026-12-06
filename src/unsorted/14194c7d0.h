@@ -44,21 +44,21 @@ _Static_assert(sizeof(struct class_1462edbb0_vtbl) == 200, "");
 #define FD_FIELDS_class_1462edae0 FD_FIELDS_class_146209118
 struct class_1462edae0 { union { struct class_1462edae0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462edae0 
 #ifdef __cplusplus
-struct class_1462edae0 * ctor(); struct class_1462edae0 * deleting_dtor(uint32_t a2); uint64_t vf10(); void dtor(); void vf19();
+struct class_1462edae0 * ctor(); struct class_1462edae0 * deleting_dtor(uint32_t a2); uint64_t dtor(); uint64_t vf10(); void vf19();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462edae0) == 408, "");
 #define FD_FIELDS_class_1462f4260 FD_FIELDS_class_1462edae0
 struct class_1462f4260 { union { struct class_1462f4260_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462f4260 
 #ifdef __cplusplus
-__regs_t vf14(); struct class_1462f4260 * deleting_dtor(uint32_t a2); void dtor(); void vf10(); void vf11(); void vf12(); void vf13(); void vf15(); void vf16(); void vf17(); void vf18(); void vf19(); void vf22(); void vf23(); void vf6(); void vf7(); void vf8(); void vf9();
+__regs_t vf14(); struct class_1462f4260 * deleting_dtor(uint32_t a2); uint64_t dtor(); uint64_t vf10(); uint64_t vf11(); uint64_t vf12(); uint64_t vf13(); uint64_t vf15(); uint64_t vf16(); uint64_t vf17(); uint64_t vf18(); uint64_t vf19(); uint64_t vf22(); uint64_t vf23(); uint64_t vf6(); uint64_t vf7(); uint64_t vf8(); uint64_t vf9();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462f4260) == 408, "");
 #define FD_FIELDS_class_1462edbb0 FD_FIELDS_class_1462f4260
 struct class_1462edbb0 { union { struct class_1462edbb0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462edbb0 
 #ifdef __cplusplus
-struct class_1462edbb0 * ctor(); struct class_1462edbb0 * deleting_dtor(uint32_t a2); void vf1(void *a2); void vf3(void *a2);
+int8_t vf1(void *a2); struct class_1462edbb0 * ctor(); struct class_1462edbb0 * deleting_dtor(uint32_t a2); void * vf3(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462edbb0) == 408, "");
@@ -68,7 +68,7 @@ struct class_1462edbb0;
 
 extern const uint8_t g_1462edbb0[];
 
-void sub_14194c7d0(void);
+struct class_1462edbb0 *sub_14194c7d0(void);
 
 #ifdef __cplusplus
 }

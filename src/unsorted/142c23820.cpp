@@ -9,7 +9,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1450caf90.h"
 
-void class_146347a40::vf4(struct s_1400016d0_33 *a2)
+struct class_146347430 *class_146347a40::vf4(struct s_1400016d0_33 *a2)
 {
     struct class_146347430 *v1;
 
@@ -17,7 +17,7 @@ void class_146347a40::vf4(struct s_1400016d0_33 *a2)
     if (v1 != NULL) {
         ((struct class_146347430 *)(v1))->ctor(this, a2);
     }
-    return;
+    return v1;
 }
 
 int32_t class_146347a40::vf6(struct s_14046d820_33 *a2)
@@ -36,7 +36,7 @@ int32_t class_146347a40::vf6(struct s_14046d820_33 *a2)
     if (this->f0x10_32 == v1) {
         return v2;
     }
-    if ((uint8_t)VCALL(a2, 1)(a2, 0x48e87ce9)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x48e87ce9)   != 0) {
         v3 = a2->f0x10_32;
         if (this->f0x8_32 == v3 || this->f0x10_32 == v3) {
             return v2;
@@ -48,7 +48,7 @@ int32_t class_146347a40::vf6(struct s_14046d820_33 *a2)
 struct class_146347430 *class_146347430::ctor(struct class_146347a40 *a2, struct s_1400016d0_33 *a3)
 {
     ((struct class_146347340 *)((struct class_146347340 *)this))->ctor(a3);
-    this->vt = ((struct class_146347430_vtbl *)((void *)&g_146347430));
+    this->vt = (void *)&g_146347430;
     this->f0x20_64 = (uint64_t)a2;
     this->f0x28_32 = 0xffffffff;
     this->f0x30_64 = 30;

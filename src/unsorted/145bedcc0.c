@@ -20,7 +20,7 @@
 #include "unsorted/145a87480.h"
 #include "unsorted/145beded0.h"
 
-void sub_145bedcc0(void)
+uint64_t sub_145bedcc0(void)
 {
     v256_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
 
@@ -77,8 +77,8 @@ void sub_145bedcc0(void)
     *(uint64_u *)&g_14ab73aa0 = 0;
     sub_144f86dc0(&g_149ce1020);
     *(uint64_u *)&g_149ce1058 = 0;
-    sub_145beded0();
+    sub_145beded0(32);
     atexit(sub_1443c7b70);
     sub_144f86dc0(&g_149ce1090);
-    sub_144f86dc0(&g_149ce10c8); return;
+    return sub_144f86dc0(&g_149ce10c8);
 }

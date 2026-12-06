@@ -25,7 +25,7 @@ void class_146477030::vf11()
     uint8_t local_38[32];
 
     v1 = (struct s_143610fc0_32 *)this->f0x10_64;
-    v2 = (struct s_143610fc0_33 *)sub_144db7a60(((struct s_140214df0_32 *)(v1)));
+    v2 = (struct s_143610fc0_33 *)sub_144db7a60(v1);
     if (((v1 == NULL) | (v2 == NULL)) != 0) {
         return;
     }
@@ -44,7 +44,7 @@ void class_146477030::vf11()
         *(ptr_u *)&local_38[24] = (void *)sub_140004380;
         v7 = (void *)VCALL(v5, 22)(v5, local_38, sub_140004380, sub_140004380);
         if (v7 != NULL) {
-            if ((uint8_t)VCALL(v7, 1)(v7, 0x648b44ee)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 1))(v7, 0x648b44ee)   != 0) {
                 sub_142cfd390(v4, v6, v7);
             }
         }

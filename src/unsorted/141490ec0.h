@@ -43,7 +43,7 @@ _Static_assert(sizeof(struct class_146546908_vtbl) == 8, "");
     };
 struct class_146546908 { union { struct class_146546908_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146546908 
 #ifdef __cplusplus
-float sub_1416af360(struct s_1400016d0_33 *a2, void *a3, uint64_t a4, uint64_t a5, uint32_t a6); float sub_1416af6d0(void *a2, void *a3); struct class_146546908 * ctor(); struct class_146546908 * deleting_dtor(uint64_t a2);
+struct class_146546908 * ctor(); struct class_146546908 * deleting_dtor(uint64_t a2); void sub_1416af360(struct s_1400016d0_33 *a2, void *a3, uint64_t a4, uint64_t a5, uint32_t a6); void sub_1416af6d0(void *a2, void *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146546908) == 120, "");

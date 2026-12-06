@@ -49,7 +49,7 @@ struct class_1461fc7d0;
 struct class_1461fc7d0;
 
 uint64_t class_14634cc30__deleting_dtor(uint64_t a1, uint32_t a2);
-void sub_140e4ccc0(struct class_1461fa540 *a1, struct s_140e4ccc0_1 *a2);
+uint64_t sub_140e4ccc0(struct class_1461fa540 *a1, struct s_140e4ccc0_1 *a2);
 
 #ifdef __cplusplus
 }

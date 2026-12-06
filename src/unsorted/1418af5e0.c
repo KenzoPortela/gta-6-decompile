@@ -14,6 +14,7 @@ int8_t sub_1418af5e0(struct s_1418af6c0_0 *a1, uint32_t a2, uint32_t a3)
 {
     struct s_1418af5e0_32 *v1;
     uint32_t v2;
+    int32_t v3;
 
     v1 = (struct s_1418af5e0_32 *)sub_1418af640(a1, a2);
     if (v1 == NULL) {
@@ -21,8 +22,9 @@ int8_t sub_1418af5e0(struct s_1418af6c0_0 *a1, uint32_t a2, uint32_t a3)
     }
     if (*(uint32_u *)(v1->f0x10_64 + 8) != 0) {
         v2 = v1->f0x18_32;
+        v3 = a3 - v2;
         if (((a2 != 29) | (a3 == v2)) == 0) {
-            sub_1457d4230((int64_t)(int32_t)(a3 - v2));
+            sub_1457d4230((int64_t)v3);
         }
     }
     sub_1418af670(v1, a3);

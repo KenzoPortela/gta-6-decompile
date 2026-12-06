@@ -67,7 +67,7 @@ extern uint32_t g_148759a58;
 extern uint64_t g_148759a60;
 extern uint64_t g_148759a68;
 
-float sub_1454ffcd0(void);
+void sub_1454ffcd0(void);
 
 #ifdef __cplusplus
 }

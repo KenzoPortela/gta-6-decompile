@@ -63,23 +63,23 @@ uint64_t sub_1455e2800(uint64_t a1, void *a2)
 
 int8_t sub_1455e286c(void)
 {
-    uint64_t v1;
+    struct HINSTANCE__ *v1;
     uint64_t local_28;
     uint64_t local_20;
     uint64_t local_18;
     uint32_t shadow_0;
     uint32_t shadow_1;
 
-    v1 = sub_1455e27b4();
-    if (v1 != 0) {
+    v1 = (struct HINSTANCE__ *)sub_1455e27b4();
+    if (v1 != NULL) {
         shadow_0 = 0;
         local_18 = (uint64_t)&shadow_1;
         shadow_1 = 4;
         local_20 = (uint64_t)&shadow_0;
         local_28 = 0;
-        v1 = sub_1456a2070();
-        if ((uint32_t)v1 == 0) {
-            return shadow_0 != (uint32_t)v1;
+        v1 = (struct HINSTANCE__ *)sub_1456a2070(0xffffffff80000002, u"Software\\Microsoft\\GamingServices", u"ForceUseLocalServices");
+        if ((uint32_t)(uint64_t)v1 == 0) {
+            return shadow_0 != (uint32_t)(uint64_t)v1;
         }
     }
     return 0;
@@ -242,12 +242,12 @@ int32_t sub_1455e2a70(uint64_t a1, uint64_t a2)
             v11 = a1 | 2;
             if (v8 == NULL) {
                 if (v7 == NULL) {
-                    v12 = sub_1456a2070();
+                    v12 = sub_1456a2070(0x6336, 0x2712);
                 } else {
-                    v12 = ((uint64_t (*)(FD_ANYARGS))sub_1456a2070)(0x633600002712, 0x65f400001edd, v11);
+                    v12 = sub_1456a2070(v11);
                 }
             } else {
-                v12 = ((uint64_t (*)(FD_ANYARGS))sub_1456a2070)(0x633600002712, 0x65f400001edd, v11, a2);
+                v12 = sub_1456a2070(v11, a2);
             }
             v3 = v12;
             if ((int32_t)v12 < 0) {
@@ -264,7 +264,7 @@ int32_t sub_1455e2a70(uint64_t a1, uint64_t a2)
                 sub_1456a2070();
             }
             v3 = 0x89240100;
-            sub_1456a2070();
+            sub_1456a2070(__noarg);
             ReleaseSRWLockExclusive(&g_146e04e80);
             return v3;
         }
@@ -273,7 +273,7 @@ int32_t sub_1455e2a70(uint64_t a1, uint64_t a2)
             return v3;
         }
         if (v8 != NULL) {
-            v3 = (uint32_t)((uint64_t (*)(FD_ANYARGS))sub_1456a2070)(0x633600002712, 0x65f400001edd, a1 | 6, a2);
+            v3 = (uint32_t)sub_1456a2070(0x633600002712, 0x65f400001edd, __noarg);
             ReleaseSRWLockExclusive(&g_146e04e80);
             return v3;
         }
@@ -281,7 +281,7 @@ int32_t sub_1455e2a70(uint64_t a1, uint64_t a2)
     } else {
         v3 = 0x89240100;
     }
-    sub_1456a2070();
+    sub_1456a2070(__noarg);
     ReleaseSRWLockExclusive(&g_146e04e80);
     return v3;
 }

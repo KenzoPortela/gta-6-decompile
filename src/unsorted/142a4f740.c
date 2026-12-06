@@ -4,17 +4,17 @@
 #include "unsorted/142a4f000.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142a4f740(void)
+struct class_146317a40 *sub_142a4f740(void)
 {
     struct class_146317a40 *v1;
 
-    v1 = (struct class_146317a40 *)sub_144d9c160(16);
+    v1 = (struct class_146317a40 *)sub_144d9c160(16, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_146317a40;
         v1->f0x8_32 = 0;
         v1->f0xc_8 = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_142a4f770(uint64_t a1, struct class_146317a40 *a2)

@@ -8,10 +8,10 @@
 void sub_141cd6500(struct s_144f86e10_0 *a1, void *a2)
 {
     struct s_141cd6500_32 *v1, *v9, *v17, *v25, *v33, *v41;
-    uint32_t v2, v6, v8, v10, v11, v14, v16, v19, v22, v24, v26, v27, v30, v32, v35, v38, v40, v42, v45,
-        v47, v48;
-    uint64_t v3, v4, v5, v12, v13, v18, v20, v21, v28, v29, v34, v36, v37, v43, v44;
-    void *v7, *v15, *v23, *v31, *v39, *v46;
+    uint32_t v2, v6, v8, v10, v11, v14, v16, v19, v22, v24, v26, v27, v30, v32, v35, v38, v40, v42, v43,
+        v46, v48;
+    uint64_t v3, v4, v5, v12, v13, v18, v20, v21, v28, v29, v34, v36, v37, v44, v45;
+    void *v7, *v15, *v23, *v31, *v39, *v47;
 
     v1 = *(ptr_u *)a2;
     if (v1 == NULL) {
@@ -179,32 +179,36 @@ L_b60:
     sub_144f86e10((void *)a1 + 224, v34);
     v41 = *(ptr_u *)a2;
     if (v41 == NULL) {
-        sub_144f86e10((void *)a1 + 280, 0xffffffff); return;
+        v42 = 0xffffffff;
+        sub_144f86e10((void *)a1 + 280, v42); return;
     }
-    v42 = v41->f0x8_32;
-    if (v42 == 0) {
-        sub_144f86e10((void *)a1 + 280, 0xffffffff); return;
+    v43 = v41->f0x8_32;
+    if (v43 == 0) {
+        v42 = 0xffffffff;
+        sub_144f86e10((void *)a1 + 280, v42); return;
     }
-    if ((int32_t)v42 < 1) {
-        sub_144f86e10((void *)a1 + 280, 0xffffffff); return;
+    if ((int32_t)v43 < 1) {
+        v42 = 0xffffffff;
+        sub_144f86e10((void *)a1 + 280, v42); return;
     }
-    v43 = 0;
-    v44 = v42 - 1;
+    v44 = 0;
+    v45 = v43 - 1;
     do {
-        v45 = (uint32_t)(v43 + v44) >> 1;
-        if (v42 > v45) {
-            v46 = (void *)v41 + ((uint64_t)v45 << 3);
-            v47 = *(uint32_u *)(v46 + 12);
-            if (v47 >= 0xba9aa27e) {
-                if (v47 == 0xba9aa27e) {
-                    v48 = *(uint32_u *)(v46 + 16);
-                    sub_144f86e10((void *)a1 + 280, v48); return;
+        v46 = (uint32_t)(v44 + v45) >> 1;
+        if (v43 > v46) {
+            v47 = (void *)v41 + ((uint64_t)v46 << 3);
+            v48 = *(uint32_u *)(v47 + 12);
+            if (v48 >= 0xba9aa27e) {
+                if (v48 == 0xba9aa27e) {
+                    v42 = *(uint32_u *)(v47 + 16);
+                    sub_144f86e10((void *)a1 + 280, v42); return;
                 }
-                v44 = v45 - 1;
+                v45 = v46 - 1;
                 continue;
             }
         }
-        v43 = v45 + 1;
-    } while ((int32_t)v43 <= (int32_t)v44);
-    sub_144f86e10((void *)a1 + 280, 0xffffffff); return;
+        v44 = v46 + 1;
+    } while ((int32_t)v44 <= (int32_t)v45);
+    v42 = 0xffffffff;
+    sub_144f86e10((void *)a1 + 280, v42); return;
 }

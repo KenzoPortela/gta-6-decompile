@@ -26,7 +26,7 @@ struct s_144e624d0_0;
 void sub_144e622b0(struct s_144dc9cb0_0 *a1, struct s_144e624d0_0 *a2, uint32_t a3, uint64_t a4, uint32_t a5);
 int8_t sub_144e622f0(struct s_144e62380_0 *a1, void *a2, uint32_t a3, uint64_t a4, uint32_t a5);
 int8_t sub_144e62330(struct s_144e62380_0 *a1, uint32_t a2, uint32_t a3, void *a4);
-void sub_144e62340(struct s_144dc9cb0_0 *a1, struct s_144e62340_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5);
+int8_t sub_144e62340(struct s_144dc9cb0_0 *a1, struct s_144e62340_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5);
 int8_t sub_144e62380(struct s_144e62380_0 *a1, uint32_t a2, uint32_t a3, void *a4);
 int8_t sub_144e62410(struct s_144e62410_0 *a1, uint32_t a2, uint32_t a3, void *a4);
 void sub_144e624d0(struct s_144e624d0_0 *a1, float a2);

@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/1457edc30.h"
 #include "unsorted/140001000.h"
-#include "unsorted/1400525e0.h"
 #include "unsorted/14006d010.h"
 #include "unsorted/1407a0c50.h"
 #include "unsorted/14169d2d0.h"
@@ -34,7 +33,7 @@ void sub_1457edc30(uint8_t a1, struct s_1457edc30_1 *a2)
     }
     if ((uint8_t)sub_144ec4150(v1) == 0) {
         v3 = 0;
-    } else if ((uint8_t)VCALL(a2, 144)(a2, 1)   == 0) {
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 144))(a2, 1)   == 0) {
         v3 = 0;
     } else {
         if (sub_1450718b0(sub_144eb3750(a2->f0x9c_32), 1) == 0) {
@@ -49,7 +48,7 @@ void sub_1457edc30(uint8_t a1, struct s_1457edc30_1 *a2)
 void sub_1457edcd0(struct s_1457edcd0_0 *a1)
 {
     uint32_t v1, v3;
-    uint64_t v2, v6;
+    uint64_t v2, v6, v7;
     struct s_1457edcd0_32 *v4;
     int32_t v5;
 
@@ -67,11 +66,12 @@ void sub_1457edcd0(struct s_1457edcd0_0 *a1)
     }
     v5 = v4->f0x78_32;
     if (v5 != 0) {
-        v6 = 0;
+        v6 = (int64_t)v5 << 3;
+        v7 = 0;
         for (;;) {
-            sub_14169d340(*(uint64_u *)(*(uint64_u *)((void *)v4 + v6 + 104) + 1124));
-            v6 = v6 + 8;
-            if ((uint64_t)((int64_t)v5 << 3) == v6) break;
+            sub_14169d340(*(uint64_u *)(*(uint64_u *)((void *)v4 + v7 + 104) + 1124));
+            v7 = v7 + 8;
+            if (v6 == v7) break;
         }
     }
     return;

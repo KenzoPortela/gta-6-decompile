@@ -5,10 +5,10 @@
 #include "unsorted/1417ab1d0.h"
 #include "unsorted/144dc06e0.h"
 
-void sub_144108360(struct s_144108360_0 *a1)
+int32_t sub_144108360(struct s_144108360_0 *a1)
 {
     struct s_1417ab1d0_0 *v1;
 
     v1 = (struct s_1417ab1d0_0 *)sub_144dc4490(a1->f0x9c_32);
-    sub_1417ab1d0(v1); return;
+    return sub_1417ab1d0(v1);
 }

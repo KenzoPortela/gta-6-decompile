@@ -11,10 +11,10 @@ void class_146325540::vf1(void *a2)
     struct s_142ad7ba0_0 *v1;
     uint128_t local_28;
 
-    v1 = ((struct s_14010f240_37 *)(*(ptr_u *)a2));
-    local_28 = *(uint128_t *)(((char *)((void *)this)) + 32);
+    v1 = *(ptr_u *)a2;
+    local_28 = *(uint128_t *)((void *)this + 32);
     sub_142ad7ba0(v1, this->f0x8_64, &local_28);
-    sub_142ad7be0(((struct s_1402c8430_33 *)(*(uint64_u *)a2)), this->f0x10_32); return;
+    sub_142ad7be0(*(uint64_u *)a2, this->f0x10_32); return;
 }
 
 void sub_142ad7ba0(struct s_142ad7ba0_0 *a1, uint64_t a2, void *a3)

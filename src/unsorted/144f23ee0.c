@@ -6,12 +6,13 @@
 #include "unsorted/1406a7820.h"
 #include "unsorted/144f24030.h"
 
-void sub_144f23ee0(struct s_144f23ee0_0 *a1)
+int32_t sub_144f23ee0(struct s_144f23ee0_0 *a1)
 {
     struct s_144f23ee0_32 *v1;
     uint16_t v2;
     uint64_t v3, v5, v6;
     struct s_144f23ee0_33 *v4;
+    uint32_t v7;
 
     v1 = (struct s_144f23ee0_32 *)sub_144f24030(a1->f0x9c_32);
     if (v1 == NULL) {
@@ -39,8 +40,9 @@ void sub_144f23ee0(struct s_144f23ee0_0 *a1)
         v1->f0x40_8 = v1->f0x40_8 & 0x80;
         v1->f0x38_16 = 0;
     }
-    a1->f0xe8_32 = (a1->f0xe8_32 & 0xfffe2f7f) | 0x80;
-    return;
+    v7 = (a1->f0xe8_32 & 0xfffe2f7f) | 0x80;
+    a1->f0xe8_32 = v7;
+    return v7;
 }
 
 void sub_144f23fa0(uint32_t a1)

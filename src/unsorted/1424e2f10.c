@@ -9,7 +9,6 @@
 #include "unsorted/140086830.h"
 #include "unsorted/1400955c0.h"
 #include "unsorted/1400c8190.h"
-#include "unsorted/140115100.h"
 #include "unsorted/1401936f0.h"
 #include "unsorted/140193d70.h"
 #include "unsorted/1401c0010.h"
@@ -196,15 +195,17 @@ void sub_1424e2f10(struct s_1424e2f10_0 *a1, struct s_1424e2f10_1 *a2)
                 v39 = (struct s_1424e2f10_41 *)a2->f0x30_64;
                 if ((uint16_t)v48 != 0xffff) {
                     v49 = (uint64_t)local_9e8 + ((uint64_t)((uint32_t)(uint16_t)v48 >> 5) << 2);
-                    if ((*(uint32_u *)(v49 + 64) >> ((uint32_t)v48 & 0x1f)) & 1 || (*(uint32_u *)(v49 + 192) & ((uint32_t)1 << ((uint8_t)v48 & 0x1f))) != 0) {
-                        if ((uint32_t)v41 > 127) goto L_b52;
-                        v50 = v41;
-                        v51 = (uint64_t)local_8a8;
-                        v41 = (uint32_t)(v41 + 1);
-                        *(ptr_u *)(v51 + ((uint64_t)v50 << 3)) = v39;
-                        goto L_b52;
+                    if (!((*(uint32_u *)(v49 + 64) >> ((uint32_t)v48 & 0x1f)) & 1)) {
+                        if ((*(uint32_u *)(v49 + 192) & ((uint32_t)1 << ((uint8_t)v48 & 0x1f))) == 0) goto L_b49;
                     }
+                    if ((uint32_t)v41 > 127) goto L_b52;
+                    v50 = v41;
+                    v51 = (uint64_t)local_8a8;
+                    v41 = (uint32_t)(v41 + 1);
+                    *(ptr_u *)(v51 + ((uint64_t)v50 << 3)) = v39;
+                    goto L_b52;
                 }
+            L_b49:
                 if ((uint32_t)v40 <= 127) {
                     v52 = v40;
                     v53 = (uint64_t)local_4a8;

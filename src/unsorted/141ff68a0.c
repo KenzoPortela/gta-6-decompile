@@ -15,7 +15,10 @@ int32_t sub_141ff68a0(struct class_1463c9130 *a1, struct s_141ff68a0_1 *a2)
     struct s_141ff68a0_33 *v3;
 
     v1 = a1->f0x4f8_64;
-    if ((v1 >> 10) & 1 || (a1->f0xd0_32 & 0x1fc0000) == 0x140000) {
+    if ((v1 >> 10) & 1) {
+        return 0;
+    }
+    if ((a1->f0xd0_32 & 0x1fc0000) == 0x140000) {
         return 0;
     }
     if ((uint8_t)sub_141aec150(a1->f0x408_32, a1->f0x40c_32) == 0) {

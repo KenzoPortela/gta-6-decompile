@@ -3,9 +3,11 @@
 #include "unsorted/142139770.h"
 #include "unsorted/1406e3d60.h"
 
-void class_1466cd140::vf4()
+int32_t class_1466cd140::vf4()
 {
-    sub_1406e4a10(this);
+    uint64_t v1;
+
+    v1 = sub_1406e4a10(this);
     this->f0x80_64 = 0;
-    return;
+    return v1;
 }

@@ -5,9 +5,10 @@
 #include "unsorted/144da28d0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_144da2850(void)
+struct s_144da2850_16 *sub_144da2850(void)
 {
     void *v1;
+    struct s_144da2850_16 *v2;
 
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -18,6 +19,7 @@ void sub_144da2850(void)
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    *(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4265) = 0;
-    return;
+    v2 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+    v2->f0x10a9_8 = 0;
+    return v2;
 }

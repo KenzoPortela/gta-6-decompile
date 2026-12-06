@@ -23,7 +23,7 @@ struct s_143025e70_0 *sub_143025e70(struct s_143025e70_0 *a1, float a2)
         return a1;
     }
     if (!(v7 > 0.0f)) {
-        return ((struct s_1407cb3a0_0 * (*)(FD_ANYARGS))sub_1408dc880)(a1, v7 * a2);
+        return sub_1408dc880(a1, v7 * a2);
     }
     v8 = ror32(a1->f0x38_32, 20);
     v9 = as_f32(~rol32(ror32(a1->f0x34_32 ^ v8, 16), (uint8_t)(((uint8_t)v8 & 0xf) + 3)));
@@ -47,10 +47,11 @@ int32_t sub_143025fe0(void *a1, void *a2)
 void sub_143025ff0(struct s_143025ff0_0 *a1, uint128_t a2)
 {
     uint32_t v1, v2, v4, v5, v8, v9, v11, v12, v14;
-    uint64_t v3, v7, v16;
+    uint64_t v3, v7, v17;
     struct s_143025ff0_32 *v6;
     uint8_t v10;
     float v13, v15;
+    bool v16;
 
     v1 = a1->f0x38_32;
     v2 = a1->f0x40_32;
@@ -79,15 +80,16 @@ void sub_143025ff0(struct s_143025ff0_0 *a1, uint128_t a2)
                 v13 = f32_min_x86(v13, as_f32(~rol32(ror32(v6->f0x14_32 ^ v14, 16), (uint8_t)(((uint8_t)v14 & 0xf) + 4))));
             }
             v15 = as_f32(~v9);
-            if (v13 != v15) break;
+            v16 = f32_unordered(v13, v15);
+            if (f32_lessgreater(v13, v15) || v16) break;
             v6 = (void *)v6 + 68;
             v7 = v7 - 68;
         } while (v7 != -68);
     }
     if (v4 == -1) {
-        v16 = 0;
+        v17 = 0;
     } else {
-        ((void * (*)(FD_ANYARGS))sub_1453e9f20)(a1->f0x4_32, a1->f0x8_64, v4,   &v16);
+        sub_1453e9f20(a1->f0x4_32, a1->f0x8_64, v4,   &v17);
     }
-    sub_1408dc4a0(a1, v2, v1, v16); return;
+    sub_1408dc4a0(a1, v2, v1, v17); return;
 }

@@ -10,7 +10,7 @@ int8_t class_1462e6510::vf110()
     uint8_t v2;
 
     v1 = (struct s_140a85c40_32 *)this->vt->vf112(this);
-    if (__builtin_expect(!!(v1 == NULL || v1->f0x10_32 == 0), 0)) {
+    if (v1 == NULL || v1->f0x10_32 == 0) {
         v2 = 0;
     } else {
         this->f0xee_8 = this->f0xee_8 | 8;

@@ -36,7 +36,7 @@ int32_t class_1465a06b0::vf7()
                 } else {
                     v7 = (void *)v4->f0x10_64;
                     v4->f0x20_32 = v5 + 1;
-                    v6 = *(uint8_t *)(((char *)(v7)) + v5);
+                    v6 = *(uint8_t *)(v7 + v5);
                 }
                 if (this->f0x52c_32 != 0) {
                     v6 = sub_144074740(this, (uint8_t)v6);
@@ -46,11 +46,11 @@ int32_t class_1465a06b0::vf7()
                 }
                 v8 = this->f0x490_32;
                 this->f0x490_32 = v8 + 1;
-                *(uint8_t *)(((char *)((void *)this)) + v8 + 144) = v6;
+                *(uint8_t *)((void *)this + v8 + 144) = v6;
                 v3 = this->f0x490_32;
             }
-            if (*(uint8_t *)(((char *)((void *)this)) + v3 + 143) != 47) {
-                if ((uint8_t)sub_1453707b0(this, ((void *)("![CDATA[")), 1) == 0) {
+            if (*(uint8_t *)((void *)this + v3 + 143) != 47) {
+                if ((uint8_t)sub_1453707b0(this, "![CDATA[", 1) == 0) {
                     v9 = 32;
                     for (;;) {
                         v10 = this->f0x490_32;
@@ -62,7 +62,7 @@ int32_t class_1465a06b0::vf7()
                             } else {
                                 v14 = (void *)v11->f0x10_64;
                                 v11->f0x20_32 = v12 + 1;
-                                v13 = *(uint8_t *)(((char *)(v14)) + v12);
+                                v13 = *(uint8_t *)(v14 + v12);
                             }
                             if (this->f0x52c_32 != 0) {
                                 v13 = sub_144074740(this, (uint8_t)v13);
@@ -73,7 +73,7 @@ int32_t class_1465a06b0::vf7()
                             }
                         } else {
                             v15 = v10 - 1;
-                            v13 = *(uint8_t *)(((char *)((void *)this)) + v15 + 144);
+                            v13 = *(uint8_t *)((void *)this + v15 + 144);
                             this->f0x490_32 = v15;
                         }
                         if ((uint32_t)v13 != 62) {
@@ -86,12 +86,12 @@ int32_t class_1465a06b0::vf7()
                     v1 = v1 + (uint32_t)v16;
                     v17 = v16;
                 } else {
-                    v17 = sub_1406ab800(this, ((void *)("]]>")));
+                    v17 = sub_1406ab800(this, "]]>");
                 }
             } else {
+                v1 = v1 - 1;
                 this->f0x490_32 = v3 - 1;
                 v17 = sub_144d97530(this);
-                v1 = v1 - 1;
             }
             if (v1 <= 0) {
                 return v17;

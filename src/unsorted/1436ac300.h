@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1436ac330_0 s_1400bf940_32
+#define s_1436ac330_0 s_1400bf940_16
 #define s_1436ac330_1 s_1400ca9a0_35
 #define s_1436ac330_32 s_140002320_36
 #define s_1436ac330_33 s_140002320_36
@@ -13,7 +13,7 @@ extern "C" {
 
 struct class_1464c05b0;
 struct s_1400beae0_2;
-struct s_1400bf940_32;
+struct s_1400bf940_16;
 struct s_1400ca9a0_35;
 struct s_1404e9720_34;
 

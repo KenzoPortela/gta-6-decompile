@@ -20,7 +20,7 @@ struct s_14003afa0_32;
 
 extern uint8_t g_148008140[];
 
-void sub_140bc6b70(struct s_140bc6b70_0 *a1);
+struct s_140bc6bf0_16 *sub_140bc6b70(struct s_140bc6b70_0 *a1);
 struct s_140bc6bf0_16 *sub_140bc6bf0(struct s_140bc6bf0_0 *a1);
 
 #ifdef __cplusplus

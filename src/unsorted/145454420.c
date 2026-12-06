@@ -126,7 +126,7 @@ void *sub_145454420(struct s_145454420_0 *a1)
                                 sub_140133280(local_e2, 1, 1);
                                 v22 = (struct s_145454420_38 *)sub_144f01450(*(uint64_u *)&local_e2[2]);
                                 if (v22 == NULL) {
-                                    ((void (*)(FD_ANYARGS))sub_140133500)(*(uint8_t *)local_e2, *(uint8_t *)&local_e2[1],   &v19);
+                                    sub_140133500(*(uint8_t *)local_e2, *(uint8_t *)&local_e2[1],   &v19);
                                     v21 = a1->f0x24_8;
                                 } else {
                                     v23 = a1->f0x24_8;
@@ -140,14 +140,14 @@ void *sub_145454420(struct s_145454420_0 *a1)
                                         }
                                     }
                                     if ((*(uint8_t *)&local_e2[2] & 0x20) == 0) {
-                                        ((void (*)(FD_ANYARGS))sub_140133500)(*(uint8_t *)local_e2, *(uint8_t *)&local_e2[1],   &v19);
+                                        sub_140133500(*(uint8_t *)local_e2, *(uint8_t *)&local_e2[1],   &v19);
                                         v21 = a1->f0x24_8;
                                     } else {
                                         if ((uint8_t)sub_141fd36f0(v22) != 0) {
                                             sub_140133500(*(uint8_t *)local_e2, *(uint8_t *)&local_e2[1]);
                                             goto L_b14;
                                         }
-                                        ((void (*)(FD_ANYARGS))sub_140133500)(*(uint8_t *)local_e2, *(uint8_t *)&local_e2[1],   &v19);
+                                        sub_140133500(*(uint8_t *)local_e2, *(uint8_t *)&local_e2[1],   &v19);
                                         v21 = a1->f0x24_8;
                                     }
                                 }
@@ -228,7 +228,11 @@ void *sub_145454420(struct s_145454420_0 *a1)
                 return NULL;
             }
             v38 = *(uint32_u *)(v37->f0x28_64 + (v32 << 2));
-            if (((v38 >> 17) & 0x3ff) != v31 >> 22 || (v39 = v37->f0x30_32, (v38 & v39) != v39)) {
+            if (((v38 >> 17) & 0x3ff) != v31 >> 22) {
+                return NULL;
+            }
+            v39 = v37->f0x30_32;
+            if ((v38 & v39) != v39) {
                 return NULL;
             }
             v40 = (void *)v37->f0x0_64;

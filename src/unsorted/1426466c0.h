@@ -17,7 +17,9 @@ struct class_146659800 * vf0(uint32_t a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146659800) == 336, "");
 
-void sub_1426466c0(void);
+struct class_146659800;
+
+struct class_146659800 *sub_1426466c0(void);
 
 #ifdef __cplusplus
 }

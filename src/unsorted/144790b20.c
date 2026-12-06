@@ -12,7 +12,7 @@ void sub_144790b20(uint64_t a1, uint64_t a2, uint32_t a3, uint32_t a4, uint8_t a
     sub_144791730(a2, a3, a4, a5); return;
 }
 
-void *sub_144790b40(struct s_144790b40_0 *a1, void *a2, void *a3)
+void sub_144790b40(struct s_144790b40_0 *a1, void *a2, void *a3)
 {
     void *v1, *v3, *v5, *v8, *v10, *v12, *v13, *v14, *v17, *v19, *v21, *v25, *v27, *v32, *v35, *v38, *v40,
         *v42, *v43, *v46, *v48, *v50, *v54, *v56, *v58, *v60, *v61, *v64, *v66, *v68, *v70, *v73, *v75,
@@ -434,7 +434,7 @@ void *sub_144790b40(struct s_144790b40_0 *a1, void *a2, void *a3)
         if (v135 == a3 && v151 == a2) {
             a1->f0x0_64 = (uint64_t)v13;
             a1->f0x8_64 = (uint64_t)v138;
-            return v13;
+            return;
         }
         if (v151 == a2) {
             if (v138 != v135) {

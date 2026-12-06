@@ -5,21 +5,22 @@
 uint64_t sub_140047d00(uint32_t a1, void *a2)
 {
     uint64_t rax;
-    uint64_t v1, v3;
-    void *v2;
+    uint64_t v1, v2, v4;
+    void *v3;
 
-    if (__builtin_expect(!!(a1 != 0), 1)) {
-        v1 = 0;
+    if (a1 != 0) {
+        v1 = ((uint64_t)a1 << 3) - 8;
+        v2 = 0;
         for (;;) {
-            v2 = *(ptr_u *)(a2 + v1);
-            v3 = VCALL(v2, 6)(v2);
-            if ((uint8_t)v3 == 0) {
-                return v3;
+            v3 = *(ptr_u *)(a2 + v2);
+            v4 = VCALL(v3, 6)(v3);
+            if ((uint8_t)v4 == 0) {
+                return v4;
             }
-            if (((uint64_t)a1 << 3) - 8 == v1) {
-                return v3;
+            if (v1 == v2) {
+                return v4;
             }
-            v1 = v1 + 8;
+            v2 = v2 + 8;
         }
     }
     return (rax & 0xffffffffffffff00) | 1;

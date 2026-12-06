@@ -101,7 +101,7 @@ struct s_140007de0_32;
 
 extern uint64_t g_146dea7d0;
 
-void sub_14084abf0(struct s_14084abf0_0 *a1);
+uint64_t sub_14084abf0(struct s_14084abf0_0 *a1);
 void sub_14084ace0(struct s_14084ace0_0 *a1);
 void sub_14084acf0(struct s_14084acf0_0 *a1, struct class_1463cd890 *a2);
 int32_t sub_14084ae80(struct class_146705a30 *a1);

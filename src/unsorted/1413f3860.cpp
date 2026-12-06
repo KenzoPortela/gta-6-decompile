@@ -14,7 +14,7 @@ void class_14670cba0::vf40(struct s_1400580f0_0 *a2, uint32_t a3)
     if (a3 != 1) {
         return;
     }
-    v1 = ((struct s_1407cb700_1 *)(*(ptr_u *)(this->f0x8_64 + 56)));
+    v1 = *(ptr_u *)(this->f0x8_64 + 56);
     if (v1 == NULL) {
         return;
     }
@@ -30,7 +30,7 @@ void class_14670cba0::vf40(struct s_1400580f0_0 *a2, uint32_t a3)
     if (this->f0x98_32 == 0 || (a2->f0x4a_8 & 2) == 0) {
         this->f0x88_8 = this->f0x88_8 & 0xef;
         this->f0x80_8 = this->f0x80_8 & 0xef;
-        sub_1413f38e0(((struct s_1413f38e0_0 *)(a2)), this);
+        sub_1413f38e0(a2, this);
         this->f0x9c_8 = 1;
     }
     return;

@@ -114,7 +114,7 @@ extern const uint8_t g_14655f1e8[];
 extern const uint8_t g_14655f1f8[];
 extern uint64_t g_146c6b558;
 
-void sub_143ed3400(void);
+struct class_14655f1f8 *sub_143ed3400(void);
 void sub_143ed3430(uint64_t a1, struct class_14655f1f8 *a2);
 struct class_14659e650 *class_14655f1e8__vf1(void);
 

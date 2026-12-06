@@ -48,13 +48,13 @@ struct s_14109d7f0_37;
 struct s_14109d7f0_37;
 struct s_141785290_3;
 
-extern const uint8_t g_14676abfc[];
+extern const uint8_t g_14676ac50[];
 
 void sub_141784db0(struct s_141784db0_0 *a1, uint32_t a2);
 void sub_141784f00(struct s_141784f00_0 *a1, void *a2);
-int32_t sub_141784f60(void *a1, struct s_141784f60_1 *a2);
+void sub_141784f60(void *a1, struct s_141784f60_1 *a2);
 void sub_141785010(struct s_141785010_0 *a1);
-uint64_t sub_141785130(void *a1, struct s_141785130_1 *a2);
+void sub_141785130(void *a1, struct s_141785130_1 *a2);
 void *sub_141785290(void *a1, uint32_t a2, void *a3, struct s_141785290_3 *a4);
 
 #ifdef __cplusplus

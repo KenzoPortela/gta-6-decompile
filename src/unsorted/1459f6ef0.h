@@ -361,21 +361,21 @@ extern uint32_t g_147458480;
 extern uint32_t g_14745848c;
 
 void sub_1459f6ef0(void);
-uint128_t sub_1459f7250(void);
+void sub_1459f7250(void);
 uint64_t sub_1459f72e0(struct s_1456eb0f0_0 *a1, void *a2);
 void sub_1459f7310(struct s_1459f7310_0 *a1, void *a2);
 struct s_1459f7380_0 *sub_1459f7380(struct s_1459f7380_0 *a1);
 void sub_1459f7470(void);
 void sub_1459f74d0(void);
-int32_t sub_1459f7530(void);
+void sub_1459f7530(void);
 void sub_1459f75d0(void *a1);
 void sub_1459f76b0(void);
 void *sub_1459f7710(void *a1);
-uint128_t sub_1459f7720(struct s_1459f7720_0 *a1);
+void sub_1459f7720(struct s_1459f7720_0 *a1);
 void sub_1459f7810(void);
 void sub_1459f7960(void);
 void sub_1459f7ac0(void);
-uint128_t sub_1459f7c30(void);
+void sub_1459f7c30(void);
 struct s_1459f7c40_0 *sub_1459f7c40(struct s_1459f7c40_0 *a1);
 struct s_1459f7c80_0 *sub_1459f7c80(struct s_1459f7c80_0 *a1, uint32_t a2);
 struct s_1459f7d30_0 *sub_1459f7d30(struct s_1459f7d30_0 *a1);
@@ -384,10 +384,10 @@ struct s_1459f7d80_0 *sub_1459f7d80(struct s_1459f7d80_0 *a1);
 struct s_141af4530_0 *sub_1459f7db0(struct s_141af4530_0 *a1);
 struct s_1459f7de0_0 *sub_1459f7de0(struct s_1459f7de0_0 *a1);
 struct s_1459f7e20_0 *sub_1459f7e20(struct s_1459f7e20_0 *a1);
-uint128_t sub_1459f7ee0(void);
+void sub_1459f7ee0(void);
 struct s_1459f7f00_0 *sub_1459f7f00(struct s_1459f7f00_0 *a1);
-float sub_1459f8100(void);
-float sub_1459f8490(struct s_1459f8490_0 *a1, uint8_t a2);
+void sub_1459f8100(void);
+void sub_1459f8490(struct s_1459f8490_0 *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

@@ -66,11 +66,11 @@ struct s_140295a80_34;
 extern const uint8_t g_1463cfab0[];
 extern uint8_t g_1480080a0[];
 
-void sub_1402a5ac0(struct s_1402a5ac0_0 *a1);
+void *sub_1402a5ac0(struct s_1402a5ac0_0 *a1);
 void *sub_1402a5b40(struct s_1402a5b40_0 *a1);
 int32_t sub_1402a5bb0(struct s_1402a5bb0_0 *a1, uint64_t a2);
 void sub_1402a5c20(struct s_1402a5c20_0 *a1, int32_t a2);
-uint64_t sub_1402a5ca0(void *a1, struct s_1402a5ca0_1 *a2);
+void sub_1402a5ca0(void *a1, struct s_1402a5ca0_1 *a2);
 
 #ifdef __cplusplus
 }

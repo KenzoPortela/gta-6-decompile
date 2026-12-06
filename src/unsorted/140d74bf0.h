@@ -20,8 +20,8 @@ extern uint32_t g_14ab49f80;
 extern uint32_t g_14ab49f84;
 extern uint32_t g_14ab49f88;
 
-float sub_140d74bf0(void);
-float sub_140d74d60(void);
+void sub_140d74bf0(void);
+void sub_140d74d60(void);
 
 #ifdef __cplusplus
 }

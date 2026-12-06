@@ -42,6 +42,6 @@ uint64_t sub_145315b90(struct s_145315b90_0 *a1, struct s_145315b90_1 *a2)
         local_28 = 0;
         v4 = (uint64_t)local_14;
     }
-    ((uint128_t (*)(FD_ANYARGS))sub_144e2d5a0)(a2, a1, v4, 2, local_28,   &v5);
+    sub_144e2d5a0(a2, a1, v4, 2, local_28,   &v5);
     return v5;
 }

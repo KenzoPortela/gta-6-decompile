@@ -10,7 +10,6 @@
 #include "unsorted/140040870.h"
 #include "unsorted/14006dc20.h"
 #include "unsorted/140188430.h"
-#include "unsorted/1402e4850.h"
 #include "unsorted/142475aa0.h"
 #include "unsorted/144d9deb0.h"
 #include "unsorted/144da9e70.h"
@@ -110,10 +109,10 @@ uint64_t sub_144d9f1f0(void *a1, uint64_t a2, void *a3, uint64_t a4)
 
 void *sub_144d9f200(void *a1, uint64_t a2, void *a3, uint64_t a4)
 {
-    void *v1, *v2, *v8, *v10;
+    void *v1, *v2, *v8, *v9, *v11;
     v256_t v3, v4, v5;
     uint32_t v6;
-    uint64_t v7, v9;
+    uint64_t v7, v10;
     uint8_t local_a8[64];
     uint8_t local_68[52];
 
@@ -152,13 +151,14 @@ void *sub_144d9f200(void *a1, uint64_t a2, void *a3, uint64_t a4)
     }
     *(ptr_u *)&local_a8[40] = v2;
     v8 = a1 + (a2 << 5);
-    v9 = sub_144d9deb0(39);
-    v10 = *(ptr_u *)&g_148759d00;
-    *(uint32_u *)&local_a8[48] = v9;
+    v9 = v8 + 0x1fa20;
+    v10 = sub_144d9deb0(39);
+    v11 = *(ptr_u *)&g_148759d00;
+    *(uint32_u *)&local_a8[48] = v10;
     *(uint64_u *)&local_a8[52] = 0;
     *(uint32_u *)&local_a8[60] = 0;
-    VCALL(v10, 70)(v10, local_68, local_a8, *(uint64_u *)(v8 + 0x1fa38));
-    return v8 + 0x1fa20;
+    VCALL(v11, 70)(v11, local_68, local_a8, *(uint64_u *)(v8 + 0x1fa38));
+    return v9;
 }
 
 int32_t sub_144d9f3c0(int8_t a1)
@@ -188,27 +188,28 @@ uint64_t sub_144d9f410(void *a1, uint32_t a2, uint32_t a3)
     return sub_144d9f450(a1 + 0x12780, a2, a3);
 }
 
-void sub_144d9f420(uint64_t a1)
+uint64_t sub_144d9f420(uint64_t a1)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
-    v1 = *(uint64_u *)&g_1475df1c0 + (uint64_t)(uint32_t)((a1 - *(uint64_u *)&g_1475df1b8) / *(uint32_u *)&g_1475df1cc) * 88 + 32;
-    *(uint32_u *)v1 = *(uint32_u *)v1 + 1;
-    return;
+    v1 = (uint64_t)(uint32_t)((a1 - *(uint64_u *)&g_1475df1b8) / *(uint32_u *)&g_1475df1cc) * 88;
+    v2 = *(uint64_u *)&g_1475df1c0 + v1 + 32;
+    *(uint32_u *)v2 = *(uint32_u *)v2 + 1;
+    return v1;
 }
 
 uint64_t sub_144d9f450(struct s_144d9f450_0 *a1, uint32_t a2, uint32_t a3)
 {
     void *v1;
     uint64_t v2, v4;
-    struct s_144da9f80_1 *v3;
+    struct s_1400049b0_16 *v3;
     uint64_t local_38;
     uint64_t local_30;
 
     v1 = (void *)((uint64_t)a1 + 0xfffffffffffed880);
     v2 = sub_1400049a0(v1, a2, a3);
     if (v2 == 0) {
-        v3 = (struct s_144da9f80_1 *)a1->f0x88_64;
+        v3 = (struct s_1400049b0_16 *)a1->f0x88_64;
         a1->f0x88_64 = sub_1400049b0(v1, &local_30, &local_38);
         v4 = local_38;
         a1->f0x90_64 = local_30 + v4;
@@ -233,11 +234,11 @@ uint64_t sub_144d9f500(void *a1, uint64_t a2, void *a3, uint64_t a4)
 
 void *sub_144d9f510(void *a1, uint64_t a2, void *a3, uint64_t a4)
 {
-    void *v1, *v2, *v3, *v6, *v7;
-    uint64_t v4, v8;
+    void *v1, *v2, *v3, *v6, *v7, *v8;
+    uint64_t v4, v9;
     uint32_t v5;
-    struct s_144d9f510_32 *v9;
-    struct s_144d9f510_33 *v10;
+    struct s_144d9f510_32 *v10;
+    struct s_144d9f510_33 *v11;
     uint8_t local_40[12];
 
     v1 = (void *)((uint64_t)a1 + 0xfffffffffffed880);
@@ -248,21 +249,22 @@ void *sub_144d9f510(void *a1, uint64_t a2, void *a3, uint64_t a4)
     v4 = *(uint64_u *)&g_1475df138;
     v5 = a4 + 15;
     v6 = a1 + (a2 << 6);
+    v7 = v6 - 0xb340;
     *(uint32_u *)(v6 - 0xb338) = (uint32_t)(a4 >> 4);
-    v7 = v6 - 0xb334;
-    v8 = v4 + (uint64_t)v3;
-    *(uint16_u *)v7 = (*(uint32_u *)v7 & 0xfffff000) | 0x10;
+    v8 = v6 - 0xb334;
+    v9 = v4 + (uint64_t)v3;
+    *(uint16_u *)v8 = (*(uint32_u *)v8 & 0xfffff000) | 0x10;
     *(uint32_u *)(v6 - 0xb32c) = (uint32_t)(uint64_t)v3;
     *(uint64_u *)(v6 - 0xb320) = 0;
-    *(uint64_u *)local_40 = v8;
+    *(uint64_u *)local_40 = v9;
     *(uint32_u *)&local_40[8] = v5 & 0xfffffff0;
-    v9 = *(ptr_u *)&g_148759d00;
-    v10 = *(ptr_u *)(v6 - 0xb308);
-    if (v9->f0x18_8 != 0) {
-        VCALL(v9, 17)(v9, local_40, v10);
+    v10 = *(ptr_u *)&g_148759d00;
+    v11 = *(ptr_u *)(v6 - 0xb308);
+    if (v10->f0x18_8 != 0) {
+        VCALL(v10, 17)(v10, local_40, v11);
     } else {
-        v10->f0x0_64 = v8 + 0x10000000000000;
-        v10->f0x8_64 = (uint64_t)(v5 >> 4) | 0x2403c00000000;
+        v11->f0x0_64 = v9 + 0x10000000000000;
+        v11->f0x8_64 = (uint64_t)(v5 >> 4) | 0x2403c00000000;
     }
-    return v6 - 0xb340;
+    return v7;
 }

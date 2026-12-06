@@ -21,7 +21,7 @@ int8_t class_1461d20e0::sub_1410a2e70(void *a2)
 
     *(uint8_t *)a2 = 0;
     if (this->f0x14_8 == 1) {
-        v1 = ((char *)((void *)this)) + 8;
+        v1 = (void *)this + 8;
         sub_144f16940(v1, &local_28);
         if ((~local_28 & 0xfffffff) != 0) {
             if ((uint8_t)sub_144e7ac10(v1) != 0) {
@@ -29,9 +29,9 @@ int8_t class_1461d20e0::sub_1410a2e70(void *a2)
                 sub_144da2470(*(uint32_u *)&g_14abcc4c0, *(uint32_u *)&g_14abcc4c4, &local_28, local_24);
                 v2 = local_28;
                 if ((~v2 & 0x3fffff) != 0) {
-                    v3 = *(uint64_u *)sub_14003b530(((struct class_146306520 *)(&g_14abcc4b8)), v2);
+                    v3 = *(uint64_u *)sub_14003b530(&g_14abcc4b8, v2);
                     if (v3 != 0) {
-                        if ((uint8_t)this->vt->vf4__purecall(this, v3, 3)   != 0) {
+                        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf4__purecall)(this, v3, 3)   != 0) {
                             *(uint8_t *)a2 = 1;
                         }
                     }
@@ -43,7 +43,7 @@ int8_t class_1461d20e0::sub_1410a2e70(void *a2)
     if (this->f0x14_8 != 1) {
         v4 = 0;
     } else {
-        sub_144f16940(((char *)((void *)this)) + 8, &local_28);
+        sub_144f16940((void *)this + 8, &local_28);
         v5 = ~local_28;
         v4 = (v5 & 0xfffffff) != 0;
     }

@@ -1,13 +1,17 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145de00b0.h"
+#include "unsorted/140057650.h"
 #include "unsorted/140c884b0.h"
 #include "unsorted/1440339a0.h"
 
-void sub_145de00b0(void)
+struct class_14659e650 *sub_145de00b0(void)
 {
-    if (*(uint64_u *)&g_146c6fee8 != 0) {
-        return;
+    struct class_14659e650 *v1;
+
+    v1 = *(ptr_u *)&g_146c6fee8;
+    if (v1 != NULL) {
+        return v1;
     }
-    sub_140c884b0(&g_146c6fee8, sub_1440339a0); return;
+    return sub_140c884b0(&g_146c6fee8, sub_1440339a0);
 }

@@ -8,10 +8,10 @@
 #include "unsorted/144e3cdd0.h"
 #include "unsorted/144feae70.h"
 
-void sub_1408cf800(struct s_1408cf800_0 *a1)
+uint64_t sub_1408cf800(struct s_1408cf800_0 *a1)
 {
     struct s_1408cf800_32 *v1;
-    uint64_t v2, v3, v4, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17;
+    uint64_t v2, v3, v4, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18;
     struct s_1408cf800_33 *v5;
     uint8_t local_14[6];
     uint8_t local_e[6];
@@ -74,11 +74,11 @@ void sub_1408cf800(struct s_1408cf800_0 *a1)
     if (v16 == 0) {
         *(uint32_u *)local_e = 0xffffffff;
         *(uint16_u *)&local_e[4] = 0xffff;
-        ((fn_t)v17)(v15, local_e, 1, 0);
+        v18 = ((fn_t)v17)(v15, local_e, 1, 0);
     } else {
         *(uint32_u *)local_14 = 0xffffffff;
         *(uint16_u *)&local_14[4] = 0xffff;
-        ((fn_t)v17)(v16, v15, local_14, 1, 0);
+        v18 = ((fn_t)v17)(v16, v15, local_14, 1, 0);
     }
-    return;
+    return v18;
 }

@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/141c87010.h"
 #include "unsorted/1400fd510.h"
-#include "unsorted/140215840.h"
+#include "unsorted/140321750.h"
 #include "unsorted/140e28840.h"
 #include "unsorted/1454c5750.h"
 
-void sub_141c87010(struct class_1463fa7c0 *a1, uint32_t a2)
+void sub_141c87010(struct s_140e3c0c0_0 *a1, uint32_t a2)
 {
     struct s_141c87010_32 *v1;
     uint16_t v2;

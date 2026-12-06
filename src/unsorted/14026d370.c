@@ -5,7 +5,7 @@
 #include "unsorted/140094900.h"
 #include "unsorted/144e93230.h"
 
-uint128_t sub_14026d370(struct s_14026d370_0 *a1, struct s_14026d520_1 *a2, struct s_14026d4b0_0 *a3)
+void sub_14026d370(struct s_14026d370_0 *a1, struct s_14026d520_1 *a2, struct s_14026d4b0_0 *a3)
 {
     v256_t v1, v2, v3;
     uint64_t local_d0;
@@ -39,22 +39,21 @@ uint128_t sub_14026d370(struct s_14026d370_0 *a1, struct s_14026d520_1 *a2, stru
     v3 = *(v256_u *)a1;
     *(v256_u *)((void *)a3 + 12) = *(v256_u *)((void *)a1 + 12);
     *(v256_u *)a3 = v3;
-    return sub_14026d4b0(a3, local_c8, a1->f0x1c_8);
+    sub_14026d4b0(a3, local_c8, a1->f0x1c_8);
+    return;
 }
 
-uint128_t sub_14026d4b0(struct s_14026d4b0_0 *a1, struct s_14026d4b0_1 *a2, uint8_t a3)
+void sub_14026d4b0(struct s_14026d4b0_0 *a1, struct s_14026d4b0_1 *a2, uint8_t a3)
 {
     v256_t v1;
-    uint128_t v2;
 
     a1->f0x0_64 = pshufb(*(uint128_u *)a2, 0xd0c090805040100);
     a1->f0x10_64 = a2->f0x30_64;
     a1->f0x18_32 = a2->f0x38_32;
     a1->f0x1c_8 = a3;
     v1 = v_ftosi_rtz32x8(v_fmuladd32x8(v256(0x437f0000437f0000, 0x437f0000437f0000, 0x437f0000437f0000, 0x437f0000437f0000), *(v256_u *)((void *)a2 + 16), v256(0x3f0000003f000000, 0x3f0000003f000000, 0x3f0000003f000000, 0x3f0000003f000000)));
-    v2 = pshufb(((uint128_t)v_truncsats32to16x4(extract128_256(v1, 128)) << 64) | v_truncsats32to16x4(trunc128_256(v1)), 0xe0a06020c080400);
-    a1->f0x8_64 = v2;
-    return v2;
+    a1->f0x8_64 = pshufb(((uint128_t)v_truncsats32to16x4(extract128_256(v1, 128)) << 64) | v_truncsats32to16x4(trunc128_256(v1)), 0xe0a06020c080400);
+    return;
 }
 
 void sub_14026d520(struct s_14026d520_0 *a1, struct s_14026d520_1 *a2, struct s_14026d520_2 *a3)
@@ -128,20 +127,22 @@ void sub_14026d520(struct s_14026d520_0 *a1, struct s_14026d520_1 *a2, struct s_
 
 void sub_14026d730(struct s_14026d730_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6)
 {
-    float v1, v2, v3, v4;
+    int32_t v1;
+    float v2, v3, v4, v5;
     uint8_t local_48[8];
     uint8_t local_40[8];
 
-    v1 = f32_min_x86(f32_max_x86((float)(int32_t)(a2 - a3) / (float)(int32_t)(a4 - a3), 0.0f), 1.0f);
-    v2 = 1.0f - v1;
-    sub_144e93a10(local_40);
-    v3 = v2 * as_f32((uint32_t)(a5 >> 32));
-    *(float_u *)local_40 = v2 * as_f32((uint32_t)a5);
-    *(float_u *)&local_40[4] = v3;
+    v1 = a2 - a3;
+    v2 = f32_min_x86(f32_max_x86((float)v1 / (float)(int32_t)(a4 - a3), 0.0f), 1.0f);
+    v3 = 1.0f - v2;
+    ((struct s_144e93a10_0 * (*)(FD_ANYARGS))sub_144e93a10)(local_40, (uint8_t)v1);
+    v4 = v3 * as_f32((uint32_t)(a5 >> 32));
+    *(float_u *)local_40 = v3 * as_f32((uint32_t)a5);
+    *(float_u *)&local_40[4] = v4;
     sub_144e93a10(local_48);
-    v4 = v1 * as_f32((uint32_t)(a6 >> 32));
-    *(float_u *)local_48 = v1 * as_f32((uint32_t)a6);
-    *(float_u *)&local_48[4] = v4;
+    v5 = v2 * as_f32((uint32_t)(a6 >> 32));
+    *(float_u *)local_48 = v2 * as_f32((uint32_t)a6);
+    *(float_u *)&local_48[4] = v5;
     sub_144e93a10(a1);
     a1->f0x0_64 = v_fadd32x4((uint128_t)*(uint64_u *)local_48, (uint128_t)*(uint64_u *)local_40);
     return;

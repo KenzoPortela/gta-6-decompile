@@ -7,9 +7,9 @@
 
 void sub_145be71a0(uint64_t a1, uint128_t a2, uint8_t a3, uint8_t a4)
 {
-    struct s_141ddf9a0_0 *v1;
+    struct s_1417ca600_16 *v1;
 
-    v1 = (struct s_141ddf9a0_0 *)sub_1417ca600(a1);
+    v1 = (struct s_1417ca600_16 *)sub_1417ca600(a1);
     if (v1 == NULL) {
         return;
     }

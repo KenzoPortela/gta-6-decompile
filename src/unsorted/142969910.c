@@ -17,7 +17,7 @@ void *sub_142969910(struct s_144f02e30_0 *a1)
     } else {
         v2 = (void *)v1->f0x1250_64;
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 28)(v2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 28))(v2)   != 0) {
                 return v2;
             }
         }

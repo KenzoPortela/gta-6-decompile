@@ -22,10 +22,10 @@ struct s_1459d4110_1 *sub_1459d40f0(struct s_1459d4110_1 *a1, struct s_1459d40f0
 
 uint64_t sub_1459d4110(struct s_1459d4110_0 *a1, struct s_1459d4110_1 *a2)
 {
-    struct s_1459d4110_1 *v1;
-    uint32_t v2;
-    struct s_144f62a80_2 *v3;
-    void *v4, *v5;
+    uint32_t v1, v3;
+    struct s_1459d4110_1 *v2;
+    struct s_144f62a80_2 *v4;
+    void *v5, *v6;
     uint8_t local_3b78[15192];
 
     __chkstk();
@@ -33,27 +33,26 @@ uint64_t sub_1459d4110(struct s_1459d4110_0 *a1, struct s_1459d4110_1 *a2)
         return 0x3b88;
     }
     if (a2 != NULL) {
-        a2->f0x10_32 = a2->f0x10_32 + 1;
+        v1 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
     }
-    v1 = (struct s_1459d4110_1 *)a1->f0x208_64;
-    if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
-        if (v2 == 1) {
-            v1 = (struct s_1459d4110_1 *)VCALL(v1, 0)(v1, 1);
+    v2 = (struct s_1459d4110_1 *)a1->f0x208_64;
+    if (v2 != NULL) {
+        v3 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
+        if (v3 == 1) {
+            v2 = (struct s_1459d4110_1 *)VCALL(v2, 0)(v2, 1);
         }
     }
     if (a1->f0x208_64 != (uint64_t)a2) {
         a1->f0x208_64 = (uint64_t)a2;
         *(uint64_u *)&local_3b78[15184] = 0;
-        v3 = (struct s_144f62a80_2 *)sub_14037bcb0(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152));
-        v4 = *(ptr_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152);
-        sub_144f626a0(local_3b78, *(uint64_u *)(v4 + ((uint64_t)*(uint8_t *)(v4 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32, v3, 0);
-        v1 = (struct s_1459d4110_1 *)sub_141cb7700(a1, local_3b78);
-        v5 = *(ptr_u *)&local_3b78[15184];
-        if (v5 != NULL) {
-            v1 = (struct s_1459d4110_1 *)VCALL(v5, 0)(v5, 0);
+        v4 = (struct s_144f62a80_2 *)sub_14037bcb0(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152));
+        v5 = *(ptr_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152);
+        sub_144f626a0(local_3b78, *(uint64_u *)(v5 + ((uint64_t)*(uint8_t *)(v5 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32, v4, 0);
+        v2 = (struct s_1459d4110_1 *)sub_141cb7700(a1, local_3b78);
+        v6 = *(ptr_u *)&local_3b78[15184];
+        if (v6 != NULL) {
+            v2 = (struct s_1459d4110_1 *)VCALL(v6, 0)(v6, 0);
         }
     }
-    return (uint64_t)v1;
+    return (uint64_t)v2;
 }

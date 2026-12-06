@@ -3,41 +3,41 @@
 #include "unsorted/141a0ff40.h"
 #include "unsorted/1400042c0.h"
 
-void sub_141a0ff40(struct s_141a0ff40_0 *a1)
+uint64_t sub_141a0ff40(struct s_141a0ff40_0 *a1)
 {
-    uint16_t v1;
-    void *v2, *v4, *v6, *v9;
-    uint32_t v3, v8;
-    uint64_t v5;
-    int16_t v7;
-    uint128_t v10;
+    uint64_t v1, v6;
+    uint16_t v2;
+    void *v3, *v5, *v7, *v10;
+    uint32_t v4, v9;
+    int16_t v8;
+    uint128_t v11;
     uint8_t local_34[3];
 
-    VCALL(a1, 1)(a1);
-    v1 = a1->f0x18_16;
-    if (v1 == 0) {
-        return;
+    v1 = VCALL(a1, 1)(a1);
+    v2 = a1->f0x18_16;
+    if (v2 == 0) {
+        return v1;
     }
-    v2 = (void *)a1->f0x10_64;
-    v3 = a1->f0x24_32;
-    v4 = (void *)a1->f0x28_64;
-    v5 = 0;
+    v3 = (void *)a1->f0x10_64;
+    v4 = a1->f0x24_32;
+    v5 = (void *)a1->f0x28_64;
+    v6 = 0;
     do {
-        v6 = v2 + (v5 << 3);
-        sub_141a0ffe0(local_34, *(uint32_u *)v6);
-        v7 = *(uint16_u *)local_34;
-        if (v7 < 0) goto continue_b6;
-        v8 = *(int8_t *)&local_34[2];
-        if (v3 <= v8) goto continue_b6;
-        v9 = v4 + ((uint64_t)v8 << 4);
-        if (*(uint32_u *)(v9 + 4) != 0) {
-            v10 = v_sitof32x4(v_zext16to32x4((uint64_t)*(uint32_u *)(v6 + 4)));
-            *(uint64_u *)(*(uint64_u *)(v9 + 8) + ((int64_t)v7 << 3)) = v_fmul32x4(v10, v10);
+        v7 = v3 + (v6 << 3);
+        sub_141a0ffe0(local_34, *(uint32_u *)v7);
+        v8 = *(uint16_u *)local_34;
+        if (v8 < 0) goto continue_b6;
+        v9 = *(int8_t *)&local_34[2];
+        if (v4 <= v9) goto continue_b6;
+        v10 = v5 + ((uint64_t)v9 << 4);
+        if (*(uint32_u *)(v10 + 4) != 0) {
+            v11 = v_sitof32x4(v_zext16to32x4((uint64_t)*(uint32_u *)(v7 + 4)));
+            *(uint64_u *)(*(uint64_u *)(v10 + 8) + ((int64_t)v8 << 3)) = v_fmul32x4(v11, v11);
         }
     continue_b6:
-        v5 = v5 + 1;
-    } while (v1 != v5);
-    return;
+        v6 = v6 + 1;
+    } while (v2 != v6);
+    return v8;
 }
 
 void sub_141a0ffe0(struct s_141a0ffe0_0 *a1, uint32_t a2)

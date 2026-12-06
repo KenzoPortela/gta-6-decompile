@@ -6,9 +6,9 @@
 
 void sub_140019ba0(struct s_140019ba0_0 *a1)
 {
-    uint64_t v1, v2, v5, v6;
+    uint64_t v1, v2, v5, v6, v7;
     uint32_t v3, v4;
-    bool v7;
+    bool v8;
 
     v1 = a1->f0x0_64;
     if (v1 == 0) {
@@ -24,19 +24,19 @@ void sub_140019ba0(struct s_140019ba0_0 *a1)
         v5 = v3;
     }
     if ((uint32_t)v5 != (uint32_t)(v1 >> 32)) {
+        v6 = (v5 << 32) + 1;
         for (;;) {
             if (v1 != 0xffffffff00000000) {
                 if ((uint8_t)sub_140a7c330(a1, (uint32_t)v5, v1) != 0) break;
                 v1 = a1->f0x0_64;
             } else {
-                v6 = a1->f0x0_64;
-                v7 = v6 == 0xffffffff00000000;
-                a1->f0x0_64 = v7 ? (v5 << 32) + 1 : v6;
-                if (v7) {
+                v7 = atomic_cas64((uint64_t)a1, 0xffffffff00000000, v6);
+                v8 = v7 == 0xffffffff00000000;
+                v1 = v8 ? 0xffffffff00000000 : v7;
+                if (v8) {
                     a1->f0x10_32 = 1;
                     break;
                 }
-                v1 = v7 ? 0xffffffff00000000 : v6;
             }
         }
     } else {

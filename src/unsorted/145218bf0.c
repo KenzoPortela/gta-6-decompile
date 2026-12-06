@@ -14,7 +14,7 @@ uint64_t sub_145218bf0(struct s_145218bf0_0 *a1)
         rax = (struct s_145218bf0_32 *)sub_144dd11e0(a1->f0x9c_32);
         if (rax != NULL) {
             rax->f0x305_8 = rax->f0x305_8 | 0x10;
-            return ((uint64_t (*)(FD_ANYARGS))sub_145218c30)(a1);
+            return sub_145218c30(a1);
         }
     }
     return   (uint64_t)rax;

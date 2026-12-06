@@ -16,10 +16,10 @@ int32_t sub_141ce8b30(void *a1)
     uint64_t local_28;
 
     local_28 = (uint64_t)a1 + 8;
-    v1 = ((struct s_1400095e0_35 *)(*(ptr_u *)a1));
+    v1 = *(ptr_u *)a1;
     v2 = (struct s_141ca1cd0_0 *)sub_141390610();
     v3 = (struct class_1461c9a30 *)sub_144f97130(104);
     ((struct class_1461c9a30 *)(v3))->ctor_2(&local_28, v1);
     v3->f0x48_32 = 4;
-    return sub_141ca1cd0(v2, 4, ((struct class_1461c9580 *)(v3)));
+    return sub_141ca1cd0(v2, 4, v3);
 }

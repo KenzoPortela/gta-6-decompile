@@ -24,10 +24,10 @@ void class_14670da90::vf5(uint64_t a2, void *a3, uint32_t a4)
     if (*(uint8_t *)v1 != 1) {
         return;
     }
-    if (!(as_f32((uint32_t)this->vt->vf4(this)) > 0.0f)) {
+    if (!(as_f32(((uint32_t (*)(FD_ANYARGS))this->vt->vf4)(this)) > 0.0f)) {
         return;
     }
-    v2 = (struct s_144c9d350_33 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)(a3)) + 80)));
+    v2 = (struct s_144c9d350_33 *)sub_14503fa30(a3 + 80);
     if (v2 == NULL) {
         return;
     }
@@ -35,7 +35,7 @@ void class_14670da90::vf5(uint64_t a2, void *a3, uint32_t a4)
         return;
     }
     v3 = *(uint8_t *)v1;
-    v4 = f32_to_i32_trunc(as_f32((uint32_t)this->vt->vf4(this)) * 60.0f);
+    v4 = f32_to_i32_trunc(as_f32(((uint32_t (*)(FD_ANYARGS))this->vt->vf4)(this)) * 60.0f);
     sub_14469b9b0(v2->f0x9c_32, (uint32_t)v4, v3);
     v5 = (struct s_144c9d350_34 *)VCALL(a3, 51)(a3, a2, v2);
     if (v5 != NULL && (v5->f0xd0_32 & 0x7ff) == 1) {

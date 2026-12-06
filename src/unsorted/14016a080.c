@@ -13,7 +13,7 @@ uint64_t sub_14016a080(uint32_t a1)
 
 uint64_t sub_14016a090(uint32_t a1)
 {
-    int16_t v1;
+    uint16_t v1;
     struct s_14016a090_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

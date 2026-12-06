@@ -23,14 +23,14 @@ uint64_t class_14631a7b0::vf1(void *a2)
             v4 = this->f0x28_64;
             *(ptr_u *)local_50 = (void *)&g_146316570;
             *(uint64_u *)&local_50[8] = v4;
-            sub_145414e30(((struct s_140003730_35 *)(local_40)), local_50);
-            if ((uint8_t)VCALL(v2, 7)(v2, local_40, __noarg, &g_146316570)   != 0) {
+            sub_145414e30(local_40, local_50);
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 7))(v2, local_40, __noarg, &g_146316570)   != 0) {
                 v3 = 24;
             } else {
                 v3 = 32;
             }
         }
-        v5 = *(ptr_u *)(((char *)((void *)this)) + v3);
+        v5 = *(ptr_u *)((void *)this + v3);
         if (v5 == NULL) {
             v6 = 0;
         } else {

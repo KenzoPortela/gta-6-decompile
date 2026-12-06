@@ -46,18 +46,20 @@ uint64_t sub_1418ef870(struct s_1418ef870_0 *a1, void *a2, void *a3)
         v8 = 0;
         do {
             v9 = (struct s_1418ef870_33 *)sub_145305110(v1, v8);
-            if (v9 == NULL) goto continue_1418ef91e;
+            if (v9 == NULL) goto continue_b13;
             v10 = v9->f0x30_32;
-            if ((v10 >> 11) & 1) goto continue_1418ef91e;
+            if ((v10 >> 11) & 1) goto continue_b13;
             v11 = (struct s_1418ef870_34 *)sub_1451edd10(v2, v8);
-            if (v11 == NULL) goto continue_1418ef91e;
-            if ((v11->f0x1f_8 & 2) != 0) goto continue_1418ef91e;
+            if (v11 == NULL) goto continue_b13;
+            if ((v11->f0x1f_8 & 2) != 0) goto continue_b13;
             if (v4 != NULL) {
                 v12 = (struct s_1418ef870_35 *)sub_14552d120(v4->f0xc4_32, v4->f0xc8_64, v8);
-                if (v12 != NULL && v12->f0x50_32 != 0) goto continue_1418ef91e;
+                if (v12 != NULL) {
+                    if (v12->f0x50_32 != 0) goto continue_b13;
+                }
             }
             if (((uint8_t)v10 & 1) == 0) {
-                if ((int16_t)v10 > -1) goto continue_1418ef91e;
+                if ((int16_t)v10 > -1) goto continue_b13;
                 v13 = sub_144db6390(v7, v8);
                 v14 = a3;
             } else {
@@ -67,7 +69,7 @@ uint64_t sub_1418ef870(struct s_1418ef870_0 *a1, void *a2, void *a3)
             if (v13 == 0) {
                 *(uint32_u *)v14 = *(uint32_u *)v14 + 1;
             }
-        continue_1418ef91e:
+        continue_b13:
             v15 = v8 + 1;
             v5 = sub_144db6280(v1);
             v8 = v15;

@@ -16,7 +16,7 @@ uint64_t sub_140fbb4a0(int32_t a1, void *a2, uint32_t a3, uint32_t a4)
         v2 = *(ptr_u *)(a2 + (v1 << 3));
         if (v2 != NULL && v2->f0x40_32 == a3) break;
         v1 = v1 + 1;
-        if (__builtin_expect(!!((uint32_t)a1 == v1), 0)) {
+        if ((uint32_t)a1 == v1) {
             return 0;
         }
     }

@@ -19,7 +19,7 @@ struct s_1400016d0_33;
 struct s_144efb450_0;
 
 void sub_144efb3d0(struct s_144efb3d0_0 *a1, struct s_144efb450_0 *a2);
-uint128_t sub_144efb450(struct s_144efb450_0 *a1, void *a2, uint32_t a3);
+void sub_144efb450(struct s_144efb450_0 *a1, void *a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

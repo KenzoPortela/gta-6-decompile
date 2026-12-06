@@ -26,22 +26,21 @@ void sub_140fbdb20(struct s_144ea3f30_0 *a1, struct s_140fbdb20_1 *a2, uint32_t 
 void sub_140fbdb60(struct s_140fbdb60_0 *a1, struct s_140fbdb60_1 *a2)
 {
     struct s_140fbdb60_1 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = (struct s_140fbdb60_1 *)a1->f0x58_64;
     if (v1 == a2) {
         return;
     }
     if (a2 != NULL) {
-        a2->f0x30_32 = a2->f0x30_32 + 1;
+        v2 = atomic_add32((uint64_t)&a2->f0x30_32, 1);
         v1 = (struct s_140fbdb60_1 *)a1->f0x58_64;
     }
     if (v1 != NULL) {
-        v2 = v1->f0x30_32;
-        v1->f0x30_32 = v2 - 1;
-        if (v2 == 1) {
+        v3 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
+        if (v3 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         }
     }
     a1->f0x58_64 = (uint64_t)a2;

@@ -4,7 +4,7 @@
 #include "unsorted/140007b80.h"
 #include "unsorted/14001cc30.h"
 
-void sub_1400c3990(struct class_1465e68c0 *self, struct s_1400c3990_1 *a2)
+uint64_t sub_1400c3990(struct class_1465e68c0 *self, struct s_1400c3990_1 *a2)
 {
     uint64_t v1, v2, v3, v4, v5;
     void *v6;
@@ -21,7 +21,7 @@ void sub_1400c3990(struct class_1465e68c0 *self, struct s_1400c3990_1 *a2)
     v5 = a2->f0x8_64;
     v6 = (void *)self + 48;
     if (v4 == 0) {
-        ((fn_t)v5)(9, v6); return;
+        return ((fn_t)v5)(9, v6);
     }
-    ((fn_t)v5)(v4, 9, v6); return;
+    return ((fn_t)v5)(v4, 9, v6);
 }

@@ -11,10 +11,10 @@ extern const uint8_t g_1465223d0[];
 extern uint32_t g_146be96e0;
 extern uint32_t g_149188510;
 
-void sub_1457db5e0(void);
+uint64_t sub_1457db5e0(void);
 void sub_1457db630(void);
 void sub_1457db640(uint32_t a1);
-float sub_1457db6b0(uint32_t a1, void *a2, void *a3);
+void sub_1457db6b0(uint32_t a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

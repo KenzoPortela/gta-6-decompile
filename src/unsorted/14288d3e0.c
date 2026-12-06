@@ -5,9 +5,11 @@
 #include "unsorted/14007a980.h"
 #include "unsorted/142887500.h"
 
-void sub_14288d3e0(struct s_14288d3e0_0 *a1, struct s_14288d3e0_1 *a2)
+int8_t sub_14288d3e0(struct s_14288d3e0_0 *a1, struct s_14288d3e0_1 *a2)
 {
-    sub_14288b9b0(a1, a2);
+    uint64_t v1;
+
+    v1 = sub_14288b9b0(a1, a2);
     a1->f0x30_32 = a2->f0x54_32;
-    return;
+    return v1;
 }

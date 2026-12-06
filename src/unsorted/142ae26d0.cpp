@@ -9,8 +9,8 @@ uint128_t class_1463247f0::vf7(uint64_t a2, void *a3, void *a4)
     void *v2, *v3;
 
     v1 = *(uint128_t *)a3;
-    v2 = ((char *)((void *)this)) + 16;
-    v3 = ((char *)((void *)this)) + 32;
+    v2 = (void *)this + 16;
+    v3 = (void *)this + 32;
     v4 = *(uint128_t *)v3;
     *(uint128_t *)v2 = v_fmuladd32x4(v_fsub32x4(*(uint128_t *)v2, v1), *(uint128_u *)a4, v1);
     v5 = v_fmul32x4(v4, *(uint128_u *)a4);

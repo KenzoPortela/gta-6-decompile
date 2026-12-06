@@ -33,7 +33,7 @@ struct s_1403e5eb0_0;
 
 extern uint64_t g_1487670d8;
 
-uint64_t sub_145407140(struct s_145407140_0 *a1, struct s_145407140_1 *a2, struct s_145407140_2 *a3, uint8_t a4);
+void sub_145407140(struct s_145407140_0 *a1, struct s_145407140_1 *a2, struct s_145407140_2 *a3, uint8_t a4);
 
 #ifdef __cplusplus
 }

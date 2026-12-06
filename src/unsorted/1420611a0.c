@@ -10,8 +10,10 @@ void *sub_1420611a0(uint32_t a1, uint32_t a2)
     struct s_1420611a0_32 *v1;
     struct s_1420611a0_33 *v2;
     uint32_t v3;
-    void *v4, *v6;
-    uint64_t v5;
+    void *v4, *v9;
+    uint64_t v5, v6, v7;
+    uint8_t v8;
+    bool v10;
 
     v1 = (struct s_1420611a0_32 *)sub_144e4f2e0(a1);
     if (v1 == NULL) {
@@ -26,13 +28,17 @@ void *sub_1420611a0(uint32_t a1, uint32_t a2)
         return NULL;
     }
     v4 = (void *)v2->f0x1c8_64;
-    v5 = 0;
+    v5 = (uint64_t)v3 * 656;
+    v6 = (uint64_t)a2 * 656;
+    v7 = 0;
     do {
-        v6 = (void *)sub_14152eca0(*(uint32_u *)(v4 + v5 + 120));
-        if (v6 != NULL && ((a2 == -1) | ((uint64_t)a2 * 656 == v5)) != 0) {
-            return v6;
+        v8 = a2 == -1;
+        v9 = (void *)sub_14152eca0(*(uint32_u *)(v4 + v7 + 120));
+        v10 = v6 == v7;
+        if (v9 != NULL && (v8 | v10) != 0) {
+            return v9;
         }
-        v5 = v5 + 656;
-    } while ((uint64_t)v3 * 656 != v5);
+        v7 = v7 + 656;
+    } while (v5 != v7);
     return NULL;
 }

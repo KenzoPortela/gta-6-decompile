@@ -4,8 +4,8 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140003a10.h"
 #include "unsorted/14004ca20.h"
+#include "unsorted/1401bd0b0.h"
 #include "unsorted/1402a6480.h"
-#include "unsorted/1403c9470.h"
 #include "unsorted/1404246d0.h"
 #include "unsorted/14050f6e0.h"
 #include "unsorted/14050f7f0.h"
@@ -53,14 +53,14 @@ uint64_t sub_1406292b0(struct s_1406292b0_0 *a1, struct s_1452e4400_0 *a2, struc
     sub_14050f9d0(((struct s_14050f9d0_0 *)(*(uint64_u *)&g_149e39e10 + 48)), ((uint64_t)(&local_84)), ((struct s_14050f9d0_2 *)(local_70)));
     if ((uint8_t)sub_144ddb170(local_84) == 0) {
         ((struct class_1463d7460 *)((struct class_1463d7460 *)local_58))->ctor();
-        sub_141d01a50(((struct s_140032520_53 *)(a1)), ((struct s_1403c9470_0 *)(local_74)));
+        sub_141d01a50(((struct s_140032520_53 *)(a1)), ((struct s_1401bd0b0_0 *)(local_74)));
         sub_1452e3f90(((struct s_14000cce0_41 *)(local_58)), local_74);
-        sub_144ea5460(((struct s_1403c9470_0 *)(local_74)));
+        sub_144ea5460(((struct s_1401bd0b0_0 *)(local_74)));
         sub_1431f4940(((struct s_1431f4940_0 *)(a1)), ((struct s_140425580_1 *)(local_80)), ((struct class_1463d7460 *)(local_58)));
         sub_14050ffb0(((struct s_14050ffb0_0 *)(*(uint64_u *)&g_149e39e10 + 48)), a2, ((struct s_14050f9d0_2 *)(local_70)), ((struct class_146204a50 *)(local_58)));
         sub_14050f7f0(((struct class_1463d7460 *)(local_58)));
     } else {
-        sub_144ea55a0(a2, ((struct s_1403c9470_0 *)(&local_84)));
+        sub_144ea55a0(a2, ((struct s_1401bd0b0_0 *)(&local_84)));
     }
-    return sub_144ea5460(((struct s_1403c9470_0 *)(&local_84)));
+    return sub_144ea5460(((struct s_1401bd0b0_0 *)(&local_84)));
 }

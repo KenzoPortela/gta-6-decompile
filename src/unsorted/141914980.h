@@ -28,7 +28,7 @@ struct s_141914b70_0;
 struct s_14000bb80_34;
 struct s_140303700_1;
 
-float sub_141914980(struct s_141914980_0 *a1, struct s_141914980_1 *a2);
+void sub_141914980(struct s_141914980_0 *a1, struct s_141914980_1 *a2);
 void sub_141914b60(void *a1);
 float sub_141914b70(struct s_141914b70_0 *a1, void *a2, uint8_t a3);
 int8_t sub_141914c40(struct s_141914c40_0 *a1);

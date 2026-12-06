@@ -18,7 +18,7 @@ struct class_146478220 *class_146478220::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 40);
     }
     return this;
 }
@@ -29,9 +29,9 @@ void *class_146478220::vf1(void *a2, struct s_14004dc20_0 *a3)
     uint32_t v2, v9, v10;
     uint16_t v3;
     struct s_143605bb0_33 *v4, *v6;
-    uint64_t v5, v7, v12;
-    void *v8, *v11, *v13;
-    struct class_146600350 *v14;
+    uint64_t v5, v7, v12, v13;
+    void *v8, *v11, *v14;
+    struct class_146600350 *v15;
     uint32_t local_34;
 
     v1 = (struct s_143605bb0_32 *)sub_144e6ea00(a3, 0);
@@ -51,7 +51,7 @@ void *class_146478220::vf1(void *a2, struct s_14004dc20_0 *a3)
     v6 = v4;
     do {
         v7 = v5 >> 1;
-        v8 = ((char *)((void *)v6)) + ((v7 + (v5 & 0xfffffffffffffffe)) << 3);
+        v8 = (void *)v6 + ((v7 + (v5 & 0xfffffffffffffffe)) << 3);
         v9 = *(uint32_u *)v8;
         v5 = v9 >= v2 ? v7 : ~v7 + v5;
         v6 = (struct s_143605bb0_33 *)(v9 < v2 ? (uint64_t)v8 + 24 : (uint64_t)v6);
@@ -65,17 +65,18 @@ void *class_146478220::vf1(void *a2, struct s_14004dc20_0 *a3)
         return a2;
     }
     v11 = (void *)v6->f0x10_64;
-    v12 = 0;
+    v12 = (uint64_t)v10 << 4;
+    v13 = 0;
     do {
-        v13 = ((char *)(v11)) + v12;
-        v14 = ((struct class_146600350 *)(*(ptr_u *)(((char *)(v13)) + 8)));
-        if (v14 == NULL) goto continue_b13;
-        if ((uint8_t)sub_14519fae0(v14, ((struct s_1400704c0_1 *)(a3))) != 0) {
-            v2 = *(uint32_u *)v13;
+        v14 = v11 + v13;
+        v15 = *(ptr_u *)(v14 + 8);
+        if (v15 == NULL) goto continue_b13;
+        if ((uint8_t)sub_14519fae0(v15, a3) != 0) {
+            v2 = *(uint32_u *)v14;
         }
     continue_b13:
-        v12 = v12 + 16;
-    } while ((uint64_t)v10 << 4 != v12);
+        v13 = v13 + 16;
+    } while (v12 != v13);
     *(uint32_u *)a2 = v2;
     return a2;
 }
@@ -106,18 +107,18 @@ void *class_146478220__vf7(uint64_t a1, void *a2)
 
 struct class_14659e650 *class_146478220__vf8(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b5e710));
+    return *(ptr_u *)&g_146b5e710;
 }
 
 void class_146478220::dtor()
 {
-    void *v1, *v5;
+    void *v1, *v4, *v6;
     uint16_t v2;
-    struct s_143605ce0_32 *v3, *v4;
-    uint32_t v6;
-    uint64_t v7;
+    struct s_143605ce0_32 *v3, *v5;
+    uint32_t v7;
+    uint64_t v8, v9;
 
-    this->vt = ((struct class_146478220_vtbl *)((void *)&g_146478220));
+    this->vt = (void *)&g_146478220;
     v1 = (void *)this->f0x8_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
@@ -127,28 +128,30 @@ void class_146478220::dtor()
         return;
     }
     v3 = (struct s_143605ce0_32 *)this->f0x18_64;
-    v4 = v3;
+    v4 = (void *)v3 + (uint64_t)v2 * 24;
+    v5 = v3;
     do {
-        v5 = (void *)v4->f0x10_64;
-        v6 = v4->f0xc_32;
-        if (v6 != 0) {
-            v7 = 0;
+        v6 = (void *)v5->f0x10_64;
+        v7 = v5->f0xc_32;
+        if (v7 != 0) {
+            v8 = (uint64_t)v7 << 4;
+            v9 = 0;
             do {
-                sub_140164010(((void *)(*(uint64_u *)(((char *)(v5)) + v7 + 8))));
-                v7 = v7 + 16;
-            } while ((uint64_t)v6 << 4 != v7);
-            v5 = (void *)v4->f0x10_64;
+                sub_140164010(*(uint64_u *)(v6 + v9 + 8));
+                v9 = v9 + 16;
+            } while (v8 != v9);
+            v6 = (void *)v5->f0x10_64;
         }
-        v4->f0xc_32 = 0;
-        if (v5 != NULL) {
-            sub_144d9c130(((uint64_t)(v5)));
+        v5->f0xc_32 = 0;
+        if (v6 != NULL) {
+            sub_144d9c130(v6);
         }
-        v4->f0x8_32 = 0;
-        v4->f0x10_64 = 0;
-        v4 = ((struct s_14000cce0_41 *)(((char *)((void *)v4)) + 24));
-    } while ((uint64_t)v4 != (uint64_t)v3 + (uint64_t)v2 * 24);
+        v5->f0x8_32 = 0;
+        v5->f0x10_64 = 0;
+        v5 = (void *)v5 + 24;
+    } while (v5 != v4);
     if (v3 != NULL) {
-        sub_144d9c130(((uint64_t)(v3))); return;
+        sub_144d9c130(v3); return;
     }
     return;
 }

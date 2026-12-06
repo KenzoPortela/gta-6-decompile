@@ -21,17 +21,17 @@ int32_t sub_141a4c6c0(uint32_t a1)
     if ((uint8_t)sub_1406618e0(*(uint32_u *)(*(uint64_u *)&g_14a02e2c8 + 328), 0) != 0) {
         return 0;
     }
-    v1 = (struct s_141a4c6c0_33 *)sub_144f3a1d0(a1);
+    v1 = (struct s_141a4c6c0_33 *)sub_144f3a1d0(a1, 0);
     if (v1 != NULL && (v1->f0x1454_8 & 0x20) == 0) {
         return 0;
     }
-    v2 = (struct s_141a4c6c0_34 *)sub_144eda820(a1);
+    v2 = (struct s_141a4c6c0_34 *)sub_144eda820(a1, 0);
     if (v2 == NULL) {
         return 1;
     }
     v3 = v2->f0x3b1_8;
     if ((v3 & 1) != 0) {
-        if ((uint8_t)sub_144e3fa30(a1) != 0) {
+        if ((uint8_t)sub_144e3fa30(a1, 0)   != 0) {
             return 0;
         }
     }

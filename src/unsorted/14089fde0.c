@@ -14,9 +14,9 @@
 #include "unsorted/144f47580.h"
 #include "unsorted/14537e3a0.h"
 
-void sub_14089fde0(void)
+int32_t sub_14089fde0(void)
 {
-    sub_14089fdf0(); return;
+    return sub_14089fdf0();
 }
 
 int32_t sub_14089fdf0(void)
@@ -35,7 +35,7 @@ int32_t sub_14089fe00(void)
     struct s_14089fe00_32 *v2;
     uint32_t v3;
     struct s_14089fe00_33 *v4;
-    uint32_t v5;
+    int32_t v5;
     struct s_14089fe00_34 *v7;
     struct s_14537e3a0_0 *v8;
     struct s_14089fe00_35 *v9;
@@ -59,18 +59,21 @@ int32_t sub_14089fe00(void)
         v5 = v4->f0x3b8_32;
         if (v5 >= 1) {
             v6 = 0;
-            do {
-                if ((uint32_t)*(uint16_u *)((void *)v4 + (v6 << 2) + 850) << 16 != 0x100000) goto continue_14089fe76;
-                v7 = (struct s_14089fe00_34 *)sub_144f3ea40(v4->f0x650_64, 16);
-                if (v7 == NULL) break;
-                if ((uint8_t)sub_140632350(v7->f0x188_64, v7->f0x358_32) == 0) break;
-                v1 = 0;
-                return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
-            continue_14089fe76:
+            for (;;) {
+                if ((uint32_t)*(uint16_u *)((void *)v4 + (v6 << 2) + 850) << 16 == 0x100000) break;
                 v6 = v6 + 1;
-            } while ((uint32_t)v5 != v6);
+                if ((uint32_t)v5 == v6) goto L_b12;
+            }
+            v7 = (struct s_14089fe00_34 *)sub_144f3ea40(v4->f0x650_64, 16);
+            if (v7 != NULL) {
+                if ((uint8_t)sub_140632350(v7->f0x188_64, v7->f0x358_32) != 0) {
+                    v1 = 0;
+                    return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
+                }
+            }
         }
     }
+L_b12:
     v8 = (struct s_14537e3a0_0 *)sub_144eda700(v3);
     if (v8 != NULL) {
         if (sub_14537e3a0(v8) == 0) {

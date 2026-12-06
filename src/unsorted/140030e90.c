@@ -5,11 +5,11 @@
 #include "unsorted/140030e40.h"
 #include "unsorted/144fb8210.h"
 
-int8_t sub_140030e90(struct s_140030e90_0 *a1, struct s_140030e90_1 *a2, struct s_140030e90_2 *a3)
+void sub_140030e90(struct s_140030e90_0 *a1, struct s_140030e90_1 *a2, struct s_140030e90_2 *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30;
-    uint8_t v31, v34, v36;
+    uint8_t v31, v34;
     struct s_140030e90_32 *v32;
     uint32_t v33, v35;
     uint128_t local_68;
@@ -61,9 +61,7 @@ int8_t sub_140030e90(struct s_140030e90_0 *a1, struct s_140030e90_1 *a2, struct 
     if ((void *)a1 != a2) {
         *(uint128_t *)a1 = *(uint128_t *)a2;
         a1->f0x10_64 = a2->f0x10_64;
-        v36 = a2->f0x18_8;
-        a1->f0x18_8 = v36;
-        v34 = v36;
+        a1->f0x18_8 = a2->f0x18_8;
     }
-    return v34;
+    return;
 }

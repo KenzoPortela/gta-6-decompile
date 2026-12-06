@@ -1,12 +1,16 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142fd3910.h"
+#include "unsorted/142fd37d0.h"
 #include "unsorted/142fd3880.h"
 
-void class_1463b0a50::vf5()
+struct class_1463b0840 *class_1463b0a50::vf5()
 {
-    if (this->f0x18_64 == 0) {
-        return;
+    struct class_1463b0840 *v1;
+
+    v1 = (struct class_1463b0840 *)this->f0x18_64;
+    if (v1 == NULL) {
+        return v1;
     }
-    return;
+    return v1;
 }

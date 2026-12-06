@@ -175,7 +175,7 @@ int8_t sub_1419a76e0(struct class_146519440 *a1)
         v14 = (void *)v6->f0x538_64;
         local_68 = *(uint128_t *)(a1->f0x10_64 + 112);
         sub_144dc3790(&local_68, local_48);
-        if ((uint8_t)VCALL(v14, 22)(v14, local_48)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v14, 22))(v14, local_48)   != 0) {
             return 0;
         }
     }

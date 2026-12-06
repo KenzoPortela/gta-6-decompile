@@ -9,9 +9,9 @@
 void sub_141b9dea0(struct s_141b9dea0_0 *a1, struct s_141b9dea0_1 *a2)
 {
     uint16_t v1, v2, v3;
-    uint64_t v4, v5, v7;
-    void *v6, *v8, *v10;
-    uint128_t v9;
+    uint64_t v4, v5, v7, v8;
+    void *v6, *v9, *v11;
+    uint128_t v10;
 
     v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
@@ -34,15 +34,16 @@ void sub_141b9dea0(struct s_141b9dea0_0 *a1, struct s_141b9dea0_1 *a2)
     }
     v5 = v3;
     v6 = (void *)a2->f0x0_64;
-    v7 = 0;
+    v7 = v5 * 9 + v5 * 18 + v5;
+    v8 = 0;
     for (;;) {
-        v8 = v6 + v7;
-        v9 = *(uint128_u *)v8;
-        v10 = (void *)(v4 + v7);
-        *(uint128_u *)(v10 + 12) = *(uint128_u *)(v8 + 12);
-        *(uint128_u *)v10 = v9;
-        v7 = v7 + 28;
-        if (v5 * 9 + v5 * 18 + v5 == v7) {
+        v9 = v6 + v8;
+        v10 = *(uint128_u *)v9;
+        v11 = (void *)(v4 + v8);
+        *(uint128_u *)(v11 + 12) = *(uint128_u *)(v9 + 12);
+        *(uint128_u *)v11 = v10;
+        v8 = v8 + 28;
+        if (v7 == v8) {
             return;
         }
     }

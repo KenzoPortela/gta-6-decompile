@@ -14,7 +14,7 @@ void sub_14081ca30(struct s_14081ca30_0 *a1, uint8_t a2)
     uint64_t v3, v5, v7;
 
     v1 = a1->f0xac_32;
-    if (__builtin_expect(!!(a2 == 0), 0)) {
+    if (a2 == 0) {
         if (v1 != 0) {
             v2 = (void *)a1->f0xb0_64;
             v3 = 0;

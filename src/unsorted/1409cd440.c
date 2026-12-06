@@ -12,14 +12,14 @@ float sub_1409cd440(struct s_1409cd450_0 *a1)
 
 float sub_1409cd450(struct s_1409cd450_0 *a1)
 {
-    if (__builtin_expect(!!(a1->f0x1c4_8 == 10), 0)) {
+    if (a1->f0x1c4_8 == 10) {
         return 0.0f;
     }
     if (a1->f0x1c4_8 == 11) {
         return 0.0f;
     }
     if (a1->f0x1c4_8 != 9) {
-        if (__builtin_expect(!!(a1->f0x23e_8 != 1), 1)) {
+        if (a1->f0x23e_8 != 1) {
             return 0.0f;
         }
         if (a1->f0x1c4_8 <= 5) {

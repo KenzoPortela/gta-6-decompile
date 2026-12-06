@@ -21,7 +21,7 @@ struct s_1400f7770_33;
 int8_t class_1461ab4b0__vf2(uint64_t a1, void *a2);
 void *class_1461ab4b0__vf3(uint64_t a1, void *a2);
 void *sub_1422e5100(uint64_t a1, void *a2);
-void sub_1422e5120(void);
+int32_t sub_1422e5120(void);
 int8_t sub_1422e5130(void *a1);
 int8_t sub_1422e51a0(struct s_1422e51a0_0 *a1);
 void sub_1422e5260(struct s_1422e5260_0 *a1, struct s_1422e5260_1 *a2, void *a3);

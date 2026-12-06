@@ -105,7 +105,7 @@ struct s_14002cd70_0;
 struct class_14667ad00;
 struct s_144ece180_32;
 
-uint64_t sub_144ecd210(void *a1);
+void sub_144ecd210(void *a1);
 void sub_144ecd250(struct s_144ecd250_0 *a1);
 int32_t class_146528920__vf7(struct class_146528920 *self);
 uint64_t sub_144ecd460(uint64_t a1);

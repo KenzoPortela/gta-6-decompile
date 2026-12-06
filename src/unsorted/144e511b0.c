@@ -8,7 +8,7 @@
 int32_t sub_144e511b0(uint64_t a1, uint32_t a2, uint32_t a3, uint8_t a4)
 {
     uint64_t rsi;
-    uint32_t v1;
+    uint32_t v1, v4;
     uint64_t v2;
     struct s_144e511b0_32 *v3;
     uint32_t local_1c;
@@ -28,8 +28,9 @@ int32_t sub_144e511b0(uint64_t a1, uint32_t a2, uint32_t a3, uint8_t a4)
     if (v3 == NULL) {
         return v1;
     }
+    v4 = (uint32_t)1 << ((uint8_t)a3 & 0x1f);
     sub_14003d990(v3->f0x10_32, v3->f0x108_32, &local_1c);
-    if ((local_1c & ((uint32_t)1 << ((uint8_t)a3 & 0x1f))) == 0) {
+    if ((local_1c & v4) == 0) {
         return v1;
     }
     return 0;

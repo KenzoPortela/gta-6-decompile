@@ -3,7 +3,7 @@
 #include "unsorted/145ceec80.h"
 #include "unsorted/144f97130.h"
 
-void sub_145ceec80(void)
+struct class_1463359b0 *sub_145ceec80(void)
 {
     struct class_1463359b0 *v1;
 
@@ -13,5 +13,5 @@ void sub_145ceec80(void)
         v1->f0x10_64 = 0;
         v1->vt = (void *)&g_1463359b0;
     }
-    return;
+    return v1;
 }

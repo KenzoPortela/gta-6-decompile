@@ -114,7 +114,7 @@ struct class_1466d0d20;
 struct s_140673090_1;
 struct s_140673090_2;
 
-int32_t sub_140673090(struct s_140673090_0 *a1, struct s_140673090_1 *a2, struct s_140673090_2 *a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7);
+void sub_140673090(struct s_140673090_0 *a1, struct s_140673090_1 *a2, struct s_140673090_2 *a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7);
 
 #ifdef __cplusplus
 }

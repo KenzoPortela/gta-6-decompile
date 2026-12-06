@@ -3,8 +3,8 @@
 #include "unsorted/1420242c0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/14000aa70.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1400f70b0.h"
-#include "unsorted/1401774e0.h"
 #include "unsorted/1401a5ec0.h"
 #include "unsorted/1407e7cc0.h"
 #include "unsorted/140b7da00.h"
@@ -20,7 +20,7 @@ int32_t sub_1420242c0(struct s_1420242c0_0 *a1)
     struct s_1420242c0_32 *v1;
     struct s_1420242c0_33 *v2;
     struct s_140d4a050_1 *v3;
-    uint64_t v4, v5, v13, v14, v15;
+    uint64_t v4, v5, v13, v14, v15, v16;
     uint128_t v6, v7, v8, v9, v10;
     struct s_1407e7cc0_0 *v11;
     uint32_t v12;
@@ -47,7 +47,7 @@ int32_t sub_1420242c0(struct s_1420242c0_0 *a1)
         return 0;
     }
     v3 = (struct s_140d4a050_1 *)a1->f0x10_64;
-    if ((uint8_t)sub_144ebbed0(v3) == 0) {
+    if ((uint8_t)sub_144ebbed0(v3, 0)   == 0) {
         return 0;
     }
     if ((uint8_t)sub_140b7dc00(v3, 1, -1.0f) != 0) {
@@ -84,15 +84,16 @@ int32_t sub_1420242c0(struct s_1420242c0_0 *a1)
     if ((((uint64_t)v3 != v13) & ((uint64_t)v1 != v13)) != 0) {
         return 0;
     }
-    v14 = 0;
+    v14 = (uint64_t)v12 - 1;
+    v15 = 0;
     for (;;) {
-        if ((uint64_t)v12 - 1 == v14) {
-            v14 = v12;
+        if (v14 == v15) {
+            v15 = v12;
             break;
         }
-        v15 = *(uint64_u *)(*(uint64_u *)(local_c8 + (v14 << 3) + 104) - 32) & 0xfffffffffffffff0;
-        v14 = v14 + 1;
-        if ((((uint64_t)v1 == v15) | ((uint64_t)v3 == v15)) == 0) break;
+        v16 = *(uint64_u *)(*(uint64_u *)(local_c8 + (v15 << 3) + 104) - 32) & 0xfffffffffffffff0;
+        v15 = v15 + 1;
+        if ((((uint64_t)v1 == v16) | ((uint64_t)v3 == v16)) == 0) break;
     }
-    return (v5 & 0xffffffffffffff00) | (uint8_t)(v14 >= v12);
+    return (v5 & 0xffffffffffffff00) | (uint8_t)(v15 >= v12);
 }

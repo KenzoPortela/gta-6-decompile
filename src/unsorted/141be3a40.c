@@ -31,7 +31,7 @@ int32_t sub_141be3a80(struct s_141be3a80_0 *a1)
     return v1;
 }
 
-void sub_141be3ab0(struct s_140004b40_0 *a1, void *a2)
+uint64_t sub_141be3ab0(struct s_140004b40_0 *a1, void *a2)
 {
     struct s_141be3ab0_32 *v1;
     int32_t v2, v3, v5;
@@ -43,11 +43,11 @@ void sub_141be3ab0(struct s_140004b40_0 *a1, void *a2)
     v2 = v1->f0xc_32;
     sub_140004b40(a1);
     if (v2 < 1) {
-        sub_144d9dab0(a1); return;
+        return sub_144d9dab0(a1);
     }
     v3 = v1->f0x10_32;
     if (v3 < 1) {
-        sub_144d9dab0(a1); return;
+        return sub_144d9dab0(a1);
     }
     v4 = 1;
     v5 = v3;
@@ -66,5 +66,5 @@ void sub_141be3ab0(struct s_140004b40_0 *a1, void *a2)
         if ((int32_t)v4 >= v2) break;
         v4 = (uint32_t)v4 + 1;
     } while (v5 > 0);
-    sub_144d9dab0(a1); return;
+    return sub_144d9dab0(a1);
 }

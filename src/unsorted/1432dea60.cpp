@@ -5,10 +5,10 @@
 #include "unsorted/1432dd430.h"
 #include "unsorted/144e89be0.h"
 
-void class_1463e7940::vf6()
+int32_t class_1463e7940::vf6()
 {
-    uint64_t v1;
-    uint32_t v2;
+    uint64_t v1, v4;
+    uint32_t v2, v3;
     uint32_t local_c;
 
     sub_1432dd430(this);
@@ -16,8 +16,11 @@ void class_1463e7940::vf6()
     local_c = 0x3fffff;
     sub_1400bf810(v1, &local_c, 0);
     v2 = local_c;
-    if ((~v2 & 0x3fffff) != 0) {
-        sub_144e89be0(v2);
+    v3 = ~v2;
+    if ((v3 & 0x3fffff) == 0) {
+        v4 = v3;
+    } else {
+        v4 = sub_144e89be0(v2);
     }
-    return;
+    return v4;
 }

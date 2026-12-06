@@ -14,9 +14,8 @@ uint64_t sub_140019c50(struct s_140019c50_0 *a1)
     local_20 = v1;
     for (;;) {
         if (v1 > -1) {
-            v2 = a1->f0x8_64;
+            v2 = atomic_cas64((uint64_t)&a1->f0x8_64, (uint64_t)v1, (uint64_t)(v1 + 4294967296));
             v3 = v1 == v2;
-            a1->f0x8_64 = v3 ? v1 + 4294967296 : v2;
             v1 = v3 ? v1 : v2;
             if (local_20 == (uint64_t)v1) break;
             local_20 = v1;

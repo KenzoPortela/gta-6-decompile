@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1439d9ae0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14000a040.h"
 #include "unsorted/140053b90.h"
 #include "unsorted/14008deb0.h"
@@ -16,9 +17,9 @@ void sub_1439d9ae0(void)
 {
     uint64_t v1;
     uint128_t v2;
-    uint32_t v3, v4, v5, v6, v9;
-    struct s_144e75ac0_1 *v7;
-    struct s_144e74ba0_0 *v8;
+    uint32_t v3, v4, v5, v6, v7, v8;
+    struct s_144e74ba0_2 *v9;
+    struct s_144e74ba0_0 *v10;
 
     v1 = *(uint64_u *)&g_14a94d9f0;
     if (*(uint8_t *)&g_14abbe2e0 != 0) {
@@ -35,19 +36,19 @@ void sub_1439d9ae0(void)
         return;
     }
     do {
-        v4 = *(uint32_u *)&g_14a49c2f8;
-        v5 = v4 + *(uint32_u *)&g_14a21b760;
-        *(uint32_u *)&g_14a49c2f8 = v5;
-        v6 = v5 >= v3 ? v3 : v5;
-        if (v6 <= v4) continue;
-        v7 = (struct s_144e75ac0_1 *)sub_144e3bfa0(v1);
-        v8 = (void *)&g_14a226bf0 + (uint64_t)v4 * 656;
-        v9 = v6 - v4;
+        v4 = *(uint32_u *)&g_14a21b760;
+        v5 = atomic_add32((uint64_t)&g_14a49c2f8, v4);
+        v6 = v5 + v4;
+        v7 = v6 >= v3 ? v3 : v6;
+        v8 = v7 - v5;
+        if (v7 <= v5) continue;
+        v9 = (struct s_144e74ba0_2 *)sub_144e3bfa0(v1);
+        v10 = (void *)&g_14a226bf0 + (uint64_t)v5 * 656;
         do {
-            sub_144e74ba0(v8, v2, v7);
-            v8 = (void *)v8 + 656;
-            v9 = v9 - 1;
-        } while (v9 != 0);
-    } while (v4 < v3);
+            sub_144e74ba0(v10, v2, v9);
+            v10 = (void *)v10 + 656;
+            v8 = v8 - 1;
+        } while (v8 != 0);
+    } while (v5 < v3);
     return;
 }

@@ -104,7 +104,7 @@ void sub_141b94880(void);
 void sub_141b94940(struct s_141b94940_0 *a1);
 void *sub_141b949f0(void *a1);
 void *sub_141b94a40(struct s_141b94a40_0 *a1);
-void sub_141b94b30(struct s_141b94b30_0 *a1);
+uint64_t sub_141b94b30(struct s_141b94b30_0 *a1);
 void sub_141b94c20(struct s_141b94c20_0 *a1, struct s_141b94d20_1 *a2);
 struct s_141b94d20_0 *sub_141b94d20(struct s_141b94d20_0 *a1, struct s_141b94d20_1 *a2);
 void sub_141b94e70(struct s_141b94e70_0 *a1, struct s_141b94e70_1 *a2);

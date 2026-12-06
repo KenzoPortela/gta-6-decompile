@@ -11,7 +11,7 @@ extern "C" {
 #define s_1452fb470_0 s_1452fa390_0
 #define s_1452fa3c0_33 s_140001440_32
 #define s_1452fa3c0_34 s_14515db60_34
-#define s_1452fa3c0_35 s_140003ab0_36
+#define s_1452fa3c0_35 s_140001140_32
 #define s_1452fa3c0_37 s_140003c30_33
 
 struct s_1452fa390_0 {
@@ -85,7 +85,7 @@ struct s_1452fa390_0;
 
 int8_t sub_1452fa390(struct s_1452fa390_0 *a1, uint128_t a2);
 void sub_1452fa3c0(struct s_1452fa3c0_0 *a1, uint128_t a2);
-float sub_1452fb3c0(struct s_1452fb3c0_0 *a1);
+void sub_1452fb3c0(struct s_1452fb3c0_0 *a1);
 uint64_t sub_1452fb440(struct s_1452fb440_0 *a1);
 int32_t sub_1452fb470(struct s_1452fb470_0 *a1);
 

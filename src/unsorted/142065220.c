@@ -11,9 +11,10 @@
 void *sub_142065220(struct s_142065220_0 *a1)
 {
     uint32_t v1, v2;
-    uint64_t v3, v7;
+    uint64_t v3, v8;
     struct s_142065220_33 *v4, *v5;
     struct class_146567560 *v6;
+    void *v7;
 
     v1 = a1->f0x4_32;
     if ((int32_t)v1 < 151) {
@@ -43,12 +44,13 @@ void *sub_142065220(struct s_142065220_0 *a1)
     if (v6 == NULL) {
         v6 = (struct class_146567560 *)sub_144f97130(56);
         if (v6 != NULL) {
-            v7 = sub_145b810c0(a1);
+            v7 = (void *)a1 + 1912;
+            v8 = sub_145b810c0(a1);
             v6->f0x8_64 = 0;
             v6->f0x10_32 = 0;
             v6->vt = (void *)&g_146567560;
-            v6->f0x18_64 = v7;
-            v6->f0x20_64 = (uint64_t)a1 + 1912;
+            v6->f0x18_64 = v8;
+            v6->f0x20_64 = (uint64_t)v7;
             v6->f0x28_64 = 0;
             v6->f0x30_32 = 0;
             sub_14179e3c0((void *)a1 + 1944, v6);

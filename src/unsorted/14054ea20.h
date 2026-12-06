@@ -37,7 +37,7 @@ extern uint8_t g_1498e1e94[];
 
 void sub_14054ea20(struct s_14054ea20_0 *a1);
 void sub_14054eb30(struct s_14054eb30_0 *a1);
-int16_t sub_14054ebe0(uint16_t a1);
+void sub_14054ebe0(uint16_t a1);
 
 #ifdef __cplusplus
 }

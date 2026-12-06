@@ -5,9 +5,9 @@
 #include "unsorted/141d4a990.h"
 #include "unsorted/144bb7560.h"
 
-void sub_142b96c70(void)
+uint64_t sub_142b96c70(void)
 {
     sub_141d4a990();
     sub_144bb7560();
-    sub_14107fff0(); return;
+    return sub_14107fff0();
 }

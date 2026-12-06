@@ -41,13 +41,14 @@ struct class_1465eafa0 * ctor(); struct class_1465eafa0 * deleting_dtor(uint64_t
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465eafa0) == 304, "");
 
+struct class_1465eae60;
 struct class_1465eafa0;
 
 extern const uint8_t g_1465eae60[];
 extern const uint8_t g_1465eafa0[];
 
-void class_1465eaf10__vf3(void);
-void class_1465eadd0__vf3(void);
+struct class_1465eafa0 *class_1465eaf10__vf3(void);
+struct class_1465eae60 *class_1465eadd0__vf3(void);
 
 #ifdef __cplusplus
 }

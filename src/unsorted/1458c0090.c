@@ -1,13 +1,13 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1458c0090.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140004ce0.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/144daa640.h"
 #include "unsorted/14505b0d0.h"
 
-void sub_1458c0090(struct s_1458c0090_0 *a1)
+int8_t sub_1458c0090(struct s_1458c0090_0 *a1)
 {
     struct s_1458c0090_32 *v1;
     uint64_t v2, v3, v4, v5, v6;
@@ -28,7 +28,7 @@ void sub_1458c0090(struct s_1458c0090_0 *a1)
     }
     v6 = sub_1458c0120(v3 + 8, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }
 
 int32_t sub_1458c0120(struct s_1458c0120_0 *a1, uint32_t a2)

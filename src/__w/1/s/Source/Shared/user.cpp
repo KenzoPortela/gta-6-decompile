@@ -4,7 +4,7 @@
 #include "__w/1/s/Source/Services/Privacy/privacy_api.h"
 #include "__w/1/s/Source/Shared/global_state.h"
 #include "__w/1/s/Source/Shared/http_call_wrapper_internal.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140003fc0.h"
 #include "unsorted/140007210.h"
 #include "unsorted/14006b940.h"
@@ -33,13 +33,6 @@
 #include "unsorted/1456172b0.h"
 #include "unsorted/145647190.h"
 #include "unsorted/1456471b0.h"
-uint64_t class_146623640__ctor_4(FD_ANYARGS);
-uint64_t std__basic_ios_char_struct_std_char_traits_char__dtor(FD_ANYARGS);
-uint64_t std__basic_iostream_char_struct_std_char_traits_char__dtor(FD_ANYARGS);
-uint64_t std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(FD_ANYARGS);
-uint64_t std__basic_ostream_char_struct_std_char_traits_char__operator_shl_long(FD_ANYARGS);
-uint64_t std__basic_ostream_char_struct_std_char_traits_char__operator_shl_uint64_t(FD_ANYARGS);
-uint64_t std__basic_stringbuf_Tb77902bc__dtor(FD_ANYARGS);
 
 void *xbox__services__User__WrapHandle(void *a1, uint64_t a2)
 {
@@ -48,7 +41,7 @@ void *xbox__services__User__WrapHandle(void *a1, uint64_t a2)
     struct s_145614340_0 *v4;
     struct s_145614610_0 *v5;
     struct s_1456150a0_44 *v6;
-    uint32_t v7, v8, v13, v14, v22, v23;
+    uint32_t v7, v8, v13, v14, v22, v23, v25;
     struct s_1456150a0_45 *v9;
     struct s_145614340_0 *v10;
     struct s_145614610_0 *v11;
@@ -60,7 +53,7 @@ void *xbox__services__User__WrapHandle(void *a1, uint64_t a2)
     uint64_t v19;
     struct s_145614610_0 *v20;
     struct s_1456150a0_33 *v21;
-    struct s_1456150a0_36 *v25;
+    struct s_1456150a0_36 *v26;
     uint64_t local_498;
     uint8_t local_480[16];
     uint8_t local_470[24];
@@ -79,15 +72,15 @@ void *xbox__services__User__WrapHandle(void *a1, uint64_t a2)
     uint8_t local_278[288];
     uint8_t local_158[288];
 
-    if ((uint8_t)sub_145647190() == 0) {
+    if ((uint8_t)sub_145647190(1)   == 0) {
         if (a2 != 0) {
             v1 = (uint32_t)sub_1455dcb38();
             if (v1 > -1) {
                 local_458 = *(uint64_u *)&local_440[16];
                 *(uint64_u *)&local_440[8] = 0;
-                v2 = (struct s_1456150a0_42 *)sub_1456136d0(72, 0);
+                v2 = (struct s_1456150a0_42 *)sub_1456136d0(72);
                 if (v2 == NULL) {
-                    class_146623640__ctor_4((struct class_146623640 *)local_470);
+                    ((struct class_146623640 *)((struct class_146623640 *)local_470))->ctor_4();
                     _CxxThrowException(local_470, &g_1467e1988);
                 }
                 v2->f0x0_64 = (uint64_t)v2;
@@ -98,36 +91,34 @@ void *xbox__services__User__WrapHandle(void *a1, uint64_t a2)
                 v3 = (uint32_t)xbox__services__User__InitializeUser(&local_458);
                 if (v3 > -1) {
                     *(uint32_u *)a1 = 0;
-                    sub_145614dd0(((struct s_145614dd0_0 *)(((char *)(a1)) + 8)), ((struct s_145614dd0_0 *)(&local_458)));
+                    sub_145614dd0(a1 + 8, &local_458);
                 } else {
                     *(uint64_u *)local_3b8 = 0;
                     *(uint64_u *)&local_3b8[24] = 15;
                     *(uint64_u *)&local_3b8[16] = 0;
-                    v4 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_158)), 1, ((struct s_140a9ef80_0 *)(local_3b8)));
-                    sub_141b332b0(((char *)((void *)v4)) + 56, ((void *)("Copying user failed: User failed to duplicate.")));
-                    v5 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_408)))));
+                    v4 = (struct s_145614340_0 *)sub_145614340(local_158, 1, local_3b8);
+                    sub_141b332b0((void *)v4 + 56, "Copying user failed: User failed to duplicate.");
+                    v5 = *(ptr_u *)sub_1455eafc0(local_408);
                     if (v5 != NULL) {
                         sub_145614610(v5, v4);
                     }
-                    v6 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_408[8]));
+                    v6 = *(ptr_u *)&local_408[8];
                     if (v6 != NULL) {
-                        v7 = v6->f0x8_32;
-                        v6->f0x8_32 = v7 - 1;
+                        v7 = atomic_add32((uint64_t)&v6->f0x8_32, 0xffffffff);
                         if (v7 == 1) {
                             VCALL(v6, 0)(v6);
-                            v8 = v6->f0xc_32;
-                            v6->f0xc_32 = v8 - 1;
+                            v8 = atomic_add32((uint64_t)&v6->f0xc_32, 0xffffffff);
                             if (v8 == 1) {
                                 VCALL(v6, 1)(v6);
                             }
                         }
                     }
-                    sub_1455eaf20(((struct s_1455eaf20_0 *)(local_158)));
+                    sub_1455eaf20(local_158);
                     local_498 = 0;
                     *(uint64_u *)&local_480[8] = 0;
-                    v9 = (struct s_1456150a0_45 *)sub_1456136d0(72, 0);
+                    v9 = (struct s_1456150a0_45 *)sub_1456136d0(72);
                     if (v9 == NULL) {
-                        class_146623640__ctor_4((struct class_146623640 *)local_470);
+                        ((struct class_146623640 *)((struct class_146623640 *)local_470))->ctor_4();
                         _CxxThrowException(local_470, &g_1467e1988);
                     }
                     v9->f0x0_64 = (uint64_t)v9;
@@ -136,48 +127,46 @@ void *xbox__services__User__WrapHandle(void *a1, uint64_t a2)
                     v9->f0x18_16 = 257;
                     *(ptr_u *)local_480 = v9;
                     *(uint32_u *)a1 = v3;
-                    sub_145614dd0(((struct s_145614dd0_0 *)(((char *)(a1)) + 8)), ((struct s_145614dd0_0 *)(&local_498)));
+                    sub_145614dd0(a1 + 8, &local_498);
                     if (local_498 != 0) {
                         sub_1455dcbb0();
                     }
-                    sub_1456172b0(local_480, local_480, ((struct s_1455f6a80_32 *)(*(uint64_u *)(*(uint64_u *)local_480 + 8))));
-                    sub_145613720();
+                    sub_1456172b0(local_480, local_480, *(uint64_u *)(*(uint64_u *)local_480 + 8));
+                    sub_145613720(*(uint64_u *)local_480, 0);
                 }
                 if (local_458 != 0) {
                     sub_1455dcbb0();
                 }
-                sub_1456172b0(local_440, local_440, ((struct s_1455f6a80_32 *)(*(uint64_u *)(*(uint64_u *)local_440 + 8))));
+                sub_1456172b0(local_440, local_440, *(uint64_u *)(*(uint64_u *)local_440 + 8));
                 sub_145613720();
                 return a1;
             }
             *(uint64_u *)local_3d8 = 0;
             *(uint64_u *)&local_3d8[24] = 15;
             *(uint64_u *)&local_3d8[16] = 0;
-            v10 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_278)), 1, ((struct s_140a9ef80_0 *)(local_3d8)));
-            sub_141b332b0(((char *)((void *)v10)) + 56, ((void *)("Copying user failed: User failed to duplicate.")));
-            v11 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_418)))));
+            v10 = (struct s_145614340_0 *)sub_145614340(local_278, 1, local_3d8);
+            sub_141b332b0((void *)v10 + 56, "Copying user failed: User failed to duplicate.");
+            v11 = *(ptr_u *)sub_1455eafc0(local_418);
             if (v11 != NULL) {
                 sub_145614610(v11, v10);
             }
-            v12 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_418[8]));
+            v12 = *(ptr_u *)&local_418[8];
             if (v12 != NULL) {
-                v13 = v12->f0x8_32;
-                v12->f0x8_32 = v13 - 1;
+                v13 = atomic_add32((uint64_t)&v12->f0x8_32, 0xffffffff);
                 if (v13 == 1) {
                     VCALL(v12, 0)(v12);
-                    v14 = v12->f0xc_32;
-                    v12->f0xc_32 = v14 - 1;
+                    v14 = atomic_add32((uint64_t)&v12->f0xc_32, 0xffffffff);
                     if (v14 == 1) {
                         VCALL(v12, 1)(v12);
                     }
                 }
             }
-            sub_1455eaf20(((struct s_1455eaf20_0 *)(local_278)));
+            sub_1455eaf20(local_278);
             local_498 = 0;
             *(uint64_u *)&local_480[8] = 0;
-            v15 = (struct s_1456150a0_41 *)sub_1456136d0(72, 0);
+            v15 = (struct s_1456150a0_41 *)sub_1456136d0(72);
             if (v15 == NULL) {
-                class_146623640__ctor_4((struct class_146623640 *)local_470);
+                ((struct class_146623640 *)((struct class_146623640 *)local_470))->ctor_4();
                 _CxxThrowException(local_470, &g_1467e1988);
             }
             v15->f0x0_64 = (uint64_t)v15;
@@ -189,9 +178,9 @@ void *xbox__services__User__WrapHandle(void *a1, uint64_t a2)
         } else {
             local_498 = 0;
             *(uint64_u *)&local_480[8] = 0;
-            v16 = (struct s_1456150a0_38 *)sub_1456136d0((uint32_t)(a2 + 72), 0);
+            v16 = (struct s_1456150a0_38 *)sub_1456136d0((uint32_t)(a2 + 72));
             if (v16 == NULL) {
-                class_146623640__ctor_4((struct class_146623640 *)local_470);
+                ((struct class_146623640 *)((struct class_146623640 *)local_470))->ctor_4();
                 _CxxThrowException(local_470, &g_1467e1988);
             }
             v16->f0x0_64 = (uint64_t)v16;
@@ -205,23 +194,21 @@ void *xbox__services__User__WrapHandle(void *a1, uint64_t a2)
         *(uint64_u *)local_3f8 = 0;
         *(uint64_u *)&local_3f8[24] = 15;
         *(uint64_u *)&local_3f8[16] = 0;
-        v17 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_398)), 1, ((struct s_140a9ef80_0 *)(local_3f8)));
-        v18 = ((char *)((void *)v17)) + 56;
-        sub_141b332b0(v18, ((void *)("FAULT INJECTION: User::WrapHandle ID:")));
+        v17 = (struct s_145614340_0 *)sub_145614340(local_398, 1, local_3f8);
+        v18 = (void *)v17 + 56;
+        sub_141b332b0(v18, "FAULT INJECTION: User::WrapHandle ID:");
         v19 = sub_1456471b0();
         std__basic_ostream_char_struct_std_char_traits_char__operator_shl_uint64_t(v18, v19);
-        v20 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_428)))));
+        v20 = *(ptr_u *)sub_1455eafc0(local_428);
         if (v20 != NULL) {
             sub_145614610(v20, v17);
         }
-        v21 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_428[8]));
+        v21 = *(ptr_u *)&local_428[8];
         if (v21 != NULL) {
-            v22 = v21->f0x8_32;
-            v21->f0x8_32 = v22 - 1;
+            v22 = atomic_add32((uint64_t)&v21->f0x8_32, 0xffffffff);
             if (v22 == 1) {
                 VCALL(v21, 0)(v21);
-                v23 = v21->f0xc_32;
-                v21->f0xc_32 = v23 - 1;
+                v23 = atomic_add32((uint64_t)&v21->f0xc_32, 0xffffffff);
                 if (v23 == 1) {
                     VCALL(v21, 1)(v21);
                 }
@@ -229,51 +216,52 @@ void *xbox__services__User__WrapHandle(void *a1, uint64_t a2)
         }
         *(ptr_u *)(local_3b8 + *(int32_u *)(*(uint64_u *)&local_398[40] + 4) + 72) = (void *)&vtable_std__basic_stringstream_Tb77902bc;
         v24 = *(uint32_u *)(*(uint64_u *)&local_398[40] + 4);
-        *(uint32_u *)(local_3b8 + v24 + 68) = v24 - 152;
-        std__basic_stringbuf_Tb77902bc__dtor((struct std__basic_stringbuf_Tb77902bc *)local_358);
+        v25 = v24 - 152;
+        *(uint32_u *)(local_3b8 + v24 + 68) = v25;
+        ((struct std__basic_stringbuf_Tb77902bc *)((struct std__basic_stringbuf_Tb77902bc *)local_358))->dtor((uint64_t)(v25));
         std__basic_iostream_char_struct_std_char_traits_char__dtor(local_350);
         std__basic_ios_char_struct_std_char_traits_char__dtor(local_2d8);
         if (*(uint64_u *)&local_398[32] >= 16) {
-            sub_145613720();
+            sub_145613720(*(uint64_u *)&local_398[8], 0);
         }
         local_498 = 0;
         *(uint64_u *)&local_480[8] = 0;
-        v25 = (struct s_1456150a0_36 *)sub_1456136d0(72, 0);
-        if (v25 == NULL) {
-            class_146623640__ctor_4((struct class_146623640 *)local_470);
+        v26 = (struct s_1456150a0_36 *)sub_1456136d0(72);
+        if (v26 == NULL) {
+            ((struct class_146623640 *)((struct class_146623640 *)local_470))->ctor_4();
             _CxxThrowException(local_470, &g_1467e1988);
         }
-        v25->f0x0_64 = (uint64_t)v25;
-        v25->f0x8_64 = (uint64_t)v25;
-        v25->f0x10_64 = (uint64_t)v25;
-        v25->f0x18_16 = 257;
-        *(ptr_u *)local_480 = v25;
+        v26->f0x0_64 = (uint64_t)v26;
+        v26->f0x8_64 = (uint64_t)v26;
+        v26->f0x10_64 = (uint64_t)v26;
+        v26->f0x18_16 = 257;
+        *(ptr_u *)local_480 = v26;
         *(uint32_u *)a1 = 0x80004005;
     }
-    sub_145614dd0(((struct s_145614dd0_0 *)(((char *)(a1)) + 8)), ((struct s_145614dd0_0 *)(&local_498)));
+    sub_145614dd0(a1 + 8, &local_498);
     if (local_498 != 0) {
         sub_1455dcbb0();
     }
-    sub_1456172b0(local_480, local_480, ((struct s_1455f6a80_32 *)(*(uint64_u *)(*(uint64_u *)local_480 + 8))));
+    sub_1456172b0(local_480, local_480, *(uint64_u *)(*(uint64_u *)local_480 + 8));
     sub_145613720();
     return a1;
 }
 
-void *xbox__services__User__Copy(void *a1, void *a2)
+void xbox__services__User__Copy(void *a1, void *a2)
 {
     int32_t v1, v16;
     struct s_145615600_40 *v2;
     struct s_145614340_0 *v3;
     struct s_145614610_0 *v4;
     struct s_145615600_38 *v5;
-    uint32_t v6, v7, v14, v15;
+    uint32_t v6, v7, v14, v15, v17;
     struct s_145615600_39 *v8;
     struct s_145614340_0 *v9;
     void *v10;
     uint64_t v11;
     struct s_145614610_0 *v12;
     struct s_145615600_33 *v13;
-    struct s_145615600_36 *v17;
+    struct s_145615600_36 *v18;
     uint64_t local_328;
     uint8_t local_310[24];
     uint8_t local_2f8[24];
@@ -288,14 +276,14 @@ void *xbox__services__User__Copy(void *a1, void *a2)
     uint8_t local_1b8[96];
     uint8_t local_158[288];
 
-    if ((uint8_t)sub_145647190() == 0) {
-        v1 = (uint32_t)sub_1455dcb38();
+    if ((uint8_t)sub_145647190(1)   == 0) {
+        v1 = (uint32_t)sub_1455dcb38(*(uint64_u *)a1);
         if (v1 > -1) {
             local_328 = *(uint64_u *)&local_310[16];
             *(uint64_u *)&local_310[8] = 0;
-            v2 = (struct s_145615600_40 *)sub_1456136d0(72, 0);
+            v2 = (struct s_145615600_40 *)sub_1456136d0(72);
             if (v2 == NULL) {
-                class_146623640__ctor_4((struct class_146623640 *)local_2f8);
+                ((struct class_146623640 *)((struct class_146623640 *)local_2f8))->ctor_4();
                 _CxxThrowException(local_2f8, &g_1467e1988);
             }
             v2->f0x0_64 = (uint64_t)v2;
@@ -308,31 +296,29 @@ void *xbox__services__User__Copy(void *a1, void *a2)
             *(uint64_u *)local_2a0 = 0;
             *(uint64_u *)&local_2a0[24] = 15;
             *(uint64_u *)&local_2a0[16] = 0;
-            v3 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_158)), 1, ((struct s_140a9ef80_0 *)(local_2a0)));
-            sub_141b332b0(((char *)((void *)v3)) + 56, ((void *)("Copying user failed: User failed to duplicate.")));
-            v4 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_2d0)))));
+            v3 = (struct s_145614340_0 *)sub_145614340(local_158, 1, local_2a0);
+            sub_141b332b0((void *)v3 + 56, "Copying user failed: User failed to duplicate.");
+            v4 = *(ptr_u *)sub_1455eafc0(local_2d0);
             if (v4 != NULL) {
                 sub_145614610(v4, v3);
             }
-            v5 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_2d0[8]));
+            v5 = *(ptr_u *)&local_2d0[8];
             if (v5 != NULL) {
-                v6 = v5->f0x8_32;
-                v5->f0x8_32 = v6 - 1;
+                v6 = atomic_add32((uint64_t)&v5->f0x8_32, 0xffffffff);
                 if (v6 == 1) {
                     VCALL(v5, 0)(v5);
-                    v7 = v5->f0xc_32;
-                    v5->f0xc_32 = v7 - 1;
+                    v7 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
                     if (v7 == 1) {
                         VCALL(v5, 1)(v5);
                     }
                 }
             }
-            sub_1455eaf20(((struct s_1455eaf20_0 *)(local_158)));
+            sub_1455eaf20(local_158);
             local_328 = 0;
             *(uint64_u *)&local_310[8] = 0;
-            v8 = (struct s_145615600_39 *)sub_1456136d0(72, 0);
+            v8 = (struct s_145615600_39 *)sub_1456136d0(72);
             if (v8 == NULL) {
-                class_146623640__ctor_4((struct class_146623640 *)local_2f8);
+                ((struct class_146623640 *)((struct class_146623640 *)local_2f8))->ctor_4();
                 _CxxThrowException(local_2f8, &g_1467e1988);
             }
             v8->f0x0_64 = (uint64_t)v8;
@@ -346,23 +332,21 @@ void *xbox__services__User__Copy(void *a1, void *a2)
         *(uint64_u *)local_2c0 = 0;
         *(uint64_u *)&local_2c0[24] = 15;
         *(uint64_u *)&local_2c0[16] = 0;
-        v9 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_278)), 1, ((struct s_140a9ef80_0 *)(local_2c0)));
-        v10 = ((char *)((void *)v9)) + 56;
-        sub_141b332b0(v10, ((void *)("FAULT INJECTION: User::Copy ID:")));
+        v9 = (struct s_145614340_0 *)sub_145614340(local_278, 1, local_2c0);
+        v10 = (void *)v9 + 56;
+        sub_141b332b0(v10, "FAULT INJECTION: User::Copy ID:");
         v11 = sub_1456471b0();
         std__basic_ostream_char_struct_std_char_traits_char__operator_shl_uint64_t(v10, v11);
-        v12 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_2e0)))));
+        v12 = *(ptr_u *)sub_1455eafc0(local_2e0);
         if (v12 != NULL) {
             sub_145614610(v12, v9);
         }
-        v13 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_2e0[8]));
+        v13 = *(ptr_u *)&local_2e0[8];
         if (v13 != NULL) {
-            v14 = v13->f0x8_32;
-            v13->f0x8_32 = v14 - 1;
+            v14 = atomic_add32((uint64_t)&v13->f0x8_32, 0xffffffff);
             if (v14 == 1) {
                 VCALL(v13, 0)(v13);
-                v15 = v13->f0xc_32;
-                v13->f0xc_32 = v15 - 1;
+                v15 = atomic_add32((uint64_t)&v13->f0xc_32, 0xffffffff);
                 if (v15 == 1) {
                     VCALL(v13, 1)(v13);
                 }
@@ -370,34 +354,35 @@ void *xbox__services__User__Copy(void *a1, void *a2)
         }
         *(ptr_u *)(local_248 + *(int32_u *)(*(uint64_u *)&local_278[40] + 4) - 8) = (void *)&vtable_std__basic_stringstream_Tb77902bc;
         v16 = *(uint32_u *)(*(uint64_u *)&local_278[40] + 4);
-        *(uint32_u *)(local_248 + v16 - 12) = v16 - 152;
-        std__basic_stringbuf_Tb77902bc__dtor((struct std__basic_stringbuf_Tb77902bc *)local_238);
+        v17 = v16 - 152;
+        *(uint32_u *)(local_248 + v16 - 12) = v17;
+        ((struct std__basic_stringbuf_Tb77902bc *)((struct std__basic_stringbuf_Tb77902bc *)local_238))->dtor((uint64_t)(v17));
         std__basic_iostream_char_struct_std_char_traits_char__dtor(local_230);
         std__basic_ios_char_struct_std_char_traits_char__dtor(local_1b8);
         if (*(uint64_u *)&local_278[32] >= 16) {
-            sub_145613720();
+            sub_145613720(*(uint64_u *)&local_278[8], 0);
         }
         local_328 = 0;
         *(uint64_u *)&local_310[8] = 0;
-        v17 = (struct s_145615600_36 *)sub_1456136d0(72, 0);
-        if (v17 == NULL) {
-            class_146623640__ctor_4((struct class_146623640 *)local_2f8);
+        v18 = (struct s_145615600_36 *)sub_1456136d0(72);
+        if (v18 == NULL) {
+            ((struct class_146623640 *)((struct class_146623640 *)local_2f8))->ctor_4();
             _CxxThrowException(local_2f8, &g_1467e1988);
         }
-        v17->f0x0_64 = (uint64_t)v17;
-        v17->f0x8_64 = (uint64_t)v17;
-        v17->f0x10_64 = (uint64_t)v17;
-        v17->f0x18_16 = 257;
-        *(ptr_u *)local_310 = v17;
+        v18->f0x0_64 = (uint64_t)v18;
+        v18->f0x8_64 = (uint64_t)v18;
+        v18->f0x10_64 = (uint64_t)v18;
+        v18->f0x18_16 = 257;
+        *(ptr_u *)local_310 = v18;
         *(uint32_u *)a2 = 0x80004005;
     }
-    sub_145614dd0(((struct s_145614dd0_0 *)(((char *)(a2)) + 8)), ((struct s_145614dd0_0 *)(&local_328)));
+    sub_145614dd0(a2 + 8, &local_328);
     if (local_328 != 0) {
         sub_1455dcbb0();
     }
-    sub_1456172b0(local_310, local_310, ((struct s_1455f6a80_32 *)(*(uint64_u *)(*(uint64_u *)local_310 + 8))));
-    sub_145613720();
-    return a2;
+    sub_1456172b0(local_310, local_310, *(uint64_u *)(*(uint64_u *)local_310 + 8));
+    sub_145613720(*(uint64_u *)local_310, 0);
+    return;
 }
 
 uint64_t sub_145615980(struct s_145615980_0 *a1)
@@ -410,7 +395,7 @@ uint64_t xbox__services__User__GetTokenAndSignature(struct s_145615990_0 *a1, st
     uint64_t v1, v2, v6, v7, v9, v19, v22, v29, v32;
     void *v3, *v10, *v11, *v20, *v25, *v31;
     uint8_t v4;
-    uint32_t v5, v27, v28, v35, v36;
+    uint32_t v5, v27, v28, v35, v36, v38;
     struct s_145615990_36 *v8, *v12, *v13, *v14, *v15;
     struct s_145615990_37 *v16;
     struct s_145615990_38 *v17;
@@ -438,13 +423,13 @@ uint64_t xbox__services__User__GetTokenAndSignature(struct s_145615990_0 *a1, st
     v2 = a6;
     *(uint64_u *)&local_248[56] = v2;
     *(uint64_u *)&local_248[40] = a8;
-    if ((uint8_t)sub_145647190() == 0) {
-        sub_1455f6830(((struct s_1455dcc30_32 *)(local_1b0)));
+    if ((uint8_t)sub_145647190(1)   == 0) {
+        sub_1455f6830(local_1b0);
         v3 = *(ptr_u *)local_1b0;
         if (v3 == NULL) {
             v4 = 0;
         } else {
-            v4 = sub_1455f6a20(((struct xbox__services__GlobalState *)(v3)), a1->f0x8_64) != 0;
+            v4 = sub_1455f6a20(v3, a1->f0x8_64) != 0;
         }
         if (a2->f0x18_64 >= 16) {
             a2 = (struct s_145615990_1 *)a2->f0x0_64;
@@ -473,25 +458,25 @@ uint64_t xbox__services__User__GetTokenAndSignature(struct s_145615990_0 *a1, st
             v7 = 0;
         } else {
             if (v5 != 0) {
-                sub_145616c10(((struct s_140594db0_1 *)(local_248)), v5);
+                sub_145616c10(local_248, v5);
             }
-            v8 = ((struct s_145615990_36 *)(*(ptr_u *)a4->f0x0_64));
+            v8 = *(ptr_u *)a4->f0x0_64;
             v9 = *(uint64_u *)&local_248[8];
             while (v8->f0x19_8 == 0) {
                 if (v8->f0x38_64 < 16) {
-                    v10 = ((char *)((void *)v8)) + 32;
+                    v10 = (void *)v8 + 32;
                 } else {
                     v10 = (void *)v8->f0x20_64;
                 }
                 *(ptr_u *)local_1f8 = v10;
                 if (v8->f0x58_64 < 16) {
-                    v11 = ((char *)((void *)v8)) + 64;
+                    v11 = (void *)v8 + 64;
                 } else {
                     v11 = (void *)v8->f0x40_64;
                 }
                 *(ptr_u *)&local_1f8[8] = v11;
                 if (v9 == *(uint64_u *)&local_248[16]) {
-                    sub_145617170(((struct s_140594db0_1 *)(local_248)), ((void *)(v9)), local_1f8);
+                    sub_145617170(local_248, v9, local_1f8);
                     v9 = *(uint64_u *)&local_248[8];
                 } else {
                     *(uint128_u *)v9 = *(uint128_u *)local_1f8;
@@ -535,11 +520,11 @@ uint64_t xbox__services__User__GetTokenAndSignature(struct s_145615990_0 *a1, st
         v16 = (struct s_145615990_37 *)sub_1456136d0(56, 0);
         *(uint128_u *)v16 = 0;
         *(uint128_u *)&v16->f0x10_64 = 0;
-        *(uint128_u *)(((char *)((void *)v16)) + 32) = 0;
+        *(uint128_u *)((void *)v16 + 32) = 0;
         v16->f0x30_64 = 0;
-        v17 = ((struct s_140007210_32 *)(*(ptr_u *)&local_248[40]));
+        v17 = *(ptr_u *)&local_248[40];
         v16->f0x0_64 = sub_145613c70(v17);
-        v18 = (struct s_145615990_39 *)sub_1456136d0(16, 0);
+        v18 = (struct s_145615990_39 *)sub_1456136d0();
         sub_1456138f0(v18, v17);
         v18->f0x8_64 = 0;
         if ((void *)&v18->f0x8_64 != &v17->f0x8_64) {
@@ -548,7 +533,7 @@ uint64_t xbox__services__User__GetTokenAndSignature(struct s_145615990_0 *a1, st
             v20 = (void *)v18->f0x8_64;
             v18->f0x8_64 = v19;
             if (v20 != NULL) {
-                VCALL(v20, 0)(v20, 0, ((char *)((void *)v17)) + 8);
+                VCALL(v20, 0)(v20, 0, (void *)v17 + 8);
                 sub_145613720();
             }
         }
@@ -560,7 +545,7 @@ uint64_t xbox__services__User__GetTokenAndSignature(struct s_145615990_0 *a1, st
         } else {
             v22 = (uint32_t)v21 | 2;
         }
-        v23 = (uint32_t)sub_1455de6fc(*(uint64_u *)*(uint64_u *)local_208, v22, a2, *(uint64_u *)&local_248[32], *(uint32_u *)&local_248[24], v7, *(uint64_u *)&local_248[56], *(uint64_u *)&local_248[48], ((uint64_t)(v16)));
+        v23 = (uint32_t)sub_1455de6fc(*(uint64_u *)*(uint64_u *)local_208, v22, a2, *(uint64_u *)&local_248[32], *(uint32_u *)&local_248[24], v7, *(uint64_u *)&local_248[56], *(uint64_u *)&local_248[48], v16);
         if (v23 <= -1) {
             v24 = (struct s_145615990_39 *)v16->f0x8_64;
             if (v24 != NULL) {
@@ -579,14 +564,12 @@ uint64_t xbox__services__User__GetTokenAndSignature(struct s_145615990_0 *a1, st
             *(uint128_u *)local_248 = 0;
             *(uint64_u *)&local_248[16] = 0;
         }
-        v26 = ((struct std__Ref_count_resource_alloc_Tb9733200 *)(*(ptr_u *)&local_1b0[8]));
+        v26 = *(ptr_u *)&local_1b0[8];
         if (v26 != NULL) {
-            v27 = v26->f0x8_32;
-            v26->f0x8_32 = v27 - 1;
+            v27 = atomic_add32((uint64_t)&v26->f0x8_32, 0xffffffff);
             if (v27 == 1) {
                 v26->vt->vf0(v26);
-                v28 = v26->f0xc_32;
-                v26->f0xc_32 = v28 - 1;
+                v28 = atomic_add32((uint64_t)&v26->f0xc_32, 0xffffffff);
                 if (v28 == 1) {
                     v26->vt->vf1(v26);
                 }
@@ -597,23 +580,21 @@ uint64_t xbox__services__User__GetTokenAndSignature(struct s_145615990_0 *a1, st
         local_1a0 = 0;
         *(uint64_u *)&local_198[16] = 15;
         *(uint64_u *)&local_198[8] = 0;
-        v30 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_178)), 1, ((struct s_140a9ef80_0 *)(&local_1a0)));
-        v31 = ((char *)((void *)v30)) + 56;
-        sub_141b332b0(v31, ((void *)("FAULT INJECTION: User::GetTokenAndSignature ID:")));
+        v30 = (struct s_145614340_0 *)sub_145614340(local_178, 1, &local_1a0);
+        v31 = (void *)v30 + 56;
+        sub_141b332b0(v31, "FAULT INJECTION: User::GetTokenAndSignature ID:");
         v32 = sub_1456471b0();
         std__basic_ostream_char_struct_std_char_traits_char__operator_shl_uint64_t(v31, v32);
-        v33 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_208)))));
+        v33 = *(ptr_u *)sub_1455eafc0(local_208);
         if (v33 != NULL) {
             sub_145614610(v33, v30);
         }
-        v34 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_208[8]));
+        v34 = *(ptr_u *)&local_208[8];
         if (v34 != NULL) {
-            v35 = v34->f0x8_32;
-            v34->f0x8_32 = v35 - 1;
+            v35 = atomic_add32((uint64_t)&v34->f0x8_32, 0xffffffff);
             if (v35 == 1) {
                 VCALL(v34, 0)(v34);
-                v36 = v34->f0xc_32;
-                v34->f0xc_32 = v36 - 1;
+                v36 = atomic_add32((uint64_t)&v34->f0xc_32, 0xffffffff);
                 if (v36 == 1) {
                     VCALL(v34, 1)(v34);
                 }
@@ -621,12 +602,13 @@ uint64_t xbox__services__User__GetTokenAndSignature(struct s_145615990_0 *a1, st
         }
         *(ptr_u *)(local_198 + *(int32_u *)(*(uint64_u *)&local_178[40] + 4) + 72) = (void *)&vtable_std__basic_stringstream_Tb77902bc;
         v37 = *(uint32_u *)(*(uint64_u *)&local_178[40] + 4);
-        *(uint32_u *)(local_198 + v37 + 68) = v37 - 152;
-        std__basic_stringbuf_Tb77902bc__dtor((struct std__basic_stringbuf_Tb77902bc *)local_138);
+        v38 = v37 - 152;
+        *(uint32_u *)(local_198 + v37 + 68) = v38;
+        ((struct std__basic_stringbuf_Tb77902bc *)((struct std__basic_stringbuf_Tb77902bc *)local_138))->dtor((uint64_t)(v38));
         std__basic_iostream_char_struct_std_char_traits_char__dtor(local_130);
         std__basic_ios_char_struct_std_char_traits_char__dtor(local_b8);
         if (*(uint64_u *)&local_178[32] >= 16) {
-            sub_145613720();
+            sub_145613720(*(uint64_u *)&local_178[8], 0);
         }
         v29 = 0x80004005;
     }
@@ -640,21 +622,19 @@ void sub_145615e70(uint64_t a1)
     uint32_t v3, v4;
     uint8_t local_18[16];
 
-    sub_1455f6830(((struct s_1455dcc30_32 *)(local_18)));
-    v1 = ((struct xbox__services__GlobalState *)(*(ptr_u *)local_18));
+    sub_1455f6830(local_18);
+    v1 = *(ptr_u *)local_18;
     if (v1 != NULL) {
         sub_1455f6a80(v1, a1);
     }
-    v2 = ((struct std__Ref_count_resource_alloc_Tb9733200 *)(*(ptr_u *)&local_18[8]));
+    v2 = *(ptr_u *)&local_18[8];
     if (v2 == NULL) {
         return;
     }
-    v3 = v2->f0x8_32;
-    v2->f0x8_32 = v3 - 1;
+    v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
     if (v3 == 1) {
         v2->vt->vf0(v2);
-        v4 = v2->f0xc_32;
-        v2->f0xc_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v2->f0xc_32, 0xffffffff);
         if (v4 == 1) {
             v2->vt->vf1(v2);
         }
@@ -670,21 +650,19 @@ void sub_145615ef0(uint64_t a1)
     uint8_t local_18[16];
 
     sub_1455de904();
-    sub_1455f6830(((struct s_1455dcc30_32 *)(local_18)));
-    v1 = ((struct xbox__services__GlobalState *)(*(ptr_u *)local_18));
+    sub_1455f6830(local_18);
+    v1 = *(ptr_u *)local_18;
     if (v1 != NULL) {
         sub_1455f68b0(v1, a1);
     }
-    v2 = ((struct std__Ref_count_resource_alloc_Tb9733200 *)(*(ptr_u *)&local_18[8]));
+    v2 = *(ptr_u *)&local_18[8];
     if (v2 == NULL) {
         return;
     }
-    v3 = v2->f0x8_32;
-    v2->f0x8_32 = v3 - 1;
+    v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
     if (v3 == 1) {
         v2->vt->vf0(v2);
-        v4 = v2->f0xc_32;
-        v2->f0xc_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v2->f0xc_32, 0xffffffff);
         if (v4 == 1) {
             v2->vt->vf1(v2);
         }
@@ -699,7 +677,7 @@ int32_t xbox__services__User__InitializeUser(void *a1)
     void *v4, *v9, *v12, *v14, *v17, *v19, *v22, *v24, *v26, *v33, *v39, *v45, *v52;
     struct s_145614610_0 *v5;
     struct s_145615f70_37 *v6;
-    uint32_t v7, v8, v29, v30, v36, v37, v42, v43, v48, v49, v50, v55, v56;
+    uint32_t v7, v8, v29, v30, v36, v37, v42, v43, v48, v49, v50, v55, v56, v58;
     struct s_145615f70_40 *v10;
     uint64_t v11, v13, v16, v18, v21, v23, v31;
     struct s_145615f70_43 *v15;
@@ -751,167 +729,163 @@ int32_t xbox__services__User__InitializeUser(void *a1)
     uint8_t local_268[288];
     uint8_t local_148[288];
 
-    v1 = (uint32_t)sub_1455dd04c();
+    v1 = (uint32_t)sub_1455dd04c(*(uint64_u *)a1, a1 + 8);
     if (v1 > -1) {
-        v2 = (uint32_t)sub_1455dd0c4();
+        v2 = (uint32_t)sub_1455dd0c4(*(uint64_u *)a1, a1 + 16);
         if (v2 <= -1) {
             *(uint64_u *)local_8c8 = 0;
             *(uint64_u *)&local_8c8[24] = 15;
             *(uint64_u *)&local_8c8[16] = 0;
-            v3 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_5c8)), 1, ((struct s_140a9ef80_0 *)(local_8c8)));
-            v4 = ((char *)((void *)v3)) + 56;
-            sub_141b332b0(v4, ((void *)("Failed to get User LocalID with HRESULT: ")));
+            v3 = (struct s_145614340_0 *)sub_145614340(local_5c8, 1, local_8c8);
+            v4 = (void *)v3 + 56;
+            sub_141b332b0(v4, "Failed to get User LocalID with HRESULT: ");
             std__basic_ostream_char_struct_std_char_traits_char__operator_shl_long(v4, (uint32_t)v2);
-            v5 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_938)))));
+            v5 = *(ptr_u *)sub_1455eafc0(local_938);
             if (v5 != NULL) {
                 sub_145614610(v5, v3);
             }
-            v6 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_938[8]));
+            v6 = *(ptr_u *)&local_938[8];
             if (v6 != NULL) {
-                v7 = v6->f0x8_32;
-                v6->f0x8_32 = v7 - 1;
+                v7 = atomic_add32((uint64_t)&v6->f0x8_32, 0xffffffff);
                 if (v7 == 1) {
                     VCALL(v6, 0)(v6);
-                    v8 = v6->f0xc_32;
-                    v6->f0xc_32 = v8 - 1;
+                    v8 = atomic_add32((uint64_t)&v6->f0xc_32, 0xffffffff);
                     if (v8 == 1) {
                         VCALL(v6, 1)(v6);
                     }
                 }
             }
-            sub_1455eaf20(((struct s_1455eaf20_0 *)(local_5c8)));
+            sub_1455eaf20(local_5c8);
             return v2;
         }
-        xbox__services__User__GetGamertagComponent(a1, ((struct s_145615f70_40 *)(&local_828)), 0);
+        xbox__services__User__GetGamertagComponent(a1, &local_828, 0);
         if ((int32_t)local_828 > -1) {
             local_954 = 0;
-            v9 = ((char *)(a1)) + 24;
-            sub_1455f5c20(((struct s_140a9ef80_0 *)(sub_145616ae0(((struct s_1455f7700_0 *)(v9)), &local_954))), ((struct s_1455e5ea0_0 *)(local_820)));
-            v10 = (struct s_145615f70_40 *)xbox__services__User__GetGamertagComponent(a1, ((struct s_145615f70_40 *)(local_7d8)), 1);
+            v9 = a1 + 24;
+            sub_1455f5c20(sub_145616ae0(v9, &local_954), local_820);
+            v10 = (struct s_145615f70_40 *)xbox__services__User__GetGamertagComponent(a1, local_7d8, 1);
             local_828 = v10->f0x0_32;
             if ((void *)local_820 != &v10->f0x8_64) {
                 v11 = v10->f0x18_64;
                 if (v10->f0x20_64 < 16) {
-                    v12 = ((char *)((void *)v10)) + 8;
+                    v12 = (void *)v10 + 8;
                 } else {
                     v12 = (void *)v10->f0x8_64;
                 }
-                sub_1455ea610(((struct s_1455ea590_0 *)(local_820)), v12, v11);
+                sub_1455ea610(local_820, v12, v11);
             }
             if ((void *)local_800 != &v10->f0x28_64) {
                 v13 = v10->f0x38_64;
                 if (v10->f0x40_64 < 16) {
-                    v14 = ((char *)((void *)v10)) + 40;
+                    v14 = (void *)v10 + 40;
                 } else {
                     v14 = (void *)v10->f0x28_64;
                 }
-                sub_1455ea610(((struct s_1455ea590_0 *)(local_800)), v14, v13);
+                sub_1455ea610(local_800, v14, v13);
             }
             if (*(uint64_u *)&local_7d8[64] >= 16) {
-                sub_145613720();
+                sub_145613720(*(uint64_u *)&local_7d8[40], 0);
             }
             *(uint64_u *)&local_7d8[56] = 0;
             *(uint64_u *)&local_7d8[64] = 15;
             *(uint8_t *)&local_7d8[40] = 0;
             if (*(uint64_u *)&local_7d8[32] >= 16) {
-                sub_145613720();
+                sub_145613720(*(uint64_u *)&local_7d8[8], 0);
             }
             if ((int32_t)local_828 > -1) {
                 local_950 = 1;
-                sub_1455f5c20(((struct s_140a9ef80_0 *)(sub_145616ae0(((struct s_1455f7700_0 *)(v9)), &local_950))), ((struct s_1455e5ea0_0 *)(local_820)));
-                v15 = (struct s_145615f70_43 *)xbox__services__User__GetGamertagComponent(a1, ((struct s_145615f70_40 *)(local_788)), 2);
+                sub_1455f5c20(sub_145616ae0(v9, &local_950), local_820);
+                v15 = (struct s_145615f70_43 *)xbox__services__User__GetGamertagComponent(a1, local_788, 2);
                 local_828 = v15->f0x0_32;
                 if ((void *)local_820 != &v15->f0x8_64) {
                     v16 = v15->f0x18_64;
                     if (v15->f0x20_64 < 16) {
-                        v17 = ((char *)((void *)v15)) + 8;
+                        v17 = (void *)v15 + 8;
                     } else {
                         v17 = (void *)v15->f0x8_64;
                     }
-                    sub_1455ea610(((struct s_1455ea590_0 *)(local_820)), v17, v16);
+                    sub_1455ea610(local_820, v17, v16);
                 }
                 if ((void *)local_800 != &v15->f0x28_64) {
                     v18 = v15->f0x38_64;
                     if (v15->f0x40_64 < 16) {
-                        v19 = ((char *)((void *)v15)) + 40;
+                        v19 = (void *)v15 + 40;
                     } else {
                         v19 = (void *)v15->f0x28_64;
                     }
-                    sub_1455ea610(((struct s_1455ea590_0 *)(local_800)), v19, v18);
+                    sub_1455ea610(local_800, v19, v18);
                 }
                 if (*(uint64_u *)&local_788[64] >= 16) {
-                    sub_145613720();
+                    sub_145613720(*(uint64_u *)&local_788[40], 0);
                 }
                 *(uint64_u *)&local_788[56] = 0;
                 *(uint64_u *)&local_788[64] = 15;
                 *(uint8_t *)&local_788[40] = 0;
                 if (*(uint64_u *)&local_788[32] >= 16) {
-                    sub_145613720();
+                    sub_145613720(*(uint64_u *)&local_788[8], 0);
                 }
                 if ((int32_t)local_828 > -1) {
                     local_958 = 2;
-                    sub_1455f5c20(((struct s_140a9ef80_0 *)(sub_145616ae0(((struct s_1455f7700_0 *)(v9)), &local_958))), ((struct s_1455e5ea0_0 *)(local_820)));
-                    v20 = (struct s_145615f70_46 *)xbox__services__User__GetGamertagComponent(a1, ((struct s_145615f70_40 *)(local_738)), 3);
+                    sub_1455f5c20(sub_145616ae0(v9, &local_958), local_820);
+                    v20 = (struct s_145615f70_46 *)xbox__services__User__GetGamertagComponent(a1, local_738, 3);
                     local_828 = v20->f0x0_32;
                     if ((void *)local_820 != &v20->f0x8_64) {
                         v21 = v20->f0x18_64;
                         if (v20->f0x20_64 < 16) {
-                            v22 = ((char *)((void *)v20)) + 8;
+                            v22 = (void *)v20 + 8;
                         } else {
                             v22 = (void *)v20->f0x8_64;
                         }
-                        sub_1455ea610(((struct s_1455ea590_0 *)(local_820)), v22, v21);
+                        sub_1455ea610(local_820, v22, v21);
                     }
                     if ((void *)local_800 != &v20->f0x28_64) {
                         v23 = v20->f0x38_64;
                         if (v20->f0x40_64 < 16) {
-                            v24 = ((char *)((void *)v20)) + 40;
+                            v24 = (void *)v20 + 40;
                         } else {
                             v24 = (void *)v20->f0x28_64;
                         }
-                        sub_1455ea610(((struct s_1455ea590_0 *)(local_800)), v24, v23);
+                        sub_1455ea610(local_800, v24, v23);
                     }
                     if (*(uint64_u *)&local_738[64] >= 16) {
-                        sub_145613720();
+                        sub_145613720(*(uint64_u *)&local_738[40], 0);
                     }
                     *(uint64_u *)&local_738[56] = 0;
                     *(uint64_u *)&local_738[64] = 15;
                     *(uint8_t *)&local_738[40] = 0;
                     if (*(uint64_u *)&local_738[32] >= 16) {
-                        sub_145613720();
+                        sub_145613720(*(uint64_u *)&local_738[8], 0);
                     }
                     if ((int32_t)local_828 > -1) {
                         local_958 = 3;
-                        sub_1455f5c20(((struct s_140a9ef80_0 *)(sub_145616ae0(((struct s_1455f7700_0 *)(v9)), &local_958))), ((struct s_1455e5ea0_0 *)(local_820)));
+                        sub_1455f5c20(sub_145616ae0(v9, &local_958), local_820);
                         if (*(uint64_u *)&local_800[24] >= 16) {
-                            sub_145613720();
+                            sub_145613720(*(uint64_u *)local_800, 0);
                         }
                         if (*(uint64_u *)&local_820[24] >= 16) {
-                            sub_145613720();
+                            sub_145613720(*(uint64_u *)local_820, 0);
                         }
                         return 0;
                     }
                     *(uint64_u *)local_848 = 0;
                     *(uint64_u *)&local_848[24] = 15;
                     *(uint64_u *)&local_848[16] = 0;
-                    v25 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_148)), 1, ((struct s_140a9ef80_0 *)(local_848)));
-                    v26 = ((char *)((void *)v25)) + 56;
-                    sub_141b332b0(v26, ((void *)("Failed to get Gamertag Component")));
+                    v25 = (struct s_145614340_0 *)sub_145614340(local_148, 1, local_848);
+                    v26 = (void *)v25 + 56;
+                    sub_141b332b0(v26, "Failed to get Gamertag Component");
                     std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(v26, 3);
-                    sub_141b332b0(v26, ((void *)(" with HRESULT: ")));
+                    sub_141b332b0(v26, " with HRESULT: ");
                     std__basic_ostream_char_struct_std_char_traits_char__operator_shl_long(v26, (uint32_t)v2);
-                    v27 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_8f8)))));
+                    v27 = *(ptr_u *)sub_1455eafc0(local_8f8);
                     if (v27 != NULL) {
                         sub_145614610(v27, v25);
                     }
-                    v28 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_8f8[8]));
+                    v28 = *(ptr_u *)&local_8f8[8];
                     if (v28 != NULL) {
-                        v29 = v28->f0x8_32;
-                        v28->f0x8_32 = v29 - 1;
+                        v29 = atomic_add32((uint64_t)&v28->f0x8_32, 0xffffffff);
                         if (v29 == 1) {
                             VCALL(v28, 0)(v28);
-                            v30 = v28->f0xc_32;
-                            v28->f0xc_32 = v30 - 1;
+                            v30 = atomic_add32((uint64_t)&v28->f0xc_32, 0xffffffff);
                             if (v30 == 1) {
                                 VCALL(v28, 1)(v28);
                             }
@@ -922,24 +896,22 @@ int32_t xbox__services__User__InitializeUser(void *a1)
                     *(uint64_u *)local_868 = 0;
                     *(uint64_u *)&local_868[24] = 15;
                     *(uint64_u *)&local_868[16] = 0;
-                    v32 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_268)), 1, ((struct s_140a9ef80_0 *)(local_868)));
-                    v33 = ((char *)((void *)v32)) + 56;
-                    sub_141b332b0(v33, ((void *)("Failed to get Gamertag Component")));
+                    v32 = (struct s_145614340_0 *)sub_145614340(local_268, 1, local_868);
+                    v33 = (void *)v32 + 56;
+                    sub_141b332b0(v33, "Failed to get Gamertag Component");
                     std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(v33, 2);
-                    sub_141b332b0(v33, ((void *)(" with HRESULT: ")));
+                    sub_141b332b0(v33, " with HRESULT: ");
                     std__basic_ostream_char_struct_std_char_traits_char__operator_shl_long(v33, (uint32_t)v2);
-                    v34 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_908)))));
+                    v34 = *(ptr_u *)sub_1455eafc0(local_908);
                     if (v34 != NULL) {
                         sub_145614610(v34, v32);
                     }
-                    v35 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_908[8]));
+                    v35 = *(ptr_u *)&local_908[8];
                     if (v35 != NULL) {
-                        v36 = v35->f0x8_32;
-                        v35->f0x8_32 = v36 - 1;
+                        v36 = atomic_add32((uint64_t)&v35->f0x8_32, 0xffffffff);
                         if (v36 == 1) {
                             VCALL(v35, 0)(v35);
-                            v37 = v35->f0xc_32;
-                            v35->f0xc_32 = v37 - 1;
+                            v37 = atomic_add32((uint64_t)&v35->f0xc_32, 0xffffffff);
                             if (v37 == 1) {
                                 VCALL(v35, 1)(v35);
                             }
@@ -951,24 +923,22 @@ int32_t xbox__services__User__InitializeUser(void *a1)
                 local_888 = 0;
                 *(uint64_u *)&local_878[8] = 15;
                 *(uint64_u *)local_878 = 0;
-                v38 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_388)), 1, ((struct s_140a9ef80_0 *)(&local_888)));
-                v39 = ((char *)((void *)v38)) + 56;
-                sub_141b332b0(v39, ((void *)("Failed to get Gamertag Component")));
+                v38 = (struct s_145614340_0 *)sub_145614340(local_388, 1, &local_888);
+                v39 = (void *)v38 + 56;
+                sub_141b332b0(v39, "Failed to get Gamertag Component");
                 std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(v39, 1);
-                sub_141b332b0(v39, ((void *)(" with HRESULT: ")));
+                sub_141b332b0(v39, " with HRESULT: ");
                 std__basic_ostream_char_struct_std_char_traits_char__operator_shl_long(v39, (uint32_t)v2);
-                v40 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_918)))));
+                v40 = *(ptr_u *)sub_1455eafc0(local_918);
                 if (v40 != NULL) {
                     sub_145614610(v40, v38);
                 }
-                v41 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_918[8]));
+                v41 = *(ptr_u *)&local_918[8];
                 if (v41 != NULL) {
-                    v42 = v41->f0x8_32;
-                    v41->f0x8_32 = v42 - 1;
+                    v42 = atomic_add32((uint64_t)&v41->f0x8_32, 0xffffffff);
                     if (v42 == 1) {
                         VCALL(v41, 0)(v41);
-                        v43 = v41->f0xc_32;
-                        v41->f0xc_32 = v43 - 1;
+                        v43 = atomic_add32((uint64_t)&v41->f0xc_32, 0xffffffff);
                         if (v43 == 1) {
                             VCALL(v41, 1)(v41);
                         }
@@ -980,24 +950,22 @@ int32_t xbox__services__User__InitializeUser(void *a1)
             *(uint64_u *)local_8a8 = 0;
             *(uint64_u *)&local_8a8[24] = 15;
             *(uint64_u *)&local_8a8[16] = 0;
-            v44 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_4a8)), 1, ((struct s_140a9ef80_0 *)(local_8a8)));
-            v45 = ((char *)((void *)v44)) + 56;
-            sub_141b332b0(v45, ((void *)("Failed to get Gamertag Component")));
+            v44 = (struct s_145614340_0 *)sub_145614340(local_4a8, 1, local_8a8);
+            v45 = (void *)v44 + 56;
+            sub_141b332b0(v45, "Failed to get Gamertag Component");
             std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(v45, 0);
-            sub_141b332b0(v45, ((void *)(" with HRESULT: ")));
+            sub_141b332b0(v45, " with HRESULT: ");
             std__basic_ostream_char_struct_std_char_traits_char__operator_shl_long(v45, (uint32_t)v2);
-            v46 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_928)))));
+            v46 = *(ptr_u *)sub_1455eafc0(local_928);
             if (v46 != NULL) {
                 sub_145614610(v46, v44);
             }
-            v47 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_928[8]));
+            v47 = *(ptr_u *)&local_928[8];
             if (v47 != NULL) {
-                v48 = v47->f0x8_32;
-                v47->f0x8_32 = v48 - 1;
+                v48 = atomic_add32((uint64_t)&v47->f0x8_32, 0xffffffff);
                 if (v48 == 1) {
                     VCALL(v47, 0)(v47);
-                    v49 = v47->f0xc_32;
-                    v47->f0xc_32 = v49 - 1;
+                    v49 = atomic_add32((uint64_t)&v47->f0xc_32, 0xffffffff);
                     if (v49 == 1) {
                         VCALL(v47, 1)(v47);
                     }
@@ -1005,12 +973,12 @@ int32_t xbox__services__User__InitializeUser(void *a1)
             }
             v31 = (uint64_t)local_4a8;
         }
-        sub_1455eaf20(((struct s_1455eaf20_0 *)(v31)));
+        sub_1455eaf20(v31);
         if (*(uint64_u *)&local_800[24] >= 16) {
-            sub_145613720();
+            sub_145613720(*(uint64_u *)local_800, 0);
         }
         if (*(uint64_u *)&local_820[24] >= 16) {
-            sub_145613720();
+            sub_145613720(*(uint64_u *)local_820, 0);
             return v2;
         }
         v50 = v2;
@@ -1018,22 +986,20 @@ int32_t xbox__services__User__InitializeUser(void *a1)
         *(uint64_u *)local_8e8 = 0;
         *(uint64_u *)&local_8e8[24] = 15;
         *(uint64_u *)&local_8e8[16] = 0;
-        v51 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_6e8)), 1, ((struct s_140a9ef80_0 *)(local_8e8)));
-        v52 = ((char *)((void *)v51)) + 56;
-        sub_141b332b0(v52, ((void *)("Failed to get User ID with HRESULT: ")));
+        v51 = (struct s_145614340_0 *)sub_145614340(local_6e8, 1, local_8e8);
+        v52 = (void *)v51 + 56;
+        sub_141b332b0(v52, "Failed to get User ID with HRESULT: ");
         std__basic_ostream_char_struct_std_char_traits_char__operator_shl_long(v52, (uint32_t)v1);
-        v53 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_948)))));
+        v53 = *(ptr_u *)sub_1455eafc0(local_948);
         if (v53 != NULL) {
             sub_145614610(v53, v51);
         }
-        v54 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_948[8]));
+        v54 = *(ptr_u *)&local_948[8];
         if (v54 != NULL) {
-            v55 = v54->f0x8_32;
-            v54->f0x8_32 = v55 - 1;
+            v55 = atomic_add32((uint64_t)&v54->f0x8_32, 0xffffffff);
             if (v55 == 1) {
                 VCALL(v54, 0)(v54);
-                v56 = v54->f0xc_32;
-                v54->f0xc_32 = v56 - 1;
+                v56 = atomic_add32((uint64_t)&v54->f0xc_32, 0xffffffff);
                 if (v56 == 1) {
                     VCALL(v54, 1)(v54);
                 }
@@ -1041,14 +1007,15 @@ int32_t xbox__services__User__InitializeUser(void *a1)
         }
         *(ptr_u *)(local_878 + *(int32_u *)(*(uint64_u *)&local_6e8[40] + 4) + 440) = (void *)&vtable_std__basic_stringstream_Tb77902bc;
         v57 = *(uint32_u *)(*(uint64_u *)&local_6e8[40] + 4);
-        *(uint32_u *)(local_878 + v57 + 436) = v57 - 152;
-        std__basic_stringbuf_Tb77902bc__dtor((struct std__basic_stringbuf_Tb77902bc *)local_6a8);
+        v58 = v57 - 152;
+        *(uint32_u *)(local_878 + v57 + 436) = v58;
+        ((struct std__basic_stringbuf_Tb77902bc *)((struct std__basic_stringbuf_Tb77902bc *)local_6a8))->dtor((uint64_t)(v58));
         std__basic_iostream_char_struct_std_char_traits_char__dtor(local_6a0);
         std__basic_ios_char_struct_std_char_traits_char__dtor(local_628);
         if (*(uint64_u *)&local_6e8[32] < 16) {
             v50 = v1;
         } else {
-            sub_145613720();
+            sub_145613720(*(uint64_u *)&local_6e8[8], 0);
             v50 = v1;
         }
     }
@@ -1081,9 +1048,9 @@ struct s_145616820_1 *xbox__services__User__GetGamertagComponent(void *a1, struc
         a2->f0x8_64 = 0;
         a2->f0x18_64 = 0;
         a2->f0x20_64 = 15;
-        *(uint128_u *)(((char *)((void *)a2)) + 40) = *(uint128_u *)local_1f0;
-        *(uint64_u *)(((char *)((void *)a2)) + 56) = 0;
-        *(uint64_u *)(((char *)((void *)a2)) + 64) = 15;
+        *(uint128_u *)((void *)a2 + 40) = *(uint128_u *)local_1f0;
+        *(uint64_u *)((void *)a2 + 56) = 0;
+        *(uint64_u *)((void *)a2 + 64) = 15;
     } else {
         if (a3 == 0) {
             v2 = 16;
@@ -1100,9 +1067,9 @@ struct s_145616820_1 *xbox__services__User__GetGamertagComponent(void *a1, struc
             }
             v2 = 101;
         }
-        v3 = (void *)sub_1456136d0(v2, 0);
+        v3 = (void *)sub_1456136d0();
         if (v3 == NULL) {
-            class_146623640__ctor_4((struct class_146623640 *)local_1f0);
+            ((struct class_146623640 *)((struct class_146623640 *)local_1f0))->ctor_4();
             _CxxThrowException(local_1f0, &g_1467e1988);
         }
         memset(v3, 0, v2);
@@ -1114,45 +1081,43 @@ struct s_145616820_1 *xbox__services__User__GetGamertagComponent(void *a1, struc
             *(uint64_u *)local_1c0 = 0;
             *(uint64_u *)&local_1c0[24] = 15;
             *(uint64_u *)&local_1c0[16] = 0;
-            v6 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_178)), 1, ((struct s_140a9ef80_0 *)(local_1c0)));
-            v7 = ((char *)((void *)v6)) + 56;
-            sub_141b332b0(v7, ((void *)("Getting Gamertag failed with HR: ")));
+            v6 = (struct s_145614340_0 *)sub_145614340(local_178, 1, local_1c0);
+            v7 = (void *)v6 + 56;
+            sub_141b332b0(v7, "Getting Gamertag failed with HR: ");
             std__basic_ostream_char_struct_std_char_traits_char__operator_shl_long(v7, (uint32_t)v5);
-            v8 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_1d0)))));
+            v8 = *(ptr_u *)sub_1455eafc0(local_1d0);
             if (v8 != NULL) {
                 sub_145614610(v8, v6);
             }
-            v9 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_1d0[8]));
+            v9 = *(ptr_u *)&local_1d0[8];
             if (v9 != NULL) {
-                v10 = v9->f0x8_32;
-                v9->f0x8_32 = v10 - 1;
+                v10 = atomic_add32((uint64_t)&v9->f0x8_32, 0xffffffff);
                 if (v10 == 1) {
                     VCALL(v9, 0)(v9);
-                    v11 = v9->f0xc_32;
-                    v9->f0xc_32 = v11 - 1;
+                    v11 = atomic_add32((uint64_t)&v9->f0xc_32, 0xffffffff);
                     if (v11 == 1) {
                         VCALL(v9, 1)(v9);
                     }
                 }
             }
-            sub_1455eaf20(((struct s_1455eaf20_0 *)(local_178)));
+            sub_1455eaf20(local_178);
         } else {
-            v12 = (struct s_1455ea610_0 *)sub_145616ae0(((struct s_1455f7700_0 *)(((char *)(a1)) + 24)), &local_1f8);
+            v12 = (struct s_1455ea610_0 *)sub_145616ae0(a1 + 24, &local_1f8);
             v13 = 0xffffffffffffffff;
             do {
                 v13 = v13 + 1;
-            } while (*(uint8_t *)(((char *)(v3)) + v13) != 0);
+            } while (*(uint8_t *)(v3 + v13) != 0);
             sub_1455ea610(v12, v3, v13);
         }
         *(uint64_u *)local_1f0 = 0;
-        v14 = (struct s_145616820_34 *)sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_1a0)), ((struct s_1455eb7d0_1 *)(sub_145616ae0(((struct s_1455f7700_0 *)(((char *)(a1)) + 24)), &local_1f8))));
+        v14 = (struct s_145616820_34 *)sub_1455eb7d0(local_1a0, sub_145616ae0(a1 + 24, &local_1f8));
         a2->f0x0_32 = v5;
-        sub_1455eb7d0(((struct s_1455eb7d0_0 *)(((char *)((void *)a2)) + 8)), ((struct s_1455eb7d0_1 *)(v14)));
-        *(uint128_u *)(((char *)((void *)a2)) + 40) = *(uint128_u *)local_1f0;
-        *(uint64_u *)(((char *)((void *)a2)) + 56) = 0;
-        *(uint64_u *)(((char *)((void *)a2)) + 64) = 15;
+        sub_1455eb7d0((void *)a2 + 8, v14);
+        *(uint128_u *)((void *)a2 + 40) = *(uint128_u *)local_1f0;
+        *(uint64_u *)((void *)a2 + 56) = 0;
+        *(uint64_u *)((void *)a2 + 64) = 15;
         if (v14->f0x18_64 >= 16) {
-            sub_145613720();
+            sub_145613720(v14->f0x0_64, 0);
         }
         v14->f0x10_64 = 0;
         v14->f0x18_64 = 15;
@@ -1190,7 +1155,7 @@ void *sub_145616ae0(struct s_145616ae0_0 *a1, void *a2)
         }
     }
     if (v4->f0x19_8 == 0 && *(int32_u *)a2 >= (int32_t)v4->f0x20_32) {
-        return ((char *)((void *)v4)) + 40;
+        return (void *)v4 + 40;
     }
     if (a1->f0x8_64 == 0x38e38e38e38e38e) {
         sub_1422158b0();
@@ -1198,9 +1163,9 @@ void *sub_145616ae0(struct s_145616ae0_0 *a1, void *a2)
     }
     *(ptr_u *)local_48 = a1;
     *(uint64_u *)&local_48[8] = 0;
-    v5 = (struct s_145616ae0_33 *)sub_1456136d0(72, 0);
+    v5 = (struct s_145616ae0_33 *)sub_1456136d0(72);
     if (v5 == NULL) {
-        class_146623640__ctor_4((struct class_146623640 *)local_20);
+        ((struct class_146623640 *)((struct class_146623640 *)local_20))->ctor_4();
         _CxxThrowException(local_20, &g_1467e1988, v5);
     }
     v5->f0x20_32 = *(uint32_u *)a2;
@@ -1212,8 +1177,8 @@ void *sub_145616ae0(struct s_145616ae0_0 *a1, void *a2)
     v5->f0x10_64 = (uint64_t)v1;
     v5->f0x18_16 = 0;
     *(uint128_t *)local_48 = *(uint128_u *)&local_48[16];
-    v4 = (struct s_145616ae0_32 *)sub_1455f7d50(a1, ((struct s_1455f7d50_1 *)(local_48)), v5);
-    return ((char *)((void *)v4)) + 40;
+    v4 = (struct s_145616ae0_32 *)sub_1455f7d50(a1, local_48, v5);
+    return (void *)v4 + 40;
 }
 
 void sub_145616c10(struct s_145616c10_0 *a1, uint64_t a2)
@@ -1229,10 +1194,10 @@ void sub_145616c10(struct s_145616c10_0 *a1, uint64_t a2)
     shadow_0 = (uint64_t)a1;
     v1 = a1->f0x8_64 - a1->f0x0_64;
     v2 = a2 << 4;
-    v3 = (void *)sub_1456136d0(v2, 0);
+    v3 = (void *)sub_1456136d0();
     shadow_2 = (uint64_t)v3;
     if (v3 == NULL) {
-        class_146623640__ctor_4((struct class_146623640 *)local_38);
+        ((struct class_146623640 *)((struct class_146623640 *)local_38))->ctor_4();
         _CxxThrowException(local_38, &g_1467e1988);
     }
     v4 = (void *)a1->f0x0_64;
@@ -1249,19 +1214,19 @@ void sub_145616c10(struct s_145616c10_0 *a1, uint64_t a2)
 void sub_145616cc0(struct s_145616cc0_0 *a1)
 {
     if (a1->f0x60_64 >= 16) {
-        sub_145613720();
+        sub_145613720(a1->f0x48_64, 0);
     }
     a1->f0x58_64 = 0;
     a1->f0x60_64 = 15;
     a1->f0x48_8 = 0;
     if (a1->f0x40_64 >= 16) {
-        sub_145613720();
+        sub_145613720(a1->f0x28_64, 0);
     }
     a1->f0x38_64 = 0;
     a1->f0x40_64 = 15;
     a1->f0x28_8 = 0;
     if (a1->f0x20_64 >= 16) {
-        sub_145613720();
+        sub_145613720(a1->f0x8_64, 0);
     }
     a1->f0x18_64 = 0;
     a1->f0x20_64 = 15;
@@ -1269,12 +1234,12 @@ void sub_145616cc0(struct s_145616cc0_0 *a1)
     return;
 }
 
-void sub_145616d50(uint64_t a1, struct s_145616d50_1 *a2)
+uint64_t sub_145616d50(uint64_t a1, struct s_145616d50_1 *a2)
 {
     struct s_145616d50_32 *v1;
     int32_t v2, v6;
     uint32_t v3;
-    uint64_t v4, v10;
+    uint64_t v4, v10, v12;
     void *v5, *v9, *v11;
     struct s_145616d50_33 *v7;
     struct s_145616d50_34 *v8;
@@ -1299,7 +1264,7 @@ void sub_145616d50(uint64_t a1, struct s_145616d50_1 *a2)
 
     v1 = (struct s_145616d50_32 *)a2->f0x8_64;
     *(uint64_u *)&local_228[8] = 0;
-    v2 = (uint32_t)sub_1455de7dc(((uint64_t)(a2)));
+    v2 = (uint32_t)sub_1455de7dc();
     *(uint64_u *)local_68 = 0;
     *(uint64_u *)&local_68[16] = 0;
     *(uint64_u *)&local_68[24] = 15;
@@ -1312,27 +1277,27 @@ void sub_145616d50(uint64_t a1, struct s_145616d50_1 *a2)
         v3 = v2 == -1994108667 ? 0 : v2;
     } else {
         v4 = *(uint64_u *)&local_228[8];
-        v5 = (void *)sub_1456136d0(v4, 0);
+        v5 = (void *)sub_1456136d0();
         if (v5 != NULL) {
             if (v4 != 0) {
                 memset(v5, 0, v4);
             }
         }
         *(uint64_u *)local_228 = 0;
-        v6 = (uint32_t)sub_1455de858(a2, *(uint64_u *)&local_228[8], v5, ((uint64_t)(local_228)), 0);
+        v6 = (uint32_t)sub_1455de858(a2, *(uint64_u *)&local_228[8], v5, local_228, 0);
         if (v6 >= 0) {
-            v7 = ((struct s_1401850f0_32 *)(*(ptr_u *)local_228));
+            v7 = *(ptr_u *)local_228;
             *(uint64_u *)local_90 = 0;
             *(uint64_u *)&local_90[16] = 0;
             *(uint64_u *)&local_90[24] = 15;
-            sub_1455ea610(((struct s_1455ea590_0 *)(local_90)), ((void *)(v7->f0x10_64)), v7->f0x0_64);
+            sub_1455ea610(local_90, v7->f0x10_64, v7->f0x0_64);
             *(uint128_t *)local_68 = *(uint128_u *)local_90;
             *(uint128_t *)&local_68[16] = *(uint128_u *)&local_90[16];
-            v8 = ((struct s_14018ce40_0 *)(*(ptr_u *)local_228));
+            v8 = *(ptr_u *)local_228;
             *(uint64_u *)local_90 = 0;
             *(uint64_u *)&local_90[16] = 0;
             *(uint64_u *)&local_90[24] = 15;
-            sub_1455ea610(((struct s_1455ea590_0 *)(local_90)), ((void *)(v8->f0x18_64)), v8->f0x8_64);
+            sub_1455ea610(local_90, v8->f0x18_64, v8->f0x8_64);
             *(uint128_t *)local_48 = *(uint128_u *)local_90;
             *(uint128_t *)&local_48[16] = *(uint128_u *)&local_90[16];
         }
@@ -1345,51 +1310,51 @@ void sub_145616d50(uint64_t a1, struct s_145616d50_1 *a2)
     *(uint64_u *)&local_90[24] = 15;
     *(ptr_u *)&local_1f0[32] = local_90;
     *(ptr_u *)&local_228[16] = local_210;
-    sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_210)), ((struct s_1455eb7d0_1 *)(local_68)));
-    sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_1f0)), ((struct s_1455eb7d0_1 *)(local_48)));
+    sub_1455eb7d0(local_210, local_68);
+    sub_1455eb7d0(local_1f0, local_48);
     *(ptr_u *)&local_228[16] = local_210;
     local_1c8 = v3;
     *(ptr_u *)local_228 = local_1c0;
-    sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_1c0)), ((struct s_1455eb7d0_1 *)(local_210)));
-    sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_1a0)), ((struct s_1455eb7d0_1 *)(local_1f0)));
+    sub_1455eb7d0(local_1c0, local_210);
+    sub_1455eb7d0(local_1a0, local_1f0);
     *(uint128_u *)local_180 = *(uint128_u *)local_90;
     *(uint128_u *)&local_180[16] = *(uint128_u *)&local_90[16];
     *(uint64_u *)&local_90[16] = 0;
     *(uint64_u *)&local_90[24] = 15;
     *(uint8_t *)local_90 = 0;
     if (*(uint64_u *)&local_1f0[24] >= 16) {
-        sub_145613720();
+        sub_145613720(*(uint64_u *)local_1f0, 0);
     }
     *(uint64_u *)&local_1f0[16] = 0;
     *(uint64_u *)&local_1f0[24] = 15;
     *(uint8_t *)local_1f0 = 0;
     if (*(uint64_u *)&local_210[24] >= 16) {
-        sub_145613720();
+        sub_145613720(*(uint64_u *)local_210, 0);
     }
     *(uint64_u *)&local_210[16] = 0;
     *(uint64_u *)&local_210[24] = 15;
     *(uint8_t *)local_210 = 0;
     if (*(uint64_u *)&local_90[24] >= 16) {
-        sub_145613720();
+        sub_145613720(*(uint64_u *)local_90, 0);
     }
     *(uint64_u *)&local_90[16] = 0;
     *(uint64_u *)&local_90[24] = 15;
     *(uint8_t *)local_90 = 0;
     local_160 = local_1c8;
-    sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_158)), ((struct s_1455eb7d0_1 *)(local_1c0)));
-    sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_138)), ((struct s_1455eb7d0_1 *)(local_1a0)));
-    sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_118)), ((struct s_1455eb7d0_1 *)(local_180)));
+    sub_1455eb7d0(local_158, local_1c0);
+    sub_1455eb7d0(local_138, local_1a0);
+    sub_1455eb7d0(local_118, local_180);
     v9 = (void *)v1->f0x8_64;
     if (v9 != NULL) {
         v10 = *(uint64_u *)(*(uint64_u *)v9 + 8);
         local_f8 = local_160;
-        sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_f0)), ((struct s_1455eb7d0_1 *)(local_158)));
-        sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_d0)), ((struct s_1455eb7d0_1 *)(local_138)));
-        sub_1455eb7d0(((struct s_1455eb7d0_0 *)(local_b0)), ((struct s_1455eb7d0_1 *)(local_118)));
+        sub_1455eb7d0(local_f0, local_158);
+        sub_1455eb7d0(local_d0, local_138);
+        sub_1455eb7d0(local_b0, local_118);
         ((fn_t)v10)(v9, &local_f8);
     }
-    sub_145616cc0(((struct s_145616cc0_0 *)(&local_160)));
-    sub_145616cc0(((struct s_145616cc0_0 *)(&local_1c8)));
+    sub_145616cc0(&local_160);
+    sub_145616cc0(&local_1c8);
     v11 = (void *)v1->f0x8_64;
     if (v11 != NULL) {
         VCALL(v11, 0)(v11, 0);
@@ -1397,25 +1362,25 @@ void sub_145616d50(uint64_t a1, struct s_145616d50_1 *a2)
     }
     sub_145613940(v1);
     sub_145613720();
-    sub_145613720();
+    v12 = sub_145613720();
     if (*(uint64_u *)&local_48[24] >= 16) {
-        sub_145613720();
+        v12 = sub_145613720(*(uint64_u *)local_48, 0);
     }
     if (*(uint64_u *)&local_68[24] >= 16) {
-        sub_145613720();
+        v12 = sub_145613720(*(uint64_u *)local_68, 0);
     }
-    return;
+    return v12;
 }
 
-void sub_145617160(struct s_145616d50_1 *a1)
+uint64_t sub_145617160(struct s_145616d50_1 *a1)
 {
-    sub_145616d50(__noarg, a1); return;
+    return sub_145616d50(0, a1);
 }
 
 void sub_145617170(struct s_145617170_0 *a1, void *a2, void *a3)
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v10, v14;
-    void *v9, *v11, *v12, *v13;
+    uint64_t v1, v3, v4, v5, v6, v7, v8, v9, v11, v15;
+    void *v2, *v10, *v12, *v13, *v14;
     uint8_t local_58[32];
     uint64_t shadow_0;
     uint64_t shadow_1;
@@ -1423,47 +1388,48 @@ void sub_145617170(struct s_145617170_0 *a1, void *a2, void *a3)
 
     shadow_0 = (uint64_t)a1;
     v1 = a1->f0x0_64;
-    v2 = (int64_t)(a1->f0x8_64 - v1) >> 4;
-    if (v2 == 0xfffffffffffffff) {
+    v2 = a2 - v1;
+    v3 = (int64_t)(a1->f0x8_64 - v1) >> 4;
+    if (v3 == 0xfffffffffffffff) {
         sub_1455edb20();
         __trap("bp");
     }
-    v3 = v2 + 1;
-    v4 = (int64_t)(a1->f0x10_64 - v1) >> 4;
-    v5 = v4 >> 1;
-    if (v4 > 0xfffffffffffffff - v5) {
-        v6 = 0xfffffffffffffff;
+    v4 = v3 + 1;
+    v5 = (int64_t)(a1->f0x10_64 - v1) >> 4;
+    v6 = v5 >> 1;
+    if (v5 > 0xfffffffffffffff - v6) {
+        v7 = 0xfffffffffffffff;
     } else {
-        v7 = v5 + v4;
-        v6 = v7 < v3 ? v3 : v7;
+        v8 = v6 + v5;
+        v7 = v8 < v4 ? v4 : v8;
     }
-    shadow_1 = v6;
-    v8 = v6 << 4;
-    v9 = (void *)sub_1456136d0(v8, 0);
-    shadow_3 = (uint64_t)v9;
-    if (v9 == NULL) {
-        class_146623640__ctor_4((struct class_146623640 *)local_58);
+    shadow_1 = v7;
+    v9 = v7 << 4;
+    v10 = (void *)sub_1456136d0();
+    shadow_3 = (uint64_t)v10;
+    if (v10 == NULL) {
+        ((struct class_146623640 *)((struct class_146623640 *)local_58))->ctor_4();
         _CxxThrowException(local_58, &g_1467e1988);
     }
-    v10 = (((uint64_t)a2 - v1) & 0xfffffffffffffff0) + (uint64_t)v9;
-    *(uint128_u *)v10 = *(uint128_u *)a3;
-    v11 = (void *)a1->f0x8_64;
-    v12 = (void *)a1->f0x0_64;
-    if (a2 != v11) {
-        memmove(v9, v12, ((uint64_t)(((char *)(a2)) - (uint64_t)v12)));
-        v13 = (void *)(v10 + 16);
-        v12 = a2;
-        v14 = a1->f0x8_64 - (uint64_t)a2;
+    v11 = ((uint64_t)v2 & 0xfffffffffffffff0) + (uint64_t)v10;
+    *(uint128_u *)v11 = *(uint128_u *)a3;
+    v12 = (void *)a1->f0x8_64;
+    v13 = (void *)a1->f0x0_64;
+    if (a2 != v12) {
+        memmove(v10, v13, a2 - (uint64_t)v13);
+        v14 = (void *)(v11 + 16);
+        v13 = a2;
+        v15 = a1->f0x8_64 - (uint64_t)a2;
     } else {
-        v13 = v9;
-        v14 = (uint64_t)v11 - (uint64_t)v12;
+        v14 = v10;
+        v15 = (uint64_t)v12 - (uint64_t)v13;
     }
-    memmove(v13, v12, v14);
+    memmove(v14, v13, v15);
     if (a1->f0x0_64 != 0) {
         sub_145613720();
     }
-    a1->f0x0_64 = (uint64_t)v9;
-    a1->f0x8_64 = (v3 << 4) + (uint64_t)v9;
-    a1->f0x10_64 = v8 + (uint64_t)v9;
+    a1->f0x0_64 = (uint64_t)v10;
+    a1->f0x8_64 = (v4 << 4) + (uint64_t)v10;
+    a1->f0x10_64 = v9 + (uint64_t)v10;
     return;
 }

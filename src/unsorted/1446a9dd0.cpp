@@ -27,9 +27,9 @@ void sub_1446a9df0(void)
     ((struct class_146727710 *)((struct class_146727710 *)&g_14a024500))->dtor(); return;
 }
 
-void sub_1446a9e00(void)
+uint64_t sub_1446a9e00(void)
 {
-    ((struct class_14630bae0 *)((struct class_14630bae0 *)&g_149e41278))->dtor(); return;
+    return ((struct class_14630bae0 *)((struct class_14630bae0 *)&g_149e41278))->dtor();
 }
 
 void sub_1446a9e10(void)
@@ -64,12 +64,12 @@ void sub_1446a9e60(void)
 
 void sub_1446a9e70(void)
 {
-    sub_144e510e0(((struct class_1463708a0 *)(&g_149e415f0))); return;
+    sub_144e510e0(&g_149e415f0); return;
 }
 
 void sub_1446a9e80(void)
 {
-    sub_144e510e0(((struct class_1463708a0 *)(&g_149e41618))); return;
+    sub_144e510e0(&g_149e41618); return;
 }
 
 void sub_1446a9e90(void)

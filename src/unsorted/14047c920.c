@@ -29,9 +29,8 @@ void sub_14047c960(void *a1)
     v2 = *(uint64_u *)&g_1475e7520;
     for (;;) {
         *(uint32_u *)a1 = v2;
-        v3 = *(uint64_u *)&g_1475e7520;
+        v3 = atomic_cas64((uint64_t)&g_1475e7520, v2, ((v2 & 0xffffffff00000000) | v1) + 0x100000000);
         v4 = v2 == v3;
-        *(uint64_u *)&g_1475e7520 = v4 ? ((v2 & 0xffffffff00000000) | v1) + 0x100000000 : v3;
         v5 = v4 ? v2 : v3;
         if (v2 != v5) {
             v2 = v5;

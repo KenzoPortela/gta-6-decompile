@@ -9,7 +9,7 @@ extern "C" {
 struct class_1465eab90;
 struct s_1420cb240_1;
 
-void class_1465eab90__vf1(struct class_1465eab90 *self, struct s_1420cb2e0_1 *a2);
+uint64_t class_1465eab90__vf1(struct class_1465eab90 *self, struct s_1420cb2e0_1 *a2);
 
 #ifdef __cplusplus
 }

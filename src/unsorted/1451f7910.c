@@ -69,10 +69,11 @@ void sub_1451f7910(struct s_1451f7910_0 *a1, int32_t a2)
 
 void sub_1451f7a40(struct s_1451f7a40_0 *a1, int32_t a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     v1 = *(uint64_u *)(a1->f0x10_64 + 8);
     memset(sub_144e3f0d0(a1, (uint32_t)a2), 0, v1);
-    *(uint8_t *)(sub_144da9e60(*(uint64_u *)(a1->f0x0_64 + 8), a1->f0x8_32, (uint32_t)(a2 >> 4)) + ((uint32_t)a2 & 0xf)) = 128;
+    v2 = (uint32_t)a2 & 0xf;
+    *(uint8_t *)(sub_144da9e60(*(uint64_u *)(a1->f0x0_64 + 8), a1->f0x8_32, (uint32_t)(a2 >> 4)) + v2) = 128;
     return;
 }

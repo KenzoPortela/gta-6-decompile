@@ -49,7 +49,7 @@ int32_t class_1464fd550::vf4(struct s_14004dc20_0 *a2)
             rbx = (uint64_t)&local_2c;
         }
         v6 = *(uint32_u *)sub_140081740(v3, v5);
-        v7 = ((uint64_t)(sub_1452fb8a0(v6, this->f0x1e_8)));
+        v7 = sub_1452fb8a0(v6, this->f0x1e_8);
         if (v7 != 0) {
             rbx = (rbx & 0xffffffffffffff00) | 1;
             if ((*(uint8_t *)(v7 + 0xaca8) & 1) != 0) {

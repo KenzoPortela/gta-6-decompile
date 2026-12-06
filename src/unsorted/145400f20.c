@@ -37,7 +37,7 @@ int32_t sub_145400f20(struct s_145400f20_0 *a1, struct s_145400f20_1 *a2)
         return 0;
     }
     if (v2 != 1) {
-        if ((uint8_t)VCALL(a2, 97)(a2, &g_14ab440c8)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 97))(a2, &g_14ab440c8)   == 0) {
             return 0;
         }
     }

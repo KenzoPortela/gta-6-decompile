@@ -25,10 +25,6 @@ extern "C" {
 #define s_143a5a3f0_0 s_1400016d0_33
 #define s_143a5a440_0 s_1400016d0_33
 #define s_143a5a440_1 s_1400016d0_33
-#define s_143a58e50_0 s_1401774e0_36
-#define s_143a590b0_0 s_1401774e0_36
-#define s_143a597e0_0 s_1401774e0_36
-#define s_143a59c30_0 s_1401774e0_36
 #define s_143a5a120_33 s_1401b13b0_0
 #define s_143a5a310_33 s_14031a940_35
 #define s_143a58560_32 s_140001440_32
@@ -41,16 +37,16 @@ extern "C" {
 #define s_143a58590_40 s_140001440_34
 #define s_143a58bf0_33 s_140013a90_34
 #define s_143a59010_33 s_140102500_35
-#define s_143a59010_34 s_142d32280_32
+#define s_143a59010_34 s_142d32280_16
 #define s_143a590b0_34 s_140001440_34
-#define s_143a590b0_36 s_14000af30_35
-#define s_143a594a0_34 s_142d32280_32
+#define s_143a590b0_36 s_14000af30_16
+#define s_143a594a0_34 s_142d32280_16
 #define s_143a595d0_32 s_140001440_32
-#define s_143a595d0_33 s_14000af30_35
+#define s_143a595d0_33 s_14000af30_16
 #define s_143a59630_33 s_140001440_34
 #define s_143a597e0_32 s_140001550_32
 #define s_143a597e0_34 s_1402eb9d0_33
-#define s_143a597e0_35 s_142d32280_32
+#define s_143a597e0_35 s_142d32280_16
 #define s_143a597e0_36 s_140003a10_33
 #define s_143a597e0_37 s_140003fc0_33
 #define s_143a599c0_32 s_140001440_34
@@ -86,6 +82,10 @@ struct s_143a594a0_33 {
     uint64_t f0x898_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_143a594a0_33) == 2208, "");
+#define s_143a58e50_0 class_1463ca1c0
+#define s_143a590b0_0 class_1463ca1c0
+#define s_143a597e0_0 class_1463ca1c0
+#define s_143a59c30_0 class_1463ca1c0
 #define s_143a5a310_32 class_1463e5de0
 #define s_143a58590_0 class_146524520
 #define s_143a58bf0_0 class_146524520
@@ -149,7 +149,7 @@ void sub_143a5a030(struct s_142d56920_0 *a1);
 int8_t sub_143a5a050(uint32_t a1);
 void sub_143a5a0b0(void *a1, struct s_143a5a0b0_1 *a2);
 int8_t sub_143a5a0e0(void *a1, struct s_143a5a0e0_1 *a2);
-uint64_t sub_143a5a120(struct class_146524520 *a1);
+void sub_143a5a120(struct class_146524520 *a1);
 int8_t sub_143a5a310(void *a1, struct s_143a5a310_1 *a2, void *a3);
 void *sub_143a5a3f0(struct s_143a5a3f0_0 *a1);
 void *sub_143a5a440(struct s_143a5a440_0 *a1, struct s_143a5a440_1 *a2);

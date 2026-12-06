@@ -13,7 +13,7 @@ void sub_1409e44d0(struct s_1409e44d0_0 *a1, uint8_t a2)
 
     if ((uint8_t)sub_14530d6f0(a1) != 0) {
         ((struct class_1461acc70 *)((struct class_1461acc70 *)local_38))->ctor(*(uint32_u *)(a1->f0x8_64 + 20), a2);
-        sub_1406c5270(a1, ((uint64_t)(local_38)), 0);
+        sub_1406c5270(a1);
     }
     return;
 }

@@ -48,7 +48,7 @@ void sub_1406e2290(void)
 {
     struct s_1406e2290_32 *v1;
     uint32_t v2, v9;
-    uint32_t v3, v4, v5, v6, v8, v11;
+    int32_t v3, v4, v5, v6, v8, v11;
     struct s_1406e2290_33 *v7;
     struct s_1437ed850_0 *v10;
 

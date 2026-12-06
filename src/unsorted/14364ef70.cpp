@@ -7,33 +7,33 @@
 #include "unsorted/144d9f7c0.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_14647c210::vf1(struct s_14004dc20_0 *a2)
+uint64_t class_14647c210::vf1(struct s_14004dc20_0 *a2)
 {
     struct s_14364ef70_32 *v1;
-    uint64_t v2, v5, v7;
-    uint32_t v3, v4, v6;
+    uint32_t v2, v3, v5;
+    uint64_t v4, v6;
 
     v1 = (struct s_14364ef70_32 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    v2 = ((uint64_t)(sub_144d9f7c0(v1->f0x9c_32)));
-    if (v2 == 0) {
-        return;
+    v1 = (struct s_14364ef70_32 *)sub_144d9f7c0(v1->f0x9c_32);
+    if (v1 == NULL) {
+        return (uint64_t)v1;
     }
     if (this->f0x10_32 == 0 && this->f0x14_32 == 0 && this->f0x18_32 == 0) {
-        return;
+        return (uint64_t)v1;
     }
-    v3 = -(uint32_t)this->f0x1c_8;
-    v4 = 0;
+    v2 = -(uint32_t)this->f0x1c_8;
+    v3 = 0;
     do {
-        v5 = (uint64_t)(v4 >> 5) << 2;
-        if ((*(uint32_u *)(((char *)((void *)this)) + v5 + 16) >> (v4 & 0x1f)) & 1) {
-            v6 = (uint32_t)1 << ((uint8_t)v4 & 0x1f);
-            v7 = v2 + v5 + 364;
-            *(uint32_u *)v7 = (v6 & v3) | (~v6 & *(uint32_u *)v7);
+        v4 = (uint64_t)(v3 >> 5) << 2;
+        if ((*(uint32_u *)((void *)this + v4 + 16) >> (v3 & 0x1f)) & 1) {
+            v5 = (uint32_t)1 << ((uint8_t)v3 & 0x1f);
+            v6 = (uint64_t)v1 + v4 + 364;
+            *(uint32_u *)v6 = (v5 & v2) | (~v5 & *(uint32_u *)v6);
         }
-        v4 = v4 + 1;
-    } while (v4 != 96);
-    return;
+        v3 = v3 + 1;
+    } while (v3 != 96);
+    return (uint64_t)v1;
 }

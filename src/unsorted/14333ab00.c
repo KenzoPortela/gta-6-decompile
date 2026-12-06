@@ -3,6 +3,7 @@
 #include "unsorted/14333ab00.h"
 #include "unsorted/140004b40.h"
 #include "unsorted/1406b7c10.h"
+#include "unsorted/1412cf6e0.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/144d9dab0.h"
 #include "unsorted/145b93570.h"
@@ -34,7 +35,7 @@ void sub_14333ab00(struct s_14333ab00_0 *a1)
     return;
 }
 
-void sub_14333ab70(struct s_14333ab70_0 *a1, uint8_t a2)
+uint64_t sub_14333ab70(struct s_14333ab70_0 *a1, uint8_t a2)
 {
     sub_140004b40(&g_14856e248);
     if (a2 != 0) {
@@ -43,7 +44,7 @@ void sub_14333ab70(struct s_14333ab70_0 *a1, uint8_t a2)
     sub_14333abf0(a1);
     sub_14333abf0((void *)a1 + 16);
     sub_14333abf0((void *)a1 + 32);
-    sub_144d9dab0(&g_14856e248); return;
+    return sub_144d9dab0(&g_14856e248);
 }
 
 void sub_14333abc0(void *a1)

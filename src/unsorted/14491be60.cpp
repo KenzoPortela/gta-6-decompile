@@ -5,11 +5,11 @@
 #include "unsorted/1448db580.h"
 #include "unsorted/144e523e0.h"
 
-void class_14669c990::vf1()
+int32_t class_14669c990::vf1()
 {
-    uint64_t v1, v2, v3, v6, v9;
-    uint32_t v4, v5, v7, v10;
-    uint8_t v8, v11;
+    uint64_t v1, v2, v3, v6, v10;
+    uint32_t v4, v5, v7, v9, v11;
+    uint8_t v8, v12;
     uint64_t local_18;
 
     this->f0x88_64 = 0;
@@ -27,13 +27,15 @@ void class_14669c990::vf1()
     this->f0x99_8 = (uint32_t)v6 - v7;
     if (((uint8_t)v5 & 0xe) == 8) {
         v8 = 8;
+        v9 = v5;
     } else {
-        v9 = (v6 >> 32) + (uint64_t)(uint32_t)v6 * 0x5cdcfaa7;
-        v10 = (uint32_t)(v9 >> 32) - (uint32_t)v9;
-        v11 = (uint8_t)v10 & 3;
-        v8 = v5 < 4 ? (uint32_t)v11 : (uint32_t)(uint8_t)((((uint64_t)v10 & 0xffffffffffffff00) | v11) + 4);
+        v10 = (v6 >> 32) + (uint64_t)(uint32_t)v6 * 0x5cdcfaa7;
+        v11 = (uint32_t)(v10 >> 32) - (uint32_t)v10;
+        v12 = (uint8_t)v11 & 3;
+        v8 = v5 < 4 ? (uint32_t)v12 : (uint32_t)(uint8_t)((((uint64_t)v11 & 0xffffffffffffff00) | v12) + 4);
+        v9 = v12;
     }
     this->f0x9a_8 = v8;
-    sub_140864100(((struct class_1462f1ef0 *)(this)), 0x44bae2e9);
-    return;
+    sub_140864100(this, 0x44bae2e9);
+    return v9;
 }

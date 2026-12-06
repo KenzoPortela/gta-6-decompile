@@ -28,12 +28,12 @@ extern "C" {
 #define s_144e755d0_33 s_140053b90_32
 #define s_144e75ac0_33 s_140053b90_32
 #define s_144e76290_32 s_140053b90_32
-#define s_144e74ba0_37 s_140053b90_34
+#define s_144e74ba0_36 s_140053b90_34
 #define s_144e76290_39 s_140238170_36
 #define s_144e75840_33 s_140fd8470_33
+#define s_144e74ba0_2 s_140001440_34
 #define s_144e75ac0_32 s_144e74ba0_34
-#define s_144e74ba0_35 s_140001440_34
-#define s_144e74ba0_36 s_140001440_32
+#define s_144e74ba0_35 s_140001440_32
 #define s_144e75080_33 s_140001440_34
 #define s_144e755d0_34 s_140001440_34
 #define s_144e75840_34 s_140004550_0
@@ -101,6 +101,7 @@ _Static_assert(sizeof(struct s_144e76290_36) == 328, "");
 
 struct s_140053760_0;
 struct s_140053b90_0;
+struct s_140001440_34;
 struct s_140053b90_0;
 struct s_140053b90_0;
 struct s_140053b90_0;
@@ -120,7 +121,7 @@ extern uint64_t g_1499fd478;
 extern uint32_t g_14a49ec80;
 extern uint32_t g_14a49ec84;
 
-void sub_144e74ba0(struct s_144e74ba0_0 *a1, uint128_t a2, struct s_144e75ac0_1 *a3);
+void sub_144e74ba0(struct s_144e74ba0_0 *a1, uint128_t a2, struct s_144e74ba0_2 *a3);
 void sub_144e75080(struct s_144e75080_0 *a1);
 void sub_144e75100(struct s_144e75100_0 *a1);
 void sub_144e751c0(struct s_140053760_0 *a1);
@@ -134,7 +135,7 @@ void sub_144e75840(struct s_144e75840_0 *a1);
 void sub_144e75ac0(struct s_144e75ac0_0 *a1, struct s_144e75ac0_1 *a2);
 uint64_t sub_144e75ec0(void *a1, uint8_t a2);
 void sub_144e75f30(void *a1);
-void sub_144e75fe0(void *a1);
+uint64_t sub_144e75fe0(void *a1);
 uint64_t sub_144e76090(void *a1, void *a2, void *a3, void *a4, uint8_t a5);
 uint64_t sub_144e76110(void *a1, void *a2);
 void *sub_144e761d0(void);

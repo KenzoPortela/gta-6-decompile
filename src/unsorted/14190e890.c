@@ -30,7 +30,12 @@ int8_t sub_14190e890(uint32_t a1, uint32_t a2)
         v4 = *(ptr_u *)&g_14abbe8c8;
         v5 = a1 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-        if ((~v6 & v4->f0x30_32) != 0 || (v6 & 0x7fe0000) != (a1 & 0xfffe0000)) {
+        if ((~v6 & v4->f0x30_32) != 0) {
+            v2 = 0;
+            v3 = (struct s_14190e890_33 *)(uint64_t)v5;
+            return v2 == a2;
+        }
+        if ((v6 & 0x7fe0000) != (a1 & 0xfffe0000)) {
             v2 = 0;
             v3 = (struct s_14190e890_33 *)(uint64_t)v5;
         } else {

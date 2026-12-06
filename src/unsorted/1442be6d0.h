@@ -20,7 +20,9 @@ struct class_1465ce828 * ctor(); struct class_1465ce828 * deleting_dtor(uint32_t
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465ce828) == 32, "");
 
-void sub_1442be6d0(void);
+struct class_1465ce828;
+
+struct class_1465ce828 *sub_1442be6d0(void);
 
 #ifdef __cplusplus
 }

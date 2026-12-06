@@ -15,8 +15,7 @@ uint64_t sub_145879e60(void *a1)
 
     v1 = *(ptr_u *)a1;
     if (v1 != NULL) {
-        v2 = v1->f0x8_32;
-        v1->f0x8_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             v1 = (struct s_145879e60_32 *)VCALL(v1, 0)(v1, 1);
         }

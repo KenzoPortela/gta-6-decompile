@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/144f8bc50.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003c30.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/1400f6aa0.h"
 #include "unsorted/14053a420.h"
@@ -60,9 +59,8 @@ int32_t sub_144f8bd00(struct s_144f8bd00_0 *a1, struct s_144f8bd00_1 *a2, float 
             goto L_b6;
         }
     }
-    if ((uint8_t)sub_144f8be40(v1, 1, 0) != 0) {
-        v4 = 1;
-    } else {
+    v4 = 1;
+    if ((uint8_t)sub_144f8be40(v1, 1, 0) == 0) {
         if (((uint8_t)v3 & 0x40) != 0) {
             v5 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
             if (((uint8_t)v3 & 0x10) != 0) goto L_b11;

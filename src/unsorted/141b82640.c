@@ -27,6 +27,7 @@ int8_t sub_141b82660(struct class_146516590 *a1)
     bool v2;
     struct s_141b82660_33 *v3;
     uint64_t v4, v5, v6;
+    uint8_t v7;
 
     v1 = (struct s_141b82660_32 *)a1->f0x10_64;
     v2 = v1 == NULL;
@@ -55,8 +56,9 @@ int8_t sub_141b82660(struct class_146516590 *a1)
         }
     }
     v6 = sub_145d984a0(a1->f0x2f0_32);
+    v7 = 1;
     if ((uint32_t)v6 > 4999) {
         return 0;
     }
-    return 1;
+    return v7;
 }

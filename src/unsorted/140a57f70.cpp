@@ -7,7 +7,7 @@
 #include "unsorted/140a58030.h"
 #include "unsorted/1454524e0.h"
 
-void class_1462fd480::vf120()
+uint64_t class_1462fd480::vf120()
 {
     struct s_140a57f70_32 *v1;
     uint64_t v2, v8;
@@ -30,6 +30,5 @@ void class_1462fd480::vf120()
     *(uint8_t *)(local_168 + v7 + 48) = 0;
     *(uint16_u *)&local_168[46] = v7;
     v8 = v6 == 0 ? (uint64_t)&g_14678d1bb : (uint64_t)&local_138;
-    sub_140a58030(this, ((void *)(v8)));
-    return;
+    return sub_140a58030(this, v8);
 }

@@ -15,7 +15,7 @@ void sub_140a74b00(struct s_140a74b00_0 *a1)
     int32_t v1;
     uint128_t v2;
     uint64_t v3, v8, v9, v12, v15, v16, v17, v20;
-    int64_t v4;
+    int64_t v4, v22;
     void *v5, *v6, *v7, *v11, *v13, *v14, *v18, *v19;
     uint32_t v10;
     struct s_145457660_0 *v21;
@@ -96,9 +96,10 @@ void sub_140a74b00(struct s_140a74b00_0 *a1)
                 sub_140a74cd0(v6);
             }
         }
-        if (v4 < 1) break;
+        v22 = v4 - 1;
         v3 = v3 - 64;
-        v4 = v4 - 1;
+        if (v4 < 1) break;
+        v4 = v22;
     }
     return;
 }

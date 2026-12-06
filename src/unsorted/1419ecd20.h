@@ -30,7 +30,7 @@ extern uint64_t g_149e487d8;
 extern uint64_t g_149e487e0;
 extern uint64_t g_149e487f8;
 
-void sub_1419ecd20(uint64_t a1, struct s_1419ecd20_1 *a2, struct s_1419ecd20_2 *a3, uint128_t a4, uint8_t a5, uint8_t a6, uint8_t a7, uint8_t a8, uint32_t a9);
+uint64_t sub_1419ecd20(uint64_t a1, struct s_1419ecd20_1 *a2, struct s_1419ecd20_2 *a3, uint128_t a4, uint8_t a5, uint8_t a6, uint8_t a7, uint8_t a8, uint32_t a9);
 int8_t sub_1419ed220(uint32_t a1, struct s_144e25680_0 *a2);
 void sub_1419ed230(struct s_1419ed230_0 *a1, void *a2);
 

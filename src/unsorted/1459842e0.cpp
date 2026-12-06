@@ -6,13 +6,13 @@
 #include "unsorted/144dac8f0.h"
 #include "unsorted/145064e60.h"
 
-void class_14668a250::vf7(uint64_t a2, void *a3, int32_t a4)
+void *class_14668a250::vf7(uint64_t a2, void *a3, int32_t a4)
 {
     uint64_t v1, v2;
     uint64_t local_430;
     uint8_t local_428[1024];
 
-    sub_145064e60(local_428, ((void *)("_%d")), (uint32_t)a2);
+    sub_145064e60(local_428, "_%d", (uint32_t)a2);
     v1 = a2 & this->f0x10_64;
     if (v1 >= this->f0x18_32) {
         v1 = 0;
@@ -20,6 +20,5 @@ void class_14668a250::vf7(uint64_t a2, void *a3, int32_t a4)
     v2 = a4;
     local_430 = *(uint64_u *)(this->f0x20_64 + this->f0x1c_32 * v1 + 24);
     sub_144dac8f0(a3, &local_430, v2);
-    sub_141c8f460(a3, local_428, v2);
-    return;
+    return (void *)sub_141c8f460(a3, local_428, v2);
 }

@@ -36,5 +36,6 @@ void sub_141abd740(struct class_1463c9590 *a1, void *a2)
             sub_1430bd410(a2, v2->f0xc_32, a1->f0x10_64, v7); return;
         }
     }
-    sub_1430bd410(a2, v2->f0xc_32, a1->f0x10_64, 0); return;
+    v7 = 0;
+    sub_1430bd410(a2, v2->f0xc_32, a1->f0x10_64, v7); return;
 }

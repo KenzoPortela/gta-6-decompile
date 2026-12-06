@@ -12,7 +12,9 @@ int32_t sub_143eb0150(struct s_143eb0150_0 *a1, uint32_t a2, uint32_t a3, uint8_
     uint8_t v2, v3;
     uint8_t local_98[95];
 
-    if (a1 == NULL || (uint16_t)a2 == 0xffff) {
+    if (a1 == NULL) {
+        v1 = 1;
+    } else if ((uint16_t)a2 == 0xffff) {
         v1 = 1;
     } else {
         v2 = a6;

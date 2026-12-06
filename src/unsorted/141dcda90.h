@@ -34,7 +34,7 @@ _Static_assert(sizeof(struct s_141dcda90_39) == 120, "");
 extern uint64_t g_1478b0d88;
 extern uint8_t g_1478b0dc0[];
 
-void sub_141dcda90(void);
+int32_t sub_141dcda90(void);
 
 #ifdef __cplusplus
 }

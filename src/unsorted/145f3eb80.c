@@ -3,7 +3,7 @@
 #include "unsorted/145f3eb80.h"
 #include "__w/1/s/Source/Shared/http_call_wrapper_internal.h"
 
-void sub_145f3eb80(uint64_t a1, void *a2)
+uint64_t sub_145f3eb80(uint64_t a1, void *a2)
 {
-    sub_14562f650(a2 + 32); return;
+    return sub_14562f650(a2 + 32);
 }

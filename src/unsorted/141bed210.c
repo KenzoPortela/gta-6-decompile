@@ -5,33 +5,31 @@
 #include "unsorted/140014c60.h"
 #include "unsorted/144d9a260.h"
 
-uint64_t sub_141bed210(struct s_141bed270_0 *a1, struct s_141bed210_1 *a2, void *a3)
+void sub_141bed210(struct s_141bed270_0 *a1, struct s_141bed210_1 *a2, void *a3)
 {
-    uint64_t v1, v3, v4;
-    uint32_t v2;
+    uint32_t v1;
+    uint64_t v2;
 
-    v1 = sub_141bed270(a1, a2, a3);
+    sub_141bed270(a1, a2, a3);
     if (a2->f0x10_8 == 1) {
-        v2 = a2->f0xc_32;
-        v3 = v2 & 0xf;
-        v4 = (uint64_t)(v2 >> 4) * 336 + a2->f0x0_64 + v3 * 20;
-        *(uint32_u *)(v4 + 16) = *(uint32_u *)a3;
-        *(uint64_u *)(v4 + 20) = 0x200000000;
-        *(uint32_u *)(v4 + 28) = 0x1ffff;
-        *(uint8_t *)(v4 + 32) = 0;
-        v1 = v3 * 5;
+        v1 = a2->f0xc_32;
+        v2 = (uint64_t)(v1 >> 4) * 336 + a2->f0x0_64 + (uint64_t)(v1 & 0xf) * 20;
+        *(uint32_u *)(v2 + 16) = *(uint32_u *)a3;
+        *(uint64_u *)(v2 + 20) = 0x200000000;
+        *(uint32_u *)(v2 + 28) = 0x1ffff;
+        *(uint8_t *)(v2 + 32) = 0;
     }
-    return v1;
+    return;
 }
 
-int32_t sub_141bed270(struct s_141bed270_0 *a1, struct s_141bed270_1 *a2, void *a3)
+void sub_141bed270(struct s_141bed270_0 *a1, struct s_141bed270_1 *a2, void *a3)
 {
     uint32_t v1, v3, v4, v5, v6, v7, v8, v9, v11, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24,
-        v25, v26, v28, v29, v30, v31, v32, v48, v49, v50, v51, v52, v56;
+        v25, v26, v28, v29, v30, v31, v48, v49, v50, v51, v52, v56;
     void *v2, *v12, *v27, *v42, *v43, *v45, *v46, *v47, *v54, *v58;
     uint8_t v10;
     uint128_t v13, v55;
-    uint64_t v33, v34, v35, v36, v37, v38, v39, v40, v41, v44, v53, v57;
+    uint64_t v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v44, v53, v57;
     uint64_t local_60;
 
     for (;;) {
@@ -78,7 +76,7 @@ int32_t sub_141bed270(struct s_141bed270_0 *a1, struct s_141bed270_1 *a2, void *
                             a2->f0xc_32 = v20;
                             a2->f0x10_8 = 0;
                             a2->f0x0_64 = (uint64_t)v2;
-                            return v17;
+                            return;
                         }
                         v22 = (v15 - 1) & v15;
                         if (v22 == 0) break;
@@ -115,30 +113,30 @@ int32_t sub_141bed270(struct s_141bed270_0 *a1, struct s_141bed270_1 *a2, void *
                 a2->f0x8_32 = v28;
                 a2->f0xc_32 = v29;
                 a2->f0x10_8 = 1;
-                v31 = v28;
                 break;
             }
             v3 = v24;
             v4 = v1;
         }
-        v32 = v3 << 1;
-        v33 = mulhi_u64((uint64_t)(v32 < 17 ? 16 : v32) * 100 + 86, 0x2f149902f149903) - 1;
-        v34 = (v33 >> 1) | v33;
-        v35 = (v34 >> 2) | v34;
-        v36 = (v35 >> 4) | v35;
-        v37 = (v36 >> 8) | v36;
-        v38 = ((v37 >> 16) | v37) + 1;
-        v39 = (v38 >> 4) * 336;
-        v40 = sub_144d9c140(16, v39);
-        a1->f0x8_64 = v40;
-        a1->f0x0_32 = (uint32_t)(v38 >> 4);
-        v41 = 0;
+        v31 = v3 << 1;
+        v32 = mulhi_u64((uint64_t)(v31 < 17 ? 16 : v31) * 100 + 86, 0x2f149902f149903) - 1;
+        v33 = (v32 >> 1) | v32;
+        v34 = (v33 >> 2) | v33;
+        v35 = (v34 >> 4) | v34;
+        v36 = (v35 >> 8) | v35;
+        v37 = ((v36 >> 16) | v36) + 1;
+        v38 = (v37 >> 4) * 336;
+        v39 = sub_144d9c140(16, v38);
+        a1->f0x8_64 = v39;
+        a1->f0x0_32 = (uint32_t)(v37 >> 4);
+        v40 = 0;
         do {
-            *(uint64_u *)(v40 + v41) = 0x8080808080808080;
-            *(uint64_u *)((void *)(v40 + v41) + 8) = 0x8080808080808080;
-            v41 = v41 + 336;
-        } while (v39 != v41);
+            *(uint64_u *)(v39 + v40) = 0x8080808080808080;
+            *(uint64_u *)((void *)(v39 + v40) + 8) = 0x8080808080808080;
+            v40 = v40 + 336;
+        } while (v38 != v40);
         if (v4 != 0) {
+            v41 = (uint64_t)v4 * 336 + (uint64_t)v2;
             v42 = v2;
             for (;;) {
                 v43 = v42 + 16;
@@ -175,12 +173,12 @@ int32_t sub_141bed270(struct s_141bed270_0 *a1, struct s_141bed270_1 *a2, void *
                     v44 = v44 + 1;
                 } while (v44 != 16);
                 v42 = v42 + 336;
-                if ((uint64_t)v42 == (uint64_t)v4 * 336 + (uint64_t)v2) break;
+                if ((uint64_t)v42 == v41) break;
             }
         }
         if (v2 != NULL) {
             sub_144d9c130(v2);
         }
     }
-    return v31;
+    return;
 }

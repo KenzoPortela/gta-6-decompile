@@ -38,9 +38,6 @@ struct s_1400016d0_33;
 
 extern const uint8_t g_146753b1c[];
 
-void sub_142df6d50(struct class_14637d760 *self);
-void sub_142df6db0(struct class_14637d760 *self);
-void sub_142df6e10(struct class_14637d760 *self);
 
 #ifdef __cplusplus
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/144a40220.h"
 #include "unsorted/140014650.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14003bd80.h"
 #include "unsorted/1400525e0.h"
 #include "unsorted/140129050.h"
@@ -26,9 +26,9 @@ void sub_144a40220(struct s_144a40220_0 *a1, struct s_144a40220_1 *a2)
 {
     struct s_144a40220_32 *v1;
     struct s_140b9df60_0 *v2;
-    struct s_144a40220_33 *v3, *v5;
-    struct s_144a40220_1 *v4;
-    uint32_t v6, v7;
+    uint32_t v3, v5, v8, v9;
+    struct s_144a40220_33 *v4, *v7;
+    struct s_144a40220_1 *v6;
 
     sub_141396aa0(a1, a2);
     v1 = (struct s_144a40220_32 *)sub_145228df0((struct class_1466cb1e0 *)a1);
@@ -47,24 +47,22 @@ void sub_144a40220(struct s_144a40220_0 *a1, struct s_144a40220_1 *a2)
         sub_140747fe0((void *)a1 + 1224, a2);
         sub_144a40310(a2, (void *)a1 + 2812); return;
     }
-    a2->f0x10_32 = a2->f0x10_32 + 1;
-    v3 = (struct s_144a40220_33 *)a2->f0x18_64;
-    if (v3 != NULL) {
-        v3->f0x10_32 = v3->f0x10_32 + 1;
-    }
-    v4 = (struct s_144a40220_1 *)a1->f0x4c0_64;
+    v3 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
+    v4 = (struct s_144a40220_33 *)a2->f0x18_64;
     if (v4 != NULL) {
-        v5 = (struct s_144a40220_33 *)v4->f0x18_64;
-        v6 = v4->f0x10_32;
-        v4->f0x10_32 = v6 - 1;
-        if (v6 == 1) {
-            VCALL(v4, 0)(v4, 1);
+        v5 = atomic_add32((uint64_t)&v4->f0x10_32, 1);
+    }
+    v6 = (struct s_144a40220_1 *)a1->f0x4c0_64;
+    if (v6 != NULL) {
+        v7 = (struct s_144a40220_33 *)v6->f0x18_64;
+        v8 = atomic_add32((uint64_t)&v6->f0x10_32, 0xffffffff);
+        if (v8 == 1) {
+            VCALL(v6, 0)(v6, 1);
         }
-        if (v5 != NULL) {
-            v7 = v5->f0x10_32;
-            v5->f0x10_32 = v7 - 1;
-            if (v7 == 1) {
-                VCALL(v5, 0)(v5, 1);
+        if (v7 != NULL) {
+            v9 = atomic_add32((uint64_t)&v7->f0x10_32, 0xffffffff);
+            if (v9 == 1) {
+                VCALL(v7, 0)(v7, 1);
             }
         }
     }
@@ -152,7 +150,8 @@ void sub_144a40310(struct s_144a40310_0 *a1, void *a2)
         v25 = v22;
         for (;;) {
             v26 = v21->f0x20_64;
-            if (v26 == 1 || v26 == 0xffffffffffffffe0 - (uint64_t)v21) break;
+            if (v26 == 1) break;
+            if (v26 == 0xffffffffffffffe0 - (uint64_t)v21) break;
             v27 = (void *)v21 + 32 + v26 + (uint64_t)(uint32_t)((int32_t)(v24 + *(uint32_u *)&local_d0[12]) % v25) * 80;
             v28 = sub_1406b4690(v8, 1);
             if (as_f32((uint32_t)sub_1406b2880(v27)) * as_f32((uint32_t)v28) > 0.5f) {

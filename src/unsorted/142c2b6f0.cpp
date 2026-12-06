@@ -8,7 +8,7 @@ struct class_146342f80 *class_146342f80::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }
@@ -16,45 +16,47 @@ struct class_146342f80 *class_146342f80::deleting_dtor(uint32_t a2)
 void class_146342f80::vf4()
 {
     uint32_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    void *v2, *v5;
+    uint64_t v3, v4;
 
     v1 = this->f0xc_32;
     if (v1 != 0) {
         v2 = (void *)this->f0x10_64;
-        v3 = 0;
+        v3 = (uint64_t)v1 << 3;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(((char *)(v2)) + v3);
-            VCALL(v4, 4)(v4);
-            v3 = v3 + 8;
-        } while ((uint64_t)v1 << 3 != v3);
+            v5 = *(ptr_u *)(v2 + v4);
+            VCALL(v5, 4)(v5);
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
     return;
 }
 
 void class_146342f80::dtor()
 {
-    void *v1, *v4;
+    void *v1, *v5;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
-    this->vt = ((struct class_146342f80_vtbl *)((void *)&g_146342f80));
+    this->vt = (void *)&g_146342f80;
     v1 = (void *)this->f0x10_64;
     v2 = this->f0xc_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 3;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(((char *)(v1)) + v3);
-            if (v4 != NULL) {
-                VCALL(v4, 3)(v4, 1);
+            v5 = *(ptr_u *)(v1 + v4);
+            if (v5 != NULL) {
+                VCALL(v5, 3)(v5, 1);
             }
-            v3 = v3 + 8;
-        } while ((uint64_t)v2 << 3 != v3);
+            v4 = v4 + 8;
+        } while (v3 != v4);
         v1 = (void *)this->f0x10_64;
     }
     this->f0xc_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     this->f0x8_32 = 0;
     this->f0x10_64 = 0;

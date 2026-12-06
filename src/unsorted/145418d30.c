@@ -9,9 +9,11 @@ void *sub_145418d30(uint8_t a1, uint32_t a2)
 {
     struct s_145418d30_32 *v1;
     uint32_t v2, v3, v4, v5, v6;
-    void *v7;
-    struct s_145418d30_33 *v8;
-    uint64_t v9;
+    bool v7;
+    uint8_t v8;
+    void *v9;
+    struct s_145418d30_33 *v10;
+    uint64_t v11;
 
     if (((a2 != 0x1ffff) & a1) != 1) {
         return NULL;
@@ -22,14 +24,19 @@ void *sub_145418d30(uint8_t a1, uint32_t a2)
     v4 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v3 << 2));
     v5 = ~v4 & v1->f0x30_32;
     v6 = v4 & 0x7fe0000;
-    if ((v5 == 0 && v6 == v2) || ((v5 == 0) & (v6 == v2)) == 1) {
-        v7 = (void *)v1->f0x0_64;
-        if (v7 != NULL) {
-            v8 = (struct s_145418d30_33 *)sub_144dd79f0(*(uint32_u *)(v7 + v3 * v1->f0x8_32 + 156));
-            if (v8 != NULL) {
-                v9 = v8->f0x11e8_64;
-                return (void *)(v9 == 0 ? v9 : v9 + 2400);
-            }
+    v7 = v6 == v2;
+    v8 = v5 == 0;
+    if (v5 != 0 || v6 != v2) {
+        if ((v8 & v7) != 1) {
+            return NULL;
+        }
+    }
+    v9 = (void *)v1->f0x0_64;
+    if (v9 != NULL) {
+        v10 = (struct s_145418d30_33 *)sub_144dd79f0(*(uint32_u *)(v9 + v3 * v1->f0x8_32 + 156));
+        if (v10 != NULL) {
+            v11 = v10->f0x11e8_64;
+            return (void *)(v11 == 0 ? v11 : v11 + 2400);
         }
     }
     return NULL;

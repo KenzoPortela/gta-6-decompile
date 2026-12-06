@@ -64,7 +64,7 @@ uint64_t sub_141794d60(struct s_141794d60_0 *a1, void *a2, struct s_141794d60_2 
 L_b8:
     v3 = sub_142ec0fc0(a3->f0x40_32);
     if ((uint8_t)v3 != 0) {
-        if ((uint32_t)v2->vt->vf1__purecall(v2)   == a4) {
+        if (((uint32_t (*)(FD_ANYARGS))v2->vt->vf1__purecall)(v2)   == a4) {
             v9 = 1;
         } else {
             v10 = v2->vt->vf1__purecall(v2);
@@ -96,7 +96,7 @@ L_b8:
         if (((v16 ^ 0x8c646009) | a4) == 0) {
             v17 = 0x8f86de4f;
         } else {
-            v17 = ((v16 ^ 0xbc9403c8) | ((uint32_t)v2->vt->vf1__purecall(v2, __noarg, __noarg, 0x8f86de4f)   ^ a4)) != 0 ? v16 : 0x7f13eb4a;
+            v17 = ((v16 ^ 0xbc9403c8) | (((uint32_t (*)(FD_ANYARGS))v2->vt->vf1__purecall)(v2, __noarg, __noarg, 0x8f86de4f)   ^ a4)) != 0 ? v16 : 0x7f13eb4a;
         }
         v3 = sub_142ec1020((void *)v2 + 400, (void *)a3 + 32, a4, v17, &local_70);
         v4 = local_70;

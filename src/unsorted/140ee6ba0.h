@@ -49,7 +49,7 @@ struct s_1401516f0_0;
 struct class_14653e240;
 struct s_140ee6c20_0;
 
-void sub_140ee6ba0(struct s_140ee6ba0_0 *a1, struct s_140ee6ba0_1 *a2);
+uint64_t sub_140ee6ba0(struct s_140ee6ba0_0 *a1, struct s_140ee6ba0_1 *a2);
 void sub_140ee6c20(struct s_140ee6c20_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus

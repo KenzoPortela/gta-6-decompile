@@ -40,7 +40,7 @@ extern uint64_t g_14a9b3e28;
 extern uint16_t g_14a9b3e30;
 
 void sub_1419ad680(struct s_1419ad680_0 *a1);
-void sub_1419ae430(void *a1, uint32_t a2);
+uint64_t sub_1419ae430(void *a1, uint32_t a2);
 int32_t sub_1419aebe0(void *a1, uint32_t a2);
 void sub_1419aec70(struct s_1419aec70_0 *a1, struct s_1419aec70_1 *a2, void *a3);
 

@@ -39,10 +39,10 @@ int32_t sub_141af4580(void *a1, int32_t a2, struct s_141af4580_2 *a3, uint8_t a4
     return 1;
 }
 
-int8_t sub_141af4630(struct s_141af4630_0 *a1, struct s_141af4630_1 *a2, uint8_t a3, uint32_t a4, uint32_t a5, uint32_t a6)
+void sub_141af4630(struct s_141af4630_0 *a1, struct s_141af4630_1 *a2, uint8_t a3, uint32_t a4, uint32_t a5, uint32_t a6)
 {
     uint32_t v1, v2;
-    uint8_t v3, v4, v5, v6, v7;
+    uint8_t v3, v4, v5, v6;
 
     v1 = a5;
     v2 = a6;
@@ -72,9 +72,7 @@ int8_t sub_141af4630(struct s_141af4630_0 *a1, struct s_141af4630_1 *a2, uint8_t
         v4 = v6;
     }
     if (a2->f0x68_64 != 0) {
-        v7 = v4 | 8;
-        a1->f0x25_8 = v7;
-        v4 = v7;
+        a1->f0x25_8 = v4 | 8;
     }
-    return v4;
+    return;
 }

@@ -13,7 +13,7 @@ uint64_t sub_1411d0c30(struct s_140aa0b20_0 *a1, uint32_t a2)
         return 0;
     }
     v1 = (uint64_t)a2 << 5;
-    v2 = (void *)((uint64_t (*)(FD_ANYARGS))sub_140aa0ac0)(a1, v1, 32,   &v3);
+    v2 = (void *)sub_140aa0ac0(a1, v1, 32,   &v3);
     if (v2 != NULL) {
         v4 = 0;
         do {

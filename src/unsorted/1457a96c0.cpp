@@ -13,14 +13,14 @@ void class_14668da30::dtor()
     struct s_140ce8180_0 *v1;
     uint64_t v2;
 
-    this->vt = ((struct class_14668da30_vtbl *)((void *)&g_14668da30));
+    this->vt = (void *)&g_14668da30;
     v1 = (struct s_140ce8180_0 *)this->f0x80_64;
     if (v1 != NULL) {
         sub_140ce8180(v1);
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 120);
     }
     this->f0x50_64 = (uint64_t)&g_14671d6d0;
-    sub_140005570(((struct s_140005570_0 *)(((char *)((void *)this)) + 88)));
+    sub_140005570((void *)this + 88);
     v2 = this->f0x60_64;
     if (v2 != 0) {
         sub_144d9c130(v2);

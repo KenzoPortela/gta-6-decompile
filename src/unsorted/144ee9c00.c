@@ -26,13 +26,14 @@ int8_t sub_144ee9c20(uint64_t a1)
 {
     void *v1, *v2;
     struct s_144ee9c20_32 *v3;
-    uint64_t v4, v6, v11, v13;
+    uint64_t v4, v6, v12, v14;
     struct s_144ee9c20_33 *v5;
     struct s_144ee9c20_34 *v7;
-    uint128_t v8, v12;
-    uint32_t v9;
-    struct s_144ee9c20_35 *v10;
-    uint8_t v14;
+    uint128_t v8, v13;
+    bool v9;
+    uint32_t v10;
+    struct s_144ee9c20_35 *v11;
+    uint8_t v15;
     uint8_t local_a58[24];
     uint8_t local_538[24];
 
@@ -59,26 +60,27 @@ int8_t sub_144ee9c20(uint64_t a1)
         }
         v7 = *(ptr_u *)(v1 + 56);
         if (v7 != NULL) {
-            ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v7->f0x20_64,   &v8);
-            if (f32_lessgreater(as_f32((uint32_t)v8), 1.0f) || f32_unordered(as_f32((uint32_t)v8), 1.0f)) {
+            sub_144ee9db0(v7->f0x20_64,   &v8);
+            v9 = f32_unordered(as_f32((uint32_t)v8), 1.0f);
+            if (f32_lessgreater(as_f32((uint32_t)v8), 1.0f) || v9) {
                 return 0;
             }
         }
-        v9 = *(uint32_u *)v2;
-        v10 = (struct s_144ee9c20_35 *)sub_144e63d10(v9);
-        if (v10 != NULL && (v10->f0xb79_8 & 8) != 0) {
-            v11 = v10->f0x688_64;
-            if (sub_1450021b0(v11) != 0) {
-                ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v11 << 4)) + 32),   &v12);
-                if (f32_lessgreater(as_f32((uint32_t)v12), 1.0f) || f32_unordered(as_f32((uint32_t)v12), 1.0f)) {
+        v10 = *(uint32_u *)v2;
+        v11 = (struct s_144ee9c20_35 *)sub_144e63d10(v10);
+        if (v11 != NULL && (v11->f0xb79_8 & 8) != 0) {
+            v12 = v11->f0x688_64;
+            if (sub_1450021b0(v12) != 0) {
+                sub_144ee9db0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v12 << 4)) + 32),   &v13);
+                if (f32_lessgreater(as_f32((uint32_t)v13), 1.0f) || f32_unordered(as_f32((uint32_t)v13), 1.0f)) {
                     return 0;
                 }
             }
         }
-        v13 = sub_144e2df50(v9);
-        v14 = (uint8_t)v13 ^ 1;
+        v14 = sub_144e2df50(v10);
+        v15 = (uint8_t)v14 ^ 1;
     } else {
-        v14 = 1;
+        v15 = 1;
     }
-    return v14;
+    return v15;
 }

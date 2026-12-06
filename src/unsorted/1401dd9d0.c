@@ -3,7 +3,7 @@
 #include "unsorted/1401dd9d0.h"
 #include "unsorted/1401dd9f0.h"
 
-void sub_1401dd9d0(void *a1)
+int8_t sub_1401dd9d0(void *a1)
 {
-    sub_1401dd9f0(*(uint64_u *)(*(uint64_u *)a1 + 0x3848), 2); return;
+    return sub_1401dd9f0(*(uint64_u *)(*(uint64_u *)a1 + 0x3848), 2);
 }

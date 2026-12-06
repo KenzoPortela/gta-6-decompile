@@ -20,7 +20,7 @@ void sub_144ab70f0(struct s_144ab70f0_0 *a1)
     if (v1 != 0) {
         v3 = (struct s_1409ea7e0_0 *)sub_140d35050(local_18);
         if (v3 != NULL) {
-            sub_141d291e0(v3);
+            sub_141d291e0(v3, 0);
         }
     }
     *(uint128_u *)a1 = 0;

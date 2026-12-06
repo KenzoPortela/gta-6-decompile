@@ -13,7 +13,7 @@ struct class_1465007f0;
 struct s_1400554e0_0;
 
 void sub_141522860(struct class_1465007f0 *a1, void *a2);
-int32_t sub_1415228b0(struct class_1465007f0 *a1, uint64_t a2);
+void sub_1415228b0(struct class_1465007f0 *a1, uint64_t a2);
 void sub_141522900(struct class_1465007f0 *a1, struct s_141522900_1 *a2);
 
 #ifdef __cplusplus

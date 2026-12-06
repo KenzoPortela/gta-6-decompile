@@ -17,6 +17,7 @@ uint64_t sub_1454041b0(int32_t a1)
     uint64_t v4, v9, v10, v13;
     struct s_1454041b0_35 *v5, *v8;
     uint32_t v6, v7, v12;
+    bool v14;
     uint32_t local_1c;
 
     if (((uint32_t)a1 & 0x60000000) != 0) {
@@ -55,6 +56,7 @@ uint64_t sub_1454041b0(int32_t a1)
             }
         }
     }
+    v14 = ((uint32_t)a1 & 0x70000000) != 0;
     sub_144f61f00(&local_1c);
-    return sub_14088a550(*(uint64_u *)(sub_144f61f30(local_1c) + 680), v1, ((uint32_t)a1 & 0x70000000) != 0);
+    return sub_14088a550(*(uint64_u *)(sub_144f61f30(local_1c) + 680), v1, v14);
 }

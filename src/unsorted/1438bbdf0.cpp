@@ -28,14 +28,14 @@ void sub_1438bbdf0(struct class_146516e30 *a1)
     a1->f0x12d_8 = 1;
     v1 = (struct s_14529f360_0 *)sub_144dd79f0(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v1 != NULL) {
-        v2 = ((uint64_t)(sub_144f02e60(a1->f0x128_32)));
+        v2 = sub_144f02e60(a1->f0x128_32);
         if (v2 != 0) {
-            ((struct class_1466dfb20 *)((struct class_1466dfb20 *)&local_488))->ctor_3(((void *)(v2)));
+            ((struct class_1466dfb20 *)((struct class_1466dfb20 *)&local_488))->ctor_3(v2);
             ((struct class_14641c458 *)((struct class_14641c458 *)local_388))->ctor_3();
-            sub_1456ea450(((struct class_14641c458 *)(local_388)), 10, ((struct s_1434f0fc0_1 *)(&local_488)));
-            sub_140f20540(v1, ((struct class_1461bf888 *)(local_418)), ((struct class_14641c458 *)(local_388)));
-            sub_140f20b70(((struct class_1461bf888 *)(((char *)((void *)a1)) + 304)), ((struct class_1461bf888 *)(local_418)));
-            class_14641c458__dtor((struct class_14641c458 *)local_388);
+            sub_1456ea450(local_388, 10, &local_488);
+            sub_140f20540(v1, local_418, local_388);
+            sub_140f20b70((void *)a1 + 304, local_418);
+            ((struct class_14641c458 *)((struct class_14641c458 *)local_388))->dtor();
             local_488 = (uint64_t)&g_1466dfb20;
             v3 = (struct s_1450cb0e0_0 *)local_430;
             if (v3 != NULL) {

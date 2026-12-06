@@ -25,8 +25,8 @@ struct class_146377960;
 
 void sub_142db0b30(struct s_142db0b30_0 *a1, void *a2);
 void sub_142db0b80(struct s_142db0b80_0 *a1);
-uint64_t sub_142db0be0(struct s_142db0be0_0 *a1, void *a2, void *a3, uint128_t a4);
-int32_t sub_142db0c80(struct s_142db0c80_0 *a1, uint64_t a2, void *a3, uint128_t a4);
+void sub_142db0be0(struct s_142db0be0_0 *a1, void *a2, void *a3, uint128_t a4);
+void sub_142db0c80(struct s_142db0c80_0 *a1, uint64_t a2, void *a3, uint128_t a4);
 void sub_142db0d50(struct s_142db0d50_0 *a1, uint8_t a2);
 
 #ifdef __cplusplus

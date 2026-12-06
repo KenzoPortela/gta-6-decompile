@@ -9,7 +9,7 @@ struct class_146530ad0 *sub_143b9b370(struct class_146530ad0 *a1, uint32_t a2)
 {
     sub_143b9b3f0(a1);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 56);
     }
     return a1;
 }

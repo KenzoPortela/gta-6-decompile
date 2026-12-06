@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/14134e430.h"
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140003730.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140014c20.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140065f80.h"
@@ -61,7 +61,7 @@ void sub_14134e4a0(struct s_14134e4a0_0 *a1, void *a2, struct s_14134e4a0_2 *a3,
     uint32_t v1, v3, v7, v9, v16, v19, v29, v33, v35, v36, v37, v38, v40, v41;
     struct s_14134e4a0_42 *v2;
     struct s_14134e4a0_32 *v4;
-    void *v5, *v12, *v22, *v25, *v30, *v31, *v34;
+    void *v5, *v12, *v22, *v25, *v34;
     uint64_t v6, v14, v18, v26;
     struct s_14134e4a0_34 *v8;
     struct s_145490090_0 *v10;
@@ -73,6 +73,8 @@ void sub_14134e4a0(struct s_14134e4a0_0 *a1, void *a2, struct s_14134e4a0_2 *a3,
     struct s_14134e4a0_38 *v21;
     struct s_14134e4a0_41 *v27;
     struct s_14134e4a0_40 *v28;
+    struct class_14663bde0 *v30;
+    struct class_14663bde0 *v31;
     uint128_t v32;
     struct s_14134e4a0_36 *v39;
     uint8_t local_b8[24];
@@ -108,7 +110,7 @@ void sub_14134e4a0(struct s_14134e4a0_0 *a1, void *a2, struct s_14134e4a0_2 *a3,
             v6 = (uint64_t)local_98;
             goto L_b12;
         }
-        if ((uint8_t)VCALL(v5, 12)(v5, a4, local_b8)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 12))(v5, a4, local_b8)   == 0) {
             sub_1417f52e0(local_98, 1034, *(uint64_u *)(a3->f0x10_64 + 536));
             sub_1445df7b0(a3, local_98);
             v6 = (uint64_t)local_98;
@@ -223,9 +225,9 @@ void sub_14134e4a0(struct s_14134e4a0_0 *a1, void *a2, struct s_14134e4a0_2 *a3,
                                 v25 = (void *)v27->f0x8_64;
                             }
                             v30 = *(ptr_u *)&g_14abcc310;
-                            VCALL(v30, 12)(v30, v25);
+                            v30->vt->vf12__purecall(v30, v25);
                             v31 = *(ptr_u *)&g_14abcc310;
-                            VCALL(v31, 12)(v31, v27);
+                            v31->vt->vf12__purecall(v31, v27);
                             v24 = *(ptr_u *)&local_70[32];
                         }
                         v21->f0xb0_64 = (uint64_t)v23;

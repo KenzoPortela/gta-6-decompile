@@ -9,8 +9,9 @@
 void sub_1417f5380(struct s_1417f5380_0 *a1, void *a2, uint64_t a3)
 {
     uint8_t v1;
-    uint64_t v2, v3, v5, v6, v7, v8, v10;
-    void *v4, *v9;
+    uint64_t v2, v3, v5, v6, v7, v8, v10, v11;
+    void *v4;
+    struct class_14663bde0 *v9;
     uint8_t local_3d;
     uint32_t local_3c;
 
@@ -35,7 +36,7 @@ void sub_1417f5380(struct s_1417f5380_0 *a1, void *a2, uint64_t a3)
             v8 = v7 << 2;
             if (v6 != 0) {
                 v9 = *(ptr_u *)&g_14abcc310;
-                v10 = VCALL(v9, 11)(v9, v6, v8);
+                v10 = v9->vt->vf11__purecall(v9, v6, v8);
             } else {
                 local_3c = 2;
                 v10 = VCALL(v4, 10)(v4, v8, &local_3c);
@@ -45,8 +46,9 @@ void sub_1417f5380(struct s_1417f5380_0 *a1, void *a2, uint64_t a3)
         }
     }
     a1->f0x20_64 = a3;
+    v11 = a3 - v2;
     if (a3 > v2) {
-        memset((v2 << 2) + a1->f0x18_64, 0, (a3 - v2) << 2);
+        memset((v2 << 2) + a1->f0x18_64, 0, v11 << 2);
     }
     *(uint8_t *)a2 = v1;
     return;

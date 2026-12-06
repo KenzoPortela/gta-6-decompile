@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/144d9e400.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140004550.h"
 #include "unsorted/1400f64e0.h"
 #include "unsorted/14025daf0.h"
@@ -82,14 +81,14 @@ void *sub_144d9e5f0(void *a1)
     return a1;
 }
 
-uint128_t sub_144d9e610(void *a1)
+void sub_144d9e610(void *a1)
 {
     *(v256_u *)(a1 + 128) = v256(0, 0, 0, 0);
     *(v256_u *)(a1 + 96) = v256(0, 0, 0, 0);
     *(v256_u *)(a1 + 64) = v256(0, 0, 0, 0);
     *(v256_u *)(a1 + 32) = v256(0, 0, 0, 0);
     *(v256_u *)a1 = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }
 
 void sub_144d9e640(uint32_t a1, uint32_t a2, void *a3, void *a4)
@@ -120,7 +119,7 @@ uint128_t sub_144d9e6a0(void *a1, void *a2)
     return v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7));
 }
 
-uint64_t sub_144d9e710(struct s_144d9e710_0 *a1, uint32_t a2, float a3, void *a4)
+void sub_144d9e710(struct s_144d9e710_0 *a1, uint32_t a2, float a3, void *a4)
 {
     uint64_t v1;
     void *v2, *v4;
@@ -133,22 +132,21 @@ uint64_t sub_144d9e710(struct s_144d9e710_0 *a1, uint32_t a2, float a3, void *a4
         v4 = (void *)a1 + (v1 << 5);
         if ((v_fcmp_une32x4(*(uint128_t *)(v4 + 16), *(uint128_u *)a4) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
             if ((v_fcmp_une32x4(*(uint128_t *)(v4 + 32), *(uint128_u *)(a4 + 16)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
-                return v1;
+                return;
             }
         }
     }
     *(float_u *)v2 = a3;
-    v1 = v1 << 5;
-    *(v256_u *)((void *)a1 + v1 + 16) = *(v256_u *)a4;
+    *(v256_u *)((void *)a1 + (v1 << 5) + 16) = *(v256_u *)a4;
     a1->f0x220_8 = a1->f0x220_8 | 1;
-    return v1;
+    return;
 }
 
-int8_t sub_144d9e780(struct s_144d9e780_0 *a1, uint32_t a2)
+void sub_144d9e780(struct s_144d9e780_0 *a1, uint32_t a2)
 {
-    void *v1, *v8;
+    void *v1, *v7;
     v256_t v2, v3, v4;
-    uint8_t v5, v6, v7;
+    uint8_t v5, v6;
     uint8_t local_2d8[160];
     uint8_t local_238[160];
     uint8_t local_198[160];
@@ -166,49 +164,48 @@ int8_t sub_144d9e780(struct s_144d9e780_0 *a1, uint32_t a2)
     v5 = a1->f0x220_8;
     if ((v5 & 1) == 0) {
         v6 = v5;
-        v7 = v6 & 0xfe;
-        a1->f0x220_8 = v7;
-        return v7;
+        a1->f0x220_8 = v6 & 0xfe;
+        return;
     }
     sub_144d9e610(v1);
     sub_144d9e5f0(local_2d8);
     sub_144d9e5f0(local_238);
     sub_144d9e5f0(local_198);
     sub_144d9e5f0(local_f8);
-    v8 = (void *)a1 + 144;
+    v7 = (void *)a1 + 144;
     if (a1->f0x0_f32 > 0.0f) {
-        sub_140004550((void *)a1 + 16, v8, local_2d8, a2);
+        sub_140004550((void *)a1 + 16, v7, local_2d8, a2);
         sub_144d9e960(v1, a1->f0x0_32, local_2d8);
     }
     if (a1->f0x4_f32 > 0.0f) {
-        sub_140004550((void *)a1 + 48, v8, local_238, a2);
+        sub_140004550((void *)a1 + 48, v7, local_238, a2);
         sub_144d9e960(v1, a1->f0x4_32, local_238);
     }
     if (a1->f0x8_f32 > 0.0f) {
-        sub_140004550((void *)a1 + 80, v8, local_198, a2);
+        sub_140004550((void *)a1 + 80, v7, local_198, a2);
         sub_144d9e960(v1, a1->f0x8_32, local_198);
     }
     if (a1->f0xc_f32 > 0.0f) {
-        sub_140004550((void *)a1 + 112, v8, local_f8, a2);
+        sub_140004550((void *)a1 + 112, v7, local_f8, a2);
         sub_144d9e960(v1, a1->f0xc_32, local_f8);
     }
     v6 = a1->f0x220_8;
-    v7 = v6 & 0xfe;
-    a1->f0x220_8 = v7;
-    return v7;
+    a1->f0x220_8 = v6 & 0xfe;
+    return;
 }
 
-uint128_t sub_144d9e960(void *a1, float a2, void *a3)
+void sub_144d9e960(void *a1, float a2, void *a3)
 {
     uint128_t v1;
     uint128_t local_18;
 
     v1 = (uint128_t)as_u32(a2);
     local_18 = v_shuffle32x4(v1, v1, 0, 0, 0, 0);
-    return sub_144d9e980(a1, &local_18, a3);
+    sub_144d9e980(a1, &local_18, a3);
+    return;
 }
 
-uint128_t sub_144d9e980(void *a1, void *a2, void *a3)
+void sub_144d9e980(void *a1, void *a2, void *a3)
 {
     uint128_t v1;
     void *v2, *v3, *v4, *v5, *v6, *v7, *v8, *v9;
@@ -231,5 +228,5 @@ uint128_t sub_144d9e980(void *a1, void *a2, void *a3)
     *(uint128_t *)v8 = v_fmuladd32x4(v1, *(uint128_t *)(a3 + 112), *(uint128_u *)v8);
     v9 = a1 + 128;
     *(uint128_t *)v9 = v_fmuladd32x4(v1, *(uint128_t *)(a3 + 128), *(uint128_u *)v9);
-    return v1;
+    return;
 }

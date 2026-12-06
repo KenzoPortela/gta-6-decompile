@@ -10,7 +10,7 @@ void sub_145cf7040(uint64_t a1, struct class_14634d000 *a2)
         ((struct class_146348810 *)((struct class_146348810 *)a2))->ctor();
         a2->f0x10_64 = 0;
         a2->f0x18_32 = 0;
-        a2->vt = ((struct class_14634d000_vtbl *)((void *)&g_14634d000));
+        a2->vt = (void *)&g_14634d000;
     }
     return;
 }

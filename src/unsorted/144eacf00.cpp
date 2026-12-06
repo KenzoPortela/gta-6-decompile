@@ -9,7 +9,7 @@ void class_146683ce0::vf7()
 
     v1 = 240;
     do {
-        sub_144eacf30(((char *)((void *)this)) + v1);
+        sub_144eacf30((void *)this + v1);
         v1 = v1 + 752;
     } while (v1 != 0x178f0);
     return;
@@ -20,18 +20,18 @@ void sub_144eacf30(void *a1)
     void *v1, *v3;
     uint8_t v2, v4;
 
-    if (*(uint8_t *)(((char *)(a1)) + 737) != 1) {
+    if (*(uint8_t *)(a1 + 737) != 1) {
         return;
     }
-    if (*(uint8_t *)(((char *)(a1)) + 735) == 0) {
-        v1 = ((char *)(a1)) + 732;
+    if (*(uint8_t *)(a1 + 735) == 0) {
+        v1 = a1 + 732;
         v2 = *(uint8_t *)v1 + 1;
         *(uint8_t *)v1 = v2;
         if (v2 >= 2) {
-            *(uint8_t *)(((char *)(a1)) + 734) = 1;
+            *(uint8_t *)(a1 + 734) = 1;
         }
     }
-    v3 = ((char *)(a1)) + 733;
+    v3 = a1 + 733;
     v4 = *(uint8_t *)v3;
     if (v4 != 255) {
         *(uint8_t *)v3 = v4 + 1;

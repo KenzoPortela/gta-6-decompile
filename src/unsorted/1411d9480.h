@@ -14,7 +14,7 @@ struct class_14653e240;
 
 extern const uint8_t g_1461788a8[];
 
-float sub_1411d9480(struct s_1411d9480_0 *a1, float a2);
+void sub_1411d9480(struct s_1411d9480_0 *a1, float a2);
 
 #ifdef __cplusplus
 }

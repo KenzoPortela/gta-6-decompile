@@ -3,7 +3,7 @@
 #include "unsorted/145351000.h"
 #include "unsorted/1406f0740.h"
 
-uint128_t sub_145351000(struct s_145351000_0 *a1, void *a2)
+void sub_145351000(struct s_145351000_0 *a1, void *a2)
 {
     uint128_t v1, v2, v7, v8;
     float v3, v4, v6, v9;
@@ -21,7 +21,7 @@ uint128_t sub_145351000(struct s_145351000_0 *a1, void *a2)
                 v7 = (uint128_t)as_u32(v6 * *(float_u *)&g_14ab563ac);
                 v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 0, 0, 0), v2);
                 *(uint128_t *)a2 = v8;
-                return v8;
+                return;
             }
             v9 = as_f32((uint32_t)~(int32_t)-(int32_t)(v4 < 0.0f) & as_u32(f32_min_x86(1.0f, v4)));
         } else {
@@ -31,9 +31,9 @@ uint128_t sub_145351000(struct s_145351000_0 *a1, void *a2)
         v7 = (uint128_t)as_u32(v6 * *(float_u *)&g_14ab563ac);
         v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 0, 0, 0), v2);
         *(uint128_t *)a2 = v8;
-        return v8;
+        return;
     }
     v8 = u128(0xc2c80000c2c80000, 0xc2c80000c2c80000);
     *(uint128_t *)a2 = v8;
-    return v8;
+    return;
 }

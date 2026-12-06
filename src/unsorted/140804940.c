@@ -68,7 +68,7 @@ void sub_140804a30(struct s_140804a30_0 *a1)
             v4 = *(ptr_u *)(a1->f0x0_64 + (v3 << 3));
             if (v4->f0x753_8 != 1) goto continue_b6;
             if (v4->f0x751_8 != 0) goto continue_b6;
-            if ((uint8_t)VCALL(v4, 12)(v4)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 12))(v4)   != 0) {
                 sub_141702d10(v4);
             }
         continue_b6:
@@ -94,7 +94,7 @@ void sub_140804a30(struct s_140804a30_0 *a1)
         v9 = *(ptr_u *)(a1->f0x0_64 + (v8 << 3));
         if (v9->f0x753_8 != 1) goto continue_b16;
         if (v9->f0x751_8 != 0) goto continue_b16;
-        if ((uint8_t)VCALL(v9, 12)(v9)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 12))(v9)   != 0) {
             sub_140071d00(v9);
         }
     continue_b16:

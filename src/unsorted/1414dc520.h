@@ -32,6 +32,8 @@ struct s_1414dc5d0_0;
 struct s_1414dc5d0_0;
 struct s_1414dc5d0_0;
 
+extern uint8_t g_14aa27210[];
+
 void sub_1414dc520(struct s_1414dc520_0 *a1, uint32_t a2);
 void sub_1414dc5c0(struct s_1414dc5d0_0 *a1);
 void sub_1414dc5d0(struct s_1414dc5d0_0 *a1);

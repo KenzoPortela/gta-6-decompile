@@ -3,7 +3,7 @@
 #include "unsorted/141fa9b50.h"
 #include "unsorted/1400095e0.h"
 
-struct s_141fa9b50_1 *sub_141fa9b50(struct s_141fa9b50_0 *a1, struct s_141fa9b50_1 *a2)
+void sub_141fa9b50(struct s_141fa9b50_0 *a1, struct s_141fa9b50_1 *a2)
 {
     void *v1, *v8;
     uint64_t v2, v3, v4, v5, v6, v7, v9, v10;
@@ -49,5 +49,5 @@ struct s_141fa9b50_1 *sub_141fa9b50(struct s_141fa9b50_0 *a1, struct s_141fa9b50
     if (v10 != 0) {
         ((fn_t)v10)(((uint64_t)v8 + 15) & 0xfffffffffffffff0);
     }
-    return a2;
+    return;
 }

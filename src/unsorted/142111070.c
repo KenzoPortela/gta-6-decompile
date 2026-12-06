@@ -3,9 +3,9 @@
 #include "unsorted/142111070.h"
 #include "unsorted/144ea3070.h"
 
-void class_146678a40__vf3(uint64_t a1, void *a2)
+uint64_t class_146678a40__vf3(uint64_t a1, void *a2)
 {
     sub_144ea3380(*(uint64_u *)a2, 0x10004);
     sub_144ea3380(*(uint64_u *)a2, 0x1000000);
-    sub_144ea3380(*(uint64_u *)a2, 0x1000002); return;
+    return sub_144ea3380(*(uint64_u *)a2, 0x1000002);
 }

@@ -4,28 +4,28 @@
 #include "unsorted/141453290.h"
 #include "unsorted/143507f80.h"
 
-void sub_141453200(struct s_141453200_0 *a1, uint8_t a2)
+int32_t sub_141453200(struct s_141453200_0 *a1, uint8_t a2)
 {
-    uint32_t v1, v3, v5;
-    void *v2, *v4;
+    uint32_t v1, v2, v4, v6, v7;
+    void *v3, *v5;
 
-    v1 = a1->f0x7358_32 + 1;
-    a1->f0x7358_32 = v1;
-    if (v1 >= a1->f0x2b4_32) {
-        return;
+    v1 = atomic_add32((uint64_t)&a1->f0x7358_32, 1);
+    v2 = v1 + 1;
+    if (v2 >= a1->f0x2b4_32) {
+        return v2;
     }
-    v2 = (void *)a1 + 120;
-    v3 = v1;
+    v3 = (void *)a1 + 120;
+    v4 = v2;
     do {
-        v4 = (void *)(a1->f0x2c0_64 + (uint64_t)v3 * 96);
-        if (*(uint64_u *)(v4 + 32) == 0) {
-            sub_143510550(a1, v2, a2, v4);
+        v5 = (void *)(a1->f0x2c0_64 + (uint64_t)v4 * 96);
+        if (*(uint64_u *)(v5 + 32) == 0) {
+            sub_143510550(a1, v3, a2, v5);
         } else {
-            sub_141453290(a1, v2, a2, v4);
+            sub_141453290(a1, v3, a2, v5);
         }
-        v5 = a1->f0x7358_32 + 1;
-        a1->f0x7358_32 = v5;
-        v3 = v5;
-    } while (v3 < a1->f0x2b4_32);
-    return;
+        v6 = atomic_add32((uint64_t)&a1->f0x7358_32, 1);
+        v7 = v6 + 1;
+        v4 = v7;
+    } while (v4 < a1->f0x2b4_32);
+    return v7;
 }

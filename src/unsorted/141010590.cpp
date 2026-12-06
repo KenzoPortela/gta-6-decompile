@@ -15,15 +15,15 @@ void sub_141010590(struct class_1466d18e0 *a1, void *a2)
     return;
 }
 
-void sub_1410105a0(struct class_1466d18e0 *a1, void *a2)
+uint64_t sub_1410105a0(struct class_1466d18e0 *a1, void *a2)
 {
-    ((struct class_1466d18e0 *)(a1))->ctor(a2); return;
+    return ((struct class_1466d18e0 *)(a1))->ctor(a2);
 }
 
 struct class_1466d18e0 *class_1466d18e0::ctor(void *a2)
 {
     ((struct class_1466d1700 *)((struct class_1466d1700 *)this))->ctor();
-    this->vt = ((struct class_1466d18e0_vtbl *)((void *)&g_1466d18e0));
+    this->vt = (void *)&g_1466d18e0;
     ((struct class_1466d0fd0 *)((struct class_1466d0fd0 *)((uint64_t)this + 8)))->ctor(a2);
     return this;
 }

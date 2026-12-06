@@ -4,13 +4,13 @@
 #include "unsorted/14004c170.h"
 #include "unsorted/144e982b0.h"
 
-void sub_145edb8a0(void *a1, uint64_t a2, struct s_144e98350_1 *a3)
+uint64_t sub_145edb8a0(void *a1, uint64_t a2, struct s_144e98350_1 *a3)
 {
     uint64_t v1;
 
     v1 = *(uint64_u *)a1;
     if (v1 != (uint64_t)sub_144e98340) {
-        ((fn_t)v1)(a2, a3, a3); return;
+        return ((fn_t)v1)(a2, a3, a3);
     }
-    sub_144e98340(a2, a3); return;
+    return sub_144e98340(a2, a3);
 }

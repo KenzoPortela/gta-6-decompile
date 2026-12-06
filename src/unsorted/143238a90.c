@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143238a90.h"
-#include "unsorted/140aa5ec0.h"
+#include "unsorted/1404f4bb0.h"
 
 void sub_143238a90(struct s_143238a90_0 *a1, void *a2)
 {
@@ -10,10 +10,9 @@ void sub_143238a90(struct s_143238a90_0 *a1, void *a2)
     uint128_t v5;
 
     v1 = (float)(int32_t)(*(uint32_u *)&g_14a958380 - a1->f0x10_32) / (float)(int32_t)a1->f0x14_32;
+    v2 = v1;
     if (!(v1 > 1.0f)) {
-        if (!(0.0f > v1)) {
-            v2 = v1;
-        } else {
+        if (0.0f > v1) {
             v2 = 0.0f;
         }
     } else {

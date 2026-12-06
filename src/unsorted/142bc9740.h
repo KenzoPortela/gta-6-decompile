@@ -3,8 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#include "unsorted/140018d40.h"
-#define s_142bc9740_0 s_1400199d0_0
+#include "unsorted/140018bd0.h"
 #define s_142bc97e0_2 s_140ac6850_1
 #define s_142bc99e0_2 s_140ac6850_1
 #define s_142bc97e0_32 s_140384c90_32
@@ -28,11 +27,13 @@ struct class_14633ceb0 * deleting_dtor(uint32_t a2); void vf2(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14633ceb0) == 64, "");
+#define s_142bc9740_0 class_14633aab0
 #define s_142bc97e0_0 class_14633ceb0
 #define s_142bc99e0_0 class_14633ceb0
 
 struct class_14633ceb0;
-struct s_1400199d0_0;
+#define s_142bc9740_0 class_14633aab0
+struct class_14633aab0;
 struct s_140ac6850_1;
 struct s_140ac6850_1;
 struct s_140005a50_0;
@@ -41,7 +42,7 @@ extern const uint8_t g_14633ceb0[];
 
 int8_t sub_142bc9740(struct s_142bc9740_0 *a1, uint32_t a2, struct s_142bc97e0_2 *a3);
 uint64_t sub_142bc97e0(struct class_14633ceb0 *a1, uint32_t a2, struct s_142bc97e0_2 *a3);
-uint64_t sub_142bc99e0(struct class_14633ceb0 *a1, uint32_t a2, struct s_142bc99e0_2 *a3);
+void sub_142bc99e0(struct class_14633ceb0 *a1, uint32_t a2, struct s_142bc99e0_2 *a3);
 int32_t sub_142bca420(uint32_t a1, void *a2, struct s_142bca420_2 *a3);
 
 #ifdef __cplusplus

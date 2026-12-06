@@ -110,10 +110,10 @@ struct s_145306bf0_1;
 #define s_145306e20_0 class_14667ad00
 struct class_14667ad00;
 
-void sub_145306a70(struct s_145306a70_0 *a1, struct s_145306a70_1 *a2);
+uint64_t sub_145306a70(struct s_145306a70_0 *a1, struct s_145306a70_1 *a2);
 void sub_145306bf0(struct s_145306bf0_0 *a1, struct s_145306bf0_1 *a2);
 int8_t sub_145306d00(struct s_145306d00_0 *a1);
-uint64_t sub_145306d30(struct s_145306d30_0 *a1, uint16_t a2, struct s_145306d30_2 *a3);
+void sub_145306d30(struct s_145306d30_0 *a1, uint16_t a2, struct s_145306d30_2 *a3);
 int32_t sub_145306e20(struct s_145306e20_0 *a1);
 
 #ifdef __cplusplus

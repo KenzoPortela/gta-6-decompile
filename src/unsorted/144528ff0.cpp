@@ -34,7 +34,7 @@ int32_t class_146627bd0::vf7()
     }
     v2 = 0;
     do {
-        sub_140b5f470(this, ((struct s_140b5f470_1 *)(*(uint64_u *)(this->f0x558_64 + (v2 << 3)))));
+        sub_140b5f470(this, *(uint64_u *)(this->f0x558_64 + (v2 << 3)));
         v2 = v2 + 1;
     } while (v2 < this->f0x554_32);
 L_b11:
@@ -44,7 +44,7 @@ L_b11:
     v3 = 0;
     v4 = 1;
     do {
-        v5 = sub_1401276e0(((struct class_146627d10 *)(*(uint64_u *)(this->f0x548_64 + (v3 << 3)))));
+        v5 = sub_1401276e0(*(uint64_u *)(this->f0x548_64 + (v3 << 3)));
         if ((uint32_t)v5 == 0) {
             v4 = v5;
         } else {

@@ -35,6 +35,7 @@ int8_t sub_14283ef00(struct s_14283ef00_0 *a1, uint8_t a2)
     struct s_14283ef00_33 *v3;
     struct s_144ef66b0_0 *v4;
     uint64_t v6;
+    uint8_t v16;
 
     v1 = (struct s_14283ef00_32 *)a1->f0x268_64;
     if ((uint8_t)sub_14283f010(v1, a2) == 0) {
@@ -65,8 +66,9 @@ int8_t sub_14283ef00(struct s_14283ef00_0 *a1, uint8_t a2)
                 v13 = v12 <= v9 ? v9 : v12;
                 v14 = v8 > v13 ? v8 : v13;
                 v15 = (uint32_t)v6 > v7 ? (uint32_t)v6 : v7;
+                v16 = 1;
                 if ((v15 <= v14 ? v14 : v15) + v5 < *(uint32_u *)&g_14abbef40) {
-                    return 1;
+                    return v16;
                 }
             }
         }

@@ -25,7 +25,7 @@ int8_t sub_1406133c0(struct s_1406133c0_0 *a1)
     }
     if ((uint8_t)sub_140613430(v1) != 0) {
         v2 = (struct s_1406133c0_32 *)sub_14523f8e0(a1->f0x10_64);
-        if ((uint8_t)VCALL(v2, 0)(v2, 0x29122bf0)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0x29122bf0)   != 0) {
             v3 = (struct s_141a67720_0 *)v2->f0x108_64;
             if (v3 != NULL) {
                 sub_1456cdd10(v3);

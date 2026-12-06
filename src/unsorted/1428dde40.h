@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1428ddfe0_0 s_1428dde80_0
 #define s_1428de000_0 s_14096a420_0
-#define s_1428de050_0 s_14267f800_32
+#define s_1428de050_0 s_14267f800_16
 #define s_1428de070_0 s_140003c30_33
 #define s_1428de090_0 s_140150ab0_32
 #define s_1428de230_0 s_140be1380_0
@@ -120,7 +120,7 @@ struct s_1428ddf00_0;
 struct s_1428dde80_0;
 struct s_14096a420_0;
 struct s_1428de020_0;
-struct s_14267f800_32;
+struct s_14267f800_16;
 struct s_140003c30_33;
 struct s_140150ab0_32;
 struct s_1428de0d0_0;
@@ -130,18 +130,18 @@ struct s_1428de1e0_0;
 struct s_1428de200_0;
 struct s_140be1380_0;
 
-void sub_1428dde40(void);
+struct s_1428dde80_0 *sub_1428dde40(void);
 void sub_1428dde70(uint64_t a1, struct s_1428dde80_0 *a2);
 struct s_1428dde80_0 *sub_1428dde80(struct s_1428dde80_0 *a1);
 struct s_1428ddf00_0 *sub_1428ddf00(struct s_1428ddf00_0 *a1);
 void sub_1428ddfe0(struct s_1428ddfe0_0 *a1);
-void sub_1428de000(struct s_1428de000_0 *a1);
-void sub_1428de020(struct s_1428de020_0 *a1);
+uint64_t sub_1428de000(struct s_1428de000_0 *a1);
+uint64_t sub_1428de020(struct s_1428de020_0 *a1);
 float sub_1428de050(struct s_1428de050_0 *a1);
 uint128_t sub_1428de070(struct s_1428de070_0 *a1);
 uint128_t sub_1428de090(struct s_1428de090_0 *a1);
-uint128_t sub_1428de0d0(struct s_1428de0d0_0 *a1);
-void sub_1428de140(struct s_1428de140_0 *a1);
+void sub_1428de0d0(struct s_1428de0d0_0 *a1);
+uint64_t sub_1428de140(struct s_1428de140_0 *a1);
 int32_t sub_1428de190(struct s_1428de190_0 *a1);
 void sub_1428de1e0(struct s_1428de1e0_0 *a1);
 void sub_1428de200(struct s_1428de200_0 *a1);

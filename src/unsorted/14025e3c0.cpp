@@ -27,7 +27,9 @@ void sub_14025e3c0(struct s_14025e3c0_0 *a1)
     struct class_1466383e0 *v2, *v5, *v32, *v36, *v37;
     struct s_14025e3c0_32 *v7;
     uint64_t v8, v9, v11, v12, v13, v14, v16, v17, v29, v30, v34, v38, v40, v42, v43;
-    void *v10, *v15, *v18, *v19, *v22, *v31, *v33, *v35;
+    void *v10, *v19, *v22, *v31, *v33, *v35;
+    struct class_14663bde0 *v15;
+    struct class_14663bde0 *v18;
     struct class_1466321a0 *v20, *v26;
     struct s_14025e3c0_33 *v21;
     struct class_14663fb60 *v23;
@@ -50,7 +52,7 @@ void sub_14025e3c0(struct s_14025e3c0_0 *a1)
     if (v2 == NULL) {
         return;
     }
-    if ((uint8_t)v2->vt->vf1(v2)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))v2->vt->vf1)(v2)   != 0) {
         return;
     }
     v3 = a1->f0x78_32;
@@ -78,8 +80,8 @@ void sub_14025e3c0(struct s_14025e3c0_0 *a1)
                     v14 = 0;
                     goto L_b24;
                 }
-                v15 = *(ptr_u *)&g_14abcc310;
-                VCALL(v15, 12)(v15, v13);
+                v15 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
+                v15->vt->vf12__purecall(v15, v13);
                 v16 = 0;
                 v14 = 0;
             } else {
@@ -89,8 +91,8 @@ void sub_14025e3c0(struct s_14025e3c0_0 *a1)
                     local_5c = 2;
                     v16 = VCALL(v10, 10)(v10, v14, &local_5c);
                 } else {
-                    v18 = *(ptr_u *)&g_14abcc310;
-                    v16 = VCALL(v18, 11)(v18, v17, v14);
+                    v18 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
+                    v16 = v18->vt->vf11__purecall(v18, v17, v14);
                 }
             }
             v7->f0x0_64 = v16;

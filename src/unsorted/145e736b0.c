@@ -22,9 +22,10 @@
 #include "unsorted/144852cd0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145e736b0(void)
+int32_t sub_145e736b0(void)
 {
     v256_t v1;
+    uint64_t v2;
 
     v1 = *(v256_t *)&g_1461817c0;
     *(uint32_u *)&g_149e58260 = 0;
@@ -84,8 +85,8 @@ void sub_145e736b0(void)
     *(uint8_t *)&g_149e5856f = 0;
     *(uint128_u *)&g_149e58558 = 0;
     *(uint32_u *)&g_149e58568 = 0;
-    atexit(sub_144852ce0);
+    v2 = atexit(sub_144852ce0);
     *(v256_u *)&g_149e58580 = v256(0, 0, 0, 0);
     *(v256_u *)&g_149e585a0 = v256(0, 0, 0, 0);
-    return;
+    return v2;
 }

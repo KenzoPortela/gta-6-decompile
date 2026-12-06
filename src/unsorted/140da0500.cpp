@@ -22,14 +22,14 @@ void sub_140da0510(struct class_146324550 *a1)
     if (*(uint64_u *)&g_14ab6c850 == (uint64_t)a1) {
         return;
     }
-    v1 = ((struct class_1461d20e0 *)(*(ptr_u *)&g_14ab6c858));
-    if (__builtin_expect(!!(v1 == NULL), 0)) {
+    v1 = *(ptr_u *)&g_14ab6c858;
+    if (v1 == NULL) {
         *(ptr_u *)&g_14ab6c858 = a1;
     } else {
         v1->f0x18_64 = (uint64_t)a1;
         a1->f0x20_64 = *(uint64_u *)&g_14ab6c858;
         *(ptr_u *)&g_14ab6c858 = a1;
-        if (__builtin_expect(!!(*(uint64_u *)&g_14ab6c850 != 0), 1)) {
+        if (*(uint64_u *)&g_14ab6c850 != 0) {
             *(uint64_u *)&g_14ab6c860 = *(uint64_u *)&g_14ab6c860 + 1;
             return;
         }

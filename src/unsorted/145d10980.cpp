@@ -13,10 +13,10 @@ struct class_14637c050 *class_14637c050::vf2(uint32_t a2)
 {
     struct s_145d10980_32 *v1;
 
-    this->vt = ((struct class_14637c050_vtbl *)((void *)&g_146380640));
+    this->vt = (void *)&g_146380640;
     ((struct class_14637d140 *)((struct class_14637d140 *)this))->ctor_2();
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_147c342c0));
+        v1 = *(ptr_u *)&g_147c342c0;
         sub_14551cc70(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);

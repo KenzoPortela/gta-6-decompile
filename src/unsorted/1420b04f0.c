@@ -116,11 +116,14 @@ void sub_1420b04f0(void *a1, uint32_t a2)
         v46 = *(ptr_u *)&g_149aa4180;
         v47 = v45 & 0x1ffff;
         v48 = *(uint32_u *)(v46->f0x28_64 + ((uint64_t)v47 << 2));
-        if ((v45 ^ v48) <= 0x1ffff && (v49 = v46->f0x30_32, (v48 & v49) == v49)) {
-            v50 = (void *)v46->f0x0_64;
-            if (v50 != NULL) {
-                sub_141895090(*(uint64_u *)&g_14a9b3e18, v50 + v47 * v46->f0x8_32);
-                *(uint32_u *)v44 = 0x1ffff;
+        if ((v45 ^ v48) <= 0x1ffff) {
+            v49 = v46->f0x30_32;
+            if ((v48 & v49) == v49) {
+                v50 = (void *)v46->f0x0_64;
+                if (v50 != NULL) {
+                    sub_141895090(*(uint64_u *)&g_14a9b3e18, v50 + v47 * v46->f0x8_32);
+                    *(uint32_u *)v44 = 0x1ffff;
+                }
             }
         }
     }

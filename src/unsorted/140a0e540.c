@@ -15,6 +15,7 @@ void sub_140a0e540(void *a1, void *a2, uint32_t a3)
 void sub_140a0e560(struct s_140a0e560_0 *a1, void *a2)
 {
     struct s_140a0e560_32 *v1;
+    uint32_t v2;
 
     if ((uint8_t)sub_1404f36f0(a1->f0x20_64) == 0) {
         *(uint128_u *)a2 = 0;
@@ -22,7 +23,7 @@ void sub_140a0e560(struct s_140a0e560_0 *a1, void *a2)
         v1 = (struct s_140a0e560_32 *)a1->f0x28_64;
         *(uint128_u *)a2 = *(uint128_u *)&a1->f0x20_64;
         if (v1 != NULL) {
-            v1->f0x8_32 = v1->f0x8_32 + 1;
+            v2 = atomic_add32((uint64_t)&v1->f0x8_32, 1);
         }
     }
     return;

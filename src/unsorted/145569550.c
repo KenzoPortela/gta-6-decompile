@@ -6,19 +6,18 @@
 #include "unsorted/1414a06c0.h"
 #include "unsorted/1454793f0.h"
 
-uint64_t sub_145569550(struct s_145569550_0 *a1, struct s_145569550_1 *a2, uint8_t a3, uint32_t a4, uint64_t a5)
+void sub_145569550(struct s_145569550_0 *a1, struct s_145569550_1 *a2, uint8_t a3, uint32_t a4, uint64_t a5)
 {
     struct s_145569550_32 *v1;
-    uint64_t v2, v5, v8, v16, v19;
+    uint64_t v2, v5, v8, v16, v19, v26;
     struct s_145569550_33 *v3, *v4;
-    void *v6, *v7, *v9, *v10, *v11, *v12, *v13, *v14, *v17, *v18, *v20, *v21, *v22, *v23, *v24, *v25,
-        *v26;
+    void *v6, *v7, *v9, *v10, *v11, *v12, *v13, *v14, *v17, *v18, *v20, *v21, *v22, *v23, *v24, *v25;
     uint8_t v15;
     uint32_t v27, v28;
 
     v1 = (struct s_145569550_32 *)a5;
     if (v1 == NULL) {
-        return sub_1454793f0(a2, a1, a3, a4);
+        sub_1454793f0(a2, a1, a3, a4); return;
     }
     if (a1->f0x12330_64 != (uint64_t)v1) {
         a1->f0x12330_64 = (uint64_t)v1;
@@ -95,8 +94,8 @@ uint64_t sub_145569550(struct s_145569550_0 *a1, struct s_145569550_1 *a2, uint8
         a1->f0x12328_64 = (uint64_t)v3;
         a1->f0x12520_64 = a1->f0x12520_64 | v16;
     }
-    v26 = (void *)(a2->f0xc70_64 + (uint64_t)(((*(uint32_u *)(a2->f0xc68_64 + ((uint64_t)a3 << 2)) >> 15) & 0x1ff) + a4) * 24);
-    a1->f0x12748_64 = (uint64_t)v26;
+    v26 = a2->f0xc70_64 + (uint64_t)(((*(uint32_u *)(a2->f0xc68_64 + ((uint64_t)a3 << 2)) >> 15) & 0x1ff) + a4) * 24;
+    a1->f0x12748_64 = v26;
     if ((*(uint8_t *)(v26 + 10) & 8) != 0) {
         v27 = *(uint8_t *)(v26 + 9);
         v28 = a1->f0x12368_32;
@@ -105,7 +104,6 @@ uint64_t sub_145569550(struct s_145569550_0 *a1, struct s_145569550_1 *a2, uint8
             a1->f0x12520_64 = ((uint32_t)(a1->f0x123e8_32 != v27) << 25) | (a1->f0x12520_64 & 0xfffffffffdffffff);
         }
         a1->f0x12758_32 = v28;
-        v26 = (void *)a1;
     }
-    return (uint64_t)v26;
+    return;
 }

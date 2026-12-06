@@ -23,8 +23,8 @@ int32_t sub_144ab6010(struct s_144ab6010_0 *a1, uint32_t a2, uint32_t a3, uint32
     if (v1 != 0) {
         v3 = (struct s_1457dfe60_1 *)sub_140d35050(local_30);
         if (v3 != NULL) {
-            sub_1424ef550(v3, a2, 1, a4);
             v4 = (rbp & 0xffffffffffffff00) | 1;
+            sub_1424ef550(v3, a2, 1, a4);
             sub_1432e87b0(a3);
             return v4;
         }

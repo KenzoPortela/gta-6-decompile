@@ -5,12 +5,11 @@
 #include "unsorted/14121aa40.h"
 #include "unsorted/14121ac60.h"
 
-void sub_14121a990(struct s_14121a990_0 *a1)
+uint64_t sub_14121a990(struct s_14121a990_0 *a1)
 {
-    struct s_14121a990_32 *v1;
-    uint32_t v2, v4, v8;
+    struct s_14121a990_32 *v1, *v6;
+    uint32_t v2, v4, v7;
     uint8_t v3, v5;
-    uint64_t v6, v7;
 
     v1 = (struct s_14121a990_32 *)a1->f0x40_64;
     v2 = v1->f0x34_32;
@@ -24,12 +23,12 @@ void sub_14121a990(struct s_14121a990_0 *a1)
     __unknown("unlifted vcvtph2ps",   *(uint16_u *)(a1->f0x40_64 + 238));
     sub_14121aa40(a1);
     sub_14121ac60(a1);
-    v6 = a1->f0x40_64 + 36;
-    *(uint8_t *)v6 = *(uint8_t *)v6 | 1;
+    v6 = (struct s_14121a990_32 *)a1->f0x40_64;
+    v6->f0x24_8 = v6->f0x24_8 | 1;
     if (v5 != 0) {
-        v7 = a1->f0x40_64 + 52;
-        v8 = *(uint32_u *)v7;
-        *(uint32_u *)v7 = ((v8 & 0xffcfffff) ^ ((uint32_t)(v3 ^ (uint8_t)v8) & 1)) | v4;
+        v6 = (struct s_14121a990_32 *)a1->f0x40_64;
+        v7 = v6->f0x34_32;
+        v6->f0x34_32 = ((v7 & 0xffcfffff) ^ ((uint32_t)(v3 ^ (uint8_t)v7) & 1)) | v4;
     }
-    return;
+    return (uint64_t)v6;
 }

@@ -20,7 +20,7 @@ int32_t sub_1454c6af0(struct s_1454c6af0_0 *a1)
 
     v1 = (void *)a1->f0x1250_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 42)(v1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 42))(v1)   == 0) {
             return 0;
         }
     }
@@ -40,7 +40,8 @@ int32_t sub_1454c6af0(struct s_1454c6af0_0 *a1)
         if (v5 == 0x1ffff) goto continue_1454c6b95;
         v6 = v5 & 0x1ffff;
         v7 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v6 << 2));
-        if ((~v7 & v3->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_1454c6b95;
+        if ((~v7 & v3->f0x30_32) != 0) goto continue_1454c6b95;
+        if ((v7 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_1454c6b95;
         v8 = (void *)v3->f0x0_64;
         if (v8 == NULL) goto continue_1454c6b95;
         v9 = (struct s_144f02e30_0 *)sub_144f02de0(*(uint32_u *)(v8 + v6 * v3->f0x8_32 + 156));

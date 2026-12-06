@@ -42,7 +42,7 @@ extern "C" {
 #define s_14280f760_32 s_140a25a10_32
 #define s_14280f760_34 s_140613c50_34
 #define s_14280fb60_32 s_140001550_32
-#define s_14280fb60_33 s_1400bf940_32
+#define s_14280fb60_33 s_1400bf940_16
 #define s_14280fb60_34 s_140001440_34
 #define s_14280fb60_35 s_140003a10_33
 #define s_14280fb60_36 s_14001a000_35
@@ -54,6 +54,7 @@ extern "C" {
 #define s_14280ff60_38 s_1400b3140_34
 #define s_142810230_33 s_14014da20_41
 #define s_142810270_33 s_1400b3140_34
+#define s_142810330_16 s_1401a8fa0_52
 #define s_142810330_32 s_1401a8fa0_52
 #define s_142810390_32 s_140218480_32
 #define s_142810390_33 s_1400b2080_32
@@ -68,7 +69,7 @@ extern "C" {
 #define s_1428109c0_32 s_14078daa0_46
 #define s_142810ba0_33 s_14048b700_56
 #define s_142810ba0_36 s_140001440_34
-#define s_142810d00_2 s_1400044d0_32
+#define s_142810d00_2 s_1400044d0_16
 #define s_142810d00_32 s_1403b85a0_0
 #define s_142810d00_33 s_140006c10_32
 #define s_142810e20_32 s_1428102b0_32
@@ -82,6 +83,7 @@ extern "C" {
 #define s_14068ab70_0 s_1400016d0_33
 #define s_140d10720_0 s_1400016d0_33
 #define s_1439f0430_0 s_1405b6780_0
+#define s_1439f0490_0 s_1439ed1e0_0
 #define s_14504fd40_0 s_1400016d0_33
 #define s_145302dc0_1 s_1400016d0_33
 
@@ -268,8 +270,9 @@ struct s_1428109e0_0;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 struct s_1405b6780_0;
+struct s_1439ed1e0_0;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
@@ -297,10 +300,10 @@ extern uint32_t g_1478b1bd8;
 extern uint8_t g_148528179[];
 
 int32_t sub_14280ecf0(struct s_14280ecf0_0 *a1, void *a2);
-void *sub_14280ed60(struct s_14280ee20_0 *a1, uint8_t a2);
+struct s_1439f0490_0 *sub_14280ed60(struct s_14280ee20_0 *a1, uint8_t a2);
 void sub_14280edc0(struct s_14280f010_1 *a1, uint8_t a2, struct s_1439f0430_0 *a3);
 void sub_14280ee20(struct s_14280ee20_0 *a1);
-int32_t sub_14280ee90(uint64_t a1);
+int32_t sub_14280ee90(void);
 void sub_14280ef00(struct s_14280ef00_0 *a1);
 int32_t sub_14280ef50(void *a1, uint32_t a2, uint32_t a3);
 int32_t sub_14280ef60(struct s_1439f0430_0 *a1);
@@ -311,10 +314,10 @@ int32_t sub_14280f140(struct s_14280f140_0 *a1, void *a2);
 void sub_14280f380(struct s_14068ab70_0 *a1, struct s_14280f380_1 *a2);
 int8_t sub_14280f460(uint32_t a1, uint32_t a2);
 struct class_146727710 *sub_14280f490(struct class_146727710 *a1, uint32_t a2);
-void sub_14280f4c0(void);
+struct class_1462f8f10 *sub_14280f4c0(void);
 void sub_14280f4f0(uint64_t a1, struct class_1462f8f10 *a2);
 struct class_14659e650 *sub_14280f500(void);
-void sub_14280f510(void);
+struct class_1462f8f30 *sub_14280f510(void);
 void sub_14280f540(uint64_t a1, struct class_1462f8f30 *a2);
 void sub_14280f760(struct class_1462f8f30 *a1);
 void sub_14280f840(struct s_14280f840_0 *a1);

@@ -21,7 +21,7 @@ int8_t sub_1402eca50(void)
     v3 = *(ptr_u *)&g_149edb180;
     if (v3 == NULL || (v3->f0x94_8 & 1) == 0) {
         v4 = *(ptr_u *)&g_149edb188;
-        if (__builtin_expect(!!(v4 == NULL || (v4->f0x94_8 & 1) == 0), 1)) {
+        if (v4 == NULL || (v4->f0x94_8 & 1) == 0) {
             return 1;
         }
     }

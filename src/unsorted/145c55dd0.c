@@ -11,6 +11,7 @@ void sub_145c55dd0(struct s_145c55dd0_0 *a1, struct s_145c55dd0_1 *a2)
 {
     uint64_t v1, v3, v4, v5;
     uint32_t v2;
+    uint16_t v6;
     uint8_t local_20[12];
 
     v1 = a1->f0x238_64 + 7552;
@@ -29,7 +30,7 @@ void sub_145c55dd0(struct s_145c55dd0_0 *a1, struct s_145c55dd0_1 *a2)
         do {
             v4 = v3 + 1;
             v5 = *(uint64_u *)((void *)a2 + (v3 << 3) + 16) + 8;
-            *(uint16_u *)v5 = *(uint16_u *)v5 + 1;
+            v6 = atomic_add16(v5, 1);
             v3 = v4;
         } while (v3 < a2->f0xa_8);
     }

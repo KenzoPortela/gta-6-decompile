@@ -33,11 +33,11 @@ struct class_1462e6510;
 
 extern uint8_t g_1468fdcd0;
 
-int8_t sub_142671940(void);
+void sub_142671940(void);
 __regs_t sub_142671960(struct s_142671960_0 *a1);
 int8_t sub_142671b70(uint32_t a1);
 void sub_142671ba0(void);
-int8_t sub_142671d70(void);
+void sub_142671d70(void);
 
 #ifdef __cplusplus
 }

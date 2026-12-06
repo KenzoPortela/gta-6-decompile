@@ -7,7 +7,7 @@
 #include "unsorted/144f200a0.h"
 #include "unsorted/14525ad80.h"
 
-void class_14635e8a0__vf19(uint64_t a1, struct s_142cd84c0_1 *a2)
+struct s_14525b0a0_0 *class_14635e8a0__vf19(uint64_t a1, struct s_142cd84c0_1 *a2)
 {
     struct s_142cd84c0_32 *v1;
     uint32_t v2, v5, v6;
@@ -33,7 +33,7 @@ void class_14635e8a0__vf19(uint64_t a1, struct s_142cd84c0_1 *a2)
     }
     v7 = (struct s_14525b0a0_0 *)sub_144f200a0(v1->f0x68_32);
     if (v3 == NULL || v7 == NULL) {
-        return;
+        return v7;
     }
-    sub_1435fd970(v3->f0x9c_32, v7, v3); return;
+    return sub_1435fd970(v3->f0x9c_32, v7, v3);
 }

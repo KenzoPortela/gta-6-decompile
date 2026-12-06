@@ -7,9 +7,9 @@
 struct class_1461ae860 *class_1461ae860::ctor()
 {
     this->f0x28_64 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 8) = v256(0, 0, 0, 0);
     ((struct class_1461ae6b0 *)((struct class_1461ae6b0 *)this))->ctor();
-    this->vt = ((struct class_1461ae860_vtbl *)((void *)&g_1461ae860));
+    this->vt = (void *)&g_1461ae860;
     this->f0x30_64 = 6;
     this->f0x38_16 = 1;
     return this;

@@ -33,7 +33,7 @@ void sub_141c9e400(struct s_141c9e400_0 *a1)
         v9 = v8 + 8;
         memmove(v8, v9, v7 + ((uint64_t)*(uint32_u *)&g_147efe954 << 3) - (uint64_t)v9);
         *(uint32_u *)&g_147efe954 = *(uint32_u *)&g_147efe954 - 1;
-        if ((uint8_t)VCALL(v4, 3)(v4)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 3))(v4)   == 0) {
             return;
         }
         VCALL(v4, 0)(v4, 1); return;

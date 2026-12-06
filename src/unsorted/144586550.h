@@ -60,11 +60,11 @@ struct s_144586820_0;
 struct s_140303700_1;
 
 void sub_144586550(struct s_144586580_0 *a1, void *a2);
-float sub_144586580(struct s_144586580_0 *a1, struct s_144586580_1 *a2);
+void sub_144586580(struct s_144586580_0 *a1, struct s_144586580_1 *a2);
 void sub_144586820(struct s_144586820_0 *a1, struct s_144586820_1 *a2);
-float sub_144586cd0(struct s_144586cd0_0 *a1, struct s_144586cd0_1 *a2, float a3, float a4, uint32_t a5, uint32_t a6);
-float sub_144586d50(struct s_144586d50_0 *a1);
-float sub_144586d80(struct s_144586d80_0 *a1, struct s_144586d80_1 *a2, struct s_144586d80_2 *a3);
+void sub_144586cd0(struct s_144586cd0_0 *a1, struct s_144586cd0_1 *a2, float a3, float a4, uint32_t a5, uint32_t a6);
+void sub_144586d50(struct s_144586d50_0 *a1);
+void sub_144586d80(struct s_144586d80_0 *a1, struct s_144586d80_1 *a2, struct s_144586d80_2 *a3);
 
 #ifdef __cplusplus
 }

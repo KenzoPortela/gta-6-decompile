@@ -38,7 +38,12 @@ int32_t sub_145cc2700(struct s_145cc2700_0 *a1, struct s_145cc2700_1 *a2)
         return 7;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-    if (((v4 >> 17) & 0x3ff) != v1 >> 22 || (v5 = v3->f0x30_32, (v4 & v5) != v5)) {
+    if (((v4 >> 17) & 0x3ff) != v1 >> 22) {
+        sub_140d27cf0(a1, a2);
+        return 7;
+    }
+    v5 = v3->f0x30_32;
+    if ((v4 & v5) != v5) {
         sub_140d27cf0(a1, a2);
         return 7;
     }

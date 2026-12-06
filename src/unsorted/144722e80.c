@@ -6,47 +6,49 @@
 #include "unsorted/1401272f0.h"
 #include "unsorted/142f4e0f0.h"
 
-void sub_144722e80(struct s_144722e80_0 *a1)
+uint64_t sub_144722e80(struct s_144722e80_0 *a1)
 {
-    uint32_t v1, v3, v4, v5, v7, v9, v10;
+    uint32_t v1, v3, v4, v5, v6, v8, v10, v11;
     struct s_144722e80_32 *v2;
-    void *v6, *v11, *v12, *v13;
-    struct s_144722e80_33 *v8;
+    uint64_t v7;
+    struct s_144722e80_33 *v9;
+    void *v12, *v13, *v14;
     uint128_t local_28;
 
     v1 = a1->f0x0_32;
     if (v1 == 0x1ffff) {
-        return;
+        return v1;
     }
     v2 = *(ptr_u *)&g_14a02ceb8;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((v1 ^ v4) > 0x1ffff) {
-        return;
+    v5 = v1 ^ v4;
+    if (v5 > 0x1ffff) {
+        return v5;
     }
-    v5 = v2->f0x30_32;
-    if ((v4 & v5) != v5) {
-        return;
+    v6 = v2->f0x30_32;
+    if ((v4 & v6) != v6) {
+        return v6;
     }
-    v6 = (void *)v2->f0x0_64;
-    if (v6 == NULL) {
-        return;
+    v7 = v2->f0x0_64;
+    if (v7 == 0) {
+        return v7;
     }
-    v7 = a1->f0x4_32;
-    if (v7 == 0x1ffff) {
-        return;
+    v8 = a1->f0x4_32;
+    if (v8 == 0x1ffff) {
+        return v7;
     }
-    v8 = *(ptr_u *)&g_14abb6918;
-    v9 = v7 & 0x1ffff;
-    v10 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2));
-    if ((~v10 & v8->f0x30_32) == 0 && (v10 & 0x7fe0000) == (v7 & 0xfffe0000)) {
-        v11 = (void *)v8->f0x0_64;
-        if (v11 != NULL) {
-            v12 = v6 + v3 * v2->f0x8_32;
-            v13 = v11 + v9 * v8->f0x8_32;
+    v9 = *(ptr_u *)&g_14abb6918;
+    v10 = v8 & 0x1ffff;
+    v11 = *(uint32_u *)(v9->f0x28_64 + ((uint64_t)v10 << 2));
+    if ((~v11 & v9->f0x30_32) == 0 && (v11 & 0x7fe0000) == (v8 & 0xfffe0000)) {
+        v12 = (void *)v9->f0x0_64;
+        if (v12 != NULL) {
+            v13 = (void *)(v7 + v3 * v2->f0x8_32);
+            v14 = v12 + v10 * v9->f0x8_32;
             local_28 = *(uint128_t *)((void *)a1 + 16);
-            sub_142f51960(v12, v13, &local_28);
+            v7 = sub_142f51960(v13, v14, &local_28);
         }
     }
-    return;
+    return v7;
 }

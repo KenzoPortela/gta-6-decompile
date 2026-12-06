@@ -35,15 +35,15 @@ int32_t class_1465ef380::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x14_8 == 0 && (v2->f0x10_8 & 3) == 0) {
         return 0;
     }
-    v3 = ((uint64_t)(sub_144feb630(v2, 0)));
-    v4 = ((struct s_14004cb50_0 *)(*(ptr_u *)&g_14ab83d78));
-    v5 = (struct s_143741f20_35 *)sub_144f1ba00(v4->f0xc_32, ((void *)(v4->f0x10_64)), (uint16_t)v3);
+    v3 = sub_144feb630(v2, 0);
+    v4 = *(ptr_u *)&g_14ab83d78;
+    v5 = (struct s_143741f20_35 *)sub_144f1ba00(v4->f0xc_32, v4->f0x10_64, (uint16_t)v3);
     if (v5 != NULL) {
         v6 = (uint32_t)sub_140a875d0(v2);
         if (v6 < v5->f0x78_16) {
-            v7 = ((struct s_1402ca950_32 *)(*(ptr_u *)(v5->f0x70_64 + ((uint64_t)v6 << 3))));
+            v7 = *(ptr_u *)(v5->f0x70_64 + ((uint64_t)v6 << 3));
             if (v7 != NULL) {
-                return sub_1402f4220(v7->f0xec_32, ((void *)(v7->f0xf0_64)), this->f0x18_32);
+                return sub_1402f4220(v7->f0xec_32, v7->f0xf0_64, this->f0x18_32);
             }
         }
     }

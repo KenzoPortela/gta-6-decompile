@@ -34,10 +34,10 @@ int8_t sub_145b8f1c0(void)
     return sub_1458bc380(4, local_78);
 }
 
-uint128_t sub_145b8f270(void)
+void sub_145b8f270(void)
 {
     *(uint128_t *)&g_14a923110 = 0;
     *(uint64_u *)&g_14a923100 = 0x7e50015b00000001;
     *(uint64_u *)((void *)&g_14a923100 + 8) = 0x2291212a09c5f917;
-    return 0;
+    return;
 }

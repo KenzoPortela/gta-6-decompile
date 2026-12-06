@@ -8,7 +8,7 @@
 #include "unsorted/145581dc0.h"
 #include "unsorted/1455ceb30.h"
 
-void sub_140369b20(struct s_1455ceb30_1 *a1, uint32_t a2, uint8_t a3)
+uint64_t sub_140369b20(struct s_1455ceb30_1 *a1, uint32_t a2, uint8_t a3)
 {
     uint128_t v1, v4, v8, v14, v16, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32,
         v33, v34;
@@ -103,6 +103,5 @@ void sub_140369b20(struct s_1455ceb30_1 *a1, uint32_t a2, uint8_t a3)
         *(uint128_t *)&local_a8[112] = v_shuffle32x4(v33, v34, 2, 6, 3, 7);
         v18 = (uint64_t)local_a8;
     }
-    sub_14557cd60(v18);
-    return;
+    return sub_14557cd60(v18);
 }

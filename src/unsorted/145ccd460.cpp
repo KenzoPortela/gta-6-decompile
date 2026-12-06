@@ -9,15 +9,16 @@
 #include "unsorted/14128d770.h"
 #include "unsorted/14135a7f0.h"
 #include "unsorted/1427e4190.h"
+#include "unsorted/1427e41f0.h"
 
 uint64_t sub_145ccd460(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146918218));
+    v1 = *(ptr_u *)&g_146918218;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146918218)), ((uint64_t)(sub_14128d770)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_1427e4190)), ((uint64_t)(sub_1427e41c0)), ((uint64_t)(sub_140c10490)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146918218, sub_14128d770);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_1427e4190, sub_1427e41c0, sub_140c10490);
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_14135a7f0());
     }
     return (uint64_t)v1;

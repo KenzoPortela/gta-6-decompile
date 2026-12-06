@@ -26,6 +26,6 @@ void sub_1408e0ac0(uint128_t a1, uint128_t a2, float a3, float a4, uint32_t a5, 
     *(uint128_t *)&local_68[32] = *(uint128_t *)v4;
     *(uint8_t *)&local_68[52] = v6;
     *(uint8_t *)&local_68[53] = v5;
-    sub_1408e0b50(local_68);
+    ((uint64_t (*)(FD_ANYARGS))sub_1408e0b50)(local_68, __noarg);
     return;
 }

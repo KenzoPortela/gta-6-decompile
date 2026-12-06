@@ -18,7 +18,7 @@ void sub_142431600(void)
     sub_1402250c0();
     sub_144e52aa0(local_1048, 0xf0a244ef, local_1018, 4096);
     sub_144e52970(&local_1049, 0);
-    sub_144e52950(local_1049);
-    sub_144e529a0(local_1048);
+    sub_144e52950(local_1049, 0);
+    sub_144e529a0(local_1048, 0);
     return;
 }

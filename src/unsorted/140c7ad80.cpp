@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140004b40.h"
 #include "unsorted/140018d40.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/14044bd70.h"
 #include "unsorted/140a2c890.h"
 #include "unsorted/144d9dab0.h"
@@ -26,13 +26,13 @@ void class_1461fcc80::dtor()
     struct s_1450cb0e0_0 *v14;
     struct s_1450cb0e0_0 *v15;
 
-    this->vt = ((struct class_1461fcc80_vtbl *)((void *)&g_1461fcc80));
+    this->vt = (void *)&g_1461fcc80;
     v1 = this->f0xa8_32;
     if (v1 > 0) {
         v2 = 0;
         for (;;) {
             v3 = v2 + 1;
-            v4 = *(uint64_u *)(((char *)((void *)this)) + (v2 << 3) + 88) + 192;
+            v4 = *(uint64_u *)((void *)this + (v2 << 3) + 88) + 192;
             *(uint32_u *)v4 = *(uint32_u *)v4 & 0xfffeffff;
             if ((uint32_t)v1 == v3) break;
             v2 = v3;
@@ -45,17 +45,17 @@ void class_1461fcc80::dtor()
         v6 = 32;
         do {
             v7 = (uint64_t)this + (v5 << 3) + 32;
-            v8 = ((struct s_1401774e0_36 *)(*(ptr_u *)v7));
+            v8 = *(ptr_u *)v7;
             if (v8 == NULL) goto continue_b4;
             sub_14529f970(this, v8);
             if (*(uint64_u *)v7 == 0) goto continue_b4;
-            sub_140004b40(((struct s_140004b40_0 *)(&g_14abbf350)));
-            v9 = ((struct s_1400016d0_33 *)(*(ptr_u *)v7));
+            sub_140004b40(&g_14abbf350);
+            v9 = *(ptr_u *)v7;
             if (v9 != NULL) {
-                sub_1452dfd90(v9, ((char *)((void *)this)) + v6);
+                sub_1452dfd90(v9, (void *)this + v6);
             }
             *(uint64_u *)v7 = 0;
-            sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abbf350)));
+            sub_144d9dab0(&g_14abbf350);
         continue_b4:
             v5 = v5 + 1;
             v6 = v6 + 8;
@@ -63,32 +63,32 @@ void class_1461fcc80::dtor()
     }
     v10 = (struct s_1450cb0e0_0 *)this->f0x48_64;
     if (v10 != NULL) {
-        sub_1450cb0e0(v10, ((char *)((void *)this)) + 72);
+        sub_1450cb0e0(v10, (void *)this + 72);
     }
     this->f0x48_64 = 0;
     v11 = (struct s_1450cb0e0_0 *)this->f0x40_64;
     if (v11 != NULL) {
-        sub_1450cb0e0(v11, ((char *)((void *)this)) + 64);
+        sub_1450cb0e0(v11, (void *)this + 64);
     }
     this->f0x40_64 = 0;
     v12 = (struct s_1450cb0e0_0 *)this->f0x38_64;
     if (v12 != NULL) {
-        sub_1450cb0e0(v12, ((char *)((void *)this)) + 56);
+        sub_1450cb0e0(v12, (void *)this + 56);
     }
     this->f0x38_64 = 0;
     v13 = (struct s_1450cb0e0_0 *)this->f0x30_64;
     if (v13 != NULL) {
-        sub_1450cb0e0(v13, ((char *)((void *)this)) + 48);
+        sub_1450cb0e0(v13, (void *)this + 48);
     }
     this->f0x30_64 = 0;
     v14 = (struct s_1450cb0e0_0 *)this->f0x28_64;
     if (v14 != NULL) {
-        sub_1450cb0e0(v14, ((char *)((void *)this)) + 40);
+        sub_1450cb0e0(v14, (void *)this + 40);
     }
     this->f0x28_64 = 0;
     v15 = (struct s_1450cb0e0_0 *)this->f0x20_64;
     if (v15 != NULL) {
-        sub_1450cb0e0(v15, ((char *)((void *)this)) + 32);
+        sub_1450cb0e0(v15, (void *)this + 32);
     }
     this->f0x20_64 = 0;
     return;

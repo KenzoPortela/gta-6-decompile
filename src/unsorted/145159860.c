@@ -2,17 +2,20 @@
 #include "imports.h"
 #include "unsorted/145159860.h"
 #include "unsorted/14012d480.h"
-#include "unsorted/1401ff730.h"
+#include "unsorted/140180fe0.h"
 #include "unsorted/14025e3c0.h"
 #include "unsorted/14515ba70.h"
 
-void sub_145159860(struct s_145159860_0 *a1, struct s_145159920_1 *a2)
+struct s_145159920_0 *sub_145159860(struct s_145159860_0 *a1, struct s_145159920_1 *a2)
 {
-    sub_145159920(sub_14515ba70(a1, 1), a2);
+    struct s_145159920_0 *v1;
+
+    v1 = (struct s_145159920_0 *)sub_14515ba70(a1, 1);
+    sub_145159920(v1, a2);
     if (a1->f0x38_64 != 0) {
-        return;
+        return v1;
     }
-    sub_1451598a0(a1); return;
+    return sub_1451598a0(a1);
 }
 
 uint64_t sub_1451598a0(struct s_1451598f0_1 *a1)
@@ -42,10 +45,8 @@ struct s_1451598f0_16 *sub_1451598f0(struct s_1451598f0_0 *a1, struct s_1451598f
     return v1;
 }
 
-float sub_145159920(struct s_145159920_0 *a1, struct s_145159920_1 *a2)
+void sub_145159920(struct s_145159920_0 *a1, struct s_145159920_1 *a2)
 {
-    uint32_t v1;
-
     a1->f0x10_32 = a2->f0x0_32;
     a1->f0x14_32 = a2->f0x4_32;
     a1->f0x18_32 = a2->f0x8_32;
@@ -53,7 +54,6 @@ float sub_145159920(struct s_145159920_0 *a1, struct s_145159920_1 *a2)
     a1->f0x20_32 = a2->f0x10_32;
     a1->f0x24_32 = a2->f0x14_32;
     a1->f0x28_32 = a2->f0x18_32;
-    v1 = a2->f0x1c_32;
-    a1->f0x2c_32 = v1;
-    return as_f32(v1);
+    a1->f0x2c_32 = a2->f0x1c_32;
+    return;
 }

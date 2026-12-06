@@ -34,9 +34,8 @@ void sub_14049da60(struct s_14049da60_0 *a1)
     for (;;) {
         v6 = (uint32_t)(v5 + 1) % v4;
         if (v6 == v3) break;
-        v7 = *(uint32_u *)&g_14926a998;
+        v7 = atomic_cas32((uint64_t)&g_14926a998, (uint32_t)v5, v6);
         v8 = (uint32_t)v5 == v7;
-        *(uint32_u *)&g_14926a998 = v8 ? v6 : v7;
         v9 = v8 ? (uint64_t)(uint32_t)v5 : (uint64_t)v7;
         if ((uint32_t)v5 == (uint32_t)v9) {
             v10 = *(ptr_u *)&g_14926a990;

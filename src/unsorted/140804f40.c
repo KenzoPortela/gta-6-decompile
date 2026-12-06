@@ -17,7 +17,7 @@ void *sub_140804f40(struct s_140804f40_0 *a1, uint64_t a2, uint8_t a3, void *a4)
 
     if (a3 != 0) {
         v1 = (struct s_140805060_0 *)sub_1451b4050(a1->f0x4_32, a1->f0x8_64, a2);
-        if (__builtin_expect(!!(v1 != NULL), 0)) {
+        if (v1 != NULL) {
             sub_140805060(v1);
             return (void *)v1;
         }
@@ -36,9 +36,9 @@ void *sub_140804f40(struct s_140804f40_0 *a1, uint64_t a2, uint8_t a3, void *a4)
         v5 = (v2 > 1 ? v2 >> 1 : 1) + v2;
         v4 = (void *)sub_144d9c140(8, (uint64_t)v5 << 3);
         v6 = a1->f0x4_32;
-        if (__builtin_expect(!!(v6 != 0), 0)) {
+        if (v6 != 0) {
             v7 = (void *)a1->f0x8_64;
-            if (__builtin_expect(!!(v6 != 1), 1)) {
+            if (v6 != 1) {
                 memcpy(v4, v7, (uint64_t)v6 << 3);
             } else {
                 *(uint64_u *)v4 = *(uint64_u *)v7;

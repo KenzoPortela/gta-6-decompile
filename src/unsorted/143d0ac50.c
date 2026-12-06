@@ -31,7 +31,7 @@ void sub_143d0ac50(uint64_t a1, struct s_143d0ac50_1 *a2, uint128_t a3)
     v3 = sub_143d0ae00(a2->f0x4_8, a3);
     v4 = local_2c;
     if ((uint8_t)sub_144e25e30(v1, v4) != 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_144e25fc0)(v1, v4,   &v5);
+        sub_144e25fc0(v1, v4,   &v5);
         if (!f32_lessgreater(as_f32((uint32_t)v5), as_f32((uint32_t)v3)) && !f32_unordered(as_f32((uint32_t)v5), as_f32((uint32_t)v3))) {
             if ((uint8_t)sub_144e25e90(v1, v4, 0.01f) == 0) {
                 return;

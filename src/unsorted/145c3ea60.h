@@ -29,7 +29,7 @@ extern v128_t g_14908ff10;
 extern v128_t g_14908ff28;
 extern v128_t g_14908ff40;
 
-void sub_145c3ea60(void);
+int32_t sub_145c3ea60(void);
 
 #ifdef __cplusplus
 }

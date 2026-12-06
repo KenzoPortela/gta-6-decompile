@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1440524f0.h"
 #include "unsorted/140057650.h"
-#include "unsorted/14080e220.h"
+#include "unsorted/140a4db30.h"
 #include "unsorted/1416aa870.h"
 #include "unsorted/1420ab810.h"
 #include "unsorted/143170000.h"
@@ -27,7 +27,7 @@ void sub_1440524f0(struct s_1440524f0_0 *a1)
             v5 = *(ptr_u *)(a1->f0x8_64 + v2);
             if (v5 != NULL) {
                 sub_143170000(v5);
-                sub_144d9c130(v5);
+                sub_144d9c130(v5, 24);
                 v4 = a1->f0x10_16;
             }
             v3 = v3 + 1;
@@ -43,7 +43,7 @@ void sub_1440524f0(struct s_1440524f0_0 *a1)
             v10 = *(ptr_u *)(a1->f0x20_64 + v7);
             if (v10 != NULL) {
                 sub_144052730(v10);
-                sub_144d9c130(v10);
+                sub_144d9c130(v10, 96);
                 v9 = a1->f0x28_16;
             }
             v8 = v8 + 1;
@@ -58,7 +58,7 @@ void sub_1440524f0(struct s_1440524f0_0 *a1)
         do {
             v15 = *(uint64_u *)(a1->f0x38_64 + v12);
             if (v15 != 0) {
-                sub_144d9c130(v15);
+                sub_144d9c130(v15, 52);
                 v14 = a1->f0x40_16;
             }
             v13 = v13 + 1;
@@ -73,7 +73,7 @@ void sub_1440524f0(struct s_1440524f0_0 *a1)
         do {
             v20 = *(uint64_u *)(a1->f0x50_64 + v17);
             if (v20 != 0) {
-                sub_144d9c130(v20);
+                sub_144d9c130(v20, 16);
                 v19 = a1->f0x58_16;
             }
             v18 = v18 + 1;
@@ -88,7 +88,7 @@ void sub_1440524f0(struct s_1440524f0_0 *a1)
         do {
             v25 = *(uint64_u *)(a1->f0x68_64 + v22);
             if (v25 != 0) {
-                sub_144d9c130(v25);
+                sub_144d9c130(v25, 16);
                 v24 = a1->f0x70_16;
             }
             v23 = v23 + 1;
@@ -109,7 +109,7 @@ void sub_1440524f0(struct s_1440524f0_0 *a1)
                     sub_144d9c130(v31);
                 }
             }
-            sub_144d9c130(v30);
+            sub_144d9c130(v30, 24);
             v29 = a1->f0x88_16;
         continue_b32:
             v28 = v28 + 1;
@@ -168,7 +168,7 @@ void sub_144052730(struct s_144052730_0 *a1)
         do {
             v5 = *(uint64_u *)(a1->f0x10_64 + v2);
             if (v5 != 0) {
-                sub_144d9c130(v5);
+                sub_144d9c130(v5, 20);
                 v4 = a1->f0x18_16;
             }
             v3 = v3 + 1;
@@ -190,15 +190,15 @@ void sub_144052730(struct s_144052730_0 *a1)
     return;
 }
 
-void sub_1440527b0(void)
+struct s_14581c920_0 *sub_1440527b0(void)
 {
     struct s_14581c920_0 *v1;
 
-    v1 = (struct s_14581c920_0 *)sub_144d9c160(144);
+    v1 = (struct s_14581c920_0 *)sub_144d9c160(144, 8);
     if (v1 != NULL) {
         sub_14581c920(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1440527e0(uint64_t a1, struct s_1440524f0_0 *a2)

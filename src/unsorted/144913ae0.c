@@ -8,7 +8,7 @@
 void sub_144913ae0(struct s_1402a36e0_0 *a1, struct s_144913ae0_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5)
 {
     struct s_144913ae0_32 *v1;
-    uint32_t v2;
+    uint32_t v2, v4;
     struct s_144913ae0_33 *v3;
     uint64_t local_10;
 
@@ -19,7 +19,7 @@ void sub_144913ae0(struct s_1402a36e0_0 *a1, struct s_144913ae0_1 *a2, uint32_t 
             if (v1->f0xd0_64 == 0) {
                 v3 = (struct s_144913ae0_33 *)local_10;
                 v1->f0xd0_64 = (uint64_t)v3;
-                v3->f0x10_32 = v3->f0x10_32 + 1;
+                v4 = atomic_add32((uint64_t)&v3->f0x10_32, 1);
             }
         }
     }

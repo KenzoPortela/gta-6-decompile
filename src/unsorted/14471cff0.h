@@ -3,10 +3,9 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1450caf90_0 s_1400016d0_33
 
+struct class_146519000;
 struct class_14666dac0;
-struct s_1400016d0_33;
 
 extern const uint8_t g_14666dac0[];
 

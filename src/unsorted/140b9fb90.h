@@ -51,15 +51,15 @@ struct class_146696f80;
 #define s_144f64b10_0 class_146696f80
 struct class_146696f80;
 
-void sub_140b9fbe0(struct class_146725b40 *a1, struct s_144f64b10_0 *a2, struct s_140b9fbe0_2 *a3);
-void sub_140b9fcb0(struct class_146725b40 *a1, struct s_144f64640_0 *a2, uint64_t a3, struct s_140b9fcb0_3 *a4);
-void sub_140ba00a0(struct class_146725b40 *a1, uint32_t a2, void *a3, float a4);
-void sub_140ba0350(struct class_146725b40 *a1, uint64_t a2);
+uint64_t sub_140b9fbe0(struct class_146725b40 *a1, struct s_144f64b10_0 *a2, struct s_140b9fbe0_2 *a3);
+uint64_t sub_140b9fcb0(struct class_146725b40 *a1, struct s_144f64640_0 *a2, uint64_t a3, struct s_140b9fcb0_3 *a4);
+uint64_t sub_140ba00a0(struct class_146725b40 *a1, uint32_t a2, void *a3, float a4);
+void *sub_140ba0350(struct class_146725b40 *a1, uint32_t a2);
 void sub_140ba0380(struct class_146725b40 *a1, uint64_t a2);
-void sub_140ba03b0(struct class_146725b40 *a1, uint32_t a2, struct s_144f64640_0 *a3, struct s_140ba03b0_3 *a4);
+int32_t sub_140ba03b0(struct class_146725b40 *a1, uint32_t a2, struct s_144f64640_0 *a3, struct s_140ba03b0_3 *a4);
 void sub_140ba0d40(struct class_146725b40 *a1, uint32_t a2, void *a3, float a4);
 void sub_140ba1120(struct class_146725b40 *a1, uint64_t a2);
-void sub_140ba1150(struct class_146725b40 *a1, uint64_t a2);
+void *sub_140ba1150(struct class_146725b40 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

@@ -4,8 +4,8 @@
 #include "unsorted/1400f0e10.h"
 #include "unsorted/140629aa0.h"
 
-void class_1466857a0::vf49()
+uint64_t class_1466857a0::vf49()
 {
     ((struct class_146685d60 *)((struct class_146685d60 *)this))->vf49();
-    this->vt->vf86(this); return;
+    return this->vt->vf86(this);
 }

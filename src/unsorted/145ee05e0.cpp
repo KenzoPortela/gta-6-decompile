@@ -28,15 +28,15 @@ uint64_t class_1465d8f10::vf4(struct s_14002dec0_36 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v2, 0)(v2, 0x64156488)   != 0) {
-        v3 = ((uint64_t)(sub_1402d7320(((struct s_1402d7320_0 *)(v2->f0x8_64)), &local_14)));
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0x64156488)   != 0) {
+        v3 = sub_1402d7320(v2->f0x8_64, &local_14);
         return v3;
     }
     v4 = (struct s_145ee05e0_33 *)v1->f0x10_64;
     if (v4 != NULL) {
-        if ((uint8_t)VCALL(v4, 0)(v4, 0x299c2d7b)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0x299c2d7b)   != 0) {
             v5 = (struct s_145ee05e0_34 *)v4->f0x8_64;
-            v3 = ((uint64_t)(sub_140be73c0(v5->f0xac_32, ((void *)(v5->f0xb0_64)), local_14)));
+            v3 = sub_140be73c0(v5->f0xac_32, v5->f0xb0_64, local_14);
             return v3;
         }
     }

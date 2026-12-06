@@ -15,16 +15,16 @@
 #include "unsorted/143498c70.h"
 #include "unsorted/14522d050.h"
 
-uint64_t sub_143202ff0(struct s_143202ff0_0 *a1, struct s_143202ff0_1 *a2, struct s_14004d4a0_0 *a3, struct s_143202ff0_3 *a4)
+void sub_143202ff0(struct s_143202ff0_0 *a1, struct s_143202ff0_1 *a2, struct s_14004d4a0_0 *a3, struct s_143202ff0_3 *a4)
 {
     uint32_t v1, v2, v4;
     uint128_t v3;
-    uint64_t v5;
+    bool v5;
     uint8_t local_49;
 
     v1 = *(uint32_u *)((void *)a4 + ((uint64_t)a4->f0x40_8 << 2) + 20);
     v2 = (uint32_t)sub_143200020(a2);
-    ((int32_t (*)(FD_ANYARGS))sub_1406ffbb0)(a2, 1, -1.0f, -1.0f, 1,   &v3);
+    sub_1406ffbb0(a2, 1, -1.0f, -1.0f, 1,   &v3);
     a1->f0x28_32 = (uint32_t)sub_1406ffe30(a2, 1, v3);
     a1->f0x2c_32 = v3;
     if (v2 == 0 || v1 == 0) {
@@ -38,14 +38,14 @@ uint64_t sub_143202ff0(struct s_143202ff0_0 *a1, struct s_143202ff0_1 *a2, struc
     } else {
         v4 = 1;
     }
+    v5 = v1 != 0;
     sub_140a00f00(a4, v4, 0, 0);
-    a1->f0x10_32 = v1 != 0;
+    a1->f0x10_32 = v5;
     local_49 = 1;
     sub_140264ac0(a3, 0x7c784639, &local_49, 0x8000);
     sub_1419193a0(a3, 0x18255416);
-    v5 = sub_14522d050(a3);
-    if ((uint8_t)v5 == 0) {
-        return v5;
+    if ((uint8_t)sub_14522d050(a3) == 0) {
+        return;
     }
-    return sub_1434a6470(a3, 1);
+    sub_1434a6470(a3, 1); return;
 }

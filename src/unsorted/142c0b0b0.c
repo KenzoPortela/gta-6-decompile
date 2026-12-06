@@ -28,7 +28,7 @@ int8_t sub_142c0b0b0(struct s_142c0b0b0_0 *a1, struct s_142c0b0b0_1 *a2)
         } else if (v2 == 1) {
             v3 = 1;
         } else {
-            v3 = (uint8_t)VCALL(a2, 97)(a2, local_50);
+            v3 = ((uint8_t (*)(FD_ANYARGS))VCALL(a2, 97))(a2, local_50);
         }
         sub_144e43930(a1, local_50);
         v4 = VCALL(a1, 7)(a1, *(uint64_u *)local_50, 1, 0, 0);

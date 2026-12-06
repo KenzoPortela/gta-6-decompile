@@ -3,7 +3,7 @@
 #include "unsorted/1434e54f0.h"
 #include "unsorted/141912f50.h"
 
-void sub_1434e54f0(struct s_1434e54f0_0 *a1)
+int32_t sub_1434e54f0(struct s_1434e54f0_0 *a1)
 {
-    sub_141912f50(a1->f0x0_64, a1->f0x8_64, (void *)a1 + 16); return;
+    return sub_141912f50(a1->f0x0_64, a1->f0x8_64, (void *)a1 + 16);
 }

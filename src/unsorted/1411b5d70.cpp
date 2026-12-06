@@ -14,17 +14,17 @@ void class_146651560::vf170()
     uint128_t v2;
 
     if (this->f0x660_8 == 1) {
-        sub_14042fa70(((struct s_1400199d0_0 *)(this->f0x510_64)), 0xfcea20e0, 0.0);
-        sub_1402f0750(((struct s_1400199d0_0 *)(this->f0x510_64)), 0xb38f06a8);
+        sub_14042fa70(this->f0x510_64, 0xfcea20e0, 0.0);
+        sub_1402f0750(this->f0x510_64, 0xb38f06a8);
         this->f0x650_32 = 0;
         return;
     }
     v1 = (struct s_1411b5d70_33 *)sub_1450f21c0(*(uint32_u *)(this->f0x10_64 + 156));
-    if ((uint8_t)sub_144ead4e0(v1->f0x8_64, ((void *)(v1->f0x28_64))) != 0) {
+    if ((uint8_t)sub_144ead4e0(v1->f0x8_64, v1->f0x28_64) != 0) {
         v2 = *(uint32_u *)&g_149e38f98;
     } else {
         v2 = 0;
     }
-    sub_14042fa70(((struct s_1400199d0_0 *)(this->f0x510_64)), 0xfcea20e0, v2);
-    sub_1402f0750(((struct s_1400199d0_0 *)(this->f0x510_64)), 0xd31e2fdb); return;
+    sub_14042fa70(this->f0x510_64, 0xfcea20e0, v2);
+    sub_1402f0750(this->f0x510_64, 0xd31e2fdb); return;
 }

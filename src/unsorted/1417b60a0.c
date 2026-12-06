@@ -179,7 +179,7 @@ L_b1:
     }
 }
 
-void *sub_1417b63d0(struct s_1417b63d0_0 *a1, void *a2, void *a3)
+void sub_1417b63d0(struct s_1417b63d0_0 *a1, void *a2, void *a3)
 {
     void *v1, *v2, *v3, *v6, *v9, *v10, *v15, *v19, *v21;
     uint32_t v4, v5, v7, v8, v12, v13, v17, v18;
@@ -261,7 +261,7 @@ void *sub_1417b63d0(struct s_1417b63d0_0 *a1, void *a2, void *a3)
         if (!v22 && v15 == a2) {
             a1->f0x0_64 = (uint64_t)v21;
             a1->f0x8_64 = (uint64_t)v10;
-            return v21;
+            return;
         }
         if (v15 == a2) {
             v23 = *(uint64_u *)v21;

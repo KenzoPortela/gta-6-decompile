@@ -4,23 +4,24 @@
 
 void *sub_141a4f610(void *a1, void *a2, uint64_t a3)
 {
-    void *v1;
-    uint64_t v2;
-    uint8_t v3;
+    uint64_t v1, v3;
+    void *v2;
+    uint8_t v4;
 
+    v1 = a3 - 1;
     if (a3 == 1) {
-        v1 = a1;
-        *(uint8_t *)v1 = 0;
+        v2 = a1;
+        *(uint8_t *)v2 = 0;
         return a1;
     }
-    v2 = 0;
+    v3 = 0;
     do {
-        v3 = *(uint8_t *)(a2 + v2);
-        if (v3 == 0) break;
-        *(uint8_t *)(a1 + v2) = v3;
-        v2 = v2 + 1;
-    } while (a3 - 1 != v2);
-    v1 = a1 + v2;
-    *(uint8_t *)v1 = 0;
+        v4 = *(uint8_t *)(a2 + v3);
+        if (v4 == 0) break;
+        *(uint8_t *)(a1 + v3) = v4;
+        v3 = v3 + 1;
+    } while (v1 != v3);
+    v2 = a1 + v3;
+    *(uint8_t *)v2 = 0;
     return a1;
 }

@@ -3,33 +3,33 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_141c80da0_35 s_1402bd670_32
 #define s_141c80ec0_37 s_1402bd670_32
 #define s_141c80ec0_39 s_1402bd670_32
 #define s_141c80ec0_51 s_1402bd670_32
 #define s_141c80da0_32 s_140d047b0_32
-#define s_141c80da0_35 s_140d0a380_32
 #define s_141c80ec0_2 s_140eaf320_0
 #define s_141c80ec0_1 s_140eb2a30_32
 #define s_141c80d80_1 s_140adf960_34
 #define s_141c80da0_34 s_1400065c0_32
-#define s_141c80ec0_35 s_140003ab0_36
+#define s_141c80ec0_35 s_140001140_32
 #define s_141c80ec0_36 s_140007de0_32
-#define s_141c80ec0_38 s_140003ab0_36
-#define s_141c80ec0_40 s_140003ab0_36
+#define s_141c80ec0_38 s_140001140_32
+#define s_141c80ec0_40 s_140001140_32
 #define s_141c80ec0_41 s_14000b810_32
-#define s_141c80ec0_42 s_140003ab0_36
-#define s_141c80ec0_43 s_140003ab0_36
-#define s_141c80ec0_44 s_140003ab0_36
-#define s_141c80ec0_45 s_140003ab0_36
-#define s_141c80ec0_46 s_140003ab0_36
-#define s_141c80ec0_47 s_140003ab0_36
-#define s_141c80ec0_48 s_140003ab0_36
-#define s_141c80ec0_49 s_140003ab0_36
-#define s_141c80ec0_50 s_140003ab0_36
-#define s_141c80ec0_52 s_140003ab0_36
-#define s_141c80ec0_53 s_140003ab0_36
-#define s_141c80ec0_54 s_140003ab0_36
-#define s_141c80ec0_55 s_140003ab0_36
+#define s_141c80ec0_42 s_140001140_32
+#define s_141c80ec0_43 s_140001140_32
+#define s_141c80ec0_44 s_140001140_32
+#define s_141c80ec0_45 s_140001140_32
+#define s_141c80ec0_46 s_140001140_32
+#define s_141c80ec0_47 s_140001140_32
+#define s_141c80ec0_48 s_140001140_32
+#define s_141c80ec0_49 s_140001140_32
+#define s_141c80ec0_50 s_140001140_32
+#define s_141c80ec0_52 s_140001140_32
+#define s_141c80ec0_53 s_140001140_32
+#define s_141c80ec0_54 s_140001140_32
+#define s_141c80ec0_55 s_140001140_32
 
 struct s_141c80d80_2 {
     uint8_t _pad_0x0[16];

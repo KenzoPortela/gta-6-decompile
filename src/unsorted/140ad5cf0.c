@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140ad5cf0.h"
-#include "unsorted/140076200.h"
+#include "unsorted/14011f640.h"
 #include "unsorted/140448320.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
@@ -19,7 +19,7 @@ struct s_140ad5cf0_0 *sub_140ad5cf0(struct s_140ad5cf0_0 *a1, uint64_t a2, uint1
     *(v256_u *)a1 = v256(0, 0, 0, 0);
     a1->f0x28_8 = 1;
     a1->f0x29_8 = v1;
-    if (__builtin_expect(!!(a4 != 0), 0)) {
+    if (a4 != 0) {
         a1->f0x20_64 = sub_140ad5db0();
         a2 = (uint32_t)a2;
         v2 = a1->f0x8_64 == 0;
@@ -53,9 +53,8 @@ uint64_t sub_140ad5db0(void)
     v1 = *(uint64_u *)&g_149fe5f08;
     for (;;) {
         v2 = ctz64(v1);
-        v3 = *(uint64_u *)&g_149fe5f08;
+        v3 = atomic_cas64((uint64_t)&g_149fe5f08, v1, (int32_t)rol32(0xfffffffe, (uint8_t)v2 & 0x1f) & v1);
         v4 = v1 == v3;
-        *(uint64_u *)&g_149fe5f08 = v4 ? (int32_t)rol32(0xfffffffe, (uint8_t)v2 & 0x1f) & v1 : v3;
         if (v1 != v3) {
             v1 = v4 ? v1 : v3;
         } else {

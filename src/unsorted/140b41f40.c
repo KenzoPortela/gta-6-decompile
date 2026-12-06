@@ -79,12 +79,12 @@ int32_t sub_140b41fd0(uint32_t a1)
 
 int32_t sub_140b42020(void *a1)
 {
-    uint64_t v1, v4, v8;
+    uint64_t v1, v4, v5, v9;
     uint16_t v2;
     void *v3;
-    struct s_140b42020_34 *v5;
-    struct s_140b42020_35 *v6;
-    uint32_t v7;
+    struct s_140b42020_34 *v6;
+    struct s_140b42020_35 *v7;
+    uint32_t v8;
     uint8_t local_260[20];
     uint8_t local_248[104];
 
@@ -109,28 +109,29 @@ int32_t sub_140b42020(void *a1)
     v2 = *(uint16_u *)&local_260[16];
     if (v2 != 0) {
         v3 = *(ptr_u *)&local_260[8];
-        v4 = 0;
+        v4 = (uint32_t)v2 << 3;
+        v5 = 0;
         for (;;) {
-            v5 = *(ptr_u *)(v3 + v4);
-            v6 = (struct s_140b42020_35 *)sub_144f93d60(v5->f0x24_32, v5->f0x28_64, 102);
-            if (v6 != NULL && (v6->f0x80_8 & 1) != 0) {
-                v7 = 1;
+            v6 = *(ptr_u *)(v3 + v5);
+            v7 = (struct s_140b42020_35 *)sub_144f93d60(v6->f0x24_32, v6->f0x28_64, 102);
+            if (v7 != NULL && (v7->f0x80_8 & 1) != 0) {
+                v8 = 1;
                 break;
             }
-            v4 = v4 + 8;
-            if ((uint32_t)v2 << 3 == v4) {
-                v7 = 0;
+            v5 = v5 + 8;
+            if (v4 == v5) {
+                v8 = 0;
                 break;
             }
         }
     } else {
-        v7 = 0;
+        v8 = 0;
     }
     if (*(uint16_u *)&local_260[18] != 0) {
-        v8 = *(uint64_u *)&local_260[8];
-        if (v8 != 0) {
-            sub_144d9c130(v8);
+        v9 = *(uint64_u *)&local_260[8];
+        if (v9 != 0) {
+            sub_144d9c130(v9);
         }
     }
-    return v7;
+    return v8;
 }

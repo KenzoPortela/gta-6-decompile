@@ -11,8 +11,8 @@ void sub_142134380(struct s_142134380_0 *a1, struct s_142134380_1 *a2, struct s_
 {
     uint32_t v1, v6, v8, v10;
     struct s_1408a3bd0_0 *v2;
-    struct s_142134380_33 *v3;
-    uint64_t v4;
+    uint64_t v3;
+    struct s_142134380_33 *v4;
     struct s_142134380_34 *v5;
     uint8_t v7, v9;
 
@@ -21,22 +21,24 @@ void sub_142134380(struct s_142134380_0 *a1, struct s_142134380_1 *a2, struct s_
             v1 = (uint32_t)sub_141a7e530(a1->f0x8cc_32, a1->f0x918_32);
             if (v1 != 33) {
                 v2 = (void *)a3 + 3272;
-                sub_1408a3bd0(v2, v1, 0); return;
+                v3 = v1;
+                sub_1408a3bd0(v2, v3, 0); return;
             }
         }
     }
     if (a3->f0xe78_32 == 10) {
         return;
     }
-    v3 = *(ptr_u *)(sub_144eb3640(a2->f0x9c_32) + 0x3e88);
-    if (v3 == NULL) {
-        v4 = (uint8_t)(a2->f0xfa_8 - 7) > 1 ? (uint32_t)a4 + 3 : 6;
-        sub_1408a3bd0((void *)a3 + 3272, v4, 0); return;
+    v2 = (void *)a3 + 3272;
+    v4 = *(ptr_u *)(sub_144eb3640(a2->f0x9c_32) + 0x3e88);
+    if (v4 == NULL) {
+        v3 = (uint8_t)(a2->f0xfa_8 - 7) > 1 ? (uint32_t)a4 + 3 : 6;
+        sub_1408a3bd0(v2, v3, 0); return;
     }
-    v5 = (struct s_142134380_34 *)v3->f0x2a2c0_64;
+    v5 = (struct s_142134380_34 *)v4->f0x2a2c0_64;
     if (v5 == NULL) {
-        v4 = (uint8_t)(a2->f0xfa_8 - 7) > 1 ? (uint32_t)a4 + 3 : 6;
-        sub_1408a3bd0((void *)a3 + 3272, v4, 0); return;
+        v3 = (uint8_t)(a2->f0xfa_8 - 7) > 1 ? (uint32_t)a4 + 3 : 6;
+        sub_1408a3bd0(v2, v3, 0); return;
     }
     v6 = a3->f0x10_32;
     v7 = v5->f0xa_8;
@@ -56,9 +58,9 @@ void sub_142134380(struct s_142134380_0 *a1, struct s_142134380_1 *a2, struct s_
     }
     v10 = v5->f0x0_32;
     if (v10 != 33) {
-        v4 = v10;
-        sub_1408a3bd0((void *)a3 + 3272, v4, 0); return;
+        v3 = v10;
+        sub_1408a3bd0(v2, v3, 0); return;
     }
-    v4 = (uint8_t)(a2->f0xfa_8 - 7) > 1 ? (uint32_t)a4 + 3 : 6;
-    sub_1408a3bd0((void *)a3 + 3272, v4, 0); return;
+    v3 = (uint8_t)(a2->f0xfa_8 - 7) > 1 ? (uint32_t)a4 + 3 : 6;
+    sub_1408a3bd0(v2, v3, 0); return;
 }

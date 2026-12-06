@@ -37,7 +37,7 @@ int8_t sub_14233dcc0(uint32_t a1);
 struct class_14659e650 *sub_14233dcf0(void);
 void sub_14233dd00(uint64_t a1, struct s_14233dd00_1 *a2);
 struct class_14659e650 *class_1461b67b0__vf2(void);
-void sub_14233dd30(void);
+struct class_1461b67b0 *sub_14233dd30(void);
 void sub_14233dd60(uint64_t a1, struct class_1461b67b0 *a2);
 int8_t class_1461b67b0__vf3(uint64_t a1, void *a2);
 

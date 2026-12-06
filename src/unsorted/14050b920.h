@@ -127,7 +127,7 @@ void sub_14050bb70(struct s_14050bb70_0 *a1);
 void sub_14050bbd0(struct s_14050bbd0_0 *a1);
 void sub_14050bc80(struct s_14050bc80_0 *a1);
 int32_t sub_14050bd30(struct s_14050bd30_0 *a1);
-float sub_14050be40(struct s_14050be40_0 *a1);
+void sub_14050be40(struct s_14050be40_0 *a1);
 void sub_14050bfb0(struct s_14050bfb0_0 *a1);
 
 #ifdef __cplusplus

@@ -70,11 +70,11 @@ extern uint8_t g_147ed66d0[];
 extern uint8_t g_147ed66d4[];
 extern uint8_t g_147ed6755[];
 
-void sub_145867f20(struct s_145867f20_0 *a1);
+uint64_t sub_145867f20(struct s_145867f20_0 *a1);
 uint64_t sub_1458680f0(struct s_1458680f0_0 *a1, uint32_t a2);
-uint64_t sub_145868150(struct s_145868150_0 *a1);
+void sub_145868150(struct s_145868150_0 *a1);
 void sub_1458681b0(struct s_1458681b0_0 *a1, struct s_1458681b0_1 *a2, void *a3, void *a4, uint64_t a5);
-void sub_1458682b0(struct s_1458682b0_0 *a1, uint32_t a2, struct s_140872980_1 *a3, uint8_t a4);
+struct s_145868310_0 *sub_1458682b0(struct s_1458682b0_0 *a1, uint32_t a2, struct s_140872980_1 *a3, uint8_t a4);
 void sub_145868310(struct s_145868310_0 *a1, struct s_140872980_1 *a2, uint8_t a3);
 void sub_145868360(struct s_145868360_0 *a1);
 void sub_145868540(struct s_145868540_0 *a1, void *a2);

@@ -15,7 +15,7 @@ int8_t sub_141b134b0(uint32_t a1, struct s_141b134b0_1 *a2)
     } else {
         a2->f0x0_8 = 0;
         if (a1 > 3) {
-            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31b38, 1, __noarg, 3445, 0xe9c0d73e, 2, a1);
+            sub_1402675a0(&g_146c31b38, 1, __noarg, 3445, 0xe9c0d73e, 2, a1);
         } else if ((uint8_t)sub_145bdd580(a1, a2) != 0) {
             sub_145972b50(a2);
             return 1;

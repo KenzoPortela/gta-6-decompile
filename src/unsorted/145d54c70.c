@@ -7,7 +7,7 @@
 #include "unsorted/140ec1490.h"
 #include "unsorted/142670f20.h"
 
-void sub_145d54c70(void)
+uint64_t sub_145d54c70(void)
 {
     struct s_145d54c70_32 *v1;
     uint32_t v2, v3, v4;
@@ -15,7 +15,7 @@ void sub_145d54c70(void)
 
     v1 = *(ptr_u *)&g_14ab56668;
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = v1->f0xc_32;
     v3 = *(uint32_u *)&g_14875b6c4;
@@ -33,5 +33,5 @@ void sub_145d54c70(void)
     }
     *(uint32_u *)&g_14875b6c4 = v2;
     *(ptr_u *)&g_14875b6d0 = (void *)sub_1405d1e60;
-    return;
+    return (uint64_t)sub_1405d1e60;
 }

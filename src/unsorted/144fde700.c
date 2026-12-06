@@ -22,7 +22,7 @@ int32_t sub_144fde700(struct s_144fde700_0 *a1)
     if (v2 == 0) {
         return 0xffffffff;
     }
-    if ((uint8_t)VCALL(v1, 81)(v1, 28)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 81))(v1, 28)   == 0) {
         v3 = 0xffffffff;
     } else {
         sub_14006e840(VCALL(v1, 21)(v1), local_18, v2);

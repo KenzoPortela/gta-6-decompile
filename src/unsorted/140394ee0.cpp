@@ -16,7 +16,7 @@ int32_t class_14620c9c0::vf8()
 {
     uint64_t rax;
 
-    if (__builtin_expect(!!(this->f0xec_8 != 0), 0)) {
+    if (this->f0xec_8 != 0) {
         return (rax & 0xffffffffffffff00) | 1;
     }
     return sub_144db7780(this->f0xe4_32, *(uint32_u *)&g_14abbef40);

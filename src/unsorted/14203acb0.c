@@ -10,13 +10,15 @@ int8_t sub_14203acb0(uint32_t a1)
 {
     struct s_14203acb0_32 *v1;
     struct s_14203acb0_33 *v2;
+    uint8_t v3;
 
     v1 = (struct s_14203acb0_32 *)sub_144fa1860(a1);
     if (v1 != NULL && (v1->f0xe68_8 & 0x20) != 0) {
         v2 = (struct s_14203acb0_33 *)sub_144db7b80(a1);
         if (v2 != NULL) {
+            v3 = 1;
             if (v2->f0x4b4_32 == 1) {
-                return 1;
+                return v3;
             }
         }
     }

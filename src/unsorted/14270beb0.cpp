@@ -13,7 +13,7 @@ int32_t class_1463a8ec0::vf7(void *a2, uint32_t a3)
     uint32_t v5;
     uint64_t local_28;
 
-    sub_141feb900(((struct s_14035e970_0 *)(*(uint64_u *)&g_149e24dc8)), &local_28);
+    sub_141feb900(*(uint64_u *)&g_149e24dc8, &local_28);
     v1 = local_28;
     self->f0xa0_64 = v1;
     v2 = *(uint64_u *)&g_14abce178;

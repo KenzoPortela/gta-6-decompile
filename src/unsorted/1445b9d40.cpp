@@ -6,6 +6,6 @@
 
 uint64_t class_146635100::vf63(uint64_t a2, void *a3)
 {
-    sub_14511e760(((struct s_1402bcf00_0 *)(((char *)((void *)this)) + 216)), a2, a3);
+    sub_14511e760((void *)this + 216, a2, a3);
     return a2;
 }

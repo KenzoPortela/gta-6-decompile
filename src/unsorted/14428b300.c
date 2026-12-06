@@ -14,7 +14,10 @@ uint64_t sub_14428b300(struct s_14428b300_0 *a1, struct s_14428b300_1 *a2)
     if (a1->f0x80_64 == 0) {
         return 0;
     }
-    if (a1->f0x88_32 == 0 || ((uint32_t)a1->f0x1c0_16 & 1) == 0) {
+    if (a1->f0x88_32 == 0) {
+        return 0;
+    }
+    if (((uint32_t)a1->f0x1c0_16 & 1) == 0) {
         v1 = 0;
     } else if ((uint8_t)sub_14508bf20(*(uint64_u *)(a2->f0xb0_64 + 760), a2->f0xb8_32) == 0) {
         v1 = 0;

@@ -10,11 +10,11 @@
 
 void sub_14006bfa0(struct s_14006bfa0_0 *a1, uint64_t a2)
 {
-    void *v1, *v12, *v13, *v16, *v17, *v22, *v33, *v34, *v37, *v38, *v43, *v48, *v50, *v53;
-    uint32_t v2, v4, v20, v41, v45, v47, v51, v52, v58;
+    void *v1, *v12, *v13, *v16, *v17, *v22, *v33, *v34, *v37, *v38, *v43, *v48, *v51, *v54, *v56;
+    uint32_t v2, v4, v20, v41, v45, v47, v52, v53, v61;
     uint64_t v3, v6, v7, v8, v9, v10, v11, v15, v18, v19, v21, v23, v25, v26, v29, v32, v36, v39, v40,
-        v42, v44, v49, v54, v55, v57;
-    uint8_t v5, v24, v27, v28, v30, v31, v46, v56;
+        v42, v44, v49, v50, v55, v57, v58, v60;
+    uint8_t v5, v24, v27, v28, v30, v31, v46, v59;
     struct s_14006bfa0_32 *v14;
     struct s_14006bfa0_33 *v35;
     uint8_t local_21f;
@@ -175,29 +175,32 @@ void sub_14006bfa0(struct s_14006bfa0_0 *a1, uint64_t a2)
                 v5 = local_21f;
                 if (v47 != 0) {
                     v48 = (void *)a1->f0x70_64;
-                    v49 = 0;
+                    v49 = ((uint64_t)v47 << 3) + ((uint64_t)v47 << 5);
+                    v50 = 0;
                     do {
-                        v50 = v48 + v49;
-                        v51 = (uint32_t)*(uint8_t *)(v50 + 37) & 0xf;
-                        if (v51 != 1 && v51 != 4) {
+                        v51 = v48 + v50;
+                        v52 = (uint32_t)*(uint8_t *)(v51 + 37) & 0xf;
+                        if (v52 != 1 && v52 != 4) {
                             *(uint128_u *)&local_128[80] = 0;
                             *(uint64_u *)&local_128[96] = 0;
-                            sub_14006c4f0(a1, *(uint64_u *)(v50 + 8) + 16, 10, 0, 0, 0, 0, 0, local_128, 0);
+                            sub_14006c4f0(a1, *(uint64_u *)(v51 + 8) + 16, 10, 0, 0, 0, 0, 0, local_128, 0);
                         }
-                        v49 = v49 + 40;
-                    } while (((uint64_t)v47 << 3) + ((uint64_t)v47 << 5) != v49);
+                        v50 = v50 + 40;
+                    } while (v49 != v50);
                 }
-                v52 = a1->f0x14_32;
-                if (v52 != 0) {
-                    v53 = (void *)a1->f0x18_64;
-                    v54 = 0;
+                v53 = a1->f0x14_32;
+                if (v53 != 0) {
+                    v54 = (void *)a1->f0x18_64;
+                    v55 = (uint64_t)v53 * 120;
+                    v56 = v54 + 23;
+                    v57 = 0;
                     do {
-                        v55 = *(uint64_u *)(v53 + v54 + 104);
-                        if (v55 != 0) {
-                            ((fn_t)v55)(((uint64_t)v53 + 23 + v54) & 0xfffffffffffffff0);
+                        v58 = *(uint64_u *)(v54 + v57 + 104);
+                        if (v58 != 0) {
+                            ((fn_t)v58)(((uint64_t)v56 + v57) & 0xfffffffffffffff0);
                         }
-                        v54 = v54 + 120;
-                    } while ((uint64_t)v52 * 120 != v54);
+                        v57 = v57 + 120;
+                    } while (v55 != v57);
                 }
                 a1->f0x14_32 = 0;
                 a1->f0x61_8 = a1->f0x61_8 | 0x80;
@@ -206,18 +209,18 @@ void sub_14006bfa0(struct s_14006bfa0_0 *a1, uint64_t a2)
         L_b31:
             v5 = local_21f;
             if (((v30 ^ 1) | v27) == 0) {
-                v56 = *(uint8_t *)&local_21e[22];
+                v59 = *(uint8_t *)&local_21e[22];
                 *(uint128_u *)&local_190[80] = 0;
                 *(uint64_u *)&local_190[96] = 0;
-                sub_14006c4f0(a1, &local_1f1[93], v56 >> 4, v56 & 1, (v56 & 2) >> 1, (v56 & 4) >> 2, 0, 0, local_190, 0);
+                sub_14006c4f0(a1, &local_1f1[93], v59 >> 4, v59 & 1, (v59 & 2) >> 1, (v59 & 4) >> 2, 0, 0, local_190, 0);
             }
         L_b45:
-            v57 = *(uint64_u *)&local_1f1[81];
-            if (v57 != 0) {
-                ((fn_t)v57)(v3);
+            v60 = *(uint64_u *)&local_1f1[81];
+            if (v60 != 0) {
+                ((fn_t)v60)(v3);
             }
-            v58 = v4 + 1;
-            v4 = v58;
+            v61 = v4 + 1;
+            v4 = v61;
         } while (v4 < a1->f0x14_32);
     }
     a1->f0x61_8 = a1->f0x61_8 & 0xfe;

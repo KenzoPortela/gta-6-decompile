@@ -32,9 +32,9 @@ __regs_t class_1466cccc0::vf12()
     if (v4 == NULL || v4->f0x150_64 == 0) {
         v3 = (struct s_144a61530_33 *)v4;
     } else {
-        v5 = ((int8_t (*)(FD_ANYARGS))sub_1402f9920)(v1, 0,   &xmm0);
+        v5 = sub_1402f9920(v1, 0,   &xmm0);
         if ((uint8_t)v5 == 0) {
-            return __tailcall(sub_140271460(((struct class_1465435f0 *)(v3)), 0));
+            return __tailcall(sub_140271460(v3, 0));
         }
         v3 = (struct s_144a61530_33 *)v5;
     }

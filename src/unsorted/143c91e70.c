@@ -14,9 +14,9 @@ void sub_143c91e70(struct s_143c91e70_0 *a1)
     struct s_143c91e70_32 *v1;
     struct s_143c91e70_33 *v2;
     struct s_143c91e70_34 *v3;
-    uint32_t v4, v6, v7;
-    uint64_t v5, v8, v9;
-    bool v10;
+    uint32_t v4, v6, v7, v8, v10;
+    uint64_t v5, v9, v11;
+    bool v12;
 
     v1 = (struct s_143c91e70_32 *)a1->f0x0_64;
     if (a1->f0x8_8 == 1) {
@@ -33,15 +33,15 @@ void sub_143c91e70(struct s_143c91e70_0 *a1)
     v5 = v3->f0x20_64;
     v6 = ((*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0x7f000000) | v4) + 0x1000000;
     v7 = (v6 & 0x7f000000) != 0 ? v6 : (v4 & 0xffffff) | 0x1000000;
-    v3->f0x10_32 = v3->f0x10_32 - 1;
-    v8 = v7 & 0xffffff;
+    v8 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
+    v9 = v7 & 0xffffff;
+    v10 = v7 & 0x7f000000;
     for (;;) {
-        *(uint32_u *)(v3->f0x28_64 + (v8 << 2)) = ((uint32_t)v5 & 0xffffff) | (v7 & 0x7f000000);
-        v9 = v3->f0x20_64;
-        v10 = v5 == v9;
-        v3->f0x20_64 = v10 ? ((v5 & 0xffffffff00000000) | v8) + 0x100000000 : v9;
-        if (v5 != v9) {
-            v5 = v10 ? v5 : v9;
+        *(uint32_u *)(v3->f0x28_64 + (v9 << 2)) = ((uint32_t)v5 & 0xffffff) | v10;
+        v11 = atomic_cas64((uint64_t)&v3->f0x20_64, v5, ((v5 & 0xffffffff00000000) | v9) + 0x100000000);
+        v12 = v5 == v11;
+        if (v5 != v11) {
+            v5 = v12 ? v5 : v11;
         } else {
             break;
         }

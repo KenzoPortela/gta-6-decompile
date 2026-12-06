@@ -47,9 +47,10 @@ void sub_1458dc880(uint32_t a1)
     sub_1458dc9a0(); return;
 }
 
-void sub_1458dc9a0(void)
+void *sub_1458dc9a0(void)
 {
     uint64_t v1, v2;
+    void *v3;
 
     v1 = *(uint64_u *)&g_149275a08;
     if (v1 != 0) {
@@ -61,10 +62,10 @@ void sub_1458dc9a0(void)
     *(uint16_u *)&g_149275a12 = 8;
     *(uint64_u *)&g_149275a08 = v2;
     *(uint64_u *)&g_149275a28 = 64;
-    memset(&g_149275b38, 0, 836);
+    v3 = (void *)memset(&g_149275b38, 0, 836);
     *(uint32_u *)&g_149275a00 = 0;
     *(uint128_t *)&g_1492759e0 = 0;
-    return;
+    return v3;
 }
 
 void sub_1458dca30(void)

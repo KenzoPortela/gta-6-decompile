@@ -8,11 +8,11 @@ extern "C" {
 #define s_140623dc0_35 s_1401811e0_34
 #define s_140624060_0 s_140014c50_0
 #define s_140624100_32 s_1400560b0_39
-#define s_140624100_35 s_140003ab0_36
+#define s_140624100_35 s_140001140_32
 #define s_140624190_33 s_1400560b0_39
 #define s_1406241d0_32 s_1400560b0_39
 #define s_140624280_32 s_1400560b0_39
-#define s_140624280_36 s_140003ab0_36
+#define s_140624280_36 s_140001140_32
 #define s_140624470_32 s_140001550_32
 #define s_140624470_33 s_140001550_33
 #define s_1406245e0_32 s_1400560b0_39
@@ -209,7 +209,7 @@ extern uint64_t g_149e302c8;
 extern v128_t g_149e30470;
 extern uint32_t g_149e30480;
 
-uint128_t sub_140624060(struct s_140624060_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4);
+void sub_140624060(struct s_140624060_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4);
 int8_t sub_140624190(struct class_146635500 *a1);
 void sub_1406241d0(struct s_14515ba70_0 *a1, void *a2);
 void sub_140624470(void *a1, void *a2, void *a3);

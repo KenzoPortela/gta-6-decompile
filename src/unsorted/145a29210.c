@@ -7,11 +7,13 @@
 
 void *sub_145a29210(uint32_t a1)
 {
-    void *v1;
+    uint64_t v1;
+    void *v2;
     uint64_t local_18;
 
+    v1 = (uint64_t)a1 * 104;
     sub_144fc9930(&local_18, 0);
-    v1 = (void *)sub_144d9c140(8, (uint64_t)a1 * 104);
+    v2 = (void *)sub_144d9c140(8, v1);
     sub_144fd9d80(local_18);
-    return v1;
+    return v2;
 }

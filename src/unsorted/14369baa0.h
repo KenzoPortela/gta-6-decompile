@@ -173,10 +173,10 @@ struct s_14369bcf0_0 *sub_14369bcf0(struct s_14369bcf0_0 *a1, uint16_t a2, uint8
 struct s_14369be40_0 *sub_14369be40(struct s_14369be40_0 *a1, struct s_1422d5c40_1 *a2);
 void sub_14369bf70(struct s_14369bf70_0 *a1, struct s_14369bf70_1 *a2);
 void sub_14369c680(struct s_14369c680_0 *a1, struct s_141ba9860_0 *a2);
-void sub_14369c760(struct s_14369c760_0 *a1);
+uint64_t sub_14369c760(struct s_14369c760_0 *a1);
 uint64_t sub_14369c770(uint32_t a1);
 void sub_14369c7a0(struct s_14369c7a0_0 *a1, struct s_14369c7a0_1 *a2);
-void sub_14369c910(struct s_14369c910_0 *a1, struct s_14369c910_1 *a2);
+uint64_t sub_14369c910(struct s_14369c910_0 *a1, struct s_14369c910_1 *a2);
 void sub_14369c940(struct s_14369c940_0 *a1);
 void sub_14369ca00(struct s_14369ca00_0 *a1);
 void sub_14369cb00(struct s_14369cb00_0 *a1);

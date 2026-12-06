@@ -96,7 +96,7 @@ void sub_142672e50(void *a1)
     *(uint8_t *)&local_58[66] = 1;
     *(uint16_u *)&local_58[72] = 256;
     *(uint8_t *)&local_58[74] = 1;
-    sub_1409aa770(local_58);
+    sub_1409aa770(local_58, __noarg);
     v1 = *(ptr_u *)&local_58[40];
     if (v1 != NULL) {
         sub_1450cb0e0(v1, &local_58[40]);

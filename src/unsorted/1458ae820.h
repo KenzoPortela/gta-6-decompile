@@ -336,7 +336,7 @@ extern uint8_t g_149a9d455;
 extern uint8_t g_149a9d456;
 extern uint8_t g_149a9d457;
 
-void sub_1458ae820(void);
+int32_t sub_1458ae820(void);
 
 #ifdef __cplusplus
 }

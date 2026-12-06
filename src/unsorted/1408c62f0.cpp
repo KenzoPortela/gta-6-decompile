@@ -13,15 +13,15 @@
 #include "unsorted/14521d420.h"
 #include "unsorted/145ebaf90.h"
 
-void class_14655f6c0::vf10()
+uint64_t class_14655f6c0::vf10()
 {
     this->sub_1408c6330();
-    this->vt->vf9(this); return;
+    return this->vt->vf9(this);
 }
 
-void class_14655f6c0::vf9()
+uint64_t class_14655f6c0::vf9()
 {
-    sub_144ffb7c0(((struct s_140034e90_1 *)(*(uint64_u *)(this->f0x8_64 + ((uint64_t)this->f0x20_32 << 3)))), 0); return;
+    return sub_144ffb7c0(((struct s_140034e90_1 *)(*(uint64_u *)(this->f0x8_64 + ((uint64_t)this->f0x20_32 << 3)))), 0);
 }
 
 void class_14655f6c0::sub_1408c6330()
@@ -39,10 +39,10 @@ void class_14655f6c0::sub_1408c6330()
     v1 = this->f0x20_32 + 1;
     this->f0x20_32 = v1;
     v2 = this->f0x10_16;
-    if (__builtin_expect(!!(v1 < v2), 1)) {
+    if (v1 < v2) {
         return;
     }
-    if (__builtin_expect(!!((this->f0x24_8 & 2) == 0), 0)) {
+    if ((this->f0x24_8 & 2) == 0) {
         v3 = (struct s_144e3f570_0 *)sub_144f97130(64);
         if (v3 != NULL) {
             sub_144e3f570(v3);
@@ -69,7 +69,7 @@ void class_14655f6c0::sub_1408c6330()
             sub_14521d3d0(v11, ((struct s_140075a70_38 *)(v8)), v10, v9, 1);
         }
         v12 = this->f0x10_16;
-        if (__builtin_expect(!!(v12 == this->f0x12_16), 0)) {
+        if (v12 == this->f0x12_16) {
             sub_145ebaf90(((struct s_140145b90_0 *)(((char *)((void *)this)) + 8)), (uint64_t)v12 + 16, v12);
             v13 = this->f0x10_16;
         } else {
@@ -78,7 +78,7 @@ void class_14655f6c0::sub_1408c6330()
         v14 = (void *)this->f0x8_64;
         this->f0x10_16 = v13 + 1;
         *(ptr_u *)(((char *)(v14)) + ((uint64_t)(uint16_t)v13 << 3)) = v11;
-        sub_144fd9d80(local_38);
+        ((struct s_144fd9d80_16 * (*)(FD_ANYARGS))sub_144fd9d80)(local_38, __noarg);
     }
     v15 = this->f0x18_64;
     if (v15 != 0) {

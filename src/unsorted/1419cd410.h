@@ -61,7 +61,7 @@ struct s_1419cd660_0;
 extern const uint8_t g_14658de48[];
 extern const uint8_t g_14658de60[];
 
-void sub_1419cd410(void);
+struct class_14658de48 *sub_1419cd410(void);
 struct s_1419cd4e0_0 *sub_1419cd4e0(struct s_1419cd4e0_0 *a1, void *a2);
 struct s_1419cd510_0 *sub_1419cd510(struct s_1419cd510_0 *a1);
 void sub_1419cd540(struct s_1419cd540_0 *a1);

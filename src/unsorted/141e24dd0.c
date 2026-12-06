@@ -10,7 +10,7 @@
 #include "unsorted/1429260c0.h"
 #include "unsorted/14501f4a0.h"
 
-int32_t sub_141e24dd0(void)
+void sub_141e24dd0(void)
 {
     uint64_t v1, v2;
     void *v3, *v4;
@@ -109,5 +109,5 @@ int32_t sub_141e24dd0(void)
     *(uint32_u *)&g_147666664 = 2;
     *(uint32_u *)&g_147666688 = 2;
     *(uint32_u *)&g_1476666ac = 2;
-    return 2;
+    return;
 }

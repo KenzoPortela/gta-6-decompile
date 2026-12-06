@@ -7,15 +7,17 @@ extern "C" {
 #define s_144f86e90_0 s_140004c80_0
 #define s_144f86fa0_0 s_140004c80_0
 #define s_144f86fb0_0 s_140004c80_0
-#define s_144f86e90_1 s_1400f5200_32
-#define s_144f86fa0_32 s_1400f5200_32
+#define s_144f86e90_1 s_1400f5200_16
+#define s_144f86fa0_16 s_1400f5200_16
 #define s_144f86e90_32 s_140040480_0
+#define s_144f86fa0_32 s_140003340_34
+#define s_144f86fb0_16 s_141054620_1
 #define s_144f86fb0_32 s_141054620_1
 
 
 struct s_140004c80_0;
 struct s_140004c80_0;
-struct s_1400f5200_32;
+struct s_1400f5200_16;
 struct s_140004c80_0;
 struct s_140004c80_0;
 

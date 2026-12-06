@@ -42,14 +42,12 @@ void *sub_144cc17c0(void *a1)
         *(uint64_u *)v10 = 0;
         if (v11 == NULL) goto continue_b6;
         v12 = (struct s_144cc17c0_34 *)v11->f0x18_64;
-        v13 = v11->f0x10_32;
-        v11->f0x10_32 = v13 - 1;
+        v13 = atomic_add32((uint64_t)&v11->f0x10_32, 0xffffffff);
         if (v13 == 1) {
             VCALL(v11, 0)(v11, 1);
         }
         if (v12 == NULL) goto continue_b6;
-        v14 = v12->f0x10_32;
-        v12->f0x10_32 = v14 - 1;
+        v14 = atomic_add32((uint64_t)&v12->f0x10_32, 0xffffffff);
         if (v14 == 1) {
             VCALL(v12, 0)(v12, 1);
         }

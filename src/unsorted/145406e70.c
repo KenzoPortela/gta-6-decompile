@@ -12,12 +12,12 @@ void sub_145406e70(struct s_145406e70_0 *a1, uint32_t a2)
 {
     void *v1, *v3, *v10, *v11;
     uint32_t v2;
-    uint64_t v4;
+    uint64_t v4, v13;
     struct s_145406e70_34 *v5;
     struct s_145406e70_35 *v6;
-    uint8_t v7, v8, v9, v12, v15;
-    struct s_145406e70_32 *v13;
-    struct s_145406e70_33 *v14;
+    uint8_t v7, v8, v9, v12, v16;
+    struct s_145406e70_32 *v14;
+    struct s_145406e70_33 *v15;
     uint8_t local_28[16];
 
     if (a2 != 0) {
@@ -67,13 +67,14 @@ void sub_145406e70(struct s_145406e70_0 *a1, uint32_t a2)
             a1->f0xf4_8 = v12;
             return;
         }
+        v13 = (uint64_t)1 << (v9 & 0x3f);
         do {
-            v13 = *(ptr_u *)v10;
-            if (v13 == NULL || ((*(uint64_u *)(v10 + 16) >> 8) & ((uint64_t)1 << (v9 & 0x3f))) == 0) goto continue_145406ec0;
-            v14 = (struct s_145406e70_33 *)v13->f0x20_64;
-            if (v14 == NULL) goto continue_145406ec0;
-            v15 = v14->f0x84_8;
-            if ((v15 & 0x48) == 0 && (v15 & 3) != 0) {
+            v14 = *(ptr_u *)v10;
+            if (v14 == NULL || ((*(uint64_u *)(v10 + 16) >> 8) & v13) == 0) goto continue_145406ec0;
+            v15 = (struct s_145406e70_33 *)v14->f0x20_64;
+            if (v15 == NULL) goto continue_145406ec0;
+            v16 = v15->f0x84_8;
+            if ((v16 & 0x48) == 0 && (v16 & 3) != 0) {
                 v12 = 0;
                 break;
             }

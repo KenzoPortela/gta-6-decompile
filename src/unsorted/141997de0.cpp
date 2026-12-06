@@ -3,15 +3,16 @@
 #include "unsorted/141997de0.h"
 #include "unsorted/1414ead70.h"
 
-void class_1463a2290::vf13()
+int32_t class_1463a2290::vf13()
 {
-    uint32_t v1, v2, v3;
+    uint32_t v1, v2, v3, v4;
 
     this->f0x1c_32 = 0;
-    this->vt->vf14(this, ((char *)((void *)this)) + 28);
+    this->vt->vf14(this, (void *)this + 28);
     v1 = this->f0x14_32;
     v2 = (-(int32_t)(v1 == 0) | v1) & this->f0x1c_32;
     v3 = v2 << 1;
-    this->f0x1c_32 = ((v3 ^ v2) & 0x10) ^ ((v2 & 0xfffffffd) | (v3 & 2));
-    return;
+    v4 = ((v3 ^ v2) & 0x10) ^ ((v2 & 0xfffffffd) | (v3 & 2));
+    this->f0x1c_32 = v4;
+    return v4;
 }

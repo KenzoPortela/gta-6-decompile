@@ -7,13 +7,12 @@ extern "C" {
 #define s_142223020_33 s_14001b020_1
 
 
-struct class_14618c280;
-
 extern uint32_t g_146845e90;
 extern uint32_t g_146845e94;
 extern uint8_t g_147445e78;
 extern uint64_t g_147bc5d80;
 
+void sub_142223020(void *a1);
 void sub_1422230c0(int32_t a1);
 
 #ifdef __cplusplus

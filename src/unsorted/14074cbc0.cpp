@@ -66,7 +66,7 @@ void sub_14074cc80(uint32_t a1, struct s_14074cc80_1 *a2, struct s_14074cc80_2 *
         v2 = 0;
     }
     v3 = sub_144f1b9b0(v2);
-    v4 = sub_144f3ea40(((struct s_14019bd30_0 *)(a2->f0x650_64)), 114);
+    v4 = sub_144f3ea40(((struct class_146628a10 *)(a2->f0x650_64)), 114);
     v5 = a3->f0x0_64;
     v6 = a3->f0x8_64;
     if (v5 == 0) {

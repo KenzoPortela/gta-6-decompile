@@ -5,7 +5,7 @@
 #include "unsorted/141b774b0.h"
 #include "unsorted/144d9a260.h"
 
-uint64_t sub_1409cd730(struct s_1409cd730_0 *a1, void *a2)
+void sub_1409cd730(struct s_1409cd730_0 *a1, void *a2)
 {
     struct s_1409cd730_0 *v1, *v2, *v18;
     uint64_t v3, v8, v9, v12, v13, v19, v25, v26, v28, v32, v33;
@@ -17,10 +17,10 @@ uint64_t sub_1409cd730(struct s_1409cd730_0 *a1, void *a2)
     uint8_t local_78[32];
 
     if (a1 == a2) {
-        return (uint64_t)a2;
+        return;
     }
     if ((void *)&a1->f0x18_32 == a2) {
-        return (uint64_t)a2;
+        return;
     }
     *(ptr_u *)&local_78[24] = a2;
     *(ptr_u *)&local_78[16] = (void *)a1 + 8;
@@ -47,7 +47,7 @@ uint64_t sub_1409cd730(struct s_1409cd730_0 *a1, void *a2)
             *(uint64_u *)local_78 = v9;
             v1->f0x24_32 = 0;
             if (v8 != 0) {
-                sub_144d9c130(v8);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 0);
             }
         } else {
             *(uint32_u *)local_78 = v6;
@@ -177,5 +177,5 @@ uint64_t sub_1409cd730(struct s_1409cd730_0 *a1, void *a2)
             break;
         }
     }
-    return (uint64_t)a2;
+    return;
 }

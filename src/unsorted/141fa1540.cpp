@@ -6,7 +6,7 @@
 #include "unsorted/1403f7e30.h"
 #include "unsorted/14086fec0.h"
 
-void class_1462215f0::vf140()
+struct class_1462215f0 *class_1462215f0::vf140()
 {
     struct class_1462215f0 *v1;
     uint32_t v2, v3, v6, v7;
@@ -16,22 +16,22 @@ void class_1462215f0::vf140()
 
     v1 = (struct class_1462215f0 *)sub_140871a00();
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = this->f0xbc_32;
     v3 = this->f0xc0_32;
     v4 = (uint64_t)v2 & 0x1ffff;
     if (v4 != 0x1ffff) {
-        v5 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
+        v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v5 != NULL) {
             v6 = v5->f0x30_32;
             v7 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
             v8 = (struct s_140404af0_2 *)((((v2 >> 22) ^ ((v7 >> 17) & 0x3ff)) | ((v7 & v6) ^ v6)) == 0 ? v5->f0x8_32 * (uint32_t)v4 + v5->f0x0_64 : 0);
             ((struct class_1462215f0 *)(v1))->ctor(this->f0xb8_32, v8, v3);
-            return;
+            return v1;
         }
     }
     v8 = NULL;
     ((struct class_1462215f0 *)(v1))->ctor(this->f0xb8_32, v8, v3);
-    return;
+    return v1;
 }

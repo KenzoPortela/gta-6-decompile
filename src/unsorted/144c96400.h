@@ -86,10 +86,10 @@ struct s_1400016d0_33;
 struct s_144c96a20_0;
 struct s_144c96be0_0;
 
-void sub_144c96540(struct class_1466fe660 *a1, struct s_144c96540_1 *a2);
-void sub_144c96730(struct s_143c4b6b0_0 *a1, struct s_144c96730_1 *a2, struct s_140240750_0 *a3, struct s_144c96730_3 *a4);
+uint64_t sub_144c96540(struct class_1466fe660 *a1, struct s_144c96540_1 *a2);
+uint64_t sub_144c96730(struct s_143c4b6b0_0 *a1, struct s_144c96730_1 *a2, struct s_140240750_0 *a3, struct s_144c96730_3 *a4);
 float sub_144c96780(struct class_1466fe660 *a1, struct s_140240750_0 *a2);
-void sub_144c96a20(struct s_144c96a20_0 *a1);
+uint64_t sub_144c96a20(struct s_144c96a20_0 *a1);
 void sub_144c96be0(struct s_144c96be0_0 *a1);
 
 #ifdef __cplusplus

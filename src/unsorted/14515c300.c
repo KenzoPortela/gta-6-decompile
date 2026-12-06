@@ -160,10 +160,10 @@ L_b10:
 
 int32_t sub_14515c580(struct s_14515c580_0 *a1)
 {
-    uint32_t v1;
+    uint32_t v1, v2;
 
     v1 = (a1->f0x10_32 >> 9) & 1;
-    a1->f0x10_32 = a1->f0x10_32 & 0xfffffdff;
+    v2 = atomic_and32((uint64_t)&a1->f0x10_32, 0xfffffdff);
     return v1;
 }
 
@@ -207,7 +207,7 @@ int8_t sub_14515c5a0(struct s_14515c5a0_0 *a1, struct s_14515c5a0_1 *a2, float a
                 *(uint32_u *)&local_a8[44] = 0;
                 *(uint16_u *)&local_a8[33] = 1;
                 *(uint32_u *)&local_a8[40] = v1->f0x1684_32 + 1;
-                ((uint64_t (*)(FD_ANYARGS))sub_144dc76b0)(v1, *(uint128_u *)((void *)a1 + 0x2fd0) ^ u128(0x8000000080000000, 0x8000000080000000), __noarg, __noarg,   &v7);
+                sub_144dc76b0(v1, *(uint128_u *)((void *)a1 + 0x2fd0) ^ u128(0x8000000080000000, 0x8000000080000000), __noarg, __noarg,   &v7);
                 *(uint32_u *)&local_a8[36] = f32_to_i32_trunc(as_f32((uint32_t)v7));
                 v8 = sub_1451bb950(v1, local_a8);
                 if ((uint8_t)v8 != 0) {

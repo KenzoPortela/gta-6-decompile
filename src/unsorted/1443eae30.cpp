@@ -18,15 +18,15 @@ int8_t class_14661ebb0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    sub_145224aa0(((struct s_1400ff690_0 *)(local_48)), v1);
+    sub_145224aa0(local_48, v1);
     if (this->f0x14_8 == 1) {
-        v2 = sub_1413e9150(((struct s_1401013c0_1 *)(local_48)), this->f0x16_8, this->f0x17_8, this->f0x18_8);
+        v2 = sub_1413e9150(local_48, this->f0x16_8, this->f0x17_8, this->f0x18_8);
         if ((uint8_t)v2 != 0) {
             return 1;
         }
     }
     if (this->f0x15_8 == 1) {
-        v2 = sub_1413e9340(((struct s_1401013c0_1 *)(local_48)), this->f0x16_8, this->f0x17_8, this->f0x18_8);
+        v2 = sub_1413e9340(local_48, this->f0x16_8, this->f0x17_8, this->f0x18_8);
         if ((uint8_t)v2 != 0) {
             return 1;
         }

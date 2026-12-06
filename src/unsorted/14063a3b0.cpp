@@ -47,6 +47,7 @@ struct class_146208640 *class_146208640::ctor(struct s_14063a460_1 *a2)
     void *v2, *v5;
     uint128_t v3, v4, v7, v8, v9, v11, v12;
     uint64_t v6, v10, v13;
+    uint16_t v14;
     uint128_t local_c8;
     uint8_t local_b8[64];
     uint8_t local_78[64];
@@ -95,7 +96,7 @@ struct class_146208640 *class_146208640::ctor(struct s_14063a460_1 *a2)
     local_c8 = v_fadd32x4(v_shuffle32x4(v12, v_shuffle32x4(v12, *(uint128_u *)(((char *)((void *)a2)) + 64), 3, 0, 7, 4), 3, 3, 6, 4), u128(0x3f8000003f800000, 0x3f8000003f800000));
     this->vf175(&local_c8);
     v13 = a2->f0x0_64 + 222;
-    *(uint16_u *)v13 = *(uint16_u *)v13 + 1;
+    v14 = atomic_add16(v13, 1);
     return this;
 }
 

@@ -9,7 +9,7 @@
 void sub_145f1af90(struct s_145f1af90_0 *a1)
 {
     uint64_t v1, v2;
-    struct s_145f1af90_33 *v3;
+    struct s_145f1af90_32 *v3;
     void *v4;
     uint8_t local_30[24];
 
@@ -19,7 +19,7 @@ void sub_145f1af90(struct s_145f1af90_0 *a1)
         *(ptr_u *)local_30 = (void *)&g_146638d90;
         *(uint64_u *)&local_30[8] = v1;
         *(uint64_u *)&local_30[16] = v2;
-        v3 = (struct s_145f1af90_33 *)sub_145e579a0(a1->f0x38_64);
+        v3 = (struct s_145f1af90_32 *)sub_145e579a0(a1->f0x38_64);
         VCALL(v3, 26)(v3, local_30, 2);
         v4 = (void *)a1->f0x30_64;
         VCALL(v4, 5)(v4);

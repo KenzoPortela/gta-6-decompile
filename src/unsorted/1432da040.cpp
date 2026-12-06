@@ -3,23 +3,23 @@
 #include "unsorted/1432da040.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1432da040(void)
+struct class_1463e8560 *sub_1432da040(void)
 {
     struct class_1463e8560 *v1;
 
-    v1 = (struct class_1463e8560 *)sub_144d9c160(24);
+    v1 = (struct class_1463e8560 *)sub_144d9c160(24, 8);
     if (v1 != NULL) {
-        v1->vt = ((struct class_1463e8560_vtbl *)((void *)&g_1463e8560));
-        *(uint128_u *)(((char *)((void *)v1)) + 8) = 0;
+        v1->vt = (void *)&g_1463e8560;
+        *(uint128_u *)((void *)v1 + 8) = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_1432da070(uint64_t a1, struct class_1463e8560 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = ((struct class_1463e8560_vtbl *)((void *)&g_1463e8560));
-        *(uint128_u *)(((char *)((void *)a2)) + 8) = 0;
+        a2->vt = (void *)&g_1463e8560;
+        *(uint128_u *)((void *)a2 + 8) = 0;
     }
     return;
 }
@@ -30,26 +30,26 @@ struct class_1463e8560 *class_1463e8560::deleting_dtor(uint32_t a2)
     uint32_t v2;
     uint64_t v3;
 
-    this->vt = ((struct class_1463e8560_vtbl *)((void *)&g_1463e8560));
+    this->vt = (void *)&g_1463e8560;
     v1 = (void *)this->f0x10_64;
     v2 = this->f0xc_32;
     if (v2 != 0) {
         v3 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 5);
         do {
             VCALL(v1, 0)(v1, 0);
-            v1 = ((char *)(v1)) + 48;
+            v1 = v1 + 48;
             v3 = v3 - 48;
         } while (v3 != 0);
         v1 = (void *)this->f0x10_64;
     }
     this->f0xc_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     this->f0x8_32 = 0;
     this->f0x10_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }

@@ -42,7 +42,7 @@ extern uint8_t g_1499fa358[];
 extern uint8_t g_1499fa364;
 extern uint8_t g_1499fa420[];
 
-float sub_140c1df80(struct s_140c1df80_0 *a1, uint32_t a2);
+void sub_140c1df80(struct s_140c1df80_0 *a1, uint32_t a2);
 void sub_140c1e1b0(struct s_140c1e1b0_0 *a1, uint32_t a2, uint8_t a3);
 void sub_140c1e1d0(struct s_140c1e1d0_0 *a1, uint32_t a2);
 

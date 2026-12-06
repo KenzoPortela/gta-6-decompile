@@ -25,7 +25,7 @@ void *sub_145312be0(struct s_145312be0_0 *a1)
             v3 = *(uint64_u *)(v1->f0x0_64 + 16);
             if (v3 != (uint64_t)sub_144f6f700) {
                 if (v3 == (uint64_t)sub_14503f490) goto continue_b8;
-                if ((uint8_t)((fn_t)v3)(v1)   == 0) goto continue_b8;
+                if (((uint8_t (*)(FD_ANYARGS))((fn_t)v3))(v1)   == 0) goto continue_b8;
             }
             if (v1->f0x137_8 != 0) {
                 return (void *)v1;

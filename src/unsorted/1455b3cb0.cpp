@@ -5,5 +5,5 @@
 
 int32_t class_146309160::vf5()
 {
-    return *(uint32_u *)(((char *)((void *)this)) - 164);
+    return *(uint32_u *)((void *)this - 164);
 }

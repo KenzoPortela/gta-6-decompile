@@ -6,12 +6,12 @@
 #include "unsorted/144365590.h"
 #include "unsorted/145a8b920.h"
 
-void sub_144966c30(struct s_145a8b920_0 *a1, uint64_t a2, uint64_t a3)
+uint64_t sub_144966c30(struct s_145a8b920_0 *a1, uint64_t a2, uint64_t a3)
 {
-    sub_144365590(a1, a2, a3); return;
+    return sub_144365590(a1, a2, a3);
 }
 
-void sub_144966c40(void *a1)
+uint64_t sub_144966c40(void *a1)
 {
     struct s_144966c40_32 *v1;
     uint64_t v2, v4, v5;
@@ -31,6 +31,5 @@ void sub_144966c40(void *a1)
             v3 = (struct s_144966c40_33 *)local_8;
         }
     }
-    sub_144966c30(v3->f0x10_64, v1->f0x8_64, v1->f0x10_64);
-    return;
+    return sub_144966c30(v3->f0x10_64, v1->f0x8_64, v1->f0x10_64);
 }

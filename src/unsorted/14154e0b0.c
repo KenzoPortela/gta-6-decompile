@@ -16,9 +16,9 @@
 #include "unsorted/1450a0c20.h"
 #include "unsorted/145226d60.h"
 
-float sub_14154e0b0(struct s_14154e0b0_0 *a1, struct s_14154e0b0_1 *a2, struct s_14154e0b0_2 *a3, struct s_14154e0b0_3 *a4)
+void sub_14154e0b0(struct s_14154e0b0_0 *a1, struct s_14154e0b0_1 *a2, struct s_14154e0b0_2 *a3, struct s_14154e0b0_3 *a4)
 {
-    float v1, v5, v10, v12, v13, v15, v17;
+    float v1, v5, v10, v12, v13, v15;
     struct s_14154e0b0_32 *v2;
     uint64_t v3;
     struct s_14154e0b0_33 *v4, *v14;
@@ -102,9 +102,8 @@ float sub_14154e0b0(struct s_14154e0b0_0 *a1, struct s_14154e0b0_1 *a2, struct s
     } else {
         v15 = as_f32((uint32_t)v9);
     }
-    v17 = v10 * (v15 * as_f32((uint32_t)sub_14154e390(a1, a2)));
-    a4->f0x4_f32 = v17;
-    return v17;
+    a4->f0x4_f32 = v10 * (v15 * as_f32((uint32_t)sub_14154e390(a1, a2)));
+    return;
 }
 
 float sub_14154e300(struct s_14154e300_0 *a1)
@@ -180,6 +179,7 @@ float sub_14154e390(struct s_14154e390_0 *a1, struct s_14154e390_1 *a2)
 int8_t sub_14154e540(struct s_14154e540_0 *a1, uint32_t a2)
 {
     uint64_t v1, v2, v3;
+    uint8_t v4;
 
     v1 = sub_144dd7510(a1->f0x9c_32);
     v2 = sub_144dd7510(a2);
@@ -188,8 +188,9 @@ int8_t sub_14154e540(struct s_14154e540_0 *a1, uint32_t a2)
     }
     if (v1 != 0 && v2 != 0) {
         v3 = sub_14050e480(a1, 0);
+        v4 = 1;
         if ((uint8_t)v3 != 0) {
-            return 1;
+            return v4;
         }
     }
     return 0;

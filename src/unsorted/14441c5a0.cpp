@@ -8,9 +8,9 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/1455db8cc.h"
 
-void class_146609110::vf4(struct s_14004dc20_0 *a2)
+int32_t class_146609110::vf4(struct s_14004dc20_0 *a2)
 {
-    uint8_t v1, v2, v3, v4, v5, v6, v7, v11;
+    uint8_t v1, v2, v3, v4, v5, v6, v7, v11, v12;
     uint32_t v8, v9, v10;
     uint32_t local_44;
 
@@ -28,7 +28,7 @@ void class_146609110::vf4(struct s_14004dc20_0 *a2)
     v9 = v3 != 0 ? v8 : (uint32_t)((uint8_t)v8 & 5);
     v10 = v4 == 0 ? v9 : (uint32_t)(uint8_t)(v9 + 16);
     v11 = v5 == 0 ? v10 : (uint32_t)((uint8_t)v10 | 0x20);
+    v12 = v6 != 0 ? (uint32_t)(v11 | 2) : (uint32_t)(v11 & 0x7d);
     local_44 = this->f0x18_32;
-    sub_144332030(((struct s_1400016d0_33 *)(sub_144e6ea00(a2, this->f0x10_32))), (uint8_t)(v6 != 0 ? (uint32_t)(v11 | 2) : (uint32_t)(v11 & 0x7d)), &local_44);
-    return;
+    return sub_144332030(sub_144e6ea00(a2, this->f0x10_32), v12, &local_44);
 }

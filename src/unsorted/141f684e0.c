@@ -19,7 +19,7 @@ int32_t sub_141f684e0(struct s_141f684e0_0 *a1)
             if (v4 != NULL) {
                 do {
                     v5 = (struct s_141f684e0_32 *)v4->f0x8_64;
-                    sub_144d9c130(v4);
+                    sub_144d9c130(v4, 16);
                     v4 = v5;
                 } while (v4 != NULL);
                 v3 = a1->f0x8_32;

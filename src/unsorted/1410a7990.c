@@ -22,7 +22,7 @@ void sub_1410a7990(void)
         v4 = (void *)v1->f0x0_64;
         v5 = v3 & 0x1ffff;
         v6 = (v4 == NULL) | ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v5 << 2)) & v1->f0x30_32) != 0);
-        if (__builtin_expect(!!(v6 == 0), 0)) {
+        if (v6 == 0) {
             v7 = v4 + v5 * v1->f0x8_32;
             VCALL(v7, 64)(v7, v4, v6);
         }

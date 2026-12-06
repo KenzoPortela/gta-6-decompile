@@ -6,7 +6,7 @@
 #include "unsorted/14027f120.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_1465d3c30__vf11(uint64_t a1, struct s_1420c5790_1 *a2)
+uint64_t class_1465d3c30__vf11(uint64_t a1, struct s_1420c5790_1 *a2)
 {
     uint64_t v1;
     struct s_14027f120_0 *v2;
@@ -16,9 +16,10 @@ void class_1465d3c30__vf11(uint64_t a1, struct s_1420c5790_1 *a2)
     if (v1 != 0) {
         v2 = (struct s_14027f120_0 *)sub_144e6e9f0(v1);
         local_4 = 0;
-        if ((uint8_t)sub_14027f120(v2, 0x607d4273, &local_4) != 0) {
-            return;
+        v1 = sub_14027f120(v2, 0x607d4273, &local_4);
+        if ((uint8_t)v1 != 0) {
+            return v1;
         }
     }
-    return;
+    return v1;
 }

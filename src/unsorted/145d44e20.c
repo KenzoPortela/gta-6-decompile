@@ -5,13 +5,12 @@
 #include "unsorted/140118560.h"
 #include "unsorted/1415f0d80.h"
 
-uint64_t sub_145d44e20(struct s_145d44e20_0 *a1, void *a2)
+void sub_145d44e20(struct s_145d44e20_0 *a1, void *a2)
 {
     uint32_t v1;
     uint64_t v2;
     void *v3, *v5, *v6;
     struct s_145d44e20_32 *v4;
-    uint8_t v7;
 
     v1 = a1->f0x4_32;
     if (v1 != a1->f0x0_32) {
@@ -28,13 +27,9 @@ uint64_t sub_145d44e20(struct s_145d44e20_0 *a1, void *a2)
         *(uint64_u *)v5 = 0;
         v6 = v5 + 8;
         *(uint16_u *)v6 = 0;
-        if (v4 == NULL) {
-            v2 = (uint64_t)v4;
-        } else {
-            v7 = v4->f0x13_8;
-            *(uint8_t *)v6 = v7;
-            v2 = ((uint64_t)v4 & 0xffffffffffffff00) | v7;
+        if (v4 != NULL) {
+            *(uint8_t *)v6 = v4->f0x13_8;
         }
     }
-    return v2;
+    return;
 }

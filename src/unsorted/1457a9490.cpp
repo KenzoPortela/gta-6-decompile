@@ -8,19 +8,21 @@
 
 void class_14650a610::dtor()
 {
-    uint64_t v1, v2;
+    void *v1;
+    uint64_t v2, v3;
 
-    this->vt = ((struct class_14650a610_vtbl *)((void *)&g_14650a610));
+    v1 = (void *)this + 72;
+    this->vt = (void *)&g_14650a610;
     this->f0x4c_32 = 0;
-    v1 = this->f0x50_64;
-    if (v1 != 0) {
-        sub_144d9c130(v1);
+    v2 = this->f0x50_64;
+    if (v2 != 0) {
+        sub_144d9c130(v2);
     }
-    *(uint128_u *)(((char *)((void *)this)) + 72) = 0;
+    *(uint128_u *)v1 = 0;
     if (this->f0x42_16 != 0) {
-        v2 = this->f0x38_64;
-        if (v2 != 0) {
-            sub_144d9c130(v2);
+        v3 = this->f0x38_64;
+        if (v3 != 0) {
+            sub_144d9c130(v3);
         }
     }
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->dtor(); return;

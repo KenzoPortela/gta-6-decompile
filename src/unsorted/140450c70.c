@@ -22,7 +22,11 @@ int32_t sub_140450c70(struct s_140450c70_0 *a1)
         return 0;
     }
     v2 = *(ptr_u *)&g_1499aadd8;
-    if (v2->f0xc_32 - v2->f0x10_32 < 5 || (v3 = *(uint64_u *)&g_1499ab7a8, v3->f0xc_32 - v3->f0x10_32 <= 4)) {
+    if (v2->f0xc_32 - v2->f0x10_32 < 5) {
+        return 0;
+    }
+    v3 = *(ptr_u *)&g_1499ab7a8;
+    if (v3->f0xc_32 - v3->f0x10_32 <= 4) {
         return 0;
     }
     if ((a1->f0x13_8 & 4) != 0) {

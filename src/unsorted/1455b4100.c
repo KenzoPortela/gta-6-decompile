@@ -4,23 +4,24 @@
 
 void *sub_1455b4100(uint32_t a1, void *a2, uint32_t a3)
 {
-    uint64_t v1, v3;
-    void *v2;
+    uint64_t v1, v2, v4;
+    void *v3;
 
     if (a1 != 0) {
-        v1 = 0;
+        v1 = (uint64_t)a1 << 3;
+        v2 = 0;
         for (;;) {
-            v2 = *(ptr_u *)(a2 + v1);
-            if (v2 != NULL) {
-                VCALL(v2, 1)(v2);
+            v3 = *(ptr_u *)(a2 + v2);
+            if (v3 != NULL) {
+                VCALL(v3, 1)(v3);
             }
-            v3 = VCALL(v2, 7)(v2, a3);
-            VCALL(v2, 2)(v2);
-            if ((uint8_t)v3 != 0) {
-                return v2;
+            v4 = VCALL(v3, 7)(v3, a3);
+            VCALL(v3, 2)(v3);
+            if ((uint8_t)v4 != 0) {
+                return v3;
             }
-            v1 = v1 + 8;
-            if ((uint64_t)a1 << 3 == v1) {
+            v2 = v2 + 8;
+            if (v1 == v2) {
                 return NULL;
             }
         }

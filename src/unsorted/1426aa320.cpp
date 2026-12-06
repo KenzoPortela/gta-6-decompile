@@ -12,14 +12,14 @@ struct class_1462b0740 *class_1462b0740::deleting_dtor(uint32_t a2)
     uint64_t v2, v6, v7;
     struct s_1426aa320_32 *v4, *v5;
 
-    this->vt = ((struct class_1462b0740_vtbl *)((void *)&g_1462b0740));
+    this->vt = (void *)&g_1462b0740;
     ((struct class_1462b0790 *)((struct class_1462b0790 *)((uint64_t)this + 120)))->dtor();
     v1 = this->f0x68_32;
     if (v1 != 0) {
         v2 = 0;
         v3 = v1;
         do {
-            v4 = ((struct s_1426aa320_32 *)(*(ptr_u *)(this->f0x60_64 + (v2 << 3))));
+            v4 = *(ptr_u *)(this->f0x60_64 + (v2 << 3));
             if (v4 == NULL) goto continue_b8;
             do {
                 v5 = (struct s_1426aa320_32 *)v4->f0x18_64;
@@ -29,7 +29,7 @@ struct class_1462b0740 *class_1462b0740::deleting_dtor(uint32_t a2)
                     sub_144d9c130(v6);
                 }
             continue_b6:
-                sub_144d9c130(((uint64_t)(v4)));
+                sub_144d9c130(v4, 32);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = this->f0x68_32;
@@ -46,7 +46,7 @@ struct class_1462b0740 *class_1462b0740::deleting_dtor(uint32_t a2)
     this->f0x68_32 = 0;
     ((struct class_1462b0790 *)((struct class_1462b0790 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 248);
     }
     return this;
 }

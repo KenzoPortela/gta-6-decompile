@@ -10,20 +10,22 @@
 
 struct class_146411960 *class_146411960::deleting_dtor(uint32_t a2)
 {
-    uint64_t v1;
+    void *v1;
+    uint64_t v2;
 
-    this->vt = ((struct class_146411960_vtbl *)((void *)&g_146411960));
-    sub_145bb9610(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 688)));
-    sub_140b7c7b0(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 672)));
+    v1 = (void *)this + 672;
+    this->vt = (void *)&g_146411960;
+    sub_145bb9610((void *)this + 688);
+    sub_140b7c7b0(v1);
     if (this->f0x132_16 != 0) {
-        v1 = this->f0x128_64;
-        if (v1 != 0) {
-            sub_144d9c130(v1);
+        v2 = this->f0x128_64;
+        if (v2 != 0) {
+            sub_144d9c130(v2);
         }
     }
     ((struct class_146727710 *)((struct class_146727710 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 240);
     }
     return this;
 }

@@ -6,10 +6,11 @@
 
 uint64_t sub_1416d7eb0(void)
 {
+    uint64_t rdx;
     uint64_t r8;
     uint64_t v1, v2;
 
-    v1 = sub_141b0fbe0(2200, __noarg, r8);
+    v1 = sub_141b0fbe0(2200, rdx, r8);
     if (v1 != 0) {
         v2 = 0;
         do {

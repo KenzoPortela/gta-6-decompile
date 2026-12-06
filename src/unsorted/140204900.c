@@ -18,7 +18,7 @@ void sub_140204930(void *a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
     uint8_t local_20[12];
 
     sub_141f90d40(*(uint64_u *)&g_14875b5a0, local_20);
@@ -27,12 +27,13 @@ void sub_140204930(void *a1)
         return;
     }
     v2 = *(ptr_u *)local_20;
-    v3 = 0;
+    v3 = (uint64_t)v1 * 976;
+    v4 = 0;
     do {
-        if ((*(uint8_t *)(v2 + v3 + 125) & 1) != 0) {
+        if ((*(uint8_t *)(v2 + v4 + 125) & 1) != 0) {
             *(uint32_u *)a1 = *(uint32_u *)a1 + 1;
         }
-        v3 = v3 + 976;
-    } while ((uint64_t)v1 * 976 != v3);
+        v4 = v4 + 976;
+    } while (v3 != v4);
     return;
 }

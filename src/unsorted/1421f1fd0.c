@@ -3,7 +3,7 @@
 #include "unsorted/1421f1fd0.h"
 #include "unsorted/141f6c290.h"
 
-void sub_1421f1fd0(void)
+int8_t sub_1421f1fd0(void)
 {
-    sub_141f6c290(); return;
+    return sub_141f6c290();
 }

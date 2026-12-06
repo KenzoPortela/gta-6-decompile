@@ -4,6 +4,8 @@
 
 void sub_14399d410(struct s_14399d410_0 *a1)
 {
-    a1->f0x1080_8 = a1->f0x1080_8 + 1;
+    uint8_t v1;
+
+    v1 = atomic_add8((uint64_t)&a1->f0x1080_8, 1);
     return;
 }

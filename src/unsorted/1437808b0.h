@@ -6,8 +6,8 @@ extern "C" {
 
 extern uint8_t g_146bc35c0[];
 
-void sub_1437808b0(void);
-void sub_1437808c0(void);
+uint64_t sub_1437808b0(void);
+uint64_t sub_1437808c0(void);
 void sub_1437808d0(void);
 void sub_1437808e0(void);
 void sub_1437808f0(void);

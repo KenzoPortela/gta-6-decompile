@@ -323,11 +323,11 @@ int32_t sub_14531f880(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
                         v32 = v11;
                     } else {
                         v33 = as_f32((uint32_t)v30) + v7;
+                        v31 = insert128(v30, as_u32(v33), 0, 32);
                         if (!(v15 > as_f32((uint32_t)v30))) {
                             v31 = 0;
                             v32 = f32_fma(v33, v16, v12);
                         } else {
-                            v31 = insert128(v30, as_u32(v33), 0, 32);
                             v32 = v12;
                         }
                     }
@@ -354,11 +354,11 @@ int32_t sub_14531f880(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
                     v48 = v11;
                 } else {
                     v49 = as_f32((uint32_t)v46) + v7;
+                    v47 = insert128(v46, as_u32(v49), 0, 32);
                     if (!(v15 > as_f32((uint32_t)v46))) {
                         v47 = 0;
                         v48 = f32_fma(v49, v16, v12);
                     } else {
-                        v47 = insert128(v46, as_u32(v49), 0, 32);
                         v48 = v12;
                     }
                 }

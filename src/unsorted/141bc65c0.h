@@ -23,9 +23,9 @@ extern uint32_t g_14ab567cc;
 extern uint16_t g_14ab567ea;
 extern uint16_t g_14ab56802;
 
-uint64_t sub_141bc65c0(struct s_141bc65c0_0 *a1);
-uint64_t sub_141bc67c0(struct s_141bc67c0_0 *a1);
-uint64_t sub_141bc6a40(struct s_141bc6a40_0 *a1);
+void sub_141bc65c0(struct s_141bc65c0_0 *a1);
+void sub_141bc67c0(struct s_141bc67c0_0 *a1);
+void sub_141bc6a40(struct s_141bc6a40_0 *a1);
 
 #ifdef __cplusplus
 }

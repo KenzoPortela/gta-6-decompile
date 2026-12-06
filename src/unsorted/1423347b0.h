@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_142334c30_32 s_140003ab0_36
+#define s_142334c30_32 s_140001140_32
 #define s_142334cd0_32 s_142334c30_32
 #define s_142334c30_33 s_140592fb0_34
 #define s_142334c30_34 s_140596da0_50
@@ -40,7 +40,7 @@ _Static_assert(sizeof(struct class_1461b90c8_vtbl) == 16, "");
     uint64_t f0x58_64;
 struct class_1461b9098 { union { struct class_1461b9098_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461b9098 
 #ifdef __cplusplus
-void ctor(uint32_t a2); void vf0(uint32_t a2);
+struct class_1461b8f10 * ctor(uint32_t a2); struct class_1461b8f10 * vf0(uint32_t a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461b9098) == 96, "");
@@ -54,7 +54,7 @@ _Static_assert(sizeof(struct class_1461b9098) == 96, "");
     uint64_t f0x50_64;
 struct class_1461b90a8 { union { struct class_1461b90a8_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461b90a8 
 #ifdef __cplusplus
-void ctor(uint32_t a2); void vf0(uint32_t a2);
+struct class_1461b8f10 * ctor(uint32_t a2); struct class_1461b8f10 * vf0(uint32_t a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461b90a8) == 88, "");
@@ -67,7 +67,7 @@ _Static_assert(sizeof(struct class_1461b90a8) == 88, "");
     uint64_t f0x48_64;
 struct class_1461b90b8 { union { struct class_1461b90b8_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461b90b8 
 #ifdef __cplusplus
-void ctor(uint32_t a2); void vf0(uint32_t a2);
+struct class_1461b8f10 * ctor(uint32_t a2); struct class_1461b8f10 * vf0(uint32_t a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461b90b8) == 80, "");
@@ -79,7 +79,7 @@ _Static_assert(sizeof(struct class_1461b90b8) == 80, "");
     uint64_t f0x40_64;
 struct class_1461b90c8 { union { struct class_1461b90c8_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461b90c8 
 #ifdef __cplusplus
-void ctor(uint32_t a2); void vf0(uint32_t a2);
+struct class_1461b8f10 * ctor(uint32_t a2); struct class_1461b8f10 * vf0(uint32_t a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461b90c8) == 72, "");

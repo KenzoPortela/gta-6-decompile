@@ -33,14 +33,15 @@ void sub_14409b920(struct s_14409b920_0 *a1, uint32_t a2)
                 v8 = *(ptr_u *)&g_149e4ff08;
                 v9 = v8;
                 v10 = ((uint64_t)(uint32_t)v7 << 3) + ((uint64_t)(uint32_t)v7 << 4);
-                do {
+                for (;;) {
                     if (v9->f0x0_64 == v5) {
                         v9->f0x10_8 = 0;
                         break;
                     }
+                    if (v10 == 24) break;
                     v9 = (void *)v9 + 24;
                     v10 = v10 - 24;
-                } while (v10 != 0);
+                }
                 if (v7 >= 1) {
                     v11 = v7 - 1;
                     v12 = (void *)v8 + (uint64_t)v11 * 24;

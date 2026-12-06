@@ -43,7 +43,7 @@ extern "C" {
 #define s_1405e4f40_0 s_1405e2850_0
 #define s_1405e2850_34 s_140003730_35
 #define s_1405e28b0_33 s_140051d40_34
-#define s_1405e28b0_34 s_140003ab0_36
+#define s_1405e28b0_34 s_140001140_32
 #define s_1405e28b0_35 s_140001440_34
 #define s_1405e28b0_37 s_140002320_36
 #define s_1405e28b0_38 s_140001440_34
@@ -82,8 +82,8 @@ extern "C" {
 #define s_1405e3f10_32 s_1402af490_62
 #define s_1405e3fc0_33 s_140051d40_34
 #define s_1405e3fc0_34 s_140051d40_34
-#define s_1405e3fc0_35 s_140003ab0_36
-#define s_1405e3fc0_36 s_140003ab0_36
+#define s_1405e3fc0_35 s_140001140_32
+#define s_1405e3fc0_36 s_140001140_32
 #define s_1405e4520_33 s_140173510_0
 #define s_1405e4520_34 s_14004a9e0_33
 #define s_1405e4520_35 s_1403fb880_35
@@ -301,7 +301,7 @@ extern uint32_t g_14a9ae0e0;
 void sub_1405e2810(struct s_1405e2810_0 *a1);
 void *sub_1405e2850(struct s_1405e2850_0 *a1);
 uint64_t sub_1405e28b0(struct s_1405e28b0_0 *a1);
-uint64_t sub_1405e2e60(struct s_1405e3210_0 *a1, struct s_1405e2e60_1 *a2, uint32_t a3, uint8_t a4);
+void sub_1405e2e60(struct s_1405e3210_0 *a1, struct s_1405e2e60_1 *a2, uint32_t a3, uint8_t a4);
 void *sub_1405e2f30(struct s_145224ba0_1 *a1);
 uint64_t sub_1405e2f60(struct s_144ead8e0_0 *a1, struct s_1405e2f60_1 *a2);
 float sub_1405e2fe0(struct s_1405e3960_0 *a1, struct s_1405e2fe0_1 *a2);

@@ -7,7 +7,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144e510e0.h"
 
-int32_t sub_1456e2150(struct s_1456e2150_0 *a1, struct s_1456e2150_1 *a2)
+void sub_1456e2150(struct s_1456e2150_0 *a1, struct s_1456e2150_1 *a2)
 {
     uint32_t v1, v2, v3;
     struct s_144e510e0_0 *v4;
@@ -61,5 +61,5 @@ int32_t sub_1456e2150(struct s_1456e2150_0 *a1, struct s_1456e2150_1 *a2)
     a1->f0x8_64 = a2->f0x8_64;
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
-    return 0;
+    return;
 }

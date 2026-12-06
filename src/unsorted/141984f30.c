@@ -6,8 +6,8 @@
 
 void sub_141984f30(struct s_141984f30_0 *a1)
 {
-    void *v1, *v2, *v3, *v4;
-    uint64_t v5, v6;
+    void *v1, *v2, *v3, *v4, *v6;
+    uint64_t v5, v7;
 
     v1 = (void *)a1->f0x110_64;
     if (v1 != NULL) {
@@ -26,11 +26,12 @@ void sub_141984f30(struct s_141984f30_0 *a1)
     v4 = v3 - 8;
     v5 = *(uint64_u *)v4;
     if (v5 != 0) {
-        v6 = (v5 << 3) + (v5 << 5);
+        v6 = v3 - 40;
+        v7 = (v5 << 3) + (v5 << 5);
         do {
-            sub_144e510e0(v3 - 40 + v6);
-            v6 = v6 - 40;
-        } while (v6 != 0);
+            sub_144e510e0(v6 + v7);
+            v7 = v7 - 40;
+        } while (v7 != 0);
     }
     sub_140108890(v4); return;
 }

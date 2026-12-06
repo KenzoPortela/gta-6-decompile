@@ -24,10 +24,10 @@ int8_t sub_144beb910(void *a1, uint128_t a2, uint32_t a3, uint8_t a4, uint64_t a
     struct s_1402a6520_1 *v2;
     int32_t v3;
     uint8_t v4, v5;
-    uint64_t v6, v9;
-    float v7, v10;
-    struct s_144beba70_0 *v8, *v11;
-    bool v12;
+    uint64_t v6, v7, v10;
+    float v8, v11;
+    struct s_144beba70_0 *v9, *v12;
+    bool v13;
     uint8_t local_40c8[80];
     uint128_t local_4078;
     uint8_t local_4068[16384];
@@ -43,26 +43,27 @@ int8_t sub_144beb910(void *a1, uint128_t a2, uint32_t a3, uint8_t a4, uint64_t a
     }
     v4 = a7;
     v5 = a6;
-    v6 = 0;
-    v7 = as_f32((uint32_t)a2) * as_f32((uint32_t)a2);
-    v8 = NULL;
+    v6 = (uint64_t)(uint32_t)v3 << 4;
+    v7 = 0;
+    v8 = as_f32((uint32_t)a2) * as_f32((uint32_t)a2);
+    v9 = NULL;
     do {
-        v9 = (uint64_t)local_40c8 + v6;
-        v10 = *(float_u *)(v9 + 104);
-        if (!(v7 > v10)) goto continue_b6;
-        v11 = (struct s_144beba70_0 *)(*(uint64_u *)(*(uint64_u *)(v9 + 96) - 32) & 0xfffffffffffffff0);
-        v12 = (uint8_t)sub_144beba70(v11, (uint8_t)a3, a4, (__clobbered_r9 & 0xffffffffffffff00) | 1, 1, v5, 0, v4, a9, a8) != 0;
-        if (!v12) {
-            v10 = v7;
+        v10 = (uint64_t)local_40c8 + v7;
+        v11 = *(float_u *)(v10 + 104);
+        if (!(v8 > v11)) goto continue_b6;
+        v12 = (struct s_144beba70_0 *)(*(uint64_u *)(*(uint64_u *)(v10 + 96) - 32) & 0xfffffffffffffff0);
+        v13 = (uint8_t)sub_144beba70(v12, (uint8_t)a3, a4, (__clobbered_r9 & 0xffffffffffffff00) | 1, 1, v5, 0, v4, a9, a8) != 0;
+        if (!v13) {
+            v11 = v8;
         }
-        v7 = v10;
-        v8 = v12 ? v11 : v8;
+        v8 = v11;
+        v9 = v13 ? v12 : v9;
     continue_b6:
-        v6 = v6 + 16;
-    } while ((uint64_t)(uint32_t)v3 << 4 != v6);
+        v7 = v7 + 16;
+    } while (v6 != v7);
     v2 = (struct s_1402a6520_1 *)a5;
-    if (v8 != NULL) {
-        sub_1402a6520(v8, v2, 2);
+    if (v9 != NULL) {
+        sub_1402a6520(v9, v2, 2);
         return 1;
     }
     *(uint128_u *)v2 = 0;

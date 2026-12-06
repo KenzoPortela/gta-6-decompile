@@ -12,7 +12,7 @@ extern "C" {
 #define s_140a10c00_39 s_14004d3c0_1
 #define s_140a10ed0_32 s_140001440_32
 #define s_140a111f0_32 s_140002320_36
-#define s_140a11600_33 s_1401f7500_74
+#define s_140a11600_33 s_1401f7500_71
 
 struct s_140a10c00_32 {
     uint8_t _pad_0x0[8];
@@ -56,7 +56,7 @@ extern uint32_t g_1492de9cc;
 extern uint8_t g_1492de9d0[];
 extern uint32_t g_1492de9d4;
 
-uint64_t sub_140a10c00(struct class_14653e240 *a1, uint128_t a2);
+void sub_140a10c00(struct class_14653e240 *a1, uint128_t a2);
 void sub_140a10ed0(struct class_14653e240 *a1, void *a2);
 void *sub_140a111f0(uint32_t a1, void *a2, uint32_t a3);
 void sub_140a11290(struct class_14653e240 *a1, float a2, void *a3);

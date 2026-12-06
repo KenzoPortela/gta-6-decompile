@@ -12,7 +12,7 @@ uint64_t sub_142ba5f20(uint64_t a1, struct s_142ba5f20_1 *a2)
     v1 = (struct s_142ba5f20_32 *)a2->f0x40_64;
     v2 = (struct s_1412a0060_0 *)v1->f0x128_64;
     if (v2 != NULL) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_1412a0060)(v2);
+        return sub_1412a0060(v2);
     }
     return   (uint64_t)v1;
 }

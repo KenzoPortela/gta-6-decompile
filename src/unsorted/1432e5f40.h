@@ -24,10 +24,10 @@ extern "C" {
 #define s_1432e6a60_37 s_140049890_33
 #define s_1432e6a60_38 s_140049890_34
 #define s_1432e6a60_39 s_140049890_34
+#define s_1432e6f00_16 s_1403cb1c0_32
 #define s_1432e6f00_32 s_140049890_33
-#define s_1432e6f00_33 s_1403cb1c0_32
-#define s_1432e6f00_34 s_140049890_34
-#define s_1432e6f00_35 s_140049890_33
+#define s_1432e6f00_34 s_141730820_37
+#define s_1432e6f00_35 s_141730820_37
 #define s_1432e6f00_36 s_140049890_34
 
 struct s_1432e5f40_0 {
@@ -96,6 +96,22 @@ struct s_1432e6f00_0 {
     uint32_t f0x64_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1432e6f00_0) == 104, "");
+struct s_1432e6f00_33 {
+    union {
+        struct __attribute__((packed)) {
+            uint8_t _pad_0x0[24];
+            uint64_t f0x18_64;
+            uint32_t f0x20_32;
+            uint8_t _pad_0x24[4];
+            uint64_t f0x28_64;
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad1_0x0[25];
+            uint8_t f0x19_8;
+        };
+    };
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1432e6f00_33) == 48, "");
 
 struct s_1432e5f40_0;
 struct s_1432e6a60_0;

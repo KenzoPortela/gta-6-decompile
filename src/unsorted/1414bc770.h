@@ -21,7 +21,7 @@ struct s_140095400_0;
 #define s_144efb860_0 class_146696f80
 struct class_146696f80;
 
-void sub_1414bc770(struct s_1414bc770_0 *a1);
+int8_t sub_1414bc770(struct s_1414bc770_0 *a1);
 uint64_t sub_1414bc800(struct s_144efb860_0 *a1);
 
 #ifdef __cplusplus

@@ -8,11 +8,11 @@
 
 void sub_140057f40(struct s_14335c250_0 *a1, struct s_140057f40_1 *a2, uint32_t a3, void *a4, uint8_t a5)
 {
-    uint64_t v1, v3, v6, v7, v10, v11, v12, v13, v17;
-    uint32_t v2, v9, v16;
+    uint64_t v1, v3, v6, v7, v10, v11, v12, v13, v14, v18;
+    uint32_t v2, v9, v17;
     uint8_t v4;
     struct s_140057f40_32 *v5;
-    void *v8, *v14, *v15;
+    void *v8, *v15, *v16;
     uint8_t local_58[17];
 
     if (a3 != 0) {
@@ -53,20 +53,21 @@ void sub_140057f40(struct s_14335c250_0 *a1, struct s_140057f40_1 *a2, uint32_t 
     if (*(uint16_u *)((void *)a2 + v11 + 40) == 0) {
         return;
     }
-    v12 = 0;
+    v12 = v11 | 0x20;
     v13 = 0;
+    v14 = 0;
     do {
-        v14 = (void *)a2 + (v11 | 0x20);
-        v15 = (void *)(*(uint64_u *)v14 + v12);
-        sub_14335c250(a1, local_58, v15);
+        v15 = (void *)a2 + v12;
+        v16 = (void *)(*(uint64_u *)v15 + v13);
+        sub_14335c250(a1, local_58, v16);
         if (*(uint8_t *)&local_58[16] == 1) {
-            v16 = *(uint32_u *)&local_58[12];
-            v17 = (uint64_t)(v16 >> 4) * 144 + *(uint64_u *)local_58 + ((uint64_t)(v16 & 0xf) << 3);
-            *(uint32_u *)(v17 + 16) = *(uint32_u *)v15;
-            *(uint32_u *)(v17 + 20) = *(uint32_u *)(v15 + 4);
+            v17 = *(uint32_u *)&local_58[12];
+            v18 = (uint64_t)(v17 >> 4) * 144 + *(uint64_u *)local_58 + ((uint64_t)(v17 & 0xf) << 3);
+            *(uint32_u *)(v18 + 16) = *(uint32_u *)v16;
+            *(uint32_u *)(v18 + 20) = *(uint32_u *)(v16 + 4);
         }
-        v13 = v13 + 1;
-        v12 = v12 + 12;
-    } while (v13 < *(uint16_u *)(v14 + 8));
+        v14 = v14 + 1;
+        v13 = v13 + 12;
+    } while (v14 < *(uint16_u *)(v15 + 8));
     return;
 }

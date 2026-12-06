@@ -9,6 +9,6 @@ int8_t sub_141fa53e0(void)
     bool v2;
 
     v1 = ((fn_t)*(uint64_u *)(*(uint64_u *)&g_14aa56410 + 24))(&g_14aa56410);
-    v2 = (uint32_t)v1 > (uint32_t)((fn_t)*(uint64_u *)(*(uint64_u *)&g_14aa56410 + 32))(&g_14aa56410);
+    v2 = (uint32_t)v1 > ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)(*(uint64_u *)&g_14aa56410 + 32)))(&g_14aa56410);
     return v2;
 }

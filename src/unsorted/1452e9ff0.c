@@ -25,14 +25,13 @@ int8_t sub_1452e9ff0(struct s_1452e9ff0_0 *a1, uint32_t a2)
     v3 = (void *)a1 + ((uint64_t)(uint32_t)v2 << 4) + 12;
     v4 = (uint64_t)(uint32_t)v2 + 1;
     for (;;) {
-        if ((*(uint32_u *)v3 & a2) == 0) goto continue_1452ea017;
+        if ((*(uint32_u *)v3 & a2) == 0) goto continue_b4;
         v5 = (struct s_1452e9ff0_32 *)sub_144dd0bd0(*(uint32_u *)(v3 - 4));
-        if (v5 != NULL) {
-            if (v5->f0x30_8 == 2) {
-                return 1;
-            }
+        if (v5 == NULL) goto continue_b4;
+        if (v5->f0x30_8 == 2) {
+            return 1;
         }
-    continue_1452ea017:
+    continue_b4:
         if (v4 > 1) {
             v3 = v3 - 16;
             v4 = v4 - 1;

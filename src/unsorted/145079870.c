@@ -3,6 +3,7 @@
 #include "unsorted/145079870.h"
 #include "unsorted/140004380.h"
 #include "unsorted/14001ae10.h"
+#include "unsorted/14001b0b0.h"
 #include "unsorted/14001c8c0.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/14010a790.h"
@@ -11,12 +12,11 @@
 #include "unsorted/140229980.h"
 #include "unsorted/14438ac50.h"
 #include "unsorted/144e46cc0.h"
-#include "unsorted/145078050.h"
 
 void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4)
 {
     struct class_1463d19d0 *v1;
-    struct s_145078050_1 *v2;
+    struct class_1465e67d0 *v2;
     struct class_1463d1380 *v3;
     struct class_1463d19d0 *v4;
     uint32_t v5;
@@ -79,12 +79,12 @@ void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4
     case 0:
         local_368 = *(uint128_t *)a4;
         sub_14022bfc0(&local_368, local_118);
-        v2 = (struct s_145078050_1 *)sub_14438ac50(a1, local_118);
+        v2 = (struct class_1465e67d0 *)sub_14438ac50(a1, local_118);
         break;
     case 1:
         local_358 = *(uint128_t *)a4;
         sub_144e46d90(&local_358, local_128);
-        v2 = (struct s_145078050_1 *)sub_1401b87f0(a1, local_128);
+        v2 = (struct class_1465e67d0 *)sub_1401b87f0(a1, local_128);
         break;
     case 2: case 13: case 14: case 15: case 16: case 17: case 18: case 19: case 20: case 21: case 22: case 23: case 24: case 25: case 26: case 27:
         v2 = NULL;
@@ -100,7 +100,7 @@ void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4
         } else {
             local_348 = *(uint128_t *)a4;
             sub_144e46d90(&local_348, local_138);
-            v2 = (struct s_145078050_1 *)sub_1401b85e0(a1, v5, local_138);
+            v2 = (struct class_1465e67d0 *)sub_1401b85e0(a1, v5, local_138);
         }
         break;
     case 4:
@@ -109,7 +109,7 @@ void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4
         } else {
             local_328 = *(uint128_t *)a4;
             sub_144e46d90(&local_328, local_158);
-            v2 = (struct s_145078050_1 *)sub_14438ac90(a1, a3, local_158);
+            v2 = (struct class_1465e67d0 *)sub_14438ac90(a1, a3, local_158);
         }
         break;
     case 5:
@@ -118,7 +118,7 @@ void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4
         } else {
             local_2f8 = *(uint128_t *)a4;
             sub_144e46d90(&local_2f8, local_188);
-            v2 = (struct s_145078050_1 *)sub_1401bab90(a1, a3, local_188);
+            v2 = (struct class_1465e67d0 *)sub_1401bab90(a1, a3, local_188);
         }
         break;
     case 6:
@@ -127,7 +127,7 @@ void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4
         } else {
             local_308 = *(uint128_t *)a4;
             sub_144e46d90(&local_308, local_178);
-            v2 = (struct s_145078050_1 *)sub_1401b9020(a1, a3, local_178);
+            v2 = (struct class_1465e67d0 *)sub_1401b9020(a1, a3, local_178);
         }
         break;
     case 7:
@@ -136,7 +136,7 @@ void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4
         } else {
             local_318 = *(uint128_t *)a4;
             sub_144e46d90(&local_318, local_168);
-            v2 = (struct s_145078050_1 *)sub_1401b8a50(a1, a3, local_168);
+            v2 = (struct class_1465e67d0 *)sub_1401b8a50(a1, a3, local_168);
         }
         break;
     case 8:
@@ -145,7 +145,7 @@ void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4
         } else {
             local_2e8 = *(uint128_t *)a4;
             sub_144e46d90(&local_2e8, local_198);
-            v2 = (struct s_145078050_1 *)sub_1401b90c0(a1, a3, local_198);
+            v2 = (struct class_1465e67d0 *)sub_1401b90c0(a1, a3, local_198);
         }
         break;
     case 9:
@@ -154,7 +154,7 @@ void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4
         } else {
             local_2d8 = *(uint128_t *)a4;
             sub_144e46d90(&local_2d8, local_1a8);
-            v2 = (struct s_145078050_1 *)sub_1401b9160(a1, a3, local_1a8);
+            v2 = (struct class_1465e67d0 *)sub_1401b9160(a1, a3, local_1a8);
         }
         break;
     case 10:
@@ -163,7 +163,7 @@ void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4
         } else {
             local_338 = *(uint128_t *)a4;
             sub_144e46d90(&local_338, local_148);
-            v2 = (struct s_145078050_1 *)sub_1401b8680(a1, a3, local_148);
+            v2 = (struct class_1465e67d0 *)sub_1401b8680(a1, a3, local_148);
         }
         break;
     case 11:
@@ -172,14 +172,14 @@ void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4
         } else {
             local_2c8 = *(uint128_t *)a4;
             sub_144e46d90(&local_2c8, local_1b8);
-            v2 = (struct s_145078050_1 *)sub_14438ad30(a1, a3, local_1b8);
+            v2 = (struct class_1465e67d0 *)sub_14438ad30(a1, a3, local_1b8);
         }
         break;
     case 12:
         if (a3 != 2) {
             local_2b8 = *(uint128_t *)a4;
             sub_144e46d90(&local_2b8, local_1c8);
-            v2 = (struct s_145078050_1 *)sub_14438af20(a1, a3, local_1c8);
+            v2 = (struct class_1465e67d0 *)sub_14438af20(a1, a3, local_1c8);
         } else {
             v2 = NULL;
         }
@@ -268,6 +268,6 @@ void *sub_145079870(struct s_145079870_0 *a1, uint32_t a2, uint32_t a3, void *a4
 L_b17:
     *(uint128_t *)v7 = v6;
     sub_144e46d90(v7, v8);
-    v2 = (struct s_145078050_1 *)sub_1401b8f80(a1->f0x0_64, a3, v8, v9);
+    v2 = (struct class_1465e67d0 *)sub_1401b8f80(a1->f0x0_64, a3, v8, v9);
     return (void *)v2;
 }

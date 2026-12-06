@@ -64,7 +64,7 @@ struct class_146209ce0;
 struct s_140001440_32;
 
 void sub_144f97bf0(uint64_t a1);
-void sub_144f97c90(struct s_144f97c90_0 *a1);
+uint64_t sub_144f97c90(struct s_144f97c90_0 *a1);
 void sub_144f97d20(struct s_144f97d20_0 *a1, uint8_t a2, uint8_t a3);
 uint64_t sub_144f97ea0(struct s_144f97ea0_0 *a1);
 int32_t sub_144f97ff0(struct s_144f97ff0_0 *a1);

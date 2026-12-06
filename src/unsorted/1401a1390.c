@@ -16,12 +16,12 @@ void sub_1401a1390(struct s_1401a1390_0 *a1)
     sub_1401a14c0(a1);
     sub_14176ba40(a1);
     v1 = (struct s_1450cb0e0_0 *)a1->f0x5a0_64;
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
+    if (v1 != NULL) {
         sub_1450cb0e0(v1, (void *)a1 + 1440);
     }
     a1->f0x5a0_64 = 0;
     v2 = (struct s_1450cb0e0_0 *)a1->f0x538_64;
-    if (__builtin_expect(!!(v2 != NULL), 0)) {
+    if (v2 != NULL) {
         sub_1450cb0e0(v2, (void *)a1 + 1336);
     }
     a1->f0x538_64 = 0;
@@ -47,7 +47,7 @@ void sub_1401a1480(struct s_1401a1490_0 *a1)
     sub_1401a1490(a1); return;
 }
 
-int32_t sub_1401a1490(struct s_1401a1490_0 *a1)
+void sub_1401a1490(struct s_1401a1490_0 *a1)
 {
     a1->f0x0_64 = 0;
     a1->f0x30_64 = 0;
@@ -55,7 +55,7 @@ int32_t sub_1401a1490(struct s_1401a1490_0 *a1)
     a1->f0x74_32 = 0;
     *(v256_u *)((void *)a1 + 64) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 81) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }
 
 void sub_1401a14c0(struct s_1401a14c0_0 *a1)
@@ -63,14 +63,14 @@ void sub_1401a14c0(struct s_1401a14c0_0 *a1)
     struct s_1401a1490_0 *v1;
     int64_t v2;
 
-    if (__builtin_expect(!!((int32_t)a1->f0x510_32 > 0), 0)) {
+    if ((int32_t)a1->f0x510_32 > 0) {
         v1 = (void *)a1 + 16;
         v2 = 0;
         for (;;) {
             sub_1401a1490(v1);
             v2 = v2 + 1;
-            if (v2 >= (int32_t)a1->f0x510_32) break;
             v1 = (void *)v1 + 160;
+            if (v2 >= (int32_t)a1->f0x510_32) break;
         }
     }
     a1->f0x510_32 = 0;

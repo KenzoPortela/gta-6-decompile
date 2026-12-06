@@ -34,7 +34,7 @@ void sub_14594cc90(uint8_t a1, struct s_14594cd10_1 *a2, uint8_t a3)
     return;
 }
 
-uint64_t sub_14594cd10(struct s_14594cd10_0 *a1, struct s_14594cd10_1 *a2)
+void sub_14594cd10(struct s_14594cd10_0 *a1, struct s_14594cd10_1 *a2)
 {
     uint32_t v1, v2, v3, v4, v8, v11, v13;
     uint8_t v5;
@@ -44,7 +44,7 @@ uint64_t sub_14594cd10(struct s_14594cd10_0 *a1, struct s_14594cd10_1 *a2)
 
     v1 = a1->f0xb8_32;
     if (v1 == 0) {
-        return (uint64_t)a2;
+        return;
     }
     v2 = a1->f0xbc_32;
     if (v2 == v1) {
@@ -64,16 +64,15 @@ uint64_t sub_14594cd10(struct s_14594cd10_0 *a1, struct s_14594cd10_1 *a2)
     if (v4 != 0) {
         v12 = v9 - 4;
         *(uint32_u *)v10 = *(uint32_u *)(v7 + ((uint64_t)(v4 - 1) << 2));
-        a2 = (struct s_14594cd10_1 *)memmove(v10 - v12, v7, v12);
+        memmove(v10 - v12, v7, v12);
         v13 = a1->f0xbc_32 + 1;
         v10 = v7;
     } else {
         v13 = 1;
-        a2 = (struct s_14594cd10_1 *)v10;
     }
     a1->f0xbc_32 = v13;
     *(uint32_u *)v10 = v11;
-    return (uint64_t)a2;
+    return;
 }
 
 void sub_14594cde0(struct s_14594cde0_0 *a1, void *a2)

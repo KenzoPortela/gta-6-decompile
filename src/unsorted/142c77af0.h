@@ -125,10 +125,10 @@ void sub_142c789a0(struct s_142c789a0_0 *a1, int32_t a2, uint32_t a3, uint32_t a
 void sub_142c78b50(struct s_142c78b50_0 *a1);
 void sub_142c78b80(struct s_142c78b80_0 *a1, struct s_142c78b80_1 *a2);
 void sub_142c78bc0(struct s_142c78bc0_0 *a1, uint32_t a2);
-void sub_142c79070(struct s_142c79070_0 *a1, uint32_t a2);
+uint64_t sub_142c79070(struct s_142c79070_0 *a1, uint32_t a2);
 void sub_142c790a0(struct s_142c790a0_0 *a1, uint32_t a2, uint64_t a3);
 int32_t sub_142c790e0(struct s_142c790e0_0 *a1, uint32_t a2, uint32_t a3);
-void sub_142c79170(struct s_142c79170_0 *a1, uint32_t a2);
+uint64_t sub_142c79170(struct s_142c79170_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

@@ -10,7 +10,7 @@
 int32_t sub_142ffc450(struct s_14302ec70_1 *a1)
 {
     struct s_142ffc450_32 *v1;
-    uint32_t v2, v5, v6, v8, v9;
+    uint32_t v2, v5, v6, v8, v9, v10;
     uint64_t v3;
     struct s_142ffc450_33 *v4;
     void *v7;
@@ -35,18 +35,19 @@ int32_t sub_142ffc450(struct s_14302ec70_1 *a1)
         return 0;
     }
     v8 = v1->f0x34_32;
-    if (v8 != 0 && (-v8 & v8 & 0xffffffe0) == 32) {
+    v9 = -v8;
+    if (v8 != 0 && (v9 & v8 & 0xffffffe0) == 32) {
         return 0;
     }
     if ((uint8_t)sub_14302ec70(v7, a1) == 0) {
         if ((*(uint8_t *)(v7 + 237) & 1) != 0) {
             return 1;
         }
-        v9 = v1->f0x34_32;
-        if (((uint8_t)v9 & 2) != 0) {
+        v10 = v1->f0x34_32;
+        if (((uint8_t)v10 & 2) != 0) {
             return 1;
         }
-        return (v9 & 8) >> 3;
+        return (v10 & 8) >> 3;
     }
     return 0;
 }

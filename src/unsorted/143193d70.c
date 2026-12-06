@@ -6,11 +6,12 @@
 #include "unsorted/140844220.h"
 #include "unsorted/1427a6fc0.h"
 
-void sub_143193d70(struct s_143193d70_0 *a1)
+void *sub_143193d70(struct s_143193d70_0 *a1)
 {
     struct s_143193d70_32 *v1;
     uint64_t v2, v4, v5;
     struct s_143193d70_33 *v3;
+    void *v6;
     uint64_t local_10;
 
     v1 = (struct s_143193d70_32 *)a1->f0x0_64;
@@ -27,13 +28,15 @@ void sub_143193d70(struct s_143193d70_0 *a1)
         }
     }
     sub_143193e80(v3->f0x18_64, v1->f0x8_64);
-    *(uint64_u *)a1->f0x8_64 = 0;
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint64_u *)v6 = 0;
+    return v6;
 }
 
-void sub_143193e00(struct s_143193e00_0 *a1)
+int32_t sub_143193e00(struct s_143193e00_0 *a1)
 {
-    uint64_t v1, v2, v3, v4, v5;
+    uint64_t v1, v2, v3, v4;
+    int64_t v5;
     uint64_t local_10;
 
     v1 = *(uint64_u *)a1->f0x0_64;
@@ -49,14 +52,14 @@ void sub_143193e00(struct s_143193e00_0 *a1)
     }
     v5 = sub_140847ed0(v1 + 8);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v5;
-    return;
+    return v5;
 }
 
 void sub_143193e80(struct s_1427ab7d0_0 *a1, void *a2)
 {
     uint128_t v1;
 
-    ((void (*)(FD_ANYARGS))sub_1427ab7d0)(a1,   &v1);
+    sub_1427ab7d0(a1,   &v1);
     *(uint32_u *)a2 = v1;
     return;
 }

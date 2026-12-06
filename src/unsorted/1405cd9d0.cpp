@@ -60,7 +60,7 @@ void sub_1405cda30(struct s_1405cda30_0 *a1, struct s_1405cda30_1 *a2)
     return;
 }
 
-void class_14631efb0::vf34(void *a2, uint32_t a3)
+uint64_t class_14631efb0::vf34(void *a2, uint32_t a3)
 {
     sub_145315c90(((struct s_1409515e0_0 *)(((char *)((void *)this)) + 2824)), a2, a3);
     sub_145315c90(((struct s_1409515e0_0 *)(((char *)((void *)this)) + 2880)), a2, a3);
@@ -70,7 +70,7 @@ void class_14631efb0::vf34(void *a2, uint32_t a3)
     sub_145315c90(((struct s_1409515e0_0 *)(((char *)((void *)this)) + 3104)), a2, a3);
     sub_145315c90(((struct s_1409515e0_0 *)(((char *)((void *)this)) + 3160)), a2, a3);
     sub_145315c90(((struct s_1409515e0_0 *)(((char *)((void *)this)) + 3216)), a2, a3);
-    sub_145315c90(((struct s_1409515e0_0 *)(((char *)((void *)this)) + 3272)), a2, a3); return;
+    return sub_145315c90(((struct s_1409515e0_0 *)(((char *)((void *)this)) + 3272)), a2, a3);
 }
 
 void sub_1405cdcb0(struct s_1405cdcb0_0 *a1, struct s_1405cdcb0_1 *a2, struct s_1405cdcb0_2 *a3)

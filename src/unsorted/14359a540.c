@@ -8,7 +8,7 @@
 #include "unsorted/144ed7e80.h"
 #include "unsorted/1455db8cc.h"
 
-int32_t sub_14359a540(uint8_t a1)
+void sub_14359a540(uint8_t a1)
 {
     uint64_t v1, v3;
     uint8_t v2;
@@ -37,7 +37,7 @@ int32_t sub_14359a540(uint8_t a1)
     v5 = *(ptr_u *)v4;
     *(uint8_t *)(v5 + 0x12741) = 0;
     *(uint8_t *)(v5 + 0x12742) = v1;
-    return v1;
+    return;
 }
 
 void sub_14359a5d0(uint8_t a1, uint8_t a2)

@@ -4,8 +4,8 @@
 #include "unsorted/140a9f3a0.h"
 #include "unsorted/144ebe690.h"
 
-void class_146630570::vf2()
+int8_t class_146630570::vf2()
 {
     ((struct class_14662ee70 *)((struct class_14662ee70 *)this))->vf2();
-    sub_144ebeeb0(((struct class_1465fb480 *)(this->f0x40_64)), 0x51a9df5d, this->f0x68_32); return;
+    return sub_144ebeeb0(this->f0x40_64, 0x51a9df5d, this->f0x68_32);
 }

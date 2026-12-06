@@ -34,7 +34,7 @@ int8_t class_146612530::vf4(struct s_14004dc20_0 *a2)
     }
     sub_144e40a00(v3, &local_28);
     v4 = this->f0x14_32;
-    v5 = v_shuffle32x4(v_fmul32x4(local_28, *(uint128_u *)(((char *)((void *)v2)) + 80)), 0, 0, 1, 2, 7);
+    v5 = v_shuffle32x4(v_fmul32x4(local_28, *(uint128_u *)((void *)v2 + 80)), 0, 0, 1, 2, 7);
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
     if (v4 == 2) {

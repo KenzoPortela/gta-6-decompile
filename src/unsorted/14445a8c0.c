@@ -15,6 +15,7 @@ int32_t sub_14445a8c0(void *a1, void *a2, struct s_14445a8c0_2 *a3, struct s_144
     float v6, v17;
     struct s_14445a8c0_33 *v12;
     uint128_t v16;
+    bool v18;
     uint64_t local_150;
     uint64_t local_148;
     uint64_t local_140;
@@ -78,6 +79,7 @@ int32_t sub_14445a8c0(void *a1, void *a2, struct s_14445a8c0_2 *a3, struct s_144
         }
         v17 = a3->f0x24_f32;
         v8 = v8 + 16;
-    } while (v17 != -3.4028235e38f);
+        v18 = f32_unordered(v17, -3.4028235e38f);
+    } while (f32_lessgreater(v17, -3.4028235e38f) || v18);
     return (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & 1);
 }

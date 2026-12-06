@@ -69,8 +69,11 @@ struct s_1422b0f70_0;
 struct s_140572d80_0;
 struct s_140572d80_0;
 struct s_140572d80_0;
+#define s_144faf870_0 class_146209118
+struct class_146209118;
 
 extern uint64_t g_146978148;
+extern uint64_t g_146d31658;
 
 uint64_t sub_1422b04c0(struct s_1422b04c0_0 *a1);
 int32_t sub_1422b0b90(struct s_1422b0b90_0 *a1);
@@ -78,7 +81,7 @@ int8_t sub_1422b0c90(int32_t a1, uint8_t a2);
 void sub_1422b0ca0(struct s_1422b0ca0_0 *a1, uint32_t a2);
 int32_t sub_1422b0e70(void *a1, uint8_t a2);
 int32_t sub_1422b0e80(void *a1, uint8_t a2);
-void sub_1422b0ef0(void);
+struct class_14659e650 *sub_1422b0ef0(void);
 struct class_14659e650 *class_146318d70__vf5(void);
 int8_t sub_1422b0f10(struct s_1422b0f10_0 *a1);
 int32_t sub_1422b0f70(struct s_1422b0f70_0 *a1, struct s_1422b0f70_1 *a2);

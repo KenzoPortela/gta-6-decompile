@@ -4,7 +4,7 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/144e24ee0.h"
 
-void class_1462e68f0__vf32(struct class_1462e68f0 *self)
+uint64_t class_1462e68f0__vf32(struct class_1462e68f0 *self)
 {
-    sub_144e258f0(self); return;
+    return sub_144e258f0(self);
 }

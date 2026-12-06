@@ -13,9 +13,9 @@ int8_t sub_145572400(uint32_t a1, uint32_t a2)
     uint8_t v1;
     struct s_145572400_33 *v2;
     uint16_t v3;
-    uint32_t v4;
+    uint32_t v4, v7;
     void *v5, *v6;
-    uint64_t v7, v8;
+    uint64_t v8, v9;
     uint32_t local_34;
 
     v1 = 1;
@@ -31,14 +31,15 @@ int8_t sub_145572400(uint32_t a1, uint32_t a2)
         v4 = *(uint32_u *)&g_14a1e9dac;
         v5 = *(ptr_u *)&g_14a1e9db0;
         v6 = (void *)v2->f0x10_64;
-        v7 = 0;
+        v7 = (uint32_t)v3 - 1;
+        v8 = 0;
         for (;;) {
-            sub_144f52410(v6, &local_34, (uint32_t)v7);
-            v8 = sub_145024890(v4, v5, local_34);
-            v1 = (uint32_t)v8 != -1;
-            if ((uint32_t)v8 == -1) break;
-            if ((uint32_t)v3 - 1 != (uint32_t)v7) {
-                v7 = (uint32_t)(v7 + 1);
+            sub_144f52410(v6, &local_34, (uint32_t)v8);
+            v9 = sub_145024890(v4, v5, local_34);
+            v1 = (uint32_t)v9 != -1;
+            if ((uint32_t)v9 == -1) break;
+            if (v7 != (uint32_t)v8) {
+                v8 = (uint32_t)(v8 + 1);
             } else {
                 break;
             }

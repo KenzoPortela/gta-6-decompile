@@ -13,7 +13,7 @@ extern uint8_t g_147bc89c0[];
 extern uint8_t g_147bc89f8[];
 extern uint8_t g_147bc8b58[];
 
-float sub_1406284c0(struct s_1406284c0_0 *a1, uint128_t a2, void *a3, void *a4);
+void sub_1406284c0(struct s_1406284c0_0 *a1, uint128_t a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

@@ -6,7 +6,6 @@
 #include "unsorted/140018d40.h"
 #include "unsorted/140737800.h"
 #include "unsorted/140808f30.h"
-#include "unsorted/1418edfa0.h"
 #include "unsorted/141b9a270.h"
 #include "unsorted/144d9dab0.h"
 #include "unsorted/1452dfd90.h"
@@ -17,7 +16,7 @@ void sub_141b9a150(struct class_1465adee0 *a1)
     struct s_1452dfd90_0 *v1;
     uint64_t v2;
     struct s_1452dfd90_0 *v3;
-    struct class_1466c83d0 *v4;
+    void *v4;
     uint8_t local_c8[184];
 
     sub_140809010(local_c8);
@@ -46,9 +45,9 @@ void sub_141b9a150(struct class_1465adee0 *a1)
         v2 = __clobbered_rdx;
     }
     sub_141b9a270(a1, (v2 & 0xffffffffffffff00) | 1);
-    v4 = (struct class_1466c83d0 *)a1->f0x250_64;
+    v4 = (void *)a1->f0x250_64;
     if (v4 != NULL) {
-        v4->vt->vf0(v4, 1);
+        VCALL(v4, 0)(v4, 1);
         a1->f0x250_64 = 0;
     }
     a1->f0x258_32 = 3;

@@ -29,14 +29,13 @@ void sub_1455bab10(struct s_1455bab10_0 *a1, float a2)
         v1 = (struct s_1431f7500_0 *)a1->f0xa0_64;
         if (v1 != NULL) {
             sub_1431f7500(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 200);
         }
         a1->f0xa0_64 = 0;
         a1->f0xb0_32 = 3;
         v2 = (struct s_1455bab10_32 *)a1->f0x110_64;
         if (v2 != NULL) {
-            v3 = v2->f0x10_32;
-            v2->f0x10_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
             if (v3 == 1) {
                 VCALL(v2, 0)(v2, 1);
             }

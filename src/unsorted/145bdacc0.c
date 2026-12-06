@@ -37,7 +37,7 @@ void sub_145bdacf0(void)
     *(uint16_u *)&local_60[18] = v1;
     *(uint8_t *)&local_60[20] = v3;
     *(uint16_u *)&local_60[16] = v2;
-    sub_141101930(local_40);
+    sub_141101930(local_40, __noarg, (uint8_t)v1);
     v4 = *(ptr_u *)&g_149ab3970;
     *(uint64_u *)local_60 = *(uint64_u *)(v4->f0xc78_64 + ((uint64_t)((*(uint32_u *)(v4->f0xc68_64 + ((uint64_t)*(uint8_t *)&local_40[24] << 2)) >> 15) & 0x1ff) << 3));
     v5 = sub_140b5a5d0(local_60, 1);

@@ -54,7 +54,7 @@ void sub_140759930(struct s_140759930_0 *a1, void *a2, uint64_t a3, uint32_t a4,
                 v16 = a3;
                 do {
                     v17 = *(uint8_t *)a2;
-                    if (v17 == 0) goto continue_140759bd0;
+                    if (v17 == 0) goto continue_b19;
                     *(uint8_t *)&local_7c[4] = v17;
                     sub_1455c0560(a1->f0x0_64, local_7c, a9);
                     v18 = (uint32_t)v14;
@@ -106,7 +106,7 @@ void sub_140759930(struct s_140759930_0 *a1, void *a2, uint64_t a3, uint32_t a4,
                         v46 = (void *)(v41 + 4);
                         *(uint8_t *)v46 = *(uint8_t *)v46 | a1->f0x30_8;
                     }
-                continue_140759bd0:
+                continue_b19:
                     *(uint32_u *)local_7c = v15;
                     a2 = a2 + 1;
                     v47 = v16 + 1;

@@ -9,13 +9,13 @@
 
 int32_t sub_143a92030(void *a1, void *a2)
 {
-    uint64_t v1, v7, v8, v9;
+    uint64_t v1, v7, v8, v9, v10;
     struct s_143a92030_32 *v2;
     int32_t v3;
     struct s_143a92030_34 *v4;
     uint16_t v5;
     void *v6;
-    bool v10;
+    bool v11;
     uint128_t local_28;
 
     if ((uint8_t)sub_1419f1620(*(uint64_u *)a1, 0) == 0) {
@@ -44,19 +44,20 @@ int32_t sub_143a92030(void *a1, void *a2)
     }
     v6 = (void *)v4->f0x18_64;
     v7 = *(uint64_u *)a1;
-    v8 = 0;
+    v8 = ((uint64_t)v5 << 3) - 8;
     v9 = 0;
+    v10 = 0;
     for (;;) {
-        v10 = *(uint64_u *)(v6 + v8) == v7;
-        v9 = (v9 & 0xffffffffffffff00) | (uint8_t)v10;
-        if (v10) {
-            return v9;
+        v11 = *(uint64_u *)(v6 + v9) == v7;
+        v10 = (v10 & 0xffffffffffffff00) | (uint8_t)v11;
+        if (v11) {
+            return v10;
         }
-        if (((uint64_t)v5 << 3) - 8 != v8) {
-            v8 = v8 + 8;
+        if (v8 != v9) {
+            v9 = v9 + 8;
         } else {
             break;
         }
     }
-    return v9;
+    return v10;
 }

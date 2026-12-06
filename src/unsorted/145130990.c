@@ -386,7 +386,7 @@ void *sub_145130f80(void *a1, uint8_t a2)
 int32_t sub_145130fe0(struct s_145130fe0_0 *a1, void *a2)
 {
     uint64_t rbx;
-    uint32_t v1, v5, v6, v7, v8, v9, v10, v11, v15, v16, v17, v22;
+    uint32_t v1, v5, v6, v7, v8, v9, v10, v11, v15, v16, v17, v22, v23;
     struct s_145130fe0_32 *v2;
     uint64_t v3;
     struct s_145130fe0_33 *v4;
@@ -486,11 +486,12 @@ L_b10:
     }
 L_b22:
     v22 = v16 + *(uint32_u *)(g_149df77e8 + ((uint64_t)a1->f0x10_8 << 2));
+    v23 = v22 - v17;
     if (v22 < v17) {
         rbx = 0;
         return rbx;
     }
-    *(uint32_u *)a2 = v22 - v17;
+    *(uint32_u *)a2 = v23;
     rbx = (rbx & 0xffffffffffffff00) | 1;
     return rbx;
 }

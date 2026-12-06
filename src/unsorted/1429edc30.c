@@ -33,7 +33,7 @@ __regs_t sub_1429edc30(void *a1)
     v5 = *(uint32_u *)(v4 + 96);
     local_28 = *(uint128_t *)(v4 + 64);
     local_38 = *(uint128_u *)(v4 + 80);
-    ((void (*)(FD_ANYARGS))sub_1429edcc0)(&local_38, &local_28, v5, v4 + 100,   &v6);
+    sub_1429edcc0(&local_38, &local_28, v5, v4 + 100,   &v6);
     v7 = *(uint64_u *)(v4 + 32);
     if (v7 == 0) {
         return __regs(  v7,   v6);

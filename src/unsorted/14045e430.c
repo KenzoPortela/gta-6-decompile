@@ -19,9 +19,9 @@ void sub_14045e430(struct s_14045e430_0 *a1, uint128_t a2)
 {
     struct s_14045e570_0 *v1;
     uint16_t v2, v5, v9;
-    uint64_t v3, v7, v10, v12, v13;
+    uint64_t v3, v7, v10, v11, v13, v14;
     void *v4, *v6, *v8;
-    struct s_14045e430_32 *v11;
+    struct s_14045e430_32 *v12;
 
     v1 = (struct s_14045e570_0 *)a1->f0x30_64;
     if ((uint8_t)sub_14088b3f0(v1) != 0) {
@@ -62,22 +62,23 @@ void sub_14045e430(struct s_14045e430_0 *a1, uint128_t a2)
         v4 = (void *)a1->f0x20_64;
         v9 = a1->f0x28_16;
         if (v9 != 0) {
-            v10 = 0;
+            v10 = (uint32_t)v9 << 3;
+            v11 = 0;
             for (;;) {
-                v11 = *(ptr_u *)(v4 + v10);
-                v12 = v11->f0x10_64;
-                if (v12 != 0) {
-                    v13 = v11->f0x8_64;
-                    if (v13 == 0) {
-                        ((fn_t)v12)(v13);
+                v12 = *(ptr_u *)(v4 + v11);
+                v13 = v12->f0x10_64;
+                if (v13 != 0) {
+                    v14 = v12->f0x8_64;
+                    if (v14 == 0) {
+                        ((fn_t)v13)(v14);
                     } else {
-                        ((fn_t)v12)(v13);
+                        ((fn_t)v13)(v14);
                     }
-                    *(uint128_u *)&v11->f0x8_64 = 0;
+                    *(uint128_u *)&v12->f0x8_64 = 0;
                 }
-                VCALL(v11, 0)(v11, 1);
-                v10 = v10 + 8;
-                if ((uint32_t)v9 << 3 == v10) break;
+                VCALL(v12, 0)(v12, 1);
+                v11 = v11 + 8;
+                if (v10 == v11) break;
             }
             v4 = (void *)a1->f0x20_64;
         }

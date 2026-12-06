@@ -11,9 +11,9 @@
 void sub_145b34640(uint32_t a1)
 {
     uint32_t v1, v3;
-    uint64_t v2, v5;
+    uint64_t v2, v5, v6;
     void *v4;
-    struct s_145b34640_32 *v6;
+    struct s_145b34640_32 *v7;
 
     v1 = (uint32_t)sub_141d61db0(a1);
     if (v1 == -1) {
@@ -25,14 +25,15 @@ void sub_145b34640(uint32_t a1)
         return;
     }
     v4 = *(ptr_u *)(v2 + 32);
-    v5 = 0;
+    v5 = (uint64_t)v3 << 2;
+    v6 = 0;
     do {
-        v6 = (struct s_145b34640_32 *)sub_141d61cf0(*(uint32_u *)(v4 + v5));
-        if (v6 != NULL) {
-            v6->f0x34_32 = *(uint32_u *)&g_14abbef40;
-            sub_14528fe00(&g_14ab7eab0, v6);
+        v7 = (struct s_145b34640_32 *)sub_141d61cf0(*(uint32_u *)(v4 + v6));
+        if (v7 != NULL) {
+            v7->f0x34_32 = *(uint32_u *)&g_14abbef40;
+            sub_14528fe00(&g_14ab7eab0, v7);
         }
-        v5 = v5 + 4;
-    } while ((uint64_t)v3 << 2 != v5);
+        v6 = v6 + 4;
+    } while (v5 != v6);
     return;
 }

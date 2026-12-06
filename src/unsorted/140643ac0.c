@@ -40,14 +40,14 @@ int8_t sub_140643ac0(struct s_140643ac0_0 *a1, uint8_t a2, uint8_t a3, uint8_t a
                 v4 = v2->f0x40_32 - 1;
                 v3 = v4 < 2;
             }
-            if (((a4 ^ 1) | v3) == 0) goto L_140643b30;
+            if (((a4 ^ 1) | v3) == 0) goto L_b11;
             return (v3 ^ 1) & 1;
         }
     }
     if (a4 == 0) {
         return 1 & 1;
     }
-L_140643b30:
+L_b11:
     v5 = (struct s_140643ac0_33 *)sub_1442e7c60(a1);
     v6 = 1;
     if (v5 == NULL) {

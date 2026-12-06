@@ -261,7 +261,7 @@ extern v256_t g_14a9e8bc0;
 extern uint8_t g_14a9e8be0[];
 extern v128_t g_14a9e8bf0;
 
-void sub_1433a7950(void);
+uint64_t sub_1433a7950(void);
 
 #ifdef __cplusplus
 }

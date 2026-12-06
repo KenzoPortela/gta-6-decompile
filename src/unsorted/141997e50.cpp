@@ -3,9 +3,9 @@
 #include "unsorted/141997e50.h"
 #include "unsorted/1405e6330.h"
 
-void class_1463a25f0::vf14(void *a2)
+int32_t class_1463a25f0::vf14(void *a2)
 {
-    uint32_t v1, v2, v3, v4;
+    uint32_t v1, v2, v3, v4, v5;
 
     v1 = this->f0x30_32;
     v2 = (v1 != 0 ? v1 : 5) | *(uint32_u *)a2;
@@ -18,7 +18,9 @@ void class_1463a25f0::vf14(void *a2)
         v3 = v4;
     }
     if ((int32_t)this->f0x28_32 > -1) {
-        *(uint32_u *)a2 = v3 | 0x18;
+        v5 = v3 | 0x18;
+        *(uint32_u *)a2 = v5;
+        v3 = v5;
     }
-    return;
+    return v3;
 }

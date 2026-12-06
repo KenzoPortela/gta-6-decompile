@@ -18,8 +18,9 @@ int32_t class_1465ca530::vf1(struct s_14004dc20_0 *a2, struct s_1400535c0_34 *a3
 {
     struct s_1442f6e70_32 *v1;
     struct s_1442f6e70_33 *v2;
-    uint64_t v3, v7;
-    uint32_t v4, v5, v6;
+    uint64_t v3, v8;
+    void *v4;
+    uint32_t v5, v6, v7;
     uint8_t local_b9[89];
     uint8_t local_60[32];
 
@@ -47,18 +48,19 @@ int32_t class_1465ca530::vf1(struct s_14004dc20_0 *a2, struct s_1400535c0_34 *a3
     *(ptr_u *)&local_60[8] = (void *)sub_1442f6fa0;
     *(ptr_u *)&local_60[16] = (void *)sub_1403a85f0;
     *(ptr_u *)&local_b9[81] = (void *)sub_140004380;
+    v4 = (void *)v2 + 1232;
     *(ptr_u *)&local_60[24] = (void *)sub_140004380;
-    sub_143096850(((char *)((void *)v2)) + 1232, ((struct s_143632430_1 *)(sub_140559540(((struct s_140070840_0 *)(a3)), a4))), local_60);
-    v4 = v2->f0x4e0_32;
-    v5 = this->f0x8_32;
-    v6 = v4 == v5;
-    if (v4 == v5) {
+    sub_143096850(v4, sub_140559540(a3, a4), local_60);
+    v5 = v2->f0x4e0_32;
+    v6 = this->f0x8_32;
+    v7 = v5 == v6;
+    if (v5 == v6) {
         VCALL(a3, 7)(a3, a4);
     }
-    v7 = *(uint64_u *)&local_b9[81];
-    if (v7 == 0) {
-        return v6;
+    v8 = *(uint64_u *)&local_b9[81];
+    if (v8 == 0) {
+        return v7;
     }
-    ((fn_t)v7)(v3);
-    return v6;
+    ((fn_t)v8)(v3);
+    return v7;
 }

@@ -5,5 +5,5 @@
 
 uint64_t class_14620aa30::vf57()
 {
-    return ((uint64_t)(sub_1410fbbe0(this->f0xb0_32)));
+    return sub_1410fbbe0(this->f0xb0_32);
 }

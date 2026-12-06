@@ -11,10 +11,10 @@ int32_t sub_145523250(void *a1)
     void *v4;
 
     v1 = *(uint8_t *)a1;
+    v2 = (rdx & 0xffffffffffffff00) | v1;
     if (v1 == 0) {
         return 0;
     }
-    v2 = (rdx & 0xffffffffffffff00) | v1;
     v3 = 0;
     v4 = a1 + 1;
     do {

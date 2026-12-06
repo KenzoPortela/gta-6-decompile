@@ -33,7 +33,7 @@ int32_t sub_144f89e80(struct s_144f89e80_0 *a1, uint32_t a2)
         v3 = (void *)a1 + 2848;
         for (;;) {
             v4 = *(ptr_u *)v3;
-            if ((uint32_t)VCALL(v4, 1)(v4)   != 2) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4)   != 2) {
                 v3 = (void *)v4 + 8;
             } else {
                 break;
@@ -61,7 +61,7 @@ int32_t sub_144f89e80(struct s_144f89e80_0 *a1, uint32_t a2)
             v5 = (void *)a1 + 2848;
             for (;;) {
                 v6 = *(ptr_u *)v5;
-                if ((uint32_t)VCALL(v6, 1)(v6)   != 2) {
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v6, 1))(v6)   != 2) {
                     v5 = (void *)v6 + 8;
                 } else {
                     break;

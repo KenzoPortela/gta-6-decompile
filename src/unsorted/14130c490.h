@@ -50,12 +50,10 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
-extern uint8_t g_1492e1620[];
-
 int8_t sub_14130c590(struct s_14130c590_0 *a1);
 int32_t sub_14130c5e0(struct class_1466c03b0 *a1, uint32_t a2, uint8_t a3);
 uint64_t sub_14130c720(struct class_1466c03b0 *a1, struct s_14130c720_1 *a2);
-uint64_t sub_14130c890(uint64_t a1);
+void sub_14130c890(uint64_t a1);
 int8_t sub_14130c8b0(struct s_1406ca1d0_0 *a1);
 
 #ifdef __cplusplus

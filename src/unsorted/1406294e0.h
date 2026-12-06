@@ -142,12 +142,12 @@ extern const uint8_t g_146369b70[];
 extern const uint8_t g_14641ce00[];
 extern const uint8_t g_14641ce0c[];
 
-void sub_1406294e0(struct s_1406294e0_0 *a1, struct s_1406295d0_1 *a2);
+uint64_t sub_1406294e0(struct s_1406294e0_0 *a1, struct s_1406295d0_1 *a2);
 void *sub_1406295b0(uint32_t a1);
 int32_t sub_1406295d0(struct s_1406295d0_0 *a1, struct s_1406295d0_1 *a2);
 int32_t sub_140629670(struct s_140629670_0 *a1, struct s_140629670_1 *a2);
-void sub_140629710(struct s_140629710_0 *a1, void *a2, struct s_145072400_1 *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
-void sub_1406297f0(uint32_t a1);
+int32_t sub_140629710(struct s_140629710_0 *a1, void *a2, struct s_145072400_1 *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
+int32_t sub_1406297f0(uint32_t a1);
 struct s_1406298e0_0 *sub_1406298e0(struct s_1406298e0_0 *a1);
 void sub_140629910(struct class_146369b70 *a1, struct s_140629910_1 *a2);
 

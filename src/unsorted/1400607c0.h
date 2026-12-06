@@ -59,7 +59,7 @@ _Static_assert(sizeof(struct class_1465261f0_vtbl) == 152, "");
     };
 struct class_1465261f0 { union { struct class_1465261f0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465261f0 
 #ifdef __cplusplus
-double sub_1400613c0(struct s_14005c4d0_32 *a2); float vf17(); int8_t vf1(uint64_t a2, void *a3, uint64_t a4, uint64_t a5, uint32_t a6, uint32_t a7, uint64_t a8); int8_t vf16(); struct class_1465261f0 * ctor(); struct class_1465261f0 * deleting_dtor(uint32_t a2); uint64_t vf3(uint32_t a2); void * vf13(void *a2, uint32_t a3); void sub_140061300(struct s_14005c4d0_32 *a2); void vf11(uint32_t a2, float a3); void vf12(uint32_t a2, float a3); void vf14(uint32_t a2, uint64_t a3); void vf18(); void vf2(uint32_t a2); void vf4(uint32_t a2, uint64_t a3); void vf7(uint32_t a2, void *a3); void vf8(uint32_t a2, void *a3);
+float vf17(); int8_t vf1(uint64_t a2, void *a3, uint64_t a4, uint64_t a5, uint32_t a6, uint32_t a7, uint64_t a8); int8_t vf16(); struct class_1465261f0 * ctor(); struct class_1465261f0 * deleting_dtor(uint32_t a2); uint64_t vf11(uint32_t a2, float a3); uint64_t vf12(uint32_t a2, float a3); uint64_t vf14(uint32_t a2, uint64_t a3); uint64_t vf3(uint32_t a2); uint64_t vf4(uint32_t a2, uint64_t a3); uint64_t vf7(uint32_t a2, void *a3); uint64_t vf8(uint32_t a2, void *a3); void * vf13(void *a2, uint32_t a3); void * vf2(uint32_t a2); void sub_140061300(struct s_14005c4d0_32 *a2); void sub_1400613c0(struct s_14005c4d0_32 *a2); void vf18();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465261f0) == 4324, "");
@@ -260,7 +260,7 @@ void sub_140061c40(void *a1, void *a2, struct s_140061c40_2 *a3);
 void sub_140061d50(void *a1, struct s_140061d50_1 *a2);
 void sub_140061e60(struct s_140061e60_0 *a1, struct s_140061e60_1 *a2, struct s_140061e60_2 *a3, uint32_t a4, uint8_t a5);
 void sub_1400622e0(struct s_1400622e0_0 *a1, void *a2);
-uint128_t sub_1400626e0(void *a1, void *a2, void *a3, float a4);
+void sub_1400626e0(void *a1, void *a2, void *a3, float a4);
 void sub_140062770(void *a1, struct s_140062770_1 *a2);
 
 #ifdef __cplusplus

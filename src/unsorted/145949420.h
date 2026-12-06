@@ -12,7 +12,7 @@ struct class_14652cdf0;
 
 extern const v256_t g_146177b00;
 
-void sub_145949420(void);
+struct class_14652cdf0 *sub_145949420(void);
 
 #ifdef __cplusplus
 }

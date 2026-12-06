@@ -19,5 +19,5 @@ void sub_1421c1d50(void)
         sub_14359ea30();
     }
     sub_1426702e0();
-    sub_1410989d0(); return;
+    sub_1410989d0(__noarg, __noarg); return;
 }

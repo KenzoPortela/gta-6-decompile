@@ -83,11 +83,11 @@ void sub_1454aa260(struct s_1454aa260_0 *a1)
     if (((v8 == 0) | (v7 == 0)) != 0) {
         return;
     }
-    v12 = v2;
+    v12 = v2 + ((uint64_t)v7 << 3);
     for (;;) {
         v13 = a1->f0x20_32;
         if (v13 != 0) {
-            v14 = *(uint64_u *)v12;
+            v14 = *(uint64_u *)v2;
             v15 = (void *)(a1->f0x18_64 + ((v14 % v13) << 3));
             v16 = *(ptr_u *)v15;
             if (v16 != NULL) {
@@ -105,13 +105,13 @@ void sub_1454aa260(struct s_1454aa260_0 *a1)
                 }
                 *(uint64_u *)v15 = v16->f0xc0_64;
                 sub_140c86150((void *)v16 + 32);
-                sub_144d9c130(v16);
+                sub_144d9c130(v16, 208);
                 a1->f0x28_32 = a1->f0x28_32 - 1;
             }
         }
     L_b23:
-        v12 = v12 + 8;
-        if (v12 == v2 + ((uint64_t)v7 << 3)) break;
+        v2 = v2 + 8;
+        if (v2 == v12) break;
     }
     return;
 }

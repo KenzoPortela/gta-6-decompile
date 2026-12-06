@@ -18,11 +18,11 @@ int8_t sub_142097c50(uint32_t a1, void *a2, void *a3)
     }
     if (a1 > 3) {
         local_18 = a1;
-        sub_1402675a0(((uint64_t)(&g_146c31b38)), 1, __noarg, 564, 0xe9c0d73e, 2);
+        sub_1402675a0(&g_146c31b38, 1, __noarg, 564, 0xe9c0d73e, 2);
     } else {
         v1 = (uint64_t)a1 * 336;
         if ((*(uint8_t *)(g_1498483fc + v1) & 2) != 0) {
-            v2 = ((uint64_t)(((struct class_14640af60 *)((struct class_14640af60 *)(v1 + (uint64_t)g_1498482b8)))->vf6()));
+            v2 = ((struct class_14640af60 *)((struct class_14640af60 *)(v1 + (uint64_t)g_1498482b8)))->vf6();
             *(uint128_u *)a2 = *(uint128_u *)v2;
             return 1;
         }

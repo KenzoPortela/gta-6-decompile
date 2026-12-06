@@ -7,7 +7,7 @@
 #include "unsorted/1450f85a0.h"
 #include "unsorted/145227760.h"
 
-void class_14670b970::vf42()
+int8_t class_14670b970::vf42()
 {
     struct s_145100c20_0 *v1;
     uint8_t v2;
@@ -25,5 +25,5 @@ void class_14670b970::vf42()
         v2 = ~v3->f0x68_8 & 1;
     }
     this->f0xb0_8 = v2;
-    return;
+    return v2;
 }

@@ -13,10 +13,10 @@ struct class_146625570 *class_146625570::ctor()
     self->f0x10_64 = 0;
     *(uint128_u *)self = 0;
     ((struct class_146209118 *)((struct class_146209118 *)self))->ctor_14();
-    self->vt = ((struct class_146625570_vtbl *)((void *)&g_1466255f0));
+    self->vt = (void *)&g_1466255f0;
     self->f0x10_64 = (uint64_t)&g_1466255e0;
     self->f0x18_64 = sub_144fb5bf0(0, 0xffffffff);
-    self->vt = ((struct class_146625570_vtbl *)((void *)&g_146625570));
+    self->vt = (void *)&g_146625570;
     self->f0x10_64 = (uint64_t)&g_1466255e0;
     return self;
 }

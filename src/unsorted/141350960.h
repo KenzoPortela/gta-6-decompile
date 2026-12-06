@@ -144,17 +144,10 @@ extern uint32_t g_14926aab0;
 extern uint32_t g_14926aab4;
 extern uint32_t g_14926aab8;
 extern uint32_t g_14926aabc;
-extern uint32_t g_14926aac0;
-extern uint32_t g_14926aac4;
-extern uint32_t g_14926aac8;
 extern uint32_t g_14926aacc;
 extern uint32_t g_14926aad0;
-extern uint32_t g_14926aad4;
-extern uint32_t g_14926aad8;
-extern uint32_t g_14926aadc;
 extern uint32_t g_14926aae0;
 extern uint32_t g_14926aae4;
-extern uint32_t g_14926aae8;
 extern uint32_t g_14926aaec;
 extern uint32_t g_14926aaf0;
 extern uint32_t g_14926aaf4;
@@ -174,7 +167,7 @@ void sub_1413515e0(void);
 void *sub_1413515f0(uint32_t a1, void *a2, uint32_t a3);
 void sub_141351610(struct s_141351610_0 *a1, struct s_141351610_1 *a2);
 int8_t sub_1413516d0(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint8_t a5, uint8_t a6, uint32_t a7);
-float sub_141351730(uint32_t a1, uint64_t a2, uint8_t a3, uint8_t a4);
+void sub_141351730(uint32_t a1, uint64_t a2, uint8_t a3, uint8_t a4);
 int8_t sub_141351800(struct s_141351800_0 *a1, uint8_t a2, uint8_t a3, void *a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus

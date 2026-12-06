@@ -23,17 +23,17 @@ int32_t sub_1451a7920(uint32_t a1, uint32_t a2, struct s_1451a7920_2 *a3)
     for (;;) {
         v3 = v2 - 1;
         v4 = (void *)sub_144e68b90(sub_144ddb100(3), a1, v3, 11, 1);
-        if (v4 == NULL) goto continue_1451a798c;
+        if (v4 == NULL) goto continue_b3;
         *(uint64_u *)local_68 = 0;
         *(uint32_u *)&local_68[8] = 0;
         *(uint64_u *)&local_68[16] = 0;
         *(uint32_u *)&local_68[24] = 0;
         sub_1451a7a70(v4, local_68);
         v5 = *(uint32_u *)&local_68[8];
-        if (v5 == 0) goto continue_1451a798c;
+        if (v5 == 0) goto continue_b3;
         v6 = *(ptr_u *)local_68;
         a3->f0x0_32 = v3;
-        if (v5 < 1) goto continue_1451a798c;
+        if (v5 < 1) goto continue_b3;
         v7 = (uint32_t)(v5 - 1);
         v8 = 0;
         for (;;) {
@@ -77,7 +77,7 @@ int32_t sub_1451a7920(uint32_t a1, uint32_t a2, struct s_1451a7920_2 *a3)
                 v7 = (uint32_t)v20;
             }
         }
-    continue_1451a798c:
+    continue_b3:
         if ((int32_t)v2 > 1) {
             v2 = v3;
         } else {

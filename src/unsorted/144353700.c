@@ -6,7 +6,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1465eafb0__vf2(void)
+struct class_1465eb040 *class_1465eafb0__vf2(void)
 {
     struct class_1465eb040 *v1;
     void *v2;
@@ -14,7 +14,7 @@ void class_1465eafb0__vf2(void)
 
     v1 = (struct class_1465eb040 *)sub_144f97130(40);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v1->vt = (void *)&g_1465eb040;
     *(uint128_u *)((void *)v1 + 8) = 0;
@@ -31,5 +31,5 @@ void class_1465eafb0__vf2(void)
     v1->f0x22_16 = 0x7f7f;
     v1->f0x24_8 = 0;
     v1->f0x25_8 = v3;
-    return;
+    return v1;
 }

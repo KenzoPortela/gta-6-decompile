@@ -13,7 +13,6 @@ extern uint8_t g_146daafd3[];
 extern uint8_t g_146daaffb[];
 extern uint8_t g_146dab023[];
 extern uint8_t g_146dab04b[];
-extern uint64_t g_146dab070;
 
 uint64_t sub_145a95100(void);
 uint64_t sub_145a951f0(void);

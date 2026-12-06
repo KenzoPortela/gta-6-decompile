@@ -150,7 +150,7 @@ struct s_142652d90_0;
 extern uint64_t g_1468fa830;
 extern uint64_t g_146934998;
 
-void class_146206ab0__vf7(uint64_t a1, void *a2);
+int32_t class_146206ab0__vf7(uint64_t a1, void *a2);
 struct class_14659e650 *sub_142652ad0(void *a1);
 void sub_142652af0(struct s_142652af0_0 *a1);
 void sub_142652b20(struct s_142652b20_0 *a1);
@@ -161,7 +161,7 @@ void sub_142652d90(struct s_142652d90_0 *a1);
 void sub_142652dc0(struct s_142652dc0_0 *a1);
 void sub_142652f30(struct s_142652f30_0 *a1, uint32_t a2);
 struct class_14659e650 *sub_142653100(void);
-void sub_142653110(void);
+struct s_142653270_0 *sub_142653110(void);
 void sub_142653140(uint64_t a1, struct s_142653270_0 *a2);
 void sub_142653150(uint64_t a1, struct s_142653160_0 *a2);
 void sub_142653160(struct s_142653160_0 *a1);

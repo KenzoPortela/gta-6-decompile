@@ -4,7 +4,7 @@
 #include "unsorted/140005a50.h"
 #include "unsorted/140118050.h"
 
-uint128_t sub_140cf8030(void *a1, struct s_140cf8030_1 *a2, struct s_140cf8030_2 *a3, struct s_140cf8030_3 *a4, uint32_t a5)
+void sub_140cf8030(void *a1, struct s_140cf8030_1 *a2, struct s_140cf8030_2 *a3, struct s_140cf8030_3 *a4, uint32_t a5)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
@@ -121,5 +121,5 @@ uint128_t sub_140cf8030(void *a1, struct s_140cf8030_1 *a2, struct s_140cf8030_2
     *(uint128_t *)(a1 + 16) = v_shuffle32x4(v100, v_shuffle32x4(v102, v103, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)(a1 + 32) = v_shuffle32x4(v103, v_shuffle32x4(v100, v102, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)(a1 + 48) = v104;
-    return v104;
+    return;
 }

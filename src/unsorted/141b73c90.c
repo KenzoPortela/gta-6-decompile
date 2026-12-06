@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/141b73c90.h"
 
-double sub_141b73c90(struct s_141b73c90_0 *a1)
+void sub_141b73c90(struct s_141b73c90_0 *a1)
 {
     a1->f0x4_32 = 0x3ca3d70a;
     a1->f0x8_8 = 0;
@@ -16,5 +16,5 @@ double sub_141b73c90(struct s_141b73c90_0 *a1)
     a1->f0x30_64 = 0x3db851ec3f800000;
     a1->f0x38_32 = 0x3e19999a;
     a1->f0x44_8 = 1;
-    return 3.8146987391129983e-7;
+    return;
 }

@@ -47,7 +47,7 @@ struct s_1422ad500_2;
 
 uint64_t sub_1422ad480(struct s_1422ad480_0 *a1, struct s_1422ad500_1 *a2);
 uint64_t sub_1422ad4a0(struct s_1422ad4a0_0 *a1, struct s_1422ad500_1 *a2);
-void sub_1422ad4c0(void *a1, int32_t a2);
+int32_t sub_1422ad4c0(void *a1, int32_t a2);
 void *sub_1422ad4e0(void *a1, int32_t a2);
 uint64_t sub_1422ad500(struct s_1422ad500_0 *a1, struct s_1422ad500_1 *a2, struct s_1422ad500_2 *a3);
 

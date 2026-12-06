@@ -42,8 +42,8 @@ int8_t class_1463b09f0__vf1(uint64_t a1, uint32_t a2);
 void *class_1463b09f0__vf2(uint64_t a1, void *a2);
 void *sub_142fd1090(uint64_t a1, void *a2);
 int8_t sub_142fd10a0(uint8_t a1, uint8_t a2);
-void sub_142fd10b0(struct s_142fd10b0_0 *a1, void *a2, uint32_t a3, uint64_t a4);
-struct s_142fd10f0_1 *sub_142fd10f0(struct s_142fd10f0_0 *a1, struct s_142fd10f0_1 *a2, void *a3);
+void sub_142fd10b0(struct s_142fd10b0_0 *a1, void *a2, uint32_t a3);
+void sub_142fd10f0(struct s_142fd10f0_0 *a1, struct s_142fd10f0_1 *a2, void *a3);
 void sub_142fd1860(struct s_142fd1860_0 *a1, struct s_141233b40_0 *a2);
 void sub_142fd18b0(uint32_t a1, struct s_141233b40_0 *a2);
 

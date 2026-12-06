@@ -25,28 +25,6 @@
 #include "unsorted/145613ae0.h"
 #include "unsorted/145614340.h"
 #include "unsorted/145614570.h"
-uint64_t std__basic_ios_char_struct_std_char_traits_char__setstate(FD_ANYARGS);
-uint64_t std__basic_istream_char_struct_std_char_traits_char__read(FD_ANYARGS);
-uint64_t class_146623640__ctor_4(FD_ANYARGS);
-uint64_t std__Fiopen_char_const_ptr_int_int(FD_ANYARGS);
-uint64_t std__basic_filebuf_char_struct_std_char_traits_char__dtor(FD_ANYARGS);
-uint64_t std__basic_ios_char_struct_std_char_traits_char__basic_ios_char_struct_std_char_traits_char(FD_ANYARGS);
-uint64_t std__basic_ios_char_struct_std_char_traits_char__dtor(FD_ANYARGS);
-uint64_t std__basic_iostream_char_struct_std_char_traits_char__dtor(FD_ANYARGS);
-uint64_t std__basic_istream_char_struct_std_char_traits_char__basic_istream_char_struct_std_char_traits_char(FD_ANYARGS);
-uint64_t std__basic_istream_char_struct_std_char_traits_char__dtor(FD_ANYARGS);
-uint64_t std__basic_istream_char_struct_std_char_traits_char__seekg_class_std_fpos_struct_Mbstatet(FD_ANYARGS);
-uint64_t std__basic_istream_char_struct_std_char_traits_char__tellg(FD_ANYARGS);
-uint64_t std__basic_ostream_char_struct_std_char_traits_char__basic_ostream_char_struct_std_char_traits_char(FD_ANYARGS);
-uint64_t std__basic_ostream_char_struct_std_char_traits_char__dtor(FD_ANYARGS);
-uint64_t std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(FD_ANYARGS);
-uint64_t std__basic_ostream_char_struct_std_char_traits_char__tellp(FD_ANYARGS);
-uint64_t std__basic_ostream_char_struct_std_char_traits_char__write(FD_ANYARGS);
-uint64_t std__basic_streambuf_char_struct_std_char_traits_char__Init(FD_ANYARGS);
-uint64_t std__basic_streambuf_char_struct_std_char_traits_char__basic_streambuf_char_struct_std_char_traits_char(FD_ANYARGS);
-uint64_t std__basic_streambuf_char_struct_std_char_traits_char__getloc(FD_ANYARGS);
-uint64_t std__basic_stringbuf_Tb77902bc__dtor(FD_ANYARGS);
-uint64_t std__codecvt_base__always_noconv(FD_ANYARGS);
 
 struct s_145638c30_0 *sub_145638c30(struct s_145638c30_0 *a1, struct s_145638c30_1 *a2)
 {
@@ -61,9 +39,9 @@ struct s_145638c30_0 *sub_145638c30(struct s_145638c30_0 *a1, struct s_145638c30
     v2 = (void *)a2->f0x8_64;
     if (v1 != v2) {
         v3 = (uint64_t)v2 - (uint64_t)v1;
-        v4 = (void *)sub_1456136d0(v3, 0);
+        v4 = (void *)sub_1456136d0();
         if (v4 == NULL) {
-            class_146623640__ctor_4((struct class_146623640 *)local_28);
+            ((struct class_146623640 *)((struct class_146623640 *)local_28))->ctor_4();
             _CxxThrowException(local_28, &g_1467e1988);
         }
         a1->f0x0_64 = (uint64_t)v4;
@@ -82,8 +60,7 @@ void sub_145638ce0(struct s_145638ce0_0 *a1)
 
     v1 = (struct s_145638ce0_32 *)a1->f0x8_64;
     if (v1 != NULL) {
-        v2 = v1->f0xc_32;
-        v1->f0xc_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1); return;
         }
@@ -103,8 +80,8 @@ struct s_145638d10_0 *sub_145638d10(struct s_145638d10_0 *a1, void *a2)
     shadow_0 = (uint64_t)a1;
     a1->f0x0_64 = 0;
     a1->f0x8_64 = 0;
-    _Mtx_init_in_situ(((char *)((void *)a1)) + 16, 2);
-    v1 = ((char *)((void *)a1)) + 96;
+    _Mtx_init_in_situ((void *)a1 + 16, 2);
+    v1 = (void *)a1 + 96;
     sub_1456137c0(v1);
     shadow_2 = (uint64_t)&a1->f0x68_64;
     a1->f0x68_64 = 0;
@@ -112,9 +89,9 @@ struct s_145638d10_0 *sub_145638d10(struct s_145638d10_0 *a1, void *a2)
     a1->f0x78_64 = 0;
     a1->f0x80_64 = 0;
     a1->f0x88_64 = 0;
-    v2 = (struct s_145638d10_32 *)sub_1456136d0(16, 0);
+    v2 = (struct s_145638d10_32 *)sub_1456136d0();
     if (v2 == NULL) {
-        class_146623640__ctor_4((struct class_146623640 *)local_38);
+        ((struct class_146623640 *)((struct class_146623640 *)local_38))->ctor_4();
         _CxxThrowException(local_38, &g_1467e1988);
     }
     v2->f0x8_64 = 0;
@@ -138,20 +115,20 @@ struct s_145638d10_0 *sub_145638d10(struct s_145638d10_0 *a1, void *a2)
     }
     v3 = *(uint64_u *)&g_146f17320;
     if (v3 == 0) {
-        v4 = ((uint64_t)(sub_145613950(a2, &shadow_0)));
+        v4 = sub_145613950(a2, &shadow_0);
     } else {
-        v4 = ((uint64_t)(sub_145613ae0(&shadow_0, v3)));
+        v4 = sub_145613ae0(&shadow_0, v3);
     }
-    sub_145613910(v1, ((void *)(v4)));
+    sub_145613910(v1, v4);
     return a1;
 }
 
-void xbox__services__system__LocalStorage__DefaultWrite(void *a1, void *a2, uint64_t a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7)
+uint64_t xbox__services__system__LocalStorage__DefaultWrite(void *a1, void *a2, uint64_t a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7)
 {
-    void *v1, *v10, *v11, *v17, *v18, *v25;
-    uint64_t v2, v4, v8;
-    uint32_t v3, v6, v14, v15, v21, v22;
-    int32_t v5, v23, v26;
+    void *v1, *v10, *v11, *v17, *v18, *v26;
+    uint64_t v2, v4, v8, v29;
+    uint32_t v3, v6, v14, v15, v21, v22, v24, v28;
+    int32_t v5, v23, v27;
     struct s_145638ea0_42 *v7;
     struct s_145614340_0 *v9;
     struct s_145614610_0 *v12;
@@ -159,7 +136,7 @@ void xbox__services__system__LocalStorage__DefaultWrite(void *a1, void *a2, uint
     struct s_145614340_0 *v16;
     struct s_145614610_0 *v19;
     struct s_145638ea0_36 *v20;
-    uint128_t v24;
+    uint128_t v25;
     uint8_t local_468[16];
     uint8_t local_458[36];
     uint8_t local_430[48];
@@ -181,7 +158,7 @@ void xbox__services__system__LocalStorage__DefaultWrite(void *a1, void *a2, uint
     v1 = (void *)a5;
     v2 = a7;
     *(uint32_u *)&local_458[32] = 0;
-    sub_145639be0(((struct s_145639be0_0 *)(local_298)), ((struct s_145639be0_1 *)(((char *)(a1)) + 192)), v1);
+    sub_145639be0(local_298, a1 + 192, v1);
     if (a4 == 0) {
         v3 = 8;
     } else if (a4 != 1) {
@@ -207,8 +184,8 @@ void xbox__services__system__LocalStorage__DefaultWrite(void *a1, void *a2, uint
     *(uint64_u *)&local_388[104] = 0;
     *(uint64_u *)&local_388[92] = *(uint64_u *)&g_146e08ae0;
     *(uint64_u *)&local_388[80] = 0;
-    if (sub_145639d00(((struct std__basic_filebuf_char_struct_std_char_traits_char *)(&local_3a0)), v4, v3 | 0x22, 64)   == 0) {
-        std__basic_ios_char_struct_std_char_traits_char__setstate(((char *)((void *)&local_3a8)) + *(int32_u *)(local_3a8 + 4), 2, 0);
+    if (sub_145639d00(&local_3a0, v4, v3 | 0x22, 64)   == 0) {
+        std__basic_ios_char_struct_std_char_traits_char__setstate((void *)&local_3a8 + *(int32_u *)(local_3a8 + 4), 2, 0);
     }
     if (*(uint64_u *)&local_388[104] != 0) {
         std__basic_ostream_char_struct_std_char_traits_char__write(&local_3a8, v2, a6);
@@ -221,29 +198,27 @@ void xbox__services__system__LocalStorage__DefaultWrite(void *a1, void *a2, uint
             *(uint64_u *)local_3e0 = 0;
             *(uint64_u *)&local_3e0[24] = 15;
             *(uint64_u *)&local_3e0[16] = 0;
-            v9 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_158)), 5, ((struct s_140a9ef80_0 *)(local_3e0)));
-            v10 = ((char *)((void *)v9)) + 56;
-            sub_141b332b0(v10, ((void *)("Write failed during LocalStorageService::WriteAsync, errno = ")));
+            v9 = (struct s_145614340_0 *)sub_145614340(local_158, 5, local_3e0);
+            v10 = (void *)v9 + 56;
+            sub_141b332b0(v10, "Write failed during LocalStorageService::WriteAsync, errno = ");
             v11 = (void *)_errno();
             std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(v10, *(uint32_u *)v11);
-            v12 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_3c0)))));
+            v12 = *(ptr_u *)sub_1455eafc0(local_3c0);
             if (v12 != NULL) {
                 sub_145614610(v12, v9);
             }
-            v13 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_3c0[8]));
+            v13 = *(ptr_u *)&local_3c0[8];
             if (v13 != NULL) {
-                v14 = v13->f0x8_32;
-                v13->f0x8_32 = v14 - 1;
+                v14 = atomic_add32((uint64_t)&v13->f0x8_32, 0xffffffff);
                 if (v14 == 1) {
                     VCALL(v13, 0)(v13);
-                    v15 = v13->f0xc_32;
-                    v13->f0xc_32 = v15 - 1;
+                    v15 = atomic_add32((uint64_t)&v13->f0xc_32, 0xffffffff);
                     if (v15 == 1) {
                         VCALL(v13, 1)(v13);
                     }
                 }
             }
-            sub_1455eaf20(((struct s_1455eaf20_0 *)(local_158)));
+            sub_1455eaf20(local_158);
             *(uint32_u *)local_430 = 0x80004005;
             *(uint64_u *)&local_430[8] = 0;
         }
@@ -251,23 +226,21 @@ void xbox__services__system__LocalStorage__DefaultWrite(void *a1, void *a2, uint
         *(uint64_u *)local_400 = 0;
         *(uint64_u *)&local_400[24] = 15;
         *(uint64_u *)&local_400[16] = 0;
-        v16 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_278)), 5, ((struct s_140a9ef80_0 *)(local_400)));
-        v17 = ((char *)((void *)v16)) + 56;
-        sub_141b332b0(v17, ((void *)("Failed to open file during LocalStorageService::WriteAsync, errno = ")));
+        v16 = (struct s_145614340_0 *)sub_145614340(local_278, 5, local_400);
+        v17 = (void *)v16 + 56;
+        sub_141b332b0(v17, "Failed to open file during LocalStorageService::WriteAsync, errno = ");
         v18 = (void *)_errno();
         std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(v17, *(uint32_u *)v18);
-        v19 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_468)))));
+        v19 = *(ptr_u *)sub_1455eafc0(local_468);
         if (v19 != NULL) {
             sub_145614610(v19, v16);
         }
-        v20 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_468[8]));
+        v20 = *(ptr_u *)&local_468[8];
         if (v20 != NULL) {
-            v21 = v20->f0x8_32;
-            v20->f0x8_32 = v21 - 1;
+            v21 = atomic_add32((uint64_t)&v20->f0x8_32, 0xffffffff);
             if (v21 == 1) {
                 VCALL(v20, 0)(v20);
-                v22 = v20->f0xc_32;
-                v20->f0xc_32 = v22 - 1;
+                v22 = atomic_add32((uint64_t)&v20->f0xc_32, 0xffffffff);
                 if (v22 == 1) {
                     VCALL(v20, 1)(v20);
                 }
@@ -275,12 +248,13 @@ void xbox__services__system__LocalStorage__DefaultWrite(void *a1, void *a2, uint
         }
         *(ptr_u *)(local_388 + *(int32_u *)(*(uint64_u *)&local_278[40] + 4) + 312) = (void *)&vtable_std__basic_stringstream_Tb77902bc;
         v23 = *(uint32_u *)(*(uint64_u *)&local_278[40] + 4);
-        *(uint32_u *)(local_388 + v23 + 308) = v23 - 152;
-        std__basic_stringbuf_Tb77902bc__dtor((struct std__basic_stringbuf_Tb77902bc *)local_238);
+        v24 = v23 - 152;
+        *(uint32_u *)(local_388 + v23 + 308) = v24;
+        ((struct std__basic_stringbuf_Tb77902bc *)((struct std__basic_stringbuf_Tb77902bc *)local_238))->dtor((uint64_t)(v24));
         std__basic_iostream_char_struct_std_char_traits_char__dtor(local_230);
         std__basic_ios_char_struct_std_char_traits_char__dtor(local_1b8);
         if (*(uint64_u *)&local_278[32] >= 16) {
-            sub_145613720();
+            sub_145613720(*(uint64_u *)&local_278[8], 0);
         }
         *(uint32_u *)local_430 = 0x80004005;
         *(uint64_u *)&local_430[8] = 0;
@@ -288,30 +262,31 @@ void xbox__services__system__LocalStorage__DefaultWrite(void *a1, void *a2, uint
     *(uint64_u *)local_458 = 0;
     *(uint64_u *)&local_458[16] = 0;
     *(uint64_u *)&local_458[24] = 15;
-    v24 = *(uint128_u *)&local_458[16];
-    v25 = *(ptr_u *)a2;
+    v25 = *(uint128_u *)&local_458[16];
+    v26 = *(ptr_u *)a2;
     *(uint128_u *)&local_430[16] = *(uint128_u *)local_458;
-    *(uint128_u *)&local_430[32] = v24;
-    VTCALL(v25, 2)(a2, local_430);
+    *(uint128_u *)&local_430[32] = v25;
+    VTCALL(v26, 2)(a2, local_430);
     *(ptr_u *)(local_388 + *(int32_u *)(local_3a8 + 4) - 32) = (void *)&vtable_std__basic_ofstream_char_struct_std_char_traits_char;
-    v26 = *(uint32_u *)(local_3a8 + 4);
-    *(uint32_u *)(local_388 + v26 - 36) = v26 - 168;
-    std__basic_filebuf_char_struct_std_char_traits_char__dtor((struct std__basic_filebuf_char_struct_std_char_traits_char *)&local_3a0);
+    v27 = *(uint32_u *)(local_3a8 + 4);
+    v28 = v27 - 168;
+    *(uint32_u *)(local_388 + v27 - 36) = v28;
+    ((struct std__basic_filebuf_char_struct_std_char_traits_char *)((struct std__basic_filebuf_char_struct_std_char_traits_char *)&local_3a0))->dtor((uint64_t)(v28));
     std__basic_ostream_char_struct_std_char_traits_char__dtor(local_398);
-    std__basic_ios_char_struct_std_char_traits_char__dtor(local_300);
+    v29 = std__basic_ios_char_struct_std_char_traits_char__dtor(local_300);
     if (*(uint64_u *)&local_298[24] >= 16) {
-        sub_145613720();
+        v29 = sub_145613720(*(uint64_u *)local_298, 0);
     }
-    return;
+    return v29;
 }
 
-void xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint64_t a3, void *a4)
+uint64_t xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint64_t a3, void *a4)
 {
-    uint64_t v1, v5, v9, v10;
-    int32_t v2, v33, v35;
-    uint32_t v3, v16, v17, v24, v25, v31, v32;
+    uint64_t v1, v5, v9, v10, v38;
+    int32_t v2, v33, v36;
+    uint32_t v3, v16, v17, v24, v25, v31, v32, v34, v37;
     struct s_145639310_39 *v4;
-    void *v6, *v7, *v8, *v12, *v13, *v18, *v20, *v21, *v27, *v28, *v34;
+    void *v6, *v7, *v8, *v12, *v13, *v18, *v20, *v21, *v27, *v28, *v35;
     struct s_145614340_0 *v11;
     struct s_145614610_0 *v14;
     struct s_145639310_44 *v15;
@@ -347,16 +322,16 @@ void xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint6
     uint8_t local_168[288];
 
     *(uint32_u *)&local_628[16] = 0;
-    sub_145639be0(((struct s_145639be0_0 *)(local_3d0)), ((struct s_145639be0_1 *)(((char *)(a1)) + 192)), a4);
+    sub_145639be0(local_3d0, a1 + 192, a4);
     v1 = *(uint64_u *)&local_3d0[24] > 15 ? *(uint64_u *)local_3d0 : (uint64_t)local_3d0;
     local_518 = (uint64_t)&g_145f42b68;
     std__basic_ios_char_struct_std_char_traits_char__basic_ios_char_struct_std_char_traits_char(local_468);
     *(uint32_u *)&local_628[16] = 1;
     std__basic_istream_char_struct_std_char_traits_char__basic_istream_char_struct_std_char_traits_char(&local_518, &local_508, 0, 0);
-    *(ptr_u *)(((char *)((void *)&local_568)) + *(int32_u *)(local_518 + 4) + 80) = (void *)&vtable_std__basic_ifstream_char_struct_std_char_traits_char;
+    *(ptr_u *)((void *)&local_568 + *(int32_u *)(local_518 + 4) + 80) = (void *)&vtable_std__basic_ifstream_char_struct_std_char_traits_char;
     v2 = *(uint32_u *)(local_518 + 4);
     v3 = v2 - 176;
-    *(uint32_u *)(((char *)((void *)&local_568)) + v2 + 76) = v3;
+    *(uint32_u *)((void *)&local_568 + v2 + 76) = v3;
     *(ptr_u *)local_628 = &local_508;
     std__basic_streambuf_char_struct_std_char_traits_char__basic_streambuf_char_struct_std_char_traits_char(&local_508, v3);
     local_508 = (uint64_t)&vtable_std__basic_filebuf_char_struct_std_char_traits_char;
@@ -366,8 +341,8 @@ void xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint6
     *(uint64_u *)&local_500[120] = 0;
     *(uint64_u *)&local_500[108] = *(uint64_u *)&g_146e08ae0;
     *(uint64_u *)&local_500[96] = 0;
-    if (sub_145639d00(((struct std__basic_filebuf_char_struct_std_char_traits_char *)(&local_508)), v1, 37, 64)   == 0) {
-        std__basic_ios_char_struct_std_char_traits_char__setstate(((char *)((void *)&local_518)) + *(int32_u *)(local_518 + 4), 2, 0);
+    if (sub_145639d00(&local_508, v1, 37, 64)   == 0) {
+        std__basic_ios_char_struct_std_char_traits_char__setstate((void *)&local_518 + *(int32_u *)(local_518 + 4), 2, 0);
     }
     if (*(uint64_u *)&local_500[120] != 0) {
         v4 = (struct s_145639310_39 *)std__basic_istream_char_struct_std_char_traits_char__tellg(&local_518, local_648);
@@ -389,20 +364,20 @@ void xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint6
                     sub_1455edb20();
                     __trap("bp");
                 }
-                v7 = (void *)sub_1456136d0(v5, 0);
+                v7 = (void *)sub_1456136d0();
                 if (v7 == NULL) {
-                    class_146623640__ctor_4((struct class_146623640 *)local_408);
+                    ((struct class_146623640 *)((struct class_146623640 *)local_408))->ctor_4();
                     _CxxThrowException(local_408, &g_1467e1988);
                 }
                 *(ptr_u *)&local_5f0[56] = v7;
-                v6 = ((char *)(v7)) + v5;
+                v6 = v7 + v5;
                 *(ptr_u *)&local_5f0[72] = v6;
                 memset(v7, 0, v5);
                 *(ptr_u *)&local_5f0[64] = v6;
                 v8 = v7;
             }
-            std__basic_istream_char_struct_std_char_traits_char__read(&local_518, v8, ((char *)(v6)) - (uint64_t)v7);
-            if (*(uint32_u *)(((char *)((void *)&local_568)) + *(int32_u *)(local_518 + 4) + 96) == 0) {
+            std__basic_istream_char_struct_std_char_traits_char__read(&local_518, v8, v6 - (uint64_t)v7);
+            if (*(uint32_u *)((void *)&local_568 + *(int32_u *)(local_518 + 4) + 96) == 0) {
                 v9 = *(uint64_u *)(*(uint64_u *)a2 + 16);
                 *(uint64_u *)local_648 = 0;
                 *(uint64_u *)&local_648[16] = 0;
@@ -416,7 +391,7 @@ void xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint6
                 *(ptr_u *)&local_610[16] = v6;
                 *(ptr_u *)&local_628[16] = local_610;
                 local_5f8 = 0;
-                sub_145638c30(((struct s_140594db0_1 *)(local_5f0)), ((struct s_140095400_0 *)(local_610)));
+                sub_145638c30(local_5f0, local_610);
                 *(uint128_u *)&local_5f0[24] = *(uint128_u *)local_648;
                 *(uint128_u *)&local_5f0[40] = *(uint128_u *)&local_648[16];
                 *(uint64_u *)&local_648[16] = 0;
@@ -431,7 +406,7 @@ void xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint6
                     v10 = *(uint64_u *)&local_648[24];
                 }
                 if (v10 >= 16) {
-                    sub_145613720();
+                    sub_145613720(*(uint64_u *)local_648, 0);
                 }
                 *(uint64_u *)&local_648[16] = 0;
                 *(uint64_u *)&local_648[24] = 15;
@@ -439,29 +414,27 @@ void xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint6
                 ((fn_t)v9)(a2, &local_5f8);
                 v7 = NULL;
             } else {
-                v11 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_168)), 5, ((struct s_140a9ef80_0 *)(sub_1455ea590(((struct s_1455ea590_0 *)(local_3f0)), ((void *)(&g_145fc6a10))))));
-                v12 = ((char *)((void *)v11)) + 56;
-                sub_141b332b0(v12, ((void *)("Failed to read file during LocalStorageService::ReadAsync, errno = ")));
+                v11 = (struct s_145614340_0 *)sub_145614340(local_168, 5, sub_1455ea590(local_3f0, &g_145fc6a10));
+                v12 = (void *)v11 + 56;
+                sub_141b332b0(v12, "Failed to read file during LocalStorageService::ReadAsync, errno = ");
                 v13 = (void *)_errno();
                 std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(v12, *(uint32_u *)v13);
-                v14 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_550)))));
+                v14 = *(ptr_u *)sub_1455eafc0(local_550);
                 if (v14 != NULL) {
                     sub_145614610(v14, v11);
                 }
-                v15 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_550[8]));
+                v15 = *(ptr_u *)&local_550[8];
                 if (v15 != NULL) {
-                    v16 = v15->f0x8_32;
-                    v15->f0x8_32 = v16 - 1;
+                    v16 = atomic_add32((uint64_t)&v15->f0x8_32, 0xffffffff);
                     if (v16 == 1) {
                         VCALL(v15, 0)(v15);
-                        v17 = v15->f0xc_32;
-                        v15->f0xc_32 = v17 - 1;
+                        v17 = atomic_add32((uint64_t)&v15->f0xc_32, 0xffffffff);
                         if (v17 == 1) {
                             VCALL(v15, 1)(v15);
                         }
                     }
                 }
-                sub_1455eaf20(((struct s_1455eaf20_0 *)(local_168)));
+                sub_1455eaf20(local_168);
                 v18 = *(ptr_u *)a2;
                 *(uint64_u *)local_648 = 0;
                 *(uint64_u *)&local_648[16] = 0;
@@ -480,66 +453,63 @@ void xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint6
         *(uint64_u *)local_580 = 0;
         local_568 = 15;
         *(uint64_u *)&local_580[16] = 0;
-        v19 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_288)), 5, ((struct s_140a9ef80_0 *)(local_580)));
-        v20 = ((char *)((void *)v19)) + 56;
-        sub_141b332b0(v20, ((void *)("Failed to read file length during LocalStorageService::ReadAsync, errno = ")));
+        v19 = (struct s_145614340_0 *)sub_145614340(local_288, 5, local_580);
+        v20 = (void *)v19 + 56;
+        sub_141b332b0(v20, "Failed to read file length during LocalStorageService::ReadAsync, errno = ");
         v21 = (void *)_errno();
         std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(v20, *(uint32_u *)v21);
-        v22 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_560)))));
+        v22 = *(ptr_u *)sub_1455eafc0(local_560);
         if (v22 != NULL) {
             sub_145614610(v22, v19);
         }
-        v23 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_560[8]));
+        v23 = *(ptr_u *)&local_560[8];
         if (v23 != NULL) {
-            v24 = v23->f0x8_32;
-            v23->f0x8_32 = v24 - 1;
+            v24 = atomic_add32((uint64_t)&v23->f0x8_32, 0xffffffff);
             if (v24 == 1) {
                 VCALL(v23, 0)(v23);
-                v25 = v23->f0xc_32;
-                v23->f0xc_32 = v25 - 1;
+                v25 = atomic_add32((uint64_t)&v23->f0xc_32, 0xffffffff);
                 if (v25 == 1) {
                     VCALL(v23, 1)(v23);
                 }
             }
         }
-        sub_1455eaf20(((struct s_1455eaf20_0 *)(local_288)));
+        sub_1455eaf20(local_288);
     } else {
         *(uint64_u *)local_5a0 = 0;
         *(uint64_u *)&local_5a0[24] = 15;
         *(uint64_u *)&local_5a0[16] = 0;
-        v26 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_3a8)), 5, ((struct s_140a9ef80_0 *)(local_5a0)));
-        v27 = ((char *)((void *)v26)) + 56;
-        sub_141b332b0(v27, ((void *)("Failed to open file during LocalStorageService::ReadAsync, errno = ")));
+        v26 = (struct s_145614340_0 *)sub_145614340(local_3a8, 5, local_5a0);
+        v27 = (void *)v26 + 56;
+        sub_141b332b0(v27, "Failed to open file during LocalStorageService::ReadAsync, errno = ");
         v28 = (void *)_errno();
         std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(v27, *(uint32_u *)v28);
-        v29 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_628)))));
+        v29 = *(ptr_u *)sub_1455eafc0(local_628);
         if (v29 != NULL) {
             sub_145614610(v29, v26);
         }
-        v30 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_628[8]));
+        v30 = *(ptr_u *)&local_628[8];
         if (v30 != NULL) {
-            v31 = v30->f0x8_32;
-            v30->f0x8_32 = v31 - 1;
+            v31 = atomic_add32((uint64_t)&v30->f0x8_32, 0xffffffff);
             if (v31 == 1) {
                 VCALL(v30, 0)(v30);
-                v32 = v30->f0xc_32;
-                v30->f0xc_32 = v32 - 1;
+                v32 = atomic_add32((uint64_t)&v30->f0xc_32, 0xffffffff);
                 if (v32 == 1) {
                     VCALL(v30, 1)(v30);
                 }
             }
         }
-        *(ptr_u *)(((char *)((void *)&local_568)) + *(int32_u *)(*(uint64_u *)&local_3a8[40] + 4) + 488) = (void *)&vtable_std__basic_stringstream_Tb77902bc;
+        *(ptr_u *)((void *)&local_568 + *(int32_u *)(*(uint64_u *)&local_3a8[40] + 4) + 488) = (void *)&vtable_std__basic_stringstream_Tb77902bc;
         v33 = *(uint32_u *)(*(uint64_u *)&local_3a8[40] + 4);
-        *(uint32_u *)(((char *)((void *)&local_568)) + v33 + 484) = v33 - 152;
-        std__basic_stringbuf_Tb77902bc__dtor((struct std__basic_stringbuf_Tb77902bc *)local_368);
+        v34 = v33 - 152;
+        *(uint32_u *)((void *)&local_568 + v33 + 484) = v34;
+        ((struct std__basic_stringbuf_Tb77902bc *)((struct std__basic_stringbuf_Tb77902bc *)local_368))->dtor((uint64_t)(v34));
         std__basic_iostream_char_struct_std_char_traits_char__dtor(local_360);
         std__basic_ios_char_struct_std_char_traits_char__dtor(local_2e8);
         if (*(uint64_u *)&local_3a8[32] >= 16) {
-            sub_145613720();
+            sub_145613720(*(uint64_u *)&local_3a8[8], 0);
         }
     }
-    v34 = *(ptr_u *)a2;
+    v35 = *(ptr_u *)a2;
     *(uint64_u *)local_648 = 0;
     *(uint64_u *)&local_648[16] = 0;
     *(uint64_u *)&local_648[24] = 15;
@@ -548,28 +518,29 @@ void xbox__services__system__LocalStorage__DefaultRead(void *a1, void *a2, uint6
     *(uint64_u *)&local_5f0[16] = 0;
     *(uint128_u *)&local_5f0[24] = *(uint128_u *)local_648;
     *(uint128_u *)&local_5f0[40] = *(uint128_u *)&local_648[16];
-    VTCALL(v34, 2)(a2, &local_5f8);
+    VTCALL(v35, 2)(a2, &local_5f8);
 L_b40:
-    *(ptr_u *)(((char *)((void *)&local_568)) + *(int32_u *)(local_518 + 4) + 80) = (void *)&vtable_std__basic_ifstream_char_struct_std_char_traits_char;
-    v35 = *(uint32_u *)(local_518 + 4);
-    *(uint32_u *)(((char *)((void *)&local_568)) + v35 + 76) = v35 - 176;
-    std__basic_filebuf_char_struct_std_char_traits_char__dtor((struct std__basic_filebuf_char_struct_std_char_traits_char *)&local_508);
+    *(ptr_u *)((void *)&local_568 + *(int32_u *)(local_518 + 4) + 80) = (void *)&vtable_std__basic_ifstream_char_struct_std_char_traits_char;
+    v36 = *(uint32_u *)(local_518 + 4);
+    v37 = v36 - 176;
+    *(uint32_u *)((void *)&local_568 + v36 + 76) = v37;
+    ((struct std__basic_filebuf_char_struct_std_char_traits_char *)((struct std__basic_filebuf_char_struct_std_char_traits_char *)&local_508))->dtor((uint64_t)(v37));
     std__basic_istream_char_struct_std_char_traits_char__dtor(local_500);
-    std__basic_ios_char_struct_std_char_traits_char__dtor(local_468);
+    v38 = std__basic_ios_char_struct_std_char_traits_char__dtor(local_468);
     if (*(uint64_u *)&local_3d0[24] >= 16) {
-        sub_145613720();
+        v38 = sub_145613720(*(uint64_u *)local_3d0, 0);
     }
-    return;
+    return v38;
 }
 
-void xbox__services__system__LocalStorage__DefaultClear(void *a1, void *a2, uint64_t a3, void *a4)
+uint64_t xbox__services__system__LocalStorage__DefaultClear(void *a1, void *a2, uint64_t a3, void *a4)
 {
-    uint64_t v1;
+    uint64_t v1, v11;
     struct s_145614340_0 *v2;
     void *v3, *v4;
     struct s_145614610_0 *v5;
     struct s_145639a20_33 *v6;
-    uint32_t v7, v8;
+    uint32_t v7, v8, v10;
     int32_t v9;
     uint8_t local_1b8[32];
     uint8_t local_198[16];
@@ -580,30 +551,28 @@ void xbox__services__system__LocalStorage__DefaultClear(void *a1, void *a2, uint
     uint8_t local_100[120];
     uint8_t local_88[96];
 
-    sub_145639be0(((struct s_145639be0_0 *)(local_168)), ((struct s_145639be0_1 *)(((char *)(a1)) + 192)), a4);
-    if ((uint32_t)remove(((void *)(*(uint64_u *)&local_168[24] > 15 ? *(uint64_u *)local_168 : (uint64_t)local_168))) == 0) {
+    sub_145639be0(local_168, a1 + 192, a4);
+    if ((uint32_t)remove(*(uint64_u *)&local_168[24] > 15 ? *(uint64_u *)local_168 : (uint64_t)local_168) == 0) {
         v1 = 0;
     } else {
         *(uint64_u *)local_188 = 0;
         *(uint64_u *)&local_188[24] = 15;
         *(uint64_u *)&local_188[16] = 0;
-        v2 = (struct s_145614340_0 *)sub_145614340(((struct s_1455eaf20_0 *)(local_148)), 5, ((struct s_140a9ef80_0 *)(local_188)));
-        v3 = ((char *)((void *)v2)) + 56;
-        sub_141b332b0(v3, ((void *)("Failed to delete file in LocalStorageService::DeleteAsync, errno = ")));
+        v2 = (struct s_145614340_0 *)sub_145614340(local_148, 5, local_188);
+        v3 = (void *)v2 + 56;
+        sub_141b332b0(v3, "Failed to delete file in LocalStorageService::DeleteAsync, errno = ");
         v4 = (void *)_errno();
         std__basic_ostream_char_struct_std_char_traits_char__operator_shl_int(v3, *(uint32_u *)v4);
-        v5 = ((struct s_140095400_0 *)(*(ptr_u *)sub_1455eafc0(((struct s_1455ea1b0_32 *)(local_198)))));
+        v5 = *(ptr_u *)sub_1455eafc0(local_198);
         if (v5 != NULL) {
             sub_145614610(v5, v2);
         }
-        v6 = ((struct s_140003fc0_36 *)(*(ptr_u *)&local_198[8]));
+        v6 = *(ptr_u *)&local_198[8];
         if (v6 != NULL) {
-            v7 = v6->f0x8_32;
-            v6->f0x8_32 = v7 - 1;
+            v7 = atomic_add32((uint64_t)&v6->f0x8_32, 0xffffffff);
             if (v7 == 1) {
                 VCALL(v6, 0)(v6);
-                v8 = v6->f0xc_32;
-                v6->f0xc_32 = v8 - 1;
+                v8 = atomic_add32((uint64_t)&v6->f0xc_32, 0xffffffff);
                 if (v8 == 1) {
                     VCALL(v6, 1)(v6);
                 }
@@ -611,20 +580,21 @@ void xbox__services__system__LocalStorage__DefaultClear(void *a1, void *a2, uint
         }
         *(ptr_u *)(local_1b8 + *(int32_u *)(*(uint64_u *)&local_148[40] + 4) + 152) = (void *)&vtable_std__basic_stringstream_Tb77902bc;
         v9 = *(uint32_u *)(*(uint64_u *)&local_148[40] + 4);
-        *(uint32_u *)(local_1b8 + v9 + 148) = v9 - 152;
-        std__basic_stringbuf_Tb77902bc__dtor((struct std__basic_stringbuf_Tb77902bc *)local_108);
+        v10 = v9 - 152;
+        *(uint32_u *)(local_1b8 + v9 + 148) = v10;
+        ((struct std__basic_stringbuf_Tb77902bc *)((struct std__basic_stringbuf_Tb77902bc *)local_108))->dtor((uint64_t)(v10));
         std__basic_iostream_char_struct_std_char_traits_char__dtor(local_100);
         std__basic_ios_char_struct_std_char_traits_char__dtor(local_88);
         if (*(uint64_u *)&local_148[32] >= 16) {
-            sub_145613720();
+            sub_145613720(*(uint64_u *)&local_148[8], 0);
         }
         v1 = 0x80004005;
     }
-    VCALL(a2, 2)(a2, v1);
+    v11 = VCALL(a2, 2)(a2, v1);
     if (*(uint64_u *)&local_168[24] >= 16) {
-        sub_145613720();
+        v11 = sub_145613720(*(uint64_u *)local_168, 0);
     }
-    return;
+    return v11;
 }
 
 struct s_145639be0_0 *sub_145639be0(struct s_145639be0_0 *a1, struct s_145639be0_1 *a2, void *a3)
@@ -637,9 +607,9 @@ struct s_145639be0_0 *sub_145639be0(struct s_145639be0_0 *a1, struct s_145639be0
     v2 = 0xffffffffffffffff;
     do {
         v2 = v2 + 1;
-    } while (*(uint8_t *)(((char *)(a3)) + v2) != 0);
+    } while (*(uint8_t *)(a3 + v2) != 0);
     if (0x7fffffffffffffff - v1 < v2) {
-        sub_14220b8a0();
+        sub_14220b8a0(255);
         __trap("bp");
     }
     if (a2->f0x18_64 >= 16) {
@@ -659,9 +629,9 @@ struct s_145639be0_0 *sub_145639be0(struct s_145639be0_0 *a1, struct s_145639be0
         } else {
             v4 = 0x7fffffffffffffff;
         }
-        v5 = (struct s_145639be0_0 *)sub_1456136d0(v4 + 1, 0);
+        v5 = (struct s_145639be0_0 *)sub_1456136d0(__noarg, 0);
         if (v5 == NULL) {
-            class_146623640__ctor_4((struct class_146623640 *)local_48);
+            ((struct class_146623640 *)((struct class_146623640 *)local_48))->ctor_4();
             _CxxThrowException(local_48, &g_1467e1988);
         }
         a1->f0x0_64 = (uint64_t)v5;
@@ -669,8 +639,8 @@ struct s_145639be0_0 *sub_145639be0(struct s_145639be0_0 *a1, struct s_145639be0
     a1->f0x10_64 = v3;
     a1->f0x18_64 = v4;
     memcpy(v5, a2, v1);
-    memcpy(((char *)((void *)v5)) + v1, a3, v2);
-    *(uint8_t *)(((char *)((void *)v5)) + v3) = 0;
+    memcpy((void *)v5 + v1, a3, v2);
+    *(uint8_t *)((void *)v5 + v3) = 0;
     return a1;
 }
 
@@ -708,7 +678,7 @@ struct std__basic_filebuf_char_struct_std_char_traits_char *sub_145639d00(struct
     a1->f0x80_64 = v1;
     a1->f0x74_64 = *(uint64_u *)&g_146e08ae0;
     a1->f0x68_64 = 0;
-    v5 = sub_1455e7ae0(((struct s_1455e7ae0_0 *)(std__basic_streambuf_char_struct_std_char_traits_char__getloc(a1, local_20))));
+    v5 = sub_1455e7ae0(std__basic_streambuf_char_struct_std_char_traits_char__getloc(a1, local_20));
     if ((uint8_t)std__codecvt_base__always_noconv(v5)   == 0) {
         a1->f0x68_64 = v5;
         std__basic_streambuf_char_struct_std_char_traits_char__Init(a1);
@@ -725,33 +695,33 @@ struct std__basic_filebuf_char_struct_std_char_traits_char *sub_145639d00(struct
     return a1;
 }
 
-void sub_145639e50(void *a1, uint8_t a2)
+void *sub_145639e50(void *a1, uint8_t a2)
 {
     void *v1;
 
-    v1 = ((char *)(a1)) - 168;
+    v1 = a1 - 168;
     sub_145639e90(v1);
     if ((a2 & 1) != 0) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 8);
     }
-    return;
+    return v1;
 }
 
-void sub_145639e90(void *a1)
+uint64_t sub_145639e90(void *a1)
 {
     void *v1;
     int32_t v2;
 
-    v1 = ((char *)(a1)) + 168;
-    *(ptr_u *)(((char *)(v1)) + *(int32_u *)(*(uint64_u *)a1 + 4) - 168) = (void *)&vtable_std__basic_ofstream_char_struct_std_char_traits_char;
+    v1 = a1 + 168;
+    *(ptr_u *)(v1 + *(int32_u *)(*(uint64_u *)a1 + 4) - 168) = (void *)&vtable_std__basic_ofstream_char_struct_std_char_traits_char;
     v2 = *(uint32_u *)(*(uint64_u *)a1 + 4);
-    *(uint32_u *)(((char *)(v1)) + v2 - 172) = v2 - 168;
-    std__basic_filebuf_char_struct_std_char_traits_char__dtor((struct std__basic_filebuf_char_struct_std_char_traits_char *)((uint64_t)a1 + 8));
-    std__basic_ostream_char_struct_std_char_traits_char__dtor(((char *)(a1)) + 16);
-    std__basic_ios_char_struct_std_char_traits_char__dtor(v1); return;
+    *(uint32_u *)(v1 + v2 - 172) = v2 - 168;
+    ((struct std__basic_filebuf_char_struct_std_char_traits_char *)((struct std__basic_filebuf_char_struct_std_char_traits_char *)((uint64_t)a1 + 8)))->dtor();
+    std__basic_ostream_char_struct_std_char_traits_char__dtor(a1 + 16);
+    return std__basic_ios_char_struct_std_char_traits_char__dtor(v1);
 }
 
-void std__basic_ofstream_char_struct_std_char_traits_char__vf0_off168(void *a1, uint8_t a2)
+uint64_t std__basic_ofstream_char_struct_std_char_traits_char__vf0_off168(void *a1, uint8_t a2)
 {
-    sub_145639e50(((char *)(a1)) - *(int32_u *)(((char *)(a1)) - 4), a2); return;
+    return sub_145639e50(a1 - *(int32_u *)(a1 - 4), a2);
 }

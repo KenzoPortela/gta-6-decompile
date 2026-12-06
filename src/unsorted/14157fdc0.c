@@ -7,13 +7,15 @@
 
 void sub_14157fdc0(struct s_14157fdc0_0 *a1, struct s_14157fdc0_1 *a2)
 {
-    void *v1;
+    uint64_t v1;
+    void *v2;
 
     if (a1->f0x4_8 != 1) {
         return;
     }
-    v1 = (void *)a1 + 8;
-    sub_1415800c0(v1, a2->f0x8_64);
+    v1 = a2->f0x8_64;
+    v2 = (void *)a1 + 8;
+    sub_1415800c0(v2, v1);
     sub_1415800c0((void *)a1 + 16, a2->f0x10_64);
     sub_1415800c0((void *)a1 + 24, a2->f0x18_64);
     sub_141580180((void *)a1 + 32, a2->f0x20_64);

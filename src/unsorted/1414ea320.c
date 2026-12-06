@@ -102,7 +102,7 @@ void sub_1414ea370(struct class_1463fc300 *a1)
     return;
 }
 
-uint128_t sub_1414ea5e0(struct s_1414ea5e0_0 *a1, void *a2)
+void sub_1414ea5e0(struct s_1414ea5e0_0 *a1, void *a2)
 {
     v256_t v1, v2;
 
@@ -112,7 +112,7 @@ uint128_t sub_1414ea5e0(struct s_1414ea5e0_0 *a1, void *a2)
     *(v256_u *)((void *)a1 + 184) = v2;
     *(v256_u *)((void *)a1 + 152) = v1;
     a1->f0x194_8 = a1->f0x194_8 | 4;
-    return trunc128_256(v1);
+    return;
 }
 
 int8_t sub_1414ea620(struct s_1414ea620_0 *a1, void *a2)

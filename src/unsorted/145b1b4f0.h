@@ -55,7 +55,7 @@ extern uint32_t g_14801daf4;
 extern uint8_t g_14801db01;
 
 int8_t sub_145b1b4f0(void);
-void sub_145b1b510(uint32_t a1);
+int32_t sub_145b1b510(uint32_t a1);
 int32_t sub_145b1b7d0(void);
 uint64_t sub_145b1ba80(void);
 

@@ -75,7 +75,7 @@ int32_t class_14630e940::vf14(struct s_14052fe70_1 *a2)
                 v11 = this->f0xc_32 + v10;
                 sub_14052fbe0(v4->f0x0_32, ((void *)(v4->f0x8_64)), ((struct class_14658ff50 *)(&local_78)), 3);
                 sub_14052fcd0(((struct s_14052fd40_0 *)(local_88)), ((struct s_14052fd10_1 *)(&local_78)));
-                class_1461ac380__dtor((struct class_1461ac380 *)&local_78);
+                ((struct class_1461ac380 *)((struct class_1461ac380 *)&local_78))->dtor();
                 if ((uint8_t)sub_14530d6f0(((struct s_14052fd40_0 *)(local_88))) != 0) {
                     if ((uint8_t)sub_1417ca210(v4->f0x0_32, ((void *)(v4->f0x8_64)), 3, v11) == 0) goto L_b27;
                 }
@@ -83,7 +83,7 @@ int32_t class_14630e940::vf14(struct s_14052fe70_1 *a2)
                 sub_141b467b0(v4, a2, v10, ((uint64_t)("heading")), 3, 3, v12);
                 sub_14052fbe0(v4->f0x0_32, ((void *)(v4->f0x8_64)), ((struct class_14658ff50 *)(&local_78)), 3);
                 sub_14052fcd0(((struct s_14052fd40_0 *)(local_88)), ((struct s_14052fd10_1 *)(&local_78)));
-                class_1461ac380__dtor((struct class_1461ac380 *)&local_78);
+                ((struct class_1461ac380 *)((struct class_1461ac380 *)&local_78))->dtor();
                 if (((uint8_t)sub_14530d6f0(((struct s_14052fd40_0 *)(local_88))) & v12) != 1) {
                     sub_1417ca210(v4->f0x0_32, ((void *)(v4->f0x8_64)), 3, v11);
                 } else {
@@ -99,13 +99,13 @@ int32_t class_14630e940::vf14(struct s_14052fe70_1 *a2)
             } else {
                 sub_14052fbe0(v4->f0x0_32, ((void *)(v4->f0x8_64)), ((struct class_14658ff50 *)(&local_78)), 5);
                 sub_14052fcd0(((struct s_14052fd40_0 *)(local_88)), ((struct s_14052fd10_1 *)(&local_78)));
-                class_1461ac380__dtor((struct class_1461ac380 *)&local_78);
+                ((struct class_1461ac380 *)((struct class_1461ac380 *)&local_78))->dtor();
                 if ((uint8_t)sub_1409e4610(((struct s_14052fd40_0 *)(local_88)), ((uint64_t)("setHeadingRotation"))) != 0) {
                     sub_1409e4390(((struct s_14052fd40_0 *)(local_88)), v5);
                     sub_1409e4590(((struct s_14052fd40_0 *)(local_88)), 0);
                 }
             }
-            class_1461ac380__dtor((struct class_1461ac380 *)local_88);
+            ((struct class_1461ac380 *)((struct class_1461ac380 *)local_88))->dtor();
             v15 = this->f0x8_32;
         } else {
             v15 = v9;

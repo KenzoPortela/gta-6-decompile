@@ -5,7 +5,6 @@
 #include "unsorted/140004380.h"
 #include "unsorted/1401167b0.h"
 #include "unsorted/140141730.h"
-#include "unsorted/140148d10.h"
 #include "unsorted/141c864b0.h"
 #include "unsorted/141e20720.h"
 #include "unsorted/1421c2e00.h"
@@ -202,7 +201,7 @@ void sub_1421c2730(struct s_1421c2730_0 *a1, struct class_146186550 *a2, uint32_
             if (v61 != 0) {
                 ((fn_t)v61)(((uint64_t)v60 + 15) & 0xfffffffffffffff0);
             }
-            sub_144d9c130(v60);
+            sub_144d9c130(v60, 104);
         }
         v62 = (struct s_1421c2730_40 *)sub_144f97130(104);
         v63 = local_80;
@@ -223,7 +222,7 @@ void sub_1421c2730(struct s_1421c2730_0 *a1, struct class_146186550 *a2, uint32_
             if (v66 != 0) {
                 ((fn_t)v66)(((uint64_t)v65 + 15) & 0xfffffffffffffff0, v43);
             }
-            sub_144d9c130(v65);
+            sub_144d9c130(v65, 104);
         }
         v67 = (struct s_1421c2730_34 *)sub_144f97130(104);
         if (v67 != NULL) {

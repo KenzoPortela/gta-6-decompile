@@ -23,7 +23,7 @@ void sub_145f06160(void *a1, uint8_t a2, void *a3)
             v2 = v1->f0x0_32;
         }
     }
-    ((void (*)(FD_ANYARGS))sub_1453e6220)(a1 + 8, *(uint32_u *)a3, v2, v1->f0x4_32, 0,   &v5);
+    sub_1453e6220(a1 + 8, *(uint32_u *)a3, v2, v1->f0x4_32, 0,   &v5);
     *(uint32_u *)a3 = v5;
     return;
 }

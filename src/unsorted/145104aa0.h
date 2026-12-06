@@ -44,9 +44,9 @@ struct s_1400f9670_36;
 struct s_140252980_0;
 struct s_1402529b0_3;
 
-void sub_145104aa0(struct s_145104aa0_0 *a1);
+uint64_t sub_145104aa0(struct s_145104aa0_0 *a1);
 void *sub_145104c10(struct s_145104c10_0 *a1);
-void sub_145104c50(void *a1);
+int32_t sub_145104c50(void *a1);
 void sub_145104c80(struct s_145104d50_0 *a1, struct s_145104c80_1 *a2, struct s_1402529b0_3 *a3, void *a4, uint32_t a5, uint32_t a6);
 int8_t sub_145104d50(struct s_145104d50_0 *a1, struct s_145104d50_1 *a2, struct s_145105480_0 *a3, void *a4);
 

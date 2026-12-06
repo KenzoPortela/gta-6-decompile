@@ -45,8 +45,8 @@ uint64_t class_1464f4a30::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x16_8 != 1) {
         return ((uint64_t)v3 & 0xffffffffffffff00) | 1;
     }
-    local_38 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+    local_38 = *(uint128_t *)((void *)v1 + 112);
     sub_144dc3790(&local_38, local_28);
-    v4 = sub_140fb21f0(((struct s_1401b13b0_0 *)(v2)), local_28);
+    v4 = sub_140fb21f0(v2, local_28);
     return v4;
 }

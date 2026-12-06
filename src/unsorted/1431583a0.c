@@ -14,7 +14,7 @@
 #include "unsorted/143c43f10.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1431583a0(void)
+int8_t sub_1431583a0(void)
 {
     void *v1;
 
@@ -22,7 +22,7 @@ void sub_1431583a0(void)
     sub_143156930(8);
     v1 = *(ptr_u *)&g_148003108;
     *(uint8_t *)&g_148003078 = 1;
-    sub_141ffec90(v1, 2); return;
+    return sub_141ffec90(v1, 2);
 }
 
 void sub_1431583e0(void)
@@ -78,12 +78,12 @@ void sub_143158520(void)
     sub_143156970(8); return;
 }
 
-void sub_143158530(void)
+int8_t sub_143158530(void)
 {
     *(uint8_t *)&g_148002ef0 = *(uint8_t *)&g_148002ef0 | 1;
     *(uint8_t *)&g_148003078 = 1;
     sub_143156930(0);
-    sub_141ffec90(*(uint64_u *)&g_148003108, 0); return;
+    return sub_141ffec90(*(uint64_u *)&g_148003108, 0);
 }
 
 void sub_143158560(void)

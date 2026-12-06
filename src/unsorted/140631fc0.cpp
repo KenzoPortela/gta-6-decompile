@@ -24,10 +24,10 @@ int8_t class_1462041f0::sub_140631fe0()
     v1 = this->f0x44_32;
     v2 = this->f0xb_8;
     v3 = sub_140632030(v2, v1);
-    if (__builtin_expect(!!((uint8_t)v3 != 0), 0)) {
+    if ((uint8_t)v3 != 0) {
         v4 = 1;
     } else if (v2 != 2) {
-        if (__builtin_expect(!!(v2 != 0), 0)) {
+        if (v2 != 0) {
             v4 = 0;
         } else {
             v4 = v1 != 0;

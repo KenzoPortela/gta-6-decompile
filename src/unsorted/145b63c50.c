@@ -12,7 +12,7 @@
 #include "unsorted/145213fe0.h"
 #include "unsorted/1452cbb00.h"
 
-void sub_145b63c50(struct s_145b63c50_0 *a1)
+uint64_t sub_145b63c50(struct s_145b63c50_0 *a1)
 {
     uint32_t v1, v6, v7, v9;
     uint64_t v2, v3;
@@ -42,9 +42,9 @@ void sub_145b63c50(struct s_145b63c50_0 *a1)
         v9 = a1->f0x0_32;
         v10 = *(ptr_u *)(v8->f0x48_64 + 16);
         sub_145213fe0((uint8_t)v10->f0x34_32, v10->f0x38_32, &local_20);
-        sub_140a86650(v8, local_20, v9);
+        v8 = (struct s_145b63c50_33 *)sub_140a86650(v8, local_20, v9);
     }
-    return;
+    return (uint64_t)v8;
 }
 
 uint64_t sub_145b63d10(void *a1, uint64_t a2)

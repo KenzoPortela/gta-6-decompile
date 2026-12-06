@@ -6,7 +6,7 @@ extern "C" {
 
 extern uint8_t g_146df4058[];
 
-void sub_145e9bdb0(void);
+uint64_t sub_145e9bdb0(void);
 
 #ifdef __cplusplus
 }

@@ -7,21 +7,22 @@
 void sub_142353be0(uint64_t a1, struct s_142353be0_1 *a2)
 {
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    void *v2, *v5;
+    uint64_t v3, v4;
 
     v1 = a2->f0x2a_16;
     if (v1 != 0) {
         v2 = (void *)a2->f0x20_64;
-        v3 = 0;
+        v3 = (uint32_t)v1 << 5;
+        v4 = 0;
         do {
-            v4 = v2 + v3;
-            sub_144fb0750(*(uint64_u *)(v4 + 24));
-            sub_144fb0750(*(uint64_u *)(v4 + 16));
-            sub_144fb0750(*(uint64_u *)(v4 + 8));
-            sub_144fb0750(*(uint64_u *)v4);
-            v3 = v3 + 32;
-        } while ((uint32_t)v1 << 5 != v3);
+            v5 = v2 + v4;
+            sub_144fb0750(*(uint64_u *)(v5 + 24));
+            sub_144fb0750(*(uint64_u *)(v5 + 16));
+            sub_144fb0750(*(uint64_u *)(v5 + 8));
+            sub_144fb0750(*(uint64_u *)v5);
+            v4 = v4 + 32;
+        } while (v3 != v4);
         if (v2 != NULL) {
             sub_144d9c130(v2);
         }

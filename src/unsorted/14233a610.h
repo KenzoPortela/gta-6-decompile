@@ -24,7 +24,7 @@ extern uint32_t g_146866660;
 
 int8_t class_1461b7930__vf3(uint64_t a1, void *a2);
 void *class_1461b7930__vf4(uint64_t a1, void *a2);
-void sub_14233a700(struct class_1461b7930 *a1, uint32_t a2, uint8_t a3);
+int32_t sub_14233a700(struct class_1461b7930 *a1, uint32_t a2, uint8_t a3);
 void sub_14233a7e0(void *a1);
 
 #ifdef __cplusplus

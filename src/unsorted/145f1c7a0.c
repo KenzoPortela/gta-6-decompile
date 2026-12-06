@@ -10,11 +10,11 @@ void *sub_145f1c7a0(struct s_145f1c7a0_0 *a1, struct s_145f1c7a0_1 *a2)
 {
     struct s_145f1c7a0_32 *v1;
     int64_t v2;
-    uint32_t v3, v4, v10;
-    void *v5, *v6;
+    uint32_t v3, v4, v11;
+    void *v5, *v6, *v8;
     struct s_145f1c7a0_33 *v7;
-    struct s_145f1c7a0_34 *v8;
-    bool v9;
+    struct s_145f1c7a0_34 *v9;
+    bool v10;
 
     if (a2 != NULL) {
         a2->f0x18_32 = a2->f0x18_32 + 1;
@@ -40,23 +40,24 @@ void *sub_145f1c7a0(struct s_145f1c7a0_0 *a1, struct s_145f1c7a0_1 *a2)
             v2 = v4;
             goto L_b13;
         }
+        v8 = (void *)v1 + 16;
         do {
             v2 = *(uint64_u *)v6;
             if (v2 == -1) break;
-            v6 = (void *)v1 + 16 + v2 * 24;
-            v8 = *(ptr_u *)(v6 + 8);
-        } while ((void *)v8 != a2 || (v8->f0x1c_32 & v3) != v4);
+            v6 = v8 + v2 * 24;
+            v9 = *(ptr_u *)(v6 + 8);
+        } while ((void *)v9 != a2 || (v9->f0x1c_32 & v3) != v4);
     }
     if (a2 == NULL) {
-        v9 = v2 < 0;
-        return (void *)(v9 ? 0 : (v9 ? 0 : (uint64_t)v1 + v2 * 24 + 24) + 8);
+        v10 = v2 < 0;
+        return (void *)(v10 ? 0 : (v10 ? 0 : (uint64_t)v1 + v2 * 24 + 24) + 8);
     }
 L_b13:
-    v10 = a2->f0x18_32;
-    a2->f0x18_32 = v10 - 1;
-    if (v10 == 1) {
+    v11 = a2->f0x18_32;
+    a2->f0x18_32 = v11 - 1;
+    if (v11 == 1) {
         sub_140d0a190(a2, a2);
     }
-    v9 = v2 < 0;
-    return (void *)(v9 ? 0 : (v9 ? 0 : (uint64_t)v1 + v2 * 24 + 24) + 8);
+    v10 = v2 < 0;
+    return (void *)(v10 ? 0 : (v10 ? 0 : (uint64_t)v1 + v2 * 24 + 24) + 8);
 }

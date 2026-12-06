@@ -45,7 +45,7 @@ void sub_142101500(struct s_142101500_0 *a1, void *a2, struct s_142101500_2 *a3,
             if ((((v4 & 0x78) != 8) & v5) == 0) {
                 v7 = a4->f0x8_64;
                 if ((uint8_t)sub_140d40920(*(uint64_u *)v1, v7) == 0) {
-                    v8 = (struct s_142101500_38 *)((void * (*)(FD_ANYARGS))sub_140d3f960)(a1->f0x50_64, v7,   &v9);
+                    v8 = (struct s_142101500_38 *)sub_140d3f960(a1->f0x50_64, v7,   &v9);
                     if ((*(uint32_u *)(a3->f0x0_64 + 16) & 0x1f) == 1) {
                         v10 = (struct s_142101500_37 *)sub_14109d930(a1, 6, a5, v8, 0);
                         v11 = (void *)v10->f0x0_64;
@@ -69,7 +69,7 @@ void sub_142101500(struct s_142101500_0 *a1, void *a2, struct s_142101500_2 *a3,
                         return;
                     }
                     if ((v3->f0x10_32 & 0x1f) != 16 || v3->f0x18_32 != 6) {
-                        ((void (*)(FD_ANYARGS))sub_1445e3460)(a3, v8,   &v14);
+                        sub_1445e3460(a3, v8,   &v14);
                         v15 = (void *)v8->f0x0_64;
                         *(ptr_u *)(v3->f0x0_64 + 8) = v15;
                         *(ptr_u *)v3->f0x8_64 = v15;
@@ -99,11 +99,11 @@ void sub_142101500(struct s_142101500_0 *a1, void *a2, struct s_142101500_2 *a3,
                 }
             }
             sub_140bdc3f0(&local_60, v2);
-            if ((uint8_t)sub_1445e34e0(a4->f0x8_64, &local_60, &local_60)   != 0) {
-                v19 = ((void * (*)(FD_ANYARGS))sub_140d3fed0)(a1->f0x50_64, &local_60,   &v20);
+            if ((uint8_t)sub_1445e34e0(a4->f0x8_64) != 0) {
+                v19 = sub_140d3fed0(a1->f0x50_64, &local_60,   &v20);
                 if ((*(uint32_u *)(a3->f0x0_64 + 16) & 0x1f) != 1) {
                     if ((v3->f0x10_32 & 0x1f) != 16 || v3->f0x18_32 != 6) {
-                        ((void (*)(FD_ANYARGS))sub_1445e3460)(a3, v19 + 24,   &v21);
+                        sub_1445e3460(a3, v19 + 24,   &v21);
                         *(uint64_u *)(v3->f0x0_64 + 8) = v19;
                         *(uint64_u *)v3->f0x8_64 = v19;
                         *(uint64_u *)v19 = v3->f0x0_64;

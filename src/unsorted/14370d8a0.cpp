@@ -19,7 +19,7 @@ int8_t class_1464fe030::vf11(uint64_t a2, struct s_14370d8a0_2 *a3)
     if (v1 == NULL) {
         return 0;
     }
-    if (*(uint64_u *)sub_140e16600(((void *)(v1->f0x0_64)), v1->f0x104_32) != 0) {
+    if (*(uint64_u *)sub_140e16600(v1->f0x0_64, v1->f0x104_32) != 0) {
         v2 = a3->f0xb13c_32;
         if (v2 != 0) {
             v3 = sub_144dc06c0(v2);

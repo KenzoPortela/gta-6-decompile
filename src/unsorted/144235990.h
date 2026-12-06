@@ -38,17 +38,17 @@ _Static_assert(sizeof(struct class_146646960_vtbl) == 32, "");
 #define FD_FIELDS_class_1465be030 FD_FIELDS_class_1466c7160
 struct class_1465be030 { union { struct class_1465be030_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465be030 
 #ifdef __cplusplus
-struct class_1465be030 * ctor(struct class_146646960 *a2); struct class_1465be030 * deleting_dtor_2(uint32_t a2); void deleting_dtor(); void sub_144235d60(); void vf5(); void vf8(); void vf9();
+struct class_1465be030 * ctor(struct class_146646960 *a2); struct class_1465be030 * deleting_dtor_2(uint32_t a2); uint64_t vf8(); void deleting_dtor(); void sub_144235d60(); void vf5(); void vf9();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465be030) == 1040, "");
+_Static_assert(sizeof(struct class_1465be030) == 1640, "");
 #define FD_FIELDS_class_1465b92a0 FD_FIELDS_class_1465be030
 struct class_1465b92a0 { union { struct class_1465b92a0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465b92a0 
 #ifdef __cplusplus
 struct class_1465b92a0 * ctor(struct class_146646960 *a2); struct class_1465b92a0 * deleting_dtor(uint32_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465b92a0) == 1040, "");
+_Static_assert(sizeof(struct class_1465b92a0) == 1640, "");
 #define FD_FIELDS_class_146646960 FD_FIELDS_class_146647b40 \
     union { \
         struct __attribute__((packed)) { \
@@ -139,9 +139,9 @@ void sub_144235cf0(struct class_1465be030 *a1);
 void sub_144235f30(struct class_1465be030 *a1, struct s_1442367d0_2 *a2);
 void sub_144236120(struct class_1465be030 *a1);
 void sub_144236250(struct class_1465be030 *a1, struct s_1442367d0_2 *a2);
-uint128_t sub_1442363b0(void *a1, void *a2, void *a3, void *a4);
+void sub_1442363b0(void *a1, void *a2, void *a3, void *a4);
 void sub_144236420(struct class_1465be030 *a1, void *a2, void *a3, void *a4);
-uint128_t sub_144236670(struct class_146646960 *a1, struct s_144236670_1 *a2, void *a3, void *a4);
+void sub_144236670(struct class_146646960 *a1, struct s_144236670_1 *a2, void *a3, void *a4);
 uint64_t sub_1442367d0(struct class_1465be030 *a1, void *a2, struct s_1442367d0_2 *a3);
 void sub_144236980(struct class_1465be030 *a1);
 

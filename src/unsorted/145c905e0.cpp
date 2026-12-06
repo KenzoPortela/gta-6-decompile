@@ -7,14 +7,14 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void class_1461958b0::vf4(struct s_140143bb0_42 *a2)
+struct class_146195080 *class_1461958b0::vf4(struct s_140143bb0_42 *a2)
 {
     struct class_146195080 *v1;
     uint16_t v2;
     uint8_t v3;
-    uint64_t v4, v7;
-    uint32_t v5, v6;
-    void *v8;
+    uint64_t v4, v8;
+    uint32_t v5, v6, v7;
+    void *v9;
 
     v1 = (struct class_146195080 *)sub_144f97130(80);
     if (v1 != NULL) {
@@ -27,7 +27,7 @@ void class_1461958b0::vf4(struct s_140143bb0_42 *a2)
         v1->f0x14_32 = 0;
         v1->f0x18_8 = this->f0xc_8;
         v1->f0x19_8 = this->f0xd_8;
-        v1->vt = ((struct class_146195080_vtbl *)((void *)&g_146195080));
+        v1->vt = (void *)&g_146195080;
         v1->f0x20_64 = 0;
         v1->f0x28_16 = 0;
         v1->f0x38_64 = (uint64_t)v1 + 64;
@@ -38,32 +38,33 @@ void class_1461958b0::vf4(struct s_140143bb0_42 *a2)
         v5 = v1->f0x34_32;
         v6 = *(uint32_u *)(((uint8_t)v4 == 0 ? 0 : (uint64_t)this) + 32);
         if (v5 == v1->f0x30_32) {
-            sub_14222f020(((struct s_140003fc0_0 *)(((char *)((void *)v1)) + 48)), (v5 > 1 ? v5 >> 1 : 1) + v5);
-            v7 = v1->f0x34_32;
+            v7 = v5 >> 1;
+            sub_14222f020((void *)v1 + 48, (v5 > 1 ? v7 : 1) + v5, (uint8_t)v7);
+            v8 = v1->f0x34_32;
         } else {
-            v7 = v5;
+            v8 = v5;
         }
-        v8 = (void *)v1->f0x38_64;
-        v1->f0x34_32 = v7 + 1;
-        *(uint32_u *)(((char *)(v8)) + ((uint64_t)(uint32_t)v7 << 2)) = v6;
+        v9 = (void *)v1->f0x38_64;
+        v1->f0x34_32 = v8 + 1;
+        *(uint32_u *)(v9 + ((uint64_t)(uint32_t)v8 << 2)) = v6;
     }
-    return;
+    return v1;
 }
 
 struct class_146195080 *class_146195080::deleting_dtor(uint32_t a2)
 {
     void *v1;
 
-    this->vt = ((struct class_146195080_vtbl *)((void *)&g_146195080));
+    this->vt = (void *)&g_146195080;
     this->f0x34_32 = 0;
     v1 = (void *)this->f0x38_64;
     if (((v1 == NULL) | ((uint64_t)this + 64 == (uint64_t)v1)) == 0) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     this->f0x30_32 = 1;
     this->f0x38_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 80);
     }
     return this;
 }

@@ -37,7 +37,7 @@ float sub_1424e5ad0(struct s_1424e5ad0_0 *a1)
         v4 = 0;
         do {
             v5 = *(ptr_u *)(v1->f0x98_64 + (v4 << 3));
-            if (v5 == NULL || (v5->f0x1198_8 & 0x10) == 0) goto continue_1424e5b9e;
+            if (v5 == NULL || (v5->f0x1198_8 & 0x10) == 0) goto continue_b10;
             if (*(int32_u *)&g_14a01fe48 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
                 sub_1455db8cc(&g_14a01fe48);
                 if (*(uint32_u *)&g_14a01fe48 == -1) {
@@ -54,7 +54,7 @@ float sub_1424e5ad0(struct s_1424e5ad0_0 *a1)
                 v2 = as_f32(v5->f0x1290_32);
                 return v2 / (*(float_u *)(a1->f0x28_64 + ((uint64_t)(a1->f0xd4_32 - 1) << 2)) * a1->f0x74_f32 * a1->f0x78_f32);
             }
-        continue_1424e5b9e:
+        continue_b10:
             v4 = v4 + 1;
         } while ((uint32_t)v3 != v4);
         v2 = 0.315f;

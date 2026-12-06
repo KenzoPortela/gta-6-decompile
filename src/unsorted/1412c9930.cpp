@@ -16,11 +16,11 @@ struct class_146212a90 *class_146212a90::ctor(float a2, void *a3, void *a4, uint
     v3 = a6;
     v4 = a7;
     ((struct class_14620ae90 *)((struct class_14620ae90 *)this))->ctor();
-    this->vt = ((struct class_146212a90_vtbl *)((void *)&g_146212a90));
+    this->vt = (void *)&g_146212a90;
     this->f0xb8_32 = as_u32(a2);
     this->f0xbc_32 = *(uint32_u *)a3;
-    *(uint128_t *)(((char *)((void *)this)) + 192) = *(uint128_t *)a4;
-    *(uint128_t *)(((char *)((void *)this)) + 208) = *(uint128_t *)v1;
+    *(uint128_t *)((void *)this + 192) = *(uint128_t *)a4;
+    *(uint128_t *)((void *)this + 208) = *(uint128_t *)v1;
     this->f0xe0_32 = v3;
     this->f0xe4_32 = v4;
     this->f0xe8_8 = v2;

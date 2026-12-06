@@ -2210,41 +2210,42 @@ void sub_14241c770(struct s_14241c770_0 *a1, struct s_14241c770_1 *a2)
 
 void sub_14241c7b0(struct s_14241c7b0_0 *a1, struct s_14241c7b0_1 *a2)
 {
-    uint8_t v1, v3;
-    uint64_t v2;
-    struct s_14241c890_0 *v4;
-    uint32_t v5, v7;
-    int32_t v6;
-    void *v8;
+    void *v1, *v9;
+    uint8_t v2, v4;
+    uint64_t v3;
+    struct s_14241c890_0 *v5;
+    uint32_t v6, v8;
+    int32_t v7;
     uint64_t local_80;
     uint8_t local_78[32];
 
     a2->f0x40_64 = 80;
-    v1 = a1->f0x50_8;
-    v2 = v1 == 0 ? (uint64_t)a1 + 81 : (uint64_t)a1 + ((uint32_t)v1 << 4) + 84;
-    if (*(uint8_t *)v2 == 0) {
-        v3 = v1;
-        v4 = (struct s_14241c890_0 *)(v2 + 1);
+    v1 = (void *)a1 + 84;
+    v2 = a1->f0x50_8;
+    v3 = v2 == 0 ? (uint64_t)a1 + 81 : (uint64_t)a1 + ((uint32_t)v2 << 4) + 84;
+    if (*(uint8_t *)v3 == 0) {
+        v4 = v2;
+        v5 = (struct s_14241c890_0 *)(v3 + 1);
     } else {
         local_80 = (uint64_t)&a1->f0x50_8;
-        v4 = (struct s_14241c890_0 *)((v2 + 4) & 0xfffffffffffffffc);
-        v5 = 0;
+        v5 = (struct s_14241c890_0 *)((v3 + 4) & 0xfffffffffffffffc);
+        v6 = 0;
         do {
-            v6 = a2->f0x38_32;
-            a2->f0x38_32 = v6 + 1;
-            *(ptr_u *)((void *)a2 + ((int64_t)v6 << 3) + 16) = v4;
+            v7 = a2->f0x38_32;
+            a2->f0x38_32 = v7 + 1;
+            *(ptr_u *)((void *)a2 + ((int64_t)v7 << 3) + 16) = v5;
             *(uint128_u *)&local_78[16] = 0;
-            sub_14241c890(v4, local_78);
-            v7 = v5 + 1;
-            v4 = (struct s_14241c890_0 *)(((uint64_t)v4 + *(uint64_u *)&local_78[24] + 3) & 0xfffffffffffffffc);
-            v5 = v7;
-        } while (v5 < *(uint8_t *)v2);
-        v8 = (void *)local_80;
-        v3 = *(uint8_t *)v8;
+            sub_14241c890(v5, local_78);
+            v8 = v6 + 1;
+            v5 = (struct s_14241c890_0 *)(((uint64_t)v5 + *(uint64_u *)&local_78[24] + 3) & 0xfffffffffffffffc);
+            v6 = v8;
+        } while (v6 < *(uint8_t *)v3);
+        v9 = (void *)local_80;
+        v4 = *(uint8_t *)v9;
     }
-    a2->f0x0_64 = (uint64_t)a1 + 84;
-    a2->f0x8_32 = v3;
-    a2->f0x48_64 = (uint64_t)v4 - (uint64_t)a1;
+    a2->f0x0_64 = (uint64_t)v1;
+    a2->f0x8_32 = v4;
+    a2->f0x48_64 = (uint64_t)v5 - (uint64_t)a1;
     return;
 }
 

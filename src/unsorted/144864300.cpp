@@ -3,7 +3,7 @@
 #include "unsorted/144864300.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140014c20.h"
-#include "unsorted/14006bd80.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/1400f9050.h"
 #include "unsorted/140253860.h"
 #include "unsorted/144553220.h"
@@ -26,14 +26,14 @@ void class_146683310::vf12(struct s_1400016d0_33 *a2)
     v1 = (struct s_144864300_32 *)this->f0x8_64;
     if (v1 != NULL) {
         v2 = v1->f0x3c_32;
-        v3 = (struct s_144864300_33 *)sub_144dd3550(((struct s_140258b20_0 *)(sub_144ddb100(0))), v2, 301);
+        v3 = (struct s_144864300_33 *)sub_144dd3550(sub_144ddb100(0), v2, 301);
         if (v3 != NULL) {
             v4 = v3->f0x4_32;
             v5 = (struct s_144dd3550_0 *)sub_144ddb100(0);
-            sub_144dd3330(((void *)(v4)), &local_34);
+            sub_144dd3330(v4, &local_34);
             v6 = (struct s_144864300_34 *)sub_144dd3550(v5, local_34, 297);
             if (v6 != NULL) {
-                this->f0x10_32 = (uint32_t)sub_144553250(((struct s_140001440_32 *)(a2)), v6->f0x8_32);
+                this->f0x10_32 = (uint32_t)sub_144553250(a2, v6->f0x8_32);
                 sub_1445532d0(a2, v6->f0x8_32, v3->f0x8_32); return;
             }
         }

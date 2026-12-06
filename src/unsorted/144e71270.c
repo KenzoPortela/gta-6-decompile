@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/144e71270.h"
-#include "unsorted/14059d3b0.h"
+#include "unsorted/14042cb00.h"
 #include "unsorted/14076bde0.h"
 #include "unsorted/144de8620.h"
 #include "unsorted/144e736d0.h"
@@ -13,17 +13,15 @@ void class_1461aaca0__vf2(struct class_1461aaca0 *self)
     uint32_t v1;
     uint64_t v2, v3, v4;
 
-    v1 = self->f0x10_32;
-    self->f0x10_32 = v1 - 1;
+    v1 = atomic_add32((uint64_t)&self->f0x10_32, 0xffffffff);
     if (v1 != 1) {
         return;
     }
     v2 = sub_144de8620();
-    v3 = self->f0x8_64;
-    self->f0x8_64 = v2 == v3 ? 0xffffffffffffffff : v3;
+    v3 = atomic_cas64((uint64_t)&self->f0x8_64, v2, 0xffffffffffffffff);
     v4 = (uint64_t)self->vt->vf8;
     if (v4 == (uint64_t)class_14630f5d0__vf8) {
-        class_14630f5d0__vf8((struct class_14630f5d0 *)self); return;
+        class_14630f5d0__vf8((struct class_14630f5d0 *)self, 208); return;
     }
     if (v4 != (uint64_t)sub_144e89130) {
         ((fn_t)v4)(self, sub_144e89130); return;
@@ -41,12 +39,10 @@ void class_14630f5d0__vf8(struct class_14630f5d0 *self)
     if (v1 == NULL) {
         return;
     }
-    v2 = v1->f0x10_32;
-    v1->f0x10_32 = v2 - 1;
+    v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
     if (v2 == 1) {
         v3 = sub_144de8620();
-        v4 = v1->f0x8_64;
-        v1->f0x8_64 = v3 == v4 ? 0xffffffffffffffff : v4;
+        v4 = atomic_cas64((uint64_t)&v1->f0x8_64, v3, 0xffffffffffffffff);
         v5 = (uint64_t)v1->vt->vf8;
         if (v5 != (uint64_t)class_146568900__vf8) {
             ((fn_t)v5)(v1); return;
@@ -71,12 +67,10 @@ void class_146568900__vf8(struct class_146568900 *self)
             sub_144e736d0(v1 + 0x5330, 0);
         }
     }
-    v3 = self->f0x28_32;
-    self->f0x28_32 = v3 - 1;
+    v3 = atomic_add32((uint64_t)&self->f0x28_32, 0xffffffff);
     if (v3 == 1) {
         v4 = sub_144de8620();
-        v5 = self->f0x20_64;
-        self->f0x20_64 = v4 == v5 ? 0xffffffffffffffff : v5;
+        v5 = atomic_cas64((uint64_t)&self->f0x20_64, v4, 0xffffffffffffffff);
         v6 = *(uint64_u *)(self->f0x18_64 + 64);
         if (v6 != (uint64_t)sub_144e89130) {
             ((fn_t)v6)((void *)self + 24); return;

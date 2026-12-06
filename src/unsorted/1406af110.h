@@ -94,7 +94,7 @@ void sub_1406af480(struct s_1406af480_0 *a1, struct s_1406af480_1 *a2);
 void sub_1406af540(void *a1, struct s_145372a10_0 *a2, struct s_1406af540_2 *a3);
 void sub_1406af670(void *a1, struct s_1406af670_1 *a2, struct s_1406af670_2 *a3);
 void sub_1406af7d0(void *a1, struct s_1406af7d0_1 *a2, struct s_1406af7d0_2 *a3, uint64_t a4);
-int32_t sub_1406af950(void *a1, void *a2, void *a3, uint16_t a4, uint64_t a5, uint64_t a6);
+void sub_1406af950(void *a1, void *a2, void *a3, uint16_t a4, uint64_t a5, uint64_t a6);
 void sub_1406afa10(struct s_1406afa10_0 *a1, struct s_1406afa10_1 *a2);
 
 #ifdef __cplusplus

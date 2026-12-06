@@ -7,9 +7,9 @@
 #include "unsorted/144e58ce0.h"
 #include "unsorted/144ef6280.h"
 
-void sub_1408e0fd0(struct s_1408e0fd0_0 *a1)
+int8_t sub_1408e0fd0(struct s_1408e0fd0_0 *a1)
 {
-    sub_1408e0fe0(a1->f0x9c_32); return;
+    return sub_1408e0fe0(a1->f0x9c_32);
 }
 
 int8_t sub_1408e0fe0(uint32_t a1)

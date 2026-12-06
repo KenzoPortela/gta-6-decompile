@@ -3,7 +3,7 @@
 #include "unsorted/1448643d0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140014c20.h"
-#include "unsorted/14006bd80.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/1401987c0.h"
 #include "unsorted/140253860.h"
 #include "unsorted/1445532d0.h"
@@ -28,11 +28,11 @@ void class_146683310::vf15(struct s_1400016d0_33 *a2)
         return;
     }
     v2 = v1->f0x3c_32;
-    v3 = (struct s_1448643d0_33 *)sub_144dd3550(((struct s_140258b20_0 *)(sub_144ddb100(0))), v2, 301);
+    v3 = (struct s_1448643d0_33 *)sub_144dd3550(sub_144ddb100(0), v2, 301);
     if (v3 != NULL && v3->f0xc_8 == 0) {
         v4 = v3->f0x4_32;
         v5 = (struct s_144dd3550_0 *)sub_144ddb100(0);
-        sub_144dd3330(((void *)(v4)), &local_2c);
+        sub_144dd3330(v4, &local_2c);
         v6 = (struct s_1448643d0_34 *)sub_144dd3550(v5, local_2c, 297);
         if (v6 != NULL) {
             sub_1445532d0(a2, v6->f0x8_32, this->f0x10_32); return;

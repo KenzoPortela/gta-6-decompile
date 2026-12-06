@@ -12,7 +12,7 @@
 void sub_1417f6ef0(void)
 {
     struct s_1417f6ef0_32 *v1;
-    uint32_t v2;
+    uint32_t v2, v4;
     void *v3;
 
     v1 = *(ptr_u *)&g_149e4ea58;
@@ -27,9 +27,10 @@ void sub_1417f6ef0(void)
     for (;;) {
         v3 = (void *)sub_144db9850(v1->f0x20_64, v1->f0x8_64 - 64, 1, 1);
         if (v3 == NULL) {
+            v4 = v2 + 1;
             if (v2 == 15) break;
             v1 = (struct s_1417f6ef0_32 *)v1->f0x18_64;
-            v2 = v2 + 1;
+            v2 = v4;
         } else {
             sub_1417f7020(v3, v1);
             v1 = (struct s_1417f6ef0_32 *)sub_1417f6f70(v1);
@@ -88,9 +89,9 @@ void sub_1417f6fc0(struct s_1417f6fc0_0 *a1)
 void sub_1417f7020(void *a1, struct s_1417f7020_1 *a2)
 {
     uint64_t v1;
-    void *v2, *v3, *v4;
-    uint32_t v5;
-    struct s_1417f7020_32 *v6;
+    void *v2, *v3, *v5;
+    uint32_t v4, v6;
+    struct s_1417f7020_32 *v7;
 
     memcpy(a1, (void *)a2 + 64, a2->f0x8_64 - 64);
     v1 = a2->f0x28_64;
@@ -99,19 +100,20 @@ void sub_1417f7020(void *a1, struct s_1417f7020_1 *a2)
         *(uint64_u *)v2 = a2->f0x20_64;
         v3 = a1 - 24;
         *(uint64_u *)v3 = v1;
-        v4 = a1 - 16;
-        v5 = (*(uint32_u *)v4 & 0xf0000000) | (a2->f0x30_32 & 0xfffffff);
-        *(uint32_u *)v4 = v5;
-        *(uint32_u *)v4 = (v5 & 0xefffffff) | (a2->f0x30_32 & 0x10000000);
-        *(ptr_u *)sub_1447adf20(v3) = v2;
+        v4 = a2->f0x30_32;
+        v5 = a1 - 16;
+        v6 = (*(uint32_u *)v5 & 0xf0000000) | (v4 & 0xfffffff);
+        *(uint32_u *)v5 = v6;
+        *(uint32_u *)v5 = (v6 & 0xefffffff) | (a2->f0x30_32 & 0x10000000);
+        *(ptr_u *)sub_1447adf20(v3, (uint8_t)v4)   = v2;
         *(ptr_u *)(*(uint64_u *)v2 + 8) = v2;
-        v6 = *(ptr_u *)v2;
+        v7 = *(ptr_u *)v2;
         for (;;) {
-            if (v6 == NULL) {
+            if (v7 == NULL) {
                 return;
             }
-            v6->f0x0_64 = (uint64_t)a1;
-            v6 = (struct s_1417f7020_32 *)v6->f0x10_64;
+            v7->f0x0_64 = (uint64_t)a1;
+            v7 = (struct s_1417f7020_32 *)v7->f0x10_64;
         }
     }
     *(ptr_u *)a2->f0x20_64 = a1;

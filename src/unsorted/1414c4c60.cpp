@@ -18,15 +18,16 @@
 #include "unsorted/145282af0.h"
 #include "unsorted/14571e570.h"
 
-void class_14663e450::vf46(struct s_140596900_2 *a2, void *a3, struct s_140ea9c60_1 *a4, uint32_t a5)
+uint64_t class_14663e450::vf46(struct s_140596900_2 *a2, void *a3, struct s_140ea9c60_1 *a4, uint32_t a5)
 {
-    uint32_t v1, v14, v16;
+    uint32_t v1, v14, v17;
     bool v2;
-    void *v3, *v15;
-    uint64_t v4, v5, v7, v8, v11, v12, v13;
+    struct class_14663bde0 *v3;
+    uint64_t v4, v5, v7, v8, v11, v12, v13, v15, v18;
     uint8_t v6;
     struct s_1414c4c60_32 *v9;
     struct s_141126d90_0 *v10;
+    struct class_14663bde0 *v16;
     uint64_t local_2a8;
     uint32_t local_29c;
     uint8_t local_298[16];
@@ -37,7 +38,7 @@ void class_14663e450::vf46(struct s_140596900_2 *a2, void *a3, struct s_140ea9c6
     if (v2) {
         v3 = *(ptr_u *)&g_14abcc310;
         local_2a8 = v1;
-        v4 = VCALL(v3, 14)(v3, this, (uint64_t)v1 << 5, 0);
+        v4 = v3->vt->vf14__purecall(v3, this, (uint64_t)v1 << 5, 0);
         v5 = v4;
     } else {
         if (v1 == 0) {
@@ -57,15 +58,15 @@ void class_14663e450::vf46(struct s_140596900_2 *a2, void *a3, struct s_140ea9c6
             *(uint64_u *)(v5 + 8) = 0;
             v7 = v5;
         }
-        sub_140ea9c60(((struct class_146634c98 *)(this->f0x3b8_64)), a4, ((struct s_140ea9c60_2 *)(v7)));
+        sub_140ea9c60(this->f0x3b8_64, a4, v7);
+        v5 = v5 + 32;
+        a4 = (void *)a4 + 48;
         v8 = local_2a8;
         local_2a8 = v8 - 1;
         if (v8 == 1) {
             v6 = 0;
             break;
         }
-        v5 = v5 + 32;
-        a4 = ((struct s_140ea9c60_1 *)(((char *)((void *)a4)) + 48));
     }
 L_b3:
     *(uint32_u *)local_298 = 0;
@@ -73,16 +74,16 @@ L_b3:
     v9 = (struct s_1414c4c60_32 *)this->f0x88_64;
     v10 = (struct s_141126d90_0 *)sub_1414c4e70(v9);
     local_29c = v1;
-    v11 = sub_1414c4ec0(v9, ((void *)(a3 != NULL ? (uint64_t)a3 : (uint64_t)"Object")), v10, ((uint64_t)(local_298)), ((uint64_t)(&local_29c)), v4);
+    v11 = sub_1414c4ec0(v9, a3 != NULL ? (uint64_t)a3 : (uint64_t)"Object", v10, local_298, &local_29c, v4);
     if (v9->f0xb8_8 != 1) {
         if ((uint8_t)v11 == 0) goto L_b5;
         sub_141127fb0(v9, 1);
         if ((v9->f0xb8_8 & 1) == 0) goto L_b5;
     }
-    sub_1445f3b60(((void *)("Exception in CreateObject(\"%s\"):\n\t")), a3);
-    sub_14571e570(((struct s_1402bc1e0_32 *)(this->f0x88_64)));
+    sub_1445f3b60("Exception in CreateObject(\"%s\"):\n\t", a3);
+    sub_14571e570(this->f0x88_64);
 L_b5:
-    sub_140596900(this, ((struct s_140596900_1 *)(local_298)), a2);
+    sub_140596900(this, local_298, a2);
     if (v6 == 0) {
         v12 = v4;
         v13 = v1;
@@ -90,27 +91,28 @@ L_b5:
             v14 = *(uint32_u *)v12;
             if ((v14 & 0x1e) >= 10) {
                 if ((v14 >> 9) & 1) {
-                    sub_141a1bbd0(((struct s_14041fc70_0 *)(v12)));
+                    sub_141a1bbd0(v12);
                 } else {
-                    sub_145282af0(((struct s_14041fc70_0 *)(v12)));
+                    sub_145282af0(v12);
                 }
             }
-            if (v13 == 1) break;
             v12 = v12 + 32;
-            v13 = v13 - 1;
+            v15 = v13 - 1;
+            if (v13 == 1) break;
+            v13 = v15;
         }
     }
     if (v2) {
-        v15 = *(ptr_u *)&g_14abcc310;
-        VCALL(v15, 12)(v15, v4);
+        v16 = *(ptr_u *)&g_14abcc310;
+        v16->vt->vf12__purecall(v16, v4);
     }
-    v16 = *(uint32_u *)local_298;
-    if ((v16 & 0x1e) >= 10) {
-        if ((v16 >> 9) & 1) {
-            sub_141a1bbd0(((struct s_14041fc70_0 *)(local_298)));
-        } else {
-            sub_145282af0(((struct s_14041fc70_0 *)(local_298)));
-        }
+    v17 = *(uint32_u *)local_298;
+    if ((v17 & 0x1e) < 10) {
+        v18 = v17;
+    } else if ((v17 >> 9) & 1) {
+        sub_141a1bbd0(local_298,   &v18);
+    } else {
+        v18 = sub_145282af0(local_298);
     }
-    return;
+    return v18;
 }

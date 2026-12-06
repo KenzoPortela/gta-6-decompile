@@ -4,10 +4,10 @@
 #include "unsorted/140091b20.h"
 #include "unsorted/144f1fb10.h"
 
-uint128_t sub_145a63a80(void)
+void sub_145a63a80(void)
 {
     sub_140091b50(&g_1498457b0);
-    return sub_145a63aa0();
+    sub_145a63aa0(176); return;
 }
 
 uint128_t sub_145a63aa0(void)

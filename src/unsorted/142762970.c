@@ -7,7 +7,7 @@
 void sub_142762970(void)
 {
     struct s_142762970_32 *v1;
-    uint32_t v2, v5, v6, v7, v9, v10, v11;
+    uint32_t v2, v5, v6, v7, v9, v10, v11, v12;
     uint64_t v3, v8;
     void *v4;
 
@@ -40,17 +40,18 @@ void sub_142762970(void)
         }
         v9 = v3 + 1;
         v10 = v7 > v9 ? v7 : v9;
+        v11 = v10 - 1;
         for (;;) {
-            if (v10 - 1 == (uint32_t)v3) {
+            if (v11 == (uint32_t)v3) {
                 v3 = v10;
                 break;
             }
-            v11 = (uint32_t)v3 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v11 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                v3 = v11;
+            v12 = (uint32_t)v3 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v12 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                v3 = v12;
                 break;
             }
-            v3 = v11;
+            v3 = v12;
         }
         if ((uint32_t)v3 == v2) {
             return;

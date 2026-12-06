@@ -21,8 +21,8 @@ void sub_144858770(void)
         }
     }
     *(ptr_u *)&g_14aa46cc0 = (void *)&g_146682e00;
-    sub_14259ed20(((struct s_1407ab840_0 *)(&g_14aa48940)));
-    sub_14259ed20(((struct s_1407ab840_0 *)(&g_14aa48930)));
-    sub_14259ed20(((struct s_1407ab840_0 *)(&g_14aa48920)));
+    sub_14259ed20(&g_14aa48940);
+    sub_14259ed20(&g_14aa48930);
+    sub_14259ed20(&g_14aa48920);
     ((struct class_1465fb480 *)((struct class_1465fb480 *)&g_14aa46bb0))->dtor(); return;
 }

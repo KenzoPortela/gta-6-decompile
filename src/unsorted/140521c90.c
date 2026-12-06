@@ -9,10 +9,10 @@
 int8_t sub_140521c90(struct s_140521c90_0 *a1, void *a2, uint8_t a3)
 {
     struct s_140521c90_32 *v1;
-    uint64_t v2, v4, v5, v6;
+    uint64_t v2, v4, v5, v6, v8;
     uint16_t v3;
     void *v7;
-    bool v8;
+    bool v9;
 
     if (a2 == NULL) {
         return 0;
@@ -33,14 +33,19 @@ int8_t sub_140521c90(struct s_140521c90_0 *a1, void *a2, uint8_t a3)
     v5 = v4 * 224;
     v6 = ~v4 + v3;
     v7 = (void *)(v5 + a1->f0x28_64 + 168);
-    do {
-        v8 = *(uint64_u *)v7 == (uint64_t)v1;
-        v5 = (v5 & 0xffffffffffffff00) | (uint8_t)v8;
-        if (v8) {
+    for (;;) {
+        v8 = v6 - 1;
+        v9 = *(uint64_u *)v7 == (uint64_t)v1;
+        v5 = (v5 & 0xffffffffffffff00) | (uint8_t)v9;
+        if (v9) {
             return v5;
         }
-        v6 = v6 - 1;
-        v7 = v7 + 224;
-    } while (v6 != -1);
+        if (v6 != 0) {
+            v6 = v8;
+            v7 = v7 + 224;
+        } else {
+            break;
+        }
+    }
     return v5;
 }

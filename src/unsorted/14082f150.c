@@ -6,11 +6,12 @@
 #include "unsorted/140266500.h"
 #include "unsorted/14078acd0.h"
 
-void sub_14082f150(struct s_14082f150_0 *a1)
+void *sub_14082f150(struct s_14082f150_0 *a1)
 {
     struct s_14082f150_32 *v1;
     uint64_t v2, v4, v5;
     struct s_14082f150_33 *v3;
+    void *v6;
     uint64_t local_50;
     uint8_t local_48[48];
 
@@ -30,8 +31,9 @@ void sub_14082f150(struct s_14082f150_0 *a1)
     sub_14082f210(v3->f0x10_64, local_48, v1->f0x8_32);
     *(uint128_u *)a1->f0x8_64 = *(uint128_t *)local_48;
     *(uint128_u *)(a1->f0x8_64 + 16) = *(uint128_t *)&local_48[16];
-    *(uint128_u *)(a1->f0x8_64 + 32) = *(uint128_t *)&local_48[32];
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint128_u *)(v6 + 32) = *(uint128_t *)&local_48[32];
+    return v6;
 }
 
 void sub_14082f210(struct s_140266500_0 *a1, void *a2, uint32_t a3)

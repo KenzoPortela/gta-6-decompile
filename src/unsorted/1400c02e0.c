@@ -18,7 +18,7 @@ int8_t sub_1400c02e0(struct s_1400c02e0_0 *a1)
     if (v2 == NULL || (v2->f0x17_8 & 4) == 0) {
         sub_1400c0340(&local_1c, v1);
         if ((int16_t)local_1c >= 0) {
-            ((int8_t (*)(FD_ANYARGS))sub_1400c0370)(a1,   &v3);
+            ((void (*)(FD_ANYARGS))sub_1400c0370)(a1,   &v3);
             return !(0.0f >= as_f32((uint32_t)v3));
         }
     }

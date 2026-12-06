@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/144d05aa0.h"
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140014c20.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/14003b570.h"
@@ -35,18 +35,22 @@ void sub_144d05aa0(uint64_t a1, struct s_144d05aa0_1 *a2, struct s_141126550_0 *
     struct s_144d05aa0_36 *v13;
     struct s_144d05aa0_44 *v14;
     struct s_144d05aa0_45 *v15;
-    void *v16, *v17, *v32, *v33, *v35, *v37, *v53, *v54, *v56, *v57, *v58, *v60;
+    void *v16, *v17, *v32, *v33, *v53, *v54, *v57, *v58;
     struct s_144d05aa0_46 *v21;
     struct s_144d05aa0_47 *v22;
     struct s_144d05aa0_48 *v24;
     struct s_144d05aa0_49 *v25;
     struct s_144d05aa0_50 *v26;
+    struct class_14663bde0 *v35;
+    struct class_14663bde0 *v37;
     struct s_144d05aa0_37 *v38;
     struct s_144d05aa0_38 *v39, *v41;
     struct s_144d05aa0_39 *v43;
     struct s_144d05aa0_40 *v45;
     struct s_144d05aa0_41 *v46;
     uint8_t v52;
+    struct class_14663bde0 *v56;
+    struct class_14663bde0 *v60;
     struct s_1412c7770_0 *v61;
     struct s_144d05aa0_52 *v62;
     struct s_144d05aa0_53 *v64;
@@ -176,18 +180,16 @@ void sub_144d05aa0(uint64_t a1, struct s_144d05aa0_1 *a2, struct s_141126550_0 *
                         sub_1412c7770(a4, &local_88);
                         v32 = (void *)(local_68 & 0xfffffffffffffffc);
                         v33 = v32 + 8;
-                        v34 = *(uint32_u *)v33;
-                        *(uint32_u *)v33 = v34 - 1;
+                        v34 = atomic_add32((uint64_t)v33, 0xffffffff);
                         if (v34 == 1) {
                             v35 = *(ptr_u *)&g_14abcc310;
-                            VCALL(v35, 12)(v35, v32);
+                            v35->vt->vf12__purecall(v35, v32);
                         }
                         v10 = (struct s_144d05aa0_51 *)(*(uint64_u *)local_90 & 0xfffffffffffffffc);
-                        v36 = v10->f0x8_32;
-                        v10->f0x8_32 = v36 - 1;
+                        v36 = atomic_add32((uint64_t)&v10->f0x8_32, 0xffffffff);
                         if (v36 == 1) {
                             v37 = *(ptr_u *)&g_14abcc310;
-                            VCALL(v37, 12)(v37, v10);
+                            v37->vt->vf12__purecall(v37, v10);
                             v10 = (struct s_144d05aa0_51 *)__clobbered_rdx;
                         }
                     }
@@ -249,19 +251,17 @@ void sub_144d05aa0(uint64_t a1, struct s_144d05aa0_1 *a2, struct s_141126550_0 *
                         v52 = *(uint8_t *)local_70;
                         v53 = (void *)(local_68 & 0xfffffffffffffffc);
                         v54 = v53 + 8;
-                        v55 = *(uint32_u *)v54;
-                        *(uint32_u *)v54 = v55 - 1;
+                        v55 = atomic_add32((uint64_t)v54, 0xffffffff);
                         if (v55 == 1) {
                             v56 = *(ptr_u *)&g_14abcc310;
-                            VCALL(v56, 12)(v56, v53);
+                            v56->vt->vf12__purecall(v56, v53);
                         }
                         v57 = (void *)(*(uint64_u *)local_90 & 0xfffffffffffffffc);
                         v58 = v57 + 8;
-                        v59 = *(uint32_u *)v58;
-                        *(uint32_u *)v58 = v59 - 1;
+                        v59 = atomic_add32((uint64_t)v58, 0xffffffff);
                         if (v59 == 1) {
                             v60 = *(ptr_u *)&g_14abcc310;
-                            VCALL(v60, 12)(v60, v57);
+                            v60->vt->vf12__purecall(v60, v57);
                         }
                         if (v52 == 0) break;
                         v39 = v41;

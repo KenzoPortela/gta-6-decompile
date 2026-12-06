@@ -5,7 +5,7 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/140090ca0.h"
 
-void sub_1440d5ec0(void *a1)
+uint64_t sub_1440d5ec0(void *a1)
 {
     uint32_t v1, v4, v5;
     uint64_t v2;
@@ -15,23 +15,26 @@ void sub_1440d5ec0(void *a1)
     v1 = *(uint32_u *)a1;
     v2 = (uint64_t)v1 & 0x1ffff;
     if (v2 == 0x1ffff) {
-        return;
+        return v2;
     }
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
-        return;
+        return v2;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-    if (((v4 >> 17) & 0x3ff) == v1 >> 22 && (v5 = v3->f0x30_32, (v4 & v5) == v5)) {
-        v6 = (void *)v3->f0x0_64;
-        if (v6 != NULL) {
-            sub_1440d5f30(v6 + (uint32_t)v2 * v3->f0x8_32); return;
+    if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
+        v5 = v3->f0x30_32;
+        if ((v4 & v5) == v5) {
+            v6 = (void *)v3->f0x0_64;
+            if (v6 != NULL) {
+                return sub_1440d5f30(v6 + (uint32_t)v2 * v3->f0x8_32);
+            }
         }
     }
-    return;
+    return v2;
 }
 
-void sub_1440d5f30(struct s_140090ca0_0 *a1)
+uint64_t sub_1440d5f30(struct s_140090ca0_0 *a1)
 {
-    sub_140090ca0(a1, 0, 0); return;
+    return sub_140090ca0(a1, 0, 0);
 }

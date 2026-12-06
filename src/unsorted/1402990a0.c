@@ -6,7 +6,7 @@
 
 void sub_1402990a0(uint32_t a1, struct s_142211310_1 *a2, struct s_1422116b0_0 *a3)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v4;
     void *v3;
     uint64_t local_30;
 
@@ -24,9 +24,10 @@ void sub_1402990a0(uint32_t a1, struct s_142211310_1 *a2, struct s_1422116b0_0 *
             }
             VCALL(v3, 2)(v3);
         }
-        if (v2 == 72) break;
         a2 = (void *)a2 + 72;
-        v2 = v2 - 72;
+        v4 = v2 - 72;
+        if (v2 == 72) break;
+        v2 = v4;
     }
     return;
 }

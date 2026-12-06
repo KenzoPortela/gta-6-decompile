@@ -155,18 +155,20 @@ int32_t class_146219fc0::vf86(struct s_1400016d0_33 *a2)
                             v34 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
                             v35 = v33 & 0x1ffff;
                             v36 = *(uint32_u *)(v34->f0x28_64 + ((uint64_t)v35 << 2));
-                            if ((~v36 & v34->f0x30_32) == 0 && (v36 & 0x7fe0000) == (v33 & 0xfffe0000)) {
-                                v37 = (void *)v34->f0x0_64;
-                                if (v37 != NULL) {
-                                    v38 = ((char *)(v37)) + v35 * v34->f0x8_32;
-                                    if (*(uint8_t *)(((char *)(v38)) + 48) == 3) {
-                                        v39 = (struct s_144ef62d0_0 *)sub_144e59150(*(uint32_u *)(((char *)(v38)) + 156));
-                                        if ((uint8_t)sub_144ef62d0(v39, 0) != 0) {
-                                            v40 = (struct s_140624d20_43 *)sub_144eb7510(((struct s_14019bd30_0 *)(v21->f0x650_64)), 402);
-                                            if (v40 != NULL && (v40->f0xd0_32 & 0x1fc0000) == 0xc0000) {
-                                                local_2c = 0;
-                                                sub_141312040(((struct s_141158110_0 *)(v40)), &local_2c, 0, 0);
-                                                return 68;
+                            if ((~v36 & v34->f0x30_32) == 0) {
+                                if ((v36 & 0x7fe0000) == (v33 & 0xfffe0000)) {
+                                    v37 = (void *)v34->f0x0_64;
+                                    if (v37 != NULL) {
+                                        v38 = ((char *)(v37)) + v35 * v34->f0x8_32;
+                                        if (*(uint8_t *)(((char *)(v38)) + 48) == 3) {
+                                            v39 = (struct s_144ef62d0_0 *)sub_144e59150(*(uint32_u *)(((char *)(v38)) + 156));
+                                            if ((uint8_t)sub_144ef62d0(v39, 0) != 0) {
+                                                v40 = (struct s_140624d20_43 *)sub_144eb7510(((struct class_146628a10 *)(v21->f0x650_64)), 402);
+                                                if (v40 != NULL && (v40->f0xd0_32 & 0x1fc0000) == 0xc0000) {
+                                                    local_2c = 0;
+                                                    sub_141312040(((struct s_141158110_0 *)(v40)), &local_2c, 0, 0);
+                                                    return 68;
+                                                }
                                             }
                                         }
                                     }

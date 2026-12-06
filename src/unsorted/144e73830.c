@@ -98,8 +98,7 @@ void sub_144e73830(void *a1, struct s_144e73830_1 *a2)
         v18 = v17;
     } else {
         v19 = (uint32_t)sub_144f244b0((uint8_t)v16->f0x54_32, (uint32_t)(v17 + 1) & 0xf);
-        v20 = v16->f0x50_32;
-        v16->f0x50_32 = (uint32_t)v17 == v20 ? v19 : v20;
+        v20 = atomic_cas32((uint64_t)&v16->f0x50_32, (uint32_t)v17, v19);
         v18 = v19;
     }
     v21 = sub_144f244b0((uint8_t)v16->f0x54_32, v18 & 0xf);

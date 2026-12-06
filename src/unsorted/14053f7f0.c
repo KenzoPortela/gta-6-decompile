@@ -16,17 +16,15 @@ int8_t sub_14053f7f0(struct s_14053f7f0_0 *a1, void *a2)
     if ((uint8_t)v1 != 0) {
         v1 = sub_140638300(a1);
     }
-    v2 = a1->f0x15e8_8;
-    a1->f0x15e8_8 = 1;
+    v2 = atomic_xchg8((uint64_t)&a1->f0x15e8_8, 1);
     if (v2 == 1) {
         v3 = v2;
     } else {
         v4 = *(v256_u *)a2;
         *(v256_u *)((void *)a1 + 32) = *(v256_u *)(a2 + 32);
         *(v256_u *)a1 = v4;
-        v5 = a1->f0x15e8_8;
+        v5 = atomic_cas8((uint64_t)&a1->f0x15e8_8, 1, 2);
         v6 = v5 == 1;
-        a1->f0x15e8_8 = v6 ? 2 : v5;
         v3 = v6 ? (v1 & 0xffffffffffffff00) | 1 : (v1 & 0xffffffffffffff00) | v5;
     }
     return v3;

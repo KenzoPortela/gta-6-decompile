@@ -9,11 +9,11 @@
 void sub_145488b40(struct s_145488b40_0 *a1, void *a2, uint64_t a3, uint128_t a4)
 {
     uint128_t v1, v7, v8, v9, v10, v11, v12, v13;
-    uint64_t v2, v4, v5, v15, v16, v22;
+    uint64_t v2, v4, v5, v15, v16, v21, v23;
     struct s_14515e360_0 *v3;
-    void *v6, *v14, *v17, *v18, *v20, *v21, *v25;
+    void *v6, *v14, *v17, *v18, *v20, *v22, *v26;
     uint16_t v19;
-    uint32_t v23, v24, v26;
+    uint32_t v24, v25, v27;
     uint64_t local_100;
     uint128_t local_f8;
     uint8_t local_e8[32];
@@ -69,19 +69,20 @@ void sub_145488b40(struct s_145488b40_0 *a1, void *a2, uint64_t a3, uint128_t a4
         return;
     }
     v20 = (void *)a1->f0xb00_64;
-    v21 = *(ptr_u *)(*(uint64_u *)&g_14abbf348 + 40);
-    v22 = 0;
+    v21 = (uint32_t)v19 << 6;
+    v22 = *(ptr_u *)(*(uint64_u *)&g_14abbf348 + 40);
     v23 = 0;
+    v24 = 0;
     do {
-        v24 = *(uint32_u *)(v20 + v22 + 32);
-        v25 = v21 + ((uint32_t)(uint16_t)v24 << 4);
-        if (*(uint16_u *)(v25 + 8) == (uint16_t)(v24 >> 16) && *(uint64_u *)v25 != 0) {
-            v26 = v23 + 1;
-            a1->f0xb1e_16 = v26;
+        v25 = *(uint32_u *)(v20 + v23 + 32);
+        v26 = v22 + ((uint32_t)(uint16_t)v25 << 4);
+        if (*(uint16_u *)(v26 + 8) == (uint16_t)(v25 >> 16) && *(uint64_u *)v26 != 0) {
+            v27 = v24 + 1;
+            a1->f0xb1e_16 = v27;
             a1->f0xb20_32 = 4;
-            v23 = v26;
+            v24 = v27;
         }
-        v22 = v22 + 64;
-    } while ((uint32_t)v19 << 6 != v22);
+        v23 = v23 + 64;
+    } while (v21 != v23);
     return;
 }

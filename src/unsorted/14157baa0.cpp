@@ -20,9 +20,9 @@ int8_t class_1465addd0::vf31(struct class_146719da0 *a2)
     if (v1 != NULL) {
         a2->f0x10_32 = v1->f0x10_32;
         a2->f0x8_64 = v1->f0x8_64;
-        *(uint128_t *)(((char *)((void *)a2)) + 32) = *(uint128_t *)(((char *)((void *)v1)) + 32);
+        *(uint128_t *)((void *)a2 + 32) = *(uint128_t *)((void *)v1 + 32);
         a2->f0x30_32 = v1->f0x30_32;
-        sub_141cf2d90(((char *)((void *)a2)) + 64, ((void *)(v1->f0x40_64)));
+        sub_141cf2d90((void *)a2 + 64, v1->f0x40_64);
     } else {
         v1 = (struct s_14157baa0_32 *)this->f0x278_64;
         if (v1 == NULL) {
@@ -31,7 +31,7 @@ int8_t class_1465addd0::vf31(struct class_146719da0 *a2)
         a2->f0x10_32 = v1->f0x10_32;
         a2->f0x8_64 = v1->f0x8_64;
         a2->f0x30_32 = v1->f0x30_32;
-        *(uint128_t *)(((char *)((void *)a2)) + 32) = *(uint128_t *)(((char *)((void *)v1)) + 32);
+        *(uint128_t *)((void *)a2 + 32) = *(uint128_t *)((void *)v1 + 32);
         v2 = (void *)v1->f0x40_64;
         v3 = (struct class_146694670 *)a2->f0x40_64;
         if (v2 == NULL) {
@@ -52,6 +52,6 @@ int8_t class_1465addd0::vf31(struct class_146719da0 *a2)
     }
     v4 = v1->f0x68_32;
     a2->f0x68_32 = v4;
-    *(v256_u *)(((char *)((void *)a2)) + 72) = *(v256_u *)(((char *)((void *)v1)) + 72);
+    *(v256_u *)((void *)a2 + 72) = *(v256_u *)((void *)v1 + 72);
     return 1;
 }

@@ -5,7 +5,6 @@
 #include "unsorted/1400c2400.h"
 #include "unsorted/14012c2f0.h"
 #include "unsorted/1401bd830.h"
-#include "unsorted/1406f0740.h"
 #include "unsorted/1406f66a0.h"
 #include "unsorted/14108e940.h"
 #include "unsorted/145273380.h"
@@ -17,10 +16,10 @@ void sub_14572cd50(struct s_14572cd50_0 *a1)
 
     v1 = (struct s_14572cd50_32 *)a1->f0x90_64;
     while (v1 != NULL) {
-        sub_14572cdc0(((struct s_1406f0c70_33 *)(v1)));
+        sub_14572cdc0(v1);
         v1 = (struct s_14572cd50_32 *)v1->f0x0_64;
     }
-    sub_1410903a0(((struct s_1401438b0_32 *)(a1)));
+    sub_1410903a0(a1);
     a1->f0x30_8 = a1->f0x30_8 & 0xed;
     return;
 }
@@ -30,21 +29,21 @@ void class_146521200::sub_14572cd90(void *a2)
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a2;
-    sub_1406f66a0(((struct class_1465fa9f0 *)(this)), &local_18);
+    sub_1406f66a0(this, &local_18);
     this->f0x2a0_32 = 0;
     return;
 }
 
-float sub_14572cdc0(struct s_14572cdc0_0 *a1)
+void sub_14572cdc0(struct s_14572cdc0_0 *a1)
 {
     struct s_14572cdc0_32 *v1;
     uint64_t v2;
     struct s_14572cdc0_33 *v3;
-    float v4, v6;
+    float v4;
     struct s_14572cdc0_34 *v5;
     uint8_t local_38[8];
 
-    v1 = ((struct s_1401bd830_32 *)(*(ptr_u *)&g_14a9b33c0));
+    v1 = *(ptr_u *)&g_14a9b33c0;
     v2 = v1->f0x10_64 & a1->f0x70_64;
     if (v2 >= v1->f0x18_32) {
         v2 = 0;
@@ -57,15 +56,14 @@ float sub_14572cdc0(struct s_14572cdc0_0 *a1)
         if (v5 == NULL || v5->f0xd8_16 == 0) {
             v4 = 3.0f;
         } else {
-            sub_145274580(((void *)(v5->f0xd0_64)), local_38, 0);
+            sub_145274580(v5->f0xd0_64, local_38, 0);
             v4 = *(float_u *)&local_38[4];
         }
     }
-    v6 = (a1->f0x1c_f32 - a1->f0x90_f32) / v4;
-    a1->f0x10c_f32 = v6;
+    a1->f0x10c_f32 = (a1->f0x1c_f32 - a1->f0x90_f32) / v4;
     a1->f0xb4_8 = a1->f0xb4_8 | 0xc;
     a1->f0x100_32 = (a1->f0x100_32 & 0xffffffee) | 0x10;
-    return v6;
+    return;
 }
 
 uint64_t sub_14572ce90(int32_t a1)
@@ -76,5 +74,5 @@ uint64_t sub_14572ce90(int32_t a1)
     if (v1 == NULL) {
         return 0;
     }
-    return ((uint64_t)(sub_1410903d0(v1->f0x4_32)));
+    return sub_1410903d0(v1->f0x4_32);
 }

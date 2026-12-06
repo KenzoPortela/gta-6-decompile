@@ -35,7 +35,7 @@ struct s_1400016d0_33;
 extern uint64_t g_14a4a03f8;
 
 int8_t sub_140cde150(struct s_140cde150_0 *a1);
-int8_t sub_140cde330(struct s_140cde330_0 *a1);
+int8_t sub_140cde330(struct s_140cde330_0 *a1, uint64_t a2);
 void sub_140cde400(struct s_140cde400_0 *a1);
 
 #ifdef __cplusplus

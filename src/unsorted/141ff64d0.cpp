@@ -8,7 +8,7 @@ int8_t class_1463c7440::vf28()
 {
     bool v1;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = this->f0x290_64 == 0;
     sub_144ecf9b0();
     return v1;

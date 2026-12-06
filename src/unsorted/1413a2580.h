@@ -230,7 +230,7 @@ void sub_1413a28c0(struct class_1466cd920 *a1);
 void sub_1413a29d0(struct class_1466cd920 *a1, struct s_1413a29d0_1 *a2);
 int8_t sub_1413a2b00(uint32_t a1);
 int8_t sub_1413a2b90(struct s_1413a2b90_0 *a1, struct s_1413a2b90_1 *a2, void *a3);
-void sub_1413a2ce0(void *a1);
+uint64_t sub_1413a2ce0(void *a1);
 int8_t sub_1413a2cf0(struct class_1466cd920 *a1, void *a2);
 int8_t sub_1413a2e40(struct s_14505a210_0 *a1, struct s_1413a2e40_1 *a2);
 void sub_1413a2ef0(struct s_1413a2ef0_0 *a1, void *a2, void *a3);

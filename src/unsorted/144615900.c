@@ -17,7 +17,7 @@ struct class_146641dc8 *sub_144615900(struct class_146641dc8 *a1, uint32_t a2)
         }
     }
     if (a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 96);
     }
     return a1;
 }

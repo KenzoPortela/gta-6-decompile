@@ -14,8 +14,8 @@ struct s_140ea9c60_2;
 struct s_1402bc1e0_32;
 struct s_144548320_0;
 
-void sub_144d87ac0(uint64_t a1, struct s_144d87ac0_1 *a2, struct s_144d87ac0_2 *a3, struct s_1412c7770_0 *a4, uint64_t a5, uint64_t a6);
-void sub_144d87b40(uint64_t a1, struct s_144d87ac0_1 *a2, struct s_144d87ac0_2 *a3, struct s_1412c7770_0 *a4, uint64_t a5, uint64_t a6);
+uint64_t sub_144d87ac0(uint64_t a1, struct s_144d87ac0_1 *a2, struct s_144d87ac0_2 *a3, struct s_1412c7770_0 *a4, uint64_t a5, uint64_t a6);
+uint64_t sub_144d87b40(uint64_t a1, struct s_144d87ac0_1 *a2, struct s_144d87ac0_2 *a3, struct s_1412c7770_0 *a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

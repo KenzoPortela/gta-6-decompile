@@ -20,7 +20,7 @@ int32_t class_146264e70::vf86(struct s_1400016d0_33 *a2)
     if ((uint32_t)v1 > 7) {
         return v1;
     }
-    v2 = (struct s_1426be110_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v2 = (struct s_1426be110_32 *)sub_145245780(this);
     if (v2 == NULL) {
         v1 = 333;
     } else if ((void *)v2 == a2) {

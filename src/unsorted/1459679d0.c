@@ -52,7 +52,7 @@ void sub_1459679d0(struct s_1459679d0_0 *a1, struct s_1459679d0_1 *a2)
         if (v15 == NULL) {
             return;
         }
-        if ((uint8_t)VCALL(v15, 1)(v15, 2, v9, (uint32_t)v10)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v15, 1))(v15, 2, v9, (uint32_t)v10)   == 0) {
             return;
         }
         v16 = v15->f0xd8_16;

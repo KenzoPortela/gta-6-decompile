@@ -31,7 +31,7 @@ extern uint64_t g_146b72158;
 void sub_143632b60(struct s_143632b60_0 *a1);
 struct class_14659e650 *sub_143632ca0(void);
 struct class_14659e650 *sub_143632cb0(void);
-void sub_143632cc0(void);
+void *sub_143632cc0(void);
 void sub_143632cf0(uint64_t a1, void *a2);
 void sub_143632d00(uint64_t a1, struct s_143632b60_0 *a2);
 void *sub_143632d10(void *a1);

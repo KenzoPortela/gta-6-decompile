@@ -31,11 +31,10 @@ void sub_144348870(void)
 
     v1 = *(ptr_u *)&g_149aae590;
     if (v1 != NULL) {
-        v2 = v1->f0x20_32;
-        v1->f0x20_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x20_32, 0xffffffff);
         if (v2 == 1) {
             sub_14521d280(v1);
-            sub_144d9c130(v1); return;
+            sub_144d9c130(v1, 72); return;
         }
     }
     return;
@@ -48,11 +47,10 @@ void sub_1443488b0(void)
 
     v1 = *(ptr_u *)&g_149aae598;
     if (v1 != NULL) {
-        v2 = v1->f0x30_32;
-        v1->f0x30_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1); return;
+            sub_144d9c130(v1, 64); return;
         }
     }
     return;

@@ -7,7 +7,7 @@
 #include "unsorted/144c6bfb0.h"
 #include "unsorted/14544ed30.h"
 
-void class_146712660::vf44()
+uint64_t class_146712660::vf44()
 {
     uint64_t v1, v2;
     uint32_t v3;
@@ -21,6 +21,6 @@ void class_146712660::vf44()
     if (v4->f0x48_32 == 0 && (v4->f0x54_8 & 0x20) != 0) {
         this->f0x80_32 = v3 | 0x20;
     }
-    sub_140a21bd0(((char *)((void *)this)) + 152);
-    sub_140c92be0(((struct class_146707380 *)(this)), 1); return;
+    sub_140a21bd0((void *)this + 152);
+    return sub_140c92be0(this, 1);
 }

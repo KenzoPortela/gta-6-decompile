@@ -91,7 +91,7 @@ struct s_144f56950_0;
 struct s_144f56950_1;
 struct s_140005a50_0;
 
-uint64_t sub_144f56950(struct s_144f56950_0 *a1, struct s_144f56950_1 *a2, uint32_t a3, struct s_144f56950_3 *a4);
+void sub_144f56950(struct s_144f56950_0 *a1, struct s_144f56950_1 *a2, uint32_t a3, struct s_144f56950_3 *a4);
 
 #ifdef __cplusplus
 }

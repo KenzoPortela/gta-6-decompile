@@ -4,8 +4,8 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140003730.h"
 #include "unsorted/140003c30.h"
+#include "unsorted/140007980.h"
 #include "unsorted/140080df0.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1401ad270.h"
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/1401ef030.h"
@@ -151,7 +151,7 @@ L_b13:
                             v30 = (struct s_1412792e0_35 *)v29->f0x10_64;
                             if (v30 == NULL) {
                                 v21 = 0;
-                            } else if ((uint8_t)VCALL(v30, 0)(v30, 5, v27, v26)   == 0 || v30->f0x100_16 == 0) {
+                            } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v30, 0))(v30, 5, v27, v26)   == 0 || v30->f0x100_16 == 0) {
                                 v21 = 0;
                             } else {
                                 v31 = *(ptr_u *)v30->f0xf8_64;

@@ -8,6 +8,6 @@ int8_t sub_1400bcdb0(void *a1, void *a2)
     bool v2;
 
     v1 = VCALL(a1, 6)(a1);
-    v2 = (uint32_t)v1 == (uint32_t)VCALL(a2, 6)(a2);
+    v2 = (uint32_t)v1 == ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 6))(a2);
     return v2;
 }

@@ -73,7 +73,7 @@ int32_t sub_140fa0e60(struct s_140fa0e60_0 *a1)
         if (v12 == NULL) goto continue_b17;
         v13 = (struct s_140fa0e60_35 *)v12->f0x8_64;
         if (v13->f0x29_8 != 0) goto continue_b17;
-        if ((uint8_t)VCALL(v13, 1)(v13, 0x6b0c8129, v11)   == 0) goto continue_b17;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 1))(v13, 0x6b0c8129, v11)   == 0) goto continue_b17;
         if ((uint8_t)sub_140579030(v12) == 0) goto continue_b17;
         v14 = (struct class_146600350 *)v13->f0x20_64;
         if (v14 == NULL) break;

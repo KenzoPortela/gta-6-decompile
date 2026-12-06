@@ -4,20 +4,20 @@
 #include "unsorted/140014650.h"
 #include "unsorted/1401175d0.h"
 
-void sub_143ef6f80(struct s_143ef6f80_0 *a1, float a2)
+struct s_143ef6f80_16 *sub_143ef6f80(struct s_143ef6f80_0 *a1, float a2)
 {
-    struct s_143ef6f80_32 *v1;
+    struct s_143ef6f80_16 *v1;
     float v2, v3, v4;
 
-    v1 = (struct s_143ef6f80_32 *)a1->f0x18_64;
+    v1 = (struct s_143ef6f80_16 *)a1->f0x18_64;
     v2 = v1->f0x48_f32;
     v3 = v1->f0x4c_f32;
     v4 = v3 - v2;
     a1->f0x8_f32 = f32_fma(a2, as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)!(v2 <= v3), (uint128_t)as_u32(v4 + 1.0f), (uint128_t)as_u32(v4))), v2);
-    return;
+    return v1;
 }
 
-void sub_143ef6fb0(void *a1)
+struct s_143ef6f80_16 *sub_143ef6fb0(void *a1)
 {
     struct s_143ef6fb0_32 *v1;
     uint64_t v2, v4, v5;
@@ -37,6 +37,5 @@ void sub_143ef6fb0(void *a1)
             v3 = (struct s_143ef6fb0_33 *)local_8;
         }
     }
-    sub_143ef6f80(v3->f0x10_64, v1->f0x8_32);
-    return;
+    return (struct s_143ef6f80_16 *)sub_143ef6f80(v3->f0x10_64, v1->f0x8_32);
 }

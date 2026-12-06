@@ -15,7 +15,7 @@ void sub_140986b90(void *a1, struct s_140986b90_1 *a2, void *a3, uint64_t a4, ui
     local_48 = 0;
     v2 = (void *)a2->f0x0_64;
     v3 = VCALL(v2, 52)(v2, a2->f0x8_32);
-    if ((uint8_t)VCALL(a3, 2)(a3, (uint32_t)v3, a4, v1, &local_48)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 2))(a3, (uint32_t)v3, a4, v1, &local_48)   != 0) {
         sub_14032bb40(a1, a2, &local_48, a6, 0x3f800000);
     }
     return;

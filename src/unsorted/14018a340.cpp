@@ -33,7 +33,8 @@ void class_14652baf0::vf10(struct s_140071fe0_1 *a2)
         v6 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
         v7 = v5 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-        if ((~v8 & v6->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_b9;
+        if ((~v8 & v6->f0x30_32) != 0) goto continue_b9;
+        if ((v8 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_b9;
         v9 = (void *)v6->f0x0_64;
         if (v9 == NULL) goto continue_b9;
         v10 = ((char *)(v9)) + v7 * v6->f0x8_32;

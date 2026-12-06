@@ -31,10 +31,12 @@ void sub_142ee0ad0(struct s_142ee0ad0_0 *a1, struct s_142ee0ad0_1 *a2)
             v6 = v2 & 0xfffe0000;
             if ((v5 & 0x7fe0000) == v6) {
                 v7 = v4 * r8->f0x8_32 + r8->f0x0_64;
-                ((fn_t)v1)(((uint64_t)a1 + 15) & 0xfffffffffffffff0, v7, r8, v6); return;
+                v3 = v6;
+                ((fn_t)v1)(((uint64_t)a1 + 15) & 0xfffffffffffffff0, v7, r8, v3); return;
             }
             v3 = v6;
         }
     }
-    ((fn_t)v1)(((uint64_t)a1 + 15) & 0xfffffffffffffff0, 0, r8, v3); return;
+    v7 = 0;
+    ((fn_t)v1)(((uint64_t)a1 + 15) & 0xfffffffffffffff0, v7, r8, v3); return;
 }

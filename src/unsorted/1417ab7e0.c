@@ -5,33 +5,31 @@
 #include "unsorted/14052fa30.h"
 #include "unsorted/140591410.h"
 
-void sub_1417ab7e0(struct s_1417ab7e0_0 *a1, uint64_t a2)
+uint64_t sub_1417ab7e0(struct s_1417ab7e0_0 *a1, uint64_t a2)
 {
     struct s_1417ab7e0_32 *v1;
     struct s_1417ab850_1 *v2;
     void *v3;
     uint64_t v4;
-    uint8_t v5;
 
     v1 = (struct s_1417ab7e0_32 *)a1->f0x228_64;
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (struct s_1417ab850_1 *)v1->f0x8_64;
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v3 = (void *)a1->f0x230_64;
     v4 = VCALL(v3, 9)(v3, v1->f0x1c_8);
     if ((uint8_t)v4 == 0) {
-        v5 = 2;
+        v1 = (struct s_1417ab7e0_32 *)((v4 & 0xffffffffffffff00) | 2);
     } else {
         sub_1417ab850(a1, v2, a1->f0x240_32);
-        sub_140591bf0(a1, __noarg, -1.0f);
-        v5 = 1;
+        v1 = (struct s_1417ab7e0_32 *)((sub_140591bf0(a1, __noarg, -1.0f) & 0xffffffffffffff00) | 1);
     }
-    a1->f0x244_8 = v5;
-    return;
+    a1->f0x244_8 = (uint8_t)(uint64_t)v1;
+    return (uint64_t)v1;
 }
 
 void sub_1417ab850(struct s_1417ab850_0 *a1, struct s_1417ab850_1 *a2, float a3)

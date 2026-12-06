@@ -45,6 +45,7 @@ struct s_142d1d870_0 {
 _Static_assert(sizeof(struct s_142d1d870_0) == 89, "");
 
 struct class_14659e650;
+struct s_14122a900_0;
 struct s_1412db420_34;
 struct s_142d1d6b0_0;
 struct s_1416aa870_32;
@@ -59,13 +60,13 @@ void sub_142d1d610(void *a1, uint16_t a2);
 void sub_142d1d660(uint64_t a1, uint16_t a2);
 void sub_142d1d6b0(struct s_142d1d6b0_0 *a1);
 struct class_14659e650 *sub_142d1d750(void);
-void sub_142d1d760(void);
+struct s_14122a900_0 *sub_142d1d760(void);
 void sub_142d1d790(uint64_t a1, struct s_142d1d790_1 *a2);
 struct class_14659e650 *sub_142d1d7a0(void);
-void sub_142d1d7b0(void);
+struct s_142d1d870_0 *sub_142d1d7b0(void);
 void sub_142d1d7e0(uint64_t a1, struct s_142d1d870_0 *a2);
 void sub_142d1d7f0(uint64_t a1, struct s_142d1d6b0_0 *a2);
-void sub_142d1d800(struct s_142d1d800_0 *a1);
+int32_t sub_142d1d800(struct s_142d1d800_0 *a1);
 struct s_142d1d870_0 *sub_142d1d870(struct s_142d1d870_0 *a1);
 
 #ifdef __cplusplus

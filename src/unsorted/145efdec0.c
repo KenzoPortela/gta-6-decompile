@@ -5,9 +5,9 @@
 #include "unsorted/140004810.h"
 #include "unsorted/142205bd0.h"
 
-void sub_145efdec0(void)
+uint64_t sub_145efdec0(void)
 {
     *(ptr_u *)&g_149891468 = (void *)sub_140004810;
     *(ptr_u *)&g_149891470 = (void *)sub_142209bf0;
-    return;
+    return (uint64_t)sub_140004810;
 }

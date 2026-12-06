@@ -29,7 +29,7 @@ int32_t class_146619bd0::vf4(struct s_14004dc20_0 *a2)
         v4 = (void *)v2->f0x138_64;
         if ((uint8_t)sub_140d8a980(v4, v3) == 0) {
             v5 = (uint32_t)sub_1413dadb0(v4, v3);
-            v6 = (uint32_t)sub_14307f6e0(((struct class_1463c0040 *)(v2->f0x1e0_64)), v2->f0x3f0_64);
+            v6 = (uint32_t)sub_14307f6e0(v2->f0x1e0_64, v2->f0x3f0_64);
             return ((uint64_t)v5 & 0xffffffffffffff00) | ((v6 - v5 == 1) & (v6 != 0));
         }
     }

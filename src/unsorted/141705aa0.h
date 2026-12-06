@@ -63,9 +63,9 @@ void sub_141705aa0(uint64_t a1, struct s_141705aa0_1 *a2, struct s_141705aa0_2 *
 int8_t sub_141705e70(uint32_t a1);
 int32_t sub_141705eb0(void);
 void sub_141705ec0(struct s_141705ec0_0 *a1, uint32_t a2, uint32_t a3);
-void sub_141705f10(struct s_141705f10_0 *a1, int32_t a2, int32_t a3);
+uint64_t sub_141705f10(struct s_141705f10_0 *a1, int32_t a2, int32_t a3);
 void sub_141705f70(struct s_14532e230_0 *a1, struct s_145224ba0_1 *a2);
-void sub_141705fc0(struct s_140eef6b0_0 *a1, struct s_145224ba0_1 *a2);
+uint64_t sub_141705fc0(struct s_140eef6b0_0 *a1, struct s_145224ba0_1 *a2);
 void sub_141706000(struct s_141706000_0 *a1, struct s_141706000_1 *a2, uint32_t a3, uint32_t a4);
 void *sub_141706240(struct s_141706240_0 *a1);
 

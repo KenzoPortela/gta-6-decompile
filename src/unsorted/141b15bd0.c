@@ -19,13 +19,13 @@
 
 void sub_141b15bd0(struct s_141b15bd0_0 *a1)
 {
-    uint64_t v1, v4, v7, v10;
+    uint64_t v1, v4, v8, v11;
     struct s_141b15bd0_32 *v2;
-    uint32_t v3;
-    struct s_141b15bd0_33 *v5;
-    void *v6;
-    struct s_14079e350_0 *v8;
-    struct s_140d347e0_0 *v9;
+    uint32_t v3, v5;
+    struct s_141b15bd0_33 *v6;
+    void *v7;
+    struct s_14079e350_0 *v9;
+    struct s_140d347e0_0 *v10;
     uint32_t local_12c;
     uint8_t local_128[128];
     uint8_t local_a8[64];
@@ -48,27 +48,28 @@ void sub_141b15bd0(struct s_141b15bd0_0 *a1)
     v3 = v2->f0x4_32 + 1;
     v4 = 0xffffffffffffff40;
     for (;;) {
+        v5 = v3 - 1;
         if (v3 == 1) {
-            v5 = (void *)v2 + 96;
+            v6 = (void *)v2 + 96;
             break;
         }
-        v6 = (void *)v2->f0x8_64;
-        v7 = v4 + 192;
-        if (*(uint32_u *)(v6 + v4 + 336) == 664) {
-            v5 = v6 + v7;
+        v7 = (void *)v2->f0x8_64;
+        v8 = v4 + 192;
+        if (*(uint32_u *)(v7 + v4 + 336) == 664) {
+            v6 = v7 + v8;
             break;
         }
-        v3 = v3 - 1;
-        v4 = v7;
+        v3 = v5;
+        v4 = v8;
     }
     sub_1403c9020(local_a8);
-    if (v5->f0x94_32 != -1) {
-        sub_14079e350((void *)a1 + 64, v5);
-        v8 = (struct s_14079e350_0 *)a1->f0x40_64;
-        v9 = *(ptr_u *)&g_148fdce30;
-        sub_141f8b320(local_128, (int8_t)a1->f0x4f_8 < 0 ? (uint64_t)&a1->f0x40_64 : (v8 != NULL ? (uint64_t)v8 : (uint64_t)&g_14678d1bb));
-        ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(13, local_128,   &v10);
-        sub_140d347e0(v9, &local_12c, v10);
+    if (v6->f0x94_32 != -1) {
+        sub_14079e350((void *)a1 + 64, v6);
+        v9 = (struct s_14079e350_0 *)a1->f0x40_64;
+        v10 = *(ptr_u *)&g_148fdce30;
+        sub_141f8b320(local_128, (int8_t)a1->f0x4f_8 < 0 ? (uint64_t)&a1->f0x40_64 : (v9 != NULL ? (uint64_t)v9 : (uint64_t)&g_14678d1bb));
+        sub_144f66800(13, local_128,   &v11);
+        sub_140d347e0(v10, &local_12c, v11);
         a1->f0x50_32 = local_12c;
     }
     return;

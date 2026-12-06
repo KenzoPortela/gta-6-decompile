@@ -38,7 +38,7 @@ L_b8:
     if ((uint8_t)sub_1450e1330(v3, 107) == 0) {
         return;
     }
-    v4 = (struct s_142077cb0_34 *)sub_143b04ea0(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
+    v4 = (struct s_142077cb0_34 *)sub_143b04ea0(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156), 107);
     if (v4 != NULL && (v4->f0x70_8 & 8) == 0) {
         if (v1 > 10.0f) {
             a1->f0x2b4_32 = 0x41200000;

@@ -36,7 +36,7 @@ int32_t sub_1454ba180(struct s_1454ba180_0 *a1)
                 if (v6 == NULL) {
                     return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
                 }
-                ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v6->f0x20_64,   &v7);
+                sub_144ee9db0(v6->f0x20_64,   &v7);
                 if (!f32_lessgreater(as_f32((uint32_t)v7), 1.0f) && !f32_unordered(as_f32((uint32_t)v7), 1.0f)) {
                     return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
                 }

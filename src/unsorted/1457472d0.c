@@ -65,9 +65,9 @@ void sub_1457473f0(void *a1, uint8_t a2, struct s_14123ed60_1 *a3, void *a4, uin
     return;
 }
 
-uint128_t sub_145747490(struct s_145747490_0 *a1, void *a2)
+void sub_145747490(struct s_145747490_0 *a1, void *a2)
 {
-    uint128_t v1, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
+    uint128_t v1, v3, v4, v5, v6, v7, v8, v9, v10, v11;
     void *v2;
     uint128_t local_28;
 
@@ -88,7 +88,6 @@ uint128_t sub_145747490(struct s_145747490_0 *a1, void *a2)
             local_28 = v_shuffle32x4(v_shuffle32x4(v7, v_fmuladd32x4(v_fneg32x4(v10), u128(0x4200000042000000, 0x4200000042000000), v9), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v11, v11, 0, 0, 0, 0), v3), 0, 1, 2, 7);
         }
     }
-    v12 = local_28;
-    *(uint128_t *)a2 = v12;
-    return v12;
+    *(uint128_t *)a2 = local_28;
+    return;
 }

@@ -4,8 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/14102d7c0.h"
-#define s_14102d610_0 s_14042cb00_32
-#define s_14102d700_0 s_14042cb00_32
 #define s_14102d470_32 s_14050c330_0
 #define s_14102d630_0 s_14050c330_0
 #define s_14102d470_1 s_14052fd40_0
@@ -53,7 +51,7 @@ _Static_assert(sizeof(struct class_1461b5af0_vtbl) == 280, "");
     };
 struct class_1461b4fa0 { union { struct class_1461b4fa0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461b4fa0 
 #ifdef __cplusplus
-struct class_1461b4fa0 * ctor(); struct class_1461b4fa0 * deleting_dtor(uint32_t a2); uint64_t vf1(void *a2); void dtor(); void sub_14530df70(struct s_14050c330_0 *a2); void vf13(); void vf14(); void vf15(); void vf8(struct s_14102d320_1 *a2);
+struct class_1461b4fa0 * ctor(); struct class_1461b4fa0 * deleting_dtor(uint32_t a2); uint64_t dtor(); uint64_t vf1(void *a2); void sub_14530df70(struct s_14050c330_0 *a2); void vf13(); void vf14(); void vf15(); void vf8(struct s_14102d320_1 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461b4fa0) == 208, "");
@@ -81,7 +79,7 @@ _Static_assert(sizeof(struct class_1461b4fa0) == 208, "");
     };
 struct class_1461b5af0 { union { struct class_1461b5af0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461b5af0 
 #ifdef __cplusplus
-int8_t vf26(int32_t a2, int32_t a3); int8_t vf28(); int8_t vf30(); struct class_1461b5af0 * ctor(); uint64_t vf25(struct s_1400ba990_41 *a2); void * vf5(void *a2); void sub_1415b9130(); void sub_145774220(); void vf13(); void vf14(); void vf15(); void vf7(); void vf8(struct s_14102d320_1 *a2);
+int8_t vf26(int32_t a2, int32_t a3); int8_t vf28(); int8_t vf30(); struct class_1461b5af0 * ctor(); uint64_t sub_145774220(); uint64_t vf14(); uint64_t vf15(); uint64_t vf25(struct s_1400ba990_41 *a2); uint64_t vf7(); void * vf5(void *a2); void sub_1415b9130(); void vf13(); void vf8(struct s_14102d320_1 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461b5af0) == 231, "");
@@ -99,6 +97,8 @@ struct s_14102d740_32 {
 _Static_assert(sizeof(struct s_14102d740_32) == 4912, "");
 #define s_14102d470_0 class_1461b4fa0
 #define s_14102d740_0 class_1461b4fa0
+#define s_14102d610_0 class_146568900
+#define s_14102d700_0 class_146568900
 
 struct class_1461b4fa0;
 struct class_1461b5af0;
@@ -107,18 +107,20 @@ struct s_140669d40_32;
 struct s_14102d320_1;
 struct s_14102d320_1;
 struct s_14052fd40_0;
-struct s_14042cb00_32;
+#define s_14102d610_0 class_146568900
+struct class_146568900;
 struct s_14050c330_0;
 struct s_140008a30_3;
-struct s_14042cb00_32;
+#define s_14102d700_0 class_146568900
+struct class_146568900;
 
 void sub_14102d460(void *a1);
 void sub_14102d470(struct class_1461b4fa0 *a1, struct s_14102d470_1 *a2);
 int8_t sub_14102d610(struct s_14102d610_0 *a1);
-double sub_14102d630(struct s_14102d630_0 *a1, void *a2, void *a3);
+void sub_14102d630(struct s_14102d630_0 *a1, void *a2, void *a3);
 void sub_14102d650(struct s_14080b2c0_0 *a1, struct s_14102d650_1 *a2);
 void sub_14102d6a0(struct s_14102d700_0 *a1, void *a2, uint128_t a3, uint128_t a4, uint64_t a5, uint32_t a6);
-uint128_t sub_14102d700(struct s_14102d700_0 *a1, void *a2, void *a3, void *a4, uint32_t a5);
+void sub_14102d700(struct s_14102d700_0 *a1, void *a2, void *a3, void *a4, uint32_t a5);
 void sub_14102d740(struct class_1461b4fa0 *a1, struct s_14052fd40_0 *a2);
 void *sub_14102d7a0(uint64_t a1);
 

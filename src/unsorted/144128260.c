@@ -15,9 +15,9 @@
 void sub_144128260(struct s_144128260_0 *a1)
 {
     uint32_t v1, v4, v5, v6;
-    uint64_t v2, v8, v12, v14, v15;
+    uint64_t v2, v8, v12, v14, v16;
     struct s_144128260_32 *v3;
-    void *v7, *v9, *v10;
+    void *v7, *v9, *v10, *v15;
     uint8_t v11;
     struct s_1404cc440_0 *v13;
     uint32_t local_1ec;
@@ -65,14 +65,15 @@ void sub_144128260(struct s_144128260_0 *a1)
         v14 = sub_1452cd000(v13, 0xe41402ca);
     }
     if (v14 != 0) {
+        v15 = (void *)(v14 + 104);
         sub_1407d1e30(local_1e8);
         local_1ec = 0x8df15f8f;
-        sub_140a51a70(v14 + 104, &local_1ec, local_1e8);
+        sub_140a51a70(v15, &local_1ec, local_1e8);
         sub_1403c9020(local_c8);
         if (*(uint16_u *)&local_1e8[226] != 0) {
-            v15 = *(uint64_u *)&local_1e8[216];
-            if (v15 != 0) {
-                sub_144d9c130(v15);
+            v16 = *(uint64_u *)&local_1e8[216];
+            if (v16 != 0) {
+                sub_144d9c130(v16);
             }
         }
     }

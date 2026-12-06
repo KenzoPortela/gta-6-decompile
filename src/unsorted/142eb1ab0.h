@@ -29,7 +29,7 @@ void sub_142eb1af0(void);
 void sub_142eb1ba0(void);
 void sub_142eb1c50(void);
 void sub_142eb1d70(void);
-void sub_142eb1d90(void);
+int32_t sub_142eb1d90(void);
 void sub_142eb1da0(void);
 uint64_t sub_142eb1e20(void);
 void sub_142eb1e80(void);

@@ -199,9 +199,9 @@ extern uint8_t g_147ec8860;
 struct s_140046740_0 *sub_140046740(struct s_140046740_0 *a1, struct s_140046740_1 *a2, float a3, float a4, uint64_t a5, uint64_t a6);
 int32_t sub_140047220(struct s_140047220_0 *a1, uint64_t a2);
 float sub_140047380(struct s_140047380_0 *a1, uint64_t a2);
-uint128_t sub_140047530(struct s_140047530_0 *a1, struct s_140047530_1 *a2);
-uint64_t sub_140047640(uint32_t a1, void *a2, uint32_t a3, void *a4);
-uint128_t sub_1400479b0(void *a1, struct s_1400479b0_1 *a2);
+void sub_140047530(struct s_140047530_0 *a1, struct s_140047530_1 *a2);
+void sub_140047640(uint32_t a1, void *a2, uint32_t a3, void *a4);
+void sub_1400479b0(void *a1, struct s_1400479b0_1 *a2);
 
 #ifdef __cplusplus
 }

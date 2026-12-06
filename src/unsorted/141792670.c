@@ -50,9 +50,11 @@ int8_t sub_141792670(struct class_1463b0070 *a1)
                 v6 = *(ptr_u *)local_80;
                 if (v5 < (int32_t)(v6->f0x1c_32 & 0x7fffffff)) {
                     v7 = v6->f0x20_64;
-                    if (v7 != 1 && v7 != 0xffffffffffffffe0 - (uint64_t)v6) {
-                        if ((v3->f0xf_8 & 1) != 0) goto L_b14;
-                        return (a1->f0x156_8 & 8) >> 3;
+                    if (v7 != 1) {
+                        if (v7 != 0xffffffffffffffe0 - (uint64_t)v6) {
+                            if ((v3->f0xf_8 & 1) != 0) goto L_b14;
+                            return (a1->f0x156_8 & 8) >> 3;
+                        }
                     }
                 }
             }

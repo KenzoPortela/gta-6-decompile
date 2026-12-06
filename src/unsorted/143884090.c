@@ -6,7 +6,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/145406060.h"
 
-void sub_143884090(struct s_143884090_0 *a1)
+int32_t sub_143884090(struct s_143884090_0 *a1)
 {
     struct s_143884090_33 *v1;
     struct s_143884090_34 *v2;
@@ -43,5 +43,5 @@ void sub_143884090(struct s_143884090_0 *a1)
     }
     v1->f0x95c_32 = v8 + 1;
     *(uint32_u *)(v9 + ((uint64_t)(uint32_t)v8 << 2)) = ((v7 << 5) & 0xffc00000) | ((((uint32_t)v3 & 0x1f) << 17) | v6);
-    return;
+    return v8;
 }

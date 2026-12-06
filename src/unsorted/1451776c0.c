@@ -67,7 +67,7 @@ void sub_145177730(struct s_145177730_0 *a1)
     }
     v5 = *(uint64_u *)(v4->f0x0_64 + 24);
     if (v5 != (uint64_t)sub_14503f490) {
-        if ((uint32_t)((fn_t)v5)(v4)   != 0) {
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)v5))(v4)   != 0) {
             return;
         }
     }

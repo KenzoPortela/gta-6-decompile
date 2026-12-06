@@ -8,15 +8,15 @@
 #include "unsorted/14143eff0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1433450b0(void)
+struct s_1433453d0_0 *sub_1433450b0(void)
 {
     struct s_1433453d0_0 *v1;
 
-    v1 = (struct s_1433453d0_0 *)sub_144d9c160(48);
+    v1 = (struct s_1433453d0_0 *)sub_144d9c160(48, 8);
     if (v1 != NULL) {
         sub_1433453d0(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1433450e0(uint64_t a1, struct s_1433453d0_0 *a2)
@@ -29,9 +29,9 @@ void sub_1433450e0(uint64_t a1, struct s_1433453d0_0 *a2)
 
 void sub_1433450f0(uint64_t a1, struct s_1433450f0_1 *a2)
 {
-    void *v1, *v4, *v6, *v7, *v8, *v9, *v10, *v12, *v13, *v15, *v16, *v18, *v20, *v22;
+    void *v1, *v4, *v6, *v7, *v8, *v9, *v10, *v13, *v15, *v16, *v18, *v20, *v22;
     uint32_t v2, v11;
-    uint64_t v3, v5, v14, v17, v19, v21, v23, v24;
+    uint64_t v3, v5, v12, v14, v17, v19, v21, v23, v24;
     uint64_t local_68;
     uint64_t local_60;
     uint64_t local_58;
@@ -60,13 +60,13 @@ void sub_1433450f0(uint64_t a1, struct s_1433450f0_1 *a2)
                 v11 = *(uint32_u *)v10;
                 if (v11 != 0) {
                     local_48 = (uint64_t)v7;
-                    v12 = v9 + 136;
-                    v13 = v9;
+                    v12 = (uint64_t)v11 * 2064 + (uint64_t)v9;
+                    v13 = v9 + 136;
                     do {
                         v14 = 0;
-                        v15 = v12;
+                        v15 = v13;
                         do {
-                            v16 = v13 + v14;
+                            v16 = v9 + v14;
                             if (sub_overflow_s8(0, *(uint8_t *)v16)) goto continue_b17;
                             *(uint8_t *)v16 = 128;
                             *(uint32_u *)(v15 - 4) = 0;
@@ -104,9 +104,9 @@ void sub_1433450f0(uint64_t a1, struct s_1433450f0_1 *a2)
                             v14 = v14 + 1;
                             v15 = v15 + 128;
                         } while (v14 != 16);
+                        v9 = v9 + 2064;
                         v13 = v13 + 2064;
-                        v12 = v12 + 2064;
-                    } while ((uint64_t)v13 != (uint64_t)v11 * 2064 + (uint64_t)v9);
+                    } while ((uint64_t)v9 != v12);
                     v9 = *(ptr_u *)v8;
                 }
                 *(uint32_u *)(v7 + 36) = 0;
@@ -141,8 +141,8 @@ void sub_1433450f0(uint64_t a1, struct s_1433450f0_1 *a2)
 void sub_1433452c0(struct s_1433452c0_0 *a1)
 {
     uint32_t v1;
-    void *v2, *v3, *v4, *v6, *v7, *v9, *v11, *v13;
-    uint64_t v5, v8, v10, v12, v14;
+    void *v2, *v4, *v6, *v7, *v9, *v11, *v13;
+    uint64_t v3, v5, v8, v10, v12, v14;
 
     v1 = a1->f0x0_32;
     if (v1 == 0) {
@@ -150,13 +150,13 @@ void sub_1433452c0(struct s_1433452c0_0 *a1)
         return;
     }
     v2 = (void *)a1->f0x8_64;
-    v3 = v2 + 136;
-    v4 = v2;
+    v3 = (uint64_t)v1 * 2064 + (uint64_t)v2;
+    v4 = v2 + 136;
     do {
         v5 = 0;
-        v6 = v3;
+        v6 = v4;
         do {
-            v7 = v4 + v5;
+            v7 = v2 + v5;
             if (sub_overflow_s8(0, *(uint8_t *)v7)) goto continue_b13;
             *(uint8_t *)v7 = 128;
             *(uint32_u *)(v6 - 4) = 0;
@@ -194,9 +194,9 @@ void sub_1433452c0(struct s_1433452c0_0 *a1)
             v5 = v5 + 1;
             v6 = v6 + 128;
         } while (v5 != 16);
+        v2 = v2 + 2064;
         v4 = v4 + 2064;
-        v3 = v3 + 2064;
-    } while ((uint64_t)v4 != (uint64_t)v1 * 2064 + (uint64_t)v2);
+    } while ((uint64_t)v2 != v3);
     a1->f0x4_32 = 0;
     return;
 }
@@ -215,15 +215,15 @@ struct class_14659e650 *sub_143345400(void)
     return *(ptr_u *)&g_146b15c98;
 }
 
-void sub_143345410(void)
+struct s_143345480_0 *sub_143345410(void)
 {
     struct s_143345480_0 *v1;
 
-    v1 = (struct s_143345480_0 *)sub_144d9c160(40);
+    v1 = (struct s_143345480_0 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         sub_143345480(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_143345440(uint64_t a1, struct s_143345480_0 *a2)

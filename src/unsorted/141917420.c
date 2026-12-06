@@ -24,7 +24,7 @@ void *sub_141917420(void *a1, struct s_141917420_1 *a2, struct s_1419174a0_2 *a3
         v3 = v2 << 3;
         v4 = *(ptr_u *)(a2->f0x8_64 + v3);
         if (v4 == NULL) goto continue_b4;
-        if ((uint32_t)VCALL(v4, 1)(v4)   == 8) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4)   == 8) {
             *(uint32_u *)a1 = v2;
             return *(ptr_u *)(a2->f0x8_64 + v3);
         }

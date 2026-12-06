@@ -11,6 +11,7 @@ void sub_144481f90(struct s_144481f90_0 *a1)
     uint64_t v2, v5, v7;
     void *v3, *v4, *v6, *v8;
     uint32_t v9;
+    bool v10;
 
     if (a1 == NULL) {
         return;
@@ -43,8 +44,9 @@ void sub_144481f90(struct s_144481f90_0 *a1)
             v6 = v6 + 24;
         } while (v5 < a1->f0x8_32);
     }
+    v10 = (uint16_t)v1 == 0;
     sub_142b3baa0(v3, (uint16_t)v1);
-    if (((v3 == NULL) | ((uint16_t)v1 == 0)) == 0) {
+    if (((v3 == NULL) | v10) == 0) {
         sub_144d9c130(v3); return;
     }
     return;

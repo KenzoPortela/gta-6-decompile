@@ -3,14 +3,14 @@
 #include "unsorted/143c71ad0.h"
 #include "unsorted/144e24670.h"
 
-void sub_143c71ad0(void *a1)
+struct s_143c71ad0_16 *sub_143c71ad0(void *a1)
 {
-    struct s_143c71ad0_33 *v1;
+    struct s_143c71ad0_16 *v1;
     uint32_t v2;
 
-    v1 = (struct s_143c71ad0_33 *)sub_144e24670(*(uint32_u *)(*(uint64_u *)a1 + 156));
+    v1 = (struct s_143c71ad0_16 *)sub_144e24670(*(uint32_u *)(*(uint64_u *)a1 + 156));
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = v1->f0x10_32;
     if ((v2 >> 8) & 1) {
@@ -20,5 +20,5 @@ void sub_143c71ad0(void *a1)
         }
     }
     v1->f0x134_32 = 0x3fffffff;
-    return;
+    return v1;
 }

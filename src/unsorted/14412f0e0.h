@@ -44,18 +44,17 @@ struct class_1465aac30;
 struct s_140540620_32;
 struct s_14412fc90_0;
 
-extern const uint8_t g_146764f6c[];
 extern uint8_t g_1499fc270[];
 extern uint8_t g_1499fc2a8[];
 
-uint64_t sub_14412f0e0(struct class_1465aac30 *a1);
+void sub_14412f0e0(struct class_1465aac30 *a1);
 void sub_14412f380(struct class_1465aac30 *a1, uint32_t a2);
 void sub_14412f510(struct class_1465aac30 *a1);
 void sub_14412f800(struct class_1465aac30 *a1);
 int8_t sub_14412fbd0(uint32_t a1);
 void sub_14412fbe0(struct s_14412fbe0_0 *a1);
-struct s_14412fc90_0 *sub_14412fc50(void *a1, uint8_t a2);
-int8_t sub_14412fc90(struct s_14412fc90_0 *a1, uint8_t a2);
+void sub_14412fc50(void *a1, uint8_t a2);
+void sub_14412fc90(struct s_14412fc90_0 *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

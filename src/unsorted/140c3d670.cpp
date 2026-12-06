@@ -18,7 +18,7 @@ int8_t class_1464fcd70::vf4(struct s_14004dc20_0 *a2)
     local_2a = 0;
     local_2b = 0;
     v1 = this->f0x10_32;
-    v2 = sub_140c3d6f0(((struct s_1400016d0_33 *)(sub_144e6ea00(a2, this->f0x14_32))), v1, &local_29, &local_2a, ((uint64_t)(&local_2b)));
+    v2 = sub_140c3d6f0(sub_144e6ea00(a2, this->f0x14_32), v1, &local_29, &local_2a, &local_2b);
     if ((uint8_t)v2 == 0 || local_2b == 1) {
         v3 = this->f0x18_8 ^ 1;
     } else {

@@ -47,7 +47,7 @@ void sub_145ad0d10(void)
     sub_145ad0d90();
     sub_145ad0e40();
     sub_145ad0fe0();
-    ((void (*)(FD_ANYARGS))sub_145ad0f00)(  &v1,   &v2);
+    sub_145ad0f00(  &v1,   &v2);
     v3 = concat256_128(v1, v2);
     v4 = v_eq32x8(v3, v3);
     *(v256_u *)&g_14aa32974 = v4;
@@ -86,7 +86,7 @@ void sub_145ad0e40(void)
     sub_140e12db0(&g_14764b418, 0xeacffecb, 0.07f);
     sub_140e12db0(&g_14764b428, 0x4e6c82b5, 0.8f);
     sub_1417ae840(&g_14764b470, 0xa57a2bb0);
-    sub_145ad0ea0(); return;
+    sub_145ad0ea0(112); return;
 }
 
 void sub_145ad0ea0(void)
@@ -149,7 +149,7 @@ void sub_145ad0fe0(void)
     return;
 }
 
-uint128_t sub_145ad10e0(void)
+void sub_145ad10e0(void)
 {
     v256_t v1, v2;
     uint64_t v3, v4, v5, v6;
@@ -174,7 +174,7 @@ uint128_t sub_145ad10e0(void)
     v6 = sub_145ad11e0(3);
     sub_145271bd0(&g_14764bcf8, (uint32_t)v6);
     sub_145ad11f0(3);
-    return sub_145ad1500();
+    sub_145ad1500(); return;
 }
 
 int32_t sub_145ad11e0(uint32_t a1)
@@ -182,7 +182,7 @@ int32_t sub_145ad11e0(uint32_t a1)
     return *(uint32_u *)(g_1461ff5c4 + ((uint64_t)a1 << 2));
 }
 
-uint64_t sub_145ad11f0(uint32_t a1)
+void sub_145ad11f0(uint32_t a1)
 {
     uint64_t v1, v2, v9;
     struct s_145ad11f0_32 *v3;
@@ -204,9 +204,8 @@ uint64_t sub_145ad11f0(uint32_t a1)
         *(uint32_u *)(g_14764baf0 + v9) = v8;
         *(uint32_u *)(g_14764baf4 + v9) = v6;
         *(uint32_u *)(g_14764baf8 + v9) = v4;
-        v1 = v1 * 3;
     }
-    return v1;
+    return;
 }
 
 void sub_145ad1270(uint128_t a1, uint128_t a2, uint128_t a3)
@@ -250,11 +249,10 @@ void sub_145ad1390(void)
     sub_145271bd0(&g_14aa33e58, 0xd7602cd0); return;
 }
 
-uint128_t sub_145ad1500(void)
+void sub_145ad1500(void)
 {
     float v1, v3, v5, v8, v9, v10, v11, v12, v16, v17, v19, v20, v21, v24, v25, v27, v28, v29, v31, v32;
     uint32_t v2, v4, v6, v7, v13, v14, v15, v18, v22, v23, v26, v30;
-    uint128_t v33;
 
     v1 = *(float_u *)&g_14764bac0;
     v2 = *(uint32_u *)&g_14764baf8;
@@ -318,10 +316,9 @@ uint128_t sub_145ad1500(void)
     v31 = v29 - v28;
     *(uint32_u *)&g_14764bc4c = v30;
     v32 = v28 - v25;
-    v33 = (uint128_t)(uint32_t)-(int32_t)(0.0f < v31) & insert128(0x3f800000, as_u32(1.0f / v31), 0, 32);
     *(uint32_u *)&g_14764bc38 = (uint32_t)-(int32_t)(0.0f < v32) & as_u32(1.0f / v32);
-    *(uint32_u *)&g_14764bc44 = v33;
-    return v33;
+    *(uint32_u *)&g_14764bc44 = (uint128_t)(uint32_t)-(int32_t)(0.0f < v31) & insert128(0x3f800000, as_u32(1.0f / v31), 0, 32);
+    return;
 }
 
 void sub_145ad1780(void)

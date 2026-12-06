@@ -8,7 +8,7 @@
 #include "unsorted/1403dc2f0.h"
 #include "unsorted/14159ee60.h"
 
-void sub_143c92910(struct s_143c92910_0 *a1)
+uint64_t sub_143c92910(struct s_143c92910_0 *a1)
 {
     struct s_143c92910_32 *v1;
     uint32_t v2;
@@ -76,6 +76,5 @@ void sub_143c92910(struct s_143c92910_0 *a1)
     }
     v24 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v4, v4, 4, 12, 5, 13, 6, 14, 7, 15), 16));
     local_58 = v_fmuladd32x4(v_shuffle64x2(v24, v24, 1, 3), 0x4200000042000000, v4);
-    sub_14159ee60(a1->f0x0_64, &local_58, local_98, &local_78, 0, 0xffffffff00000000, &local_68, 0, 0);
-    return;
+    return sub_14159ee60(a1->f0x0_64, &local_58, local_98, &local_78, 0, 0xffffffff00000000, &local_68, 0, 0);
 }

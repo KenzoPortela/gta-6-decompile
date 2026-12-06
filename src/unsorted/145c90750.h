@@ -7,7 +7,7 @@ extern "C" {
 #define s_145c90750_32 s_144be80e0_32
 #define s_145c90750_33 s_14005b6a0_0
 #define s_145c90750_35 s_14005b6d0_0
-#define s_145c90750_36 s_140003ab0_36
+#define s_145c90750_36 s_140001140_32
 #define s_145c90750_37 s_140340810_0
 
 struct s_145c90750_1 {
@@ -71,7 +71,7 @@ struct s_140539020_0;
 struct s_145c90750_1;
 struct s_145c90750_2;
 
-void sub_145c90750(struct s_145c90750_0 *a1, struct s_145c90750_1 *a2, struct s_145c90750_2 *a3);
+uint64_t sub_145c90750(struct s_145c90750_0 *a1, struct s_145c90750_1 *a2, struct s_145c90750_2 *a3);
 
 #ifdef __cplusplus
 }

@@ -4,16 +4,16 @@
 #include "unsorted/14002d460.h"
 #include "unsorted/14037bd30.h"
 
-void sub_1448a5940(void *a1, struct s_1448a5940_1 *a2)
+uint64_t sub_1448a5940(void *a1, struct s_1448a5940_1 *a2)
 {
     uint32_t v1;
-    int64_t v2;
-    uint64_t v3, v6, v8, v11;
+    int64_t v2, v8;
+    uint64_t v3, v6, v9, v12;
     struct s_1448a5940_32 *v4;
-    int32_t v5, v10;
+    int32_t v5, v11;
     struct s_1448a5940_33 *v7;
-    struct s_1448a5940_34 *v9;
-    void *v12;
+    struct s_1448a5940_34 *v10;
+    void *v13;
     uint8_t local_458[40];
 
     if ((a2->f0x8_8 & 8) == 0) {
@@ -33,6 +33,7 @@ void sub_1448a5940(void *a1, struct s_1448a5940_1 *a2)
                 if (v1 < 127) {
                     *(ptr_u *)(v3 + 40) = v7;
                     v1 = v1 + 1;
+                    v8 = (uint32_t)v5;
                     goto L_b18;
                 }
                 if ((v7->f0x8_8 & 8) == 0) {
@@ -41,31 +42,32 @@ void sub_1448a5940(void *a1, struct s_1448a5940_1 *a2)
             }
         }
         for (;;) {
-            v8 = (uint64_t)local_458 + (v2 << 3) + 32;
-            v9 = *(ptr_u *)v8;
-            v10 = v9->f0x1c_32;
-            v11 = (uint64_t)(uint32_t)v10 & 0x7fffffff;
-            if (v11 == 0) {
+            v9 = (uint64_t)local_458 + (v2 << 3) + 32;
+            v10 = *(ptr_u *)v9;
+            v11 = v10->f0x1c_32;
+            v12 = (uint64_t)(uint32_t)v11 & 0x7fffffff;
+            if (v12 == 0) {
                 v7 = NULL;
-            } else if (v10 < 0) {
-                v7 = (struct s_1448a5940_33 *)(v11 + *(uint64_u *)&g_149fe64f0);
+            } else if (v11 < 0) {
+                v7 = (struct s_1448a5940_33 *)(v12 + *(uint64_u *)&g_149fe64f0);
             } else {
-                v7 = (struct s_1448a5940_33 *)(v11 + *(uint64_u *)&g_149fe5f78);
+                v7 = (struct s_1448a5940_33 *)(v12 + *(uint64_u *)&g_149fe5f78);
             }
-            v12 = *(ptr_u *)a1;
-            ((fn_t)*(uint64_u *)(v12 + ((uint32_t)v9->f0x8_16 & 8) + 40))(a1, v9, v12);
+            v13 = *(ptr_u *)a1;
+            v8 = ((fn_t)*(uint64_u *)(v13 + ((uint32_t)v10->f0x8_16 & 8) + 40))(a1, v10, v13);
             if (v7 != NULL) break;
+            v8 = v2 - 1;
             if (v2 <= 0) {
-                return;
+                return v8;
             }
-            v2 = v2 - 1;
+            v2 = v8;
         }
-        *(ptr_u *)v8 = v7;
+        *(ptr_u *)v9 = v7;
         v1 = v2;
     L_b18:
         if ((v7->f0x8_8 & 8) == 0) {
-            VCALL(a1, 4)(a1, v7);
+            v8 = VCALL(a1, 4)(a1, v7);
         }
     } while ((int32_t)v1 > -1);
-    return;
+    return v8;
 }

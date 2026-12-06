@@ -34,15 +34,15 @@
 #include "unsorted/145c04080.h"
 #include "unsorted/145c040b0.h"
 
-int32_t sub_145c03c40(void)
+void sub_145c03c40(void)
 {
     uint64_t v1;
     void *v2;
     uint32_t v3;
 
     ((struct class_146520a48 *)((struct class_146520a48 *)&g_14aaf40a0))->ctor();
-    sub_145c04080(((struct s_1439cefa0_0 *)(&g_14aaf4160)));
-    sub_145c040b0(((struct s_1439cee50_0 *)(&g_14aaf41c0)));
+    sub_145c04080(&g_14aaf4160);
+    sub_145c040b0(&g_14aaf41c0);
     *(uint32_u *)&g_14aaf46b0 = 0;
     *(uint64_u *)&g_14aaf46b8 = 127;
     *(uint64_u *)&g_14aaf46c0 = 127;
@@ -94,7 +94,7 @@ int32_t sub_145c03c40(void)
     do {
         v3 = v1 + 512;
         *(uint16_u *)v2 = v3;
-        v2 = ((char *)(v2)) + 160;
+        v2 = v2 + 160;
         v1 = v1 + 1;
     } while (v1 != 0);
     *(uint16_u *)v2 = 0xffff;
@@ -168,5 +168,5 @@ int32_t sub_145c03c40(void)
     *(uint32_u *)&g_14ab3cbc4 = 0x3f800000;
     *(uint8_t *)&g_14ab3cbc0 = 1;
     *(uint16_u *)&g_14ab3cbc8 = 256;
-    return 1;
+    return;
 }

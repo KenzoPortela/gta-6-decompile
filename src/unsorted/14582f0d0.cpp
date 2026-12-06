@@ -49,5 +49,5 @@ uint64_t sub_14582f120(struct s_14582f120_0 *a1)
 
 uint64_t sub_14582f180(void *a1, void *a2)
 {
-    return ((uint64_t)(sub_140a66d80(a1, a2)));
+    return sub_140a66d80(a1, a2);
 }

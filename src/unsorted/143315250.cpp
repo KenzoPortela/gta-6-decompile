@@ -5,9 +5,9 @@
 
 struct class_1463f0ac0 *class_1463f0ac0::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_1463f0ac0_vtbl *)((void *)&g_1463f0ac0));
+    this->vt = (void *)&g_1463f0ac0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 128);
     }
     return this;
 }

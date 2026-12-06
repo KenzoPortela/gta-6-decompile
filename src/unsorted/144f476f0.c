@@ -6,11 +6,11 @@
 
 int8_t sub_144f476f0(struct s_144f476f0_0 *a1, int32_t a2)
 {
-    uint32_t v1, v3, v4, v5, v11;
+    uint32_t v1, v3, v4, v5, v12;
     void *v2;
-    uint64_t v6, v7, v8, v12;
-    uint8_t v9;
-    bool v10;
+    uint64_t v6, v7, v8, v9, v14;
+    uint8_t v10;
+    bool v11, v13;
 
     v1 = *(uint32_u *)&g_14abbef40;
     if (a2 == 0) {
@@ -33,38 +33,40 @@ int8_t sub_144f476f0(struct s_144f476f0_0 *a1, int32_t a2)
         v6 = (uint64_t)v3 * 9;
         v7 = (uint64_t)(v4 >> 4) * 144 + ((uint64_t)(v4 & 0xf) << 3);
         if (v7 != v6) {
-            v8 = v7 + 16;
-            v9 = v3;
+            v8 = v6 + 16;
+            v9 = v7 + 16;
+            v10 = v3;
             for (;;) {
-                v10 = v1 <= *(uint32_u *)(v2 + v8 + 4);
-                v9 = v10;
-                if (v10) {
-                    return v9;
+                v11 = v1 <= *(uint32_u *)(v2 + v9 + 4);
+                v10 = v11;
+                if (v11) {
+                    return v10;
                 }
                 if (v4 != v3) {
-                    v11 = v4 + 1;
+                    v12 = v4 + 1;
                     for (;;) {
-                        if (v11 >= v3) {
-                            if (v11 == v3) break;
-                        } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v11 >> 4) * 144 + (v11 & 0xf)))) goto L_b13;
-                        v11 = v11 + 1;
+                        v13 = v12 == v3;
+                        if (v12 >= v3) {
+                            if (v13) break;
+                        } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v12 >> 4) * 144 + (v12 & 0xf)))) goto L_b13;
+                        v12 = v12 + 1;
                     }
-                    v11 = v3;
+                    v12 = v3;
                 } else {
-                    v11 = v3;
+                    v12 = v3;
                 }
             L_b13:
-                v8 = (uint64_t)(v11 >> 4) * 144 + ((uint64_t)(v11 & 0xf) << 3) + 16;
-                if (v8 == v6 + 16) {
-                    return v9;
+                v9 = (uint64_t)(v12 >> 4) * 144 + ((uint64_t)(v12 & 0xf) << 3) + 16;
+                if (v9 == v8) {
+                    return v10;
                 }
-                v4 = v11;
+                v4 = v12;
             }
         }
-        v9 = 0;
+        v10 = 0;
     } else {
-        v12 = a2;
-        v9 = v1 <= *(uint32_u *)((void *)a1 + (v12 << 2) + 116);
+        v14 = a2;
+        v10 = v1 <= *(uint32_u *)((void *)a1 + (v14 << 2) + 116);
     }
-    return v9;
+    return v10;
 }

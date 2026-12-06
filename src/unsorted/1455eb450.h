@@ -65,7 +65,7 @@ _Static_assert(sizeof(struct std__Ref_count_resource_alloc_T4f666289_vtbl) == 32
     uint8_t _pad_0x140[40];
 struct XblContext { union { struct XblContext_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_XblContext 
 #ifdef __cplusplus
-struct XblContext * deleting_dtor(uint8_t a2); struct s_140007b80_0 * vf1(struct s_140007b80_0 *a2); uint64_t dtor();
+struct XblContext * deleting_dtor(uint8_t a2); struct s_140007b80_0 * vf1(struct s_140007b80_0 *a2); void dtor();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct XblContext) == 360, "");
@@ -77,7 +77,7 @@ void * vf3(uint64_t a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_resource_alloc_T4f666289) == 48, "");
 
-uint64_t sub_1455eb450(uint64_t a1, void *a2);
+void sub_1455eb450(uint64_t a1, void *a2);
 
 #ifdef __cplusplus
 }

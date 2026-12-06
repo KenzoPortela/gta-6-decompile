@@ -13,7 +13,13 @@ struct s_14265e4a0_34 {
     uint16_t f0x8_16;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14265e4a0_34) == 10, "");
-#define s_14265e4a0_36 class_1462e6510
+struct s_14265e4a0_36 {
+    uint8_t _pad_0x0[140];
+    uint16_t f0x8c_16;
+    uint16_t f0x8e_16;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14265e4a0_36) == 144, "");
+#define s_14265e4a0_16 class_1462e6510
 
 struct s_1401decb0_36;
 

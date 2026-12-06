@@ -39,7 +39,7 @@ extern const uint8_t g_146522400[];
 void sub_1456e2460(struct class_1461d20b0 *a1);
 void sub_1456e24a0(struct class_146480670 *a1);
 void sub_1456e2510(struct s_1456e2510_0 *a1);
-float sub_1456e26d0(struct s_1456e26d0_0 *a1);
+void sub_1456e26d0(struct s_1456e26d0_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -5,13 +5,10 @@
 #include "unsorted/140049600.h"
 #include "unsorted/1401175d0.h"
 
-float sub_144959b90(struct s_144959b90_0 *a1, float a2)
+void sub_144959b90(struct s_144959b90_0 *a1, float a2)
 {
-    float v1;
-
-    v1 = f32_min_x86(f32_max_x86(a2, 0.0f), 1.0f);
-    a1->f0xa8_f32 = v1;
-    return v1;
+    a1->f0xa8_f32 = f32_min_x86(f32_max_x86(a2, 0.0f), 1.0f);
+    return;
 }
 
 void *sub_144959bb0(void *a1)

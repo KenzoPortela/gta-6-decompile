@@ -9,9 +9,9 @@
 
 void sub_142f72ad0(uint32_t a1, uint32_t a2, struct s_145aa0220_1 *a3)
 {
-    void *v1;
+    void *v1, *v4;
     uint32_t v2;
-    uint64_t v3, v4;
+    uint64_t v3, v5, v6;
     uint8_t local_30[16];
 
     sub_145aa0220(local_30, a3);
@@ -19,14 +19,16 @@ void sub_142f72ad0(uint32_t a1, uint32_t a2, struct s_145aa0220_1 *a3)
     v1 = *(ptr_u *)&local_30[8];
     v2 = *(uint32_u *)&local_30[4];
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 * 104;
+        v4 = v1 + 15;
+        v5 = 0;
         do {
-            v4 = *(uint64_u *)(v1 + v3 + 96);
-            if (v4 != 0) {
-                ((fn_t)v4)(((uint64_t)v1 + 15 + v3) & 0xfffffffffffffff0);
+            v6 = *(uint64_u *)(v1 + v5 + 96);
+            if (v6 != 0) {
+                ((fn_t)v6)(((uint64_t)v4 + v5) & 0xfffffffffffffff0);
             }
-            v3 = v3 + 104;
-        } while ((uint64_t)v2 * 104 != v3);
+            v5 = v5 + 104;
+        } while (v3 != v5);
         v1 = *(ptr_u *)&local_30[8];
     }
     *(uint32_u *)&local_30[4] = 0;

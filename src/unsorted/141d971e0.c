@@ -35,7 +35,7 @@ int8_t sub_141d971e0(uint32_t a1, void *a2, void *a3)
                     sub_144d9dab0(&g_149a62150);
                     return 1;
                 }
-                ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4920, 4, __noarg, 1562, 0x24304b8b, 2, a1);
+                sub_1402675a0(&g_146cb4920, 4, __noarg, 1562, 0x24304b8b, 2, a1);
                 sub_1457d1ec0(&g_146cb4920, 1, 1562, 0xc1328558);
             }
             sub_144d9dab0(&g_149a62150);

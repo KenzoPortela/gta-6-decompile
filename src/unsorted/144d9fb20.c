@@ -7,9 +7,10 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/144d9fb90.h"
 
-void sub_144d9fb20(struct s_144d9fb20_0 *a1, uint32_t a2, uint64_t a3)
+uint64_t sub_144d9fb20(struct s_144d9fb20_0 *a1, uint32_t a2, uint64_t a3)
 {
     struct s_144d9fb20_32 *v1;
+    uint32_t v2;
 
     if (a1->f0x51_8 == 1) {
         sub_140004b40((void *)a1 + 16);
@@ -19,11 +20,13 @@ void sub_144d9fb20(struct s_144d9fb20_0 *a1, uint32_t a2, uint64_t a3)
     if (v1 != NULL) {
         v1->f0x0_32 = v1->f0x0_32 + a2;
         v1->f0x0_32 = v1->f0x0_32 % a1->f0xc_32;
-        v1->f0x0_32 = v1->f0x0_32 + v1->f0xc_32;
+        v2 = v1->f0xc_32;
+        v1->f0x0_32 = v1->f0x0_32 + v2;
         v1->f0x8_32 = v1->f0x8_32 - a2;
         if (a1->f0x51_8 == 1) {
-            sub_144d9dab0((void *)a1 + 16); return;
+            return sub_144d9dab0((void *)a1 + 16);
         }
+        v1 = (struct s_144d9fb20_32 *)(uint64_t)v2;
     }
-    return;
+    return (uint64_t)v1;
 }

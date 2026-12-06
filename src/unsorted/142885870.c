@@ -5,15 +5,15 @@
 #include "unsorted/1413adb60.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142885870(void)
+struct s_142885980_0 *sub_142885870(void)
 {
     struct s_142885980_0 *v1;
 
-    v1 = (struct s_142885980_0 *)sub_144d9c160(296);
+    v1 = (struct s_142885980_0 *)sub_144d9c160(296, 8);
     if (v1 != NULL) {
         sub_142885980(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1428858a0(uint64_t a1, struct s_142885980_0 *a2)
@@ -26,9 +26,9 @@ void sub_1428858a0(uint64_t a1, struct s_142885980_0 *a2)
 
 void sub_1428858b0(uint64_t a1, struct s_1428858b0_1 *a2)
 {
-    uint64_t v1, v2, v5, v8, v10;
+    uint64_t v1, v2, v5, v6, v9, v11;
     uint16_t v3;
-    void *v4, *v6, *v7, *v9;
+    void *v4, *v7, *v8, *v10;
 
     if (a2->f0x122_16 != 0) {
         v1 = a2->f0x118_64;
@@ -48,27 +48,28 @@ void sub_1428858b0(uint64_t a1, struct s_1428858b0_1 *a2)
         return;
     }
     v4 = (void *)a2->f0x8_64;
-    v5 = 0;
+    v5 = (uint64_t)v3 * 48;
+    v6 = 0;
     do {
-        v6 = v4 + v5;
-        *(uint32_u *)(v6 + 28) = 0;
-        v7 = v6 + 32;
-        v8 = *(uint64_u *)v7;
-        if (v8 != 0) {
-            sub_144d9c130(v8);
+        v7 = v4 + v6;
+        *(uint32_u *)(v7 + 28) = 0;
+        v8 = v7 + 32;
+        v9 = *(uint64_u *)v8;
+        if (v9 != 0) {
+            sub_144d9c130(v9);
         }
-        *(uint32_u *)(v6 + 24) = 0;
-        *(uint64_u *)v7 = 0;
-        *(uint32_u *)(v6 + 12) = 0;
-        v9 = v6 + 16;
-        v10 = *(uint64_u *)v9;
-        if (v10 != 0) {
-            sub_144d9c130(v10);
+        *(uint32_u *)(v7 + 24) = 0;
+        *(uint64_u *)v8 = 0;
+        *(uint32_u *)(v7 + 12) = 0;
+        v10 = v7 + 16;
+        v11 = *(uint64_u *)v10;
+        if (v11 != 0) {
+            sub_144d9c130(v11);
         }
-        *(uint32_u *)(v6 + 8) = 0;
-        *(uint64_u *)v9 = 0;
-        v5 = v5 + 48;
-    } while ((uint64_t)v3 * 48 != v5);
+        *(uint32_u *)(v7 + 8) = 0;
+        *(uint64_u *)v10 = 0;
+        v6 = v6 + 48;
+    } while (v5 != v6);
     if (v4 != NULL) {
         sub_144d9c130(v4); return;
     }

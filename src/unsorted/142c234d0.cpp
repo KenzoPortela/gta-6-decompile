@@ -5,7 +5,7 @@
 #include "unsorted/1420ad3a0.h"
 #include "unsorted/142c23480.h"
 
-int8_t class_146348120::vf2(struct s_14057eb70_48 *a2, void *a3, void *a4)
+int8_t class_146348120::vf2(struct s_14057eb70_47 *a2, void *a3, void *a4)
 {
     struct s_142c234d0_32 *v1;
     uint128_t v2;
@@ -18,7 +18,7 @@ int8_t class_146348120::vf2(struct s_14057eb70_48 *a2, void *a3, void *a4)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = this->sub_142c23590(((struct s_1420ad3a0_0 *)(a2)));
+    v2 = this->sub_142c23590(a2);
     if (!(a2->f0x7c_f32 >= as_f32((uint32_t)v2))) {
         return 0;
     }
@@ -66,7 +66,7 @@ float class_146348120::sub_142c23590(struct s_1420ad3a0_0 *a2)
             v5 = v3;
         }
         v6 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v3 < 0.0f), (uint128_t)as_u32(v4), (uint128_t)a2->f0x3c_32);
-        v7 = v_fsub32x4(*(uint128_t *)(((char *)((void *)a2)) + 64), *(uint128_u *)(((char *)((void *)a2)) + 96));
+        v7 = v_fsub32x4(*(uint128_t *)((void *)a2 + 64), *(uint128_u *)((void *)a2 + 96));
         v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);
         v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
         v10 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7)));

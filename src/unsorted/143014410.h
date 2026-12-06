@@ -78,12 +78,12 @@ struct s_143014410_0;
 struct s_143014460_1;
 struct s_1400016d0_33;
 
-int8_t sub_143014410(struct s_143014410_0 *a1, struct s_143014410_1 *a2);
+void sub_143014410(struct s_143014410_0 *a1, struct s_143014410_1 *a2);
 void sub_143014460(struct s_143014460_0 *a1, struct s_143014460_1 *a2);
-uint128_t sub_1430146d0(void *a1, struct s_144ef3fe0_0 *a2);
-uint128_t sub_143014700(void *a1, struct s_144ef3fe0_0 *a2);
-uint128_t sub_143014730(void *a1, struct s_144ef3fe0_0 *a2);
-uint128_t sub_143014760(void *a1, struct s_144ef3fe0_0 *a2);
+void sub_1430146d0(void *a1, struct s_144ef3fe0_0 *a2);
+void sub_143014700(void *a1, struct s_144ef3fe0_0 *a2);
+void sub_143014730(void *a1, struct s_144ef3fe0_0 *a2);
+void sub_143014760(void *a1, struct s_144ef3fe0_0 *a2);
 void sub_143014790(struct s_143014460_0 *a1, struct s_143014460_1 *a2);
 
 #ifdef __cplusplus

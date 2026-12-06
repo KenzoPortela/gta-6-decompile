@@ -46,7 +46,7 @@ void sub_145993a50(struct s_145993a50_0 *a1, struct s_141a0c910_1 *a2)
 
     v1 = a1->f0x4_32;
     if (v1 == a1->f0x0_32) {
-        sub_14223fdb0(a1, (v1 > 1 ? v1 >> 1 : 1) + v1, v1);
+        sub_14223fdb0(a1, (v1 > 1 ? v1 >> 1 : 1) + v1);
         v2 = a1->f0x4_32;
     } else {
         v2 = v1;

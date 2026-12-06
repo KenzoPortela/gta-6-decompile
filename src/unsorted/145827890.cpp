@@ -10,7 +10,7 @@
 #include "unsorted/141bac0b0.h"
 #include "unsorted/1450bb4a0.h"
 
-void class_146333ee0::vf31()
+uint64_t class_146333ee0::vf31()
 {
     struct s_145827890_32 *v1;
     struct s_1412f1610_0 *v2;
@@ -24,5 +24,5 @@ void class_146333ee0::vf31()
             sub_1412f1610(v2, 0x3631d67a);
         }
     }
-    sub_140c30d20(((struct class_14632f570 *)(this))); return;
+    return sub_140c30d20(this);
 }

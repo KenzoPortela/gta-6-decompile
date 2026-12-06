@@ -4,7 +4,7 @@
 #include "unsorted/14074d170.h"
 #include "unsorted/140bdc940.h"
 
-void class_14669af40::vf4()
+uint64_t class_14669af40::vf4()
 {
-    sub_140bdc940(((void *)(this->f0x8_64))); return;
+    return sub_140bdc940(this->f0x8_64);
 }

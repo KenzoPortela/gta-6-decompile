@@ -4,15 +4,15 @@
 #include "unsorted/140004ce0.h"
 #include "unsorted/14598e0d0.h"
 
-void sub_141111230(struct s_141111230_0 *a1)
+int32_t sub_141111230(struct s_141111230_0 *a1)
 {
     struct s_141111230_32 *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = (struct s_141111230_32 *)a1->f0x0_64;
     v2 = sub_141111260(*(uint32_u *)v1->f0x0_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v2;
-    return;
+    return v2;
 }
 
 int32_t sub_141111260(uint128_t a1, uint128_t a2)

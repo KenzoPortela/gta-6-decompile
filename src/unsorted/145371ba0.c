@@ -42,7 +42,7 @@ struct s_145371ba0_0 *sub_145371ba0(struct s_145371ba0_0 *a1, uint64_t a2)
         v5 = (struct s_145371ba0_32 *)a1->f0x610_64;
         if (v5 != NULL) {
             sub_1406ac220(v5, 0);
-            sub_144d9c130(v5);
+            sub_144d9c130(v5, 24);
         }
         a1->f0x610_64 = 0;
     }

@@ -6,10 +6,10 @@
 #include "unsorted/1400bd5b0.h"
 #include "unsorted/1407427e0.h"
 
-void sub_1418f8bf0(struct s_1418f8bf0_0 *a1, uint64_t a2, struct s_1418f8bf0_2 *a3)
+uint64_t sub_1418f8bf0(struct s_1418f8bf0_0 *a1, uint64_t a2, struct s_1418f8bf0_2 *a3)
 {
     uint32_t v1, v5, v7;
-    void *v2, *v4;
+    void *v2, *v4, *v9;
     uint64_t v3;
     struct s_1418f8bf0_33 *v6;
     struct s_1418f8bf0_32 *v8;
@@ -35,7 +35,7 @@ void sub_1418f8bf0(struct s_1418f8bf0_0 *a1, uint64_t a2, struct s_1418f8bf0_2 *
             v6 = *(ptr_u *)(v2 + ((uint64_t)(uint32_t)v3 << 4) + 8);
             if (*(uint32_u *)(v6->f0x18_64 + 8) == v5) {
                 v6->f0xb8_8 = v6->f0xb8_8 & 0xef;
-                return;
+                return v1;
             }
             for (;;) {
                 v7 = (uint32_t)v3 + 1;
@@ -54,6 +54,7 @@ L_1418f8c1b:
     v8 = (struct s_1418f8bf0_32 *)VCALL(a1, 2)(a1, a2, a3, v2);
     local_38 = v8->f0x98_64;
     sub_1407427e0(a3, local_30, &local_38);
-    *(ptr_u *)(*(uint64_u *)local_30 + ((uint64_t)*(uint32_u *)&local_30[12] << 4) + 8) = v8;
-    return;
+    v9 = *(ptr_u *)local_30;
+    *(ptr_u *)(v9 + ((uint64_t)*(uint32_u *)&local_30[12] << 4) + 8) = v8;
+    return (uint64_t)v9;
 }

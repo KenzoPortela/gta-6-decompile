@@ -13,7 +13,6 @@ struct class_1465a0890;
 #define s_144efce80_2 class_14659e760
 struct class_14659e760;
 
-uint64_t class_1465a0890__vf71(struct class_1465a0890 *self, void *a2, struct s_144efce80_2 *a3);
 
 #ifdef __cplusplus
 }

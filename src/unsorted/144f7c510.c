@@ -112,10 +112,11 @@ void *sub_144f7c720(uint64_t a1)
 
 float sub_144f7c750(uint32_t a1, uint64_t a2, uint128_t a3, struct s_144f7c750_3 *a4)
 {
-    float v1, v2, v3, v4, v5, v10, v11, v12, v13, v14, v15, v16;
+    float v1, v2, v3, v4, v5, v10, v11, v12, v13, v16, v17, v18;
     uint128_t v6;
     uint64_t v7, v8, v9;
-    uint32_t v17;
+    bool v14, v15;
+    uint32_t v19;
     uint32_t local_e0;
     uint32_t local_dc;
 
@@ -145,13 +146,14 @@ float sub_144f7c750(uint32_t a1, uint64_t a2, uint128_t a3, struct s_144f7c750_3
         if (0.0f > v11) goto continue_b12;
         v12 = v11 + v10;
         v13 = v12 * v10;
+        v14 = f32_unordered(v13, v1);
         if (v13 > v1) {
             v4 = f32_fma(v1, v3, v4);
             v5 = v2 + v5;
             v1 = v13;
             v2 = v12;
             v3 = 1.0f;
-        } else if (v13 != v1) {
+        } else if (f32_lessgreater(v13, v1) || v14) {
             v4 = v4 + v13;
             v5 = v5 + v12;
         } else {
@@ -163,17 +165,18 @@ float sub_144f7c750(uint32_t a1, uint64_t a2, uint128_t a3, struct s_144f7c750_3
         a2 = a2 + 8;
         v7 = v7 - 8;
     } while (v7 != 0);
-    if (f32_lessgreater(as_f32((uint32_t)v6), 0.0f) || f32_unordered(as_f32((uint32_t)v6), 0.0f)) {
-        v14 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a3)), a3, v6));
-        v15 = f32_min_x86(v3, v14) * (v3 * v1) / (v2 * v14);
+    v15 = f32_unordered(as_f32((uint32_t)v6), 0.0f);
+    if (f32_lessgreater(as_f32((uint32_t)v6), 0.0f) || v15) {
+        v16 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a3)), a3, v6));
+        v17 = f32_min_x86(v3, v16) * (v3 * v1) / (v2 * v16);
         if (v5 > 0.0f) {
-            v16 = f32_min_x86(v4 / v5, 1.0f);
+            v18 = f32_min_x86(v4 / v5, 1.0f);
         } else {
-            v16 = 0.0f;
+            v18 = 0.0f;
         }
-        v17 = as_u32(f32_fma(v16, 1.0f - v15, v15));
+        v19 = as_u32(f32_fma(v18, 1.0f - v17, v17));
     } else {
-        v17 = 0xbf800000;
+        v19 = 0xbf800000;
     }
-    return as_f32(v17);
+    return as_f32(v19);
 }

@@ -11,9 +11,9 @@
 
 void sub_14518c3e0(uint32_t a1, uint32_t a2, void *a3)
 {
-    uint64_t v1, v3, v6;
+    uint64_t v1, v3, v4, v7;
     struct s_14518c3e0_32 *v2;
-    uint32_t v4, v5;
+    uint32_t v5, v6;
     uint32_t local_2c;
 
     if ((~a1 & 0xfffffff) == 0 || (uint16_t)a2 == 0xffff || a3 == NULL) {
@@ -21,7 +21,7 @@ void sub_14518c3e0(uint32_t a1, uint32_t a2, void *a3)
     }
     v1 = *(uint64_u *)(*(uint64_u *)a3 + 472);
     if (v1 != (uint64_t)sub_14528f750) {
-        if ((uint32_t)((fn_t)v1)(a3)   != 9) {
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(a3)   != 9) {
             return;
         }
     }
@@ -29,11 +29,12 @@ void sub_14518c3e0(uint32_t a1, uint32_t a2, void *a3)
     v3 = (int64_t)(int32_t)v2->f0xc_32 << 4;
     if (*(uint32_u *)(g_1498cc314 + v3) != 0) {
         if ((uint32_t)sub_14518c4c0(a3, a2)   != 0) {
+            v4 = v3 + (uint64_t)g_1498cc308;
             sub_144da2470(v2->f0x8_32, v2->f0xc_32, &local_2c, a1);
-            v4 = local_2c & 0x3fffff;
-            v5 = v4 != 0x3fffff ? v4 : 0xffffffff;
-            v6 = *(uint64_u *)(g_1498cc308 + v3) + ((uint64_t)(v5 >> 5) << 2);
-            *(uint32_u *)v6 = *(uint32_u *)v6 | ((uint32_t)1 << ((uint8_t)v5 & 0x1f));
+            v5 = local_2c & 0x3fffff;
+            v6 = v5 != 0x3fffff ? v5 : 0xffffffff;
+            v7 = *(uint64_u *)v4 + ((uint64_t)(v6 >> 5) << 2);
+            *(uint32_u *)v7 = *(uint32_u *)v7 | ((uint32_t)1 << ((uint8_t)v6 & 0x1f));
         }
     }
     return;

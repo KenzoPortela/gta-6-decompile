@@ -7,6 +7,7 @@
 void sub_1435e7950(struct s_1435e7950_0 *a1)
 {
     uint8_t v1;
+    uint32_t v2;
 
     v1 = a1->f0x2c_8 - 1;
     if (v1 <= 4) {
@@ -17,6 +18,6 @@ void sub_1435e7950(struct s_1435e7950_0 *a1)
     *(ptr_u *)&g_14ab5cf10 = a1;
     *(uint8_t *)&g_14ab5cefb = 2;
     a1->f0x1c_32 = 3;
-    *(uint32_u *)&g_148ef7c20 = *(uint32_u *)&g_148ef7c20 + 1;
+    v2 = atomic_add32((uint64_t)&g_148ef7c20, 1);
     sub_1450f6bb0(&g_14ab5cef0); return;
 }

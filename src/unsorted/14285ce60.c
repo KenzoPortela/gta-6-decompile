@@ -12,8 +12,8 @@ int8_t sub_14285ce60(uint32_t a1)
     struct s_14285ce60_33 *v2;
     uint32_t v3;
     void *v4;
-    uint64_t v5, v7;
-    struct s_14285ce60_34 *v6;
+    uint64_t v5, v6, v8;
+    struct s_14285ce60_34 *v7;
 
     v1 = (struct s_14285ce60_32 *)sub_144eb0080(a1);
     if (v1 == NULL) {
@@ -28,16 +28,17 @@ int8_t sub_14285ce60(uint32_t a1)
         return 0;
     }
     v4 = (void *)v2->f0x18_64;
-    v5 = 0;
+    v5 = (uint64_t)v3 << 3;
+    v6 = 0;
     do {
-        v6 = *(ptr_u *)(v4 + v5);
-        if (v6 == NULL) goto continue_14285cea1;
-        v7 = sub_140d56bf0(v6->f0x70_32);
-        if ((uint8_t)v7 == 0) {
+        v7 = *(ptr_u *)(v4 + v6);
+        if (v7 == NULL) goto continue_14285cea1;
+        v8 = sub_140d56bf0(v7->f0x70_32);
+        if ((uint8_t)v8 == 0) {
             return 1;
         }
     continue_14285cea1:
-        v5 = v5 + 8;
-    } while ((uint64_t)v3 << 3 != v5);
+        v6 = v6 + 8;
+    } while (v5 != v6);
     return 0;
 }

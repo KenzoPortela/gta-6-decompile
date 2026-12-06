@@ -1,10 +1,9 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1408ce0d0.h"
-#include "unsorted/1404b2e80.h"
 #include "unsorted/14072e590.h"
 
-void sub_1408ce0d0(struct s_1408ce0d0_0 *a1, uint64_t a2)
+void sub_1408ce0d0(struct s_1408ce0d0_0 *a1)
 {
     uint32_t v1, v3;
     void *v2, *v4, *v5;
@@ -19,7 +18,7 @@ void sub_1408ce0d0(struct s_1408ce0d0_0 *a1, uint64_t a2)
     do {
         v5 = *(ptr_u *)v2;
         if (v5 != NULL) {
-            VCALL(v5, 2)(v5, a2);
+            VCALL(v5, 2)(v5);
             v3 = a1->f0x4_32;
             v4 = (void *)a1->f0x8_64;
         }

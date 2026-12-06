@@ -11,7 +11,7 @@ int32_t sub_14205ba30(struct s_14205ba30_0 *a1, uint8_t a2)
     uint64_t rax;
     struct s_14205ba30_32 *v1;
     uint32_t v2;
-    uint64_t v3, v5;
+    uint64_t v3, v5, v6;
     void *v4;
 
     if ((a2 & 2) != 0) {
@@ -23,14 +23,15 @@ int32_t sub_14205ba30(struct s_14205ba30_0 *a1, uint8_t a2)
         v3 = 0;
     } else {
         v4 = (void *)v1->f0x18_64;
-        v5 = 0;
+        v5 = ((uint64_t)v2 << 3) - 8;
+        v6 = 0;
         for (;;) {
-            v3 = sub_144fb16d0(*(uint64_u *)(v4 + v5));
+            v3 = sub_144fb16d0(*(uint64_u *)(v4 + v6));
             if ((uint8_t)v3 != 0) {
                 return v3;
             }
-            if (((uint64_t)v2 << 3) - 8 != v5) {
-                v5 = v5 + 8;
+            if (v5 != v6) {
+                v6 = v6 + 8;
             } else {
                 break;
             }

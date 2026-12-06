@@ -4,7 +4,6 @@
 #include "unsorted/140007980.h"
 #include "unsorted/140188d30.h"
 #include "unsorted/14030ad90.h"
-#include "unsorted/1407fb6a0.h"
 #include "unsorted/140d9bc20.h"
 #include "unsorted/140ed8fb0.h"
 #include "unsorted/141484fb0.h"
@@ -19,7 +18,7 @@ struct class_1465b9bf0 *class_1465b9bf0::deleting_dtor(uint32_t a2)
 
     this->dtor();
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e38458));
+        v1 = *(ptr_u *)&g_149e38458;
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -34,19 +33,19 @@ void class_1465b9bf0::dtor()
     void *v2, *v4;
     uint64_t local_18;
 
-    this->vt = ((struct class_1465b9bf0_vtbl *)((void *)&g_1465b9bf0));
+    this->vt = (void *)&g_1465b9bf0;
     v1 = (struct s_1458dedc0_32 *)this->f0x58_64;
     if (v1 != NULL) {
-        sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_18, 22);
+        sub_141484fb0(v1->f0x1dc_32, v1->f0x1e0_64, &local_18, 22);
         v2 = (void *)local_18;
         if (v2 != NULL) {
-            VCALL(v2, 4)(v2, ((char *)((void *)this)) + 160);
+            VCALL(v2, 4)(v2, (void *)this + 160);
         }
         v3 = (struct s_1458dedc0_32 *)this->f0x58_64;
-        sub_141484fb0(v3->f0x1dc_32, ((void *)(v3->f0x1e0_64)), &local_18, 23);
+        sub_141484fb0(v3->f0x1dc_32, v3->f0x1e0_64, &local_18, 23);
         v4 = (void *)local_18;
         if (v4 != NULL) {
-            VCALL(v4, 4)(v4, ((char *)((void *)this)) + 208);
+            VCALL(v4, 4)(v4, (void *)this + 208);
         }
     }
     ((struct class_1466412a0 *)((struct class_1466412a0 *)((uint64_t)this + 208)))->dtor();

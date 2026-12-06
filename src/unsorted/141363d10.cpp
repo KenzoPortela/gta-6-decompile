@@ -30,7 +30,7 @@ int32_t class_1465176b0::vf28()
             return 0;
         }
     }
-    sub_141363d90(((void *)(sub_144da10f0(v4))), 2);
+    sub_141363d90(sub_144da10f0(v4), 2);
     this->f0x100_8 = this->f0x100_8 & 0x7f;
     return 0;
 }

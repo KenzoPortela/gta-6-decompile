@@ -9,17 +9,18 @@
 #include "unsorted/145268290.h"
 #include "unsorted/1455abf80.h"
 
-void sub_140392ca0(struct class_1461d96f0 *a1)
+uint64_t sub_140392ca0(struct class_1461d96f0 *a1)
 {
     uint32_t v1;
+    uint64_t v2;
 
     sub_14513f360(a1);
-    if ((uint8_t)a1->vt->vf27(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf27)(a1)   == 0) {
         sub_1402629a0(a1, 0xffffffff);
     } else {
         a1->vt->vf15(a1);
-        a1->f0x3bc_32 = (uint32_t)a1->vt->vf25(a1);
-        a1->f0x3c0_32 = (uint32_t)a1->vt->vf26(a1);
+        a1->f0x3bc_32 = ((uint32_t (*)(FD_ANYARGS))a1->vt->vf25)(a1);
+        a1->f0x3c0_32 = ((uint32_t (*)(FD_ANYARGS))a1->vt->vf26)(a1);
         sub_1455abf80(a1);
         sub_142432340(a1);
         sub_144e7d6d0(a1, a1->f0x1c0_64);
@@ -36,6 +37,7 @@ void sub_140392ca0(struct class_1461d96f0 *a1)
             sub_145268290(a1);
         }
     }
-    a1->f0x3de_8 = (uint8_t)a1->vt->vf4(a1);
-    return;
+    v2 = a1->vt->vf4(a1);
+    a1->f0x3de_8 = v2;
+    return v2;
 }

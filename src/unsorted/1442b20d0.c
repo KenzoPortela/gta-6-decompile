@@ -24,7 +24,7 @@ void *class_1465d8e90__vf14(uint64_t a1, void *a2, struct s_1442b20d0_2 *a3)
     }
     v3 = *(ptr_u *)(v1->f0x10_64 + 8);
     v4 = *(uint32_u *)(v1->f0x18_64 + 72);
-    if ((uint8_t)VCALL(v3, 5)(v3, 0xc6d2b81e)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 5))(v3, 0xc6d2b81e)   == 0) {
         v2 = 0;
         *(uint32_u *)a2 = v2;
         return a2;

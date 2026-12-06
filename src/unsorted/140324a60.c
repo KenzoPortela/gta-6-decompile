@@ -6,7 +6,7 @@
 #include "unsorted/1451e3040.h"
 #include "unsorted/1451e3290.h"
 
-void sub_140324a60(struct s_140324a60_0 *a1)
+uint64_t sub_140324a60(struct s_140324a60_0 *a1)
 {
     struct s_140324a60_32 *v1;
     struct s_140324a60_35 *v2;
@@ -108,5 +108,5 @@ void sub_140324a60(struct s_140324a60_0 *a1)
     sub_1451e3040(a1, v33);
     sub_1451e3040(a1, v32);
     sub_1451e3040(a1, v31);
-    sub_1451e3040(a1, v35); return;
+    return sub_1451e3040(a1, v35);
 }

@@ -22,10 +22,11 @@ struct s_141ac4f50_35 {
 _Static_assert(sizeof(struct s_141ac4f50_35) == 1388, "");
 #define s_141ac4f50_32 class_1465a8e60
 
+struct class_14650f240;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
-void sub_141ac4f50(struct s_141ac4f50_0 *a1, struct s_141ac4f50_1 *a2, uint32_t a3, uint64_t a4);
+struct class_14650f240 *sub_141ac4f50(struct s_141ac4f50_0 *a1, struct s_141ac4f50_1 *a2, uint32_t a3, uint64_t a4);
 void sub_141ac5150(uint32_t a1);
 
 #ifdef __cplusplus

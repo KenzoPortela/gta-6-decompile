@@ -71,7 +71,7 @@ void sub_1404dd290(void *a1, struct s_1404dd290_1 *a2, uint32_t a3, uint32_t a4,
                 }
             }
             v9 = a6;
-            __chkstk();
+            ((void (*)(FD_ANYARGS))__chkstk)(v9);
             *(ptr_u *)local_58 = &local_d8;
             local_d8 = 0;
             *(uint32_u *)&local_58[8] = 0x800004;

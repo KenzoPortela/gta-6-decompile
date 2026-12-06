@@ -66,7 +66,7 @@ struct s_140a2e3c0_0;
 
 extern const uint8_t g_146176a68[];
 
-float sub_141643d70(struct s_141643d70_0 *a1, struct s_141643d70_1 *a2, struct s_141643d70_2 *a3, struct s_141643d70_3 *a4);
+void sub_141643d70(struct s_141643d70_0 *a1, struct s_141643d70_1 *a2, struct s_141643d70_2 *a3, struct s_141643d70_3 *a4);
 void sub_1416441d0(struct s_1416441d0_0 *a1, struct s_1416441d0_1 *a2, struct s_1416441d0_2 *a3);
 
 #ifdef __cplusplus

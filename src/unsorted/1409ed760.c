@@ -20,12 +20,12 @@ void sub_1409ed760(uint64_t a1)
     return;
 }
 
-uint128_t sub_1409ed800(void *a1)
+void sub_1409ed800(void *a1)
 {
     v256_t v1;
 
     v1 = *(v256_u *)a1;
     *(v256_u *)&g_147676620 = *(v256_u *)(a1 + 32);
     *(v256_u *)&g_147676600 = v1;
-    return trunc128_256(v1);
+    return;
 }

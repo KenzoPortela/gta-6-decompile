@@ -17,9 +17,11 @@ struct class_14619d780 * ctor(uint64_t a2); struct class_14619d780 * deleting_dt
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14619d780) == 48, "");
 
+struct class_14619d780;
+
 extern const uint8_t g_14619d780[];
 
-void sub_1422cb7a0(void);
+struct class_14619d780 *sub_1422cb7a0(void);
 
 #ifdef __cplusplus
 }

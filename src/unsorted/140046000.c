@@ -3,7 +3,7 @@
 #include "unsorted/140046000.h"
 #include "unsorted/14003b570.h"
 
-int8_t sub_140046000(struct class_1465fa3f0 *a1)
+void sub_140046000(struct class_1465fa3f0 *a1)
 {
     uint8_t v1;
 
@@ -12,5 +12,5 @@ int8_t sub_140046000(struct class_1465fa3f0 *a1)
     if (v1 >= (uint8_t)f32_to_i32_trunc(*(float_u *)(g_149ae8920 + ((uint64_t)*(uint8_t *)&g_149ae892c << 2)))) {
         a1->f0x1f_8 = 1;
     }
-    return v1;
+    return;
 }

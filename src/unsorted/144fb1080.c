@@ -30,10 +30,10 @@ uint64_t sub_144fb1080(struct s_144fb1080_0 *a1)
         if (v2 != (uint64_t)sub_14004bc60) {
             v4 = ((fn_t)v2)(v1, sub_14004bc60);
         } else {
-            v4 = sub_14004bc60(v1);
+            v4 = sub_14004bc60(v1, 96);
         }
     } else {
-        v4 = class_1465a13c0__vf5(v1);
+        v4 = class_1465a13c0__vf5(v1, 112);
     }
     v5 = (uint64_t)1 << ((uint8_t)sub_144fb1110(a1->f0x8_64) & 0x3f);
     return v4 > v5 ? v4 : v5;

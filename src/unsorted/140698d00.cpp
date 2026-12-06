@@ -13,27 +13,28 @@
 #include "unsorted/145059fd0.h"
 #include "unsorted/1450c9710.h"
 
-void sub_140698d00(void *a1)
+uint64_t sub_140698d00(void *a1)
 {
-    uint128_t v1, v2, v7;
-    float v3;
-    uint64_t v4, v5, v6;
+    uint64_t v1, v5;
+    uint128_t v2, v3, v6;
+    float v4;
 
-    if ((uint8_t)VCALL(a1, 5)(a1)   != 0) {
-        ((void (*)(FD_ANYARGS))sub_140698dc0)(((char *)(a1)) + 56,   &v1);
-        ((void (*)(FD_ANYARGS))sub_140698dc0)(((char *)(a1)) + 72,   &v2);
-        v3 = as_f32((uint32_t)v2) + as_f32((uint32_t)v1);
-        v4 = sub_140698dd0(((struct s_1401807d0_0 *)(((char *)(a1)) + 88)));
-        v5 = sub_140698dd0(((struct s_1401807d0_0 *)(((char *)(a1)) + 104)));
-        if (!(1.0f >= v3)) {
-            v6 = v5 + v4;
-            if (v6 >= 1000) {
-                v7 = sub_14127b340(insert128(v2, as_u32(v3 / (float)(int64_t)(mulhi_u64(v6 >> 3, 0x20c49ba5e353f7cf) >> 4)), 0, 32));
-                sub_140698fc0(((struct s_1401807d0_0 *)(((char *)(a1)) + 120)), v7); return;
+    v1 = VCALL(a1, 5)(a1);
+    if ((uint8_t)v1 != 0) {
+        ((void (*)(FD_ANYARGS))sub_140698dc0)(((char *)(a1)) + 56,   &v2);
+        ((void (*)(FD_ANYARGS))sub_140698dc0)(((char *)(a1)) + 72,   &v3);
+        v4 = as_f32((uint32_t)v3) + as_f32((uint32_t)v2);
+        v5 = sub_140698dd0(((struct s_1401807d0_0 *)(((char *)(a1)) + 88)));
+        v1 = sub_140698dd0(((struct s_1401807d0_0 *)(((char *)(a1)) + 104)));
+        if (!(1.0f >= v4)) {
+            v1 = v1 + v5;
+            if (v1 >= 1000) {
+                v6 = sub_14127b340(insert128(v3, as_u32(v4 / (float)(int64_t)(mulhi_u64(v1 >> 3, 0x20c49ba5e353f7cf) >> 4)), 0, 32));
+                return sub_140698fc0(((struct s_1401807d0_0 *)(((char *)(a1)) + 120)), v6);
             }
         }
     }
-    return;
+    return v1;
 }
 
 void sub_140698dc0(struct s_140698e70_0 *a1)
@@ -62,7 +63,7 @@ uint64_t sub_140698e00(struct s_140698e00_0 *a1)
     void *v2;
     uint8_t local_18[12];
 
-    if (__builtin_expect(!!((uint8_t)sub_140203db0(a1) == 0), 0)) {
+    if ((uint8_t)sub_140203db0(a1) == 0) {
         v1 = 0;
     } else {
         v2 = *(ptr_u *)&g_14a922f98;
@@ -75,11 +76,13 @@ uint64_t sub_140698e00(struct s_140698e00_0 *a1)
 
 uint64_t sub_140698e40(struct s_14019bbb0_0 *a1, struct s_140698e40_1 *a2)
 {
+    uint32_t v1;
     uint8_t local_10[12];
 
-    *(uint32_u *)&local_10[8] = a2->f0x8_32;
+    v1 = a2->f0x8_32;
+    *(uint32_u *)&local_10[8] = v1;
     *(uint64_u *)local_10 = a2->f0x0_64;
-    return sub_140698ee0(a1, ((struct s_1401807d0_0 *)(local_10)));
+    return ((uint64_t (*)(FD_ANYARGS))sub_140698ee0)(a1, local_10, (uint8_t)v1);
 }
 
 void sub_140698e70(struct s_140698e70_0 *a1)
@@ -98,11 +101,13 @@ void sub_140698e70(struct s_140698e70_0 *a1)
 
 void sub_140698eb0(struct s_14019bbb0_0 *a1, struct s_140698eb0_1 *a2)
 {
+    uint32_t v1;
     uint8_t local_10[12];
 
-    *(uint32_u *)&local_10[8] = a2->f0x8_32;
+    v1 = a2->f0x8_32;
+    *(uint32_u *)&local_10[8] = v1;
     *(uint64_u *)local_10 = a2->f0x0_64;
-    sub_140affa10(a1, ((struct s_1401807d0_0 *)(local_10)));
+    ((uint64_t (*)(FD_ANYARGS))sub_140affa10)(a1, local_10, (uint8_t)v1);
     return;
 }
 
@@ -116,7 +121,7 @@ uint64_t sub_140698ee0(struct s_14019bbb0_0 *a1, struct s_140698ee0_1 *a2)
     a2->f0x8_32 = *(uint32_u *)&local_24[8];
     a2->f0x0_64 = *(uint64_u *)local_24;
     v1 = (void *)sub_145059fd0(a1, a2);
-    if (__builtin_expect(!!(v1 == NULL), 0)) {
+    if (v1 == NULL) {
         v2 = 0;
     } else {
         v2 = VCALL(v1, 20)(v1);
@@ -143,10 +148,13 @@ int32_t class_1463f13e0::vf5()
     return ((uint64_t)this & 0xffffffffffffff00) | (((*(uint8_t *)(v1 + 210) ^ 1) & *(uint8_t *)(v1 + 209)) | ((*(uint8_t *)(v1 + 186) ^ 1) & *(uint8_t *)(v1 + 185)));
 }
 
-void sub_140698fc0(struct s_140203db0_0 *a1, uint128_t a2)
+int32_t sub_140698fc0(struct s_140203db0_0 *a1, uint128_t a2)
 {
-    if ((uint8_t)sub_140203db0(a1) == 0) {
-        return;
+    uint64_t v1;
+
+    v1 = sub_140203db0(a1);
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
-    sub_14074c030(a1, a2); return;
+    return sub_14074c030(a1, a2);
 }

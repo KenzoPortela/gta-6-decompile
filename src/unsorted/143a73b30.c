@@ -38,9 +38,8 @@ int8_t sub_143a73b30(uint64_t a1, void *a2)
     sub_143a73d50(*(uint64_u *)&g_14924f9a0);
     sub_1407e9f20();
     sub_140c33a60(*(uint64_u *)&g_14924f9a0, a2);
-    v1 = *(uint32_u *)&g_1491c1b50;
+    v1 = atomic_cas32((uint64_t)&g_1491c1b50, 0, 1);
     v2 = v1 == 0;
-    *(uint32_u *)&g_1491c1b50 = v2 ? 1 : v1;
     if ((uint32_t)(v2 ? 0 : (uint64_t)v1) == 1) {
         v3 = 8;
         for (;;) {
@@ -49,11 +48,10 @@ int8_t sub_143a73b30(uint64_t a1, void *a2)
                 if (*(uint32_u *)local_28 >= v3) break;
                 *(uint32_u *)local_28 = *(uint32_u *)local_28 + 1;
             }
-            v4 = *(uint32_u *)&g_1491c1b50;
+            v4 = atomic_cas32((uint64_t)&g_1491c1b50, 0, 1);
             v5 = v4 == 0;
-            *(uint32_u *)&g_1491c1b50 = v5 ? 1 : v4;
-            if ((uint32_t)(v5 ? 0 : (uint64_t)v4) != 1) break;
             v3 = shl32(v3, (uint8_t)(v3 < 1024));
+            if ((uint32_t)(v5 ? 0 : (uint64_t)v4) != 1) break;
         }
     }
     v6 = *(float_u *)&g_1491c1b78;
@@ -110,7 +108,7 @@ void sub_143a73d50(struct class_1465261c0 *a1)
     int32_t v1, v4;
     void *v2;
     int64_t v3;
-    uint64_t v5, v9, v10, v11;
+    uint64_t v5, v9;
     uint128_t v6, v8;
     uint32_t v7;
     uint128_t local_88;
@@ -134,24 +132,22 @@ void sub_143a73d50(struct class_1465261c0 *a1)
         if (v7 == 0) {
             local_68 = v8;
             v9 = (uint64_t)&local_68;
-            sub_143a73f10(v9);
-            v4 = a1->f0x8048_32;
         } else if (v7 == 2) {
             local_78 = v8;
             sub_143a73f10(&local_78);
             local_88 = v8;
-            v10 = (uint64_t)&local_88;
-            sub_143a73f10(v10);
-            v4 = a1->f0x8048_32;
-        } else if (v7 == 1) {
+            v9 = (uint64_t)&local_88;
+        } else {
+            if (v7 != 1) goto L_b10;
             local_58 = v8;
-            v11 = (uint64_t)&local_58;
-            sub_143a73f10(v11);
-            v4 = a1->f0x8048_32;
+            v9 = (uint64_t)&local_58;
         }
+        sub_143a73f10(v9);
+        v4 = a1->f0x8048_32;
+    L_b10:
         v3 = v3 + 1;
-        if (v3 >= v4) break;
         v2 = v2 + 16;
+        if (v3 >= v4) break;
     }
     a1->f0x8048_32 = 0;
     return;

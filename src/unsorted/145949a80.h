@@ -5,9 +5,10 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_145949ac0_2 s_140064f50_34
 #define s_145949ae0_2 s_1400b1370_33
+#define s_1400ff260_0 s_1400262f0_0
 
 
-struct s_1400ff260_0;
+struct s_1400262f0_0;
 struct s_140064f50_34;
 struct s_1400b1370_33;
 

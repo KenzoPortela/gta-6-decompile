@@ -30,10 +30,10 @@ void sub_14010a0c0(struct s_14010a0c0_0 *a1)
         }
         sub_144dace90(&local_30, 0);
         v4 = local_30;
+        v2 = v1 != v4;
         if (v1 != v4) {
             a1->f0x10_64 = v4;
         }
-        v2 = v1 != v4;
         v3 = 1;
     }
 L_b8:

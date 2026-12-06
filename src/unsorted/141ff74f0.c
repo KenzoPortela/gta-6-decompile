@@ -15,11 +15,10 @@ void sub_141ff74f0(struct s_141ff74f0_0 *a1)
 
     v1 = (struct s_141ff74f0_32 *)a1->f0x3b8_64;
     if (v1 != NULL) {
-        v2 = v1->f0x30_32;
-        v1->f0x30_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         }
         a1->f0x3b8_64 = 0;
     }

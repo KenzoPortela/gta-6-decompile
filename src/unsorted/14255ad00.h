@@ -183,13 +183,13 @@ struct s_140001550_33;
 
 int8_t sub_14255ad00(void);
 void sub_14255ad10(struct s_14255ad10_0 *a1, uint32_t a2);
-void sub_14255adf0(struct s_14255adf0_0 *a1);
+uint64_t sub_14255adf0(struct s_14255adf0_0 *a1);
 void *sub_14255ae30(void *a1, void *a2);
 int8_t sub_14255ae40(struct s_14255ae40_0 *a1);
 void sub_14255b2d0(struct s_14255b2d0_0 *a1, struct s_14255b2d0_1 *a2);
 void sub_14255b370(struct s_14255b370_0 *a1, struct s_14255b370_1 *a2);
 void sub_14255b570(struct s_14255b570_0 *a1, void *a2);
-void sub_14255b5e0(struct s_14255b5e0_0 *a1);
+int8_t sub_14255b5e0(struct s_14255b5e0_0 *a1);
 void sub_14255b960(struct s_14255b960_0 *a1);
 void sub_14255ba60(struct s_14255ba60_0 *a1, uint64_t a2);
 int8_t sub_14255bb50(struct s_14255bb60_0 *a1, uint32_t a2);

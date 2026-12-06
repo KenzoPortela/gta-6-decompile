@@ -229,16 +229,12 @@ void sub_1418c5300(struct s_1418c5300_0 *a1, uint32_t a2)
     return;
 }
 
-uint64_t sub_1418c5890(struct s_1418c5890_0 *a1, uint32_t a2)
+void sub_1418c5890(struct s_1418c5890_0 *a1, uint32_t a2)
 {
-    uint64_t rax;
-    uint8_t v1;
-
-    v1 = a2 != 1;
-    if (v1 == a1->f0x85_8 || a1->f0x84_8 >= 2) {
-        return (rax & 0xffffffffffffff00) | v1;
+    if ((uint8_t)(a2 != 1) == a1->f0x85_8 || a1->f0x84_8 >= 2) {
+        return;
     }
-    return sub_1410ef120(a1);
+    sub_1410ef120(a1); return;
 }
 
 void *sub_1418c58b0(struct s_1418c58b0_0 *a1)

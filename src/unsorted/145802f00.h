@@ -17,8 +17,8 @@ extern v128_t g_1492495bc;
 extern v128_t g_1492495dc;
 extern v128_t g_1492495fc;
 
-uint128_t sub_145802f00(struct class_1465261c0 *a1);
-uint128_t sub_145802f30(void);
+void sub_145802f00(struct class_1465261c0 *a1);
+void sub_145802f30(void);
 
 #ifdef __cplusplus
 }

@@ -7,6 +7,7 @@ extern "C" {
 
 
 struct class_1463df880;
+struct class_1463df8d0;
 
 extern uint64_t g_148fe1170;
 

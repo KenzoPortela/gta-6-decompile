@@ -10,6 +10,6 @@ int8_t class_1464f2390::vf11(struct s_14004dc20_0 *a2, struct s_142d482d0_32 *a3
 {
     uint64_t v1;
 
-    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x20_32)));
+    v1 = sub_144e6ea00(a2, this->f0x20_32);
     return a3->f0x2a48_64 == v1;
 }

@@ -34,6 +34,7 @@ void sub_1426a3520(struct s_1426a3520_0 *a1, struct s_140080650_2 *a2, struct s_
         v3 = NULL;
     } else {
         v3 = (struct s_1426a3520_32 *)sub_144f98d80(v2);
+        a3 = (struct s_1426a3520_2 *)__clobbered_r8;
     }
     v4 = a1->f0xf0_32;
     if (v4 != 4) {
@@ -43,7 +44,7 @@ void sub_1426a3520(struct s_1426a3520_0 *a1, struct s_140080650_2 *a2, struct s_
         *(ptr_u *)(v5 + 24) = a4;
         *(uint8_t *)(v5 + 69) = 0;
         *(uint32_u *)(v5 + 32) = 4;
-        ((void (*)(FD_ANYARGS))sub_144fdf4b0)(v3->f0x9c_32, a2, __noarg, a4->f0x50_32,   &v6);
+        sub_144fdf4b0(v3->f0x9c_32, a2, a3, a4->f0x50_32,   &v6);
         *(uint32_u *)(v5 + 40) = v6;
         local_58 = *(uint128_t *)((void *)v3 + 112);
         sub_144dc3790(&local_58, &local_48);

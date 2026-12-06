@@ -37,7 +37,7 @@ extern "C" {
 #define s_140e08a90_32 s_140001550_33
 #define s_140e08a90_33 s_1400554e0_0
 #define s_140e08a90_34 s_140001440_34
-#define s_140e08cf0_1 s_1400bf940_32
+#define s_140e08cf0_1 s_1400bf940_16
 #define s_140e09700_32 s_140001550_32
 #define s_140e09700_34 s_14002eb40_36
 #define s_140e09700_35 s_1401af390_1
@@ -58,17 +58,17 @@ extern "C" {
 #define s_140e0a370_45 s_14006c4f0_35
 #define s_140e0a370_47 s_14018d010_32
 #define s_140e0ac30_33 s_140002320_36
-#define s_140e0af50_1 s_1400044d0_32
+#define s_140e0af50_1 s_1400044d0_16
 #define s_140e0af50_32 s_140001440_32
 #define s_140e0af50_35 s_14000b5b0_33
 #define s_140e0af50_36 s_14000b5b0_33
 #define s_140e0af50_37 s_14000b5b0_33
 #define s_140e0af50_39 s_14000b5b0_33
 #define s_140e0af50_40 s_140001440_34
-#define s_140e0b9e0_33 s_1400044d0_32
+#define s_140e0b9e0_33 s_1400044d0_16
 #define s_140e0b9e0_34 s_140001440_34
 #define s_140e0bbe0_2 s_140051d40_34
-#define s_140e0bbe0_32 s_140003ab0_36
+#define s_140e0bbe0_32 s_140001140_32
 #define s_140e0bbe0_33 s_14056acb0_35
 #define s_140e0bbe0_34 s_140001440_32
 #define s_140e0bbe0_37 s_140632c70_32
@@ -298,7 +298,7 @@ struct s_140e07f40_1;
 struct s_1404fecb0_35;
 #define s_140e08cf0_0 class_1461d7020
 struct class_1461d7020;
-struct s_1400bf940_32;
+struct s_1400bf940_16;
 #define s_140e08fb0_0 class_1461d7020
 struct class_1461d7020;
 #define s_140e092f0_0 class_1461d7020
@@ -321,7 +321,7 @@ struct s_140e0ae10_0;
 struct s_140e0ae60_1;
 #define s_140e0af50_0 class_1461d7020
 struct class_1461d7020;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 struct s_140e0b9e0_0;
 #define s_140e0bbe0_0 class_1461d7020
 struct class_1461d7020;
@@ -333,7 +333,7 @@ extern const uint8_t g_1461dccf0[];
 extern uint32_t g_147596430;
 extern uint64_t g_147596440;
 
-uint64_t sub_140e07f40(struct s_140e07f40_0 *a1, struct s_140e07f40_1 *a2);
+void sub_140e07f40(struct s_140e07f40_0 *a1, struct s_140e07f40_1 *a2);
 int32_t sub_140e085b0(struct s_1404fecb0_0 *a1, struct s_140e085b0_1 *a2);
 int32_t sub_140e08640(struct s_1404fecb0_0 *a1, struct s_140e08640_1 *a2);
 int8_t sub_140e086f0(struct s_140e086f0_0 *a1, struct s_140e086f0_1 *a2);

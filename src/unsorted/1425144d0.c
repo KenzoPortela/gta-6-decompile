@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1425144d0.h"
 
-void sub_1425144d0(struct s_1425144d0_0 *a1)
+uint16_t sub_1425144d0(struct s_1425144d0_0 *a1)
 {
     uint16_t v1;
     void *v2;
@@ -22,5 +22,5 @@ void sub_1425144d0(struct s_1425144d0_0 *a1)
             v3 = v4;
         } while (v1 != v3);
     }
-    return;
+    return v1;
 }

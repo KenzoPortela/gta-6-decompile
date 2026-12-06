@@ -35,9 +35,9 @@ __regs_t class_1465c7930::vf6()
         v3->f0x12_8 = v3->f0x12_8 & 0xfd;
         v4 = v1->f0x9c_32;
     }
-    rax = (struct s_14430aa50_32 *)((void * (*)(FD_ANYARGS))sub_141223540)(v4, 1,   &xmm0);
-    if (rax != NULL && *(uint8_t *)(((char *)((void *)rax)) + 468) == 1) {
-        return __tailcall(sub_144632440(((struct s_140401310_35 *)(rax)), 0));
+    rax = (struct s_14430aa50_32 *)sub_141223540(v4, 1,   &xmm0);
+    if (rax != NULL && *(uint8_t *)((void *)rax + 468) == 1) {
+        return __tailcall(sub_144632440(rax, 0));
     }
     return __regs(  (uint64_t)rax,   xmm0);
 }

@@ -8,41 +8,41 @@
 #include "unsorted/144da6540.h"
 #include "unsorted/145320c60.h"
 
-void class_1461ddfa0::vf6()
+uint64_t class_1461ddfa0::vf6()
 {
     struct s_145320c60_0 *v1;
     struct s_141f70200_32 *v2;
-    struct s_141f70200_33 *v3;
-    uint32_t v4;
-    void *v5, *v6, *v7, *v8;
-    uint64_t v9;
+    uint32_t v3;
+    void *v4, *v5, *v6;
+    uint64_t v7;
 
     v1 = (struct s_145320c60_0 *)this->f0x10_64;
     if (v1 == NULL) {
-        if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 24))) == 0) {
-            return;
+        v2 = (struct s_141f70200_32 *)sub_144da31b0((void *)this + 24);
+        if (v2 == NULL) {
+            return (uint64_t)v2;
         }
     }
-    v2 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
+    v2 = *(ptr_u *)&g_14ab56e38;
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
-    v3 = (struct s_141f70200_33 *)sub_144da6540(v2->f0x9c_32);
-    if (v3 == NULL) {
-        return;
+    v2 = (struct s_141f70200_32 *)sub_144da6540(v2->f0x9c_32);
+    if (v2 == NULL) {
+        return (uint64_t)v2;
     }
-    v4 = v3->f0xbf8_32;
+    v3 = *(uint32_u *)((void *)v2 + 3064);
     if (v1 != NULL) {
-        sub_145320c60(v1, 0xd81f8ff9, v4);
+        sub_145320c60(v1, 0xd81f8ff9, v3);
     }
-    v5 = ((char *)((void *)this)) + 24;
-    v6 = (void *)sub_144da31b0(((struct s_140837590_37 *)(v5)));
-    if (v6 == NULL) {
-        return;
+    v4 = (void *)this + 24;
+    v2 = (struct s_141f70200_32 *)sub_144da31b0(v4);
+    if (v2 == NULL) {
+        return (uint64_t)v2;
     }
-    v7 = *(ptr_u *)v6;
-    VTCALL(v7, 3)(v6, 0xd3553d37, v7);
-    v8 = (void *)sub_144da31b0(((struct s_140837590_37 *)(v5)));
-    v9 = *(uint64_u *)(*(uint64_u *)v8 + 24);
-    ((fn_t)v9)(v8, 0x54b79f21, v9); return;
+    v5 = *(ptr_u *)v2;
+    VTCALL(v5, 3)(v2, 0xd3553d37, v5);
+    v6 = (void *)sub_144da31b0(v4);
+    v7 = *(uint64_u *)(*(uint64_u *)v6 + 24);
+    return ((fn_t)v7)(v6, 0x54b79f21, v7);
 }

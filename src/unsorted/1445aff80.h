@@ -6,7 +6,7 @@ extern "C" {
 #define s_1445aff80_41 s_140285ff0_33
 #define s_1445b0920_32 s_14059d0a0_33
 #define s_1445b0700_32 s_140d0a690_32
-#define s_1445aff80_32 s_140096f50_50
+#define s_1445aff80_32 s_140096f50_46
 #define s_1445aff80_43 s_140059020_1
 #define s_1445aff80_45 s_140026970_2
 #define s_1445aff80_46 s_1406e18e0_32
@@ -92,8 +92,8 @@ extern const uint8_t g_146637640[];
 extern const uint8_t g_146637900[];
 
 uint64_t sub_1445b06d0(float a1);
-void sub_1445b0700(struct s_1445b0700_0 *a1);
-void sub_1445b08f0(void *a1, uint32_t a2);
+uint64_t sub_1445b0700(struct s_1445b0700_0 *a1);
+uint64_t sub_1445b08f0(void *a1, uint32_t a2);
 int8_t sub_1445b0900(void *a1);
 void *sub_1445b0920(struct s_1445b0920_0 *a1);
 

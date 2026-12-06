@@ -20,7 +20,7 @@ void sub_14523d1c0(struct s_14523d270_0 *a1)
     do {
         v4 = *(uint64_u *)(v2->f0x0_64 + 16);
         if (v4 != (uint64_t)class_146661690__vf2) {
-            if ((uint8_t)((fn_t)v4)(v2)   == 0) goto continue_b4;
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v4))(v2)   == 0) goto continue_b4;
         } else if ((v2->f0x54_8 & 1) == 0) goto continue_b4;
         v5 = (struct s_14523d1c0_33 *)v2->f0xa0_64;
         if (v5 == NULL) goto continue_b4;

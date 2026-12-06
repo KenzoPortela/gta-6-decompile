@@ -7,5 +7,5 @@
 
 void class_1465addd0::vf10(struct s_1400016d0_33 *a2)
 {
-    sub_1450bc1b0(((struct s_140030be0_0 *)(((char *)((void *)this)) + 592)), a2); return;
+    sub_1450bc1b0((void *)this + 592, a2); return;
 }

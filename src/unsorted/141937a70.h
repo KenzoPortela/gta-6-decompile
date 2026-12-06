@@ -65,10 +65,10 @@ struct class_146696f80;
 struct class_146696f80;
 
 void sub_141937bc0(struct class_146720e30 *a1, struct s_144f64640_0 *a2);
-int8_t sub_141937dc0(struct class_146720e30 *a1, struct s_140a89e00_2 *a2, struct s_141937dc0_2 *a3);
+void sub_141937dc0(struct class_146720e30 *a1, struct s_140a89e00_2 *a2, struct s_141937dc0_2 *a3);
 void sub_141938330(struct class_146720e30 *a1, struct s_140a89e00_2 *a2, struct s_141938330_2 *a3);
 struct s_1419389d0_16 *sub_1419389d0(void *a1, int8_t a2, uint16_t a3);
-void sub_141938a10(struct class_146720e30 *a1, struct s_141938a10_1 *a2);
+uint64_t sub_141938a10(struct class_146720e30 *a1, struct s_141938a10_1 *a2);
 
 #ifdef __cplusplus
 }

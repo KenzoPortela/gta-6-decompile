@@ -6,7 +6,7 @@
 #include "unsorted/144e2a0d0.h"
 #include "unsorted/145223610.h"
 
-void sub_14002e040(struct s_14002e040_0 *a1, uint32_t a2, uint64_t a3, uint16_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
+uint64_t sub_14002e040(struct s_14002e040_0 *a1, uint32_t a2, uint64_t a3, uint16_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
 {
     uint64_t v1, v3, v4, v6, v7;
     void *v2;
@@ -24,9 +24,8 @@ void sub_14002e040(struct s_14002e040_0 *a1, uint32_t a2, uint64_t a3, uint16_t 
     sub_140004b40(a1);
     v6 = (uint64_t)a2 << 4;
     v7 = a1->f0x12d0_64 + v6 + 8;
-    v8 = *(uint32_u *)v7;
+    v8 = atomic_cas32(v7, 0, 1);
     v9 = v8 == 0;
-    *(uint32_u *)v7 = v9 ? 1 : v8;
     if ((uint32_t)(v9 ? 0 : (uint64_t)v8) == 1) {
         v10 = 8;
         do {
@@ -35,14 +34,13 @@ void sub_14002e040(struct s_14002e040_0 *a1, uint32_t a2, uint64_t a3, uint16_t 
                 if (v11 >= v10) break;
                 v11 = v11 + 1;
             }
-            v12 = *(uint32_u *)v7;
+            v12 = atomic_cas32(v7, 0, 1);
             v13 = v12 == 0;
-            *(uint32_u *)v7 = v13 ? 1 : v12;
             v10 = shl32(v10, (uint8_t)(v10 < 1024));
         } while ((uint32_t)(v13 ? 0 : (uint64_t)v12) == 1);
     }
     v5->f0x10_64 = *(uint64_u *)(a1->f0x12d0_64 + v6);
     *(ptr_u *)(a1->f0x12d0_64 + v6) = v5;
     *(uint32_u *)v7 = 0;
-    sub_144d9dab0(a1); return;
+    return sub_144d9dab0(a1);
 }

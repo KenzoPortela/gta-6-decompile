@@ -4,6 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1400042c0.h"
 #include "unsorted/140007de0.h"
+#include "unsorted/14000aa70.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/140047ce0.h"
 #include "unsorted/140049600.h"
@@ -113,7 +114,7 @@ void sub_141c8d7f0(struct s_141c8d7f0_0 *a1, uint32_t a2)
     uint32_t v4, v11;
     struct s_14270fba0_3 *v5;
     struct s_141c8d7f0_35 *v6;
-    uint8_t v7, v12;
+    uint8_t v7, v12, v14;
     void *v8;
     struct s_141c8d7f0_36 *v9;
     uint64_t v10;
@@ -205,7 +206,8 @@ L_b14:
     v13 = *(uint16_u *)&local_64[14];
     *(uint8_t *)&local_50[13] = *(uint8_t *)&local_64[13];
     *(uint16_u *)&local_50[14] = v13;
-    *(uint8_t *)&local_50[16] = *(uint8_t *)&local_64[16];
-    sub_1418175e0(local_50);
+    v14 = *(uint8_t *)&local_64[16];
+    *(uint8_t *)&local_50[16] = v14;
+    sub_1418175e0(local_50, v14);
     return;
 }

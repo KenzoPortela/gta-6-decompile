@@ -14,7 +14,7 @@ struct class_1463e2d30 *class_1463e2d30::ctor(struct class_1463e2ce0 *a2)
     this->f0x10_64 = (uint64_t)a2;
     this->f0x18_32 = 256;
     this->f0x20_32 = v1;
-    this->vt = ((struct class_1463e2d30_vtbl *)((void *)&g_1463e2d30));
-    memset(((char *)((void *)this)) + 48, 0, 4000);
+    this->vt = (void *)&g_1463e2d30;
+    memset((void *)this + 48, 0, 4000);
     return this;
 }

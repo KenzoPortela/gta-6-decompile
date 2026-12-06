@@ -15,9 +15,9 @@
 #include "unsorted/145aa7150.h"
 #include "unsorted/145b29480.h"
 
-void sub_145b29220(uint64_t a1, struct s_145b29250_1 *a2)
+int32_t sub_145b29220(uint64_t a1, struct s_145b29250_1 *a2)
 {
-    sub_145b29230(a2); return;
+    return sub_145b29230(a2);
 }
 
 int32_t sub_145b29230(struct s_145b29250_1 *a1)
@@ -33,9 +33,9 @@ int32_t sub_145b29230(struct s_145b29250_1 *a1)
 
 int32_t sub_145b29250(struct s_145b29250_0 *a1, struct s_145b29250_1 *a2)
 {
-    uint64_t v1, v3, v4, v6, v7, v13, v14, v16;
-    uint32_t v2, v10, v11, v15;
-    void *v5, *v8, *v12, *v17;
+    uint64_t v1, v3, v4, v6, v7, v13, v14, v15, v17;
+    uint32_t v2, v10, v11, v16;
+    void *v5, *v8, *v12, *v18;
     struct s_145b29250_32 *v9;
     uint8_t local_270[17];
     uint8_t local_258[135];
@@ -84,21 +84,22 @@ int32_t sub_145b29250(struct s_145b29250_0 *a1, struct s_145b29250_1 *a2)
         return v11;
     }
     v12 = (void *)v9->f0x10_64;
-    v13 = 0;
+    v13 = (uint64_t)v10 << 3;
+    v14 = 0;
     do {
-        v14 = *(uint64_u *)(v12 + v13);
-        v15 = a1->f0x7c_32;
-        if (v15 == a1->f0x78_32) {
-            sub_145761eb0((void *)a1 + 120, v15 + v10);
-            v16 = a1->f0x7c_32;
+        v15 = *(uint64_u *)(v12 + v14);
+        v16 = a1->f0x7c_32;
+        if (v16 == a1->f0x78_32) {
+            sub_145761eb0((void *)a1 + 120, v16 + v10);
+            v17 = a1->f0x7c_32;
         } else {
-            v16 = v15;
+            v17 = v16;
         }
-        v17 = (void *)a1->f0x80_64;
-        v13 = v13 + 8;
-        a1->f0x7c_32 = v16 + 1;
-        *(uint64_u *)(v17 + ((uint64_t)(uint32_t)v16 << 3)) = v14;
-    } while ((uint64_t)v10 << 3 != v13);
+        v18 = (void *)a1->f0x80_64;
+        v14 = v14 + 8;
+        a1->f0x7c_32 = v17 + 1;
+        *(uint64_u *)(v18 + ((uint64_t)(uint32_t)v17 << 3)) = v15;
+    } while (v13 != v14);
     return v11;
 }
 

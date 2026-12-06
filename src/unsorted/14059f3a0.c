@@ -51,12 +51,11 @@ void sub_14059f440(struct s_1451dc190_0 *a1, uint8_t a2)
     sub_14059f470(v1 + 176, a2); return;
 }
 
-int8_t sub_14059f470(struct s_14059f470_0 *a1, uint8_t a2)
+void sub_14059f470(struct s_14059f470_0 *a1, uint8_t a2)
 {
-    uint8_t v1, v2;
+    uint8_t v1;
 
     v1 = a1->f0x64_8;
-    v2 = ((uint8_t)(a2 != 0 ? (uint32_t)v1 : ((v1 & 0x10) != 0 ? (uint32_t)v1 : (uint32_t)(v1 | 4))) & 0xfe) | a2;
-    a1->f0x64_8 = v2;
-    return v2;
+    a1->f0x64_8 = ((uint8_t)(a2 != 0 ? (uint32_t)v1 : ((v1 & 0x10) != 0 ? (uint32_t)v1 : (uint32_t)(v1 | 4))) & 0xfe) | a2;
+    return;
 }

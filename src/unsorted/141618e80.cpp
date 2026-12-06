@@ -10,8 +10,8 @@ int32_t class_1466db020::vf28()
     struct s_141618e80_32 *v1;
     uint32_t v2;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
-    v1 = (struct s_141618e80_32 *)sub_141618ec0(((struct class_146413570 *)(this)));
+    sub_144ecf9d0(this);
+    v1 = (struct s_141618e80_32 *)sub_141618ec0(this);
     if (v1 == NULL) {
         v2 = 1;
     } else if (v1->f0x332_8 == 1) {

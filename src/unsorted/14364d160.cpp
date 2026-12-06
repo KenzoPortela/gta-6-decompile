@@ -12,15 +12,15 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/14579b2d0.h"
 
-void sub_14364d160(void)
+struct class_14647cc10 *sub_14364d160(void)
 {
     struct class_14647cc10 *v1;
 
-    v1 = (struct class_14647cc10 *)sub_144d9c160(80);
+    v1 = (struct class_14647cc10 *)sub_144d9c160(80, 8);
     if (v1 != NULL) {
         ((struct class_14647cc10 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_14364d190(uint64_t a1, struct class_14647cc10 *a2)
@@ -35,7 +35,7 @@ struct class_14647cc10 *class_14647cc10::ctor()
 {
     uint64_t v1, v2;
 
-    this->vt = ((struct class_14647cc10_vtbl *)((void *)&g_1465d8f10));
+    this->vt = (void *)&g_1465d8f10;
     this->f0x8_64 = 0;
     this->f0x10_64 = (uint64_t)&g_1465d8f90;
     this->f0x18_32 = 0;
@@ -54,8 +54,8 @@ struct class_14647cc10 *class_14647cc10::ctor()
     if (v2 == 0) {
         this->f0x20_32 = 0;
     }
-    *(v256_u *)(((char *)((void *)this)) + 40) = v256(0, 0, 0, 0);
-    this->vt = ((struct class_14647cc10_vtbl *)((void *)&g_14647cc10));
+    *(v256_u *)((void *)this + 40) = v256(0, 0, 0, 0);
+    this->vt = (void *)&g_14647cc10;
     this->f0x48_64 = 0;
     return this;
 }
@@ -64,7 +64,7 @@ struct class_14647cc10 *class_14647cc10::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 80);
     }
     return this;
 }
@@ -158,7 +158,7 @@ void class_14647cc10::vf12(uint64_t a2, uint64_t a3)
 {
     void *v1;
 
-    ((struct class_1465d8f10 *)((struct class_1465d8f10 *)this))->vf12(__noarg, ((void *)(a3)));
+    ((struct class_1465d8f10 *)((struct class_1465d8f10 *)this))->vf12(__noarg, a3);
     v1 = (void *)this->f0x48_64;
     if (v1 == NULL) {
         return;
@@ -183,14 +183,14 @@ void *sub_14364d400(void *a1, void *a2, uint64_t a3)
 
 struct class_14659e650 *class_14647cc10__vf15(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b67f10));
+    return *(ptr_u *)&g_146b67f10;
 }
 
 void class_14647cc10::dtor()
 {
     void *v1;
 
-    this->vt = ((struct class_14647cc10_vtbl *)((void *)&g_14647cc10));
+    this->vt = (void *)&g_14647cc10;
     v1 = (void *)this->f0x48_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);

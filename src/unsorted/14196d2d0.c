@@ -22,17 +22,17 @@ void sub_14196d2d0(void)
     uint64_t local_48;
 
     *(ptr_u *)&g_149e708b0 = (void *)sub_144860df0;
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "MOBILE_PRERING",   &v1);
+    sub_144fc2180(0, "MOBILE_PRERING",   &v1);
     local_48 = (uint64_t)sub_144860e80;
     local_4c = v1;
     sub_141c3d3d0(&g_149e708b8, &local_4c, &local_48);
     sub_145373ee0(&local_48, "AMBIENT_SCRIPT_SLOT_%d", 0);
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &local_48,   &v2);
+    sub_144fc2180(0, &local_48,   &v2);
     sub_1454aaa40(&g_14ab73a30, (uint32_t)v2, 0xe7a8cdf1, 0);
     v3 = 1;
     for (;;) {
         sub_145373ee0(&local_48, "AMBIENT_SCRIPT_SLOT_%d", (uint32_t)v3);
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &local_48,   &v4);
+        sub_144fc2180(0, &local_48,   &v4);
         if ((uint8_t)sub_1454aaa40(&g_14ab73a30, (uint32_t)v4, 0xe7a8cdf1, 0) == 0) break;
         if ((uint32_t)v3 != 24) {
             v3 = (uint32_t)(v3 + 1);
@@ -41,12 +41,12 @@ void sub_14196d2d0(void)
         }
     }
     sub_145373ee0(&local_48, "AMBIENT_SCRIPT_SLOT_SMALL_%d", 0);
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &local_48,   &v5);
+    sub_144fc2180(0, &local_48,   &v5);
     sub_1454aaa40(&g_14ab73a30, (uint32_t)v5, 0x96c6e8ee, 0);
     v6 = 1;
     for (;;) {
         sub_145373ee0(&local_48, "AMBIENT_SCRIPT_SLOT_SMALL_%d", (uint32_t)v6);
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &local_48,   &v7);
+        sub_144fc2180(0, &local_48,   &v7);
         if ((uint8_t)sub_1454aaa40(&g_14ab73a30, (uint32_t)v7, 0x96c6e8ee, 0) == 0) break;
         if ((uint32_t)v6 != 24) {
             v6 = (uint32_t)(v6 + 1);

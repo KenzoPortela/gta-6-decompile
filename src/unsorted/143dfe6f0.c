@@ -29,11 +29,11 @@ int8_t sub_143dfe6f0(struct s_143dfe6f0_0 *a1)
     return v1;
 }
 
-void sub_143dfe740(struct s_143dfe740_0 *a1)
+int8_t sub_143dfe740(struct s_143dfe740_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_143dfe6f0(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v1;
-    return;
+    return v1;
 }

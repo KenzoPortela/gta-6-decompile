@@ -52,7 +52,7 @@ struct s_140df18a0_0;
 #define s_140df18a0_2 class_14663e220
 struct class_14663e220;
 
-void sub_140df18a0(struct s_140df18a0_0 *a1, void *a2, struct s_140df18a0_2 *a3);
+uint64_t sub_140df18a0(struct s_140df18a0_0 *a1, void *a2, struct s_140df18a0_2 *a3);
 
 #ifdef __cplusplus
 }

@@ -12,8 +12,8 @@ uint64_t class_146483db0::vf1()
     uint64_t v5;
     uint128_t local_28;
 
-    if ((uint8_t)this->vt->vf2(this)   != 0) {
-        v1 = *(uint128_t *)(((char *)((void *)this)) + 16);
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf2)(this)   != 0) {
+        v1 = *(uint128_t *)((void *)this + 16);
         v2 = (void *)sub_144f97130(8);
         if (v2 != NULL) {
             v3 = rcpps(u128(0x4200000042000000, 0x4200000042000000));

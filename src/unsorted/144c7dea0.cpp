@@ -18,11 +18,11 @@ void class_14670f390::vf37()
     uint32_t v6;
     uint64_t local_20;
 
-    v1 = ((char *)((void *)this)) + 80;
-    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 17) == 0) {
+    v1 = (void *)this + 80;
+    if ((uint8_t)sub_14503fa60(v1, 17) == 0) {
         return;
     }
-    sub_145100600(((struct s_1403805c0_0 *)(v1)), &local_20);
+    sub_145100600(v1, &local_20);
     v2 = (struct s_144c7dea0_32 *)local_20;
     if (v2 == NULL) {
         return;
@@ -32,7 +32,7 @@ void class_14670f390::vf37()
     if (v3->f0x40_8 != 1) {
         v5 = v3->f0x3c_32;
     } else {
-        v5 = (uint32_t)sub_141422060(((struct class_146684de0 *)(v2)));
+        v5 = (uint32_t)sub_141422060(v2);
         v3 = (struct s_144c7dea0_33 *)this->f0x8_64;
     }
     v6 = v3->f0x38_32 - 1;

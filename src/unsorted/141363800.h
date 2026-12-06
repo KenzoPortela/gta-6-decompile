@@ -24,7 +24,7 @@ struct s_140d96dd0_0;
 struct class_14646f650;
 
 void sub_141363800(struct s_141363800_0 *a1);
-uint128_t sub_141363a00(struct s_141363a00_0 *a1);
+void sub_141363a00(struct s_141363a00_0 *a1);
 void sub_141363a20(struct s_141363a20_0 *a1, uint8_t a2);
 void sub_141363b10(uint32_t a1, uint32_t a2);
 

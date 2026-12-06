@@ -22,7 +22,7 @@ extern uint32_t g_14926e838;
 extern v128_t g_14926e840;
 extern uint8_t g_14926e850;
 
-uint64_t sub_1400f50c0(struct s_1400f5150_0 *a1, void *a2);
+void sub_1400f50c0(struct s_1400f5150_0 *a1, void *a2);
 float sub_1400f5150(struct s_1400f5150_0 *a1);
 float sub_1400f51a0(struct s_1400f51a0_0 *a1);
 

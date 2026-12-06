@@ -7,14 +7,14 @@
 #include "unsorted/142bab250.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145cf15e0(void)
+struct class_14633dc90 *sub_145cf15e0(void)
 {
     struct class_14633dc90 *v1;
 
-    v1 = (struct class_14633dc90 *)sub_144d9c160(16);
+    v1 = (struct class_14633dc90 *)sub_144d9c160(16, 8);
     if (v1 != NULL) {
         ((struct class_14633bf90 *)((struct class_14633bf90 *)v1))->ctor();
-        v1->vt = ((struct class_14633dc90_vtbl *)((void *)&g_14633dc90));
+        v1->vt = (void *)&g_14633dc90;
     }
-    return;
+    return v1;
 }

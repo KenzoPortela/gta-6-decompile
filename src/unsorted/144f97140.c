@@ -45,7 +45,7 @@ int8_t sub_144f971b0(struct s_144f971b0_0 *a1, struct s_144f971b0_1 *a2)
         v1 = (void *)a1->f0x8_64;
         v2 = VCALL(v1, 1)(v1);
         v3 = (void *)a2->f0x8_64;
-        if ((uint32_t)v2 == (uint32_t)VCALL(v3, 1)(v3)) {
+        if ((uint32_t)v2 == ((uint32_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3)) {
             v4 = a1->f0x88_32;
             return v4 == a2->f0x88_32;
         }

@@ -5,7 +5,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/145f36320.h"
 
-void sub_144c3b4d0(struct s_145f36320_1 *a1)
+uint64_t sub_144c3b4d0(struct s_145f36320_1 *a1)
 {
-    ((struct class_146716c30 *)((struct class_146716c30 *)sub_144f97130(168)))->ctor(a1); return;
+    return ((struct class_146716c30 *)((struct class_146716c30 *)sub_144f97130(168)))->ctor(a1);
 }

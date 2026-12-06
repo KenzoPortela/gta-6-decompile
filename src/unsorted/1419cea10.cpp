@@ -10,14 +10,14 @@
 
 struct class_146728ed0 *class_146728ed0::vf2(uint32_t a2)
 {
-    void *v1;
+    struct class_14663bde0 *v1;
 
-    this->vt = ((struct class_146728ed0_vtbl *)((void *)&g_146728ed0));
-    sub_140bd6970(((char *)((void *)this)) + 224);
+    this->vt = (void *)&g_146728ed0;
+    sub_140bd6970((void *)this + 224);
     ((struct class_14663e2a0 *)((struct class_14663e2a0 *)this))->ctor_2();
     if (a2 != 0) {
         v1 = *(ptr_u *)&g_14abcc310;
-        VCALL(v1, 12)(v1, this);
+        v1->vt->vf12__purecall(v1, this);
     }
     return this;
 }
@@ -28,7 +28,7 @@ void class_14663e2a0::ctor_2()
     struct s_1419cea60_32 *v1;
     uint32_t v2;
 
-    this->vt = ((struct class_14663e2a0_vtbl *)((void *)&g_14663e2a0));
+    this->vt = (void *)&g_14663e2a0;
     v1 = (struct s_1419cea60_32 *)this->f0xd8_64;
     v2 = v1->f0x18_32;
     v1->f0x18_32 = v2 - 1;

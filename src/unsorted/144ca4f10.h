@@ -25,7 +25,7 @@ struct s_144ca4fb0_0;
 
 extern const v256_t g_1461850c0;
 
-void sub_144ca4f10(void);
+struct s_144ca4fb0_0 *sub_144ca4f10(void);
 void sub_144ca4f40(uint64_t a1, struct s_144ca4fb0_0 *a2);
 void sub_144ca4f50(uint64_t a1, struct s_144ca4f60_0 *a2);
 void sub_144ca4f60(struct s_144ca4f60_0 *a1);

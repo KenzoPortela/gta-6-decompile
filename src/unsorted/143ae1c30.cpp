@@ -8,7 +8,7 @@ struct class_1465608c0 *class_1465608c0__deleting_dtor(struct class_1465608c0 *a
 {
     ((struct class_1465608c0 *)(a1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 48);
     }
     return a1;
 }

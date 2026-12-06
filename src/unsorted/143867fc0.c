@@ -24,7 +24,7 @@ void sub_143867fc0(struct s_143867fc0_0 *a1, struct s_143867fc0_1 *a2)
     }
     sub_14501bda0(a2->f0x308_64, a2->f0x2a45_8, &local_20, a2->f0x2d98_16, a2->f0x2d9a_8);
     v1 = *(uint32_u *)&g_14a9b3f50;
-    ((uint64_t (*)(FD_ANYARGS))sub_144db8640)(sub_14501bc50(local_20), 0, v1,   &v2);
+    sub_144db8640(sub_14501bc50(local_20), 0, v1,   &v2);
     if (!(as_f32((uint32_t)v2) > 0.0f)) {
         return;
     }

@@ -19,7 +19,7 @@ struct class_14636c920 *class_146371220::vf1()
     uint8_t local_c8[148];
 
     *(uint32_u *)&local_d8[8] = 0;
-    sub_1418b7700(((struct s_1418b7700_0 *)(local_c8)));
+    sub_1418b7700(local_c8);
     *(uint32_u *)&local_c8[144] = 0;
     *(ptr_u *)local_d8 = (void *)&g_1466e55e0;
     this->vt->vf2(this, local_d8);

@@ -24,7 +24,7 @@ void class_1465f82f0::dtor()
     struct s_1450267e0_0 *v3;
     uint64_t v4;
 
-    this->vt = ((struct class_1465f82f0_vtbl *)((void *)&g_1465f82f0));
+    this->vt = (void *)&g_1465f82f0;
     sub_14115a5f0(this);
     this->f0x1ec_32 = 0;
     v1 = (void *)this->f0x1c8_64;
@@ -33,11 +33,11 @@ void class_1465f82f0::dtor()
     }
     v2 = this->f0x104_32;
     if (v2 != 0) {
-        v3 = ((struct s_14006eb50_1 *)(((char *)((void *)this)) + 288));
+        v3 = (void *)this + 288;
         v4 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 5);
         do {
             sub_1450267e0(v3);
-            v3 = ((struct s_14006eb50_1 *)(((char *)((void *)v3)) + 48));
+            v3 = (void *)v3 + 48;
             v4 = v4 - 48;
         } while (v4 != 0);
     }

@@ -49,7 +49,8 @@ void sub_141496840(struct s_141496840_0 *a1, struct s_141496840_1 *a2)
             sub_143028580(v3, v4, v7); return;
         }
     }
-    sub_143028580(v3, v4, 0); return;
+    v7 = NULL;
+    sub_143028580(v3, v4, v7); return;
 }
 
 void sub_141496900(struct s_141496900_0 *a1, uint32_t a2)

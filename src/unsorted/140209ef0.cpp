@@ -33,7 +33,7 @@ void class_1461d2350::vf6()
 
 void sub_140209f50(void *a1)
 {
-    if (__builtin_expect(!!(a1 != NULL), 0)) {
+    if (a1 != NULL) {
         VCALL(a1, 17)(a1); return;
     }
     return;

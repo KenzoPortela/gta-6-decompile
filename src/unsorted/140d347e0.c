@@ -20,7 +20,7 @@ void sub_140d347e0(struct s_140d347e0_0 *a1, void *a2, uint64_t a3)
         v5 = v3 + ((uint64_t)v4 << 4);
         if (*(uint64_u *)v5 == a3) break;
         v6 = *(uint32_u *)(v5 + 12);
-        if (__builtin_expect(!!(v6 == -1), 1)) {
+        if (v6 == -1) {
             v2 = 0x3fffff;
             *(uint32_u *)a2 = v2;
             return;

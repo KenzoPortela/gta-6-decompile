@@ -33,12 +33,12 @@ extern uint32_t g_1476d4968;
 extern uint32_t g_1476d4974;
 extern uint32_t g_1476d4978;
 
-void sub_142651a00(void);
+struct s_142651a40_0 *sub_142651a00(void);
 void sub_142651a30(uint64_t a1, struct s_142651a40_0 *a2);
 struct s_142651a40_0 *sub_142651a40(struct s_142651a40_0 *a1);
 void *sub_142651af0(void *a1, uint128_t a2, uint128_t a3);
 struct class_14659e650 *sub_142651b40(void);
-void sub_142651b50(void);
+struct s_142651b90_0 *sub_142651b50(void);
 void sub_142651b80(uint64_t a1, struct s_142651b90_0 *a2);
 struct s_142651b90_0 *sub_142651b90(struct s_142651b90_0 *a1);
 void *sub_142651c10(void *a1);

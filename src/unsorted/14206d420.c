@@ -95,8 +95,7 @@ void sub_14206d420(void)
     }
     sub_140759730(&g_14ab56068);
     sub_144e8abd0(local_e8);
-    v25 = *(uint32_u *)&g_14ab56360;
-    *(uint32_u *)&g_14ab56360 = v25 - 1;
+    v25 = atomic_add32((uint64_t)&g_14ab56360, 0xffffffff);
     if (v25 == 0x80000001) {
         SetEvent(*(uint64_u *)&g_14ab56368);
     }

@@ -54,7 +54,7 @@ int8_t sub_142d51940(struct s_142d51940_0 *a1, struct s_142d51940_1 *a2, struct 
         return 0;
     }
     sub_1407d1e30(local_5e8);
-    if ((uint8_t)VCALL(v1, 14)(v1, a3, local_5e8)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 14))(v1, a3, local_5e8)   == 0) {
         v5 = 0;
     } else {
         v6 = (void *)sub_1406d1370(*(uint64_u *)&g_14ab739c0);

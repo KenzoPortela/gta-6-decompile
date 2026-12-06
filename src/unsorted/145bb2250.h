@@ -38,14 +38,14 @@ struct class_14620e050 { union { struct class_14620e050_vtbl *vt; uint64_t f0x0_
 struct class_14620e050 * ctor(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3, uint32_t a4);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14620e050) == 1040, "");
+_Static_assert(sizeof(struct class_14620e050) == 1640, "");
 #define FD_FIELDS_class_146228e00 FD_FIELDS_class_1462ba3c0
 struct class_146228e00 { union { struct class_146228e00_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146228e00 
 #ifdef __cplusplus
 struct class_146228e00 * ctor(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3, uint32_t a4, uint8_t a5); struct class_146228e00 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146228e00) == 1040, "");
+_Static_assert(sizeof(struct class_146228e00) == 1640, "");
 
 struct class_14620e050;
 struct class_146228e00;

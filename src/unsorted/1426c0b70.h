@@ -24,21 +24,21 @@ extern "C" {
 #define s_1426c0fd0_32 s_140001440_34
 #define s_1426c0fd0_33 s_140002320_36
 #define s_1426c0fd0_34 s_140084350_37
-#define s_1426c0fd0_35 s_14006bd80_33
+#define s_1426c0fd0_35 s_140036d30_32
 #define s_1426c0fd0_38 s_140001440_34
 #define s_1426c1280_32 s_140001440_32
-#define s_1426c1280_33 s_140194570_32
+#define s_1426c1280_33 s_140194570_16
 #define s_1426c1280_34 s_1426a5900_32
 #define s_1426c13d0_33 s_140001440_32
 #define s_1426c13d0_35 s_140001440_34
 #define s_1426c13d0_36 s_140080b90_33
-#define s_1426c1730_33 s_140001440_34
-#define s_1426c1730_34 s_1400019e0_34
+#define s_1426c1730_32 s_140001440_34
+#define s_1426c1730_33 s_1400019e0_34
 #define s_1426c1850_32 s_140001440_34
 #define s_1426c1900_32 s_140001440_34
 #define s_1426c1900_33 s_14003d350_38
 #define s_1426c1900_35 s_14003d350_38
-#define s_1426c1a00_32 s_1426c1280_35
+#define s_1426c1a00_16 s_1426c1280_35
 #define s_1426c1a10_32 s_140001440_34
 #define s_1426c1a10_33 s_140001440_32
 #define s_143018f50_1 s_1400016d0_33
@@ -77,7 +77,7 @@ struct s_1426c1280_35 {
 _Static_assert(sizeof(struct s_1426c1280_35) == 24036, "");
 #define s_1426c1850_0 class_14626b050
 #define s_1426c1a10_0 class_14626b050
-#define s_1426c1730_32 class_14627d600
+#define s_1426c1730_16 class_14627d600
 #define s_1426c1900_0 class_14627d600
 #define s_1426c13d0_32 class_146377600
 #define s_1426c1900_34 class_14653e240
@@ -89,7 +89,10 @@ struct s_140886cc0_0;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
+#define s_1426c1730_16 class_14627d600
+struct class_14627d600;
 struct s_1400016d0_33;
+struct s_1426c1280_35;
 struct s_1400016d0_33;
 
 extern const uint8_t g_146161828[];
@@ -103,7 +106,7 @@ uint128_t class_14627d600__vf116(void);
 uint64_t class_14627d600__vf147(void);
 int8_t sub_1426c1850(struct class_14627d600 *a1, struct s_143018f50_1 *a2);
 int8_t sub_1426c1900(struct class_14627d600 *a1, struct s_1426c1900_1 *a2);
-void sub_1426c1a00(void *a1);
+struct s_1426c1a00_16 *sub_1426c1a00(void *a1);
 int8_t sub_1426c1a10(struct class_14627d600 *a1);
 
 #ifdef __cplusplus

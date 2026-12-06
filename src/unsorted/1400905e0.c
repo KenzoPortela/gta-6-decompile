@@ -16,7 +16,7 @@ int32_t sub_1400905e0(uint32_t a1)
     v2 = sub_144def740(v1->f0x10_32, 64);
     v3 = (rbx & 0xffffffffffffff00) | 1;
     if ((uint8_t)v2 != 0) {
-        if (((uint32_t)*(uint16_u *)(sub_144fa1860(a1) + 3674) & 0x8004) == 0) {
+        if (((uint32_t)*(uint16_u *)(((uint64_t (*)(FD_ANYARGS))sub_144fa1860)(a1, 64)   + 3674) & 0x8004) == 0) {
             v3 = (rbx & 0xffffffffffffff00) | ((v1->f0x63_8 & 2) >> 1);
         }
     }

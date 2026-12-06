@@ -33,11 +33,12 @@ void sub_14196add0(struct s_14196add0_0 *a1, struct s_14196add0_1 *a2)
     v4 = v1;
     do {
         v5 = v3->f0x60_32;
-        if (v5 == 0x1ffff) goto continue_14196ae45;
+        if (v5 == 0x1ffff) goto continue_b6;
         v6 = v5 & 0x1ffff;
         v7 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v6 << 2));
-        if ((~v7 & v2->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_14196ae45;
-        if (v6 * v2->f0x8_32 + v2->f0x0_64 != (uint64_t)a2) goto continue_14196ae45;
+        if ((~v7 & v2->f0x30_32) != 0) goto continue_b6;
+        if ((v7 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_b6;
+        if (v6 * v2->f0x8_32 + v2->f0x0_64 != (uint64_t)a2) goto continue_b6;
         sub_1419fd1b0(a2->f0x9c_32, 0);
         sub_141a33630(a1, v3);
         v3->f0x60_32 = 0x1ffff;
@@ -59,7 +60,7 @@ void sub_14196add0(struct s_14196add0_0 *a1, struct s_14196add0_1 *a2)
         }
         v3->f0x194_32 = 0;
         sub_144d9dab0(&g_149298b58); return;
-    continue_14196ae45:
+    continue_b6:
         v3 = (void *)v3 + 464;
         v4 = v4 - 1;
     } while (v4 != 0);

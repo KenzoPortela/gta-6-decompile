@@ -7,7 +7,7 @@
 #include "unsorted/1425ad550.h"
 #include "unsorted/144d9a260.h"
 
-struct s_145ef4270_0 *sub_145ef4270(struct s_145ef4270_0 *a1, struct s_145ef42c0_1 *a2, uint64_t a3, uint64_t a4)
+struct s_145ef4270_0 *sub_145ef4270(struct s_145ef4270_0 *a1, struct s_145ef42c0_1 *a2)
 {
     uint64_t v1;
 
@@ -24,11 +24,11 @@ struct s_145ef4270_0 *sub_145ef4270(struct s_145ef4270_0 *a1, struct s_145ef42c0
     return a1;
 }
 
-int32_t sub_145ef42c0(struct s_145ef42c0_0 *a1, struct s_145ef42c0_1 *a2)
+void sub_145ef42c0(struct s_145ef42c0_0 *a1, struct s_145ef42c0_1 *a2)
 {
     uint32_t v1, v2, v3;
-    void *v4, *v5, *v7, *v8;
-    uint64_t v6, v9;
+    void *v4, *v5, *v8, *v9;
+    uint64_t v6, v7, v10;
 
     v1 = a2->f0x4_32;
     if (v1 == 0 || a2->f0x0_32 != 0) {
@@ -41,16 +41,17 @@ int32_t sub_145ef42c0(struct s_145ef42c0_0 *a1, struct s_145ef42c0_1 *a2)
         } else {
             v4 = (void *)a2->f0x8_64;
             v5 = (void *)a1->f0x8_64;
-            v6 = 0;
+            v6 = ((uint64_t)v3 << 3) + ((uint64_t)v3 << 4);
+            v7 = 0;
             do {
-                v7 = v5 + v6;
-                if (v7 != NULL) {
-                    v8 = v4 + v6;
-                    *(uint64_u *)(v7 + 16) = *(uint64_u *)(v8 + 16);
-                    *(uint128_u *)v7 = *(uint128_u *)v8;
+                v8 = v5 + v7;
+                if (v8 != NULL) {
+                    v9 = v4 + v7;
+                    *(uint64_u *)(v8 + 16) = *(uint64_u *)(v9 + 16);
+                    *(uint128_u *)v8 = *(uint128_u *)v9;
                 }
-                v6 = v6 + 24;
-            } while (((uint64_t)v3 << 3) + ((uint64_t)v3 << 4) != v6);
+                v7 = v7 + 24;
+            } while (v6 != v7);
             v2 = a2->f0x4_32;
         }
     }
@@ -58,13 +59,13 @@ int32_t sub_145ef42c0(struct s_145ef42c0_0 *a1, struct s_145ef42c0_1 *a2)
     a2->f0x0_32 = 0;
     a1->f0x4_32 = v2;
     a2->f0x4_32 = 0;
-    v9 = a1->f0x8_64;
-    if (v9 != 0) {
-        sub_144d9c130(v9);
+    v10 = a1->f0x8_64;
+    if (v10 != 0) {
+        sub_144d9c130(v10);
     }
     a1->f0x8_64 = 0;
     a1->f0x8_64 = a2->f0x8_64;
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
-    return 0;
+    return;
 }

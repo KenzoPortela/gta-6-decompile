@@ -66,7 +66,7 @@ void class_1463f9420::vf10(struct s_140001440_32 *a2, struct s_140001440_32 *a3)
             *(uint32_u *)&local_70[60] = 0;
             *(float_u *)&local_7c[4] = (float)v4;
             *(uint8_t *)&local_7c[8] = 0;
-            sub_141a2c1c0(((struct s_14016e410_0 *)(local_70)), ((struct s_140214c90_1 *)(local_7c)));
+            sub_141a2c1c0(local_70, local_7c);
             v9 = (struct s_140daac10_0 *)sub_1404dd470(a3->f0x9c_32);
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                 sub_1455db994();
@@ -74,7 +74,7 @@ void class_1463f9420::vf10(struct s_140001440_32 *a2, struct s_140001440_32 *a3)
             if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
                 local_7d = 0;
             }
-            sub_141bdfa40(v9, local_7c, ((struct s_141bdfab0_2 *)(local_70)), &local_7d);
+            sub_141bdfa40(v9, local_7c, local_70, &local_7d);
             this->vt->vf13(this);
             v10 = *(uint64_u *)&local_70[56];
             if (v10 != 0) {

@@ -19,7 +19,7 @@ void sub_142b01020(struct s_142b01020_0 *a1, uint16_t a2, void *a3, uint64_t a4)
         do {
             v2 = (void *)a1->f0x8_64;
             if (v2 != NULL) {
-                if ((uint8_t)VCALL(v2, 1)(v2, a4)   == 0) goto continue_142b01057;
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, a4)   == 0) goto continue_142b01057;
             }
             v3 = a1->f0x10_32;
             goto L_b7;
@@ -28,7 +28,7 @@ void sub_142b01020(struct s_142b01020_0 *a1, uint16_t a2, void *a3, uint64_t a4)
             v1 = v1 - 24;
         } while (v1 != 0);
     }
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v4);
+    sub_144fc2180(0, &g_14678d1bb,   &v4);
     v3 = (uint32_t)v4;
 L_b7:
     if ((uint32_t)v3 == 0) {

@@ -39,7 +39,7 @@ extern uint8_t g_14ab46823;
 extern uint32_t g_14ab46824;
 extern uint8_t g_14ab4684c;
 
-float sub_145384270(void);
+void sub_145384270(void);
 uint128_t sub_145384bb0(float a1);
 float sub_145384bd0(uint128_t a1, uint128_t a2, float a3);
 

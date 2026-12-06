@@ -11,7 +11,7 @@ void class_14655cac0::ctor()
     uint64_t v2, v4;
     void *v3;
 
-    this->vt = ((struct class_14655cac0_vtbl *)((void *)&g_14655cac0));
+    this->vt = (void *)&g_14655cac0;
     v1 = this->f0x30_16;
     if (v1 != 0) {
         v2 = 0;

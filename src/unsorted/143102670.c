@@ -31,8 +31,8 @@ float sub_1431026f0(void)
 {
     uint128_t v1, v2;
 
-    ((void (*)(FD_ANYARGS))sub_1410f6e90)(0, 1,   &v1);
-    ((void (*)(FD_ANYARGS))sub_145288d00)(  &v2);
+    sub_1410f6e90(0, 1,   &v1);
+    sub_145288d00(0,   &v2);
     return as_f32((uint32_t)v2) * as_f32((uint32_t)v1);
 }
 

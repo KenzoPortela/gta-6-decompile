@@ -104,9 +104,9 @@ int32_t sub_140646cf0(void)
 
 void sub_140646d00(struct s_140646d00_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v4, v5, v6, v10;
-    void *v2, *v3, *v8, *v9;
-    uint64_t v7;
+    uint32_t v1, v4, v5, v6, v11;
+    void *v2, *v3, *v7, *v9, *v10;
+    uint64_t v8;
 
     v1 = a1->f0x98_32;
     v2 = (void *)a1->f0x20_64;
@@ -119,20 +119,21 @@ void sub_140646d00(struct s_140646d00_0 *a1, uint32_t a2)
         a1->f0xa0_32 = v6;
         sub_144d9dab0(a1); return;
     }
+    v7 = (void *)(((uint64_t)a1 + 63) & 0xfffffffffffffff0);
     v6 = v5;
     do {
-        v7 = v6 % v1;
-        v8 = v3 + (v7 << 2);
-        if (a2 - *(uint32_u *)v8 < 4) {
+        v8 = v6 % v1;
+        v9 = v3 + (v8 << 2);
+        if (a2 - *(uint32_u *)v9 < 4) {
             a1->f0xa0_32 = v6;
             sub_144d9dab0(a1); return;
         }
-        v9 = v2 + (v7 << 3);
-        ((fn_t)a1->f0x80_64)(((uint64_t)a1 + 63) & 0xfffffffffffffff0, *(uint64_u *)v9);
-        v10 = v6 + 1;
-        *(uint64_u *)v9 = 0;
-        *(uint32_u *)v8 = 0;
-        v6 = v10;
+        v10 = v2 + (v8 << 3);
+        ((fn_t)a1->f0x80_64)(v7, *(uint64_u *)v10);
+        v11 = v6 + 1;
+        *(uint64_u *)v10 = 0;
+        *(uint32_u *)v9 = 0;
+        v6 = v11;
     } while (v4 != v6);
     v6 = v4;
     a1->f0xa0_32 = v6;

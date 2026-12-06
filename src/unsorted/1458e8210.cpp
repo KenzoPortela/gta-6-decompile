@@ -10,12 +10,14 @@
 void sub_1458e8210(struct class_1466b9ac0 *a1)
 {
     uint32_t v1;
-    struct class_1466bc780 *v2;
+    uint64_t v2;
+    struct s_1458e8210_32 *v3;
 
     v1 = a1->f0x251_8;
-    v2 = (struct class_1466bc780 *)sub_14130ca10();
-    ((struct class_1466bc780 *)(v2))->ctor(((struct s_140fdecc0_1 *)(((char *)((void *)a1)) + 256)), 1.5f, ((v1 & 1) << 12) + (uint64_t)((v1 << 4) & 0x20) + 144, 0);
-    v2->f0x260_f32 = a1->f0x270_f32 + -5.0f;
+    v2 = ((v1 & 1) << 12) + (uint64_t)((v1 << 4) & 0x20) + 144;
+    v3 = (struct s_1458e8210_32 *)sub_14130ca10();
+    ((struct class_1466bc780 *)((struct class_1466bc780 *)v3))->ctor((void *)a1 + 256, 1.5f, v2, 0);
+    v3->f0x260_f32 = a1->f0x270_f32 + -5.0f;
     a1->f0x250_8 = a1->f0x250_8 & 0xfe;
-    sub_14020d670(((struct s_1401774e0_36 *)(a1)), ((struct s_1401774e0_36 *)(v2)), 0); return;
+    sub_14020d670(a1, v3, 0); return;
 }

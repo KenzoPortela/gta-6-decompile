@@ -29,7 +29,7 @@ int32_t sub_1452f7410(struct s_1452f7410_0 *a1)
         v5 = ((uint64_t)v4 & 0xffffffffffffff00) | 1;
     } else {
         v3 = (struct s_140542ac0_0 *)v4->f0x30_64;
-        v5 = sub_140542ac0(v3, v4->f0x38_16);
+        v5 = sub_140542ac0(v3, v4->f0x38_16, 0);
     }
     return ((uint64_t)v3 & 0xffffffffffffff00) | ((v4 != NULL) & (uint8_t)v5);
 }

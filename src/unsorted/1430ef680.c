@@ -20,7 +20,7 @@ void sub_1430ef680(struct s_1430ef680_0 *a1, struct s_1430ef680_1 *a2, uint64_t 
     uint32_t v7;
     uint8_t local_50[16];
 
-    ((__regs_t (*)(FD_ANYARGS))sub_1456c7380)(a1->f0x8_64, a2, (a3 & 0xffffffffffffff00) | 1,   &v1);
+    sub_1456c7380(a1->f0x8_64, a2, (a3 & 0xffffffffffffff00) | 1,   &v1);
     v2 = (struct s_1430ef680_33 *)a1->f0x10_64;
     if (!(v2->f0x286c_f32 > as_f32((uint32_t)v1))) {
         return;

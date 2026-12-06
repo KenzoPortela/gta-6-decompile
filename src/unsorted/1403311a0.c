@@ -13,7 +13,7 @@ int8_t sub_1403311a0(struct s_1403311a0_0 *a1, uint8_t a2)
         return sub_144e24560(a1, a2);
     }
     if (!(((uint32_t)388 >> ((uint32_t)a2 & 0x1f)) & 1)) {
-        return sub_144e24560(a1, a2);
+        return ((int8_t (*)(FD_ANYARGS))sub_144e24560)(a1, a2, 132);
     }
     return 1;
 }

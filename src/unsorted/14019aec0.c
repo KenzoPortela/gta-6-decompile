@@ -58,10 +58,10 @@ int32_t sub_14019afe0(void *a1, void *a2)
 
 int8_t sub_14019b000(uint8_t a1, uint8_t a2)
 {
-    int32_t v1;
+    uint32_t v1;
     bool v2;
 
-    if (__builtin_expect(!!(a1 == a2), 1)) {
+    if (a1 == a2) {
         return 1;
     }
     v1 = (uint32_t)a1 - 7;

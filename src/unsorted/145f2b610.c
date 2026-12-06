@@ -35,7 +35,7 @@ void sub_145f2b610(struct s_145f2b610_0 *a1, uint32_t a2)
         v3 = v4;
     }
     *(uint64_u *)v2 = v3->f0x510_64;
-    sub_144d9c130(v3);
+    sub_144d9c130(v3, 24);
     a1->f0x10_32 = a1->f0x10_32 - 1;
     return;
 }

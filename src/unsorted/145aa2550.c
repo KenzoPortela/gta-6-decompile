@@ -20,7 +20,7 @@ void sub_145aa2570(uint32_t a1)
         return;
     }
     if (*(uint64_u *)&g_1498f84b8 == 0) {
-        v1 = (struct s_1457429e0_0 *)sub_144d9c160(16);
+        v1 = (struct s_1457429e0_0 *)sub_144d9c160(16, 8);
         if (v1 != NULL) {
             sub_1457429e0(v1);
         }

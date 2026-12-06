@@ -32,11 +32,10 @@ void sub_14212eb90(struct class_146697940 *a1, uint32_t a2)
         v2 = (struct s_14212eb90_32 *)a1->f0x620_64;
         a1->f0x620_64 = local_30;
         if (v2 != NULL) {
-            v3 = v2->f0x30_32;
-            v2->f0x30_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v2->f0x30_32, 0xffffffff);
             if (v3 == 1) {
                 sub_144e3f350(v2);
-                sub_144d9c130(v2);
+                sub_144d9c130(v2, 64);
             }
         }
     } else if (a2 == 6) {

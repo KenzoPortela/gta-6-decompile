@@ -3,7 +3,7 @@
 #include "unsorted/1443550f0.h"
 #include "unsorted/1407f2800.h"
 
-void class_1465e89f0__vf2(void)
+struct class_1465e89f0 *class_1465e89f0__vf2(void)
 {
     struct class_1465e89f0 *v1;
 
@@ -11,7 +11,7 @@ void class_1465e89f0__vf2(void)
     if (v1 != NULL) {
         v1->vt = (void *)&g_1465e89f0;
     }
-    return;
+    return v1;
 }
 
 void sub_144355120(uint64_t a1, struct class_1465e89f0 *a2)

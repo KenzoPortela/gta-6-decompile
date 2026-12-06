@@ -32,12 +32,12 @@ uint64_t sub_14583c5a0(void)
     return sub_14583c5b0();
 }
 
-uint64_t sub_14583c5b0(void)
+struct class_14659e650 *sub_14583c5b0(void)
 {
-    uint64_t v1;
+    struct class_14659e650 *v1;
 
-    v1 = *(uint64_u *)&g_146d71208;
-    if (v1 == 0) {
+    v1 = *(ptr_u *)&g_146d71208;
+    if (v1 == NULL) {
         return sub_140c884b0(&g_146d71208, sub_1413df320);
     }
     return v1;

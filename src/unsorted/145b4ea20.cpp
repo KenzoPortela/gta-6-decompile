@@ -19,7 +19,7 @@ void sub_145b4ea20(uint64_t a1, struct class_1466914b0 *a2)
 struct class_1466914b0 *class_1466914b0::ctor()
 {
     ((struct class_14668cc10 *)((struct class_14668cc10 *)this))->ctor();
-    this->vt = ((struct class_1466914b0_vtbl *)((void *)&g_1466914b0));
+    this->vt = (void *)&g_1466914b0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

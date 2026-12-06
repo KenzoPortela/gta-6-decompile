@@ -3,12 +3,12 @@
 #include "unsorted/140295580.h"
 #include "unsorted/14002e380.h"
 
-void class_146535930::vf64(uint64_t a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint32_t a8, uint32_t a9)
+uint64_t class_146535930::vf64(uint64_t a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint32_t a8, uint32_t a9)
 {
     void *v1, *v2;
     uint32_t v3, v4;
-    uint64_t v5;
-    uint128_t v6, v7;
+    uint64_t v5, v6;
+    uint128_t v7, v8;
     uint128_t local_d8;
     uint128_t local_c8;
     uint128_t local_b8;
@@ -29,14 +29,15 @@ void class_146535930::vf64(uint64_t a2, void *a3, void *a4, uint64_t a5, uint64_
     local_68 = *(uint128_t *)v2;
     local_78 = 0;
     local_88 = *(uint128_t *)a4;
-    if ((uint8_t)this->vt->vf62(this, a2, &local_d8, &local_88, &local_78, &local_68, &local_58, v5, 0, v4, v3)   != 0) {
-        v6 = local_d8;
+    v6 = this->vt->vf62(this, a2, &local_d8, &local_88, &local_78, &local_68, &local_58, v5, 0, v4, v3);
+    if ((uint8_t)v6 != 0) {
+        v7 = local_d8;
         local_98 = *(uint128_t *)v1;
         local_a8 = *(uint128_t *)v2;
-        v7 = *(uint128_t *)a4;
-        local_c8 = v6;
-        local_b8 = v7;
-        this->vt->vf63(this, a2, &local_c8, &local_b8, &local_a8, &local_98, v5, v4, v3);
+        v8 = *(uint128_t *)a4;
+        local_c8 = v7;
+        local_b8 = v8;
+        v6 = this->vt->vf63(this, a2, &local_c8, &local_b8, &local_a8, &local_98, v5, v4, v3);
     }
-    return;
+    return v6;
 }

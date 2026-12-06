@@ -21,7 +21,7 @@ void sub_1445df840(struct s_1445df840_0 *a1, void *a2, uint16_t a3)
         v1 = (uint64_t)local_20;
     } else {
         v2 = a1->f0x58_64 - ((uint32_t)a3 << 5);
-        if ((uint8_t)VCALL(a2, 12)(a2, v2, v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 12))(a2, v2, v2)   != 0) {
             return;
         }
         sub_1417f52e0(local_20, 1034, *(uint64_u *)(a1->f0x10_64 + 536));

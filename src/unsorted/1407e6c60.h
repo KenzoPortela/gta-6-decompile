@@ -69,7 +69,7 @@ struct s_1407e6d50_0;
 struct s_1407e6c60_2;
 
 void sub_1407e6c60(struct s_1407e6c60_0 *a1, void *a2, struct s_1407e6c60_2 *a3);
-int8_t sub_1407e6d20(struct s_1407e6d20_0 *a1, void *a2, float a3);
+void sub_1407e6d20(struct s_1407e6d20_0 *a1, void *a2, float a3);
 void sub_1407e6d50(struct s_1407e6d50_0 *a1, struct s_1407e6d50_1 *a2, uint8_t a3, uint8_t a4);
 
 #ifdef __cplusplus

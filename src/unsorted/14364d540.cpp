@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14364d540.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14002dec0.h"
 #include "unsorted/1419afb60.h"
 #include "unsorted/1419ec400.h"
@@ -15,9 +15,9 @@ uint64_t class_14647cb10::vf4(struct s_14002dec0_36 *a2)
 
     v1 = (struct s_14364d540_32 *)sub_144f96a30(a2->f0x80_64);
     if (v1 != NULL) {
-        v2 = (struct s_14364d540_33 *)sub_145ee0fa0(((struct s_14055c090_36 *)(v1->f0x10_64)), ((struct s_145ee0fa0_1 *)(v1->f0x18_64)));
+        v2 = (struct s_14364d540_33 *)sub_145ee0fa0(v1->f0x10_64, v1->f0x18_64);
         if (v2 != NULL) {
-            return sub_1419afc20(v2->f0x20_32, ((void *)(v2->f0x28_64)), this->f0x8_64);
+            return sub_1419afc20(v2->f0x20_32, v2->f0x28_64, this->f0x8_64);
         }
     }
     return 0;

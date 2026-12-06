@@ -59,7 +59,7 @@ void sub_145073d60(struct s_145073d60_0 *a1, void *a2)
     *(uint64_u *)&local_1e8[396] = 0;
     *(uint128_t *)&local_1e8[416] = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994();
+        sub_1455db994(0);
         v2 = *(uint64_u *)v1;
     }
     if (v2 == 0) {
@@ -76,7 +76,7 @@ void sub_145073d60(struct s_145073d60_0 *a1, void *a2)
     sub_145071950(a2, a1, local_1e8, 0);
     if ((uint8_t)sub_145074090(a1, 0) != 0 && *(uint8_t *)&local_1e8[176] == 0) {
         if (*(uint8_t *)&local_1e8[175] != 1 || *(uint8_t *)&local_1e8[363] == 1) {
-            if ((uint8_t)VCALL(a1, 90)(a1)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 90))(a1)   == 0) {
                 sub_145071950(a2, a1, local_1e8, 1);
                 if (*(uint8_t *)&local_1e8[176] == 0 && *(uint8_t *)&local_1e8[175] == 0) {
                     sub_1401ae630(a1, 15);
@@ -92,12 +92,10 @@ void sub_145073d60(struct s_145073d60_0 *a1, void *a2)
 L_b13:
     v3 = *(ptr_u *)&local_1e8[72];
     if (v3 != NULL) {
-        v4 = v3->f0x8_32;
-        v3->f0x8_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 1)(v3);
-            v5 = v3->f0xc_32;
-            v3->f0xc_32 = v5 - 1;
+            v5 = atomic_add32((uint64_t)&v3->f0xc_32, 0xffffffff);
             if (v5 == 1) {
                 VCALL(v3, 2)(v3);
             }

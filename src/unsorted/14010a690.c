@@ -3,7 +3,7 @@
 #include "unsorted/14010a690.h"
 #include "unsorted/14010a730.h"
 
-uint128_t sub_14010a690(void *a1, void *a2, void *a3, void *a4)
+void sub_14010a690(void *a1, void *a2, void *a3, void *a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7;
     uint128_t local_78;
@@ -21,5 +21,6 @@ uint128_t sub_14010a690(void *a1, void *a2, void *a3, void *a4)
     *(uint128_t *)&local_68[16] = v2;
     *(uint128_t *)&local_68[32] = v3;
     *(uint128_t *)&local_68[48] = v_fmuladd32x4(v3, v_shuffle32x4(v4, v4, 2, 2, 6, 6), v_fmuladd32x4(v2, v_shuffle32x4(v4, v4, 1, 1, 5, 5), v7));
-    return sub_14010a730(a1, local_68, &local_78);
+    sub_14010a730(a1, local_68, &local_78);
+    return;
 }

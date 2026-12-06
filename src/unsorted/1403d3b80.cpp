@@ -10,10 +10,7 @@ int8_t class_1463ce850::vf77()
 
 int8_t class_146696ce0::vf77()
 {
-    uint8_t v1;
-
-    this->f0x98_8 = 0;
-    v1 = this->f0x99_8;
-    this->f0x99_8 = 0;
-    return v1;
+    struct class_146696ce0 *self = this;
+    self->f0x98_8 = 0;
+    return atomic_xchg8((uint64_t)&self->f0x99_8, 0);
 }

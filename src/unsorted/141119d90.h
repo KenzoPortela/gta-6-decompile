@@ -46,7 +46,7 @@ struct class_146688960;
 
 extern uint64_t g_148002ef8;
 
-void sub_141119e40(struct s_141119e40_0 *a1);
+uint64_t sub_141119e40(struct s_141119e40_0 *a1);
 int32_t sub_141119e70(struct s_141119e70_0 *a1, void *a2);
 void sub_141119eb0(struct s_141119eb0_0 *a1, uint8_t a2);
 void sub_14111a060(struct s_14111a060_0 *a1, void *a2);

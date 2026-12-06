@@ -26,9 +26,11 @@ float vf7(uint64_t a2, struct s_140049ac0_43 *a3);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463d2ba0) == 16, "");
 
+struct class_1463d2ba0;
+
 extern const uint8_t g_1463d2ba0[];
 
-void sub_141fff750(void);
+struct class_1463d2ba0 *sub_141fff750(void);
 
 #ifdef __cplusplus
 }

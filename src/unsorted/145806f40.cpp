@@ -11,16 +11,17 @@
 #include "unsorted/141569e30.h"
 #include "unsorted/141a1aea0.h"
 #include "unsorted/144950160.h"
+#include "unsorted/1457f6df0.h"
 #include "unsorted/145b37560.h"
 
 uint64_t sub_145806f40(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146dabfb8));
+    v1 = *(ptr_u *)&g_146dabfb8;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146dabfb8)), ((uint64_t)(sub_140a64340)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_145b37560)), ((uint64_t)(sub_144950160)), ((uint64_t)(sub_140c10490)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146dabfb8, sub_140a64340);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_145b37560, sub_144950160, sub_140c10490);
         *(uint64_u *)&g_146dab885 = sub_141a1aea0();
         *(uint64_u *)&g_146dab8e1 = sub_141a1aea0();
         *(uint64_u *)&g_146dab93d = sub_141a1aea0();

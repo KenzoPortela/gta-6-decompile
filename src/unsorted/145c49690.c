@@ -19,8 +19,9 @@
 #include "unsorted/14547b440.h"
 #include "unsorted/145546f50.h"
 #include "unsorted/145bd09a0.h"
+#include "unsorted/145bd2770.h"
 
-int32_t sub_145c49690(void)
+void sub_145c49690(void)
 {
     sub_145c499e0();
     sub_14132ad80(&g_1499fab68, 0x30ab41b3);
@@ -36,7 +37,7 @@ int32_t sub_145c49690(void)
     *(uint16_u *)&g_1499faea4 = 0;
     *(uint64_u *)&g_1499fae90 = 0xd7c0c082c71c1dba;
     *(uint64_u *)((void *)&g_1499fae90 + 8) = 0x6085d811;
-    return 0;
+    return;
 }
 
 void sub_145c49730(void)

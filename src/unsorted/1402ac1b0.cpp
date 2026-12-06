@@ -3,7 +3,7 @@
 #include "unsorted/1402ac1b0.h"
 #include "unsorted/1400c2400.h"
 
-void class_14667b360::vf13(uint64_t a2, uint32_t a3)
+uint64_t class_14667b360::vf13(uint64_t a2, uint32_t a3)
 {
     void *v1, *v3;
     uint32_t v2;
@@ -12,7 +12,7 @@ void class_14667b360::vf13(uint64_t a2, uint32_t a3)
     v2 = (uint16_t)a3 == 0xfffe ? 0 : a3;
     v3 = *(ptr_u *)(((char *)(v1)) + ((uint64_t)(uint16_t)v2 << 3));
     if (v3 == NULL) {
-        return;
+        return 0;
     }
-    VCALL(v3, 9)(v3, a2, v2, v1); return;
+    return VCALL(v3, 9)(v3, a2, v2, v1);
 }

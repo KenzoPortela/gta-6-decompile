@@ -51,11 +51,11 @@ void *sub_143161f10(struct s_143161f10_0 *a1, void *a2)
                 v4 = *(ptr_u *)local_168;
                 sub_1403805c0((void *)v4 + 80, local_168);
                 if (*(uint32_u *)local_168 != 0x34d90761) goto continue_b9;
-                ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v4,   &v5);
+                sub_145100b00(v4,   &v5);
                 v6 = *(float_u *)a2;
                 if (!(v6 > as_f32((uint32_t)v5))) goto continue_b9;
-                if ((uint32_t)VCALL(v4, 6)(v4, v6)   == 1) {
-                    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v4,   &v7);
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4, v6)   == 1) {
+                    sub_145100b00(v4,   &v7);
                     *(uint32_u *)a2 = v7;
                     v3 = v4;
                 }
@@ -64,7 +64,7 @@ void *sub_143161f10(struct s_143161f10_0 *a1, void *a2)
                 sub_140e2e790(*(uint64_u *)local_160, *(uint64_u *)&local_160[8], local_168);
             } while (*(uint64_u *)local_168 != 0);
             if (v3 != NULL) {
-                if ((uint32_t)VCALL(v3, 6)(v3, __noarg, local_168)   == 1) {
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3, __noarg, local_168)   == 1) {
                     a2 = (void *)sub_145229410(v3->f0xa0_64, __noarg, __noarg, __noarg);
                     v2 = 0;
                 }

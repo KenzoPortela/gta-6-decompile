@@ -62,7 +62,7 @@ int32_t sub_140347d70(struct s_140347d70_0 *a1, uint32_t a2, uint32_t a3)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v2 = (uint32_t)VCALL(v1, 22)(v1);
+        v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 22))(v1);
     }
     sub_1402c59f0(((struct s_140007c20_0 *)(local_20)));
     return v2;
@@ -177,16 +177,14 @@ void *sub_140347fd0(void *a1, struct s_140347fd0_1 *a2)
     v4 = a2->f0x0_32;
     for (;;) {
         if ((v4 & 0x1ff0000) == 0) {
-            v5 = a2->f0x0_32;
+            v5 = atomic_cas32((uint64_t)a2, v4, v4 + 1);
             v6 = v4 == v5;
-            a2->f0x0_32 = v6 ? v4 + 1 : v5;
             if (v4 == v5) break;
             v4 = v6 ? (uint64_t)v4 : (uint64_t)v5;
         } else {
             v7 = v4;
-            v8 = a2->f0x0_32;
+            v8 = atomic_cas32((uint64_t)a2, v4, v4 + 256);
             v9 = v4 == v8;
-            a2->f0x0_32 = v9 ? v4 + 256 : v8;
             if (v4 != v8) {
                 v4 = v9 ? v7 : (uint64_t)v8;
                 continue;
@@ -199,9 +197,8 @@ void *sub_140347fd0(void *a1, struct s_140347fd0_1 *a2)
                     pause();
                     v11 = a2->f0x8_64;
                 } else {
-                    v13 = a2->f0x8_64;
+                    v13 = atomic_cas64((uint64_t)&a2->f0x8_64, (uint64_t)v11, (uint64_t)(v11 + -4294967296));
                     v14 = v11 == v13;
-                    a2->f0x8_64 = v14 ? v11 + -4294967296 : v13;
                     v15 = v14 ? v11 : v13;
                     if (v11 == v15) goto L_b19;
                     v11 = v15;
@@ -214,9 +211,8 @@ void *sub_140347fd0(void *a1, struct s_140347fd0_1 *a2)
                 for (; v16 <= 4294967295; v16 = local_40) {
                     if ((uint8_t)sub_140006180(((char *)((void *)a2)) + 8, 1, &local_40) != 0) goto L_b19;
                 }
-                v17 = a2->f0x8_64;
+                v17 = atomic_cas64((uint64_t)&a2->f0x8_64, (uint64_t)v16, (uint64_t)(v16 + -4294967296));
                 v18 = v16 == v17;
-                a2->f0x8_64 = v18 ? v16 + -4294967296 : v17;
                 v16 = v18 ? v16 : v17;
             } while (local_40 != (uint64_t)v16);
         L_b19:

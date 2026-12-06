@@ -8,7 +8,7 @@
 void sub_1457b64a0(struct s_1457b64a0_0 *a1)
 {
     sub_1457b64e0(a1, 0);
-    sub_1457b64f0(a1);
+    sub_1457b64f0(a1, 0);
     a1->f0x54_32 = 0;
     a1->f0x3ec_32 = 52;
     a1->f0x3e9_8 = 0;

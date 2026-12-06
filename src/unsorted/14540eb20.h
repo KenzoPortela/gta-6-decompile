@@ -39,7 +39,7 @@ struct class_146696f80;
 #define s_14540f2a0_0 class_146696f80
 struct class_146696f80;
 
-void sub_14540eb20(struct s_14540eb20_0 *a1, uint64_t a2);
+uint64_t sub_14540eb20(struct s_14540eb20_0 *a1, uint64_t a2);
 struct s_14540f110_1 *sub_14540f110(struct s_14540f110_0 *a1, struct s_14540f110_1 *a2, int16_t a3);
 int8_t sub_14540f1b0(struct s_14540f1b0_0 *a1);
 void sub_14540f230(struct s_14540f230_0 *a1, uint32_t a2, void *a3);

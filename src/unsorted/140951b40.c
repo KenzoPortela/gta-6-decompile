@@ -12,7 +12,7 @@ uint64_t sub_140951b50(struct s_140951b50_0 *a1)
 {
     void *v1, *v3;
     uint64_t v2;
-    int16_t v4;
+    uint16_t v4;
 
     if (a1 == NULL) {
         return 0;
@@ -22,7 +22,7 @@ uint64_t sub_140951b50(struct s_140951b50_0 *a1)
         v2 = 0;
     } else {
         v3 = v1 + (uint64_t)*(uint16_u *)a1->f0x1c8_64 * 10;
-        if (__builtin_expect(!!(*(uint16_u *)(v3 + 6) != 0), 0)) {
+        if (*(uint16_u *)(v3 + 6) != 0) {
             v2 = 0;
         } else {
             v4 = *(uint16_u *)v3;

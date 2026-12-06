@@ -5,7 +5,7 @@
 #include "unsorted/1415f0d80.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14578f530(struct s_14578f530_0 *a1, uint32_t a2)
+void sub_14578f530(struct s_14578f530_0 *a1, uint32_t a2, uint64_t a3)
 {
     void *v1;
     uint32_t v2;

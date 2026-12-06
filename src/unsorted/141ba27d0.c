@@ -14,15 +14,17 @@ int32_t sub_141ba27d0(struct s_141ba27d0_0 *a1, struct class_1461f8760 *a2, stru
     uint64_t rbx;
     int32_t v1;
     uint8_t v2;
+    uint32_t v3;
 
     v1 = a1->f0xac_32;
     v2 = (a2 != NULL) & (v1 < 7);
+    v3 = (rbx & 0xffffffffffffff00) | v2;
     if (v2 == 1) {
         *(ptr_u *)((void *)a1 + ((int64_t)v1 << 3) + 64) = a2;
         sub_141ba2820((void *)a1 + 136, a3);
         a1->f0xac_32 = a1->f0xac_32 + 1;
     }
-    return (rbx & 0xffffffffffffff00) | v2;
+    return v3;
 }
 
 void sub_141ba2820(struct s_141ba2820_0 *a1, struct s_141ba2820_1 *a2)

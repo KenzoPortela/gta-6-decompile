@@ -28,11 +28,11 @@ uint64_t class_146369bd0::vf11(uint64_t a2, uint64_t a3, uint32_t a4)
         *(v256_u *)&local_140[152] = v256(0, 0, 0, 0);
         *(v256_u *)&local_140[184] = v256(0, 0, 0, 0);
         *(v256_u *)&local_140[226] = v256(0, 0, 0, 0);
-        sub_14055a920(((struct s_14055a920_0 *)(local_158)));
+        sub_14055a920(local_158);
         *(uint32_u *)&local_158[16] = a4;
         local_160 = a3;
-        sub_14055a8c0(((struct s_140096f50_41 *)(local_140)), &local_160);
-        sub_144ed0120(local_140, 0, ((void *)(a2)));
+        sub_14055a8c0(local_140, &local_160);
+        sub_144ed0120(local_140, 0, a2);
         v1 = (void *)this->f0x30_64;
         v2 = VCALL(v1, 6)(v1, local_140, &local_168);
         v3 = (void *)local_168;

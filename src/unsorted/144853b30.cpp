@@ -7,16 +7,18 @@
 #include "unsorted/144853910.h"
 #include "unsorted/1453ce670.h"
 
-void class_1461de590::vf10()
+uint64_t class_1461de590::vf10()
 {
     uint64_t rdx;
     uint128_t xmm2;
-    uint128_t v1;
+    uint32_t v1;
+    uint128_t v2;
 
-    ((void (*)(FD_ANYARGS))class_146682670__vf10)((struct class_146682670 *)this, rdx, xmm2);
-    if ((*(uint32_u *)(this->f0x100_64 + 1) & 0x30) != 16) {
-        return;
+    ((struct class_146682670 *)((struct class_146682670 *)this))->vf10((uint64_t)(rdx), (uint64_t)(xmm2));
+    v1 = *(uint32_u *)(this->f0x100_64 + 1) & 0x30;
+    if (v1 != 16) {
+        return v1;
     }
-    v1 = sub_1407aebe0(((struct s_1407aebe0_0 *)(this)));
-    sub_144853910(this, v1); return;
+    v2 = sub_1407aebe0(this);
+    return sub_144853910(this, v2);
 }

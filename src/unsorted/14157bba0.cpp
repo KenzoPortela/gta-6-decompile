@@ -7,12 +7,12 @@
 #include "unsorted/1420acf80.h"
 #include "unsorted/14231a3b0.h"
 
-uint64_t sub_14157bba0(void *a1, struct class_146694670 *a2)
+void sub_14157bba0(void *a1, struct class_146694670 *a2)
 {
-    return sub_14157bbb0(a1, a2);
+    sub_14157bbb0(a1, a2); return;
 }
 
-uint64_t sub_14157bbb0(void *a1, struct class_146694670 *a2)
+void sub_14157bbb0(void *a1, struct class_146694670 *a2)
 {
     uint8_t local_448[48];
 
@@ -21,5 +21,6 @@ uint64_t sub_14157bbb0(void *a1, struct class_146694670 *a2)
         sub_14231ca80(a2);
     }
     *(ptr_u *)&local_448[40] = a2;
-    return sub_140fe4680(((struct class_146307100 *)(local_448)), a1);
+    sub_140fe4680(local_448, a1);
+    return;
 }

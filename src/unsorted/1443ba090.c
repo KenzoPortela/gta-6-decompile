@@ -18,7 +18,7 @@ int32_t sub_1443ba090(void)
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_1443ba090_32 *)v4->f0x8_64;
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 16);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_149c3a9c0;

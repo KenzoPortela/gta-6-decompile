@@ -22,7 +22,7 @@ int8_t sub_1420b6510(void *a1, uint64_t a2, void *a3)
     }
     v3 = *(uint64_u *)isspace;
     for (;;) {
-        if ((uint32_t)((fn_t)v3)((uint32_t)*(int8_t *)v2)   == 0) break;
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)v3))((uint32_t)*(int8_t *)v2)   == 0) break;
         v2 = v2 + 1;
         if (v2 == v1) {
             return 0;
@@ -39,7 +39,7 @@ int8_t sub_1420b6510(void *a1, uint64_t a2, void *a3)
             for (;;) {
                 v7 = v2 + v6;
                 v8 = *(uint8_t *)v7;
-                if ((uint32_t)((fn_t)v3)((uint32_t)v8)   != 0) break;
+                if (((uint32_t (*)(FD_ANYARGS))((fn_t)v3))((uint32_t)v8)   != 0) break;
                 v9 = v6 + 1;
                 v10 = (uint64_t)v7 + 1;
                 *(uint8_t *)(local_78 + v6 + 32) = v8;

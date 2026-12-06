@@ -71,7 +71,7 @@ extern uint64_t g_1498c19a0;
 void sub_143e09340(void *a1);
 void sub_143e09470(struct class_14654fd08 *a1);
 uint64_t sub_143e095d0(uint64_t a1);
-void sub_143e09609(void);
+uint64_t sub_143e09609(void);
 void sub_143e09610(struct s_143e09610_0 *a1);
 void sub_143e09750(struct s_143e09750_0 *a1, uint64_t a2);
 void sub_143e09ab0(struct s_143e09ab0_0 *a1, struct s_143e09ab0_1 *a2);

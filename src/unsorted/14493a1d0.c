@@ -187,9 +187,9 @@ int8_t sub_14493a1d0(struct s_14493a1d0_0 *a1, void *a2, uint8_t a3)
     return v68;
 }
 
-uint128_t sub_14493a900(void *a1, void *a2, void *a3, void *a4)
+void sub_14493a900(void *a1, void *a2, void *a3, void *a4)
 {
-    uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14;
+    uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13;
 
     v1 = *(uint128_t *)a4;
     v2 = *(uint128_t *)a2;
@@ -204,7 +204,6 @@ uint128_t sub_14493a900(void *a1, void *a2, void *a3, void *a4)
     v11 = rsqrtps(v10);
     v12 = v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v10) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v11, v11), v10), u128(0x3f0000003f000000, 0x3f0000003f000000)), v11, v11), v10);
     v13 = rcpps(v12);
-    v14 = v_fmul32x4(v_fmul32x4(v3, v2), v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v13, v12, u128(0xbf800000bf800000, 0xbf800000bf800000))), v13, v13));
-    *(uint128_t *)a1 = v14;
-    return v14;
+    *(uint128_t *)a1 = v_fmul32x4(v_fmul32x4(v3, v2), v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v13, v12, u128(0xbf800000bf800000, 0xbf800000bf800000))), v13, v13));
+    return;
 }

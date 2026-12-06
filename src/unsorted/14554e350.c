@@ -14,10 +14,12 @@ void sub_14554e350(struct s_14554e350_0 *a1, struct s_14554e350_1 *a2, struct s_
     v1 = a3->f0x8_32;
     if (v1 != 0) {
         v2 = (a1->f0x10_32 >> 7) & 0x3f;
-        if (v2 > 45 || !(lshr64(0x308000080000, (uint64_t)v2) & 1)) {
+        if (v2 > 45) {
             v3 = (uint32_t)sub_144d9f3c0((uint8_t)v1) >> 3;
-        } else {
+        } else if (lshr64(0x308000080000, (uint64_t)v2) & 1) {
             v3 = v1;
+        } else {
+            v3 = (uint32_t)sub_144d9f3c0((uint8_t)v1) >> 3;
         }
     } else {
         v3 = (uint32_t)a1->f0xc_16 & 0xfff;

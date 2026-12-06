@@ -3,9 +3,8 @@
 #include "unsorted/144446250.h"
 #include "unsorted/140103c40.h"
 
-uint64_t sub_144446250(struct s_144446250_0 *a1, void *a2, struct s_144446250_2 *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint8_t a9)
+void sub_144446250(struct s_144446250_0 *a1, void *a2, struct s_144446250_2 *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint8_t a9)
 {
-    uint64_t rax;
     void *v1, *v2, *v4, *v5;
     uint8_t v3;
     uint128_t v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24,
@@ -72,14 +71,12 @@ uint64_t sub_144446250(struct s_144446250_0 *a1, void *a2, struct s_144446250_2 
     v55 = v_fadd32x4(v_shuffle32x4(v54, v54, 0, 2, 4, 6), v_shuffle32x4(v54, v54, 1, 3, 5, 7));
     v56 = rcpps(v55);
     a1->f0x134_32 = (uint32_t)~(int32_t)-(int32_t)(0.0f == as_f32((uint32_t)v55)) & as_u32(f32_fma(-as_f32((uint32_t)v_fmuladd32x4(v55, v56, u128(0xbf800000bf800000, 0xbf800000bf800000))), as_f32((uint32_t)v56), as_f32((uint32_t)v56)));
-    if (v3 == 0) {
-        v1 = (void *)((rax & 0xffffffffffffff00) | v3);
-    } else {
+    if (v3 != 0) {
         v57 = *(uint128_t *)v1;
         v58 = a1->f0x3c_32;
         v59 = v_shuffle32x4(v_fmul32x4(v_fmuladd32x4(v40 ^ u128(0x8000000080000000, 0x8000000080000000), v_shuffle32x4(v57, v57, 2, 0, 5, 7), v_fmuladd32x4(v_shuffle32x4(v57, v57, 1, 2, 4, 7), v39, v_fsub32x4(*(uint128_t *)v2, v6))), v11), 0, 0, 1, 2, 7);
         v60 = v_fadd32x4(v_shuffle32x4(v59, v59, 0, 2, 4, 6), v_shuffle32x4(v59, v59, 1, 3, 5, 7));
         *(uint128_t *)v5 = v_shuffle32x4(v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v58, v58, 0, 0, 0, 0)), v_fmul32x4(v_fmin_x86_32x4(v_fadd32x4(v_shuffle32x4(v60, v60, 0, 2, 4, 6), v_shuffle32x4(v60, v60, 1, 3, 5, 7)), 0), v11), v6), v6, 0, 1, 2, 7);
     }
-    return (uint64_t)v1;
+    return;
 }

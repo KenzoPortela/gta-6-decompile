@@ -123,7 +123,7 @@ void sub_14259ba30(void)
 void sub_14259bce0(struct s_14259bce0_0 *a1, struct s_14259bce0_1 *a2)
 {
     uint16_t v1, v2, v3, v4;
-    uint64_t v5, v6, v7, v8, v11;
+    uint64_t v5, v6, v7, v8, v11, v12;
     void *v9, *v10;
 
     if ((void *)&a1->f0x28_64 == a2) {
@@ -170,11 +170,12 @@ void sub_14259bce0(struct s_14259bce0_0 *a1, struct s_14259bce0_1 *a2)
     }
     if (v4 != 0) {
         v10 = (void *)a2->f0x0_64;
-        v11 = 0;
+        v11 = (uint32_t)v4 << 4;
+        v12 = 0;
         do {
-            *(uint128_u *)(v7 + v11) = *(uint128_u *)(v10 + v11);
-            v11 = v11 + 16;
-        } while ((uint32_t)v4 << 4 != v11);
+            *(uint128_u *)(v7 + v12) = *(uint128_u *)(v10 + v12);
+            v12 = v12 + 16;
+        } while (v11 != v12);
     }
     return;
 }

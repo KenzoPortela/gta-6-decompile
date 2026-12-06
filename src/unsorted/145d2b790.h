@@ -8,7 +8,6 @@ extern "C" {
 
 struct class_1466e1730;
 
-void class_1466e1730__vf3(struct class_1466e1730 *self, void *a2);
 
 #ifdef __cplusplus
 }

@@ -34,7 +34,7 @@ struct s_1453ab420_16 *sub_1453ab420(struct s_1453ab420_0 *a1, struct class_1461
         v5 = class_146208640__vf121((struct class_146208640 *)a1, a2);
         v4 = v5;
     }
-    v6 = (struct s_1453ab420_16 *)sub_140104070(a2, 80);
+    v6 = (struct s_1453ab420_16 *)sub_140104070(a2, 80, 16);
     if (v6 != NULL) {
         sub_1453ab520(v6, a1, a2, a3);
     }
@@ -42,7 +42,7 @@ struct s_1453ab420_16 *sub_1453ab420(struct s_1453ab420_0 *a1, struct class_1461
         return v6;
     }
     sub_140734840(v6, v4);
-    v7 = (uint32_t)VCALL(a1, 122)(a1, v6, 0);
+    v7 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 122))(a1, v6, 0);
     if (v7 != 0) {
         if (v7 == 2) {
             *(uint8_t *)v1 = 1;

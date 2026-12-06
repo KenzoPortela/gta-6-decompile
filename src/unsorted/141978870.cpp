@@ -7,21 +7,23 @@
 #include "unsorted/1416c32b0.h"
 #include "unsorted/1419788d0.h"
 
-void class_14631a2b0::vf7(struct s_140231120_60 *a2)
+uint64_t class_14631a2b0::vf7(struct s_140231120_60 *a2)
 {
-    uint8_t v1, v2;
-    void *v3;
+    uint64_t rax;
+    uint8_t v1;
+    uint64_t v2, v3;
+    void *v4;
 
     v1 = this->f0x8_8;
     if ((v1 & 1) == 0) {
-        v2 = v1;
+        v2 = (rax & 0xffffffffffffff00) | v1;
     } else {
-        sub_1419788d0(((void *)(*(uint64_u *)&g_147bc7e58 + 536)), a2->f0x140_32);
-        v2 = this->f0x8_8;
+        v3 = sub_1419788d0(*(uint64_u *)&g_147bc7e58 + 536, a2->f0x140_32);
+        v2 = (v3 & 0xffffffffffffff00) | this->f0x8_8;
     }
-    if ((v2 & 2) != 0) {
-        v3 = *(ptr_u *)&g_147c32790;
-        VCALL(v3, 34)(v3, a2->f0x140_32); return;
+    if (((uint8_t)v2 & 2) != 0) {
+        v4 = *(ptr_u *)&g_147c32790;
+        return VCALL(v4, 34)(v4, a2->f0x140_32);
     }
-    return;
+    return v2;
 }

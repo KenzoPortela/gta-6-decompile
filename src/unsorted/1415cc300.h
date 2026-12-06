@@ -17,7 +17,7 @@ struct s_140365640_2;
 struct s_1415cb380_2;
 struct s_1415cb250_0;
 
-float sub_1415cc300(struct class_1465fab90 *a1, struct s_1415cc300_1 *a2, struct s_1415cc300_2 *a3, struct s_1415cc300_3 *a4);
+void sub_1415cc300(struct class_1465fab90 *a1, struct s_1415cc300_1 *a2, struct s_1415cc300_2 *a3, struct s_1415cc300_3 *a4);
 
 #ifdef __cplusplus
 }

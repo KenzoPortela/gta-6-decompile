@@ -14,7 +14,7 @@ extern "C" {
 #define s_1408a7ef0_1 s_1400277e0_0
 #define s_1408a8020_0 s_1404b3940_0
 #define s_1408a8020_32 s_140233cc0_33
-#define s_1408a8020_33 s_140003ab0_36
+#define s_1408a8020_33 s_140001140_32
 #define s_1408a83b0_0 s_1408a8370_0
 #define s_1408a8440_0 s_1408a8370_0
 #define s_1408a8370_32 s_140001550_33
@@ -44,7 +44,7 @@ _Static_assert(sizeof(struct class_146535130_vtbl) == 32, "");
 #define FD_FIELDS_class_146535130 FD_FIELDS_class_1466c7160 \
     union { \
         struct __attribute__((packed)) { \
-            uint8_t _pad_0x410[42344]; \
+            uint8_t _pad_0x668[41744]; \
             uint64_t f0xa978_64;  \
             uint8_t _pad_0xa980[112]; \
             uint8_t f0xa9f0_8; \
@@ -54,13 +54,13 @@ _Static_assert(sizeof(struct class_146535130_vtbl) == 32, "");
             uint32_t f0xa9f8_32; \
         }; \
         struct __attribute__((packed)) { \
-            uint8_t _pad1_0x410[42464]; \
+            uint8_t _pad1_0x668[41864]; \
             uint16_t f0xa9f0_16; \
         }; \
     };
 struct class_146535130 { union { struct class_146535130_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146535130 
 #ifdef __cplusplus
-struct class_146535130 * ctor(void *a2); struct class_146535130 * ctor_2(struct class_146535130 *a2); struct class_146535130 * deleting_dtor(uint32_t a2); void vf1(uint32_t a2); void vf2(); void vf3();
+struct class_146535130 * ctor(void *a2); struct class_146535130 * ctor_2(struct s_1458ad640_1 *a2); struct class_146535130 * deleting_dtor(uint32_t a2); void vf1(uint32_t a2); void vf2(); void vf3();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146535130) == 43516, "");
@@ -250,9 +250,9 @@ void sub_1408a7ca0(struct s_1408a7ca0_0 *a1, void *a2);
 void sub_1408a7cf0(struct s_1408a7cf0_0 *a1);
 int8_t sub_1408a7d30(uint32_t a1, void *a2);
 void sub_1408a7da0(struct s_1408a7dc0_0 *a1);
-int32_t sub_1408a7dc0(struct s_1408a7dc0_0 *a1);
+void sub_1408a7dc0(struct s_1408a7dc0_0 *a1);
 void sub_1408a7e10(struct s_1408a7e10_0 *a1, struct s_1408a7e10_1 *a2);
-struct s_1408a7ef0_1 *sub_1408a7ef0(struct s_1408a7ef0_0 *a1, struct s_1408a7ef0_1 *a2);
+void sub_1408a7ef0(struct s_1408a7ef0_0 *a1, struct s_1408a7ef0_1 *a2);
 void sub_1408a8020(struct s_1408a8020_0 *a1);
 void sub_1408a8300(void *a1, struct s_1408a8340_0 *a2);
 void sub_1408a8310(struct s_1408a8340_0 *a1, void *a2);

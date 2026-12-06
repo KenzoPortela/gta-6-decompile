@@ -52,8 +52,8 @@ void sub_145a7e980(struct s_145a7e980_0 *a1, uint64_t a2);
 uint64_t sub_145a7ea10(uint64_t a1, uint32_t a2);
 int8_t sub_145a7ea80(void);
 int8_t sub_145a7eaa0(void);
-uint64_t sub_145a7eab0(uint32_t a1, void *a2);
-void sub_145a7eb70(struct s_141a30210_0 *a1, struct class_146635ab0 *a2);
+void sub_145a7eab0(uint32_t a1, void *a2);
+void sub_145a7eb70(struct s_141a30210_0 *a1, void *a2);
 void sub_145a7ebb0(struct s_141a30210_0 *a1, uint64_t a2);
 void sub_145a7ebf0(struct s_141a30210_0 *a1, uint64_t a2);
 

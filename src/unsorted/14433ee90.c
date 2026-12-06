@@ -25,7 +25,7 @@ uint128_t sub_14433ee90(struct s_140d61400_0 *a1, struct s_14433ee90_1 *a2)
         } else {
             v4 = *(uint128_t *)(*(uint64_u *)sub_144f46ef0(v3, v2) + 80);
             sub_140d61370(&local_38, a1);
-            ((struct s_140b962f0_16 * (*)(FD_ANYARGS))sub_140b962f0)(a1,   &v5);
+            sub_140b962f0(a1,   &v5);
             v6 = v_fsub32x4(v4, local_38);
             v7 = as_f32((uint32_t)v5) + as_f32((uint32_t)v5);
             v8 = v_fmul32x4(v6, v6);

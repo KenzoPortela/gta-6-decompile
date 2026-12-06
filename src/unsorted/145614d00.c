@@ -9,8 +9,7 @@ uint64_t sub_145614d00(struct s_145614d00_0 *a1)
     struct s_145614d00_32 *v2;
     uint64_t v3;
 
-    v1 = a1->f0x8_32;
-    a1->f0x8_32 = v1 - 1;
+    v1 = atomic_add32((uint64_t)&a1->f0x8_32, 0xffffffff);
     if (v1 != 1) {
         return v1;
     }
@@ -20,14 +19,12 @@ uint64_t sub_145614d00(struct s_145614d00_0 *a1)
     if (v2 == NULL) {
         v3 = 0;
     } else {
-        v4 = v2->f0x8_32;
-        v2->f0x8_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
         if (v4 != 1) {
             v3 = v4;
         } else {
             v3 = VCALL(v2, 0)(v2);
-            v5 = v2->f0xc_32;
-            v2->f0xc_32 = v5 - 1;
+            v5 = atomic_add32((uint64_t)&v2->f0xc_32, 0xffffffff);
             if (v5 == 1) {
                 v3 = VCALL(v2, 1)(v2);
             }

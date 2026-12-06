@@ -19,7 +19,7 @@
 #include "unsorted/145310cd0.h"
 #include "unsorted/145317e90.h"
 
-void sub_141509f20(void *a1, struct s_144e25680_0 *a2, struct s_141509f20_2 *a3)
+uint64_t sub_141509f20(void *a1, struct s_144e25680_0 *a2, struct s_141509f20_2 *a3)
 {
     uint64_t v1, v2, v8, v10, v16;
     struct s_141509f20_32 *v3;
@@ -66,9 +66,9 @@ void sub_141509f20(void *a1, struct s_144e25680_0 *a2, struct s_141509f20_2 *a3)
         v14 = (struct s_142c15bc0_0 *)sub_145218f00(v11->f0x8_64, *(uint8_t *)(v11->f0x40_64 + 62));
         v15 = (struct s_141509f20_38 *)local_78;
         v16 = sub_14150a0e0(v15->f0x8_64, v15->f0x40_64);
-        sub_14150a120(local_70, (uint32_t)v16, v14, v13, v12, 1);
+        v1 = sub_14150a120(local_70, (uint32_t)v16, v14, v13, v12, 1);
     }
-    return;
+    return v1;
 }
 
 int32_t sub_14150a0a0(uint64_t a1, struct s_14150a0a0_1 *a2)

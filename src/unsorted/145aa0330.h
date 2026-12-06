@@ -35,7 +35,7 @@ struct s_1437bc5b0_32;
 struct s_145aa0330_3;
 
 void sub_145aa0330(struct s_145aa0330_0 *a1, uint64_t a2, uint64_t a3, struct s_145aa0330_3 *a4, uint64_t a5, uint8_t a6);
-void *sub_145aa08d0(void *a1, uint64_t a2);
+void *sub_145aa08d0(void *a1);
 void sub_145aa0990(void *a1, void *a2, uint64_t a3, struct s_1450349c0_2 *a4, uint64_t a5);
 
 #ifdef __cplusplus

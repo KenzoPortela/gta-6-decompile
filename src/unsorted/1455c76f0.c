@@ -11,7 +11,8 @@ void sub_1455c76f0(struct s_1455c76f0_0 *a1, struct s_1455c76f0_1 *a2)
     struct s_1455c76f0_32 *v2;
     int32_t v3;
     void *v4;
-    uint128_t v5;
+    uint64_t v5;
+    uint128_t v6;
 
     if ((a2->f0x94_8 & 1) == 0) {
         return;
@@ -28,8 +29,9 @@ void sub_1455c76f0(struct s_1455c76f0_0 *a1, struct s_1455c76f0_1 *a2)
     }
     if (v3 > v1) {
         v4 = (void *)v2->f0x90_64;
-        __unknown("unlifted vcvtps2ph",   insert128(xmm0, as_u32((float)(int32_t)(uint32_t)a1->f0x88_16), 0, 32),   &v5);
-        *(uint16_u *)(v4 + ((uint64_t)(uint32_t)v1 << 6) + 60) = v5;
+        v5 = (uint64_t)(uint32_t)v1 << 6;
+        __unknown("unlifted vcvtps2ph",   insert128(xmm0, as_u32((float)(int32_t)(uint32_t)a1->f0x88_16), 0, 32),   &v6);
+        *(uint16_u *)(v4 + v5 + 60) = v6;
     }
     return;
 }

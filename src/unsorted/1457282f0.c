@@ -21,7 +21,7 @@ void sub_1457282f0(struct s_1457282f0_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
         v5 = (uint32_t)(((uint64_t)a1 - v4->f0x0_64) / v4->f0x8_32) & 0x1ffff;
         v2->f0x44_32 = (((uint32_t)v3 & 0x1f) << 17) | v5 | ((*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) << 5) & 0xffc00000);
         v2->f0x78_32 = v1;
-        sub_1417637e0(v2); return;
+        sub_1417637e0(v2, 0, (uint8_t)v1, __noarg); return;
     }
     return;
 }

@@ -34,7 +34,7 @@ int8_t sub_143b90bb0(uint64_t a1, struct s_143b90bb0_1 *a2, struct s_143b90bb0_2
     a2->f0x1c_f32 = (float)(int32_t)(uint32_t)*(uint8_t *)(v2 + 28) + a2->f0x18_f32;
     v6 = v1->f0x2c_8;
     if (((v6 < 3) & (v6 != 1)) != 0) {
-        ((void (*)(FD_ANYARGS))sub_1417a18e0)((void *)a3 + 112, local_38, (void *)v1 + 20,   &v7);
+        sub_1417a18e0((void *)a3 + 112, local_38, (void *)v1 + 20,   &v7);
         if (*(uint8_t *)&local_38[16] == 1) {
             v8 = *(uint32_u *)&local_38[12];
             v7 = v8 & 0xf;

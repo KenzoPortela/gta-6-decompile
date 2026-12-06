@@ -7,14 +7,13 @@
 #include "unsorted/144d9efc0.h"
 #include "unsorted/1451fbd80.h"
 
-uint64_t sub_140164db0(struct s_140164db0_0 *a1, struct s_140164db0_1 *a2, uint8_t a3, uint32_t a4, uint8_t a5, uint32_t a6, uint64_t a7)
+void sub_140164db0(struct s_140164db0_0 *a1, struct s_140164db0_1 *a2, uint8_t a3, uint32_t a4, uint8_t a5, uint32_t a6, uint64_t a7)
 {
     uint16_t v1;
-    uint8_t v2, v4, v9;
+    uint8_t v2, v4;
     uint64_t v3, v5, v8;
     uint32_t v6, v7;
-    void *v10;
-    struct s_140164db0_32 *v11;
+    struct s_140164db0_32 *v9;
     uint32_t local_40;
     uint8_t local_3c[4];
 
@@ -26,10 +25,12 @@ uint64_t sub_140164db0(struct s_140164db0_0 *a1, struct s_140164db0_1 *a2, uint8
         v5 = (uint32_t)(sub_144d9f3c0(v4) << 1);
     } else {
         v6 = (uint32_t)v4 - 94;
-        if (v6 > 30 || !(((uint32_t)0x7800003f >> (v6 & 0x1f)) & 1)) {
+        if (v6 > 30) {
             v5 = (uint32_t)sub_144d9f3c0(v4) >> 3;
-        } else {
+        } else if (((uint32_t)0x7800003f >> (v6 & 0x1f)) & 1) {
             v5 = (uint32_t)(sub_144d9f3c0(v4) << 1);
+        } else {
+            v5 = (uint32_t)sub_144d9f3c0(v4) >> 3;
         }
     }
     v7 = local_40 / (uint32_t)v5;
@@ -40,14 +41,10 @@ uint64_t sub_140164db0(struct s_140164db0_0 *a1, struct s_140164db0_1 *a2, uint8
     a1->f0x38_64 = v8;
     a1->f0x40_8 = v3;
     a1->f0x46_16 = 1;
-    v9 = (a1->f0x4f_8 & 0xf0) | ((v2 >> 1) & 1);
-    a1->f0x4f_8 = v9;
-    if (((uint8_t)a4 & 0x60) == 0) {
-        v10 = (void *)((v8 & 0xffffffffffffff00) | v9);
-    } else {
-        v10 = (void *)a7;
-        v11 = *(ptr_u *)(*(uint64_u *)&g_14a943ac0 + ((uint64_t)a1->f0x12_16 << 3) - 8);
-        *(uint128_u *)((void *)v11 + ((uint32_t)((uint64_t)v11->f0x80_16 * 3) << 5) + 132) = *(uint128_u *)v10;
+    a1->f0x4f_8 = (a1->f0x4f_8 & 0xf0) | ((v2 >> 1) & 1);
+    if (((uint8_t)a4 & 0x60) != 0) {
+        v9 = *(ptr_u *)(*(uint64_u *)&g_14a943ac0 + ((uint64_t)a1->f0x12_16 << 3) - 8);
+        *(uint128_u *)((void *)v9 + ((uint32_t)((uint64_t)v9->f0x80_16 * 3) << 5) + 132) = *(uint128_u *)a7;
     }
-    return (uint64_t)v10;
+    return;
 }

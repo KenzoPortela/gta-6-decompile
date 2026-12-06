@@ -14,15 +14,15 @@
 
 void sub_143d37fd0(struct s_143d37fd0_0 *a1)
 {
-    uint32_t v1;
-    uint64_t v2, v16;
+    uint32_t v1, v12;
+    uint64_t v2;
     uint8_t v3;
     float v4;
-    uint128_t v5, v11, v15;
-    void *v6, *v14;
-    int32_t v7, v8, v9, v13;
+    uint128_t v5, v11, v16;
+    void *v6, *v15;
+    int32_t v7, v8, v9, v14;
     struct s_143d37fd0_32 *v10;
-    int64_t v12;
+    int64_t v13;
     uint32_t local_6ac;
     uint128_t local_6a8;
     uint128_t local_698;
@@ -110,26 +110,26 @@ void sub_143d37fd0(struct s_143d37fd0_0 *a1)
             }
             v10 = *(ptr_u *)&g_14a95dee0;
             __unknown("unlifted vcvtps2ph",   -1.0f,   &v11);
-            v12 = 0;
-            v13 = v9;
+            v12 = (uint32_t)(uint16_t)v11 | 0x10000;
+            v13 = 0;
+            v14 = v9;
             do {
-                v14 = (void *)sub_14517ef70(v10->f0x20bb0_64, *(uint32_u *)((void *)a1 + (v12 << 2) + 532));
-                if (v14 != NULL) {
-                    v15 = *(uint128_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 112);
-                    local_698 = v15;
+                v15 = (void *)sub_14517ef70(v10->f0x20bb0_64, *(uint32_u *)((void *)a1 + (v13 << 2) + 532));
+                if (v15 != NULL) {
+                    v16 = *(uint128_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 112);
+                    local_698 = v16;
                     sub_144dc3790(&local_698, local_628);
                     *(uint32_u *)&local_628[8] = a1->f0x20c_32;
-                    local_6a8 = v15;
+                    local_6a8 = v16;
                     sub_144dc3790(&local_6a8, local_648);
-                    v16 = (uint32_t)(uint16_t)v11 | 0x10000;
-                    VCALL(v14, 15)(v14, local_648, v16);
+                    VCALL(v15, 15)(v15, local_648, v12);
                     local_688 = *(uint128_t *)local_628;
-                    VCALL(v14, 16)(v14, &local_688, v16);
-                    v13 = a1->f0x21c_32;
+                    VCALL(v15, 16)(v15, &local_688, v12);
+                    v14 = a1->f0x21c_32;
                     v10 = *(ptr_u *)&g_14a95dee0;
                 }
-                v12 = v12 + 1;
-            } while (v12 < v13);
+                v13 = v13 + 1;
+            } while (v13 < v14);
         }
     } else {
         sub_1415a7340(a1);

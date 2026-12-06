@@ -98,7 +98,7 @@ void sub_1405c60e0(struct s_1405c60e0_0 *a1, struct s_1405c60e0_1 *a2)
     if (a1->f0x2f0_32 == 2) {
         v1 = (struct s_1405c60e0_32 *)a1->f0x48_64;
         if (v1 != NULL) {
-            if ((uint8_t)VCALL(v1, 1)(v1, 0x8d94c7a6)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x8d94c7a6)   != 0) {
                 v2 = (struct s_1405c60e0_32 *)a1->f0x48_64;
                 v2->f0x50_32 = a2->f0x10_32;
                 sub_140792d60((void *)v2 + 96, (void *)a2 + 32);

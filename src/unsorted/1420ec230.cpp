@@ -21,9 +21,9 @@ uint64_t class_146603a10::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v3 = ((uint64_t)(sub_1450dbe50(v1->f0x9c_32)));
+    v3 = sub_1450dbe50(v1->f0x9c_32);
     if (v3 != 0) {
-        v4 = (struct s_1420ec230_33 *)sub_144df8430(((void *)(v3)));
+        v4 = (struct s_1420ec230_33 *)sub_144df8430(v3);
         v5 = v4->f0x40_f32;
         if (this->f0x14_8 != 1) {
             v6 = (uint128_t)as_u32(v5);

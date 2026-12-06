@@ -65,7 +65,8 @@ void sub_144efdb00(struct s_144efdb00_0 *a1)
         sub_144efdbf0(a1, v2); return;
     }
     a1->f0x38_32 = v13->f0x10c_32;
-    sub_144efdbf0(a1, 5); return;
+    v2 = 5;
+    sub_144efdbf0(a1, v2); return;
 }
 
 void sub_144efdbf0(struct s_144efdbf0_0 *a1, uint8_t a2)

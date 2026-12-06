@@ -5,7 +5,7 @@
 #include "unsorted/141208a90.h"
 #include "unsorted/14525b7d0.h"
 
-void sub_141208910(struct s_141208910_0 *a1, uint64_t a2, void *a3, uint128_t a4)
+uint64_t sub_141208910(struct s_141208910_0 *a1, uint64_t a2, void *a3, uint128_t a4)
 {
     uint64_t v1;
     uint32_t v2;
@@ -40,6 +40,5 @@ void sub_141208910(struct s_141208910_0 *a1, uint64_t a2, void *a3, uint128_t a4
         *(uint128_t *)&local_98[16] = v_fmul32x4(v_fadd32x4(v_fmuladd32x4(v16, v13, v7), v_fmuladd32x4(v11, v_shuffle32x4(v13, v13, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v13, v13, 2, 0, 5, 7), v8))), v_fcmp_une32x4(v4, v4 ^ u128(0x8000000080000000, 0x8000000080000000)) & v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v4, v6, u128(0xbf800000bf800000, 0xbf800000bf800000))), v6, v6));
         a2 = v1;
     }
-    sub_141208a90(a1, a2, local_98);
-    return;
+    return sub_141208a90(a1, a2, local_98);
 }

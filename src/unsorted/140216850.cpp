@@ -7,7 +7,7 @@
 #include "unsorted/14143eff0.h"
 #include "unsorted/14143f010.h"
 
-void class_1463536a0::vf32()
+int32_t class_1463536a0::vf32()
 {
     v256_t v1;
     uint8_t local_58[64];
@@ -29,8 +29,7 @@ void class_1463536a0::vf32()
     this->f0x21c_16 = 0;
     this->f0x21e_8 = 0;
     this->sub_140216920();
-    this->sub_140216940(1);
-    return;
+    return this->sub_140216940(1);
 }
 
 uint128_t class_1463536a0::sub_140216920()
@@ -40,9 +39,9 @@ uint128_t class_1463536a0::sub_140216920()
     return 0;
 }
 
-void class_1463536a0::sub_140216940(uint8_t a2)
+int32_t class_1463536a0::sub_140216940(uint8_t a2)
 {
-    uint32_t v1, v2;
+    uint32_t v1, v2, v4;
     uint8_t v3;
 
     v1 = this->f0x154_32;
@@ -52,7 +51,7 @@ void class_1463536a0::sub_140216940(uint8_t a2)
         v2 = 5;
     } else {
         v3 = this->f0x21e_8;
-        if (__builtin_expect(!!((v3 & 0x10) != 0), 0)) {
+        if ((v3 & 0x10) != 0) {
             this->f0x21e_8 = v3 & 0xef;
             v2 = 5;
         } else {
@@ -61,6 +60,7 @@ void class_1463536a0::sub_140216940(uint8_t a2)
         }
     }
     this->f0x218_32 = v2;
-    this->f0x220_32 = *(uint32_u *)&g_14abbef40;
-    return;
+    v4 = *(uint32_u *)&g_14abbef40;
+    this->f0x220_32 = v4;
+    return v4;
 }

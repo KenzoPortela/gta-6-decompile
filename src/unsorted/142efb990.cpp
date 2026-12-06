@@ -11,6 +11,6 @@ void class_1463adb00::vf1(struct s_140163360_0 *a2)
 {
     uint64_t v1;
 
-    v1 = sub_145351dc0(((struct s_14012ea30_0 *)(&g_14ab5cdc0)), 1970);
-    sub_1417ab090(a2, ((char *)((void *)this)) + 8, (uint32_t)v1); return;
+    v1 = sub_145351dc0(&g_14ab5cdc0, 1970);
+    sub_1417ab090(a2, (void *)this + 8, (uint32_t)v1); return;
 }

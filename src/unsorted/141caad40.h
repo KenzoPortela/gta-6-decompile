@@ -8,7 +8,7 @@ extern "C" {
 #define s_141caad90_36 s_1400643a0_34
 #define s_141caad90_44 s_1402897c0_0
 #define s_141caad90_39 s_14061b410_0
-#define s_141caad90_1 s_1400044d0_32
+#define s_141caad90_1 s_1400044d0_16
 #define s_141caad90_32 s_1403ea020_36
 #define s_141caad90_33 s_1401af7e0_32
 #define s_141caad90_34 s_14078daa0_46
@@ -18,11 +18,11 @@ extern "C" {
 #define s_141caad90_41 s_140596da0_39
 #define s_141caad90_43 s_140003340_34
 #define s_141caad90_47 s_14021f2c0_36
-#define s_141caad90_48 s_14007cb10_32
+#define s_141caad90_48 s_14007cb10_16
 #define s_141caad90_50 s_140001440_34
 #define s_141caad90_51 s_140003340_34
 #define s_141caad90_53 s_140051d40_34
-#define s_141caad90_54 s_140003ab0_36
+#define s_141caad90_54 s_140001140_32
 
 struct s_141caad90_45 {
     uint8_t _pad_0x0[1896];
@@ -56,7 +56,7 @@ _Static_assert(sizeof(struct s_141caad90_52) == 4708, "");
 
 struct class_1462f7170;
 struct s_1400016d0_33;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 
 void sub_141caad90(struct s_141caad90_0 *a1, struct s_141caad90_1 *a2, uint128_t a3, uint32_t a4, uint8_t a5, uint8_t a6, uint8_t a7);
 

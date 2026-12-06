@@ -10,14 +10,14 @@
 
 struct class_14651ca30 *class_14651ca30::deleting_dtor(uint32_t a2)
 {
-    sub_14257f700(((struct s_1401424c0_35 *)(((char *)((void *)this)) + 2280)));
-    sub_14257f700(((struct s_1401424c0_35 *)(((char *)((void *)this)) + 2088)));
-    sub_14257f700(((struct s_1401424c0_35 *)(((char *)((void *)this)) + 1896)));
-    sub_14257f700(((struct s_1401424c0_35 *)(((char *)((void *)this)) + 1704)));
-    sub_141f652b0(((void *)(this->f0x588_64)), this->f0x592_16);
+    sub_14257f700((void *)this + 2280);
+    sub_14257f700((void *)this + 2088);
+    sub_14257f700((void *)this + 1896);
+    sub_14257f700((void *)this + 1704);
+    sub_141f652b0(this->f0x588_64, this->f0x592_16);
     ((struct class_146186550 *)((struct class_146186550 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 208);
     }
     return this;
 }

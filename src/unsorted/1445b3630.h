@@ -17,6 +17,7 @@ struct s_1445b3630_33 {
 _Static_assert(sizeof(struct s_1445b3630_33) == 24, "");
 #define s_1445b3630_35 class_146568df0
 
+struct class_146632c30;
 struct class_146637d70;
 
 

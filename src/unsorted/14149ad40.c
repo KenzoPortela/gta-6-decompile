@@ -14,9 +14,9 @@
 
 void sub_14149ad40(struct s_1408bd070_0 *a1, struct s_14149ad40_1 *a2, uint128_t a3)
 {
-    uint32_t v1, v4;
+    uint32_t v1, v5;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     if (a1 == NULL) {
         return;
@@ -29,14 +29,15 @@ void sub_14149ad40(struct s_1408bd070_0 *a1, struct s_14149ad40_1 *a2, uint128_t
         return;
     }
     v2 = (void *)a2->f0x20_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 2;
+    v4 = 0;
     do {
-        v4 = *(uint32_u *)(v2 + v3);
-        if ((uint8_t)sub_14149add0(a1, v4, a3) == 0) {
-            sub_141564c90(a1, v4, 0.0, a3, 0, 0, 0);
+        v5 = *(uint32_u *)(v2 + v4);
+        if ((uint8_t)sub_14149add0(a1, v5, a3) == 0) {
+            sub_141564c90(a1, v5, 0.0, a3, 0, 0, 0);
         }
-        v3 = v3 + 4;
-    } while ((uint64_t)v1 << 2 != v3);
+        v4 = v4 + 4;
+    } while (v3 != v4);
     return;
 }
 

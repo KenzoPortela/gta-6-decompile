@@ -15,7 +15,6 @@ extern "C" {
 #define s_141a48fc0_34 s_1402bc310_33
 #define s_141a49130_1 s_140014c20_0
 #define s_141725940_0 s_140343780_0
-#define s_140343780_0 s_140095400_0
 
 #define FD_SLOTS_class_14663e6b8 \
     fn_t vf0;
@@ -148,7 +147,7 @@ _Static_assert(sizeof(struct s_141a49100_32) == 16, "");
 #define s_141a49100_1 class_14663e6b8
 
 struct class_14663e6b8;
-struct s_140095400_0;
+struct s_140343780_0;
 struct s_140adf960_34;
 struct s_141a48ba0_2;
 struct s_141a48bd0_0;
@@ -175,7 +174,7 @@ void sub_141a48e00(struct s_141a48e00_0 *a1, void *a2, struct s_141a48e00_2 *a3)
 void sub_141a48ea0(uint64_t a1, struct s_141725940_0 *a2);
 int16_t sub_141a48f60(uint16_t a1);
 void sub_141a48fc0(struct s_141a48fc0_0 *a1, struct s_141a49130_1 *a2, struct s_141a49130_2 *a3, uint32_t a4);
-void sub_141a49100(struct s_141a49100_0 *a1, struct class_14663e6b8 *a2);
+uint64_t sub_141a49100(struct s_141a49100_0 *a1, struct class_14663e6b8 *a2);
 
 #ifdef __cplusplus
 }

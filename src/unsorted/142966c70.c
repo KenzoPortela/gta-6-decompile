@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/142966c70.h"
 #include "unsorted/140003fc0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/144dd1ac0.h"
 
-void sub_142966c70(struct s_142966c70_0 *a1, uint32_t a2, uint64_t a3)
+void sub_142966c70(struct s_142966c70_0 *a1, uint32_t a2)
 {
     void *v1, *v3, *v6, *v7, *v10;
     uint32_t v2;

@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/14014ede0.h"
 #include "unsorted/1401e54c0.h"
-#include "unsorted/140a5b440.h"
+#include "unsorted/1402e0b20.h"
 #include "unsorted/142657680.h"
 #include "unsorted/14271a3f0.h"
 #include "unsorted/144e3bfa0.h"
@@ -31,7 +31,7 @@ int8_t sub_145316a30(void *a1)
         v6 = *(uint64_u *)&g_149251070;
         v2 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
         if (v2->f0x8_8 == 0) {
-            ((void (*)(FD_ANYARGS))sub_1455db994)(  &v2);
+            sub_1455db994(  &v2);
         }
     } else {
         v4 = *(uint128_t *)&g_149251060;

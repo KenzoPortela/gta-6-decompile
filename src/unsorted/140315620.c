@@ -54,7 +54,7 @@ void sub_140315650(uint32_t a1)
             return;
         }
         if ((v1->f0x177_8 & 0x20) != 0) {
-            v7 = (struct class_146659700 *)sub_144f97130(16);
+            v7 = (struct class_146659700 *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(16, 157);
             if (v7 != NULL) {
                 v7->vt = (void *)&g_146659700;
                 v7->f0x8_16 = 1;

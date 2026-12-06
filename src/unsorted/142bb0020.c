@@ -45,7 +45,7 @@ void sub_142bb0050(struct s_142bb0050_0 *a1)
                     sub_144d9c130(v7);
                 }
             }
-            sub_144d9c130(v5);
+            sub_144d9c130(v5, 32);
             v4 = a1->f0x10_16;
         continue_b10:
             v3 = v3 + 1;
@@ -68,18 +68,18 @@ struct class_14659e650 *sub_142bb0100(void)
     return *(ptr_u *)&g_1469c1940;
 }
 
-void sub_142bb0110(void)
+struct s_142bb0110_16 *sub_142bb0110(void)
 {
-    struct s_142bb0110_32 *v1;
+    struct s_142bb0110_16 *v1;
 
-    v1 = (struct s_142bb0110_32 *)sub_144d9c160(32);
+    v1 = (struct s_142bb0110_16 *)sub_144d9c160(32, 8);
     if (v1 != NULL) {
         v1->f0x8_64 = 0;
         v1->f0x10_32 = 0;
         v1->f0x0_8 = 1;
         v1->f0x18_8 = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_142bb0140(uint64_t a1, struct s_142bb0140_1 *a2)

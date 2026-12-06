@@ -58,7 +58,7 @@ void sub_1458f9950(struct s_1458f9950_0 *a1, struct s_1458f9950_1 *a2)
     v3 = a2->f0xc4_32;
     if (v3 - 6 > 4) {
         v4 = a2->f0xd0_f32;
-        ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v3, a2->f0xd4_32,   &v5);
+        sub_1410ced30(v3, a2->f0xd4_32,   &v5);
         v6 = insert128(v5, as_u32(as_f32((uint32_t)v5) * v4), 0, 32);
     } else {
         v6 = a2->f0xd8_32;
@@ -66,7 +66,7 @@ void sub_1458f9950(struct s_1458f9950_0 *a1, struct s_1458f9950_1 *a2)
     *(uint128_t *)v1 = v_shuffle32x4(*(uint128_t *)((void *)a2 + 32), v6, 0, 1, 2, 4);
     *(uint128_t *)((void *)a1 + 208) = *(uint128_t *)v1;
     a1->f0x108_32 = v6;
-    ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(a2->f0xc4_32, a2->f0xd4_32,   &v7);
+    sub_1410ced30(a2->f0xc4_32, a2->f0xd4_32,   &v7);
     a1->f0x94_32 = v7;
     if ((a1->f0xb4_8 & 0x20) != 0) {
         v8 = v2->f0xc4_32;
@@ -90,10 +90,11 @@ void sub_1458f9950(struct s_1458f9950_0 *a1, struct s_1458f9950_1 *a2)
     sub_1416d4220(a1); return;
 }
 
-float sub_1458f9ac0(struct s_1458f9ac0_0 *a1, void *a2, uint8_t a3)
+void sub_1458f9ac0(struct s_1458f9ac0_0 *a1, void *a2, uint8_t a3)
 {
-    uint32_t v1, v5;
+    uint32_t v1;
     uint128_t v2, v3, v4, v6, v7, v8, v9;
+    float v5;
 
     v1 = a1->f0x34_32;
     if (a3 == 0) {
@@ -101,17 +102,17 @@ float sub_1458f9ac0(struct s_1458f9ac0_0 *a1, void *a2, uint8_t a3)
         v2 = v_fsub32x4(*(uint128_t *)(a2 + 16), *(uint128_u *)a1);
         v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
         v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
-        v5 = as_u32(a1->f0x58_f32 - as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7))));
+        v5 = a1->f0x58_f32 - as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)));
     } else {
         a1->f0x34_32 = v1 + 1;
         v6 = v_fsub32x4(*(uint128_t *)(a2 + 16), *(uint128_u *)a1);
         v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
         v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
         v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
-        v5 = as_u32(as_f32((uint32_t)v9) + a1->f0x58_f32);
+        v5 = as_f32((uint32_t)v9) + a1->f0x58_f32;
     }
-    a1->f0x58_32 = v5;
-    return as_f32(v5);
+    a1->f0x58_f32 = v5;
+    return;
 }
 
 void sub_1458f9b30(struct s_1458f9b30_0 *a1)
@@ -203,9 +204,9 @@ void sub_1458f9cb0(struct s_1458f9cb0_0 *a1)
 void sub_1458f9ce0(void *a1, struct s_1458f9ce0_1 *a2)
 {
     void *v1;
-    uint64_t v2, v4, v8, v9, v10;
+    uint64_t v2, v4, v8, v9, v11;
     struct s_1458f9ce0_32 *v3;
-    uint32_t v5, v6;
+    uint32_t v5, v6, v10, v12;
     uint8_t v7;
     uint64_t local_30;
 
@@ -229,9 +230,9 @@ void sub_1458f9ce0(void *a1, struct s_1458f9ce0_1 *a2)
         v7 = (uint8_t)v6 & 0x1f;
         v8 = v6 >> 5 << 2;
         v9 = *(uint64_u *)&g_14ab4e8a8 + v8;
-        *(uint32_u *)v9 = *(uint32_u *)v9 & rol32(0xfffffffe, v7);
-        v10 = *(uint64_u *)&g_14ab4e8b0 + v8;
-        *(uint32_u *)v10 = *(uint32_u *)v10 | shl32(1, v7);
+        v10 = atomic_and32(v9, rol32(0xfffffffe, v7));
+        v11 = *(uint64_u *)&g_14ab4e8b0 + v8;
+        v12 = atomic_or32(v11, shl32(1, v7));
         v2 = a2->f0x8_64;
         if (v2 == 0) break;
     }
@@ -406,7 +407,7 @@ struct s_1458fa080_0 *sub_1458fa080(struct s_1458fa080_0 *a1, void *a2)
     a1->f0x160_8 = a1->f0x160_8 & 0xfe;
     v1 = a1->f0xc_32;
     if (v1 >= 0) {
-        sub_141c397e0((uint32_t)v1);
+        sub_141c397e0((uint32_t)v1, 255);
     }
     v2 = *(uint64_u *)&g_14ab4e7c0;
     v3 = *(uint32_u *)&g_14abb32a8 + 1;
@@ -417,7 +418,7 @@ struct s_1458fa080_0 *sub_1458fa080(struct s_1458fa080_0 *a1, void *a2)
     if ((int32_t)v6 != v6) __trap("de");
     a1->f0x3c_32 = (uint32_t)(v5 % v3) + *(uint32_u *)&g_14abbef40;
     a1->f0x10c_32 = 15;
-    sub_1458fa260(a1);
+    sub_1458fa260(a1, __noarg);
     a1->f0x48_32 = *(uint32_u *)&g_1499a3bfc;
     return a1;
 }

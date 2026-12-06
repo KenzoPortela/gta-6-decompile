@@ -12,7 +12,7 @@
 void sub_14513f360(struct class_1461d96f0 *a1)
 {
     uint32_t v1, v2, v4, v5, v8, v10, v12, v14, v15, v16, v18;
-    void *v3, *v6, *v9, *v13;
+    void *v3, *v6, *v9, *v13, *v19;
     struct s_14513f360_33 *v7;
     struct s_14513f360_34 *v11;
     struct s_14513f360_32 *v17;
@@ -100,8 +100,9 @@ L_b6:
         *(uint32_u *)&local_b8[24] = 0xa6f24c99;
         *(uint32_u *)&local_b8[28] = v18;
     }
+    v19 = (void *)a1 + 8;
     sub_14513f640(local_b8, 0xd792f7e3);
-    if ((uint8_t)a1->vt->vf4(a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf4)(a1)   != 0) {
         sub_14513f640(local_b8, 0xd7aa50b9);
     }
     sub_14513f640(local_b8, 0xa7e15b4e);
@@ -110,7 +111,7 @@ L_b6:
     sub_14513f640(local_b8, 0x3c544ee1);
     sub_14513f640(local_b8, 0x6d438f02);
     sub_14513f640(local_b8, 0x839c296b);
-    sub_1450e5ab0((void *)a1 + 8, local_b8);
+    sub_1450e5ab0(v19, local_b8);
     sub_1450e5ab0((void *)a1 + 224, local_b8);
     return;
 }

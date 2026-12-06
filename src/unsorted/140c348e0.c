@@ -16,7 +16,7 @@ void sub_140c348e0(struct s_140c348e0_0 *a1, void *a2)
 
     a1->f0x137_8 = 1;
     a1->f0x804_8 = a1->f0x804_8 | 0x20;
-    a1->f0x7c8_32 = (uint32_t)VCALL(a2, 2)(a2);
+    a1->f0x7c8_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 2))(a2);
     sub_140c34a20(a1);
     v1 = a1->f0x18_32;
     v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));

@@ -1,12 +1,13 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1401ea720.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
+#include "unsorted/14001cc30.h"
 
 void sub_1401ea720(struct s_1401ea720_0 *a1, struct s_1401ea720_1 *a2, uint8_t a3)
 {
     struct s_1401ea720_1 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     if (a1 == NULL) {
         return;
@@ -26,16 +27,15 @@ void sub_1401ea720(struct s_1401ea720_0 *a1, struct s_1401ea720_1 *a2, uint8_t a
             return;
         }
     }
-    a2->f0x10_32 = a2->f0x10_32 + 1;
+    v2 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
     v1 = (struct s_1401ea720_1 *)a1->f0x200_64;
     if (v1 == NULL) {
         a1->f0x200_64 = (uint64_t)a2;
         return;
     }
 L_b9:
-    v2 = v1->f0x10_32;
-    v1->f0x10_32 = v2 - 1;
-    if (v2 == 1) {
+    v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+    if (v3 == 1) {
         VCALL(v1, 0)(v1, 1);
     }
     a1->f0x200_64 = (uint64_t)a2;

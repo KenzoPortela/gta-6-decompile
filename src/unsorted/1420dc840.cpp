@@ -140,8 +140,9 @@ L_b18:
             }
             v28 = v24 & v26;
         }
+        v15 = (v15 & 0xffffffffffffff00) | 1;
         if (((v25 & v27) | v28) != 0) {
-            return (v15 & 0xffffffffffffff00) | 1;
+            return v15;
         }
     }
     return 0;

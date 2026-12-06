@@ -8,7 +8,7 @@
 
 int32_t sub_14253c2d0(uint32_t a1, uint32_t a2, uint32_t a3, uint8_t a4, uint8_t a5)
 {
-    uint8_t v1;
+    uint8_t v1, v3;
     uint32_t v2;
 
     v1 = a5;
@@ -19,7 +19,8 @@ int32_t sub_14253c2d0(uint32_t a1, uint32_t a2, uint32_t a3, uint8_t a4, uint8_t
         sub_145ebc4d0(sub_140353470(), 8);
         v2 = ((uint64_t)a3 & 0xffffffffffffff00) | 1;
         if (a4 != 0 || v1 != 0) {
-            sub_145ebc4d0(sub_140353470(), (uint8_t)((a4 << 1) + 2));
+            v3 = (a4 << 1) + 2;
+            sub_145ebc4d0(sub_140353470(), v3);
         }
         return v2;
     }

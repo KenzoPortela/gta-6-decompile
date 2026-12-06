@@ -17,9 +17,8 @@ void *sub_144d9dab0(struct s_144d9dab0_0 *a1)
         return (void *)v1;
     }
     for (;;) {
-        v3 = a1->f0x0_64;
+        v3 = atomic_cas64((uint64_t)a1, v1, (uint64_t)(uint32_t)(v1 - 1) | 0xffffffff00000000);
         v4 = v1 == v3;
-        a1->f0x0_64 = v4 ? (uint64_t)(uint32_t)(v1 - 1) | 0xffffffff00000000 : v3;
         v5 = v4 ? v1 : v3;
         if (v1 != v5) {
             v1 = v5;

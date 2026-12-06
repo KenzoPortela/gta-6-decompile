@@ -22,7 +22,7 @@ int32_t sub_140b7e170(struct s_140b7e170_0 *a1, uint64_t a2)
     v1 = a1->f0x30_8;
     if (v1 == 4 || v1 == 1) {
         v2 = (void *)a1->f0x20_64;
-        if ((uint8_t)VCALL(v2, 16)(v2, &g_148fe3020)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 16))(v2, &g_148fe3020)   != 0) {
             return 0;
         }
         v3 = *(ptr_u *)&g_14a9b33c0;

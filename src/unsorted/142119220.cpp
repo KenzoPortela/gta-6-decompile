@@ -77,8 +77,8 @@ void sub_142119220(struct s_142119220_0 *a1, struct s_142119220_1 *a2, void *a3,
     v2 = (struct s_142119220_32 *)sub_140db71e0(a1, a4);
     v3 = v2->f0xa0_32;
     v4 = a2->f0x0_32;
-    v5 = *(uint128_t *)(((char *)((void *)v2)) + 128);
-    v6 = *(uint128_t *)(((char *)((void *)v2)) + 144);
+    v5 = *(uint128_t *)((void *)v2 + 128);
+    v6 = *(uint128_t *)((void *)v2 + 144);
     v7 = v2->f0xa4_32;
     v8 = v2->f0xa8_32;
     v9 = *(uint32_u *)(v1 + 288);
@@ -89,10 +89,10 @@ void sub_142119220(struct s_142119220_0 *a1, struct s_142119220_1 *a2, void *a3,
     v14 = *(uint128_t *)a3;
     v15 = (void *)(v1 + 12);
     v16 = *(uint32_u *)v15;
-    *(uint128_t *)&local_130[72] = *(uint128_t *)(((char *)((void *)v2)) + 112);
+    *(uint128_t *)&local_130[72] = *(uint128_t *)((void *)v2 + 112);
     *(uint128_t *)&local_130[56] = v_shuffle32x4(v3, v3, 0, 0, 0, 0);
     *(uint128_t *)&local_130[40] = v_shuffle32x4(v4, v4, 0, 0, 0, 0);
-    ((struct class_1465a1bc0 *)((struct class_1465a1bc0 *)local_130))->ctor_8(((struct s_1400ebd90_0 *)(v2)), v16, 0x7fffffff);
+    ((struct class_1465a1bc0 *)((struct class_1465a1bc0 *)local_130))->ctor_8(v2, v16, 0x7fffffff);
     v17 = *(uint16_u *)(v1 + 8);
     if (v17 == 0) {
         v18 = 0;
@@ -113,12 +113,12 @@ void sub_142119220(struct s_142119220_0 *a1, struct s_142119220_1 *a2, void *a3,
         v30 = *(ptr_u *)&local_130[16];
         v31 = 0;
         do {
-            v32 = v_fsub32x4(*(uint128_t *)(((char *)(v30)) + v31), v29);
+            v32 = v_fsub32x4(*(uint128_t *)(v30 + v31), v29);
             *(uint128_t *)(v18 + v31) = v_fadd32x4(v27, v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v28, v28, 2, 0, 5, 7)), v_shuffle32x4(v32, v32, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v32, v32, 2, 0, 5, 7), v_shuffle32x4(v28, v28, 1, 2, 4, 7))));
             v31 = v31 + 16;
         } while (v21 != v31);
     }
-    sub_1401cf010(((struct s_1400ebd90_0 *)(v2)), *(uint32_u *)v15, ((void *)(v18)), 0x7fffffff);
+    sub_1401cf010(v2, *(uint32_u *)v15, v18, 0x7fffffff);
     *(uint128_t *)(v1 + 144) = *(uint128_t *)a2;
     *(uint128_t *)(v1 + 160) = *(uint128_t *)a3;
     *(uint128_t *)(v1 + 304) = *(uint128_t *)a2;

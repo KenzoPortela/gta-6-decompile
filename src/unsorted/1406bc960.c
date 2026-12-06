@@ -4,7 +4,7 @@
 #include "unsorted/140063960.h"
 #include "unsorted/144ea72a0.h"
 
-int32_t sub_1406bc960(struct s_1406bc960_0 *a1, uint32_t a2, uint32_t a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7)
+void sub_1406bc960(struct s_1406bc960_0 *a1, uint32_t a2, uint32_t a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7)
 {
     uint32_t v1, v2, v3;
 
@@ -17,7 +17,7 @@ int32_t sub_1406bc960(struct s_1406bc960_0 *a1, uint32_t a2, uint32_t a3, float 
     a1->f0x10_32 = a3;
     a1->f0x14_32 = v1;
     a1->f0x18_32 = v2;
-    return sub_1406bc990(a1);
+    sub_1406bc990(a1); return;
 }
 
 int32_t sub_1406bc990(struct s_1406bc9b0_0 *a1)
@@ -26,13 +26,10 @@ int32_t sub_1406bc990(struct s_1406bc9b0_0 *a1)
     return sub_1406bcb10(a1);
 }
 
-uint128_t sub_1406bc9b0(struct s_1406bc9b0_0 *a1)
+void sub_1406bc9b0(struct s_1406bc9b0_0 *a1)
 {
-    uint128_t v1;
-
-    v1 = v_fdiv32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), (uint128_t)a1->f0x2c_64);
-    a1->f0x34_64 = v1;
-    return v1;
+    a1->f0x34_64 = v_fdiv32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), (uint128_t)a1->f0x2c_64);
+    return;
 }
 
 uint128_t class_146719470__vf12(struct class_146719470 *self, void *a2, void *a3)

@@ -35,7 +35,7 @@ void sub_145daa9c0(struct s_145daa9c0_0 *a1, uint8_t a2)
             sub_14302c290(v3); return;
         }
         v3->f0xec_32 = v4 | 0x10000;
-        sub_14286ea90(v3); return;
+        sub_14286ea90(v3, (uint8_t)v4); return;
     }
     return;
 }

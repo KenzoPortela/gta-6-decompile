@@ -32,7 +32,7 @@ int32_t sub_143e027b0(uint64_t a1, struct s_143e027b0_1 *a2)
     return sub_14143d5c0(v4 != 0 ? (uint64_t)&g_14abc4750 : v3, v5 != 0 ? (uint64_t)&g_14abc4750 : v2);
 }
 
-void sub_143e02820(struct s_143e02820_0 *a1)
+int8_t sub_143e02820(struct s_143e02820_0 *a1)
 {
     struct s_143e02820_32 *v1;
     uint64_t v2, v4, v5, v7, v8, v9;
@@ -67,5 +67,5 @@ void sub_143e02820(struct s_143e02820_0 *a1)
     }
     v9 = sub_143e027b0(v3->f0x10_64, v6);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v9;
-    return;
+    return v9;
 }

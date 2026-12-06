@@ -28,7 +28,7 @@ int8_t class_1465fe460::vf4(struct s_14004dc20_0 *a2)
     if (v2 == 0) {
         return this->f0x24_8 ^ 1;
     }
-    v3 = (struct s_140140130_0 *)sub_144e6e9f0(((void *)(v2)));
+    v3 = (struct s_140140130_0 *)sub_144e6e9f0(v2);
     v4 = this->f0x10_32;
     v5 = this->f0x20_32;
     if (v5 > 918680078) {
@@ -54,7 +54,7 @@ int8_t class_1465fe460::vf4(struct s_14004dc20_0 *a2)
                 v11 = 0x600000000;
                 *(uint32_u *)v10 = 0;
                 v12 = v4 | v11;
-                v13 = sub_140140130(v3, v12, ((void *)(v10)));
+                v13 = sub_140140130(v3, v12, v10);
             L_b27:
                 if ((uint8_t)v13 != 0) {
                     v14 = this->f0x1c_32;
@@ -66,7 +66,7 @@ int8_t class_1465fe460::vf4(struct s_14004dc20_0 *a2)
         }
         local_1c = 0;
         v15 = (uint64_t)&local_1c;
-        v13 = sub_140140130(v3, v6, ((void *)(v15)));
+        v13 = sub_140140130(v3, v6, v15);
         if ((uint8_t)v13 != 0) {
             v14 = this->f0x1c_32;
             return this->f0x24_8 == (uint8_t)(v14 == local_1c);
@@ -145,6 +145,6 @@ int8_t class_1465fe460::vf4(struct s_14004dc20_0 *a2)
     }
     return this->f0x24_8 ^ 1;
 L_b36:
-    v13 = sub_140140130(v3, v9, ((void *)(v7)));
+    v13 = sub_140140130(v3, v9, v7);
     goto L_b27;
 }

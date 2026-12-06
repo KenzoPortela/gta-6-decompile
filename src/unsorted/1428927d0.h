@@ -34,14 +34,16 @@ _Static_assert(sizeof(struct class_1463a7800_vtbl) == 96, "");
     };
 struct class_1463a7800 { union { struct class_1463a7800_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463a7800 
 #ifdef __cplusplus
-struct class_1463a7800 * deleting_dtor(uint32_t a2); void dtor(); void vf9(struct s_1404e3040_0 *a2);
+int16_t vf9(struct s_1404e3040_0 *a2); struct class_1463a7800 * deleting_dtor(uint32_t a2); void dtor();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463a7800) == 24, "");
 
+struct class_1463a7800;
+
 extern const uint8_t g_1463a7800[];
 
-void sub_1428927d0(void);
+struct class_1463a7800 *sub_1428927d0(void);
 
 #ifdef __cplusplus
 }

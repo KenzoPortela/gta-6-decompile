@@ -10,7 +10,7 @@
 #include "unsorted/144f5d9a0.h"
 #include "unsorted/144faf710.h"
 
-uint64_t class_146209118::ctor_6()
+void class_146209118::ctor_6()
 {
     void *v1, *v2, *v6;
     struct s_140865b90_32 *v3;
@@ -89,26 +89,24 @@ uint64_t class_146209118::ctor_6()
         if (v7 != 0) {
             sub_144d9c130(v7);
         }
-        sub_144d9c130(((uint64_t)(v3)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 80);
     }
     v8 = (struct s_140865b90_33 *)this->f0x18_64;
     if (v8 == NULL) {
         this->vt = ((struct class_146209118_vtbl *)((void *)&g_146209118));
-        return sub_144faf870(this);
+        sub_144faf870(this); return;
     }
     v9 = (struct s_140865b90_34 *)v8->f0x18_64;
-    v10 = v8->f0x10_32;
-    v8->f0x10_32 = v10 - 1;
+    v10 = atomic_add32((uint64_t)&v8->f0x10_32, 0xffffffff);
     if (v10 == 1) {
         VCALL(v8, 0)(v8, 1);
     }
     if (v9 != NULL) {
-        v11 = v9->f0x10_32;
-        v9->f0x10_32 = v11 - 1;
+        v11 = atomic_add32((uint64_t)&v9->f0x10_32, 0xffffffff);
         if (v11 == 1) {
             VCALL(v9, 0)(v9, 1);
         }
     }
     this->vt = ((struct class_146209118_vtbl *)((void *)&g_146209118));
-    return sub_144faf870(this);
+    sub_144faf870(this); return;
 }

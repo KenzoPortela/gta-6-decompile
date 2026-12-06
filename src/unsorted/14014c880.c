@@ -8,9 +8,10 @@ int32_t sub_14014c880(uint32_t a1)
     void *v2, *v4, *v6, *v8;
     uint64_t v3, v5, v9;
     int64_t v7;
+    uint32_t v10;
 
     v1 = *(uint16_u *)&g_14aaf4100;
-    if (__builtin_expect(!!(*(uint8_t *)&g_14aaf40f0 == 0), 0)) {
+    if (*(uint8_t *)&g_14aaf40f0 == 0) {
         if (v1 == 0) {
             return 0;
         }
@@ -50,7 +51,7 @@ int32_t sub_14014c880(uint32_t a1)
     }
     v9 = *(uint64_u *)&g_14aaf6b30 + ((uint64_t)(((uint32_t)v3 >> 5) & 0x3ffffff) << 2);
     if (!((*(uint32_u *)v9 >> ((uint32_t)v3 & 0x1f)) & 1)) {
-        *(uint32_u *)v9 = *(uint32_u *)v9 | ((uint32_t)1 << ((uint8_t)v3 & 0x1f));
+        v10 = atomic_or32(v9, (uint32_t)1 << ((uint8_t)v3 & 0x1f));
     }
     return (uint32_t)v3 + 1;
 }

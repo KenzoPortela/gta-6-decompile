@@ -15,9 +15,9 @@ extern uint8_t g_14686a6d0[];
 uint64_t sub_142357410(uint64_t a1, uint32_t a2);
 uint64_t sub_142357430(uint64_t a1, uint32_t a2);
 struct class_14659e650 *sub_142357450(void);
-void sub_142357460(void);
+struct s_141cbfb40_0 *sub_142357460(void);
 void sub_142357490(uint64_t a1, struct s_141cbfb40_0 *a2);
-void sub_1423574a0(uint64_t a1, void *a2);
+uint64_t sub_1423574a0(uint64_t a1, void *a2);
 uint64_t sub_1423574b0(uint64_t a1, uint32_t a2);
 
 #ifdef __cplusplus

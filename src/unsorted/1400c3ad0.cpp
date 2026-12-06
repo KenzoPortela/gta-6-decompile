@@ -12,11 +12,10 @@
 struct class_14668c040 *sub_1400c3ad0(uint32_t a1, void *a2, struct s_144ea31c0_0 *a3)
 {
     void *v1;
-    uint32_t v2;
+    uint32_t v2, v6;
     struct s_1400c3ad0_32 *v3;
     struct class_14668c040 *v4;
     uint64_t v5;
-    uint8_t v6;
 
     v1 = ((char *)(a2)) + ((uint64_t)(a1 - 1) << 4);
     v2 = *(uint32_u *)(((char *)(v1)) + 8);
@@ -27,9 +26,9 @@ struct class_14668c040 *sub_1400c3ad0(uint32_t a1, void *a2, struct s_144ea31c0_
     v5 = ((uint64_t)(sub_144f5cca0(v3->f0x34_32, ((void *)(v3->f0x38_64)), v2)));
     v6 = *(uint32_u *)(((char *)(v1)) + 12);
     if (v5 != 0) {
-        sub_1400c4090(v3, ((struct class_146675d60 *)(v4)), v2, v6);
+        sub_1400c4090(v3, ((struct class_146675d60 *)(v4)), v2, (uint8_t)v6);
     } else {
-        sub_1400c3f20(v3, ((struct class_146675d60 *)(v4)), v6);
+        sub_1400c3f20(v3, ((struct class_146675d60 *)(v4)), (uint8_t)v6);
     }
     return v4;
 }

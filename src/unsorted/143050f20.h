@@ -9,10 +9,8 @@ extern "C" {
 #define s_1430519b0_32 s_1400016d0_33
 #define s_143051ad0_0 s_1400016d0_33
 #define s_143051fd0_32 s_1400016d0_33
-#define s_143051730_0 s_1401774e0_36
-#define s_143051800_0 s_1401774e0_36
 #define s_143051fd0_43 s_1401eb240_34
-#define s_143051cf0_33 s_1404d8000_33
+#define s_143051cf0_33 s_1404d8000_16
 #define s_143051fd0_44 s_140545e30_1
 #define s_143051fd0_45 s_1407bf0a0_35
 #define s_143051080_32 s_140001440_34
@@ -99,6 +97,8 @@ _Static_assert(sizeof(struct s_143051fd0_39) == 24, "");
 #define s_143051c20_0 class_1463bf160
 #define s_143051cf0_0 class_1463bf160
 #define s_143051fd0_0 class_1463bf160
+#define s_143051730_0 class_1463ca1c0
+#define s_143051800_0 class_1463ca1c0
 #define s_1430515d0_32 class_146628a10
 #define s_143051730_32 class_146628a10
 
@@ -108,6 +108,8 @@ struct s_1400016d0_33;
 
 extern const uint8_t g_1463bf130[];
 extern const uint8_t g_1463bf590[];
+extern const uint8_t g_146754d0c[];
+extern const uint8_t g_146754d2c[];
 extern uint32_t g_147f04428;
 extern uint32_t g_147f0442c;
 extern uint32_t g_147f04430;

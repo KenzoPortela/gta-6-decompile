@@ -57,9 +57,9 @@ int32_t sub_143735b00(struct s_143735b00_0 *a1, struct s_143735b00_1 *a2)
     }
     v6 = (struct s_143735b00_35 *)VCALL(a1, 13)(a1, a2);
     v7 = a1->f0x2d_8;
+    v8 = v7;
     if (v7 != 1) {
         local_468 = 0;
-        v8 = v7;
     } else {
         VCALL(a1, 14)(a1, &local_468, a2);
         v8 = a1->f0x2d_8;

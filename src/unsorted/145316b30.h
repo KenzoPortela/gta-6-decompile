@@ -66,7 +66,7 @@ struct s_145316b30_1;
 struct s_145316c30_0;
 struct s_145316c30_2;
 
-int8_t sub_145316b30(struct s_145316b30_0 *a1, struct s_145316b30_1 *a2);
+void sub_145316b30(struct s_145316b30_0 *a1, struct s_145316b30_1 *a2);
 void sub_145316c30(struct s_145316c30_0 *a1, uint8_t a2, struct s_145316c30_2 *a3);
 
 #ifdef __cplusplus

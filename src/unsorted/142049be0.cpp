@@ -23,12 +23,12 @@ int32_t class_1464ece10::vf1(struct s_14004dc20_0 *a2, void *a3)
         if (this->f0x10_8 != 1) {
             return 0;
         }
-        v2 = ((uint64_t)(sub_1403d56d0(v1, 0, (__clobbered_r8 & 0xffffffffffffff00) | 1)));
+        v2 = sub_1403d56d0(v1, 0, (__clobbered_r8 & 0xffffffffffffff00) | 1);
         if (v2 == 0) {
             return 0;
         }
         rbx = 0;
     }
-    sub_144ed0120(a3, this->f0xc_32, ((void *)(v2)));
+    sub_144ed0120(a3, this->f0xc_32, v2);
     return (rbx & 0xffffffffffffff00) | 1;
 }

@@ -17,9 +17,10 @@ struct s_142ba9350_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_142ba9350_0) == 856, "");
 
+struct class_14633b870;
 struct s_142ba9350_0;
 
-void sub_142ba9350(struct s_142ba9350_0 *a1);
+struct class_14633b870 *sub_142ba9350(struct s_142ba9350_0 *a1);
 
 #ifdef __cplusplus
 }

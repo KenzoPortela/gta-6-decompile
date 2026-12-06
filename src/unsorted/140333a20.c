@@ -56,8 +56,9 @@ int8_t sub_140333a20(uint64_t a1, struct s_140333a20_1 *a2, uint32_t a3)
     }
 L_b15:
     if (*(uint8_t *)(v6 + 1136) == 1) {
+        v7 = (v7 & 0xffffffffffffff00) | 1;
         if ((int32_t)a2->f0x1c8_32 <= (int32_t)v2->f0x1c8_32) {
-            return (v7 & 0xffffffffffffff00) | 1;
+            return v7;
         }
     }
     return 0;

@@ -26,8 +26,8 @@ void sub_140176410(struct s_140176410_0 *a1, uint32_t a2)
     uint8_t v3, v7, v9;
     bool v4, v5;
     struct s_140176410_33 *v6;
-    uint32_t v10, v12, v13, v14, v15;
-    uint64_t v11;
+    uint64_t v10, v12;
+    uint32_t v11, v13, v14, v15, v16;
 
     a1->f0x250_8 = a1->f0x250_8 & 0xdf;
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
@@ -52,8 +52,9 @@ void sub_140176410(struct s_140176410_0 *a1, uint32_t a2)
     }
     v8 = v1 + 250;
     v9 = *(uint8_t *)v8;
+    v10 = ((uint64_t)v6 & 0xffffffffffffff00) | v9;
     if (v9 != 1) {
-        if (v4 || (uint8_t)((((uint64_t)v6 & 0xffffffffffffff00) | v9) - 7) < 254) {
+        if (v4 || (uint8_t)(v10 - 7) < 254) {
             if (((v7 ^ 1) | ((uint8_t)(v9 - 12) > 2)) == 0) {
                 sub_1412467f0(v1, v2->f0x38_32);
             }
@@ -64,18 +65,18 @@ void sub_140176410(struct s_140176410_0 *a1, uint32_t a2)
         sub_143d69780(v1, v2);
     }
     if ((uint8_t)(*(uint8_t *)v8 - 9) > 2) {
-        v10 = v2->f0x2c_32;
-        v11 = sub_14526f730(v10);
-        if (!v5 && v11 != 0) {
-            v12 = v10;
-            sub_140d50010(a1, v1, v12);
+        v11 = v2->f0x2c_32;
+        v12 = sub_14526f730(v11);
+        if (!v5 && v12 != 0) {
+            v13 = v11;
+            sub_140d50010(a1, v1, v13);
         }
     } else if (!v5) {
-        v13 = v2->f0x2c_32;
-        sub_140d50010(a1, v1, v13);
+        v14 = v2->f0x2c_32;
+        sub_140d50010(a1, v1, v14);
     }
     if (v7 == 0) {
-        v14 = (uint32_t)(uint16_t)a2 & 4;
+        v15 = (uint32_t)(uint16_t)a2 & 4;
     } else {
         if (((uint8_t)a2 & 1) != 0) {
             sub_1452307c0(a1, v1, v2->f0x0_32);
@@ -83,8 +84,8 @@ void sub_140176410(struct s_140176410_0 *a1, uint32_t a2)
         if (!v4) {
             sub_14525a2b0(a1, v1, v2->f0x4_32);
         }
-        v15 = (uint32_t)(uint16_t)a2 & 4;
-        if (v15 != 0) {
+        v16 = (uint32_t)(uint16_t)a2 & 4;
+        if (v16 != 0) {
             sub_1452acb30(v1, v2);
         }
         if (((uint8_t)a2 & 0x10) != 0) {
@@ -96,9 +97,9 @@ void sub_140176410(struct s_140176410_0 *a1, uint32_t a2)
             sub_144f84b90(a1, v1);
             goto L_b35;
         }
-        v14 = v15;
+        v15 = v16;
     }
-    if (v14 != 0) {
+    if (v15 != 0) {
         sub_144f84b90(a1, v1);
     }
 L_b35:

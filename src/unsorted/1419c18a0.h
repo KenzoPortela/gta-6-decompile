@@ -4,13 +4,12 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/14015c7e0.h"
-#define s_1419c18b0_33 s_1400199d0_0
 #define s_1419c18b0_34 s_1400525e0_35
 #define s_1419c1f10_0 s_1419c18b0_0
 #define s_1419c1f70_0 s_1419c18b0_0
 #define s_1419c1f70_1 s_1419c18b0_32
 #define s_1419c18b0_36 s_140003a10_33
-#define s_1419c18b0_37 s_1400044d0_32
+#define s_1419c18b0_37 s_1400044d0_16
 #define s_144d9e2f0_0 s_1400525e0_35
 
 #define FD_SLOTS_class_1463b6730 FD_SLOTS_class_146187b70
@@ -86,6 +85,7 @@ struct s_1419c18b0_35 {
     uint64_t f0x28_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1419c18b0_35) == 48, "");
+#define s_1419c18b0_33 class_14633aab0
 
 struct class_1463b6730;
 struct s_1419c18b0_0;
@@ -95,7 +95,7 @@ struct s_1419c18b0_32;
 struct s_1400525e0_35;
 
 void sub_1419c18b0(struct s_1419c18b0_0 *a1);
-uint64_t sub_1419c1ef0(uint8_t a1, void *a2);
+void sub_1419c1ef0(uint8_t a1, void *a2);
 int32_t sub_1419c1f10(struct s_1419c1f10_0 *a1);
 int32_t sub_1419c1f40(struct s_144d9e2f0_0 *a1);
 void sub_1419c1f70(struct s_1419c1f70_0 *a1, struct s_1419c1f70_1 *a2, uint128_t a3);

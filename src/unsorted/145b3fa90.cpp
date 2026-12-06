@@ -8,56 +8,58 @@
 
 struct class_146538610 *class_146538610::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_146538610_vtbl *)((void *)&g_146538610));
-    sub_145b3faf0(((void *)(this->f0x120_64)), this->f0x12a_16);
-    sub_145b3fb50(((void *)(this->f0x100_64)), this->f0x10a_16);
+    this->vt = (void *)&g_146538610;
+    sub_145b3faf0(this->f0x120_64, this->f0x12a_16);
+    sub_145b3fb50(this->f0x100_64, this->f0x10a_16);
     ((struct class_146727710 *)((struct class_146727710 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 48);
     }
     return this;
 }
 
 void sub_145b3faf0(void *a1, uint16_t a2)
 {
-    uint64_t v1;
-    void *v2;
+    uint64_t v1, v2;
+    void *v3;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)((uint32_t)a2 << 3) * 3;
+    v2 = 0;
     do {
-        v2 = *(ptr_u *)(((char *)(a1)) + v1);
-        if (v2 != NULL) {
-            VCALL(v2, 0)(v2, 1);
+        v3 = *(ptr_u *)(a1 + v2);
+        if (v3 != NULL) {
+            VCALL(v3, 0)(v3, 1);
         }
-        v1 = v1 + 24;
-    } while ((uint64_t)((uint32_t)a2 << 3) * 3 != v1);
+        v2 = v2 + 24;
+    } while (v1 != v2);
     if (a1 != NULL) {
-        sub_144d9c130(((uint64_t)(a1))); return;
+        sub_144d9c130(a1); return;
     }
     return;
 }
 
 void sub_145b3fb50(void *a1, uint16_t a2)
 {
-    uint64_t v1;
-    void *v2;
+    uint64_t v1, v2;
+    void *v3;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)((uint32_t)a2 << 3) * 3;
+    v2 = 0;
     do {
-        v2 = *(ptr_u *)(((char *)(a1)) + v1);
-        if (v2 != NULL) {
-            VCALL(v2, 0)(v2, 1);
+        v3 = *(ptr_u *)(a1 + v2);
+        if (v3 != NULL) {
+            VCALL(v3, 0)(v3, 1);
         }
-        v1 = v1 + 24;
-    } while ((uint64_t)((uint32_t)a2 << 3) * 3 != v1);
+        v2 = v2 + 24;
+    } while (v1 != v2);
     if (a1 != NULL) {
-        sub_144d9c130(((uint64_t)(a1))); return;
+        sub_144d9c130(a1); return;
     }
     return;
 }

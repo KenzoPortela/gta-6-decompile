@@ -4,7 +4,7 @@
 #include "unsorted/14221b0f0.h"
 #include "unsorted/144dd5cf0.h"
 
-void sub_144bac5a0(struct s_144bac5a0_0 *a1, uint64_t a2)
+void *sub_144bac5a0(struct s_144bac5a0_0 *a1, uint64_t a2)
 {
     int32_t v1, v2;
     uint64_t v3, v5, v6, v7, v8;
@@ -26,5 +26,5 @@ void sub_144bac5a0(struct s_144bac5a0_0 *a1, uint64_t a2)
         v8 = a1->f0x38_64 - (a1->f0x58_64 + a1->f0x30_64);
         a1->f0x70_64 = v7 > v8 ? v7 : v8;
     }
-    return;
+    return v4;
 }

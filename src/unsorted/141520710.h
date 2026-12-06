@@ -108,7 +108,7 @@ struct class_14653e240;
 struct class_14653e240;
 struct s_1400016d0_33;
 
-uint64_t sub_141520990(struct class_1463d64f0 *a1);
+void sub_141520990(struct class_1463d64f0 *a1);
 int8_t sub_141520ea0(struct s_140066b50_0 *a1);
 int32_t sub_141520f60(struct s_141520f60_0 *a1);
 int32_t sub_141521190(struct s_141521190_0 *a1, float a2, float a3);

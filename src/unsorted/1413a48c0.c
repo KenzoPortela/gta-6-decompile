@@ -120,7 +120,7 @@ void sub_1413a4980(struct s_1413a4980_0 *a1, void *a2, void *a3)
         }
     }
     sub_144ed0120(local_a18, 2, v16);
-    sub_144ed0150(local_910);
+    sub_144ed0150(local_910, 2);
     *(ptr_u *)&local_a18[120] = local_910;
     if (v6->f0x10_16 == 0) {
         v20 = 0;

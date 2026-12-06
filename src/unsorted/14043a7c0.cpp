@@ -11,11 +11,11 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/145290580.h"
 
-void sub_14043a7c0(uint64_t a1, void *a2, uint64_t a3, uint32_t a4)
+uint64_t sub_14043a7c0(uint64_t a1, void *a2, uint64_t a3, uint32_t a4)
 {
     uint64_t v1, v3;
     uint32_t v2, v4;
-    void *v5, *v6;
+    void *v5;
 
     v1 = VCALL(a2, 1)(a2);
     if (v1 != *(uint64_u *)&g_1468fe3e0) {
@@ -23,13 +23,13 @@ void sub_14043a7c0(uint64_t a1, void *a2, uint64_t a3, uint32_t a4)
         v3 = sub_14043a880(v2);
         v4 = a4 & 0x3fffff;
         v5 = *(ptr_u *)(*(uint64_u *)&g_14999ef40 + ((uint64_t)(uint32_t)v3 << 3));
-        v6 = (void *)VCALL(v5, 1)(v5, v4 != 0x3fffff ? v4 : 0xffffffff);
-        if (v6 != NULL) {
-            sub_145290d80(sub_144e3bfa0(((void *)(a1))), v6);
-            VCALL(v6, 3)(v6, a2, a1); return;
+        v1 = VCALL(v5, 1)(v5, v4 != 0x3fffff ? v4 : 0xffffffff);
+        if (v1 != 0) {
+            sub_145290d80(sub_144e3bfa0(((void *)(a1))), ((void *)(v1)));
+            return VCALL(v1, 3)(v1, a2, a1);
         }
     }
-    return;
+    return v1;
 }
 
 struct class_14659e650 *class_14655c3f0__vf1(void)
@@ -57,10 +57,10 @@ struct class_14659e650 *class_14655c4f0__vf1(void)
     return ((struct class_14659e650 *)(*(ptr_u *)&g_146c61708));
 }
 
-void class_146504b00::vf3(struct s_14003aff0_32 *a2)
+uint64_t class_146504b00::vf3(struct s_14003aff0_32 *a2)
 {
     this->f0x8_32 = a2->f0x20_32;
-    sub_14043ac70(((struct s_14043ac70_0 *)(((char *)((void *)this)) + 16)), ((struct s_14043ac70_1 *)(((char *)((void *)a2)) + 40))); return;
+    return ((uint64_t)(sub_14043ac70(((struct s_14043ac70_0 *)(((char *)((void *)this)) + 16)), ((struct s_14043ac70_1 *)(((char *)((void *)a2)) + 40)))));
 }
 
 void *sub_14043a8d0(void *a1)
@@ -91,7 +91,7 @@ void *sub_14043a8d0(void *a1)
     }
     v8 = *(uint32_u *)&g_1475286e8 + 1;
     *(uint32_u *)&g_1475286e8 = v8;
-    if (__builtin_expect(!!(v8 == (uint32_t)v2), 0)) {
+    if (v8 == (uint32_t)v2) {
         if (*(uint8_t *)&g_1475286ef != 0) {
             v9 = sub_1400f6200(v2);
             sub_14043b290(((struct s_1400f1680_0 *)(&g_1475286d8)), (uint32_t)v9);

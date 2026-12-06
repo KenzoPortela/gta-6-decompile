@@ -39,7 +39,7 @@ uint64_t sub_1416a45b0(struct s_1416a45b0_0 *a1, void *a2)
         if (v2 != NULL) {
             v3 = *(ptr_u *)(v2 + ((uint64_t)*(uint8_t *)&g_1498f78b4 << 3) + 112);
             if (v3 != NULL) {
-                *(uint32_u *)a2 = (uint32_t)VCALL(v2, 1)(v2);
+                *(uint32_u *)a2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2);
                 return sub_1416a4620(v3->f0x8_64, v3->f0x10_16, 0x23c538be);
             }
         }
@@ -49,18 +49,19 @@ uint64_t sub_1416a45b0(struct s_1416a45b0_0 *a1, void *a2)
 
 void *sub_1416a4620(void *a1, uint16_t a2, uint32_t a3)
 {
-    uint64_t v1;
-    struct s_1416a4620_32 *v2;
+    uint64_t v1, v2;
+    struct s_1416a4620_32 *v3;
 
     if (a2 != 0) {
-        v1 = 0;
+        v1 = (uint32_t)a2 << 3;
+        v2 = 0;
         do {
-            v2 = *(ptr_u *)(a1 + v1);
-            if (v2->f0x40_32 == a3) {
-                return (void *)v2;
+            v3 = *(ptr_u *)(a1 + v2);
+            if (v3->f0x40_32 == a3) {
+                return (void *)v3;
             }
-            v1 = v1 + 8;
-        } while ((uint32_t)a2 << 3 != v1);
+            v2 = v2 + 8;
+        } while (v1 != v2);
     }
     return NULL;
 }
@@ -93,9 +94,9 @@ void *sub_1416a46c0(struct s_1416a46c0_0 *a1, void *a2)
     struct s_1416a46c0_33 *v2;
     uint16_t v3;
     void *v4;
-    uint64_t v5;
-    uint32_t v6;
-    struct s_1416a46c0_34 *v7;
+    uint64_t v5, v6;
+    uint32_t v7;
+    struct s_1416a46c0_34 *v8;
     uint8_t local_838[48];
 
     *(uint32_u *)a2 = 0xffffffff;
@@ -115,17 +116,18 @@ void *sub_1416a46c0(struct s_1416a46c0_0 *a1, void *a2)
         return NULL;
     }
     v4 = (void *)v2->f0x8_64;
-    v5 = 0;
+    v5 = (uint32_t)v3 << 3;
     v6 = 0;
+    v7 = 0;
     do {
-        v7 = *(ptr_u *)(v4 + v5);
-        if (v7->f0x40_32 == 0x23c538be) {
-            *(ptr_u *)(local_838 + ((uint64_t)v6 << 3) + 40) = v7;
-            v6 = v6 + 1;
+        v8 = *(ptr_u *)(v4 + v6);
+        if (v8->f0x40_32 == 0x23c538be) {
+            *(ptr_u *)(local_838 + ((uint64_t)v7 << 3) + 40) = v8;
+            v7 = v7 + 1;
         }
-        v5 = v5 + 8;
-    } while ((uint32_t)v3 << 3 != v5);
-    if (v6 != 0) {
+        v6 = v6 + 8;
+    } while (v5 != v6);
+    if (v7 != 0) {
         *(uint32_u *)a2 = v1->f0x1030_32;
         return *(ptr_u *)&local_838[40];
     }

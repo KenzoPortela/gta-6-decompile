@@ -4,8 +4,8 @@
 #include "unsorted/1400586d0.h"
 #include "unsorted/1400715d0.h"
 
-void class_1466d14c0::vf1()
+uint64_t class_1466d14c0::vf1()
 {
     this->sub_1400715e0();
-    this->vt->vf2_deleting_dtor(this, 1); return;
+    return this->vt->vf2_deleting_dtor(this, 1);
 }

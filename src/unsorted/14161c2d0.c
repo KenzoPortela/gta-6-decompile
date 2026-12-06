@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/14161c2d0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140004380.h"
 #include "unsorted/14045ca60.h"
 #include "unsorted/1420aee20.h"
@@ -13,12 +12,14 @@
 
 void sub_14161c2d0(struct s_14161c2d0_0 *a1)
 {
+    void *v1;
     uint128_t local_38;
     uint8_t local_28[24];
 
+    v1 = (void *)a1 + 32;
     local_38 = *(uint128_t *)(a1->f0x8_64 + 112);
     sub_144dc3790(&local_38, local_28);
-    sub_14161c310((void *)a1 + 32, local_28);
+    sub_14161c310(v1, local_28);
     return;
 }
 

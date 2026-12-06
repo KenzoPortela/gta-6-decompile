@@ -34,7 +34,7 @@ void *sub_1455189e0(struct s_1455189e0_0 *a1, struct s_1455189e0_1 *a2, uint32_t
             v7 = v5 & 0x1ffff;
             if (((v6 == NULL) | ((~*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v7 << 2)) & v3->f0x30_32) != 0)) == 0) {
                 v2 = v6 + v7 * v3->f0x8_32;
-                if ((uint8_t)VCALL(v2, 4)(v2, a2, a3)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 4))(v2, a2, a3)   != 0) {
                     return v2;
                 }
             }

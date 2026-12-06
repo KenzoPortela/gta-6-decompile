@@ -292,7 +292,7 @@ uint64_t sub_142babf10(uint32_t a1, uint32_t a2, uint32_t a3, struct s_1450cc2d0
 uint64_t sub_142babf70(uint32_t a1, uint32_t a2, struct s_1450cc2d0_0 *a3);
 uint64_t sub_142babfb0(uint32_t a1, uint32_t a2, uint32_t a3, struct s_1450cc2d0_0 *a4);
 void sub_142bac000(uint64_t a1, void *a2);
-void sub_142bac010(uint64_t a1, uint64_t a2);
+uint64_t sub_142bac010(uint64_t a1, uint64_t a2);
 uint64_t sub_142bac020(uint64_t a1, void *a2, uint32_t a3, uint32_t a4);
 uint64_t sub_142bac170(uint32_t a1, uint32_t a2, uint32_t a3);
 int32_t sub_142bac1f0(struct s_142bac1f0_0 *a1, uint32_t a2);

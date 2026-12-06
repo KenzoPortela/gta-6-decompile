@@ -25,7 +25,7 @@ _Static_assert(sizeof(struct s_14089fe00_34) == 860, "");
 
 extern uint8_t g_1492dcfd8;
 
-void sub_14089fde0(void);
+int32_t sub_14089fde0(void);
 int32_t sub_14089fdf0(void);
 int32_t sub_14089fe00(void);
 

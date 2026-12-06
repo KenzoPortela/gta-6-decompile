@@ -13,7 +13,7 @@ uint64_t sub_143e00260(struct s_143e00260_0 *a1, uint64_t a2)
     return sub_141c85d20(a1->f0x28_64, a2);
 }
 
-void sub_143e00280(struct s_143e00280_0 *a1)
+uint64_t sub_143e00280(struct s_143e00280_0 *a1)
 {
     struct s_143e00280_32 *v1;
     uint64_t v2, v3, v4, v5, v6;
@@ -33,5 +33,5 @@ void sub_143e00280(struct s_143e00280_0 *a1)
     }
     v6 = sub_143e00260(v1->f0x0_64, &local_10);
     *(uint64_u *)a1->f0x8_64 = v6;
-    return;
+    return v6;
 }

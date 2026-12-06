@@ -34,12 +34,12 @@ int32_t sub_141146130(void *a1, uint32_t a2)
     if (v3 == 0) {
         return 0;
     }
-    v4 = (struct s_141146130_33 *)sub_1450e1520(a2);
+    v4 = (struct s_141146130_33 *)sub_1450e1520(a2, 0);
     if (v4 == NULL) {
         return 0;
     }
     v5 = (struct s_141146130_34 *)v4->f0x90_64;
-    v6 = (struct s_141146130_35 *)sub_141146290(v5);
+    v6 = (struct s_141146130_35 *)sub_141146290(v5, 0);
     v7 = 1;
     if (v5 != NULL) {
         v8 = (struct s_141146130_36 *)v5->f0x20_64;

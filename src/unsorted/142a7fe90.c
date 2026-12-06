@@ -37,7 +37,7 @@ int32_t sub_142a7fe90(struct s_142a7fe90_0 *a1)
             *(ptr_u *)&local_60[8] = (void *)sub_140004380;
             *(ptr_u *)&local_60[16] = (void *)sub_140004380;
             *(ptr_u *)&local_60[24] = (void *)sub_140004380;
-            if ((uint8_t)VCALL(v6, 1)(v6, v3, a1->f0x6c8_32, local_60)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 1))(v6, v3, a1->f0x6c8_32, local_60)   != 0) {
                 return v1;
             }
             v3 = a1->f0x6d0_32;

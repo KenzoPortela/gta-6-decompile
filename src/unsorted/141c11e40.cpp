@@ -8,7 +8,7 @@ int32_t class_1463da560::sub_141c11e40()
 {
     uint32_t v1;
 
-    if ((uint8_t)this->vt->vf7(this)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf7)(this)   == 0) {
         v1 = 1;
     } else {
         sub_140813660(this, 3);

@@ -8,10 +8,10 @@
 int32_t sub_14161cef0(struct s_14161cef0_0 *a1, void *a2, uint32_t a3)
 {
     uint32_t v1, v6;
-    uint64_t v2, v3, v5, v7, v9, v10, v11;
+    uint64_t v2, v3, v5, v7, v9, v10, v11, v13;
     struct s_14161d080_0 *v4;
     struct s_14161d080_0 *v8;
-    struct s_14161d080_0 *v12;
+    struct s_14161d080_0 *v12, *v14;
 
     v1 = *(uint32_u *)&g_1475df1c8;
     v2 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 5);
@@ -69,15 +69,17 @@ int32_t sub_14161cef0(struct s_14161cef0_0 *a1, void *a2, uint32_t a3)
     v11 = (uint64_t)(v1 - 1) + 1;
     v12 = (struct s_14161d080_0 *)48;
     for (;;) {
+        v13 = v11 - 1;
         if (v11 == 1) {
             v4 = NULL;
             break;
         }
+        v14 = (void *)v12 + 48;
         if (sub_14161d080(v12, a2, a3) == 0) {
             return 0;
         }
-        v11 = v11 - 1;
-        v12 = (void *)v12 + 48;
+        v11 = v13;
+        v12 = v14;
     }
 L_b22:
     a1->f0x0_64 = (uint64_t)v4;
@@ -98,7 +100,7 @@ uint64_t sub_14161d080(struct s_14161d080_0 *a1, void *a2, uint32_t a3)
     uint64_t v1;
     uint64_t local_18;
 
-    if ((int32_t)VCALL(a2, 9)(a2, a3, &g_1461e0658, &local_18)   < 0) {
+    if (((int32_t (*)(FD_ANYARGS))VCALL(a2, 9))(a2, a3, &g_1461e0658, &local_18)   < 0) {
         v1 = 0;
     } else {
         v1 = local_18;

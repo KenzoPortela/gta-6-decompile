@@ -4,10 +4,10 @@
 #include "unsorted/14026f7a0.h"
 #include "unsorted/1452d7740.h"
 
-float sub_1404e2a60(struct s_1404e2a60_0 *a1, uint32_t a2)
+void sub_1404e2a60(struct s_1404e2a60_0 *a1, uint32_t a2)
 {
     void *v1, *v2;
-    float v3, v4, v5, v6;
+    float v3, v4, v5;
     uint32_t local_14;
 
     v1 = (void *)a1->f0x10_64;
@@ -22,7 +22,6 @@ float sub_1404e2a60(struct s_1404e2a60_0 *a1, uint32_t a2)
     }
     *(float_u *)(v2 + 4232) = v5;
     *(float_u *)(v2 + 4236) = v3;
-    v6 = v5 + v3;
-    *(float_u *)(v2 + 4248) = v6;
-    return v6;
+    *(float_u *)(v2 + 4248) = v5 + v3;
+    return;
 }

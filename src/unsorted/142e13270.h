@@ -28,7 +28,7 @@ struct class_1463860c0 { union { struct class_1463860c0_vtbl *vt; uint64_t f0x0_
 struct class_1463860c0 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1463860c0) == 1040, "");
+_Static_assert(sizeof(struct class_1463860c0) == 1640, "");
 struct s_142e13270_0 {
     union {
         struct __attribute__((packed)) {
@@ -175,10 +175,10 @@ void *sub_142e13720(uint32_t a1, struct s_142e13720_1 *a2, void *a3);
 void *sub_142e137b0(struct s_142e137b0_0 *a1, void *a2);
 void sub_142e13880(struct s_142e13880_0 *a1, struct s_142e13880_1 *a2, uint32_t a3, uint8_t a4);
 void *sub_142e13960(int32_t a1, void *a2, void *a3, void *a4, uint32_t a5, uint32_t a6, uint32_t a7);
-uint64_t sub_142e13c00(struct s_142e13c00_0 *a1, void *a2, uint64_t a3);
-uint128_t sub_142e13d20(void *a1, void *a2, void *a3);
+void sub_142e13c00(struct s_142e13c00_0 *a1, void *a2, uint64_t a3);
+void sub_142e13d20(void *a1, void *a2, void *a3);
 uint128_t sub_142e13d90(void *a1, void *a2);
-uint128_t sub_142e13dd0(void *a1, void *a2, void *a3, float a4);
+void sub_142e13dd0(void *a1, void *a2, void *a3, float a4);
 void sub_142e13df0(struct s_144ef3fe0_0 *a1, uint32_t a2, uint32_t a3);
 uint64_t sub_142e13e80(uint32_t a1, void *a2);
 float sub_142e13ea0(struct s_142e13ea0_0 *a1, int32_t a2, int32_t a3);

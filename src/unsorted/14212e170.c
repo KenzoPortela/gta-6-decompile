@@ -27,7 +27,7 @@ void sub_14212e170(struct s_144f1f360_0 *a1, struct s_14212e170_1 *a2, uint32_t 
     } else {
         v4 = (void *)v1->f0x120_64;
         if (v4 != NULL) {
-            v2 = as_f32((uint32_t)VCALL(v4, 1)(v4));
+            v2 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4));
         }
         v5 = (void *)v1 + 256;
         v6 = *(uint128_t *)v5;

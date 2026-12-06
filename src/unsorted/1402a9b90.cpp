@@ -7,8 +7,9 @@
 #include "unsorted/144da6330.h"
 #include "unsorted/144fda6f0.h"
 
-struct class_14667b090 *class_14667b090__ctor(struct class_14667b090 *self, void *a2)
+struct class_14667b090 *class_14667b090::ctor(void *a2, uint64_t x1)
 {
+    struct class_14667b090 *self = this;
     void *v1;
     uint128_t v2, v3;
 

@@ -32,7 +32,7 @@ struct s_14098c490_0;
 struct s_140014c20_0;
 struct s_140005030_32;
 
-int8_t sub_14118dd90(struct s_14118dd90_0 *a1, struct s_14118dd90_1 *a2, uint8_t a3, uint8_t a4);
+void sub_14118dd90(struct s_14118dd90_0 *a1, struct s_14118dd90_1 *a2, uint8_t a3, uint8_t a4);
 void sub_14118de10(struct s_14118de80_2 *a1);
 int32_t sub_14118de80(struct s_1433ac330_0 *a1, void *a2, struct s_14118de80_2 *a3);
 void sub_14118df40(struct s_14118df40_0 *a1, struct s_140fe8510_1 *a2, struct s_14118df40_2 *a3, uint8_t a4);

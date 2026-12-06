@@ -35,7 +35,7 @@ void sub_1402d9e60(struct s_1402d9e60_0 *a1, struct s_1402d73c0_2 *a2)
     if (v2 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v2, 1)(v2, 0xf04d40d9)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, 0xf04d40d9)   == 0) {
         return;
     }
     if (a1->f0x10_64 == 0) {
@@ -53,7 +53,7 @@ void sub_1402d9e60(struct s_1402d9e60_0 *a1, struct s_1402d73c0_2 *a2)
         v7 = v5 + 16;
         v8 = *(ptr_u *)v7;
         if (v8 == NULL) goto continue_b10;
-        if ((uint8_t)VCALL(v8, 9)(v8, a2)   == 0) goto continue_b10;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 9))(v8, a2)   == 0) goto continue_b10;
         v9 = *(uint64_u *)v7;
         *(uint64_u *)local_40 = v9;
         if (v9 == 0) {

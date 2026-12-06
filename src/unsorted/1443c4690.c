@@ -9,11 +9,11 @@
 
 void sub_1443c4690(struct class_14641ce20 *a1)
 {
-    uint32_t v1, v6;
-    int32_t v2, v7;
+    uint32_t v1, v7;
+    int32_t v2, v8;
     struct s_1443c4690_32 *v3;
-    void *v4;
-    struct s_1443c4690_33 *v5;
+    void *v4, *v5;
+    struct s_1443c4690_33 *v6;
 
     sub_1417bd6e0(a1->f0x4c0_64);
     a1->f0x458_32 = a1->f0x458_32 - 1;
@@ -25,20 +25,21 @@ void sub_1443c4690(struct class_14641ce20 *a1)
         return;
     }
     v4 = (void *)a1 + 1184;
+    v5 = (void *)a1 + 1120;
     do {
-        v5 = (struct s_1443c4690_33 *)v3->f0x28_64;
-        while (v5 != NULL) {
-            ((fn_t)v5->f0x8_64)(((uint64_t)v5 + 31) & 0xfffffffffffffff0);
-            v5 = (struct s_1443c4690_33 *)v5->f0x0_64;
+        v6 = (struct s_1443c4690_33 *)v3->f0x28_64;
+        while (v6 != NULL) {
+            ((fn_t)v6->f0x8_64)(((uint64_t)v6 + 31) & 0xfffffffffffffff0);
+            v6 = (struct s_1443c4690_33 *)v6->f0x0_64;
         }
         sub_140004b40(v4);
-        sub_144ea5b80((void *)a1 + 1120, v3);
+        sub_144ea5b80(v5, v3);
         sub_144d9dab0(v4);
         a1->f0x458_32 = a1->f0x458_32 - 1;
-        v6 = a1->f0x454_32;
-        v7 = v6 == 127 ? 0 : v6 + 1;
-        a1->f0x454_32 = v7;
-        v3 = *(ptr_u *)((void *)a1 + ((int64_t)v7 << 3) + 80);
+        v7 = a1->f0x454_32;
+        v8 = v7 == 127 ? 0 : v7 + 1;
+        a1->f0x454_32 = v8;
+        v3 = *(ptr_u *)((void *)a1 + ((int64_t)v8 << 3) + 80);
     } while (v3 != NULL);
     return;
 }

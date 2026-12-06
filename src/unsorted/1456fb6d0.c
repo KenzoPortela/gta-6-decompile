@@ -23,13 +23,16 @@
 #include "unsorted/144fb0750.h"
 #include "unsorted/145ec0560.h"
 
-void sub_1456fb6d0(struct s_1456fb6d0_0 *a1, uint8_t a2)
+int32_t sub_1456fb6d0(struct s_1456fb6d0_0 *a1, uint8_t a2)
 {
-    if ((uint8_t)sub_1456fb710() != 0) {
+    uint64_t v1;
+
+    v1 = sub_1456fb710();
+    if ((uint8_t)v1 != 0) {
         sub_1456fb8e0(a1->f0x50_64, a2);
         sub_1456fb720(a1);
     }
-    return;
+    return v1;
 }
 
 int8_t sub_1456fb710(void)
@@ -57,7 +60,7 @@ void sub_1456fb780(struct s_1456fb780_0 *a1)
 {
     uint64_t v1;
     uint32_t v2, v4;
-    void *v3;
+    void *v3, *v5;
 
     if (a1->f0x24_8 != 1) {
         return;
@@ -75,10 +78,11 @@ void sub_1456fb780(struct s_1456fb780_0 *a1)
             v1 = v4;
         } while (v2 != v4);
     }
-    if ((uint32_t)VCALL(&a1->f0x38_64, 15)((void *)a1 + 56)   > v2) {
+    v5 = (void *)a1 + 40;
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(&a1->f0x38_64, 15))((void *)a1 + 56)   > v2) {
         VCALL(&a1->f0x38_64, 17)((void *)a1 + 56, v2);
     }
-    sub_1456fb820((void *)a1 + 40, ((uint64_t)v2 << 7) + a1->f0x30_64); return;
+    sub_1456fb820(v5, ((uint64_t)v2 << 7) + a1->f0x30_64); return;
 }
 
 void *sub_1456fb820(struct s_1456fb820_0 *a1, void *a2)

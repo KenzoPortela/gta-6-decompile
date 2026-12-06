@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143eec120.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/141054c00.h"
 #include "unsorted/143eec570.h"
@@ -10,7 +10,7 @@
 int32_t sub_143eec120(struct s_143eec120_0 *a1, struct s_143eec120_1 *a2, struct s_143eec120_2 *a3)
 {
     uint64_t v1;
-    void *v2, *v3, *v4, *v5;
+    void *v2, *v3, *v4, *v5, *v6;
 
     v1 = sub_143eec570(a1);
     if ((uint8_t)v1 == 0) {
@@ -18,19 +18,20 @@ int32_t sub_143eec120(struct s_143eec120_0 *a1, struct s_143eec120_1 *a2, struct
     }
     v2 = (void *)a2->f0x8_64;
     v3 = (void *)a3->f0x8_64;
+    v4 = (void *)a1 + 40;
     if (a1->f0x68_16 == 7) {
-        v4 = v2 + 40;
-        sub_145384fe0(v4, a1->f0x58_32 >> 1, v4);
+        v5 = v2 + 40;
+        sub_145384fe0(v5, a1->f0x58_32 >> 1, v5);
     }
-    v5 = v3 + 40;
-    sub_141055530((void *)a1 + 40, v2 + 40, v5);
+    v6 = v3 + 40;
+    sub_141055530(v4, v2 + 40, v6);
     if (a1->f0x6a_16 == 7) {
-        sub_141054fe0(v5, a1->f0x60_32 >> 1, v5);
+        sub_141054fe0(v6, a1->f0x60_32 >> 1, v6);
     }
     return v1;
 }
 
-void sub_143eec1a0(struct s_143eec1a0_0 *a1)
+int8_t sub_143eec1a0(struct s_143eec1a0_0 *a1)
 {
     struct s_143eec1a0_32 *v1;
     uint64_t v2, v3, v4, v5, v6, v7, v8, v10, v11, v12;
@@ -76,5 +77,5 @@ void sub_143eec1a0(struct s_143eec1a0_0 *a1)
     }
     v12 = sub_143eec120(v3 + 8, v9, local_18);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v12;
-    return;
+    return v12;
 }

@@ -29,7 +29,7 @@ void *sub_145928500(struct s_145928500_0 *a1)
         if (v4 == NULL) {
             return NULL;
         }
-        if ((uint16_t)VCALL(v4, 1)(v4)   != 5) {
+        if (((uint16_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4)   != 5) {
             return NULL;
         }
         v2 = (struct s_145928500_34 *)v4->f0x60_64;

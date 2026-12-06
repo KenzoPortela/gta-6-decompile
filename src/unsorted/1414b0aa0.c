@@ -54,7 +54,7 @@ void sub_1414b0aa0(uint64_t a1, uint32_t a2)
     } else {
         v13 = v11;
         for (;;) {
-            if ((uint16_t)VCALL(v4, 129)(v4, (uint32_t)v13)   != 0xffff) break;
+            if (((uint16_t (*)(FD_ANYARGS))VCALL(v4, 129))(v4, (uint32_t)v13)   != 0xffff) break;
             v14 = (uint32_t)v13 + 1;
             if (v12 == (uint16_t)v14) {
                 return;

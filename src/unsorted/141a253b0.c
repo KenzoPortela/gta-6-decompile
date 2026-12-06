@@ -3,7 +3,7 @@
 #include "unsorted/141a253b0.h"
 #include "unsorted/14120a590.h"
 
-void sub_141a253b0(struct s_141a253b0_0 *a1)
+int32_t sub_141a253b0(struct s_141a253b0_0 *a1)
 {
     struct s_141a253b0_32 *v1;
     uint32_t v2;
@@ -15,11 +15,11 @@ void sub_141a253b0(struct s_141a253b0_0 *a1)
         if (v2 == 1) {
             v1->f0x20_32 = 2;
             v1->f0x24_32 = v1->f0x24_32 + 1;
-            return;
+            return v2;
         }
         if (v2 != 2) {
             v1->f0x24_32 = v1->f0x24_32 + 1;
-            return;
+            return v2;
         }
         if (a1->f0x102_8 != 0) {
             v1->f0x20_32 = 1;
@@ -28,10 +28,10 @@ void sub_141a253b0(struct s_141a253b0_0 *a1)
         v1->f0x20_32 = 2;
         if (a1->f0x102_8 != 0) {
             v1->f0x24_32 = v1->f0x24_32 + 1;
-            return;
+            return v2;
         }
     }
     v1->f0x2c_32 = v1->f0x2c_32 + 1;
     v1->f0x24_32 = v1->f0x24_32 + 1;
-    return;
+    return v2;
 }

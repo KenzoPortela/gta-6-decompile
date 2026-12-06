@@ -28,10 +28,10 @@ struct s_145a50d10_0 *sub_145a50d10(struct s_145a50d10_0 *a1, struct s_145a50d10
 void sub_145a50d60(struct s_145a50d60_0 *a1, struct s_145a50d60_1 *a2)
 {
     uint16_t v1, v2, v3;
-    uint64_t v4;
+    uint64_t v4, v6;
     void *v5;
-    struct s_14554dbb0_1 *v6;
-    struct s_14554dbb0_0 *v7;
+    struct s_14554dbb0_1 *v7;
+    struct s_14554dbb0_0 *v8;
 
     v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
@@ -53,17 +53,18 @@ void sub_145a50d60(struct s_145a50d60_0 *a1, struct s_145a50d60_1 *a2)
         return;
     }
     v5 = (void *)a2->f0x0_64;
-    v6 = v5 + 16;
-    v7 = (struct s_14554dbb0_0 *)(v4 + 16);
+    v6 = ((uint32_t)v3 << 5) + (uint64_t)v5;
+    v7 = v5 + 16;
+    v8 = (struct s_14554dbb0_0 *)(v4 + 16);
     for (;;) {
-        *(uint64_u *)((void *)v7 - 16) = *(uint64_u *)((void *)v6 - 16);
-        *(uint32_u *)((void *)v7 - 8) = *(uint32_u *)((void *)v6 - 8);
-        sub_14554dbb0(v7, v6);
-        if ((uint64_t)v6 + 16 == ((uint32_t)v3 << 5) + (uint64_t)v5) {
+        *(uint64_u *)((void *)v8 - 16) = *(uint64_u *)((void *)v7 - 16);
+        *(uint32_u *)((void *)v8 - 8) = *(uint32_u *)((void *)v7 - 8);
+        sub_14554dbb0(v8, v7);
+        if ((uint64_t)v7 + 16 == v6) {
             return;
         }
-        v6 = (void *)v6 + 32;
         v7 = (void *)v7 + 32;
+        v8 = (void *)v8 + 32;
     }
 }
 

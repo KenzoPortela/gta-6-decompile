@@ -18,11 +18,11 @@ void sub_145e15400(void)
 
     if ((uint8_t)sub_145171d60(1) != 0) {
         sub_14132ad80(&g_149ce1da8, 0x72584bd1);
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Bink.Quiet",   &v1);
+        sub_144fc2180(0, "Bink.Quiet",   &v1);
         sub_140e12db0(&g_149ce1df0, (uint32_t)v1, -20.0f);
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Bink.Normal",   &v2);
+        sub_144fc2180(0, "Bink.Normal",   &v2);
         sub_140e12db0(&g_149ce1e00, (uint32_t)v2, 0.0);
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Bink.Loud",   &v3);
+        sub_144fc2180(0, "Bink.Loud",   &v3);
         sub_140e12db0(&g_149ce1e10, (uint32_t)v3, 8.0f);
     }
     sub_140004b40(&g_149ce1dd0);

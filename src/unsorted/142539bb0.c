@@ -67,7 +67,9 @@ uint64_t sub_142539bb0(uint32_t a1)
                 v8 = NULL;
             } else {
                 v8 = (struct s_142539bb0_36 *)v7->f0x28_64;
-                if (v8 != NULL && *(int32_u *)(v8->f0x10_64 + 56) <= -1) goto continue_b16;
+                if (v8 != NULL) {
+                    if (*(int32_u *)(v8->f0x10_64 + 56) <= -1) goto continue_b16;
+                }
             }
             if (v8->f0x118_16 == 0) goto continue_b16;
             v9 = *(ptr_u *)v8->f0x110_64;

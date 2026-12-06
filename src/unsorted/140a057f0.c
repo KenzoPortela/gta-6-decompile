@@ -11,7 +11,7 @@ void sub_140a057f0(uint32_t a1, struct s_140a057f0_1 *a2)
 {
     uint64_t v1, v2;
     struct s_140a057f0_35 *v3;
-    uint32_t v4;
+    uint32_t v4, v5;
 
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5208;
     if ((*(uint8_t *)(*(uint64_u *)(g_14abc3c38 + ((int64_t)*(int32_u *)v1 << 3)) + 128) & 1) != 0) {
@@ -23,8 +23,7 @@ void sub_140a057f0(uint32_t a1, struct s_140a057f0_1 *a2)
     }
     v3 = *(ptr_u *)(g_14abc3c38 + ((int64_t)*(int32_u *)v1 << 3));
     if (v3->f0x70_32 != 0) {
-        v4 = v3->f0x70_32;
-        v3->f0x70_32 = v4 + 0x80000000;
+        v4 = atomic_add32((uint64_t)&v3->f0x70_32, 0x80000000);
         if (v4 != 0) {
             sub_1401784d0(v3->f0x78_64);
         }
@@ -37,7 +36,7 @@ void sub_140a057f0(uint32_t a1, struct s_140a057f0_1 *a2)
     v3->f0x28_64 = (uint64_t)v3;
     v3->f0x30_32 = *(uint32_u *)v1;
     v3->f0x38_32 = a1;
-    v3->f0x70_32 = v3->f0x70_32 + 1;
+    v5 = atomic_add32((uint64_t)&v3->f0x70_32, 1);
     v3->f0x80_8 = 1;
     v3->f0x81_8 = 1;
     if (a2 != NULL) {

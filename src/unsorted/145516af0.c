@@ -28,7 +28,7 @@ int32_t sub_145516af0(struct s_145516af0_0 *a1, struct s_145516af0_1 *a2)
         return 1;
     }
     v2 = a2->f0x30_64;
-    v3 = (struct s_145516af0_32 *)sub_14507deb0(v2);
+    v3 = (struct s_145516af0_32 *)sub_14507deb0(v2, 0);
     if (v3 == NULL) {
         return 1;
     }

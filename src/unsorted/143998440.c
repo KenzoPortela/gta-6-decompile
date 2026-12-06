@@ -7,41 +7,42 @@
 
 void sub_143998440(struct s_143998440_0 *a1, struct s_143998440_1 *a2)
 {
-    uint32_t v1, v4, v7, v8;
-    uint64_t v2, v3, v5, v9;
-    void *v6;
+    uint32_t v1, v5, v8, v9;
+    uint64_t v2, v3, v4, v6, v10;
+    void *v7;
 
     v1 = a1->f0x14_32;
     if (v1 == 0) {
         return;
     }
-    v2 = 0;
+    v2 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
+    v3 = 0;
     do {
-        v3 = *(uint64_u *)((void *)a1 + v2 + 40);
-        if (v3 == 0) goto continue_b11;
-        v4 = a2->f0x4_32;
-        if (v4 != a2->f0x0_32) {
-            v5 = v4;
-            v6 = (void *)a2->f0x8_64;
+        v4 = *(uint64_u *)((void *)a1 + v3 + 40);
+        if (v4 == 0) goto continue_b11;
+        v5 = a2->f0x4_32;
+        if (v5 != a2->f0x0_32) {
+            v6 = v5;
+            v7 = (void *)a2->f0x8_64;
         } else {
-            v7 = (v4 < 2 ? 1 : v4 >> 1) + v4;
-            v6 = (void *)sub_144d9c140(8, (uint64_t)v7 << 3);
-            v8 = a2->f0x4_32;
-            if (v8 != 0) {
-                memcpy(v6, a2->f0x8_64, (uint64_t)v8 << 3);
-            }
-            v9 = a2->f0x8_64;
+            v8 = (v5 < 2 ? 1 : v5 >> 1) + v5;
+            v7 = (void *)sub_144d9c140(8, (uint64_t)v8 << 3);
+            v9 = a2->f0x4_32;
             if (v9 != 0) {
-                sub_144d9c130(v9);
+                memcpy(v7, a2->f0x8_64, (uint64_t)v9 << 3);
             }
-            a2->f0x8_64 = (uint64_t)v6;
-            a2->f0x0_32 = v7;
-            v5 = a2->f0x4_32;
+            v10 = a2->f0x8_64;
+            if (v10 != 0) {
+                sub_144d9c130(v10);
+            }
+            a2->f0x8_64 = (uint64_t)v7;
+            a2->f0x0_32 = v8;
+            v6 = a2->f0x4_32;
         }
-        a2->f0x4_32 = v5 + 1;
-        *(uint64_u *)(v6 + ((uint64_t)(uint32_t)v5 << 3)) = v3;
+        a2->f0x4_32 = v6 + 1;
+        *(uint64_u *)(v7 + ((uint64_t)(uint32_t)v6 << 3)) = v4;
     continue_b11:
-        v2 = v2 + 24;
-    } while (((uint64_t)v1 << 3) + ((uint64_t)v1 << 4) != v2);
+        v3 = v3 + 24;
+    } while (v2 != v3);
     return;
 }

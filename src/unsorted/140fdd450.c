@@ -12,7 +12,7 @@
 #include "unsorted/144db7a10.h"
 #include "unsorted/144f97130.h"
 
-void sub_140fdd450(struct s_140fdd450_0 *a1, struct s_140fdd450_1 *a2, struct s_140fdd450_2 *a3, struct s_140fdd450_3 *a4, uint64_t a5)
+uint64_t sub_140fdd450(struct s_140fdd450_0 *a1, struct s_140fdd450_1 *a2, struct s_140fdd450_2 *a3, struct s_140fdd450_3 *a4, uint64_t a5)
 {
     uint32_t v1, v16, v19, v20;
     struct s_140fdd450_32 *v2;
@@ -134,7 +134,7 @@ void sub_140fdd450(struct s_140fdd450_0 *a1, struct s_140fdd450_1 *a2, struct s_
     }
     v24 = v2->f0x60_64;
     if (v24 != 0) {
-        ((fn_t)v24)(((uint64_t)v2 + 15) & 0xfffffffffffffff0);
+        v24 = ((fn_t)v24)(((uint64_t)v2 + 15) & 0xfffffffffffffff0);
     }
-    return;
+    return v24;
 }

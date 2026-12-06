@@ -32,14 +32,14 @@ int32_t class_14619a9f0__vf4(void)
     return *(uint32_u *)&g_1474556e8;
 }
 
-void class_14619a9f0__vf7(uint64_t a1, struct s_1415590e0_0 *a2)
+uint64_t class_14619a9f0__vf7(uint64_t a1, struct s_1415590e0_0 *a2)
 {
-    sub_1415590e0(a2); return;
+    return sub_1415590e0(a2);
 }
 
-void class_14619a9f0__vf8(uint64_t a1, struct s_141831030_0 *a2)
+uint64_t class_14619a9f0__vf8(uint64_t a1, struct s_141831030_0 *a2)
 {
-    sub_141831030(a2); return;
+    return sub_141831030(a2);
 }
 
 int32_t class_14619a9f0__vf12(uint64_t a1, void *a2)

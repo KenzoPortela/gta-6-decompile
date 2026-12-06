@@ -5,7 +5,7 @@
 #include "unsorted/141962470.h"
 #include "unsorted/143d0d0b0.h"
 
-void sub_14497d2b0(struct s_14497d2b0_0 *a1, uint64_t a2, void *a3, uint32_t a4, uint64_t a5, uint64_t a6, uint32_t a7)
+int32_t sub_14497d2b0(struct s_14497d2b0_0 *a1, uint64_t a2, void *a3, uint32_t a4, uint64_t a5, uint64_t a6, uint32_t a7)
 {
     uint64_t v1;
     uint32_t v2, v4, v8, v9, v12, v14, v15, v16, v17, v18, v19, v25, v30, v31, v34;
@@ -19,7 +19,7 @@ void sub_14497d2b0(struct s_14497d2b0_0 *a1, uint64_t a2, void *a3, uint32_t a4,
     v3 = (void *)a6;
     v4 = *(uint32_u *)v3;
     if (v4 >= v2) {
-        return;
+        return v4;
     }
     v5 = (struct s_14497d2b0_32 *)a1->f0x1b0_64;
     v6 = a1->f0x12c_32 * 3;
@@ -107,15 +107,15 @@ void sub_14497d2b0(struct s_14497d2b0_0 *a1, uint64_t a2, void *a3, uint32_t a4,
         v5->f0x6c_32 = v34 + v31;
         v8 = *(uint32_u *)v3;
     } while (v8 < v2);
-    return;
+    return v8;
 }
 
 void sub_14497d4b0(struct s_14497d4b0_0 *a1)
 {
     int32_t v1, v3, v6;
-    void *v2, *v4, *v5, *v8, *v9, *v12, *v14, *v15;
-    uint64_t v7, v11, v16, v17;
-    int64_t v10, v13;
+    void *v2, *v4, *v5, *v9, *v10, *v14, *v16, *v17, *v18;
+    uint64_t v7, v8, v12, v13, v19, v20;
+    int64_t v11, v15;
     uint64_t local_78;
 
     v1 = a1->f0x12c_32;
@@ -130,54 +130,58 @@ void sub_14497d4b0(struct s_14497d4b0_0 *a1)
     v7 = (int64_t)v6 << 3;
     local_78 = v7;
     if (v1 < 1) {
-        v8 = v5 + 28;
-        v9 = v4 + ((int64_t)v1 << 3);
-        v10 = 0;
+        v8 = (int64_t)v3 << 3;
+        v9 = v5 + 28;
+        v10 = v4 + ((int64_t)v1 << 3);
+        v11 = 0;
         for (;;) {
-            memcpy(v9, VCALL(&a1->f0x8_64, 2)(a1, 1, (uint32_t)((int32_t)((*(uint32_u *)v8 * a1->f0x128_32) << 3) / *(int32_u *)(v8 - 20)), (uint32_t)v6), v7);
-            *(ptr_u *)(v2 + (v10 << 3) + 16) = v9;
-            v10 = v10 + 1;
-            if (v10 >= (int32_t)a1->f0x4c_32) {
+            memcpy(v10, VCALL(&a1->f0x8_64, 2)(a1, 1, (uint32_t)((int32_t)((*(uint32_u *)v9 * a1->f0x128_32) << 3) / *(int32_u *)(v9 - 20)), (uint32_t)v6), v7);
+            *(ptr_u *)(v2 + (v11 << 3) + 16) = v10;
+            v11 = v11 + 1;
+            if (v11 >= (int32_t)a1->f0x4c_32) {
                 return;
             }
-            v8 = v8 + 96;
-            v9 = v9 + ((int64_t)v3 << 3);
+            v9 = v9 + 96;
+            v10 = v10 + v8;
         }
     }
-    v11 = (int64_t)v3 << 3;
-    v12 = v4 + ((uint64_t)(uint32_t)(v1 << 2) << 3);
-    v13 = 0;
+    v12 = (int64_t)v3 << 3;
+    v13 = (uint64_t)(uint32_t)(v1 << 1) << 3;
+    v14 = v4 + ((uint64_t)(uint32_t)(v1 << 2) << 3);
+    v15 = 0;
     do {
-        v14 = (void *)VCALL(&a1->f0x8_64, 2)(a1, 1, (uint32_t)((int32_t)((*(uint32_u *)(v5 + 28) * a1->f0x128_32) << 3) / *(int32_u *)(v5 + 8)), (uint32_t)v6);
-        v15 = v4 + ((int64_t)v1 << 3);
-        memcpy(v15, v14, v7);
-        v16 = 0;
+        v16 = (void *)VCALL(&a1->f0x8_64, 2)(a1, 1, (uint32_t)((int32_t)((*(uint32_u *)(v5 + 28) * a1->f0x128_32) << 3) / *(int32_u *)(v5 + 8)), (uint32_t)v6);
+        v17 = v4 + ((int64_t)v1 << 3);
+        memcpy(v17, v16, v7);
+        v18 = v16 + v13;
+        v19 = 0;
         do {
-            v17 = v16 << 3;
-            *(uint64_u *)(v4 + v17) = *(uint64_u *)(v14 + ((uint64_t)(uint32_t)(v1 << 1) << 3) + v17);
-            *(uint64_u *)(v12 + v17) = *(uint64_u *)(v14 + v17);
-            v16 = v16 + 1;
-        } while ((uint32_t)v1 != v16);
-        *(ptr_u *)(v2 + (v13 << 3) + 16) = v15;
-        v13 = v13 + 1;
+            v20 = v19 << 3;
+            *(uint64_u *)(v4 + v20) = *(uint64_u *)(v18 + v20);
+            *(uint64_u *)(v14 + v20) = *(uint64_u *)(v16 + v20);
+            v19 = v19 + 1;
+        } while ((uint32_t)v1 != v19);
+        *(ptr_u *)(v2 + (v15 << 3) + 16) = v17;
+        v15 = v15 + 1;
         v5 = v5 + 96;
-        v4 = v4 + v11;
-        v12 = v12 + v11;
-    } while (v13 < (int32_t)a1->f0x4c_32);
+        v4 = v4 + v12;
+        v14 = v14 + v12;
+    } while (v15 < (int32_t)a1->f0x4c_32);
     return;
 }
 
 void sub_14497d680(void *a1, uint32_t a2, int32_t a3, int32_t a4)
 {
-    uint32_t v1, v2;
+    uint32_t v1, v2, v3;
 
     if (a3 < a4) {
-        v1 = a3;
+        v1 = a3 - 1;
+        v2 = a3;
         do {
-            sub_1400fdd00(a1, (uint32_t)(a3 - 1), a1, v1, 1, a2);
-            v2 = v1 + 1;
-            v1 = v2;
-        } while ((uint32_t)a4 != v1);
+            sub_1400fdd00(a1, v1, a1, v2, 1, a2);
+            v3 = v2 + 1;
+            v2 = v3;
+        } while ((uint32_t)a4 != v2);
     }
     return;
 }

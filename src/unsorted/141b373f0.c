@@ -37,7 +37,7 @@ void sub_141b373f0(struct class_14658db60 *a1)
 struct class_146597c60 *sub_141b37440(struct s_141b37440_0 *a1, struct s_141b37440_1 *a2)
 {
     struct s_141b37440_32 *v1;
-    void *v2;
+    struct class_14663bde0 *v2;
     struct class_146597c60 *v3;
     uint64_t v4, v5, v6, v7, v8;
     uint32_t local_24;
@@ -46,7 +46,7 @@ struct class_146597c60 *sub_141b37440(struct s_141b37440_0 *a1, struct s_141b374
     sub_1404333d0(v1->f0x58_64);
     v2 = *(ptr_u *)&g_14abcc310;
     local_24 = 72;
-    v3 = (struct class_146597c60 *)VCALL(v2, 14)(v2, a1, 32, &local_24);
+    v3 = (struct class_146597c60 *)v2->vt->vf14__purecall(v2, a1, 32, &local_24);
     if (v3 != NULL) {
         v3->vt = (void *)&g_146597c60;
         *(uint128_u *)((void *)v3 + 8) = *(uint128_u *)a2;

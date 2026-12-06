@@ -6,10 +6,10 @@
 #include "unsorted/1401bd0b0.h"
 #include "unsorted/1459400f0.h"
 
-void sub_145b73980(struct s_145b739b0_0 *a1)
+uint64_t sub_145b73980(struct s_145b739b0_0 *a1)
 {
     sub_145b739b0(a1);
-    sub_1401bd0b0((void *)a1 + 1184); return;
+    return sub_1401bd0b0((void *)a1 + 1184);
 }
 
 void sub_145b739b0(struct s_145b739b0_0 *a1)

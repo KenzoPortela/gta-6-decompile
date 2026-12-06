@@ -26,19 +26,19 @@ int32_t sub_140e13160(uint32_t a1, uint32_t a2)
     v2 = (struct s_140e13160_32 *)&g_14766ad80;
     v3 = 0;
     do {
-        if (v2->f0x0_32 != 3 && v2->f0x0_32 != 4) goto continue_140e1319d;
+        if (v2->f0x0_32 != 3 && v2->f0x0_32 != 4) goto continue_b4;
         v4 = *(ptr_u *)((void *)v2 - 8);
-        if (v4 == NULL) goto continue_140e1319d;
+        if (v4 == NULL) goto continue_b4;
         v5 = (struct s_140e13160_34 *)v4->f0x8_64;
         v6 = ((uint32_t)v4->f0x12_8 >> 1) & 0xf;
         v7 = lshr32((uint32_t)v5->f0x38_16, v6);
-        if (v7 + (v7 == 0) != a1 || (v8 = lshr32((uint32_t)v5->f0x3a_16, v6), v8 + (v8 == 0) != a2)) goto continue_140e1319d;
+        if (v7 + (v7 == 0) != a1 || (v8 = lshr32((uint32_t)v5->f0x3a_16, v6), v8 + (v8 == 0) != a2)) goto continue_b4;
         if (v2->f0x0_32 == 3 || v2->f0x0_32 == 4 || v2->f0x0_32 == 1) {
             v2->f0x0_32 = 3;
             v2->f0x4_32 = 3;
         }
         return v3;
-    continue_140e1319d:
+    continue_b4:
         v3 = v3 + 1;
         v2 = (void *)v2 + 128;
     } while (v1 != v3);

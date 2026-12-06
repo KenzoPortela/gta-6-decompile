@@ -20,12 +20,19 @@ struct class_14659e650 *class_1461bbca0__vf2(void)
     return *(ptr_u *)&g_1468679a0;
 }
 
-void sub_142335080(void *a1, void *a2)
+uint64_t sub_142335080(void *a1, void *a2)
 {
-    if ((((uint64_t)a1 + 125 == (uint64_t)a2) | ((uint64_t)a1 + 124 == (uint64_t)a2) | (((uint64_t)a1 + 120 == (uint64_t)a2) | ((uint64_t)a1 + 112 == (uint64_t)a2))) == 1) {
-        sub_141a34480(a1); return;
+    void *v1;
+    uint8_t v2;
+    uint64_t v3;
+
+    v1 = a1 + 124;
+    v2 = v1 == a2;
+    v3 = ((uint64_t)v1 & 0xffffffffffffff00) | v2;
+    if ((((uint64_t)a1 + 125 == (uint64_t)a2) | v2 | (((uint64_t)a1 + 120 == (uint64_t)a2) | ((uint64_t)a1 + 112 == (uint64_t)a2))) == 1) {
+        return sub_141a34480(a1);
     }
-    return;
+    return v3;
 }
 
 uint64_t sub_1423350c0(uint64_t a1, uint32_t a2)

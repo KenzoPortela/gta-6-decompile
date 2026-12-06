@@ -9,26 +9,27 @@ int32_t sub_1432c1420(void)
 {
     void *v1;
     uint16_t v2;
-    uint64_t v3, v5;
-    struct s_1432c1420_32 *v4;
+    uint64_t v3, v4, v6;
+    struct s_1432c1420_32 *v5;
 
     v1 = *(ptr_u *)&g_148568050;
     v2 = *(uint16_u *)&g_148568058;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint32_t)v2 << 3;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(v1 + v3);
-            if (v4 == NULL) goto continue_b7;
-            if (v4->f0xa_16 != 0) {
-                v5 = v4->f0x0_64;
-                if (v5 != 0) {
-                    sub_144d9c130(v5);
+            v5 = *(ptr_u *)(v1 + v4);
+            if (v5 == NULL) goto continue_b7;
+            if (v5->f0xa_16 != 0) {
+                v6 = v5->f0x0_64;
+                if (v6 != 0) {
+                    sub_144d9c130(v6);
                 }
             }
-            sub_144d9c130(v4);
+            sub_144d9c130(v5, 16);
         continue_b7:
-            v3 = v3 + 8;
-        } while ((uint32_t)v2 << 3 != v3);
+            v4 = v4 + 8;
+        } while (v3 != v4);
         v1 = *(ptr_u *)&g_148568050;
     }
     if (v1 != NULL) {

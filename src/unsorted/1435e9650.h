@@ -13,7 +13,7 @@ extern "C" {
 #define s_1435edaa0_35 s_1403930b0_55
 #define s_1435edaa0_36 s_1403930b0_56
 #define s_1435edaa0_38 s_1403930b0_57
-#define s_1435ef3e0_1 s_14057c200_32
+#define s_1435ef3e0_1 s_14057c200_16
 #define s_1435ef3e0_0 s_140589690_0
 #define s_1435eecb0_0 s_140cf2580_0
 #define s_1435ebde0_1 s_141092340_2
@@ -42,7 +42,7 @@ extern "C" {
 #define s_1435eb890_33 s_140f58280_34
 #define s_1435ebcc0_32 s_140001550_32
 #define s_1435ebcc0_33 s_140003a10_33
-#define s_1435ebd60_0 s_14267f800_32
+#define s_1435ebd60_0 s_14267f800_16
 #define s_1435ebde0_32 s_1400065c0_32
 #define s_1435ebde0_33 s_1400065c0_32
 #define s_1435ebde0_34 s_140308e40_1
@@ -407,7 +407,7 @@ struct s_1435eb400_1;
 struct s_14025a090_1;
 struct s_140275060_33;
 struct s_1435ebcc0_0;
-struct s_14267f800_32;
+struct s_14267f800_16;
 struct s_1435ebd80_0;
 struct s_1435ebdc0_0;
 struct s_1435ebde0_0;
@@ -432,13 +432,13 @@ struct s_1435ee930_0;
 struct s_140cf2580_0;
 struct s_1435ef060_0;
 struct s_140589690_0;
-struct s_14057c200_32;
+struct s_14057c200_16;
 struct s_1435ef720_0;
 struct s_140005030_32;
 
 extern const uint8_t g_146472550[];
 
-void sub_1435e9660(struct class_146472550 *a1);
+uint64_t sub_1435e9660(struct class_146472550 *a1);
 void sub_1435e9780(struct s_1417024f0_0 *a1);
 int8_t sub_1435e9f60(void);
 void sub_1435ea090(struct s_1435ea090_0 *a1);
@@ -456,7 +456,7 @@ struct s_1435ebd80_0 *sub_1435ebd80(struct s_1435ebd80_0 *a1);
 struct s_1435ebdc0_0 *sub_1435ebdc0(struct s_1435ebdc0_0 *a1);
 int32_t sub_1435ebde0(struct s_1435ebde0_0 *a1, struct s_1435ebde0_1 *a2);
 int32_t sub_1435ebf50(struct s_1435ebf50_0 *a1, void *a2, uint32_t a3, uint32_t a4, uint32_t a5, uint64_t a6, uint32_t a7, uint64_t a8, uint64_t a9, uint32_t a10);
-uint128_t sub_1435ec260(void *a1, void *a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6);
+void sub_1435ec260(void *a1, void *a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6);
 int8_t sub_1435ec390(struct s_1435ec390_0 *a1, struct s_1435ec390_1 *a2);
 void sub_1435ec400(void *a1, uint32_t a2, void *a3, void *a4, uint64_t a5);
 int8_t sub_1435ec760(void *a1, uint32_t a2, uint32_t a3);

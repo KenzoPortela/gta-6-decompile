@@ -43,8 +43,9 @@ uint64_t sub_141a18440(struct s_141a18440_0 *a1)
 uint64_t sub_141a184b0(uint64_t a1)
 {
     uint32_t v1, v2;
-    uint64_t v3, v4, v5, v8, v9;
+    uint64_t v3, v4, v5, v9, v10;
     uint8_t v6, v7;
+    void *v8;
 
     v1 = *(uint32_u *)&g_1499a3ca8;
     if (((a1 == 0) | (v1 == 0)) != 0) {
@@ -58,12 +59,13 @@ uint64_t sub_141a184b0(uint64_t a1)
     if (((v5 != a1) & v6) != 1) {
         v7 = v6;
     } else {
+        v8 = (void *)(v3 + 16);
         do {
-            v4 = (uint32_t)(((v4 << 4) + (v3 + 16) - v3) >> 4) & v2;
-            v8 = v4 << 4;
-            v9 = *(uint64_u *)(v3 + v8);
-            v7 = v9 != 0;
-        } while (v9 != 0 && v9 != a1);
+            v4 = (uint32_t)(((v4 << 4) + (uint64_t)v8 - v3) >> 4) & v2;
+            v9 = v4 << 4;
+            v10 = *(uint64_u *)(v3 + v9);
+            v7 = v10 != 0;
+        } while (v10 != 0 && v10 != a1);
     }
     if (v7 != 0) {
         return sub_140260320(*(uint32_u *)(v3 + (v4 << 4) + 8));

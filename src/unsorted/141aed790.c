@@ -7,18 +7,19 @@
 void sub_141aed790(struct s_141aed790_0 *a1)
 {
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    void *v2, *v5;
+    uint64_t v3, v4;
 
     v1 = *(uint16_u *)&g_148766aa2;
     if (v1 != 0) {
         v2 = *(ptr_u *)&g_148766a98;
-        v3 = 0;
+        v3 = (uint64_t)v1 * 152;
+        v4 = 0;
         do {
-            v4 = v2 + v3;
-            VCALL(v4, 0)(v4, 0);
-            v3 = v3 + 152;
-        } while ((uint64_t)v1 * 152 != v3);
+            v5 = v2 + v4;
+            VCALL(v5, 0)(v5, 0);
+            v4 = v4 + 152;
+        } while (v3 != v4);
         if (v2 != NULL) {
             sub_144d9c130(v2);
         }

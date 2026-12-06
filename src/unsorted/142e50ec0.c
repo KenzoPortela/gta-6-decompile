@@ -52,17 +52,19 @@ struct s_142e50ec0_16 *sub_142e50ec0(struct s_142e50ec0_0 *a1)
         v12 = *(ptr_u *)&g_14abb6918;
         v13 = v11 & 0x1ffff;
         v14 = *(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2));
-        if ((~v14 & v12->f0x30_32) == 0 && (v14 & 0x7fe0000) == (v11 & 0xfffe0000)) {
-            v15 = v13 * v12->f0x8_32 + v12->f0x0_64;
-            if (v2 == NULL || v7 == NULL) {
-                return v2;
+        if ((~v14 & v12->f0x30_32) == 0) {
+            if ((v14 & 0x7fe0000) == (v11 & 0xfffe0000)) {
+                v15 = v13 * v12->f0x8_32 + v12->f0x0_64;
+                if (v2 == NULL || v7 == NULL) {
+                    return v2;
+                }
+                return sub_141fe1c30(v2->f0x9c_32, v7, v15);
             }
-            return ((uint64_t (*)(FD_ANYARGS))sub_141fe1c30)(v2->f0x9c_32, v7, v15);
         }
     }
     v15 = 0;
     if (v2 == NULL || v7 == NULL) {
         return v2;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_141fe1c30)(v2->f0x9c_32, v7, v15);
+    return sub_141fe1c30(v2->f0x9c_32, v7, v15);
 }

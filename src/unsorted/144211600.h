@@ -19,32 +19,33 @@ _Static_assert(sizeof(struct class_1465b64e0) == 64, "");
 
 struct class_1465b64e0;
 struct class_1465c0b30;
+struct class_1466d0d10;
 
 extern const uint8_t g_1465c0b30[];
 
-void sub_144211900(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211930(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211960(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211990(void *a1, uint8_t a2, uint8_t a3);
-void sub_1442119c0(void *a1, uint8_t a2, uint8_t a3);
-void sub_1442119f0(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211a20(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211a50(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211a80(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211ab0(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211ae0(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211b10(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211b40(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211b70(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211ba0(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211bd0(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211c00(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211c30(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211c60(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211c90(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211cc0(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211cf0(void *a1, uint8_t a2, uint8_t a3);
-void sub_144211d20(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211900(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211930(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211960(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211990(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_1442119c0(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_1442119f0(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211a20(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211a50(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211a80(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211ab0(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211ae0(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211b10(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211b40(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211b70(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211ba0(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211bd0(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211c00(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211c30(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211c60(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211c90(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211cc0(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211cf0(void *a1, uint8_t a2, uint8_t a3);
+struct class_1466d0d10 *sub_144211d20(void *a1, uint8_t a2, uint8_t a3);
 int32_t sub_144211d50(void *a1);
 
 #ifdef __cplusplus

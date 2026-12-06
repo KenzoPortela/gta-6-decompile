@@ -26,11 +26,11 @@ int8_t sub_141fd4c30(void *a1, struct s_141fd4c30_1 *a2)
     struct s_141fd4c30_32 *v1;
     struct s_14054b340_0 *v2;
     struct s_141fd4c30_33 *v3;
-    uint32_t v4, v5, v6, v11, v14;
+    uint32_t v4, v5, v6, v12, v14;
     struct s_141fd4c30_34 *v7;
     struct s_144f01450_0 *v8;
     struct s_14054b340_0 *v9;
-    uint8_t v10, v12;
+    uint8_t v10, v11;
     struct s_141fd4c30_37 *v13;
     struct s_141fd4c30_35 *v15;
     struct s_141fd4c30_36 *v16;
@@ -71,18 +71,17 @@ int8_t sub_141fd4c30(void *a1, struct s_141fd4c30_1 *a2)
                 v9 = (struct s_14054b340_0 *)sub_144f01450(v8);
                 if (v9 == NULL) goto continue_b10;
                 v10 = v1->f0x5a1_8 & 1;
+                v11 = 1;
                 local_55 = 1;
                 if (v10 != 0) {
                     local_55 = (uint8_t)sub_142cfd580(v9);
                 }
                 sub_14054b340(v9, &local_54);
-                v11 = local_54;
-                if (v11 != 0) {
-                    v12 = (uint8_t)sub_14054b310(v11, 44);
-                } else {
-                    v12 = 1;
+                v12 = local_54;
+                if (v12 != 0) {
+                    v11 = (uint8_t)sub_14054b310(v12, 44);
                 }
-                if ((local_55 & v12) == 0) {
+                if ((local_55 & v11) == 0) {
                     v13 = (struct s_141fd4c30_37 *)sub_145456240(v8);
                     if (v13 != NULL) {
                         if ((uint8_t)sub_144e238f0(v13->f0x9c_32) != 0) {

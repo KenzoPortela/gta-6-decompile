@@ -24,7 +24,7 @@ extern "C" {
 struct class_1465cf120;
 struct s_14031ff90_0;
 
-void sub_140f24870(struct class_1465cf120 *a1, struct s_140f24870_1 *a2, uint8_t a3, uint8_t a4);
+int8_t sub_140f24870(struct class_1465cf120 *a1, struct s_140f24870_1 *a2, uint8_t a3, uint8_t a4);
 
 #ifdef __cplusplus
 }

@@ -8,7 +8,7 @@ void *class_146353400::vf12(void *a2)
 {
     uint64_t v1;
 
-    v1 = ((uint64_t)(sub_1404714f0((uint16_t)this->f0x168_32)));
+    v1 = sub_1404714f0((uint16_t)this->f0x168_32);
     if (v1 == 0) {
         *(uint128_t *)a2 = 0;
     } else {

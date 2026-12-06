@@ -9,7 +9,7 @@ void sub_14304cc80(struct s_14304cc80_0 *a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v5;
     struct s_1450cb0e0_0 *v4;
 
     a1->f0x50_32 = 0;
@@ -26,9 +26,10 @@ void sub_14304cc80(struct s_14304cc80_0 *a1)
             sub_1450cb0e0(v4, v2);
         }
         *(uint64_u *)v2 = 0;
-        if (v3 == 8) break;
         v2 = v2 + 8;
-        v3 = v3 - 8;
+        v5 = v3 - 8;
+        if (v3 == 8) break;
+        v3 = v5;
     }
     a1->f0x58_64 = 5;
     return;

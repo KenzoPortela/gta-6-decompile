@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/14042a1d0.h"
 
-void sub_14042a1d0(void)
+int8_t sub_14042a1d0(void)
 {
-    sub_14042a1e0(*(uint8_t *)(*(uint64_u *)&g_1474f8b30 + 88)); return;
+    return sub_14042a1e0(*(uint8_t *)(*(uint64_u *)&g_1474f8b30 + 88));
 }
 
 int8_t sub_14042a1e0(uint8_t a1)

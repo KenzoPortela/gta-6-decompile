@@ -9,26 +9,29 @@
 void sub_1454192b0(struct s_1454192b0_0 *a1, struct s_1454192b0_1 *a2)
 {
     uint32_t v1;
-    struct s_145419390_1 *v2;
-    struct s_145419390_0 *v3;
-    uint64_t v4;
+    uint64_t v2, v5;
+    struct s_145419390_1 *v3, *v6;
+    struct s_145419390_0 *v4, *v7;
 
     if ((void *)&a1->f0x420_32 != a2) {
         a1->f0x424_32 = 0;
         v1 = a2->f0x4_32;
         if (v1 != 0) {
+            v2 = (uint64_t)v1 << 4;
             if (a1->f0x420_32 < v1) {
                 a1->f0x420_32 = v1;
             }
-            v2 = (void *)a2 + 16;
-            v3 = (void *)a1 + 1072;
-            v4 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 6);
+            v3 = (void *)a2 + 16;
+            v4 = (void *)a1 + 1072;
+            v5 = v2 + ((uint64_t)v1 << 6);
             do {
-                sub_145419390(v3, v2);
-                v2 = (void *)v2 + 80;
-                v3 = (void *)v3 + 80;
-                v4 = v4 - 80;
-            } while (v4 != 0);
+                v6 = (void *)v3 + 80;
+                v7 = (void *)v4 + 80;
+                sub_145419390(v4, v3);
+                v3 = v6;
+                v4 = v7;
+                v5 = v5 - 80;
+            } while (v5 != 0);
             a1->f0x424_32 = v1;
         }
         *(uint128_t *)((void *)a1 + 3632) = *(uint128_t *)((void *)a2 + 2576);

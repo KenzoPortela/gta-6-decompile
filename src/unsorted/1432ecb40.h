@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1432ecb40_0 s_14000b5b0_32
-#define s_1432ecb40_32 s_140096f50_48
+#define s_1432ecb40_32 s_140096f50_44
 #define s_1432ecb40_33 s_140001830_35
 #define s_1432ecb40_34 s_1400095e0_32
 #define s_1432ecb40_35 s_140031a00_38
@@ -26,9 +26,9 @@ extern "C" {
 #define s_1432ecb40_52 s_1400095e0_32
 #define s_1432ecb40_53 s_140003fc0_0
 #define s_1432ecb40_54 s_1400095e0_32
-#define s_1432ecb40_55 s_140003ab0_36
+#define s_1432ecb40_55 s_140001140_32
 #define s_1432ecb40_56 s_140004850_16
-#define s_1432ecb40_57 s_140096f50_50
+#define s_1432ecb40_57 s_140096f50_46
 #define s_1432ecb40_58 s_140001830_35
 #define s_1432ecb40_59 s_1400095e0_32
 #define s_1432ecb40_60 s_140031a00_38
@@ -42,7 +42,7 @@ extern "C" {
 #define s_1432ecb40_69 s_1400095e0_32
 #define s_1432ecb40_70 s_140003fc0_0
 #define s_1432ecb40_71 s_1400095e0_32
-#define s_1432ecb40_72 s_140003ab0_36
+#define s_1432ecb40_72 s_140001140_32
 #define s_1432ecb40_73 s_1402570f0_32
 #define s_1432ecb40_75 s_140006c10_32
 #define s_1432ecb40_76 s_1400095e0_32
@@ -53,7 +53,7 @@ extern "C" {
 #define s_1432ecb40_81 s_14007bb30_1
 #define s_1432ecb40_82 s_140003fc0_0
 #define s_1432ecb40_83 s_1400095e0_32
-#define s_1432ecb40_84 s_140003ab0_36
+#define s_1432ecb40_84 s_140001140_32
 
 struct s_1432ecb40_50 {
     uint8_t _pad_0x0[16];

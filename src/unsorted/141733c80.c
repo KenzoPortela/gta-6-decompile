@@ -3,10 +3,10 @@
 #include "unsorted/141733c80.h"
 #include "unsorted/140006c10.h"
 
-uint128_t sub_141733c80(void *a1, struct s_141733c80_1 *a2)
+void sub_141733c80(void *a1, struct s_141733c80_1 *a2)
 {
     void *v1, *v2, *v3;
-    uint128_t v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15;
+    uint128_t v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14;
 
     v1 = a1 + 464;
     *(uint64_u *)v1 = 0x3f800000;
@@ -28,9 +28,8 @@ uint128_t sub_141733c80(void *a1, struct s_141733c80_1 *a2)
     v12 = v_fmuladd32x4(v9, v7, v_fmul32x4(v10, v6));
     v13 = v_fmuladd32x4(v_fneg32x4(v6), v11, v_fmul32x4(v8, v7));
     v14 = v_fmuladd32x4(v_fneg32x4(v11), v9, v_fneg32x4(v_fmuladd32x4(v8, v10, u128(0xbf800000bf800000, 0xbf800000bf800000))));
-    v15 = v_shuffle32x4(v13, v_shuffle32x4(v14, v12, 0, 5, 2, 3), 4, 5, 2, 3);
-    *(uint128_t *)v1 = v15;
+    *(uint128_t *)v1 = v_shuffle32x4(v13, v_shuffle32x4(v14, v12, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)v2 = v_shuffle32x4(v12, v_shuffle32x4(v13, v14, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)v3 = v_shuffle32x4(v14, v_shuffle32x4(v12, v13, 0, 5, 2, 3), 4, 5, 2, 3);
-    return v15;
+    return;
 }

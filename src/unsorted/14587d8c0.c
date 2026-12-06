@@ -20,7 +20,7 @@
 #include "unsorted/14587db70.h"
 #include "unsorted/145a89d30.h"
 
-void sub_14587d8c0(void)
+int32_t sub_14587d8c0(void)
 {
     uint64_t v1, v2, v3;
 
@@ -88,5 +88,5 @@ void sub_14587d8c0(void)
     *(uint64_u *)&g_148ef7d40 = 127;
     *(uint64_u *)&g_148ef7d48 = 127;
     *(uint128_u *)&g_148ef7d50 = 0;
-    atexit(sub_1435e52f0); return;
+    return atexit(sub_1435e52f0);
 }

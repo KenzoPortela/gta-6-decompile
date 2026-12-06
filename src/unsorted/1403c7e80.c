@@ -35,10 +35,10 @@ int32_t sub_1403c7e80(struct s_1403c7e80_0 *a1, uint32_t a2)
         return 0xffffffff;
     }
     v4 = sub_1450e1760(v3, 0, 0xffffffff);
-    if ((uint8_t)sub_1451edeb0(v2, (uint32_t)v4) == 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_1451edeb0)(v2, (uint32_t)v4, 255)   == 0) {
         return 0xffffffff;
     }
-    v5 = sub_1403c7f50(v2, (uint32_t)v4);
+    v5 = ((uint64_t (*)(FD_ANYARGS))sub_1403c7f50)(v2, (uint32_t)v4, 255);
     if (v5 == 0) {
         return 0xffffffff;
     }

@@ -25,8 +25,7 @@ int8_t sub_142570310(struct s_142570310_0 *a1)
     ((fn_t)v1->f0x30_64)(((uint64_t)v1 + 15) & 0xfffffffffffffff0, a1);
     v5 = (void *)v1->f0xa8_64;
     VCALL(v5, 5)(v5, v2);
-    v6 = v1->f0xa0_32;
-    v1->f0xa0_32 = v6 - 1;
+    v6 = atomic_add32((uint64_t)&v1->f0xa0_32, 0xffffffff);
     if (v6 != 1) {
         *(uint64_u *)v3 = 0;
     } else {

@@ -5,9 +5,9 @@
 #include "unsorted/14034fcb0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_140947f10(struct s_140947f30_0 *a1)
+int32_t sub_140947f10(struct s_140947f30_0 *a1)
 {
-    sub_140947f30(a1); return;
+    return sub_140947f30(a1);
 }
 
 uint128_t class_14668a940__vf0(struct class_14668a940 *self)
@@ -16,7 +16,7 @@ uint128_t class_14668a940__vf0(struct class_14668a940 *self)
     return 0;
 }
 
-void sub_140947f30(struct s_140947f30_0 *a1)
+int32_t sub_140947f30(struct s_140947f30_0 *a1)
 {
     uint32_t v1, v2, v4;
     void *v3, *v5;
@@ -45,5 +45,5 @@ void sub_140947f30(struct s_140947f30_0 *a1)
     }
     *(uint32_u *)&g_14928d7d4 = v6 + 1;
     *(uint32_u *)(v3 + ((uint64_t)(uint32_t)v6 << 2)) = a1->f0x14_32;
-    return;
+    return v6;
 }

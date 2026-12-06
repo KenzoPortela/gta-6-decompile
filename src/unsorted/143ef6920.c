@@ -8,12 +8,13 @@ uint128_t sub_143ef6920(uint128_t a1, uint128_t a2)
     return insert128(a1, (uint32_t)-(int32_t)f32_lessgreater(as_f32((uint32_t)a1), 0.0f), 0, 32) & insert128(a2, as_u32(as_f32((uint32_t)a2) / as_f32((uint32_t)a1 & 0x7fffffff)), 0, 32);
 }
 
-void sub_143ef6940(struct s_143ef6940_0 *a1)
+void *sub_143ef6940(struct s_143ef6940_0 *a1)
 {
     struct s_143ef6940_32 *v1;
     uint64_t v2, v4, v5;
     struct s_143ef6940_33 *v3;
     uint128_t v6;
+    void *v7;
     uint64_t local_10;
 
     v1 = (struct s_143ef6940_32 *)a1->f0x0_64;
@@ -31,6 +32,7 @@ void sub_143ef6940(struct s_143ef6940_0 *a1)
     }
     v6 = sub_143ef6920(*(uint32_u *)(v3->f0x10_64 + 12), v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v6;
-    return;
+    v7 = (void *)a1->f0x8_64;
+    *(uint32_u *)v7 = v6;
+    return v7;
 }

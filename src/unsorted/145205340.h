@@ -25,11 +25,17 @@ struct s_145205390_1 {
     uint64_t f0x30_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_145205390_1) == 56, "");
-struct s_145205390_32 {
+struct s_145205390_16 {
     uint8_t _pad_0x0[40];
     uint64_t f0x28_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_145205390_32) == 48, "");
+_Static_assert(sizeof(struct s_145205390_16) == 48, "");
+struct s_145205390_32 {
+    uint8_t _pad_0x0[40];
+    uint64_t f0x28_64;
+    uint64_t f0x30_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_145205390_32) == 56, "");
 struct s_145205390_33 {
     uint8_t _pad_0x0[48];
     uint64_t f0x30_64;

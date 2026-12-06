@@ -5,5 +5,5 @@
 
 void *class_1465e5ec0::vf12()
 {
-    return ((char *)((void *)this)) + 8288;
+    return (void *)this + 8288;
 }

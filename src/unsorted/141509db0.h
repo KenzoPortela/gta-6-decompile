@@ -77,7 +77,7 @@ struct class_1463bffe0;
 extern const v256_t g_14616aaa0;
 extern const uint8_t g_1463bffe0[];
 
-void sub_141509db0(void);
+struct class_1463bffe0 *sub_141509db0(void);
 
 #ifdef __cplusplus
 }

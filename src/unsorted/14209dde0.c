@@ -1,12 +1,12 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14209dde0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/14157b7b0.h"
 #include "unsorted/144e523e0.h"
 
-void sub_14209dde0(void *a1)
+uint64_t sub_14209dde0(void *a1)
 {
     struct s_14209dde0_33 *v1, *v7;
     uint64_t v2, v3, v4, v6, v8, v9;
@@ -40,6 +40,5 @@ void sub_14209dde0(void *a1)
             v7 = (struct s_14209dde0_33 *)local_10;
         }
     }
-    sub_14157b8c0((void *)v7 + 8, v5->f0x8_32);
-    return;
+    return sub_14157b8c0((void *)v7 + 8, v5->f0x8_32);
 }

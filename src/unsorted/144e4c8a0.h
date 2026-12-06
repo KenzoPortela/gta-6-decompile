@@ -51,7 +51,7 @@ struct s_144e4c9f0_0;
 struct s_144e4c9f0_0;
 
 void sub_144e4c8a0(struct s_144e4c8a0_0 *a1);
-uint64_t sub_144e4c970(struct s_144e4c970_0 *a1);
+void sub_144e4c970(struct s_144e4c970_0 *a1);
 void *sub_144e4c9d0(int32_t a1);
 void sub_144e4c9f0(struct s_144e4c9f0_0 *a1);
 void sub_144e4ca20(struct s_144e4ca20_0 *a1);

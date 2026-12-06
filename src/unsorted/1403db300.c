@@ -27,7 +27,7 @@ void sub_1403db330(void)
 
     *(uint8_t *)&g_149df79e0 = (uint8_t)sub_1401287a0();
     *(uint8_t *)&g_146d30fed = (uint8_t)sub_140432ed0();
-    ((float (*)(FD_ANYARGS))sub_1401d83e0)(  &v1);
+    ((void (*)(FD_ANYARGS))sub_1401d83e0)(  &v1);
     *(uint8_t *)&g_146d30fee = v1;
     return;
 }

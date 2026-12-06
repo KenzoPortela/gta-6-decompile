@@ -42,7 +42,7 @@ struct s_14168cbb0_0;
 
 int8_t sub_14168cbb0(struct s_14168cbb0_0 *a1);
 void sub_14168cca0(void *a1, uint32_t a2, uint128_t a3);
-float sub_14168cd00(void *a1, uint32_t a2, float a3);
+void sub_14168cd00(void *a1, uint32_t a2, float a3);
 float sub_14168cd60(uint64_t a1);
 
 #ifdef __cplusplus

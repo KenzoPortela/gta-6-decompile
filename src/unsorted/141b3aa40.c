@@ -46,7 +46,7 @@ int32_t sub_141b3aa40(struct s_141b3aa40_0 *a1, void *a2, void *a3)
         *(uint8_t *)&local_c8[146] = (a1->f0x0_8 << 3) | ((*(uint8_t *)&local_c8[146] & 0xf6) | a1->f0x3c_8);
         v4 = a1->f0x18_f32;
         if (-200.0f >= v4) {
-            v5 = sub_140fdba70(a1->f0x10_32, a1->f0x14_32);
+            v5 = sub_140fdba70(a1->f0x10_32, a1->f0x14_32, 5);
         } else {
             v5 = (uint128_t)as_u32(v4);
         }
@@ -98,7 +98,7 @@ int32_t sub_141b3abf0(uint64_t a1, struct s_141b3abf0_1 *a2, uint8_t a3, uint8_t
     if ((a3 & a4) != 0) {
         if (sub_140a54d90() != 0) {
             v4 = (void *)sub_140a54d90();
-            if ((uint8_t)VCALL(v4, 29)(v4)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 29))(v4)   == 0) {
                 return 0;
             }
         }

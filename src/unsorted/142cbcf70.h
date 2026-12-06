@@ -21,6 +21,8 @@ struct s_142cbd110_0 {
 _Static_assert(sizeof(struct s_142cbd110_0) == 100, "");
 
 struct class_14659e650;
+struct s_141789e60_0;
+struct s_1418be6d0_0;
 struct s_1412db420_34;
 struct s_141956d60_34;
 struct s_142cbd110_0;
@@ -36,14 +38,14 @@ void sub_142cbcf80(void *a1, uint16_t a2);
 void sub_142cbcfd0(void *a1, uint16_t a2);
 void sub_142cbd020(void *a1, uint16_t a2);
 struct class_14659e650 *sub_142cbd070(void);
-void sub_142cbd080(void);
+struct s_1418be6d0_0 *sub_142cbd080(void);
 void sub_142cbd0b0(uint64_t a1, struct s_142cbd0b0_1 *a2);
-void sub_142cbd0c0(void);
+struct s_145bc0910_0 *sub_142cbd0c0(void);
 void sub_142cbd0f0(uint64_t a1, struct s_145bc0910_0 *a2);
 void sub_142cbd100(uint64_t a1, struct s_142cbd110_0 *a2);
 void sub_142cbd110(struct s_142cbd110_0 *a1);
 struct class_14659e650 *sub_142cbd200(void);
-void sub_142cbd210(void);
+struct s_141789e60_0 *sub_142cbd210(void);
 struct class_14659e650 *sub_142cbd240(void);
 void sub_142cbd250(uint64_t a1, struct s_142cbd250_1 *a2);
 

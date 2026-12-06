@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
-void sub_14235f200(void);
+void *sub_14235f200(void);
 
 #ifdef __cplusplus
 }

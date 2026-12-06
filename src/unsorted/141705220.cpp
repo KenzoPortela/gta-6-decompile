@@ -11,10 +11,10 @@ void class_146342a00::dtor()
 {
     struct s_14255c8d0_0 *v1;
 
-    this->vt = ((struct class_146342a00_vtbl *)((void *)&g_146342a00));
+    this->vt = (void *)&g_146342a00;
     v1 = (struct s_14255c8d0_0 *)this->f0x308_64;
     if (v1 != NULL) {
-        sub_14255c8d0(v1, ((struct s_14105c640_32 *)(((char *)((void *)this)) + 744)));
+        sub_14255c8d0(v1, (void *)this + 744);
     }
     this->f0x2a8_64 = 5;
     this->f0x1e8_64 = (uint64_t)&g_1463344a0;

@@ -50,8 +50,8 @@ int32_t sub_1427614a0(void)
     uint128_t v1, v2, v3, v4, v16;
     struct s_145254e00_0 *v5;
     struct s_1427614a0_32 *v6;
-    uint32_t v7, v10, v11, v12, v14, v18, v19, v20, v22;
-    uint64_t v8, v13, v21;
+    uint32_t v7, v10, v11, v12, v14, v18, v19, v20, v21, v23;
+    uint64_t v8, v13, v22;
     void *v9;
     uint8_t v15;
     struct s_1427614a0_34 *v17;
@@ -122,32 +122,39 @@ int32_t sub_1427614a0(void)
         }
         v18 = v8 + 1;
         v19 = v12 > v18 ? v12 : v18;
+        v20 = v19 - 1;
         for (;;) {
-            if (v19 - 1 == (uint32_t)v8) {
+            if (v20 == (uint32_t)v8) {
                 v8 = v19;
                 break;
             }
-            v20 = (uint32_t)v8 + 1;
-            if ((~*(uint32_u *)(v6->f0x28_64 + ((uint64_t)(v20 & 0x1ffff) << 2)) & v6->f0x30_32) == 0) {
-                v8 = v20;
+            v21 = (uint32_t)v8 + 1;
+            if ((~*(uint32_u *)(v6->f0x28_64 + ((uint64_t)(v21 & 0x1ffff) << 2)) & v6->f0x30_32) == 0) {
+                v8 = v21;
                 break;
             }
-            v8 = v20;
+            v8 = v21;
         }
     }
 L_b26:
-    v21 = ~*(uint64_u *)&g_148d7aa70;
-    if ((v21 & *(uint64_u *)&g_1498e6410) != 0 || (v21 & *(uint64_u *)&g_1498e6420) != 0 || (v21 & *(uint64_u *)&g_1498e6418) != 0 || (v21 & *(uint64_u *)&g_148fdc4e8) != 0) {
+    v22 = ~*(uint64_u *)&g_148d7aa70;
+    if ((v22 & *(uint64_u *)&g_1498e6410) != 0 || (v22 & *(uint64_u *)&g_1498e6420) != 0) {
+        return 5;
+    }
+    if ((v22 & *(uint64_u *)&g_1498e6418) != 0) {
+        return 5;
+    }
+    if ((v22 & *(uint64_u *)&g_148fdc4e8) != 0) {
         return 5;
     }
     if ((uint8_t)sub_14326eb30() == 0) {
-        v22 = 6;
+        v23 = 6;
     } else if (*(uint8_t *)&g_147c1efb8 != 0) {
-        v22 = 7;
+        v23 = 7;
     } else if ((uint8_t)sub_143bfbaf0() != 0) {
-        v22 = 8;
+        v23 = 8;
     } else {
-        v22 = (uint32_t)(*(int32_u *)&g_1498d7828 < 3) + 9;
+        v23 = (uint32_t)(*(int32_u *)&g_1498d7828 < 3) + 9;
     }
-    return v22;
+    return v23;
 }

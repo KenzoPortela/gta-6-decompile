@@ -11,12 +11,12 @@
 #include "unsorted/145a689c0.h"
 #include "unsorted/145bb1fe0.h"
 
-void sub_145bb1f90(void)
+int32_t sub_145bb1f90(void)
 {
     ((struct class_1466736d0 *)((struct class_1466736d0 *)&g_149e44cc8))->ctor();
     atexit(sub_144765130);
     ((struct class_146673c10 *)((struct class_146673c10 *)&g_149e44d28))->ctor();
     atexit(sub_144765140);
     ((struct class_146674150 *)((struct class_146674150 *)&g_149e44d60))->ctor();
-    atexit(sub_144765150); return;
+    return atexit(sub_144765150);
 }

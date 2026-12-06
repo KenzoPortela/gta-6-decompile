@@ -14,7 +14,7 @@ uint64_t sub_1400065c0(void)
         if (v1 == 255) break;
         v2 = *(ptr_u *)(*(uint64_u *)&g_149c3e088 + ((uint64_t)v1 << 3));
         v3 = (void *)v2->f0x10_64;
-        if ((uint8_t)VCALL(v3, 76)(v3, v2)   == 0) break;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 76))(v3, v2)   == 0) break;
         sub_1428c8c90();
     }
     return *(uint64_u *)&g_149c3e0a0;

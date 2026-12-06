@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/142de6180.h"
 
-void sub_142de6180(uint64_t a1, void *a2)
+void *sub_142de6180(uint64_t a1, void *a2)
 {
     *(uint32_u *)a2 = 0x3f5c56e2;
-    return;
+    return a2;
 }

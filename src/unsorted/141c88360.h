@@ -38,7 +38,7 @@ struct s_14002cb00_35;
 
 extern const uint8_t g_146721e90[];
 
-float sub_141c88360(struct class_146721db0 *a1, struct s_141c88360_1 *a2, struct s_141c88360_2 *a3);
+void sub_141c88360(struct class_146721db0 *a1, struct s_141c88360_1 *a2, struct s_141c88360_2 *a3);
 
 #ifdef __cplusplus
 }

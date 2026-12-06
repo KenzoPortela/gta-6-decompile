@@ -6,22 +6,23 @@
 
 void sub_141a95990(void *a1, uint16_t a2)
 {
-    uint64_t v1;
-    void *v2;
-    uint16_t v3;
+    uint64_t v1, v2;
+    void *v3;
+    uint16_t v4;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)a2 * 176;
+    v2 = 0;
     do {
-        v2 = a1 + v1;
-        v3 = *(uint16_u *)(v2 + 170);
-        if (v3 != 0) {
-            sub_140155dd0(*(uint64_u *)(v2 + 160), v3);
+        v3 = a1 + v2;
+        v4 = *(uint16_u *)(v3 + 170);
+        if (v4 != 0) {
+            sub_140155dd0(*(uint64_u *)(v3 + 160), v4);
         }
-        v1 = v1 + 176;
-    } while ((uint64_t)a2 * 176 != v1);
+        v2 = v2 + 176;
+    } while (v1 != v2);
     if (a1 != NULL) {
         sub_144d9c130(a1); return;
     }

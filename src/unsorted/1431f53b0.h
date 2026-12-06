@@ -76,11 +76,11 @@ int8_t sub_1431f54a0(uint64_t a1, uint32_t a2);
 void *sub_1431f54c0(uint64_t a1, void *a2);
 struct class_1463d8a70 *sub_1431f54d0(struct class_1463d8a70 *a1, uint32_t a2);
 void sub_1431f55a0(struct s_1431f55a0_0 *a1);
-void sub_1431f5620(struct s_1431f5620_0 *a1, uint32_t a2);
+uint64_t sub_1431f5620(struct s_1431f5620_0 *a1, uint32_t a2);
 int8_t sub_1431f5920(struct s_1431f5920_0 *a1);
 uint64_t sub_1431f5930(struct s_1431f5930_0 *a1);
 int8_t sub_1431f5990(struct s_1431f5990_0 *a1);
-void class_1463d8a00__vf12(uint64_t a1, struct s_1431b8740_0 *a2, struct s_1431b8740_1 *a3);
+uint64_t class_1463d8a00__vf12(uint64_t a1, struct s_1431b8740_0 *a2, struct s_1431b8740_1 *a3);
 
 #ifdef __cplusplus
 }

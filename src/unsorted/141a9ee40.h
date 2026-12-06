@@ -101,7 +101,7 @@ uint64_t sub_141a9f1b0(void *a1, uint16_t a2, uint32_t a3);
 void sub_141a9f1c0(struct s_141a9f1c0_0 *a1, struct s_141a9f1c0_1 *a2);
 void sub_141a9f3e0(struct s_141a9f3e0_0 *a1, struct s_141a9f3e0_1 *a2);
 void sub_141a9fbb0(struct s_141a9fbb0_0 *a1);
-uint64_t sub_141aa0010(struct s_141aa0010_0 *a1, struct s_141aa0010_0 *a2, uint64_t a3);
+void sub_141aa0010(struct s_141aa0010_0 *a1, struct s_141aa0010_0 *a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

@@ -22,14 +22,13 @@ extern "C" {
 #define FD_SLOTS_class_1465ba610 FD_SLOTS_class_1465bf220
 struct class_1465ba610_vtbl { FD_SLOTS_class_1465ba610 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465ba610_vtbl) == 112, "");
-#define FD_FIELDS_class_1465ba610 FD_FIELDS_class_1465bf220 \
-    uint8_t f0x450_8;
+#define FD_FIELDS_class_1465ba610 FD_FIELDS_class_1465bf220
 struct class_1465ba610 { union { struct class_1465ba610_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465ba610 
 #ifdef __cplusplus
 struct class_1465ba610 * ctor(struct class_146647580 *a2); struct class_1465ba610 * deleting_dtor(uint32_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465ba610) == 1105, "");
+_Static_assert(sizeof(struct class_1465ba610) == 1640, "");
 struct s_14425c100_32 {
     uint64_t f0x0_64;
     uint32_t f0x8_32;
@@ -249,9 +248,9 @@ extern const uint8_t g_1465ba610[];
 
 void sub_14425c100(struct class_1465bf220 *a1);
 void sub_14425c880(struct class_1465bf220 *a1);
-uint128_t sub_14425c8c0(struct class_1465bf220 *a1, struct s_14425c8c0_1 *a2);
+void sub_14425c8c0(struct class_1465bf220 *a1, struct s_14425c8c0_1 *a2);
 void sub_14425cba0(struct class_1465bf220 *a1);
-uint128_t sub_14425d790(struct class_1465bf220 *a1, struct s_14425d790_1 *a2);
+void sub_14425d790(struct class_1465bf220 *a1, struct s_14425d790_1 *a2);
 void sub_14425daa0(struct class_1465bf220 *a1, void *a2);
 void sub_14425dd60(struct class_1465bf220 *a1, void *a2, uint32_t a3, uint64_t a4, uint64_t a5, uint32_t a6);
 void sub_14425dde0(struct class_1465bf220 *a1, void *a2, uint32_t a3, uint64_t a4, uint64_t a5, uint64_t a6);

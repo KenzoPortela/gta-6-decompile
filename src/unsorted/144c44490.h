@@ -32,10 +32,12 @@ int8_t vf13(); int8_t vf17(); void vf18(void *a2, uint32_t a3); void vf20(void *
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146715160) == 48, "");
 
+struct class_146715160;
+
 extern const uint8_t g_146715160[];
 
-void sub_144c44490(uint64_t a1);
-void sub_144c444d0(uint64_t a1, void *a2);
+struct class_146715160 *sub_144c44490(uint64_t a1);
+struct class_146715160 *sub_144c444d0(uint64_t a1, void *a2);
 
 #ifdef __cplusplus
 }

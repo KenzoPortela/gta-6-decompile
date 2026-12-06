@@ -18,8 +18,8 @@ void sub_1414341e0(uint8_t a1, uint8_t a2, uint32_t a3, uint8_t a4)
     if ((uint8_t)sub_14501cbf0(a3) == 0) {
         return;
     }
-    v1 = ((struct s_14000cce0_41 *)(*(ptr_u *)&g_149df7ae0));
-    if ((uint8_t)sub_1402f4220(v1->f0xc_32, ((void *)(v1->f0x10_64)), 0x7e15eef0) != 0) {
+    v1 = *(ptr_u *)&g_149df7ae0;
+    if ((uint8_t)sub_1402f4220(v1->f0xc_32, v1->f0x10_64, 0x7e15eef0) != 0) {
         if (a4 != 0) {
             ((struct class_14639a848 *)(v1))->sub_142f11860(0x7e15eef0); return;
         }

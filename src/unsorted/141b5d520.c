@@ -28,7 +28,7 @@ void sub_141b5d520(void *a1)
         if (*(uint32_u *)(v6 + 0x2b58) != 2) goto continue_b3;
         if ((uint8_t)sub_142f432a0(v6) != 0) goto continue_b3;
         local_38 = *(uint128_t *)(v6 + 0x2ad0);
-        if ((uint8_t)VCALL(a1, 22)(a1, &local_38)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 22))(a1, &local_38)   != 0) {
             sub_142f55fe0(v6);
         }
     continue_b3:

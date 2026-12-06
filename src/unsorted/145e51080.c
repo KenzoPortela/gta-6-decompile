@@ -32,7 +32,7 @@
 #include "unsorted/14559b350.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145e51080(void)
+int32_t sub_145e51080(void)
 {
     uint8_t local_48[32];
 
@@ -106,5 +106,5 @@ void sub_145e51080(void)
     *(uint64_u *)&g_14a95de10 = 127;
     *(uint64_u *)&g_14a95de18 = 0xffffffffffffffff;
     *(uint8_t *)&g_14a95de20 = 0;
-    return;
+    return 127;
 }

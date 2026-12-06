@@ -7,7 +7,7 @@
 #include "unsorted/141b67370.h"
 #include "unsorted/145282af0.h"
 
-int8_t sub_141b67a80(struct s_141b67a80_0 *a1, struct s_141b42800_1 *a2, uint64_t a3)
+void sub_141b67a80(struct s_141b67a80_0 *a1, struct s_141b42800_1 *a2, uint64_t a3)
 {
     uint32_t v1, v14, v16;
     void *v2, *v6, *v7, *v11, *v15;
@@ -16,7 +16,7 @@ int8_t sub_141b67a80(struct s_141b67a80_0 *a1, struct s_141b42800_1 *a2, uint64_
     uint128_t v13;
 
     if (a1->f0x8_32 == 0) {
-        return 0;
+        return;
     }
     v1 = a1->f0x30_32;
     v2 = (void *)a1->f0x38_64;
@@ -24,7 +24,7 @@ int8_t sub_141b67a80(struct s_141b67a80_0 *a1, struct s_141b42800_1 *a2, uint64_
     v4 = v2 + (v3 << 4);
     v5 = *(uint64_u *)v4;
     if (v5 == -1) {
-        return 0;
+        return;
     }
     v6 = (void *)a1->f0x10_64;
     v7 = (void *)a1->f0x20_64;
@@ -35,14 +35,14 @@ int8_t sub_141b67a80(struct s_141b67a80_0 *a1, struct s_141b42800_1 *a2, uint64_
         if (v9 == a3) {
             v10 = v5 << 5;
             v11 = v7 + v10;
-            v12 = ((int32_t (*)(FD_ANYARGS))sub_141b42800)(v11, a2,   &v13);
+            v12 = sub_141b42800(v11, a2,   &v13);
             if ((uint8_t)v12 != 0) {
                 v14 = *(uint32_u *)v11;
                 if ((v14 & 0x1e) >= 10) {
                     if ((v14 >> 9) & 1) {
                         v13 = sub_141a1bbd0(v11);
                     } else {
-                        ((uint64_t (*)(FD_ANYARGS))sub_145282af0)(v11,   &v13);
+                        sub_145282af0(v11,   &v13);
                     }
                 }
                 v15 = (void *)(a1->f0x28_64 + v10);
@@ -51,7 +51,7 @@ int8_t sub_141b67a80(struct s_141b67a80_0 *a1, struct s_141b42800_1 *a2, uint64_
                     if ((v16 >> 9) & 1) {
                         v13 = sub_141a1bbd0(v15);
                     } else {
-                        ((uint64_t (*)(FD_ANYARGS))sub_145282af0)(v15,   &v13);
+                        sub_145282af0(v15,   &v13);
                     }
                 }
                 v17 = (uint64_t)a1 + (v5 >> 6 << 3) + 64;
@@ -63,18 +63,16 @@ int8_t sub_141b67a80(struct s_141b67a80_0 *a1, struct s_141b42800_1 *a2, uint64_
                 if (v8 == NULL) {
                     v18 = v4->f0x8_64;
                     if (v18 != -1) {
-                        v18 = v18 << 4;
-                        v19 = (struct s_141b67a80_32 *)(a1->f0x38_64 + v18);
+                        v19 = (struct s_141b67a80_32 *)(a1->f0x38_64 + (v18 << 4));
                         v13 = *(uint128_u *)v19;
                         *(uint128_u *)v4 = v13;
                         v4 = v19;
                     }
                 } else {
-                    v18 = v4->f0x8_64;
-                    v8->f0x8_64 = v18;
+                    v8->f0x8_64 = v4->f0x8_64;
                 }
                 *(uint128_u *)v4 = v_eq32x4(v13, v13);
-                return 1;
+                return;
             }
         }
         v3 = v4->f0x8_64;
@@ -84,5 +82,5 @@ int8_t sub_141b67a80(struct s_141b67a80_0 *a1, struct s_141b42800_1 *a2, uint64_
         v8 = v4;
         v4 = v20;
     }
-    return 0;
+    return;
 }

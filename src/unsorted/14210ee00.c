@@ -175,11 +175,11 @@ int32_t sub_14210ee00(struct s_14210ee00_0 *a1, struct s_14210ee00_1 *a2, void *
                         a4 = NULL;
                         return (uint64_t)a4;
                     }
+                    a4 = (void *)(((uint64_t)v14 & 0xffffffffffffff00) | 1);
                     if ((v22->f0x8b_8 & 0x40) == 0) {
                         a4 = NULL;
                         return (uint64_t)a4;
                     }
-                    a4 = (void *)(((uint64_t)v14 & 0xffffffffffffff00) | 1);
                     return (uint64_t)a4;
                 }
                 if (v1 != 160) {

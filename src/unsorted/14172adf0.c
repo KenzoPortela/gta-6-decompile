@@ -8,11 +8,12 @@
 #include "unsorted/14172aeb0.h"
 #include "unsorted/144efb860.h"
 
-void sub_14172adf0(struct s_14172adf0_0 *a1)
+void *sub_14172adf0(struct s_14172adf0_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_14172adf0_32 *v2;
     struct s_14172adf0_34 *v5;
+    void *v6;
     uint64_t local_30;
     uint128_t local_28;
 
@@ -29,8 +30,9 @@ void sub_14172adf0(struct s_14172adf0_0 *a1)
     }
     v5 = *(ptr_u *)(v2->f0x10_64 + 0x3b30);
     sub_14172ae90(v5->f0x8_64, v5->f0x10_64, &local_28);
-    *(uint128_u *)a1->f0x8_64 = local_28;
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint128_u *)v6 = local_28;
+    return v6;
 }
 
 void sub_14172ae90(struct s_144efb860_0 *a1, void *a2, void *a3)

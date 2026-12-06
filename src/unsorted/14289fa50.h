@@ -23,6 +23,7 @@ _Static_assert(sizeof(struct s_14289fa50_0) == 24, "");
 
 struct s_14289fa50_0;
 
+extern const uint8_t g_1467513a8[];
 extern const uint8_t g_1467513d4[];
 extern uint8_t g_1478b25d4;
 extern uint64_t g_1478b2c30;
@@ -35,7 +36,7 @@ extern uint32_t g_1478b2cc0;
 extern uint32_t g_1478b2cc4;
 
 int8_t sub_14289fa50(struct s_14289fa50_0 *a1);
-int32_t sub_14289fc20(void);
+void sub_14289fc20(void);
 __regs_t sub_14289fc60(void);
 int32_t sub_14289fd50(void);
 uint64_t sub_14289fd90(void);

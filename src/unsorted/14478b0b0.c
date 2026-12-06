@@ -13,7 +13,7 @@ __regs_t sub_14478b0b0(struct s_14478b0b0_0 *a1, struct s_14478b0b0_1 *a2)
 
     v1 = (struct s_14478b0b0_0 *)a2->f0x60_64;
     if (v1 != NULL) {
-        ((void (*)(FD_ANYARGS))sub_144ea36f0)(v1,   &xmm0,   &rax);
+        sub_144ea36f0(v1,   &xmm0,   &rax);
         a2->f0x60_64 = 0;
     }
     if (a1 != NULL) {

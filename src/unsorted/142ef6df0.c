@@ -14,7 +14,7 @@ int32_t sub_142ef6df0(struct s_142ef6df0_0 *a1, void *a2)
     struct s_142ef6df0_34 *v2;
     uint32_t v3, v4;
     void *v5;
-    uint64_t v6, v7;
+    uint64_t v6, v7, v8;
 
     v1 = *(ptr_u *)(*(uint64_u *)a2 + 16);
     v2 = (struct s_142ef6df0_34 *)sub_1405e63c0(v1->f0x18_32, v1->f0x20_64, a1->f0x20_32);
@@ -27,13 +27,14 @@ int32_t sub_142ef6df0(struct s_142ef6df0_0 *a1, void *a2)
         return v3;
     }
     v5 = (void *)v2->f0x8_64;
-    v6 = 0;
+    v6 = (uint64_t)v4 << 3;
+    v7 = 0;
     for (;;) {
-        v7 = sub_14019bad0(*(uint32_u *)(v5 + v6));
-        if (v7 == 0) break;
-        if ((uint8_t)VCALL(a1, 19)(a1, a2, v7)   == 0) break;
-        v6 = v6 + 8;
-        if ((uint64_t)v4 << 3 == v6) {
+        v8 = sub_14019bad0(*(uint32_u *)(v5 + v7));
+        if (v8 == 0) break;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 19))(a1, a2, v8)   == 0) break;
+        v7 = v7 + 8;
+        if (v6 == v7) {
             return v3;
         }
     }

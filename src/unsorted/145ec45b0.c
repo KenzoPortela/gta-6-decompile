@@ -16,7 +16,7 @@ void sub_145ec45b0(void)
         return;
     }
     if (*(uint32_u *)&g_147c1efc8 == 0) {
-        sub_142bf17d0();
+        sub_142bf17d0(0);
         v1 = *(uint32_u *)&g_147c1efcc;
         if (v1 == 1) {
             *(uint32_u *)&g_147c1efcc = 1;

@@ -34,11 +34,13 @@ struct class_1461abe30 * ctor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461abe30) == 45, "");
 
+struct class_1461ac030;
+
 extern const uint8_t g_1461abf28[];
 extern const uint8_t g_1461abf38[];
 extern const uint8_t g_1461ac030[];
 
-void sub_1417887b0(void);
+struct class_1461ac030 *sub_1417887b0(void);
 
 #ifdef __cplusplus
 }

@@ -4,7 +4,7 @@
 
 uint64_t sub_14026b0d0(struct s_14026b0d0_0 *a1, void *a2)
 {
-    float v1, v6;
+    float v1, v6, v7;
     uint128_t v2, v3, v4;
     uint8_t v5;
 
@@ -19,13 +19,14 @@ uint64_t sub_14026b0d0(struct s_14026b0d0_0 *a1, void *a2)
     }
     v4 = v_shuffle64x2(v2, v2, 1, 2);
     v5 = a1->f0x40_8;
-    if (__builtin_expect(!!(v5 > 1), 0)) {
+    v6 = f32_max_x86(as_f32((uint32_t)(v4 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v4));
+    if (v5 > 1) {
         if (v5 != 2) {
             return 0;
         }
-        v6 = a1->f0x18_f32 * 0.5f;
+        v7 = a1->f0x18_f32 * 0.5f;
     } else {
-        v6 = a1->f0x24_f32;
+        v7 = a1->f0x24_f32;
     }
-    return v6 > f32_max_x86(as_f32((uint32_t)(v4 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v4));
+    return v7 > v6;
 }

@@ -6,18 +6,18 @@
 #include "unsorted/1402191e0.h"
 #include "unsorted/144e6d7e0.h"
 
-void sub_1439aab90(void *a1)
+uint64_t sub_1439aab90(void *a1)
 {
     uint64_t v1;
     struct s_1400b25e0_0 *v2;
 
     v1 = sub_144e6ea40(*(uint32_u *)(*(uint64_u *)a1 + 156));
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = (struct s_1400b25e0_0 *)sub_144e6e9f0(v1);
     sub_1402191e0(v2, 0x2e5e37fd);
     sub_1402191e0(v2, 0x4c8938f6);
     sub_1400b25e0(v2, 0xc6511142);
-    sub_1400b25e0(v2, 0xe4056426); return;
+    return sub_1400b25e0(v2, 0xe4056426);
 }

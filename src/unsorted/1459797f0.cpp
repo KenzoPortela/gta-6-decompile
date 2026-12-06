@@ -8,17 +8,17 @@ struct class_14647aaa0 *class_14647aaa0::ctor(uint64_t a2, struct s_1459797f0_2 
 {
     uint8_t v1;
     float v2;
-    uint32_t v3;
+    uint32_t v3, v4;
 
     v1 = a5;
-    this->vt = ((struct class_14647aaa0_vtbl *)((void *)&g_14647aaa0));
-    sub_145071840(((struct s_1400ff690_0 *)(((char *)((void *)this)) + 16)));
-    *(uint64_u *)(((char *)((void *)this)) + 80) = 0x7f8000007f800000;
-    *(uint64_u *)(((char *)((void *)this)) + 88) = 0x7f8000007f800000;
+    this->vt = (void *)&g_14647aaa0;
+    sub_145071840((void *)this + 16);
+    *(uint64_u *)((void *)this + 80) = 0x7f8000007f800000;
+    *(uint64_u *)((void *)this + 88) = 0x7f8000007f800000;
     this->f0x60_64 = 0xa4ca1326;
     this->f0x68_32 = 0xffffffff;
-    *(v256_u *)(((char *)((void *)this)) + 112) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 144) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 112) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 144) = v256(0, 0, 0, 0);
     this->f0xb0_64 = (uint64_t)a3;
     this->f0xb8_64 = a2;
     this->f0xc0_f32 = a4;
@@ -32,9 +32,9 @@ struct class_14647aaa0 *class_14647aaa0::ctor(uint64_t a2, struct s_1459797f0_2 
     if (!(1e-6f > f32_max_x86(as_f32(as_u32(v2) ^ 0x80000000), v2))) {
         this->f0xc0_f32 = f32_fma(v2, 0.017453292f, a4);
     }
-    v3 = *(uint32_u *)&g_148ef9ac0 + 1;
-    *(uint32_u *)&g_148ef9ac0 = v3;
-    this->f0xd0_32 = v3;
+    v3 = atomic_add32((uint64_t)&g_148ef9ac0, 1);
+    v4 = v3 + 1;
+    this->f0xd0_32 = v4;
     this->sub_145979930();
     this->sub_145979910();
     return this;

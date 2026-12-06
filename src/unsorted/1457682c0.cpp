@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1457682c0.h"
 #include "unsorted/1415294b0.h"
-#include "unsorted/1428c0fd0.h"
+#include "unsorted/14288d830.h"
 #include "unsorted/144f66800.h"
 
 int8_t class_146540c90::vf0(uint64_t a2)
@@ -13,35 +13,35 @@ int8_t class_146540c90::vf0(uint64_t a2)
     uint8_t local_b8[116];
 
     *(uint32_u *)local_b8 = 24;
-    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(11, "AmbientObjectiveId",   &v1);
+    sub_144f66800(11, "AmbientObjectiveId",   &v1);
     *(uint64_u *)&local_b8[8] = v1;
     *(uint32_u *)&local_b8[16] = 0;
     *(uint32_u *)&local_b8[24] = 12;
-    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(11, "_state",   &v2);
+    sub_144f66800(11, "_state",   &v2);
     *(uint64_u *)&local_b8[32] = v2;
     *(uint32_u *)&local_b8[40] = 0;
     *(uint32_u *)&local_b8[48] = 12;
-    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(11, "TaskId",   &v3);
+    sub_144f66800(11, "TaskId",   &v3);
     *(uint64_u *)&local_b8[56] = v3;
     *(uint32_u *)&local_b8[64] = 0;
     *(uint32_u *)&local_b8[72] = 12;
-    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(11, "TaskState",   &v4);
+    sub_144f66800(11, "TaskState",   &v4);
     *(uint64_u *)&local_b8[80] = v4;
     *(uint32_u *)&local_b8[88] = 0;
     *(uint32_u *)&local_b8[96] = 12;
-    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(11, "ActivationTime",   &v5);
+    sub_144f66800(11, "ActivationTime",   &v5);
     *(uint64_u *)&local_b8[104] = v5;
     *(uint32_u *)&local_b8[112] = 0;
-    v6 = this->sub_1457683f0(((uint64_t)(local_b8)), a2);
+    v6 = this->sub_1457683f0(local_b8, a2);
     *(uint32_u *)local_e8 = 24;
-    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(11, "GiverId",   &v7);
+    sub_144f66800(11, "GiverId",   &v7);
     *(uint64_u *)&local_e8[8] = v7;
     *(uint32_u *)&local_e8[16] = 0;
     *(uint32_u *)&local_e8[24] = 12;
-    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(11, "IsUnlocked",   &v8);
+    sub_144f66800(11, "IsUnlocked",   &v8);
     *(uint64_u *)&local_e8[32] = v8;
     *(uint32_u *)&local_e8[40] = 0;
-    v9 = (uint8_t)this->sub_145768490(((uint64_t)(local_e8)), a2) & (uint8_t)v6;
+    v9 = (uint8_t)this->sub_145768490(local_e8, a2) & (uint8_t)v6;
     return v9;
 }
 
@@ -57,7 +57,7 @@ uint64_t class_146540c90::sub_1457683f0(uint64_t a2, uint64_t a3)
 
 uint64_t class_146540c90::sub_145768420(uint32_t a2, uint64_t a3, uint64_t a4)
 {
-    if ((uint8_t)sub_145768470(((void *)(this->f0x18_64)), a2) != 0) {
+    if ((uint8_t)sub_145768470(this->f0x18_64, a2) != 0) {
         return 0;
     }
     return this->vt->vf1(this, a2, a3, a4);

@@ -194,7 +194,7 @@ int32_t sub_144a60720(struct s_144a60720_0 *a1, void *a2, uint128_t a3, void *a4
         *(uint16_u *)&local_a8[33] = 0;
         sub_1451bb950(a1, local_a8);
         v3 = (float)*(int32_u *)&local_a8[52] + *(float_u *)&local_a8[64];
-        ((uint64_t (*)(FD_ANYARGS))sub_144f4a750)(a1, insert128(__clobbered_xmm3, as_u32(v3), 0, 32), 1,   &v4);
+        sub_144f4a750(a1, insert128(__clobbered_xmm3, as_u32(v3), 0, 32), 1,   &v4);
         v5 = ((uint64_t)local_a8 & 0xffffffffffffff00) | (uint8_t)!(as_f32((uint32_t)a3) > as_f32((uint32_t)v4));
         if (as_f32((uint32_t)a3) > as_f32((uint32_t)v4)) {
             return v5;

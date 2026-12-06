@@ -8,7 +8,7 @@ void *class_146399310::vf65(void *a2)
 {
     void *v1;
 
-    v1 = ((char *)((void *)this)) + 0x2fe0;
+    v1 = (void *)this + 0x2fe0;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v1)) & 7) != 0) {
         *(uint128_t *)a2 = *(uint128_t *)v1;
     } else {
@@ -19,6 +19,6 @@ void *class_146399310::vf65(void *a2)
 
 void *class_146398d60::vf65(void *a2)
 {
-    *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 0x2ae0);
+    *(uint128_t *)a2 = *(uint128_t *)((void *)this + 0x2ae0);
     return a2;
 }

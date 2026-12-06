@@ -55,7 +55,7 @@ int8_t sub_1452f1b90(uint64_t a1, void *a2, struct s_1452f1b90_2 *a3, void *a4, 
 void sub_1452f1c40(void *a1, void *a2, void *a3, struct s_1452f1c90_3 *a4, uint64_t a5);
 void sub_1452f1c90(void *a1, void *a2, void *a3, struct s_1452f1c90_3 *a4, uint64_t a5);
 void sub_1452f1de0(struct s_1452f1de0_0 *a1, int32_t a2, void *a3);
-void sub_1452f2030(struct s_1452f2030_0 *a1);
+uint64_t sub_1452f2030(struct s_1452f2030_0 *a1);
 int32_t sub_1452f2040(struct s_1452f2040_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
 void *sub_1452f2120(struct s_1452f2120_0 *a1, void *a2);
 int32_t sub_1452f22b0(void *a1, void *a2, struct s_1452f22b0_2 *a3, struct s_1452f22b0_3 *a4, uint64_t a5, uint64_t a6);

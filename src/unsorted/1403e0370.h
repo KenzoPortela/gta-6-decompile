@@ -39,9 +39,7 @@ _Static_assert(sizeof(struct s_1403e0370_0) == 49, "");
 struct s_1403e0370_0;
 struct s_1403e0310_0;
 
-extern const uint8_t g_146752a00[];
-
-uint64_t sub_1403e0370(struct s_1403e0370_0 *a1, struct s_1403e0370_1 *a2);
+void sub_1403e0370(struct s_1403e0370_0 *a1, struct s_1403e0370_1 *a2);
 
 #ifdef __cplusplus
 }

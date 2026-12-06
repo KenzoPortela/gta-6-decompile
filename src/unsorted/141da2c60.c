@@ -22,5 +22,5 @@ void sub_141da2c60(void *a1)
     v3 = *(ptr_u *)&g_14aa27b60;
     *(uint16_u *)&g_14aa27b68 = v2 + 1;
     *(ptr_u *)(v3 + ((uint64_t)(uint16_t)v2 << 3)) = a1;
-    sub_144d9dab0(&g_14aa27b40); return;
+    sub_144d9dab0(&g_14aa27b40, __noarg); return;
 }

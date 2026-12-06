@@ -40,7 +40,7 @@ extern const uint8_t g_14651ef70[];
 extern const uint8_t g_1465200d0[];
 
 uint64_t sub_145ac2820(void *a1, uint64_t a2, uint32_t a3, struct class_14651ef70 *a4);
-void sub_145ac28e0(struct s_145ac28e0_0 *a1, uint64_t a2, struct s_145ac28e0_2 *a3);
+uint64_t sub_145ac28e0(struct s_145ac28e0_0 *a1, uint64_t a2, struct s_145ac28e0_2 *a3);
 void sub_145ac2930(struct s_145ac2930_0 *a1, uint64_t a2);
 void sub_145ac2950(int32_t a1, struct s_145ac2950_1 *a2, uint64_t a3);
 void sub_145ac2bf0(struct s_145ac2bf0_0 *a1, uint32_t a2);

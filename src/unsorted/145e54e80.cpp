@@ -8,7 +8,7 @@
 #include "unsorted/142425c90.h"
 #include "unsorted/1452713f0.h"
 
-void class_146629ee0::vf2()
+int32_t class_146629ee0::vf2()
 {
     struct s_145e54e80_32 *v1;
 
@@ -29,5 +29,5 @@ void class_146629ee0::vf2()
     this->f0x2ea0_32 = 1;
     this->f0x2578_32 = 0xbf800000;
     this->f0x2e98_32 = 0x3f800000;
-    return;
+    return 1;
 }

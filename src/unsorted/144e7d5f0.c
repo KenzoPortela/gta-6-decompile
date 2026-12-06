@@ -6,35 +6,35 @@
 void *sub_144e7d5f0(struct s_144e7d5f0_0 *a1, uint64_t a2)
 {
     uint32_t v1;
-    uint64_t v2, v3, v4, v5, v7, v8, v9;
-    void *v6;
+    uint64_t v2, v3, v4, v5, v6, v8, v9, v10;
+    void *v7;
 
     v1 = (uint32_t)(a2 + a1->f0x20_32 + 15) >> (a1->f0x1c_8 & 0x1f);
-    v2 = 0;
+    v2 = (int64_t)(INT64_MIN) >> ((uint8_t)(v1 - 1) & 0x3f);
+    v3 = 0;
     for (;;) {
-        v3 = a1->f0x8_64 + (v2 << 3);
-        v4 = *(uint64_u *)v3;
-        v5 = sub_144e7d6a0(v4, v1);
-        if (v5 == 64) {
-            v2 = v2 + 1;
-            if (v2 >= a1->f0x18_32) {
-                v6 = NULL;
+        v4 = a1->f0x8_64 + (v3 << 3);
+        v5 = *(uint64_u *)v4;
+        v6 = sub_144e7d6a0(v5, v1);
+        if (v6 == 64) {
+            v3 = v3 + 1;
+            if (v3 >= a1->f0x18_32) {
+                v7 = NULL;
                 break;
             }
         } else {
-            v7 = (uint64_t)((int64_t)(INT64_MIN) >> ((uint8_t)(v1 - 1) & 0x3f)) >> ((uint8_t)v5 & 0x3f);
-            v8 = *(uint64_u *)v3;
-            *(uint64_u *)v3 = v4 == v8 ? ~v7 & v4 : v8;
-            if (v4 == v8) {
-                v9 = a1->f0x0_64 + ((v5 | (v2 << 6)) << (a1->f0x1c_8 & 0x3f));
-                *(uint64_u *)v9 = v2;
-                *(uint64_u *)(v9 + 8) = v7;
-                v6 = (void *)(v9 + 16);
+            v8 = v2 >> ((uint8_t)v6 & 0x3f);
+            v9 = atomic_cas64(v4, v5, ~v8 & v5);
+            if (v5 == v9) {
+                v10 = a1->f0x0_64 + ((v6 | (v3 << 6)) << (a1->f0x1c_8 & 0x3f));
+                *(uint64_u *)v10 = v3;
+                *(uint64_u *)(v10 + 8) = v8;
+                v7 = (void *)(v10 + 16);
                 break;
             }
         }
     }
-    return v6;
+    return v7;
 }
 
 uint64_t sub_144e7d6a0(uint64_t a1, uint64_t a2)

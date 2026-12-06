@@ -14,7 +14,7 @@ int8_t sub_14038e820(struct s_14038e820_0 *a1, struct s_144d9e2f0_0 *a2)
 {
     struct s_14038e820_32 *v1;
     struct s_14038e820_33 *v2;
-    uint64_t v3, v4, v5;
+    uint64_t v3, v4, v5, v6, v7;
     uint8_t local_40[32];
 
     v1 = (struct s_14038e820_32 *)a1->f0x18_64;
@@ -24,13 +24,15 @@ int8_t sub_14038e820(struct s_14038e820_0 *a1, struct s_144d9e2f0_0 *a2)
         return 1;
     }
     v3 = v2->f0x8_64;
-    v4 = (uint64_t)v2->f0x4_32 & 0x7fffffff;
-    if (v4 == 0) {
+    v4 = v3 != 1 ? v3 + (uint64_t)v2 + 8 : 0;
+    v5 = (uint64_t)v2->f0x4_32 & 0x7fffffff;
+    if (v5 == 0) {
         return 1;
     }
-    v5 = 0;
+    v6 = v5 << 2;
+    v7 = 0;
     do {
-        if (*(uint32_u *)((v3 != 1 ? v3 + (uint64_t)v2 + 8 : 0) + v5) == 0xde7ecd51) {
+        if (*(uint32_u *)(v4 + v7) == 0xde7ecd51) {
             *(uint64_u *)local_40 = a1->f0x10_64;
             *(ptr_u *)&local_40[8] = (void *)sub_1407a9d80;
             *(ptr_u *)&local_40[16] = (void *)sub_1401167b0;
@@ -39,7 +41,7 @@ int8_t sub_14038e820(struct s_14038e820_0 *a1, struct s_144d9e2f0_0 *a2)
             v1->f0x135_8 = 1;
             return 1;
         }
-        v5 = v5 + 4;
-    } while (v4 << 2 != v5);
+        v7 = v7 + 4;
+    } while (v6 != v7);
     return 1;
 }

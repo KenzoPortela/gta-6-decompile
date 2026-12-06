@@ -11,7 +11,7 @@ void sub_1415097b0(struct s_141509810_0 *a1, struct s_1415097b0_1 *a2)
     uint32_t v1;
 
     sub_140004b40(&g_149df78b0);
-    v1 = (uint32_t)((fn_t)a2->f0x78_64)(((uint64_t)a2 + 103) & 0xfffffffffffffff0, a2->f0x4_32);
+    v1 = ((uint32_t (*)(FD_ANYARGS))((fn_t)a2->f0x78_64))(((uint64_t)a2 + 103) & 0xfffffffffffffff0, a2->f0x4_32);
     if (v1 != 2) {
         if (v1 == 1) {
             sub_141509810(a1, a2);

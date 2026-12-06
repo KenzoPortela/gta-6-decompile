@@ -22,16 +22,17 @@
 #include "unsorted/144f54fe0.h"
 #include "unsorted/145524260.h"
 
-void class_146282220::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *a3)
+struct s_1408876e0_36 *class_146282220::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *a3)
 {
     struct s_145b62f40_32 *v1;
     struct s_145b62f40_33 *v2;
     bool v3;
     struct s_145b62f40_34 *v4;
     uint32_t v5, v6, v12, v13, v14, v15, v16, v17, v18, v19;
-    struct s_145b62f40_35 *v7, *v8;
-    struct s_145524260_0 *v9, *v10;
+    struct s_145b62f40_35 *v7, *v9;
+    struct s_145524260_0 *v8, *v10;
     struct s_145b62f40_36 *v11;
+    struct s_140887c70_1 *v20;
     uint32_t local_48;
     uint32_t local_44;
 
@@ -81,12 +82,12 @@ L_b26:
     v7 = (struct s_145b62f40_35 *)sub_1414fc240(v1->f0x9c_32, 0);
     if (v7 == NULL || v7->f0x30_8 != 2) {
         if (v2 != NULL) {
-            v8 = (struct s_145b62f40_35 *)sub_144e58940(v2->f0x9c_32);
-            v9 = ((struct s_142b7ddb0_1 *)(((char *)((void *)a2)) + 288));
-            sub_145524260(v9, v8);
+            v8 = (void *)a2 + 288;
+            v9 = (struct s_145b62f40_35 *)sub_144e58940(v2->f0x9c_32);
+            sub_145524260(v8, v9);
         }
     } else {
-        v10 = ((struct s_142b7ddb0_1 *)(((char *)((void *)a2)) + 288));
+        v10 = (void *)a2 + 288;
         sub_145524260(v10, v7);
     }
     v11 = (struct s_145b62f40_36 *)sub_144de7c70(a2->f0x130_32);
@@ -100,7 +101,7 @@ L_b26:
     }
 L_b12:
     sub_140886cc0(a3, v1);
-    sub_145524260(((struct s_142b7ddb0_1 *)(((char *)((void *)a2)) + 264)), v1);
+    sub_145524260((void *)a2 + 264, v1);
     a2->f0xe3_8 = a2->f0xe3_8 | 8;
     v12 = a2->f0x16c_32 | 0x20;
     a2->f0x16c_32 = v12;
@@ -119,9 +120,9 @@ L_b12:
         a2->f0x16c_32 = v18 | v19;
     }
 L_b17:
-    sub_140886c70(a3, this->f0x130_32, this->f0x134_32);
+    v20 = (struct s_140887c70_1 *)sub_140886c70(a3, this->f0x130_32, this->f0x134_32);
     a2->f0xe2_8 = a2->f0xe2_8 & 0xfd;
-    return;
+    return v20;
 }
 
 int32_t sub_145b631e0(struct s_145b631e0_0 *a1, struct s_145b631e0_1 *a2)
@@ -135,7 +136,7 @@ int32_t sub_145b631e0(struct s_145b631e0_0 *a1, struct s_145b631e0_1 *a2)
     if ((a2->f0xed_8 & 1) == 0) {
         return 0;
     }
-    v1 = ((uint64_t)(sub_143018e90(a2)));
+    v1 = sub_143018e90(a2);
     if (v1 == 0) {
         return 0;
     }

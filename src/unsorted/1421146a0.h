@@ -10,9 +10,9 @@ extern "C" {
 #define s_1421146a0_35 s_14002c4f0_0
 
 
+struct class_146336e40;
 struct s_1421129a0_3;
 
-void class_146336e40__vf11(uint64_t a1, struct s_1421146a0_1 *a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

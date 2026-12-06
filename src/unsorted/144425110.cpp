@@ -36,12 +36,12 @@ uint64_t class_146604b50::vf4(struct s_14004dc20_0 *a2)
     }
     v4 = (struct s_144425110_34 *)v3->f0x11e8_64;
     if (v4 != NULL) {
-        class_1461bf888__ctor_5((struct class_1461bf888 *)local_c8);
+        ((struct class_1461bf888 *)((struct class_1461bf888 *)local_c8))->ctor_5();
         if ((uint8_t)sub_145156580(v4->f0x26f0_32, (__clobbered_rdx & 0xffffffffffffff00) | v4->f0x2760_8, *(uint32_u *)&local_c8[64], *(uint32_u *)&local_c8[88]) != 0) {
             v5 = v4->f0x2810_f32;
-            local_e8 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+            local_e8 = *(uint128_t *)((void *)v1 + 112);
             sub_144dc3790(&local_e8, local_c8);
-            sub_14022bfc0(((char *)((void *)v4)) + 9104, &local_d8);
+            sub_14022bfc0((void *)v4 + 9104, &local_d8);
             v6 = v_fsub32x4(*(uint128_t *)local_c8, local_d8);
             v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
             v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));

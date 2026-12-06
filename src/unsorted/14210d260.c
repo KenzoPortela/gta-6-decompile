@@ -46,12 +46,15 @@ void sub_14210d260(struct class_146663950 *a1)
         v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
         if (v7 != NULL) {
             v8 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));
-            if (((v8 >> 17) & 0x3ff) == v4 >> 22 && (v9 = v7->f0x30_32, (v8 & v9) == v9)) {
-                v10 = (void *)v7->f0x0_64;
-                if (v10 != NULL) {
-                    v11 = (struct s_140c1c360_0 *)sub_14074ba60(*(uint32_u *)(v10 + (uint32_t)v6 * v7->f0x8_32 + 156));
-                    if (v11 != NULL) {
-                        sub_1437ebc00(v11);
+            if (((v8 >> 17) & 0x3ff) == v4 >> 22) {
+                v9 = v7->f0x30_32;
+                if ((v8 & v9) == v9) {
+                    v10 = (void *)v7->f0x0_64;
+                    if (v10 != NULL) {
+                        v11 = (struct s_140c1c360_0 *)sub_14074ba60(*(uint32_u *)(v10 + (uint32_t)v6 * v7->f0x8_32 + 156));
+                        if (v11 != NULL) {
+                            sub_1437ebc00(v11);
+                        }
                     }
                 }
             }

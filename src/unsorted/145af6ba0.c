@@ -54,7 +54,7 @@ uint64_t sub_145af6ba0(struct s_145af6ba0_0 *a1)
         v7 = (struct s_141d40f90_0 *)a1->f0x818_64;
         if (v7 != NULL) {
             sub_14236ed60(v7);
-            sub_144d9c130(v7);
+            sub_144d9c130(v7, 120);
         }
         v8 = (struct s_141d40f90_0 *)sub_144f97130(120);
         sub_141c86e30(v8);
@@ -69,7 +69,7 @@ uint64_t sub_145af6ba0(struct s_145af6ba0_0 *a1)
         v9 = (struct s_141d40f90_0 *)a1->f0x820_64;
         if (v9 != NULL) {
             sub_14236ed60(v9);
-            sub_144d9c130(v9);
+            sub_144d9c130(v9, 120);
         }
         v10 = (struct s_141d40f90_0 *)sub_144f97130(120);
         sub_141c86e30(v10);

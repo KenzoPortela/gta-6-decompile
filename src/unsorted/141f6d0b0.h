@@ -20,7 +20,7 @@ extern "C" {
 extern uint8_t g_14ab46240[];
 extern uint32_t g_14ab4626c;
 
-float sub_141f6d0b0(void);
+void sub_141f6d0b0(void);
 void sub_141f6d270(void);
 void sub_141f6d380(void);
 

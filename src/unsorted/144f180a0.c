@@ -6,9 +6,9 @@ void sub_144f180a0(void *a1, void *a2, void *a3, uint32_t a4, uint8_t a5, uint8_
 {
     uint8_t v1;
     uint16_t v2, v6;
-    void *v3, *v5, *v8;
-    uint32_t v4, v12, v13, v14;
-    uint64_t v7, v9, v10, v11;
+    void *v3, *v5, *v9;
+    uint32_t v4, v7, v13, v14, v15;
+    uint64_t v8, v10, v11, v12;
 
     v1 = a6;
     if (a5 != 0) {
@@ -38,26 +38,27 @@ void sub_144f180a0(void *a1, void *a2, void *a3, uint32_t a4, uint8_t a5, uint8_
     }
     v6 = *(uint16_u *)v3;
     if (v6 != 0) {
-        v7 = 0;
+        v7 = (uint32_t)v6 << 4;
+        v8 = 0;
         do {
-            v8 = v3 + v7;
-            v9 = *(uint16_u *)(v8 + 8);
-            v10 = *(uint16_u *)(v8 + 12);
-            v11 = *(uint16_u *)(v8 + 16);
-            v7 = v7 + 16;
-            v12 = *(uint32_u *)(a2 + ((uint64_t)*(uint16_u *)(v8 + 6) << 2));
-            v13 = *(uint32_u *)(a2 + ((uint64_t)*(uint16_u *)(v8 + 10) << 2));
-            v14 = *(uint32_u *)(a2 + ((uint64_t)*(uint16_u *)(v8 + 14) << 2));
-            *(uint32_u *)(a1 + ((uint64_t)*(uint16_u *)(v8 + 4) << 2)) = *(uint32_u *)(a2 + ((uint64_t)*(uint16_u *)(v8 + 2) << 2));
-            *(uint32_u *)(a1 + (v9 << 2)) = v12;
+            v9 = v3 + v8;
+            v10 = *(uint16_u *)(v9 + 8);
+            v11 = *(uint16_u *)(v9 + 12);
+            v12 = *(uint16_u *)(v9 + 16);
+            v8 = v8 + 16;
+            v13 = *(uint32_u *)(a2 + ((uint64_t)*(uint16_u *)(v9 + 6) << 2));
+            v14 = *(uint32_u *)(a2 + ((uint64_t)*(uint16_u *)(v9 + 10) << 2));
+            v15 = *(uint32_u *)(a2 + ((uint64_t)*(uint16_u *)(v9 + 14) << 2));
+            *(uint32_u *)(a1 + ((uint64_t)*(uint16_u *)(v9 + 4) << 2)) = *(uint32_u *)(a2 + ((uint64_t)*(uint16_u *)(v9 + 2) << 2));
             *(uint32_u *)(a1 + (v10 << 2)) = v13;
             *(uint32_u *)(a1 + (v11 << 2)) = v14;
-        } while ((uint32_t)v6 << 4 != (uint32_t)v7);
+            *(uint32_u *)(a1 + (v12 << 2)) = v15;
+        } while (v7 != (uint32_t)v8);
     }
     return;
 }
 
-uint128_t sub_144f181e0(void *a1, uint32_t a2)
+void sub_144f181e0(void *a1, uint32_t a2)
 {
     uint128_t xmm0;
     uint128_t ymm0h;
@@ -66,7 +67,7 @@ uint128_t sub_144f181e0(void *a1, uint32_t a2)
 
     if (a2 < 16) {
         sfence();
-        return xmm0;
+        return;
     }
     v1 = a2 >> 4;
     if (((uint8_t)(uint64_t)a1 & 0x1f) == 0) {
@@ -101,14 +102,11 @@ uint128_t sub_144f181e0(void *a1, uint32_t a2)
             }
         }
     }
-    if (v2 != 0) {
-        xmm0 = v_eq32x4(xmm0, xmm0);
-        do {
-            *(uint128_t *)a1 = xmm0;
-            a1 = a1 + 16;
-            v2 = v2 - 1;
-        } while (v2 != 0);
+    while (v2 != 0) {
+        *(uint128_t *)a1 = v_eq32x4(xmm0, xmm0);
+        a1 = a1 + 16;
+        v2 = v2 - 1;
     }
     sfence();
-    return xmm0;
+    return;
 }

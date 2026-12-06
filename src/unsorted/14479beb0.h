@@ -64,8 +64,8 @@ extern "C" {
 #define s_14479beb0_101 s_1400065c0_32
 #define s_14479beb0_102 s_140002320_36
 #define s_14479beb0_103 s_140001440_34
+#define s_14479e4f0_16 s_140395ba0_32
 #define s_14479e4f0_32 s_140001440_32
-#define s_14479e4f0_33 s_140395ba0_32
 #define s_14479e520_1 s_14002c4f0_0
 #define s_14479e520_32 s_140001550_32
 #define s_14479e520_34 s_140003a10_33
@@ -146,6 +146,7 @@ _Static_assert(sizeof(struct s_14479e520_0) == 24, "");
 struct class_146336eb0;
 struct s_1400016d0_33;
 struct s_1402529b0_3;
+struct s_140395ba0_32;
 struct s_14479e520_0;
 struct s_14002c4f0_0;
 struct s_1400016d0_33;
@@ -164,7 +165,7 @@ extern uint64_t g_149e48980;
 extern uint64_t g_149e489a0;
 extern uint32_t g_14a9adae8;
 
-void sub_14479e4f0(void *a1);
+struct s_14479e4f0_16 *sub_14479e4f0(void *a1);
 void sub_14479e520(struct s_14479e520_0 *a1, struct s_14479e520_1 *a2, struct s_140dd72d0_1 *a3);
 uint64_t sub_14479e7a0(struct s_14479e7a0_0 *a1);
 

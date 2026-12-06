@@ -10,7 +10,7 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/14536b340.h"
 
-void class_1465e2240::vf4(void *a2)
+uint64_t class_1465e2240::vf4(void *a2)
 {
     void *v1;
     struct s_140bc6e50_32 *v2;
@@ -19,18 +19,18 @@ void class_1465e2240::vf4(void *a2)
     struct s_140bc6e50_33 *v5;
     struct s_140bc6e50_34 *v6;
 
-    v1 = ((char *)((void *)this)) + 32;
-    sub_140004b40(((struct s_140004b40_0 *)(v1)));
-    v2 = (struct s_140bc6e50_32 *)sub_14536b340(this->f0xc_32, ((void *)(this->f0x10_64)), a2);
+    v1 = (void *)this + 32;
+    sub_140004b40(v1);
+    v2 = (struct s_140bc6e50_32 *)sub_14536b340(this->f0xc_32, this->f0x10_64, a2);
     if (v2 != NULL) {
         v2->f0x8_32 = (v2->f0x8_32 & 0xffffffbe) + 1;
-        sub_144d9dab0(((struct s_140004b40_0 *)(v1))); return;
+        return sub_144d9dab0(v1);
     }
-    v3 = *(uint8_t *)(((char *)(a2)) + *(uint8_t *)&g_14a952378 + 192);
+    v3 = *(uint8_t *)(a2 + *(uint8_t *)&g_14a952378 + 192);
     if (v3 == 255) {
         v4 = 0;
     } else {
-        v5 = ((struct s_140bc6e50_33 *)(*(ptr_u *)(((char *)(a2)) + ((uint64_t)v3 << 3) + 16)));
+        v5 = *(ptr_u *)(a2 + ((uint64_t)v3 << 3) + 16);
         if (v5 == NULL) {
             v4 = 0;
         } else {
@@ -43,7 +43,7 @@ void class_1465e2240::vf4(void *a2)
         }
     }
     this->sub_140bc6fb0(a2, v4, 1, 0);
-    v2 = (struct s_140bc6e50_32 *)sub_14536b340(this->f0xc_32, ((void *)(this->f0x10_64)), a2);
+    v2 = (struct s_140bc6e50_32 *)sub_14536b340(this->f0xc_32, this->f0x10_64, a2);
     v2->f0x8_32 = (v2->f0x8_32 & 0xffffffbe) + 1;
-    sub_144d9dab0(((struct s_140004b40_0 *)(v1))); return;
+    return sub_144d9dab0(v1);
 }

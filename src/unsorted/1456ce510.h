@@ -32,7 +32,7 @@ struct s_1400016d0_33;
 struct s_14011d5f0_32;
 
 void sub_1456ce510(struct s_1456ce510_0 *a1, struct s_1456ce510_1 *a2);
-uint128_t sub_1456ce710(struct s_1456ce710_0 *a1, void *a2);
+void sub_1456ce710(struct s_1456ce710_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

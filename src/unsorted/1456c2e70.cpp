@@ -21,14 +21,20 @@ void sub_1456c2e70(struct class_146197d60 *a1)
     v1 = (struct s_1456c2e70_32 *)a1->f0x8_64;
     if ((v1->f0x10_8 & 4) == 0) {
         v2 = (struct s_1456c2e70_33 *)v1->f0x30_64;
-        for (; v2 != NULL; v2 = ((struct s_14047c8a0_33 *)(v3 & 0xfffffffffffffff8))) {
-            v3 = v2->f0x0_64;
-            if (((uint32_t)v3 & 7) != 2) continue;
-            if (v2->f0x11_8 == 255) break;
-            sub_1424744d0(a1); return;
+        if (v2 != NULL) {
+            for (;;) {
+                v3 = v2->f0x0_64;
+                if (((uint32_t)v3 & 7) == 2) break;
+                v2 = (struct s_1456c2e70_33 *)(v3 & 0xfffffffffffffff8);
+                if (v2 == NULL) goto L_b2;
+            }
+            if (v2->f0x11_8 != 255) {
+                sub_1424744d0(a1); return;
+            }
         }
     }
-    sub_1456c2ee0(((struct s_14047c8a0_0 *)(a1)));
+L_b2:
+    sub_1456c2ee0(a1);
     sub_144fb0380(v1);
     ((struct class_146197d60 *)(a1))->vf1(); return;
 }

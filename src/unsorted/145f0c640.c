@@ -4,9 +4,10 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140d61750.h"
 
-struct s_145f0c640_1 *sub_145f0c640(struct s_145f0c640_0 *a1, struct s_145f0c640_1 *a2)
+void sub_145f0c640(struct s_145f0c640_0 *a1, struct s_145f0c640_1 *a2)
 {
     void *v1, *v2;
+    uint32_t v3;
 
     v1 = (void *)a1 + ((uint64_t)(a1->f0x4_32 - 1) << 7);
     v2 = v1 + 16;
@@ -28,6 +29,6 @@ struct s_145f0c640_1 *sub_145f0c640(struct s_145f0c640_0 *a1, struct s_145f0c640
         *(v256_u *)((void *)a2 + 92) = *(v256_u *)(v1 + 108);
         a2->f0x7c_8 = *(uint8_t *)(v1 + 140);
     }
-    a1->f0x4_32 = a1->f0x4_32 - 1;
-    return a2;
+    v3 = atomic_add32((uint64_t)&a1->f0x4_32, 0xffffffff);
+    return;
 }

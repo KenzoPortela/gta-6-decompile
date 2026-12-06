@@ -12,7 +12,7 @@ int32_t class_14631d310::vf10()
     struct s_140e81040_0 *v1;
     uint32_t v2, v3;
 
-    v1 = (struct s_140e81040_0 *)sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x260_64)));
+    v1 = (struct s_140e81040_0 *)sub_1451dc190(this->f0x260_64);
     if (v1 == NULL) {
         v2 = 0;
     } else {

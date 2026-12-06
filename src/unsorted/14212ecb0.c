@@ -19,7 +19,7 @@ void sub_14212ecb0(struct s_14212ecb0_0 *a1, struct s_14212ecb0_1 *a2)
 
     v1 = (struct s_14212ecb0_32 *)a1->f0x8_64;
     v2 = sub_144f62e80(*(uint64_u *)(v1->f0x3b30_64 + 8));
-    v3 = *(uint32_u *)(v2 + ((int64_t)(int32_t)VCALL(a1, 1)(a1)   << 2) + 92);
+    v3 = *(uint32_u *)(v2 + ((int64_t)((int32_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1)   << 2) + 92);
     v4 = (struct s_14212ecb0_32 *)a1->f0x8_64;
     if (v3 == (uint32_t)sub_144e05fa0(v4->f0x8_64)) {
         v5 = 0;

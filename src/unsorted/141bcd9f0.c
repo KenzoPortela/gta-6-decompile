@@ -6,7 +6,7 @@
 #include "unsorted/144f86dc0.h"
 #include "unsorted/144f86de0.h"
 
-int32_t sub_141bcd9f0(void)
+void sub_141bcd9f0(void)
 {
     struct s_144f86de0_0 *v1;
     uint64_t v2, v3;
@@ -58,5 +58,5 @@ int32_t sub_141bcd9f0(void)
     *(uint64_u *)&g_14aa319e8 = 0xffffffff00000000;
     *(uint32_u *)&g_14aa319f8 = 0;
     *(uint32_u *)&g_14aa31a04 = 1000;
-    return 0;
+    return;
 }

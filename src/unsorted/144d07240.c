@@ -7,12 +7,13 @@
 #include "unsorted/1412c7770.h"
 #include "unsorted/144d19a20.h"
 
-void sub_144d07240(uint64_t a1, struct s_144d07240_1 *a2, struct s_144d07240_2 *a3, struct s_1412c7770_0 *a4)
+uint64_t sub_144d07240(uint64_t a1, struct s_144d07240_1 *a2, struct s_144d07240_2 *a3, struct s_1412c7770_0 *a4)
 {
     struct s_144d07240_32 *v1;
     struct s_144d07240_34 *v2;
     void *v3;
-    uint32_t v4;
+    uint64_t v4;
+    uint32_t v5;
     uint64_t local_38;
     uint64_t local_30;
     uint64_t local_28;
@@ -24,14 +25,14 @@ void sub_144d07240(uint64_t a1, struct s_144d07240_1 *a2, struct s_144d07240_2 *
     v3 = (void *)v2 + 72;
     local_28 = (uint64_t)v3;
     v2->f0x60_32 = v2->f0x60_32 + 1;
-    sub_144d19a20(*(uint64_u *)(*(uint64_u *)(v1->f0x28_64 + 152) + 56));
+    v4 = sub_144d19a20(*(uint64_u *)(*(uint64_u *)(v1->f0x28_64 + 152) + 56));
     if (a2->f0xb8_8 == 0) {
-        sub_1412c7770(a4, &local_28);
+        v4 = sub_1412c7770(a4, &local_28);
     }
-    v4 = v2->f0x60_32;
-    v2->f0x60_32 = v4 - 1;
-    if (v4 == 1) {
-        sub_140d0a190(v3, __noarg); return;
+    v5 = v2->f0x60_32;
+    v2->f0x60_32 = v5 - 1;
+    if (v5 == 1) {
+        return sub_140d0a190(v3, __noarg);
     }
-    return;
+    return v4;
 }

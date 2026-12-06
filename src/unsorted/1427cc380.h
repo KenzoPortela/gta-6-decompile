@@ -442,7 +442,7 @@ void sub_1427cda50(void);
 uint64_t sub_1427cda70(void);
 void sub_1427cdba0(void);
 void sub_1427cde40(void);
-void sub_1427ce260(void);
+uint64_t sub_1427ce260(void);
 void sub_1427ce280(void);
 void sub_1427ce470(void);
 void sub_1427ce700(void);

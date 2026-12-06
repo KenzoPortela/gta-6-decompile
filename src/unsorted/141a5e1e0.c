@@ -25,7 +25,7 @@ void sub_141a5e1e0(uint32_t a1, uint32_t a2)
 
     v1 = *(ptr_u *)&g_149e24970;
     sub_14193d060(local_48);
-    v2 = (uint8_t)VCALL(&v1->f0x18_64, 2)((void *)v1 + 24, local_48)   != 0 ? v1 : NULL;
+    v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(&v1->f0x18_64, 2))((void *)v1 + 24, local_48)   != 0 ? v1 : NULL;
     v3 = (struct s_141a5e1e0_33 *)sub_141541500(v2->f0x4b8_64, v2->f0x4c0_16, a1);
     if (v3 == NULL) {
         return;

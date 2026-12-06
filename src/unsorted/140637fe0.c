@@ -66,8 +66,8 @@ void sub_140637fe0(struct s_140637fe0_0 *a1)
     sub_1403dd990(local_1908, &g_14a020cb0, a1, 0);
     v4 = v3 == NULL;
     if (v4) {
-        sub_14053f620(local_1878);
-        sub_140638440(local_278);
+        ((struct s_14053f620_0 * (*)(FD_ANYARGS))sub_14053f620)(local_1878, 176);
+        ((struct s_140638440_0 * (*)(FD_ANYARGS))sub_140638440)(local_278, 176);
         sub_14053f630(local_278, 100.0f);
         sub_14053f610(local_278, 11);
         *(uint64_u *)local_18d8 = 0;

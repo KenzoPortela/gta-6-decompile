@@ -10,7 +10,7 @@ void sub_142cf01a0(void)
     int32_t v1, v4;
     void *v2;
     int64_t v3;
-    uint64_t v5, v6;
+    uint64_t v5, v6, v7;
 
     v1 = *(uint32_u *)&g_1469ece78;
     if (v1 > -1) {
@@ -34,11 +34,12 @@ void sub_142cf01a0(void)
     for (;;) {
         v6 = (uint32_t)v5;
         if (*(uint64_u *)(g_147c26c00 + v6 * 48) != 0) break;
+        v7 = (uint32_t)(v5 - 1);
         if ((int32_t)v5 < 1) {
             v6 = 0xffffffff;
             break;
         }
-        v5 = (uint32_t)(v5 - 1);
+        v5 = v7;
     }
     *(uint32_u *)&g_1469ece7c = v6;
     return;

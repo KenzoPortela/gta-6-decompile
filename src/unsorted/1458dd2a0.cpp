@@ -8,22 +8,22 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/14579e940.h"
 
-void sub_1458dd2a0(void)
+struct class_146690a10 *sub_1458dd2a0(void)
 {
     struct class_146690a10 *v1;
 
-    v1 = (struct class_146690a10 *)sub_144d9c160(96);
+    v1 = (struct class_146690a10 *)sub_144d9c160(96, 8);
     if (v1 != NULL) {
         ((struct class_146690a10 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_146690a10 *class_146690a10::ctor()
 {
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
-    this->vt = ((struct class_146690a10_vtbl *)((void *)&g_146690a10));
-    (*(uint64_u *)((char *)(this) + 0x38)) = (uint64_t)&g_146720420;
+    this->vt = (void *)&g_146690a10;
+    this->f0x38_64 = (uint64_t)&g_146720420;
     this->f0x40_32 = 0;
     this->f0x48_64 = 0;
     this->f0x50_32 = 0xbf800000;

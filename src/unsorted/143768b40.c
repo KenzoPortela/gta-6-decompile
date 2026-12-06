@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/143768b40.h"
 
-void sub_143768b40(void *a1, uint32_t a2)
+int32_t sub_143768b40(void *a1, uint32_t a2)
 {
-    uint32_t v1;
-    void *v2, *v3, *v4;
+    uint32_t v1, v4;
+    void *v2, *v3, *v5;
 
     v1 = a2 != 4 ? a2 : 0;
     if (v1 == 31) {
@@ -13,10 +13,11 @@ void sub_143768b40(void *a1, uint32_t a2)
         *(uint8_t *)v2 = *(uint8_t *)v2 | 1;
     }
     v3 = a1 + 154;
+    v4 = v1 & 0x7f;
     *(uint8_t *)v3 = (*(uint8_t *)v3 & 0x80) | ((uint8_t)v1 & 0x7f);
-    if ((v1 & 0x7f) == 3) {
-        v4 = a1 + 153;
-        *(uint8_t *)v4 = *(uint8_t *)v4 | 0x10;
+    if (v4 == 3) {
+        v5 = a1 + 153;
+        *(uint8_t *)v5 = *(uint8_t *)v5 | 0x10;
     }
-    return;
+    return v4;
 }

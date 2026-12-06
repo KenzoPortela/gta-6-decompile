@@ -29,7 +29,7 @@ struct s_1421b6030_0 *sub_1421b6030(struct s_1421b6030_0 *a1, uint32_t a2)
     a1->f0x8_32 = 0;
     a1->f0x10_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 64);
     }
     return a1;
 }

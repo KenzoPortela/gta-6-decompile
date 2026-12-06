@@ -6,10 +6,10 @@
 #include "unsorted/141cc8430.h"
 #include "unsorted/144dd1960.h"
 
-void class_1465a2930::vf6()
+int32_t class_1465a2930::vf6()
 {
     uint64_t v1;
 
     v1 = ((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf6();
-    sub_144dd1960(this->f0x18_32, (uint32_t)v1); return;
+    return sub_144dd1960(this->f0x18_32, (uint32_t)v1);
 }

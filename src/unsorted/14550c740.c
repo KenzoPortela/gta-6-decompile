@@ -26,14 +26,14 @@ int8_t sub_14550c740(struct s_14550c740_0 *a1, struct s_14550c740_1 *a2)
         v3 = 0;
         v4 = (uint64_t)v2 << 3;
         do {
-            if ((int32_t)v3 < (int32_t)a2->f0x14_32) goto continue_14550c791;
+            if ((int32_t)v3 < (int32_t)a2->f0x14_32) goto continue_b7;
             v5 = sub_145220bc0(*(uint64_u *)((void *)a1 + (v3 << 3) + 72), a2);
             if ((uint8_t)v5 != 0) {
                 v6 = 1;
                 a2->f0x14_32 = v3;
                 return v6;
             }
-        continue_14550c791:
+        continue_b7:
             v3 = v3 + 1;
             v4 = v4 - 8;
         } while (v4 != 0);

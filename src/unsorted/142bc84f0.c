@@ -7,7 +7,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144fefc30.h"
 
-void sub_142bc84f0(void)
+uint64_t sub_142bc84f0(void)
 {
     uint32_t v1, v3;
     uint64_t v2, v6;
@@ -22,7 +22,7 @@ void sub_142bc84f0(void)
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_142bc84f0_32 *)v4->f0x10_64;
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 24);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_14abcdbd0;
@@ -37,7 +37,7 @@ void sub_142bc84f0(void)
     *(uint64_u *)&g_14abcdbc8 = 0;
     *(uint32_u *)&g_14abcdbd8 = 0;
     *(uint32_u *)&g_14abcdbd0 = 0;
-    sub_142bc8570(); return;
+    return sub_142bc8570();
 }
 
 uint128_t sub_142bc8570(void)

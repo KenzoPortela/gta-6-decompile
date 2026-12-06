@@ -11,16 +11,15 @@
 #include "unsorted/144fe4920.h"
 #include "unsorted/14551d6b0.h"
 
-void class_1463c5db0::vf172(void *a2, void *a3)
+uint64_t class_1463c5db0::vf172(void *a2, void *a3)
 {
-    uint32_t v1, v8, v13;
+    uint32_t v1, v8, v12;
     struct s_14067a730_33 *v2;
     struct s_14067a730_34 *v3;
     uint128_t v4, v7, v9;
     struct s_14067a730_35 *v5;
     uint64_t v6, v10;
-    uint8_t v11;
-    struct s_14067a730_36 *v12;
+    struct s_14067a730_36 *v11;
     uint64_t local_60;
     uint8_t local_58[16];
     uint128_t local_48;
@@ -58,15 +57,15 @@ void class_1463c5db0::vf172(void *a2, void *a3)
     *(uint8_t *)a3 = (~(uint8_t)movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v4, u128(0xbf800000bf800000, 0xbf800000bf800000)), v9) & v_fcmp_ole32x4(v9, v_fadd32x4(v4, u128(0x3f8000003f800000, 0x3f8000003f800000)))) & 7) == 0;
     v10 = sub_1404de120(((struct s_1404de0d0_0 *)(this->f0x290_64)));
     if ((uint8_t)v10 != 0) {
-        v11 = 1;
+        v11 = (struct s_14067a730_36 *)((v10 & 0xffffffffffffff00) | 1);
     } else {
-        v12 = (struct s_14067a730_36 *)v2->f0x28d8_64;
-        if (v12 == NULL) {
-            return;
+        v11 = (struct s_14067a730_36 *)v2->f0x28d8_64;
+        if (v11 == NULL) {
+            return (uint64_t)v11;
         }
-        v13 = v_fcmp_olt32x4(0x42c80000, (uint128_t)v12->f0x84_32) & v_fcmp_olt32x4(0x41200000, (uint128_t)v12->f0x80_32);
-        v11 = (uint8_t)v13 & 1;
+        v12 = v_fcmp_olt32x4(0x42c80000, (uint128_t)v11->f0x84_32) & v_fcmp_olt32x4(0x41200000, (uint128_t)v11->f0x80_32);
+        v11 = (struct s_14067a730_36 *)(((uint64_t)v12 & 0xffffffffffffff00) | ((uint8_t)v12 & 1));
     }
-    *(uint8_t *)a2 = v11;
-    return;
+    *(uint8_t *)a2 = (uint8_t)(uint64_t)v11;
+    return (uint64_t)v11;
 }

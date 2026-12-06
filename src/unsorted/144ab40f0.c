@@ -30,10 +30,10 @@ void sub_144ab40f0(struct s_141323950_0 *a1, uint8_t a2, struct s_141079700_0 *a
         *(uint8_t *)&local_3c[4] = 0;
         *(uint8_t *)&local_3c[12] = 1;
         *(uint8_t *)&local_3c[5] = a2;
+        v2 = 2 - (uint32_t)a4;
         if (v1->f0x8_8 == 0) {
             sub_1455db994();
         }
-        v2 = 2 - (uint32_t)a4;
     } else {
         *(uint8_t *)&local_3c[4] = 0;
         *(uint8_t *)&local_3c[12] = 1;

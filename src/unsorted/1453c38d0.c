@@ -26,7 +26,7 @@ void sub_1453c38d0(struct s_1453c38d0_0 *a1, void *a2, void *a3)
     v4 = ((__clobbered_rcx & 0xffffffffffffff00) | v3) - 3;
     if ((uint8_t)v4 < 254) {
         if (v3 == 4) {
-            *(uint32_u *)a2 = (uint32_t)VCALL(v2, 5)(v2, v4);
+            *(uint32_u *)a2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 5))(v2, v4);
             *(float_u *)a3 = f32_fma(v2->f0x98_f32, 0.5f, v2->f0x94_f32);
         }
     } else {

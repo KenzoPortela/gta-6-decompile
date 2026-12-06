@@ -57,7 +57,7 @@ void sub_140c4ed00(struct s_140c4ed00_0 *a1)
         return;
     }
 L_b8:
-    v6 = (uint32_t)VCALL(v5, 146)(v5, 0);
+    v6 = ((uint32_t (*)(FD_ANYARGS))VCALL(v5, 146))(v5, 0);
     v7 = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
     v8 = (void *)a1 + 0x27e0;
     *(uint128_t *)v8 = v7;

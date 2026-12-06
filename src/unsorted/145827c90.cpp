@@ -20,7 +20,7 @@ uint64_t sub_145827c90(void)
 struct class_1465e39d0 *class_1465e39d0::ctor()
 {
     ((struct class_1465e23a0 *)((struct class_1465e23a0 *)this))->ctor(11);
-    this->vt = ((struct class_1465e39d0_vtbl *)((void *)&g_1465e39d0));
+    this->vt = (void *)&g_1465e39d0;
     this->f0xc0_64 = 9;
     this->f0xc8_8 = 0;
     return this;

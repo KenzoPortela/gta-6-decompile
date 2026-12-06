@@ -40,12 +40,12 @@ struct class_1461cf360 *class_1461cf360::deleting_dtor(uint32_t a2)
     }
     *(uint128_u *)&self->f0xa0_64 = 0;
     self->f0x60_64 = (uint64_t)&g_1461d17f0;
-    sub_1458f4f90(((struct class_14618dfd0 *)(((char *)((void *)self)) + 96)));
-    sub_142221110(((struct s_1417c8b30_0 *)(((char *)((void *)self)) + 56)));
-    self->vt = ((struct class_1461cf360_vtbl *)((void *)&g_14658fe50));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)self)) + 24)));
+    sub_1458f4f90((void *)self + 96);
+    sub_142221110((void *)self + 56);
+    self->vt = (void *)&g_14658fe50;
+    sub_1403c9020((void *)self + 24);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(self)));
+        sub_144d9c130(self, 96);
     }
     return self;
 }

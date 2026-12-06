@@ -11,7 +11,7 @@ _Static_assert(sizeof(struct class_14670a380_vtbl) == 392, "");
 #define FD_FIELDS_class_14670a380 FD_FIELDS_class_1463cd890
 struct class_14670a380 { union { struct class_14670a380_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14670a380 
 #ifdef __cplusplus
-int32_t vf14(); int32_t vf15(); struct class_14670a380 * ctor(uint64_t a2); void vf40(uint64_t a2, uint32_t a3); void vf44(); void vf5();
+int32_t vf14(); int32_t vf15(); struct class_14670a380 * ctor(uint64_t a2); uint64_t vf44(); void vf40(uint64_t a2, uint32_t a3); void vf5();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14670a380) == 152, "");
@@ -20,7 +20,7 @@ struct class_14670a380;
 
 extern const uint8_t g_14670a380[];
 
-void sub_144c33af0(uint64_t a1);
+uint64_t sub_144c33af0(uint64_t a1);
 struct class_14670a380 *sub_144c33b20(uint64_t a1, void *a2);
 
 #ifdef __cplusplus

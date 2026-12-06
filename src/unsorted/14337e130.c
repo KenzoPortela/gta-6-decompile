@@ -4,7 +4,7 @@
 #include "unsorted/1400032b0.h"
 #include "unsorted/140003300.h"
 
-void sub_14337e130(void *a1, uint128_t a2)
+int32_t sub_14337e130(void *a1, uint128_t a2)
 {
     uint128_t v1;
     uint64_t v2;
@@ -25,6 +25,5 @@ void sub_14337e130(void *a1, uint128_t a2)
     *(uint32_u *)&local_b8[48] = 0;
     *(uint128_t *)&local_b8[64] = 0;
     *(uint32_u *)&local_b8[80] = 0;
-    sub_1400032b0(local_b8);
-    return;
+    return sub_1400032b0(local_b8);
 }

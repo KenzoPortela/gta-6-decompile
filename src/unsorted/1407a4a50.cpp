@@ -3,7 +3,6 @@
 #include "unsorted/1407a4a50.h"
 #include "unsorted/14002cd70.h"
 #include "unsorted/140086830.h"
-#include "unsorted/140115100.h"
 #include "unsorted/14013b010.h"
 #include "unsorted/1401936f0.h"
 #include "unsorted/140441520.h"
@@ -44,7 +43,7 @@ int32_t class_146528920::vf27(struct s_1401936f0_32 *a2)
     for (;;) {
         if (v5 < v6) {
             for (;;) {
-                sub_1453cd8d0(this, ((struct s_1401f6780_35 *)(a2->f0x38_64)), (uint8_t)v2, v3);
+                sub_1453cd8d0(this, ((struct s_1401fc5c0_76 *)(a2->f0x38_64)), (uint8_t)v2, v3);
                 v8 = a2->f0x8_32;
                 v9 = v8 + 1;
                 a2->f0x8_32 = v9;
@@ -68,7 +67,7 @@ int32_t class_146528920::vf27(struct s_1401936f0_32 *a2)
         a2->f0xc_32 = v11;
         if (v11 == 0) {
             v4 = (struct s_1407a4a50_32 *)v4->f0x20_64;
-            if (__builtin_expect(!!((a2->f0x10_8 & 1) == 0), 0)) {
+            if ((a2->f0x10_8 & 1) == 0) {
                 for (;;) {
                     if (v4 == NULL) goto break_1407a4bb2;
                     v12 = v4->f0x8b_8;

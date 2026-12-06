@@ -10,9 +10,9 @@
 #include "unsorted/145266ef0.h"
 #include "unsorted/14534b2e0.h"
 
-void sub_1406c6340(uint64_t a1, struct s_1406c6340_1 *a2)
+int32_t sub_1406c6340(uint64_t a1, struct s_1406c6340_1 *a2)
 {
-    sub_1406c6350(*(uint64_u *)&g_14999abd0, a2->f0x20_32); return;
+    return sub_1406c6350(*(uint64_u *)&g_14999abd0, a2->f0x20_32);
 }
 
 int32_t sub_1406c6350(struct s_1406c6350_0 *a1, int32_t a2)

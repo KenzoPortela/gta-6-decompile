@@ -36,7 +36,7 @@ struct s_14281e030_1;
 struct s_140003fc0_0;
 struct s_1400095e0_35;
 
-void sub_14281dff0(void);
+struct s_14281e7e0_0 *sub_14281dff0(void);
 void sub_14281e020(uint64_t a1, struct s_14281e7e0_0 *a2);
 void sub_14281e030(uint64_t a1, struct s_14281e030_1 *a2);
 void sub_14281e6b0(struct s_14281e6b0_0 *a1);

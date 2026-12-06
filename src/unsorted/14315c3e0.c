@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14315c3e0.h"
 #include "unsorted/14023cba0.h"
-#include "unsorted/1407b2b00.h"
+#include "unsorted/140521ee0.h"
 #include "unsorted/1411e2ba0.h"
 #include "unsorted/144eda870.h"
 #include "unsorted/145227760.h"
@@ -38,7 +38,7 @@ void sub_14315c3e0(struct class_1463cdd30 *a1, uint32_t a2)
     if ((int32_t)v1->f0x43c_32 >= 3 && v1->f0x8_64 != 0) {
         sub_1402499a0(v1, &local_28, a2, 1, 1);
         v2 = (void *)local_28;
-        if ((uint8_t)VCALL(v2, 17)(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 17))(v2)   != 0) {
             VCALL(v2, 74)(v2, 5);
         }
     }

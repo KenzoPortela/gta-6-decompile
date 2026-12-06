@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/141c02690.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/1400c8190.h"
 #include "unsorted/14020c490.h"
 #include "unsorted/1403dbda0.h"
@@ -27,7 +27,7 @@ int32_t sub_141c02690(struct class_146330040 *a1)
     void *v2, *v3, *v6;
     uint128_t v4, v14;
     uint64_t v5, v13;
-    struct s_141c02690_35 *v7;
+    struct class_14633aab0 *v7;
     uint32_t v8, v9;
     struct s_1412d64c0_0 *v10;
     struct s_141c02690_33 *v11;
@@ -57,10 +57,10 @@ int32_t sub_141c02690(struct class_146330040 *a1)
         if ((uint8_t)sub_1402130b0(v6) == 0) {
             return 0;
         }
-        v7 = (struct s_141c02690_35 *)a1->f0x290_64;
+        v7 = (struct class_14633aab0 *)a1->f0x290_64;
         if (v7 == NULL) {
             sub_1402104d0(v6, v1, &g_146330a98, 0);
-            v7 = (struct s_141c02690_35 *)a1->f0x290_64;
+            v7 = (struct class_14633aab0 *)a1->f0x290_64;
             if (v7 == NULL) {
                 return 0;
             }

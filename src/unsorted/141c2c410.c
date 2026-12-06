@@ -4,17 +4,17 @@
 #include "unsorted/14056e730.h"
 #include "unsorted/142f63480.h"
 
-void sub_141c2c410(struct class_1463a0480 *a1, uint64_t a2, int64_t a3, uint32_t a4)
+uint64_t sub_141c2c410(struct class_1463a0480 *a1, uint64_t a2, int64_t a3, uint32_t a4)
 {
-    int32_t v1, v5, v6;
-    void *v2, *v7;
-    uint64_t v3;
+    int32_t v1, v6, v7;
+    void *v2, *v8;
+    uint64_t v3, v5;
     struct s_141c2c410_32 *v4;
-    int64_t v8;
+    int64_t v9;
 
     v1 = a1->f0x68_32;
     if (v1 < 1) {
-        return;
+        return v1;
     }
     v2 = (void *)a1->f0x60_64;
     v3 = 0;
@@ -23,28 +23,32 @@ void sub_141c2c410(struct class_1463a0480 *a1, uint64_t a2, int64_t a3, uint32_t
         if (v4 != NULL) break;
         v3 = v3 + 1;
         if ((uint64_t)v1 == v3) {
-            return;
+            return v1;
         }
     }
     do {
-        sub_142f64280(v4->f0x8_64, (uint32_t)a2, a3, a4);
+        v5 = sub_142f64280(v4->f0x8_64, (uint32_t)a2, a3, a4);
         v4 = (struct s_141c2c410_32 *)v4->f0x10_64;
         if (v4 != NULL) continue;
-        v5 = a1->f0x68_32;
-        v6 = v3 + 1;
-        if (v6 >= v5) continue;
-        v7 = (void *)a1->f0x60_64;
-        v8 = (int64_t)v6 + 1;
+        v6 = a1->f0x68_32;
+        v7 = v3 + 1;
+        if (v7 >= v6) {
+            v5 = (uint32_t)v6;
+            continue;
+        }
+        v8 = (void *)a1->f0x60_64;
+        v9 = (int64_t)v7 + 1;
         for (;;) {
-            v4 = *(ptr_u *)(v7 + (v8 << 3) - 8);
+            v4 = *(ptr_u *)(v8 + (v9 << 3) - 8);
             if (v4 != NULL) break;
-            if (v8 < v5) {
-                v8 = v8 + 1;
+            if (v9 < v6) {
+                v9 = v9 + 1;
             } else {
                 break;
             }
         }
-        v3 = v8 - 1;
+        v3 = v9 - 1;
+        v5 = v6;
     } while (v4 != NULL);
-    return;
+    return v5;
 }

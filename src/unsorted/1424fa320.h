@@ -20,7 +20,7 @@ struct s_140a13cf0_32;
 struct s_1424fa320_1;
 struct s_1424f9f10_0;
 
-float sub_1424fa320(struct s_1424fa320_0 *a1, struct s_1424fa320_1 *a2, struct s_1424fa320_2 *a3, void *a4);
+void sub_1424fa320(struct s_1424fa320_0 *a1, struct s_1424fa320_1 *a2, struct s_1424fa320_2 *a3, void *a4);
 
 #ifdef __cplusplus
 }

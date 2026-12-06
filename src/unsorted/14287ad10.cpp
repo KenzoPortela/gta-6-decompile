@@ -13,5 +13,5 @@ void class_1462fb2a0::vf1()
     if (v1 == 255) {
         return;
     }
-    sub_142b26290(((struct s_1400262f0_0 *)(*(uint64_u *)&g_14a922f90)), v1, ((struct s_142b26290_2 *)(((char *)((void *)this)) + 8)), ((struct s_142b25fe0_2 *)(((char *)((void *)this)) + 0xea6c))); return;
+    sub_142b26290(*(uint64_u *)&g_14a922f90, v1, (void *)this + 8, (void *)this + 0xea6c); return;
 }

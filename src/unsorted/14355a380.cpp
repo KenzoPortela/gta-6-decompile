@@ -8,7 +8,7 @@
 
 void sub_14355a380(void)
 {
-    sub_1424957a0(((struct class_146197d60 *)(*(uint64_u *)&g_148fcfb60)));
-    sub_1424957a0(((struct class_146197d60 *)(*(uint64_u *)&g_148fcfb58)));
+    sub_1424957a0(*(uint64_u *)&g_148fcfb60);
+    sub_1424957a0(*(uint64_u *)&g_148fcfb58);
     ((struct class_1461e0350 *)((struct class_1461e0350 *)&g_148fcfa48))->dtor(); return;
 }

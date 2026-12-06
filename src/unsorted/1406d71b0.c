@@ -13,7 +13,7 @@ int8_t sub_1406d71b0(struct s_1406d71b0_0 *a1, uint64_t a2)
     v1 = VCALL(a1, 7)(a1);
     v2 = VCALL(a1, 8)(a1, a2);
     v3 = a1->f0x8_32;
-    if (__builtin_expect(!!(v3 > 4), 0)) {
+    if (v3 > 4) {
         v4 = 0;
     } else {
         switch ((uint64_t)v3) {

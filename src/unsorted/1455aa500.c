@@ -4,7 +4,7 @@
 #include "unsorted/140008ce0.h"
 #include "unsorted/14001cc30.h"
 
-int32_t sub_1455aa500(struct class_146187fe0 *a1, struct s_1455aa500_1 *a2, uint32_t a3)
+void sub_1455aa500(struct class_146187fe0 *a1, struct s_1455aa500_1 *a2, uint32_t a3)
 {
     void *v1, *v2, *v3;
 
@@ -15,5 +15,5 @@ int32_t sub_1455aa500(struct class_146187fe0 *a1, struct s_1455aa500_1 *a2, uint
     *(ptr_u *)(v3 != NULL ? (uint64_t)v3 + 16 : (uint64_t)v1 + 2352) = a2;
     a2->f0x10_64 = 0;
     *(ptr_u *)v2 = a2;
-    return a3;
+    return;
 }

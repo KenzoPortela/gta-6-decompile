@@ -8,9 +8,9 @@
 void sub_14206b590(void)
 {
     uint32_t v1;
-    uint64_t v2, v4, v5, v7, v10, v12, v14;
+    uint64_t v2, v4, v5, v7, v10, v12, v14, v15;
     void *v3, *v6;
-    uint128_t v8, v9, v15, v16;
+    uint128_t v8, v9, v16, v17;
     v256_t v11, v13;
 
     if (*(uint8_t *)&g_14a49ec78 != 1) {
@@ -53,16 +53,17 @@ void sub_14206b590(void)
                 }
             }
             v14 = v7 & 0xfffffffffffffff8;
-            v15 = (uint16_t)v5;
-            v16 = v_add16x8(v_shuffle16x8(v15, v15, 0, 0, 0, 0, 0, 0, 0, 0), u128(0x7000600050004, 0x3000200010000));
+            v15 = v14 << 1;
+            v16 = (uint16_t)v5;
+            v17 = v_add16x8(v_shuffle16x8(v16, v16, 0, 0, 0, 0, 0, 0, 0, 0), u128(0x7000600050004, 0x3000200010000));
             do {
-                *(uint128_u *)(g_14a3b7238 + (v5 << 1)) = v16;
+                *(uint128_u *)(g_14a3b7238 + (v5 << 1)) = v17;
                 v5 = v5 + 8;
-                v16 = v_add16x8(v16, u128(0x8000800080008, 0x8000800080008));
+                v17 = v_add16x8(v17, u128(0x8000800080008, 0x8000800080008));
             } while (v14 != v5);
             if (v7 == v14) goto L_b11;
             v5 = (uint32_t)v14;
-            v6 = (void *)g_14a3b7238 + (v14 << 1);
+            v6 = (void *)g_14a3b7238 + v15;
         }
         do {
         L_b10:

@@ -27,15 +27,14 @@ void sub_1459e0770(uint32_t a1)
     sub_1459e07c0(); return;
 }
 
-void sub_1459e07c0(void)
+int32_t sub_1459e07c0(void)
 {
-    sub_1459e07e0(*(uint64_u *)&g_14abcd240, *(uint64_u *)&g_147c325f0); return;
+    return sub_1459e07e0(*(uint64_u *)&g_14abcd240, *(uint64_u *)&g_147c325f0);
 }
 
-void sub_1459e07e0(struct s_144079490_0 *a1, uint64_t a2)
+int32_t sub_1459e07e0(struct s_144079490_0 *a1, uint64_t a2)
 {
-    sub_141795170(a1, "common:/data/tacticalpointdistribution", "meta", sub_1459e0820(), a2);
-    return;
+    return sub_141795170(a1, "common:/data/tacticalpointdistribution", "meta", sub_1459e0820(), a2);
 }
 
 struct class_14659e650 *sub_1459e0820(void)

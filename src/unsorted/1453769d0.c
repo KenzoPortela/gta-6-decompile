@@ -44,14 +44,14 @@ int32_t sub_1453769d0(struct class_1461ecb50 *a1, struct s_1453769d0_1 *a2, stru
         if ((v6->f0x54_8 & 1) == 0) {
             return 0;
         }
-        v7 = as_f32((uint32_t)VCALL(v6, 7)(v6, a2, a3, &g_146771488));
+        v7 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v6, 7))(v6, a2, a3, &g_146771488));
         v5 = 0;
         break;
     case 2:
         return 0;
     case 3:
         v8 = (struct class_14651ccc0 *)a3->f0x0_64;
-        if ((uint8_t)v8->vt->vf33(v8)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))v8->vt->vf33)(v8)   == 0) {
             return 0;
         }
         sub_145376cc0(a1, v8);

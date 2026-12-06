@@ -7,15 +7,20 @@
 
 struct s_145836f70_0 *sub_145836e90(struct s_145836f70_0 *a1)
 {
+    void *v1, *v2, *v3;
+
+    v1 = (void *)a1 + 16;
     sub_141af39a0((void *)a1 + 52);
     sub_141af39a0((void *)a1 + 84);
-    sub_145836f30((void *)a1 + 16);
+    sub_145836f30(v1);
+    v2 = (void *)a1 + 116;
     sub_141af39a0((void *)a1 + 152);
     sub_141af39a0((void *)a1 + 184);
-    sub_145836f30((void *)a1 + 116);
+    sub_145836f30(v2);
+    v3 = (void *)a1 + 216;
     sub_141af39a0((void *)a1 + 252);
     sub_141af39a0((void *)a1 + 284);
-    sub_145836f30((void *)a1 + 216);
+    sub_145836f30(v3);
     sub_145836f20((void *)a1 + 316);
     sub_145836f70(a1);
     return a1;

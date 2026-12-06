@@ -36,12 +36,12 @@ void sub_14141e780(void)
             sub_140872980(v7, *(uint64_u *)(v7 + 16));
             v8 = (uint32_t)v3 + 1;
             *(uint64_u *)(v7 + 8) = *(uint64_u *)(v7 + 24);
+            v4 = v4 + 16;
             v9 = (uint32_t)*(uint16_u *)&g_149096d18 - 1;
             if (v9 <= v8) {
                 v10 = v9;
                 break;
             }
-            v4 = v4 + 16;
             v3 = (uint32_t)v8;
         }
     } else {

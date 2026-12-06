@@ -29,6 +29,7 @@ int8_t sub_14104e830(uint32_t a1)
 {
     struct s_14104e830_32 *v1;
     struct s_14104e830_33 *v2;
+    uint8_t v3;
 
     v1 = (struct s_14104e830_32 *)sub_144e63d10(a1);
     if (v1 == NULL) {
@@ -37,8 +38,9 @@ int8_t sub_14104e830(uint32_t a1)
     if ((v1->f0x234_8 & 0x40) != 0) {
         v2 = (struct s_14104e830_33 *)sub_144dd7540(a1);
         if (v2 != NULL) {
+            v3 = 1;
             if ((v2->f0x551_8 & 8) != 0) {
-                return 1;
+                return v3;
             }
         }
     }

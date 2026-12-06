@@ -12,7 +12,7 @@
 #include "unsorted/144d9dcb0.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1463def08::sub_1406b6db0()
+void class_1463def08::sub_1406b6db0(uint64_t x1)
 {
     struct s_1406b6db0_35 *v1;
     uint64_t v2, v4, v5;

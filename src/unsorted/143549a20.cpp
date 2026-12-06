@@ -10,12 +10,12 @@
 struct class_1465f63b0 *class_1465f63b0::ctor()
 {
     ((struct class_14641c470 *)((struct class_14641c470 *)this))->ctor();
-    this->vt = ((struct class_1465f63b0_vtbl *)((void *)&g_1465f63b0));
-    sub_140c8c270(((struct class_1461bf888 *)(((char *)((void *)this)) + 112)));
+    this->vt = (void *)&g_1465f63b0;
+    sub_140c8c270((void *)this + 112);
     this->f0x30_64 = 0;
     this->f0x38_64 = 0xeee0a2b6;
     this->f0x40_8 = 1;
-    *(uint128_t *)(((char *)((void *)this)) + 80) = 0;
+    *(uint128_t *)((void *)this + 80) = 0;
     this->f0x60_8 = 0;
     this->f0x70_64 = 0xffffffff0001ffff;
     this->f0x78_32 = 0;

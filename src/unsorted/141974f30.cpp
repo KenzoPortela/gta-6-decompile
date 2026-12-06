@@ -8,7 +8,7 @@ struct class_1463fefa0 *class_1463fefa0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 128);
     }
     return this;
 }
@@ -17,7 +17,7 @@ void class_1463fefa0::dtor()
 {
     uint64_t v1;
 
-    this->vt = ((struct class_1463fefa0_vtbl *)((void *)&g_1463fefa0));
+    this->vt = (void *)&g_1463fefa0;
     this->f0x64_32 = 0;
     v1 = this->f0x68_64;
     if (v1 != 0) {

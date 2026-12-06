@@ -20,7 +20,7 @@ int8_t class_146617af0::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_1443fbff0_33 *)sub_144da10f0(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = (struct s_1443fbff0_34 *)sub_145203960(((void *)(v2->f0x650_64)), ((void *)(v2->f0x660_64)), 398, 1);
+            v3 = (struct s_1443fbff0_34 *)sub_145203960(v2->f0x650_64, v2->f0x660_64, 398, 1);
             if (v3 != NULL) {
                 v4 = v3->f0x920_32;
                 return v4 == this->f0x14_32;

@@ -12,7 +12,7 @@
 
 void sub_141dcf580(void *a1)
 {
-    uint32_t v1, v5, v8, v9, v11, v13, v14, v15;
+    uint32_t v1, v5, v8, v9, v11, v13, v14, v15, v16;
     uint64_t v2, v6;
     struct s_141dcf580_32 *v3;
     struct s_141dcf580_33 *v4;
@@ -71,17 +71,18 @@ L_b10:
         *(uint32_u *)(v12 + 432) = (uint32_t)sub_143768640(v12);
         v13 = v6 + 1;
         v14 = v5 > v13 ? v5 : v13;
+        v15 = v14 - 1;
         for (;;) {
-            if (v14 - 1 == (uint32_t)v6) {
+            if (v15 == (uint32_t)v6) {
                 v6 = v14;
                 break;
             }
-            v15 = (uint32_t)v6 + 1;
-            if ((~*(uint32_u *)(v4->f0x28_64 + ((uint64_t)(v15 & 0x1ffff) << 2)) & v4->f0x30_32) == 0) {
-                v6 = v15;
+            v16 = (uint32_t)v6 + 1;
+            if ((~*(uint32_u *)(v4->f0x28_64 + ((uint64_t)(v16 & 0x1ffff) << 2)) & v4->f0x30_32) == 0) {
+                v6 = v16;
                 break;
             }
-            v6 = v15;
+            v6 = v16;
         }
     } while ((uint32_t)v6 != v5);
     return;

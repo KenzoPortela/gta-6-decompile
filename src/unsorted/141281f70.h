@@ -42,7 +42,7 @@ extern uint64_t g_1487ba5e0;
 
 void sub_141281f70(void);
 void sub_141281fd0(struct s_141281fd0_0 *a1, struct s_141281fd0_1 *a2);
-int8_t sub_1412820d0(struct s_1412820d0_0 *a1, struct s_1412820d0_1 *a2);
+void sub_1412820d0(struct s_1412820d0_0 *a1, struct s_1412820d0_1 *a2);
 void sub_141282120(uint32_t a1);
 
 #ifdef __cplusplus

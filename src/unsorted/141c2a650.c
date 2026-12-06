@@ -29,12 +29,12 @@ void sub_141c2a650(struct s_141c2a650_0 *a1, uint32_t a2, uint32_t a3)
                 v6->vt = (void *)&g_1463b9650;
                 sub_14300e860((void *)v6 + 8, v7);
             }
+            v6 = (void *)v6 + 24;
             v7 = (void *)v7 + 24;
             local_50 = (uint64_t)v7;
             v9 = v8 - 24;
             local_48 = v9;
             if (v8 == 24) break;
-            v6 = (void *)v6 + 24;
             v8 = v9;
         }
     }

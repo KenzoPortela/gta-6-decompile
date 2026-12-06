@@ -173,7 +173,7 @@ int8_t sub_145bd5e90(uint64_t a1, uint8_t a2)
                 v33 = v33 + 1;
             } while (v21 != v33);
         }
-        ((void (*)(FD_ANYARGS))sub_143a270b0)(local_618,   &v34);
+        sub_143a270b0(local_618,   &v34);
     } else {
         sub_145bd6320(&g_149aa3130);
         memset(local_618, 0, 260);

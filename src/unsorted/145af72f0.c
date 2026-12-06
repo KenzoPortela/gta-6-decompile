@@ -24,7 +24,7 @@ void sub_145af72f0(void)
     return;
 }
 
-uint128_t sub_145af7360(void)
+void sub_145af7360(void)
 {
     *(uint32_u *)&g_14983c410 = 4114;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -35,5 +35,5 @@ uint128_t sub_145af7360(void)
     *(uint64_u *)&g_14983c440 = 0x300000001;
     *(uint64_u *)((void *)&g_14983c440 + 8) = 0x200000006;
     *(uint32_u *)&g_14983c450 = 5;
-    return 0;
+    return;
 }

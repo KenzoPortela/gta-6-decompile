@@ -5,28 +5,29 @@
 #include "unsorted/145d12480.h"
 #include "unsorted/145dac0a0.h"
 
-void sub_143c71b30(struct s_143c71b30_0 *a1)
+uint64_t sub_143c71b30(struct s_143c71b30_0 *a1)
 {
     struct s_143c71b30_32 *v1;
     uint32_t v2;
-    uint64_t v3, v4;
-    void *v5;
+    uint64_t v3, v5;
+    void *v4, *v6;
 
     v1 = (struct s_143c71b30_32 *)a1->f0x0_64;
     v2 = v1->f0x14_32;
     if (v2 == 0) {
-        return;
+        return v2;
     }
     v3 = a1->f0x8_64;
-    v4 = 0;
+    v4 = (void *)v1 + 24;
+    v5 = 0;
     for (;;) {
-        v5 = (void *)v1 + 24 + (v4 << 3);
-        if (*(uint64_u *)v5 == v3) break;
-        v4 = v4 + 1;
-        if (v2 == v4) {
-            return;
+        v6 = v4 + (v5 << 3);
+        if (*(uint64_u *)v6 == v3) break;
+        v5 = v5 + 1;
+        if (v2 == v5) {
+            return v2;
         }
     }
-    sub_145dac0a0((void *)v1 + 16, v5);
-    sub_145d12480((void *)v1 + 576, (void *)v1 + v4 * 368 + 592); return;
+    sub_145dac0a0((void *)v1 + 16, v6);
+    return sub_145d12480((void *)v1 + 576, (void *)v1 + v5 * 368 + 592);
 }

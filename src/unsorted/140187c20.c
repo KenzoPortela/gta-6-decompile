@@ -20,7 +20,7 @@ int32_t sub_140187c20(void *a1, void *a2)
     uint8_t local_108[160];
 
     v1 = VCALL(a1, 2)(a1);
-    if ((uint32_t)v1 != (uint32_t)VCALL(a2, 2)(a2)) {
+    if ((uint32_t)v1 != ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 2))(a2)) {
         v2 = 0;
     } else {
         *(uint64_u *)&local_108[16] = 0;
@@ -37,7 +37,7 @@ int32_t sub_140187c20(void *a1, void *a2)
         *(uint128_t *)&local_108[128] = 0;
         *(uint64_u *)&local_108[144] = 0;
         *(ptr_u *)&local_108[152] = (void *)sub_142ef2660;
-        if ((uint32_t)VCALL(a1, 2)(a1, class_146343720__vf5, sub_142ef2630)   > 4) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 2))(a1, class_146343720__vf5, sub_142ef2630)   > 4) {
             *(uint128_t *)local_108 = 0;
             sub_142ef26a0(local_108);
             v3 = *(ptr_u *)&local_108[8];
@@ -58,13 +58,13 @@ int32_t sub_140187c20(void *a1, void *a2)
                     v2 = 0;
                     break;
                 }
-                v8 = (uint32_t)VCALL(v6, 2)(v6);
-                if (v8 != (uint32_t)VCALL(v7, 2)(v7)) {
+                v8 = ((uint32_t (*)(FD_ANYARGS))VCALL(v6, 2))(v6);
+                if (v8 != ((uint32_t (*)(FD_ANYARGS))VCALL(v7, 2))(v7)) {
                     v2 = 0;
                     sub_144d9c130(*(uint64_u *)&local_138[40]);
                     return v2;
                 }
-                v9 = (uint32_t)VCALL(v6, 2)(v6);
+                v9 = ((uint32_t (*)(FD_ANYARGS))VCALL(v6, 2))(v6);
                 v10 = VCALL(v6, 2)(v6);
                 if (v9 > 4) {
                     if ((uint32_t)v10 != 5) {
@@ -137,7 +137,7 @@ int32_t sub_140187c20(void *a1, void *a2)
             }
             sub_144d9c130(*(uint64_u *)&local_138[40]);
         } else {
-            v26 = (uint64_t)local_138 + ((uint64_t)(uint32_t)VCALL(a1, 2)(a1)   << 5);
+            v26 = (uint64_t)local_138 + ((uint64_t)((uint32_t (*)(FD_ANYARGS))VCALL(a1, 2))(a1)   << 5);
             v27 = *(uint64_u *)(v26 + 64);
             v28 = *(uint64_u *)(v26 + 72);
             if (v27 != 0) {

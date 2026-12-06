@@ -43,13 +43,13 @@ void sub_1443416b0(uint32_t a1, uint32_t a2, uint32_t a3, uint64_t a4, uint64_t 
         sub_1443417b0(v2);
         v3 = *(uint64_u *)&g_14aa553a0;
         if (v3 != 0) {
-            sub_144d9c130(v3);
+            sub_144d9c130(v3, 72);
         }
         *(uint64_u *)&g_14aa553a0 = 0;
     }
     v4 = *(uint64_u *)&g_14aa55398;
     if (v4 != 0) {
-        sub_144d9c130(v4);
+        sub_144d9c130(v4, 64);
     }
     *(uint64_u *)&g_14aa55398 = 0;
     v5 = *(ptr_u *)&g_14aa55390;
@@ -104,7 +104,7 @@ void sub_1443417e0(struct s_1443417e0_0 *a1)
         sub_144dc3790(&local_38, local_48);
         v2 = (void *)v1->f0x18_64;
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 8)(v2, local_48)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2, local_48)   != 0) {
                 if (a1->f0x2a_8 != 0) {
                     return;
                 }

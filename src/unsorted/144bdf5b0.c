@@ -3,7 +3,7 @@
 #include "unsorted/144bdf5b0.h"
 #include "unsorted/143b6d520.h"
 
-float sub_144bdf5b0(uint128_t a1)
+void sub_144bdf5b0(uint128_t a1)
 {
-    return sub_143b6d520(a1);
+    sub_143b6d520(a1); return;
 }

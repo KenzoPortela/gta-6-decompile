@@ -53,7 +53,7 @@ int32_t class_14649a570__vf74(uint64_t a1, struct s_1436c6020_1 *a2)
     } else {
         v8 = *(ptr_u *)(sub_14546afb0(v5) + 424);
         v9 = sub_14546afb0(v5);
-        if ((uint8_t)VCALL(v8, 5)(v8, v9)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 5))(v8, v9)   == 0) {
             v7 = 97;
         } else {
             v7 = 1;

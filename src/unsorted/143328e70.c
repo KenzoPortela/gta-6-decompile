@@ -10,8 +10,9 @@ void sub_143328e70(struct s_143328e70_0 *a1)
 {
     uint32_t v1, v3, v4, v5, v9;
     void *v2, *v8;
-    uint64_t v6, v10;
+    uint64_t v6, v11;
     struct s_143328e70_32 *v7;
+    bool v10;
     uint8_t local_44[8];
 
     v1 = a1->f0x10_32;
@@ -52,16 +53,17 @@ void sub_143328e70(struct s_143328e70_0 *a1)
         }
         v9 = v4 + 1;
         for (;;) {
+            v10 = v9 == v3;
             if (v9 >= v3) {
-                if (v9 == v3) break;
+                if (v10) break;
             } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v9 >> 4) * 400 + (v9 & 0xf)))) goto continue_b20;
             v9 = v9 + 1;
         }
         v9 = v3;
     continue_b20:
-        v10 = (uint64_t)(v9 >> 4) * 400 + (uint64_t)v2 + (uint64_t)(v9 & 0xf) * 24;
+        v11 = (uint64_t)(v9 >> 4) * 400 + (uint64_t)v2 + (uint64_t)(v9 & 0xf) * 24;
         v4 = v9;
-        v7 = (struct s_143328e70_32 *)(v10 + 16);
-    } while (v10 != (uint64_t)(a1->f0x10_32 & 0xfffffff) * 400 + a1->f0x18_64);
+        v7 = (struct s_143328e70_32 *)(v11 + 16);
+    } while (v11 != (uint64_t)(a1->f0x10_32 & 0xfffffff) * 400 + a1->f0x18_64);
     return;
 }

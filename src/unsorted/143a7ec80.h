@@ -11,7 +11,7 @@ extern "C" {
 #define s_143a7ec80_40 s_1407ccb30_0
 #define s_143a7ec80_41 s_1407ccb30_0
 #define s_143a7ec80_42 s_1400ca9a0_35
-#define s_143a80a90_0 s_140003ab0_36
+#define s_143a80a90_0 s_140001140_32
 
 struct s_143a7ec80_0 {
     union {
@@ -97,7 +97,7 @@ struct s_143a7ec80_38 {
 _Static_assert(sizeof(struct s_143a7ec80_38) == 1553, "");
 
 struct s_143a7ec80_0;
-struct s_140003ab0_36;
+struct s_140001140_32;
 struct s_143a7ec80_0;
 
 int32_t sub_143a7ec80(struct s_143a7ec80_0 *a1, void *a2);

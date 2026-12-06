@@ -20,7 +20,7 @@ void sub_141bc3460(void *a1, void *a2, void *a3, uint32_t a4)
 
     v1 = *(ptr_u *)&g_149e24970;
     sub_14193d060(local_58);
-    v2 = (uint8_t)VCALL(&v1->f0x18_64, 2)((void *)v1 + 24, local_58)   != 0 ? v1 : NULL;
+    v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(&v1->f0x18_64, 2))((void *)v1 + 24, local_58)   != 0 ? v1 : NULL;
     local_80 = *(uint32_u *)a3;
     v3 = *(uint32_u *)a2;
     *(ptr_u *)local_58 = &local_80;

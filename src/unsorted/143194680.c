@@ -14,11 +14,12 @@
 #include "unsorted/144ec11e0.h"
 #include "unsorted/1450563d0.h"
 
-void sub_143194680(struct s_143194680_0 *a1)
+void *sub_143194680(struct s_143194680_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_143194680_32 *v2;
     uint128_t v5;
+    void *v6;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -34,11 +35,12 @@ void sub_143194680(struct s_143194680_0 *a1)
     }
     v5 = sub_1431948b0(v2->f0x10_32);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v5;
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint32_u *)v6 = v5;
+    return v6;
 }
 
-void sub_143194710(struct s_143194710_0 *a1)
+int8_t sub_143194710(struct s_143194710_0 *a1)
 {
     uint64_t v1, v3, v4, v5;
     struct s_143194710_32 *v2;
@@ -57,7 +59,7 @@ void sub_143194710(struct s_143194710_0 *a1)
     }
     v5 = sub_143194790(v2->f0x10_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v5;
-    return;
+    return v5;
 }
 
 int8_t sub_143194790(uint32_t a1)
@@ -112,10 +114,12 @@ uint64_t sub_143194850(uint32_t a1)
     v1 = *(ptr_u *)&g_14abbe8c8;
     v2 = a1 & 0x1ffff;
     v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
-    if ((~v3 & v1->f0x30_32) == 0 && (v3 & 0x7fe0000) == (a1 & 0xfffe0000)) {
-        v4 = (void *)v1->f0x0_64;
-        if (v4 != NULL) {
-            return sub_14006d460(*(uint32_u *)(v4 + v2 * v1->f0x8_32 + 156));
+    if ((~v3 & v1->f0x30_32) == 0) {
+        if ((v3 & 0x7fe0000) == (a1 & 0xfffe0000)) {
+            v4 = (void *)v1->f0x0_64;
+            if (v4 != NULL) {
+                return sub_14006d460(*(uint32_u *)(v4 + v2 * v1->f0x8_32 + 156));
+            }
         }
     }
     return 0;
@@ -134,7 +138,10 @@ uint128_t sub_1431948b0(uint32_t a1)
     v1 = *(ptr_u *)&g_14abbe8c8;
     v2 = a1 & 0x1ffff;
     v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
-    if ((~v3 & v1->f0x30_32) == 0 && (v3 & 0x7fe0000) == (a1 & 0xfffe0000)) {
+    if ((~v3 & v1->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v3 & 0x7fe0000) == (a1 & 0xfffe0000)) {
         v4 = (void *)v1->f0x0_64;
         if (v4 != NULL) {
             v5 = (struct s_144ec2da0_0 *)sub_144ec2d10(*(uint32_u *)(v4 + v2 * v1->f0x8_32 + 156));

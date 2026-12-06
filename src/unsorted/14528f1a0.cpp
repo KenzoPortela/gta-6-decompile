@@ -3,25 +3,27 @@
 #include "unsorted/14528f1a0.h"
 #include "unsorted/140014c20.h"
 #include "unsorted/1402297e0.h"
-#include "unsorted/140253860.h"
 #include "unsorted/1402a3ee0.h"
 #include "unsorted/140810f10.h"
 #include "unsorted/14516ec90.h"
 
-void class_14667ed10::vf10(uint32_t a2, uint128_t a3, struct s_140014c20_0 *a4)
+uint64_t class_14667ed10::vf10(uint32_t a2, uint128_t a3, struct s_140014c20_0 *a4)
 {
-    uint32_t v1, v3;
-    uint64_t v2;
+    uint32_t v1, v4;
+    void *v2, *v3;
 
     v1 = a4->f0x8_32;
-    if (v1 != -1) {
-        v2 = this->f0x120_64 + (uint64_t)v1 * 56;
-        v3 = a2 - *(uint32_u *)(v2 + 32);
-        if (v3 < *(uint32_u *)(v2 + 36)) {
-            sub_14528f1e0(((struct class_14667f0c0 *)(*(uint64_u *)(v2 + 16))), v3, a3, this->f0x54_8 & 1); return;
+    if (v1 == -1) {
+        v2 = (void *)0xffffffff;
+    } else {
+        v2 = (void *)this->f0x120_64;
+        v3 = v2 + (uint64_t)v1 * 56;
+        v4 = a2 - *(uint32_u *)(v3 + 32);
+        if (v4 < *(uint32_u *)(v3 + 36)) {
+            return sub_14528f1e0(*(uint64_u *)(v3 + 16), v4, a3, this->f0x54_8 & 1);
         }
     }
-    return;
+    return (uint64_t)v2;
 }
 
 uint128_t sub_14528f1e0(struct class_14667f0c0 *a1, uint64_t a2, uint128_t a3, uint64_t a4)
@@ -55,7 +57,7 @@ float class_14667f0c0__vf6(struct class_14667f0c0 *self, uint32_t a2, uint128_t 
     return as_f32((uint32_t)a3) * *(float_u *)(self->f0x10_64 + ((uint64_t)a2 << 2));
 }
 
-void class_14667eec0::vf10(uint64_t a2, uint128_t a3)
+struct class_14667eec0 *class_14667eec0::vf10(uint64_t a2, uint128_t a3)
 {
     struct class_14667f0c0 *v1;
     uint8_t v2, v4;
@@ -63,21 +65,21 @@ void class_14667eec0::vf10(uint64_t a2, uint128_t a3)
 
     v1 = (struct class_14667f0c0 *)this->f0x130_64;
     if (v1 == NULL) {
-        return;
+        return this;
     }
     v2 = this->f0x54_32;
     v3 = (uint64_t)v1->vt->vf6__purecall;
     if (v3 == (uint64_t)class_14667f0c0__vf6) {
-        class_14667f0c0__vf6(v1, (uint32_t)a2, a3, v2 & 1); return;
+        return class_14667f0c0__vf6(v1, (uint32_t)a2, a3, v2 & 1);
     }
     v4 = v2 & 1;
     if (v3 == (uint64_t)class_14667f140__vf6) {
-        class_14667f140__vf6((struct class_14667f140 *)v1, (uint32_t)a2, a3, v4); return;
+        return class_14667f140__vf6((struct class_14667f140 *)v1, (uint32_t)a2, a3, v4);
     }
-    ((fn_t)v3)(v1, a2, a3, v4); return;
+    return ((fn_t)v3)(v1, a2, a3, v4);
 }
 
 uint64_t class_14667f140__vf6(struct class_14667f140 *self, uint32_t a2, uint128_t a3, uint8_t a4)
 {
-    return sub_14516ec90(((struct s_14480db70_32 *)(((uint64_t)a2 << 5) + self->f0x10_64)), a3, a4);
+    return sub_14516ec90(((uint64_t)a2 << 5) + self->f0x10_64, a3, a4);
 }

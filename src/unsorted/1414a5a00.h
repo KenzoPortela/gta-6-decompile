@@ -14,7 +14,7 @@ struct class_1466d1a20;
 struct s_140a082c0_2;
 struct s_1405e5710_1;
 
-void sub_1414a5a10(struct class_1466d1a20 *a1, struct s_1414a5a10_1 *a2, struct s_140a082c0_2 *a3);
+uint64_t sub_1414a5a10(struct class_1466d1a20 *a1, struct s_1414a5a10_1 *a2, struct s_140a082c0_2 *a3);
 
 #ifdef __cplusplus
 }

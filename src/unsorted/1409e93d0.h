@@ -191,11 +191,11 @@ struct s_1409e9d30_0;
 void sub_1409e9440(struct s_1409e9440_0 *a1, struct s_1409e9440_1 *a2);
 struct s_1409e94f0_0 *sub_1409e94f0(struct s_1409e94f0_0 *a1);
 struct s_1409e96b0_0 *sub_1409e96b0(struct s_1409e96b0_0 *a1);
-void sub_1409e96e0(struct s_1409e96e0_0 *a1);
+uint64_t sub_1409e96e0(struct s_1409e96e0_0 *a1);
 struct s_1409e9750_0 *sub_1409e9750(struct s_1409e9750_0 *a1);
 void *sub_1409e9790(void *a1);
 struct s_1409e97d0_0 *sub_1409e97d0(struct s_1409e97d0_0 *a1);
-uint128_t sub_1409e9850(struct s_1409e9850_0 *a1);
+void sub_1409e9850(struct s_1409e9850_0 *a1);
 struct s_1409e9890_0 *sub_1409e9890(struct s_1409e9890_0 *a1);
 struct s_1409e9d30_0 *sub_1409e9d30(struct s_1409e9d30_0 *a1);
 

@@ -17,7 +17,7 @@ int32_t sub_141f869d0(struct s_141f869d0_0 *a1)
 
     v1 = a1->f0x9c_32;
     if ((uint8_t)sub_144f47310(v1, 1) != 0) {
-        v2 = (struct s_140140130_0 *)sub_1452c44c0(a1);
+        v2 = (struct s_140140130_0 *)sub_1452c44c0(a1, 1);
         if (v2 == NULL) {
             v3 = 2;
         } else {
@@ -26,7 +26,7 @@ int32_t sub_141f869d0(struct s_141f869d0_0 *a1)
             v3 = (uint32_t)((local_14 == 0x2d0648ce) & (uint8_t)v4) | 2;
         }
     } else {
-        v3 = sub_144e58980(v1) == 0;
+        v3 = sub_144e58980(v1, 1)   == 0;
     }
     return v3;
 }

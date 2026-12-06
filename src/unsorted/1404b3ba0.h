@@ -75,7 +75,7 @@ struct class_1466d1840;
 extern const uint8_t g_1466d1840[];
 
 void sub_1404b3ba0(struct class_1466d1840 *a1);
-void sub_1404b3bb0(struct class_1466d1840 *a1);
+uint64_t sub_1404b3bb0(struct class_1466d1840 *a1);
 
 #ifdef __cplusplus
 }

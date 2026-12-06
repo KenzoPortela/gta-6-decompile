@@ -19,8 +19,8 @@
 void sub_144975a60(void *a1)
 {
     uint32_t v1, v2, v5, v10;
-    void *v3, *v9, *v12;
-    uint64_t v4, v6, v11;
+    void *v3, *v9, *v13;
+    uint64_t v4, v6, v11, v12;
     struct s_144975a60_32 *v7, *v8;
     uint64_t local_48;
 
@@ -40,21 +40,22 @@ void sub_144975a60(void *a1)
                 v9 = (void *)v7->f0x10_64;
                 v10 = v7->f0xc_32;
                 if (v10 != 0) {
-                    v11 = 0;
+                    v11 = (uint64_t)v10 << 3;
+                    v12 = 0;
                     do {
-                        v12 = *(ptr_u *)(v9 + v11);
-                        if (v12 != NULL) {
-                            VCALL(v12, 0)(v12, 1);
+                        v13 = *(ptr_u *)(v9 + v12);
+                        if (v13 != NULL) {
+                            VCALL(v13, 0)(v13, 1);
                         }
-                        v11 = v11 + 8;
-                    } while ((uint64_t)v10 << 3 != v11);
+                        v12 = v12 + 8;
+                    } while (v11 != v12);
                     v9 = (void *)v7->f0x10_64;
                 }
                 v7->f0xc_32 = 0;
                 if (v9 != NULL) {
                     sub_144d9c130(v9);
                 }
-                sub_144d9c130(v7);
+                sub_144d9c130(v7, 32);
                 v5 = v5 - 1;
                 v7 = v8;
             } while (v7 != NULL);

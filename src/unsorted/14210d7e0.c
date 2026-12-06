@@ -20,8 +20,8 @@ int32_t sub_14210d7e0(struct class_146663950 *a1)
     struct s_140217560_1 *v1;
     struct s_14210d7e0_32 *v2;
     struct s_14210d7e0_33 *v3;
-    uint32_t v4, v8, v9;
-    uint64_t v5, v6, v7;
+    uint32_t v4, v9, v10;
+    uint64_t v5, v6, v7, v8;
 
     v1 = (struct s_140217560_1 *)a1->f0x10_64;
     v2 = (struct s_14210d7e0_32 *)sub_1411d14d0(a1->f0x140_32);
@@ -46,33 +46,34 @@ int32_t sub_14210d7e0(struct class_146663950 *a1)
     if (v4 != (uint32_t)(int8_t)v3->f0x40_8) {
         v5 = sub_144db6340(v2->f0x9c_32);
         if (v5 != 0) {
-            if ((uint8_t)sub_1401a2a90(v5 + 1664, 0x5cb301a5) != 0) {
-                rbp = (rbp & 0xffffffffffffff00) | 1;
+            v6 = sub_1401a2a90(v5 + 1664, 0x5cb301a5);
+            rbp = (rbp & 0xffffffffffffff00) | 1;
+            if ((uint8_t)v6 != 0) {
                 return rbp;
             }
         }
     } else {
-        v6 = v3->f0x8_64;
-        v7 = sub_1403c7f50(v6, v4);
-        if (v7 == 0) {
+        v7 = v3->f0x8_64;
+        v8 = sub_1403c7f50(v7, v4);
+        if (v8 == 0) {
             rbp = 0;
             return rbp;
         }
-        v8 = 0;
+        v9 = 0;
         for (;;) {
-            v9 = (uint32_t)sub_144db6280(v6);
-            rbp = (rbp & 0xffffffffffffff00) | (uint8_t)(v8 < v9);
-            if (v8 >= v9) {
+            v10 = (uint32_t)sub_144db6280(v7);
+            rbp = (rbp & 0xffffffffffffff00) | (uint8_t)(v9 < v10);
+            if (v9 >= v10) {
                 return rbp;
             }
-            if (v8 == a1->f0x318_32) goto continue_b14;
-            if (sub_145305130(v6, v8) != v7) goto continue_b14;
-            if (sub_14383aef0(v2->f0x9c_32, v8, 0, 0) != 0) {
+            if (v9 == a1->f0x318_32) goto continue_b14;
+            if (sub_145305130(v7, v9) != v8) goto continue_b14;
+            if (sub_14383aef0(v2->f0x9c_32, v9, 0, 0) != 0) {
                 return rbp;
             }
-            v6 = v3->f0x8_64;
+            v7 = v3->f0x8_64;
         continue_b14:
-            v8 = v8 + 1;
+            v9 = v9 + 1;
         }
     }
     rbp = 0;

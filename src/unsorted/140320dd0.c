@@ -8,7 +8,7 @@
 #include "unsorted/1451db0e0.h"
 #include "unsorted/1451db5b0.h"
 
-void class_1465c7490__vf5(struct class_1465c7490 *self, struct s_140320dd0_1 *a2)
+uint64_t class_1465c7490__vf5(struct class_1465c7490 *self, struct s_140320dd0_1 *a2)
 {
     uint32_t v1;
     void *v2;
@@ -22,17 +22,16 @@ void class_1465c7490__vf5(struct class_1465c7490 *self, struct s_140320dd0_1 *a2
     ((struct s_1451db5b0_16 * (*)(FD_ANYARGS))sub_1451db5b0)(v1, v2, 0xad4ee4df, 1, 1,   &v4);
     ((struct s_1451db5b0_16 * (*)(FD_ANYARGS))sub_1451db5b0)(v1, v2, 0xc8d91bf7, 1, 1,   &v5);
     local_58 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v5, v4, 0, 4, 2, 3), v3, 0, 1, 4, 3), v5, 0, 1, 2, 4);
-    sub_140320e90(a2->f0x9c_32, &local_58);
-    return;
+    return ((uint64_t (*)(FD_ANYARGS))sub_140320e90)(a2->f0x9c_32, &local_58, 247);
 }
 
-void sub_140320e90(uint32_t a1, uint64_t a2)
+uint64_t sub_140320e90(uint32_t a1, uint64_t a2)
 {
     uint64_t v1;
 
     v1 = sub_144e6ea40(a1);
     if (v1 == 0) {
-        return;
+        return v1;
     }
-    sub_1404b52b0(sub_144e6e9f0(v1), 0x9f2fb72, a2, 10); return;
+    return sub_1404b52b0(sub_144e6e9f0(v1), 0x9f2fb72, a2, 10);
 }

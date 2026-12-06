@@ -120,7 +120,7 @@ void sub_143be4be0(struct s_143be4be0_0 *a1, uint8_t a2, uint32_t a3, void *a4, 
                         sub_1455db994();
                         v16 = v10->f0x12ea_16;
                         v17 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                        v10->f0x12ea_16 = v16 + 1;
+                        v10->f0x12ea_16 = (uint32_t)v16 + 1;
                         if (v17->f0x8_8 != 0) {
                             rbx = (void *)(uint64_t)v16;
                         } else {
@@ -226,7 +226,7 @@ void sub_143be4be0(struct s_143be4be0_0 *a1, uint8_t a2, uint32_t a3, void *a4, 
             v21 = 0;
             v22 = 0;
         }
-        if ((uint8_t)VCALL(v1, 22)(v1)   == 0 || v1->f0x155_8 != 3) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 22))(v1)   == 0 || v1->f0x155_8 != 3) {
             v21 = 1;
         }
         if (v22 != 0) {

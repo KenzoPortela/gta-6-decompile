@@ -3,13 +3,13 @@
 #include "unsorted/145d65840.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145d65840(void)
+struct class_146479c70 *sub_145d65840(void)
 {
     struct class_146479c70 *v1;
 
-    v1 = (struct class_146479c70 *)sub_144d9c160(8);
+    v1 = (struct class_146479c70 *)sub_144d9c160(8, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_146479c70;
     }
-    return;
+    return v1;
 }

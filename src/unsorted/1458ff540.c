@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/1458ff540.h"
 #include "unsorted/1401526c0.h"
+#include "unsorted/14037fba0.h"
 #include "unsorted/140643e70.h"
 #include "unsorted/1408bb260.h"
 #include "unsorted/141569e30.h"
@@ -11,8 +12,8 @@
 uint64_t sub_1458ff540(struct s_1458ff540_0 *a1, struct s_1458ff540_1 *a2)
 {
     uint64_t v1, v2;
-    struct s_1458ff540_1 *v3, *v4;
-    uint32_t v5;
+    struct s_1458ff540_1 *v3, *v5;
+    uint32_t v4, v6;
     uint8_t local_18[8];
 
     v1 = sub_144eac4f0(5);
@@ -23,13 +24,12 @@ uint64_t sub_1458ff540(struct s_1458ff540_0 *a1, struct s_1458ff540_1 *a2)
         if (v2 == *(uint64_u *)&g_146d9eb70) {
             v3 = (struct s_1458ff540_1 *)a1->f0x230_64;
             if (v3 != a2) {
-                a2->f0x10_32 = a2->f0x10_32 + 1;
-                v4 = (struct s_1458ff540_1 *)a1->f0x230_64;
-                if (v4 != NULL) {
-                    v5 = v4->f0x10_32;
-                    v4->f0x10_32 = v5 - 1;
-                    if (v5 == 1) {
-                        VCALL(v4, 0)(v4, 1);
+                v4 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
+                v5 = (struct s_1458ff540_1 *)a1->f0x230_64;
+                if (v5 != NULL) {
+                    v6 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
+                    if (v6 == 1) {
+                        VCALL(v5, 0)(v5, 1);
                     }
                 }
                 a1->f0x230_64 = (uint64_t)a2;
@@ -42,9 +42,9 @@ uint64_t sub_1458ff540(struct s_1458ff540_0 *a1, struct s_1458ff540_1 *a2)
     return sub_140644920(local_18);
 }
 
-void class_1466950a0__vf1(void)
+struct class_1465a1960 *class_1466950a0__vf1(void)
 {
-    return;
+    return *(ptr_u *)&g_146d9eb70;
 }
 
 void sub_1458ff600(uint64_t a1, uint64_t a2)

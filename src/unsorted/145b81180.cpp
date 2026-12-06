@@ -16,9 +16,9 @@ void sub_145b81180(void)
 {
     sub_145b81220();
     *(uint64_u *)&g_14aad5d28 = 0;
-    sub_145347870(((struct s_1408a0000_0 *)(&g_14aad5d30)));
+    sub_145347870(&g_14aad5d30);
     *(uint32_u *)&g_14aad5d58 = 0;
-    sub_144e72fd0(((struct s_14242bfd0_0 *)(&g_14aad5d60)));
+    sub_144e72fd0(&g_14aad5d60);
     *(v256_u *)&g_14aad5d88 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14aad5da8 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14aad5dc8 = v256(0, 0, 0, 0);
@@ -27,10 +27,10 @@ void sub_145b81180(void)
     *(uint32_u *)&g_14aad5df8 = 0;
     *(uint32_u *)&g_14aad5e04 = 1000;
     *(uint32_u *)&g_14aad5d5c = 257;
-    sub_145b812d0(); return;
+    sub_145b812d0(96); return;
 }
 
-int32_t sub_145b81220(void)
+void sub_145b81220(void)
 {
     *(v256_u *)&g_14aad4640 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14aad4620 = v256(0, 0, 0, 0);
@@ -44,24 +44,23 @@ int32_t sub_145b81220(void)
     *(uint8_t *)&g_14aad5b18 = 0;
     *(uint32_u *)&g_14aad5d24 = 0;
     *(uint64_u *)&g_14aad5d1c = 0;
-    return 0;
+    return;
 }
 
 void *sub_145b812a0(void *a1)
 {
     *(uint8_t *)a1 = 0;
-    *(uint8_t *)(((char *)(a1)) + 64) = 0;
-    *(uint8_t *)(((char *)(a1)) + 128) = 0;
-    *(uint8_t *)(((char *)(a1)) + 640) = 0;
-    *(uint128_u *)(((char *)(a1)) + 1152) = 0;
-    *(uint128_u *)(((char *)(a1)) + 1164) = 0;
+    *(uint8_t *)(a1 + 64) = 0;
+    *(uint8_t *)(a1 + 128) = 0;
+    *(uint8_t *)(a1 + 640) = 0;
+    *(uint128_u *)(a1 + 1152) = 0;
+    *(uint128_u *)(a1 + 1164) = 0;
     return a1;
 }
 
-int8_t sub_145b812d0(void)
+void sub_145b812d0(void)
 {
     uint128_t v1, v2;
-    uint8_t v3;
 
     if (*(int32_u *)&g_147134dc0 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
         sub_1455db8cc(&g_147134dc0);
@@ -76,7 +75,6 @@ int8_t sub_145b812d0(void)
     }
     v1 = v_slt8x16(v_shl16x8((uint128_t)*(uint32_u *)&g_14aad5d5c, 7) & u128(0x8080808080808080, 0x8080808080808080), 0) & 0x20100802;
     v2 = v1 | v_lshr32x4(v1, 16);
-    v3 = (uint8_t)(v2 | v_lshr16x8(v2, 8)) | ((*(uint8_t *)&g_14aad5d27 & 0xc1) | (*(uint8_t *)&g_147134db8 << 2));
-    *(uint8_t *)&g_14aad5d27 = v3;
-    return v3;
+    *(uint8_t *)&g_14aad5d27 = (uint8_t)(v2 | v_lshr16x8(v2, 8)) | ((*(uint8_t *)&g_14aad5d27 & 0xc1) | (*(uint8_t *)&g_147134db8 << 2));
+    return;
 }

@@ -66,7 +66,7 @@ struct s_140e42930_0;
 struct s_140e43110_0;
 
 int8_t sub_140e42930(struct s_140e42930_0 *a1);
-uint128_t sub_140e43110(struct s_140e43110_0 *a1, void *a2, void *a3, void *a4);
+void sub_140e43110(struct s_140e43110_0 *a1, void *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

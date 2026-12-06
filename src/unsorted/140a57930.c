@@ -6,7 +6,7 @@
 #include "unsorted/142906b90.h"
 #include "unsorted/144d9a260.h"
 
-uint128_t sub_140a57930(struct s_140a57930_0 *a1, uint64_t a2)
+void sub_140a57930(struct s_140a57930_0 *a1, uint64_t a2)
 {
     v256_t v1, v2;
     uint16_t v3;
@@ -21,7 +21,8 @@ uint128_t sub_140a57930(struct s_140a57930_0 *a1, uint64_t a2)
     v3 = *(uint16_u *)&g_14765a050;
     *(v256_u *)a1 = v_shuffle64x4(v_shuffle64x4(v2, *(v256_u *)&g_14765a058, 4, 1, 2, 3), concat256_128(*(uint128_u *)&g_14765a094, trunc128_256(v2)), 0, 5, 2, 6);
     if (v3 == 0) {
-        return sub_140a57a10(&g_14765a058);
+        sub_140a57a10(&g_14765a058);
+        return;
     }
     v4 = 0;
     v5 = 0;
@@ -37,8 +38,9 @@ uint128_t sub_140a57930(struct s_140a57930_0 *a1, uint64_t a2)
             }
         }
         v5 = v5 + 1;
-        if (v5 >= *(uint16_u *)&g_14765a050) break;
         v4 = v4 + 48;
+        if (v5 >= *(uint16_u *)&g_14765a050) break;
     }
-    return sub_140a57a10(&g_14765a058);
+    sub_140a57a10(&g_14765a058);
+    return;
 }

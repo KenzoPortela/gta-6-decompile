@@ -58,7 +58,9 @@ struct class_14668d100 * ctor();
 _Static_assert(sizeof(struct class_14668d100) == 88, "");
 
 struct class_14659e650;
+struct class_14668d040;
 struct class_14668d0a0;
+struct class_14668d0d0;
 struct class_14668d100;
 
 extern const uint8_t g_14668d100[];
@@ -79,15 +81,15 @@ struct class_14659e650 *class_14668d130__vf2(void);
 uint64_t class_14668d130__vf3(void);
 uint64_t class_14668d130__vf4(void);
 struct class_14659e650 *class_14668d0a0__vf2(void);
-void sub_1448d36a0(void);
+struct class_14668d100 *sub_1448d36a0(void);
 void sub_1448d36d0(uint64_t a1, struct class_14668d100 *a2);
 uint64_t class_14668d100__vf1(void);
 struct class_14659e650 *class_14668d100__vf2(void);
 uint64_t class_14668d100__vf3(void);
 uint64_t class_14668d100__vf4(void);
-void sub_1448d3810(void);
+struct class_14668d0d0 *sub_1448d3810(void);
 uint64_t class_14668d0d0__vf1(void);
-void sub_1448d3890(void);
+struct class_14668d040 *sub_1448d3890(void);
 uint64_t class_14668d040__vf1(void);
 
 #ifdef __cplusplus

@@ -26,7 +26,7 @@ struct s_140078fe0_0;
 extern const v256_t g_145fc7000;
 extern const v256_t g_14617cc60;
 
-int32_t sub_140524a00(struct s_140524a00_0 *a1, uint64_t a2, uint128_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint8_t a7);
+void sub_140524a00(struct s_140524a00_0 *a1, uint64_t a2, uint128_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint8_t a7);
 
 #ifdef __cplusplus
 }

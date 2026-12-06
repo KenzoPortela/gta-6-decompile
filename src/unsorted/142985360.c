@@ -14,7 +14,7 @@ uint64_t sub_142985370(uint32_t a1)
 
     v1 = (void *)sub_1408bc570(a1);
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 1)(v1, 0x77fdc2c0)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x77fdc2c0)   != 0) {
             return (uint64_t)v1;
         }
     }

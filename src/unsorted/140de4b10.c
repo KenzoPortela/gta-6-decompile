@@ -37,7 +37,7 @@ int32_t sub_140de4b10(struct s_140de4b10_0 *a1)
     return v2;
 }
 
-void sub_140de4b90(struct s_140de4b90_0 *a1)
+uint64_t sub_140de4b90(struct s_140de4b90_0 *a1)
 {
     void *v1, *v2;
     uint64_t v3;
@@ -49,7 +49,7 @@ void sub_140de4b90(struct s_140de4b90_0 *a1)
 
     v1 = (void *)sub_140d39620(*(uint64_u *)((void *)a1 - 368));
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     memcpy(local_798, v1, 1840);
     sub_144fa0510(local_798, 0.0, 0.0);
@@ -101,6 +101,6 @@ void sub_140de4b90(struct s_140de4b90_0 *a1)
     VCALL(v2, 1)(v2);
     sub_14101bf20(v2);
     VCALL(v2, 2)(v2);
-    sub_145488600(sub_142a85be0());
-    return;
+    v1 = (void *)sub_145488600(sub_142a85be0());
+    return (uint64_t)v1;
 }

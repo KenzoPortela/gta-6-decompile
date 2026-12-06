@@ -48,7 +48,7 @@ struct s_140052c00_37;
 extern uint64_t g_146b5ca70;
 
 struct class_14659e650 *class_146477720__vf6(void);
-void sub_14360ff60(struct s_14360ff60_0 *a1, uint32_t a2, uint32_t a3);
+int32_t sub_14360ff60(struct s_14360ff60_0 *a1, uint32_t a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

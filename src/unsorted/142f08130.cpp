@@ -7,10 +7,10 @@
 int8_t class_1463acc20::vf4()
 {
     struct s_142f08130_32 *v1;
-    uint32_t v2, v3, v4, v9, v11, v14;
-    struct s_142f08130_33 *v5, *v8;
-    void *v6, *v7, *v10, *v12, *v13;
-    uint64_t v15;
+    uint32_t v2, v3, v4, v11, v13, v17;
+    struct s_142f08130_33 *v5;
+    void *v6, *v7, *v8, *v9, *v10, *v12, *v14, *v16;
+    uint64_t v15, v18;
 
     v1 = (struct s_142f08130_32 *)sub_142f04fe0(this->f0x10_32);
     if (v1 == NULL) {
@@ -28,31 +28,34 @@ int8_t class_1463acc20::vf4()
     v5 = (struct s_142f08130_33 *)v1->f0x98_64;
     v6 = (void *)this->f0x20_64;
     v7 = (void *)this->f0x30_64;
-    v8 = v5;
+    v8 = (void *)v5 + (uint64_t)v2 * 40;
+    v9 = v6 + ((uint64_t)v3 << 2);
+    v10 = v7 + ((uint64_t)v4 << 2);
     do {
-        v9 = v8->f0x24_32;
-        v10 = v6;
+        v11 = v5->f0x24_32;
+        v12 = v6;
         do {
-            if (v9 != *(uint32_u *)v10) goto continue_142f081dd;
-            v11 = v8->f0x4_32;
-            if (v11 == 0) goto continue_142f081dd;
-            v12 = (void *)v8->f0x8_64;
-            v13 = v7;
+            if (v11 != *(uint32_u *)v12) goto continue_142f081dd;
+            v13 = v5->f0x4_32;
+            if (v13 == 0) goto continue_142f081dd;
+            v14 = (void *)v5->f0x8_64;
+            v15 = (uint64_t)v13 << 2;
+            v16 = v7;
             do {
-                v14 = *(uint32_u *)v13;
-                v15 = 0;
+                v17 = *(uint32_u *)v16;
+                v18 = 0;
                 do {
-                    if (*(uint32_u *)(((char *)(v12)) + v15) == v14) {
+                    if (*(uint32_u *)(v14 + v18) == v17) {
                         return 1;
                     }
-                    v15 = v15 + 4;
-                } while ((uint64_t)v11 << 2 != v15);
-                v13 = ((char *)(v13)) + 4;
-            } while ((uint64_t)v13 != (uint64_t)v7 + ((uint64_t)v4 << 2));
+                    v18 = v18 + 4;
+                } while (v15 != v18);
+                v16 = v16 + 4;
+            } while (v16 != v10);
         continue_142f081dd:
-            v10 = ((char *)(v10)) + 4;
-        } while ((uint64_t)v10 != (uint64_t)v6 + ((uint64_t)v3 << 2));
-        v8 = ((struct s_142f08130_33 *)(((char *)((void *)v8)) + 40));
-    } while ((uint64_t)v8 != (uint64_t)v5 + (uint64_t)v2 * 40);
+            v12 = v12 + 4;
+        } while (v12 != v9);
+        v5 = (void *)v5 + 40;
+    } while (v5 != v8);
     return 0;
 }

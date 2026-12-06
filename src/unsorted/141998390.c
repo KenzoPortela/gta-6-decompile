@@ -14,34 +14,37 @@
 #include "unsorted/1422e4180.h"
 #include "unsorted/14230c2d0.h"
 
-void sub_141998390(void *a1, struct s_141998580_0 *a2, struct s_141998390_2 *a3, uint32_t a4)
+uint64_t sub_141998390(void *a1, struct s_141998580_0 *a2, struct s_141998390_2 *a3, uint32_t a4)
 {
     uint8_t v1;
+    uint64_t v2;
     uint64_t local_20;
 
     v1 = a3->f0x28_8;
-    if ((uint8_t)sub_1419983f0(a2, &local_20, a1 + 16, a3, a4) != 0) {
-        sub_1419984e0(local_20);
+    v2 = sub_1419983f0(a2, &local_20, a1 + 16, a3, a4);
+    if ((uint8_t)v2 != 0) {
+        v2 = sub_1419984e0(local_20);
         if (v1 != 0) {
-            sub_1422e4460(a2, a4, a4); return;
+            return sub_1422e4460(a2, a4, a4);
         }
     }
-    return;
+    return v2;
 }
 
 int32_t sub_1419983f0(struct s_141998580_0 *a1, void *a2, struct s_141998470_0 *a3, struct s_141998470_1 *a4, uint32_t a5)
 {
     uint64_t rdi;
-    uint32_t v1;
+    uint32_t v1, v3;
     struct s_140b844a0_0 *v2;
 
     v1 = a5;
     v2 = (struct s_140b844a0_0 *)sub_141998460(a3, a4, (void *)a1 + 424);
     *(ptr_u *)a2 = v2;
     if (v2 != NULL) {
+        v3 = (rdi & 0xffffffffffffff00) | 1;
         sub_140b844a0(v2, 1);
         if ((uint8_t)sub_141998580(a1, *(uint64_u *)a2, v1) != 0) {
-            return (rdi & 0xffffffffffffff00) | 1;
+            return v3;
         }
         sub_1406b9a90(*(uint64_u *)a2);
         *(uint64_u *)a2 = 0;

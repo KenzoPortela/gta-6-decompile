@@ -21,7 +21,7 @@ extern "C" {
 #define s_140a0cd80_35 s_140001440_32
 #define s_140a0cd80_36 s_1400019e0_34
 #define s_140a0cfb0_32 s_140057970_32
-#define s_140a0d020_0 s_1400bf940_32
+#define s_140a0d020_0 s_1400bf940_16
 #define s_140a0d030_32 s_140057970_32
 #define s_140a0d0a0_32 s_140057970_32
 #define s_140a0d110_34 s_14006d0b0_0
@@ -141,7 +141,7 @@ _Static_assert(sizeof(struct s_140a0d110_33) == 24, "");
 
 struct s_1406bbfe0_0;
 struct s_1400016d0_33;
-struct s_1400bf940_32;
+struct s_1400bf940_16;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_140026270_2;
@@ -162,7 +162,7 @@ float sub_140a0d020(struct s_140a0d020_0 *a1);
 void *sub_140a0d030(uint32_t a1);
 void *sub_140a0d0a0(uint32_t a1);
 void sub_140a0d110(struct s_140a0d110_0 *a1, uint8_t a2, uint8_t a3);
-uint64_t sub_140a0d2f0(struct s_140a0d2f0_0 *a1, struct s_140a0d2f0_1 *a2, uint128_t a3);
+void sub_140a0d2f0(struct s_140a0d2f0_0 *a1, struct s_140a0d2f0_1 *a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

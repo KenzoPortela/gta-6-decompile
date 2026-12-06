@@ -3,7 +3,7 @@
 #include "unsorted/140888be0.h"
 #include "unsorted/145403e90.h"
 
-void class_1466a5770::vf6()
+uint64_t class_1466a5770::vf6()
 {
-    sub_145403e90(this, 0); return;
+    return sub_145403e90(this, 0);
 }

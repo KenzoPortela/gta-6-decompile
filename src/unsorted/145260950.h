@@ -29,7 +29,7 @@ extern const uint8_t g_146724fc0[];
 extern const uint8_t g_146725028[];
 
 void sub_145260950(struct s_145260950_0 *a1, struct s_145260950_1 *a2, struct s_144da0e70_0 *a3, uint64_t a4);
-uint128_t sub_145261160(int32_t a1, struct s_144f64640_0 *a2, uint32_t a3, void *a4);
+void sub_145261160(int32_t a1, struct s_144f64640_0 *a2, uint32_t a3, void *a4);
 uint128_t sub_1452611d0(uint64_t a1, uint64_t a2, void *a3);
 int32_t sub_1452611e0(struct s_144f64640_0 *a1, uint32_t a2, void *a3);
 void sub_145261210(int32_t a1, struct s_144da0e70_0 *a2, uint32_t a3, void *a4);

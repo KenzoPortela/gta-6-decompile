@@ -55,8 +55,9 @@ int8_t sub_14133cf80(uint32_t a1)
 {
     struct s_140040480_0 *v1;
     struct s_14133cf80_32 *v2;
-    struct s_140040480_0 *v3;
-    struct s_14133cf80_33 *v4;
+    uint8_t v3;
+    struct s_140040480_0 *v4;
+    struct s_14133cf80_33 *v5;
     uint32_t local_18;
     uint32_t local_14;
 
@@ -67,16 +68,18 @@ int8_t sub_14133cf80(uint32_t a1)
     sub_140511970(&local_14);
     v2 = (struct s_14133cf80_32 *)sub_140040480(v1, local_14);
     if (v2 != NULL) {
+        v3 = 1;
         if (v2->f0x70_32 - 2 <= 4) {
-            return 1;
+            return v3;
         }
     }
-    v3 = *(ptr_u *)&g_14a9b3e18;
+    v4 = *(ptr_u *)&g_14a9b3e18;
     sub_1405119b0(&local_18);
-    v4 = (struct s_14133cf80_33 *)sub_140040480(v3, local_18);
-    if (v4 != NULL) {
-        if (v4->f0x70_32 - 2 <= 4) {
-            return 1;
+    v5 = (struct s_14133cf80_33 *)sub_140040480(v4, local_18);
+    if (v5 != NULL) {
+        v3 = 1;
+        if (v5->f0x70_32 - 2 <= 4) {
+            return v3;
         }
     }
     return 0;

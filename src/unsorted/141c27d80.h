@@ -119,7 +119,7 @@ extern const uint8_t g_1465ec490[];
 int32_t class_1465eafb0__vf11(uint64_t a1, struct s_141c27d80_1 *a2);
 int8_t sub_141c28340(uint32_t a1, uint32_t a2, struct s_141c28340_2 *a3);
 void sub_141c28360(struct s_141c28360_0 *a1, struct s_141c28360_1 *a2, struct s_141c28360_2 *a3);
-float sub_141c28800(uint32_t a1, struct s_141c28800_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint64_t a8);
+void sub_141c28800(uint32_t a1, struct s_141c28800_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint64_t a8);
 
 #ifdef __cplusplus
 }

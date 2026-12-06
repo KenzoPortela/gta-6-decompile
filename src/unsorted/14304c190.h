@@ -4,7 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/140215840.h"
-#define s_14304c440_0 s_1401774e0_36
 #define s_14304c230_0 s_140e38970_0
 #define s_1450caf90_0 s_1400016d0_33
 
@@ -20,6 +19,7 @@ int32_t vf27(int32_t a2, uint32_t a3); struct class_1463bdc70 * ctor(struct s_14
 _Static_assert(sizeof(struct class_1463bdc70) == 2936, "");
 #define s_14304c420_0 class_1463bdc70
 #define s_14304c490_1 class_1463bdc70
+#define s_14304c440_0 class_1463ca1c0
 #define s_14304c230_32 class_146628a10
 #define s_14304c330_32 class_146628a10
 

@@ -107,8 +107,7 @@ void sub_14034edd0(uint32_t a1, uint32_t a2, uint64_t a3, uint128_t a4)
             a4 = __clobbered_xmm3;
         } while (v6 != *(uint64_u *)&local_70[16]);
     }
-    v14 = *(uint32_u *)&g_14764e690;
-    *(uint32_u *)&g_14764e690 = v14 - 1;
+    v14 = atomic_add32((uint64_t)&g_14764e690, 0xffffffff);
     if (v14 == 0x80000001) {
         SetEvent(*(uint64_u *)&g_14764e698);
     }

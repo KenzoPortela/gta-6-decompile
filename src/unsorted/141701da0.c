@@ -20,14 +20,14 @@ int8_t class_1463985b0__vf21(uint64_t a1, uint64_t a2, struct s_141701da0_2 *a3,
         return (int32_t)v3 > 0;
     }
     v4 = (void *)sub_1407f5bc0(a3->f0x20_64);
-    v5 = (uint8_t)VCALL(v4, 5)(v4, (uint32_t)v2);
+    v5 = ((uint8_t (*)(FD_ANYARGS))VCALL(v4, 5))(v4, (uint32_t)v2);
     if (v5 > 24) {
         v6 = 24;
     } else {
         v6 = v5;
     }
     if (a3->f0x37_8 >= a3->f0x35_8) {
-        v6 = (uint8_t)VCALL(v4, 3)(v4);
+        v6 = ((uint8_t (*)(FD_ANYARGS))VCALL(v4, 3))(v4);
     }
     *(uint32_u *)a4 = v6;
     v7 = (struct s_141701da0_32 *)a3->f0x20_64;

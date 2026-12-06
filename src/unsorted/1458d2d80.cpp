@@ -13,9 +13,9 @@ struct class_1465cf2b0 *class_1465cf2b0::vf3(uint32_t a2)
 {
     struct s_1458d2d80_32 *v1;
 
-    sub_1458d2dd0(((struct class_1465d2220 *)(this)));
+    sub_1458d2dd0(this);
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149feefc0));
+        v1 = *(ptr_u *)&g_149feefc0;
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);

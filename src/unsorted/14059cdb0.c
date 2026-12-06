@@ -43,7 +43,7 @@ int8_t sub_14059cdb0(struct s_14059cdb0_0 *a1, struct s_14059cdb0_1 *a2)
     *(uint64_u *)&local_108[40] = 0x4059000000000000;
     *(uint128_t *)&local_108[48] = 0;
     sub_14059d210(v2, local_128);
-    if ((uint32_t)VCALL(v2, 83)(v2)   == 4) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 83))(v2)   == 4) {
         sub_1445d1620(v2, a2);
     } else {
         v3 = *(uint64_u *)&local_128[24];
@@ -72,7 +72,7 @@ int8_t sub_14059cdb0(struct s_14059cdb0_0 *a1, struct s_14059cdb0_1 *a2)
     *(uint32_u *)&local_98[20] = 0x3f800000;
     *(uint32_u *)&local_98[40] = 0x3f800000;
     *(uint32_u *)&local_98[60] = 0x3f800000;
-    if ((uint8_t)VCALL(v2, 7)(v2, local_98, 0)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 7))(v2, local_98, 0)   != 0) {
         a2->f0xd5_8 = a2->f0xd5_8 | 0x10;
         v11 = *(v256_u *)&local_98[32];
         *(v256_u *)((void *)a2 + 144) = *(v256_u *)local_98;
@@ -83,7 +83,7 @@ int8_t sub_14059cdb0(struct s_14059cdb0_0 *a1, struct s_14059cdb0_1 *a2)
     *(uint32_u *)local_c8 = 0x3f800000;
     *(uint32_u *)&local_c8[20] = 0x3f800000;
     *(uint32_u *)&local_c8[40] = 0x3f800000;
-    if ((uint8_t)VCALL(v2, 10)(v2, local_c8, 0)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 10))(v2, local_c8, 0)   != 0) {
         a2->f0xd5_8 = a2->f0xd5_8 | 0x20;
         v12 = *(v256_u *)&local_c8[16];
         *(v256_u *)((void *)a2 + 96) = *(v256_u *)local_c8;

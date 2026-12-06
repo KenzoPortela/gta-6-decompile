@@ -5,19 +5,19 @@
 #include "unsorted/144d9fa40.h"
 #include "unsorted/144f82240.h"
 
-void *sub_141786510(uint32_t a1, uint8_t a2)
+void sub_141786510(uint32_t a1, uint8_t a2)
 {
-    void *v1, *v3, *v11;
-    uint64_t v2;
+    uint64_t v1, v2;
+    void *v3, *v11;
     uint8_t v4, v5, v6, v7, v8, v9, v10;
     uint128_t v12;
 
-    v1 = (void *)sub_144d9fa40(a1);
-    if (v1 == NULL) {
-        return v1;
+    v1 = sub_144d9fa40(a1);
+    if (v1 == 0) {
+        return;
     }
     v2 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abc3b18 << 1) * 3;
-    v3 = v1 + v2;
+    v3 = (void *)(v1 + v2);
     v4 = *(uint8_t *)(v3 + 24);
     if (v4 == 30) {
         v5 = *(uint8_t *)(v3 + 25);
@@ -38,7 +38,7 @@ void *sub_141786510(uint32_t a1, uint8_t a2)
                     } else {
                         v10 = *(uint8_t *)(v3 + 29);
                         if (v10 == 30) {
-                            return v1;
+                            return;
                         }
                         v6 = v10;
                     }
@@ -50,12 +50,12 @@ void *sub_141786510(uint32_t a1, uint8_t a2)
     }
     v11 = *(ptr_u *)(v1 + ((uint64_t)v6 << 3) + 160);
     if (v11 == NULL) {
-        return v1;
+        return;
     }
     if (a2 != 0) {
         v12 = 0x3f800000;
     } else {
         v12 = 0;
     }
-    return sub_144f82240(v11 + 168, 0x2deefadd55a00148, v12, 2);
+    sub_144f82240(v11 + 168, 0x2deefadd55a00148, v12, 2); return;
 }

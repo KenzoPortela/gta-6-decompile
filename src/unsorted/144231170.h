@@ -9,7 +9,7 @@ extern "C" {
 #define s_144231490_33 s_14422eab0_32
 #define s_1442318c0_32 s_144231490_32
 #define s_144231920_32 s_144231490_32
-#define s_144231eb0_32 s_144231490_32
+#define s_144231eb0_16 s_144231490_32
 #define s_144231aa0_32 s_140001440_32
 #define s_144231eb0_1 s_1403785b0_1
 #define s_144231eb0_3 s_14217b6d0_1
@@ -24,7 +24,7 @@ struct class_1465b9000 { union { struct class_1465b9000_vtbl *vt; uint64_t f0x0_
 struct class_1465b9000 * ctor(struct class_146646700 *a2); struct class_1465b9000 * deleting_dtor(uint32_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465b9000) == 1040, "");
+_Static_assert(sizeof(struct class_1465b9000) == 1640, "");
 struct s_144231490_32 {
     uint8_t _pad_0x0[16];
     uint8_t f0x10_8;

@@ -21,7 +21,7 @@ void class_14652e780::vf25(struct s_143b91b20_1 *a2)
     if (v1 != NULL) {
         v2 = (struct s_14593f9d0_32 *)VCALL(v1, 40)(v1);
         if (v2 != NULL && v2->f0x1438_8 == 1) {
-            sub_142f23000(((struct s_142f23000_0 *)(v2)), ((struct s_142f21e00_1 *)(this->f0xf8_64))); return;
+            sub_142f23000(v2, this->f0xf8_64); return;
         }
     }
     return;

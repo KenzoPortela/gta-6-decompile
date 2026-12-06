@@ -3,8 +3,11 @@
 #include "unsorted/144a47930.h"
 #include "unsorted/144da6540.h"
 
-void sub_144a47930(void *a1)
+struct s_144a47930_16 *sub_144a47930(void *a1)
 {
-    *(uint8_t *)(sub_144da6540(*(uint32_u *)(*(uint64_u *)a1 + 156)) + 4018) = 1;
-    return;
+    struct s_144a47930_16 *v1;
+
+    v1 = (struct s_144a47930_16 *)sub_144da6540(*(uint32_u *)(*(uint64_u *)a1 + 156));
+    v1->f0xfb2_8 = 1;
+    return v1;
 }

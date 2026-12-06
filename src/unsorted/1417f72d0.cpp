@@ -11,7 +11,7 @@
 #include "unsorted/1453b5fd0.h"
 #include "unsorted/1453b9a20.h"
 
-void class_146404bd0::vf30()
+uint64_t class_146404bd0::vf30()
 {
     struct s_1417f72d0_32 *v1;
     uint16_t v2, v5, v8, v11;
@@ -19,15 +19,16 @@ void class_146404bd0::vf30()
     struct s_1417f72d0_33 *v4;
     struct s_1417f72d0_34 *v7;
     struct s_1417f72d0_35 *v10;
+    void *v13;
 
     if (this->f0x240_64 != 0) {
-        v1 = (struct s_1417f72d0_32 *)sub_1453b9a20(((struct class_1466dff70 *)(((char *)((void *)this)) + 552)));
+        v1 = (struct s_1417f72d0_32 *)sub_1453b9a20((void *)this + 552);
         if (v1 != NULL) {
             v2 = this->f0x238_16;
             if (v2 != 0) {
                 v3 = 0;
                 do {
-                    sub_1453b5fd0(v1->f0x1790_32, ((void *)(v1->f0x1798_64)), *(uint32_u *)(this->f0x230_64 + (v3 << 2)), this->f0x240_64);
+                    sub_1453b5fd0(v1->f0x1790_32, v1->f0x1798_64, *(uint32_u *)(this->f0x230_64 + (v3 << 2)), this->f0x240_64);
                     v3 = v3 + 1;
                 } while (v2 != v3);
             }
@@ -35,15 +36,15 @@ void class_146404bd0::vf30()
     }
     this->f0x238_16 = 0;
     this->f0x248_64 = 0;
-    sub_1413a0250(((struct s_140406bd0_0 *)(((char *)((void *)this)) + 1248)), ((void *)(this->f0x10_64)), 1);
+    sub_1413a0250((void *)this + 1248, this->f0x10_64, 1);
     if (this->f0x580_64 != 0) {
-        v4 = (struct s_1417f72d0_33 *)sub_1453b9a20(((struct class_1466dff70 *)(((char *)((void *)this)) + 1384)));
+        v4 = (struct s_1417f72d0_33 *)sub_1453b9a20((void *)this + 1384);
         if (v4 != NULL) {
             v5 = this->f0x578_16;
             if (v5 != 0) {
                 v6 = 0;
                 do {
-                    sub_1453b5fd0(v4->f0x1790_32, ((void *)(v4->f0x1798_64)), *(uint32_u *)(this->f0x570_64 + (v6 << 2)), this->f0x580_64);
+                    sub_1453b5fd0(v4->f0x1790_32, v4->f0x1798_64, *(uint32_u *)(this->f0x570_64 + (v6 << 2)), this->f0x580_64);
                     v6 = v6 + 1;
                 } while (v5 != v6);
             }
@@ -55,13 +56,13 @@ void class_146404bd0::vf30()
     this->f0x590_8 = 1;
     this->f0x5b0_64 = 0;
     if (this->f0x5e0_64 != 0) {
-        v7 = (struct s_1417f72d0_34 *)sub_1453b9a20(((struct class_1466dff70 *)(((char *)((void *)this)) + 1480)));
+        v7 = (struct s_1417f72d0_34 *)sub_1453b9a20((void *)this + 1480);
         if (v7 != NULL) {
             v8 = this->f0x5d8_16;
             if (v8 != 0) {
                 v9 = 0;
                 do {
-                    sub_1453b5fd0(v7->f0x1790_32, ((void *)(v7->f0x1798_64)), *(uint32_u *)(this->f0x5d0_64 + (v9 << 2)), this->f0x5e0_64);
+                    sub_1453b5fd0(v7->f0x1790_32, v7->f0x1798_64, *(uint32_u *)(this->f0x5d0_64 + (v9 << 2)), this->f0x5e0_64);
                     v9 = v9 + 1;
                 } while (v8 != v9);
             }
@@ -73,26 +74,27 @@ void class_146404bd0::vf30()
     this->f0x5f0_8 = 1;
     this->f0x610_64 = 0;
     if (this->f0x6d8_64 != 0) {
-        v10 = (struct s_1417f72d0_35 *)sub_1453b9a20(((struct class_1466dff70 *)(((char *)((void *)this)) + 1728)));
+        v10 = (struct s_1417f72d0_35 *)sub_1453b9a20((void *)this + 1728);
         if (v10 != NULL) {
             v11 = this->f0x6d0_16;
             if (v11 != 0) {
                 v12 = 0;
                 do {
-                    sub_1453b5fd0(v10->f0x1790_32, ((void *)(v10->f0x1798_64)), *(uint32_u *)(this->f0x6c8_64 + (v12 << 2)), this->f0x6d8_64);
+                    sub_1453b5fd0(v10->f0x1790_32, v10->f0x1798_64, *(uint32_u *)(this->f0x6c8_64 + (v12 << 2)), this->f0x6d8_64);
                     v12 = v12 + 1;
                 } while (v11 != v12);
             }
         }
     }
     this->f0x6d0_16 = 0;
+    v13 = (void *)this + 304;
     this->f0x6e0_64 = 0;
-    sub_1452a2440(((char *)((void *)this)) + 2256);
-    ((struct class_1465f6400 *)((struct class_1465f6400 *)((uint64_t)this + 304)))->class_1464029b0__vf4_off1();
-    sub_1408ff6b0(((struct class_14632f570 *)(this))); return;
+    sub_1452a2440((void *)this + 2256);
+    ((struct class_1465f6400 *)((struct class_1465f6400 *)v13))->class_1464029b0__vf4_off1();
+    return sub_1408ff6b0(this);
 }
 
 void class_1465f6400::class_1464029b0__vf4_off1()
 {
-    sub_140d48f30(((struct class_1464029b0 *)(this)), 0); return;
+    sub_140d48f30(this, 0); return;
 }

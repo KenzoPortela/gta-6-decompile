@@ -9,8 +9,7 @@
 void sub_145d41650(void)
 {
     int32_t v1, v5;
-    uint64_t v2;
-    uint16_t v3;
+    uint64_t v2, v3;
     void *v4;
 
     *(uint64_u *)&g_148018558 = 0;
@@ -26,7 +25,7 @@ void sub_145d41650(void)
             v4 = *(ptr_u *)&g_148018558;
             v5 = v1 + 1;
             *(uint16_u *)&g_148018560 = v3 + 1;
-            *(uint64_u *)(v4 + ((uint64_t)v3 << 3)) = v2;
+            *(uint64_u *)(v4 + (v3 << 3)) = v2;
             v1 = v5;
         } while (v1 < *(int32_u *)&g_148018568);
     }

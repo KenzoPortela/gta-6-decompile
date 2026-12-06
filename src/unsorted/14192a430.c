@@ -110,16 +110,16 @@ uint64_t sub_14192a430(struct s_14192a430_0 *a1, struct s_14192a430_1 *a2, uint3
             sub_14192a7e0(&local_140, v32, v32 + 48, *(uint64_u *)(v32 + 64), v31->f0x50_16, &local_128, v30, local_138, &local_150);
             v33 = local_148;
             v1->f0x0_64 = v_fmuladd32x4(v_fsub32x4((uint128_t)local_140, v33), v_shuffle32x4((uint128_t)as_u32(v29), (uint128_t)as_u32(v29), 0, 0, 0, 0), v33);
-            return ((uint64_t (*)(FD_ANYARGS))sub_140114e20)(v30);
+            return sub_140114e20(v30);
         }
     }
     v34 = v21 + (uint64_t)(uint32_t)v24 * 88;
     v30 = (struct s_140114e20_0 *)local_158;
     sub_14192a7e0(v1, v34, v34 + 48, *(uint64_u *)(v34 + 64), v3->f0x50_16, &local_128, v30, local_138, &local_150);
-    return ((uint64_t (*)(FD_ANYARGS))sub_140114e20)(v30);
+    return sub_140114e20(v30);
 }
 
-float sub_14192a7e0(struct s_145452630_0 *a1, struct s_140a597a0_1 *a2, struct s_14192a8d0_0 *a3, struct s_145452630_1 *a4, uint16_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9)
+void sub_14192a7e0(struct s_145452630_0 *a1, struct s_140a597a0_1 *a2, struct s_14192a8d0_0 *a3, struct s_145452630_1 *a4, uint16_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9)
 {
     struct s_14192a7e0_32 *v1;
     struct s_145452630_1 *v2;
@@ -141,14 +141,15 @@ float sub_14192a7e0(struct s_145452630_0 *a1, struct s_140a597a0_1 *a2, struct s
         } while ((uint16_t)v3 != v5);
     }
     sub_14192a8d0(a3, v2);
-    return as_f32((uint32_t)sub_145452630(a1, v2, v4, 1.0f, 0));
+    sub_145452630(a1, v2, v4, 1.0f, 0);
+    return;
 }
 
-uint128_t sub_14192a8d0(struct s_14192a8d0_0 *a1, void *a2)
+void sub_14192a8d0(struct s_14192a8d0_0 *a1, void *a2)
 {
     uint64_t v1;
     float v2, v3, v4;
-    uint128_t v5, v6, v7;
+    uint128_t v5, v6;
 
     v1 = a1->f0x4_64;
     v2 = a1->f0x0_f32;
@@ -157,10 +158,7 @@ uint128_t sub_14192a8d0(struct s_14192a8d0_0 *a1, void *a2)
     if (v4 != 0.0f) {
         v5 = (uint128_t)v1 ^ u128(0x8000000080000000, 0x8000000080000000);
         v6 = (uint128_t)as_u32(1.0f / v4);
-        v7 = v_fmul32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), v_shuffle32x4(v_shuffle32x4(insert128((uint128_t)as_u32(v3), (uint64_t)v5, 64, 64), v5, 0, 2, 5, 7), (uint128_t)as_u32(v2), 0, 1, 2, 4));
-        *(uint128_u *)a2 = v7;
-    } else {
-        v7 = (uint128_t)as_u32(v2);
+        *(uint128_u *)a2 = v_fmul32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), v_shuffle32x4(v_shuffle32x4(insert128((uint128_t)as_u32(v3), (uint64_t)v5, 64, 64), v5, 0, 2, 5, 7), (uint128_t)as_u32(v2), 0, 1, 2, 4));
     }
-    return v7;
+    return;
 }

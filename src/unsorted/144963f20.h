@@ -22,7 +22,7 @@ struct s_140001830_35;
 struct s_144963f60_0;
 
 int32_t sub_144963f20(void *a1, struct s_144963f20_1 *a2, uint32_t a3);
-void sub_144963f60(struct s_144963f60_0 *a1);
+int8_t sub_144963f60(struct s_144963f60_0 *a1);
 
 #ifdef __cplusplus
 }

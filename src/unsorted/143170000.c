@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143170000.h"
-#include "unsorted/14080e220.h"
+#include "unsorted/140a4db30.h"
 #include "unsorted/144d9a260.h"
 
 void sub_143170000(struct s_143170000_0 *a1)
@@ -25,7 +25,7 @@ void sub_143170000(struct s_143170000_0 *a1)
     do {
         v6 = *(uint64_u *)(a1->f0x8_64 + v3);
         if (v6 != 0) {
-            sub_144d9c130(v6);
+            sub_144d9c130(v6, 4);
             v5 = a1->f0x10_16;
         }
         v4 = v4 + 1;

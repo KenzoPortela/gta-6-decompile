@@ -56,7 +56,7 @@ extern v256_t g_14a1e7be0;
 extern v256_t g_14a1e7c00;
 extern uint64_t g_14a1e7c20;
 
-int32_t sub_141b84df0(void);
+void sub_141b84df0(void);
 struct s_141b84f50_0 *sub_141b84f50(struct s_141b84f50_0 *a1);
 
 #ifdef __cplusplus

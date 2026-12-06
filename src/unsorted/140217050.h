@@ -40,7 +40,7 @@ struct s_1402018a0_1;
 
 extern uint64_t g_14a952388;
 
-void class_1465d81b0__vf1(uint64_t a1, struct s_140217050_1 *a2, struct s_140217050_2 *a3, struct s_140217050_3 *a4);
+uint64_t class_1465d81b0__vf1(uint64_t a1, struct s_140217050_1 *a2, struct s_140217050_2 *a3, struct s_140217050_3 *a4);
 
 #ifdef __cplusplus
 }

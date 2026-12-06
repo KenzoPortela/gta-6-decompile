@@ -6,7 +6,7 @@
 #include "unsorted/1408c7210.h"
 #include "unsorted/144df2420.h"
 
-void sub_145e851f0(struct s_145e851f0_0 *a1, void *a2)
+uint64_t sub_145e851f0(struct s_145e851f0_0 *a1, void *a2)
 {
     struct s_145e851f0_32 *v1;
     uint32_t v2;
@@ -59,6 +59,5 @@ void sub_145e851f0(struct s_145e851f0_0 *a1, void *a2)
     v31 = v_select32x4(v_eq32x4(v21 & u128(0x200000002, 0x200000002), 0), v28, v28 ^ u128(0x8000000080000000, 0x8000000080000000));
     *(uint128_t *)local_e8 = v_fmuladd32x4(v17, v31, v_fmul32x4(v30, v16));
     *(uint128_t *)&local_e8[16] = v_fmuladd32x4(v_fneg32x4(v16), v31, v_fmul32x4(v30, v17));
-    sub_1408caa70(v1, v5, local_e8);
-    return;
+    return sub_1408caa70(v1, v5, local_e8);
 }

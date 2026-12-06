@@ -5,7 +5,7 @@
 #include "unsorted/143507f80.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_1409b2aa0(struct s_1409b2aa0_0 *a1)
+void sub_1409b2aa0(struct s_1409b2aa0_0 *a1)
 {
     uint64_t v1;
     void *v2, *v3;
@@ -17,7 +17,7 @@ int32_t sub_1409b2aa0(struct s_1409b2aa0_0 *a1)
     sub_14350f950(a1);
     v1 = a1->f0x10_64;
     if (v1 != 0) {
-        sub_144d9c130(v1);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 24);
         a1->f0x10_64 = 0;
     }
     v2 = (void *)a1->f0x18_64;
@@ -33,5 +33,5 @@ int32_t sub_1409b2aa0(struct s_1409b2aa0_0 *a1)
     *(uint16_u *)&g_1487668d8 = 257;
     *(uint64_u *)&g_1487668d0 = 0x101010101010101;
     *(uint32_u *)&g_1487668cc = 10;
-    return sub_14350f960((void *)a1 + 120);
+    sub_14350f960((void *)a1 + 120); return;
 }

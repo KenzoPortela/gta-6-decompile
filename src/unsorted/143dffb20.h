@@ -60,9 +60,9 @@ struct s_143dffbc0_0;
 struct s_143dffc10_0;
 
 int32_t sub_143dffb20(void *a1, struct s_143dffb20_1 *a2);
-void sub_143dffbc0(struct s_143dffbc0_0 *a1);
+int32_t sub_143dffbc0(struct s_143dffbc0_0 *a1);
 int32_t sub_143dffbf0(int16_t a1, int16_t a2);
-void sub_143dffc10(struct s_143dffc10_0 *a1);
+int32_t sub_143dffc10(struct s_143dffc10_0 *a1);
 
 #ifdef __cplusplus
 }

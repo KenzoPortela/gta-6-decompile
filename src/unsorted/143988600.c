@@ -35,10 +35,10 @@ void sub_143988600(struct s_143988600_0 *a1, struct s_143988600_1 *a2, void *a3,
     struct s_143988600_36 *v5;
     uint16_t v6;
     void *v7, *v8;
-    uint32_t v9, v12;
+    uint32_t v9, v12, v28;
     struct s_143988600_37 *v10;
     struct s_143988600_38 *v11;
-    uint128_t v13, v14, v15, v16, v17, v18, v19, v21, v22, v25, v28;
+    uint128_t v13, v14, v15, v16, v17, v18, v19, v21, v22, v25, v29;
     struct s_143988600_39 *v20;
     float v23, v24;
     struct s_140513990_0 *v26;
@@ -148,13 +148,14 @@ L_b9:
     if (v26 == NULL) {
         return;
     }
-    v27 = (uint8_t)sub_144ebbed0(v7);
+    v27 = (uint8_t)sub_144ebbed0(v7, 0);
+    v28 = v27 == 0 ? (uint32_t)0 : 5000;
     if (v27 != 0) {
-        v28 = 0x41f00000;
+        v29 = 0x41f00000;
     } else {
-        v28 = 0;
+        v29 = 0;
     }
-    sub_1403f1d70(v26, 1, v27 == 0 ? (uint32_t)0 : 5000, 0);
-    sub_140513990(v26, v28);
+    sub_1403f1d70(v26, 1, v28, 0);
+    sub_140513990(v26, v29);
     return;
 }

@@ -15,7 +15,7 @@ struct s_140001830_35 *class_146312440::vf86(struct s_140001830_35 *a2)
     uint64_t local_28;
 
     sub_14230ba70(a2);
-    v1 = (void *)sub_1418d8bb0(this->f0x16c_32, ((void *)(this->f0x170_64)));
+    v1 = (void *)sub_1418d8bb0(this->f0x16c_32, this->f0x170_64);
     if (v1 != NULL) {
         sub_142a294e0(v1);
         v2 = local_38;

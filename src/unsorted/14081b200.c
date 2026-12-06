@@ -17,7 +17,7 @@ void sub_14081b200(struct s_140813660_0 *a1)
 
     sub_14222d390(0);
     sub_1422161f0(sub_140004380);
-    sub_145ea68e0();
+    ((void (*)(FD_ANYARGS))sub_145ea68e0)(128);
     *(ptr_u *)local_28 = local_29;
     *(ptr_u *)&local_28[8] = (void *)sub_145955790;
     *(ptr_u *)&local_28[16] = (void *)sub_140004380;

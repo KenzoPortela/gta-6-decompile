@@ -33,7 +33,7 @@ void sub_141af1ec0(void *a1)
     return;
 }
 
-void sub_141af1f50(struct s_141af1f50_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4)
+void sub_141af1f50(struct s_141af1f50_0 *a1, uint32_t a2)
 {
     struct class_1463ce850 *v1;
     struct s_144e4e3b0_3 *v2;
@@ -41,7 +41,7 @@ void sub_141af1f50(struct s_141af1f50_0 *a1, uint32_t a2, uint64_t a3, uint64_t 
     struct s_141af1f50_34 *v4;
 
     v1 = *(ptr_u *)&g_14a9b1b48;
-    v2 = (struct s_144e4e3b0_3 *)v1->vt->vf12(v1, *(uint64_u *)(a1->f0x18_64 + 16), a3, a4);
+    v2 = (struct s_144e4e3b0_3 *)v1->vt->vf12(v1, *(uint64_u *)(a1->f0x18_64 + 16));
     v3 = (struct s_141af1f50_33 *)a1->f0x8_64;
     if (a1->f0x20_8 != 1) {
         sub_144e4e170((void *)v3 + (uint64_t)v3->f0x648_32 * 48 + 1616, a2, v2); return;

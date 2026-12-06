@@ -22,7 +22,7 @@ void sub_14012a9a0(struct s_14012a9a0_0 *a1)
     v4 = a1->f0x1824_8;
     v5 = a1->f0x1825_8;
     sub_14012aa80(a1, sub_144f3e760(v1, 0), v5, v4, v3, v2, 1);
-    if (__builtin_expect(!!((uint8_t)sub_14012aa60(a1->f0xf30_32) != 0), 0)) {
+    if ((uint8_t)sub_14012aa60(a1->f0xf30_32) != 0) {
         sub_141c8a400(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1968), a1); return;
     }
     v6 = (struct s_14012a9a0_33 *)sub_144da6540(v1->f0x9c_32);

@@ -17,7 +17,7 @@ int8_t class_14667a2e0::vf1()
     }
     if (v2) {
         this->f0x27_8 = 128;
-        v3 = ((char *)((void *)this)) + 24;
+        v3 = (void *)this + 24;
     } else {
         this->f0x20_16 = 0;
         this->f0x27_8 = v1;

@@ -3,7 +3,6 @@
 #include "unsorted/1409f27c0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140003340.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140034db0.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/1400525e0.h"
@@ -36,7 +35,7 @@ void class_1466cb1e0::vf15()
     if (v1 == NULL || v1->f0x30_8 != 3) {
         return;
     }
-    if (__builtin_expect(!!((this->f0xc0_8 & 4) == 0 && (this->f0x50a_8 & 0x40) != 0), 0)) {
+    if ((this->f0xc0_8 & 4) == 0 && (this->f0x50a_8 & 0x40) != 0) {
         v2 = (struct s_143c81520_0 *)this->f0xa48_64;
         if (v2 != NULL) {
             v3 = (struct s_143c81520_2 *)sub_145228df0(this);
@@ -65,7 +64,7 @@ void sub_1409f28a0(struct s_1409f28a0_0 *a1, uint16_t a2)
     struct s_1409f28a0_32 *v1;
     uint8_t local_38[34];
 
-    if (__builtin_expect(!!((a2 >> 9) & 1), 0)) {
+    if ((a2 >> 9) & 1) {
         v1 = (struct s_1409f28a0_32 *)sub_14534ae40(a1->f0x9c_32, 0, 1);
         if (v1 != NULL) {
             *(uint128_t *)local_38 = 0;
@@ -119,12 +118,12 @@ void sub_1409f2920(struct class_1466cb1e0 *a1, void *a2)
             }
         }
         if ((uint8_t)sub_140bb6f70(a1->f0xac0_32, a1->f0xac4_32) != 0) {
-            v7 = ((struct s_140003ab0_36 *)(*(ptr_u *)(((char *)(sub_144f124c0(((void *)(*(uint64_u *)(((char *)(sub_144f12500(v1->f0x9c_32))) + 48))), 0))) + 464)));
+            v7 = ((struct s_140001140_32 *)(*(ptr_u *)(((char *)(sub_144f124c0(((void *)(*(uint64_u *)(((char *)(sub_144f12500(v1->f0x9c_32))) + 48))), 0))) + 464)));
             v8 = (struct s_144ffb1c0_3 *)a1->f0xa38_64;
             sub_1409f2bc0(((void *)(v7->f0x8_64)), v8);
         }
     } else {
-        v9 = ((struct s_140003ab0_36 *)(*(ptr_u *)(((char *)(sub_144f124c0(((void *)(*(uint64_u *)(((char *)(sub_144f12500(v3))) + 48))), 0))) + 464)));
+        v9 = ((struct s_140001140_32 *)(*(ptr_u *)(((char *)(sub_144f124c0(((void *)(*(uint64_u *)(((char *)(sub_144f12500(v3))) + 48))), 0))) + 464)));
         v10 = NULL;
         sub_1409f2bc0(((void *)(v9->f0x8_64)), v10);
     }

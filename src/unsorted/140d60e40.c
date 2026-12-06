@@ -10,42 +10,44 @@
 
 void sub_140d60e40(struct s_140d60e40_0 *a1, struct s_140d60e40_1 *a2)
 {
-    int16_t v1, v5;
+    int16_t v1, v6;
     uint32_t v2;
-    struct s_140d60e40_32 *v3, *v4;
-    struct s_140d60f20_0 *v6;
-    struct s_140d60f20_1 *v7;
-    int64_t v8;
+    uint64_t v3;
+    struct s_140d60e40_32 *v4, *v5;
+    struct s_140d60f20_0 *v7;
+    struct s_140d60f20_1 *v8;
+    int64_t v9;
 
     v1 = a2->f0x2d8_16;
     a1->f0x310_16 = v1;
     a1->f0x312_16 = a2->f0x2d4_16;
     v2 = a1->f0x4_32;
     if (v2 < (uint32_t)v1) {
-        v3 = (void *)a1 + (uint64_t)v2 * 96 + 16;
+        v3 = (uint64_t)a1 + (uint64_t)(uint32_t)v1 * 96 + 16;
+        v4 = (void *)a1 + (uint64_t)v2 * 96 + 16;
         do {
-            v4 = (void *)v3 + 96;
-            v3->f0x0_32 = 0x1ffff;
-            *(v256_u *)((void *)v3 + 48) = v256(0, 0, 0, 0);
-            *(v256_u *)((void *)v3 + 16) = v256(0, 0, 0, 0);
-            v3->f0x4f_32 = 0;
-            v3 = v4;
-        } while ((uint64_t)v3 != (uint64_t)a1 + (uint64_t)(uint32_t)v1 * 96 + 16);
-        v5 = a1->f0x310_16;
+            v5 = (void *)v4 + 96;
+            v4->f0x0_32 = 0x1ffff;
+            *(v256_u *)((void *)v4 + 48) = v256(0, 0, 0, 0);
+            *(v256_u *)((void *)v4 + 16) = v256(0, 0, 0, 0);
+            v4->f0x4f_32 = 0;
+            v4 = v5;
+        } while ((uint64_t)v4 != v3);
+        v6 = a1->f0x310_16;
     } else {
-        v5 = v1;
+        v6 = v1;
     }
     a1->f0x4_32 = v1;
-    if (v5 >= 1) {
-        v6 = (void *)a1 + 16;
-        v7 = (void *)a2 + 784;
-        v8 = 0;
+    if (v6 >= 1) {
+        v7 = (void *)a1 + 16;
+        v8 = (void *)a2 + 784;
+        v9 = 0;
         do {
-            sub_140d60f20(v6, v7);
-            v8 = v8 + 1;
-            v6 = (void *)v6 + 96;
-            v7 = (void *)v7 + 160;
-        } while (v8 < (int16_t)a1->f0x310_16);
+            sub_140d60f20(v7, v8);
+            v9 = v9 + 1;
+            v7 = (void *)v7 + 96;
+            v8 = (void *)v8 + 160;
+        } while (v9 < (int16_t)a1->f0x310_16);
     }
     return;
 }

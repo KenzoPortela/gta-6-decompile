@@ -16,6 +16,6 @@ int8_t class_1463ae580::vf1(struct s_140003fc0_0 *a2)
     sub_14154db60(a2, &local_14, 4);
     v1 = (struct s_14154db10_32 *)this->f0x18_64;
     v2 = v1->f0x8_32;
-    sub_14154db60(a2, ((void *)(v2 != 0 ? (uint64_t)v1 + 40 : 0)), v2);
+    sub_14154db60(a2, v2 != 0 ? (uint64_t)v1 + 40 : 0, v2);
     return 1;
 }

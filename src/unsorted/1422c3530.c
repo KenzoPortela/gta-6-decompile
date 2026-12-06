@@ -4,8 +4,8 @@
 #include "unsorted/140008d40.h"
 #include "unsorted/1403c9020.h"
 
-void sub_1422c3530(uint64_t a1, struct s_1403c9020_0 *a2)
+uint64_t sub_1422c3530(uint64_t a1, struct s_1403c9020_0 *a2)
 {
     sub_1403c9020((void *)a2 + 16);
-    sub_1403c9020(a2); return;
+    return sub_1403c9020(a2);
 }

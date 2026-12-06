@@ -48,8 +48,7 @@ uint32_t sub_144fcbae0(struct s_144fcbae0_0 *a1, uint32_t a2)
         } while (v2 < v3);
     }
     for (;;) {
-        v15 = a1->f0x3ec_32;
-        a1->f0x3ec_32 = v15 + 1;
+        v15 = atomic_add32((uint64_t)&a1->f0x3ec_32, 1);
         if (v15 >= a1->f0x3cc_32) break;
         v16 = *(ptr_u *)(a1->f0x3d0_64 + ((uint64_t)v15 << 3));
         sub_140068c00(v16, v16->f0xa6_16);
@@ -57,9 +56,9 @@ uint32_t sub_144fcbae0(struct s_144fcbae0_0 *a1, uint32_t a2)
     return v15;
 }
 
-void sub_144fcbc20(uint64_t a1, uint64_t a2, int32_t a3, uint64_t a4)
+uint64_t sub_144fcbc20(uint64_t a1, uint64_t a2, int32_t a3, uint64_t a4)
 {
-    ((fn_t)*(uint64_u *)(g_1462068b0 + ((int64_t)a3 << 3)))(a1, a2, (uint32_t)a4, a4); return;
+    return ((fn_t)*(uint64_u *)(g_1462068b0 + ((int64_t)a3 << 3)))(a1, a2, (uint32_t)a4, a4);
 }
 
 int32_t sub_144fcbc40(struct s_144fcbc40_0 *a1, uint16_t a2, uint32_t a3)

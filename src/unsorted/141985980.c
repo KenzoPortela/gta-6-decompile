@@ -20,9 +20,9 @@ void sub_141985980(void *a1, struct s_141985990_1 *a2)
 
 void sub_141985990(struct s_141985990_0 *a1, struct s_141985990_1 *a2)
 {
-    uint32_t v1, v3, v4, v6;
+    uint32_t v1, v3, v4, v7;
     void *v2;
-    uint64_t v5;
+    uint64_t v5, v6;
 
     v1 = a2->f0x4_32;
     if (v1 == 0) {
@@ -40,13 +40,14 @@ void sub_141985990(struct s_141985990_0 *a1, struct s_141985990_1 *a2)
         }
         v3 = v4;
     }
-    v5 = 0;
+    v5 = (uint64_t)v3 << 2;
+    v6 = 0;
     do {
-        v6 = *(uint32_u *)((void *)a2 + v5 + 8);
-        sub_141985a70(v2, v6);
-        sub_141985a10(a1, v6);
-        v5 = v5 + 4;
-    } while ((uint64_t)v3 << 2 != v5);
+        v7 = *(uint32_u *)((void *)a2 + v6 + 8);
+        sub_141985a70(v2, v7);
+        sub_141985a10(a1, v7);
+        v6 = v6 + 4;
+    } while (v5 != v6);
     return;
 }
 
@@ -76,7 +77,7 @@ void sub_141985a10(struct s_141985a10_0 *a1, uint32_t a2)
 struct s_141985a70_0 *sub_141985a70(struct s_141985a70_0 *a1, uint64_t a2)
 {
     struct s_141985c90_0 *v1;
-    uint64_t v2, v5, v6, v7;
+    uint64_t v2, v5, v6, v7, v8;
     void *v3;
     uint16_t v4;
 
@@ -91,27 +92,28 @@ struct s_141985a70_0 *sub_141985a70(struct s_141985a70_0 *a1, uint64_t a2)
     v3 = (void *)a1->f0x0_64;
     v4 = a1->f0x8_16;
     if (v4 != 0) {
-        v5 = 0;
+        v5 = (uint64_t)v4 << 2;
+        v6 = 0;
         do {
-            if (*(uint32_u *)(v3 + v5) == (uint32_t)a2) {
+            if (*(uint32_u *)(v3 + v6) == (uint32_t)a2) {
                 return a1;
             }
-            v5 = v5 + 4;
-        } while ((uint64_t)v4 << 2 != v5);
+            v6 = v6 + 4;
+        } while (v5 != v6);
     }
     if (v4 == a1->f0xa_16) {
         sub_141985e70(a1, (uint64_t)v4 + 16, v4);
-        v6 = a1->f0x8_16;
+        v7 = a1->f0x8_16;
         a2 = (uint32_t)a2;
         v3 = (void *)a1->f0x0_64;
-        v7 = v6;
+        v8 = v7;
         v2 = a1->f0x10_64;
     } else {
-        v6 = v4;
         v7 = v4;
+        v8 = v4;
     }
-    a1->f0x8_16 = (uint32_t)v6 + 1;
-    *(uint32_u *)(v3 + (v7 << 2)) = a2;
+    a1->f0x8_16 = (uint32_t)v7 + 1;
+    *(uint32_u *)(v3 + (v8 << 2)) = a2;
     return sub_141985c90(v1, a2, v2);
 }
 

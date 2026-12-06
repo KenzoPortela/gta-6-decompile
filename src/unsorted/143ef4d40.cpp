@@ -27,14 +27,14 @@ int32_t sub_143ef4d40(struct s_144dc9f90_0 *a1, struct s_143ef4d40_1 *a2, uint32
 
     local_38 = 0;
     v1 = (struct s_144792cf0_0 *)sub_144dc9f90(a1);
-    v2 = sub_144792cf0(v1, a3, a2->f0x0_32, a2->f0x4_32, ((uint64_t)(&local_38)));
+    v2 = sub_144792cf0(v1, a3, a2->f0x0_32, a2->f0x4_32, &local_38);
     if ((uint8_t)v2 == 0) {
         return v2;
     }
     v3 = *(ptr_u *)a4;
     if (v3 == NULL) {
         v4 = local_38;
-        sub_1402a5ca0(&local_30, ((struct s_1400bd5f0_0 *)(&g_149fee488)));
+        sub_1402a5ca0(&local_30, &g_149fee488);
         v5 = local_30;
         v6 = v5 == 0;
         if (v6) {
@@ -42,7 +42,7 @@ int32_t sub_143ef4d40(struct s_144dc9f90_0 *a1, struct s_143ef4d40_1 *a2, uint32
         } else {
             v7 = (uint32_t)sub_145171ec0(v5);
         }
-        ((struct class_14655e138 *)((struct class_14655e138 *)(v5 + 8)))->ctor(((void *)(v4)));
+        ((struct class_14655e138 *)((struct class_14655e138 *)(v5 + 8)))->ctor(v4);
         *(uint64_u *)a4 = v5;
         v8 = *(uint64_u *)&g_14abce178;
         if (((v8 + 0x1fffff >= v5) & (v8 <= v5)) == 1) {
@@ -57,12 +57,12 @@ int32_t sub_143ef4d40(struct s_144dc9f90_0 *a1, struct s_143ef4d40_1 *a2, uint32
         }
         sub_145171ef0(v7);
     } else {
-        sub_140a22250(((struct class_146630ff0 *)(((char *)(v3)) + 8)), ((void *)(local_38)));
+        sub_140a22250(v3 + 8, local_38);
     }
     return (uint64_t)(uint32_t)v2;
 }
 
-void sub_143ef4e50(struct s_143ef4e50_0 *a1)
+int8_t sub_143ef4e50(struct s_143ef4e50_0 *a1)
 {
     struct s_143ef4e50_32 *v1;
     uint64_t v2, v4, v5, v10;
@@ -89,10 +89,10 @@ void sub_143ef4e50(struct s_143ef4e50_0 *a1)
     }
     v6 = (void *)v1->f0x10_64;
     v7 = v1->f0x8_32;
-    v8 = ((struct s_1404411f0_35 *)(*(ptr_u *)(v3->f0x10_64 + 40)));
+    v8 = *(ptr_u *)(v3->f0x10_64 + 40);
     v9 = (struct s_144dc9f90_0 *)v8->f0x0_64;
     local_18 = v8->f0x1c_64;
-    v10 = sub_143ef4d40(v9, ((struct s_140005030_32 *)(&local_18)), v7, v6);
+    v10 = sub_143ef4d40(v9, &local_18, v7, v6);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v10;
-    return;
+    return v10;
 }

@@ -7,10 +7,10 @@
 #include "unsorted/1431a8350.h"
 #include "unsorted/144f97130.h"
 
-void class_1466cad90__vf0_off256(struct s_144a4d500_0 *a1, struct s_144a4d500_1 *a2)
+int32_t class_1466cad90__vf0_off256(struct s_144a4d500_0 *a1, struct s_144a4d500_1 *a2)
 {
-    uint32_t v1;
-    struct class_14647d5e0 *v2, *v3;
+    uint32_t v1, v3, v4, v6;
+    struct class_14647d5e0 *v2, *v5;
     uint32_t local_1c;
 
     v1 = a1->f0x124_32;
@@ -20,34 +20,36 @@ void class_1466cad90__vf0_off256(struct s_144a4d500_0 *a1, struct s_144a4d500_1 
     if (v2 != NULL) {
         v2->vt->vf0_deleting_dtor(v2, 1);
     }
-    if ((a1->f0x124_32 & 3) == 2) {
-        v3 = (struct class_14647d5e0 *)sub_144f97130(64);
-        if (v3 != NULL) {
-            ((struct class_14647d5e0 *)(v3))->ctor();
+    v3 = a1->f0x124_32 & 3;
+    if (v3 != 2) {
+        v4 = v3;
+    } else {
+        v5 = (struct class_14647d5e0 *)sub_144f97130(64);
+        if (v5 != NULL) {
+            ((struct class_14647d5e0 *)(v5))->ctor();
         }
-        a2->f0x28_64 = (uint64_t)v3;
-        sub_144a4d5b0((uint8_t)a1->f0x124_32, ((struct s_140e18df0_33 *)(a1->f0x138_64)), &local_1c);
-        v3->f0xc_32 = local_1c;
+        a2->f0x28_64 = (uint64_t)v5;
+        sub_144a4d5b0((uint8_t)a1->f0x124_32, a1->f0x138_64, &local_1c);
+        v6 = local_1c;
+        v5->f0xc_32 = v6;
+        v4 = v6;
     }
-    return;
+    return v4;
 }
 
-uint64_t sub_144a4d5b0(uint8_t a1, struct s_144a4d5b0_1 *a2, void *a3)
+void sub_144a4d5b0(uint8_t a1, struct s_144a4d5b0_1 *a2, void *a3)
 {
-    uint32_t v1, v3;
-    uint64_t v2;
+    uint32_t v1, v2;
 
     v1 = a2->f0x3f0_32;
     if (v1 != 0) {
-        v2 = sub_1431a8350(v1);
-        if ((uint8_t)v2 != 0) {
-            v3 = v1;
-            *(uint32_u *)a3 = v3;
-            return v2;
+        if ((uint8_t)sub_1431a8350(v1) != 0) {
+            v2 = v1;
+            *(uint32_u *)a3 = v2;
+            return;
         }
     }
-    v3 = (a1 & 1) == 0 ? (uint32_t)0xe0c02e41 : 0x7848bcf4;
-    v2 = 0xe0c02e41;
-    *(uint32_u *)a3 = v3;
-    return v2;
+    v2 = (a1 & 1) == 0 ? (uint32_t)0xe0c02e41 : 0x7848bcf4;
+    *(uint32_u *)a3 = v2;
+    return;
 }

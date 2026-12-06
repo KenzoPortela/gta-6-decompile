@@ -10,7 +10,7 @@
 void sub_1452466e0(void *a1, uint16_t a2, uint8_t a3, struct s_1452467c0_2 *a4)
 {
     void *v1, *v8, *v9;
-    uint32_t v2;
+    uint32_t v2, v10;
     uint64_t v3, v4, v7;
     struct s_1452466e0_32 *v5;
     struct s_1452466e0_33 *v6;
@@ -42,7 +42,7 @@ void sub_1452466e0(void *a1, uint16_t a2, uint8_t a3, struct s_1452467c0_2 *a4)
             v8 = v1 + v7;
             if (*(uint64_u *)(v8 + 8) != 0) {
                 v9 = *(ptr_u *)v8;
-                *(uint32_u *)v9 = *(uint32_u *)v9 - 1;
+                v10 = atomic_add32((uint64_t)v9, 0xffffffff);
             }
             v7 = v7 + 16;
             *(uint128_u *)v8 = 0;

@@ -6,5 +6,5 @@
 
 void class_146187830::sub_145d413c0()
 {
-    sub_1459965f0(((struct s_141c99540_0 *)(((char *)((void *)this)) + 40))); return;
+    sub_1459965f0((void *)this + 40); return;
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/144b84000.h"
 #include "unsorted/140005030.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14037ffb0.h"
 #include "unsorted/142bd0050.h"
 
@@ -56,7 +56,7 @@ float sub_144b840a0(void *a1, uint64_t a2, uint32_t a3)
 
     if (a1 != NULL) {
         local_4 = 0;
-        if ((uint8_t)VCALL(a1, 7)(a1, &local_4, a2, a3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 7))(a1, &local_4, a2, a3)   != 0) {
             return as_f32(local_4);
         }
     }

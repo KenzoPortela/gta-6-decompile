@@ -7,7 +7,7 @@
 
 void sub_145ed1130(struct s_145ed1130_0 *a1, struct s_145ed1130_1 *a2, void *a3)
 {
-    uint64_t v1;
+    uint64_t v1, v4;
     uint32_t v2;
     void *v3;
 
@@ -23,8 +23,9 @@ void sub_145ed1130(struct s_145ed1130_0 *a1, struct s_145ed1130_1 *a2, void *a3)
         v2 = a2->f0x4_32;
         if (v2 != 0) {
             v3 = (void *)a2->f0x8_64;
+            v4 = (uint64_t)v2 << 3;
             sub_14190d670((void *)a1 + 128, v2);
-            memcpy(a1->f0x88_64, v3, (uint64_t)v2 << 3);
+            memcpy(a1->f0x88_64, v3, v4);
             a1->f0x84_32 = v2;
         }
     }

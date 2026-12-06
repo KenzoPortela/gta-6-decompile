@@ -31,11 +31,11 @@ extern uint64_t g_1476b4448;
 extern uint8_t g_1476b4470[];
 extern uint64_t g_1476b4478;
 
-void sub_1407d21b0(struct s_1407d21b0_0 *a1);
-void sub_1407d21d0(struct s_1407d2690_0 *a1);
-void sub_1407d2200(uint64_t a1, fn_t a2);
+uint64_t sub_1407d21b0(struct s_1407d21b0_0 *a1);
+uint64_t sub_1407d21d0(struct s_1407d2690_0 *a1);
+uint64_t sub_1407d2200(uint64_t a1, fn_t a2);
 void sub_1407d2270(struct s_1407d2270_0 *a1);
-void sub_1407d2690(struct s_1407d2690_0 *a1, uint64_t a2, uint64_t a3);
+uint64_t sub_1407d2690(struct s_1407d2690_0 *a1, uint64_t a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

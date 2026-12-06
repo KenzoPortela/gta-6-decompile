@@ -3,7 +3,7 @@
 #include "unsorted/142bf1910.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_142bf1910(struct s_142bf1910_0 *a1)
+void sub_142bf1910(struct s_142bf1910_0 *a1)
 {
     uint64_t v1, v3, v7, v9, v13;
     uint32_t v2, v4, v8, v10;
@@ -25,7 +25,7 @@ int32_t sub_142bf1910(struct s_142bf1910_0 *a1)
             if (v5 == NULL) goto continue_b8;
             do {
                 v6 = (struct s_142bf1910_32 *)v5->f0x8_64;
-                sub_144d9c130(v5);
+                sub_144d9c130(v5, 16);
                 v5 = v6;
             } while (v5 != NULL);
             v4 = a1->f0x20_32;
@@ -49,7 +49,7 @@ int32_t sub_142bf1910(struct s_142bf1910_0 *a1)
             if (v11 == NULL) goto continue_b16;
             do {
                 v12 = (struct s_142bf1910_33 *)v11->f0x10_64;
-                sub_144d9c130(v11);
+                sub_144d9c130(v11, 24);
                 v11 = v12;
             } while (v11 != NULL);
             v10 = a1->f0x8_32;
@@ -64,5 +64,5 @@ int32_t sub_142bf1910(struct s_142bf1910_0 *a1)
     a1->f0x0_64 = 0;
     a1->f0x10_32 = 0;
     a1->f0x8_32 = 0;
-    return 0;
+    return;
 }

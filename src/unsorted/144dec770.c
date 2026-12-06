@@ -152,7 +152,7 @@ void sub_144deca20(void *a1, void *a2, struct s_144deca20_2 *a3)
     *(uint64_u *)(a2 + 8) = 0x4974240049742400;
     v1 = *(uint64_u *)(a3->f0x0_64 + 16);
     if (v1 != (uint64_t)class_1465e6020__vf2) {
-        v2 = (uint32_t)((fn_t)v1)(a3, u128(0x4974240049742400, 0x4974240049742400), a3, class_1465e6020__vf2);
+        v2 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(a3, u128(0x4974240049742400, 0x4974240049742400), a3, class_1465e6020__vf2);
     } else {
         v2 = a3->f0x1a_16;
     }

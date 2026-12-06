@@ -39,7 +39,7 @@
 #include "unsorted/1458f7650.h"
 #include "unsorted/145bb2b80.h"
 
-void sub_1408dcc90(struct s_1408dcc90_0 *a1, uint128_t a2, uint32_t a3)
+uint64_t sub_1408dcc90(struct s_1408dcc90_0 *a1, uint128_t a2, uint32_t a3)
 {
     struct s_1408dcc90_32 *v1;
     uint32_t v2, v7, v15, v19, v26, v30;
@@ -86,7 +86,7 @@ void sub_1408dcc90(struct s_1408dcc90_0 *a1, uint128_t a2, uint32_t a3)
     }
     v10 = sub_141a99690(v7 | (v6 & 0xffff00000000) | v8);
     if (!f32_lessgreater(as_f32((uint32_t)a2), 0.0f) && !f32_unordered(as_f32((uint32_t)a2), 0.0f)) {
-        return;
+        return v10;
     }
     if (!(0.0f > as_f32((uint32_t)a2))) {
         sub_141472e40(a1, v3, a2);
@@ -140,13 +140,15 @@ void sub_1408dcc90(struct s_1408dcc90_0 *a1, uint128_t a2, uint32_t a3)
         }
         if (!v11) {
             v17 = (struct s_1408dcc90_38 *)v9->f0x8_64;
-            if (v17 != NULL && ((v17->f0x30_8 != 3) | v13) == 0) {
-                v18 = (void *)v12->f0x10_64;
-                if ((*(uint8_t *)(v18 + 840) & 0x10) != 0 || (*(uint8_t *)(v18 + 844) & 0x20) != 0) {
-                    v19 = v9->f0x48_64;
-                    if ((uint8_t)sub_144da28f0(v17->f0x9c_32) != 0 && (v19 & 2) == 0) {
-                        if ((uint32_t)sub_144e23940(v1->f0x9c_32) == 3) {
-                            sub_140c4abf0(v17, 0xdcd2731e, v1);
+            if (v17 != NULL) {
+                if (((v17->f0x30_8 != 3) | v13) == 0) {
+                    v18 = (void *)v12->f0x10_64;
+                    if ((*(uint8_t *)(v18 + 840) & 0x10) != 0 || (*(uint8_t *)(v18 + 844) & 0x20) != 0) {
+                        v19 = v9->f0x48_64;
+                        if ((uint8_t)sub_144da28f0(v17->f0x9c_32) != 0 && (v19 & 2) == 0) {
+                            if ((uint32_t)sub_144e23940(v1->f0x9c_32) == 3) {
+                                sub_140c4abf0(v17, 0xdcd2731e, v1);
+                            }
                         }
                     }
                 }
@@ -171,7 +173,7 @@ void sub_1408dcc90(struct s_1408dcc90_0 *a1, uint128_t a2, uint32_t a3)
         if (!(v21 >= as_f32((uint32_t)v20)) && v21 >= v23) {
             sub_140c4abf0(v1, 0x62344e84, 0);
         }
-        ((uint64_t (*)(FD_ANYARGS))sub_14088b860)(v1,   &v25);
+        ((void (*)(FD_ANYARGS))sub_14088b860)(v1,   &v25);
         sub_145bb2b80(v1, v24, v20, v25);
     }
     v26 = v1->f0x9c_32;
@@ -215,6 +217,6 @@ void sub_1408dcc90(struct s_1408dcc90_0 *a1, uint128_t a2, uint32_t a3)
     sub_142143840(v3);
     sub_1408dd1d0(a1);
     sub_14138da80(a1, v3->f0x8_64);
-    sub_141634fc0(v1);
-    return;
+    v10 = sub_141634fc0(v1);
+    return v10;
 }

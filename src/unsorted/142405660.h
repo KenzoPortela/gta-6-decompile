@@ -32,13 +32,13 @@ struct s_142405850_0;
 
 extern const uint8_t g_1461dd360[];
 
-void sub_142405680(struct class_1461dd590 *a1, struct s_142405680_1 *a2);
-void sub_142405740(struct class_1461dd590 *a1, struct s_142405740_1 *a2);
+uint64_t sub_142405680(struct class_1461dd590 *a1, struct s_142405680_1 *a2);
+uint64_t sub_142405740(struct class_1461dd590 *a1, struct s_142405740_1 *a2);
 void sub_142405850(struct s_142405850_0 *a1);
 void sub_142405880(void *a1);
-void sub_1424058b0(struct class_1465fb480 *a1, uint32_t a2);
+void *sub_1424058b0(struct class_1465fb480 *a1, uint32_t a2);
 uint64_t sub_1424058e0(void);
-void sub_1424058f0(void *a1);
+int32_t sub_1424058f0(void *a1);
 void *sub_142405900(void *a1, uint32_t a2);
 uint64_t sub_142405930(struct class_1461dccc0 *a1);
 

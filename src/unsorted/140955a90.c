@@ -10,7 +10,7 @@ uint64_t sub_140955a90(struct s_140955a90_0 *a1, uint64_t a2, uint8_t a3, uint8_
     uint64_t v2;
     uint8_t v4, v5;
 
-    if (__builtin_expect(!!((uint8_t)a2 != 0), 0)) {
+    if ((uint8_t)a2 != 0) {
         v1 = a1->f0xc_32 + a1->f0x4_32;
         if (v1 > *(uint32_u *)&g_14abbef40) {
             v2 = 0;
@@ -27,8 +27,8 @@ uint64_t sub_140955a90(struct s_140955a90_0 *a1, uint64_t a2, uint8_t a3, uint8_
         rax = v3;
     }
     v4 = a1->f0x18_8;
-    if (__builtin_expect(!!(a4 != 0), 0)) {
-        if (__builtin_expect(!!((v4 & 1) == 0), 0)) {
+    if (a4 != 0) {
+        if ((v4 & 1) == 0) {
             v2 = 0;
             return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
         }

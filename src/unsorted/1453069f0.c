@@ -15,7 +15,7 @@ void sub_1453069f0(struct s_1453069f0_0 *a1, int32_t a2)
     if (*(uint8_t *)(v2 + 45) == 1) {
         v3 = v2 + 16;
         VCALL(v3, 9)(v3, a1->f0x8_64 & 0xfffffffffffffff0);
-        v4 = as_f32((uint32_t)VCALL(v3, 4)(v3, 0));
+        v4 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v3, 4))(v3, 0));
         v5 = (uint64_t)a1 + (v1 << 2) + 4720;
         v6 = *(float_u *)v5;
         if (v4 != v6) {

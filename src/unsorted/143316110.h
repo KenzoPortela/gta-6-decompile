@@ -122,11 +122,11 @@ extern const uint8_t g_1463f0780[];
 extern const uint8_t g_1463f0800[];
 extern const uint8_t g_1463f0880[];
 
-void sub_1433162e0(struct s_1433162e0_0 *a1, struct s_1433162e0_1 *a2);
-void sub_143316350(struct s_143316350_0 *a1);
+int32_t sub_1433162e0(struct s_1433162e0_0 *a1, struct s_1433162e0_1 *a2);
+uint64_t sub_143316350(struct s_143316350_0 *a1);
 void sub_1433163a0(struct s_1433163a0_0 *a1, struct s_1433163a0_1 *a2);
-void sub_143316500(struct s_143316500_0 *a1, struct s_143316500_1 *a2);
-void sub_143316540(struct s_141ab0690_0 *a1, struct s_143316540_1 *a2, uint64_t a3, uint64_t a4);
+uint64_t sub_143316500(struct s_143316500_0 *a1, struct s_143316500_1 *a2);
+uint64_t sub_143316540(struct s_141ab0690_0 *a1, struct s_143316540_1 *a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

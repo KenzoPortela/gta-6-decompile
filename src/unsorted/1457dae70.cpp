@@ -16,16 +16,16 @@ void class_1461a16d0::vf26()
     if ((uint8_t)sub_1457daf10(this->f0x1e8_32, this->f0x1ec_32) == 0) {
         this->sub_1422c2ab0(); return;
     }
-    v1 = ((struct class_146195790 *)(*(ptr_u *)&g_14aad3ce0));
+    v1 = *(ptr_u *)&g_14aad3ce0;
     this->f0x1c8_64 = 0;
-    this->f0x1c0_64 = ((uint64_t)(sub_1457daf00(this, ((uint64_t)(sub_1419c60e0)), 0, ((char *)((void *)this)) + 456)));
-    v1->vt->vf27(v1, ((char *)((void *)this)) + 448, 0, ((char *)((void *)this)) + 456); return;
+    this->f0x1c0_64 = sub_1457daf00(this, sub_1419c60e0, 0, (void *)this + 456);
+    v1->vt->vf27(v1, (void *)this + 448, 0, (void *)this + 456); return;
 }
 
 void *sub_1457daf00(void *a1, uint64_t a2, int32_t a3, void *a4)
 {
     *(uint64_u *)a4 = a2;
-    return ((char *)(a1)) + a3;
+    return a1 + a3;
 }
 
 int8_t sub_1457daf10(uint32_t a1, uint32_t a2)

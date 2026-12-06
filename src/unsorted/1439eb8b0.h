@@ -52,7 +52,7 @@ struct s_1439eb8b0_0;
 struct s_1439eb8b0_1;
 struct s_1439eb5c0_0;
 
-int8_t sub_1439eb8b0(struct s_1439eb8b0_0 *a1, struct s_1439eb8b0_1 *a2);
+void sub_1439eb8b0(struct s_1439eb8b0_0 *a1, struct s_1439eb8b0_1 *a2);
 void sub_1439eb950(struct s_1439eb950_0 *a1);
 
 #ifdef __cplusplus

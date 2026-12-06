@@ -7,13 +7,13 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1435348c0(void)
+struct class_1465f67f8 *sub_1435348c0(void)
 {
     struct class_1465f67f8 *v1;
 
-    v1 = (struct class_1465f67f8 *)sub_144d9c160(152);
+    v1 = (struct class_1465f67f8 *)sub_144d9c160(152, 8);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v1->f0x8_32 = 0;
     v1->vt = (void *)&g_1465f67f8;
@@ -23,5 +23,5 @@ void sub_1435348c0(void)
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
         v1->f0x90_64 = 0;
     }
-    return;
+    return v1;
 }

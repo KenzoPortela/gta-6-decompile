@@ -13,10 +13,10 @@ struct class_1462d18a0 *class_1462d18a0::vf1()
     v1 = (struct class_1462d18a0 *)sub_140871a00();
     if (v1 != NULL) {
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
-        v1->vt = ((struct class_1462d18a0_vtbl *)((void *)&g_1462d18a0));
-        v2 = *(v256_u *)(((char *)((void *)this)) + 188);
-        *(v256_u *)(((char *)((void *)v1)) + 160) = *(v256_u *)(((char *)((void *)this)) + 160);
-        *(v256_u *)(((char *)((void *)v1)) + 188) = v2;
+        v1->vt = (void *)&g_1462d18a0;
+        v2 = *(v256_u *)((void *)this + 188);
+        *(v256_u *)((void *)v1 + 160) = *(v256_u *)((void *)this + 160);
+        *(v256_u *)((void *)v1 + 188) = v2;
         v1->f0x10_32 = 551;
     }
     return v1;

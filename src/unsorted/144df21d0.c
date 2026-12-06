@@ -72,7 +72,7 @@ void sub_144df21d0(uint32_t a1, void *a2, struct s_144df21d0_2 *a3, struct s_144
                 if (v18 != (uint64_t)sub_144e05fe0) {
                     v12 = ((fn_t)v18)(v16, v17, sub_144e05fe0);
                 } else {
-                    v12 = sub_144e05fe0(v16, v17);
+                    v12 = sub_144e05fe0(v16, v17, 224);
                 }
                 v13 = v15;
                 v9 = (struct s_144e05fa0_0 *)v1->f0x8_64;

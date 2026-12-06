@@ -4,7 +4,7 @@
 #include "unsorted/140f2c230.h"
 #include "unsorted/142334f20.h"
 
-void sub_142334f10(void *a1, uint32_t a2)
+uint64_t sub_142334f10(void *a1, uint32_t a2)
 {
-    ((struct class_1461b8dd0 *)((struct class_1461b8dd0 *)((uint64_t)a1 - 40)))->deleting_dtor(a2); return;
+    return ((struct class_1461b8dd0 *)((struct class_1461b8dd0 *)((uint64_t)a1 - 40)))->deleting_dtor(a2);
 }

@@ -129,7 +129,7 @@ struct s_1440ece90_0 *sub_1440ece90(struct s_1440ece90_0 *a1, struct s_1440ece90
                     sub_1455db994();
                     v16 = v9->f0x12ea_16;
                     v17 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                    v9->f0x12ea_16 = v16 + 1;
+                    v9->f0x12ea_16 = (uint32_t)v16 + 1;
                     if (v17->f0x8_8 != 0) {
                         v18 = v16;
                     } else {

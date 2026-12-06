@@ -7,7 +7,7 @@ struct class_1466fdb10 *class_1466fdb10::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 96);
     }
     return this;
 }
@@ -16,7 +16,7 @@ struct class_1466fdb50 *class_1466fdb50::vf0(uint32_t a2)
 {
     sub_140610680(this->f0x8_64);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 16);
     }
     return this;
 }
@@ -26,7 +26,7 @@ void sub_140610680(uint64_t a1)
     if (a1 == 0) {
         return;
     }
-    sub_144d9c130(a1); return;
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 128); return;
 }
 
 void class_1466fdb10::dtor()
@@ -46,7 +46,7 @@ void class_1466fdb10::dtor()
         VCALL(v3, 0)(v3, 1);
     }
     v4 = (void *)this->f0x48_64;
-    if (__builtin_expect(!!(v4 != NULL), 0)) {
+    if (v4 != NULL) {
         VCALL(v4, 0)(v4, 1); return;
     }
     return;

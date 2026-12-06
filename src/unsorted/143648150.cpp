@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/143648150.h"
 #include "unsorted/14000aa70.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/1401ff730.h"
 #include "unsorted/14020c490.h"
@@ -41,18 +41,18 @@ void class_14647d620::vf1(uint64_t a2, struct s_140057c80_38 *a3, struct s_14020
     if ((v7 | (v4 == NULL)) != 0) {
         if (v7) {
             sub_140210950(v5, v6, 0x85ddf480);
-            sub_140a0d870(((struct s_1400199d0_0 *)(a4->f0x50_64)), 0xcc900d8c, v4); return;
+            sub_140a0d870(a4->f0x50_64, 0xcc900d8c, v4); return;
         }
         sub_140210950(v5, v6, 0x223760a8);
     } else {
         sub_140210950(v5, v6, 0x7acb4c40);
-        sub_140a0d870(((struct s_1400199d0_0 *)(a4->f0x50_64)), 0xcc900d8c, v4);
+        sub_140a0d870(a4->f0x50_64, 0xcc900d8c, v4);
     }
-    sub_140a0d870(((struct s_1400199d0_0 *)(a4->f0x50_64)), 0x37d71ee, v2);
+    sub_140a0d870(a4->f0x50_64, 0x37d71ee, v2);
     v8 = this->f0x10_32;
     if (v8 != 0) {
-        sub_140210950(((struct s_1400199d0_0 *)(a4->f0x50_64)), 0xddecf2ea, v8);
-        sub_140210930(((struct s_1400199d0_0 *)(a4->f0x50_64)), 0x8e493fb2, this->f0x14_8); return;
+        sub_140210950(a4->f0x50_64, 0xddecf2ea, v8);
+        sub_140210930(a4->f0x50_64, 0x8e493fb2, this->f0x14_8); return;
     }
     return;
 }

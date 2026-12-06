@@ -34,15 +34,15 @@
 #include "unsorted/145c8f590.h"
 #include "unsorted/145c8f5c0.h"
 
-void sub_14220fca0(void)
+uint64_t sub_14220fca0(void)
 {
     uint64_t v1;
 
-    sub_1401bd1f0(((struct s_140008d40_0 *)(&g_147134ed8)), 0, 0);
+    sub_1401bd1f0(&g_147134ed8, 0, 0);
     atexit(sub_142210150);
-    sub_1401bd1f0(((struct s_140008d40_0 *)(&g_147134ee8)), 0, 0);
+    sub_1401bd1f0(&g_147134ee8, 0, 0);
     atexit(sub_142210160);
-    sub_1401bd1f0(((struct s_140008d40_0 *)(&g_147134ef8)), 0, 0);
+    sub_1401bd1f0(&g_147134ef8, 0, 0);
     atexit(sub_142210170);
     *(uint128_u *)&g_147134f08 = 0;
     atexit(sub_142210180);
@@ -54,10 +54,10 @@ void sub_14220fca0(void)
     *(uint64_u *)&g_1471b6040 = 0xffffffff00000000;
     *(uint32_u *)&g_1471b6050 = 0;
     *(uint32_u *)&g_1471b605c = 1000;
-    sub_141cf44b0(((struct s_141cf44b0_0 *)(&g_1471b62e0)), ((uint64_t)("disableHangInSafeZone")));
+    sub_141cf44b0(&g_1471b62e0, "disableHangInSafeZone");
     *(uint64_u *)&g_1471b6328 = 0;
     *(v256_u *)&g_1471b6308 = v256(0, 0, 0, 0);
-    atexit(sub_1422101f0);
+    atexit(sub_1422101f0, 178);
     sub_145c8f4d0();
     sub_144daa2b0(&g_1471b6370);
     *(uint64_u *)&g_1471b6378 = 0;
@@ -66,7 +66,7 @@ void sub_14220fca0(void)
     *(uint64_u *)&g_1471b6390 = 0xffffffff00000000;
     *(uint32_u *)&g_1471b63a0 = 0;
     *(uint32_u *)&g_1471b63ac = 1000;
-    sub_145c8f590();
+    sub_145c8f590(136, 1);
     *(uint64_u *)&g_1471b63c0 = 127;
     *(uint64_u *)&g_1471b63b8 = 0xffffffff00000000;
     *(uint32_u *)&g_1471b63c8 = 0;
@@ -94,8 +94,8 @@ void sub_14220fca0(void)
     atexit(sub_142210220);
     sub_145bf9a40();
     atexit(sub_142210390);
-    sub_141f67540(((struct s_141499b60_0 *)(&g_1471b90b0)));
-    sub_145978850();
+    sub_141f67540(&g_1471b90b0);
+    sub_145978850(176);
     atexit(sub_1422103a0);
     *(uint64_u *)&g_1471be590 = 127;
     *(uint64_u *)&g_1471be588 = 0xffffffff00000000;
@@ -104,8 +104,8 @@ void sub_14220fca0(void)
     *(uint64_u *)&g_1471be5d8 = 0xffffffff00000000;
     *(uint32_u *)&g_1471be5e8 = 0;
     *(uint32_u *)&g_1471be5f4 = 1000;
-    *(uint64_u *)&g_1471bf918 = ((uint64_u)(sub_140324530()));
-    sub_1422103b0(((void *)("+randomDebugMemoryFilling")));
+    *(uint64_u *)&g_1471bf918 = sub_140324530();
+    sub_1422103b0("+randomDebugMemoryFilling");
     *(uint64_u *)&g_1471bf990 = 127;
     *(uint64_u *)&g_1471bf988 = 0xffffffff00000000;
     *(uint32_u *)&g_1471bf998 = 0;
@@ -160,5 +160,5 @@ void sub_14220fca0(void)
     *(uint64_u *)&g_1471bfec0 = 0xffffffff00000000;
     *(uint32_u *)&g_1471bfed0 = 0;
     *(uint32_u *)&g_1471bfedc = 1000;
-    sub_144daa2b0(&g_1471bfee8); return;
+    return sub_144daa2b0(&g_1471bfee8);
 }

@@ -99,16 +99,16 @@ void sub_144e6c270(struct s_144e6c270_0 *a1, struct s_144e6c270_1 *a2, struct s_
                     ((fn_t)v13)(a1, v12, v11, 736);
                 } else {
                     v14 = (struct s_144e6c270_34 *)a1->f0x8_64;
+                    v15 = (uint32_t)v12 >> 2;
                     sub_144da8e30(v14, v12, v11, 736);
                     sub_144da8e20(v14, v12, 0);
-                    v15 = (uint32_t)v12 >> 2;
                     *(uint16_u *)((void *)v14 + (v15 << 1) + 0x70c0) = 0;
                 }
             } else {
                 v16 = (struct s_144e6c270_34 *)a1->f0x8_64;
+                v17 = (uint32_t)v12 >> 2;
                 sub_144e6cdc0(v16, v12, v11, 736);
                 sub_144e6cda0(v16, v12, 0);
-                v17 = (uint32_t)v12 >> 2;
                 *(uint16_u *)((void *)v16 + (v17 << 1) + 0x70c0) = 0;
             }
         }
@@ -275,7 +275,7 @@ void sub_144e6c270(struct s_144e6c270_0 *a1, struct s_144e6c270_1 *a2, struct s_
         if (v63 != (uint64_t)sub_144e6cdd0) {
             v64 = (struct s_144e6c270_40 *)((fn_t)v63)(*(uint64_u *)&g_14a924830);
         } else {
-            v64 = (struct s_144e6c270_40 *)sub_144e6cdd0();
+            v64 = (struct s_144e6c270_40 *)sub_144e6cdd0(208);
         }
         v65 = a3->f0xc_16;
         v66 = *(uint64_u *)(a1->f0x0_64 + 200);
@@ -326,7 +326,7 @@ void sub_144e6c270(struct s_144e6c270_0 *a1, struct s_144e6c270_1 *a2, struct s_
             v77 = (struct s_144e6c270_42 *)((fn_t)v76)(*(uint64_u *)&g_14a924830);
             v78 = a3->f0xe_16;
         } else {
-            v77 = (struct s_144e6c270_42 *)sub_144e6cdb0();
+            v77 = (struct s_144e6c270_42 *)sub_144e6cdb0(176);
             v78 = v75;
         }
         v79 = *(uint64_u *)(a1->f0x0_64 + 200);
@@ -523,12 +523,15 @@ uint64_t sub_144e6ce20(uint8_t a1, struct s_144e6ce20_1 *a2)
     return ((fn_t)*(uint64_u *)(*(uint64_u *)&g_146b16378 + 240))(*(uint64_u *)&g_14a924830, v1);
 }
 
-void class_1466d0d20__vf10(uint64_t a1, struct s_144e6ce60_1 *a2)
+uint64_t class_1466d0d20__vf10(uint64_t a1, struct s_144e6ce60_1 *a2)
 {
+    uint64_t v1;
+
     a2->f0x0_64 = *(uint64_u *)(*(uint64_u *)&g_14a9253c8 + 40);
     a2->f0x8_64 = *(uint64_u *)&g_14a9253d0;
-    a2->f0x10_64 = *(uint64_u *)(*(uint64_u *)&g_14a92d4b0 + 40);
-    return;
+    v1 = *(uint64_u *)(*(uint64_u *)&g_14a92d4b0 + 40);
+    a2->f0x10_64 = v1;
+    return v1;
 }
 
 void *sub_144e6ce90(struct s_144e6ce90_0 *a1)

@@ -3,10 +3,9 @@
 #include "unsorted/140834e60.h"
 #include "unsorted/14010e720.h"
 
-uint64_t sub_140834e60(struct class_14667b160 *a1)
+void sub_140834e60(struct class_14667b160 *a1)
 {
     uint64_t r13;
-    uint64_t rax;
     uint8_t v1;
     int32_t v2, v86, v87;
     void *v3, *v5, *v6, *v7, *v9, *v11, *v12, *v13, *v20, *v39, *v43, *v44, *v50, *v51, *v72, *v74;
@@ -21,8 +20,7 @@ uint64_t sub_140834e60(struct class_14667b160 *a1)
 
     v1 = a1->f0x11_8;
     if ((v1 & 0x40) != 0) {
-        a1 = (struct class_14667b160 *)((rax & 0xffffffffffffff00) | v1);
-        return (uint64_t)a1;
+        return;
     }
     a1->f0x11_8 = v1 | 0x40;
     v2 = a1->f0xd4_32;
@@ -38,8 +36,7 @@ uint64_t sub_140834e60(struct class_14667b160 *a1)
         }
     }
     if ((uint64_t)v5 == v4) {
-        a1 = (struct class_14667b160 *)(uint64_t)v2;
-        return (uint64_t)a1;
+        return;
     }
     v6 = (void *)a1->f0xb0_64;
     do {
@@ -152,5 +149,5 @@ uint64_t sub_140834e60(struct class_14667b160 *a1)
             v5 = v5 + 16;
         }
     } while ((uint64_t)v5 != v4);
-    return (uint64_t)a1;
+    return;
 }

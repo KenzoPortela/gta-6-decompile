@@ -14,12 +14,12 @@ void *class_1466a2230::vf1(void *a2)
 
     v1 = (void *)this->f0x30_64;
     if (v1 != NULL) {
-        v2 = as_f32((uint32_t)VCALL(v1, 1)(v1));
+        v2 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1));
     } else {
         v2 = this->f0x38_f32;
     }
-    v3 = *(uint128_t *)(((char *)((void *)this)) + 16);
-    v4 = *(uint128_t *)(((char *)((void *)this)) + 32);
+    v3 = *(uint128_t *)((void *)this + 16);
+    v4 = *(uint128_t *)((void *)this + 32);
     v5 = v_fmul32x4(v3, v4);
     v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
     v7 = v_select32x4(v_fcmp_olt32x4(v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7)), 0), v4 ^ u128(0x8000000080000000, 0x8000000080000000), v4);

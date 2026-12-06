@@ -21,8 +21,8 @@ void sub_142a71b00(struct s_142a71b00_0 *a1, void *a2)
 {
     struct s_140788ba0_0 *v1;
     void *v2;
-    uint32_t v3, v6, v7;
-    uint64_t v4, v5, v8;
+    uint32_t v3, v7, v8;
+    uint64_t v4, v5, v6, v9;
     uint32_t local_11c;
     uint8_t local_118[264];
 
@@ -42,38 +42,39 @@ void sub_142a71b00(struct s_142a71b00_0 *a1, void *a2)
             sub_1458ef820(a1);
         }
         sub_140788ba0(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 240);
     }
     a1->f0x271_8 = 1;
     v2 = *(ptr_u *)&g_149df79c8;
     v3 = *(uint32_u *)&g_149df79c4;
     if (v3 != 0) {
-        v4 = 0;
+        v4 = (uint64_t)v3 << 3;
+        v5 = 0;
         do {
-            if (*(uint64_u *)(v2 + v4) == (uint64_t)sub_142a5a7d0) {
+            if (*(uint64_u *)(v2 + v5) == (uint64_t)sub_142a5a7d0) {
                 return;
             }
-            v4 = v4 + 8;
-        } while ((uint64_t)v3 << 3 != v4);
+            v5 = v5 + 8;
+        } while (v4 != v5);
     }
     if (v3 != *(uint32_u *)&g_149df79c0) {
-        v5 = v3;
+        v6 = v3;
     } else {
-        v6 = (v3 > 1 ? v3 >> 1 : 1) + v3;
-        v2 = (void *)sub_144d9c140(8, (uint64_t)v6 << 3);
-        v7 = *(uint32_u *)&g_149df79c4;
-        if (v7 != 0) {
-            memcpy(v2, *(uint64_u *)&g_149df79c8, (uint64_t)v7 << 3);
-        }
-        v8 = *(uint64_u *)&g_149df79c8;
+        v7 = (v3 > 1 ? v3 >> 1 : 1) + v3;
+        v2 = (void *)sub_144d9c140(8, (uint64_t)v7 << 3);
+        v8 = *(uint32_u *)&g_149df79c4;
         if (v8 != 0) {
-            sub_144d9c130(v8);
+            memcpy(v2, *(uint64_u *)&g_149df79c8, (uint64_t)v8 << 3);
+        }
+        v9 = *(uint64_u *)&g_149df79c8;
+        if (v9 != 0) {
+            sub_144d9c130(v9);
         }
         *(ptr_u *)&g_149df79c8 = v2;
-        *(uint32_u *)&g_149df79c0 = v6;
-        v5 = *(uint32_u *)&g_149df79c4;
+        *(uint32_u *)&g_149df79c0 = v7;
+        v6 = *(uint32_u *)&g_149df79c4;
     }
-    *(uint32_u *)&g_149df79c4 = (uint32_t)v5 + 1;
-    *(ptr_u *)(v2 + (v5 << 3)) = (void *)sub_142a5a7d0;
+    *(uint32_u *)&g_149df79c4 = (uint32_t)v6 + 1;
+    *(ptr_u *)(v2 + (v6 << 3)) = (void *)sub_142a5a7d0;
     return;
 }

@@ -8,7 +8,7 @@ extern "C" {
 struct s_140a51a00_0 {
     union {
         struct __attribute__((packed)) {
-            uint64_t f0x0_64;
+            uint8_t _pad_0x0[8];
             union { uint32_t f0x8_32; float f0x8_f32; };
             union { uint32_t f0xc_32; float f0xc_f32; };
             uint64_t f0x10_64;
@@ -54,9 +54,7 @@ struct s_140a51a00_0 {
         struct __attribute__((packed)) {
             uint8_t _pad1_0x0[20];
             union { uint32_t f0x14_32; float f0x14_f32; };
-            uint8_t _pad1_0x18[16];
-            uint64_t f0x28_64;
-            uint8_t _pad1_0x30[1040];
+            uint8_t _pad1_0x18[1064];
             uint64_t f0x440_64;
             uint8_t _pad1_0x448[12];
             uint64_t f0x454_64;

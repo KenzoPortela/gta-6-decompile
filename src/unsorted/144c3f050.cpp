@@ -24,7 +24,7 @@ void class_146708bf0::vf41(uint64_t a2, uint32_t a3)
     local_2c = 0x3e4ccccd;
     v1 = this->vt->vf25(this);
     v2 = (struct s_144c3f050_32 *)this->f0x8_64;
-    sub_145467f40(v2->f0x44_32, ((struct s_145467f50_1 *)(v2->f0x48_64)), v1, &local_2c);
+    sub_145467f40(v2->f0x44_32, v2->f0x48_64, v1, &local_2c);
     v3 = as_f32(local_2c);
     v4 = *(uint32_u *)&g_14ab778b0;
     v5 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v3 < 0.2f), u128(0x3e4ccccd3e4ccccd, 0x3e4ccccd3e4ccccd), insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v3)), 0, 32));

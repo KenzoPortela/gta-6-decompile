@@ -9,44 +9,54 @@
 
 int32_t sub_145d29710(struct class_1463c9130 *a1, uint32_t a2)
 {
-    uint32_t v1, v3, v4;
-    struct s_145d29710_32 *v2;
-    void *v5;
-    struct s_145d29710_33 *v6;
-    uint8_t v7;
-    uint64_t v8, v9;
+    uint32_t v1, v2, v4, v5;
+    struct s_145d29710_32 *v3;
+    void *v6;
+    struct s_145d29710_33 *v7;
+    uint8_t v8;
+    uint64_t v9, v10;
 
     v1 = a1->f0x378_32;
     if (v1 == 0x1ffff) {
-        return 0;
-    }
-    v2 = *(ptr_u *)&g_14abbe2e8;
-    v3 = v1 & 0x1ffff;
-    v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((~v4 & v2->f0x30_32) != 0 || (v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
-        return 0;
-    }
-    v5 = (void *)v2->f0x0_64;
-    if (v5 == NULL) {
-        return 0;
-    }
-    v6 = (struct s_145d29710_33 *)sub_144fbbe70(*(uint32_u *)(v5 + v3 * v2->f0x8_32 + 156));
-    if (v6 == NULL) {
-        return 0;
-    }
-    if (*(uint8_t *)(v6->f0x50_64 + 13) != 1) {
-        return 0;
-    }
-    v7 = a1->f0x500_32;
-    if ((v7 & 1) != 0) {
-        v8 = sub_1418308a0(a2);
-        if ((((v7 & 4) == 0) | (uint8_t)v8) == 0) {
-            v9 = a1->f0x4f8_64;
-            if ((v9 & 0x280000000) != 0) {
-                return (v8 & 0xffffffffffffff00) | 1;
+        v2 = 0;
+    } else {
+        v3 = *(ptr_u *)&g_14abbe2e8;
+        v4 = v1 & 0x1ffff;
+        v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
+        if ((~v5 & v3->f0x30_32) != 0) {
+            v2 = 0;
+        } else if ((v5 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+            v2 = 0;
+        } else {
+            v6 = (void *)v3->f0x0_64;
+            if (v6 == NULL) {
+                v2 = 0;
+            } else {
+                v7 = (struct s_145d29710_33 *)sub_144fbbe70(*(uint32_u *)(v6 + v4 * v3->f0x8_32 + 156));
+                if (v7 == NULL) {
+                    v2 = 0;
+                } else if (*(uint8_t *)(v7->f0x50_64 + 13) != 1) {
+                    v2 = 0;
+                } else {
+                    v8 = a1->f0x500_32;
+                    if ((v8 & 1) != 0) {
+                        v9 = sub_1418308a0(a2);
+                        if ((((v8 & 4) == 0) | (uint8_t)v9) != 0) {
+                            v2 = 0;
+                        } else {
+                            v10 = a1->f0x4f8_64;
+                            if ((v10 & 0x280000000) != 0) {
+                                v2 = (v9 & 0xffffffffffffff00) | 1;
+                            } else {
+                                v2 = ((uint32_t)v10 >> 26) & 1;
+                            }
+                        }
+                    } else {
+                        v2 = 0;
+                    }
+                }
             }
-            return ((uint32_t)v9 >> 26) & 1;
         }
     }
-    return 0;
+    return v2;
 }

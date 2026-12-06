@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140a785f0_32 s_1402baa20_32
+#define s_140a785f0_16 s_1402baa20_32
 #define s_140a78230_33 s_140a78230_32
 #define s_140a78230_34 s_140050480_35
 #define s_140a78390_32 s_140034eb0_35
@@ -30,6 +30,7 @@ _Static_assert(sizeof(struct s_140a788d0_0) == 243598, "");
 
 struct class_1466839d0;
 struct s_1405db500_34;
+struct s_1402baa20_32;
 struct s_140a788d0_0;
 struct s_140a788d0_0;
 
@@ -50,11 +51,11 @@ extern uint8_t g_14ab45c80[];
 extern uint32_t g_14ab45c84;
 
 void sub_140a78230(void);
-int8_t sub_140a78370(void);
+void sub_140a78370(void);
 void sub_140a78390(void);
 uint64_t sub_140a78400(struct s_140a78400_0 *a1);
 void sub_140a784a0(void);
-float sub_140a784b0(void);
+void sub_140a784b0(void);
 void sub_140a78620(void);
 void sub_140a788d0(struct s_140a788d0_0 *a1);
 int32_t sub_140a78950(uint32_t a1);

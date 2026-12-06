@@ -9,9 +9,10 @@ extern "C" {
 #define s_1420f5c30_1 class_1466279e0
 
 struct class_1466279e0;
+struct s_1420f5ca0_1;
 struct s_141b41530_0;
 
-void sub_1420f5c30(struct s_144528130_0 *a1, struct class_1466279e0 *a2);
+struct s_1420f5ca0_1 *sub_1420f5c30(struct s_144528130_0 *a1, struct class_1466279e0 *a2);
 
 #ifdef __cplusplus
 }

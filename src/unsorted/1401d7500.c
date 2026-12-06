@@ -16,7 +16,7 @@ void sub_1401d7510(struct s_1401d7510_0 *a1)
 
     v1 = a1->f0x10_32;
     a1->f0x14_32 = v1;
-    if (__builtin_expect(!!(v1 < 0), 0)) {
+    if (v1 < 0) {
         v2 = NULL;
     } else {
         v2 = *(ptr_u *)((void *)a1 + ((int64_t)v1 << 3) + 32);

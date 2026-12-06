@@ -22,7 +22,7 @@ int32_t sub_141fed910(struct s_141293e30_2 *a1)
         for (;;) {
             v4 = *(ptr_u *)(local_158 + (v2 << 3) + 40);
             if (v4 == NULL) goto continue_b5;
-            if ((uint32_t)VCALL(v4, 5)(v4)   == 3 && (v4->f0x3b5_8 & 1) != 0) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 5))(v4)   == 3 && (v4->f0x3b5_8 & 1) != 0) {
                 return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
             }
         continue_b5:

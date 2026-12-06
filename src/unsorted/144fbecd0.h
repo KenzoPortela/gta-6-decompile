@@ -9,7 +9,7 @@ extern "C" {
 
 
 void sub_144fbecd0(void *a1, void *a2, void *a3);
-uint64_t sub_144fbed00(void *a1, void *a2, uint32_t a3, void *a4);
+void sub_144fbed00(void *a1, void *a2, uint32_t a3, void *a4);
 
 #ifdef __cplusplus
 }

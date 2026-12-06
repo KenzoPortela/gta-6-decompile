@@ -9,7 +9,7 @@
 #include "unsorted/141093ff0.h"
 #include "unsorted/144f25d40.h"
 
-void class_14639dce0::vf1()
+struct s_1400947e0_0 *class_14639dce0::vf1()
 {
     void *v1, *v2;
     uint32_t v3, v5, v8, v10;
@@ -33,10 +33,10 @@ void class_14639dce0::vf1()
     } else {
         VCALL(v2, 14)(v2, local_28, v4);
         if (*(uint32_u *)&local_28[4] != 1) {
-            ((int32_t (*)(FD_ANYARGS))sub_1400947e0)(local_28,   &v6);
+            sub_1400947e0(local_28,   &v6);
             v7 = (uint32_t)f32_to_i64_trunc(as_f32((uint32_t)v6)) + 1;
         } else {
-            v7 = sub_144f260b0(((struct s_1400947e0_0 *)(local_28)));
+            v7 = sub_144f260b0(local_28);
         }
         v5 = (uint32_t)v7 < 20 ? (uint32_t)v7 : 20;
     }
@@ -47,15 +47,14 @@ void class_14639dce0::vf1()
     v10 = this->f0x30_32;
     *(uint32_u *)&local_18[4] = 1;
     *(uint32_u *)local_18 = v10;
-    sub_141a4d950(v9, ((struct s_140094bc0_1 *)(local_28)), ((struct s_1400947e0_0 *)(local_18)));
-    sub_1409e4820(((struct s_1400947e0_0 *)(((char *)((void *)this)) + 40)), ((struct s_1400947e0_0 *)(local_28)));
-    return;
+    sub_141a4d950(v9, local_28, local_18);
+    return (struct s_1409e4820_0 *)sub_1409e4820((void *)this + 40, local_28);
 }
 
 void sub_141a4d950(uint64_t a1, struct s_141a4d950_1 *a2, struct s_1400947e0_0 *a3)
 {
     a2->f0x0_64 = a1;
-    sub_141a4d960(((struct s_140005030_32 *)(a2)), a3); return;
+    sub_141a4d960(a2, a3); return;
 }
 
 struct s_141a4d960_0 *sub_141a4d960(struct s_141a4d960_0 *a1, struct s_1400947e0_0 *a2)
@@ -68,7 +67,7 @@ struct s_141a4d960_0 *sub_141a4d960(struct s_141a4d960_0 *a1, struct s_1400947e0
         if (v1 != 2) {
             return a1;
         }
-        ((int32_t (*)(FD_ANYARGS))sub_1400947e0)(a2,   &v2);
+        sub_1400947e0(a2,   &v2);
         if (!(1e-6f > f32_max_x86(as_f32((uint32_t)v2 ^ 0x80000000), as_f32((uint32_t)v2)))) {
             a1->f0x0_32 = as_u32(as_f32(a1->f0x0_32) / as_f32((uint32_t)v2));
             return a1;

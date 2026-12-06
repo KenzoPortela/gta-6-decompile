@@ -24,9 +24,8 @@ void *sub_140a618e0(uint32_t a1)
         for (;;) {
             if (v3 - 1 > 62) break;
             v4 = v3;
-            v5 = v2->f0x8_32;
+            v5 = atomic_cas32((uint64_t)&v2->f0x8_32, v3, v3 + 1);
             v6 = v3 == v5;
-            v2->f0x8_32 = v6 ? v3 + 1 : v5;
             v7 = v6 ? v4 : (uint64_t)v5;
             if (v3 == v7) {
                 rbx = (void *)v2 + v4 * 24 + 16;
@@ -58,16 +57,15 @@ void *sub_140a618e0(uint32_t a1)
         }
         v10->f0x0_64 = (uint64_t)v2;
         v10->f0x8_32 = 1;
-        v16 = *(ptr_u *)v1;
+        v16 = (struct s_140a618e0_32 *)atomic_cas64(v1, (uint64_t)v2, (uint64_t)v10);
         v17 = v2 == v16;
-        *(uint64_u *)v1 = v17 ? (uint64_t)v10 : (uint64_t)v16;
         v18 = v17 ? v2 : v16;
         v19 = v2 == v18;
         if (v19) {
             rbx = (void *)v10 + 16;
         } else {
             if ((uint64_t)v10 - *(uint64_u *)&g_1475e6f48 >= *(uint64_u *)&g_1475e6f50) {
-                sub_144d9c130(v10);
+                sub_144d9c130(v10, 16);
             } else {
                 v20 = *(uint64_u *)&g_1475e6f60;
                 v21 = *(uint64_u *)&g_1475e6f68;

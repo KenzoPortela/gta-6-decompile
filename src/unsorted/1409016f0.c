@@ -16,31 +16,32 @@
 
 int8_t sub_1409016f0(struct s_1409016f0_0 *a1, struct s_144da64b0_0 *a2)
 {
-    uint32_t v1, v4;
-    uint64_t v2;
-    uint8_t v3, v5, v6, v7;
+    uint32_t v1, v5;
+    uint64_t v2, v3;
+    uint8_t v4, v6, v7, v8;
 
     v1 = (uint32_t)sub_144debc60(a2);
     if (v1 != 0) {
-        v2 = 0;
+        v2 = (uint64_t)v1 * 48 - 48;
+        v3 = 0;
         for (;;) {
-            sub_140901760(a1, *(uint64_u *)(a1->f0x10_64 + v2));
-            v3 = a1->f0x48_8;
-            v4 = (__clobbered_rcx & 0xffffffffffffff00) | v3;
-            v5 = v3 & 2;
-            v6 = v5;
-            if (v5 == 0 || (v3 & 1) == 0) {
-                return (v6 != 0) & (uint8_t)v4;
+            sub_140901760(a1, *(uint64_u *)(a1->f0x10_64 + v3));
+            v4 = a1->f0x48_8;
+            v5 = (__clobbered_rcx & 0xffffffffffffff00) | v4;
+            v6 = v4 & 2;
+            v7 = v6;
+            if (v6 == 0 || (v4 & 1) == 0) {
+                return (v7 != 0) & (uint8_t)v5;
             }
-            if ((uint64_t)v1 * 48 - 48 == v2) {
-                return (v6 != 0) & (uint8_t)v4;
+            if (v2 == v3) {
+                return (v7 != 0) & (uint8_t)v5;
             }
-            v2 = v2 + 48;
+            v3 = v3 + 48;
         }
     }
-    v7 = a1->f0x48_8;
-    v4 = (__clobbered_rcx & 0xffffffffffffff00) | v7;
-    return ((v7 & 2) != 0) & (uint8_t)v4;
+    v8 = a1->f0x48_8;
+    v5 = (__clobbered_rcx & 0xffffffffffffff00) | v8;
+    return ((v8 & 2) != 0) & (uint8_t)v5;
 }
 
 void sub_140901760(struct s_140901760_0 *a1, struct s_140901760_1 *a2)
@@ -64,10 +65,9 @@ void sub_140901760(struct s_140901760_0 *a1, struct s_140901760_1 *a2)
     }
     v1 = (struct s_140901760_32 *)a2->f0x8_64;
     v2 = a1->f0x48_8;
+    v3 = v2;
     if ((v2 & 1) == 0) {
-        if ((v2 & 4) == 0) {
-            v3 = v2;
-        } else {
+        if ((v2 & 4) != 0) {
             v4 = (struct s_144f5baf0_2 *)v1->f0x18_64;
             *(ptr_u *)local_118 = local_142;
             *(ptr_u *)&local_118[8] = (void *)sub_145955790;

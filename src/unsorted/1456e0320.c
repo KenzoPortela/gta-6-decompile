@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/1456e0320.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/14002eb40.h"
 #include "unsorted/140080df0.h"
 #include "unsorted/14012d480.h"
 #include "unsorted/14018d860.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1402713e0.h"
 #include "unsorted/14050c850.h"
 #include "unsorted/144da10f0.h"
@@ -52,10 +52,13 @@ void *sub_1456e0320(uint32_t a1)
                 v11 = *(ptr_u *)&g_149e24cc0;
                 v12 = v10 & 0x1ffff;
                 v13 = *(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2));
-                if ((v10 ^ v13) <= 0x1ffff && (v14 = v11->f0x30_32, (v13 & v14) == v14)) {
-                    v15 = (void *)v11->f0x0_64;
-                    if (v15 != NULL) {
-                        return *(ptr_u *)(v15 + v12 * v11->f0x8_32 + 64);
+                if ((v10 ^ v13) <= 0x1ffff) {
+                    v14 = v11->f0x30_32;
+                    if ((v13 & v14) == v14) {
+                        v15 = (void *)v11->f0x0_64;
+                        if (v15 != NULL) {
+                            return *(ptr_u *)(v15 + v12 * v11->f0x8_32 + 64);
+                        }
                     }
                 }
             }

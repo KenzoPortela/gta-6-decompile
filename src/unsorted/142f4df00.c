@@ -26,6 +26,7 @@ int8_t sub_142f4df40(struct class_146399310 *a1)
     uint32_t v1;
     int8_t v2;
     uint64_t v3, v4;
+    uint8_t v5;
 
     if (a1->f0xb22c_32 != 1) {
         return 0;
@@ -42,8 +43,9 @@ int8_t sub_142f4df40(struct class_146399310 *a1)
         }
     } else if (v2 <= -1) {
         v4 = sub_144dc06c0(v1);
+        v5 = 1;
         if ((uint32_t)v4 > *(uint32_u *)&g_149e44898) {
-            return 1;
+            return v5;
         }
     }
     return 0;

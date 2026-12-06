@@ -3,7 +3,7 @@
 #include "unsorted/142dc68a0.h"
 #include "unsorted/140c6f790.h"
 
-int32_t sub_142dc68a0(struct s_142dc68a0_0 *a1)
+void sub_142dc68a0(struct s_142dc68a0_0 *a1)
 {
     a1->f0x0_64 = 0;
     *(uint128_u *)((void *)a1 + 264) = 0;
@@ -34,5 +34,5 @@ int32_t sub_142dc68a0(struct s_142dc68a0_0 *a1)
     a1->f0x292_16 = 0;
     a1->f0x294_8 = 1;
     a1->f0x299_16 = 0;
-    return 0;
+    return;
 }

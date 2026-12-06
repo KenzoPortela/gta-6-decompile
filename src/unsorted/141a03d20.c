@@ -10,7 +10,7 @@
 #include "unsorted/144e24ee0.h"
 #include "unsorted/1453abca0.h"
 
-uint64_t sub_141a03d20(struct s_141a03d20_0 *a1, struct s_1453abca0_0 *a2, void *a3, void *a4)
+void sub_141a03d20(struct s_141a03d20_0 *a1, struct s_1453abca0_0 *a2, void *a3, void *a4)
 {
     uint32_t v1, v5, v6, v7, v8;
     uint64_t v2;
@@ -38,26 +38,24 @@ uint64_t sub_141a03d20(struct s_141a03d20_0 *a1, struct s_1453abca0_0 *a2, void 
     if (v8 != 2) {
         if (v8 != 3) {
             if (v8 == 1) {
-                a4 = (void *)sub_14338c0a0(a2, a3, a4, v3, v7);
+                sub_14338c0a0(a2, a3, a4, v3, v7);
             }
         } else {
-            a4 = (void *)sub_14338c130(a2, a3, a4, v3, a1->f0x58_32, a1->f0x5c_32, v7);
+            sub_14338c130(a2, a3, a4, v3, a1->f0x58_32, a1->f0x5c_32, v7);
         }
     } else {
-        a4 = (void *)sub_141a03e20(a2, a3, a4, v3, v7);
+        sub_141a03e20(a2, a3, a4, v3, v7);
     }
-    return (uint64_t)a4;
+    return;
 }
 
-int32_t sub_141a03e20(struct s_1453abca0_0 *a1, void *a2, void *a3, struct s_144e258f0_0 *a4, uint32_t a5)
+void sub_141a03e20(struct s_1453abca0_0 *a1, void *a2, void *a3, struct s_144e258f0_0 *a4, uint32_t a5)
 {
     uint32_t v1;
-    uint64_t v2;
 
     v1 = a5;
     sub_1453abca0(a1, a4, v1, 0);
     *(uint8_t *)a3 = (~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a1)) & 7) == 0;
-    v2 = sub_141a03e80(a4, v1);
-    *(uint8_t *)a2 = v2;
-    return v2;
+    *(uint8_t *)a2 = (uint8_t)sub_141a03e80(a4, v1);
+    return;
 }

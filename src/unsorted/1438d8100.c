@@ -12,29 +12,30 @@ void sub_1438d8100(void *a1)
 {
     uint32_t v1;
     struct s_1438d8100_32 *v2;
-    uint64_t v3;
-    struct s_1438d8100_33 *v4;
-    struct s_1438d8100_34 *v5;
-    uint8_t v6;
+    uint64_t v3, v4;
+    struct s_1438d8100_33 *v5;
+    struct s_1438d8100_34 *v6;
+    uint8_t v7;
 
     v1 = *(uint32_u *)a1;
     v2 = *(ptr_u *)&g_14abbf348;
-    v3 = v2->f0x28_64 + ((uint32_t)(uint16_t)v1 << 4);
-    if (*(uint16_u *)(v3 + 8) != (uint16_t)(v1 >> 16)) {
+    v3 = v1 >> 16;
+    v4 = v2->f0x28_64 + ((uint32_t)(uint16_t)v1 << 4);
+    if (*(uint16_u *)(v4 + 8) != (uint16_t)(v1 >> 16)) {
         return;
     }
-    v4 = *(ptr_u *)v3;
-    if (v4 == NULL) {
+    v5 = *(ptr_u *)v4;
+    if (v5 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v4, 22)(v4, v2, v1 >> 16)   != 0) {
-        v5 = (struct s_1438d8100_34 *)v4->f0x170_64;
-        if (v5 != NULL) {
-            v5->f0x510_32 = 0xffffffff;
-            v6 = v5->f0x518_8;
-            if ((v6 & 1) == 0) {
-                v5->f0x518_8 = v6 | 1;
-                sub_145022920(v5, 1);
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5, v2, v3)   != 0) {
+        v6 = (struct s_1438d8100_34 *)v5->f0x170_64;
+        if (v6 != NULL) {
+            v6->f0x510_32 = 0xffffffff;
+            v7 = v6->f0x518_8;
+            if ((v7 & 1) == 0) {
+                v6->f0x518_8 = v7 | 1;
+                sub_145022920(v6, 1);
                 *(uint32_u *)&g_149251cf4 = 1;
             }
         }

@@ -4,15 +4,15 @@
 #include "unsorted/14086a150.h"
 #include "unsorted/144ef6280.h"
 
-void sub_142cc8700(struct s_142cc8700_0 *a1)
+struct s_142cc8700_16 *sub_142cc8700(struct s_142cc8700_0 *a1)
 {
-    struct s_142cc8700_33 *v1;
-    struct s_142cc8700_34 *v2;
+    struct s_142cc8700_16 *v1;
+    struct s_142cc8700_33 *v2;
     uint32_t v3;
 
-    v1 = (struct s_142cc8700_33 *)sub_144ef6280(*(uint32_u *)(a1->f0x0_64 + 156));
+    v1 = (struct s_142cc8700_16 *)sub_144ef6280(*(uint32_u *)(a1->f0x0_64 + 156));
     if (v1 != NULL) {
-        v2 = (struct s_142cc8700_34 *)a1->f0x8_64;
+        v2 = (struct s_142cc8700_33 *)a1->f0x8_64;
         v3 = v2->f0x0_32;
         if (a1->f0x10_8 == 0) {
             v1->f0x10_32 = v1->f0x10_32 & ~v3;
@@ -88,5 +88,5 @@ void sub_142cc8700(struct s_142cc8700_0 *a1)
             v1->f0x98_32 = v1->f0x98_32 | v2->f0x88_32;
         }
     }
-    return;
+    return v1;
 }

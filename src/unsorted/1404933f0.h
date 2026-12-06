@@ -30,6 +30,8 @@ extern "C" {
 #define s_140494120_0 s_140494100_0
 #define s_140494280_35 s_1401614a0_32
 #define s_140494640_32 s_1400df830_33
+#define s_1409519a0_0 s_140318010_0
+#define s_1451c5f00_16 s_14002eb40_35
 #define s_1452cd690_0 s_1400016d0_33
 
 #define FD_SLOTS_class_1461dd630 FD_SLOTS_class_146187b70 \
@@ -58,17 +60,17 @@ _Static_assert(sizeof(struct class_14662cc90_vtbl) == 312, "");
 #define FD_FIELDS_class_1461dd630 FD_FIELDS_class_146187b70
 struct class_1461dd630 { union { struct class_1461dd630_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461dd630 
 #ifdef __cplusplus
-int32_t vf3(uint32_t a2); struct class_1461dd630 * ctor(); struct class_1461dd630 * deleting_dtor(uint32_t a2); void vf6(); void vf7(); void vf9(uint128_t a2);
+int32_t vf3(uint32_t a2); int32_t vf9(uint128_t a2); struct class_1461dd630 * ctor(); struct class_1461dd630 * deleting_dtor(uint32_t a2); uint64_t vf6(); void vf7();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461dd630) == 4232, "");
 #define FD_FIELDS_class_14662cc90 FD_FIELDS_class_1461d25b0
 struct class_14662cc90 { union { struct class_14662cc90_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14662cc90 
 #ifdef __cplusplus
-struct class_14662cc90 * ctor(uint64_t a2); struct class_14662cc90 * deleting_dtor(uint32_t a2); uint64_t vf15(int32_t a2); void vf1(); void vf33(); void vf36(struct s_140221bf0_33 *a2);
+int8_t vf36(struct s_140221bf0_33 *a2); struct class_14662cc90 * ctor(uint64_t a2); struct class_14662cc90 * deleting_dtor(uint32_t a2); struct s_140015330_32 * vf33(); uint64_t vf15(int32_t a2); void vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14662cc90) == 1040, "");
+_Static_assert(sizeof(struct class_14662cc90) == 1640, "");
 struct s_140493460_0 {
     uint8_t _pad_0x0[2020];
     uint32_t f0x7e4_32;
@@ -167,6 +169,8 @@ struct s_14025a030_0;
 struct s_140221bf0_33;
 struct s_140221bf0_33;
 struct s_140221bf0_33;
+struct s_140318010_0;
+struct s_14002eb40_35;
 struct s_1400016d0_33;
 
 extern uint64_t g_147599c78;
@@ -181,14 +185,14 @@ void sub_1404938d0(void *a1);
 int32_t sub_140493930(void *a1, uint32_t a2, uint32_t a3, uint128_t a4);
 int8_t sub_140493990(uint32_t a1);
 int8_t sub_1404939c0(struct s_1404939c0_0 *a1);
-void sub_140493a20(void);
+int32_t sub_140493a20(void);
 void *sub_140493a30(struct s_140493a30_0 *a1, uint32_t a2, uint64_t a3);
 void *class_146629a40__vf19(struct class_146629a40 *self, uint32_t a2, uint32_t a3);
-uint128_t sub_1404940c0(struct class_1461dd630 *a1);
-uint128_t sub_140494100(struct s_140494100_0 *a1);
+void sub_1404940c0(struct class_1461dd630 *a1);
+void sub_140494100(struct s_140494100_0 *a1);
 void sub_140494120(struct s_140494120_0 *a1);
 int32_t sub_140494140(struct s_140494140_0 *a1, uint32_t a2);
-void sub_1404941d0(void *a1);
+struct s_1409519a0_0 *sub_1404941d0(void *a1);
 void sub_140494230(struct s_140494230_0 *a1, uint32_t a2);
 void *sub_140494280(uint32_t a1);
 void sub_140494640(struct s_1452cd690_0 *a1);

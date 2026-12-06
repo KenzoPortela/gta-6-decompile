@@ -23,11 +23,11 @@ int8_t class_1465cbae0::vf4(struct s_140a7ba40_1 *a2)
         return 0 & (uint8_t)(uint64_t)v1;
     }
     if ((v2->f0x88_8 & 0x10) != 0) {
-        v3 = ((char *)((void *)v2)) + 96;
+        v3 = (void *)v2 + 96;
     } else {
-        v3 = ((char *)((void *)v1)) + 644;
+        v3 = (void *)v1 + 644;
     }
-    v4 = ((uint64_t)(sub_1412a94d0(*(uint32_u *)v3, this->f0x10_32, this->f0x14_32, this->f0x18_8)));
+    v4 = sub_1412a94d0(*(uint32_u *)v3, this->f0x10_32, this->f0x14_32, this->f0x18_8);
     v5 = 1;
     return v5 & (uint8_t)(uint64_t)(uint32_t)v4;
 }

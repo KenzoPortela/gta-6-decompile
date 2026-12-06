@@ -29,7 +29,9 @@ int8_t class_146472a40__vf3(uint64_t a1, struct s_1435fb570_1 *a2, uint8_t a3, s
         v4 = *(ptr_u *)&g_14abb6918;
         v5 = v1 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-        if ((~v6 & v4->f0x30_32) != 0 || (v6 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+        if ((~v6 & v4->f0x30_32) != 0) {
+            v3 = v2;
+        } else if ((v6 & 0x7fe0000) != (v1 & 0xfffe0000)) {
             v3 = v2;
         } else {
             v7 = (void *)v4->f0x0_64;

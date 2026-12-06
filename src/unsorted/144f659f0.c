@@ -3,13 +3,13 @@
 #include "unsorted/144f659f0.h"
 #include "unsorted/143a01440.h"
 
-void class_1466d1340__vf4(uint64_t a1, uint64_t a2, struct s_144f659f0_2 *a3, uint64_t a4, uint64_t a5)
+struct s_144f659f0_16 *class_1466d1340__vf4(uint64_t a1, uint64_t a2, struct s_144f659f0_2 *a3, uint64_t a4, uint64_t a5)
 {
-    struct s_144f659f0_33 *v1;
+    struct s_144f659f0_16 *v1;
     uint32_t v2;
     float v3;
 
-    v1 = (struct s_144f659f0_33 *)a5;
+    v1 = (struct s_144f659f0_16 *)a5;
     if (*(uint8_t *)(a3->f0x88_64 + 752) == 1) {
         v2 = f32_to_i32_trunc(v1->f0x1c_f32);
     } else {
@@ -18,5 +18,5 @@ void class_1466d1340__vf4(uint64_t a1, uint64_t a2, struct s_144f659f0_2 *a3, ui
         v2 = f32_to_i32_trunc(v3);
     }
     v1->f0x0_32 = v2;
-    return;
+    return v1;
 }

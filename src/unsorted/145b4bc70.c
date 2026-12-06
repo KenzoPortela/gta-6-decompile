@@ -21,6 +21,7 @@ int8_t sub_145b4bcb0(uint32_t a1)
 {
     struct s_145b4bcb0_32 *v1;
     uint32_t v2, v3;
+    uint8_t v4;
 
     if (a1 == 0x1ffff) {
         return 0;
@@ -30,8 +31,9 @@ int8_t sub_145b4bcb0(uint32_t a1)
     if ((~v2 & v1->f0x30_32) == 0) {
         v3 = v2 & 0x7fe0000;
         if (v3 == (a1 & 0xfffe0000)) {
+            v4 = 1;
             if (v1->f0x0_64 != 0) {
-                return 1;
+                return v4;
             }
         }
     }

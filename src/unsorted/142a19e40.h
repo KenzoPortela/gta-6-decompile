@@ -28,7 +28,7 @@ _Static_assert(sizeof(struct s_142a19e40_36) == 78098, "");
 
 struct s_142a19e40_0;
 
-void sub_142a19e40(struct s_142a19e40_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7);
+uint64_t sub_142a19e40(struct s_142a19e40_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7);
 
 #ifdef __cplusplus
 }

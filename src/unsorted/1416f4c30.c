@@ -6,7 +6,7 @@
 #include "unsorted/1408bbae0.h"
 #include "unsorted/1414ec300.h"
 
-void sub_1416f4c30(struct s_1416f4c30_0 *a1)
+uint64_t sub_1416f4c30(struct s_1416f4c30_0 *a1)
 {
     struct s_1416f4c30_32 *v1;
     uint64_t v2, v4, v5, v7;
@@ -30,7 +30,7 @@ void sub_1416f4c30(struct s_1416f4c30_0 *a1)
     v6 = (struct s_1416f4c30_34 *)v3->f0x10_64;
     v7 = sub_1416f4cd0(v6->f0x110_64, v6->f0x118_32, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = v7;
-    return;
+    return v7;
 }
 
 uint64_t sub_1416f4cd0(void *a1, uint32_t a2, uint32_t a3)

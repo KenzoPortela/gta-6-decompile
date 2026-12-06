@@ -12,7 +12,7 @@ void sub_145722840(struct s_145722840_0 *a1, void *a2)
         v1 = (void *)a1->f0x240_64;
         if (*(uint64_u *)v1 == (uint64_t)a2) {
             sub_145722790((void *)a1 + 576);
-            sub_144d9c130(v1); return;
+            sub_144d9c130(v1, 16); return;
         }
     }
     return;

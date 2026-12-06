@@ -10,7 +10,7 @@
 #include "unsorted/144fb4f10.h"
 #include "unsorted/145086440.h"
 
-void class_14662e0f0::vf29()
+uint64_t class_14662e0f0::vf29()
 {
     struct s_141761d30_32 *v1;
     struct s_141761d30_34 *v2;
@@ -22,15 +22,15 @@ void class_14662e0f0::vf29()
 
     v1 = (struct s_141761d30_32 *)this->f0x48_64;
     v1->f0x1e_16 = v1->f0x1e_16 | 0x200;
-    v2 = ((struct s_1400016d0_33 *)(*(ptr_u *)(this->f0x40_64 + 176)));
+    v2 = *(ptr_u *)(this->f0x40_64 + 176);
     if (v2 != NULL) {
-        v3 = sub_140301c00(((struct class_1463e5de0 *)(v2->f0x20_64)));
+        v3 = sub_140301c00(v2->f0x20_64);
         if ((uint32_t)v3 != -1) {
-            v4 = (void *)sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64)));
-            sub_144fb4f10(((struct class_146699e40 *)(VCALL(v4, 21)(v4))), &local_38, (uint32_t)v3);
-            v5 = ((char *)((void *)this)) + 112;
+            v4 = (void *)sub_140007d70(this->f0x40_64);
+            sub_144fb4f10(VCALL(v4, 21)(v4), &local_38, (uint32_t)v3);
+            v5 = (void *)this + 112;
             *(uint128_t *)v5 = local_38;
-            v6 = sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64)));
+            v6 = sub_140007d70(this->f0x40_64);
             v7 = *(uint128_t *)(v6 + 112);
             v8 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v7, v7, 4, 12, 5, 13, 6, 14, 7, 15), 16));
             v9 = v_fadd32x4(v_fmuladd32x4(v_fneg32x4(v_shuffle64x2(v8, v8, 1, 3)), 0x4200000042000000, v_fneg32x4(v7)), *(uint128_u *)v5);
@@ -40,15 +40,16 @@ void class_14662e0f0::vf29()
             v13 = v_fadd32x4(v_shuffle32x4(0, v10, 0, 2, 4, 6), v_shuffle32x4(0, v10, 1, 3, 5, 7));
             *(uint128_t *)v5 = v_fadd32x4(v_shuffle32x4(v13, v12, 0, 2, 4, 6), v_shuffle32x4(v13, v12, 1, 3, 5, 7));
         }
-        ((void (*)(FD_ANYARGS))sub_141761e40)(v2,   &v14);
+        sub_141761e40(v2,   &v14);
         this->f0x8c_32 = v14;
         v1 = (struct s_141761d30_32 *)this->f0x48_64;
     }
     v15 = (struct s_141761d30_35 *)v1->f0x10_64;
     if (v15 != NULL) {
-        this->f0x80_64 = ((uint64_t)(sub_145086440(v15->f0x10_32, &local_38, 289)));
+        v15 = (struct s_141761d30_35 *)sub_145086440(v15->f0x10_32, &local_38, 289);
+        this->f0x80_64 = (uint64_t)v15;
     }
-    return;
+    return (uint64_t)v15;
 }
 
 void sub_141761e40(struct s_144fb4270_0 *a1)

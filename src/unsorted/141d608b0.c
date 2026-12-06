@@ -12,6 +12,7 @@ int32_t sub_141d608b0(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6;
     struct s_141d608b0_34 *v7;
+    uint32_t v8;
     uint64_t local_3060;
     uint64_t local_3058;
     uint8_t local_3050[8];
@@ -40,7 +41,7 @@ int32_t sub_141d608b0(void)
             ((fn_t)*(uint64_u *)(v4 - 8))(*(uint64_u *)(v4 - 16), *(uint64_u *)v4);
             v7 = *(ptr_u *)v4;
             if (v7 != NULL) {
-                v7->f0x340_32 = v7->f0x340_32 - 1;
+                v8 = atomic_add32((uint64_t)&v7->f0x340_32, 0xffffffff);
             }
             v6 = v6 + 1;
             v4 = v4 + 24;

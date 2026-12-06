@@ -23,7 +23,7 @@ void *sub_1401a33c0(int32_t a1, uint32_t a2, uint32_t a3)
         sub_14506cdc0(v2, a2, a3, &local_10);
         v3 = (void *)local_10;
         if (v3 != NULL) {
-            if ((uint8_t)VCALL(v3, 0)(v3, 0xf6787c97)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 0))(v3, 0xf6787c97)   != 0) {
                 return (void *)local_10;
             }
         }

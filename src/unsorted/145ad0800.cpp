@@ -10,7 +10,7 @@ struct class_146635e50 *class_146635e50::ctor(struct class_146568df0 *a2)
 {
     this->f0x8_32 = 1;
     this->f0x10_32 = 14;
-    this->vt = ((struct class_146635e50_vtbl *)((void *)&g_146635e50));
+    this->vt = (void *)&g_146635e50;
     if (a2 != NULL) {
         sub_14503e5b0(a2);
     }

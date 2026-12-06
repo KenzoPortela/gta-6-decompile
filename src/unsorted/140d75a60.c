@@ -4,7 +4,7 @@
 #include "unsorted/14006d200.h"
 #include "unsorted/14032f930.h"
 
-void sub_140d75a60(uint32_t a1)
+uint64_t sub_140d75a60(uint32_t a1)
 {
     uint16_t v1;
     struct s_140d75a60_32 *v2;
@@ -17,8 +17,8 @@ void sub_140d75a60(uint32_t a1)
         v3 = v2->f0x1f0_64;
         if (v3 != 0) {
             v4 = *(ptr_u *)(*(uint64_u *)&g_14abbdfd8 + 248);
-            VCALL(v4, 2)(v4, a1, v3 + v1 * v2->f0x1f8_64); return;
+            return VCALL(v4, 2)(v4, a1, v3 + v1 * v2->f0x1f8_64);
         }
     }
-    return;
+    return v1;
 }

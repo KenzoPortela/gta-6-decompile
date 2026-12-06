@@ -3,7 +3,7 @@
 #include "unsorted/145614060.h"
 #include "unsorted/1456136d0.h"
 
-void sub_145614060(void *a1)
+uint64_t sub_145614060(void *a1)
 {
     void *v1;
 
@@ -16,5 +16,5 @@ void sub_145614060(void *a1)
         VCALL(v1, 0)(v1, 0);
         sub_145613720();
     }
-    sub_145613720(); return;
+    return sub_145613720();
 }

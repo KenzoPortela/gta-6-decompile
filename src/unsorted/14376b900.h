@@ -13,7 +13,7 @@ struct s_14043a9c0_0;
 
 extern const uint8_t g_146504c60[];
 
-void sub_14376b900(struct s_14376b900_0 *a1);
+void *sub_14376b900(struct s_14376b900_0 *a1);
 
 #ifdef __cplusplus
 }

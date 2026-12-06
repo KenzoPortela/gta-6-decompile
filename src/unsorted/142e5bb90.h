@@ -6,6 +6,7 @@ extern "C" {
 #define s_142e5bb90_32 s_140a79160_32
 
 
+struct class_146387580;
 struct class_14638b280;
 
 

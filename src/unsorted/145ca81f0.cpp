@@ -10,7 +10,7 @@
 #include "unsorted/142420250.h"
 #include "unsorted/145bc5030.h"
 
-int32_t sub_145ca81f0(void)
+void sub_145ca81f0(void)
 {
     ((struct class_1465fb480 *)((struct class_1465fb480 *)&g_14ab7ef50))->ctor();
     *(ptr_u *)&g_14ab7ef50 = (void *)&g_1461d2420;
@@ -130,5 +130,5 @@ int32_t sub_145ca81f0(void)
     *(uint64_u *)&g_14ab7f568 = 127;
     *(uint64_u *)&g_14ab7f570 = 127;
     *(uint8_t *)&g_14ab7f578 = 0;
-    return 0;
+    return;
 }

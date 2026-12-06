@@ -41,7 +41,7 @@ void sub_1418914d0(struct s_1418914d0_0 *a1, int32_t a2, int32_t a3)
     if (v4 == NULL) {
         return;
     }
-    if ((uint32_t)VCALL(v4, 13)(v4)   != 1) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 13))(v4)   != 1) {
         return;
     }
     v5 = v3->f0x20_32;

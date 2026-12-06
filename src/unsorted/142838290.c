@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/142838290.h"
 
-float sub_142838290(void *a1, void *a2, int32_t a3)
+void sub_142838290(void *a1, void *a2, int32_t a3)
 {
     uint32_t v1;
     uint64_t v2;
@@ -16,5 +16,5 @@ float sub_142838290(void *a1, void *a2, int32_t a3)
         v1 = *(uint32_u *)(g_14a9adbf4 + v2);
     }
     *(uint32_u *)a2 = v1;
-    return as_f32(v1);
+    return;
 }

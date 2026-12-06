@@ -14,9 +14,9 @@ int8_t sub_143121360(struct s_143121360_0 *a1, struct s_143121360_1 *a2, uint64_
     uint32_t v6, v10;
     struct s_143121360_32 *v8;
     uint16_t v9;
-    bool v11;
-    void *v12;
-    uint8_t v13, v14;
+    bool v11, v12;
+    void *v13;
+    uint8_t v14, v15;
     uint8_t local_5c[20];
     uint8_t local_44[4];
 
@@ -46,17 +46,18 @@ int8_t sub_143121360(struct s_143121360_0 *a1, struct s_143121360_1 *a2, uint64_
         if (v8 == NULL) goto continue_14312144c;
         v9 = v8->f0x8_16;
         v10 = v6 >> 16;
-        v11 = v8->f0x48_16 != 0;
-        if (v10 >= v9 || ((v9 != 0) | v11) == 0) goto continue_14312144c;
-        v12 = (void *)v8->f0x0_64;
-        if (v12 == NULL) goto continue_14312144c;
-        v13 = *(uint8_t *)(v12 + (uint64_t)v10 * 52 + 44);
-        v14 = v13 < 3;
-        if (v13 > 2) {
-            return v14;
+        v11 = v9 != 0;
+        v12 = v8->f0x48_16 != 0;
+        if (v10 >= v9 || (v11 | v12) == 0) goto continue_14312144c;
+        v13 = (void *)v8->f0x0_64;
+        if (v13 == NULL) goto continue_14312144c;
+        v14 = *(uint8_t *)(v13 + (uint64_t)v10 * 52 + 44);
+        v15 = v14 < 3;
+        if (v14 > 2) {
+            return v15;
         }
         *(uint32_u *)*(uint64_u *)&local_5c[4] = v5;
-        return v14;
+        return v15;
     continue_14312144c:
         v5 = v5 + 1;
     } while ((uint32_t)v1 != (uint32_t)v5);

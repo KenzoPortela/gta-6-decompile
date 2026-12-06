@@ -96,7 +96,7 @@ void sub_141bb4b50(struct s_141bb4b50_0 *a1)
         if (v5 == NULL) goto continue_b4;
         for (;;) {
             v6 = (struct s_141bb4b50_34 *)v5->f0x10_64;
-            sub_144d9c130(v5);
+            sub_144d9c130(v5, 24);
             if (v6 == NULL) break;
             v5 = v6;
         }

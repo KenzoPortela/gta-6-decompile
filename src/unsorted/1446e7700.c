@@ -52,7 +52,7 @@ int8_t sub_1446e7700(struct class_146663950 *a1)
             v11 = a1->f0x318_32;
             v12 = (uint128_t)as_u32((*(float_u *)&local_c8[4] - *(float_u *)local_c8) * 0.5f);
         }
-        ((uint64_t (*)(FD_ANYARGS))sub_1416c7c30)(local_78, v3, v11,   &v13);
+        sub_1416c7c30(local_78, v3, v11,   &v13);
         *(uint16_u *)local_a8 = 0;
         *(uint128_t *)&local_a8[16] = v_shuffle32x4(v13, v12, -1, 4, -1, -1);
         *(uint32_u *)&local_a8[32] = 0x3f000000;

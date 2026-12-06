@@ -13,7 +13,7 @@ struct s_140140740_3;
 extern const v256_t g_14617d4a0;
 extern const v256_t g_14617d4c0;
 
-uint64_t sub_1410e6450(struct class_1465f8e30 *a1);
+void sub_1410e6450(struct class_1465f8e30 *a1);
 
 #ifdef __cplusplus
 }

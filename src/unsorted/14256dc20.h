@@ -4,9 +4,9 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_14256dc20_32 s_140001550_32
-#define s_14256dc20_34 s_140003a10_33
+#define s_14256dc20_33 s_140003a10_33
 
-struct s_14256dc20_33 {
+struct s_14256dc20_16 {
     union {
         struct __attribute__((packed)) {
             uint32_t f0x0_32;
@@ -22,9 +22,11 @@ struct s_14256dc20_33 {
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14256dc20_33) == 20, "");
+_Static_assert(sizeof(struct s_14256dc20_16) == 20, "");
 
-void sub_14256dc20(void);
+struct s_14256dc20_16;
+
+struct s_14256dc20_16 *sub_14256dc20(void);
 
 #ifdef __cplusplus
 }

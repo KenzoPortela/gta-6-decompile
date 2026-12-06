@@ -6,7 +6,7 @@
 #include "unsorted/14046ac80.h"
 #include "unsorted/1409487d0.h"
 
-struct s_1456c2710_1 *sub_1456c2710(struct s_1456c2710_0 *a1, struct s_1456c2710_1 *a2)
+void sub_1456c2710(struct s_1456c2710_0 *a1, struct s_1456c2710_1 *a2)
 {
     void *v1, *v3;
     uint64_t v2;
@@ -22,5 +22,5 @@ struct s_1456c2710_1 *sub_1456c2710(struct s_1456c2710_0 *a1, struct s_1456c2710
     }
     a1->f0x4_32 = v2;
     sub_14094b3d0(v1 + v2 * 192);
-    return a2;
+    return;
 }

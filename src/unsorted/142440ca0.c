@@ -3,7 +3,7 @@
 #include "unsorted/142440ca0.h"
 #include "unsorted/1404ae8f0.h"
 
-uint64_t sub_142440ca0(void *a1)
+void sub_142440ca0(void *a1)
 {
     uint128_t v1, v3, v4, v5, v7, v8, v9, v11, v12, v13, v15, v16, v17, v19, v20, v21, v23, v24, v25,
         v27, v28, v29;
@@ -74,5 +74,5 @@ uint64_t sub_142440ca0(void *a1)
             v2 = v30;
         }
     }
-    return (uint64_t)g_147599ec0;
+    return;
 }

@@ -12,7 +12,7 @@
 #include "unsorted/1418f88d0.h"
 #include "unsorted/144e24ee0.h"
 
-void class_146726e60::vf6(struct s_140003fc0_0 *a2)
+struct s_1413f1db0_35 *class_146726e60::vf6(struct s_140003fc0_0 *a2)
 {
     struct s_14014b540_0 *v1;
     uint64_t v2;
@@ -45,94 +45,94 @@ void class_146726e60::vf6(struct s_140003fc0_0 *a2)
     struct s_1418f8420_56 *v45;
     struct s_1418f8420_57 *v46;
     struct s_1418f8420_58 *v47;
-    struct s_1418f8420_59 *v49;
+    struct s_1418f8420_16 *v49;
 
     v1 = (struct s_14014b540_0 *)class_1462e6510__vf21((struct class_1462e6510 *)this->f0x50_64);
     v2 = sub_1418f88d0(v1);
     v3 = (struct s_1418f8420_32 *)sub_1418f88b0((uint32_t)v2);
     sub_1408a9fb0(a2, 27);
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 0, 0,   &v4);
+    sub_1408a9d80(a2, 0, 0,   &v4);
     v4->f0x1c_32 = 0x6686685c;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 1, 0,   &v5);
+    sub_1408a9d80(a2, 1, 0,   &v5);
     v5->f0x1c_32 = 0x8133de19;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 2, 3,   &v6);
+    sub_1408a9d80(a2, 2, 3,   &v6);
     v6->f0x38_32 = 0x2b3fa955;
     v6->f0x10_16 = 4;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 3, 3,   &v7);
+    sub_1408a9d80(a2, 3, 3,   &v7);
     v7->f0x38_64 = 0x2b3fa95534c53e77;
     v7->f0x40_8 = v7->f0x40_8 & 0xfe;
     v8 = v3->f0x8_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 4, 2,   &v9);
+    sub_1408a9d80(a2, 4, 2,   &v9);
     v9->f0x24_32 = v8;
     v9->f0x10_16 = 3;
     v10 = v3->f0x8_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 6, 0,   &v11);
+    sub_1408a9d80(a2, 6, 0,   &v11);
     v11->f0x1c_32 = v10;
     v12 = v3->f0x20_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 5, 2,   &v13);
+    sub_1408a9d80(a2, 5, 2,   &v13);
     v13->f0x24_32 = v12;
     v13->f0x10_16 = 3;
     v14 = v3->f0x20_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 7, 0,   &v15);
+    sub_1408a9d80(a2, 7, 0,   &v15);
     v15->f0x1c_32 = v14;
     v16 = v3->f0x38_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 8, 2,   &v17);
+    sub_1408a9d80(a2, 8, 2,   &v17);
     v17->f0x24_32 = v16;
     v17->f0x10_16 = 3;
     v18 = v3->f0x38_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 10, 0,   &v19);
+    sub_1408a9d80(a2, 10, 0,   &v19);
     v19->f0x1c_32 = v18;
     v20 = v3->f0x50_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 9, 2,   &v21);
+    sub_1408a9d80(a2, 9, 2,   &v21);
     v21->f0x24_32 = v20;
     v21->f0x10_16 = 3;
     v22 = v3->f0x50_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 11, 0,   &v23);
+    sub_1408a9d80(a2, 11, 0,   &v23);
     v23->f0x1c_32 = v22;
     v24 = v3->f0xc_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 12, 2,   &v25);
+    sub_1408a9d80(a2, 12, 2,   &v25);
     v25->f0x24_32 = v24;
     v25->f0x10_16 = 3;
     v26 = v3->f0xc_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 14, 0,   &v27);
+    sub_1408a9d80(a2, 14, 0,   &v27);
     v27->f0x1c_32 = v26;
     v28 = v3->f0x24_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 13, 2,   &v29);
+    sub_1408a9d80(a2, 13, 2,   &v29);
     v29->f0x24_32 = v28;
     v29->f0x10_16 = 3;
     v30 = v3->f0x24_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 15, 0,   &v31);
+    sub_1408a9d80(a2, 15, 0,   &v31);
     v31->f0x1c_32 = v30;
     v32 = v3->f0x3c_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 18, 2,   &v33);
+    sub_1408a9d80(a2, 18, 2,   &v33);
     v33->f0x24_32 = v32;
     v33->f0x10_16 = 3;
     v34 = v3->f0x3c_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 20, 0,   &v35);
+    sub_1408a9d80(a2, 20, 0,   &v35);
     v35->f0x1c_32 = v34;
     v36 = v3->f0x54_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 19, 2,   &v37);
+    sub_1408a9d80(a2, 19, 2,   &v37);
     v37->f0x24_32 = v36;
     v37->f0x10_16 = 3;
     v38 = v3->f0x54_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 21, 0,   &v39);
+    sub_1408a9d80(a2, 21, 0,   &v39);
     v39->f0x1c_32 = v38;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 16, 0,   &v40);
+    sub_1408a9d80(a2, 16, 0,   &v40);
     v40->f0x1c_32 = 0xbad1f873;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 17, 0,   &v41);
+    sub_1408a9d80(a2, 17, 0,   &v41);
     v41->f0x1c_32 = 0xb0cf01c3;
     v42 = v3->f0x38_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 23, 3,   &v43);
+    sub_1408a9d80(a2, 23, 3,   &v43);
     v43->f0x38_32 = v42;
     v43->f0x10_16 = 5;
     v44 = v3->f0x50_32;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 24, 3,   &v45);
+    sub_1408a9d80(a2, 24, 3,   &v45);
     v45->f0x38_32 = v44;
     v45->f0x10_16 = 5;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 25, 3,   &v46);
+    sub_1408a9d80(a2, 25, 3,   &v46);
     v46->f0x38_32 = 0xf612b4ca;
     v46->f0x10_16 = 5;
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 26, 3,   &v47);
+    sub_1408a9d80(a2, 26, 3,   &v47);
     v47->f0x38_32 = 0x998ce12d;
     v47->f0x10_16 = 5;
     if ((uint8_t)sub_14014b540(v1, 0x405767fb) == 0) {
@@ -168,9 +168,9 @@ void class_146726e60::vf6(struct s_140003fc0_0 *a2)
     } else {
         v48 = (uint8_t)sub_14014b540(v1, 0x9a4c1aac) != 0 ? (uint32_t)0x9a4c1aac : 0xa7913536;
     }
-    ((__regs_t (*)(FD_ANYARGS))sub_1408a9d80)(a2, 22, 3,   &v49);
+    sub_1408a9d80(a2, 22, 3,   &v49);
     v49->f0x38_32 = v48;
     v49->f0x3c_32 = 0x405767fb;
     v49->f0x40_8 = v49->f0x40_8 | 1;
-    return;
+    return v49;
 }

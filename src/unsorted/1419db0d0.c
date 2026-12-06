@@ -20,6 +20,7 @@ int32_t sub_1419db0d0(struct s_1419db0d0_0 *a1, struct s_1419db0d0_1 *a2)
     uint64_t v3, v6;
     struct s_1419db0d0_34 *v4;
     uint8_t v5;
+    uint32_t v7;
     uint64_t local_58;
     uint128_t local_48;
 
@@ -58,8 +59,9 @@ int32_t sub_1419db0d0(struct s_1419db0d0_0 *a1, struct s_1419db0d0_1 *a2)
     VCALL(v4, 66)(v4, &local_58);
     sub_144f21c80(a2, &local_58);
 L_b12:
+    v7 = (v3 & 0xffffffffffffff00) | ((uint8_t)v3 | v5);
     VCALL(a1, 107)(a1, &local_58);
     local_48 = v_fsub32x4((uint128_t)a2->f0x0_64, (uint128_t)local_58);
     sub_140b45710(a2, &local_48);
-    return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 | v5);
+    return v7;
 }

@@ -4,15 +4,15 @@
 #include "unsorted/143738c80.h"
 #include "unsorted/144ae02a0.h"
 
-void class_1464ed490::vf1(void *a2)
+uint64_t class_1464ed490::vf1(void *a2)
 {
     void *v1;
     uint8_t local_c8[176];
 
     v1 = (void *)VCALL(a2, 6)(a2);
     if (v1 != NULL) {
-        sub_144ae0730(((struct s_144ae0730_0 *)(local_c8)));
-        VCALL(v1, 5)(v1, local_c8, this->f0x8_32);
+        sub_144ae0730(local_c8);
+        v1 = (void *)VCALL(v1, 5)(v1, local_c8, this->f0x8_32);
     }
-    return;
+    return (uint64_t)v1;
 }

@@ -154,6 +154,7 @@ extern uint64_t g_1492e1600;
 extern uint64_t g_1492e1608;
 extern uint64_t g_1492e1610;
 extern uint64_t g_1492e1618;
+extern uint8_t g_1492e1620[];
 extern uint64_t g_1492e1658;
 extern uint64_t g_1492e1660;
 extern uint32_t g_1492e1668;
@@ -200,7 +201,7 @@ extern uint64_t g_1492e1b28;
 extern uint64_t g_1492e1b30;
 extern uint64_t g_1492e1b38;
 
-void sub_143cf00f0(void);
+uint64_t sub_143cf00f0(void);
 
 #ifdef __cplusplus
 }

@@ -18,10 +18,10 @@ struct s_1414715d0_0;
 struct s_1414716f0_0;
 struct s_1414716f0_0;
 
-void sub_1441d3900(void);
-void sub_1441d3930(struct s_1414715d0_0 *a1);
-void sub_1441d3960(struct s_1441d3960_0 *a1);
-void sub_1441d39a0(struct s_1441d39a0_0 *a1);
+uint64_t sub_1441d3900(void);
+uint64_t sub_1441d3930(struct s_1414715d0_0 *a1);
+uint64_t sub_1441d3960(struct s_1441d3960_0 *a1);
+uint64_t sub_1441d39a0(struct s_1441d39a0_0 *a1);
 
 #ifdef __cplusplus
 }

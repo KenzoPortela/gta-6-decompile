@@ -23,7 +23,7 @@ extern uint64_t g_14692d618;
 
 struct class_14659e650 *class_1462fbba0__vf8(void);
 void sub_142893170(void *a1, uint16_t a2);
-void sub_142893250(struct s_142893250_0 *a1, uint16_t a2);
+uint64_t sub_142893250(struct s_142893250_0 *a1, uint16_t a2);
 
 #ifdef __cplusplus
 }

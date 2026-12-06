@@ -12,7 +12,7 @@ extern "C" {
 #define s_1459a4980_1 s_1459a4930_1
 #define s_1459a4a20_1 s_140040120_33
 #define s_1459a4ae0_1 s_1459a4a20_1
-#define s_1459a4a70_32 s_1425ca260_32
+#define s_1459a4a70_32 s_1425ca260_16
 
 struct s_1459a42a0_32 {
     uint8_t _pad_0x0[8];

@@ -22,7 +22,7 @@ float class_1466a21f0::vf3(void *a2)
         v4 = 1.0f;
         v5 = as_u32(v1);
     } else {
-        v6 = v_fsub32x4(*(uint128_t *)(((char *)((void *)this)) + 16), *(uint128_u *)(((char *)((void *)this)) + 32));
+        v6 = v_fsub32x4(*(uint128_t *)((void *)this + 16), *(uint128_u *)((void *)this + 32));
         v7 = v_fmul32x4(v6, v6);
         v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
         v9 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7)));

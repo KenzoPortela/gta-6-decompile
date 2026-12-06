@@ -102,7 +102,7 @@ __regs_t sub_144cd85c0(struct s_144dc9cb0_0 *a1, struct s_144cd85c0_1 *a2, uint3
 uint64_t sub_144cd8600(void *a1, struct s_144cd8600_1 *a2);
 void sub_144cd8610(struct s_144cd8610_0 *a1, struct s_144cd8610_1 *a2, uint32_t a3);
 void sub_144cd8630(struct s_144f1f360_0 *a1, struct s_144cd8630_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5);
-void sub_144cd8680(void *a1, struct s_144cd8680_1 *a2);
+void *sub_144cd8680(void *a1, struct s_144cd8680_1 *a2);
 void sub_144cd86b0(struct s_144cd86b0_0 *a1, struct s_144cd86b0_1 *a2, uint32_t a3);
 void sub_144cd86f0(struct s_144cd86f0_0 *a1, uint32_t a2);
 void sub_144cd8700(struct s_144cd8700_0 *a1, uint32_t a2);

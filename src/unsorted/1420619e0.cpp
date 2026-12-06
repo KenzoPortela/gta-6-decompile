@@ -33,7 +33,7 @@ int32_t class_146514850::sub_1420619e0(struct s_1420619e0_1 *a2)
         this->f0x5d_8 = 0;
         *(uint8_t *)local_49 = 0;
         local_4b = 0;
-        sub_145293400(a2, ((uint64_t)(&local_4b)), local_49, ((uint64_t)(local_4a)));
+        sub_145293400(a2, &local_4b, local_49, local_4a);
         v1 = (__clobbered_r8 & 0xffffffffffffff00) | 1;
         v2 = this->f0x5f_8 & 0xfe;
         this->f0x5e_8 = (this->f0x5e_8 & 0xf0) | (local_4b & 0xf);
@@ -48,7 +48,7 @@ int32_t class_146514850::sub_1420619e0(struct s_1420619e0_1 *a2)
                 v8 = v5;
                 do {
                     v9 = (void *)v4->f0x0_64;
-                    v10 = ((struct s_1420619e0_34 *)(*(ptr_u *)(((char *)(v9)) + (v6 << 3))));
+                    v10 = *(ptr_u *)(v9 + (v6 << 3));
                     if (v10 == NULL) goto continue_b12;
                     v11 = v10->f0x36_16;
                     rbp = (rbp & 0xffffffffffffff00) | (uint8_t)((((((v10->f0x14_16 != 0) | v10->f0x35_8) & 1) << 2) + 4) | v7);
@@ -61,7 +61,7 @@ int32_t class_146514850::sub_1420619e0(struct s_1420619e0_1 *a2)
                                 *(ptr_u *)&local_49[1] = v3;
                                 v15 = ((struct class_146514850_vtbl *)v14)->vf13__purecall(this, v9, 1, v3);
                                 v16 = 2 - ((uint32_t)v15 == 0);
-                                v3 = ((struct class_1465f6d88 *)(*(ptr_u *)&local_49[1]));
+                                v3 = *(ptr_u *)&local_49[1];
                                 v9 = (void *)__clobbered_rdx;
                             } else {
                                 v16 = 1;
@@ -91,7 +91,7 @@ int32_t class_146514850::sub_1420619e0(struct s_1420619e0_1 *a2)
                 v22 = v19;
                 do {
                     v23 = (void *)v18->f0x0_64;
-                    v24 = ((struct s_1420619e0_34 *)(*(ptr_u *)(((char *)(v23)) + (v20 << 3))));
+                    v24 = *(ptr_u *)(v23 + (v20 << 3));
                     if (v24 == NULL) goto continue_b26;
                     v25 = v24->f0x36_16;
                     rbp = (rbp & 0xffffffffffffff00) | (uint8_t)((((((v24->f0x14_16 != 0) | v24->f0x35_8) & 1) << 2) + 4) | v21);
@@ -105,7 +105,7 @@ int32_t class_146514850::sub_1420619e0(struct s_1420619e0_1 *a2)
                                 *(ptr_u *)&local_49[1] = v3;
                                 v29 = ((struct class_146514850_vtbl *)v28)->vf13__purecall(this, v23, v1, v3);
                                 v30 = 2 - ((uint32_t)v29 == 0);
-                                v3 = ((struct class_1465f6d88 *)(*(ptr_u *)&local_49[1]));
+                                v3 = *(ptr_u *)&local_49[1];
                                 v1 = local_50;
                                 v23 = (void *)__clobbered_rdx;
                             } else {
@@ -136,7 +136,7 @@ int32_t class_146514850::sub_1420619e0(struct s_1420619e0_1 *a2)
                 v36 = v33;
                 do {
                     v37 = (void *)v32->f0x0_64;
-                    v38 = ((struct s_1420619e0_34 *)(*(ptr_u *)(((char *)(v37)) + (v34 << 3))));
+                    v38 = *(ptr_u *)(v37 + (v34 << 3));
                     if (v38 == NULL) goto continue_b40;
                     v39 = v38->f0x36_16;
                     rbp = (rbp & 0xffffffffffffff00) | (uint8_t)((((((v38->f0x14_16 != 0) | v38->f0x35_8) & 1) << 2) + 4) | v35);
@@ -150,7 +150,7 @@ int32_t class_146514850::sub_1420619e0(struct s_1420619e0_1 *a2)
                                 *(ptr_u *)&local_49[1] = v3;
                                 v43 = ((struct class_146514850_vtbl *)v42)->vf13__purecall(this, v37, v1, v3);
                                 v44 = 2 - ((uint32_t)v43 == 0);
-                                v3 = ((struct class_1465f6d88 *)(*(ptr_u *)&local_49[1]));
+                                v3 = *(ptr_u *)&local_49[1];
                                 v1 = local_50;
                                 v37 = (void *)__clobbered_rdx;
                             } else {
@@ -185,7 +185,7 @@ int32_t class_146514850::sub_1420619e0(struct s_1420619e0_1 *a2)
         v50 = v47;
         do {
             v51 = (void *)v46->f0x0_64;
-            v52 = ((struct s_1420619e0_34 *)(*(ptr_u *)(((char *)(v51)) + (v48 << 3))));
+            v52 = *(ptr_u *)(v51 + (v48 << 3));
             if (v52 == NULL) goto continue_b54;
             v53 = v52->f0x36_16;
             rbp = (rbp & 0xffffffffffffff00) | (uint8_t)((((((v52->f0x14_16 != 0) | v52->f0x35_8) & 1) << 2) + 4) | v49);

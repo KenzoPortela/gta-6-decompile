@@ -148,7 +148,7 @@ extern uint32_t g_14abbcecc;
 void sub_1412e8c30(struct s_1412e8c30_0 *a1, uint64_t a2, struct s_1412e8c30_2 *a3, struct s_1412e8c30_3 *a4);
 void sub_1412e9520(struct s_1412e9520_0 *a1);
 int32_t sub_1412e9550(int32_t a1);
-uint64_t sub_1412e95a0(uint32_t a1, struct s_1412e95a0_1 *a2, struct s_1412e95a0_2 *a3, struct s_1412e95a0_3 *a4);
+void sub_1412e95a0(uint32_t a1, struct s_1412e95a0_1 *a2, struct s_1412e95a0_2 *a3, struct s_1412e95a0_3 *a4);
 void sub_1412e96b0(struct s_1412e96b0_0 *a1, struct s_1412e96b0_1 *a2, struct s_1412e96b0_2 *a3);
 
 #ifdef __cplusplus

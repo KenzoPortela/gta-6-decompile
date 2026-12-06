@@ -49,7 +49,7 @@ int32_t sub_14037ded0(struct s_14037ded0_0 *a1, struct s_14037ded0_1 *a2, uint8_
     v3 = sub_144f3aef0(a2->f0x9c_32);
     if (v3 != 0) {
         v4 = sub_1450e52e0(v3 + 16, 45);
-        if ((uint32_t)sub_144dc06c0((uint32_t)v4) < 3000) {
+        if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v4, 45)   < 3000) {
             return 0;
         }
     }

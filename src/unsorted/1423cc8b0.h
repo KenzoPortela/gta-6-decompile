@@ -84,10 +84,10 @@ struct s_1423cd160_0;
 struct s_1423cd290_0;
 
 uint64_t sub_1423cc8b0(struct s_1423cd290_0 *a1, uint64_t a2, struct s_1423cc8b0_2 *a3);
-void sub_1423cc8d0(struct s_1423cc8d0_0 *a1, uint32_t a2);
+int32_t sub_1423cc8d0(struct s_1423cc8d0_0 *a1, uint32_t a2);
 uint64_t sub_1423cc900(struct s_1423cc900_0 *a1, uint32_t a2);
 void *sub_1423cc940(struct s_1423cc940_0 *a1, void *a2, uint64_t a3, uint64_t a4);
-void sub_1423cccf0(struct s_1423cccf0_0 *a1, uint32_t a2);
+uint64_t sub_1423cccf0(struct s_1423cccf0_0 *a1, uint32_t a2);
 int32_t sub_1423cd160(struct s_1423cd160_0 *a1, uint32_t a2);
 void sub_1423cd290(struct s_1423cd290_0 *a1, uint64_t a2, uint64_t a3);
 

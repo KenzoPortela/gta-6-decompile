@@ -4,7 +4,7 @@
 
 uint64_t sub_140fc9f30(void *a1, uint64_t a2)
 {
-    if (__builtin_expect(!!((uint8_t)VCALL(a1, 18)(a1, a2, 0)   != 0), 0)) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 18))(a1, a2, 0)   != 0) {
         return VCALL(a1, 18)(a1, a2, 1);
     }
     return 0;

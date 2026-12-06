@@ -5,9 +5,8 @@
 
 void *sub_142213bd0(struct s_142213bd0_0 *a1)
 {
-    void *v1;
+    uint64_t v1;
 
-    v1 = (void *)a1->f0x18_64;
-    a1->f0x18_64 = a1->f0x18_64;
-    return v1;
+    v1 = a1->f0x18_64;
+    return (void *)atomic_xchg64((uint64_t)&a1->f0x18_64, v1);
 }

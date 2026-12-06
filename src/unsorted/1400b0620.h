@@ -26,7 +26,7 @@ struct s_1400b0620_0;
 
 extern uint64_t g_147c179f8;
 
-int8_t sub_1400b0620(struct s_1400b0620_0 *a1, uint8_t a2, uint8_t a3, void *a4);
+void sub_1400b0620(struct s_1400b0620_0 *a1, uint8_t a2, uint8_t a3, void *a4);
 int8_t sub_1400b06c0(void *a1);
 
 #ifdef __cplusplus

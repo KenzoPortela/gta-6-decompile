@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/1406b6ef0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140004430.h"
 #include "unsorted/140229980.h"
 #include "unsorted/1403e2310.h"
@@ -27,14 +26,13 @@ void class_1463def08::sub_1406b6ef0(uint8_t a2)
     uint64_t v8;
 
     v1 = this->f0x1c_8;
+    v2 = v1;
     if ((uint8_t)sub_145374ff0(v1) == 0) {
         return;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         v2 = this->f0x1c_8;
-    } else {
-        v2 = v1;
     }
     v3 = ((struct s_1416ef290_41 *)(*(ptr_u *)&g_1484d5f40));
     v4 = ((struct s_140004430_0 *)(*(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776)));
@@ -65,13 +63,13 @@ void sub_1406b7010(void)
     uint64_t v3, v4, v6;
     struct s_1406b7010_36 *v5;
 
-    v1 = ((struct s_140003ab0_36 *)(*(ptr_u *)&g_1484cea58));
+    v1 = ((struct s_140001140_32 *)(*(ptr_u *)&g_1484cea58));
     if (v1 == NULL) {
         return;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
-        v1 = ((struct s_140003ab0_36 *)(*(ptr_u *)&g_1484cea58));
+        v1 = ((struct s_140001140_32 *)(*(ptr_u *)&g_1484cea58));
     }
     v2 = *(uint16_u *)&g_1484ce86a;
     if (v2 != 0) {

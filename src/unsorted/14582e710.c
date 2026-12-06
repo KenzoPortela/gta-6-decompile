@@ -10,6 +10,7 @@ int8_t sub_14582e710(uint32_t a1, uint32_t a2, void *a3)
 {
     uint64_t v1;
     v256_t v2;
+    bool v3;
     uint8_t local_28[16];
 
     sub_141adaaf0(local_28);
@@ -19,6 +20,7 @@ int8_t sub_14582e710(uint32_t a1, uint32_t a2, void *a3)
         *(v256_u *)(a3 + 16) = *(v256_u *)(v1 + 16);
         *(v256_u *)a3 = v2;
     }
+    v3 = v1 != 0;
     sub_141adabc0(local_28);
-    return v1 != 0;
+    return v3;
 }

@@ -26,7 +26,7 @@ uint64_t class_1466206b0::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (void *)sub_144f3f430(((struct s_1400016d0_33 *)(v2->f0x1420_64)), v2->f0x14c0_32);
+    v3 = (void *)sub_144f3f430(v2->f0x1420_64, v2->f0x14c0_32);
     if (v3 == NULL) {
         return 0;
     }

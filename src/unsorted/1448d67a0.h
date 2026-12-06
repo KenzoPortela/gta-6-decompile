@@ -70,7 +70,7 @@ struct class_1466932d0;
 
 extern const uint8_t g_1466932d0[];
 
-void sub_1448d67a0(void);
+struct class_1466932d0 *sub_1448d67a0(void);
 void sub_1448d67d0(uint64_t a1, struct class_1466932d0 *a2);
 
 #ifdef __cplusplus

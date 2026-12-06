@@ -35,7 +35,7 @@ struct class_1465addd0;
 struct class_1465ad8c0;
 struct s_140abe100_1;
 
-double sub_140abe100(struct s_140abe100_0 *a1, struct s_140abe100_1 *a2);
+void sub_140abe100(struct s_140abe100_0 *a1, struct s_140abe100_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -7,23 +7,25 @@
 #include "unsorted/144d18f30.h"
 #include "unsorted/145282af0.h"
 
-void sub_144d095f0(uint64_t a1, struct s_144d095f0_1 *a2, struct s_144d095f0_2 *a3, struct s_144d095f0_3 *a4)
+uint64_t sub_144d095f0(uint64_t a1, struct s_144d095f0_1 *a2, struct s_144d095f0_2 *a3, struct s_144d095f0_3 *a4)
 {
-    uint32_t v1;
+    uint64_t v1;
+    uint32_t v2, v3;
 
-    sub_144d18f30(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(a3->f0x10_64 + 40) + 152) + 56));
+    v1 = sub_144d18f30(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(a3->f0x10_64 + 40) + 152) + 56));
     if (a2->f0xb8_8 != 0) {
-        return;
+        return v1;
     }
-    v1 = a4->f0x0_32;
-    if ((v1 & 0x1e) > 9) {
-        if ((v1 >> 9) & 1) {
+    v2 = a4->f0x0_32;
+    if ((v2 & 0x1e) > 9) {
+        if ((v2 >> 9) & 1) {
             sub_141a1bbd0(a4);
         } else {
             sub_145282af0(a4);
         }
     }
-    a4->f0x0_32 = (a4->f0x0_32 & 0xffffffe0) | 4;
+    v3 = (a4->f0x0_32 & 0xffffffe0) | 4;
+    a4->f0x0_32 = v3;
     a4->f0x10_64 = 0xfff8000000000000;
-    return;
+    return v3;
 }

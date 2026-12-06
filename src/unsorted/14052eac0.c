@@ -44,7 +44,7 @@ void sub_14052eac0(struct s_14052eac0_0 *a1)
         } else if (v4 == NULL) {
             v5 = 0;
         } else {
-            v5 = (uint32_t)(uint8_t)sub_1409cca30(v4->f0x1e0_64, v4->f0x3f0_64) << 5;
+            v5 = (uint32_t)(uint8_t)((int32_t (*)(FD_ANYARGS))sub_1409cca30)(v4->f0x1e0_64, v4->f0x3f0_64, 0)   << 5;
         }
     } else {
         v5 = 0;

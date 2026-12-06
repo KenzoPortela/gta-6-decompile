@@ -53,6 +53,7 @@ extern "C" {
 #define s_141039740_33 s_140003a10_33
 #define s_141039740_34 s_140003fc0_33
 #define s_141039740_35 s_140003a10_33
+#define s_1450f7570_16 s_140003fc0_33
 
 #define FD_SLOTS_class_1466d0b10 FD_SLOTS_class_146209118
 struct class_1466d0b10_vtbl { FD_SLOTS_class_1466d0b10 } __attribute__((packed));
@@ -93,10 +94,11 @@ struct class_1466d0d18;
 struct class_1466d0f60;
 struct class_1466d1698;
 struct s_141038990_0;
+struct s_140003fc0_33;
 
 extern const uint8_t g_1466d0d18[];
 
-void sub_141038990(struct s_141038990_0 *a1);
+struct s_1450f7570_16 *sub_141038990(struct s_141038990_0 *a1);
 void sub_1410389f0(struct class_1466d1698 *a1, void *a2);
 void sub_141038b20(void *a1);
 void sub_141038c50(struct class_1466d0d18 *a1, void *a2);

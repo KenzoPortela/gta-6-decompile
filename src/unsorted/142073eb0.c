@@ -13,9 +13,10 @@ int32_t sub_142073eb0(struct s_142073eb0_0 *a1)
 {
     struct s_142073eb0_32 *v1;
     struct s_142073eb0_34 *v2;
-    uint64_t v3, v4, v8;
+    uint64_t v3, v4, v9;
     uint128_t v5, v6;
-    uint8_t v7;
+    bool v7;
+    uint8_t v8;
     uint8_t local_38[32];
 
     v1 = (struct s_142073eb0_32 *)sub_1450ed6c0(a1->f0x9c_32);
@@ -55,10 +56,11 @@ L_142073ed9:
     if (0.35f > as_f32((uint32_t)v5) && 0.35f > as_f32((uint32_t)v6)) {
         return 0;
     }
-    v7 = 0.35f > as_f32((uint32_t)v_shuffle64x2(v5, v5, 1, 2));
-    if ((v7 & (0.35f > as_f32((uint32_t)v6))) != 0 || ((0.35f > as_f32((uint32_t)v5)) & v7) != 0) {
+    v7 = 0.35f > as_f32((uint32_t)v5);
+    v8 = 0.35f > as_f32((uint32_t)v_shuffle64x2(v5, v5, 1, 2));
+    if ((v8 & (0.35f > as_f32((uint32_t)v6))) != 0 || (v7 & v8) != 0) {
         return 0;
     }
-    v8 = sub_144f4e390(a1, 8);
-    return v8;
+    v9 = sub_144f4e390(a1, 8);
+    return v9;
 }

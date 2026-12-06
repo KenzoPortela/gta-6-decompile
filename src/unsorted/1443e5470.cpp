@@ -32,11 +32,11 @@ int8_t class_1466218b0::vf4(struct s_14004dc20_0 *a2)
     if (v2 != NULL && v2->f0x30_8 == 4) {
         v3 = (struct s_1443e5470_34 *)sub_144eaa5a0(v2->f0x9c_32);
         if (v3 != NULL) {
-            v4 = sub_14254cfb0(((struct s_14254cfb0_0 *)(v3->f0x28_64)), v3->f0x338_32, this->f0x20_32);
+            v4 = sub_14254cfb0(v3->f0x28_64, v3->f0x338_32, this->f0x20_32);
             return (uint32_t)v4 == this->f0x1c_32;
         }
     }
-    v5 = ((uint64_t)(sub_1450e1520(v1->f0x9c_32)));
+    v5 = sub_1450e1520(v1->f0x9c_32);
     if (v5 == 0) {
         return 0;
     }
@@ -46,7 +46,7 @@ int8_t class_1466218b0::vf4(struct s_14004dc20_0 *a2)
     } else {
         v7 = (void *)(v5 + (int64_t)*(int32_u *)(g_14670ec90 + ((int64_t)v6 << 2)) * 40 + 136);
     }
-    v8 = ((struct s_140003730_35 *)(*(ptr_u *)v7));
+    v8 = *(ptr_u *)v7;
     if (v8 == NULL) {
         return 0;
     }
@@ -54,16 +54,18 @@ int8_t class_1466218b0::vf4(struct s_14004dc20_0 *a2)
     if (v9 == 0x1ffff) {
         return 0;
     }
-    v10 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abbe2e8));
+    v10 = *(ptr_u *)&g_14abbe2e8;
     v11 = v9 & 0x1ffff;
     v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
-    if ((~v12 & v10->f0x30_32) == 0 && (v12 & 0x7fe0000) == (v9 & 0xfffe0000)) {
-        v13 = (void *)v10->f0x0_64;
-        if (v13 != NULL) {
-            v3 = (struct s_1443e5470_34 *)sub_144eaa5a0(*(uint32_u *)(((char *)(v13)) + v11 * v10->f0x8_32 + 156));
-            if (v3 != NULL) {
-                v4 = sub_14254cfb0(((struct s_14254cfb0_0 *)(v3->f0x28_64)), v3->f0x338_32, this->f0x20_32);
-                return (uint32_t)v4 == this->f0x1c_32;
+    if ((~v12 & v10->f0x30_32) == 0) {
+        if ((v12 & 0x7fe0000) == (v9 & 0xfffe0000)) {
+            v13 = (void *)v10->f0x0_64;
+            if (v13 != NULL) {
+                v3 = (struct s_1443e5470_34 *)sub_144eaa5a0(*(uint32_u *)(v13 + v11 * v10->f0x8_32 + 156));
+                if (v3 != NULL) {
+                    v4 = sub_14254cfb0(v3->f0x28_64, v3->f0x338_32, this->f0x20_32);
+                    return (uint32_t)v4 == this->f0x1c_32;
+                }
             }
         }
     }

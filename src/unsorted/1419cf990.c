@@ -26,7 +26,7 @@ void sub_1419cf990(struct s_1419cf990_0 *a1)
     return;
 }
 
-uint64_t sub_1419cf9f0(void *a1, struct s_1419cf9f0_1 *a2)
+void sub_1419cf9f0(void *a1, struct s_1419cf9f0_1 *a2)
 {
     uint32_t v1, v4;
     struct s_145234970_0 *v2;
@@ -38,13 +38,12 @@ uint64_t sub_1419cf9f0(void *a1, struct s_1419cf9f0_1 *a2)
     *(uint32_u *)a1 = 0xf5a638b9;
     if (v2 == NULL) {
         if ((uint8_t)v3 == 0) {
-            return v3;
+            return;
         }
         v4 = 0x5da2a411;
     } else {
         v4 = sub_145234970(v2, 0, 0) == (uint64_t)a2 ? (uint32_t)0x579ffac8 : 0xf75b0e02;
-        v3 = 0x579ffac8;
     }
     *(uint32_u *)a1 = v4;
-    return v3;
+    return;
 }

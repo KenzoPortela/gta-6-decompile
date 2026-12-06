@@ -13,8 +13,8 @@ void class_146740a10::vf11(uint64_t a2, struct s_140aa0d40_1 *a3)
     uint8_t local_19[1];
 
     if ((uint32_t)a2 >= 4) {
-        v1 = ((char *)((void *)this)) + 96;
-        sub_141126550(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 96)), local_19, v1);
+        v1 = (void *)this + 96;
+        sub_141126550((void *)a3 + 96, local_19, v1);
         a2 = (uint32_t)a2;
     }
     ((struct class_14673d360 *)((struct class_14673d360 *)this))->vf11(a2, a3); return;

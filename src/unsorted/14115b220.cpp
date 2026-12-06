@@ -30,13 +30,13 @@ void *sub_14115b220(struct s_14115b220_0 *a1, uint64_t a2, struct s_1401a35e0_2 
     if ((~v2 & 0x3fffff) == 0) {
         v3 = NULL;
     } else {
-        v3 = (void *)sub_1401a35e0(((struct s_1401a35e0_0 *)(a1)), ((struct class_14652c0d8 *)(local_c8)), a3);
+        v3 = (void *)sub_1401a35e0(a1, local_c8, a3);
     }
     *(ptr_u *)local_c8 = (void *)&g_14652c0d8;
-    sub_1452d5720(((struct s_14075e3e0_0 *)(local_c8)));
-    sub_1452d56f0(((struct s_1404dfad0_0 *)(local_38)));
+    sub_1452d5720(local_c8);
+    sub_1452d56f0(local_38);
     *(uint64_u *)&local_c8[64] = 16;
-    v4 = ((struct s_1400016d0_33 *)(*(ptr_u *)&local_c8[32]));
+    v4 = *(ptr_u *)&local_c8[32];
     if (v4 != NULL) {
         sub_1452e2b10(v4, *(uint16_u *)&local_c8[24]);
     }

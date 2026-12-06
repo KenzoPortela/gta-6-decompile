@@ -10,10 +10,10 @@ int8_t sub_1401337d0(uint32_t a1, uint32_t a2)
     struct s_1401337d0_32 *v1;
     bool v2, v9;
     uint16_t v3, v8, v11;
-    void *v4, *v7, *v12, *v13;
-    uint64_t v5, v10, v15;
+    void *v4, *v7, *v12, *v14;
+    uint64_t v5, v10, v13, v16;
     struct s_1401337d0_33 *v6;
-    uint32_t v14;
+    uint32_t v15;
 
     if (a1 == a2) {
         return 1;
@@ -59,18 +59,19 @@ int8_t sub_1401337d0(uint32_t a1, uint32_t a2)
         return 0;
     }
     v12 = (void *)v1->f0x40_64;
-    v13 = v12;
+    v13 = (uint32_t)v8 << 2;
+    v14 = v12 + ((uint64_t)v11 << 2);
     do {
-        v14 = *(uint32_u *)v13;
-        v15 = 0;
+        v15 = *(uint32_u *)v12;
+        v16 = 0;
         do {
-            if (v14 == *(uint32_u *)(v7 + v15)) {
-                rax = v14;
+            if (v15 == *(uint32_u *)(v7 + v16)) {
+                rax = v15;
                 return 1;
             }
-            v15 = v15 + 4;
-        } while ((uint32_t)v8 << 2 != v15);
-        v13 = v13 + 4;
-    } while ((uint64_t)v13 != (uint64_t)v12 + ((uint64_t)v11 << 2));
+            v16 = v16 + 4;
+        } while (v13 != v16);
+        v12 = v12 + 4;
+    } while (v12 != v14);
     return 0;
 }

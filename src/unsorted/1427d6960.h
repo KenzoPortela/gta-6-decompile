@@ -13,8 +13,8 @@ struct class_1462f6880;
 
 extern uint32_t g_14691a0e0;
 
-void class_1462f6880__vf1(uint64_t a1, void *a2);
-void class_1462f6880__vf2(uint64_t a1, void *a2);
+int8_t class_1462f6880__vf1(uint64_t a1, void *a2);
+void *class_1462f6880__vf2(uint64_t a1, void *a2);
 void sub_1427d6a60(uint32_t a1);
 void sub_1427d6aa0(void *a1);
 void sub_1427d6ab0(void *a1);

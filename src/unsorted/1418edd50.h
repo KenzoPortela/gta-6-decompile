@@ -64,7 +64,7 @@ struct s_140040120_33;
 
 void sub_1418edd50(struct s_1418edd50_0 *a1, struct s_1418edd90_2 *a2);
 __regs_t sub_1418edd90(struct s_1418edd90_0 *a1, struct s_1418edd90_1 *a2, struct s_1418edd90_2 *a3);
-void *sub_1418edf50(struct s_1418edf50_0 *a1, void *a2, void *a3);
+void sub_1418edf50(struct s_1418edf50_0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

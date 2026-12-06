@@ -25,7 +25,7 @@ void sub_142019390(struct s_142019390_0 *a1)
     v2 = 0;
     do {
         v3 = a1->f0x10_64 + v2 * 56;
-        v4 = ((struct class_1462e6510 *)(*(ptr_u *)v3));
+        v4 = *(ptr_u *)v3;
         if (v4 == NULL) goto continue_b3;
         v5 = (struct s_142019390_32 *)((struct class_1462e6510 *)(v4))->vf20();
         if (v5 == NULL) goto continue_b3;
@@ -39,7 +39,7 @@ void sub_142019390(struct s_142019390_0 *a1)
                 do {
                     v11 = (void *)(v3 + 32);
                     v12 = v9 << 2;
-                    if ((uint8_t)sub_1400746e0(v5, *(uint32_u *)(*(uint64_u *)(v3 + 16) + v12), ((void *)(*(uint64_u *)v11 + v10))) == 0) {
+                    if ((uint8_t)sub_1400746e0(v5, *(uint32_u *)(*(uint64_u *)(v3 + 16) + v12), *(uint64_u *)v11 + v10) == 0) {
                         *(uint32_u *)(*(uint64_u *)v11 + v12) = 0xffffffff;
                     }
                     v9 = v9 + 1;
@@ -57,7 +57,7 @@ void sub_142019390(struct s_142019390_0 *a1)
         do {
             v17 = *(uint32_u *)(*(uint64_u *)(v3 + 32) + (v15 << 2));
             if (v17 >= 0) {
-                sub_14006e9f0(((struct s_14006e9f0_0 *)(v5)), (uint32_t)v17);
+                sub_14006e9f0(v5, (uint32_t)v17);
                 v16 = *(uint32_u *)v13;
             }
             v15 = v15 + 1;

@@ -4,58 +4,59 @@
 #include "unsorted/14001cc30.h"
 #include "unsorted/140180fe0.h"
 
-uint64_t sub_144587080(struct s_144587080_0 *a1, void *a2, uint32_t a3)
+void sub_144587080(struct s_144587080_0 *a1, void *a2, uint32_t a3)
 {
-    uint64_t rax;
     uint128_t v1;
-    uint64_t v2, v3, v4, v5, v9, v11;
-    void *v6, *v7, *v8, *v10;
-    uint8_t v12, v13;
+    void *v2, *v7, *v9;
+    uint64_t v3, v4, v5, v6, v10, v11, v13;
+    struct class_14663bde0 *v8;
+    struct class_14663bde0 *v12;
+    uint8_t v14, v15;
     uint8_t local_58[56];
 
     v1 = *(uint128_t *)a2;
+    v2 = (void *)a1 + 136;
     *(uint32_u *)&local_58[32] = 5;
     *(uint32_u *)&local_58[36] = a3;
     *(uint128_u *)&local_58[40] = v1;
-    v2 = 0;
+    v3 = 0;
     do {
-        v3 = a1->f0x78_64;
-        if (v3 > 1023) {
-            v4 = a1->f0x80_64;
-            if (v3 == 1024) {
-                v5 = v4 << 1;
-                a1->f0x80_64 = v5;
-                v6 = (void *)a1->f0x70_64;
-                if (v6 == NULL) {
-                    v7 = *(ptr_u *)&g_14abcc310;
-                    v8 = (void *)VCALL(v7, 14)(v7, (void *)a1 + 112, v5, 0);
+        v4 = a1->f0x78_64;
+        if (v4 > 1023) {
+            v5 = a1->f0x80_64;
+            if (v4 == 1024) {
+                v6 = v5 << 1;
+                a1->f0x80_64 = v6;
+                v7 = (void *)a1->f0x70_64;
+                if (v7 == NULL) {
+                    v8 = *(ptr_u *)&g_14abcc310;
+                    v9 = (void *)v8->vt->vf14__purecall(v8, (void *)a1 + 112, v6, 0);
                 } else {
-                    v8 = (void *)VCALL(v6, 10)(v6, v5, 0);
+                    v9 = (void *)VCALL(v7, 10)(v7, v6, 0);
                 }
-                a1->f0x488_64 = (uint64_t)v8;
-                memcpy(v8, (void *)a1 + 136, 1024);
-                rax = a1->f0x488_64;
+                a1->f0x488_64 = (uint64_t)v9;
+                memcpy(v9, v2, 1024);
+                v10 = a1->f0x488_64;
             } else {
-                rax = a1->f0x488_64;
-                if (v3 >= v4) {
-                    v9 = v4 << 1;
-                    a1->f0x80_64 = v9;
-                    v10 = *(ptr_u *)&g_14abcc310;
-                    rax = VCALL(v10, 11)(v10, rax, v9);
-                    a1->f0x488_64 = rax;
+                v10 = a1->f0x488_64;
+                if (v4 >= v5) {
+                    v11 = v5 << 1;
+                    a1->f0x80_64 = v11;
+                    v12 = *(ptr_u *)&g_14abcc310;
+                    v10 = v12->vt->vf11__purecall(v12, v10, v11);
+                    a1->f0x488_64 = v10;
                 }
             }
-            v11 = a1->f0x78_64;
-            v12 = *(uint8_t *)(local_58 + v2 + 32);
-            a1->f0x78_64 = v11 + 1;
-            *(uint8_t *)(rax + v11) = v12;
+            v13 = a1->f0x78_64;
+            v14 = *(uint8_t *)(local_58 + v3 + 32);
+            a1->f0x78_64 = v13 + 1;
+            *(uint8_t *)(v10 + v13) = v14;
         } else {
-            v13 = *(uint8_t *)(local_58 + v2 + 32);
-            a1->f0x78_64 = v3 + 1;
-            *(uint8_t *)((void *)a1 + v3 + 136) = v13;
-            rax = (rax & 0xffffffffffffff00) | v13;
+            v15 = *(uint8_t *)(local_58 + v3 + 32);
+            a1->f0x78_64 = v4 + 1;
+            *(uint8_t *)((void *)a1 + v4 + 136) = v15;
         }
-        v2 = v2 + 1;
-    } while ((uint32_t)v2 != 24);
-    return rax;
+        v3 = v3 + 1;
+    } while ((uint32_t)v3 != 24);
+    return;
 }

@@ -16,8 +16,8 @@ int8_t sub_1409840e0(void)
     struct s_144de8380_0 *v1;
     struct s_14528cd20_0 *v2;
     struct s_1409840e0_32 *v3;
-    uint64_t v4, v5, v6, v8, v9;
-    uint32_t v7;
+    uint64_t v4, v5, v6, v9, v10;
+    uint32_t v7, v8;
 
     v1 = *(ptr_u *)&g_1474f8af8;
     v2 = *(ptr_u *)&g_14999abe0;
@@ -27,17 +27,14 @@ int8_t sub_1409840e0(void)
     if (sub_144de8620() != v4) {
         VCALL(v3, 7)(v3);
         v5 = sub_144de8620();
-        v6 = v3->f0x8_64;
-        v3->f0x8_64 = v6 == -1 ? v5 : v6;
+        v6 = atomic_cas64((uint64_t)&v3->f0x8_64, 0xffffffffffffffff, v5);
     }
-    v3->f0x10_32 = v3->f0x10_32 + 1;
+    v7 = atomic_add32((uint64_t)&v3->f0x10_32, 1);
     sub_140984180(v2);
-    v7 = v3->f0x10_32;
-    v3->f0x10_32 = v7 - 1;
-    if (v7 == 1) {
-        v8 = sub_144de8620();
-        v9 = v3->f0x8_64;
-        v3->f0x8_64 = v8 == v9 ? 0xffffffffffffffff : v9;
+    v8 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
+    if (v8 == 1) {
+        v9 = sub_144de8620();
+        v10 = atomic_cas64((uint64_t)&v3->f0x8_64, v9, 0xffffffffffffffff);
         VCALL(v3, 8)(v3);
     }
     sub_1450f2820(v1);

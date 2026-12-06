@@ -20,10 +20,10 @@ extern "C" {
 #define s_145bad850_32 class_146628a10
 
 void sub_145bad5d0(uint32_t a1);
-void sub_145bad620(void);
-void sub_145bad640(void);
+uint64_t sub_145bad620(void);
+int32_t sub_145bad640(void);
 void sub_145bad660(void);
-void sub_145bad690(void);
+uint64_t sub_145bad690(void);
 void sub_145bad6d0(void);
 void sub_145bad750(void);
 void sub_145bad7d0(void);

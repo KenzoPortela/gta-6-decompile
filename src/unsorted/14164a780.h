@@ -98,7 +98,7 @@ struct class_1463e5de0;
 struct class_1463e5de0;
 struct s_140003fc0_0;
 
-void sub_14164a7a0(struct class_1463e5de0 *a1);
+void *sub_14164a7a0(struct class_1463e5de0 *a1);
 void *sub_14164a7d0(struct class_1463e5de0 *a1);
 uint64_t sub_14164a830(uint32_t a1, void *a2);
 void sub_14164aab0(struct s_14164aab0_0 *a1, struct s_14164aab0_1 *a2);

@@ -30,23 +30,23 @@ void class_146629a40::vf41()
     if (this->f0xa2_16 != 0xffff) {
         return;
     }
-    if ((uint8_t)this->vt->vf34(this, 0xfe6eda3b)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf34)(this, 0xfe6eda3b)   != 0) {
         v1 = this->vt->vf71(this);
-        sub_140209cf0(((struct class_1465fb190 *)(this)), (uint32_t)v1);
+        sub_140209cf0(this, (uint32_t)v1);
         sub_14020a1c0(this);
     }
     sub_14020a340(*(uint32_u *)(this->f0xb0_64 + 156));
     ((struct class_1463e2020 *)((struct class_1463e2020 *)local_70))->ctor_5();
     for (;;) {
-        if ((uint8_t)sub_144e681a0(*(uint32_u *)(this->f0xb0_64 + 156), ((struct s_144e68240_1 *)(local_70))) == 0) break;
-        sub_14020a1a0(((void *)(*(uint64_u *)&local_70[32])), &local_74);
+        if ((uint8_t)sub_144e681a0(*(uint32_u *)(this->f0xb0_64 + 156), local_70) == 0) break;
+        sub_14020a1a0(*(uint64_u *)&local_70[32], &local_74);
         v2 = local_74;
         if (v2 == 0) continue;
-        v3 = (struct s_1450dd6f0_33 *)sub_144e7e0f0(((struct s_140258b20_0 *)(sub_144ddb100(0))), v2, 280);
+        v3 = (struct s_1450dd6f0_33 *)sub_144e7e0f0(sub_144ddb100(0), v2, 280);
         if (v3 == NULL) continue;
-        sub_14020a7a0(((struct class_1465fb480 *)(this)), v3);
+        sub_14020a7a0(this, v3);
         if (v3->f0x6_8 == 0) continue;
-        v4 = ((char *)((void *)v3)) + 8;
+        v4 = (void *)v3 + 8;
         v5 = 0;
         for (;;) {
             v6 = *(uint32_u *)v4;
@@ -55,11 +55,11 @@ void class_146629a40::vf41()
                     sub_14020a340(*(uint32_u *)(this->f0xb0_64 + 156));
                 } else {
                     if (v6 == -126498676) {
-                        v7 = ((struct class_146629d10 *)(((char *)((void *)this)) + 432));
+                        v7 = (void *)this + 432;
                         v8 = 0x63cb9f3e;
                     } else {
                         if (v6 != -280151798) goto L_b14;
-                        v7 = ((struct class_146629d10 *)(((char *)((void *)this)) + 432));
+                        v7 = (void *)this + 432;
                         v8 = 0x6285318f;
                     }
                     sub_1456ab970(v7, v8);
@@ -69,8 +69,8 @@ void class_146629a40::vf41()
             }
         L_b14:
             v5 = v5 + 1;
+            v4 = v4 + 16;
             if (v5 >= v3->f0x6_8) break;
-            v4 = ((char *)(v4)) + 16;
         }
     }
     return;

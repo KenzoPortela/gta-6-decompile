@@ -30,9 +30,9 @@ void sub_140b62720(struct class_14652bfb0 *a1)
     v4 = (uint64_t)v2 << 5;
     for (;;) {
         v5 = (void *)(v3 + 16);
-        v6 = ((struct s_14006aff0_33 *)(*(ptr_u *)v5));
+        v6 = *(ptr_u *)v5;
         if (v6 == NULL) break;
-        if ((uint8_t)sub_144ebb550(((struct s_144ebb550_0 *)(v6))) != 0) break;
+        if ((uint8_t)sub_144ebb550(v6) != 0) break;
         if (v4 == 32) {
             return;
         }
@@ -43,7 +43,7 @@ void sub_140b62720(struct class_14652bfb0 *a1)
         return;
     }
     a1->f0x58_64 = v3;
-    v7 = ((struct s_14006aff0_33 *)(*(ptr_u *)v5));
+    v7 = *(ptr_u *)v5;
     a1->f0x18_64 = (uint64_t)v7;
     if (v7 == NULL) {
         v8 = 0x61e619c3;

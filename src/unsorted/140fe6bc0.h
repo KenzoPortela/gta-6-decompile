@@ -64,7 +64,7 @@ struct s_140001440_32;
 struct s_1400016d0_33;
 
 int32_t sub_140fe6bc0(struct s_140fe6bc0_0 *a1);
-int8_t sub_140fe6d40(struct s_140fe6d40_0 *a1, struct s_140fe6d40_1 *a2, struct s_140fe6d40_2 *a3);
+void sub_140fe6d40(struct s_140fe6d40_0 *a1, struct s_140fe6d40_1 *a2, struct s_140fe6d40_2 *a3);
 uint64_t sub_140fe6e70(struct s_140fe6e70_0 *a1);
 void sub_140fe6ee0(struct s_140fe6ee0_0 *a1);
 void sub_140fe6fa0(struct s_140fe6fa0_0 *a1, struct s_140fe6fa0_1 *a2, struct s_140fe6fa0_2 *a3);

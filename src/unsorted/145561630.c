@@ -54,8 +54,7 @@ void sub_145561630(struct class_146567010 *a1, uint64_t a2)
             v8 = v7->f0xe0_8;
             if (v8 != 0) {
                 if ((v7->f0xf6_8 & 1) == 0) {
-                    v9 = v7->f0x70_16;
-                    v7->f0x70_16 = v9 - 1;
+                    v9 = atomic_add16((uint64_t)&v7->f0x70_16, 0xffff);
                     if (v9 != 1) goto continue_b6;
                     if (v8 == 1) {
                         sub_144e53a10(a1, v7, local_ac0);

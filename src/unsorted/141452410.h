@@ -46,8 +46,8 @@ struct s_141452460_1;
 extern uint8_t g_146bf4714[];
 extern uint8_t g_146bf4738[];
 
-uint128_t sub_141452410(struct s_141452460_0 *a1, uint64_t a2, uint8_t a3);
-uint128_t sub_141452460(struct s_141452460_0 *a1, struct s_141452460_1 *a2);
+void sub_141452410(struct s_141452460_0 *a1, uint64_t a2, uint8_t a3);
+void sub_141452460(struct s_141452460_0 *a1, struct s_141452460_1 *a2);
 
 #ifdef __cplusplus
 }

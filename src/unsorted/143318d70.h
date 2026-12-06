@@ -5,9 +5,9 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/140203c40.h"
 #define s_143319a20_1 s_1401807d0_0
-#define s_143318d70_32 s_14330ef90_32
+#define s_143318d70_32 s_14330ef90_16
 #define s_143318d70_33 s_140026270_2
-#define s_143318d70_34 s_14330ef90_32
+#define s_143318d70_34 s_14330ef90_16
 #define s_140b18a90_1 s_1401807d0_0
 
 #define FD_SLOTS_class_1463f0480 FD_SLOTS_class_1463efe40

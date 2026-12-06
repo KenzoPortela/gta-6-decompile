@@ -5,5 +5,5 @@
 
 void class_1461fc830::vf1()
 {
-    sub_140866ae0(((struct s_140866af0_0 *)(this->f0x10_64))); return;
+    sub_140866ae0(this->f0x10_64); return;
 }

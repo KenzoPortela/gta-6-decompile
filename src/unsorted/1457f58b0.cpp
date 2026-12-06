@@ -7,6 +7,6 @@
 uint128_t class_1463f1670::vf4()
 {
     ((struct class_1463f1620 *)((struct class_1463f1620 *)this))->vf4();
-    *(uint128_u *)(((char *)((void *)this)) + 136) = 0;
+    *(uint128_u *)((void *)this + 136) = 0;
     return 0;
 }

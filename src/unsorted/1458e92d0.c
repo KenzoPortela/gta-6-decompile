@@ -20,10 +20,10 @@ void sub_1458e92d0(void)
     return;
 }
 
-int32_t sub_1458e92f0(void)
+void sub_1458e92f0(void)
 {
     *(ptr_u *)&g_146f11560 = (void *)sub_1420b7010;
-    return 0;
+    return;
 }
 
 void sub_1458e9300(void)

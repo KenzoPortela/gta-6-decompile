@@ -3,7 +3,7 @@
 #include "unsorted/145eff550.h"
 #include "unsorted/14516bc40.h"
 
-uint128_t sub_145eff550(void *a1, void *a2, void *a3, void *a4, uint8_t a5)
+void sub_145eff550(void *a1, void *a2, void *a3, void *a4, uint8_t a5)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
     uint128_t local_78;
@@ -32,5 +32,5 @@ uint128_t sub_145eff550(void *a1, void *a2, void *a3, void *a4, uint8_t a5)
         v4 = v_fcmp_olt32x4(v10, v12) & v_select32x4(v_fcmp_olt32x4(v12, v9), v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v11, v9, u128(0xbf800000bf800000, 0xbf800000bf800000)), v11, v_fneg32x4(v11)), v10), u128(0x3f8000003f800000, 0x3f8000003f800000));
     }
     *(uint128_t *)a1 = v_fmuladd32x4(v4, v2, v1);
-    return v4;
+    return;
 }

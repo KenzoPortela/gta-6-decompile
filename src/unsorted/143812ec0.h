@@ -9,10 +9,10 @@ extern "C" {
 #define s_143812ec0_32 s_14003aff0_32
 #define s_143812ec0_33 s_14003aff0_32
 #define s_143812ec0_34 s_14004cb50_0
-#define s_143812ec0_35 s_140096f50_198
+#define s_143812ec0_35 s_140096f50_193
 #define s_143812ec0_36 s_14004cb50_0
 #define s_143812ec0_37 s_1400cacd0_33
-#define s_143812ec0_39 s_140096f50_198
+#define s_143812ec0_39 s_140096f50_193
 #define s_143812ec0_40 s_14003aff0_32
 #define s_143812ec0_41 s_140004ce0_1
 #define s_143812ec0_43 s_14003aff0_32
@@ -74,7 +74,7 @@ struct class_1463e2310;
 struct s_1411e1da0_42;
 
 int32_t sub_143812ec0(struct s_143812ec0_0 *a1, uint64_t a2, struct s_143812ec0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint8_t a7, uint8_t a8, uint64_t a9, uint8_t a10, uint64_t a11);
-uint64_t sub_1438150b0(struct s_1438150b0_0 *a1, struct s_1438150b0_1 *a2, struct s_1438150b0_2 *a3, uint64_t a4);
+void sub_1438150b0(struct s_1438150b0_0 *a1, struct s_1438150b0_1 *a2, struct s_1438150b0_2 *a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

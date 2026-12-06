@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1414e8eb0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/145171ec0.h"
 #include "unsorted/145171ef0.h"
 #include "unsorted/1453c7f30.h"
@@ -25,11 +25,11 @@ void sub_1414e8ed0(struct s_1414e8ed0_0 *a1, int32_t a2, uint64_t a3)
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    uint64_t v1, v2, v3, v11, v14;
-    int32_t v4, v10;
-    void *v5, *v8;
-    uint32_t v6, v7, v9, v12, v13, v16;
-    bool v15;
+    uint64_t v1, v2, v3, v4, v13, v16;
+    int32_t v5, v11;
+    void *v6, *v9, *v12;
+    uint32_t v7, v8, v10, v14, v15, v18;
+    bool v17;
     uint8_t local_68[8];
     uint8_t local_60[32];
     uint64_t local_40;
@@ -52,54 +52,56 @@ void sub_1414e8ed0(struct s_1414e8ed0_0 *a1, int32_t a2, uint64_t a3)
     v1 = (uint32_t)a2;
     if ((a1->f0x14_8 & 1) == 0) {
         v2 = a1->f0x10_32;
+        v3 = (v2 + 15) & 0xfffffffffffffff0;
         __chkstk();
-        v3 = (uint64_t)local_68 - ((v2 + 15) & 0xfffffffffffffff0);
-        v4 = (int32_t)a3 / 2;
-        if (v4 > a2) {
-            *(uint32_u *)&local_60[28] = v4;
+        v4 = (uint64_t)local_68 - v3;
+        v5 = (int32_t)a3 / 2;
+        if (v5 > a2) {
+            *(uint32_u *)&local_60[28] = v5;
             *(ptr_u *)&local_60[16] = a1;
             *(ptr_u *)&local_60[8] = (void *)a1 + 40;
-            v5 = *(ptr_u *)&local_60[8];
-            v6 = a3 + v1 - 1;
+            v6 = *(ptr_u *)&local_60[8];
+            v7 = a3 + v1 - 1;
             do {
-                v7 = a1->f0x10_32;
-                v8 = v5 + v7 * (uint32_t)v1;
-                memcpy(v3, v8, v2);
-                memcpy(v8, v5 + v7 * v6, v2);
-                memcpy(v5 + *(uint32_u *)(*(uint64_u *)&local_60[16] + 16) * v6, v3, v2);
-                v9 = (uint32_t)v1 + 1;
+                v8 = a1->f0x10_32;
+                v9 = v6 + v8 * (uint32_t)v1;
+                memcpy(v4, v9, v2);
+                memcpy(v9, v6 + v8 * v7, v2);
+                memcpy(v6 + *(uint32_u *)(*(uint64_u *)&local_60[16] + 16) * v7, v4, v2);
+                v10 = (uint32_t)v1 + 1;
                 a1 = *(ptr_u *)&local_60[16];
-                v1 = v9;
-                v6 = v6 - 1;
-            } while (*(uint32_u *)&local_60[28] != v9);
+                v1 = v10;
+                v7 = v7 - 1;
+            } while (*(uint32_u *)&local_60[28] != v10);
         }
     } else {
-        v10 = (int32_t)a3 / 2;
-        if (v10 <= a2) {
+        v11 = (int32_t)a3 / 2;
+        if (v11 <= a2) {
             return;
         }
-        v11 = 0;
-        v12 = 0xffffffff;
-        v13 = a3 + v1 - 1;
+        v12 = (void *)a1 + 40;
+        v13 = 0;
+        v14 = 0xffffffff;
+        v15 = a3 + v1 - 1;
         do {
-            v14 = *(uint64_u *)((void *)a1 + a1->f0x10_32 * (uint32_t)v1 + 40);
-            if (v11 != 0) {
-                sub_145171ef0(v12);
+            v16 = *(uint64_u *)((void *)a1 + a1->f0x10_32 * (uint32_t)v1 + 40);
+            if (v13 != 0) {
+                sub_145171ef0(v14);
             }
-            v15 = v14 == 0;
-            if (!v15) {
-                v12 = (uint32_t)sub_145171ec0(v14);
+            v17 = v16 == 0;
+            if (!v17) {
+                v14 = (uint32_t)sub_145171ec0(v16);
             }
-            sub_1453c7f30(a1, (uint32_t)v1, (void *)a1 + 40 + a1->f0x10_32 * v13);
-            *(uint64_u *)local_60 = v14;
-            sub_1453c7f30(a1, v13, local_60);
-            v16 = (uint32_t)v1 + 1;
-            v11 = v14;
-            v1 = v16;
-            v13 = v13 - 1;
-        } while ((uint32_t)v10 != v16);
-        if (!v15) {
-            sub_145171ef0(v12);
+            sub_1453c7f30(a1, (uint32_t)v1, v12 + a1->f0x10_32 * v15);
+            *(uint64_u *)local_60 = v16;
+            sub_1453c7f30(a1, v15, local_60);
+            v18 = (uint32_t)v1 + 1;
+            v13 = v16;
+            v1 = v18;
+            v15 = v15 - 1;
+        } while ((uint32_t)v11 != v18);
+        if (!v17) {
+            sub_145171ef0(v14);
         }
     }
     return;

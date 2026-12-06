@@ -6,10 +6,9 @@
 #include "unsorted/144decea0.h"
 #include "unsorted/144f2aa50.h"
 
-float sub_142015610(void)
+void sub_142015610(void)
 {
     uint32_t v1;
-    float v2;
     uint8_t local_50[24];
     uint8_t local_38[16];
     uint8_t local_28[24];
@@ -22,7 +21,6 @@ float sub_142015610(void)
     *(uint64_u *)local_50 = 0x3f8000003f800000;
     *(uint64_u *)&local_50[16] = 0;
     sub_1400fe7d0(local_38, local_28, &g_14856e51c, local_50);
-    v2 = *(float_u *)&g_14856e51c;
-    *(uint8_t *)&g_14856e518 = v2 > *(float_u *)&g_14a01ad54;
-    return v2;
+    *(uint8_t *)&g_14856e518 = *(float_u *)&g_14856e51c > *(float_u *)&g_14a01ad54;
+    return;
 }

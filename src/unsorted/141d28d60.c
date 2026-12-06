@@ -81,7 +81,7 @@ void sub_141d28d60(struct s_141d28d60_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
         *(uint64_u *)local_438 = 0xffffffffffffffff;
     L_b13:
         v8 = *(uint64_u *)local_438;
-        ((void (*)(FD_ANYARGS))sub_1450069a0)(local_408, v8,   &v9);
+        sub_1450069a0(local_408, v8,   &v9);
         v10 = *(uint32_u *)local_408;
         v11 = *(uint32_u *)&g_14aa31a9c;
         v12 = *(uint32_u *)&g_14a94378c;

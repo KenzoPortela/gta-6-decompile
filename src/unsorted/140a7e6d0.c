@@ -11,11 +11,11 @@
 void sub_140a7e6d0(uint64_t a1, uint64_t a2, uint32_t a3)
 {
     struct s_140a7e7e0_0 *v1;
-    uint64_t v2, v9, v12;
+    uint64_t v2, v9, v11, v13;
     uint32_t v3, v7, v8;
-    int32_t v4, v5, v6, v13;
+    int32_t v4, v5, v6, v14;
     struct s_140a7e7e0_1 *v10;
-    uint16_t v11;
+    uint16_t v12;
 
     v1 = *(ptr_u *)&g_1499aad30;
     v2 = sub_14528fa10(v1, __noarg, a3);
@@ -33,18 +33,19 @@ void sub_140a7e6d0(uint64_t a1, uint64_t a2, uint32_t a3)
         v9 = (uint64_t)v8 * 176;
         v10 = *(ptr_u *)(g_147c1f0d0 + v9);
         if (v10 == NULL) goto continue_b7;
-        v11 = *(uint16_u *)(g_147c1f0bc + v9);
-        if (*(uint32_u *)&g_14a9b1208 > v11) {
-            v12 = *(uint64_u *)(*(uint64_u *)&g_14a9b1210 + ((uint64_t)v11 << 3));
-            if (v12 != 0) {
-                ((fn_t)v12)(v10);
+        v11 = v9 + (uint64_t)&g_147c1f030;
+        v12 = *(uint16_u *)(g_147c1f0bc + v9);
+        if (*(uint32_u *)&g_14a9b1208 > v12) {
+            v13 = *(uint64_u *)(*(uint64_u *)&g_14a9b1210 + ((uint64_t)v12 << 3));
+            if (v13 != 0) {
+                ((fn_t)v13)(v10);
                 v1 = *(ptr_u *)&g_1499aad30;
             }
         }
-        sub_140a7e7e0(v1, v10, (void *)&g_147c1f030 + v9, 0xffffffff);
+        sub_140a7e7e0(v1, v10, v11, 0xffffffff);
     continue_b7:
-        v13 = v8 + 1;
-        v8 = v13;
+        v14 = v8 + 1;
+        v8 = v14;
     } while ((int32_t)v8 < v6);
     v7 = v5 + *(uint32_u *)&g_147c20bb0;
     *(uint32_u *)&g_147c20bb0 = v7;

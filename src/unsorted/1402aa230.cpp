@@ -23,7 +23,7 @@ void sub_1402aa230(struct s_1402aa230_0 *a1, struct s_1402aa230_1 *a2, struct s_
     v1 = a3->f0x8_16;
     v2 = a3->f0x4_32;
     v3 = ((char *)((void *)a1)) + 256;
-    v4 = ((struct s_140096f50_53 *)(*(ptr_u *)(a2->f0x0_64 + 64)));
+    v4 = ((struct s_140096f50_49 *)(*(ptr_u *)(a2->f0x0_64 + 64)));
     v5 = ((char *)((void *)v4)) + 144;
     v6 = *(uint128_u *)v5;
     v7 = ((char *)((void *)v4)) + 160;

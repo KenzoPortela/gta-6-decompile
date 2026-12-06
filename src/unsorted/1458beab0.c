@@ -3,14 +3,14 @@
 #include "unsorted/1458beab0.h"
 #include "unsorted/1425f67b0.h"
 
-void sub_1458beab0(struct s_1458beab0_0 *a1, uint32_t a2)
+uint64_t sub_1458beab0(struct s_1458beab0_0 *a1, uint32_t a2)
 {
     uint64_t v1;
 
     a1->f0x18_32 = a2;
     v1 = a1->f0x70_64;
     if (v1 == 0) {
-        return;
+        return v1;
     }
-    ((fn_t)v1)(((uint64_t)a1 + 47) & 0xfffffffffffffff0, a1->f0x8_32, a2, a1->f0x0_64); return;
+    return ((fn_t)v1)(((uint64_t)a1 + 47) & 0xfffffffffffffff0, a1->f0x8_32, a2, a1->f0x0_64);
 }

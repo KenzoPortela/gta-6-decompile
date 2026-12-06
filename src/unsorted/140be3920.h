@@ -39,9 +39,9 @@ extern uint8_t g_1499aaa31;
 
 void sub_140be3920(struct s_140be3950_0 *a1);
 void sub_140be3950(struct s_140be3950_0 *a1, uint64_t a2, uint64_t a3);
-uint64_t sub_140be39b0(struct s_140be39b0_0 *a1, uint64_t a2, uint64_t a3);
+void sub_140be39b0(struct s_140be39b0_0 *a1, uint64_t a2, uint64_t a3);
 void sub_140be3b30(struct s_140be3b30_0 *a1);
-uint64_t sub_140be3cb0(struct s_140be3cb0_0 *a1);
+void sub_140be3cb0(struct s_140be3cb0_0 *a1);
 
 #ifdef __cplusplus
 }

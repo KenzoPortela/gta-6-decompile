@@ -34,7 +34,7 @@ int8_t sub_14080b820(void);
 void sub_14080b830(void);
 void sub_14080b840(void);
 void sub_14080b860(void);
-uint64_t sub_14080b870(void);
+void sub_14080b870(void);
 void sub_14080b8a0(void);
 void sub_14080b960(void);
 

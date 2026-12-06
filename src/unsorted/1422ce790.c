@@ -9,7 +9,7 @@
 #include "unsorted/145055e20.h"
 #include "unsorted/145055f40.h"
 
-void sub_1422ce790(struct s_1422ce790_0 *a1, struct s_1422ce790_1 *a2)
+uint64_t sub_1422ce790(struct s_1422ce790_0 *a1, struct s_1422ce790_1 *a2)
 {
     struct s_1450559f0_0 *v1;
     struct s_145055a10_1 *v2;
@@ -34,5 +34,5 @@ void sub_1422ce790(struct s_1422ce790_0 *a1, struct s_1422ce790_1 *a2)
     *(uint16_u *)&local_48[4] = 0xff00;
     v8 = sub_145055f40(v3, 4, 5, local_48, v7, v5, (uint8_t)v4, local_40);
     *(uint8_t *)a1->f0x8_64 = (uint32_t)v8 == 0;
-    return;
+    return v8;
 }

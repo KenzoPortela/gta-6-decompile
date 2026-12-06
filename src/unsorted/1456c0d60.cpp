@@ -5,9 +5,9 @@
 #include "unsorted/140421850.h"
 #include "unsorted/1455db8cc.h"
 
-struct class_14641a618 *class_14641a618::ctor()
+struct class_14641a618 *class_14641a618::ctor(uint64_t x1)
 {
-    this->vt = ((struct class_14641a618_vtbl *)((void *)&g_14641a618));
+    this->vt = (void *)&g_14641a618;
     this->f0x8_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -17,6 +17,6 @@ struct class_14641a618 *class_14641a618::ctor()
     }
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
+    *(uint128_u *)((void *)this + 32) = 0;
     return this;
 }

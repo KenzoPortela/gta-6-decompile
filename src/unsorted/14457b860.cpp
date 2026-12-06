@@ -4,7 +4,7 @@
 #include "unsorted/140005030.h"
 #include "unsorted/14457b6f0.h"
 
-void class_146633520::vf7(void *a2, struct s_14457b860_2 *a3)
+int32_t class_146633520::vf7(void *a2, struct s_14457b860_2 *a3)
 {
     void *v1, *v2, *v3, *v9, *v15, *v17, *v20;
     int32_t v4, v5, v6, v7, v10, v11, v14, v22, v23, v24;
@@ -28,7 +28,7 @@ void class_146633520::vf7(void *a2, struct s_14457b860_2 *a3)
     v6 = ~(v4 >> 31) & v4;
     v7 = *(uint32_u *)(a3->f0x10_64 + 4);
     if (v6 >= (v7 < v5 ? v7 : v5)) {
-        return;
+        return v7;
     }
     v8 = v6;
     do {
@@ -49,7 +49,7 @@ void class_146633520::vf7(void *a2, struct s_14457b860_2 *a3)
             *(uint32_u *)v18 = *(uint32_u *)v18 + 1;
             v19 = (uint64_t)v17 + ((v16 >> 6) & 0x3fc) + 1024;
             *(uint32_u *)v19 = *(uint32_u *)v19 + 1;
-            v20 = ((char *)(v17)) + ((uint64_t)((v16 >> 16) & 0xff) << 2);
+            v20 = v17 + ((uint64_t)((v16 >> 16) & 0xff) << 2);
             *(uint32_u *)v20 = *(uint32_u *)v20 + 1;
             v21 = (uint64_t)v17 + ((uint64_t)(v16 >> 24) << 2) + 3072;
             *(uint32_u *)v21 = *(uint32_u *)v21 + 1;
@@ -61,5 +61,5 @@ void class_146633520::vf7(void *a2, struct s_14457b860_2 *a3)
         v24 = v8 + 1;
         v8 = v24;
     } while ((int32_t)v8 < (v23 < v22 ? v23 : v22));
-    return;
+    return v23;
 }

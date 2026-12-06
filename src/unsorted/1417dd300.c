@@ -63,16 +63,17 @@ void sub_1417dd390(struct s_1417dd390_0 *a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = a1->f0x84_32;
     if (v1 != 0) {
         v2 = (void *)a1->f0x88_64;
-        v3 = 0;
+        v3 = (uint64_t)v1 << 2;
+        v4 = 0;
         for (;;) {
-            sub_1417dd3e0(a1, *(uint32_u *)(v2 + v3));
-            v3 = v3 + 4;
-            if ((uint64_t)v1 << 2 == v3) break;
+            sub_1417dd3e0(a1, *(uint32_u *)(v2 + v4));
+            v4 = v4 + 4;
+            if (v3 == v4) break;
         }
     }
     a1->f0x84_32 = 0;
@@ -84,8 +85,8 @@ void sub_1417dd3e0(struct s_1417dd3e0_0 *a1, uint32_t a2)
     uint32_t v1, v11, v13, v14;
     struct s_1417dd3e0_32 *v2, *v3;
     uint64_t v4, v5, v10;
-    void *v6, *v8, *v15;
-    uint8_t v7, v9;
+    void *v6, *v9, *v15;
+    uint8_t v7, v8;
     struct s_1417dd3e0_33 *v12;
     struct s_1417dd3e0_34 *v16;
 
@@ -118,29 +119,30 @@ void sub_1417dd3e0(struct s_1417dd3e0_0 *a1, uint32_t a2)
     sub_141f7ec80((void *)v2 + v4 * 24);
     sub_140004b40(&g_14a9e7c50);
     v7 = a1->f0x199bc_8;
+    v8 = v7;
     if (v7 == 0) {
         sub_144d9dab0(&g_14a9e7c50); return;
     }
-    v8 = (void *)a1 + 160;
-    v9 = v7;
+    v9 = (void *)a1 + 160;
     v10 = 0;
     do {
-        v11 = *(uint32_u *)v8;
+        v11 = *(uint32_u *)v9;
         if (v11 == 0x1ffff) goto continue_b15;
         v12 = *(ptr_u *)&g_14abb6918;
         v13 = v11 & 0x1ffff;
         v14 = *(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2));
-        if ((~v14 & v12->f0x30_32) != 0 || (v14 & 0x7fe0000) != (v11 & 0xfffe0000)) goto continue_b15;
+        if ((~v14 & v12->f0x30_32) != 0) goto continue_b15;
+        if ((v14 & 0x7fe0000) != (v11 & 0xfffe0000)) goto continue_b15;
         v15 = (void *)v12->f0x0_64;
         if (v15 == NULL) goto continue_b15;
         v16 = (struct s_1417dd3e0_34 *)sub_140d12720(*(uint32_u *)(v15 + v13 * v12->f0x8_32 + 156));
         if (v16 != NULL && v16->f0x128_32 == a2) {
             sub_14121bbc0(v16, 0);
-            v9 = a1->f0x199bc_8;
+            v8 = a1->f0x199bc_8;
         }
     continue_b15:
         v10 = v10 + 1;
-        v8 = v8 + 24;
-    } while (v10 < v9);
+        v9 = v9 + 24;
+    } while (v10 < v8);
     sub_144d9dab0(&g_14a9e7c50); return;
 }

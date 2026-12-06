@@ -16,11 +16,10 @@ void sub_141ad7b50(void *a1)
     }
     v1 = *(ptr_u *)a1;
     if (v1 != NULL) {
-        v2 = v1->f0x30_32;
-        v1->f0x30_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         }
     }
     sub_140018ce0(a1); return;

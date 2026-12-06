@@ -31,7 +31,7 @@ int32_t sub_1458d65d0(struct class_1463b0070 *a1, uint32_t a2)
     }
     v3 = (void *)sub_141778ed0(v1, a1->f0x3a4_32);
     if (v3 != NULL) {
-        if ((uint8_t)VCALL(v3, 127)(v3)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 127))(v3)   == 0) {
             return 0;
         }
     }
@@ -65,7 +65,7 @@ void sub_1458d6690(struct class_1463b0070 *a1)
     }
     v4 = (struct s_1458d6690_32 *)sub_141778f20(v2, v1);
     if (v4 == NULL || (v4->f0x100_8 & 2) == 0) {
-        if ((uint8_t)VCALL(v3, 129)(v3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 129))(v3)   != 0) {
             if (sub_1416a4a50(a1) != 0) {
                 VCALL(v3, 128)(v3, a1->f0x5d0_32, a1->f0x5e8_32); return;
             }

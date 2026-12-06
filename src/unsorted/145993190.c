@@ -3,15 +3,15 @@
 #include "unsorted/145993190.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145993190(void)
+struct s_1459931c0_0 *sub_145993190(void)
 {
     struct s_1459931c0_0 *v1;
 
-    v1 = (struct s_1459931c0_0 *)sub_144d9c160(96);
+    v1 = (struct s_1459931c0_0 *)sub_144d9c160(96, 16);
     if (v1 != NULL) {
         sub_1459931c0(v1);
     }
-    return;
+    return v1;
 }
 
 struct s_1459931c0_0 *sub_1459931c0(struct s_1459931c0_0 *a1)

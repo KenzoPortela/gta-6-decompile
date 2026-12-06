@@ -3,9 +3,10 @@
 #include "unsorted/145a6af90.h"
 #include "unsorted/140adf130.h"
 
-void sub_145a6af90(struct s_145a6af90_0 *a1)
+uint64_t sub_145a6af90(struct s_145a6af90_0 *a1)
 {
-    uint32_t v1, v2, v3, v4;
+    uint32_t v1, v3, v4;
+    uint64_t v2;
 
     v1 = a1->f0x10_32;
     if (((uint8_t)v1 & 1) != 0) {
@@ -21,7 +22,7 @@ void sub_145a6af90(struct s_145a6af90_0 *a1)
         }
     }
     if (((uint8_t)v2 & 0x10) == 0) {
-        v4 = v2 | 0x10;
+        v4 = (uint32_t)v2 | 0x10;
         a1->f0x10_32 = v4;
         if ((a1->f0x28_64 | a1->f0x18_64) != 0) {
             ((fn_t)a1->f0x30_64)((void *)a1 + 24, 4);
@@ -31,10 +32,11 @@ void sub_145a6af90(struct s_145a6af90_0 *a1)
         }
     }
     if (((uint8_t)v2 & 0x40) == 0) {
-        a1->f0x10_32 = v2 | 0x40;
-        if ((a1->f0x28_64 | a1->f0x18_64) != 0) {
-            ((fn_t)a1->f0x30_64)((void *)a1 + 24, 6); return;
+        a1->f0x10_32 = (uint32_t)v2 | 0x40;
+        v2 = a1->f0x28_64 | a1->f0x18_64;
+        if (v2 != 0) {
+            return ((fn_t)a1->f0x30_64)((void *)a1 + 24, 6);
         }
     }
-    return;
+    return v2;
 }

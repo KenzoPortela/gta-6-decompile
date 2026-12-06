@@ -14,14 +14,14 @@
 #include "unsorted/1453f8770.h"
 #include "unsorted/1454355a0.h"
 
-void sub_141fcf810(uint64_t a1, struct s_141fcf810_1 *a2, struct s_141fcf810_2 *a3)
+struct s_141fcf810_16 *sub_141fcf810(uint64_t a1, struct s_141fcf810_1 *a2, struct s_141fcf810_2 *a3)
 {
     struct s_141fcf810_33 *v1;
     uint8_t v2;
     uint32_t v3;
     struct s_141fcf810_34 *v4;
     void *v5;
-    struct s_141fcf810_35 *v6;
+    struct s_141fcf810_16 *v6;
     uint64_t local_40;
     uint8_t local_38[10];
 
@@ -49,9 +49,9 @@ void sub_141fcf810(uint64_t a1, struct s_141fcf810_1 *a2, struct s_141fcf810_2 *
     sub_14102e100(a2, v3, (__clobbered_r8 & 0xffffffffffffff00) | 1);
     sub_145218a50(a2, v3, 0xc0000000);
     sub_145218b70(a2, v3, 1.0f);
-    v6 = (struct s_141fcf810_35 *)sub_145218f00(a3->f0x8_64, *(uint8_t *)(a3->f0x40_64 + 60));
+    v6 = (struct s_141fcf810_16 *)sub_145218f00(a3->f0x8_64, *(uint8_t *)(a3->f0x40_64 + 60));
     if (v6 != NULL) {
         v6->f0x1ac_8 = 0;
     }
-    return;
+    return v6;
 }

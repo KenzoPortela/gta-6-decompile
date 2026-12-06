@@ -9,10 +9,10 @@
 
 void sub_1450985c0(struct s_1450985c0_0 *a1, struct s_144f3da30_2 *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
 {
-    void *v1, *v3, *v6, *v16;
-    uint64_t v2, v7, v8, v9, v10, v11, v12, v13, v14, v15, v17, v18, v19;
+    void *v1, *v3, *v6, *v17;
+    uint64_t v2, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v18, v19, v20;
     v256_t v4, v5;
-    uint8_t v20;
+    uint8_t v21;
     uint8_t local_251[89];
     uint128_t local_1f8;
     uint128_t local_1e8;
@@ -75,23 +75,24 @@ void sub_1450985c0(struct s_1450985c0_0 *a1, struct s_144f3da30_2 *a2, void *a3,
         while ((*(uint8_t *)(a4 + 139) & 0x20) == 0) {
             v13 = v13 & ~((uint64_t)1 << (v14 & 0x3f));
             v15 = a1->f0x180_64;
-            v16 = *(ptr_u *)(a1->f0x188_64 + (popcnt64((uint8_t)v14 > 63 ? v15 : v15 & (shl64(1, (uint8_t)v14) - 1)) << 3));
-            VCALL(v16, 11)(v16, local_c8, a4);
+            v16 = ctz64(v13);
+            v17 = *(ptr_u *)(a1->f0x188_64 + (popcnt64((uint8_t)v14 > 63 ? v15 : v15 & (shl64(1, (uint8_t)v14) - 1)) << 3));
+            VCALL(v17, 11)(v17, local_c8, a4);
             if (v13 == 0) break;
-            v14 = ctz64(v13);
+            v14 = v16;
         }
     }
-    v17 = *(uint64_u *)&local_1c9[65];
-    if (v17 != (uint64_t)sub_145f34c50) {
-        ((fn_t)v17)(v11);
+    v18 = *(uint64_u *)&local_1c9[65];
+    if (v18 != (uint64_t)sub_145f34c50) {
+        ((fn_t)v18)(v11);
     } else {
-        v18 = *(uint64_u *)v11 + 138;
-        *(uint16_u *)v18 = *(uint16_u *)v18 & 0xff7f;
+        v19 = *(uint64_u *)v11 + 138;
+        *(uint16_u *)v19 = *(uint16_u *)v19 & 0xff7f;
     }
-    v19 = *(uint64_u *)&local_1c9[81];
-    v20 = (v19 == (uint64_t)sub_144e89130) | (v19 == 0);
-    if (v20 == 0) {
-        ((fn_t)v19)(v11, v20);
+    v20 = *(uint64_u *)&local_1c9[81];
+    v21 = (v20 == (uint64_t)sub_144e89130) | (v20 == 0);
+    if (v21 == 0) {
+        ((fn_t)v20)(v11, v21);
     }
     return;
 }

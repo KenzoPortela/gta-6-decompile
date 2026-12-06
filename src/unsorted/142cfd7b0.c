@@ -19,7 +19,7 @@ int8_t sub_142cfd7b0(uint32_t a1, float a2)
         v3 = 0;
     } else {
         v4 = sub_1450e52e0(v2 + 16, 38);
-        v5 = sub_144dc06c0((uint32_t)v4);
+        v5 = sub_144dc06c0((uint32_t)v4, 38);
         v3 = (uint32_t)v5 <= (uint32_t)f32_to_i64_trunc(a2 * 1000.0f);
     }
     return v3;

@@ -7,7 +7,7 @@ extern "C" {
 
 #define s_1436a7c70_33 class_1461d96f0
 
-void class_1464c80d0__vf63(void);
+uint64_t class_1464c80d0__vf63(void);
 
 #ifdef __cplusplus
 }

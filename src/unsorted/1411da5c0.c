@@ -80,7 +80,7 @@ void sub_1411da690(void *a1)
     return;
 }
 
-void sub_1411da6e0(void *a1, struct s_1455ba040_0 *a2)
+uint64_t sub_1411da6e0(void *a1, struct s_1455ba040_0 *a2)
 {
     uint8_t local_1a;
     uint8_t local_19;
@@ -88,6 +88,5 @@ void sub_1411da6e0(void *a1, struct s_1455ba040_0 *a2)
     local_19 = 255;
     sub_140ac7480(a2, 0xe086ec28, sub_1431f7420, *(uint64_u *)a1, &local_19);
     local_1a = 255;
-    sub_140ac7480(a2, 0x7e05492b, sub_1431f7480, *(uint64_u *)a1, &local_1a);
-    return;
+    return sub_140ac7480(a2, 0x7e05492b, sub_1431f7480, *(uint64_u *)a1, &local_1a);
 }

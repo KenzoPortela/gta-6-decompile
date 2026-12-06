@@ -23,7 +23,7 @@ void sub_1449390b0(struct s_1449390b0_0 *a1, void *a2, void *a3)
     v2 = (struct s_1449390b0_32 *)a1->f0x8_64;
     VCALL(v2, 62)(v2, &local_b8);
     v3 = *(ptr_u *)(a1->f0x8_64 + 0x3b30);
-    v4 = *(uint32_u *)(g_14669fed0 + ((int64_t)(int32_t)VCALL(a1, 1)(a1)   << 2));
+    v4 = *(uint32_u *)(g_14669fed0 + ((int64_t)((int32_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1)   << 2));
     v5 = sub_14001bd40(*(uint64_u *)(v3->f0x10_64 + 128), v4);
     v6 = (struct s_1449390b0_32 *)a1->f0x8_64;
     if ((uint32_t)v5 == (uint32_t)sub_144e05fa0(v6->f0x8_64)) {

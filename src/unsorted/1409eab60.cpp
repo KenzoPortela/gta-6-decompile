@@ -12,7 +12,7 @@ struct class_1465009c0 *class_1465009c0::deleting_dtor(uint32_t a2)
 {
     sub_1409eab90(this);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 48);
     }
     return this;
 }
@@ -33,8 +33,7 @@ void sub_1409eabc0(uint32_t a1)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)&g_148fc30f8;
-    *(uint32_u *)&g_148fc30f8 = v1 + 1;
+    v1 = atomic_add32((uint64_t)&g_148fc30f8, 1);
     *(uint32_u *)(g_148fc01c8 + (uint64_t)*(uint32_u *)&g_148fc30f4 * 4008 + ((uint64_t)v1 << 2) + 40) = a1;
     return;
 }

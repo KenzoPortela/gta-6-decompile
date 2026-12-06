@@ -3,7 +3,7 @@
 #include "unsorted/140458520.h"
 #include "unsorted/14528b490.h"
 
-void class_14667dc00::vf9(void *a2)
+void *class_14667dc00::vf9(void *a2)
 {
     uint64_t v1, v4;
     void *v2, *v3;
@@ -14,6 +14,5 @@ void class_14667dc00::vf9(void *a2)
     v3 = (void *)this->f0x28_64;
     v4 = this->vt->vf2(this);
     local_38 = *(uint128_t *)a2;
-    sub_14528b490(&local_38, (uint32_t)v4, v3, v2, v1);
-    return;
+    return (void *)sub_14528b490(&local_38, (uint32_t)v4, v3, v2, v1);
 }

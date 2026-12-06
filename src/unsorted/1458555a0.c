@@ -20,7 +20,7 @@ void sub_1458555a0(struct class_1463b0070 *a1, uint8_t a2)
 {
     uint128_t v1;
 
-    ((void (*)(FD_ANYARGS))sub_141b7ea50)(a1,   &v1);
+    sub_141b7ea50(a1,   &v1);
     sub_1458555f0(a1, sub_1412eab00(a1, 1, 1), v1, 1.0f, a2);
     return;
 }
@@ -114,7 +114,7 @@ void sub_1458555f0(struct class_1463b0070 *a1, struct s_1458555f0_1 *a2, uint128
     if ((*(uint8_t *)(v19 + 40) & 3) != 0) {
         return;
     }
-    if ((uint32_t)VCALL(v18, 5)(v18)   != 3) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v18, 5))(v18)   != 3) {
         v20 = 0;
     } else {
         v20 = v18->f0x360_32;

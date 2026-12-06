@@ -61,7 +61,7 @@ struct s_141c103f0_0;
 struct s_141c103f0_0;
 
 void sub_1458f8a60(struct s_1458f8a60_0 *a1);
-float sub_1458f8a90(struct s_1458f8a90_0 *a1);
+void sub_1458f8a90(struct s_1458f8a90_0 *a1);
 float sub_1458f8ae0(uint16_t a1);
 void sub_1458f8b40(struct s_1458f8b40_0 *a1);
 void sub_1458f8f10(struct s_1458f8f10_0 *a1);
@@ -69,9 +69,9 @@ void sub_1458f8f60(struct s_140e58080_0 *a1, struct class_14655f2f0 *a2, float a
 void sub_1458f8fd0(struct s_1458f8fd0_0 *a1);
 void sub_1458f9070(struct s_1458f9070_0 *a1);
 void sub_1458f9110(struct s_1458f9110_0 *a1);
-float sub_1458f91d0(struct s_1458f91d0_0 *a1);
+void sub_1458f91d0(struct s_1458f91d0_0 *a1);
 void sub_1458f92c0(struct s_1458f92c0_0 *a1);
-uint64_t sub_1458f93b0(struct s_1458f93b0_0 *a1);
+void sub_1458f93b0(struct s_1458f93b0_0 *a1);
 
 #ifdef __cplusplus
 }

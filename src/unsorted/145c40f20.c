@@ -17,5 +17,5 @@ void sub_145c40f20(struct s_145c40f20_0 *a1)
     if (v1 != 0) {
         sub_144d9c130(v1);
     }
-    sub_144d9c130(a1); return;
+    sub_144d9c130(a1, 24); return;
 }

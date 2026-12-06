@@ -29,9 +29,9 @@ struct s_14087aff0_0;
 struct s_140038300_0;
 struct s_140064f50_2;
 
-uint128_t sub_14087aec0(struct s_14087aec0_0 *a1, uint32_t a2, struct s_14087af70_1 *a3, void *a4);
-uint128_t sub_14087af40(void *a1);
-uint128_t sub_14087af50(void *a1);
+void sub_14087aec0(struct s_14087aec0_0 *a1, uint32_t a2, struct s_14087af70_1 *a3, void *a4);
+void sub_14087af40(void *a1);
+void sub_14087af50(void *a1);
 void sub_14087af70(struct s_14087af70_0 *a1, struct s_14087af70_1 *a2);
 void sub_14087aff0(struct s_14087aff0_0 *a1, void *a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint8_t a9);
 void sub_14087b0b0(struct s_14087b0b0_0 *a1, uint16_t a2, void *a3);

@@ -13,16 +13,16 @@ void class_14671cc10::dtor()
     struct s_1457b52e0_0 *v1;
     struct s_141a415c0_0 *v2;
 
-    this->vt = ((struct class_14671cc10_vtbl *)((void *)&g_14671cc10));
+    this->vt = (void *)&g_14671cc10;
     v1 = (struct s_1457b52e0_0 *)this->f0x10_64;
     if (v1 != NULL) {
         sub_1457b52e0(v1);
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 16);
     }
     v2 = (struct s_141a415c0_0 *)this->f0x30_64;
     if (v2 != NULL) {
         sub_141a415c0(v2);
-        sub_144d9c130(((uint64_t)(v2))); return;
+        sub_144d9c130(v2, 16); return;
     }
     return;
 }

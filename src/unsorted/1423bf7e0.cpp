@@ -21,14 +21,14 @@ int8_t sub_1423bf7e0(uint64_t a1, struct s_1423bf7e0_1 *a2)
     v1 = a2->f0x14c_32;
     if (v1 == 0xde80e4da) {
         local_40 = 0x1eed7e1cde80e4da;
-        v2 = (struct s_140591110_0 *)sub_1405934a0(((struct s_1405934a0_0 *)(a2)), ((struct s_140005030_32 *)(&local_40)));
+        v2 = (struct s_140591110_0 *)sub_1405934a0(a2, &local_40);
         if (v2 != NULL) {
             ((struct class_146196820 *)((struct class_146196820 *)&local_40))->ctor(v2, 0);
-            sub_140591110(v2, ((uint64_t)(&local_40)));
+            sub_140591110(v2, &local_40, 0);
             ((struct class_14630dc00 *)((struct class_14630dc00 *)local_48))->ctor();
-            sub_140591110(v2, ((uint64_t)(local_48)));
+            sub_140591110(v2, local_48);
             ((struct class_1461967d0 *)((struct class_1461967d0 *)local_28))->ctor(v2);
-            sub_140591110(v2, ((uint64_t)(local_28)));
+            sub_140591110(v2, local_28);
         }
     }
     return v1 == 0xde80e4da;

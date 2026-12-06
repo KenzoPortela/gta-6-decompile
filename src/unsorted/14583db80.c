@@ -22,10 +22,10 @@ void sub_14583db80(void *a1)
     return;
 }
 
-uint128_t sub_14583dbc0(struct s_14583dbc0_0 *a1)
+void sub_14583dbc0(struct s_14583dbc0_0 *a1)
 {
     sub_14546b690(a1, 0);
     a1->f0x60_64 = 0;
     *(uint128_t *)((void *)a1 + 80) = 0;
-    return 0;
+    return;
 }

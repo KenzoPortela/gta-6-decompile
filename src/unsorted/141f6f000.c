@@ -13,7 +13,7 @@ uint64_t sub_141f6f000(struct s_141f6f000_0 *a1, uint32_t a2, void *a3)
 {
     uint16_t v1, v10;
     struct s_140762810_0 *v2;
-    uint32_t v3, v5, v8, v13;
+    uint32_t v3, v5, v8, v13, v14;
     uint64_t v4, v6, v11;
     void *v7, *v12;
     struct s_141f6f000_32 *v9;
@@ -68,9 +68,10 @@ uint64_t sub_141f6f000(struct s_141f6f000_0 *a1, uint32_t a2, void *a3)
     *(ptr_u *)(v12 + ((uint64_t)(uint16_t)v11 << 3)) = v9;
     v13 = *(uint32_u *)(v7 + 4);
     sub_1453b9720(a1, (uint16_t)v5);
+    v14 = v13 - a2;
     if (v13 == a2) {
         return (uint64_t)v9;
     }
-    sub_1453b9760(a1, a2 + v9->f0x10_32, v13 - a2);
+    sub_1453b9760(a1, a2 + v9->f0x10_32, v14);
     return (uint64_t)v9;
 }

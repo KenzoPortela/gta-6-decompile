@@ -16,11 +16,11 @@ void sub_14063ad90(void)
 {
     if (*(uint32_u *)&g_1471b9098 == 0) {
         do {
-        } while ((uint8_t)sub_1455dd9b0(*(uint64_u *)&g_1471b90a0)   != 0);
+        } while ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1455dd9b0)(*(uint64_u *)&g_1471b90a0, 0, 0)   != 0);
     }
     if (*(uint32_u *)&g_1471b909c == 0) {
         do {
-        } while ((uint8_t)sub_1455dd9b0(*(uint64_u *)&g_1471b90a0)   != 0);
+        } while ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1455dd9b0)(*(uint64_u *)&g_1471b90a0, 1, 0)   != 0);
     }
     return;
 }

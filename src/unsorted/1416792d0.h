@@ -135,7 +135,7 @@ extern const uint8_t g_1467651b8[];
 extern uint64_t g_1499ff400;
 
 void sub_141679390(struct class_1465b4690 *a1);
-int32_t sub_1416793a0(struct class_1465b4690 *a1);
+void sub_1416793a0(struct class_1465b4690 *a1);
 void sub_1416793c0(struct class_1465b4690 *a1);
 void sub_141679400(struct class_1465b4690 *a1);
 void sub_141679410(struct class_1465b4690 *a1);

@@ -18,7 +18,7 @@ extern "C" {
 #define s_14026c150_1 s_14026bca0_32
 #define s_14026c2d0_0 s_14026bca0_32
 #define s_14026c510_32 s_14026bca0_32
-#define s_14026bd20_0 s_140194570_32
+#define s_14026bd20_0 s_140194570_16
 #define s_14026bd20_32 s_140001550_32
 #define s_14026bd20_33 s_140003a10_33
 #define s_14026bd70_0 s_1400535c0_35
@@ -186,7 +186,7 @@ struct class_1463d7e20;
 struct class_1463d8060;
 struct s_14026bca0_1;
 struct s_14026bca0_2;
-struct s_140194570_32;
+struct s_140194570_16;
 struct s_1400535c0_35;
 struct s_14026bca0_1;
 struct s_1400ca9a0_35;
@@ -205,14 +205,14 @@ struct s_14026bca0_1;
 struct s_14026bca0_2;
 struct s_1400ca9a0_35;
 
-uint64_t sub_14026bca0(void *a1, struct s_14026bca0_1 *a2, struct s_14026bca0_2 *a3, uint64_t a4);
+uint64_t sub_14026bca0(void *a1, struct s_14026bca0_1 *a2, struct s_14026bca0_2 *a3);
 void *sub_14026bd20(struct s_14026bd20_0 *a1, void *a2);
 void *sub_14026bd70(struct s_14026bd70_0 *a1, void *a2);
 void *class_1463d8060__vf14(struct class_1463d8060 *self, void *a2);
-__regs_t sub_14026be10(void *a1, struct s_14026be10_1 *a2, struct s_14026be10_2 *a3, uint64_t a4);
-uint64_t sub_14026bec0(void *a1, struct s_14026bec0_1 *a2, struct s_14512ff40_2 *a3, uint64_t a4);
+__regs_t sub_14026be10(void *a1, struct s_14026be10_1 *a2, struct s_14026be10_2 *a3);
+uint64_t sub_14026bec0(void *a1, struct s_14026bec0_1 *a2, struct s_14512ff40_2 *a3);
 void *sub_14026bf10(struct s_14026bf10_0 *a1, void *a2);
-uint64_t sub_14026bf60(void *a1, struct s_14026bf60_1 *a2, struct s_14026bf60_2 *a3, uint64_t a4);
+uint64_t sub_14026bf60(void *a1, struct s_14026bf60_1 *a2, struct s_14026bf60_2 *a3);
 int8_t sub_14026bfd0(struct s_14026bfd0_0 *a1);
 void sub_14026bfe0(void *a1, int32_t a2);
 __regs_t sub_14026bff0(void *a1, struct s_14026bff0_1 *a2, struct s_14026bff0_2 *a3, struct s_14026bff0_3 *a4);

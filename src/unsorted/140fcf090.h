@@ -13,7 +13,7 @@ extern "C" {
 #define s_140fcf620_32 s_1400189b0_35
 #define s_14016dfc0_2 s_1400189b0_35
 #define s_14016dfc0_3 s_14016dd30_0
-#define s_14016dc90_0 s_140003ab0_36
+#define s_14016dc90_0 s_140001140_32
 
 struct s_140fcf090_34 {
     uint64_t f0x0_64;
@@ -32,7 +32,7 @@ struct s_14016dd30_0;
 struct s_14016e410_0;
 struct s_14016e410_2;
 struct s_14016e410_3;
-struct s_140003ab0_36;
+struct s_140001140_32;
 struct s_14016dd30_0;
 
 extern const uint8_t g_146771a30[];

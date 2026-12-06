@@ -140,7 +140,7 @@ struct s_1407b81e0_0 *sub_1407b81e0(struct s_1407b81e0_0 *a1, struct s_1407b81e0
 void sub_1407b8f80(struct s_1407b8f80_0 *a1, uint32_t a2);
 void sub_1407b8fd0(struct s_1407b8fd0_0 *a1);
 void sub_1407b9000(struct s_1407b9000_0 *a1);
-int8_t sub_1407b9050(struct s_1407b9050_0 *a1);
+void sub_1407b9050(struct s_1407b9050_0 *a1);
 void sub_1407b90b0(uint64_t a1, struct s_1407b90b0_1 *a2);
 struct s_1407b9130_0 *sub_1407b9130(struct s_1407b9130_0 *a1);
 void sub_1407b9190(struct s_1407b9190_0 *a1);

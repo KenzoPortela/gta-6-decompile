@@ -4,10 +4,10 @@
 #include "unsorted/140b57090.h"
 #include "unsorted/145f1a6e0.h"
 
-void sub_1456f13b0(struct s_1456f13b0_0 *a1, uint64_t a2)
+uint64_t sub_1456f13b0(struct s_1456f13b0_0 *a1, uint64_t a2)
 {
     uint128_t xmm0;
-    uint64_t v1, v4;
+    uint64_t v1, v4, v6;
     struct s_1456f13b0_32 *v2;
     void *v3, *v5;
 
@@ -25,7 +25,8 @@ void sub_1456f13b0(struct s_1456f13b0_0 *a1, uint64_t a2)
         memmove(v5, v5 + 8, (v4 + ~a2) << 3);
         a1->f0x30_64 = a1->f0x30_64 - 1;
     }
-    v2->f0x0_64 = a1->f0x18_64;
+    v6 = a1->f0x18_64;
+    v2->f0x0_64 = v6;
     a1->f0x18_64 = (uint64_t)v2;
-    return;
+    return v6;
 }

@@ -11,43 +11,46 @@
 #include "unsorted/141307e40.h"
 #include "unsorted/1453df200.h"
 
-void class_1461d7b50::vf33()
+uint64_t class_1461d7b50::vf33()
 {
     struct s_141307d70_32 *v1;
-    struct s_141307e40_0 *v2;
-    struct s_141307d70_33 *v3;
-    struct s_141307e40_0 *v4;
+    uint64_t v2;
+    struct s_141307e40_0 *v3;
+    struct s_141307d70_33 *v4;
+    struct s_141307e40_0 *v5;
 
     this->f0xf0_8 = 0;
-    sub_141307e10(((struct s_1404ce510_0 *)(((char *)((void *)this)) + 104)));
-    v1 = (struct s_141307d70_32 *)sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64)));
-    if (sub_1453df200(v1->f0x30_8) != 0) {
-        v2 = ((struct class_1461ddc20 *)(*(ptr_u *)&g_149fd6820));
-        if (v2 != NULL) {
-            sub_141307e40(v2, v1);
+    sub_141307e10((void *)this + 104);
+    v1 = (struct s_141307d70_32 *)sub_140007d70(this->f0x40_64);
+    v2 = sub_1453df200(v1->f0x30_8);
+    if (v2 != 0) {
+        v3 = *(ptr_u *)&g_149fd6820;
+        if (v3 != NULL) {
+            v2 = sub_141307e40(v3, v1);
         }
     }
     if (this->f0xf2_8 != 1) {
         this->f0xf1_8 = 0;
-        return;
+        return v2;
     }
-    v3 = (struct s_141307d70_33 *)sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64)));
-    if (sub_1453df200(v3->f0x30_8) != 0) {
-        v4 = ((struct class_1461ddc20 *)(*(ptr_u *)&g_1492549e0));
-        if (v4 != NULL) {
-            sub_141307e40(v4, v3);
+    v4 = (struct s_141307d70_33 *)sub_140007d70(this->f0x40_64);
+    v2 = sub_1453df200(v4->f0x30_8);
+    if (v2 != 0) {
+        v5 = *(ptr_u *)&g_1492549e0;
+        if (v5 != NULL) {
+            v2 = sub_141307e40(v5, v4);
         }
     }
     this->f0xf2_8 = 0;
     this->f0xf1_8 = 0;
-    return;
+    return v2;
 }
 
 void sub_141307e10(struct s_141307e10_0 *a1)
 {
     a1->f0x18_32 = 0;
     a1->f0x1c_8 = 255;
-    sub_1410ef120(((struct s_1410ef120_0 *)(a1)));
+    sub_1410ef120(a1);
     a1->f0x28_32 = 0x1ffff;
     return;
 }

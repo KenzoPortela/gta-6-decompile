@@ -9,7 +9,7 @@ struct s_144961b40_0 {
     uint64_t f0x18_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144961b40_0) == 32, "");
-struct s_144961b40_32 {
+struct s_144961b40_16 {
     uint8_t _pad_0x0[96];
     uint32_t f0x60_32;
     uint32_t f0x64_32;
@@ -19,7 +19,7 @@ struct s_144961b40_32 {
     uint32_t f0x74_32;
     uint8_t f0x78_8;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_144961b40_32) == 121, "");
+_Static_assert(sizeof(struct s_144961b40_16) == 121, "");
 struct s_144961b80_32 {
     uint64_t f0x0_64;
     uint32_t f0x8_32;
@@ -42,9 +42,10 @@ struct s_144961b80_33 {
 _Static_assert(sizeof(struct s_144961b80_33) == 24, "");
 
 struct s_144961b40_0;
+struct s_144961b40_16;
 
-void sub_144961b40(struct s_144961b40_0 *a1, float a2, float a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7);
-void sub_144961b80(void *a1);
+struct s_144961b40_16 *sub_144961b40(struct s_144961b40_0 *a1, float a2, float a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7);
+struct s_144961b40_16 *sub_144961b80(void *a1);
 
 #ifdef __cplusplus
 }

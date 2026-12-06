@@ -91,10 +91,11 @@ void *sub_144430080(struct s_144430080_0 *a1, uint32_t a2, uint32_t a3)
         } else {
             v23 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5176);
         }
+        v8 = v2 + v20;
         if (v23 != v21) {
             sub_1402c59f0(&g_14a95dee8);
         }
-        return v2 + v20;
+        return v8;
     continue_1444300db:
         v4 = *(uint16_u *)(v18 + ((uint64_t)(v19 <= v3) << 1) + 88);
     }

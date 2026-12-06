@@ -11,13 +11,12 @@ extern "C" {
 #define s_1446c9b80_1 s_1400016d0_33
 #define s_1446ca1d0_0 s_1400016d0_33
 #define s_1446ca250_34 s_14006d010_1
-#define s_1446c9580_0 s_1401774e0_36
 #define s_1446c9210_32 s_140001440_32
 #define s_1446c9270_32 s_140001440_32
 #define s_1446c9360_32 s_140001440_32
 #define s_1446c9390_32 s_140001440_32
+#define s_1446c9460_16 s_14047a810_16
 #define s_1446c9460_32 s_140001440_32
-#define s_1446c9460_33 s_14047a810_33
 #define s_1446c9500_33 s_141314ed0_35
 #define s_1446c9580_33 s_140001440_32
 #define s_1446c9580_34 s_1401e0b30_0
@@ -106,10 +105,12 @@ struct s_1446c9920_0 {
 _Static_assert(sizeof(struct s_1446c9920_0) == 369, "");
 #define s_1446c94b0_1 class_1462e6510
 #define s_1446ca1d0_32 class_1462e6510
+#define s_1446c9580_0 class_1463ca1c0
 #define s_1446c9500_0 class_14666cc60
 
 struct class_14666cc60;
 struct s_1400016d0_33;
+struct s_14047a810_16;
 #define s_1446c94b0_1 class_1462e6510
 struct class_1462e6510;
 struct s_140198c50_0;
@@ -121,7 +122,7 @@ extern uint32_t g_149e41d5c;
 extern uint32_t g_149e41d64;
 extern uint32_t g_149e41d68;
 
-void sub_1446c9460(void *a1);
+struct s_1446c9460_16 *sub_1446c9460(void *a1);
 int8_t sub_1446c94b0(void *a1, struct s_1446c94b0_1 *a2);
 void sub_1446c9500(struct class_14666cc60 *a1);
 void sub_1446c9580(struct class_14666cc60 *a1);
@@ -133,11 +134,11 @@ void sub_1446c9750(struct class_14666cc60 *a1);
 void sub_1446c9920(struct class_14666cc60 *a1);
 void sub_1446c99d0(uint32_t a1);
 int8_t sub_1446c9a00(struct class_14666cc60 *a1, struct s_1446c9a00_1 *a2);
-uint64_t sub_1446c9af0(struct class_14666cc60 *a1, struct s_1408f0f80_0 *a2);
-void sub_1446c9b60(void *a1);
+void sub_1446c9af0(struct class_14666cc60 *a1, struct s_1408f0f80_0 *a2);
+uint64_t sub_1446c9b60(void *a1);
 int8_t sub_1446c9b80(struct class_14666cc60 *a1, struct s_1446c9b80_1 *a2);
 uint64_t sub_1446ca1d0(struct s_1446ca1d0_0 *a1, void *a2);
-uint64_t sub_1446ca250(uint32_t a1, void *a2);
+void sub_1446ca250(uint32_t a1, void *a2);
 
 #ifdef __cplusplus
 }

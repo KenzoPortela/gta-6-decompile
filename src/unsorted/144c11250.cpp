@@ -92,7 +92,7 @@ void sub_144c11250(void *a1, uint64_t a2)
         default:
             __unreachable();
         }
-        sub_145e90390(((void *)(v2)), v3);
+        sub_145e90390(v2, v3);
         v1 = *(uint64_u *)v2;
         *(uint64_u *)a1 = v1;
         return;
@@ -124,7 +124,7 @@ void sub_144c11380(void *a1)
 
     sub_144d93450(&local_30);
     sub_140433170(&local_28);
-    v1 = (struct class_1466fdb10 *)sub_144d9c160(96);
+    v1 = (struct class_1466fdb10 *)sub_144d9c160(96, 8);
     if (v1 == NULL) {
         v2 = (void *)local_28;
         *(uint64_u *)a1 = 0;
@@ -160,7 +160,7 @@ void sub_144c11430(void *a1)
 
     sub_144d93650(&local_30);
     sub_144d93520(&local_28);
-    v1 = (struct class_1466fdb10 *)sub_144d9c160(96);
+    v1 = (struct class_1466fdb10 *)sub_144d9c160(96, 8);
     if (v1 == NULL) {
         v2 = (struct class_14674b100 *)local_28;
         *(uint64_u *)a1 = 0;
@@ -196,7 +196,7 @@ void sub_144c114e0(void *a1)
 
     sub_144d936e0(&local_30);
     sub_144d935d0(&local_28);
-    v1 = (struct class_1466fdb10 *)sub_144d9c160(96);
+    v1 = (struct class_1466fdb10 *)sub_144d9c160(96, 8);
     if (v1 == NULL) {
         v2 = (struct class_14674b130 *)local_28;
         *(uint64_u *)a1 = 0;
@@ -223,11 +223,11 @@ void sub_144c11590(void *a1)
 {
     struct class_14674b1f0 *v1;
 
-    v1 = (struct class_14674b1f0 *)sub_144d9c160(72);
+    v1 = (struct class_14674b1f0 *)sub_144d9c160(72, 8);
     if (v1 != NULL) {
-        *(v256_u *)(((char *)((void *)v1)) + 32) = v256(0, 0, 0, 0);
-        *(v256_u *)(((char *)((void *)v1)) + 8) = v256(0, 0, 0, 0);
-        v1->vt = ((struct class_14674b1f0_vtbl *)((void *)&g_14674b1f0));
+        *(v256_u *)((void *)v1 + 32) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)v1 + 8) = v256(0, 0, 0, 0);
+        v1->vt = (void *)&g_14674b1f0;
         v1->f0x40_64 = 0;
     }
     *(ptr_u *)a1 = v1;

@@ -17,7 +17,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145647140.h"
 
-void sub_144ed3dd0(uint64_t a1, uint64_t a2, struct s_144ed3dd0_2 *a3, uint64_t a4)
+int32_t sub_144ed3dd0(uint64_t a1, uint64_t a2, struct s_144ed3dd0_2 *a3)
 {
     uint64_t v1, v3, v11, v15, v18, v22, v33, v35, v36, v37, v38, v39, v40, v41, v42, v44, v48, v52, v53,
         v54, v56, v61, v62, v63, v64, v68, v69, v71, v72, v73, v75, v76, v79, v82, v83, v84;
@@ -63,7 +63,7 @@ void sub_144ed3dd0(uint64_t a1, uint64_t a2, struct s_144ed3dd0_2 *a3, uint64_t 
     }
     v5 = a3->f0x8_32;
     if (v5 == 0) {
-        return;
+        return v5;
     }
     v6 = *(uint32_u *)&g_14ab490ec;
     v7 = *(uint32_u *)&g_14ab490f0;
@@ -107,7 +107,7 @@ void sub_144ed3dd0(uint64_t a1, uint64_t a2, struct s_144ed3dd0_2 *a3, uint64_t 
                     *(uint32_u *)(v22 + 0xbbf0) = (uint32_t)(v25 >> 32);
                     *(uint32_u *)(v22 + 0x9cb0) = (uint32_t)(v25 >> 64);
                     *(uint32_u *)(v22 + 0xdb30) = v28;
-                    ((uint64_t (*)(FD_ANYARGS))sub_144ed4530)(v21->f0xc_32, v21->f0x98_32,   &v29);
+                    sub_144ed4530(v21->f0xc_32, v21->f0x98_32,   &v29);
                     *(uint32_u *)(v22 + 0x3ef0) = v29;
                     v15 = (uint32_t)v15 + 1;
                 }
@@ -215,8 +215,7 @@ void sub_144ed3dd0(uint64_t a1, uint64_t a2, struct s_144ed3dd0_2 *a3, uint64_t 
                 *(uint128_t *)v73 = v_fmax_x86_32x4(*(uint128_t *)v73, 0);
                 v72 = v72 + 16;
             } while (v53 != v72);
-            v74 = *(uint32_u *)&g_14765a740;
-            *(uint32_u *)&g_14765a740 = v74 + v60;
+            v74 = atomic_add32((uint64_t)&g_14765a740, v60);
             if (v60 == 0) {
                 v51 = v74;
                 v52 = 0;
@@ -253,5 +252,5 @@ void sub_144ed3dd0(uint64_t a1, uint64_t a2, struct s_144ed3dd0_2 *a3, uint64_t 
         v11 = v85;
         v12 = v86;
     } while (v85 < v12);
-    return;
+    return v86;
 }

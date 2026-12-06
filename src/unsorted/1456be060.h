@@ -53,7 +53,7 @@ void sub_1456be060(struct s_1456be060_0 *a1);
 void *sub_1456be080(struct s_1456be080_0 *a1);
 void sub_1456be150(struct s_1456be150_0 *a1);
 void sub_1456be1c0(struct s_1456be1c0_0 *a1, uint8_t a2, uint8_t a3);
-uint128_t sub_1456be240(struct s_1456be240_0 *a1);
+void sub_1456be240(struct s_1456be240_0 *a1);
 void sub_1456be330(void *a1);
 void sub_1456be350(void *a1);
 void sub_1456be360(struct s_1456be360_0 *a1);

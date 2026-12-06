@@ -12,8 +12,8 @@ void sub_141296c40(uint32_t a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_141296cb0_0 *v4;
+    uint64_t v3, v4;
+    struct s_141296cb0_0 *v5;
 
     sub_141296cb0(&g_147bc4720, a1);
     sub_141296ea0(&g_147bc4798, a1);
@@ -22,14 +22,15 @@ void sub_141296c40(uint32_t a1)
         sub_141296ea0(&g_147bc4788, a1); return;
     }
     v2 = *(ptr_u *)&g_147bc4780;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(v2 + v3);
-        if (v4 != NULL) {
-            sub_141296cb0(v4, a1);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 != NULL) {
+            sub_141296cb0(v5, a1);
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     sub_141296ea0(&g_147bc4788, a1); return;
 }
 
@@ -108,8 +109,9 @@ L_b15:
     if (v12 != 0) {
         v14 = v13;
         v15 = 0;
-        for (; *(uint64_u *)v14 == 0; v14 = (uint64_t)v14 + 32) {
+        while (*(uint64_u *)v14 == 0) {
             v15 = v15 + 1;
+            v14 = v14 + 32;
             if (v12 == v15) {
                 sub_140644920(local_28);
                 return;
@@ -177,11 +179,11 @@ L_b15:
             v17 = v20;
         }
     L_b43:
+        v16 = v13 + ((uint64_t)(uint32_t)v15 << 5);
         if ((uint32_t)v15 == v18) {
             sub_140644920(local_28);
             return;
         }
-        v16 = v13 + ((uint64_t)(uint32_t)v15 << 5);
     }
 }
 

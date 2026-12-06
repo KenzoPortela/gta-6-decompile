@@ -97,6 +97,7 @@ int32_t sub_140e80b60(struct s_140e80b60_0 *a1)
             return (uint64_t)rbx;
         }
     }
+    rbx = (struct s_140e80b60_32 *)(((uint64_t)rbx & 0xffffffffffffff00) | 1);
     v11 = (struct s_14501bd50_0 *)sub_1450718b0(a1, 1);
     if (v11 == NULL) {
         rbx = NULL;
@@ -108,6 +109,5 @@ int32_t sub_140e80b60(struct s_140e80b60_0 *a1)
         rbx = NULL;
         return (uint64_t)rbx;
     }
-    rbx = (struct s_140e80b60_32 *)(((uint64_t)rbx & 0xffffffffffffff00) | 1);
     return (uint64_t)rbx;
 }

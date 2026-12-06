@@ -6,5 +6,5 @@
 
 void class_1465f48b0::vf9()
 {
-    sub_141cfa590(((void *)(this->f0x3dd40_64))); return;
+    sub_141cfa590(this->f0x3dd40_64); return;
 }

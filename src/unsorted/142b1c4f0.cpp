@@ -9,16 +9,16 @@ struct class_146325b90 *class_146325b90::deleting_dtor(uint32_t a2)
 {
     uint64_t v1;
 
-    this->vt = ((struct class_146325b90_vtbl *)((void *)&g_146325b90));
+    this->vt = (void *)&g_146325b90;
     if (this->f0x42_16 != 0) {
         v1 = this->f0x38_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
         }
     }
-    sub_145b95b80(((struct s_1411cf890_32 *)(((char *)((void *)this)) + 24)));
+    sub_145b95b80((void *)this + 24);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 72);
     }
     return this;
 }

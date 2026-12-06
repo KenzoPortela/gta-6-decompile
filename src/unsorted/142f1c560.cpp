@@ -8,10 +8,12 @@ int32_t class_14639abf0::vf2()
 {
     uint64_t rbx;
     uint8_t v1;
+    uint32_t v2;
 
     v1 = this->f0x14_8;
+    v2 = (rbx & 0xffffffffffffff00) | v1;
     if (v1 == 1) {
         this->sub_141db7db0();
     }
-    return (rbx & 0xffffffffffffff00) | v1;
+    return v2;
 }

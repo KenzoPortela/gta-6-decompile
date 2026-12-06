@@ -12,7 +12,7 @@ struct class_1465b14e0 *class_1466406c0::vf2()
 
     v1 = (struct class_1465b14e0 *)sub_144f97130(208);
     if (v1 != NULL) {
-        ((struct class_1465b14e0 *)(v1))->ctor(((struct s_140539a60_32 *)(this)));
+        ((struct class_1465b14e0 *)(v1))->ctor(this);
     }
     return v1;
 }

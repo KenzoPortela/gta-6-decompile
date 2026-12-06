@@ -72,16 +72,17 @@ void sub_14587b100(uint64_t a1, uint16_t a2)
 
 void sub_14587b110(uint64_t a1, uint16_t a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)a2 * 88;
+    v2 = 0;
     do {
-        sub_14587b160(a1 + v1);
-        v1 = v1 + 88;
-    } while ((uint64_t)a2 * 88 != v1);
+        sub_14587b160(a1 + v2);
+        v2 = v2 + 88;
+    } while (v1 != v2);
     if (a1 != 0) {
         sub_144d9c130(a1); return;
     }
@@ -94,7 +95,7 @@ void sub_14587b160(struct s_14587b160_0 *a1)
 
     v1 = a1->f0x48_64;
     if (v1 != 0) {
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 12);
     }
     sub_14587b190(a1->f0x28_64); return;
 }
@@ -104,5 +105,5 @@ void sub_14587b190(uint64_t a1)
     if (a1 == 0) {
         return;
     }
-    sub_144d9c130(a1); return;
+    sub_144d9c130(a1, 12); return;
 }

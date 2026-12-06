@@ -13,14 +13,14 @@ void sub_14587ce20(uint32_t a1)
     sub_14587ce60(); return;
 }
 
-uint128_t sub_14587ce40(void)
+void sub_14587ce40(void)
 {
     *(v256_u *)&g_14a4a7a30 = v256(0, 0, 0, 0);
     *(v256_u *)&g_14a4a7a20 = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }
 
-void sub_14587ce60(void)
+uint64_t sub_14587ce60(void)
 {
     sub_141b83490(0);
     sub_141b83490(1);
@@ -37,5 +37,5 @@ void sub_14587ce60(void)
     sub_141b83490(12);
     sub_141b83490(13);
     sub_141b83490(14);
-    sub_141b83490(15); return;
+    return sub_141b83490(15);
 }

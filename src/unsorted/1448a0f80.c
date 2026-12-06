@@ -19,7 +19,7 @@ float sub_1448a0f80(void *a1)
         v1 = insert128(v4, as_u32(as_f32((uint32_t)v4) + as_f32((uint32_t)v1)), 0, 32);
     }
     if ((v3 & 2) != 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_141131b40)(((v3 & 1) == 0 ? (uint64_t)a1 : (uint64_t)a1 + 208) + 416,   &v5);
+        sub_141131b40(((v3 & 1) == 0 ? (uint64_t)a1 : (uint64_t)a1 + 208) + 416,   &v5);
         v1 = insert128(v5, as_u32(as_f32((uint32_t)v5) + as_f32((uint32_t)v1)), 0, 32);
     }
     return as_f32((uint32_t)v1);

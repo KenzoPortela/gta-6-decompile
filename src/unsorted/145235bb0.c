@@ -52,7 +52,7 @@ void sub_145235bd0(struct s_145235bd0_0 *a1, uint64_t a2, void *a3, uint128_t a4
         do {
             v10 = (void *)v8 + 80;
             sub_140004b40(v10);
-            if ((uint8_t)VCALL(v8, 3)(v8)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 3))(v8)   != 0) {
                 v11 = v8->f0x20_64;
                 sub_1403a81b0(v8);
                 *(uint64_u *)v9 = v11;

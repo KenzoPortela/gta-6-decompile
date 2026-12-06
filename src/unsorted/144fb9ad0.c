@@ -11,12 +11,13 @@ void sub_144fb9ad0(int16_t a1)
     sub_144fb9ae0((uint32_t)a1); return;
 }
 
-int32_t sub_144fb9ae0(int32_t a1)
+void sub_144fb9ae0(int32_t a1)
 {
     uint64_t v1;
+    uint32_t v2;
 
     v1 = ((int64_t)a1 << 2) + (uint64_t)g_149aec5d8;
-    *(uint32_u *)v1 = *(uint32_u *)v1 + 1;
+    v2 = atomic_add32(v1, 1);
     mfence();
-    return a1;
+    return;
 }

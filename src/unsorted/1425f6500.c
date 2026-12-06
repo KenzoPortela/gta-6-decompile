@@ -7,11 +7,11 @@
 
 int8_t sub_1425f6500(struct s_1425f6500_0 *a1)
 {
-    uint64_t v1, v11, v12;
+    uint64_t v1, v11, v12, v13;
     uint128_t v2, v3, v4, v5, v6, v7, v8;
     int32_t v9;
     struct s_1425f6500_32 *v10;
-    bool v13;
+    bool v14;
     uint8_t local_38[32];
 
     if (*(uint8_t *)&g_1498f6f80 == 1) {
@@ -36,15 +36,16 @@ int8_t sub_1425f6500(struct s_1425f6500_0 *a1)
         return 0;
     }
     v11 = v10->f0x60_64;
-    v12 = 0;
+    v12 = (uint64_t)(uint32_t)v9 - 1;
+    v13 = 0;
     for (;;) {
-        v13 = *(uint64_u *)(g_1498f6fa0 + (v12 << 3)) == v11;
-        v10 = (struct s_1425f6500_32 *)(((uint64_t)v10 & 0xffffffffffffff00) | (uint8_t)v13);
-        if (v13) {
+        v14 = *(uint64_u *)(g_1498f6fa0 + (v13 << 3)) == v11;
+        v10 = (struct s_1425f6500_32 *)(((uint64_t)v10 & 0xffffffffffffff00) | (uint8_t)v14);
+        if (v14) {
             return (uint64_t)v10;
         }
-        if ((uint64_t)(uint32_t)v9 - 1 != v12) {
-            v12 = v12 + 1;
+        if (v12 != v13) {
+            v13 = v13 + 1;
         } else {
             break;
         }

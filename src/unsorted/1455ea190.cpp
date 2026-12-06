@@ -4,8 +4,8 @@
 #include "__w/1/s/Source/Shared/http_call_wrapper_internal.h"
 #include "unsorted/14042de80.h"
 
-void class_146623640::ctor_5()
+uint64_t class_146623640::ctor_5()
 {
-    this->vt = ((struct class_146623640_vtbl *)((void *)&g_146623640));
-    __std_exception_destroy(((char *)((void *)this)) + 8); return;
+    this->vt = (void *)&g_146623640;
+    return __std_exception_destroy((void *)this + 8);
 }

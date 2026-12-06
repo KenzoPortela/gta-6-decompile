@@ -14,7 +14,7 @@ int8_t sub_1420028c0(void *a1)
     uint128_t local_28;
 
     v1 = (void *)sub_144e76200();
-    v2 = (uint8_t)VCALL(v1, 3)(v1)   ^ 1;
+    v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1)   ^ 1;
     v3 = sub_14520d610();
     if (((v3 == 0) | v2) == 0) {
         local_38 = *(uint128_t *)(v3 + 112);

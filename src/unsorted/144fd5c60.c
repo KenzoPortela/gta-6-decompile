@@ -21,23 +21,26 @@ void sub_144fd5c60(struct s_144fd5c60_0 *a1)
     return;
 }
 
-uint128_t sub_144fd5cd0(struct s_144fd5cd0_0 *a1)
+void sub_144fd5cd0(struct s_144fd5cd0_0 *a1)
 {
-    float v1, v2;
+    float v1, v3;
+    bool v2, v4;
 
     v1 = a1->f0x30_f32;
-    if (v1 == 3.0f) {
-        v2 = a1->f0x34_f32;
-        if (v2 == 0.0f) {
-            return (uint128_t)as_u32(v2);
+    v2 = f32_unordered(v1, 3.0f);
+    if (!f32_lessgreater(v1, 3.0f) && !v2) {
+        v3 = a1->f0x34_f32;
+        v4 = f32_unordered(v3, 0.0f);
+        if (!f32_lessgreater(v3, 0.0f) && !v4) {
+            return;
         }
     }
     if (a1->f0x38_8 == 0) {
         a1->f0x30_32 = 0x40400000;
     }
     if (a1->f0x39_8 != 0) {
-        return sub_1409072e0(a1);
+        sub_1409072e0(a1); return;
     }
     a1->f0x34_32 = 0;
-    return sub_1409072e0(a1);
+    sub_1409072e0(a1); return;
 }

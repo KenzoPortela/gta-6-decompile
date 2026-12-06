@@ -19,7 +19,7 @@ void *sub_14203cac0(void *a1)
     *(ptr_u *)&local_28[24] = (void *)sub_140004380;
     v1 = VCALL(a1, 14)(a1, local_28, sub_140004380, sub_1422b2820);
     if (v1 != 0) {
-        v2 = (void *)((uint8_t)VCALL(v1, 3)(v1, 0xc5b8fd08)   != 0 ? v1 : 0);
+        v2 = (void *)(((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1, 0xc5b8fd08)   != 0 ? v1 : 0);
     } else {
         v2 = NULL;
     }

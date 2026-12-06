@@ -15,7 +15,7 @@
 #include "unsorted/1452dfd90.h"
 #include "unsorted/145311e60.h"
 
-float sub_141a30a10(struct class_14665a4f0 *a1)
+void sub_141a30a10(struct class_14665a4f0 *a1)
 {
     struct s_1452dfd90_0 *v1;
     struct s_1452dfd90_0 *v2;
@@ -23,8 +23,8 @@ float sub_141a30a10(struct class_14665a4f0 *a1)
     struct s_1452dfd90_0 *v4;
     void *v5;
     uint32_t v6;
-    uint64_t v7, v8, v10, v12, v13;
-    float v9, v11, v14, v15;
+    uint64_t v7, v8, v10, v12, v13, v15, v16;
+    float v9, v11, v14;
 
     a1->f0x7f0_32 = 0xbf800000;
     a1->f0x800_64 = 0;
@@ -125,27 +125,26 @@ float sub_141a30a10(struct class_14665a4f0 *a1)
     a1->f0x808_f32 = f32_fma((float)(int32_t)((uint32_t)v12 & 0x7fff), (*(float_u *)&g_14a950a1c - v11) * 3.051851e-5f, v11);
     *(uint64_u *)&g_146df5b88 = v13;
     v14 = *(float_u *)&g_14a950a04;
-    v15 = f32_fma((float)(int32_t)((uint32_t)v13 & 0x7fff), (*(float_u *)&g_14a950a00 - v14) * 3.051851e-5f, v14);
-    a1->f0x7fc_f32 = v15;
+    a1->f0x7fc_f32 = f32_fma((float)(int32_t)((uint32_t)v13 & 0x7fff), (*(float_u *)&g_14a950a00 - v14) * 3.051851e-5f, v14);
     a1->f0x9f9_8 = a1->f0x9f9_8 | 2;
     a1->f0xa42_16 = 0;
     *(uint128_t *)((void *)a1 + 2608) = 0;
     a1->f0xa40_8 = 0;
     a1->f0xd0_32 = (a1->f0xd0_32 & 0xfffff800) | 0x18e;
     if ((*(uint8_t *)&g_14a955041 & 0x40) == 0) {
-        *(uint64_u *)&g_14a955040 = *(uint64_u *)&g_14a955040 | 0x4000;
+        v15 = atomic_or64((uint64_t)&g_14a955040, 0x4000);
     }
     if ((*(uint8_t *)&g_14a9550c1 & 0x40) == 0) {
-        *(uint64_u *)&g_14a9550c0 = *(uint64_u *)&g_14a9550c0 | 0x4000;
+        v16 = atomic_or64((uint64_t)&g_14a9550c0, 0x4000);
     }
     sub_141a30e70(a1);
     sub_141a30ea0(a1);
     a1->f0x1a0_32 = 54;
     a1->f0xa58_32 = 0x1ffff;
-    return v15;
+    return;
 }
 
-uint64_t sub_141a30e70(struct class_1463fa7c0 *a1)
+void sub_141a30e70(struct class_1463fa7c0 *a1)
 {
     uint32_t v1;
     void *v2;
@@ -156,10 +155,10 @@ uint64_t sub_141a30e70(struct class_1463fa7c0 *a1)
     *(uint64_u *)(v2 + 232) = 0x2000f;
     *(uint8_t *)(v2 + 240) = 0;
     a1->f0xc2_8 = a1->f0xc2_8 | 2;
-    return (uint64_t)v1 * 3;
+    return;
 }
 
-uint64_t sub_141a30ea0(struct class_14665a4f0 *a1)
+void sub_141a30ea0(struct class_14665a4f0 *a1)
 {
     uint32_t v1;
     void *v2;
@@ -170,5 +169,5 @@ uint64_t sub_141a30ea0(struct class_14665a4f0 *a1)
     *(uint64_u *)(v2 + 232) = 0x20045;
     *(uint8_t *)(v2 + 240) = 0;
     a1->f0xc2_8 = a1->f0xc2_8 | 2;
-    return (uint64_t)v1 * 3;
+    return;
 }

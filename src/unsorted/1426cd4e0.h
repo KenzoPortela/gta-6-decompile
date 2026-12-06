@@ -88,14 +88,14 @@ struct s_1426ce160_33 {
     uint32_t f0xa4_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1426ce160_33) == 168, "");
-#define s_1426cda30_32 class_14628cab0
-#define s_1426cd820_32 class_14628d020
-#define s_1426cd970_32 class_14628d590
-#define s_1426ce0e0_32 class_14628e070
-#define s_1426ce030_32 class_14628eb50
-#define s_1426cdaf0_32 class_146295810
-#define s_1426cdc20_32 class_1462962f0
-#define s_1426cdce0_32 class_146296860
+#define s_1426cda30_16 class_14628cab0
+#define s_1426cd820_16 class_14628d020
+#define s_1426cd970_16 class_14628d590
+#define s_1426ce0e0_16 class_14628e070
+#define s_1426ce030_16 class_14628eb50
+#define s_1426cdaf0_16 class_146295810
+#define s_1426cdc20_16 class_1462962f0
+#define s_1426cdce0_16 class_146296860
 
 struct class_14628cab0;
 struct class_14628d020;
@@ -113,9 +113,25 @@ struct s_1400010f0_32;
 struct s_140886cc0_0;
 struct s_140051d40_34;
 struct s_1400016d0_33;
+#define s_1426cd820_16 class_14628d020
+struct class_14628d020;
 struct s_1426cd8d0_0;
+#define s_1426cd970_16 class_14628d590
+struct class_14628d590;
+#define s_1426cda30_16 class_14628cab0
+struct class_14628cab0;
+#define s_1426cdaf0_16 class_146295810
+struct class_146295810;
 struct s_14005feb0_0;
+#define s_1426cdc20_16 class_1462962f0
+struct class_1462962f0;
+#define s_1426cdce0_16 class_146296860
+struct class_146296860;
 struct s_1400016d0_33;
+#define s_1426ce030_16 class_14628eb50
+struct class_14628eb50;
+#define s_1426ce0e0_16 class_14628e070
+struct class_14628e070;
 struct s_1400016d0_33;
 struct s_140886cc0_0;
 struct s_140051d40_34;
@@ -157,7 +173,7 @@ extern uint32_t g_1477baeac;
 extern uint32_t g_1477baec0;
 extern uint32_t g_1477baec4;
 
-void sub_1426cd4e0(struct s_1426cd4e0_0 *a1, struct class_1463b7370 *a2, struct s_1426cd4e0_2 *a3, struct s_1426cd4e0_3 *a4);
+uint64_t sub_1426cd4e0(struct s_1426cd4e0_0 *a1, struct class_1463b7370 *a2, struct s_1426cd4e0_2 *a3, struct s_1426cd4e0_3 *a4);
 int8_t class_14628d020__vf115(uint64_t a1, uint64_t a2, void *a3, void *a4);
 uint128_t class_14628d020__vf116(void);
 uint64_t class_14628d020__vf147(void);

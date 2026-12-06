@@ -8,7 +8,7 @@
 #include "unsorted/142ef7570.h"
 #include "unsorted/142ef7710.h"
 
-void class_1463a3150::vf16(uint64_t a2, struct s_140050480_35 *a3)
+uint64_t class_1463a3150::vf16(uint64_t a2, struct s_140050480_35 *a3)
 {
     uint32_t v1;
     uint8_t local_30[12];
@@ -21,6 +21,5 @@ void class_1463a3150::vf16(uint64_t a2, struct s_140050480_35 *a3)
     *(ptr_u *)&local_20[8] = (void *)sub_142ef7710;
     *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_20)));
-    return;
+    return sub_1402e5b80(4, local_20);
 }

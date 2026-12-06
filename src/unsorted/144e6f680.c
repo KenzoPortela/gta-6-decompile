@@ -10,25 +10,25 @@ void sub_144e6f680(void *a1)
 {
     struct s_144e6f680_32 *v1;
     uint32_t v2;
-    uint64_t v3, v4, v5;
-    uint16_t v6;
+    uint64_t v3, v4, v5, v6;
+    uint16_t v7;
     uint8_t local_28[9];
 
     sub_144e6f6f0(a1, local_28);
     v1 = *(ptr_u *)local_28;
     v2 = v1->f0x24_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 4;
+        v4 = 0;
         for (;;) {
-            v4 = (uint64_t)v1 + v3 + 40;
-            v5 = *(uint64_u *)v4 + 8;
-            v6 = *(uint16_u *)v5;
-            *(uint16_u *)v5 = v6 - 1;
-            if (v6 == 1) {
-                sub_1450f6bb0(*(uint64_u *)v4);
+            v5 = (uint64_t)v1 + v4 + 40;
+            v6 = *(uint64_u *)v5 + 8;
+            v7 = atomic_add16(v6, 0xffff);
+            if (v7 == 1) {
+                sub_1450f6bb0(*(uint64_u *)v5);
             }
-            v3 = v3 + 16;
-            if ((uint64_t)v2 << 4 == v3) break;
+            v4 = v4 + 16;
+            if (v3 == v4) break;
         }
     }
     v1->f0x24_32 = 0;

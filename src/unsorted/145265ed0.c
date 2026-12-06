@@ -16,7 +16,7 @@ void *sub_145265ed0(uint64_t a1)
     if (v2 != (uint64_t)class_1462e6510__vf36) {
         v3 = ((fn_t)v2)(v1, class_1462e6510__vf36);
     } else {
-        v3 = class_1462e6510__vf36((struct class_1462e6510 *)v1);
+        v3 = class_1462e6510__vf36((struct class_1462e6510 *)v1, 96);
     }
     if (v3 != 0) {
         v4 = *(uint8_t *)(v3 + *(uint8_t *)&g_14abc3b50 + 192);

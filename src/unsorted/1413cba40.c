@@ -41,11 +41,11 @@ void sub_1413cba40(struct s_1413cba40_0 *a1)
     v12 = v_select32x4(v9, v_fmul32x4(v11, v5), v11);
     *(uint64_u *)&local_78[16] = v_smax32x4(v_ftosi_rtz32x4(v_fadd32x4(v_select32x4(v_fcmp_olt32x4(v12, 0), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v12)), u128(0x100000001, 0x100000001));
     VCALL(v1, 12)(v1, local_78, u128(0x100000001, 0x100000001), v9);
-    if ((uint32_t)VCALL(v1, 15)(v1)   != v7) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 15))(v1)   != v7) {
         VCALL(v1, 14)(v1, v7);
     }
     if ((a1->f0xcc_8 & 2) != 0) {
-        if ((uint32_t)VCALL(v1, 17)(v1)   != 5) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   != 5) {
             VCALL(v1, 16)(v1, 5);
         }
     }

@@ -37,19 +37,23 @@ int32_t class_146612e90::vf4(struct s_14004dc20_0 *a2)
         if (v6 == 0x1ffff) {
             return 0;
         }
-        v7 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3))));
+        v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
         if (v7 == NULL) {
             return 0;
         }
         v8 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));
-        if (((v8 >> 17) & 0x3ff) != v5 >> 22 || (v9 = v7->f0x30_32, (v8 & v9) != v9)) {
+        if (((v8 >> 17) & 0x3ff) != v5 >> 22) {
+            return 0;
+        }
+        v9 = v7->f0x30_32;
+        if ((v8 & v9) != v9) {
             return 0;
         }
         v10 = (void *)v7->f0x0_64;
         if (v10 == NULL) {
             return 0;
         }
-        v3 = (struct s_144406390_33 *)sub_144fbbe70(*(uint32_u *)(((char *)(v10)) + (uint32_t)v6 * v7->f0x8_32 + 156));
+        v3 = (struct s_144406390_33 *)sub_144fbbe70(*(uint32_u *)(v10 + (uint32_t)v6 * v7->f0x8_32 + 156));
         if (v3 == NULL) {
             return 0;
         }

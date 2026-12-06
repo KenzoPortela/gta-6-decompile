@@ -12,10 +12,10 @@ uint64_t sub_142d2eeb0(uint64_t a1, void *a2)
     struct s_142d2eeb0_32 *v2;
     void *v6, *v7;
     int32_t v8, v9;
-    uint64_t v11, v16;
+    uint64_t v11, v17;
     struct s_142d2eeb0_33 *v12;
     uint16_t v13;
-    bool v15;
+    bool v15, v16;
 
     v1 = *(uint32_u *)a2;
     if (v1 == 0x1ffff) {
@@ -51,11 +51,12 @@ uint64_t sub_142d2eeb0(uint64_t a1, void *a2)
     }
     v13 = v12->f0x8_16;
     v14 = v10 >> 16;
-    v15 = v12->f0x48_16 != 0;
-    if (v14 >= v13 || ((v13 != 0) | v15) == 0) {
-        v16 = 0;
+    v15 = v13 != 0;
+    v16 = v12->f0x48_16 != 0;
+    if (v14 >= v13 || (v15 | v16) == 0) {
+        v17 = 0;
     } else {
-        v16 = (uint64_t)v14 * 52 + v12->f0x0_64;
+        v17 = (uint64_t)v14 * 52 + v12->f0x0_64;
     }
-    return v16;
+    return v17;
 }

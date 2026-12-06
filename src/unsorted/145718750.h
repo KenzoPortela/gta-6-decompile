@@ -18,7 +18,7 @@ struct s_1457187d0_0;
 
 extern const uint8_t g_1462f702c[];
 
-void sub_145718750(struct s_1457187d0_0 *a1);
+uint64_t sub_145718750(struct s_1457187d0_0 *a1);
 int32_t sub_1457187b0(uint32_t a1);
 void *sub_1457187d0(struct s_1457187d0_0 *a1, int32_t a2);
 int32_t sub_145718840(void *a1, uint64_t a2);

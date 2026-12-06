@@ -20,6 +20,6 @@ int8_t sub_1406afb00(struct s_1406afb00_0 *a1, uint16_t a2, uint8_t a3, void *a4
     *(uint8_t *)&local_38[24] = a3;
     *(uint64_u *)&local_38[32] = v4;
     *(uint16_u *)&local_38[40] = a2;
-    v5 = (uint8_t)((fn_t)*(uint64_u *)v1)(local_38)   ^ 1;
+    v5 = ((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)v1))(local_38)   ^ 1;
     return v5;
 }

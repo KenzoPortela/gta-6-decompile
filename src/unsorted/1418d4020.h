@@ -20,7 +20,7 @@ struct s_140007b80_0;
 struct s_1418d4020_1;
 struct s_1400ebd90_0;
 
-uint64_t sub_1418d4020(struct s_1418d4020_0 *a1, struct s_1418d4020_1 *a2);
+void sub_1418d4020(struct s_1418d4020_0 *a1, struct s_1418d4020_1 *a2);
 
 #ifdef __cplusplus
 }

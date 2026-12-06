@@ -34,9 +34,7 @@ struct s_14025d0b0_0;
 #define s_14025d0b0_1 class_146676680
 struct class_146676680;
 
-extern const uint8_t g_14676c990[];
-
-uint64_t sub_14025d0b0(struct s_14025d0b0_0 *a1, struct s_14025d0b0_1 *a2);
+void sub_14025d0b0(struct s_14025d0b0_0 *a1, struct s_14025d0b0_1 *a2);
 
 #ifdef __cplusplus
 }

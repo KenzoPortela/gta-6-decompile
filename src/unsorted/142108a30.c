@@ -81,7 +81,7 @@ int8_t sub_142108a30(struct class_146660100 *a1, struct s_142108a30_1 *a2, struc
         v11 = a1->f0x130_32 & 0x40000000;
         if ((((uint32_t)v10 == 0) | (uint8_t)(v11 >> 30)) == 0) {
             v12 = sub_144dc06c0((uint32_t)v10);
-            if ((uint32_t)v12 >= *(uint32_u *)&g_149e3f18c) goto L_142108b10;
+            if ((uint32_t)v12 >= *(uint32_u *)&g_149e3f18c) goto L_b12;
             return 0;
         }
         v9 = v11;
@@ -89,7 +89,7 @@ int8_t sub_142108a30(struct class_146660100 *a1, struct s_142108a30_1 *a2, struc
     if (v9 != 0 && (a1->f0xa85_8 & 1) != 0) {
         return 0;
     }
-L_142108b10:
+L_b12:
     if ((uint8_t)sub_1405bd380(a2) == 0) {
         return 0;
     }

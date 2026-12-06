@@ -16,13 +16,13 @@ void *sub_1420ff970(struct s_1420ff970_0 *a1, uint32_t a2, void *a3)
         return NULL;
     }
     v2 = a1->f0x8_64;
+    v3 = v2 - v1;
     if (v2 <= v1) {
         return NULL;
     }
-    v3 = v1 << 4;
-    v4 = v2 - v1;
+    v4 = v1 << 4;
     do {
-        v5 = *(ptr_u *)(a1->f0x0_64 + v3);
+        v5 = *(ptr_u *)(a1->f0x0_64 + v4);
         if (v5 != NULL) {
             v5->f0x8_32 = v5->f0x8_32 + 1;
         }
@@ -31,8 +31,8 @@ void *sub_1420ff970(struct s_1420ff970_0 *a1, uint32_t a2, void *a3)
             return (void *)v5;
         }
         sub_145189ef0(v5);
-        v3 = v3 + 16;
-        v4 = v4 - 1;
-    } while (v4 != 0);
+        v4 = v4 + 16;
+        v3 = v3 - 1;
+    } while (v3 != 0);
     return NULL;
 }

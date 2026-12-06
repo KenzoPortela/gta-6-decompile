@@ -9,15 +9,15 @@
 #include "unsorted/143661790.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143662660(void)
+struct class_146487b50 *sub_143662660(void)
 {
     struct class_146487b50 *v1;
 
-    v1 = (struct class_146487b50 *)sub_144d9c160(152);
+    v1 = (struct class_146487b50 *)sub_144d9c160(152, 8);
     if (v1 != NULL) {
         ((struct class_146487b50 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_143662690(uint64_t a1, struct class_146487b50 *a2)
@@ -38,25 +38,25 @@ struct class_146487b50 *class_146487b50::ctor()
     struct class_146487b50 *self = this;
     ((struct class_1464844a0 *)((struct class_1464844a0 *)self))->ctor();
     self->f0x8_32 = 0;
-    self->vt = ((struct class_146487b50_vtbl *)((void *)&g_146487b50));
+    self->vt = (void *)&g_146487b50;
     ((struct class_146484c40 *)((struct class_146484c40 *)&self->f0x10_64))->ctor();
     self->f0x10_64 = (uint64_t)&g_1464865d0;
     ((struct class_146485270 *)((struct class_146485270 *)((uint64_t)self + 80)))->ctor();
     self->f0x90_32 = 0;
-    *(uint128_u *)(((char *)((void *)self)) + 128) = 0;
+    *(uint128_u *)((void *)self + 128) = 0;
     return self;
 }
 
 struct class_14659e650 *class_1464865d0__vf8(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b77d38));
+    return *(ptr_u *)&g_146b77d38;
 }
 
 struct class_146487b50 *class_146487b50::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 152);
     }
     return this;
 }
@@ -81,12 +81,12 @@ void *class_146487b50__vf6(uint64_t a1, void *a2)
 
 struct class_14659e650 *class_146487b50__vf8(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b7cf20));
+    return *(ptr_u *)&g_146b7cf20;
 }
 
 void class_146487b50::dtor()
 {
-    this->vt = ((struct class_146487b50_vtbl *)((void *)&g_146487b50));
+    this->vt = (void *)&g_146487b50;
     ((struct class_146485270 *)((struct class_146485270 *)((uint64_t)this + 80)))->dtor();
     ((struct class_146484c40 *)((struct class_146484c40 *)((uint64_t)this + 16)))->dtor(); return;
 }

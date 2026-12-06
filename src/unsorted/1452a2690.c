@@ -21,9 +21,9 @@ struct s_1452a2690_0 *sub_1452a2690(struct s_1452a2690_0 *a1)
     return a1;
 }
 
-uint128_t sub_1452a26f0(void *a1)
+void sub_1452a26f0(void *a1)
 {
     *(uint64_u *)(a1 + 92) = 0x302020300010101;
     *(uint64_u *)(a1 + 100) = 0x30302030000;
-    return u128(0x30302030000, 0x302020300010101);
+    return;
 }

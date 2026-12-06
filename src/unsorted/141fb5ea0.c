@@ -17,7 +17,7 @@ void sub_141fb5ea0(struct s_141fb5ea0_0 *a1, struct s_141fb5ea0_1 *a2)
     struct s_141fb5ea0_34 *v3;
     struct s_141fb5ea0_35 *v4;
     uint16_t v5, v8, v11;
-    uint64_t v6, v7, v9, v10;
+    uint64_t v6, v7, v9, v10, v12;
     uint8_t local_110[6];
     uint8_t local_108[240];
 
@@ -69,8 +69,9 @@ void sub_141fb5ea0(struct s_141fb5ea0_0 *a1, struct s_141fb5ea0_1 *a2)
     }
     v11 = *(uint16_u *)&g_147b9a400;
     if (v11 != 0) {
+        v12 = (uint32_t)v11 >> 2;
         sub_144da8e20(a2, v11, sub_144e3d460(a2, v11, local_108, 240));
-        *(uint16_u *)((void *)a2 + ((uint64_t)((uint32_t)v11 >> 2) << 1) + 0x70c0) = 0;
+        *(uint16_u *)((void *)a2 + (v12 << 1) + 0x70c0) = 0;
     }
     return;
 }

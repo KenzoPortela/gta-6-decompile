@@ -12,7 +12,7 @@ extern "C" {
 #define s_1408bb640_34 s_14065fef0_34
 #define s_1408bb6c0_0 s_1403e5690_33
 #define s_1408bb6c0_32 s_1400535c0_34
-#define s_1408bb6c0_33 s_140003ab0_36
+#define s_1408bb6c0_33 s_140001140_32
 #define s_1408bb7b0_1 s_140007210_32
 #define s_1408bb8a0_36 s_140007210_32
 
@@ -91,14 +91,14 @@ struct s_140007210_32;
 extern const uint8_t g_14669ed80[];
 extern const uint8_t g_1466a2728[];
 
-void sub_1408bb260(struct class_146698710 *a1, struct s_1408bb260_1 *a2);
+uint64_t sub_1408bb260(struct class_146698710 *a1, struct s_1408bb260_1 *a2);
 uint64_t sub_1408bb600(uint64_t a1);
 uint64_t sub_1408bb610(uint64_t a1);
 uint64_t sub_1408bb640(void *a1, uint64_t a2);
 void sub_1408bb6c0(struct class_146698710 *a1);
 uint64_t sub_1408bb7a0(uint64_t a1);
 void *sub_1408bb7f0(void *a1, uint64_t a2);
-uint64_t sub_1408bb8a0(struct class_146698710 *a1);
+void sub_1408bb8a0(struct class_146698710 *a1);
 
 #ifdef __cplusplus
 }

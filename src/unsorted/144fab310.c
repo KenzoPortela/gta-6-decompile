@@ -16,7 +16,7 @@
 #include "unsorted/145290580.h"
 #include "unsorted/145454c70.h"
 
-void sub_144fab310(struct s_144fab310_0 *a1)
+uint64_t sub_144fab310(struct s_144fab310_0 *a1)
 {
     void *v1, *v7, *v12;
     uint8_t v2, v9;
@@ -77,7 +77,7 @@ void sub_144fab310(struct s_144fab310_0 *a1)
     if ((a1->f0x65_8 & 0x40) != 0) {
         sub_143aea430(v1);
     }
-    sub_144da28d0(1); return;
+    return sub_144da28d0(1);
 }
 
 struct s_144fab4b0_16 *sub_144fab4b0(uint32_t a1)

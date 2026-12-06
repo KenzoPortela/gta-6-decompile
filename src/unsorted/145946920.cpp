@@ -6,7 +6,7 @@
 
 struct class_1463fed20 *class_1463fed20::ctor_2()
 {
-    this->vt = ((struct class_1463fed20_vtbl *)((void *)&g_1463fed20));
+    this->vt = (void *)&g_1463fed20;
     this->f0x8_64 = 0;
     return this;
 }

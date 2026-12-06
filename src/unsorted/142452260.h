@@ -18,7 +18,7 @@ struct class_1461d8400 { union { struct class_1461d8400_vtbl *vt; uint64_t f0x0_
 struct class_1461d8400 * ctor(uint64_t a2); struct class_1461d8400 * deleting_dtor(uint32_t a2); uint64_t vf15(uint32_t a2); void dtor(); void vf2(); void vf34(struct s_1400535c0_34 *a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1461d8400) == 1040, "");
+_Static_assert(sizeof(struct class_1461d8400) == 1640, "");
 struct s_142452490_32 {
     uint8_t _pad_0x0[16];
     uint64_t f0x10_64;
@@ -51,9 +51,9 @@ extern const uint8_t g_1461d8400[];
 extern uint64_t g_14788fb28;
 
 uint64_t class_1461df150__vf1(uint64_t a1, uint64_t a2);
-void sub_142452320(void);
+uint64_t sub_142452320(void);
 void *class_1461df150__vf4(uint64_t a1, void *a2);
-void class_1461df150__vf5(uint64_t a1, uint8_t a2);
+uint64_t class_1461df150__vf5(uint64_t a1, uint8_t a2);
 void *class_1461d8400__vf7(uint64_t a1, void *a2);
 uint64_t class_1461d8400__vf8(void);
 int8_t sub_142452790(struct class_1461d8400 *a1);

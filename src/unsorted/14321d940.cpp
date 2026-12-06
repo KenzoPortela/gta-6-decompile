@@ -11,7 +11,7 @@
 #include "unsorted/1441f9140.h"
 #include "unsorted/145848de0.h"
 
-void class_1463d8f90::vf4()
+uint64_t class_1463d8f90::vf4()
 {
     void *v1;
     uint8_t local_48[41];
@@ -21,13 +21,13 @@ void class_1463d8f90::vf4()
         ((struct class_14659ef10 *)((struct class_14659ef10 *)local_48))->ctor();
         *(ptr_u *)local_48 = (void *)&g_1463daa60;
         *(uint8_t *)&local_48[40] = 1;
-        sub_141653d80(((struct class_146307100 *)(local_48)), v1);
-        sub_145848de0(((struct s_140014c20_0 *)(((char *)(v1)) + 32)), this);
+        sub_141653d80(local_48, v1);
+        v1 = (void *)sub_145848de0(v1 + 32, this);
     }
-    return;
+    return (uint64_t)v1;
 }
 
-void class_1463d8f90::vf5()
+uint64_t class_1463d8f90::vf5()
 {
     struct s_14321d9a0_32 *v1;
     uint8_t local_48[41];
@@ -37,9 +37,9 @@ void class_1463d8f90::vf5()
         ((struct class_14659ef10 *)((struct class_14659ef10 *)local_48))->ctor();
         *(ptr_u *)local_48 = (void *)&g_1463daa60;
         *(uint8_t *)&local_48[40] = 0;
-        sub_141653d80(((struct class_146307100 *)(local_48)), v1);
+        sub_141653d80(local_48, v1);
         sub_1441f9140(v1->f0x28_32);
-        ((struct class_1463da560 *)((struct class_1463da560 *)this))->vf5();
+        v1 = (struct s_14321d9a0_32 *)((struct class_1463da560 *)((struct class_1463da560 *)this))->vf5();
     }
-    return;
+    return (uint64_t)v1;
 }

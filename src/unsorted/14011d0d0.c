@@ -14,8 +14,8 @@ int32_t sub_14011d0d0(void *a1, struct s_14011d0d0_1 *a2, uint32_t a3, uint8_t a
     struct s_14011d0d0_32 *v1;
     uint8_t v2;
     int64_t v3;
-    int32_t v4, v5, v7;
-    void *v6, *v20, *v21, *v23;
+    int32_t v4, v5, v6;
+    void *v7, *v20, *v21, *v23;
     uint64_t v8;
     uint128_t v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v22, v24, v25, v26, v27, v28, v29,
         v30, v31, v32, v33, v34, v35, v36, v38, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v50,
@@ -39,14 +39,14 @@ int32_t sub_14011d0d0(void *a1, struct s_14011d0d0_1 *a2, uint32_t a3, uint8_t a
             }
             v4 = *(uint32_u *)local_c8;
             v5 = v1->f0x1d0_32;
+            v6 = v4 - v5;
             if (v4 >= v5) {
-                v6 = (void *)v1 + 416;
-                v7 = v4 - v5;
+                v7 = (void *)v1 + 416;
             } else {
-                v6 = (void *)(v1->f0x18_64 + 48);
-                v7 = v4;
+                v7 = (void *)(v1->f0x18_64 + 48);
+                v6 = v4;
             }
-            v8 = *(uint64_u *)v6 + ((int64_t)v7 << 6);
+            v8 = *(uint64_u *)v7 + ((int64_t)v6 << 6);
             v9 = *(uint128_t *)(v8 + 16);
             v10 = *(uint128_t *)v8;
             v11 = *(uint128_t *)(v8 + 32);

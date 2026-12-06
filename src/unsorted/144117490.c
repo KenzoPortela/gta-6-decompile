@@ -10,9 +10,9 @@
 
 void sub_144117490(struct s_144117490_0 *a1, void *a2)
 {
-    uint64_t v1, v4, v6, v7, v8, v9, v12, v15, v16;
+    uint64_t v1, v4, v6, v7, v8, v9, v12, v13, v16, v17;
     uint32_t v2, v3;
-    void *v5, *v10, *v11, *v13, *v14;
+    void *v5, *v10, *v11, *v14, *v15;
     uint8_t local_78[32];
     uint8_t local_58[32];
 
@@ -52,19 +52,20 @@ void sub_144117490(struct s_144117490_0 *a1, void *a2)
         } while (v6 < v4);
     }
     if (v3 != 0) {
-        v12 = 0;
+        v12 = v4 << 4;
+        v13 = 0;
         do {
-            v13 = v5 + v12;
-            *(uint32_u *)(v13 + 4) = 0;
-            v14 = v13 + 8;
-            v15 = *(uint64_u *)v14;
-            if (v15 != 0) {
-                sub_144d9c130(v15);
+            v14 = v5 + v13;
+            *(uint32_u *)(v14 + 4) = 0;
+            v15 = v14 + 8;
+            v16 = *(uint64_u *)v15;
+            if (v16 != 0) {
+                sub_144d9c130(v16);
             }
-            *(uint32_u *)v13 = 0;
-            *(uint64_u *)v14 = 0;
-            v12 = v12 + 16;
-        } while (v4 << 4 != v12);
+            *(uint32_u *)v14 = 0;
+            *(uint64_u *)v15 = 0;
+            v13 = v13 + 16;
+        } while (v12 != v13);
     L_b17:
         v5 = *(ptr_u *)&local_78[24];
     }
@@ -75,9 +76,9 @@ void sub_144117490(struct s_144117490_0 *a1, void *a2)
     *(uint32_u *)&local_78[16] = 0;
     *(uint64_u *)&local_78[24] = 0;
     if (*(uint16_u *)&local_78[10] != 0) {
-        v16 = *(uint64_u *)local_78;
-        if (v16 != 0) {
-            sub_144d9c130(v16);
+        v17 = *(uint64_u *)local_78;
+        if (v17 != 0) {
+            sub_144d9c130(v17);
         }
     }
     return;

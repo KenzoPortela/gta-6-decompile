@@ -7,16 +7,18 @@
 #include "unsorted/1455cfab0.h"
 #include "unsorted/1455cfae0.h"
 
-void sub_144770b90(void *a1)
+uint64_t sub_144770b90(void *a1)
 {
     struct s_144770b90_32 *v1;
     uint32_t v2, v3;
+    uint64_t v4;
 
     v1 = (struct s_144770b90_32 *)sub_1455cfab0(a1);
     v2 = v1->f0x4_16;
     v3 = *(uint32_u *)&g_149e476f4;
+    v4 = v2 - v3;
     if (v2 >= v3) {
-        sub_144f84490((uint64_t)(v2 - v3) * 40 + *(uint64_u *)&g_149e47710, a1, v1); return;
+        return sub_144f84490(v4 * 40 + *(uint64_u *)&g_149e47710, a1, v1);
     }
-    sub_1455cfae0((v2 << 3) + *(uint64_u *)&g_149e47708, a1); return;
+    return sub_1455cfae0((v2 << 3) + *(uint64_u *)&g_149e47708, a1);
 }

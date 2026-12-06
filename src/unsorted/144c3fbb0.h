@@ -45,7 +45,7 @@ uint64_t sub_144c3fd90(uint32_t a1, struct s_144c3fe20_1 *a2, uint128_t a3, uint
 uint64_t sub_144c3fda0(uint32_t a1, struct s_144c3fdb0_1 *a2, uint128_t a3, uint128_t a4);
 void *sub_144c3fdb0(uint32_t a1, struct s_144c3fdb0_1 *a2, uint128_t a3, float a4);
 void *sub_144c3fe20(uint32_t a1, struct s_144c3fe20_1 *a2, uint128_t a3, float a4);
-void sub_144c3fe90(struct class_146715e00 *a1);
+int32_t sub_144c3fe90(struct class_146715e00 *a1);
 void *sub_144c40130(struct class_146715e00 *a1);
 int8_t sub_144c401b0(int32_t a1, struct s_144c40690_1 *a2, uint128_t a3, void *a4);
 int8_t sub_144c401c0(int32_t a1, struct s_144c401d0_1 *a2, uint128_t a3, void *a4);

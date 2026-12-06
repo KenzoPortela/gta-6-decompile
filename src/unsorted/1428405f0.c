@@ -54,7 +54,8 @@ int8_t sub_1428405f0(struct s_140088980_1 *a1, struct s_1428405f0_1 *a2)
         v4 = v3->f0x3b8_32;
         if (v4 < 1) goto L_b13;
         v5 = 0;
-        while ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 850) << 16 != 0x16e0000) {
+        for (;;) {
+            if ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 850) << 16 == 0x16e0000) break;
             v5 = v5 + 1;
             if ((uint64_t)v4 == v5) goto L_b13;
         }

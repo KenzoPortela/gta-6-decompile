@@ -7,9 +7,9 @@
 #include "unsorted/1456d0a20.h"
 #include "unsorted/1459b0760.h"
 
-void class_14631eb90::vf3()
+uint64_t class_14631eb90::vf3()
 {
     sub_1459b0760(this);
     ((struct class_14631eb30 *)((struct class_14631eb30 *)this))->vf3();
-    sub_1408925f0(((char *)((void *)this)) + 56); return;
+    return sub_1408925f0((void *)this + 56);
 }

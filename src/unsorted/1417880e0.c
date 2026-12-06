@@ -23,7 +23,7 @@ void sub_1417880e0(struct s_1417880e0_0 *a1, struct s_1417880e0_1 *a2)
     struct s_1417880e0_32 *v2;
     uint64_t v3;
 
-    v1 = (uint32_t)VCALL(a2, 1)(a2);
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2);
     if (v1 > 17) {
         return;
     }

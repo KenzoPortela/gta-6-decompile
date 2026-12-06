@@ -5,9 +5,9 @@
 #include "unsorted/141a1b690.h"
 #include "unsorted/145282af0.h"
 
-void sub_144d19640(void *a1, struct s_144d19640_1 *a2)
+int32_t sub_144d19640(void *a1, struct s_144d19640_1 *a2)
 {
-    uint32_t v1;
+    uint32_t v1, v2;
 
     VCALL(a1, 1)(a1, 2, "The method XMLList::AS3propertyIsEnumerable() is not implemented\n");
     v1 = a2->f0x0_32;
@@ -18,7 +18,8 @@ void sub_144d19640(void *a1, struct s_144d19640_1 *a2)
             sub_145282af0(a2);
         }
     }
-    a2->f0x0_32 = (a2->f0x0_32 & 0xffffffe0) + 1;
+    v2 = (a2->f0x0_32 & 0xffffffe0) + 1;
+    a2->f0x0_32 = v2;
     a2->f0x10_8 = 0;
-    return;
+    return v2;
 }

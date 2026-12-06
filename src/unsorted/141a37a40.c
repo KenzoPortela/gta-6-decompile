@@ -14,7 +14,7 @@ int8_t sub_141a37a40(struct class_146707560 *a1)
     void *v6;
     uint32_t local_14;
 
-    ((void (*)(FD_ANYARGS))sub_141a37ab0)(a1, &local_14,   &v1);
+    sub_141a37ab0(a1, &local_14,   &v1);
     if ((local_14 >> 16) & 1) {
         return 1;
     }

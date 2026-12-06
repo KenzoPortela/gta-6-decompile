@@ -15,7 +15,7 @@ void sub_140034db0(struct s_140034db0_0 *a1, uint32_t a2, struct s_140034e90_1 *
 
     *(ptr_u *)sub_145220050(a1, (uint64_t)a2 | 0x1400000000) = a3;
     v1 = a1->f0x14_32;
-    if (__builtin_expect(!!(v1 > 0x3fffffff), 0)) {
+    if (v1 > 0x3fffffff) {
         if ((v1 & 0x7ffe) == 0) {
             v2 = v1;
         } else {
@@ -32,23 +32,26 @@ void sub_140034db0(struct s_140034db0_0 *a1, uint32_t a2, struct s_140034e90_1 *
     sub_140034e40(*(uint64_u *)sub_1450286b0(), a3); return;
 }
 
-void sub_140034e40(struct s_14526d4f0_0 *a1, struct s_140034e90_1 *a2)
+uint64_t sub_140034e40(struct s_14526d4f0_0 *a1, struct s_140034e90_1 *a2)
 {
+    uint64_t v1;
     uint8_t local_30[17];
     uint64_t local_18;
 
     local_18 = (uint64_t)a2;
-    sub_14526d4f0(a1, local_30, &local_18);
+    v1 = sub_14526d4f0(a1, local_30, &local_18);
     if (*(uint8_t *)&local_30[16] != 1) {
-        return;
+        return v1;
     }
-    sub_140034e90(*(uint64_u *)local_30 + (uint64_t)*(uint32_u *)&local_30[12] * 24 + 8, a2); return;
+    return sub_140034e90(*(uint64_u *)local_30 + (uint64_t)*(uint32_u *)&local_30[12] * 24 + 8, a2);
 }
 
 struct s_140034e90_0 *sub_140034e90(struct s_140034e90_0 *a1, struct s_140034e90_1 *a2)
 {
+    uint32_t v1;
+
     a1->f0x8_32 = 5;
     a1->f0x0_64 = (uint64_t)a2;
-    a2->f0x30_32 = a2->f0x30_32 + 1;
+    v1 = atomic_add32((uint64_t)&a2->f0x30_32, 1);
     return a1;
 }

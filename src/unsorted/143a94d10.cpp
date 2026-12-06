@@ -5,8 +5,8 @@
 #include "unsorted/141c38d10.h"
 #include "unsorted/141c38df0.h"
 
-void class_1465283b0::dtor()
+int32_t class_1465283b0::dtor(uint64_t x1)
 {
-    this->vt = ((struct class_1465283b0_vtbl *)((void *)&g_1465283b0));
-    this->vf2(); return;
+    this->vt = (void *)&g_1465283b0;
+    return this->vf2();
 }

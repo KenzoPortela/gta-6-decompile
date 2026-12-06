@@ -56,7 +56,7 @@ void sub_1458928d0(struct s_1458928d0_0 *a1, struct s_1458928d0_1 *a2)
     v15 = a2->f0xd4_32;
     v16 = a2->f0xd8_32;
     a1->f0xb0_32 = v14 > v16 ? v16 : (v14 > v15 ? v14 : v15);
-    sub_145892ae0((void *)a1 + 48, (void *)a2 + 56);
+    sub_145892ae0((void *)a1 + 48, (void *)a2 + 56, (uint8_t)v16);
     sub_145892bb0((void *)a1 + 104, (void *)a2 + 112);
     sub_145892ab0((void *)a1 + 132, (void *)a2 + 148);
     sub_145892b30((void *)a1 + 16, (void *)a2 + 12);
@@ -83,14 +83,13 @@ void sub_145892a60(struct s_145892a60_0 *a1, struct s_145892a60_1 *a2)
     return;
 }
 
-uint128_t sub_145892a80(void *a1, void *a2)
+void sub_145892a80(void *a1, void *a2)
 {
-    uint128_t v1, v2;
+    uint128_t v1;
 
     v1 = *(uint128_t *)a2;
-    v2 = v_select32x4(v_fcmp_une32x4(v1, u128(0xbf800000bf800000, 0xbf800000bf800000)), v1, (uint128_t)*(uint64_u *)a1);
-    *(uint64_u *)a1 = v2;
-    return v2;
+    *(uint64_u *)a1 = v_select32x4(v_fcmp_une32x4(v1, u128(0xbf800000bf800000, 0xbf800000bf800000)), v1, (uint128_t)*(uint64_u *)a1);
+    return;
 }
 
 void sub_145892ab0(struct s_145892ab0_0 *a1, struct s_145892ab0_1 *a2)

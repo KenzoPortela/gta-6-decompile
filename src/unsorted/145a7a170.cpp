@@ -25,12 +25,12 @@ int32_t sub_145a7a170(struct s_141ca1cd0_0 *a1, struct s_145a7a170_1 *a2)
         ((struct class_1466259a0 *)((struct class_1466259a0 *)v1))->ctor(a2);
         v1->f0x28_8 = a2->f0x28_8;
         v1->f0x50_32 = a2->f0x50_32;
-        *(v256_u *)(((char *)((void *)v1)) + 48) = *(v256_u *)(((char *)((void *)a2)) + 48);
-        v1->vt = ((struct class_1461c98a0_vtbl *)((void *)&g_1461c98a0));
+        *(v256_u *)((void *)v1 + 48) = *(v256_u *)((void *)a2 + 48);
+        v1->vt = (void *)&g_1461c98a0;
         v1->f0x10_64 = (uint64_t)&g_1461c9638;
         v1->f0x58_32 = a2->f0x58_32;
-        v1->f0x60_64 = sub_144fb5bf0(((void *)(a2->f0x60_64)), 0xffffffff);
+        v1->f0x60_64 = sub_144fb5bf0(a2->f0x60_64, 0xffffffff);
         v2 = 11;
     }
-    return sub_141ca1cd0(a1, v2, ((struct class_1461c9580 *)(v1)));
+    return sub_141ca1cd0(a1, v2, v1);
 }

@@ -19,7 +19,7 @@ struct class_146638538 *class_146638538::ctor(void *a2)
     uint8_t local_48[56];
 
     self->f0x8_32 = 1;
-    self->vt = ((struct class_146638538_vtbl *)((void *)&g_146638538));
+    self->vt = (void *)&g_146638538;
     *(v256_u *)&self->f0x10_64 = v256(0, 0, 0, 0);
     *(v256_u *)&self->f0x30_64 = v256(0, 0, 0, 0);
     *(v256_u *)&local_48[24] = v256(0, 0, 0, 0);

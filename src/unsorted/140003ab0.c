@@ -29,7 +29,7 @@ void sub_140003ab0(uint64_t a1)
         }
         *(ptr_u *)v1 = v2;
     }
-    if ((uint8_t)VCALL(v2, 25)(v2, a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 25))(v2, a1)   != 0) {
         sub_140093420(v2, a1); return;
     }
     v3 = *(uint64_u *)&g_149e1dac0;

@@ -4,7 +4,6 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140003c30.h"
 #include "unsorted/140321750.h"
-#include "unsorted/14036afc0.h"
 #include "unsorted/140521ee0.h"
 #include "unsorted/1408fd640.h"
 #include "unsorted/140d76300.h"
@@ -34,7 +33,7 @@ int8_t sub_141276510(struct class_1463fc300 *a1)
     if (a1->f0x68_32 >= 2) {
         v3 = (struct s_1412765c0_0 *)a1->f0x28_64;
         if (v3 != NULL) {
-            if ((uint8_t)sub_1412765c0(v3) != 0) goto L_141276595;
+            if ((uint8_t)sub_1412765c0(v3) != 0) goto L_b12;
         }
     }
     v4 = (struct s_141276510_34 *)a1->f0x740_64;
@@ -51,7 +50,7 @@ int8_t sub_141276510(struct class_1463fc300 *a1)
     if ((uint8_t)sub_1441ad310(v4) == 0) {
         return 0;
     }
-L_141276595:
+L_b12:
     sub_1408fd640(a1, local_58, v1);
     sub_140e27cd0(a1, (__clobbered_rdx & 0xffffffffffff0000) | 2, local_58);
     return 1;

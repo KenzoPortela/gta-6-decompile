@@ -13,11 +13,11 @@ void sub_145eb1960(struct s_145eb1960_0 *a1)
 {
     uint16_t v1;
     struct s_145eb1960_32 *v2;
-    void *v3, *v11;
+    void *v3, *v12;
     struct s_145eb1960_33 *v4;
     int32_t v5;
-    uint64_t v6, v10;
-    uint32_t v7, v8, v9, v12;
+    uint64_t v6, v11;
+    uint32_t v7, v8, v9, v10, v13;
 
     v1 = a1->f0x58_16;
     if (v1 == 0) {
@@ -39,15 +39,16 @@ void sub_145eb1960(struct s_145eb1960_0 *a1)
     }
     v7 = v5 - 1;
     v8 = (uint32_t)v1 - 1;
-    v9 = 0;
+    v9 = (v7 < v8 ? v7 : v8) + 1;
+    v10 = 0;
     do {
-        v10 = sub_1443d31c0(v4, v9);
-        if (v10 != 0) {
-            v11 = (void *)(v10 + 1580);
-            sub_144ddb0e0(v11, *(uint16_u *)v6);
+        v11 = sub_1443d31c0(v4, v10);
+        if (v11 != 0) {
+            v12 = (void *)(v11 + 1580);
+            sub_144ddb0e0(v12, *(uint16_u *)v6);
         }
-        v12 = v9 + 1;
-        v9 = v12;
-    } while ((v7 < v8 ? v7 : v8) + 1 != v9);
+        v13 = v10 + 1;
+        v10 = v13;
+    } while (v9 != v10);
     return;
 }

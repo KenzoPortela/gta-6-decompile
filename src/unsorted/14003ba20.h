@@ -23,8 +23,8 @@ struct s_14003ba20_1;
 extern const uint8_t g_146788c36[];
 extern const uint8_t g_14678d1bb[];
 
-void sub_14003ba20(struct s_14003ba20_0 *a1, struct s_14003ba20_1 *a2);
-void sub_14003ba90(void *a1, void *a2, uint64_t a3, uint64_t a4);
+uint64_t sub_14003ba20(struct s_14003ba20_0 *a1, struct s_14003ba20_1 *a2);
+uint64_t sub_14003ba90(void *a1, void *a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

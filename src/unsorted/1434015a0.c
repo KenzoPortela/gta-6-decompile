@@ -54,7 +54,10 @@ int32_t sub_1434015a0(uint32_t a1, struct class_1463e5710 *a2)
     v7 = *(ptr_u *)&g_14abbe2e8;
     v8 = v6 & 0x1ffff;
     v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
-    if ((~v9 & v7->f0x30_32) != 0 || (v9 & 0x7fe0000) != (v6 & 0xfffe0000)) {
+    if ((~v9 & v7->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v9 & 0x7fe0000) != (v6 & 0xfffe0000)) {
         return 0;
     }
     v10 = (void *)v7->f0x0_64;

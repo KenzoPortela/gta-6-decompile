@@ -6,7 +6,7 @@
 #include "unsorted/140067d10.h"
 #include "unsorted/14512aa90.h"
 
-int32_t class_1462ea990::vf11(struct s_1400016d0_33 *a2, uint64_t a3, uint32_t a4)
+int32_t class_1462ea990::vf11(struct s_1400016d0_33 *a2, uint8_t a3, uint32_t a4)
 {
     struct s_14086fd60_32 *v1;
     uint8_t v2, v13, v16, v17, v23;
@@ -16,7 +16,7 @@ int32_t class_1462ea990::vf11(struct s_1400016d0_33 *a2, uint64_t a3, uint32_t a
     struct s_14086fd60_34 *v8;
     void *v15, *v21, *v22;
 
-    v1 = (struct s_14086fd60_32 *)sub_14512aa90(a2, __noarg, __noarg, a4);
+    v1 = (struct s_14086fd60_32 *)sub_14512aa90(a2, a2, ((void *)(a3)), a4);
     if (v1 != NULL) {
         v2 = v1->f0x30_8;
         v3 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v2 << 3))));

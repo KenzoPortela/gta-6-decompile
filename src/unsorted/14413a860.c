@@ -7,7 +7,8 @@
 void sub_14413a860(struct s_14413a860_0 *a1, struct s_14413a860_1 *a2)
 {
     uint32_t v1, v2, v8;
-    void *v3, *v4, *v5, *v6, *v7, *v9, *v10, *v11, *v12;
+    void *v3, *v4, *v6, *v7, *v9, *v10, *v11, *v12;
+    struct s_14413a860_1 *v5;
 
     v1 = a2->f0x4_32;
     if (v1 == 0) {

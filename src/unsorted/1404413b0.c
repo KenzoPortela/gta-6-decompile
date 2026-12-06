@@ -6,16 +6,16 @@
 #include "unsorted/1415298e0.h"
 #include "unsorted/145003f30.h"
 
-void sub_1404413b0(struct s_140369a80_0 *a1)
+int8_t sub_1404413b0(struct s_140369a80_0 *a1)
 {
-    sub_1404413c0(a1); return;
+    return sub_1404413c0(a1);
 }
 
-void sub_1404413c0(struct s_140369a80_0 *a1)
+int8_t sub_1404413c0(struct s_140369a80_0 *a1)
 {
     sub_140369a80(a1, 36, 1);
     sub_1404413e0();
-    sub_145004160(); return;
+    return sub_145004160();
 }
 
 void sub_1404413e0(void)

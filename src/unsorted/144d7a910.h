@@ -156,20 +156,20 @@ extern const uint8_t g_146732fc8[];
 extern const uint8_t g_1467392b0[];
 
 void *sub_144d7a910(void *a1, struct s_144d7a910_1 *a2);
-void sub_144d7a9b0(uint64_t a1, struct s_144d7a9b0_1 *a2, struct s_144d7a9b0_2 *a3, uint64_t a4);
-void sub_144d7aa20(uint64_t a1, struct s_144d7aa20_1 *a2, struct s_144d7aa20_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
+uint64_t sub_144d7a9b0(uint64_t a1, struct s_144d7a9b0_1 *a2, struct s_144d7a9b0_2 *a3, uint64_t a4);
+uint64_t sub_144d7aa20(uint64_t a1, struct s_144d7aa20_1 *a2, struct s_144d7aa20_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_144d7aaa0(uint64_t a1, struct s_144d7aaa0_1 *a2, struct s_144d7aaa0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_144d7ab00(uint64_t a1, struct s_144d7ab00_1 *a2, struct s_144d7ab00_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_144d7ab40(uint64_t a1, struct s_144d7ab40_1 *a2, struct s_144d7ab40_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_144d7ab70(uint64_t a1, struct s_144d7ab70_1 *a2, struct s_144d7ab70_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_144d7aba0(uint64_t a1, struct s_144d7aba0_1 *a2, struct s_144d7aba0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
-void sub_144d7abd0(struct s_144d7abd0_0 *a1, double a2, double a3);
+uint64_t sub_144d7abd0(struct s_144d7abd0_0 *a1, double a2, double a3);
 uint64_t sub_144d7ac50(struct s_144d7ac50_0 *a1, void *a2);
-void sub_144d7ad30(struct s_144d7ad30_0 *a1, double a2, double a3);
-void sub_144d7adb0(struct s_144d7adb0_0 *a1, double a2, double a3);
+uint64_t sub_144d7ad30(struct s_144d7ad30_0 *a1, double a2, double a3);
+uint64_t sub_144d7adb0(struct s_144d7adb0_0 *a1, double a2, double a3);
 void sub_144d7ae30(struct s_144d7ae30_0 *a1, double a2, double a3, double a4, uint64_t a5);
 void sub_144d7af10(struct s_144d7af10_0 *a1, double a2, double a3, double a4, uint64_t a5, uint64_t a6, uint64_t a7);
-void sub_144d7b050(struct s_144d7b050_0 *a1, struct s_144d7b050_1 *a2);
+uint64_t sub_144d7b050(struct s_144d7b050_0 *a1, struct s_144d7b050_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1445ddf80.h"
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140057970.h"
 #include "unsorted/140180fe0.h"
@@ -24,7 +24,7 @@
 
 void sub_1445ddf80(struct s_1445ddf80_0 *a1, struct s_1445ddf80_1 *a2, uint64_t a3, struct s_140a869e0_2 *a4, uint32_t a5)
 {
-    void *v1, *v15, *v23;
+    void *v1, *v15;
     struct s_1445ddf80_33 *v2;
     uint32_t v3, v4, v10, v12, v14, v17, v18, v19, v20, v21, v25, v26, v27;
     struct s_1445ddf80_32 *v5;
@@ -33,6 +33,7 @@ void sub_1445ddf80(struct s_1445ddf80_0 *a1, struct s_1445ddf80_1 *a2, uint64_t 
     struct s_1445ddf80_38 *v9;
     struct s_1445ddf80_35 *v11;
     uint128_t v13;
+    struct class_14663bde0 *v23;
     uint8_t local_1f0[32];
     uint8_t local_1d0[16];
     uint64_t local_1b0;
@@ -153,7 +154,7 @@ L_b2:
     v22 = *(uint64_u *)&local_1a0[256];
     if (v21 == 0) {
         v23 = *(ptr_u *)&g_14abcc310;
-        VCALL(v23, 12)(v23, v22);
+        v23->vt->vf12__purecall(v23, v22);
         return;
     }
     v24 = v21 < 9 ? (uint64_t)local_1a0 : v22;
@@ -174,6 +175,6 @@ L_b2:
     } while (v25 < local_1a8);
     v22 = *(uint64_u *)&local_1a0[256];
     v23 = *(ptr_u *)&g_14abcc310;
-    VCALL(v23, 12)(v23, v22);
+    v23->vt->vf12__purecall(v23, v22);
     return;
 }

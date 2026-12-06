@@ -6,7 +6,7 @@
 #include "unsorted/14501c6b0.h"
 #include "unsorted/1458ae6e0.h"
 
-void sub_141fb8140(struct s_141fb8140_0 *a1, uint32_t a2)
+int32_t sub_141fb8140(struct s_141fb8140_0 *a1, uint32_t a2)
 {
     uint64_t v1;
 
@@ -14,5 +14,5 @@ void sub_141fb8140(struct s_141fb8140_0 *a1, uint32_t a2)
     if ((~a2 & 0x100010) == 0 && (uint8_t)v1 != 0) {
         sub_1458ae6e0(a1);
     }
-    sub_141154fd0(a1); return;
+    return sub_141154fd0(a1);
 }

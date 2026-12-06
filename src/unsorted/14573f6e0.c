@@ -8,7 +8,7 @@
 
 int32_t sub_14573f6e0(struct s_14573f6e0_0 *a1, struct s_14573f6e0_1 *a2)
 {
-    uint32_t v1, v4, v5, v8, v9;
+    uint32_t v1, v4, v5, v8, v9, v10, v11;
     uint64_t v2;
     struct s_14573f6e0_32 *v3;
     void *v6, *v7;
@@ -40,13 +40,15 @@ int32_t sub_14573f6e0(struct s_14573f6e0_0 *a1, struct s_14573f6e0_1 *a2)
     }
     if ((~a2->f0xa4_32 & 0x7ffe) != 0) {
         v8 = a2->f0xa0_32;
-        if ((uint8_t)sub_144d9d7a0((uint16_t)v8, v8 >> 16) != 0) {
+        v9 = v8 >> 16;
+        if ((uint8_t)sub_144d9d7a0((uint16_t)v8, v9) != 0) {
             return 0;
         }
     }
     if ((~*(uint32_u *)(v7 + 164) & 0x7ffe) != 0) {
-        v9 = *(uint32_u *)(v7 + 160);
-        if ((uint8_t)sub_144d9d7a0((uint16_t)v9, v9 >> 16) != 0) {
+        v10 = *(uint32_u *)(v7 + 160);
+        v11 = v10 >> 16;
+        if ((uint8_t)sub_144d9d7a0((uint16_t)v10, v11) != 0) {
             return 0;
         }
     }

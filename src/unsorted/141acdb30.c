@@ -3,6 +3,7 @@
 #include "unsorted/141acdb30.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140064f50.h"
+#include "unsorted/140670e00.h"
 #include "unsorted/1407c5f70.h"
 #include "unsorted/140d95330.h"
 #include "unsorted/1412d1940.h"
@@ -19,9 +20,10 @@ void sub_141acdb30(struct s_141acdb30_0 *a1, void *a2, uint32_t a3)
     void *v1, *v10;
     struct s_141acdb30_35 *v2;
     struct s_141acdb30_38 *v3;
-    uint64_t v4, v8, v9, v12, v13;
+    uint64_t v4, v8, v9, v12;
     struct s_141acdb30_36 *v5, *v7;
     uint32_t v6, v11, v15, v16;
+    struct s_1412d1d40_16 *v13;
     bool v14;
     uint8_t local_48[32];
 
@@ -63,23 +65,23 @@ void sub_141acdb30(struct s_141acdb30_0 *a1, void *a2, uint32_t a3)
             }
         }
     }
-    v13 = sub_1412d1d40(v3, 0);
-    v14 = v13 == 0;
+    v13 = (struct s_1412d1d40_16 *)sub_1412d1d40(v3, 0);
+    v14 = v13 == NULL;
     if (v14) {
         sub_141acdd30(local_48, 0, a2);
         a1->f0x0_64 = 0;
         a1->f0x8_32 = 0xffffffff;
-        v13 = 0;
+        v13 = NULL;
         v15 = 0xffffffff;
         v16 = 0xffffffff;
     } else {
         v16 = (uint32_t)sub_145171ec0(v13);
         sub_141acdd30(local_48, v13, a2);
         v15 = (uint32_t)sub_145171ec0(v13);
-        a1->f0x0_64 = v13;
+        a1->f0x0_64 = (uint64_t)v13;
         a1->f0x8_32 = (uint32_t)sub_145171ec0(v13);
     }
-    a1->f0x10_64 = v13;
+    a1->f0x10_64 = (uint64_t)v13;
     a1->f0x18_64 = 0;
     a1->f0x20_8 = 0;
     *(uint128_u *)((void *)a1 + 40) = 0;

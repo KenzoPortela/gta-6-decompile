@@ -10,7 +10,7 @@
 void sub_143c59440(void)
 {
     *(ptr_u *)&g_1492d83f0 = (void *)&g_146538610;
-    sub_145b3faf0(((void *)(*(uint64_u *)&g_1492d8510)), *(uint16_u *)&g_1492d851a);
-    sub_145b3fb50(((void *)(*(uint64_u *)&g_1492d84f0)), *(uint16_u *)&g_1492d84fa);
+    sub_145b3faf0(*(uint64_u *)&g_1492d8510, *(uint16_u *)&g_1492d851a);
+    sub_145b3fb50(*(uint64_u *)&g_1492d84f0, *(uint16_u *)&g_1492d84fa);
     ((struct class_146727710 *)((struct class_146727710 *)&g_1492d83f0))->dtor(); return;
 }

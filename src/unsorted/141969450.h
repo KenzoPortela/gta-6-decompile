@@ -63,11 +63,12 @@ int32_t vf12(void *a2, void *a3); int32_t vf14(struct s_142a4c7e0_1 *a2, void *a
 _Static_assert(sizeof(struct class_146318e30) == 32, "");
 
 struct class_14630e740;
+struct class_146318e30;
 
 extern const uint8_t g_14630e740[];
 extern const uint8_t g_146318e30[];
 
-void sub_141969450(void);
+struct class_146318e30 *sub_141969450(void);
 
 #ifdef __cplusplus
 }

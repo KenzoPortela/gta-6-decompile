@@ -19,7 +19,7 @@ int8_t class_146205050__vf3(void)
         sub_14285b2b0();
     }
     sub_143108cb0(0);
-    sub_143b6b9b0();
+    sub_143b6b9b0(0);
     *(uint16_u *)local_3 = 257;
     *(uint8_t *)&local_3[2] = 1;
     sub_14220cb70(local_3);

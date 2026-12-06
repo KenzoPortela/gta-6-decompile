@@ -32,11 +32,12 @@ int8_t sub_1425705c0(struct s_1425705c0_0 *a1)
 void sub_142570630(struct s_142570630_0 *a1, struct s_142570630_1 *a2)
 {
     uint64_t v1;
+    uint8_t v2;
 
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5120;
     *(uint64_u *)v1 = a1->f0x8_64;
     ((fn_t)a2->f0x50_64)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
     *(uint64_u *)v1 = 0;
-    a1->f0x10_8 = a1->f0x10_8 - 1;
+    v2 = atomic_add8((uint64_t)&a1->f0x10_8, 255);
     return;
 }

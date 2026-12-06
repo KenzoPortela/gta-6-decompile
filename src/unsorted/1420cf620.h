@@ -20,7 +20,7 @@ extern uint64_t g_149c3e0f0;
 extern uint32_t g_149c3e0f8;
 extern uint32_t g_149c3e104;
 
-void sub_1420cf620(void);
+int32_t sub_1420cf620(void);
 
 #ifdef __cplusplus
 }

@@ -6,7 +6,6 @@
 #include "unsorted/14005c700.h"
 #include "unsorted/1400716e0.h"
 #include "unsorted/14016be90.h"
-#include "unsorted/1404b2e80.h"
 #include "unsorted/144db6f00.h"
 #include "unsorted/144f64580.h"
 #include "unsorted/144ff9810.h"
@@ -35,7 +34,7 @@ void sub_14072e590(struct s_14072e590_0 *a1, struct s_144f64640_0 *a2)
     }
     v2 = (struct s_14072e590_33 *)a1->f0x8_64;
     v3 = *(uint16_u *)(sub_1453d8fb0(v2, 0) + 16);
-    v4 = (struct s_14072e590_35 *)sub_1453d8fd0(v2->f0x8_64);
+    v4 = (struct s_14072e590_35 *)((uint64_t (*)(FD_ANYARGS))sub_1453d8fd0)(v2->f0x8_64, 0);
     v5 = v1->f0x5a8_32;
     v6 = v4->f0x10_16;
     *(uint64_u *)&local_a8[24] = a1->f0xa96_8;

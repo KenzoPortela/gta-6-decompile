@@ -7,14 +7,14 @@
 #include "unsorted/142e81eb0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145d16b30(void)
+struct s_145d16b30_16 *sub_145d16b30(void)
 {
     struct s_145d16b30_32 *v1, *v2;
-    struct s_145d16b30_33 *v3;
+    struct s_145d16b30_16 *v3;
     int32_t v4, v8;
     void *v5, *v9;
     uint64_t v6;
-    struct s_145d16b30_34 *v7;
+    struct s_145d16b30_33 *v7;
     int64_t v10;
 
     *(uint16_u *)&g_149e40d48 = 0;
@@ -35,7 +35,7 @@ void sub_145d16b30(void)
     v3 = *(ptr_u *)&g_149e40d38;
     v4 = v3->f0x10_32;
     if (v4 < 1) {
-        return;
+        return v3;
     }
     v5 = (void *)v3->f0x8_64;
     v6 = 0;
@@ -44,12 +44,12 @@ void sub_145d16b30(void)
         if (v7 != NULL) break;
         v6 = v6 + 1;
         if ((uint64_t)v4 == v6) {
-            return;
+            return v3;
         }
     }
     do {
         *(ptr_u *)(*(uint64_u *)&g_149e40d40 + ((uint64_t)v7->f0x0_32 << 3)) = (void *)v7 + 4;
-        v7 = (struct s_145d16b30_34 *)v7->f0x8_64;
+        v7 = (struct s_145d16b30_33 *)v7->f0x8_64;
         if (v7 != NULL) continue;
         v8 = v6 + 1;
         if (v8 >= v4) continue;
@@ -66,5 +66,5 @@ void sub_145d16b30(void)
         }
         v6 = v10 - 1;
     } while (v7 != NULL);
-    return;
+    return v3;
 }

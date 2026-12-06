@@ -29,7 +29,7 @@ extern uint64_t g_146b5b868;
 
 void sub_143611610(struct s_143611610_0 *a1);
 struct class_14659e650 *sub_143611680(void);
-void sub_143611690(void);
+struct s_1436116e0_0 *sub_143611690(void);
 void sub_1436116c0(uint64_t a1, struct s_1436116e0_0 *a2);
 void sub_1436116d0(uint64_t a1, struct s_143611610_0 *a2);
 struct s_1436116e0_0 *sub_1436116e0(struct s_1436116e0_0 *a1);

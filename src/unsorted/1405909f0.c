@@ -11,7 +11,7 @@ void sub_1405909f0(void *a1)
     uint64_t v5, v8;
     bool v7;
 
-    if (__builtin_expect(!!(a1 == NULL), 0)) {
+    if (a1 == NULL) {
         v1 = 0x1ffff;
     } else {
         v2 = *(ptr_u *)&g_14abbe8c8;
@@ -22,9 +22,8 @@ void sub_1405909f0(void *a1)
     v5 = *(uint32_u *)&g_1476d4f04;
     for (;;) {
         if ((uint32_t)v5 == v4) break;
-        v6 = *(uint32_u *)&g_1476d4f04;
+        v6 = atomic_cas32((uint64_t)&g_1476d4f04, (uint32_t)v5, (uint32_t)(v5 + 1));
         v7 = (uint32_t)v5 == v6;
-        *(uint32_u *)&g_1476d4f04 = v7 ? (uint32_t)(v5 + 1) : v6;
         v8 = v7 ? v5 : (uint64_t)v6;
         if ((uint32_t)v5 == v6) {
             *(uint32_u *)(*(uint64_u *)&g_1476d4f08 + ((uint64_t)(uint32_t)v8 << 2)) = v1;

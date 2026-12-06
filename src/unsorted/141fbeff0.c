@@ -18,12 +18,12 @@ void sub_141fbeff0(struct s_141fbeff0_0 *a1, struct s_141fbeff0_1 *a2)
 {
     struct s_144e36e50_0 *v1;
     struct s_141fbeff0_33 *v2;
-    uint64_t v3, v5, v13;
+    uint64_t v3, v5, v9, v14;
     uint16_t v4;
     uint8_t v6, v8;
     void *v7;
-    uint128_t v9;
-    float v10, v11, v12;
+    uint128_t v10;
+    float v11, v12, v13;
     uint64_t local_70;
     uint128_t local_68;
     uint128_t local_58;
@@ -45,10 +45,11 @@ void sub_141fbeff0(struct s_141fbeff0_0 *a1, struct s_141fbeff0_1 *a2)
     v7 = (void *)v2->f0x50_64;
     v8 = v2->f0x12d_8;
     local_68 = *(uint128_t *)((void *)a1 + 208);
-    v9 = sub_140622f10(v7, v8, &local_68);
-    v10 = f32_round_floor(as_f32((uint32_t)v9)) / *(float_u *)&g_14999aaa0;
-    v11 = (float)(int32_t)(uint32_t)*(uint16_u *)&g_14999aaa4;
-    v12 = (float)(int32_t)(uint32_t)*(uint16_u *)&g_14999aaa6;
-    v13 = (((uint16_t)f32_to_i32_trunc(v11 - as_f32((uint32_t)~(int32_t)-(int32_t)(v10 < 0.0f) & as_u32(f32_min_x86(v12, v10))) * v11 / v12) + (((v6 == 4) + (((((((uint32_t)v4 >> 6) & 1) + ((uint64_t)(((uint32_t)v4 >> 3) & 1) << 1)) << (*(uint8_t *)&g_14999ab4c & 0x3f)) + v5) << 1)) << (*(uint8_t *)&g_14999ab4d & 0x3f))) << 12) + v3;
-    sub_140622f00(a2->f0x10_64, v13); return;
+    v9 = v6 == 4;
+    v10 = sub_140622f10(v7, v8, &local_68);
+    v11 = f32_round_floor(as_f32((uint32_t)v10)) / *(float_u *)&g_14999aaa0;
+    v12 = (float)(int32_t)(uint32_t)*(uint16_u *)&g_14999aaa4;
+    v13 = (float)(int32_t)(uint32_t)*(uint16_u *)&g_14999aaa6;
+    v14 = (((uint16_t)f32_to_i32_trunc(v12 - as_f32((uint32_t)~(int32_t)-(int32_t)(v11 < 0.0f) & as_u32(f32_min_x86(v13, v11))) * v12 / v13) + ((v9 + (((((((uint32_t)v4 >> 6) & 1) + ((uint64_t)(((uint32_t)v4 >> 3) & 1) << 1)) << (*(uint8_t *)&g_14999ab4c & 0x3f)) + v5) << 1)) << (*(uint8_t *)&g_14999ab4d & 0x3f))) << 12) + v3;
+    sub_140622f00(a2->f0x10_64, v14); return;
 }

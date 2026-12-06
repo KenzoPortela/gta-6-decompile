@@ -7,15 +7,17 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/1452dfd90.h"
 
-void sub_14173f940(struct s_14173f940_0 *a1)
+uint64_t sub_14173f940(struct s_14173f940_0 *a1)
 {
-    sub_14173f970(a1);
+    uint64_t v1;
+
+    v1 = sub_14173f970(a1);
     a1->f0xcc_8 = a1->f0xcc_8 & 0xf4;
     a1->f0xc8_32 = 0x1ffff;
-    return;
+    return v1;
 }
 
-void sub_14173f970(void *a1)
+uint64_t sub_14173f970(void *a1)
 {
     void *v1, *v3, *v4, *v5;
     uint64_t v2;
@@ -28,7 +30,7 @@ void sub_14173f970(void *a1)
         v4 = v1 + v2;
         v5 = *(ptr_u *)v4;
         if (v5 == NULL) goto continue_b2;
-        VCALL(v5, 0)(v5, 1);
+        v5 = (void *)VCALL(v5, 0)(v5, 1);
         if (*(uint64_u *)v4 == 0) goto continue_b2;
         sub_140004b40(&g_14abbf350);
         v6 = *(ptr_u *)v4;
@@ -36,11 +38,11 @@ void sub_14173f970(void *a1)
             sub_1452dfd90(v6, v4);
         }
         *(uint64_u *)v4 = 0;
-        sub_144d9dab0(&g_14abbf350);
+        v5 = (void *)sub_144d9dab0(&g_14abbf350);
     continue_b2:
         *(uint32_u *)v3 = 1;
         v2 = v2 + 8;
         v3 = v3 + 4;
     } while (v2 != 0);
-    return;
+    return (uint64_t)v5;
 }

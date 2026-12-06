@@ -4,11 +4,12 @@
 #include "unsorted/140095400.h"
 #include "unsorted/1401175d0.h"
 
-void sub_145046720(struct s_145046720_0 *a1)
+void *sub_145046720(struct s_145046720_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_145046720_32 *v2;
     uint128_t v5;
+    void *v6;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -24,8 +25,9 @@ void sub_145046720(struct s_145046720_0 *a1)
     }
     v5 = sub_1450467c0(*(uint32_u *)(v2->f0xa0_64 + 92));
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v5;
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint32_u *)v6 = v5;
+    return v6;
 }
 
 float sub_1450467c0(float a1)

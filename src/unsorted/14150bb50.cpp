@@ -10,7 +10,7 @@ uint64_t class_1466836d0::vf1()
     uint64_t v1;
 
     v1 = ((struct class_14631ec50 *)((struct class_14631ec50 *)this))->vf1();
-    sub_14150bb80(((void *)(this->f0x18_64)));
+    sub_14150bb80(this->f0x18_64);
     this->f0x10_32 = 0xffffffff;
     this->f0x28_32 = 2;
     return v1;

@@ -66,8 +66,8 @@ uint64_t sub_142680540(struct s_142680540_0 *a1, void *a2, void *a3, void *a4)
             *(uint64_u *)(v17 + (uint64_t)(uint16_t)(v16 - 2) * 24 + 16) = *(uint64_u *)(v17 + (uint64_t)v20 * 24 + 16);
         }
         v16 = v16 - 1;
-        if (v16 < 2) break;
         v15 = v15 - 24;
+        if (v16 < 2) break;
     }
     return v16;
 }

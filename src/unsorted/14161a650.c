@@ -15,6 +15,6 @@ void sub_14161a650(struct s_14161a650_0 *a1, struct s_14161a650_1 *a2, uint32_t 
     if (v1 == NULL) {
         return;
     }
-    ((uint64_t (*)(FD_ANYARGS))sub_14161a690)(v1,   &v2);
+    sub_14161a690(v1,   &v2);
     sub_144f9e6d0(a1->f0x10_64, a3, v2); return;
 }

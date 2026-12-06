@@ -7,10 +7,12 @@
 void sub_1458b5ad0(uint32_t a1, struct s_1458b5ad0_1 *a2)
 {
     uint128_t v1;
+    bool v2;
 
     if (sub_144db7b80(a1) != 0) {
-        ((void (*)(FD_ANYARGS))sub_1458b5b20)(a1,   &v1);
-        if (f32_lessgreater(as_f32((uint32_t)v1), -1.0f) || f32_unordered(as_f32((uint32_t)v1), -1.0f)) {
+        sub_1458b5b20(a1,   &v1);
+        v2 = f32_unordered(as_f32((uint32_t)v1), -1.0f);
+        if (f32_lessgreater(as_f32((uint32_t)v1), -1.0f) || v2) {
             return;
         }
     }

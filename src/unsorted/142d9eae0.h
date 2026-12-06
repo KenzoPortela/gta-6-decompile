@@ -59,7 +59,7 @@ void sub_142d9ec10(struct s_142d9ec10_0 *a1, uint32_t a2);
 void sub_142d9ee60(struct s_142d9ee60_0 *a1, uint32_t a2);
 void sub_142d9eee0(struct s_142d9eee0_0 *a1, uint8_t a2);
 void sub_142d9ef50(struct s_142d9ef50_0 *a1, uint32_t a2);
-void sub_142d9efc0(struct s_142d9efc0_0 *a1);
+int32_t sub_142d9efc0(struct s_142d9efc0_0 *a1);
 int8_t sub_142d9eff0(uint32_t a1);
 void sub_142d9f030(uint8_t a1);
 

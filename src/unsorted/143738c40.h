@@ -3,10 +3,11 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_143738c40_32 s_140003340_34
+#define s_143738c40_16 s_140003340_34
 
 
 struct class_1464ed4b0;
+struct s_140003340_34;
 
 
 #ifdef __cplusplus

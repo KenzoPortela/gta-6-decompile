@@ -8,8 +8,8 @@
 void sub_145ebd120(struct s_145ebd120_0 *a1, struct s_145ebd120_1 *a2)
 {
     uint16_t v1, v2, v4;
-    uint64_t v3, v6;
-    void *v5, *v7, *v8;
+    uint64_t v3, v6, v7;
+    void *v5, *v8, *v9;
 
     v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
@@ -31,14 +31,15 @@ void sub_145ebd120(struct s_145ebd120_0 *a1, struct s_145ebd120_1 *a2)
         return;
     }
     v5 = (void *)a2->f0x0_64;
-    v6 = 0;
+    v6 = (uint64_t)((uint32_t)v4 << 2) * 5;
+    v7 = 0;
     for (;;) {
-        v7 = v5 + v6;
-        v8 = (void *)(v3 + v6);
-        *(uint32_u *)(v8 + 16) = *(uint32_u *)(v7 + 16);
-        *(uint128_u *)v8 = *(uint128_u *)v7;
-        v6 = v6 + 20;
-        if ((uint64_t)((uint32_t)v4 << 2) * 5 == v6) {
+        v8 = v5 + v7;
+        v9 = (void *)(v3 + v7);
+        *(uint32_u *)(v9 + 16) = *(uint32_u *)(v8 + 16);
+        *(uint128_u *)v9 = *(uint128_u *)v8;
+        v7 = v7 + 20;
+        if (v6 == v7) {
             return;
         }
     }

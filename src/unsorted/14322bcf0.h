@@ -43,7 +43,7 @@ struct s_1401a1ca0_37;
 extern uint32_t g_14a9d6098;
 
 void sub_14322bd30(struct class_1463d9e10 *a1);
-int8_t sub_14322bd60(struct class_1463d9e10 *a1);
+void sub_14322bd60(struct class_1463d9e10 *a1);
 int32_t sub_14322bf00(struct class_1463d9e10 *a1, void *a2, void *a3);
 void sub_14322c740(struct class_1463d9e10 *a1, struct s_14322cb40_1 *a2);
 void sub_14322cb40(struct class_1463d9e10 *a1, struct s_14322cb40_1 *a2, struct s_14322cb40_2 *a3);

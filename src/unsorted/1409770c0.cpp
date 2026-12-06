@@ -7,7 +7,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/145121f70.h"
 
-void class_14651fd30__vf2(uint64_t a1, uint64_t a2)
+uint64_t class_14651fd30::vf2(uint64_t a2)
 {
     struct s_1409770c0_32 *v1;
     void *v2;
@@ -21,8 +21,8 @@ void class_14651fd30__vf2(uint64_t a1, uint64_t a2)
             ((struct class_14655e4e0 *)((struct class_14655e4e0 *)v3))->ctor(v2);
             v3->vt = ((struct class_14651fd50_vtbl *)((void *)&g_14651fd50));
             sub_140977140(((struct s_1400f8e20_33 *)(((char *)((void *)v3)) + 48)), a2, *(uint32_u *)(*(uint64_u *)v2 + 24));
-            return;
+            return (uint64_t)v3;
         }
     }
-    return;
+    return 0;
 }

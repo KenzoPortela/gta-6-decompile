@@ -53,7 +53,9 @@ int32_t sub_1453cdb90(struct s_1453cdb90_0 *a1, void *a2)
             v9 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v7 >> 17) & 0x1f) << 3));
             if (v9 == NULL) break;
             v10 = *(uint32_u *)(v9->f0x28_64 + (v8 << 2));
-            if (((v10 >> 17) & 0x3ff) != v7 >> 22 || (v11 = v9->f0x30_32, (v10 & v11) != v11) || (uint32_t)v8 * v9->f0x8_32 + v9->f0x0_64 != (uint64_t)a2) break;
+            if (((v10 >> 17) & 0x3ff) != v7 >> 22) break;
+            v11 = v9->f0x30_32;
+            if ((v10 & v11) != v11 || (uint32_t)v8 * v9->f0x8_32 + v9->f0x0_64 != (uint64_t)a2) break;
             v12 = v2->f0x190_64;
             if ((v12 >> 14) & 1) {
                 v13 = v2->f0x188_32;

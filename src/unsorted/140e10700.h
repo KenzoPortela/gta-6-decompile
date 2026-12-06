@@ -22,7 +22,7 @@ _Static_assert(sizeof(struct s_140e10700_0) == 278, "");
 struct s_140e10700_0;
 struct s_1400f9ca0_0;
 
-int8_t sub_140e10700(struct s_140e10700_0 *a1, struct s_140e10700_1 *a2, uint32_t a3);
+void sub_140e10700(struct s_140e10700_0 *a1, struct s_140e10700_1 *a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

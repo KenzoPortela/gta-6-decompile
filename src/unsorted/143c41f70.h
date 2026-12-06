@@ -8,13 +8,14 @@ extern "C" {
 #define s_143c42b60_1 s_14023e6f0_35
 #define s_143c42b60_2 s_14023e6f0_35
 #define s_143c41f70_32 s_14023e6f0_35
+#define s_143c41f70_33 s_143c41f70_16
 #define s_143c42b60_32 s_14023e6f0_35
 
-struct s_143c41f70_33 {
+struct s_143c41f70_16 {
     uint64_t f0x0_64;
     uint64_t f0x8_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_143c41f70_33) == 16, "");
+_Static_assert(sizeof(struct s_143c41f70_16) == 16, "");
 
 struct s_14023e6f0_35;
 struct s_14023e6f0_35;

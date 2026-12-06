@@ -20,9 +20,8 @@ int8_t sub_142971a70(struct s_142971a70_0 *a1)
         }
         v3 = v2;
     }
-    v4 = a1->f0x15a0_32;
+    v4 = atomic_cas32((uint64_t)&a1->f0x15a0_32, (uint32_t)v3, v1);
     v5 = (uint32_t)v3 == v4;
-    a1->f0x15a0_32 = v5 ? v1 : v4;
     v6 = v5 ? v3 : (uint64_t)v4;
     return v6 == v2;
 }

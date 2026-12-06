@@ -35,7 +35,7 @@ void sub_144ab5f80(uint64_t a1, uint32_t a2)
     if (v4 == 3) {
         v5 = (struct s_144ab5f80_37 *)v3->f0x30_64;
         if (v5 != NULL) {
-            if ((uint8_t)VCALL(v5, 1)(v5, 0xe58db361)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, 0xe58db361)   != 0) {
                 sub_1425686a0(a1, v5->f0x20_32); return;
             }
         }

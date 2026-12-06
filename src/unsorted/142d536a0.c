@@ -85,7 +85,10 @@ void sub_142d536a0(uint32_t a1, uint32_t a2, void *a3)
     v9 = *(ptr_u *)&g_14abb6918;
     v10 = v8 & 0x1ffff;
     v11 = *(uint32_u *)(v9->f0x28_64 + ((uint64_t)v10 << 2));
-    if ((~v11 & v9->f0x30_32) != 0 || (v11 & 0x7fe0000) != (v8 & 0xfffe0000)) {
+    if ((~v11 & v9->f0x30_32) != 0) {
+        return;
+    }
+    if ((v11 & 0x7fe0000) != (v8 & 0xfffe0000)) {
         return;
     }
     v12 = (void *)v9->f0x0_64;
@@ -237,7 +240,7 @@ void sub_142d53960(struct s_142d53960_0 *a1)
                         if ((uint8_t)sub_144e23920(v18) == 0) {
                             if ((uint8_t)sub_144e52850(v18) == 0) {
                                 if ((uint32_t)sub_144e92640(sub_144da10f0(v18) + 848, 398) == -1) {
-                                    sub_1407d1e30(local_238);
+                                    sub_1407d1e30(local_238, 142);
                                     *(uint32_u *)&local_118[16] = 0xca1c8ce4;
                                     v20 = a1->f0x30_8;
                                     v21 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v20 << 3));
@@ -301,7 +304,11 @@ void sub_142d53960(struct s_142d53960_0 *a1)
                 return;
             }
             v32 = *(uint32_u *)(v31->f0x28_64 + (v26 << 2));
-            if (((v32 >> 17) & 0x3ff) != v25 >> 22 || (v33 = v31->f0x30_32, (v32 & v33) != v33)) {
+            if (((v32 >> 17) & 0x3ff) != v25 >> 22) {
+                return;
+            }
+            v33 = v31->f0x30_32;
+            if ((v32 & v33) != v33) {
                 return;
             }
             v34 = (void *)v31->f0x0_64;

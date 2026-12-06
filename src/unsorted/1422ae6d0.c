@@ -19,9 +19,8 @@ struct s_1422ae6d0_0 *sub_1422ae6d0(struct s_1422ae6d0_0 *a1, uint32_t a2)
 
     v1 = (struct s_1422ae6d0_32 *)a1->f0x30_64;
     if (v1 != NULL) {
-        v2 = (struct s_1422ae6d0_32 *)a1->f0x30_64;
+        v2 = (struct s_1422ae6d0_32 *)atomic_cas64((uint64_t)&a1->f0x30_64, (uint64_t)v1, 0);
         v3 = v1 == v2;
-        a1->f0x30_64 = v3 ? 0 : (uint64_t)v2;
         if ((uint64_t)v1 == (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
             v4 = (void *)a1 + 16;
             v5 = (struct s_1422ae6d0_33 *)v1->f0x18_64;
@@ -62,7 +61,7 @@ struct s_1422ae6d0_0 *sub_1422ae6d0(struct s_1422ae6d0_0 *a1, uint32_t a2)
         }
     }
     if (a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 64);
     }
     return a1;
 }

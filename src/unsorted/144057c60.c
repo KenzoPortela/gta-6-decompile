@@ -40,7 +40,7 @@ void sub_144057cc0(void *a1)
     v1 = *(ptr_u *)a1;
     if (v1 != NULL) {
         sub_144053410(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 56);
         *(uint64_u *)a1 = 0;
     }
     return;
@@ -84,7 +84,7 @@ void sub_144057d80(void *a1)
     v1 = *(ptr_u *)a1;
     if (v1 != NULL) {
         sub_144053410(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 128);
         *(uint64_u *)a1 = 0;
     }
     return;
@@ -128,7 +128,7 @@ void sub_144057e40(void *a1)
     v1 = *(ptr_u *)a1;
     if (v1 != NULL) {
         sub_144053410(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 120);
         *(uint64_u *)a1 = 0;
     }
     return;
@@ -172,7 +172,7 @@ void sub_144057f00(void *a1)
     v1 = *(ptr_u *)a1;
     if (v1 != NULL) {
         sub_144053410(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 136);
         *(uint64_u *)a1 = 0;
     }
     return;
@@ -216,7 +216,7 @@ void sub_144057fc0(void *a1)
     v1 = *(ptr_u *)a1;
     if (v1 != NULL) {
         sub_144053410(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 152);
         *(uint64_u *)a1 = 0;
     }
     return;
@@ -291,7 +291,7 @@ void sub_144058100(void *a1)
     v1 = *(ptr_u *)a1;
     if (v1 != NULL) {
         sub_144053410(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 96);
         *(uint64_u *)a1 = 0;
     }
     return;

@@ -6,13 +6,15 @@
 #include "unsorted/141a52150.h"
 #include "unsorted/141bcf780.h"
 
-void sub_145e70a80(struct s_141bcf780_0 *a1)
+uint64_t sub_145e70a80(struct s_141bcf780_0 *a1)
 {
+    uint64_t v1;
     uint64_t local_20;
 
     sub_141bcf780(a1, &local_20, 0x6897f5c3, 0, 0, 0);
     *(uint64_u *)&g_149e482b0 = local_20;
     sub_141bcf780(a1, &local_20, 0xa8cb8331, 0, 0, 0);
-    *(uint64_u *)&g_149e48c38 = local_20;
-    return;
+    v1 = local_20;
+    *(uint64_u *)&g_149e48c38 = v1;
+    return v1;
 }

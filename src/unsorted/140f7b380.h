@@ -34,7 +34,7 @@ struct s_14008e810_0;
 void sub_140f7b380(struct s_140f7b380_0 *a1, uint8_t a2);
 uint128_t sub_140f7b390(struct s_140f7b390_0 *a1, uint8_t a2);
 uint128_t sub_140f7b3d0(void *a1);
-int8_t sub_140f7b3f0(struct s_140f7b3f0_0 *a1);
+void sub_140f7b3f0(struct s_140f7b3f0_0 *a1);
 void sub_140f7b560(struct s_140f7b560_0 *a1, uint8_t a2);
 
 #ifdef __cplusplus

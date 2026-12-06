@@ -13,7 +13,7 @@
 #include "unsorted/145311e80.h"
 #include "unsorted/145da48f0.h"
 
-void sub_143b96e60(struct s_145da48f0_0 *a1, void *a2, struct s_143b96e60_2 *a3)
+int8_t sub_143b96e60(struct s_145da48f0_0 *a1, void *a2, struct s_143b96e60_2 *a3)
 {
     uint32_t v1, v2, v6, v7;
     uint64_t v3, v4;
@@ -23,10 +23,10 @@ void sub_143b96e60(struct s_145da48f0_0 *a1, void *a2, struct s_143b96e60_2 *a3)
     struct s_140c9e160_0 *v10;
 
     if (a3 == NULL) {
-        sub_145da48f0(a1, a2, a3); return;
+        return sub_145da48f0(a1, a2, a3);
     }
     if (a3->f0x30_8 != 3) {
-        sub_145da48f0(a1, a2, a3); return;
+        return sub_145da48f0(a1, a2, a3);
     }
     if ((uint8_t)sub_145311e80(VCALL(a2, 5)(a2)) == 0) {
         v1 = 0;
@@ -63,5 +63,5 @@ void sub_143b96e60(struct s_145da48f0_0 *a1, void *a2, struct s_143b96e60_2 *a3)
     if (v10 != NULL) {
         sub_140c9e160(v10, v1, 0);
     }
-    sub_145da48f0(a1, a2, a3); return;
+    return sub_145da48f0(a1, a2, a3);
 }

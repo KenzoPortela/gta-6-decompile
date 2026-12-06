@@ -1,12 +1,13 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142971cb0.h"
+#include "unsorted/14059f4a0.h"
 
-void sub_142971cb0(void *a1)
+struct s_142971cb0_16 *sub_142971cb0(void *a1)
 {
-    uint64_t v1;
+    struct s_142971cb0_16 *v1;
 
-    v1 = *(uint64_u *)a1 + 3672;
-    *(uint64_u *)v1 = *(uint64_u *)v1 | 0x10000000;
-    return;
+    v1 = *(ptr_u *)a1;
+    v1->f0xe58_64 = v1->f0xe58_64 | 0x10000000;
+    return v1;
 }

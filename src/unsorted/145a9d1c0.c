@@ -53,12 +53,10 @@ void sub_145a9d1c0(struct s_141d1a310_0 *a1, void *a2, uint64_t a3)
         sub_144037ff0(a1, v5, v5, local_60);
         v7 = *(ptr_u *)&local_60[16];
         if (v7 == NULL) goto continue_b15;
-        v8 = v7->f0x8_32;
-        v7->f0x8_32 = v8 - 1;
+        v8 = atomic_add32((uint64_t)&v7->f0x8_32, 0xffffffff);
         if (v8 != 1) goto continue_b15;
         VCALL(v7, 1)(v7);
-        v9 = v7->f0xc_32;
-        v7->f0xc_32 = v9 - 1;
+        v9 = atomic_add32((uint64_t)&v7->f0xc_32, 0xffffffff);
         if (v9 == 1) {
             VCALL(v7, 2)(v7);
         }

@@ -16,6 +16,7 @@ int8_t sub_141feecf0(uint32_t a1, uint32_t a2)
     uint32_t v2, v4;
     struct s_141feecf0_33 *v3;
     uint64_t v5, v6;
+    uint8_t v7;
     uint32_t local_1c;
 
     if ((uint8_t)sub_1453d8230(a1) == 0) {
@@ -33,8 +34,9 @@ int8_t sub_141feecf0(uint32_t a1, uint32_t a2)
             v4 = *(uint32_u *)(sub_140081740(v3, local_1c) + 456);
             v5 = sub_144fd53c0();
             v6 = sub_144dc06d0(v4, (uint32_t)v5);
+            v7 = 1;
             if ((((uint32_t)v6 < 0x240c8400) & ((int32_t)v6 < (int32_t)((uint32_t)v5 - v2))) != 0) {
-                return 1;
+                return v7;
             }
         }
     }

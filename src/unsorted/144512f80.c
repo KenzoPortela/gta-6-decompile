@@ -28,7 +28,7 @@ void sub_144512f80(uint32_t a1)
         if (v6 == (v2 & 0xfffe0000)) {
             v7 = (void *)v3->f0x0_64;
             if (v7 != NULL) {
-                sub_142848190(v7 + v4 * v3->f0x8_32, __noarg, v6); return;
+                sub_142848190(v7 + v4 * v3->f0x8_32, v3, v6); return;
             }
         }
     }

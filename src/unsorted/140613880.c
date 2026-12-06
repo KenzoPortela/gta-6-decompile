@@ -18,12 +18,15 @@ uint64_t sub_140613880(struct s_140613880_0 *a1, uint32_t a2, uint32_t a3, uint3
         sub_144c11250(&local_30, a3);
         v1 = (void *)a1->f0x8_64;
         v2 = (void *)local_30;
-        if (v1 != v2) {
+        if (v1 == v2) {
+            if (v1 != NULL) {
+                VCALL(v2, 0)(v2, 1);
+            }
+        } else {
             a1->f0x8_64 = (uint64_t)v2;
-            v2 = v1;
-        }
-        if (v1 != NULL) {
-            VCALL(v2, 0)(v2, 1);
+            if (v1 != NULL) {
+                VCALL(v1, 0)(v1, 1);
+            }
         }
     }
     a1->f0x10_32 = a4;

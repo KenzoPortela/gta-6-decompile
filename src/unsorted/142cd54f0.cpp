@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/142cd54f0.h"
 #include "unsorted/14004ca20.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/14036aec0.h"
 #include "unsorted/142cd5480.h"
 #include "unsorted/1433cfd50.h"
@@ -18,7 +18,7 @@ void class_146360000::vf19(struct s_14004dc20_0 *a2)
     uint64_t v4;
     struct s_1433d1940_0 *v5;
 
-    v1 = *(uint32_u *)(((char *)(sub_144e6ea00(a2, this->f0x8_32))) + 156);
+    v1 = *(uint32_u *)(sub_144e6ea00(a2, this->f0x8_32) + 156);
     v2 = (struct s_142cd54f0_33 *)sub_144da10f0(v1);
     if (v2 == NULL || (v2->f0x3c6_8 & 4) == 0) {
         return;
@@ -28,13 +28,14 @@ void class_146360000::vf19(struct s_14004dc20_0 *a2)
         return;
     }
     v4 = 0;
-    while ((uint32_t)*(uint16_u *)(((char *)((void *)v2)) + (v4 << 2) + 850) << 16 != 0x720000) {
+    for (;;) {
+        if ((uint32_t)*(uint16_u *)((void *)v2 + (v4 << 2) + 850) << 16 == 0x720000) break;
         v4 = v4 + 1;
         if ((uint64_t)v3 == v4) {
             return;
         }
     }
-    v5 = (struct s_1433d1940_0 *)sub_144eb7510(((struct s_14019bd30_0 *)(v2->f0x650_64)), 114);
+    v5 = (struct s_1433d1940_0 *)sub_144eb7510(v2->f0x650_64, 114);
     if (v5 != NULL) {
         sub_1433d1940(v5); return;
     }

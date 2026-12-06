@@ -6,7 +6,7 @@
 #include "unsorted/140b8b500.h"
 #include "unsorted/145484d20.h"
 
-struct s_143ae0880_1 *sub_143ae0880(struct s_143ae0880_0 *a1, struct s_143ae0880_1 *a2, void *a3)
+void sub_143ae0880(struct s_143ae0880_0 *a1, struct s_143ae0880_1 *a2, void *a3)
 {
     void *v1, *v11, *v18, *v19, *v20, *v25, *v28, *v31, *v35, *v38, *v39, *v44, *v46, *v51, *v52, *v53,
         *v54, *v57, *v60, *v63, *v64, *v67, *v70, *v77, *v78, *v83, *v108, *v111, *v117, *v120, *v121,
@@ -333,7 +333,7 @@ struct s_143ae0880_1 *sub_143ae0880(struct s_143ae0880_0 *a1, struct s_143ae0880
         if (v89 == a3 && v104 == a2) {
             a1->f0x0_64 = (uint64_t)v10;
             a1->f0x8_64 = (uint64_t)v94;
-            return v10;
+            return;
         }
         if (v104 == a2) {
             if (v94 != v89) {

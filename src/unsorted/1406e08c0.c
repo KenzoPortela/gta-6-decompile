@@ -7,28 +7,29 @@
 #include "unsorted/1427f3b30.h"
 #include "unsorted/145086050.h"
 
-void sub_1406e08c0(void *a1, struct s_145086050_2 *a2, struct s_145086050_0 *a3)
+uint64_t sub_1406e08c0(void *a1, struct s_145086050_2 *a2, struct s_145086050_0 *a3)
 {
     struct s_1406e08c0_32 *v1;
-    uint64_t v2, v3, v4;
+    uint64_t v2;
 
     v1 = *(ptr_u *)a1;
     v2 = v1->f0x0_64;
     if (((uint8_t)v2 & 1) != 0) {
-        v3 = v2 & 0xfffffffffffffff8;
+        v2 = v2 & 0xfffffffffffffff8;
     } else {
         if (((uint8_t)v2 & 2) != 0) {
-            return;
+            return v2;
         }
-        v4 = *(uint64_u *)&g_14abce178;
-        if (v4 > (uint64_t)v1) {
-            return;
+        v2 = *(uint64_u *)&g_14abce178;
+        if (v2 > (uint64_t)v1) {
+            return v2;
         }
-        if (v4 + (*(uint64_u *)&g_14abce180 << 16) + *(uint64_u *)&g_14abce198 <= (uint64_t)v1) {
-            return;
+        v2 = v2 + (*(uint64_u *)&g_14abce180 << 16) + *(uint64_u *)&g_14abce198;
+        if (v2 <= (uint64_t)v1) {
+            return v2;
         }
-        v3 = sub_145086050(a3, v1, a2);
+        v2 = sub_145086050(a3, v1, a2);
     }
-    *(uint64_u *)a1 = v3;
-    return;
+    *(uint64_u *)a1 = v2;
+    return v2;
 }

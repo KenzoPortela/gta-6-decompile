@@ -55,7 +55,7 @@ uint64_t sub_14337e7f0(struct s_14337e7f0_0 *a1)
     }
     local_48 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_48, local_38);
-    v3 = ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_38, 0,   &v4);
+    v3 = sub_144e75ec0(local_38, 0,   &v4);
     v5 = *(float_u *)(v1 + 4);
     v6 = v5 * v5;
     if (as_f32((uint32_t)v4) >= v6) {

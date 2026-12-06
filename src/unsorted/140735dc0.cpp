@@ -11,7 +11,7 @@
 #include "unsorted/144f9fd70.h"
 #include "unsorted/1451ec740.h"
 
-int32_t class_1462f7170::vf108(uint64_t a2, uint64_t a3, uint128_t a4)
+int32_t class_1462f7170::vf108(uint64_t a2, uint8_t a3, uint128_t a4)
 {
     struct s_140735dc0_32 *v1;
 
@@ -19,7 +19,7 @@ int32_t class_1462f7170::vf108(uint64_t a2, uint64_t a3, uint128_t a4)
     if (v1 == NULL) {
         return 0;
     }
-    return sub_140735df0(v1->f0x8_64, (uint8_t)v1->f0x234_32, __noarg, a4);
+    return sub_140735df0(v1->f0x8_64, (uint8_t)v1->f0x234_32, a3, a4);
 }
 
 int8_t sub_140735df0(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4)

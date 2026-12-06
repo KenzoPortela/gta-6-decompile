@@ -6,18 +6,19 @@
 
 void sub_1459fe5d0(void *a1, uint32_t a2, struct s_1459fe5d0_2 *a3)
 {
-    void *v1;
+    void *v1, *v2;
     uint128_t local_28;
     uint128_t local_18;
 
     if (a3 != NULL) {
+        v1 = (void *)a3 + 3048;
         local_18 = a3->f0xbe0_64;
-        v1 = (void *)sub_1459fe640(a1, a2, &local_18);
-        if (v1 != NULL) {
+        v2 = (void *)sub_1459fe640(a1, a2, &local_18);
+        if (v2 != NULL) {
             local_28 = a3->f0xbe4_64;
-            sub_1459fe6d0(v1, &local_28);
+            sub_1459fe6d0(v2, &local_28);
             a3->f0xbe0_64 = 0;
-            a3->f0xbe8_32 = 0;
+            *(uint32_u *)v1 = 0;
             a3->f0xbf0_64 = 0;
         }
     }

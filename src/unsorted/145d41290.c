@@ -13,7 +13,7 @@
 #include "unsorted/14581fe40.h"
 #include "unsorted/145bae390.h"
 
-void sub_145d41290(struct s_14323a740_0 *a1, struct s_145d41290_1 *a2)
+uint64_t sub_145d41290(struct s_14323a740_0 *a1, struct s_145d41290_1 *a2)
 {
     uint64_t v1;
     void *v2;
@@ -26,33 +26,33 @@ void sub_145d41290(struct s_14323a740_0 *a1, struct s_145d41290_1 *a2)
     __chkstk();
     v1 = VCALL(a2, 1)(a2);
     if ((uint32_t)v1 != *(uint32_u *)&g_1498481e4) {
-        return;
+        return v1;
     }
-    if ((uint8_t)sub_145bae390(a2->f0x8_64 + 256) == 0) {
-        return;
+    v1 = sub_145bae390(a2->f0x8_64 + 256);
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
     sub_143dd5800(local_1068);
     v2 = (void *)a2 + 4360;
     if ((uint8_t)sub_14323a5e0(local_1068, (void *)a2 + 264, v2) == 0) {
-        sub_1457d1ec0(&g_146ada8b8, 1, 106, 0xee045bed);
+        v1 = sub_1457d1ec0(&g_146ada8b8, 1, 106, 0xee045bed);
     } else {
         sub_14581feb0(local_1088, local_1068, (uint32_t)strlen(local_1068));
-        if ((uint8_t)sub_14323a6c0(local_1088) != 0) {
-            sub_14323a740(a1, (void *)a2 + 16, v2, a2->f0x1120_32, local_1088, local_68);
+        v1 = sub_14323a6c0(local_1088);
+        if ((uint8_t)v1 != 0) {
+            v1 = sub_14323a740(a1, (void *)a2 + 16, v2, a2->f0x1120_32, local_1088, local_68);
         }
         v3 = *(ptr_u *)&local_1088[8];
         if (v3 != NULL) {
-            v4 = v3->f0x8_32;
-            v3->f0x8_32 = v4 - 1;
+            v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
             if (v4 == 1) {
-                v3->vt->vf1(v3);
-                v5 = v3->f0xc_32;
-                v3->f0xc_32 = v5 - 1;
+                v1 = v3->vt->vf1(v3);
+                v5 = atomic_add32((uint64_t)&v3->f0xc_32, 0xffffffff);
                 if (v5 == 1) {
-                    v3->vt->vf2(v3);
+                    v1 = v3->vt->vf2(v3);
                 }
             }
         }
     }
-    return;
+    return v1;
 }

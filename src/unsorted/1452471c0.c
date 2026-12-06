@@ -43,15 +43,14 @@ int8_t sub_1452471c0(struct s_1452471c0_0 *a1, uint32_t a2)
                     v2 = (struct s_1452471c0_32 *)v2->f0x80_64;
                     if (v2 != NULL) {
                         v4 = (void *)v2->f0x18_64;
+                        v6 = v6 + 1;
                         if (v4 != NULL) break;
-                        goto continue_1452472e1;
+                        continue;
                     }
                 }
                 v4 = (void *)v3->f0x18_64;
                 if (v4 != NULL) break;
                 return 0;
-            continue_1452472e1:
-                v6 = v6 + 1;
             }
         }
         v7 = *(uint32_u *)v4;

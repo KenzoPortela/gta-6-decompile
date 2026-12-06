@@ -23,7 +23,7 @@ void sub_14399fd80(struct s_14399fd80_0 *a1, uint128_t a2)
     if (v4 == NULL) {
         return;
     }
-    v5 = (uint32_t)VCALL(v4, 6)(v4, v1);
+    v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4, v1);
     if (v5 == 0x3a423fe8) {
         v6 = 0x3f19999a;
         v7 = 0x3ca3d70a;

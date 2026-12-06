@@ -39,11 +39,11 @@ void sub_145ed42a0(struct s_145ed42a0_0 *a1, struct s_145ed42a0_1 *a2, float a3)
         if ((uint8_t)sub_140a06b70(v2->f0x8_64, (uint8_t)v2->f0x14_32) == 0) {
             v3 = v1;
         } else {
-            v4 = ((char *)((void *)a1)) + 64;
+            v4 = (void *)a1 + 64;
             v5 = *(uint128_t *)v4;
-            v6 = *(uint128_t *)(((char *)((void *)a1)) + 112);
-            v7 = *(uint128_t *)(((char *)((void *)a1)) + 80);
-            v8 = ((char *)((void *)a1)) + 96;
+            v6 = *(uint128_t *)((void *)a1 + 112);
+            v7 = *(uint128_t *)((void *)a1 + 80);
+            v8 = (void *)a1 + 96;
             v9 = *(uint128_t *)v8;
             v10 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v6, v6, 4, 12, 5, 13, 6, 14, 7, 15), 16));
             v11 = v_fmuladd32x4(v_shuffle64x2(v10, v10, 1, 3), 0x4200000042000000, v6);
@@ -105,7 +105,7 @@ void sub_145ed42a0(struct s_145ed42a0_0 *a1, struct s_145ed42a0_1 *a2, float a3)
     if (a2->f0x43_8 == 1) {
         ((struct class_146714218 *)((struct class_146714218 *)local_208))->ctor();
         *(float_u *)&local_208[212] = a3;
-        local_210 = ((uint64_t)(sub_141212e60(a1->f0xfa_8, ((struct s_140fdecc0_1 *)(local_208)))));
+        local_210 = sub_141212e60(a1->f0xfa_8, local_208);
         sub_1412129f0(a1, &local_210);
     }
     return;

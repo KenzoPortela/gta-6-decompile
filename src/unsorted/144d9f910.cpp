@@ -17,7 +17,7 @@ int8_t class_1461884e0::vf25(void *a2)
     } else {
         v2 = 0;
         do {
-            v3 = ((struct class_1462fc060 *)(*(ptr_u *)(((char *)((void *)this)) + (v2 << 3) + 40)));
+            v3 = *(ptr_u *)((void *)this + (v2 << 3) + 40);
             v4 = (uint64_t)v3->vt->vf25;
             if (v4 != (uint64_t)class_1462fc060__vf25) {
                 v5 = ((fn_t)v4)(v3, a2);

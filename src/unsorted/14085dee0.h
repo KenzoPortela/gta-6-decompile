@@ -32,7 +32,6 @@ struct s_14085bca0_32;
 struct s_140753860_32;
 
 int8_t sub_14085e280(struct s_14085e280_0 *a1, void *a2);
-void sub_14085e2e0(struct class_1465382e0 *self, void *a2, void *a3, void *a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

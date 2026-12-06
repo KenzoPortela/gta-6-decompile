@@ -36,7 +36,7 @@ struct s_1410c9b80_0;
 
 extern const uint8_t g_146630c40[];
 
-void sub_1410c9b80(struct s_1410c9b80_0 *a1);
+uint64_t sub_1410c9b80(struct s_1410c9b80_0 *a1);
 int32_t sub_1410c9ca0(uint32_t a1);
 void *sub_1410c9cc0(uint64_t a1, void *a2, uint32_t a3, uint64_t a4);
 

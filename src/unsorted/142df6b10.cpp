@@ -5,10 +5,10 @@
 #include "unsorted/141b7f9e0.h"
 #include "unsorted/142dddbe0.h"
 
-void class_14637d760::vf28(uint64_t a2, struct s_1400ca9a0_35 *a3)
+uint64_t class_14637d760::vf28(uint64_t a2, struct s_1400ca9a0_35 *a3)
 {
     uint64_t v1;
 
     v1 = sub_142dddbe0(a3->f0x28_32);
-    this->vt->vf33(this, v1, 0x547f94f9); return;
+    return this->vt->vf33(this, v1, 0x547f94f9);
 }

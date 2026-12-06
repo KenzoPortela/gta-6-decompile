@@ -3,7 +3,7 @@
 #include "unsorted/140d34a30.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140529da0.h"
-#include "unsorted/140551300.h"
+#include "unsorted/1409cc560.h"
 #include "unsorted/1412eab00.h"
 #include "unsorted/142975870.h"
 #include "unsorted/144da28f0.h"
@@ -26,7 +26,10 @@ int32_t sub_140d34a30(struct s_140d34a30_0 *a1, uint64_t a2)
     v3 = *(ptr_u *)&g_14abb6918;
     v4 = v1 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((~v5 & v3->f0x30_32) != 0 || (v5 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+    if ((~v5 & v3->f0x30_32) != 0) {
+        return v2;
+    }
+    if ((v5 & 0x7fe0000) != (v1 & 0xfffe0000)) {
         return v2;
     }
     v6 = (void *)v3->f0x0_64;

@@ -9,7 +9,7 @@ int8_t sub_143401800(struct s_143401800_0 *a1, void *a2)
     uint128_t local_28;
 
     if (a1 != NULL) {
-        if ((uint8_t)VCALL(a1, 10)(a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 10))(a1)   != 0) {
             v1 = sub_143401860(a1->f0x160_32);
             sub_141a74540(a1, &local_28, (uint32_t)v1, 0);
             *(uint128_t *)a2 = local_28;

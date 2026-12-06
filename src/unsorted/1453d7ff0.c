@@ -26,7 +26,7 @@ int32_t sub_1453d7ff0(struct s_1453d7ff0_0 *a1)
 {
     uint64_t rbx;
     uint32_t v1, v7, v9, v11, v12, v14, v15, v17;
-    uint64_t v2, v5, v19, v20, v21, v22;
+    uint64_t v2, v5, v19, v20, v21, v22, v23;
     struct s_1453d7ff0_32 *v3;
     struct s_1453d8250_0 *v4;
     struct s_1453d7ff0_33 *v6;
@@ -87,18 +87,22 @@ int32_t sub_1453d7ff0(struct s_1453d7ff0_0 *a1)
         if (v9 != 0x1ffff) {
             v10 = *(ptr_u *)&g_14abb6918;
             v11 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)(v9 & 0x1ffff) << 2));
-            if ((~v11 & v10->f0x30_32) == 0 && (v11 & 0x7fe0000) == (v9 & 0xfffe0000) && v10->f0x0_64 != 0) {
-                rbx = 0;
-                return rbx;
+            if ((~v11 & v10->f0x30_32) == 0) {
+                if ((v11 & 0x7fe0000) == (v9 & 0xfffe0000) && v10->f0x0_64 != 0) {
+                    rbx = 0;
+                    return rbx;
+                }
             }
         }
         v12 = v8->f0x50_32;
         if (v12 != 0x1ffff) {
             v13 = *(ptr_u *)&g_14abb6918;
             v14 = *(uint32_u *)(v13->f0x28_64 + ((uint64_t)(v12 & 0x1ffff) << 2));
-            if ((~v14 & v13->f0x30_32) == 0 && (v14 & 0x7fe0000) == (v12 & 0xfffe0000) && v13->f0x0_64 != 0) {
-                v15 = v7;
-                goto L_b32;
+            if ((~v14 & v13->f0x30_32) == 0) {
+                if ((v14 & 0x7fe0000) == (v12 & 0xfffe0000) && v13->f0x0_64 != 0) {
+                    v15 = v7;
+                    goto L_b32;
+                }
             }
         }
         sub_144e40a00(sub_1450bb780(v7), &local_38);
@@ -124,11 +128,12 @@ int32_t sub_1453d7ff0(struct s_1453d7ff0_0 *a1)
             rbx = 0;
             return rbx;
         }
-        if ((uint32_t)sub_1403e34d0(v22 + 0x6860, 13) != 0x9c1a3533) {
+        v23 = sub_1403e34d0(v22 + 0x6860, 13);
+        rbx = (rbx & 0xffffffffffffff00) | 1;
+        if ((uint32_t)v23 != 0x9c1a3533) {
             rbx = 0;
             return rbx;
         }
-        rbx = (rbx & 0xffffffffffffff00) | 1;
         return rbx;
     }
     rbx = (rbx & 0xffffffffffffff00) | 1;

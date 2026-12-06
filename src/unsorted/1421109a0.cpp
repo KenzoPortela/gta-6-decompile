@@ -13,9 +13,9 @@ uint64_t class_1466793a0::vf3(void *a2)
     uint8_t v2;
     uint64_t v3, v4;
 
-    sub_144ea3380(((struct s_1400535c0_34 *)(*(uint64_u *)a2)), 0x10005);
-    sub_144ea3380(((struct s_1400535c0_34 *)(*(uint64_u *)a2)), 0x1000000);
-    sub_144ea3380(((struct s_1400535c0_34 *)(*(uint64_u *)a2)), 0x1000002);
+    sub_144ea3380(*(uint64_u *)a2, 0x10005);
+    sub_144ea3380(*(uint64_u *)a2, 0x1000000);
+    sub_144ea3380(*(uint64_u *)a2, 0x1000002);
     v1 = (struct s_1421109a0_32 *)this->f0x8_64;
     v2 = v1->f0x14_8 & 0xfe;
     if (v2 != 12) {
@@ -30,5 +30,5 @@ uint64_t class_1466793a0::vf3(void *a2)
     } else {
         v4 = 0xc001a;
     }
-    return sub_144ea3380(((struct s_1400535c0_34 *)(*(uint64_u *)a2)), v4);
+    return sub_144ea3380(*(uint64_u *)a2, v4);
 }

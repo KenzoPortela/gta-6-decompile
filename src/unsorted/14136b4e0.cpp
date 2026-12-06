@@ -31,8 +31,8 @@ int32_t sub_14136b510(struct s_14136b510_0 *a1)
     }
     v2 = (struct s_14136b510_33 *)v1->f0x28_64;
     v3 = *(ptr_u *)(v2->f0x28_64 + 16);
-    if (*(int8_t *)(((char *)(v3)) + 849) > -1) {
-        if ((*(uint8_t *)(((char *)(v3)) + 847) & 0x20) == 0) {
+    if (*(int8_t *)(v3 + 849) > -1) {
+        if ((*(uint8_t *)(v3 + 847) & 0x20) == 0) {
             if ((uint8_t)sub_1450e1330(v2, 44) == 0) {
                 v4 = sub_1450e1330(v2, 61);
                 return ((uint64_t)(uint32_t)v4 & 0xffffffffffffff00) | ((uint8_t)v4 ^ 1);

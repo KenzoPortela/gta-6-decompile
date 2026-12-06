@@ -51,7 +51,7 @@ extern const uint8_t g_14672c800[];
 extern const uint8_t g_14672c960[];
 extern const uint8_t g_146734288[];
 
-void class_14672c960__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d26fc0_2 *a3);
+uint64_t class_14672c960__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d26fc0_2 *a3);
 void *sub_144d27090(void *a1, struct s_144d27090_1 *a2);
 
 #ifdef __cplusplus

@@ -6,14 +6,14 @@
 #include "unsorted/14082eeb0.h"
 #include "unsorted/1450cb0e0.h"
 
-void sub_145544670(struct s_145544670_0 *a1, uint32_t a2, uint32_t a3, uint64_t a4)
+uint64_t sub_145544670(struct s_145544670_0 *a1, uint32_t a2, uint32_t a3, uint64_t a4)
 {
     int32_t v1, v5;
-    uint32_t v2, v8;
+    uint32_t v2, v9;
     struct s_145544670_32 *v3;
-    uint64_t v4;
-    void *v6, *v9;
-    struct s_1450cb0e0_0 *v7;
+    uint64_t v4, v7;
+    void *v6, *v10;
+    struct s_1450cb0e0_0 *v8;
 
     v1 = a1->f0x84_32;
     v2 = a2 << 16;
@@ -27,39 +27,44 @@ void sub_145544670(struct s_145544670_0 *a1, uint32_t a2, uint32_t a3, uint64_t 
             if (v5 >= 0) {
                 if (v3->f0x8_32 != (uint32_t)a4) {
                     v6 = (void *)v3 + 8;
+                    v7 = (uint32_t)v1;
                     *(uint32_u *)v6 = a4;
+                } else {
+                    v7 = (uint32_t)v1;
                 }
-                return;
+                return v7;
             }
-            v7 = (struct s_1450cb0e0_0 *)v3->f0x8_64;
-            if (v7 == NULL) {
-                v8 = v5;
+            v8 = (struct s_1450cb0e0_0 *)v3->f0x8_64;
+            if (v8 == NULL) {
+                v9 = v5;
+                v7 = (uint32_t)v1;
             } else {
-                sub_1450cb0e0(v7, (void *)v3 + 8);
-                v8 = v3->f0x4_32;
+                v7 = sub_1450cb0e0(v8, (void *)v3 + 8);
+                v9 = v3->f0x4_32;
                 a4 = (uint32_t)a4;
             }
             v3->f0x8_64 = 0;
-            v3->f0x4_32 = v8 & 0x7fffffff;
+            v3->f0x4_32 = v9 & 0x7fffffff;
             v6 = (void *)v3 + 8;
             *(uint32_u *)v6 = a4;
-            return;
+            return v7;
         continue_14554469d:
             v3 = (void *)v3 + 16;
             v4 = v4 - 1;
         } while (v4 != 0);
     }
     if ((uint32_t)v1 == a1->f0x80_32) {
-        return;
+        return (uint32_t)v1;
     }
+    v7 = (uint64_t)(uint32_t)v1 << 4;
     a1->f0x84_32 = v1 + 1;
-    v9 = (void *)a1 + ((uint64_t)(uint32_t)v1 << 4);
-    *(uint32_u *)(v9 + 136) = v2 | 0xff;
-    *(uint32_u *)(v9 + 140) = a3 & 0x7fffffff;
-    v6 = v9 + 144;
+    v10 = (void *)a1 + v7;
+    *(uint32_u *)(v10 + 136) = v2 | 0xff;
+    *(uint32_u *)(v10 + 140) = a3 & 0x7fffffff;
+    v6 = v10 + 144;
     if (*(uint32_u *)v6 == (uint32_t)a4) {
-        return;
+        return v7;
     }
     *(uint32_u *)v6 = a4;
-    return;
+    return v7;
 }

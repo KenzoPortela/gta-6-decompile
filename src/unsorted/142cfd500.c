@@ -5,7 +5,7 @@
 #include "unsorted/1400b1e90.h"
 #include "unsorted/14014ede0.h"
 
-void sub_142cfd500(void *a1)
+int8_t sub_142cfd500(void *a1)
 {
     void *v1, *v2;
     uint128_t local_18;
@@ -13,8 +13,7 @@ void sub_142cfd500(void *a1)
     v1 = *(ptr_u *)&g_14abb6910;
     v2 = v1 + 8;
     local_18 = ~*(uint128_u *)(v1 + 72) & *(uint128_u *)a1;
-    sub_142cfd530(v2, &local_18);
-    return;
+    return sub_142cfd530(v2, &local_18);
 }
 
 int8_t sub_142cfd530(struct s_142cfd530_0 *a1, struct s_142cfd530_1 *a2)

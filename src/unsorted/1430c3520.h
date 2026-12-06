@@ -11,6 +11,7 @@ extern "C" {
 #define s_1430c3520_41 s_140057c80_38
 #define s_1430c3520_42 s_140080e00_33
 #define s_1430c3830_1 s_1401d36d0_35
+#define s_1430c3870_16 s_1400705e0_33
 #define s_1430c3870_33 s_14003eee0_32
 #define s_1430c3870_36 s_1400705e0_33
 
@@ -64,7 +65,7 @@ extern uint8_t g_14a4a0127;
 extern uint8_t g_14a4a0128;
 
 void sub_1430c3520(struct class_1466503a0 *a1);
-uint64_t sub_1430c3830(void *a1, struct s_1430c3830_1 *a2);
+void sub_1430c3830(void *a1, struct s_1430c3830_1 *a2);
 void sub_1430c3870(struct s_1430c3870_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

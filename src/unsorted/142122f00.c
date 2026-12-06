@@ -22,7 +22,7 @@ void sub_142122f00(struct s_142122f00_0 *a1, void *a2)
     sub_140240750(local_28, &local_20, v2, 1, 0);
     v3 = (struct s_142122f00_35 *)local_20;
     if (v3 != NULL) {
-        if ((uint32_t)VCALL(v3, 6)(v3)   == 18) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3)   == 18) {
             *(uint32_u *)a2 = v3->f0x108_32;
         }
     }

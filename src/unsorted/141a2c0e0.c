@@ -30,7 +30,7 @@ uint64_t sub_141a2c0e0(struct s_141a2c0e0_0 *a1, struct s_141a2c0e0_1 *a2)
                 *(uint32_u *)local_44 = *(uint32_u *)(v3 + 40);
                 *(float_u *)&local_44[4] = v4;
                 *(uint8_t *)&local_44[8] = v5;
-                sub_141a2c1c0(a2, local_44);
+                sub_141a2c1c0(a2, local_44, __noarg);
                 v1 = (struct s_141a2c0e0_32 *)a1->f0x10_64;
                 v6 = v2 + 1;
                 v2 = v6;

@@ -24,7 +24,7 @@ void sub_145b92bd0(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_1476d5be8))->ctor(((void *)("BvhDwdStore")), 16, 1, 0, 7);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_1476d5be8))->ctor("BvhDwdStore", 16, 1, 0, 7);
     *(ptr_u *)&g_1476d5be8 = (void *)&g_1461d1c00;
     *(uint64_u *)&g_1476d5c40 = 0;
     sub_141a625a0();
@@ -38,7 +38,7 @@ void sub_145b92bd0(void)
         v2 = (struct s_1401bd1f0_0 *)&g_1476d5c58;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_145978830(((struct s_1417c8b30_0 *)(&g_1476d5c68)));
+    sub_145978830(&g_1476d5c68);
     *(uint8_t *)&g_1476d5c90 = 0;
     return;
 }

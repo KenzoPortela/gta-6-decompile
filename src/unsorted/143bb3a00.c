@@ -4,8 +4,8 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140003c30.h"
 #include "unsorted/140007210.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14006a130.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1403b4de0.h"
 #include "unsorted/1403d91c0.h"
 #include "unsorted/14044cb70.h"
@@ -102,7 +102,7 @@ int8_t sub_143bb3ba0(uint64_t a1, struct s_143bb3ba0_1 *a2)
     struct s_143bb3ba0_33 *v4;
     struct s_143bb3ba0_34 *v5;
     uint64_t v6, v9, v11, v13, v16, v25, v28;
-    uint8_t v7, v15;
+    uint8_t v7, v15, v29;
     int32_t v8, v10, v12, v14;
     struct s_143bb3ba0_35 *v17;
     struct s_143bb3ba0_36 *v18;
@@ -216,7 +216,7 @@ L_b53:
     v22 = *(uint32_u *)&g_14a9b3f50;
     v23 = sub_14501bc80(sub_14501bc50(local_60), v22);
     sub_14501bda0(a2->f0x308_64, a2->f0x2a45_8, &local_68, a2->f0x2b54_16, a2->f0x2b56_8);
-    v24 = ((uint128_t (*)(FD_ANYARGS))sub_14501bc80)(sub_14501bc50(local_68), v22,   &v25);
+    v24 = sub_14501bc80(sub_14501bc50(local_68), v22,   &v25);
     if (f32_sqrt(f32_fma(as_f32((uint32_t)v24), as_f32((uint32_t)v24), as_f32((uint32_t)v23) * as_f32((uint32_t)v23))) > 0.1f) {
         return 1;
     }
@@ -243,10 +243,11 @@ L_b53:
             v27 = (void *)a2 + ((uint64_t)(uint32_t)sub_140bed810(0xffffffff) << 2);
             sub_14501bda0(a2->f0x308_64, a2->f0x2a45_8, &local_58, *(uint16_u *)(v27 + 0x2a50), *(uint8_t *)(v27 + 0x2a52));
             v28 = sub_1452d2970(sub_14501bc50(local_58), 0, 0.5f, v26);
+            v29 = 1;
             if ((uint8_t)v28 == 0) {
                 return 0;
             }
-            return 1;
+            return v29;
         }
     }
     return 1;

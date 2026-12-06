@@ -14,7 +14,7 @@
 #include "unsorted/144fad5f0.h"
 #include "unsorted/1450efd40.h"
 
-void class_146530210::vf10(struct class_1462f7170 *a2, struct s_140106a40_2 *a3)
+int32_t class_146530210::vf10(struct class_1462f7170 *a2, struct s_140106a40_2 *a3)
 {
     struct class_146530210 *self = this;
     struct class_14667b950 *v1;
@@ -153,6 +153,5 @@ void class_146530210::vf10(struct class_1462f7170 *a2, struct s_140106a40_2 *a3)
     sub_144fad5f0(((struct s_144fad5f0_0 *)(a3)), 2, ((struct s_14002eb40_35 *)(v1)), ((struct s_140118050_0 *)(local_108)), ((uint64_t)(local_148)), v41, v47, 0);
     *(uint128_t *)&local_108[48] = v_fsub32x4(v_shuffle32x4(v_fsub32x4(v_fmuladd32x4(v66, v_shuffle32x4(v61, v61, 0, 0, 0, 0), v_fmuladd32x4(v65, v_shuffle32x4(v60, v60, 0, 0, 0, 0), v_fmuladd32x4(v63, v_shuffle32x4(v59, v59, 0, 0, 0, 0), v64))), v16), v71, 4, 5, 2, 3), v37);
     *(uint128_t *)&local_148[48] = v71;
-    sub_144fad5f0(((struct s_144fad5f0_0 *)(a3)), 3, ((struct s_14002eb40_35 *)(v1)), ((struct s_140118050_0 *)(local_108)), ((uint64_t)(local_148)), v41, v47, 0);
-    return;
+    return sub_144fad5f0(((struct s_144fad5f0_0 *)(a3)), 3, ((struct s_14002eb40_35 *)(v1)), ((struct s_140118050_0 *)(local_108)), ((uint64_t)(local_148)), v41, v47, 0);
 }

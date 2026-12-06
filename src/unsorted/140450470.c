@@ -52,7 +52,7 @@ void sub_1404504d0(int32_t a1, int32_t a2)
         v9 = VCALL(v8, 9)(v8);
         v10 = *(ptr_u *)v7;
         if ((uint8_t)v9 == 0 && v10->f0x10_16 == 0) {
-            if ((uint8_t)VCALL(v10, 8)(v10)   == 0) goto continue_b8;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 8))(v10)   == 0) goto continue_b8;
             v10 = *(ptr_u *)v7;
         }
         VCALL(v10, 6)(v10);

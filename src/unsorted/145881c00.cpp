@@ -17,7 +17,7 @@ void class_1463f9040::vf9(uint64_t a2, uint64_t a3)
     v2 = 0;
     v3 = v1;
     do {
-        v4 = (void *)sub_141aee5e0(*(uint32_u *)(((char *)((void *)this)) + (v2 << 2) + 16));
+        v4 = (void *)sub_141aee5e0(*(uint32_u *)((void *)this + (v2 << 2) + 16));
         if (v4 != NULL) {
             VCALL(v4, 9)(v4, a2, a3);
             v3 = this->f0x38_32;

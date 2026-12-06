@@ -17,5 +17,5 @@ void class_146669180::vf33()
     if (v1 == NULL) {
         return;
     }
-    sub_14541a710(v1->f0x9c_32, ((char *)((void *)this)) + 464, 0); return;
+    sub_14541a710(v1->f0x9c_32, (void *)this + 464, 0); return;
 }

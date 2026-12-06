@@ -34,7 +34,7 @@ void sub_141941a90(struct class_146627e80 *a1, struct class_146627bd0 *a2)
 uint64_t sub_141941b00(struct class_146627820 *a1, uint64_t a2)
 {
     sub_141941b40((void *)a1 + 9744, a2);
-    return ((uint64_t (*)(FD_ANYARGS))sub_141941b30)((void *)a1 + 352);
+    return sub_141941b30((void *)a1 + 352);
 }
 
 void sub_141941b30(struct s_141941b30_0 *a1)
@@ -46,7 +46,7 @@ void sub_141941b30(struct s_141941b30_0 *a1)
 void sub_141941b40(struct s_141941b40_0 *a1, uint64_t a2)
 {
     uint32_t v1;
-    uint64_t v2;
+    uint64_t v2, v4;
     struct s_141941b40_32 *v3;
 
     v1 = a1->f0x14_32;
@@ -59,8 +59,9 @@ void sub_141941b40(struct s_141941b40_0 *a1, uint64_t a2)
         if (v3->f0x8_32 == 7 && v3->f0x18_64 == a2) {
             sub_144862800(v3, 7);
         }
+        v4 = v2 - 1;
         if (v2 == 1) break;
-        v2 = v2 - 1;
+        v2 = v4;
     }
     return;
 }
@@ -77,11 +78,13 @@ void sub_141941b90(uint128_t a1, uint128_t a2)
         return;
     }
     v3 = sub_144e24ec0(v2->f0x8c_16);
-    if (1e-5f >= as_f32((uint32_t)a1) || *(float_u *)v3 > as_f32((uint32_t)a1)) {
-        v4 = (uint32_t)sub_14083e670(v1->f0x3182_8);
-    } else {
-        v4 = 0;
+    if (!(1e-5f >= as_f32((uint32_t)a1))) {
+        if (!(*(float_u *)v3 > as_f32((uint32_t)a1))) {
+            v4 = 0;
+            sub_141941c30(v2, a1, a2, v4); return;
+        }
     }
+    v4 = (uint32_t)sub_14083e670(v1->f0x3182_8);
     sub_141941c30(v2, a1, a2, v4); return;
 }
 
@@ -93,7 +96,7 @@ void sub_141941c30(struct s_141941c30_0 *a1, uint128_t a2, uint128_t a3, uint32_
 
 void sub_141941c50(struct class_146627d10 *a1)
 {
-    void *v1;
+    struct s_140643db0_16 *v1;
     int32_t v2;
     uint8_t local_2c[20];
 
@@ -107,7 +110,7 @@ void sub_141941c50(struct class_146627d10 *a1)
         a1->f0x5c8_8 = 1;
         return;
     }
-    v1 = (void *)sub_140643db0(*(uint64_u *)&g_14ab5cdf8, 0);
+    v1 = (struct s_140643db0_16 *)sub_140643db0(*(uint64_u *)&g_14ab5cdf8, 0);
     if (v1 != NULL) {
         v2 = a1->f0x59c_32;
         if (v2 >= 0) {
@@ -115,7 +118,7 @@ void sub_141941c50(struct class_146627d10 *a1)
             sub_141f74840(v1, local_2c);
         }
         sub_1401773e0(local_2c, 2, a1->f0x598_32, 8);
-        sub_140fce150(v1, local_2c, 0);
+        sub_140fce150(v1, local_2c, 0, 8);
     }
     a1->f0x5c8_8 = 1;
     return;

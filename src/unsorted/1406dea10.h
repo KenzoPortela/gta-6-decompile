@@ -15,14 +15,14 @@ extern "C" {
 #define s_1406dea10_33 s_140001440_34
 #define s_1406dea10_34 s_1400262f0_0
 #define s_1406dea10_36 s_1402a4600_36
-#define s_1406deca0_32 s_140003ab0_36
+#define s_1406deca0_32 s_140001140_32
 #define s_1406deca0_34 s_1400065c0_32
 #define s_1406ded10_32 s_1400065c0_32
 #define s_1406dee50_0 s_1406ded90_0
 #define s_1406defc0_0 s_1406ded90_0
 #define s_1406df260_0 s_1406ded90_0
 #define s_1406dee50_33 s_14003d350_38
-#define s_1406deec0_0 s_1403c1420_32
+#define s_1406deec0_0 s_1403c1420_16
 #define s_1406deec0_32 s_1400682f0_33
 #define s_1406deec0_33 s_140465aa0_0
 #define s_1406defc0_33 s_14000b5b0_33
@@ -180,7 +180,7 @@ struct s_1406dea10_0;
 struct s_1406ded10_0;
 struct s_1406ded90_0;
 struct s_1406ded90_0;
-struct s_1403c1420_32;
+struct s_1403c1420_16;
 struct s_1406deec0_1;
 struct s_1406ded90_0;
 struct s_1406df140_1;

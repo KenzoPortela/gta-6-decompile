@@ -21,11 +21,11 @@ struct class_14625e700 *class_14625e700::ctor_2(struct s_1400016d0_33 *a2, struc
     v2 = a7;
     v3 = a5;
     local_38 = *(uint128_t *)v1;
-    ((struct class_14625e170 *)((struct class_14625e170 *)this))->ctor_2(a2, a3, a4, v3, ((uint64_t)(&local_38)), v2);
-    this->vt = ((struct class_14625e700_vtbl *)((void *)&g_14625e700));
+    ((struct class_14625e170 *)((struct class_14625e170 *)this))->ctor_2(a2, a3, a4, v3, &local_38, v2);
+    this->vt = (void *)&g_14625e700;
     this->f0x10_32 = 141;
     local_48 = *(uint128_t *)v1;
-    sub_140872830(((struct class_14625c0a0 *)(this)), &local_48, a2, a3);
+    sub_140872830(this, &local_48, a2, a3);
     this->f0x140_32 = (uint8_t)sub_141521f50(this) != 0 ? (uint32_t)179 : 128;
     return this;
 }
@@ -41,12 +41,12 @@ struct class_14625e170 *class_14625e170::ctor_2(struct s_1400016d0_33 *a2, struc
 
     v1 = a5;
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = ((struct class_14625e170_vtbl *)((void *)&g_14625e170));
+    this->vt = (void *)&g_14625e170;
     this->f0x130_32 = 0x1ffff;
     if (a4 == NULL) {
         v2 = 0x1ffff;
     } else {
-        v3 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abb6918));
+        v3 = *(ptr_u *)&g_14abb6918;
         v4 = (uint32_t)(((uint64_t)a4 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
         v2 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
     }
@@ -57,7 +57,7 @@ struct class_14625e170 *class_14625e170::ctor_2(struct s_1400016d0_33 *a2, struc
     if (v1 == 0) {
         v7 = 0x1ffff;
     } else {
-        v8 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abb6918));
+        v8 = *(ptr_u *)&g_14abb6918;
         v9 = (uint32_t)((v1 - v8->f0x0_64) / v8->f0x8_32) & 0x1ffff;
         v7 = (*(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2)) & 0xfffe0000) | v9;
     }
@@ -66,7 +66,7 @@ struct class_14625e170 *class_14625e170::ctor_2(struct s_1400016d0_33 *a2, struc
     this->f0x13c_32 = v5;
     this->f0x10_32 = 140;
     local_38 = *(uint128_t *)v6;
-    sub_140872830(((struct class_14625c0a0 *)(this)), &local_38, a2, a3);
+    sub_140872830(this, &local_38, a2, a3);
     if (a3 != NULL) {
         this->f0x138_8 = (uint8_t)sub_141980980(a3, a2);
     }

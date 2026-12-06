@@ -8,8 +8,10 @@
 int32_t sub_1445d9470(struct s_1445d9470_0 *a1, uint64_t a2)
 {
     uint64_t rdi;
-    void *v1, *v2, *v4, *v5, *v7;
+    void *v1, *v4, *v5;
+    struct class_14663bde0 *v2;
     uint64_t v3, v6;
+    struct class_14663bde0 *v7;
 
     if (a1->f0x8_64 >= a2 || a1->f0x18_64 > a2) {
         v1 = (void *)a1->f0x0_64;
@@ -19,7 +21,7 @@ int32_t sub_1445d9470(struct s_1445d9470_0 *a1, uint64_t a2)
     } else {
         v2 = *(ptr_u *)&g_14abcc310;
         v3 = a2 << 1;
-        v4 = (void *)VCALL(v2, 10)(v2, v3 + 2, 0);
+        v4 = (void *)v2->vt->vf10__purecall(v2, v3 + 2, 0);
         if (v4 == NULL) {
             return 0;
         }
@@ -32,7 +34,7 @@ int32_t sub_1445d9470(struct s_1445d9470_0 *a1, uint64_t a2)
             *(uint16_u *)(v4 + v3) = 0;
             if (v6 != 0 && v6 != a1->f0x10_64) {
                 v7 = *(ptr_u *)&g_14abcc310;
-                VCALL(v7, 12)(v7, v6);
+                v7->vt->vf12__purecall(v7, v6);
             }
         }
         a1->f0x0_64 = (uint64_t)v4;

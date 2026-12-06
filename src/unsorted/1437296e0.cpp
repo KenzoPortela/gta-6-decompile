@@ -22,7 +22,7 @@ int8_t class_1464eccd0::vf1(struct s_14004dc20_0 *a2, void *a3)
             sub_14105cf50(v1, &local_28, 1);
             v2 = local_28;
             if (v2 != 0) {
-                sub_144ed0120(a3, this->f0xc_32, ((void *)(v2)));
+                sub_144ed0120(a3, this->f0xc_32, v2);
                 return 1;
             }
         }

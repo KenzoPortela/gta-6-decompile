@@ -10,15 +10,15 @@ extern "C" {
 #define s_1438b7240_33 s_1400016d0_33
 #define s_1438b7420_32 s_1400016d0_33
 #define s_1438b7620_32 s_1400016d0_33
-#define s_1438b70c0_0 s_1401774e0_36
-#define s_1438b71d0_0 s_1401774e0_36
-#define s_1438b7240_0 s_1401774e0_36
 #define s_1438b6ee0_32 s_140001440_32
 #define s_1438b7240_32 s_140001550_32
 #define s_1438b7240_34 s_140003a10_33
 #define s_1438b7240_35 s_1403e6dd0_34
 #define s_1438b72e0_32 s_140003c30_33
 
+#define s_1438b70c0_0 class_1463ca1c0
+#define s_1438b71d0_0 class_1463ca1c0
+#define s_1438b7240_0 class_1463ca1c0
 #define s_1438b6f70_0 class_14651ba00
 #define s_1438b7070_0 class_14651ba00
 #define s_1438b7130_0 class_14651ba00

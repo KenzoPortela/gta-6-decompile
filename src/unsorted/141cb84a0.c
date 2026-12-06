@@ -107,7 +107,7 @@ void sub_141cb84a0(struct s_141cb84a0_0 *a1)
     v18 = v8->f0x19_8;
     v19 = *(uint32_u *)((void *)v8 + v17);
     local_5f8 = v5;
-    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_5f8, v18,   &v20);
+    sub_144e75ec0(&local_5f8, v18,   &v20);
     if ((uint8_t)sub_140057660(v19, (void *)v8 + 88, v20, 0) == 0) {
         return;
     }
@@ -274,9 +274,9 @@ int8_t sub_141cb8b80(struct s_141cb8b80_0 *a1)
 {
     struct s_141cb8b80_32 *v1;
     float v2;
-    void *v3, *v10;
-    uint32_t v4, v5, v6, v11;
-    uint64_t v7, v8, v9;
+    void *v3, *v11;
+    uint32_t v4, v5, v6, v12;
+    uint64_t v7, v8, v9, v10;
     uint128_t local_48;
 
     v1 = (struct s_141cb8b80_32 *)sub_14108d5b0(a1->f0x0_32, 0);
@@ -315,28 +315,29 @@ int8_t sub_141cb8b80(struct s_141cb8b80_0 *a1)
         sub_140b6c9d0(v1);
         return v1 != NULL;
     }
-    v9 = v8 + 16;
+    v9 = v7 + 16;
+    v10 = v8 + 16;
     do {
-        v10 = v3 + v9;
-        sub_144e90390(v1, *(uint32_u *)v10, *(uint32_u *)(v10 + 4));
+        v11 = v3 + v10;
+        sub_144e90390(v1, *(uint32_u *)v11, *(uint32_u *)(v11 + 4));
         if (v5 == v4) {
-            v11 = v4;
+            v12 = v4;
             goto continue_b15;
         }
-        v11 = v5 + 1;
+        v12 = v5 + 1;
         for (;;) {
-            if (v11 >= v4) {
-                if (v11 == v4) {
-                    v11 = v4;
+            if (v12 >= v4) {
+                if (v12 == v4) {
+                    v12 = v4;
                     break;
                 }
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(v3 + (uint64_t)(v11 >> 4) * 144 + (v11 & 0xf)))) break;
-            v11 = v11 + 1;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(v3 + (uint64_t)(v12 >> 4) * 144 + (v12 & 0xf)))) break;
+            v12 = v12 + 1;
         }
     continue_b15:
-        v9 = (uint64_t)(v11 >> 4) * 144 + ((uint64_t)(v11 & 0xf) << 3) + 16;
-        v5 = v11;
-    } while (v9 != v7 + 16);
+        v10 = (uint64_t)(v12 >> 4) * 144 + ((uint64_t)(v12 & 0xf) << 3) + 16;
+        v5 = v12;
+    } while (v10 != v9);
     sub_140b6c9d0(v1);
     return v1 != NULL;
 }

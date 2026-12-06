@@ -18,7 +18,7 @@ uint64_t sub_14249d0f0(uint8_t a1, struct s_14249d0f0_1 *a2, uint32_t a3)
         v1 = v3;
     }
     if (*(uint8_t *)((void *)a2 + v1 + 0x12290) >= a1) {
-        return sub_144ed4660(a2);
+        return sub_144ed4660(a2, a3);
     }
     return v1;
 }

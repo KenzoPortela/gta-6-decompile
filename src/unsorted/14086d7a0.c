@@ -18,7 +18,7 @@ int8_t class_14667f310__vf5(struct class_14667f310 *self, struct s_14086d7a0_1 *
 
     ((uint64_t (*)(FD_ANYARGS))sub_14512ae40)(self->f0x10_64, self->f0x18_16, a2->f0x8_64, 0,   &v1);
     sub_14522d970(a3->f0x0_64, a3->f0x8_32);
-    v2 = (uint32_t)self->vt->vf4__purecall(self);
+    v2 = ((uint32_t (*)(FD_ANYARGS))self->vt->vf4__purecall)(self);
     if (v2 == 1) {
         v3 = self->f0x20_64;
     } else {

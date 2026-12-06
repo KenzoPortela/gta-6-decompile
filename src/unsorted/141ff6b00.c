@@ -10,7 +10,7 @@ int32_t sub_141ff6b00(void *a1, uint32_t a2)
     v1 = (rsi & 0xffffffffffffff00) | 1;
     if ((a2 & 0x810) == 0) {
         if (a1 != NULL) {
-            if ((uint8_t)VCALL(a1, 24)(a1)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 24))(a1)   != 0) {
                 return v1;
             }
         }

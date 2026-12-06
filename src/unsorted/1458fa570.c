@@ -5,7 +5,7 @@
 #include "unsorted/140adf130.h"
 #include "unsorted/1419bf490.h"
 
-void sub_1458fa570(uint64_t a1, struct s_1458fa570_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6)
+uint64_t sub_1458fa570(uint64_t a1, struct s_1458fa570_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
     struct s_1458fa570_32 *v1;
     uint8_t v2, v3;
@@ -22,19 +22,17 @@ void sub_1458fa570(uint64_t a1, struct s_1458fa570_1 *a2, uint64_t a3, uint64_t 
         v3 = v2;
     } else {
         sub_1458fa5e0(&local_18, v1->f0x10_64);
-        v3 = *(uint8_t *)(local_28 + 184);
+        v1 = (struct s_1458fa570_32 *)local_28;
+        v3 = *(uint8_t *)((void *)v1 + 184);
     }
     if ((v3 & 1) != 0) {
-        return;
+        return (uint64_t)v1;
     }
-    sub_1419bf490(local_20, local_18); return;
+    return sub_1419bf490(local_20, local_18);
 }
 
-double sub_1458fa5e0(void *a1, double a2)
+void sub_1458fa5e0(void *a1, double a2)
 {
-    double v1;
-
-    v1 = f64_round_ceil(a2);
-    *(double_u *)a1 = v1;
-    return v1;
+    *(double_u *)a1 = f64_round_ceil(a2);
+    return;
 }

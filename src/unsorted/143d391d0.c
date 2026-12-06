@@ -34,7 +34,7 @@ void sub_143d391d0(struct s_143d391d0_0 *a1, int32_t a2)
     } else {
         v8 = v6;
         for (;;) {
-            if ((uint16_t)VCALL(v2, 129)(v2, (uint32_t)v8)   != 0xffff) break;
+            if (((uint16_t (*)(FD_ANYARGS))VCALL(v2, 129))(v2, (uint32_t)v8)   != 0xffff) break;
             v9 = (uint32_t)v8 + 1;
             if (v7 == (uint16_t)v9) goto L_b11;
             v8 = v9;
@@ -71,7 +71,7 @@ L_b11:
         } else {
             v22 = v20;
             for (;;) {
-                if ((uint16_t)VCALL(v17, 129)(v17, (uint32_t)v22)   != 0xffff) break;
+                if (((uint16_t (*)(FD_ANYARGS))VCALL(v17, 129))(v17, (uint32_t)v22)   != 0xffff) break;
                 v23 = (uint32_t)v22 + 1;
                 if (v21 == (uint16_t)v23) goto L_b22;
                 v22 = v23;

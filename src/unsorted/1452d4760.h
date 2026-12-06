@@ -26,7 +26,7 @@ struct s_144ed87b0_0;
 struct s_1400016d0_33;
 
 void sub_1452d4760(struct s_1452d4760_0 *a1);
-float sub_1452d4d40(struct s_144dc7dd0_0 *a1, void *a2, void *a3);
+void sub_1452d4d40(struct s_144dc7dd0_0 *a1, void *a2, void *a3);
 void sub_1452d4d70(struct s_144dc7dd0_0 *a1, void *a2, void *a3);
 void sub_1452d4e30(struct s_1452d4e30_0 *a1, struct s_1452d4e30_1 *a2, uint32_t a3);
 int8_t sub_1452d4f60(void *a1);

@@ -15,5 +15,5 @@ void sub_142b86670(void *a1)
     }
     v1->f0x1608_64 = 123;
     sub_1404b6840(v1);
-    sub_144d9c130(v1); return;
+    sub_144d9c130(v1, 48); return;
 }

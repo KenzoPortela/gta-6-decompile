@@ -42,7 +42,7 @@ extern uint32_t g_148f05dbc;
 
 int32_t class_1465006f0__vf6(void);
 int32_t sub_143747aa0(uint64_t a1);
-void sub_143747ac0(uint64_t a1, struct s_1437477d0_1 *a2, uint64_t a3, uint64_t a4);
+struct class_1465006f0 *sub_143747ac0(uint64_t a1, struct s_1437477d0_1 *a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

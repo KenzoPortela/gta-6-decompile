@@ -5,8 +5,8 @@
 #include "unsorted/1403c84d0.h"
 #include "unsorted/142fb0350.h"
 
-void class_1463b5c60::vf45()
+uint64_t class_1463b5c60::vf45()
 {
     this->f0x2942_8 = this->f0x2942_8 & 0xfb;
-    ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf45(); return;
+    return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf45();
 }

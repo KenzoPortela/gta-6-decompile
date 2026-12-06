@@ -19,7 +19,7 @@ _Static_assert(sizeof(struct s_140b71940_0) == 2152, "");
 struct class_1462f7170;
 struct s_140b71940_0;
 
-void sub_140b71940(struct s_140b71940_0 *a1);
+uint64_t sub_140b71940(struct s_140b71940_0 *a1);
 
 #ifdef __cplusplus
 }

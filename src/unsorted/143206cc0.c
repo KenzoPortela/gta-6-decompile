@@ -30,7 +30,7 @@ int32_t sub_143206cc0(void *a1, struct s_143206cc0_1 *a2)
     if ((uint8_t)sub_140140130(sub_144e6e9f0(v1), 0xbbe1b626, local_88) == 0 || *(uint32_u *)local_88 == -1) {
         return 0;
     }
-    if ((uint8_t)VCALL(a1, 19)(a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 19))(a1)   != 0) {
         return 0;
     }
     v2 = (struct s_143206cc0_32 *)VCALL(a1, 1)(a1);

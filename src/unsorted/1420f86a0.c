@@ -12,7 +12,7 @@
 
 __regs_t sub_1420f86a0(struct s_1420f86a0_0 *a1)
 {
-    uint64_t v1, v2, v6, v15, v27;
+    uint64_t v1, v2, v6, v15, v27, v30;
     uint32_t v3, v5, v11, v14;
     struct s_1420f86a0_32 *v4;
     void *v7, *v28, *v29;
@@ -55,12 +55,12 @@ __regs_t sub_1420f86a0(struct s_1420f86a0_0 *a1)
             }
         }
     }
-    ((void (*)(FD_ANYARGS))sub_1451e3290)(a1->f0x8_64, 12, (void *)a1 + 1696, v1 | v2, a1, 100, 0xffffffff, 100, v3,   &v7);
+    sub_1451e3290(a1->f0x8_64, 12, (void *)a1 + 1696, v1 | v2, a1, 100, 0xffffffff, 100, v3,   &v7);
     v8 = a1->f0x6e0_f32;
     if (!(v8 > 0.0f)) {
         return __regs(  (uint64_t)v7,   (uint128_t)as_u32(v8));
     }
-    v7 = (void *)((uint64_t (*)(FD_ANYARGS))sub_144da3240)(*(uint64_u *)(a1->f0x8_64 + 64),   &v9);
+    v7 = (void *)sub_144da3240(*(uint64_u *)(a1->f0x8_64 + 64),   &v9);
     v10 = *(ptr_u *)(a1->f0x8_64 + 64);
     if ((v10->f0x680_8 & 8) == 0) {
         v11 = 500;
@@ -96,9 +96,10 @@ __regs_t sub_1420f86a0(struct s_1420f86a0_0 *a1)
             v29 = *(ptr_u *)v28;
             v7 = (void *)VTCALL(v29, 3)(v28, 0x8d5cdab8, v29,   &v9);
         }
-        if (v27 == 24) break;
         v26 = (void *)v26 + 24;
-        v27 = v27 - 24;
+        v30 = v27 - 24;
+        if (v27 == 24) break;
+        v27 = v30;
     }
     return __regs(  (uint64_t)v7,   v9);
 }

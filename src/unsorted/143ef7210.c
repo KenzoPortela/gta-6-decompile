@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/143ef7210.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/1401ea720.h"
 #include "unsorted/1401ef860.h"
 #include "unsorted/140299090.h"
 #include "unsorted/144372950.h"
@@ -21,7 +20,7 @@ int32_t sub_143ef7210(struct s_1401ef860_0 *a1, uint32_t a2)
     return v1;
 }
 
-void sub_143ef7240(struct s_143ef7240_0 *a1)
+int8_t sub_143ef7240(struct s_143ef7240_0 *a1)
 {
     struct s_143ef7240_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -43,5 +42,5 @@ void sub_143ef7240(struct s_143ef7240_0 *a1)
     }
     v6 = sub_143ef7210(v3->f0x10_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }

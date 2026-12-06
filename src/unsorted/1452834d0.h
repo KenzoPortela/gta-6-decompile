@@ -56,7 +56,7 @@ extern uint32_t g_149e4ff80;
 
 void sub_1452834d0(void *a1, struct s_1452834d0_1 *a2, struct class_1461ecb50 *a3);
 void sub_1452836a0(void *a1, void *a2);
-int32_t sub_1452836e0(void *a1, uint32_t a2, void *a3, void *a4, uint64_t a5);
+void sub_1452836e0(void *a1, uint32_t a2, void *a3, void *a4, uint64_t a5);
 void sub_145283bf0(void *a1, uint64_t a2, void *a3, void *a4, uint64_t a5);
 void sub_145284d30(void *a1, void *a2, uint128_t a3, float a4, uint64_t a5, uint64_t a6);
 

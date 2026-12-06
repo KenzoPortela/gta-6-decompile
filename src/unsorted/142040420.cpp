@@ -13,7 +13,7 @@ uint64_t class_1464cf1d0::vf14()
     uint8_t v3;
     uint32_t v4;
 
-    v1 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
+    v1 = *(ptr_u *)&g_14ab56e38;
     if (v1 != NULL) {
         v2 = sub_144ef6280(v1->f0x9c_32);
         if (v2 != 0) {

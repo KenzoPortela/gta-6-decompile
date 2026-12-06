@@ -5,7 +5,9 @@
 
 void sub_145f3ecc0(uint64_t a1, struct s_145f3ecc0_1 *a2)
 {
-    sub_1455f3380(a2->f0x70_64);
-    sub_1455f0050();
+    uint64_t v1;
+
+    sub_1455f3380(a2->f0x70_64,   &v1);
+    sub_1455f0050(v1, a2->f0x88_64, a2->f0x78_64);
     _CxxThrowException(0, 0);
 }

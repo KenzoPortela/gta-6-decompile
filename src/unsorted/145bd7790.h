@@ -22,10 +22,10 @@ struct s_140003fc0_0;
 struct s_1400155c0_1;
 
 void sub_145bd7790(struct s_145bd7790_0 *a1, void *a2);
-uint64_t sub_145bd7950(struct s_145bd7950_0 *a1, void *a2, void *a3);
+void sub_145bd7950(struct s_145bd7950_0 *a1, void *a2, void *a3);
 void sub_145bd79b0(struct s_145bd79b0_0 *a1);
 void sub_145bd7a40(struct s_145bd7a40_0 *a1, uint32_t a2);
-int32_t sub_145bd7b40(struct s_145bd7b40_0 *a1, void *a2);
+void sub_145bd7b40(struct s_145bd7b40_0 *a1, void *a2);
 void sub_145bd7d10(uint32_t a1);
 
 #ifdef __cplusplus

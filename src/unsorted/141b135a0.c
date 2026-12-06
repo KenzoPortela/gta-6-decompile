@@ -21,7 +21,7 @@ void *sub_141b135a0(struct s_141b135a0_0 *a1)
         do {
             v3 = v2 << 3;
             v4 = *(ptr_u *)(a1->f0x8_64 + v3);
-            if ((uint32_t)VCALL(v4, 1)(v4)   == 0) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4)   == 0) {
                 return *(ptr_u *)(a1->f0x8_64 + v3);
             }
             v2 = v2 + 1;

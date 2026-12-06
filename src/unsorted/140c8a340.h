@@ -40,7 +40,7 @@ void sub_140c8a360(void);
 int8_t sub_140c8a400(void);
 void sub_140c8a470(struct s_140c8a470_0 *a1, uint32_t a2);
 void sub_140c8a570(void *a1);
-int8_t sub_140c8aa00(struct s_140c8aa00_0 *a1);
+void sub_140c8aa00(struct s_140c8aa00_0 *a1);
 int32_t sub_140c8aa10(struct s_140c8aa10_0 *a1);
 
 #ifdef __cplusplus

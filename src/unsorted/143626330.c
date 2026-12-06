@@ -15,7 +15,7 @@ void *sub_143626330(uint32_t a1, struct s_143626330_1 *a2, void *a3)
         if (a2->f0x68_32 > v2) {
             v3 = *(ptr_u *)((void *)a2 + ((uint64_t)v2 << 3) + 32);
             if (v3 != NULL) {
-                if ((uint8_t)VCALL(v3, 1)(v3, 0x1cf66632, v1)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0x1cf66632, v1)   != 0) {
                     return v3;
                 }
             }

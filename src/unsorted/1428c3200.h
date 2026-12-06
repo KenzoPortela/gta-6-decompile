@@ -55,21 +55,21 @@ void sub_1428c3230(void);
 void sub_1428c3370(void);
 void sub_1428c3380(void);
 void sub_1428c33e0(void);
-void sub_1428c3480(void);
-void sub_1428c3490(void);
-void sub_1428c34a0(void);
+uint64_t sub_1428c3480(void);
+uint64_t sub_1428c3490(void);
+int32_t sub_1428c34a0(void);
 int32_t sub_1428c34c0(void);
 void sub_1428c3560(void);
-void sub_1428c3580(void);
-void sub_1428c3590(void);
-void sub_1428c35a0(void);
-void sub_1428c35c0(void);
-void sub_1428c35e0(void);
-void sub_1428c3600(void);
-void sub_1428c3620(void);
+uint64_t sub_1428c3580(void);
+uint64_t sub_1428c3590(void);
+uint64_t sub_1428c35a0(void);
+uint64_t sub_1428c35c0(void);
+uint64_t sub_1428c35e0(void);
+uint64_t sub_1428c3600(void);
+uint64_t sub_1428c3620(void);
 void sub_1428c3670(void);
 void sub_1428c3760(void);
-void sub_1428c3780(struct s_1428c3780_0 *a1);
+uint64_t sub_1428c3780(struct s_1428c3780_0 *a1);
 
 #ifdef __cplusplus
 }

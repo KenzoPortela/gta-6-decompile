@@ -21,7 +21,7 @@ extern uint32_t g_146b4d744;
 extern uint32_t g_146b4d748;
 extern uint32_t g_146b4d74c;
 
-float sub_1453f71f0(struct s_1453f71f0_0 *a1, struct s_1453f71f0_1 *a2);
+void sub_1453f71f0(struct s_1453f71f0_0 *a1, struct s_1453f71f0_1 *a2);
 
 #ifdef __cplusplus
 }

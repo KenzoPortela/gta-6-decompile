@@ -80,7 +80,7 @@ extern const uint8_t g_1465ba520[];
 void sub_144259840(struct class_1465bf140 *a1);
 void sub_144259a20(struct class_1465bf140 *a1, struct s_144259a20_1 *a2);
 int8_t sub_144259bd0(struct class_1465bf140 *a1, struct s_144259fd0_1 *a2, void *a3, void *a4);
-uint64_t sub_144259be0(struct class_1465bf140 *a1, void *a2);
+void sub_144259be0(struct class_1465bf140 *a1, void *a2);
 void *sub_144259fa0(void);
 int8_t sub_144259fd0(struct class_1465bf140 *a1, struct s_144259fd0_1 *a2, void *a3, void *a4);
 int8_t sub_14425a5d0(struct class_146647160 *a1, uint8_t a2);
@@ -88,9 +88,9 @@ void sub_14425a5e0(struct class_1465bf140 *a1, void *a2);
 void sub_14425a770(struct class_1465bf140 *a1, struct s_14425a770_1 *a2, struct s_14425a770_1 *a3);
 float sub_14425abe0(struct s_14425abe0_0 *a1, uint32_t a2, struct s_14425abe0_2 *a3, uint32_t a4);
 void sub_14425ac50(struct class_1465bf140 *a1);
-int8_t sub_14425b2a0(struct class_1465bf140 *a1);
+void sub_14425b2a0(struct class_1465bf140 *a1);
 void sub_14425b340(struct class_1465bf140 *a1, void *a2, void *a3, uint8_t a4);
-int8_t sub_14425b4f0(struct class_1465bf140 *a1, void *a2);
+void sub_14425b4f0(struct class_1465bf140 *a1, void *a2);
 
 #ifdef __cplusplus
 }

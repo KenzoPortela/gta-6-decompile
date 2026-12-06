@@ -7,7 +7,7 @@
 struct class_1463ea1e0 *class_1463ea1e0::vf3(uint32_t a2)
 {
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 104);
     }
     return this;
 }

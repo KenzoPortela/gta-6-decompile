@@ -18,10 +18,10 @@ struct class_146500570 *sub_1412bbad0(uint64_t a1, uint64_t a2, uint64_t a3, uin
 struct class_146500570 *class_146500570::ctor(uint64_t a2)
 {
     ((struct class_1465004b0 *)((struct class_1465004b0 *)this))->ctor(8, a2, 0);
-    this->vt = ((struct class_146500570_vtbl *)((void *)&g_146500570));
-    *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
+    this->vt = (void *)&g_146500570;
+    *(uint128_u *)((void *)this + 32) = 0;
     this->f0x30_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 60) = 0;
+    *(uint128_u *)((void *)this + 60) = 0;
     return this;
 }
 

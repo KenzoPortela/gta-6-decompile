@@ -11,7 +11,7 @@ void sub_141b8dc70(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5,
 
     v1 = (void *)g_147c260e0 + (uint64_t)a4 * 464;
     if (*(uint8_t *)v1 == 1) {
-        sub_141b0d9d0(a4);
+        sub_141b0d9d0(a4, 224);
     }
     sub_141b8dcd0(v1, a1, a2, a3, a5, a6); return;
 }

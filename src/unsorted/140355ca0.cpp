@@ -113,7 +113,13 @@ int32_t class_1465f9010__vf11(struct class_1465f9010 *self, uint64_t a2, struct 
             return v12;
         }
         v13 = *(ptr_u *)&g_14ab73aa0;
-        if (v13 == NULL || *(uint64_u *)(((char *)(v13)) + (uint64_t)self->f0x7e_8 * 0x8ad0 + 0x8ab8) == 0) {
+        if (v13 == NULL) {
+            v11 = (uint64_t)local_7c;
+            v12 = *(uint32_u *)local_13c;
+            sub_144de1380(((void *)(v11)));
+            return v12;
+        }
+        if (*(uint64_u *)(((char *)(v13)) + (uint64_t)self->f0x7e_8 * 0x8ad0 + 0x8ab8) == 0) {
             v11 = (uint64_t)local_7c;
             v12 = *(uint32_u *)local_13c;
             sub_144de1380(((void *)(v11)));

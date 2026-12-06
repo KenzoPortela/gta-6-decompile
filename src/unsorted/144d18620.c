@@ -11,14 +11,15 @@
 #include "unsorted/145282af0.h"
 #include "unsorted/1458d7230.h"
 
-void sub_144d18620(struct s_144d18620_0 *a1, struct s_144d18620_1 *a2, uint32_t a3, uint64_t a4)
+int32_t sub_144d18620(struct s_144d18620_0 *a1, struct s_144d18620_1 *a2, uint32_t a3)
 {
+    uint64_t r9;
     struct s_1417f5300_0 *v1;
     void *v2, *v6;
     uint64_t v3, v7;
     struct s_144d18620_34 *v4;
     bool v5;
-    uint32_t v8, v9, v10, v11, v12;
+    uint32_t v8, v9, v10, v11, v12, v13;
     uint8_t local_71;
     uint8_t local_70[48];
 
@@ -32,7 +33,7 @@ void sub_144d18620(struct s_144d18620_0 *a1, struct s_144d18620_1 *a2, uint32_t 
         for (;;) {
             *(uint32_u *)local_70 = 0;
             *(uint64_u *)&local_70[8] = 0;
-            sub_1417f5300(v1, &local_71, v2, a4, local_70);
+            sub_1417f5300(v1, &local_71, v2, r9, local_70);
             if (local_71 != 1) break;
             v4 = *(ptr_u *)&local_70[16];
             v5 = v4 == NULL;
@@ -61,7 +62,7 @@ void sub_144d18620(struct s_144d18620_0 *a1, struct s_144d18620_1 *a2, uint32_t 
             }
         continue_b14:
             if (v3 == 1) goto L_b20;
-            a4 = a4 + 32;
+            r9 = r9 + 32;
             v3 = v3 - 1;
         }
         v10 = *(uint32_u *)local_70;
@@ -83,7 +84,8 @@ L_b20:
             sub_145282af0(a2);
         }
     }
-    a2->f0x0_32 = (a2->f0x0_32 & 0xffffffe0) | 3;
+    v13 = (a2->f0x0_32 & 0xffffffe0) | 3;
+    a2->f0x0_32 = v13;
     a2->f0x10_32 = v12;
-    return;
+    return v13;
 }

@@ -37,7 +37,7 @@ extern uint32_t g_147bc8bc8;
 
 void sub_145bfca10(void);
 void sub_145bfcab0(void);
-int32_t sub_145bfcb00(void);
+void sub_145bfcb00(void);
 void sub_145bfcb60(void);
 void sub_145bfcbe0(void);
 void sub_145bfcc60(void);

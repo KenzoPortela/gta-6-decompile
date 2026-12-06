@@ -7,15 +7,15 @@
 #include "unsorted/144fc9930.h"
 #include "unsorted/144fd8e70.h"
 
-void sub_1422efff0(void)
+struct s_1422f0130_0 *sub_1422efff0(void)
 {
     struct s_1422f0130_0 *v1;
 
-    v1 = (struct s_1422f0130_0 *)sub_144d9c160(104);
+    v1 = (struct s_1422f0130_0 *)sub_144d9c160(104, 8);
     if (v1 != NULL) {
         sub_1422f0130(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1422f0020(uint64_t a1, struct s_1422f0130_0 *a2)
@@ -28,9 +28,9 @@ void sub_1422f0020(uint64_t a1, struct s_1422f0130_0 *a2)
 
 void sub_1422f0030(uint64_t a1, struct s_1422f0030_1 *a2)
 {
-    uint64_t v1, v2, v5, v8, v9;
+    uint64_t v1, v2, v5, v6, v9, v10;
     uint16_t v3;
-    void *v4, *v6, *v7;
+    void *v4, *v7, *v8;
     uint64_t local_30;
 
     sub_141dc0cb0((void *)a2 + 88);
@@ -52,30 +52,31 @@ void sub_1422f0030(uint64_t a1, struct s_1422f0030_1 *a2)
     v3 = a2->f0x42_16;
     if (v3 != 0) {
         v4 = (void *)a2->f0x38_64;
-        v5 = 0;
+        v5 = (uint64_t)v3 * 24;
+        v6 = 0;
         do {
-            v6 = v4 + v5;
-            *(ptr_u *)(v6 + 8) = (void *)&g_14671a010;
-            v7 = *(ptr_u *)(v6 + 16);
-            if (v7 != NULL) {
-                VCALL(v7, 0)(v7, 1);
+            v7 = v4 + v6;
+            *(ptr_u *)(v7 + 8) = (void *)&g_14671a010;
+            v8 = *(ptr_u *)(v7 + 16);
+            if (v8 != NULL) {
+                VCALL(v8, 0)(v8, 1);
             }
-            v5 = v5 + 24;
-        } while ((uint64_t)v3 * 24 != v5);
+            v6 = v6 + 24;
+        } while (v5 != v6);
         if (v4 != NULL) {
             sub_144d9c130(v4);
         }
     }
     if (a2->f0x2a_16 != 0) {
-        v8 = a2->f0x20_64;
-        if (v8 != 0) {
-            sub_144d9c130(v8);
+        v9 = a2->f0x20_64;
+        if (v9 != 0) {
+            sub_144d9c130(v9);
         }
     }
     if (a2->f0x12_16 != 0) {
-        v9 = a2->f0x8_64;
-        if (v9 != 0) {
-            sub_144d9c130(v9);
+        v10 = a2->f0x8_64;
+        if (v10 != 0) {
+            sub_144d9c130(v10);
         }
     }
     return;

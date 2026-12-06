@@ -6,23 +6,24 @@
 #include "unsorted/140eca8d0.h"
 #include "unsorted/144fda6a0.h"
 
-void class_146530160::vf17(struct class_14667b360 *a2, uint32_t a3, float a4, uint64_t a5)
+uint64_t class_146530160::vf17(struct class_14667b360 *a2, uint32_t a3, float a4, uint64_t a5)
 {
-    void *v1, *v3, *v22;
+    void *v1, *v3, *v23;
     struct class_14667b090 *v2;
     uint128_t v4, v5, v6, v7, v8, v9, v11, v12, v13, v15, v16, v18, v19, v20, v21;
     struct s_14207ebd0_32 *v10;
     float v14, v17;
+    uint64_t v22;
     uint128_t local_68;
     uint128_t local_58;
 
     v1 = (void *)a2->f0x70_64;
-    v2 = ((struct class_14667b090 *)(*(ptr_u *)(((char *)(v1)) + ((uint64_t)this->f0x1c_16 << 3))));
+    v2 = *(ptr_u *)(v1 + ((uint64_t)this->f0x1c_16 << 3));
     v3 = *(ptr_u *)v1;
     this->vt->vf16__purecall(this, &local_58);
-    v4 = *(uint128_t *)(((char *)(v3)) + 32);
+    v4 = *(uint128_t *)(v3 + 32);
     v5 = local_58;
-    v6 = v_fsub32x4(v4, *(uint128_u *)(((char *)(v3)) + 48));
+    v6 = v_fsub32x4(v4, *(uint128_u *)(v3 + 48));
     v7 = v_fmin_x86_32x4(v5, v6);
     if (a3 != 1) {
         if (a3 != 2) {
@@ -50,12 +51,12 @@ void class_146530160::vf17(struct class_14667b360 *a2, uint32_t a3, float a4, ui
     v19 = v_fmul32x4(v18, v_shuffle32x4((uint128_t)as_u32(v17), (uint128_t)as_u32(v17), 0, 0, 0, 0));
     v20 = (uint32_t)v19;
     v21 = v_fmin_x86_32x4(v_shuffle32x4(v4, v4, 3, 3, 7, 7), v_fmin_x86_32x4(v_fmin_x86_32x4(v_shuffle32x4(v20, v20, 0, 0, 0, 0), v_shuffle32x4(v19, v19, 1, 1, 5, 5)), v_shuffle32x4(v19, v19, 2, 2, 6, 6)));
-    sub_144fda6a0(v2, &local_68);
+    sub_144fda6a0(v2, &local_68,   &v22);
     if (v_fcmp_ole32x4(0, v21) == 0) {
         v2->f0x2c_32 = 0x3d23d70a;
     } else {
-        v22 = ((char *)((void *)v2)) + 32;
-        *(uint128_t *)v22 = v_shuffle32x4(v21, *(uint128_u *)v22, 4, 5, 6, 3);
+        v23 = (void *)v2 + 32;
+        *(uint128_t *)v23 = v_shuffle32x4(v21, *(uint128_u *)v23, 4, 5, 6, 3);
     }
-    return;
+    return v22;
 }

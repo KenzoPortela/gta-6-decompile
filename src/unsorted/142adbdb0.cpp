@@ -7,9 +7,9 @@
 void class_146324a90::vf5(void *a2)
 {
     uint16_t v1;
-    uint128_t v2, v6;
-    void *v3, *v5;
-    uint64_t v4;
+    uint128_t v2, v7;
+    void *v3, *v6;
+    uint64_t v4, v5;
     uint128_t local_28;
 
     this->vt->vf4(this, &local_28);
@@ -17,16 +17,17 @@ void class_146324a90::vf5(void *a2)
     v2 = v_fsub32x4(*(uint128_t *)a2, local_28);
     if (v1 != 0) {
         v3 = (void *)this->f0x8_64;
-        v4 = 0;
+        v4 = (uint32_t)v1 << 4;
+        v5 = 0;
         do {
-            v5 = ((char *)(v3)) + v4;
-            *(uint128_t *)v5 = v_fadd32x4(v2, *(uint128_u *)v5);
-            v4 = v4 + 16;
-        } while ((uint32_t)v1 << 4 != v4);
+            v6 = v3 + v5;
+            *(uint128_t *)v6 = v_fadd32x4(v2, *(uint128_u *)v6);
+            v5 = v5 + 16;
+        } while (v4 != v5);
     }
-    v6 = v_fmul32x4(v2, v2);
+    v7 = v_fmul32x4(v2, v2);
     this->f0x28_f32 = as_f32((uint32_t)v_shuffle64x2(v2, v2, 1, 2)) + this->f0x28_f32;
-    if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7))) > 0.0f) {
+    if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7))) > 0.0f) {
         sub_141c3aed0(this);
     }
     return;

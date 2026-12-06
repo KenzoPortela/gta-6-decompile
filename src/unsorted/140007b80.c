@@ -11,9 +11,8 @@ int32_t sub_140007b80(struct s_140007b80_0 *a1)
     v1 = a1->f0x0_64;
     for (;;) {
         if ((uint8_t)v1 == 0) {
-            v2 = a1->f0x0_64;
+            v2 = atomic_cas64((uint64_t)a1, v1, v1 + 256);
             v3 = v1 == v2;
-            a1->f0x0_64 = v3 ? v1 + 256 : v2;
             v4 = v3 ? v1 : v2;
             if (v1 != v4) {
                 v1 = v4;
@@ -23,9 +22,8 @@ int32_t sub_140007b80(struct s_140007b80_0 *a1)
             }
         } else {
             v5 = -v1 & v1;
-            v6 = a1->f0x0_64;
+            v6 = atomic_cas64((uint64_t)a1, v1, v5 ^ v1);
             v7 = v1 == v6;
-            a1->f0x0_64 = v7 ? v5 ^ v1 : v6;
             v8 = v7 ? v1 : v6;
             if (v1 == v8) {
                 return 63 - (uint32_t)clz64(v5);

@@ -5,13 +5,13 @@
 void sub_1403a97e0(void)
 {
     int32_t v1, v2, v3, v8;
-    uint64_t v4, v6, v11, v13;
+    uint64_t v4, v6, v11, v13, v15;
     uint32_t v5, v10, v12;
     v256_t v7, v14;
     void *v9;
 
     v1 = *(uint32_u *)&g_14a933ac4;
-    if (__builtin_expect(!!(v1 > 0), 0)) {
+    if (v1 > 0) {
         v2 = 0;
         v3 = v1;
         for (;;) {
@@ -35,7 +35,7 @@ void sub_1403a97e0(void)
         }
     }
     v8 = *(uint32_u *)&g_14a933ac0;
-    if (__builtin_expect(!!(v8 <= 0), 1)) {
+    if (v8 <= 0) {
         return;
     }
     v9 = (void *)(uint64_t)(5546130224 - ((int64_t)v8 << 7));
@@ -55,9 +55,10 @@ void sub_1403a97e0(void)
             *(uint32_u *)&g_14a933ac0 = v12;
             v10 = v12;
         }
-        if ((uint32_t)v11 == 32) break;
         v9 = v9 + 128;
-        v11 = v11 + 1;
+        v15 = v11 + 1;
+        if ((uint32_t)v11 == 32) break;
+        v11 = v15;
     }
     return;
 }

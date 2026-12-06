@@ -37,7 +37,7 @@ void *sub_14006e6b0(struct s_14006e6b0_0 *a1, uint32_t a2)
         }
     }
     v7 = (struct s_144863340_0 *)a1->f0x388_64;
-    if (__builtin_expect(!!(v7 != NULL), 0)) {
+    if (v7 != NULL) {
         v3 = (void *)sub_144863340(v7, a2);
         if (v3 != NULL) {
             return v3;
@@ -80,7 +80,7 @@ void *sub_14006e770(uint32_t a1)
 
 uint64_t sub_14006e7c0(uint32_t a1)
 {
-    uint32_t v1;
+    int32_t v1;
     void *v2;
     uint64_t v3;
 

@@ -21,9 +21,9 @@ struct s_143ce4f30_0;
 struct s_143ce4fd0_0;
 
 void sub_143ce4f20(uint64_t a1, uint64_t a2);
-void sub_143ce4f30(struct s_143ce4f30_0 *a1);
+uint64_t sub_143ce4f30(struct s_143ce4f30_0 *a1);
 void sub_143ce4fc0(uint64_t a1, uint64_t a2);
-void sub_143ce4fd0(struct s_143ce4fd0_0 *a1);
+uint64_t sub_143ce4fd0(struct s_143ce4fd0_0 *a1);
 
 #ifdef __cplusplus
 }

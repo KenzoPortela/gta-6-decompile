@@ -16,5 +16,5 @@ uint64_t sub_144eacc80(void)
     if (v1 != (uint64_t)sub_1400661e0) {
         return ((fn_t)v1)(sub_1400661e0);
     }
-    return sub_1400661e0();
+    return sub_1400661e0(224);
 }

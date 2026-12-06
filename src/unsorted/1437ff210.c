@@ -3,7 +3,7 @@
 #include "unsorted/1437ff210.h"
 #include "unsorted/140001000.h"
 #include "unsorted/1400b28f0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/140e5eee0.h"
 #include "unsorted/141074e60.h"
@@ -16,11 +16,11 @@
 
 void sub_1437ff210(struct s_1437ff210_0 *a1, void *a2, uint32_t a3)
 {
-    struct s_1437ff210_32 *v1, *v5;
+    struct s_1437ff210_33 *v1, *v5;
     int32_t v2;
     uint64_t v3, v4, v8, v9, v11;
     struct s_144ef3fe0_0 *v6;
-    struct s_1437ff210_33 *v7;
+    struct s_1437ff210_32 *v7;
     uint32_t v10, v13;
     float v12;
     uint8_t local_88[16];
@@ -29,7 +29,7 @@ void sub_1437ff210(struct s_1437ff210_0 *a1, void *a2, uint32_t a3)
     if (*(uint64_u *)a2 == 0) {
         *(uint64_u *)a2 = sub_140aeb590(0, 10, &g_14abc47d8);
     }
-    v1 = (struct s_1437ff210_32 *)a1->f0x10_64;
+    v1 = (struct s_1437ff210_33 *)a1->f0x10_64;
     if (v1 == NULL) {
         return;
     }
@@ -42,7 +42,7 @@ void sub_1437ff210(struct s_1437ff210_0 *a1, void *a2, uint32_t a3)
     *(uint64_u *)&local_78[16] = v3;
     v4 = 0;
     do {
-        v5 = (struct s_1437ff210_32 *)a1->f0x10_64;
+        v5 = (struct s_1437ff210_33 *)a1->f0x10_64;
         if (a3 != 0) {
             if ((uint32_t)sub_144dc06c0(*(uint32_u *)((void *)v5 + v4 + 48)) > a3) goto continue_b16;
         }
@@ -71,7 +71,7 @@ void sub_1437ff210(struct s_1437ff210_0 *a1, void *a2, uint32_t a3)
                     v13 = f32_to_i64_trunc(v12 + v12);
                     v11 = (v10 == v13) + v13;
                 }
-                v7 = (struct s_1437ff210_33 *)sub_140aeb590(v10, v11, v7->f0x20_64);
+                v7 = (struct s_1437ff210_32 *)sub_140aeb590(v10, v11, v7->f0x20_64);
                 sub_1410752f0(v7, *(uint64_u *)a2);
             }
             sub_140e5eee0(v7, local_88);

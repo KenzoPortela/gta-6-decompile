@@ -9,14 +9,14 @@ extern "C" {
 #define s_140a94880_34 s_140005a50_0
 #define s_140a94880_35 s_14000b0e0_35
 #define s_140a94880_36 s_14000b0e0_35
-#define s_140a94880_37 s_1400044d0_32
+#define s_140a94880_37 s_1400044d0_16
 #define s_140a94880_38 s_14000b0e0_35
 #define s_140a94eb0_1 s_14004cb50_0
 #define s_140a94eb0_32 s_14076f010_32
 #define s_140a94eb0_34 s_140005a50_0
 #define s_140a94eb0_35 s_14000b0e0_35
 #define s_140a94eb0_36 s_14000b0e0_35
-#define s_140a94eb0_37 s_1400044d0_32
+#define s_140a94eb0_37 s_1400044d0_16
 #define s_140a94eb0_38 s_14000b0e0_35
 
 struct s_140a94880_1 {

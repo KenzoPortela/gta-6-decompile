@@ -6,12 +6,12 @@
 #include "unsorted/14513cab0.h"
 #include "unsorted/14537f610.h"
 
-struct class_146681c30 *class_146681c30::ctor()
+struct class_146681c30 *class_146681c30::ctor(uint64_t x1)
 {
     uint128_t v1;
     void *v2;
 
-    ((struct class_146681970 * (*)(FD_ANYARGS))class_146681970__ctor_3)((struct class_146681970 *)this,   &v1);
+    ((struct class_146681970 *)((struct class_146681970 *)this))->ctor_3((uint64_t)(&v1));
     this->vt = ((struct class_146681c30_vtbl *)((void *)&g_146681c30));
     this->f0x216_8 = this->f0x216_8 & 0xef;
     sub_14513ccb0(((struct s_1409d8bb0_32 *)(((char *)((void *)this)) + 528)), 0);

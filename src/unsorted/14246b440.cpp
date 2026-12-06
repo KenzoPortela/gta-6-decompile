@@ -39,8 +39,8 @@ void sub_14246b4e0(struct class_1466e56c0 *a1, uint32_t a2, void *a3, struct s_1
     uint128_t local_48;
     uint128_t local_38;
 
-    sub_144f92f10(((struct s_140d885d0_0 *)(local_58)), ((void *)(a5)));
-    v1 = (struct s_14246b4e0_32 *)sub_145042180(((struct s_140d885d0_0 *)(local_58)));
+    sub_144f92f10(local_58, a5);
+    v1 = (struct s_14246b4e0_32 *)sub_145042180(local_58);
     if (v1 == NULL || v1->f0xc_32 < 2) {
         local_48 = *(uint128_t *)a3;
         sub_14246b440(a1, a2, &local_48, a4);
@@ -48,6 +48,6 @@ void sub_14246b4e0(struct class_1466e56c0 *a1, uint32_t a2, void *a3, struct s_1
         local_38 = *(uint128_t *)a3;
         sub_14246b490(a1, a2, &local_38, a4);
     }
-    sub_1450422a0(((struct s_140d885d0_0 *)(local_58)));
+    sub_1450422a0(local_58);
     return;
 }

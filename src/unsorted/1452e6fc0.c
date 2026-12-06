@@ -9,8 +9,8 @@ int8_t sub_1452e6fc0(struct s_1452e6fc0_0 *a1, void *a2)
     int32_t v1;
     struct s_1452e6fc0_32 *v2;
     uint32_t v3, v4;
-    uint64_t v5;
-    void *v6;
+    uint64_t v5, v6;
+    void *v7;
 
     v1 = a1->f0x300_32;
     if (v1 < 1) {
@@ -22,16 +22,17 @@ int8_t sub_1452e6fc0(struct s_1452e6fc0_0 *a1, void *a2)
     if (a1->f0x0_32 == v4) {
         return 1;
     }
-    v5 = 0;
-    v6 = (void *)a1 + 12;
+    v5 = (int64_t)v1 - 1;
+    v6 = 0;
+    v7 = (void *)a1 + 12;
     for (;;) {
-        if ((uint64_t)((int64_t)v1 - 1) == v5) {
-            v5 = v1;
+        if (v5 == v6) {
+            v6 = v1;
             break;
         }
-        v5 = v5 + 1;
-        if (*(uint32_u *)v6 == v4) break;
-        v6 = v6 + 12;
+        v6 = v6 + 1;
+        if (*(uint32_u *)v7 == v4) break;
+        v7 = v7 + 12;
     }
-    return v5 < (uint64_t)v1;
+    return v6 < (uint64_t)v1;
 }

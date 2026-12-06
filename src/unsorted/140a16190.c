@@ -4,9 +4,9 @@
 #include "unsorted/140001000.h"
 #include "unsorted/144eb14c0.h"
 
-uint64_t sub_140a16190(void *a1, struct s_144eb41a0_0 *a2)
+void *sub_140a16190(void *a1, struct s_144eb41a0_0 *a2)
 {
-    uint64_t v1;
+    void *v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11;
     uint8_t local_38[32];
 
@@ -14,7 +14,7 @@ uint64_t sub_140a16190(void *a1, struct s_144eb41a0_0 *a2)
     *(uint64_u *)&local_38[8] = 0x7f7fffff7f7fffff;
     *(uint64_u *)&local_38[16] = 0xff7fffffff7fffff;
     *(uint64_u *)&local_38[24] = 0xff7fffffff7fffff;
-    v1 = sub_144eb41a0(a2, local_38, 1);
+    v1 = (void *)sub_144eb41a0(a2, local_38, 1);
     v2 = *(uint128_t *)((void *)a2 + 112);
     v3 = v_fmul32x4(v_fadd32x4(*(uint128_t *)&local_38[16], *(uint128_u *)local_38), u128(0x3f0000003f000000, 0x3f0000003f000000));
     v4 = (uint32_t)v3;

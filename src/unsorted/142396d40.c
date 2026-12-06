@@ -26,8 +26,8 @@ void sub_142396d90(struct s_142396d90_0 *a1, uint32_t a2, uint32_t a3)
 {
     struct s_142396d40_0 *v1;
 
-    if ((uint32_t)VCALL(a1, 15)(a1)   > a2) {
-        if ((uint32_t)VCALL(a1, 15)(a1)   > a2) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 15))(a1)   > a2) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 15))(a1)   > a2) {
             v1 = *(ptr_u *)(a1->f0x20_64 + ((uint64_t)a2 << 3));
             sub_142396d40(v1, a3, sub_140787a40()); return;
         }

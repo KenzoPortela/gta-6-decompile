@@ -17,8 +17,8 @@ int8_t class_14641c040::vf21()
     struct s_14092b1a0_33 *v3;
     struct s_14092b1a0_34 *v4;
     struct s_14092b1a0_35 *v5;
-    uint128_t v6, v9, v13, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26;
-    float v7, v8, v10, v11, v12;
+    uint128_t v6, v9, v11, v13, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26;
+    float v7, v8, v10, v12;
     uint128_t local_b8;
     uint128_t local_a8;
 
@@ -32,19 +32,19 @@ int8_t class_14641c040::vf21()
     v8 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v7), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v9 = fmodf(v8 + v7, 6.2831855f);
     v10 = as_f32((uint32_t)v9) - v8;
+    v11 = v_select32x4(insert128(v9, (uint32_t)-(int32_t)(v10 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v9, as_u32(v10), 0, 32));
     if ((uint8_t)sub_140920e90(v1) != 0) {
-        v11 = 0.9f;
+        v12 = 0.9f;
     } else if (v4 == NULL || v4->f0x18_64 == 0) {
         if (v5 == NULL || (v5->f0x2030_8 & 2) == 0) {
-            v11 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)!(this->f0x60_f32 <= 0.6f), u128(0x3f2666663f266666, 0x3f2666663f266666), u128(0x3f6b851f3f6b851f, 0x3f6b851f3f6b851f)));
+            v12 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)!(this->f0x60_f32 <= 0.6f), u128(0x3f2666663f266666, 0x3f2666663f266666), u128(0x3f6b851f3f6b851f, 0x3f6b851f3f6b851f)));
         } else {
-            v11 = 0.78f;
+            v12 = 0.78f;
         }
     } else {
-        v11 = 0.27f;
+        v12 = 0.27f;
     }
-    v12 = as_f32((uint32_t)v_select32x4(insert128(v9, (uint32_t)-(int32_t)(v10 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v9, as_u32(v10), 0, 32)));
-    if (v11 > f32_max_x86(as_f32(as_u32(v12) ^ 0x80000000), v12)) {
+    if (v12 > f32_max_x86(as_f32((uint32_t)v11 ^ 0x80000000), as_f32((uint32_t)v11))) {
         v13 = *(uint128_t *)(((char *)((void *)this)) + 48);
         v14 = (struct s_14092b1a0_32 *)this->f0x58_64;
         v15 = v_fsub32x4(*(uint128_t *)(((char *)((void *)this)) + 64), v13);

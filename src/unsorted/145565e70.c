@@ -19,7 +19,7 @@ uint64_t sub_145565e70(struct s_145565e70_0 *a1, void *a2)
     } else {
         v4 = (uint32_t)sub_144d9ed20(a1->f0x83_8, a1->f0x84_8) - 1;
         if (v4 <= 2) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_144d9edb0)(*(uint32_u *)(*(uint64_u *)(g_146208618 + ((uint64_t)v4 << 3)) + 8), a2, v1);
+            return sub_144d9edb0(*(uint32_u *)(*(uint64_u *)(g_146208618 + ((uint64_t)v4 << 3)) + 8), a2, v1);
         }
         v3 = v4;
     }

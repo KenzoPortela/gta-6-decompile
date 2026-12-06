@@ -20,7 +20,7 @@ extern uint8_t g_148012678[];
 extern uint32_t g_148012680;
 
 int32_t sub_143205a10(struct s_143205a10_0 *a1, float a2);
-void sub_143205e20(void);
+uint64_t sub_143205e20(void);
 
 #ifdef __cplusplus
 }

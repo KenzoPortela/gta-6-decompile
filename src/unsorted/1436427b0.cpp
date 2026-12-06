@@ -6,23 +6,25 @@
 #include "unsorted/145869010.h"
 #include "unsorted/145953540.h"
 
-void class_14647e150::vf1(void *a2)
+uint64_t class_14647e150::vf1(void *a2)
 {
-    uint128_t v1;
-    void *v2;
+    uint64_t v1;
+    uint128_t v2;
+    void *v3;
     uint64_t local_40;
     uint8_t local_38[32];
 
-    if ((uint8_t)this->vt->vf2(this)   != 0) {
-        v1 = *(uint128_t *)(((char *)((void *)this)) + 16);
+    v1 = this->vt->vf2(this);
+    if ((uint8_t)v1 != 0) {
+        v2 = *(uint128_t *)((void *)this + 16);
         *(ptr_u *)local_38 = (void *)&g_146681060;
-        *(uint128_t *)&local_38[16] = v1;
+        *(uint128_t *)&local_38[16] = v2;
         sub_145869010(&local_40, local_38);
-        sub_14595bdb0(a2, ((void *)(local_40)));
-        v2 = (void *)local_40;
-        if (v2 != NULL) {
-            VCALL(v2, 0)(v2, 1);
+        v1 = sub_14595bdb0(a2, local_40);
+        v3 = (void *)local_40;
+        if (v3 != NULL) {
+            v1 = VCALL(v3, 0)(v3, 1);
         }
     }
-    return;
+    return v1;
 }

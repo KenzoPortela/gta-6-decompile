@@ -19,8 +19,11 @@ void *sub_144fe8890(struct s_144fe8890_0 *a1, uint32_t a2)
         v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a2 >> 17) & 0x1f) << 3));
         if (v2 != NULL) {
             v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v1 << 2));
-            if (((v3 >> 17) & 0x3ff) == a2 >> 22 && (v4 = v2->f0x30_32, (v3 & v4) == v4) && v2->f0x0_64 != 0) {
-                return sub_144de7c70(a2);
+            if (((v3 >> 17) & 0x3ff) == a2 >> 22) {
+                v4 = v2->f0x30_32;
+                if ((v3 & v4) == v4 && v2->f0x0_64 != 0) {
+                    return sub_144de7c70(a2);
+                }
             }
         }
     }

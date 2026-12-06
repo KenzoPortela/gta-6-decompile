@@ -6,15 +6,18 @@
 #include "unsorted/140203d10.h"
 #include "unsorted/141bdcd40.h"
 
-void sub_145a2e7d0(void *a1, struct s_145a2e7d0_1 *a2)
+int32_t sub_145a2e7d0(void *a1, struct s_145a2e7d0_1 *a2)
 {
-    sub_145a2e7e0(a1 + 316, a2->f0x10_32); return;
+    return sub_145a2e7e0(a1 + 316, a2->f0x10_32);
 }
 
-void sub_145a2e7e0(struct s_140203db0_0 *a1, uint32_t a2)
+int32_t sub_145a2e7e0(struct s_140203db0_0 *a1, uint32_t a2)
 {
-    if ((uint8_t)sub_140203db0(a1) == 0) {
-        return;
+    uint64_t v1;
+
+    v1 = sub_140203db0(a1);
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
-    sub_141bdcd40(a1, a2); return;
+    return sub_141bdcd40(a1, a2);
 }

@@ -37,11 +37,8 @@ int8_t sub_1441c3360(void *a1, void *a2, struct class_1465b50a0 *a3)
     return v15;
 }
 
-uint128_t sub_1441c3490(void *a1, void *a2, void *a3)
+void sub_1441c3490(void *a1, void *a2, void *a3)
 {
-    uint128_t v1;
-
-    v1 = v_fsub32x4(*(uint128_t *)a2, *(uint128_u *)a1);
-    *(uint128_t *)a3 = v1;
-    return v1;
+    *(uint128_t *)a3 = v_fsub32x4(*(uint128_t *)a2, *(uint128_u *)a1);
+    return;
 }

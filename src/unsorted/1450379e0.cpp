@@ -6,16 +6,19 @@
 #include "unsorted/1404b8210.h"
 #include "unsorted/144efdc80.h"
 
-void class_14668b920::vf5(struct s_140111490_0 *a2)
+uint64_t class_14668b920::vf5(struct s_140111490_0 *a2)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3, v5;
+    uint8_t v4;
     uint8_t local_28[28];
 
-    sub_144efdc80(((struct s_140311890_0 *)(((char *)((void *)this)) + 64)), ((struct s_1408661b0_32 *)(local_28)), 1.0f);
-    v1 = *(uint64_u *)local_28;
-    v2 = *(uint64_u *)&local_28[8];
-    if (((v2 != 0) & (v1 != 0)) == 1) {
-        sub_14017eb60(a2, *(uint32_u *)&local_28[24], v1, v2); return;
+    v1 = sub_144efdc80((void *)this + 64, local_28, 1.0f);
+    v2 = *(uint64_u *)local_28;
+    v3 = *(uint64_u *)&local_28[8];
+    v4 = v2 != 0;
+    v5 = (v1 & 0xffffffffffffff00) | v4;
+    if (((v3 != 0) & v4) == 1) {
+        return sub_14017eb60(a2, *(uint32_u *)&local_28[24], v2, v3);
     }
-    return;
+    return v5;
 }

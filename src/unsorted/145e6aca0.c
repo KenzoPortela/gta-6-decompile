@@ -98,9 +98,9 @@ void sub_145e6aca0(struct class_1466605f0 *a1)
     sub_1453aaed0(&local_3a, v12);
     v15 = sub_1453aaea0(v14->f0x4a8_64, v14->f0x4b0_16, 98, local_3a);
     if ((uint32_t)v15 != 0) {
-        v16 = sub_144dc06d0((uint32_t)v15, *(uint32_u *)&g_14abbef40);
+        v16 = sub_144dc06d0((uint32_t)v15, *(uint32_u *)&g_14abbef40, 98);
         if ((uint32_t)v16 < *(uint32_u *)&g_14a94b128) {
-            if ((uint8_t)sub_142d4fce0(v1, v13) != 0) {
+            if ((uint8_t)sub_142d4fce0(v1, v13, 98)   != 0) {
                 sub_1453aaed0(&local_39, v1->f0x9c_32);
                 sub_140733e00((void *)v14 + 1192, 98, local_39, 0);
             }

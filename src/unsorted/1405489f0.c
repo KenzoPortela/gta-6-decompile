@@ -4,9 +4,8 @@
 #include "unsorted/140548a60.h"
 #include "unsorted/144f8c4b0.h"
 
-uint128_t sub_1405489f0(void)
+void sub_1405489f0(void)
 {
-    uint128_t v1;
     uint128_t local_28;
     uint128_t local_18;
 
@@ -22,7 +21,6 @@ uint128_t sub_1405489f0(void)
         }
     }
     *(uint128_t *)&g_147c32920 = local_18;
-    v1 = local_28;
-    *(uint128_t *)&g_147c32930 = v1;
-    return v1;
+    *(uint128_t *)&g_147c32930 = local_28;
+    return;
 }

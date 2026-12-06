@@ -105,7 +105,7 @@ int32_t sub_140caedb0(struct s_140caedb0_0 *a1, uint128_t a2, struct s_140caedb0
 int32_t sub_140caf030(struct s_140caf100_0 *a1, struct s_140caf030_1 *a2, uint8_t a3, uint8_t a4);
 int32_t sub_140caf0f0(void);
 int32_t sub_140caf100(struct s_140caf100_0 *a1, struct s_140caf100_1 *a2);
-int32_t sub_140caf270(struct s_140caf270_0 *a1, uint32_t a2, uint64_t a3);
+void sub_140caf270(struct s_140caf270_0 *a1, uint8_t a2, uint64_t a3);
 void sub_140caf4d0(struct s_140caf4d0_0 *a1, void *a2, struct s_140caf4d0_2 *a3);
 void sub_140caf760(struct s_140caf760_0 *a1, uint32_t a2);
 

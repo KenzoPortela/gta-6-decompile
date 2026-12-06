@@ -3,7 +3,7 @@
 #include "unsorted/145edeb90.h"
 #include "unsorted/14013b5a0.h"
 
-float sub_145edeb90(uint8_t a1)
+void sub_145edeb90(uint8_t a1)
 {
     uint32_t v1;
 
@@ -14,5 +14,5 @@ float sub_145edeb90(uint8_t a1)
         v1 = 0x3f800000;
     }
     *(uint32_u *)&g_146b520b8 = v1;
-    return as_f32(v1);
+    return;
 }

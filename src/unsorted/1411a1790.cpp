@@ -7,6 +7,7 @@
 #include "unsorted/140051960.h"
 #include "unsorted/140086830.h"
 #include "unsorted/1400b28f0.h"
+#include "unsorted/1401d85a0.h"
 #include "unsorted/1406d3150.h"
 #include "unsorted/140a21470.h"
 #include "unsorted/140d1c240.h"
@@ -31,8 +32,8 @@ int32_t class_14650be00::vf5(struct s_140086830_43 *a2)
     struct s_140d1c240_0 *v13;
 
     v1 = a2->f0x8_8;
-    v2 = ((struct s_1406d3150_0 *)(*(ptr_u *)a2->f0x0_64));
-    v3 = ((uint64_t)(sub_1411a1870(v2, v1)));
+    v2 = *(ptr_u *)a2->f0x0_64;
+    v3 = sub_1411a1870(v2, v1);
     v4 = (rbx & 0xffffffffffffff00) | 2;
     if (v3 == 0) {
         return v4;

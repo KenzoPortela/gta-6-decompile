@@ -5,9 +5,9 @@
 #include "unsorted/140b96aa0.h"
 #include "unsorted/1425f5370.h"
 
-float sub_1428f8850(struct s_1428f8850_0 *a1)
+void sub_1428f8850(struct s_1428f8850_0 *a1)
 {
-    float v1, v3, v4, v5, v6, v7, v9;
+    float v1, v3, v4, v5, v6, v7;
     uint64_t v2;
     uint128_t v8;
 
@@ -25,7 +25,6 @@ float sub_1428f8850(struct s_1428f8850_0 *a1)
     v7 = (v6 - v1) * v4;
     *(uint32_u *)&g_147659958 = (uint32_t)~(int32_t)-(int32_t)(v7 < 0.0f) & as_u32(f32_min_x86(1.0f, v7));
     v8 = exp2f((uint128_t)as_u32(v3) ^ u128(0x8000000080000000, 0x8000000080000000));
-    v9 = as_f32((uint32_t)v8) * a1->f0x1c8_f32;
-    *(float_u *)(g_14765995c + v2) = v9;
-    return v9;
+    *(float_u *)(g_14765995c + v2) = as_f32((uint32_t)v8) * a1->f0x1c8_f32;
+    return;
 }

@@ -13,15 +13,15 @@ void sub_14034c5b0(struct s_14034c5b0_0 *a1, uint16_t a2)
 {
     uint64_t v1, v2;
     uint8_t v3;
+    uint32_t v4;
 
     if (a2 <= 2047) {
         v1 = (uint64_t)a2 * 1696;
         sub_140681600(a1->f0x0_64 + v1);
         v2 = a1->f0x0_64 + v1 + 1686;
-        v3 = *(uint8_t *)v2;
-        *(uint8_t *)v2 = 0;
+        v3 = atomic_xchg8(v2, 0);
         if (v3 != 0) {
-            a1->f0x10_32 = a1->f0x10_32 - 1;
+            v4 = atomic_add32((uint64_t)&a1->f0x10_32, 0xffffffff);
         }
     }
     return;

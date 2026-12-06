@@ -16,7 +16,7 @@ uint64_t class_1466264d0::vf3()
         }
     }
     v3 = (void *)this->f0x580_64;
-    if (__builtin_expect(!!(v3 == NULL), 0)) {
+    if (v3 == NULL) {
         return 0;
     }
     return VCALL(v3, 3)(v3);

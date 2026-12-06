@@ -93,10 +93,10 @@ void sub_143c25640(struct s_143c25640_0 *a1, struct s_143c25640_1 *a2)
         v10 = v9 != 0;
         v11 = v9;
     } else {
+        v10 = 1;
         if (v9 != v8) {
             *(uint32_u *)&local_1c8[136] = v8;
         }
-        v10 = 1;
         v11 = v8;
     }
     if (v4 == 0 && *(uint32_u *)&local_1c8[112] == 0 && v10 == 0 && *(uint32_u *)&local_1c8[160] == 0) {

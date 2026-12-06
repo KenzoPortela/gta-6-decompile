@@ -8,17 +8,20 @@ extern "C" {
 #define s_1428e8c30_1 s_140004430_0
 #define s_1428e9220_40 s_140004430_0
 #define s_1428e9490_1 s_140004430_0
+#define s_1428e9490_32 s_140004430_0
+#define s_1428e9490_33 s_140004430_0
 #define s_1428e9780_0 s_140004430_0
+#define s_1428e9780_32 s_140004430_0
 #define s_1428e9960_0 s_140004430_0
+#define s_1428e9960_32 s_140004430_0
 #define s_1428e9b40_1 s_140004430_0
 #define s_1428ea010_0 s_140004430_0
+#define s_1428ea010_16 s_140004430_0
 #define s_1428ea010_35 s_140004430_0
 #define s_1428ea3c0_0 s_140004430_0
+#define s_1428ea3c0_16 s_140004430_0
 #define s_1428ea3c0_35 s_140004430_0
 #define s_1428eabf0_35 s_140004430_0
-#define s_1428e9490_33 s_140006660_38
-#define s_1428ea010_36 s_140006660_38
-#define s_1428ea3c0_36 s_140006660_38
 #define s_1428e9490_34 s_140032520_35
 #define s_1428e8a50_32 s_140032520_39
 #define s_1428e8a50_33 s_140032520_39
@@ -29,8 +32,6 @@ extern "C" {
 #define s_1428e8c30_39 s_140032520_39
 #define s_1428e9120_34 s_140032520_39
 #define s_1428e9220_35 s_140032520_39
-#define s_1428e9780_32 s_140032520_39
-#define s_1428e9960_32 s_140032520_39
 #define s_1428e9b40_34 s_140032520_39
 #define s_1428e9b40_36 s_140032520_39
 #define s_1428e9b40_38 s_140032520_39
@@ -39,7 +40,6 @@ extern "C" {
 #define s_1428eabf0_36 s_140032520_39
 #define s_1428e9220_33 s_1407a0610_0
 #define s_1428e9ee0_32 s_1407a0610_0
-#define s_1428e9490_32 s_140862790_36
 #define s_1428e8500_0 s_14123aee0_0
 #define s_1428e8870_33 s_141565b50_1
 #define s_1428e8c30_32 s_141565b50_1
@@ -88,10 +88,12 @@ extern "C" {
 #define s_1428ea010_32 s_140001550_32
 #define s_1428ea010_33 s_140003a10_33
 #define s_1428ea010_34 s_1400313f0_36
+#define s_1428ea010_36 s_14088d640_43
 #define s_1428ea010_37 s_140003a10_33
 #define s_1428ea3c0_32 s_140001550_32
 #define s_1428ea3c0_33 s_140003a10_33
 #define s_1428ea3c0_34 s_1400313f0_36
+#define s_1428ea3c0_36 s_14088d640_43
 #define s_1428ea3c0_37 s_140003a10_33
 #define s_1428ea760_0 s_141722930_33
 #define s_1428ea760_1 s_14001b020_1
@@ -455,18 +457,18 @@ void sub_1428e8bc0(struct s_1428e8bc0_0 *a1, struct s_1428e9960_0 *a2);
 void sub_1428e8c30(struct s_1428e8c30_0 *a1, struct s_1428e8c30_1 *a2, struct s_1428e8c30_2 *a3);
 void sub_1428e9050(struct s_1428e9050_0 *a1, struct s_140006b10_0 *a2, struct s_1428e9050_2 *a3);
 void sub_1428e9120(struct s_1428e9120_0 *a1, struct s_140006b10_0 *a2, struct s_1428e9120_2 *a3);
-uint128_t sub_1428e9220(struct s_1428e9220_0 *a1, struct s_140006b10_0 *a2, struct s_1428e9220_2 *a3);
+void sub_1428e9220(struct s_1428e9220_0 *a1, struct s_140006b10_0 *a2, struct s_1428e9220_2 *a3);
 void sub_1428e9490(struct s_1428e9490_0 *a1, struct s_1428e9490_1 *a2, struct s_1428e9490_2 *a3, uint8_t a4, uint64_t a5, uint64_t a6);
 void sub_1428e9780(struct s_1428e9780_0 *a1, struct s_1428e9780_1 *a2, uint8_t a3, uint8_t a4, uint64_t a5, uint32_t a6);
 uint64_t sub_1428e9960(struct s_1428e9960_0 *a1, struct s_1428e9960_1 *a2, uint8_t a3, uint8_t a4, uint32_t a5, uint32_t a6);
 void sub_1428e9b40(struct s_1428e9b40_0 *a1, struct s_1428e9b40_1 *a2, void *a3);
 void sub_1428e9d30(struct s_1428e9d30_0 *a1, struct s_140006b10_0 *a2, struct s_1428e9d30_2 *a3);
 void sub_1428e9de0(struct s_1428e9de0_0 *a1, struct s_140006b10_0 *a2, struct s_1428e9de0_2 *a3);
-uint128_t sub_1428e9ee0(struct s_1428e9ee0_0 *a1, struct s_140006b10_0 *a2, struct s_1428e9ee0_2 *a3);
+void sub_1428e9ee0(struct s_1428e9ee0_0 *a1, struct s_140006b10_0 *a2, struct s_1428e9ee0_2 *a3);
 void sub_1428ea010(struct s_1428ea010_0 *a1, void *a2, struct s_1428ea010_2 *a3, uint32_t a4, uint32_t a5, uint64_t a6);
 int32_t sub_1428ea3b0(uint32_t a1);
 void sub_1428ea3c0(struct s_1428ea3c0_0 *a1, void *a2, struct s_1428ea3c0_2 *a3, uint32_t a4, uint32_t a5, uint64_t a6);
-float sub_1428ea760(struct s_1428ea760_0 *a1, struct s_1428ea760_1 *a2);
+void sub_1428ea760(struct s_1428ea760_0 *a1, struct s_1428ea760_1 *a2);
 void sub_1428ea780(struct s_1428ea780_0 *a1, struct s_1428ea780_1 *a2);
 void sub_1428ea9b0(uint64_t a1, struct s_1428ea9b0_1 *a2, struct s_1428eabf0_2 *a3);
 void sub_1428eabf0(struct s_1428eabf0_0 *a1, struct s_1428eabf0_1 *a2, struct s_1428eabf0_2 *a3);

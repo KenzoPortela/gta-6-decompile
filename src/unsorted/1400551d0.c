@@ -8,7 +8,7 @@ void sub_1400551d0(int32_t a1, void *a2, void *a3, void *a4, uint32_t a5)
     void *v4;
 
     v1 = a5;
-    if (__builtin_expect(!!(v1 > 255 || a1 <= (int32_t)v1), 0)) {
+    if (v1 > 255 || a1 <= (int32_t)v1) {
         v2 = 0xffffffff;
         v3 = 0xffffffff;
     } else {

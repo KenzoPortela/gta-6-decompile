@@ -10,7 +10,7 @@
 #include "unsorted/144348e90.h"
 #include "unsorted/14436b3a0.h"
 
-void sub_1420cae90(struct s_1440ab850_0 *a1, uint32_t a2)
+uint64_t sub_1420cae90(struct s_1440ab850_0 *a1, uint32_t a2)
 {
     uint32_t v1;
     uint32_t local_48;
@@ -27,6 +27,5 @@ void sub_1420cae90(struct s_1440ab850_0 *a1, uint32_t a2)
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;
     *(uint32_u *)&local_40[8] = v1;
     local_48 = v1;
-    sub_14016cf50(a1, 0xb563963d, &local_48, sub_144348e90, local_30, 0x53a83bf, 0x53a83bf);
-    return;
+    return sub_14016cf50(a1, 0xb563963d, &local_48, sub_144348e90, local_30, 0x53a83bf, 0x53a83bf);
 }

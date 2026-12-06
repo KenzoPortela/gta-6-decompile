@@ -13,10 +13,10 @@
 
 uint64_t sub_1404c9010(struct class_146703e10 *a1)
 {
-    uint64_t v1, v2, v4, v8, v10, v11, v12, v13;
+    uint64_t v1, v2, v4, v8, v10, v12, v13;
     uint128_t v3;
     struct s_1404c9010_33 *v5;
-    void *v6, *v9;
+    void *v6, *v9, *v11;
     uint32_t v7;
     uint64_t local_b0;
     uint8_t local_a8[32];
@@ -48,22 +48,22 @@ uint64_t sub_1404c9010(struct class_146703e10 *a1)
             v9 = v6;
         } else {
             v10 = (uint64_t)v7 << 3;
-            v9 = v6;
-            v11 = v10;
+            v11 = ((char *)(v6)) + v10;
             for (;;) {
-                v12 = *(uint64_u *)v9;
+                v12 = *(uint64_u *)v6;
                 if (v12 != 0) {
-                    if ((uint8_t)((fn_t)*(uint64_u *)&local_a8[24])(local_a8, v12, local_b0)   == 0) break;
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&local_a8[24]))(local_a8, v12, local_b0)   == 0) break;
                 }
-                if (v11 == 8) {
-                    v9 = ((char *)(v6)) + v10;
+                if (v10 == 8) {
+                    v6 = v11;
                     break;
                 }
-                v9 = ((char *)(v9)) + 8;
-                v11 = v11 - 8;
+                v6 = ((char *)(v6)) + 8;
+                v10 = v10 - 8;
             }
-            v6 = (void *)v5->f0x8_64;
             v8 = v5->f0x4_32;
+            v9 = v6;
+            v6 = (void *)v5->f0x8_64;
         }
         v13 = ~((uint64_t)v9 - (uint64_t)v6);
         v2 = ((v13 >> 3) & 0xffffffffffffff00) | (((uint32_t)(v13 >> 3) == 0) | ((uint64_t)v9 == (uint64_t)v6 + (v8 << 3)));

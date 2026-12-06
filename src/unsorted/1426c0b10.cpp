@@ -24,15 +24,15 @@ int32_t class_14627d600::vf8()
     if ((uint8_t)v1 != 0) {
         return v2;
     }
-    v3 = (struct s_1426c0b10_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v3 = (struct s_1426c0b10_32 *)sub_145245780(this);
     if (v3 == NULL) {
         return v2;
     }
     v4 = (struct s_1453fb7b0_0 *)sub_144dd7540(v3->f0x9c_32);
     if (v4 != NULL) {
-        v5 = ((uint64_t)(sub_1453fb7b0(v4)));
+        v5 = sub_1453fb7b0(v4);
         if (v5 != 0) {
-            if (v5 == ((uint64_t)(sub_145403e20(((struct class_14625ec90 *)(this)))))) {
+            if (v5 == sub_145403e20(this)) {
                 v2 = 0;
             }
         }

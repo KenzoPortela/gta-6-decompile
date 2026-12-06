@@ -63,7 +63,7 @@ struct s_1406f0580_0;
 struct s_1406f0380_0;
 
 int8_t sub_1406f0380(struct s_1406f0380_0 *a1, struct s_1406f0380_1 *a2, uint64_t a3, uint128_t a4);
-uint128_t sub_1406f0560(uint128_t a1, uint128_t a2, void *a3);
+void sub_1406f0560(uint128_t a1, uint128_t a2, void *a3);
 uint64_t sub_1406f0580(struct s_1406f0580_0 *a1);
 uint64_t sub_1406f05b0(struct s_1406f05b0_0 *a1);
 uint64_t sub_1406f05e0(struct s_1406f05e0_0 *a1);

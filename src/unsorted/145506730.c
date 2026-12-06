@@ -13,11 +13,11 @@
 
 void sub_145506730(struct s_145506730_0 *a1)
 {
-    uint64_t v1, v3, v14, v22, v23, v26;
+    uint64_t v1, v3, v14, v22, v23, v27;
     struct s_145506730_32 *v2;
-    uint32_t v4, v6, v7, v8, v9, v10, v11, v12, v17, v18, v19, v20, v21, v24, v27;
+    uint32_t v4, v6, v7, v8, v9, v10, v11, v12, v17, v18, v19, v20, v21, v24, v28;
     struct s_145506730_33 *v5;
-    void *v13, *v15, *v16;
+    void *v13, *v15, *v16, *v26;
     uint8_t v25;
     uint32_t local_6c;
     uint64_t local_68;
@@ -113,12 +113,13 @@ L_b24:
     v24 = *(uint32_u *)(v22 + v23 * 56);
     v25 = v24 != 0;
     if (v24 != 0 && v24 != v19) {
+        v26 = (void *)(v22 + 56);
         for (;;) {
-            v23 = ((uint32_t)((v23 * 56 + (v22 + 56) - v22) >> 3) * 0xb6db6db7) & v21;
-            v26 = v23 * 56;
-            v27 = *(uint32_u *)(v22 + v26);
-            v25 = v27 != 0;
-            if (v27 == 0 || v27 == v19) break;
+            v23 = ((uint32_t)((v23 * 56 + (uint64_t)v26 - v22) >> 3) * 0xb6db6db7) & v21;
+            v27 = v23 * 56;
+            v28 = *(uint32_u *)(v22 + v27);
+            v25 = v28 != 0;
+            if (v28 == 0 || v28 == v19) break;
         }
     }
     if (v25 == 0) {

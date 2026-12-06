@@ -7,8 +7,8 @@
 #include "unsorted/14001ae10.h"
 #include "unsorted/14023cba0.h"
 #include "unsorted/14037ffb0.h"
+#include "unsorted/140521ee0.h"
 #include "unsorted/140661a20.h"
-#include "unsorted/1407b2b00.h"
 #include "unsorted/14436abe0.h"
 #include "unsorted/144eda870.h"
 #include "unsorted/145159970.h"
@@ -27,7 +27,7 @@ void *sub_143160630(struct s_143160630_0 *a1, uint32_t a2, uint32_t a3)
     struct s_143160630_33 *v2;
     struct s_143160630_35 *v3;
     void *v4, *v8, *v12;
-    uint32_t v5, v6, v14;
+    uint32_t v5, v6, v14, v15;
     uint64_t v7, v9, v11, v13;
     struct s_143160630_36 *v10;
     uint32_t local_54;
@@ -64,7 +64,7 @@ void *sub_143160630(struct s_143160630_0 *a1, uint32_t a2, uint32_t a3)
         sub_1452ec1a0(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);
         return NULL;
     }
-    if ((uint8_t)VCALL(v2, 17)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 17))(v2)   == 0) {
         sub_1452ec1a0(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);
         return NULL;
     }
@@ -100,13 +100,12 @@ void *sub_143160630(struct s_143160630_0 *a1, uint32_t a2, uint32_t a3)
     v12 = v8 + v11;
     v13 = (v6 << 4) + (uint64_t)v12 + 24;
     if (v3 != NULL) {
-        v3->f0x10_32 = v3->f0x10_32 + 1;
+        v14 = atomic_add32((uint64_t)&v3->f0x10_32, 1);
         v10 = *(ptr_u *)v13;
     }
     if (v10 != NULL) {
-        v14 = v10->f0x10_32;
-        v10->f0x10_32 = v14 - 1;
-        if (v14 == 1) {
+        v15 = atomic_add32((uint64_t)&v10->f0x10_32, 0xffffffff);
+        if (v15 == 1) {
             VCALL(v10, 0)(v10, 1, v11, v12);
         }
     }

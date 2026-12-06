@@ -12,11 +12,11 @@
 void sub_140c69130(void *a1)
 {
     struct s_140c69130_32 *v1;
-    uint32_t v2, v3, v7, v11, v12, v13;
-    uint64_t v4, v5, v8, v9, v14, v15, v16;
+    uint32_t v2, v3, v7, v11, v12, v13, v15, v17;
+    uint64_t v4, v5, v8, v9, v14, v16, v18;
     struct s_140c69130_34 *v6;
     struct s_140c69130_33 *v10;
-    bool v17;
+    bool v19;
     uint64_t local_20;
 
     v1 = *(ptr_u *)a1;
@@ -25,12 +25,10 @@ void sub_140c69130(void *a1)
     if (v1 == NULL) {
         return;
     }
-    v2 = v1->f0xa0_32;
-    v1->f0xa0_32 = v2 - 1;
+    v2 = atomic_add32((uint64_t)&v1->f0xa0_32, 0xffffffff);
     if (v2 == 1) {
         sub_140c692e0(v1);
-        v3 = v1->f0xa4_32;
-        v1->f0xa4_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v1->f0xa4_32, 0xffffffff);
         if (v3 == 1) {
             v4 = v1->f0x90_64;
             if (v4 != 0) {
@@ -48,8 +46,7 @@ void sub_140c69130(void *a1)
         }
     }
     sub_140c69310(*(uint64_u *)&g_14a210cb0, &local_20);
-    v7 = v1->f0xa4_32;
-    v1->f0xa4_32 = v7 - 1;
+    v7 = atomic_add32((uint64_t)&v1->f0xa4_32, 0xffffffff);
     if (v7 != 1) {
         return;
     }
@@ -66,15 +63,15 @@ void sub_140c69130(void *a1)
     v12 = (*(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2)) & 0xfffe0000) | v11;
     v13 = v12 < 0xfffe0000 ? v12 + 0x20000 : (v11 & 0x1ffff) | 0x20000;
     v14 = v10->f0x20_64;
-    v10->f0x10_32 = v10->f0x10_32 - 1;
-    v15 = v13 & 0x1ffff;
+    v15 = atomic_add32((uint64_t)&v10->f0x10_32, 0xffffffff);
+    v16 = v13 & 0x1ffff;
+    v17 = v13 & 0xfffe0000;
     for (;;) {
-        *(uint32_u *)(v10->f0x28_64 + (v15 << 2)) = ((uint32_t)v14 & 0x1ffff) | (v13 & 0xfffe0000);
-        v16 = v10->f0x20_64;
-        v17 = v14 == v16;
-        v10->f0x20_64 = v17 ? ((v14 & 0xffffffff00000000) | v15) + 0x100000000 : v16;
-        if (v14 != v16) {
-            v14 = v17 ? v14 : v16;
+        *(uint32_u *)(v10->f0x28_64 + (v16 << 2)) = ((uint32_t)v14 & 0x1ffff) | v17;
+        v18 = atomic_cas64((uint64_t)&v10->f0x20_64, v14, ((v14 & 0xffffffff00000000) | v16) + 0x100000000);
+        v19 = v14 == v18;
+        if (v14 != v18) {
+            v14 = v19 ? v14 : v18;
         } else {
             break;
         }

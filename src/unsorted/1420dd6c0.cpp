@@ -22,7 +22,7 @@ int32_t class_146620230::vf4(struct s_14004dc20_0 *a2)
         v2 = (struct s_14550c740_0 *)sub_145097580(v1->f0x9c_32, this->f0x14_32);
         if (v2 != NULL) {
             ((struct class_146300e48 *)((struct class_146300e48 *)local_30))->ctor_30();
-            v3 = sub_14550c740(v2, ((struct s_140050480_35 *)(local_30)));
+            v3 = sub_14550c740(v2, local_30);
             return v3;
         }
     }

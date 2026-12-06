@@ -2,11 +2,9 @@
 #include "imports.h"
 #include "unsorted/1414730f0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/14003ef50.h"
 #include "unsorted/140086830.h"
 #include "unsorted/140092640.h"
-#include "unsorted/140115100.h"
 #include "unsorted/140118560.h"
 #include "unsorted/14014ede0.h"
 #include "unsorted/1401936f0.h"
@@ -266,7 +264,8 @@ uint64_t sub_1414735e0(struct s_1414735e0_0 *a1, struct s_144fbdf20_1 *a2)
 {
     uint128_t v1, v2, v3;
     float v4;
-    uint64_t v5, v6;
+    uint64_t v5, v7;
+    bool v6;
 
     v1 = a1->f0xe4_16;
     __unknown("unlifted vcvtph2ps",   a1->f0xf0_16,   &v2);
@@ -275,8 +274,9 @@ uint64_t sub_1414735e0(struct s_1414735e0_0 *a1, struct s_144fbdf20_1 *a2)
     if (0.005f > f32_max_x86(as_f32(as_u32(v4) ^ 0x80000000), v4)) {
         v5 = 0;
     } else {
-        v6 = sub_144fbdf20(a1, a2);
-        v5 = (v6 & 0xffffffffffffff00) | ((uint8_t)v6 ^ (v4 > 0.0f));
+        v6 = v4 > 0.0f;
+        v7 = sub_144fbdf20(a1, a2);
+        v5 = (v7 & 0xffffffffffffff00) | ((uint8_t)v7 ^ v6);
     }
     return v5;
 }
@@ -353,7 +353,7 @@ uint128_t sub_1414736f0(struct s_1414736f0_0 *a1, struct s_1414736f0_1 *a2, void
         v10 = (void *)sub_144fbe030(a1->f0x7e_8);
         local_88 = *(uint128_t *)a4;
         local_98 = *(uint128_t *)a3;
-        if ((uint8_t)VCALL(v10, 26)(v10, v1, a1, &local_98, &local_88)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 26))(v10, v1, a1, &local_98, &local_88)   == 0) {
             v9 = 0x3f800000;
         } else {
             v11 = f32_fma(v8, 5.0000005f, -4.0000005f);

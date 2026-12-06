@@ -7,31 +7,33 @@
 #include "unsorted/1448d55e0.h"
 #include "unsorted/144d9f880.h"
 
-void class_1466fe980::vf7()
+int32_t class_1466fe980::vf7()
 {
-    uint32_t v1, v3, v5;
+    uint32_t v1, v3, v4, v6;
     struct s_144c92a20_33 *v2;
-    struct s_144d9f880_0 *v4;
+    struct s_144d9f880_0 *v5;
 
     v1 = this->f0x90_32 | 1;
     this->f0x90_32 = v1;
-    v2 = ((struct s_1408822a0_33 *)(*(ptr_u *)(this->f0x8_64 + 56)));
+    v2 = *(ptr_u *)(this->f0x8_64 + 56);
     if (v2 == NULL) {
         v3 = v1;
-        this->f0x90_32 = v3 | 0x40000;
-        return;
+        v4 = v3 | 0x40000;
+        this->f0x90_32 = v4;
+        return v4;
     }
-    v4 = (struct s_144d9f880_0 *)VCALL(v2, 2)(v2);
-    if ((uint8_t)sub_144d9f880(v4, ((void *)(*(uint64_u *)&g_146dd5ff8))) == 0) {
+    v5 = (struct s_144d9f880_0 *)VCALL(v2, 2)(v2);
+    if ((uint8_t)sub_144d9f880(v5, *(uint64_u *)&g_146dd5ff8) == 0) {
         v3 = this->f0x90_32;
     } else {
-        v5 = this->f0x90_32;
+        v6 = this->f0x90_32;
         if (!(*(float_u *)(*(uint64_u *)(this->f0x8_64 + 56) + 8) > 0.0f)) {
-            v3 = v5;
+            v3 = v6;
         } else {
-            v3 = v5 | 0x200;
+            v3 = v6 | 0x200;
         }
     }
-    this->f0x90_32 = v3 | 0x40000;
-    return;
+    v4 = v3 | 0x40000;
+    this->f0x90_32 = v4;
+    return v4;
 }

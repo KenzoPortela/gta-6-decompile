@@ -30,9 +30,9 @@ struct s_140004ce0_1;
 #define s_1458c99b0_0 class_146628a10
 struct class_146628a10;
 
-float sub_1458c9840(struct s_1458c9840_0 *a1, float a2);
+void sub_1458c9840(struct s_1458c9840_0 *a1, float a2);
 float sub_1458c98b0(float a1, float a2);
-float sub_1458c98c0(struct s_1458c98c0_0 *a1, float a2);
+void sub_1458c98c0(struct s_1458c98c0_0 *a1, float a2);
 float sub_1458c9930(float a1, float a2);
 void sub_1458c9940(void *a1, struct s_1458c9940_1 *a2);
 void sub_1458c99a0(struct s_1458c99a0_0 *a1);

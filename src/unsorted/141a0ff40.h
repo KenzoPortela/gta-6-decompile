@@ -104,7 +104,7 @@ extern uint8_t g_149975258[];
 extern uint32_t g_14997525c;
 extern uint32_t g_149975260;
 
-void sub_141a0ff40(struct s_141a0ff40_0 *a1);
+uint64_t sub_141a0ff40(struct s_141a0ff40_0 *a1);
 void sub_141a0ffe0(struct s_141a0ffe0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

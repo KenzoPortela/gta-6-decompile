@@ -9,7 +9,7 @@
 int32_t sub_140c21230(uint32_t a1)
 {
     uint32_t v1, v2, v5;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v6;
 
     sub_140004b40(&g_147c340d0);
     v1 = a1 & 0x3fffff;
@@ -26,13 +26,14 @@ int32_t sub_140c21230(uint32_t a1)
         sub_144d9dab0(&g_147c340d0);
         return v2;
     }
+    v6 = v3 + (uint64_t)g_147c33f68;
     if (v5 == -1 || v5 > *(uint32_u *)&g_14abbef40) {
         v2 = ((uint64_t)a1 & 0xffffffffffffff00) | (uint8_t)(*(uint32_u *)(g_147c33f70 + v3) == a1);
         sub_144d9dab0(&g_147c340d0);
         return v2;
     }
     *(uint32_u *)v4 = 0;
-    *(uint64_u *)(g_147c33f68 + v3) = 0;
+    *(uint64_u *)v6 = 0;
     v2 = 0;
     sub_144d9dab0(&g_147c340d0);
     return v2;

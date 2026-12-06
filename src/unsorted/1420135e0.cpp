@@ -27,7 +27,7 @@ struct class_1463eb980 *class_1463eb980::ctor(struct s_140051d40_34 *a2, struct 
 
     v1 = as_f32(a5);
     this->f0x8_8 = 0;
-    this->vt = ((struct class_1463eb980_vtbl *)((void *)&g_1463eb980));
+    this->vt = (void *)&g_1463eb980;
     this->f0x10_64 = 0;
     this->f0x18_8 = 0;
     this->f0x19_8 = this->f0x19_8 & 0xfe;
@@ -49,7 +49,7 @@ struct class_1463eb980 *class_1463eb980::ctor(struct s_140051d40_34 *a2, struct 
     if (v2 == NULL || v2->f0x118_16 == 0) {
         return this;
     }
-    v3 = ((struct s_1420135e0_33 *)(*(ptr_u *)v2->f0x110_64));
+    v3 = *(ptr_u *)v2->f0x110_64;
     if (v3 == NULL || *(uint32_u *)(v3->f0x10_64 + 28) != 7) {
         return this;
     }

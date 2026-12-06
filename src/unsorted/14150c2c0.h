@@ -91,7 +91,7 @@ struct s_140b73e00_0;
 struct s_14150c640_0;
 struct s_140007b80_0;
 
-uint128_t sub_14150c2c0(void *a1, struct s_14150c2c0_1 *a2);
+void sub_14150c2c0(void *a1, struct s_14150c2c0_1 *a2);
 int32_t sub_14150c480(struct s_14150c480_0 *a1);
 int32_t sub_14150c5e0(struct s_14150c640_0 *a1);
 int8_t sub_14150c640(struct s_14150c640_0 *a1, struct s_14150c640_1 *a2);

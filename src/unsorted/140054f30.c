@@ -78,7 +78,7 @@ void sub_140054ff0(struct s_140054ff0_0 *a1, uint32_t a2)
         return;
     }
     v1 = (struct s_140054ff0_32 *)a1->f0x20_64;
-    if (__builtin_expect(!!(v1 == NULL), 1)) {
+    if (v1 == NULL) {
         return;
     }
     v2 = v1->f0x84_8;
@@ -113,9 +113,8 @@ void sub_140054ff0(struct s_140054ff0_0 *a1, uint32_t a2)
         if ((uint32_t)v12 == v11) {
             return;
         }
-        v13 = *(uint32_u *)&g_149f160c4;
+        v13 = atomic_cas32((uint64_t)&g_149f160c4, (uint32_t)v12, (uint32_t)(v12 + 1));
         v14 = (uint32_t)v12 == v13;
-        *(uint32_u *)&g_149f160c4 = v14 ? (uint32_t)(v12 + 1) : v13;
         v15 = v14 ? v12 : (uint64_t)v13;
         if ((uint32_t)v12 != v13) {
             v12 = v15;
@@ -125,7 +124,7 @@ void sub_140054ff0(struct s_140054ff0_0 *a1, uint32_t a2)
     }
     v16 = *(ptr_u *)&g_149f160c8;
     v17 = (uint32_t)v15;
-    if (__builtin_expect(!!(v16 == NULL), 0)) {
+    if (v16 == NULL) {
         v18 = v11;
         v19 = NULL;
     } else {

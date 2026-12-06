@@ -15,17 +15,17 @@
 #include "unsorted/14584ca20.h"
 #include "unsorted/14584ca50.h"
 
-void sub_141b27f20(struct s_141b27f20_0 *a1)
+uint64_t sub_141b27f20(struct s_141b27f20_0 *a1)
 {
     uint8_t v1;
-    uint16_t v2, v4, v5, v10, v26, v33, v35;
+    uint16_t v2, v4, v5, v10, v26, v33;
     struct s_142cb1ee0_0 *v3;
     struct s_141b27f20_32 *v6, *v9;
     uint32_t v7, v11, v18, v20, v28, v32;
     struct s_141b27f20_0 *v8;
     struct s_141b27f20_33 *v12;
     void *v13, *v15, *v17, *v27, *v36;
-    uint64_t v14, v19, v21, v22, v23, v24, v29;
+    uint64_t v14, v19, v21, v22, v23, v24, v29, v35;
     int64_t v16;
     struct s_141b27f20_34 *v25;
     struct s_141b27f20_35 *v30;
@@ -56,7 +56,7 @@ void sub_141b27f20(struct s_141b27f20_0 *a1)
     }
     if (v5 == 0) {
         sub_141b28340(a1);
-        sub_14584ca20(a1); return;
+        return sub_14584ca20(a1);
     }
     v6 = *(ptr_u *)&g_149dc5c30;
     *(ptr_u *)&local_64[4] = v6;
@@ -140,7 +140,7 @@ void sub_141b27f20(struct s_141b27f20_0 *a1)
         v35 = v8->f0x20_16;
         v36 = (void *)v8->f0x18_64;
         v8->f0x20_16 = v35 + 1;
-        *(ptr_u *)(v36 + ((uint64_t)v35 << 3)) = v12;
+        *(ptr_u *)(v36 + (v35 << 3)) = v12;
         v37 = v34 >= a1->f0x10_16;
         v38 = v37 ? 0 : v34;
         a1 = v37 ? NULL : a1;
@@ -148,7 +148,7 @@ void sub_141b27f20(struct s_141b27f20_0 *a1)
     } while (((a1 != NULL) | (v7 != 0)) != 0);
     a1 = v8;
     sub_141b28340(a1);
-    sub_14584ca20(a1); return;
+    return sub_14584ca20(a1);
 }
 
 void *sub_141b281a0(uint64_t a1, uint16_t a2, uint32_t a3)

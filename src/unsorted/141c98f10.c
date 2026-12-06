@@ -130,7 +130,7 @@ L_b5:
     v47 = v_fcmp_une32x4(v46, 0) & ((v46 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3f8000003f800000, 0x3f8000003f800000));
     v48 = v_fmuladd32x4(v47, v_shuffle32x4(v45, v45, 0, 0, 0, 0), v46);
     v49 = v_shuffle32x4(v_shuffle32x4(v42, v_fadd32x4((uint128_t)as_u32(a1->f0xb4_f32 + a3->f0x20_f32), v_fmuladd32x4(v_fadd32x4(v44, v44), *(uint128_u *)((void *)a3 + 56), v42)), 4, 5, 2, 3), v48, 0, 5, 2, 3);
-    v50 = -(uint32_t)(uint8_t)VCALL(v4, 3)(v4, v48, v46, v47);
+    v50 = -(uint32_t)((uint8_t (*)(FD_ANYARGS))VCALL(v4, 3))(v4, v48, v46, v47);
     v51 = *(uint128_t *)a11;
     v52 = *(uint128_t *)a9;
     local_198 = *(uint128_t *)a10;

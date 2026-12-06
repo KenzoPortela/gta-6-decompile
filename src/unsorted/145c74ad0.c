@@ -92,9 +92,9 @@
 #include "unsorted/145bd40c0.h"
 #include "unsorted/145e6e440.h"
 
-void sub_145c74ad0(void)
+int32_t sub_145c74ad0(void)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
     uint128_t local_38;
     uint8_t local_28[16];
 
@@ -418,7 +418,7 @@ void sub_145c74ad0(void)
     *(ptr_u *)&g_149e496d0 = (void *)&g_149e49818;
     *(ptr_u *)&g_149e496d8 = (void *)&g_149e49868;
     sub_141ebc110();
-    atexit(sub_144795510);
+    v2 = atexit(sub_144795510);
     *(ptr_u *)&g_149e496f8 = (void *)&g_149e49818;
     *(ptr_u *)&g_149e49700 = (void *)&g_149e49868;
     *(ptr_u *)&g_149e49710 = (void *)&g_149e49818;
@@ -440,5 +440,5 @@ void sub_145c74ad0(void)
     *(ptr_u *)&g_149e497b0 = (void *)&g_149e49818;
     *(ptr_u *)&g_149e497b8 = (void *)&g_149e49868;
     *(ptr_u *)&g_149e497c0 = (void *)&g_149e49868;
-    return;
+    return v2;
 }

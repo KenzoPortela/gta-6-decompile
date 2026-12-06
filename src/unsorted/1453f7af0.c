@@ -14,30 +14,31 @@ void sub_1453f7af0(struct s_1453f7af0_0 *a1)
     return;
 }
 
-int32_t sub_1453f7b30(struct s_1453f7b30_0 *a1)
+void sub_1453f7b30(struct s_1453f7b30_0 *a1)
 {
     uint32_t v1;
-    uint64_t v2;
-    void *v3, *v4;
-    struct s_1452e2b10_0 *v5;
+    uint64_t v2, v3;
+    void *v4, *v5;
+    struct s_1452e2b10_0 *v6;
 
     v1 = a1->f0x34_32;
     if (v1 != 0) {
-        v2 = 0;
+        v2 = (uint64_t)v1 << 4;
+        v3 = 0;
         for (;;) {
-            v3 = (void *)a1 + v2;
-            v4 = v3 + 64;
-            v5 = *(ptr_u *)v4;
-            if (v5 != NULL) {
-                sub_1452e2b10(v5, *(uint16_u *)(v3 + 56));
+            v4 = (void *)a1 + v3;
+            v5 = v4 + 64;
+            v6 = *(ptr_u *)v5;
+            if (v6 != NULL) {
+                sub_1452e2b10(v6, *(uint16_u *)(v4 + 56));
             }
-            *(uint64_u *)v4 = 0;
-            v2 = v2 + 16;
-            if ((uint64_t)v1 << 4 == v2) break;
+            *(uint64_u *)v5 = 0;
+            v3 = v3 + 16;
+            if (v2 == v3) break;
         }
     }
     a1->f0x34_32 = 0;
     a1->f0x18_16 = 0;
     a1->f0x28_16 = 0;
-    return 0;
+    return;
 }

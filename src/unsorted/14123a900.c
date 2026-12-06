@@ -25,10 +25,11 @@ void sub_14123a900(struct s_145153cc0_0 *a1, struct s_14123a900_1 *a2, uint32_t 
     return;
 }
 
-uint128_t sub_14123a950(void *a1, void *a2)
+void sub_14123a950(void *a1, void *a2)
 {
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a2;
-    return sub_14027f110(a1 + 208, &local_18);
+    sub_14027f110(a1 + 208, &local_18);
+    return;
 }

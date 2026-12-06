@@ -7,7 +7,7 @@
 #include "unsorted/141c86590.h"
 #include "unsorted/1422a29b0.h"
 
-void sub_145c98550(struct class_14619bac0 *a1, uint64_t a2)
+void sub_145c98550(struct class_14619bac0 *a1, void *a2)
 {
     uint8_t local_31[1];
     uint8_t local_30[32];

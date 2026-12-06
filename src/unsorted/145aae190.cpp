@@ -20,10 +20,10 @@ struct class_1464808f0 *class_1464808f0::ctor()
 {
     ((struct class_1464844a0 *)((struct class_1464844a0 *)this))->ctor();
     this->f0x8_64 = (uint64_t)&g_146482e58;
-    *(uint128_u *)(((char *)((void *)this)) + 16) = 0;
+    *(uint128_u *)((void *)this + 16) = 0;
     this->f0x20_64 = 0;
     this->f0x28_64 = (uint64_t)&g_146482e68;
-    this->vt = ((struct class_1464808f0_vtbl *)((void *)&g_1464808f0));
+    this->vt = (void *)&g_1464808f0;
     this->f0x30_64 = 0;
     return this;
 }

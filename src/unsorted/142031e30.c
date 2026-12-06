@@ -12,8 +12,8 @@
 struct s_142031e30_0 *sub_142031e30(struct s_142031e30_0 *a1, struct s_142031e30_1 *a2)
 {
     uint32_t v1, v2, v4;
-    uint64_t v3, v6, v7;
-    void *v5;
+    uint64_t v3, v5, v7, v8;
+    void *v6;
 
     if ((void *)a2 == a1) {
         return a1;
@@ -26,13 +26,14 @@ struct s_142031e30_0 *sub_142031e30(struct s_142031e30_0 *a1, struct s_142031e30
         sub_142cc6f80(a1, (uint32_t)v3);
         v4 = a1->f0x0_32;
         if (v4 != 0) {
-            v5 = (void *)a1->f0x8_64;
-            v6 = 0;
+            v5 = (uint64_t)v4 * 272;
+            v6 = (void *)a1->f0x8_64;
+            v7 = 0;
             do {
-                *(uint64_u *)(v5 + v6) = 0x8080808080808080;
-                *(uint64_u *)(v5 + v6 + 8) = 0x8080808080808080;
-                v6 = v6 + 272;
-            } while ((uint64_t)v4 * 272 != v6);
+                *(uint64_u *)(v6 + v7) = 0x8080808080808080;
+                *(uint64_u *)(v6 + v7 + 8) = 0x8080808080808080;
+                v7 = v7 + 272;
+            } while (v5 != v7);
         }
         sub_1432ddb40(a1, a2);
     } else {
@@ -40,9 +41,9 @@ struct s_142031e30_0 *sub_142031e30(struct s_142031e30_0 *a1, struct s_142031e30
         a2->f0x0_32 = 0;
         a1->f0x4_32 = v2;
         a2->f0x4_32 = 0;
-        v7 = a1->f0x8_64;
-        if (v7 != 0) {
-            sub_144d9c130(v7);
+        v8 = a1->f0x8_64;
+        if (v8 != 0) {
+            sub_144d9c130(v8);
         }
         a1->f0x8_64 = 0;
         a1->f0x8_64 = a2->f0x8_64;

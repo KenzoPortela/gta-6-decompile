@@ -19,11 +19,13 @@ int32_t sub_1409b28f0(struct s_140082c90_2 *a1, uint32_t a2, uint64_t a3, struct
     if ((a2 >> 20) & 1) {
         return v2;
     }
-    if (((uint8_t)a3 & 1) != 0 && ((v1 == NULL) | (a4 == NULL)) == 0) {
-        if (sub_144de7c70(v1->f0x60_32) == (uint64_t)a4) {
-            return v2;
+    if (((uint8_t)a3 & 1) != 0) {
+        if (((v1 == NULL) | (a4 == NULL)) == 0) {
+            if (sub_144de7c70(v1->f0x60_32) == (uint64_t)a4) {
+                return v2;
+            }
+            a3 = (uint32_t)a3;
         }
-        a3 = (uint32_t)a3;
     }
     if (a4 == NULL || a1 == NULL) {
         return 0;

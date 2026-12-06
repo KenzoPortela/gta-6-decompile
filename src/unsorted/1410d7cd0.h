@@ -31,7 +31,7 @@ struct s_1410d7ed0_0;
 extern const uint8_t g_146535420[];
 
 uint64_t sub_1410d7cd0(void *a1, uint64_t a2, uint32_t a3, struct class_146535420 *a4);
-void sub_1410d7e40(struct s_1410d7e40_0 *a1, uint64_t a2, struct s_1410d7e40_2 *a3);
+uint64_t sub_1410d7e40(struct s_1410d7e40_0 *a1, uint64_t a2, struct s_1410d7e40_2 *a3);
 void sub_1410d7ed0(struct s_1410d7ed0_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus

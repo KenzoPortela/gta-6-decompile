@@ -62,7 +62,7 @@ void sub_1440f5350(struct s_1440f5350_0 *a1, struct s_1440f5350_1 *a2, uint32_t 
 void sub_1440f54d0(struct s_1440f54d0_0 *a1, struct s_1440f54d0_1 *a2, uint8_t a3);
 void sub_1440f55f0(struct s_1440f55f0_0 *a1);
 void sub_1440f5690(struct s_1440f5690_0 *a1, struct s_14012ae30_1 *a2);
-int8_t sub_1440f5700(struct s_1440f5700_0 *a1);
+void sub_1440f5700(struct s_1440f5700_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -9,16 +9,17 @@ void sub_141a41ae0(struct s_141a41ae0_0 *a1)
 {
     void *v1;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 4;
+        v4 = 0;
         do {
-            sub_140164010(*(uint64_u *)(v1 + v3 + 8));
-            v3 = v3 + 16;
-        } while ((uint64_t)v2 << 4 != v3);
+            sub_140164010(*(uint64_u *)(v1 + v4 + 8));
+            v4 = v4 + 16;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;

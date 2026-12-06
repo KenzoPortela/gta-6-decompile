@@ -132,7 +132,7 @@ extern uint32_t g_14abcd1b0;
 extern uint32_t g_14abcd1c8;
 extern uint32_t g_14abcd1e0;
 
-int32_t sub_145eb55b0(void);
+void sub_145eb55b0(void);
 
 #ifdef __cplusplus
 }

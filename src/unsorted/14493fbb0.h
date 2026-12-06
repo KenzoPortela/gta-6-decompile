@@ -10,9 +10,12 @@ struct s_14493fbf0_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14493fbf0_32) == 16, "");
 
+struct class_14659e650;
 struct class_1466975b0;
 
-void class_1466975b0__vf1(void);
+extern uint64_t g_146dbd870;
+
+struct class_14659e650 *class_1466975b0__vf1(void);
 
 #ifdef __cplusplus
 }

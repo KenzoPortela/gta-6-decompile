@@ -9,10 +9,10 @@
 void sub_1454087b0(struct s_1454087b0_0 *a1, struct s_1454087b0_1 *a2)
 {
     uint32_t v1, v4;
-    struct s_1454087b0_35 *v2, *v3;
+    struct s_1454087b0_35 *v2;
+    uint64_t v3, v7, v8;
     uint16_t v5;
     void *v6;
-    uint64_t v7;
     uint64_t local_28;
 
     if (a1->f0x0_32 == 0) {
@@ -30,24 +30,25 @@ void sub_1454087b0(struct s_1454087b0_0 *a1, struct s_1454087b0_1 *a2)
         return;
     }
     v2 = (struct s_1454087b0_35 *)a2->f0x8_64;
-    v3 = v2;
+    v3 = (uint64_t)v1 * 160 + (uint64_t)v2;
     do {
-        if (v3->f0x14_32 == 0) goto continue_b12;
+        if (v2->f0x14_32 == 0) goto continue_b12;
         v4 = a1->f0x52c_32;
         if (v4 == 0) goto continue_b12;
-        v5 = v3->f0x90_16;
+        v5 = v2->f0x90_16;
         v6 = (void *)a1->f0x530_64;
-        v7 = 0;
+        v7 = (uint64_t)v4 << 1;
+        v8 = 0;
         do {
-            if (*(uint16_u *)(v6 + v7) == v5) {
-                sub_1454088a0(a1, &local_28, v3);
+            if (*(uint16_u *)(v6 + v8) == v5) {
+                sub_1454088a0(a1, &local_28, v2);
                 break;
             }
-            v7 = v7 + 2;
-        } while ((uint64_t)v4 << 1 != v7);
+            v8 = v8 + 2;
+        } while (v7 != v8);
     continue_b12:
-        v3 = (void *)v3 + 160;
-    } while ((uint64_t)v3 != (uint64_t)v1 * 160 + (uint64_t)v2);
+        v2 = (void *)v2 + 160;
+    } while ((uint64_t)v2 != v3);
     return;
 }
 

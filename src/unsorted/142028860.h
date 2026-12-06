@@ -93,7 +93,7 @@ struct s_142028860_0;
 struct s_141999960_1;
 struct s_141999960_3;
 
-uint64_t sub_142028860(struct s_142028860_0 *a1, struct s_142028860_1 *a2, void *a3, struct s_142028860_3 *a4, uint64_t a5, uint64_t a6);
+void sub_142028860(struct s_142028860_0 *a1, struct s_142028860_1 *a2, void *a3, struct s_142028860_3 *a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

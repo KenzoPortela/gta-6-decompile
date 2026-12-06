@@ -31,9 +31,9 @@ struct s_142a842c0_0;
 struct s_142a842c0_0;
 struct s_142a842c0_0;
 
-void sub_142a842c0(struct s_142a842c0_0 *a1, float a2, float a3, uint32_t a4);
-void sub_142a84720(struct s_142a84720_0 *a1);
-float sub_142a84850(struct s_142a84850_0 *a1, void *a2, uint32_t a3);
+uint64_t sub_142a842c0(struct s_142a842c0_0 *a1, float a2, float a3, uint32_t a4);
+uint64_t sub_142a84720(struct s_142a84720_0 *a1);
+void sub_142a84850(struct s_142a84850_0 *a1, void *a2, uint32_t a3);
 void sub_142a84870(struct s_142a84870_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

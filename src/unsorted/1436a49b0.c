@@ -7,13 +7,13 @@
 #include "unsorted/141d0d350.h"
 #include "unsorted/14286fd60.h"
 
-void class_1464cecb0__vf63(uint64_t a1, struct s_141248370_0 *a2)
+struct s_1436a49b0_16 *class_1464cecb0__vf63(uint64_t a1, struct s_141248370_0 *a2)
 {
-    struct s_1436a49b0_32 *v1;
+    struct s_1436a49b0_16 *v1;
 
-    v1 = (struct s_1436a49b0_32 *)sub_141d0d350(a2);
+    v1 = (struct s_1436a49b0_16 *)sub_141d0d350(a2);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_14286fdc0(v1, (v1->f0x110_8 & 1) == 0); return;
+    return sub_14286fdc0(v1, (v1->f0x110_8 & 1) == 0);
 }

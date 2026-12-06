@@ -10,13 +10,14 @@
 
 int8_t sub_145d8ccc0(uint64_t a1)
 {
-    uint64_t v1, v4, v8;
+    uint64_t v1, v4, v5, v10;
     uint32_t v2;
-    void *v3, *v5;
-    struct s_145d8ccc0_33 *v6;
-    struct s_145d8ccc0_34 *v7;
-    struct s_145d8ccc0_32 *v9;
-    struct s_145d8ccc0_35 *v10;
+    void *v3, *v6;
+    struct s_145d8ccc0_33 *v7;
+    struct s_145d8ccc0_34 *v8;
+    uint8_t v9;
+    struct s_145d8ccc0_32 *v11;
+    struct s_145d8ccc0_35 *v12;
     uint128_t local_48;
     uint128_t local_38;
 
@@ -32,31 +33,33 @@ int8_t sub_145d8ccc0(uint64_t a1)
             return 0;
         }
         v3 = *(ptr_u *)&g_14ab444a0;
-        v4 = 0;
-        v5 = *(ptr_u *)&g_14ab44480;
+        v4 = (uint64_t)v2 << 3;
+        v5 = 0;
+        v6 = *(ptr_u *)&g_14ab44480;
         do {
-            v6 = *(ptr_u *)(v5 + ((uint64_t)*(uint32_u *)(v3 + v4 + 4) << 3));
-            if (v6 == NULL) {
+            v7 = *(ptr_u *)(v6 + ((uint64_t)*(uint32_u *)(v3 + v5 + 4) << 3));
+            if (v7 == NULL) {
                 return 0;
             }
-            if ((uint8_t)sub_14511f110(v6->f0x4_32, v6->f0x8_64) != 0) {
+            if ((uint8_t)sub_14511f110(v7->f0x4_32, v7->f0x8_64) != 0) {
                 return 0;
             }
-            v5 = *(ptr_u *)&g_14ab44480;
-            v7 = *(ptr_u *)(v5 + (v1 << 3));
-            if (v7->f0x20_16 == 0) {
+            v6 = *(ptr_u *)&g_14ab44480;
+            v8 = *(ptr_u *)(v6 + (v1 << 3));
+            if (v8->f0x20_16 == 0) {
                 return 0;
             }
-            v4 = v4 + 8;
-        } while ((uint64_t)v2 << 3 != v4);
-        return 1;
+            v5 = v5 + 8;
+            v9 = 1;
+        } while (v4 != v5);
+        return v9;
     }
-    v8 = v1 << 3;
-    v9 = *(ptr_u *)(*(uint64_u *)&g_14ab44480 + v8);
-    if (v9 != NULL) {
-        if ((uint8_t)sub_14511f110(v9->f0x4_32, v9->f0x8_64) == 0) {
-            v10 = *(ptr_u *)(*(uint64_u *)&g_14ab44480 + v8);
-            return v10->f0x20_16 != 0;
+    v10 = v1 << 3;
+    v11 = *(ptr_u *)(*(uint64_u *)&g_14ab44480 + v10);
+    if (v11 != NULL) {
+        if ((uint8_t)sub_14511f110(v11->f0x4_32, v11->f0x8_64) == 0) {
+            v12 = *(ptr_u *)(*(uint64_u *)&g_14ab44480 + v10);
+            return v12->f0x20_16 != 0;
         }
     }
     return 0;

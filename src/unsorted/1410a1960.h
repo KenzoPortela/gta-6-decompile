@@ -49,7 +49,7 @@ struct s_1410a1a50_0;
 
 void sub_1410a1960(uint64_t a1, struct s_1410a1970_0 *a2);
 struct s_1410a1970_0 *sub_1410a1970(struct s_1410a1970_0 *a1);
-int32_t sub_1410a1a50(struct s_1410a1a50_0 *a1);
+void sub_1410a1a50(struct s_1410a1a50_0 *a1);
 
 #ifdef __cplusplus
 }

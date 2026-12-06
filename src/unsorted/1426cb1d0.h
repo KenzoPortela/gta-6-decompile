@@ -17,7 +17,7 @@ extern uint32_t g_1477b42f4;
 extern uint32_t g_1477b432c;
 
 int32_t class_1462612a0__vf21(uint64_t a1, struct s_1426cb1d0_1 *a2);
-void sub_1426cb220(uint64_t a1, struct s_1426cb220_1 *a2);
+void *sub_1426cb220(uint64_t a1, struct s_1426cb220_1 *a2);
 int8_t class_1462612a0__vf115(uint64_t a1, uint64_t a2, void *a3, void *a4);
 uint128_t class_1462612a0__vf116(void);
 

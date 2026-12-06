@@ -3,13 +3,12 @@
 #include "unsorted/143b658c0.h"
 #include "unsorted/141494c20.h"
 
-uint128_t sub_143b658c0(void *a1, int64_t a2, uint64_t a3, struct s_143b658c0_3 *a4)
+void sub_143b658c0(void *a1, int64_t a2, uint64_t a3, struct s_143b658c0_3 *a4)
 {
     int64_t v1, v2, v3, v4, v6, v11;
     uint64_t v5, v7, v10;
     void *v8, *v9, *v12, *v14, *v15;
     struct s_143b658c0_37 *v13;
-    uint128_t v16;
     uint64_t local_48;
 
     v1 = a3 - 1;
@@ -65,7 +64,6 @@ L_b19:
     if (v15 != a4) {
         sub_141494c20(v15, a4->f0x8_64);
     }
-    v16 = *(uint128_u *)((void *)a4 + 16);
-    *(uint128_u *)(v15 + 16) = v16;
-    return v16;
+    *(uint128_u *)(v15 + 16) = *(uint128_u *)((void *)a4 + 16);
+    return;
 }

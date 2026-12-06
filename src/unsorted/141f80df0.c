@@ -65,7 +65,7 @@ int8_t sub_141f80df0(struct s_141f80df0_0 *a1, void *a2, uint32_t a3, void *a4, 
     }
     v21 = (struct s_141f80df0_37 *)a1->f0x38_64;
     if (v21 != NULL) {
-        if ((uint8_t)VCALL(v21, 22)(v21, v20, v7, v14)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v21, 22))(v21, v20, v7, v14)   != 0) {
             v22 = sub_14010a630(v21, local_54);
             sub_144e25ab0(v21, &local_50, (uint32_t)v22);
             v23 = local_50;

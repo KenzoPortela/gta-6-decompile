@@ -20,7 +20,7 @@ int8_t class_14671a8b0::vf2(struct s_140014c60_34 *a2)
         v1 = (void *)this->f0x10_64;
         if (v1 != NULL) {
             v2 = *(ptr_u *)v1;
-            if ((uint8_t)VTCALL(v2, 1)(v1, a2, local_58, v2, 0x3f800000)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VTCALL(v2, 1))(v1, a2, local_58, v2, 0x3f800000)   != 0) {
                 v3 = (void *)this->f0x18_64;
                 v4 = VCALL(v3, 1)(v3, a2, local_58);
                 if ((uint8_t)v4 != 0) {

@@ -211,10 +211,10 @@ struct s_14046d820_33;
 void sub_14330ded0(struct s_14330df90_0 *a1);
 void sub_14330dee0(struct s_14330dee0_0 *a1);
 void sub_14330def0(struct class_1463f1b30 *a1);
-void sub_14330df90(struct s_14330df90_0 *a1);
-int32_t sub_14330e3e0(struct s_14330e3e0_0 *a1);
+uint64_t sub_14330df90(struct s_14330df90_0 *a1);
+void sub_14330e3e0(struct s_14330e3e0_0 *a1);
 void sub_14330e770(struct s_14330e770_0 *a1);
-int32_t sub_14330e9e0(struct s_14330e9e0_0 *a1);
+void sub_14330e9e0(struct s_14330e9e0_0 *a1);
 void sub_14330ead0(struct s_14330df90_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

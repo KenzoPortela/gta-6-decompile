@@ -16,7 +16,7 @@ struct s_140008a30_3;
 
 extern const v256_t g_146164de0;
 
-uint64_t sub_140594660(struct s_140594660_0 *a1, struct s_140594660_1 *a2, struct s_140594660_2 *a3, void *a4, uint32_t a5, uint32_t a6, uint32_t a7, uint64_t a8, uint8_t a9, uint8_t a10, uint8_t a11);
+void *sub_140594660(struct s_140594660_0 *a1, struct s_140594660_1 *a2, struct s_140594660_2 *a3, void *a4, uint32_t a5, uint32_t a6, uint32_t a7, uint64_t a8, uint8_t a9, uint8_t a10, uint8_t a11);
 
 #ifdef __cplusplus
 }

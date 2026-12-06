@@ -19,12 +19,12 @@ int32_t class_14629f050::vf97(struct s_1400016d0_33 *a2)
     if (a2 != NULL) {
         v1 = (struct s_1426cc3b0_32 *)sub_144da10f0(a2->f0x9c_32);
         if (v1 != NULL) {
-            v2 = (struct s_144634380_0 *)sub_144eb7510(((struct s_14019bd30_0 *)(v1->f0x650_64)), 398);
+            v2 = (struct s_144634380_0 *)sub_144eb7510(v1->f0x650_64, 398);
             if (v2 != NULL) {
                 sub_144691930(v2, this);
             }
         }
     }
-    sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
+    sub_140d27cf0(this, a2);
     return 7;
 }

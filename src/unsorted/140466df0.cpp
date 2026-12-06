@@ -8,12 +8,12 @@
 #include "unsorted/144ecf830.h"
 #include "unsorted/14519f120.h"
 
-void class_14632db50::vf1(struct s_140466780_0 *a2)
+uint64_t class_14632db50::vf1(struct s_140466780_0 *a2)
 {
-    uint64_t v1, v4;
+    uint64_t v1, v3, v5;
     uint16_t v2;
-    struct s_140466df0_32 *v3;
-    struct class_146600350 *v5;
+    struct s_140466df0_32 *v4;
+    struct class_146600350 *v6;
     uint8_t local_128[258];
 
     v1 = *(uint64_u *)&g_14ab56e38;
@@ -33,31 +33,30 @@ void class_14632db50::vf1(struct s_140466780_0 *a2)
     sub_144ed0120(local_128, 0, ((void *)(v1)));
     v2 = this->f0x30_16;
     if (v2 == 0) {
-        sub_140466780(a2);
-        return;
+        v3 = sub_140466780(a2);
+        return v3;
     }
-    v3 = (struct s_140466df0_32 *)this->f0x28_64;
-    v4 = (uint64_t)((uint32_t)v2 << 3) * 3;
+    v4 = (struct s_140466df0_32 *)this->f0x28_64;
+    v5 = (uint64_t)((uint32_t)v2 << 3) * 3;
     for (;;) {
-        v5 = (struct class_146600350 *)v3->f0x10_64;
-        if (v5 == NULL) break;
-        if ((uint8_t)sub_14519fae0(v5, ((struct s_1400704c0_1 *)(local_128))) != 0) break;
-        if (v4 == 24) {
-            sub_140466780(a2);
-            return;
+        v6 = (struct class_146600350 *)v4->f0x10_64;
+        if (v6 == NULL) break;
+        if ((uint8_t)sub_14519fae0(v6, ((struct s_1400704c0_1 *)(local_128))) != 0) break;
+        if (v5 == 24) {
+            v3 = sub_140466780(a2);
+            return v3;
         }
-        v3 = ((struct s_140466df0_32 *)(((char *)((void *)v3)) + 24));
-        v4 = v4 - 24;
+        v4 = ((struct s_140466df0_32 *)(((char *)((void *)v4)) + 24));
+        v5 = v5 - 24;
     }
-    ((struct class_14632a180 *)((struct class_14632a180 *)v3))->vf1(a2);
-    return;
+    v3 = ((struct class_14632a180 *)((struct class_14632a180 *)v4))->vf1(a2);
+    return v3;
 }
 
-void class_14632a180::vf1(struct s_140466780_0 *a2)
+uint64_t class_14632a180::vf1(struct s_140466780_0 *a2)
 {
     uint32_t local_4;
 
     local_4 = this->f0x8_32;
-    sub_140466a70(a2, &local_4, ((char *)((void *)this)) + 12, 0, 0);
-    return;
+    return sub_140466a70(a2, &local_4, ((char *)((void *)this)) + 12, 0, 0);
 }

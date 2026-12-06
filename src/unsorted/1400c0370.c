@@ -10,12 +10,12 @@
 #include "unsorted/144db7b80.h"
 #include "unsorted/145255c10.h"
 
-int8_t sub_1400c0370(struct s_1400c0370_0 *a1)
+void sub_1400c0370(struct s_1400c0370_0 *a1)
 {
     struct s_1400c0370_32 *v1;
-    uint64_t v2, v3;
-    float v4, v6;
-    uint128_t v5;
+    uint64_t v2;
+    float v3, v5;
+    uint128_t v4;
     uint32_t local_34;
     uint8_t local_30[8];
 
@@ -23,27 +23,25 @@ int8_t sub_1400c0370(struct s_1400c0370_0 *a1)
     if (v1 != NULL) {
         *(uint32_u *)local_30 = 0;
         local_34 = 0;
-        v2 = sub_141fc7660(a1, local_30, &local_34);
-        if ((uint8_t)v2 != 0) {
-            return v2;
+        if ((uint8_t)sub_141fc7660(a1, local_30, &local_34) != 0) {
+            return;
         }
         if (v1->f0x4d4_f32 >= 0.0f) {
-            return v2;
+            return;
         }
     }
-    v3 = sub_140521300(a1);
-    v4 = *(float_u *)(sub_140b44ec0(a1) + ((uint64_t)((uint8_t)v3 ^ 1) << 2) + 56);
+    v2 = sub_140521300(a1);
+    v3 = *(float_u *)(sub_140b44ec0(a1) + ((uint64_t)((uint8_t)v2 ^ 1) << 2) + 56);
     sub_141328020(local_30, a1->f0x9c_32);
     if (*(uint64_u *)local_30 == 0) {
-        v5 = (uint128_t)as_u32(v4);
+        v4 = (uint128_t)as_u32(v3);
     } else {
-        v5 = (uint128_t)as_u32(v4 * 0.75f);
+        v4 = (uint128_t)as_u32(v3 * 0.75f);
     }
-    v6 = as_f32((uint32_t)v5) * *(float_u *)(sub_140b44ec0(a1) + 64);
-    sub_145255c10(a1->f0xf8_16, v6, v5);
-    v2 = sub_141fc7940(a1->f0x9c_32);
-    if ((uint8_t)v2 != 0) {
-        return v2;
+    v5 = as_f32((uint32_t)v4) * *(float_u *)(sub_140b44ec0(a1) + 64);
+    sub_145255c10(a1->f0xf8_16, v5, v4);
+    if ((uint8_t)sub_141fc7940(a1->f0x9c_32) != 0) {
+        return;
     }
-    return v2;
+    return;
 }

@@ -27,7 +27,7 @@ void sub_1453057a0(struct s_1453057a0_0 *a1)
             if ((uint32_t)v5 > *(uint32_u *)&g_1492dcf58) {
                 v6 = v4;
             } else {
-                if ((uint8_t)VCALL(a1, 6)(a1, (uint32_t)v2)   != 0) goto continue_b3;
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1, (uint32_t)v2)   != 0) goto continue_b3;
                 v6 = a1->f0x20_32;
             }
             a1->f0x20_32 = v6 | v3;

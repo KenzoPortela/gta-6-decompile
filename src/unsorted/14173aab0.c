@@ -73,7 +73,7 @@ int8_t sub_14173aab0(struct s_14173aab0_0 *a1, uint8_t a2, float a3, uint128_t a
                                     if (a2 == 0) {
                                         return 1;
                                     }
-                                    if ((uint8_t)VCALL(v9, 1)(v9, 0x34dce2c2)   == 0) goto L_14173ab86;
+                                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 1))(v9, 0x34dce2c2)   == 0) goto L_14173ab86;
                                 }
                                 v11 = (void *)v1 + 4944;
                                 v12 = sub_140611de0(v11, 2);
@@ -109,11 +109,11 @@ L_14173ab86:
     v20 = (struct s_14173aab0_36 *)sub_144ecfea0(v1);
     v21 = v20->f0x10_32;
     local_68 = *(uint128_t *)v20;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_68, v21, 1,   &v22);
+    sub_144edcc50(&local_68, v21, 1,   &v22);
     v23 = (struct s_14173aab0_37 *)sub_145033e90(v1);
     v24 = v23->f0x10_32;
     local_78 = *(uint128_t *)v23;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_78, v24, 1,   &v25);
+    sub_144edcc50(&local_78, v24, 1,   &v25);
     v26 = as_f32((uint32_t)v25) - as_f32((uint32_t)v22);
     v27 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v26), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v28 = fmodf(v27 + v26, 6.2831855f);

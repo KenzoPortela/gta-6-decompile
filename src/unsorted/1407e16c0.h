@@ -49,7 +49,7 @@ struct class_1465b2330 { union { struct class_1465b2330_vtbl *vt; uint64_t f0x0_
 struct class_1465b2330 * ctor(); struct class_1465b2330 * deleting_dtor(uint32_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465b2330) == 1040, "");
+_Static_assert(sizeof(struct class_1465b2330) == 1640, "");
 struct s_1407e1870_34 {
     uint8_t _pad_0x0[16];
     uint32_t f0x10_32;
@@ -171,8 +171,8 @@ void sub_1407e23a0(struct s_1407e23a0_0 *a1);
 void sub_1407e2450(struct class_1462f8a10 *a1);
 void sub_1407e24e0(struct class_1462f8a10 *a1);
 void sub_1407e2590(struct class_1462f8a10 *a1);
-uint128_t sub_1407e2850(struct s_1407e2850_0 *a1);
-uint128_t sub_1407e2a20(struct s_1407e2a20_0 *a1);
+void sub_1407e2850(struct s_1407e2850_0 *a1);
+void sub_1407e2a20(struct s_1407e2a20_0 *a1);
 
 #ifdef __cplusplus
 }

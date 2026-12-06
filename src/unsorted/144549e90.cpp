@@ -3,8 +3,8 @@
 #include "unsorted/144549e90.h"
 #include "unsorted/144549c70.h"
 
-void class_14662b710::vf1()
+uint64_t class_14662b710::vf1()
 {
     this->f0x78_64 = 0x300000000;
-    return;
+    return 0x300000000;
 }

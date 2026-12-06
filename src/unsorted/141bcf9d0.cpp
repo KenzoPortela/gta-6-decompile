@@ -6,7 +6,7 @@
 #include "unsorted/1412905c0.h"
 #include "unsorted/143c9ab60.h"
 
-void class_14653e240::vf48(uint8_t a2)
+void class_14653e240::vf48(uint8_t a2, uint64_t x1)
 {
     if (a2 != 0) {
         ((struct class_146535450 *)((struct class_146535450 *)this))->vf48(a2); return;

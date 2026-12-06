@@ -85,7 +85,7 @@ uint64_t sub_140275ca0(void *a1)
 
 uint64_t sub_140275cb0(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0xd7ded83c)   != 0 ? (uint64_t)a1 : 0;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0xd7ded83c)   != 0 ? (uint64_t)a1 : 0;
 }
 
 struct class_1463e2020 *class_1463e2020::ctor_6()

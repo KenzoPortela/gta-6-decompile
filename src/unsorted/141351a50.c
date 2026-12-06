@@ -42,8 +42,8 @@ void sub_141351ab0(struct s_141351ab0_0 *a1)
             sub_141bbcfd0(a1, v4);
         }
         v3 = v3 - 1;
-        if (v3 < 2) break;
         v2 = v2 - 24;
+        if (v3 < 2) break;
     }
     sub_1408490e0(a1);
     sub_144d9dab0(&g_14a9e7c50); return;

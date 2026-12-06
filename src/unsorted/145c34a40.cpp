@@ -20,7 +20,7 @@ uint64_t sub_145c34a40(struct s_145c34a40_0 *a1)
         v3 = (struct class_1463fc300 *)sub_14130ca10();
         if (v3 != NULL) {
             local_28 = 0;
-            ((struct class_1463fc300 *)(v3))->ctor((uint32_t)v2, 0x10080, 0, ((uint64_t)(&local_28)), 0, 0);
+            ((struct class_1463fc300 *)(v3))->ctor((uint32_t)v2, 0x10080, 0, &local_28, 0, 0);
         }
         v4 = a1->f0x64_32;
         if (v4 != 0) {

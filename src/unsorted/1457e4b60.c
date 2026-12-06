@@ -12,6 +12,7 @@ int8_t sub_1457e4b60(void *a1, struct s_141966cd0_0 *a2, void *a3, uint64_t a4)
     uint8_t v2;
     void *v4;
     uint32_t v6;
+    bool v7;
     uint32_t local_24;
 
     local_24 = 0xffffffff;
@@ -43,8 +44,9 @@ int8_t sub_1457e4b60(void *a1, struct s_141966cd0_0 *a2, void *a3, uint64_t a4)
         return 0;
     }
     v6 = local_24;
+    v7 = v6 == 1;
     if (v6 <= 1) {
-        v2 = v6 == 1;
+        v2 = v7;
         *(uint8_t *)a1 = v2;
         return 1;
     }

@@ -6,10 +6,13 @@
 #include "unsorted/143867f90.h"
 #include "unsorted/145047db0.h"
 
-void sub_14381abf0(struct s_14381abf0_0 *a1, uint64_t a2, struct s_14381abf0_2 *a3)
+uint64_t sub_14381abf0(struct s_14381abf0_0 *a1, uint64_t a2, struct s_14381abf0_2 *a3)
 {
-    if ((uint32_t)sub_1450487d0(a3->f0x0_32, a3->f0x4_32) == 0) {
-        sub_143867f90(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156)); return;
+    uint64_t v1;
+
+    v1 = sub_1450487d0(a3->f0x0_32, a3->f0x4_32);
+    if ((uint32_t)v1 == 0) {
+        return sub_143867f90(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
     }
-    return;
+    return v1;
 }

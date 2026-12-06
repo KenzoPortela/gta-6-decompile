@@ -15,11 +15,11 @@ void sub_141aef780(struct s_141aef8e0_0 *a1)
     struct s_141aef780_32 *v1;
     uint32_t v2, v6;
     struct s_141aef780_33 *v3;
-    uint64_t v4, v8;
+    uint64_t v4, v8, v9;
     struct s_141aef780_34 *v5;
     void *v7;
-    int32_t v9, v11;
-    bool v10;
+    int32_t v10, v12;
+    bool v11;
 
     sub_141aef8e0(a1);
     v1 = *(ptr_u *)&g_1498f7fb8;
@@ -38,16 +38,17 @@ void sub_141aef780(struct s_141aef8e0_0 *a1)
         v8 = (uint64_t)v6 << 5;
         for (;;) {
             sub_141aef8b0(a1, *(uint32_u *)(v3->f0x8_64 + v4), v7);
-            if (v8 == 32) break;
             v7 = v7 + 32;
-            v8 = v8 - 32;
+            v9 = v8 - 32;
+            if (v8 == 32) break;
+            v8 = v9;
         }
     continue_b4:
-        v9 = v2 + 1;
-        v10 = v9 >= v3->f0x10_16;
-        v11 = v10 ? 0 : v9;
-        v3 = v10 ? NULL : v3;
-        v2 = v11;
+        v10 = v2 + 1;
+        v11 = v10 >= v3->f0x10_16;
+        v12 = v11 ? 0 : v10;
+        v3 = v11 ? NULL : v3;
+        v2 = v12;
     } while (((v3 != NULL) | (v2 != 0)) != 0);
     return;
 }
@@ -93,20 +94,20 @@ void sub_141aef8b0(struct s_14301f3c0_0 *a1, uint32_t a2, void *a3)
 
 void sub_141aef8e0(struct s_141aef8e0_0 *a1)
 {
-    void *v1, *v3, *v4, *v6, *v7;
+    void *v1, *v4, *v6, *v7;
     uint32_t v2;
-    uint64_t v5, v8;
+    uint64_t v3, v5, v8;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x0_32;
     if (v2 != 0) {
-        v3 = v1 + 32;
-        v4 = v1;
+        v3 = (uint64_t)v2 * 400 + (uint64_t)v1;
+        v4 = v1 + 32;
         do {
             v5 = 0;
-            v6 = v3;
+            v6 = v4;
             do {
-                v7 = v4 + v5;
+                v7 = v1 + v5;
                 if (sub_overflow_s8(0, *(uint8_t *)v7)) goto continue_b7;
                 *(uint8_t *)v7 = 128;
                 v8 = *(uint64_u *)v6;
@@ -120,9 +121,9 @@ void sub_141aef8e0(struct s_141aef8e0_0 *a1)
                 v5 = v5 + 1;
                 v6 = v6 + 24;
             } while (v5 != 16);
+            v1 = v1 + 400;
             v4 = v4 + 400;
-            v3 = v3 + 400;
-        } while ((uint64_t)v4 != (uint64_t)v2 * 400 + (uint64_t)v1);
+        } while ((uint64_t)v1 != v3);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;

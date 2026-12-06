@@ -30,7 +30,7 @@ extern "C" {
 #define s_140d87190_0 s_14031c590_0
 #define s_140d87210_32 s_14000b0e0_35
 #define s_140d873c0_2 s_14003d350_38
-#define s_140d873c0_3 s_1400044d0_32
+#define s_140d873c0_3 s_1400044d0_16
 #define s_140d873c0_34 s_1400019e0_34
 #define s_140d87890_1 s_140253c20_33
 
@@ -61,7 +61,7 @@ struct s_140d86b10_0;
 struct s_140d86b10_0;
 struct s_14021ff90_2;
 struct s_14003d350_38;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 struct s_14021ff90_2;
 struct s_140253c20_33;
 struct s_14021ff90_2;

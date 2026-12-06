@@ -44,7 +44,7 @@ struct class_14639ab50;
 
 extern const uint8_t g_14639ab50[];
 
-void sub_1412cfe50(uint64_t a1);
+struct class_14639ab50 *sub_1412cfe50(uint64_t a1);
 
 #ifdef __cplusplus
 }

@@ -34,7 +34,7 @@ int32_t sub_1416fe2b0(struct s_1416fe2b0_0 *a1, uint32_t a2)
     }
     v7 = (void *)sub_14041b2e0(v2, v6);
     if (v7 != NULL) {
-        v5 = (uint32_t)VCALL(v7, 1)(v7, a2, (uint32_t)v1, 0, 63);
+        v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v7, 1))(v7, a2, (uint32_t)v1, 0, 63);
     }
     return v5;
 }

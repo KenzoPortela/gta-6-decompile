@@ -12,8 +12,8 @@ void sub_145752910(struct s_145752910_0 *a1, uint32_t a2, struct s_14133add0_0 *
     uint32_t v1, v3, v4, v5, v9;
     struct s_145752910_32 *v2;
     void *v6, *v7, *v10;
-    uint64_t v8, v11;
-    struct s_145752910_33 *v12;
+    uint64_t v8, v11, v12;
+    struct s_145752910_33 *v13;
     uint32_t local_3c;
     uint64_t local_38;
 
@@ -48,15 +48,16 @@ void sub_145752910(struct s_145752910_0 *a1, uint32_t a2, struct s_14133add0_0 *
         return;
     }
     v10 = *(ptr_u *)(v8 + 600);
-    v11 = 0;
+    v11 = (uint64_t)v9 << 3;
+    v12 = 0;
     do {
-        v12 = *(ptr_u *)(v10 + v11);
-        local_38 = (uint64_t)v12;
-        if (v12 != NULL) {
-            local_3c = *(uint32_u *)(v12->f0x8_64 + 8);
+        v13 = *(ptr_u *)(v10 + v12);
+        local_38 = (uint64_t)v13;
+        if (v13 != NULL) {
+            local_3c = *(uint32_u *)(v13->f0x8_64 + 8);
             sub_14133add0(a3, &local_3c, &local_38);
         }
-        v11 = v11 + 8;
-    } while ((uint64_t)v9 << 3 != v11);
+        v12 = v12 + 8;
+    } while (v11 != v12);
     return;
 }

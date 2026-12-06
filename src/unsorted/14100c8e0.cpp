@@ -5,32 +5,34 @@
 #include "unsorted/1408d04c0.h"
 #include "unsorted/14100c980.h"
 
-void class_146625840::vf4(uint64_t a2)
+uint64_t class_146625840::vf4(uint64_t a2)
 {
-    int32_t v1;
-    uint64_t v2;
+    uint64_t v1, v3;
+    uint32_t v2;
     uint32_t local_74;
     uint8_t local_70[16];
     uint8_t local_60[32];
 
     *(ptr_u *)local_70 = &local_74;
     *(uint64_u *)&local_70[8] = a2;
-    v1 = (uint32_t)this->vt->vf1(this);
-    if (v1 != 0) {
-        v2 = 0;
+    v1 = this->vt->vf1(this);
+    if ((uint32_t)v1 != 0) {
+        v2 = (uint32_t)v1 - 1;
+        v3 = 0;
         for (;;) {
             *(ptr_u *)local_60 = local_70;
             *(ptr_u *)&local_60[8] = (void *)sub_14100cca0;
             *(ptr_u *)&local_60[16] = (void *)sub_1408d04c0;
             *(ptr_u *)&local_60[24] = (void *)sub_140004380;
-            this->vt->vf2(this, (uint32_t)v2, local_60);
+            v1 = this->vt->vf2(this, (uint32_t)v3, local_60);
             if (local_74 == 1) break;
-            if (v1 - 1 != (uint32_t)v2) {
-                v2 = (uint32_t)(v2 + 1);
+            v1 = (uint32_t)(v3 + 1);
+            if (v2 != (uint32_t)v3) {
+                v3 = v1;
             } else {
                 break;
             }
         }
     }
-    return;
+    return v1;
 }

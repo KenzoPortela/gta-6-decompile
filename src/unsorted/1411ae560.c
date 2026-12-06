@@ -18,11 +18,11 @@ void sub_1411ae560(struct s_1411ae560_0 *a1, struct s_1411ae560_1 *a2)
         return;
     }
     a1->f0x48_64 = (uint64_t)a2;
-    if ((uint8_t)VCALL(a2, 1)(a2, 0x3041acfa)   == 0) {
-        if ((uint8_t)VCALL(a2, 1)(a2, 0xe55afb77)   == 0) {
-            if ((uint8_t)VCALL(a2, 1)(a2, 0xe0f640fb)   == 0) {
-                if ((uint8_t)VCALL(a2, 1)(a2, 0x3e70077a)   == 0) {
-                    if ((uint8_t)VCALL(a2, 1)(a2, 0x58e3617e)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x3041acfa)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0xe55afb77)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0xe0f640fb)   == 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x3e70077a)   == 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x58e3617e)   == 0) {
                         return;
                     }
                     v1 = a1->f0x40_64;

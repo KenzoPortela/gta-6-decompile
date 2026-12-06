@@ -7,6 +7,7 @@
 #include "unsorted/14007a8f0.h"
 #include "unsorted/1400c4e00.h"
 #include "unsorted/140134e10.h"
+#include "unsorted/14013a8c0.h"
 #include "unsorted/144e3cdd0.h"
 #include "unsorted/144fbd360.h"
 #include "unsorted/144fc3390.h"
@@ -85,7 +86,7 @@ void class_1466d1840__vf15(struct class_1466d1840 *self, uint64_t a2, struct s_1
     v8->f0x715_8 = 1;
     v9 = (struct class_1463fa3a0 *)v1->f0x294c0_64;
     if (v9 != NULL) {
-        if ((uint8_t)v9->vt->vf1(v9, a2, a3, self)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))v9->vt->vf1)(v9, a2, a3, self)   == 0) {
             return;
         }
     }

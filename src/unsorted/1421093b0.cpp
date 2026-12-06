@@ -12,7 +12,7 @@ int32_t class_14665cbc0::vf29()
     uint32_t v1;
     struct s_1421093b0_33 *v2;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = *(uint32_u *)(this->f0x10_64 + 156);
     if ((uint8_t)sub_144e70fe0(v1) != 0) {
         v2 = (struct s_1421093b0_33 *)sub_14531ddb0(v1);

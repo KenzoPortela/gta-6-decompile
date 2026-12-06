@@ -16,9 +16,9 @@ int32_t class_146516590::vf29()
     if ((uint8_t)sub_144ead9e0(*(uint32_u *)(v1->f0x20_64 + 612)) != 0) {
         sub_1400c0340(&local_1c, v1->f0x9c_32);
         if ((int16_t)local_1c < 0) {
-            sub_1417df960(((struct s_1418c7be0_0 *)(((char *)((void *)this)) + 832)), v1);
+            sub_1417df960((void *)this + 832, v1);
         }
     }
-    sub_1417de490(v1, ((char *)((void *)this)) + 762, ((char *)((void *)this)) + 764);
+    sub_1417de490(v1, (void *)this + 762, (void *)this + 764);
     return 0;
 }

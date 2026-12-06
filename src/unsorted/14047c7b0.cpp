@@ -6,6 +6,7 @@
 uint64_t class_14656a550::vf6(struct s_140196350_32 *a2, uint32_t a3)
 {
     struct s_14047c7b0_32 *v1;
+    uint32_t v2;
 
     if (a3 != 9) {
         v1 = (struct s_14047c7b0_32 *)this->f0x28_64;
@@ -29,7 +30,7 @@ uint64_t class_14656a550::vf6(struct s_140196350_32 *a2, uint32_t a3)
         }
     }
 L_b3:
-    v1->f0x8_32 = v1->f0x8_32 + 1;
+    v2 = atomic_add32((uint64_t)&v1->f0x8_32, 1);
     v1->f0x48_32 = 1;
     v1->f0x30_64 = 0;
     v1->f0x38_64 = v_ftosi_rtz32x4((uint128_t)v_fconvert64to32x2(v_fsub64x2(v_zext32to64x2(a2->f0x0_64) | u128(0x4330000000000000, 0x4330000000000000), u128(0x4330000000000000, 0x4330000000000000))));

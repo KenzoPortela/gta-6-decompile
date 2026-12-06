@@ -13,7 +13,9 @@ uint64_t sub_14428b480(struct s_14428b480_0 *a1, void *a2)
 
     if (a1->f0x80_64 == 0) {
         v1 = 0;
-    } else if (a1->f0x88_32 == 0 || ((uint32_t)a1->f0x1c0_16 & 1) == 0) {
+    } else if (a1->f0x88_32 == 0) {
+        v1 = 0;
+    } else if (((uint32_t)a1->f0x1c0_16 & 1) == 0) {
         v1 = 0;
     } else {
         sub_144f01cb0(a1, local_38);

@@ -7,7 +7,9 @@ extern "C" {
 struct s_1401bd0b0_0 {
     union {
         struct __attribute__((packed)) {
-            uint32_t f0x0_32;
+            uint16_t f0x0_16;
+            uint8_t f0x2_8;
+            uint8_t f0x3_8;
             uint32_t f0x4_32;
             uint64_t f0x8_64;
             uint32_t f0x10_32;
@@ -20,9 +22,26 @@ struct s_1401bd0b0_0 {
             uint8_t f0x2a_8;
             uint8_t _pad_0x2b[1];
             uint32_t f0x2c_32;
-            uint8_t _pad_0x30[40];
+            uint32_t f0x30_32;
+            uint32_t f0x34_32;
+            uint32_t f0x38_32;
+            uint32_t f0x3c_32;
+            uint64_t f0x40_64;
+            uint16_t f0x48_16;
+            uint8_t _pad_0x4a[14];
             uint32_t f0x58_32;
-            uint8_t _pad_0x5c[80];
+            uint8_t _pad_0x5c[4];
+            uint32_t f0x60_32;
+            uint32_t f0x64_32;
+            uint32_t f0x68_32;
+            uint32_t f0x6c_32;
+            uint32_t f0x70_32;
+            uint8_t _pad_0x74[8];
+            uint32_t f0x7c_32;
+            uint32_t f0x80_32;
+            uint8_t _pad_0x84[32];
+            uint8_t f0xa4_8;
+            uint8_t _pad_0xa5[7];
             uint32_t f0xac_32;
             uint64_t f0xb0_64;
             uint8_t _pad_0xb8[8];
@@ -97,9 +116,16 @@ struct s_1401bd0b0_0 {
             uint64_t f0xb48_64;
         };
         struct __attribute__((packed)) {
-            uint64_t f0x0_64;
-            uint8_t _pad1_0x8[32];
+            uint32_t f0x0_32;
+            uint8_t _pad1_0x4[36];
             uint16_t f0x28_16;
+        };
+        struct __attribute__((packed)) {
+            uint64_t f0x0_64;
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad3_0x0[2];
+            uint16_t f0x2_16;
         };
     };
 } __attribute__((packed));

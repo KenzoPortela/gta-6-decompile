@@ -76,35 +76,34 @@ void sub_145bfcab0(void)
     sub_141c9f780(&g_147bc8d88, 0x95c1b14f); return;
 }
 
-int32_t sub_145bfcb00(void)
+void sub_145bfcb00(void)
 {
-    uint32_t v1, v2;
-    struct s_1403c9020_0 *v3;
-    uint64_t v4, v5;
+    uint32_t v1;
+    struct s_1403c9020_0 *v2;
+    uint64_t v3, v4, v5;
 
     v1 = *(uint32_u *)&g_147bc8e04;
     if (v1 == 0) {
-        v2 = *(uint32_u *)&g_147bc8e04;
-        *(uint32_u *)&g_147bc8e04 = 0;
-        return v2;
+        (void)(atomic_xchg32((uint64_t)&g_147bc8e04, 0));
+        return;
     }
-    v3 = (struct s_1403c9020_0 *)&g_147bc8f40;
-    v4 = (uint64_t)v1 * 480;
+    v2 = (struct s_1403c9020_0 *)&g_147bc8f40;
+    v3 = (uint64_t)v1 * 480;
     for (;;) {
-        sub_1403c9020(v3);
-        if (*(uint16_u *)((void *)v3 - 62) != 0) {
-            v5 = *(uint64_u *)((void *)v3 - 72);
-            if (v5 != 0) {
-                sub_144d9c130(v5);
+        sub_1403c9020(v2);
+        if (*(uint16_u *)((void *)v2 - 62) != 0) {
+            v4 = *(uint64_u *)((void *)v2 - 72);
+            if (v4 != 0) {
+                sub_144d9c130(v4);
             }
         }
-        if (v4 == 480) break;
-        v3 = (void *)v3 + 480;
-        v4 = v4 - 480;
+        v2 = (void *)v2 + 480;
+        v5 = v3 - 480;
+        if (v3 == 480) break;
+        v3 = v5;
     }
-    v2 = *(uint32_u *)&g_147bc8e04;
-    *(uint32_u *)&g_147bc8e04 = 0;
-    return v2;
+    (void)(atomic_xchg32((uint64_t)&g_147bc8e04, 0));
+    return;
 }
 
 void sub_145bfcb60(void)
@@ -137,7 +136,7 @@ void sub_145bfcbe0(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x8b8f67d8, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5));
+    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 216), 216);
     v3 = (struct s_145bfcbe0_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;
@@ -241,49 +240,49 @@ void sub_145bfcef0(void)
     sub_145271bd0(&g_147bc8b20, 0x4ffadd74);
     sub_145271bd0(&g_147bc8b58, 0x865d8415);
     sub_145534890(local_98, "SCRIPT_%s_VOL", "NORMAL");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v1);
+    sub_144fc2180(0, local_98,   &v1);
     *(uint32_u *)&g_147bc8b90 = v1;
     sub_145534890(local_98, "AMB_%s_VOL", "NORMAL");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v2);
+    sub_144fc2180(0, local_98,   &v2);
     *(uint32_u *)&g_147bc8ba4 = v2;
     sub_145534890(local_98, "PAIN_%s_VOL", "NORMAL");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v3);
+    sub_144fc2180(0, local_98,   &v3);
     *(uint32_u *)&g_147bc8bb8 = v3;
     sub_145534890(local_98, "SCRIPT_%s_VOL", "CLEAR");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v4);
+    sub_144fc2180(0, local_98,   &v4);
     *(uint32_u *)&g_147bc8b94 = v4;
     sub_145534890(local_98, "AMB_%s_VOL", "CLEAR");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v5);
+    sub_144fc2180(0, local_98,   &v5);
     *(uint32_u *)&g_147bc8ba8 = v5;
     sub_145534890(local_98, "PAIN_%s_VOL", "CLEAR");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v6);
+    sub_144fc2180(0, local_98,   &v6);
     *(uint32_u *)&g_147bc8bbc = v6;
     sub_145534890(local_98, "SCRIPT_%s_VOL", "CRITICAL");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v7);
+    sub_144fc2180(0, local_98,   &v7);
     *(uint32_u *)&g_147bc8b98 = v7;
     sub_145534890(local_98, "AMB_%s_VOL", "CRITICAL");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v8);
+    sub_144fc2180(0, local_98,   &v8);
     *(uint32_u *)&g_147bc8bac = v8;
     sub_145534890(local_98, "PAIN_%s_VOL", "CRITICAL");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v9);
+    sub_144fc2180(0, local_98,   &v9);
     *(uint32_u *)&g_147bc8bc0 = v9;
     sub_145534890(local_98, "SCRIPT_%s_VOL", "LEAD_IN");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v10);
+    sub_144fc2180(0, local_98,   &v10);
     *(uint32_u *)&g_147bc8b9c = v10;
     sub_145534890(local_98, "AMB_%s_VOL", "LEAD_IN");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v11);
+    sub_144fc2180(0, local_98,   &v11);
     *(uint32_u *)&g_147bc8bb0 = v11;
     sub_145534890(local_98, "PAIN_%s_VOL", "LEAD_IN");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v12);
+    sub_144fc2180(0, local_98,   &v12);
     *(uint32_u *)&g_147bc8bc4 = v12;
     sub_145534890(local_98, "SCRIPT_%s_VOL", "DEFAULT");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v13);
+    sub_144fc2180(0, local_98,   &v13);
     *(uint32_u *)&g_147bc8ba0 = v13;
     sub_145534890(local_98, "AMB_%s_VOL", "DEFAULT");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v14);
+    sub_144fc2180(0, local_98,   &v14);
     *(uint32_u *)&g_147bc8bb4 = v14;
     sub_145534890(local_98, "PAIN_%s_VOL", "DEFAULT");
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v15);
+    sub_144fc2180(0, local_98,   &v15);
     *(uint32_u *)&g_147bc8bc8 = v15;
     v16 = (void *)&g_14631e070;
     v17 = 16;
@@ -291,49 +290,49 @@ void sub_145bfcef0(void)
         v18 = *(uint64_u *)v16;
         local_a0 = (uint64_t)v16;
         sub_145534890(local_98, "SCRIPT_%s_%s_VOL", v18, "NORMAL");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v19);
+        sub_144fc2180(0, local_98,   &v19);
         *(uint32_u *)(g_147bc8a20 + v17) = v19;
         sub_145534890(local_98, "AMB_%s_%s_VOL", v18, "NORMAL");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v20);
+        sub_144fc2180(0, local_98,   &v20);
         *(uint32_u *)(g_147bc8a70 + v17) = v20;
         sub_145534890(local_98, "PAIN_%s_%s_VOL", v18, "NORMAL");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v21);
+        sub_144fc2180(0, local_98,   &v21);
         *(uint32_u *)(g_147bc8ac0 + v17) = v21;
         sub_145534890(local_98, "SCRIPT_%s_%s_VOL", v18, "CLEAR");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v22);
+        sub_144fc2180(0, local_98,   &v22);
         *(uint32_u *)(g_147bc8a24 + v17) = v22;
         sub_145534890(local_98, "AMB_%s_%s_VOL", v18, "CLEAR");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v23);
+        sub_144fc2180(0, local_98,   &v23);
         *(uint32_u *)(g_147bc8a74 + v17) = v23;
         sub_145534890(local_98, "PAIN_%s_%s_VOL", v18, "CLEAR");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v24);
+        sub_144fc2180(0, local_98,   &v24);
         *(uint32_u *)(g_147bc8ac4 + v17) = v24;
         sub_145534890(local_98, "SCRIPT_%s_%s_VOL", v18, "CRITICAL");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v25);
+        sub_144fc2180(0, local_98,   &v25);
         *(uint32_u *)(g_147bc8a28 + v17) = v25;
         sub_145534890(local_98, "AMB_%s_%s_VOL", v18, "CRITICAL");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v26);
+        sub_144fc2180(0, local_98,   &v26);
         *(uint32_u *)(g_147bc8a78 + v17) = v26;
         sub_145534890(local_98, "PAIN_%s_%s_VOL", v18, "CRITICAL");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v27);
+        sub_144fc2180(0, local_98,   &v27);
         *(uint32_u *)(g_147bc8ac8 + v17) = v27;
         sub_145534890(local_98, "SCRIPT_%s_%s_VOL", v18, "LEAD_IN");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v28);
+        sub_144fc2180(0, local_98,   &v28);
         *(uint32_u *)(g_147bc8a2c + v17) = v28;
         sub_145534890(local_98, "AMB_%s_%s_VOL", v18, "LEAD_IN");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v29);
+        sub_144fc2180(0, local_98,   &v29);
         *(uint32_u *)(g_147bc8a7c + v17) = v29;
         sub_145534890(local_98, "PAIN_%s_%s_VOL", v18, "LEAD_IN");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v30);
+        sub_144fc2180(0, local_98,   &v30);
         *(uint32_u *)(g_147bc8acc + v17) = v30;
         sub_145534890(local_98, "SCRIPT_%s_%s_VOL", v18, "DEFAULT");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v31);
+        sub_144fc2180(0, local_98,   &v31);
         *(uint32_u *)(g_147bc8a30 + v17) = v31;
         sub_145534890(local_98, "AMB_%s_%s_VOL", v18, "DEFAULT");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v32);
+        sub_144fc2180(0, local_98,   &v32);
         *(uint32_u *)(g_147bc8a80 + v17) = v32;
         sub_145534890(local_98, "PAIN_%s_%s_VOL", v18, "DEFAULT");
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v33);
+        sub_144fc2180(0, local_98,   &v33);
         *(uint32_u *)(g_147bc8ad0 + v17) = v33;
         v16 = (void *)(local_a0 + 8);
         v17 = v17 + 20;

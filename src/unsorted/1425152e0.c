@@ -25,7 +25,7 @@ void sub_142515300(uint64_t a1)
     struct s_14056eb30_0 *v5;
     struct s_14056eb30_0 *v6;
     struct s_14056eb30_0 *v7;
-    uint64_t v8, v10, v17, v18;
+    uint64_t v8, v10, v17, v18, v19;
     uint16_t v9, v11, v12;
     uint32_t v14, v16;
     uint8_t local_248[88];
@@ -83,11 +83,12 @@ void sub_142515300(uint64_t a1)
             } else {
                 v15 = *(ptr_u *)&g_1499ab9a0;
                 v16 = *(uint32_u *)(v13 + v10 * 192);
-                v17 = 0;
+                v17 = (uint64_t)((uint32_t)v11 << 6) * 3;
+                v18 = 0;
                 for (;;) {
-                    if (*(uint32_u *)(v15 + v17) == v16) goto continue_b23;
-                    v17 = v17 + 192;
-                    if ((uint64_t)((uint32_t)v11 << 6) * 3 == v17) {
+                    if (*(uint32_u *)(v15 + v18) == v16) goto continue_b23;
+                    v18 = v18 + 192;
+                    if (v17 == v18) {
                         v14 = v16;
                         break;
                     }
@@ -104,9 +105,9 @@ void sub_142515300(uint64_t a1)
     }
 L_b9:
     if (*(uint16_u *)&local_248[10] != 0) {
-        v18 = *(uint64_u *)local_248;
-        if (v18 != 0) {
-            sub_144d9c130(v18);
+        v19 = *(uint64_u *)local_248;
+        if (v19 != 0) {
+            sub_144d9c130(v19);
         }
     }
     return;

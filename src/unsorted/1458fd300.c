@@ -11,7 +11,7 @@
 int8_t sub_1458fd300(void)
 {
     uint32_t v1, v2, v3, v5, v6, v7, v8, v9, v11, v12, v13, v14, v15, v17, v18, v19, v20, v21, v23, v24;
-    uint64_t v4, v10, v16, v22, v26;
+    uint64_t v4, v10, v16, v22, v26, v27;
     void *v25;
     uint8_t local_c8[144];
 
@@ -97,11 +97,12 @@ int8_t sub_1458fd300(void)
     *(uint32_u *)&g_147b942ec = v24 - *(uint32_u *)&g_147b942e8;
     if (v24 != 0) {
         v25 = *(ptr_u *)&g_147658b88;
-        v26 = 0;
+        v26 = ((uint64_t)v24 << 4) + ((uint64_t)v24 << 7);
+        v27 = 0;
         do {
-            sub_140b2c820(*(uint32_u *)(v25 + v26 + 4), 0);
-            v26 = v26 + 144;
-        } while (((uint64_t)v24 << 4) + ((uint64_t)v24 << 7) != v26);
+            sub_140b2c820(*(uint32_u *)(v25 + v27 + 4), 0);
+            v27 = v27 + 144;
+        } while (v26 != v27);
     }
     return v24 != 0;
 }

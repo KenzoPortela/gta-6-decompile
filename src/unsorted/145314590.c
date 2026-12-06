@@ -25,7 +25,11 @@ int32_t sub_145314590(uint32_t a1, uint32_t a2)
         return 0xffffffff;
     }
     v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v1 << 2));
-    if (((v3 >> 17) & 0x3ff) != a2 >> 22 || (v4 = v2->f0x30_32, (v3 & v4) != v4)) {
+    if (((v3 >> 17) & 0x3ff) != a2 >> 22) {
+        return 0xffffffff;
+    }
+    v4 = v2->f0x30_32;
+    if ((v3 & v4) != v4) {
         return 0xffffffff;
     }
     v5 = (void *)v2->f0x0_64;

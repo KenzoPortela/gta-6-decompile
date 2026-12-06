@@ -209,16 +209,14 @@ L_b31:
         v24 = (uint8_t)sub_140f64a00(v2->f0x9c_32, 6);
         if (v24 != 0 || v16 == NULL) {
             v22 = 1;
-            if (v24 == 0) goto L_b47;
             v25 = 1;
+            if (v24 == 0) goto L_b47;
             goto L_b51;
         }
     }
     v22 = 1;
-    if ((v16->f0xb1_8 & 0x10) != 0) {
-        v25 = 1;
-        goto L_b51;
-    }
+    v25 = 1;
+    if ((v16->f0xb1_8 & 0x10) != 0) goto L_b51;
 L_b47:
     v26 = (struct s_141b479f0_37 *)sub_144fa1860(a4->f0x9c_32);
     if (v26 == NULL) {

@@ -5,8 +5,8 @@
 #include "unsorted/14330d790.h"
 #include "unsorted/143600cd0.h"
 
-void sub_142847390(void *a1, struct s_143600cd0_1 *a2)
+uint64_t sub_142847390(void *a1, struct s_143600cd0_1 *a2)
 {
     sub_143600cd0(a1, a2);
-    sub_14330d790(); return;
+    return sub_14330d790();
 }

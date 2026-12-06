@@ -41,7 +41,11 @@ void sub_14286c960(struct s_1405057d0_0 *a1, uint32_t a2)
         return;
     }
     v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
-    if (((v6 >> 17) & 0x3ff) != v3 >> 22 || (v7 = v5->f0x30_32, (v6 & v7) != v7)) {
+    if (((v6 >> 17) & 0x3ff) != v3 >> 22) {
+        return;
+    }
+    v7 = v5->f0x30_32;
+    if ((v6 & v7) != v7) {
         return;
     }
     v8 = (void *)v5->f0x0_64;

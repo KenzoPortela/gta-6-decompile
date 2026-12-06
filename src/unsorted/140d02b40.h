@@ -53,7 +53,7 @@ extern uint8_t g_1498f6a24[];
 void sub_140d02b40(void);
 void sub_140d02fb0(void);
 void *sub_140d02fd0(void);
-float sub_140d02ff0(struct s_140d02ff0_0 *a1, float a2, float a3);
+void sub_140d02ff0(struct s_140d02ff0_0 *a1, float a2, float a3);
 
 #ifdef __cplusplus
 }

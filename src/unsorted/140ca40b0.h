@@ -43,7 +43,6 @@ struct s_140ca40b0_0;
 struct s_140004ce0_1;
 struct s_140ca40b0_0;
 
-extern uint64_t g_1492c7430;
 extern v256_t g_1492c74a0;
 extern v256_t g_1492c74c0;
 extern v256_t g_1492c74e0;
@@ -85,8 +84,8 @@ extern uint32_t g_14ab4978c;
 
 void sub_140ca40b0(struct s_140ca40b0_0 *a1);
 void sub_140ca4270(struct s_140ca4270_0 *a1);
-int8_t sub_140ca4290(void);
-uint64_t sub_140ca42e0(void);
+void sub_140ca4290(void);
+void sub_140ca42e0(void);
 void sub_140ca45a0(struct s_140ca45a0_0 *a1);
 int32_t sub_140ca4930(void);
 

@@ -29,14 +29,14 @@ struct class_1462b3650 { union { struct class_1462b3650_vtbl *vt; uint64_t f0x0_
 int32_t vf7(void *a2, uint32_t a3); int8_t vf2(struct s_140003340_34 *a2); struct class_1462b3650 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1462b3650) == 1040, "");
+_Static_assert(sizeof(struct class_1462b3650) == 1640, "");
 #define FD_FIELDS_class_146247b30 FD_FIELDS_class_1462b3650
 struct class_146247b30 { union { struct class_146247b30_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146247b30 
 #ifdef __cplusplus
 int32_t vf7(uint64_t a2, uint32_t a3); struct class_146247b30 * ctor(struct class_14652a400 *a2, struct s_14007c4d0_32 *a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint64_t a8); struct class_146247b30 * deleting_dtor(uint32_t a2); struct class_146247b30 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146247b30) == 1040, "");
+_Static_assert(sizeof(struct class_146247b30) == 1640, "");
 #define FD_FIELDS_class_14652a400 FD_FIELDS_class_1465f6400
 struct class_14652a400 { union { struct class_14652a400_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14652a400 
 #ifdef __cplusplus

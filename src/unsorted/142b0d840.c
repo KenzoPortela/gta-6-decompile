@@ -18,7 +18,7 @@ void sub_142b0d840(uint64_t a1)
     }
     do {
         v2 = (void *)v1->f0x8_64;
-        if ((uint8_t)VCALL(v2, 4)(v2, a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 4))(v2, a1)   != 0) {
             v1->f0x34_32 = *(uint32_u *)&g_14abbef40;
             sub_14528fe00(&g_14ab7eab0, v1);
         }

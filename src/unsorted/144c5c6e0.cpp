@@ -22,7 +22,7 @@ void class_1467071a0::sub_144c5c6e0()
     if (this->f0x990_32 >= v2) {
         v3 = v2;
     } else {
-        sub_145791040(((struct s_140a7ac70_2 *)(((char *)((void *)this)) + 2448)), v2);
+        sub_145791040((void *)this + 2448, v2);
         v1 = (struct s_144c5c6e0_32 *)this->f0x8_64;
         v3 = v1->f0x9c_32;
     }
@@ -47,13 +47,13 @@ void class_1467071a0::sub_144c5c6e0()
             if (v10 != this->f0x990_32) {
                 v11 = v10;
             } else {
-                sub_145791040(((struct s_140a7ac70_2 *)(((char *)((void *)this)) + 2448)), (v10 < 2 ? 1 : v10 >> 1) + v10);
+                sub_145791040((void *)this + 2448, (v10 < 2 ? 1 : v10 >> 1) + v10);
                 v11 = this->f0x994_32;
             }
             v12 = (void *)this->f0x998_64;
             v5 = v5 + 1;
             this->f0x994_32 = v11 + 1;
-            *(uint64_u *)(((char *)(v12)) + ((uint64_t)(uint32_t)v11 << 3)) = v9;
+            *(uint64_u *)(v12 + ((uint64_t)(uint32_t)v11 << 3)) = v9;
             v1 = (struct s_144c5c6e0_32 *)this->f0x8_64;
             v4 = v4 + 32;
         } while (v5 < v1->f0x9c_32);
@@ -65,7 +65,7 @@ void class_1467071a0::sub_144c5c6e0()
         v15 = (void *)sub_144d9c140(8, (uint64_t)v13 << 3);
         v16 = this->f0x9a4_32;
         if (v16 != 0) {
-            memcpy(v15, ((void *)(this->f0x9a8_64)), (uint64_t)v16 << 3);
+            memcpy(v15, this->f0x9a8_64, (uint64_t)v16 << 3);
         }
         v17 = this->f0x9a8_64;
         if (v17 != 0) {
@@ -93,7 +93,7 @@ void class_1467071a0::sub_144c5c6e0()
             v23 = (void *)sub_144d9c140(8, (uint64_t)v24 << 3);
             v25 = this->f0x9a4_32;
             if (v25 != 0) {
-                memcpy(v23, ((void *)(this->f0x9a8_64)), (uint64_t)v25 << 3);
+                memcpy(v23, this->f0x9a8_64, (uint64_t)v25 << 3);
             }
             v26 = this->f0x9a8_64;
             if (v26 != 0) {
@@ -104,7 +104,7 @@ void class_1467071a0::sub_144c5c6e0()
             v22 = this->f0x9a4_32;
         }
         this->f0x9a4_32 = v22 + 1;
-        *(uint64_u *)(((char *)(v23)) + ((uint64_t)(uint32_t)v22 << 3)) = v20;
+        *(uint64_u *)(v23 + ((uint64_t)(uint32_t)v22 << 3)) = v20;
         v1 = (struct s_144c5c6e0_32 *)this->f0x8_64;
     continue_b29:
         v18 = v18 + 1;

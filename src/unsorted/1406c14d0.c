@@ -15,7 +15,7 @@ void sub_1406c14d0(struct s_1406c14d0_0 *a1)
     v1 = (void *)a1 + 664;
     v2 = (void *)a1 + 88;
     if ((uint8_t)sub_145376780(v1, 0) != 0) {
-        if ((uint8_t)sub_145227d70(v2) == 0) {
+        if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_145227d70)(v2, 0)   == 0) {
             v3 = *(float_u *)&g_14abbef4c;
         } else {
             v4 = (struct s_1406c14d0_32 *)a1->f0x60_64;

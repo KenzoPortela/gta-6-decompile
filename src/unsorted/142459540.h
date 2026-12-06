@@ -20,7 +20,7 @@ _Static_assert(sizeof(struct s_142459540_0) == 309, "");
 struct s_142459540_0;
 struct s_14013b5a0_40;
 
-float sub_142459540(struct s_142459540_0 *a1, struct s_142459540_1 *a2, uint128_t a3);
+void sub_142459540(struct s_142459540_0 *a1, struct s_142459540_1 *a2, uint128_t a3);
 float sub_1424595c0(float a1, uint128_t a2, uint128_t a3);
 
 #ifdef __cplusplus

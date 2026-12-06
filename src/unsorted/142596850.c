@@ -9,9 +9,9 @@
 int32_t sub_142596850(struct s_142596850_0 *a1)
 {
     uint64_t rsi;
-    uint32_t v1, v2, v5;
+    uint32_t v1, v2, v6;
     void *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
     uint32_t local_38;
     uint8_t local_34[12];
 
@@ -23,19 +23,20 @@ int32_t sub_142596850(struct s_142596850_0 *a1)
         return v2;
     }
     v3 = (void *)a1->f0x0_64;
-    v4 = 0;
+    v4 = (uint64_t)v1 << 2;
+    v5 = 0;
     do {
-        v5 = *(uint32_u *)(v3 + v4);
-        local_38 = v5;
-        if ((uint8_t)sub_144e51f40(v5) == 0) goto continue_b4;
+        v6 = *(uint32_u *)(v3 + v5);
+        local_38 = v6;
+        if ((uint8_t)sub_144e51f40(v6) == 0) goto continue_b4;
         if ((uint8_t)sub_144da2360(&local_38) == 0) {
             v2 = 0;
             sub_1400e8c30(local_34);
             return v2;
         }
     continue_b4:
-        v4 = v4 + 4;
-    } while ((uint64_t)v1 << 2 != v4);
+        v5 = v5 + 4;
+    } while (v4 != v5);
     sub_1400e8c30(local_34);
     return v2;
 }

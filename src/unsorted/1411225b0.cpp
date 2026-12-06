@@ -6,8 +6,8 @@ int32_t class_1463b7110::vf1()
 {
     uint64_t rdi;
     uint32_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    void *v2, *v5;
+    uint64_t v3, v4;
 
     v1 = this->f0xc_32;
     if (v1 == 0) {
@@ -15,18 +15,19 @@ int32_t class_1463b7110::vf1()
         return rdi;
     }
     v2 = (void *)this->f0x10_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(((char *)(v2)) + v3);
+        v5 = *(ptr_u *)(v2 + v4);
         rdi = (rdi & 0xffffffffffffff00) | 1;
-        if (__builtin_expect(!!(v4 == NULL), 1)) {
+        if (v5 == NULL) {
             return rdi;
         }
-        if ((uint8_t)VCALL(v4, 1)(v4)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5)   != 0) {
             return rdi;
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     rdi = 0;
     return rdi;
 }

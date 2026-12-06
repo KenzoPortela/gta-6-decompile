@@ -27,7 +27,7 @@ void sub_14537a860(struct s_14537a860_0 *a1)
         if (((uint8_t)(a1->f0x334_32 + (uint32_t)v2) & 3) != 0) goto continue_b3;
         v4 = *(uint64_u *)(v3->f0x0_64 + 16);
         if (v4 != (uint64_t)class_146661740__vf2) {
-            if ((uint8_t)((fn_t)v4)(v3)   == 0) goto continue_b3;
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v4))(v3)   == 0) goto continue_b3;
         } else {
             sub_144eae690((void *)v3 + 208);
             if ((v3->f0x108_64 | v3->f0x110_64) == 0) goto continue_b3;

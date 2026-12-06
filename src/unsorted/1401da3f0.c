@@ -11,10 +11,10 @@ void *sub_1401da3f0(uint64_t a1)
 
     v1 = *(ptr_u *)&g_14712b5f8;
     if (v1 != NULL) {
-        v2 = (void *)sub_140104070(v1, a1);
+        v2 = (void *)((uint64_t (*)(FD_ANYARGS))sub_140104070)(v1, a1, 8);
         if (v2 != NULL) {
             return v2;
         }
     }
-    return sub_144d9c160(a1);
+    return ((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(a1, 8);
 }

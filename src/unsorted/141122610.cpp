@@ -9,12 +9,12 @@ int8_t class_1463b7150::vf1(struct s_14025e1e0_0 *a2)
 
     v1 = this->f0x8_f32;
     v2 = this->f0xc_f32;
-    if (__builtin_expect(!!(v2 == v1), 0)) {
+    if (v2 == v1) {
         return 0;
     }
     v3 = f32_fma((float)(int32_t)a2->f0x18_32, 0.00027777778f, f32_fma((float)(int32_t)a2->f0x14_32, 0.01666667f, (float)(int32_t)a2->f0x10_32));
     if (!(v2 > v1)) {
-        if (__builtin_expect(!!(v2 >= v3), 0)) {
+        if (v2 >= v3) {
             return 1;
         }
     } else if (!(v2 >= v3)) {

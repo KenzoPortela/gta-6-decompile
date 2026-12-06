@@ -8,7 +8,7 @@ uint64_t class_1463b5390::vf33()
 {
     uint64_t v1, v2;
 
-    v1 = ((uint64_t)(sub_1419cdf40(((void *)(this->f0x2538_64)), this->f0x2540_32, 0x702277e0)));
+    v1 = sub_1419cdf40(this->f0x2538_64, this->f0x2540_32, 0x702277e0);
     if (v1 != 0) {
         v2 = *(uint64_u *)v1;
         if (v2 != 0) {

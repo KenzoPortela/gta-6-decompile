@@ -111,20 +111,22 @@ void sub_140e1ec10(struct s_140e1ec10_0 *a1, uint8_t a2)
 void sub_140e1ed70(struct s_140e1ed70_0 *a1, uint8_t a2)
 {
     int8_t v1;
-    struct s_140e1ed70_32 *v2;
+    uint8_t v2;
+    struct s_140e1ed70_32 *v3;
     uint8_t local_34[4];
     uint64_t local_30;
 
     v1 = a1->f0x1f1_8;
     if ((uint8_t)(v1 > -1) == a2) {
-        a1->f0x1f1_8 = (v1 & 0x7f) | (a2 << 7);
-        sub_144fc3ce0(local_34, 5);
+        v2 = a2 << 7;
+        a1->f0x1f1_8 = (v1 & 0x7f) | v2;
+        sub_144fc3ce0(local_34, 5, v2);
         *(uint8_t *)&local_34[3] = a2;
         sub_144fc3c00(local_34);
         sub_140117760(*(uint64_u *)&g_14ab83db8, &local_30, a1->f0xd4_32, 4, (void *)a1 + 208);
-        v2 = (struct s_140e1ed70_32 *)local_30;
-        if (v2 != NULL) {
-            v2->f0x4_32 = *(uint32_u *)local_34;
+        v3 = (struct s_140e1ed70_32 *)local_30;
+        if (v3 != NULL) {
+            v3->f0x4_32 = *(uint32_u *)local_34;
         }
         sub_140117740(&local_30);
     }

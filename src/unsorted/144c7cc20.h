@@ -19,7 +19,7 @@ struct s_140b37f20_1;
 struct class_146707380;
 struct s_140b37f20_1;
 
-void sub_144c7cce0(struct s_144c7cce0_0 *a1);
+uint64_t sub_144c7cce0(struct s_144c7cce0_0 *a1);
 void sub_144c7cd40(struct class_146702940 *a1, struct s_144c7cd40_1 *a2);
 
 #ifdef __cplusplus

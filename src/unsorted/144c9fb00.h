@@ -121,8 +121,8 @@ struct s_144ca0db0_0;
 struct s_144c9fcb0_0;
 
 void sub_144c9fb00(struct s_144c9fb00_0 *a1, struct s_144c9fb00_1 *a2, struct s_144c9fb00_2 *a3);
-uint64_t sub_144c9fcb0(struct s_144c9fcb0_0 *a1, uint64_t a2, struct s_144c9fcb0_2 *a3, struct s_144c9fcb0_3 *a4);
-uint64_t sub_144ca04d0(struct s_144ca04d0_0 *a1, uint64_t a2);
+void sub_144c9fcb0(struct s_144c9fcb0_0 *a1, uint64_t a2, struct s_144c9fcb0_2 *a3, struct s_144c9fcb0_3 *a4);
+void sub_144ca04d0(struct s_144ca04d0_0 *a1, uint64_t a2);
 void sub_144ca0db0(struct s_144ca0db0_0 *a1, void *a2, void *a3);
 void sub_144ca0f30(struct s_144ca0f30_0 *a1);
 

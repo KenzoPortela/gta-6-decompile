@@ -93,7 +93,7 @@ void sub_1458f48f0(uint64_t a1, uint16_t a2);
 int8_t sub_1458f4940(void *a1, void *a2, uint64_t a3);
 void sub_1458f49a0(struct s_1458f49a0_0 *a1);
 void sub_1458f49c0(struct s_1458f49c0_0 *a1);
-void *sub_1458f4b70(void *a1, void *a2, uint64_t a3);
+void *sub_1458f4b70(void *a1, void *a2);
 
 #ifdef __cplusplus
 }

@@ -29,7 +29,7 @@ extern uint8_t g_146c59850[];
 extern uint8_t g_1498d5560[];
 
 uint64_t sub_143e360e0(uint64_t a1, uint32_t a2);
-void sub_143e36180(void);
+struct class_14655b9c0 *sub_143e36180(void);
 void sub_143e361c0(uint64_t a1, struct class_14655b9c0 *a2);
 struct class_14659e650 *class_146557708__vf1(void);
 int8_t sub_143e36200(uint64_t a1, uint32_t a2);

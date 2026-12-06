@@ -6,6 +6,6 @@
 
 int32_t class_146194e60::vf2()
 {
-    sub_1451c4240(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 16)));
+    sub_1451c4240((void *)this + 16);
     return 0;
 }

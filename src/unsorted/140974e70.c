@@ -34,9 +34,9 @@ uint64_t sub_140974e70(struct s_140974e70_0 *a1, void *a2, struct s_140974e70_2 
                 v8 = ((fn_t)v7)(v6, v1, v5);
             }
             v9 = (uint32_t)v8 != 1;
+            v2 = (v8 & 0xffffffffffffff00) | v9;
             v4 = v4 + 1;
         } while ((v9 & (v4 < a4)) != 0);
-        v2 = (v8 & 0xffffffffffffff00) | v9;
     } else {
         v10 = 0;
         for (;;) {

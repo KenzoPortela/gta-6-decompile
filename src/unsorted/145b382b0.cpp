@@ -6,14 +6,16 @@
 #include "unsorted/140fca3b0.h"
 #include "unsorted/141d62d40.h"
 
-void class_1465097a0::vf9(struct s_140fca3b0_1 *a2)
+uint64_t class_1465097a0::vf9(struct s_140fca3b0_1 *a2)
 {
     struct s_140fc9ff0_0 *v1;
+    uint64_t v2;
     uint32_t local_24;
 
     v1 = (struct s_140fc9ff0_0 *)a2->f0x0_64;
     sub_140fc9ff0(v1, &local_24, a2->f0x14_32);
     a2->f0x10_32 = (uint32_t)sub_141d62d40(v1, local_24);
-    a2->f0x118_32 = (uint32_t)this->vt->vf7(this);
-    return;
+    v2 = this->vt->vf7(this);
+    a2->f0x118_32 = v2;
+    return v2;
 }

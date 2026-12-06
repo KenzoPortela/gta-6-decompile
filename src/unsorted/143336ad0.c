@@ -52,15 +52,15 @@ struct class_14659e650 *sub_143336b60(void)
     return *(ptr_u *)&g_146b12ad0;
 }
 
-void sub_143336b70(void)
+struct s_143336b40_0 *sub_143336b70(void)
 {
     struct s_143336b40_0 *v1;
 
-    v1 = (struct s_143336b40_0 *)sub_144d9c160(24);
+    v1 = (struct s_143336b40_0 *)sub_144d9c160(24, 8);
     if (v1 != NULL) {
         sub_143336b40(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_143336ba0(uint64_t a1, struct s_143336b40_0 *a2)

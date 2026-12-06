@@ -10,12 +10,14 @@ int8_t class_146611a50__vf4(void)
 {
     struct s_144f9fed0_0 *v1;
     uint64_t v2;
+    uint8_t v3;
 
     v1 = (struct s_144f9fed0_0 *)sub_140040480(*(uint64_u *)&g_14a9b3e18, 0xd8f68cc);
     if (v1 != NULL) {
         v2 = sub_144f9fed0(v1);
+        v3 = 1;
         if ((uint8_t)v2 != 0) {
-            return 1;
+            return v3;
         }
     }
     return 0;

@@ -35,8 +35,8 @@ struct s_141a03d20_0;
 struct s_1400016d0_33;
 struct s_140735990_0;
 
-uint64_t sub_141a03d20(struct s_141a03d20_0 *a1, struct s_1453abca0_0 *a2, void *a3, void *a4);
-int32_t sub_141a03e20(struct s_1453abca0_0 *a1, void *a2, void *a3, struct s_144e258f0_0 *a4, uint32_t a5);
+void sub_141a03d20(struct s_141a03d20_0 *a1, struct s_1453abca0_0 *a2, void *a3, void *a4);
+void sub_141a03e20(struct s_1453abca0_0 *a1, void *a2, void *a3, struct s_144e258f0_0 *a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

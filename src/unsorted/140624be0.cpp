@@ -24,7 +24,7 @@ int8_t class_14631faf0::vf7()
             v4 = (struct s_140624be0_33 *)v2->f0x1c8_64;
             if (v4 != NULL) {
                 v5 = *(uint32_u *)(g_14aa31a7c + ((uint64_t)v4->f0xa84_32 << 5));
-                v6 = sub_140624c50(v2);
+                v6 = ((int32_t (*)(FD_ANYARGS))sub_140624c50)(v2, 224);
                 if (v5 >= (uint32_t)v6 + v3) {
                     return 1;
                 }

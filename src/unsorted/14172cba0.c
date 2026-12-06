@@ -42,7 +42,7 @@ int32_t sub_14172cba0(struct s_14172cba0_0 *a1)
         return 0;
     }
     if (a1->f0x3c_32 != 6) {
-        ((float (*)(FD_ANYARGS))sub_140ea5930)(v1, v2,   &v3);
+        sub_140ea5930(v1, v2,   &v3);
         if ((uint8_t)v3 == 0) {
             return 0;
         }

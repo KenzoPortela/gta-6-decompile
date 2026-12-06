@@ -33,14 +33,14 @@ void sub_144d90f90(struct s_144d90f90_0 *a1)
     sub_144d914b0(a1); return;
 }
 
-void sub_144d91030(struct s_144d91030_0 *a1)
+struct s_144d91030_16 *sub_144d91030(struct s_144d91030_0 *a1)
 {
-    struct s_144d91030_32 *v1;
+    struct s_144d91030_16 *v1;
 
-    v1 = (struct s_144d91030_32 *)a1->f0x240_64;
+    v1 = (struct s_144d91030_16 *)a1->f0x240_64;
     v1->f0x48_8 = 0;
     v1->f0x50_32 = a1->f0x78_32;
-    return;
+    return v1;
 }
 
 void sub_144d91050(struct s_144d91050_0 *a1, uint64_t a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint32_t a7)
@@ -174,15 +174,16 @@ uint64_t sub_144d91110(struct s_144d91110_0 *a1, struct s_144d91110_1 *a2, uint6
     return v2;
 }
 
-void sub_144d91310(struct s_144d91310_0 *a1, uint64_t a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6)
+uint64_t sub_144d91310(struct s_144d91310_0 *a1, uint64_t a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
     void *v1;
+    uint64_t v2;
 
     v1 = (void *)a6;
-    VCALL(&a1->f0x240_64, 3)(a1, a2, *(uint32_u *)a3, ((uint64_t)*(uint32_u *)v1 << 3) + a5);
+    v2 = VCALL(&a1->f0x240_64, 3)(a1, a2, *(uint32_u *)a3, ((uint64_t)*(uint32_u *)v1 << 3) + a5);
     *(uint32_u *)v1 = *(uint32_u *)v1 + 1;
     *(uint32_u *)a3 = *(uint32_u *)a3 + 1;
-    return;
+    return v2;
 }
 
 uint64_t sub_144d91350(struct s_144d91350_0 *a1, struct s_144d91350_1 *a2, uint32_t a3, void *a4)

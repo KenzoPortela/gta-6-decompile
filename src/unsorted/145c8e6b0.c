@@ -19,7 +19,7 @@ void sub_145c8e6b0(struct s_145c8e6b0_0 *a1, struct s_145c8e6b0_1 *a2)
         if (v2 != 0) {
             ((fn_t)v2)(((uint64_t)v1 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 104);
     }
     v3 = (struct s_145c8e6b0_32 *)sub_144f97130(104);
     if (v3 == NULL) {

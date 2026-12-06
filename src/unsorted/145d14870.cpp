@@ -11,7 +11,7 @@ void sub_145d14870(uint64_t a1, struct class_14638cf00 *a2)
     if (a2 != NULL) {
         ((struct class_14638b0b0 *)((struct class_14638b0b0 *)((uint64_t)a2 + 8)))->ctor();
         ((struct class_14638b0b0 *)((struct class_14638b0b0 *)((uint64_t)a2 + 48)))->ctor();
-        a2->vt = ((struct class_14638cf00_vtbl *)((void *)&g_14638cf00));
+        a2->vt = (void *)&g_14638cf00;
     }
     return;
 }

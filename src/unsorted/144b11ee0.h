@@ -10,21 +10,14 @@ extern "C" {
 #define s_144b12650_32 s_1400016d0_33
 #define s_144b127a0_32 s_1400016d0_33
 #define s_144b12800_32 s_1400016d0_33
-#define s_144b12020_0 s_1401774e0_36
-#define s_144b12210_0 s_1401774e0_36
-#define s_144b12480_0 s_1401774e0_36
-#define s_144b125b0_0 s_1401774e0_36
-#define s_144b125f0_0 s_1401774e0_36
-#define s_144b12650_0 s_1401774e0_36
-#define s_144b127a0_0 s_1401774e0_36
-#define s_144b12800_0 s_1401774e0_36
-#define s_144b12ea0_0 s_1401774e0_36
 #define s_144b11ee0_32 s_140001440_32
 #define s_144b12210_33 s_144a46350_33
 #define s_144b123f0_34 s_14013ffb0_0
 #define s_144b12480_33 s_1405ac370_36
+#define s_144b125f0_16 s_142964d80_0
 #define s_144b125f0_32 s_142964d80_0
 #define s_144b12650_34 s_1405ac370_36
+#define s_144b127d0_16 s_144a46350_33
 #define s_144b127d0_32 s_144a46350_33
 #define s_144b12bd0_1 s_140008a30_3
 #define s_144b12ea0_32 s_1411e4940_32
@@ -51,6 +44,15 @@ struct s_144b12bd0_32 {
     uint8_t f0x328_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144b12bd0_32) == 809, "");
+#define s_144b12020_0 class_1463ca1c0
+#define s_144b12210_0 class_1463ca1c0
+#define s_144b12480_0 class_1463ca1c0
+#define s_144b125b0_0 class_1463ca1c0
+#define s_144b125f0_0 class_1463ca1c0
+#define s_144b12650_0 class_1463ca1c0
+#define s_144b127a0_0 class_1463ca1c0
+#define s_144b12800_0 class_1463ca1c0
+#define s_144b12ea0_0 class_1463ca1c0
 #define s_144b12130_0 class_1466d7820
 #define s_144b12290_0 class_1466d7820
 #define s_144b123f0_0 class_1466d7820
@@ -83,7 +85,7 @@ uint64_t sub_144b12800(struct class_1466d6180 *a1);
 int8_t sub_144b12990(void *a1, void *a2, void *a3, void *a4);
 int8_t sub_144b12a90(void *a1, void *a2);
 int8_t sub_144b12b00(void *a1, void *a2, void *a3);
-float sub_144b12bd0(struct class_1466d6180 *a1, struct s_144b12bd0_1 *a2);
+void sub_144b12bd0(struct class_1466d6180 *a1, struct s_144b12bd0_1 *a2);
 void sub_144b12d40(struct class_1466d6180 *a1);
 int8_t sub_144b12d60(struct class_1466d6180 *a1);
 void sub_144b12ea0(struct class_1466d6180 *a1, void *a2);

@@ -11,15 +11,15 @@
 #include "unsorted/145071840.h"
 #include "unsorted/1452247f0.h"
 
-uint64_t sub_1437e9fe0(struct s_1437e9fe0_0 *a1, void *a2, struct s_1437e9fe0_2 *a3)
+void sub_1437e9fe0(struct s_1437e9fe0_0 *a1, void *a2, struct s_1437e9fe0_2 *a3)
 {
     uint64_t r9;
     uint32_t v1;
     void *v2;
     uint128_t v3;
-    uint64_t v4, v5, v6, v7, v8, v10, v11;
-    struct s_1437e9fe0_32 *v9;
-    uint8_t v12, v13;
+    uint64_t v4, v5, v6, v7, v9;
+    struct s_1437e9fe0_32 *v8;
+    uint8_t v10;
     uint8_t local_f8[64];
     uint128_t local_b8;
     uint128_t local_a8;
@@ -54,27 +54,25 @@ uint64_t sub_1437e9fe0(struct s_1437e9fe0_0 *a1, void *a2, struct s_1437e9fe0_2 
         local_88 = 0;
         sub_141029040(local_f8, a3, v1, &local_88);
     }
-    v8 = sub_142b1ea00(a2, local_f8, a1->f0x0_32, a1->f0x21_8);
-    v9 = *(ptr_u *)a2;
-    if (v9 == NULL) {
+    sub_142b1ea00(a2, local_f8, a1->f0x0_32, a1->f0x21_8);
+    v8 = *(ptr_u *)a2;
+    if (v8 == NULL) {
         *(uint64_u *)a2 = 0;
-        return v8;
+        return;
     }
     sub_140f3d340(local_78);
-    if ((uint8_t)VCALL(v9, 0)(v9, local_78)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, local_78)   != 0) {
         sub_140f3d340(local_78);
-        v10 = VCALL(v9, 0)(v9, local_78);
-        v11 = ((uint8_t)v10 != 0 ? (uint64_t)v9 : 0) + 75;
-        v12 = (a1->f0x26_8 << 6) | ((a1->f0x23_8 << 4) | ((a1->f0x22_8 << 1) | (*(uint8_t *)v11 & 0xad)));
-        *(uint8_t *)v11 = v12;
+        v9 = (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, local_78)   != 0 ? (uint64_t)v8 : 0) + 75;
+        v10 = (a1->f0x26_8 << 6) | ((a1->f0x23_8 << 4) | ((a1->f0x22_8 << 1) | (*(uint8_t *)v9 & 0xad)));
+        *(uint8_t *)v9 = v10;
         if (a1->f0x24_8 != 1) {
-            return (v10 & 0xffffffffffffff00) | v12;
+            return;
         }
-        v13 = v12 & 0xf7;
-        *(uint8_t *)v11 = (a1->f0x25_8 << 3) | v13;
-        return (v10 & 0xffffffffffffff00) | v13;
+        *(uint8_t *)v9 = (a1->f0x25_8 << 3) | (v10 & 0xf7);
+        return;
     }
-    v8 = VCALL(v9, 4)(v9, 1);
+    VCALL(v8, 4)(v8, 1);
     *(uint64_u *)a2 = 0;
-    return v8;
+    return;
 }

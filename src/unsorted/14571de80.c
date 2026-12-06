@@ -22,7 +22,7 @@ void sub_14571de80(struct s_14571de80_0 *a1, uint8_t a2)
     struct s_14571de80_32 *v1;
     struct s_14571de80_33 *v2;
     uint64_t v3, v6, v9, v10;
-    void *v4;
+    struct class_14663bde0 *v4;
     struct s_14571de80_35 *v5;
     struct s_145189ef0_0 *v7;
     struct s_14571de80_36 *v8;
@@ -45,7 +45,7 @@ void sub_14571de80(struct s_14571de80_0 *a1, uint8_t a2)
     v3 = a1->f0x60_64;
     if (v3 != 0) {
         v4 = *(ptr_u *)&g_14abcc310;
-        VCALL(v4, 12)(v4, v3);
+        v4->vt->vf12__purecall(v4, v3);
     }
     a1->f0x60_64 = 0;
     a1->f0x6b_8 = a1->f0x6b_8 & 0x7f;

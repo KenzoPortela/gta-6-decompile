@@ -61,7 +61,7 @@ void sub_145a33cd0(struct s_145a33cd0_0 *a1, uint32_t a2)
     sub_1452b3070(local_3d8);
     *(uint8_t *)&local_5e[22] = 0;
     *(uint8_t *)&local_5e[28] = *(uint8_t *)&local_5e[28] | 0x80;
-    ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(0x6b6e479c,   &v11);
+    sub_1451e3ee0(0x6b6e479c,   &v11);
     *(uint32_u *)&local_5e[18] = v11;
     if (v2 != NULL) {
         v12 = as_f32((uint32_t)sub_140943880(v2));

@@ -39,14 +39,15 @@ int32_t sub_140174bd0(struct s_140174bd0_0 *a1, void *a2)
                     v11 = *(ptr_u *)&g_149e4ff08;
                     v12 = v11;
                     v13 = ((uint64_t)(uint32_t)v10 << 3) + ((uint64_t)(uint32_t)v10 << 4);
-                    do {
+                    for (;;) {
                         if (v12->f0x0_64 == v8) {
                             v12->f0x10_8 = 0;
                             break;
                         }
+                        if (v13 == 24) break;
                         v12 = (void *)v12 + 24;
                         v13 = v13 - 24;
-                    } while (v13 != 0);
+                    }
                     if (v10 >= 1) {
                         v14 = v10 - 1;
                         v15 = (void *)v11 + (uint64_t)v14 * 24;

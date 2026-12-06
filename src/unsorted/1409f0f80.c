@@ -5,8 +5,10 @@
 
 void sub_1409f0f80(struct s_1409f0f80_0 *a1)
 {
+    uint32_t v1;
+
     sub_1409f0fa0((void *)a1 + 32);
-    a1->f0x10_32 = a1->f0x10_32 | 0x200;
+    v1 = atomic_or32((uint64_t)&a1->f0x10_32, 512);
     return;
 }
 

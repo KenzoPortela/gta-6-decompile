@@ -21,7 +21,7 @@ float sub_14580d680(struct s_140d61400_0 *a1, struct s_14580d680_1 *a2, void *a3
         v1 = (void *)a2 + 16;
         v2 = v_fadd32x4(v_fmuladd32x4(*(uint128_t *)a3, u128(0x3fc000003fc00000, 0x3fc000003fc00000), u128(0x80000000c0c00000, 0x8000000080000000)), *(uint128_u *)v1);
         *(uint128_t *)local_58 = 0;
-        ((struct s_140b962f0_16 * (*)(FD_ANYARGS))sub_140b962f0)(a1,   &v3);
+        sub_140b962f0(a1,   &v3);
         local_38 = v2;
         local_48 = *(uint128_t *)v1;
         v4 = sub_141a3c030(a1, &local_48, &local_38, local_58, (uint32_t)v3);

@@ -6,8 +6,9 @@
 void sub_1439a9470(uint32_t a1)
 {
     uint64_t v1;
+    uint32_t v2;
 
     v1 = sub_144e59150(a1) + 20;
-    *(uint32_u *)v1 = *(uint32_u *)v1 & 0xfffffffd;
+    v2 = atomic_and32(v1, 0xfffffffd);
     return;
 }

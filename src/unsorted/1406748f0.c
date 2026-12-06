@@ -12,7 +12,7 @@ int8_t sub_1406748f0(struct s_1406748f0_0 *a1, uint8_t a2, int32_t a3)
     float v3, v4;
 
     v1 = a1->f0x48_8;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         if (v1 == a2) {
             return 0;
         }

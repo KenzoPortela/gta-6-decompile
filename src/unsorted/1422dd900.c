@@ -8,13 +8,14 @@
 int32_t sub_1422dd900(struct s_1422dd900_0 *a1, uint64_t a2, uint32_t a3)
 {
     uint64_t rbx;
-    uint32_t v1, v2, v3;
+    uint32_t v1, v2, v3, v4;
 
     v1 = a1->f0x198_32;
     v2 = a1->f0x19c_32;
     v3 = (v2 ^ a3) | (v1 ^ (uint32_t)a2);
+    v4 = (rbx & 0xffffffffffffff00) | (uint8_t)(v3 != 0);
     if (v3 == 0) {
-        return (rbx & 0xffffffffffffff00) | (uint8_t)(v3 != 0);
+        return v4;
     }
     if (a1->f0x1dc_8 == 0) {
         sub_140b85160(a1, (a2 & 0xffffffffffffff00) | 1);
@@ -30,5 +31,5 @@ int32_t sub_1422dd900(struct s_1422dd900_0 *a1, uint64_t a2, uint32_t a3)
     if (v2 != a3) {
         sub_140b85100(a1, 0x79d25ad3);
     }
-    return (rbx & 0xffffffffffffff00) | (uint8_t)(v3 != 0);
+    return v4;
 }

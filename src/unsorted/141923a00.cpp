@@ -19,7 +19,7 @@ struct class_146192730 *class_146192760__vf9(void)
 struct class_146192730 *class_146192730::ctor()
 {
     ((struct class_1461886f0 *)((struct class_1461886f0 *)this))->ctor();
-    this->vt = ((struct class_146192730_vtbl *)((void *)&g_146192730));
+    this->vt = (void *)&g_146192730;
     this->f0x90_32 = 0xfffffff;
     this->f0x98_64 = 0;
     this->f0xa0_32 = 0;
@@ -28,7 +28,7 @@ struct class_146192730 *class_146192730::ctor()
 
 struct class_1461886f0 *class_1461886f0::ctor()
 {
-    this->vt = ((struct class_1461886f0_vtbl *)((void *)&g_1461886f0));
+    this->vt = (void *)&g_1461886f0;
     this->f0xc_32 = 0;
     this->f0x8_8 = 0;
     this->f0x80_64 = sub_1419ecd00();

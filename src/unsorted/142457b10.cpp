@@ -28,31 +28,31 @@ float class_1461d86b0::vf7()
                     memcpy(v7, v4, v6);
                     goto L_b2;
                 }
-                v8 = *(v256_u *)(((char *)(v4)) + 64);
+                v8 = *(v256_u *)(v4 + 64);
                 v9 = *(v256_u *)v4;
-                v10 = *(v256_u *)(((char *)(v4)) + 32);
-                *(v256_u *)(((char *)(v7)) + 96) = *(v256_u *)(((char *)(v4)) + 96);
-                *(v256_u *)(((char *)(v7)) + 64) = v8;
+                v10 = *(v256_u *)(v4 + 32);
+                *(v256_u *)(v7 + 96) = *(v256_u *)(v4 + 96);
+                *(v256_u *)(v7 + 64) = v8;
                 v11 = trunc128_256(v10);
                 v12 = extract128_256(v10, 128);
                 v13 = trunc128_256(v9);
                 v14 = extract128_256(v9, 128);
             } else {
                 v15 = *(v256_u *)v4;
-                v16 = *(v256_u *)(((char *)(v4)) + 32);
+                v16 = *(v256_u *)(v4 + 32);
                 v11 = trunc128_256(v16);
                 v12 = extract128_256(v16, 128);
                 v13 = trunc128_256(v15);
                 v14 = extract128_256(v15, 128);
             }
-            *(v256_u *)(((char *)(v7)) + 32) = concat256_128(v12, v11);
+            *(v256_u *)(v7 + 32) = concat256_128(v12, v11);
             *(v256_u *)v7 = concat256_128(v14, v13);
             goto L_b10;
         }
     L_b2:
         if (v4 != NULL) {
         L_b10:
-            sub_144d9c130(((uint64_t)(v4)));
+            sub_144d9c130(v4);
         }
         *(uint16_u *)&g_14aa4bb9a = v3 + 16;
         *(ptr_u *)&g_14aa4bb90 = v7;
@@ -61,6 +61,6 @@ float class_1461d86b0::vf7()
     }
     v17 = v2 * v1;
     *(uint16_u *)&g_14aa4bb98 = v5 + 1;
-    *(float_u *)(((char *)(v4)) + ((uint64_t)(uint16_t)v5 << 2)) = v17;
+    *(float_u *)(v4 + ((uint64_t)(uint16_t)v5 << 2)) = v17;
     return v17;
 }

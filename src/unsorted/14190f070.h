@@ -13,6 +13,8 @@ extern "C" {
 struct class_1465f7200;
 struct s_140001550_33;
 
+extern const uint8_t g_146767444[];
+
 void *sub_14190f130(struct s_14190f130_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

@@ -15,10 +15,10 @@
 
 void sub_141b16820(struct s_141b16820_0 *a1)
 {
-    uint64_t v1, v4, v7;
+    uint64_t v1, v4, v8;
     struct s_141b16820_32 *v2;
-    uint32_t v3;
-    void *v5, *v6;
+    uint32_t v3, v5;
+    void *v6, *v7;
     uint8_t local_e8[32];
     uint8_t local_c8[32];
     uint8_t local_a8[32];
@@ -48,19 +48,20 @@ void sub_141b16820(struct s_141b16820_0 *a1)
     v3 = v2->f0x4_32 + 1;
     v4 = 0xffffffffffffff40;
     for (;;) {
+        v5 = v3 - 1;
         if (v3 == 1) {
-            v5 = (void *)v2 + 96;
+            v6 = (void *)v2 + 96;
             break;
         }
-        v6 = (void *)v2->f0x8_64;
-        v7 = v4 + 192;
-        if (*(uint32_u *)(v6 + v4 + 336) == 299) {
-            v5 = v6 + v7;
+        v7 = (void *)v2->f0x8_64;
+        v8 = v4 + 192;
+        if (*(uint32_u *)(v7 + v4 + 336) == 299) {
+            v6 = v7 + v8;
             break;
         }
-        v3 = v3 - 1;
-        v4 = v7;
+        v3 = v5;
+        v4 = v8;
     }
     sub_1403c9020(local_68);
-    sub_145b24810(v5, a1); return;
+    sub_145b24810(v6, a1); return;
 }

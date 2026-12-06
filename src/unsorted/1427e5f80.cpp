@@ -9,25 +9,28 @@
 #include "unsorted/144ec8b40.h"
 #include "unsorted/14583e640.h"
 
-void class_1462ede80__vf1(uint64_t a1, void *a2)
+int8_t class_1462ede80__vf1(uint64_t a1, void *a2)
 {
-    uint32_t v1;
+    uint64_t v1, v3;
+    uint32_t v2;
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1427e6090(&local_14);
-    v1 = *(uint32_u *)a2;
-    if (local_14 != v1) {
-        local_18 = v1;
-        sub_14402c660(((uint64_t)((struct class_146209118 *)__noarg)), &local_18);
+    sub_1427e6090(&local_14,   &v1);
+    v2 = *(uint32_u *)a2;
+    if (local_14 == v2) {
+        v3 = (v1 & 0xffffffffffffff00) | 1;
+    } else {
+        local_18 = v2;
+        v3 = sub_14402c660((struct class_146209118 *)__noarg, &local_18);
     }
-    return;
+    return v3;
 }
 
-void class_1462ede80__vf2(uint64_t a1, void *a2)
+void *class_1462ede80__vf2(uint64_t a1, void *a2)
 {
     sub_1427e6090(a2);
-    return;
+    return a2;
 }
 
 uint64_t class_1462ede80::vf10()
@@ -38,7 +41,7 @@ uint64_t class_1462ede80::vf10()
 
     if (this->f0x24_8 == 1) {
         sub_144ec8b40();
-        v1 = *(ptr_u *)(((char *)(sub_14583e680())) + 104);
+        v1 = *(ptr_u *)(sub_14583e680() + 104);
         if (v1 == NULL) {
             v2 = 0;
         } else {
@@ -49,7 +52,7 @@ uint64_t class_1462ede80::vf10()
     sub_144ec8b40();
     v3 = (struct s_142379c00_0 *)sub_14583e680();
     sub_142379c00(v3, this->f0x20_32, 1);
-    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140864100)(((struct class_1462f1ef0 *)(this)), 0x4bcd2941)));
+    return sub_140864100(this, 0x4bcd2941);
 }
 
 void class_1462ede80::vf19()

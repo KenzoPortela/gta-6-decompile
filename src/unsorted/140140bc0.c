@@ -35,7 +35,10 @@ int32_t sub_140140bc0(struct s_140140bc0_0 *a1, void *a2, struct s_140140bc0_2 *
     } else {
         v2 = u128(0xffffffffffffffff, 0xffffffffffffffff);
     }
-    if ((v_eq64x2(v2 & *(uint128_u *)((void *)a1 + 1136), 0) & u128(0x8000000000000000, 0x8000000000000000)) != 0 || (a1->f0x480_64 & (uint64_t)v2) != 0) {
+    if ((v_eq64x2(v2 & *(uint128_u *)((void *)a1 + 1136), 0) & u128(0x8000000000000000, 0x8000000000000000)) != 0) {
+        return 0;
+    }
+    if ((a1->f0x480_64 & (uint64_t)v2) != 0) {
         return 0;
     }
     if (v1) {

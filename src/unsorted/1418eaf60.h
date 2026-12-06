@@ -19,7 +19,6 @@ struct class_1463f0340;
 struct s_14179d4f0_1;
 struct s_1401807d0_0;
 
-void class_1463f0340__vf7(struct class_1463f0340 *self, struct s_1418eaf60_1 *a2);
 void sub_1418eb160(struct s_1418eb160_0 *a1, void *a2);
 void sub_1418eb1a0(struct s_1418eb160_0 *a1, void *a2);
 

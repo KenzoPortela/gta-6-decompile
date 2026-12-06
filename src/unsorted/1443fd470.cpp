@@ -33,8 +33,8 @@ int8_t class_146617370::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    v4 = ((char *)(v3)) + 7600;
-    v5 = (uint32_t)sub_145211700(((struct class_1466d26b0 *)(v4)));
+    v4 = v3 + 7600;
+    v5 = (uint32_t)sub_145211700(v4);
     if (v5 < 1) {
         return 0;
     }

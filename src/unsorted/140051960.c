@@ -18,7 +18,7 @@ int32_t sub_140051960(uint64_t a1)
     struct s_140051960_34 *v4;
 
     v1 = a1 & 0xfffffffffffffff0;
-    if (__builtin_expect(!!((uint8_t)sub_144f8be40(*(uint32_u *)(v1 + 156), 0, 0) != 0), 0)) {
+    if ((uint8_t)sub_144f8be40(*(uint32_u *)(v1 + 156), 0, 0) != 0) {
         return 0;
     }
     if ((uint8_t)sub_140051a10(a1) == 0) {

@@ -5,7 +5,7 @@
 #include "unsorted/140005030.h"
 #include "unsorted/144fb1bb0.h"
 
-float sub_144fb1b70(struct s_144fb1b70_0 *a1, struct s_144fb1b70_1 *a2)
+void sub_144fb1b70(struct s_144fb1b70_0 *a1, struct s_144fb1b70_1 *a2)
 {
     uint32_t v1;
 
@@ -18,5 +18,5 @@ float sub_144fb1b70(struct s_144fb1b70_0 *a1, struct s_144fb1b70_1 *a2)
     }
     a1->f0x0_32 = v1;
     a1->f0x4_32 = 0;
-    return as_f32(v1);
+    return;
 }

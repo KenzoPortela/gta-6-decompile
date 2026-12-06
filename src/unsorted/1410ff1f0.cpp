@@ -11,10 +11,10 @@ uint64_t class_14659fa50::vf33(void *a2, struct s_1410ff1f0_2 *a3)
     uint64_t v3, v4;
 
     v1 = (struct s_1410ff1f0_32 *)a3->f0x8_64;
-    v2 = (void *)(*(uint64_u *)(((char *)((void *)this)) + ((int64_t)(int32_t)this->f0x430_32 << 3) + 40) + v1->f0x10_64);
+    v2 = (void *)(*(uint64_u *)((void *)this + ((int64_t)(int32_t)this->f0x430_32 << 3) + 40) + v1->f0x10_64);
     v3 = VCALL(a3, 4)(a3, v1);
-    if (__builtin_expect(!!(v3 != 8), 0)) {
-        return ((uint64_t)(memcpy(v2, a2, v3)));
+    if (v3 != 8) {
+        return memcpy(v2, a2, v3);
     }
     v4 = *(uint64_u *)a2;
     *(uint64_u *)v2 = v4;

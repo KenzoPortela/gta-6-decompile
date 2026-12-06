@@ -16,9 +16,8 @@ void sub_142bdb5e0(uint64_t a1)
             if ((((uint32_t)a1 ^ (uint32_t)v2) & 0xff0000) != 0) break;
             v3 = ((uint32_t)v2 & 0xff000000) + (uint64_t)((uint32_t)a1 & 0xffffff) + 0x1000000;
             v4 = *(uint64_u *)&g_147c17778 + v1;
-            v5 = *(uint32_u *)v4;
+            v5 = atomic_cas32(v4, (uint32_t)v2, v3);
             v6 = (uint32_t)v2 == v5;
-            *(uint32_u *)v4 = v6 ? v3 : v5;
             if ((uint32_t)v2 != v5) {
                 a1 = v3;
                 v2 = v6 ? v2 : (uint64_t)v5;

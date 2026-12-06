@@ -3,10 +3,9 @@
 #include "unsorted/144224a40.h"
 #include "unsorted/1436ca3c0.h"
 
-uint64_t sub_144224a40(struct s_144224a40_0 *a1, void *a2)
+void sub_144224a40(struct s_144224a40_0 *a1, void *a2)
 {
-    uint32_t v1;
-    uint64_t v2;
+    uint32_t v1, v2;
 
     v1 = a1->f0x98_32;
     if (v1 == 0) {
@@ -19,17 +18,17 @@ uint64_t sub_144224a40(struct s_144224a40_0 *a1, void *a2)
         if (v1 != 2) {
             v2 = 0;
             *(uint32_u *)a2 = v2;
-            return v2;
+            return;
         }
         if (a1->f0xd6_8 == 1) {
             if (a1->f0xd3_8 == 0 && a1->f0xde_8 == 0 && a1->f0xa8_32 != 0) {
                 v2 = 0;
                 *(uint32_u *)a2 = v2;
-                return v2;
+                return;
             }
         }
         v2 = 0xa954340e;
     }
     *(uint32_u *)a2 = v2;
-    return v2;
+    return;
 }

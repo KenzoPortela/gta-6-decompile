@@ -34,9 +34,8 @@ void sub_1452c9050(struct s_1452c9050_0 *a1, void *a2)
     v2 = a1->f0x8_64;
     for (;;) {
         *(uint32_u *)a2 = v2;
-        v3 = a1->f0x8_64;
+        v3 = atomic_cas64((uint64_t)&a1->f0x8_64, v2, ((v2 & 0xffffffff00000000) | v1) + 0x100000000);
         v4 = v2 == v3;
-        a1->f0x8_64 = v4 ? ((v2 & 0xffffffff00000000) | v1) + 0x100000000 : v3;
         if (v2 != v3) {
             v2 = v4 ? v2 : v3;
         } else {

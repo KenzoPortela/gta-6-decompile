@@ -18,8 +18,8 @@ struct class_1465e8500 *sub_144382230(struct class_1465e8500 *a1, uint32_t a2, u
     return a1;
 }
 
-int32_t sub_144382280(void *a1, uint32_t a2)
+void sub_144382280(void *a1, uint32_t a2)
 {
     *(uint32_u *)a1 = a2 != 0 ? (a2 != 1 ? (uint32_t)0 : 0x5ef876a0) : 0x78bd1491;
-    return 0;
+    return;
 }

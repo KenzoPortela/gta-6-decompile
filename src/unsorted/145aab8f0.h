@@ -29,9 +29,9 @@ struct s_140aa5230_0;
 extern uint32_t g_14a9adadc;
 
 void sub_145aab8f0(struct s_145aab8f0_0 *a1, struct s_145aab8f0_1 *a2, uint8_t a3, uint32_t a4);
-uint64_t sub_145aabb40(struct class_14626fc80 *a1);
+void sub_145aabb40(struct class_14626fc80 *a1);
 int32_t sub_145aabbf0(struct s_141961940_0 *a1, struct s_141961940_0 *a2);
-uint64_t sub_145aabc90(struct s_145aabc90_0 *a1, void *a2);
+void sub_145aabc90(struct s_145aabc90_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

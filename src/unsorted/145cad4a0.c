@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/145cad4a0.h"
 #include "unsorted/14003afa0.h"
+#include "unsorted/1401ebae0.h"
 #include "unsorted/1403e3090.h"
 #include "unsorted/141bf2360.h"
 #include "unsorted/142226aa0.h"
@@ -11,7 +12,7 @@
 #include "unsorted/1450cc300.h"
 #include "unsorted/145b784b0.h"
 
-void sub_145cad4a0(void)
+struct s_144fd9d80_16 *sub_145cad4a0(void)
 {
     struct s_145b78930_0 *v1;
     struct s_145cad4a0_32 *v2;
@@ -28,6 +29,5 @@ void sub_145cad4a0(void)
     }
     v4 = local_18;
     *(ptr_u *)&g_14760e898 = v1;
-    sub_144fd9d80(v4);
-    return;
+    return (struct s_144fd9d80_16 *)sub_144fd9d80(v4);
 }

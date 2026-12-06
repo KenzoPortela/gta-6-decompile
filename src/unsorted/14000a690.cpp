@@ -5,7 +5,7 @@
 #include "unsorted/144eb14c0.h"
 #include "unsorted/14541a710.h"
 
-void class_1466cd800::vf4()
+int32_t class_1466cd800::vf4()
 {
     struct s_14000a690_33 *v1;
 
@@ -15,5 +15,5 @@ void class_1466cd800::vf4()
     }
     this->f0x30_32 = this->f0x30_32 | 0x1ffff;
     this->f0x34_64 = 0xffffffff;
-    return;
+    return 0xffffffff;
 }

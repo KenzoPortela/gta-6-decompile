@@ -62,9 +62,9 @@ struct s_1401c34e0_0;
 void sub_140b86340(struct s_140b86340_0 *a1, struct s_140846130_1 *a2, void *a3, void *a4);
 void sub_140b86630(uint32_t a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_140b86640(struct s_140b86640_0 *a1);
-int32_t sub_140b866c0(struct s_140b866c0_0 *a1);
+void sub_140b866c0(struct s_140b866c0_0 *a1);
 void sub_140b867b0(struct s_140b867b0_0 *a1, struct s_140b867b0_1 *a2);
-uint64_t sub_140b86910(struct s_140b86910_0 *a1, void *a2);
+void sub_140b86910(struct s_140b86910_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

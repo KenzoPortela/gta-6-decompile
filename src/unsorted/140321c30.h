@@ -4,17 +4,19 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/1401ff730.h"
+#define s_140321dc0_0 s_140200cf0_0
+#define s_140321e40_0 s_140200cf0_0
 #define s_140321e40_33 s_140321e40_32
 #define s_140321e40_34 s_1400027a0_34
 #define s_140321e40_35 s_140001440_32
 #define s_140322000_0 s_140127870_32
-#define s_140322140_32 s_1400bf940_32
+#define s_140322140_32 s_1400bf940_16
 #define s_140322140_33 s_140201750_32
-#define s_140322140_34 s_1400bf940_32
+#define s_140322140_34 s_1400bf940_16
 #define s_140322240_0 s_1400ca9a0_35
 #define s_140322260_0 s_140322240_0
 #define s_1403222d0_32 s_140263e20_32
-#define s_1403223c0_0 s_140003ab0_36
+#define s_1403223c0_0 s_140001140_32
 #define s_1403223c0_33 s_140003340_34
 #define s_1403223c0_35 s_140003340_34
 #define s_14010afa0_1 s_140032130_34
@@ -233,8 +235,6 @@ struct s_1403223c0_34 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1403223c0_34) == 32, "");
 #define s_140321c30_0 class_14651e490
-#define s_140321dc0_0 class_14651f720
-#define s_140321e40_0 class_14651f720
 #define s_1403223c0_36 class_146560330
 
 struct class_14631ed10;
@@ -242,17 +242,15 @@ struct class_14631ee50;
 struct s_140032130_34;
 #define s_140321c30_0 class_14651e490
 struct class_14651e490;
-#define s_140321dc0_0 class_14651f720
-struct class_14651f720;
-#define s_140321e40_0 class_14651f720
-struct class_14651f720;
+struct s_140200cf0_0;
+struct s_140200cf0_0;
 struct s_140127870_32;
 struct s_140322210_0;
 struct s_1400ca9a0_35;
 struct s_1400ca9a0_35;
 struct s_140322280_0;
 struct s_1403222f0_0;
-struct s_140003ab0_36;
+struct s_140001140_32;
 
 void sub_140321c30(struct s_140321c30_0 *a1, uint8_t a2, struct s_14010afa0_1 *a3);
 void sub_140321dc0(struct s_140321dc0_0 *a1);

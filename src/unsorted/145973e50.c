@@ -15,23 +15,24 @@ void sub_145973e50(struct s_145973e60_0 *a1, int32_t a2, int32_t a3)
 void sub_145973e60(struct s_145973e60_0 *a1, int32_t a2, int32_t a3)
 {
     struct s_145973e60_32 *v1;
-    void *v2;
-    uint64_t v3, v4;
-    struct s_145973e60_33 *v5, *v6;
+    void *v2, *v3;
+    uint64_t v4, v5;
+    struct s_145973e60_33 *v6, *v7;
 
     v1 = (struct s_145973e60_32 *)a1->f0x50_64;
     v2 = (void *)v1->f0x90_64;
-    v3 = (int64_t)a2 << 3;
-    v4 = (int64_t)a3 << 3;
-    v5 = (struct s_145973e60_33 *)sub_145973f10((void *)v1 + 608, *(uint64_u *)(v2 + v3), *(uint64_u *)(v2 + v4), (uint32_t)a2, a3);
-    *(ptr_u *)(v1->f0x90_64 + v3) = (void *)v5 + 104;
-    *(ptr_u *)(v1->f0x90_64 + v4) = (void *)v5 + 136;
-    sub_140f6b790((void *)v1 + 112, (void *)v5 + 168);
-    v6 = (struct s_145973e60_33 *)(a1->f0x58_64 + 64);
-    v5->f0x0_64 = v6->f0x0_64;
-    v5->f0x8_64 = (uint64_t)v6;
-    *(ptr_u *)(v6->f0x0_64 + 8) = v5;
-    v6->f0x0_64 = (uint64_t)v5;
+    v3 = (void *)v1 + 112;
+    v4 = (int64_t)a2 << 3;
+    v5 = (int64_t)a3 << 3;
+    v6 = (struct s_145973e60_33 *)sub_145973f10((void *)v1 + 608, *(uint64_u *)(v2 + v4), *(uint64_u *)(v2 + v5), (uint32_t)a2, a3);
+    *(ptr_u *)(v1->f0x90_64 + v4) = (void *)v6 + 104;
+    *(ptr_u *)(v1->f0x90_64 + v5) = (void *)v6 + 136;
+    sub_140f6b790(v3, (void *)v6 + 168);
+    v7 = (struct s_145973e60_33 *)(a1->f0x58_64 + 64);
+    v6->f0x0_64 = v7->f0x0_64;
+    v6->f0x8_64 = (uint64_t)v7;
+    *(ptr_u *)(v7->f0x0_64 + 8) = v6;
+    v7->f0x0_64 = (uint64_t)v6;
     return;
 }
 

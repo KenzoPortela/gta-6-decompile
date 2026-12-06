@@ -40,7 +40,7 @@ void sub_1455885a0(void)
         *(uint32_u *)&local_60[3] = 0x1010101;
         *(uint8_t *)&local_60[7] = 1;
         if ((uint8_t)sub_1452c9ad0(v7->f0x8_64, local_60) != 0) {
-            sub_140cde330(v6);
+            sub_140cde330(v6, 0);
         }
     continue_b2:
         v8 = v3 + 1;

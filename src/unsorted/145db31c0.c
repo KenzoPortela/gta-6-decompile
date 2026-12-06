@@ -76,7 +76,7 @@ void sub_145db3580(void *a1)
             *(uint64_u *)&g_1498c6f28 = 0x200000002;
             *(v256_u *)&g_1498c6f30 = v1;
             *(v256_u *)&g_1498c6f50 = v2;
-            atexit(sub_143e07f60);
+            atexit(sub_143e07f60, 39, 0, 8);
             sub_1455db934(&g_1498c6f70);
         }
     }

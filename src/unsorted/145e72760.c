@@ -14,7 +14,7 @@ __regs_t sub_145e72760(void)
     uint128_t local_18;
 
     if (*(uint64_u *)&g_149e52278 == 0) {
-        rax = (struct s_140222100_0 *)((void * (*)(FD_ANYARGS))sub_140221da0)(  &xmm0);
+        rax = (struct s_140222100_0 *)sub_140221da0(  &xmm0);
         *(ptr_u *)&g_149e52278 = rax;
         if (rax != NULL) {
             sub_140222100(rax, 0, 20.0f, 500, 500);

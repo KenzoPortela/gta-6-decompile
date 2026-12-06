@@ -20,7 +20,7 @@ void sub_1405d6610(void)
     if ((uint8_t)sub_1405d66c0() != 0) {
         sub_145318400();
     }
-    if (__builtin_expect(!!((uint8_t)sub_1405d66b0() != 0), 0)) {
+    if ((uint8_t)sub_1405d66b0() != 0) {
         *(uint128_t *)local_28 = 0;
         *(uint32_u *)&local_28[24] = 4;
         *(uint64_u *)&local_28[32] = 0;

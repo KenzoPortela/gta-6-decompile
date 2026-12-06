@@ -12,5 +12,5 @@ uint64_t class_1462e6510__vf22(struct class_1462e6510 *self)
     if (v1 != (uint64_t)class_1462e6510__vf82) {
         return ((fn_t)v1)(self, class_1462e6510__vf82);
     }
-    return class_1462e6510__vf82(self);
+    return class_1462e6510__vf82(self, 80);
 }

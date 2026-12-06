@@ -19,5 +19,6 @@ void sub_1430a46e0(struct s_1430a46e0_0 *a1, struct s_1430a46e0_1 *a2, uint64_t 
             sub_140cd9090(a2->f0x8_64, a1->f0x10_64, v2); return;
         }
     }
-    sub_140cd9090(a2->f0x8_64, a1->f0x10_64, 0); return;
+    v2 = 0;
+    sub_140cd9090(a2->f0x8_64, a1->f0x10_64, v2); return;
 }

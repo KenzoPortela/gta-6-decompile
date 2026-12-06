@@ -9,7 +9,7 @@ struct s_1402af170_0 {
         struct __attribute__((packed)) {
             uint64_t f0x0_64;
             uint8_t _pad_0x8[52];
-            uint32_t f0x3c_32;
+            union { uint32_t f0x3c_32; float f0x3c_f32; };
             uint8_t _pad_0x40[16];
             uint64_t f0x50_64;
             uint32_t f0x58_32;
@@ -122,7 +122,7 @@ struct s_1402af170_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1402af170_0) == 663, "");
 
-struct class_146208150;
+struct s_1402af170_0;
 
 extern uint32_t g_1484208cc;
 extern uint64_t g_148420940;
@@ -133,6 +133,7 @@ extern uint64_t g_14a92e850;
 extern uint64_t g_14a92e860;
 extern uint32_t g_14a92e868;
 
+void sub_1402af170(struct s_1402af170_0 *a1, uint64_t a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

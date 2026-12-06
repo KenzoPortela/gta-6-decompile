@@ -15,7 +15,7 @@ float sub_142122f90(uint32_t a1, uint64_t a2)
     sub_140240750(local_20, &local_18, a1, 1, 0);
     v1 = (struct s_142122f90_32 *)local_18;
     if (v1 != NULL) {
-        if ((uint32_t)VCALL(v1, 6)(v1)   == 9) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 6))(v1)   == 9) {
             return as_f32(v1->f0x108_32);
         }
     }

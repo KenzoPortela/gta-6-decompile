@@ -10,7 +10,7 @@
 #include "unsorted/145a0cf70.h"
 #include "unsorted/145cacab0.h"
 
-void sub_145cac990(void)
+uint64_t sub_145cac990(void)
 {
     uint64_t v1;
 
@@ -35,5 +35,5 @@ void sub_145cac990(void)
     *(ptr_u *)&g_14760e6d0 = (void *)&g_14760e6b8;
     *(uint64_u *)&g_1499a3290 = 0x7e50015b00000001;
     *(uint64_u *)((void *)&g_1499a3290 + 8) = 0x2291212a09c5f917;
-    return;
+    return (uint64_t)&g_14760e6a8;
 }

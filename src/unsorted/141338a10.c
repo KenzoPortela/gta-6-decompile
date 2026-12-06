@@ -9,19 +9,19 @@
 #include "unsorted/1402a2560.h"
 #include "unsorted/1406b1d50.h"
 
-int32_t sub_141338a10(struct s_141338a10_0 *a1, struct s_1402a2560_1 *a2)
+void sub_141338a10(struct s_141338a10_0 *a1, struct s_1402a2560_1 *a2)
 {
     struct s_141338a10_32 *v1, *v17, *v29, *v31;
     uint32_t v2, v3, v4, v5, v6, v7, v9, v10, v11, v12, v13, v14, v15, v16, v18, v19, v20, v21, v22, v23;
     float v8;
     uint128_t v24;
     v256_t v25;
-    uint8_t v26, v27, v28, v32;
+    uint8_t v26, v27, v28;
     int8_t v30;
 
     v1 = (struct s_141338a10_32 *)a1->f0x318_64;
     if (v1 == NULL) {
-        return sub_1402a2560(a1, a2);
+        sub_1402a2560(a1, a2); return;
     }
     a1->f0x13c_32 = v1->f0x0_32;
     a1->f0x140_32 = v1->f0x10_32;
@@ -198,25 +198,21 @@ int32_t sub_141338a10(struct s_141338a10_0 *a1, struct s_1402a2560_1 *a2)
     v31 = (struct s_141338a10_32 *)a1->f0x318_64;
     a1->f0x5af_8 = (a1->f0x5af_8 & 0xfe) | v31->f0x224_8;
     a1->f0x58c_8 = v31->f0x188_8;
-    v32 = v31->f0x18c_8;
-    a1->f0x5a9_8 = v32;
+    a1->f0x5a9_8 = v31->f0x18c_8;
     a1->f0x5aa_8 = a1->f0x5aa_8 | 0x10;
-    return ((uint64_t)v31 & 0xffffffffffffff00) | v32;
+    return;
 }
 
-float sub_1413392e0(struct s_1413392e0_0 *a1, struct s_1413392e0_1 *a2)
+void sub_1413392e0(struct s_1413392e0_0 *a1, struct s_1413392e0_1 *a2)
 {
-    uint32_t v1;
-
     a1->f0x1a4_32 = a2->f0x0_32;
     a1->f0x1a8_32 = a2->f0x4_32;
     a1->f0x1ac_32 = a2->f0x8_32;
     a1->f0x1b0_32 = a2->f0xc_32;
     a1->f0x1b4_32 = a2->f0x10_32;
     a1->f0x1b8_32 = a2->f0x14_32;
-    v1 = a2->f0x18_32;
-    a1->f0x1bc_32 = v1;
-    return as_f32(v1);
+    a1->f0x1bc_32 = a2->f0x18_32;
+    return;
 }
 
 int8_t sub_141339340(void *a1, void *a2)

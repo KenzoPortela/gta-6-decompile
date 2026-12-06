@@ -8,8 +8,8 @@ void *sub_1454014c0(void *a1)
 {
     struct s_1454014c0_32 *v1;
     uint32_t v2;
-    void *v3, *v5, *v6;
-    uint64_t v4;
+    void *v3, *v6, *v7;
+    uint64_t v4, v5;
 
     v1 = (struct s_1454014c0_32 *)sub_14087cd40(a1);
     if (v1 == NULL) {
@@ -20,16 +20,17 @@ void *sub_1454014c0(void *a1)
         return NULL;
     }
     v3 = (void *)v1->f0x38_64;
-    v4 = 0;
+    v4 = (uint64_t)v2 << 3;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)(v3 + v4);
-        if (v5 == NULL) goto continue_b5;
-        if ((uint8_t)VCALL(v5, 0)(v5, 0xd2548397)   != 0) {
-            v6 = (uint8_t)VCALL(v5, 0)(v5, 0xd2548397)   != 0 ? v5 : NULL;
-            return v6;
+        v6 = *(ptr_u *)(v3 + v5);
+        if (v6 == NULL) goto continue_b5;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 0))(v6, 0xd2548397)   != 0) {
+            v7 = ((uint8_t (*)(FD_ANYARGS))VCALL(v6, 0))(v6, 0xd2548397)   != 0 ? v6 : NULL;
+            return v7;
         }
     continue_b5:
-        v4 = v4 + 8;
-    } while ((uint64_t)v2 << 3 != v4);
+        v5 = v5 + 8;
+    } while (v4 != v5);
     return NULL;
 }

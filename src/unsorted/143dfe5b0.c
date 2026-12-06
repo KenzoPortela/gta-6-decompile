@@ -27,16 +27,20 @@ int32_t sub_143dfe5b0(void *a1, struct s_143dfe5b0_1 *a2)
         switch ((uint64_t)v3) {
         case 0: case 1:
             v5 = a2->f0x8_8 == 0;
-            return sub_143dfe6a0(*(uint8_t *)a1, ((uint64_t)a2 & 0xffffffffffffff00) | (uint8_t)!v5);
+            v4 = ((uint64_t)a2 & 0xffffffffffffff00) | (uint8_t)!v5;
+            return sub_143dfe6a0(*(uint8_t *)a1, v4);
         case 2: case 3: case 11:
             v5 = a2->f0x8_16 == 0;
-            return sub_143dfe6a0(*(uint8_t *)a1, ((uint64_t)a2 & 0xffffffffffffff00) | (uint8_t)!v5);
+            v4 = ((uint64_t)a2 & 0xffffffffffffff00) | (uint8_t)!v5;
+            return sub_143dfe6a0(*(uint8_t *)a1, v4);
         case 4: case 5:
             v5 = a2->f0x8_32 == 0;
-            return sub_143dfe6a0(*(uint8_t *)a1, ((uint64_t)a2 & 0xffffffffffffff00) | (uint8_t)!v5);
+            v4 = ((uint64_t)a2 & 0xffffffffffffff00) | (uint8_t)!v5;
+            return sub_143dfe6a0(*(uint8_t *)a1, v4);
         case 6: case 7:
             v5 = a2->f0x8_64 == 0;
-            return sub_143dfe6a0(*(uint8_t *)a1, ((uint64_t)a2 & 0xffffffffffffff00) | (uint8_t)!v5);
+            v4 = ((uint64_t)a2 & 0xffffffffffffff00) | (uint8_t)!v5;
+            return sub_143dfe6a0(*(uint8_t *)a1, v4);
         case 8:
             v6 = -(int32_t)(0.0f != a2->f0x8_f32);
             break;
@@ -54,15 +58,15 @@ int32_t sub_143dfe5b0(void *a1, struct s_143dfe5b0_1 *a2)
     return sub_143dfe6a0(*(uint8_t *)a1, v4);
 }
 
-void sub_143dfe670(struct s_143dfe670_0 *a1)
+int32_t sub_143dfe670(struct s_143dfe670_0 *a1)
 {
     struct s_143dfe670_32 *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = (struct s_143dfe670_32 *)a1->f0x0_64;
     v2 = sub_143dfe5b0(v1->f0x0_64, v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v2;
-    return;
+    return v2;
 }
 
 int32_t sub_143dfe6a0(uint8_t a1, uint8_t a2)
@@ -70,13 +74,13 @@ int32_t sub_143dfe6a0(uint8_t a1, uint8_t a2)
     return a2 != a1 ? (((uint32_t)a1 & 1) - 1) | 1 : 0;
 }
 
-void sub_143dfe6c0(struct s_143dfe6c0_0 *a1)
+int32_t sub_143dfe6c0(struct s_143dfe6c0_0 *a1)
 {
     struct s_143dfe6c0_32 *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = (struct s_143dfe6c0_32 *)a1->f0x0_64;
     v2 = sub_143dfe6a0(*(uint8_t *)v1->f0x0_64, v1->f0x8_32 != 0);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v2;
-    return;
+    return v2;
 }

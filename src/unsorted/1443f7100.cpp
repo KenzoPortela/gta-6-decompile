@@ -23,7 +23,7 @@ int32_t class_1466197b0::vf4(struct s_14004dc20_0 *a2)
         if (v3 == NULL) {
             v2 = 0;
         } else {
-            ((void (*)(FD_ANYARGS))sub_141a85900)(v3,   &v4);
+            sub_141a85900(v3,   &v4);
             v2 = as_f32((uint32_t)v4) >= this->f0x14_f32;
         }
     }

@@ -24,7 +24,7 @@ int32_t sub_140f29d30(struct s_140f29d30_0 *a1)
             a1->f0x14_32 = 5;
             return 5;
         }
-        v3 = (uint32_t)VCALL(a1, 5)(a1);
+        v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1);
         if (v3 == 1) {
             a1->f0x14_32 = 3;
             goto L_b12;
@@ -43,13 +43,13 @@ int32_t sub_140f29d30(struct s_140f29d30_0 *a1)
             if (a1->f0x19_8 != 1) {
                 return 3;
             }
-            if ((uint8_t)VCALL(a1, 6)(a1)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1)   == 0) {
                 a1->f0x14_32 = 5;
                 return 5;
             }
             a1->f0x14_32 = 4;
         }
-        if ((uint8_t)VCALL(a1, 7)(a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 7))(a1)   != 0) {
             return a1->f0x14_32;
         }
     }

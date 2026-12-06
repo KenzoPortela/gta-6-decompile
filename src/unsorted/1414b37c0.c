@@ -11,9 +11,9 @@
 void sub_1414b37c0(struct s_1414b37c0_0 *a1)
 {
     struct s_1414b37c0_32 *v1;
-    uint32_t v2, v4, v5;
-    uint64_t v3, v6, v7;
-    bool v8;
+    uint32_t v2, v4, v5, v6, v8;
+    uint64_t v3, v7, v9;
+    bool v10;
 
     sub_1414b38a0(a1->f0x0_64);
     sub_1414b3910(a1);
@@ -22,15 +22,15 @@ void sub_1414b37c0(struct s_1414b37c0_0 *a1)
     v3 = v1->f0x20_64;
     v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x7f000000) | v2) + 0x1000000;
     v5 = (v4 & 0x7f000000) != 0 ? v4 : (v2 & 0xffffff) | 0x1000000;
-    v1->f0x10_32 = v1->f0x10_32 - 1;
-    v6 = v5 & 0xffffff;
+    v6 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+    v7 = v5 & 0xffffff;
+    v8 = v5 & 0x7f000000;
     for (;;) {
-        *(uint32_u *)(v1->f0x28_64 + (v6 << 2)) = ((uint32_t)v3 & 0xffffff) | (v5 & 0x7f000000);
-        v7 = v1->f0x20_64;
-        v8 = v3 == v7;
-        v1->f0x20_64 = v8 ? ((v3 & 0xffffffff00000000) | v6) + 0x100000000 : v7;
-        if (v3 != v7) {
-            v3 = v8 ? v3 : v7;
+        *(uint32_u *)(v1->f0x28_64 + (v7 << 2)) = ((uint32_t)v3 & 0xffffff) | v8;
+        v9 = atomic_cas64((uint64_t)&v1->f0x20_64, v3, ((v3 & 0xffffffff00000000) | v7) + 0x100000000);
+        v10 = v3 == v9;
+        if (v3 != v9) {
+            v3 = v10 ? v3 : v9;
         } else {
             break;
         }
@@ -72,7 +72,7 @@ void sub_1414b38a0(uint64_t a1)
         v3 = v4;
     }
     *(uint64_u *)v2 = v3->f0x10_64;
-    sub_144d9c130(v3);
+    sub_144d9c130(v3, 24);
     *(uint32_u *)&g_149ab13d8 = *(uint32_u *)&g_149ab13d8 - 1;
     return;
 }
@@ -84,14 +84,13 @@ void sub_1414b3910(struct s_1414b3910_0 *a1)
     struct s_1414b3910_32 *v7;
 
     v1 = a1->f0x54_32;
-    a1->f0x54_32 = 0;
+    (void)(atomic_xchg32((uint64_t)&a1->f0x54_32, 0));
     if (v1 != 0) {
         v2 = 0;
         do {
             v3 = (uint64_t)a1 + (v2 << 2) + 64;
             if (*(uint32_u *)v3 == -1) goto continue_b7;
-            v4 = *(uint32_u *)v3;
-            *(uint32_u *)v3 = 0xffffffff;
+            v4 = atomic_xchg32(v3, 0xffffffff);
             v5 = (v4 >> 12) & 0x3f8;
             v6 = v4 & 0x7fff;
             v7 = *(ptr_u *)(g_14ab7f690 + v5);

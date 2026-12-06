@@ -8,10 +8,10 @@ extern "C" {
 #define s_1453652f0_34 s_1400faaa0_2
 #define s_1453652f0_35 s_140293e90_2
 #define s_1453652f0_36 s_1400535c0_34
-#define s_1453652f0_37 s_140096f50_48
+#define s_1453652f0_37 s_140096f50_44
 #define s_1453652f0_38 s_140293e90_2
 #define s_1453652f0_39 s_1400535c0_34
-#define s_1453652f0_40 s_140096f50_48
+#define s_1453652f0_40 s_140096f50_44
 
 struct s_1453652f0_0 {
     uint8_t _pad_0x0[8];

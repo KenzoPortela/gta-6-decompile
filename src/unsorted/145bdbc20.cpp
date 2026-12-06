@@ -13,9 +13,9 @@ void class_14639a458::vf1(struct s_140086830_43 *a2)
     if (this->f0x30_8 != 1) {
         return;
     }
-    v1 = (uint32_t)VCALL(a2, 1)(a2);
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2);
     if (v1 == 6) {
-        sub_141dd66a0(this, ((struct s_141dd66a0_1 *)(a2))); return;
+        sub_141dd66a0(this, a2); return;
     }
     if (v1 == 4) {
         sub_142f59070(this, a2->f0x8_8); return;

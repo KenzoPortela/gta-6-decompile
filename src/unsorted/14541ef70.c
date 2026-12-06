@@ -17,7 +17,7 @@ void sub_14541ef70(struct s_14541ef70_0 *a1, void *a2)
         if (v1 == (uint64_t)sub_14503f490) {
             return;
         }
-        if ((uint32_t)((fn_t)v1)(a2, a2, sub_14503f490)   != 1) {
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(a2, a2, sub_14503f490)   != 1) {
             return;
         }
     }

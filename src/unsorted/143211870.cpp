@@ -5,7 +5,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/145aae220.h"
 
-void class_146510a80::vf1()
+struct class_1465109c0 *class_146510a80::vf1()
 {
     struct class_1465109c0 *v1;
 
@@ -14,5 +14,5 @@ void class_146510a80::vf1()
         ((struct class_1465109c0 *)(v1))->ctor();
     }
     this->f0x8_64 = (uint64_t)v1;
-    return;
+    return v1;
 }

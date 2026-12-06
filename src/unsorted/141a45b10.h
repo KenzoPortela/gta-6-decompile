@@ -30,7 +30,7 @@ struct s_1402112f0_0;
 extern uint32_t g_149dc55a8;
 
 void sub_141a45b10(struct s_141a45b10_0 *a1);
-void sub_141a45d90(struct s_141a45d90_0 *a1, float a2);
+uint64_t sub_141a45d90(struct s_141a45d90_0 *a1, float a2);
 uint64_t sub_141a45e00(struct s_141a45e00_0 *a1, float a2);
 void sub_141a45ea0(void *a1);
 void sub_141a45f40(struct s_141a45f40_0 *a1, void *a2);

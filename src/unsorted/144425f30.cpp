@@ -26,7 +26,7 @@ int8_t class_146604610::vf4(struct s_14004dc20_0 *a2)
     }
     v3 = v2->f0x164_32;
     if (v3 != 0x1ffff) {
-        v4 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abbe2e8));
+        v4 = *(ptr_u *)&g_14abbe2e8;
         v5 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)(v3 & 0x1ffff) << 2));
         if ((~v5 & v4->f0x30_32) == 0) {
             v6 = v3 & 0xfffe0000;

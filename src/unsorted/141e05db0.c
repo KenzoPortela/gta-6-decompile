@@ -45,11 +45,11 @@ void sub_141e05db0(uint32_t a1, uint32_t a2)
                 *(uint16_u *)v11 = v13;
                 *(uint16_u *)(v5 + 3092) = *(uint16_u *)(v6 + 3092);
             }
+            v6 = v6 + 3096;
+            v5 = v5 + 3096;
             v14 = v7 - 3096;
             local_48 = v14;
             if (v7 == 3096) break;
-            v5 = v5 + 3096;
-            v6 = v6 + 3096;
             v7 = v14;
         }
     }

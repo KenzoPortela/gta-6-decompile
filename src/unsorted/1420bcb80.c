@@ -8,74 +8,80 @@
 #include "unsorted/144eda0b0.h"
 #include "unsorted/144f96a30.h"
 
-void class_1465d9660__vf1(uint64_t a1, struct s_1420bcb80_1 *a2)
+uint64_t class_1465d9660__vf1(uint64_t a1, struct s_1420bcb80_1 *a2)
 {
     struct s_1420bcb80_32 *v1;
     struct s_1420bcb80_33 *v2;
     struct s_1420bcb80_34 *v3;
     struct s_1420bcb80_35 *v4;
-    struct s_1420bcb80_38 *v5;
-    struct s_1420bcb80_39 *v6;
-    uint32_t v7, v12;
-    void *v8, *v13;
-    uint64_t v9, v14;
+    struct s_1420bcb80_39 *v5;
+    uint32_t v6, v11, v13;
+    void *v7, *v14;
+    uint64_t v8, v9, v15, v16;
     struct s_1420bcb80_37 *v10;
-    struct s_1420bcb80_36 *v11;
+    struct s_1420bcb80_36 *v12;
 
     v1 = (struct s_1420bcb80_32 *)sub_144e6ea00(a2, 0);
     v2 = (struct s_1420bcb80_33 *)sub_144f96a30(a2->f0x80_64);
     if (v1 == NULL || v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
     v3 = (struct s_1420bcb80_34 *)sub_144eda700(v1->f0x9c_32);
     if (v3 == NULL) {
-        return;
+        return (uint64_t)v3;
     }
     v4 = (struct s_1420bcb80_35 *)v2->f0x18_64;
     if (v4 == NULL) {
-        v5 = (struct s_1420bcb80_38 *)v2->f0x10_64;
-        if (v5 == NULL) {
-            return;
+        v2 = (struct s_1420bcb80_33 *)v2->f0x10_64;
+        if (v2 == NULL) {
+            return (uint64_t)v2;
         }
-        v6 = (struct s_1420bcb80_39 *)v5->f0x20_64;
+        v5 = *(ptr_u *)((void *)v2 + 32);
         do {
-            v7 = v6->f0xc_32;
-            if (v7 == 0) goto continue_b18;
-            v8 = (void *)v6->f0x10_64;
+            v6 = v5->f0xc_32;
+            if (v6 == 0) goto continue_b18;
+            v7 = (void *)v5->f0x10_64;
+            v8 = (uint64_t)v6 << 3;
             v9 = 0;
             do {
-                v10 = *(ptr_u *)(v8 + v9);
+                v10 = *(ptr_u *)(v7 + v9);
                 if (v10 != NULL) {
-                    if ((uint8_t)VCALL(v10, 0)(v10, 0xb29ebe07)   != 0) {
-                        v10->f0x3c_32 = v3->f0x10c88_32;
-                        return;
+                    v2 = (struct s_1420bcb80_33 *)VCALL(v10, 0)(v10, 0xb29ebe07);
+                    if ((uint8_t)(uint64_t)v2 != 0) {
+                        v11 = v3->f0x10c88_32;
+                        v10->f0x3c_32 = v11;
+                        return v11;
                     }
                 }
                 v9 = v9 + 8;
-            } while ((uint64_t)v7 << 3 != v9);
+            } while (v8 != v9);
         continue_b18:
-            v6 = (struct s_1420bcb80_39 *)v6->f0x28_64;
-        } while (v6 != NULL);
+            v5 = (struct s_1420bcb80_39 *)v5->f0x28_64;
+        } while (v5 != NULL);
     } else {
-        v11 = (struct s_1420bcb80_36 *)v4->f0x20_64;
+        v12 = (struct s_1420bcb80_36 *)v4->f0x20_64;
         do {
-            v12 = v11->f0xc_32;
-            if (v12 == 0) goto continue_b21;
-            v13 = (void *)v11->f0x10_64;
-            v14 = 0;
+            v13 = v12->f0xc_32;
+            if (v13 == 0) goto continue_b21;
+            v14 = (void *)v12->f0x10_64;
+            v15 = (uint64_t)v13 << 3;
+            v16 = 0;
             do {
-                v10 = *(ptr_u *)(v13 + v14);
+                v10 = *(ptr_u *)(v14 + v16);
                 if (v10 != NULL) {
-                    if ((uint8_t)VCALL(v10, 0)(v10, 0xb29ebe07)   != 0) {
-                        v10->f0x3c_32 = v3->f0x10c88_32;
-                        return;
+                    v4 = (struct s_1420bcb80_35 *)VCALL(v10, 0)(v10, 0xb29ebe07);
+                    if ((uint8_t)(uint64_t)v4 != 0) {
+                        v11 = v3->f0x10c88_32;
+                        v10->f0x3c_32 = v11;
+                        return v11;
                     }
                 }
-                v14 = v14 + 8;
-            } while ((uint64_t)v12 << 3 != v14);
+                v16 = v16 + 8;
+            } while (v15 != v16);
         continue_b21:
-            v11 = (struct s_1420bcb80_36 *)v11->f0x28_64;
-        } while (v11 != NULL);
+            v12 = (struct s_1420bcb80_36 *)v12->f0x28_64;
+        } while (v12 != NULL);
+        v2 = (struct s_1420bcb80_33 *)v4;
     }
-    return;
+    return (uint64_t)v2;
 }

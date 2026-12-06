@@ -8,11 +8,11 @@
 
 struct class_146546100 *class_146546100::vf0(uint32_t a2)
 {
-    this->vt = ((struct class_146546100_vtbl *)((void *)&g_146546100));
+    this->vt = (void *)&g_146546100;
     sub_140c18b60(this->f0x38_32);
     ((struct class_14655e4e0 *)((struct class_14655e4e0 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 64);
     }
     return this;
 }

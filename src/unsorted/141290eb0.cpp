@@ -12,16 +12,15 @@ struct class_1461af2c0 *class_1461af2c0::vf4(uint64_t a2)
 
     v1 = (struct s_141290eb0_32 *)this->f0x10_64;
     if (v1 != NULL) {
-        v2 = v1->f0xc_32;
-        v1->f0xc_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 2)(v1, a2);
             a2 = (uint32_t)a2;
         }
     }
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    *(uint128_u *)((void *)this + 8) = 0;
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }

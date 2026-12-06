@@ -12,9 +12,9 @@ void sub_144c213f0(uint64_t a1, int32_t a2)
 {
     struct s_144c213f0_32 *v1;
     uint64_t v2, v8, v10, v11, v12, v13;
-    void *v3, *v4, *v5, *v6, *v14;
-    uint32_t v7, v9, v15, v17;
-    uint8_t v16, v18;
+    void *v3, *v4, *v5, *v6, *v14, *v17;
+    uint32_t v7, v9, v15, v18;
+    uint8_t v16, v19;
     uint32_t local_3c;
     uint8_t local_38[17];
 
@@ -55,13 +55,14 @@ void sub_144c213f0(uint64_t a1, int32_t a2)
     v15 = *(uint32_u *)v14;
     v16 = v15 != -1;
     if (((v15 == (uint32_t)a2) | (v15 == -1)) == 0) {
+        v17 = (void *)(v12 + 40);
         for (;;) {
-            v13 = ((uint32_t)((v12 + 40 + v13 * 40 - v12) >> 3) * 0xcccccccd) & v9;
+            v13 = ((uint32_t)(((uint64_t)v17 + v13 * 40 - v12) >> 3) * 0xcccccccd) & v9;
             v14 = (void *)(v12 + v13 * 40);
-            v17 = *(uint32_u *)v14;
-            v18 = v17 != -1;
-            v16 = v18;
-            if ((v18 & (v17 != (uint32_t)a2)) != 0) continue;
+            v18 = *(uint32_u *)v14;
+            v19 = v18 != -1;
+            v16 = v19;
+            if ((v19 & (v18 != (uint32_t)a2)) != 0) continue;
             if (v16 != 0) {
                 sub_141f7b580((void *)v1 + 96, v14); return;
             }

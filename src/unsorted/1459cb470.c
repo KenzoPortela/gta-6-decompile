@@ -29,12 +29,12 @@ void sub_1459cb470(struct s_1459cb470_0 *a1)
     sub_143d630b0(v2); return;
 }
 
-void sub_1459cb4d0(uint32_t a1)
+uint64_t sub_1459cb4d0(uint32_t a1)
 {
-    sub_1459cb4e0(a1); return;
+    return sub_1459cb4e0(a1);
 }
 
-void sub_1459cb4e0(uint32_t a1)
+uint64_t sub_1459cb4e0(uint32_t a1)
 {
     uint16_t v1;
     struct s_1459cb4e0_32 *v2;
@@ -47,8 +47,8 @@ void sub_1459cb4e0(uint32_t a1)
         v3 = v2->f0x2a0_64;
         if (v3 != 0) {
             v4 = *(ptr_u *)(*(uint64_u *)&g_14abbdfd8 + 336);
-            VCALL(v4, 2)(v4, a1, v3 + v1 * v2->f0x2a8_64); return;
+            return VCALL(v4, 2)(v4, a1, v3 + v1 * v2->f0x2a8_64);
         }
     }
-    return;
+    return v1;
 }

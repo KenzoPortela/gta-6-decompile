@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_14527df60_0 s_140076200_34
+#define s_14527df60_0 s_140123d80_1
 #define s_14527ccc0_0 s_1402abbd0_1
 #define s_14527ccc0_1 s_1401a1ca0_37
 #define s_14527ccc0_32 s_1401a5af0_34
@@ -60,8 +60,8 @@ extern "C" {
 #define s_14527dff0_58 s_140003a10_33
 #define s_14527dff0_59 s_140003a10_33
 #define s_14527dff0_60 s_140003a10_33
-#define s_14527dff0_61 s_140096f50_165
-#define s_14527dff0_62 s_140096f50_165
+#define s_14527dff0_61 s_140096f50_160
+#define s_14527dff0_62 s_140096f50_160
 #define s_14527dff0_63 s_1400095e0_35
 #define s_14527dff0_64 s_140003a10_33
 #define s_14527dff0_65 s_1400095e0_35
@@ -175,7 +175,7 @@ struct class_14651ccc0;
 struct s_1402abbd0_1;
 struct s_1401a1ca0_37;
 struct s_14527dee0_0;
-struct s_140076200_34;
+struct s_140123d80_1;
 struct s_14527ccc0_33;
 
 void sub_14527ccc0(struct s_14527ccc0_0 *a1, struct s_14527ccc0_1 *a2);

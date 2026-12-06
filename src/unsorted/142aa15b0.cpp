@@ -22,7 +22,7 @@ int8_t class_14631f540::vf8()
     struct s_140e81040_0 *v7;
     bool v8;
 
-    v1 = (struct s_142aa15b0_32 *)sub_1416cf710(((struct s_140188290_32 *)(this->f0x8_64)));
+    v1 = (struct s_142aa15b0_32 *)sub_1416cf710(this->f0x8_64);
     if (v1 == NULL) {
         v2 = 0;
     } else {

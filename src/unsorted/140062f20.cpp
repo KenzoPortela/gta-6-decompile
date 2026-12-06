@@ -20,8 +20,7 @@ void sub_140062f50(struct class_146675a80 *a1)
 
     sub_144ea36a0(((struct class_146675d60 *)(a1)));
     v1 = (struct class_146675a50 *)a1->f0x20_64;
-    v2 = v1->f0x18_32;
-    v1->f0x18_32 = v2 - 1;
+    v2 = atomic_add32((uint64_t)&v1->f0x18_32, 0xffffffff);
     if (v2 == 1) {
         v1->vt->vf0_deleting_dtor(v1, 1);
     }

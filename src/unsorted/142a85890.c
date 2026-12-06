@@ -17,7 +17,7 @@ struct s_14105b8c0_0 *sub_142a85890(struct s_142a85890_0 *a1)
 
     v1 = (struct s_14105b8c0_0 *)sub_1419d4990(a1);
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(&a1->f0x38_64, 2)((void *)a1 + 56)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(&a1->f0x38_64, 2))((void *)a1 + 56)   != 0) {
             *(uint32_u *)&local_30[8] = a1->f0x40_32;
             *(uint64_u *)&local_30[16] = sub_144fb5bf0(a1->f0x48_64, 0xffffffff);
             *(ptr_u *)local_30 = (void *)&g_146317120;

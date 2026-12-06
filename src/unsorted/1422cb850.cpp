@@ -25,26 +25,26 @@ void class_14619d780::vf4(struct s_1422cb850_1 *a2)
         sub_1422616f0(&local_38);
         if (v1 != local_38) {
             sub_141b15260(local_2c);
-            if ((uint8_t)VCALL(a2, 0)(a2, local_2c)   != 0) {
-                sub_1422cb910(((struct class_1461b96a0 *)(this->f0x28_64)), a2);
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_2c)   != 0) {
+                sub_1422cb910(this->f0x28_64, a2);
             }
         } else {
-            sub_14235b6d0(((struct class_1461b9460 *)(a2->f0x8_64)));
+            sub_14235b6d0(a2->f0x8_64);
         }
     } else {
-        sub_14235b6c0(((struct class_1461b9460 *)(a2->f0x8_64)), this);
+        sub_14235b6c0(a2->f0x8_64, this);
     }
     return;
 }
 
 void class_14619d780::vf5()
 {
-    sub_14583f2f0(((struct s_141b151d0_0 *)(this->f0x18_64))); return;
+    sub_14583f2f0(this->f0x18_64); return;
 }
 
 void class_14619d780::vf6()
 {
-    sub_142a53bd0(((struct s_141b151d0_0 *)(this->f0x18_64))); return;
+    sub_142a53bd0(this->f0x18_64); return;
 }
 
 void sub_1422cb910(struct class_1461b96a0 *a1, struct s_142333570_1 *a2)

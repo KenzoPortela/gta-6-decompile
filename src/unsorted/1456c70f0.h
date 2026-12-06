@@ -58,7 +58,7 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 
 void sub_1456c70f0(void *a1, struct s_1456c70f0_1 *a2);
-void sub_1456c7140(struct s_1456c7140_0 *a1, float a2, uint32_t a3);
+uint64_t sub_1456c7140(struct s_1456c7140_0 *a1, float a2, uint32_t a3);
 void sub_1456c7270(struct s_1456c7270_0 *a1, struct s_1456c7270_1 *a2);
 void sub_1456c72f0(struct s_1456c72f0_0 *a1, uint32_t a2);
 __regs_t sub_1456c7380(struct s_1456c74a0_1 *a1, struct s_1456c7380_1 *a2, uint8_t a3);

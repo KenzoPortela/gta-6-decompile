@@ -30,7 +30,7 @@ void sub_140db6370(struct s_140db6370_0 *a1)
         v8 = (struct s_1419b4130_0 *)sub_144e98ab0(v3->f0x8_64);
         if (v8 == NULL) {
             if (v7 == NULL) goto continue_b7;
-        } else if ((uint8_t)VCALL(v7, 1)(v7)   != 0) {
+        } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 1))(v7)   != 0) {
             sub_1419b40c0(v8, v7);
         }
         VCALL(v7, 0)(v7, 1);

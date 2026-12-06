@@ -7,16 +7,15 @@
 #include "unsorted/144e341e0.h"
 #include "unsorted/144ec8bd0.h"
 
-void sub_144ed89c0(void)
+int32_t sub_144ed89c0(void)
 {
     uint32_t v1, v2, v5;
     void *v3;
     struct s_144ed89c0_33 *v4;
 
-    v1 = *(uint32_u *)&g_1493f3608;
-    *(uint32_u *)&g_1493f3608 = v1 + 1;
+    v1 = atomic_add32((uint64_t)&g_1493f3608, 1);
     if (v1 >= *(uint32_u *)&g_1499f704c) {
-        return;
+        return v1;
     }
     v2 = v1;
     v3 = *(ptr_u *)&g_1499f7050;
@@ -26,11 +25,10 @@ void sub_144ed89c0(void)
             sub_144ed8a30(v4->f0x18_64);
             v3 = *(ptr_u *)&g_1499f7050;
         }
-        v5 = *(uint32_u *)&g_1493f3608;
-        *(uint32_u *)&g_1493f3608 = v5 + 1;
+        v5 = atomic_add32((uint64_t)&g_1493f3608, 1);
         v2 = v5;
     } while (v2 < *(uint32_u *)&g_1499f704c);
-    return;
+    return v5;
 }
 
 void sub_144ed8a30(struct s_144ed8a30_0 *a1)

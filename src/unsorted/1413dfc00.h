@@ -97,7 +97,7 @@ extern uint8_t g_14abb3360[];
 extern uint8_t g_14abb3368[];
 extern uint8_t g_14abb3378[];
 
-void sub_1413dfc00(struct s_1413dfc10_0 *a1, struct s_1413dfce0_1 *a2);
+int8_t sub_1413dfc00(struct s_1413dfc10_0 *a1, struct s_1413dfce0_1 *a2);
 int8_t sub_1413dfc10(struct s_1413dfc10_0 *a1, struct s_1413dfce0_1 *a2);
 int8_t sub_1413dfce0(struct s_1413dfce0_0 *a1, struct s_1413dfce0_1 *a2);
 

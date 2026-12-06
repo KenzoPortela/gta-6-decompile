@@ -28,6 +28,8 @@ void *sub_1420251c0(struct class_146404350 *a1)
     uint64_t v7, v17, v18;
     float v8, v13, v14, v15, v16;
     uint128_t v10, v11, v12;
+    bool v20;
+    uint8_t v21;
     uint64_t local_c8;
     uint32_t local_bc;
     uint128_t local_b8;
@@ -80,7 +82,9 @@ void *sub_1420251c0(struct class_146404350 *a1)
         v17 = sub_140668f90(sub_144edcc30(sub_144f3a220(v9), 0));
         v18 = sub_140668f90(sub_144edcc30(local_c8, 0));
         v19 = (uint8_t)sub_14109d480(local_c8, 0, 1) == 0 ? (uint32_t)v18 : 2;
-        if ((uint32_t)v17 == v19 || (((uint32_t)v17 < 3) & (v19 < 3)) != 0) {
+        v20 = (uint32_t)v17 < 3;
+        v21 = v19 < 3;
+        if ((uint32_t)v17 == v19 || (v20 & v21) != 0) {
             if (!(v16 - v15 >= 3.5f)) {
                 v7 = sub_144f3a220(a1->f0x418_32);
                 return (void *)v7;

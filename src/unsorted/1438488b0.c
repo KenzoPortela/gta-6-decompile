@@ -70,9 +70,8 @@ int32_t sub_1438488b0(struct s_1438488b0_0 *a1, struct s_1438488b0_1 *a2)
         if ((int32_t)v25 >= v24) {
             return (v7 & 0xffffffffffffff00) | ((uint8_t)v7 & 1);
         }
-        v26 = a2->f0xda0_32;
+        v26 = atomic_cas32((uint64_t)&a2->f0xda0_32, v25, (uint32_t)v24);
         v27 = v25 == (uint32_t)v26;
-        a2->f0xda0_32 = v27 ? v24 : v26;
         v28 = v27 ? (uint64_t)v25 : (uint64_t)(uint32_t)v26;
         if (v25 != v28) {
             v25 = v28;

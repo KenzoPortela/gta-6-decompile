@@ -9,5 +9,5 @@ void class_14654dc10::vf12()
     if (this->f0x120_32 != 1) {
         return;
     }
-    sub_1441d4360(((char *)((void *)this)) + 288); return;
+    sub_1441d4360((void *)this + 288); return;
 }

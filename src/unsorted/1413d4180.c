@@ -152,11 +152,11 @@ void sub_1413d4180(struct s_1413d4670_0 *a1, struct s_1413d4180_1 *a2)
                 *(v256_u *)&local_218[352] = v33;
                 *(v256_u *)&local_218[364] = v34;
                 *(v256_u *)&local_218[320] = v38;
-                sub_145072400(local_88, local_2c8);
+                sub_145072400(local_88, local_2c8, (uint8_t)v31, v30);
                 *(uint32_u *)&local_88[64] = *(uint32_u *)&local_2c8[64];
                 v39 = (struct s_1413d4180_33 *)sub_142ff2f20(v19, 0x5c1749c6, local_4f8, local_278);
                 if (v39 != NULL) {
-                    if ((uint8_t)VCALL(v39, 1)(v39, 0x2be2df3f)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v39, 1))(v39, 0x2be2df3f)   != 0) {
                         sub_140d23b80(v39, local_4b8);
                         v40 = *(ptr_u *)&g_14a9b3f48;
                         v41 = (uint32_t)(((uint64_t)v39 - v40->f0x0_64) / v40->f0x8_32) & 0x1ffff;

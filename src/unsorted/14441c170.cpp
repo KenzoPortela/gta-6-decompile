@@ -16,10 +16,10 @@ int8_t class_1466092f0::vf4(struct s_14004dc20_0 *a2)
 
     v1 = (struct s_14441c170_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 != NULL) {
-        v2 = ((uint64_t)(sub_14520f7a0(v1->f0x9c_32)));
+        v2 = sub_14520f7a0(v1->f0x9c_32);
         if (v2 != 0) {
             v3 = (void *)(v2 + 3008);
-            v4 = ((uint64_t)(sub_144fde3f0(v3)));
+            v4 = sub_144fde3f0(v3);
             if ((uint8_t)v4 != 0) {
                 return 1;
             }

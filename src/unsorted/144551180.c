@@ -33,17 +33,20 @@ void sub_1445511b0(struct s_1445511b0_0 *a1, uint32_t a2)
 void sub_144551210(struct s_144551210_0 *a1, uint32_t a2)
 {
     int32_t v1;
-    uint64_t v2;
+    uint32_t v2;
+    uint64_t v3, v4;
 
     v1 = a1->f0x11f0_32;
+    v2 = a2 == 0xb85cc15b ? 0xd418625e : (a2 == 0x7570e9f7 ? 0xd418625e : (a2 == 0x4ee87cdf ? 0xd418625e : (a2 == 0x76f0220e ? 0xd418625e : a2)));
     if (v1 < 1) {
         return;
     }
-    v2 = 0;
+    v3 = (int64_t)v1 * 224;
+    v4 = 0;
     for (;;) {
-        if (*(uint32_u *)((void *)a1 + v2 + 312) == (a2 == 0xb85cc15b ? 0xd418625e : (a2 == 0x7570e9f7 ? 0xd418625e : (a2 == 0x4ee87cdf ? 0xd418625e : (a2 == 0x76f0220e ? 0xd418625e : a2))))) break;
-        v2 = v2 + 224;
-        if ((uint64_t)((int64_t)v1 * 224) == v2) {
+        if (*(uint32_u *)((void *)a1 + v4 + 312) == v2) break;
+        v4 = v4 + 224;
+        if (v3 == v4) {
             return;
         }
     }
@@ -53,45 +56,47 @@ void sub_144551210(struct s_144551210_0 *a1, uint32_t a2)
 int8_t sub_144551280(struct s_144551280_0 *a1, uint32_t a2)
 {
     int32_t v1;
-    uint64_t v2;
-    void *v3;
+    uint64_t v2, v3;
+    void *v4;
 
     v1 = a1->f0x11f0_32;
     if (v1 < 1) {
         return 0;
     }
-    v2 = 0;
+    v2 = (int64_t)v1 * 224;
+    v3 = 0;
     for (;;) {
-        v3 = (void *)a1 + v2;
-        if (*(uint32_u *)(v3 + 312) == a2) break;
-        v2 = v2 + 224;
-        if ((uint64_t)((int64_t)v1 * 224) == v2) {
+        v4 = (void *)a1 + v3;
+        if (*(uint32_u *)(v4 + 312) == a2) break;
+        v3 = v3 + 224;
+        if (v2 == v3) {
             return 0;
         }
     }
-    return *(uint8_t *)(v3 + 334);
+    return *(uint8_t *)(v4 + 334);
 }
 
 int8_t sub_1445512c0(struct s_1445512c0_0 *a1, uint32_t a2)
 {
     int32_t v1;
-    uint64_t v2;
-    void *v3;
+    uint64_t v2, v3;
+    void *v4;
 
     v1 = a1->f0x11f0_32;
     if (v1 < 1) {
         return 0;
     }
-    v2 = 0;
+    v2 = (int64_t)v1 * 224;
+    v3 = 0;
     for (;;) {
-        v3 = (void *)a1 + v2;
-        if (*(uint32_u *)(v3 + 312) == a2) break;
-        v2 = v2 + 224;
-        if ((uint64_t)((int64_t)v1 * 224) == v2) {
+        v4 = (void *)a1 + v3;
+        if (*(uint32_u *)(v4 + 312) == a2) break;
+        v3 = v3 + 224;
+        if (v2 == v3) {
             return 0;
         }
     }
-    return *(uint8_t *)(v3 + 333);
+    return *(uint8_t *)(v4 + 333);
 }
 
 void sub_144551300(uint32_t a1, struct s_144551300_1 *a2)

@@ -8,6 +8,6 @@
 struct class_146512b00 *class_146512b00::ctor(uint32_t a2)
 {
     ((struct class_146512660 *)((struct class_146512660 *)this))->ctor(a2);
-    this->vt = ((struct class_146512b00_vtbl *)((void *)&g_146512b00));
+    this->vt = (void *)&g_146512b00;
     return this;
 }

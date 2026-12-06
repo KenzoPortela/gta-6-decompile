@@ -45,8 +45,8 @@ extern "C" {
 #define s_1442dafb0_37 s_140006c10_32
 #define s_1442db120_33 s_14022c070_33
 #define s_1442db120_34 s_140001440_32
-#define s_1442db160_32 s_1402018a0_1
-#define s_1442db160_33 s_1402018a0_1
+#define s_1442db160_32 s_140213530_1
+#define s_1442db160_33 s_140213530_1
 #define s_1442db2a0_33 s_1400cf4b0_33
 #define s_1442db2a0_36 s_1402018a0_1
 #define s_1442db550_33 s_140001440_32
@@ -64,7 +64,7 @@ extern "C" {
 #define s_1442dd2f0_0 s_1400f3720_60
 #define s_1442dd2f0_35 s_140050480_35
 #define s_1442dd8c0_34 s_1442c9580_35
-#define s_1442dda30_34 s_1400049b0_16
+#define s_1442dda30_34 s_140668bc0_1
 #define s_1442dda30_36 s_140014c20_0
 #define s_1442ddfe0_1 s_140103c40_33
 #define s_1442ddfe0_35 s_14003d350_38
@@ -75,7 +75,6 @@ extern "C" {
 #define s_1442df040_34 s_140434cb0_36
 #define s_1442df380_34 s_1442dabe0_38
 #define s_1442df380_36 s_14019cdd0_32
-#define s_1401ef860_0 s_1401ea720_1
 #define s_1442d8b30_1 s_1401bcff0_0
 #define s_1437af270_1 s_1401b6170_1
 #define s_144d9e2f0_0 s_1400525e0_35
@@ -231,7 +230,7 @@ struct class_14659e650;
 struct class_1465cc7c0;
 struct class_1465cc940;
 struct class_1466e2750;
-struct s_1401ea720_1;
+struct s_1401ef860_0;
 struct s_1401bcff0_0;
 #define s_1442db830_0 class_1465cc940
 struct class_1465cc940;

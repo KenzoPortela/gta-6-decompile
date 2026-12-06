@@ -8,12 +8,12 @@
 #include "unsorted/144e741f0.h"
 #include "unsorted/144e74220.h"
 
-void sub_144e73fd0(struct s_144e73fe0_0 *a1)
+int32_t sub_144e73fd0(struct s_144e73fe0_0 *a1)
 {
-    sub_144e73fe0(a1); return;
+    return sub_144e73fe0(a1);
 }
 
-void sub_144e73fe0(struct s_144e73fe0_0 *a1)
+int32_t sub_144e73fe0(struct s_144e73fe0_0 *a1)
 {
     uint64_t v1, v2, v11;
     uint128_t v3, v4, v6, v7, v8, v10, v13, v14;
@@ -66,24 +66,17 @@ void sub_144e73fe0(struct s_144e73fe0_0 *a1)
     v13 = *(uint128_t *)(v1 + 112);
     v14 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v13, v13, 4, 12, 5, 13, 6, 14, 7, 15), 16));
     *(uint128_t *)&local_e8[48] = v_fmuladd32x4(v_shuffle64x2(v14, v14, 1, 3), 0x4200000042000000, v13);
-    sub_144e741f0(a1, local_e8);
+    return sub_144e741f0(a1, local_e8);
+}
+
+void sub_144e741a0(void *a1, void *a2)
+{
+    *(uint128_t *)(a1 + 128) = *(uint128_t *)a2;
     return;
 }
 
-uint128_t sub_144e741a0(void *a1, void *a2)
+void sub_144e741b0(void *a1, void *a2)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_t *)a2;
-    *(uint128_t *)(a1 + 128) = v1;
-    return v1;
-}
-
-uint128_t sub_144e741b0(void *a1, void *a2)
-{
-    uint128_t v1;
-
-    v1 = *(uint128_t *)a2;
-    *(uint128_t *)(a1 + 144) = v1;
-    return v1;
+    *(uint128_t *)(a1 + 144) = *(uint128_t *)a2;
+    return;
 }

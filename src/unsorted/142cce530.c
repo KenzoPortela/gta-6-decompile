@@ -30,13 +30,13 @@ uint64_t sub_142cce530(struct s_142cce530_0 *a1, uint32_t a2, uint32_t a3)
                 }
                 v3 = (struct s_142cce530_32 *)v3->f0x10_64;
             } while (v3 != NULL);
-            if (v2) goto L_142cce587;
+            if (v2) goto L_b6;
         }
         v4 = v1;
         v5 = a1->f0x1307_8 == 0;
         goto L_b10;
     }
-L_142cce587:
+L_b6:
     v6 = (uint32_t)sub_1400f6200(10);
     a1->f0x12f8_32 = v6;
     a1->f0x12f0_64 = sub_144f97130(v6 > -1 ? (uint64_t)(uint32_t)v6 << 3 : 0xffffffffffffffff);

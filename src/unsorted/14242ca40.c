@@ -5,7 +5,7 @@
 #include "unsorted/140890e50.h"
 #include "unsorted/141d63060.h"
 
-void sub_14242ca40(uint32_t a1)
+uint64_t sub_14242ca40(uint32_t a1)
 {
     int32_t v1;
     void *v2, *v3, *v4, *v5, *v6;
@@ -21,27 +21,27 @@ void sub_14242ca40(uint32_t a1)
             if (*(uint32_u *)v3 == a1) {
                 v5 = v3 + 40;
                 *(uint32_u *)v5 = *(uint32_u *)v5 + 1;
-                return;
+                return v1;
             }
             v3 = v3 + 48;
             v4 = v4 - 48;
         } while (v4 != NULL);
         if (v1 == 36) {
-            return;
+            return v1;
         }
     }
     *(uint32_u *)&g_14aa56d20 = v1 + 1;
-    sub_141d63060((void *)&g_14aa56660 + (uint64_t)v2, a1);
+    sub_141d63060((void *)&g_14aa56660 + (uint64_t)v2, a1, 192);
     v6 = (void *)g_14aa56688 + (uint64_t)v2;
     *(uint32_u *)v6 = *(uint32_u *)v6 + 1;
     v7 = *(ptr_u *)(g_14aa56668 + (uint64_t)v2);
     if (v7 == NULL) {
-        return;
+        return (uint64_t)v7;
     }
     v8 = v7->f0x8_f32;
     if (!(v8 > *(float_u *)&g_14aa56d28)) {
-        return;
+        return (uint64_t)v7;
     }
     *(float_u *)&g_14aa56d28 = v8;
-    return;
+    return (uint64_t)v7;
 }

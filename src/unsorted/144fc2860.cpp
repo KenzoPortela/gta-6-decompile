@@ -15,11 +15,11 @@
 int32_t class_1465152f0::vf35()
 {
     uint64_t rsi;
-    uint64_t v1, v2, v4;
+    uint64_t v1, v2, v4, v9;
     uint16_t v3, v7, v8;
     uint8_t v5;
     uint32_t v6;
-    struct s_140006b10_0 *v9;
+    struct s_140006b10_0 *v10;
 
     v1 = (uint64_t)this->vt->vf26__purecall;
     if (v1 != (uint64_t)class_146514a70__vf26) {
@@ -55,9 +55,10 @@ int32_t class_1465152f0::vf35()
     } else {
         v8 = v3;
     }
-    v9 = ((struct s_140004430_0 *)(*(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776)));
-    sub_144da8e30(v9, v8, v4, 48);
-    sub_144da8e20(v9, v8, 0);
-    *(uint16_u *)(((char *)((void *)v9)) + ((uint64_t)((uint32_t)v8 >> 2) << 1) + 0x70c0) = 0;
+    v9 = (uint32_t)v8 >> 2;
+    v10 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
+    sub_144da8e30(v10, v8, v4, 48);
+    sub_144da8e20(v10, v8, 0);
+    *(uint16_u *)((void *)v10 + (v9 << 1) + 0x70c0) = 0;
     return v6;
 }

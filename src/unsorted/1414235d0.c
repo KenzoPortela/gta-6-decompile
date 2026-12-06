@@ -22,7 +22,7 @@ void sub_1414235d0(struct s_1414235d0_0 *a1)
     if (local_30 != 0) {
         sub_145227d00(v1, &local_20);
         v2 = (void *)local_20;
-        if ((uint32_t)VCALL(v2, 6)(v2)   - 2 <= 2) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   - 2 <= 2) {
             sub_145227d00(v1, &local_30);
             sub_141423660(local_30);
         }

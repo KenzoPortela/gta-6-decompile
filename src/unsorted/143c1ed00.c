@@ -4,6 +4,7 @@
 #include "unsorted/140004380.h"
 #include "unsorted/1401167b0.h"
 #include "unsorted/1401175d0.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/14079a840.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/141fc53d0.h"
@@ -13,8 +14,8 @@
 void sub_143c1ed00(uint32_t a1, void *a2)
 {
     void *v1, *v2;
-    uint64_t v3, v4, v5, v6, v7;
-    struct s_1453c7f30_0 *v8;
+    struct s_140aeb590_16 *v3, *v8;
+    uint64_t v4, v5, v6, v7;
     uint8_t local_198[32];
     uint32_t local_178;
     uint32_t local_16c;
@@ -35,18 +36,18 @@ void sub_143c1ed00(uint32_t a1, void *a2)
     *(ptr_u *)&local_140[24] = (void *)sub_140004380;
     v2 = *(ptr_u *)v1;
     VTCALL(v2, 5)(v1, local_140, v2, sub_1401167b0, local_120);
-    v3 = sub_140aeb590(*(uint32_u *)&local_120[4], 0, &g_14abc4288);
-    *(uint64_u *)a2 = v3;
+    v3 = (struct s_140aeb590_16 *)sub_140aeb590(*(uint32_u *)&local_120[4], 0, &g_14abc4288);
+    *(ptr_u *)a2 = v3;
     v4 = *(uint64_u *)&g_14abce178;
-    if (((v4 + 0x1fffff >= v3) & (v4 <= v3)) == 1) {
+    if (((v4 + 0x1fffff >= (uint64_t)v3) & (v4 <= (uint64_t)v3)) == 1) {
         v5 = *(uint64_u *)&g_14abce1e8;
         v6 = (uint64_t)a2 - v5;
         if (((v6 > 0xffffff) | ((uint64_t)a2 < v5)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v6 >> 9)) = 1;
-            v3 = *(uint64_u *)a2;
+            v3 = *(ptr_u *)a2;
         }
     }
-    if (v3 != 0 && *(uint32_u *)&local_120[4] != 0) {
+    if (v3 != NULL && *(uint32_u *)&local_120[4] != 0) {
         v7 = 0;
         do {
             v8 = *(ptr_u *)a2;

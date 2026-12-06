@@ -12,5 +12,5 @@ uint128_t class_14625cbb0::vf120()
     if (v1 != -1.0f) {
         return (uint128_t)as_u32(v1);
     }
-    return ((uint128_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
+    return sub_14060d320(this);
 }

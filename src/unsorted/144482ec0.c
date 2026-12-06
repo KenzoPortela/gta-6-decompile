@@ -8,13 +8,13 @@
 
 int32_t sub_144482ec0(void *a1, void *a2, struct s_144482ec0_2 *a3)
 {
-    uint32_t v1, v5, v11, v13, v14;
+    uint32_t v1, v5, v12, v14, v15;
     uint64_t v2;
     struct s_144482ec0_32 *v3;
     uint16_t v4;
-    bool v6;
-    void *v7, *v8, *v10;
-    uint8_t v9, v12;
+    bool v6, v7;
+    void *v8, *v9, *v11;
+    uint8_t v10, v13;
     uint8_t local_a8[116];
 
     *(uint32_u *)a2 = 0;
@@ -36,49 +36,50 @@ int32_t sub_144482ec0(void *a1, void *a2, struct s_144482ec0_2 *a3)
     }
     v4 = v3->f0x8_16;
     v5 = v1 >> 16;
-    v6 = v3->f0x48_16 != 0;
-    if (v5 >= v4 || ((v4 != 0) | v6) == 0) {
+    v6 = v4 != 0;
+    v7 = v3->f0x48_16 != 0;
+    if (v5 >= v4 || (v6 | v7) == 0) {
         return 0;
     }
-    v7 = (void *)v3->f0x0_64;
-    if (v7 == NULL) {
+    v8 = (void *)v3->f0x0_64;
+    if (v8 == NULL) {
         return 0;
     }
-    v8 = v7 + (uint64_t)v5 * 52;
-    *(uint32_u *)a2 = *(uint8_t *)(v8 + 45);
-    v9 = *(uint8_t *)(v8 + 43);
-    if (v9 == 5) {
+    v9 = v8 + (uint64_t)v5 * 52;
+    *(uint32_u *)a2 = *(uint8_t *)(v9 + 45);
+    v10 = *(uint8_t *)(v9 + 43);
+    if (v10 == 5) {
         a3->f0x0_8 = a3->f0x0_8 | 1;
     }
-    v10 = v8 + 12;
-    v11 = *(uint32_u *)v10;
-    if ((v11 >> 26) & 1) {
+    v11 = v9 + 12;
+    v12 = *(uint32_u *)v11;
+    if ((v12 >> 26) & 1) {
         a3->f0x0_8 = a3->f0x0_8 | 4;
-        v12 = *(uint32_u *)v10;
+        v13 = *(uint32_u *)v11;
     } else {
-        v12 = v11;
+        v13 = v12;
     }
-    if ((v12 & 0x20) != 0) {
+    if ((v13 & 0x20) != 0) {
         a3->f0x0_8 = a3->f0x0_8 | 0x10;
     }
-    if (*(uint8_t *)(v8 + 46) != 0) {
+    if (*(uint8_t *)(v9 + 46) != 0) {
         a3->f0x0_8 = a3->f0x0_8 | 0x20;
     }
-    if (v9 == 0) {
+    if (v10 == 0) {
         a3->f0x0_8 = a3->f0x0_8 | 0x40;
     }
-    v13 = *(uint32_u *)v10;
-    if (((uint8_t)v13 & 0x10) == 0) {
-        v14 = v13;
+    v14 = *(uint32_u *)v11;
+    if (((uint8_t)v14 & 0x10) == 0) {
+        v15 = v14;
     } else {
         a3->f0x0_8 = a3->f0x0_8 | 0x80;
-        v14 = *(uint32_u *)v10;
+        v15 = *(uint32_u *)v11;
     }
-    if ((v14 & 0x70000000) != 0) {
+    if ((v15 & 0x70000000) != 0) {
         a3->f0x1_8 = a3->f0x1_8 | 2;
-        v14 = *(uint32_u *)v10;
+        v15 = *(uint32_u *)v11;
     }
-    if (((uint8_t)v14 & 8) == 0) {
+    if (((uint8_t)v15 & 8) == 0) {
         return 1;
     }
     a3->f0x1_8 = a3->f0x1_8 | 4;

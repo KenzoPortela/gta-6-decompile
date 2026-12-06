@@ -45,7 +45,7 @@ void sub_1421c1e00(struct s_1421c1e00_0 *a1)
         v2 = *(uint64_u *)v1;
         sub_14147b9e0(a1, v1);
         if (v2 != 0) {
-            sub_144d9c130(v2); return;
+            sub_144d9c130(v2, 4); return;
         }
     }
     return;

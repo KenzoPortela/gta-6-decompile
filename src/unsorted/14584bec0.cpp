@@ -8,7 +8,7 @@
 #include "unsorted/141b26180.h"
 #include "unsorted/1433d9770.h"
 
-void class_1463ff090::vf5(struct s_14001cf20_0 *a2)
+int32_t class_1463ff090::vf5(struct s_14001cf20_0 *a2)
 {
     struct s_141b26180_0 *v1;
 
@@ -16,10 +16,10 @@ void class_1463ff090::vf5(struct s_14001cf20_0 *a2)
     if (v1 != NULL) {
         sub_14584bf00(v1, this);
     }
-    sub_141b26060(a2, v1); return;
+    return sub_141b26060(a2, v1);
 }
 
 void sub_14584bf00(struct s_141b26180_0 *a1, struct class_1463ff090 *a2)
 {
-    sub_141b26180(a1, ((struct s_1400095e0_32 *)(((char *)((void *)a2)) + 8))); return;
+    sub_141b26180(a1, (void *)a2 + 8); return;
 }

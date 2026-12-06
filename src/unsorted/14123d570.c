@@ -5,14 +5,13 @@
 #include "unsorted/140863ea0.h"
 #include "unsorted/144d9fa40.h"
 
-void sub_14123d570(struct s_14123d570_0 *a1)
+uint64_t sub_14123d570(struct s_14123d570_0 *a1)
 {
     uint64_t v1, v2, v3;
-    void *v4, *v17;
-    uint8_t v5, v6, v7, v8, v9, v10, v11, v14;
-    struct s_14123d570_32 *v12;
-    float v13;
-    int32_t v15, v16;
+    void *v4, *v15;
+    uint8_t v5, v6, v7, v8, v9, v10, v11;
+    float v12;
+    int32_t v13, v14;
 
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
     v2 = sub_144d9fa40(*(uint32_u *)(v1 + 156));
@@ -40,7 +39,7 @@ void sub_14123d570(struct s_14123d570_0 *a1)
                     } else {
                         v11 = *(uint8_t *)(v4 + 29);
                         if (v11 == 30) {
-                            return;
+                            return v2;
                         }
                         v6 = v11;
                     }
@@ -48,22 +47,22 @@ void sub_14123d570(struct s_14123d570_0 *a1)
             }
         }
     }
-    v12 = *(ptr_u *)(v2 + ((uint64_t)v6 << 3) + 160);
-    if (v12 == NULL) {
-        return;
+    v2 = *(uint64_u *)(v2 + ((uint64_t)v6 << 3) + 160);
+    if (v2 == 0) {
+        return v2;
     }
     a1->f0x3c5_8 = 0;
-    a1->f0x3b8_8 = v12->f0xa4_8;
-    v13 = v12->f0x6c_f32;
-    if (7.5f > v13) {
-        v14 = 255;
+    a1->f0x3b8_8 = *(uint8_t *)(v2 + 164);
+    v12 = *(float_u *)(v2 + 108);
+    if (7.5f > v12) {
+        v2 = (v2 & 0xffffffffffffff00) | 255;
     } else {
-        v15 = f32_to_i32_trunc(f32_fma(v13, -11.333334f, 340.0f));
-        v16 = v15 < 255 ? v15 : 255;
-        v14 = ~(v16 >> 31) & v16;
+        v13 = f32_to_i32_trunc(f32_fma(v12, -11.333334f, 340.0f));
+        v14 = v13 < 255 ? v13 : 255;
+        v2 = (uint32_t)(~(v14 >> 31) & v14);
     }
-    a1->f0x60_8 = v14;
-    v17 = (void *)(v1 + 50);
-    *(uint8_t *)v17 = *(uint8_t *)v17 | 1;
-    return;
+    a1->f0x60_8 = v2;
+    v15 = (void *)(v1 + 50);
+    *(uint8_t *)v15 = *(uint8_t *)v15 | 1;
+    return v2;
 }

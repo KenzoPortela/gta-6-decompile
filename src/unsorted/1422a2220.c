@@ -3,7 +3,7 @@
 #include "unsorted/1422a2220.h"
 #include "unsorted/14068d8f0.h"
 
-void sub_1422a2220(void)
+int32_t sub_1422a2220(void)
 {
-    sub_14068d8f0(); return;
+    return sub_14068d8f0();
 }

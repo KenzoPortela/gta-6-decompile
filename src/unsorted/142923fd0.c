@@ -171,23 +171,24 @@ int8_t sub_142923fd0(struct s_145087320_0 *a1, struct s_140047530_1 *a2)
 void sub_1429244f0(void *a1, struct s_1429244f0_1 *a2)
 {
     uint32_t v1;
-    uint128_t v2, v3, v5;
-    uint64_t v4;
+    uint128_t v2, v3, v6;
+    uint64_t v4, v5;
 
     v1 = a2->f0x100_32;
     if (v1 == 0) {
         v2 = u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
         v3 = u128(0xff7fffffff7fffff, 0xff7fffffff7fffff);
     } else {
-        v4 = 0;
+        v4 = (uint64_t)v1 << 4;
+        v5 = 0;
         v2 = u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
         v3 = u128(0xff7fffffff7fffff, 0xff7fffffff7fffff);
         do {
-            v5 = *(uint128_t *)((void *)a2 + v4);
-            v4 = v4 + 16;
-            v2 = v_fmin_x86_32x4(v5, v2);
-            v3 = v_fmax_x86_32x4(v5, v3);
-        } while ((uint64_t)v1 << 4 != v4);
+            v6 = *(uint128_t *)((void *)a2 + v5);
+            v5 = v5 + 16;
+            v2 = v_fmin_x86_32x4(v6, v2);
+            v3 = v_fmax_x86_32x4(v6, v3);
+        } while (v4 != v5);
     }
     *(uint128_t *)a1 = v2;
     *(uint128_t *)(a1 + 16) = v3;

@@ -14,22 +14,22 @@ extern "C" {
 #define s_142a31d90_0 s_142a28bd0_0
 #define s_142a31de0_0 s_142a28bd0_0
 #define s_142a324a0_0 s_142a28bd0_0
-#define s_142a31b00_32 s_140003ab0_36
+#define s_142a31b00_32 s_140001140_32
 #define s_142a31fc0_0 s_142a31b00_32
 #define s_142a31e30_0 s_142a31b00_33
 #define s_142a32230_0 s_142a31b00_33
 #define s_142a31f10_1 s_14002e3c0_35
 #define s_142a31f10_33 s_140003730_35
-#define s_142a31f10_34 s_140003ab0_36
+#define s_142a31f10_34 s_140001140_32
 #define s_142a31f10_35 s_140590fa0_0
 #define s_142a31fc0_1 s_140007b80_0
 #define s_142a31fc0_32 s_140592fb0_34
 #define s_142a320b0_0 s_140c80c60_32
 #define s_142a32350_1 s_14214a090_0
 #define s_142a329b0_32 s_140669e30_32
-#define s_142a32bc0_32 s_140003ab0_36
-#define s_142a33220_32 s_140003ab0_36
-#define s_142a33650_32 s_140003ab0_36
+#define s_142a32bc0_32 s_140001140_32
+#define s_142a33220_32 s_140001140_32
+#define s_142a33650_32 s_140001140_32
 #define s_142a336b0_32 s_1416ec790_32
 #define s_142a336b0_33 s_1400c41f0_0
 #define s_142a33820_0 s_142a336b0_33
@@ -196,6 +196,7 @@ _Static_assert(sizeof(struct s_142a33650_0) == 552, "");
 #define s_142a32ae0_0 class_146313280
 #define s_142a33600_0 class_146313280
 
+struct class_146310470;
 struct class_146313280;
 struct class_146313650;
 struct class_146313a40;
@@ -214,7 +215,7 @@ struct s_142a31b00_33;
 struct class_146313280;
 struct s_142a31f10_0;
 struct s_14002e3c0_35;
-struct s_140003ab0_36;
+struct s_140001140_32;
 struct s_140007b80_0;
 struct s_140c80c60_32;
 struct s_142a32120_0;
@@ -296,13 +297,13 @@ void sub_142a32550(void *a1);
 uint64_t sub_142a32560(uint64_t a1, uint32_t a2);
 uint64_t sub_142a32580(uint64_t a1, uint32_t a2);
 struct class_14659e650 *class_146313650__vf2(void);
-void sub_142a325b0(void);
+struct class_146313650 *sub_142a325b0(void);
 void sub_142a325e0(uint64_t a1, struct class_146313650 *a2);
-void sub_142a32680(void *a1, uint32_t a2);
-void sub_142a326c0(void *a1, uint32_t a2);
-void sub_142a32700(void *a1, uint32_t a2);
-void sub_142a32740(void *a1, uint32_t a2);
-void sub_142a32780(void *a1, uint32_t a2);
+struct class_146310470 *sub_142a32680(void *a1, uint32_t a2);
+struct class_146310470 *sub_142a326c0(void *a1, uint32_t a2);
+struct class_146310470 *sub_142a32700(void *a1, uint32_t a2);
+struct class_146310470 *sub_142a32740(void *a1, uint32_t a2);
+struct class_146310470 *sub_142a32780(void *a1, uint32_t a2);
 int8_t class_146313650__vf3(uint64_t a1, void *a2);
 void *class_146313650__vf4(uint64_t a1, void *a2);
 void sub_142a329a0(struct s_142a32ae0_0 *a1, uint32_t a2);
@@ -310,22 +311,22 @@ void sub_142a329b0(struct s_142a329b0_0 *a1, uint32_t a2);
 void sub_142a32a00(struct s_142a32a00_0 *a1, uint32_t a2);
 void sub_142a32ae0(struct s_142a32ae0_0 *a1, uint32_t a2);
 void sub_142a32bc0(struct s_142a32bc0_0 *a1, uint32_t a2);
-void sub_142a32c40(struct s_142a32c40_0 *a1, void *a2);
+uint64_t sub_142a32c40(struct s_142a32c40_0 *a1, void *a2);
 void *sub_142a32cc0(void *a1);
 struct class_14659e650 *class_146313280__vf2(void);
-void sub_142a32d10(void);
+struct class_146313280 *sub_142a32d10(void);
 void sub_142a32d40(uint64_t a1, struct class_146313280 *a2);
 void sub_142a32d50(uint64_t a1, struct s_142a32d60_0 *a2);
 void sub_142a32d60(struct s_142a32d60_0 *a1);
-void sub_142a32ff0(void *a1, uint32_t a2);
-void sub_142a33030(void *a1, uint32_t a2);
-void sub_142a33070(void *a1, uint32_t a2);
-void sub_142a330b0(void *a1, uint32_t a2);
-void sub_142a330f0(void *a1, uint32_t a2);
+struct s_142a32d60_0 *sub_142a32ff0(void *a1, uint32_t a2);
+struct s_142a32d60_0 *sub_142a33030(void *a1, uint32_t a2);
+struct s_142a32d60_0 *sub_142a33070(void *a1, uint32_t a2);
+struct s_142a32d60_0 *sub_142a330b0(void *a1, uint32_t a2);
+struct s_142a32d60_0 *sub_142a330f0(void *a1, uint32_t a2);
 int8_t class_146313280__vf3(uint64_t a1, void *a2);
 void *class_146313280__vf4(uint64_t a1, void *a2);
 int32_t class_146313280__vf6(void);
-void sub_142a33540(void *a1, struct s_142a33540_1 *a2);
+int32_t sub_142a33540(void *a1, struct s_142a33540_1 *a2);
 void sub_142a33570(struct class_146313280 *a1);
 void sub_142a33600(struct class_146313280 *a1);
 void sub_142a33650(struct class_146313280 *a1);

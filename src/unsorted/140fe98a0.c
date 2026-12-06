@@ -36,12 +36,10 @@ void sub_140fe98a0(struct s_140fe98a0_0 *a1, void *a2)
             for (;;) {
                 v12 = *(ptr_u *)(v6 + v11 + 8);
                 if (v12 != NULL) {
-                    v13 = v12->f0x8_32;
-                    v12->f0x8_32 = v13 - 1;
+                    v13 = atomic_add32((uint64_t)&v12->f0x8_32, 0xffffffff);
                     if (v13 == 1) {
                         VCALL(v12, 1)(v12);
-                        v14 = v12->f0xc_32;
-                        v12->f0xc_32 = v14 - 1;
+                        v14 = atomic_add32((uint64_t)&v12->f0xc_32, 0xffffffff);
                         if (v14 == 1) {
                             VCALL(v12, 2)(v12);
                         }

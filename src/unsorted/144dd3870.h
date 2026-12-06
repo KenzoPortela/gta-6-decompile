@@ -51,7 +51,7 @@ struct s_140745f80_32;
 
 int8_t sub_144dd3870(struct s_144dd3870_0 *a1, struct s_144dd3870_1 *a2, uint32_t a3, uint32_t a4, uint32_t a5, uint64_t a6, uint8_t a7, uint64_t a8);
 void sub_144dd3b80(void *a1, uint32_t a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
-uint128_t sub_144dd3ed0(void *a1, void *a2);
+void sub_144dd3ed0(void *a1, void *a2);
 
 #ifdef __cplusplus
 }

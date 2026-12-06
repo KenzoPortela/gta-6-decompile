@@ -23,20 +23,20 @@ extern uint8_t g_14690b8a0[];
 extern uint8_t g_149fee450;
 extern uint64_t g_149fee458;
 
-void sub_145cca8f0(void);
-void sub_145cca900(void);
-void sub_145cca910(void);
-void sub_145cca920(void);
-void sub_145cca930(void);
-void sub_145cca940(void);
+uint64_t sub_145cca8f0(void);
+uint64_t sub_145cca900(void);
+uint64_t sub_145cca910(void);
+uint64_t sub_145cca920(void);
+uint64_t sub_145cca930(void);
+uint64_t sub_145cca940(void);
 uint64_t sub_145cca950(void);
-void sub_145cca9a0(void);
-void sub_145cca9b0(void);
-void sub_145cca9c0(void);
-void sub_145cca9d0(void);
+uint64_t sub_145cca9a0(void);
+uint64_t sub_145cca9b0(void);
+uint64_t sub_145cca9c0(void);
+uint64_t sub_145cca9d0(void);
 uint64_t sub_145cca9e0(void);
 uint64_t sub_145ccaa30(void);
-int8_t sub_145ccaa80(struct s_145ccaa80_0 *a1, uint64_t a2);
+int8_t sub_145ccaa80(struct s_145ccaa80_0 *a1);
 struct class_1466976a0 *sub_145ccaac0(void);
 
 #ifdef __cplusplus

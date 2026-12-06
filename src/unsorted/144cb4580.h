@@ -86,8 +86,8 @@ void sub_144cb46b0(struct s_144cb46b0_0 *a1, struct s_144cb46b0_1 *a2, uint32_t 
 void sub_144cb46f0(struct s_144cb46f0_0 *a1, struct s_144cb46f0_1 *a2, uint32_t a3);
 void sub_144cb4710(struct s_144cb4710_0 *a1, struct s_144cb4710_1 *a2, uint32_t a3);
 void sub_144cb4730(struct s_144cb4730_0 *a1, struct s_144cb4730_1 *a2, uint32_t a3);
-uint128_t sub_144cb4750(void *a1, void *a2);
-uint128_t sub_144cb4760(void *a1, void *a2);
+void sub_144cb4750(void *a1, void *a2);
+void sub_144cb4760(void *a1, void *a2);
 
 #ifdef __cplusplus
 }

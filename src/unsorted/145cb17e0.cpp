@@ -28,7 +28,7 @@ void sub_145cb17e0(void)
                 if (v5 != NULL) {
                     ((struct class_1465f70e0 *)(v5))->ctor();
                     v5->f0x31_8 = 0;
-                    sub_14196b920(((struct s_14007ee40_0 *)(v1)), v3, ((struct class_1465fa390 *)(v5)), (uint32_t)1 << ((uint8_t)v3 & 0x1f));
+                    sub_14196b920(v1, v3, v5, (uint32_t)1 << ((uint8_t)v3 & 0x1f));
                     sub_1452715f0(v1->f0x7d4_32, (uint8_t)v3, 1402, 1);
                     v4 = v1->f0x7d0_32;
                 }
@@ -52,7 +52,7 @@ void sub_145cb17e0(void)
         if (v11 != NULL) {
             ((struct class_1465f70e0 *)(v11))->ctor();
             v11->f0x31_8 = 0;
-            sub_14196b920(((struct s_14007ee40_0 *)(v7)), v9, ((struct class_1465fa390 *)(v11)), (uint32_t)1 << ((uint8_t)v9 & 0x1f));
+            sub_14196b920(v7, v9, v11, (uint32_t)1 << ((uint8_t)v9 & 0x1f));
             sub_1452715f0(v7->f0x7d4_32, (uint8_t)v9, 1402, 1);
             v10 = v7->f0x7d0_32;
         }

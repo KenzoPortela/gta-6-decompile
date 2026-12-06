@@ -6,30 +6,38 @@
 #include "unsorted/14007a980.h"
 #include "unsorted/144e59680.h"
 
-void class_1465f49e0::vf4()
+int32_t class_1465f49e0::vf4()
 {
-    uint32_t v1;
-    uint16_t v2;
-    uint64_t v3, v5;
-    struct s_144e59e00_0 *v4;
+    uint32_t v1, v2, v6;
+    uint64_t v3, v5, v8;
+    uint16_t v4;
+    struct s_144e59e00_0 *v7;
 
     v1 = this->f0x7c_32;
     if ((v1 >> 16) & 1 || this->f0x48_32 == 2) {
-        this->f0x7c_32 = v1 | 0x10000;
+        v2 = v1 | 0x10000;
+        this->f0x7c_32 = v2;
+        v3 = v2;
     } else {
-        v2 = this->f0x26_16 + 1;
-        this->f0x26_16 = v2;
-        if (v2 <= 1) {
-            v3 = (uint8_t)v1;
-            if ((uint32_t)(v3 - 1) <= 3) {
-                v4 = ((struct s_14005b720_0 *)(*(ptr_u *)&g_14a923120));
-                v5 = 0;
+        v4 = this->f0x26_16 + 1;
+        this->f0x26_16 = v4;
+        if (v4 > 1) {
+            v3 = v1;
+        } else {
+            v5 = (uint8_t)v1;
+            v6 = v5 - 1;
+            if (v6 > 3) {
+                v3 = v6;
+            } else {
+                v7 = *(ptr_u *)&g_14a923120;
+                v8 = 0;
                 do {
-                    *(uint16_u *)(((char *)((void *)this)) + (v5 << 1) + 8) = (uint16_t)sub_144e59e00(v4);
-                    v5 = v5 + 1;
-                } while (v3 != v5);
+                    v3 = sub_144e59e00(v7);
+                    *(uint16_u *)((void *)this + (v8 << 1) + 8) = v3;
+                    v8 = v8 + 1;
+                } while (v5 != v8);
             }
         }
     }
-    return;
+    return v3;
 }

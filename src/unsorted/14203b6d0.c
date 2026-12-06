@@ -11,7 +11,7 @@ int32_t sub_14203b6d0(struct s_14203b6d0_0 *a1)
     v1 = (void *)a1->f0x0_64;
     if (v1 == NULL) {
         v2 = 0;
-    } else if ((uint8_t)VCALL(v1, 7)(v1)   == 0) {
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 7))(v1)   == 0) {
         v2 = 0;
     } else if (a1->f0xc_32 != 0) {
         v2 = 0;

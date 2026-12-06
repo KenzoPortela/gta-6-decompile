@@ -19,9 +19,9 @@ void sub_143399cb0(struct s_143399cb0_0 *a1)
     struct s_143399cb0_34 *v3;
     struct s_143399cb0_35 *v4;
     struct s_143399cb0_36 *v5;
-    uint128_t v6, v8, v9, v10, v11, v12, v13, v14, v15, v16;
+    uint128_t v6, v8, v9, v10, v11, v12, v13, v14, v15, v16, v18;
     float v7;
-    uint32_t v17, v18, v19, v20, v21;
+    uint32_t v17, v19, v20, v21;
     v256_t v22, v23;
     uint8_t local_168[16];
     uint8_t local_158[133];
@@ -59,27 +59,26 @@ void sub_143399cb0(struct s_143399cb0_0 *a1)
     v16 = *(uint32_u *)&local_168[8];
     *(uint32_u *)&local_168[8] = 0;
     v17 = v5->f0x4_32;
+    v18 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v13)), 0, 32) & insert128(v15, as_u32(as_f32((uint32_t)v15) * as_f32((uint32_t)v13)), 0, 32);
     if (a1->f0x2c_8 == 1) {
-        v18 = v5->f0x14_32;
-        if (v18 != 0) {
-            v19 = v18;
+        v19 = v5->f0x14_32;
+        if (v19 != 0) {
+            v17 = v19;
             goto L_b10;
         }
     }
-    if (v3->f0x5d_8 != 1) {
-        v19 = v17;
-    } else {
+    if (v3->f0x5d_8 == 1) {
         v20 = v5->f0x24_32;
-        if (v20 == 0) {
-            v19 = v17;
-        } else if (v3->f0x5e_8 != 1) {
-            v19 = v20;
-        } else {
-            v21 = v5->f0x34_32;
-            if (v21 != 0) {
-                v19 = v21;
+        if (v20 != 0) {
+            if (v3->f0x5e_8 != 1) {
+                v17 = v20;
             } else {
-                v19 = v20;
+                v21 = v5->f0x34_32;
+                if (v21 != 0) {
+                    v17 = v21;
+                } else {
+                    v17 = v20;
+                }
             }
         }
     }
@@ -89,12 +88,12 @@ L_b10:
     *(uint32_u *)local_158 = 0x1ffff;
     *(uint128_u *)&local_158[8] = 0;
     v23 = *(v256_u *)local_98;
-    *(uint32_u *)&local_158[24] = v19;
+    *(uint32_u *)&local_158[24] = v17;
     *(ptr_u *)&local_158[32] = v2;
     *(uint64_u *)&local_158[40] = 0xffffffff00000002;
     *(v256_u *)&local_158[80] = v22;
     *(v256_u *)&local_158[48] = v23;
-    *(uint32_u *)&local_158[120] = (uint32_t)sub_144e8f130(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v13)), 0, 32) & insert128(v15, as_u32(as_f32((uint32_t)v15) * as_f32((uint32_t)v13)), 0, 32), v4->f0x4_32, v4->f0x8_32);
+    *(uint32_u *)&local_158[120] = (uint32_t)sub_144e8f130(v18, v4->f0x4_32, v4->f0x8_32);
     *(uint32_u *)&local_158[124] = (uint32_t)sub_144e8f130(v16, v4->f0xc_32, v4->f0x10_32);
     *(uint32_u *)&local_158[112] = (uint32_t)sub_144e8f130(*(uint32_u *)a1->f0x10_64, v5->f0x54_32, v5->f0x58_32);
     *(uint32_u *)&local_158[116] = (uint32_t)sub_144e8f130(a1->f0x20_32, v5->f0x4c_32, v5->f0x50_32);

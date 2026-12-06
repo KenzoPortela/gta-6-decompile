@@ -253,7 +253,7 @@ void sub_1412ab470(void)
     uint128_t local_18;
 
     *(uint32_u *)&g_149dd7d50 = 2;
-    ((void (*)(FD_ANYARGS))sub_141b0d9d0)(0,   &v1);
+    sub_141b0d9d0(0,   &v1);
     if (*(uint8_t *)&g_149dd7dd0 == 0) {
         v2 = (v1 & 0xffffffffffff0000) | 120;
     } else {

@@ -44,8 +44,8 @@ uint128_t sub_1459fd920(struct s_14505a210_0 *a1, struct s_1406e46c0_1 *a2, floa
     uint128_t v1, v2, v5;
     float v3, v4, v6;
 
-    ((float (*)(FD_ANYARGS))sub_1406e46c0)(a1, a2,   &v1);
-    ((__regs_t (*)(FD_ANYARGS))sub_1406e4760)(a1, a2,   &v2);
+    sub_1406e46c0(a1, a2,   &v1);
+    sub_1406e4760(a1, a2,   &v2);
     v3 = *(float_u *)&g_14a1e83b0;
     v4 = v3 + -0.1f;
     if (!(v4 >= 1e-6f)) {

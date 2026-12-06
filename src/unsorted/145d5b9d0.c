@@ -28,7 +28,7 @@ void sub_145d5b9d0(struct s_140982ce0_0 *a1, struct s_145d5b9d0_1 *a2)
     v6 = *(ptr_u *)&g_14a01fed0;
     if (v6 != NULL) {
         sub_144ffa0a0(a1, local_58);
-        if ((uint8_t)VCALL(v6, 22)(v6, local_58)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 22))(v6, local_58)   != 0) {
             return;
         }
     }

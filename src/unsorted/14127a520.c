@@ -27,37 +27,38 @@ int32_t sub_14127a520(void *a1, uint16_t a2, struct s_14127a610_1 *a3, void *a4)
 {
     struct s_14127a520_32 *v1;
     struct s_14127a520_33 *v2;
-    uint64_t v3;
-    uint32_t v4, v5, v6, v7, v10, v11, v12;
-    void *v8, *v9;
+    uint64_t v3, v4;
+    uint32_t v5, v6, v7, v8, v11, v12, v13;
+    void *v9, *v10;
 
     if (a2 == 0) {
         return 0;
     }
     v1 = *(ptr_u *)&g_14ab83d70;
     v2 = *(ptr_u *)&g_14abbe2e8;
-    v3 = 0;
+    v3 = (uint32_t)a2 << 2;
+    v4 = 0;
     do {
-        v4 = *(uint32_u *)(a1 + v3);
-        if (v4 == 0x1ffff) goto continue_14127a5ed;
-        v5 = v4 & 0x1ffff;
-        v6 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v5 << 2));
-        if ((v4 ^ v6) > 0x1ffff) goto continue_14127a5ed;
-        v7 = v1->f0x30_32;
-        if ((v6 & v7) != v7) goto continue_14127a5ed;
-        v8 = (void *)v1->f0x0_64;
-        if (v8 == NULL) goto continue_14127a5ed;
-        v9 = v8 + v5 * v1->f0x8_32;
-        v10 = *(uint32_u *)(v9 + 348);
-        if (v10 == 0x1ffff) goto continue_14127a5ed;
-        v11 = v10 & 0x1ffff;
-        v12 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v11 << 2));
-        if ((~v12 & v2->f0x30_32) == 0 && (v12 & 0x7fe0000) == (v10 & 0xfffe0000) && v11 * v2->f0x8_32 + v2->f0x0_64 == (uint64_t)a4) {
-            return sub_14127a610(*(uint32_u *)(v9 + 368), a3, a4);
+        v5 = *(uint32_u *)(a1 + v4);
+        if (v5 == 0x1ffff) goto continue_14127a5ed;
+        v6 = v5 & 0x1ffff;
+        v7 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v6 << 2));
+        if ((v5 ^ v7) > 0x1ffff) goto continue_14127a5ed;
+        v8 = v1->f0x30_32;
+        if ((v7 & v8) != v8) goto continue_14127a5ed;
+        v9 = (void *)v1->f0x0_64;
+        if (v9 == NULL) goto continue_14127a5ed;
+        v10 = v9 + v6 * v1->f0x8_32;
+        v11 = *(uint32_u *)(v10 + 348);
+        if (v11 == 0x1ffff) goto continue_14127a5ed;
+        v12 = v11 & 0x1ffff;
+        v13 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v12 << 2));
+        if ((~v13 & v2->f0x30_32) == 0 && (v13 & 0x7fe0000) == (v11 & 0xfffe0000) && v12 * v2->f0x8_32 + v2->f0x0_64 == (uint64_t)a4) {
+            return sub_14127a610(*(uint32_u *)(v10 + 368), a3, a4);
         }
     continue_14127a5ed:
-        v3 = v3 + 4;
-    } while ((uint32_t)a2 << 2 != v3);
+        v4 = v4 + 4;
+    } while (v3 != v4);
     return 0;
 }
 

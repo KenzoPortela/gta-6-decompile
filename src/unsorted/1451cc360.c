@@ -19,8 +19,8 @@ void sub_1451cc360(void *a1, uint32_t a2, uint32_t a3, uint64_t a4)
         for (;;) {
             sub_145098bb0(v1->f0x0_64 + v2, a4);
             v3 = v3 + 1;
-            if (v3 >= v1->f0x8_16) break;
             v2 = v2 + 48;
+            if (v3 >= v1->f0x8_16) break;
         }
     }
     return;

@@ -28,14 +28,14 @@ void sub_145bab540(void)
         return;
     }
     if (sub_1417f9690() != 0) {
-        v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146b15f40));
+        v1 = *(ptr_u *)&g_146b15f40;
         if (v1 != NULL) {
-            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "PostLoad",   &v2);
+            sub_144fc2180(0, "PostLoad",   &v2);
             v3 = (struct s_145bab540_32 *)sub_144f97130(16);
             v3->f0x0_64 = 0;
             v3->f0x8_64 = (uint64_t)sub_143345fc0;
             ((struct class_14659e650 *)(v1))->sub_141db3cd0((uint32_t)v2, v3);
-            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "RemoveFromStore",   &v4);
+            sub_144fc2180(0, "RemoveFromStore",   &v4);
             v5 = (struct s_145bab540_33 *)sub_144f97130(16);
             v5->f0x0_64 = 0;
             v5->f0x8_64 = (uint64_t)sub_143345fe0;

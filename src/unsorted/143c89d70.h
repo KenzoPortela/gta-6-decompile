@@ -3,11 +3,11 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_143c89d70_33 s_140148d10_119
-#define s_143c89d70_48 s_140148d10_119
+#define s_143c89d70_33 s_140147100_32
+#define s_143c89d70_48 s_140147100_32
 #define s_143c8a570_3 s_140512e70_3
+#define s_143c89d70_16 s_141e20720_36
 #define s_143c89d70_34 s_141e20720_36
-#define s_143c89d70_49 s_141e20720_36
 #define s_143c89d70_32 s_140140f80_34
 #define s_143c89d70_35 s_1401457e0_32
 #define s_143c89d70_37 s_1401457e0_40
@@ -18,6 +18,7 @@ extern "C" {
 #define s_143c89d70_44 s_1401457e0_40
 #define s_143c89d70_45 s_1401457e0_32
 #define s_143c89d70_47 s_1401457e0_40
+#define s_143c89d70_49 s_1401457e0_40
 #define s_143c8a230_32 s_14026c2d0_33
 #define s_143c8a230_33 s_14026c2d0_33
 #define s_143c8a230_34 s_140001440_34
@@ -82,7 +83,7 @@ void sub_143c89d70(void);
 void sub_143c8a220(struct s_143c8aa40_0 *a1);
 void sub_143c8a230(void *a1, int64_t a2, uint64_t a3, void *a4, uint64_t a5);
 void sub_143c8a570(void *a1, void *a2, void *a3, struct s_143c8a570_3 *a4);
-void sub_143c8a9c0(void *a1);
+uint64_t sub_143c8a9c0(void *a1);
 void sub_143c8a9d0(struct s_143c8a9d0_0 *a1, struct s_143c8a9d0_1 *a2);
 void sub_143c8aa40(struct s_143c8aa40_0 *a1);
 

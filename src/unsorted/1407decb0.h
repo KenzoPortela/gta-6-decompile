@@ -3,6 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_1407ded20_16 s_140001550_33
 #define s_1407ded20_32 s_140001550_33
 #define s_1407deda0_32 s_140070be0_0
 
@@ -39,7 +40,7 @@ void sub_1407ded20(void);
 void sub_1407ded40(void);
 void sub_1407ded60(void);
 void sub_1407ded80(void);
-int32_t sub_1407deda0(void);
+void sub_1407deda0(void);
 
 #ifdef __cplusplus
 }

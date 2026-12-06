@@ -68,7 +68,7 @@ struct s_144e57340_38 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144e57340_38) == 75048, "");
 
-uint64_t sub_144e57340(uint8_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint32_t a5, uint8_t a6, uint8_t a7, uint8_t a8);
+void sub_144e57340(uint8_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint32_t a5, uint8_t a6, uint8_t a7, uint8_t a8);
 
 #ifdef __cplusplus
 }

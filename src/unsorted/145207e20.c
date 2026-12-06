@@ -41,8 +41,7 @@ uint64_t sub_145207e20(struct s_145207e20_0 *a1, struct s_145207e20_1 *a2, void 
     }
     a2->f0x121a4_8 = 1;
     sub_145207f10(a2, a1);
-    v2 = a1->f0x20_64;
-    a1->f0x20_64 = 2;
+    v2 = atomic_xchg64((uint64_t)&a1->f0x20_64, 2);
     if ((uint32_t)v2 == 1) {
         a1->f0x20_64 = 0;
     }

@@ -13,11 +13,11 @@ void sub_1430658f0(void)
     struct s_1430658f0_32 *v1;
 
     ((struct class_1463c0030 *)(*(uint64_u *)&g_148efed98))->sub_145d28d50();
-    v1 = ((struct s_1430658f0_32 *)(*(ptr_u *)&g_148efed98));
+    v1 = *(ptr_u *)&g_148efed98;
     if (v1 != NULL) {
-        sub_145b93570(((void *)(v1->f0xb0_64)), v1->f0xba_16);
+        sub_145b93570(v1->f0xb0_64, v1->f0xba_16);
         ((struct class_1463c0030 *)((struct class_1463c0030 *)v1))->dtor();
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 192);
     }
     *(uint64_u *)&g_148efed98 = 0;
     return;

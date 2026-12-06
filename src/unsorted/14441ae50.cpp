@@ -19,10 +19,13 @@ int8_t class_146609a70::vf4(struct s_14004dc20_0 *a2)
     int16_t v5;
 
     v1 = (struct s_14441ae50_32 *)sub_144e6ea20(a2, this->f0x10_32);
-    if (v1 == NULL || !(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+    if (v1 == NULL) {
         return 0;
     }
-    v2 = (struct s_14441ae50_33 *)sub_144e258f0(v1);
+    if (!(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+        return 0;
+    }
+    v2 = (struct s_14441ae50_33 *)sub_144e258f0(v1, 28);
     if (v2 == NULL) {
         return 0;
     }

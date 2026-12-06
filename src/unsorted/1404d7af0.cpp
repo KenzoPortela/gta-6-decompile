@@ -16,10 +16,10 @@ int32_t sub_1404d7af0(struct s_1404d7af0_0 *a1)
     v2 = (void *)a1->f0xe0_64;
     v3 = (uint32_t)v1;
     if (v2 != NULL) {
-        v3 = (v3 & 0xffffffffffffff00) | ((uint8_t)v1 | (uint8_t)VCALL(v2, 42)(v2));
+        v3 = (v3 & 0xffffffffffffff00) | ((uint8_t)v1 | ((uint8_t (*)(FD_ANYARGS))VCALL(v2, 42))(v2));
     }
     v4 = (void *)a1->f0xf8_64;
-    if (__builtin_expect(!!(v4 != NULL), 0)) {
+    if (v4 != NULL) {
         v3 = (v3 & 0xffffffffffffff00) | ((uint8_t)v3 | (uint8_t)sub_1404d7b50(v4));
     }
     return v3;

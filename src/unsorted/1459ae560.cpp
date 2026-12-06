@@ -4,14 +4,15 @@
 #include "unsorted/140014c20.h"
 #include "unsorted/144979d20.h"
 
-void class_14669abf0::vf3(struct s_140014c20_0 *a2)
+uint64_t class_14669abf0::vf3(struct s_140014c20_0 *a2)
 {
-    sub_1459ae570(a2, this); return;
+    return sub_1459ae570(a2, this);
 }
 
-void sub_1459ae570(struct s_1459ae570_0 *a1, struct class_14669abf0 *a2)
+uint64_t sub_1459ae570(struct s_1459ae570_0 *a1, struct class_14669abf0 *a2)
 {
-    uint128_t v1, v2, v3;
+    uint128_t v1, v2, v4;
+    uint64_t v3;
     uint128_t local_88;
     uint128_t local_78;
     uint128_t local_68;
@@ -20,17 +21,17 @@ void sub_1459ae570(struct s_1459ae570_0 *a1, struct class_14669abf0 *a2)
 
     v1 = a2->f0x24_32;
     v2 = a2->f0x20_32;
-    a2->vt->vf25__purecall(a2, &local_58);
-    v3 = local_58;
+    v3 = a2->vt->vf25__purecall(a2, &local_58);
+    v4 = local_58;
     local_78 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
-    local_68 = v3;
+    local_68 = v4;
     local_88 = v_shuffle32x4(v1, v1, 0, 0, 0, 0);
     sub_1459ae600(&local_48, &local_68, &local_78, &local_88);
     a1->f0x8_32 = local_48;
-    return;
+    return v3;
 }
 
-uint128_t sub_1459ae600(void *a1, void *a2, void *a3, void *a4)
+void sub_1459ae600(void *a1, void *a2, void *a3, void *a4)
 {
     float v1, v2, v3, v4;
     uint128_t v5;
@@ -44,11 +45,11 @@ uint128_t sub_1459ae600(void *a1, void *a2, void *a3, void *a4)
         if (!(v2 > v4)) {
             v5 = 0;
             *(uint128_t *)a1 = v5;
-            return v5;
+            return;
         }
         v3 = v2 - v4;
     }
     v5 = v_shuffle32x4((uint128_t)as_u32(v3), (uint128_t)as_u32(v3), 0, 0, 0, 0);
     *(uint128_t *)a1 = v5;
-    return v5;
+    return;
 }

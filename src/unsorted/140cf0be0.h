@@ -402,7 +402,7 @@ extern const uint8_t g_1466cdbc0[];
 extern uint64_t g_1492e1c00;
 
 uint64_t sub_140cf0be0(void *a1, uint64_t a2, uint32_t a3, struct class_146544240 *a4);
-void sub_140cf0d10(struct s_140cf0d10_0 *a1, uint64_t a2, struct s_140cf0d10_2 *a3);
+uint64_t sub_140cf0d10(struct s_140cf0d10_0 *a1, uint64_t a2, struct s_140cf0d10_2 *a3);
 void sub_140cf0d60(struct s_140cf0d60_0 *a1, uint64_t a2);
 struct s_140cf18b0_0 *sub_140cf1510(struct s_140cf18b0_0 *a1);
 struct s_140cf1530_0 *sub_140cf1530(struct s_140cf1530_0 *a1);
@@ -414,7 +414,7 @@ uint64_t sub_140cf1600(struct s_140cf1600_0 *a1);
 void sub_140cf1640(struct s_140cf1640_0 *a1);
 struct s_140cf1660_0 *sub_140cf1660(struct s_140cf1660_0 *a1);
 struct s_140cf16b0_0 *sub_140cf16b0(struct s_140cf16b0_0 *a1);
-int32_t sub_140cf16d0(struct s_140cf16d0_0 *a1);
+void sub_140cf16d0(struct s_140cf16d0_0 *a1);
 struct s_140cf17e0_0 *sub_140cf17e0(struct s_140cf17e0_0 *a1);
 int8_t sub_140cf18b0(struct s_140cf18b0_0 *a1);
 struct s_140cf1a70_0 *sub_140cf1a70(struct s_140cf1a70_0 *a1);

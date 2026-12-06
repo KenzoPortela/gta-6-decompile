@@ -3,7 +3,7 @@
 #include "unsorted/1438e9040.h"
 #include "unsorted/140003340.h"
 
-void sub_1438e9040(struct s_1438e9040_0 *a1, uint32_t a2)
+void *sub_1438e9040(struct s_1438e9040_0 *a1, uint32_t a2)
 {
     struct s_1438e9040_32 *v1;
     void *v2, *v8, *v10, *v11;
@@ -25,5 +25,5 @@ void sub_1438e9040(struct s_1438e9040_0 *a1, uint32_t a2)
     *(uint128_t *)v10 = v_fmin_x86_32x4(v_fsub32x4(v9, v6), *(uint128_u *)v10);
     v11 = v10 + 16;
     *(uint128_t *)v11 = v_fmax_x86_32x4(v_fadd32x4(v9, v6), *(uint128_u *)v11);
-    return;
+    return v10;
 }

@@ -17,16 +17,18 @@
 void sub_145b5ab80(struct s_145b5ab80_0 *a1, float a2)
 {
     struct s_145b5ab80_32 *v1;
-    uint32_t v2, v4;
+    uint32_t v2, v5;
     float v3;
+    uint128_t v4;
 
     v1 = (struct s_145b5ab80_32 *)a1->f0x108_64;
     if (v1 != NULL) {
         if ((uint8_t)sub_144da28f0(v1->f0x9c_32) != 0) {
             v2 = a1->f0x68_32;
             v3 = *(float_u *)(sub_140388c40(a1) + 64);
-            v4 = *(uint32_u *)(sub_140388c40(a1) + 60);
-            sub_145b5ac10(v1, v2, v3 - a2, v3, v4);
+            v4 = (uint128_t)as_u32(v3 - a2);
+            v5 = *(uint32_u *)(sub_140388c40(a1) + 60);
+            sub_145b5ac10(v1, v2, v4, v3, v5);
         }
     }
     return;

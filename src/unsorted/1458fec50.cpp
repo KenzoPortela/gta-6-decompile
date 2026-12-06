@@ -20,12 +20,12 @@ struct s_1458fec50_0 *sub_1458fec50(struct s_1458fec50_0 *a1, struct s_141c17100
         v1 = NULL;
     } else {
         ((struct class_1465e78a0 *)((struct class_1465e78a0 *)((uint64_t)v1 + 8)))->ctor();
-        v1->vt = ((struct class_1465e9160_vtbl *)((void *)&g_1465e9160));
+        v1->vt = (void *)&g_1465e9160;
         v1->f0x50_64 = (uint64_t)&g_146723b00;
         v1->f0x60_64 = 8;
         v2 = 4;
     }
-    sub_141c17100(a1, v2, ((struct class_1465eaa20 *)(v1)), a2);
-    sub_141c171b0(((struct s_140005030_32 *)(a1->f0x20_64 + 96)), ((struct s_140001550_33 *)(((char *)((void *)a3)) + 16)));
+    sub_141c17100(a1, v2, v1, a2);
+    sub_141c171b0(a1->f0x20_64 + 96, (void *)a3 + 16);
     return a1;
 }

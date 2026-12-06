@@ -99,11 +99,13 @@ void sub_145b1c860(struct s_145b1c860_0 *a1, struct s_14598fe20_0 *a2, struct s_
             v8 = *(ptr_u *)&g_14abbe2e8;
             v9 = v7 & 0x1ffff;
             v10 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2));
-            if ((~v10 & v8->f0x30_32) == 0 && (v10 & 0x7fe0000) == (v7 & 0xfffe0000)) {
-                v11 = (void *)v8->f0x0_64;
-                if (v11 != NULL) {
-                    sub_14598fe20(a2, v11 + v9 * v8->f0x8_32);
-                    goto continue_b5;
+            if ((~v10 & v8->f0x30_32) == 0) {
+                if ((v10 & 0x7fe0000) == (v7 & 0xfffe0000)) {
+                    v11 = (void *)v8->f0x0_64;
+                    if (v11 != NULL) {
+                        sub_14598fe20(a2, v11 + v9 * v8->f0x8_32);
+                        goto continue_b5;
+                    }
                 }
             }
         }

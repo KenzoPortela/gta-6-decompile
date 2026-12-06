@@ -10,6 +10,7 @@ int8_t sub_145867430(uint32_t a1, uint8_t a2, uint8_t a3, uint8_t a4)
 {
     uint64_t v1, v2, v4;
     void *v3;
+    uint8_t v5;
 
     v1 = sub_140661230();
     if (v1 == 0) {
@@ -27,8 +28,9 @@ int8_t sub_145867430(uint32_t a1, uint8_t a2, uint8_t a3, uint8_t a4)
     if (a3 != 0) {
         v3 = (void *)(v1 + 816);
         v4 = sub_142823860(a1, v3);
+        v5 = 1;
         if ((uint8_t)v4 != 0) {
-            return 1;
+            return v5;
         }
     }
     return 0;

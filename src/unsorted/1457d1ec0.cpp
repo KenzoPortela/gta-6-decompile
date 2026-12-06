@@ -38,7 +38,7 @@ uint64_t sub_1457d1ec0(struct s_1457d1ec0_0 *a1, int32_t a2, uint32_t a3, uint32
         sub_1457d1ff0(&local_174);
         v4 = local_174;
     }
-    sub_1457d2040(((struct s_1457d2040_0 *)(local_170)), a1->f0x0_32, (uint8_t)a2, a3, a4, v4);
+    sub_1457d2040(local_170, a1->f0x0_32, (uint8_t)a2, a3, a4, v4);
     v1 = (void *)sub_1457d1f70(local_170);
     *(uint8_t *)v2 = 0;
     return (uint64_t)v1;
@@ -57,8 +57,8 @@ struct class_14654cc20 *class_14654cc20::ctor(void *a2)
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
     this->f0x18_64 = 0;
-    this->vt = ((struct class_14654cc20_vtbl *)((void *)&g_14654cc20));
-    memcpy(((char *)((void *)this)) + 32, a2, 320);
+    this->vt = (void *)&g_14654cc20;
+    memcpy((void *)this + 32, a2, 320);
     return this;
 }
 

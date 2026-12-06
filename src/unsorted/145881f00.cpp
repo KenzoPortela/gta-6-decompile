@@ -18,9 +18,9 @@ struct class_14655d520 *class_14655d520::ctor(uint32_t a2, uint8_t a3, uint32_t 
     v2 = a8;
     v3 = a6;
     v4 = a5;
-    ((struct class_14655d4c0 *)((struct class_14655d4c0 *)this))->ctor(((void *)(a10)));
+    ((struct class_14655d4c0 *)((struct class_14655d4c0 *)this))->ctor(a10);
     v5 = a9;
-    this->vt = ((struct class_14655d520_vtbl *)((void *)&g_14655d520));
+    this->vt = (void *)&g_14655d520;
     this->f0x10_32 = a2;
     this->f0x14_32 = a4;
     this->f0x118_64 = v4;
@@ -29,6 +29,6 @@ struct class_14655d520 *class_14655d520::ctor(uint32_t a2, uint8_t a3, uint32_t 
     this->f0x130_8 = v5;
     this->f0x131_8 = a3;
     local_48 = v1 != 0 ? v1 : (uint64_t)&g_14678d1bb;
-    sub_144dac8f0(((char *)((void *)this)) + 24, &local_48, 256);
+    sub_144dac8f0((void *)this + 24, &local_48, 256);
     return this;
 }

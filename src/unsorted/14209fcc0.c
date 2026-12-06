@@ -4,7 +4,7 @@
 #include "unsorted/144e6a3a0.h"
 #include "unsorted/144e6a930.h"
 
-void sub_14209fcc0(void *a1)
+int32_t sub_14209fcc0(void *a1)
 {
     void *v1;
 
@@ -14,5 +14,5 @@ void sub_14209fcc0(void *a1)
     sub_144e6a930(v1, 2, 7, 0);
     sub_144e6a930(v1, 3, 7, 0);
     sub_144e6a930(v1, 4, 7, 0);
-    sub_144e6a4b0(v1, 0xffffffff); return;
+    return sub_144e6a4b0(v1, 0xffffffff);
 }

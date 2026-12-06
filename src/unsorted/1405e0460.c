@@ -4,13 +4,13 @@
 #include "unsorted/1400535c0.h"
 #include "unsorted/1405e0540.h"
 
-void sub_1405e0460(struct s_1405e0540_0 *a1, struct s_1405e0460_1 *a2)
+uint64_t sub_1405e0460(struct s_1405e0540_0 *a1, struct s_1405e0460_1 *a2)
 {
     uint64_t v1;
 
     v1 = VCALL(a2, 7)(a2, a1);
     if (v1 == 0) {
-        return;
+        return v1;
     }
-    sub_1405e0540(a1, a2, v1); return;
+    return sub_1405e0540(a1, a2, v1);
 }

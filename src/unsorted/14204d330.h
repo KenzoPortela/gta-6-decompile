@@ -73,7 +73,7 @@ struct s_14204d330_0;
 struct s_14204d330_1;
 struct s_14204d330_3;
 
-int8_t sub_14204d330(struct s_14204d330_0 *a1, struct s_14204d330_1 *a2, void *a3, struct s_14204d330_3 *a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint64_t a10, uint32_t a11);
+void sub_14204d330(struct s_14204d330_0 *a1, struct s_14204d330_1 *a2, void *a3, struct s_14204d330_3 *a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint64_t a10, uint32_t a11);
 
 #ifdef __cplusplus
 }

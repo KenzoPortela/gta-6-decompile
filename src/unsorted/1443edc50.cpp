@@ -25,7 +25,7 @@ int8_t class_14661d290::vf4(struct s_14004dc20_0 *a2)
     if ((uint8_t)sub_144e238f0(v2) == 0) {
         return 0;
     }
-    v3 = ((struct s_140166af0_45 *)(*(ptr_u *)(((char *)(sub_144da6540(v2))) + 4200)));
+    v3 = *(ptr_u *)(sub_144da6540(v2) + 4200);
     v4 = v3->f0x160_f32;
     if (!(v4 > 0.0f)) {
         return 0;

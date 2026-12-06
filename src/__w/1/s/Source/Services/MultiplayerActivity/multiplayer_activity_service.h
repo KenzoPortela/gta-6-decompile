@@ -47,9 +47,9 @@ extern "C" {
 #define s_14563fbd0_1 s_14563fbd0_0
 #define s_14563fc70_0 s_14563fbd0_0
 #define s_14563fc70_32 s_140003fc0_36
-#define s_14563fd10_1 s_140003ab0_36
+#define s_14563fd10_1 s_140001140_32
 #define s_14563fdc0_33 s_140003fc0_36
-#define s_14563ffa0_1 s_140003ab0_36
+#define s_14563ffa0_1 s_140001140_32
 #define s_145640050_33 s_140003fc0_36
 #define s_145640240_32 s_140014c20_0
 #define s_145614dd0_1 s_145614dd0_0
@@ -93,14 +93,14 @@ _Static_assert(sizeof(struct long_xbox_services_multiplayer_activity_Multiplayer
 #define FD_FIELDS_xbox__services__Function_T972da04c__Callable_T90ac6a92 FD_FIELDS_xbox__services__Function_T972da04c__ICallable
 struct xbox__services__Function_T972da04c__Callable_T90ac6a92 { union { struct xbox__services__Function_T972da04c__Callable_T90ac6a92_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_xbox__services__Function_T972da04c__Callable_T90ac6a92 
 #ifdef __cplusplus
-struct xbox__services__Function_T972da04c__Callable_T90ac6a92 * ctor(struct s_140003ab0_36 *a2); void * vf2(void *a2); void vf1(struct s_1455f1830_0 *a2);
+struct xbox__services__Function_T972da04c__Callable_T90ac6a92 * ctor(struct s_140001140_32 *a2); void * vf2(void *a2); void vf1(struct s_1455f1830_0 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct xbox__services__Function_T972da04c__Callable_T90ac6a92) == 24, "");
 #define FD_FIELDS_xbox__services__Function_T972da04c__Callable_Td6903786 FD_FIELDS_xbox__services__Function_T972da04c__ICallable
 struct xbox__services__Function_T972da04c__Callable_Td6903786 { union { struct xbox__services__Function_T972da04c__Callable_Td6903786_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_xbox__services__Function_T972da04c__Callable_Td6903786 
 #ifdef __cplusplus
-struct xbox__services__Function_T972da04c__Callable_Td6903786 * ctor(struct s_140003ab0_36 *a2); void * vf2(void *a2); void vf1(struct s_1455f1830_0 *a2);
+struct xbox__services__Function_T972da04c__Callable_Td6903786 * ctor(struct s_140001140_32 *a2); void * vf2(void *a2); void vf1(struct s_1455f1830_0 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct xbox__services__Function_T972da04c__Callable_Td6903786) == 24, "");
@@ -109,7 +109,7 @@ _Static_assert(sizeof(struct xbox__services__Function_T972da04c__Callable_Td6903
     uint64_t f0x10_64;
 struct xbox__services__Function_void_void__Callable_Ta9ab3fa7 { union { struct xbox__services__Function_void_void__Callable_Ta9ab3fa7_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_xbox__services__Function_void_void__Callable_Ta9ab3fa7 
 #ifdef __cplusplus
-struct xbox__services__Function_void_void__Callable_Ta9ab3fa7 * vf0(uint8_t a2); void * vf2(void *a2); void vf1();
+struct xbox__services__Function_void_void__Callable_Ta9ab3fa7 * vf0(uint8_t a2); uint64_t vf1(); void * vf2(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct xbox__services__Function_void_void__Callable_Ta9ab3fa7) == 24, "");
@@ -289,9 +289,9 @@ struct s_14563f5b0_0;
 struct s_14563fbd0_0;
 struct s_14563fbd0_0;
 struct s_14563fbd0_0;
-struct s_140003ab0_36;
+struct s_140001140_32;
 struct s_1455f1830_0;
-struct s_140003ab0_36;
+struct s_140001140_32;
 struct s_1455f1830_0;
 struct s_145640350_0;
 struct std__Ref_count_obj_alloc3_T4bc35c7c;
@@ -309,15 +309,15 @@ extern const uint8_t vtable_xbox__services__Function_void_void__Callable_Ta9ab3f
 
 void sub_14563de00(struct long_xbox_services_multiplayer_activity_MultiplayerActivityService_FlushRecentPlayers_class_services_multiplayer_activity_AsyncContext_class_xbox_services_Result_void_ref_ref__2__ServiceCall *a1);
 struct s_14563df20_0 *sub_14563df20(struct s_14563df20_0 *a1, struct s_145614dd0_1 *a2, void *a3, struct s_14563df20_3 *a4);
-void sub_14563e0e0(struct s_14563e0e0_0 *a1);
-int32_t xbox__services__multiplayer_activity__MultiplayerActivityService__FlushRecentPlayers(struct s_14563e220_0 *a1, struct s_145617520_0 *a2);
-void *sub_14563ebb0(struct s_14563ebb0_0 *a1, struct s_14563ebb0_1 *a2, void *a3);
+uint64_t sub_14563e0e0(struct s_14563e0e0_0 *a1);
+void xbox__services__multiplayer_activity__MultiplayerActivityService__FlushRecentPlayers(struct s_14563e220_0 *a1, struct s_145617520_0 *a2);
+void sub_14563ebb0(struct s_14563ebb0_0 *a1, struct s_14563ebb0_1 *a2, void *a3);
 void sub_14563ee00(struct s_14563ee00_0 *a1);
-void sub_14563eeb0(struct s_14563eeb0_0 *a1);
+uint64_t sub_14563eeb0(struct s_14563eeb0_0 *a1);
 uint64_t xbox__services__multiplayer_activity__MultiplayerActivityService__FlushRecentPlayers_2(struct XblHttpCall *a1, struct s_14563ef20_1 *a2, uint32_t a3);
 int32_t sub_14563f410(struct XblHttpCall *a1, void *a2);
 void sub_14563f5b0(struct s_14563f5b0_0 *a1, struct s_145617520_0 *a2);
-void sub_14563f9e0(void *a1);
+uint64_t sub_14563f9e0(void *a1);
 struct s_14563fbd0_0 *sub_14563fbd0(struct s_14563fbd0_0 *a1, struct s_14563fbd0_1 *a2);
 void sub_14563fc70(struct s_14563fc70_0 *a1);
 struct s_145640350_0 *sub_145640350(struct s_145640350_0 *a1, uint64_t a2, struct s_145614dd0_1 *a3);

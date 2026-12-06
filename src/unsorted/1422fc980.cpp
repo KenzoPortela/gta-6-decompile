@@ -8,7 +8,7 @@
 
 void *sub_1422fc980(uint64_t a1, void *a2)
 {
-    class_1461ad100__vf1(((uint64_t)((struct class_1461ad100 *)__noarg)), a2);
+    class_1461ad100__vf1((struct class_1461ad100 *)__noarg, a2);
     return a2;
 }
 
@@ -21,7 +21,7 @@ struct class_1461ad140 *class_1461ad140::deleting_dtor(uint32_t a2)
 {
     sub_14059bd00(this);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 168);
     }
     return this;
 }
@@ -52,7 +52,7 @@ int8_t class_1461ad100__vf0(uint64_t a1, void *a2)
         v2 = (rax & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v1;
-        v2 = class_1461ad080__vf0(((uint64_t)((struct class_1461ad080 *)__noarg)), &local_18);
+        v2 = class_1461ad080__vf0((struct class_1461ad080 *)__noarg, &local_18);
     }
     return v2;
 }

@@ -11,7 +11,7 @@
 int32_t sub_145bdd580(uint32_t a1, void *a2)
 {
     uint64_t v1;
-    void *v2;
+    struct class_14654d200 *v2;
     uint32_t v3, v4;
     uint64_t local_38;
     uint16_t local_30;
@@ -20,10 +20,10 @@ int32_t sub_145bdd580(uint32_t a1, void *a2)
     v1 = a1;
     *(uint8_t *)a2 = 0;
     if (a1 > 3) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31b38, 1, __noarg, 3327, 0xe9c0d73e, 2, a1);
+        sub_1402675a0(&g_146c31b38, 1, __noarg, 3327, 0xe9c0d73e, 2, a1);
     } else if ((uint8_t)sub_141b13400(a1) != 0) {
-        v2 = (void *)sub_14502b2e0();
-        VCALL(v2, 8)(v2, &local_30, v1);
+        v2 = (struct class_14654d200 *)sub_14502b2e0();
+        v2->vt->vf8(v2, &local_30, v1);
         v3 = (uint32_t)local_30 - 1;
         v4 = (v1 & 0xffffffffffffff00) | (uint8_t)(v3 < 20);
         if (v3 > 19) {

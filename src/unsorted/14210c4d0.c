@@ -20,6 +20,7 @@ int8_t sub_14210c4d0(struct class_1466652d0 *a1)
     struct s_14210c4d0_32 *v2;
     struct s_14210c4d0_33 *v3;
     uint64_t v4, v5, v6;
+    uint8_t v7;
 
     v1 = (struct s_140217560_1 *)a1->f0x10_64;
     v2 = (struct s_14210c4d0_32 *)sub_1411d14d0(a1->f0x140_32);
@@ -46,8 +47,9 @@ int8_t sub_14210c4d0(struct class_1466652d0 *a1)
     v5 = sub_144db6340(v2->f0x9c_32);
     if (v5 != 0) {
         v6 = sub_1401a2a90(v5 + 1664, 0x5cb301a5);
+        v7 = 1;
         if ((uint8_t)v6 != 0) {
-            return 1;
+            return v7;
         }
     }
     return 0;

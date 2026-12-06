@@ -41,11 +41,11 @@ struct s_1400016d0_33;
 
 extern const uint8_t g_1462051e4[];
 
-void sub_1458fb150(void *a1, uint32_t a2, uint32_t a3, uint8_t a4);
+uint64_t sub_1458fb150(void *a1, uint32_t a2, uint32_t a3, uint8_t a4);
 void sub_1458fb1d0(void *a1, uint32_t a2, uint32_t a3, uint8_t a4, uint8_t a5);
 void sub_1458fb270(void *a1, uint32_t a2, uint8_t a3, uint8_t a4);
 void sub_1458fb350(void *a1, struct s_1458fb360_1 *a2);
-uint64_t sub_1458fb360(struct s_1458fb360_0 *a1, struct s_1458fb360_1 *a2);
+void sub_1458fb360(struct s_1458fb360_0 *a1, struct s_1458fb360_1 *a2);
 void sub_1458fb3e0(struct s_1458fb3e0_0 *a1, uint32_t a2);
 void *sub_1458fb4b0(struct s_1458fb4b0_0 *a1, uint32_t a2);
 

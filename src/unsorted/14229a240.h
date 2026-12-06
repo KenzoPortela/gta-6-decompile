@@ -37,7 +37,7 @@ struct class_14619bac0;
 extern uint32_t g_147455e74;
 extern uint32_t g_147455e78;
 
-uint64_t sub_14229a240(struct class_14619bac0 *a1, uint64_t a2);
+uint64_t sub_14229a240(struct class_14619bac0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

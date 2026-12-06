@@ -11,5 +11,5 @@ void sub_14402b650(struct s_142a23420_0 *a1)
         return;
     }
     sub_142a23420(a1);
-    sub_144d9c130(a1); return;
+    sub_144d9c130(a1, 24); return;
 }

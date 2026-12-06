@@ -5,22 +5,22 @@
 #include "unsorted/141b8d050.h"
 #include "unsorted/144c67c50.h"
 
-void sub_145d99d00(void)
+uint64_t sub_145d99d00(void)
 {
-    sub_1406d14d0(&g_146bd4378); return;
+    return sub_1406d14d0(&g_146bd4378);
 }
 
-void sub_145d99d10(void)
+uint64_t sub_145d99d10(void)
 {
-    sub_1406d14d0(&g_146dd5bd0); return;
+    return sub_1406d14d0(&g_146dd5bd0);
 }
 
-void sub_145d99d20(void)
+uint64_t sub_145d99d20(void)
 {
-    sub_1406d14d0(&g_146dd5bf0); return;
+    return sub_1406d14d0(&g_146dd5bf0);
 }
 
-void sub_145d99d30(void)
+uint64_t sub_145d99d30(void)
 {
-    sub_1406d14d0(&g_146bd43a0); return;
+    return sub_1406d14d0(&g_146bd43a0);
 }

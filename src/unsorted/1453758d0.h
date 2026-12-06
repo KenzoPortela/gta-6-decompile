@@ -72,8 +72,8 @@ struct s_145375b80_0;
 struct s_145375960_0;
 struct s_145375e10_3;
 
-void sub_1453758d0(void);
-void sub_145375960(struct s_145375960_0 *a1, struct s_145375960_1 *a2, void *a3, uint32_t a4);
+int32_t sub_1453758d0(void);
+int32_t sub_145375960(struct s_145375960_0 *a1, struct s_145375960_1 *a2, void *a3, uint32_t a4);
 void sub_145375b30(struct s_145375b80_0 *a1, void *a2, int32_t a3, struct s_145375b80_2 *a4, uint64_t a5);
 void sub_145375b80(struct s_145375b80_0 *a1, void *a2, struct s_145375b80_2 *a3, struct s_145375b80_3 *a4);
 void sub_145375dc0(struct s_145375e10_0 *a1, void *a2, int32_t a3, struct s_145375e10_2 *a4, uint64_t a5);

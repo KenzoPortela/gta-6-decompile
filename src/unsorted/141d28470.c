@@ -42,9 +42,9 @@ void *sub_141d28470(uint32_t a1)
     v7 = v6->f0x10_16;
     if (v7 != 0) {
         v8 = (void *)v6->f0x8_64;
-        v9 = v8;
+        v9 = v8 + ((uint64_t)v7 << 3);
         do {
-            v10 = *(ptr_u *)v9;
+            v10 = *(ptr_u *)v8;
             if (v10 == NULL) goto continue_b19;
             VCALL(v10, 4)(v10);
             if (v10->f0x18_16 == 0) goto continue_b19;
@@ -64,8 +64,8 @@ void *sub_141d28470(uint32_t a1)
                 }
             } while (v12 != 0 || v11 != NULL);
         continue_b19:
-            v9 = v9 + 8;
-        } while ((uint64_t)v9 != (uint64_t)v8 + ((uint64_t)v7 << 3));
+            v8 = v8 + 8;
+        } while (v8 != v9);
         v2 = *(ptr_u *)&g_147efe948;
     }
     sub_1458f2450((void *)v2 + v4 * 40);

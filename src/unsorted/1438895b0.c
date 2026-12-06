@@ -11,11 +11,12 @@
 #include "unsorted/14515d910.h"
 #include "unsorted/14518c6d0.h"
 
-void sub_1438895b0(struct s_1438895b0_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+uint64_t sub_1438895b0(struct s_1438895b0_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
-    void *v1, *v2, *v5, *v11;
-    uint64_t v3, v6, v10, v20;
+    struct s_1438895b0_32 *v1;
+    void *v2, *v3, *v5, *v11;
     int32_t v4;
+    uint64_t v6, v10, v20;
     v256_t v7, v18;
     uint128_t v8, v9, v13, v15, v17;
     struct s_1438895b0_37 *v12;
@@ -33,25 +34,26 @@ void sub_1438895b0(struct s_1438895b0_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
     uint8_t local_d8[16];
     uint8_t local_c8[64];
 
-    v1 = *(ptr_u *)(a1->f0x0_64 + 72);
-    if (v1 == NULL) {
-        return;
+    v1 = (struct s_1438895b0_32 *)a1->f0x0_64;
+    v2 = (void *)v1->f0x48_64;
+    if (v2 == NULL) {
+        return (uint64_t)v1;
     }
-    v2 = (void *)a1 + 16;
-    VCALL(v1, 46)(v1, v2, 1, 1, 1);
+    v3 = (void *)a1 + 16;
+    VCALL(v2, 46)(v2, v3, 1, 1, 1);
     *(uint8_t *)(a1->f0x0_64 + 80) = 0;
     sub_1417bbfe0(a1->f0x50_64, a1->f0x58_64, a1->f0x70_64, a1->f0x68_64, a1->f0x60_32);
-    v3 = sub_14515d910(*(uint32_u *)(a1->f0x58_64 + 156));
-    local_178 = v3;
-    if (v3 == 0) {
-        return;
+    v1 = (struct s_1438895b0_32 *)sub_14515d910(*(uint32_u *)(a1->f0x58_64 + 156));
+    local_178 = (uint64_t)v1;
+    if (v1 == NULL) {
+        return (uint64_t)v1;
     }
     v4 = *(uint32_u *)(local_178 + 148);
     if (v4 >= 1) {
         v5 = *(ptr_u *)(local_178 + 152);
         v6 = 0;
         do {
-            v7 = *(v256_u *)v2;
+            v7 = *(v256_u *)v3;
             *(v256_u *)&local_118[16] = *(v256_u *)((void *)a1 + 32);
             *(v256_u *)local_118 = v7;
             v8 = *(uint128_t *)((void *)a1 + 64);
@@ -83,5 +85,5 @@ void sub_1438895b0(struct s_1438895b0_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
             *(uint8_t *)(*(uint64_u *)(v5 + v10) + 2328) = 0;
         } while ((uint64_t)v4 != v6);
     }
-    sub_1402c34a0(local_178, 1); return;
+    return sub_1402c34a0(local_178, 1);
 }

@@ -5,5 +5,5 @@
 
 void *class_1465263e0::vf8(int32_t a2)
 {
-    return ((char *)((void *)this)) + (int64_t)a2 * 28432 + 32;
+    return (void *)this + (int64_t)a2 * 28432 + 32;
 }

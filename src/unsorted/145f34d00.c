@@ -3,7 +3,7 @@
 #include "unsorted/145f34d00.h"
 #include "unsorted/140cfbd70.h"
 
-int32_t sub_145f34d00(void)
+void sub_145f34d00(void)
 {
     *(uint128_t *)&g_14a92db90 = 0;
     *(uint64_u *)&g_14a92dba0 = 0x45e377e945e377e9;
@@ -293,5 +293,5 @@ int32_t sub_145f34d00(void)
     *(uint128_t *)&g_14a92e6b0 = 0;
     *(uint64_u *)&g_14a92e6c0 = 0x9ae310a79ae310a7;
     *(uint32_u *)&g_14a92e6c8 = 3;
-    return 2;
+    return;
 }

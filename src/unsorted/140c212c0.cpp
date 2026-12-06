@@ -8,29 +8,29 @@
 #include "unsorted/144fc59d0.h"
 #include "unsorted/1451e7c90.h"
 
-void class_146398d60::vf14()
+int32_t class_146398d60::vf14()
 {
-    this->sub_140c21310(); return;
+    return this->sub_140c21310();
 }
 
 struct class_14659e650 *class_146505a00__vf14(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146bbc3d8));
+    return *(ptr_u *)&g_146bbc3d8;
 }
 
 struct class_14659e650 *class_14650a610__vf14(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146bbcc00));
+    return *(ptr_u *)&g_146bbcc00;
 }
 
 struct class_14659e650 *class_1466e14f0__vf14(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd25c8));
+    return *(ptr_u *)&g_146dd25c8;
 }
 
 struct class_14659e650 *class_146509520__vf14(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146bc47d0));
+    return *(ptr_u *)&g_146bc47d0;
 }
 
 int32_t class_146398d60::sub_140c21310()
@@ -47,25 +47,25 @@ int32_t class_146398d60::sub_140c21310()
     }
     v2 = this->f0x6c_32;
     if (v2 != 0) {
-        v3 = ((struct s_140324ed0_0 *)(((char *)((void *)this)) + 112));
+        v3 = (void *)this + 112;
         v4 = (uint64_t)v2 << 4;
         do {
             if ((uint8_t)sub_144fc59d0(v3) == 0) {
                 return 0;
             }
-            v3 = ((struct s_140324ed0_0 *)(((char *)((void *)v3)) + 16));
+            v3 = (void *)v3 + 16;
             v4 = v4 - 16;
         } while (v4 != 0);
     }
     v5 = this->f0x3c_32;
     if (v5 != 0) {
-        v6 = ((struct s_1404dfad0_0 *)(((char *)((void *)this)) + 64));
+        v6 = (void *)this + 64;
         v7 = (uint64_t)v5 << 1;
         do {
             if ((uint8_t)sub_1451e7ff0(v6) == 0) {
                 return 0;
             }
-            v6 = ((struct s_1404dfad0_0 *)(((char *)((void *)v6)) + 2));
+            v6 = (void *)v6 + 2;
             v7 = v7 - 2;
         } while (v7 != 0);
     }

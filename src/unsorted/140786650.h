@@ -11,7 +11,7 @@ extern "C" {
 #define s_1407871b0_32 s_14000bb80_34
 #define s_1407871b0_33 s_140001830_35
 #define s_1407871b0_34 s_14003aff0_32
-#define s_1407871b0_35 s_1400044d0_32
+#define s_1407871b0_35 s_1400044d0_16
 
 struct s_140786650_1 {
     uint32_t f0x0_32;

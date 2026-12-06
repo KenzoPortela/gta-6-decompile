@@ -9,7 +9,7 @@ int8_t sub_14042a700(uint64_t a1)
 
     v1 = *(ptr_u *)((a1 & 0xfffffffffffffff0) + 32);
     if (v1 != NULL) {
-        if (__builtin_expect(!!(v1->f0x1c8_32 == 0), 1)) {
+        if (v1->f0x1c8_32 == 0) {
             return 1;
         }
     }

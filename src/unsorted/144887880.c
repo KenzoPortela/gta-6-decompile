@@ -8,7 +8,7 @@
 #include "unsorted/1454f86a0.h"
 #include "unsorted/145763340.h"
 
-void sub_144887880(struct s_144887880_0 *a1)
+struct s_14148dce0_0 *sub_144887880(struct s_144887880_0 *a1)
 {
     void *v1;
     struct s_14148dce0_0 *v2;
@@ -25,5 +25,5 @@ void sub_144887880(struct s_144887880_0 *a1)
         sub_14148dce0(v2, a1->f0x8_32, 2, a1->f0x10_64, v4, local_30);
     }
     *(ptr_u *)v1 = v2;
-    return;
+    return v2;
 }

@@ -3,6 +3,7 @@
 #include "unsorted/1402bf680.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140151c40.h"
+#include "unsorted/1402bc1e0.h"
 #include "unsorted/1402bc2a0.h"
 #include "unsorted/1402bf7b0.h"
 #include "unsorted/14041fc70.h"
@@ -30,7 +31,7 @@ int32_t class_14663cd20::vf11(uint32_t a2)
         return a2;
     }
     v3 = (void *)v2->f0x48_64;
-    v4 = ((struct s_1402bdaa0_38 *)(*(ptr_u *)(this->f0x18_64 + 32)));
+    v4 = ((struct s_1402bc1e0_32 *)(*(ptr_u *)(this->f0x18_64 + 32)));
     if ((uint8_t)sub_1402bf7b0(v3, ((struct s_1402bf7b0_1 *)(v4->f0x298_64)), 0) == 0) {
         if ((uint8_t)sub_1402bf7b0(v3, ((struct s_1402bf7b0_1 *)(v4->f0x2a0_64)), 0) == 0) {
             return a2;

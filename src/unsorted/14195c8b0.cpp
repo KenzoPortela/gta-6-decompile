@@ -7,12 +7,12 @@
 
 struct class_146635df0 *class_146635df0::vf0(uint32_t a2)
 {
-    void *v1;
+    struct class_14663bde0 *v1;
 
     this->ctor();
     if (a2 != 0) {
         v1 = *(ptr_u *)&g_14abcc310;
-        VCALL(v1, 12)(v1, this);
+        v1->vt->vf12__purecall(v1, this);
     }
     return this;
 }
@@ -22,7 +22,7 @@ void class_146635df0::ctor()
     void *v1;
     struct s_14503e5c0_0 *v2;
 
-    this->vt = ((struct class_146635df0_vtbl *)((void *)&g_146635df0));
+    this->vt = (void *)&g_146635df0;
     v1 = (void *)this->f0x28_64;
     if (v1 != NULL) {
         VCALL(v1, 2)(v1, this->f0x30_64);

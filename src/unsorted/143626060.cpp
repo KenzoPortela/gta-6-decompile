@@ -20,7 +20,7 @@ void class_146661d20::vf1(float a2)
         } else {
             this->f0x30_32 = 3;
         }
-    } else if ((uint8_t)sub_140548e60(((struct s_140406f40_0 *)(((char *)((void *)this)) + 28)), &local_c, &local_d, &local_e, 0) == 0 || local_c == 0) {
+    } else if ((uint8_t)sub_140548e60((void *)this + 28, &local_c, &local_d, &local_e, 0) == 0 || local_c == 0) {
         this->f0x30_32 = 1;
     } else {
         this->f0x28_32 = this->f0x24_32;

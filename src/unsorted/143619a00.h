@@ -55,8 +55,8 @@ struct class_14647a910;
 struct s_1401ec2b0_35;
 
 void sub_143619ad0(struct s_143619ad0_0 *a1);
-void sub_143619b00(struct s_143619b00_0 *a1, uint32_t a2);
-void sub_143619c90(struct s_143619c90_0 *a1, uint32_t a2);
+uint64_t sub_143619b00(struct s_143619b00_0 *a1, uint32_t a2);
+uint64_t sub_143619c90(struct s_143619c90_0 *a1, uint32_t a2);
 int8_t sub_143619cd0(struct s_143619cd0_0 *a1);
 uint64_t sub_143619d20(struct s_143619d20_0 *a1, uint32_t a2);
 int8_t sub_143619ed0(struct s_143619ed0_0 *a1, struct s_143619ed0_1 *a2);

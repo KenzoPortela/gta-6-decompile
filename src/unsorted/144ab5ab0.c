@@ -12,6 +12,7 @@ void sub_144ab5ab0(struct s_144ab5ab0_0 *a1, uint8_t a2)
     uint64_t v1, v2;
     struct s_144ab5ab0_32 *v3;
     struct s_144ab5ab0_33 *v4;
+    uint32_t v5, v6;
     uint8_t local_18[16];
 
     v1 = a1->f0x0_64;
@@ -28,9 +29,9 @@ void sub_144ab5ab0(struct s_144ab5ab0_0 *a1, uint8_t a2)
     v4 = (struct s_144ab5ab0_33 *)sub_144da0df0(v3->f0x9c_32);
     if (v4 != NULL) {
         if (a2 == 0) {
-            v4->f0x10_32 = v4->f0x10_32 & 0xffffbfff;
+            v5 = atomic_and32((uint64_t)&v4->f0x10_32, 0xffffbfff);
         } else {
-            v4->f0x10_32 = v4->f0x10_32 | 0x4000;
+            v6 = atomic_or32((uint64_t)&v4->f0x10_32, 0x4000);
         }
     }
     return;

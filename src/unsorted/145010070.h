@@ -276,7 +276,7 @@ extern const uint8_t g_14669fe20[];
 
 void sub_145010070(struct s_145010070_0 *a1, uint8_t a2, struct s_145010070_2 *a3, uint64_t a4, uint32_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11);
 int32_t sub_1450124d0(void *a1, int32_t a2);
-int32_t sub_1450124e0(void *a1, uint32_t a2, uint32_t a3);
+void sub_1450124e0(void *a1, uint32_t a2, uint32_t a3);
 void sub_145012500(void *a1, void *a2, uint64_t a3);
 void *sub_145012550(struct s_145012550_0 *a1, uint32_t a2);
 void sub_145012640(struct s_145012640_0 *a1, struct s_145012640_1 *a2);
@@ -296,7 +296,7 @@ void sub_145012fc0(struct s_145012fc0_0 *a1, uint32_t a2, struct s_145012fc0_2 *
 int8_t sub_1450135c0(uint64_t a1, uint64_t a2);
 int32_t sub_1450135e0(uint32_t a1, void *a2, uint32_t a3);
 void *sub_145013620(uint32_t a1, void *a2, void *a3);
-int32_t sub_145013760(struct s_145013760_0 *a1, uint32_t a2);
+void sub_145013760(struct s_145013760_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

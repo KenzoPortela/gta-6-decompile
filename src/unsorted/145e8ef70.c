@@ -39,7 +39,7 @@ void sub_145e8ef70(void *a1)
         v5 = (void *)VCALL(v4, 2)(v4);
         v6 = (void *)sub_140a54d90();
         v7 = VCALL(v6, 5)(v6);
-        if ((uint8_t)VCALL(v5, 7)(v5, v7)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 7))(v5, v7)   == 0) {
             return;
         }
         v8 = (void *)sub_140a54d90();

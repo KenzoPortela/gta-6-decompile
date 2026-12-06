@@ -23,16 +23,16 @@ void class_1465f76a0::dtor()
     uint16_t v2;
     void *v3, *v4, *v5;
 
-    this->vt = ((struct class_1465f76a0_vtbl *)((void *)&g_1465f76a0));
+    this->vt = (void *)&g_1465f76a0;
     v1 = 0;
     do {
-        v2 = *(uint16_u *)(((char *)((void *)this)) + (v1 << 1) + 180);
+        v2 = *(uint16_u *)((void *)this + (v1 << 1) + 180);
         if (v2 == 0xffff) goto continue_b2;
         v3 = *(ptr_u *)&g_14ab73aa0;
         if (v3 == NULL) goto continue_b2;
-        v4 = *(ptr_u *)(((char *)(v3)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
+        v4 = *(ptr_u *)(v3 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8);
         if (v4 == NULL) goto continue_b2;
-        v5 = ((char *)(v4)) + v2 * *(uint32_u *)&g_14ab73a88;
+        v5 = v4 + v2 * *(uint32_u *)&g_14ab73a88;
         v6 = *(uint64_u *)(*(uint64_u *)v5 + 80);
         if (v6 == (uint64_t)class_1465f7e20__deleting_dtor) {
             class_1465f7e20__deleting_dtor((struct class_1465f7e20 *)v5, 1);
@@ -41,7 +41,7 @@ void class_1465f76a0::dtor()
         } else {
             ((fn_t)v6)(v5, 1);
         }
-        sub_144ed3190(((struct class_1465f9850 *)(this)), (uint32_t)v1, 0);
+        sub_144ed3190(this, (uint32_t)v1, 0);
     continue_b2:
         v1 = v1 + 1;
     } while (v1 != 16);

@@ -10,20 +10,21 @@ int32_t sub_1433f49f0(uint32_t a1, void *a2, struct s_144e6e530_1 *a3)
 {
     uint64_t rsi;
     uint32_t v1;
-    uint64_t v2;
-    struct class_146600350 *v3;
+    uint64_t v2, v3;
+    struct class_146600350 *v4;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
     if (a1 == 0) {
         return v1;
     }
-    v2 = 0;
+    v2 = (uint64_t)a1 << 3;
+    v3 = 0;
     for (;;) {
-        v3 = *(ptr_u *)(a2 + v2);
-        if (v3 == NULL) break;
-        if ((uint8_t)sub_14519fae0(v3, a3) == 0) break;
-        v2 = v2 + 8;
-        if ((uint64_t)a1 << 3 == v2) {
+        v4 = *(ptr_u *)(a2 + v3);
+        if (v4 == NULL) break;
+        if ((uint8_t)sub_14519fae0(v4, a3) == 0) break;
+        v3 = v3 + 8;
+        if (v2 == v3) {
             return v1;
         }
     }

@@ -43,7 +43,7 @@ _Static_assert(sizeof(struct s_1453c0150_39) == 96, "");
 struct class_14638d570;
 struct s_1453c0060_0;
 
-void sub_1453c0060(struct s_1453c0060_0 *a1);
+int32_t sub_1453c0060(struct s_1453c0060_0 *a1);
 void *sub_1453c0100(uint32_t a1);
 int32_t class_14638d570__vf12(struct class_14638d570 *self);
 

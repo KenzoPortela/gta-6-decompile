@@ -4,9 +4,10 @@
 
 void sub_140b1ad60(uint32_t a1, void *a2, void *a3, uint32_t a4)
 {
-    uint32_t v1, v2, v3, v4, v6, v8;
+    uint32_t v1, v2, v3, v4, v6, v9;
     uint64_t v5;
     uint8_t v7;
+    void *v8;
 
     if (((a1 == 0) | (a4 == 0)) != 0) {
         v1 = 0;
@@ -20,11 +21,12 @@ void sub_140b1ad60(uint32_t a1, void *a2, void *a3, uint32_t a4)
     v6 = *(uint32_u *)(a2 + (v5 << 3));
     v7 = v6 != 0;
     if (((v6 == a4) | (v6 == 0)) == 0) {
+        v8 = a2 + 8;
         do {
-            v5 = (uint32_t)(((uint64_t)a2 + 8 + (v5 << 3) - (uint64_t)a2) >> 3) & v2;
-            v8 = *(uint32_u *)(a2 + (v5 << 3));
-            v7 = v8 != 0;
-        } while (v8 != 0 && v8 != a4);
+            v5 = (uint32_t)(((uint64_t)v8 + (v5 << 3) - (uint64_t)a2) >> 3) & v2;
+            v9 = *(uint32_u *)(a2 + (v5 << 3));
+            v7 = v9 != 0;
+        } while (v9 != 0 && v9 != a4);
     }
     if (v7 == 0) {
         v1 = 0;

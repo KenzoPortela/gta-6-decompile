@@ -20,9 +20,11 @@ _Static_assert(sizeof(struct class_1465d3a70_vtbl) == 56, "");
 struct class_1465d3a70 { union { struct class_1465d3a70_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465d3a70 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465d3a70) == 16, "");
 
+struct class_1465d3a70;
+
 extern const uint8_t g_1465d3a70[];
 
-void sub_144310cd0(void);
+struct class_1465d3a70 *sub_144310cd0(void);
 
 #ifdef __cplusplus
 }

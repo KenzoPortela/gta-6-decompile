@@ -17,7 +17,7 @@ struct class_1461d96f0;
 
 extern uint8_t g_1475a0c10[];
 
-float sub_14042b6f0(struct class_1461d96f0 *a1, void *a2, void *a3);
+void sub_14042b6f0(struct class_1461d96f0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

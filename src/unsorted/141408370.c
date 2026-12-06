@@ -7,20 +7,22 @@
 uint64_t sub_141408370(struct s_141408370_0 *a1, uint32_t a2)
 {
     uint32_t v1;
-    uint64_t v2, v3;
+    void *v2, *v4;
+    uint64_t v3;
 
     v1 = a1->f0x8_32;
     if (v1 == 0) {
         return 0;
     }
-    v2 = 0;
+    v2 = (void *)a1 + 136;
+    v3 = 0;
     for (;;) {
-        v3 = (uint64_t)a1 + 136 + (uint64_t)*(uint8_t *)((void *)a1 + v2 + 12) * 56;
-        if (*(uint32_u *)(v3 + 20) == a2) break;
-        v2 = v2 + 1;
-        if (v1 == v2) {
+        v4 = v2 + (uint64_t)*(uint8_t *)((void *)a1 + v3 + 12) * 56;
+        if (*(uint32_u *)(v4 + 20) == a2) break;
+        v3 = v3 + 1;
+        if (v1 == v3) {
             return 0;
         }
     }
-    return sub_141637000(*(uint32_u *)(v3 + 16));
+    return sub_141637000(*(uint32_u *)(v4 + 16));
 }

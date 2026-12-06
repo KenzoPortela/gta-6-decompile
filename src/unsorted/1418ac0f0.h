@@ -19,7 +19,7 @@ struct class_1465ec2c0;
 struct s_140003fc0_0;
 struct s_140f7e630_33;
 
-void sub_1418ac100(struct s_1418ac100_0 *a1);
+uint64_t sub_1418ac100(struct s_1418ac100_0 *a1);
 void sub_1418ac2d0(struct s_1418ac2d0_0 *a1, uint128_t a2);
 
 #ifdef __cplusplus

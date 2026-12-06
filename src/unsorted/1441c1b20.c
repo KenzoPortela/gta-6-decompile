@@ -8,9 +8,9 @@
 int32_t sub_1441c1b20(struct s_1441c1b20_0 *a1)
 {
     uint64_t rbx;
-    uint64_t v1, v5;
+    uint64_t v1, v5, v6;
     struct s_1441c1b20_32 *v2;
-    uint16_t v3, v6;
+    uint16_t v3, v7;
     void *v4;
 
     v1 = (rbx & 0xffffffffffffff00) | 1;
@@ -24,13 +24,14 @@ int32_t sub_1441c1b20(struct s_1441c1b20_0 *a1)
     v3 = v2->f0x78_16;
     if (v3 != 0) {
         v4 = (void *)v2->f0x70_64;
-        v5 = 0;
+        v5 = (uint64_t)v3 - 1;
+        v6 = 0;
         for (;;) {
-            v6 = *(uint16_u *)(*(uint64_u *)(v4 + (v5 << 3)) + 200);
-            v1 = (v1 & 0xffffffffffffff00) | (uint8_t)(v6 == 0);
-            if (v6 != 0) break;
-            if ((uint64_t)v3 - 1 != v5) {
-                v5 = v5 + 1;
+            v7 = *(uint16_u *)(*(uint64_u *)(v4 + (v6 << 3)) + 200);
+            v1 = (v1 & 0xffffffffffffff00) | (uint8_t)(v7 == 0);
+            if (v7 != 0) break;
+            if (v5 != v6) {
+                v6 = v6 + 1;
             } else {
                 break;
             }

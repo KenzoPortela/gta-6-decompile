@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140ee0340_0 s_14048a0c0_32
+#define s_140ee0340_0 s_14048a0c0_16
 #define s_140ee0bd0_0 s_140ee03b0_0
 #define s_140ee0d40_0 s_140ee03b0_0
 #define s_140ee0eb0_0 s_140ee03b0_0
@@ -100,11 +100,11 @@ struct s_140ee03b0_0;
 struct s_140ee03b0_0;
 struct s_140ee03b0_0;
 
-uint128_t sub_140ee03b0(struct s_140ee03b0_0 *a1, struct s_140ee03b0_1 *a2, void *a3);
-uint128_t sub_140ee0bd0(struct s_140ee0bd0_0 *a1, float a2);
-uint128_t sub_140ee0d40(struct s_140ee0d40_0 *a1, float a2);
-uint128_t sub_140ee0eb0(struct s_140ee0eb0_0 *a1, float a2);
-uint128_t sub_140ee1020(struct s_140ee1020_0 *a1, float a2);
+void sub_140ee03b0(struct s_140ee03b0_0 *a1, struct s_140ee03b0_1 *a2, void *a3);
+void sub_140ee0bd0(struct s_140ee0bd0_0 *a1, float a2);
+void sub_140ee0d40(struct s_140ee0d40_0 *a1, float a2);
+void sub_140ee0eb0(struct s_140ee0eb0_0 *a1, float a2);
+void sub_140ee1020(struct s_140ee1020_0 *a1, float a2);
 
 #ifdef __cplusplus
 }

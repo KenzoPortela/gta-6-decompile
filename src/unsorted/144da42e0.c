@@ -47,7 +47,7 @@ void sub_144da4380(struct s_144da4380_0 *a1)
     uint16_t v1, v2;
     uint32_t v3, v4, v5, v8, v16;
     double v6, v7, v13, v14, v15;
-    uint64_t v9, v10, v17;
+    uint64_t v9, v10, v17, v20;
     void *v11, *v12, *v18, *v19;
     uint8_t local_40[6];
 
@@ -103,9 +103,10 @@ void sub_144da4380(struct s_144da4380_0 *a1)
         a1->f0x43c_32 = v17;
         sub_145026b00(v11 + (v17 << 4));
     L_b10:
-        if (v10 == 1) break;
+        v20 = v10 - 1;
         v9 = v9 - 16;
-        v10 = v10 - 1;
+        if (v10 == 1) break;
+        v10 = v20;
     }
     return;
 }

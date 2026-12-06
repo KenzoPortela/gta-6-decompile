@@ -13,7 +13,7 @@ void sub_1419aff30(struct s_1419aff30_0 *a1)
     v1 = (void *)a1->f0x18_64;
     if (v1 == NULL) {
         sub_1403c9020(a1);
-        sub_144d9c130(a1); return;
+        sub_144d9c130(a1, 48); return;
     }
     v2 = (void *)a1->f0x20_64;
     if (v1 != v2) {
@@ -37,5 +37,5 @@ void sub_1419aff30(struct s_1419aff30_0 *a1)
     a1->f0x28_64 = 0;
     *(uint128_u *)&a1->f0x18_64 = 0;
     sub_1403c9020(a1);
-    sub_144d9c130(a1); return;
+    sub_144d9c130(a1, 48); return;
 }

@@ -13,7 +13,7 @@ int32_t sub_140c9a160(void *a1, uint64_t a2, uint64_t a3)
     if (v1 != 0) {
         return 0xffffffff;
     }
-    if ((uint8_t)VCALL(a1, 81)(a1, a2, v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 81))(a1, a2, v1)   == 0) {
         v2 = 0xffffffff;
     } else {
         sub_14006e840(VCALL(a1, 21)(a1), local_18, (uint32_t)a2);

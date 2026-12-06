@@ -9,7 +9,7 @@
 struct class_1463f04c0 *class_1463f04c0::deleting_dtor(uint32_t a2)
 {
     struct class_1463f04c0 *self = this;
-    self->vt = ((struct class_1463f04c0_vtbl *)((void *)&g_1463f04c0));
+    self->vt = (void *)&g_1463f04c0;
     self->f0x4b0_64 = (uint64_t)&g_1463f03c0;
     ((struct class_1463efe40 *)((struct class_1463efe40 *)&self->f0x4b0_64))->dtor();
     self->f0x460_64 = (uint64_t)&g_1463f03c0;
@@ -36,7 +36,7 @@ struct class_1463f04c0 *class_1463f04c0::deleting_dtor(uint32_t a2)
     ((struct class_1463efe40 *)((struct class_1463efe40 *)&self->f0x140_64))->dtor();
     ((struct class_1463efe40 *)((struct class_1463efe40 *)self))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(self)));
+        sub_144d9c130(self, 0);
     }
     return self;
 }

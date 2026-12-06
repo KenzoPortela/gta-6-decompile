@@ -5,17 +5,19 @@
 int32_t sub_144f28cd0(void *a1, uint16_t a2, uint32_t a3)
 {
     uint64_t rax;
-    uint64_t v1;
+    uint32_t v1;
+    uint64_t v2;
 
+    v1 = (rax & 0xffffffffffffff00) | 255;
     if (a2 == 0) {
-        return (rax & 0xffffffffffffff00) | 255;
+        return v1;
     }
-    v1 = 0;
-    while (*(uint32_u *)(a1 + (v1 << 2)) != a3) {
-        v1 = v1 + 1;
-        if (a2 == v1) {
-            return (rax & 0xffffffffffffff00) | 255;
+    v2 = 0;
+    while (*(uint32_u *)(a1 + (v2 << 2)) != a3) {
+        v2 = v2 + 1;
+        if (a2 == v2) {
+            return v1;
         }
     }
-    return v1;
+    return v2;
 }

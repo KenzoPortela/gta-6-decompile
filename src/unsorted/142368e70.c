@@ -49,7 +49,7 @@ int32_t sub_142368e70(struct s_142368e70_0 *a1)
         v3 = (struct s_142368e70_33 *)sub_144d9f7c0(v2->f0x9c_32);
         if (v3 != NULL) {
             v4 = (struct s_144e2d5a0_0 *)sub_144edcaf0(v3);
-            v5 = ((uint128_t (*)(FD_ANYARGS))sub_144e2d5a0)(v4, v3->f0x8_64 & 0xfffffffffffffff0, local_58, 0, 0,   &v1);
+            v5 = sub_144e2d5a0(v4, v3->f0x8_64 & 0xfffffffffffffff0, local_58, 0, 0,   &v1);
             if (as_f32((uint32_t)v5) >= 2.001f) {
                 return (v1 & 0xffffffffffffff00) | 1;
             }

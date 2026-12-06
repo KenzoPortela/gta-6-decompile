@@ -5,6 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 
 struct class_14668db10;
+struct class_14670da90;
 
 extern const uint8_t g_14670da90[];
 

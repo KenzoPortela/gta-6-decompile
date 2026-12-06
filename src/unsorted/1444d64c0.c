@@ -41,7 +41,7 @@ int32_t sub_1444d64c0(void *a1, struct s_1444d5d90_1 *a2)
     } else {
         v4 = (struct s_1444d64c0_33 *)sub_141778ed0(v2->f0x158_64, v2->f0x3a4_32);
         if (v4 != NULL) {
-            if ((uint32_t)VCALL(v4, 6)(v4)   == 3) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4)   == 3) {
                 v4->f0x10_8 = v4->f0x10_8 | 0xc0;
                 v4->f0x2940_8 = v4->f0x2940_8 | 4;
                 v4->f0x1e_8 = v4->f0x1e_8 | 8;

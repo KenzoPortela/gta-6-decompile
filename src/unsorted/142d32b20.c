@@ -8,7 +8,7 @@
 #include "unsorted/140de50d0.h"
 #include "unsorted/142d32f50.h"
 
-void class_146374db0__vf7(uint64_t a1, struct s_142d32b20_1 *a2, uint64_t a3, uint64_t a4, uint32_t a5)
+uint64_t class_146374db0__vf7(uint64_t a1, struct s_142d32b20_1 *a2, uint64_t a3, uint64_t a4, uint32_t a5)
 {
     uint64_t v1, v2;
     uint64_t local_28;
@@ -22,7 +22,7 @@ void class_146374db0__vf7(uint64_t a1, struct s_142d32b20_1 *a2, uint64_t a3, ui
         local_28 = v2;
         *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-        sub_1402e5b80(4, local_20);
+        v1 = sub_1402e5b80(4, local_20);
     }
-    return;
+    return v1;
 }

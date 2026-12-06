@@ -11,6 +11,7 @@ int32_t class_146523ca0::vf154()
 {
     struct s_140d8a700_0 *v1;
     struct s_140d8a700_0 *v2;
+    uint32_t v3;
 
     v1 = (struct s_140d8a700_0 *)this->f0x6d8_64;
     if ((uint8_t)sub_140299090(v1) != 0) {
@@ -24,8 +25,9 @@ int32_t class_146523ca0::vf154()
             return 0;
         }
     }
+    v3 = ((uint64_t)v2 & 0xffffffffffffff00) | 1;
     if ((uint8_t)sub_1402d9e50() != 0) {
-        return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
+        return v3;
     }
     return sub_14582d910(this);
 }

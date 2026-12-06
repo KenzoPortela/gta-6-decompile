@@ -3,9 +3,9 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_140a97e30_32 s_1406b19e0_16
+#define s_140a97e30_33 s_1406b19e0_16
 #define s_140a97e30_0 s_14079a8e0_0
-#define s_140a97e30_33 s_14079a8e0_32
-#define s_140a97e30_32 s_14079a8e0_33
 #define s_14524f9f0_1 s_1403dd300_1
 
 struct s_140a97d80_0 {
@@ -29,7 +29,7 @@ struct s_140a97d80_0;
 struct s_14079a8e0_0;
 struct s_1403dd300_1;
 
-void sub_140a97d80(struct s_140a97d80_0 *a1);
+int8_t sub_140a97d80(struct s_140a97d80_0 *a1);
 int8_t sub_140a97e30(struct s_140a97e30_0 *a1, uint32_t a2, struct s_14524f9f0_1 *a3, struct s_14524f9f0_1 *a4, uint32_t a5, uint32_t a6);
 
 #ifdef __cplusplus

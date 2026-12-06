@@ -11,7 +11,7 @@ struct s_1400f9050_37;
 
 extern uint8_t g_149e43fe4;
 
-void sub_1446bc3c0(struct s_1446bc3c0_0 *a1);
+uint64_t sub_1446bc3c0(struct s_1446bc3c0_0 *a1);
 
 #ifdef __cplusplus
 }

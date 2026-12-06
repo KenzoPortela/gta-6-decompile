@@ -13,12 +13,12 @@ struct class_1466775b0 *sub_144789680(struct s_141109210_0 *a1, struct s_1447896
     struct class_1466775b0 *v2;
 
     v1 = (struct s_144789680_32 *)a2->f0x0_64;
-    v2 = (struct class_1466775b0 *)sub_1411090c0(((struct s_140062d40_0 *)(v1->f0xa0_64)));
+    v2 = (struct class_1466775b0 *)sub_1411090c0(v1->f0xa0_64);
     if (v2 != NULL) {
         ((struct class_1466775b0 *)(v2))->ctor(v1);
-        v2->vt = ((struct class_1466775b0_vtbl *)((void *)&g_1466775b0));
+        v2->vt = (void *)&g_1466775b0;
     }
-    sub_144ff2000(((struct class_146676580 *)(v2)), ((void *)(a2->f0x8_64)));
-    sub_141109210(a1, ((struct class_14668baa0 *)(v2)), a2);
+    sub_144ff2000(v2, a2->f0x8_64);
+    sub_141109210(a1, v2, a2);
     return v2;
 }

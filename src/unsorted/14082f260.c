@@ -16,15 +16,15 @@ void sub_14082f270(struct s_14082f270_0 *a1, struct s_14082f270_0 *a2)
     struct s_14082f270_0 *v7, *v10;
     void *v12, *v13, *v16, *v18;
 
-    if (__builtin_expect(!!(a2 == a1), 1)) {
+    if (a2 == a1) {
         return;
     }
     v1 = a1->f0x4_32;
     v2 = a1->f0x0_32;
     v3 = a2->f0x4_32;
-    if (__builtin_expect(!!(((v1 != 0) & (v2 == 0)) == 0), 0)) {
+    if (((v1 != 0) & (v2 == 0)) == 0) {
         v4 = a2->f0x0_32;
-        if (__builtin_expect(!!(((v3 != 0) & (v4 == 0)) == 0), 0)) {
+        if (((v3 != 0) & (v4 == 0)) == 0) {
             a1->f0x0_32 = v4;
             a2->f0x0_32 = v2;
             a1->f0x4_32 = v3;
@@ -37,11 +37,11 @@ void sub_14082f270(struct s_14082f270_0 *a1, struct s_14082f270_0 *a2)
         }
     }
     if (v1 <= v3) {
-        if (__builtin_expect(!!(v1 >= v3), 1)) {
+        if (v1 >= v3) {
             v6 = v1;
             goto L_b13;
         }
-        if (__builtin_expect(!!(v2 >= v3), 1)) {
+        if (v2 >= v3) {
             v7 = a1;
             v8 = v1;
             v9 = v3;

@@ -56,7 +56,7 @@ void sub_141732fc0(void *a1, struct s_14004dc20_0 *a2, uint32_t a3)
         *(uint64_u *)a1 = v5;
         return;
     }
-    if ((uint8_t)VCALL(v6, 5)(v6, 0xcb4d43a7)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 5))(v6, 0xcb4d43a7)   != 0) {
         local_24 = 0x85629e91;
         v7 = (struct s_141732fc0_35 *)VCALL(v6, 17)(v6, &local_24);
         if (v7 != NULL) {

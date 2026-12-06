@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/1417b83b0.h"
-#define s_144c32b30_1 s_14006bd80_33
+#define s_144c32b30_1 s_140036d30_32
 #define s_144c32b30_32 s_140001550_32
 #define s_144c32b30_33 s_140003a10_33
 #define s_144c32b30_34 s_140003fc0_33
@@ -32,17 +32,17 @@ _Static_assert(sizeof(struct class_1467188b0_vtbl) == 392, "");
     uint8_t _pad_0x11d[3];
 struct class_1467188b0 { union { struct class_1467188b0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1467188b0 
 #ifdef __cplusplus
-struct class_1467188b0 * ctor(struct s_14006bd80_33 *a2); struct class_1467188b0 * deleting_dtor(uint32_t a2); void vf5();
+struct class_1467188b0 * ctor(struct s_140036d30_32 *a2); struct class_1467188b0 * deleting_dtor(uint32_t a2); void vf5();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1467188b0) == 288, "");
 
 struct class_1467188b0;
-struct s_14006bd80_33;
+struct s_140036d30_32;
 
 extern const uint8_t g_1467188b0[];
 
-void sub_144c32ad0(struct s_144c32b30_1 *a1);
+uint64_t sub_144c32ad0(struct s_144c32b30_1 *a1);
 struct class_1467188b0 *sub_144c32b00(struct s_144c32b30_1 *a1, void *a2);
 
 #ifdef __cplusplus

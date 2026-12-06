@@ -91,7 +91,7 @@ int32_t sub_1407e0e90(uint32_t a1)
     if ((uint32_t)sub_1407e1020(v4, v5, 0x5fa5ba2) - 1 < 999) {
         return 7;
     }
-    if ((uint8_t)sub_140494be0(v1, 0xc86f9784) != 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140494be0)(v1, 0xc86f9784, 162)   != 0) {
         return 7;
     }
     if ((uint8_t)sub_14014c9a0(v2, v3, 0xc86f9784) != 0) {

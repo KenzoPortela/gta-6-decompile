@@ -55,7 +55,7 @@ void sub_1452682c0(struct class_1461d96f0 *a1)
         } else {
             sub_14042b6f0(a1, &local_14, &local_18);
             if (!(as_f32(local_14) > 1e-5f)) {
-                if ((uint8_t)a1->vt->vf4(a1)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf4)(a1)   != 0) {
                     sub_14042bc20(a1);
                 } else {
                     sub_140262a50(a1, 0xffffffff);

@@ -16,7 +16,7 @@ void *sub_141a82430(uint64_t a1)
         if (v2 != NULL) {
             v3 = (void *)v2->f0x18_64;
             if (v3 != NULL) {
-                v4 = (uint8_t)VCALL(v3, 1)(v3, 0x7e6720c3)   != 0 ? v3 : NULL;
+                v4 = ((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0x7e6720c3)   != 0 ? v3 : NULL;
                 return v4;
             }
         }

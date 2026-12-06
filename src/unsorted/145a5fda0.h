@@ -50,8 +50,8 @@ extern uint16_t g_14983c01a;
 
 void sub_145a5fda0(void);
 struct s_145a5fe90_0 *sub_145a5fe90(struct s_145a5fe90_0 *a1);
-int32_t sub_145a5fee0(struct s_145a5fee0_0 *a1);
-uint128_t sub_145a5ff00(void);
+void sub_145a5fee0(struct s_145a5fee0_0 *a1);
+void sub_145a5ff00(void);
 
 #ifdef __cplusplus
 }

@@ -21,13 +21,13 @@ void *sub_1453bba70(void *a1, uint16_t a2)
     v1 = 0;
     do {
         v2 = *(ptr_u *)(a1 + (v1 << 3));
-        if (v2 == NULL) goto continue_1453bbabc;
+        if (v2 == NULL) goto continue_b6;
         if ((uint32_t)sub_1453e4e20(*(uint32_u *)(v2->f0x0_64 + 3344)) != 6) {
             if ((uint8_t)sub_144ec8110(v2) == 0) {
                 return (void *)v2;
             }
         }
-    continue_1453bbabc:
+    continue_b6:
         v1 = v1 + 1;
     } while (a2 != v1);
     return NULL;

@@ -72,7 +72,10 @@ int32_t sub_141bb0ef0(struct class_146663950 *a1)
     }
     v12 = *(ptr_u *)&g_14abb6918;
     v13 = *(uint32_u *)(v12->f0x28_64 + ((uint64_t)(v11 & 0x1ffff) << 2));
-    if ((~v13 & v12->f0x30_32) != 0 || (v13 & 0x7fe0000) != (v11 & 0xfffe0000) || v12->f0x0_64 == 0) {
+    if ((~v13 & v12->f0x30_32) != 0) {
+        return sub_1414dfc60(v7, v3);
+    }
+    if ((v13 & 0x7fe0000) != (v11 & 0xfffe0000) || v12->f0x0_64 == 0) {
         return sub_1414dfc60(v7, v3);
     }
     v14 = *(uint32_u *)(sub_144f3a220(v11) + 156);

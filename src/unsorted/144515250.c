@@ -2,9 +2,11 @@
 #include "imports.h"
 #include "unsorted/144515250.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140670e00.h"
 #include "unsorted/140bccb60.h"
 #include "unsorted/140bccbe0.h"
 #include "unsorted/140d95330.h"
+#include "unsorted/140ec2a50.h"
 #include "unsorted/14192ce10.h"
 #include "unsorted/141acdb30.h"
 #include "unsorted/141fba640.h"
@@ -17,7 +19,8 @@
 
 uint64_t sub_144515250(uint64_t a1, uint32_t a2)
 {
-    void *v1, *v2;
+    struct s_140ec2a50_0 *v1;
+    void *v2;
     uint8_t local_52;
     uint8_t local_51;
     uint64_t local_50;
@@ -50,7 +53,7 @@ uint64_t sub_144515250(uint64_t a1, uint32_t a2)
         v2 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5240);
         VCALL(v2, 4)(v2);
         *(uint64_u *)local_48 = 1;
-        v1 = (void *)sub_140bccbe0(2);
+        v1 = (struct s_140ec2a50_0 *)sub_140bccbe0(2);
         sub_140bccb60(v1, local_48, 8);
     }
     return (uint64_t)v1;

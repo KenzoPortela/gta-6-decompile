@@ -6,9 +6,10 @@
 
 void sub_1420a2520(void *a1, struct class_14655f2f0 *a2, float a3, float a4)
 {
-    uint128_t v1, v2;
+    uint128_t v1, v2, v3;
 
     v1 = a2->vt->vf4__purecall(a2);
-    v2 = a2->vt->vf4__purecall(a2);
-    sub_140e57d20(a1, a2, insert128(v2, as_u32(as_f32((uint32_t)v2) * a3), 0, 32), insert128(v1, as_u32(as_f32((uint32_t)v1) * a4), 0, 32)); return;
+    v2 = insert128(v1, as_u32(as_f32((uint32_t)v1) * a4), 0, 32);
+    v3 = a2->vt->vf4__purecall(a2);
+    sub_140e57d20(a1, a2, insert128(v3, as_u32(as_f32((uint32_t)v3) * a3), 0, 32), v2); return;
 }

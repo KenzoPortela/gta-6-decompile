@@ -11,7 +11,7 @@
 void sub_1400e9be0(struct s_1400e9be0_0 *a1, uint16_t a2)
 {
     void *v1, *v3, *v5, *v7, *v9;
-    uint16_t v2, v8;
+    uint16_t v2, v8, v12;
     uint64_t v4, v6, v11;
     uint32_t v10;
     uint64_t local_38;
@@ -38,6 +38,6 @@ void sub_1400e9be0(struct s_1400e9be0_0 *a1, uint16_t a2)
         v9 = *(ptr_u *)&g_149c3e108;
     }
     v11 = (uint64_t)v9 + (v10 << 4) + 8;
-    *(uint16_u *)v11 = *(uint16_u *)v11 + a2;
+    v12 = atomic_add16(v11, a2);
     sub_144d9dab0(v1); return;
 }

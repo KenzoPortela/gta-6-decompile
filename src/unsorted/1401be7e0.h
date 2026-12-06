@@ -206,8 +206,8 @@ struct s_1401bf290_1;
 
 extern const uint8_t g_146622948[];
 
-uint64_t sub_1401be7e0(void *a1, void *a2, uint32_t a3, struct s_1401be7e0_3 *a4);
-uint64_t sub_1401bf290(struct s_1401bf290_0 *a1, struct s_1401bf290_1 *a2);
+void sub_1401be7e0(void *a1, void *a2, uint32_t a3, struct s_1401be7e0_3 *a4);
+void sub_1401bf290(struct s_1401bf290_0 *a1, struct s_1401bf290_1 *a2);
 
 #ifdef __cplusplus
 }

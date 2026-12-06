@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/1420ecaf0.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000ae60.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/1401339a0.h"
 #include "unsorted/14014d5f0.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/140da15d0.h"
 #include "unsorted/144da10f0.h"
 #include "unsorted/144e6d7e0.h"
@@ -41,7 +41,7 @@ int8_t class_1466029f0::vf4(struct s_14004dc20_0 *a2)
             if (v5 >= 1) {
                 v6 = 0;
                 do {
-                    if ((uint32_t)*(uint16_u *)(((char *)((void *)v2)) + (v6 << 2) + 850) << 16 == 0x1690000) {
+                    if ((uint32_t)*(uint16_u *)((void *)v2 + (v6 << 2) + 850) << 16 == 0x1690000) {
                         return 1;
                     }
                     v6 = v6 + 1;
@@ -57,7 +57,7 @@ int8_t class_1466029f0::vf4(struct s_14004dc20_0 *a2)
         }
         v8 = 0;
         for (;;) {
-            v9 = *(uint32_u *)(((char *)((void *)v2)) + (v8 << 2) + 848);
+            v9 = *(uint32_u *)((void *)v2 + (v8 << 2) + 848);
             if ((v9 & 0xffff0000) == 0x16a0000) {
                 v10 = v9;
                 break;
@@ -70,7 +70,7 @@ int8_t class_1466029f0::vf4(struct s_14004dc20_0 *a2)
         }
         return v10 != -1;
     }
-    v11 = ((uint64_t)(sub_144e6ea00(a2, v3)));
+    v11 = sub_144e6ea00(a2, v3);
     if (v11 == 0) {
         return 0;
     }
@@ -79,19 +79,21 @@ int8_t class_1466029f0::vf4(struct s_14004dc20_0 *a2)
     if (v13 != NULL) {
         v14 = v13->f0x418_32;
         if (v14 != 0x1ffff) {
-            v15 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abb6918));
+            v15 = *(ptr_u *)&g_14abb6918;
             v16 = *(uint32_u *)(v15->f0x28_64 + ((uint64_t)(v14 & 0x1ffff) << 2));
-            if ((~v16 & v15->f0x30_32) == 0 && (v16 & 0x7fe0000) == (v14 & 0xfffe0000) && v15->f0x0_64 != 0) {
-                v17 = ((uint64_t)(sub_144f3a220(v14)));
-                if (v17 == v11) {
-                    return 1;
+            if ((~v16 & v15->f0x30_32) == 0) {
+                if ((v16 & 0x7fe0000) == (v14 & 0xfffe0000) && v15->f0x0_64 != 0) {
+                    v17 = sub_144f3a220(v14);
+                    if (v17 == v11) {
+                        return 1;
+                    }
                 }
             }
         }
     }
     v18 = (struct s_1420ecaf0_36 *)sub_144f3ea40(v12, 362);
     if (v18 != NULL) {
-        v19 = ((uint64_t)(sub_144f3a220(v18->f0x1d8_32)));
+        v19 = sub_144f3a220(v18->f0x1d8_32);
         return v19 == v11;
     }
     return 0;

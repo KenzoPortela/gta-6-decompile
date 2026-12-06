@@ -14,13 +14,12 @@ int8_t sub_1456d95e0(struct s_1456d95e0_0 *a1, struct class_146188928 *a2)
 
     v1 = a1->f0x228_64;
     while (v1 >= 4294967296) {
-        v2 = a1->f0x228_64;
+        v2 = atomic_cas64((uint64_t)&a1->f0x228_64, (uint64_t)v1, (uint64_t)(v1 + -4294967296));
         v3 = v1 == v2;
-        a1->f0x228_64 = v3 ? v1 + -4294967296 : v2;
         v4 = v3 ? v1 : v2;
         if (v1 == v4) {
             v5 = (void *)a1 + 512;
-            sub_144e9b640(v5);
+            sub_144e9b640(v5, 0);
             v6 = a1->f0x21c_32;
             a1->f0x21c_32 = v6 + 1;
             if (v6 == 31) {

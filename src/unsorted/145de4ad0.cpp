@@ -9,7 +9,7 @@
 #include "unsorted/1440d8ae0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145de4ad0(void)
+int32_t sub_145de4ad0(void)
 {
     uint64_t v1, v2;
 
@@ -35,5 +35,5 @@ void sub_145de4ad0(void)
     *(uint32_u *)&g_1499aa0e0 = 0;
     *(uint32_u *)&g_1499aa0e4 = 0;
     ((struct class_1465a6a10 *)((struct class_1465a6a10 *)&g_1499aa160))->ctor();
-    atexit(sub_1440d7ec0); return;
+    return atexit(sub_1440d7ec0);
 }

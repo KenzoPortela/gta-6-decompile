@@ -29,7 +29,11 @@ int32_t sub_14038b490(struct s_14038b490_0 *a1)
     v3 = *(ptr_u *)&g_14a9ec8f0;
     v4 = v1 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((v1 ^ v5) > 0x1ffff || (v6 = v3->f0x30_32, (v5 & v6) != v6)) {
+    if ((v1 ^ v5) > 0x1ffff) {
+        return v2;
+    }
+    v6 = v3->f0x30_32;
+    if ((v5 & v6) != v6) {
         return v2;
     }
     v7 = (void *)v3->f0x0_64;

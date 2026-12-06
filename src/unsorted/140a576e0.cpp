@@ -7,7 +7,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1465ed910::vf4()
+struct class_1465ed910 *class_1465ed910::vf4()
 {
     struct class_1465ed910 *v1;
 
@@ -15,18 +15,18 @@ void class_1465ed910::vf4()
     if (v1 != NULL) {
         ((struct class_1465ed910 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 struct class_1465ed910 *class_1465ed910::ctor(struct class_1465ed910 *a2)
 {
     struct class_1465ed910 *self = this;
     uint32_t v1;
-    void *v2, *v7;
-    uint64_t v3, v4, v5, v6, v8;
-    v256_t v9;
+    void *v2, *v5, *v8, *v9;
+    uint64_t v3, v4, v6, v7;
+    v256_t v10;
 
-    self->vt = ((struct class_1465ed910_vtbl *)((void *)&g_1465ed910));
+    self->vt = (void *)&g_1465ed910;
     *(uint128_u *)&self->f0x8_32 = 0;
     v1 = a2->f0xc_32;
     if (v1 == 0) {
@@ -40,26 +40,27 @@ struct class_1465ed910 *class_1465ed910::ctor(struct class_1465ed910 *a2)
         __trap("bp");
     }
     self->f0x8_32 = v1;
-    v5 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
-    v6 = 0;
+    v5 = v2 + 52;
+    v6 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
+    v7 = 0;
     do {
-        v7 = (void *)(v4 + v6);
-        if (v7 == NULL) goto continue_b8;
-        v8 = (uint64_t)v2 + 52 + v6;
-        v9 = *(v256_u *)(v8 - 52);
-        *(v256_u *)(((char *)(v7)) + 16) = *(v256_u *)(v8 - 36);
-        *(v256_u *)v7 = v9;
+        v8 = (void *)(v4 + v7);
+        if (v8 == NULL) goto continue_b8;
+        v9 = v5 + v7;
+        v10 = *(v256_u *)(v9 - 52);
+        *(v256_u *)(v8 + 16) = *(v256_u *)(v9 - 36);
+        *(v256_u *)v8 = v10;
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
-        if (*(uint64_u *)v5 == 0) {
-            *(uint32_u *)(((char *)(v7)) + 48) = 0;
+        if (*(uint64_u *)v6 == 0) {
+            *(uint32_u *)(v8 + 48) = 0;
         }
-        *(uint32_u *)(((char *)(v7)) + 48) = *(uint32_u *)(v8 - 4);
-        *(uint32_u *)(((char *)(v7)) + 52) = *(uint32_u *)v8;
+        *(uint32_u *)(v8 + 48) = *(uint32_u *)(v9 - 4);
+        *(uint32_u *)(v8 + 52) = *(uint32_u *)v9;
     continue_b8:
-        v6 = v6 + 64;
-    } while (v3 != v6);
+        v7 = v7 + 64;
+    } while (v3 != v7);
     self->f0xc_32 = v1;
     return self;
 }

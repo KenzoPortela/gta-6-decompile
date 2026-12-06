@@ -10,7 +10,8 @@ struct s_144609d90_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144609d90_32) == 672, "");
 
-void class_14664de30__vf4(uint64_t a1, uint64_t a2);
+struct class_14664de30;
+
 
 #ifdef __cplusplus
 }

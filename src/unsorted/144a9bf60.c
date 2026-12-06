@@ -34,8 +34,8 @@ void sub_144a9bf60(void *a1, float a2)
     for (;;) {
         v4 = *(ptr_u *)((void *)v2 + (v3 << 3) + 32);
         if (v4 == NULL) goto continue_b8;
-        if ((uint32_t)VCALL(v4, 8)(v4)   != 11) {
-            if ((uint32_t)VCALL(v4, 8)(v4)   != 10) goto continue_b8;
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 8))(v4)   != 11) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 8))(v4)   != 10) goto continue_b8;
         }
         v4->f0xb0_32 = as_u32(a2);
     continue_b8:

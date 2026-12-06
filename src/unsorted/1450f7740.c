@@ -4,6 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140005030.h"
 #include "unsorted/140005970.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/14003aff0.h"
@@ -14,7 +15,6 @@
 #include "unsorted/140080df0.h"
 #include "unsorted/140114120.h"
 #include "unsorted/14011bb20.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/14023ca00.h"
 #include "unsorted/14023ca10.h"
@@ -103,10 +103,8 @@ int32_t sub_1450f7740(struct s_1450f7740_0 *a1, uint32_t a2)
                 }
                 v7 = (struct s_1450f7740_47 *)sub_14023ca20(v4->f0x660_64);
                 if (v7 != NULL) {
-                    if ((v7->f0xd0_32 & 0x1fc0000) == 0x180000) {
-                        v2 = ((uint64_t)v7 & 0xffffffffffffff00) | 1;
-                        break;
-                    }
+                    v2 = ((uint64_t)v7 & 0xffffffffffffff00) | 1;
+                    if ((v7->f0xd0_32 & 0x1fc0000) == 0x180000) break;
                 }
                 v8 = (struct s_1450f7740_38 *)a1->f0x18_64;
                 if (v8 == NULL || v8->f0x0_32 != 0xf6a70676) {
@@ -594,7 +592,7 @@ int32_t sub_1450f7740(struct s_1450f7740_0 *a1, uint32_t a2)
             v2 = 0;
         } else {
             v96 = v95->f0xa0_32;
-            if ((uint8_t)sub_144d9d7a0((uint16_t)v96, v96 >> 16) == 0) {
+            if ((uint8_t)sub_144d9d7a0((uint16_t)v96, v96 >> 16, 44)   == 0) {
                 v2 = 0;
             } else {
                 v97 = (struct s_1450f7740_37 *)sub_144ee64a0((uint32_t)(int16_t)v96);

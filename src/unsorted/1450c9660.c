@@ -5,43 +5,45 @@
 #include "unsorted/140004870.h"
 #include "unsorted/140203c40.h"
 
-void class_1463efe40__vf3(struct class_1463efe40 *self)
+uint64_t class_1463efe40__vf3(struct class_1463efe40 *self)
 {
-    uint64_t v1, v4, v6;
+    uint64_t v1, v4, v5;
     uint16_t v2;
-    void *v3, *v5;
+    void *v3, *v6;
 
     v1 = (uint64_t)self->vt->vf5;
     if (v1 != (uint64_t)sub_140004870) {
-        if ((uint8_t)((fn_t)v1)(self)   == 0) {
+        v1 = ((fn_t)v1)(self);
+        if ((uint8_t)v1 == 0) {
             if (self->f0x30_8 != 1) {
-                return;
+                return v1;
             }
-            self->vt->vf4(self);
+            v1 = self->vt->vf4(self);
             self->f0x30_8 = 0;
-            return;
+            return v1;
         }
     }
     v2 = self->f0x18_16;
     if (v2 == 0) {
         self->f0x30_8 = 1;
-        return;
+        return v1;
     }
     v3 = (void *)self->f0x10_64;
-    v4 = 0;
+    v4 = (uint32_t)v2 << 3;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)(v3 + v4);
-        if (v5 == NULL) goto continue_b7;
-        v6 = *(uint64_u *)(*(uint64_u *)v5 + 24);
-        if (v6 == (uint64_t)sub_140004380) goto continue_b7;
-        if (v6 == (uint64_t)class_1463efe40__vf3) {
-            class_1463efe40__vf3((struct class_1463efe40 *)v5);
+        v6 = *(ptr_u *)(v3 + v5);
+        if (v6 == NULL) goto continue_b7;
+        v1 = *(uint64_u *)(*(uint64_u *)v6 + 24);
+        if (v1 == (uint64_t)sub_140004380) goto continue_b7;
+        if (v1 == (uint64_t)class_1463efe40__vf3) {
+            v1 = class_1463efe40__vf3((struct class_1463efe40 *)v6);
         } else {
-            ((fn_t)v6)(v5);
+            v1 = ((fn_t)v1)(v6);
         }
     continue_b7:
-        v4 = v4 + 8;
-    } while ((uint32_t)v2 << 3 != v4);
+        v5 = v5 + 8;
+    } while (v4 != v5);
     self->f0x30_8 = 1;
-    return;
+    return v1;
 }

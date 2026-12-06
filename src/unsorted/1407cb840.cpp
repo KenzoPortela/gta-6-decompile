@@ -20,7 +20,7 @@
 #include "unsorted/1455c7000.h"
 #include "unsorted/145647140.h"
 
-void class_14655ce30::vf11(uint32_t a2)
+int32_t class_14655ce30::vf11(uint32_t a2)
 {
     uint64_t rbp;
     uint64_t r14;
@@ -29,6 +29,7 @@ void class_14655ce30::vf11(uint32_t a2)
     uint64_t rbx;
     struct s_1407cb840_32 *v1;
     uint32_t v2;
+    uint64_t v3;
     uint8_t local_38[16];
     uint64_t local_28;
     uint64_t local_20;
@@ -46,9 +47,10 @@ void class_14655ce30::vf11(uint32_t a2)
     sub_14558ff20(this, __noarg, __noarg, __noarg);
     sub_1455c7000(this);
     v2 = this->f0x10_32;
+    v3 = (((uint64_t)v2 << 3) + 15) & 0xfffffffffffffff0;
     __chkstk();
     *(uint32_u *)&local_38[4] = 0;
-    *(ptr_u *)&local_38[8] = ((char *)((void *)local_38)) - ((((uint64_t)v2 << 3) + 15) & 0xfffffffffffffff0);
+    *(ptr_u *)&local_38[8] = ((char *)((void *)local_38)) - v3;
     *(uint32_u *)local_38 = v2;
     sub_1423d1e00(this, ((struct s_1400095e0_32 *)(local_38)));
     sub_14209fb30(((void *)(*(uint64_u *)&local_38[8])), *(uint32_u *)&local_38[4]);
@@ -64,6 +66,5 @@ void class_14655ce30::vf11(uint32_t a2)
     sub_143e53b40(this);
     sub_1406d9530(a2);
     sub_140ad0220(a2);
-    sub_14087f1f0(a2);
-    return;
+    return sub_14087f1f0(a2);
 }

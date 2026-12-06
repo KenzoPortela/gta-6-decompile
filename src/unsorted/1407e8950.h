@@ -23,7 +23,7 @@ struct s_1407e8950_1;
 extern uint64_t g_14759a510;
 extern uint32_t g_14759a518;
 
-void class_1461ddad0__vf13(uint64_t a1, struct s_1407e8950_1 *a2, uint64_t a3);
+uint64_t class_1461ddad0__vf13(uint64_t a1, struct s_1407e8950_1 *a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

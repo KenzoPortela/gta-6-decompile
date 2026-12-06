@@ -12,38 +12,38 @@
 #include "unsorted/144ef6280.h"
 #include "unsorted/144f02c90.h"
 
-void sub_141c93030(struct s_141c93030_0 *a1, struct s_141c93030_1 *a2)
+uint64_t sub_141c93030(struct s_141c93030_0 *a1, struct s_141c93030_1 *a2)
 {
-    uint64_t v1, v4, v5;
+    struct s_144f02e30_0 *v1;
     uint32_t v2;
-    struct s_144f02e30_0 *v3;
+    uint64_t v3;
     uint8_t local_50[16];
     uint8_t local_40[32];
 
-    v1 = sub_144e238f0(a1->f0x9c_32);
+    v1 = (struct s_144f02e30_0 *)sub_144e238f0(a1->f0x9c_32);
     if (a2 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    if ((uint8_t)v1 == 0) {
-        return;
+    if ((uint8_t)(uint64_t)v1 == 0) {
+        return (uint64_t)v1;
     }
     v2 = a2->f0x9c_32;
-    v3 = (struct s_144f02e30_0 *)sub_144f02de0(v2);
-    if (v3 == NULL) {
-        return;
+    v1 = (struct s_144f02e30_0 *)sub_144f02de0(v2);
+    if (v1 == NULL) {
+        return (uint64_t)v1;
     }
-    v4 = sub_144ef6280(v2);
-    v5 = sub_144f02e30(v3, 0);
-    if (v4 != 0 && v5 != 0) {
-        if ((*(uint8_t *)(v4 + 27) & 8) != 0 || (*(uint8_t *)(v4 + 167) & 8) != 0) {
+    v3 = sub_144ef6280(v2);
+    v1 = (struct s_144f02e30_0 *)sub_144f02e30(v1, 0);
+    if (v3 != 0 && v1 != NULL) {
+        if ((*(uint8_t *)(v3 + 27) & 8) != 0 || (*(uint8_t *)(v3 + 167) & 8) != 0) {
             *(ptr_u *)local_40 = local_50;
             *(ptr_u *)&local_40[8] = (void *)sub_1430c2e90;
             *(ptr_u *)local_50 = a1;
             *(ptr_u *)&local_40[16] = (void *)sub_1408d04c0;
             *(ptr_u *)&local_50[8] = a2;
             *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-            sub_1402e5b80(4, local_40);
+            v1 = (struct s_144f02e30_0 *)sub_1402e5b80(4, local_40);
         }
     }
-    return;
+    return (uint64_t)v1;
 }

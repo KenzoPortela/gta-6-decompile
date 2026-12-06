@@ -13,7 +13,7 @@
 #include "unsorted/144f61f30.h"
 #include "unsorted/1454bfed0.h"
 
-void class_1461af840::vf30()
+uint64_t class_1461af840::vf30()
 {
     void *v1;
     int32_t v2;
@@ -27,9 +27,9 @@ void class_1461af840::vf30()
             v2 = local_1c;
             this->f0x118_32 = ~(v2 >> 31) & v2;
         }
-        sub_140644920(((struct s_140005030_32 *)(local_18)));
+        v1 = (void *)sub_140644920(((struct s_140005030_32 *)(local_18)));
     }
-    return;
+    return (uint64_t)v1;
 }
 
 int32_t sub_14073a2e0(struct class_1461af840 *a1, void *a2, void *a3)

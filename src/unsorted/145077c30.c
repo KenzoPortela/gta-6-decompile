@@ -5,16 +5,18 @@
 #include "unsorted/1401b3540.h"
 #include "unsorted/144da64a0.h"
 
-void sub_145077c30(struct s_144da64b0_0 *a1, void *a2)
+int32_t sub_145077c30(struct s_144da64b0_0 *a1, void *a2)
 {
-    uint32_t v1;
+    uint64_t v1;
+    uint32_t v2;
     uint32_t local_14;
 
     *(uint32_u *)a2 = 4;
-    sub_1401b3c90(a1, &local_14);
-    v1 = local_14;
-    if (v1 != 0) {
-        *(uint32_u *)a2 = (uint32_t)sub_1401b3ca0(v1);
+    v1 = sub_1401b3c90(a1, &local_14);
+    v2 = local_14;
+    if (v2 != 0) {
+        v1 = sub_1401b3ca0(v2);
+        *(uint32_u *)a2 = v1;
     }
-    return;
+    return v1;
 }

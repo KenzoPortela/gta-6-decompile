@@ -6,7 +6,7 @@
 #include "unsorted/142a2c580.h"
 #include "unsorted/145359c80.h"
 
-void sub_1411ffa30(void *a1, uint8_t a2)
+uint64_t sub_1411ffa30(void *a1, uint8_t a2)
 {
     uint8_t local_29;
     uint64_t local_28;
@@ -18,6 +18,5 @@ void sub_1411ffa30(void *a1, uint8_t a2)
     *(ptr_u *)&local_20[8] = (void *)sub_142a2e4e0;
     *(ptr_u *)&local_20[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_145359c80(a1, local_20);
-    return;
+    return sub_145359c80(a1, local_20);
 }

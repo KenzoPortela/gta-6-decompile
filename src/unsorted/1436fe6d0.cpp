@@ -28,7 +28,7 @@ struct class_1464d62b0 *class_1464d62b0::ctor(struct s_1400beae0_2 *a2, struct s
     struct s_1436fe6d0_36 *v10;
 
     ((struct class_146488ca0 *)((struct class_146488ca0 *)this))->ctor(0x60b5178f, a2, a3);
-    this->vt = ((struct class_1464d62b0_vtbl *)((void *)&g_1464d62b0));
+    this->vt = (void *)&g_1464d62b0;
     this->f0x980_16 = 0;
     this->f0x982_8 = 0;
     this->f0x984_64 = 0;

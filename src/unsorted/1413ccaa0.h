@@ -124,8 +124,8 @@ extern uint64_t g_14ab775d4;
 
 void sub_1413ccdf0(void *a1, void *a2);
 void sub_1413ccf20(struct class_146399310 *a1, void *a2);
-uint64_t sub_1413cd020(struct s_1413cd020_0 *a1, void *a2);
-uint128_t sub_1413cd130(struct s_1413cd130_0 *a1, void *a2);
+void sub_1413cd020(struct s_1413cd020_0 *a1, void *a2);
+void sub_1413cd130(struct s_1413cd130_0 *a1, void *a2);
 uint64_t sub_1413cd290(struct class_146399310 *a1, struct s_1413cd290_1 *a2, void *a3);
 void sub_1413cd480(struct s_1413cd480_0 *a1, void *a2);
 int8_t sub_1413cd7d0(uint32_t a1);

@@ -88,10 +88,11 @@ float sub_1440f8670(struct s_1440f8670_0 *a1, void *a2, void *a3)
     for (;;) {
         v7 = *(ptr_u *)(v4 + (v6 << 3));
         v8 = v7->f0x20_32;
-        if (v8 == 0x1ffff) goto continue_1440f8700;
+        if (v8 == 0x1ffff) goto continue_b6;
         v9 = v8 & 0x1ffff;
         v10 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v9 << 2));
-        if ((~v10 & v5->f0x30_32) != 0 || (v10 & 0x7fe0000) != (v8 & 0xfffe0000) || v9 * v5->f0x8_32 + v5->f0x0_64 != (uint64_t)a2) goto continue_1440f8700;
+        if ((~v10 & v5->f0x30_32) != 0 || (v10 & 0x7fe0000) != (v8 & 0xfffe0000)) goto continue_b6;
+        if (v9 * v5->f0x8_32 + v5->f0x0_64 != (uint64_t)a2) goto continue_b6;
         v11 = v7->f0x91_8;
         if ((v11 & 0x20) == 0) {
             v12 = v7->f0x92_8;
@@ -119,7 +120,7 @@ float sub_1440f8670(struct s_1440f8670_0 *a1, void *a2, void *a3)
         }
         v3 = as_u32(f32_max_x86(0.0f, v7->f0x48_f32));
         break;
-    continue_1440f8700:
+    continue_b6:
         v6 = v6 + 1;
         if (v2 == v6) {
             v3 = 0;

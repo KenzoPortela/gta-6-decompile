@@ -30,7 +30,7 @@ extern "C" {
 #define s_1442d3180_32 s_140001440_32
 #define s_1442d3180_33 s_1403ac530_32
 #define s_1442d3180_34 s_140001440_32
-#define s_1442d3280_32 s_1400044d0_32
+#define s_1442d3280_32 s_1400044d0_16
 
 struct s_1442d2060_0 {
     uint8_t _pad_0x0[8];
@@ -82,15 +82,15 @@ struct s_1442d2060_0;
 struct s_1400df830_33;
 struct s_140003fc0_36;
 
-void sub_1442d2020(struct s_1442d2060_0 *a1);
-void sub_1442d2030(struct s_1442d2060_0 *a1);
-void sub_1442d2060(struct s_1442d2060_0 *a1, uint32_t a2, uint32_t a3);
+uint64_t sub_1442d2020(struct s_1442d2060_0 *a1);
+uint64_t sub_1442d2030(struct s_1442d2060_0 *a1);
+uint64_t sub_1442d2060(struct s_1442d2060_0 *a1, uint32_t a2, uint32_t a3);
 int32_t sub_1442d2cd0(struct s_1442d2cd0_0 *a1, void *a2, float a3, struct s_1442d2cd0_3 *a4, uint64_t a5);
 void sub_1442d2f90(void *a1, void *a2, uint32_t a3);
-int8_t sub_1442d3060(void *a1, uint64_t a2, struct s_1442d3060_2 *a3, void *a4);
-void sub_1442d3180(struct s_1442d3180_0 *a1);
-void *sub_1442d3200(void *a1, uint32_t a2, void *a3);
-float sub_1442d3280(uint128_t a1, uint128_t a2, struct s_1442d3280_2 *a3, struct s_1442d3280_3 *a4, uint64_t a5, uint64_t a6, uint32_t a7, uint8_t a8);
+void sub_1442d3060(void *a1, uint64_t a2, struct s_1442d3060_2 *a3, void *a4);
+uint64_t sub_1442d3180(struct s_1442d3180_0 *a1);
+void sub_1442d3200(void *a1, uint32_t a2, void *a3);
+void sub_1442d3280(uint128_t a1, uint128_t a2, struct s_1442d3280_2 *a3, struct s_1442d3280_3 *a4, uint64_t a5, uint64_t a6, uint32_t a7, uint8_t a8);
 
 #ifdef __cplusplus
 }

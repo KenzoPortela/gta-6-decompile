@@ -48,8 +48,8 @@ void sub_1458c3970(struct s_1458c3970_0 *a1, uint32_t a2)
                     }
                     v1 = (struct s_1458c3970_32 *)a1->f0x0_64;
                     v3 = v3 + 1;
-                    if (v3 >= v1->f0x11c_32) break;
                     v2 = v2 + 128;
+                    if (v3 >= v1->f0x11c_32) break;
                 }
             }
         }

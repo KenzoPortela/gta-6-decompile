@@ -9,7 +9,7 @@ void *class_146641860::vf3(void *a2)
 {
     uint128_t v1;
 
-    ((uint128_t (*)(FD_ANYARGS))sub_14014c010)(this->f0x20_32,   &v1);
+    sub_14014c010(this->f0x20_32,   &v1);
     sub_1446173c0(this->f0x18_32, this->f0x24_32, a2, v1);
     return a2;
 }

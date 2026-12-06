@@ -9,7 +9,7 @@ extern "C" {
 #define s_144767770_0 s_1400016d0_33
 #define s_144767770_1 s_1400016d0_33
 #define s_144767630_32 s_140080b90_33
-#define s_1447676a0_32 s_140007210_32
+#define s_1447676a0_16 s_140007210_32
 #define s_1447676f0_2 s_140001440_32
 #define s_141db50a0_1 s_1400016d0_33
 
@@ -35,12 +35,13 @@ struct class_146674770;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
+struct s_140007210_32;
 struct s_1400016d0_33;
 struct s_140001440_32;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
-void class_146674750__vf2(uint64_t a1, struct s_1447676a0_1 *a2);
+struct s_1447676a0_16 *class_146674750__vf2(uint64_t a1, struct s_1447676a0_1 *a2);
 void sub_144767770(struct s_144767770_0 *a1, struct s_144767770_1 *a2, uint8_t a3);
 
 #ifdef __cplusplus

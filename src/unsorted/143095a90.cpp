@@ -4,14 +4,15 @@
 #include "unsorted/140004ce0.h"
 #include "unsorted/145eae950.h"
 
-void class_1463cb6f0::vf2()
+uint64_t class_1463cb6f0::vf2()
 {
     struct s_143095a90_33 *v1;
     uint64_t v2, v5;
     int64_t v3, v4;
 
-    if ((uint8_t)sub_145eae950(((struct class_1461cd350 *)(this))) != 0) {
-        return;
+    v1 = (struct s_143095a90_33 *)sub_145eae950(this);
+    if ((uint8_t)(uint64_t)v1 != 0) {
+        return (uint64_t)v1;
     }
     v1 = (struct s_143095a90_33 *)this->f0x18_64;
     v2 = *(uint64_u *)(this->f0x10_64 + 328);
@@ -27,5 +28,5 @@ void class_1463cb6f0::vf2()
             v4 = v4 + 1;
         }
     }
-    return;
+    return (uint64_t)v1;
 }

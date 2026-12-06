@@ -4,7 +4,7 @@
 #include "unsorted/1402bc7b0.h"
 #include "unsorted/1453bfe70.h"
 
-uint128_t sub_1402bc5b0(struct s_1402bc5b0_0 *a1, struct s_1402bc5b0_1 *a2)
+void sub_1402bc5b0(struct s_1402bc5b0_0 *a1, struct s_1402bc5b0_1 *a2)
 {
     uint64_t v1, v2, v5, v7, v13;
     int8_t v3;
@@ -55,5 +55,5 @@ uint128_t sub_1402bc5b0(struct s_1402bc5b0_0 *a1, struct s_1402bc5b0_1 *a2)
     } else {
         *(uint128_u *)&a2->f0x10_32 = 0;
     }
-    return sub_1402bc7b0(a2);
+    sub_1402bc7b0(a2); return;
 }

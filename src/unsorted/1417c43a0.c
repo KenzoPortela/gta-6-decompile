@@ -10,16 +10,16 @@
 #include "unsorted/14062c2a0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1417c43a0(void *a1)
+int32_t sub_1417c43a0(void *a1)
 {
     sub_1417c4470(a1 + 16);
     sub_1417c43d0(a1 + 52);
-    sub_1417c43d0(a1 + 64); return;
+    return sub_1417c43d0(a1 + 64);
 }
 
-void sub_1417c43d0(struct s_1417c43d0_0 *a1)
+int32_t sub_1417c43d0(struct s_1417c43d0_0 *a1)
 {
-    uint32_t v1, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13;
+    uint32_t v1, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14;
     uint16_t v2;
     struct s_1417c43d0_32 *v3;
 
@@ -75,9 +75,11 @@ void sub_1417c43d0(struct s_1417c43d0_0 *a1)
         v5 = v13;
     }
     if ((v2 >> 9) & 1) {
-        a1->f0x8_32 = v5 | v3->f0x24_32;
+        v14 = v5 | v3->f0x24_32;
+        a1->f0x8_32 = v14;
+        v5 = v14;
     }
-    return;
+    return v5;
 }
 
 void sub_1417c4470(void *a1)
@@ -85,8 +87,9 @@ void sub_1417c4470(void *a1)
     struct s_1417c4470_33 *v1;
     void *v2, *v4, *v12;
     uint32_t v3, v5, v6, v7, v10, v13;
-    uint64_t v8, v11, v14;
+    uint64_t v8, v11, v15;
     struct s_1417c4470_34 *v9;
+    bool v14;
 
     v1 = *(ptr_u *)&g_14abb6910;
     v2 = a1 + 16;
@@ -133,16 +136,17 @@ void sub_1417c4470(void *a1)
         }
         v13 = v6 + 1;
         for (;;) {
+            v14 = v13 == v5;
             if (v13 >= v5) {
-                if (v13 == v5) break;
+                if (v14) break;
             } else if (!sub_overflow_s8(0, *(uint8_t *)(v4 + (uint64_t)(v13 >> 4) * 1040 + (v13 & 0xf)))) goto continue_b22;
             v13 = v13 + 1;
         }
         v13 = v5;
     continue_b22:
-        v14 = ((v13 & 0xf) << 6) + ((uint64_t)(v13 >> 4) * 1040 + (uint64_t)v4);
-        v9 = (struct s_1417c4470_34 *)(v14 + 16);
+        v15 = ((v13 & 0xf) << 6) + ((uint64_t)(v13 >> 4) * 1040 + (uint64_t)v4);
+        v9 = (struct s_1417c4470_34 *)(v15 + 16);
         v6 = v13;
-    } while (v14 != (uint64_t)(v1->f0x8_32 & 0xfffffff) * 1040 + v1->f0x10_64);
+    } while (v15 != (uint64_t)(v1->f0x8_32 & 0xfffffff) * 1040 + v1->f0x10_64);
     return;
 }

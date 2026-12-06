@@ -1,8 +1,8 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143d74bf0.h"
+#include "unsorted/1400042c0.h"
 #include "unsorted/140004380.h"
-#include "unsorted/140148d10.h"
 #include "unsorted/1412ec180.h"
 #include "unsorted/1413b3f10.h"
 #include "unsorted/141b7b630.h"
@@ -51,7 +51,7 @@ struct s_143d74c10_16 *sub_143d74c10(uint32_t a1, uint32_t a2, uint32_t a3, stru
         if (v4 != 0) {
             ((fn_t)v4)(((uint64_t)v3 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v3);
+        sub_144d9c130(v3, 104);
     }
     v5 = (struct s_143d74c10_32 *)sub_144f97130(104);
     if (v5 != NULL) {
@@ -80,18 +80,19 @@ struct s_143d74c10_16 *sub_143d74c10(uint32_t a1, uint32_t a2, uint32_t a3, stru
     return v2;
 }
 
-void sub_143d74d40(struct s_143d74d40_0 *a1)
+int32_t sub_143d74d40(struct s_143d74d40_0 *a1)
 {
-    uint32_t v1, v2, v3;
+    uint32_t v1, v2, v3, v4;
     uint8_t local_30[16];
 
     sub_14546c720(local_30, a1->f0x0_32);
     v1 = (uint32_t)sub_143d74bf0((*(uint64_u *)&local_30[8] - *(uint64_u *)local_30) >> 5, a1->f0x4_32, a1->f0x8_32);
-    v2 = 0;
-    while (v1 != v2) {
-        sub_1452e6d40(a1->f0x10_64, v2 | (v1 << 16), 7);
-        v3 = v2 + 1;
-        v2 = v3;
+    v2 = v1 << 16;
+    v3 = 0;
+    while (v1 != v3) {
+        sub_1452e6d40(a1->f0x10_64, v3 | v2, 7);
+        v4 = v3 + 1;
+        v3 = v4;
     }
-    sub_144e6a4b0(a1->f0x10_64, 0xffffffff); return;
+    return sub_144e6a4b0(a1->f0x10_64, 0xffffffff);
 }

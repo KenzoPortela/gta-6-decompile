@@ -20,7 +20,7 @@ struct class_1462e6510;
 
 void sub_14542e890(struct s_14542e890_0 *a1, void *a2);
 int32_t sub_14542ee90(void *a1, uint32_t a2, void *a3, uint8_t a4);
-uint64_t sub_14542efa0(void *a1, uint32_t a2, struct s_14542efa0_2 *a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7);
+void sub_14542efa0(void *a1, uint32_t a2, struct s_14542efa0_2 *a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7);
 
 #ifdef __cplusplus
 }

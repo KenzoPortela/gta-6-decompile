@@ -10,8 +10,8 @@ void sub_1443aa6a0(struct s_1443aa6a0_0 *a1, float a2, uint16_t a3, uint16_t a4)
 {
     uint32_t v1;
     struct s_1443aa6a0_32 *v2;
-    float v3, v4;
-    uint64_t v5;
+    float v3, v4, v5;
+    uint64_t v6;
 
     v1 = a1->f0x2c_32;
     if (v1 != 0) {
@@ -19,11 +19,12 @@ void sub_1443aa6a0(struct s_1443aa6a0_0 *a1, float a2, uint16_t a3, uint16_t a4)
             v2 = (struct s_1443aa6a0_32 *)a1->f0x30_64;
             v3 = *(float_u *)((void *)v2 + (uint64_t)(v1 - 1) * 20 + 4);
             v4 = v2->f0x4_f32;
-            v5 = 0;
+            v5 = (f32_max_x86(v3, v4) - f32_min_x86(v3, v4)) * a2;
+            v6 = 0;
             do {
-                sub_1443aaa40(*(uint64_u *)(a1->f0xc8_64 + (v5 << 3)), (f32_max_x86(v3, v4) - f32_min_x86(v3, v4)) * a2, a3, a4);
-                v5 = v5 + 1;
-            } while (v5 < a1->f0xc4_32);
+                sub_1443aaa40(*(uint64_u *)(a1->f0xc8_64 + (v6 << 3)), v5, a3, a4);
+                v6 = v6 + 1;
+            } while (v6 < a1->f0xc4_32);
         }
     }
     return;
@@ -107,8 +108,8 @@ void sub_1443aa730(uint32_t a1, void *a2, uint16_t a3, uint128_t a4)
 void sub_1443aa930(struct s_1443aa930_0 *a1, struct s_1443aa930_1 *a2)
 {
     uint32_t v1, v3;
-    void *v2, *v5;
-    uint64_t v4;
+    void *v2, *v6;
+    uint64_t v4, v5;
 
     if (a2->f0x4_32 != 0xe2006a71 || (a1->f0x1a7_8 & 0x40) == 0) {
         return;
@@ -119,14 +120,15 @@ void sub_1443aa930(struct s_1443aa930_0 *a1, struct s_1443aa930_1 *a2)
     }
     v2 = (void *)a1->f0xb8_64;
     v3 = a2->f0x8_32;
-    v4 = 0;
+    v4 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 7);
+    v5 = 0;
     do {
-        v5 = v2 + v4;
-        if (*(uint32_u *)(v5 + 132) == v3) {
-            *(uint8_t *)(v5 + 136) = a2->f0xc_8;
+        v6 = v2 + v5;
+        if (*(uint32_u *)(v6 + 132) == v3) {
+            *(uint8_t *)(v6 + 136) = a2->f0xc_8;
         }
-        v4 = v4 + 144;
-    } while (((uint64_t)v1 << 4) + ((uint64_t)v1 << 7) != v4);
+        v5 = v5 + 144;
+    } while (v4 != v5);
     return;
 }
 
@@ -157,19 +159,20 @@ void sub_1443aa9f0(uint32_t a1, void *a2, uint8_t a3, uint128_t a4, uint32_t a5)
 {
     uint32_t v1;
     uint128_t v2;
-    uint64_t v3;
-    struct s_1443aa9f0_32 *v4;
+    uint64_t v3, v4;
+    struct s_1443aa9f0_32 *v5;
 
     v1 = a5;
     if (a1 != 0) {
         v2 = v_shuffle32x4(a4, (uint128_t)v1, 0, 4, 2, 3);
-        v3 = 0;
+        v3 = v_fcmp_uge32x4(v2, 0) & v_fmin_x86_32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v2);
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(a2 + (v3 << 3));
-            v3 = v3 + 1;
-            v4->f0x116_8 = a3;
-            v4->f0xf8_64 = v_fcmp_uge32x4(v2, 0) & v_fmin_x86_32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v2);
-        } while (a1 != v3);
+            v5 = *(ptr_u *)(a2 + (v4 << 3));
+            v4 = v4 + 1;
+            v5->f0x116_8 = a3;
+            v5->f0xf8_64 = v3;
+        } while (a1 != v4);
     }
     return;
 }

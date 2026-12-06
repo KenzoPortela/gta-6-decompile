@@ -6,9 +6,9 @@
 #include "unsorted/1401a2230.h"
 #include "unsorted/144eda0b0.h"
 
-void sub_1401a21e0(void)
+int8_t sub_1401a21e0(void)
 {
-    sub_1401a21f0(); return;
+    return sub_1401a21f0();
 }
 
 int8_t sub_1401a21f0(void)

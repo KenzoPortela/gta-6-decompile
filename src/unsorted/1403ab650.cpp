@@ -14,10 +14,9 @@ void class_146342a00::sub_1403ab650(uint64_t a2)
 
     v1 = (struct s_1403ab650_32 *)this->f0x10_64;
     v2 = (uint8_t)sub_144e238f0(v1->f0x9c_32) ^ 1;
-    if ((uint8_t)sub_144edd090(v1, (a2 & 0xffffffffffffff00) | 1, v2) != 0) {
-        v3 = 1;
-    } else {
-        v3 = (uint8_t)this->vt->vf159(this);
+    v3 = 1;
+    if ((uint8_t)sub_144edd090(v1, (a2 & 0xffffffffffffff00) | 1, v2) == 0) {
+        v3 = ((uint8_t (*)(FD_ANYARGS))this->vt->vf159)(this);
     }
     sub_1403ab6a0(v1->f0x9c_32, v3); return;
 }

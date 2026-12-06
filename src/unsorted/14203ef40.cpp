@@ -17,7 +17,7 @@ void *class_146484b60::sub_14203ef40(struct s_1400704c0_1 *a2)
 
     v1 = self->f0x1c_32;
     if (v1 == 0) {
-        return ((char *)((void *)self)) + 8;
+        return (void *)self + 8;
     }
     v2 = (struct class_146484b60 *)self->f0x20_64;
     v3 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
@@ -26,11 +26,11 @@ void *class_146484b60::sub_14203ef40(struct s_1400704c0_1 *a2)
         if (v4 == NULL) break;
         if ((uint8_t)sub_14519fae0(v4, a2) != 0) break;
         if (v3 == 24) {
-            return ((char *)((void *)self)) + 8;
+            return (void *)self + 8;
         }
-        v2 = ((struct class_146484b60 *)(((char *)((void *)v2)) + 24));
+        v2 = (void *)v2 + 24;
         v3 = v3 - 24;
     }
     self = v2;
-    return ((char *)((void *)self)) + 8;
+    return (void *)self + 8;
 }

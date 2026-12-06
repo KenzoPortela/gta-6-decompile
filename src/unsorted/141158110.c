@@ -32,7 +32,7 @@ __regs_t sub_141158110(struct s_141158110_0 *a1)
     if ((uint8_t)v2 != 0) {
         return __regs(  v2,   xmm0);
     }
-    v2 = ((int32_t (*)(FD_ANYARGS))sub_140d19740)(a1->f0x10_64, (uint8_t)((a1->f0x340_32 >> 10) & 1), 0,   &xmm0);
+    v2 = sub_140d19740(a1->f0x10_64, (uint8_t)((a1->f0x340_32 >> 10) & 1), 0,   &xmm0);
     if ((uint8_t)v2 != 0) {
         return __regs(  v2,   xmm0);
     }
@@ -84,29 +84,30 @@ int8_t sub_141158250(struct s_141158260_0 *a1, uint32_t a2)
 
 int8_t sub_141158260(struct s_141158260_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v3;
+    uint32_t v1, v4;
     struct s_144edb730_0 *v2;
-    uint64_t v4, v8;
-    uint8_t v5;
+    uint8_t v3;
+    uint64_t v5, v8;
     struct s_144f02e30_0 *v6;
     struct s_141158260_32 *v7;
 
     v1 = a1->f0x9c_32;
     v2 = (struct s_144edb730_0 *)sub_144fa1860(v1);
     if (v2 == NULL) {
+        v3 = 1;
         if (((uint8_t)a2 & 0x10) != 0) {
-            return 1;
+            return v3;
         }
-        v3 = v1;
+        v4 = v1;
     } else {
-        v4 = sub_144edb730(v2, 23);
-        v5 = 1;
-        if ((uint8_t)v4 != 0 || (a2 & 0x10) != 0) {
-            return v5;
+        v5 = sub_144edb730(v2, 23);
+        v3 = 1;
+        if ((uint8_t)v5 != 0 || (a2 & 0x10) != 0) {
+            return v3;
         }
-        v3 = a1->f0x9c_32;
+        v4 = a1->f0x9c_32;
     }
-    v6 = (struct s_144f02e30_0 *)sub_144f02de0(v3);
+    v6 = (struct s_144f02e30_0 *)sub_144f02de0(v4);
     if (v6 != NULL) {
         v7 = (struct s_141158260_32 *)sub_144f02e30(v6, 0);
         if (v7 != NULL) {

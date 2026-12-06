@@ -16,7 +16,7 @@ void sub_1429e8360(struct s_1429e8360_0 *a1)
     ((struct class_1466fe010 *)((struct class_1466fe010 *)a1))->vf21();
     v1 = (struct s_14333fed0_1 *)a1->f0x60_64;
     if (v1 == NULL) {
-        sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146ddf668)), 1, 781, 0x5d216294); return;
+        sub_1457d1ec0(&g_146ddf668, 1, 781, 0x5d216294); return;
     }
-    sub_14333fed0(((struct s_140d668d0_0 *)(*(uint64_u *)&g_14aad4508)), v1); return;
+    sub_14333fed0(*(uint64_u *)&g_14aad4508, v1); return;
 }

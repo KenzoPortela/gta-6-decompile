@@ -38,11 +38,12 @@ void sub_141527580(uint32_t a1, struct s_141527580_1 *a2, struct s_141527870_1 *
 
 int8_t sub_141527600(struct s_141527600_0 *a1, void *a2, uint32_t a3)
 {
-    uint64_t v1, v5;
+    uint64_t v1, v6;
     float v2;
-    struct s_141527600_32 *v3;
-    uint32_t v4;
-    int32_t v6;
+    bool v3;
+    struct s_141527600_32 *v4;
+    uint32_t v5;
+    int32_t v7;
     uint32_t local_2c;
 
     local_2c = 0;
@@ -51,14 +52,15 @@ int8_t sub_141527600(struct s_141527600_0 *a1, void *a2, uint32_t a3)
         return 1;
     }
     v2 = a1->f0x120_f32;
-    if (v2 != 0.0f) {
-        v3 = (struct s_141527600_32 *)sub_1415276d0(a1, local_2c);
-        v4 = v3->f0x1c_32;
-        if (v4 == 0 || v4 != a3) {
-            v5 = sub_144fd53c0();
-            v6 = (uint32_t)v5 - v3->f0x18_32;
-            if (v6 >= (int32_t)f32_to_i32_trunc(v2 * 1000.0f)) {
-                v1 = (uint32_t)v6;
+    v3 = f32_unordered(v2, 0.0f);
+    if (f32_lessgreater(v2, 0.0f) || v3) {
+        v4 = (struct s_141527600_32 *)sub_1415276d0(a1, local_2c);
+        v5 = v4->f0x1c_32;
+        if (v5 == 0 || v5 != a3) {
+            v6 = sub_144fd53c0();
+            v7 = (uint32_t)v6 - v4->f0x18_32;
+            if (v7 >= (int32_t)f32_to_i32_trunc(v2 * 1000.0f)) {
+                v1 = (uint32_t)v7;
                 return 1;
             }
         }

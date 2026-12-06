@@ -12,6 +12,7 @@ int32_t class_14654d6e0::vf13(uint64_t a2, uint32_t a3)
 {
     uint32_t v1, v2, v3, v4, v5, v7, v8, v9, v10;
     uint64_t v6;
+    void *v11, *v12, *v13;
     uint8_t local_58[40];
 
     if (this->f0x2950_8 == 2) {
@@ -45,26 +46,29 @@ int32_t class_14654d6e0::vf13(uint64_t a2, uint32_t a3)
     if (v2 == 0) {
         v10 = v3;
     } else {
+        v11 = (void *)this + 0x2778;
         this->f0x2788_32 = v5;
         this->f0x278c_8 = (uint8_t)sub_14053f790((uint8_t)a2);
-        ((struct class_14654cc00 *)((struct class_14654cc00 *)local_58))->ctor(((struct s_140001830_35 *)(((char *)((void *)this)) + 0x2778)), 0);
+        ((struct class_14654cc00 *)((struct class_14654cc00 *)local_58))->ctor(v11, 0);
         ((struct class_14654cc00 *)(local_58))->sub_141d2d240();
         v10 = this->f0x279c_32;
         v6 = __clobbered_rdx;
     }
     if (v10 != 0) {
+        v12 = (void *)this + 0x2790;
         this->f0x27a0_32 = v5;
         this->f0x27a4_8 = (uint8_t)sub_14053f790((uint8_t)a2);
-        ((struct class_14654cc00 *)((struct class_14654cc00 *)local_58))->ctor(((struct s_140001830_35 *)(((char *)((void *)this)) + 0x2790)), 1);
+        ((struct class_14654cc00 *)((struct class_14654cc00 *)local_58))->ctor(v12, 1);
         ((struct class_14654cc00 *)(local_58))->sub_141d2d240();
         v6 = __clobbered_rdx;
     }
     if (this->f0x27b4_32 == 0) {
         a2 = v6;
     } else {
+        v13 = (void *)this + 0x27a8;
         this->f0x27b8_32 = v5;
         this->f0x27bc_8 = (uint8_t)sub_14053f790((uint8_t)a2);
-        ((struct class_14654cc00 *)((struct class_14654cc00 *)local_58))->ctor(((struct s_140001830_35 *)(((char *)((void *)this)) + 0x27a8)), 2);
+        ((struct class_14654cc00 *)((struct class_14654cc00 *)local_58))->ctor(v13, 2);
         ((struct class_14654cc00 *)(local_58))->sub_141d2d240();
         a2 = __clobbered_rdx;
     }
@@ -74,8 +78,8 @@ int32_t class_14654d6e0::vf13(uint64_t a2, uint32_t a3)
 
 struct class_14654cc00 *class_14654cc00::ctor(struct s_140001830_35 *a2, uint32_t a3)
 {
-    this->vt = ((struct class_14654cc00_vtbl *)((void *)&g_14654cc00));
-    *(uint128_u *)(((char *)((void *)this)) + 8) = *(uint128_u *)a2;
+    this->vt = (void *)&g_14654cc00;
+    *(uint128_u *)((void *)this + 8) = *(uint128_u *)a2;
     this->f0x18_64 = a2->f0x10_64;
     this->f0x20_32 = a3;
     return this;

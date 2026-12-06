@@ -6,15 +6,16 @@
 void sub_1413e1e80(void)
 {
     uint32_t v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     v1 = *(uint32_u *)&g_14a922d1c;
     if (v1 != 0) {
-        v2 = 0;
+        v2 = (uint64_t)v1 << 3;
+        v3 = 0;
         for (;;) {
-            sub_1413e1ed0(*(uint64_u *)(g_14a922d20 + v2), 2);
-            v2 = v2 + 8;
-            if ((uint64_t)v1 << 3 == v2) break;
+            sub_1413e1ed0(*(uint64_u *)(g_14a922d20 + v3), 2);
+            v3 = v3 + 8;
+            if (v2 == v3) break;
         }
     }
     *(uint32_u *)&g_14a922d1c = 0;

@@ -7,7 +7,8 @@
 void sub_1445b32c0(struct s_1445b32c0_0 *a1, uint64_t a2)
 {
     uint64_t v1, v2, v3, v5;
-    void *v4, *v6;
+    struct class_14663bde0 *v4;
+    struct class_14663bde0 *v6;
     uint32_t local_14;
 
     if (a1->f0x10_64 == a2) {
@@ -19,10 +20,10 @@ void sub_1445b32c0(struct s_1445b32c0_0 *a1, uint64_t a2)
     if (v1 == 0) {
         v4 = *(ptr_u *)&g_14abcc310;
         local_14 = 264;
-        v5 = VCALL(v4, 10)(v4, v3, &local_14);
+        v5 = v4->vt->vf10__purecall(v4, v3, &local_14);
     } else {
         v6 = *(ptr_u *)&g_14abcc310;
-        v5 = VCALL(v6, 11)(v6, v1, v3);
+        v5 = v6->vt->vf11__purecall(v6, v1, v3);
     }
     a1->f0x0_64 = v5;
     a1->f0x10_64 = v2;

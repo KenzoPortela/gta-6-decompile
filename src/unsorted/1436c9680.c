@@ -26,12 +26,13 @@ int32_t sub_1436c9680(struct class_1464951e0 *a1, struct s_1402eb370_0 *a2, uint
 
 int32_t sub_1436c96e0(struct s_1436c96e0_0 *a1, struct s_1436c96e0_1 *a2, uint64_t a3, uint64_t a4)
 {
-    uint32_t v1, v2, v9;
+    uint32_t v1, v2, v11;
     struct s_1436c96e0_32 *v3, *v5;
-    uint64_t v4, v10;
+    uint64_t v4, v12;
     uint128_t v6, v7, v8;
-    struct s_1436c96e0_0 *v11, *v12;
-    void *v13, *v14;
+    bool v9, v10;
+    struct s_1436c96e0_0 *v13, *v14;
+    void *v15, *v16;
     uint64_t local_98;
     uint64_t local_90;
     uint128_t local_88;
@@ -69,35 +70,37 @@ int32_t sub_1436c96e0(struct s_1436c96e0_0 *a1, struct s_1436c96e0_1 *a2, uint64
         } else {
             v5 = v3;
         }
+        v9 = v4 == 0;
+        v10 = (uint64_t)v5 == v4;
         if (v5->f0x30_8 != 2) {
             return 231;
         }
-        if (((v4 == 0) | ((uint64_t)v5 == v4)) == 0) {
+        if ((v9 | v10) == 0) {
             return 231;
         }
-        v9 = v5->f0x9c_32;
-        if ((uint8_t)sub_1412c5350(v5->f0x20_64, v9) == 0) {
+        v11 = v5->f0x9c_32;
+        if ((uint8_t)sub_1412c5350(v5->f0x20_64, v11) == 0) {
             return 347;
         }
-        v10 = sub_144eb3780(v9);
-        if (v10 == 0) {
-            v11 = NULL;
+        v12 = sub_144eb3780(v11);
+        if (v12 == 0) {
+            v13 = NULL;
         } else {
-            v11 = (struct s_1436c96e0_0 *)sub_144eb37f0(v10 + 64);
+            v13 = (struct s_1436c96e0_0 *)sub_144eb37f0(v12 + 64);
         }
-        v12 = ((uint64_t)v3 | (uint64_t)v11) != 0 ? v11 : a1;
-        if ((((void *)v12 == a2) | (v12 == NULL)) != 0) {
+        v14 = ((uint64_t)v3 | (uint64_t)v13) != 0 ? v13 : a1;
+        if ((((void *)v14 == a2) | (v14 == NULL)) != 0) {
             return 620;
         }
-        v13 = (void *)local_98;
-        if (v13 != NULL) {
-            *(ptr_u *)v13 = v12;
+        v15 = (void *)local_98;
+        if (v15 != NULL) {
+            *(ptr_u *)v15 = v14;
         }
-        v14 = (void *)local_90;
-        if (v14 == NULL) {
+        v16 = (void *)local_90;
+        if (v16 == NULL) {
             v1 = 1;
         } else {
-            *(ptr_u *)v14 = v5;
+            *(ptr_u *)v16 = v5;
             v1 = 1;
         }
     }

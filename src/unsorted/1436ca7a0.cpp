@@ -11,6 +11,6 @@
 struct class_14648f080 *class_14648f080::ctor(struct s_1400beae0_2 *a2, struct s_1404e9720_34 *a3)
 {
     ((struct class_146488ca0 *)((struct class_146488ca0 *)this))->ctor(0xae0cd1d0, a2, a3);
-    this->vt = ((struct class_14648f080_vtbl *)((void *)&g_14648f080));
+    this->vt = (void *)&g_14648f080;
     return this;
 }

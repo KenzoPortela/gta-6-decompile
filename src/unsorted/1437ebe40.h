@@ -36,7 +36,7 @@ extern "C" {
 #define s_1437ecd40_34 s_1400019e0_34
 #define s_1437ecd40_35 s_140005d90_32
 #define s_1437ecd40_36 s_140005d90_32
-#define s_1437ecd40_37 s_140096f50_134
+#define s_1437ecd40_37 s_140096f50_129
 #define s_1437ecd40_38 s_140003c30_33
 #define s_1437ecd40_40 s_140026960_0
 #define s_1437ecd40_41 s_140026960_0
@@ -80,11 +80,11 @@ struct class_146699e40;
 struct s_1437ed4c0_1;
 
 int8_t sub_1437ebe40(struct s_1437ebe40_0 *a1);
-uint128_t sub_1437ec120(struct s_1437ec120_0 *a1, struct s_1437ec120_1 *a2);
+void sub_1437ec120(struct s_1437ec120_0 *a1, struct s_1437ec120_1 *a2);
 void sub_1437ecc80(void *a1);
 int8_t sub_1437ecd40(void *a1, struct s_1437ecd40_1 *a2, struct s_1437ecd40_2 *a3);
 int8_t sub_1437ed330(struct s_1437ed330_0 *a1, void *a2, void *a3);
-uint128_t sub_1437ed4c0(struct s_1437ed4c0_0 *a1, struct s_1437ed4c0_1 *a2, void *a3, uint32_t a4);
+void sub_1437ed4c0(struct s_1437ed4c0_0 *a1, struct s_1437ed4c0_1 *a2, void *a3, uint32_t a4);
 
 #ifdef __cplusplus
 }

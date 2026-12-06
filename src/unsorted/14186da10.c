@@ -42,11 +42,10 @@ void sub_14186da10(void *a1, struct s_14186db00_0 *a2, uint128_t a3, uint128_t a
     return;
 }
 
-float sub_14186db00(struct s_14186db00_0 *a1, float a2)
+void sub_14186db00(struct s_14186db00_0 *a1, float a2)
 {
     v256_t v1, v2;
     void *v3;
-    float v4;
 
     v1 = zext256_32(as_u32(a2));
     v2 = v_shuffle32x8(v1, v1, 0, 0, 0, 0, 0, 0, 0, 0);
@@ -54,21 +53,18 @@ float sub_14186db00(struct s_14186db00_0 *a1, float a2)
     v3 = (void *)a1 + 32;
     *(uint128_u *)v3 = v_fmul32x4(trunc128_256(v2), *(uint128_u *)v3);
     a1->f0x30_64 = v_fmul32x4((uint128_t)a1->f0x30_64, trunc128_256(v2));
-    v4 = a2 * a1->f0x38_f32;
-    a1->f0x38_f32 = v4;
-    return v4;
+    a1->f0x38_f32 = a2 * a1->f0x38_f32;
+    return;
 }
 
-float sub_14186db40(struct s_14186db40_0 *a1, struct s_14186db40_1 *a2)
+void sub_14186db40(struct s_14186db40_0 *a1, struct s_14186db40_1 *a2)
 {
     void *v1;
-    float v2;
 
     *(v256_u *)a1 = v_fadd32x8(*(v256_u *)a1, *(v256_u *)a2);
     v1 = (void *)a1 + 32;
     *(uint128_u *)v1 = v_fadd32x4(*(uint128_u *)v1, *(uint128_u *)((void *)a2 + 32));
     a1->f0x30_64 = v_fadd32x4((uint128_t)a1->f0x30_64, (uint128_t)a2->f0x30_64);
-    v2 = a1->f0x38_f32 + a2->f0x38_f32;
-    a1->f0x38_f32 = v2;
-    return v2;
+    a1->f0x38_f32 = a1->f0x38_f32 + a2->f0x38_f32;
+    return;
 }

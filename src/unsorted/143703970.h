@@ -25,10 +25,10 @@ extern "C" {
 #define s_143704b40_44 s_1400b2bd0_32
 #define s_143704b40_45 s_1400b2bd0_32
 #define s_143704b40_51 s_1400b2bd0_32
-#define s_143704b40_52 s_1400b2cf0_1
-#define s_143704b40_53 s_1400b2cf0_34
+#define s_143704b40_52 s_1400b2bd0_32
+#define s_143704b40_46 s_1401d85a0_36
+#define s_143704b40_53 s_1401d85a0_36
 #define s_1437068b0_34 s_1401eb240_34
-#define s_143704b40_46 s_140a48150_34
 #define s_1437042b0_38 s_1416a4060_33
 #define s_143704160_1 s_1436de8e0_1
 #define s_143703970_32 s_1401a7e00_35
@@ -45,7 +45,7 @@ extern "C" {
 #define s_1437042b0_40 s_140050480_35
 #define s_1437042b0_41 s_14000b5b0_33
 #define s_1437042b0_42 s_140001440_34
-#define s_1437042b0_43 s_140323c90_41
+#define s_1437042b0_43 s_1401d85a0_34
 #define s_1437042b0_44 s_140118cb0_49
 #define s_1437042b0_45 s_140001440_32
 #define s_1437042b0_46 s_140080b90_33
@@ -84,10 +84,10 @@ extern "C" {
 #define s_143705a20_43 s_1400019e0_34
 #define s_143705a20_44 s_1400019e0_34
 #define s_143705a20_45 s_140003a10_33
-#define s_143705a20_46 s_140096f50_45
+#define s_143705a20_46 s_140096f50_41
 #define s_143705a20_47 s_1400019e0_34
 #define s_143705a20_48 s_1400019e0_34
-#define s_1437064a0_0 s_1400bf940_32
+#define s_1437064a0_0 s_1400bf940_16
 #define s_1437064a0_32 s_1400065c0_32
 #define s_1437064f0_0 s_140133020_3
 #define s_1437064f0_32 s_140001440_34
@@ -118,7 +118,7 @@ extern "C" {
 #define s_143706f50_38 s_1400df830_33
 #define s_143706f50_39 s_140001440_34
 #define s_143706f50_40 s_140b44d10_0
-#define s_143706f50_41 s_140096f50_45
+#define s_143706f50_41 s_140096f50_41
 #define s_143706f50_42 s_140261fe0_0
 #define s_143706f50_44 s_14003e200_32
 #define s_1401afbd0_1 s_1401af510_1
@@ -138,19 +138,6 @@ struct class_1464dde60 * ctor(struct s_1400beae0_2 *a2, struct s_1404e9720_34 *a
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1464dde60) == 172232, "");
-struct s_143703b20_1 {
-    uint8_t _pad_0x0[16];
-    uint64_t f0x10_64;
-    uint8_t _pad_0x18[288];
-    uint32_t f0x138_32;
-    uint8_t _pad_0x13c[2492];
-    uint32_t f0xaf8_32;
-    uint8_t _pad_0xafc[20];
-    uint32_t f0xb10_32;
-    uint8_t _pad_0xb14[12];
-    uint32_t f0xb20_32;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_143703b20_1) == 2852, "");
 struct s_143703d00_0 {
     uint64_t f0x0_64;
     uint64_t f0x8_64;
@@ -225,11 +212,13 @@ _Static_assert(sizeof(struct s_143706d90_33) == 24, "");
 #define s_143704b40_50 class_146396a60
 #define s_143705a20_3 class_146396a60
 #define s_1437068b0_35 class_146396a60
+#define s_143703b20_1 class_1463b0070
 #define s_143704b40_2 class_1463b5c60
 #define s_143704b40_48 class_1463e5de0
 #define s_143706f50_43 class_1463e5de0
 #define s_1437058f0_0 class_1464de9c0
 
+struct class_1463b0070;
 struct class_1464dd8b0;
 struct class_1464dde60;
 struct class_1464de410;
@@ -239,7 +228,6 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400beae0_2;
 struct s_1404e9720_34;
-struct s_143703b20_1;
 struct s_143703d00_0;
 struct s_143704090_0;
 struct s_1436de8e0_1;
@@ -250,7 +238,7 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 #define s_143705a20_3 class_146396a60
 struct class_146396a60;
-struct s_1400bf940_32;
+struct s_1400bf940_16;
 struct s_1400016d0_33;
 struct s_140133020_3;
 struct s_1437064f0_1;
@@ -272,14 +260,13 @@ extern const uint8_t g_1464dde60[];
 extern uint32_t g_1499a9eb8;
 extern uint32_t g_1499a9ebc;
 
-void class_1464dd8b0__vf167(struct class_1464dd8b0 *self, struct s_143703b20_1 *a2);
 uint64_t sub_143703c30(int32_t a1, uint32_t a2);
-void sub_143703d00(struct s_143703d00_0 *a1);
+uint64_t sub_143703d00(struct s_143703d00_0 *a1);
 int8_t class_1464dde60__vf1(uint64_t a1, int32_t a2);
 void *class_1464dde60__vf2(uint64_t a1, void *a2);
 int8_t class_1464de410__vf1(uint64_t a1, int32_t a2);
 void *class_1464de410__vf2(uint64_t a1, void *a2);
-void sub_143704090(struct s_143704090_0 *a1);
+uint64_t sub_143704090(struct s_143704090_0 *a1);
 int8_t class_1464de9c0__vf1(uint64_t a1, int32_t a2);
 void *class_1464de9c0__vf2(uint64_t a1, void *a2);
 uint64_t sub_1437058f0(struct class_1464de9c0 *a1);

@@ -9,7 +9,7 @@ int8_t sub_1402eb220(uint32_t a1, uint32_t a2, uint8_t a3)
     uint8_t v2;
     uint16_t v3;
     void *v4;
-    uint64_t v5, v6;
+    uint64_t v5, v6, v7;
 
     v1 = (struct s_1402eb220_32 *)sub_140c5f790(a1);
     if (v1 == NULL) {
@@ -24,12 +24,13 @@ int8_t sub_1402eb220(uint32_t a1, uint32_t a2, uint8_t a3)
         return 0;
     }
     v4 = (void *)v1->f0x40_64;
-    v5 = 0;
+    v5 = (uint32_t)v3 << 2;
+    v6 = 0;
     for (;;) {
-        v6 = sub_140c5f790(*(uint32_u *)(v4 + v5));
-        if (v6 != 0 && *(uint32_u *)v6 == a2) break;
-        v5 = v5 + 4;
-        if ((uint32_t)v3 << 2 == v5) {
+        v7 = sub_140c5f790(*(uint32_u *)(v4 + v6));
+        if (v7 != 0 && *(uint32_u *)v7 == a2) break;
+        v6 = v6 + 4;
+        if (v5 == v6) {
             return 0;
         }
     }

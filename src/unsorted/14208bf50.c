@@ -80,11 +80,11 @@ int32_t sub_14208bf50(struct s_14208bf50_0 *a1, struct s_14208bf50_1 *a2, void *
         if (!(((uint32_t)28 >> ((uint32_t)(uint8_t)r13 & 0x1f)) & 1)) break;
         v7 = (struct s_14208bf50_33 *)sub_1450bb780(v3->f0x9c_32);
         if (v7 == NULL) break;
+        v1 = v1 + 1;
         a1 = (struct s_14208bf50_0 *)sub_144ecd460(v7->f0x8_64);
         if (a1 == NULL) {
             return 0;
         }
-        v1 = v1 + 1;
     }
     return 0;
 }

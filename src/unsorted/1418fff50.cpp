@@ -20,5 +20,5 @@ int32_t class_146615290::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    return sub_1418fffb0(((struct s_1401aded0_32 *)(v2)), v1->f0xa0_32);
+    return sub_1418fffb0(v2, v1->f0xa0_32);
 }

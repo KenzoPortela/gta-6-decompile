@@ -15,7 +15,7 @@ void sub_140e1f160(struct s_140e1f1c0_0 *a1, uint32_t a2, uint32_t a3)
     sub_140e1f1c0(a1, 0x611d7f44, local_20, 1); return;
 }
 
-int32_t sub_140e1f1c0(struct s_140e1f1c0_0 *a1, uint32_t a2, uint32_t a3, uint8_t a4)
+void sub_140e1f1c0(struct s_140e1f1c0_0 *a1, uint32_t a2, uint32_t a3, uint8_t a4)
 {
     uint32_t v1, v3, v5, v7, v9;
     uint64_t v2, v4;
@@ -41,7 +41,7 @@ int32_t sub_140e1f1c0(struct s_140e1f1c0_0 *a1, uint32_t a2, uint32_t a3, uint8_
                     goto L_b6;
                 }
                 if (v5 != 0) {
-                    return 2;
+                    return;
                 }
                 v2 = 2;
             }
@@ -52,10 +52,10 @@ int32_t sub_140e1f1c0(struct s_140e1f1c0_0 *a1, uint32_t a2, uint32_t a3, uint8_
         v7 = ((uint32_t)0x1000000 << ((uint8_t)v2 & 0x1f)) & 0x7000000;
         a1->f0x138_32 = a1->f0x138_32 | v7;
         if (a4 == 0) {
-            return v7;
+            return;
         }
         a1->f0x13c_32 = a1->f0x13c_32 | v7;
-        return v7;
+        return;
     }
     v4 = 0;
 L_b6:
@@ -65,8 +65,8 @@ L_b6:
     a1->f0x138_32 = a1->f0x138_32 | v9;
     if (a4 == 0) {
         a1->f0x13c_32 = a1->f0x13c_32 & ((rol32(0xfffffffe, v8) << 24) | 0xf8ffffff);
-        return v4;
+        return;
     }
     a1->f0x13c_32 = a1->f0x13c_32 | v9;
-    return v4;
+    return;
 }

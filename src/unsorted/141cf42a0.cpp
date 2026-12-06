@@ -13,12 +13,12 @@
 struct class_1466dac00 *class_1466dac00::ctor(struct s_140bb2c30_34 *a2, uint32_t a3)
 {
     uint16_t v1, v6;
-    uint64_t v2, v3, v4, v8;
+    uint64_t v2, v3, v4, v8, v9, v10, v11;
     void *v5, *v7;
 
     ((struct class_1463fa7c0 *)((struct class_1463fa7c0 *)this))->ctor();
-    this->vt = ((struct class_1466dac00_vtbl *)((void *)&g_1466dac00));
-    *(uint128_u *)(((char *)((void *)this)) + 256) = 0;
+    this->vt = (void *)&g_1466dac00;
+    *(uint128_u *)((void *)this + 256) = 0;
     this->f0x110_8 = 0;
     this->f0x118_8 = a2->f0x0_8;
     this->f0x120_64 = 0;
@@ -34,7 +34,7 @@ struct class_1466dac00 *class_1466dac00::ctor(struct s_140bb2c30_34 *a2, uint32_
             v5 = (void *)(v3 + v4);
             if (v5 != NULL) {
                 *(uint64_u *)v5 = 0x3f80000000000000;
-                *(uint32_u *)(((char *)(v5)) + 8) = 0xffffffff;
+                *(uint32_u *)(v5 + 8) = 0xffffffff;
             }
             v4 = v4 + 16;
         } while (v2 != v4);
@@ -42,11 +42,12 @@ struct class_1466dac00 *class_1466dac00::ctor(struct s_140bb2c30_34 *a2, uint32_
         v6 = this->f0x128_16;
         if (v6 != 0) {
             v7 = (void *)a2->f0x8_64;
-            v8 = 0;
+            v8 = (uint32_t)v6 << 4;
+            v9 = 0;
             do {
-                *(uint128_u *)(v3 + v8) = *(uint128_u *)(((char *)(v7)) + v8);
-                v8 = v8 + 16;
-            } while ((uint32_t)v6 << 4 != v8);
+                *(uint128_u *)(v3 + v9) = *(uint128_u *)(v7 + v9);
+                v9 = v9 + 16;
+            } while (v8 != v9);
         }
     }
     this->f0x130_64 = 0;
@@ -54,10 +55,10 @@ struct class_1466dac00 *class_1466dac00::ctor(struct s_140bb2c30_34 *a2, uint32_
     sub_145f356b0(this);
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x22;
     if ((*(uint8_t *)&g_14a955014 & 4) == 0) {
-        *(uint64_u *)&g_14a955010 = *(uint64_u *)&g_14a955010 | 0x400000000;
+        v10 = atomic_or64((uint64_t)&g_14a955010, 0x400000000);
     }
     if ((*(uint64_u *)&g_14a955090 & 0x400000000) == 0) {
-        *(uint64_u *)&g_14a955090 = *(uint64_u *)&g_14a955090 | 0x400000000;
+        v11 = atomic_or64((uint64_t)&g_14a955090, 0x400000000);
     }
     return this;
 }

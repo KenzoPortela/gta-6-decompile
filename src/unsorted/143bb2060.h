@@ -29,7 +29,7 @@ struct class_146532f30 { union { struct class_146532f30_vtbl *vt; uint64_t f0x0_
 int32_t vf86(struct s_140001440_32 *a2); struct class_146532f30 * ctor(struct s_14003d350_38 *a2); struct class_146532f30 * vf1(); uint64_t vf57();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146532f30) == 1040, "");
+_Static_assert(sizeof(struct class_146532f30) == 1640, "");
 
 struct class_146532670;
 struct class_146532ad0;

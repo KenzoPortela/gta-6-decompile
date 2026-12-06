@@ -23,7 +23,7 @@ void sub_144a25690(struct s_144a25690_0 *a1, void *a2, void *a3, uint32_t a4, ui
     v3 = (void *)a9;
     v4 = (void *)a8;
     v5 = a4;
-    ((void (*)(FD_ANYARGS))sub_144a25c70)(*(uint32_u *)(a1->f0x10_64 + 16), v5, a5, a3,   &v6);
+    sub_144a25c70(*(uint32_u *)(a1->f0x10_64 + 16), v5, a5, a3,   &v6);
     if (!(as_f32((uint32_t)v6) > 1e-6f)) {
         v7 = a2 + (v5 << 3);
         if (*(uint64_u *)v7 != 0) {

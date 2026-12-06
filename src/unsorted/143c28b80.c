@@ -3,7 +3,7 @@
 #include "unsorted/143c28b80.h"
 #include "unsorted/142fec420.h"
 
-uint128_t sub_143c28b80(void)
+void sub_143c28b80(void)
 {
-    return sub_142ff34e0(1.0f);
+    sub_142ff34e0(1.0f); return;
 }

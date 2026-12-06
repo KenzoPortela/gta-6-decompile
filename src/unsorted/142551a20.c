@@ -39,5 +39,6 @@ void sub_142551a20(struct s_142551a20_0 *a1)
             sub_1404ec270(v4, v7); return;
         }
     }
-    sub_1404ec270(v4, 0); return;
+    v7 = NULL;
+    sub_1404ec270(v4, v7); return;
 }

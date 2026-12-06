@@ -7,7 +7,7 @@ uint64_t sub_14552b240(struct s_14552b240_0 *a1, uint64_t a2)
 {
     struct s_14552b240_32 *v1;
     uint32_t v2;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v5;
 
     v1 = (struct s_14552b240_32 *)a1->f0x8_64;
     if (v1 == NULL) {
@@ -18,13 +18,14 @@ uint64_t sub_14552b240(struct s_14552b240_0 *a1, uint64_t a2)
         return (uint64_t)v1;
     }
     v1 = (struct s_14552b240_32 *)v1->f0x18_64;
-    v3 = 0;
+    v3 = (uint64_t)v2 * 360;
+    v4 = 0;
     do {
-        v4 = (uint64_t)v1 + v3 + 224;
-        if (*(uint64_u *)v4 == a2) {
-            *(ptr_u *)v4 = a1;
+        v5 = (uint64_t)v1 + v4 + 224;
+        if (*(uint64_u *)v5 == a2) {
+            *(ptr_u *)v5 = a1;
         }
-        v3 = v3 + 360;
-    } while ((uint64_t)v2 * 360 != v3);
+        v4 = v4 + 360;
+    } while (v3 != v4);
     return (uint64_t)v1;
 }

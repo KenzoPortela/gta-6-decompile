@@ -34,7 +34,7 @@ int32_t class_1462837e0::vf55(struct s_140001440_32 *a2)
     if (v2 == NULL) {
         return 63;
     }
-    if ((*(uint8_t *)(((char *)(sub_144ef6100(v2))) + 9) & 8) != 0) {
+    if ((*(uint8_t *)(sub_144ef6100(v2) + 9) & 8) != 0) {
         return 71;
     }
     if (sub_144f81f90(v2->f0x128_32) == 0) {

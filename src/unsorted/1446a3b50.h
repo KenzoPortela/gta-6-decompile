@@ -44,7 +44,7 @@ struct s_1446a3c90_0;
 
 extern const v256_t g_14617fda0;
 
-void sub_1446a3b50(struct class_146660ef0 *a1, struct s_1446a3b50_1 *a2, uint128_t a3);
+int32_t sub_1446a3b50(struct class_146660ef0 *a1, struct s_1446a3b50_1 *a2, uint128_t a3);
 void sub_1446a3bb0(uint64_t a1, uint64_t a2, void *a3);
 void *sub_1446a3c80(uint64_t a1, void *a2);
 void sub_1446a3c90(struct s_1446a3c90_0 *a1);

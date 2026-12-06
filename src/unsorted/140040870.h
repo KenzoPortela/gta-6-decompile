@@ -8,22 +8,22 @@ extern "C" {
 #define s_140040ec0_33 s_14002eb40_36
 #define s_140040ec0_35 s_14002eb40_36
 #define s_140040ec0_37 s_14002eb40_36
-#define s_140040ec0_38 s_140003ab0_36
-#define s_140040ec0_40 s_140003ab0_36
+#define s_140040ec0_38 s_140001140_32
+#define s_140040ec0_40 s_140001140_32
 #define s_140040ec0_41 s_140040ec0_39
-#define s_140040ec0_42 s_140003ab0_36
+#define s_140040ec0_42 s_140001140_32
 #define s_140040ec0_43 s_140040ec0_39
-#define s_140040ec0_44 s_140003ab0_36
+#define s_140040ec0_44 s_140001140_32
 #define s_140040ec0_45 s_140040ec0_39
-#define s_140040ec0_46 s_140003ab0_36
+#define s_140040ec0_46 s_140001140_32
 #define s_140040ec0_47 s_140040ec0_39
-#define s_140040ec0_48 s_140003ab0_36
+#define s_140040ec0_48 s_140001140_32
 #define s_140040ec0_49 s_140040ec0_39
-#define s_140040ec0_50 s_140003ab0_36
+#define s_140040ec0_50 s_140001140_32
 #define s_140040ec0_51 s_140040ec0_39
-#define s_140040ec0_52 s_140003ab0_36
+#define s_140040ec0_52 s_140001140_32
 #define s_140040ec0_53 s_140040ec0_39
-#define s_140040ec0_54 s_140003ab0_36
+#define s_140040ec0_54 s_140001140_32
 #define s_140040ec0_55 s_140040ec0_39
 #define s_140040ec0_57 s_14002eb40_36
 
@@ -73,7 +73,7 @@ _Static_assert(sizeof(struct class_1465f6fc0_vtbl) == 88, "");
     };
 struct class_1465f6fc0 { union { struct class_1465f6fc0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465f6fc0 
 #ifdef __cplusplus
-int8_t vf1(uint32_t a2, void *a3); struct class_1465f6fc0 * ctor(); struct class_1465f6fc0 * deleting_dtor(uint32_t a2); void vf3(); void vf7(struct s_141bee310_1 *a2);
+int8_t vf1(uint32_t a2, void *a3); struct class_1465f6fc0 * ctor(); struct class_1465f6fc0 * deleting_dtor(uint32_t a2); uint64_t vf3(); void vf7(struct s_141bee310_1 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465f6fc0) == 864, "");

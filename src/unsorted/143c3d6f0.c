@@ -8,7 +8,7 @@
 #include "unsorted/1452f06f0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_143c3d6f0(uint64_t a1)
+struct class_146712d60 *sub_143c3d6f0(uint64_t a1)
 {
     struct class_146712d60 *v1;
 
@@ -30,5 +30,5 @@ void sub_143c3d6f0(uint64_t a1)
         sub_1455db994();
     }
     v1->f0x48_32 = 0;
-    return;
+    return v1;
 }

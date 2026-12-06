@@ -57,11 +57,11 @@ int32_t sub_1451a7650(uint32_t a1, uint32_t a2)
 
 void sub_1451a7660(struct s_1451a7660_0 *a1, struct s_1451a7660_1 *a2)
 {
-    uint32_t v1, v2, v4, v5, v7, v8, v11, v12, v13, v14, v15, v19, v25, v29;
-    uint64_t v3, v6, v9, v16, v17, v21, v27, v28;
-    void *v10, *v22, *v24, *v26, *v30;
-    uint8_t v18, v23;
-    uint16_t v20;
+    uint32_t v1, v2, v4, v5, v7, v8, v11, v12, v13, v14, v15, v20, v25, v29;
+    uint64_t v3, v6, v9, v16, v17, v22, v27, v28;
+    void *v10, *v23, *v24, *v26, *v30;
+    uint8_t v18, v19;
+    uint16_t v21;
     uint8_t local_68[16];
 
     v1 = a2->f0x4_32;
@@ -128,20 +128,20 @@ void sub_1451a7660(struct s_1451a7660_0 *a1, struct s_1451a7660_1 *a2)
         return;
     }
     v18 = *(uint8_t *)v17;
+    v19 = v18;
     if (v18 == 0) {
         return;
     }
-    v19 = a1->f0x10_16;
-    v20 = a1->f0x12_16;
-    v21 = 0;
-    v22 = (void *)(v17 + 1);
-    v23 = v18;
+    v20 = a1->f0x10_16;
+    v21 = a1->f0x12_16;
+    v22 = 0;
+    v23 = (void *)(v17 + 1);
     do {
         v24 = (void *)a1->f0x8_64;
-        if ((uint16_t)v19 != v20) goto continue_b12;
-        v25 = (uint64_t)v20 + 16;
+        if ((uint16_t)v20 != v21) goto continue_b12;
+        v25 = (uint64_t)v21 + 16;
         v26 = (void *)sub_144d9c140(8, v25 << 4);
-        v27 = (uint32_t)v20 << 4;
+        v27 = (uint32_t)v21 << 4;
         memcpy(v26, v24, v27);
         v28 = v27 + (uint64_t)v26;
         if (v26 != NULL) {
@@ -160,21 +160,21 @@ void sub_1451a7660(struct s_1451a7660_0 *a1, struct s_1451a7660_1 *a2)
         }
         a1->f0x12_16 = v25;
         a1->f0x8_64 = (uint64_t)v26;
-        v19 = a1->f0x10_16;
+        v20 = a1->f0x10_16;
         v24 = v26;
-        v23 = *(uint8_t *)v17;
-        v20 = v25;
+        v19 = *(uint8_t *)v17;
+        v21 = v25;
     continue_b12:
-        v29 = v19 + 1;
-        v21 = v21 + 1;
+        v29 = v20 + 1;
+        v22 = v22 + 1;
         a1->f0x10_16 = v29;
-        v30 = v24 + ((uint32_t)(uint16_t)v19 << 4);
-        *(ptr_u *)v30 = v22;
-        *(uint32_u *)(v30 + 8) = v21;
+        v30 = v24 + ((uint32_t)(uint16_t)v20 << 4);
+        *(ptr_u *)v30 = v23;
+        *(uint32_u *)(v30 + 8) = v22;
         *(uint32_u *)(v30 + 12) = 0;
-        v19 = v29;
-        v22 = v22 + 2;
-    } while (v21 < v23);
+        v20 = v29;
+        v23 = v23 + 2;
+    } while (v22 < v19);
     return;
 }
 

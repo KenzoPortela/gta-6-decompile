@@ -37,7 +37,10 @@ int8_t sub_1447547b0(struct s_1447547b0_0 *a1, void *a2)
     v4 = *(ptr_u *)&g_14abb6918;
     v5 = v3 & 0x1ffff;
     v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-    if ((~v6 & v4->f0x30_32) == 0 && (v6 & 0x7fe0000) == (v3 & 0xfffe0000)) {
+    if ((~v6 & v4->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v6 & 0x7fe0000) == (v3 & 0xfffe0000)) {
         v7 = v5 * v4->f0x8_32 + v4->f0x0_64;
         if (v7 == (uint64_t)a2) {
             v8 = sub_144739210(v3);

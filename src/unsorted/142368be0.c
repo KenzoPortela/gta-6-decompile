@@ -17,8 +17,8 @@ int32_t sub_142368be0(uint32_t a1)
 
     v1 = (struct s_142368be0_32 *)sub_144f68b80(a1);
     if (v1 != NULL) {
+        v2 = (rsi & 0xffffffffffffff00) | 1;
         if ((v1->f0x10_8 & 1) != 0) {
-            v2 = (rsi & 0xffffffffffffff00) | 1;
             return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & (uint8_t)(((uint64_t)v1 & 0xffffffffffffff00) | 1));
         }
         sub_140019da0(v1->f0xcc00_32, &local_14);

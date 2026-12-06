@@ -38,13 +38,13 @@ int8_t class_1462f97e0::sub_145cd1570(struct s_1400016d0_33 *a2)
     if ((uint8_t)(uint64_t)v2 != 0) {
         return 0;
     }
-    v3 = ((struct s_1400016d0_33 *)(*(ptr_u *)&g_14ab56e38));
+    v3 = *(ptr_u *)&g_14ab56e38;
     if (v3 != NULL) {
         v2 = (struct s_145cd1570_33 *)sub_141d0d350(v3);
         if (v2 != NULL && (v2->f0xa9_8 & 2) != 0) {
-            local_48 = *(uint128_t *)(((char *)((void *)v3)) + 112);
+            local_48 = *(uint128_t *)((void *)v3 + 112);
             sub_144dc3790(&local_48, &local_28);
-            local_58 = *(uint128_t *)(((char *)((void *)a2)) + 112);
+            local_58 = *(uint128_t *)((void *)a2 + 112);
             sub_144dc3790(&local_58, &local_38);
             v4 = v_fsub32x4(local_28, local_38);
             v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);

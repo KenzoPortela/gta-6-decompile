@@ -142,15 +142,17 @@ int32_t sub_1436bd2c0(struct s_1436bc8a0_0 *a1, struct s_1436bd2c0_1 *a2)
         v22 = v16->f0x3b8_32;
         if (v22 >= 1) {
             v23 = 0;
-            do {
-                if ((uint32_t)*(uint16_u *)((void *)v16 + (v23 << 2) + 850) << 16 == 0x720000) {
-                    if (sub_144f3ea40(v16->f0x650_64, 114) == 0) break;
-                    return 128;
-                }
+            for (;;) {
+                if ((uint32_t)*(uint16_u *)((void *)v16 + (v23 << 2) + 850) << 16 == 0x720000) break;
                 v23 = v23 + 1;
-            } while ((uint64_t)v22 != v23);
+                if ((uint64_t)v22 == v23) goto L_b32;
+            }
+            if (sub_144f3ea40(v16->f0x650_64, 114) != 0) {
+                return 128;
+            }
         }
     }
+L_b32:
     if ((v21->f0xee_8 & 1) != 0) {
         return 129;
     }

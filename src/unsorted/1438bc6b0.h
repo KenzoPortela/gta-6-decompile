@@ -11,8 +11,6 @@ extern "C" {
 #define s_1438bd6b0_32 s_1400016d0_33
 #define s_1438bd970_33 s_1400016d0_33
 #define s_1438bdac0_32 s_1400016d0_33
-#define s_1438bd520_0 s_1401774e0_36
-#define s_1438bd6b0_0 s_1401774e0_36
 #define s_1438bc7d0_33 s_14000e2a0_37
 #define s_1438bc840_34 s_1400f9670_36
 #define s_1438bc840_35 s_14036a2e0_0
@@ -65,6 +63,8 @@ _Static_assert(sizeof(struct s_1438bd310_33) == 5132, "");
 #define s_1438bcbc0_33 class_1463708a0
 #define s_1438bd970_34 class_1463708a0
 #define s_1438bdac0_34 class_1463708a0
+#define s_1438bd520_0 class_1463ca1c0
+#define s_1438bd6b0_0 class_1463ca1c0
 #define s_1438bc840_0 class_146518bc0
 #define s_1438bcb10_0 class_146518bc0
 #define s_1438bcbc0_0 class_146518bc0
@@ -85,7 +85,7 @@ void sub_1438bc840(struct class_146518bc0 *a1);
 void sub_1438bcb10(struct class_146518bc0 *a1);
 void sub_1438bcbc0(struct class_146518bc0 *a1);
 void sub_1438bcf60(struct class_146518bc0 *a1);
-float sub_1438bd170(struct class_146518bc0 *a1);
+void sub_1438bd170(struct class_146518bc0 *a1);
 void sub_1438bd310(struct class_146518bc0 *a1);
 void sub_1438bd400(struct class_146518bc0 *a1);
 void sub_1438bd520(struct class_146518bc0 *a1);

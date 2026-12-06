@@ -40,8 +40,8 @@ int8_t class_1463952c0::vf12(struct s_142eb41a0_1 *a2)
     v5 = 0;
     do {
         v6 = v5 << 3;
-        v7 = ((struct s_140003fc0_36 *)(*(ptr_u *)(this->f0x28_64 + v6)));
-        v8 = ((struct s_140003fc0_36 *)(*(ptr_u *)(a2->f0x28_64 + v6)));
+        v7 = *(ptr_u *)(this->f0x28_64 + v6);
+        v8 = *(ptr_u *)(a2->f0x28_64 + v6);
         v9 = v7->f0x8_32;
         if (v9 != v8->f0x8_32) {
             return 1;

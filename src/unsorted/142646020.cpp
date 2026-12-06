@@ -6,14 +6,14 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/145544830.h"
 
-void sub_142646020(void)
+struct class_14665a300 *sub_142646020(void)
 {
     struct class_14665a300 *v1;
 
-    v1 = (struct class_14665a300 *)sub_144d9c160(208);
+    v1 = (struct class_14665a300 *)sub_144d9c160(208, 8);
     if (v1 != NULL) {
         ((struct class_146659760 *)((struct class_146659760 *)v1))->ctor();
-        v1->vt = ((struct class_14665a300_vtbl *)((void *)&g_14665a300));
+        v1->vt = (void *)&g_14665a300;
     }
-    return;
+    return v1;
 }

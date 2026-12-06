@@ -8,8 +8,8 @@
 #include "unsorted/141b1c4e0.h"
 #include "unsorted/1440aa8b0.h"
 
-void sub_14434ad50(struct s_14434ad50_0 *a1, struct s_1440ab850_0 *a2)
+uint64_t sub_14434ad50(struct s_14434ad50_0 *a1, struct s_1440ab850_0 *a2)
 {
     ((struct class_1465e8220 *)((struct class_1465e8220 *)a1))->vf4(a2);
-    sub_140a8b4c0(a2, a1->f0x40_32); return;
+    return sub_140a8b4c0(a2, a1->f0x40_32);
 }

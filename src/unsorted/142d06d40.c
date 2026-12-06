@@ -15,13 +15,16 @@
 
 void sub_142d06d40(struct s_140995170_0 *a1, struct s_1450bc1b0_1 *a2, uint32_t a3)
 {
+    void *v1;
+
+    v1 = (void *)a1 + 256;
     if (a2 == NULL) {
         sub_140995170(a1);
         a2 = NULL;
     } else {
         sub_142d06d80(a1, a3);
     }
-    sub_1450bc1b0((void *)a1 + 256, a2); return;
+    sub_1450bc1b0(v1, a2); return;
 }
 
 void sub_142d06d80(struct s_142d06d80_0 *a1, uint32_t a2)

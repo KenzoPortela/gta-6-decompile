@@ -6,7 +6,7 @@
 
 void class_14669ff80::vf4()
 {
-    sub_141d57cc0(((struct s_141cc0aa0_0 *)(((char *)((void *)this)) + 16)));
+    sub_141d57cc0((void *)this + 16);
     this->f0x8_8 = 1;
     return;
 }

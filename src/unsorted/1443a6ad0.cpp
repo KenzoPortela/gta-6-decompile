@@ -12,6 +12,6 @@ int8_t class_1465f51a0::vf24(uint64_t a2)
         return 0;
     }
     v1 = (int32_t)this->f0x20_32;
-    v2 = ((char *)((void *)this)) + (v1 << 3);
-    return *(uint8_t *)(((char *)((void *)this)) + v1 + 167) * *(uint64_u *)(((char *)(v2)) + 96) + *(uint64_u *)(((char *)(v2)) + 32) > a2;
+    v2 = (void *)this + (v1 << 3);
+    return *(uint8_t *)((void *)this + v1 + 167) * *(uint64_u *)(v2 + 96) + *(uint64_u *)(v2 + 32) > a2;
 }

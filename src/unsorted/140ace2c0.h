@@ -132,14 +132,14 @@ extern uint8_t g_14a172c50[];
 extern uint8_t g_14a172c74[];
 extern uint8_t g_14a172c78[];
 
-void sub_140ace450(void *a1);
+uint64_t sub_140ace450(void *a1);
 void *sub_140ace460(uint32_t a1, struct s_140ace460_1 *a2, void *a3);
 int8_t sub_140ace510(uint32_t a1, struct s_140ace510_1 *a2);
 int32_t sub_140ace580(struct s_140ace580_0 *a1, struct s_140ace580_1 *a2);
 int8_t sub_140ace680(struct s_140ace680_0 *a1, uint32_t a2, int32_t a3, uint64_t a4);
 void sub_140acea70(struct class_1466cd380 *a1, struct s_140acea70_1 *a2, struct s_144eb6c10_0 *a3, struct s_1456ec8b0_1 *a4, uint64_t a5);
-void sub_140acef10(struct s_140acef20_0 *a1, uint8_t a2);
-void sub_140acef20(struct s_140acef20_0 *a1, uint8_t a2, uint8_t a3);
+int32_t sub_140acef10(struct s_140acef20_0 *a1, uint8_t a2);
+int32_t sub_140acef20(struct s_140acef20_0 *a1, uint8_t a2, uint8_t a3);
 int8_t sub_140acef40(struct class_1466cd380 *a1, struct s_140acef40_1 *a2, struct s_144eb6c10_0 *a3);
 int32_t sub_140acf020(struct s_140acf020_0 *a1, uint32_t a2, uint32_t a3);
 int32_t sub_140acf2a0(struct s_140acf2a0_0 *a1, uint32_t a2);

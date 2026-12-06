@@ -8,7 +8,7 @@ struct class_1462f6140;
 
 extern uint32_t g_146919e78;
 
-void class_1462f6140__vf2(uint64_t a1, void *a2);
+void *class_1462f6140__vf2(uint64_t a1, void *a2);
 void sub_1427d9210(void *a1);
 
 #ifdef __cplusplus

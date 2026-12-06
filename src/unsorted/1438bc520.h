@@ -11,12 +11,9 @@ extern "C" {
 struct class_1463e5de0;
 
 extern uint32_t g_14a9504a4;
-extern uint8_t g_14a9504a8[];
 extern uint32_t g_14a9504ac;
-extern uint8_t g_14a9504b0[];
-extern uint8_t g_14a9504b4[];
 
-void *sub_1438bc520(struct s_1438bc520_0 *a1);
+void sub_1438bc520(struct s_1438bc520_0 *a1);
 
 #ifdef __cplusplus
 }

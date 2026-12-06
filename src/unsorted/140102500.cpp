@@ -46,7 +46,10 @@ int32_t class_1464a6520::vf135()
     v6 = (struct s_140102500_33 *)sub_140083270(v5->f0x18c_32);
     if ((uint8_t)(uint64_t)v6 == 0) {
         v6 = (struct s_140102500_33 *)sub_1408e7d50(v5->f0x184_32);
-        if (v6 == NULL || (int32_t)v6->f0x204_32 <= 0) {
+        if (v6 == NULL) {
+            return sub_144fa6320(((struct class_1464de9c0 *)(this)));
+        }
+        if ((int32_t)v6->f0x204_32 <= 0) {
             return sub_144fa6320(((struct class_1464de9c0 *)(this)));
         }
     }

@@ -12,10 +12,10 @@
 #include "unsorted/1459d35f0.h"
 #include "unsorted/1459d3620.h"
 
-void sub_1459d3530(struct s_1459d3560_0 *a1, struct s_1459d3560_1 *a2)
+uint64_t sub_1459d3530(struct s_1459d3560_0 *a1, struct s_1459d3560_1 *a2)
 {
     sub_1459d3560(a1, a2);
-    sub_145402560((void *)a1 + 1440); return;
+    return sub_145402560((void *)a1 + 1440);
 }
 
 void sub_1459d3560(struct s_1459d3560_0 *a1, struct s_1459d3560_1 *a2)
@@ -39,7 +39,7 @@ void sub_1459d3560(struct s_1459d3560_0 *a1, struct s_1459d3560_1 *a2)
             return;
         }
     }
-    ((void (*)(FD_ANYARGS))sub_1459d35f0)(a2->f0x8_64, 0x900f3e38,   &v2);
+    sub_1459d35f0(a2->f0x8_64, 0x900f3e38,   &v2);
     a1->f0x99c_32 = v2;
     sub_145930890(a1);
     a1->f0xb9c_8 = a1->f0xb9c_8 | 1;

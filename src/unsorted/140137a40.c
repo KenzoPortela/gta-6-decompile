@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140137a40.h"
 
-void sub_140137a40(void)
+int8_t sub_140137a40(void)
 {
-    return;
+    return 20;
 }

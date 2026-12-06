@@ -77,7 +77,7 @@ struct s_141f71c60_0 *sub_141f71c60(struct s_141f71c60_0 *a1)
     a1->f0x140c_64 = 0xffffffff;
     a1->f0x1414_8 = 0;
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994();
+        sub_1455db994(0);
     }
     if (*(uint64_u *)v2 == 0) {
         a1->f0x1415_8 = 0;

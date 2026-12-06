@@ -10,5 +10,5 @@
 void class_1465b8e70::vf3()
 {
     ((struct class_1465bbd20 *)((struct class_1465bbd20 *)((uint64_t)this + 32)))->vf10(0);
-    ((struct class_1465bb960 *)((struct class_1465bb960 *)((uint64_t)this + 192)))->vf10(); return;
+    ((struct class_1465bb960 *)((struct class_1465bb960 *)((uint64_t)this + 192)))->vf10(0); return;
 }

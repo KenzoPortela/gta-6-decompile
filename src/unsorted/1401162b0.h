@@ -66,7 +66,7 @@ void sub_1401162b0(struct s_1401162b0_0 *a1);
 int8_t sub_1401162c0(struct s_1401162c0_0 *a1, struct s_144da64b0_0 *a2);
 void sub_140116330(struct s_140116330_0 *a1, uint32_t a2);
 int32_t sub_140116460(struct s_140116460_0 *a1);
-float sub_140116470(struct s_1403ca990_0 *a1, uint128_t a2, uint128_t a3);
+void sub_140116470(struct s_1403ca990_0 *a1, uint128_t a2, uint128_t a3);
 float sub_1401164a0(struct s_1401164a0_0 *a1, uint32_t a2, uint32_t a3);
 void sub_140116500(struct s_140116500_0 *a1, struct s_140116500_1 *a2);
 

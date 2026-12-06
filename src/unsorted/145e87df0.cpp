@@ -14,7 +14,7 @@ struct class_1466c1a00 *sub_145e87df0(struct class_1466c1a00 *a1, uint32_t a2)
 
     ((struct class_1466c1a00 *)(a1))->dtor();
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
+        v1 = *(ptr_u *)&g_14ab56668;
         sub_1455060a0(v1, a1);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, a1);

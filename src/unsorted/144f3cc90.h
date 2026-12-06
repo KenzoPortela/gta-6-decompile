@@ -101,7 +101,7 @@ extern const uint8_t g_1465a969c[];
 void sub_144f3cc90(struct s_144f3cc90_0 *a1);
 void sub_144f3cd50(struct s_144f3cd50_0 *a1, uint64_t a2);
 void sub_144f3cd70(struct s_144f3cd70_0 *a1);
-void sub_144f3ce30(void *a1, void *a2);
+void *sub_144f3ce30(void *a1, void *a2);
 void *sub_144f3ce70(void *a1);
 void *sub_144f3cfc0(struct s_144f3cfc0_0 *a1, uint8_t a2);
 void *class_1465fb960__vf20(struct class_1465fb960 *self, uint32_t a2);

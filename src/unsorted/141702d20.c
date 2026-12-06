@@ -4,14 +4,14 @@
 #include "unsorted/14062ec80.h"
 #include "unsorted/144ee2e80.h"
 
-void sub_141702d20(struct s_141702d20_0 *a1)
+struct s_141702d20_16 *sub_141702d20(struct s_141702d20_0 *a1)
 {
     void *v1;
     struct s_144ee2e80_0 *v2;
     struct s_141702d20_32 *v3;
     struct s_141702d20_33 *v4;
     struct s_141702d20_34 *v5;
-    struct s_141702d20_35 *v6;
+    struct s_141702d20_16 *v6;
 
     v1 = (void *)a1->f0x18_64;
     v2 = (struct s_144ee2e80_0 *)a1->f0x10_64;
@@ -33,10 +33,10 @@ void sub_141702d20(struct s_141702d20_0 *a1)
         v5->f0x488_32 = 0;
         v1 = (void *)a1->f0x18_64;
     }
-    v6 = (struct s_141702d20_35 *)sub_144ee2e80(v2, v1, 1);
+    v6 = (struct s_141702d20_16 *)sub_144ee2e80(v2, v1, 1);
     if (v6 != NULL) {
         v6->f0x164_32 = 0;
         v6->f0x428_32 = 0;
     }
-    return;
+    return v6;
 }

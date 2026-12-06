@@ -13,7 +13,7 @@ __regs_t class_1463f0500::vf7(struct s_141985ee0_1 *a2)
     uint32_t v3;
     uint8_t v4;
 
-    v1 = ((uint64_t (*)(FD_ANYARGS))sub_14074bdc0)(this->f0x8_8, a2,   &v2);
+    v1 = sub_14074bdc0(this->f0x8_8, a2,   &v2);
     if ((int32_t)v1 < 106) {
         if ((int32_t)v1 < 103) {
             v3 = v1 - 68;
@@ -36,7 +36,7 @@ __regs_t class_1463f0500::vf7(struct s_141985ee0_1 *a2)
             if ((uint8_t)sub_140638db0(this->f0x60_32, this->f0x64_32, 1) == 0) {
                 return __tailcall(this->vt->vf8(this));
             }
-            sub_1409620b0(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 48)), 1);
+            sub_1409620b0((void *)this + 48, 1);
             return __tailcall(this->vt->vf8(this));
         }
         if ((uint32_t)v1 == 103) {

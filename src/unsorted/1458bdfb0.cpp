@@ -22,11 +22,11 @@ struct class_1465b9d40 *class_146646fd0::vf1()
 struct class_1465b9d40 *class_1465b9d40::ctor(struct class_146646fd0 *a2)
 {
     ((struct class_1465be9d0 *)((struct class_1465be9d0 *)this))->ctor(a2);
-    this->vt = ((struct class_1465b9d40_vtbl *)((void *)&g_1465b9d40));
+    this->vt = (void *)&g_1465b9d40;
     ((struct class_1466412f0 *)((struct class_1466412f0 *)((uint64_t)this + 96)))->ctor();
     this->f0x118_64 = 0;
-    sub_1412fe370(((struct s_1408e4d10_0 *)(((char *)((void *)this)) + 288)));
-    sub_1412fe370(((struct s_1408e4d10_0 *)(((char *)((void *)this)) + 316)));
-    sub_1412fe370(((struct s_1408e4d10_0 *)(((char *)((void *)this)) + 344)));
+    sub_1412fe370((void *)this + 288);
+    sub_1412fe370((void *)this + 316);
+    sub_1412fe370((void *)this + 344);
     return this;
 }

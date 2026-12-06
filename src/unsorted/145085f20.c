@@ -44,7 +44,7 @@ void sub_145085f20(struct s_145085f20_0 *a1, struct s_145085f20_1 *a2)
     v9 = (uint64_t)v3 - v7->f0x8_64;
     if (v9 >= v7->f0x1c_32 * v8) {
         if (v3 != NULL) {
-            sub_144d9c130(v3); return;
+            sub_144d9c130(v3, 0); return;
         }
     } else if (v3 != NULL) {
         v10 = v7->f0x0_64 + (uint32_t)v9 / v8;
@@ -53,11 +53,10 @@ void sub_145085f20(struct s_145085f20_0 *a1, struct s_145085f20_1 *a2)
         v12 = v7->f0x10_64;
         for (;;) {
             v3->f0x0_32 = (uint32_t)v12 & 0x1ffff;
-            v13 = v7->f0x10_64;
+            v13 = atomic_cas64((uint64_t)&v7->f0x10_64, v12, ((v12 & 0xfffffffc00000000) | 0x3fffe0000) + (((v12 + 0x3fffe0000) & 0x3fffe0000) | v11) + 0x20000);
             v14 = v12 == v13;
-            v7->f0x10_64 = v14 ? ((v12 & 0xfffffffc00000000) | 0x3fffe0000) + (((v12 + 0x3fffe0000) & 0x3fffe0000) | v11) + 0x20000 : v13;
-            if (v14) break;
             v12 = v14 ? v12 : v13;
+            if (v14) break;
         }
     }
     return;

@@ -8,11 +8,11 @@
 
 uint64_t sub_144bbd0b0(struct s_143ba3970_0 *a1, uint64_t a2)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v5;
     struct s_144bbd0b0_33 *v3;
     struct s_144bbd0b0_35 *v4;
-    uint16_t v5;
-    uint32_t v6;
+    uint16_t v6;
+    uint32_t v7;
 
     if (a1 != NULL) {
         v1 = sub_143ba3970(a1);
@@ -32,16 +32,17 @@ uint64_t sub_144bbd0b0(struct s_143ba3970_0 *a1, uint64_t a2)
     if (v4 == NULL) {
         return 0;
     }
+    v5 = a2 >> 32;
     if ((((uint16_t)(a2 >> 32) == 0xfffe) | (v4->f0x10_8 != 6)) == 0) {
-        v5 = (uint16_t)sub_1403dc2f0(v3, a2 >> 32);
-        if (v5 == 0xffff || v5 >= v4->f0x9a_16) {
+        v6 = (uint16_t)sub_1403dc2f0(v3, v5);
+        if (v6 == 0xffff || v6 >= v4->f0x9a_16) {
             return 0;
         }
-        v4 = *(ptr_u *)(v4->f0x70_64 + ((uint64_t)v5 << 3));
+        v4 = *(ptr_u *)(v4->f0x70_64 + ((uint64_t)v6 << 3));
         if (v4 == NULL) {
             return 0;
         }
     }
-    v6 = a2 >> 48;
-    return VCALL(v4, 9)(v4, v6 != 0xffff ? v6 : 0);
+    v7 = a2 >> 48;
+    return VCALL(v4, 9)(v4, v7 != 0xffff ? v7 : 0);
 }

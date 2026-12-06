@@ -115,7 +115,7 @@ extern uint64_t g_148fef1c0;
 extern uint32_t g_1492e16e8;
 
 void sub_14388a4d0(struct s_14388a4d0_0 *a1, struct s_14388a4d0_1 *a2);
-float sub_14388a6f0(struct s_14388a6f0_0 *a1, struct s_14388a6f0_1 *a2, float a3);
+void sub_14388a6f0(struct s_14388a6f0_0 *a1, struct s_14388a6f0_1 *a2, float a3);
 void *sub_14388a950(struct s_14388a950_0 *a1);
 int32_t sub_14388ab90(uint32_t a1, uint64_t a2);
 int8_t sub_14388abc0(struct s_14388abc0_0 *a1, uint64_t a2);

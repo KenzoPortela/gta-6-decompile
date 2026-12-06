@@ -12,7 +12,7 @@ void class_146481c70::vf10()
     struct s_14203af80_32 *v1;
 
     ((struct class_146480950 *)((struct class_146480950 *)this))->vf10();
-    sub_145301fc0(((struct class_146481ad0 *)(this)), ((struct s_1400095e0_32 *)(this->f0x58_64 + 120)));
+    sub_145301fc0(this, this->f0x58_64 + 120);
     v1 = (struct s_14203af80_32 *)this->f0x58_64;
-    sub_14055a4f0(this, v1->f0x8c_32, ((void *)(v1->f0x90_64))); return;
+    sub_14055a4f0(this, v1->f0x8c_32, v1->f0x90_64); return;
 }

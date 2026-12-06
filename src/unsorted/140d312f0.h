@@ -54,7 +54,7 @@ struct s_140d312f0_0 *sub_140d312f0(struct s_140d312f0_0 *a1);
 struct s_140d31340_0 *sub_140d31340(struct s_140d31340_0 *a1);
 struct s_140d31360_0 *sub_140d31360(struct s_140d31360_0 *a1);
 struct s_140d31450_0 *sub_140d31450(struct s_140d31450_0 *a1);
-uint128_t sub_140d31480(struct s_140d31480_0 *a1);
+void sub_140d31480(struct s_140d31480_0 *a1);
 
 #ifdef __cplusplus
 }

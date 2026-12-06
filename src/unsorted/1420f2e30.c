@@ -26,8 +26,7 @@ int8_t sub_1420f2e30(uint32_t a1, uint8_t a2)
     if (v3 == 7) {
         return 0;
     }
-    if (a2 != 0) {
-    } else {
+    if (a2 == 0) {
         v4 = (struct s_1420f2e30_33 *)sub_144f61f30(local_14);
         if (v4->f0x344_8 == 4 || v4->f0x344_8 == 5) {
             return 0;

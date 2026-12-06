@@ -38,10 +38,10 @@ void sub_141911cb0(struct s_141911cb0_0 *a1)
                 v4 = 0;
                 continue;
             }
+            v4 = v4 - 1;
             sub_141912020(v2, (void *)v2 + v5 - 4);
             v1 = (int32_t)a1->f0xd0_32;
             a1->f0x0_64 = (uint64_t)v2;
-            v4 = v4 - 1;
         } else {
             if (v7 == 0x93bfa76d) {
                 if (v1 > v4 + 1) {
@@ -191,13 +191,13 @@ void sub_141912020(struct s_141912030_0 *a1, void *a2)
     sub_141912030(a1, a2, a2 + 4); return;
 }
 
-void *sub_141912030(struct s_141912030_0 *a1, void *a2, void *a3)
+void sub_141912030(struct s_141912030_0 *a1, void *a2, void *a3)
 {
     uint64_t v1;
     void *v2, *v3, *v4, *v5;
 
     if (a2 == a3) {
-        return a2;
+        return;
     }
     v1 = (int32_t)a1->f0xc0_32;
     v2 = (void *)a1 + (v1 << 2);
@@ -213,5 +213,5 @@ void *sub_141912030(struct s_141912030_0 *a1, void *a2, void *a3)
         v1 = a1->f0xc0_32;
     }
     a1->f0xc0_32 = (uint32_t)v1 - (uint32_t)(((uint64_t)a3 - (uint64_t)a2) >> 2);
-    return a2;
+    return;
 }

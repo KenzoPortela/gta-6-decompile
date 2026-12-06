@@ -3,18 +3,21 @@
 #include "unsorted/1419814b0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/14004c9c0.h"
+#include "unsorted/140165f30.h"
 
-void sub_1419814b0(struct s_1419814b0_0 *a1)
+struct s_1419814b0_16 *sub_1419814b0(struct s_1419814b0_0 *a1)
 {
     uint32_t v1;
-    void *v2;
+    struct s_1419814b0_16 *v2;
+    void *v3;
 
     v1 = a1->f0x9c_32;
     if (*(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((v1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 31) << 1)) != 0xffff) {
-        if (*(uint64_u *)(*(uint64_u *)&g_14abbeee8 + 496) != 0) {
-            return;
+        v2 = *(ptr_u *)&g_14abbeee8;
+        if (v2->f0x1f0_64 != 0) {
+            return v2;
         }
     }
-    v2 = *(ptr_u *)(*(uint64_u *)&g_14abbeec0 + 248);
-    VCALL(v2, 1)(v2, a1, v1, 0); return;
+    v3 = *(ptr_u *)(*(uint64_u *)&g_14abbeec0 + 248);
+    return VCALL(v3, 1)(v3, a1, v1, 0);
 }

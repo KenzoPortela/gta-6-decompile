@@ -34,11 +34,11 @@ int32_t class_14621da60::vf86(struct s_140001440_32 *a2)
                     return 1;
                 }
                 if ((v4->f0x5a1_8 & 1) != 0) {
-                    v5 = ((uint64_t)(sub_144ed07e0(v4)));
+                    v5 = sub_144ed07e0(v4);
                     v6 = this->f0xa0_32;
                     v7 = (uint64_t)v6 & 0x1ffff;
                     if (v7 != 0x1ffff) {
-                        v8 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3))));
+                        v8 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));
                         if (v8 != NULL) {
                             v9 = v8->f0x30_32;
                             v10 = *(uint32_u *)(v8->f0x28_64 + (v7 << 2));

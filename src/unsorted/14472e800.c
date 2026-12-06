@@ -3,11 +3,11 @@
 #include "unsorted/14472e800.h"
 #include "unsorted/140997760.h"
 
-void sub_14472e800(struct s_14472e800_0 *a1)
+uint64_t sub_14472e800(struct s_14472e800_0 *a1)
 {
     uint64_t v1;
 
     v1 = a1->f0x0_64 + 220;
     *(uint8_t *)v1 = *(uint8_t *)v1 - 1;
-    sub_140997760(a1->f0x8_64 + 32, a1->f0x10_64, 0); return;
+    return sub_140997760(a1->f0x8_64 + 32, a1->f0x10_64, 0);
 }

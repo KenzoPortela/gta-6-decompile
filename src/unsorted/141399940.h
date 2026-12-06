@@ -103,12 +103,12 @@ extern uint8_t g_148fc326c[];
 extern uint8_t g_148fc70f8[];
 extern uint64_t g_1492ab4c0;
 
-void sub_141399940(struct s_141399990_1 *a1, uint64_t a2, void *a3, uint64_t a4);
+struct class_146500c50 *sub_141399940(struct s_141399990_1 *a1, uint64_t a2, void *a3, uint64_t a4);
 struct s_141399a80_0 *sub_141399a80(struct s_141399a80_0 *a1);
 void sub_141399aa0(struct class_146500c50 *a1, struct s_141399aa0_1 *a2);
 void sub_141399ae0(struct class_146500c50 *a1, struct s_141399ae0_1 *a2, void *a3, uint8_t a4);
 int32_t sub_141399e10(struct s_141399e10_0 *a1);
-uint64_t sub_141399ec0(uint32_t a1);
+void sub_141399ec0(uint32_t a1);
 void *sub_14139a330(struct class_146500c50 *a1, struct s_14139a330_1 *a2, void *a3, uint8_t a4);
 
 #ifdef __cplusplus

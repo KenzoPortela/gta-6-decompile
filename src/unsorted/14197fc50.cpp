@@ -22,7 +22,7 @@
 #include "unsorted/145311e60.h"
 #include "unsorted/1457edfa0.h"
 
-void class_14640ee90::vf31()
+uint64_t class_14640ee90::vf31()
 {
     uint64_t v1, v2;
     uint32_t v3, v5;
@@ -42,21 +42,21 @@ void class_14640ee90::vf31()
         if (v6 == NULL) {
             v5 = v3;
         } else {
-            v7 = ((char *)(v6)) + 0x28e2;
+            v7 = v6 + 0x28e2;
             *(uint8_t *)v7 = *(uint8_t *)v7 & 0xfd;
-            *(uint8_t *)(((char *)(v6)) + 0x2b98) = 0;
+            *(uint8_t *)(v6 + 0x2b98) = 0;
             v5 = *(uint32_u *)v1;
         }
     }
     v8 = (struct s_14197fc50_35 *)sub_144d9f7c0(v5);
     if (v8 != NULL) {
-        if ((uint8_t)sub_144e2caf0(((struct s_140030d60_0 *)(((char *)((void *)v8)) + 5296))) != 0 && (v8->f0x170_32 & 0x800) == 0 && v8->f0x1610_64 == (uint64_t)this) {
+        if ((uint8_t)sub_144e2caf0((void *)v8 + 5296) != 0 && (v8->f0x170_32 & 0x800) == 0 && v8->f0x1610_64 == (uint64_t)this) {
             sub_14004f4b0(v8);
         }
     }
     sub_14197fd10(this);
     sub_14197fd60(this);
-    ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31(); return;
+    return ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31();
 }
 
 void sub_14197fd10(struct class_14640ee90 *a1)
@@ -64,7 +64,7 @@ void sub_14197fd10(struct class_14640ee90 *a1)
     struct s_14197fd10_33 *v1;
     uint64_t v2;
 
-    sub_140c3b8c0(((struct s_14067fcb0_0 *)(((char *)((void *)a1)) + 1712)));
+    sub_140c3b8c0((void *)a1 + 1712);
     v1 = (struct s_14197fd10_33 *)sub_144f01260(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v1 == NULL) {
         return;
@@ -82,7 +82,7 @@ void sub_14197fd60(struct class_14640ee90 *a1)
     if (a1->f0x6f8_8 != 1) {
         return;
     }
-    if ((uint8_t)sub_145311e60(((char *)((void *)a1)) + 800) == 0) {
+    if ((uint8_t)sub_145311e60((void *)a1 + 800) == 0) {
         return;
     }
     v1 = (struct s_14197fd60_32 *)sub_144f200a0(a1->f0x368_32);

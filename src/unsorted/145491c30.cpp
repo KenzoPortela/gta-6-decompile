@@ -11,9 +11,9 @@ void class_1461d1378::dtor()
 {
     uint8_t v1;
     uint16_t v2;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v5;
 
-    this->vt = ((struct class_1461d1378_vtbl *)((void *)&g_1461d1378));
+    this->vt = (void *)&g_1461d1378;
     v1 = this->f0x2c_8;
     if (v1 != 3) {
         if (v1 == 2) {
@@ -30,11 +30,12 @@ void class_1461d1378::dtor()
         return;
     }
     v3 = this->f0x30_64;
-    v4 = 4;
+    v4 = (uint32_t)v2 << 3;
+    v5 = 4;
     for (;;) {
-        sub_144fefc30(((void *)(v3 + v4)));
-        if (v4 - ((uint32_t)v2 << 3) != -4) {
-            v4 = v4 + 8;
+        sub_144fefc30(v3 + v5);
+        if (v5 - v4 != -4) {
+            v5 = v5 + 8;
         } else {
             break;
         }

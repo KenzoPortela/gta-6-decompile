@@ -9,7 +9,7 @@ struct s_140005d90_0;
 #define s_1447b44e0_1 class_146699e40
 struct class_146699e40;
 
-void sub_14019c030(void *a1, struct s_1447b44e0_1 *a2, struct s_1447b44e0_0 *a3, uint64_t a4, uint32_t a5);
+int8_t sub_14019c030(void *a1, struct s_1447b44e0_1 *a2, struct s_1447b44e0_0 *a3, uint64_t a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

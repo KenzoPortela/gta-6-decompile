@@ -19,7 +19,7 @@ extern uint32_t g_148009968;
 extern uint32_t g_14800996c;
 extern uint64_t g_148009ae0;
 
-void sub_140db5ff0(void);
+int32_t sub_140db5ff0(void);
 void sub_140db60b0(void);
 void sub_140db6170(void);
 

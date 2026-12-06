@@ -70,7 +70,7 @@ void sub_1407923e0(struct s_1407923e0_0 *a1)
             sub_1450cb0e0(v6, &local_68);
         }
         local_68 = 0;
-        class_146209880__dtor((struct class_146209880 *)&local_168);
+        ((struct class_146209880 *)((struct class_146209880 *)&local_168))->dtor();
     }
     return;
 }
@@ -96,11 +96,11 @@ uint64_t sub_140792570(struct s_140792570_0 *a1)
 {
     struct s_140792570_32 *v1;
     void *v2, *v5;
-    uint32_t v3, v8;
+    uint32_t v3, v9;
     uint16_t v4;
-    float v6, v10;
+    float v6, v8, v11;
     uint64_t v7;
-    int8_t v9, v11;
+    int8_t v10, v12;
 
     v1 = (struct s_140792570_32 *)sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)a1)) + 456)));
     if (v1 == NULL || (v1->f0xfe_8 & 3) != 2) {
@@ -117,24 +117,25 @@ uint64_t sub_140792570(struct s_140792570_0 *a1)
         v5 = (void *)a1->f0x70_64;
         v6 = (float)(int64_t)(uint64_t)a1->f0xa78_32 * (float)(int32_t)(uint32_t)a1->f0xa8c_8;
         v7 = sub_140792680(5);
-        v8 = 0;
+        v8 = 1.0f / v6;
         v9 = 0;
+        v10 = 0;
         for (;;) {
-            v2 = ((char *)(v5)) + ((uint64_t)v8 << 4);
-            v10 = (float)(int64_t)(uint64_t)*(uint32_u *)(((char *)(v2)) + 8) * 1000.0f;
-            if (*(uint32_u *)v2 != (uint32_t)v7 || v3 < (uint32_t)f32_to_i64_trunc(f32_round_floor(v10 * (1.0f / v6)))) goto continue_140792645;
-            if (v9 > (int8_t)a1->f0x29_8) {
-                a1->f0x29_8 = v9;
+            v2 = ((char *)(v5)) + ((uint64_t)v9 << 4);
+            v11 = (float)(int64_t)(uint64_t)*(uint32_u *)(((char *)(v2)) + 8) * 1000.0f;
+            if (*(uint32_u *)v2 != (uint32_t)v7 || v3 < (uint32_t)f32_to_i64_trunc(f32_round_floor(v11 * v8))) goto continue_140792645;
+            if (v10 > (int8_t)a1->f0x29_8) {
+                a1->f0x29_8 = v10;
                 break;
             }
         continue_140792645:
-            v11 = v9 + 1;
-            if (v4 <= (int32_t)v11) {
+            v12 = v10 + 1;
+            if (v4 <= (int32_t)v12) {
                 v2 = NULL;
                 break;
             }
-            v8 = v11;
-            v9 = v11;
+            v9 = v12;
+            v10 = v12;
         }
     }
     return (uint64_t)v2;

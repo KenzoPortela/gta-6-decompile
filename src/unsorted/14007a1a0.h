@@ -58,7 +58,7 @@ extern uint32_t g_149a62ed4;
 extern uint8_t g_149a62eda;
 extern uint8_t g_149a62edb;
 
-int8_t sub_14007a1a0(void *a1, struct s_14007a1a0_1 *a2, struct s_14007a1a0_2 *a3);
+void sub_14007a1a0(void *a1, struct s_14007a1a0_1 *a2, struct s_14007a1a0_2 *a3);
 
 #ifdef __cplusplus
 }

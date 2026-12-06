@@ -39,7 +39,7 @@ void *sub_1404e1550(uint32_t a1)
 
 void *sub_1404e1580(uint32_t a1)
 {
-    int16_t v1;
+    uint16_t v1;
     struct s_1404e1580_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -67,7 +67,7 @@ void *sub_1404e1580(uint32_t a1)
 
 void *sub_1404e15f0(uint32_t a1)
 {
-    int16_t v1;
+    uint16_t v1;
     struct s_1404e15f0_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

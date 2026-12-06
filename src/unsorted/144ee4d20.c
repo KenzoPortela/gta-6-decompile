@@ -7,13 +7,13 @@
 #include "unsorted/140076c70.h"
 #include "unsorted/1400c00a0.h"
 
-void sub_144ee4d20(struct s_144ee4d20_0 *a1)
+int32_t sub_144ee4d20(struct s_144ee4d20_0 *a1)
 {
     struct s_144ee4d20_33 *v1;
     struct s_144ee4d20_34 *v2;
     struct s_144ee4d20_35 *v3;
-    uint32_t v4, v7, v12, v15;
-    uint16_t v5, v6, v8, v9, v10;
+    uint32_t v4, v7, v8, v12, v15;
+    uint16_t v5, v6, v9, v10;
     struct s_144ee4d20_36 *v11;
     uint64_t v13;
     struct s_140076c70_0 *v14;
@@ -26,8 +26,7 @@ void sub_144ee4d20(struct s_144ee4d20_0 *a1)
     v6 = v3->f0x12e8_16;
     v3->f0x1370_16 = v5 + 1;
     v3->f0x12e8_16 = v6 + 1;
-    v7 = v1->f0x0_32;
-    v1->f0x0_32 = v7 + 1;
+    v7 = atomic_add32((uint64_t)v1, 1);
     if (v7 >= v4) {
         v8 = v5;
         v9 = v6;
@@ -44,8 +43,7 @@ void sub_144ee4d20(struct s_144ee4d20_0 *a1)
                 v11 = *(ptr_u *)&g_14abbf348;
             }
         continue_b5:
-            v15 = v1->f0x0_32;
-            v1->f0x0_32 = v15 + 1;
+            v15 = atomic_add32((uint64_t)v1, 1);
             v10 = v15;
         } while (v15 < v4);
         v8 = (uint32_t)v3->f0x1370_16 - 1;
@@ -53,5 +51,5 @@ void sub_144ee4d20(struct s_144ee4d20_0 *a1)
     }
     v3->f0x1370_16 = v8;
     v3->f0x12e8_16 = v9;
-    return;
+    return v8;
 }

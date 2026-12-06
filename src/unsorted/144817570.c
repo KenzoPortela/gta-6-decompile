@@ -5,7 +5,7 @@
 #include "unsorted/140066af0.h"
 #include "unsorted/144f99480.h"
 
-void sub_144817570(struct s_144817570_0 *a1, uint32_t a2, void *a3)
+uint64_t sub_144817570(struct s_144817570_0 *a1, uint32_t a2, void *a3)
 {
     struct s_144817570_32 *v1;
     uint32_t v2;
@@ -15,19 +15,23 @@ void sub_144817570(struct s_144817570_0 *a1, uint32_t a2, void *a3)
 
     v1 = (struct s_144817570_32 *)a1->f0x18_64;
     if (v1 != NULL) {
-        if ((uint8_t)sub_144f99480(v1->f0x20_64, a2, &local_14, 8) != 0) {
+        v1 = (struct s_144817570_32 *)sub_144f99480(v1->f0x20_64, a2, &local_14, 8);
+        if ((uint8_t)(uint64_t)v1 != 0) {
             v2 = local_14;
-            if (a1->f0xac_32 > v2) {
+            if (a1->f0xac_32 <= v2) {
+                v1 = (struct s_144817570_32 *)(uint64_t)v2;
+            } else {
                 v3 = *(uint128_t *)a3;
                 v4 = (uint64_t)v2 << 4;
                 *(uint32_u *)(a1->f0xb0_64 + v4) = v3;
                 *(uint32_u *)(a1->f0xb0_64 + v4 + 4) = (uint32_t)(v3 >> 32);
                 *(uint32_u *)(a1->f0xb0_64 + v4 + 8) = (uint32_t)(v3 >> 64);
                 *(uint32_u *)(a1->f0xb0_64 + v4 + 12) = (uint32_t)(v3 >> 96);
-                v5 = (uint64_t)a1 + ((uint64_t)(v2 >> 5) << 2) + 184;
+                v1 = (struct s_144817570_32 *)(uint64_t)(v2 >> 5);
+                v5 = (uint64_t)a1 + ((uint64_t)v1 << 2) + 184;
                 *(uint32_u *)v5 = *(uint32_u *)v5 | ((uint32_t)1 << ((uint8_t)v2 & 0x1f));
             }
         }
     }
-    return;
+    return (uint64_t)v1;
 }

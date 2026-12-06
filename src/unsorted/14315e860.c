@@ -31,7 +31,7 @@ void sub_14315e860(struct s_14315e860_0 *a1, void *a2, uint32_t a3)
             sub_140240750(v1, &local_30, a3, 1, 0);
             v2 = (struct s_14315e860_33 *)local_30;
             if (v2 != NULL) {
-                if ((uint32_t)VCALL(v2, 6)(v2)   == 18) {
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 18) {
                     v2->f0x100_8 = 1;
                     *(uint32_u *)a2 = v2->f0x108_32;
                     sub_144eda530(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40); return;
@@ -42,7 +42,7 @@ void sub_14315e860(struct s_14315e860_0 *a1, void *a2, uint32_t a3)
             v3 = (void *)v1 + 2848;
             for (;;) {
                 v4 = *(ptr_u *)v3;
-                if ((uint32_t)VCALL(v4, 1)(v4)   != 1) {
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4)   != 1) {
                     v3 = v4 + 8;
                 } else {
                     break;

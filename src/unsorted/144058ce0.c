@@ -12,16 +12,16 @@
 #include "unsorted/140974e70.h"
 #include "unsorted/145b6f350.h"
 
-uint64_t sub_144058ce0(void)
+void sub_144058ce0(void)
 {
     struct s_144058ce0_32 *v1;
-    uint32_t v2, v8;
-    uint64_t v3, v6;
-    struct s_144058ce0_33 *v4;
-    void *v5;
-    struct s_144058ce0_34 *v7;
-    struct s_144058ce0_35 *v9;
-    int32_t v10;
+    uint32_t v2, v4, v9;
+    uint64_t v3, v7;
+    struct s_144058ce0_33 *v5;
+    void *v6;
+    struct s_144058ce0_34 *v8;
+    struct s_144058ce0_35 *v10;
+    int32_t v11;
     uint8_t local_d8[32];
     uint8_t local_b8[32];
     uint8_t local_98[32];
@@ -44,42 +44,43 @@ uint64_t sub_144058ce0(void)
     v2 = v1->f0x4_32 + 1;
     v3 = 0xffffffffffffff40;
     for (;;) {
+        v4 = v2 - 1;
         if (v2 == 1) {
-            v4 = (void *)v1 + 96;
+            v5 = (void *)v1 + 96;
             break;
         }
-        v5 = (void *)v1->f0x8_64;
-        v6 = v3 + 192;
-        if (*(uint32_u *)(v5 + v3 + 336) == 572) {
-            v4 = v5 + v6;
+        v6 = (void *)v1->f0x8_64;
+        v7 = v3 + 192;
+        if (*(uint32_u *)(v6 + v3 + 336) == 572) {
+            v5 = v6 + v7;
             break;
         }
-        v2 = v2 - 1;
-        v3 = v6;
+        v2 = v4;
+        v3 = v7;
     }
-    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(local_58,   &v7);
-    if (v4->f0x94_32 != -1) {
-        v7 = (struct s_144058ce0_34 *)sub_145b6f350(v4);
+    sub_1403c9020(local_58);
+    if (v5->f0x94_32 != -1) {
+        sub_145b6f350(v5);
     }
     if (*(uint16_u *)&g_1499a3ed0 == 0) {
-        return (uint64_t)v7;
+        return;
     }
-    v7 = (struct s_144058ce0_34 *)&g_1499a3ec0;
-    v8 = 0;
+    v8 = (struct s_144058ce0_34 *)&g_1499a3ec0;
+    v9 = 0;
     do {
-        v9 = *(ptr_u *)(v7->f0x8_64 + ((uint64_t)v8 << 4) + 8);
-        if (v9 != NULL) {
-            v9->f0x24_64 = v_fmul32x4((uint128_t)v9->f0x24_64, u128(0x3c8efa353c8efa35, 0x3c8efa353c8efa35));
+        v10 = *(ptr_u *)(v8->f0x8_64 + ((uint64_t)v9 << 4) + 8);
+        if (v10 != NULL) {
+            v10->f0x24_64 = v_fmul32x4((uint128_t)v10->f0x24_64, u128(0x3c8efa353c8efa35, 0x3c8efa353c8efa35));
         }
-        v10 = v8 + 1;
-        if (v10 < v7->f0x10_16) {
-            v8 = v10;
+        v11 = v9 + 1;
+        if (v11 < v8->f0x10_16) {
+            v9 = v11;
         } else {
-            v8 = 0;
-            v7 = NULL;
+            v9 = 0;
+            v8 = NULL;
         }
-    } while (((v7 != NULL) | (v8 != 0)) != 0);
-    return (uint64_t)v7;
+    } while (((v8 != NULL) | (v9 != 0)) != 0);
+    return;
 }
 
 void sub_144058e10(void *a1, uint32_t a2, uint32_t a3)

@@ -42,7 +42,7 @@ struct class_1466e5550;
 struct s_142d1e9a0_0;
 struct s_142d1f930_1;
 
-int8_t sub_142d1f930(struct s_142d1f930_0 *a1, struct s_142d1f930_1 *a2);
+void sub_142d1f930(struct s_142d1f930_0 *a1, struct s_142d1f930_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -28,7 +28,7 @@ int32_t sub_14210acc0(struct class_14665a4f0 *a1, void *a2)
     for (;;) {
         v1 = (struct class_14665a4f0 *)v1->f0x18_64;
         if (v1 != NULL) goto continue_14210acdf;
-    L_14210acfd:
+    L_b4:
         v2 = (struct s_14210acc0_32 *)a1->f0x10_64;
         v3 = (struct s_14210acc0_33 *)sub_1451e6790(v2->f0x9c_32);
         if (v3 != NULL) {
@@ -61,7 +61,8 @@ int32_t sub_14210acc0(struct class_14665a4f0 *a1, void *a2)
             if (v10 == 0x1ffff) goto continue_14210adb6;
             v11 = v10 & 0x1ffff;
             v12 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)v11 << 2));
-            if ((~v12 & v8->f0x30_32) != 0 || (v12 & 0x7fe0000) != (v10 & 0xfffe0000)) goto continue_14210adb6;
+            if ((~v12 & v8->f0x30_32) != 0) goto continue_14210adb6;
+            if ((v12 & 0x7fe0000) != (v10 & 0xfffe0000)) goto continue_14210adb6;
             v13 = (void *)v8->f0x0_64;
             if (v13 == NULL) goto continue_14210adb6;
             v14 = v13 + v11 * v8->f0x8_32;
@@ -78,7 +79,7 @@ int32_t sub_14210acc0(struct class_14665a4f0 *a1, void *a2)
         return 0;
     continue_14210acdf:
         if ((v1->f0xd0_32 & 0x7ff) == 402) {
-            if (v1->f0x1b0_8 == 0) goto L_14210acfd;
+            if (v1->f0x1b0_8 == 0) goto L_b4;
             v16 = 1793;
             break;
         }

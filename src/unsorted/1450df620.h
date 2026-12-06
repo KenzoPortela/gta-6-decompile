@@ -12,7 +12,7 @@ struct class_14655ce30;
 struct class_1462e6510;
 
 void sub_1450df620(struct class_14655ce30 *a1);
-void class_14655ce30__vf17(uint64_t a1, struct s_1450df690_1 *a2);
+uint64_t class_14655ce30__vf17(uint64_t a1, struct s_1450df690_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -48,8 +48,8 @@ void sub_1415804f0(void);
 void sub_141580520(void);
 int8_t sub_141580540(uint32_t a1);
 uint64_t sub_141580b20(uint32_t a1, uint32_t a2);
-void *sub_141580b80(struct s_141580b80_0 *a1, void *a2, void *a3);
-uint64_t sub_141580bd0(struct s_141580bd0_0 *a1, uint32_t a2);
+void sub_141580b80(struct s_141580b80_0 *a1, void *a2, void *a3);
+void sub_141580bd0(struct s_141580bd0_0 *a1, uint32_t a2);
 void sub_141580cc0(struct s_141580cc0_0 *a1);
 
 #ifdef __cplusplus

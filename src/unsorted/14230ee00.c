@@ -3,19 +3,22 @@
 #include "unsorted/14230ee00.h"
 #include "unsorted/1422e9d40.h"
 
-void class_146315ad0__vf7(uint64_t a1, void *a2)
+int8_t class_146315ad0__vf7(uint64_t a1, void *a2)
 {
-    uint32_t v1;
+    uint64_t v1, v3;
+    uint32_t v2;
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_14230ee40(&local_14);
-    v1 = *(uint32_u *)a2;
-    if (local_14 != v1) {
-        local_18 = v1;
-        sub_1422e9d40(__noarg, &local_18);
+    sub_14230ee40(&local_14,   &v1);
+    v2 = *(uint32_u *)a2;
+    if (local_14 == v2) {
+        v3 = (v1 & 0xffffffffffffff00) | 1;
+    } else {
+        local_18 = v2;
+        v3 = sub_1422e9d40(__noarg, &local_18);
     }
-    return;
+    return v3;
 }
 
 void sub_14230ee40(void *a1)
@@ -24,8 +27,8 @@ void sub_14230ee40(void *a1)
     return;
 }
 
-void class_146315ad0__vf8(uint64_t a1, void *a2)
+void *class_146315ad0__vf8(uint64_t a1, void *a2)
 {
     sub_14230ee40(a2);
-    return;
+    return a2;
 }

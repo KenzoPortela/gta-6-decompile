@@ -6,8 +6,8 @@ void sub_140117740(struct s_140117740_0 *a1)
 {
     void *v1, *v3;
     uint64_t v2;
-    uint32_t v4;
-    bool v5;
+    uint32_t v4, v5;
+    bool v6;
 
     v1 = (void *)a1->f0x0_64;
     if (v1 != NULL) {
@@ -15,11 +15,11 @@ void sub_140117740(struct s_140117740_0 *a1)
         for (;;) {
             *(uint32_u *)v1 = v2;
             v3 = (void *)a1->f0x10_64;
-            v4 = *(uint32_u *)v3;
-            v5 = (uint32_t)v2 == v4;
-            *(uint32_u *)v3 = v5 ? a1->f0x8_32 : v4;
-            if ((uint32_t)v2 != v4) {
-                v2 = v5 ? v2 : (uint64_t)v4;
+            v4 = a1->f0x8_32;
+            v5 = atomic_cas32((uint64_t)v3, (uint32_t)v2, v4);
+            v6 = (uint32_t)v2 == v5;
+            if ((uint32_t)v2 != v5) {
+                v2 = v6 ? v2 : (uint64_t)v5;
             } else {
                 break;
             }

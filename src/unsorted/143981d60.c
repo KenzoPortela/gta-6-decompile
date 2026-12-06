@@ -3,12 +3,12 @@
 #include "unsorted/143981d60.h"
 #include "unsorted/1403b4de0.h"
 
-uint128_t sub_143981d60(struct s_143981d60_0 *a1, void *a2, void *a3, void *a4, uint32_t a5)
+void sub_143981d60(struct s_143981d60_0 *a1, void *a2, void *a3, void *a4, uint32_t a5)
 {
     uint32_t v1;
     v256_t v2;
     void *v3, *v14;
-    uint128_t v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v15, v16;
+    uint128_t v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v15;
 
     v1 = a5;
     v2 = *(v256_u *)a2;
@@ -30,7 +30,6 @@ uint128_t sub_143981d60(struct s_143981d60_0 *a1, void *a2, void *a3, void *a4, 
     v15 = rcpps(v13);
     *(uint128_t *)((void *)a1 + 80) = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v15, v13, u128(0xbf800000bf800000, 0xbf800000bf800000)), v15, v_fneg32x4(v15)), v_fsub32x4(*(uint128_t *)v14, *(uint128_u *)a3));
     *(uint128_t *)v14 = *(uint128_t *)a3;
-    v16 = *(uint128_t *)a4;
-    *(uint128_t *)((void *)a1 + 96) = v16;
-    return v16;
+    *(uint128_t *)((void *)a1 + 96) = *(uint128_t *)a4;
+    return;
 }

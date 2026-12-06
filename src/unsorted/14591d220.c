@@ -4,12 +4,11 @@
 #include "unsorted/1410cabd0.h"
 #include "unsorted/1415dd550.h"
 
-uint64_t sub_14591d220(void *a1, uint64_t a2, fn_t a3)
+void sub_14591d220(void *a1, uint64_t a2, fn_t a3)
 {
     uint64_t v1, v2, v3, v8, v9;
     uint16_t v4, v5;
     uint32_t v6, v7;
-    bool v10;
 
     if (a3 != NULL) {
         if (a2 == 0) {
@@ -34,9 +33,7 @@ uint64_t sub_14591d220(void *a1, uint64_t a2, fn_t a3)
         v7 = *(uint32_u *)&g_14ab83f28;
         *(uint32_u *)a1 = v7;
         v8 = ((uint64_t)v6 << 32) | v7;
-        v9 = *(uint64_u *)&g_14ab83f28;
-        v10 = v8 == v9;
-        *(uint64_u *)&g_14ab83f28 = v10 ? ((uint64_t)v7 << 32) | v2 : v9;
+        v9 = atomic_cas64((uint64_t)&g_14ab83f28, v8, ((uint64_t)v7 << 32) | v2);
     } while (v8 != v9);
-    return v10 ? v8 : v9;
+    return;
 }

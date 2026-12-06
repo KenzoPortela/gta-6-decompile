@@ -34,7 +34,7 @@ void sub_1414eb680(struct s_1414eb680_0 *a1)
     v1 = (struct s_1414eb680_32 *)a1->f0x48_64;
     sub_140309ed0(v1, a1->f0x64_32, &local_20);
     a1->f0x30_32 = (uint32_t)(local_20 == 0) + 1;
-    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(v1->f0x28_32,   &v2);
+    sub_144ed0ab0(v1->f0x28_32,   &v2);
     a1->f0x70_32 = v2;
     if (*(uint8_t *)(a1->f0x48_64 + 34) == 1) {
         sub_1414eb790(a1);
@@ -48,7 +48,7 @@ void sub_1414eb680(struct s_1414eb680_0 *a1)
     if (local_20 == 0) {
         return;
     }
-    if ((uint8_t)VCALL(a1, 17)(a1, __noarg, &local_20)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 17))(a1, __noarg, &local_20)   != 0) {
         v4 = (struct s_1414eb680_33 *)sub_145073c10();
         sub_140309ed0(a1->f0x48_64, a1->f0x64_32, &local_1c);
         sub_144166d80(v4->f0x244_32, v4->f0x248_64, local_1c, 1); return;

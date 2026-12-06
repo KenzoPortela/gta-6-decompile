@@ -12,28 +12,27 @@
 #include "unsorted/144dda430.h"
 #include "unsorted/144fbbe70.h"
 
-void class_1461d77f0::vf29()
+uint64_t class_1461d77f0::vf29()
 {
     uint32_t v1;
     struct s_1413b6dd0_33 *v2;
     uint128_t v3;
-    uint64_t v4;
     uint128_t local_28;
 
-    v1 = *(uint32_u *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
+    v1 = *(uint32_u *)(sub_144da3240(this->f0x40_64) + 156);
     v2 = (struct s_1413b6dd0_33 *)sub_144fbbe70(v1);
     if (v2 != NULL) {
-        this->f0x104_32 = (uint32_t)sub_1413b6e70(((struct class_146303640 *)(v2->f0x40_64)));
+        this->f0x104_32 = (uint32_t)sub_1413b6e70(v2->f0x40_64);
         sub_1409824a0(v2, &local_28);
-        *(uint128_t *)(((char *)((void *)this)) + 144) = local_28;
-        sub_1413b6eb0(this, ((struct s_140262ce0_32 *)(sub_1401989f0(((struct class_1462e6510 *)(sub_144da3240(((struct class_1465fb480 *)(this->f0x40_64)))))))));
-        ((void (*)(FD_ANYARGS))sub_140750dc0)(this,   &v3);
+        *(uint128_t *)((void *)this + 144) = local_28;
+        sub_1413b6eb0(this, sub_1401989f0(sub_144da3240(this->f0x40_64)));
+        sub_140750dc0(this,   &v3);
         this->f0xdc_32 = v3;
         this->f0xe0_32 = v3;
-        v4 = this->f0x48_64 + 30;
-        *(uint16_u *)v4 = *(uint16_u *)v4 | 0x200;
+        v2 = (struct s_1413b6dd0_33 *)this->f0x48_64;
+        *(uint16_u *)((void *)v2 + 30) = *(uint16_u *)((void *)v2 + 30) | 0x200;
     }
-    return;
+    return (uint64_t)v2;
 }
 
 int32_t sub_1413b6e70(struct s_1413b6e70_0 *a1)
@@ -70,7 +69,7 @@ void sub_1413b6eb0(struct s_1413b6eb0_0 *a1, struct s_1413b6eb0_1 *a2)
         a1->f0x68_64 = (uint64_t)a2;
         v1 = a2->f0xc_32;
         v2 = (struct s_144dd3550_0 *)sub_144ddb100(0);
-        sub_144dd3330(((void *)(v1)), &local_24);
+        sub_144dd3330(v1, &local_24);
         v3 = (struct s_1413b6eb0_32 *)sub_144dd3550(v2, local_24, 53);
         if (v3 != NULL) {
             a1->f0x70_64 = (uint64_t)v3;

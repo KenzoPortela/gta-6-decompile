@@ -8,7 +8,7 @@
 #include "unsorted/142c15bf0.h"
 #include "unsorted/142c15dc0.h"
 
-void sub_142c15970(uint64_t a1, uint64_t a2, uint64_t a3, float a4, uint8_t a5)
+uint64_t sub_142c15970(uint64_t a1, uint64_t a2, uint64_t a3, float a4, uint8_t a5)
 {
     uint8_t v1;
     uint32_t v2, v4;
@@ -32,6 +32,5 @@ void sub_142c15970(uint64_t a1, uint64_t a2, uint64_t a3, float a4, uint8_t a5)
     *(ptr_u *)&local_20[8] = (void *)sub_142c15bf0;
     *(ptr_u *)&local_20[16] = (void *)sub_142c15dc0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_1402e5b80(8, local_20);
-    return;
+    return sub_1402e5b80(8, local_20);
 }

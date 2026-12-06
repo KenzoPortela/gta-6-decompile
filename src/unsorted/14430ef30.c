@@ -78,7 +78,7 @@ uint64_t class_1465d3b10__vf9(uint64_t a1, struct s_14430ef30_1 *a2, uint32_t a3
         return 0;
     }
     v14 = (struct s_14430ef30_37 *)v10->f0x8_64;
-    if ((uint8_t)VCALL(v14, 5)(v14, 0xb80c9200, v9, v11)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v14, 5))(v14, 0xb80c9200, v9, v11)   == 0) {
         return 0;
     }
     v15 = (struct s_14430ef30_38 *)sub_144dd7540(v3->f0x9c_32);

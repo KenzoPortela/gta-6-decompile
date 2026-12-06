@@ -9,24 +9,28 @@
 #include "unsorted/1441d5050.h"
 #include "unsorted/145801390.h"
 
-void sub_14593a400(struct s_14593a400_0 *a1, uint64_t a2)
+int32_t sub_14593a400(struct s_14593a400_0 *a1, uint64_t a2)
 {
     uint32_t v1;
+    uint64_t v2;
 
     v1 = a1->f0x0_32;
     if ((uint8_t)sub_145801390(v1) != 0) {
-        sub_143ebebf0(a1);
+        v2 = sub_143ebebf0(a1);
         a1->f0x2701_8 = a1->f0x2701_8 | 1;
-    } else if ((uint8_t)sub_140688e20(v1) != 0) {
-        sub_1441d5050((void *)a1 + 8, a2);
-        sub_14593a480((void *)a1 + 8144);
-        a1->f0x0_32 = 6;
-    } else if (v1 != 6) {
-        a1->f0x0_32 = 6;
-        sub_141499910((void *)a1 + 8, a2);
-        sub_14593a480((void *)a1 + 8144); return;
+    } else {
+        v2 = sub_140688e20(v1);
+        if ((uint8_t)v2 != 0) {
+            sub_1441d5050((void *)a1 + 8, a2);
+            v2 = sub_14593a480((void *)a1 + 8144);
+            a1->f0x0_32 = 6;
+        } else if (v1 != 6) {
+            a1->f0x0_32 = 6;
+            sub_141499910((void *)a1 + 8, a2);
+            return sub_14593a480((void *)a1 + 8144);
+        }
     }
-    return;
+    return v2;
 }
 
 int32_t sub_14593a480(void *a1)

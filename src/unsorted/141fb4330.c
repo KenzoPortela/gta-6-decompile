@@ -7,7 +7,7 @@
 #include "unsorted/144d9dcb0.h"
 #include "unsorted/144dbce00.h"
 
-int32_t sub_141fb4330(struct s_141fb4330_0 *a1, uint64_t a2, uint32_t a3, struct s_141fb4330_3 *a4)
+void sub_141fb4330(struct s_141fb4330_0 *a1, uint64_t a2, uint32_t a3, struct s_141fb4330_3 *a4)
 {
     struct s_141fb4330_32 *v1, *v4, *v11, *v15;
     uint64_t v2, v3, v5, v6, v7, v8, v9, v10;
@@ -65,5 +65,5 @@ int32_t sub_141fb4330(struct s_141fb4330_0 *a1, uint64_t a2, uint32_t a3, struct
     v18 = lshr32((uint32_t)v15->f0x38_16, v16);
     *(float_u *)(a2 + v9) = 1.0f / (float)(int32_t)(v18 + (v18 == 0));
     *(float_u *)(a2 + v10) = 1.0f / (float)(int32_t)(v17 + (v17 == 0));
-    return v10;
+    return;
 }

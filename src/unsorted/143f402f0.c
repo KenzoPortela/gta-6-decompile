@@ -11,8 +11,8 @@ void sub_143f402f0(struct s_143f402f0_0 *a1)
     struct s_143f402f0_34 *v2;
     uint64_t v3;
     struct s_143f402f0_35 *v4;
-    void *v5, *v7, *v8;
-    uint32_t v6;
+    void *v5, *v8, *v10;
+    uint32_t v6, v7, v9, v11;
 
     if ((int32_t)a1->f0x4_32 < 260) {
         return;
@@ -34,7 +34,7 @@ void sub_143f402f0(struct s_143f402f0_0 *a1)
             v6 = *(uint32_u *)v5;
             *(uint32_u *)v5 = v6 & 0xfffffffe;
             if (v6 & 1) {
-                v4->f0x20_32 = v4->f0x20_32 - 1;
+                v7 = atomic_add32((uint64_t)&v4->f0x20_32, 0xffffffff);
                 sub_144e98dd0(v4, 0, 0);
             }
         continue_b6:
@@ -45,10 +45,10 @@ void sub_143f402f0(struct s_143f402f0_0 *a1)
             return;
         }
     }
-    v7 = (void *)v2->f0x10_64;
-    *(uint32_u *)v7 = *(uint32_u *)v7 | 1;
-    sub_144e98dd0(v2, 0, 2);
     v8 = (void *)v2->f0x10_64;
-    *(uint32_u *)v8 = *(uint32_u *)v8 & 0xfffffffe;
+    v9 = atomic_or32((uint64_t)v8, 1);
+    sub_144e98dd0(v2, 0, 2);
+    v10 = (void *)v2->f0x10_64;
+    v11 = atomic_and32((uint64_t)v10, 0xfffffffe);
     return;
 }

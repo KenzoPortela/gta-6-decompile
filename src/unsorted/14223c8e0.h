@@ -26,7 +26,7 @@ extern uint8_t g_147453bc0[];
 
 void sub_14223c8e0(void);
 void sub_14223c950(void);
-void sub_14223c9a0(struct s_142213a00_0 *a1);
+uint64_t sub_14223c9a0(struct s_142213a00_0 *a1);
 int32_t sub_14223c9b0(void);
 void sub_14223cac0(uint32_t a1);
 void sub_14223cb30(struct s_14223cb30_0 *a1, uint32_t a2, struct s_14223cb30_2 *a3, uint64_t a4);

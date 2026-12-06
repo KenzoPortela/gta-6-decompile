@@ -7,9 +7,9 @@
 
 float sub_143ef6350(struct s_143ef6350_0 *a1)
 {
-    float v1, v3, v4, v5, v6, v7, v8, v9, v10, v12;
+    float v1, v3, v4, v5, v6, v7, v8, v9, v10, v11, v13;
     struct s_143ef6350_32 *v2;
-    uint128_t v11;
+    uint128_t v12;
 
     v1 = a1->f0xc_f32;
     v2 = (struct s_143ef6350_32 *)a1->f0x18_64;
@@ -36,27 +36,29 @@ float sub_143ef6350(struct s_143ef6350_0 *a1)
                 return as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)!(v5 <= v4), (uint128_t)as_u32(v10 + 1.0f), (uint128_t)as_u32(v10))) * (as_f32(as_u32(v1) & 0x7fffffff) * (1.0f - v9));
             }
         }
+        v11 = (as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)!(v5 <= v4), (uint128_t)as_u32(v5), (uint128_t)as_u32(v5 + 1.0f))) + v4) * 0.5f;
         if (!(v4 >= v5)) {
-            v11 = (uint128_t)as_u32(v3);
+            v12 = (uint128_t)as_u32(v3);
         } else {
-            v11 = (uint128_t)as_u32(v3 + 1.0f);
+            v12 = (uint128_t)as_u32(v3 + 1.0f);
         }
-        v9 = as_f32((uint32_t)-(int32_t)(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)!(v3 < v5), (uint128_t)as_u32(v3), v11)) < (as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)!(v5 <= v4), (uint128_t)as_u32(v5), (uint128_t)as_u32(v5 + 1.0f))) + v4) * 0.5f) & 0x3f800000);
+        v9 = as_f32((uint32_t)-(int32_t)(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)!(v3 < v5), (uint128_t)as_u32(v3), v12)) < v11) & 0x3f800000);
     } else if (v5 > v3) {
         v9 = 0.0f;
     } else {
-        v12 = v4 - v5;
-        v9 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v4 < v3), 0x3f800000, v_select32x4((uint128_t)(uint32_t)-(int32_t)(v12 == 0.0f), 0x3f800000, (uint128_t)as_u32((v3 - v5) / v12))));
+        v13 = v4 - v5;
+        v9 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v4 < v3), 0x3f800000, v_select32x4((uint128_t)(uint32_t)-(int32_t)(v13 == 0.0f), 0x3f800000, (uint128_t)as_u32((v3 - v5) / v13))));
     }
     v10 = v4 - v5;
     return as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)!(v5 <= v4), (uint128_t)as_u32(v10 + 1.0f), (uint128_t)as_u32(v10))) * (as_f32(as_u32(v1) & 0x7fffffff) * (1.0f - v9));
 }
 
-void sub_143ef64c0(struct s_143ef64c0_0 *a1)
+void *sub_143ef64c0(struct s_143ef64c0_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_143ef64c0_32 *v2;
     uint128_t v5;
+    void *v6;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -72,6 +74,7 @@ void sub_143ef64c0(struct s_143ef64c0_0 *a1)
     }
     v5 = sub_143ef6350(v2->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v5;
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint32_u *)v6 = v5;
+    return v6;
 }

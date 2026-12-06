@@ -9,7 +9,7 @@ int8_t sub_143df8650(void *a1, uint64_t a2)
     return ((uint32_t)*(uint8_t *)(a1 + ((int32_t)((int32_t)a2 > -1 ? (uint32_t)a2 : (uint32_t)(a2 + 7)) >> 3) + 40) >> ((uint32_t)a2 & 7)) & 1;
 }
 
-void sub_143df8670(struct s_143df8670_0 *a1)
+int8_t sub_143df8670(struct s_143df8670_0 *a1)
 {
     struct s_143df8670_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -31,5 +31,5 @@ void sub_143df8670(struct s_143df8670_0 *a1)
     }
     v6 = sub_143df8650(v3->f0x10_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }

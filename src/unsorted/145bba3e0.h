@@ -112,7 +112,7 @@ struct s_145bba5c0_0 *sub_145bba5c0(struct s_145bba5c0_0 *a1, struct s_145bba5c0
 void sub_145bba610(struct s_145bba610_0 *a1, struct s_145bba610_1 *a2);
 uint64_t sub_145bba6b0(struct s_145bba6b0_0 *a1);
 struct s_145bba760_0 *sub_145bba760(struct s_145bba760_0 *a1);
-void sub_145bba8e0(struct s_145bba8e0_0 *a1);
+int8_t sub_145bba8e0(struct s_145bba8e0_0 *a1);
 void sub_145bbab60(struct s_145bbab60_0 *a1, struct s_145bbab60_1 *a2);
 
 #ifdef __cplusplus

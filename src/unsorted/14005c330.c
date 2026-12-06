@@ -17,9 +17,8 @@ uint64_t sub_14005c330(void *a1)
             if ((uint8_t)v1 != 0) break;
             v1 = local_20;
         } else {
-            v2 = *(uint64_u *)a1;
+            v2 = atomic_cas64((uint64_t)a1, (uint64_t)v1, (uint64_t)(v1 + 4294967296));
             v3 = v1 == v2;
-            *(uint64_u *)a1 = v3 ? v1 + 4294967296 : v2;
             v1 = v3 ? v1 : v2;
             if (local_20 == (uint64_t)v1) break;
             local_20 = v1;

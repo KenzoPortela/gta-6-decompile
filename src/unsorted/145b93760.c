@@ -8,11 +8,11 @@
 #include "unsorted/144ec11e0.h"
 #include "unsorted/145b3c270.h"
 
-uint64_t sub_145b93760(void)
+void sub_145b93760(void)
 {
     uint32_t v1;
-    uint64_t v2, v3;
-    v256_t v4;
+    uint64_t v2;
+    v256_t v3;
     uint128_t local_c8;
     uint32_t local_ac;
     uint32_t local_a8;
@@ -34,14 +34,13 @@ uint64_t sub_145b93760(void)
     local_ac = 0xea0151dc;
     sub_145b3c4b0(&g_1492e0fd8, local_90, &local_ac);
     v1 = *(uint32_u *)&local_90[12];
-    v2 = v1 & 0xf;
-    v3 = (uint64_t)(v1 >> 4) * 1168 + *(uint64_u *)local_90 + v2 * 72;
-    *(uint32_u *)(v3 + 24) = *(uint32_u *)local_78;
-    *(uint32_u *)(v3 + 28) = *(uint32_u *)&local_78[4];
-    *(uint32_u *)(v3 + 32) = *(uint32_u *)&local_78[8];
-    *(uint32_u *)(v3 + 36) = *(uint32_u *)&local_78[12];
-    v4 = *(v256_u *)&local_78[25];
-    *(v256_u *)(v3 + 40) = *(v256_u *)&local_78[16];
-    *(v256_u *)(v3 + 49) = v4;
-    return v2 * 9;
+    v2 = (uint64_t)(v1 >> 4) * 1168 + *(uint64_u *)local_90 + (uint64_t)(v1 & 0xf) * 72;
+    *(uint32_u *)(v2 + 24) = *(uint32_u *)local_78;
+    *(uint32_u *)(v2 + 28) = *(uint32_u *)&local_78[4];
+    *(uint32_u *)(v2 + 32) = *(uint32_u *)&local_78[8];
+    *(uint32_u *)(v2 + 36) = *(uint32_u *)&local_78[12];
+    v3 = *(v256_u *)&local_78[25];
+    *(v256_u *)(v2 + 40) = *(v256_u *)&local_78[16];
+    *(v256_u *)(v2 + 49) = v3;
+    return;
 }

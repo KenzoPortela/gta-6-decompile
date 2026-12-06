@@ -21,7 +21,7 @@ void sub_144ed8ae0(void *a1)
 
 int32_t sub_144ed8b00(void)
 {
-    uint32_t v1, v2, v3;
+    uint32_t v1, v2, v3, v4, v5;
 
     sub_144ed8b60();
     for (;;) {
@@ -30,10 +30,10 @@ int32_t sub_144ed8b00(void)
             v2 = 0xffffffff;
             break;
         }
-        v3 = *(uint32_u *)&g_149aeb6d0;
-        *(uint32_u *)&g_149aeb6d0 = v1 == v3 ? (uint32_t)*(uint16_u *)(g_149aeb6d8 + ((uint64_t)v1 << 1)) : v3;
-        if (v1 == v3) {
-            *(uint32_u *)&g_149aeb6d4 = *(uint32_u *)&g_149aeb6d4 + 1;
+        v3 = *(uint16_u *)(g_149aeb6d8 + ((uint64_t)v1 << 1));
+        v4 = atomic_cas32((uint64_t)&g_149aeb6d0, v1, v3);
+        if (v1 == v4) {
+            v5 = atomic_add32((uint64_t)&g_149aeb6d4, 1);
             mfence();
             sub_144fb9ae0(v1);
             v2 = v1;

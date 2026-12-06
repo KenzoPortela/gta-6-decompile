@@ -12,7 +12,7 @@
 #include "unsorted/143691ea0.h"
 #include "unsorted/1459c4e80.h"
 
-void sub_145ad0410(void *a1)
+int8_t sub_145ad0410(void *a1)
 {
     *(uint8_t *)&g_149e24f98 = 1;
     sub_141d2da10(*(uint64_u *)&g_149e24fa0, *(uint16_u *)&g_149e24faa);
@@ -22,10 +22,10 @@ void sub_145ad0410(void *a1)
     sub_141d2d9c0(*(uint64_u *)&g_149e24fb8, *(uint16_u *)&g_149e24fc2);
     *(uint64_u *)&g_149e24fb8 = 0;
     *(uint32_u *)&g_149e24fc0 = 0;
-    sub_145ad0480(a1); return;
+    return sub_145ad0480(a1);
 }
 
-void sub_145ad0480(void *a1)
+int8_t sub_145ad0480(void *a1)
 {
     uint8_t local_a8[9];
     uint8_t local_90[127];
@@ -36,8 +36,7 @@ void sub_145ad0480(void *a1)
     *(uint64_u *)&local_90[8] = 0;
     *(uint32_u *)&local_90[120] = 0;
     *(uint32_u *)&local_90[123] = 0;
-    sub_141621a70(local_a8, a1, "zmt", local_90);
-    return;
+    return sub_141621a70(local_a8, a1, "zmt", local_90);
 }
 
 void sub_145ad04e0(struct s_145ad04e0_0 *a1)

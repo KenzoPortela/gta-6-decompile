@@ -10,7 +10,7 @@ uint64_t class_146514960::vf17()
     struct s_145140840_32 *v1;
     uint64_t v2;
 
-    v1 = (struct s_145140840_32 *)sub_1451407e0(((struct s_14046ac00_0 *)(((char *)((void *)this)) + 24)));
+    v1 = (struct s_145140840_32 *)sub_1451407e0((void *)this + 24);
     if (v1 == NULL) {
         v2 = 0;
     } else {

@@ -59,7 +59,7 @@
 #include "unsorted/145d40440.h"
 #include "unsorted/145d40460.h"
 
-void sub_145b225b0(void)
+int32_t sub_145b225b0(void)
 {
     uint64_t v1;
 
@@ -178,5 +178,5 @@ void sub_145b225b0(void)
     *(uint32_u *)&g_148012a30 = 0xbf800000;
     *(uint32_u *)&g_148012a40 = 0xbf800000;
     sub_145b22d80();
-    atexit(sub_143210e90); return;
+    return atexit(sub_143210e90);
 }

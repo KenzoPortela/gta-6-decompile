@@ -53,7 +53,7 @@ int32_t sub_140577ba0(struct s_140577ba0_0 *a1)
                 v6 = (void *)v5->f0x18_64;
                 if (v6 != NULL) {
                     local_28 = *(uint128_t *)((void *)a1 + 208);
-                    if ((uint8_t)VCALL(v6, 22)(v6, &local_28)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 22))(v6, &local_28)   != 0) {
                         return 26;
                     }
                 }

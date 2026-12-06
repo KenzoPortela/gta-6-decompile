@@ -8,11 +8,13 @@ struct s_1454d8120_0 *sub_1454d8120(struct s_1454d8120_0 *a1, uint128_t a2)
 {
     uint16_t v1;
     float v2;
+    bool v3;
 
     v1 = a1->f0x21c_16;
     if (v1 != 0xffff) {
         v2 = a1->f0x144_f32;
-        if (f32_lessgreater(v2, as_f32((uint32_t)a2)) || f32_unordered(v2, as_f32((uint32_t)a2))) {
+        v3 = f32_unordered(v2, as_f32((uint32_t)a2));
+        if (f32_lessgreater(v2, as_f32((uint32_t)a2)) || v3) {
             a1->f0x144_32 = a2;
             return sub_144e52ef0(v1, 0x31ff1bc8, a2);
         }

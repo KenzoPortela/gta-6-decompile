@@ -9,11 +9,11 @@
 
 struct class_1463c1d30 *class_1463c1d30::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_1463c1d30_vtbl *)((void *)&g_1463c1d30));
-    sub_1458c0220(((struct s_1458665f0_0 *)(((char *)((void *)this)) + 16)));
+    this->vt = (void *)&g_1463c1d30;
+    sub_1458c0220((void *)this + 16);
     ((struct class_146727710 *)((struct class_146727710 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 32);
     }
     return this;
 }

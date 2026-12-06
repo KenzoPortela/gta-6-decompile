@@ -7,10 +7,10 @@
 
 int32_t sub_144aaec60(uint64_t a1)
 {
-    uint32_t v1, v3, v4;
+    uint32_t v1, v3, v5;
     void *v2;
-    uint64_t v5;
-    struct s_144aaec60_32 *v6;
+    uint64_t v4, v6;
+    struct s_144aaec60_32 *v7;
     uint8_t local_18[16];
 
     if (a1 == 0) {
@@ -23,16 +23,17 @@ int32_t sub_144aaec60(uint64_t a1)
         if (v3 == 0) {
             v1 = 0;
         } else {
-            v4 = *(uint32_u *)&g_14abbef44 - 1;
-            v5 = 0;
+            v4 = (uint64_t)v3 << 3;
+            v5 = *(uint32_u *)&g_14abbef44 - 1;
+            v6 = 0;
             v1 = 0;
             do {
-                v6 = *(ptr_u *)(v2 + v5);
-                if (v6->f0x110_32 == v4) {
-                    v1 = v1 + v6->f0x1f0_32;
+                v7 = *(ptr_u *)(v2 + v6);
+                if (v7->f0x110_32 == v5) {
+                    v1 = v1 + v7->f0x1f0_32;
                 }
-                v5 = v5 + 8;
-            } while ((uint64_t)v3 << 3 != v5);
+                v6 = v6 + 8;
+            } while (v4 != v6);
         }
         if (v2 != NULL) {
             sub_144d9c130(v2);

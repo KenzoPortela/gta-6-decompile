@@ -39,10 +39,10 @@ struct s_1410c18f0_0;
 
 extern uint8_t g_149c377b0[];
 
-void sub_1410c1730(void);
+uint64_t sub_1410c1730(void);
 void sub_1410c17a0(void);
 void sub_1410c1840(uint8_t a1, uint8_t a2);
-void sub_1410c18f0(struct s_1410c18f0_0 *a1);
+uint64_t sub_1410c18f0(struct s_1410c18f0_0 *a1);
 
 #ifdef __cplusplus
 }

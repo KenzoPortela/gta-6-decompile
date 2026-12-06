@@ -57,7 +57,8 @@ void sub_143770490(struct s_143770490_0 *a1, uint64_t a2, uint8_t a3)
         v12 = *(ptr_u *)&g_14abb6918;
         v13 = v11 & 0x1ffff;
         v14 = *(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2));
-        if ((~v14 & v12->f0x30_32) != 0 || (v14 & 0x7fe0000) != (v11 & 0xfffe0000) || v13 * v12->f0x8_32 + v12->f0x0_64 != a2) goto continue_b12;
+        if ((~v14 & v12->f0x30_32) != 0) goto continue_b12;
+        if ((v14 & 0x7fe0000) != (v11 & 0xfffe0000) || v13 * v12->f0x8_32 + v12->f0x0_64 != a2) goto continue_b12;
         a1->f0x1_8 = a1->f0x1_8 + 1;
         v15 = (struct s_143770490_32 *)a1->f0xd0_64;
         if (v15->f0x30_8 != 3) goto continue_b12;

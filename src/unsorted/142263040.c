@@ -57,7 +57,7 @@ void sub_1422630b0(struct s_1422630b0_0 *a1)
         v3 = (void *)a1 + 52;
         v4 = sub_1459a9de0(v3);
         sub_1414e7eb0(local_128, 256, sub_140f83c30(v3), v4, 0, &g_14678d1bb);
-        sub_14599a510(v2, &local_12c, local_128);
+        sub_14599a510(v2, &local_12c);
         v5 = local_12c;
         a1->f0x54_32 = v5;
         if ((~v5 & 0x3fffff) != 0) {

@@ -9,7 +9,7 @@ uint64_t sub_143225300(struct s_143225300_0 *a1)
 
     v1 = (void *)a1->f0x2d0_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 1)(v1, 0x7fcbdb51)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x7fcbdb51)   != 0) {
             return a1->f0x2d0_64;
         }
     }

@@ -8,11 +8,11 @@
 #include "unsorted/141a1b690.h"
 #include "unsorted/145282af0.h"
 
-void sub_1421557e0(uint64_t a1, uint64_t a2, struct s_1421557e0_2 *a3, struct s_1421557e0_3 *a4)
+uint64_t sub_1421557e0(uint64_t a1, uint64_t a2, struct s_1421557e0_2 *a3, struct s_1421557e0_3 *a4)
 {
     struct s_1421557e0_32 *v1;
     uint64_t v2;
-    uint32_t v3, v4;
+    uint32_t v3, v4, v5;
 
     v1 = (struct s_1421557e0_32 *)a3->f0x10_64;
     v1->f0x18_32 = v1->f0x18_32 + 1;
@@ -25,12 +25,13 @@ void sub_1421557e0(uint64_t a1, uint64_t a2, struct s_1421557e0_2 *a3, struct s_
             sub_145282af0(a4);
         }
     }
-    a4->f0x0_32 = (a4->f0x0_32 & 0xffffffe0) | 2;
+    v4 = (a4->f0x0_32 & 0xffffffe0) | 2;
+    a4->f0x0_32 = v4;
     a4->f0x10_32 = v2;
-    v4 = v1->f0x18_32;
-    v1->f0x18_32 = v4 - 1;
-    if (v4 == 1) {
-        sub_140d0a190(v1, __noarg); return;
+    v5 = v1->f0x18_32;
+    v1->f0x18_32 = v5 - 1;
+    if (v5 == 1) {
+        return sub_140d0a190(v1, __noarg);
     }
-    return;
+    return v4;
 }

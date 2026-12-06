@@ -56,13 +56,13 @@ void sub_144efcc30(struct s_144efcc30_0 *a1)
     if ((uint8_t)(v7 - 12) < 3) {
         v8 = ((uint8_t)v5 ^ 1) & (((*(uint8_t *)(v2 + 49) & 0x41) | (*(uint8_t *)(v2 + 54) & 6)) == 0);
     } else {
-        if (v7 <= 6) goto L_144efccef;
+        if (v7 <= 6) goto L_b9;
         v8 = 0;
     }
     if ((uint8_t)(v7 - 7) >= 2 && v8 == 0) {
         return;
     }
-L_144efccef:
+L_b9:
     v9 = (struct s_144efcc30_34 *)sub_144db7a10(v3);
     if (v9 == NULL) {
         return;

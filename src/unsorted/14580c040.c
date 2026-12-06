@@ -60,7 +60,7 @@ void sub_14580c040(void *a1, struct s_14580c040_1 *a2, uint8_t a3)
             v15 = (struct s_14580c040_33 *)sub_144e2c880(v14);
             v16 = v15->f0x10_32;
             local_78 = *(uint128_t *)v15;
-            ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_78, v16, 1,   &v17);
+            sub_144edcc50(&local_78, v16, 1,   &v17);
             v11 = cosf(v17);
             v12 = as_u128(sinf(v17)) ^ u128(0x8000000080000000, 0x8000000080000000);
             v13 = v_shuffle32x4(v_shuffle32x4(v12, v11, 0, 4, -1, -1), v12, 0, 1, -1, 4);

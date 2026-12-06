@@ -37,7 +37,7 @@ void sub_1409df750(struct s_1409df750_0 *a1)
         if (v3 != NULL) {
             VCALL(v3, 0)(v3, 1);
         }
-        sub_144d9c130(v2);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 104);
     }
     sub_140004b40(&g_1479f6d50);
     sub_144ea5b80(&g_1478f6a10, a1);

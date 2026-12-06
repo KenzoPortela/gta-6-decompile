@@ -2,13 +2,14 @@
 #include "imports.h"
 #include "unsorted/143a126e0.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140494690.h"
 #include "unsorted/140f48180.h"
 #include "unsorted/1413dfc00.h"
 #include "unsorted/141761e50.h"
 #include "unsorted/1453d5400.h"
 #include "unsorted/1453d5450.h"
 
-void sub_143a126e0(void)
+struct s_1453d5400_16 *sub_143a126e0(void)
 {
     uint32_t v1, v2, v3, v5, v8, v9, v11;
     uint64_t v4, v6;
@@ -27,11 +28,9 @@ void sub_143a126e0(void)
     *(v256_u *)&local_1b8[68] = v256(0, 0, 0, 0);
     *(uint8_t *)&local_1b8[112] = 0;
     v1 = *(uint32_u *)&g_14abb3364;
-    v2 = *(uint32_u *)&g_14abb6368;
-    *(uint32_u *)&g_14abb6368 = v2 + 1;
+    v2 = atomic_add32((uint64_t)&g_14abb6368, 1);
     if (v2 >= v1) {
-        sub_1453d5400();
-        return;
+        return (struct s_1453d5400_16 *)sub_1453d5400();
     }
     v3 = v2;
     do {
@@ -50,10 +49,8 @@ void sub_143a126e0(void)
             sub_141761e50(v10 + (uint32_t)v6 * v7->f0x8_32, (void *)&g_14abb3368 + v4, local_1b8);
         }
     continue_b8:
-        v11 = *(uint32_u *)&g_14abb6368;
-        *(uint32_u *)&g_14abb6368 = v11 + 1;
+        v11 = atomic_add32((uint64_t)&g_14abb6368, 1);
         v3 = v11;
     } while (v3 < v1);
-    sub_1453d5400();
-    return;
+    return (struct s_1453d5400_16 *)sub_1453d5400();
 }

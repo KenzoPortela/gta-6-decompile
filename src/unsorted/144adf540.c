@@ -8,7 +8,7 @@
 int8_t sub_144adf540(void)
 {
     uint64_t v1, v3;
-    uint32_t v2, v4;
+    uint32_t v2, v4, v7;
     bool v5;
     uint8_t v6;
 
@@ -18,12 +18,11 @@ int8_t sub_144adf540(void)
         v3 = v2;
         for (;;) {
             if ((int32_t)v3 > 0) goto continue_144adf570;
-            v4 = *(uint32_u *)&g_14a9246f0;
+            v4 = atomic_cas32((uint64_t)&g_14a9246f0, (uint32_t)v3, (uint32_t)(v3 - 1));
             v5 = (uint32_t)v3 == v4;
-            *(uint32_u *)&g_14a9246f0 = v5 ? (uint32_t)(v3 - 1) : v4;
             if (v5) {
                 v6 = *(uint8_t *)&g_14a924820;
-                *(uint32_u *)&g_14a9246f0 = *(uint32_u *)&g_14a9246f0 + 1;
+                v7 = atomic_add32((uint64_t)&g_14a9246f0, 1);
                 break;
             }
         continue_144adf570:

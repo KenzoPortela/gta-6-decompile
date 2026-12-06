@@ -5,7 +5,7 @@
 #include "unsorted/142125510.h"
 #include "unsorted/1443657e0.h"
 
-void sub_144365970(uint32_t a1, void *a2)
+uint64_t sub_144365970(uint32_t a1, void *a2)
 {
     struct s_142125510_0 *v1;
     uint128_t local_18;
@@ -13,7 +13,7 @@ void sub_144365970(uint32_t a1, void *a2)
     v1 = (struct s_142125510_0 *)sub_1443657e0(a1);
     if (v1 != NULL) {
         local_18 = *(uint128_t *)a2;
-        sub_142125510(v1, &local_18);
+        v1 = (struct s_142125510_0 *)sub_142125510(v1, &local_18);
     }
-    return;
+    return (uint64_t)v1;
 }

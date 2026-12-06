@@ -7,7 +7,7 @@
 #include "unsorted/145a5b320.h"
 #include "unsorted/145cefa40.h"
 
-void sub_145ec3230(void)
+uint64_t sub_145ec3230(void)
 {
     v256_t v1, v2, v4, v5, v6;
     uint64_t v3;
@@ -49,5 +49,5 @@ void sub_145ec3230(void)
     *(v256_t *)&g_147bdd360 = v5;
     *(v256_t *)&g_147bdd340 = v6;
     *(v256_t *)&g_147bdd380 = *(v256_t *)&g_146165fe0;
-    return;
+    return (uint64_t)&g_147bdd300;
 }

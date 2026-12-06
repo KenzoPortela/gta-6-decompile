@@ -15,7 +15,7 @@ uint128_t sub_1413b63b0(struct s_1413b63b0_0 *a1)
     } else {
         v3 = a1->f0x428_f32;
         if (!(v3 >= 0.0f)) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_1411607c0)(a1->f0x10_64, a1->f0x238_64);
+            return sub_1411607c0(a1->f0x10_64, a1->f0x238_64);
         }
         v2 = (uint128_t)as_u32(v3);
     }

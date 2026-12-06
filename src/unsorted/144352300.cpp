@@ -18,14 +18,14 @@ void sub_144352300(uint64_t a1, struct s_144352300_1 *a2)
         v3 = (uint64_t)v2 * 48;
         do {
             VCALL(v1, 0)(v1, 0);
-            v1 = ((char *)(v1)) + 48;
+            v1 = v1 + 48;
             v3 = v3 - 48;
         } while (v3 != 0);
         v1 = (void *)a2->f0x18_64;
     }
     a2->f0x14_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     a2->f0x10_32 = 0;
     a2->f0x18_64 = 0;
@@ -35,14 +35,14 @@ void sub_144352300(uint64_t a1, struct s_144352300_1 *a2)
         v6 = (uint64_t)v5 << 6;
         do {
             VCALL(v4, 0)(v4, 0);
-            v4 = ((char *)(v4)) + 64;
+            v4 = v4 + 64;
             v6 = v6 - 64;
         } while (v6 != 0);
         v4 = (void *)a2->f0x8_64;
     }
     a2->f0x4_32 = 0;
     if (v4 != NULL) {
-        sub_144d9c130(((uint64_t)(v4)));
+        sub_144d9c130(v4);
     }
     a2->f0x0_32 = 0;
     a2->f0x8_64 = 0;

@@ -20,9 +20,9 @@ int8_t class_1464f8990::vf4(struct s_14004dc20_0 *a2)
     uint64_t v4, v6;
     float v5, v13;
     uint128_t v7, v8, v9, v10;
-    bool v11;
+    bool v11, v14;
     uint32_t v12;
-    struct s_142046c30_35 *v14;
+    struct s_142046c30_35 *v15;
     uint8_t local_68[16];
     uint128_t local_58;
 
@@ -44,10 +44,10 @@ int8_t class_1464f8990::vf4(struct s_14004dc20_0 *a2)
     }
     v5 = this->f0x14_f32;
     if (v5 != 0.0f) {
-        ((uint64_t (*)(FD_ANYARGS))sub_14096fdb0)(v2, &local_58, local_68, (uint32_t)v4,   &v6);
-        v7 = *(uint128_t *)(((char *)((void *)v2)) + 112);
+        sub_14096fdb0(v2, &local_58, local_68, (uint32_t)v4,   &v6);
+        v7 = *(uint128_t *)((void *)v2 + 112);
         v8 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v7, v7, 4, 12, 5, 13, 6, 14, 7, 15), 16));
-        v9 = v_shuffle32x4(v_fmul32x4(v_fadd32x4(v_fmuladd32x4(v_fneg32x4(v_shuffle64x2(v8, v8, 1, 3)), 0x4200000042000000, v_fneg32x4(v7)), local_58), *(uint128_u *)(((char *)((void *)v2)) + 64)), 0, 0, 1, 2, 7);
+        v9 = v_shuffle32x4(v_fmul32x4(v_fadd32x4(v_fmuladd32x4(v_fneg32x4(v_shuffle64x2(v8, v8, 1, 3)), 0x4200000042000000, v_fneg32x4(v7)), local_58), *(uint128_u *)((void *)v2 + 64)), 0, 0, 1, 2, 7);
         v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
         v11 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7))) >= 0.0f;
         if (!(v11 ^ !(this->f0x14_f32 > 0.0f))) {
@@ -58,14 +58,15 @@ int8_t class_1464f8990::vf4(struct s_14004dc20_0 *a2)
         v12 = v4;
     }
     v13 = this->f0x18_f32;
-    if (v13 == 0.0f) {
+    v14 = f32_unordered(v13, 0.0f);
+    if (!f32_lessgreater(v13, 0.0f) && !v14) {
         return 1;
     }
-    v14 = (struct s_142046c30_35 *)sub_145305110(v3->f0x8_64, (uint32_t)v4);
-    if (v14 == NULL) {
+    v15 = (struct s_142046c30_35 *)sub_145305110(v3->f0x8_64, (uint32_t)v4);
+    if (v15 == NULL) {
         v12 = 0;
     } else {
-        v12 = v14->f0x30_32 & 1;
+        v12 = v15->f0x30_32 & 1;
     }
     if (v12 != (0.0f > v13)) {
         return 0;

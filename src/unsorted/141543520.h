@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_141543c00_32 s_1400016d0_33
 #define s_141543d40_32 s_1400b2bd0_32
-#define s_141543d40_33 s_1400b2cf0_1
+#define s_141543d40_33 s_1400b2bd0_32
 #define s_141543d40_0 s_1400b3550_1
 #define s_1415436e0_0 s_1403bee70_0
 #define s_141543600_0 s_141543530_32
@@ -97,7 +97,7 @@ int8_t sub_141543520(void *a1);
 int8_t sub_141543530(struct s_141543530_0 *a1);
 void sub_141543600(struct s_141543600_0 *a1);
 void sub_141543650(struct s_141543660_0 *a1, void *a2);
-void *sub_141543660(struct s_141543660_0 *a1, void *a2, void *a3);
+void sub_141543660(struct s_141543660_0 *a1, void *a2, void *a3);
 int32_t sub_1415436e0(struct s_1415436e0_0 *a1, struct s_1415436e0_1 *a2);
 int32_t sub_141543c00(struct s_141543c00_0 *a1, struct s_141543c00_1 *a2);
 uint64_t sub_141543d40(struct s_141543d40_0 *a1, int32_t a2);

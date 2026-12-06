@@ -23,7 +23,7 @@ int8_t class_146611c90::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = sub_14320b100(v1, &local_58, local_28);
         if ((uint8_t)v2 != 0) {
-            local_48 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+            local_48 = *(uint128_t *)((void *)v1 + 112);
             sub_144dc3790(&local_48, &local_38);
             v3 = this->f0x14_f32;
             v4 = v_fsub32x4(local_58, local_38);

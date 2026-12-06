@@ -6,8 +6,8 @@
 
 void sub_141e0e0a0(struct s_141e0e0a0_0 *a1, uint32_t a2, uint32_t a3)
 {
-    void *v1, *v6, *v7, *v9, *v10;
-    uint64_t v2, v3, v4, v5, v8, v11, v12, v14, v16, v17;
+    void *v1, *v6, *v7, *v9, *v10, *v17;
+    uint64_t v2, v3, v4, v5, v8, v11, v12, v14, v16, v18, v19;
     struct s_141e0e0a0_32 *v13;
     uint16_t v15;
     uint64_t local_60;
@@ -61,14 +61,16 @@ void sub_141e0e0a0(struct s_141e0e0a0_0 *a1, uint32_t a2, uint32_t a3)
     }
     v15 = a1->f0xa_16;
     if (v15 != 0) {
-        v16 = 0;
+        v16 = (uint64_t)v15 * 112;
+        v17 = v1 + 23;
+        v18 = 0;
         for (;;) {
-            v17 = *(uint64_u *)(v1 + v16 + 104);
-            if (v17 != 0) {
-                ((fn_t)v17)(((uint64_t)v1 + 23 + v16) & 0xfffffffffffffff0);
+            v19 = *(uint64_u *)(v1 + v18 + 104);
+            if (v19 != 0) {
+                ((fn_t)v19)(((uint64_t)v17 + v18) & 0xfffffffffffffff0);
             }
-            v16 = v16 + 112;
-            if ((uint64_t)v15 * 112 == v16) break;
+            v18 = v18 + 112;
+            if (v16 == v18) break;
         }
     }
     if (v1 != NULL) {

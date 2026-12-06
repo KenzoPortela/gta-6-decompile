@@ -35,7 +35,7 @@ uint64_t sub_14067e530(void)
     float v4, v5;
 
     v1 = sub_145097540(7);
-    v2 = sub_140075140();
+    v2 = ((int8_t (*)(FD_ANYARGS))sub_140075140)(7);
     if ((uint8_t)v2 == 0) {
         return v1;
     }

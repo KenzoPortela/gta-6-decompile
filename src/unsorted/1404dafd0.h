@@ -7,7 +7,7 @@ extern "C" {
 #define s_1404dafd0_33 s_140221a80_32
 #define s_1404db220_33 s_140014c20_0
 #define s_1404db220_35 s_1401a2ec0_34
-#define s_1404db220_38 s_140096f50_41
+#define s_1404db220_38 s_140096f50_37
 #define s_1404db220_39 s_140051d40_34
 #define s_1404db220_42 s_14003d080_35
 #define s_1404db220_45 s_140086070_32
@@ -164,7 +164,7 @@ void sub_1404db0b0(struct s_1404db0b0_0 *a1, void *a2, void *a3, float a4);
 void sub_1404db220(void);
 int8_t sub_1404dc2e0(uint32_t a1);
 int8_t sub_1404dc310(struct s_1404dc310_0 *a1, struct s_144f1d350_0 *a2, void *a3, void *a4, uint64_t a5, uint64_t a6);
-uint128_t sub_1404dc3f0(struct s_1404dc3f0_0 *a1);
+void sub_1404dc3f0(struct s_1404dc3f0_0 *a1);
 
 #ifdef __cplusplus
 }

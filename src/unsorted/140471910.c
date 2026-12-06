@@ -42,7 +42,7 @@ void sub_140471990(struct s_140471990_0 *a1, struct s_140471990_1 *a2)
     if (a1->f0x2c_8 == 2) {
         if (a1->f0x2d_8 != 0) {
             a1->f0x2c_8 = 3;
-            sub_1404719c0(a2->f0xb0_64); return;
+            ((uint64_t (*)(FD_ANYARGS))sub_1404719c0)(a2->f0xb0_64, a1->f0x28_32); return;
         }
     }
     return;

@@ -39,7 +39,7 @@ void sub_141755d60(void)
         if (v6 == NULL || v6->f0x41_8 == 0) {
             if (((v4->f0xe8_32 >> 18) & 0xf) - 1 <= 4) {
                 if ((uint8_t)sub_1402fae00(v5) == 0) {
-                    sub_1409ea7e0(v4);
+                    sub_1409ea7e0(v4, 0);
                 }
             }
         }

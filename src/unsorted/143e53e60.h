@@ -12,18 +12,7 @@ extern "C" {
 #define s_143e53e60_39 s_143e539b0_33
 #define s_143e53e60_40 s_140001440_34
 
-struct s_143e53e60_35 {
-    uint64_t f0x0_64;
-    uint8_t _pad_0x8[24];
-    uint64_t f0x20_64;
-    uint8_t _pad_0x28[8];
-    uint8_t f0x30_8;
-    uint8_t _pad_0x31[95];
-    uint8_t f0x90_8;
-    uint8_t _pad_0x91[3];
-    uint8_t f0x94_8;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_143e53e60_35) == 149, "");
+#define s_143e53e60_35 class_1462e3fe0
 #define s_143e53e60_0 class_14655ce30
 
 #define s_143e53e60_0 class_14655ce30

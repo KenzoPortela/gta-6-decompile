@@ -7,10 +7,11 @@
 #include "unsorted/141acdb00.h"
 #include "unsorted/145e90340.h"
 
-void sub_145e901f0(void)
+struct class_14674b160 *sub_145e901f0(void)
 {
     uint64_t v1;
-    void *v2, *v3, *v4;
+    void *v2, *v3, *v5;
+    struct class_14674b160 *v4;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce390;
@@ -37,11 +38,11 @@ void sub_145e901f0(void)
         VCALL(v3, 3)(v3, 0, 0);
         VCALL(v3, 0)(v3, 1);
     }
-    sub_141acdb00(&local_10);
-    v4 = (void *)local_10;
-    if (v4 == NULL) {
-        return;
+    v4 = (struct class_14674b160 *)sub_141acdb00(&local_10);
+    v5 = (void *)local_10;
+    if (v5 == NULL) {
+        return v4;
     }
-    VCALL(v4, 3)(v4, 0, 0);
-    VCALL(v4, 0)(v4, 1); return;
+    VCALL(v5, 3)(v5, 0, 0);
+    return VCALL(v5, 0)(v5, 1);
 }

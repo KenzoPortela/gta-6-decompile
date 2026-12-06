@@ -103,41 +103,38 @@ void sub_1404e5aa0(uint64_t a1, uint32_t a2)
     return;
 }
 
-uint64_t sub_1404e5ab0(struct class_1462064e0 *a1, struct s_1404e5ab0_1 *a2, void *a3)
+void sub_1404e5ab0(struct class_1462064e0 *a1, struct s_1404e5ab0_1 *a2, void *a3)
 {
-    uint64_t rax;
-    uint8_t v1;
-    struct s_1404e5ab0_32 *v2;
-    struct s_1404e5ab0_33 *v3;
-    struct s_145051b60_1 *v4;
-    uint128_t v5;
+    struct s_1404e5ab0_32 *v1;
+    struct s_1404e5ab0_33 *v2;
+    struct s_145051b60_1 *v3;
+    uint128_t v4;
     uint128_t local_58;
     uint128_t local_48;
 
-    v1 = a2->f0x30_8 - 2;
-    if (v1 > 2) {
-        return (rax & 0xffffffffffffff00) | v1;
+    if ((uint8_t)(a2->f0x30_8 - 2) > 2) {
+        return;
     }
-    v2 = (struct s_1404e5ab0_32 *)sub_144e29d40(a2->f0x9c_32);
-    if (v2 == NULL) {
-        return (uint64_t)v2;
+    v1 = (struct s_1404e5ab0_32 *)sub_144e29d40(a2->f0x9c_32);
+    if (v1 == NULL) {
+        return;
     }
-    v3 = (struct s_1404e5ab0_33 *)v2->f0x50_64;
-    if (v3 != NULL) {
-        v4 = (struct s_145051b60_1 *)v3->f0xc8_64;
+    v2 = (struct s_1404e5ab0_33 *)v1->f0x50_64;
+    if (v2 != NULL) {
+        v3 = (struct s_145051b60_1 *)v2->f0xc8_64;
     } else {
-        v4 = NULL;
+        v3 = NULL;
     }
-    sub_1452d88a0(a1, v4, v2->f0x58_32, 0, 0, 0xffff);
-    v5 = *(uint128_t *)(((char *)((void *)v2)) + 48);
-    local_48 = v5;
+    sub_1452d88a0(a1, v3, v1->f0x58_32, 0, 0, 0xffff);
+    v4 = *(uint128_t *)(((char *)((void *)v1)) + 48);
+    local_48 = v4;
     sub_14509eac0(a1, &local_48);
-    *(uint128_t *)(((char *)((void *)a1)) + 32) = v5;
+    *(uint128_t *)(((char *)((void *)a1)) + 32) = v4;
     *(uint8_t *)&g_1476d51f0 = 1;
     a1->f0x7c_8 = 0;
-    a1->f0x68_64 = (a1->f0x68_64 & 0xfffffffffffffff7) | ((uint32_t)v2->f0x68_64 & 8);
+    a1->f0x68_64 = (a1->f0x68_64 & 0xfffffffffffffff7) | ((uint32_t)v1->f0x68_64 & 8);
     local_58 = *(uint128_t *)a3;
-    v2 = (struct s_1404e5ab0_32 *)a1->vt->vf2(a1, &local_58);
+    a1->vt->vf2(a1, &local_58);
     *(uint8_t *)&g_1476d51f0 = 0;
-    return (uint64_t)v2;
+    return;
 }

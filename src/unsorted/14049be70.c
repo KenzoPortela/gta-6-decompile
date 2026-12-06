@@ -6,9 +6,9 @@
 #include "unsorted/140487310.h"
 #include "unsorted/144db5e10.h"
 
-void sub_14049be70(struct s_14049be70_0 *a1)
+int8_t sub_14049be70(struct s_14049be70_0 *a1)
 {
-    sub_14049be90(a1->f0x20_64, a1->f0x9c_32); return;
+    return sub_14049be90(a1->f0x20_64, a1->f0x9c_32);
 }
 
 int8_t sub_14049be90(struct s_14049be90_0 *a1, uint32_t a2)
@@ -19,7 +19,7 @@ int8_t sub_14049be90(struct s_14049be90_0 *a1, uint32_t a2)
 
     v1 = (struct s_14049be90_32 *)sub_144db6340(a2);
     v2 = v1->f0x6b0_8;
-    if (__builtin_expect(!!((int8_t)v2 < 0), 0)) {
+    if ((int8_t)v2 < 0) {
         v3 = 3;
     } else {
         v3 = 1;

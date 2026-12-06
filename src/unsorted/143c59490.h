@@ -5,8 +5,8 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_143c59580_32 s_140001550_32
 #define s_143c59580_33 s_140001550_33
-#define s_143c59870_0 s_14080e220_1
-#define s_143c59900_0 s_14080e220_1
+#define s_143c59870_0 s_140a4e3c0_0
+#define s_143c59900_0 s_140a4e3c0_0
 #define s_143c59970_0 s_1412d9470_36
 #define s_143c59aa0_1 s_14046d820_33
 
@@ -69,10 +69,11 @@ _Static_assert(sizeof(struct s_143c59bb0_0) == 32, "");
 
 struct class_146538820;
 struct class_146538850;
+struct class_1465389f0;
 struct class_146538a60;
 struct class_14659e650;
-struct s_14080e220_1;
-struct s_14080e220_1;
+struct s_140a4e3c0_0;
+struct s_140a4e3c0_0;
 struct s_1412d9470_36;
 struct s_14046d820_33;
 struct s_143c59bb0_0;
@@ -112,7 +113,7 @@ extern uint64_t g_1492db1c0;
 extern uint64_t g_1492db1c8;
 extern uint8_t g_14a02df20[];
 
-void sub_143c59490(uint64_t a1, uint64_t a2);
+struct class_1465389f0 *sub_143c59490(uint64_t a1, uint64_t a2);
 void sub_143c594d0(void);
 void sub_143c594e0(void);
 void sub_143c594f0(void);
@@ -120,7 +121,7 @@ void sub_143c59500(void);
 void sub_143c59510(void);
 void sub_143c59530(void);
 void sub_143c59540(void);
-void sub_143c59580(void);
+uint64_t sub_143c59580(void);
 void sub_143c59610(void);
 void sub_143c59620(void);
 void sub_143c59860(uint64_t a1, struct s_143c59870_0 *a2);
@@ -134,13 +135,13 @@ void sub_143c59a00(uint64_t a1, struct s_143c59970_0 *a2);
 struct class_14659e650 *sub_143c59a10(void);
 struct class_14659e650 *sub_143c59a20(void);
 struct class_14659e650 *sub_143c59a30(void);
-void sub_143c59a40(void);
+struct class_146538850 *sub_143c59a40(void);
 void sub_143c59a70(uint64_t a1, struct class_146538850 *a2);
 void sub_143c59a80(uint64_t a1, struct class_146538820 *a2);
 struct class_14659e650 *sub_143c59a90(void);
 void sub_143c59aa0(uint64_t a1, struct s_143c59aa0_1 *a2);
 struct class_14659e650 *sub_143c59b60(void);
-void sub_143c59b70(void);
+struct s_143c59bb0_0 *sub_143c59b70(void);
 void sub_143c59ba0(uint64_t a1, struct s_143c59bb0_0 *a2);
 struct s_143c59bb0_0 *sub_143c59bb0(struct s_143c59bb0_0 *a1);
 

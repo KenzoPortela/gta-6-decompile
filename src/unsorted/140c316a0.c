@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140c316a0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140034db0.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/14025cea0.h"
@@ -21,7 +21,7 @@ void sub_140c316a0(struct s_140c316a0_0 *a1, uint32_t a2, uint32_t a3)
     uint32_t v2;
     void *v3;
     struct s_14025cea0_0 *v4;
-    uint64_t v5;
+    uint64_t v5, v6;
 
     v1 = (struct s_140c316a0_32 *)sub_1406d1f20(a1->f0x10_64);
     v2 = *(uint32_u *)(sub_144db7a60(a1->f0x10_64) + 156);
@@ -30,7 +30,8 @@ void sub_140c316a0(struct s_140c316a0_0 *a1, uint32_t a2, uint32_t a3)
         if ((uint8_t)a3 == 0) {
             v4 = (struct s_14025cea0_0 *)v1->f0x50_64;
             v5 = 0x62807af7;
-            sub_14025cea0(v4, v5, 0); return;
+            v6 = 0;
+            sub_14025cea0(v4, v5, v6); return;
         }
         sub_140c317b0(v1, &g_1465d1568, sub_140c31770(v3, a1->f0x8c_8, 0));
         v4 = (struct s_14025cea0_0 *)v1->f0x50_64;
@@ -39,13 +40,15 @@ void sub_140c316a0(struct s_140c316a0_0 *a1, uint32_t a2, uint32_t a3)
         if ((uint8_t)a3 == 0) {
             v4 = (struct s_14025cea0_0 *)v1->f0x50_64;
             v5 = 0xb411498a;
-            sub_14025cea0(v4, v5, 0); return;
+            v6 = 0;
+            sub_14025cea0(v4, v5, v6); return;
         }
         sub_140c317b0(v1, &g_1465d156c, sub_140c31770(v3, a1->f0x8c_8, 1));
         v4 = (struct s_14025cea0_0 *)v1->f0x50_64;
         v5 = 0xb411498a;
     }
-    sub_14025cea0(v4, v5, (__clobbered_r8 & 0xffffffffffffff00) | 1); return;
+    v6 = (__clobbered_r8 & 0xffffffffffffff00) | 1;
+    sub_14025cea0(v4, v5, v6); return;
 }
 
 void *sub_140c31770(struct s_1409e7f00_0 *a1, uint8_t a2, uint32_t a3)

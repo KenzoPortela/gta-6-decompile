@@ -19,7 +19,7 @@ int32_t sub_1406d9570(struct s_1406d9570_0 *a1)
 {
     uint32_t v1;
 
-    if (__builtin_expect(!!(a1->f0x24_32 != 0 || a1->f0x101_8 != 0), 0)) {
+    if (a1->f0x24_32 != 0 || a1->f0x101_8 != 0) {
         v1 = 0;
     } else {
         v1 = (int8_t)a1->f0x140_8 > -1;

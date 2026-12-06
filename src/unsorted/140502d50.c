@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140502d50.h"
 
-float sub_140502d50(struct s_140502d50_0 *a1, struct s_140502d50_1 *a2)
+void sub_140502d50(struct s_140502d50_0 *a1, struct s_140502d50_1 *a2)
 {
     float v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
 
@@ -27,5 +27,5 @@ float sub_140502d50(struct s_140502d50_0 *a1, struct s_140502d50_1 *a2)
     a2->f0x18_f32 = v11;
     a2->f0x1c_f32 = v12;
     a2->f0x20_f32 = f32_fma(-v12, v9, -(v11 * v10));
-    return v9;
+    return;
 }

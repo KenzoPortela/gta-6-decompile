@@ -43,8 +43,8 @@ void sub_144efc910(struct s_144efc910_0 *a1, struct s_144efc910_1 *a2);
 uint64_t sub_144efc970(uint32_t a1);
 void *sub_144efc9f0(void *a1, uint32_t a2);
 void *sub_144efca30(void *a1, uint32_t a2);
-void *class_1462fd480__vf99(struct class_1462fd480 *self, void *a2, uint64_t a3);
-uint64_t sub_144efcaa0(struct s_144efcaa0_0 *a1, struct s_144efcaa0_1 *a2);
+void *class_1462fd480__vf99(struct class_1462fd480 *self, void *a2);
+void sub_144efcaa0(struct s_144efcaa0_0 *a1, struct s_144efcaa0_1 *a2);
 
 #ifdef __cplusplus
 }

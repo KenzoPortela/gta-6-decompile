@@ -12,7 +12,7 @@ struct class_1466e2290;
 
 extern const uint8_t g_1466e2290[];
 
-uint128_t sub_144896f80(struct s_144896f80_0 *a1);
+void sub_144896f80(struct s_144896f80_0 *a1);
 
 #ifdef __cplusplus
 }

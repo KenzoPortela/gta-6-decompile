@@ -24,7 +24,7 @@ void sub_141564be0(struct s_141564be0_0 *a1)
 
     local_38 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_38, local_28);
-    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_28, 0,   &v1);
+    sub_144e75ec0(local_28, 0,   &v1);
     if (as_f32((uint32_t)v1) > 400.0f) {
         return;
     }

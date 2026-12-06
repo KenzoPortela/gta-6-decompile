@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/14044d330.h"
 
-void sub_14044d330(uint64_t a1)
+int8_t sub_14044d330(uint64_t a1)
 {
-    sub_14044d340(a1); return;
+    return sub_14044d340(a1);
 }
 
 int8_t sub_14044d340(uint64_t a1)
@@ -25,7 +25,7 @@ int8_t sub_14044d360(uint64_t a1)
     v2 = *(uint32_u *)&g_1492dd804;
     v3 = (uint64_t)v2 << 3;
     v4 = v1 + v3;
-    if (__builtin_expect(!!(v2 == 0), 1)) {
+    if (v2 == 0) {
         return v1 != v4;
     }
     do {

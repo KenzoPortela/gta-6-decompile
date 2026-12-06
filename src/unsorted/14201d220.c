@@ -12,9 +12,9 @@ uint128_t sub_14201d220(struct s_14201d220_0 *a1, struct s_14201d220_1 *a2, stru
     uint128_t v2, v3;
     uint32_t v4;
     void *v5;
-    uint64_t v6;
-    struct s_14201d220_32 *v7;
-    int32_t v8;
+    uint64_t v6, v7;
+    struct s_14201d220_32 *v8;
+    int32_t v9;
     uint8_t local_78[24];
 
     v1 = a1->f0x3c_f32;
@@ -32,12 +32,13 @@ uint128_t sub_14201d220(struct s_14201d220_0 *a1, struct s_14201d220_1 *a2, stru
             return v_select32x4(insert128(v2, (uint32_t)-(int32_t)(as_f32((uint32_t)v2) <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v2) + 3.1415927f), v2, insert128(v2, as_u32(as_f32((uint32_t)v2) + 6.2831855f), 0, 32)), insert128(v2, as_u32(as_f32((uint32_t)v2) + -6.2831855f), 0, 32));
         }
         v5 = (void *)a1->f0x48_64;
-        v6 = 0;
+        v6 = (uint64_t)v4 << 3;
+        v7 = 0;
         for (;;) {
-            v7 = *(ptr_u *)(v5 + v6);
-            if ((uint8_t)VCALL(v7, 0)(v7, 0xcbc17589)   != 0) break;
-            v6 = v6 + 8;
-            if ((uint64_t)v4 << 3 == v6) {
+            v8 = *(ptr_u *)(v5 + v7);
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 0))(v8, 0xcbc17589)   != 0) break;
+            v7 = v7 + 8;
+            if (v6 == v7) {
                 v2 = (uint128_t)as_u32(v1);
                 return v_select32x4(insert128(v2, (uint32_t)-(int32_t)(as_f32((uint32_t)v2) <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v2) + 3.1415927f), v2, insert128(v2, as_u32(as_f32((uint32_t)v2) + 6.2831855f), 0, 32)), insert128(v2, as_u32(as_f32((uint32_t)v2) + -6.2831855f), 0, 32));
             }
@@ -45,11 +46,11 @@ uint128_t sub_14201d220(struct s_14201d220_0 *a1, struct s_14201d220_1 *a2, stru
         if (a2->f0x30_8 != 2) {
             v2 = (uint128_t)as_u32(v1);
         } else {
-            v8 = v7->f0x8_32;
-            if (v8 < 0) {
+            v9 = v8->f0x8_32;
+            if (v9 < 0) {
                 v2 = (uint128_t)as_u32(v1);
             } else {
-                sub_14096f920(local_78, a2, (uint32_t)v8);
+                sub_14096f920(local_78, a2, (uint32_t)v9);
                 v2 = atan2f((uint128_t)*(uint32_u *)&local_78[16] ^ u128(0x8000000080000000, 0x8000000080000000), *(uint32_u *)&local_78[20]);
             }
         }

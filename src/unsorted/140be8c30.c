@@ -6,8 +6,9 @@
 void sub_140be8c30(struct class_1463fa7c0 *a1, uint8_t a2)
 {
     float v1;
+    bool v2;
 
-    if (__builtin_expect(!!(a1->f0x10_64 == 0), 1)) {
+    if (a1->f0x10_64 == 0) {
         return;
     }
     if (a2 == 0) {
@@ -21,7 +22,8 @@ void sub_140be8c30(struct class_1463fa7c0 *a1, uint8_t a2)
         return;
     }
     v1 = a1->f0xd8_f32;
-    if (v1 != 0.0f) {
+    v2 = f32_unordered(v1, 0.0f);
+    if (f32_lessgreater(v1, 0.0f) || v2) {
         return;
     }
     a1->f0x10_64 = 0;

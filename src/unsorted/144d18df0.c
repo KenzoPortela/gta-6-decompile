@@ -7,19 +7,20 @@
 #include "unsorted/1417f52e0.h"
 #include "unsorted/1445e0dd0.h"
 
-void sub_144d18df0(struct s_144d18df0_0 *a1)
+uint64_t sub_144d18df0(struct s_144d18df0_0 *a1)
 {
-    struct s_144d18df0_33 *v1;
-    uint32_t v2;
+    uint64_t v1;
+    struct s_144d18df0_33 *v2;
+    uint32_t v3;
     uint8_t local_20[16];
 
     sub_1417f52e0(local_20, 2093, *(uint64_u *)(a1->f0x10_64 + 536));
-    sub_1445e1130(a1, local_20);
-    v1 = *(ptr_u *)&local_20[8];
-    v2 = v1->f0x18_32;
-    v1->f0x18_32 = v2 - 1;
-    if (v2 == 1) {
-        sub_140d0a190(v1, __noarg);
+    v1 = sub_1445e1130(a1, local_20);
+    v2 = *(ptr_u *)&local_20[8];
+    v3 = v2->f0x18_32;
+    v2->f0x18_32 = v3 - 1;
+    if (v3 == 1) {
+        v1 = sub_140d0a190(v2, __noarg);
     }
-    return;
+    return v1;
 }

@@ -85,7 +85,7 @@ struct class_146696f80;
 
 void sub_1453a58f0(struct s_1453a58f0_0 *a1, struct s_144da0e70_0 *a2);
 void class_146727850__vf29(struct class_146727850 *self);
-float sub_1453a59e0(struct s_1453a59e0_0 *a1);
+void sub_1453a59e0(struct s_1453a59e0_0 *a1);
 int8_t sub_1453a5a60(struct s_1453a5a60_0 *a1);
 void sub_1453a5bc0(struct s_1453a5bc0_0 *a1, struct s_1453a5bc0_1 *a2, uint32_t a3);
 void sub_1453a5be0(struct s_1453a5be0_0 *a1, struct s_1453a5be0_1 *a2);

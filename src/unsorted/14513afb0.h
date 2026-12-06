@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_14513afb0_32 s_140003ab0_36
+#define s_14513afb0_32 s_140001140_32
 
 
 extern const uint8_t g_146472408[];

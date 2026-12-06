@@ -16,17 +16,17 @@ uint64_t class_14627ebc0::vf120(struct s_14005feb0_0 *a2)
     uint64_t v2;
     uint32_t v3, v4, v5, v6;
 
-    v1 = (struct s_141f9bd10_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v1 = (struct s_141f9bd10_32 *)sub_145245780(this);
     v2 = sub_14523d110(a2, v1);
     if ((uint8_t)v2 != 0) {
         return v2;
     }
     if (((v1 == NULL) | (a2 == NULL)) != 0) {
-        return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
+        return sub_14060d320(this);
     }
     v3 = a2->f0xa4_32;
     if ((~v3 & 0x7ffe) == 0) {
-        return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
+        return sub_14060d320(this);
     }
     v4 = a2->f0xa0_32;
     if ((uint8_t)sub_144d9d7a0((uint16_t)v4, v4 >> 16) != 0) {
@@ -41,5 +41,5 @@ uint64_t class_14627ebc0::vf120(struct s_14005feb0_0 *a2)
             }
         }
     }
-    return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
+    return sub_14060d320(this);
 }

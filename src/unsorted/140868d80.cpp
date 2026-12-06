@@ -4,8 +4,8 @@
 #include "unsorted/14044fe70.h"
 #include "unsorted/140868da0.h"
 
-void sub_140868d80(struct s_140868d80_0 *a1)
+uint64_t sub_140868d80(struct s_140868d80_0 *a1)
 {
     ((struct class_146509f00 *)((struct class_146509f00 *)a1))->vf5();
-    VCALL(a1, 4)(a1); return;
+    return VCALL(a1, 4)(a1);
 }

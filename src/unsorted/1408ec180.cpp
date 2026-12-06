@@ -7,15 +7,15 @@
 #include "unsorted/144ff3770.h"
 #include "unsorted/1452d88f0.h"
 
-void sub_1408ec180(void)
+struct class_14668c1e0 *sub_1408ec180(void)
 {
     struct class_14668c1e0 *v1;
 
     v1 = (struct class_14668c1e0 *)sub_1452d88f0(48);
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
+    if (v1 != NULL) {
         ((struct class_14668c1e0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_14668c1e0 *class_14668c1e0::ctor()
@@ -33,7 +33,6 @@ int32_t sub_1408ec1f0(void)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)&g_149fe6398 + 1;
-    *(uint32_u *)&g_149fe6398 = v1;
-    return v1;
+    v1 = atomic_add32((uint64_t)&g_149fe6398, 1);
+    return v1 + 1;
 }

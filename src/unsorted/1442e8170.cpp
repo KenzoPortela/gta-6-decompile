@@ -1,8 +1,8 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1442e8170.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/14004ca20.h"
-#include "unsorted/14006bd80.h"
 #include "unsorted/1442e80e0.h"
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/1454f3a40.h"
@@ -12,7 +12,7 @@ int32_t class_1465cb9c0::vf4(struct s_14004dc20_0 *a2)
     uint32_t v1, v3;
     struct s_1442e8170_33 *v2;
 
-    v1 = *(uint32_u *)(((char *)(sub_144e6ea00(a2, 0))) + 156);
+    v1 = *(uint32_u *)(sub_144e6ea00(a2, 0) + 156);
     v2 = (struct s_1442e8170_33 *)sub_1454f3a40(v1);
     if (v2 == NULL) {
         v3 = 0;

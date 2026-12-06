@@ -48,7 +48,7 @@ struct class_1463438f0;
 extern const uint8_t g_1463437d0[];
 extern const uint8_t g_1463438f0[];
 
-void class_14634b310__vf1(uint64_t a1, uint64_t a2);
+struct class_1463437d0 *class_14634b310__vf1(uint64_t a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

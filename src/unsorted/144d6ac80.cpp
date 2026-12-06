@@ -14,7 +14,7 @@ void *sub_144d6ac80(struct s_144d6ac80_0 *a1, void *a2)
 
     ((struct class_14673d360 *)((struct class_14673d360 *)a1))->vf27(a2);
     v1 = (struct s_144d6ac80_32 *)a1->f0x60_64;
-    v2 = ((struct s_144d6ac80_0 *)(*(ptr_u *)a2));
+    v2 = *(ptr_u *)a2;
     v1->f0x18_32 = v1->f0x18_32 + 1;
     v3 = (struct s_144d6ac80_32 *)v2->f0x60_64;
     v4 = v3->f0x18_32;

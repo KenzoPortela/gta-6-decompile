@@ -5,10 +5,11 @@
 
 void *sub_140faf780(struct s_140faf780_0 *a1, uint8_t a2, uint32_t a3, uint32_t a4)
 {
-    uint32_t v1, v2, v7, v9, v11, v12, v15, v18;
-    uint64_t v3, v4, v5, v13, v14, v17;
+    uint32_t v1, v2, v7, v9, v11, v12, v15, v19;
+    uint64_t v3, v4, v5, v13, v14, v18;
     struct s_140faf780_32 *v6;
-    uint8_t v8, v10, v16, v19, v20;
+    uint8_t v8, v10, v16, v20, v21;
+    void *v17;
 
     if (a3 == 0) {
         return NULL;
@@ -30,7 +31,7 @@ void *sub_140faf780(struct s_140faf780_0 *a1, uint8_t a2, uint32_t a3, uint32_t 
     v6 = (struct s_140faf780_32 *)(v3 + v5);
     v7 = *(uint32_u *)v6;
     v8 = v7 != 0;
-    if (__builtin_expect(!!(((v7 == a3) | (v7 == 0)) == 0), 0)) {
+    if (((v7 == a3) | (v7 == 0)) == 0) {
         v5 = v3 + 32;
         for (;;) {
             v4 = (uint32_t)(((v4 << 5) + v5 - v3) >> 5) & v2;
@@ -53,21 +54,22 @@ void *sub_140faf780(struct s_140faf780_0 *a1, uint8_t a2, uint32_t a3, uint32_t 
     v14 = v12 & a4;
     v15 = *(uint32_u *)(v13 + (v14 << 4));
     v16 = v15 != 0;
-    if (__builtin_expect(!!(((v15 != a4) & v16) == 1), 0)) {
+    if (((v15 != a4) & v16) == 1) {
+        v17 = (void *)(v13 + 16);
         for (;;) {
-            v14 = (uint32_t)(((v14 << 4) + (v13 + 16) - v13) >> 4) & v12;
-            v17 = v14 << 4;
-            v18 = *(uint32_u *)(v13 + v17);
-            v19 = v18 != 0;
-            if ((v19 & (v18 != a4)) == 0) {
-                v20 = v19;
+            v14 = (uint32_t)(((v14 << 4) + (uint64_t)v17 - v13) >> 4) & v12;
+            v18 = v14 << 4;
+            v19 = *(uint32_u *)(v13 + v18);
+            v20 = v19 != 0;
+            if ((v20 & (v19 != a4)) == 0) {
+                v21 = v20;
                 break;
             }
         }
     } else {
-        v20 = v16;
+        v21 = v16;
     }
-    if (v20 != 0) {
+    if (v21 != 0) {
         return *(ptr_u *)(v13 + (v14 << 4) + 8);
     }
     return NULL;

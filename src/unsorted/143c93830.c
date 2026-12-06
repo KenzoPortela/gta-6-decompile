@@ -7,11 +7,10 @@
 #include "unsorted/144e634f0.h"
 #include "unsorted/145274e70.h"
 
-int8_t sub_143c93830(struct s_143c93830_0 *a1)
+void sub_143c93830(struct s_143c93830_0 *a1)
 {
     struct s_143c93830_32 *v1;
     uint128_t v2;
-    uint8_t v3;
     uint128_t local_28;
 
     v1 = (struct s_143c93830_32 *)sub_144e63d10(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
@@ -20,12 +19,11 @@ int8_t sub_143c93830(struct s_143c93830_0 *a1)
     sub_143c938d0(v1, &local_28);
     v2 = local_28;
     *(uint128_t *)((void *)a1 + 4640) = v2;
-    v3 = ~(uint8_t)movemask32x4(v_fcmp_olt32x4(v2 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000)));
-    if ((v3 & 7) == 0) {
+    if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v2 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) == 0) {
         *(uint128_t *)((void *)a1 + 4656) = v2;
     }
     v1->f0xb34_8 = 0;
-    return v3;
+    return;
 }
 
 void sub_143c938d0(struct s_143c938d0_0 *a1, void *a2)
@@ -46,7 +44,7 @@ void sub_143c938d0(struct s_143c938d0_0 *a1, void *a2)
     if (*(uint16_u *)(v7 + 8) == (uint16_t)(v4 >> 16)) {
         v8 = *(ptr_u *)v7;
         if (v8 != NULL) {
-            ((void (*)(FD_ANYARGS))sub_145275830)(v8, v4,   &v3);
+            sub_145275830(v8, v4,   &v3);
             v6 = insert128(v3, as_u32(as_f32((uint32_t)v3) + v5), 0, 32);
         }
     }

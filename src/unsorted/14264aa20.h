@@ -59,7 +59,7 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 
 void sub_14264aa70(struct class_1462053e0 *a1);
-float sub_14264abe0(struct class_1462053e0 *a1);
+void sub_14264abe0(struct class_1462053e0 *a1);
 void sub_14264ac30(struct class_1462053e0 *a1);
 int8_t sub_14264acc0(struct s_14264acc0_0 *a1, struct s_14264acc0_1 *a2);
 int8_t sub_14264ade0(struct class_1462053e0 *a1, struct s_14264ade0_1 *a2);

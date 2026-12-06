@@ -44,7 +44,7 @@ uint64_t class_1466938a0__vf1(void);
 struct class_14659e650 *class_1466938a0__vf2(void);
 uint64_t class_1466938a0__vf3(void);
 uint64_t class_1466938a0__vf4(void);
-void sub_1448cfa90(void);
+struct class_146693870 *sub_1448cfa90(void);
 void sub_1448cfac0(uint64_t a1, struct class_146693870 *a2);
 uint64_t class_146693870__vf1(void);
 struct class_14659e650 *class_146693870__vf2(void);

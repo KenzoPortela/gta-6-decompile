@@ -30,14 +30,14 @@ extern uint32_t g_14a951ce8;
 extern uint32_t g_14a951cec;
 extern uint64_t g_14a951cf0;
 
-void sub_141ff94d0(void *a1);
+int32_t sub_141ff94d0(void *a1);
 void sub_141ff9560(void *a1);
 int32_t sub_141ff95f0(void *a1, void *a2);
 int8_t sub_141ff9670(uint64_t a1, struct s_141ff9670_1 *a2, void *a3);
 int32_t sub_141ff96d0(struct s_141ff96d0_0 *a1, uint8_t a2);
 void sub_141ff9770(struct s_141ff9770_0 *a1);
 void sub_141ff97e0(void *a1);
-void sub_141ff98b0(void *a1, uint32_t a2, uint8_t a3);
+void sub_141ff98b0(void *a1, uint32_t a2, uint8_t a3, uint64_t a4);
 void sub_141ff9910(struct s_141ff9910_0 *a1, uint32_t a2);
 void sub_141ff9f00(void);
 

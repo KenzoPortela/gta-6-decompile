@@ -20,10 +20,10 @@ int32_t sub_1425646e0(struct s_1425646e0_0 *a1)
             return rsi;
         }
     }
+    rsi = (rsi & 0xffffffffffffff00) | 1;
     v2 = (struct s_14134c740_0 *)sub_144f661b0(a1, 1);
     if (v2 != NULL) {
         if ((uint8_t)sub_14134c740(v2, 0, 1, 0, 0) == 0) {
-            rsi = (rsi & 0xffffffffffffff00) | 1;
             return rsi;
         }
     }

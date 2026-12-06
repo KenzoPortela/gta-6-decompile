@@ -22,11 +22,9 @@ struct s_14006fa80_34 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14006fa80_34) == 4784, "");
 
-struct s_14006fa80_16;
-
 extern uint8_t g_146ba7c44;
 
-struct s_14006fa80_16 *sub_14006fa80(void);
+void sub_14006fa80(void);
 
 #ifdef __cplusplus
 }

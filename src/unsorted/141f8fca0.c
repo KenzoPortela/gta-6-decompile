@@ -3,8 +3,11 @@
 #include "unsorted/141f8fca0.h"
 #include "unsorted/1450708c0.h"
 
-void sub_141f8fca0(void *a1)
+void *sub_141f8fca0(void *a1)
 {
-    *(uint128_t *)a1 = *(uint128_t *)(sub_1450708c0() + 224);
-    return;
+    void *v1;
+
+    v1 = (void *)sub_1450708c0();
+    *(uint128_t *)a1 = *(uint128_t *)(v1 + 224);
+    return v1;
 }

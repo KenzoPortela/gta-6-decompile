@@ -9,11 +9,12 @@
 #include "unsorted/1451a1110.h"
 #include "unsorted/145230160.h"
 
-void sub_140070f20(void *a1, struct s_140070f20_1 *a2, uint8_t a3)
+int32_t sub_140070f20(void *a1, struct s_140070f20_1 *a2, uint8_t a3)
 {
     uint64_t v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v24, v25, v26, v27, v28, v29;
+    uint32_t v30;
     uint32_t local_5c;
 
     v1 = a3;
@@ -49,8 +50,9 @@ void sub_140070f20(void *a1, struct s_140070f20_1 *a2, uint8_t a3)
     *(uint64_u *)(a1 + (v1 << 3) + 64) = (f32_to_i32_trunc(as_f32((uint32_t)v29)) & 0xffff) | ((f32_to_i32_trunc(as_f32((uint32_t)v_shuffle32x4(v29, v29, 1, 1, 3, 3))) << 16) | (((uint64_t)(f32_to_i32_trunc(as_f32((uint32_t)v_shuffle64x2(v29, v29, 1, 2))) & 0xffff) << 32) | ((uint64_t)f32_to_i32_trunc(as_f32((uint32_t)v_shuffle32x4(v29, v29, 3, 3, 7, 7))) << 48)));
     sub_144ed2040(a1, a2, a3);
     sub_140071140(&local_5c, a2);
-    *(uint32_u *)(a1 + (v1 << 2) + 80) = local_5c;
-    return;
+    v30 = local_5c;
+    *(uint32_u *)(a1 + (v1 << 2) + 80) = v30;
+    return v30;
 }
 
 void sub_140071140(void *a1, struct s_140071140_1 *a2)

@@ -386,37 +386,38 @@ uint64_t sub_144bb55b0(uint64_t a1, void *a2, uint64_t a3, uint64_t a4, uint64_t
 
 uint64_t sub_144bb5690(void *a1, void *a2, int64_t a3)
 {
-    void *v1, *v7, *v8, *v9, *v12, *v14, *v15;
-    uint64_t v2, v3, v5, v6, v11, v13;
-    struct s_144bb5690_32 *v4, *v10;
+    void *v1, *v2, *v8, *v9, *v10, *v13, *v15, *v16;
+    uint64_t v3, v4, v6, v7, v12, v14;
+    struct s_144bb5690_32 *v5, *v11;
     uint64_t local_48;
 
     local_48 = (uint64_t)a2;
     if (a3 >= 33) {
         for (;;) {
-            v1 = a1 + 8;
-            v2 = 8;
-            v3 = 0;
+            v1 = a1 + 16;
+            v2 = a1 + 8;
+            v3 = 8;
+            v4 = 0;
             do {
-                v4 = *(ptr_u *)v1;
-                v5 = sub_14559bbc0(v4->f0x70_64, 0);
-                if (v5 >= sub_14559bbc0(*(uint64_u *)(*(uint64_u *)a1 + 112), 0)) {
+                v5 = *(ptr_u *)v2;
+                v6 = sub_14559bbc0(v5->f0x70_64, 0);
+                if (v6 >= sub_14559bbc0(*(uint64_u *)(*(uint64_u *)a1 + 112), 0)) {
                     for (;;) {
-                        v6 = sub_14559bbc0(v4->f0x70_64, 0);
-                        v7 = v1 - 8;
-                        if (v6 >= sub_14559bbc0(*(uint64_u *)(*(uint64_u *)v7 + 112), 0)) break;
-                        *(uint64_u *)v1 = *(uint64_u *)v7;
-                        v1 = v7;
+                        v7 = sub_14559bbc0(v5->f0x70_64, 0);
+                        v8 = v2 - 8;
+                        if (v7 >= sub_14559bbc0(*(uint64_u *)(*(uint64_u *)v8 + 112), 0)) break;
+                        *(uint64_u *)v2 = *(uint64_u *)v8;
+                        v2 = v8;
                     }
                 } else {
-                    sub_140301860(a1, v1, a1 + 16 + v3);
-                    v1 = a1;
+                    sub_140301860(a1, v2, v1 + v4);
+                    v2 = a1;
                 }
-                *(ptr_u *)v1 = v4;
-                v1 = a1 + v2 + 8;
-                v3 = v2;
-                v2 = v2 + 8;
-            } while (v3 != 256);
+                *(ptr_u *)v2 = v5;
+                v2 = a1 + v3 + 8;
+                v4 = v3;
+                v3 = v3 + 8;
+            } while (v4 != 256);
             a1 = a1 + 256;
             if (a3 > 64) {
                 a3 = a3 - 32;
@@ -425,33 +426,33 @@ uint64_t sub_144bb5690(void *a1, void *a2, int64_t a3)
             }
         }
     }
-    v8 = a1 + 8;
-    if (((v8 == a2) | (a1 == a2)) != 0) {
-        return (uint64_t)v8;
+    v9 = a1 + 8;
+    if (((v9 == a2) | (a1 == a2)) != 0) {
+        return (uint64_t)v9;
     }
-    v9 = a1;
+    v10 = a1;
     do {
-        v10 = *(ptr_u *)(v9 + 8);
-        v11 = sub_14559bbc0(v10->f0x70_64, 0);
-        if (v11 >= sub_14559bbc0(*(uint64_u *)(*(uint64_u *)a1 + 112), 0)) {
-            v12 = v8;
+        v11 = *(ptr_u *)(v10 + 8);
+        v12 = sub_14559bbc0(v11->f0x70_64, 0);
+        if (v12 >= sub_14559bbc0(*(uint64_u *)(*(uint64_u *)a1 + 112), 0)) {
+            v13 = v9;
             for (;;) {
-                v13 = sub_14559bbc0(v10->f0x70_64, 0);
-                v14 = v12 - 8;
-                if (v13 >= sub_14559bbc0(*(uint64_u *)(*(uint64_u *)v14 + 112), 0)) break;
-                *(uint64_u *)v12 = *(uint64_u *)v14;
-                v12 = v14;
+                v14 = sub_14559bbc0(v11->f0x70_64, 0);
+                v15 = v13 - 8;
+                if (v14 >= sub_14559bbc0(*(uint64_u *)(*(uint64_u *)v15 + 112), 0)) break;
+                *(uint64_u *)v13 = *(uint64_u *)v15;
+                v13 = v15;
             }
         } else {
-            sub_140301860(a1, v8, v9 + 16);
-            v12 = a1;
+            sub_140301860(a1, v9, v10 + 16);
+            v13 = a1;
         }
-        v15 = v8 + 8;
-        *(ptr_u *)v12 = v10;
-        v9 = v8;
-        v8 = v15;
-    } while (v8 != a2);
-    return (uint64_t)v15;
+        v16 = v9 + 8;
+        *(ptr_u *)v13 = v11;
+        v10 = v9;
+        v9 = v16;
+    } while (v9 != a2);
+    return (uint64_t)v16;
 }
 
 void sub_144bb5820(void *a1, void *a2, void *a3, int64_t a4)

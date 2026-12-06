@@ -40,7 +40,10 @@ void sub_14301e760(struct s_14301e760_0 *a1)
     v7 = *(ptr_u *)&g_14abbe8c8;
     v8 = v6 & 0x1ffff;
     v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
-    if ((~v9 & v7->f0x30_32) == 0 && (v9 & 0x7fe0000) == (v6 & 0xfffe0000)) {
+    if ((~v9 & v7->f0x30_32) != 0) {
+        return;
+    }
+    if ((v9 & 0x7fe0000) == (v6 & 0xfffe0000)) {
         v10 = (void *)v7->f0x0_64;
         if (((v10 == NULL) | (v2 == NULL)) == 0) {
             v11 = v8 * v7->f0x8_32;

@@ -33,7 +33,7 @@ void sub_140f51ba0(struct s_140f51ba0_0 *a1)
     }
     v1 = (struct s_140f51ba0_32 *)sub_144f92180((uint32_t)((rax & 0xffffffffffffff00) | a1->f0x1c_8), a1->f0x20_64);
     if (v1 != NULL) {
-        if ((uint8_t)sub_144e8f2f0(v1, ((struct s_140001830_35 *)(&g_147c32f30))) != 0) {
+        if ((uint8_t)sub_144e8f2f0(v1, &g_147c32f30) != 0) {
             v2 = (struct s_1440cba40_0 *)sub_140a0aa60(v1->f0x9c_32);
             if (v2 != NULL) {
                 sub_1440cba40(v2); return;

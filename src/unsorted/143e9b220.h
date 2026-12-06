@@ -3,6 +3,9 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_143e9b9e0_35 s_1406b19e0_16
+#define s_143e9bc80_33 s_1406b19e0_16
+#define s_143e9bc80_35 s_1406b19e0_16
 #define s_143e9b220_32 s_14043b010_1
 #define s_143e9b220_33 s_1400682f0_33
 #define s_143e9b220_34 s_140f94dd0_1
@@ -29,10 +32,7 @@ extern "C" {
 #define s_143e9b950_33 s_140a189b0_0
 #define s_143e9b9e0_33 s_140113f50_32
 #define s_143e9b9e0_34 s_140c272f0_34
-#define s_143e9b9e0_35 s_140003340_34
-#define s_143e9bc80_33 s_140003340_34
 #define s_143e9bc80_34 s_140c272f0_34
-#define s_143e9bc80_35 s_140003340_34
 #define s_143e9bf10_0 s_1400f8e20_33
 #define s_143e9bf10_32 s_140073030_34
 #define s_143e9bf10_33 s_1400682f0_33

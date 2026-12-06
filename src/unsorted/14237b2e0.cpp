@@ -8,14 +8,16 @@
 #include "unsorted/1422d3380.h"
 #include "unsorted/14237b1f0.h"
 
-void class_1461c9f90::vf6()
+uint64_t class_1461c9f90::vf6()
 {
     struct s_142262920_0 *v1;
+    uint64_t v2;
 
     v1 = (struct s_142262920_0 *)sub_1422d3380();
     sub_142262920(v1, this->f0x28_32);
-    if ((uint8_t)sub_142262b70(v1, this->f0x28_32) == 0) {
-        return;
+    v2 = sub_142262b70(v1, this->f0x28_32);
+    if ((uint8_t)v2 == 0) {
+        return v2;
     }
-    sub_1419699b0(((struct class_1461ade80 *)(this)), 0); return;
+    return sub_1419699b0(this, 0);
 }

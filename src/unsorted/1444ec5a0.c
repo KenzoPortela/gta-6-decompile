@@ -38,7 +38,7 @@ void sub_1444ec5a0(struct s_1444ec5a0_0 *a1, uint32_t a2, uint32_t a3, uint128_t
         return;
     }
     local_48 = *(uint128_u *)a1;
-    v4 = (struct s_1444ec5a0_33 *)sub_145c30a10(&local_48, __noarg, 1);
+    v4 = (struct s_1444ec5a0_33 *)sub_145c30a10(&local_48, 1, 1);
     if (v4 != NULL) {
         if ((uint8_t)sub_144a503f0(v4, a2, a3) != 0) goto L_b5;
     }
@@ -62,7 +62,7 @@ L_b5:
                             sub_141098200(v7); return;
                         }
                         v7->f0x180_8 = 1;
-                        goto L_1444ec6b7;
+                        goto L_b15;
                     }
                 }
             }
@@ -71,7 +71,7 @@ L_b5:
     if (v4 == NULL) {
         return;
     }
-L_1444ec6b7:
+L_b15:
     sub_140e28390(v4, a4, 15);
     v4->f0x520_32 = *(uint32_u *)&g_14abbef40;
     v4->f0x524_32 = 0;

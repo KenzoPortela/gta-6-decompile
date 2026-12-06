@@ -43,9 +43,11 @@ struct class_1465c5010 * deleting_dtor(uint32_t a2); void dtor(); void vf5(struc
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465c5010) == 40, "");
 
+struct class_1465c5010;
+
 extern const uint8_t g_1465c5010[];
 
-void sub_14432b490(void);
+struct class_1465c5010 *sub_14432b490(void);
 
 #ifdef __cplusplus
 }

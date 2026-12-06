@@ -11,7 +11,7 @@ int8_t sub_140092d10(void *a1, uint32_t a2)
         v1 = 0;
     } else {
         v2 = *(ptr_u *)a1;
-        if (__builtin_expect(!!(*(uint8_t *)(v2 + 121) == 255), 1)) {
+        if (*(uint8_t *)(v2 + 121) == 255) {
             v3 = *(uint8_t *)(v2 + 126) != 255;
         } else {
             v3 = 1;

@@ -12,21 +12,20 @@
 
 void sub_1453767d0(void)
 {
-    uint32_t v1, v2, v8, v11, v14, v17, v18;
-    bool v3, v15, v20, v24;
+    uint32_t v1, v2, v8, v11, v12, v15, v18, v19;
+    bool v3, v16, v21, v25;
     int32_t v4;
     void *v5;
-    uint64_t v6, v7, v9, v12, v13;
+    uint64_t v6, v7, v9, v13, v14;
     struct s_1453767d0_33 *v10;
-    int64_t v16, v19, v21, v22, v23;
+    int64_t v17, v20, v22, v23, v24;
     uint64_t local_30;
 
     v1 = *(uint32_u *)&g_1477aed08;
     for (;;) {
         if ((v1 & 0x10000ff) == 0) {
-            v2 = *(uint32_u *)&g_1477aed08;
+            v2 = atomic_cas32((uint64_t)&g_1477aed08, v1, v1 | 0x1000000);
             v3 = v1 == v2;
-            *(uint32_u *)&g_1477aed08 = v3 ? v1 | 0x1000000 : v2;
             if (!v3) {
                 v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
                 continue;
@@ -52,7 +51,7 @@ void sub_1453767d0(void)
                         *(uint32_u *)(v5 + v7 - 4) = *(uint32_u *)(v5 + ((uint64_t)(v11 - 1) << 2));
                         v5 = *(ptr_u *)&g_1477aed28;
                     }
-                    *(uint32_u *)&g_1477aed24 = *(uint32_u *)&g_1477aed24 - 1;
+                    v12 = atomic_add32((uint64_t)&g_1477aed24, 0xffffffff);
                 continue_b26:
                     if (v6 > 1) {
                         v6 = v6 - 1;
@@ -66,52 +65,49 @@ void sub_1453767d0(void)
             }
             if (*(uint32_u *)&g_1477aed20 >= 33) {
                 *(uint32_u *)&g_1477aed24 = 0;
-                v12 = *(uint64_u *)&g_1477aed28;
-                if (((v12 == 0) | (v12 == (uint64_t)&g_1477aed30)) == 0) {
-                    sub_144d9c130(v12);
+                v13 = *(uint64_u *)&g_1477aed28;
+                if (((v13 == 0) | (v13 == (uint64_t)&g_1477aed30)) == 0) {
+                    sub_144d9c130(v13);
                 }
                 *(ptr_u *)&g_1477aed28 = (void *)&g_1477aed30;
                 *(uint32_u *)&g_1477aed20 = 32;
             }
             sub_140465670(&g_1477aed08); return;
         }
-        v13 = v1;
-        v14 = *(uint32_u *)&g_1477aed08;
-        v15 = v1 == v14;
-        *(uint32_u *)&g_1477aed08 = v15 ? v1 + 0x10000 : v14;
-        if (v1 != v14) {
-            v1 = v15 ? v13 : (uint64_t)v14;
+        v14 = v1;
+        v15 = atomic_cas32((uint64_t)&g_1477aed08, v1, v1 + 0x10000);
+        v16 = v1 == v15;
+        if (v1 != v15) {
+            v1 = v16 ? v14 : (uint64_t)v15;
             continue;
         }
-        v16 = *(uint64_u *)&g_1477aed18;
-        v17 = ((uint32_t)*(uint64_u *)&g_1477aed18 >> 7) & 0xffffff;
-        v18 = v17;
-        while (v18 != 0) {
-            if (v16 < 4294967296) {
+        v17 = *(uint64_u *)&g_1477aed18;
+        v18 = ((uint32_t)*(uint64_u *)&g_1477aed18 >> 7) & 0xffffff;
+        v19 = v18;
+        while (v19 != 0) {
+            if (v17 < 4294967296) {
                 pause();
-                v16 = *(uint64_u *)&g_1477aed18;
+                v17 = *(uint64_u *)&g_1477aed18;
             } else {
-                v19 = *(uint64_u *)&g_1477aed18;
-                v20 = v16 == v19;
-                *(uint64_u *)&g_1477aed18 = v20 ? v16 + -4294967296 : v19;
-                v21 = v20 ? v16 : v19;
-                if (v16 == v21) goto L_b15;
-                v16 = v21;
+                v20 = atomic_cas64((uint64_t)&g_1477aed18, (uint64_t)v17, (uint64_t)(v17 + -4294967296));
+                v21 = v17 == v20;
+                v22 = v21 ? v17 : v20;
+                if (v17 == v22) goto L_b15;
+                v17 = v22;
             }
-            v18 = v18 - 1;
+            v19 = v19 - 1;
         }
-        v22 = *(uint64_u *)&g_1477aed18;
+        v23 = *(uint64_u *)&g_1477aed18;
         do {
-            local_30 = v22;
-            for (; v22 <= 4294967295; v22 = local_30) {
+            local_30 = v23;
+            for (; v23 <= 4294967295; v23 = local_30) {
                 if ((uint8_t)sub_140006180(&g_1477aed18, 1, &local_30) != 0) goto L_b15;
             }
-            v23 = *(uint64_u *)&g_1477aed18;
-            v24 = v22 == v23;
-            *(uint64_u *)&g_1477aed18 = v24 ? v22 + -4294967296 : v23;
-            v22 = v24 ? v22 : v23;
-        } while (local_30 != (uint64_t)v22);
+            v24 = atomic_cas64((uint64_t)&g_1477aed18, (uint64_t)v23, (uint64_t)(v23 + -4294967296));
+            v25 = v23 == v24;
+            v23 = v25 ? v23 : v24;
+        } while (local_30 != (uint64_t)v23);
     L_b15:
-        v1 = v13;
+        v1 = v14;
     }
 }

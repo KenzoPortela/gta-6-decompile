@@ -8,25 +8,26 @@
 
 void sub_141fbe4d0(struct s_141fbe4d0_0 *a1)
 {
-    void *v1, *v4;
+    void *v1, *v5;
     uint32_t v2;
-    uint64_t v3, v5;
+    uint64_t v3, v4, v6;
     uint64_t local_28;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 6;
+        v4 = 0;
         do {
-            v4 = v1 + v3;
-            if (*(uint16_u *)(v4 + 26) == 0) goto continue_b8;
-            v5 = *(uint64_u *)(v4 + 16);
-            if (v5 != 0) {
-                sub_144d9c130(v5);
+            v5 = v1 + v4;
+            if (*(uint16_u *)(v5 + 26) == 0) goto continue_b8;
+            v6 = *(uint64_u *)(v5 + 16);
+            if (v6 != 0) {
+                sub_144d9c130(v6);
             }
         continue_b8:
-            v3 = v3 + 64;
-        } while ((uint64_t)v2 << 6 != v3);
+            v4 = v4 + 64;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;

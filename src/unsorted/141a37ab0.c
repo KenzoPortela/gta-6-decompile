@@ -38,7 +38,7 @@ void sub_141a37ab0(struct class_146707560 *a1, void *a2)
                         sub_140240750(local_30, &local_28, v6, 1, 0);
                         v7 = (struct s_141a37ab0_36 *)local_28;
                         if (v7 != NULL) {
-                            if ((uint32_t)VCALL(v7, 6)(v7)   == 29) {
+                            if (((uint32_t (*)(FD_ANYARGS))VCALL(v7, 6))(v7)   == 29) {
                                 sub_144894130(v7->f0x108_32, v7->f0x110_64, a2, v5->f0x18_32); return;
                             }
                         }

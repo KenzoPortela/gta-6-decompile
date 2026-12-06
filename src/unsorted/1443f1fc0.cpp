@@ -18,9 +18,9 @@ int8_t class_1465fdf20::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = sub_144f3aef0(v1->f0x9c_32);
         if (v2 != 0) {
-            v3 = sub_1450e52e0(((void *)(v2 + 16)), 232);
+            v3 = sub_1450e52e0(v2 + 16, 232);
             if ((uint32_t)v3 != 0) {
-                v4 = sub_144dc06c0((uint32_t)v3);
+                v4 = sub_144dc06c0((uint32_t)v3, 232);
                 return (uint32_t)v4 < this->f0x14_32;
             }
         }

@@ -5,7 +5,7 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/14013e470.h"
 
-void sub_144ffda20(void *a1)
+int8_t sub_144ffda20(void *a1)
 {
     struct s_144ffda20_32 *v1;
     uint64_t v2, v4, v5;
@@ -31,15 +31,13 @@ void sub_144ffda20(void *a1)
     local_18 = *(uint128_u *)((void *)v1 + 16);
     v6 = (struct s_144ffda20_34 *)v3->f0x50_64;
     v7 = (struct s_144ffda20_35 *)v6->f0x8_64;
-    sub_144ffdad0(v6->f0x0_64, v7->f0x0_64, v7->f0x30_32, v1->f0x8_64, &local_18);
-    return;
+    return sub_144ffdad0(v6->f0x0_64, v7->f0x0_64, v7->f0x30_32, v1->f0x8_64, &local_18);
 }
 
-void sub_144ffdad0(void *a1, void *a2, uint32_t a3, uint64_t a4, uint64_t a5)
+int8_t sub_144ffdad0(void *a1, void *a2, uint32_t a3, uint64_t a4, uint64_t a5)
 {
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a5;
-    sub_14013e470(a1, a2, a3, (uint32_t)(a4 >> 32), (uint32_t)a4, &local_18);
-    return;
+    return sub_14013e470(a1, a2, a3, (uint32_t)(a4 >> 32), (uint32_t)a4, &local_18);
 }

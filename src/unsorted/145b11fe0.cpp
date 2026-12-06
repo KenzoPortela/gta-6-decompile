@@ -33,7 +33,7 @@ struct class_1465b93f0 *class_1465b93f0::ctor(struct class_1466469e0 *a2)
     uint32_t v1, v2;
 
     ((struct class_1465be260 *)((struct class_1465be260 *)self))->ctor(a2);
-    self->vt = ((struct class_1465b93f0_vtbl *)((void *)&g_1465b93f0));
+    self->vt = (void *)&g_1465b93f0;
     ((struct class_1466415c0 *)((struct class_1466415c0 *)((uint64_t)self + 96)))->ctor();
     ((struct class_1466415c0 *)((struct class_1466415c0 *)((uint64_t)self + 256)))->ctor();
     ((struct class_1466415a0 *)((struct class_1466415a0 *)&self->f0x1a0_64))->ctor();

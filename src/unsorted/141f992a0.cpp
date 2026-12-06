@@ -27,16 +27,16 @@ int32_t class_146284830::vf86(struct s_1400016d0_33 *a2)
     if ((uint32_t)v1 > 7) {
         return v1;
     }
-    v2 = (struct s_141f992a0_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v2 = (struct s_141f992a0_32 *)sub_145245780(this);
     v3 = v2 != NULL;
     if (v3 || (this->f0x112_8 & 4) != 0) {
         if ((void *)v2 == a2) {
             v1 = 197;
         } else {
             v4 = v2 == NULL;
-            v5 = ((uint64_t)(sub_145282ce0(a2, 1, 0, 0)));
+            v5 = sub_145282ce0(a2, 1, 0, 0);
             if (((v5 == 0) | v4) == 0) {
-                if (((uint64_t)(sub_145282ce0(v2, 1, 0, 0))) != v5) {
+                if (sub_145282ce0(v2, 1, 0, 0) != v5) {
                     return 176;
                 }
             }
@@ -54,7 +54,7 @@ int32_t class_146284830::vf86(struct s_1400016d0_33 *a2)
             }
             v8 = (struct s_141f992a0_34 *)sub_1451e6790(v2->f0x9c_32);
             if (v8 != NULL) {
-                if ((uint8_t)sub_1403d1e90(((struct s_140327dc0_0 *)(v8->f0x10_64)), a2) != 0) {
+                if ((uint8_t)sub_1403d1e90(v8->f0x10_64, a2) != 0) {
                     return 348;
                 }
             }

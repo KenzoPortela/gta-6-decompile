@@ -16,7 +16,7 @@ int32_t class_1462978b0::vf8()
     struct s_1426c5ae0_33 *v3;
     struct s_1408f0f80_0 *v4;
 
-    v1 = (struct s_1426c5ae0_32 *)sub_145245810(((struct class_14626b050 *)(this)));
+    v1 = (struct s_1426c5ae0_32 *)sub_145245810(this);
     v2 = (rsi & 0xffffffffffffff00) | 1;
     if (v1 == NULL) {
         return v2;

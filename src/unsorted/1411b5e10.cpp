@@ -24,9 +24,9 @@ int32_t class_146651b80::vf180()
     uint8_t local_26;
 
     v1 = (struct s_1411b5e10_32 *)this->f0x10_64;
-    sub_14047fe70(((struct s_14047fe70_0 *)(&local_26)));
+    sub_14047fe70(&local_26);
     if (*(uint8_t *)&g_14abcdc80 == 0) {
-        sub_140004b40(((struct s_140004b40_0 *)(&g_14abcdc88)));
+        sub_140004b40(&g_14abcdc88);
         if (*(uint8_t *)&g_14abcdc80 == 0) {
             v2 = (struct class_1466d09d0 *)sub_144f97130(80);
             if (v2 != NULL) {
@@ -34,20 +34,18 @@ int32_t class_146651b80::vf180()
                 v3 = (struct class_14633d7c0 *)sub_144f97130(24);
                 if (v3 != NULL) {
                     v3->f0x8_64 = 0x100000001;
-                    v3->vt = ((struct class_14633d7c0_vtbl *)((void *)&g_14633d7c0));
+                    v3->vt = (void *)&g_14633d7c0;
                     v3->f0x10_64 = (uint64_t)v2;
                 }
             } else {
                 v3 = NULL;
             }
-            v4 = ((struct s_140003fc0_36 *)(*(ptr_u *)&g_14abcdcb0));
+            v4 = *(ptr_u *)&g_14abcdcb0;
             if (v4 != NULL) {
-                v5 = v4->f0x8_32;
-                v4->f0x8_32 = v5 - 1;
+                v5 = atomic_add32((uint64_t)&v4->f0x8_32, 0xffffffff);
                 if (v5 == 1) {
                     VCALL(v4, 1)(v4);
-                    v6 = v4->f0xc_32;
-                    v4->f0xc_32 = v6 - 1;
+                    v6 = atomic_add32((uint64_t)&v4->f0xc_32, 0xffffffff);
                     if (v6 == 1) {
                         VCALL(v4, 2)(v4);
                     }
@@ -57,9 +55,9 @@ int32_t class_146651b80::vf180()
             *(ptr_u *)&g_14abcdcb0 = v3;
             *(uint8_t *)&g_14abcdc80 = 1;
         }
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14abcdc88)));
+        sub_144d9dab0(&g_14abcdc88);
     }
-    sub_14047fdb0(v1, ((struct s_14047fe70_0 *)(&local_26)));
+    sub_14047fdb0(v1, &local_26);
     if ((local_26 & 8) == 0) {
         if ((uint8_t)sub_144e23920(v1->f0x9c_32) != 0) {
             v7 = sub_1411b4280(v1);

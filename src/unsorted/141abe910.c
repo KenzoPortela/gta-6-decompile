@@ -50,7 +50,14 @@ void sub_141abe910(struct s_141abe910_0 *a1, uint64_t a2)
         v6 = *(ptr_u *)&g_14abb6918;
         v7 = v4 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-        if ((~v8 & v6->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v4 & 0xfffe0000)) {
+        if ((~v8 & v6->f0x30_32) != 0) {
+            v5 = (void *)a1->f0x438_64;
+            if (v5 == NULL) {
+                return;
+            }
+            sub_14573f060(v5 + 48, a2); return;
+        }
+        if ((v8 & 0x7fe0000) != (v4 & 0xfffe0000)) {
             v5 = (void *)a1->f0x438_64;
             if (v5 == NULL) {
                 return;

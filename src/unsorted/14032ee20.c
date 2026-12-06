@@ -22,6 +22,7 @@ int8_t sub_14032ee20(struct s_14032ee20_0 *a1)
     struct s_14032ee20_34 *v4;
     uint32_t v5;
     uint128_t v6, v7;
+    uint8_t v11;
     uint128_t local_38;
 
     v1 = a1->f0x18_f32;
@@ -59,8 +60,9 @@ int8_t sub_14032ee20(struct s_14032ee20_0 *a1)
             v9 = as_f32(rsqrtss(as_u32(v8)));
             v10 = as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v8) & as_u32(f32_fma(f32_fma(v9 * v9 * v8, -0.5f, 0.5f), v9, v9) * v8));
             if (v10 > 0.0f) {
+                v11 = 1;
                 if (a1->f0x1c_f32 + -0.25f > v1 / v10) {
-                    return 1;
+                    return v11;
                 }
             }
         }

@@ -104,7 +104,7 @@ struct s_140001550_33;
 void sub_143685220(struct class_146485110 *a1, void *a2, uint32_t a3);
 int32_t sub_143685290(struct s_143685290_0 *a1, void *a2, struct s_143685290_2 *a3);
 uint64_t sub_1436855a0(struct s_1436855a0_0 *a1, struct s_1436855a0_1 *a2, void *a3, void *a4);
-int32_t sub_143685900(uint32_t a1, void *a2, uint32_t a3, uint32_t a4);
+void sub_143685900(uint32_t a1, void *a2, uint32_t a3, uint32_t a4);
 uint64_t sub_143685920(struct s_143685920_0 *a1, void *a2);
 void sub_143685a90(void *a1, void *a2, struct s_143685290_2 *a3);
 void *sub_143685aa0(struct s_143685aa0_0 *a1, struct s_143685aa0_1 *a2, void *a3);

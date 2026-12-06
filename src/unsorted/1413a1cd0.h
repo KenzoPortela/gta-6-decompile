@@ -54,7 +54,7 @@ _Static_assert(sizeof(struct class_14667fb20_vtbl) == 88, "");
     };
 struct class_14667fa50 { union { struct class_14667fa50_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14667fa50 
 #ifdef __cplusplus
-int32_t vf8(uint64_t a2, uint64_t a3, uint64_t a4, uint32_t a5, uint64_t a6); struct class_14667fa50 * ctor(void *a2); struct class_14667fa50 * ctor_2(struct class_14667fa50 *a2); struct class_14667fa50 * ctor_3(uint8_t a2); struct s_1401a1ca0_37 * vf7(struct s_1401a1ca0_37 *a2, uint64_t a3, uint64_t a4, uint32_t a5); void vf6(struct s_140026960_0 *a2, void *a3);
+int32_t vf8(uint64_t a2, uint64_t a3, uint64_t a4, uint32_t a5, uint64_t a6); struct class_14667fa50 * ctor(void *a2); struct class_14667fa50 * ctor_2(struct class_14667fa50 *a2); struct class_14667fa50 * ctor_3(uint8_t a2); struct s_1401a1ca0_37 * vf7(struct s_1401a1ca0_37 *a2, uint64_t a3, uint64_t a4, uint32_t a5); uint64_t vf6(struct s_140026960_0 *a2, void *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14667fa50) == 201, "");
@@ -78,7 +78,7 @@ _Static_assert(sizeof(struct class_14667fa50) == 201, "");
     uint8_t _pad_0x130[40];
 struct class_14667fb20 { union { struct class_14667fb20_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14667fb20 
 #ifdef __cplusplus
-int32_t vf3(); int32_t vf4(); int32_t vf5(void *a2, struct s_140026960_0 *a3); int32_t vf9(uint8_t a2); struct class_14667fb20 * ctor(void *a2); struct class_14667fb20 * ctor_2(struct class_14667fb20 *a2); struct class_14667fb20 * deleting_dtor(uint32_t a2); void vf0(); void vf10(struct s_141981ad0_1 *a2, uint32_t a3, uint32_t a4, uint32_t a5, uint64_t a6);
+int32_t vf3(); int32_t vf4(); int32_t vf5(void *a2, struct s_140026960_0 *a3); int32_t vf9(uint8_t a2); struct class_14667fb20 * ctor(void *a2); struct class_14667fb20 * ctor_2(struct class_14667fb20 *a2); struct class_14667fb20 * deleting_dtor(uint32_t a2); struct class_14667fb20 * vf0(); uint64_t vf10(struct s_141981ad0_1 *a2, uint32_t a3, uint32_t a4, uint32_t a5, uint64_t a6);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14667fb20) == 344, "");

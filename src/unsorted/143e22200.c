@@ -4,12 +4,14 @@
 #include "unsorted/141ed0060.h"
 #include "unsorted/145efe520.h"
 
-void sub_143e22200(void)
+int8_t sub_143e22200(void)
 {
+    uint64_t v1;
     uint8_t local_c[4];
 
     do {
-    } while ((uint8_t)sub_145efe520(local_c) != 0);
+        v1 = sub_145efe520(local_c);
+    } while ((uint8_t)v1 != 0);
     *(uint64_u *)&g_1498cc670 = 0;
-    return;
+    return v1;
 }

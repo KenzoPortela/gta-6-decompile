@@ -8,16 +8,18 @@
 int32_t sub_145750860(struct s_145750860_0 *a1, uint8_t a2)
 {
     uint32_t v1, v2;
-    struct s_1457508a0_1 *v3;
+    uint64_t v3;
+    struct s_1457508a0_1 *v4;
 
     v1 = (a1->f0x158_32 >> 18) & 1;
     v2 = a1->f0xd0_32;
+    v3 = ((uint64_t)v1 & 0xffffffffffffff00) | ((uint8_t)v1 & a2);
     if (a1->f0x68_32 == 0) {
-        v3 = NULL;
+        v4 = NULL;
     } else {
-        v3 = (struct s_1457508a0_1 *)a1->f0x20_64;
+        v4 = (struct s_1457508a0_1 *)a1->f0x20_64;
     }
-    return sub_1457508a0((uint32_t)((int32_t)(v2 << 7) >> 25), v3, ((uint64_t)v1 & 0xffffffffffffff00) | ((uint8_t)v1 & a2));
+    return sub_1457508a0((uint32_t)((int32_t)(v2 << 7) >> 25), v4, v3);
 }
 
 int32_t sub_1457508a0(uint32_t a1, struct s_1457508a0_1 *a2, uint32_t a3)

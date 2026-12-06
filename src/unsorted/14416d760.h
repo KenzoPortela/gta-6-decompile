@@ -29,7 +29,7 @@ extern "C" {
 #define s_14416e530_2 s_140066da0_32
 #define s_14416e530_35 s_140007210_32
 #define s_14416e530_39 s_140007210_32
-#define s_14416ed20_1 s_1400044d0_32
+#define s_14416ed20_1 s_1400044d0_16
 #define s_14416ed20_33 s_1400019e0_34
 #define s_14416ef40_33 s_140007210_32
 #define s_14416fe50_33 s_142b8fab0_0
@@ -177,7 +177,7 @@ struct class_1465ae7c0;
 struct s_14416d760_1;
 struct s_140001440_32;
 struct s_140066da0_32;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 struct s_14003aff0_32;
 struct s_1400016d0_33;
 struct s_1400016d0_33;

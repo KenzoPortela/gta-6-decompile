@@ -126,7 +126,7 @@ int32_t sub_141d05500(struct s_141d05500_0 *a1);
 void sub_141d05e80(struct s_141d05e80_0 *a1, struct s_141d05e80_1 *a2);
 void sub_141d06110(struct s_141d06110_0 *a1, struct s_141d06110_1 *a2);
 void sub_141d061d0(struct s_141d061d0_0 *a1, uint32_t a2, uint32_t a3);
-uint64_t sub_141d06270(void *a1, void *a2, uint64_t a3);
+void sub_141d06270(void *a1, void *a2, uint64_t a3);
 uint64_t sub_141d06660(void *a1, uint8_t a2);
 void sub_141d06bf0(struct s_141d06bf0_0 *a1, void *a2, uint64_t a3);
 void *sub_141d07a20(uint32_t a1);

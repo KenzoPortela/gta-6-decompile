@@ -9,12 +9,12 @@
 #include "unsorted/144ed5a70.h"
 #include "unsorted/144f1bb50.h"
 
-void class_1464f7070::vf4(struct s_14004dc20_0 *a2)
+int8_t class_1464f7070::vf4(struct s_14004dc20_0 *a2)
 {
     struct s_140b27130_0 *v1;
 
     v1 = (struct s_140b27130_0 *)sub_144e587b0(a2, this->f0x10_32);
-    sub_140b27130(v1, this->f0x14_8); return;
+    return sub_140b27130(v1, this->f0x14_8);
 }
 
 int8_t sub_140b27130(struct s_140b27130_0 *a1, uint8_t a2)

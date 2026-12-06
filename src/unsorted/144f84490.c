@@ -6,7 +6,7 @@
 #include "unsorted/14005af70.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_144f84490(void *a1, void *a2, struct s_144f84490_2 *a3)
+uint64_t sub_144f84490(void *a1, void *a2, struct s_144f84490_2 *a3)
 {
     void *v1;
     struct s_144f84490_2 *v2, *v3, *v4, *v9, *v10;
@@ -36,17 +36,16 @@ void sub_144f84490(void *a1, void *a2, struct s_144f84490_2 *a3)
         v6 = *(uint64_u *)&g_149e47718;
         for (;;) {
             a3->f0x0_16 = (uint16_t)(v6 >> 32);
-            v7 = *(uint64_u *)&g_149e47718;
+            v7 = atomic_cas64((uint64_t)&g_149e47718, v6, (uint32_t)(v6 + 1) | (((v6 & 0xffff000000000000) | v5) + 0x1000000000000));
             v8 = v6 == v7;
-            *(uint64_u *)&g_149e47718 = v8 ? (uint32_t)(v6 + 1) | (((v6 & 0xffff000000000000) | v5) + 0x1000000000000) : v7;
-            if (v8) {
-                sub_144d9dab0(v1); return;
-            }
             v6 = v8 ? v6 : v7;
+            if (v8) {
+                return sub_144d9dab0(v1);
+            }
         }
     }
     if (v2 == a3) {
-        sub_144d9dab0(v1); return;
+        return sub_144d9dab0(v1);
     }
     v9 = (struct s_144f84490_2 *)a3->f0x10_64;
     v10 = (struct s_144f84490_2 *)a3->f0x18_64;
@@ -62,7 +61,7 @@ void sub_144f84490(void *a1, void *a2, struct s_144f84490_2 *a3)
     }
     a3->f0x10_64 = (uint64_t)v2;
     *(ptr_u *)a1 = a3;
-    sub_144d9dab0(v1); return;
+    return sub_144d9dab0(v1);
 }
 
 void sub_144f845b0(struct s_144f845b0_0 *a1, void *a2)

@@ -16,10 +16,10 @@ struct s_145ad0170_0 *sub_145ad0170(struct s_145ad0170_0 *a1)
     a1->f0x0_64 = 0xffffffff00000000;
     a1->f0x10_32 = 0;
     a1->f0x1c_32 = 1000;
-    *(v256_u *)(((char *)((void *)a1)) + 80) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a1 + 80) = v256(0, 0, 0, 0);
     a1->f0x70_64 = (uint64_t)a1 + 120;
     a1->f0x68_32 = 1;
-    sub_145ad01e0(((struct s_14003ac60_0 *)(((char *)((void *)a1)) + 128)), 0x186a0);
+    sub_145ad01e0((void *)a1 + 128, 0x186a0);
     return a1;
 }
 

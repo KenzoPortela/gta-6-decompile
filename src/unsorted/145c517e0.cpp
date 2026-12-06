@@ -3,10 +3,11 @@
 #include "unsorted/145c517e0.h"
 #include "unsorted/140007d70.h"
 #include "unsorted/140985c90.h"
+#include "unsorted/1415cb230.h"
 #include "unsorted/142425c90.h"
 #include "unsorted/1443d5910.h"
 
-int32_t sub_145c517e0(void)
+void sub_145c517e0(void)
 {
     ((struct class_1465fb480 *)((struct class_1465fb480 *)&g_149ce2108))->ctor();
     *(ptr_u *)&g_149ce2108 = (void *)&g_1465fab90;
@@ -45,5 +46,5 @@ int32_t sub_145c517e0(void)
     *(uint16_u *)&g_149ce225c = *(uint16_u *)&g_149ce225c | 0x7ff;
     *(uint8_t *)&g_149ce225e = (*(uint8_t *)&g_149ce225e & 0xe0) | 0xf;
     *(uint64_u *)&g_149ce2260 = 0;
-    return 0;
+    return;
 }

@@ -37,36 +37,37 @@ void sub_14526d8a0(struct s_14526d8a0_0 *a1)
 {
     uint32_t v1;
     uint8_t v2;
-    void *v3, *v4;
-    uint64_t v5, v7;
-    struct s_145214360_0 *v6;
-    struct s_140054d50_0 *v8;
+    void *v3, *v5;
+    uint64_t v4, v6, v8;
+    struct s_145214360_0 *v7;
+    struct s_140054d50_0 *v9;
 
     v1 = a1->f0x1c_32;
     v2 = (v1 != 0) & (a1->f0x34_32 != 0);
     if (v1 != 0) {
         v3 = (void *)a1->f0x20_64;
-        v4 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
-        v5 = 0;
+        v4 = (uint64_t)v1 << 3;
+        v5 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
+        v6 = 0;
         for (;;) {
-            v6 = *(ptr_u *)(v3 + v5);
-            v7 = sub_14526d9d0(v6, v4);
-            if ((uint8_t)v7 != 0) {
-                sub_145214360(v6, v4);
-                v7 = (uint32_t)v7;
+            v7 = *(ptr_u *)(v3 + v6);
+            v8 = sub_14526d9d0(v7, v5);
+            if ((uint8_t)v8 != 0) {
+                sub_145214360(v7, v5);
+                v8 = (uint32_t)v8;
             }
-            v5 = v5 + 8;
-            v2 = v2 | ((uint8_t)v7 ^ 1);
-            if ((uint64_t)v1 << 3 == v5) break;
+            v6 = v6 + 8;
+            v2 = v2 | ((uint8_t)v8 ^ 1);
+            if (v4 == v6) break;
         }
     }
     if ((uint8_t)sub_14526d990(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1520), a1) == 0) {
         sub_14526db40(a1);
     }
     if ((v2 & 1) != 0) {
-        v8 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1528);
-        if ((uint8_t)sub_14526d990(v8, a1) == 0) {
-            sub_1410ffe40(v8, a1); return;
+        v9 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1528);
+        if ((uint8_t)sub_14526d990(v9, a1) == 0) {
+            sub_1410ffe40(v9, a1); return;
         }
     }
     return;
@@ -259,7 +260,7 @@ int8_t sub_14526dcd0(uint32_t a1, struct s_14526dcd0_1 *a2)
             if (v4 != NULL) {
                 v5 = v2 * v1->f0x8_32;
                 *(uint128_t *)local_18 = 0;
-                ((void (*)(FD_ANYARGS))class_1462e68f0__vf68)((struct class_1462e68f0 *)((uint64_t)v4 + v5), local_18,   &rax);
+                class_1462e68f0__vf68((struct class_1462e68f0 *)((uint64_t)v4 + v5), local_18,   &rax);
                 if (*(float_u *)&local_18[12] > 0.3f) {
                     return 1;
                 }

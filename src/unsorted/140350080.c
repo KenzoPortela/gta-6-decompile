@@ -10,7 +10,7 @@ int8_t sub_140350080(struct s_140350080_0 *a1, uint64_t a2)
 
     v1 = sub_1403500d0(a1->f0x758_64, (a2 & 0xffffffffffff0000) | 4);
     v2 = (struct s_140350080_32 *)a1->f0x758_64;
-    if (__builtin_expect(!!(v2->f0x19a9d_8 == 0 && v2->f0x19aa2_8 == 0), 0)) {
+    if (v2->f0x19a9d_8 == 0 && v2->f0x19aa2_8 == 0) {
         v1 = (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & (a1->f0x8c4_32 != 0));
     }
     return v1;

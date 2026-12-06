@@ -29,7 +29,7 @@ void sub_142d027c0(uint32_t a1)
             sub_144d9c130(v2);
         }
     }
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 240);
     *(uint64_u *)&g_14a9ec8e0 = 0;
     return;
 }

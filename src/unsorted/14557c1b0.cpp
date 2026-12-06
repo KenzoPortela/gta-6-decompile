@@ -25,7 +25,7 @@ int32_t class_1464f0510::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     if (this->f0x18_8 == 1) {
-        v3 = sub_141b91f30(((struct s_1406b8d70_0 *)(v2)));
+        v3 = sub_141b91f30(v2);
         if ((uint8_t)v3 == 0) {
             return 0;
         }

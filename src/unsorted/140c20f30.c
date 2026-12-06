@@ -4,27 +4,28 @@
 
 void sub_140c20f30(void *a1, uint64_t a2, void *a3)
 {
-    uint64_t v1, v2, v3;
-    void *v4, *v5, *v6, *v7;
+    uint64_t v1, v2, v3, v4;
+    void *v5, *v6, *v7, *v8;
 
     v1 = a2 - 1;
-    if (__builtin_expect(!!(a2 > 40), 0)) {
-        v2 = a2 >> 3;
-        v3 = v2 << 1;
-        v4 = a1 + v3;
-        sub_140c20ff0(a1, v4, a1 + (v2 << 2), *(uint64_u *)a3);
-        v5 = a1 + (a2 & 0xfffffffffffffffe);
-        sub_140c20ff0(a1 + (((a2 >> 1) - v2) << 1), v5, v5 + v3, *(uint64_u *)a3);
-        v6 = a1 + ((v1 - v2) << 1);
-        sub_140c20ff0(a1 + ((v1 - v3) << 1), v6, a1 + (v1 << 1), *(uint64_u *)a3);
-        a1 = v4;
-        v7 = *(ptr_u *)a3;
+    v2 = a2 >> 1;
+    if (a2 > 40) {
+        v3 = a2 >> 3;
+        v4 = v3 << 1;
+        v5 = a1 + v4;
+        sub_140c20ff0(a1, v5, a1 + (v3 << 2), *(uint64_u *)a3);
+        v6 = a1 + (a2 & 0xfffffffffffffffe);
+        sub_140c20ff0(a1 + ((v2 - v3) << 1), v6, v6 + v4, *(uint64_u *)a3);
+        v7 = a1 + ((v1 - v3) << 1);
+        sub_140c20ff0(a1 + ((v1 - v4) << 1), v7, a1 + (v1 << 1), *(uint64_u *)a3);
+        a1 = v5;
+        v8 = *(ptr_u *)a3;
     } else {
-        v5 = a1 + (a2 & 0xfffffffffffffffe);
-        v6 = a1 + (v1 << 1);
-        v7 = *(ptr_u *)a3;
+        v6 = a1 + (a2 & 0xfffffffffffffffe);
+        v7 = a1 + (v1 << 1);
+        v8 = *(ptr_u *)a3;
     }
-    sub_140c20ff0(a1, v5, v6, v7); return;
+    sub_140c20ff0(a1, v6, v7, v8); return;
 }
 
 void sub_140c20ff0(void *a1, void *a2, void *a3, void *a4)

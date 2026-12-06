@@ -7,10 +7,12 @@ extern "C" {
 #define s_14304cbb0_1 s_140001440_32
 #define s_14304cc00_1 s_14304cbb0_1
 #define s_14304cc60_1 s_14304cbb0_1
+#define s_140a00f00_0 s_14002fc40_0
 
 #define s_14304cbb0_0 class_1463be4b0
 
 struct class_1463be4b0;
+struct s_14002fc40_0;
 struct s_140001440_32;
 struct s_140001440_32;
 struct s_140001440_32;

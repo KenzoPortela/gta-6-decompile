@@ -4,8 +4,9 @@
 
 void sub_140a1fe20(void *a1, void *a2, void *a3, uint32_t a4, uint32_t a5, uint32_t a6, uint8_t a7, uint32_t a8)
 {
-    uint32_t v1, v4, v6, v7, v8;
+    uint32_t v1, v4, v6, v7, v9;
     uint8_t v2, v3, v5;
+    bool v8;
 
     v1 = a8;
     v2 = a7;
@@ -20,22 +21,23 @@ void sub_140a1fe20(void *a1, void *a2, void *a3, uint32_t a4, uint32_t a5, uint3
     }
     v7 = *(uint32_u *)a2;
     if ((int32_t)v7 >= 0) {
-        if (v4 == 41 || v4 == 89 || ((((uint8_t)~(a4 >> (v3 & 0x1f)) & 7) != 0) | v5) != 0) {
+        v8 = ((uint8_t)~(a4 >> (v3 & 0x1f)) & 7) != 0;
+        if (v4 == 41 || v4 == 89 || (v8 | v5) != 0) {
             if (v7 > 127) {
                 *(uint32_u *)a2 = 0xffffffff;
                 return;
             }
-            v8 = *(uint32_u *)a1 + 1;
-            if (v8 > 3 || ((*(uint64_u *)(a3 + ((uint64_t)v8 << 3) + 80) == 0) | v2) != 0) {
+            v9 = *(uint32_u *)a1 + 1;
+            if (v9 > 3 || ((*(uint64_u *)(a3 + ((uint64_t)v9 << 3) + 80) == 0) | v2) != 0) {
                 *(uint32_u *)a2 = 0xffffffff;
                 return;
             }
-            *(uint32_u *)a1 = v8;
+            *(uint32_u *)a1 = v9;
             *(uint32_u *)a2 = 0xffffffff;
             return;
         }
     }
-    if (__builtin_expect(!!(v1 < 255), 0)) {
+    if (v1 < 255) {
         *(uint32_u *)a2 = 0xffffffff;
         return;
     }

@@ -7,20 +7,23 @@
 #include "unsorted/140935d20.h"
 #include "unsorted/1450bb4a0.h"
 
-void class_14651c380::vf109(uint64_t a2, uint64_t a3)
+uint64_t class_14651c380::vf109(uint64_t a2, uint64_t a3)
 {
-    struct s_1414d9690_32 *v1;
-    void *v2;
+    uint32_t v1;
+    struct s_1414d9690_32 *v2;
 
     ((struct class_14651ccc0 *)((struct class_14651ccc0 *)this))->vf109();
-    if ((uint32_t)this->f0x155_8 - 3 >= 2 && (this->f0x154_8 & 1) != 0) {
-        v1 = (struct s_1414d9690_32 *)this->f0x48_64;
-        if (v1 != NULL) {
-            v2 = (void *)sub_1450bb780(v1->f0x9c_32);
+    v1 = (uint32_t)this->f0x155_8 - 3;
+    if (v1 < 2 || (this->f0x154_8 & 1) == 0) {
+        v2 = (struct s_1414d9690_32 *)(uint64_t)v1;
+    } else {
+        v2 = (struct s_1414d9690_32 *)this->f0x48_64;
+        if (v2 != NULL) {
+            v2 = (struct s_1414d9690_32 *)sub_1450bb780(v2->f0x9c_32);
             if (v2 != NULL) {
-                VCALL(v2, 31)(v2, this, a2, a3); return;
+                return VCALL(v2, 31)(v2, this, a2, a3);
             }
         }
     }
-    return;
+    return (uint64_t)v2;
 }

@@ -3,9 +3,9 @@
 #include "unsorted/14032aa60.h"
 #include "unsorted/14032aa20.h"
 
-void sub_14032aa60(struct s_14032aa60_0 *a1)
+uint64_t sub_14032aa60(struct s_14032aa60_0 *a1)
 {
-    ((struct class_146393780 *)((struct class_146393780 *)a1->f0x0_64))->ctor(((void *)(a1->f0x8_64))); return;
+    return ((uint64_t)(((struct class_146393780 *)((struct class_146393780 *)a1->f0x0_64))->ctor(((void *)(a1->f0x8_64)))));
 }
 
 struct class_146393780 *class_146393780::ctor(void *a2)

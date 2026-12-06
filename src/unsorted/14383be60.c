@@ -31,8 +31,10 @@ void sub_14383be60(struct s_14383be60_0 *a1, struct s_14383be60_1 *a2)
         v4 = *(ptr_u *)&g_14abb6918;
         v5 = v3 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-        if ((~v6 & v4->f0x30_32) == 0 && (v6 & 0x7fe0000) == (v3 & 0xfffe0000) && v5 * v4->f0x8_32 + v4->f0x0_64 == (uint64_t)a2) {
-            return;
+        if ((~v6 & v4->f0x30_32) == 0) {
+            if ((v6 & 0x7fe0000) == (v3 & 0xfffe0000) && v5 * v4->f0x8_32 + v4->f0x0_64 == (uint64_t)a2) {
+                return;
+            }
         }
     }
     if ((uint8_t)sub_14175f090(a1) == 0) {

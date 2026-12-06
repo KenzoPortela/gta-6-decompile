@@ -592,7 +592,7 @@ void sub_140efc750(struct class_1466d89c0 *a1, struct s_140efc750_1 *a2);
 int32_t sub_140efc950(struct class_1466d89c0 *a1, struct s_140efc950_1 *a2);
 int8_t sub_140efca30(struct class_1466d89c0 *a1, struct s_140efca30_1 *a2);
 uint128_t sub_140efcdc0(struct class_1466d89c0 *a1, void *a2);
-uint128_t sub_140efce20(struct s_140efce20_0 *a1, void *a2);
+void sub_140efce20(struct s_140efce20_0 *a1, void *a2);
 int8_t sub_140efd010(struct class_1466d89c0 *a1, struct s_140efd010_1 *a2);
 int8_t sub_140efd330(struct class_1466d89c0 *a1, struct s_140efd330_1 *a2, void *a3, void *a4);
 int8_t sub_140efd8e0(struct s_140efd8e0_0 *a1, uint32_t a2, void *a3);

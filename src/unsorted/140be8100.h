@@ -140,7 +140,7 @@ extern uint64_t g_1477bc190;
 
 void sub_140be8120(struct s_140be8120_0 *a1);
 void sub_140be8140(struct s_140be8140_0 *a1, struct s_140be8140_1 *a2);
-int32_t sub_140be81e0(struct s_140be81e0_0 *a1);
+void sub_140be81e0(struct s_140be81e0_0 *a1);
 
 #ifdef __cplusplus
 }

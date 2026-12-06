@@ -61,7 +61,7 @@ struct s_14032f0d0_0;
 struct s_14032f0d0_0;
 struct s_140003fc0_0;
 
-uint64_t sub_14032f010(struct s_14032f010_0 *a1, struct s_14032f010_1 *a2);
+void sub_14032f010(struct s_14032f010_0 *a1, struct s_14032f010_1 *a2);
 struct s_14032f0d0_0 *sub_14032f0d0(struct s_14032f0d0_0 *a1);
 void sub_14032f110(struct s_14032f110_0 *a1);
 void sub_14032f1f0(struct s_14032f1f0_0 *a1, uint32_t a2);

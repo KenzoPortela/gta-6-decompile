@@ -10,14 +10,14 @@
 int8_t sub_141d8bd90(void *a1, struct s_141d8bd90_1 *a2)
 {
     uint128_t v1, v2;
-    uint32_t v3, v7, v10, v14, v17;
+    uint32_t v3, v7, v10, v14, v18;
     int32_t v4;
-    void *v5, *v8, *v16;
+    void *v5, *v8, *v17;
     int64_t v6;
     uint64_t v9, v11;
     struct s_141d8bd90_32 *v12;
     uint16_t v13;
-    uint8_t v15;
+    uint8_t v15, v16;
     uint8_t local_b0[17];
     uint128_t local_98;
     uint128_t local_88;
@@ -55,17 +55,18 @@ int8_t sub_141d8bd90(void *a1, struct s_141d8bd90_1 *a2)
         if (v12 == NULL) goto continue_b12;
         v13 = v12->f0x8_16;
         v14 = v10 >> 16;
-        v15 = v12->f0x48_16 != 0;
-        if (v14 >= v13 || ((v13 != 0) | v15) == 0) goto continue_b12;
-        v16 = (void *)v12->f0x0_64;
-        if (v16 == NULL || *(uint8_t *)(v16 + (uint64_t)v14 * 52 + 43) >= 5) goto continue_b12;
+        v15 = v13 != 0;
+        v16 = v12->f0x48_16 != 0;
+        if (v14 >= v13 || (v15 | v16) == 0) goto continue_b12;
+        v17 = (void *)v12->f0x0_64;
+        if (v17 == NULL || *(uint8_t *)(v17 + (uint64_t)v14 * 52 + 43) >= 5) goto continue_b12;
         if ((uint32_t)v6 != v7) {
             *(uint32_u *)v9 = *(uint32_u *)(v8 + ((uint64_t)(v7 - 1) << 2));
             v7 = a2->f0x4_32;
         }
-        v17 = v7 - 1;
-        a2->f0x4_32 = v17;
-        v7 = v17;
+        v18 = v7 - 1;
+        a2->f0x4_32 = v18;
+        v7 = v18;
     continue_b12:
         if (v6 > 1) {
             v6 = v6 - 1;

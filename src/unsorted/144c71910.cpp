@@ -20,7 +20,7 @@ void class_146704030::sub_144c71910()
     uint128_t v7, v9;
     float v8, v10;
 
-    v1 = (struct s_144c71910_33 *)sub_145227ef0(((struct class_1466cb1e0 *)(this->f0x160_64)));
+    v1 = (struct s_144c71910_33 *)sub_145227ef0(this->f0x160_64);
     if (v1 == NULL) {
         return;
     }
@@ -32,7 +32,7 @@ void class_146704030::sub_144c71910()
         v3 = this->f0x219_8;
         v4 = this->f0x208_32;
         v5 = this->f0x20c_32;
-        sub_144a4fab0(v1, ((struct s_1400016d0_33 *)(sub_1403803c0(this))), v4, v5, 0, 0, 0, v2, 0, v3, 1);
+        sub_144a4fab0(v1, sub_1403803c0(this), v4, v5, 0, 0, 0, v2, 0, v3, 1);
         v6 = (void *)this->f0x200_64;
         if (v6 == NULL) {
             v7 = 0;
@@ -40,7 +40,7 @@ void class_146704030::sub_144c71910()
             v8 = this->f0x214_f32;
             v9 = VCALL(v6, 4)(v6);
             v10 = v1->f0x544_f32 * this->f0x21c_f32;
-            v7 = (uint128_t)as_u32(f32_fma(v8, as_f32((uint32_t)v9), v10 / as_f32((uint32_t)sub_140385bf0(((struct s_140004850_16 *)(this->f0x8_64)), this->f0x1f8_32))));
+            v7 = (uint128_t)as_u32(f32_fma(v8, as_f32((uint32_t)v9), v10 / as_f32((uint32_t)sub_140385bf0(this->f0x8_64, this->f0x1f8_32))));
         }
         sub_144a4ff30(v1, v7); return;
     }

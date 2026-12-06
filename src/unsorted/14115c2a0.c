@@ -293,7 +293,7 @@ L_b17:
         return v36;
     }
     if ((v36 >> 9) & 1) {
-        ((uint128_t (*)(FD_ANYARGS))sub_141a1bbd0)(local_58,   &v4);
+        sub_141a1bbd0(local_58,   &v4);
         return v4;
     }
     v4 = sub_145282af0(local_58);

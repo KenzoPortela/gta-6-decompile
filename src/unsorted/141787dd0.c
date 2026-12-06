@@ -15,7 +15,7 @@
 #include "unsorted/1457c0e40.h"
 #include "unsorted/1457c0ee0.h"
 
-void sub_141787dd0(struct s_141787dd0_0 *a1, uint32_t a2, uint8_t a3)
+struct s_141787e30_0 *sub_141787dd0(struct s_141787dd0_0 *a1, uint32_t a2, uint8_t a3)
 {
     struct s_141787e30_0 *v1;
 
@@ -25,9 +25,9 @@ void sub_141787dd0(struct s_141787dd0_0 *a1, uint32_t a2, uint8_t a3)
         v1 = (struct s_141787e30_0 *)sub_141787e20(a1);
     }
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_141787e30(v1, a2, a3); return;
+    return sub_141787e30(v1, a2, a3);
 }
 
 uint64_t sub_141787e20(struct s_141787f30_0 *a1)
@@ -35,7 +35,7 @@ uint64_t sub_141787e20(struct s_141787f30_0 *a1)
     return sub_141787f30(a1);
 }
 
-void sub_141787e30(struct s_141787e30_0 *a1, uint32_t a2, uint8_t a3)
+struct s_1457c0ee0_0 *sub_141787e30(struct s_141787e30_0 *a1, uint32_t a2, uint8_t a3)
 {
     struct s_14050c730_0 *v1;
     uint32_t v2;
@@ -47,23 +47,23 @@ void sub_141787e30(struct s_141787e30_0 *a1, uint32_t a2, uint8_t a3)
         v2 = a1->f0x68_32;
         v3 = (struct s_141787eb0_0 *)sub_14050c730(v1, v2);
         if (v3 != NULL) {
-            sub_141787eb0(v3, a2); return;
+            return sub_141787eb0(v3, a2);
         }
         v4 = (struct s_1457c0ee0_0 *)sub_1408fba90(v1, v2);
     } else {
         v3 = (struct s_141787eb0_0 *)sub_141787fd0(a1);
         if (v3 != NULL) {
-            sub_141787eb0(v3, a2); return;
+            return sub_141787eb0(v3, a2);
         }
         v4 = (struct s_1457c0ee0_0 *)sub_1457c0e40(a1);
     }
     if (v4 != NULL) {
-        sub_1457c0ee0(v4, a2); return;
+        return sub_1457c0ee0(v4, a2);
     }
-    return;
+    return v4;
 }
 
-void sub_141787eb0(struct s_141787eb0_0 *a1, uint32_t a2)
+uint64_t sub_141787eb0(struct s_141787eb0_0 *a1, uint32_t a2)
 {
     struct s_14050c810_0 *v1;
     uint32_t v2;
@@ -81,9 +81,9 @@ void sub_141787eb0(struct s_141787eb0_0 *a1, uint32_t a2)
         sub_141134ca0(local_f8);
         *(uint32_u *)&local_f8[152] = 13;
         *(uint32_u *)&local_f8[156] = a2;
-        sub_141187220(local_f8, *(uint32_u *)(a1->f0x10_64 + 156));
+        v3 = (struct s_141787eb0_33 *)sub_141187220(local_f8, *(uint32_u *)(a1->f0x10_64 + 156));
     }
-    return;
+    return (uint64_t)v3;
 }
 
 uint64_t sub_141787f30(struct s_141787f30_0 *a1)

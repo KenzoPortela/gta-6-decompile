@@ -5,17 +5,17 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/14059e840.h"
 
-void sub_1449616d0(struct s_1449616d0_0 *a1, struct s_1449616d0_1 *a2, void *a3)
+struct s_1449616d0_16 *sub_1449616d0(struct s_1449616d0_0 *a1, struct s_1449616d0_1 *a2, void *a3)
 {
     uint128_t v1, v2, v3, v4, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15;
-    struct s_1449616d0_32 *v5;
+    struct s_1449616d0_16 *v5;
     uint64_t v16;
 
     v1 = *(uint128_t *)a2;
     v2 = a2->f0xc_32;
     v3 = v_shuffle32x4(v2, v2, 0, 0, 0, 0);
     v4 = *(uint128_t *)a3;
-    v5 = (struct s_1449616d0_32 *)a1->f0x18_64;
+    v5 = (struct s_1449616d0_16 *)a1->f0x18_64;
     v5->f0x50_16 = 1;
     v6 = v_fadd32x4(v1, v1);
     v7 = v_shuffle32x4(v1, v1, 1, 2, 4, 7);
@@ -32,10 +32,10 @@ void sub_1449616d0(struct s_1449616d0_0 *a1, struct s_1449616d0_1 *a2, void *a3)
     v15 = v_fround_rtz32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v14), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v14, v14), v4));
     v16 = v_truncsats32to16x4(v_ftosi_rtz32x4(v15));
     *(uint128_t *)((void *)v5 + 64) = v_shuffle32x4(v_shuffle32x4(v4, v_fmuladd32x4(v_fneg32x4(v15), u128(0x4200000042000000, 0x4200000042000000), v4), 4, 5, 2, 3), ((uint128_t)v16 << 64) | v16, 0, 1, 2, 4);
-    return;
+    return v5;
 }
 
-void sub_1449617d0(void *a1)
+struct s_1449616d0_16 *sub_1449617d0(void *a1)
 {
     void *v1;
     uint64_t v2, v4, v5;
@@ -63,6 +63,5 @@ void sub_1449617d0(void *a1)
     v7 = (struct s_1449616d0_0 *)v3->f0x10_64;
     local_28 = *(uint128_u *)(v1 + 24);
     local_18 = v6;
-    sub_1449616d0(v7, &local_18, &local_28);
-    return;
+    return (struct s_1449616d0_16 *)sub_1449616d0(v7, &local_18, &local_28);
 }

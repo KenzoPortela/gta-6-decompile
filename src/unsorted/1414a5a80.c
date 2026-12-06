@@ -55,7 +55,7 @@ void sub_1414a5ae0(struct s_1414a5ae0_0 *a1, uint8_t a2)
     sub_1414a5b70(a1); return;
 }
 
-int32_t sub_1414a5b30(struct s_1414a5b30_0 *a1)
+void sub_1414a5b30(struct s_1414a5b30_0 *a1)
 {
     uint32_t v1;
 
@@ -66,13 +66,12 @@ int32_t sub_1414a5b30(struct s_1414a5b30_0 *a1)
     a1->f0x330_32 = v1;
     a1->f0x320_32 = v1;
     a1->f0x324_32 = 0;
-    return 0;
+    return;
 }
 
-float sub_1414a5b70(struct s_1414a5b70_0 *a1)
+void sub_1414a5b70(struct s_1414a5b70_0 *a1)
 {
     uint128_t v1, v2, v3, v4;
-    float v5;
 
     a1->f0x2a4_32 = 500;
     a1->f0x2a8_32 = *(uint32_u *)&g_14abbef40;
@@ -81,9 +80,8 @@ float sub_1414a5b70(struct s_1414a5b70_0 *a1)
     v2 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
     v3 = v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7));
     v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
-    v5 = f32_max_x86(as_f32((uint32_t)(v4 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v4));
-    if (0.0001f >= v5) {
+    if (0.0001f >= f32_max_x86(as_f32((uint32_t)(v4 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v4))) {
         a1->f0x2a0_8 = 1;
     }
-    return v5;
+    return;
 }

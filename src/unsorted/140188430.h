@@ -30,7 +30,7 @@ extern uint8_t g_1475df220[];
 extern uint8_t g_1475df228[];
 extern uint64_t g_1475e7360;
 
-uint64_t sub_140188430(struct s_140188430_0 *a1);
+void sub_140188430(struct s_140188430_0 *a1);
 
 #ifdef __cplusplus
 }

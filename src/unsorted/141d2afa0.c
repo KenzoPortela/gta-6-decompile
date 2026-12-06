@@ -91,7 +91,7 @@ void sub_141d2afa0(struct class_1463cd890 *a1, struct s_140ce9900_0 *a2, struct 
     }
     sub_145227d00((void *)a1 + 80, local_b8);
     v16 = *(ptr_u *)local_b8;
-    if ((uint32_t)VCALL(v16, 6)(v16)   != 4) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v16, 6))(v16)   != 4) {
         return;
     }
     if (((*(uint8_t *)(a1->f0x8_64 + 112) ^ 1) | a4) != 0) {

@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/144c53ff0.h"
 
-int32_t sub_144c53ff0(void *a1, void *a2, void *a3)
+void sub_144c53ff0(void *a1, void *a2, void *a3)
 {
     *(uint32_u *)a1 = 2;
     *(uint32_u *)a2 = 2;
     *(uint32_u *)a3 = 10;
-    return 2;
+    return;
 }

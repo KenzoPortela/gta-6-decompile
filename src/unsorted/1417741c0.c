@@ -17,6 +17,7 @@ int8_t sub_1417741c0(struct s_1417741c0_0 *a1)
     struct s_1417741c0_33 *v2;
     uint32_t v3, v4;
     uint64_t v5;
+    uint8_t v6;
 
     if ((uint8_t)sub_144ef6160(a1) == 0) {
         return 0;
@@ -29,7 +30,7 @@ int8_t sub_1417741c0(struct s_1417741c0_0 *a1)
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v2, 3)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2)   == 0) {
         return 0;
     }
     v3 = v2->f0x104_32;
@@ -37,8 +38,9 @@ int8_t sub_1417741c0(struct s_1417741c0_0 *a1)
         v4 = (uint32_t)sub_145547480(v3);
         if (v4 != -1) {
             v5 = (uint64_t)(v4 >> 4) * 1360 + *(uint64_u *)&g_147f035c0;
+            v6 = 1;
             if (*(uint32_u *)((uint64_t)(v4 & 0xf) * 84 + v5 + 76) - 1 <= 1) {
-                return 1;
+                return v6;
             }
         }
     }

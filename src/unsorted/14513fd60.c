@@ -11,9 +11,9 @@
 #include "unsorted/144fdef30.h"
 #include "unsorted/14501c6b0.h"
 
-void sub_14513fd60(struct s_14513fd70_0 *a1, void *a2)
+int32_t sub_14513fd60(struct s_14513fd70_0 *a1, void *a2)
 {
-    sub_14513fd70(a1, a2); return;
+    return sub_14513fd70(a1, a2);
 }
 
 int32_t sub_14513fd70(struct s_14513fd70_0 *a1, void *a2)

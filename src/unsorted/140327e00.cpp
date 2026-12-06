@@ -47,11 +47,10 @@ void sub_140327e00(struct s_140327e00_0 *a1, struct s_1403280a0_0 *a2, uint64_t 
     v3 = (struct s_140327e00_32 *)a1->f0x88_64;
     a1->f0x88_64 = local_20;
     if (v3 != NULL) {
-        v4 = v3->f0x20_32;
-        v3->f0x20_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x20_32, 0xffffffff);
         if (v4 == 1) {
             sub_14521d280(((struct s_140b0ad20_0 *)(v3)));
-            sub_144d9c130(((uint64_t)(v3))); return;
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 72); return;
         }
     }
     return;

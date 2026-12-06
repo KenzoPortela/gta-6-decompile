@@ -41,9 +41,11 @@ void sub_143bd9de0(void *a1, struct s_143bd9de0_1 *a2, uint32_t a3)
             v5 = (uint64_t)v4 & 0x1ffff;
             if (v5 != 0x1ffff) {
                 v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
-                if (v6 == NULL) goto L_143bd9f63;
+                if (v6 == NULL) goto L_b22;
                 v7 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));
-                if (((v7 >> 17) & 0x3ff) != v4 >> 22 || (v8 = v6->f0x30_32, (v7 & v8) != v8) || v6->f0x0_64 == 0) goto L_143bd9f63;
+                if (((v7 >> 17) & 0x3ff) != v4 >> 22) goto L_b22;
+                v8 = v6->f0x30_32;
+                if ((v7 & v8) != v8 || v6->f0x0_64 == 0) goto L_b22;
             }
             sub_1453167c0(v3, local_30);
             v9 = *(uint128_u *)local_30;
@@ -67,9 +69,11 @@ void sub_143bd9de0(void *a1, struct s_143bd9de0_1 *a2, uint32_t a3)
             v12 = (uint64_t)v11 & 0x1ffff;
             if (v12 != 0x1ffff) {
                 v13 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3));
-                if (v13 == NULL) goto L_143bd9f63;
+                if (v13 == NULL) goto L_b22;
                 v14 = *(uint32_u *)(v13->f0x28_64 + (v12 << 2));
-                if (((v14 >> 17) & 0x3ff) != v11 >> 22 || (v15 = v13->f0x30_32, (v14 & v15) != v15) || v13->f0x0_64 == 0) goto L_143bd9f63;
+                if (((v14 >> 17) & 0x3ff) != v11 >> 22) goto L_b22;
+                v15 = v13->f0x30_32;
+                if ((v14 & v15) != v15 || v13->f0x0_64 == 0) goto L_b22;
             }
             sub_145316770(v10, local_30);
             v9 = *(uint128_u *)local_30;
@@ -78,7 +82,7 @@ void sub_143bd9de0(void *a1, struct s_143bd9de0_1 *a2, uint32_t a3)
             return;
         }
     }
-L_143bd9f63:
+L_b22:
     sub_144ff6c20(local_30);
     v9 = *(uint128_u *)local_30;
     a2->f0x10_64 = *(uint64_u *)&local_30[16];
@@ -108,7 +112,11 @@ int8_t sub_143bd9f90(void *a1, uint32_t a2)
             return 0;
         }
         v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-        if (((v5 >> 17) & 0x3ff) != v2 >> 22 || (v6 = v4->f0x30_32, (v5 & v6) != v6) || v4->f0x0_64 == 0) {
+        if (((v5 >> 17) & 0x3ff) != v2 >> 22) {
+            return 0;
+        }
+        v6 = v4->f0x30_32;
+        if ((v5 & v6) != v6 || v4->f0x0_64 == 0) {
             return 0;
         }
     }

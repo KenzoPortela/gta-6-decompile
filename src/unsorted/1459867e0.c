@@ -15,18 +15,18 @@ void sub_1459867e0(void)
     sub_145986810(); return;
 }
 
-int32_t sub_145986810(void)
+void sub_145986810(void)
 {
     *(uint32_u *)&g_14840d020 = 0;
     *(uint32_u *)&g_14840d824 = 0;
-    return 0;
+    return;
 }
 
-int32_t sub_145986820(struct s_145986820_0 *a1)
+void sub_145986820(struct s_145986820_0 *a1)
 {
     a1->f0x8_16 = 0;
     a1->f0x18_16 = 0;
     a1->f0x134_32 = 0;
     a1->f0x130_8 = 0;
-    return 0;
+    return;
 }

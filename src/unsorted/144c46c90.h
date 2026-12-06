@@ -89,13 +89,15 @@ _Static_assert(sizeof(struct s_144c46e30_36) == 26, "");
 struct class_146707a10;
 #define s_140240750_0 class_1463cd830
 struct class_1463cd830;
+#define s_1417880e0_0 class_1462e6510
+struct class_1462e6510;
 struct s_1400016d0_33;
 
 void sub_144c46db0(struct class_146707a10 *a1, void *a2);
 void sub_144c46e30(struct class_146707a10 *a1, struct s_140240750_0 *a2, struct s_144c46e30_2 *a3, uint32_t a4);
 void sub_144c47660(struct class_146707a10 *a1, struct s_140240750_0 *a2, void *a3, void *a4, uint64_t a5);
 void *sub_144c47850(struct class_146707a10 *a1, struct s_140240750_0 *a2);
-uint128_t sub_144c47a00(struct class_146707a10 *a1, void *a2);
+void sub_144c47a00(struct class_146707a10 *a1, void *a2);
 int8_t sub_144c47b00(struct class_146707a10 *a1);
 void sub_144c47b50(struct class_146707a10 *a1);
 int32_t sub_144c47bb0(struct class_146707a10 *a1);

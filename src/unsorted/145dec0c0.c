@@ -110,7 +110,7 @@ void sub_145dec0c0(struct class_1465a8b10 *a1, struct s_145dec0c0_1 *a2)
         if (v3 != 0) {
             ((fn_t)v3)(((uint64_t)v2 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 104);
     }
     v4 = (struct s_145dec0c0_33 *)sub_144f97130(104);
     if (v4 != NULL) {

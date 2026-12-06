@@ -8,7 +8,7 @@ struct class_1465c4f30 *class_1465c4f30__vf0_off1(struct class_1465c4f30 *a1, ui
 {
     ((struct class_1465c4f30 *)(a1))->ctor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 32);
     }
     return a1;
 }

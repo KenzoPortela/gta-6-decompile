@@ -35,8 +35,8 @@ void sub_1458d1900(struct s_1458d1900_0 *a1, struct s_1458d1900_1 *a2, void *a3,
     local_3e8 = *(uint128_t *)a3;
     sub_14544b920(&local_3e8, 0xa8a53a92, a4, 1);
     sub_14544b920(&local_3e8, 0xd310321e, v1, 1);
-    if ((uint8_t)sub_144da28f0(a2->f0x9c_32) != 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(a1->f0x112_8 != 0 ? (uint32_t)0x7391528a : 0xd429c612,   &v2);
+    if ((uint8_t)sub_144da28f0(a2->f0x9c_32, 30)   != 0) {
+        sub_1451e3ee0(a1->f0x112_8 != 0 ? (uint32_t)0x7391528a : 0xd429c612, 30,   &v2);
         *(uint32_u *)&local_6e[18] = v2;
         *(uint8_t *)&local_6e[29] = *(uint8_t *)&local_6e[29] | 4;
     }

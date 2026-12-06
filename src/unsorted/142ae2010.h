@@ -6,13 +6,13 @@ extern "C" {
 #define s_142ae22c0_1 s_142adf5c0_1
 #define s_142ae22c0_2 s_140005a50_0
 #define s_1406816d0_0 s_14033a450_0
-#define s_142adf5c0_1 s_1400044d0_32
+#define s_142adf5c0_1 s_1400044d0_16
 
 
 struct class_1463248d0;
 struct class_14659e650;
 struct s_14033a450_0;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 struct s_140005a50_0;
 
 extern uint64_t g_146990be8;

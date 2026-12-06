@@ -16,5 +16,5 @@ void sub_1458707c0(uint64_t a1, struct s_1458707c0_1 *a2)
         return;
     }
     v1->f0x18_8 = v1->f0x18_8 | 0x40;
-    sub_1454355a0(v1, 1); return;
+    sub_1454355a0(v1, 1, 3, 0); return;
 }

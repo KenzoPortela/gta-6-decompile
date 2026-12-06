@@ -29,10 +29,10 @@ struct s_140129ad0_0;
 struct s_140ad4940_0;
 struct s_140129ad0_0;
 
-void sub_140ad4860(struct s_140ad4860_0 *a1, struct s_140ad4860_1 *a2);
-void sub_140ad4900(struct s_140ad4900_0 *a1);
+int16_t sub_140ad4860(struct s_140ad4860_0 *a1, struct s_140ad4860_1 *a2);
+int16_t sub_140ad4900(struct s_140ad4900_0 *a1);
 void sub_140ad4940(struct s_140ad4940_0 *a1, uint64_t a2);
-void sub_140ad4980(struct s_140ad4980_0 *a1);
+int16_t sub_140ad4980(struct s_140ad4980_0 *a1);
 
 #ifdef __cplusplus
 }

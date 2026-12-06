@@ -72,12 +72,12 @@ uint64_t sub_1422eda10(void *a1, uint8_t a2, struct s_14127ac00_0 *a3, uint64_t 
                 v12 = v4;
             }
         } else {
+            v11 = 1;
             v13 = sub_1410fbf80(v1, 1);
             local_58 = v13;
             v10 = v13 != 0;
             v8 = (uint64_t)&local_58;
             v9 = v10 << 3;
-            v11 = 1;
             v12 = v3->f0x0_32;
             v6 = v3->f0x4_8;
             v7 = v3->f0x5_8;

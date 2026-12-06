@@ -13,7 +13,7 @@ void sub_1416aa920(struct s_1416aa920_0 *a1)
     v1 = (struct s_1416aa9b0_0 *)a1->f0xb8_64;
     if (v1 != NULL) {
         sub_1416aa9b0(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 16);
     }
     if (a1->f0xaa_16 != 0) {
         v2 = a1->f0xa0_64;

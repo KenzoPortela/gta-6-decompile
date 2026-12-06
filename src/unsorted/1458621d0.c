@@ -22,14 +22,15 @@
 #include "unsorted/145862350.h"
 #include "unsorted/145862370.h"
 
-void sub_1458621d0(struct s_1458621d0_0 *a1, struct s_1458621d0_1 *a2)
+uint64_t sub_1458621d0(struct s_1458621d0_0 *a1, struct s_1458621d0_1 *a2)
 {
     struct s_1458621d0_32 *v1;
     struct s_1458621d0_33 *v2;
     struct s_145862320_0 *v3;
-    struct s_1458621d0_34 *v4;
-    struct s_1458621d0_35 *v5;
-    struct s_145862350_0 *v6;
+    uint64_t v4;
+    struct s_1458621d0_34 *v5;
+    struct s_1458621d0_35 *v6;
+    struct s_145862350_0 *v7;
     uint8_t local_38[24];
 
     sub_144dd57c0(local_38, 0, sub_142257860, 0, 0);
@@ -51,36 +52,40 @@ void sub_1458621d0(struct s_1458621d0_0 *a1, struct s_1458621d0_1 *a2)
         sub_145862370(&g_147bb4ca0, &g_1478acba0);
     }
     sub_144dd57c0(local_38, 0, sub_142257860, 0, 0);
-    if ((uint8_t)sub_145227dc0(a2->f0x0_64, a2->f0x10_64, *(uint64_u *)local_38, *(uint64_u *)&local_38[16]) == 0) {
-        return;
+    v4 = sub_145227dc0(a2->f0x0_64, a2->f0x10_64, *(uint64_u *)local_38, *(uint64_u *)&local_38[16]);
+    if ((uint8_t)v4 == 0) {
+        return v4;
     }
-    v4 = *(ptr_u *)&g_14ab56e38;
-    if (v4 != NULL) {
-        v5 = (struct s_1458621d0_35 *)sub_144da6540(v4->f0x9c_32);
-        if (v5 != NULL) {
-            v6 = (struct s_145862350_0 *)v5->f0x1080_64;
-            if (v6 != NULL) {
-                sub_145862350(v6, 512);
+    v5 = *(ptr_u *)&g_14ab56e38;
+    if (v5 != NULL) {
+        v6 = (struct s_1458621d0_35 *)sub_144da6540(v5->f0x9c_32);
+        if (v6 != NULL) {
+            v7 = (struct s_145862350_0 *)v6->f0x1080_64;
+            if (v7 != NULL) {
+                sub_145862350(v7, 512);
             }
         }
     }
-    if ((uint8_t)sub_140118b50() != 0) {
+    v4 = sub_140118b50();
+    if ((uint8_t)v4 != 0) {
         sub_144ec8b40();
-        sub_145862330(sub_140539010(), 1);
+        v4 = sub_145862330(sub_140539010(), 1);
     }
-    return;
+    return v4;
 }
 
 void sub_145862320(struct s_145862320_0 *a1, uint32_t a2)
 {
-    a1->f0xc4_32 = a1->f0xc4_32 & ~a2;
+    uint32_t v1;
+
+    v1 = atomic_and32((uint64_t)&a1->f0xc4_32, ~a2);
     return;
 }
 
-void sub_145862330(void *a1, uint8_t a2)
+uint64_t sub_145862330(void *a1, uint8_t a2)
 {
     if (a2 == 0) {
-        sub_141b50840(a1, 9); return;
+        return sub_141b50840(a1, 9);
     }
-    sub_141b50880(a1, 9, 6.0f); return;
+    return sub_141b50880(a1, 9, 6.0f);
 }

@@ -21,8 +21,7 @@ struct class_1466762b0 *class_1466762b0::deleting_dtor(uint32_t a2)
     this->vt = ((struct class_1466762b0_vtbl *)((void *)&g_146204a50));
     v2 = (struct s_14021ec30_32 *)this->f0x18_64;
     if (v2 != NULL) {
-        v3 = v2->f0x10_32;
-        v2->f0x10_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v2, 0)(v2, 1);
         }

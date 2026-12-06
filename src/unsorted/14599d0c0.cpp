@@ -5,7 +5,6 @@
 #include "unsorted/14002dec0.h"
 #include "unsorted/140151c40.h"
 #include "unsorted/140180fe0.h"
-#include "unsorted/14041f4b0.h"
 #include "unsorted/141722dd0.h"
 #include "unsorted/14503d800.h"
 #include "unsorted/145159970.h"
@@ -13,12 +12,12 @@
 
 struct class_146630f70 *class_146630f70::deleting_dtor(uint32_t a2)
 {
-    void *v1;
+    struct class_14663bde0 *v1;
 
     this->dtor();
     if (a2 != 0) {
         v1 = *(ptr_u *)&g_14abcc310;
-        VCALL(v1, 12)(v1, this);
+        v1->vt->vf12__purecall(v1, this);
     }
     return this;
 }
@@ -32,9 +31,9 @@ void class_146630f70::dtor()
     struct s_14599d0f0_35 *v4;
     struct s_14599d0f0_32 *v5;
 
-    self->vt = ((struct class_146630f70_vtbl *)((void *)&g_146630f70));
+    self->vt = (void *)&g_146630f70;
     v1 = (void *)(self->f0x20_64 + 16);
-    ((uint64_t (*)(FD_ANYARGS))sub_14515adb0)(v1,   &v2);
+    sub_14515adb0(v1,   &v2);
     if (*(uint64_u *)(self->f0x20_64 + 48) != 0) {
         v3 = (struct s_14599d0f0_33 *)self->f0x30_64;
         if (v3 != NULL) {
@@ -45,7 +44,7 @@ void class_146630f70::dtor()
             *(uint128_u *)&self->f0x10_64 = v_eq32x4(v2, v2);
         }
     }
-    sub_14515ada0(((struct s_140004b40_0 *)(v1)));
+    sub_14515ada0(v1);
     v5 = (struct s_14599d0f0_32 *)self->f0x20_64;
     if (v5 != NULL) {
         sub_14503e5c0(v5);

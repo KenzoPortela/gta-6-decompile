@@ -3,16 +3,16 @@
 #include "unsorted/142779da0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142779da0(void)
+void *sub_142779da0(void)
 {
-    uint64_t v1;
+    void *v1;
 
-    v1 = sub_144d9c160(112);
-    if (v1 != 0) {
+    v1 = (void *)sub_144d9c160(112, 8);
+    if (v1 != NULL) {
         *(v256_u *)(v1 + 16) = v256(0, 0, 0, 0);
         *(v256_u *)v1 = v256(0, 0, 0, 0);
         *(v256_u *)(v1 + 56) = v256(0, 0, 0, 0);
         *(v256_u *)(v1 + 72) = v256(0, 0, 0, 0);
     }
-    return;
+    return v1;
 }

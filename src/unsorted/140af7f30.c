@@ -9,7 +9,7 @@
 
 void sub_140af7f30(uint32_t a1, void *a2)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
     uint8_t local_1b8[16];
     uint8_t local_1a8[384];
 
@@ -18,25 +18,26 @@ void sub_140af7f30(uint32_t a1, void *a2)
     if (a1 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)a1 << 3;
+    v2 = 0;
     do {
-        sub_140af7fb0(*(uint64_u *)(a2 + v1), local_1b8);
-        v1 = v1 + 8;
-    } while ((uint64_t)a1 << 3 != v1);
-    v2 = *(uint64_u *)&local_1b8[8];
+        sub_140af7fb0(*(uint64_u *)(a2 + v2), local_1b8);
+        v2 = v2 + 8;
+    } while (v1 != v2);
+    v3 = *(uint64_u *)&local_1b8[8];
     *(uint32_u *)&local_1b8[4] = 0;
-    if (((v2 == 0) | ((uint64_t)local_1a8 == v2)) == 0) {
-        sub_144d9c130(v2);
+    if (((v3 == 0) | ((uint64_t)local_1a8 == v3)) == 0) {
+        sub_144d9c130(v3);
     }
     return;
 }
 
 uint64_t sub_140af7fb0(struct s_140af7fb0_0 *a1, struct s_140af7fb0_1 *a2)
 {
-    uint64_t v1, v3, v11, v14, v17, v22, v23;
-    uint32_t v2, v7, v9, v12, v15, v16, v19, v20, v27;
+    uint64_t v1, v3, v11, v14, v17, v22, v23, v24;
+    uint32_t v2, v7, v9, v12, v15, v16, v19, v20, v28;
     struct s_140af7fb0_32 *v4, *v10, *v18, *v21;
-    void *v5, *v24, *v25, *v26;
+    void *v5, *v25, *v26, *v27;
     struct s_140af7fb0_33 *v6;
     struct s_140af7fb0_34 *v8, *v13;
 
@@ -68,7 +69,7 @@ uint64_t sub_140af7fb0(struct s_140af7fb0_0 *a1, struct s_140af7fb0_1 *a2)
                 do {
                     if (v10->f0x10_32 != v8->f0x0_32) goto continue_b11;
                     v12 = v10->f0x8_32;
-                    if (v12 != (uint32_t)VCALL(v6, 13)(v6)) goto continue_b11;
+                    if (v12 != ((uint32_t (*)(FD_ANYARGS))VCALL(v6, 13))(v6)) goto continue_b11;
                     sub_143d46060(v8, 0);
                     v13 = (struct s_140af7fb0_34 *)v10->f0x0_64;
                     if (v8->f0x3f_8 <= v13->f0x3f_8) {
@@ -103,17 +104,18 @@ uint64_t sub_140af7fb0(struct s_140af7fb0_0 *a1, struct s_140af7fb0_1 *a2)
                 v21 = (struct s_140af7fb0_32 *)a2->f0x8_64;
                 if (v20 != 0) {
                     v22 = v20;
-                    v23 = 0;
+                    v23 = (v22 << 3) + (v22 << 4);
+                    v24 = 0;
                     do {
-                        v24 = (void *)v18 + v23;
-                        if (v24 != NULL) {
-                            v25 = (void *)v21 + v23;
-                            *(uint64_u *)v24 = *(uint64_u *)v25;
-                            *(uint32_u *)(v24 + 8) = *(uint32_u *)(v25 + 8);
-                            *(uint32_u *)(v24 + 16) = *(uint32_u *)(v25 + 16);
+                        v25 = (void *)v18 + v24;
+                        if (v25 != NULL) {
+                            v26 = (void *)v21 + v24;
+                            *(uint64_u *)v25 = *(uint64_u *)v26;
+                            *(uint32_u *)(v25 + 8) = *(uint32_u *)(v26 + 8);
+                            *(uint32_u *)(v25 + 16) = *(uint32_u *)(v26 + 16);
                         }
-                        v23 = v23 + 24;
-                    } while ((v22 << 3) + (v22 << 4) != v23);
+                        v24 = v24 + 24;
+                    } while (v23 != v24);
                     v21 = (struct s_140af7fb0_32 *)a2->f0x8_64;
                 }
                 if (((v21 == NULL) | (v4 == v21)) == 0) {
@@ -125,15 +127,15 @@ uint64_t sub_140af7fb0(struct s_140af7fb0_0 *a1, struct s_140af7fb0_1 *a2)
             }
             a2->f0x4_32 = v17 + 1;
             if (v18 != NULL) {
-                v26 = (void *)v18 + (uint64_t)(uint32_t)v17 * 24;
-                *(ptr_u *)v26 = v8;
-                *(uint32_u *)(v26 + 8) = v14;
-                *(uint32_u *)(v26 + 16) = v15;
+                v27 = (void *)v18 + (uint64_t)(uint32_t)v17 * 24;
+                *(ptr_u *)v27 = v8;
+                *(uint32_u *)(v27 + 8) = v14;
+                *(uint32_u *)(v27 + 16) = v15;
             }
         continue_b31:
-            v27 = v7 + 1;
+            v28 = v7 + 1;
             v1 = VCALL(v6, 10)(v6);
-            v7 = v27;
+            v7 = v28;
         } while (v7 < (uint32_t)v1);
     continue_b32:
         v5 = v5 + 8;

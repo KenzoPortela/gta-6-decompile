@@ -2,10 +2,9 @@
 #include "imports.h"
 #include "unsorted/14038bd30.h"
 #include "unsorted/140001000.h"
-#include "unsorted/14000ae60.h"
 #include "unsorted/14038c920.h"
 
-struct class_1463cd510 *sub_14038bd30(struct class_1463cd510 *a1, struct s_14038bd30_1 *a2)
+struct s_14038bd30_0 *sub_14038bd30(struct s_14038bd30_0 *a1, struct s_14038bd30_1 *a2)
 {
     sub_14038c920(a1, a2);
     a1->f0x1cc0_32 = a2->f0x1cc0_32;

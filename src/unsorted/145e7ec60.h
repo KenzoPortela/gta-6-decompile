@@ -6,7 +6,6 @@ extern "C" {
 
 extern uint64_t g_146da5f53;
 extern uint64_t g_146da5faf;
-extern uint64_t g_146da6070;
 
 uint64_t sub_145e7ec60(void);
 

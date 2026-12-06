@@ -13,7 +13,7 @@ void sub_142db0aa0(struct s_142db0aa0_0 *a1, struct s_142c88740_2 *a2)
     sub_142da22b0((void *)a1 + 8512, a2, a1->f0x8_64 & 0xfffffffffffffff0); return;
 }
 
-uint128_t sub_142db0ae0(void *a1)
+void sub_142db0ae0(void *a1)
 {
-    return sub_142da2220(a1 + 8512);
+    sub_142da2220(a1 + 8512); return;
 }

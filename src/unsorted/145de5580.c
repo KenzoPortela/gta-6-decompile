@@ -6,10 +6,10 @@
 #include "unsorted/1440ecb00.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145de5580(void)
+int32_t sub_145de5580(void)
 {
     *(uint64_u *)&g_1499aa7d0 = 0;
     *(uint16_u *)&g_1499aa7d8 = 0;
     *(uint16_u *)&g_1499aa7e0 = 0;
-    atexit(sub_1440ecb00); return;
+    return atexit(sub_1440ecb00);
 }

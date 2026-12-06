@@ -12,8 +12,8 @@ void sub_1454d3fb0(void)
 {
     struct s_1454d3fb0_32 *v1;
     uint32_t v2;
-    void *v3, *v4, *v5, *v7;
-    uint64_t v6, v8;
+    void *v3, *v4, *v5, *v8;
+    uint64_t v6, v7, v9;
     uint8_t local_4038[32];
     uint8_t local_4018[4096];
     uint8_t local_3018[4096];
@@ -32,17 +32,18 @@ void sub_1454d3fb0(void)
         v3 = *(ptr_u *)&g_147c32900;
         v4 = (void *)v1->f0x30_64;
         v5 = (void *)v1->f0x38_64;
-        v6 = 0;
+        v6 = (uint64_t)v2 << 2;
+        v7 = 0;
         do {
-            v7 = v3 + (v6 << 3);
-            *(uint64_u *)v7 = *(uint64_u *)(((uint64_t)*(uint32_u *)(v4 + v6) << 32) + *(uint32_u *)(v5 + v6) - 32) & 0xfffffffffffffff0;
-            v8 = (uint64_t)local_4038 + v6;
-            *(uint32_u *)(v7 + 8) = *(uint32_u *)(v8 + 0x3020);
-            *(uint32_u *)(v7 + 12) = *(uint32_u *)(v8 + 8224);
-            *(uint32_u *)(v7 + 16) = *(uint32_u *)(v8 + 4128);
-            *(uint32_u *)(v7 + 20) = *(uint32_u *)(v8 + 32);
-            v6 = v6 + 4;
-        } while ((uint64_t)v2 << 2 != v6);
+            v8 = v3 + (v7 << 3);
+            *(uint64_u *)v8 = *(uint64_u *)(((uint64_t)*(uint32_u *)(v4 + v7) << 32) + *(uint32_u *)(v5 + v7) - 32) & 0xfffffffffffffff0;
+            v9 = (uint64_t)local_4038 + v7;
+            *(uint32_u *)(v8 + 8) = *(uint32_u *)(v9 + 0x3020);
+            *(uint32_u *)(v8 + 12) = *(uint32_u *)(v9 + 8224);
+            *(uint32_u *)(v8 + 16) = *(uint32_u *)(v9 + 4128);
+            *(uint32_u *)(v8 + 20) = *(uint32_u *)(v9 + 32);
+            v7 = v7 + 4;
+        } while (v6 != v7);
     }
     return;
 }

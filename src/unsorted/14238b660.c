@@ -2,13 +2,15 @@
 #include "imports.h"
 #include "unsorted/14238b660.h"
 #include "unsorted/140070be0.h"
+#include "unsorted/1401ebae0.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/144fc9930.h"
 #include "unsorted/144fd8e70.h"
 
-void sub_14238b660(struct s_14238b660_0 *a1)
+struct s_144fd9d80_16 *sub_14238b660(struct s_14238b660_0 *a1)
 {
     uint64_t v1;
+    struct s_144fd9d80_16 *v2;
     uint64_t local_20;
 
     v1 = a1->f0x8_64;
@@ -21,7 +23,7 @@ void sub_14238b660(struct s_14238b660_0 *a1)
     a1->f0x8_64 = 0;
     a1->f0x0_32 = 0;
     sub_144fc9930(&local_20, 0);
-    sub_144fd9d80(local_20);
+    v2 = (struct s_144fd9d80_16 *)sub_144fd9d80(local_20);
     a1->f0x8_64 = 0;
-    return;
+    return v2;
 }

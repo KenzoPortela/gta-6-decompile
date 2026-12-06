@@ -88,7 +88,7 @@ int32_t sub_141544e20(struct s_141544e20_0 *a1, void *a2, uint32_t a3);
 int32_t sub_141545020(struct s_141545020_0 *a1, uint32_t a2);
 int32_t sub_141545060(struct s_141545060_0 *a1, void *a2);
 void sub_1415451a0(struct s_1415451a0_0 *a1);
-void sub_1415451c0(struct s_1415451c0_0 *a1);
+uint64_t sub_1415451c0(struct s_1415451c0_0 *a1);
 void sub_141545210(struct s_141545210_0 *a1, struct s_145224ba0_1 *a2, struct s_141545580_2 *a3);
 
 #ifdef __cplusplus

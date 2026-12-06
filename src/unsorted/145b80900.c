@@ -10,7 +10,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145b809c0.h"
 
-int32_t sub_145b80900(void)
+void sub_145b80900(void)
 {
     *(uint128_u *)&g_14abcd860 = 0;
     *(uint64_u *)&g_14abcd870 = 0;
@@ -29,11 +29,11 @@ int32_t sub_145b80900(void)
     *(uint64_u *)&g_14abcd8d8 = 0xffffffff00000000;
     *(uint32_u *)&g_14abcd8e8 = 0;
     *(uint32_u *)&g_14abcd8f4 = 1000;
-    return 0;
+    return;
 }
 
-void sub_145b809a0(void)
+int32_t sub_145b809a0(void)
 {
     sub_145b809c0();
-    atexit(sub_1421b6620); return;
+    return atexit(sub_1421b6620);
 }

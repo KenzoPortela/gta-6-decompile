@@ -25,7 +25,7 @@ void class_1466fe4d0::vf40(uint64_t a2, uint32_t a3)
     if (a3 != 0) {
         return;
     }
-    v1 = (struct s_144c98a30_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
+    v1 = (struct s_144c98a30_32 *)sub_14503fa30((void *)this + 80);
     if (v1 == NULL) {
         return;
     }
@@ -35,10 +35,10 @@ void class_1466fe4d0::vf40(uint64_t a2, uint32_t a3)
     }
     v3 = (struct s_144c98a30_33 *)sub_144f01400(v2);
     if (v3 != NULL && (v3->f0x5b1_8 & 1) != 0) {
-        sub_141307020(((struct s_1402112f0_0 *)(((char *)((void *)v3)) + 16)));
+        sub_141307020((void *)v3 + 16);
     }
-    v4 = (struct s_141743130_1 *)sub_140381890(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 152)));
-    v5 = (struct s_141743130_3 *)sub_140381890(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 200)));
+    v4 = (struct s_141743130_1 *)sub_140381890((void *)this + 152);
+    v5 = (struct s_141743130_3 *)sub_140381890((void *)this + 200);
     v6 = (struct s_144c98a30_34 *)sub_140871a00();
     if (v6 != NULL) {
         ((struct class_14621d5c0 *)((struct class_14621d5c0 *)v6))->ctor(v4, *(uint32_u *)(this->f0x8_64 + 88), v5, 0, 0xffffffff);

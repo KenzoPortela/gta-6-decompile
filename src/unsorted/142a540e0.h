@@ -25,7 +25,7 @@ void *class_146315a50__vf1(uint64_t a1, void *a2);
 int8_t class_146315a10__vf0(uint64_t a1, void *a2);
 void *class_146315a10__vf1(uint64_t a1, void *a2);
 void *sub_142a541a0(uint64_t a1, void *a2);
-void class_146315a90__vf0(uint64_t a1, void *a2);
+int8_t class_146315a90__vf0(uint64_t a1, void *a2);
 
 #ifdef __cplusplus
 }

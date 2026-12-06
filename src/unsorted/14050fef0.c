@@ -21,7 +21,7 @@ void sub_14050fef0(struct class_1463d76d0 *a1, void *a2, uint32_t a3, uint8_t a4
     if (v1 != a1->f0x8_32) {
         v2 = v1;
     } else {
-        sub_1431f52b0((void *)a1 + 8, (v1 > 1 ? v1 >> 1 : 1) + v1, v1);
+        sub_1431f52b0((void *)a1 + 8, (v1 > 1 ? v1 >> 1 : 1) + v1);
         v2 = a1->f0xc_32;
     }
     v3 = (void *)a1->f0x10_64;

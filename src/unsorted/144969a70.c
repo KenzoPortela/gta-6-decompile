@@ -4,16 +4,15 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/145e0dad0.h"
 
-void sub_144969a70(uint32_t a1, void *a2)
+void *sub_144969a70(uint32_t a1, void *a2)
 {
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a2;
-    sub_145e0dad0(a1, &local_18);
-    return;
+    return (void *)sub_145e0dad0(a1, &local_18);
 }
 
-void sub_144969a90(void *a1)
+void *sub_144969a90(void *a1)
 {
     void *v1;
     uint64_t v2, v4, v5;
@@ -35,6 +34,5 @@ void sub_144969a90(void *a1)
         }
     }
     local_18 = *(uint128_u *)(v1 + 8);
-    sub_144969a70(*(uint32_u *)(v3->f0x10_64 + 40), &local_18);
-    return;
+    return (void *)sub_144969a70(*(uint32_u *)(v3->f0x10_64 + 40), &local_18);
 }

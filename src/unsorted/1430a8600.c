@@ -3,13 +3,13 @@
 #include "unsorted/1430a8600.h"
 #include "unsorted/14000a040.h"
 
-float sub_1430a8600(uint32_t a1, float a2, float a3, float a4, uint32_t a5, uint32_t a6, uint64_t a7, uint64_t a8, uint64_t a9)
+void sub_1430a8600(uint32_t a1, float a2, float a3, float a4, uint32_t a5, uint32_t a6, uint64_t a7, uint64_t a8, uint64_t a9)
 {
     void *v1, *v4, *v5;
     float v2, v3, v6, v7, v8, v10, v11, v12, v13, v15, v16, v17, v18, v20, v22, v23, v24, v25, v26, v28,
-        v29, v30, v31, v32, v34, v36, v37, v38, v39, v40;
+        v29, v30, v31, v32, v34, v36, v37, v38, v39;
     uint128_t v9, v14, v19, v21, v27, v33;
-    bool v35;
+    bool v35, v40, v41;
 
     v1 = (void *)a9;
     v2 = as_f32(a5);
@@ -85,13 +85,13 @@ L_b19:
     v38 = f32_max_x86(as_f32(as_u32(v37) ^ 0x80000000), v37);
     if (!(0.01f >= v38)) {
         v39 = as_f32((uint32_t)v33 ^ 0x80000000);
+        v40 = v39 > as_f32((uint32_t)v33);
+        v41 = !(0.0f > v37);
         if (!(0.01f >= f32_max_x86(v39, as_f32((uint32_t)v33)))) {
-            if (!((v39 > as_f32((uint32_t)v33)) ^ !(0.0f > v37))) {
-                v40 = (6.2831855f - v38) * as_f32((uint32_t)v_select32x4(insert128(v33, (uint32_t)-(int32_t)(as_f32((uint32_t)v33) < 0.0f), 0, 32), u128(0xbf800000bf800000, 0xbf800000bf800000), ~insert128(v33, (uint32_t)-(int32_t)(as_f32((uint32_t)v33) == 0.0f), 0, 32) & 0x3f800000));
-                *(float_u *)v5 = v40;
-                v33 = insert128(0x40c90fdb, as_u32(v40), 0, 32);
+            if (!(v40 ^ v41)) {
+                *(float_u *)v5 = (6.2831855f - v38) * as_f32((uint32_t)v_select32x4(insert128(v33, (uint32_t)-(int32_t)(as_f32((uint32_t)v33) < 0.0f), 0, 32), u128(0xbf800000bf800000, 0xbf800000bf800000), ~insert128(v33, (uint32_t)-(int32_t)(as_f32((uint32_t)v33) == 0.0f), 0, 32) & 0x3f800000));
             }
         }
     }
-    return as_f32((uint32_t)v33);
+    return;
 }

@@ -38,18 +38,18 @@ int32_t class_146605690::vf4(struct s_14004dc20_0 *a2)
         if (v4 == 0) {
             return 0;
         }
-        v5 = ((struct s_140a3e1f0_36 *)(*(ptr_u *)&g_149dc5c20));
-        v3 = (void *)sub_14172ce30(((struct s_1400ff260_0 *)(v5->f0x40_64)), v5->f0x48_16, v4);
+        v5 = *(ptr_u *)&g_149dc5c20;
+        v3 = (void *)sub_14172ce30(v5->f0x40_64, v5->f0x48_16, v4);
         if (v3 == NULL) {
             return 0;
         }
     }
     if (this->f0x24_32 == 1 && this->f0x28_32 == 0) {
         sub_14525b3b0(local_30);
-        v6 = sub_14525b5b0(v2, ((uint64_t)(local_30)), v3, a2);
+        v6 = sub_14525b5b0(v2, local_30, v3, a2);
         return v6;
     }
-    v7 = sub_143c8d3a0(v2->f0x8_64, ((struct s_1401fc5c0_39 *)(v2->f0xa50_64)), v3, a2);
+    v7 = sub_143c8d3a0(v2->f0x8_64, v2->f0xa50_64, v3, a2);
     if ((uint32_t)v7 >= this->f0x24_32) {
         v8 = this->f0x28_32;
         return (v7 & 0xffffffffffffff00) | (((uint32_t)v7 <= v8) | (v8 == 0));

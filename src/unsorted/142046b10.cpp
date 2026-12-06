@@ -15,6 +15,7 @@ int8_t class_1464f8b10::vf4(struct s_14004dc20_0 *a2)
     struct s_142046b10_33 *v2;
     struct s_140394a80_0 *v3;
     struct s_142046b10_34 *v4;
+    uint8_t v5;
 
     v1 = (struct s_142046b10_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 == NULL) {
@@ -28,8 +29,9 @@ int8_t class_1464f8b10::vf4(struct s_14004dc20_0 *a2)
     if (v3 != NULL) {
         v4 = (struct s_142046b10_34 *)sub_140394a60(v3, v1);
         if (v4 != NULL) {
+            v5 = 1;
             if ((v4->f0x30_8 & 0x20) == 0) {
-                return 1;
+                return v5;
             }
         }
     }

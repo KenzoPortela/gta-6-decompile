@@ -82,8 +82,8 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 
 void sub_1438318f0(struct s_1438318f0_0 *a1, struct s_1438318f0_1 *a2);
-float sub_1438319b0(struct s_1438319b0_0 *a1, struct s_1438319b0_1 *a2);
-float sub_143831ab0(struct s_143831ab0_0 *a1, struct s_143831ab0_1 *a2);
+void sub_1438319b0(struct s_1438319b0_0 *a1, struct s_1438319b0_1 *a2);
+void sub_143831ab0(struct s_143831ab0_0 *a1, struct s_143831ab0_1 *a2);
 void sub_143831bb0(struct s_143831bb0_0 *a1, struct s_143831bb0_1 *a2);
 void sub_143831ec0(float a1, uint32_t a2, struct s_143831ec0_2 *a3);
 

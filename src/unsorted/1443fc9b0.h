@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1443fc9b0_1 s_140096f50_165
+#define s_1443fc9b0_1 s_140096f50_160
 #define s_1443fc9b0_33 s_140007210_32
 
 struct s_1443fc9b0_32 {
@@ -13,7 +13,7 @@ struct s_1443fc9b0_32 {
 _Static_assert(sizeof(struct s_1443fc9b0_32) == 216, "");
 
 struct class_1466176d0;
-struct s_140096f50_165;
+struct s_140096f50_160;
 
 
 #ifdef __cplusplus

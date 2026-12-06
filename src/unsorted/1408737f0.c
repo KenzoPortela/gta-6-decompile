@@ -13,14 +13,14 @@ void sub_1408737f0(struct s_1408737f0_0 *a1, uint64_t a2, uint64_t a3)
     }
     v2 = a1->f0x0_64;
     if (v2 == 0) {
-        if (__builtin_expect(!!(v1 == 4), 0)) {
+        if (v1 == 4) {
             ((fn_t)a1->f0x8_64)(a1->f0x18_64, a2, a3); return;
         }
         if (v1 == 6) {
             ((fn_t)a1->f0x8_64)(a2, a3, a2); return;
         }
     } else {
-        if (__builtin_expect(!!(v1 == 6), 1)) {
+        if (v1 == 6) {
             ((fn_t)a1->f0x8_64)(v2, a2, a3); return;
         }
         if (v1 == 4) {

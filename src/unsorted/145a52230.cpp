@@ -17,8 +17,8 @@ struct class_1463e1150 *class_1463e1150::ctor()
 
     __unknown("unlifted vcvtps2ph",   0.0,   &v1);
     this->f0x8_32 = 0;
-    this->vt = ((struct class_1463e1150_vtbl *)((void *)&g_1463e1150));
-    *(uint128_u *)(((char *)((void *)this)) + 16) = 0;
+    this->vt = (void *)&g_1463e1150;
+    *(uint128_u *)((void *)this + 16) = 0;
     this->f0x20_32 = 0;
     this->f0x24_16 = v1;
     this->f0x26_8 = 1;

@@ -48,7 +48,7 @@ void sub_144c9dd90(struct s_144c9dd90_0 *a1)
         sub_1458292e0(a1, v2);
         v4 = (struct s_144ea5b80_0 *)a1->f0x10_64;
         if (v4 == NULL) {
-            sub_144d9c130(v2);
+            sub_144d9c130(v2, 32);
         } else {
             sub_144ea5b80(v4, v2);
         }

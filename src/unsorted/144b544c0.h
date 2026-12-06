@@ -12,18 +12,6 @@ extern "C" {
 #define s_144b55ab0_32 s_1400016d0_33
 #define s_144b55ed0_34 s_1400016d0_33
 #define s_144b562d0_32 s_1400016d0_33
-#define s_144b54940_0 s_1401774e0_36
-#define s_144b54940_32 s_1401774e0_36
-#define s_144b54b00_0 s_1401774e0_36
-#define s_144b54b90_0 s_1401774e0_36
-#define s_144b54dd0_0 s_1401774e0_36
-#define s_144b54ed0_0 s_1401774e0_36
-#define s_144b54ed0_32 s_1401774e0_36
-#define s_144b55370_0 s_1401774e0_36
-#define s_144b556c0_32 s_1401774e0_36
-#define s_144b55ed0_32 s_1401774e0_36
-#define s_144b560f0_0 s_1401774e0_36
-#define s_144b561a0_1 s_1401774e0_36
 #define s_144b54750_2 s_140003340_34
 #define s_144b54770_33 s_140082520_32
 #define s_144b54770_34 s_140001440_34
@@ -34,6 +22,18 @@ extern "C" {
 #define s_144b560f0_32 s_140003340_34
 #define s_144b561a0_32 s_1401d04d0_50
 
+#define s_144b54940_0 class_1463ca1c0
+#define s_144b54940_32 class_1463ca1c0
+#define s_144b54b00_0 class_1463ca1c0
+#define s_144b54b90_0 class_1463ca1c0
+#define s_144b54dd0_0 class_1463ca1c0
+#define s_144b54ed0_0 class_1463ca1c0
+#define s_144b54ed0_32 class_1463ca1c0
+#define s_144b55370_0 class_1463ca1c0
+#define s_144b556c0_32 class_1463ca1c0
+#define s_144b55ed0_32 class_1463ca1c0
+#define s_144b560f0_0 class_1463ca1c0
+#define s_144b561a0_1 class_1463ca1c0
 #define s_144b564d0_0 class_1463fa7c0
 #define s_144b544c0_32 class_146628a10
 #define s_144b54590_32 class_146628a10
@@ -53,8 +53,10 @@ extern "C" {
 struct class_1466d96a0;
 struct class_1466dfc30;
 struct s_140003340_34;
-struct s_1401774e0_36;
-struct s_1401774e0_36;
+#define s_144b560f0_0 class_1463ca1c0
+struct class_1463ca1c0;
+#define s_144b561a0_1 class_1463ca1c0
+struct class_1463ca1c0;
 
 extern uint32_t g_14a950350;
 extern uint32_t g_14a950354;
@@ -85,7 +87,7 @@ int8_t class_1466d96a0__vf32(uint64_t a1, uint64_t a2, struct s_144b54750_2 *a3)
 void sub_144b54770(struct class_1466d96a0 *a1);
 void sub_144b54940(struct class_1466d96a0 *a1);
 void sub_144b549a0(struct class_1466d96a0 *a1);
-uint128_t sub_144b549e0(struct class_1466d96a0 *a1);
+void sub_144b549e0(struct class_1466d96a0 *a1);
 void sub_144b54af0(struct class_1466d96a0 *a1);
 void sub_144b54b00(struct class_1466d96a0 *a1);
 uint64_t sub_144b54b90(struct class_1466d96a0 *a1);

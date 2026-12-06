@@ -5,6 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_140739750_2 s_1401aded0_32
 #define s_140739770_0 s_14046d820_33
+#define s_1400ff260_0 s_1400262f0_0
 
 struct s_140739650_0 {
     union {
@@ -180,7 +181,7 @@ struct s_140739770_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140739770_32) == 720, "");
 
-struct s_1400ff260_0;
+struct s_1400262f0_0;
 struct s_140739650_0;
 struct s_1401aded0_32;
 struct s_14046d820_33;

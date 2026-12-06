@@ -7,10 +7,11 @@
 #include "unsorted/140734810.h"
 #include "unsorted/14495e3f0.h"
 
-void sub_141761770(struct s_141761770_0 *a1)
+int32_t sub_141761770(struct s_141761770_0 *a1)
 {
     struct s_141761770_32 *v1;
-    uint64_t v2, v3, v4, v5, v6;
+    uint64_t v2, v3, v4, v5;
+    int64_t v6;
     uint64_t local_10;
 
     v1 = (struct s_141761770_32 *)a1->f0x0_64;
@@ -28,7 +29,7 @@ void sub_141761770(struct s_141761770_0 *a1)
     }
     v6 = sub_141761800(v3 + 8, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v6;
-    return;
+    return v6;
 }
 
 int32_t sub_141761800(struct s_141761820_0 *a1, uint32_t a2)
@@ -56,7 +57,7 @@ void sub_141761820(struct s_141761820_0 *a1, void *a2, uint32_t a3)
             return;
         }
         v5 = *(ptr_u *)v3;
-        if ((uint32_t)VTCALL(v5, 1)(v3, v5, a3)   != 4) {
+        if (((uint32_t (*)(FD_ANYARGS))VTCALL(v5, 1))(v3, v5, a3)   != 4) {
             v4 = 0;
             *(uint32_u *)a2 = v4;
             return;

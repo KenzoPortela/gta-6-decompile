@@ -10,11 +10,11 @@ uint64_t class_146515970::vf14()
     uint32_t v4, v6;
     uint64_t v5;
 
-    v1 = ((char *)((void *)this)) + 256;
-    v2 = ((char *)((void *)this)) + 288;
+    v1 = (void *)this + 256;
+    v2 = (void *)this + 288;
     v3 = v_fcmp_oeq32x4(*(uint128_t *)v1, *(uint128_u *)v2);
     v4 = movemask32x4(v3);
-    if (__builtin_expect(!!((~(uint8_t)v4 & 7) == 0), 0)) {
+    if ((~(uint8_t)v4 & 7) == 0) {
         v5 = ((uint64_t)v4 & 0xffffffffffffff00) | 1;
     } else {
         this->vt->vf17__purecall(this, v3, xmm1);

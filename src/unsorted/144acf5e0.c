@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/144acf5e0.h"
 
-float sub_144acf5e0(uint128_t a1, float a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7)
+void sub_144acf5e0(uint128_t a1, float a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7)
 {
     void *v1, *v2, *v3;
     uint128_t v4, v5;
@@ -23,5 +23,5 @@ float sub_144acf5e0(uint128_t a1, float a2, void *a3, void *a4, uint64_t a5, uin
     *(float_u *)v1 = v7 * v8;
     *(float_u *)v2 = v10;
     *(float_u *)v3 = v9;
-    return v9;
+    return;
 }

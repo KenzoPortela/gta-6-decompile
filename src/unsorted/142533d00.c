@@ -47,9 +47,9 @@ int32_t sub_142533d00(uint32_t a1)
         v8 = (uint8_t)sub_141779bd0(v1, v7);
         if (v8 != 12) {
             if (v8 != 255) {
+                rbx = (rbx & 0xffffffffffffff00) | 1;
                 v9 = sub_145214910(v1, v7, 1);
                 if ((uint8_t)sub_1452d3db0((uint8_t)v9) == 0) {
-                    rbx = (rbx & 0xffffffffffffff00) | 1;
                     return rbx;
                 }
             }

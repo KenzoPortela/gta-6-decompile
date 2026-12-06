@@ -26,7 +26,7 @@ uint64_t sub_1400158e0(struct s_1400158e0_0 *a1, struct s_141716090_1 *a2, uint6
         a3 = __clobbered_r8;
     }
     if (a2 != NULL) {
-        v1 = (struct s_1406dbf50_0 *)((uint64_t (*)(FD_ANYARGS))sub_14501d9c0)(a1, a2);
+        v1 = (struct s_1406dbf50_0 *)sub_14501d9c0(a1, a2);
         a3 = __clobbered_r8;
     }
     if (a1->f0xc_32 == 256) {

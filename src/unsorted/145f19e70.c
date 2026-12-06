@@ -5,8 +5,9 @@
 
 void sub_145f19e70(void *a1, uint64_t a2)
 {
-    void *v1, *v3, *v4, *v6, *v7;
+    void *v1, *v3, *v4, *v6;
     uint64_t v2, v5;
+    struct class_14663bde0 *v7;
 
     if (a2 == 0) {
         return;
@@ -28,7 +29,7 @@ void sub_145f19e70(void *a1, uint64_t a2)
         v4 = *(ptr_u *)v3;
     continue_b3:
         v7 = *(ptr_u *)&g_14abcc310;
-        VCALL(v7, 12)(v7, v4);
+        v7->vt->vf12__purecall(v7, v4);
         v2 = v2 + 1;
         v1 = v3;
     } while (v2 != a2);

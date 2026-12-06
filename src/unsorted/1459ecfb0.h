@@ -5,8 +5,6 @@ extern "C" {
 #include "fd_prelude.h"
 
 extern uint64_t g_146c707e3;
-extern uint64_t g_146c70820;
-extern uint64_t g_146c70840;
 
 uint64_t sub_1459ecfb0(void);
 uint64_t sub_1459ed010(void);

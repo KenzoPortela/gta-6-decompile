@@ -19,7 +19,7 @@ void sub_140f60df0(struct s_140f60df0_0 *a1)
     a1->f0xc4_32 = 0;
     v1 = (void *)a1->f0xc8_64;
     if ((uint64_t)a1 + 208 != (uint64_t)v1 && v1 != NULL) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     a1->f0xc0_32 = 4;
     a1->f0xc8_64 = 0;
@@ -36,14 +36,12 @@ void sub_140f60df0(struct s_140f60df0_0 *a1)
         return;
     }
     v4 = (struct s_140f60df0_33 *)v3->f0x18_64;
-    v5 = v3->f0x10_32;
-    v3->f0x10_32 = v5 - 1;
+    v5 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
     if (v5 == 1) {
         VCALL(v3, 0)(v3, 1);
     }
     if (v4 != NULL) {
-        v6 = v4->f0x10_32;
-        v4->f0x10_32 = v6 - 1;
+        v6 = atomic_add32((uint64_t)&v4->f0x10_32, 0xffffffff);
         if (v6 == 1) {
             VCALL(v4, 0)(v4, 1); return;
         }

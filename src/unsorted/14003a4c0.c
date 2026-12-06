@@ -6,8 +6,8 @@
 #include "unsorted/1447b4280.h"
 #include "unsorted/144f64580.h"
 
-void sub_14003a4c0(void *a1, struct s_144f64640_0 *a2, struct s_1447b4280_0 *a3, uint64_t a4, uint64_t a5)
+int8_t sub_14003a4c0(void *a1, struct s_144f64640_0 *a2, struct s_1447b4280_0 *a3, uint64_t a4, uint64_t a5)
 {
     *(v256_u *)a1 = *(v256_u *)&g_14614f7a0;
-    sub_1447b4280(a3, a2, a1, a4, a5); return;
+    return sub_1447b4280(a3, a2, a1, a4, a5);
 }

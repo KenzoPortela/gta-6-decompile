@@ -14,8 +14,8 @@ int8_t class_14662bde0::vf24()
     uint128_t v4;
     uint8_t v5;
 
-    v1 = ((struct s_140004550_0 *)(*(ptr_u *)(this->f0x48_64 + 16)));
-    v2 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
+    v1 = *(ptr_u *)(this->f0x48_64 + 16);
+    v2 = *(uint32_u *)(sub_140007d70(this->f0x40_64) + 156);
     v3 = (struct s_14120ae60_0 *)sub_14502b780(v2);
     if (v3 == NULL) {
         v4 = 0;

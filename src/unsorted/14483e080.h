@@ -51,7 +51,7 @@ void sub_14483e0b0(void);
 void sub_14483e0c0(void);
 void sub_14483e0d0(void);
 void sub_14483e0e0(void);
-void sub_14483e0f0(void);
+uint64_t sub_14483e0f0(void);
 void sub_14483e100(void);
 void sub_14483e140(void);
 void sub_14483e180(void);
@@ -68,7 +68,7 @@ void sub_14483e340(void);
 int32_t sub_14483e3c0(void);
 int32_t sub_14483e440(void);
 void sub_14483e4c0(void);
-void sub_14483e500(void);
+uint64_t sub_14483e500(void);
 void sub_14483e540(void);
 void sub_14483e550(void);
 void sub_14483e560(void);
@@ -99,7 +99,7 @@ void sub_14483e870(void);
 void sub_14483e990(void);
 void sub_14483e9a0(void);
 void sub_14483e9b0(void);
-void sub_14483e9c0(void);
+uint64_t sub_14483e9c0(void);
 void sub_14483e9d0(void);
 void sub_14483e9e0(void);
 void sub_14483e9f0(void);
@@ -113,7 +113,7 @@ void sub_14483ece0(void);
 void sub_14483ed70(void);
 void sub_14483edb0(void);
 void sub_14483ee00(void);
-void sub_14483ee40(void);
+int32_t sub_14483ee40(void);
 
 #ifdef __cplusplus
 }

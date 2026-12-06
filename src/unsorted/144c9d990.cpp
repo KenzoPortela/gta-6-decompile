@@ -5,7 +5,7 @@
 #include "unsorted/144c9cd40.h"
 #include "unsorted/144f97130.h"
 
-void class_14668dad0::vf3()
+struct class_14670d5d0 *class_14668dad0::vf3()
 {
     struct class_14670d5d0 *v1;
 
@@ -16,7 +16,7 @@ void class_14668dad0::vf3()
         v1->f0x14_8 = 0;
         v1->f0x18_64 = (uint64_t)this;
         v1->f0x20_64 = 0;
-        v1->vt = ((struct class_14670d5d0_vtbl *)((void *)&g_14670d5d0));
+        v1->vt = (void *)&g_14670d5d0;
     }
-    return;
+    return v1;
 }

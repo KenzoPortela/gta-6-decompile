@@ -58,7 +58,7 @@ extern uint8_t g_149999ff9;
 void sub_140aed2f0(void);
 int32_t sub_140aed620(void);
 int8_t sub_140aed660(void);
-float sub_140aed690(void);
+void sub_140aed690(void);
 int32_t sub_140aed6f0(void *a1, float a2);
 void sub_140aed770(void *a1, void *a2, void *a3);
 void sub_140aed7d0(void *a1, void *a2, void *a3);

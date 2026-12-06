@@ -33,7 +33,7 @@ __regs_t sub_1411da740(struct s_1411da740_0 *a1, uint32_t a2)
         sub_1400b25e0(v2, 0x5537f5bf);
         sub_1402191e0(v2, 0x11fcd7457);
         sub_1402191e0(v2, 0x128064589);
-        ((uint64_t (*)(FD_ANYARGS))sub_1402191e0)(v2, 0x2e43e7a8,   &xmm0,   &v1);
+        sub_1402191e0(v2, 0x2e43e7a8,   &xmm0,   &v1);
         if ((uint8_t)v3 != 0) {
             sub_140a00ca0(a1->f0x0_64);
             sub_140bd3520(a1->f0x0_64);

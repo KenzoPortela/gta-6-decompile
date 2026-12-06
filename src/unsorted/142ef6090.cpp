@@ -28,7 +28,7 @@ int8_t class_1463a36d0::vf4(struct s_1404bed30_32 *a2)
 
 struct class_14659e650 *class_1463a36d0__vf10(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146a6f5b0));
+    return *(ptr_u *)&g_146a6f5b0;
 }
 
 uint64_t sub_142ef60e0(uint32_t a1)
@@ -37,7 +37,7 @@ uint64_t sub_142ef60e0(uint32_t a1)
 
     v1 = (struct s_142ef60e0_32 *)sub_1404e2c40(a1);
     if (v1 != NULL) {
-        return ((uint64_t)(sub_145ecf750(v1->f0x9c_32)));
+        return sub_145ecf750(v1->f0x9c_32);
     }
     return 0;
 }

@@ -1,7 +1,8 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140830040.h"
-#include "unsorted/1407c5f70.h"
+#include "unsorted/1407c62f0.h"
+#include "unsorted/14082fee0.h"
 
 void sub_140830040(uint64_t a1, struct s_140830040_1 *a2, void *a3, void *a4, uint64_t a5)
 {
@@ -11,8 +12,8 @@ void sub_140830040(uint64_t a1, struct s_140830040_1 *a2, void *a3, void *a4, ui
 
     v1 = (void *)a5;
     v2 = a1 & 0xff00000000;
-    if (__builtin_expect(!!(v2 == 0xff00000000), 0)) {
-        if (__builtin_expect(!!((~a1 & 0xff00080000) == 0), 0)) {
+    if (v2 == 0xff00000000) {
+        if ((~a1 & 0xff00080000) == 0) {
             v3 = ((uint32_t)a1 & 0x7ffff) | 0xc0000000;
         } else {
             v3 = (uint8_t)a1 + (uint64_t)(((uint32_t)a1 << 8) & 0xff0000) + 0xffffffff80000000;
@@ -25,7 +26,7 @@ void sub_140830040(uint64_t a1, struct s_140830040_1 *a2, void *a3, void *a4, ui
         *(uint64_u *)a3 = *(uint64_u *)(a2->f0x148_64 + (v2 >> 32) * 24);
         *(uint32_u *)a4 = a1;
     }
-    if (__builtin_expect(!!((a1 >> 40) & 1), 0)) {
+    if ((a1 >> 40) & 1) {
         *(uint32_u *)v1 = 0x40000000;
     }
     return;

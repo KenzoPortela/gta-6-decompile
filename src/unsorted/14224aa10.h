@@ -50,7 +50,7 @@ struct class_14619af10;
 
 extern const uint8_t g_14619af10[];
 
-void sub_14224aa10(void);
+struct class_14619af10 *sub_14224aa10(void);
 void sub_14224aa70(uint64_t a1, struct class_14619af10 *a2);
 
 #ifdef __cplusplus

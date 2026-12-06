@@ -61,36 +61,37 @@ void *sub_144defc40(uint32_t a1)
 
 uint64_t sub_144defc80(struct s_144defc80_0 *a1, float a2, uint128_t a3)
 {
-    uint32_t v1, v2;
-    void *v3;
-    uint64_t v4, v5, v7, v10;
-    float v6, v8, v9;
+    uint32_t v1, v3;
+    void *v2, *v4, *v8;
+    uint64_t v5, v6, v11;
+    float v7, v9, v10;
 
     v1 = a1->f0x4_32;
     if (v1 != 0) {
-        v2 = v1 - 1;
-        v3 = (void *)a1 + 20;
-        v4 = 0;
+        v2 = (void *)a1 + 16;
+        v3 = v1 - 1;
+        v4 = (void *)a1 + 20;
         v5 = 0;
+        v6 = 0;
         for (;;) {
-            v6 = *(float_u *)v3;
-            v7 = (uint64_t)a1 + 16 + ((uint64_t)v2 << 4);
-            v8 = *(float_u *)(v7 + 4);
-            if (((uint8_t)((uint32_t)v_fcmp_olt32x4(a3, (uint128_t)as_u32(v6)) ^ (uint32_t)v_fcmp_uge32x4(a3, (uint128_t)as_u32(v8))) & 1) != 0) goto continue_b3;
-            v9 = *(float_u *)(v3 - 4);
-            if ((*(float_u *)v7 - v9) * (as_f32((uint32_t)a3) - v6) / (v8 - v6) + v9 > a2) {
-                v4 = (v4 & 0xffffffffffffff00) | ((uint8_t)v4 ^ 1);
+            v7 = *(float_u *)v4;
+            v8 = v2 + ((uint64_t)v3 << 4);
+            v9 = *(float_u *)(v8 + 4);
+            if (((uint8_t)((uint32_t)v_fcmp_olt32x4(a3, (uint128_t)as_u32(v7)) ^ (uint32_t)v_fcmp_uge32x4(a3, (uint128_t)as_u32(v9))) & 1) != 0) goto continue_b3;
+            v10 = *(float_u *)(v4 - 4);
+            if ((*(float_u *)v8 - v10) * (as_f32((uint32_t)a3) - v7) / (v9 - v7) + v10 > a2) {
+                v5 = (v5 & 0xffffffffffffff00) | ((uint8_t)v5 ^ 1);
             }
         continue_b3:
-            v10 = v5 + 1;
-            if (v1 == v10) {
-                return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
+            v11 = v6 + 1;
+            if (v1 == v11) {
+                return (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & 1);
             }
-            v2 = v5;
-            v3 = v3 + 16;
-            v5 = v10;
+            v3 = v6;
+            v4 = v4 + 16;
+            v6 = v11;
         }
     }
-    v4 = 0;
-    return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
+    v5 = 0;
+    return (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & 1);
 }

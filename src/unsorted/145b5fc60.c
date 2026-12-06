@@ -28,11 +28,11 @@ uint128_t sub_145b5fc60(uint32_t a1)
             sub_145b5fcf0(v1);
         }
         *(ptr_u *)&g_149e40e48 = v1;
-        ((void (*)(FD_ANYARGS))sub_1419bce10)(0x15c5bf60,   &v2);
+        sub_1419bce10(0x15c5bf60,   &v2);
         v3 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
         *(uint32_u *)&g_146a9c630 = v2;
         *(uint8_t *)&g_146a9c634 = (uint8_t)sub_1409d3e70(0x1ae4f6bc, v3);
-        v4 = ((int32_t (*)(FD_ANYARGS))sub_1409d3e70)(0xf63f61f, v3,   &xmm0);
+        v4 = sub_1409d3e70(0xf63f61f, v3,   &xmm0);
         *(uint8_t *)&g_146a9c635 = v4;
     }
     return xmm0;

@@ -20,7 +20,7 @@ int32_t sub_14412b500(struct class_1465a9a80 *a1, uint32_t a2)
     uint64_t v1, v9, v10, v11;
     void *v2, *v4, *v6;
     struct s_14412b500_33 *v3;
-    uint32_t v5, v12, v13;
+    uint32_t v5, v12, v13, v15;
     struct s_1451e3ff0_1 *v7;
     int32_t v8;
     struct s_1420b2340_1 *v14;
@@ -74,6 +74,7 @@ int32_t sub_14412b500(struct class_1465a9a80 *a1, uint32_t a2)
 L_b17:
     v14 = (struct s_1420b2340_1 *)sub_144dd3550(sub_144ddb100(0), (uint32_t)v9, 87);
     *(ptr_u *)v4 = v14;
+    v15 = (v9 & 0xffffffffffffff00) | 1;
     sub_1420b2340(a1, v14, 1.0f, 1);
-    return (v9 & 0xffffffffffffff00) | 1;
+    return v15;
 }

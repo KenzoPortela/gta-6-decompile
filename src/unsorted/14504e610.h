@@ -128,9 +128,9 @@ struct s_14504ead0_1;
 struct s_14504e610_34;
 
 int32_t sub_14504e810(void);
-uint64_t sub_14504e820(struct s_14504e820_0 *a1);
-uint64_t sub_14504e940(struct s_14504e940_0 *a1, uint8_t a2, uint8_t a3, uint32_t a4);
-uint128_t sub_14504ead0(struct s_14504ead0_0 *a1, struct s_14504ead0_1 *a2);
+void sub_14504e820(struct s_14504e820_0 *a1);
+void sub_14504e940(struct s_14504e940_0 *a1, uint8_t a2, uint8_t a3, uint32_t a4);
+void sub_14504ead0(struct s_14504ead0_0 *a1, struct s_14504ead0_1 *a2);
 void sub_14504ebe0(struct s_14003bdc0_0 *a1, struct s_14504ebe0_1 *a2, float a3);
 
 #ifdef __cplusplus

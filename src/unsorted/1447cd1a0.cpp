@@ -8,11 +8,11 @@
 #include "unsorted/142116fc0.h"
 #include "unsorted/144f97130.h"
 
-void class_14667b360::vf3()
+int8_t class_14667b360::vf3()
 {
     sub_1447cd1d0(this, this->f0x98_16);
     sub_142116fc0(this);
-    return;
+    return 1;
 }
 
 void sub_1447cd1d0(struct class_14667b360 *a1, uint16_t a2)

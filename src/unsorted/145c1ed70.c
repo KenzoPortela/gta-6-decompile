@@ -91,7 +91,8 @@ void sub_145c1eeb0(struct s_145c1eeb0_0 *a1)
         v6 = *(ptr_u *)&g_14abb6918;
         v7 = v5 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-        if ((~v8 & v6->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_b9;
+        if ((~v8 & v6->f0x30_32) != 0) goto continue_b9;
+        if ((v8 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_b9;
         v9 = (void *)v6->f0x0_64;
         if (v9 != NULL) {
             sub_14541a710(*(uint32_u *)(v9 + v7 * v6->f0x8_32 + 156), v2, 0);

@@ -16,6 +16,6 @@ int32_t class_14665a9a0::vf38(uint64_t a2, uint32_t a3)
             sub_140765c80(this, v1->f0x9c_32);
         }
     }
-    sub_1411e43a0(((struct s_1401774e0_36 *)(this)));
+    sub_1411e43a0(this);
     return 0;
 }

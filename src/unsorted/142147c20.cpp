@@ -4,10 +4,10 @@
 #include "unsorted/1406b0760.h"
 #include "unsorted/14544ed30.h"
 
-void class_146706a60::vf44()
+int32_t class_146706a60::vf44()
 {
     uint64_t v1, v2, v3;
-    uint32_t v4;
+    uint32_t v4, v5, v6;
 
     v1 = sub_14544ed30(1, 2);
     v2 = sub_14544ed30((uint32_t)v1, 4);
@@ -15,7 +15,11 @@ void class_146706a60::vf44()
     v4 = (uint32_t)v3 | this->f0x80_32;
     this->f0x80_32 = v4;
     if (*(float_u *)(this->f0x8_64 + 64) > 0.0f) {
-        this->f0x80_32 = v4 | 0x20;
+        v5 = v4 | 0x20;
+        this->f0x80_32 = v5;
+        v6 = v5;
+    } else {
+        v6 = v4;
     }
-    return;
+    return v6;
 }

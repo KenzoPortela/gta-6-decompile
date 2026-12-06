@@ -9,10 +9,10 @@ uint128_t class_14641c220::vf9(void *a2)
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11;
 
     v1 = self->f0x40_32;
-    v2 = *(uint128_t *)(((char *)(a2)) + 48);
+    v2 = *(uint128_t *)(a2 + 48);
     v3 = self->f0x44_32;
     v4 = self->f0x48_32;
-    v5 = v_fmuladd32x4(v_shuffle32x4(v4, v4, 0, 0, 0, 0), *(uint128_u *)(((char *)(a2)) + 32), v_fmuladd32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), *(uint128_u *)(((char *)(a2)) + 16), v_fmuladd32x4(v_shuffle32x4(v1, v1, 0, 0, 0, 0), *(uint128_u *)a2, v2)));
+    v5 = v_fmuladd32x4(v_shuffle32x4(v4, v4, 0, 0, 0, 0), *(uint128_u *)(a2 + 32), v_fmuladd32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), *(uint128_u *)(a2 + 16), v_fmuladd32x4(v_shuffle32x4(v1, v1, 0, 0, 0, 0), *(uint128_u *)a2, v2)));
     v6 = rcpps(u128(0x4200000042000000, 0x4200000042000000));
     v7 = v_shuffle32x4(v5, v2, 0, 1, 2, 7);
     v8 = v_fround_rtz32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v6), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v6, v6), v7));

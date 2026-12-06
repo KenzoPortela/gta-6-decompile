@@ -22,20 +22,20 @@
 #include "unsorted/1450563d0.h"
 #include "unsorted/145299740.h"
 
-void sub_142e32240(struct s_142e32240_0 *a1)
+uint64_t sub_142e32240(struct s_142e32240_0 *a1)
 {
-    uint64_t v1, v13;
-    uint32_t v2, v7, v8, v14, v16, v19, v21;
+    uint64_t v1, v14;
+    uint32_t v2, v7, v8, v15, v17, v20, v21;
     uint8_t v3, v4;
     struct s_142e32240_33 *v5;
     struct s_142e32240_32 *v6;
-    void *v9, *v12;
+    void *v9, *v13;
     struct s_142e32240_34 *v10;
     struct s_142e32240_39 *v11;
-    struct s_140767660_0 *v15;
-    struct s_142e32240_36 *v17;
-    struct s_142e32240_37 *v18;
-    struct s_142e32240_38 *v20;
+    struct s_142e32240_38 *v12;
+    struct s_140767660_0 *v16;
+    struct s_142e32240_36 *v18;
+    struct s_142e32240_37 *v19;
 
     v1 = sub_1408ac830(1, 1, 1, 1);
     v2 = a1->f0x0_32;
@@ -72,53 +72,55 @@ void sub_142e32240(struct s_142e32240_0 *a1)
     if (v3 != 0 || ((uint8_t)v1 & v4) == 0) {
         v11 = (struct s_142e32240_39 *)a1->f0x8_64;
         if (v11 != NULL) {
-            VCALL(v11, 0)(v11, 1);
+            v10 = (struct s_142e32240_34 *)VCALL(v11, 0)(v11, 1);
         }
         a1->f0x8_64 = 0;
+        v12 = (struct s_142e32240_38 *)v10;
     } else {
-        v12 = (void *)(sub_140e7b870(v5->f0x9c_32) + 4);
-        v13 = sub_140d660f0(v5, 0);
-        sub_1412c4d70(v5, v12, (uint32_t)v13);
-        if ((uint8_t)sub_1412129f0(v5, (void *)a1 + 8) == 0) {
-            return;
+        v13 = (void *)(sub_140e7b870(v5->f0x9c_32) + 4);
+        v14 = sub_140d660f0(v5, 0);
+        sub_1412c4d70(v5, v13, (uint32_t)v14);
+        v12 = (struct s_142e32240_38 *)sub_1412129f0(v5, (void *)a1 + 8);
+        if ((uint8_t)(uint64_t)v12 == 0) {
+            return (uint64_t)v12;
         }
         if (v10 != NULL) {
             *(uint32_u *)(v10->f0x8_64 + 24) = *(uint32_u *)&g_14abbef40;
         }
-        v14 = v5->f0x9c_32;
-        v15 = (struct s_140767660_0 *)sub_1450572a0(v14);
-        if (v15 == NULL) {
-            v16 = v14;
+        v15 = v5->f0x9c_32;
+        v16 = (struct s_140767660_0 *)sub_1450572a0(v15);
+        if (v16 == NULL) {
+            v17 = v15;
         } else {
-            sub_140407ee0(v15, 1, 0, -1.0f);
-            v16 = v5->f0x9c_32;
+            sub_140407ee0(v16, 1, 0, -1.0f);
+            v17 = v5->f0x9c_32;
         }
         v5->f0xec_8 = v5->f0xec_8 & 0xbf;
-        v17 = (struct s_142e32240_36 *)sub_144db7a10(v16);
-        if (v17 != NULL) {
-            v17->f0x222_8 = v17->f0x222_8 & 0x7f;
-            v16 = v5->f0x9c_32;
-        }
-        v18 = (struct s_142e32240_37 *)sub_145299740(v16);
+        v18 = (struct s_142e32240_36 *)sub_144db7a10(v17);
         if (v18 != NULL) {
-            v19 = v18->f0x10_32;
-            if (((uint8_t)v19 & 2) != 0) {
-                v18->f0x10_32 = v19 & 0xfffffffd;
-                if ((v18->f0x28_64 | v18->f0x18_64) != 0) {
-                    ((fn_t)v18->f0x30_64)((void *)v18 + 24, 1);
+            v18->f0x222_8 = v18->f0x222_8 & 0x7f;
+            v17 = v5->f0x9c_32;
+        }
+        v19 = (struct s_142e32240_37 *)sub_145299740(v17);
+        if (v19 != NULL) {
+            v20 = v19->f0x10_32;
+            if (((uint8_t)v20 & 2) != 0) {
+                v19->f0x10_32 = v20 & 0xfffffffd;
+                if ((v19->f0x28_64 | v19->f0x18_64) != 0) {
+                    ((fn_t)v19->f0x30_64)((void *)v19 + 24, 1);
                 }
             }
         }
-        v20 = (struct s_142e32240_38 *)sub_144e24670(v5->f0x9c_32);
-        if (v20 != NULL && (*(uint32_u *)(a1->f0x8_64 + 208) & 0x7ff) != 526) {
-            v21 = v20->f0x14_32;
+        v12 = (struct s_142e32240_38 *)sub_144e24670(v5->f0x9c_32);
+        if (v12 != NULL && (*(uint32_u *)(a1->f0x8_64 + 208) & 0x7ff) != 526) {
+            v21 = v12->f0x14_32;
             if (!((v21 >> 19) & 1)) {
-                v20->f0x14_32 = v21 | 0x80000;
-                if ((v20->f0x30_64 | v20->f0x20_64) != 0) {
-                    ((fn_t)v20->f0x38_64)((void *)v20 + 32, 51); return;
+                v12->f0x14_32 = v21 | 0x80000;
+                if ((v12->f0x30_64 | v12->f0x20_64) != 0) {
+                    return ((fn_t)v12->f0x38_64)((void *)v12 + 32, 51);
                 }
             }
         }
     }
-    return;
+    return (uint64_t)v12;
 }

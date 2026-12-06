@@ -4,17 +4,19 @@
 #include "unsorted/140180fe0.h"
 #include "unsorted/144563510.h"
 
-void class_146630f80::vf3()
+uint64_t class_146630f80::vf3()
 {
-    struct s_1445635f0_32 *v1, *v2;
+    void *v1;
+    struct s_1445635f0_32 *v2, *v3;
 
-    v1 = (struct s_1445635f0_32 *)this->f0x28_64;
-    while ((uint64_t)v1 != (uint64_t)this + 32) {
-        v2 = v1;
-        v1 = (struct s_1445635f0_32 *)v2->f0x8_64;
-        if (*(uint64_u *)(v2->f0x10_64 + 168) != 0) {
-            sub_144563570(((struct s_144563570_0 *)(v2->f0x10_64)));
+    v1 = (void *)this + 32;
+    v2 = (struct s_1445635f0_32 *)this->f0x28_64;
+    while (v2 != v1) {
+        v3 = v2;
+        v2 = (struct s_1445635f0_32 *)v3->f0x8_64;
+        if (*(uint64_u *)(v3->f0x10_64 + 168) != 0) {
+            sub_144563570(v3->f0x10_64);
         }
     }
-    return;
+    return (uint64_t)v2;
 }

@@ -29,18 +29,16 @@ int32_t sub_14206b190(void)
             __trap("bp");
         }
         v8 = (v1 & 0xffff0000) + (uint64_t)v7 + 0x10000;
-        v9 = *(uint32_u *)&g_14a49ec70;
+        v9 = atomic_cas32((uint64_t)&g_14a49ec70, v1, v8);
         v10 = v1 == v9;
-        *(uint32_u *)&g_14a49ec70 = v10 ? v8 : v9;
         v11 = v10 ? (uint64_t)v1 : (uint64_t)v9;
         if (v1 == v11) {
-            v12 = (uint32_t)sub_144e4ba80();
+            v12 = (uint32_t)sub_144e4ba80(255);
             if (v4) {
                 __trap("bp");
             }
             *(uint16_u *)v6 = 0;
-            v13 = *(uint32_u *)&g_1490a07e0;
-            *(uint32_u *)&g_1490a07e0 = v13 + 1;
+            v13 = atomic_add32((uint64_t)&g_1490a07e0, 1);
             v14 = (uint32_t)(uint8_t)v13 << 4;
             *(uint32_u *)(g_1490a07f8 + v14) = v8;
             *(uint32_u *)(g_1490a07f8 + v14 + 4) = v12;

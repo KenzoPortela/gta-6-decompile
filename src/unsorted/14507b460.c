@@ -20,11 +20,11 @@ void *sub_14507b460(struct s_14507b460_0 *a1)
     return sub_14507b4a0();
 }
 
-void sub_14507b497(void)
+uint64_t sub_14507b497(void)
 {
     uint64_t rcx;
 
-    sub_14507b46c(rcx, *(uint64_u *)&g_147bc5d90); return;
+    return sub_14507b46c(rcx, *(uint64_u *)&g_147bc5d90);
 }
 
 int32_t sub_14507b4a0(void)

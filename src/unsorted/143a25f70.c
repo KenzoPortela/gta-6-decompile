@@ -16,7 +16,7 @@ void sub_143a25f70(struct s_143a25f70_0 *a1)
     v1 = (struct s_1440551d0_0 *)a1->f0x318_64;
     if (v1 != NULL) {
         sub_1440551d0(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 200);
     }
     v2 = (struct s_144fb0380_0 *)a1->f0xe8_64;
     if (v2 != NULL) {
@@ -44,7 +44,7 @@ void sub_143a25ff0(void)
     v1 = *(ptr_u *)&g_1491884f8;
     if (v1 != NULL) {
         sub_143a25f70(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 80);
     }
     *(uint64_u *)&g_1491884f8 = 0;
     return;

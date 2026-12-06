@@ -4,13 +4,13 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/141238760.h"
 
-void sub_141238740(struct s_141238760_0 *a1, struct s_141238740_1 *a2)
+uint64_t sub_141238740(struct s_141238760_0 *a1, struct s_141238740_1 *a2)
 {
     uint32_t v1;
 
     v1 = a2->f0x0_32;
     if (v1 == 18 || v1 == 86) {
-        return;
+        return v1;
     }
-    sub_141238760(a1, a2); return;
+    return sub_141238760(a1, a2);
 }

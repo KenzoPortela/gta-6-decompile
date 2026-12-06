@@ -4,7 +4,7 @@
 #include "unsorted/140077680.h"
 #include "unsorted/144d9a260.h"
 
-struct s_140c65cf0_0 *sub_140c65c40(struct s_140c65c40_0 *a1, struct s_140c65cf0_0 *a2)
+void sub_140c65c40(struct s_140c65c40_0 *a1, struct s_140c65cf0_0 *a2)
 {
     uint16_t v1;
     void *v2, *v4;
@@ -30,7 +30,7 @@ struct s_140c65cf0_0 *sub_140c65c40(struct s_140c65c40_0 *a1, struct s_140c65cf0
     }
     a1->f0x18_16 = v3 + 1;
     *(ptr_u *)(v4 + ((uint64_t)(uint16_t)v3 << 3)) = a2;
-    return a2;
+    return;
 }
 
 void sub_140c65cf0(struct s_140c65cf0_0 *a1)

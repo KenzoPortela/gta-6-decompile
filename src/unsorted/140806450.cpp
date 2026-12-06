@@ -3,7 +3,7 @@
 #include "unsorted/140806450.h"
 #include "unsorted/144f97130.h"
 
-void class_1465ca7f0::vf3()
+struct class_1465ca700 *class_1465ca7f0::vf3()
 {
     struct class_1465ca700 *v1;
 
@@ -11,7 +11,7 @@ void class_1465ca7f0::vf3()
     if (v1 != NULL) {
         ((struct class_1465ca700 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 struct class_1465ca700 *class_1465ca700::ctor(struct class_1465ca7f0 *a2)

@@ -21,17 +21,13 @@ int8_t sub_141cf43e0(struct s_141cf43e0_0 *a1, uint32_t a2)
         return v2;
     }
     v4 = a2 / v3;
+    v2 = 255;
     v5 = *(ptr_u *)(a1->f0x0_64 + ((uint64_t)(a2 % v3) << 3));
-    for (;;) {
-        if (v5 == NULL) {
-            v2 = 255;
-            break;
-        }
+    for (; v5 != NULL; v5 = v5->f0x8_64) {
         if (v5->f0x0_32 == a2) {
             v2 = v5->f0x4_8;
             break;
         }
-        v5 = (struct s_141cf43e0_32 *)v5->f0x8_64;
     }
     return v2;
 }

@@ -1,16 +1,17 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14548ae50.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1406e3d60.h"
 #include "unsorted/144f2aa50.h"
 
-void sub_14548ae50(struct s_14548ae50_0 *a1)
+uint64_t sub_14548ae50(struct s_14548ae50_0 *a1)
 {
-    uint32_t v1, v3, v4, v5, v9;
-    void *v2, *v8;
-    uint64_t v6, v10;
-    struct s_14548ae50_32 *v7;
+    uint32_t v1, v3, v4, v5;
+    void *v2, *v9;
+    uint64_t v6, v7, v11;
+    struct s_14548ae50_32 *v8;
+    bool v10;
     uint128_t local_58;
     uint128_t local_48;
 
@@ -32,33 +33,35 @@ void sub_14548ae50(struct s_14548ae50_0 *a1)
             v4 = v5;
         }
     }
-    v6 = (uint64_t)(v4 >> 4) * 272 + (uint8_t)(v4 << 4);
-    if (v6 == (uint64_t)(v1 & 0xfffffff) * 272) {
-        return;
+    v6 = (uint64_t)(v1 & 0xfffffff) * 272;
+    v7 = (uint64_t)(v4 >> 4) * 272 + (uint8_t)(v4 << 4);
+    if (v7 == v6) {
+        return v6;
     }
-    v7 = v2 + (v6 + 16);
+    v8 = v2 + (v7 + 16);
     for (;;) {
-        v8 = (void *)v7->f0x8_64;
+        v9 = (void *)v8->f0x8_64;
         local_58 = local_48;
-        VCALL(v8, 1)(v8, &local_58, v6);
+        VCALL(v9, 1)(v9, &local_58, v7);
         if (v4 != v3) {
-            v9 = v4 + 1;
+            v6 = v4 + 1;
             for (;;) {
-                if (v9 >= v3) {
-                    if (v9 == v3) break;
-                } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v9 >> 4) * 272 + (v9 & 0xf)))) goto L_b10;
-                v9 = v9 + 1;
+                v10 = (uint32_t)v6 == v3;
+                if ((uint32_t)v6 >= v3) {
+                    if (v10) break;
+                } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)((uint32_t)v6 >> 4) * 272 + ((uint32_t)v6 & 0xf)))) goto L_b10;
+                v6 = (uint32_t)v6 + 1;
             }
-            v9 = v3;
+            v6 = v3;
         } else {
-            v9 = v3;
+            v6 = v3;
         }
     L_b10:
-        v6 = (v9 & 0xf) << 4;
-        v10 = v6 + ((uint64_t)(v9 >> 4) * 272 + (uint64_t)v2);
-        if (v10 == (uint64_t)(a1->f0x20_32 & 0xfffffff) * 272 + a1->f0x30_64) break;
-        v7 = (struct s_14548ae50_32 *)(v10 + 16);
-        v4 = v9;
+        v7 = ((uint32_t)v6 & 0xf) << 4;
+        v11 = v7 + ((uint64_t)((uint32_t)v6 >> 4) * 272 + (uint64_t)v2);
+        v8 = (struct s_14548ae50_32 *)(v11 + 16);
+        if (v11 == (uint64_t)(a1->f0x20_32 & 0xfffffff) * 272 + a1->f0x30_64) break;
+        v4 = v6;
     }
-    return;
+    return v6;
 }

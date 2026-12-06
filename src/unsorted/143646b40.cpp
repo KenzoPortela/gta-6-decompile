@@ -3,15 +3,15 @@
 #include "unsorted/143646b40.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143646b40(void)
+struct class_14647d930 *sub_143646b40(void)
 {
     struct class_14647d930 *v1;
 
-    v1 = (struct class_14647d930 *)sub_144d9c160(40);
+    v1 = (struct class_14647d930 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         ((struct class_14647d930 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_143646b70(uint64_t a1, struct class_14647d930 *a2)
@@ -26,7 +26,7 @@ struct class_14647d930 *class_14647d930::ctor()
 {
     this->f0x8_32 = 0xffff0000;
     this->f0xc_8 = 1;
-    this->vt = ((struct class_14647d930_vtbl *)((void *)&g_14647d930));
+    this->vt = (void *)&g_14647d930;
     this->f0x10_8 = 1;
     this->f0x14_32 = 0;
     this->f0x18_8 = 1;

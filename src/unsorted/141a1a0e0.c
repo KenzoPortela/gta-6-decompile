@@ -44,7 +44,7 @@ void sub_141a1a0e0(struct s_141a1a0e0_0 *a1)
                     *(uint32_u *)(v10 + 12) = v9;
                     VTCALL(v10, 0)(a1);
                 }
-                if ((uint8_t)VCALL(&a1->f0x1b8_64, 1)(a1, 0)   == 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(&a1->f0x1b8_64, 1))(a1, 0)   == 0) {
                     v11 = (void *)a1->f0x0_64;
                     *(uint32_u *)(v11 + 40) = 24;
                     VTCALL(v11, 0)(a1);

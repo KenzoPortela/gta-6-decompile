@@ -13,6 +13,6 @@ struct class_1463e2d70 *class_1463e2d70::ctor(struct class_1463e8ad0 *a2)
     this->f0x10_64 = (uint64_t)a2;
     this->f0x18_32 = 256;
     this->f0x20_32 = v1;
-    this->vt = ((struct class_1463e2d70_vtbl *)((void *)&g_1463e2d70));
+    this->vt = (void *)&g_1463e2d70;
     return this;
 }

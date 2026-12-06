@@ -22,9 +22,8 @@ void sub_1455c5430(void)
         for (;;) {
             v7 = v6;
             v3 = (v7 + 1) % v5;
-            v8 = *(uint16_u *)&g_1476d5218;
+            v8 = atomic_cas16((uint64_t)&g_1476d5218, v6, (uint16_t)v3);
             v9 = v6 == v8;
-            *(uint16_u *)&g_1476d5218 = v9 ? (uint16_t)v3 : v8;
             v10 = v9 ? v7 : (uint64_t)v8;
             if (v6 != v10) {
                 v6 = v10;

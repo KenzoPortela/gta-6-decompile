@@ -11,7 +11,7 @@ void sub_145da9b70(struct s_145da9b70_0 *a1, struct s_145da9b70_1 *a2, uint8_t a
     uint64_t v2, v4;
     uint8_t v3, v5;
     struct s_145da9b70_33 *v6;
-    uint32_t v7, v8, v9;
+    uint32_t v7, v8, v9, v10;
     uint8_t local_25;
     uint32_t local_24;
 
@@ -50,8 +50,9 @@ void sub_145da9b70(struct s_145da9b70_0 *a1, struct s_145da9b70_1 *a2, uint8_t a
         v9 = (uint8_t)v4;
         for (;;) {
             v8 = v8 << 6;
+            v10 = v9 - 1;
             if (v9 == 1) break;
-            v9 = v9 - 1;
+            v9 = v10;
         }
     } else {
         v8 = 1;

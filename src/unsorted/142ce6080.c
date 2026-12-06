@@ -4,12 +4,11 @@
 #include "unsorted/140a21470.h"
 #include "unsorted/140d8f5d0.h"
 
-void sub_142ce6080(struct s_142ce6080_0 *a1)
+uint64_t sub_142ce6080(struct s_142ce6080_0 *a1)
 {
     uint8_t local_118[88];
 
     sub_140d92eb0(local_118, 5, 6);
     *(uint8_t *)&local_118[87] = a1->f0x8_8;
-    sub_140d93a80(a1->f0x0_64, local_118);
-    return;
+    return sub_140d93a80(a1->f0x0_64, local_118);
 }

@@ -8,7 +8,7 @@
 #include "unsorted/141af3280.h"
 #include "unsorted/145072400.h"
 
-void sub_145836c10(uint64_t a1, struct s_141a289f0_2 *a2, struct s_145072400_1 *a3)
+struct class_146499fd0 *sub_145836c10(uint64_t a1, struct s_141a289f0_2 *a2, struct s_145072400_1 *a3)
 {
     struct class_146499fd0 *v1;
 
@@ -16,5 +16,5 @@ void sub_145836c10(uint64_t a1, struct s_141a289f0_2 *a2, struct s_145072400_1 *
     if (v1 != NULL) {
         ((struct class_146499fd0 *)(v1))->ctor(a2, a3);
     }
-    return;
+    return v1;
 }

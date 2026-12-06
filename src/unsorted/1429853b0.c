@@ -32,16 +32,16 @@ int8_t sub_1429853b0(int32_t a1)
     return 0;
 }
 
-void sub_142985410(uint32_t a1)
+struct s_142985410_16 *sub_142985410(uint32_t a1)
 {
-    struct s_142985410_32 *v1;
+    struct s_142985410_16 *v1;
 
-    v1 = (struct s_142985410_32 *)sub_142985360(a1);
+    v1 = (struct s_142985410_16 *)sub_142985360(a1);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     if (v1->f0x25_8 != 1) {
-        sub_142985320(a1); return;
+        return sub_142985320(a1);
     }
-    sub_1429853b0(a1); return;
+    return sub_1429853b0(a1);
 }

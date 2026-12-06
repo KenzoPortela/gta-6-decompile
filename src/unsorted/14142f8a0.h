@@ -6,6 +6,7 @@ extern "C" {
 #include "unsorted/1406602a0.h"
 #define s_14142f8a0_0 s_1411a5670_0
 #define s_14142f8a0_2 s_1411a5670_2
+#define s_14142f8a0_1 s_140ef3e90_33
 #define s_14142f8a0_32 s_1400277e0_0
 #define s_14142fb30_1 s_14003eee0_32
 #define s_14142fb30_32 s_140001550_32
@@ -25,16 +26,10 @@ struct class_146535160 * ctor(struct s_14003eee0_32 *a2); struct class_146535160
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146535160) == 156, "");
-struct s_14142f8a0_1 {
-    uint8_t _pad_0x0[43304];
-    uint32_t f0xa928_32;
-    uint32_t f0xa92c_32;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_14142f8a0_1) == 43312, "");
 
 struct class_146535160;
 struct s_1411a5670_0;
-struct s_14142f8a0_1;
+struct s_140ef3e90_33;
 struct s_1411a5670_2;
 struct s_14003eee0_32;
 

@@ -73,7 +73,7 @@ struct class_1465bb480 { union { struct class_1465bb480_vtbl *vt; uint64_t f0x0_
 struct class_1465bb480 * ctor(struct class_1466480a0 *a2); struct class_1465bb480 * deleting_dtor(uint32_t a2); void dtor(); void vf13();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465bb480) == 1040, "");
+_Static_assert(sizeof(struct class_1465bb480) == 1640, "");
 struct s_144277870_0 {
     uint64_t f0x0_64;
     uint64_t f0x8_64;
@@ -239,7 +239,7 @@ extern const uint8_t g_1465bb440[];
 extern const uint8_t g_1465bb460[];
 extern const uint8_t g_1465bb480[];
 
-void class_1465bb440__vf2(uint64_t a1, struct s_143a56ba0_0 *a2, uint8_t a3);
+int32_t class_1465bb440__vf2(uint64_t a1, struct s_143a56ba0_0 *a2, uint8_t a3);
 struct s_144277870_0 *sub_144277870(struct s_144277870_0 *a1, struct s_143a56ba0_0 *a2, void *a3, uint128_t a4, uint8_t a5, uint8_t a6);
 struct s_144277a10_0 *sub_144277a10(struct s_144277a10_0 *a1, void *a2, uint128_t a3, uint8_t a4);
 struct s_144277b50_0 *sub_144277b50(struct s_144277b50_0 *a1, struct s_144277b50_1 *a2);

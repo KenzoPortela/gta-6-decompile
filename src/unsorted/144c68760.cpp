@@ -11,10 +11,10 @@ uint64_t class_146712980::vf15()
     uint8_t local_9;
 
     local_9 = 0;
-    if ((uint8_t)sub_140241810(((struct s_140188290_0 *)(((char *)((void *)this)) + 152)), &local_9) == 0) {
+    if ((uint8_t)sub_140241810((void *)this + 152, &local_9) == 0) {
         v1 = (uint64_t)local_9 * 3 + 2;
     } else {
-        v1 = (uint64_t)(sub_145229410(((struct s_140188290_32 *)(this->f0xa0_64)), __noarg, __noarg, ((void *)(__noarg))) == 0) * 5;
+        v1 = (uint64_t)(sub_145229410(this->f0xa0_64, __noarg, __noarg, __noarg) == 0) * 5;
     }
     return v1;
 }

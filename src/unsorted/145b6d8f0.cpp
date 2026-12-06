@@ -11,7 +11,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145f0b7c0.h"
 
-void class_1463da810::vf3()
+uint64_t class_1463da810::vf3()
 {
     struct s_145b6d8f0_34 *v1;
     uint32_t v2;
@@ -26,8 +26,8 @@ void class_1463da810::vf3()
     sub_140875aa0();
     v1 = (struct s_145b6d8f0_34 *)sub_14073b020(this);
     if (v1->f0x714_8 == 1) {
-        v2 = *(uint32_u *)(((char *)(sub_144e3bfa0(this))) + 1752);
-        sub_1451d15d0(v1, v2, *(uint32_u *)&g_148013340, v1->f0x6d0_32, v1->f0x6d4_32, 0);
+        v2 = *(uint32_u *)(sub_144e3bfa0(this) + 1752);
+        v1 = (struct s_145b6d8f0_34 *)sub_1451d15d0(v1, v2, *(uint32_u *)&g_148013340, v1->f0x6d0_32, v1->f0x6d4_32, 0);
     }
-    return;
+    return (uint64_t)v1;
 }

@@ -94,9 +94,9 @@ extern const uint8_t g_146769608[];
 
 void sub_1445adf30(struct class_1466350b0 *a1, struct s_1445adf30_1 *a2, uint32_t a3);
 int8_t sub_1445ae280(struct s_1445ae280_0 *a1, struct s_1445ae280_1 *a2, uint32_t a3);
-uint64_t sub_1445ae4a0(struct s_1445ae4a0_0 *a1, uint64_t a2, struct s_1445ae4a0_2 *a3);
+void sub_1445ae4a0(struct s_1445ae4a0_0 *a1, uint64_t a2, struct s_1445ae4a0_2 *a3);
 void sub_1445ae750(struct s_1445ae750_0 *a1);
-uint128_t sub_1445ae970(struct s_1445ae970_0 *a1, struct s_1445ae970_1 *a2);
+void sub_1445ae970(struct s_1445ae970_0 *a1, struct s_1445ae970_1 *a2);
 int32_t sub_1445aeab0(struct s_1445aeab0_0 *a1, struct class_146631240 *a2);
 void sub_1445af120(struct s_1445af120_0 *a1, struct s_1445af120_1 *a2, void *a3, void *a4, uint32_t a5, uint32_t a6, uint32_t a7);
 

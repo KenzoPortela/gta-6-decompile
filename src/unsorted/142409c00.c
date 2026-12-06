@@ -22,7 +22,7 @@ int8_t sub_142409c00(void *a1)
     } else {
         local_28 = *(uint128_t *)(a1 + 112);
         sub_144dc3790(&local_28, local_18);
-        ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_18,   &v2);
+        sub_144ea5f40(local_18,   &v2);
         v3 = *(ptr_u *)&g_14758fc18;
         if (!(v3->f0x8_f32 > as_f32((uint32_t)v2))) {
             v1 = 0;

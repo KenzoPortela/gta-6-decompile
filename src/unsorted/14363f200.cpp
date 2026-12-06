@@ -7,49 +7,49 @@
 #include "unsorted/140315750.h"
 #include "unsorted/140315760.h"
 #include "unsorted/140315990.h"
-#include "unsorted/1403b4de0.h"
 #include "unsorted/1406d3250.h"
 #include "unsorted/14363f1d0.h"
 #include "unsorted/144d9f7c0.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_14647e690::vf1(struct s_14004dc20_0 *a2)
+uint64_t class_14647e690::vf1(struct s_14004dc20_0 *a2)
 {
     struct s_14363f200_32 *v1;
-    struct s_14363f200_33 *v2;
-    struct s_14363f200_34 *v3;
-    uint32_t v4, v5, v6;
+    struct s_14363f200_34 *v2;
+    uint32_t v3, v4, v5;
 
     v1 = (struct s_14363f200_32 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    v2 = (struct s_14363f200_33 *)sub_144d9f7c0(v1->f0x9c_32);
+    v1 = (struct s_14363f200_32 *)sub_144d9f7c0(v1->f0x9c_32);
+    if (v1 == NULL) {
+        return (uint64_t)v1;
+    }
+    v2 = *(ptr_u *)((void *)v1 + 0x6e68);
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    v3 = (struct s_14363f200_34 *)v2->f0x6e68_64;
-    if (v3 == NULL) {
-        return;
+    v3 = this->f0x10_32;
+    if (v3 == 1) {
+        v4 = this->f0x14_32;
+        if (this->f0x18_8 == 0) {
+            v1 = (struct s_14363f200_32 *)sub_140315760(v2->f0x44_32, v2->f0x48_64, v4);
+            if ((uint8_t)(uint64_t)v1 != 0) {
+                return (uint64_t)v1;
+            }
+        }
+        return sub_140315990(v2, v4, this->f0x20_64);
     }
-    v4 = this->f0x10_32;
-    if (v4 == 1) {
+    if (v3 == 0) {
         v5 = this->f0x14_32;
         if (this->f0x18_8 == 0) {
-            if ((uint8_t)sub_140315760(v3->f0x44_32, ((void *)(v3->f0x48_64)), v5) != 0) {
-                return;
+            v1 = (struct s_14363f200_32 *)sub_1406d3bd0(v2->f0x24_32, v5);
+            if ((uint8_t)(uint64_t)v1 != 0) {
+                return (uint64_t)v1;
             }
         }
-        sub_140315990(v3, v5, ((void *)(this->f0x20_64))); return;
+        return sub_140315750(v2, v5, this->f0x20_64);
     }
-    if (v4 == 0) {
-        v6 = this->f0x14_32;
-        if (this->f0x18_8 == 0) {
-            if ((uint8_t)sub_1406d3bd0(v3->f0x24_32, v6) != 0) {
-                return;
-            }
-        }
-        sub_140315750(v3, v6, ((void *)(this->f0x20_64))); return;
-    }
-    return;
+    return v3;
 }

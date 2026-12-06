@@ -9,7 +9,7 @@
 
 void class_1466e1700::vf3(struct s_140817c70_0 *a2)
 {
-    sub_1459e0880(a2, ((struct class_14655f2f0 *)(this->f0x10_64))); return;
+    sub_1459e0880(a2, this->f0x10_64); return;
 }
 
 void sub_1459e0880(struct s_141e4a140_0 *a1, struct class_14655f2f0 *a2)

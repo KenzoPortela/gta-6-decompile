@@ -9,23 +9,23 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1457f6d10.h"
 
-void sub_1457f6c40(void)
+struct class_1466a1828 *sub_1457f6c40(void)
 {
     struct class_1466a1828 *v1;
 
-    v1 = (struct class_1466a1828 *)sub_144d9c160(416);
+    v1 = (struct class_1466a1828 *)sub_144d9c160(416, 16);
     if (v1 != NULL) {
         ((struct class_1466a1828 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_1466a1828 *class_1466a1828::ctor()
 {
     ((struct class_1466950a0 *)((struct class_1466950a0 *)this))->ctor();
-    this->vt = ((struct class_1466a1828_vtbl *)((void *)&g_1466a1828));
+    this->vt = (void *)&g_1466a1828;
     this->f0xb0_64 = (uint64_t)&g_14669b968;
-    *(v256_u *)(((char *)((void *)this)) + 192) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 192) = v256(0, 0, 0, 0);
     this->f0xe0_64 = 0;
     this->f0xe8_32 = 0x3f800000;
     this->f0x120_64 = (uint64_t)&g_14671a010;
@@ -36,6 +36,6 @@ struct class_1466a1828 *class_1466a1828::ctor()
     this->f0x148_64 = 0;
     this->f0x150_64 = (uint64_t)&g_14671a010;
     this->f0x158_64 = 0;
-    sub_1457f6d10(((struct class_14662f2f0 *)(this)));
+    sub_1457f6d10(this);
     return this;
 }

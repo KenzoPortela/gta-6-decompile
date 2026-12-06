@@ -9,16 +9,17 @@ void sub_141972670(void)
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = *(uint16_u *)&g_14ab769b0;
     if (v1 != 0) {
         v2 = *(ptr_u *)&g_14ab769a8;
-        v3 = 0;
+        v3 = (uint32_t)v1 << 3;
+        v4 = 0;
         for (;;) {
-            sub_1419726b0(*(uint64_u *)(v2 + v3));
-            v3 = v3 + 8;
-            if ((uint32_t)v1 << 3 == v3) break;
+            sub_1419726b0(*(uint64_u *)(v2 + v4));
+            v4 = v4 + 8;
+            if (v3 == v4) break;
         }
     }
     return;

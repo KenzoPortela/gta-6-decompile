@@ -19,11 +19,12 @@ extern "C" {
 
 struct class_1461d7910;
 struct s_140094bc0_1;
+struct s_1408925f0_16;
 
-void sub_14244fbf0(void);
+uint64_t sub_14244fbf0(void);
 void *class_1461d7910__vf7(uint64_t a1, void *a2);
 uint64_t class_1461d7910__vf8(void);
-void sub_14244fdb0(struct class_1461d7910 *a1);
+struct s_1408925f0_16 *sub_14244fdb0(struct class_1461d7910 *a1);
 int8_t sub_14244fe00(struct class_1461d7910 *a1);
 void sub_14244fe50(struct class_1461d7910 *a1, uint64_t a2, struct s_1404a7310_2 *a3, void *a4);
 void sub_14244fee0(struct class_1461d7910 *a1);

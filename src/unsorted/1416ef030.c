@@ -115,7 +115,7 @@ int8_t sub_1416ef0c0(void *a1, uint64_t a2, uint64_t a3)
                             goto L_b19;
                         }
                     }
-                    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(2, (void *)v17 + 8,   &v18);
+                    sub_144f66800(2, (void *)v17 + 8,   &v18);
                 }
             L_b19:
                 v22 = sub_143bdcf50(v18);

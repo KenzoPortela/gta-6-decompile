@@ -17,7 +17,7 @@ void sub_14146f230(struct s_14146f230_0 *a1, uint32_t a2, void *a3)
         if (((uint32_t)v2 & 7) != 2) {
             for (;;) {
                 v3 = (struct s_14146f230_32 *)(v2 & 0xfffffffffffffff8);
-                if (v3 == NULL) goto L_14146f2cc;
+                if (v3 == NULL) goto L_b8;
                 v2 = v3->f0x0_64;
                 if (((uint32_t)v2 & 7) == 2) {
                     v4 = v1;
@@ -38,7 +38,7 @@ void sub_14146f230(struct s_14146f230_0 *a1, uint32_t a2, void *a3)
         v4->f0x0_64 = ((uint32_t)v4->f0x0_64 & 7) | (uint64_t)v6;
         return;
     }
-L_14146f2cc:
+L_b8:
     v7 = a2;
     v8 = (struct s_14146f230_32 *)sub_14146f320(v7);
     v8->f0x0_64 = a1->f0x30_64 | 2;

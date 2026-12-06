@@ -10,7 +10,7 @@ uint64_t class_1465d9950::vf2()
     struct s_1420bcb20_32 *v1;
     uint32_t v2;
     void *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     v1 = (struct s_1420bcb20_32 *)((struct class_1465d21c0 *)((struct class_1465d21c0 *)this))->vf2(rdx);
     if (v1 != NULL) {
@@ -21,14 +21,15 @@ uint64_t class_1465d9950::vf2()
         return 0;
     }
     v3 = (void *)this->f0x10_64;
-    v4 = 0;
+    v4 = (uint64_t)v2 << 3;
+    v5 = 0;
     do {
-        v1 = ((struct s_140003340_34 *)(*(ptr_u *)(((char *)(v3)) + v4)));
+        v1 = *(ptr_u *)(v3 + v5);
         if (v1->f0x10_32 == 0xe4df46d5) {
             return (uint64_t)v1;
         }
-        v4 = v4 + 8;
-    } while ((uint64_t)v2 << 3 != v4);
+        v5 = v5 + 8;
+    } while (v4 != v5);
     if (v2 != 1) {
         return *(uint64_u *)v3;
     }

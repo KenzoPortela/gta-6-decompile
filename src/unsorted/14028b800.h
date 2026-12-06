@@ -38,7 +38,7 @@ struct s_1400016d0_33;
 extern v128_t g_148ef7d60;
 extern uint32_t g_148ef7d70;
 
-int8_t sub_14028b800(struct s_14028b800_0 *a1, float a2, uint128_t a3);
+void sub_14028b800(struct s_14028b800_0 *a1, float a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

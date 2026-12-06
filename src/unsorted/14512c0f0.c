@@ -117,7 +117,7 @@ float sub_14512c490(struct s_14512c490_0 *a1, void *a2)
             return 0.0f;
         }
     }
-    ((float (*)(FD_ANYARGS))sub_144f55940)(v4,   &v6);
+    sub_144f55940(v4,   &v6);
     v7 = a1->f0x2c_f32;
     return f32_fma(1.0f - 1.0f / (as_f32((uint32_t)v6) * a1->f0x24_f32), a1->f0x30_f32 - v7, v7);
 }

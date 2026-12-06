@@ -11,9 +11,9 @@ void class_14659da00::vf3(struct s_1406f8640_1 *a2)
     uint16_t v1, v2, v3, v5, v6, v13, v14, v15, v16;
     struct s_1406f8640_32 *v4;
     uint32_t v7;
-    uint64_t v8, v9, v17, v18, v19, v20, v23;
-    void *v10, *v21, *v22;
-    struct s_1406f8640_33 *v11, *v12, *v24;
+    uint64_t v8, v9, v17, v18, v19, v20, v23, v24;
+    void *v10, *v12, *v21, *v22;
+    struct s_1406f8640_33 *v11, *v25;
 
     self->f0x18_32 = a2->f0x8_32;
     *(uint128_t *)(((char *)((void *)self)) + 32) = *(uint128_t *)(((char *)((void *)a2)) + 16);
@@ -65,11 +65,11 @@ void class_14659da00::vf3(struct s_1406f8640_1 *a2)
         return;
     }
     v11 = (struct s_1406f8640_33 *)a2->f0x20_64;
-    v12 = v11;
+    v12 = ((char *)((void *)v11)) + (uint64_t)v3 * 24;
     do {
-        if ((void *)v4 == v12) goto continue_b25;
+        if ((void *)v4 == v11) goto continue_b25;
         v13 = v4->f0x8_16;
-        v14 = v12->f0x8_16;
+        v14 = v11->f0x8_16;
         if (v13 == v14 || v4->f0xa_16 == 0) {
             v15 = v13;
             v16 = v14;
@@ -81,7 +81,7 @@ void class_14659da00::vf3(struct s_1406f8640_1 *a2)
             } else {
                 sub_144d9c130(v17);
                 v15 = v4->f0x8_16;
-                v16 = v12->f0x8_16;
+                v16 = v11->f0x8_16;
             }
         }
         if (v15 == v16) {
@@ -107,17 +107,18 @@ void class_14659da00::vf3(struct s_1406f8640_1 *a2)
             v16 = v4->f0x8_16;
         }
         if (v16 == 0) goto continue_b25;
-        v22 = (void *)v12->f0x0_64;
-        v23 = 0;
+        v22 = (void *)v11->f0x0_64;
+        v23 = (uint32_t)v16 << 3;
+        v24 = 0;
         do {
-            *(uint64_u *)(v18 + v23) = *(uint64_u *)(((char *)(v22)) + v23);
-            v23 = v23 + 8;
-        } while ((uint32_t)v16 << 3 != v23);
+            *(uint64_u *)(v18 + v24) = *(uint64_u *)(((char *)(v22)) + v24);
+            v24 = v24 + 8;
+        } while (v23 != v24);
     continue_b25:
-        v24 = ((struct s_1406f8640_33 *)(((char *)((void *)v12)) + 24));
-        v4->f0x10_32 = v12->f0x10_32;
+        v25 = ((struct s_1406f8640_33 *)(((char *)((void *)v11)) + 24));
+        v4->f0x10_32 = v11->f0x10_32;
         v4 = ((struct s_1406f8640_32 *)(((char *)((void *)v4)) + 24));
-        v12 = v24;
-    } while ((uint64_t)v12 != (uint64_t)v11 + (uint64_t)v3 * 24);
+        v11 = v25;
+    } while (v11 != v12);
     return;
 }

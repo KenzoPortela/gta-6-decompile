@@ -17,7 +17,7 @@ struct s_1400016d0_33;
 struct s_1443c2100_1;
 struct s_1449905e0_3;
 
-void class_1466a57b0__vf19(uint64_t a1, struct s_1443c2100_0 *a2, struct s_1449905e0_2 *a3, struct s_1449905e0_3 *a4);
+int32_t class_1466a57b0__vf19(uint64_t a1, struct s_1443c2100_0 *a2, struct s_1449905e0_2 *a3, struct s_1449905e0_3 *a4);
 
 #ifdef __cplusplus
 }

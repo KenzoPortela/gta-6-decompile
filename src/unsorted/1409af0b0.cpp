@@ -14,9 +14,9 @@ void sub_1409af0b0(struct class_1466d1b60 *a1, void *a2)
     return;
 }
 
-void sub_1409af0c0(struct class_1466d1b60 *a1, void *a2)
+uint64_t sub_1409af0c0(struct class_1466d1b60 *a1, void *a2)
 {
-    ((struct class_1466d1b60 *)(a1))->ctor(a2); return;
+    return ((uint64_t)(((struct class_1466d1b60 *)(a1))->ctor(a2)));
 }
 
 struct class_1466d1b60 *class_1466d1b60::ctor(void *a2)

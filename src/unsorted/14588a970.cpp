@@ -14,7 +14,7 @@ void class_1461b5c70::vf13()
 
 void class_1461b5af0::vf13()
 {
-    sub_141601be0(((struct class_1461b4570 *)(this)));
+    sub_141601be0(this);
     this->f0xe0_32 = 0;
     this->f0xe4_16 = 0;
     return;

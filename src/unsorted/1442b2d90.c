@@ -11,11 +11,13 @@ void sub_1442b2d90(struct s_1442b2d90_0 *a1, struct s_142b1d680_0 *a2)
 {
     struct s_1442b2d90_32 *v1;
     uint8_t v2;
+    uint64_t v3;
 
     v1 = (struct s_1442b2d90_32 *)a1->f0x30_64;
     v2 = *(uint8_t *)(a1->f0x40_64 + 72);
+    v3 = ((uint64_t)a2 & 0xffffffffffffff00) | v2;
     if (v1 != NULL) {
-        v2 = (uint8_t)sub_14134bf30(v1->f0x80_32, ((uint64_t)a2 & 0xffffffffffffff00) | v2);
+        v2 = (uint8_t)sub_14134bf30(v1->f0x80_32, v3);
     }
     if (v2 == 0) {
         return;

@@ -14,12 +14,12 @@ uint64_t class_14628cab0::vf120(struct s_14005feb0_0 *a2)
     uint64_t v3;
 
     if (a2 == NULL) {
-        return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
+        return sub_14060d320(this);
     }
     if (this->f0x144_8 != 0) {
-        return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
+        return sub_14060d320(this);
     }
-    v1 = (void *)sub_14055a9a0(((struct s_14055a920_0 *)(((char *)((void *)this)) + 304)));
+    v1 = (void *)sub_14055a9a0((void *)this + 304);
     if (v1 != NULL) {
         v2 = (struct s_1426bc6b0_32 *)VCALL(v1, 71)(v1);
         if (v2 != NULL) {
@@ -29,5 +29,5 @@ uint64_t class_14628cab0::vf120(struct s_14005feb0_0 *a2)
             }
         }
     }
-    return ((uint64_t)(sub_14060d320(((struct class_14626b050 *)(this)))));
+    return sub_14060d320(this);
 }

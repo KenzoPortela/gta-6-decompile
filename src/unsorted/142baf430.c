@@ -17,7 +17,7 @@ void sub_142baf430(struct s_142baf430_0 *a1)
         do {
             v5 = *(uint64_u *)(a1->f0x8_64 + v2);
             if (v5 != 0) {
-                sub_144d9c130(v5);
+                sub_144d9c130(v5, 1);
                 v4 = a1->f0x10_16;
             }
             v3 = v3 + 1;

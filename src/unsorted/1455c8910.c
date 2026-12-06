@@ -2,16 +2,16 @@
 #include "imports.h"
 #include "unsorted/1455c8910.h"
 
-void sub_1455c8910(uint64_t a1, struct s_1455c8910_1 *a2)
+uint64_t sub_1455c8910(uint64_t a1, struct s_1455c8910_1 *a2)
 {
-    uint32_t v1, v2, v3, v4, v6, v7, v8, v9, v13;
-    uint64_t v5, v11, v12;
+    uint64_t v1, v5, v11, v12, v13;
+    uint32_t v2, v3, v4, v6, v7, v8, v9, v14, v15;
     bool v10;
 
     v1 = (a1 - (a2->f0x68_64 + a2->f0x58_64)) / a2->f0x50_64;
     v2 = a2->f0x70_32;
     if (a2->f0x78_32 - a2->f0x74_32 >= v2) {
-        return;
+        return v1;
     }
     v3 = v2;
     do {
@@ -25,21 +25,22 @@ void sub_1455c8910(uint64_t a1, struct s_1455c8910_1 *a2)
                 v5 = v7;
             } else {
                 v8 = v5 + 1;
-                v9 = a2->f0x78_32;
+                v9 = atomic_cas32((uint64_t)&a2->f0x78_32, (uint32_t)v5, v8);
                 v10 = (uint32_t)v5 == v9;
-                a2->f0x78_32 = v10 ? v8 : v9;
                 v11 = v10 ? v5 : (uint64_t)v9;
                 if ((uint32_t)v5 == v9) {
-                    v12 = (uint64_t)((uint32_t)v11 & v4) << 2;
-                    *(uint32_u *)(a2->f0x88_64 + v12) = v1;
-                    *(uint32_u *)(a2->f0x80_64 + v12) = v8;
-                    return;
+                    v12 = (uint32_t)v11 & v4;
+                    v13 = v12 << 2;
+                    *(uint32_u *)(a2->f0x88_64 + v13) = v1;
+                    *(uint32_u *)(a2->f0x80_64 + v13) = v8;
+                    return v12;
                 }
                 v5 = v11;
             }
         }
-        v13 = a2->f0x70_32;
-        v3 = v13;
-    } while (v7 - a2->f0x74_32 < v3);
-    return;
+        v14 = v7 - a2->f0x74_32;
+        v15 = a2->f0x70_32;
+        v3 = v15;
+    } while (v14 < v3);
+    return v14;
 }

@@ -71,9 +71,9 @@ void sub_1400bb160(void *a1, uint64_t a2, uint64_t a3, uint64_t a4)
             v18 = v18 + 16;
             v20 = v20 - 1;
         } while (v20 != 0);
+        v6 = v6 + v8;
         sub_144f44240(a1, local_1fe8, (uint32_t)((v19 - (uint64_t)local_1fe8) >> 3));
         if ((int32_t)v7 > (int32_t)v8) {
-            v6 = v6 + v8;
             v7 = v7 - v8;
         } else {
             break;

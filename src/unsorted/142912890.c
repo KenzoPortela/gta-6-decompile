@@ -18,11 +18,11 @@ void sub_142912890(uint64_t a1)
     return;
 }
 
-float sub_1429128f0(void *a1, void *a2, uint32_t a3, uint64_t a4, uint32_t a5)
+void sub_1429128f0(void *a1, void *a2, uint32_t a3, uint64_t a4, uint32_t a5)
 {
     uint128_t xmm0;
     uint128_t xmm4;
-    float v1, v2, v3, v4, v6, v7, v9, v12, v13, v16, v19, v20, v23, v24;
+    float v1, v2, v3, v4, v6, v7, v9, v12, v13, v16, v19, v20, v23;
     uint128_t v5, v8, v10, v11, v14, v15, v17, v18, v21, v22;
 
     v1 = as_f32(a5);
@@ -58,9 +58,8 @@ float sub_1429128f0(void *a1, void *a2, uint32_t a3, uint64_t a4, uint32_t a5)
         v23 = as_f32((uint32_t)as_u128(log2f(f32_min_x86(100.0f, v1 * 0.35f) / as_f32((uint32_t)v18))));
         v22 = insert128(0x3f800000, as_u32(f32_fma(-v23, v19 + v19, v23)), 0, 32);
     }
-    v24 = as_f32((uint32_t)as_u128(exp2f(v22))) * as_f32((uint32_t)v18);
-    *(float_u *)a1 = v24;
-    return v24;
+    *(float_u *)a1 = as_f32((uint32_t)as_u128(exp2f(v22))) * as_f32((uint32_t)v18);
+    return;
 }
 
 float sub_142912b70(uint128_t a1)
@@ -91,7 +90,7 @@ void sub_142912be0(uint32_t a1)
     uint128_t v1;
 
     sub_142912bd0(a1);
-    ((void (*)(FD_ANYARGS))sub_142912b90)(a1,   &v1);
+    sub_142912b90(a1,   &v1);
     sub_142912c00(v1); return;
 }
 

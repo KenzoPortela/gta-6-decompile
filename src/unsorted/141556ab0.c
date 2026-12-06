@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141556ab0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140007b80.h"
 #include "unsorted/140051d40.h"
 #include "unsorted/1403365c0.h"
@@ -38,6 +38,7 @@ int32_t sub_141556b00(struct s_141556b00_0 *a1)
     void *v1;
     struct s_141556b00_32 *v2;
     uint64_t v3;
+    uint32_t v4;
 
     if (a1->f0x30_8 == 3) {
         if ((uint8_t)sub_144e238f0(a1->f0x9c_32) != 0) {
@@ -56,6 +57,7 @@ int32_t sub_141556b00(struct s_141556b00_0 *a1)
     if (v3 != sub_140a54d90()) {
         return 0;
     }
+    v4 = (v3 & 0xffffffffffffff00) | 1;
     sub_145253d10(a1, 1);
-    return (v3 & 0xffffffffffffff00) | 1;
+    return v4;
 }

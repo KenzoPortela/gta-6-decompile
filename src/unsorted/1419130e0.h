@@ -70,7 +70,7 @@ struct s_1419131d0_0;
 struct class_14626b050;
 struct s_1400016d0_33;
 
-uint64_t sub_1419131d0(struct s_1419131d0_0 *a1, struct s_1419131d0_1 *a2, void *a3);
+void sub_1419131d0(struct s_1419131d0_0 *a1, struct s_1419131d0_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

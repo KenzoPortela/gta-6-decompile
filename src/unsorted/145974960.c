@@ -4,9 +4,9 @@
 #include "unsorted/144cb4850.h"
 #include "unsorted/144cb4890.h"
 
-void sub_145974960(void *a1, struct s_145974960_1 *a2)
+int8_t sub_145974960(void *a1, struct s_145974960_1 *a2)
 {
-    sub_145974970(a2->f0x40_64, *(uint8_t *)a1); return;
+    return sub_145974970(a2->f0x40_64, *(uint8_t *)a1);
 }
 
 int8_t sub_145974970(struct s_145974970_0 *a1, uint8_t a2)

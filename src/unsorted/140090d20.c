@@ -9,8 +9,8 @@ int32_t class_14652ba50__vf6(struct class_14652ba50 *self)
 {
     uint64_t rsi;
     struct s_140090d20_32 *v1;
-    uint32_t v2, v4, v8, v9;
-    uint64_t v3, v7;
+    uint32_t v2, v4, v9, v10;
+    uint64_t v3, v7, v8;
     void *v5;
     struct s_140090d20_33 *v6;
 
@@ -37,16 +37,17 @@ int32_t class_14652ba50__vf6(struct class_14652ba50 *self)
     }
     v5 = (void *)self->f0x100_64;
     v6 = *(ptr_u *)&g_14abb6918;
-    v7 = 0;
+    v7 = (uint64_t)v4 << 2;
+    v8 = 0;
     do {
-        v8 = *(uint32_u *)(v5 + v7);
-        if (v8 == 0x1ffff) goto continue_140090dc1;
-        v9 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)(v8 & 0x1ffff) << 2));
-        if ((~v9 & v6->f0x30_32) == 0 && (v9 & 0x7fe0000) == (v8 & 0xfffe0000) && v6->f0x0_64 != 0) {
+        v9 = *(uint32_u *)(v5 + v8);
+        if (v9 == 0x1ffff) goto continue_140090dc1;
+        v10 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)(v9 & 0x1ffff) << 2));
+        if ((~v10 & v6->f0x30_32) == 0 && (v10 & 0x7fe0000) == (v9 & 0xfffe0000) && v6->f0x0_64 != 0) {
             return 0;
         }
     continue_140090dc1:
-        v7 = v7 + 4;
-    } while ((uint64_t)v4 << 2 != v7);
+        v8 = v8 + 4;
+    } while (v7 != v8);
     return v2;
 }

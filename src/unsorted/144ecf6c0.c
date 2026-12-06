@@ -12,7 +12,7 @@ uint64_t sub_144ecf6c0(struct s_144ecf6c0_0 *a1)
     *(uint64_u *)((void *)a1 + 12) = 0xffffffffffffffff;
     *(uint64_u *)((void *)a1 + 20) = 0x600000000;
     a1->f0x1c_32 = 4;
-    return ((uint64_t (*)(FD_ANYARGS))sub_144ecf700)((void *)a1 + 32);
+    return sub_144ecf700((void *)a1 + 32);
 }
 
 void sub_144ecf700(struct s_144ecf700_0 *a1)

@@ -2,8 +2,6 @@
 #include "imports.h"
 #include "unsorted/142ce1030.h"
 #include "unsorted/140001000.h"
-#include "unsorted/14004ca20.h"
-#include "unsorted/140113ab0.h"
 #include "unsorted/1406817a0.h"
 #include "unsorted/140f36b30.h"
 #include "unsorted/144ef6310.h"
@@ -11,15 +9,13 @@
 #include "unsorted/144fce000.h"
 #include "unsorted/144fd51c0.h"
 
-void class_14635c300__vf19(uint64_t a1, struct s_142ce1030_1 *a2)
+uint64_t class_14635c300__vf19(uint64_t a1, struct s_142ce1030_1 *a2)
 {
     struct s_142ce1030_32 *v1;
     uint32_t v2, v5, v6;
     struct s_142ce1030_34 *v3;
     struct s_142ce1030_33 *v4;
-    struct s_142ce1030_35 *v7;
-    struct s_142ce1030_36 *v8;
-    struct s_142ce1030_37 *v9;
+    uint64_t v7, v8, v9;
 
     v1 = (struct s_142ce1030_32 *)a2->f0x108_64;
     v2 = v1->f0x0_32;
@@ -37,22 +33,28 @@ void class_14635c300__vf19(uint64_t a1, struct s_142ce1030_1 *a2)
             v3 = (struct s_142ce1030_34 *)(v5 * v4->f0x8_32 + v4->f0x0_64);
         }
     }
-    if (sub_144f200a0(v1->f0x68_32) == 0) {
-        return;
+    v7 = sub_144f200a0(v1->f0x68_32);
+    if (v7 == 0) {
+        return v7;
     }
-    v7 = (struct s_142ce1030_35 *)sub_144ef6310(v3->f0x9c_32);
-    if (v7 == NULL) {
-        return;
+    v7 = sub_144ef6310(v3->f0x9c_32);
+    if (v7 == 0) {
+        return v7;
     }
-    v8 = (struct s_142ce1030_36 *)sub_144fce000(v7->f0x14_32);
-    if (v8 == NULL) {
-        return;
+    v7 = sub_144fce000(*(uint32_u *)(v7 + 20));
+    if (v7 == 0) {
+        return v7;
     }
-    if ((uint8_t)VCALL(v8, 3)(v8)   != 0) {
-        v9 = (struct s_142ce1030_37 *)sub_140f371e0(v8->f0x88_32);
-        if (v9 != NULL && v9->f0x2b58_32 == 1) {
-            v9->f0xb144_32 = (uint32_t)sub_144fd53c0();
+    v8 = VCALL(v7, 3)(v7);
+    if ((uint8_t)v8 == 0) {
+        v7 = v8;
+    } else {
+        v7 = sub_140f371e0(*(uint32_u *)(v7 + 136));
+        if (v7 != 0 && *(uint32_u *)(v7 + 0x2b58) == 1) {
+            v9 = sub_144fd53c0();
+            *(uint32_u *)(v7 + 0xb144) = v9;
+            v7 = v9;
         }
     }
-    return;
+    return v7;
 }

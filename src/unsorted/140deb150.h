@@ -37,7 +37,6 @@ extern "C" {
 #define s_140dee500_0 s_140deda10_0
 #define s_140dee610_32 s_140001440_34
 #define s_140dee610_34 s_140001440_34
-#define s_1401ef860_0 s_1401ea720_1
 #define s_141160a80_0 s_1400016d0_33
 #define s_1454c4680_0 s_1400016d0_33
 
@@ -180,7 +179,7 @@ _Static_assert(sizeof(struct s_140dee610_33) == 136, "");
 
 struct class_146333ee0;
 struct class_1466c7160;
-struct s_1401ea720_1;
+struct s_1401ef860_0;
 struct s_140deb190_32;
 struct s_140026970_2;
 #define s_140debe50_0 class_1462e6510
@@ -230,13 +229,13 @@ void *sub_140dec060(uint32_t a1, uint32_t a2, struct s_140dec060_2 *a3);
 void sub_140dec160(struct s_140dec160_0 *a1, struct s_140dec160_1 *a2, void *a3);
 void sub_140dec2c0(struct s_1401ef860_0 *a1, struct s_140dec2c0_1 *a2, void *a3, uint32_t a4, uint8_t a5);
 void sub_140dec880(struct s_140dec880_0 *a1, struct s_140dec880_1 *a2, struct s_140dec880_2 *a3, struct s_140dec880_3 *a4);
-uint128_t sub_140decc90(void *a1, void *a2);
+void sub_140decc90(void *a1, void *a2);
 void sub_140deccb0(struct class_146333ee0 *a1, uint64_t a2, struct s_140deccb0_2 *a3, uint128_t a4, uint32_t a5, uint32_t a6);
 int8_t sub_140ded9a0(uint32_t a1);
 void *sub_140ded9c0(uint32_t a1);
 void sub_140deda10(struct s_140deda10_0 *a1, uint128_t a2, float a3, uint8_t a4);
-float sub_140dee090(struct s_140dee090_0 *a1, void *a2);
-float sub_140dee500(struct s_140dee500_0 *a1, float a2, float a3, float a4);
+void sub_140dee090(struct s_140dee090_0 *a1, void *a2);
+void sub_140dee500(struct s_140dee500_0 *a1, float a2, float a3, float a4);
 int32_t sub_140dee610(struct class_146333ee0 *a1, void *a2, struct s_140dee610_2 *a3, uint64_t a4);
 
 #ifdef __cplusplus

@@ -16,8 +16,7 @@ void sub_141895ca0(void)
     uint16_t v3;
 
     if (*(uint32_u *)&g_1476d4fd8 != 0) {
-        v1 = *(uint32_u *)&g_1476d4fd8;
-        *(uint32_u *)&g_1476d4fd8 = v1 + 0x80000000;
+        v1 = atomic_add32((uint64_t)&g_1476d4fd8, 0x80000000);
         if (v1 != 0) {
             sub_1401784d0(*(uint64_u *)&g_1476d4fe0);
         }

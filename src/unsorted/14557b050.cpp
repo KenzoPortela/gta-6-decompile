@@ -14,7 +14,7 @@ void *class_14646fe50::vf50(void *a2)
 
     v1 = (void *)this->f0xe8_64;
     if (v1 == NULL) {
-        local_18 = *(uint128_t *)(((char *)((void *)this)) + 112);
+        local_18 = *(uint128_t *)((void *)this + 112);
         v2 = (uint64_t)&local_18;
     } else {
         v3 = *(uint64_u *)(*(uint64_u *)v1 + 400);
@@ -22,9 +22,9 @@ void *class_14646fe50::vf50(void *a2)
             ((fn_t)v3)(v1);
             return a2;
         }
-        local_28 = *(uint128_t *)(((char *)(v1)) + 112);
+        local_28 = *(uint128_t *)(v1 + 112);
         v2 = (uint64_t)&local_28;
     }
-    sub_144dc3790(((void *)(v2)), a2);
+    sub_144dc3790(v2, a2);
     return a2;
 }

@@ -53,7 +53,7 @@ extern uint64_t g_14ab7737c;
 int8_t sub_1417c9360(struct s_1417c9360_0 *a1, struct s_1417c9360_1 *a2);
 void sub_1417c9690(struct s_1417c9690_0 *a1, void *a2, uint64_t a3, uint64_t a4);
 int8_t sub_1417c9800(uint32_t a1);
-uint64_t sub_1417c9830(void *a1, struct s_1417c9830_1 *a2, uint32_t a3, struct s_1417c9830_3 *a4);
+void sub_1417c9830(void *a1, struct s_1417c9830_1 *a2, uint32_t a3, struct s_1417c9830_3 *a4);
 void sub_1417c9a20(struct s_1417c9a20_0 *a1, void *a2, void *a3, struct s_1417c9a20_3 *a4, uint64_t a5, uint64_t a6);
 void *sub_1417c9d20(struct s_145024b40_0 *a1);
 int32_t sub_1417c9d70(struct s_140dd5930_0 *a1, struct s_1417c9d70_1 *a2, struct s_1417c9d70_2 *a3);

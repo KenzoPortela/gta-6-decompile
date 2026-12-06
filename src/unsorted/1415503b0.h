@@ -3,7 +3,6 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1415503b0_0 s_14139f5f0_0
 
 struct s_1415503b0_3 {
     uint8_t _pad_0x0[8];
@@ -17,8 +16,10 @@ struct s_1415503b0_32 {
     uint8_t f0x10_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1415503b0_32) == 17, "");
+#define s_1415503b0_0 class_14652e0f0
 
-struct s_14139f5f0_0;
+#define s_1415503b0_0 class_14652e0f0
+struct class_14652e0f0;
 struct s_1415503b0_3;
 
 uint64_t sub_1415503b0(struct s_1415503b0_0 *a1, void *a2, void *a3, struct s_1415503b0_3 *a4);

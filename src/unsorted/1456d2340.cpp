@@ -6,16 +6,16 @@
 #include "unsorted/1406fcbc0.h"
 #include "unsorted/14097c000.h"
 
-void sub_1456d2340(struct class_14619ce68 *self, uint128_t a2)
+void class_14619ce68::sub_1456d2340(uint128_t a2, uint64_t x1)
 {
-    ((struct class_14619ce68 *)(self))->sub_1406fb450();
+    this->sub_1406fb450();
     if (*(float_u *)&g_1474f746c >= 1.0f) {
-        ((struct class_14619ce68 *)(self))->sub_1406faf80();
+        this->sub_1406faf80();
         sub_1406fcbc0(0);
-        ((struct class_14619ce68 *)(self))->sub_1406fadc0(a2); return;
+        this->sub_1406fadc0(a2); return;
     }
-    ((struct class_14619ce68 *)(self))->sub_14097c470();
-    if (self->f0x15c_32 == 0) {
+    this->sub_14097c470();
+    if (this->f0x15c_32 == 0) {
         sub_1406fcbc0(0); return;
     }
     return;

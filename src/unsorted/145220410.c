@@ -101,7 +101,9 @@ void sub_145220410(void *a1)
                         v24 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v18 >> 17) & 0x1f) << 3));
                         if (v24 == NULL) goto break_b33;
                         v25 = *(uint32_u *)(v24->f0x28_64 + (v19 << 2));
-                        if (((v25 >> 17) & 0x3ff) != v18 >> 22 || (v26 = v24->f0x30_32, (v25 & v26) != v26)) goto break_b33;
+                        if (((v25 >> 17) & 0x3ff) != v18 >> 22) goto break_b33;
+                        v26 = v24->f0x30_32;
+                        if ((v25 & v26) != v26) goto break_b33;
                         break;
                     }
                     v9 = v9 + 4;

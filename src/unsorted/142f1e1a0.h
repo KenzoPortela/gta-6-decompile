@@ -102,6 +102,7 @@ struct s_142f1e1b0_34 {
 _Static_assert(sizeof(struct s_142f1e1b0_34) == 92, "");
 
 struct class_14659e650;
+struct s_1417fb740_0;
 struct s_142f1e1b0_0;
 struct s_1401457e0_40;
 struct s_142f1e1b0_33;
@@ -114,7 +115,7 @@ void sub_142f1e1b0(struct s_142f1e1b0_0 *a1);
 void sub_142f1e780(struct s_142f1e780_0 *a1);
 void sub_142f1e7c0(struct s_142f1e7c0_0 *a1, uint32_t a2);
 struct class_14659e650 *sub_142f1e880(void);
-void sub_142f1e890(void);
+struct s_1417fb740_0 *sub_142f1e890(void);
 void sub_142f1e8c0(uint64_t a1, struct s_142f1e8c0_1 *a2);
 
 #ifdef __cplusplus

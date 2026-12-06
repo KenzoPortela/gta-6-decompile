@@ -48,11 +48,10 @@ void sub_144b854d0(void *a1, struct class_1462e6510 *a2, struct class_14655f2f0 
     if ((uint8_t)sub_140019b90(*(uint64_u *)&local_3b58[8], 0x234df6f4, &local_3b5c) != 0) {
         sub_145281cc0(local_3b58, local_3b5c, a1 + 96);
     }
-    v3 = v1->f0x30_32;
-    v1->f0x30_32 = v3 - 1;
+    v3 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
     if (v3 == 1) {
         sub_144e3f350(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 64);
     }
     sub_144e2aa90(local_3b58);
     return;

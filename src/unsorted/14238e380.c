@@ -4,9 +4,9 @@
 #include "unsorted/14004ca20.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14238e380(uint64_t a1, struct s_14238e390_0 *a2)
+uint64_t sub_14238e380(uint64_t a1, struct s_14238e390_0 *a2)
 {
-    sub_14238e390(a2); return;
+    return sub_14238e390(a2);
 }
 
 uint128_t sub_14238e390(struct s_14238e390_0 *a1)

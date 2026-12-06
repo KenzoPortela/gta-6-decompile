@@ -29,7 +29,7 @@ extern "C" {
 #define s_141ee7bc0_60 s_14047c8a0_0
 #define s_141ee7bc0_61 s_14047c8a0_0
 #define s_141ee7bc0_62 s_14047c8a0_0
-#define s_141ee7bc0_0 s_1400bf940_32
+#define s_141ee7bc0_0 s_1400bf940_16
 #define s_141ee7bc0_32 s_140001550_32
 #define s_141ee7bc0_36 s_14129f000_34
 #define s_141ee7bc0_46 s_140004330_32
@@ -39,7 +39,7 @@ extern "C" {
 #define s_141ee7bc0_64 s_1401a3360_32
 
 
-struct s_1400bf940_32;
+struct s_1400bf940_16;
 
 extern uint32_t g_146b4dc84;
 extern uint32_t g_146b4dc88;

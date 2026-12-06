@@ -32,7 +32,7 @@ struct class_146203f20 *class_146203f20::ctor(uint32_t a2, uint32_t a3, uint32_t
     v5 = a7;
     v6 = a8;
     ((struct class_1463973c0 *)((struct class_1463973c0 *)this))->ctor();
-    this->vt = ((struct class_146203f20_vtbl *)((void *)&g_146203f20));
+    this->vt = (void *)&g_146203f20;
     this->f0x40_32 = a2;
     this->f0x44_32 = a3;
     this->f0x48_32 = a4;

@@ -36,9 +36,9 @@ uint64_t class_1464fca10::vf4(struct s_14004dc20_0 *a2)
         if (v4 != 0) {
             return 0;
         }
-        v5 = ((struct s_140003a10_33 *)(*(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3))));
+        v5 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
         if (v5->f0x8_8 == 0) {
-            ((void (*)(FD_ANYARGS))sub_1455db994)(  &v5);
+            sub_1455db994(  &v5);
         }
         if ((v3->f0x30_32 & this->f0x30_32) != 0) {
             return ((uint64_t)v5 & 0xffffffffffffff00) | 1;

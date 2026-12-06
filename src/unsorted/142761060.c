@@ -112,7 +112,7 @@ void sub_142761170(uint32_t a1)
         v7 = *(ptr_u *)&g_149dd7de8;
         while (v7 != NULL) {
             v8 = (struct s_142761170_36 *)v7->f0x8_64;
-            sub_144d9c130(v7);
+            sub_144d9c130(v7, 16);
             v7 = v8;
         }
     }

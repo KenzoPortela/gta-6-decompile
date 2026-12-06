@@ -11,15 +11,15 @@
 
 int32_t sub_1400c00a0(struct s_1400c00a0_0 *a1, struct s_1400c00a0_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5)
 {
-    void *v1, *v6, *v8, *v20;
+    void *v1, *v6, *v8, *v21;
     struct s_1400c00a0_33 *v2;
     uint16_t v3, v4, v7;
-    uint32_t v5, v13, v16;
+    uint32_t v5, v13, v16, v17;
     uint128_t v9;
     struct s_1400c00a0_34 *v10;
-    uint64_t v11, v12, v14, v19;
+    uint64_t v11, v12, v14, v20;
     struct s_1400c00a0_36 *v15;
-    uint8_t v17, v18;
+    uint8_t v18, v19;
     uint64_t local_90;
     uint64_t local_88;
     uint64_t local_80;
@@ -55,20 +55,21 @@ int32_t sub_1400c00a0(struct s_1400c00a0_0 *a1, struct s_1400c00a0_1 *a2, uint64
             v15 = *(ptr_u *)v14;
             if (v15 == NULL) goto continue_b8;
             v16 = v15->f0x130_32;
-            v17 = 0;
+            v17 = v16 << 8;
+            v18 = 0;
             do {
                 local_68 = v9;
-                sub_140557080(v15, v11, a4, &local_68, (uint16_t)((v16 << 8) | v17));
-                v18 = v17 + 1;
-                v17 = v18;
-            } while (v17 <= (uint8_t)v16);
+                sub_140557080(v15, v11, a4, &local_68, (uint16_t)(v17 | v18));
+                v19 = v18 + 1;
+                v18 = v19;
+            } while (v18 <= (uint8_t)v16);
             a2 = (struct s_1400c00a0_1 *)local_70;
             v10 = (struct s_1400c00a0_34 *)local_78;
             if (*(uint8_t *)&g_14a95dea8 != 0) {
                 sub_14559a940(v15);
-                v19 = sub_140619950(v15, local_80);
-                v20 = (void *)a5;
-                *(uint32_u *)v20 = *(uint32_u *)v20 + (uint16_t)v19;
+                v20 = sub_140619950(v15, local_80);
+                v21 = (void *)a5;
+                *(uint32_u *)v21 = *(uint32_u *)v21 + (uint16_t)v20;
             }
         continue_b8:
             v12 = v12 + 1;

@@ -14,9 +14,9 @@
 #include "unsorted/145e131e0.h"
 #include "unsorted/145f0b7c0.h"
 
-void sub_141de4030(struct s_141de4030_0 *a1)
+int32_t sub_141de4030(struct s_141de4030_0 *a1)
 {
-    uint32_t v1, v2, v3, v4;
+    uint32_t v1, v2, v3, v4, v7;
     int32_t v5;
     bool v6;
     uint32_t local_40;
@@ -46,6 +46,7 @@ void sub_141de4030(struct s_141de4030_0 *a1)
     sub_1407e92f0(&g_1499fecf8, &g_1499fecfc, &g_148fdc558, &g_148fdc55c, v1, v3);
     v6 = *(uint8_t *)&g_14a9438f4 == 0;
     *(uint32_u *)&g_1492d7924 = *(uint32_u *)(v6 ? (uint64_t)&g_148fdc560 : (uint64_t)a1 + 308);
-    *(uint32_u *)&g_1492d7928 = *(uint32_u *)(v6 ? (uint64_t)&g_1491ac9fc : (uint64_t)a1 + 312);
-    return;
+    v7 = *(uint32_u *)(v6 ? (uint64_t)&g_1491ac9fc : (uint64_t)a1 + 312);
+    *(uint32_u *)&g_1492d7928 = v7;
+    return v7;
 }

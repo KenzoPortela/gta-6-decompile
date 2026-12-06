@@ -20,7 +20,7 @@ struct s_140123730_33;
 extern uint8_t g_1495871d8[];
 extern uint32_t g_1495874f8;
 
-int32_t sub_140958bc0(struct s_14253ce30_1 *a1, uint8_t a2);
+void sub_140958bc0(struct s_14253ce30_1 *a1, uint8_t a2);
 int8_t sub_140958c30(void *a1);
 int8_t sub_140958c40(struct s_140958c40_0 *a1);
 

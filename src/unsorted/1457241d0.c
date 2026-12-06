@@ -46,7 +46,7 @@ int32_t sub_145724240(struct s_145724240_0 *a1, void *a2)
     struct s_145724240_34 *v2;
     struct s_145724240_35 *v3;
     uint32_t v4;
-    uint64_t v5, v6, v7, v11;
+    uint64_t v5, v6, v7, v11, v12;
     struct s_145724240_36 *v8;
     struct s_145724240_37 *v9;
     int8_t v10;
@@ -80,8 +80,9 @@ int32_t sub_145724240(struct s_145724240_0 *a1, void *a2)
             }
         L_b10:
             v6 = (v6 & 0xffffffffffffff00) | (uint8_t)(v5 < v4);
+            v12 = v5 + 1;
             if (v5 == v4) break;
-            v5 = v5 + 1;
+            v5 = v12;
         }
     } else {
         v6 = 0;

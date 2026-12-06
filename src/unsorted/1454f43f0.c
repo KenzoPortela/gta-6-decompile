@@ -66,7 +66,7 @@ void sub_1454f43f0(struct s_1454f43f0_0 *a1, uint32_t a2, void *a3)
     a1->f0xe8_32 = 0xffffffff;
     if (a2 != 0) {
         v4 = (struct s_1454f43f0_32 *)a1->f0x78_64;
-        v5 = (uint32_t)sub_14572dce0(v4->f0x20_64, v4->f0x30_64, a2);
+        v5 = (uint32_t)sub_14572dce0(v4->f0x20_64, v4->f0x30_64, a2, 0);
         v6 = v5 != 0xffff ? v5 : 0;
     } else {
         v6 = 0;

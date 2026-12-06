@@ -40,7 +40,7 @@ void sub_140068600(struct s_140068600_0 *a1, struct s_140068600_1 *a2, void *a3,
     v6 = a1->f0x10_32;
     v7 = a1->f0x14_32;
     *(uint128_u *)((void *)a2 + 16) = v4;
-    ((float (*)(FD_ANYARGS))sub_145376080)(a1, v2, v_shuffle32x4(v2, v2, 1, 1, 3, 3), v1, (uint32_t)(v1 >> 32), a2, (void *)a2 + 8, (void *)a2 + 4, (void *)a2 + 12,   &v8);
+    ((void (*)(FD_ANYARGS))sub_145376080)(a1, v2, v_shuffle32x4(v2, v2, 1, 1, 3, 3), v1, (uint32_t)(v1 >> 32), a2, (void *)a2 + 8, (void *)a2 + 4, (void *)a2 + 12,   &v8);
     if ((uint8_t)v8 == 0) {
         a2->f0x21_8 = 1;
         return;

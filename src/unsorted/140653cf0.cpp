@@ -7,7 +7,7 @@
 
 uint64_t class_146645140::vf4()
 {
-    int32_t v1, v2, v3;
+    uint32_t v1, v2, v3;
     uint64_t v4;
     uint8_t local_20[8];
     uint128_t local_18;
@@ -21,7 +21,7 @@ uint64_t class_146645140::vf4()
         return 0;
     }
     v3 = this->f0x10_32;
-    if (__builtin_expect(!!(v3 == 3), 1)) {
+    if (v3 == 3) {
         *(uint32_u *)local_20 = v1;
         *(uint32_u *)&local_20[4] = v2;
         v4 = sub_140653d70(local_20);
@@ -54,38 +54,37 @@ uint64_t sub_140653d70(void *a1)
 
 uint64_t sub_140653d80(void *a1)
 {
-    void *v1, *v4, *v6, *v9;
+    void *v1, *v4, *v5, *v8;
     uint32_t v2;
-    uint64_t v3, v5, v8;
-    uint128_t v7;
+    uint64_t v3, v7;
+    uint128_t v6;
     uint64_t local_38;
 
     v1 = *(ptr_u *)&g_149e38478;
     v2 = *(uint32_u *)&g_149e38474;
-    if (__builtin_expect(!!(v2 != 0), 0)) {
+    if (v2 != 0) {
         v3 = (uint64_t)v2 << 3;
-        v4 = v1;
-        v5 = v3;
+        v4 = ((char *)(v1)) + v3;
         for (;;) {
-            v6 = *(ptr_u *)v4;
-            if ((uint8_t)VCALL(v6, 1)(v6, 0xbaec3024)   == 0) goto continue_b5;
-            VCALL(v6, 13)(v6, &local_38);
-            v7 = *(uint64_u *)a1;
-            if ((~v_sext32to64x2((uint64_t)v_eq32x4((uint128_t)local_38, v7)) & v_eq32x4(v7, v7) & u128(0x8000000000000000, 0x8000000000000000)) == 0) break;
-        continue_b5:
-            if (v5 == 8) {
-                v4 = ((char *)(v1)) + v3;
+            v5 = *(ptr_u *)v1;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, 0xbaec3024)   == 0) goto continue_b5;
+            VCALL(v5, 13)(v5, &local_38);
+            v6 = *(uint64_u *)a1;
+            if ((~v_sext32to64x2((uint64_t)v_eq32x4((uint128_t)local_38, v6)) & v_eq32x4(v6, v6) & u128(0x8000000000000000, 0x8000000000000000)) == 0) {
+                v4 = v1;
                 break;
             }
-            v4 = ((char *)(v4)) + 8;
-            v5 = v5 - 8;
+        continue_b5:
+            if (v3 == 8) break;
+            v1 = ((char *)(v1)) + 8;
+            v3 = v3 - 8;
         }
         v1 = *(ptr_u *)&g_149e38478;
-        v8 = *(uint32_u *)&g_149e38474;
+        v7 = *(uint32_u *)&g_149e38474;
     } else {
-        v8 = 0;
+        v7 = 0;
         v4 = v1;
     }
-    v9 = ((char *)(v1)) + (v8 << 3);
-    return ((uint64_t)v9 & 0xffffffffffffff00) | (uint8_t)(v4 != v9);
+    v8 = ((char *)(v1)) + (v7 << 3);
+    return ((uint64_t)v8 & 0xffffffffffffff00) | (uint8_t)(v4 != v8);
 }

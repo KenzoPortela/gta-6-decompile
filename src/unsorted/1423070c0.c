@@ -9,6 +9,7 @@ int8_t sub_1423070c0(struct s_1423070c0_0 *a1, struct s_1423070c0_1 *a2)
 {
     uint64_t v1, v2;
     struct s_1423070c0_32 *v3;
+    void *v4;
 
     v1 = a2->f0x8_64;
     if (v1 == 0) {
@@ -18,7 +19,8 @@ int8_t sub_1423070c0(struct s_1423070c0_0 *a1, struct s_1423070c0_1 *a2)
         if (v3->f0xe8_64 == 0) {
             v2 = 0;
         } else {
-            v2 = sub_1422e80a0((void *)a2 + 16, (void *)v3 + 240, v1);
+            v4 = (void *)v3 + 240;
+            v2 = sub_1422e80a0((void *)a2 + 16, v4, v1);
         }
     }
     *(uint8_t *)a1->f0x8_64 = (uint8_t)v2 ^ 1;

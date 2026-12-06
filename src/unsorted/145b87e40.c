@@ -36,7 +36,7 @@ void sub_145b87f30(void)
     sub_1417ae840(&g_149e8de10, 0xb948cd79); return;
 }
 
-int32_t sub_145b87f60(void)
+void sub_145b87f60(void)
 {
     v256_t v1;
 
@@ -54,5 +54,5 @@ int32_t sub_145b87f60(void)
     *(uint128_u *)&g_149e8dce8 = 0;
     *(v256_u *)&g_149e8dd00 = v1;
     *(uint64_u *)&g_149e8dd20 = 0;
-    return 0;
+    return;
 }

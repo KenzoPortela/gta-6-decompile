@@ -7,14 +7,14 @@ extern "C" {
 #define s_144cc77e0_33 s_14214e7e0_32
 #define s_144cc77e0_34 s_14214e7e0_32
 #define s_144cc77e0_36 s_144cc77e0_35
-#define s_144cc77e0_37 s_1405efa40_36
-#define s_144cc77e0_38 s_1405efa40_36
-#define s_144cc77e0_39 s_1405efa40_36
-#define s_144cc77e0_40 s_1405efa40_36
-#define s_144cc77e0_41 s_1405efa40_36
-#define s_144cc77e0_42 s_1405efa40_36
-#define s_144cc77e0_43 s_1405efa40_36
-#define s_144cc77e0_44 s_1405efa40_36
+#define s_144cc77e0_37 s_140607520_0
+#define s_144cc77e0_38 s_140607520_0
+#define s_144cc77e0_39 s_140607520_0
+#define s_144cc77e0_40 s_140607520_0
+#define s_144cc77e0_41 s_140607520_0
+#define s_144cc77e0_42 s_140607520_0
+#define s_144cc77e0_43 s_140607520_0
+#define s_144cc77e0_44 s_140607520_0
 
 struct s_144cc77e0_35 {
     union {

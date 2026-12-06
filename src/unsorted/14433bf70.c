@@ -71,6 +71,7 @@ uint64_t sub_14433c040(struct s_14433c040_0 *a1, uint8_t a2)
         v8 = (uint32_t)v3;
         for (;;) {
             v9 = v7 + v6;
+            v7 = v9;
             v10 = (void *)a1 + (v2 << 3);
             *(float_u *)(v10 + 440) = v9;
             *(uint8_t *)(v10 + 444) = 0;
@@ -85,13 +86,13 @@ uint64_t sub_14433c040(struct s_14433c040_0 *a1, uint8_t a2)
                 a1->f0x1b4_32 = 24;
                 return v8;
             }
-            v7 = v9;
             v2 = v8;
         }
     }
     v11 = 0.0f;
     for (;;) {
         v12 = v11 + v6;
+        v11 = v12;
         v13 = (void *)a1 + (v2 << 3);
         *(float_u *)(v13 + 440) = v12;
         *(uint8_t *)(v13 + 444) = 0;
@@ -113,7 +114,6 @@ uint64_t sub_14433c040(struct s_14433c040_0 *a1, uint8_t a2)
         *(uint32_u *)(v13 + 464) = v14;
         *(uint8_t *)(v13 + 468) = 1;
         if (v2 < 20) {
-            v11 = v12;
             v2 = v2 + 4;
         } else {
             break;

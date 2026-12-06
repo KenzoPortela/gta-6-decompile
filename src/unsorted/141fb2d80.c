@@ -22,12 +22,10 @@ int32_t sub_141fb2d80(struct s_140468000_0 *a1)
     }
     v2 = *(ptr_u *)&local_30[8];
     if (v2 != NULL) {
-        v3 = v2->f0x8_32;
-        v2->f0x8_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
         if (v3 == 1) {
             v2->vt->vf1(v2);
-            v4 = v2->f0xc_32;
-            v2->f0xc_32 = v4 - 1;
+            v4 = atomic_add32((uint64_t)&v2->f0xc_32, 0xffffffff);
             if (v4 == 1) {
                 v2->vt->vf2(v2);
             }

@@ -3,12 +3,11 @@
 #include "unsorted/14006ff90.h"
 #include "unsorted/140005030.h"
 
-int32_t sub_14006ff90(struct s_14006ff90_0 *a1, uint16_t a2)
+void sub_14006ff90(struct s_14006ff90_0 *a1, uint16_t a2)
 {
     uint64_t v1;
     void *v2, *v3, *v4, *v5;
-    uint32_t v6, v7;
-    bool v8;
+    uint32_t v6, v7, v8;
 
     v1 = a2;
     v2 = (void *)a1 + (v1 << 3);
@@ -24,10 +23,8 @@ int32_t sub_14006ff90(struct s_14006ff90_0 *a1, uint16_t a2)
         v6 = a1->f0x0_32;
         *(uint16_u *)(v5 + 8) = a1->f0x0_32;
         mfence();
-        v7 = a1->f0x0_32;
-        v8 = v6 == v7;
-        a1->f0x0_32 = v8 ? (uint32_t)a2 : v7;
+        v7 = atomic_cas32((uint64_t)a1, v6, (uint32_t)a2);
     } while (v6 != v7);
-    a1->f0x4_32 = a1->f0x4_32 - 1;
-    return v8 ? (uint64_t)v6 : (uint64_t)v7;
+    v8 = atomic_add32((uint64_t)&a1->f0x4_32, 0xffffffff);
+    return;
 }

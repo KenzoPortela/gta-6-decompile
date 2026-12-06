@@ -4,8 +4,8 @@
 #include "unsorted/140003c80.h"
 #include "unsorted/1400189b0.h"
 #include "unsorted/14014ed90.h"
-#include "unsorted/1401ff730.h"
 #include "unsorted/14068ade0.h"
+#include "unsorted/140989c90.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/145376d50.h"
 #include "unsorted/145402550.h"
@@ -31,14 +31,12 @@ void sub_1454e3490(struct s_1454e3490_0 *a1)
     v1 = (struct s_1454e3490_32 *)a1->f0x4b8_64;
     if (v1 != NULL) {
         v2 = (struct s_1454e3490_35 *)v1->f0x18_64;
-        v3 = v1->f0x10_32;
-        v1->f0x10_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
         if (v2 != NULL) {
-            v4 = v2->f0x10_32;
-            v2->f0x10_32 = v4 - 1;
+            v4 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
             if (v4 == 1) {
                 VCALL(v2, 0)(v2, 1);
             }
@@ -47,14 +45,12 @@ void sub_1454e3490(struct s_1454e3490_0 *a1)
     v5 = (struct s_1454e3490_33 *)a1->f0x470_64;
     if (v5 != NULL) {
         v6 = (struct s_1454e3490_36 *)v5->f0x18_64;
-        v7 = v5->f0x10_32;
-        v5->f0x10_32 = v7 - 1;
+        v7 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
         if (v7 == 1) {
             VCALL(v5, 0)(v5, 1);
         }
         if (v6 != NULL) {
-            v8 = v6->f0x10_32;
-            v6->f0x10_32 = v8 - 1;
+            v8 = atomic_add32((uint64_t)&v6->f0x10_32, 0xffffffff);
             if (v8 == 1) {
                 VCALL(v6, 0)(v6, 1);
             }
@@ -63,14 +59,12 @@ void sub_1454e3490(struct s_1454e3490_0 *a1)
     v9 = (struct s_1454e3490_34 *)a1->f0x428_64;
     if (v9 != NULL) {
         v10 = (struct s_1454e3490_37 *)v9->f0x18_64;
-        v11 = v9->f0x10_32;
-        v9->f0x10_32 = v11 - 1;
+        v11 = atomic_add32((uint64_t)&v9->f0x10_32, 0xffffffff);
         if (v11 == 1) {
             VCALL(v9, 0)(v9, 1);
         }
         if (v10 != NULL) {
-            v12 = v10->f0x10_32;
-            v10->f0x10_32 = v12 - 1;
+            v12 = atomic_add32((uint64_t)&v10->f0x10_32, 0xffffffff);
             if (v12 == 1) {
                 VCALL(v10, 0)(v10, 1);
             }

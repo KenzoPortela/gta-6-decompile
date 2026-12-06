@@ -8,8 +8,8 @@ struct class_1462f0c10;
 
 extern uint32_t g_1469193c0;
 
-void class_1462f0c10__vf1(uint64_t a1, void *a2);
-void class_1462f0c10__vf2(uint64_t a1, void *a2);
+int8_t class_1462f0c10__vf1(uint64_t a1, void *a2);
+void *class_1462f0c10__vf2(uint64_t a1, void *a2);
 void sub_1427ddb80(void *a1);
 
 #ifdef __cplusplus

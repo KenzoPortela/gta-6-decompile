@@ -30,7 +30,7 @@ void sub_144be58d0(uint32_t a1)
         v5 = v3 << 3;
         v6 = *(ptr_u *)(v1->f0x28_64 + v5 - 8);
         if (v6 == NULL) goto continue_b8;
-        if ((uint8_t)VCALL(v6, 3)(v6, 108)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 3))(v6, 108)   != 0) {
             VCALL(v6, 0)(v6, 1);
             v7 = (void *)(v1->f0x28_64 + v5);
             memmove(v7 - 8, v7, v4 + ((uint64_t)v1->f0x24_32 << 3));

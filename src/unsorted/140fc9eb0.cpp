@@ -21,7 +21,7 @@ int8_t sub_140fc9ec0(struct class_14650a610 *a1, void *a2)
 
     v1 = *(ptr_u *)(*(uint64_u *)a2 + 2200);
     if (v1 != NULL) {
-        v2 = sub_140fc9f00(((struct s_1400095e0_32 *)(((char *)(v1)) + 0xf870)), ((char *)((void *)a1)) + 16);
+        v2 = sub_140fc9f00(v1 + 0xf870, (void *)a1 + 16);
         if ((uint8_t)v2 != 0) {
             return 1;
         }

@@ -33,11 +33,11 @@ int8_t class_1465ef440::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x1a_8 == 1) {
         v3 = sub_1458bba00(v2->f0x8_64);
     } else {
-        v3 = ((uint64_t)(sub_144feb630(v2, this->f0x18_8)));
+        v3 = sub_144feb630(v2, this->f0x18_8);
     }
     v4 = (struct s_14204cea0_34 *)sub_144f1b9b0((uint16_t)v3);
     if (v4 != NULL) {
-        if ((uint8_t)VCALL(v4, 1)(v4, 0xa8d9022d)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0xa8d9022d)   != 0) {
             v5 = this->f0x14_32;
             if (v5 == v4->f0xd8_32) {
                 return 1;

@@ -30,12 +30,10 @@ void sub_142551230(struct s_142551230_0 *a1)
         *(uint64_u *)v4 = 0;
         v6 = *(ptr_u *)(v2 - 32);
         if (v6 == NULL) goto continue_b7;
-        v7 = v6->f0x8_32;
-        v6->f0x8_32 = v7 - 1;
+        v7 = atomic_add32((uint64_t)&v6->f0x8_32, 0xffffffff);
         if (v7 != 1) goto continue_b7;
         VCALL(v6, 1)(v6);
-        v8 = v6->f0xc_32;
-        v6->f0xc_32 = v8 - 1;
+        v8 = atomic_add32((uint64_t)&v6->f0xc_32, 0xffffffff);
         if (v8 == 1) {
             VCALL(v6, 2)(v6);
         }

@@ -8,7 +8,7 @@
 #include "unsorted/141c80a00.h"
 #include "unsorted/145073c10.h"
 
-void sub_144a3fe00(void *a1)
+uint64_t sub_144a3fe00(void *a1)
 {
     struct s_141c80a00_0 *v1;
     void *v2;
@@ -24,8 +24,8 @@ void sub_144a3fe00(void *a1)
     if (v1 != NULL) {
         v3 = *(float_u *)v2;
         if (v3 > 1e-6f) {
-            sub_14030a660(v1, *(uint32_u *)a1, v3, 1, 0);
+            v1 = (struct s_141c80a00_0 *)sub_14030a660(v1, *(uint32_u *)a1, v3, 1, 0);
         }
     }
-    return;
+    return (uint64_t)v1;
 }

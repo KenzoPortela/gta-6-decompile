@@ -1,9 +1,9 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1407e32b0.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14006a130.h"
 #include "unsorted/140080df0.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1401ea7c0.h"
 #include "unsorted/1407e3330.h"
 #include "unsorted/144da10f0.h"
@@ -16,6 +16,7 @@ int8_t sub_1407e32b0(uint32_t a1)
     struct class_1463445a0 *v3;
     uint64_t v4;
     struct s_1407e32b0_33 *v5;
+    uint8_t v6;
 
     v1 = (struct s_1407e32b0_32 *)sub_144da10f0(a1);
     if (v1 == NULL) {
@@ -32,8 +33,9 @@ int8_t sub_1407e32b0(uint32_t a1)
     }
     v5 = (struct s_1407e32b0_33 *)sub_144f3ea40(v2, 190);
     if (v5 != NULL) {
+        v6 = 1;
         if ((v5->f0xd0_32 & 0x1fc0000) == 0xc0000) {
-            return 1;
+            return v6;
         }
     }
     return 0;

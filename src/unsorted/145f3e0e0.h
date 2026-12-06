@@ -5,7 +5,8 @@ extern "C" {
 #include "fd_prelude.h"
 
 struct s_145f3e0e0_1 {
-    uint8_t _pad_0x0[136];
+    uint8_t _pad_0x0[128];
+    uint64_t f0x80_64;
     uint64_t f0x88_64;
     uint8_t _pad_0x90[8];
     uint64_t f0x98_64;

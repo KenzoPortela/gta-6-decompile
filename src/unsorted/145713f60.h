@@ -21,7 +21,7 @@ extern uint32_t g_14a951a30;
 extern uint32_t g_14a951a34;
 
 void sub_145713f60(struct class_146353a90 *a1);
-int32_t sub_145713fc0(struct class_146353a90 *a1);
+void sub_145713fc0(struct class_146353a90 *a1);
 void sub_145714020(struct class_146353a90 *a1);
 uint64_t sub_145714090(struct s_145714090_0 *a1, struct s_145714090_1 *a2, uint8_t a3);
 

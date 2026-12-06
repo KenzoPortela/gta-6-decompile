@@ -8,79 +8,76 @@
 
 struct class_146471368 *class_146471368::vf0(uint32_t a2)
 {
-    sub_140b7d260(((struct s_1403aedc0_0 *)(((char *)((void *)this)) + 8)));
+    sub_140b7d260((void *)this + 8);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 40);
     }
     return this;
 }
 
 void sub_140b7d260(struct s_140b7d280_0 *a1)
 {
-    sub_140b7d280(((struct s_1403aedc0_0 *)(((char *)((void *)a1)) + 16)));
+    sub_140b7d280((void *)a1 + 16);
     sub_140b7d280(a1); return;
 }
 
 void sub_140b7d280(struct s_140b7d280_0 *a1)
 {
-    struct s_140b7d280_32 *v1, *v3;
-    uint32_t v2, v5, v8, v9, v11, v12;
+    struct s_140b7d280_32 *v1;
+    uint32_t v2, v5, v9, v10, v12, v13;
+    uint64_t v3, v6, v7;
     void *v4;
-    uint64_t v6;
-    struct s_140b7d280_34 *v7;
-    struct s_140b7d280_33 *v10;
+    struct s_140b7d280_34 *v8;
+    struct s_140b7d280_33 *v11;
 
     v1 = (struct s_140b7d280_32 *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = v1;
+        v3 = ((uint64_t)v2 << 5) + (uint64_t)v1;
         do {
-            v4 = (void *)v3->f0x18_64;
-            v5 = v3->f0x14_32;
+            v4 = (void *)v1->f0x18_64;
+            v5 = v1->f0x14_32;
             if (v5 != 0) {
-                v6 = 0;
+                v6 = (uint64_t)v5 << 4;
+                v7 = 0;
                 do {
-                    v7 = ((struct s_140003fc0_36 *)(*(ptr_u *)(((char *)(v4)) + v6 + 8)));
-                    if (v7 == NULL) goto continue_b12;
-                    v8 = v7->f0x8_32;
-                    v7->f0x8_32 = v8 - 1;
-                    if (v8 != 1) goto continue_b12;
-                    VCALL(v7, 1)(v7);
-                    v9 = v7->f0xc_32;
-                    v7->f0xc_32 = v9 - 1;
-                    if (v9 == 1) {
-                        VCALL(v7, 2)(v7);
+                    v8 = *(ptr_u *)(v4 + v7 + 8);
+                    if (v8 == NULL) goto continue_b12;
+                    v9 = atomic_add32((uint64_t)&v8->f0x8_32, 0xffffffff);
+                    if (v9 != 1) goto continue_b12;
+                    VCALL(v8, 1)(v8);
+                    v10 = atomic_add32((uint64_t)&v8->f0xc_32, 0xffffffff);
+                    if (v10 == 1) {
+                        VCALL(v8, 2)(v8);
                     }
                 continue_b12:
-                    v6 = v6 + 16;
-                } while ((uint64_t)v5 << 4 != v6);
-                v4 = (void *)v3->f0x18_64;
+                    v7 = v7 + 16;
+                } while (v6 != v7);
+                v4 = (void *)v1->f0x18_64;
             }
-            v3->f0x14_32 = 0;
+            v1->f0x14_32 = 0;
             if (v4 != NULL) {
-                sub_144d9c130(((uint64_t)(v4)));
+                sub_144d9c130(v4);
             }
-            v3->f0x10_32 = 0;
-            v3->f0x18_64 = 0;
-            v10 = (struct s_140b7d280_33 *)v3->f0x8_64;
-            if (v10 == NULL) goto continue_b5;
-            v11 = v10->f0x8_32;
-            v10->f0x8_32 = v11 - 1;
-            if (v11 != 1) goto continue_b5;
-            VCALL(v10, 1)(v10);
-            v12 = v10->f0xc_32;
-            v10->f0xc_32 = v12 - 1;
-            if (v12 == 1) {
-                VCALL(v10, 2)(v10);
+            v1->f0x10_32 = 0;
+            v1->f0x18_64 = 0;
+            v11 = (struct s_140b7d280_33 *)v1->f0x8_64;
+            if (v11 == NULL) goto continue_b5;
+            v12 = atomic_add32((uint64_t)&v11->f0x8_32, 0xffffffff);
+            if (v12 != 1) goto continue_b5;
+            VCALL(v11, 1)(v11);
+            v13 = atomic_add32((uint64_t)&v11->f0xc_32, 0xffffffff);
+            if (v13 == 1) {
+                VCALL(v11, 2)(v11);
             }
         continue_b5:
-            v3 = ((struct s_1403aedc0_32 *)(((char *)((void *)v3)) + 32));
-        } while ((uint64_t)v3 != ((uint64_t)v2 << 5) + (uint64_t)v1);
+            v1 = (void *)v1 + 32;
+        } while ((uint64_t)v1 != v3);
         v1 = (struct s_140b7d280_32 *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
     if (v1 != NULL) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     a1->f0x0_32 = 0;
     a1->f0x8_64 = 0;

@@ -33,10 +33,11 @@ int32_t sub_14308c9e0(struct s_14308c9e0_0 *a1)
     v1 = (uint32_t)sub_14308c990(a1->f0x9c_32);
     if (v1 == 0) {
         v2 = 0;
-    } else if (v1 == (uint32_t)sub_14308c9a0(a1->f0x9c_32, 2)) {
-        v2 = (rbx & 0xffffffffffffff00) | 2;
     } else {
-        v2 = (rbx & 0xffffffffffffff00) | (uint8_t)(((v1 == (uint32_t)sub_14308c9a0(a1->f0x9c_32, 3)) << 1) + 1);
+        v2 = (rbx & 0xffffffffffffff00) | 2;
+        if (v1 != (uint32_t)sub_14308c9a0(a1->f0x9c_32, 2)) {
+            v2 = (rbx & 0xffffffffffffff00) | (uint8_t)(((v1 == (uint32_t)sub_14308c9a0(a1->f0x9c_32, 3)) << 1) + 1);
+        }
     }
     return v2;
 }

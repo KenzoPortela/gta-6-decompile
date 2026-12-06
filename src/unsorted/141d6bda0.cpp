@@ -10,13 +10,13 @@ struct class_1465f52e0 *sub_141d6bda0(void)
 {
     struct class_1465f52e0 *v1, *v2;
 
-    v1 = (struct class_1465f52e0 *)sub_144d9c160(4776);
+    v1 = (struct class_1465f52e0 *)sub_144d9c160(4776, 8);
     if (v1 == NULL) {
         v2 = NULL;
     } else {
         ((struct class_1465f52e0 *)(v1))->ctor(*(uint64_u *)&g_149aea500, *(uint32_u *)&g_149aea510);
         v2 = v1;
     }
-    sub_141cff250(((struct class_146187d60 *)(v2)));
+    sub_141cff250(v2);
     return v1;
 }

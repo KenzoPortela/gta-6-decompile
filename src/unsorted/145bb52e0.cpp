@@ -22,7 +22,7 @@ int8_t sub_145bb52e0(void)
             *(ptr_u *)&g_147134bc8 = (void *)&g_1465b5c40;
             *(uint32_u *)&g_147134bf8 = 8000;
             *(uint8_t *)&g_147134bfc = 0;
-            sub_141dbc500(((struct s_141dbc500_0 *)(&g_147134bc8)));
+            sub_141dbc500(&g_147134bc8);
             atexit(sub_14220d980);
             sub_1455db934(&g_147134c00);
         }

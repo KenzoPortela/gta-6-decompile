@@ -10,7 +10,7 @@
 #include "unsorted/144ead3c0.h"
 #include "unsorted/1450efd40.h"
 
-void sub_14282ec50(struct s_14282ec50_0 *a1, float a2)
+uint64_t sub_14282ec50(struct s_14282ec50_0 *a1, float a2)
 {
     uint32_t v1;
     struct s_14282ec50_32 *v2;
@@ -29,8 +29,9 @@ void sub_14282ec50(struct s_14282ec50_0 *a1, float a2)
     if (v2 == NULL || (v2->f0x222_8 & 2) == 0) {
         v3 = (struct s_14282ec50_33 *)sub_1450f21c0(v1);
         if (v3 != NULL) {
-            if ((uint8_t)sub_144ead4e0(v3->f0x8_64, v3->f0x28_64) != 0) {
-                return;
+            v2 = (struct s_14282ec50_32 *)sub_144ead4e0(v3->f0x8_64, v3->f0x28_64);
+            if ((uint8_t)(uint64_t)v2 != 0) {
+                return (uint64_t)v2;
             }
         }
         v4 = as_f32((uint32_t)sub_140440d80(a1));
@@ -77,7 +78,7 @@ void sub_14282ec50(struct s_14282ec50_0 *a1, float a2)
         *(uint128_t *)&local_f8[48] = v_shuffle32x4(v_shuffle32x4(v36, v_fmuladd32x4(v_fneg32x4(v38), u128(0x4200000042000000, 0x4200000042000000), v36), 4, 5, 2, 3), ((uint128_t)v39 << 64) | v39, 0, 1, 2, 4);
         *(uint128_t *)&local_f8[16] = v_shuffle32x4(v_fmuladd32x4(v33, u128(0x3f800000, 0x0), v_fmul32x4(v20, v34)), *(uint128_u *)&local_f8[16], 0, 1, 2, 7);
         *(uint128_t *)&local_f8[32] = v_shuffle32x4(v_fmuladd32x4(v_fneg32x4(v33), v20, v_fmul32x4(v34, u128(0x3f800000, 0x0))), *(uint128_u *)&local_f8[32], 0, 1, 2, 7);
-        VCALL(a1, 46)(a1, local_f8, 1, 1, 0);
+        v2 = (struct s_14282ec50_32 *)VCALL(a1, 46)(a1, local_f8, 1, 1, 0);
     }
-    return;
+    return (uint64_t)v2;
 }

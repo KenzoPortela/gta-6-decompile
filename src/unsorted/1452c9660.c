@@ -14,6 +14,7 @@ int8_t sub_1452c9660(struct s_1452c9660_0 *a1, void *a2, uint64_t a3, void *a4)
     uint64_t v2, v3, v4, v5, v6;
     uint32_t v7, v9;
     float v8, v10;
+    bool v11;
 
     *(uint8_t *)a4 = 0;
     if (a2 == NULL) {
@@ -22,7 +23,7 @@ int8_t sub_1452c9660(struct s_1452c9660_0 *a1, void *a2, uint64_t a3, void *a4)
     v1 = (void *)a1->f0x0_64;
     v2 = *(uint64_u *)(v1 + 232);
     if (v2 != (uint64_t)sub_145ed9e90) {
-        if ((uint8_t)((fn_t)v2)(a1, (uint32_t)a3)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v2))(a1, (uint32_t)a3)   == 0) {
             return 0;
         }
     } else {
@@ -55,7 +56,8 @@ int8_t sub_1452c9660(struct s_1452c9660_0 *a1, void *a2, uint64_t a3, void *a4)
             v8 = *(float_u *)a2;
             v9 = (uint32_t)(uint64_t)&a1->f0x18_32;
             v10 = as_f32(((v7 ^ v9) & 0xffffff00) | ((uint8_t)v7 ^ (v9 & 0xf8)));
-            if (v8 == v10) {
+            v11 = f32_unordered(v8, v10);
+            if (!f32_lessgreater(v8, v10) && !v11) {
                 return 1;
             }
         }

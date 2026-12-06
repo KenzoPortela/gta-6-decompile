@@ -4,7 +4,7 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/140038380.h"
 
-uint64_t sub_144e3fab0(struct s_144e3fab0_0 *a1, uint64_t a2, uint32_t a3, uint64_t a4)
+void sub_144e3fab0(struct s_144e3fab0_0 *a1, uint64_t a2, uint32_t a3, uint64_t a4)
 {
     struct s_140038380_0 *v1;
     uint8_t v2;
@@ -20,7 +20,7 @@ uint64_t sub_144e3fab0(struct s_144e3fab0_0 *a1, uint64_t a2, uint32_t a3, uint6
         *(uint32_u *)&local_18[8] = 0;
         *(ptr_u *)local_18 = (void *)&g_1462eb420;
         *(ptr_u *)&local_18[16] = &local_20;
-        a1 = (struct s_144e3fab0_0 *)sub_140038380(v1, a2, 3, local_18, a3, v2, a4);
+        sub_140038380(v1, a2, 3, local_18, a3, v2, a4);
     }
-    return (uint64_t)a1;
+    return;
 }

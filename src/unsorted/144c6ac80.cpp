@@ -12,8 +12,8 @@ int8_t sub_144c6ac80(struct s_144c6ac80_0 *a1, uint64_t a2, struct s_14317cda0_3
     uint8_t local_30[16];
 
     v1 = (void *)a1->f0x8_64;
-    sub_1453588a0(((struct class_1463cda20 *)(a1->f0x48_64)), &local_38);
+    sub_1453588a0(a1->f0x48_64, &local_38);
     ((struct class_14670d520 *)((struct class_14670d520 *)local_30))->ctor(*(uint32_u *)(local_38 + 96), 0);
-    sub_14317cda0(((void *)(a2)), ((struct s_140007210_32 *)(local_30)), ((struct s_1412cfa50_32 *)(((char *)(v1)) + 56)), a3);
+    sub_14317cda0(a2, local_30, v1 + 56, a3);
     return 1;
 }

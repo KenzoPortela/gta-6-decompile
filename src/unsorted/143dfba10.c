@@ -9,7 +9,7 @@ uint64_t sub_143dfba10(void *a1, uint32_t a2)
     return VCALL(a1, 7)(a1, 0, a2);
 }
 
-void sub_143dfba20(struct s_143dfba20_0 *a1)
+uint64_t sub_143dfba20(struct s_143dfba20_0 *a1)
 {
     struct s_143dfba20_32 *v1;
     uint64_t v2, v3, v5, v6, v7;
@@ -35,5 +35,5 @@ void sub_143dfba20(struct s_143dfba20_0 *a1)
     }
     v7 = sub_143dfba10(v3 + 8, (v5 & 0xffffffffffffff00) | (uint8_t)(v1->f0x8_32 != 0));
     *(uint64_u *)a1->f0x8_64 = v7;
-    return;
+    return v7;
 }

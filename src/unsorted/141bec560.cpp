@@ -9,12 +9,13 @@
 struct class_1466e3090 *class_1466e3090::vf1()
 {
     struct class_1466e3090 *v1;
-    uint32_t v2, v6, v7, v8, v11, v12;
-    uint64_t v3, v9;
+    uint32_t v2, v6, v7, v8, v12, v13;
+    uint64_t v3, v10;
     struct s_141bec680_2 *v4;
     struct s_141bec560_32 *v5;
-    struct s_141bec560_33 *v10;
-    struct s_141bec680_1 *v13;
+    void *v9;
+    struct s_141bec560_33 *v11;
+    struct s_141bec680_1 *v14;
 
     v1 = (struct class_1466e3090 *)sub_140871a00();
     if (v1 == NULL) {
@@ -25,7 +26,7 @@ struct class_1466e3090 *class_1466e3090::vf1()
     if (v3 == 0x1ffff) {
         v4 = NULL;
     } else {
-        v5 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
+        v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v5 == NULL) {
             v4 = NULL;
         } else {
@@ -35,18 +36,19 @@ struct class_1466e3090 *class_1466e3090::vf1()
         }
     }
     v8 = this->f0x120_32;
-    v9 = (uint64_t)v8 & 0x1ffff;
-    if (v9 != 0x1ffff) {
-        v10 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v8 >> 17) & 0x1f) << 3))));
-        if (v10 != NULL) {
-            v11 = v10->f0x30_32;
-            v12 = *(uint32_u *)(v10->f0x28_64 + (v9 << 2));
-            v13 = (struct s_141bec680_1 *)((((v8 >> 22) ^ ((v12 >> 17) & 0x3ff)) | ((v12 & v11) ^ v11)) == 0 ? v10->f0x8_32 * (uint32_t)v9 + v10->f0x0_64 : 0);
-            ((struct class_1466e3090 *)(v1))->ctor(v13, v4, ((char *)((void *)this)) + 160);
+    v9 = (void *)this + 160;
+    v10 = (uint64_t)v8 & 0x1ffff;
+    if (v10 != 0x1ffff) {
+        v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v8 >> 17) & 0x1f) << 3));
+        if (v11 != NULL) {
+            v12 = v11->f0x30_32;
+            v13 = *(uint32_u *)(v11->f0x28_64 + (v10 << 2));
+            v14 = (struct s_141bec680_1 *)((((v8 >> 22) ^ ((v13 >> 17) & 0x3ff)) | ((v13 & v12) ^ v12)) == 0 ? v11->f0x8_32 * (uint32_t)v10 + v11->f0x0_64 : 0);
+            ((struct class_1466e3090 *)(v1))->ctor(v14, v4, v9);
             return v1;
         }
     }
-    v13 = NULL;
-    ((struct class_1466e3090 *)(v1))->ctor(v13, v4, ((char *)((void *)this)) + 160);
+    v14 = NULL;
+    ((struct class_1466e3090 *)(v1))->ctor(v14, v4, v9);
     return v1;
 }

@@ -7,6 +7,7 @@
 #include "unsorted/140057650.h"
 #include "unsorted/1400f2190.h"
 #include "unsorted/1401338a0.h"
+#include "unsorted/1401ebae0.h"
 #include "unsorted/141795170.h"
 #include "unsorted/141895e90.h"
 #include "unsorted/142cb95b0.h"
@@ -18,7 +19,7 @@
 #include "unsorted/1450cc300.h"
 #include "unsorted/1457429e0.h"
 
-void sub_145a2c4e0(void)
+uint64_t sub_145a2c4e0(void)
 {
     struct s_145a2c510_0 *v1;
 
@@ -27,7 +28,7 @@ void sub_145a2c4e0(void)
         sub_145a2c510(v1);
     }
     *(ptr_u *)&g_14a02df90 = v1;
-    sub_145a2c5a0(); return;
+    return sub_145a2c5a0();
 }
 
 struct s_145a2c510_0 *sub_145a2c510(struct s_145a2c510_0 *a1)
@@ -54,7 +55,7 @@ struct class_14659e650 *sub_145a2c590(void)
     return *(ptr_u *)&g_146a0b6b8;
 }
 
-void sub_145a2c5a0(void)
+struct s_144fd9d80_16 *sub_145a2c5a0(void)
 {
     struct s_145a2c5a0_32 *v1;
     struct s_145a2c5a0_33 *v2;
@@ -71,6 +72,5 @@ void sub_145a2c5a0(void)
     }
     v4 = local_10;
     *(ptr_u *)&g_147c2ed68 = v1;
-    sub_144fd9d80(v4);
-    return;
+    return (struct s_144fd9d80_16 *)sub_144fd9d80(v4);
 }

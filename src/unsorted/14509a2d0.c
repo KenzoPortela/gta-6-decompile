@@ -4,7 +4,7 @@
 #include "unsorted/14007a980.h"
 #include "unsorted/140095400.h"
 
-void sub_14509a2d0(struct s_14509a2d0_0 *a1)
+int8_t sub_14509a2d0(struct s_14509a2d0_0 *a1)
 {
     void *v1;
     uint64_t v2;
@@ -16,7 +16,7 @@ void sub_14509a2d0(struct s_14509a2d0_0 *a1)
     local_28 = *(uint128_u *)v1;
     v2 = sub_14509a310(&local_28, &local_18);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v2;
-    return;
+    return v2;
 }
 
 int8_t sub_14509a310(struct s_14509a310_0 *a1, struct s_14509a310_1 *a2)

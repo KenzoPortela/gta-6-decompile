@@ -7,7 +7,7 @@ void sub_1455130f0(struct s_1455130f0_0 *a1, uint128_t a2)
 {
     uint32_t v1;
     struct s_1455130f0_32 *v2;
-    uint64_t v3;
+    uint64_t v3, v9;
     uint128_t v4, v6;
     float v5, v7;
     bool v8;
@@ -39,9 +39,10 @@ void sub_1455130f0(struct s_1455130f0_0 *a1, uint128_t a2)
                 v2->f0x11_8 = 0;
             }
         }
-        if (v3 == 20) break;
         v2 = (void *)v2 + 20;
-        v3 = v3 - 20;
+        v9 = v3 - 20;
+        if (v3 == 20) break;
+        v3 = v9;
     }
     return;
 }

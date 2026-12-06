@@ -8,7 +8,7 @@ void sub_1406b70c0(void *a1)
     sub_1406b70d0(a1 + 384); return;
 }
 
-int32_t sub_1406b70d0(struct s_1406b70d0_0 *a1)
+void sub_1406b70d0(struct s_1406b70d0_0 *a1)
 {
     uint32_t v1, v2, v3;
 
@@ -33,5 +33,5 @@ int32_t sub_1406b70d0(struct s_1406b70d0_0 *a1)
     }
     a1->f0x6c_32 = 0;
     a1->f0x3c_32 = 0;
-    return 0;
+    return;
 }

@@ -128,7 +128,7 @@ extern uint8_t g_14ab76bfc[];
 extern uint8_t g_14ab76c80[];
 extern uint32_t g_14ab76ca8;
 
-uint64_t sub_14105dcc0(void *a1, struct s_14105dcc0_1 *a2);
+void sub_14105dcc0(void *a1, struct s_14105dcc0_1 *a2);
 void sub_14105e060(void);
 int8_t sub_14105e200(struct s_14105e200_0 *a1);
 void sub_14105e240(void);
@@ -139,7 +139,7 @@ int8_t sub_14105e8a0(uint32_t a1, void *a2, void *a3, uint8_t a4);
 int8_t sub_14105e950(struct s_14105e950_0 *a1, struct s_14105e950_1 *a2);
 int8_t sub_14105eb20(uint64_t a1, uint32_t a2);
 void sub_14105eb30(struct s_14105eb30_0 *a1, struct s_14105eb30_1 *a2, void *a3);
-void sub_14105ede0(void *a1);
+uint64_t sub_14105ede0(void *a1);
 int32_t sub_14105ee00(struct s_14105ee00_0 *a1, void *a2, struct s_14105ee00_2 *a3, uint32_t a4, uint8_t a5);
 
 #ifdef __cplusplus

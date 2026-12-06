@@ -4,13 +4,10 @@
 #include "unsorted/1403e0310.h"
 #include "unsorted/140d1ab40.h"
 
-int32_t sub_144fc3c00(struct s_144fc3c00_0 *a1)
+void sub_144fc3c00(struct s_144fc3c00_0 *a1)
 {
-    uint64_t v1;
-
-    v1 = sub_144fc3c20(a1);
-    a1->f0x0_16 = v1;
-    return v1;
+    a1->f0x0_16 = (uint16_t)sub_144fc3c20(a1);
+    return;
 }
 
 int32_t sub_144fc3c20(struct s_144fc3c20_0 *a1)

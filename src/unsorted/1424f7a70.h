@@ -9,7 +9,7 @@ extern "C" {
 #define s_1424f7a70_35 s_140003a10_33
 
 
-void sub_1424f7a70(void *a1, void *a2, void *a3);
+void *sub_1424f7a70(void *a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

@@ -7,15 +7,15 @@
 #include "unsorted/1430c0ff0.h"
 #include "unsorted/144d9e2f0.h"
 
-void sub_145937370(struct s_145937380_0 *a1, struct s_145937370_1 *a2)
+int8_t sub_145937370(struct s_145937380_0 *a1, struct s_145937370_1 *a2)
 {
-    sub_145937380(a1, a2->f0x8_64); return;
+    return sub_145937380(a1, a2->f0x8_64);
 }
 
-void sub_145937380(struct s_145937380_0 *a1, struct s_144d9e2f0_0 *a2)
+int8_t sub_145937380(struct s_145937380_0 *a1, struct s_144d9e2f0_0 *a2)
 {
     void *v1, *v2, *v3, *v4, *v5, *v6, *v7;
-    uint64_t v8;
+    uint64_t v8, v9;
     uint32_t local_28;
     uint32_t local_24;
 
@@ -33,6 +33,7 @@ void sub_145937380(struct s_145937380_0 *a1, struct s_144d9e2f0_0 *a2)
     v7 = v6 + (~*(uint32_u *)v6 & 1) * 320;
     v8 = *(uint8_t *)(v7 + 16) == 0 ? 0 : (uint64_t)v7 + 24;
     *(ptr_u *)(v8 + 8) = a2;
-    *(uint8_t *)(v8 + 16) = (uint8_t)sub_1403c67d0(a2, 0xe6bf9f60);
-    return;
+    v9 = sub_1403c67d0(a2, 0xe6bf9f60, 19);
+    *(uint8_t *)(v8 + 16) = v9;
+    return v9;
 }

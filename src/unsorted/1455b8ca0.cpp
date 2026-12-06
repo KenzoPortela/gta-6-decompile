@@ -8,21 +8,21 @@
 
 int8_t class_1463a1580::vf4(struct s_140151410_33 *a2)
 {
-    void *v1, *v5, *v18, *v23;
+    void *v1, *v5, *v15, *v19, *v24;
     struct s_1455b8ca0_32 *v2;
-    uint32_t v3, v4, v9, v11, v13, v15, v17, v19, v21, v22, v25, v26, v27, v28;
+    uint32_t v3, v4, v9, v11, v13, v16, v18, v20, v22, v23, v26, v27, v28, v29;
     struct s_1455b8ca0_34 *v6;
     struct s_1455b8ca0_35 *v7;
     struct s_1455b8ca0_33 *v8;
     uint64_t v10, v12;
-    bool v14, v16;
-    uint128_t v20, v24;
+    bool v14, v17;
+    uint128_t v21, v25;
 
     v1 = (void *)a2->f0xd8_64;
     if (v1 == NULL) {
         return 0;
     }
-    v2 = ((struct s_1455b8ca0_32 *)(*(ptr_u *)v1));
+    v2 = *(ptr_u *)v1;
     if (v2 == NULL) {
         return 0;
     }
@@ -31,7 +31,7 @@ int8_t class_1463a1580::vf4(struct s_140151410_33 *a2)
     if (v4 != 0) {
         v5 = (void *)v2->f0x128_64;
         if (v5 != NULL) {
-            v6 = ((struct s_1455b8ca0_34 *)(*(ptr_u *)v5));
+            v6 = *(ptr_u *)v5;
             if (v6 != NULL) {
                 v7 = (struct s_1455b8ca0_35 *)v6->f0x20_64;
                 if (v7 == NULL) {
@@ -57,13 +57,14 @@ int8_t class_1463a1580::vf4(struct s_140151410_33 *a2)
                                 v3 = v8->f0x4_32;
                             }
                         } else {
+                            v15 = (void *)(v10 + 8);
                             do {
-                                v12 = (uint32_t)((v10 + 8 + (v12 << 3) - v10) >> 3) & v11;
+                                v12 = (uint32_t)(((uint64_t)v15 + (v12 << 3) - v10) >> 3) & v11;
                                 v8 = (struct s_1455b8ca0_33 *)(v10 + (v12 << 3));
-                                v15 = *(uint32_u *)v8;
-                                v16 = v15 == 0;
-                            } while (!v16 && v15 != v4);
-                            if (v16) {
+                                v16 = *(uint32_u *)v8;
+                                v17 = v16 == 0;
+                            } while (!v17 && v16 != v4);
+                            if (v17) {
                                 v8 = (struct s_1455b8ca0_33 *)(uint64_t)v4;
                                 v3 = 0;
                             } else if (v8 != NULL) {
@@ -85,33 +86,33 @@ int8_t class_1463a1580::vf4(struct s_140151410_33 *a2)
     if (v3 == 0) {
         return 0;
     }
-    v17 = v2->f0x178_32;
-    if (v17 == 0) {
+    v18 = v2->f0x178_32;
+    if (v18 == 0) {
         return 0;
     }
-    v18 = (void *)v2->f0x180_64;
-    v19 = v17 - 1;
-    v20 = (uint8_t)v3 & 0x7f;
-    v21 = v3 >> 7;
+    v19 = (void *)v2->f0x180_64;
+    v20 = v18 - 1;
+    v21 = (uint8_t)v3 & 0x7f;
+    v22 = v3 >> 7;
     for (;;) {
-        v22 = v21 & v19;
-        v23 = ((char *)(v18)) + (uint64_t)v22 * 80;
-        v24 = *(uint128_t *)v23;
-        v25 = movemask8x16(v_eq8x16(v24, v_shuffle8x16(v20, v20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v25 != 0) {
-            v26 = (uint16_t)v25;
+        v23 = v22 & v20;
+        v24 = v19 + (uint64_t)v23 * 80;
+        v25 = *(uint128_t *)v24;
+        v26 = movemask8x16(v_eq8x16(v25, v_shuffle8x16(v21, v21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+        if (v26 != 0) {
+            v27 = (uint16_t)v26;
             for (;;) {
-                v27 = ctz32(v26);
-                if (*(uint32_u *)(((char *)(v23)) + ((uint64_t)v27 << 2) + 16) == v3) {
-                    return (v27 | (v22 << 4)) != -1;
+                v28 = ctz32(v27);
+                if (*(uint32_u *)(v24 + ((uint64_t)v28 << 2) + 16) == v3) {
+                    return (v28 | (v23 << 4)) != -1;
                 }
-                v28 = (v26 - 1) & v26;
-                if (v28 == 0) break;
-                v26 = v28;
+                v29 = (v27 - 1) & v27;
+                if (v29 == 0) break;
+                v27 = v29;
             }
         }
-        if (movemask8x16(v_select8x16(v24, v_neg8x16(v24), v24) & v_ne8x16(v24, 0)) != 0) break;
-        v21 = v22 + 1;
+        if (movemask8x16(v_select8x16(v25, v_neg8x16(v25), v25) & v_ne8x16(v25, 0)) != 0) break;
+        v22 = v23 + 1;
     }
     return 0;
 }

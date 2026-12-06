@@ -92,7 +92,11 @@ int32_t sub_1440fb720(struct s_1440fb720_0 *a1)
     v11 = *(ptr_u *)&g_14abbe2e8;
     v12 = v10 & 0x1ffff;
     v13 = *(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2));
-    if ((~v13 & v11->f0x30_32) == 0 && (v13 & 0x7fe0000) == (v10 & 0xfffe0000)) {
+    if ((~v13 & v11->f0x30_32) != 0) {
+        rsi = 0;
+        return rsi;
+    }
+    if ((v13 & 0x7fe0000) == (v10 & 0xfffe0000)) {
         v14 = (void *)v11->f0x0_64;
         if (v14 != NULL) {
             if (sub_144eaa5a0(*(uint32_u *)(v14 + v12 * v11->f0x8_32 + 156)) != 0) {

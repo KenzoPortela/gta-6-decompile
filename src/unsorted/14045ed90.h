@@ -31,10 +31,10 @@ struct s_140145b90_0;
 
 extern uint64_t g_147651288;
 
-float sub_14045ed90(struct class_1461ffe40 *a1);
+void sub_14045ed90(struct class_1461ffe40 *a1);
 void sub_14045ef10(struct class_1461ffe40 *a1, uint32_t a2);
 void sub_14045f0d0(struct s_14045f0d0_0 *a1, uint32_t a2, uint32_t a3);
-int32_t sub_14045f130(struct s_14045f130_0 *a1, int32_t a2, uint32_t a3);
+void sub_14045f130(struct s_14045f130_0 *a1, int32_t a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

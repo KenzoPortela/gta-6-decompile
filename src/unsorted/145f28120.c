@@ -5,8 +5,8 @@
 #include "unsorted/143bf3e10.h"
 #include "unsorted/145210360.h"
 
-void class_146648250__vf4(struct class_146648250 *self, struct s_145f28120_1 *a2)
+uint64_t class_146648250__vf4(struct class_146648250 *self, struct s_145f28120_1 *a2)
 {
     self->f0x10_32 = 0x3f800000;
-    sub_145210c40(self, a2->f0x1f8_32, a2->f0x200_64); return;
+    return sub_145210c40(self, a2->f0x1f8_32, a2->f0x200_64);
 }

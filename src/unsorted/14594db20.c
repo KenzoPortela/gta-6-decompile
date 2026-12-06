@@ -3,13 +3,13 @@
 #include "unsorted/14594db20.h"
 #include "unsorted/140003fc0.h"
 
-void *sub_14594db20(struct s_14594db20_0 *a1, void *a2, void *a3)
+void sub_14594db20(struct s_14594db20_0 *a1, void *a2, void *a3)
 {
-    void *v1, *v3, *v4, *v5, *v6, *v7, *v11;
-    uint64_t v2, v8, v9, v10;
+    void *v1, *v3, *v4, *v5, *v6, *v7, *v10, *v12;
+    uint64_t v2, v8, v9, v11;
 
     if (a2 == a3) {
-        return a2;
+        return;
     }
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
@@ -37,17 +37,18 @@ void *sub_14594db20(struct s_14594db20_0 *a1, void *a2, void *a3)
     v9 = (v8 >> 3) & 0xffffffff;
     if (v9 == 0) {
         a1->f0x4_32 = (uint32_t)v2 - (uint32_t)(v8 >> 3);
-        return a2;
+        return;
     }
-    v10 = -(v9 << 3);
+    v10 = v1 + (v2 << 3);
+    v11 = -(v9 << 3);
     do {
-        v11 = *(ptr_u *)(v1 + (v2 << 3) + v10);
-        if (v11 != NULL) {
-            VCALL(v11, 0)(v11, 1);
+        v12 = *(ptr_u *)(v10 + v11);
+        if (v12 != NULL) {
+            VCALL(v12, 0)(v12, 1);
         }
-        v10 = v10 + 8;
-    } while (v10 != 0);
+        v11 = v11 + 8;
+    } while (v11 != 0);
     v2 = a1->f0x4_32;
     a1->f0x4_32 = (uint32_t)v2 - (uint32_t)(v8 >> 3);
-    return a2;
+    return;
 }

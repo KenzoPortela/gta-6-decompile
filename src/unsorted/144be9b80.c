@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/144be9b80.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14006a130.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/14061ae20.h"
 #include "unsorted/1407f0910.h"
 #include "unsorted/1408d06b0.h"
@@ -43,7 +43,10 @@ int32_t sub_144be9b80(struct s_144be9b80_0 *a1)
     v6 = *(ptr_u *)&g_14abb6918;
     v7 = v5 & 0x1ffff;
     v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-    if ((~v8 & v6->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v5 & 0xfffe0000)) {
+    if ((~v8 & v6->f0x30_32) != 0) {
+        return 0xffffffff;
+    }
+    if ((v8 & 0x7fe0000) != (v5 & 0xfffe0000)) {
         return 0xffffffff;
     }
     v9 = (void *)v6->f0x0_64;

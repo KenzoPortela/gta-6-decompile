@@ -37,7 +37,7 @@ struct class_146620b90;
 
 extern const uint8_t g_146620b90[];
 
-void sub_1443e6a60(void);
+struct class_146620b90 *sub_1443e6a60(void);
 void sub_1443e6aa0(uint64_t a1, struct class_146620b90 *a2);
 
 #ifdef __cplusplus

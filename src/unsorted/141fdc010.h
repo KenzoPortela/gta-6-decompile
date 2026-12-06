@@ -9,8 +9,8 @@ extern "C" {
 #define s_141fdc010_41 s_1400b2bd0_32
 #define s_141fdc010_1 s_1400b3550_1
 #define s_141fdc010_40 s_1400b3550_1
-#define s_141fdc010_38 s_140a48150_34
-#define s_141fdc010_42 s_140a48150_34
+#define s_141fdc010_38 s_1401d85a0_36
+#define s_141fdc010_42 s_1401d85a0_36
 #define s_141fdc010_0 s_140007210_32
 #define s_141fdc010_33 s_1407bf0a0_39
 #define s_141fdc010_34 s_1407bf0a0_39

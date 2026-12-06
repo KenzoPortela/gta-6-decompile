@@ -17,9 +17,9 @@ void sub_1458fd140(struct class_146682880 *a1)
     sub_141c12e50((void *)a1 + 0x7038, "ACQUIRING_TARGET", 64);
     sub_141c12e50((void *)a1 + 0x708c, "TARGET_ACQUIRED", 64);
     sub_141c12e50((void *)a1 + 0x70e0, "ALL_CLEAR", 64);
-    sub_141c12ed0((void *)a1 + 0x7134);
+    sub_141c12ed0((void *)a1 + 0x7134, 244);
     sub_141c12e50((void *)a1 + 0x7188, "ALTITUDE_WARNING_LOW", 64);
-    sub_1458fd2e0((void *)a1 + 0x71dc);
+    sub_1458fd2e0((void *)a1 + 0x71dc, 60);
     sub_141c12e80((void *)a1 + 0x7230, "ENGINE_1_FIRE");
     sub_141c12e80((void *)a1 + 0x7284, "ENGINE_2_FIRE");
     sub_141c12e80((void *)a1 + 0x72d8, "ENGINE_3_FIRE");
@@ -29,7 +29,7 @@ void sub_1458fd140(struct class_146682880 *a1)
     sub_141c12e50((void *)a1 + 0x7428, "OVERSPEED", 64);
     sub_141c12e50((void *)a1 + 0x747c, "TERRAIN", 64);
     sub_141c12e50((void *)a1 + 0x74d0, "PULL_UP", 64);
-    sub_141c12eb0((void *)a1 + 0x7524);
+    sub_141c12eb0((void *)a1 + 0x7524, 38);
     a1->f0x7578_8 = 0;
     sub_141c12ef0(a1); return;
 }

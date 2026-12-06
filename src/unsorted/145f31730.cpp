@@ -3,14 +3,14 @@
 #include "unsorted/145f31730.h"
 #include "unsorted/14166b310.h"
 
-void class_146698670::vf2()
+int32_t class_146698670::vf2()
 {
     this->f0x138_64 = 0;
     this->f0x140_32 = 0;
-    *(uint128_t *)(((char *)((void *)this)) + 352) = 0;
+    *(uint128_t *)((void *)this + 352) = 0;
     this->f0x198_32 = 0;
     this->f0x1a0_8 = 0;
     this->f0x148_64 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 208) = v256(0, 0, 0, 0);
-    return;
+    *(v256_u *)((void *)this + 208) = v256(0, 0, 0, 0);
+    return 0;
 }

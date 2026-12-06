@@ -4,18 +4,17 @@
 #include "unsorted/144f4e520.h"
 #include "unsorted/14527b310.h"
 
-void sub_1400bdce0(void)
+int32_t sub_1400bdce0(void)
 {
     uint32_t v1, v3, v7;
     uint16_t v2, v5;
     void *v4;
     struct s_1400bdce0_32 *v6;
 
-    v1 = *(uint32_u *)&g_14aaf6b44;
-    *(uint32_u *)&g_14aaf6b44 = v1 + 1;
+    v1 = atomic_add32((uint64_t)&g_14aaf6b44, 1);
     v2 = *(uint16_u *)&g_14aaf6b28;
     if (v1 >= v2) {
-        return;
+        return v1;
     }
     v3 = v1;
     v4 = *(ptr_u *)&g_14aaf6b20;
@@ -29,9 +28,8 @@ void sub_1400bdce0(void)
             v4 = *(ptr_u *)&g_14aaf6b20;
         }
     continue_b5:
-        v7 = *(uint32_u *)&g_14aaf6b44;
-        *(uint32_u *)&g_14aaf6b44 = v7 + 1;
+        v7 = atomic_add32((uint64_t)&g_14aaf6b44, 1);
         v3 = v7;
     } while (v3 < v5);
-    return;
+    return v7;
 }

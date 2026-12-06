@@ -9,16 +9,18 @@
 void sub_140d2fb70(struct s_140d2fb70_0 *a1, struct s_140d2fc30_0 *a2)
 {
     struct s_140d2fc30_0 *v1;
-    uint64_t v2;
+    void *v2;
+    uint64_t v3;
 
     v1 = (struct s_140d2fc30_0 *)a1->f0x18_64;
     a1->f0x18_64 = (uint64_t)a2;
     if (v1 != NULL) {
-        sub_140d2fc00((void *)a1 + 48, v1);
+        v2 = (void *)a1 + 48;
+        sub_140d2fc00(v2, v1);
     }
     if (a2 != NULL) {
-        v2 = a1->f0x8_64 & 0xfffffffffffffff0;
-        if (*(uint16_u *)(v2 + 192) == 5 || *(uint16_u *)(v2 + 194) == 5) {
+        v3 = a1->f0x8_64 & 0xfffffffffffffff0;
+        if (*(uint16_u *)(v3 + 192) == 5 || *(uint16_u *)(v3 + 194) == 5) {
             sub_140d2fbe0((void *)a1 + 48, a2); return;
         }
     }

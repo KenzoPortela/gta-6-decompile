@@ -25,7 +25,7 @@ struct class_146340580;
 
 extern const uint8_t g_146340580[];
 
-void sub_142bead10(void);
+struct class_146340580 *sub_142bead10(void);
 void sub_142bead40(uint64_t a1, struct class_146340580 *a2);
 
 #ifdef __cplusplus

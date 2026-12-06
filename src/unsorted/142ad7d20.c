@@ -7,7 +7,7 @@
 #include "unsorted/1413c6a20.h"
 #include "unsorted/1413c6ad0.h"
 
-void sub_142ad7d20(void *a1, void *a2, uint32_t a3, uint8_t a4)
+uint64_t sub_142ad7d20(void *a1, void *a2, uint32_t a3, uint8_t a4)
 {
     struct s_142ad7d20_32 *v1;
     uint64_t v2, v3, v4;
@@ -25,5 +25,5 @@ void sub_142ad7d20(void *a1, void *a2, uint32_t a3, uint8_t a4)
         v4 = v1->f0x28_64 + (v2 << 3);
         sub_1413c6ad0(*(uint32_u *)v4, *(uint32_u *)(v4 + 4), local_2c);
     }
-    sub_1413c6a20(*(uint64_u *)a2, *(uint64_u *)(v1->f0x28_64 + (v2 << 3)), a4); return;
+    return sub_1413c6a20(*(uint64_u *)a2, *(uint64_u *)(v1->f0x28_64 + (v2 << 3)), a4);
 }

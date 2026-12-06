@@ -3,7 +3,7 @@
 #include "unsorted/14572cbf0.h"
 #include "unsorted/140066af0.h"
 
-void class_1464805c0::vf4()
+int16_t class_1464805c0::vf4()
 {
     uint16_t v1, v3;
     uint64_t v2;
@@ -11,7 +11,7 @@ void class_1464805c0::vf4()
 
     v1 = this->f0x10_16;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = 0;
     v3 = v1;
@@ -23,5 +23,5 @@ void class_1464805c0::vf4()
         }
         v2 = v2 + 1;
     } while (v2 < v3);
-    return;
+    return v3;
 }

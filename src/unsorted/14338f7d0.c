@@ -23,164 +23,132 @@ int32_t sub_14338f7d0(void *a1, void *a2, void *a3, uint32_t a4, uint32_t a5, ui
     uint128_t local_78;
     uint128_t local_68;
 
-    v1 = *(uint8_t *)&g_149e48cc8;
+    v1 = atomic_cas8((uint64_t)&g_149e48cc8, 255, 0);
     v2 = v1 == 255;
-    *(uint8_t *)&g_149e48cc8 = v2 ? 0 : v1;
     v3 = v2 ? (rax & 0xffffffffffffff00) | 255 : (rax & 0xffffffffffffff00) | v1;
     if (v1 != 255) {
-        v4 = *(uint8_t *)&g_149e48d08;
+        v4 = atomic_cas8((uint64_t)&g_149e48d08, 255, 0);
         v5 = v4 == 255;
-        *(uint8_t *)&g_149e48d08 = v5 ? 0 : v4;
         v6 = v5 ? (v3 & 0xffffffffffffff00) | 255 : (v3 & 0xffffffffffffff00) | v4;
         if (v4 != 255) {
-            v7 = *(uint8_t *)&g_149e48d48;
+            v7 = atomic_cas8((uint64_t)&g_149e48d48, 255, 0);
             v8 = v7 == 255;
-            *(uint8_t *)&g_149e48d48 = v8 ? 0 : v7;
             v9 = v8 ? (v6 & 0xffffffffffffff00) | 255 : (v6 & 0xffffffffffffff00) | v7;
             if (v7 != 255) {
-                v10 = *(uint8_t *)&g_149e48d88;
+                v10 = atomic_cas8((uint64_t)&g_149e48d88, 255, 0);
                 v11 = v10 == 255;
-                *(uint8_t *)&g_149e48d88 = v11 ? 0 : v10;
                 v12 = v11 ? (v9 & 0xffffffffffffff00) | 255 : (v9 & 0xffffffffffffff00) | v10;
                 if (v10 != 255) {
-                    v13 = *(uint8_t *)&g_149e48dc8;
+                    v13 = atomic_cas8((uint64_t)&g_149e48dc8, 255, 0);
                     v14 = v13 == 255;
-                    *(uint8_t *)&g_149e48dc8 = v14 ? 0 : v13;
                     v15 = v14 ? (v12 & 0xffffffffffffff00) | 255 : (v12 & 0xffffffffffffff00) | v13;
                     if (v13 != 255) {
-                        v16 = *(uint8_t *)&g_149e48e08;
+                        v16 = atomic_cas8((uint64_t)&g_149e48e08, 255, 0);
                         v17 = v16 == 255;
-                        *(uint8_t *)&g_149e48e08 = v17 ? 0 : v16;
                         v18 = v17 ? (v15 & 0xffffffffffffff00) | 255 : (v15 & 0xffffffffffffff00) | v16;
                         if (v16 != 255) {
-                            v19 = *(uint8_t *)&g_149e48e48;
+                            v19 = atomic_cas8((uint64_t)&g_149e48e48, 255, 0);
                             v20 = v19 == 255;
-                            *(uint8_t *)&g_149e48e48 = v20 ? 0 : v19;
                             v21 = v20 ? (v18 & 0xffffffffffffff00) | 255 : (v18 & 0xffffffffffffff00) | v19;
                             if (v19 != 255) {
-                                v22 = *(uint8_t *)&g_149e48e88;
+                                v22 = atomic_cas8((uint64_t)&g_149e48e88, 255, 0);
                                 v23 = v22 == 255;
-                                *(uint8_t *)&g_149e48e88 = v23 ? 0 : v22;
                                 v24 = v23 ? (v21 & 0xffffffffffffff00) | 255 : (v21 & 0xffffffffffffff00) | v22;
                                 if (v22 != 255) {
-                                    v25 = *(uint8_t *)&g_149e48ec8;
+                                    v25 = atomic_cas8((uint64_t)&g_149e48ec8, 255, 0);
                                     v26 = v25 == 255;
-                                    *(uint8_t *)&g_149e48ec8 = v26 ? 0 : v25;
                                     v27 = v26 ? (v24 & 0xffffffffffffff00) | 255 : (v24 & 0xffffffffffffff00) | v25;
                                     if (v25 != 255) {
-                                        v28 = *(uint8_t *)&g_149e48f08;
+                                        v28 = atomic_cas8((uint64_t)&g_149e48f08, 255, 0);
                                         v29 = v28 == 255;
-                                        *(uint8_t *)&g_149e48f08 = v29 ? 0 : v28;
                                         v30 = v29 ? (v27 & 0xffffffffffffff00) | 255 : (v27 & 0xffffffffffffff00) | v28;
                                         if (v28 != 255) {
-                                            v31 = *(uint8_t *)&g_149e48f48;
+                                            v31 = atomic_cas8((uint64_t)&g_149e48f48, 255, 0);
                                             v32 = v31 == 255;
-                                            *(uint8_t *)&g_149e48f48 = v32 ? 0 : v31;
                                             v33 = v32 ? (v30 & 0xffffffffffffff00) | 255 : (v30 & 0xffffffffffffff00) | v31;
                                             if (v31 != 255) {
-                                                v34 = *(uint8_t *)&g_149e48f88;
+                                                v34 = atomic_cas8((uint64_t)&g_149e48f88, 255, 0);
                                                 v35 = v34 == 255;
-                                                *(uint8_t *)&g_149e48f88 = v35 ? 0 : v34;
                                                 v36 = v35 ? (v33 & 0xffffffffffffff00) | 255 : (v33 & 0xffffffffffffff00) | v34;
                                                 if (v34 != 255) {
-                                                    v37 = *(uint8_t *)&g_149e48fc8;
+                                                    v37 = atomic_cas8((uint64_t)&g_149e48fc8, 255, 0);
                                                     v38 = v37 == 255;
-                                                    *(uint8_t *)&g_149e48fc8 = v38 ? 0 : v37;
                                                     v39 = v38 ? (v36 & 0xffffffffffffff00) | 255 : (v36 & 0xffffffffffffff00) | v37;
                                                     if (v37 != 255) {
-                                                        v40 = *(uint8_t *)&g_149e49008;
+                                                        v40 = atomic_cas8((uint64_t)&g_149e49008, 255, 0);
                                                         v41 = v40 == 255;
-                                                        *(uint8_t *)&g_149e49008 = v41 ? 0 : v40;
                                                         v42 = v41 ? (v39 & 0xffffffffffffff00) | 255 : (v39 & 0xffffffffffffff00) | v40;
                                                         if (v40 != 255) {
-                                                            v43 = *(uint8_t *)&g_149e49048;
+                                                            v43 = atomic_cas8((uint64_t)&g_149e49048, 255, 0);
                                                             v44 = v43 == 255;
-                                                            *(uint8_t *)&g_149e49048 = v44 ? 0 : v43;
                                                             v45 = v44 ? (v42 & 0xffffffffffffff00) | 255 : (v42 & 0xffffffffffffff00) | v43;
                                                             if (v43 != 255) {
-                                                                v46 = *(uint8_t *)&g_149e49088;
+                                                                v46 = atomic_cas8((uint64_t)&g_149e49088, 255, 0);
                                                                 v47 = v46 == 255;
-                                                                *(uint8_t *)&g_149e49088 = v47 ? 0 : v46;
                                                                 v48 = v47 ? (v45 & 0xffffffffffffff00) | 255 : (v45 & 0xffffffffffffff00) | v46;
                                                                 if (v46 != 255) {
-                                                                    v49 = *(uint8_t *)&g_149e490c8;
+                                                                    v49 = atomic_cas8((uint64_t)&g_149e490c8, 255, 0);
                                                                     v50 = v49 == 255;
-                                                                    *(uint8_t *)&g_149e490c8 = v50 ? 0 : v49;
                                                                     v51 = v50 ? (v48 & 0xffffffffffffff00) | 255 : (v48 & 0xffffffffffffff00) | v49;
                                                                     if (v49 != 255) {
-                                                                        v52 = *(uint8_t *)&g_149e49108;
+                                                                        v52 = atomic_cas8((uint64_t)&g_149e49108, 255, 0);
                                                                         v53 = v52 == 255;
-                                                                        *(uint8_t *)&g_149e49108 = v53 ? 0 : v52;
                                                                         v54 = v53 ? (v51 & 0xffffffffffffff00) | 255 : (v51 & 0xffffffffffffff00) | v52;
                                                                         if (v52 != 255) {
-                                                                            v55 = *(uint8_t *)&g_149e49148;
+                                                                            v55 = atomic_cas8((uint64_t)&g_149e49148, 255, 0);
                                                                             v56 = v55 == 255;
-                                                                            *(uint8_t *)&g_149e49148 = v56 ? 0 : v55;
                                                                             v57 = v56 ? (v54 & 0xffffffffffffff00) | 255 : (v54 & 0xffffffffffffff00) | v55;
                                                                             if (v55 != 255) {
-                                                                                v58 = *(uint8_t *)&g_149e49188;
+                                                                                v58 = atomic_cas8((uint64_t)&g_149e49188, 255, 0);
                                                                                 v59 = v58 == 255;
-                                                                                *(uint8_t *)&g_149e49188 = v59 ? 0 : v58;
                                                                                 v60 = v59 ? (v57 & 0xffffffffffffff00) | 255 : (v57 & 0xffffffffffffff00) | v58;
                                                                                 if (v58 != 255) {
-                                                                                    v61 = *(uint8_t *)&g_149e491c8;
+                                                                                    v61 = atomic_cas8((uint64_t)&g_149e491c8, 255, 0);
                                                                                     v62 = v61 == 255;
-                                                                                    *(uint8_t *)&g_149e491c8 = v62 ? 0 : v61;
                                                                                     v63 = v62 ? (v60 & 0xffffffffffffff00) | 255 : (v60 & 0xffffffffffffff00) | v61;
                                                                                     if (v61 != 255) {
-                                                                                        v64 = *(uint8_t *)&g_149e49208;
+                                                                                        v64 = atomic_cas8((uint64_t)&g_149e49208, 255, 0);
                                                                                         v65 = v64 == 255;
-                                                                                        *(uint8_t *)&g_149e49208 = v65 ? 0 : v64;
                                                                                         v66 = v65 ? (v63 & 0xffffffffffffff00) | 255 : (v63 & 0xffffffffffffff00) | v64;
                                                                                         if (v64 != 255) {
-                                                                                            v67 = *(uint8_t *)&g_149e49248;
+                                                                                            v67 = atomic_cas8((uint64_t)&g_149e49248, 255, 0);
                                                                                             v68 = v67 == 255;
-                                                                                            *(uint8_t *)&g_149e49248 = v68 ? 0 : v67;
                                                                                             v69 = v68 ? (v66 & 0xffffffffffffff00) | 255 : (v66 & 0xffffffffffffff00) | v67;
                                                                                             if (v67 != 255) {
-                                                                                                v70 = *(uint8_t *)&g_149e49288;
+                                                                                                v70 = atomic_cas8((uint64_t)&g_149e49288, 255, 0);
                                                                                                 v71 = v70 == 255;
-                                                                                                *(uint8_t *)&g_149e49288 = v71 ? 0 : v70;
                                                                                                 v72 = v71 ? (v69 & 0xffffffffffffff00) | 255 : (v69 & 0xffffffffffffff00) | v70;
                                                                                                 if (v70 != 255) {
-                                                                                                    v73 = *(uint8_t *)&g_149e492c8;
+                                                                                                    v73 = atomic_cas8((uint64_t)&g_149e492c8, 255, 0);
                                                                                                     v74 = v73 == 255;
-                                                                                                    *(uint8_t *)&g_149e492c8 = v74 ? 0 : v73;
                                                                                                     v75 = v74 ? (v72 & 0xffffffffffffff00) | 255 : (v72 & 0xffffffffffffff00) | v73;
                                                                                                     if (v73 != 255) {
-                                                                                                        v76 = *(uint8_t *)&g_149e49308;
+                                                                                                        v76 = atomic_cas8((uint64_t)&g_149e49308, 255, 0);
                                                                                                         v77 = v76 == 255;
-                                                                                                        *(uint8_t *)&g_149e49308 = v77 ? 0 : v76;
                                                                                                         v78 = v77 ? (v75 & 0xffffffffffffff00) | 255 : (v75 & 0xffffffffffffff00) | v76;
                                                                                                         if (v76 != 255) {
-                                                                                                            v79 = *(uint8_t *)&g_149e49348;
+                                                                                                            v79 = atomic_cas8((uint64_t)&g_149e49348, 255, 0);
                                                                                                             v80 = v79 == 255;
-                                                                                                            *(uint8_t *)&g_149e49348 = v80 ? 0 : v79;
                                                                                                             v81 = v80 ? (v78 & 0xffffffffffffff00) | 255 : (v78 & 0xffffffffffffff00) | v79;
                                                                                                             if (v79 != 255) {
-                                                                                                                v82 = *(uint8_t *)&g_149e49388;
+                                                                                                                v82 = atomic_cas8((uint64_t)&g_149e49388, 255, 0);
                                                                                                                 v83 = v82 == 255;
-                                                                                                                *(uint8_t *)&g_149e49388 = v83 ? 0 : v82;
                                                                                                                 v84 = v83 ? (v81 & 0xffffffffffffff00) | 255 : (v81 & 0xffffffffffffff00) | v82;
                                                                                                                 if (v82 != 255) {
-                                                                                                                    v85 = *(uint8_t *)&g_149e493c8;
+                                                                                                                    v85 = atomic_cas8((uint64_t)&g_149e493c8, 255, 0);
                                                                                                                     v86 = v85 == 255;
-                                                                                                                    *(uint8_t *)&g_149e493c8 = v86 ? 0 : v85;
                                                                                                                     v87 = v86 ? (v84 & 0xffffffffffffff00) | 255 : (v84 & 0xffffffffffffff00) | v85;
                                                                                                                     if (v85 != 255) {
-                                                                                                                        v88 = *(uint8_t *)&g_149e49408;
+                                                                                                                        v88 = atomic_cas8((uint64_t)&g_149e49408, 255, 0);
                                                                                                                         v89 = v88 == 255;
-                                                                                                                        *(uint8_t *)&g_149e49408 = v89 ? 0 : v88;
                                                                                                                         v90 = v89 ? (v87 & 0xffffffffffffff00) | 255 : (v87 & 0xffffffffffffff00) | v88;
                                                                                                                         if (v88 != 255) {
-                                                                                                                            v91 = *(uint8_t *)&g_149e49448;
+                                                                                                                            v91 = atomic_cas8((uint64_t)&g_149e49448, 255, 0);
                                                                                                                             v92 = v91 == 255;
-                                                                                                                            *(uint8_t *)&g_149e49448 = v92 ? 0 : v91;
                                                                                                                             v93 = v92 ? (v90 & 0xffffffffffffff00) | 255 : (v90 & 0xffffffffffffff00) | v91;
                                                                                                                             if (v91 != 255) {
-                                                                                                                                v94 = *(uint8_t *)&g_149e49488;
+                                                                                                                                v94 = atomic_cas8((uint64_t)&g_149e49488, 255, 0);
                                                                                                                                 v95 = v94 == 255;
-                                                                                                                                *(uint8_t *)&g_149e49488 = v95 ? 0 : v94;
                                                                                                                                 if (v94 != 255) {
                                                                                                                                     return v95 ? (v93 & 0xffffffffffffff00) | 255 : (v93 & 0xffffffffffffff00) | v94;
                                                                                                                                 }

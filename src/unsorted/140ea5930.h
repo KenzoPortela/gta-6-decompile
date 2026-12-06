@@ -25,7 +25,7 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_140ea5a50_0;
 
-float sub_140ea5930(struct s_140ea5930_0 *a1, struct s_140ea5930_1 *a2);
+void sub_140ea5930(struct s_140ea5930_0 *a1, struct s_140ea5930_1 *a2);
 void sub_140ea5a00(void);
 int32_t sub_140ea5a50(struct s_140ea5a50_0 *a1, void *a2, void *a3);
 

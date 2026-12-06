@@ -12,7 +12,7 @@ struct class_146216120;
 #define s_141a38c00_1 class_146216120
 struct class_146216120;
 
-int8_t sub_141a38c00(struct class_146216120 *a1, struct s_141a38c00_1 *a2);
+void sub_141a38c00(struct class_146216120 *a1, struct s_141a38c00_1 *a2);
 
 #ifdef __cplusplus
 }

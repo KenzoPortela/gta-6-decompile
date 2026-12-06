@@ -51,10 +51,10 @@ extern "C" {
 #define s_144dbbf50_89 s_1401218b0_32
 #define s_144dbbf50_92 s_1401218b0_32
 #define s_144dbbf50_98 s_140003a10_33
-#define s_144dbcd60_32 s_140003ab0_36
-#define s_144dbcd80_32 s_140003ab0_36
-#define s_144dbcda0_32 s_140003ab0_36
-#define s_144dbcde0_32 s_140003ab0_36
+#define s_144dbcd60_32 s_140001140_32
+#define s_144dbcd80_32 s_140001140_32
+#define s_144dbcda0_32 s_140001140_32
+#define s_144dbcde0_32 s_140001140_32
 
 struct s_144dbbf50_36 {
     uint8_t _pad_0x0[40];

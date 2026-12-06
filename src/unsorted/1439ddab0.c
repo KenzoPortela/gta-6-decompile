@@ -7,19 +7,20 @@
 void sub_1439ddab0(void)
 {
     uint32_t v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v4;
 
     v1 = *(uint32_u *)&g_14a226be4;
     if (v1 == 0) {
         return;
     }
-    v2 = 0;
+    v2 = (uint64_t)v1 * 656;
+    v3 = 0;
     do {
-        if ((*(uint8_t *)(g_14a226cb7 + v2) & 0xfe) != 2) {
-            v3 = v2 + (uint64_t)g_14a226e4c;
-            *(uint8_t *)v3 = *(uint8_t *)v3 | 1;
+        if ((*(uint8_t *)(g_14a226cb7 + v3) & 0xfe) != 2) {
+            v4 = v3 + (uint64_t)g_14a226e4c;
+            *(uint8_t *)v4 = *(uint8_t *)v4 | 1;
         }
-        v2 = v2 + 656;
-    } while ((uint64_t)v1 * 656 != v2);
+        v3 = v3 + 656;
+    } while (v2 != v3);
     return;
 }

@@ -3,7 +3,7 @@
 #include "unsorted/1456000d0.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_1456000d0(struct s_1456000d0_0 *a1)
+void sub_1456000d0(struct s_1456000d0_0 *a1)
 {
     void *v1, *v2, *v3, *v5, *v6;
     uint64_t v4;
@@ -35,5 +35,5 @@ int32_t sub_1456000d0(struct s_1456000d0_0 *a1)
     a1->f0x18_64 = 7;
     a1->f0x10_64 = 0;
     a1->f0x0_16 = 0;
-    return 0;
+    return;
 }

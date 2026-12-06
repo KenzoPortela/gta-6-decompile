@@ -62,7 +62,7 @@ struct s_1400155c0_1;
 struct s_1415644b0_0;
 struct s_1400056a0_0;
 
-void sub_141564150(struct class_1465c63a0 *a1);
+uint64_t sub_141564150(struct class_1465c63a0 *a1);
 void sub_1415642d0(struct s_1415642d0_0 *a1, struct s_1415642d0_1 *a2, void *a3);
 void sub_1415644b0(struct s_1415644b0_0 *a1, struct s_1415644b0_1 *a2, uint64_t a3, void *a4);
 

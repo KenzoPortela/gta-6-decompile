@@ -10,6 +10,7 @@
 void sub_1423de860(struct s_1423de860_0 *a1, uint64_t a2, uint8_t a3)
 {
     struct s_1423de860_32 *v1, *v2;
+    uint32_t v3;
 
     a1->f0x1c8_64 = (uint64_t)sub_1423de990;
     a1->f0x1d0_32 = 0;
@@ -23,7 +24,7 @@ void sub_1423de860(struct s_1423de860_0 *a1, uint64_t a2, uint8_t a3)
     }
     v1 = (struct s_1423de860_32 *)a1->f0x240_64;
     if (v1 == NULL) {
-        v1 = (struct s_1423de860_32 *)sub_144d9c160(16);
+        v1 = (struct s_1423de860_32 *)sub_144d9c160(16, 8);
         if (v1 == NULL) {
             v2 = (struct s_1423de860_32 *)a1->f0x240_64;
             if (v2 == NULL) {
@@ -43,12 +44,12 @@ void sub_1423de860(struct s_1423de860_0 *a1, uint64_t a2, uint8_t a3)
             }
         }
         CloseHandle(v2->f0x8_64);
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 16);
         v1 = (struct s_1423de860_32 *)a1->f0x240_64;
     }
 L_b12:
     a1->f0x1f8_64 = (uint64_t)v1;
-    v1->f0x0_32 = v1->f0x0_32 + 1;
+    v3 = atomic_add32((uint64_t)v1, 1);
     sub_1450f6bb0((void *)a1 + 456); return;
 }
 
@@ -62,8 +63,7 @@ int8_t sub_1423de990(struct s_1423de990_0 *a1)
     sub_144f43f20(&local_18);
     v1 = (struct s_1423de990_32 *)a1->f0x30_64;
     if (v1 != NULL) {
-        v2 = v1->f0x0_32;
-        v1->f0x0_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)v1, 0xffffffff);
         if (v2 == 0x80000001) {
             SetEvent(v1->f0x8_64);
         }

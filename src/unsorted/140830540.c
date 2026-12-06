@@ -12,12 +12,12 @@
 #include "unsorted/144edc100.h"
 #include "unsorted/145ddfa70.h"
 
-void sub_140830540(struct s_140830540_0 *a1)
+int32_t sub_140830540(struct s_140830540_0 *a1)
 {
-    sub_140830560(a1->f0x0_64, a1->f0x8_64, a1->f0x10_64, a1->f0x18_64); return;
+    return sub_140830560(a1->f0x0_64, a1->f0x8_64, a1->f0x10_64, a1->f0x18_64);
 }
 
-void sub_140830560(struct s_140830560_0 *a1, void *a2, struct s_140830560_2 *a3, struct s_140004b40_0 *a4)
+int32_t sub_140830560(struct s_140830560_0 *a1, void *a2, struct s_140830560_2 *a3, struct s_140004b40_0 *a4)
 {
     int32_t v1, v2, v4, v5, v13, v15, v16, v27;
     uint64_t v3, v7, v14, v18, v25;
@@ -28,10 +28,9 @@ void sub_140830560(struct s_140830560_0 *a1, void *a2, struct s_140830560_2 *a3,
     struct s_140830560_32 *v17;
 
     v1 = a1->f0x8_16;
-    v2 = *(uint32_u *)a2;
-    *(uint32_u *)a2 = v2 + 16;
+    v2 = atomic_add32((uint64_t)a2, 16);
     if (v2 >= v1) {
-        return;
+        return v2;
     }
     if (a3 == NULL) {
         v3 = (uint32_t)v2;
@@ -55,10 +54,9 @@ void sub_140830560(struct s_140830560_0 *a1, void *a2, struct s_140830560_2 *a3,
                 v8 = v8 - 1;
             } while (v8 != 0);
         continue_b19:
-            v13 = *(uint32_u *)a2;
-            *(uint32_u *)a2 = v13 + 16;
+            v13 = atomic_add32((uint64_t)a2, 16);
             if (v13 >= v1) {
-                return;
+                return v13;
             }
             v3 = (uint32_t)v13;
         }
@@ -89,15 +87,14 @@ void sub_140830560(struct s_140830560_0 *a1, void *a2, struct s_140830560_2 *a3,
             v26 = (void *)a3->f0x8_64;
             a3->f0x4_32 = v25 + 1;
             *(ptr_u *)(v26 + ((uint64_t)(uint32_t)v25 << 3)) = v21;
-            sub_144d9dab0(a4);
+            ((void * (*)(FD_ANYARGS))sub_144d9dab0)(a4, __noarg);
         continue_b8:
             v18 = v18 + 1;
             v19 = v19 - 1;
         } while (v19 != 0);
     continue_b11:
-        v27 = *(uint32_u *)a2;
-        *(uint32_u *)a2 = v27 + 16;
+        v27 = atomic_add32((uint64_t)a2, 16);
         v14 = (uint32_t)v27;
     } while (v27 < v1);
-    return;
+    return v27;
 }

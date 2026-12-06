@@ -45,7 +45,7 @@ _Static_assert(sizeof(struct class_1462f9a60_vtbl) == 64, "");
     };
 struct class_1462f9a60 { union { struct class_1462f9a60_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462f9a60 
 #ifdef __cplusplus
-void vf2(uint64_t a2); void vf3(struct s_1400016d0_33 *a2, uint64_t a3);
+int8_t vf2(uint64_t a2); void vf3(struct s_1400016d0_33 *a2, uint64_t a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462f9a60) == 64, "");
@@ -55,7 +55,7 @@ _Static_assert(sizeof(struct class_1462f9a60) == 64, "");
 struct class_1462f9a60;
 struct s_1400016d0_33;
 
-void sub_140763300(struct s_140763300_0 *a1, struct s_140763300_1 *a2, uint32_t a3);
+uint64_t sub_140763300(struct s_140763300_0 *a1, struct s_140763300_1 *a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

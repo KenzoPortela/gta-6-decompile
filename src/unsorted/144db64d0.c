@@ -14,7 +14,10 @@ int8_t sub_144db64d0(struct s_144db64d0_0 *a1)
     bool v6;
 
     v1 = 1;
-    if ((a1->f0xc_16 | a1->f0x14_16) != 0 || (a1->f0x19_8 & 0xf1) != 0 || a1->f0xe_16 != 0) {
+    if ((a1->f0xc_16 | a1->f0x14_16) != 0 || (a1->f0x19_8 & 0xf1) != 0) {
+        return v1;
+    }
+    if (a1->f0xe_16 != 0) {
         return v1;
     }
     v2 = a1->f0x8_32;

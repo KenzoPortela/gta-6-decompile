@@ -9,7 +9,7 @@
 #include "unsorted/145d14050.h"
 #include "unsorted/145d4c6d0.h"
 
-int8_t class_1463e54f0::sub_141b603f0()
+void class_1463e54f0::sub_141b603f0()
 {
     struct class_1463ea120 *v1;
     uint32_t v2;
@@ -23,16 +23,16 @@ int8_t class_1463e54f0::sub_141b603f0()
         v1->f0x10_64 = (uint64_t)this;
         v1->f0x18_32 = 256;
         v1->f0x20_32 = v2;
-        v1->vt = ((struct class_1463ea120_vtbl *)((void *)&g_1463ea120));
+        v1->vt = (void *)&g_1463ea120;
     }
     v3 = *(uint64_u *)&g_14999f128;
     if (v3 == 0) {
-        v3 = ((uint64_t)(sub_145d4c6d0()));
+        v3 = sub_145d4c6d0();
     }
     local_1c = v1 != NULL ? (uint32_t)(uint64_t)v1 - *(uint32_u *)&g_14ab83ec0 : 0;
-    sub_145d14050(((struct s_140003fc0_0 *)(v3 + 16)), &local_1c);
+    sub_145d14050(v3 + 16, &local_1c);
     *(uint8_t *)(v3 + 34) = 1;
     *(uint8_t *)(v3 + 33) = *(uint8_t *)(v3 + 32);
     *(uint8_t *)(v3 + 36) = 1;
-    return 1;
+    return;
 }

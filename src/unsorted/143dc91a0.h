@@ -14,9 +14,9 @@ struct s_143dc91a0_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_143dc91a0_0) == 52, "");
 
-struct s_143dc91a0_0;
+struct class_1465470a0;
 
-int8_t sub_143dc91a0(struct s_143dc91a0_0 *a1, uint32_t a2);
+int8_t sub_143dc91a0(struct class_1465470a0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

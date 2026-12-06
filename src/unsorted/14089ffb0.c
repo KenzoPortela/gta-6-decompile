@@ -15,12 +15,12 @@ void sub_14089ffb0(struct s_1408a0000_0 *a1, void *a2)
     sub_14089fff0(a1, a2, v1); return;
 }
 
-int32_t sub_14089fff0(struct s_1408a0000_0 *a1, void *a2, uint32_t a3)
+void sub_14089fff0(struct s_1408a0000_0 *a1, void *a2, uint32_t a3)
 {
     if (a3 != 0) {
-        return sub_1408a0000(a1, a2, a3);
+        sub_1408a0000(a1, a2, a3); return;
     }
-    return 0;
+    return;
 }
 
 int32_t sub_1408a0000(struct s_1408a0000_0 *a1, void *a2, uint32_t a3)

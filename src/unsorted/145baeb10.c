@@ -148,12 +148,18 @@ int32_t sub_145baeb10(struct class_1463c0050 *a1, struct s_145baeb10_1 *a2)
                                     v29 = *(ptr_u *)&g_14abbe2e8;
                                     v30 = v27 & 0x1ffff;
                                     v31 = *(uint32_u *)(v29->f0x28_64 + ((uint64_t)v30 << 2));
-                                    if ((~v31 & v29->f0x30_32) != 0 || (v31 & 0x7fe0000) != (v27 & 0xfffe0000)) {
+                                    if ((~v31 & v29->f0x30_32) != 0) {
+                                        v28 = v27;
+                                    } else if ((v31 & 0x7fe0000) != (v27 & 0xfffe0000)) {
                                         v28 = v27;
                                     } else {
                                         v32 = v29->f0x0_64;
-                                        if (v32 != 0 && v26 != v32 + v30 * v29->f0x8_32) break;
-                                        v28 = v27;
+                                        if (v32 == 0) {
+                                            v28 = v27;
+                                        } else {
+                                            if (v26 != v32 + v30 * v29->f0x8_32) break;
+                                            v28 = v27;
+                                        }
                                     }
                                 }
                             } else {
@@ -164,11 +170,13 @@ int32_t sub_145baeb10(struct class_1463c0050 *a1, struct s_145baeb10_1 *a2)
                                     v33 = *(ptr_u *)&g_14abbe2e8;
                                     v34 = v28 & 0x1ffff;
                                     v35 = *(uint32_u *)(v33->f0x28_64 + ((uint64_t)v34 << 2));
-                                    if ((~v35 & v33->f0x30_32) == 0 && (v35 & 0x7fe0000) == (v28 & 0xfffe0000)) {
-                                        v36 = (void *)v33->f0x0_64;
-                                        if (v36 != NULL) {
-                                            if ((uint8_t)sub_14059ed10(v36 + v34 * v33->f0x8_32) == 0) goto L_b31;
-                                            break;
+                                    if ((~v35 & v33->f0x30_32) == 0) {
+                                        if ((v35 & 0x7fe0000) == (v28 & 0xfffe0000)) {
+                                            v36 = (void *)v33->f0x0_64;
+                                            if (v36 != NULL) {
+                                                if ((uint8_t)sub_14059ed10(v36 + v34 * v33->f0x8_32) == 0) goto L_b31;
+                                                break;
+                                            }
                                         }
                                     }
                                 }

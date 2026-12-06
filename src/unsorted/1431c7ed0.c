@@ -19,10 +19,10 @@ void sub_1431c7ed0(struct s_1431c7ed0_0 *a1)
     sub_14090af80(v1, 0.0f);
     v2 = a1->f0x60_32;
     local_68 = *(uint128_t *)v1;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_68, v2, 1,   &v3);
+    sub_144edcc50(&local_68, v2, 1,   &v3);
     v4 = a1->f0x80_32;
     local_78 = *(uint128_t *)((void *)a1 + 112);
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_78, v4, 1,   &v5);
+    sub_144edcc50(&local_78, v4, 1,   &v5);
     v6 = as_f32((uint32_t)v5) - as_f32((uint32_t)v3);
     v7 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v6), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v8 = fmodf(v7 + v6, 6.2831855f);

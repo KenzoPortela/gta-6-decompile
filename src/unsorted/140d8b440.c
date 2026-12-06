@@ -45,9 +45,9 @@ void sub_140d8b450(struct s_140d8b450_0 *a1)
     uint8_t local_80[16];
 
     sub_1425d01b0(3);
-    v1 = (uint32_t)sub_1451005c0() == 0;
+    v1 = (uint32_t)sub_1451005c0(6)   == 0;
     if (!v1) {
-        if ((uint8_t)sub_1452ed8f0() != 0) {
+        if ((uint8_t)sub_1452ed8f0(6)   != 0) {
             sub_14359aa90(71);
             sub_14359a680();
         }

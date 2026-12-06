@@ -108,7 +108,7 @@ void sub_14118f8f0(struct s_14118f8f0_0 *a1);
 void sub_14118fbc0(struct s_14118fbc0_0 *a1);
 void sub_14118fd30(uint32_t a1);
 void sub_14118fd90(struct s_14118fd90_0 *a1);
-int32_t sub_141190000(struct s_141190000_0 *a1);
+void sub_141190000(struct s_141190000_0 *a1);
 
 #ifdef __cplusplus
 }

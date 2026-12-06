@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/1445d9340.h"
 
-void sub_1445d9340(struct s_1445d9340_0 *a1)
+uint64_t sub_1445d9340(struct s_1445d9340_0 *a1)
 {
     void *v1;
 
     v1 = (void *)(a1->f0x8_64 + 24);
-    VCALL(v1, 3)(v1); return;
+    return VCALL(v1, 3)(v1);
 }

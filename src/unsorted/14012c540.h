@@ -21,7 +21,7 @@ struct s_14007c4d0_32;
 #define s_14012c540_1 class_1462e6510
 struct class_1462e6510;
 
-int8_t sub_14012c540(struct s_14012c540_0 *a1, struct s_14012c540_1 *a2, int32_t a3, uint8_t a4);
+void sub_14012c540(struct s_14012c540_0 *a1, struct s_14012c540_1 *a2, int32_t a3, uint8_t a4);
 
 #ifdef __cplusplus
 }

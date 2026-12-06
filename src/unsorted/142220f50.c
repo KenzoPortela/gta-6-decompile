@@ -6,7 +6,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1458f4f90.h"
 
-void sub_142220f50(void)
+int32_t sub_142220f50(void)
 {
     uint64_t v1;
 
@@ -17,5 +17,5 @@ void sub_142220f50(void)
     }
     *(uint128_u *)&g_1474462e0 = 0;
     *(ptr_u *)&g_1474462a0 = (void *)&g_1461d17f0;
-    sub_1458f4f90(&g_1474462a0); return;
+    return sub_1458f4f90(&g_1474462a0);
 }

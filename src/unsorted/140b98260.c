@@ -25,7 +25,7 @@ void sub_140b98260(struct s_140b98260_0 *a1, struct s_140b98260_1 *a2)
         v7 = (void *)a1 + 48;
     } else {
         v8 = v3->f0x8_32;
-        if (v8 <= (int32_t)VCALL(v4, 4)(v4)) {
+        if (v8 <= ((int32_t (*)(FD_ANYARGS))VCALL(v4, 4))(v4)) {
             v5 = (struct s_140b98260_1 *)a1->f0x30_64;
             v6 = (struct s_140b98260_1 *)a2->f0x8_64;
             v7 = (void *)a1 + 48;
@@ -38,7 +38,7 @@ void sub_140b98260(struct s_140b98260_0 *a1, struct s_140b98260_1 *a2)
                     *(ptr_u *)v7 = a2;
                     return;
                 }
-            } while (v8 > (int32_t)VCALL(v9, 4)(v9));
+            } while (v8 > ((int32_t (*)(FD_ANYARGS))VCALL(v9, 4))(v9));
             v6 = (struct s_140b98260_1 *)a2->f0x8_64;
             v5 = *(ptr_u *)v7;
         }
@@ -65,7 +65,7 @@ uint64_t class_1465e2ef0__vf17(void)
 
 void sub_140b98350(void *a1, void *a2)
 {
-    if ((uint8_t)VCALL(a2, 5)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 5))(a2)   == 0) {
         return;
     }
     sub_141197440(a1 + 88, a2); return;

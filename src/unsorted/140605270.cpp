@@ -18,14 +18,14 @@
 #include "unsorted/14540eb20.h"
 #include "unsorted/145647140.h"
 
-void class_1463d21c0::vf1(struct s_140605270_1 *a2)
+int32_t class_1463d21c0::vf1(struct s_140605270_1 *a2)
 {
     ((struct class_146699ce0 *)((struct class_146699ce0 *)this))->vf1(a2);
     this->f0xe0_64 = a2->f0x8_64;
     this->f0xf8_8 = 0;
     this->f0xec_32 = 0;
     this->f0xf4_32 = 0;
-    return;
+    return 0;
 }
 
 void class_146699ce0::vf1(struct s_140605270_1 *a2)

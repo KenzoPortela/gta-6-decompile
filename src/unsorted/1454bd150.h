@@ -13,7 +13,7 @@ extern uint8_t g_14aac05a8[];
 extern uint8_t g_14aac05c0[];
 extern uint8_t g_14aac05d0[];
 
-float sub_1454bd150(void);
+void sub_1454bd150(void);
 
 #ifdef __cplusplus
 }

@@ -47,7 +47,7 @@ void sub_1401b2b00(void);
 void sub_1401b2b30(uint32_t a1);
 void sub_1401b2b80(void);
 void sub_1401b2b90(void);
-int8_t sub_1401b2ba0(void);
+void sub_1401b2ba0(void);
 void sub_1401b2bc0(uint32_t a1);
 void sub_1401b2cd0(void);
 void sub_1401b2e10(void);

@@ -24,18 +24,18 @@ struct class_1465f6260 *class_1465f6260::ctor(float a2, void *a3, float a4, uint
     v7 = a10;
     v8 = a11;
     ((struct class_14641c470 *)((struct class_14641c470 *)this))->ctor();
-    this->vt = ((struct class_1465f6260_vtbl *)((void *)&g_1465f6260));
+    this->vt = (void *)&g_1465f6260;
     this->f0x30_32 = as_u32(a2);
-    *(uint128_t *)(((char *)((void *)this)) + 64) = *(uint128_t *)a3;
+    *(uint128_t *)((void *)this + 64) = *(uint128_t *)a3;
     this->f0x50_32 = as_u32(a4);
     this->f0x54_32 = v8;
-    *(uint128_t *)(((char *)((void *)this)) + 96) = *(uint128_t *)v2;
+    *(uint128_t *)((void *)this + 96) = *(uint128_t *)v2;
     this->f0x70_64 = (uint64_t)v3;
     if (v3 != NULL) {
-        sub_1450caf90(v3, ((char *)((void *)this)) + 112);
+        sub_1450caf90(v3, (void *)this + 112);
     }
     this->f0x78_32 = v4;
-    *(uint128_t *)(((char *)((void *)this)) + 128) = *(uint128_t *)v5;
+    *(uint128_t *)((void *)this + 128) = *(uint128_t *)v5;
     this->f0x90_8 = v6;
     this->f0x91_8 = v7;
     this->f0x92_8 = v1;

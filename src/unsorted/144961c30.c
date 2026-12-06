@@ -4,7 +4,7 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/140bee0b0.h"
 
-void sub_144961c30(struct s_144961c30_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7)
+void *sub_144961c30(struct s_144961c30_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7)
 {
     void *v1, *v2, *v3;
     struct s_144961c30_32 *v4;
@@ -19,10 +19,10 @@ void sub_144961c30(struct s_144961c30_0 *a1, void *a2, void *a3, void *a4, uint6
     *(uint32_u *)v3 = v4->f0x6c_32;
     *(uint32_u *)v2 = v4->f0x70_32;
     *(uint32_u *)v1 = v4->f0x74_32;
-    return;
+    return v1;
 }
 
-void sub_144961c80(void *a1)
+void *sub_144961c80(void *a1)
 {
     struct s_144961c80_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -51,6 +51,5 @@ void sub_144961c80(void *a1)
     v9 = (void *)v1->f0x10_64;
     v10 = (struct s_144961c30_0 *)v3->f0x10_64;
     local_28 = *(uint128_u *)((void *)v1 + 32);
-    sub_144961c30(v10, v8, v9, v7, __unset(stack_28), __unset(stack_30), v6);
-    return;
+    return (void *)sub_144961c30(v10, v8, v9, v7, __unset(stack_28), __unset(stack_30), v6);
 }

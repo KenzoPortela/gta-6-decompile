@@ -5,9 +5,9 @@
 
 int8_t sub_14451f040(void *a1)
 {
-    uint32_t v1, v3;
+    uint32_t v1, v3, v4;
     uint8_t v2;
-    uint64_t v4, v5;
+    uint64_t v5, v6;
 
     v1 = *(uint32_u *)(a1 + 8);
     if (v1 == 0) {
@@ -17,17 +17,18 @@ int8_t sub_14451f040(void *a1)
         if (*(uint32_u *)(a1 + 12) == v3) {
             v2 = 1;
         } else {
-            v4 = 0;
+            v4 = v1 - 1;
+            v5 = 0;
             for (;;) {
-                if (v1 - 1 == (uint32_t)v4) {
-                    v5 = v1;
+                if (v4 == (uint32_t)v5) {
+                    v6 = v1;
                     break;
                 }
-                v5 = v4 + 1;
-                if (*(uint32_u *)(a1 + (v4 << 2) + 16) == v3) break;
-                v4 = v5;
+                v6 = v5 + 1;
+                if (*(uint32_u *)(a1 + (v5 << 2) + 16) == v3) break;
+                v5 = v6;
             }
-            v2 = (uint32_t)v5 < v1;
+            v2 = (uint32_t)v6 < v1;
         }
     }
     return v2;

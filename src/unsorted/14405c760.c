@@ -6,9 +6,9 @@
 
 void sub_14405c760(void *a1, void *a2)
 {
-    int64_t v1, v2, v4, v13, v14, v21;
-    uint64_t v3, v7, v9, v10, v15, v17, v23;
-    void *v5, *v6, *v8, *v16, *v18, *v19, *v20, *v22, *v24, *v25;
+    int64_t v1, v2, v4, v13, v14, v22;
+    uint64_t v3, v7, v9, v10, v15, v17, v24;
+    void *v5, *v6, *v8, *v16, *v18, *v19, *v20, *v21, *v23, *v25, *v26;
     uint8_t v11, v12;
     uint8_t local_81;
 
@@ -66,27 +66,28 @@ void sub_14405c760(void *a1, void *a2)
             v13 = v3;
         }
         if (v13 >= v2) {
+            v21 = (void *)(v9 == 0 ? (uint64_t)"value" : v9);
             for (;;) {
-                v21 = (v13 - 1) >> 1;
-                v22 = a1 + v21 * 24;
-                v23 = *(uint64_u *)v22;
-                if ((int32_t)strcmp(v23 == 0 ? (uint64_t)"value" : v23, v9 == 0 ? (uint64_t)"value" : v9) > -1) break;
-                v24 = a1 + v13 * 24;
-                *(uint8_t *)(v24 + 16) = *(uint8_t *)(v22 + 16);
-                *(uint128_u *)v24 = *(uint128_u *)v22;
-                *(uint8_t *)(v24 + 17) = *(uint8_t *)(v22 + 17);
-                if (v21 < v2) {
-                    v13 = v21;
+                v22 = (v13 - 1) >> 1;
+                v23 = a1 + v22 * 24;
+                v24 = *(uint64_u *)v23;
+                if ((int32_t)strcmp(v24 == 0 ? (uint64_t)"value" : v24, v21) > -1) break;
+                v25 = a1 + v13 * 24;
+                *(uint8_t *)(v25 + 16) = *(uint8_t *)(v23 + 16);
+                *(uint128_u *)v25 = *(uint128_u *)v23;
+                *(uint8_t *)(v25 + 17) = *(uint8_t *)(v23 + 17);
+                if (v22 < v2) {
+                    v13 = v22;
                     break;
                 }
-                v13 = v21;
+                v13 = v22;
             }
         }
-        v25 = a1 + v13 * 24;
-        *(uint64_u *)v25 = v9;
-        *(uint64_u *)(v25 + 8) = v10;
-        *(uint8_t *)(v25 + 16) = v11;
-        *(uint8_t *)(v25 + 17) = v12;
+        v26 = a1 + v13 * 24;
+        *(uint64_u *)v26 = v9;
+        *(uint64_u *)(v26 + 8) = v10;
+        *(uint8_t *)(v26 + 16) = v11;
+        *(uint8_t *)(v26 + 17) = v12;
         if (v2 > 1) {
             v2 = v7;
         } else {

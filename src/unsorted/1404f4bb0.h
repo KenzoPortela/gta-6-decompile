@@ -8,6 +8,8 @@ extern "C" {
 
 struct class_1465b60b0;
 
+extern uint8_t g_14a958380[];
+
 
 #ifdef __cplusplus
 }

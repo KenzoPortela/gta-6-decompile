@@ -15,18 +15,18 @@ int8_t class_14637de80::vf9(struct s_1400065c0_32 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    if (*(uint8_t *)(((char *)(v1)) + 161) != 1) {
-        if (*(uint8_t *)(((char *)(v1)) + 163) != 1) {
+    if (*(uint8_t *)(v1 + 161) != 1) {
+        if (*(uint8_t *)(v1 + 163) != 1) {
             return 0;
         }
         v2 = (void *)a2->f0x10_64;
-        if ((*(uint8_t *)(((char *)(v2)) + 840) & 0x10) == 0 && (*(uint8_t *)(((char *)(v2)) + 844) & 0x20) == 0) {
+        if ((*(uint8_t *)(v2 + 840) & 0x10) == 0 && (*(uint8_t *)(v2 + 844) & 0x20) == 0) {
             return 0;
         }
     } else {
         v3 = (void *)a2->f0x10_64;
-        if ((*(uint8_t *)(((char *)(v3)) + 866) & 0x10) == 0) {
-            if (*(int8_t *)(((char *)(v3)) + 870) > -1) {
+        if ((*(uint8_t *)(v3 + 866) & 0x10) == 0) {
+            if (*(int8_t *)(v3 + 870) > -1) {
                 return 0;
             }
         }

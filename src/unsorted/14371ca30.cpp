@@ -40,11 +40,11 @@ int32_t class_1464f5ff0::vf4(struct s_14004dc20_0 *a2)
     }
     v5 = (struct s_14371ca30_34 *)v3->f0x10_64;
     if (v5 != NULL) {
-        v6 = ((uint64_t)(sub_140dafa30(v5->f0x28_32, v5->f0x64_32, 0)));
+        v6 = sub_140dafa30(v5->f0x28_32, v5->f0x64_32, 0);
         if (v6 == 0) {
             return 0;
         }
-        v7 = v6 != ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
+        v7 = v6 != sub_144e6ea00(a2, this->f0x14_32);
         return v7;
     }
     return 0;

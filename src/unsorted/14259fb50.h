@@ -205,7 +205,7 @@ int32_t sub_1425a0d70(void *a1, uint16_t a2, uint32_t a3);
 void sub_1425a0da0(uint32_t a1, void *a2);
 struct s_1425a0e50_0 *sub_1425a0e50(struct s_1425a0e50_0 *a1, struct s_1425a0e50_1 *a2);
 struct s_1425a1060_0 *sub_1425a1060(struct s_1425a1060_0 *a1, struct s_1425a1060_1 *a2);
-int32_t sub_1425a1270(struct s_1425a1270_0 *a1, struct s_1425a1270_1 *a2);
+void sub_1425a1270(struct s_1425a1270_0 *a1, struct s_1425a1270_1 *a2);
 void sub_1425a1330(void);
 void sub_1425a13f0(struct s_1425a13f0_0 *a1);
 void sub_1425a14e0(fn_t a1, void *a2, uint32_t a3);

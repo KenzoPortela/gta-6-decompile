@@ -103,7 +103,7 @@ _Static_assert(sizeof(struct class_146306770_vtbl) == 160, "");
     };
 struct class_146306770 { union { struct class_146306770_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146306770 
 #ifdef __cplusplus
-struct class_146306770 * ctor(void *a2); struct class_146306770 * ctor_2(); struct class_146306770 * deleting_dtor(uint32_t a2); uint128_t vf8(); void vf11(struct s_140001830_35 *a2, struct s_140f2ad50_2 *a3); void vf13(struct s_140001830_35 *a2, struct s_140669b90_2 *a3); void vf14(struct s_1404e1bc0_1 *a2); void vf18();
+struct class_146306770 * ctor(void *a2); struct class_146306770 * ctor_2(); struct class_146306770 * deleting_dtor(uint32_t a2); uint128_t vf8(); uint64_t vf11(struct s_140001830_35 *a2, struct s_140f2ad50_2 *a3); uint64_t vf13(struct s_140001830_35 *a2, struct s_140669b90_2 *a3); uint64_t vf14(struct s_1404e1bc0_1 *a2); void vf18();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146306770) == 480, "");

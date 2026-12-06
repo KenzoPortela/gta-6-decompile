@@ -98,7 +98,7 @@ int32_t sub_141349cf0(struct class_1466a92e0 *a1, struct s_141349cf0_1 *a2, void
             return v21;
         }
     }
-    if ((uint8_t)VCALL(a2, 107)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 107))(a2)   == 0) {
         return 0;
     }
     v25 = v_fadd32x4(v17, u128(0x3fa00000, 0x0));

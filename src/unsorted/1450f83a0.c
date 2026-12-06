@@ -10,7 +10,7 @@
 void sub_1450f83a0(struct s_1450f83a0_0 *a1, struct s_1450f83a0_1 *a2, uint64_t a3)
 {
     struct s_1450f83a0_1 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = (struct s_1450f83a0_1 *)a1->f0x6c0_64;
     if (v1 == a2) {
@@ -21,16 +21,15 @@ void sub_1450f83a0(struct s_1450f83a0_0 *a1, struct s_1450f83a0_1 *a2, uint64_t 
         sub_1450f8530((void *)a1 + 80, a2, a3); return;
     }
     if (a2 != NULL) {
-        a2->f0x30_32 = a2->f0x30_32 + 1;
+        v2 = atomic_add32((uint64_t)&a2->f0x30_32, 1);
         v1 = (struct s_1450f83a0_1 *)a1->f0x6c0_64;
     }
     a3 = (uint32_t)a3;
     if (v1 != NULL) {
-        v2 = v1->f0x30_32;
-        v1->f0x30_32 = v2 - 1;
-        if (v2 == 1) {
+        v3 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
+        if (v3 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         }
     }
     a1->f0x6c0_64 = (uint64_t)a2;
@@ -40,7 +39,7 @@ void sub_1450f83a0(struct s_1450f83a0_0 *a1, struct s_1450f83a0_1 *a2, uint64_t 
 void sub_1450f8430(struct s_1450f8430_0 *a1, struct s_1450f8430_1 *a2, uint64_t a3)
 {
     struct s_1450f8430_1 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = (struct s_1450f8430_1 *)a1->f0x6b8_64;
     if (v1 == a2) {
@@ -51,16 +50,15 @@ void sub_1450f8430(struct s_1450f8430_0 *a1, struct s_1450f8430_1 *a2, uint64_t 
         sub_1450f84c0((void *)a1 + 80, a2, a3); return;
     }
     if (a2 != NULL) {
-        a2->f0x30_32 = a2->f0x30_32 + 1;
+        v2 = atomic_add32((uint64_t)&a2->f0x30_32, 1);
         v1 = (struct s_1450f8430_1 *)a1->f0x6b8_64;
     }
     a3 = (uint32_t)a3;
     if (v1 != NULL) {
-        v2 = v1->f0x30_32;
-        v1->f0x30_32 = v2 - 1;
-        if (v2 == 1) {
+        v3 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
+        if (v3 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         }
     }
     a1->f0x6b8_64 = (uint64_t)a2;
@@ -70,7 +68,7 @@ void sub_1450f8430(struct s_1450f8430_0 *a1, struct s_1450f8430_1 *a2, uint64_t 
 void sub_1450f84c0(struct s_1450f84c0_0 *a1, struct s_1450f84c0_1 *a2, uint8_t a3)
 {
     struct s_1450f84c0_1 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = (struct s_1450f84c0_1 *)a1->f0x338_64;
     if (v1 == a2) {
@@ -81,15 +79,14 @@ void sub_1450f84c0(struct s_1450f84c0_0 *a1, struct s_1450f84c0_1 *a2, uint8_t a
         return;
     }
     if (a2 != NULL) {
-        a2->f0x30_32 = a2->f0x30_32 + 1;
+        v2 = atomic_add32((uint64_t)&a2->f0x30_32, 1);
         v1 = (struct s_1450f84c0_1 *)a1->f0x338_64;
     }
     if (v1 != NULL) {
-        v2 = v1->f0x30_32;
-        v1->f0x30_32 = v2 - 1;
-        if (v2 == 1) {
+        v3 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
+        if (v3 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         }
     }
     a1->f0x338_64 = (uint64_t)a2;
@@ -99,7 +96,7 @@ void sub_1450f84c0(struct s_1450f84c0_0 *a1, struct s_1450f84c0_1 *a2, uint8_t a
 void sub_1450f8530(struct s_1450f8530_0 *a1, struct s_1450f8530_1 *a2, uint8_t a3)
 {
     struct s_1450f8530_1 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = (struct s_1450f8530_1 *)a1->f0x340_64;
     if (v1 == a2) {
@@ -110,15 +107,14 @@ void sub_1450f8530(struct s_1450f8530_0 *a1, struct s_1450f8530_1 *a2, uint8_t a
         return;
     }
     if (a2 != NULL) {
-        a2->f0x30_32 = a2->f0x30_32 + 1;
+        v2 = atomic_add32((uint64_t)&a2->f0x30_32, 1);
         v1 = (struct s_1450f8530_1 *)a1->f0x340_64;
     }
     if (v1 != NULL) {
-        v2 = v1->f0x30_32;
-        v1->f0x30_32 = v2 - 1;
-        if (v2 == 1) {
+        v3 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
+        if (v3 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         }
     }
     a1->f0x340_64 = (uint64_t)a2;

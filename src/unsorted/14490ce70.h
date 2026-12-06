@@ -16,7 +16,7 @@ extern "C" {
 #define s_14490ce70_56 s_140038650_32
 #define s_14490f200_34 s_14010ab40_32
 #define s_14490f200_35 s_14010ab40_32
-#define s_14490ce70_36 s_140115100_35
+#define s_14490ce70_36 s_1401936f0_33
 #define s_14490f200_0 s_14036ec40_0
 #define s_14490ff70_0 s_14036ec40_0
 #define s_1449102d0_0 s_14036ec40_0
@@ -31,7 +31,7 @@ extern "C" {
 #define s_144910f70_0 s_141aafb00_0
 #define s_14490ce70_32 s_1400095e0_35
 #define s_14490ce70_33 s_1400095e0_35
-#define s_14490ce70_35 s_140096f50_41
+#define s_14490ce70_35 s_140096f50_37
 #define s_14490ce70_37 s_140086830_45
 #define s_14490ce70_39 s_140003340_34
 #define s_14490ce70_40 s_140086830_45
@@ -66,7 +66,7 @@ extern "C" {
 #define s_14490f200_38 s_14166da10_36
 #define s_14490f200_39 s_14166da10_37
 #define s_14490f200_44 s_14039dc10_46
-#define s_14490f200_45 s_1422aed70_0
+#define s_14490f200_45 s_141467740_49
 #define s_14490f200_46 s_14166da10_34
 #define s_14490f200_47 s_14166da10_34
 #define s_14490f200_50 s_140003a10_33
@@ -352,6 +352,8 @@ struct s_140005a50_0;
 struct class_146699020;
 struct s_1407f5510_32;
 struct s_141aafb00_0;
+
+extern const uint8_t g_14676eafc[];
 
 uint64_t class_146697e90__vf16(void);
 void sub_14490f200(struct class_146697e90 *a1, uint32_t a2);

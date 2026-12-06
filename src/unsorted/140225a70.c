@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/140225a70.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140008b80.h"
 #include "unsorted/14000aa70.h"
+#include "unsorted/14005feb0.h"
 
 void *sub_140225a70(struct s_140225a70_0 *a1, struct s_140225a70_1 *a2)
 {
@@ -37,7 +37,7 @@ void *sub_140225a70(struct s_140225a70_0 *a1, struct s_140225a70_1 *a2)
         v6 = (*(uint8_t *)(v5 + 2912) >> 3) & 2;
     }
     a1->f0x368_8 = (a1->f0x368_8 & 0xfd) | v6;
-    if (__builtin_expect(!!((*(uint8_t *)(v5 + 300) & 0x20) != 0), 1)) {
+    if ((*(uint8_t *)(v5 + 300) & 0x20) != 0) {
         a1->f0x3c3_8 = a1->f0x3c3_8 | 1;
     }
     return v5;

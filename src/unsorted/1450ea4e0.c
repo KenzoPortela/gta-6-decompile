@@ -4,15 +4,15 @@
 #include "unsorted/144e65300.h"
 #include "unsorted/144e65310.h"
 
-void sub_1450ea4e0(void *a1, void *a2)
+uint64_t sub_1450ea4e0(void *a1, void *a2)
 {
     uint64_t v1;
 
     v1 = *(uint64_u *)a1;
     if (v1 != (uint64_t)sub_1450ea500) {
-        ((fn_t)v1)(a2, a2); return;
+        return ((fn_t)v1)(a2, a2);
     }
-    sub_1450ea500(a2); return;
+    return sub_1450ea500(a2);
 }
 
 uint64_t sub_1450ea500(void *a1)

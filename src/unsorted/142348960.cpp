@@ -7,16 +7,16 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144fb0750.h"
 
-void sub_142348960(struct s_142348960_0 *a1, uint32_t a2)
+struct class_1461a9ca0 *sub_142348960(struct s_142348960_0 *a1, uint32_t a2)
 {
-    void *v1;
+    struct class_1461a9ca0 *v1;
 
-    v1 = ((char *)((void *)a1)) - 8;
+    v1 = (void *)a1 - 8;
     a1->f0x38_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(((void *)(a1->f0x48_64)));
-    ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)v1))->dtor();
+    sub_144fb0750(a1->f0x48_64);
+    ((struct class_1461a9ca0 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 112);
     }
-    return;
+    return v1;
 }

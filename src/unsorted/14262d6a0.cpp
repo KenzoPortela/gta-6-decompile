@@ -26,7 +26,7 @@ struct class_146203970 *class_146203970::ctor(uint32_t a2, uint32_t a3, uint32_t
     v3 = a7;
     v4 = a8;
     ((struct class_1463973c0 *)((struct class_1463973c0 *)this))->ctor();
-    this->vt = ((struct class_146203970_vtbl *)((void *)&g_146203970));
+    this->vt = (void *)&g_146203970;
     this->f0x40_32 = a2;
     this->f0x44_32 = a3;
     this->f0x48_32 = a4;
@@ -41,7 +41,7 @@ struct class_1465b5ac0 *sub_14262d720(struct class_1465b5ac0 *a1, uint32_t a2)
 {
     ((struct class_1465b5ac0 *)(a1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 96);
     }
     return a1;
 }
@@ -74,135 +74,143 @@ uint64_t class_146203970__vf3(void)
 int32_t class_146203970::vf6(struct s_1404e3040_0 *a2, struct s_140003730_35 *a3)
 {
     uint64_t rbp;
-    uint64_t v1, v3, v5, v7, v8, v10, v11, v13, v14, v16, v17, v19, v21, v23;
-    int32_t v2, v6, v9, v12, v15, v18, v22;
-    uint32_t v4, v20;
+    uint64_t v1, v3, v4, v6, v8, v9, v10, v12, v13, v14, v16, v17, v18, v20, v21, v22, v24, v25, v27,
+        v29, v30;
+    int32_t v2, v7, v11, v15, v19, v23, v28;
+    uint32_t v5, v26;
 
     if ((uint8_t)((struct class_1463973c0 *)((struct class_1463973c0 *)this))->vf6(a2, a3) == 0) {
         return 0;
     }
     if (a3->f0x18_32 != 0) {
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "TriggerType",   &v1);
+        sub_144fc2180(0, "TriggerType",   &v1);
         v2 = a3->f0x18_32;
         if (v2 != 0) {
-            v3 = 0;
+            v3 = (int64_t)v2 << 2;
+            v4 = 0;
             do {
-                if (*(uint32_u *)(((char *)((void *)a3)) + v3) == (uint32_t)v1) {
-                    v4 = v2;
+                if (*(uint32_u *)((void *)a3 + v4) == (uint32_t)v1) {
+                    v5 = v2;
                     goto L_b8;
                 }
-                v3 = v3 + 4;
-            } while ((uint64_t)((int64_t)v2 << 2) != v3);
+                v4 = v4 + 4;
+            } while (v3 != v4);
         }
     }
-    if ((uint8_t)sub_1404e39d0(a2, ((void *)("TriggerType")), this->f0x40_32)   == 0) {
+    if ((uint8_t)sub_1404e39d0(a2, "TriggerType", this->f0x40_32)   == 0) {
         return 0;
     }
-    v4 = a3->f0x18_32;
+    v5 = a3->f0x18_32;
 L_b8:
     if (this->f0x44_32 != 0) {
-        if (v4 != 0) {
-            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "PrevCamMode",   &v5);
-            v6 = a3->f0x18_32;
-            if (v6 != 0) {
-                v7 = 0;
+        if (v5 != 0) {
+            sub_144fc2180(0, "PrevCamMode",   &v6);
+            v7 = a3->f0x18_32;
+            if (v7 != 0) {
+                v8 = (int64_t)v7 << 2;
+                v9 = 0;
                 do {
-                    if (*(uint32_u *)(((char *)((void *)a3)) + v7) == (uint32_t)v5) goto L_b17;
-                    v7 = v7 + 4;
-                } while ((uint64_t)((int64_t)v6 << 2) != v7);
+                    if (*(uint32_u *)((void *)a3 + v9) == (uint32_t)v6) goto L_b17;
+                    v9 = v9 + 4;
+                } while (v8 != v9);
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, ((void *)("PrevCamMode")), this->f0x44_32)   == 0) {
+        if ((uint8_t)sub_1404e39d0(a2, "PrevCamMode", this->f0x44_32)   == 0) {
             return 0;
         }
-        v4 = a3->f0x18_32;
+        v5 = a3->f0x18_32;
     }
-    if (v4 != 0) {
+    if (v5 != 0) {
     L_b17:
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "CamMode",   &v8);
-        v9 = a3->f0x18_32;
-        if (v9 != 0) {
-            v10 = 0;
+        sub_144fc2180(0, "CamMode",   &v10);
+        v11 = a3->f0x18_32;
+        if (v11 != 0) {
+            v12 = (int64_t)v11 << 2;
+            v13 = 0;
             do {
-                if (*(uint32_u *)(((char *)((void *)a3)) + v10) == (uint32_t)v8) goto L_b22;
-                v10 = v10 + 4;
-            } while ((uint64_t)((int64_t)v9 << 2) != v10);
+                if (*(uint32_u *)((void *)a3 + v13) == (uint32_t)v10) goto L_b22;
+                v13 = v13 + 4;
+            } while (v12 != v13);
         }
     }
-    if ((uint8_t)sub_1404e39d0(a2, ((void *)("CamMode")), this->f0x48_32)   == 0) {
+    if ((uint8_t)sub_1404e39d0(a2, "CamMode", this->f0x48_32)   == 0) {
         return 0;
     }
 L_b22:
     if (this->f0x4c_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "CamFlg",   &v11);
-            v12 = a3->f0x18_32;
-            if (v12 != 0) {
-                v13 = 0;
+            sub_144fc2180(0, "CamFlg",   &v14);
+            v15 = a3->f0x18_32;
+            if (v15 != 0) {
+                v16 = (int64_t)v15 << 2;
+                v17 = 0;
                 do {
-                    if (*(uint32_u *)(((char *)((void *)a3)) + v13) == (uint32_t)v11) goto L_b29;
-                    v13 = v13 + 4;
-                } while ((uint64_t)((int64_t)v12 << 2) != v13);
+                    if (*(uint32_u *)((void *)a3 + v17) == (uint32_t)v14) goto L_b29;
+                    v17 = v17 + 4;
+                } while (v16 != v17);
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, ((void *)("CamFlg")), this->f0x4c_32)   == 0) {
+        if ((uint8_t)sub_1404e39d0(a2, "CamFlg", this->f0x4c_32)   == 0) {
             return 0;
         }
     }
 L_b29:
     if (this->f0x50_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "GenFlg",   &v14);
-            v15 = a3->f0x18_32;
-            if (v15 != 0) {
-                v16 = 0;
+            sub_144fc2180(0, "GenFlg",   &v18);
+            v19 = a3->f0x18_32;
+            if (v19 != 0) {
+                v20 = (int64_t)v19 << 2;
+                v21 = 0;
                 do {
-                    if (*(uint32_u *)(((char *)((void *)a3)) + v16) == (uint32_t)v14) goto L_b36;
-                    v16 = v16 + 4;
-                } while ((uint64_t)((int64_t)v15 << 2) != v16);
+                    if (*(uint32_u *)((void *)a3 + v21) == (uint32_t)v18) goto L_b36;
+                    v21 = v21 + 4;
+                } while (v20 != v21);
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, ((void *)("GenFlg")), this->f0x50_32)   == 0) {
+        if ((uint8_t)sub_1404e39d0(a2, "GenFlg", this->f0x50_32)   == 0) {
             return 0;
         }
     }
 L_b36:
     if (this->f0x54_32 != 0) {
         if (a3->f0x18_32 != 0) {
-            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Preset",   &v17);
-            v18 = a3->f0x18_32;
-            if (v18 != 0) {
-                v19 = 0;
+            sub_144fc2180(0, "Preset",   &v22);
+            v23 = a3->f0x18_32;
+            if (v23 != 0) {
+                v24 = (int64_t)v23 << 2;
+                v25 = 0;
                 do {
-                    if (*(uint32_u *)(((char *)((void *)a3)) + v19) == (uint32_t)v17) goto L_b43;
-                    v19 = v19 + 4;
-                } while ((uint64_t)((int64_t)v18 << 2) != v19);
+                    if (*(uint32_u *)((void *)a3 + v25) == (uint32_t)v22) goto L_b43;
+                    v25 = v25 + 4;
+                } while (v24 != v25);
             }
         }
-        if ((uint8_t)sub_1404e39d0(a2, ((void *)("Preset")), this->f0x54_32)   == 0) {
+        if ((uint8_t)sub_1404e39d0(a2, "Preset", this->f0x54_32)   == 0) {
             return 0;
         }
     }
 L_b43:
-    v20 = (rbp & 0xffffffffffffff00) | 1;
+    v26 = (rbp & 0xffffffffffffff00) | 1;
     if (this->f0x58_32 == 0) {
-        return v20;
+        return v26;
     }
     if (a3->f0x18_32 != 0) {
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "VehName",   &v21);
-        v22 = a3->f0x18_32;
-        if (v22 != 0) {
-            v23 = 0;
+        sub_144fc2180(0, "VehName",   &v27);
+        v28 = a3->f0x18_32;
+        if (v28 != 0) {
+            v29 = (int64_t)v28 << 2;
+            v30 = 0;
             do {
-                if (*(uint32_u *)(((char *)((void *)a3)) + v23) == (uint32_t)v21) {
-                    return v20;
+                if (*(uint32_u *)((void *)a3 + v30) == (uint32_t)v27) {
+                    return v26;
                 }
-                v23 = v23 + 4;
-            } while ((uint64_t)((int64_t)v22 << 2) != v23);
+                v30 = v30 + 4;
+            } while (v29 != v30);
         }
     }
-    if ((uint8_t)sub_1404e39d0(a2, ((void *)("VehName")), this->f0x58_32)   != 0) {
-        return v20;
+    if ((uint8_t)sub_1404e39d0(a2, "VehName", this->f0x58_32)   != 0) {
+        return v26;
     }
     return 0;
 }
@@ -219,39 +227,39 @@ int8_t class_146203970::vf10(int32_t a2, void *a3)
     if (a2 < 105153434) {
         if (a2 == -1899340895) {
             v1 = 80;
-            *(uint64_u *)a3 = *(uint32_u *)(((char *)((void *)this)) + v1);
+            *(uint64_u *)a3 = *(uint32_u *)((void *)this + v1);
             return 1;
         }
         if (a2 == -1321259985) {
             v1 = 84;
-            *(uint64_u *)a3 = *(uint32_u *)(((char *)((void *)this)) + v1);
+            *(uint64_u *)a3 = *(uint32_u *)((void *)this + v1);
             return 1;
         }
         if (a2 == -185435683) {
             v1 = 64;
-            *(uint64_u *)a3 = *(uint32_u *)(((char *)((void *)this)) + v1);
+            *(uint64_u *)a3 = *(uint32_u *)((void *)this + v1);
             return 1;
         }
     } else if (a2 > 294855097) {
         if (a2 == 294855098) {
             v1 = 72;
-            *(uint64_u *)a3 = *(uint32_u *)(((char *)((void *)this)) + v1);
+            *(uint64_u *)a3 = *(uint32_u *)((void *)this + v1);
             return 1;
         }
         if (a2 == 797562634) {
             v1 = 88;
-            *(uint64_u *)a3 = *(uint32_u *)(((char *)((void *)this)) + v1);
+            *(uint64_u *)a3 = *(uint32_u *)((void *)this + v1);
             return 1;
         }
     } else {
         if (a2 == 105153434) {
             v1 = 76;
-            *(uint64_u *)a3 = *(uint32_u *)(((char *)((void *)this)) + v1);
+            *(uint64_u *)a3 = *(uint32_u *)((void *)this + v1);
             return 1;
         }
         if (a2 == 288809781) {
             v1 = 68;
-            *(uint64_u *)a3 = *(uint32_u *)(((char *)((void *)this)) + v1);
+            *(uint64_u *)a3 = *(uint32_u *)((void *)this + v1);
             return 1;
         }
     }
@@ -264,7 +272,7 @@ int8_t class_146203970::vf11(struct s_14262b7f0_1 *a2, uint32_t a3)
     uint8_t v3;
 
     if (a3 < 96) {
-        sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146cb4b88)), 4, 1092, 0x5856e10);
+        sub_1457d1ec0(&g_146cb4b88, 4, 1092, 0x5856e10);
         __trap("bp");
     }
     v1 = a3;
@@ -273,19 +281,19 @@ int8_t class_146203970::vf11(struct s_14262b7f0_1 *a2, uint32_t a3)
         v3 = 1;
         if (a2 != NULL) {
             a2->f0x0_64 = (uint64_t)&g_1465b5ac0;
-            *(uint128_u *)(((char *)((void *)a2)) + 8) = *(uint128_u *)(((char *)((void *)this)) + 8);
+            *(uint128_u *)((void *)a2 + 8) = *(uint128_u *)((void *)this + 8);
             a2->f0x18_64 = this->f0x18_64;
             a2->f0x0_64 = (uint64_t)&g_146397430;
             a2->f0x20_64 = this->f0x20_64;
             a2->f0x0_64 = (uint64_t)&g_1463973c0;
-            *(uint128_t *)(((char *)((void *)a2)) + 48) = *(uint128_t *)(((char *)((void *)this)) + 48);
+            *(uint128_t *)((void *)a2 + 48) = *(uint128_t *)((void *)this + 48);
             a2->f0x0_64 = (uint64_t)&g_146203970;
-            *(uint128_t *)(((char *)((void *)a2)) + 64) = *(uint128_t *)(((char *)((void *)this)) + 64);
-            *(uint128_u *)(((char *)((void *)a2)) + 76) = *(uint128_u *)(((char *)((void *)this)) + 76);
+            *(uint128_t *)((void *)a2 + 64) = *(uint128_t *)((void *)this + 64);
+            *(uint128_u *)((void *)a2 + 76) = *(uint128_u *)((void *)this + 76);
         }
     } else {
         if (this->vt->vf7(this)   > v1) {
-            sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146cb4b88)), 4, 1092, 0x5856e10);
+            sub_1457d1ec0(&g_146cb4b88, 4, 1092, 0x5856e10);
             __trap("bp");
         }
         v3 = 0;

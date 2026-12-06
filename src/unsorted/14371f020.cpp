@@ -38,7 +38,7 @@ int32_t class_1464f5270::vf4(struct s_14371f020_1 *a2)
             if (v4 != NULL) {
                 v5 = (void *)v4->f0x10_64;
                 if (v5 != NULL) {
-                    if ((uint8_t)VCALL(v5, 0)(v5, 2)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 0))(v5, 2)   != 0) {
                         v6 = sub_142e05460(v5);
                         goto L_b15;
                     }
@@ -50,7 +50,7 @@ int32_t class_1464f5270::vf4(struct s_14371f020_1 *a2)
     if (this->f0x1c_8 != 1) {
         return 0;
     }
-    v7 = (struct s_14371f020_36 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
+    v7 = (struct s_14371f020_36 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v7 == NULL) {
         return 0;
     }
@@ -63,11 +63,11 @@ int32_t class_1464f5270::vf4(struct s_14371f020_1 *a2)
     }
     local_3c = 4;
     local_38 = 0;
-    v9 = (void *)sub_142deb770(v7, &local_3c, v8, this->f0x20_32, ((uint64_t)(&local_38)));
+    v9 = (void *)sub_142deb770(v7, &local_3c, v8, this->f0x20_32, &local_38);
     if (v9 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v9, 0)(v9, 2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 0))(v9, 2)   == 0) {
         return 0;
     }
     if (v2) {

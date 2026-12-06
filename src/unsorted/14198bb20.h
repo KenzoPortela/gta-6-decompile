@@ -5,14 +5,15 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_14198bbc0_0 s_1402ef0e0_0
 #define s_14198bbc0_32 s_1402ef0e0_32
+#define s_14198bb60_32 s_14198bb60_16
 
-struct s_14198bb60_32 {
+struct s_14198bb60_16 {
     uint8_t _pad_0x0[8];
     uint64_t f0x8_64;
     uint8_t _pad_0x10[1256];
     uint32_t f0x4f8_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14198bb60_32) == 1276, "");
+_Static_assert(sizeof(struct s_14198bb60_16) == 1276, "");
 
 struct s_1402ef0e0_0;
 

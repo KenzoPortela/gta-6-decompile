@@ -42,8 +42,8 @@ void sub_142b96cc0(uint64_t a1, struct s_142b96cc0_1 *a2)
                 a2->f0x4_32 = v8;
                 v7 = v8;
             }
-            if (v7 == 0) break;
             v6 = v6 + 16;
+            if (v7 == 0) break;
         }
     }
     if (v4 != NULL) {

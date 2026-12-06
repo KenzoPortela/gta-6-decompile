@@ -13,7 +13,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/1456b2a10.h"
 
-uint64_t sub_140ea5fd0(struct s_140ea5fd0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4)
+void sub_140ea5fd0(struct s_140ea5fd0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4)
 {
     uint64_t v1, v3, v5;
     uint32_t v2;
@@ -46,19 +46,15 @@ uint64_t sub_140ea5fd0(struct s_140ea5fd0_0 *a1, uint32_t a2, uint32_t a3, uint3
     } else {
         v5 = (int64_t)*(int32_u *)(g_14a210cb8 + v3) * 1840 + (uint64_t)g_14a94bbb0;
     }
-    v5 = sub_140ea6110(v5, a1, a2, a3, a1->f0x11c_8);
-    a1->f0x11c_8 = v5;
+    a1->f0x11c_8 = (uint8_t)sub_140ea6110(v5, a1, a2, a3, a1->f0x11c_8);
 L_b8:
     if ((uint8_t)a4 != 0) {
         v6 = a1->f0x11c_8;
-        if (v6 == 63) {
-            v5 = (v5 & 0xffffffffffffff00) | v6;
-        } else {
-            v5 = sub_140ea6110(&g_1484a08f0, a1, a2, a3, v6);
-            a1->f0x11c_8 = v5;
+        if (v6 != 63) {
+            a1->f0x11c_8 = (uint8_t)sub_140ea6110(&g_1484a08f0, a1, a2, a3, v6);
         }
     }
-    return v5;
+    return;
 }
 
 int32_t sub_140ea6110(void *a1, struct s_140ea6110_1 *a2, uint32_t a3, uint32_t a4, uint8_t a5)

@@ -16,5 +16,5 @@ void class_146208150::sub_1402af120(uint64_t a2, uint32_t a3)
         sub_144d9edb0(*(uint32_u *)&g_14ab42e90, &local_1c, a3);
         v1 = local_1c;
     }
-    this->sub_141cc8010(a2, v1); return;
+    sub_141cc8010(((struct s_1402af170_0 *)(this)), a2, v1); return;
 }

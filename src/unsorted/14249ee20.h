@@ -3,9 +3,9 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_14249f200_32 s_140003340_34
+#define s_14249f200_16 s_140003340_34
 #define s_14249f2d0_32 s_14006aff0_33
-#define s_14249f650_32 s_140fb4380_38
+#define s_14249f650_16 s_140fb4380_38
 #define s_14249f680_1 s_140fb4380_38
 
 struct s_14249ee20_0 {
@@ -139,13 +139,16 @@ _Static_assert(sizeof(struct s_14249f520_0) == 112, "");
 
 struct class_14659e650;
 struct s_14122a8b0_0;
+struct s_14154f150_0;
 struct s_14154f1e0_0;
 struct s_14249ee20_0;
 struct s_14249eff0_0;
 struct s_14249f080_0;
+struct s_140003340_34;
 struct s_14249f230_1;
 struct s_14249f2d0_0;
 struct s_14249f520_0;
+struct s_140fb4380_38;
 struct s_140fb4380_38;
 
 extern uint64_t g_1468a7678;
@@ -158,19 +161,19 @@ void sub_14249ee20(struct s_14249ee20_0 *a1);
 void sub_14249eff0(struct s_14249eff0_0 *a1);
 void sub_14249f080(struct s_14249f080_0 *a1);
 struct class_14659e650 *sub_14249f1f0(void);
-void sub_14249f200(void);
+struct s_14249f200_16 *sub_14249f200(void);
 void sub_14249f230(uint64_t a1, struct s_14249f230_1 *a2);
 struct class_14659e650 *sub_14249f280(void);
-void sub_14249f290(void);
+struct s_14154f150_0 *sub_14249f290(void);
 void sub_14249f2c0(uint64_t a1, struct s_14249ee20_0 *a2);
 void sub_14249f2d0(struct s_14249f2d0_0 *a1);
 void sub_14249f520(struct s_14249f520_0 *a1);
 struct class_14659e650 *sub_14249f5e0(void);
-void sub_14249f5f0(void);
+struct s_14154f1e0_0 *sub_14249f5f0(void);
 void sub_14249f620(uint64_t a1, struct s_14154f1e0_0 *a2);
 void sub_14249f630(uint64_t a1, struct s_14249eff0_0 *a2);
 struct class_14659e650 *sub_14249f640(void);
-void sub_14249f650(void);
+struct s_14249f650_16 *sub_14249f650(void);
 uint128_t sub_14249f680(uint128_t a1, struct s_14249f680_1 *a2);
 struct class_14659e650 *sub_14249f6a0(void);
 void sub_14249f6b0(uint64_t a1, struct s_14122a8b0_0 *a2);

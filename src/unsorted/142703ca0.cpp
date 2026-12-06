@@ -23,7 +23,7 @@ struct class_1462449f0 *class_1462449f0::ctor(uint32_t a2, uint32_t a3, uint32_t
     self->f0xc0_32 = 0;
     *(uint128_u *)&self->f0xb0_32 = 0;
     self->f0x10_32 = 413;
-    self->vt = ((struct class_1462449f0_vtbl *)((void *)&g_1462449f0));
+    self->vt = (void *)&g_1462449f0;
     self->f0xc8_32 = 0x1ffff;
     self->f0xa0_32 = a2;
     self->f0xa4_32 = a3;
@@ -33,7 +33,7 @@ struct class_1462449f0 *class_1462449f0::ctor(uint32_t a2, uint32_t a3, uint32_t
     if (v3 == 0) {
         v4 = 0x1ffff;
     } else {
-        v5 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abbe2e8));
+        v5 = *(ptr_u *)&g_14abbe2e8;
         v6 = (uint32_t)((v3 - v5->f0x0_64) / v5->f0x8_32) & 0x1ffff;
         v4 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
     }

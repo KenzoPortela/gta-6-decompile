@@ -11,8 +11,8 @@ void sub_143410de0(struct s_143410de0_0 *a1, uint32_t a2)
     struct s_143410de0_32 *v1;
     uint8_t v2;
     uint16_t v3, v4, v5, v6;
-    uint64_t v7, v8, v9, v10, v13;
-    void *v11, *v12, *v14, *v15;
+    uint64_t v7, v8, v9, v10, v13, v14;
+    void *v11, *v12, *v15, *v16;
 
     v1 = (struct s_143410de0_32 *)sub_1419e6220(a2);
     if (v1 == NULL) {
@@ -69,14 +69,15 @@ void sub_143410de0(struct s_143410de0_0 *a1, uint32_t a2)
     }
     if (v6 != 0) {
         v12 = (void *)v1->f0x20_64;
-        v13 = 0;
+        v13 = (uint64_t)((uint32_t)v6 << 2) * 3;
+        v14 = 0;
         for (;;) {
-            v14 = v12 + v13;
-            v15 = (void *)(v9 + v13);
-            *(uint32_u *)(v15 + 8) = *(uint32_u *)(v14 + 8);
-            *(uint64_u *)v15 = *(uint64_u *)v14;
-            v13 = v13 + 12;
-            if ((uint64_t)((uint32_t)v6 << 2) * 3 == v13) break;
+            v15 = v12 + v14;
+            v16 = (void *)(v9 + v14);
+            *(uint32_u *)(v16 + 8) = *(uint32_u *)(v15 + 8);
+            *(uint64_u *)v16 = *(uint64_u *)v15;
+            v14 = v14 + 12;
+            if (v13 == v14) break;
         }
     }
     return;

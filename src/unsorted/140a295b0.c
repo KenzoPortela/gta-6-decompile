@@ -18,8 +18,7 @@ void sub_140a295b0(struct s_140a295b0_0 *a1, uint32_t a2)
     v1 = a2 == -1 ? *(uint32_u *)&g_149c3a8f4 : a2;
     a1->f0xa_8 = 0;
     sub_144f23a90(v1 * 0x3008 + *(uint64_u *)&g_149c37870, a1);
-    v2 = *(uint32_u *)&g_149c3a900;
-    *(uint32_u *)&g_149c3a900 = v2 + 1;
+    v2 = atomic_add32((uint64_t)&g_149c3a900, 1);
     if (v2 != 0) {
         return;
     }

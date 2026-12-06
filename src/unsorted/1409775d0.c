@@ -9,5 +9,5 @@ void *sub_1409775d0(void *a1)
 
 uint64_t sub_1409775f0(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0x37e23cbc)   != 0 ? (uint64_t)a1 : 0;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x37e23cbc)   != 0 ? (uint64_t)a1 : 0;
 }

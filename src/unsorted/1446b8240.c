@@ -22,7 +22,9 @@ void sub_1446b8240(struct class_1466652d0 *a1)
         v3 = *(ptr_u *)&g_14abb6918;
         v4 = v1 & 0x1ffff;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-        if ((~v5 & v3->f0x30_32) != 0 || (v5 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+        if ((~v5 & v3->f0x30_32) != 0) {
+            v2 = 14;
+        } else if ((v5 & 0x7fe0000) != (v1 & 0xfffe0000)) {
             v2 = 14;
         } else {
             v6 = (void *)v3->f0x0_64;
@@ -31,7 +33,8 @@ void sub_1446b8240(struct class_1466652d0 *a1)
             } else {
                 v7 = (struct s_1446b8240_33 *)sub_144dd7540(*(uint32_u *)(v6 + v4 * v3->f0x8_32 + 156));
                 if (v7 != NULL && v7->f0x4e4_32 == 0x7932c676) {
-                    sub_140ecd880(a1, 5); return;
+                    v2 = 5;
+                    sub_140ecd880(a1, v2); return;
                 }
                 v2 = 5;
             }

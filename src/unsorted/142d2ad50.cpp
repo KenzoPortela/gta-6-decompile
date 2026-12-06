@@ -8,7 +8,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/145946690.h"
 
-void class_1463710d8::vf1()
+struct class_14636aae0 *class_1463710d8::vf1()
 {
     struct class_14636aae0 *v1;
     uint8_t local_28[20];
@@ -20,5 +20,5 @@ void class_1463710d8::vf1()
     if (v1 != NULL) {
         ((struct class_14636aae0 *)(v1))->ctor(local_28);
     }
-    return;
+    return v1;
 }

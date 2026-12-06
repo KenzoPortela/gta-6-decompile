@@ -69,7 +69,7 @@ void sub_140d7b590(struct s_140d7b590_0 *a1, struct s_140d7b590_1 *a2);
 int8_t sub_140d7b640(uint32_t a1);
 int32_t sub_140d7b6f0(struct s_140d7b6f0_0 *a1, struct s_140d7b6f0_1 *a2);
 int8_t sub_140d7b840(void *a1, void *a2, uint32_t a3);
-int8_t sub_140d7b920(struct s_140d7b920_0 *a1);
+void sub_140d7b920(struct s_140d7b920_0 *a1);
 void sub_140d7b940(struct s_140d7b940_0 *a1);
 void sub_140d7b950(struct s_140d7b950_0 *a1, struct s_1450bc1b0_1 *a2);
 

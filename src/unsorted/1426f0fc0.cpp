@@ -33,15 +33,15 @@ void sub_1426f0fc0(struct s_1426f0fc0_0 *a1, struct s_141743130_3 *a2, uint32_t 
     v2 = (void *)(v1 + 16);
     v3 = sub_1450e52e0(v2, 276);
     if ((uint32_t)v3 != 0) {
-        if ((uint32_t)sub_144dc06c0((uint32_t)v3) < 2001) {
+        if ((uint32_t)sub_144dc06c0((uint32_t)v3, 20)   < 2001) {
             return;
         }
     }
     sub_145478af0(v2, 276, *(uint32_u *)&g_14abbef40);
-    v4 = ((struct s_1400016d0_33 *)(*(ptr_u *)&g_14ab56e38));
-    local_68 = *(uint128_t *)(((char *)((void *)v4)) + 112);
+    v4 = *(ptr_u *)&g_14ab56e38;
+    local_68 = *(uint128_t *)((void *)v4 + 112);
     sub_144dc3790(&local_68, &local_48);
-    local_78 = *(uint128_t *)(((char *)((void *)a1)) + 112);
+    local_78 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_78, &local_58);
     v5 = v_fsub32x4(local_58, local_48);
     v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);

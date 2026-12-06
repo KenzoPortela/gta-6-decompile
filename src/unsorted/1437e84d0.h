@@ -106,7 +106,7 @@ void sub_1437e8590(struct s_1437e8590_0 *a1, struct s_1437e8590_1 *a2, float a3)
 int32_t sub_1437e8a20(struct s_1437e8a20_0 *a1);
 int8_t sub_1437e8a30(struct s_1452fbe00_1 *a1, uint32_t a2, void *a3);
 int32_t sub_1437e8c60(struct s_1452fbe00_1 *a1, uint32_t a2);
-uint64_t sub_1437e8e70(struct s_1437e8e70_0 *a1, struct s_1437e8e70_1 *a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8);
+void sub_1437e8e70(struct s_1437e8e70_0 *a1, struct s_1437e8e70_1 *a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8);
 void sub_1437e9360(struct s_1437e9360_0 *a1, uint32_t a2, uint32_t a3);
 void sub_1437e93d0(struct s_1437e93d0_0 *a1, uint32_t a2, void *a3, struct s_1437e93d0_3 *a4, uint32_t a5);
 void *sub_1437e9690(struct s_1437e9690_0 *a1, uint32_t a2);

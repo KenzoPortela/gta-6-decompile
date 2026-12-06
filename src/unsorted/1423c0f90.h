@@ -6,9 +6,9 @@ extern "C" {
 
 extern uint32_t g_146884210;
 
-void class_1461c9bc0__vf7(uint64_t a1, void *a2);
+int8_t class_1461c9bc0__vf7(uint64_t a1, void *a2);
 void sub_1423c0fd0(void *a1);
-void class_1461c9bc0__vf8(uint64_t a1, void *a2);
+void *class_1461c9bc0__vf8(uint64_t a1, void *a2);
 
 #ifdef __cplusplus
 }

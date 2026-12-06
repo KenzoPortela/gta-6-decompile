@@ -6,14 +6,14 @@
 #include "unsorted/144e98420.h"
 #include "unsorted/144ed1440.h"
 
-void sub_140070d00(struct s_140070d00_0 *a1)
+uint64_t sub_140070d00(struct s_140070d00_0 *a1)
 {
-    struct s_140070d00_32 *v1;
-    uint64_t v2, v8, v11;
+    struct s_140070d00_32 *v1, *v6;
+    uint64_t v2, v8, v11, v12;
     void *v3;
     struct s_140070d00_34 *v4;
     struct s_140070d00_35 *v5;
-    uint32_t v6, v7, v9;
+    uint32_t v7, v9;
     bool v10;
 
     a1->f0xc56_8 = a1->f0xc56_8 & 0xfe;
@@ -30,7 +30,7 @@ void sub_140070d00(struct s_140070d00_0 *a1)
                     v5 = (struct s_140070d00_35 *)v4->f0x90_64;
                     if (v5 == NULL) goto continue_b5;
                     if ((uint8_t)sub_144de57e0(v5->f0x370_64, v5->f0x378_16, 5) == 0) goto continue_b5;
-                    if ((uint32_t)VCALL(v4, 5)(v4)   != 0) {
+                    if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 5))(v4)   != 0) {
                         a1->f0xc56_8 = a1->f0xc56_8 | 1;
                         goto L_b12;
                     }
@@ -42,22 +42,22 @@ void sub_140070d00(struct s_140070d00_0 *a1)
         }
     }
 L_b12:
-    if ((*(uint8_t *)(a1->f0x0_64 + 91) & 2) == 0) {
-        return;
+    v6 = (struct s_140070d00_32 *)a1->f0x0_64;
+    if ((v6->f0x5b_8 & 2) == 0) {
+        return (uint64_t)v6;
     }
-    v6 = (uint32_t)sub_144e98420(a1);
-    if (v6 == 0) {
-        return;
+    v6 = (struct s_140070d00_32 *)sub_144e98420(a1);
+    if ((uint32_t)(uint64_t)v6 == 0) {
+        return (uint64_t)v6;
     }
     v7 = *(uint32_u *)&g_149df2490;
     v8 = *(uint32_u *)&g_149df2494;
     for (;;) {
         if ((uint32_t)v8 == v7) {
-            return;
+            return v8;
         }
-        v9 = *(uint32_u *)&g_149df2494;
+        v9 = atomic_cas32((uint64_t)&g_149df2494, (uint32_t)v8, (uint32_t)(v8 + 1));
         v10 = (uint32_t)v8 == v9;
-        *(uint32_u *)&g_149df2494 = v10 ? (uint32_t)(v8 + 1) : v9;
         v11 = v10 ? v8 : (uint64_t)v9;
         if ((uint32_t)v8 != v9) {
             v8 = v11;
@@ -65,6 +65,7 @@ L_b12:
             break;
         }
     }
-    *(uint32_u *)(g_149df2498 + ((uint64_t)(uint32_t)v11 << 2)) = v6;
-    return;
+    v12 = (uint32_t)v11;
+    *(uint32_u *)(g_149df2498 + (v12 << 2)) = (uint32_t)(uint64_t)v6;
+    return v12;
 }

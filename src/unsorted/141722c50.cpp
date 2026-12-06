@@ -87,7 +87,7 @@ L_b12:
         *(ptr_u *)&local_40[16] = (void *)sub_1408d04c0;
         *(ptr_u *)&local_50[8] = a3;
         *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-        v2 = ((uint64_t)(sub_1402e5b80(6, ((struct s_140007b80_0 *)(local_40)))));
+        v2 = sub_1402e5b80(6, local_40);
     }
     return v2;
 }

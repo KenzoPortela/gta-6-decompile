@@ -21,13 +21,13 @@
 float sub_1408b7e10(struct s_1408b7e10_0 *a1)
 {
     struct s_1402eb370_0 *v1;
-    uint64_t v2, v3, v11, v24;
+    uint64_t v2, v3, v11, v14, v25;
     struct s_1408b7e10_32 *v4;
-    uint8_t v5, v6, v9, v10, v19, v20, v22;
+    uint8_t v5, v6, v9, v10, v20, v21, v23;
     bool v7, v8, v13;
     void *v12;
-    float v14, v15, v16, v17, v18, v21, v25, v26;
-    uint128_t v23;
+    float v15, v16, v17, v18, v19, v22, v26, v27;
+    uint128_t v24;
 
     v1 = (struct s_1402eb370_0 *)sub_145389130();
     if (a1->f0x501_8 != 1) {
@@ -47,68 +47,69 @@ float sub_1408b7e10(struct s_1408b7e10_0 *a1)
         v11 = sub_1408b81f0();
         v12 = (void *)a1->f0x498_64;
         v13 = (uint8_t)v3 != 0;
+        v14 = v13 ? (uint64_t)(((uint32_t)v6 ^ 1) << 2) : 0;
         if ((uint8_t)v2 != 0) {
-            v14 = *(float_u *)(v12 + 48);
-        } else {
-            v14 = 1.0f;
-        }
-        if (v7) {
-            v15 = *(float_u *)(v12 + 52);
+            v15 = *(float_u *)(v12 + 48);
         } else {
             v15 = 1.0f;
         }
-        v16 = *(float_u *)(v12 + (v13 ? (uint64_t)(((uint32_t)v6 ^ 1) << 2) : 0));
-        v17 = a1->f0x4a4_f32;
-        v18 = a1->f0x4a0_f32;
-        v19 = a1->f0x411_8;
-        v20 = v7 & v8;
-        if (v19 != 0) {
-            if ((~v20 & (v19 != 1)) != 0) {
+        if (v7) {
+            v16 = *(float_u *)(v12 + 52);
+        } else {
+            v16 = 1.0f;
+        }
+        v17 = *(float_u *)(v12 + v14);
+        v18 = a1->f0x4a4_f32;
+        v19 = a1->f0x4a0_f32;
+        v20 = a1->f0x411_8;
+        v21 = v7 & v8;
+        if (v20 != 0) {
+            if ((~v21 & (v20 != 1)) != 0) {
                 if (v8) {
-                    v21 = 1.0f;
+                    v22 = 1.0f;
                 } else {
-                    v21 = *(float_u *)(v12 + 44);
+                    v22 = *(float_u *)(v12 + 44);
                 }
             } else {
-                v22 = a1->f0x489_8;
-                if (v22 == 1) {
-                    v21 = a1->f0xa4_f32;
-                } else if (v22 != 2) {
-                    if (v22 != 0) {
-                        v21 = 1.0f;
+                v23 = a1->f0x489_8;
+                if (v23 == 1) {
+                    v22 = a1->f0xa4_f32;
+                } else if (v23 != 2) {
+                    if (v23 != 0) {
+                        v22 = 1.0f;
                     } else {
-                        v21 = a1->f0xa0_f32;
+                        v22 = a1->f0xa0_f32;
                     }
                 } else {
-                    v21 = a1->f0xa8_f32;
+                    v22 = a1->f0xa8_f32;
                 }
             }
         } else {
-            v23 = sub_1408b8240();
-            v21 = *(float_u *)(v12 + ((uint64_t)!(as_f32((uint32_t)v23) >= a1->f0x98_f32) << 2) + 20);
+            v24 = sub_1408b8240();
+            v22 = *(float_u *)(v12 + ((uint64_t)!(as_f32((uint32_t)v24) >= a1->f0x98_f32) << 2) + 20);
         }
         if (v10 != 0) {
             if ((uint8_t)v2 == 0) {
-                v24 = (uint32_t)v20 << 4;
-                v25 = *(float_u *)(v12 + (v13 ? v24 + 16 : v24 | 0xc));
+                v25 = (uint32_t)v21 << 4;
+                v26 = *(float_u *)(v12 + (v13 ? v25 + 16 : v25 | 0xc));
                 if ((uint8_t)v11 == 0) {
-                    v26 = 1.0f;
+                    v27 = 1.0f;
                 } else {
-                    v25 = v25 * *(float_u *)(v12 + 8);
-                    v26 = 1.0f;
+                    v26 = v26 * *(float_u *)(v12 + 8);
+                    v27 = 1.0f;
                 }
             } else {
-                v25 = 1.0f;
                 v26 = 1.0f;
+                v27 = 1.0f;
             }
         } else if (v9 != 0) {
-            v25 = 1.0f;
-            v26 = *(float_u *)(v12 + ((uint64_t)((uint8_t)v3 ^ 1) << 2) + 56);
-        } else {
-            v25 = 1.0f;
             v26 = 1.0f;
+            v27 = *(float_u *)(v12 + ((uint64_t)((uint8_t)v3 ^ 1) << 2) + 56);
+        } else {
+            v26 = 1.0f;
+            v27 = 1.0f;
         }
-        return v16 * v14 * (v18 * (v17 * v15)) * v26 * (v21 * v25);
+        return v17 * v15 * (v19 * (v18 * v16)) * v27 * (v22 * v26);
     }
     if (v1 != NULL) {
         return sub_1422c6560(a1, v1);

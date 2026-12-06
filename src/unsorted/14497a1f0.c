@@ -9,7 +9,6 @@
 #include "unsorted/140092e40.h"
 #include "unsorted/14010a790.h"
 #include "unsorted/1401b3540.h"
-#include "unsorted/1401ea720.h"
 #include "unsorted/1401ef860.h"
 #include "unsorted/1408c64a0.h"
 #include "unsorted/142b98300.h"
@@ -82,7 +81,7 @@ int32_t sub_14497a1f0(struct s_1401ef860_0 *a1, struct s_1401b3800_1 *a2, struct
             v2 = __clobbered_rcx;
             return (v2 & 0xffffffffffffff00) | ((v1 != NULL) & (uint8_t)0);
         }
-        ((int8_t (*)(FD_ANYARGS))sub_144375db0)(a2, v11->f0x30_64,   &v5);
+        sub_144375db0(a2, v11->f0x30_64,   &v5);
         v2 = __clobbered_rcx;
         return (v2 & 0xffffffffffffff00) | ((v1 != NULL) & (uint8_t)((v5 & 0xffffffffffffff00) | 1));
     }

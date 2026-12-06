@@ -17,9 +17,9 @@ struct class_146324e50 *class_146324e50::ctor()
     v256_t v1;
 
     v1 = *(v256_t *)&g_14615af80;
-    this->vt = ((struct class_146324e50_vtbl *)((void *)&g_146324e50));
-    *(uint64_u *)(((char *)((void *)this)) + 16) = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 24) = 0x3f800000;
-    *(v256_u *)(((char *)((void *)this)) + 32) = v1;
+    this->vt = (void *)&g_146324e50;
+    *(uint64_u *)((void *)this + 16) = 0;
+    *(uint64_u *)((void *)this + 24) = 0x3f800000;
+    *(v256_u *)((void *)this + 32) = v1;
     return this;
 }

@@ -39,6 +39,7 @@ void sub_1419ba840(struct class_146663950 *a1)
     bool v5, v6, v11, v15;
     uint8_t v19;
     struct s_143851f80_1 *v21;
+    void *v22;
 
     v1 = a1->f0x10_64 + 156;
     v2 = *(uint32_u *)v1;
@@ -145,7 +146,8 @@ L_b7:
         }
     }
     if (v3->f0x578_64 == 0) {
-        sub_14167c8c0((void *)v3 + 1232, sub_1450fb340(a1->f0x140_32));
+        v22 = (void *)v3 + 1232;
+        sub_14167c8c0(v22, sub_1450fb340(a1->f0x140_32));
     }
     sub_1419bacb0(a1, v9);
     v3->f0x3d_8 = v3->f0x3d_8 | 8;

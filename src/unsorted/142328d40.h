@@ -39,7 +39,7 @@ extern uint8_t g_14686a90c[];
 extern uint8_t g_14686a910[];
 extern uint8_t g_14686a914[];
 
-void sub_142328d40(void);
+struct class_1461ba770 *sub_142328d40(void);
 void sub_142328d70(uint64_t a1, struct class_1461ba770 *a2);
 int8_t class_1461ba770__vf0(uint64_t a1, void *a2);
 void *class_1461ba770__vf1(uint64_t a1, void *a2);

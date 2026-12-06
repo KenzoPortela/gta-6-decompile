@@ -3,7 +3,7 @@
 #include "unsorted/14315fad0.h"
 #include "unsorted/140014c20.h"
 #include "unsorted/14023cba0.h"
-#include "unsorted/1407b2b00.h"
+#include "unsorted/140521ee0.h"
 #include "unsorted/14315f9c0.h"
 #include "unsorted/144892100.h"
 #include "unsorted/144eda870.h"
@@ -43,7 +43,7 @@ int32_t sub_14315fad0(struct s_14315fad0_0 *a1, uint64_t a2, uint32_t a3)
         sub_1402499a0(v1, &local_30, a3, 1, 0);
         v2 = (struct s_14315fad0_33 *)local_30;
         if (v2 != NULL) {
-            if ((uint32_t)VCALL(v2, 6)(v2)   == 2) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 2) {
                 v2->f0x100_8 = 1;
                 v3 = sub_144892100(v2->f0x4f8_32, v2->f0x500_64, a2);
                 sub_1452ec1a0(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);

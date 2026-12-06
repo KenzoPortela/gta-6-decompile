@@ -38,12 +38,12 @@ void sub_141f67680(void)
         sub_140075140();
         return;
     }
-    v4 = v2;
+    v4 = (v3 & 0xffffffe0) + v2;
     v5 = *(uint32_u *)&g_1471be5c0;
     v6 = *(uint32_u *)&g_1471be5c4;
     do {
-        if (*(uint32_u *)(v4 + 8) == 0) {
-            v7 = popcnt64(*(uint64_u *)v4);
+        if (*(uint32_u *)(v2 + 8) == 0) {
+            v7 = popcnt64(*(uint64_u *)v2);
             v8 = v5 + 1;
             *(uint32_u *)&g_1471be5c0 = v8;
             v9 = v6 + v7;
@@ -51,8 +51,8 @@ void sub_141f67680(void)
             v5 = v8;
             v6 = v9;
         }
-        v4 = v4 + 32;
-    } while (v4 < (v3 & 0xffffffe0) + v2);
+        v2 = v2 + 32;
+    } while (v2 < v4);
     sub_140075140();
     return;
 }

@@ -12,5 +12,5 @@ uint64_t class_14631faf0::vf1()
     if (v1 == NULL) {
         return 0;
     }
-    return sub_145213ab0(((struct class_14631d910 *)(v1->f0x1a8_64)));
+    return sub_145213ab0(v1->f0x1a8_64);
 }

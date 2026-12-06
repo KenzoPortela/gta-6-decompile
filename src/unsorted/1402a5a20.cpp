@@ -6,6 +6,6 @@ int8_t class_1463a0140::vf16()
 {
     bool v1;
 
-    v1 = (uint32_t)this->vt->vf4__purecall(this)   != 0;
+    v1 = ((uint32_t (*)(FD_ANYARGS))this->vt->vf4__purecall)(this)   != 0;
     return v1;
 }

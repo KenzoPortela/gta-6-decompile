@@ -6,15 +6,17 @@
 #include "unsorted/145268620.h"
 #include "unsorted/145a832d0.h"
 
-void sub_145a83290(void *a1)
+uint64_t sub_145a83290(void *a1)
 {
     struct s_145a83290_32 *v1;
+    uint64_t v2;
 
     v1 = *(ptr_u *)a1;
     v1->f0x12bc_8 = 1;
     sub_145a832d0(v1);
-    if ((uint32_t)sub_145268620() > 3) {
-        return;
+    v2 = sub_145268620();
+    if ((uint32_t)v2 > 3) {
+        return v2;
     }
-    sub_141d0a6c0(v1, 0); return;
+    return sub_141d0a6c0(v1, 0);
 }

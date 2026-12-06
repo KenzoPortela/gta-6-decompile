@@ -43,14 +43,14 @@ extern const uint8_t g_1461ccfe0[];
 extern const uint8_t g_1461cd010[];
 extern const uint8_t g_1461cd030[];
 
-void sub_142384ea0(void);
+struct class_1461cd030 *sub_142384ea0(void);
 void sub_142384f10(uint64_t a1, struct class_1461cd030 *a2);
-void sub_142384f60(uint64_t a1, struct class_1461cca80 *a2);
-void sub_142384f70(void *a1, uint32_t a2);
-void sub_142384fb0(void *a1, uint32_t a2);
+uint64_t sub_142384f60(uint64_t a1, struct class_1461cca80 *a2);
+struct class_1461cca80 *sub_142384f70(void *a1, uint32_t a2);
+struct class_1461cca80 *sub_142384fb0(void *a1, uint32_t a2);
 struct class_1461cca80 *sub_142384ff0(struct class_1461cca80 *a1, uint32_t a2);
 void *class_1461cd030__vf10(uint64_t a1, void *a2);
-void sub_142385030(void);
+struct class_1461ccf80 *sub_142385030(void);
 void sub_1423850a0(uint64_t a1, struct class_1461ccf80 *a2);
 
 #ifdef __cplusplus

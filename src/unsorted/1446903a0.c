@@ -64,7 +64,7 @@ int32_t sub_1446903a0(struct class_14665a4f0 *a1)
     if (v7 == NULL) {
         return 0;
     }
-    if ((uint8_t)sub_144ebbed0(v7) != 0) {
+    if ((uint8_t)sub_144ebbed0(v7, 1)   != 0) {
         return 0;
     }
     sub_144ff9ee0(sub_145311de0(a1), &local_58, 0);

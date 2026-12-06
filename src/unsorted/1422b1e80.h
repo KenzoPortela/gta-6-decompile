@@ -39,7 +39,7 @@ struct class_14619c010 {
         struct __attribute__((packed)) { uint8_t _at_class_14619c180_base[1152]; struct class_14619c180 class_14619c180_base; };
     };
 #ifdef __cplusplus
-struct class_14619c010 * ctor(struct s_14006be10_32 *a2); struct class_14619c010 * deleting_dtor(uint32_t a2); void vf17();
+struct class_14619c010 * ctor(struct s_14006be10_32 *a2); struct class_14619c010 * deleting_dtor(uint32_t a2); struct s_140147100_32 * vf17();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14619c010) == 1536, "");

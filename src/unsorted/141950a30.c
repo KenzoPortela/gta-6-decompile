@@ -20,7 +20,7 @@ int8_t sub_141950a30(struct s_141950a30_0 *a1)
     struct s_141950a30_35 *v13;
     struct s_141950a30_34 *v26;
     struct s_141950a30_32 *v37;
-    uint16_t v45;
+    uint16_t v45, v47;
 
     v1 = *(uint32_u *)&g_1499d1f04;
     if (v1 > 255) {
@@ -139,7 +139,7 @@ int8_t sub_141950a30(struct s_141950a30_0 *a1)
     *(uint16_u *)(g_1499d200c + v44) = v45;
     if (v45 < 8964) {
         v46 = ((uint64_t)v45 << 1) + (uint64_t)g_149e4a210;
-        *(uint16_u *)v46 = *(uint16_u *)v46 + 1;
+        v47 = atomic_add16(v46, 1);
     }
     memcpy((void *)&g_1499d2010 + v44, (void *)a1 + 256, 324);
     return 1;

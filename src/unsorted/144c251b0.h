@@ -8,7 +8,7 @@ extern "C" {
 #define s_144c251b0_2 s_141d192a0_36
 #define s_144c251b0_33 s_14000b5b0_32
 #define s_144c251b0_35 s_140060340_1
-#define s_144c251b0_36 s_14006bd80_33
+#define s_144c251b0_36 s_140036d30_32
 
 struct s_144c251b0_0 {
     uint8_t _pad_0x0[8];

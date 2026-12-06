@@ -37,9 +37,8 @@ int32_t sub_14559d7b0(struct s_14559d7b0_0 *a1, void *a2, void *a3, uint32_t a4,
                         v10 = (struct s_14559d7b0_34 *)v9->f0x8_64;
                         if (v10->f0x8_16 != 0 || a4 - v10->f0x0_32 < a1->f0x5e58_32) goto continue_b11;
                         v11 = a1->f0x12d0_64 + v6 + 8;
-                        v12 = *(uint32_u *)v11;
+                        v12 = atomic_cas32(v11, 0, 1);
                         v13 = v12 == 0;
-                        *(uint32_u *)v11 = v13 ? 1 : v12;
                         if ((uint32_t)(v13 ? 0 : (uint64_t)v12) == 1) {
                             v14 = 8;
                             for (;;) {
@@ -50,11 +49,10 @@ int32_t sub_14559d7b0(struct s_14559d7b0_0 *a1, void *a2, void *a3, uint32_t a4,
                                     v15 = v15 + 1;
                                     local_70 = v15;
                                 }
-                                v16 = *(uint32_u *)v11;
+                                v16 = atomic_cas32(v11, 0, 1);
                                 v17 = v16 == 0;
-                                *(uint32_u *)v11 = v17 ? 1 : v16;
-                                if ((uint32_t)(v17 ? 0 : (uint64_t)v16) != 1) break;
                                 v14 = shl32(v14, (uint8_t)(v14 < 1024));
+                                if ((uint32_t)(v17 ? 0 : (uint64_t)v16) != 1) break;
                             }
                         }
                         if (*(uint16_u *)(v9->f0x8_64 + 8) == 0) break;

@@ -6,13 +6,13 @@
 
 void class_1463069d0::vf18()
 {
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 16)), ((uint64_t)(&g_147bbd040)));
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 80)), ((uint64_t)(&g_147bbd060)));
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 144)), ((uint64_t)(&g_147bbd080)));
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 208)), ((uint64_t)(&g_147bbd0a0)));
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 272)), ((uint64_t)(&g_147bbd0c0)));
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 336)), ((uint64_t)(&g_147bbd0e0)));
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 400)), ((uint64_t)(&g_147bbd100)));
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 464)), ((uint64_t)(&g_147bbd120)));
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 528)), ((uint64_t)(&g_147bbd140))); return;
+    sub_145098bb0((void *)this + 16, &g_147bbd040);
+    sub_145098bb0((void *)this + 80, &g_147bbd060);
+    sub_145098bb0((void *)this + 144, &g_147bbd080);
+    sub_145098bb0((void *)this + 208, &g_147bbd0a0);
+    sub_145098bb0((void *)this + 272, &g_147bbd0c0);
+    sub_145098bb0((void *)this + 336, &g_147bbd0e0);
+    sub_145098bb0((void *)this + 400, &g_147bbd100);
+    sub_145098bb0((void *)this + 464, &g_147bbd120);
+    sub_145098bb0((void *)this + 528, &g_147bbd140); return;
 }

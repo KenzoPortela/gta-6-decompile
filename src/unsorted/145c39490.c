@@ -72,7 +72,7 @@ void sub_145c396d0(void)
     v1 = (struct s_145c396d0_32 *)sub_141adcc20("water_river_flow_tile_cache", 0);
     *(ptr_u *)&g_147b9a840 = v1;
     *(uint8_t *)&g_1469483c2 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v1->f0xcf8_16, 0xefb624e8);
-    *(uint16_u *)&g_147b9a848 = (uint16_t)sub_1408e8930(0x6fb33072, 1);
+    *(uint16_u *)&g_147b9a848 = (uint16_t)sub_1408e8930(0x6fb33072, 1, 232);
     *(uint16_u *)&g_147b9a84a = (uint16_t)sub_1408e8930(0x9c250ffc, 3);
     return;
 }

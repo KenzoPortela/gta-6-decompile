@@ -12,8 +12,10 @@ void sub_140018ce0(void *a1)
         return;
     }
     v1 = *(uint64_u *)&g_149e47720;
-    if (v1 <= (uint64_t)a1 && v1 + *(uint32_u *)&g_149e47728 * 0x5000 > (uint64_t)a1) {
-        sub_144770b90(a1); return;
+    if (v1 <= (uint64_t)a1) {
+        if (v1 + *(uint32_u *)&g_149e47728 * 0x5000 > (uint64_t)a1) {
+            sub_144770b90(a1); return;
+        }
     }
     v2 = *(uint64_u *)&g_149e47980;
     if (v2 != 0) {

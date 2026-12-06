@@ -3,7 +3,7 @@
 #include "unsorted/14572cf90.h"
 #include "unsorted/1408e8b70.h"
 
-void class_14639b1f0::vf1()
+uint64_t class_14639b1f0::vf1()
 {
     void *v1;
 
@@ -11,5 +11,5 @@ void class_14639b1f0::vf1()
     if (v1 != NULL) {
         VCALL(v1, 1)(v1);
     }
-    this->vt->vf57__purecall(this, this->f0x18_8); return;
+    return this->vt->vf57__purecall(this, this->f0x18_8);
 }

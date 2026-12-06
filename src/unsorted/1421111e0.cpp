@@ -4,18 +4,20 @@
 #include "unsorted/14003a6f0.h"
 #include "unsorted/140138e50.h"
 
-void class_14668baa0::vf21(void *a2)
+uint64_t class_14668baa0::vf21(void *a2)
 {
-    uint64_t v1;
-    uint128_t v2;
+    uint64_t v1, v2;
+    uint128_t v3;
 
-    if ((uint32_t)this->vt->vf7(this)   != 0) {
-        v1 = 0;
+    v1 = this->vt->vf7(this);
+    if ((uint32_t)v1 != 0) {
+        v2 = 0;
         do {
-            ((uint64_t (*)(FD_ANYARGS))sub_14003a6f0)(this, (uint32_t)v1,   &v2);
-            *(uint32_u *)(*(uint64_u *)a2 + (v1 << 2)) = v2;
-            v1 = v1 + 1;
-        } while (v1 < (uint32_t)this->vt->vf7(this));
+            sub_14003a6f0(this, (uint32_t)v2,   &v3);
+            *(uint32_u *)(*(uint64_u *)a2 + (v2 << 2)) = v3;
+            v2 = v2 + 1;
+            v1 = ((uint32_t (*)(FD_ANYARGS))this->vt->vf7)(this);
+        } while (v2 < v1);
     }
-    return;
+    return v1;
 }

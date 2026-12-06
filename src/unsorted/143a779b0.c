@@ -5,7 +5,7 @@
 #include "unsorted/141f8a570.h"
 #include "unsorted/143a76f90.h"
 
-void sub_143a779b0(struct s_143a779b0_0 *a1, int32_t a2, uint64_t a3, uint128_t a4)
+int32_t sub_143a779b0(struct s_143a779b0_0 *a1, int32_t a2, uint64_t a3, uint128_t a4)
 {
     uint128_t ymm3h;
     struct s_143a779b0_32 *v1;
@@ -13,9 +13,9 @@ void sub_143a779b0(struct s_143a779b0_0 *a1, int32_t a2, uint64_t a3, uint128_t 
     int32_t v3, v8, v9;
     struct s_141f8a570_0 *v5, *v7;
     void *v10;
-    v256_t v11, v13, v15;
-    uint64_t v12, v14;
-    uint128_t v16, v17;
+    v256_t v11, v14, v15, v17;
+    uint64_t v12, v13, v16;
+    uint128_t v18, v19;
 
     v1 = (struct s_143a779b0_32 *)a1->f0x90_64;
     v2 = a2;
@@ -42,15 +42,17 @@ void sub_143a779b0(struct s_143a779b0_0 *a1, int32_t a2, uint64_t a3, uint128_t 
         v10 = (void *)a1 + (v2 << 3) + 160;
         v11 = concat256_128(ymm3h, a4);
         v12 = ~v2 + v8;
-        v13 = zext256_64(v12 - 1);
-        v14 = 0;
+        v13 = (v12 + 3) & 0xfffffffffffffffc;
+        v14 = zext256_64(v12 - 1);
+        v15 = xor256(v_shuffle64x4(v14, v14, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
+        v16 = 0;
         do {
-            v15 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v14), zext256_64(v14), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), xor256(v_shuffle64x4(v13, v13, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000))), v_eq32x8(v11, v11));
-            __unknown("unlifted vpmaskmovq mem=read",   v10,   v14,   trunc128_256(v15),   extract128_256(v15, 128),   &v16,   &v17);
-            __unknown("unlifted vpmaskmovq mem=rw",   v10,   v14,   trunc128_256(v15),   v17,   extract128_256(v15, 128),   v16);
-            v14 = v14 + 4;
-        } while (((v12 + 3) & 0xfffffffffffffffc) != v14);
+            v17 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v16), zext256_64(v16), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v15), v_eq32x8(v11, v11));
+            __unknown("unlifted vpmaskmovq mem=read",   v10,   v16,   trunc128_256(v17),   extract128_256(v17, 128),   &v18,   &v19);
+            __unknown("unlifted vpmaskmovq mem=rw",   v10,   v16,   trunc128_256(v17),   v19,   extract128_256(v17, 128),   v18);
+            v16 = v16 + 4;
+        } while (v13 != v16);
     }
     a1->f0x498_32 = v9;
-    return;
+    return v9;
 }

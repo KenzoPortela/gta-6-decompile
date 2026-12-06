@@ -63,12 +63,11 @@ int32_t sub_143770230(struct s_143770230_0 *a1, struct s_143770230_1 *a2, int32_
             }
         }
         v12 = v8 + 1;
+        rbp = (rbp & 0xffffffffffffff00) | v12;
         a1->f0x1_8 = v12;
         sub_1458549d0(v9->f0x20_64, v9->f0x30_8, a2->f0x9c_32, v12);
         v13 = (struct s_143770230_32 *)a1->f0xd0_64;
-        if (v13->f0x30_8 != 3) {
-            rbp = (rbp & 0xffffffffffffff00) | v12;
-        } else {
+        if (v13->f0x30_8 == 3) {
             v14 = v13->f0x9c_32;
             v15 = sub_1450dbe50(v14);
             if (v15 == 0) {

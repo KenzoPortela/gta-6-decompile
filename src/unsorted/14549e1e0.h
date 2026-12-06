@@ -65,7 +65,7 @@ struct s_14549e5f0_1;
 struct s_14156b060_32;
 struct s_14549eba0_0;
 
-uint64_t sub_14549e1e0(struct s_14549e1e0_0 *a1, struct s_14549e1e0_1 *a2, struct s_14549e1e0_2 *a3, struct s_140c34390_2 *a4, uint64_t a5, uint8_t a6, uint64_t a7, uint32_t a8);
+void sub_14549e1e0(struct s_14549e1e0_0 *a1, struct s_14549e1e0_1 *a2, struct s_14549e1e0_2 *a3, struct s_140c34390_2 *a4, uint64_t a5, uint8_t a6, uint64_t a7, uint32_t a8);
 int8_t sub_14549e5f0(struct s_14549e5f0_0 *a1, struct s_14549e5f0_1 *a2, struct s_14549e5f0_2 *a3);
 float sub_14549eba0(struct s_14549eba0_0 *a1);
 

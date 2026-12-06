@@ -11,10 +11,10 @@
 void sub_14555b0f0(uint32_t a1)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v13, v14, v16, v17;
-    uint32_t v12, v18, v20, v23, v25;
-    uint8_t v15, v21;
-    int32_t v19, v22;
-    bool v24;
+    uint32_t v12, v18, v19, v21, v24, v26;
+    uint8_t v15, v22;
+    int32_t v20, v23;
+    bool v25;
 
     v1 = a1;
     v2 = v1 << 3;
@@ -60,24 +60,25 @@ void sub_14555b0f0(uint32_t a1)
     } while (v11 != 6);
     v17 = 0;
     do {
-        v18 = 0;
+        v18 = (uint32_t)v17 | 0x100;
         v19 = 0;
-        v20 = 0xffffffff;
+        v20 = 0;
+        v21 = 0xffffffff;
         do {
-            v21 = (uint8_t)v18 & 0x1f;
-            v22 = ctz32(lshr32((uint32_t)v17 | 0x100, v21));
-            if (v22 == 0) {
-                v23 = ctz32(~lshr32((uint32_t)v17, v21));
+            v22 = (uint8_t)v19 & 0x1f;
+            v23 = ctz32(lshr32(v18, v22));
+            if (v23 == 0) {
+                v24 = ctz32(~lshr32((uint32_t)v17, v22));
             } else {
-                v24 = v22 > v19;
-                v23 = v22;
-                v19 = v24 ? v22 : v19;
-                v20 = v24 ? v18 : v20;
+                v25 = v23 > v20;
+                v24 = v23;
+                v20 = v25 ? v23 : v20;
+                v21 = v25 ? v19 : v21;
             }
-            v25 = v18 + v23;
-            v18 = v25;
-        } while (v18 < 8);
-        *(uint8_t *)(g_1471bfbc0 + v17) = v19 | (v20 << 4);
+            v26 = v19 + v24;
+            v19 = v26;
+        } while (v19 < 8);
+        *(uint8_t *)(g_1471bfbc0 + v17) = v20 | (v21 << 4);
         v17 = v17 + 1;
     } while (v17 != 255);
     *(v256_u *)&g_1471bfb7c = v256(0x1fffff001fffff, 0x1fffff001fffff, 0x1fffff001fffff, 0x1fffff001fffff);

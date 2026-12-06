@@ -36,7 +36,7 @@ void sub_142bcc420(uint32_t a1)
         v3 = v4;
     }
     *(uint64_u *)v2 = v3->f0x10_64;
-    sub_144d9c130(v3);
+    sub_144d9c130(v3, 24);
     *(uint32_u *)&g_147bdf768 = *(uint32_u *)&g_147bdf768 - 1;
     return;
 }

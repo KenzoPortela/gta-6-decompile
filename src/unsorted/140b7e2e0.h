@@ -495,7 +495,7 @@ struct s_140b7f2a0_3;
 void sub_140b7e2e0(struct s_140b7e2e0_0 *a1, struct s_140b7e2e0_1 *a2);
 uint64_t sub_140b7ea40(struct s_140b7ea40_0 *a1, struct s_140b7f2a0_3 *a2);
 void sub_140b7eda0(struct s_140b7eda0_0 *a1);
-int8_t sub_140b7f2a0(void *a1, uint64_t a2, uint8_t a3, struct s_140b7f2a0_3 *a4, uint64_t a5, uint64_t a6, uint64_t a7);
+void sub_140b7f2a0(void *a1, uint64_t a2, uint8_t a3, struct s_140b7f2a0_3 *a4, uint64_t a5, uint64_t a6, uint64_t a7);
 
 #ifdef __cplusplus
 }

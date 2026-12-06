@@ -9,6 +9,6 @@ void class_1463ada60::vf1(struct s_140163360_0 *a2)
 {
     uint64_t v1;
 
-    v1 = sub_1406b9120(a2, ((char *)((void *)this)) + 12, 0);
-    sub_1417ab090(a2, ((char *)((void *)this)) + 8, (uint32_t)v1); return;
+    v1 = sub_1406b9120(a2, (void *)this + 12, 0);
+    sub_1417ab090(a2, (void *)this + 8, (uint32_t)v1); return;
 }

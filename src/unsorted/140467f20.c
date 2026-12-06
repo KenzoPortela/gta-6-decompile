@@ -8,7 +8,7 @@ void *sub_140467f20(struct s_140467f20_0 *a1, int32_t a2)
 {
     void *v1;
 
-    if (__builtin_expect(!!(a1 == NULL), 1)) {
+    if (a1 == NULL) {
         v1 = (void *)&g_14678d1bb;
     } else if (a2 < 0) {
         v1 = (void *)&g_14678d1bb;

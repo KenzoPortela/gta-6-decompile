@@ -33,8 +33,8 @@ struct s_140612720_0;
 __regs_t sub_1414a5a80(struct s_1414a5ad0_0 *a1, struct s_1414a5a80_1 *a2);
 void sub_1414a5ad0(struct s_1414a5ad0_0 *a1);
 void sub_1414a5ae0(struct s_1414a5ae0_0 *a1, uint8_t a2);
-int32_t sub_1414a5b30(struct s_1414a5b30_0 *a1);
-float sub_1414a5b70(struct s_1414a5b70_0 *a1);
+void sub_1414a5b30(struct s_1414a5b30_0 *a1);
+void sub_1414a5b70(struct s_1414a5b70_0 *a1);
 
 #ifdef __cplusplus
 }

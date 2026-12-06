@@ -6,13 +6,13 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_14435b620(void)
+void *sub_14435b620(void)
 {
-    uint64_t v1;
+    void *v1;
 
-    v1 = sub_144d9c160(128);
-    if (v1 == 0) {
-        return;
+    v1 = (void *)sub_144d9c160(128, 16);
+    if (v1 == NULL) {
+        return v1;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -21,5 +21,5 @@ void sub_14435b620(void)
         *(uint32_u *)v1 = 0;
     }
     sub_140553550(v1 + 16);
-    return;
+    return v1;
 }

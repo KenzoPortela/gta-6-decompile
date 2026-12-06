@@ -13,13 +13,16 @@
 int8_t class_146597c20::vf1(struct s_1413363b0_1 *a2, uint32_t a3, uint32_t a4)
 {
     struct class_146597c20 *self = this;
-    void *v1, *v27, *v29, *v33;
+    void *v1;
     uint64_t v2, v3, v4, v5, v8, v10, v12, v17, v19, v20, v21, v22, v23, v24, v25, v26, v28, v30, v31,
         v32, v34, v35, v37, v38, v39, v40, v41;
     uint8_t v6, v9, v11;
     uint32_t v7, v15, v16, v18, v42, v43;
     struct s_1413363b0_32 *v13;
     uint128_t v14;
+    struct class_14663bde0 *v27;
+    struct class_14663bde0 *v29;
+    struct class_14663bde0 *v33;
     v256_t v36;
     uint32_t local_d4;
     uint32_t local_d0;
@@ -30,8 +33,8 @@ int8_t class_146597c20::vf1(struct s_1413363b0_1 *a2, uint32_t a3, uint32_t a4)
     v2 = a4;
     if (a4 > 4) {
         v3 = VTCALL(v1, 5)(a2);
-        sub_140724e30(((struct s_140724e30_0 *)(((char *)((void *)self)) + 24)));
-        if ((uint8_t)sub_14455a530(((struct s_140724e30_0 *)(((char *)((void *)self)) + 24)), (uint32_t)v3, v2, 1) == 0) {
+        sub_140724e30((void *)self + 24);
+        if ((uint8_t)sub_14455a530((void *)self + 24, (uint32_t)v3, v2, 1) == 0) {
             return 0;
         }
     } else {
@@ -40,7 +43,7 @@ int8_t class_146597c20::vf1(struct s_1413363b0_1 *a2, uint32_t a3, uint32_t a4)
         v6 = a2->f0x44_8;
         v7 = (((uint8_t)a2->f0x46_16 & 2) == 0 ? (uint32_t)v6 : 1) * (uint32_t)v5;
         v8 = VCALL(a2, 5)(a2, v6);
-        sub_140724e30(((struct s_140724e30_0 *)(((char *)((void *)self)) + 24)));
+        sub_140724e30((void *)self + 24);
         self->f0x18_32 = v8;
         self->f0x21_8 = a4;
         self->f0x28_64 = (uint64_t)&self->f0x58_64;
@@ -48,7 +51,7 @@ int8_t class_146597c20::vf1(struct s_1413363b0_1 *a2, uint32_t a3, uint32_t a4)
         self->f0x20_8 = self->f0x20_8 | 1;
         if (v7 == 1) {
             self->f0x38_64 = self->f0x58_64;
-            *(uint128_u *)(((char *)((void *)self)) + 64) = *(uint128_u *)(((char *)((void *)self)) + 96);
+            *(uint128_u *)((void *)self + 64) = *(uint128_u *)((void *)self + 96);
             self->f0x50_64 = self->f0x70_64;
         }
     }
@@ -86,7 +89,7 @@ int8_t class_146597c20::vf1(struct s_1413363b0_1 *a2, uint32_t a3, uint32_t a4)
                     *(uint64_u *)&local_b8[48] = v17;
                     *(uint32_u *)&local_b8[56] = 0;
                     *(uint8_t *)&local_b8[60] = 2;
-                    if ((uint8_t)sub_145121690(((struct s_140b96f50_2 *)(local_b8))) == 0) {
+                    if ((uint8_t)sub_145121690(local_b8) == 0) {
                         return 0;
                     }
                     v20 = self->f0xe0_64;
@@ -102,14 +105,14 @@ int8_t class_146597c20::vf1(struct s_1413363b0_1 *a2, uint32_t a3, uint32_t a4)
                             v26 = v25 << 6;
                             if (v24 != 0) {
                                 v27 = *(ptr_u *)&g_14abcc310;
-                                v28 = VCALL(v27, 11)(v27, v24, v26);
+                                v28 = v27->vt->vf11__purecall(v27, v24, v26);
                                 self->f0xd8_64 = v28;
                                 self->f0xe8_64 = v25;
                                 goto continue_141336604;
                             }
                             v29 = *(ptr_u *)&g_14abcc310;
                             *(uint32_u *)local_cc = 2;
-                            v30 = VCALL(v29, 10)(v29, v26, local_cc);
+                            v30 = v29->vt->vf10__purecall(v29, v26, local_cc);
                             self->f0xd8_64 = v30;
                             self->f0xe8_64 = v25;
                             goto continue_141336604;
@@ -121,7 +124,7 @@ int8_t class_146597c20::vf1(struct s_1413363b0_1 *a2, uint32_t a3, uint32_t a4)
                         self->f0xe8_64 = v32;
                     } else {
                         v33 = *(ptr_u *)&g_14abcc310;
-                        VCALL(v33, 12)(v33, v31);
+                        v33->vt->vf12__purecall(v33, v31);
                         v34 = 0;
                         v35 = 0;
                         self->f0xd8_64 = v34;

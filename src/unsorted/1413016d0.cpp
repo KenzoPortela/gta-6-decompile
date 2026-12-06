@@ -12,21 +12,22 @@
 #include "unsorted/142a488e0.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1463161f0::vf7(struct s_140505490_0 *a2)
+int32_t class_1463161f0::vf7(struct s_140505490_0 *a2)
 {
-    sub_1413016e0(this->f0x8_32, a2); return;
+    return sub_1413016e0(this->f0x8_32, a2);
 }
 
-void sub_1413016e0(uint32_t a1, struct s_142a48960_0 *a2)
+int32_t sub_1413016e0(uint32_t a1, struct s_142a48960_0 *a2)
 {
     struct s_1413016e0_32 *v1;
     struct s_1413016e0_33 *v2;
     uint16_t v3;
+    uint32_t v4;
 
     v1 = (struct s_1413016e0_32 *)sub_140420340(a2);
     sub_1413017a0(v1, a1);
     v2 = (struct s_1413016e0_33 *)v1->f0x20_64;
-    if ((uint8_t)sub_141301750(((struct s_1401774e0_33 *)(v2))) != 0) {
+    if ((uint8_t)sub_141301750(v2) != 0) {
         sub_142a48950(a2, 1);
     }
     if (v2 == NULL) {
@@ -34,8 +35,9 @@ void sub_1413016e0(uint32_t a1, struct s_142a48960_0 *a2)
     } else {
         v3 = (uint32_t)(v2->f0x5c_32 != 0) << 12;
     }
-    v1->f0x54_16 = v3 | (v1->f0x54_32 & 0xffffefff);
-    return;
+    v4 = v3 | (v1->f0x54_32 & 0xffffefff);
+    v1->f0x54_16 = v4;
+    return v4;
 }
 
 int32_t sub_141301750(struct s_141301750_0 *a1)

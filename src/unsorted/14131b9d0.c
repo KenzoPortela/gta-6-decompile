@@ -47,21 +47,18 @@ void sub_14131b9d0(struct s_14131b9d0_0 *a1, struct s_14131bac0_1 *a2, struct s_
     return;
 }
 
-uint128_t sub_14131ba90(struct s_14131ba90_0 *a1)
+void sub_14131ba90(struct s_14131ba90_0 *a1)
 {
-    uint128_t v1;
-
     a1->f0x124_32 = 0x3f800000;
-    v1 = *(uint128_t *)((void *)a1 + 80);
-    *(uint128_t *)((void *)a1 + 96) = v1;
-    return v1;
+    *(uint128_t *)((void *)a1 + 96) = *(uint128_t *)((void *)a1 + 80);
+    return;
 }
 
-int32_t sub_14131bab0(struct s_14131bab0_0 *a1)
+void sub_14131bab0(struct s_14131bab0_0 *a1)
 {
     a1->f0x378_32 = 0;
     a1->f0x36c_32 = 0;
-    return 0;
+    return;
 }
 
 void sub_14131bac0(struct s_14131bac0_0 *a1, struct s_14131bac0_1 *a2, struct s_140066b50_0 *a3, uint32_t a4, uint64_t a5)

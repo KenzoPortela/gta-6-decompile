@@ -34,7 +34,7 @@ int8_t class_1465fea60::vf4(struct s_14004dc20_0 *a2)
         v1 = v4;
         return this->f0x2b_8 ^ 1;
     }
-    local_38 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+    local_38 = *(uint128_t *)((void *)v1 + 112);
     sub_144dc3790(&local_38, &local_28);
     v5 = v_fsub32x4(local_48, local_28);
     v6 = v_fmul32x4(v5, v5);

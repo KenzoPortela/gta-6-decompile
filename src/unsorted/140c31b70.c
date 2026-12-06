@@ -13,10 +13,10 @@ int32_t sub_140c31b70(struct s_140c31b70_0 *a1)
     if (v1 == NULL) {
         return 0;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_140c31ba0)(v1);
+    return sub_140c31ba0(v1);
 }
 
-void sub_140c31ba0(struct s_140874410_0 *a1)
+int8_t sub_140c31ba0(struct s_140874410_0 *a1)
 {
-    sub_140874410(a1); return;
+    return sub_140874410(a1);
 }

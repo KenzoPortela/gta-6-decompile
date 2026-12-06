@@ -10,7 +10,7 @@ int8_t class_1463ce480::vf7()
     uint8_t v4;
 
     v1 = (void *)this->f0x18_64;
-    if ((uint8_t)VCALL(v1, 14)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 14))(v1)   == 0) {
         v2 = (void *)this->f0x18_64;
         v3 = VCALL(v2, 15)(v2);
         v4 = (uint8_t)v3 ^ 1;

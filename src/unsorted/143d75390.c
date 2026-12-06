@@ -13,5 +13,5 @@ void sub_143d75390(uint64_t a1, struct s_143d75390_1 *a2)
     v2 = a2->f0x20_32;
     v3 = v1 / 8;
     v4 = v1 % 8;
-    sub_144f1b510(((int64_t)((v4 >= v2 ? v2 : v4) + v3 * v2) << 3) + *(uint64_u *)&g_1498f6098, (v4 > v2) + (uint32_t)v3); return;
+    sub_144f1b510(((int64_t)((v4 >= v2 ? v2 : v4) + v3 * v2) << 3) + *(uint64_u *)&g_1498f6098, (v4 > v2) + (uint32_t)v3, __noarg, __noarg); return;
 }

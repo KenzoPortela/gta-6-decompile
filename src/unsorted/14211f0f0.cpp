@@ -28,7 +28,7 @@ void class_1461dec90::vf2(struct s_14211f0f0_1 *a2, struct s_14004d0b0_0 *a3, ui
     v1 = a5;
     v2 = a6;
     this->f0x180_64 = (uint64_t)a2;
-    ((struct class_146682670 *)((struct class_146682670 *)this))->vf2(((struct s_1417b5360_1 *)(a2)), a3, a4, v1, v2);
+    ((struct class_146682670 *)((struct class_146682670 *)this))->vf2(a2, a3, a4, v1, v2);
     if (a3 != NULL) {
         v3 = (int16_t)a3->f0x18_16;
     } else {
@@ -43,7 +43,7 @@ void class_1461dec90::vf2(struct s_14211f0f0_1 *a2, struct s_14004d0b0_0 *a3, ui
         return;
     }
     v5 = 0;
-    v6 = ((char *)((void *)this)) + 240;
+    v6 = (void *)this + 240;
     do {
         if ((uint32_t)v5 > 3) goto continue_b13;
         switch ((uint64_t)(uint32_t)v5) {
@@ -63,24 +63,24 @@ void class_1461dec90::vf2(struct s_14211f0f0_1 *a2, struct s_14004d0b0_0 *a3, ui
             __unreachable();
         }
         v8 = (struct s_144dd3550_0 *)sub_144ddb100(8);
-        sub_145213fe0(v7, 0xffffffff, ((struct s_140196350_32 *)(&local_48)));
-        v9 = ((uint64_t)(sub_144dd3550(v8, local_48, 16)));
+        sub_145213fe0(v7, 0xffffffff, &local_48);
+        v9 = sub_144dd3550(v8, local_48, 16);
         if (v9 != 0) {
-            *(uint64_u *)(((char *)(v6)) - 16) = v9;
-            *(uint32_u *)v6 = *(uint32_u *)(g_14ab7f610 + ((int64_t)*(int32_u *)(((char *)(sub_144ddb100(8))) + 172) << 2));
+            *(uint64_u *)(v6 - 16) = v9;
+            *(uint32_u *)v6 = *(uint32_u *)(g_14ab7f610 + ((int64_t)*(int32_u *)(sub_144ddb100(8) + 172) << 2));
         }
     continue_b13:
         v5 = v5 + 1;
-        v6 = ((char *)(v6)) + 24;
+        v6 = v6 + 24;
     } while (v5 != 5);
     sub_14144d440(this);
     v10 = *(uint32_u *)(this->f0x180_64 + 53);
     v11 = (struct s_144dd3550_0 *)sub_144ddb100(8);
-    sub_145213fe0(v10, 0xffffffff, ((struct s_140196350_32 *)(&local_48)));
-    v12 = ((uint64_t)(sub_144dd3550(v11, local_48, 16)));
+    sub_145213fe0(v10, 0xffffffff, &local_48);
+    v12 = sub_144dd3550(v11, local_48, 16);
     if (v12 != 0) {
         this->f0x158_64 = v12;
-        this->f0x168_32 = *(uint32_u *)(g_14ab7f610 + ((int64_t)*(int32_u *)(((char *)(sub_144ddb100(8))) + 172) << 2));
+        this->f0x168_32 = *(uint32_u *)(g_14ab7f610 + ((int64_t)*(int32_u *)(sub_144ddb100(8) + 172) << 2));
         sub_14144d400(this); return;
     }
     return;

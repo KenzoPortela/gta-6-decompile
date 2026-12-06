@@ -4,7 +4,7 @@
 #include "unsorted/1450e1520.h"
 #include "unsorted/1457b85a0.h"
 
-void sub_144668540(void *a1)
+uint64_t sub_144668540(void *a1)
 {
     uint64_t v1;
     uint8_t local_30[48];
@@ -19,7 +19,7 @@ void sub_144668540(void *a1)
         *(uint16_u *)&local_30[19] = 0;
         *(uint128_u *)&local_30[24] = 0;
         *(uint64_u *)&local_30[40] = 0;
-        sub_1457b85a0(v1 + 16, 0, local_30);
+        v1 = sub_1457b85a0(v1 + 16, 0, local_30);
     }
-    return;
+    return v1;
 }

@@ -26,7 +26,7 @@ void sub_143146250(struct s_143146250_0 *a1)
     }
     for (;;) {
         v2 = (struct s_143146250_33 *)v1->f0x0_64;
-        if ((uint32_t)VCALL(v2, 1)(v2)   != 2) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2)   != 2) {
             v1 = (void *)v2 + 8;
         } else {
             break;

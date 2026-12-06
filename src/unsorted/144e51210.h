@@ -76,7 +76,7 @@ int8_t sub_144e51a50(struct class_146514960 *a1);
 uint64_t sub_144e51a90(void *a1, uint16_t a2, struct s_144e51a90_2 *a3, uint64_t a4, uint64_t a5, uint8_t a6);
 int8_t sub_144e51b80(struct s_144e51b80_0 *a1);
 uint128_t class_146514960__vf3(struct class_146514960 *self, void *a2, void *a3);
-void class_146514960__vf4(struct class_146514960 *self, void *a2);
+int8_t class_146514960__vf4(struct class_146514960 *self, void *a2);
 int32_t sub_144e51e70(void *a1, struct s_144e51e70_1 *a2);
 uint64_t sub_144e51ed0(void *a1);
 uint64_t sub_144e51ee0(void *a1);

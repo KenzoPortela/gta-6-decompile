@@ -8,9 +8,9 @@ extern uint8_t g_1469bad88[];
 extern uint8_t g_1469bada8[];
 extern uint8_t g_1469badc8[];
 
-void sub_145cee670(void);
-void sub_145cee680(void);
-void sub_145cee690(void);
+uint64_t sub_145cee670(void);
+uint64_t sub_145cee680(void);
+uint64_t sub_145cee690(void);
 
 #ifdef __cplusplus
 }

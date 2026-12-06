@@ -23,7 +23,10 @@ int32_t sub_142f58560(struct s_142f58560_0 *a1)
     v2 = *(ptr_u *)&g_14abb6918;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((~v4 & v2->f0x30_32) != 0 || (v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+    if ((~v4 & v2->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
         return 0;
     }
     v5 = (void *)v2->f0x0_64;

@@ -5,12 +5,12 @@
 #include "unsorted/1401ebae0.h"
 #include "unsorted/144e3bfa0.h"
 
-float sub_143e567d0(struct s_143e567d0_0 *a1, struct s_143e567d0_1 *a2, float a3, uint128_t a4)
+void sub_143e567d0(struct s_143e567d0_0 *a1, struct s_143e567d0_1 *a2, float a3, uint128_t a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v9, v10, v11, v12, v14;
     uint64_t v7;
     struct s_143e567d0_33 *v8;
-    float v13, v15;
+    float v13;
 
     v1 = v_shuffle32x4(0, *(uint128_u *)((void *)a2 + 32), 4, 5, 6, 3);
     v2 = v_shuffle32x4(0, *(uint128_u *)((void *)a2 + 16), 4, 5, 6, 3);
@@ -34,9 +34,8 @@ float sub_143e567d0(struct s_143e567d0_0 *a1, struct s_143e567d0_1 *a2, float a3
     v12 = v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7));
     v13 = as_f32(rsqrtss((uint32_t)v12));
     v14 = sub_143e56980(a4, insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v12)), 0, 32) & insert128(v12, as_u32(f32_fma(f32_fma(v13 * v13 * as_f32((uint32_t)v12), -0.5f, 0.5f), v13, v13) * as_f32((uint32_t)v12)), 0, 32));
-    v15 = as_f32((uint32_t)v14) * 0.25f * f32_round_trunc(f32_fma(v8->f0x214_f32, -2.0f, 0.5f));
-    a1->f0x5c_f32 = v15;
-    return v15;
+    a1->f0x5c_f32 = as_f32((uint32_t)v14) * 0.25f * f32_round_trunc(f32_fma(v8->f0x214_f32, -2.0f, 0.5f));
+    return;
 }
 
 float sub_143e56980(float a1, float a2)

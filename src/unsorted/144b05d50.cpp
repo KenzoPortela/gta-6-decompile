@@ -58,7 +58,7 @@ int32_t class_1466d42c0::vf27(int32_t a2, uint32_t a3)
             if (a3 != 1) {
                 return 0;
             }
-            sub_1415c31e0(((struct class_1463fa7c0 *)(this)));
+            sub_1415c31e0(this);
         }
         return 0;
     }
@@ -87,21 +87,21 @@ void sub_144b05e10(struct class_1466d42c0 *a1, struct s_144b05e10_1 *a2)
     if (v1 == NULL) {
         return;
     }
-    local_778 = *(uint128_t *)(((char *)((void *)a2)) + 112);
+    local_778 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_778, local_388);
-    *(uint128_t *)(((char *)((void *)a1)) + 320) = *(uint128_t *)local_388;
-    sub_144b06000(a1, a2, ((uint64_t)(local_768)));
+    *(uint128_t *)((void *)a1 + 320) = *(uint128_t *)local_388;
+    sub_144b06000(a1, a2, local_768);
     v2 = a1->f0x100_32;
     *(uint32_u *)local_388 = v2;
     *(uint64_u *)&local_388[8] = 0x500000000;
-    sub_1409c7a60(((struct s_140341340_1 *)(local_388)), v2);
+    sub_1409c7a60(local_388, v2);
     *(uint32_u *)&local_388[4] = 0x3f000000;
-    ((struct class_1466e5460 *)((struct class_1466e5460 *)local_6c8))->ctor(((struct s_140007b80_0 *)(local_388)), local_768);
+    ((struct class_1466e5460 *)((struct class_1466e5460 *)local_6c8))->ctor(local_388, local_768);
     *(uint8_t *)&local_6c8[765] = 0;
-    ((struct class_14641c458 *)((struct class_14641c458 *)local_388))->ctor_9(((struct s_1411f3b50_1 *)(local_6c8)));
-    sub_140f20540(v1, ((struct class_1461bf888 *)(local_758)), ((struct class_14641c458 *)(local_388)));
-    sub_140f20b70(((struct class_1461bf888 *)(((char *)((void *)a1)) + 336)), ((struct class_1461bf888 *)(local_758)));
-    class_14641c458__dtor((struct class_14641c458 *)local_388);
+    ((struct class_14641c458 *)((struct class_14641c458 *)local_388))->ctor_9(local_6c8);
+    sub_140f20540(v1, local_758, local_388);
+    sub_140f20b70((void *)a1 + 336, local_758);
+    ((struct class_14641c458 *)((struct class_14641c458 *)local_388))->dtor();
     *(ptr_u *)local_6c8 = (void *)&g_1466e5460;
     v3 = (struct s_1450cb0e0_0 *)local_3b0;
     if (v3 != NULL) {
@@ -123,12 +123,12 @@ int32_t sub_144b05f70(struct class_1466d42c0 *a1, struct s_144b05f70_1 *a2)
 
     v1 = (struct s_1405bd470_0 *)sub_144dd79f0(a2->f0x9c_32);
     if (v1 != NULL) {
-        v2 = ((char *)((void *)a1)) + 336;
-        if ((uint8_t)sub_140d49890(v1, ((struct class_1461bf888 *)(v2))) != 0) {
-            sub_144b06000(a1, a2, ((uint64_t)(local_38)));
-            sub_1405bd470(v1, local_38, 0, ((struct class_1461bf888 *)(v2)));
+        v2 = (void *)a1 + 336;
+        if ((uint8_t)sub_140d49890(v1, v2) != 0) {
+            sub_144b06000(a1, a2, local_38);
+            sub_1405bd470(v1, local_38, 0, v2);
         }
-        if ((uint8_t)sub_1407fb410(v1, ((struct class_1461bf888 *)(v2))) != 0) {
+        if ((uint8_t)sub_1407fb410(v1, v2) != 0) {
             return 1;
         }
     }
@@ -153,18 +153,18 @@ void sub_144b06000(struct class_1466d42c0 *a1, struct s_144b06000_1 *a2, uint64_
     v2 = *(ptr_u *)(sub_144e63d10(a2->f0x9c_32) + 2344);
     v3 = VCALL(v2, 8)(v2);
     v4 = a1->f0x118_32;
-    local_68 = v_shuffle32x4(*(uint128_t *)(((char *)((void *)a1)) + 272), insert128(v3, as_u32(as_f32((uint32_t)v3) + v1), 0, 32), 0, 1, 2, 4);
-    v5 = *(uint128_t *)(((char *)((void *)a1)) + 320);
+    local_68 = v_shuffle32x4(*(uint128_t *)((void *)a1 + 272), insert128(v3, as_u32(as_f32((uint32_t)v3) + v1), 0, 32), 0, 1, 2, 4);
+    v5 = *(uint128_t *)((void *)a1 + 320);
     a1->f0x148_32 = v4;
     v6 = a1->f0x13c_32;
     v7 = a1->f0x130_64;
-    local_b8 = *(uint128_t *)(((char *)((void *)a2)) + 112);
+    local_b8 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_b8, local_78);
     *(uint32_u *)&local_78[8] = v4;
     *(uint64_u *)local_98 = v7;
     *(uint32_u *)&local_98[8] = v4;
     *(uint32_u *)&local_98[12] = v6;
     local_a8 = v5;
-    sub_1424b61e0(local_78, &local_68, &local_a8, local_98, ((uint64_t)(local_88)), a3);
+    sub_1424b61e0(local_78, &local_68, &local_a8, local_98, local_88, a3);
     return;
 }

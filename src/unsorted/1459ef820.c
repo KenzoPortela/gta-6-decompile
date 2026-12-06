@@ -19,7 +19,7 @@
 #include "unsorted/1450cc300.h"
 #include "unsorted/14554c5b0.h"
 
-void sub_1459ef820(void)
+uint64_t sub_1459ef820(void)
 {
     struct s_1459ef820_32 *v1;
     void *v2;
@@ -36,7 +36,7 @@ void sub_1459ef820(void)
     sub_1459ef930((int32_t)sub_1450cef40(v2, v3, 0xc315361c, 1) + v5);
     v6 = *(ptr_u *)&g_14abbeef0;
     v7 = (int32_t)sub_1450cef40(v6->f0x8_64, v6->f0x10_32, 0xa9cb1386, 1);
-    sub_1459ef9b0((uint32_t)sub_1459ef8e0(0xffffffff) + v7); return;
+    return sub_1459ef9b0((uint32_t)sub_1459ef8e0(0xffffffff) + v7);
 }
 
 int32_t sub_1459ef8e0(int32_t a1)
@@ -66,9 +66,10 @@ void sub_1459ef930(uint64_t a1)
     sub_144d9dab0(&g_148fc01c8); return;
 }
 
-void sub_1459ef9b0(uint64_t a1)
+uint64_t sub_1459ef9b0(uint64_t a1)
 {
     struct class_1461d17f0 *v1;
+    uint64_t v2;
     uint8_t local_280[37];
     uint8_t local_258[584];
 
@@ -96,9 +97,10 @@ void sub_1459ef9b0(uint64_t a1)
     *(uint64_u *)&local_280[8] = 576;
     *(uint128_u *)&local_280[16] = 0;
     *(uint64_u *)&local_280[29] = 0;
-    *(uint64_u *)&g_148fc3170 = sub_140ad0ad0(1, 576, 0, local_280, 8, 0, 45, 0, 0);
+    v2 = sub_140ad0ad0(1, 576, 0, local_280, 8, 0, 45, 0, 0);
+    *(uint64_u *)&g_148fc3170 = v2;
     *(uint64_u *)&g_148fc3178 = 0x4000000040;
     *(uint64_u *)((void *)&g_148fc3178 + 8) = 0x2000000060;
     *(uint32_u *)&g_148fc3188 = 0x1030202;
-    return;
+    return v2;
 }

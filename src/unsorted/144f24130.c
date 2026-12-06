@@ -32,11 +32,11 @@ int32_t sub_144f24130(void *a1, void *a2)
             if ((~v10 & 0x3fffff) == 0) goto continue_b2;
             if ((uint8_t)sub_144f24230(v10) == 0) goto continue_b2;
             if ((v_fcmp_ugt32x4(insert128(*(uint128_t *)(v9 + 96), (uint64_t)(*(uint128_u *)(v9 + 80) ^ u128(0x8000000080000000, 0x8000000080000000)), 64, 64) ^ u128(0x8000000080000000, 0x8000000080000000), *(uint128_u *)a1) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
+                v6 = v6 + 1;
                 v11 = (struct s_144f24130_33 *)sub_144f97130(16);
                 v11->f0x0_64 = (uint64_t)v9;
                 v11->f0x8_64 = *(uint64_u *)a2;
                 *(ptr_u *)a2 = v11;
-                v6 = v6 + 1;
             }
         continue_b2:
             v12 = v5 + 1;

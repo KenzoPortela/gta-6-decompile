@@ -17,15 +17,15 @@ struct class_14659e650 *sub_1422f9210(void)
     return *(ptr_u *)&g_14685ab18;
 }
 
-void sub_1422f9220(void)
+struct s_141a3f520_0 *sub_1422f9220(void)
 {
     struct s_141a3f520_0 *v1;
 
-    v1 = (struct s_141a3f520_0 *)sub_144d9c160(232);
+    v1 = (struct s_141a3f520_0 *)sub_144d9c160(232, 8);
     if (v1 != NULL) {
         sub_141a3f520(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1422f9250(uint64_t a1, struct s_141a3f520_0 *a2)

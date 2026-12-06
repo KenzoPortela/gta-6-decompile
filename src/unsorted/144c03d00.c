@@ -12,7 +12,7 @@ __regs_t sub_144c03d00(uint32_t a1, uint32_t a2)
     uint32_t local_c;
 
     local_c = a1;
-    v1 = (struct s_142aa4240_0 *)((void * (*)(FD_ANYARGS))sub_142aa6c00)(*(uint64_u *)&g_14ab739c0, &local_c,   &v2);
+    v1 = (struct s_142aa4240_0 *)sub_142aa6c00(*(uint64_u *)&g_14ab739c0, &local_c,   &v2);
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   v2);
     }

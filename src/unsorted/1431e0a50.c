@@ -4,10 +4,10 @@
 #include "unsorted/14001b8c0.h"
 #include "unsorted/14067a900.h"
 
-uint128_t sub_1431e0a50(struct s_1431e0a50_0 *a1, uint128_t a2, float a3, float a4, uint32_t a5)
+void sub_1431e0a50(struct s_1431e0a50_0 *a1, uint128_t a2, float a3, float a4, uint32_t a5)
 {
     float v1, v2, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14;
-    uint128_t v3, v15;
+    uint128_t v3;
 
     v1 = as_f32(a5);
     v2 = a1->f0x0_f32;
@@ -56,7 +56,6 @@ uint128_t sub_1431e0a50(struct s_1431e0a50_0 *a1, uint128_t a2, float a3, float 
     v13 = as_f32((uint32_t)~(int32_t)-(int32_t)(v12 < 0.0f) & as_u32(f32_min_x86(v1, v12)));
     a1->f0x0_f32 = v13;
     v14 = as_f32((uint32_t)v3) * (v13 - v2) / as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a2)), a2, u128(0x358637bd358637bd, 0x358637bd358637bd)));
-    v15 = v_select32x4(insert128(v3, (uint32_t)-(int32_t)(v14 < -0.7853982f), 0, 32), u128(0xbf490fdbbf490fdb, 0xbf490fdbbf490fdb), insert128(0x3f490fdb, as_u32(f32_min_x86(0.7853982f, v14)), 0, 32));
-    a1->f0x4_32 = v15;
-    return v15;
+    a1->f0x4_32 = v_select32x4(insert128(v3, (uint32_t)-(int32_t)(v14 < -0.7853982f), 0, 32), u128(0xbf490fdbbf490fdb, 0xbf490fdbbf490fdb), insert128(0x3f490fdb, as_u32(f32_min_x86(0.7853982f, v14)), 0, 32));
+    return;
 }

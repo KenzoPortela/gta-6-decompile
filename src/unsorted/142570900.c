@@ -5,6 +5,8 @@
 
 void sub_142570900(struct s_142570900_0 *a1)
 {
-    a1->f0x10_8 = a1->f0x10_8 + 1;
+    uint8_t v1;
+
+    v1 = atomic_add8((uint64_t)&a1->f0x10_8, 1);
     return;
 }

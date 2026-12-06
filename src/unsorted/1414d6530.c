@@ -97,7 +97,7 @@ uint64_t sub_1414d6530(struct s_1414d6530_0 *a1, uint32_t a2)
             *(uint32_u *)&local_b8[28] = 10;
             *(uint64_u *)&local_b8[32] = v6;
             *(uint32_u *)&local_b8[40] = v7;
-            sub_14522d530(local_b8, local_f0);
+            sub_14522d530(local_b8, local_f0, (uint8_t)v7);
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                 sub_1455db994();
                 if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -120,14 +120,17 @@ uint64_t sub_1414d6530(struct s_1414d6530_0 *a1, uint32_t a2)
                         v15 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v13 >> 17) & 0x1f) << 3));
                         if (v15 != NULL) {
                             v16 = *(uint32_u *)(v15->f0x28_64 + (v14 << 2));
-                            if (((v16 >> 17) & 0x3ff) == v13 >> 22 && (v17 = v15->f0x30_32, (v16 & v17) == v17)) {
-                                v18 = (void *)v15->f0x0_64;
-                                if (v18 != NULL) {
-                                    v19 = v18 + (uint32_t)v14 * v15->f0x8_32;
-                                    sub_140c39280(v12->f0x0_64, &local_f4);
-                                    v20 = sub_14182d1c0(a1, v19, local_f4, 0);
-                                    if ((uint8_t)v20 != 0) break;
-                                    v10 = (v10 & 0xffffffffffffff00) | 1;
+                            if (((v16 >> 17) & 0x3ff) == v13 >> 22) {
+                                v17 = v15->f0x30_32;
+                                if ((v16 & v17) == v17) {
+                                    v18 = (void *)v15->f0x0_64;
+                                    if (v18 != NULL) {
+                                        v19 = v18 + (uint32_t)v14 * v15->f0x8_32;
+                                        sub_140c39280(v12->f0x0_64, &local_f4);
+                                        v20 = sub_14182d1c0(a1, v19, local_f4, 0);
+                                        if ((uint8_t)v20 != 0) break;
+                                        v10 = (v10 & 0xffffffffffffff00) | 1;
+                                    }
                                 }
                             }
                         }

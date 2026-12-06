@@ -25,7 +25,7 @@ int8_t sub_14528e9b0(uint64_t a1, uint8_t a2, uint8_t a3)
             if ((uint8_t)v5 == 0) {
                 v2 = (v5 & 0xffffffffffffff00) | 1;
             } else {
-                v6 = *(uint32_u *)(sub_144dd7540(v4) + 1252);
+                v6 = *(uint32_u *)(sub_144dd7540(v4, 130)   + 1252);
                 v2 = ((uint64_t)v6 & 0xffffffffffffff00) | ((v6 != 0xbc9403c8) & (v6 != 0xe22e0892));
             }
         }

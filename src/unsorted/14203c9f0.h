@@ -7,7 +7,7 @@ extern "C" {
 #define s_14203c9f0_1 s_140051d40_34
 #define s_14203c9f0_2 s_1402018a0_1
 #define s_14203c9f0_33 s_140014250_35
-#define s_14203c9f0_35 s_140003ab0_36
+#define s_14203c9f0_35 s_140001140_32
 #define s_14203c9f0_36 s_140216230_35
 
 #define FD_SLOTS_class_146483870 \

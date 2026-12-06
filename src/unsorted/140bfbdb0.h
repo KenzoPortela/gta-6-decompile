@@ -38,8 +38,8 @@ extern uint8_t g_14a14bfe0[];
 void sub_140bfbdb0(void *a1);
 void sub_140bfc940(void *a1, uint32_t a2);
 void sub_140bfc970(void *a1, uint32_t a2);
-uint128_t sub_140bfc980(void *a1, uint64_t a2, uint32_t a3);
-int32_t sub_140bfc9b0(struct s_140bfc9b0_0 *a1);
+void sub_140bfc980(void *a1, uint64_t a2, uint32_t a3);
+void sub_140bfc9b0(struct s_140bfc9b0_0 *a1);
 
 #ifdef __cplusplus
 }

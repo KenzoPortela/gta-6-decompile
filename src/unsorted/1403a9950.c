@@ -11,7 +11,7 @@ void sub_1403a9950(void)
     void *v9;
 
     v1 = *(uint32_u *)&g_14a931aa4;
-    if (__builtin_expect(!!(v1 > 0), 0)) {
+    if (v1 > 0) {
         v2 = 0;
         v3 = v1;
         for (;;) {

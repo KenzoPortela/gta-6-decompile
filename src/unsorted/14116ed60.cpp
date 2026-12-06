@@ -40,8 +40,8 @@ int32_t class_14631a200::sub_14116edf0(uint32_t a2)
         if (v4 == 12) {
             return v1;
         }
-        v3 = ((char *)(v3)) + 12;
+        v3 = v3 + 12;
         v4 = v4 - 12;
     }
-    return *(uint32_u *)(((char *)(v3)) + 8);
+    return *(uint32_u *)(v3 + 8);
 }

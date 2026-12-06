@@ -40,7 +40,7 @@ extern v128_t g_147be0350;
 extern v128_t g_147be035c;
 extern uint8_t g_147c17398[];
 
-int32_t sub_14147dc30(void);
+void sub_14147dc30(void);
 struct s_14147dd00_0 *sub_14147dd00(struct s_14147dd00_0 *a1, uint128_t a2);
 
 #ifdef __cplusplus

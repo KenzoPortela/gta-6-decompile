@@ -22,7 +22,7 @@ int8_t sub_1440e46c0(struct s_1440e46c0_0 *a1, uint8_t a2)
             return a1->f0x38_8 & 1;
         }
     }
-    ((uint64_t (*)(FD_ANYARGS))sub_1428383b0)(  &v3);
+    sub_1428383b0(  &v3);
     v4 = sub_143205a10(a1->f0x8_64, v3);
     v5 = (a1->f0x38_8 & 0xfe) | (uint8_t)v4;
     a1->f0x38_8 = v5;

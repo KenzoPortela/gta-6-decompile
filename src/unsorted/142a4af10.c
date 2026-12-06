@@ -34,28 +34,30 @@ int32_t class_146319950__vf4(void)
     return *(uint32_u *)&g_147bc7db0;
 }
 
-void class_146319950__vf7(uint64_t a1, struct s_142a4af70_1 *a2)
+int32_t class_146319950__vf7(uint64_t a1, struct s_142a4af70_1 *a2)
 {
-    uint32_t v1;
+    uint32_t v1, v2;
 
     v1 = a2->f0x114_32;
     if (!((v1 >> 9) & 1)) {
         a2->f0x118_8 = a2->f0x118_8 + 1;
     }
-    a2->f0x114_16 = v1 | 0x200;
-    return;
+    v2 = v1 | 0x200;
+    a2->f0x114_16 = v2;
+    return v2;
 }
 
-void class_146319950__vf8(uint64_t a1, struct s_142a4af90_1 *a2, uint64_t a3, uint8_t a4)
+int32_t class_146319950__vf8(uint64_t a1, struct s_142a4af90_1 *a2, uint64_t a3, uint8_t a4)
 {
-    uint32_t v1;
+    uint32_t v1, v2;
 
     v1 = a2->f0x114_16;
     if (((uint8_t)((v1 >> 9) & 1) | a4) == 0) {
         a2->f0x118_8 = a2->f0x118_8 + 1;
     }
-    a2->f0x114_16 = ((uint32_t)(a4 ^ 1) << 9) | (v1 & 0xfffffdff);
-    return;
+    v2 = v1 & 0xfffffdff;
+    a2->f0x114_16 = ((uint32_t)(a4 ^ 1) << 9) | v2;
+    return v2;
 }
 
 struct class_14659e650 *class_146319950__vf16(void)

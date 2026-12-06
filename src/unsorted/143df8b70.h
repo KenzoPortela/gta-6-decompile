@@ -79,14 +79,14 @@ struct s_140095400_0;
 struct s_143df90b0_0;
 struct s_143df9200_0;
 
-void sub_143df8b70(struct s_143df8b70_0 *a1);
-void sub_143df8bf0(struct s_143df8bf0_0 *a1);
+uint64_t sub_143df8b70(struct s_143df8b70_0 *a1);
+uint64_t sub_143df8bf0(struct s_143df8bf0_0 *a1);
 uint64_t sub_143df8c70(struct s_143df8c70_0 *a1);
 uint64_t sub_143df8cf0(struct s_143df8cf0_0 *a1);
 uint64_t sub_143df8d70(struct s_143df8d70_0 *a1);
 uint64_t sub_143df8df0(struct s_143df8df0_0 *a1);
 uint64_t sub_143df8e70(struct s_143df8e70_0 *a1);
-void sub_143df8fb0(struct s_143df8fb0_0 *a1);
+uint64_t sub_143df8fb0(struct s_143df8fb0_0 *a1);
 uint64_t sub_143df9030(struct s_143df9030_0 *a1);
 uint64_t sub_143df90b0(struct s_143df90b0_0 *a1);
 void *sub_143df9200(struct s_143df9200_0 *a1);

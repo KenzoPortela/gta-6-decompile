@@ -609,7 +609,8 @@ void sub_1453ac0e0(struct class_146721410 *a1, struct s_1453ac0e0_1 *a2, struct 
                                         v381 = (struct s_1453ac0e0_37 *)v381->f0x80_64;
                                         if (v381 != NULL) {
                                             v380 = v381->f0x30_64;
-                                            if (v380 == 0) goto continue_1453adff3;
+                                            v383 = v383 + 1;
+                                            if (v380 == 0) continue;
                                             v99 = *(uint128_t *)&local_418[16];
                                             v329 = local_458;
                                             v337 = local_468;
@@ -623,8 +624,6 @@ void sub_1453ac0e0(struct class_146721410 *a1, struct s_1453ac0e0_1 *a2, struct 
                                     v385 = *(uint64_u *)v384;
                                     v380 = v385 == 0 ? (uint64_t)&g_14abbe230 : v385;
                                     break;
-                                continue_1453adff3:
-                                    v383 = v383 + 1;
                                 }
                             }
                         } else {

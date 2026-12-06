@@ -29,7 +29,7 @@ void sub_142121660(struct s_142121660_0 *a1)
     v1 = (struct s_142121660_32 *)a1->f0x20_64;
     if (v1 != NULL) {
         v2 = v1->f0x188_32;
-        v3 = (struct s_142121660_33 *)((void * (*)(FD_ANYARGS))sub_144e7e0f0)(sub_144ddb100(0), v2, 76,   &v4);
+        v3 = (struct s_142121660_33 *)sub_144e7e0f0(sub_144ddb100(0), v2, 76,   &v4);
         if (v3 != NULL) {
             v5 = v3->f0x24_32;
             if (v5 != 0) {

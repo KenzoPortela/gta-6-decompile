@@ -19,7 +19,7 @@ _Static_assert(sizeof(struct class_1465c2670) == 49, "");
 
 struct class_1465c2670;
 
-void class_1465c2670__vf6(struct class_1465c2670 *self);
+int32_t class_1465c2670__vf6(struct class_1465c2670 *self);
 
 #ifdef __cplusplus
 }

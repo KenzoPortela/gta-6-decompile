@@ -4,17 +4,17 @@
 #include "unsorted/140001000.h"
 #include "unsorted/141636520.h"
 
-int8_t sub_145791f20(void *a1, struct s_145791f20_1 *a2, uint16_t a3)
+int8_t sub_145791f20(void *a1, struct s_145791f20_1 *a2, uint64_t a3)
 {
     uint32_t v1;
     uint8_t v2;
 
-    sub_145791f80(a2, a3);
+    sub_145791f80(a2, (uint16_t)a3);
     a2->f0x14d_8 = 0;
     v1 = *(uint32_u *)&g_14abbef40;
     a2->f0x150_32 = v1;
     *(uint32_u *)(a1 + (uint64_t)a2->f0x162_16 * 12 + 6188) = v1;
-    v2 = (uint8_t)sub_145791fa0(a3) ^ 1;
+    v2 = (uint8_t)sub_145791fa0((uint16_t)a3) ^ 1;
     *(uint32_u *)(a1 + ((uint64_t)v2 << 3) + 6292) = v1;
     return v2;
 }

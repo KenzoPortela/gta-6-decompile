@@ -3,7 +3,7 @@
 #include "unsorted/140078540.h"
 #include "unsorted/140003fc0.h"
 
-void sub_140078540(struct s_140078540_0 *a1, uint32_t a2, float a3)
+int32_t sub_140078540(struct s_140078540_0 *a1, uint32_t a2, float a3)
 {
     uint32_t v1;
     void *v2, *v3;
@@ -16,5 +16,5 @@ void sub_140078540(struct s_140078540_0 *a1, uint32_t a2, float a3)
         *(uint32_u *)v3 = a2;
         *(float_u *)(v3 + 4) = a3;
     }
-    return;
+    return v1;
 }

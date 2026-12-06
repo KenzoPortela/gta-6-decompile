@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/141c80d80.h"
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140007de0.h"
 #include "unsorted/14000ae60.h"
 #include "unsorted/14001cc30.h"
@@ -246,7 +246,9 @@ L_b25:
     a3->f0x4c_16 = v29;
     v31 = a1->f0xe0_32 & 0x1f;
     if (v31 != 10) {
-        if (v31 != 0 && (v31 != 12 || a1->f0xf0_64 != 0)) goto L_141c8109a;
+        if (v31 != 0) {
+            if (v31 != 12 || a1->f0xf0_64 != 0) goto L_141c8109a;
+        }
     } else {
         v32 = (struct s_141c80ec0_38 *)a1->f0xf0_64;
         if (v32->f0x8_64 + 128 != (uint64_t)v32) goto L_141c8109a;
@@ -328,10 +330,13 @@ L_b37:
             v47 = v42 & 0xffef;
             goto L_b40;
         }
-        if (v46 == 10 && (v48 = a1->f0x190_64, v48->f0x8_64 + 128 == (uint64_t)v48)) {
-            a2->f0x20_16 = 0;
-            v47 = v42 & 0xffef;
-            goto L_b40;
+        if (v46 == 10) {
+            v48 = (struct s_141c80ec0_49 *)a1->f0x190_64;
+            if (v48->f0x8_64 + 128 == (uint64_t)v48) {
+                a2->f0x20_16 = 0;
+                v47 = v42 & 0xffef;
+                goto L_b40;
+            }
         }
     } else if (a1->f0x190_64 == 0) {
         a2->f0x20_16 = 0;
@@ -346,14 +351,18 @@ L_b40:
     a2->f0x24_16 = v47;
     v50 = a1->f0x1a0_32 & 0x1f;
     if (v50 != 12) {
-        if (v50 == 0 || (v50 == 10 && (v51 = a1->f0x1b0_64, v51->f0x8_64 + 128 == (uint64_t)v51))) goto L_141c811ca;
-    } else if (a1->f0x1b0_64 == 0) goto L_141c811ca;
+        if (v50 == 0) goto L_b42;
+        if (v50 == 10) {
+            v51 = (struct s_141c80ec0_50 *)a1->f0x1b0_64;
+            if (v51->f0x8_64 + 128 == (uint64_t)v51) goto L_b42;
+        }
+    } else if (a1->f0x1b0_64 == 0) goto L_b42;
     sub_140d3fc30((void *)a1 + 416, local_41, local_40);
     v52 = *(uint32_u *)local_40;
     a2->f0x22_16 = (int32_t)v52 > -1 ? (v52 < 720 ? v52 : 720) : 0;
     a2->f0x24_8 = a2->f0x24_8 | 0x20;
     goto L_b43;
-L_141c811ca:
+L_b42:
     a2->f0x22_16 = 0;
     a2->f0x24_16 = v47 & 0xffdf;
 L_b43:
@@ -432,12 +441,16 @@ L_141c818a3:
 L_b60:
     v70 = a1->f0x140_32 & 0x1f;
     if (v70 != 12) {
-        if (v70 == 0 || (v70 == 10 && (v71 = a1->f0x150_64, v71->f0x8_64 + 128 == (uint64_t)v71))) goto L_141c8130e;
-    } else if (a1->f0x150_64 == 0) goto L_141c8130e;
+        if (v70 == 0) goto L_b62;
+        if (v70 == 10) {
+            v71 = (struct s_141c80ec0_52 *)a1->f0x150_64;
+            if (v71->f0x8_64 + 128 == (uint64_t)v71) goto L_b62;
+        }
+    } else if (a1->f0x150_64 == 0) goto L_b62;
     v72 = sub_140d04ef0((void *)a1 + 320);
     sub_1414bed00(a3, (uint8_t)v72);
     goto L_b63;
-L_141c8130e:
+L_b62:
     a3->f0x4a_8 = a3->f0x4a_8 & 0xf7;
     a3->f0x4c_16 = v68 & 0xff7f;
 L_b63:

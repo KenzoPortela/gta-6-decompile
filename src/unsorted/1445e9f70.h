@@ -72,7 +72,7 @@ extern "C" {
 #define s_1445ec090_34 s_140007210_32
 #define s_1445ec090_35 s_1401850f0_32
 #define s_1445ec090_37 s_140bd7660_34
-#define s_1445ec090_41 s_140096f50_131
+#define s_1445ec090_41 s_140096f50_126
 #define s_1445ec090_43 s_1400f9670_36
 #define s_1445ec090_44 s_14003aff0_32
 #define s_1445ec890_32 s_140007210_32
@@ -311,10 +311,10 @@ extern const uint8_t g_14663ef28[];
 extern const uint8_t g_14663ef38[];
 
 void *sub_1445e9f70(struct s_1445e9f70_0 *a1);
-int8_t sub_1445e9fb0(struct s_1445e9fb0_0 *a1, void *a2, uint32_t a3);
+void sub_1445e9fb0(struct s_1445e9fb0_0 *a1, void *a2, uint32_t a3);
 void sub_1445ea150(void *a1, uint64_t a2, uint32_t a3);
 void sub_1445ea180(void *a1, uint64_t a2, double a3);
-int8_t sub_1445ea1b0(struct s_1445ea1b0_0 *a1, void *a2, struct s_1445ea1b0_2 *a3);
+void sub_1445ea1b0(struct s_1445ea1b0_0 *a1, void *a2, struct s_1445ea1b0_2 *a3);
 void sub_1445ea560(void *a1, uint64_t a2, void *a3);
 void sub_1445eaab0(struct s_1445eab20_0 *a1, void *a2, struct s_1445eaab0_2 *a3);
 void sub_1445eab20(struct s_1445eab20_0 *a1, void *a2, struct s_1445eab20_2 *a3);
@@ -326,12 +326,12 @@ void sub_1445eb710(struct s_1445eb710_0 *a1, void *a2, struct s_1445eb710_2 *a3)
 void sub_1445eb930(struct s_1445eb930_0 *a1, void *a2, struct s_1445eb930_2 *a3);
 void sub_1445ebb50(struct s_1445ebb50_0 *a1, void *a2, struct s_1445ebb50_2 *a3);
 void sub_1445ebdf0(struct s_1445ebdf0_0 *a1, void *a2, struct s_1445ebdf0_2 *a3);
-uint64_t sub_1445ec090(struct s_1445ec090_0 *a1, void *a2, struct s_1445ec090_2 *a3);
+void sub_1445ec090(struct s_1445ec090_0 *a1, void *a2, struct s_1445ec090_2 *a3);
 int32_t sub_1445ec890(struct s_1445ec890_0 *a1, struct s_1445ec890_1 *a2);
 void sub_1445ec9d0(void *a1, uint64_t a2, struct s_1445ec9d0_2 *a3, uint64_t a4);
 int32_t sub_1445ecb90(void *a1);
 void sub_1445ecbd0(struct s_1445ecbd0_0 *a1, void *a2, uint64_t a3);
-uint64_t sub_1445ecd20(struct s_1445ecd20_0 *a1, void *a2, void *a3);
+void sub_1445ecd20(struct s_1445ecd20_0 *a1, void *a2, void *a3);
 void sub_1445ecdc0(struct s_1445ecdc0_0 *a1, void *a2, struct s_1445ecdc0_2 *a3);
 void sub_1445ed150(void *a1, uint64_t a2, void *a3);
 

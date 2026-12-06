@@ -4,22 +4,20 @@
 #include "unsorted/1407637d0.h"
 #include "unsorted/140cd9740.h"
 
-uint64_t sub_145bf6240(struct class_146673230 *a1, struct s_145bf6240_1 *a2)
+void sub_145bf6240(struct class_146673230 *a1, struct s_145bf6240_1 *a2)
 {
-    uint64_t v1;
-    uint8_t v2, v4;
-    uint32_t v3;
-    uint16_t v5;
+    uint32_t v1;
+    uint8_t v2;
 
     if (a2 == NULL) {
         a2 = *(ptr_u *)&g_149e44cd8;
     }
-    v1 = VCALL(a2, 1)(a2);
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2);
     a1->f0x1e0_32 = v1;
-    if ((uint32_t)v1 != 1) {
-        if ((uint32_t)v1 != 3) {
-            if ((uint32_t)v1 != 5) {
-                return v1;
+    if (v1 != 1) {
+        if (v1 != 3) {
+            if (v1 != 5) {
+                return;
             }
             v2 = a2->f0x8_8;
             if (a1->f0x1c0_8 != 1) {
@@ -30,19 +28,13 @@ uint64_t sub_145bf6240(struct class_146673230 *a1, struct s_145bf6240_1 *a2)
             a1->f0x1d0_16 = a2->f0x18_16;
         L_145bf62d4:
             a1->f0x1c0_8 = a2->f0x8_8;
-            v3 = a2->f0x20_32;
-            a1->f0x1d8_32 = v3;
-            v1 = v3;
+            a1->f0x1d8_32 = a2->f0x20_32;
         } else {
-            v4 = a2->f0x8_8;
-            a1->f0x1a8_8 = v4;
-            v1 = (v1 & 0xffffffffffffff00) | v4;
+            a1->f0x1a8_8 = a2->f0x8_8;
         }
     } else {
         a1->f0x192_8 = a2->f0xa_8;
-        v5 = a2->f0x8_16;
-        a1->f0x190_16 = v5;
-        v1 = v5;
+        a1->f0x190_16 = a2->f0x8_16;
     }
-    return v1;
+    return;
 }

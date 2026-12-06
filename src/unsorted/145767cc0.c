@@ -3,7 +3,7 @@
 #include "unsorted/145767cc0.h"
 #include "unsorted/14031c540.h"
 
-uint128_t sub_145767cc0(void *a1, void *a2, uint128_t a3)
+void sub_145767cc0(void *a1, void *a2, uint128_t a3)
 {
     uint128_t v1;
     uint128_t local_28;
@@ -12,5 +12,6 @@ uint128_t sub_145767cc0(void *a1, void *a2, uint128_t a3)
     v1 = *(uint128_t *)(a1 + 32);
     local_28 = *(uint128_t *)(a1 + 64);
     local_18 = v1;
-    return sub_14031c740(a2, a3, &local_18, &local_28);
+    sub_14031c740(a2, a3, &local_18, &local_28);
+    return;
 }

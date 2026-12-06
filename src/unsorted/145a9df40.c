@@ -19,7 +19,7 @@ void sub_145a9df40(struct s_145a9df40_0 *a1)
     v1 = sub_144eda700(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v1 != 0) {
         v2 = (struct class_1463cbb20 *)a1->f0x7d0_64;
-        if ((uint8_t)v2->vt->vf3(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))v2->vt->vf3)(v2)   != 0) {
             sub_1414d5dd0(v1 + 1792, a1->f0x7d0_64);
             sub_140f7b380(a1->f0x7d0_64, 1);
             v3 = (struct s_145a9dfd0_0 *)a1->f0xa18_64;

@@ -42,7 +42,7 @@ void sub_140fb76d0(void)
     v1 = *(ptr_u *)&g_14ab5cee8;
     if (v1 != NULL) {
         if (v1->f0x1c_32 == 2) {
-            if ((uint8_t)VCALL(v1, 3)(v1)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1)   == 0) {
                 QueryPerformanceCounter(&local_18);
                 v2 = local_18;
                 v3 = *(uint64_u *)&g_14ab5ced8;
@@ -81,7 +81,7 @@ L_b13:
         if (v6 != NULL) {
             sub_1435e79b0(v6);
             v7 = *(ptr_u *)&g_14ab5cee8;
-            if ((uint8_t)VCALL(v7, 3)(v7)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 3))(v7)   != 0) {
                 sub_1435e7950(*(uint64_u *)&g_14ab5cee8);
             }
         }
@@ -194,7 +194,7 @@ L_b13:
         v38 = v37 - 1;
         v39 = *(ptr_u *)(*(uint64_u *)&g_14ab5cec8 + (v37 << 3) - 8);
         if (v39->f0x1c_32 == 4 && *(uint32_u *)&g_14abbef40 - v39->f0x18_32 >= 500) {
-            sub_144d9c130(v39);
+            sub_144d9c130(v39, 224);
             v40 = (uint32_t)*(uint16_u *)&g_14ab5ced0 - 1;
             if (v40 > (uint16_t)v38) {
                 v41 = (uint16_t)v38;

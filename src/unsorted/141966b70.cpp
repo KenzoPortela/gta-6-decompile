@@ -35,10 +35,10 @@ uint64_t class_146408570::vf32(uint32_t a2, struct s_141187eb0_0 *a3)
             rax = VCALL(a3, 3)(a3);
             if (v4 == (uint32_t)rax && (a3->f0x28_8 & 2) != 0) {
                 VCALL(a3, 72)(a3, &local_48);
-                local_78 = *(uint128_t *)(((char *)(v3)) + 112);
+                local_78 = *(uint128_t *)(v3 + 112);
                 sub_144dc3790(&local_78, &local_58);
                 v5 = local_58;
-                v6 = sub_141394550(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 256)), &local_68);
+                v6 = sub_141394550((void *)this + 256, &local_68);
                 v7 = v_fsub32x4(local_68, v5);
                 v8 = v_fsub32x4(local_48, v5);
                 v9 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);

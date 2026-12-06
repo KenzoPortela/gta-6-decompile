@@ -236,7 +236,7 @@ void sub_1403921f0(struct s_1403921f0_0 *a1);
 int32_t sub_140392300(uint32_t a1);
 void sub_140392320(struct s_140392370_0 *a1);
 void sub_140392360(struct s_140392370_0 *a1);
-uint128_t sub_140392370(struct s_140392370_0 *a1);
+void sub_140392370(struct s_140392370_0 *a1);
 void sub_1403923b0(uint64_t a1);
 
 #ifdef __cplusplus

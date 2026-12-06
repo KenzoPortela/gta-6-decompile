@@ -47,7 +47,7 @@ void sub_143810120(struct s_143810120_0 *a1, uint32_t a2, uint8_t a3)
             if (v6 == NULL) {
                 v1 = v5;
             } else {
-                sub_145883d30(v6);
+                sub_145883d30(v6, 1);
                 sub_143d30e70(v6->f0xec_32, v6->f0xf0_64);
                 v1 = a1->f0x9c_32;
             }
@@ -65,7 +65,7 @@ void sub_1438101e0(struct s_1438101e0_0 *a1, uint8_t a2)
     uint64_t r8;
     struct s_144553610_0 *v1;
 
-    if ((uint8_t)sub_145a3ef00(a1->f0x9c_32, __noarg, r8)   != 0) {
+    if ((uint8_t)sub_145a3ef00(a1->f0x9c_32, a2, r8)   != 0) {
         sub_1433945f0(a1, a2);
         if (a2 != 0) {
             v1 = (struct s_144553610_0 *)sub_14018f470(sub_14506c3d0(a1->f0x9c_32));

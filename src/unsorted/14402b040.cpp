@@ -6,7 +6,7 @@
 #include "unsorted/1440339b0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14402b040(void)
+uint64_t sub_14402b040(void)
 {
     uint64_t v1;
 
@@ -15,5 +15,5 @@ void sub_14402b040(void)
         sub_144d9c130(v1);
     }
     *(uint128_u *)&g_14ab43030 = 0;
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_14ab42f70))->ctor_20(); return;
+    return ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_14ab42f70))->ctor_20();
 }

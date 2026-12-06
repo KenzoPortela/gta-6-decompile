@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/141f895d0.h"
 #include "unsorted/140066af0.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/14047ee80.h"
 
 void sub_141f895d0(struct s_141f895d0_0 *a1)
@@ -70,8 +70,8 @@ void sub_141f895d0(struct s_141f895d0_0 *a1)
         for (;;) {
             sub_140482540(*(uint64_u *)(local_648 + ((uint64_t)(uint32_t)v13 << 3) + 568));
             v15 = v14 - 1;
-            if (v15 < 3) break;
             v13 = v13 - 1;
+            if (v15 < 3) break;
             v14 = v15;
         }
     }

@@ -19,7 +19,7 @@ struct class_146321c50 *class_146321c50::ctor_2(void *a2, uint64_t a3, struct s_
     v1 = (struct s_145bd3920_33 *)a6;
     v2 = (struct s_145bd3920_32 *)a5;
     ((struct class_146321c00 *)((struct class_146321c00 *)self))->ctor(a2, a3);
-    self->vt = ((struct class_146321c50_vtbl *)((void *)&g_146321c50));
+    self->vt = (void *)&g_146321c50;
     v3 = a4->f0x0_64;
     if (v3 == 0) {
         v4 = a4->f0x8_64;

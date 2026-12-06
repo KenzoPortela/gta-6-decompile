@@ -14,10 +14,10 @@ void sub_145a25ee0(uint64_t a1, struct class_1463e18c0 *a2)
 struct class_1463e18c0 *class_1463e18c0::ctor()
 {
     this->f0x8_32 = 0;
-    this->vt = ((struct class_1463e18c0_vtbl *)((void *)&g_1463e18c0));
+    this->vt = (void *)&g_1463e18c0;
     this->f0x10_32 = 0;
     this->f0x34_64 = 0;
-    *(uint128_t *)(((char *)((void *)this)) + 32) = 0;
+    *(uint128_t *)((void *)this + 32) = 0;
     this->f0x30_8 = 0;
     return this;
 }

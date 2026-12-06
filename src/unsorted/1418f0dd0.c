@@ -32,11 +32,8 @@ int8_t sub_1418f0dd0(struct s_1418f0dd0_0 *a1, uint8_t a2)
     return 0;
 }
 
-int8_t sub_1418f0e20(struct s_1418f0e20_0 *a1)
+void sub_1418f0e20(struct s_1418f0e20_0 *a1)
 {
-    uint8_t v1;
-
-    v1 = (a1->f0x3c_8 & 0xfc) | 2;
-    a1->f0x3c_8 = v1;
-    return v1;
+    a1->f0x3c_8 = (a1->f0x3c_8 & 0xfc) | 2;
+    return;
 }

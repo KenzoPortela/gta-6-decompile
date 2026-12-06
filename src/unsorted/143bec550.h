@@ -24,15 +24,15 @@ extern "C" {
 #define s_143bec550_32 s_140060340_1
 #define s_143bec550_33 s_1400668b0_32
 #define s_143bec790_32 s_140cf3050_35
-#define s_143bec790_33 s_1400bf940_32
+#define s_143bec790_33 s_1400bf940_16
 #define s_143bec790_34 s_1401004e0_38
 #define s_143bec790_35 s_1400019e0_34
 #define s_143bec790_36 s_14055fa30_33
-#define s_143becee0_32 s_1400bf940_32
+#define s_143becee0_32 s_1400bf940_16
 #define s_143becee0_33 s_1400019e0_34
 #define s_143becee0_34 s_140cf3050_35
 #define s_143bed230_33 s_1400554e0_0
-#define s_143bed5f0_32 s_1400bf940_32
+#define s_143bed5f0_32 s_1400bf940_16
 #define s_143bed5f0_33 s_140036ff0_33
 #define s_143bed5f0_34 s_1401506a0_32
 #define s_143bed5f0_35 s_1400019e0_34
@@ -45,7 +45,7 @@ extern "C" {
 #define s_143bede50_33 s_1404be590_34
 #define s_143bede50_35 s_1402e1410_0
 #define s_143bede50_36 s_140049890_33
-#define s_143bede50_39 s_1400bf940_32
+#define s_143bede50_39 s_1400bf940_16
 #define s_143bede50_40 s_1400019e0_34
 #define s_143bede50_41 s_140cf3050_35
 #define s_143bede50_42 s_1402e1a80_40
@@ -99,7 +99,7 @@ extern "C" {
 #define s_143bf1400_33 s_140001440_34
 #define s_143bf1400_36 s_140057960_0
 #define s_143bf1400_41 s_14006abe0_32
-#define s_143bf1400_51 s_1400bf940_32
+#define s_143bf1400_51 s_1400bf940_16
 #define s_143bf1400_52 s_140001440_34
 
 struct s_143bec790_1 {
@@ -569,17 +569,17 @@ void sub_143becee0(struct s_143becee0_0 *a1, struct s_143becee0_1 *a2, struct s_
 uint64_t sub_143bed230(struct s_143bed230_0 *a1, struct s_143bed230_1 *a2, struct s_143bed230_2 *a3);
 void sub_143bed5f0(struct s_143bed5f0_0 *a1, struct s_143bed5f0_1 *a2, struct s_143bed5f0_2 *a3);
 void sub_143bede50(struct s_143bede50_0 *a1, struct s_143bede50_1 *a2, struct s_143bede50_2 *a3);
-void sub_143beeac0(void *a1);
+int8_t sub_143beeac0(void *a1);
 void sub_143beead0(void *a1, uint32_t a2);
 void sub_143beec70(struct s_143beec70_0 *a1, uint32_t a2, struct s_143beec70_2 *a3);
 void sub_143bef880(struct s_143bef880_0 *a1, struct s_143bef880_1 *a2);
 int32_t sub_143bef8e0(struct s_143bf0500_0 *a1, void *a2, void *a3, struct s_143bf0500_3 *a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8);
 void sub_143bef9b0(struct s_143bef9b0_0 *a1, struct s_143bef9b0_1 *a2, uint32_t a3, struct s_143befe00_2 *a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint8_t a9, uint32_t a10, uint8_t a11, uint8_t a12, uint8_t a13);
-void sub_143befca0(struct s_143befca0_0 *a1);
+uint64_t sub_143befca0(struct s_143befca0_0 *a1);
 uint64_t sub_143befe00(void *a1, struct s_143befe00_1 *a2, struct s_143befe00_2 *a3, void *a4, uint64_t a5, uint32_t a6, uint8_t a7, uint32_t a8);
 int32_t sub_143beffa0(uint64_t a1, uint32_t a2, uint32_t a3);
-void sub_143bf0080(uint64_t a1, struct s_143bf0190_0 *a2, struct s_143bf0080_2 *a3, void *a4);
-void sub_143bf0090(uint64_t a1, struct s_143bf0090_1 *a2, struct s_143bf0090_2 *a3);
+int32_t sub_143bf0080(uint64_t a1, struct s_143bf0190_0 *a2, struct s_143bf0080_2 *a3, void *a4);
+int32_t sub_143bf0090(uint64_t a1, struct s_143bf0090_1 *a2, struct s_143bf0090_2 *a3);
 int32_t sub_143bf00a0(uint32_t a1, uint32_t a2);
 int32_t sub_143bf0190(struct s_143bf0190_0 *a1, uint32_t a2, void *a3);
 int32_t sub_143bf0500(struct s_143bf0500_0 *a1, uint64_t a2, struct s_143bf0500_2 *a3, struct s_143bf0500_3 *a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8);
@@ -589,8 +589,8 @@ void sub_143bf0af0(void *a1, uint32_t a2);
 void sub_143bf0b90(struct s_143bf0b90_0 *a1, uint32_t a2, struct s_143bf0b90_2 *a3);
 void sub_143bf0f90(struct s_143bf0f90_0 *a1, uint32_t a2);
 int32_t sub_143bf0fd0(void *a1);
-void sub_143bf1000(struct s_143bf1000_0 *a1);
-void sub_143bf1080(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint32_t a8, uint32_t a9, uint8_t a10, uint8_t a11, uint8_t a12);
+uint64_t sub_143bf1000(struct s_143bf1000_0 *a1);
+uint64_t sub_143bf1080(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint32_t a8, uint32_t a9, uint8_t a10, uint8_t a11, uint8_t a12);
 void sub_143bf1360(void *a1, uint32_t a2);
 void sub_143bf1370(struct s_143bf1370_0 *a1, uint32_t a2, uint64_t a3);
 void sub_143bf1400(uint32_t a1, uint32_t a2, uint32_t a3, struct s_143bf1400_3 *a4, uint64_t a5, uint64_t a6, uint32_t a7, uint64_t a8, uint8_t a9, uint8_t a10, uint8_t a11, uint32_t a12, uint64_t a13);

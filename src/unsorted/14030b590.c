@@ -13,7 +13,7 @@ int8_t sub_14030b590(void)
 
 void sub_14030b5a0(void)
 {
-    uint32_t v1, v2, v4, v8;
+    uint32_t v1, v2, v4, v8, v9;
     uint64_t v3, v5, v6;
     struct s_14030b630_0 *v7;
     uint32_t local_24;
@@ -37,7 +37,7 @@ void sub_14030b5a0(void)
         if (v3 != v8) {
             *(uint64_u *)v5 = *(uint64_u *)(g_14a99d678 + ((uint64_t)(v8 - 1) << 3));
         }
-        *(uint32_u *)&g_14a99d674 = *(uint32_u *)&g_14a99d674 - 1;
+        v9 = atomic_add32((uint64_t)&g_14a99d674, 0xffffffff);
         v3 = v3 - 1;
         v4 = v4 - 1;
     } while (v4 != 0);

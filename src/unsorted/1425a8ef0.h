@@ -20,9 +20,9 @@ extern const v256_t g_14615f2a0;
 extern const v256_t g_14615f2c0;
 extern const v256_t g_14615f2e0;
 
-uint128_t sub_1425a8ef0(uint64_t a1, void *a2);
-uint128_t sub_1425a8f00(struct s_1425a8f00_0 *a1, struct s_1425a8f00_1 *a2);
-uint128_t sub_1425a9300(void *a1, uint64_t a2);
+void sub_1425a8ef0(uint64_t a1, void *a2);
+void sub_1425a8f00(struct s_1425a8f00_0 *a1, struct s_1425a8f00_1 *a2);
+void sub_1425a9300(void *a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

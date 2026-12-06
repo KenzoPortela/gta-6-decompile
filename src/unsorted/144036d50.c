@@ -6,9 +6,9 @@
 
 void sub_144036d50(struct s_144036d50_0 *a1, struct s_144036d50_1 *a2)
 {
-    uint64_t v1, v3, v4, v5, v7;
-    uint32_t v2;
-    void *v6;
+    uint64_t v1, v5, v6, v7, v9;
+    uint32_t v2, v4;
+    void *v3, *v8;
 
     v1 = a1->f0x20_64;
     if (v1 == 0) {
@@ -18,19 +18,21 @@ void sub_144036d50(struct s_144036d50_0 *a1, struct s_144036d50_1 *a2)
     if (v2 == 0) {
         return;
     }
-    v3 = 0;
+    v3 = (void *)a1 + 40;
+    v4 = v2 - 1;
+    v5 = 0;
     for (;;) {
-        v4 = a2->f0x0_64;
-        v5 = a2->f0x8_64;
-        v6 = (void *)a1 + 40 + a1->f0x10_32 * (uint32_t)v3;
-        if (v4 == 0) {
-            v7 = ((fn_t)v5)(v1, v6);
+        v6 = a2->f0x0_64;
+        v7 = a2->f0x8_64;
+        v8 = v3 + a1->f0x10_32 * (uint32_t)v5;
+        if (v6 == 0) {
+            v9 = ((fn_t)v7)(v1, v8);
         } else {
-            v7 = ((fn_t)v5)(v4, v1, v6);
+            v9 = ((fn_t)v7)(v6, v1, v8);
         }
-        if ((uint32_t)v7 == 1) break;
-        if (v2 - 1 != (uint32_t)v3) {
-            v3 = (uint32_t)(v3 + 1);
+        if ((uint32_t)v9 == 1) break;
+        if (v4 != (uint32_t)v5) {
+            v5 = (uint32_t)(v5 + 1);
         } else {
             break;
         }

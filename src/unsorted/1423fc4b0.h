@@ -31,7 +31,7 @@ int32_t sub_1423fc560(struct s_1423fc560_0 *a1, int8_t a2);
 int32_t sub_1423fc570(struct s_1423fc570_0 *a1);
 void sub_1423fc580(struct s_1423fc580_0 *a1);
 void sub_1423fc5d0(struct s_1423fc5d0_0 *a1);
-int32_t sub_1423fc620(struct s_1423fc620_0 *a1);
+void sub_1423fc620(struct s_1423fc620_0 *a1);
 void sub_1423fc640(struct s_1423fc640_0 *a1);
 void sub_1423fc700(struct s_1423fc700_0 *a1);
 

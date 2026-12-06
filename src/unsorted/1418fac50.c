@@ -36,7 +36,7 @@ int32_t sub_1418fac50(struct s_1418fac50_0 *a1, struct s_1418fac50_1 *a2)
             }
             v2 = (void *)v1->f0x20_64;
             if (v2 != NULL) {
-                if ((uint8_t)VCALL(v2, 16)(v2, &g_1491ace80)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 16))(v2, &g_1491ace80)   != 0) {
                     return 0;
                 }
                 if ((a1->f0x838_8 & 2) == 0) goto L_b3;

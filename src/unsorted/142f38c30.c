@@ -19,7 +19,10 @@ int8_t sub_142f38c30(uint32_t a1)
         return 1;
     }
     v2 = v1->f0xfa_8;
-    if (v2 > 14 || !(((uint32_t)0x718d >> ((uint32_t)v2 & 0x1f)) & 1)) {
+    if (v2 > 14) {
+        return 0;
+    }
+    if (!(((uint32_t)0x718d >> ((uint32_t)v2 & 0x1f)) & 1)) {
         return 0;
     }
     v3 = (struct s_142f38c30_34 *)v1->f0x20_64;

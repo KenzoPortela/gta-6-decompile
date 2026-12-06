@@ -17,7 +17,7 @@ struct s_145ebe050_0;
 
 extern const v256_t g_1461631c0;
 
-uint128_t sub_145ebe050(struct s_145ebe050_0 *a1);
+void sub_145ebe050(struct s_145ebe050_0 *a1);
 
 #ifdef __cplusplus
 }

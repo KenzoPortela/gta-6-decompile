@@ -133,15 +133,15 @@ struct class_14659e650 *sub_1441c3e00(void)
     return *(ptr_u *)&g_146cb3990;
 }
 
-void sub_1441c3e10(void)
+void *sub_1441c3e10(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(176);
+    v1 = (void *)sub_144d9c160(176, 8);
     if (v1 != NULL) {
         sub_1441c3e60(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1441c3e40(uint64_t a1, void *a2)

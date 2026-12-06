@@ -28,9 +28,12 @@ int8_t sub_142d9bce0(struct s_142d9bce0_0 *a1, struct s_1453b78a0_0 *a2, uint16_
     if (v1 != 0x1ffff) {
         v2 = *(ptr_u *)&g_14ab7f648;
         v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
-        if ((v1 ^ v3) <= 0x1ffff && (v4 = v2->f0x30_32, (v3 & v4) == v4)) {
-            if (v2->f0x0_64 != 0) {
-                return 0;
+        if ((v1 ^ v3) <= 0x1ffff) {
+            v4 = v2->f0x30_32;
+            if ((v3 & v4) == v4) {
+                if (v2->f0x0_64 != 0) {
+                    return 0;
+                }
             }
         }
     }

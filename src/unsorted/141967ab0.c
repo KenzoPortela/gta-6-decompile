@@ -14,7 +14,7 @@
 #include "unsorted/145478af0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_141967ab0(struct s_141967ab0_0 *a1, struct s_141967ab0_1 *a2)
+uint64_t sub_141967ab0(struct s_141967ab0_0 *a1, struct s_141967ab0_1 *a2)
 {
     struct s_141967ab0_33 *v1;
     uint32_t v2, v3, v4, v6;
@@ -63,11 +63,11 @@ L_b6:
             if (*(uint32_u *)(v10 + 16) == a2->f0x10_32) {
                 v11 = sub_141967dc0(a2->f0x24_8);
                 if (((uint32_t)*(uint8_t *)(v10 + 36) >> ((uint32_t)v11 & 0x1f)) & 1 && *(uint8_t *)(v10 + 37) == a2->f0x25_8) {
-                    sub_144d9dab0(&g_1499a80c8); return;
+                    return sub_144d9dab0(&g_1499a80c8);
                 }
                 sub_14193b390(v10, a2);
                 *(uint8_t *)(v10 + 38) = 1;
-                sub_144d9dab0(&g_1499a80c8); return;
+                return sub_144d9dab0(&g_1499a80c8);
             }
             if (v6 == 1) {
                 v8 = 1;
@@ -99,13 +99,13 @@ L_b6:
         v8 = 0;
     }
     if ((uint32_t)v8 == a1->f0x10_32) {
-        sub_141967df0((void *)a1 + 16, ((uint32_t)v8 > 1 ? (uint32_t)v8 >> 1 : 1) + (uint32_t)v8);
+        sub_141967df0((void *)a1 + 16, ((uint32_t)v8 > 1 ? (uint32_t)v8 >> 1 : 1) + (uint32_t)v8, __noarg);
         v8 = a1->f0x14_32;
     }
     v18 = (void *)a1->f0x18_64;
     a1->f0x14_32 = v8 + 1;
     if (v18 == NULL) {
-        sub_144d9dab0(&g_1499a80c8); return;
+        return sub_144d9dab0(&g_1499a80c8);
     }
     v19 = v18 + (uint64_t)(uint32_t)v8 * 48;
     *(uint32_u *)(v19 + 16) = 0x1ffff;
@@ -126,7 +126,7 @@ L_b6:
         *(uint8_t *)(v19 + 37) = 0;
     }
     sub_14193b390(v19, a2);
-    sub_144d9dab0(&g_1499a80c8); return;
+    return sub_144d9dab0(&g_1499a80c8);
 }
 
 uint64_t sub_141967dc0(uint8_t a1)

@@ -7,23 +7,23 @@
 
 void sub_1420a2730(void *a1, uint32_t a2)
 {
-    uint64_t v1;
-    struct s_1420a2730_32 *v2;
-    uint32_t v3;
+    uint64_t v1, v2;
+    struct s_1420a2730_32 *v3;
+    uint32_t v4;
 
-    v1 = 0;
+    v1 = (uint64_t)a2 << 3;
+    v2 = 0;
     do {
-        v2 = *(ptr_u *)(a1 + v1);
-        if (v2 == NULL) goto continue_b4;
-        v3 = v2->f0x30_32;
-        v2->f0x30_32 = v3 - 1;
-        if (v3 == 1) {
-            sub_144e3f350(v2);
-            sub_144d9c130(v2);
+        v3 = *(ptr_u *)(a1 + v2);
+        if (v3 == NULL) goto continue_b4;
+        v4 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
+        if (v4 == 1) {
+            sub_144e3f350(v3);
+            sub_144d9c130(v3, 64);
         }
     continue_b4:
-        v1 = v1 + 8;
-    } while ((uint64_t)a2 << 3 != v1);
+        v2 = v2 + 8;
+    } while (v1 != v2);
     if (a1 != NULL) {
         sub_144d9c130(a1); return;
     }

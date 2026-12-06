@@ -353,7 +353,7 @@
 #include "unsorted/145d93760.h"
 #include "unsorted/145d937c0.h"
 
-void sub_14377cf60(void)
+int32_t sub_14377cf60(void)
 {
     uint64_t v1, v2, v3, v4;
 
@@ -1331,7 +1331,7 @@ void sub_14377cf60(void)
     *(ptr_u *)&g_148fe3180 = (void *)&g_148fe3148;
     *(ptr_u *)&g_14abce390 = (void *)&g_148fe3188;
     *(ptr_u *)&g_148fe31b0 = (void *)&g_1461f7390;
-    sub_1412ec560(((struct s_1401424c0_35 *)(&g_148fe31c0)));
+    sub_1412ec560(&g_148fe31c0);
     atexit(sub_1437808c0);
     *(uint64_u *)&g_148fe3288 = 127;
     *(uint64_u *)&g_148fe3280 = 0xffffffff00000000;
@@ -1536,5 +1536,5 @@ void sub_14377cf60(void)
     *(uint128_u *)&g_148fe3bb0 = 0;
     atexit(sub_143780950);
     ((struct class_14650a3b0 *)((struct class_14650a3b0 *)&g_148fe3c00))->ctor();
-    atexit(sub_143780990); return;
+    return atexit(sub_143780990);
 }

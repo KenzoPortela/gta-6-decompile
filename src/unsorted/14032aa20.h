@@ -27,7 +27,7 @@ struct s_14032aa20_0;
 extern const uint8_t g_1463936f0[];
 extern const uint8_t g_146393750[];
 
-void sub_14032aa20(struct s_14032aa20_0 *a1);
+uint64_t sub_14032aa20(struct s_14032aa20_0 *a1);
 
 #ifdef __cplusplus
 }

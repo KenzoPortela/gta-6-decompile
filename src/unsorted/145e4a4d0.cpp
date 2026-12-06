@@ -26,7 +26,7 @@ int32_t class_1466164d0::vf4(struct s_14004dc20_0 *a2)
         if (v3 == NULL) {
             v2 = 0;
         } else {
-            v4 = (struct s_145e4a4d0_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v3->f0x650_64)), 137);
+            v4 = (struct s_145e4a4d0_34 *)sub_144f3ea40(v3->f0x650_64, 137);
             if (v4 == NULL) {
                 v2 = 0;
             } else if ((v4->f0xd0_32 & 0x1fc0000) != 0x80000) {

@@ -49,7 +49,11 @@ int32_t sub_141c83190(struct s_141c83190_0 *a1)
         return 0;
     }
     v7 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));
-    if (((v7 >> 17) & 0x3ff) != v4 >> 22 || (v8 = v6->f0x30_32, (v7 & v8) != v8)) {
+    if (((v7 >> 17) & 0x3ff) != v4 >> 22) {
+        return 0;
+    }
+    v8 = v6->f0x30_32;
+    if ((v7 & v8) != v8) {
         return 0;
     }
     v9 = (void *)v6->f0x0_64;

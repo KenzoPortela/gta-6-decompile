@@ -8,9 +8,9 @@ void sub_142f01990(uint64_t a1, struct class_1463acfb0 *a2)
 {
     if (a2 != NULL) {
         ((struct class_1463a1e70 *)((struct class_1463a1e70 *)a2))->ctor();
-        a2->vt = ((struct class_1463acfb0_vtbl *)((void *)&g_1463acfb0));
-        *(v256_u *)(((char *)((void *)a2)) + 16) = v256(0, 0, 0, 0);
-        *(v256_u *)(((char *)((void *)a2)) + 36) = v256(0, 0, 0, 0);
+        a2->vt = (void *)&g_1463acfb0;
+        *(v256_u *)((void *)a2 + 16) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)a2 + 36) = v256(0, 0, 0, 0);
     }
     return;
 }

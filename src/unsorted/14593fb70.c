@@ -33,16 +33,15 @@ struct s_14593fb70_0 *sub_14593fb70(struct s_14593fb70_0 *a1, uint64_t a2)
     return a1;
 }
 
-uint128_t sub_14593fc40(void *a1, uint128_t a2, float a3)
+void sub_14593fc40(void *a1, uint128_t a2, float a3)
 {
     float v1;
-    uint128_t v2, v3, v4, v5;
+    uint128_t v2, v3, v4;
 
     v1 = f32_round_floor(f32_sqrt(f32_round_floor(as_f32((uint32_t)a2))));
     v2 = (uint128_t)as_u32(a3);
     v3 = v_fmax_x86_32x4(v_fmul32x4(v_shuffle32x4(insert128(a2, as_u32(v1), 0, 32), insert128(a2, as_u32(v1 + v1), 0, 32), 0, 4, 2, 3), 0x4300000043800000), v_shuffle32x4(v2, v2, 0, 0, 0, 0));
     v4 = v_ftosi_rtz32x4(v3);
-    v5 = v4 | (v_ftosi_rtz32x4(v_fsub32x4(v3, u128(0x4f0000004f000000, 0x4f0000004f000000))) & v_ashr32x4(v4, 31));
-    *(uint64_u *)a1 = v5;
-    return v5;
+    *(uint64_u *)a1 = v4 | (v_ftosi_rtz32x4(v_fsub32x4(v3, u128(0x4f0000004f000000, 0x4f0000004f000000))) & v_ashr32x4(v4, 31));
+    return;
 }

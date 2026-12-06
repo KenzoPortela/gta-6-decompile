@@ -6,7 +6,7 @@
 
 void sub_14185a720(struct s_14185a720_0 *a1, void *a2)
 {
-    uint64_t v1, v3;
+    uint64_t v1, v3, v4;
     struct s_14185a720_32 *v2;
     uint8_t local_59;
     uint8_t local_58[16];
@@ -30,10 +30,11 @@ void sub_14185a720(struct s_14185a720_0 *a1, void *a2)
             v2 = (struct s_14185a720_32 *)v2->f0x1d0_64;
             *(ptr_u *)local_58 = v2;
         }
+        v4 = v3 - 1;
         if (v3 == 0 || v2 == NULL) {
             break;
         } else {
-            v3 = v3 - 1;
+            v3 = v4;
         }
     }
     return;

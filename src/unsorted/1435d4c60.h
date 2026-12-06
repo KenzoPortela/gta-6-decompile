@@ -40,8 +40,8 @@ extern uint16_t g_148d3bc44;
 extern uint16_t g_148d3bc46;
 
 void sub_1435d4c60(void);
-uint64_t sub_1435d4d20(uint8_t a1);
-void sub_1435d5170(uint64_t a1, struct s_142035ba0_0 *a2);
+void sub_1435d4d20(uint8_t a1);
+uint64_t sub_1435d5170(uint64_t a1, struct s_142035ba0_0 *a2);
 void sub_1435d5180(void);
 
 #ifdef __cplusplus

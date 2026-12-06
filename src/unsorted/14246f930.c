@@ -23,7 +23,7 @@ void sub_14246f930(struct class_14662c270 *a1, uint64_t a2, struct s_1404a7310_2
         *(uint8_t *)&local_5e[22] = 0;
         local_3d8 = *(uint128_t *)a4;
         if (v1 != 0xe38fcf16) {
-            ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(v1,   &v2);
+            sub_1451e3ee0(v1,   &v2);
             *(uint32_u *)&local_5e[18] = v2;
         }
         sub_1404a72c0(a1, a2, a3, &local_3d8, 1);

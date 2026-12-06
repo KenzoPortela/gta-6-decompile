@@ -33,12 +33,10 @@ int32_t sub_145b232b0(void *a1, struct s_145b233d0_0 *a2)
         v3 = *(ptr_u *)&local_30[8];
         v1 = v2;
         if (v3 != NULL) {
-            v4 = v3->f0x8_32;
-            v3->f0x8_32 = v4 - 1;
+            v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
             if (v4 == 1) {
                 VCALL(v3, 1)(v3);
-                v5 = v3->f0xc_32;
-                v3->f0xc_32 = v5 - 1;
+                v5 = atomic_add32((uint64_t)&v3->f0xc_32, 0xffffffff);
                 if (v5 == 1) {
                     VCALL(v3, 2)(v3);
                 }
@@ -46,12 +44,10 @@ int32_t sub_145b232b0(void *a1, struct s_145b233d0_0 *a2)
         }
         v6 = *(ptr_u *)&local_50[8];
         if (v6 != NULL) {
-            v7 = v6->f0x8_32;
-            v6->f0x8_32 = v7 - 1;
+            v7 = atomic_add32((uint64_t)&v6->f0x8_32, 0xffffffff);
             if (v7 == 1) {
                 v6->vt->vf1(v6);
-                v8 = v6->f0xc_32;
-                v6->f0xc_32 = v8 - 1;
+                v8 = atomic_add32((uint64_t)&v6->f0xc_32, 0xffffffff);
                 if (v8 == 1) {
                     v6->vt->vf2(v6);
                 }
@@ -67,7 +63,7 @@ int32_t sub_145b23380(uint64_t a1)
 
     v1 = sub_14581fef0(a1);
     if ((uint8_t)v1 == 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31de8, 1, __noarg, 49, 0x4abe1f35, 8, "ros.attrs.refresh");
+        sub_1402675a0(&g_146c31de8, 1, __noarg, 49, 0x4abe1f35, 8, "ros.attrs.refresh");
         v1 = (uint32_t)v1;
     }
     return v1;

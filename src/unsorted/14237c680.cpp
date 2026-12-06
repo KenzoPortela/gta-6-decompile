@@ -8,8 +8,8 @@ void sub_14237c680(uint64_t a1, struct class_1461cd6d0 *a2)
 {
     if (a2 != NULL) {
         ((struct class_1461c9e10 *)((struct class_1461c9e10 *)a2))->ctor();
-        a2->vt = ((struct class_1461cd6d0_vtbl *)((void *)&g_1461cd6d0));
-        *(uint128_u *)(((char *)((void *)a2)) + 16) = 0;
+        a2->vt = (void *)&g_1461cd6d0;
+        *(uint128_u *)((void *)a2 + 16) = 0;
     }
     return;
 }

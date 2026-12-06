@@ -88,8 +88,8 @@ int8_t sub_142e24ab0(uint32_t a1, uint8_t a2, uint32_t a3, uint32_t a4, uint8_t 
 void sub_142e24b40(struct s_142e24b40_0 *a1, void *a2, void *a3);
 void sub_142e24b70(void *a1, struct s_142e24b70_1 *a2, void *a3, void *a4);
 int8_t sub_142e24d40(void *a1, struct s_142e24d40_1 *a2, struct s_142e24d40_2 *a3, void *a4);
-uint128_t sub_142e24fb0(void *a1, void *a2, void *a3, void *a4);
-uint128_t sub_142e25170(void *a1, void *a2, void *a3, void *a4);
+void sub_142e24fb0(void *a1, void *a2, void *a3, void *a4);
+void sub_142e25170(void *a1, void *a2, void *a3, void *a4);
 void sub_142e25360(void *a1, void *a2, uint32_t a3, void *a4);
 
 #ifdef __cplusplus

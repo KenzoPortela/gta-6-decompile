@@ -10,7 +10,7 @@ extern uint8_t g_147895f00[];
 extern uint8_t g_147895f18[];
 extern uint8_t g_147895f29[];
 
-int32_t sub_141fa8fe0(void);
+void sub_141fa8fe0(void);
 
 #ifdef __cplusplus
 }

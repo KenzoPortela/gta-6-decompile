@@ -68,7 +68,7 @@ int8_t sub_1423c2770(struct s_1423c2770_0 *a1, struct s_1423c27c0_1 *a2);
 int32_t sub_1423c27c0(uint32_t a1, struct s_1423c27c0_1 *a2);
 int32_t sub_1423c2860(struct s_1423c2860_0 *a1);
 void sub_1423c28d0(void *a1, uint16_t a2, void *a3);
-int32_t sub_1423c2920(struct s_1423c2920_0 *a1, void *a2);
+void sub_1423c2920(struct s_1423c2920_0 *a1, void *a2);
 int32_t sub_1423c2960(void *a1);
 void sub_1423c29b0(void *a1, uint16_t a2, void *a3);
 void sub_1423c2a00(struct s_1423c2a00_0 *a1, void *a2);

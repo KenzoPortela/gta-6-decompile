@@ -8,7 +8,7 @@ extern "C" {
 #define s_14123ed60_38 s_14031ef90_34
 #define s_14123ed60_37 s_140831490_32
 #define s_14123ed60_41 s_1408317a0_34
-#define s_14123ed60_1 s_1400044d0_32
+#define s_14123ed60_1 s_1400044d0_16
 #define s_14123ed60_32 s_14000bb80_34
 #define s_14123ed60_33 s_1400dd220_37
 #define s_14123ed60_34 s_140001830_35
@@ -88,7 +88,7 @@ _Static_assert(sizeof(struct s_14123ed60_61) == 40, "");
 
 #define s_14123ed60_0 class_1465b6020
 struct class_1465b6020;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 
 extern v128_t g_149a62620;
 

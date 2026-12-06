@@ -28,9 +28,9 @@ int8_t class_1464f69b0::vf4(struct s_14004dc20_0 *a2)
     }
     v3 = v2->f0x24_32;
     if ((int32_t)v3 >= 0) {
-        v4 = ((struct s_1400ffe30_32 *)(*(ptr_u *)&g_14a9ec8e0));
+        v4 = *(ptr_u *)&g_14a9ec8e0;
         if (v3 < v4->f0x98_16) {
-            v5 = ((struct s_140014c20_0 *)(*(ptr_u *)(v4->f0x90_64 + ((int64_t)(int32_t)v3 << 3))));
+            v5 = *(ptr_u *)(v4->f0x90_64 + ((int64_t)(int32_t)v3 << 3));
             if (v5 != NULL) {
                 v6 = v5->f0x8_32;
                 return v6 == this->f0x14_32;

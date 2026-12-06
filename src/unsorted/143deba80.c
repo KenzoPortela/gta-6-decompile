@@ -28,13 +28,13 @@ struct s_143deba80_0 *sub_143deba80(struct s_143deba80_0 *a1, struct s_143deba80
             ((fn_t)v4)(((uint64_t)a1 + 127) & 0xfffffffffffffff0);
         }
         v5 = a2->f0xc8_64;
+        v1 = (void *)a2 + 112;
         if (v5 != 0) {
             ((fn_t)v5)(((uint64_t)a1 + 127) & 0xfffffffffffffff0, ((uint64_t)a2 + 127) & 0xfffffffffffffff0);
         }
         a1->f0xc0_64 = a2->f0xc0_64;
         a1->f0xc8_64 = v5;
         a1->f0xd0_64 = a2->f0xd0_64;
-        v1 = (void *)a2 + 112;
     }
     v6 = a2->f0x68_64;
     if (v6 != 0) {

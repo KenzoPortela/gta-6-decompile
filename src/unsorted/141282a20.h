@@ -35,8 +35,8 @@ struct class_1462051f0;
 struct s_14013daa0_0;
 struct s_1400016d0_33;
 
-void sub_141282a20(struct s_141282a20_0 *a1, int32_t a2, int32_t a3);
-void sub_141282df0(struct s_141282df0_0 *a1, struct s_145224ba0_1 *a2);
+uint64_t sub_141282a20(struct s_141282a20_0 *a1, int32_t a2, int32_t a3);
+int32_t sub_141282df0(struct s_141282df0_0 *a1, struct s_145224ba0_1 *a2);
 void sub_141282e80(struct s_141282e80_0 *a1, struct s_145224ba0_1 *a2);
 void sub_141282f10(struct s_141282f10_0 *a1);
 void sub_141282f70(void *a1);

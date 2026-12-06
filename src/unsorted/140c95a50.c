@@ -9,7 +9,7 @@
 #include "unsorted/14097a890.h"
 #include "unsorted/1454c0f00.h"
 
-void sub_140c95a50(struct s_140c95a50_0 *a1)
+int8_t sub_140c95a50(struct s_140c95a50_0 *a1)
 {
     uint64_t v1, v3, v4, v5;
     struct s_140c95a50_32 *v2;
@@ -28,7 +28,7 @@ void sub_140c95a50(struct s_140c95a50_0 *a1)
     }
     v5 = sub_140c95ae0(v2->f0x10_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v5;
-    return;
+    return v5;
 }
 
 int32_t sub_140c95ae0(uint32_t a1)
@@ -44,7 +44,10 @@ int32_t sub_140c95ae0(uint32_t a1)
     v1 = *(ptr_u *)&g_14abbe8c8;
     v2 = a1 & 0x1ffff;
     v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
-    if ((~v3 & v1->f0x30_32) != 0 || (v3 & 0x7fe0000) != (a1 & 0xfffe0000)) {
+    if ((~v3 & v1->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v3 & 0x7fe0000) != (a1 & 0xfffe0000)) {
         return 0;
     }
     v4 = (void *)v1->f0x0_64;

@@ -33,7 +33,7 @@ extern uint32_t g_147c1f018;
 
 void sub_145becc90(uint32_t a1);
 void sub_145becce0(void);
-void sub_145beccf0(struct s_145beccf0_0 *a1, struct s_145beccf0_1 *a2);
+uint64_t sub_145beccf0(struct s_145beccf0_0 *a1, struct s_145beccf0_1 *a2);
 void sub_145bece60(uint32_t a1);
 void sub_145becec0(void);
 

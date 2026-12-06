@@ -40,7 +40,7 @@
 int32_t class_1463c6ea0::vf166(struct s_140679050_1 *a2)
 {
     uint64_t rsi;
-    uint64_t v1, v2, v8, v29, v33, v35;
+    uint64_t v1, v2, v8, v29, v33, v36;
     uint32_t v3, v9, v15, v18, v27;
     struct s_140679b40_32 *v4;
     int32_t v5;
@@ -53,7 +53,7 @@ int32_t class_1463c6ea0::vf166(struct s_140679050_1 *a2)
     struct s_140679b40_35 *v17;
     float v20, v21, v23, v32;
     struct s_140679b40_36 *v28;
-    int8_t v36;
+    int8_t v35;
     uint128_t local_78;
     uint128_t local_68;
 
@@ -180,19 +180,18 @@ int32_t class_1463c6ea0::vf166(struct s_140679050_1 *a2)
             } else {
                 if (v5 == 4) {
                     v34 = this->f0x420_8;
+                    v35 = v34;
                     if ((v34 & 0x20) != 0) {
                         return v2;
                     }
                     if ((v34 & 0x40) != 0) {
-                        v35 = sub_14067a4a0(this);
-                        if ((uint8_t)v35 != 0) {
+                        v36 = sub_14067a4a0(this);
+                        if ((uint8_t)v36 != 0) {
                             return v2;
                         }
-                        v36 = this->f0x420_8;
-                    } else {
-                        v36 = v34;
+                        v35 = this->f0x420_8;
                     }
-                    if (v36 < 0) {
+                    if (v35 < 0) {
                         if ((uint8_t)sub_14067a4a0(this) != 0) {
                             return v2;
                         }

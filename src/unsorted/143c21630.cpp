@@ -18,7 +18,7 @@ void sub_143c21630(uint32_t a1)
     if (v1 == NULL) {
         return;
     }
-    if (sub_144f93d60(v1->f0x24_32, ((void *)(v1->f0x28_64)), 13) != 0) {
+    if (sub_144f93d60(v1->f0x24_32, v1->f0x28_64, 13) != 0) {
         return;
     }
     v2 = (struct class_146323980 *)sub_144f97130(48);

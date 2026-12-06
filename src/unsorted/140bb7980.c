@@ -19,12 +19,12 @@ int8_t sub_140bb7980(struct s_140bb7980_0 *a1, struct s_140bb7980_1 *a2, uint64_
         return 0;
     }
     v3 = a1->f0x4_32;
-    if (__builtin_expect(!!(v3 != 0), 0)) {
+    if (v3 != 0) {
         v4 = (struct s_140bb7980_32 *)a1->f0x8_64;
         v5 = v4;
         v6 = 0;
         for (;;) {
-            if (__builtin_expect(!!(v5->f0x8_64 == v2 && v5->f0x0_64 == v1), 0)) {
+            if (v5->f0x8_64 == v2 && v5->f0x0_64 == v1) {
                 if (v5->f0x18_8 == 1) {
                     v7 = v5->f0x10_64;
                     if (v7 == 0) {
@@ -44,15 +44,16 @@ int8_t sub_140bb7980(struct s_140bb7980_0 *a1, struct s_140bb7980_1 *a2, uint64_
                         return 1;
                     }
                     v11 = a1->f0x14_32;
-                    if (__builtin_expect(!!(v11 == 0), 1)) {
+                    if (v11 == 0) {
                         *(uint8_t *)((void *)v4 + v8 + 24) = 0;
                         return 1;
                     }
                     v12 = (void *)a1->f0x18_64;
                     v13 = v12;
                     v14 = 0;
-                    for (; *(uint64_u *)(v13 + 8) != v10 || *(uint64_u *)v13 != v9; v13 = (uint64_t)v13 + 32) {
+                    while (*(uint64_u *)(v13 + 8) != v10 || *(uint64_u *)v13 != v9) {
                         v14 = v14 + 1;
+                        v13 = v13 + 32;
                         if (v11 == v14) {
                             *(uint8_t *)((void *)v4 + v8 + 24) = 0;
                             return 1;
@@ -71,24 +72,25 @@ int8_t sub_140bb7980(struct s_140bb7980_0 *a1, struct s_140bb7980_1 *a2, uint64_
                 }
             }
             v6 = v6 + 1;
-            if (v3 == v6) break;
             v5 = (void *)v5 + 32;
+            if (v3 == v6) break;
         }
     }
     v16 = a1->f0x14_32;
-    if (__builtin_expect(!!(v16 != 0), 0)) {
+    if (v16 != 0) {
         v17 = (void *)a1->f0x18_64;
         v18 = v17;
         v19 = 0;
-        for (; *(uint64_u *)(v18 + 8) != v2 || *(uint64_u *)v18 != v1; v18 = (uint64_t)v18 + 32) {
+        while (*(uint64_u *)(v18 + 8) != v2 || *(uint64_u *)v18 != v1) {
             v19 = v19 + 1;
-            if (__builtin_expect(!!(v16 == v19), 1)) {
+            v18 = v18 + 32;
+            if (v16 == v19) {
                 return 0;
             }
         }
         v20 = v16 - 1;
         *(uint64_u *)a4 = *(uint64_u *)a4 - *(uint64_u *)(v18 + 16);
-        if (__builtin_expect(!!(v20 != (uint32_t)v19), 1)) {
+        if (v20 != (uint32_t)v19) {
             *(v256_u *)v18 = *(v256_u *)(v17 + ((uint64_t)v20 << 5));
             v19 = a1->f0x14_32 - 1;
         }

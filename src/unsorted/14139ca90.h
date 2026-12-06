@@ -65,12 +65,12 @@ struct s_140005a50_0;
 void sub_14139cce0(struct class_14640b970 *a1);
 uint64_t sub_14139cdd0(struct class_14640b970 *a1);
 void *sub_14139cf80(struct class_14640b970 *a1);
-float sub_14139cfe0(struct class_14640b970 *a1);
-uint128_t sub_14139d240(struct s_14139d240_0 *a1, void *a2);
+void sub_14139cfe0(struct class_14640b970 *a1);
+void sub_14139d240(struct s_14139d240_0 *a1, void *a2);
 void sub_14139d2f0(struct class_14640b970 *a1);
 uint128_t sub_14139d650(struct s_14139d6c0_1 *a1);
 void sub_14139d6c0(struct s_14139d6c0_0 *a1, struct s_14139d6c0_1 *a2);
-uint128_t sub_14139d870(struct s_14139da60_0 *a1, struct s_14139d870_1 *a2, uint64_t a3, uint64_t a4);
+void sub_14139d870(struct s_14139da60_0 *a1, struct s_14139d870_1 *a2);
 void sub_14139d920(void *a1, struct s_14139d920_1 *a2);
 
 #ifdef __cplusplus

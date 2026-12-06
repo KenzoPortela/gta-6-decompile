@@ -27,9 +27,9 @@ void class_1463d2340::vf31(void *a2, struct s_1400682f0_33 *a3)
     do {
         v3 = (void *)a3->f0x8_64;
         v4 = (uint64_t)v2 << 4;
-        v5 = *(uint32_u *)(((char *)(v3)) + v4);
+        v5 = *(uint32_u *)(v3 + v4);
         if (v5 == *(uint32_u *)a2) {
-            v6 = *(uint32_u *)(((char *)(sub_14036f160(((void *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 56) + 152)))))) + 156);
+            v6 = *(uint32_u *)(sub_14036f160(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 56) + 152)) + 156);
             if ((uint8_t)sub_144e23920(v6) != 0) {
                 v7 = 2.0f;
             } else {
@@ -44,7 +44,7 @@ void class_1463d2340::vf31(void *a2, struct s_1400682f0_33 *a3)
             v11 = v9;
             do {
                 v12 = v10 >> 1;
-                v13 = ((char *)((void *)v11)) + (v12 << 4);
+                v13 = (void *)v11 + (v12 << 4);
                 v14 = *(uint64_u *)v13;
                 v10 = v14 >= v5 ? v12 : ~v12 + v10;
                 v11 = (struct s_142000cb0_33 *)(v14 < v5 ? (uint64_t)v13 + 16 : (uint64_t)v11);

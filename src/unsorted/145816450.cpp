@@ -4,22 +4,23 @@
 #include "unsorted/1400948a0.h"
 #include "unsorted/140094900.h"
 
-void class_14639dce0::vf5()
+uint64_t class_14639dce0::vf5()
 {
-    void *v1, *v2;
+    uint64_t v1;
+    void *v2, *v3;
 
-    ((struct class_14639b880 *)((struct class_14639b880 *)this))->vf5();
-    v1 = (void *)this->f0x10_64;
-    if (v1 != NULL) {
-        VCALL(v1, 5)(v1);
-        v2 = (void *)this->f0x10_64;
-        VCALL(v2, 57)(v2, 0);
+    v1 = ((struct class_14639b880 *)((struct class_14639b880 *)this))->vf5();
+    v2 = (void *)this->f0x10_64;
+    if (v2 != NULL) {
+        VCALL(v2, 5)(v2);
+        v3 = (void *)this->f0x10_64;
+        v1 = VCALL(v3, 57)(v3, 0);
     }
     this->f0x1c_32 = 0;
-    return;
+    return v1;
 }
 
-void class_14639b880::vf5()
+void *class_14639b880::vf5()
 {
     void *v1, *v2;
 
@@ -29,7 +30,7 @@ void class_14639b880::vf5()
     }
     v2 = (void *)this->vt->vf67__purecall(this);
     if (v2 == NULL) {
-        return;
+        return v2;
     }
-    VCALL(v2, 5)(v2); return;
+    return VCALL(v2, 5)(v2);
 }

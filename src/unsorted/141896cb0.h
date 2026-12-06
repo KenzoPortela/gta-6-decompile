@@ -20,7 +20,7 @@ struct s_1404184a0_37;
 
 extern uint64_t g_149e48bf8;
 
-void class_1463367b0__vf7(uint64_t a1, struct s_141896cb0_1 *a2, uint64_t a3, struct s_145105fd0_1 *a4);
+uint64_t class_1463367b0__vf7(uint64_t a1, struct s_141896cb0_1 *a2, uint64_t a3, struct s_145105fd0_1 *a4);
 
 #ifdef __cplusplus
 }

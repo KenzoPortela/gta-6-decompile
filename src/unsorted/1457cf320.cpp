@@ -17,5 +17,5 @@ void sub_1457cf320(struct class_1466c0cb0 *a1, uint8_t a2)
     if (v2 != NULL) {
         ((struct class_1466c1590 *)(v2))->ctor(((uint32_t)(a2 == 3) << 3) + ((uint64_t)((v1 >> 17) & 1) << 1));
     }
-    sub_14020d670(((struct s_1401774e0_36 *)(a1)), ((struct s_1401774e0_36 *)(v2)), 0); return;
+    sub_14020d670(a1, v2, 0); return;
 }

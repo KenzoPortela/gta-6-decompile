@@ -65,12 +65,12 @@ uint64_t class_14654cb00__vf7(void);
 uint64_t class_14654cb00__vf9(void);
 int32_t sub_143dd6e20(struct class_14654cb00 *a1, uint32_t a2, uint64_t a3, struct class_146203680 *a4);
 int32_t sub_143dd6f60(struct class_14654cb00 *a1, struct class_146203680 *a2, void *a3);
-int32_t sub_143dd71c0(uint32_t a1, struct class_146203680 *a2, uint32_t a3);
-void sub_143dd7410(void);
+void sub_143dd71c0(uint32_t a1, struct class_146203680 *a2, uint32_t a3);
+uint64_t sub_143dd7410(void);
 uint64_t sub_143dd7450(void);
 void sub_143dd7460(struct s_143dd7460_0 *a1);
 void sub_143dd7670(uint32_t a1, struct class_146203680 *a2, uint32_t a3);
-void sub_143dd77a0(void);
+uint64_t sub_143dd77a0(void);
 
 #ifdef __cplusplus
 }

@@ -13,24 +13,25 @@ int8_t sub_14053c4c0(uint32_t a1, void *a2)
 
 int8_t sub_14053c4d0(uint32_t a1, void *a2)
 {
-    uint64_t v1;
-    struct s_14053c4d0_32 *v2;
-    bool v3;
-    uint8_t v4;
+    uint64_t v1, v2;
+    struct s_14053c4d0_32 *v3;
+    bool v4;
+    uint8_t v5;
 
     if (a1 != 0) {
-        v1 = 0;
+        v1 = ((uint64_t)a1 << 3) - 8;
+        v2 = 0;
         for (;;) {
-            v2 = *(ptr_u *)(a2 + v1);
-            v3 = v2->f0x8_64 != 0;
-            v4 = v3;
-            if (__builtin_expect(!!(v3), 0)) {
-                return v4;
+            v3 = *(ptr_u *)(a2 + v2);
+            v4 = v3->f0x8_64 != 0;
+            v5 = v4;
+            if (v4) {
+                return v5;
             }
-            if (__builtin_expect(!!(((uint64_t)a1 << 3) - 8 == v1), 0)) {
-                return v4;
+            if (v1 == v2) {
+                return v5;
             }
-            v1 = v1 + 8;
+            v2 = v2 + 8;
         }
     }
     return 0;

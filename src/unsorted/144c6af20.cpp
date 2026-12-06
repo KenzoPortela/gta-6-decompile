@@ -24,13 +24,13 @@ int32_t class_146704ed0::vf14()
     if (v2 != *(uint64_u *)&g_146dd7ae8) {
         return 2;
     }
-    v3 = ((char *)((void *)this)) + 80;
-    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v3)), 4) == 0) {
+    v3 = (void *)this + 80;
+    if ((uint8_t)sub_14503fa60(v3, 4) == 0) {
         v4 = NULL;
     } else {
-        sub_145100600(((struct s_1403805c0_0 *)(v3)), &local_20);
+        sub_145100600(v3, &local_20);
         v4 = (struct s_140243830_0 *)local_20;
     }
-    sub_1402422a0(((struct class_1466fe7f0 *)(this)), v4);
+    sub_1402422a0(this, v4);
     return 2;
 }

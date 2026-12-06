@@ -28,11 +28,13 @@ uint64_t sub_1418404d0(struct class_1463ba0c0 *a1)
 int8_t sub_141840540(struct s_141840540_0 *a1, uint8_t a2)
 {
     uint64_t v1;
+    uint8_t v2;
 
     if (((a1 == NULL) | ((a2 & 8) == 0)) == 0 && a1->f0x30_8 == 3) {
         v1 = sub_144ead9e0(*(uint32_u *)(a1->f0x20_64 + 612));
+        v2 = 1;
         if ((uint8_t)v1 != 0) {
-            return 1;
+            return v2;
         }
     }
     return 0;

@@ -22,9 +22,10 @@ void class_14633f0a0::vf3(struct s_14000a5e0_0 *a2)
     uint32_t v2, v3, v4;
     struct s_145da9e60_34 *v5;
     uint16_t v6;
-    struct s_145da9e60_33 *v7;
-    uint64_t v8;
-    void *v9;
+    uint8_t v7;
+    struct s_145da9e60_33 *v8;
+    uint64_t v9;
+    void *v10;
 
     v1 = (struct s_145da9e60_32 *)a2->f0x8_64;
     v2 = this->f0x8_32;
@@ -40,27 +41,28 @@ void class_14633f0a0::vf3(struct s_14000a5e0_0 *a2)
             sub_140ac0a80(v5, v2);
         }
         if ((((uint8_t)(v3 >> 24) | (uint8_t)v3) & 1) != 0) {
-            sub_14015dfe0(v5);
-            sub_140ac0b10(v5, (uint8_t)((v3 >> 8) & 1), (uint8_t)((v3 >> 16) & 1), (~(uint8_t)v3 | (uint8_t)(v3 >> 24)) & 1); return;
+            v7 = ~(uint8_t)v3 | (uint8_t)(v3 >> 24);
+            sub_14015dfe0(v5, (__clobbered_rdx & 0xffffffffffffff00) | 1);
+            sub_140ac0b10(v5, (uint8_t)((v3 >> 8) & 1), (uint8_t)((v3 >> 16) & 1), v7 & 1); return;
         }
     } else {
-        v7 = (struct s_145da9e60_33 *)sub_140651480(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), v1, 51, 0, 0, 5);
-        if (v7 == NULL) {
+        v8 = (struct s_145da9e60_33 *)sub_140651480(*(uint64_u *)&g_14ab56e30, v1, 51, 0, 0, 5);
+        if (v8 == NULL) {
             return;
         }
-        v8 = v7->f0x70_64;
-        v9 = (void *)(((uint64_t)v7 + 31) & 0xfffffffffffffff0);
-        if (v8 != 0) {
-            ((fn_t)v8)(v9);
+        v9 = v8->f0x70_64;
+        v10 = (void *)(((uint64_t)v8 + 31) & 0xfffffffffffffff0);
+        if (v9 != 0) {
+            ((fn_t)v9)(v10);
         }
-        if (v9 != NULL) {
-            *(uint32_u *)v9 = v2;
-            *(uint32_u *)(((char *)(v9)) + 4) = v3;
-            *(ptr_u *)(((char *)(v9)) + 8) = v1;
+        if (v10 != NULL) {
+            *(uint32_u *)v10 = v2;
+            *(uint32_u *)(v10 + 4) = v3;
+            *(ptr_u *)(v10 + 8) = v1;
         }
-        v7->f0x60_64 = (uint64_t)sub_143bec1e0;
-        v7->f0x68_64 = (uint64_t)sub_1408d04c0;
-        v7->f0x70_64 = (uint64_t)sub_140004380;
+        v8->f0x60_64 = (uint64_t)sub_143bec1e0;
+        v8->f0x68_64 = (uint64_t)sub_1408d04c0;
+        v8->f0x70_64 = (uint64_t)sub_140004380;
     }
     return;
 }

@@ -34,27 +34,28 @@ int8_t sub_14373f690(void *a1, void *a2, void *a3, uint128_t a4)
 
 int8_t sub_14373f870(void *a1, float a2, uint128_t a3)
 {
-    uint128_t v1, v5, v9, v11, v12, v13, v14, v15, v16, v17;
-    float v2, v3, v4, v6, v7, v8, v10;
+    uint128_t v1, v3, v6, v10, v12, v13, v14, v15, v16, v17, v18;
+    float v2, v4, v5, v7, v8, v9, v11;
 
     v1 = v_fmul32x4(u128(0xbc8efa35bc8efa35, 0xbc8efa35bc8efa35), *(uint128_u *)a1);
     v2 = as_f32((uint32_t)v1) + a2;
-    v3 = as_f32((uint32_t)v_shuffle32x4(v1, v1, 1, 1, 3, 3)) - as_f32((uint32_t)v1);
-    v4 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v3), 0x40490fdb, 0xc0490fdb));
-    v5 = fmodf(v4 + v3, 6.2831855f);
-    v6 = as_f32((uint32_t)v5) - v4;
-    v7 = v2 + as_f32((uint32_t)v_select32x4(insert128(v5, (uint32_t)-(int32_t)(v6 <= -3.1415927f), 0, 32), u128(0x3fc90fdb3fc90fdb, 0x3fc90fdb3fc90fdb), insert128(v5, as_u32(v6 * 0.5f), 0, 32)));
-    v8 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v7), 0x40490fdb, 0xc0490fdb));
-    v9 = fmodf(v8 + v7, 6.2831855f);
-    v10 = as_f32((uint32_t)v9) - v8;
-    v11 = (uint32_t)v_select32x4(insert128(v9, (uint32_t)-(int32_t)(v10 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v9, as_u32(v10), 0, 32));
-    v12 = v_fsub32x4(v_shuffle32x4(v11, v11, 0, 0, 0, 0), v_shuffle32x4(a3, insert128(v1, as_u32(v2), 0, 32), 0, 4, 2, 3));
-    v13 = v_select32x4(v_fcmp_ole32x4(0, v12), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb));
-    v14 = v_fadd32x4(v13, v12);
-    v15 = fmodf(v14, 6.2831855f);
-    v16 = v_fsub32x4(v_shuffle32x4(v15, as_u128(fmodf(v_shuffle32x4(v14, v14, 1, 1, 3, 3), 6.2831855f)), 0, 4, 2, 3), v13);
-    v17 = v_select32x4(v_fcmp_ole32x4(v16, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), v16 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff));
-    return as_f32((uint32_t)v_shuffle32x4(v17, v17, 1, 1, 3, 3)) > as_f32((uint32_t)v17);
+    v3 = insert128(v1, as_u32(v2), 0, 32);
+    v4 = as_f32((uint32_t)v_shuffle32x4(v1, v1, 1, 1, 3, 3)) - as_f32((uint32_t)v1);
+    v5 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v4), 0x40490fdb, 0xc0490fdb));
+    v6 = fmodf(v5 + v4, 6.2831855f);
+    v7 = as_f32((uint32_t)v6) - v5;
+    v8 = v2 + as_f32((uint32_t)v_select32x4(insert128(v6, (uint32_t)-(int32_t)(v7 <= -3.1415927f), 0, 32), u128(0x3fc90fdb3fc90fdb, 0x3fc90fdb3fc90fdb), insert128(v6, as_u32(v7 * 0.5f), 0, 32)));
+    v9 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v8), 0x40490fdb, 0xc0490fdb));
+    v10 = fmodf(v9 + v8, 6.2831855f);
+    v11 = as_f32((uint32_t)v10) - v9;
+    v12 = (uint32_t)v_select32x4(insert128(v10, (uint32_t)-(int32_t)(v11 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v10, as_u32(v11), 0, 32));
+    v13 = v_fsub32x4(v_shuffle32x4(v12, v12, 0, 0, 0, 0), v_shuffle32x4(a3, v3, 0, 4, 2, 3));
+    v14 = v_select32x4(v_fcmp_ole32x4(0, v13), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb));
+    v15 = v_fadd32x4(v14, v13);
+    v16 = fmodf(v15, 6.2831855f);
+    v17 = v_fsub32x4(v_shuffle32x4(v16, as_u128(fmodf(v_shuffle32x4(v15, v15, 1, 1, 3, 3), 6.2831855f)), 0, 4, 2, 3), v14);
+    v18 = v_select32x4(v_fcmp_ole32x4(v17, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), v17 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff));
+    return as_f32((uint32_t)v_shuffle32x4(v18, v18, 1, 1, 3, 3)) > as_f32((uint32_t)v18);
 }
 
 int32_t class_1465eda00::vf4(struct s_14373fa00_1 *a2)
@@ -65,12 +66,12 @@ int32_t class_1465eda00::vf4(struct s_14373fa00_1 *a2)
     uint64_t v5;
     uint128_t local_38;
 
-    v1 = (struct s_14373fa00_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
+    v1 = (struct s_14373fa00_32 *)sub_144e6ea00(a2, 0);
     if (v1 != NULL) {
         v2 = (struct s_14075e560_0 *)a2->f0x60_64;
         if (v2 != NULL) {
             v3 = atan2f(v1->f0x44_32, v1->f0x54_32);
-            ((__regs_t (*)(FD_ANYARGS))sub_14075e560)(v2,   &v4);
+            sub_14075e560(v2,   &v4);
             local_38 = this->f0x10_64;
             v5 = sub_14373f870(&local_38, v3, v4);
             return v5;

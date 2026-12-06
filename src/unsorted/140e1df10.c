@@ -3,7 +3,7 @@
 #include "unsorted/140e1df10.h"
 #include "unsorted/140450a80.h"
 
-void sub_140e1df10(struct s_140e1df10_0 *a1)
+int8_t sub_140e1df10(struct s_140e1df10_0 *a1)
 {
     struct s_140e1df10_32 *v1;
     uint64_t v2;
@@ -11,7 +11,7 @@ void sub_140e1df10(struct s_140e1df10_0 *a1)
     v1 = (struct s_140e1df10_32 *)a1->f0x0_64;
     v2 = sub_140e1df40(v1->f0x0_64, v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v2;
-    return;
+    return v2;
 }
 
 int8_t sub_140e1df40(struct s_140e1df40_0 *a1, struct s_140e1df40_1 *a2)

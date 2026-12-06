@@ -6,7 +6,7 @@ extern "C" {
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
 #define s_1412c76b0_36 s_1402bd670_32
 #define s_1412c76b0_37 s_1402bd670_32
-#define s_1412c76b0_34 s_140003ab0_36
+#define s_1412c76b0_34 s_140001140_32
 #define s_1412c76b0_35 s_140007de0_32
 #define s_1412c7770_0 s_140ea9c60_2
 

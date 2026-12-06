@@ -7,9 +7,9 @@
 
 uint64_t sub_142ba60e0(struct s_142ba60e0_0 *a1, struct s_142ba60e0_1 *a2, void *a3)
 {
-    void *v1, *v4, *v7, *v17, *v18;
-    uint32_t v2, v5, v10, v12, v13, v14, v15, v21;
-    uint64_t v3, v6, v8, v11, v16, v19, v20, v22;
+    void *v1, *v4, *v7, *v17, *v18, *v19, *v24;
+    uint32_t v2, v5, v10, v12, v13, v14, v15, v22;
+    uint64_t v3, v6, v8, v11, v16, v20, v21, v23;
     uint8_t v9;
 
     v1 = (void *)a1 + 16;
@@ -66,23 +66,25 @@ uint64_t sub_142ba60e0(struct s_142ba60e0_0 *a1, struct s_142ba60e0_1 *a2, void 
                     v17 = (void *)sub_144d9c140(8, v16);
                 }
                 a1->f0x8_64 = (uint64_t)v17;
+                v18 = v4 + ((uint64_t)v2 << 3);
                 a1->f0x0_32 = v15;
                 memset(v17, 0, v16);
-                v18 = v4;
+                v19 = v4;
                 for (;;) {
-                    v19 = *(uint64_u *)v18;
-                    if (v19 == 0) goto continue_b18;
-                    v20 = a1->f0x8_64;
-                    v21 = a1->f0x0_32 - 1;
-                    v22 = (uint32_t)v19 & v21;
-                    while (*(uint64_u *)(v20 + (v22 << 3)) != 0) {
-                        v22 = (uint32_t)((v20 + 8 + (v22 << 3) - v20) >> 3) & v21;
+                    v20 = *(uint64_u *)v19;
+                    if (v20 == 0) goto continue_b18;
+                    v21 = a1->f0x8_64;
+                    v22 = a1->f0x0_32 - 1;
+                    v23 = (uint32_t)v20 & v22;
+                    v24 = (void *)(v21 + 8);
+                    while (*(uint64_u *)(v21 + (v23 << 3)) != 0) {
+                        v23 = (uint32_t)(((uint64_t)v24 + (v23 << 3) - v21) >> 3) & v22;
                     }
-                    *(uint64_u *)(v20 + (v22 << 3)) = v19;
-                    *(uint64_u *)v18 = 0;
+                    *(uint64_u *)(v21 + (v23 << 3)) = v20;
+                    *(uint64_u *)v19 = 0;
                 continue_b18:
-                    v18 = v18 + 8;
-                    if ((uint64_t)v18 == (uint64_t)v4 + ((uint64_t)v2 << 3)) goto L_b19;
+                    v19 = v19 + 8;
+                    if (v19 == v18) goto L_b19;
                 }
             }
             for (;;) {

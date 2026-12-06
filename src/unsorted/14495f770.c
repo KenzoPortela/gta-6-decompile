@@ -35,7 +35,7 @@ int8_t sub_14495f770(struct s_14495f770_0 *a1, uint8_t a2, uint32_t a3, void *a4
     return 1;
 }
 
-void sub_14495f800(struct s_14495f800_0 *a1)
+int8_t sub_14495f800(struct s_14495f800_0 *a1)
 {
     struct s_14495f800_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -57,5 +57,5 @@ void sub_14495f800(struct s_14495f800_0 *a1)
     }
     v6 = sub_14495f770(v3->f0x10_64, v3->f0x20_8, v1->f0x8_32, v1->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }

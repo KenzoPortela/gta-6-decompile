@@ -13,8 +13,8 @@
 void sub_141df8350(struct s_141df8350_0 *a1, struct s_141df8350_1 *a2, void *a3, uint32_t a4)
 {
     void *v1, *v4;
-    uint32_t v2, v3;
-    uint64_t v5, v6;
+    uint32_t v2, v3, v6;
+    uint64_t v5, v7;
     uint8_t local_45[21];
 
     v1 = (void *)a1 + 32;
@@ -42,13 +42,14 @@ void sub_141df8350(struct s_141df8350_0 *a1, struct s_141df8350_1 *a2, void *a3,
         } while (v5 != 0);
     }
     if (v2 == a1->f0x40_32) {
-        sub_145795050((void *)a1 + 64, (v2 > 1 ? v2 >> 1 : 1) + v2);
-        v6 = a1->f0x44_32;
+        v6 = v2 >> 1;
+        sub_145795050((void *)a1 + 64, (v2 > 1 ? v6 : 1) + v2, (uint8_t)v6);
+        v7 = a1->f0x44_32;
     } else {
-        v6 = v2;
+        v7 = v2;
     }
-    a1->f0x44_32 = v6 + 1;
-    v4 = (void *)((uint64_t)(uint32_t)v6 * 20 + a1->f0x48_64);
+    a1->f0x44_32 = v7 + 1;
+    v4 = (void *)((uint64_t)(uint32_t)v7 * 20 + a1->f0x48_64);
 L_b8:
     *(uint32_u *)(v4 + 16) = *(uint32_u *)&local_45[17];
     *(uint128_u *)v4 = *(uint128_u *)&local_45[1];

@@ -86,7 +86,7 @@ void sub_145269840(struct s_145269840_0 *a1, void *a2, uint64_t a3, struct s_145
                 if (v3 < 5) {
                     v19 = 0;
                 } else {
-                    if ((uint8_t)VCALL(v11, 1)(v11)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 1))(v11)   != 0) {
                         v20 = (uint64_t)1 << ((a1->f0x4_8 - 1) & 0x3f);
                         a1->f0x10_64 = ((v20 << 22) & 0x7fc00000) | a1->f0x10_64 | 0x8000000000000000;
                         break;

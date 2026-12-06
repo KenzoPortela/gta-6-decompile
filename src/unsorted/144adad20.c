@@ -5,13 +5,14 @@
 #include "unsorted/144daa2b0.h"
 #include "unsorted/144ead270.h"
 
-void sub_144adad20(struct s_144adad20_0 *a1)
+uint64_t sub_144adad20(struct s_144adad20_0 *a1)
 {
+    uint64_t v1;
     uint8_t local_18[16];
 
-    sub_144daa2b0(local_18);
+    v1 = sub_144daa2b0(local_18);
     if (a1->f0x380_32 == 0) {
-        sub_144ead270(a1);
+        v1 = sub_144ead270(a1);
     }
-    return;
+    return v1;
 }

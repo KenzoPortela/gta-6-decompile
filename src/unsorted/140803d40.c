@@ -12,6 +12,7 @@ int8_t sub_140803d40(struct s_140803d40_0 *a1, struct s_140803d40_1 *a2)
     uint32_t v1, v3;
     struct s_140803d40_32 *v2;
     uint64_t v4;
+    uint8_t v5;
 
     if (a1 == NULL || a2 == NULL) {
         return 0;
@@ -27,8 +28,9 @@ int8_t sub_140803d40(struct s_140803d40_0 *a1, struct s_140803d40_1 *a2)
     v3 = *(uint32_u *)(sub_14047d150(v1) + 40);
     if (v3 != 0 && (v3 >> (a2->f0x60_32 & 0x1f)) & 1) {
         v4 = sub_1406e4300(a1);
+        v5 = 1;
         if ((uint8_t)v4 == 0) {
-            return 1;
+            return v5;
         }
     }
     return 0;

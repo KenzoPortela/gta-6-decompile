@@ -21,7 +21,7 @@ void sub_141f8c020(void)
 
     v1 = 0;
     do {
-        sub_1400b8000(local_58, ((void *)("DynQuad%d")), (uint32_t)v1);
+        sub_1400b8000(local_58, "DynQuad%d", (uint32_t)v1);
         v2 = (struct s_141f8c020_32 *)((struct class_1465f4800 *)(*(uint64_u *)&g_14a924088))->sub_14180e380(local_58, 4, (__clobbered_r9 & 0xffffffffffffff00) | 1, 0, 1);
         sub_14083fcd0(v2->f0x7d4_32, 1, 1);
         *(uint16_u *)(g_14aa3466c + (v1 << 1)) = (uint16_t)sub_144eef150(*(uint64_u *)(*(uint64_u *)&g_14a924088 + 24), v2);
@@ -31,7 +31,7 @@ void sub_141f8c020(void)
         sub_14180e2b0(v2, (uint32_t)*(int16_u *)&g_14aa3468c, 1, 1, 3, 0xffff);
         sub_14180e2b0(v2, (uint32_t)*(int16_u *)&g_14aa3468e, 1, 1, 3, 0xffff);
         sub_14180e2b0(v2, (uint32_t)*(int16_u *)&g_14aa34690, 1, 1, 3, 0xffff);
-        sub_14180e440(((struct s_140840aa0_0 *)(&g_14aa36878)), v2, (uint32_t)(v1 + 74));
+        sub_14180e440(&g_14aa36878, v2, (uint32_t)(v1 + 74));
         v1 = v1 + 1;
     } while (v1 != 16);
     return;

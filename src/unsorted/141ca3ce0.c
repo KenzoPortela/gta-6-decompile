@@ -25,7 +25,7 @@ int8_t sub_141ca3ce0(struct s_141ca3ce0_0 *a1)
     v1 = a1->f0x18dc_8;
     v2 = (uint64_t)v1 - 1;
     if ((uint8_t)v2 > 4) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4798, 4, __noarg, 1015, 0x4b78cdf4, 2, v1);
+        sub_1402675a0(&g_146cb4798, 4, __noarg, 1015, 0x4b78cdf4, 2, v1);
         v3 = (struct s_1457d1ec0_0 *)&g_146cb4798;
         v4 = 1;
         v5 = 1015;
@@ -39,7 +39,7 @@ int8_t sub_141ca3ce0(struct s_141ca3ce0_0 *a1)
     } else {
         v7 = a1->f0x1e08_8;
         if ((uint8_t)(v7 - 1) > 9) {
-            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4798, 4, __noarg, 1021, 0xde32e088, 2, v7);
+            sub_1402675a0(&g_146cb4798, 4, __noarg, 1021, 0xde32e088, 2, v7);
             v3 = (struct s_1457d1ec0_0 *)&g_146cb4798;
             v4 = 1;
             v5 = 1021;
@@ -50,9 +50,9 @@ int8_t sub_141ca3ce0(struct s_141ca3ce0_0 *a1)
                 if ((uint8_t)(uint64_t)v8 == 0) {
                     v9 = (void *)a1->f0xa8_64;
                     if (v9 != NULL) {
-                        if ((uint8_t)VCALL(v9, 3)(v9)   != 0) {
+                        if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 3))(v9)   != 0) {
                             v10 = (void *)a1->f0xa8_64;
-                            if ((uint8_t)VCALL(v10, 7)(v10, 0, 0, 1, a1->f0x0_64)   == 0) {
+                            if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 7))(v10, 0, 0, 1, a1->f0x0_64)   == 0) {
                                 sub_1402675a0(&g_146cb4798, 4, __noarg, 1040, 0xfd8e3c36, 0);
                                 v3 = (struct s_1457d1ec0_0 *)&g_146cb4798;
                                 v4 = 1;
@@ -64,7 +64,7 @@ int8_t sub_141ca3ce0(struct s_141ca3ce0_0 *a1)
                     }
                     v11 = (struct s_141ca3ce0_32 *)a1->f0x0_64;
                     if (v11->f0x1c_32 == 0) {
-                        ((void (*)(FD_ANYARGS))sub_14110a4e0)(a1, v11,   &v8);
+                        sub_14110a4e0(a1, v11,   &v8);
                     } else {
                         v8 = (struct s_141ca3ce0_32 *)a1->f0x10_64;
                         if (v8 == NULL) {

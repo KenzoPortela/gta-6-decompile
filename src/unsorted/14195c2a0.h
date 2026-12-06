@@ -38,11 +38,11 @@ struct s_1417f2490_0;
 struct s_14050c330_0;
 
 void sub_14195c2a0(void *a1, uint16_t a2, struct s_14195c2c0_0 *a3);
-void sub_14195c2c0(struct s_14195c2c0_0 *a1);
+uint64_t sub_14195c2c0(struct s_14195c2c0_0 *a1);
 uint64_t sub_14195c340(void *a1, uint64_t a2);
-void sub_14195c380(struct class_14630f060 *a1);
+uint64_t sub_14195c380(struct class_14630f060 *a1);
 void sub_14195c410(struct s_14195c410_0 *a1);
-void sub_14195c460(struct s_14195c460_0 *a1);
+uint64_t sub_14195c460(struct s_14195c460_0 *a1);
 void sub_14195c490(void *a1, uint16_t a2, struct s_1419c36b0_0 *a3);
 uint64_t sub_14195c540(struct s_14195c540_0 *a1);
 

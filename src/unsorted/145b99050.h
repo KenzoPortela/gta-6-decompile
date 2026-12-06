@@ -12,7 +12,7 @@ struct class_14662f9d0;
 extern uint32_t g_149e2abe4;
 extern uint64_t g_149e2abe8;
 
-uint64_t sub_145b99050(uint32_t a1, uint64_t a2);
+void *sub_145b99050(uint32_t a1, struct class_14662f9d0 *a2);
 struct class_14662f9d0 *sub_145b99120(void);
 void sub_145b99170(void);
 

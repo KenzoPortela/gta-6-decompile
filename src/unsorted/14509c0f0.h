@@ -149,7 +149,7 @@ int32_t sub_14509ce30(struct s_14509ce30_0 *a1, uint8_t a2, uint8_t a3, uint8_t 
 int32_t sub_14509d110(struct s_144e8f3d0_0 *a1);
 void sub_14509d170(struct s_14509d170_0 *a1);
 void sub_14509d1f0(struct s_14509d1f0_0 *a1, uint64_t a2);
-int8_t sub_14509d280(struct s_14509d280_0 *a1, struct s_14509d280_1 *a2, void *a3, uint8_t a4);
+void sub_14509d280(struct s_14509d280_0 *a1, struct s_14509d280_1 *a2, void *a3, uint8_t a4);
 void sub_14509d370(struct s_14509d370_0 *a1, struct s_14509d370_1 *a2);
 void sub_14509d570(struct s_14509d570_0 *a1, struct s_14509d570_1 *a2, float a3);
 uint64_t sub_14509d900(uint64_t a1, uint32_t a2);

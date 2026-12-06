@@ -49,8 +49,8 @@ struct class_146472fb8;
 
 void sub_143c8c300(struct s_143c8c300_0 *a1, uint32_t a2);
 void sub_143c8c3c0(struct class_1465a8b10 *a1, void *a2, struct s_143c8c3c0_2 *a3);
-uint64_t sub_143c8c440(uint32_t a1, void *a2, uint8_t a3);
-uint64_t sub_143c8c460(uint32_t a1, void *a2, uint8_t a3);
+void sub_143c8c440(uint32_t a1, void *a2, uint8_t a3);
+void sub_143c8c460(uint32_t a1, void *a2, uint8_t a3);
 void sub_143c8c480(struct s_143c8c480_0 *a1, struct s_143c8c480_1 *a2);
 
 #ifdef __cplusplus

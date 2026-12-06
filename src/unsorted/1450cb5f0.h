@@ -25,7 +25,7 @@ struct s_1403adcb0_0;
 
 void sub_1450cb5f0(struct s_1450cb5f0_0 *a1, struct class_1462e6510 *a2);
 int8_t sub_1450cc170(struct s_1450cc170_0 *a1, void *a2, uint8_t a3);
-float sub_1450cc1c0(struct s_1450cc1c0_0 *a1);
+void sub_1450cc1c0(struct s_1450cc1c0_0 *a1);
 
 #ifdef __cplusplus
 }

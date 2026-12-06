@@ -17,7 +17,7 @@ float sub_140ca3970(struct class_1462607c0 *a1)
     }
     v2 = *(ptr_u *)&g_1492c7410;
     v3 = sub_140ca39f0(v2->f0x60_64, v2->f0x68_16, v2->f0x50_32, a1->f0x10_32);
-    if (__builtin_expect(!!(v3 == 0), 0)) {
+    if (v3 == 0) {
         v4 = 0x41200000;
     } else {
         v5 = *(float_u *)v3;

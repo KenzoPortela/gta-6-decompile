@@ -9,11 +9,10 @@
 #include "unsorted/145071210.h"
 #include "unsorted/145218c30.h"
 
-void class_146528580::vf6()
+void *class_146528580::vf6()
 {
-    void *v1;
+    void *v1, *v3;
     struct s_14087aa40_0 *v2;
-    uint64_t v3;
     uint8_t v4;
     struct s_1401ad260_0 *v5;
 
@@ -24,13 +23,13 @@ void class_146528580::vf6()
         sub_14087aa40(v2);
     }
     sub_145218c30(((struct s_1400016d0_33 *)(v1)));
-    v3 = sub_144db7870(((void *)(this->f0x30_64)));
-    v4 = *(uint8_t *)(v3 + *(uint8_t *)&g_14ab7f600 + 192);
+    v3 = (void *)sub_144db7870(((void *)(this->f0x30_64)));
+    v4 = *(uint8_t *)(((char *)(v3)) + *(uint8_t *)&g_14ab7f600 + 192);
     if (v4 != 255) {
-        v5 = ((struct s_1401ad260_0 *)(*(ptr_u *)(v3 + ((uint64_t)v4 << 3) + 16)));
+        v5 = ((struct s_1401ad260_0 *)(*(ptr_u *)(((char *)(v3)) + ((uint64_t)v4 << 3) + 16)));
         if (v5 != NULL) {
-            sub_1401ad260(v5, 1); return;
+            return ((void *)(sub_1401ad260(v5, 1)));
         }
     }
-    return;
+    return v3;
 }

@@ -4,7 +4,7 @@
 #include "unsorted/140018d40.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142bd0070(uint32_t a1, fn_t a2, uint64_t a3)
+void sub_142bd0070(uint32_t a1, fn_t a2)
 {
     void *v1, *v2, *v4;
     uint32_t v3;
@@ -24,7 +24,7 @@ void sub_142bd0070(uint32_t a1, fn_t a2, uint64_t a3)
         v4 = *(ptr_u *)(v2 + 8);
         v5 = ((uint64_t)v3 << 3) - 8;
         do {
-            if ((uint8_t)a2(v4, *(uint32_u *)v4, a3)   == 0) break;
+            if ((uint8_t)a2(v4, *(uint32_u *)v4)   == 0) break;
             v4 = v4 + 8;
             v5 = v5 - 8;
         } while (v5 != -8);

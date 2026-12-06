@@ -13,7 +13,7 @@ _Static_assert(sizeof(struct s_1416c25a0_0) == 16, "");
 
 struct s_1416c25a0_0;
 
-void sub_1416c25a0(struct s_1416c25a0_0 *a1);
+int8_t sub_1416c25a0(struct s_1416c25a0_0 *a1);
 int32_t sub_1416c2620(void *a1);
 
 #ifdef __cplusplus

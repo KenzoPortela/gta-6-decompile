@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145df4150.h"
-#include "unsorted/1407fb6a0.h"
+#include "unsorted/14030ad90.h"
 #include "unsorted/141484fb0.h"
 #include "unsorted/144251660.h"
 
@@ -15,26 +15,26 @@ void class_1465ba2f0::vf13()
     if (v1 == NULL) {
         return;
     }
-    sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_20, 60);
+    sub_141484fb0(v1->f0x1dc_32, v1->f0x1e0_64, &local_20, 60);
     v2 = (void *)local_20;
     if (v2 != NULL) {
-        VCALL(v2, 4)(v2, ((char *)((void *)this)) + 272);
+        VCALL(v2, 4)(v2, (void *)this + 272);
     }
-    sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_20, 55);
+    sub_141484fb0(v1->f0x1dc_32, v1->f0x1e0_64, &local_20, 55);
     v3 = (void *)local_20;
     if (v3 != NULL) {
-        VCALL(v3, 4)(v3, ((char *)((void *)this)) + 176);
+        VCALL(v3, 4)(v3, (void *)this + 176);
     }
-    sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_20, 56);
+    sub_141484fb0(v1->f0x1dc_32, v1->f0x1e0_64, &local_20, 56);
     v4 = (void *)local_20;
     if (v4 != NULL) {
-        VCALL(v4, 4)(v4, ((char *)((void *)this)) + 208);
+        VCALL(v4, 4)(v4, (void *)this + 208);
     }
     if (*(uint32_u *)(this->f0x48_64 + 56) != 0) {
-        sub_141484fb0(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), &local_20, 54);
+        sub_141484fb0(v1->f0x1dc_32, v1->f0x1e0_64, &local_20, 54);
         v5 = (void *)local_20;
         if (v5 != NULL) {
-            VCALL(v5, 4)(v5, ((char *)((void *)this)) + 240);
+            VCALL(v5, 4)(v5, (void *)this + 240);
         }
     }
     return;

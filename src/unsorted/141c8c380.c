@@ -6,8 +6,8 @@
 
 void sub_141c8c380(struct s_141c8c380_0 *a1, uint32_t a2)
 {
-    void *v1, *v5;
-    uint64_t v2, v3, v4, v7, v8;
+    void *v1, *v5, *v8;
+    uint64_t v2, v3, v4, v7, v9, v10;
     uint16_t v6;
 
     v1 = (void *)a1->f0x0_64;
@@ -24,14 +24,16 @@ void sub_141c8c380(struct s_141c8c380_0 *a1, uint32_t a2)
     } while (v2 != v4);
     v6 = a1->f0xa_16;
     if (v6 != 0) {
-        v7 = 0;
+        v7 = (uint64_t)v6 * 168;
+        v8 = v1 + 15;
+        v9 = 0;
         for (;;) {
-            v8 = *(uint64_u *)(v1 + v7 + 160);
-            if (v8 != 0) {
-                ((fn_t)v8)(((uint64_t)v1 + 15 + v7) & 0xfffffffffffffff0);
+            v10 = *(uint64_u *)(v1 + v9 + 160);
+            if (v10 != 0) {
+                ((fn_t)v10)(((uint64_t)v8 + v9) & 0xfffffffffffffff0);
             }
-            v7 = v7 + 168;
-            if ((uint64_t)v6 * 168 == v7) break;
+            v9 = v9 + 168;
+            if (v7 == v9) break;
         }
     }
     if (v1 != NULL) {

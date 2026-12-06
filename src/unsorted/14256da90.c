@@ -3,13 +3,13 @@
 #include "unsorted/14256da90.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14256da90(void)
+void *sub_14256da90(void)
 {
-    uint64_t v1;
+    void *v1;
 
-    v1 = sub_144d9c160(52);
-    if (v1 != 0) {
+    v1 = (void *)sub_144d9c160(52, 4);
+    if (v1 != NULL) {
         *(uint64_u *)v1 = 0xffffffffffffffff;
     }
-    return;
+    return v1;
 }

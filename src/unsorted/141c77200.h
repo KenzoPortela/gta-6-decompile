@@ -140,7 +140,7 @@ void sub_141c77cc0(struct s_141c77cc0_0 *a1, struct s_141c77cc0_1 *a2, void *a3)
 void sub_141c785f0(struct s_141c785f0_0 *a1);
 void sub_141c78790(void *a1);
 void sub_141c787a0(void *a1);
-uint64_t sub_141c78860(void *a1, struct s_141c78860_1 *a2);
+void sub_141c78860(void *a1, struct s_141c78860_1 *a2);
 void sub_141c7ac70(struct s_141c7ac70_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

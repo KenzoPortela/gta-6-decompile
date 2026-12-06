@@ -23,10 +23,12 @@ void sub_1406991c0(void)
 uint64_t sub_1406991e0(void)
 {
     uint64_t v1;
+    void *v2;
 
     v1 = (*(uint32_u *)&g_14a9437ac & 1) << 4;
+    v2 = (void *)g_148759f70 + v1;
     sub_140699220((void *)&g_148759f78 + v1);
-    return sub_140699250(g_148759f70 + v1);
+    return sub_140699250(v2);
 }
 
 void sub_140699220(void *a1)

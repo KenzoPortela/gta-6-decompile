@@ -49,7 +49,7 @@ int8_t sub_1417f88f0(struct s_1417f88f0_0 *a1, void *a2, float a3)
                 *(uint128_t *)local_b8 = *(uint128_t *)a2;
                 *(uint32_u *)&local_b8[16] = 0x42700000;
                 sub_1403fc0d0(local_b8, 0);
-                sub_14014cec0(local_b8);
+                sub_14014cec0(local_b8, 0);
                 if (*(uint16_u *)&local_b8[56] != 0xffff) {
                     if (*(float_u *)&local_b8[96] > a3) {
                         return 1;

@@ -13,6 +13,7 @@ extern "C" {
 #define s_1425e1a10_0 s_14016e410_0
 #define s_1425e1a10_33 s_140ddc690_0
 #define s_1425e1ea0_2 s_140001830_35
+#define s_1425e1ea0_33 s_1425e1ea0_16
 #define s_1425e20e0_0 s_140052c00_37
 #define s_1425e20e0_1 s_140873550_39
 #define s_1425e2180_0 s_14046d820_33
@@ -54,19 +55,19 @@ struct s_1425e1a10_32 {
     uint16_t f0x8_16;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1425e1a10_32) == 10, "");
+struct s_1425e1ea0_16 {
+    uint32_t f0x0_32;
+    uint8_t _pad_0x4[20];
+    uint64_t f0x18_64;
+    uint64_t f0x20_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1425e1ea0_16) == 40, "");
 struct s_1425e1ea0_32 {
     uint32_t f0x0_32;
     uint8_t _pad_0x4[28];
     uint64_t f0x20_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1425e1ea0_32) == 40, "");
-struct s_1425e1ea0_33 {
-    uint32_t f0x0_32;
-    uint8_t _pad_0x4[20];
-    uint64_t f0x18_64;
-    uint64_t f0x20_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_1425e1ea0_33) == 40, "");
 struct s_1425e2010_1 {
     uint32_t f0x0_32;
     uint32_t f0x4_32;
@@ -237,7 +238,7 @@ struct s_14020ab20_0;
 struct s_1425e27d0_0;
 struct s_1405f31e0_0;
 
-int32_t sub_1425e14b0(struct s_1425e14b0_0 *a1);
+void sub_1425e14b0(struct s_1425e14b0_0 *a1);
 void *sub_1425e1500(struct s_1425e1500_0 *a1, uint32_t a2);
 void sub_1425e1600(struct s_1425e1600_0 *a1);
 void sub_1425e1a10(struct s_1425e1a10_0 *a1, uint32_t a2, struct s_1425e2010_0 *a3);
@@ -255,7 +256,7 @@ int8_t sub_1425e2450(void *a1, uint32_t a2, struct s_1425e2450_2 *a3);
 int32_t sub_1425e24e0(void *a1, uint32_t a2, struct s_1425e24e0_2 *a3);
 void sub_1425e2580(struct s_1425e2580_0 *a1, struct s_1425e2580_1 *a2);
 void sub_1425e2670(void *a1, void *a2, void *a3);
-uint128_t sub_1425e2690(struct s_1425e2690_0 *a1);
+void sub_1425e2690(struct s_1425e2690_0 *a1);
 void sub_1425e2710(struct s_1425e2710_0 *a1, struct s_1425e2710_1 *a2, uint32_t a3);
 void sub_1425e2770(struct s_1425e2770_0 *a1);
 int8_t sub_1425e2790(uint32_t a1);

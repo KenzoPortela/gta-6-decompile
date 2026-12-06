@@ -12,21 +12,18 @@
 #include "unsorted/144ec11e0.h"
 #include "unsorted/14518c6d0.h"
 
-uint64_t sub_14079d9b0(uint64_t a1)
+void sub_14079d9b0(uint64_t a1)
 {
-    uint64_t rax;
     void *v1;
-    uint8_t v2;
 
     v1 = (void *)(a1 & 0xfffffffffffffff0);
-    v2 = *(uint8_t *)(v1 + 250) - 5;
-    if (v2 < 2) {
-        return sub_14079d9d0(v1);
+    if ((uint8_t)(*(uint8_t *)(v1 + 250) - 5) < 2) {
+        sub_14079d9d0(v1); return;
     }
-    return (rax & 0xffffffffffffff00) | v2;
+    return;
 }
 
-struct s_1406024f0_0 *sub_14079d9d0(struct s_14079d9d0_0 *a1)
+void sub_14079d9d0(struct s_14079d9d0_0 *a1)
 {
     float v1, v2;
     struct s_14006d0b0_0 *v3;
@@ -34,7 +31,7 @@ struct s_1406024f0_0 *sub_14079d9d0(struct s_14079d9d0_0 *a1)
     uint64_t v5, v6;
     struct s_1406024f0_0 *v7;
 
-    if (__builtin_expect(!!((*(uint8_t *)&g_14929a464 & 1) != 0), 0)) {
+    if ((*(uint8_t *)&g_14929a464 & 1) != 0) {
         v1 = *(float_u *)&g_14abbef4c;
         v2 = v1 * 0.1f;
         v3 = (struct s_14006d0b0_0 *)sub_14518cf10(a1->f0x9c_32);
@@ -56,8 +53,8 @@ struct s_1406024f0_0 *sub_14079d9d0(struct s_14079d9d0_0 *a1)
         }
     }
     v7 = (struct s_1406024f0_0 *)sub_144ec2d10(a1->f0x9c_32);
-    if (__builtin_expect(!!(v7 == NULL), 0)) {
-        return v7;
+    if (v7 == NULL) {
+        return;
     }
-    return ((struct s_1406024f0_0 * (*)(FD_ANYARGS))sub_1406024f0)(v7);
+    sub_1406024f0(v7); return;
 }

@@ -10,10 +10,10 @@
 #include "unsorted/1403365c0.h"
 #include "unsorted/1404fa0b0.h"
 #include "unsorted/1406f0740.h"
-#include "unsorted/140a88df0.h"
 #include "unsorted/140b870b0.h"
 #include "unsorted/140d6a300.h"
 #include "unsorted/140dd7ef0.h"
+#include "unsorted/140f18690.h"
 #include "unsorted/141a5a3d0.h"
 #include "unsorted/141a5a3e0.h"
 #include "unsorted/141a9b620.h"
@@ -26,7 +26,7 @@ void sub_143a21400(struct class_1462e6510 *a1)
     struct s_143a21400_35 *v2, *v3, *v5;
     uint64_t v4, v6, v9, v12, v14, v18, v20, v23, v25, v30;
     struct s_143a21400_32 *v7;
-    uint32_t v8, v15, v28, v29;
+    uint32_t v8, v15, v28, v29, v31;
     struct s_143a21400_33 *v10, *v11, *v13;
     struct s_143a21400_34 *v16, *v17, *v19;
     struct s_143a21400_36 *v21, *v22, *v26, *v27;
@@ -201,7 +201,7 @@ void sub_143a21400(struct class_1462e6510 *a1)
             v28 = (uint32_t)(((uint64_t)v21 - *(uint64_u *)&g_14ab4e7e0) >> 4) * 0x677d46cf;
             v29 = *(uint32_u *)&g_14ab4e800 > v28 ? v28 : 0xffffffff;
             v30 = *(uint64_u *)&g_14ab4e7e8 + ((uint64_t)(v29 >> 5) << 2);
-            *(uint32_u *)v30 = *(uint32_u *)v30 | ((uint32_t)1 << ((uint8_t)v29 & 0x1f));
+            v31 = atomic_or32(v30, (uint32_t)1 << ((uint8_t)v29 & 0x1f));
         } else {
             sub_141a5aca0(v19);
             sub_143a04000(&g_14ab4e7d0, v9, v19);

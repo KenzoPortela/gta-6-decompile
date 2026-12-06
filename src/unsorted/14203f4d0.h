@@ -19,9 +19,11 @@ struct class_146488270 * deleting_dtor(uint32_t a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146488270) == 40, "");
 
+struct class_146488270;
+
 extern const uint8_t g_146488270[];
 
-void sub_14203f4d0(void);
+struct class_146488270 *sub_14203f4d0(void);
 
 #ifdef __cplusplus
 }

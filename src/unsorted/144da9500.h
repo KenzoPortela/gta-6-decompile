@@ -31,8 +31,8 @@ uint64_t sub_144da95f0(int16_t a1);
 void *sub_144da9610(uint32_t a1);
 int8_t sub_144da9630(int16_t a1);
 void class_1465f4e20__vf6(struct class_1465f4e20 *self);
-void sub_144da9890(void *a1, int32_t a2, uint32_t a3);
-void class_1465f5050__vf6(struct class_1465f5050 *self);
+uint64_t sub_144da9890(void *a1, int32_t a2, uint32_t a3);
+uint64_t class_1465f5050__vf6(struct class_1465f5050 *self);
 int32_t sub_144da9920(uint32_t a1, void *a2, uint32_t a3);
 
 #ifdef __cplusplus

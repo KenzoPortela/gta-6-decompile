@@ -13,14 +13,14 @@ uint64_t sub_145b34f20(void)
     struct s_145b34f80_0 *v1;
 
     if (*(uint64_u *)&g_14ab7f988 == 0) {
-        v1 = (struct s_145b34f80_0 *)sub_144d9c160(640);
+        v1 = (struct s_145b34f80_0 *)sub_144d9c160(640, 8);
         if (v1 != NULL) {
             sub_145b34f80(v1);
         }
         *(ptr_u *)&g_14ab7f988 = v1;
     }
     sub_141d62510();
-    return ((uint64_t (*)(FD_ANYARGS))sub_145b34f70)(*(uint64_u *)&g_14ab7f988);
+    return sub_145b34f70(*(uint64_u *)&g_14ab7f988);
 }
 
 void sub_145b34f70(struct s_145b34f70_0 *a1)

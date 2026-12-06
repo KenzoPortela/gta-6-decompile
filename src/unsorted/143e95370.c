@@ -14,7 +14,7 @@ void sub_143e95370(uint32_t a1, uint32_t a2, uint8_t a3)
         return;
     }
     if (a3 == 0) {
-        if ((uint8_t)VCALL(v1, 17)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   != 0) {
             return;
         }
     }

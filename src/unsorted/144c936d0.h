@@ -22,10 +22,12 @@ void vf6();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14670c600) == 48, "");
 
+struct class_14670c600;
+
 extern const uint8_t g_14670c600[];
 
-void sub_144c936d0(uint64_t a1);
-void sub_144c93710(uint64_t a1, void *a2);
+struct class_14670c600 *sub_144c936d0(uint64_t a1);
+struct class_14670c600 *sub_144c93710(uint64_t a1, void *a2);
 
 #ifdef __cplusplus
 }

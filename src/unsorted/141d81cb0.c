@@ -15,6 +15,7 @@ int32_t sub_141d81cb0(uint32_t a1)
     struct s_141d81cb0_32 *v2;
     uint8_t v3, v4, v6;
     float v5;
+    uint32_t v7;
     uint8_t local_20[16];
 
     v1 = a1;
@@ -32,9 +33,10 @@ L_b5:
     sub_140004b40(&g_1478a9848);
     v5 = *(float_u *)&g_1478a9840;
     v6 = !(1.0f > v5) | v4;
+    v7 = (v1 & 0xffffffffffffff00) | v6;
     if (v6 == 1) {
         *(float_u *)&g_1478a9840 = v5 + -1.0f;
     }
     sub_144d9dab0(&g_1478a9848);
-    return (v1 & 0xffffffffffffff00) | v6;
+    return v7;
 }

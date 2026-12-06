@@ -40,10 +40,10 @@ struct class_14626b050;
 struct s_142dc9f50_0;
 struct s_140001440_32;
 
-void sub_142dc9d70(void *a1, uint32_t a2);
+uint64_t sub_142dc9d70(void *a1, uint32_t a2);
 int32_t sub_142dc9d80(struct s_142dc9d80_0 *a1, struct s_142dc9d80_1 *a2);
 void sub_142dc9f10(struct s_140c9e160_0 *a1, struct s_142dc9f10_1 *a2);
-void sub_142dc9f50(struct s_142dc9f50_0 *a1, struct s_142dc9f50_1 *a2);
+uint64_t sub_142dc9f50(struct s_142dc9f50_0 *a1, struct s_142dc9f50_1 *a2);
 struct s_1412306f0_0 *class_146378900__vf0_off1(struct s_1412306f0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

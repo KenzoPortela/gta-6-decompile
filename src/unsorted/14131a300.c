@@ -299,7 +299,7 @@ void sub_14131a310(void)
                             }
                             *(uint32_u *)local_e0 = v76;
                             v79 = (void *)local_d8;
-                            if ((uint8_t)VCALL(v79, 81)(v79)   == 0) goto continue_b62;
+                            if (((uint8_t (*)(FD_ANYARGS))VCALL(v79, 81))(v79)   == 0) goto continue_b62;
                             v80 = (void *)local_d8;
                             v81 = (struct s_1400746e0_0 *)VCALL(v80, 21)(v80);
                             sub_14006e840(v81, local_b8, *(uint32_u *)local_e0);
@@ -411,8 +411,7 @@ void sub_14131a310(void)
                 v118 = *(uint16_u *)v117;
                 if (v118 < 8964) {
                     v119 = ((uint64_t)v118 << 1) + (uint64_t)g_149e4a210;
-                    v120 = *(uint16_u *)v119;
-                    *(uint16_u *)v119 = v120 - 1;
+                    v120 = atomic_add16(v119, 0xffff);
                     if (v120 == 1) {
                         sub_1400b2470(v116, v118);
                     }
@@ -432,8 +431,7 @@ void sub_14131a310(void)
             v125 = *(uint16_u *)v124;
             if (v125 < 8964) {
                 v126 = ((uint64_t)v125 << 1) + (uint64_t)g_149e4a210;
-                v127 = *(uint16_u *)v126;
-                *(uint16_u *)v126 = v127 - 1;
+                v127 = atomic_add16(v126, 0xffff);
                 if (v127 == 1) {
                     sub_1400b2470(v123, v125);
                 }

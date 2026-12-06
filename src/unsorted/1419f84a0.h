@@ -12,7 +12,7 @@ struct class_1461b6940;
 
 extern const uint8_t g_1461b6940[];
 
-void sub_1419f84a0(void);
+struct class_1461b6940 *sub_1419f84a0(void);
 
 #ifdef __cplusplus
 }

@@ -6,8 +6,9 @@ extern "C" {
 #include "unsorted/14004ca20.h"
 #define s_14192a9a0_2 s_1400016d0_33
 #define s_14192a9f0_2 s_14002fc40_0
-#define s_14192a9f0_32 s_14004cfa0_32
+#define s_14192a9f0_16 s_14004cfa0_32
 #define s_14192aa60_0 s_14004e970_0
+#define s_14192a9f0_32 s_14004d0b0_0
 #define s_14192aa60_34 s_14000bb40_32
 
 #define FD_SLOTS_class_1463cb4d0 FD_SLOTS_class_1463c9b40
@@ -55,7 +56,7 @@ extern const uint8_t g_1463cb4d0[];
 void sub_14192a9a0(struct s_14192a9a0_0 *a1, uint32_t a2, struct s_14192a9a0_2 *a3);
 void sub_14192a9f0(struct s_14192a9f0_0 *a1, uint32_t a2, struct s_14192a9f0_2 *a3);
 void sub_14192aa50(struct s_14192aa60_0 *a1, uint32_t a2, struct s_14004d030_0 *a3);
-uint64_t sub_14192aa60(struct s_14192aa60_0 *a1, uint32_t a2, struct s_14004d030_0 *a3);
+void sub_14192aa60(struct s_14192aa60_0 *a1, uint32_t a2, struct s_14004d030_0 *a3);
 
 #ifdef __cplusplus
 }

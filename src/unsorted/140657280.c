@@ -23,12 +23,12 @@
 #include "unsorted/1452d22e0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140657280(struct s_140657290_0 *a1)
+int8_t sub_140657280(struct s_140657290_0 *a1)
 {
-    sub_140657290(a1); return;
+    return sub_140657290(a1);
 }
 
-void sub_140657290(struct s_140657290_0 *a1)
+int8_t sub_140657290(struct s_140657290_0 *a1)
 {
     void *v1;
     uint64_t v2;
@@ -68,5 +68,5 @@ void sub_140657290(struct s_140657290_0 *a1)
     }
     sub_144fa7ab0(*(uint64_u *)v2);
     sub_1450599f0();
-    sub_145004160(); return;
+    return sub_145004160();
 }

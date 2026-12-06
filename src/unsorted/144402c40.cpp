@@ -21,8 +21,8 @@ uint64_t class_1466148d0::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
     } else {
         v3 = *(uint128_t *)&v1->f0x40_32;
-        v4 = *(uint128_t *)(((char *)((void *)v1)) + 80);
-        v5 = *(uint128_t *)(((char *)((void *)v1)) + 96);
+        v4 = *(uint128_t *)((void *)v1 + 80);
+        v5 = *(uint128_t *)((void *)v1 + 96);
         v6 = v1->f0x68_32;
         v7 = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
         v8 = v_shuffle32x4(v5, v_shuffle32x4(v3, v4, 0, 5, 2, 3), 4, 5, 2, 3);

@@ -5,6 +5,6 @@
 
 uint128_t class_1463b0ab0::vf4()
 {
-    *(uint128_t *)(((char *)((void *)this)) + 32) = 0;
+    *(uint128_t *)((void *)this + 32) = 0;
     return 0;
 }

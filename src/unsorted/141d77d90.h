@@ -9,7 +9,6 @@ extern "C" {
 
 struct class_146195668;
 
-int32_t sub_141d77d90(struct class_146195668 *self, void *a2);
 
 #ifdef __cplusplus
 }

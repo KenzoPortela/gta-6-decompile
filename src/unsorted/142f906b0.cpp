@@ -19,7 +19,7 @@ int8_t class_1463b5c60::vf73()
     struct s_142f906b0_33 *v4;
     struct s_142f906b0_34 *v5;
 
-    v1 = (struct s_142f906b0_32 *)sub_142f91360(((void *)(this->f0x2298_64)));
+    v1 = (struct s_142f906b0_32 *)sub_142f91360(this->f0x2298_64);
     if (v1 == NULL) {
         return 0;
     }

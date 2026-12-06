@@ -4,7 +4,7 @@
 #include "unsorted/14000be40.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/140092640.h"
-#include "unsorted/1401f6780.h"
+#include "unsorted/1401936f0.h"
 #include "unsorted/140874dd0.h"
 #include "unsorted/1418f11d0.h"
 #include "unsorted/144e404f0.h"
@@ -53,7 +53,7 @@ void sub_144445cf0(struct s_145023c90_0 *a1, void *a2, uint32_t a3, struct class
             *(uint64_u *)&local_158[8] = 0xffffffff00000000;
             *(uint16_u *)&local_158[16] = 1;
             if ((v7->f0x18_8 & 0x20) == 0) {
-                if ((uint8_t)v7->vt->vf97(v7, local_158)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))v7->vt->vf97)(v7, local_158)   != 0) {
                     v10 = (struct s_144445cf0_32 *)v7->f0x8_64;
                     VCALL(v10, 10)(v10, &local_a8);
                     v11 = *(v256_u *)((void *)v7 + 80);

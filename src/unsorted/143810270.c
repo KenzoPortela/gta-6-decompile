@@ -55,7 +55,7 @@ void sub_143810270(struct s_143810270_0 *a1, struct s_143810270_1 *a2)
     if (v4 == NULL) {
         v5 = v3;
     } else {
-        sub_145883d30(v4);
+        sub_145883d30(v4, 1);
         sub_143d30e70(v4->f0xec_32, v4->f0xf0_64);
         v5 = a1->f0x9c_32;
     }

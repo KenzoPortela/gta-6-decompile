@@ -55,7 +55,6 @@ struct s_1404de0d0_0;
 struct s_1404de0d0_0;
 struct s_1404de0d0_0;
 
-void class_1463c5260__vf180(struct class_1463c5260 *self, struct s_1404ddf30_1 *a2);
 int8_t sub_1404de0d0(struct s_1404de0d0_0 *a1);
 int8_t sub_1404de120(struct s_1404de120_0 *a1);
 uint128_t sub_1404de1b0(struct s_1404de1b0_0 *a1, uint128_t a2);

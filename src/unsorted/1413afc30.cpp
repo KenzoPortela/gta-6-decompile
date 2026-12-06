@@ -24,7 +24,7 @@ void sub_1413afc30(void *a1)
             v1 = local_8;
         }
     }
-    sub_1413afcb0(((struct s_140007210_32 *)(v1 + 8)));
+    sub_1413afcb0(v1 + 8);
     return;
 }
 

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1450e7180.h"
 
-uint128_t sub_1450e7180(void *a1, void *a2, void *a3)
+void sub_1450e7180(void *a1, void *a2, void *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v9;
     float v6, v7, v8;
@@ -18,5 +18,5 @@ uint128_t sub_1450e7180(void *a1, void *a2, void *a3)
     v9 = (uint128_t)as_u32(f32_max_x86(v8 * 0.01f, 0.1f) / v8);
     *(uint128_t *)a3 = v_fmuladd32x4(v_fneg32x4(v3), v_shuffle32x4(v9, v9, 0, 0, 0, 0), v1);
     *(uint128_t *)(a3 + 16) = v2;
-    return v1;
+    return;
 }

@@ -11,7 +11,7 @@
 #include "unsorted/144f61f00.h"
 #include "unsorted/144f61f30.h"
 
-void sub_141738320(struct s_141738320_0 *a1)
+uint64_t sub_141738320(struct s_141738320_0 *a1)
 {
     uint64_t v1, v3, v4, v5;
     struct s_141738320_32 *v2;
@@ -30,7 +30,7 @@ void sub_141738320(struct s_141738320_0 *a1)
     }
     v5 = sub_1417383a0(v2->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = v5;
-    return;
+    return v5;
 }
 
 uint64_t sub_1417383a0(uint64_t a1)

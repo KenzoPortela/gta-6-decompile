@@ -9,8 +9,8 @@
 void sub_141969110(struct s_141969110_0 *a1)
 {
     struct s_141969110_32 *v1;
-    void *v2, *v4, *v15;
-    uint64_t v3, v12, v14;
+    void *v2, *v4, *v16;
+    uint64_t v3, v12, v14, v15;
     uint8_t v5, v6, v7, v8, v9, v10, v11;
     int32_t v13;
 
@@ -58,12 +58,13 @@ void sub_141969110(struct s_141969110_0 *a1)
     if (v12 != 0) {
         v13 = a1->f0x170_32;
         if (v13 != 0) {
-            v14 = 0;
+            v14 = (int64_t)v13 << 3;
+            v15 = 0;
             do {
-                v15 = *(ptr_u *)((void *)a1 + v14 + 112);
-                VCALL(v15, 7)(v15, v12, 1.0f);
-                v14 = v14 + 8;
-            } while ((uint64_t)((int64_t)v13 << 3) != v14);
+                v16 = *(ptr_u *)((void *)a1 + v15 + 112);
+                VCALL(v16, 7)(v16, v12, 1.0f);
+                v15 = v15 + 8;
+            } while (v14 != v15);
         }
     }
     return;

@@ -23,15 +23,15 @@ int32_t sub_142318990(struct s_142318990_0 *a1, struct class_1461ac3b0 *a2)
     if ((uint8_t)sub_14530d6f0(a1) == 0) {
         v1 = 0;
     } else {
-        sub_1452f3130(((struct s_14052fd40_0 *)(a2)));
+        sub_1452f3130(a2);
         ((struct class_1461ad0c0 *)((struct class_1461ad0c0 *)local_140))->ctor(*(uint32_u *)(a1->f0x8_64 + 20));
         ((struct class_1461ad010 *)((struct class_1461ad010 *)local_160))->ctor();
-        v2 = sub_1406c5270(a1, ((uint64_t)(local_140)), ((uint64_t)(local_160)));
+        v2 = sub_1406c5270(a1);
         v1 = v2;
         if ((uint8_t)v2 != 0) {
             ((struct class_1461ac3b0 *)((struct class_1461ac3b0 *)local_150))->ctor(*(uint64_u *)&local_160[8]);
-            sub_14052fce0(((struct s_14052fd40_0 *)(a2)), ((struct s_14052fd10_1 *)(local_150)));
-            class_1461ac380__dtor((struct class_1461ac380 *)local_150);
+            sub_14052fce0(a2, local_150);
+            ((struct class_1461ac380 *)((struct class_1461ac380 *)local_150))->dtor();
         }
     }
     return v1;
@@ -41,9 +41,9 @@ struct class_1461ad0c0 *class_1461ad0c0::ctor(uint32_t a2)
 {
     uint64_t local_10;
 
-    ((struct class_1461ad080 *)((struct class_1461ad080 *)this))->ctor(a2, ((uint64_t)("underlineTextFormat")), 0, 0, 6);
-    this->vt = ((struct class_1461ad0c0_vtbl *)((void *)&g_1461ad0c0));
+    ((struct class_1461ad080 *)((struct class_1461ad080 *)this))->ctor(a2, "underlineTextFormat", 0, 0, 6);
+    this->vt = (void *)&g_1461ad0c0;
     local_10 = (uint64_t)"TextFormat";
-    sub_144dac8f0(((char *)((void *)this)) + 160, &local_10, 128);
+    sub_144dac8f0((void *)this + 160, &local_10, 128);
     return this;
 }

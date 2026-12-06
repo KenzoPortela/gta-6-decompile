@@ -8,12 +8,13 @@
 #include "unsorted/140d078b0.h"
 #include "unsorted/141645130.h"
 
-void sub_141127f20(struct s_141127f20_0 *a1, struct s_141127f20_1 *a2)
+uint64_t sub_141127f20(struct s_141127f20_0 *a1, struct s_141127f20_1 *a2)
 {
     void *v1;
     struct s_140d3da50_0 *v2;
     struct s_141127f20_35 *v3;
-    uint32_t v4;
+    uint64_t v4;
+    uint32_t v5;
     uint8_t local_40[24];
 
     *(uint32_u *)local_40 = 5;
@@ -23,11 +24,11 @@ void sub_141127f20(struct s_141127f20_0 *a1, struct s_141127f20_1 *a2)
     v2 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 152) + 16) + 536);
     v3 = (struct s_141127f20_35 *)sub_140d3da50(v2, v1, strlen(v1), 0);
     v3->f0x18_32 = v3->f0x18_32 + 1;
-    sub_141645130(a1, v3, local_40, 4);
-    v4 = v3->f0x18_32;
-    v3->f0x18_32 = v4 - 1;
-    if (v4 == 1) {
-        sub_140d0a190(v3, __noarg); return;
+    v4 = sub_141645130(a1, v3, local_40, 4);
+    v5 = v3->f0x18_32;
+    v3->f0x18_32 = v5 - 1;
+    if (v5 == 1) {
+        return sub_140d0a190(v3, __noarg);
     }
-    return;
+    return v4;
 }

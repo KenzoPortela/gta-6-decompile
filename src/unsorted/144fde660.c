@@ -11,17 +11,19 @@
 
 void sub_144fde660(struct s_144fde660_0 *a1, struct s_14012d160_0 *a2, uint8_t a3)
 {
-    struct s_14012c540_1 *v1;
-    v256_t v2;
+    uint8_t v1;
+    struct s_14012c540_1 *v2;
+    v256_t v3;
     uint8_t local_58[48];
 
-    v1 = (struct s_14012c540_1 *)sub_144fde790(a1->f0x40_32, a1->f0x4c_8);
-    sub_14012c540(local_58, v1, (uint32_t)sub_144fde700(a1), 0);
-    v2 = *(v256_u *)local_58;
+    v1 = a3 ^ 1;
+    v2 = (struct s_14012c540_1 *)sub_144fde790(a1->f0x40_32, a1->f0x4c_8);
+    sub_14012c540(local_58, v2, (uint32_t)sub_144fde700(a1), 0);
+    v3 = *(v256_u *)local_58;
     *(v256_u *)((void *)a2 + 16) = *(v256_u *)&local_58[16];
-    *(v256_u *)a2 = v2;
-    if (((v1 == NULL) | (a3 ^ 1)) == 0) {
-        sub_14012d160(a2, v1);
+    *(v256_u *)a2 = v3;
+    if (((v2 == NULL) | v1) == 0) {
+        sub_14012d160(a2, v2);
     }
     if (a1->f0x4e_8 == 1) {
         *(uint64_u *)((void *)a2 + 32) = 0x3f8000003f800000;

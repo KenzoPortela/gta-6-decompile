@@ -5,13 +5,13 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/1408de4b0.h"
 #define s_1442022d0_32 s_14004cb50_0
-#define s_1442022d0_33 s_140003ab0_36
+#define s_1442022d0_33 s_140001140_32
 #define s_1442023a0_32 s_14004cb50_0
 #define s_1442023a0_33 s_140014c20_0
 #define s_1442023d0_32 s_14003d350_38
 #define s_144202440_32 s_14004cb50_0
 #define s_144202440_33 s_140d81580_33
-#define s_144202440_34 s_140003ab0_36
+#define s_144202440_34 s_140001140_32
 #define s_144202490_1 s_140014c20_0
 #define s_1442025e0_1 s_140006c10_32
 #define s_1442025e0_3 s_140001550_33
@@ -105,16 +105,16 @@ extern uint64_t g_146d43950;
 uint64_t sub_1442023a0(uint32_t a1, void *a2);
 void sub_1442023d0(struct s_1442023d0_0 *a1, void *a2);
 float sub_144202440(void *a1, void *a2, uint32_t a3);
-int8_t sub_144202490(void *a1, struct s_144202490_1 *a2, float a3, float a4, uint8_t a5);
+void sub_144202490(void *a1, struct s_144202490_1 *a2, float a3, float a4, uint8_t a5);
 void sub_1442025e0(struct s_1442025e0_0 *a1, struct s_1442025e0_1 *a2, void *a3, struct s_1442025e0_3 *a4, uint64_t a5, uint32_t a6, uint8_t a7, uint32_t a8, uint32_t a9);
 void sub_144203390(float a1, uint128_t a2, uint128_t a3, uint128_t a4, uint64_t a5, uint32_t a6, uint64_t a7, uint8_t a8, uint32_t a9);
 void sub_144203690(uint128_t a1, struct s_144203690_1 *a2, struct s_144203690_2 *a3, uint128_t a4, uint32_t a5, uint64_t a6, uint64_t a7, uint32_t a8);
 void sub_1442038f0(float a1, uint128_t a2, float a3, uint128_t a4, uint32_t a5, uint64_t a6);
-void *sub_144203960(struct s_144203960_0 *a1, void *a2);
+void sub_144203960(struct s_144203960_0 *a1, void *a2);
 struct s_144203a60_0 *sub_144203a60(struct s_144203a60_0 *a1, struct s_144203a60_1 *a2);
 int8_t sub_144203ac0(uint32_t a1, void *a2, uint64_t a3);
 int32_t sub_144203b00(void *a1);
-uint64_t sub_144203b70(struct s_144203b70_0 *a1, uint64_t a2, uint8_t a3);
+void sub_144203b70(struct s_144203b70_0 *a1, uint64_t a2, uint8_t a3);
 int32_t sub_144203ce0(void *a1);
 void sub_144203e50(struct s_144203e50_0 *a1, struct s_144203e50_1 *a2, uint64_t a3);
 struct s_144204380_0 *sub_144204380(struct s_144204380_0 *a1, struct s_144204380_1 *a2);

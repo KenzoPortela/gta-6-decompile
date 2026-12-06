@@ -6,9 +6,9 @@
 #include "unsorted/144eb9380.h"
 #include "unsorted/1452f31d0.h"
 
-void class_1461ac2c0::vf5(struct s_140014c20_0 *a2)
+int8_t class_1461ac2c0::vf5(struct s_140014c20_0 *a2)
 {
-    sub_14052fa60(((struct class_1461ac310 *)(this->f0x8_64)), a2->f0x8_32); return;
+    return sub_14052fa60(((struct class_1461ac310 *)(this->f0x8_64)), a2->f0x8_32);
 }
 
 struct class_1461ad280 *class_1461ad280::ctor(uint32_t a2)

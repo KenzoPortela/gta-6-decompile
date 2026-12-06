@@ -18,6 +18,6 @@ uint64_t sub_1458e4130(void *a1, void *a2, uint128_t a3, uint128_t a4, uint8_t a
     v3 = *(uint128_t *)(a1 + 112);
     v4 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v3, v3, 4, 12, 5, 13, 6, 14, 7, 15), 16));
     *(uint128_t *)&local_48[48] = v_fmuladd32x4(v_shuffle64x2(v4, v4, 1, 3), 0x4200000042000000, v3);
-    ((float (*)(FD_ANYARGS))sub_14190d6c0)(local_48, a2, a3, a4, v2,   &v5);
+    sub_14190d6c0(local_48, a2, a3, a4, v2,   &v5);
     return v5;
 }

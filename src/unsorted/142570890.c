@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/142570890.h"
 
-void sub_142570890(struct s_142570890_0 *a1)
+uint64_t sub_142570890(struct s_142570890_0 *a1)
 {
     struct s_142570890_32 *v1;
 
@@ -19,5 +19,5 @@ void sub_142570890(struct s_142570890_0 *a1)
     if (a1->f0x8_8 == 1) {
         v1->f0xe0_8 = 1;
     }
-    VCALL(v1, 2)(v1); return;
+    return VCALL(v1, 2)(v1);
 }

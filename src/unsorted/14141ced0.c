@@ -25,12 +25,9 @@ void sub_14141ced0(struct s_14141ced0_0 *a1)
     return;
 }
 
-uint128_t sub_14141cf20(struct s_14141cf20_0 *a1)
+void sub_14141cf20(struct s_14141cf20_0 *a1)
 {
-    uint128_t v1;
-
     a1->f0x360_32 = 4;
-    v1 = v_umax16x8((uint128_t)a1->f0x388_64, *(uint128_u *)((void *)a1 + 1040));
-    a1->f0x388_32 = v1;
-    return v1;
+    a1->f0x388_32 = v_umax16x8((uint128_t)a1->f0x388_64, *(uint128_u *)((void *)a1 + 1040));
+    return;
 }

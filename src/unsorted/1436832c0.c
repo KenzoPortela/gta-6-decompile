@@ -19,7 +19,7 @@ void sub_1436832c0(struct s_1436832c0_0 *a1, struct s_1436832c0_1 *a2)
             sub_1436539d0(a1); return;
         }
     } else {
-        if ((uint8_t)VCALL(a2, 5)(a2, 0x674959ec)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 5))(a2, 0x674959ec)   == 0) {
             return;
         }
         v1 = a1->f0xac_32;

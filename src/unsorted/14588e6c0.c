@@ -19,10 +19,10 @@
 #include "unsorted/1451cabb0.h"
 #include "unsorted/145307e30.h"
 
-void sub_14588e6c0(struct s_14588e6c0_0 *a1, struct s_14588e6c0_1 *a2, struct s_14588e6c0_2 *a3, struct s_14588e6c0_3 *a4)
+uint64_t sub_14588e6c0(struct s_14588e6c0_0 *a1, struct s_14588e6c0_1 *a2, struct s_14588e6c0_2 *a3, struct s_14588e6c0_3 *a4)
 {
     struct s_145097680_0 *v1, *v2;
-    uint64_t v3, v4, v5;
+    uint64_t v3, v4, v5, v11;
     void *v6, *v9;
     struct s_14588e6c0_32 *v7;
     uint8_t v8;
@@ -84,23 +84,24 @@ L_b10:
     if (v10 != NULL) {
         if (a4->f0x8_64 != v10->f0x28_64 || a4->f0x0_64 != v10->f0x20_64) {
             *(uint128_u *)v9 = *(uint128_u *)a4;
-            sub_14588e8c0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1792), v1); return;
+            return sub_14588e8c0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1792), v1);
         }
     } else if (a4->f0x0_64 != 0 && a4->f0x8_64 != 0) {
         *(uint128_u *)v9 = *(uint128_u *)a4;
-        sub_14588e8c0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1792), v1); return;
+        return sub_14588e8c0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1792), v1);
     }
-    if (sub_140087ad0(v2, 1) == 0) {
+    v11 = sub_140087ad0(v2, 1);
+    if (v11 == 0) {
         *(uint128_u *)v9 = *(uint128_u *)a4;
-        sub_14588e8c0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1792), v1); return;
+        return sub_14588e8c0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1792), v1);
     }
     if (v8 == 0) {
-        return;
+        return v11;
     }
-    sub_14588e8c0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1792), v1); return;
+    return sub_14588e8c0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1792), v1);
 }
 
-void sub_14588e8c0(struct s_140054d50_0 *a1, void *a2)
+int32_t sub_14588e8c0(struct s_140054d50_0 *a1, void *a2)
 {
     struct s_14588e8c0_32 *v1;
     uint32_t v2;
@@ -109,5 +110,5 @@ void sub_14588e8c0(struct s_140054d50_0 *a1, void *a2)
     v1 = *(ptr_u *)&g_1499ab268;
     v2 = v1->f0x8_32;
     v3 = ((uint64_t)a2 - v1->f0x0_64) / v2;
-    sub_145308500(a1, v3, v2); return;
+    return sub_145308500(a1, v3, v2);
 }

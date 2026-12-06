@@ -5,6 +5,6 @@
 
 struct class_14655e130 *class_14655e130::ctor_2()
 {
-    this->vt = ((struct class_14655e130_vtbl *)((void *)&g_14655e130));
+    this->vt = (void *)&g_14655e130;
     return this;
 }

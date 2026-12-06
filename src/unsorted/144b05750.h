@@ -18,7 +18,7 @@ extern uint32_t g_14a94ba10;
 uint128_t sub_144b05750(uint128_t a1);
 void sub_144b05770(struct class_1466d3ea0 *a1, float a2);
 void sub_144b05780(struct class_1466d3ea0 *a1);
-uint128_t sub_144b05810(void *a1, void *a2);
+void sub_144b05810(void *a1, void *a2);
 void sub_144b05a30(struct class_1466d3ea0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

@@ -53,7 +53,7 @@ int8_t sub_1435f1ee0(void *a1, uint64_t a2)
         v15 = *(uint32_u *)v11;
         v16 = (struct s_1435f1ee0_34 *)sub_144eb3640(v15);
         if (v16 == NULL || v16->f0x3eb5_8 == 0) {
-            ((void (*)(FD_ANYARGS))sub_144e40a00)(sub_1450bb780(v15), &local_78,   &v16);
+            sub_144e40a00(sub_1450bb780(v15), &local_78,   &v16);
             v17 = local_78;
             v18 = v_shuffle32x4(v_fmul32x4(v17, v17), 0, 0, 1, 2, 7);
             v19 = v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7));

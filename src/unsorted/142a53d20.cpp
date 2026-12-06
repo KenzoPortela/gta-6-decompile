@@ -12,13 +12,13 @@ int8_t class_14630d9d0::vf1(uint64_t a2, uint32_t a3, struct s_140007b80_0 *a4)
     if (a3 > 11) {
         return 0;
     }
-    v1 = ((char *)((void *)this)) + ((uint64_t)a3 << 5);
-    if (*(uint64_u *)(((char *)(v1)) + 40) == 0) {
+    v1 = (void *)this + ((uint64_t)a3 << 5);
+    if (*(uint64_u *)(v1 + 40) == 0) {
         return 0;
     }
     v2 = a4->f0x0_64;
     v3 = a4->f0x8_64;
-    v4 = ((char *)(v1)) + 32;
+    v4 = v1 + 32;
     if (v2 == 0) {
         ((fn_t)v3)(v4);
     } else {

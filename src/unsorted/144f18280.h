@@ -20,7 +20,7 @@ struct s_14002ca80_1;
 struct s_144f18350_0;
 
 void sub_144f18280(struct s_144f18280_0 *a1, void *a2, void *a3);
-uint128_t sub_144f18330(void *a1, void *a2);
+void sub_144f18330(void *a1, void *a2);
 void sub_144f18350(struct s_144f18350_0 *a1, float a2);
 
 #ifdef __cplusplus

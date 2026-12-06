@@ -77,7 +77,7 @@ void sub_1449a8520(struct class_1466bf8f0 *a1, struct s_1449a8520_1 *a2, struct 
         *(v256_u *)&local_e8[80] = v256(0, 0, 0, 0);
         *(uint64_u *)&local_e8[112] = 0x100000000;
         if (v14->f0x8_8 == 0) {
-            sub_1455db994();
+            sub_1455db994(0);
         }
     }
     *(uint32_u *)&local_e8[72] = a3->f0xe88_32;

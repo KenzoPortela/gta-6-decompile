@@ -6,7 +6,7 @@
 
 struct class_1465f0a70 *class_1465f0a70::ctor_3(uint32_t a2)
 {
-    this->vt = ((struct class_1465f0a70_vtbl *)((void *)&g_1465f0a70));
+    this->vt = (void *)&g_1465f0a70;
     this->f0x8_32 = a2;
     return this;
 }

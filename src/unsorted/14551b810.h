@@ -16,7 +16,7 @@ extern "C" {
 #define s_14551b810_41 class_146628a10
 #define s_14551b810_42 class_146628a10
 
-uint64_t sub_14551b810(void);
+void sub_14551b810(void);
 
 #ifdef __cplusplus
 }

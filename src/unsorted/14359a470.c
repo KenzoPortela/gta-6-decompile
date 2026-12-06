@@ -21,10 +21,10 @@ void sub_14359a470(uint8_t a1)
         sub_1455db994();
     }
     v2 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776;
-    ((void (*)(FD_ANYARGS))sub_1452159b0)(*(uint64_u *)v2, 1, &g_14876f228, v1, 0, 0,   &v3);
+    sub_1452159b0(*(uint64_u *)v2, 1, &g_14876f228, v1, 0, 0,   &v3);
     if (a1 != 0) {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-            ((void (*)(FD_ANYARGS))sub_1455db994)(  &v3);
+            sub_1455db994(  &v3);
         }
         v4 = *(ptr_u *)v2;
         local_28 = v_eq32x4(v3, v3);

@@ -19,7 +19,7 @@ struct s_14001b8c0_0;
 struct s_14001b8c0_0;
 
 int8_t sub_145317980(struct s_145317980_0 *a1, uint64_t a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6);
-float sub_145317d90(struct s_145317d90_0 *a1, struct s_145317d90_1 *a2, struct s_145317d90_2 *a3, struct s_145317d90_3 *a4, uint64_t a5, uint64_t a6);
+void sub_145317d90(struct s_145317d90_0 *a1, struct s_145317d90_1 *a2, struct s_145317d90_2 *a3, struct s_145317d90_3 *a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

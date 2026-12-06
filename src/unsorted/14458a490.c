@@ -13,7 +13,7 @@ void sub_14458a490(struct s_14515ba70_0 *a1, uint8_t a2)
 {
     uint64_t v1;
     struct s_14458a490_32 *v2;
-    void *v3;
+    struct class_14663bde0 *v3;
     struct class_146634410 *v4;
     uint32_t local_24;
 
@@ -22,7 +22,7 @@ void sub_14458a490(struct s_14515ba70_0 *a1, uint8_t a2)
     if (v2 == NULL) {
         v3 = *(ptr_u *)&g_14abcc310;
         local_24 = 2;
-        v4 = (struct class_146634410 *)VCALL(v3, 14)(v3, a1, 64, &local_24);
+        v4 = (struct class_146634410 *)v3->vt->vf14__purecall(v3, a1, 64, &local_24);
         v4->f0x8_32 = 1;
         v4->vt = (void *)&g_146634410;
         v4->f0x10_32 = 0;

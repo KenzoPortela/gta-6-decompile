@@ -14,8 +14,8 @@ void *class_1465b26a0::vf14(void *a2, uint32_t a3)
     uint8_t local_30[16];
 
     if (this->f0x308_8 == 0) {
-        sub_140073530(((struct class_14670d520 *)(local_30)), this->f0x90_32, this->f0x94_32);
-        if ((uint8_t)sub_1454c57a0(((struct class_14670d520 *)(local_30))) != 0) {
+        sub_140073530(local_30, this->f0x90_32, this->f0x94_32);
+        if ((uint8_t)sub_1454c57a0(local_30) != 0) {
             sub_140e2f720(this);
         }
     }
@@ -33,10 +33,10 @@ void *class_1465b26a0::vf14(void *a2, uint32_t a3)
             *(uint32_u *)a2 = v2;
             return a2;
         }
-        v3 = ((char *)(v3)) + 8;
+        v3 = v3 + 8;
         v4 = v4 - 8;
     }
-    v2 = *(uint32_u *)(((char *)(v3)) + 4);
+    v2 = *(uint32_u *)(v3 + 4);
     *(uint32_u *)a2 = v2;
     return a2;
 }

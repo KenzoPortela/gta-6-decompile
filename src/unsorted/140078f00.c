@@ -13,7 +13,7 @@ int32_t class_1465f4fc0__vf1(struct class_1465f4fc0 *self, uint32_t a2, uint32_t
     self->f0x1ff8_64 = 0;
     self->f0x2004_32 = a3;
     self->f0x2008_32 = a4;
-    if (__builtin_expect(!!(a4 < 0x5dc1), 0)) {
+    if (a4 < 0x5dc1) {
         v1 = 0x5dc0;
     } else if (a4 > 0x7d00) {
         v1 = a4 > 0xac44 ? (uint32_t)0xbb80 : 0xac44;

@@ -7,7 +7,8 @@
 void sub_141b8db90(struct s_141b8db90_0 *a1, uint64_t a2)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v8;
-    void *v7, *v9;
+    struct class_14663bde0 *v7;
+    struct class_14663bde0 *v9;
     uint8_t local_20[4];
     uint8_t local_1c[4];
 
@@ -43,12 +44,12 @@ void sub_141b8db90(struct s_141b8db90_0 *a1, uint64_t a2)
         }
     }
     v7 = *(ptr_u *)&g_14abcc310;
-    v8 = VCALL(v7, 11)(v7, v2, v4);
+    v8 = v7->vt->vf11__purecall(v7, v2, v4);
     goto L_b6;
 L_b11:
     v9 = *(ptr_u *)&g_14abcc310;
     *(uint32_u *)v5 = 2;
-    v8 = VCALL(v9, 10)(v9, v4, v5);
+    v8 = v9->vt->vf10__purecall(v9, v4, v5);
 L_b6:
     a1->f0x0_64 = v8;
     a1->f0x10_64 = v3;

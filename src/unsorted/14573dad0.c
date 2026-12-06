@@ -145,30 +145,31 @@ void sub_14573dd00(struct s_14573dd00_0 *a1)
 
 int8_t sub_14573dd50(struct s_14573dd50_0 *a1, void *a2)
 {
-    uint8_t v1, v3, v4;
-    uint64_t v2;
-    void *v5;
+    uint8_t v1, v4, v5;
+    uint64_t v2, v3;
+    void *v6;
 
     *(uint8_t *)a2 = 0;
     v1 = a1->f0x1_8;
     if (v1 != 0) {
-        v2 = 0;
+        v2 = (uint64_t)((uint32_t)v1 << 7) * 3;
         v3 = 0;
         v4 = 0;
+        v5 = 0;
         for (;;) {
-            v5 = (void *)a1 + v2;
-            if ((*(uint8_t *)(v5 + 242) & 0x20) == 0) goto continue_b3;
-            if ((v4 & 1) != 0) {
-                v4 = 1;
+            v6 = (void *)a1 + v3;
+            if ((*(uint8_t *)(v6 + 242) & 0x20) == 0) goto continue_b3;
+            v4 = 1;
+            if ((v5 & 1) != 0) {
+                v5 = 1;
             } else {
-                v4 = *(uint8_t *)(v5 + 364) == 2;
+                v5 = *(uint8_t *)(v6 + 364) == 2;
             }
-            *(uint8_t *)a2 = v4;
-            v3 = 1;
+            *(uint8_t *)a2 = v5;
         continue_b3:
-            v2 = v2 + 384;
-            if ((uint64_t)((uint32_t)v1 << 7) * 3 == v2) {
-                return v3 & 1;
+            v3 = v3 + 384;
+            if (v2 == v3) {
+                return v4 & 1;
             }
         }
     }
@@ -227,7 +228,7 @@ void sub_14573def0(struct s_145d10860_1 *a1)
 {
     uint32_t v1, v4, v6;
     void *v2, *v7;
-    uint64_t v3, v8;
+    uint64_t v3, v8, v9;
     struct s_14573df70_0 *v5;
 
     v1 = *(uint32_u *)&g_14ab76970;
@@ -248,11 +249,12 @@ void sub_14573def0(struct s_145d10860_1 *a1)
     v6 = *(uint32_u *)&g_14ab76d0c;
     if (v6 != 0) {
         v7 = *(ptr_u *)&g_14ab76d10;
-        v8 = 0;
+        v8 = (uint64_t)v6 << 3;
+        v9 = 0;
         for (;;) {
-            sub_142e01310(*(uint64_u *)(v7 + v8), a1);
-            v8 = v8 + 8;
-            if ((uint64_t)v6 << 3 == v8) break;
+            sub_142e01310(*(uint64_u *)(v7 + v9), a1);
+            v9 = v9 + 8;
+            if (v8 == v9) break;
         }
     }
     return;
@@ -270,7 +272,7 @@ void sub_14573df70(struct s_14573df70_0 *a1, struct s_145d10860_1 *a2)
     if ((v1->f0x20_8 & 1) != 0) {
         return;
     }
-    if ((uint8_t)sub_1406e5f20(v1, 0, 0) == 0) {
+    if ((uint8_t)sub_1406e5f20(v1, 0, 0, 0)   == 0) {
         v2 = (struct s_14573df70_33 *)a1->f0x438_64;
         if (v2 == NULL) {
             return;

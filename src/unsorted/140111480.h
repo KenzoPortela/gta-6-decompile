@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140111490_33 s_1400715f0_34
+#define s_140111490_32 s_1400715f0_33
 
 #define FD_SLOTS_class_14668b450 \
     fn_t vf0; \
@@ -29,7 +29,7 @@ _Static_assert(sizeof(struct class_14668b450_vtbl) == 104, "");
     uint64_t f0x28_64;
 struct class_14668b450 { union { struct class_14668b450_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14668b450 
 #ifdef __cplusplus
-struct class_14668b450 * ctor(void *a2, struct s_144e29f30_2 *a3, struct s_1401811e0_34 *a4); void vf10(uint128_t a2); void vf2(uint128_t a2); void vf4(struct class_14655f2f0 *a2, uint128_t a3, uint128_t a4); void vf5(struct s_14048e070_1 *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6); void vf6(struct s_14048e070_1 *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6); void vf7(struct s_1414fa8a0_32 *a2); void vf8(struct s_1414fa8a0_32 *a2); void vf9(uint128_t a2);
+struct class_14668b450 * ctor(void *a2, struct s_144e29f30_2 *a3, struct s_1401811e0_34 *a4); struct s_140087e90_16 * vf2(uint128_t a2); uint64_t vf10(uint128_t a2); uint64_t vf4(struct class_14655f2f0 *a2, uint128_t a3, uint128_t a4); uint64_t vf5(struct s_14048e070_1 *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6); uint64_t vf6(struct s_14048e070_1 *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6); uint64_t vf7(struct s_1414fa8a0_32 *a2); uint64_t vf8(struct s_1414fa8a0_32 *a2); uint64_t vf9(uint128_t a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14668b450) == 48, "");
@@ -41,7 +41,7 @@ struct s_140111490_0 {
     uint64_t f0x30_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140111490_0) == 56, "");
-struct s_140111490_32 {
+struct s_140111490_16 {
     union {
         struct __attribute__((packed)) {
             uint64_t f0x0_64;
@@ -63,13 +63,14 @@ struct s_140111490_32 {
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140111490_32) == 76, "");
+_Static_assert(sizeof(struct s_140111490_16) == 76, "");
 
 struct class_14655f2f0;
 struct class_14668b450;
 struct s_140111490_0;
+struct s_140111490_16;
 
-void sub_140111490(struct s_140111490_0 *a1, struct class_14655f2f0 *a2, float a3, float a4);
+struct s_140111490_16 *sub_140111490(struct s_140111490_0 *a1, struct class_14655f2f0 *a2, float a3, float a4);
 
 #ifdef __cplusplus
 }

@@ -20,18 +20,18 @@ int32_t class_14650b780::vf11(struct s_140086830_43 *a2)
     struct s_14379add0_33 *v7;
 
     v1 = a2->f0x8_8;
-    v2 = ((struct s_1406d3150_0 *)(*(ptr_u *)a2->f0x0_64));
-    v3 = ((uint64_t)(sub_140a22e50(v2, v1)));
+    v2 = *(ptr_u *)a2->f0x0_64;
+    v3 = sub_140a22e50(v2, v1);
     v4 = (rbx & 0xffffffffffffff00) | 2;
     if (v3 == 0) {
         return v4;
     }
-    v5 = *(uint32_u *)(((char *)(sub_140a22d30(v2, v1))) + 156);
+    v5 = *(uint32_u *)(sub_140a22d30(v2, v1) + 156);
     v6 = (struct s_144ffa120_0 *)sub_144f20050(v5);
     if (v6 == NULL) {
         return v4;
     }
-    v7 = (struct s_14379add0_33 *)sub_144ffa120(v6, ((void *)(v3)));
+    v7 = (struct s_14379add0_33 *)sub_144ffa120(v6, v3);
     if (v7 == NULL) {
         return v4;
     }

@@ -9,8 +9,8 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/1456aae30.h"
 
-void sub_145d2f290(void)
+int32_t sub_145d2f290(void)
 {
     sub_141643cf0(&g_149fed358, sub_1456aae30, sub_1431812b0, sub_1411e25b0);
-    atexit(sub_1431812c0); return;
+    return atexit(sub_1431812c0, 48, 176, 176);
 }

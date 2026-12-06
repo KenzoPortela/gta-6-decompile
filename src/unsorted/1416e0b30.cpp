@@ -25,15 +25,15 @@ struct class_146680260 *sub_1416e0b40(void *a1, struct class_146680260 *a2)
 struct class_1466802c0 *class_1466802c0::ctor()
 {
     ((struct class_146680200 *)((struct class_146680200 *)this))->ctor_2();
-    this->vt = ((struct class_1466802c0_vtbl *)((void *)&g_1466802c0));
+    this->vt = (void *)&g_1466802c0;
     return this;
 }
 
 struct class_146680260 *class_146680260::ctor(void *a2)
 {
     ((struct class_146680200 *)((struct class_146680200 *)this))->ctor_2();
-    this->vt = ((struct class_146680260_vtbl *)((void *)&g_146680260));
-    sub_144da62a0(((void *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 72);
-    sub_144da62a0(((void *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 88);
+    this->vt = (void *)&g_146680260;
+    sub_144da62a0(*(uint64_u *)a2, (void *)this + 72);
+    sub_144da62a0(*(uint64_u *)a2, (void *)this + 88);
     return this;
 }

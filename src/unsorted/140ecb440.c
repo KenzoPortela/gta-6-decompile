@@ -13,9 +13,9 @@ struct s_140ecb440_0 *sub_140ecb440(struct s_140ecb440_0 *a1, struct s_140ecb440
 {
     v256_t v1, v3, v4;
     bool v2;
-    uint32_t v5, v10, v12;
-    void *v6, *v11, *v13;
-    uint64_t v7, v8, v9;
+    uint32_t v5, v10, v13;
+    void *v6, *v11, *v14;
+    uint64_t v7, v8, v9, v12, v15;
 
     v1 = *(v256_u *)a2;
     *(v256_u *)((void *)a1 + 16) = *(v256_u *)((void *)a2 + 16);
@@ -80,17 +80,19 @@ struct s_140ecb440_0 *sub_140ecb440(struct s_140ecb440_0 *a1, struct s_140ecb440
         v10 = a2->f0x204_32;
         if (v10 != 0) {
             v11 = (void *)a2->f0x208_64;
+            v12 = (uint64_t)v10 << 3;
             sub_141e07720((void *)a1 + 512, v10);
-            memcpy(a1->f0x208_64, v11, (uint64_t)v10 << 3);
+            memcpy(a1->f0x208_64, v11, v12);
             a1->f0x204_32 = v10;
         }
         a1->f0x214_32 = 0;
-        v12 = a2->f0x214_32;
-        if (v12 != 0) {
-            v13 = (void *)a2->f0x218_64;
-            sub_141e07720((void *)a1 + 528, v12);
-            memcpy(a1->f0x218_64, v13, (uint64_t)v12 << 3);
-            a1->f0x214_32 = v12;
+        v13 = a2->f0x214_32;
+        if (v13 != 0) {
+            v14 = (void *)a2->f0x218_64;
+            v15 = (uint64_t)v13 << 3;
+            sub_141e07720((void *)a1 + 528, v13);
+            memcpy(a1->f0x218_64, v14, v15);
+            a1->f0x214_32 = v13;
         }
         a1->f0x220_8 = a2->f0x220_8;
         a1->f0x221_16 = a2->f0x221_16;

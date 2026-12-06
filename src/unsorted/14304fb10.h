@@ -18,7 +18,6 @@ extern "C" {
 #define s_143050890_33 s_140003a10_33
 #define s_143050900_32 s_14000b0e0_35
 #define s_143050a60_1 s_14048a690_39
-#define s_1454d6430_1 s_1401774e0_36
 
 #define FD_SLOTS_class_1463bed10 FD_SLOTS_class_1463fa7c0
 struct class_1463bed10_vtbl { FD_SLOTS_class_1463bed10 } __attribute__((packed));
@@ -52,22 +51,23 @@ struct class_1463bed10;
 struct class_1463dbfc0;
 struct s_14048a690_39;
 struct s_14048a690_39;
-struct s_1401774e0_36;
+#define s_1454d6430_1 class_1463ca1c0
+struct class_1463ca1c0;
 
 extern const uint8_t g_1463bed10[];
 extern uint32_t g_147f04410;
 extern uint8_t g_14a955026;
 
-void sub_14304fd30(struct class_1463dbfc0 *a1, struct s_1454d6430_1 *a2);
-int32_t sub_143050030(struct class_1463bed10 *a1);
+uint64_t sub_14304fd30(struct class_1463dbfc0 *a1, struct s_1454d6430_1 *a2);
+void sub_143050030(struct class_1463bed10 *a1);
 int8_t sub_1430500b0(uint32_t a1, void *a2);
 int8_t sub_143050140(struct class_1463bed10 *a1, void *a2);
 void sub_143050190(struct class_1463bed10 *a1);
 void sub_1430501c0(struct class_1463bed10 *a1);
 void sub_143050230(struct class_1463bed10 *a1);
 void sub_143050340(struct class_1463bed10 *a1);
-uint64_t sub_1430503a0(struct class_1463bed10 *a1);
-uint128_t sub_143050490(struct class_1463bed10 *a1);
+void sub_1430503a0(struct class_1463bed10 *a1);
+void sub_143050490(struct class_1463bed10 *a1);
 int32_t sub_1430504d0(struct class_1463bed10 *a1, void *a2);
 void sub_143050590(struct class_1463bed10 *a1, struct class_1461bf888 *a2, void *a3);
 int8_t sub_143050870(uint16_t a1, int8_t a2);

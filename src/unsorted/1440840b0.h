@@ -30,8 +30,8 @@ extern "C" {
 #define s_144084200_32 s_140080e00_33
 #define s_144084200_35 s_14003aff0_32
 #define s_1440843f0_32 s_140001550_32
-#define s_1440843f0_33 s_140003ab0_36
-#define s_1440843f0_34 s_140003ab0_36
+#define s_1440843f0_33 s_140001140_32
+#define s_1440843f0_34 s_140001140_32
 #define s_1440843f0_36 s_1400f2190_33
 #define s_1440843f0_37 s_144063ba0_34
 #define s_1440843f0_38 s_1400f2190_33
@@ -116,7 +116,7 @@ _Static_assert(sizeof(struct class_14659f390_vtbl) == 576, "");
 #define FD_FIELDS_class_14659f390 FD_FIELDS_class_14659ef10
 struct class_14659f390 { union { struct class_14659f390_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14659f390 
 #ifdef __cplusplus
-int8_t vf62(uint64_t a2, struct s_14001a900_33 *a3); int8_t vf64(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5); int8_t vf66(uint64_t a2, struct s_1420ac2d0_2 *a3); int8_t vf69(uint64_t a2, struct class_14659e760 *a3); struct class_14659f390 * ctor(); uint64_t vf36(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5); uint64_t vf58(void *a2, struct s_14100aec0_32 *a3); void vf37(uint64_t a2, void *a3, struct s_144084a20_3 *a4); void vf51(uint64_t a2, void *a3, struct s_144084a70_3 *a4);
+int8_t vf62(uint64_t a2, struct s_14001a900_33 *a3); int8_t vf64(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5); int8_t vf66(uint64_t a2, struct s_1420ac2d0_2 *a3); int8_t vf69(uint64_t a2, struct class_14659e760 *a3); struct class_14659f390 * ctor(); uint64_t vf36(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5); uint64_t vf37(uint64_t a2, void *a3, struct s_144084a20_3 *a4); uint64_t vf51(uint64_t a2, void *a3, struct s_144084a70_3 *a4); uint64_t vf58(void *a2, struct s_14100aec0_32 *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14659f390) == 38, "");
@@ -184,16 +184,8 @@ _Static_assert(sizeof(struct s_144085490_3) == 16, "");
 struct s_144086240_32 {
     uint8_t _pad_0x0[8];
     uint64_t f0x8_64;
-    uint64_t f0x10_64;
-    uint8_t _pad_0x18[5];
-    uint8_t f0x1d_8;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_144086240_32) == 30, "");
-struct s_144086240_33 {
-    uint8_t _pad_0x0[8];
-    uint64_t f0x8_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_144086240_33) == 16, "");
+_Static_assert(sizeof(struct s_144086240_32) == 16, "");
 struct s_144086280_3 {
     uint8_t _pad_0x0[8];
     uint64_t f0x8_64;
@@ -218,11 +210,15 @@ _Static_assert(sizeof(struct s_144086280_3) == 16, "");
 #define s_144084200_33 class_1465a13c0
 
 struct class_14659e650;
+struct class_14659e9a0;
+struct class_14659ea00;
 struct class_14659f390;
 struct class_14659f5d0;
 struct class_14659f810;
 struct class_14659fa50;
 struct class_14659fc90;
+struct class_1465a1900;
+struct class_1465a1930;
 struct class_1465a1960;
 #define s_140118360_2 class_14659e650
 struct class_14659e650;
@@ -265,16 +261,16 @@ struct class_14659e760;
 extern const uint8_t g_14659f390[];
 
 void sub_1440840b0(void *a1, int32_t a2);
-void sub_1440840c0(struct s_1411a1e10_1 *a1, uint64_t a2);
-void sub_144084120(struct s_1411a1f20_1 *a1, uint64_t a2);
-void sub_144084180(struct s_1411a1e10_1 *a1, uint64_t a2);
-void sub_1440841c0(struct s_1411a1f20_1 *a1, uint64_t a2);
+struct class_1465a1900 *sub_1440840c0(struct s_1411a1e10_1 *a1, uint64_t a2);
+struct class_1465a1930 *sub_144084120(struct s_1411a1f20_1 *a1, uint64_t a2);
+struct class_14659e9a0 *sub_144084180(struct s_1411a1e10_1 *a1, uint64_t a2);
+struct class_14659ea00 *sub_1440841c0(struct s_1411a1f20_1 *a1, uint64_t a2);
 void sub_144084200(struct class_1465a1960 *a1, struct s_144084200_1 *a2, uint64_t a3);
 uint64_t sub_144084670(void *a1, void *a2);
 uint64_t sub_144084760(void *a1, void *a2);
 int8_t sub_144084820(void *a1, void *a2);
 int32_t sub_144084920(void *a1, void *a2);
-void sub_144084950(void *a1, struct s_144084950_1 *a2, uint64_t a3);
+uint64_t sub_144084950(void *a1, struct s_144084950_1 *a2, uint64_t a3);
 uint64_t sub_144085280(struct class_14659f810 *a1, uint64_t a2, struct s_140118360_2 *a3, uint8_t a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus

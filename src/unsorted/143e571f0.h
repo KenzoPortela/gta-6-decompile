@@ -112,9 +112,9 @@ extern uint32_t g_14ab4a260;
 extern uint64_t g_14ab4a264;
 extern v128_t g_14ab4a270;
 
-int8_t sub_143e571f0(void);
+void sub_143e571f0(void);
 void sub_143e57bb0(float a1);
-float sub_143e57bc0(struct s_143e57bc0_0 *a1);
+void sub_143e57bc0(struct s_143e57bc0_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -122,7 +122,7 @@ void sub_1422af6a0(struct s_1422af6a0_0 *a1, uint64_t a2)
     sub_142391a30((void *)a1 + 0x89b38, 1); return;
 }
 
-void sub_1422af960(void *a1)
+uint64_t sub_1422af960(void *a1)
 {
     if ((uint8_t)sub_145842ed0() != 0) {
         sub_1444fb4e0(8);
@@ -131,5 +131,5 @@ void sub_1422af960(void *a1)
     sub_1444fb5d0();
     sub_1444fb850();
     sub_142262cd0(a1 + 0x8ccd0);
-    sub_1444fb930(); return;
+    return sub_1444fb930();
 }

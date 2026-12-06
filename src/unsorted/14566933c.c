@@ -5,11 +5,11 @@
 #include "unsorted/14218ff2c.h"
 #include "unsorted/1456612cb.h"
 
-int8_t sub_14566933c(struct s_14566933c_0 *a1, struct s_14566933c_1 *a2, struct s_14566933c_2 *a3, uint64_t a4)
+void sub_14566933c(struct s_14566933c_0 *a1, struct s_14566933c_1 *a2, struct s_14566933c_2 *a3, uint64_t a4)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v19, v21, v23,
-        v25, v27, v29, v31, v33, v35, v37, v39, v41, v43, v45, v47;
-    bool v18, v20, v22, v24, v26, v28, v30, v32, v34, v36, v38, v40, v42, v44, v46;
+        v25, v27, v29, v31, v33, v35, v37, v39, v41, v43, v45, v46;
+    bool v18, v20, v22, v24, v26, v28, v30, v32, v34, v36, v38, v40, v42, v44;
 
     v1 = a3->f0x0_64 & a4;
     v2 = a3->f0x8_64 & a4;
@@ -69,10 +69,9 @@ int8_t sub_14566933c(struct s_14566933c_0 *a1, struct s_14566933c_1 *a2, struct 
     v44 = sbb_borrow_u64(v43, v14, v42);
     a1->f0x60_64 = v41 - v13 - v40;
     v45 = a2->f0x70_64;
-    v46 = sbb_borrow_u64(v45, v15, v44);
     a1->f0x68_64 = v43 - v14 - v42;
-    v47 = a2->f0x78_64;
+    v46 = a2->f0x78_64 - v16 - sbb_borrow_u64(v45, v15, v44);
     a1->f0x70_64 = v45 - v15 - v44;
-    a1->f0x78_64 = v47 - v16 - v46;
-    return (int64_t)-(int32_t)sbb_borrow_u64(v47, v16, v46);
+    a1->f0x78_64 = v46;
+    return;
 }

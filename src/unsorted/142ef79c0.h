@@ -28,9 +28,9 @@ struct s_142ef79c0_33 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_142ef79c0_33) == 412, "");
 
+struct class_1463ae300;
 struct s_14001a900_38;
 
-void class_1463ae300__vf16(uint64_t a1, uint64_t a2, struct s_142ef79c0_2 *a3);
 
 #ifdef __cplusplus
 }

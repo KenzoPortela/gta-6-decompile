@@ -17,12 +17,12 @@ void sub_140572d80(struct s_140572d80_0 *a1)
     uint64_t v8;
 
     v1 = a1->f0x4bc_32;
-    if (__builtin_expect(!!(v1 != 0 && v1 != a1->f0x4c0_32), 0)) {
+    if (v1 != 0 && v1 != a1->f0x4c0_32) {
         sub_1422b1320(a1);
     }
     v2 = a1->f0x4c8_32;
     v3 = 100;
-    if (__builtin_expect(!!(v2 != 0), 0)) {
+    if (v2 != 0) {
         v4 = a1->f0x4c4_32;
         v5 = *(uint32_u *)&g_14a943788 - v2;
         if (v5 >= v4) {
@@ -70,7 +70,7 @@ int8_t sub_140572ea0(void *a1, uint64_t a2, struct s_141517f60_0 *a3)
     uint8_t v1;
 
     v1 = *(uint8_t *)a1;
-    if (__builtin_expect(!!(v1 != (uint8_t)a2), 0)) {
+    if (v1 != (uint8_t)a2) {
         sub_1422b13f0(a1, (uint8_t)a2, a3);
         a2 = (uint32_t)a2;
     }

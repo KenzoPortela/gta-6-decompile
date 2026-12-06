@@ -5,11 +5,11 @@
 #include "unsorted/140005030.h"
 #include "unsorted/1450cb0e0.h"
 
-int32_t sub_145f0c6f0(struct s_145f0c6f0_0 *a1)
+void sub_145f0c6f0(struct s_145f0c6f0_0 *a1)
 {
-    uint32_t v1, v7;
+    uint32_t v1;
     void *v2, *v5;
-    uint64_t v3;
+    uint64_t v3, v7;
     struct s_1450cb0e0_0 *v4;
     struct s_1450cb0e0_0 *v6;
 
@@ -29,13 +29,13 @@ int32_t sub_145f0c6f0(struct s_145f0c6f0_0 *a1)
                 sub_1450cb0e0(v6, v5);
             }
             *(uint64_u *)v5 = 0;
-            if (v3 == 96) break;
             v2 = v2 + 96;
-            v3 = v3 - 96;
+            v7 = v3 - 96;
+            if (v3 == 96) break;
+            v3 = v7;
         }
     }
-    v7 = a1->f0x4_32;
-    a1->f0x4_32 = 0;
+    (void)(atomic_xchg32((uint64_t)&a1->f0x4_32, 0));
     a1->f0x0_32 = 32;
-    return v7;
+    return;
 }

@@ -5,6 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_143b60900_2 s_1400016d0_33
 #define s_143b60900_38 s_140090fb0_0
+#define s_143b60820_16 s_140d880e0_1
 #define s_143b60820_32 s_140d880e0_1
 #define s_143b60670_1 s_1400095e0_32
 #define s_143b60670_32 s_140001550_33
@@ -161,7 +162,7 @@ int8_t class_14652c020__vf0(uint64_t a1, uint32_t a2);
 void *class_14652c020__vf1(uint64_t a1, void *a2);
 void *sub_143b60810(uint64_t a1, void *a2);
 void sub_143b60820(struct class_14652baf0 *a1, struct s_143b60900_2 *a2, uint32_t a3, struct s_140d88200_1 *a4);
-void sub_143b60b00(struct s_143b60b00_0 *a1);
+uint64_t sub_143b60b00(struct s_143b60b00_0 *a1);
 uint64_t sub_143b60b60(struct s_14154ba10_0 *a1, struct s_143b60b60_1 *a2, int32_t a3, int32_t a4);
 void sub_143b60c40(struct s_143b60c40_0 *a1, uint64_t a2, struct s_143b60c40_2 *a3, struct s_143b60c40_3 *a4, uint8_t a5);
 uint64_t sub_143b614c0(int32_t a1, uint64_t a2, void *a3, uint64_t a4);
@@ -174,7 +175,7 @@ void *sub_143b61db0(uint32_t a1);
 int8_t sub_143b61e80(uint8_t a1, uint32_t a2, void *a3, uint32_t a4);
 int32_t sub_143b61ea0(uint32_t a1, struct s_143b61700_0 *a2, struct s_143b61700_1 *a3);
 int32_t sub_143b61ef0(uint32_t a1, struct s_143b61700_0 *a2, struct s_143b61700_1 *a3);
-void sub_143b61f40(void *a1, uint32_t a2);
+void *sub_143b61f40(void *a1, uint32_t a2);
 int8_t class_14652bf40__vf0(uint64_t a1, uint32_t a2);
 void *sub_143b620e0(uint32_t a1);
 

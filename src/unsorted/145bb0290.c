@@ -8,7 +8,7 @@
 
 void sub_145bb0290(struct s_145bb0290_0 *a1, uint64_t a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a2 == 0) {
         sub_141d50580((void *)a1 + 56, 0);
@@ -23,8 +23,9 @@ void sub_145bb0290(struct s_145bb0290_0 *a1, uint64_t a2)
         *(uint128_u *)&a1->f0x8_64 = 0;
     } else {
         v1 = a1->f0x10_64;
+        v2 = v1 - a2;
         if (v1 > a2) {
-            sub_141497230(a1, a2, v1 - a2 + 1, 0);
+            sub_141497230(a1, a2, v2 + 1, 0);
         }
     }
     a1->f0x0_64 = a2;

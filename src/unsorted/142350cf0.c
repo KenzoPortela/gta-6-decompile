@@ -10,7 +10,7 @@
 #include "unsorted/142a812b0.h"
 #include "unsorted/144ec8b40.h"
 
-void sub_142350cf0(uint8_t a1)
+uint64_t sub_142350cf0(uint8_t a1)
 {
     struct s_142a812b0_0 *v1;
     uint64_t v2, v3;
@@ -29,7 +29,7 @@ void sub_142350cf0(uint8_t a1)
     sub_142a812b0(v1, local_80);
     v3 = *(uint64_u *)&local_71[81];
     if (v3 != 0) {
-        ((fn_t)v3)(v2);
+        v3 = ((fn_t)v3)(v2);
     }
-    return;
+    return v3;
 }

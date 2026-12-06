@@ -8,10 +8,10 @@
 int8_t sub_144483000(uint32_t a1)
 {
     struct s_144483000_32 *v1;
-    uint8_t v2, v8;
+    uint8_t v2, v9;
     void *v3;
-    uint64_t v4, v5, v6;
-    bool v7;
+    uint64_t v4, v5, v6, v7;
+    bool v8;
     uint64_t local_8;
 
     local_8 = 0;
@@ -26,15 +26,20 @@ int8_t sub_144483000(uint32_t a1)
     v3 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)&g_14a9e88c0 + ((uint64_t)v1->f0x14_16 << 3) + 3120) + 16);
     v4 = (int16_t)v1->f0x26_16;
     v5 = (uint64_t)v2 - 1;
-    do {
+    for (;;) {
         v6 = (uint64_t)(uint32_t)v4 << 5;
-        v7 = 3.0f > *(float_u *)(v3 + v6 + 8);
-        v8 = v7;
-        if (v7) {
-            return v8;
+        v7 = v5 - 1;
+        v8 = 3.0f > *(float_u *)(v3 + v6 + 8);
+        v9 = v8;
+        if (v8) {
+            return v9;
         }
-        v4 = v4 + 1;
-        v5 = v5 - 1;
-    } while (v5 != -1);
-    return v8;
+        if (v5 != 0) {
+            v4 = v4 + 1;
+            v5 = v7;
+        } else {
+            break;
+        }
+    }
+    return v9;
 }

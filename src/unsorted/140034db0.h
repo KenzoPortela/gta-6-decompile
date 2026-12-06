@@ -40,9 +40,7 @@ struct s_140034e90_1 {
             uint64_t f0x2b8_64;
             uint8_t _pad_0x2c0[8];
             uint32_t f0x2c8_32;
-            uint8_t _pad_0x2cc[4108];
-            uint32_t f0x12d8_32;
-            uint8_t _pad_0x12dc[10420];
+            uint8_t _pad_0x2cc[14532];
             uint64_t f0x3b90_64;
             uint8_t _pad_0x3b98[8];
             uint64_t f0x3ba0_64;
@@ -71,7 +69,7 @@ struct s_140034e90_1;
 struct s_14526d4f0_0;
 
 void sub_140034db0(struct s_140034db0_0 *a1, uint32_t a2, struct s_140034e90_1 *a3);
-void sub_140034e40(struct s_14526d4f0_0 *a1, struct s_140034e90_1 *a2);
+uint64_t sub_140034e40(struct s_14526d4f0_0 *a1, struct s_140034e90_1 *a2);
 struct s_140034e90_0 *sub_140034e90(struct s_140034e90_0 *a1, struct s_140034e90_1 *a2);
 
 #ifdef __cplusplus

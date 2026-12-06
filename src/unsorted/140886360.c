@@ -57,7 +57,7 @@ struct class_1463b7370 *sub_140886360(struct class_1463b7370 *a1, struct s_14088
     }
     a1->f0xd0_32 = (uint32_t)sub_14131b190(a4, 1);
     a1->f0x164_32 = a2->f0x10_32;
-    a1->f0x168_32 = (uint32_t)VCALL(a2, 3)(a2);
+    a1->f0x168_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2);
     a1->f0xcc_32 = a2->f0x90_32;
     VCALL(a2, 72)(a2, local_38);
     *(uint128_t *)((void *)a1 + 320) = *(uint128_t *)local_38;

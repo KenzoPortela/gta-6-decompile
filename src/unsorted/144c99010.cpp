@@ -5,16 +5,16 @@
 #include "unsorted/140633340.h"
 #include "unsorted/144f97130.h"
 
-void sub_144c99010(uint64_t a1)
+uint64_t sub_144c99010(uint64_t a1)
 {
-    ((struct class_1466fe1b0 *)((struct class_1466fe1b0 *)sub_144f97130(160)))->ctor(a1); return;
+    return ((struct class_1466fe1b0 *)((struct class_1466fe1b0 *)sub_144f97130(160)))->ctor(a1);
 }
 
 struct class_1466fe1b0 *sub_144c99040(uint64_t a1, void *a2)
 {
     struct class_1466fe1b0 *v1;
 
-    v1 = ((struct class_1466fe1b0 *)(*(ptr_u *)a2));
+    v1 = *(ptr_u *)a2;
     ((struct class_1466fe1b0 *)(v1))->ctor(a1);
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 160;
@@ -23,8 +23,8 @@ struct class_1466fe1b0 *sub_144c99040(uint64_t a1, void *a2)
 
 struct class_1466fe1b0 *class_1466fe1b0::ctor(uint64_t a2)
 {
-    ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->ctor(((void *)(a2)));
-    this->vt = ((struct class_1466fe1b0_vtbl *)((void *)&g_1466fe1b0));
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->ctor(a2);
+    this->vt = (void *)&g_1466fe1b0;
     this->f0x98_32 = 0;
     this->f0x9c_8 = 0;
     return this;

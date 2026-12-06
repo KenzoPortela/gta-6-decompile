@@ -6,8 +6,8 @@
 
 void sub_1457b72a0(void *a1, uint32_t a2)
 {
-    uint64_t v1, v2, v5;
-    void *v3, *v4;
+    uint64_t v1, v3, v4, v7;
+    void *v2, *v5, *v6;
 
     if (a2 == 0) {
         if (a1 != NULL) {
@@ -16,20 +16,22 @@ void sub_1457b72a0(void *a1, uint32_t a2)
         return;
     }
     v1 = a2;
-    v2 = 0;
+    v2 = a1 + 8;
+    v3 = (v1 << 4) + (v1 << 5);
+    v4 = 0;
     for (;;) {
-        v3 = a1 + v2;
-        *(uint32_u *)(v3 + 28) = 0;
-        v4 = v3 + 32;
-        v5 = *(uint64_u *)v4;
-        if (v5 != 0) {
-            sub_144d9c130(v5);
+        v5 = a1 + v4;
+        *(uint32_u *)(v5 + 28) = 0;
+        v6 = v5 + 32;
+        v7 = *(uint64_u *)v6;
+        if (v7 != 0) {
+            sub_144d9c130(v7);
         }
-        *(uint32_u *)(v3 + 24) = 0;
-        *(uint64_u *)v4 = 0;
-        sub_1428ddd50(a1 + 8 + v2);
-        v2 = v2 + 48;
-        if ((v1 << 4) + (v1 << 5) == v2) break;
+        *(uint32_u *)(v5 + 24) = 0;
+        *(uint64_u *)v6 = 0;
+        sub_1428ddd50(v2 + v4);
+        v4 = v4 + 48;
+        if (v3 == v4) break;
     }
     if (a1 != NULL) {
         sub_144d9c130(a1); return;

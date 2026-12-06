@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/141900f10.h"
 
-void sub_141900f10(struct s_141900f10_0 *a1)
+int8_t sub_141900f10(struct s_141900f10_0 *a1)
 {
     struct s_141900f10_32 *v1;
     uint64_t v2;
@@ -10,7 +10,7 @@ void sub_141900f10(struct s_141900f10_0 *a1)
     v1 = (struct s_141900f10_32 *)a1->f0x0_64;
     v2 = sub_141900f40(v1->f0x0_64, v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v2;
-    return;
+    return v2;
 }
 
 int8_t sub_141900f40(struct s_141900f40_0 *a1, struct s_141900f40_1 *a2)

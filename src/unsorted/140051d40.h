@@ -3,8 +3,8 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#include "unsorted/140018d40.h"
-#define s_140051d40_33 s_140003ab0_36
+#include "unsorted/140018bd0.h"
+#define s_140051d40_33 s_140001140_32
 
 #define FD_SLOTS_class_14651fad0 FD_SLOTS_class_14633ab10
 struct class_14651fad0_vtbl { FD_SLOTS_class_14651fad0 } __attribute__((packed));

@@ -12,7 +12,7 @@ _Static_assert(sizeof(struct class_1464eb920_vtbl) == 104, "");
 #define FD_FIELDS_class_1464eb920 FD_FIELDS_class_14648d780
 struct class_1464eb920 { union { struct class_1464eb920_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1464eb920 
 #ifdef __cplusplus
-struct class_1464eb920 * ctor(void *a2, struct s_1404e9720_34 *a3, struct s_143707660_3 *a4); struct class_1464eb920 * deleting_dtor(uint32_t a2); void vf10();
+struct class_1464eb920 * ctor(void *a2, struct s_1404e9720_34 *a3, struct s_143707660_3 *a4); struct class_1464eb920 * deleting_dtor(uint32_t a2); uint64_t vf10();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1464eb920) == 172232, "");

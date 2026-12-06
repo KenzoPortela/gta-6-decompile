@@ -53,12 +53,12 @@ void sub_1411fd380(struct s_1411fd380_0 *a1, struct class_1462e6510 *a2, struct 
     if (v11->f0x90_64 == 0) {
         return;
     }
-    if ((uint8_t)VCALL(v11, 40)(v11)   == 0) {
-        if ((uint8_t)VCALL(v11, 41)(v11)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 40))(v11)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 41))(v11)   == 0) {
             return;
         }
     }
-    if ((uint8_t)VCALL(v11, 31)(v11)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 31))(v11)   == 0) {
         if ((uint8_t)sub_1410a74d0(v1->f0x0_32, v1->f0x4_32) == 0) {
             a1->f0x20_8 = a1->f0x20_8 | 4;
         }

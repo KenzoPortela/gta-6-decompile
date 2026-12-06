@@ -68,7 +68,7 @@ int16_t sub_1408764b0(struct s_1408764b0_0 *a1)
             if (v7 != NULL) {
                 sub_1406b9940(v7);
                 sub_144fefc30(v7);
-                sub_144d9c130(v7);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v7, 8);
             }
             a1->f0x60_64 = 0;
             v8 = (void *)a1 + 64;

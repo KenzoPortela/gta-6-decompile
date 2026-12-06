@@ -25,7 +25,7 @@ void sub_141f970a0(struct s_141f970a0_0 *a1, struct s_141f970a0_1 *a2, uint64_t 
     a1->f0x1c_8 = (v1 >> 5) & 1;
     a1->f0x18_8 = v1 >> 7;
     v3 = (struct s_141f970a0_32 *)a2->f0x0_64;
-    if ((uint8_t)VCALL(v3, 22)(v3)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 22))(v3)   != 0) {
         v4 = *(float_u *)(*(uint64_u *)(a2->f0x0_64 + 424) + 188);
         if (v4 > 0.0f) {
             a1->f0xc_f32 = v4;

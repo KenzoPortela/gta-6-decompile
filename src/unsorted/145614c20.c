@@ -14,8 +14,7 @@ void sub_145614c20(struct s_145614c20_0 *a1)
     struct s_145614c20_34 *v8;
     uint8_t local_18[16];
 
-    v1 = a1->f0x8_32;
-    a1->f0x8_32 = v1 + 1;
+    v1 = atomic_add32((uint64_t)&a1->f0x8_32, 1);
     if (v1 != 0) {
         return;
     }
@@ -28,12 +27,10 @@ void sub_145614c20(struct s_145614c20_0 *a1)
     a1->f0x10_64 = v3;
     a1->f0x18_64 = v4;
     if (v5 != NULL) {
-        v6 = v5->f0x8_32;
-        v5->f0x8_32 = v6 - 1;
+        v6 = atomic_add32((uint64_t)&v5->f0x8_32, 0xffffffff);
         if (v6 == 1) {
             VCALL(v5, 0)(v5, v4, 0);
-            v7 = v5->f0xc_32;
-            v5->f0xc_32 = v7 - 1;
+            v7 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
             if (v7 == 1) {
                 VCALL(v5, 1)(v5);
             }
@@ -41,12 +38,10 @@ void sub_145614c20(struct s_145614c20_0 *a1)
     }
     v8 = *(ptr_u *)&local_18[8];
     if (v8 != NULL) {
-        v9 = v8->f0x8_32;
-        v8->f0x8_32 = v9 - 1;
+        v9 = atomic_add32((uint64_t)&v8->f0x8_32, 0xffffffff);
         if (v9 == 1) {
             VCALL(v8, 0)(v8);
-            v10 = v8->f0xc_32;
-            v8->f0xc_32 = v10 - 1;
+            v10 = atomic_add32((uint64_t)&v8->f0xc_32, 0xffffffff);
             if (v10 == 1) {
                 VCALL(v8, 1)(v8);
             }

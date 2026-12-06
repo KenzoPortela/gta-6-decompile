@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140d2bd10.h"
 #include "unsorted/1400b28f0.h"
-#include "unsorted/140a45890.h"
+#include "unsorted/1401d85a0.h"
 
 int8_t sub_140d2bd10(struct s_140d2bd10_0 *a1, uint32_t a2)
 {
@@ -11,10 +11,10 @@ int8_t sub_140d2bd10(struct s_140d2bd10_0 *a1, uint32_t a2)
     bool v3;
     uint8_t v5, v7;
 
-    if (__builtin_expect(!!(a1 == NULL), 1)) {
+    if (a1 == NULL) {
         return 0;
     }
-    if (__builtin_expect(!!(a2 > 7), 1)) {
+    if (a2 > 7) {
         return 0;
     }
     v1 = a2;

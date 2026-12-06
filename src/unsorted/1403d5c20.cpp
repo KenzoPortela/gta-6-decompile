@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1403d5c20.h"
 
-void class_146516410::vf6()
+uint64_t class_146516410::vf6()
 {
-    this->vt->vf5__purecall(this, 0, 0); return;
+    return this->vt->vf5__purecall(this, 0, 0);
 }

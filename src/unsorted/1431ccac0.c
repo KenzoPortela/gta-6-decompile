@@ -11,7 +11,7 @@
 #include "unsorted/145245390.h"
 #include "unsorted/1452453e0.h"
 
-float sub_1431ccac0(struct s_1431ccac0_0 *a1, struct s_1431ccac0_1 *a2, struct s_1431ccac0_2 *a3)
+void sub_1431ccac0(struct s_1431ccac0_0 *a1, struct s_1431ccac0_1 *a2, struct s_1431ccac0_2 *a3)
 {
     uint128_t v1, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40,
@@ -20,7 +20,7 @@ float sub_1431ccac0(struct s_1431ccac0_0 *a1, struct s_1431ccac0_1 *a2, struct s
         v81, v82, v83, v84, v85, v86, v87, v88, v89, v90, v91, v92, v93, v94, v95, v96, v97, v98, v99,
         v100, v101, v102, v104, v105, v106, v107, v108, v109, v110;
     uint32_t v2, v3;
-    float v48, v49, v111;
+    float v48, v49;
     uint64_t v103;
     uint128_t local_298;
     uint128_t local_288;
@@ -81,9 +81,9 @@ float sub_1431ccac0(struct s_1431ccac0_0 *a1, struct s_1431ccac0_1 *a2, struct s
     v41 = v_fadd32x4(v38, v40);
     v42 = v_fadd32x4(v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v34, v33), v35, 0, 4, 1, 5), v_shuffle32x4(v27, v35, 2, 1, 5, 7), 2, 1, 4, 6), *(uint128_u *)a1);
     v43 = v_fadd32x4(v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v40, v38), v41, 0, 4, 1, 5), v_shuffle32x4(v28, v41, 2, 1, 5, 7), 2, 1, 4, 6), *(uint128_u *)a2);
-    ((void (*)(FD_ANYARGS))sub_145245350)(__noarg, v2, v3,   &v44);
+    sub_145245350(__noarg, v2, v3,   &v44);
     sub_1451580f0(&local_1e8, a2, 0.0f, v44);
-    ((void (*)(FD_ANYARGS))sub_145245350)(&local_1e8, v3, v2,   &v45);
+    sub_145245350(&local_1e8, v3, v2,   &v45);
     v46 = local_1e8;
     v47 = v_fmul32x4(v46, v46);
     v48 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v47, v47, 0, 2, 4, 6), v_shuffle32x4(v47, v47, 1, 3, 5, 7)));
@@ -169,7 +169,6 @@ float sub_1431ccac0(struct s_1431ccac0_0 *a1, struct s_1431ccac0_1 *a2, struct s
     v109 = v_fadd32x4(v_shuffle32x4(v108, v108, 0, 2, 4, 6), v_shuffle32x4(v108, v108, 1, 3, 5, 7));
     v110 = rsqrtps(v109);
     *(uint128_t *)a3 = v_shuffle32x4(v_fmuladd32x4(v106, *(uint128_u *)local_208, v104), v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v109) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v110, v110), v109), u128(0x3f0000003f000000, 0x3f0000003f000000)), v110, v110), v109), 0, 1, 2, 7);
-    v111 = 1.0f - as_f32((uint32_t)v106);
-    a3->f0x20_f32 = v111;
-    return v111;
+    a3->f0x20_f32 = 1.0f - as_f32((uint32_t)v106);
+    return;
 }

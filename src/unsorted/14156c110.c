@@ -8,8 +8,8 @@ void sub_14156c110(struct class_14667a960 *a1)
 {
     uint8_t v1;
     uint16_t v2;
-    void *v3, *v5;
-    uint64_t v4;
+    void *v3, *v6;
+    uint64_t v4, v5;
 
     v1 = a1->f0x38_8;
     a1->f0x38_8 = v1 & 0xfe;
@@ -17,16 +17,17 @@ void sub_14156c110(struct class_14667a960 *a1)
     v3 = (void *)a1->f0x28_64;
     if (v2 == 0) {
         a1->f0x38_8 = v1 | 1;
-        sub_14156c170(v3, v2); return;
+        sub_14156c170(v3, v2, __noarg); return;
     }
-    v4 = 0;
+    v4 = (uint64_t)((uint32_t)v2 << 4) * 3;
+    v5 = 0;
     for (;;) {
-        v5 = v3 + v4;
-        if (*(uint32_u *)v5 == -1 || *(uint32_u *)(v5 + 40) == 0 || *(uint8_t *)(v5 + 44) != 0) break;
-        v4 = v4 + 48;
-        if ((uint64_t)((uint32_t)v2 << 4) * 3 == v4) {
+        v6 = v3 + v5;
+        if (*(uint32_u *)v6 == -1 || *(uint32_u *)(v6 + 40) == 0 || *(uint8_t *)(v6 + 44) != 0) break;
+        v5 = v5 + 48;
+        if (v4 == v5) {
             a1->f0x38_8 = v1 | 1;
-            sub_14156c170(v3, v2); return;
+            sub_14156c170(v3, v2, __noarg); return;
         }
     }
     return;

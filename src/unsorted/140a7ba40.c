@@ -14,13 +14,13 @@ int8_t class_1465d6b90__vf4(uint64_t a1, struct s_140a7ba40_1 *a2)
 
     v1 = (struct s_140a7bac0_0 *)a2->f0x90_64;
     v2 = (struct s_140a7ba40_32 *)sub_140a7bac0(v1);
-    if (__builtin_expect(!!(v2 != NULL), 0)) {
+    if (v2 != NULL) {
         v3 = (v2->f0x88_8 & 0x40) >> 6;
     } else {
-        if (__builtin_expect(!!(sub_140a7bae0(v1) == 0), 1)) {
-            if (__builtin_expect(!!(sub_140a7bb00(v1) == 0), 1)) {
+        if (sub_140a7bae0(v1) == 0) {
+            if (sub_140a7bb00(v1) == 0) {
                 local_18 = 0;
-                if (__builtin_expect(!!((uint8_t)sub_1409749c0(a2, &local_18) != 0), 0)) {
+                if ((uint8_t)sub_1409749c0(a2, &local_18) != 0) {
                     v4 = (struct s_140a7ba40_33 *)local_18;
                     return (v4->f0x350_8 & 8) >> 3;
                 }

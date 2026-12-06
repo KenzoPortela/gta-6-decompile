@@ -7,7 +7,7 @@
 
 void *class_1461976a0::vf2(void *a2)
 {
-    class_146197590__vf1(((uint64_t)((struct class_146197590 *)__noarg)), a2);
+    class_146197590__vf1((struct class_146197590 *)__noarg, a2);
     return a2;
 }
 

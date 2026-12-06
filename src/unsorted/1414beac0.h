@@ -116,7 +116,7 @@ void sub_1414befa0(struct s_140ead540_0 *a1, struct s_140eafd40_0 *a2, struct s_
 void sub_1414bf0d0(struct s_1414bf0d0_0 *a1);
 void sub_1414bf110(struct s_140ead540_0 *a1, uint32_t a2);
 void sub_1414bf160(struct s_1414bf160_0 *a1, struct s_140eb2e60_1 *a2);
-double sub_1414bf460(struct s_1414bf460_0 *a1);
+void sub_1414bf460(struct s_1414bf460_0 *a1);
 struct s_1414bf4b0_0 *sub_1414bf4b0(struct s_1414bf4b0_0 *a1);
 
 #ifdef __cplusplus

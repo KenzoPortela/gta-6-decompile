@@ -11,8 +11,9 @@ void *sub_142a84160(struct s_142a84160_0 *a1)
 {
     struct s_142a84160_32 *v1;
     uint64_t v2;
-    void *v3, *v5;
+    void *v3;
     struct s_144567c20_1 *v4;
+    struct class_14663bde0 *v5;
 
     if (a1->f0x4_32 == 0) {
         v1 = NULL;
@@ -26,12 +27,12 @@ void *sub_142a84160(struct s_142a84160_0 *a1)
             if (v4 == NULL) goto continue_b7;
             if (v1 == NULL) {
                 v5 = *(ptr_u *)&g_14abcc310;
-                v1 = (struct s_142a84160_32 *)VCALL(v5, 10)(v5, 56, 0);
+                v1 = (struct s_142a84160_32 *)v5->vt->vf10__purecall(v5, 56, 0);
                 ((struct class_146631240 *)((struct class_146631240 *)v1))->ctor(0);
                 v1->f0x2a_8 = a1->f0x10_8;
             }
             sub_144567c20(v1, v4);
-            sub_14503e5c0(((struct class_146568df0 *)(v4)));
+            sub_14503e5c0(v4);
         continue_b7:
             v2 = v2 + 1;
         } while (v2 < a1->f0x4_32);

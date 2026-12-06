@@ -22,16 +22,15 @@ void sub_1413c6b20(struct s_1450ec120_0 *a1, struct s_1413c6b20_1 *a2, uint32_t 
     return;
 }
 
-float sub_1413c6b70(void *a1, struct s_1413c6b70_1 *a2)
+void sub_1413c6b70(void *a1, struct s_1413c6b70_1 *a2)
 {
-    float v1, v2, v3, v4;
+    float v1, v2, v3;
 
     v1 = a2->f0x0_f32;
     *(uint8_t *)(a1 + 382) = f32_to_i32_trunc(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v1 < 0.0f), 0xbf000000, 0x3f000000)) + v1);
     v2 = a2->f0x4_f32;
     *(uint8_t *)(a1 + 383) = f32_to_i32_trunc(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v2 < 0.0f), 0xbf000000, 0x3f000000)) + v2);
     v3 = a2->f0xc_f32;
-    v4 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v3 < 0.0f), 0xbf000000, 0x3f000000)) + v3;
-    *(uint8_t *)(a1 + 386) = f32_to_i32_trunc(v4);
-    return v4;
+    *(uint8_t *)(a1 + 386) = f32_to_i32_trunc(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v3 < 0.0f), 0xbf000000, 0x3f000000)) + v3);
+    return;
 }

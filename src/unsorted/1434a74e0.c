@@ -78,7 +78,7 @@ L_b5:
         }
         v12 = sub_1401ff310(v7, 0x6a1a615e);
         if ((uint8_t)v12 != 0) {
-            ((void (*)(FD_ANYARGS))sub_14013fb30)(v7, local_ec, 0x6a1a615e,   &v12);
+            sub_14013fb30(v7, local_ec, 0x6a1a615e,   &v12);
             v11 = *(uint32_u *)local_ec;
         }
         v13 = a1->f0x1f4_8;
@@ -86,13 +86,14 @@ L_b5:
         v15 = (a1->f0x108_f32 > 1.1920929e-7f) & (a1->f0x20a_8 == 0);
         if (v15 == 0) {
             v16 = a1->f0x1f7_8;
+            v5 = (v12 & 0xffffffffffffff00) | v16;
             if ((((uint8_t)(a1->f0x20c_8 - 4) < 253) | v1) == 0) {
-                if ((v16 & 4) != 0) goto L_1434a786e;
-                return (v12 & 0xffffffffffffff00) | v16;
+                if ((v16 & 4) != 0) goto L_b33;
+                return v5;
             }
             v17 = (v16 & 4) >> 2;
         } else {
-            if ((((uint8_t)(a1->f0x20c_8 - 4) > 252) & (v1 ^ 1)) != 0) goto L_1434a786e;
+            if ((((uint8_t)(a1->f0x20c_8 - 4) > 252) & (v1 ^ 1)) != 0) goto L_b33;
             v17 = 1;
         }
         v18 = *(uint128_t *)v2;
@@ -151,7 +152,7 @@ L_b5:
     }
     *(uint32_u *)v3 = v5;
     return v5;
-L_1434a786e:
+L_b33:
     v36 = *(uint128_t *)((void *)a1 + 1120);
     if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v36 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) != 0) {
         sub_144fb81a0(sub_144e2c880(*(uint64_u *)&local_ec[12]), &local_a8, 1);

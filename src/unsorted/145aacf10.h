@@ -59,9 +59,9 @@ struct s_145aad1e0_0;
 
 extern const uint8_t g_1463dc8c0[];
 
-uint128_t sub_145aad0b0(struct s_145aad0b0_0 *a1);
+void sub_145aad0b0(struct s_145aad0b0_0 *a1);
 void sub_145aad100(struct s_145aad100_0 *a1);
-int32_t sub_145aad1e0(struct s_145aad1e0_0 *a1);
+void sub_145aad1e0(struct s_145aad1e0_0 *a1);
 
 #ifdef __cplusplus
 }

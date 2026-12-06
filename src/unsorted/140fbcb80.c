@@ -9,7 +9,7 @@
 
 uint64_t sub_140fbcb80(struct class_1466985d0 *a1, struct s_140fbcb80_1 *a2)
 {
-    if (__builtin_expect(!!((a1->f0x9c_32 & 0x82) == 128), 0)) {
+    if ((a1->f0x9c_32 & 0x82) == 128) {
         if ((uint8_t)sub_140fbcbe0(a1) != 0) {
             if ((uint8_t)sub_14069fd50(*(uint64_u *)(a2->f0x3b30_64 + 16)) != 0) {
                 return sub_140fbcc00(*(uint64_u *)(a2->f0x3b30_64 + 8));

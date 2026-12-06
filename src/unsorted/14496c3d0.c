@@ -5,7 +5,7 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/144954840.h"
 
-void sub_14496c3d0(uint64_t a1, uint32_t a2, float a3)
+uint64_t sub_14496c3d0(uint64_t a1, uint32_t a2, float a3)
 {
     uint128_t v1;
     uint128_t local_28;
@@ -15,11 +15,10 @@ void sub_14496c3d0(uint64_t a1, uint32_t a2, float a3)
     *(uint64_u *)local_10 = a2 != -1 ? a1 : 0;
     *(uint32_u *)&local_10[8] = a2;
     local_28 = v_shuffle32x4(v1, v1, 0, 0, 0, 0);
-    sub_144954b70(local_10, &local_28);
-    return;
+    return sub_144954b70(local_10, &local_28);
 }
 
-void sub_14496c410(void *a1)
+uint64_t sub_14496c410(void *a1)
 {
     struct s_14496c410_32 *v1;
     uint64_t v2, v4, v5;
@@ -39,6 +38,5 @@ void sub_14496c410(void *a1)
             v3 = (struct s_14496c410_33 *)local_8;
         }
     }
-    sub_14496c3d0(v3->f0x10_64, v1->f0x8_32, v1->f0x10_32);
-    return;
+    return sub_14496c3d0(v3->f0x10_64, v1->f0x8_32, v1->f0x10_32);
 }

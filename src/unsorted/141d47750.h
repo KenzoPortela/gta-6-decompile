@@ -25,43 +25,13 @@ _Static_assert(sizeof(struct class_1465be650_vtbl) == 112, "");
 #define FD_SLOTS_class_146646dd0 FD_SLOTS_class_146647b40
 struct class_146646dd0_vtbl { FD_SLOTS_class_146646dd0 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146646dd0_vtbl) == 32, "");
-#define FD_FIELDS_class_1465be650 FD_FIELDS_class_1466c7160 \
-    union { \
-        struct __attribute__((packed)) { \
-            uint32_t f0x410_32; \
-            uint32_t f0x414_32; \
-            uint32_t f0x418_32; \
-            uint8_t _pad_0x41c[36]; \
-            union { uint32_t f0x440_32; float f0x440_f32; }; \
-            union { uint32_t f0x444_32; float f0x444_f32; }; \
-            union { uint32_t f0x448_32; float f0x448_f32; }; \
-            uint32_t f0x44c_32; \
-            union { uint32_t f0x450_32; float f0x450_f32; }; \
-            union { uint32_t f0x454_32; float f0x454_f32; }; \
-            uint32_t f0x458_32; \
-            union { uint32_t f0x45c_32; float f0x45c_f32; }; \
-            union { uint32_t f0x460_32; float f0x460_f32; }; \
-            uint32_t f0x464_32; \
-            uint32_t f0x468_32; \
-            uint32_t f0x46c_32; \
-            uint32_t f0x470_32; \
-            uint32_t f0x474_32; \
-            uint8_t f0x478_8; \
-        }; \
-        struct __attribute__((packed)) { \
-            uint8_t _pad1_0x410[64]; \
-            uint64_t f0x450_64; \
-            uint8_t _pad1_0x458[16]; \
-            uint64_t f0x468_64; \
-            uint64_t f0x470_64; \
-        }; \
-    };
+#define FD_FIELDS_class_1465be650 FD_FIELDS_class_1466c7160
 struct class_1465be650 { union { struct class_1465be650_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465be650 
 #ifdef __cplusplus
-struct class_1465be650 * ctor(struct class_146646dd0 *a2); struct class_1465be650 * deleting_dtor_2(uint32_t a2); void deleting_dtor(); void vf5(); void vf8(); void vf9();
+struct class_1465be650 * ctor(struct class_146646dd0 *a2); struct class_1465be650 * deleting_dtor_2(uint32_t a2); uint64_t vf8(); void deleting_dtor(); void vf5(); void vf9();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465be650) == 1145, "");
+_Static_assert(sizeof(struct class_1465be650) == 1640, "");
 #define FD_FIELDS_class_146646dd0 FD_FIELDS_class_146647b40 \
     union { \
         struct __attribute__((packed)) { \

@@ -9,14 +9,15 @@
 
 void *sub_144383d90(void *a1, struct s_144383d90_1 *a2, struct s_14436f070_1 *a3)
 {
-    void *v1;
+    uint32_t v1;
+    void *v2;
 
     *(ptr_u *)a1 = a2;
     if (a2 != NULL) {
-        a2->f0x10_32 = a2->f0x10_32 + 1;
+        v1 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
     }
-    v1 = ((char *)(a1)) + 16;
-    ((struct class_146681330 *)((struct class_146681330 *)v1))->ctor();
-    sub_14436f070(((struct s_1401b3800_1 *)(v1)), a3);
+    v2 = a1 + 16;
+    ((struct class_146681330 *)((struct class_146681330 *)v2))->ctor();
+    sub_14436f070(v2, a3);
     return a1;
 }

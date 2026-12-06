@@ -85,7 +85,7 @@ void sub_14229d190(struct class_14619bac0 *a1, uint64_t a2, uint64_t a3)
         if (v17 != 0) {
             ((fn_t)v17)(((uint64_t)v16 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v16);
+        sub_144d9c130(v16, 104);
     }
     v18 = (struct s_14229d190_39 *)sub_144f97130(104);
     if (v18 != NULL) {

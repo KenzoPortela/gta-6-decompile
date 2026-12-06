@@ -17,16 +17,16 @@
 void sub_14447b570(uint32_t a1, uint8_t a2, uint8_t a3)
 {
     struct s_14447b570_32 *v1;
-    uint32_t v2, v13, v18;
+    uint32_t v2, v13, v17, v19;
     struct s_14447b570_33 *v3;
     uint64_t v4, v6, v12, v15, v16;
     struct s_1406bce60_0 *v5;
-    void *v7, *v8, *v19, *v20, *v21, *v22;
+    void *v7, *v8, *v20, *v21, *v22, *v23;
     struct s_145b53fc0_0 *v9;
     struct s_1406bce60_0 *v10;
     bool v11;
     struct s_14447b570_35 *v14;
-    struct s_14447b570_36 *v17;
+    struct s_14447b570_36 *v18;
     uint32_t local_3c;
 
     v1 = *(ptr_u *)&g_14a9e88c0;
@@ -83,11 +83,12 @@ L_b11:
         v16 = (uint64_t)sub_1435ef720;
         v14 = NULL;
     } else {
+        v17 = v11 ? v13 : 0;
         sub_144f61e80(v14);
         v14->f0x10_64 = 0xffffffffffffffff;
         v14->f0x18_8 = 0;
         v14->f0x8_64 = (uint64_t)v10;
-        v14->f0x4_32 = v11 ? v13 : 0;
+        v14->f0x4_32 = v17;
         v15 = (uint64_t)sub_1435e7130;
         v16 = (uint64_t)sub_1435ef720;
     }
@@ -95,22 +96,22 @@ L_b11:
     if (a2 != 0) {
         return;
     }
-    v17 = *(ptr_u *)&g_14a9e88c0;
-    v18 = v17->f0x1c_32;
-    v17->f0x1c_32 = v18 + 1;
-    v19 = (void *)v17 + ((uint64_t)v18 << 5);
-    v20 = v19 + 32;
-    *(uint64_u *)v20 = 0x200000000;
-    v21 = v19 + 40;
-    *(uint64_u *)v21 = 0;
-    v22 = v19 + 48;
-    *(uint64_u *)v22 = 0xffffffffffffffff;
-    *(uint8_t *)(v19 + 56) = 0;
+    v18 = *(ptr_u *)&g_14a9e88c0;
+    v19 = v18->f0x1c_32;
+    v18->f0x1c_32 = v19 + 1;
+    v20 = (void *)v18 + ((uint64_t)v19 << 5);
+    v21 = v20 + 32;
+    *(uint64_u *)v21 = 0x200000000;
+    v22 = v20 + 40;
+    *(uint64_u *)v22 = 0;
+    v23 = v20 + 48;
+    *(uint64_u *)v23 = 0xffffffffffffffff;
+    *(uint8_t *)(v20 + 56) = 0;
     sub_144f61e80(&local_3c);
-    *(uint32_u *)v20 = local_3c;
-    *(uint32_u *)v22 = a1;
-    *(uint32_u *)(v19 + 52) = 0xffffffff;
-    *(uint64_u *)v21 = v12;
-    *(uint32_u *)(v19 + 36) = v13;
+    *(uint32_u *)v21 = local_3c;
+    *(uint32_u *)v23 = a1;
+    *(uint32_u *)(v20 + 52) = 0xffffffff;
+    *(uint64_u *)v22 = v12;
+    *(uint32_u *)(v20 + 36) = v13;
     return;
 }

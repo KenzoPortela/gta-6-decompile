@@ -76,7 +76,7 @@ int8_t class_1463188c0__vf0(uint64_t a1, void *a2);
 void *class_1463188c0__vf1(uint64_t a1, void *a2);
 void sub_142a4fa60(void *a1);
 struct class_14659e650 *class_146318870__vf8(void);
-void sub_142a4fa80(void);
+struct class_146318870 *sub_142a4fa80(void);
 void sub_142a4fab0(uint64_t a1, struct class_146318870 *a2);
 int8_t class_146318870__vf0(uint64_t a1, void *a2);
 void *class_146318870__vf1(uint64_t a1, void *a2);

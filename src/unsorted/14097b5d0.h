@@ -8,7 +8,7 @@ extern "C" {
 #define s_14097baa0_32 s_1401e42b0_44
 #define s_14097b630_0 s_140057970_32
 #define s_14097b630_32 s_1400095a0_32
-#define s_14097b6e0_32 s_140096f50_45
+#define s_14097b6e0_32 s_140096f50_41
 #define s_14097b700_32 s_140001550_32
 #define s_14097b700_33 s_140003a10_33
 #define s_14097b700_35 s_140003a10_33
@@ -50,7 +50,7 @@ struct s_14002cd70_0;
 #define s_14097baa0_0 class_14667ad00
 struct class_14667ad00;
 
-void sub_14097b5d0(void);
+int32_t sub_14097b5d0(void);
 int32_t sub_14097b5e0(void);
 void sub_14097b630(struct s_14097b630_0 *a1);
 int8_t sub_14097b6e0(struct s_14097b6e0_0 *a1);

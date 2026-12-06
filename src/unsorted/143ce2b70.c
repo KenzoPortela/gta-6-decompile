@@ -7,10 +7,11 @@
 void sub_143ce2b70(void *a1, uint32_t a2, uint32_t a3)
 {
     struct s_143ce2b70_32 *v1;
-    uint32_t v2, v4, v6, v8, v10;
+    uint32_t v2, v4, v6, v8, v11;
     struct s_143ce2b70_33 *v3;
     uint64_t v5, v7;
     uint8_t v9;
+    void *v10;
 
     v1 = (struct s_143ce2b70_32 *)sub_142f6a010(a2);
     if (v1 == NULL) {
@@ -36,11 +37,12 @@ void sub_143ce2b70(void *a1, uint32_t a2, uint32_t a3)
     v8 = *(uint32_u *)(v5 + (v7 << 3));
     v9 = v8 != 0;
     if (((v8 == a3) | (v8 == 0)) == 0) {
+        v10 = (void *)(v5 + 8);
         do {
-            v7 = (uint32_t)((v5 + 8 + (v7 << 3) - v5) >> 3) & v6;
-            v10 = *(uint32_u *)(v5 + (v7 << 3));
-            v9 = v10 != 0;
-        } while (v10 != 0 && v10 != a3);
+            v7 = (uint32_t)(((uint64_t)v10 + (v7 << 3) - v5) >> 3) & v6;
+            v11 = *(uint32_u *)(v5 + (v7 << 3));
+            v9 = v11 != 0;
+        } while (v11 != 0 && v11 != a3);
     }
     if (v9 == 0) {
         v2 = 0;

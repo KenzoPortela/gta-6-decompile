@@ -49,7 +49,7 @@ void class_14634e3b0__vf19(uint64_t a1, struct s_142ce1150_1 *a2)
     if (v8 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v8, 3)(v8)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 3))(v8)   != 0) {
         v9 = (struct s_142ce1150_37 *)sub_140f371e0(v8->f0x88_32);
         if (v9 != NULL && v9->f0x2b58_32 == 1) {
             sub_142f520c0(v9); return;

@@ -13,7 +13,7 @@ void sub_14019bf70(struct s_14019bf70_0 *a1, void *a2, uint32_t a3, uint32_t a4,
     bool v4;
 
     if (a5 == 0) {
-        v1 = (uint8_t)VCALL(a2, 36)(a2, a3);
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a2, 36))(a2, a3);
     } else {
         v1 = a4 == 0xf5710fd5;
     }

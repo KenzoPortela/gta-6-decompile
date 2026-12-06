@@ -29,7 +29,7 @@ void sub_142c2a720(struct s_142c2a720_0 *a1)
             v5 = *(ptr_u *)(a1->f0x28_64 + (v3 << 3));
             if (v5 != NULL) {
                 sub_142c2a7f0(v5);
-                sub_144d9c130(v5);
+                sub_144d9c130(v5, 32);
                 v4 = a1->f0x30_16;
             }
             v3 = v3 + 1;
@@ -43,7 +43,7 @@ void sub_142c2a720(struct s_142c2a720_0 *a1)
             v9 = *(ptr_u *)(a1->f0x38_64 + (v7 << 3));
             if (v9 != NULL) {
                 sub_142acfdb0(v9);
-                sub_144d9c130(v9);
+                sub_144d9c130(v9, 40);
                 v8 = a1->f0x40_16;
             }
             v7 = v7 + 1;
@@ -104,13 +104,13 @@ struct class_14659e650 *sub_142c2a850(void)
     return *(ptr_u *)&g_1469cfe60;
 }
 
-void sub_142c2a860(void)
+struct s_142c2a860_16 *sub_142c2a860(void)
 {
-    struct s_142c2a860_33 *v1;
+    struct s_142c2a860_16 *v1;
 
-    v1 = (struct s_142c2a860_33 *)sub_144d9c160(32);
+    v1 = (struct s_142c2a860_16 *)sub_144d9c160(32, 8);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v1->f0x0_32 = 0;
     v1->f0x8_64 = 0;
@@ -121,7 +121,7 @@ void sub_142c2a860(void)
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
         v1->f0x18_32 = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_142c2a8d0(uint64_t a1, struct s_142c2a8d0_1 *a2)
@@ -146,15 +146,15 @@ struct class_14659e650 *sub_142c2a930(void)
     return *(ptr_u *)&g_1469cfd50;
 }
 
-void sub_142c2a940(void)
+struct s_142c2a990_0 *sub_142c2a940(void)
 {
     struct s_142c2a990_0 *v1;
 
-    v1 = (struct s_142c2a990_0 *)sub_144d9c160(72);
+    v1 = (struct s_142c2a990_0 *)sub_144d9c160(72, 8);
     if (v1 != NULL) {
         sub_142c2a990(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_142c2a970(uint64_t a1, struct s_142c2a990_0 *a2)
@@ -193,15 +193,15 @@ struct class_14659e650 *sub_142c2aa10(void)
     return *(ptr_u *)&g_1469cfa60;
 }
 
-void sub_142c2aa20(void)
+struct s_142c2aa60_0 *sub_142c2aa20(void)
 {
     struct s_142c2aa60_0 *v1;
 
-    v1 = (struct s_142c2aa60_0 *)sub_144d9c160(40);
+    v1 = (struct s_142c2aa60_0 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         sub_142c2aa60(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_142c2aa50(uint64_t a1, struct s_142c2aa60_0 *a2)

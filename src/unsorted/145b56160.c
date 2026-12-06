@@ -24,47 +24,40 @@ void sub_145b561b0(void)
     sub_145b56250(); return;
 }
 
-int8_t sub_145b561c0(void)
+void sub_145b561c0(void)
 {
-    uint32_t v1, v2, v6;
-    uint8_t v3, v4, v11;
-    uint64_t v5, v8;
-    void *v7;
-    struct s_145b561c0_32 *v9, *v10;
+    uint32_t v1, v2, v4;
+    uint64_t v3, v6;
+    void *v5;
+    struct s_145b561c0_32 *v7, *v8;
 
     v1 = *(uint32_u *)&g_14aaf41a8;
     v2 = *(uint32_u *)&g_14aaf41b0;
-    v3 = v1 != 0;
-    if (((v2 != 0) & v3) != 1) {
-        v4 = v3;
+    if (((v2 != 0) & (v1 != 0)) != 1) {
         *(uint32_u *)&g_14aaf41b0 = 0;
-        return v4;
+        return;
     }
-    v5 = 0;
-    v6 = v2;
+    v3 = 0;
+    v4 = v2;
     for (;;) {
-        v7 = *(ptr_u *)&g_14aaf41a0;
-        v8 = v5 << 3;
-        v9 = *(ptr_u *)(v7 + v8);
-        if (v9 != NULL) {
+        v5 = *(ptr_u *)&g_14aaf41a0;
+        v6 = v3 << 3;
+        v7 = *(ptr_u *)(v5 + v6);
+        if (v7 != NULL) {
             do {
-                v10 = (struct s_145b561c0_32 *)v9->f0x10_64;
-                sub_144d9c130(v9);
-                v6 = v6 - 1;
-                v9 = v10;
-            } while (v9 != NULL);
-            v7 = *(ptr_u *)&g_14aaf41a0;
+                v8 = (struct s_145b561c0_32 *)v7->f0x10_64;
+                sub_144d9c130(v7, 24);
+                v4 = v4 - 1;
+                v7 = v8;
+            } while (v7 != NULL);
+            v5 = *(ptr_u *)&g_14aaf41a0;
         }
-        *(uint64_u *)(v7 + v8) = 0;
-        v5 = v5 + 1;
-        v11 = v5 < v1;
-        if ((v11 & (v6 != 0)) == 0) {
-            v4 = v11;
-            break;
-        }
+        *(uint64_u *)(v5 + v6) = 0;
+        v3 = v3 + 1;
+        if (((v3 < v1) & (v4 != 0)) == 0) break;
     }
     *(uint32_u *)&g_14aaf41b0 = 0;
-    return v4;
+    return;
 }
 
 void sub_145b56250(void)
@@ -101,7 +94,7 @@ void sub_145b56250(void)
                 if (v8 != 0) {
                     sub_144d9c130(v8);
                 }
-                sub_144d9c130(v5);
+                sub_144d9c130(v5, 72);
                 v4 = *(uint32_u *)&g_14aaf416c;
                 v2 = *(ptr_u *)&g_14aaf4170;
             }

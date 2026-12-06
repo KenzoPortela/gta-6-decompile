@@ -8,26 +8,26 @@
 #include "unsorted/1422210c0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142bb1200(void)
+uint64_t sub_142bb1200(void)
 {
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_147bde3e8))->ctor_18(); return;
+    return ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_147bde3e8))->ctor_18();
 }
 
-void class_14658fe50::ctor_18()
+uint64_t class_14658fe50::ctor_18()
 {
-    this->vt = ((struct class_14658fe50_vtbl *)((void *)&g_14633cb50));
-    sub_142221110(((struct s_1417c8b30_0 *)(((char *)((void *)this)) + 128)));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 112)));
-    sub_1421b9400(((struct class_146628a10 *)(((char *)((void *)this)) + 56)));
-    this->vt = ((struct class_14658fe50_vtbl *)((void *)&g_14658fe50));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 24))); return;
+    this->vt = (void *)&g_14633cb50;
+    sub_142221110((void *)this + 128);
+    sub_1403c9020((void *)this + 112);
+    sub_1421b9400((void *)this + 56);
+    this->vt = (void *)&g_14658fe50;
+    return sub_1403c9020((void *)this + 24);
 }
 
 struct class_14658fe50 *sub_142bb1260(struct class_14658fe50 *a1, uint32_t a2)
 {
     ((struct class_14658fe50 *)(a1))->ctor_18();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 176);
     }
     return a1;
 }

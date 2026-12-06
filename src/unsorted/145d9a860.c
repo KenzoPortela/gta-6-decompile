@@ -4,10 +4,13 @@
 #include "unsorted/141bfda20.h"
 #include "unsorted/144e6d7e0.h"
 
-uint64_t sub_145d9a860(void *a1, uint32_t a2, uint32_t a3, uint32_t a4)
+void sub_145d9a860(void *a1, uint32_t a2, uint32_t a3, uint32_t a4)
 {
-    uint64_t v1;
+    void *v1;
+    uint64_t v2;
 
-    v1 = sub_144e6e9f0(a1);
-    return sub_141bfda20(a1 + 0x4120, a2, a3, a4, v1);
+    v1 = a1 + 0x4120;
+    v2 = sub_144e6e9f0(a1);
+    sub_141bfda20(v1, a2, a3, a4, v2);
+    return;
 }

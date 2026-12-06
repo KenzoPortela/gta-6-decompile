@@ -37,7 +37,7 @@
 #include "unsorted/145cd7a00.h"
 #include "unsorted/145cd7a60.h"
 
-void sub_1429273f0(void)
+uint64_t sub_1429273f0(void)
 {
     uint32_t v1, v2;
     uint64_t v3, v4, v6, v7, v8, v9;
@@ -68,7 +68,7 @@ void sub_1429273f0(void)
     if ((*(uint64_u *)&g_147bb4c80 | *(uint64_u *)&g_147bb4c70) == 0) {
         v2 = *(uint32_u *)&g_147bb4c68;
     } else {
-        v2 = (uint32_t)((fn_t)*(uint64_u *)&g_147bb4c88)(&g_147bb4c70);
+        v2 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_147bb4c88))(&g_147bb4c70);
     }
     *(uint32_u *)&g_147bb4c90 = (uint32_t)sub_141849450(v2 + v1, 0x15180);
     atexit(sub_142927e10);
@@ -109,7 +109,7 @@ void sub_1429273f0(void)
         v5 = v5 - 1;
     } while (v4 != 19);
     v7 = strlen(local_34);
-    sub_1401bd1f0(((struct s_140008d40_0 *)(&g_147bb4f48)), local_34, (uint32_t)v7);
+    sub_1401bd1f0(&g_147bb4f48, local_34, (uint32_t)v7);
     if (*(uint8_t *)&local_68[51] == 1) {
         v8 = 0xffffffffffffffed;
         do {
@@ -216,5 +216,5 @@ void sub_1429273f0(void)
     *(ptr_u *)&g_147bb5178 = (void *)&g_147bb5160;
     *(ptr_u *)&g_147bb5128 = (void *)&g_147bb5110;
     *(ptr_u *)&g_147bb5168 = (void *)&g_147bb5130;
-    return;
+    return (uint64_t)&g_147bb5250;
 }

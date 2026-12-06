@@ -28,11 +28,10 @@ int8_t sub_1447d54e0(void *a1, void *a2, void *a3, uint128_t a4, uint32_t a5, ui
     v13 = v_shuffle32x4(v12, v12, 1, 1, 3, 3);
     if (!(as_f32((uint32_t)v13) > v3)) {
         v14 = as_f32((uint32_t)v13) + v3;
+        v15 = insert128(v13, as_u32(v14), 0, 32);
         if (!(as_f32(as_u32(v3) ^ 0x80000000) > as_f32((uint32_t)v13))) {
             v15 = 0;
             a4 = insert128(v13, as_u32(v14 * (v2 - as_f32((uint32_t)a4)) / (v3 + v3) + as_f32((uint32_t)a4)), 0, 32);
-        } else {
-            v15 = insert128(v13, as_u32(v14), 0, 32);
         }
     } else {
         v15 = insert128(v13, as_u32(as_f32((uint32_t)v13) - v3), 0, 32);

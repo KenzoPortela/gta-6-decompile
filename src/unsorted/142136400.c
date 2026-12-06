@@ -14,7 +14,12 @@ int8_t sub_142136400(struct class_1466cb1e0 *a1, uint8_t a2, uint32_t a3)
         return 0;
     }
     v1 = a1->f0x510_32;
-    if (((a1->f0x501_8 & 1) != 0 && (v1 & 0x100001) == 0) || (a1->f0xb28_8 & 0x18) == 0) {
+    if ((a1->f0x501_8 & 1) != 0) {
+        if ((v1 & 0x100001) == 0) {
+            return 0;
+        }
+    }
+    if ((a1->f0xb28_8 & 0x18) == 0) {
         return 0;
     }
     if (a2 != 4) {

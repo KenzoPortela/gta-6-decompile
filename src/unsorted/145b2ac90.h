@@ -11,8 +11,8 @@ extern "C" {
 #define s_145b2ade0_32 s_14003afa0_32
 
 
-uint128_t sub_145b2ac90(void);
-uint128_t sub_145b2acb0(void);
+void sub_145b2ac90(void);
+void sub_145b2acb0(void);
 void sub_145b2ace0(void);
 void sub_145b2ad60(void);
 void sub_145b2ade0(void);

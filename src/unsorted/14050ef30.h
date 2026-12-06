@@ -103,7 +103,7 @@ extern uint32_t g_14aaf2fcc;
 extern uint32_t g_14aaf30e8;
 
 void sub_14050ef30(struct s_14050ef30_0 *a1, uint32_t a2);
-void sub_14050efc0(void *a1);
+uint64_t sub_14050efc0(void *a1);
 void sub_14050efd0(struct s_14050efd0_0 *a1);
 void sub_14050f070(struct s_14050f070_0 *a1);
 int8_t sub_14050f120(struct s_14050f120_0 *a1, uint64_t a2);

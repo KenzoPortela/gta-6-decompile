@@ -42,10 +42,13 @@ __regs_t class_146369b70::vf2()
         return __tailcall(sub_1401a7820(v2, 18));
     }
     v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
-    if (((v6 >> 17) & 0x3ff) == v3 >> 22 && (v7 = v5->f0x30_32, (v6 & v7) == v7)) {
-        v8 = (void *)v5->f0x0_64;
-        if (v8 != NULL) {
-            sub_14297e890(((struct s_14297e890_0 *)(v2)), 0xa024eeca, ((struct s_14003d350_38 *)(((char *)(v8)) + (uint32_t)v4 * v5->f0x8_32)));
+    if (((v6 >> 17) & 0x3ff) == v3 >> 22) {
+        v7 = v5->f0x30_32;
+        if ((v6 & v7) == v7) {
+            v8 = (void *)v5->f0x0_64;
+            if (v8 != NULL) {
+                sub_14297e890(((struct s_14297e890_0 *)(v2)), 0xa024eeca, ((struct s_14003d350_38 *)(((char *)(v8)) + (uint32_t)v4 * v5->f0x8_32)));
+            }
         }
     }
     sub_140c988c0(((struct s_14011c7b0_0 *)(v2)));

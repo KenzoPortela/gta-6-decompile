@@ -16,7 +16,7 @@ int8_t sub_140a1b140(void)
 
 void sub_140a1b150(void)
 {
-    uint32_t v1, v2;
+    uint32_t v1, v2, v3;
 
     sub_144e70cc0();
     sub_144ee7210();
@@ -35,7 +35,7 @@ void sub_140a1b150(void)
     *(uint32_u *)&g_14800a418 = 0;
     *(uint16_u *)&g_14800a41c = 1284;
     *(ptr_u *)&g_14800a430 = (void *)&g_14800a328;
-    *(uint32_u *)&g_14800a328 = *(uint32_u *)&g_14800a328 + 2;
+    v3 = atomic_add32((uint64_t)&g_14800a328, 2);
     sub_144da40e0(&g_1463d2f70, 2);
     sub_1420040a0();
     *(uint32_u *)&g_14800a38c = v2;

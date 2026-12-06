@@ -18,7 +18,7 @@ void class_1464c2eb0::vf96(struct s_1400016d0_33 *a2)
         if (v1 != NULL) {
             v2 = (struct s_1436f7e50_33 *)sub_144fa4a90(v1->f0x9c_32);
             if (v2 != NULL) {
-                sub_143afeac0(((struct s_140073c90_33 *)(v2->f0x18_64)), v2->f0xe0_32, a2); return;
+                sub_143afeac0(v2->f0x18_64, v2->f0xe0_32, a2); return;
             }
         }
     }

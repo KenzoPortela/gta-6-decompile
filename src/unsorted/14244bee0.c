@@ -42,7 +42,7 @@ void sub_14244bee0(void *a1, int32_t a2, uint8_t a3)
     *(uint8_t *)&local_4e[22] = 0;
     *(uint8_t *)&local_4e[28] = *(uint8_t *)&local_4e[28] | 0x80;
     if (a3 != 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(0x9d8e5c19,   &v2);
+        sub_1451e3ee0(0x9d8e5c19,   &v2);
         *(uint32_u *)&local_4e[18] = v2;
         *(uint8_t *)&local_4e[29] = *(uint8_t *)&local_4e[29] | 4;
     }

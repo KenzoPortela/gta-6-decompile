@@ -61,10 +61,11 @@
 #include "unsorted/145da2ea0.h"
 #include "unsorted/145da2f00.h"
 
-void sub_141de67f0(void)
+int32_t sub_141de67f0(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v8, v9;
     double v7;
+    uint32_t v10;
 
     v1 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_149296e80 = (void *)sub_145da2a80;
@@ -82,7 +83,7 @@ void sub_141de67f0(void)
         v2 = v2 + 56;
     } while (v2 != 1832);
     *(uint32_u *)&g_1492975b0 = 1;
-    atexit(sub_143b78710);
+    atexit(sub_143b78710, 0);
     v3 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_1492975e8 = (void *)sub_1458b9dd0;
     *(ptr_u *)&g_1492975f8 = (void *)sub_1458b9e20;
@@ -246,7 +247,7 @@ void sub_141de67f0(void)
         v6 = v6 + 56;
     } while (v6 != 1832);
     *(uint32_u *)&g_149298168 = 1;
-    atexit(sub_143b78950);
+    atexit(sub_143b78950, 88, 32);
     ((struct class_14652df70 *)((struct class_14652df70 *)&g_149e44618))->ctor();
     atexit(sub_143b78960);
     v7 = *(double_u *)&g_146c16379;
@@ -276,7 +277,7 @@ void sub_141de67f0(void)
         v9 = v9 + 56;
     } while (v9 != 1832);
     *(uint32_u *)&g_149298900 = 1;
-    atexit(sub_143b789a0);
+    atexit(sub_143b789a0, 0);
     *(uint128_u *)&g_149298910 = 0;
     *(uint128_u *)&g_149298928 = 0;
     *(uint128_u *)&g_149298940 = 0;
@@ -293,6 +294,7 @@ void sub_141de67f0(void)
     *(uint32_u *)&g_149298ad0 = (uint32_t)sub_144fd53c0() + 0xdbf37bff;
     *(uint32_u *)&g_149298ad4 = (uint32_t)sub_144fd53c0() + 0xdbf37bff;
     *(uint32_u *)&g_149298ad8 = (uint32_t)sub_144fd53c0() + 0xdbf37bff;
-    *(uint32_u *)&g_149298adc = (uint32_t)sub_144fd53c0() + 0xdbf37bff;
-    return;
+    v10 = (uint32_t)sub_144fd53c0() + 0xdbf37bff;
+    *(uint32_u *)&g_149298adc = v10;
+    return v10;
 }

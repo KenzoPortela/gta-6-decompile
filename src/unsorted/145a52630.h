@@ -8,7 +8,6 @@ extern uint64_t g_146db1635;
 extern uint64_t g_146db1703;
 extern uint64_t g_146db175f;
 extern uint64_t g_146db1a77;
-extern uint64_t g_146db1b08;
 
 uint64_t sub_145a52630(void);
 uint64_t sub_145a526c0(void);

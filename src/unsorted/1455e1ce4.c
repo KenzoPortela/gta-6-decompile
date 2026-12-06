@@ -15,7 +15,7 @@ int32_t sub_1455e1ce4(uint64_t a1, void *a2, uint64_t a3, uint64_t a4, uint64_t 
 
     local_10 = 0xfffffffffffffffe;
     local_18 = 0;
-    v1 = (uint32_t)sub_1455de048();
+    v1 = (uint32_t)sub_1455de048(&g_145f41190, &g_145f411a0);
     if (v1 < 0) {
         v2 = v1;
     } else {

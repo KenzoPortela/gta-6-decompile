@@ -6,6 +6,6 @@
 
 void *class_14632a1e0::vf2(void *a2)
 {
-    class_146624f30__vf1(((uint64_t)((struct class_146624f30 *)__noarg)), a2);
+    class_146624f30__vf1((struct class_146624f30 *)__noarg, a2);
     return a2;
 }

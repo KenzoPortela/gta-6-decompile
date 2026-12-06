@@ -97,21 +97,19 @@ uint64_t sub_144dd3140(void *a1, uint64_t a2, uint64_t a3, struct s_144dd3140_3 
     return v1;
 }
 
-uint64_t sub_144dd3330(void *a1, void *a2)
+void sub_144dd3330(void *a1, void *a2)
 {
-    uint64_t v1;
-    uint32_t v2;
+    uint32_t v1;
     uint8_t local_12[8];
 
     *(uint32_u *)&local_12[4] = 0xffffffff;
-    v1 = sub_144e66290(a1, local_12);
-    if ((uint8_t)v1 == 0) {
-        v2 = 0xffffffff;
+    if ((uint8_t)sub_144e66290(a1, local_12)   == 0) {
+        v1 = 0xffffffff;
     } else {
-        v2 = *(uint32_u *)&local_12[4];
+        v1 = *(uint32_u *)&local_12[4];
     }
-    *(uint32_u *)a2 = v2;
-    return v1;
+    *(uint32_u *)a2 = v1;
+    return;
 }
 
 int8_t sub_144dd3360(struct s_144dd3390_0 *a1, uint32_t a2, struct s_144dd3360_2 *a3)

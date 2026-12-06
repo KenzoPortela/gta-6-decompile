@@ -52,15 +52,17 @@ float sub_145071070(struct s_145071070_0 *a1, struct s_1450710f0_0 *a2)
 float sub_1450710f0(struct s_1450710f0_0 *a1, float a2)
 {
     float v1;
+    bool v2;
 
     if (a1->f0x18_64 == 0) {
         return -1.0f;
     }
     v1 = a1->f0x10_f32;
+    v2 = f32_unordered(v1, 0.0f);
     if (v1 > 0.0f) {
         return a2 + a1->f0x8_f32 + a1->f0xc_f32 - a1->f0x28_f32;
     }
-    if (v1 == 0.0f) {
+    if (!f32_lessgreater(v1, 0.0f) && !v2) {
         return 3.4028235e38f;
     }
     return -1.0f;

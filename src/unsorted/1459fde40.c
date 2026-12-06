@@ -12,9 +12,9 @@
 
 void sub_1459fde40(void *a1, struct s_1459fdf60_1 *a2, uint32_t a3, void *a4)
 {
-    uint32_t v1, v2, v7;
+    uint32_t v1, v2, v7, v9;
     uint64_t v3, v6, v8;
-    void *v4, *v9;
+    void *v4, *v10;
     struct s_1459fde40_32 *v5;
     uint8_t local_50[8];
     uint8_t local_48[17];
@@ -46,13 +46,14 @@ L_b5:
     if (v7 != v5->f0x8_32) {
         v8 = v7;
     } else {
-        sub_145791040((void *)v5 + 8, (v7 > 1 ? v7 >> 1 : 1) + v7);
+        v9 = v7 >> 1;
+        sub_145791040((void *)v5 + 8, (v7 > 1 ? v9 : 1) + v7, (uint8_t)v9);
         v8 = v5->f0xc_32;
     }
-    v9 = (void *)v5->f0x10_64;
+    v10 = (void *)v5->f0x10_64;
     v5->f0xc_32 = v8 + 1;
-    *(ptr_u *)(v9 + ((uint64_t)(uint32_t)v8 << 3)) = a4;
-    sub_140644920(local_50);
+    *(ptr_u *)(v10 + ((uint64_t)(uint32_t)v8 << 3)) = a4;
+    sub_140644920(local_50, __noarg);
     return;
 }
 

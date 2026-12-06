@@ -27,7 +27,7 @@ void class_1467090a0::vf40(uint64_t a2, uint32_t a3)
     if ((this->f0x88_8 & 0x20) != 0) {
         return;
     }
-    sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_18);
+    sub_145227d00((void *)this + 80, &local_18);
     v1 = (struct s_144c3e9b0_32 *)local_18;
     v2 = (struct s_144c3e9b0_33 *)sub_144dd0bd0(v1->f0x110_32);
     if (v2 == NULL) {
@@ -51,7 +51,7 @@ void class_1467090a0::vf40(uint64_t a2, uint32_t a3)
         v5->f0x36a_8 = 1;
     }
     if (this->f0x98_8 == 0) {
-        sub_14065de60(((struct s_14065de60_0 *)(v1)), this);
+        sub_14065de60(v1, this);
         this->f0x98_8 = 1;
     }
     return;

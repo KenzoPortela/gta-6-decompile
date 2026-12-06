@@ -30,13 +30,13 @@ int32_t sub_1452eb950(struct s_1452eb950_0 *a1, uint16_t a2, uint16_t a3, uint8_
 
 int32_t sub_1452eb9f0(struct s_1452eb9f0_0 *a1)
 {
-    uint64_t v1, v2, v8, v12, v15, v17, v19, v21, v23, v27, v29, v30, v31, v33, v35;
+    uint64_t v1, v2, v8, v13, v15, v17, v19, v21, v23, v27, v29, v30, v31, v33, v35;
     uint16_t v3, v9, v25, v32;
     uint32_t v4, v6;
     struct s_1452eb9f0_34 *v5, *v22;
     void *v7, *v14, *v18, *v20, *v24;
     struct s_1452eb9f0_37 *v10;
-    uint8_t v11, v13;
+    uint8_t v11, v12;
     struct s_1452eb9f0_39 *v16;
     struct s_1452eb9f0_38 *v26;
     struct s_1452eb9f0_33 *v28, *v34;
@@ -64,19 +64,20 @@ int32_t sub_1452eb9f0(struct s_1452eb9f0_0 *a1)
             v9 = *(uint16_u *)v8;
             v10 = *(ptr_u *)(v7 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
             v11 = v10->f0x8_8;
+            v12 = v11;
             if (v9 != 0) {
-                v12 = v5->f0xa8_64;
+                v13 = v5->f0xa8_64;
                 if (v11 == 0) {
-                    v13 = 0;
+                    v12 = 0;
                     v14 = (void *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4848);
                     v15 = 0;
                     for (;;) {
-                        if (v13 == 0) {
+                        if (v12 == 0) {
                             sub_1455db994();
                             v16 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                            v13 = v16->f0x8_8;
+                            v12 = v16->f0x8_8;
                         }
-                        if (*(uint64_u *)v14 == v12) break;
+                        if (*(uint64_u *)v14 == v13) break;
                         v17 = *(uint16_u *)v8;
                         v15 = v15 + 1;
                         if (v15 >= v17) goto L_b30;
@@ -85,7 +86,7 @@ int32_t sub_1452eb9f0(struct s_1452eb9f0_0 *a1)
                 } else {
                     v18 = (void *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4848);
                     v15 = 0;
-                    while (*(uint64_u *)v18 != v12) {
+                    while (*(uint64_u *)v18 != v13) {
                         v15 = v15 + 1;
                         if (v9 == v15) {
                             *(uint16_u *)v8 = v9 + 1;
@@ -101,10 +102,9 @@ int32_t sub_1452eb9f0(struct s_1452eb9f0_0 *a1)
                 goto L_b3;
             }
             v17 = 0;
-            v13 = v11;
         L_b30:
             *(uint16_u *)v8 = v17 + 1;
-            if (v13 == 0) {
+            if (v12 == 0) {
                 sub_1455db994();
             }
         L_b32:

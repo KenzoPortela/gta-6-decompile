@@ -11,15 +11,13 @@ int8_t sub_140638690(void *a1)
     return 1;
 }
 
-uint64_t sub_1406386b0(void *a1, int32_t a2)
+void sub_1406386b0(void *a1, int32_t a2)
 {
-    uint64_t v1;
-    struct s_141077450_0 *v2;
+    struct s_141077450_0 *v1;
 
-    v1 = a2;
-    v2 = *(ptr_u *)(a1 + (v1 << 3) + 552);
-    if (v2 == NULL) {
-        return v1;
+    v1 = *(ptr_u *)(a1 + ((int64_t)a2 << 3) + 552);
+    if (v1 == NULL) {
+        return;
     }
-    return sub_141077450(v2, *(uint32_u *)&g_14ab5d01c);
+    sub_141077450(v1, *(uint32_u *)&g_14ab5d01c); return;
 }

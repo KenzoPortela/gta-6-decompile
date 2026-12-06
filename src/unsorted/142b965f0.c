@@ -27,7 +27,7 @@ void sub_142b965f0(void)
     v1 = *(ptr_u *)&g_14800a0f8;
     if (v1 != NULL) {
         sub_1447ad170(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 104);
     }
     *(uint64_u *)&g_14800a0f8 = 0;
     sub_1447ad160(&g_14ab6cf90);

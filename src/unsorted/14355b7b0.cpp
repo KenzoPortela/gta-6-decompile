@@ -10,14 +10,14 @@ struct class_14641ce20 *class_14641ce20::deleting_dtor(uint32_t a2)
 {
     sub_14355b7f0(this);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 64);
     }
     return this;
 }
 
-void class_14641ce20::vf1()
+uint64_t class_14641ce20::vf1()
 {
-    ((struct class_1465f6860 *)((struct class_1465f6860 *)this))->vf1(); return;
+    return ((struct class_1465f6860 *)((struct class_1465f6860 *)this))->vf1();
 }
 
 void sub_14355b7f0(struct class_14641ce20 *a1)

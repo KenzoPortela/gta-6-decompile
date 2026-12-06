@@ -80,7 +80,7 @@ extern uint8_t g_1498d56b0[];
 extern uint8_t g_1498d56b1[];
 
 uint64_t sub_143e33580(uint64_t a1, uint32_t a2);
-void sub_143e335e0(void);
+struct class_1465585c8 *sub_143e335e0(void);
 void sub_143e33610(uint64_t a1, struct class_1465585c8 *a2);
 int8_t sub_143e33620(uint64_t a1, uint32_t a2);
 uint64_t sub_143e33650(uint64_t a1, uint32_t a2);

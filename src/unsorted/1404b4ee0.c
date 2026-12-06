@@ -28,8 +28,7 @@ void sub_1404b4f20(struct s_1404b4f20_0 *a1)
 
     v1 = a1->f0x8_16;
     v2 = *(ptr_u *)&g_14abb6918;
-    v3 = *(uint32_u *)&g_149090780;
-    *(uint32_u *)&g_149090780 = v3 + 8;
+    v3 = atomic_add32((uint64_t)&g_149090780, 8);
     if (v3 >= v1) {
         return;
     }
@@ -48,7 +47,7 @@ void sub_1404b4f20(struct s_1404b4f20_0 *a1)
             v11 = (struct s_1404b4f20_33 *)sub_1450bb780(*(uint32_u *)v10);
             if (v11 == NULL) goto continue_b11;
             if ((*(uint8_t *)(v9 + 55) & 1) != 0 || (*(uint8_t *)(v9 + 232) & 1) != 0) goto continue_b11;
-            if ((uint8_t)VCALL(v11, 5)(v11)   != 0 && (v11->f0x204_8 & 4) == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 5))(v11)   != 0 && (v11->f0x204_8 & 4) == 0) {
                 sub_144ecd210(sub_1450bb780(*(uint32_u *)v10));
             }
         continue_b11:
@@ -56,8 +55,7 @@ void sub_1404b4f20(struct s_1404b4f20_0 *a1)
             v4 = v12;
         } while (v6 != v12);
     continue_b12:
-        v13 = *(uint32_u *)&g_149090780;
-        *(uint32_u *)&g_149090780 = v13 + 8;
+        v13 = atomic_add32((uint64_t)&g_149090780, 8);
         v4 = (uint32_t)v13;
     } while (v13 < v1);
     return;
@@ -75,8 +73,7 @@ void sub_1404b5020(struct s_1404b5020_0 *a1)
 
     v1 = a1->f0x8_16;
     v2 = *(ptr_u *)&g_14abbe8c8;
-    v3 = *(uint32_u *)&g_149090784;
-    *(uint32_u *)&g_149090784 = v3 + 8;
+    v3 = atomic_add32((uint64_t)&g_149090784, 8);
     if (v3 >= v1) {
         return;
     }
@@ -95,7 +92,7 @@ void sub_1404b5020(struct s_1404b5020_0 *a1)
             v11 = (struct s_1404b5020_33 *)sub_1450bb780(*(uint32_u *)v10);
             if (v11 == NULL) goto continue_b11;
             if ((*(uint8_t *)(v9 + 55) & 1) != 0 || (*(uint8_t *)(v9 + 232) & 1) != 0) goto continue_b11;
-            if ((uint8_t)VCALL(v11, 5)(v11)   != 0 && (v11->f0x204_8 & 4) == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 5))(v11)   != 0 && (v11->f0x204_8 & 4) == 0) {
                 sub_144ecd210(sub_1450bb780(*(uint32_u *)v10));
             }
         continue_b11:
@@ -103,8 +100,7 @@ void sub_1404b5020(struct s_1404b5020_0 *a1)
             v4 = v12;
         } while (v6 != v12);
     continue_b12:
-        v13 = *(uint32_u *)&g_149090784;
-        *(uint32_u *)&g_149090784 = v13 + 8;
+        v13 = atomic_add32((uint64_t)&g_149090784, 8);
         v4 = (uint32_t)v13;
     } while (v13 < v1);
     return;
@@ -122,8 +118,7 @@ void sub_1404b5120(struct s_1404b5120_0 *a1)
 
     v1 = a1->f0x8_16;
     v2 = *(ptr_u *)&g_14abbe2e8;
-    v3 = *(uint32_u *)&g_149090788;
-    *(uint32_u *)&g_149090788 = v3 + 8;
+    v3 = atomic_add32((uint64_t)&g_149090788, 8);
     if (v3 >= v1) {
         return;
     }
@@ -142,7 +137,7 @@ void sub_1404b5120(struct s_1404b5120_0 *a1)
             v11 = (struct s_1404b5120_33 *)sub_1450bb780(*(uint32_u *)v10);
             if (v11 == NULL) goto continue_b11;
             if ((*(uint8_t *)(v9 + 55) & 1) != 0 || (*(uint8_t *)(v9 + 232) & 1) != 0) goto continue_b11;
-            if ((uint8_t)VCALL(v11, 5)(v11)   != 0 && (v11->f0x204_8 & 4) == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 5))(v11)   != 0 && (v11->f0x204_8 & 4) == 0) {
                 sub_144ecd210(sub_1450bb780(*(uint32_u *)v10));
             }
         continue_b11:
@@ -150,8 +145,7 @@ void sub_1404b5120(struct s_1404b5120_0 *a1)
             v4 = v12;
         } while (v6 != v12);
     continue_b12:
-        v13 = *(uint32_u *)&g_149090788;
-        *(uint32_u *)&g_149090788 = v13 + 8;
+        v13 = atomic_add32((uint64_t)&g_149090788, 8);
         v4 = (uint32_t)v13;
     } while (v13 < v1);
     return;

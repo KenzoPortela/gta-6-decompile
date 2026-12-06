@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/141d5d2d0.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14006a130.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/144da10f0.h"
 #include "unsorted/144f3e760.h"
 
@@ -26,17 +26,18 @@ int32_t sub_141d5d2d0(struct s_141d5d2d0_0 *a1, void *a2, uint8_t a3)
         v2 = v1->f0x3b8_32;
         if (v2 >= 1) {
             v3 = 0;
-            do {
-                if ((uint32_t)*(uint16_u *)((void *)v1 + (v3 << 2) + 850) << 16 != 0x1540000) goto continue_141d5d387;
-                if (sub_144f3ea40(v1->f0x650_64, 340) == 0) break;
+            while ((uint32_t)*(uint16_u *)((void *)v1 + (v3 << 2) + 850) << 16 != 0x1540000) {
+                v3 = v3 + 1;
+                if ((uint64_t)v2 == v3) goto L_b2;
+            }
+            if (sub_144f3ea40(v1->f0x650_64, 340) != 0) {
                 *(uint8_t *)a2 = 1;
                 a2 = (void *)(((uint64_t)a2 & 0xffffffffffffff00) | 1);
                 return (uint64_t)a2;
-            continue_141d5d387:
-                v3 = v3 + 1;
-            } while ((uint64_t)v2 != v3);
+            }
         }
     }
+L_b2:
     if (a3 == 0) {
         v4 = (struct s_141d5d2d0_33 *)sub_144f3ea40(v1->f0x650_64, 1);
         if (v4 != NULL) {

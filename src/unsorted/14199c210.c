@@ -13,14 +13,13 @@
 #include "unsorted/144e659e0.h"
 #include "unsorted/145a69970.h"
 
-double sub_14199c210(struct s_14199c210_0 *a1, struct s_14199c210_1 *a2)
+void sub_14199c210(struct s_14199c210_0 *a1, struct s_14199c210_1 *a2)
 {
     struct s_14199c210_32 *v1;
     uint32_t v2, v3, v5, v7;
     uint64_t v4, v6;
     int32_t v8;
     uint128_t v9;
-    double v10;
     uint32_t local_2c;
 
     v1 = (struct s_14199c210_32 *)a1->f0x8_64;
@@ -67,9 +66,8 @@ double sub_14199c210(struct s_14199c210_0 *a1, struct s_14199c210_1 *a2)
         a2->f0x90_32 = v8;
     }
     v9 = sub_14199c360(a1);
-    v10 = f64_min_x86(a2->f0x58_f64, as_f64((uint64_t)v9));
-    a2->f0x58_f64 = v10;
-    return v10;
+    a2->f0x58_f64 = f64_min_x86(a2->f0x58_f64, as_f64((uint64_t)v9));
+    return;
 }
 
 double sub_14199c360(struct s_14199c3a0_0 *a1)
@@ -79,7 +77,7 @@ double sub_14199c360(struct s_14199c3a0_0 *a1)
 
     v1 = f64_min_x86(0.0, as_f64((uint64_t)sub_14199c400(a1)));
     v2 = f64_min_x86(v1, as_f64((uint64_t)sub_14199c560(a1)));
-    ((void (*)(FD_ANYARGS))sub_14199c3a0)(a1,   &v3);
+    sub_14199c3a0(a1,   &v3);
     return f64_min_x86(v2, as_f64((uint64_t)v3));
 }
 

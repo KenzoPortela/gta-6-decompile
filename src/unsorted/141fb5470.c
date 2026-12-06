@@ -16,14 +16,14 @@
 
 void sub_141fb5470(struct s_141fb5470_0 *a1)
 {
-    uint64_t v1, v3, v7, v19;
+    uint64_t v1, v3, v7, v21;
     uint8_t v2, v10, v16;
     struct s_141fb5470_34 *v4;
     struct s_141fb5470_35 *v5;
     void *v6, *v15;
     struct s_141fb5470_36 *v8;
     struct s_141fb5470_37 *v9;
-    uint32_t v11, v12, v17, v18;
+    uint32_t v11, v12, v17, v18, v19, v20;
     struct s_141fb5470_38 *v13;
     struct s_141fb5470_39 *v14;
 
@@ -73,8 +73,10 @@ void sub_141fb5470(struct s_141fb5470_0 *a1)
     v16 = (a1->f0x12_8 >> 1) & 0xf;
     v17 = lshr32((uint32_t)v13->f0x38_16, v16);
     v18 = lshr32((uint32_t)v13->f0x3a_16, v16);
-    v19 = *(uint8_t *)(v14->f0xc70_64 + (uint64_t)((*(uint32_u *)(v15 + ((uint64_t)*(uint8_t *)&g_147b9a1b0 << 2)) >> 15) & 0x1ff) * 24 + 461);
-    VCALL(v4, 12)(v4, *(uint64_u *)(v14->f0xc60_64 + (v19 << 3)), v15, v14);
-    VCALL(v4, 44)(v4, (v17 + 15 + (v17 == 0)) >> 4, (v18 + 15 + (v18 == 0)) >> 4, 1);
+    v19 = (v17 + 15 + (v17 == 0)) >> 4;
+    v20 = (v18 + 15 + (v18 == 0)) >> 4;
+    v21 = *(uint8_t *)(v14->f0xc70_64 + (uint64_t)((*(uint32_u *)(v15 + ((uint64_t)*(uint8_t *)&g_147b9a1b0 << 2)) >> 15) & 0x1ff) * 24 + 461);
+    VCALL(v4, 12)(v4, *(uint64_u *)(v14->f0xc60_64 + (v21 << 3)), v15, v14);
+    VCALL(v4, 44)(v4, v19, v20, 1);
     sub_144fa7a90(v4->f0x8_64); return;
 }

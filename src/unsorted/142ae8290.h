@@ -33,10 +33,12 @@ struct class_14632c390 * deleting_dtor(uint64_t a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14632c390) == 32, "");
 
+struct class_14632c390;
+
 extern const uint8_t g_14632c390[];
 extern const uint8_t g_1463860a8[];
 
-void sub_142ae8290(void);
+struct class_14632c390 *sub_142ae8290(void);
 
 #ifdef __cplusplus
 }

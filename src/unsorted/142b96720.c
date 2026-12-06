@@ -8,7 +8,7 @@
 #include "unsorted/1448aa100.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142b96720(void)
+uint64_t sub_142b96720(void)
 {
     uint64_t v1;
 
@@ -21,5 +21,5 @@ void sub_142b96720(void)
         sub_144d9c130(v1);
     }
     *(uint64_u *)&g_147c17b60 = 0;
-    sub_14107fff0(); return;
+    return sub_14107fff0();
 }

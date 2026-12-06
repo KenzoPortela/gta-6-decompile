@@ -19,7 +19,7 @@ void class_1463a3330::vf16(uint64_t a2, uint64_t a3)
         *(ptr_u *)&local_20[8] = (void *)sub_142ef6f80;
         *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
         *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-        sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_20)));
+        sub_1402e5b80(4, local_20);
     }
     return;
 }

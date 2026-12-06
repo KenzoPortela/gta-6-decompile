@@ -1,21 +1,21 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1448c2e20.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14043b7d0.h"
 #include "unsorted/1416ab650.h"
 #include "unsorted/1448b7d30.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1448c2e20(void)
+struct s_1448c2e80_0 *sub_1448c2e20(void)
 {
     struct s_1448c2e80_0 *v1;
 
-    v1 = (struct s_1448c2e80_0 *)sub_144d9c160(32);
+    v1 = (struct s_1448c2e80_0 *)sub_144d9c160(32, 8);
     if (v1 != NULL) {
         sub_1448c2e80(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1448c2e50(uint64_t a1, struct s_1448c2e80_0 *a2)

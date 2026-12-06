@@ -10,7 +10,7 @@ int8_t class_146515830::vf14()
 
     v1 = this->f0xfc_f32;
     v2 = this->f0xf4_f32;
-    if (__builtin_expect(!!(v1 != v2), 1)) {
+    if (v1 != v2) {
         this->vt->vf17__purecall(this, v1, xmm1);
         v3 = this->f0xf4_f32 == this->f0xfc_f32;
     } else {

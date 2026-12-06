@@ -5,12 +5,10 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_141828820_1 s_1410d9de0_32
 #define s_141828820_34 s_1410d9de0_34
-#define s_141828820_37 s_141392d00_1
 #define s_141828820_35 s_140003340_34
-#define s_1418289b0_16 s_14006a130_0
+#define s_141828820_36 s_140bea030_0
 #define s_1418289b0_33 s_14000bb80_33
 #define s_1418289b0_34 s_1400065c0_32
-#define s_1418289b0_35 s_14006a130_0
 #define s_1457ca020_0 s_1400016d0_33
 
 struct s_141828820_32 {
@@ -25,11 +23,6 @@ struct s_141828820_33 {
     uint64_t f0x60_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141828820_33) == 104, "");
-struct s_141828820_36 {
-    uint8_t _pad_0x0[40];
-    uint64_t f0x28_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_141828820_36) == 48, "");
 struct s_1418289b0_32 {
     uint8_t _pad_0x0[100];
     uint32_t f0x64_32;
@@ -39,11 +32,14 @@ struct s_1418289b0_32 {
     uint32_t f0x74_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1418289b0_32) == 120, "");
+#define s_141828820_37 class_1461f6560
 #define s_141828820_0 class_146545ae0
+#define s_1418289b0_16 class_1466a9750
 
 struct class_146545ae0;
 struct s_1410d9de0_32;
-struct s_14006a130_0;
+#define s_1418289b0_16 class_1466a9750
+struct class_1466a9750;
 struct s_1400016d0_33;
 
 void sub_141828820(struct class_146545ae0 *a1, struct s_141828820_1 *a2);

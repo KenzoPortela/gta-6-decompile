@@ -23,7 +23,7 @@ int32_t sub_141b93640(struct s_141b93640_0 *a1, struct s_141b93640_1 *a2, void *
     int64_t v27, v33;
     uint8_t local_48[8];
 
-    a1->f0x270_32 = (uint32_t)VCALL(a2, 4)(a2);
+    a1->f0x270_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 4))(a2);
     *(uint32_u *)local_48 = 0;
     VCALL(a2, 10)(a2, local_48, 4);
     v1 = *(uint32_u *)local_48;

@@ -183,13 +183,13 @@ uint64_t sub_141c40f80(struct s_141c40f80_0 *a1, uint32_t a2, struct s_141c40f80
                     v38 = v_fadd32x4(v_shuffle32x4(v37, v37, 0, 2, 4, 6), v_shuffle32x4(v37, v37, 1, 3, 5, 7));
                     v39 = v_fadd32x4(v_shuffle32x4(v38, v38, 0, 2, 4, 6), v_shuffle32x4(v38, v38, 1, 3, 5, 7));
                     v40 = f32_min_x86(as_f32((uint32_t)v39), v21);
+                    v5 = v40;
                     v6 = v21 > as_f32((uint32_t)v39) ? (uint64_t)v7 : v6;
                     v9 = (uint32_t)v9 + 1;
                     v20 = v28;
                     v21 = v40;
                     v22 = v22 - 1;
                 } while (v22 != 0);
-                v5 = v40;
             } else {
                 if (v10 == 0) goto continue_b7;
                 v41 = (void *)v1->f0x78_64;

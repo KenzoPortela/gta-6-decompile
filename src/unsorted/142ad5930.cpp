@@ -32,12 +32,12 @@ int32_t class_14632df70::vf7(void *a2, void *a3, uint64_t a4, uint64_t a5)
         if (v2 != NULL) {
             v3 = (struct s_142ad5930_32 *)a5;
             v4 = v3->f0x88_f32 + 50.0f;
-            local_58 = *(uint128_t *)(((char *)(v2)) + 112);
+            local_58 = *(uint128_t *)(v2 + 112);
             v5 = v_shuffle32x4((uint128_t)as_u32(v4), (uint128_t)as_u32(v4), 0, 0, 0, 0);
             sub_144dc3790(&local_58, &local_48);
             v6 = local_48;
-            v7 = *(uint128_t *)(((char *)((void *)v3)) + 144);
-            local_78 = *(uint128_t *)(((char *)((void *)v3)) + 160);
+            v7 = *(uint128_t *)((void *)v3 + 144);
+            local_78 = *(uint128_t *)((void *)v3 + 160);
             local_68 = v7;
             local_88 = v_fsub32x4(v6, v5);
             local_98 = v_fadd32x4(v6, v5);

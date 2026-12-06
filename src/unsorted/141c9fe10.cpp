@@ -10,28 +10,29 @@
 void sub_141c9fe10(struct class_1463cd450 *a1)
 {
     int32_t v1;
-    uint64_t v2, v4, v6;
-    void *v3, *v5;
+    uint64_t v2, v3, v5, v7;
+    void *v4, *v6;
 
     a1->f0x1610_32 = *(uint32_u *)&g_14abbef44;
     v1 = a1->f0x15f0_32;
     if (v1 < 1) {
-        sub_145352fa0(((struct class_1463cd210 *)(a1))); return;
+        sub_145352fa0(a1); return;
     }
-    v2 = 0;
+    v2 = ((int64_t)v1 << 5) + ((int64_t)v1 << 7);
+    v3 = 0;
     do {
-        v3 = ((char *)((void *)a1)) + v2;
-        *(uint128_t *)(((char *)(v3)) + 48) = *(uint128_t *)(((char *)(v3)) + 32);
-        v2 = v2 + 160;
-    } while ((uint64_t)(((int64_t)v1 << 5) + ((int64_t)v1 << 7)) != v2);
-    v4 = 0;
-    v5 = ((char *)((void *)a1)) + 174;
+        v4 = (void *)a1 + v3;
+        *(uint128_t *)(v4 + 48) = *(uint128_t *)(v4 + 32);
+        v3 = v3 + 160;
+    } while (v2 != v3);
+    v5 = 0;
+    v6 = (void *)a1 + 174;
     do {
-        v6 = ((struct class_1463cd210 *)(a1))->sub_1453bbb40((uint32_t)v4);
-        v4 = v4 + 1;
-        *(uint8_t *)v5 = (*(uint8_t *)v5 & 0xef) | ((uint8_t)v6 << 4);
-        *(uint8_t *)(((char *)(v5)) - 2) = 255;
-        v5 = ((char *)(v5)) + 160;
-    } while ((uint64_t)v1 != v4);
-    sub_145352fa0(((struct class_1463cd210 *)(a1))); return;
+        v7 = ((struct class_1463cd210 *)(a1))->sub_1453bbb40((uint32_t)v5);
+        v5 = v5 + 1;
+        *(uint8_t *)v6 = (*(uint8_t *)v6 & 0xef) | ((uint8_t)v7 << 4);
+        *(uint8_t *)(v6 - 2) = 255;
+        v6 = v6 + 160;
+    } while ((uint64_t)v1 != v5);
+    sub_145352fa0(a1); return;
 }

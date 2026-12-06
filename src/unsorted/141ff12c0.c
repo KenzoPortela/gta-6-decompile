@@ -7,7 +7,7 @@ int8_t sub_141ff12c0(struct s_141ff12c0_0 *a1)
 {
     uint32_t v1, v2;
 
-    if ((uint8_t)VCALL(a1, 3)(a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1)   != 0) {
         v1 = a1->f0x10_16;
         if ((v1 & 0xfffb) != 0 || (a1->f0x804_8 & 0x40) != 0) {
             v2 = v1 - 5;

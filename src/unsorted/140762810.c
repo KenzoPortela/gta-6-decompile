@@ -5,7 +5,7 @@
 
 int8_t sub_140762810(struct s_140762810_0 *a1, uint16_t a2, uint32_t a3, void *a4)
 {
-    uint64_t v1, v3, v4;
+    uint64_t v1, v3, v4, v5;
     uint8_t v2;
 
     if (a2 == 0) {
@@ -16,14 +16,15 @@ int8_t sub_140762810(struct s_140762810_0 *a1, uint16_t a2, uint32_t a3, void *a
         v2 = 1;
     } else {
         v3 = a2;
-        v4 = 0;
+        v4 = v3 - 1;
+        v5 = 0;
         for (;;) {
-            if (v3 - 1 == v4) {
+            if (v4 == v5) {
                 return 0;
             }
-            v1 = v4 + 1;
-            if (*(uint32_u *)((void *)a1 + (v4 << 3) + 12) < a3) {
-                v4 = v1;
+            v1 = v5 + 1;
+            if (*(uint32_u *)((void *)a1 + (v5 << 3) + 12) < a3) {
+                v5 = v1;
             } else {
                 break;
             }

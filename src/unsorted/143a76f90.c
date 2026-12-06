@@ -20,17 +20,17 @@ uint64_t sub_143a76f90(struct s_143a76f90_0 *a1, uint64_t a2)
 {
     int32_t v1, v2, v22, v27, v29, v47, v51, v60;
     struct s_14060a940_0 *v3, *v6, *v8;
-    void *v4, *v39, *v49, *v52, *v54, *v55, *v67;
+    void *v4, *v39, *v49, *v52, *v54, *v55, *v68;
     int64_t v5, v7, v23, v36;
     uint128_t v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v30, v40, v45, v56;
-    uint32_t v24, v26, v42, v43, v64, v65;
-    uint64_t v25, v31, v34, v35, v37, v38, v41, v44, v46, v53, v57, v58, v61, v62, v66;
+    uint32_t v24, v26, v42, v43, v65, v66;
+    uint64_t v25, v31, v34, v35, v37, v38, v41, v44, v46, v53, v57, v58, v61, v62, v63, v67;
     struct s_143a76f90_32 *v28, *v32;
     struct s_143a76f90_0 *v33;
     float v48;
     struct s_143a76f90_34 *v50;
     struct s_143a76f90_35 *v59;
-    struct s_143a76f90_36 *v63;
+    struct s_143a76f90_36 *v64;
     uint8_t local_17f58[83];
     uint8_t local_17f05[21];
     uint64_t local_17ef0;
@@ -240,26 +240,27 @@ L_b30:
     }
     v59 = *(ptr_u *)&local_17e98[1184];
     v60 = v59->f0x20d0_32;
-    v61 = 0;
+    v61 = (uint32_t)(~(v60 >> 31) & v60);
+    v62 = 0;
     do {
-        if ((uint32_t)(~(v60 >> 31) & v60) == v61) {
+        if (v61 == v62) {
             return v58;
         }
-        v62 = v61 << 3;
-        v63 = *(ptr_u *)(local_17f58 + v62 + 344);
-        if (v63 != NULL) {
-            v64 = v63->f0x18_32;
-            v65 = v63->f0x8_32 & 0x80;
-            v66 = (((v64 >> 1) & 0x100) | (((v64 >> 25) & 0x10) | (((v64 >> 20) & 0x400) | ((v63->f0x24_32 >> 6) & 0x800)))) + ((uint64_t)v65 << 2);
-            v67 = (void *)v59 + v62;
-            *(uint32_u *)(v67 + 0x40f0) = ((v64 >> 12) & 0x2000) | (v65 == 0 ? (uint32_t)v66 : ((v64 & 0xe0000) < 0x60000 ? (uint32_t)v66 : (uint32_t)(v66 + 0x4000)));
-            *(uint32_u *)(v67 + 0x40f4) = 0;
+        v63 = v62 << 3;
+        v64 = *(ptr_u *)(local_17f58 + v63 + 344);
+        if (v64 != NULL) {
+            v65 = v64->f0x18_32;
+            v66 = v64->f0x8_32 & 0x80;
+            v67 = (((v65 >> 1) & 0x100) | (((v65 >> 25) & 0x10) | (((v65 >> 20) & 0x400) | ((v64->f0x24_32 >> 6) & 0x800)))) + ((uint64_t)v66 << 2);
+            v68 = (void *)v59 + v63;
+            *(uint32_u *)(v68 + 0x40f0) = ((v65 >> 12) & 0x2000) | (v66 == 0 ? (uint32_t)v67 : ((v65 & 0xe0000) < 0x60000 ? (uint32_t)v67 : (uint32_t)(v67 + 0x4000)));
+            *(uint32_u *)(v68 + 0x40f4) = 0;
             v29 = *(uint32_u *)&local_17e98[1176];
         }
-        v61 = v61 + 1;
-        if (v61 >= v57) {
+        v62 = v62 + 1;
+        if (v62 >= v57) {
             return v58;
         }
-    } while ((int64_t)v61 < v29);
+    } while ((int64_t)v62 < v29);
     return v58;
 }

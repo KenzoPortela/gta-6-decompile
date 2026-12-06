@@ -4,13 +4,13 @@
 #include "unsorted/14017ec10.h"
 #include "unsorted/144ed1440.h"
 
-uint64_t sub_1403a9fb0(uint32_t a1)
+void sub_1403a9fb0(uint32_t a1)
 {
-    uint32_t v1, v8, v19;
-    uint16_t v2, v4, v13, v15;
-    void *v3, *v5, *v6, *v14, *v16, *v17;
-    uint64_t v7, v9, v10, v12, v18, v20, v21;
-    bool v11, v22;
+    uint32_t v1, v8, v17;
+    uint16_t v2, v4, v11, v13;
+    void *v3, *v5, *v6, *v12, *v14, *v15;
+    uint64_t v7, v9, v10, v16, v18, v19;
+    bool v20;
     uint16_t local_10;
     uint16_t local_e;
     uint32_t local_c;
@@ -21,69 +21,64 @@ uint64_t sub_1403a9fb0(uint32_t a1)
     v1 = local_c;
     if (v1 != 0) {
         if (v1 != 1) {
-            return v1;
+            return;
         }
         v2 = local_10;
         if (v2 == 0) {
-            return v1;
+            return;
         }
         v3 = *(ptr_u *)&g_14a92ea30;
         v4 = local_e;
         if (*(uint16_u *)(v3 + ((uint64_t)v4 << 1)) != v2) {
-            return v4;
+            return;
         }
         v5 = v3 + ((uint64_t)((uint32_t)v4 >> 6) << 3);
         if (!((*(uint64_u *)(v5 + 1088) >> ((uint64_t)v4 & 0x3f)) & 1)) {
-            return v4;
+            return;
         }
         v6 = v5 + 1152;
         v7 = (uint64_t)1 << ((uint8_t)v4 & 0x3f);
         if ((*(uint64_u *)v6 & v7) != 0) {
-            return v4;
+            return;
         }
         v8 = 2048;
         do {
             v9 = *(uint64_u *)v6;
-            v10 = *(uint64_u *)v6;
-            v11 = v9 == v10;
-            *(uint64_u *)v6 = v11 ? v9 | v7 : v10;
-            v12 = v11 ? v9 : v10;
+            v10 = atomic_cas64((uint64_t)v6, v9, v9 | v7);
             if (v9 == v10) {
-                return v12;
+                return;
             }
             v8 = v8 - 1;
         } while (v8 != 0);
     } else {
-        v13 = local_10;
-        if (v13 == 0) {
-            return v1;
+        v11 = local_10;
+        if (v11 == 0) {
+            return;
         }
-        v14 = *(ptr_u *)&g_14a92ea28;
-        v15 = local_e;
-        if (*(uint16_u *)(v14 + ((uint64_t)v15 << 1)) != v13) {
-            return v15;
+        v12 = *(ptr_u *)&g_14a92ea28;
+        v13 = local_e;
+        if (*(uint16_u *)(v12 + ((uint64_t)v13 << 1)) != v11) {
+            return;
         }
-        v16 = v14 + ((uint64_t)((uint32_t)v15 >> 6) << 3);
-        if (!((*(uint64_u *)(v16 + 2176) >> ((uint64_t)v15 & 0x3f)) & 1)) {
-            return v15;
+        v14 = v12 + ((uint64_t)((uint32_t)v13 >> 6) << 3);
+        if (!((*(uint64_u *)(v14 + 2176) >> ((uint64_t)v13 & 0x3f)) & 1)) {
+            return;
         }
-        v17 = v16 + 2304;
-        v18 = (uint64_t)1 << ((uint8_t)v15 & 0x3f);
-        if ((*(uint64_u *)v17 & v18) != 0) {
-            return v15;
+        v15 = v14 + 2304;
+        v16 = (uint64_t)1 << ((uint8_t)v13 & 0x3f);
+        if ((*(uint64_u *)v15 & v16) != 0) {
+            return;
         }
-        v19 = 2048;
+        v17 = 2048;
         do {
-            v20 = *(uint64_u *)v17;
-            v21 = *(uint64_u *)v17;
-            v22 = v20 == v21;
-            *(uint64_u *)v17 = v22 ? v20 | v18 : v21;
-            v12 = v22 ? v20 : v21;
-            if (v22) {
-                return v12;
+            v18 = *(uint64_u *)v15;
+            v19 = atomic_cas64((uint64_t)v15, v18, v18 | v16);
+            v20 = v18 == v19;
+            if (v20) {
+                return;
             }
-            v19 = v19 - 1;
-        } while (v19 != 0);
+            v17 = v17 - 1;
+        } while (v17 != 0);
     }
-    return v12;
+    return;
 }

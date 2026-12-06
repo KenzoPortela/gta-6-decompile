@@ -107,7 +107,9 @@ struct class_14632bb50 * ctor(); struct class_14632bb50 * deleting_dtor(uint32_t
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14632bb50) == 336, "");
 
-void sub_142ae9da0(void);
+struct class_14632bb50;
+
+struct class_14632bb50 *sub_142ae9da0(void);
 
 #ifdef __cplusplus
 }

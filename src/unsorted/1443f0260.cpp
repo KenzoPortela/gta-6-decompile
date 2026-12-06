@@ -19,7 +19,7 @@ int32_t class_14661bf70::vf4(struct s_14004dc20_0 *a2)
     struct s_1443f0260_34 *v4;
     uint64_t v5;
 
-    v1 = (struct s_1443f0260_32 *)sub_1443f0070(((struct s_140001440_32 *)(sub_144e6ea00(a2, this->f0x10_32))));
+    v1 = (struct s_1443f0260_32 *)sub_1443f0070(sub_144e6ea00(a2, this->f0x10_32));
     if (v1 == NULL) {
         return 0;
     }

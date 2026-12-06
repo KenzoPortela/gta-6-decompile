@@ -84,10 +84,10 @@ extern const uint8_t g_14654bd40[];
 struct s_1414995d0_0 *sub_141499540(struct s_1414995d0_0 *a1);
 struct s_141499610_0 *sub_141499570(struct s_141499610_0 *a1);
 struct s_141499590_0 *sub_141499590(struct s_141499590_0 *a1);
-uint128_t sub_1414995b0(struct s_1414995b0_0 *a1);
-uint128_t sub_1414995d0(struct s_1414995d0_0 *a1);
+void sub_1414995b0(struct s_1414995b0_0 *a1);
+void sub_1414995d0(struct s_1414995d0_0 *a1);
 void sub_141499610(struct s_141499610_0 *a1);
-uint128_t sub_141499620(struct s_141499620_0 *a1);
+void sub_141499620(struct s_141499620_0 *a1);
 struct s_141499640_0 *sub_141499640(struct s_141499640_0 *a1);
 
 #ifdef __cplusplus

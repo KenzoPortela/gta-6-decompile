@@ -85,7 +85,7 @@ void sub_143c83e30(struct s_143c83e30_0 *a1, struct s_143c83e30_1 *a2, uint32_t 
     } else if ((uint8_t)sub_144ead9e0(*(uint32_u *)(a2->f0x20_64 + 612)) == 0) {
         v9 = 4;
     } else {
-        if ((uint8_t)sub_14147c7b0(a2->f0x9c_32) != 0) {
+        if ((uint8_t)sub_14147c7b0(a2->f0x9c_32, 4)   != 0) {
             sub_140b78e60(a2, 1, (__clobbered_r8 & 0xffffffffffff0000) | 0xffff);
         }
         v9 = 4;

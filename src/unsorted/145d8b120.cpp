@@ -12,7 +12,7 @@ int8_t class_1464f23f0::vf11(struct s_14004dc20_0 *a2, struct s_1403f1440_33 *a3
     uint64_t v1, v3;
     uint8_t v2;
 
-    v1 = ((uint64_t)(sub_144e6ea20(a2, this->f0x20_32)));
+    v1 = sub_144e6ea20(a2, this->f0x20_32);
     if (v1 == 0) {
         v2 = 0;
     } else {

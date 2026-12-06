@@ -41,7 +41,9 @@ int32_t sub_1440b3080(struct s_140b43950_0 *a1, struct s_1440b3080_1 *a2)
         return 0;
     }
     v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-    if (((v5 >> 17) & 0x3ff) == v2 >> 22 && (v6 = v4->f0x30_32, (v5 & v6) == v6)) {
+    if (((v5 >> 17) & 0x3ff) == v2 >> 22) {
+        v6 = v4->f0x30_32;
+        if ((v5 & v6) != v6) goto L_1440b3152;
         v7 = (void *)v4->f0x0_64;
         if (v7 == NULL) goto L_1440b3152;
         v1 = (struct s_1440b3080_32 *)sub_1450da490(*(uint32_u *)(v7 + (uint32_t)v3 * v4->f0x8_32 + 156));

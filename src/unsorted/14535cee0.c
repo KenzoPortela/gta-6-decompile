@@ -20,12 +20,12 @@ uint64_t sub_14535cee0(struct class_146476740 *a1, struct s_144f7b3a0_0 *a2, voi
     uint128_t v1, v6, v7, v8, v9, v10, v11, v12, v13, v14, v16;
     struct s_14535cee0_32 *v2;
     struct s_14535cee0_34 *v3;
-    uint64_t v4, v18, v20;
+    uint64_t v4, v18, v19, v20, v22;
     struct s_144f7ac70_0 *v5;
     uint8_t v15;
-    uint32_t v17, v22;
-    float v19, v23;
-    struct s_14535cee0_33 *v21;
+    uint32_t v17, v24;
+    float v21, v25;
+    struct s_14535cee0_33 *v23;
     uint8_t local_438[64];
     uint128_t local_3f8;
     uint8_t local_3e8[32];
@@ -82,25 +82,27 @@ L_b6:
     }
     v17 = *(uint32_u *)&local_398[4];
     if (v17 != 0) {
-        v18 = 0;
-        v19 = -100000000.0f;
-        v20 = (uint64_t)v5;
+        v18 = (uint64_t)v17 << 3;
+        v19 = v4 == 0 ? v4 : (v15 != 0 ? v4 : 0);
+        v20 = 0;
+        v21 = -100000000.0f;
+        v22 = (uint64_t)v5;
         for (;;) {
-            v21 = *(ptr_u *)(local_438 + v18 + 168);
-            if (v21 == NULL) goto continue_b15;
-            v22 = v21->f0x8_32;
-            if ((~v22 & 0x1ffff) != 0) {
-                if (sub_144dd0bd0(v22) == 0) goto continue_b15;
+            v23 = *(ptr_u *)(local_438 + v20 + 168);
+            if (v23 == NULL) goto continue_b15;
+            v24 = v23->f0x8_32;
+            if ((~v24 & 0x1ffff) != 0) {
+                if (sub_144dd0bd0(v24) == 0) goto continue_b15;
             }
-            if (v21->f0x50_32 == 0) {
-                v23 = as_f32((uint32_t)sub_14535d190(*(uint64_u *)&local_3e8[24], v21, &local_3f8, local_3e8, v4 == 0 ? v4 : (v15 != 0 ? v4 : 0), (void *)v5 == v21, 0));
-                v20 = v23 > v19 ? (uint64_t)v21 : v20;
-                v19 = f32_max_x86(v23, v19);
+            if (v23->f0x50_32 == 0) {
+                v25 = as_f32((uint32_t)sub_14535d190(*(uint64_u *)&local_3e8[24], v23, &local_3f8, local_3e8, v19, (void *)v5 == v23, 0));
+                v22 = v25 > v21 ? (uint64_t)v23 : v22;
+                v21 = f32_max_x86(v25, v21);
             }
         continue_b15:
-            v18 = v18 + 8;
-            if ((uint64_t)v17 << 3 == v18) {
-                return v20;
+            v20 = v20 + 8;
+            if (v18 == v20) {
+                return v22;
             }
         }
     }

@@ -52,13 +52,13 @@ extern const uint8_t g_146393570[];
 extern uint64_t g_146a502c8;
 extern uint64_t g_146a50410;
 
-void sub_142e7fa00(void);
+struct class_146393570 *sub_142e7fa00(void);
 void sub_142e7fa30(uint64_t a1, struct class_146393570 *a2);
 int8_t class_146393570__vf1(uint64_t a1, uint32_t a2);
 void *class_146393570__vf2(uint64_t a1, void *a2);
 struct class_14659e650 *class_146393570__vf5(void);
 float sub_142e7fb80(float a1, float a2, float a3);
-void sub_142e7fc00(void);
+struct class_146393540 *sub_142e7fc00(void);
 void sub_142e7fc30(uint64_t a1, struct class_146393540 *a2);
 int8_t class_146393540__vf1(uint64_t a1, uint32_t a2);
 void *class_146393540__vf2(uint64_t a1, void *a2);

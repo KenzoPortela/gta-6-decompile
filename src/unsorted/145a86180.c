@@ -29,9 +29,8 @@ int8_t sub_145a86180(struct s_145a86180_0 *a1, uint64_t a2, uint8_t a3)
             if ((uint8_t)sub_1400062d0((void *)a1 + 0x5040, 255, &local_28) != 0) break;
             v2 = local_28;
         } else {
-            v3 = a1->f0x5040_64;
+            v3 = atomic_cas64((uint64_t)&a1->f0x5040_64, (uint64_t)v2, (uint64_t)(v2 + 1095216660480));
             v4 = v2 == v3;
-            a1->f0x5040_64 = v4 ? v2 + 1095216660480 : v3;
             v2 = v4 ? v2 : v3;
             if (local_28 == (uint64_t)v2) break;
             local_28 = v2;

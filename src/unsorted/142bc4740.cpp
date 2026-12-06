@@ -9,7 +9,7 @@ void *class_14633a4f0::vf5(void *a2, uint8_t a3)
     uint32_t v2;
 
     if (a3 == 1) {
-        v1 = ((struct s_142bc4740_32 *)(*(ptr_u *)(this->f0x18_64 + 64)));
+        v1 = *(ptr_u *)(this->f0x18_64 + 64);
         if (v1 == NULL) {
             v2 = 0;
             *(uint32_u *)a2 = v2;

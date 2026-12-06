@@ -4,6 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140003c10.h"
 #include "unsorted/140003c30.h"
+#include "unsorted/140003c80.h"
 #include "unsorted/140215840.h"
 #include "unsorted/1402d6a30.h"
 #include "unsorted/1404339b0.h"
@@ -54,6 +55,7 @@ int8_t sub_141643640(struct class_1463fa7c0 *a1)
     struct s_141643640_33 *v2;
     struct s_141643640_34 *v3;
     uint128_t v4;
+    uint8_t v5;
 
     v1 = (struct s_141643640_32 *)a1->f0x238_64;
     if (v1 == NULL || v1->f0x24_32 == 0) {
@@ -66,9 +68,10 @@ int8_t sub_141643640(struct class_1463fa7c0 *a1)
     if (v2->f0x30_8 == 3) {
         v3 = (struct s_141643640_34 *)sub_144fa1860(v2->f0x9c_32);
         if (v3 != NULL) {
-            ((__regs_t (*)(FD_ANYARGS))sub_141944970)(v3->f0x28_32, v3->f0x30_32,   &v4);
+            sub_141944970(v3->f0x28_32, v3->f0x30_32,   &v4);
+            v5 = 1;
             if (as_f32((uint32_t)v4) > 0.95f) {
-                return 1;
+                return v5;
             }
         }
     }
@@ -111,6 +114,7 @@ uint64_t sub_141643740(struct class_1463fa7c0 *a1, uint64_t a2, uint64_t a3, uin
     uint32_t v2;
     struct s_141643740_34 *v3;
     struct s_141643740_35 *v4;
+    struct s_141643740_33 *v5;
 
     if ((a1->f0x230_8 & 4) == 0) {
         v1 = (struct s_141643740_32 *)a1->f0x238_64;
@@ -132,15 +136,18 @@ uint64_t sub_141643740(struct class_1463fa7c0 *a1, uint64_t a2, uint64_t a3, uin
         if (v4 != NULL && (v4->f0xd0_32 & 0x1fc0000) == 0x80000) {
             if (v4->f0x3b4_f32 > 0.0f) {
                 if ((uint8_t)sub_144d9db40(a1->f0x360_64) != 0) {
-                    return sub_14526ac00(a1->f0x360_64);
+                    v5 = (void *)a1 + 864;
+                    return sub_14526ac00(v5->f0x0_64);
                 }
                 sub_1402d9100((void *)a1 + 864, v2, 7, (a4 & 0xffffffffffffff00) | 1, 0xffff);
-                return sub_14526ac00(a1->f0x360_64);
+                v5 = (void *)a1 + 864;
+                return sub_14526ac00(v5->f0x0_64);
             }
         }
         return 0;
     }
-    return sub_14526ac00(*(uint64_u *)((void *)a1 + 800));
+    v5 = (void *)a1 + 800;
+    return sub_14526ac00(v5->f0x0_64);
 }
 
 int32_t sub_141643820(struct class_1463fa7c0 *a1)

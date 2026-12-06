@@ -23,7 +23,7 @@ int8_t class_146342a00::vf141()
     uint32_t local_3c;
     uint8_t local_38[16];
 
-    v1 = (struct s_145cf7e10_32 *)sub_1450aae30(((struct s_1402a1a50_0 *)(this)));
+    v1 = (struct s_145cf7e10_32 *)sub_1450aae30(this);
     v2 = 1;
     if (v1 == NULL) {
         return v2;
@@ -37,7 +37,7 @@ int8_t class_146342a00::vf141()
             return 0;
         }
     }
-    v4 = *(uint32_u *)(((char *)(v3)) + 4);
+    v4 = *(uint32_u *)(v3 + 4);
     v5 = this->f0x10_64 + 156;
     v6 = *(uint32_u *)v5;
     v7 = (struct s_145cf7e10_34 *)sub_144e2dfb0(v6);
@@ -55,7 +55,7 @@ int8_t class_146342a00::vf141()
         v11 = v10 & 0xc4147181;
         for (;;) {
             v12 = v11 << 3;
-            v13 = *(uint32_u *)(((char *)(v9)) + v12);
+            v13 = *(uint32_u *)(v9 + v12);
             if (v13 == 0xc4147181) break;
             if (v13 != 0) goto continue_145cf7ed5;
             if (v4 == 1) {
@@ -65,9 +65,9 @@ int8_t class_146342a00::vf141()
         continue_145cf7ed5:
             v11 = (uint32_t)((v12 + 8) >> 3) & v10;
         }
-        sub_14013dc10(((struct s_140003fc0_0 *)(&g_149fefaf8)), ((struct s_1400155c0_1 *)(local_38)), &local_3c);
+        sub_14013dc10(&g_149fefaf8, local_38, &local_3c);
         v14 = *(uint32_u *)(*(uint64_u *)local_38 + ((uint64_t)*(uint32_u *)&local_38[12] << 3) + 4);
-        if ((int32_t)v14 < 0 || !((*(uint32_u *)(((char *)(v3)) + ((uint64_t)(v14 >> 5) << 2) + 24) >> (v14 & 0x1f)) & 1)) {
+        if ((int32_t)v14 < 0 || !((*(uint32_u *)(v3 + ((uint64_t)(v14 >> 5) << 2) + 24) >> (v14 & 0x1f)) & 1)) {
             if (v4 == 1) {
                 return 1;
             }
@@ -81,7 +81,7 @@ int8_t class_146342a00::vf141()
         if (((v15->f0x644_32 != 0) & (v16 == 0)) != 0) {
             return 0;
         }
-        v17 = (struct s_145cf7e10_34 *)sub_142562050(v16, ((void *)(v15->f0x658_64)));
+        v17 = (struct s_145cf7e10_34 *)sub_142562050(v16, v15->f0x658_64);
         if ((uint8_t)(uint64_t)v17 != 0) {
             return 1;
         }

@@ -19,7 +19,7 @@ int32_t sub_14067ad40(struct s_14067ad40_0 *a1)
         v3 = 16;
     } else {
         v4 = sub_144f83350(v1, 0);
-        v3 = (uint32_t)sub_144f832e0(v2) * (uint32_t)v4;
+        v3 = (uint32_t)((int32_t (*)(FD_ANYARGS))sub_144f832e0)(v2, 0)   * (uint32_t)v4;
     }
     return v3;
 }

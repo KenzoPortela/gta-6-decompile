@@ -17,9 +17,8 @@ void sub_1454b5490(struct s_1454b5490_0 *a1, uint16_t a2)
     v5 = a1->f0x0_64;
     for (;;) {
         *(uint16_u *)(v2 + v3) = (uint16_t)(v5 >> 32);
-        v6 = a1->f0x0_64;
+        v6 = atomic_cas64((uint64_t)a1, v5, (uint32_t)(v5 + 1) | (((v5 & 0xffff000000000000) | v4) + 0x1000000000000));
         v7 = v5 == v6;
-        a1->f0x0_64 = v7 ? (uint32_t)(v5 + 1) | (((v5 & 0xffff000000000000) | v4) + 0x1000000000000) : v6;
         if (v5 != v6) {
             v5 = v7 ? v5 : v6;
         } else {

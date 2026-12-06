@@ -63,7 +63,7 @@ extern "C" {
 #define s_1438203c0_34 s_140003fc0_36
 #define s_144ec2da0_0 s_14006d010_1
 #define s_14501bc50_0 s_1407ccb90_0
-#define s_1407ccb90_0 s_140384900_34
+#define s_1407ccb90_0 s_140250010_38
 
 #define FD_SLOTS_class_146511f50 FD_SLOTS_class_146511e90
 struct class_146511f50_vtbl { FD_SLOTS_class_146511f50 } __attribute__((packed));
@@ -317,7 +317,7 @@ struct s_141a7b4d0_0;
 struct s_1438201c0_3;
 struct s_14006d010_1;
 struct s_14006d010_1;
-struct s_140384900_34;
+struct s_140250010_38;
 
 extern const uint8_t g_146511f50[];
 extern uint64_t g_146bcace8;
@@ -347,7 +347,7 @@ int32_t sub_14381fc10(uint64_t a1);
 void sub_14381fc30(struct s_14381fc30_0 *a1, void *a2);
 void sub_14381fc70(struct class_146511f50 *a1, uint128_t a2, void *a3);
 int32_t sub_14381fd20(void *a1, void *a2);
-float sub_14381fd30(struct class_146511f50 *a1, struct s_14381fd30_1 *a2, uint128_t a3, float a4, uint64_t a5, uint64_t a6, uint64_t a7);
+void sub_14381fd30(struct class_146511f50 *a1, struct s_14381fd30_1 *a2, uint128_t a3, float a4, uint64_t a5, uint64_t a6, uint64_t a7);
 int8_t sub_1438201c0(struct class_146511f50 *a1, struct s_14501bc50_0 *a2, struct s_14501bc50_0 *a3, struct s_1438201c0_3 *a4);
 int32_t sub_1438202c0(uint64_t a1);
 void sub_1438202f0(struct s_1438202f0_0 *a1, void *a2);

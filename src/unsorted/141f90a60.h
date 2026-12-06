@@ -33,7 +33,7 @@ struct s_141f90a60_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141f90a60_32) == 141, "");
 
-int32_t sub_141f90a60(void);
+void sub_141f90a60(void);
 
 #ifdef __cplusplus
 }

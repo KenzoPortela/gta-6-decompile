@@ -8,7 +8,7 @@
 #include "unsorted/1410c19f0.h"
 #include "unsorted/141c9d520.h"
 
-void sub_141cb8350(void *a1)
+uint64_t sub_141cb8350(void *a1)
 {
     uint32_t v1, v2, v5, v7, v9, v11;
     bool v3, v8, v13, v17;
@@ -21,22 +21,20 @@ void sub_141cb8350(void *a1)
     v1 = *(uint32_u *)&g_147c73a38;
     for (;;) {
         if ((v1 & 0x10000ff) == 0) {
-            v2 = *(uint32_u *)&g_147c73a38;
+            v2 = atomic_cas32((uint64_t)&g_147c73a38, v1, v1 | 0x1000000);
             v3 = v1 == v2;
-            *(uint32_u *)&g_147c73a38 = v3 ? v1 | 0x1000000 : v2;
             if (v1 == v2) {
                 v4 = *(ptr_u *)&g_14abbe8c8;
                 v5 = (uint32_t)(((uint64_t)a1 - v4->f0x0_64) / v4->f0x8_32) & 0x1ffff;
                 local_34 = (*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) & 0xfffe0000) | v5;
-                sub_141c9d520(&local_34);
-                sub_140465670(&g_147c73a38); return;
+                sub_141c9d520(&local_34, __noarg);
+                return sub_140465670(&g_147c73a38);
             }
             v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
         } else {
             v6 = v1;
-            v7 = *(uint32_u *)&g_147c73a38;
+            v7 = atomic_cas32((uint64_t)&g_147c73a38, v1, v1 + 0x10000);
             v8 = v1 == v7;
-            *(uint32_u *)&g_147c73a38 = v8 ? v1 + 0x10000 : v7;
             if (v1 != v7) {
                 v1 = v8 ? v6 : (uint64_t)v7;
                 continue;
@@ -49,9 +47,8 @@ void sub_141cb8350(void *a1)
                     pause();
                     v10 = *(uint64_u *)&g_147c73a48;
                 } else {
-                    v12 = *(uint64_u *)&g_147c73a48;
+                    v12 = atomic_cas64((uint64_t)&g_147c73a48, (uint64_t)v10, (uint64_t)(v10 + -4294967296));
                     v13 = v10 == v12;
-                    *(uint64_u *)&g_147c73a48 = v13 ? v10 + -4294967296 : v12;
                     v14 = v13 ? v10 : v12;
                     if (v10 == v14) goto L_b17;
                     v10 = v14;
@@ -64,9 +61,8 @@ void sub_141cb8350(void *a1)
                 for (; v15 <= 4294967295; v15 = local_40) {
                     if ((uint8_t)sub_140006180(&g_147c73a48, 1, &local_40) != 0) goto L_b17;
                 }
-                v16 = *(uint64_u *)&g_147c73a48;
+                v16 = atomic_cas64((uint64_t)&g_147c73a48, (uint64_t)v15, (uint64_t)(v15 + -4294967296));
                 v17 = v15 == v16;
-                *(uint64_u *)&g_147c73a48 = v17 ? v15 + -4294967296 : v16;
                 v15 = v17 ? v15 : v16;
             } while (local_40 != (uint64_t)v15);
         L_b17:

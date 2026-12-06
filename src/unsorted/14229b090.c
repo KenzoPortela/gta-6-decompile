@@ -9,7 +9,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f2aa50.h"
 
-void sub_14229b090(struct class_14619bac0 *a1, uint64_t a2)
+void sub_14229b090(struct class_14619bac0 *a1, void *a2)
 {
     uint64_t v1, v6;
     struct s_14229b090_32 *v2;
@@ -46,7 +46,7 @@ void sub_14229b090(struct class_14619bac0 *a1, uint64_t a2)
         v1 = a1->f0x3c_32 - 1;
     }
     v3->f0xf08_16 = v6 + 1;
-    *(uint64_u *)(v7 + ((uint64_t)(uint16_t)v6 << 3)) = a2;
+    *(ptr_u *)(v7 + ((uint64_t)(uint16_t)v6 << 3)) = a2;
     v2->f0xf6_8 = 1;
     *(uint8_t *)(*(uint64_u *)(a1->f0x40_64 + (v1 << 3)) + 115) = 1;
     return;

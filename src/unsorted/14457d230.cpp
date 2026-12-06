@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/14457d230.h"
 #include "unsorted/1400535c0.h"
-#include "unsorted/14025e3c0.h"
 #include "unsorted/1405d88b0.h"
+#include "unsorted/141fee7a0.h"
 #include "unsorted/1445636a0.h"
 
 void sub_14457d230(struct s_14457d230_0 *a1, float a2, float a3, uint32_t a4, uint32_t a5, uint8_t a6, uint8_t a7, uint32_t a8, uint8_t a9, uint64_t a10, uint32_t a11)
@@ -33,9 +33,9 @@ void sub_14457d230(struct s_14457d230_0 *a1, float a2, float a3, uint32_t a4, ui
     *(uint8_t *)&local_118[40] = v2;
     *(uint32_u *)&local_ec[128] = v1 < 16 ? v1 : 16;
     if (v1 != 0) {
-        memcpy(local_ec, ((void *)(a10)), (uint64_t)v1 << 2);
+        memcpy(local_ec, a10, (uint64_t)v1 << 2);
     }
-    sub_14457d350(((struct class_146630ff0 *)(a1)), ((struct class_1466336f0 *)(local_118)));
+    sub_14457d350(a1, local_118);
     *(ptr_u *)local_118 = (void *)&g_146632fc0;
     v7 = *(ptr_u *)&local_118[8];
     if (v7 != NULL) {
@@ -65,9 +65,9 @@ void sub_14457d350(struct s_14457d350_0 *a1, struct class_1466336f0 *a2)
         return;
     }
     v3 = (struct s_1445658d0_0 *)a1->f0x58_64;
-    v4 = (struct class_1466336f0 *)sub_1445658d0(v3, 176, ((struct s_140004b40_0 *)(((char *)((void *)v3)) + 112)));
+    v4 = (struct class_1466336f0 *)sub_1445658d0(v3, 176, (void *)v3 + 112);
     if (v4 != NULL) {
-        v4->vt = ((struct class_1466336f0_vtbl *)((void *)&g_146632fc0));
+        v4->vt = (void *)&g_146632fc0;
         v5 = (void *)a2->f0x8_64;
         if (v5 == NULL) {
             v6 = 0;
@@ -76,7 +76,7 @@ void sub_14457d350(struct s_14457d350_0 *a1, struct class_1466336f0 *a2)
             v6 = a2->f0x8_64;
         }
         v4->f0x8_64 = v6;
-        v4->vt = ((struct class_1466336f0_vtbl *)((void *)&g_1466336f0));
+        v4->vt = (void *)&g_1466336f0;
         v4->f0x10_64 = a2->f0x10_64;
         v4->f0x18_64 = a2->f0x18_64;
         v4->f0x20_8 = a2->f0x20_8;
@@ -87,11 +87,11 @@ void sub_14457d350(struct s_14457d350_0 *a1, struct class_1466336f0 *a2)
         v4->f0xac_32 = v7;
         if (v7 != 0) {
             v8 = (uint64_t)v7 << 2;
-            memcpy(((char *)((void *)v4)) + 44, ((char *)((void *)a2)) + 44, v8 < 128 ? v8 : 128);
+            memcpy((void *)v4 + 44, (void *)a2 + 44, v8 < 128 ? v8 : 128);
         }
     }
-    if (((uint8_t)a2->vt->vf3(a2)   & 0x10) != 0) {
-        sub_144565970(((struct class_1466310c8 *)(a1->f0x58_64))); return;
+    if ((((uint8_t (*)(FD_ANYARGS))a2->vt->vf3)(a2)   & 0x10) != 0) {
+        sub_144565970(a1->f0x58_64); return;
     }
     return;
 }

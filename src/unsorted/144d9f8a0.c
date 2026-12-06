@@ -4,13 +4,16 @@
 #include "unsorted/1425cc460.h"
 #include "unsorted/144d9f8d0.h"
 
-void sub_144d9f8a0(uint32_t a1, uint8_t a2)
+uint64_t sub_144d9f8a0(uint32_t a1, uint8_t a2)
 {
-    float v1;
+    uint128_t v1;
+    uint64_t v2;
+    bool v3;
 
-    v1 = as_f32((uint32_t)sub_144d9f8d0(a1));
-    if (v1 != 0.0f) {
-        sub_1425d1bc0(a2); return;
+    v1 = sub_144d9f8d0(a1,   &v2);
+    v3 = f32_unordered(as_f32((uint32_t)v1), 0.0f);
+    if (f32_lessgreater(as_f32((uint32_t)v1), 0.0f) || v3) {
+        return sub_1425d1bc0(a2);
     }
-    return;
+    return v2;
 }

@@ -44,10 +44,10 @@ int8_t sub_140fb15d0(void);
 void sub_140fb1600(struct s_140fb1600_0 *a1, float a2);
 uint64_t sub_140fb16c0(uint32_t a1);
 void *sub_140fb16d0(uint32_t a1);
-float sub_140fb1740(struct s_140fb1740_0 *a1, uint8_t a2, uint128_t a3, float a4, uint32_t a5, uint32_t a6);
+void sub_140fb1740(struct s_140fb1740_0 *a1, uint8_t a2, uint128_t a3, float a4, uint32_t a5, uint32_t a6);
 uint64_t sub_140fb1b80(struct s_140fb1b80_0 *a1, uint8_t a2, uint128_t a3);
-float sub_140fb1c50(struct s_140fb1c50_0 *a1, float a2, float a3);
-float sub_140fb1ca0(struct s_140fb1ca0_0 *a1, float a2);
+void sub_140fb1c50(struct s_140fb1c50_0 *a1, float a2, float a3);
+void sub_140fb1ca0(struct s_140fb1ca0_0 *a1, float a2);
 void sub_140fb1cd0(void *a1, void *a2);
 float sub_140fb1dd0(uint64_t a1);
 

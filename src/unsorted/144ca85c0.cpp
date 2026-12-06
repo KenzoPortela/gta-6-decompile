@@ -42,15 +42,15 @@ uint64_t class_14671cc10__vf4(void)
     return ((fn_t)v1)();
 }
 
-void sub_144ca8660(void)
+struct class_14671cbe0 *sub_144ca8660(void)
 {
     struct class_14671cbe0 *v1;
 
-    v1 = (struct class_14671cbe0 *)sub_144d9c160(40);
+    v1 = (struct class_14671cbe0 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         ((struct class_14671cbe0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 uint64_t class_14671cbe0__vf1(void)
@@ -71,25 +71,26 @@ uint64_t class_14671cbe0__vf1(void)
 struct class_14671cb80 *class_14671cb80::deleting_dtor(uint32_t a2)
 {
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    void *v2, *v5;
+    uint64_t v3, v4;
 
-    this->vt = ((struct class_14671cb80_vtbl *)((void *)&g_14671cb80));
+    this->vt = (void *)&g_14671cb80;
     v1 = this->f0x12_16;
     if (v1 != 0) {
         v2 = (void *)this->f0x8_64;
-        v3 = 0;
+        v3 = (uint32_t)v1 << 5;
+        v4 = 0;
         do {
-            v4 = ((char *)(v2)) + v3;
-            VCALL(v4, 0)(v4, 0);
-            v3 = v3 + 32;
-        } while ((uint32_t)v1 << 5 != v3);
+            v5 = v2 + v4;
+            VCALL(v5, 0)(v5, 0);
+            v4 = v4 + 32;
+        } while (v3 != v4);
         if (v2 != NULL) {
-            sub_144d9c130(((uint64_t)(v2)));
+            sub_144d9c130(v2);
         }
     }
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 32);
     }
     return this;
 }
@@ -111,7 +112,7 @@ uint64_t class_14671cb80__vf1(void)
 
 struct class_14659e650 *class_14671cb80__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146de61c0));
+    return *(ptr_u *)&g_146de61c0;
 }
 
 uint64_t class_14671cb80__vf3(void)
@@ -144,15 +145,15 @@ uint64_t class_14671cb80__vf4(void)
     return ((fn_t)v1)();
 }
 
-void sub_144ca8860(void)
+struct class_14671cbb0 *sub_144ca8860(void)
 {
     struct class_14671cbb0 *v1;
 
-    v1 = (struct class_14671cbb0 *)sub_144d9c160(48);
+    v1 = (struct class_14671cbb0 *)sub_144d9c160(48, 16);
     if (v1 != NULL) {
         ((struct class_14671cbb0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 uint64_t class_14671cbb0__vf1(void)

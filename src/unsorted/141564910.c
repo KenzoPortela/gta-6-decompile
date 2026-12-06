@@ -7,7 +7,7 @@
 #include "unsorted/1410becb0.h"
 #include "unsorted/1431d2ad0.h"
 
-uint64_t sub_141564910(struct s_141564910_0 *a1, struct s_141564910_1 *a2, struct s_141564910_2 *a3)
+void sub_141564910(struct s_141564910_0 *a1, struct s_141564910_1 *a2, struct s_141564910_2 *a3)
 {
     uint32_t v1, v2, v3, v4, v8, v10, v13, v14, v15, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26,
         v27, v29, v30, v31;
@@ -63,7 +63,7 @@ uint64_t sub_141564910(struct s_141564910_0 *a1, struct s_141564910_1 *a2, struc
                             a2->f0xc_32 = v20;
                             a2->f0x10_8 = 0;
                             a2->f0x0_64 = (uint64_t)v7;
-                            return (uint64_t)v7;
+                            return;
                         }
                         v22 = (v14 - 1) & v14;
                         if (v22 == 0) break;
@@ -103,12 +103,11 @@ uint64_t sub_141564910(struct s_141564910_0 *a1, struct s_141564910_1 *a2, struc
             a2->f0x8_32 = v29;
             a2->f0xc_32 = v30;
             a2->f0x10_8 = 1;
-            v7 = (void *)(uint64_t)v29;
             break;
         }
         v25 = 0;
     continue_b12:
         sub_1431d50c0(a1, v25 << 1);
     }
-    return (uint64_t)v7;
+    return;
 }

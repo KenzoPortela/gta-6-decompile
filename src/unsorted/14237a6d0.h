@@ -32,7 +32,7 @@ struct class_1461ca240;
 
 extern const uint8_t g_1461ca240[];
 
-void sub_14237a6d0(void);
+struct class_1461ca240 *sub_14237a6d0(void);
 void sub_14237a700(uint64_t a1, struct class_1461ca240 *a2);
 int8_t class_1461ca240__vf0(uint64_t a1, void *a2);
 void *class_1461ca240__vf1(uint64_t a1, void *a2);

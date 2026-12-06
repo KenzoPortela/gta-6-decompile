@@ -20,21 +20,20 @@
 #include "unsorted/144ed1440.h"
 #include "unsorted/14501aca0.h"
 
-void sub_145017c20(void)
+int32_t sub_145017c20(void)
 {
     uint8_t v1;
-    uint32_t v2, v5, v12, v15;
-    uint64_t v3, v4, v6, v7, v13;
+    uint32_t v2, v5, v13, v16;
+    uint64_t v3, v4, v6, v7, v9, v14;
     struct s_145017c20_33 *v8;
-    void *v9, *v10, *v11, *v14;
+    void *v10, *v11, *v12, *v15;
 
     v1 = *(uint8_t *)(*(uint64_u *)&g_14a943ab0 + 1);
-    v2 = *(uint32_u *)&g_149dd7ea0;
-    *(uint32_u *)&g_149dd7ea0 = v2 + 1;
+    v2 = atomic_add32((uint64_t)&g_149dd7ea0, 1);
     v3 = (uint32_t)v1 << 4;
     v4 = v3 + (uint64_t)g_149dd7e84;
     if (v2 >= *(uint32_u *)v4) {
-        return;
+        return v2;
     }
     v5 = v2;
     do {
@@ -42,30 +41,30 @@ void sub_145017c20(void)
         v7 = sub_144e40400(*(uint32_u *)v6);
         v8 = (struct s_145017c20_33 *)sub_144ed1510(*(uint32_u *)(v6 + 4));
         if (v7 == 0 || v8 == NULL) goto continue_b2;
-        v9 = (void *)sub_144e333d0(736, 1, 1, 1);
-        v10 = (void *)v8 + ((uint32_t)v1 << 7);
-        v11 = v10 + 736;
-        *(ptr_u *)v11 = v9;
-        memset(v9, 0, 736);
-        if ((uint8_t)sub_145017dc0(v8->f0x90_64 + 480, *(uint64_u *)v11, v7, v8, v1) == 0) {
-            *(uint8_t *)(v10 + 754) = 1;
+        v9 = (uint32_t)v1 << 7;
+        v10 = (void *)sub_144e333d0(736, 1, 1, 1);
+        v11 = (void *)v8 + v9;
+        v12 = v11 + 736;
+        *(ptr_u *)v12 = v10;
+        memset(v10, 0, 736);
+        if ((uint8_t)sub_145017dc0(v8->f0x90_64 + 480, *(uint64_u *)v12, v7, v8, v1) == 0) {
+            *(uint8_t *)(v11 + 754) = 1;
         }
         if (v8->f0x380_32 != 1) goto continue_b2;
-        v12 = v8->f0x60e8_32;
-        if (v12 != 0) {
-            v13 = ((uint64_t)v12 << 3) + ((uint64_t)v12 << 4);
-            v14 = (void *)sub_144e333d0((uint32_t)v13, 4, 1, 1);
-            memcpy(v14, v8->f0x60e0_64, v13);
-            v8->f0x60f0_64 = (uint64_t)v14;
-            v8->f0x60f8_32 = v12;
+        v13 = v8->f0x60e8_32;
+        if (v13 != 0) {
+            v14 = ((uint64_t)v13 << 3) + ((uint64_t)v13 << 4);
+            v15 = (void *)sub_144e333d0((uint32_t)v14, 4, 1, 1);
+            memcpy(v15, v8->f0x60e0_64, v14);
+            v8->f0x60f0_64 = (uint64_t)v15;
+            v8->f0x60f8_32 = v13;
             *(uint128_t *)&v8->f0x60e0_64 = 0;
         }
     continue_b2:
-        v15 = *(uint32_u *)&g_149dd7ea0;
-        *(uint32_u *)&g_149dd7ea0 = v15 + 1;
-        v5 = v15;
+        v16 = atomic_add32((uint64_t)&g_149dd7ea0, 1);
+        v5 = v16;
     } while (v5 < *(uint32_u *)v4);
-    return;
+    return v16;
 }
 
 int32_t sub_145017dc0(struct s_145017dc0_0 *a1, struct s_145017dc0_1 *a2, uint64_t a3, void *a4, uint8_t a5)
@@ -1215,8 +1214,8 @@ void *sub_14501ac50(uint64_t a1, void *a2)
 {
     uint128_t v1, v2;
 
-    ((int8_t (*)(FD_ANYARGS))sub_14501aca0)(0xa117e76c, 2.0f,   &v1);
-    ((int8_t (*)(FD_ANYARGS))sub_14501aca0)(0xa1e6e00e, 0.0f,   &v2);
+    sub_14501aca0(0xa117e76c, 2.0f,   &v1);
+    sub_14501aca0(0xa1e6e00e, 0.0f,   &v2);
     *(uint128_t *)a2 = v_shuffle32x4(v_shuffle32x4(v2, v1, 0, 4, 2, 3), v2, 0, 1, 4, 4);
     return a2;
 }

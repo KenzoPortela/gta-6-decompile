@@ -31,7 +31,7 @@ void sub_144964090(struct s_144964090_0 *a1, struct s_144964090_1 *a2, uint32_t 
     } else if ((int16_t)sub_1451e8ce0(local_38) < 0) {
         v5 = 26;
     } else {
-        v5 = (uint32_t)VCALL(v3, 52)(v3, a3);
+        v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v3, 52))(v3, a3);
     }
     a1->f0x44_32 = v5;
     a1->f0x40_8 = v2;

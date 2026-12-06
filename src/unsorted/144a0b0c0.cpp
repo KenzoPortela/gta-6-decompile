@@ -20,7 +20,7 @@ int8_t class_1466b1e60::vf20()
                 return 1;
             }
             this->f0x241_8 = 0;
-            sub_140271460(((struct class_1465435f0 *)(sub_144da0df0(v1->f0x9c_32))), 1);
+            sub_140271460(sub_144da0df0(v1->f0x9c_32), 1);
         }
     }
     return 0;

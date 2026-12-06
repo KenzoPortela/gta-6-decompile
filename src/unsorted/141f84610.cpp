@@ -7,33 +7,32 @@
 #include "unsorted/140500080.h"
 #include "unsorted/1453bc3d0.h"
 
-void class_1461fb980::vf11()
+uint64_t class_1461fb980::vf11()
 {
     struct s_141f84610_32 *v1;
-    struct s_141f84610_33 *v2;
-    uint32_t v3;
-    struct s_141f84610_34 *v4, *v5, *v6, *v7;
+    uint32_t v2;
+    struct s_141f84610_34 *v3, *v4, *v5, *v6;
 
     v1 = (struct s_141f84610_32 *)this->f0x20_64;
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    v2 = (struct s_141f84610_33 *)sub_1453bc3d0(((struct class_1462e6510 *)(v1->f0x340_64)));
-    if (v2 == NULL) {
-        return;
+    v1 = (struct s_141f84610_32 *)sub_1453bc3d0(v1->f0x340_64);
+    if (v1 == NULL) {
+        return (uint64_t)v1;
     }
     if (this->f0x28_8 != 0) {
-        v3 = 0x3f800000;
+        v2 = 0x3f800000;
     } else {
-        v3 = 0;
+        v2 = 0;
     }
-    v4 = (struct s_141f84610_34 *)v2->f0x8_64;
-    sub_1400f9df0(((void *)(v2->f0x0_64)), ((void *)(v4->f0x0_64)), v4->f0x30_32, 0x2deefadd, 0x42426856, v3);
-    v5 = (struct s_141f84610_34 *)v2->f0x8_64;
-    sub_1400f9df0(((void *)(v2->f0x0_64)), ((void *)(v5->f0x0_64)), v5->f0x30_32, 0x2deefadd, 0x59f73d2d, this->f0x38_32);
-    v6 = (struct s_141f84610_34 *)v2->f0x8_64;
-    sub_1400f9df0(((void *)(v2->f0x0_64)), ((void *)(v6->f0x0_64)), v6->f0x30_32, 0x2deefadd, 0x625f4c09, this->f0x40_32);
-    v7 = (struct s_141f84610_34 *)v2->f0x8_64;
-    sub_1400f9df0(((void *)(v2->f0x0_64)), ((void *)(v7->f0x0_64)), v7->f0x30_32, 0x2deefadd, 0x92485810, this->f0x2c_32);
-    return;
+    v3 = *(ptr_u *)((void *)v1 + 8);
+    sub_1400f9df0(*(uint64_u *)v1, v3->f0x0_64, v3->f0x30_32, 0x2deefadd, 0x42426856, v2);
+    v4 = *(ptr_u *)((void *)v1 + 8);
+    sub_1400f9df0(*(uint64_u *)v1, v4->f0x0_64, v4->f0x30_32, 0x2deefadd, 0x59f73d2d, this->f0x38_32);
+    v5 = *(ptr_u *)((void *)v1 + 8);
+    sub_1400f9df0(*(uint64_u *)v1, v5->f0x0_64, v5->f0x30_32, 0x2deefadd, 0x625f4c09, this->f0x40_32);
+    v6 = *(ptr_u *)((void *)v1 + 8);
+    v1 = (struct s_141f84610_32 *)sub_1400f9df0(*(uint64_u *)v1, v6->f0x0_64, v6->f0x30_32, 0x2deefadd, 0x92485810, this->f0x2c_32);
+    return (uint64_t)v1;
 }

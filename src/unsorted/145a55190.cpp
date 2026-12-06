@@ -4,37 +4,38 @@
 #include "unsorted/140007b80.h"
 #include "unsorted/14100c8e0.h"
 
-void class_146625840::vf21(struct s_140007b80_0 *a2)
+uint64_t class_146625840::vf21(struct s_140007b80_0 *a2)
 {
-    uint32_t v1, v2, v3, v5, v6, v10;
-    uint64_t v4, v7, v8, v9;
+    uint32_t v1, v2, v3, v4, v6, v7, v12;
+    uint64_t v5, v8, v9, v10, v11;
 
     v1 = this->f0x110_32;
-    if ((this->f0x114_32 | v1) == 0) {
-        return;
-    }
-    v2 = this->f0xfc_32;
+    v2 = this->f0x114_32 | v1;
     if (v2 == 0) {
-        return;
+        return v2;
     }
-    v3 = this->f0x120_32;
-    v4 = this->f0x100_64;
-    v5 = 0;
-    v6 = v1;
-    v7 = ((uint64_t)v2 << 4) + ((uint64_t)v2 << 5);
+    v3 = this->f0xfc_32;
+    if (v3 == 0) {
+        return v3;
+    }
+    v4 = this->f0x120_32;
+    v5 = this->f0x100_64;
+    v6 = 0;
+    v7 = v1;
+    v8 = ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5);
     do {
-        v8 = a2->f0x0_64;
-        v9 = a2->f0x8_64;
-        if (v8 == 0) {
-            ((fn_t)v9)(v4, v5, v6);
+        v9 = a2->f0x0_64;
+        v10 = a2->f0x8_64;
+        if (v9 == 0) {
+            v11 = ((fn_t)v10)(v5, v6, v7);
         } else {
-            ((fn_t)v9)(v8, v4, v5, v6);
+            v11 = ((fn_t)v10)(v9, v5, v6, v7);
         }
-        v10 = v6 + 1;
-        v4 = v4 + 48;
-        v5 = v5 + 1;
-        v6 = v10 >= v3 ? 0 : v10;
-        v7 = v7 - 48;
-    } while (v7 != 0);
-    return;
+        v12 = v7 + 1;
+        v5 = v5 + 48;
+        v6 = v6 + 1;
+        v7 = v12 >= v4 ? 0 : v12;
+        v8 = v8 - 48;
+    } while (v8 != 0);
+    return v11;
 }

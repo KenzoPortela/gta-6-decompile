@@ -7,17 +7,18 @@
 
 void sub_14246ccb0(struct s_14246ccb0_0 *a1, struct s_1450caf90_0 *a2)
 {
-    uint32_t v1;
-    void *v2, *v3;
+    uint32_t v1, v2;
+    void *v3, *v4;
 
     if (a2 != NULL && a1->f0x64_8 != 0) {
         v1 = a1->f0x6c_32;
         if (v1 != a1->f0x68_32) {
-            v2 = (void *)a1 + ((uint64_t)v1 << 4);
-            v3 = v2 + 120;
-            a1->f0x6c_32 = v1 + 1;
-            *(ptr_u *)v3 = a2;
-            *(uint16_u *)(v2 + 112) = (uint16_t)sub_1450caf90(a2, v3);
+            v2 = v1 + 1;
+            v3 = (void *)a1 + ((uint64_t)v1 << 4);
+            v4 = v3 + 120;
+            a1->f0x6c_32 = v2;
+            *(ptr_u *)v4 = a2;
+            *(uint16_u *)(v3 + 112) = (uint16_t)sub_1450caf90(a2, v4, (uint8_t)v2);
         }
     }
     return;

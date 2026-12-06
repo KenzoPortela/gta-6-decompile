@@ -5,15 +5,18 @@
 #include "unsorted/14001ae10.h"
 #include "unsorted/141ab6de0.h"
 
-void class_146722680::vf8(struct class_146696f80 *a2)
+uint64_t class_146722680::vf8(struct class_146696f80 *a2)
 {
-    if ((uint8_t)sub_140005970(((uint64_t)this & 0xffffffffffffff00) | this->f0x65_8) == 0 || this->f0x64_8 == 255) {
-        return;
+    uint64_t v1;
+
+    v1 = sub_140005970(((uint64_t)this & 0xffffffffffffff00) | this->f0x65_8);
+    if ((uint8_t)v1 == 0 || this->f0x64_8 == 255) {
+        return v1;
     }
-    sub_1412d6cb0(this, a2); return;
+    return sub_1412d6cb0(this, a2);
 }
 
-void sub_1412d6cb0(struct class_146722680 *a1, struct s_141ab6de0_1 *a2)
+uint64_t sub_1412d6cb0(struct class_146722680 *a1, struct s_141ab6de0_1 *a2)
 {
-    sub_141ab6de0(a1, a2); return;
+    return sub_141ab6de0(a1, a2);
 }

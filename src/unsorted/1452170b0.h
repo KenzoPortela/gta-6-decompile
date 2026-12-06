@@ -10,9 +10,9 @@ extern "C" {
 #define s_1452170b0_36 s_140151410_33
 
 
-int16_t sub_1452170b0(void);
+void sub_1452170b0(void);
 void sub_145217320(void *a1, uint32_t a2, uint8_t a3);
-int8_t sub_145217330(void *a1, uint8_t a2, uint8_t a3);
+void sub_145217330(void *a1, uint8_t a2, uint8_t a3);
 
 #ifdef __cplusplus
 }

@@ -12,7 +12,7 @@ struct class_1466adb10 *class_1466adb10::ctor(struct s_140fdecc0_1 *a2, uint32_t
 {
     struct s_14047b8e0_32 *v1;
     void *v2, *v3, *v4;
-    uint64_t v5;
+    uint64_t v5, v6, v7;
 
     ((struct class_1466aadb0 *)((struct class_1466aadb0 *)this))->ctor(a2, a3, a4, 0xbf800000);
     this->vt = ((struct class_1466adb10_vtbl *)((void *)&g_1466adb10));
@@ -76,10 +76,10 @@ struct class_1466adb10 *class_1466adb10::ctor(struct s_140fdecc0_1 *a2, uint32_t
     this->f0x8b0_64 = (uint64_t)v2;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x20e;
     if ((*(uint8_t *)&g_14a955051 & 0x40) == 0) {
-        *(uint64_u *)&g_14a955050 = *(uint64_u *)&g_14a955050 | 0x4000;
+        v6 = atomic_or64((uint64_t)&g_14a955050, 0x4000);
     }
     if ((*(uint8_t *)&g_14a9550d1 & 0x40) == 0) {
-        *(uint64_u *)&g_14a9550d0 = *(uint64_u *)&g_14a9550d0 | 0x4000;
+        v7 = atomic_or64((uint64_t)&g_14a9550d0, 0x4000);
     }
     return this;
 }

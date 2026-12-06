@@ -47,7 +47,7 @@ struct s_144f58fb0_0;
 struct s_1400c1000_0;
 
 void sub_144f58d60(struct s_144f58d60_0 *a1);
-void class_1466e1a50__vf6(struct class_1466e1a50 *self);
+void *class_1466e1a50__vf6(struct class_1466e1a50 *self);
 void sub_144f58e40(struct s_144f58e40_0 *a1);
 void class_1466e1a50__vf5(struct class_1466e1a50 *self);
 void sub_144f58f30(struct s_144f58f30_0 *a1);
@@ -56,8 +56,8 @@ void class_1465bd630__vf5(struct class_1465bd630 *self);
 void sub_144f58fb0(struct s_144f58fb0_0 *a1);
 float sub_144f59040(float a1, float a2, float a3);
 uint64_t sub_144f59080(struct s_144f59080_0 *a1);
-void class_1465c25b0__vf6(struct class_1465c25b0 *self);
-void class_1465c2af0__vf6(struct class_1465c2af0 *self);
+void *class_1465c25b0__vf6(struct class_1465c25b0 *self);
+void *class_1465c2af0__vf6(struct class_1465c2af0 *self);
 
 #ifdef __cplusplus
 }

@@ -30,11 +30,11 @@ uint64_t sub_145b763b0(uint16_t a1, uint32_t a2)
 
 struct class_1466234f0 *class_1466234f0::ctor(uint16_t a2)
 {
-    this->vt = ((struct class_1466234f0_vtbl *)((void *)&g_1466234f0));
+    this->vt = (void *)&g_1466234f0;
     this->f0x8_64 = (uint64_t)&g_1463936e0;
-    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
+    *(uint128_u *)((void *)this + 24) = 0;
     this->f0x28_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 47) = 0;
+    *(uint128_u *)((void *)this + 47) = 0;
     this->f0x3f_8 = 0;
     this->f0x10_16 = a2;
     this->f0x12_8 = 0;

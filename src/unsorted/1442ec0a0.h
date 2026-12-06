@@ -30,7 +30,7 @@ struct class_1465caa80 *class_1465d5af0__vf4(uint64_t a1, uint64_t a2);
 struct class_14659e650 *class_1465d5af0__vf5(void);
 int8_t class_1465caa80__vf0(uint64_t a1, uint32_t a2);
 void *class_1465caa80__vf1(uint64_t a1, void *a2);
-void sub_1442ec6a0(void);
+uint64_t sub_1442ec6a0(void);
 
 #ifdef __cplusplus
 }

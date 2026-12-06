@@ -74,8 +74,8 @@ int8_t sub_14093df10(struct s_14093df10_0 *a1, struct s_145426b00_2 *a2, struct 
         return 0;
     }
     v3 = a1->f0xc_8;
+    v4 = v3;
     if ((v3 & 0x10) == 0) {
-        v4 = v3;
         v5 = NULL;
     } else {
         v5 = (struct s_145426b00_1 *)sub_145426830(a2, a3->f0x1e8_64, a3->f0x1f0_16, 0);

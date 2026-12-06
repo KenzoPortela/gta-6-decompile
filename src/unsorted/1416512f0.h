@@ -36,9 +36,9 @@ struct s_14000c2f0_34;
 
 extern uint8_t g_147ec8424;
 
-uint64_t sub_1416512f0(struct s_1416512f0_0 *a1, struct s_1416512f0_1 *a2, float a3);
-uint128_t sub_1416518d0(struct s_1416518d0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint32_t a9);
-uint128_t sub_141652030(void *a1, void *a2, void *a3, float a4);
+void sub_1416512f0(struct s_1416512f0_0 *a1, struct s_1416512f0_1 *a2, float a3);
+void sub_1416518d0(struct s_1416518d0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint32_t a9);
+void sub_141652030(void *a1, void *a2, void *a3, float a4);
 int8_t sub_141652390(void *a1, void *a2, struct s_141652390_2 *a3, struct s_141652390_3 *a4);
 
 #ifdef __cplusplus

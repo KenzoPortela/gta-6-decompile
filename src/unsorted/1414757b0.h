@@ -94,8 +94,8 @@ struct s_1400016d0_33;
 
 void sub_1414757b0(void *a1, struct s_1414757b0_1 *a2);
 void sub_141475860(uint32_t a1);
-uint64_t sub_1414758e0(struct s_1414758e0_0 *a1);
-uint64_t sub_141475d20(struct s_141475d20_0 *a1);
+void sub_1414758e0(struct s_1414758e0_0 *a1);
+void sub_141475d20(struct s_141475d20_0 *a1);
 
 #ifdef __cplusplus
 }

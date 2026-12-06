@@ -14,7 +14,6 @@ struct class_1465f6d88;
 #define s_144f96310_1 class_1465f6d88
 struct class_1465f6d88;
 
-struct class_1465f6d88 *class_1465f6d88__ctor(struct class_1465f6d88 *self, struct s_144f96310_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -47,7 +47,7 @@ struct s_141c29600_0 *sub_141c29600(struct s_141c29600_0 *a1, struct s_14093e180
     if (v5 != v9 && v5->f0x0_32 == v1) {
         v10 = (struct s_141c29600_33 *)v5->f0x8_64;
         if (v10 != NULL) {
-            if ((uint8_t)VCALL(v10, 1)(v10, 0xb0220d24, v9, v4)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 1))(v10, 0xb0220d24, v9, v4)   != 0) {
                 a1->f0x3c_32 = v10->f0x290_32;
             }
         }

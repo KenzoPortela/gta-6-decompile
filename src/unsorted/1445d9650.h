@@ -89,7 +89,7 @@ void sub_1445d96c0(void *a1);
 uint64_t class_14663bde0__vf13(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4);
 uint64_t class_14663bde0__vf16(uint64_t a1, uint64_t a2);
 uint64_t class_14663bde0__vf17(uint64_t a1, uint64_t a2);
-void class_14663bde0__vf18(uint64_t a1, uint64_t a2, uint64_t a3);
+uint64_t class_14663bde0__vf18(uint64_t a1, uint64_t a2, uint64_t a3);
 int32_t sub_1445d9d90(void);
 int32_t class_146568d30__vf2(void);
 

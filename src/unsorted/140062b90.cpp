@@ -40,11 +40,10 @@ void sub_140062bf0(struct class_14633b850 *a1)
     }
     v2 = ((struct s_140052c00_37 *)(*(ptr_u *)v1));
     if (v2 != NULL) {
-        v3 = v2->f0x30_32;
-        v2->f0x30_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x30_32, 0xffffffff);
         if (v3 == 1) {
             sub_144e3f350(((struct s_140034e90_1 *)(v2)));
-            sub_144d9c130(((uint64_t)(v2)));
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 64);
         }
     }
     sub_140018ce0(v1);

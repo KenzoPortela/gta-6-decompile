@@ -42,15 +42,15 @@
 #include "unsorted/1455bc9f0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1411ce190(struct s_1411ce1a0_0 *a1)
+int8_t sub_1411ce190(struct s_1411ce1a0_0 *a1)
 {
-    sub_1411ce1a0(a1); return;
+    return sub_1411ce1a0(a1);
 }
 
-void sub_1411ce1a0(struct s_1411ce1a0_0 *a1)
+int8_t sub_1411ce1a0(struct s_1411ce1a0_0 *a1)
 {
     void *v1, *v8, *v9, *v19, *v23, *v24, *v25, *v29, *v30, *v31;
-    uint64_t v2, v4, v5, v6, v11, v22, v27;
+    uint64_t v2, v4, v5, v6, v11, v22, v27, v35;
     struct s_1411ce1a0_35 *v3, *v14;
     struct s_1411ce1a0_34 *v7, *v21, *v28;
     struct s_145003f30_0 *v10;
@@ -236,7 +236,7 @@ void sub_1411ce1a0(struct s_1411ce1a0_0 *a1)
         sub_1455db994();
     }
     sub_144fa7ab0(*(uint64_u *)v30);
-    sub_145003da0();
+    v35 = sub_145003da0();
     sub_14249d1a0(local_818, 0x1064448b);
-    return;
+    return v35;
 }

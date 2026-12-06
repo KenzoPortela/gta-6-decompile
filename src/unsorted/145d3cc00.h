@@ -14,15 +14,15 @@ extern uint8_t g_146ac9090[];
 extern uint8_t g_146ac90b0[];
 extern uint8_t g_146ac90d0[];
 
-void sub_145d3cc00(void);
-void sub_145d3cc10(void);
-void sub_145d3cc20(void);
-void sub_145d3cc30(void);
-void sub_145d3cc40(void);
-void sub_145d3cc50(void);
-void sub_145d3cc60(void);
-void sub_145d3cc70(void);
-void sub_145d3cc80(void);
+uint64_t sub_145d3cc00(void);
+uint64_t sub_145d3cc10(void);
+uint64_t sub_145d3cc20(void);
+uint64_t sub_145d3cc30(void);
+uint64_t sub_145d3cc40(void);
+uint64_t sub_145d3cc50(void);
+uint64_t sub_145d3cc60(void);
+uint64_t sub_145d3cc70(void);
+uint64_t sub_145d3cc80(void);
 
 #ifdef __cplusplus
 }

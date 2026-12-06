@@ -11,21 +11,19 @@
 #include "unsorted/145302dc0.h"
 #include "unsorted/1453c60b0.h"
 
-int32_t sub_142caa210(struct s_142caa210_0 *a1, struct s_145302dc0_1 *a2, struct s_142caa210_2 *a3)
+void sub_142caa210(struct s_142caa210_0 *a1, struct s_145302dc0_1 *a2, struct s_142caa210_2 *a3)
 {
-    uint32_t v1, v3, v5, v7;
-    bool v2;
+    uint32_t v1, v2, v3, v5;
     void *v4;
     struct s_142caa210_32 *v6;
 
-    v1 = a1->f0x0_32;
-    v2 = v1 == 0;
-    a1->f0x0_32 = v2 ? 1 : v1;
+    v1 = atomic_cas32((uint64_t)a1, 0, 1);
     if (-v1 != 0) {
-        return v2 ? 0 : (uint64_t)v1;
+        return;
     }
-    a1->f0xe4_32 = a1->f0x70_64 == (uint64_t)a2 ? a1->f0xe4_32 + 1 : 0;
-    sub_145302dc0((void *)a1 + 112, a2);
+    v2 = a1->f0x70_64 == (uint64_t)a2 ? a1->f0xe4_32 + 1 : 0;
+    a1->f0xe4_32 = v2;
+    sub_145302dc0((void *)a1 + 112, a2, (uint8_t)v2);
     v3 = a1->f0x60_32;
     *(uint128_t *)((void *)a1 + 16) = *(uint128_t *)a3;
     a1->f0x1d_64 = a3->f0xd_64;
@@ -52,7 +50,6 @@ int32_t sub_142caa210(struct s_142caa210_0 *a1, struct s_145302dc0_1 *a2, struct
             }
         }
     }
-    v7 = *(uint32_u *)&g_14abbef40;
-    a1->f0xe8_32 = v7;
-    return v7;
+    a1->f0xe8_32 = *(uint32_u *)&g_14abbef40;
+    return;
 }

@@ -167,7 +167,8 @@ void sub_144eea8f0(struct s_144eea8f0_0 *a1)
     uint32_t v1, v3, v5;
     struct s_144eea8f0_32 *v2;
     uint8_t v4;
-    float v6, v7;
+    float v6, v8;
+    bool v7, v9;
 
     v1 = a1->f0x1310_32;
     if (v1 != 0x1ffff) {
@@ -188,7 +189,8 @@ void sub_144eea8f0(struct s_144eea8f0_0 *a1)
     }
     v6 = a1->f0x1314_f32;
     if (v4 == 0) {
-        if (v6 == 0.0f) {
+        v7 = f32_unordered(v6, 0.0f);
+        if (!f32_lessgreater(v6, 0.0f) && !v7) {
             return;
         }
     }
@@ -196,9 +198,10 @@ void sub_144eea8f0(struct s_144eea8f0_0 *a1)
         a1->f0x1314_32 = 0;
         return;
     }
-    v7 = f32_max_x86(0.0f, v6 - *(float_u *)&g_14abbef4c);
-    a1->f0x1314_f32 = v7;
-    if (v7 != 0.0f) {
+    v8 = f32_max_x86(0.0f, v6 - *(float_u *)&g_14abbef4c);
+    v9 = f32_unordered(v8, 0.0f);
+    a1->f0x1314_f32 = v8;
+    if (f32_lessgreater(v8, 0.0f) || v9) {
         return;
     }
     a1->f0x1310_32 = 0x1ffff;

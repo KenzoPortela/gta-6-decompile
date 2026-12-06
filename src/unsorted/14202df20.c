@@ -60,14 +60,14 @@ void sub_14202df20(void)
     v10 = (struct s_14202df20_36 *)v2->f0x12a8_64;
     v11 = *(ptr_u *)(*(uint64_u *)&g_14876f790 + 40);
     v12 = (struct s_14202df20_42 *)v11->f0x8_64;
-    if ((v12->f0x10_16 & 0x1f80) != 2432) {
+    if ((uint16_t)((uint32_t)v12->f0x10_16 & 0x1f80) != 2432) {
         if ((uint16_t)(v12->f0x12_16 - 1) >= *(uint16_u *)&g_14a943ab8) goto L_b11;
         v10->f0x121a4_8 = 1;
         *(uint32_u *)local_18 = 0xffffffff;
         *(uint16_u *)&local_18[4] = 0xffff;
         v13 = (uint64_t)local_18;
     } else {
-        if ((uint16_t)(v12->f0x12_16 - 1) >= *(uint16_u *)&g_14a943ab8) goto L_b11;
+        if ((uint16_t)((uint32_t)v12->f0x12_16 - 1) >= *(uint16_u *)&g_14a943ab8) goto L_b11;
         *(uint16_u *)&local_18[4] = v11->f0x16_16;
         *(uint32_u *)local_18 = v11->f0x12_32;
         v10->f0x121a4_8 = 1;

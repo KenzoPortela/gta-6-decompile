@@ -1,9 +1,9 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/144695320.h"
-#include "unsorted/140a34c60.h"
+#include "unsorted/141120aa0.h"
 
-void sub_144695320(struct class_14665cbc0 *a1, uint8_t a2)
+void sub_144695320(struct s_144695320_0 *a1, uint8_t a2)
 {
     uint64_t v1;
 

@@ -3,12 +3,12 @@
 #include "unsorted/144896130.h"
 #include "unsorted/141cd7940.h"
 
-void sub_144896130(void)
+int32_t sub_144896130(void)
 {
-    sub_144896140(); return;
+    return sub_144896140();
 }
 
-void sub_144896140(void)
+int32_t sub_144896140(void)
 {
     CloseHandle(*(uint64_u *)&g_149fe5bc0);
     CloseHandle(*(uint64_u *)&g_149fe5bc8);
@@ -49,5 +49,5 @@ void sub_144896140(void)
     CloseHandle(*(uint64_u *)&g_149fe5ce0);
     CloseHandle(*(uint64_u *)&g_149fe5ce8);
     CloseHandle(*(uint64_u *)&g_149fe5cf0);
-    CloseHandle(*(uint64_u *)&g_149fe5cf8); return;
+    return CloseHandle(*(uint64_u *)&g_149fe5cf8);
 }

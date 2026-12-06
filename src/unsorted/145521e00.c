@@ -12,9 +12,9 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-uint64_t sub_145521e00(void)
+void sub_145521e00(void)
 {
-    uint64_t v1, v3, v6, v11, v13, v20, v22, v23, v24, v25;
+    uint64_t v1, v3, v6, v11, v13, v20, v22, v23, v24;
     uint32_t v2, v8, v10, v17, v18;
     void *v4, *v9, *v12, *v16, *v19;
     int32_t v5;
@@ -95,18 +95,17 @@ uint64_t sub_145521e00(void)
             v1 = *(uint16_u *)&g_14a9d7550;
         } while (v3 < v1);
     }
-    v22 = sub_141bd72c0(&g_14a9d6380);
+    sub_141bd72c0(&g_14a9d6380);
     if (*(uint16_u *)&g_14a9d7560 != 0) {
+        v22 = 0;
         v23 = 0;
-        v24 = 0;
         do {
-            v25 = *(uint64_u *)&g_14a9d7558;
-            local_44 = v23;
-            sub_141582160(&g_14a9d6380, v25 + v24, &local_44);
-            v22 = *(uint16_u *)&g_14a9d7560;
-            v23 = v23 + 1;
-            v24 = v24 + 48;
-        } while (v23 < v22);
+            v24 = *(uint64_u *)&g_14a9d7558;
+            local_44 = v22;
+            sub_141582160(&g_14a9d6380, v24 + v23, &local_44);
+            v22 = v22 + 1;
+            v23 = v23 + 48;
+        } while (v22 < *(uint16_u *)&g_14a9d7560);
     }
-    return v22;
+    return;
 }

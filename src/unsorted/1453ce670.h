@@ -17,7 +17,6 @@ _Static_assert(sizeof(struct s_1453ce670_32) == 29, "");
 
 struct class_146682670;
 
-void class_146682670__vf10(struct class_146682670 *self);
 
 #ifdef __cplusplus
 }

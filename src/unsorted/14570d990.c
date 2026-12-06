@@ -8,7 +8,7 @@
 void sub_14570d990(struct s_14570d990_0 *a1, struct s_140d8bf10_0 *a2, uint32_t a3)
 {
     uint32_t v1, v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = a1->f0x1bc_32;
     if (v1 == a1->f0x1b8_32) {
@@ -19,13 +19,14 @@ void sub_14570d990(struct s_14570d990_0 *a1, struct s_140d8bf10_0 *a2, uint32_t 
         return;
     }
     if (v1 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v1 << 3;
+        v4 = 0;
         for (;;) {
-            if (*(uint64_u *)((void *)a1 + v3 + 448) == v2) {
+            if (*(uint64_u *)((void *)a1 + v4 + 448) == v2) {
                 return;
             }
-            v3 = v3 + 8;
-            if ((uint64_t)v1 << 3 == v3) break;
+            v4 = v4 + 8;
+            if (v3 == v4) break;
         }
     }
     a1->f0x1bc_32 = v1 + 1;

@@ -9,10 +9,10 @@
 uint64_t sub_145f1c870(struct s_145f1c870_0 *a1, struct s_145f1c870_1 *a2)
 {
     uint32_t v1, v2;
-    void *v3, *v4;
+    void *v3, *v4, *v6;
     struct s_145f1c870_32 *v5;
-    uint64_t v6;
-    struct s_145f1c870_33 *v7;
+    uint64_t v7;
+    struct s_145f1c870_33 *v8;
 
     if (a1 == NULL) {
         return 0xffffffffffffffff;
@@ -31,13 +31,14 @@ uint64_t sub_145f1c870(struct s_145f1c870_0 *a1, struct s_145f1c870_1 *a2)
     if ((void *)v5 == a2) {
         return v2;
     }
+    v6 = (void *)a1 + 16;
     do {
-        v6 = *(uint64_u *)v4;
-        if (v6 == -1) {
+        v7 = *(uint64_u *)v4;
+        if (v7 == -1) {
             return 0xffffffffffffffff;
         }
-        v4 = (void *)a1 + 16 + v6 * 24;
-        v7 = *(ptr_u *)(v4 + 8);
-    } while ((void *)v7 != a2 || (v7->f0x1c_32 & v1) != v2);
-    return v6;
+        v4 = v6 + v7 * 24;
+        v8 = *(ptr_u *)(v4 + 8);
+    } while ((void *)v8 != a2 || (v8->f0x1c_32 & v1) != v2);
+    return v7;
 }

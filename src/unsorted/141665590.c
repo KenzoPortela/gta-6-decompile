@@ -42,7 +42,7 @@ void sub_141665590(struct s_141665590_0 *a1)
     return;
 }
 
-int32_t sub_141665670(struct s_141665670_0 *a1)
+void sub_141665670(struct s_141665670_0 *a1)
 {
     void *v1, *v4;
     uint32_t v2, v5;
@@ -101,5 +101,5 @@ int32_t sub_141665670(struct s_141665670_0 *a1)
     *(uint128_u *)((void *)a1 + 148) = 0;
     a1->f0xc4_16 = 257;
     a1->f0xc6_8 = 0;
-    return 0;
+    return;
 }

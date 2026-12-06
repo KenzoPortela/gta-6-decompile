@@ -9,12 +9,12 @@ uint128_t class_1466d3c90::vf12(void *a2, void *a3)
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31;
 
-    v1 = *(uint128_t *)(((char *)((void *)self)) + 192);
+    v1 = *(uint128_t *)((void *)self + 192);
     v2 = self->f0x84_32;
     v3 = self->f0x88_32;
     v4 = self->f0x98_32;
     v5 = self->f0xa8_32;
-    v6 = *(uint128_t *)(((char *)((void *)self)) + 176);
+    v6 = *(uint128_t *)((void *)self + 176);
     v7 = v_shuffle32x4(0, v1, 4, 1, 2, 3);
     v8 = v_shuffle32x4(v1, 0, 4, 1, 6, 7);
     v9 = self->f0x80_32;

@@ -20,7 +20,7 @@ int32_t sub_140acb490(struct s_140acb490_0 *a1, uint128_t a2)
     struct s_140acb490_32 *v3;
     struct s_140acb490_33 *v5;
     uint128_t v6, v7, v10, v12, v13, v14, v16, v17, v18;
-    float v8, v9, v11, v15, v19, v20, v21, v22, v23, v24;
+    float v8, v9, v11, v15, v19, v20, v21, v22, v23, v24, v25;
     uint128_t local_88;
 
     v1 = (struct s_140acb6d0_0 *)a1->f0x260_64;
@@ -57,14 +57,15 @@ int32_t sub_140acb490(struct s_140acb490_0 *a1, uint128_t a2)
                     v15 = as_f32((uint32_t)v_select32x4(v18, v17, v16));
                 }
                 v19 = v5->f0x68_f32;
-                v20 = as_f32((uint32_t)sub_144fe3410(a1->f0x260_64));
-                v21 = as_f32((uint32_t)a2) - v20;
-                v22 = f32_fma(-v19, v15, -0.0f);
-                v23 = as_f32((uint32_t)v_select32x4(insert128(a2, (uint32_t)-(int32_t)(v21 < v22), 0, 32), (uint128_t)as_u32(v22), (uint128_t)as_u32(f32_min_x86(v19 * v15, v21)))) + v20;
-                sub_140acb6d0(a1->f0x260_64, v23);
+                v20 = v19 * v15;
+                v21 = as_f32((uint32_t)sub_144fe3410(a1->f0x260_64));
+                v22 = as_f32((uint32_t)a2) - v21;
+                v23 = f32_fma(-v19, v15, -0.0f);
+                v24 = as_f32((uint32_t)v_select32x4(insert128(a2, (uint32_t)-(int32_t)(v22 < v23), 0, 32), (uint128_t)as_u32(v23), (uint128_t)as_u32(f32_min_x86(v20, v22)))) + v21;
+                sub_140acb6d0(a1->f0x260_64, v24);
                 sub_140acb6b0(*(uint32_u *)(a1->f0x10_64 + 156));
-                v24 = as_f32((uint32_t)a2) - v23;
-                return ((uint64_t)&local_88 & 0xffffffffffffff00) | (uint8_t)(1.1920929e-7f >= f32_max_x86(as_f32((uint32_t)(insert128(a2, as_u32(v24), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v24));
+                v25 = as_f32((uint32_t)a2) - v24;
+                return ((uint64_t)&local_88 & 0xffffffffffffff00) | (uint8_t)(1.1920929e-7f >= f32_max_x86(as_f32((uint32_t)(insert128(a2, as_u32(v25), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v25));
             }
         }
     }

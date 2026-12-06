@@ -10,7 +10,7 @@ int32_t sub_1452dd220(void *a1)
 {
     uint32_t v1;
     struct s_1404f3040_0 *v2;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v5;
 
     v1 = *(uint32_u *)&g_147134f0c;
     if (v1 != 0) {
@@ -18,6 +18,7 @@ int32_t sub_1452dd220(void *a1)
         v3 = (uint64_t)v1 - 1;
         for (;;) {
             v4 = sub_1404f3040(v2, a1);
+            v5 = v3 - 1;
             if ((uint8_t)v4 != 0) {
                 return v4;
             }
@@ -25,7 +26,7 @@ int32_t sub_1452dd220(void *a1)
                 return v4;
             }
             v2 = (void *)v2 + 16;
-            v3 = v3 - 1;
+            v3 = v5;
         }
     }
     return 0;

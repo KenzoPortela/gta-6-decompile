@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/145f284b0.h"
 
-uint128_t sub_145f284b0(void *a1, void *a2, void *a3)
+void sub_145f284b0(void *a1, void *a2, void *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
-        v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38;
+        v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37;
 
     v1 = *(uint128_t *)a2;
     v2 = *(uint128_t *)a1;
@@ -44,7 +44,6 @@ uint128_t sub_145f284b0(void *a1, void *a2, void *a3)
     v35 = v_fmul32x4(v34, v34);
     v36 = v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v35, v35), v33), v_fmuladd32x4(v34, v_fmuladd32x4(v34, v_fmuladd32x4(v34, v_fmuladd32x4(v34, u128(0x3b3bd74a3b3bd74a, 0x3b3bd74a3b3bd74a), u128(0xbc846e02bc846e02, 0xbc846e02bc846e02)), u128(0x3d2fc1fe3d2fc1fe, 0x3d2fc1fe3d2fc1fe)), u128(0xbd9a3174bd9a3174, 0xbd9a3174bd9a3174)), u128(0x3dda3d833dda3d83, 0x3dda3d833dda3d83)), v_fmuladd32x4(v_fmul32x4(v34, v33), v_fmuladd32x4(v34, v_fmuladd32x4(v34, u128(0xbe117fc7be117fc7, 0xbe117fc7be117fc7), u128(0x3e4cbbe53e4cbbe5, 0x3e4cbbe53e4cbbe5)), u128(0xbeaaaa6cbeaaaa6c, 0xbeaaaa6cbeaaaa6c)), v_fadd32x4(((v30 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3fc90fdb3fc90fdb, 0x3fc90fdb3fc90fdb)) & v32, v33)));
     v37 = v_select32x4(v_fcmp_oeq32x4(v26, v29), v_select32x4(v_fcmp_olt32x4(0, v27), u128(0x3fc90fdb3fc90fdb, 0x3fc90fdb3fc90fdb), u128(0xbfc90fdbbfc90fdb, 0xbfc90fdbbfc90fdb)), v_select32x4(v_fcmp_olt32x4(v26, v29), v_fadd32x4(v36, v_select32x4(v_fcmp_olt32x4(v27, 0), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb))), v36));
-    v38 = v_shuffle32x4(v_select32x4(v25, v37, (uint128_t)(uint64_t)v_fmul32x4(v18, u128(0xbfc90fdbbfc90fdb, 0xbfc90fdbbfc90fdb))), v37, 4, 1, 2, 3);
-    *(uint128_t *)a3 = v38;
-    return v38;
+    *(uint128_t *)a3 = v_shuffle32x4(v_select32x4(v25, v37, (uint128_t)(uint64_t)v_fmul32x4(v18, u128(0xbfc90fdbbfc90fdb, 0xbfc90fdbbfc90fdb))), v37, 4, 1, 2, 3);
+    return;
 }

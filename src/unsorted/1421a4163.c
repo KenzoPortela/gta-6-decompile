@@ -3,8 +3,8 @@
 #include "unsorted/1421a4163.h"
 #include "unsorted/1421a40c6.h"
 
-int32_t sub_1421a4163(struct _RTL_CRITICAL_SECTION *a1)
+void sub_1421a4163(struct _RTL_CRITICAL_SECTION *a1)
 {
     LeaveCriticalSection(a1);
-    return 0;
+    return;
 }

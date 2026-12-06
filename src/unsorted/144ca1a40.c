@@ -16,7 +16,7 @@ void sub_144ca1a40(struct s_144ca1a40_0 *a1)
     if (local_28 != 0) {
         sub_145227d00(v1, &local_20);
         v2 = (void *)local_20;
-        if ((uint32_t)VCALL(v2, 6)(v2)   - 2 <= 2) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   - 2 <= 2) {
             sub_145227d00(v1, &local_28);
             sub_141423660(local_28);
             a1->f0xc9_8 = 1;

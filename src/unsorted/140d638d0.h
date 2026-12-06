@@ -66,7 +66,7 @@ struct s_140d63ac0_0 *sub_140d63ac0(struct s_140d63ac0_0 *a1, uint64_t a2, uint6
 int32_t sub_140d63b30(struct s_140d63c20_0 *a1, struct s_140d78800_0 *a2, struct s_141453290_1 *a3, uint8_t a4);
 void sub_140d63c20(struct s_140d63c20_0 *a1, struct s_141453290_1 *a2, uint8_t a3, struct s_141453290_3 *a4);
 void sub_140d63d80(struct s_140d63d80_0 *a1, uint32_t a2, void *a3, uint128_t a4);
-void *sub_140d64000(struct s_140d64000_0 *a1, void *a2, void *a3);
+void sub_140d64000(struct s_140d64000_0 *a1, void *a2, void *a3);
 void sub_140d64050(struct s_140d64050_0 *a1, uint8_t a2, void *a3, uint128_t a4, uint8_t a5);
 void sub_140d64200(struct s_140d64200_0 *a1, struct s_140d64200_1 *a2, uint8_t a3);
 

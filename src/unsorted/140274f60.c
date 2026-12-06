@@ -7,21 +7,19 @@
 #include "unsorted/14532beb0.h"
 #include "unsorted/1453c6260.h"
 
-uint64_t sub_140274f60(struct s_140274f60_0 *a1, uint8_t a2)
+void sub_140274f60(struct s_140274f60_0 *a1, uint8_t a2)
 {
     struct s_140274f60_32 *v1;
-    uint8_t v2;
 
     v1 = (struct s_140274f60_32 *)a1->f0x108_64;
     if (v1->f0x88_64 != 0) {
-        v2 = v1->f0x9c_8 & 1;
-        if (v2 != 0) {
-            return ((uint64_t)v1 & 0xffffffffffffff00) | v2;
+        if ((v1->f0x9c_8 & 1) != 0) {
+            return;
         }
     }
     sub_14532d530();
     sub_140274fb0(a1->f0x108_64, a2);
-    return sub_14532d4c0();
+    sub_14532d4c0(); return;
 }
 
 void sub_140274fb0(struct s_140274fb0_0 *a1, uint8_t a2)

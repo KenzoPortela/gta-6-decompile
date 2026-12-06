@@ -3,7 +3,7 @@
 #include "unsorted/14439aef0.h"
 #include "unsorted/140299fc0.h"
 
-uint128_t sub_14439aef0(void *a1, struct s_14439aef0_1 *a2)
+void sub_14439aef0(void *a1, struct s_14439aef0_1 *a2)
 {
     uint128_t v1, v2, v4, v5, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v18, v19;
     void *v3, *v6, *v17;
@@ -31,5 +31,5 @@ uint128_t sub_14439aef0(void *a1, struct s_14439aef0_1 *a2)
     *(uint128_t *)v3 = v_fmuladd32x4(v7, v_shuffle32x4(v9, v9, 0, 0, 0, 0), v_fmuladd32x4(v4, v_shuffle32x4(v13, v13, 0, 0, 0, 0), v_fmul32x4(v1, v_shuffle32x4(v12, v12, 0, 0, 0, 0))));
     *(uint128_t *)v6 = v_fmuladd32x4(v7, v_shuffle32x4(v10, v10, 0, 0, 0, 0), v_fmuladd32x4(v4, v_shuffle32x4(v15, v15, 0, 0, 0, 0), v_fmul32x4(v1, v_shuffle32x4(v14, v14, 0, 0, 0, 0))));
     *(uint128_t *)v17 = v_fmuladd32x4(v7, v_shuffle32x4(v11, v11, 0, 0, 0, 0), v_fmuladd32x4(v4, v_shuffle32x4(v19, v19, 0, 0, 0, 0), v18));
-    return v7;
+    return;
 }

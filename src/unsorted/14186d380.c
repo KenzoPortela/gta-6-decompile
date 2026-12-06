@@ -218,14 +218,11 @@ void sub_14186d580(struct s_14186d580_0 *a1)
     return;
 }
 
-uint128_t sub_14186d7f0(struct s_14186d7f0_0 *a1, struct s_1401bd1f0_0 *a2)
+void sub_14186d7f0(struct s_14186d7f0_0 *a1, struct s_1401bd1f0_0 *a2)
 {
-    uint128_t v1;
-
     if ((int8_t)a1->f0xd7_8 < 0) {
-        v1 = *(uint128_u *)&a1->f0xc8_64;
-        *(uint128_u *)a2 = v1;
-        return v1;
+        *(uint128_u *)a2 = *(uint128_u *)&a1->f0xc8_64;
+        return;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_1401bd1f0)(a2, a1->f0xc8_64, a1->f0xd0_16);
+    sub_1401bd1f0(a2, a1->f0xc8_64, a1->f0xd0_16); return;
 }

@@ -3,9 +3,9 @@
 #include "unsorted/1407d32d0.h"
 #include "unsorted/142ef0b90.h"
 
-void class_1463ae7f0::vf2()
+int8_t class_1463ae7f0::vf2()
 {
-    sub_1407d32e0(this->f0x8_32, this->f0xc_32); return;
+    return sub_1407d32e0(this->f0x8_32, this->f0xc_32);
 }
 
 int8_t sub_1407d32e0(uint32_t a1, uint32_t a2)

@@ -6,33 +6,34 @@
 #include "unsorted/1450cb0e0.h"
 #include "unsorted/14546b690.h"
 
-struct s_145742ac0_1 *sub_145742ac0(struct s_145742ac0_0 *a1, struct s_145742ac0_1 *a2)
+void sub_145742ac0(struct s_145742ac0_0 *a1, struct s_145742ac0_1 *a2)
 {
-    uint64_t v1;
-    void *v2, *v3, *v5;
-    v256_t v4;
-    struct s_1450cb0e0_0 *v6;
+    void *v1, *v3, *v4, *v6;
+    uint64_t v2;
+    v256_t v5;
+    struct s_1450cb0e0_0 *v7;
 
-    v1 = a1->f0x4_32 - 1;
-    v2 = (void *)a1 + v1 * 112;
-    v3 = v2 + 16;
-    if (v3 != a2) {
-        v4 = *(v256_u *)v3;
-        *(v256_u *)((void *)a2 + 16) = *(v256_u *)(v2 + 32);
-        *(v256_u *)a2 = v4;
-        sub_14546b690((void *)a2 + 48, *(uint64_u *)(v2 + 64));
-        a2->f0x38_64 = *(uint64_u *)(v2 + 72);
-        a2->f0x40_32 = *(uint32_u *)(v2 + 80);
-        a2->f0x64_16 = *(uint16_u *)(v2 + 116);
-        *(v256_u *)((void *)a2 + 68) = *(v256_u *)(v2 + 84);
-        v1 = a1->f0x4_32 - 1;
+    v1 = (void *)a1 + 16;
+    v2 = a1->f0x4_32 - 1;
+    v3 = (void *)a1 + v2 * 112;
+    v4 = v3 + 16;
+    if (v4 != a2) {
+        v5 = *(v256_u *)v4;
+        *(v256_u *)((void *)a2 + 16) = *(v256_u *)(v3 + 32);
+        *(v256_u *)a2 = v5;
+        sub_14546b690((void *)a2 + 48, *(uint64_u *)(v3 + 64));
+        a2->f0x38_64 = *(uint64_u *)(v3 + 72);
+        a2->f0x40_32 = *(uint32_u *)(v3 + 80);
+        a2->f0x64_16 = *(uint16_u *)(v3 + 116);
+        *(v256_u *)((void *)a2 + 68) = *(v256_u *)(v3 + 84);
+        v2 = a1->f0x4_32 - 1;
     }
-    a1->f0x4_32 = v1;
-    v5 = (void *)a1 + 16 + v1 * 112 + 48;
-    v6 = *(ptr_u *)v5;
-    if (v6 != NULL) {
-        sub_1450cb0e0(v6, v5);
+    a1->f0x4_32 = v2;
+    v6 = v1 + v2 * 112 + 48;
+    v7 = *(ptr_u *)v6;
+    if (v7 != NULL) {
+        sub_1450cb0e0(v7, v6);
     }
-    *(uint64_u *)v5 = 0;
-    return a2;
+    *(uint64_u *)v6 = 0;
+    return;
 }

@@ -72,7 +72,7 @@ _Static_assert(sizeof(struct s_14549a9a0_0) == 237, "");
 
 struct s_14549a9a0_0;
 
-int32_t sub_145499d40(void);
+void sub_145499d40(void);
 uint64_t sub_14549a9a0(struct s_14549a9a0_0 *a1);
 void sub_14549b010(void);
 

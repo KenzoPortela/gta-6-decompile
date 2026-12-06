@@ -94,7 +94,7 @@ int32_t sub_143205e70(struct s_143205e70_0 *a1, uint32_t a2)
                     local_ca8 = *(uint128_t *)v11;
                     sub_144dc3790(&local_ca8, local_cd8);
                     sub_144fb81a0(sub_144ecfea0(v3), &local_c78, 1);
-                    ((void (*)(FD_ANYARGS))sub_144ecfe30)(v3,   &v20);
+                    sub_144ecfe30(v3,   &v20);
                     v21 = (uint32_t)v20;
                     v22 = *(uint128_t *)local_738;
                     v23 = v_fmuladd32x4(v_shuffle32x4(v21, v21, 0, 0, 0, 0), local_c78, *(uint128_u *)local_cd8);

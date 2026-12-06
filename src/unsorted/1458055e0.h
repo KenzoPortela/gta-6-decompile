@@ -6,7 +6,7 @@ extern "C" {
 
 struct s_1419fdd40_0;
 
-void sub_1458055e0(struct s_1419fdd40_0 *a1, void *a2);
+int32_t sub_1458055e0(struct s_1419fdd40_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

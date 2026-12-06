@@ -80,7 +80,7 @@ void sub_1449789a0(void *a1, int64_t a2, uint64_t a3, void *a4)
                     v22 = VTCALL(v21, 21)(v12, v13, a3, v15);
                     v23 = (struct s_1449789a0_35 *)v7->f0x8_64;
                     local_4c = v22;
-                    v11 = (uint32_t)v22 < (uint32_t)VCALL(v23, 21)(v23);
+                    v11 = (uint32_t)v22 < ((uint32_t (*)(FD_ANYARGS))VCALL(v23, 21))(v23);
                 }
             }
         L_b20:
@@ -137,7 +137,7 @@ void sub_1449789a0(void *a1, int64_t a2, uint64_t a3, void *a4)
             } else if (v32 == 2) {
                 v39 = VCALL(v30, 21)(v30, v32, v31, v33);
                 v40 = (struct s_1449789a0_39 *)v24->f0x8_64;
-                if ((uint32_t)v39 < (uint32_t)VCALL(v40, 21)(v40)) {
+                if ((uint32_t)v39 < ((uint32_t (*)(FD_ANYARGS))VCALL(v40, 21))(v40)) {
                     v27 = *(ptr_u *)v26;
                     goto continue_b44;
                 }

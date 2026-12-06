@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/144a540a0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/1401ff730.h"
 #include "unsorted/1404c8fd0.h"
 
@@ -24,7 +24,7 @@ int8_t sub_144a540a0(struct s_144a540a0_0 *a1, void *a2, void *a3, uint8_t a4)
         if (v2 == NULL) {
             return 0;
         }
-        if ((uint8_t)VCALL(v2, 3)(v2)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2)   == 0) {
             return 0;
         }
         v3 = (struct s_144a540a0_33 *)a1->f0x160_64;

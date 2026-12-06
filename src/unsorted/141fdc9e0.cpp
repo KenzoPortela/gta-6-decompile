@@ -15,5 +15,5 @@ uint64_t class_14637cc70::vf37(void *a2)
     if (v1 == NULL) {
         return 0;
     }
-    return ((uint64_t)(sub_1454aa3e0(v1->f0x2c_32)));
+    return sub_1454aa3e0(v1->f0x2c_32);
 }

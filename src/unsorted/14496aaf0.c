@@ -4,12 +4,12 @@
 #include "unsorted/1400065c0.h"
 #include "unsorted/1401175d0.h"
 
-uint64_t sub_14496aaf0(void *a1, uint64_t a2)
+uint64_t sub_14496aaf0(void *a1)
 {
-    return VCALL(a1, 44)(a1, a2);
+    return VCALL(a1, 44)(a1);
 }
 
-void sub_14496ab00(struct s_14496ab00_0 *a1)
+int32_t sub_14496ab00(struct s_14496ab00_0 *a1)
 {
     struct s_14496ab00_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -31,5 +31,5 @@ void sub_14496ab00(struct s_14496ab00_0 *a1)
     }
     v6 = sub_14496aaf0(v3->f0x10_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint32_t)v6;
-    return;
+    return v6;
 }

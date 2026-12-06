@@ -14,7 +14,7 @@
 #include "unsorted/1452dfd90.h"
 #include "unsorted/145302dc0.h"
 
-uint64_t sub_142837b90(struct s_142837b90_0 *a1, uint8_t a2, uint8_t a3, struct s_142837b90_3 *a4, uint64_t a5)
+void sub_142837b90(struct s_142837b90_0 *a1, uint8_t a2, uint8_t a3, struct s_142837b90_3 *a4, uint64_t a5)
 {
     struct s_142837b90_33 *v1;
     struct s_1452dfd90_0 *v2;
@@ -61,8 +61,8 @@ uint64_t sub_142837b90(struct s_142837b90_0 *a1, uint8_t a2, uint8_t a3, struct 
             }
         }
         if (a1->f0x699_8 == 1) {
-            return sub_142837850(a1);
+            sub_142837850(a1); return;
         }
     }
-    return sub_1428378d0(a1);
+    sub_1428378d0(a1); return;
 }

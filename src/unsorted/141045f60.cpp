@@ -30,7 +30,7 @@ int32_t class_1465176b0::vf20()
     if ((this->f0xd0_32 & 0x1fc0000) != 0x40000) {
         return v1;
     }
-    if ((uint8_t)sub_141046050(((struct s_1401774e0_36 *)(this))) == 0) {
+    if ((uint8_t)sub_141046050(this) == 0) {
         return v1;
     }
     v2 = (struct s_141045f60_32 *)this->f0x10_64;
@@ -51,8 +51,8 @@ int32_t class_1465176b0::vf20()
         *(uint128_t *)local_78 = v6;
         v5 = NULL;
     }
-    sub_141b12a80(((struct s_1403315c0_1 *)(local_58)), 8, v5, 0.0f, ((uint64_t)(local_78)));
-    if ((uint8_t)sub_140332520(v2, ((struct s_1403315c0_1 *)(local_58))) != 0) {
+    sub_141b12a80(local_58, 8, v5, 0.0f, local_78);
+    if ((uint8_t)sub_140332520(v2, local_58) != 0) {
         v7 = (struct s_141045f60_33 *)sub_144e371c0(v2->f0x9c_32);
         if (v7 != NULL) {
             v7->f0x62_8 = 1;

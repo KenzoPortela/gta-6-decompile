@@ -13,10 +13,10 @@ void class_146709230::vf40(uint64_t a2, uint32_t a3)
     uint64_t local_18;
 
     if (a3 == 1) {
-        sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_18);
+        sub_145227d00((void *)this + 80, &local_18);
         v1 = (struct s_14065de60_0 *)local_18;
         if (v1 != NULL) {
-            v2 = (uint8_t)sub_14186adf0(((struct class_1466851e0 *)(v1)));
+            v2 = (uint8_t)sub_14186adf0(v1);
             this->f0x98_8 = v2;
             if (v2 != 0) {
                 sub_14065de60(v1, this); return;

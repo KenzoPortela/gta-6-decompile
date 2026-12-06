@@ -11,7 +11,7 @@ extern "C" {
 #define s_1453744f0_1 s_144cd6540_1
 #define s_1453749e0_0 s_14504e820_0
 #define s_1453744f0_34 s_140001830_35
-#define s_1453744f0_37 s_140003ab0_36
+#define s_1453744f0_37 s_140001140_32
 #define s_1453749e0_33 s_1417a2ca0_33
 #define s_1453749e0_34 s_140001830_35
 
@@ -46,7 +46,7 @@ struct s_1406b1d50_2;
 
 extern const uint8_t g_146723ac0[];
 
-uint64_t sub_1453744f0(void *a1, struct s_1453744f0_1 *a2, struct s_1453744f0_2 *a3, uint64_t a4);
+void sub_1453744f0(void *a1, struct s_1453744f0_1 *a2, struct s_1453744f0_2 *a3, uint64_t a4);
 void sub_145374930(void *a1, uint32_t a2, struct s_1453749c0_0 *a3, uint8_t a4, uint64_t a5);
 void sub_1453749c0(struct s_1453749c0_0 *a1);
 void sub_1453749e0(struct s_1453749e0_0 *a1, struct s_1453749e0_1 *a2, uint8_t a3, uint64_t a4);

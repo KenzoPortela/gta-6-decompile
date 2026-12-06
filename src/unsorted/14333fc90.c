@@ -39,10 +39,10 @@ void sub_14333fc90(struct s_14333fed0_0 *a1, uint8_t a2)
             v9 = (struct s_14333fc90_34 *)sub_145310cd0(*(uint64_u *)(v8 + 8));
             v10 = (void *)v9->f0xe0_64;
             if (v10 != NULL) {
-                if ((uint8_t)VCALL(v10, 2)(v10, v6, v7)   == 0) goto continue_b11;
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 2))(v10, v6, v7)   == 0) goto continue_b11;
                 v11 = (void *)v9->f0xe0_64;
                 if (v11 != NULL) {
-                    if ((uint8_t)VCALL(v11, 2)(v11)   == 0) goto continue_b11;
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 2))(v11)   == 0) goto continue_b11;
                 }
             }
             if ((uint8_t)sub_14333fdc0(v9) != 0) goto continue_b11;

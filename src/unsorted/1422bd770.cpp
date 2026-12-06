@@ -8,5 +8,5 @@
 void class_14619e180::vf6()
 {
     this->sub_1422be930();
-    sub_142a53bd0(((struct s_141b151d0_0 *)(this->f0x18_64))); return;
+    sub_142a53bd0(this->f0x18_64); return;
 }

@@ -12,18 +12,19 @@ void sub_143158910(uint8_t a1)
     struct s_143158910_32 *v1;
     uint32_t v2;
     void *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     sub_1400fd6e0(&g_148003018);
     v1 = *(ptr_u *)&g_14a9ecac8;
     v2 = v1->f0x1c_32;
     if (v2 != 0) {
         v3 = (void *)v1->f0x20_64;
-        v4 = 0;
+        v4 = (uint64_t)v2 << 3;
+        v5 = 0;
         do {
-            sub_143149b50(*(uint64_u *)(v3 + v4), a1);
-            v4 = v4 + 8;
-        } while ((uint64_t)v2 << 3 != v4);
+            sub_143149b50(*(uint64_u *)(v3 + v5), a1);
+            v5 = v5 + 8;
+        } while (v4 != v5);
     }
     sub_140522430(&g_148003018); return;
 }

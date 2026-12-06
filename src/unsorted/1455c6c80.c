@@ -5,7 +5,7 @@
 #include "unsorted/140fcfca0.h"
 #include "unsorted/143dddad0.h"
 
-uint128_t sub_1455c6c80(struct s_1455c6c80_0 *a1)
+void sub_1455c6c80(struct s_1455c6c80_0 *a1)
 {
     struct s_1455c6c80_32 *v1, *v3;
     struct s_1455c6c80_33 *v2;
@@ -15,7 +15,7 @@ uint128_t sub_1455c6c80(struct s_1455c6c80_0 *a1)
     v1 = (struct s_1455c6c80_32 *)a1->f0xb8_64;
     if (v1 == NULL) {
         *(uint128_u *)((void *)a1 + 176) = 0;
-        return 0;
+        return;
     }
     do {
         v2 = *(ptr_u *)&g_1498c41d8;
@@ -26,9 +26,8 @@ uint128_t sub_1455c6c80(struct s_1455c6c80_0 *a1)
         v6 = v2->f0x10_64;
         for (;;) {
             v1->f0x0_32 = (uint32_t)v6 & 0x1ffff;
-            v7 = v2->f0x10_64;
+            v7 = atomic_cas64((uint64_t)&v2->f0x10_64, v6, ((v6 & 0xfffffffc00000000) | 0x3fffe0000) + (((v6 + 0x3fffe0000) & 0x3fffe0000) | v5) + 0x20000);
             v8 = v6 == v7;
-            v2->f0x10_64 = v8 ? ((v6 & 0xfffffffc00000000) | 0x3fffe0000) + (((v6 + 0x3fffe0000) & 0x3fffe0000) | v5) + 0x20000 : v7;
             if (v6 != v7) {
                 v6 = v8 ? v6 : v7;
             } else {
@@ -38,5 +37,5 @@ uint128_t sub_1455c6c80(struct s_1455c6c80_0 *a1)
         v1 = v3;
     } while (v1 != NULL);
     *(uint128_u *)((void *)a1 + 176) = 0;
-    return 0;
+    return;
 }

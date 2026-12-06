@@ -29,10 +29,10 @@ void sub_14089ff30(void)
 
 void sub_14089ff50(void)
 {
-    if (__builtin_expect(!!(*(uint8_t *)&g_147c260e0 == 1 && *(uint8_t *)&g_147c261d5 == 1), 0)) {
+    if (*(uint8_t *)&g_147c260e0 == 1 && *(uint8_t *)&g_147c261d5 == 1) {
         sub_145406e70(&g_147c260e0, 0);
     }
-    if (__builtin_expect(!!(*(uint8_t *)&g_147c262b0 == 1 && *(uint8_t *)&g_147c263a5 == 1), 0)) {
+    if (*(uint8_t *)&g_147c262b0 == 1 && *(uint8_t *)&g_147c263a5 == 1) {
         sub_145406e70(&g_147c262b0, 1); return;
     }
     return;

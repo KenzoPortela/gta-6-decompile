@@ -19,9 +19,9 @@ int32_t sub_141f68ed0(struct s_141f68ed0_0 *a1)
     float v4, v5, v6, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17;
 
     if (*(uint8_t *)&g_149a62df8 == 1) {
-        v1 = ((int32_t (*)(FD_ANYARGS))sub_144e747b0)(  &xmm0);
+        v1 = sub_144e747b0(  &xmm0);
         if ((uint32_t)v1 == 2 && a1->f0x0_32 != 1) {
-            ((uint64_t (*)(FD_ANYARGS))sub_1422595a0)(a1, 1,   &xmm0);
+            sub_1422595a0(a1, 1,   &xmm0);
         }
     }
     v2 = a1->f0x0_32;

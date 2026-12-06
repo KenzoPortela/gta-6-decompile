@@ -39,8 +39,8 @@ struct s_14192c4f0_32 {
     union { uint32_t f0x144_32; float f0x144_f32; };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14192c4f0_32) == 328, "");
-#define s_14192bda0_3 class_14665ade0
-#define s_14192c0c0_3 class_14665ade0
+#define s_14192bda0_3 class_1463fa7c0
+#define s_14192c0c0_3 class_1463fa7c0
 
 struct class_1463fa7c0;
 struct s_1400016d0_33;

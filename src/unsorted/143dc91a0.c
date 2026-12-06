@@ -7,7 +7,7 @@
 #include "unsorted/143dc7ec0.h"
 #include "unsorted/1457d1ec0.h"
 
-int8_t sub_143dc91a0(struct s_143dc91a0_0 *a1, uint32_t a2)
+int8_t sub_143dc91a0(struct class_1465470a0 *a1, uint32_t a2)
 {
     struct s_1457d1ec0_0 *v1;
     int64_t v2;

@@ -9,7 +9,7 @@ void sub_145332100(void)
     struct s_145332100_32 *v1;
     int32_t v2;
     uint32_t v3, v4;
-    void *v5, *v6, *v7;
+    void *v5, *v6, *v7, *v8;
 
     if (*(uint64_u *)&g_147bdf720 == 0) {
         return;
@@ -29,13 +29,14 @@ void sub_145332100(void)
             v2 = v2 - 1;
         }
         v6 = (void *)v1 + (~v4 & 1) * 48;
+        v7 = v6 + 24;
         if (*(uint16_u *)(v6 + 60) > 64) {
-            sub_145296600(v6 + 24);
+            sub_145296600(v7);
             v2 = v2 - 1;
         }
         if (v1->f0x104_16 > 64) {
-            v7 = (void *)v1 + 224;
-            sub_145296600(v7);
+            v8 = (void *)v1 + 224;
+            sub_145296600(v8);
             v2 = v2 - 1;
         }
         v1 = *(ptr_u *)(*(uint64_u *)&g_147bdf728 + 480);

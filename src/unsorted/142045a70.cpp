@@ -32,16 +32,16 @@ uint64_t class_1464fa310::vf4(struct s_14004dc20_0 *a2)
     }
     v4 = (struct s_142045a70_33 *)v3->f0x18_64;
     if (v4 == NULL) {
-        v5 = as_f32((uint32_t)sub_1424e5ad0(((struct s_1424e5910_0 *)(((char *)((void *)v3)) + 16))));
+        v5 = as_f32((uint32_t)sub_1424e5ad0((void *)v3 + 16));
         v6 = v1->f0x9c_32;
     } else {
-        ((__regs_t (*)(FD_ANYARGS))sub_1453816e0)(v3->f0x8c_f32 * v4->f0x9c_f32,   &v7);
+        sub_1453816e0(v3->f0x8c_f32 * v4->f0x9c_f32,   &v7);
         v5 = as_f32((uint32_t)v7);
         v6 = v2;
     }
     v8 = v5 * this->f0x14_f32;
     v9 = v8 * v8;
-    sub_144e40a00(((struct class_14653e240 *)(sub_1450bb780(v6))), &local_38);
+    sub_144e40a00(sub_1450bb780(v6), &local_38);
     v10 = local_38;
     v11 = v_fmul32x4(v10, v10);
     v12 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7)));

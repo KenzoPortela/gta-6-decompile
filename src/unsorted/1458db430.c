@@ -27,7 +27,7 @@ __regs_t sub_1458db450(struct s_1458db450_0 *a1, uint32_t a2)
     if (a2 == 0) {
         v1 = (struct s_141bf2070_0 *)sub_1412b3d10(a1->f0x9c_32);
     } else {
-        v1 = (struct s_141bf2070_0 *)((void * (*)(FD_ANYARGS))sub_141c75100)(*(uint64_u *)&g_14ab56e30, a1,   &xmm0);
+        v1 = (struct s_141bf2070_0 *)sub_141c75100(*(uint64_u *)&g_14ab56e30, a1,   &xmm0);
     }
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   xmm0);

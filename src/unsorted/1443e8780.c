@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1443e8780.h"
 #include "unsorted/1400b28f0.h"
-#include "unsorted/140a45890.h"
+#include "unsorted/1401d85a0.h"
 #include "unsorted/140d2bd10.h"
 #include "unsorted/1420de200.h"
 
@@ -21,7 +21,10 @@ int8_t sub_1443e8780(struct s_1443e8780_0 *a1, struct s_1443e8780_1 *a2)
     if ((~v1->f0x348_32 & a1->f0x14_32) != 0 || (~v1->f0x34c_32 & a1->f0x18_32) != 0 || (~v1->f0x350_32 & a1->f0x1c_32) != 0) {
         return 0;
     }
-    if ((~v1->f0x354_32 & a1->f0x20_32) != 0 || (~v1->f0x358_32 & a1->f0x24_32) != 0 || (~v1->f0x35c_32 & a1->f0x28_32) != 0 || (~v1->f0x360_32 & a1->f0x2c_32) != 0 || (~v1->f0x364_32 & a1->f0x30_32) != 0 || (~v1->f0x368_32 & a1->f0x34_32) != 0) {
+    if ((~v1->f0x354_32 & a1->f0x20_32) != 0 || (~v1->f0x358_32 & a1->f0x24_32) != 0 || (~v1->f0x35c_32 & a1->f0x28_32) != 0 || (~v1->f0x360_32 & a1->f0x2c_32) != 0) {
+        return 0;
+    }
+    if ((~v1->f0x364_32 & a1->f0x30_32) != 0 || (~v1->f0x368_32 & a1->f0x34_32) != 0) {
         return 0;
     }
     v2 = sub_140d2bd10(a2, a1->f0x38_32);

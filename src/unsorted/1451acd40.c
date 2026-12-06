@@ -30,7 +30,9 @@ int8_t sub_1451acd90(int32_t a1, uint32_t a2, uint64_t a3)
 
     if (a1 < 1) {
         v1 = 0;
-    } else if (a2 > 11 || (uint32_t)(a3 - 1970) > 529) {
+    } else if (a2 > 11) {
+        v1 = 0;
+    } else if ((uint32_t)(a3 - 1970) > 529) {
         v1 = 0;
     } else {
         v2 = sub_1451acdd0(a2, (uint32_t)a3);

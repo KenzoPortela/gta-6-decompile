@@ -35,11 +35,13 @@ void sub_140b89670(struct class_146342a00 *a1, float a2, float a3)
         if (v2 != 0x1ffff) {
             v3 = *(ptr_u *)&g_14abb6918;
             v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v2 & 0x1ffff) << 2));
-            if ((~v4 & v3->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v2 & 0xfffe0000) && v3->f0x0_64 != 0) {
-                v5 = *(float_u *)&g_14abbef4c;
-                v6 = sub_140b89800(v2, v1);
-                v7 = exp2f(v5 * -8.0f);
-                sub_140b89910((void *)a1 + 792, a1->f0x31c_32, insert128(v6, as_u32(f32_fma(as_f32((uint32_t)v7), as_f32((uint32_t)v6) - a2, a2)), 0, 32));
+            if ((~v4 & v3->f0x30_32) == 0) {
+                if ((v4 & 0x7fe0000) == (v2 & 0xfffe0000) && v3->f0x0_64 != 0) {
+                    v5 = *(float_u *)&g_14abbef4c;
+                    v6 = sub_140b89800(v2, v1);
+                    v7 = exp2f(v5 * -8.0f);
+                    sub_140b89910((void *)a1 + 792, a1->f0x31c_32, insert128(v6, as_u32(f32_fma(as_f32((uint32_t)v7), as_f32((uint32_t)v6) - a2, a2)), 0, 32));
+                }
             }
         }
     }
@@ -53,11 +55,13 @@ void sub_140b89670(struct class_146342a00 *a1, float a2, float a3)
     }
     v10 = *(ptr_u *)&g_14abb6918;
     v11 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)(v9 & 0x1ffff) << 2));
-    if ((~v11 & v10->f0x30_32) == 0 && (v11 & 0x7fe0000) == (v9 & 0xfffe0000) && v10->f0x0_64 != 0) {
-        v12 = *(float_u *)&g_14abbef4c;
-        v13 = sub_140b89800(v9, v8);
-        v14 = exp2f(v12 * -8.0f);
-        sub_140b89910((void *)a1 + 800, a1->f0x324_32, insert128(v13, as_u32(f32_fma(as_f32((uint32_t)v14), as_f32((uint32_t)v13) - a3, a3)), 0, 32)); return;
+    if ((~v11 & v10->f0x30_32) == 0) {
+        if ((v11 & 0x7fe0000) == (v9 & 0xfffe0000) && v10->f0x0_64 != 0) {
+            v12 = *(float_u *)&g_14abbef4c;
+            v13 = sub_140b89800(v9, v8);
+            v14 = exp2f(v12 * -8.0f);
+            sub_140b89910((void *)a1 + 800, a1->f0x324_32, insert128(v13, as_u32(f32_fma(as_f32((uint32_t)v14), as_f32((uint32_t)v13) - a3, a3)), 0, 32)); return;
+        }
     }
     return;
 }

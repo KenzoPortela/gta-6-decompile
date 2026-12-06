@@ -54,7 +54,7 @@ void sub_141fab100(uint32_t a1)
                 *(uint64_u *)v25 = 0;
                 *(uint64_u *)v23 = v26;
                 if (v24 != 0) {
-                    sub_144d9c130(v24);
+                    sub_144d9c130(v24, 4);
                 }
             }
             v2 = *(ptr_u *)&g_1478a9990;
@@ -85,7 +85,7 @@ void sub_141fab100(uint32_t a1)
                 *(uint64_u *)v35 = 0;
                 *(uint64_u *)v33 = v36;
                 if (v34 != 0) {
-                    sub_144d9c130(v34);
+                    sub_144d9c130(v34, 4);
                     v2 = *(ptr_u *)&g_1478a9990;
                 }
             }
@@ -101,7 +101,7 @@ void sub_141fab100(uint32_t a1)
     *(uint8_t *)(v37 + v38) = 128;
     v39 = *(uint64_u *)(v38 + v37 * 24 + 32);
     if (v39 != 0) {
-        sub_144d9c130(v39);
+        sub_144d9c130(v39, 4);
     }
     *(uint32_u *)&g_1478a998c = *(uint32_u *)&g_1478a998c - 1;
     return;

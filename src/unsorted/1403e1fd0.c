@@ -3,9 +3,9 @@
 #include "unsorted/1403e1fd0.h"
 #include "unsorted/140095400.h"
 
-void sub_1403e1fd0(struct s_1403e1fd0_0 *a1)
+uint64_t sub_1403e1fd0(struct s_1403e1fd0_0 *a1)
 {
-    sub_1403e1fe0(a1->f0x0_64, a1->f0x8_64); return;
+    return sub_1403e1fe0(a1->f0x0_64, a1->f0x8_64);
 }
 
 void *sub_1403e1fe0(void *a1, void *a2)

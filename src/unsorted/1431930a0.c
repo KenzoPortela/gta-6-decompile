@@ -8,7 +8,7 @@
 #include "unsorted/1431d2ad0.h"
 #include "unsorted/144e6d7e0.h"
 
-void sub_1431930a0(struct s_1431930a0_0 *a1, uint32_t a2, uint8_t a3, uint16_t a4)
+void sub_1431930a0(struct s_1431930a0_0 *a1, uint32_t a2, uint8_t a3, uint64_t a4)
 {
     uint32_t v1, v3, v4, v8;
     struct s_1431930a0_32 *v2;
@@ -47,22 +47,22 @@ void sub_1431930a0(struct s_1431930a0_0 *a1, uint32_t a2, uint8_t a3, uint16_t a
     switch ((uint64_t)v8) {
     case 0:
         v9 = a2;
-        sub_140264ac0(v7, v9, &local_19, a4);
+        sub_140264ac0(v7, v9, &local_19, (uint16_t)a4);
         return;
     case 1:
         v9 = (uint64_t)a2 | 0x100000000;
-        sub_140264ac0(v7, v9, &local_19, a4);
+        sub_140264ac0(v7, v9, &local_19, (uint16_t)a4);
         return;
     case 2:
         v9 = (uint64_t)a2 | 0x200000000;
-        sub_140264ac0(v7, v9, &local_19, a4);
+        sub_140264ac0(v7, v9, &local_19, (uint16_t)a4);
         return;
     case 3:
         v10 = 0x300000000;
         v11 = a2;
         break;
     case 4:
-        sub_1431d2ff0((uint64_t)a2 | 0x400000000, &local_19, a4);
+        sub_1431d2ff0((uint64_t)a2 | 0x400000000, &local_19, (uint16_t)a4);
         return;
     case 5:
         v10 = 0x500000000;
@@ -80,6 +80,6 @@ void sub_1431930a0(struct s_1431930a0_0 *a1, uint32_t a2, uint8_t a3, uint16_t a
         __unreachable();
     }
     v9 = v10 | v11;
-    sub_140264ac0(v7, v9, &local_19, a4);
+    sub_140264ac0(v7, v9, &local_19, (uint16_t)a4);
     return;
 }

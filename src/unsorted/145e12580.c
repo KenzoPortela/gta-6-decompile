@@ -3,8 +3,11 @@
 #include "unsorted/145e12580.h"
 #include "unsorted/1406dea10.h"
 
-void sub_145e12580(struct s_145e12580_0 *a1)
+uint64_t sub_145e12580(struct s_145e12580_0 *a1)
 {
-    a1->f0x188_64 = sub_1406dfd70(a1->f0x180_32);
-    return;
+    uint64_t v1;
+
+    v1 = sub_1406dfd70(a1->f0x180_32);
+    a1->f0x188_64 = v1;
+    return v1;
 }

@@ -4,14 +4,13 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1400f9ca0.h"
 
-int8_t sub_140e10700(struct s_140e10700_0 *a1, struct s_140e10700_1 *a2, uint32_t a3)
+void sub_140e10700(struct s_140e10700_0 *a1, struct s_140e10700_1 *a2, uint32_t a3)
 {
     uint16_t v1, v9;
     uint64_t v2, v3;
     void *v4, *v6, *v7;
     struct s_140e10700_32 *v5;
     uint32_t v8;
-    uint8_t v10;
 
     a1->f0x108_32 = a3;
     v1 = a2->f0x110_16;
@@ -35,7 +34,6 @@ int8_t sub_140e10700(struct s_140e10700_0 *a1, struct s_140e10700_1 *a2, uint32_
         } while (v2 < v9);
     }
     a1->f0x112_16 = a2->f0x112_16;
-    v10 = a2->f0x115_8;
-    a1->f0x115_8 = v10;
-    return v10;
+    a1->f0x115_8 = a2->f0x115_8;
+    return;
 }

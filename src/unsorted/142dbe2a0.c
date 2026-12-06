@@ -97,7 +97,7 @@ void sub_142dbe2a0(uint64_t a1)
                     v15 = v1 + 112;
                     local_c8 = *(uint128_t *)v15;
                     sub_144dc3790(&local_c8, local_b8);
-                    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_b8, 0,   &v16);
+                    sub_144e75ec0(local_b8, 0,   &v16);
                     v17 = v3->f0x84_f32;
                     if (v17 * v17 > as_f32((uint32_t)v16)) {
                         sub_144e40a00(v13, local_178);

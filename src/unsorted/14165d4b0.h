@@ -4,9 +4,16 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_14165d4b0_32 s_1400095e0_35
-#define s_14165d4b0_33 s_141420ce0_16
 #define s_14165d4b0_34 s_140057c80_38
 
+struct s_14165d4b0_33 {
+    uint8_t _pad_0x0[16];
+    uint64_t f0x10_64;
+    uint64_t f0x18_64;
+    uint64_t f0x20_64;
+    uint32_t f0x28_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14165d4b0_33) == 44, "");
 
 extern uint8_t g_1498c4840[];
 extern uint32_t g_1498c4844;

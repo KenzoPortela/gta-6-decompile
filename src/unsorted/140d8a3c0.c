@@ -53,7 +53,7 @@ void sub_140d8a430(struct s_140d8a430_0 *a1, uint64_t a2, uint64_t a3, struct s_
     for (;;) {
         v4 = *(ptr_u *)(a1->f0x558_64 + (v2 << 3));
         if (v4->f0x228_64 == a2) {
-            sub_1401272f0(v4, a3);
+            sub_1401272f0(v4);
             v3 = a1->f0x554_32;
         }
         v2 = v2 + 1;

@@ -79,7 +79,7 @@ uint64_t sub_141bc1cd0(void *a1, struct s_141bc1cd0_1 *a2)
     if (v10 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v10, 47)(v10)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 47))(v10)   == 0) {
         return 0;
     }
     if ((v10->f0xd0_32 & 0x7ff) != 240) {

@@ -95,8 +95,8 @@ void sub_141a987a0(struct s_141a987a0_0 *a1, uint8_t a2)
                     a1->f0x16d4_32 = v23;
                     v22 = v23;
                 }
-                if (v22 == 0) break;
                 v21 = v21 + 8;
+                if (v22 == 0) break;
             }
         }
         a1->f0x1710_32 = 0;

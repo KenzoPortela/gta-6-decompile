@@ -50,10 +50,10 @@ struct s_1411b9b70_0;
 extern const uint8_t g_146528800[];
 
 uint64_t sub_1411b99f0(void *a1, uint64_t a2, uint32_t a3, struct class_146528800 *a4);
-void sub_1411b9b20(struct s_1411b9b20_0 *a1, uint64_t a2, struct s_1411b9b20_2 *a3);
+uint64_t sub_1411b9b20(struct s_1411b9b20_0 *a1, uint64_t a2, struct s_1411b9b20_2 *a3);
 void sub_1411b9b70(struct s_1411b9b70_0 *a1, uint64_t a2);
 void *sub_1411b9d30(void *a1);
-uint128_t sub_1411b9d50(void *a1);
+void sub_1411b9d50(void *a1);
 
 #ifdef __cplusplus
 }

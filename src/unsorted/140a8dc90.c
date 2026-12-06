@@ -6,8 +6,8 @@
 void sub_140a8dc90(struct s_140a8dc90_0 *a1, uint64_t a2)
 {
     uint32_t v1;
-    void *v2, *v3, *v5;
-    uint64_t v4;
+    void *v2, *v3, *v6;
+    uint64_t v4, v5;
 
     if (a1->f0x131_8 == (uint8_t)a2) {
         VCALL(a1, 4)(a1, a2); return;
@@ -19,13 +19,15 @@ void sub_140a8dc90(struct s_140a8dc90_0 *a1, uint64_t a2)
     v2 = (void *)a1 + 96;
     v3 = v2;
     v4 = v1;
-    for (; *(uint8_t *)(v3 + 17) != (uint8_t)a2; v3 = (uint64_t)v3 + 24, v4 = v4 - 1) {
+    for (; *(uint8_t *)(v3 + 17) != (uint8_t)a2; v4 = v5) {
+        v3 = v3 + 24;
+        v5 = v4 - 1;
         if (v4 == 1) {
             return;
         }
     }
-    v5 = v3 + 24;
-    memmove(v3, v5, v2 + (uint64_t)v1 * 24 - (uint64_t)v5);
+    v6 = v3 + 24;
+    memmove(v3, v6, v2 + (uint64_t)v1 * 24 - (uint64_t)v6);
     a1->f0x5c_32 = a1->f0x5c_32 - 1;
     return;
 }

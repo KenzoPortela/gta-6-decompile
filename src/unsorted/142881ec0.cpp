@@ -4,7 +4,7 @@
 #include "unsorted/1400552e0.h"
 #include "unsorted/14245c960.h"
 
-void class_1462fba00::vf1()
+int32_t class_1462fba00::vf1()
 {
-    sub_142461f90(*(uint64_u *)&g_14ab5cdf8, this); return;
+    return sub_142461f90(*(uint64_u *)&g_14ab5cdf8, this);
 }

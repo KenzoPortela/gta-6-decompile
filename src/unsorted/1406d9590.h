@@ -52,9 +52,9 @@ struct s_14002ca80_1;
 
 extern uint32_t g_1499a6a74;
 
-uint64_t sub_1406d9590(struct class_146501de0 *a1, struct s_1406d9590_1 *a2, struct s_1406d9590_2 *a3);
+void sub_1406d9590(struct class_146501de0 *a1, struct s_1406d9590_1 *a2, struct s_1406d9590_2 *a3);
 int8_t sub_1406d9ab0(struct class_146501de0 *a1, void *a2);
-uint64_t sub_1406d9b80(struct s_1406d9b80_0 *a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5);
+void sub_1406d9b80(struct s_1406d9b80_0 *a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

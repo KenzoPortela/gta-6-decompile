@@ -3,6 +3,7 @@
 #include "unsorted/1412e6250.h"
 #include "unsorted/140004ce0.h"
 #include "unsorted/1401175d0.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/14079a840.h"
 #include "unsorted/1407e4b60.h"
 #include "unsorted/140aeb590.h"
@@ -37,8 +38,8 @@ void sub_1412e6250(void *a1)
 
 void sub_1412e62d0(struct s_1412e62d0_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v7, v12, v18, v19, v20, v21, v22, v23;
-    struct s_1412e62d0_32 *v2, *v8;
+    uint64_t v1, v7, v12, v19, v20, v21, v22, v23;
+    struct s_1412e62d0_32 *v2, *v8, *v18;
     int32_t v3, v5, v6, v16;
     uint32_t v4, v10, v14, v17;
     void *v9, *v11;
@@ -100,10 +101,10 @@ void sub_1412e62d0(struct s_1412e62d0_0 *a1, uint32_t a2)
         a1->f0x1c_32 = 0;
         sub_145171ef0(v17);
     } else {
-        v18 = sub_140aeb590(0, 0, v2->f0x20_64);
-        a1->f0x8_64 = v18;
+        v18 = (struct s_1412e62d0_32 *)sub_140aeb590(0, 0, v2->f0x20_64);
+        a1->f0x8_64 = (uint64_t)v18;
         v19 = *(uint64_u *)&g_14abce178;
-        if (v19 <= v18 && v19 + 0x1fffff >= v18) {
+        if (v19 <= (uint64_t)v18 && v19 + 0x1fffff >= (uint64_t)v18) {
             v20 = *(uint64_u *)&g_14abce1e8;
             v21 = (uint64_t)&a1->f0x8_64 - v20;
             if ((uint64_t)&a1->f0x8_64 >= v20 && v21 <= 0xffffff) {

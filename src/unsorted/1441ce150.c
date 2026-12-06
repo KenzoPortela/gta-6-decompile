@@ -16,9 +16,9 @@ void sub_1441ce150(struct s_1441ce150_0 *a1, struct s_14323a3c0_1 *a2, uint32_t 
 {
     struct s_1441ce150_32 *v1;
     uint32_t v2;
-    uint64_t v3, v5;
+    uint64_t v3, v5, v7;
     struct s_1441ce150_33 *v4;
-    void *v6, *v7;
+    void *v6, *v8;
 
     v1 = *(ptr_u *)&g_149a36c00;
     v2 = a1->f0x10_32;
@@ -37,13 +37,14 @@ void sub_1441ce150(struct s_1441ce150_0 *a1, struct s_14323a3c0_1 *a2, uint32_t 
     v5 = (uint64_t)(uint32_t)sub_1404e8550(a1->f0x30_16) + 1;
     v6 = (void *)(a1->f0x28_64 - 32);
     for (;;) {
+        v7 = v5 - 1;
         if (v5 == 1) break;
-        v7 = v6 + 32;
-        if (*(uint32_u *)v7 == a3) {
+        v8 = v6 + 32;
+        if (*(uint32_u *)v8 == a3) {
             sub_14323a3c0(v6 + 40, a2); return;
         }
-        v5 = v5 - 1;
-        v6 = v7;
+        v5 = v7;
+        v6 = v8;
     }
     sub_143dd06f0((void *)a1 + 16, v4->f0x4_32, a2); return;
 }

@@ -6,9 +6,9 @@
 
 void sub_142966530(struct s_142966530_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v4, v7, v19;
-    uint64_t v5, v6, v9, v11, v12, v14, v15, v16, v17, v20;
-    void *v8, *v10, *v13, *v18, *v21;
+    uint32_t v1, v2, v3, v4, v7, v20;
+    uint64_t v5, v6, v9, v10, v12, v13, v15, v16, v17, v18, v21, v22;
+    void *v8, *v11, *v14, *v19, *v23;
 
     v1 = a1->f0x30_32;
     v2 = a1->f0x34_32;
@@ -26,15 +26,16 @@ void sub_142966530(struct s_142966530_0 *a1, uint32_t a2)
             v7 = a1->f0x34_32;
             v8 = (void *)a1->f0x38_64;
             if (v7 != 0) {
-                v9 = 0;
+                v9 = ((uint64_t)v7 << 3) + ((uint64_t)v7 << 4);
+                v10 = 0;
                 do {
-                    v10 = (void *)(v6 + v9);
-                    if (v10 != NULL) {
-                        *(uint128_u *)v10 = 0;
-                        *(uint32_u *)(v10 + 16) = *(uint32_u *)(v8 + v9 + 16);
+                    v11 = (void *)(v6 + v10);
+                    if (v11 != NULL) {
+                        *(uint128_u *)v11 = 0;
+                        *(uint32_u *)(v11 + 16) = *(uint32_u *)(v8 + v10 + 16);
                     }
-                    v9 = v9 + 24;
-                } while (((uint64_t)v7 << 3) + ((uint64_t)v7 << 4) != v9);
+                    v10 = v10 + 24;
+                } while (v9 != v10);
             }
             if (v8 != NULL) {
                 sub_144d9c130(v8);
@@ -45,18 +46,18 @@ void sub_142966530(struct s_142966530_0 *a1, uint32_t a2)
             v3 = v5;
         }
         if (v4 != a2) {
-            v11 = v4;
-            v12 = (v11 << 3) + (v11 << 4);
-            v13 = (void *)(v6 + v12);
-            v14 = (v5 << 3) + (v5 << 4) - v12;
+            v12 = v4;
+            v13 = (v12 << 3) + (v12 << 4);
+            v14 = (void *)(v6 + v13);
+            v15 = (v5 << 3) + (v5 << 4) - v13;
             do {
-                if (v13 != NULL) {
-                    *(uint128_u *)v13 = 0;
-                    *(uint32_u *)(v13 + 16) = 0;
+                if (v14 != NULL) {
+                    *(uint128_u *)v14 = 0;
+                    *(uint32_u *)(v14 + 16) = 0;
                 }
-                v13 = v13 + 24;
-                v14 = v14 - 24;
-            } while (v14 != 0);
+                v14 = v14 + 24;
+                v15 = v15 - 24;
+            } while (v15 != 0);
             v3 = a1->f0x30_32;
         }
     }
@@ -65,31 +66,32 @@ void sub_142966530(struct s_142966530_0 *a1, uint32_t a2)
         return;
     }
     if (a2 == 0) {
-        v15 = a1->f0x38_64;
-        if (v15 != 0) {
-            sub_144d9c130(v15);
+        v16 = a1->f0x38_64;
+        if (v16 != 0) {
+            sub_144d9c130(v16);
         }
         a1->f0x38_64 = 0;
     } else {
-        v16 = a2;
-        v17 = sub_144d9c140(8, (v16 << 3) + (v16 << 4));
-        v18 = (void *)a1->f0x38_64;
-        v19 = a1->f0x34_32;
-        if (v19 != 0) {
-            v20 = 0;
+        v17 = a2;
+        v18 = sub_144d9c140(8, (v17 << 3) + (v17 << 4));
+        v19 = (void *)a1->f0x38_64;
+        v20 = a1->f0x34_32;
+        if (v20 != 0) {
+            v21 = ((uint64_t)v20 << 3) + ((uint64_t)v20 << 4);
+            v22 = 0;
             do {
-                v21 = (void *)(v17 + v20);
-                if (v21 != NULL) {
-                    *(uint128_u *)v21 = 0;
-                    *(uint32_u *)(v21 + 16) = *(uint32_u *)(v18 + v20 + 16);
+                v23 = (void *)(v18 + v22);
+                if (v23 != NULL) {
+                    *(uint128_u *)v23 = 0;
+                    *(uint32_u *)(v23 + 16) = *(uint32_u *)(v19 + v22 + 16);
                 }
-                v20 = v20 + 24;
-            } while (((uint64_t)v19 << 3) + ((uint64_t)v19 << 4) != v20);
+                v22 = v22 + 24;
+            } while (v21 != v22);
         }
-        if (v18 != NULL) {
-            sub_144d9c130(v18);
+        if (v19 != NULL) {
+            sub_144d9c130(v19);
         }
-        a1->f0x38_64 = v17;
+        a1->f0x38_64 = v18;
     }
     a1->f0x30_32 = a2;
     return;

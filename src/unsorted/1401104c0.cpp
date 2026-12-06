@@ -15,13 +15,13 @@
 
 int32_t sub_1401104c0(struct s_1401104c0_0 *a1)
 {
-    uint32_t v1, v5, v6, v10, v15, v19;
+    uint32_t v1, v5, v6, v10, v16, v20;
     struct s_1401104c0_33 *v2;
-    uint64_t v3, v7, v8, v11, v12, v16;
+    uint64_t v3, v7, v8, v11, v12;
     struct s_1401104c0_34 *v4;
     struct s_1401104c0_35 *v9, *v13;
-    void *v14, *v18;
-    uint8_t v17;
+    void *v14, *v15, *v17, *v19;
+    uint8_t v18;
     uint32_t local_50;
     uint32_t local_4c;
     uint32_t local_48;
@@ -68,30 +68,31 @@ int32_t sub_1401104c0(struct s_1401104c0_0 *a1)
                             sub_144f13260(((struct s_1401107c0_0 *)(((char *)((void *)v2)) + 48)), (uint32_t)v7, (uint32_t)v12, &local_48, ((uint64_t)(((char *)((void *)a1)) + 2132)), ((uint64_t)(local_44)));
                             v13 = (struct s_1401104c0_35 *)a1->f0xd0_64;
                             if (v13->f0x8_32 != 0) {
-                                v14 = ((char *)((void *)v13)) + 26;
-                                v15 = 0;
+                                v14 = ((char *)((void *)a1)) + 224;
+                                v15 = ((char *)((void *)v13)) + 26;
+                                v16 = 0;
                                 do {
-                                    v16 = (uint64_t)a1 + 224 + ((int64_t)(int32_t)v15 << 5);
-                                    *(uint8_t *)(v16 + 28) = *(uint8_t *)(((char *)(v14)) - 2);
-                                    *(uint32_u *)v16 = *(uint32_u *)(((char *)(v14)) - 10);
-                                    *(uint16_u *)(v16 + 8) = *(uint16_u *)(((char *)(v14)) - 4);
-                                    *(uint16_u *)(v16 + 10) = *(uint16_u *)(((char *)(v14)) - 6);
-                                    *(uint16_u *)(v16 + 22) = *(uint16_u *)v14;
-                                    *(uint16_u *)(v16 + 26) = 0xcb58;
-                                    v17 = *(uint8_t *)(((char *)(v14)) - 1);
-                                    v18 = (void *)(v16 + 29);
-                                    *(uint8_t *)v18 = v17;
-                                    if ((v17 & 0xef) == 0) {
-                                        *(uint8_t *)v18 = 1;
+                                    v17 = ((char *)(v14)) + ((int64_t)(int32_t)v16 << 5);
+                                    *(uint8_t *)(((char *)(v17)) + 28) = *(uint8_t *)(((char *)(v15)) - 2);
+                                    *(uint32_u *)v17 = *(uint32_u *)(((char *)(v15)) - 10);
+                                    *(uint16_u *)(((char *)(v17)) + 8) = *(uint16_u *)(((char *)(v15)) - 4);
+                                    *(uint16_u *)(((char *)(v17)) + 10) = *(uint16_u *)(((char *)(v15)) - 6);
+                                    *(uint16_u *)(((char *)(v17)) + 22) = *(uint16_u *)v15;
+                                    *(uint16_u *)(((char *)(v17)) + 26) = 0xcb58;
+                                    v18 = *(uint8_t *)(((char *)(v15)) - 1);
+                                    v19 = ((char *)(v17)) + 29;
+                                    *(uint8_t *)v19 = v18;
+                                    if ((v18 & 0xef) == 0) {
+                                        *(uint8_t *)v19 = 1;
                                     }
-                                    *(uint16_u *)(v16 + 24) = 0;
-                                    *(uint16_u *)(v16 + 16) = 0;
-                                    *(uint32_u *)(v16 + 12) = 0;
-                                    *(uint32_u *)(v16 + 4) = 0xffffffff;
-                                    v19 = v15 + 1;
-                                    v14 = ((char *)(v14)) + 16;
-                                    v15 = v19;
-                                } while (v15 < v13->f0x8_32);
+                                    *(uint16_u *)(((char *)(v17)) + 24) = 0;
+                                    *(uint16_u *)(((char *)(v17)) + 16) = 0;
+                                    *(uint32_u *)(((char *)(v17)) + 12) = 0;
+                                    *(uint32_u *)(((char *)(v17)) + 4) = 0xffffffff;
+                                    v20 = v16 + 1;
+                                    v15 = ((char *)(v15)) + 16;
+                                    v16 = v20;
+                                } while (v16 < v13->f0x8_32);
                             }
                             a1->f0xa8_32 = *(uint32_u *)(a1->f0xc0_64 + 4);
                             v1 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;

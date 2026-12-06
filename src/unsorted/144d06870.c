@@ -9,14 +9,14 @@
 #include "unsorted/144d19d70.h"
 #include "unsorted/145282af0.h"
 
-void sub_144d06870(uint64_t a1, struct s_144d06870_1 *a2, struct s_144d06870_2 *a3, struct s_144d06870_3 *a4, uint64_t a5, uint64_t a6)
+uint64_t sub_144d06870(uint64_t a1, struct s_144d06870_1 *a2, struct s_144d06870_2 *a3, struct s_144d06870_3 *a4, uint64_t a5, uint64_t a6)
 {
     struct s_144d06870_37 *v1;
     struct s_144d06870_32 *v2;
     void *v3, *v4;
     struct s_144d06870_34 *v5;
     struct s_144d06870_1 *v6;
-    uint32_t v7, v8;
+    uint32_t v7, v8, v9;
 
     v1 = (struct s_144d06870_37 *)a6;
     v2 = (struct s_144d06870_32 *)v1->f0x10_64;
@@ -32,16 +32,16 @@ void sub_144d06870(uint64_t a1, struct s_144d06870_1 *a2, struct s_144d06870_2 *
     if (a2->f0xb8_8 != 0) {
         v6 = a2;
     } else {
-        sub_144d19d70(*(uint64_u *)(*(uint64_u *)(v5->f0x28_64 + 152) + 56));
+        v3 = (void *)sub_144d19d70(*(uint64_u *)(*(uint64_u *)(v5->f0x28_64 + 152) + 56));
         v6 = (struct s_144d06870_1 *)__clobbered_rdx;
     }
     v7 = v2->f0x18_32;
     v2->f0x18_32 = v7 - 1;
     if (v7 == 1) {
-        sub_140d0a190(v2, v6);
+        v3 = (void *)sub_140d0a190(v2, v6);
     }
     if (a2->f0xb8_8 != 0) {
-        return;
+        return (uint64_t)v3;
     }
     v8 = a4->f0x0_32;
     if ((v8 & 0x1e) >= 10) {
@@ -51,7 +51,8 @@ void sub_144d06870(uint64_t a1, struct s_144d06870_1 *a2, struct s_144d06870_2 *
             sub_145282af0(a4);
         }
     }
-    a4->f0x0_32 = (a4->f0x0_32 & 0xffffffe0) + 1;
+    v9 = (a4->f0x0_32 & 0xffffffe0) + 1;
+    a4->f0x0_32 = v9;
     a4->f0x10_8 = 0;
-    return;
+    return v9;
 }

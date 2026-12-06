@@ -8,8 +8,8 @@ void *sub_141f87bc0(void)
 {
     struct s_141f87bc0_32 *v1;
     int32_t v2;
-    uint64_t v3;
-    void *v4;
+    uint64_t v3, v4;
+    void *v5;
     uint32_t local_2c;
 
     v1 = (struct s_141f87bc0_32 *)sub_141176a50();
@@ -20,16 +20,17 @@ void *sub_141f87bc0(void)
     if (v2 == 0) {
         return NULL;
     }
-    v3 = 0;
+    v3 = (int64_t)v2 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)((void *)v1 + v3 + 88);
-        if (v4 != NULL) {
-            VCALL(v4, 6)(v4, &local_2c);
+        v5 = *(ptr_u *)((void *)v1 + v4 + 88);
+        if (v5 != NULL) {
+            VCALL(v5, 6)(v5, &local_2c);
             if (local_2c == 0x16eb1d46) {
-                return v4;
+                return v5;
             }
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)((int64_t)v2 << 3) != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return NULL;
 }

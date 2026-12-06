@@ -12,11 +12,11 @@
 
 void sub_143cec1c0(void)
 {
-    void *v1;
+    struct class_146540c90 *v1;
 
     v1 = *(ptr_u *)&g_1492e0478;
     if (v1 != NULL) {
-        VCALL(v1, 4)(v1, 1);
+        v1->vt->vf4_deleting_dtor(v1, 1);
         *(uint64_u *)&g_1492e0478 = 0;
     }
     sub_143cec1f0(); return;

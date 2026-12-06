@@ -11,7 +11,8 @@ void sub_1457b6d10(struct s_1457b6d10_0 *a1, struct s_1457b6d10_1 *a2)
     double v1;
     uint128_t v2;
     uint32_t v3;
-    uint64_t v4, v5, v6, v7;
+    void *v4;
+    uint64_t v5, v6, v7, v8, v9;
     uint64_t local_78;
     uint8_t local_70[32];
     uint8_t local_50[24];
@@ -28,10 +29,12 @@ void sub_1457b6d10(struct s_1457b6d10_0 *a1, struct s_1457b6d10_1 *a2)
         *(uint32_u *)&local_70[28] = 0;
         v3 = a2->f0x24_32;
         if (v3 != 0) {
+            v4 = (void *)a2 + 40;
+            v5 = (uint64_t)v3 << 3;
             if (v3 >= 3) {
                 *(uint32_u *)&local_70[24] = v3;
             }
-            memcpy(local_50, (void *)a2 + 40, (uint64_t)v3 << 3);
+            memcpy(local_50, v4, v5);
             *(uint32_u *)&local_70[28] = v3;
         }
         *(uint64_u *)&local_50[16] = sub_1457b6ea0(a1->f0xe0_64, a2);
@@ -51,26 +54,26 @@ void sub_1457b6d10(struct s_1457b6d10_0 *a1, struct s_1457b6d10_1 *a2)
     a1->f0x1b9_8 = a2->f0x3c_8;
     a1->f0x1b8_8 = 1;
     if (a1->f0x16c_32 != 0) {
-        v4 = 0;
-        v5 = 0;
+        v6 = 0;
+        v7 = 0;
         do {
-            sub_1457b6ef0(a1->f0x170_64 + v4, v2, a1->f0x1b9_8);
-            v5 = v5 + 1;
-            v4 = v4 + 608;
-        } while (v5 < a1->f0x16c_32);
+            sub_1457b6ef0(a1->f0x170_64 + v6, v2, a1->f0x1b9_8);
+            v7 = v7 + 1;
+            v6 = v6 + 608;
+        } while (v7 < a1->f0x16c_32);
     }
     if (a1->f0x17c_32 == 0) {
         return;
     }
-    v6 = 0;
-    v7 = 0;
+    v8 = 0;
+    v9 = 0;
     for (;;) {
-        sub_1457b6ef0(a1->f0x180_64 + v6, v2, a1->f0x1b9_8);
-        v7 = v7 + 1;
-        if (v7 >= a1->f0x17c_32) {
+        sub_1457b6ef0(a1->f0x180_64 + v8, v2, a1->f0x1b9_8);
+        v9 = v9 + 1;
+        v8 = v8 + 352;
+        if (v9 >= a1->f0x17c_32) {
             return;
         }
-        v6 = v6 + 352;
     }
 }
 
@@ -94,7 +97,7 @@ uint64_t sub_1457b6ea0(struct class_146627e80 *a1, void *a2)
     return v3;
 }
 
-double sub_1457b6ef0(struct s_1457b6ef0_0 *a1, double a2, uint8_t a3)
+void sub_1457b6ef0(struct s_1457b6ef0_0 *a1, double a2, uint8_t a3)
 {
     double v1;
 
@@ -103,5 +106,5 @@ double sub_1457b6ef0(struct s_1457b6ef0_0 *a1, double a2, uint8_t a3)
         a1->f0xa8_f64 = a2;
     }
     a1->f0xb0_8 = a3;
-    return v1;
+    return;
 }

@@ -5,8 +5,6 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/140215840.h"
 #define s_14304c950_32 s_1400016d0_33
-#define s_14304c7e0_0 s_1401774e0_36
-#define s_14304c8b0_0 s_1401774e0_36
 #define s_14304c750_32 s_140001440_32
 #define s_14304c810_32 s_140b2ce50_33
 #define s_14304c8b0_32 s_140b2ce50_33
@@ -23,6 +21,8 @@ int32_t vf27(uint32_t a2, uint32_t a3); struct class_1463be090 * ctor(uint8_t a2
 _Static_assert(sizeof(struct class_1463be090) == 2936, "");
 #define s_14304c810_0 class_1463be090
 #define s_14304c950_0 class_1463be090
+#define s_14304c7e0_0 class_1463ca1c0
+#define s_14304c8b0_0 class_1463ca1c0
 #define s_14304c5c0_32 class_146628a10
 #define s_14304c690_32 class_146628a10
 

@@ -3,6 +3,7 @@
 #include "unsorted/141191500.h"
 #include "unsorted/140104070.h"
 #include "unsorted/1404e0f50.h"
+#include "unsorted/14089ffb0.h"
 #include "unsorted/140cad360.h"
 #include "unsorted/1411069c0.h"
 #include "unsorted/1411915e0.h"
@@ -38,7 +39,7 @@ uint64_t sub_141191590(void *a1, uint32_t a2)
     if (a1 == NULL) {
         return sub_144f97130(v1);
     }
-    return sub_140104070(a1, v1);
+    return sub_140104070(a1, v1, 8);
 }
 
 struct s_1411915b0_0 *sub_1411915b0(struct s_1411915b0_0 *a1)

@@ -8,13 +8,13 @@
 #include "unsorted/141d40210.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145af5800(struct s_145af5850_0 *a1)
+uint64_t sub_145af5800(struct s_145af5850_0 *a1)
 {
     sub_145af5850(a1, 0);
     sub_145af5850(a1, 1);
     sub_145af5850(a1, 2);
     sub_145af5850(a1, 3);
-    sub_145af5850(a1, 4); return;
+    return sub_145af5850(a1, 4);
 }
 
 __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
@@ -78,7 +78,7 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
         }
         v8 = a1->f0x10_64;
         if (v8 != 0) {
-            ((void (*)(FD_ANYARGS))sub_144d9c130)(v8,   &xmm0);
+            sub_144d9c130(v8,   &xmm0);
         }
         v9 = (void *)a1 + 16;
         v10 = (void *)a1 + 24;
@@ -105,7 +105,7 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
         }
         v16 = a1->f0x28_64;
         if (v16 != 0) {
-            ((void (*)(FD_ANYARGS))sub_144d9c130)(v16,   &xmm0);
+            sub_144d9c130(v16,   &xmm0);
         }
         v9 = (void *)a1 + 40;
         v10 = (void *)a1 + 48;
@@ -132,7 +132,7 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
         }
         v21 = a1->f0x40_64;
         if (v21 != 0) {
-            ((void (*)(FD_ANYARGS))sub_144d9c130)(v21,   &xmm0);
+            sub_144d9c130(v21,   &xmm0);
         }
         v9 = (void *)a1 + 64;
         v10 = (void *)a1 + 72;
@@ -172,7 +172,7 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
                 v23 = v33;
             }
         }
-        ((void (*)(FD_ANYARGS))sub_141d40210)(a1->f0x58_64, a1->f0x62_16,   &xmm0);
+        sub_141d40210(a1->f0x58_64, a1->f0x62_16,   &xmm0);
         v9 = (void *)a1 + 88;
         v10 = (void *)a1 + 96;
         v11 = (void *)a1 + 98;
@@ -185,8 +185,7 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
             for (;;) {
                 v36 = *(ptr_u *)(v34->f0x8_64 + ((uint64_t)v35 << 4) + 8);
                 if (v36 != NULL) {
-                    v37 = v36->f0x10_32;
-                    v36->f0x10_32 = v37 - 1;
+                    v37 = atomic_add32((uint64_t)&v36->f0x10_32, 0xffffffff);
                     if (v37 == 1) {
                         VCALL(v36, 0)(v36, 1,   &xmm0);
                     }
@@ -205,7 +204,7 @@ __regs_t sub_145af5850(struct s_145af5850_0 *a1, uint32_t a2)
         }
         v41 = a1->f0x70_64;
         if (v41 != 0) {
-            ((void (*)(FD_ANYARGS))sub_144d9c130)(v41,   &xmm0);
+            sub_144d9c130(v41,   &xmm0);
         }
         v9 = (void *)a1 + 112;
         v10 = (void *)a1 + 120;

@@ -8,29 +8,27 @@
 #include "unsorted/142dc5f90.h"
 #include "unsorted/144f97130.h"
 
-int32_t sub_142dc67f0(struct s_142dc67f0_0 *a1, uint32_t a2, float a3, uint8_t a4)
+void sub_142dc67f0(struct s_142dc67f0_0 *a1, uint32_t a2, float a3, uint8_t a4)
 {
-    uint32_t v1;
-    uint8_t v2;
-    struct s_142dc67f0_32 *v3;
+    uint8_t v1;
+    struct s_142dc67f0_32 *v2;
 
+    v1 = a4 ^ 1;
     sub_142dc5f90(a1);
-    v1 = ((uint32_t)(a2 == 2) << 2) | a1->f0x44_32 | 2;
-    a1->f0x44_32 = v1;
-    v2 = !(a3 > 0.0f);
-    if ((v2 & (a4 ^ 1)) != 0) {
-        return ((uint64_t)v1 & 0xffffffffffffff00) | v2;
+    a1->f0x44_32 = ((uint32_t)(a2 == 2) << 2) | a1->f0x44_32 | 2;
+    if ((!(a3 > 0.0f) & v1) != 0) {
+        return;
     }
-    v3 = (struct s_142dc67f0_32 *)sub_144f97130(8);
-    if (v3 != NULL) {
-        v3->f0x0_32 = a2;
-        v3->f0x4_f32 = a3;
+    v2 = (struct s_142dc67f0_32 *)sub_144f97130(8);
+    if (v2 != NULL) {
+        v2->f0x0_32 = a2;
+        v2->f0x4_f32 = a3;
     }
-    a1->f0x1638_64 = (uint64_t)v3;
-    return sub_142dc6880(a1);
+    a1->f0x1638_64 = (uint64_t)v2;
+    sub_142dc6880(a1); return;
 }
 
-int32_t sub_142dc6880(void *a1)
+void sub_142dc6880(void *a1)
 {
-    return sub_14082f130(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1776), a1);
+    sub_14082f130(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1776), a1); return;
 }

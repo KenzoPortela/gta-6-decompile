@@ -41,5 +41,6 @@ void sub_142b86f80(struct s_142b86f80_0 *a1)
             sub_14205ea00(v12, v3, v7, 0); return;
         }
     }
-    sub_14205ea00(0, v3, v7, 0); return;
+    v12 = NULL;
+    sub_14205ea00(v12, v3, v7, 0); return;
 }

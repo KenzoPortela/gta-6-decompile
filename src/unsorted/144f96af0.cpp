@@ -14,15 +14,15 @@ uint64_t class_146644840::vf4()
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = ((uint64_t)(sub_144f96b80()));
+    v1 = sub_144f96b80();
     if (v1 != 0) {
         if (sub_145073c10() != 0) {
-            v2 = *(ptr_u *)(((char *)(sub_145073c10())) + 568);
+            v2 = *(ptr_u *)(sub_145073c10() + 568);
             if (v2 != NULL) {
-                v3 = *(uint128_t *)(((char *)(v2)) + 48);
+                v3 = *(uint128_t *)(v2 + 48);
                 local_28 = *(uint128_t *)(v1 + 80);
                 local_38 = v3;
-                v4 = sub_1454a7a90(((struct s_140005a50_0 *)(&local_38)), ((struct s_140005a50_0 *)(&local_28)));
+                v4 = sub_1454a7a90(&local_38, &local_28);
                 v5 = (uint32_t)(v_fcmp_ole32x4(insert128(0x3c8efa35, as_u32(0.017453292f * this->f0x10_f32), 0, 32), v4) & v_fcmp_ole32x4(v4, insert128(0x3c8efa35, as_u32(0.017453292f * this->f0x14_f32), 0, 32)));
                 return (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & 1);
             }

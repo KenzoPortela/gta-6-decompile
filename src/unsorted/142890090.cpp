@@ -8,9 +8,9 @@
 
 struct class_1462fab80 *class_1462fab80::ctor()
 {
-    this->vt = ((struct class_1462fab80_vtbl *)((void *)&g_1462fab80));
+    this->vt = (void *)&g_1462fab80;
     this->f0x8_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 16) = 0;
+    *(uint128_u *)((void *)this + 16) = 0;
     return this;
 }
 
@@ -18,22 +18,22 @@ struct class_1462fab80 *class_1462fab80::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 32);
     }
     return this;
 }
 
 struct class_14659e650 *class_1462fab80__vf8(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_14692f180));
+    return *(ptr_u *)&g_14692f180;
 }
 
 void class_1462fab80::dtor()
 {
     uint64_t v1;
 
-    this->vt = ((struct class_1462fab80_vtbl *)((void *)&g_1462fab80));
-    sub_142890130(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 16)));
+    this->vt = (void *)&g_1462fab80;
+    sub_142890130((void *)this + 16);
     v1 = this->f0x18_64;
     if (v1 != 0) {
         sub_144d9c130(v1);

@@ -9,7 +9,7 @@
 #include "unsorted/14354f7d0.h"
 #include "unsorted/1452e8ba0.h"
 
-int32_t sub_145509f20(void)
+void sub_145509f20(void)
 {
     uint16_t v1, v4, v24, v25, v34, v35, v40, v41, v48, v49;
     uint64_t v2, v8, v10, v11, v15, v22, v23, v33, v36, v39, v42, v47, v51, v58, v62;
@@ -234,5 +234,5 @@ int32_t sub_145509f20(void)
     *(uint16_u *)&g_1487a0140 = 0;
     *(uint32_u *)&g_148797120 = 0;
     *(uint32_u *)&g_1487a0130 = 0;
-    return 0;
+    return;
 }

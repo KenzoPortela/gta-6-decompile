@@ -3,12 +3,12 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1442c71f0_32 s_1400016d0_33
+#define s_1442c71f0_16 s_1400016d0_33
 #define s_1442c7340_0 s_1400016d0_33
 #define s_1442c7110_1 s_14002dec0_36
 #define s_1442c7110_35 s_1400535c0_34
-#define s_1442c71f0_33 s_143a40b20_32
-#define s_1442c71f0_34 s_1408fcb20_33
+#define s_1442c71f0_32 s_143a40b20_32
+#define s_1442c71f0_33 s_1408fcb20_33
 
 struct s_1442c7110_32 {
     uint8_t _pad_0x0[16];
@@ -55,9 +55,10 @@ _Static_assert(sizeof(struct s_1442c71f0_0) == 254, "");
 struct s_14002dec0_36;
 struct s_1442c71f0_0;
 struct s_1400016d0_33;
+struct s_1400016d0_33;
 
-void class_1465d7ad0__vf1(uint64_t a1, struct s_1442c7110_1 *a2);
-void sub_1442c71f0(struct s_1442c71f0_0 *a1);
+uint64_t class_1465d7ad0__vf1(uint64_t a1, struct s_1442c7110_1 *a2);
+struct s_1442c71f0_16 *sub_1442c71f0(struct s_1442c71f0_0 *a1);
 void sub_1442c7340(struct s_1442c7340_0 *a1);
 
 #ifdef __cplusplus

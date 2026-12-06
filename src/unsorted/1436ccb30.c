@@ -16,5 +16,5 @@ void sub_1436ccb30(struct s_1436ccb30_0 *a1)
     if (v1 != 0) {
         sub_144d9c130(v1);
     }
-    sub_144d9c130(a1); return;
+    sub_144d9c130(a1, 40); return;
 }

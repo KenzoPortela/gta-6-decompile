@@ -18,12 +18,12 @@
 
 void sub_143b0efc0(void)
 {
-    uint64_t v1, v4, v7, v9, v10;
+    uint64_t v1, v4, v8, v10, v11;
     struct s_143b0efc0_32 *v2;
-    uint32_t v3;
-    struct s_143b0efc0_33 *v5;
-    void *v6;
-    struct s_143b0efc0_34 *v8;
+    uint32_t v3, v5;
+    struct s_143b0efc0_33 *v6;
+    void *v7;
+    struct s_143b0efc0_34 *v9;
     uint8_t local_d8[32];
     uint8_t local_b8[32];
     uint8_t local_98[32];
@@ -54,42 +54,43 @@ void sub_143b0efc0(void)
     v3 = v2->f0x4_32 + 1;
     v4 = 0xffffffffffffff40;
     for (;;) {
+        v5 = v3 - 1;
         if (v3 == 1) {
-            v5 = (void *)v2 + 96;
+            v6 = (void *)v2 + 96;
             break;
         }
-        v6 = (void *)v2->f0x8_64;
-        v7 = v4 + 192;
-        if (*(uint32_u *)(v6 + v4 + 336) == 622) {
-            v5 = v6 + v7;
+        v7 = (void *)v2->f0x8_64;
+        v8 = v4 + 192;
+        if (*(uint32_u *)(v7 + v4 + 336) == 622) {
+            v6 = v7 + v8;
             break;
         }
-        v3 = v3 - 1;
-        v4 = v7;
+        v3 = v5;
+        v4 = v8;
     }
     sub_1403c9020(local_58);
-    if (v5->f0x94_32 != -1) {
-        if ((uint8_t)sub_145a4df40(*(uint64_u *)&g_14abcd240, v5, *(uint64_u *)&g_1492516a8) != 0) {
+    if (v6->f0x94_32 != -1) {
+        if ((uint8_t)sub_145a4df40(*(uint64_u *)&g_14abcd240, v6, *(uint64_u *)&g_1492516a8) != 0) {
             return;
         }
     }
-    v8 = *(ptr_u *)&g_1492516a8;
-    if (v8 == NULL) {
+    v9 = *(ptr_u *)&g_1492516a8;
+    if (v9 == NULL) {
         *(uint64_u *)&g_1492516a8 = 0;
         return;
     }
-    sub_140cb9ac0((void *)v8 + 16);
-    v9 = v8->f0x18_64;
-    if (v9 != 0) {
-        sub_144d9c130(v9);
-    }
-    v8->f0x18_64 = 0;
-    sub_143ae1390(v8);
-    v10 = v8->f0x8_64;
+    sub_140cb9ac0((void *)v9 + 16);
+    v10 = v9->f0x18_64;
     if (v10 != 0) {
         sub_144d9c130(v10);
     }
-    sub_144d9c130(v8);
+    v9->f0x18_64 = 0;
+    sub_143ae1390(v9);
+    v11 = v9->f0x8_64;
+    if (v11 != 0) {
+        sub_144d9c130(v11);
+    }
+    sub_144d9c130(v9, 32);
     *(uint64_u *)&g_1492516a8 = 0;
     return;
 }

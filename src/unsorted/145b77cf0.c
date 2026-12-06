@@ -9,7 +9,7 @@
 #include "unsorted/141d41190.h"
 #include "unsorted/145a02bc0.h"
 
-int8_t sub_145b77cf0(void *a1)
+void sub_145b77cf0(void *a1)
 {
     uint8_t local_1c8[8];
     uint8_t local_1c0[9];
@@ -26,7 +26,7 @@ int8_t sub_145b77cf0(void *a1)
     sub_140643cd0();
     sub_14128bb70(&local_128, 256, a1, "zmt");
     sub_141621ae0(local_1c0, local_1c8, &local_128, local_1a8);
-    return *(uint8_t *)&local_1a8[120] != 0;
+    return;
 }
 
 void sub_145b77d80(struct s_145b77d80_0 *a1)

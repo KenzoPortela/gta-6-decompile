@@ -119,7 +119,10 @@ int32_t sub_1420beee0(struct s_1420beee0_0 *a1)
     v25 = *(ptr_u *)&g_14abbe2e8;
     v26 = v24 & 0x1ffff;
     v27 = *(uint32_u *)(v25->f0x28_64 + ((uint64_t)v26 << 2));
-    if ((~v27 & v25->f0x30_32) != 0 || (v27 & 0x7fe0000) != (v24 & 0xfffe0000)) {
+    if ((~v27 & v25->f0x30_32) != 0) {
+        return v21;
+    }
+    if ((v27 & 0x7fe0000) != (v24 & 0xfffe0000)) {
         return v21;
     }
     v28 = (void *)v25->f0x0_64;

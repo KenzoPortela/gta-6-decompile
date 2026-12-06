@@ -26,18 +26,19 @@ void sub_140a003c0(struct s_140a003e0_0 *a1)
 void sub_140a003e0(struct s_140a003e0_0 *a1)
 {
     struct s_140a003e0_32 *v1;
-    uint32_t v2;
-    void *v3;
+    void *v2, *v4;
+    uint32_t v3;
 
     v1 = (struct s_140a003e0_32 *)a1->f0x1210_64;
     if (v1 != NULL) {
+        v2 = (void *)a1 + 4616;
         sub_143410d60(a1, v1->f0x9c_32);
-        sub_144fdb1c0((void *)a1 + 4616, 0);
+        sub_144fdb1c0(v2, 0);
     }
-    v2 = a1->f0x1220_32;
-    if (v2 != -1) {
-        v3 = (void *)a1 + (uint32_t)sub_1451dbd20(v2) * 144;
-        if ((uint8_t)sub_140afba50(*(uint32_u *)(v3 + 100), *(uint32_u *)(v3 + 104)) == 0) {
+    v3 = a1->f0x1220_32;
+    if (v3 != -1) {
+        v4 = (void *)a1 + (uint32_t)sub_1451dbd20(v3) * 144;
+        if ((uint8_t)sub_140afba50(*(uint32_u *)(v4 + 100), *(uint32_u *)(v4 + 104)) == 0) {
             sub_140afb970(a1, 1); return;
         }
     }

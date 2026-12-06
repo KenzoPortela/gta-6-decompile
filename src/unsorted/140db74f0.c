@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140db74f0.h"
+#include "unsorted/14002d460.h"
 #include "unsorted/14003bd80.h"
 #include "unsorted/14034c270.h"
 #include "unsorted/140db7710.h"
@@ -9,14 +10,14 @@
 #include "unsorted/144e29610.h"
 #include "unsorted/144ff1140.h"
 
-void sub_140db74f0(struct s_140db7500_0 *a1, struct s_140db7500_1 *a2)
+uint64_t sub_140db74f0(struct s_140db7500_0 *a1, struct s_140db7500_1 *a2)
 {
-    sub_140db7500(a1, a2); return;
+    return sub_140db7500(a1, a2);
 }
 
-struct s_140db7500_16 *sub_140db7500(struct s_140db7500_0 *a1, struct s_140db7500_1 *a2)
+struct class_146677980 *sub_140db7500(struct s_140db7500_0 *a1, struct s_140db7500_1 *a2)
 {
-    struct s_140db7500_16 *v1;
+    struct class_146677980 *v1;
     uint32_t v2, v4, v6, v7, v8, v13, v14;
     struct s_144e28fc0_0 *v3;
     void *v5, *v12;
@@ -26,7 +27,7 @@ struct s_140db7500_16 *sub_140db7500(struct s_140db7500_0 *a1, struct s_140db750
     uint32_t local_38;
     uint32_t local_34;
 
-    v1 = (struct s_140db7500_16 *)sub_140db7710(a2, 0);
+    v1 = (struct class_146677980 *)sub_140db7710(a2, 0);
     v2 = a1->f0x10_32;
     v3 = (struct s_144e28fc0_0 *)a2->f0x88_64;
     v4 = v2 & 3;
@@ -67,7 +68,7 @@ struct s_140db7500_16 *sub_140db7500(struct s_140db7500_0 *a1, struct s_140db750
             v10 = (uint32_t)v9;
         } else {
             v11 = v9 / 2;
-            sub_144770b30((void *)a2 + 2488, (uint32_t)(((uint32_t)(v9 + 1) > 2 ? v11 : 1) + v9));
+            sub_144770b30((void *)a2 + 2488, (uint32_t)(((uint32_t)(v9 + 1) > 2 ? v11 : 1) + v9), __noarg);
             v10 = a2->f0x9bc_32;
         }
         v12 = (void *)a2->f0x9c0_64;

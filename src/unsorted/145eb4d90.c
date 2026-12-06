@@ -17,12 +17,10 @@ void sub_145eb4d90(struct s_145eb4d90_0 *a1)
     a1->f0x17_64 = 0;
     v1 = (struct s_145eb4d90_32 *)a1->f0x38_64;
     if (v1 != NULL) {
-        v2 = v1->f0x8_32;
-        v1->f0x8_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1);
-            v3 = v1->f0xc_32;
-            v1->f0xc_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
             if (v3 == 1) {
                 VCALL(v1, 2)(v1);
             }

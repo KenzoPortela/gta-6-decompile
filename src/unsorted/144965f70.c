@@ -4,10 +4,10 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/141a04990.h"
 
-void sub_144965f70(void *a1)
+struct s_144965f70_16 *sub_144965f70(void *a1)
 {
     uint64_t v1, v3, v4;
-    struct s_144965f70_32 *v2;
+    struct s_144965f70_16 *v2;
     uint64_t local_8;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -18,9 +18,9 @@ void sub_144965f70(void *a1)
         v4 = (uint64_t)&local_8 - v3;
         if (((v4 > 0xffffff) | ((uint64_t)&local_8 < v3)) == 0) {
             *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
-            v2 = (struct s_144965f70_32 *)local_8;
+            v2 = (struct s_144965f70_16 *)local_8;
         }
     }
     sub_141a04990(v2->f0x10_64);
-    return;
+    return v2;
 }

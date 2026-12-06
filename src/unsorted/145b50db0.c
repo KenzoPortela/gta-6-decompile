@@ -9,23 +9,24 @@
 
 void sub_145b50db0(void *a1)
 {
-    uint32_t v1;
-    uint64_t v2, v4;
-    void *v3;
+    uint32_t v1, v3;
+    uint64_t v2, v5;
+    void *v4;
 
     v1 = *(uint32_u *)&g_149a620a4;
     if (v1 != *(uint32_u *)&g_149a620a0) {
         v2 = v1;
     } else {
-        sub_145b50e10((v1 > 1 ? v1 >> 1 : 1) + v1);
+        v3 = v1 >> 1;
+        sub_145b50e10((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_149a620a4;
     }
-    v3 = *(ptr_u *)&g_149a620a8;
+    v4 = *(ptr_u *)&g_149a620a8;
     *(uint32_u *)&g_149a620a4 = v2 + 1;
-    if (v3 != NULL) {
-        v4 = *(uint64_u *)a1;
+    if (v4 != NULL) {
+        v5 = *(uint64_u *)a1;
         *(uint64_u *)a1 = 0;
-        *(uint64_u *)(v3 + ((uint64_t)(uint32_t)v2 << 3)) = v4;
+        *(uint64_u *)(v4 + ((uint64_t)(uint32_t)v2 << 3)) = v5;
     }
     return;
 }

@@ -27,8 +27,10 @@ void *sub_144fc63e0(struct s_144fc63e0_0 *a1, uint8_t a2)
     v2 = (struct s_144fc63e0_32 *)sub_144e63d10(v1);
     if ((v2->f0xb79_8 & 8) != 0) {
         v3 = (struct s_144fc63e0_36 *)sub_1450021b0(v2->f0x688_64);
-        if (v3 != NULL && v3->f0x30_8 == 2) {
-            return (void *)v3;
+        if (v3 != NULL) {
+            if (v3->f0x30_8 == 2) {
+                return (void *)v3;
+            }
         }
     }
     v3 = (struct s_144fc63e0_36 *)sub_144fc64d0(v1);

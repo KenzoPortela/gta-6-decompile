@@ -12,14 +12,14 @@ int8_t sub_14398f570(struct s_14398f570_0 *a1, struct s_14398f570_1 *a2, struct 
     int32_t v1;
     uint64_t v2, v4, v7;
     uint8_t v3;
-    void *v5, *v15;
+    void *v5, *v17;
     float v6;
     uint128_t v8;
     struct s_14398f570_33 *v9;
-    struct s_14398f570_34 *v10, *v13;
-    v256_t v11;
-    struct s_14398f570_2 *v12;
-    uint32_t v14, v16;
+    uint32_t v10, v12, v16, v18;
+    struct s_14398f570_34 *v11, *v15;
+    v256_t v13;
+    struct s_14398f570_2 *v14;
     uint8_t local_58[44];
 
     if (a3 == NULL) {
@@ -61,32 +61,30 @@ int8_t sub_14398f570(struct s_14398f570_0 *a1, struct s_14398f570_1 *a2, struct 
     }
     *(uint64_u *)&local_58[32] = a2->f0x20_64;
     *(v256_u *)local_58 = *(v256_u *)a2;
-    a3->f0x10_32 = a3->f0x10_32 + 1;
-    v10 = (struct s_14398f570_34 *)a3->f0x18_64;
-    if (v10 != NULL) {
-        v10->f0x10_32 = v10->f0x10_32 + 1;
+    v10 = atomic_add32((uint64_t)&a3->f0x10_32, 1);
+    v11 = (struct s_14398f570_34 *)a3->f0x18_64;
+    if (v11 != NULL) {
+        v12 = atomic_add32((uint64_t)&v11->f0x10_32, 1);
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v11 = *(v256_u *)local_58;
+    v13 = *(v256_u *)local_58;
     *(v256_u *)((void *)v9 + 12) = *(v256_u *)&local_58[12];
-    *(v256_u *)v9 = v11;
-    v12 = (struct s_14398f570_2 *)v9->f0x30_64;
+    *(v256_u *)v9 = v13;
+    v14 = (struct s_14398f570_2 *)v9->f0x30_64;
     v9->f0x30_64 = (uint64_t)a3;
-    if (v12 != NULL) {
-        v13 = (struct s_14398f570_34 *)v12->f0x18_64;
-        v14 = v12->f0x10_32;
-        v12->f0x10_32 = v14 - 1;
-        if (v14 == 1) {
-            v15 = (void *)v12->f0x0_64;
-            VTCALL(v15, 0)(v12, 1, v15,   &v12);
+    if (v14 != NULL) {
+        v15 = (struct s_14398f570_34 *)v14->f0x18_64;
+        v16 = atomic_add32((uint64_t)&v14->f0x10_32, 0xffffffff);
+        if (v16 == 1) {
+            v17 = (void *)v14->f0x0_64;
+            VTCALL(v17, 0)(v14, 1, v17,   &v14);
         }
-        if (v13 != NULL) {
-            v16 = v13->f0x10_32;
-            v13->f0x10_32 = v16 - 1;
-            if (v16 == 1) {
-                VCALL(v13, 0)(v13, 1,   &v12);
+        if (v15 != NULL) {
+            v18 = atomic_add32((uint64_t)&v15->f0x10_32, 0xffffffff);
+            if (v18 == 1) {
+                VCALL(v15, 0)(v15, 1,   &v14);
             }
         }
     }

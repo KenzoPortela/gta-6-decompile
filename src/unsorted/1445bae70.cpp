@@ -18,7 +18,7 @@ uint64_t class_146637080::vf91(uint64_t a2)
     if (v1 == 2) {
         v2 = this->f0x6d_8;
         if (v2 != 0) {
-            v3 = ((char *)((void *)this)) + ((uint64_t)v2 << 2);
+            v3 = (void *)this + ((uint64_t)v2 << 2);
             v4 = (void *)VCALL(v3, 1)(v3);
             return VCALL(v4, 12)(v4);
         }
@@ -27,7 +27,7 @@ uint64_t class_146637080::vf91(uint64_t a2)
         if (v1 == 0) {
             v6 = this->f0x6d_8;
             if (v6 != 0) {
-                v7 = ((char *)((void *)this)) + ((uint64_t)v6 << 2);
+                v7 = (void *)this + ((uint64_t)v6 << 2);
                 v8 = (void *)VCALL(v7, 2)(v7, a2, v6);
                 return VCALL(v8, 20)(v8, (uint32_t)a2);
             }

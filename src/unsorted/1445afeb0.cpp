@@ -14,15 +14,15 @@ struct class_146634ce0 *class_146634ce0::ctor(struct class_146568df0 *a2, struct
     uint128_t v2;
     uint128_t local_28;
 
-    ((struct class_146636050 *)((struct class_146636050 *)this))->ctor(a3, a4, ((void *)(a5)), a6);
-    this->vt = ((struct class_146634ce0_vtbl *)((void *)&g_146634ce0));
+    ((struct class_146636050 *)((struct class_146636050 *)this))->ctor(a3, a4, a5, a6);
+    this->vt = (void *)&g_146634ce0;
     this->f0x18_64 = (uint64_t)&g_1466350a0;
     this->f0xd8_64 = (uint64_t)a2;
-    *(v256_u *)(((char *)((void *)this)) + 320) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 224) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 256) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 288) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 332) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 320) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 224) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 256) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 288) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 332) = v256(0, 0, 0, 0);
     v1 = (void *)a2->f0x50_64;
     if (v1 == NULL) {
         v2 = 0;
@@ -30,7 +30,7 @@ struct class_146634ce0 *class_146634ce0::ctor(struct class_146568df0 *a2, struct
         v2 = *(uint128_t *)v1;
     }
     local_28 = v2;
-    this->vf20(((struct s_140725550_2 *)(&local_28)));
+    this->vf20(&local_28);
     this->f0xb8_32 = ((uint32_t)*(uint8_t *)(this->f0xd8_64 + 88) << 14) | (this->f0xb8_32 & 0xffffbfff);
     return this;
 }

@@ -24,9 +24,10 @@ void sub_140558190(struct s_140558190_0 *a1)
     VCALL(v1, 0)(v1); return;
 }
 
-void class_14647b528::vf0()
+uint64_t class_14647b528::vf0()
 {
     void *v1;
+    uint64_t v2;
     uint8_t local_76f8[30448];
 
     __chkstk();
@@ -37,12 +38,12 @@ void class_14647b528::vf0()
     if (v1 != NULL) {
         VCALL(v1, 7)(v1);
     }
-    sub_144ecfa30(((struct s_144ecfa30_0 *)(local_76f8)));
+    v2 = sub_144ecfa30(((struct s_144ecfa30_0 *)(local_76f8)));
     this->f0x3c_8 = 0;
-    return;
+    return v2;
 }
 
-void class_146480a10::vf7()
+uint64_t class_146480a10::vf7()
 {
     uint64_t v1;
 
@@ -54,7 +55,7 @@ void class_146480a10::vf7()
     if (v1 != 0) {
         this->vt->vf8(this);
     }
-    this->vt->vf9(this); return;
+    return this->vt->vf9(this);
 }
 
 int8_t class_14647bb40::vf5()

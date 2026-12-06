@@ -6,7 +6,7 @@
 #include "unsorted/14402ada0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1439a0130(struct s_1439a0130_0 *a1, uint8_t a2, uint32_t a3)
+int32_t sub_1439a0130(struct s_1439a0130_0 *a1, uint8_t a2, uint32_t a3)
 {
     uint16_t v1;
     void *v2, *v4, *v8;
@@ -86,5 +86,5 @@ void sub_1439a0130(struct s_1439a0130_0 *a1, uint8_t a2, uint32_t a3)
     *(uint32_u *)v8 = (uint32_t)a2 ^ 0x11;
     *(uint32_u *)(v8 + 8) = a3;
     *(uint8_t *)(v8 + 12) = 1;
-    sub_14402ada0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 760), a1); return;
+    return sub_14402ada0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 760), a1);
 }

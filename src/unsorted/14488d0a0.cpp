@@ -5,7 +5,7 @@
 #include "unsorted/1401a5f20.h"
 #include "unsorted/141788d70.h"
 
-void class_1466841e0::vf9()
+int32_t class_1466841e0::vf9()
 {
     uint32_t v1, v2;
 
@@ -18,5 +18,5 @@ void class_1466841e0::vf9()
     this->f0x210_32 = v2;
     this->f0x1f4_32 = 0;
     this->f0x214_32 = 0;
-    return;
+    return 0;
 }

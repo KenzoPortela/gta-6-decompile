@@ -39,10 +39,10 @@ uint64_t sub_143df6c00(struct s_143df6c00_0 *a1, struct s_143df6c00_1 *a2)
     default:
         __unreachable();
     }
-    return sub_14154ddf0(a1->f0x10_64, v2);
+    return sub_14154ddf0(a1->f0x10_64, v2, 240);
 }
 
-void sub_143df6c60(struct s_143df6c60_0 *a1)
+uint64_t sub_143df6c60(struct s_143df6c60_0 *a1)
 {
     struct s_143df6c60_32 *v1;
     struct s_143df6c00_1 *v2;
@@ -65,5 +65,5 @@ void sub_143df6c60(struct s_143df6c60_0 *a1)
     }
     v7 = sub_143df6c00(v3, v2);
     *(uint64_u *)a1->f0x8_64 = v7;
-    return;
+    return v7;
 }

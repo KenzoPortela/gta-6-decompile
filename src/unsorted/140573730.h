@@ -69,7 +69,7 @@ struct s_140573730_0;
 struct s_14001cf20_0;
 struct s_140573880_0;
 
-void sub_140573730(struct s_140573730_0 *a1);
+uint64_t sub_140573730(struct s_140573730_0 *a1);
 void sub_1405737d0(struct s_1405737d0_0 *a1);
 void sub_140573880(struct s_140573880_0 *a1);
 

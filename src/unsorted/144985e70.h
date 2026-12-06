@@ -19,7 +19,7 @@ extern const v256_t g_146182b00;
 extern const v256_t g_146182b20;
 extern const v256_t g_146182b60;
 
-void sub_144985e70(void);
+struct s_144985eb0_0 *sub_144985e70(void);
 void sub_144985ea0(uint64_t a1, struct s_144985eb0_0 *a2);
 struct s_144985eb0_0 *sub_144985eb0(struct s_144985eb0_0 *a1);
 

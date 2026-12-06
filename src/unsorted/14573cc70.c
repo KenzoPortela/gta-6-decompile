@@ -9,8 +9,8 @@ void sub_14573cc70(struct s_14573cc70_0 *a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_14111ffa0_0 *v4;
+    uint64_t v3, v4;
+    struct s_14111ffa0_0 *v5;
 
     a1->f0x2c_8 = a1->f0x2c_8 | 8;
     if ((uint8_t)sub_141362390(a1) != 0) {
@@ -21,13 +21,14 @@ void sub_14573cc70(struct s_14573cc70_0 *a1)
         return;
     }
     v2 = (void *)a1->f0x18_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = (struct s_14111ffa0_0 *)sub_14135ee10(*(uint64_u *)(v2 + v3));
-        if (v4 != NULL) {
-            sub_14111ffa0(v4, 3);
+        v5 = (struct s_14111ffa0_0 *)sub_14135ee10(*(uint64_u *)(v2 + v4));
+        if (v5 != NULL) {
+            sub_14111ffa0(v5, 3);
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return;
 }

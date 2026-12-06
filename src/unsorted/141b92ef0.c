@@ -44,7 +44,7 @@ void sub_141b92ef0(struct s_141b92ef0_0 *a1)
         local_88 = v9;
         local_98 = v9;
         if ((uint8_t)sub_144ea88c0(&local_68, &local_78, &local_88, &local_98) == 0) goto continue_b5;
-        if ((uint8_t)VCALL(v7, 8)(v7, &local_a8, &local_88, &local_98)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 8))(v7, &local_a8, &local_88, &local_98)   != 0) {
             sub_141b5d690(v6, 1, 0, 0);
         }
     continue_b5:

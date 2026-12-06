@@ -22,7 +22,7 @@ void sub_140fa1010(struct class_1463c0050 *a1)
     if (v2 != NULL) {
         v3 = v2->f0x4_16;
         a1->f0x538_16 = v3;
-        if (__builtin_expect(!!(((uint8_t)v3 & 0x20) != 0), 0)) {
+        if (((uint8_t)v3 & 0x20) != 0) {
             sub_14307b610(a1);
         }
         sub_140fa1080(a1, v2->f0x48_32, v2->f0x4c_8);

@@ -49,7 +49,7 @@ void sub_14254fef0(struct s_14254fef0_0 *a1)
                     v11 = v11 + 1;
                     if (v9 == v11) {
                         if ((v12 & 1) != 0) goto continue_b51;
-                        goto L_14254ffd7;
+                        goto L_b14;
                     }
                     v13 = (void *)v13 + 16;
                 }
@@ -59,7 +59,7 @@ void sub_14254fef0(struct s_14254fef0_0 *a1)
             } while (v11 != v9);
             goto continue_b51;
         }
-    L_14254ffd7:
+    L_b14:
         if (v9 != a1->f0xa_16) {
             v14 = v9;
         } else {

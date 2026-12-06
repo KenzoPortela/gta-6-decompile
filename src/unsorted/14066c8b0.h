@@ -22,8 +22,8 @@ extern uint8_t g_14927fa88[];
 extern uint8_t g_14927fa98[];
 extern uint8_t g_14927faa8[];
 
-void sub_14066c8b0(void);
-void sub_14066c910(struct s_14066c910_0 *a1, void *a2, uint8_t a3);
+int32_t sub_14066c8b0(void);
+int32_t sub_14066c910(struct s_14066c910_0 *a1, void *a2, uint8_t a3);
 
 #ifdef __cplusplus
 }

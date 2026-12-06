@@ -18,7 +18,7 @@ int8_t sub_1419abd80(void *a1, void *a2)
     if (a1 == NULL) {
         return 0;
     }
-    if ((uint32_t)VCALL(a1, 2)(a1)   != 0x4f31c2d3) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 2))(a1)   != 0x4f31c2d3) {
         return 0;
     }
     sub_144f61f00(&local_24);

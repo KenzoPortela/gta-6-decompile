@@ -3,6 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_141c03350_0 s_1406b19e0_16
 #define s_141c02f00_32 s_140001550_32
 #define s_141c02f00_33 s_140003a10_33
 #define s_141c02f00_35 s_140001550_33
@@ -13,7 +14,6 @@ extern "C" {
 #define s_141c02f00_40 s_140003a10_33
 #define s_141c02f00_41 s_140003a10_33
 #define s_141c02f00_42 s_140003a10_33
-#define s_141c03350_0 s_14014bac0_33
 #define s_141c03370_0 s_140c272f0_34
 #define s_141c034a0_1 s_140007210_32
 #define s_141c034a0_33 s_140007b80_0
@@ -51,13 +51,13 @@ struct s_141c034a0_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141c034a0_32) == 76, "");
 
-struct s_14014bac0_33;
+struct s_1406b19e0_16;
 struct s_140c272f0_34;
 struct s_141c034a0_0;
 struct s_140007210_32;
 
 uint64_t sub_141c02f00(uint32_t a1, uint64_t a2);
-void sub_141c03350(struct s_141c03350_0 *a1, void *a2);
+uint64_t sub_141c03350(struct s_141c03350_0 *a1, void *a2);
 void *sub_141c03370(struct s_141c03370_0 *a1, uint64_t a2, uint8_t a3);
 void sub_141c034a0(struct s_141c034a0_0 *a1, struct s_141c034a0_1 *a2, uint32_t a3, uint32_t a4);
 

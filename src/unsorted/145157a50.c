@@ -151,9 +151,9 @@ L_b12:
     return 1;
 }
 
-uint128_t sub_145157fd0(void *a1)
+void sub_145157fd0(void *a1)
 {
     *(uint64_u *)a1 = 0x3f8000003f800000;
     *(uint64_u *)(a1 + 8) = 0x3f8000003f800000;
-    return u128(0x3f8000003f800000, 0x3f8000003f800000);
+    return;
 }

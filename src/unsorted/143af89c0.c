@@ -18,7 +18,7 @@ void sub_143af89c0(struct s_143af89c0_0 *a1)
     v1->f0x224_8 = v1->f0x224_8 & 0xfe;
     sub_1415a7a10(v1->f0x8_64, &g_14ab440c8);
     v2 = (struct s_143af89c0_33 *)a1->f0x8_64;
-    if ((uint8_t)VCALL(v2, 22)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 22))(v2)   == 0) {
         return;
     }
     v3 = (struct s_143af89c0_33 *)a1->f0x8_64;

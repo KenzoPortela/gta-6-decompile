@@ -7,13 +7,13 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/144ea5b80.h"
 
-void sub_140969c00(void)
+uint64_t sub_140969c00(void)
 {
     sub_140969c90();
-    sub_140969c20(); return;
+    return sub_140969c20();
 }
 
-void sub_140969c20(void)
+uint64_t sub_140969c20(void)
 {
     uint32_t v1;
     uint64_t v2;
@@ -31,14 +31,14 @@ void sub_140969c20(void)
             v2 = v2 + 1;
         } while (v1 != v2);
     }
-    sub_144d9dab0(&g_148fc3130); return;
+    return sub_144d9dab0(&g_148fc3130);
 }
 
 void sub_140969c90(void)
 {
     uint32_t v1, v2, v3;
     void *v4;
-    uint64_t v5;
+    uint64_t v5, v7;
     struct s_140969c90_32 *v6;
 
     sub_140004b40(&g_148fc01c8);
@@ -55,9 +55,10 @@ void sub_140969c90(void)
             v6 = *(ptr_u *)&g_148fc3100;
             sub_144ea5b80(v6, *(int32_u *)(v4 + (uint64_t)*(uint32_u *)&g_148fc30f4 * 4008) * v6->f0x28_64 + v6->f0x10_64);
             *(uint32_u *)(v4 + (uint64_t)*(uint32_u *)&g_148fc30f4 * 4008) = 0xffffffff;
-            if (v5 == 1) break;
             v4 = v4 + 4;
-            v5 = v5 - 1;
+            v7 = v5 - 1;
+            if (v5 == 1) break;
+            v5 = v7;
         }
     }
     sub_144d9dab0(&g_148fc01c8); return;

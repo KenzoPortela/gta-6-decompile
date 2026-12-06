@@ -15,7 +15,7 @@
 #include "unsorted/1450e6cc0.h"
 #include "unsorted/1455d13d0.h"
 
-struct class_14667b090 *sub_14010e720(struct s_142116d40_0 *a1, struct s_14010e720_1 *a2, struct class_14667b090 *a3, void *a4)
+void sub_14010e720(struct s_142116d40_0 *a1, struct s_14010e720_1 *a2, struct class_14667b090 *a3, void *a4)
 {
     uint32_t v1;
     void *v2, *v3, *v4;
@@ -78,12 +78,12 @@ struct class_14667b090 *sub_14010e720(struct s_142116d40_0 *a1, struct s_14010e7
             break;
         case 3:
             local_38 = u128(0x3f8000003f800000, 0x3f8000003f800000);
-            class_14667b090__ctor(a3, &local_38);
+            ((struct class_14667b090 *)(a3))->ctor(&local_38);
             sub_144fda1a0(a1, a2, a3, a4);
             break;
         default:
             __unreachable();
         }
     }
-    return a3;
+    return;
 }

@@ -12,8 +12,8 @@ void sub_1400c7e20(struct s_1400c7e20_0 *a1, struct s_1400c7e20_1 *a2, uint32_t 
     float v9;
 
     a2->f0x4_32 = 0;
-    if (__builtin_expect(!!(a3 != 0), 0)) {
-        if (__builtin_expect(!!(a3 != 1), 0)) {
+    if (a3 != 0) {
+        if (a3 != 1) {
             if (a3 != 2) {
                 return;
             }
@@ -25,7 +25,7 @@ void sub_1400c7e20(struct s_1400c7e20_0 *a1, struct s_1400c7e20_1 *a2, uint32_t 
         *(uint64_u *)&a2->f0x4_32 = 0x600000003;
         *(uint64_u *)((void *)a2 + 12) = 7;
         v1 = (struct s_1400c7e20_32 *)a1->f0x188_64;
-        if (__builtin_expect(!!((v1->f0x1a4_8 & 0x20) == 0), 0)) {
+        if ((v1->f0x1a4_8 & 0x20) == 0) {
             if ((v1->f0x1a5_8 & 1) != 0) {
                 v2 = 2;
                 a2->f0x14_32 = v2;

@@ -32,7 +32,7 @@ struct class_1465ecb20;
 
 extern const uint8_t g_1465ecb20[];
 
-void sub_141943200(void);
+struct class_1465ecb20 *sub_141943200(void);
 
 #ifdef __cplusplus
 }

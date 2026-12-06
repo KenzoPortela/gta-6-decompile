@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1445dd1f0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140057970.h"
 #include "unsorted/140180fe0.h"
@@ -24,8 +24,9 @@ void sub_1445dd1f0(struct s_1445dd1f0_0 *a1, uint32_t a2)
     struct s_1445dd1f0_37 *v6;
     struct s_1445dd1f0_33 *v8;
     struct s_1445dd1f0_34 *v12;
-    void *v16, *v21;
+    void *v16;
     struct s_1445dd1f0_35 *v17;
+    struct class_14663bde0 *v21;
     uint8_t local_168[32];
     uint64_t local_148;
     uint32_t local_140;
@@ -138,7 +139,7 @@ L_b17:
     v20 = *(uint64_u *)&local_138[256];
     if (v19 == 0) {
         v21 = *(ptr_u *)&g_14abcc310;
-        VCALL(v21, 12)(v21, v20);
+        v21->vt->vf12__purecall(v21, v20);
         return;
     }
     v22 = v19 < 9 ? (uint64_t)local_138 : v20;
@@ -159,6 +160,6 @@ L_b17:
     } while (v23 < local_140);
     v20 = *(uint64_u *)&local_138[256];
     v21 = *(ptr_u *)&g_14abcc310;
-    VCALL(v21, 12)(v21, v20);
+    v21->vt->vf12__purecall(v21, v20);
     return;
 }

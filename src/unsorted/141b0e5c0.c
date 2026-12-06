@@ -16,7 +16,7 @@ void sub_141b0e5c0(struct s_141b0e5c0_0 *a1, struct s_14084f600_0 *a2, void *a3,
 {
     uint8_t v1, v3;
     void *v2, *v18, *v19;
-    uint64_t v4, v22, v23;
+    uint64_t v4, v22, v23, v24;
     uint32_t v5;
     uint128_t v6, v7, v8, v9, v10, v11, v12, v14, v15, v16, v17, v20;
     float v13;
@@ -140,12 +140,13 @@ void sub_141b0e5c0(struct s_141b0e5c0_0 *a1, struct s_14084f600_0 *a2, void *a3,
     *(uint128_t *)v19 = v_fmax_x86_32x4(v20, *(uint128_u *)v19);
     v21 = a1->f0xd0_32;
     if (v21 != 0) {
-        v22 = 0;
+        v22 = (int64_t)v21 << 4;
+        v23 = 0;
         do {
-            v23 = (uint64_t)a1 + v22 + 48;
-            *(uint128_t *)v23 = v_fmul32x4(v_fmin_x86_32x4(v_shuffle32x4(v9, v9, 0, 1, 6, 5), v_fmax_x86_32x4(v_shuffle32x4(v8, v8, 0, 1, 6, 5), *(uint128_u *)v23)), *(uint128_u *)(a3 + 720));
-            v22 = v22 + 16;
-        } while ((uint64_t)((int64_t)v21 << 4) != v22);
+            v24 = (uint64_t)a1 + v23 + 48;
+            *(uint128_t *)v24 = v_fmul32x4(v_fmin_x86_32x4(v_shuffle32x4(v9, v9, 0, 1, 6, 5), v_fmax_x86_32x4(v_shuffle32x4(v8, v8, 0, 1, 6, 5), *(uint128_u *)v24)), *(uint128_u *)(a3 + 720));
+            v23 = v23 + 16;
+        } while (v22 != v23);
     }
     sub_141b0ea60(local_368);
     sub_144d9dab0(v2);

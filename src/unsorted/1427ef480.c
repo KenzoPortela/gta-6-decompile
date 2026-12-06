@@ -110,7 +110,7 @@ void sub_1427ef4c0(void *a1)
         }
     }
     sub_140115780(v1);
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 40);
     return;
 }
 

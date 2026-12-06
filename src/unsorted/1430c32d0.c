@@ -18,10 +18,10 @@ int8_t sub_1430c32d0(struct s_1430c32d0_0 *a1, uint32_t a2, int32_t a3)
         a1 = (struct s_1430c32d0_0 *)a1->f0x80_64;
         if (a1 == NULL) break;
         v1 = (void *)a1->f0x18_64;
+        v2 = v2 + 1;
         if (v1 != NULL) {
             return (*(uint32_u *)v1 >> (a2 & 0x1f)) & 1;
         }
-        v2 = v2 + 1;
     }
     v1 = *(ptr_u *)(*(uint64_u *)&g_14abbef18 + 24);
     if (v1 == NULL) {

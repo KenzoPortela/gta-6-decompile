@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14576a800.h"
 
-void sub_14576a800(void)
+int32_t sub_14576a800(void)
 {
-    return;
+    return 4;
 }

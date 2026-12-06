@@ -14,7 +14,7 @@ void class_1465cc140::vf6()
     if (v1 != NULL) {
         sub_14186f170(v1);
         sub_145402550(v1);
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 32);
     }
     this->f0x30_64 = 0;
     return;

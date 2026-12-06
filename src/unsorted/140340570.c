@@ -32,8 +32,7 @@ void sub_140340570(struct s_140340570_0 *a1, uint64_t a2)
     uint8_t local_68[40];
 
     v1 = *(uint32_u *)&g_146d82780;
-    v2 = a1->f0x64_32;
-    a1->f0x64_32 = v1;
+    v2 = atomic_xchg32((uint64_t)&a1->f0x64_32, v1);
     if (v2 == v1) {
         return;
     }
@@ -88,9 +87,8 @@ void sub_140340570(struct s_140340570_0 *a1, uint64_t a2)
             v18 = v15->f0x4_32;
             for (;;) {
                 if ((uint32_t)v18 == v16) goto L_b20;
-                v19 = v15->f0x4_32;
+                v19 = atomic_cas32((uint64_t)&v15->f0x4_32, (uint32_t)v18, (uint32_t)(v18 + 1));
                 v20 = (uint32_t)v18 == v19;
-                v15->f0x4_32 = v20 ? (uint32_t)(v18 + 1) : v19;
                 v21 = v20 ? v18 : (uint64_t)v19;
                 if ((uint32_t)v18 == v19) {
                     *(uint16_u *)(v15->f0x8_64 + ((uint64_t)(uint32_t)v21 << 1)) = v14;

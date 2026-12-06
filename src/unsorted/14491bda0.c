@@ -32,7 +32,7 @@ uint64_t sub_14491bde0(void *a1, struct s_14491bde0_1 *a2)
     if (v1 == NULL) {
         return   (uint64_t)a1;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_14491be20)(v1, *(uint32_u *)a1);
+    return sub_14491be20(v1, *(uint32_u *)a1);
 }
 
 void sub_14491be00(struct s_14491be00_0 *a1, struct s_14491be00_1 *a2, uint32_t a3)

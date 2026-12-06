@@ -32,7 +32,7 @@ struct class_14655f280;
 struct s_145108a10_0;
 struct s_144ad9ac0_2;
 
-float sub_145108a10(struct s_145108a10_0 *a1, struct s_145108a10_1 *a2, struct class_14655f280 *a3, uint32_t a4);
+void sub_145108a10(struct s_145108a10_0 *a1, struct s_145108a10_1 *a2, struct class_14655f280 *a3, uint32_t a4);
 
 #ifdef __cplusplus
 }

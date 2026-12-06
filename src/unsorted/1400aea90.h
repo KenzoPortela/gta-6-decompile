@@ -255,7 +255,7 @@ int32_t sub_1400aec80(struct s_1400aec80_0 *a1, struct s_1400aec80_1 *a2, void *
 void sub_1400aee10(struct s_1400aee10_0 *a1, struct s_1400aee10_1 *a2, uint64_t a3);
 void sub_1400afd20(struct s_1400afd20_0 *a1, void *a2);
 void sub_1400afd30(struct s_1400afd30_0 *a1, struct s_1400afd30_1 *a2, void *a3);
-void sub_1400aff80(struct s_1400aff80_0 *a1);
+uint64_t sub_1400aff80(struct s_1400aff80_0 *a1);
 struct s_1400affa0_0 *sub_1400affa0(struct s_1400affa0_0 *a1, struct s_1400affa0_1 *a2, uint32_t a3, void *a4, uint64_t a5, uint8_t a6);
 void *sub_1400b0050(struct s_1400b0050_0 *a1, uint64_t a2, uint64_t a3);
 

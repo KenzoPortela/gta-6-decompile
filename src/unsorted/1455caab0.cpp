@@ -5,12 +5,12 @@
 #include "unsorted/141015ba0.h"
 #include "unsorted/1417c7ef0.h"
 
-void class_1465ba3d0::vf6(uint64_t a2)
+uint64_t class_1465ba3d0::vf6(uint64_t a2)
 {
-    uint64_t v1, v4, v6;
+    uint64_t v1, v4, v5;
     uint32_t v2;
     void *v3;
-    struct s_1455caab0_33 *v5;
+    struct s_1455caab0_33 *v6;
 
     v1 = *(uint64_u *)(this->f0x48_64 + 32);
     if (v1 != 0) {
@@ -18,19 +18,20 @@ void class_1465ba3d0::vf6(uint64_t a2)
     }
     v2 = this->f0x64_32;
     if (v2 == 0) {
-        return;
+        return v1;
     }
     v3 = (void *)this->f0x68_64;
-    v4 = 0;
+    v4 = (uint64_t)v2 << 3;
+    v5 = 0;
     do {
-        v5 = ((struct s_140521ec0_0 *)(*(ptr_u *)(((char *)(v3)) + v4)));
-        v6 = *(uint64_u *)(v5->f0x0_64 + 48);
-        if (v6 != (uint64_t)sub_141015ba0) {
-            ((fn_t)v6)(v5);
+        v6 = *(ptr_u *)(v3 + v5);
+        v1 = *(uint64_u *)(v6->f0x0_64 + 48);
+        if (v1 != (uint64_t)sub_141015ba0) {
+            v1 = ((fn_t)v1)(v6);
         } else {
-            v5->f0x90_64 = a2;
+            v6->f0x90_64 = a2;
         }
-        v4 = v4 + 8;
-    } while ((uint64_t)v2 << 3 != v4);
-    return;
+        v5 = v5 + 8;
+    } while (v4 != v5);
+    return v1;
 }

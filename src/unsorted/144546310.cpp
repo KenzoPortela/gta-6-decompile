@@ -6,8 +6,8 @@
 uint128_t class_14662c390::vf1()
 {
     this->f0x80_32 = 0xffffffff;
-    *(uint64_u *)(((char *)((void *)this)) + 136) = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 144) = 0xffffffffffffffff;
+    *(uint64_u *)((void *)this + 136) = 0;
+    *(uint64_u *)((void *)this + 144) = 0xffffffffffffffff;
     this->f0xa0_64 = 0;
     this->f0xac_16 = 0;
     this->f0xae_8 = 0;

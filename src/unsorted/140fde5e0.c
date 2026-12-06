@@ -84,10 +84,12 @@ uint64_t sub_140fde750(uint32_t a1)
         v2 = *(ptr_u *)&g_14abbe2e8;
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-        if ((~v4 & v2->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
-            v5 = v3 * v2->f0x8_32 + v2->f0x0_64;
-            sub_144d9dab0(&g_1499ab378);
-            return v5;
+        if ((~v4 & v2->f0x30_32) == 0) {
+            if ((v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
+                v5 = v3 * v2->f0x8_32 + v2->f0x0_64;
+                sub_144d9dab0(&g_1499ab378);
+                return v5;
+            }
         }
     }
     v5 = 0;

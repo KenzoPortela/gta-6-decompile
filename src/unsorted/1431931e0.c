@@ -138,17 +138,17 @@ int32_t sub_143193340(uint32_t a1, uint32_t a2, uint32_t a3)
         switch ((uint64_t)a2) {
         case 0:
             v8 = a3;
-            sub_14013fb30(v7, local_14, v8);
+            sub_14013fb30(v7, local_14, v8, 0);
             v9 = (uint64_t)local_14;
             return *(uint32_u *)v9;
         case 1:
             v8 = (uint64_t)a3 | 0x100000000;
-            sub_14013fb30(v7, local_14, v8);
+            sub_14013fb30(v7, local_14, v8, 0);
             v9 = (uint64_t)local_14;
             return *(uint32_u *)v9;
         case 2:
             v8 = (uint64_t)a3 | 0x200000000;
-            sub_14013fb30(v7, local_14, v8);
+            sub_14013fb30(v7, local_14, v8, 0);
             v9 = (uint64_t)local_14;
             return *(uint32_u *)v9;
         case 3:
@@ -175,7 +175,7 @@ int32_t sub_143193340(uint32_t a1, uint32_t a2, uint32_t a3)
             __unreachable();
         }
         v8 = v10 | v11;
-        sub_14013fb30(v7, local_14, v8);
+        sub_14013fb30(v7, local_14, v8, 0);
         v9 = (uint64_t)local_14;
         v6 = *(uint32_u *)v9;
     }

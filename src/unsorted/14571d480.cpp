@@ -6,16 +6,16 @@
 
 void class_1465b5218::vf1()
 {
+    struct class_1465b5218 *self = this;
     uint32_t v1;
     void *v2;
 
-    v1 = this->f0x34_32;
-    this->f0x34_32 = v1 == 0 ? 1 : v1;
+    v1 = atomic_cas32((uint64_t)&self->f0x34_32, 0, 1);
     if (-v1 == 0) {
-        v2 = (void *)this->f0x10_64;
+        v2 = (void *)self->f0x10_64;
         if (v2 != NULL) {
-            this->vt->vf0_deleting_dtor(this, 0);
-            sub_140093420(v2, ((uint64_t)(this))); return;
+            self->vt->vf0_deleting_dtor(self, 0);
+            sub_140093420(v2, self); return;
         }
     }
     return;

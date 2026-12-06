@@ -20,8 +20,8 @@ struct class_1462ee390;
 
 extern uint32_t g_146917fd8;
 
-void class_1462ee390__vf1(uint64_t a1, void *a2);
-void class_1462ee390__vf2(uint64_t a1, void *a2);
+int8_t class_1462ee390__vf1(uint64_t a1, void *a2);
+void *class_1462ee390__vf2(uint64_t a1, void *a2);
 void sub_1427e4d00(struct class_1462ee390 *a1);
 void sub_1427e4f00(void *a1);
 

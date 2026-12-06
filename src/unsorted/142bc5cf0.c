@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142bc5cf0.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140018d40.h"
 #include "unsorted/1400554e0.h"
 #include "unsorted/1400f0e10.h"
@@ -15,12 +16,12 @@
 #include "unsorted/144fefc30.h"
 #include "unsorted/145376d50.h"
 
-void sub_142bc5cf0(void)
+int32_t sub_142bc5cf0(void)
 {
     int32_t v1, v25, v26;
-    uint32_t v2, v8, v11, v14, v17, v20, v23, v29, v31;
+    uint32_t v2, v8, v11, v14, v17, v20, v23, v29, v30;
     void *v3, *v27, *v32;
-    uint64_t v4, v9, v12, v15, v18, v21, v24, v30, v33;
+    uint64_t v4, v9, v12, v15, v18, v21, v24, v31, v33;
     struct s_142bc5cf0_32 *v5;
     struct s_142bc5cf0_33 *v6;
     struct s_14150de40_0 *v7;
@@ -154,7 +155,7 @@ void sub_142bc5cf0(void)
             v6->f0x8_32 = 0;
             v6->f0x10_64 = 0;
             sub_144fefc30(v6);
-            sub_144d9c130(v6);
+            sub_144d9c130(v6, 104);
             v25 = *(uint32_u *)&g_147bdf348;
             v5 = (struct s_142bc5cf0_32 *)v5->f0x10_64;
             if (v5 != NULL) continue;
@@ -178,24 +179,25 @@ void sub_142bc5cf0(void)
 L_b48:
     v29 = *(uint32_u *)&g_147bdf350;
     if (((v29 != 0) & (v2 != 0)) != 1) {
+        v30 = v29;
         *(uint32_u *)&g_147bdf350 = 0;
-        return;
+        return v30;
     }
-    v30 = 0;
-    v31 = v29;
+    v31 = 0;
+    v30 = v29;
     do {
         v32 = *(ptr_u *)&g_147bdf340;
-        v33 = v30 << 3;
+        v33 = v31 << 3;
         v34 = *(ptr_u *)(v32 + v33);
         if (v34 == NULL) goto continue_b60;
         v35 = *(ptr_u *)&g_147bdf358;
         if (v35 == NULL) {
             do {
                 v34 = (struct s_142bc5cf0_34 *)v34->f0x10_64;
-                v31 = v31 - 1;
+                v30 = v30 - 1;
             } while (v34 != NULL);
         } else {
-            v31 = v31 - 1;
+            v30 = v30 - 1;
             for (;;) {
                 v36 = (struct s_142bc5cf0_34 *)v34->f0x10_64;
                 if (v35 != NULL) {
@@ -206,14 +208,14 @@ L_b48:
                 if (v36 == NULL) break;
                 v34 = v36;
                 v35 = *(ptr_u *)&g_147bdf358;
-                v31 = v31 - 1;
+                v30 = v30 - 1;
             }
             v32 = *(ptr_u *)&g_147bdf340;
         }
     continue_b60:
         *(uint64_u *)(v32 + v33) = 0;
-        v30 = v30 + 1;
-    } while (v30 < v2 && v31 != 0);
+        v31 = v31 + 1;
+    } while (v31 < v2 && v30 != 0);
     *(uint32_u *)&g_147bdf350 = 0;
-    return;
+    return v30;
 }

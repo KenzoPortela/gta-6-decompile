@@ -40,7 +40,7 @@ struct s_140ba4bb0_32;
 
 extern uint64_t g_1475287e0;
 
-void sub_140ba4e10(struct class_1461ced80 *a1, uint32_t a2, struct s_140ba4e10_2 *a3);
+int16_t sub_140ba4e10(struct class_1461ced80 *a1, uint32_t a2, struct s_140ba4e10_2 *a3);
 
 #ifdef __cplusplus
 }

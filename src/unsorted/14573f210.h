@@ -13,7 +13,7 @@ _Static_assert(sizeof(struct s_14573f230_0) == 672, "");
 
 struct s_14573f230_0;
 
-void class_1465adf70__vf35(void);
+int32_t class_1465adf70__vf35(void);
 int32_t sub_14573f230(struct s_14573f230_0 *a1);
 
 #ifdef __cplusplus

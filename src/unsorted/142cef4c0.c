@@ -16,12 +16,12 @@ void sub_142cef4c0(struct s_142cef4c0_0 *a1, void *a2, float a3)
 {
     uint32_t v1, v3, v4, v6, v9, v10;
     struct s_142cef4c0_32 *v2;
-    void *v5;
+    void *v5, *v16;
     uint64_t v7, v11, v12;
     struct s_142cef4c0_33 *v8;
     struct s_144ffa120_0 *v13;
     struct s_142cef4c0_34 *v14;
-    uint128_t v15, v16;
+    uint128_t v15, v17;
     uint128_t local_68;
     uint128_t local_58;
     uint128_t local_48;
@@ -66,9 +66,10 @@ void sub_142cef4c0(struct s_142cef4c0_0 *a1, void *a2, float a3)
             }
         }
     }
+    v16 = (void *)a1 + 32;
     sub_140d4dd50(a1->f0x30_32, a1->f0x48_32, &local_58, 0);
-    sub_144fa06b0((void *)a1 + 32, &local_68);
-    v16 = (uint128_t)as_u32(a3);
-    *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle32x4(v16, v16, 0, 0, 0, 0), local_58, local_68);
+    sub_144fa06b0(v16, &local_68);
+    v17 = (uint128_t)as_u32(a3);
+    *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle32x4(v17, v17, 0, 0, 0, 0), local_58, local_68);
     return;
 }

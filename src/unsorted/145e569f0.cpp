@@ -16,17 +16,17 @@ struct class_14662a700 *class_14662a700::vf0(uint32_t a2)
     void *v1;
     struct s_145e569f0_32 *v2;
 
-    this->vt = ((struct class_14662a700_vtbl *)((void *)&g_14662a700));
+    this->vt = (void *)&g_14662a700;
     this->f0xac_32 = 0;
     v1 = (void *)this->f0xb0_64;
     if ((uint64_t)this + 184 != (uint64_t)v1 && v1 != NULL) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     this->f0xa8_32 = 4;
     this->f0xb0_64 = 0;
     ((struct class_1461d2230 *)((struct class_1461d2230 *)this))->dtor();
     if (a2 != 0) {
-        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e2d190));
+        v2 = *(ptr_u *)&g_149e2d190;
         sub_14551cc70(v2, this);
         if (v2->f0x18_64 != 0) {
             sub_140189080(v2, this);

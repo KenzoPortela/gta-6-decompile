@@ -20,7 +20,7 @@ void sub_141bdd7f0(void *a1)
     if (*(uint64_u *)&g_148fdc900 == 0) {
         sub_1458c4b60();
     }
-    sub_1402a5ca0(&local_20, ((struct s_1400bd5f0_0 *)(&g_148fdc8f8)));
+    sub_1402a5ca0(&local_20, &g_148fdc8f8);
     v1 = local_20;
     v2 = v1 == 0;
     if (v2) {

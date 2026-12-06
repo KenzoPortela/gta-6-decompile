@@ -23,6 +23,7 @@ uint64_t class_1465e8f50__vf4(struct class_1465e8f50 *self, void *a2)
     v2 = self->f0xc0_32;
     v3 = *(ptr_u *)a2;
     v4 = v2 == -1;
+    v5 = (rax & 0xffffffffffffff00) | v4;
     if (((v3 == NULL) | v4) != 1) {
         v5 = sub_144e05fa0(v3->f0x8_64);
         if (v2 == (uint32_t)v5) {
@@ -50,7 +51,6 @@ uint64_t class_1465e8f50__vf4(struct class_1465e8f50 *self, void *a2)
     } else {
         v20 = *(uint128_t *)local_d8;
         v21 = *(uint128_t *)&local_d8[16];
-        v5 = (rax & 0xffffffffffffff00) | v4;
     }
     v22 = v_fadd32x4(v20, v20);
     v23 = v_shuffle32x4(v20, v20, 3, 3, 7, 7);

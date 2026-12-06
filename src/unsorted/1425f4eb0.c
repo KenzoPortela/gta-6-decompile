@@ -80,7 +80,7 @@ void sub_1425f4ef0(void)
     v6 = *(ptr_u *)local_620;
     v7 = v5 == NULL ? v6 : v5;
     v8 = (struct s_1425f4ef0_39 *)v7->f0x8_64;
-    if ((uint16_t)(v8->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+    if ((uint16_t)((uint32_t)v8->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
         v9 = *(ptr_u *)v2;
         *(uint16_u *)&local_628[4] = v7->f0x1c_16;
         *(uint32_u *)local_628 = v7->f0x18_32;
@@ -99,7 +99,7 @@ void sub_1425f4ef0(void)
     v12 = *(ptr_u *)local_620;
     v13 = v11 == NULL ? v12 : v11;
     v14 = (struct s_1425f4ef0_42 *)v13->f0x8_64;
-    if ((uint16_t)(v14->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+    if ((uint16_t)((uint32_t)v14->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
         v15 = *(ptr_u *)v2;
         *(uint16_u *)&local_628[4] = v13->f0x1c_16;
         *(uint32_u *)local_628 = v13->f0x18_32;

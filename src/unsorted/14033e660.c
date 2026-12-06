@@ -8,7 +8,7 @@ float sub_14033e660(struct s_14033e660_0 *a1)
 {
     uint32_t v1, v2;
     void *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     if (a1 == NULL) {
         v1 = 0;
@@ -18,12 +18,13 @@ float sub_14033e660(struct s_14033e660_0 *a1)
             v1 = 0;
         } else {
             v3 = (void *)a1->f0x1c8_64;
+            v4 = (uint64_t)v2 * 656;
             v1 = 0;
-            v4 = 0;
+            v5 = 0;
             do {
-                v1 = as_u32(f32_max_x86(as_f32(v1), *(float_u *)(v3 + v4 + 324)));
-                v4 = v4 + 656;
-            } while ((uint64_t)v2 * 656 != v4);
+                v1 = as_u32(f32_max_x86(as_f32(v1), *(float_u *)(v3 + v5 + 324)));
+                v5 = v5 + 656;
+            } while (v4 != v5);
         }
     }
     return as_f32(v1);

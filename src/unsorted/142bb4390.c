@@ -21,14 +21,14 @@ int8_t sub_142bb4390(struct s_142bb4390_0 *a1)
     uint8_t v4, v10, v13, v14, v15, v16, v17, v19;
     struct s_142bb4390_34 *v6;
     struct s_142bb4390_35 *v7;
-    uint64_t v8, v9, v21, v24, v26, v27;
+    uint64_t v8, v9, v21, v24, v25, v27, v28, v29;
     struct s_142bb4390_36 *v11;
     void *v12;
     int32_t v18;
     struct s_142bb4390_37 *v20;
     struct s_142bb4390_38 *v22;
     bool v23;
-    struct s_142bb4390_39 *v25;
+    struct s_142bb4390_39 *v26;
     uint64_t local_60;
 
     v1 = (struct s_142bb4390_32 *)a1->f0x28_64;
@@ -96,25 +96,25 @@ L_b24:
         v22 = (struct s_142bb4390_38 *)v20->f0x18_64;
         local_60 = 0;
         v23 = v21 == 0;
+        v24 = v23 ? v21 : v21 + 32;
         if (v23) {
-            v24 = 0;
+            v25 = 0;
         } else {
-            v24 = *(uint64_u *)v21;
+            v25 = *(uint64_u *)v21;
         }
-        v25 = (struct s_142bb4390_39 *)v22->f0x8_64;
-        if (v24 == sub_144e2ac50(v25->f0x28_64, v7->f0x1b8_64)) {
-            v26 = v23 ? v21 : v21 + 32;
-        } else {
-            sub_144e2abb0(v22->f0x10_64, &local_60, v25, v7);
+        v26 = (struct s_142bb4390_39 *)v22->f0x8_64;
+        if (v25 != sub_144e2ac50(v26->f0x28_64, v7->f0x1b8_64)) {
+            sub_144e2abb0(v22->f0x10_64, &local_60, v26, v7);
             v27 = local_60;
-            v26 = v27 == 0 ? v27 : v27 + 32;
+            v24 = v27 == 0 ? v27 : v27 + 32;
         }
-        sub_144da5740(v7, v22->f0x0_64, v26);
+        sub_144da5740(v7, v22->f0x0_64, v24);
         sub_144eecdc0(v3, v2, *(uint64_u *)(*(uint64_u *)&g_149975a40 + 24));
         sub_144e2aa90(&local_60);
         if (v5 != NULL) {
             QueryPerformanceCounter(&local_60);
-            v5->f0x0_64 = v5->f0x0_64 + (local_60 - r12);
+            v28 = local_60 - r12;
+            v29 = atomic_add64((uint64_t)v5, v28);
         }
         return 1;
     continue_142bb44ef:

@@ -74,11 +74,11 @@ int32_t sub_144fee360(uint64_t a1, void *a2, void *a3, void *a4, uint64_t a5)
     v19 = v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7));
     v20 = v_fcmp_ole32x4(v_fadd32x4(v_shuffle32x4(v19, v19, 0, 2, 4, 6), v_shuffle32x4(v19, v19, 1, 3, 5, 7)), 0);
     if ((*(uint8_t *)(a1 + 31) & 0x20) != 0 && v20 == 0) {
+        v6 = v6 ^ u128(0x8000000080000000, 0x8000000080000000);
         v21 = sub_140135d00(local_298, &local_2a8);
         v2 = *(uint128_t *)local_298;
         v3 = local_2a8;
         v20 = v_eq32x4(v21, v21);
-        v6 = v6 ^ u128(0x8000000080000000, 0x8000000080000000);
         rsi = (uint64_t)local_298;
     }
     v22 = v_fsub32x4(v_fmin_x86_32x4(v_fmin_x86_32x4(v1, v2), v3), v16);

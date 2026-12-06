@@ -12,12 +12,13 @@
 
 void sub_14012b320(struct class_14669c1d0 *a1)
 {
-    uint32_t v1, v4, v5, v9;
+    uint32_t v1, v4, v5, v10;
     uint64_t v2;
     struct s_14012b320_32 *v3;
     void *v6, *v7;
     struct s_14012b320_33 *v8;
-    struct class_1462b03e0 *v10;
+    uint16_t v9;
+    struct class_1462b03e0 *v11;
     uint8_t local_d0[184];
 
     if ((uint8_t)sub_142866c00(a1->f0x10_32) == 0) {
@@ -38,15 +39,15 @@ void sub_14012b320(struct class_14669c1d0 *a1)
                         if (*(uint8_t *)(((char *)(v7)) + 48) == 3) {
                             v8 = (struct s_14012b320_33 *)sub_144fdf400(*(uint32_u *)(((char *)(v7)) + 156));
                             if (v8 != NULL) {
-                                v8->f0x14_16 = v8->f0x14_16 & 0xfffb;
+                                v9 = atomic_and16((uint64_t)&v8->f0x14_16, 0xfffb);
                             }
                         }
-                        v9 = *(uint32_u *)&g_14abbef40;
-                        a1->f0x1c_32 = v9;
-                        v10 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
-                        ((struct class_146251bd0 *)((struct class_146251bd0 *)local_d0))->ctor(0, v9);
-                        v10->vt->vf1(v10, local_d0, 0);
-                        class_146209880__dtor((struct class_146209880 *)local_d0);
+                        v10 = *(uint32_u *)&g_14abbef40;
+                        a1->f0x1c_32 = v10;
+                        v11 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+                        ((struct class_146251bd0 *)((struct class_146251bd0 *)local_d0))->ctor(0, v10);
+                        v11->vt->vf1(v11, local_d0, 0);
+                        ((struct class_146209880 *)((struct class_146209880 *)local_d0))->dtor();
                     }
                 }
             }

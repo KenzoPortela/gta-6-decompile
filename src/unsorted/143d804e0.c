@@ -8,16 +8,17 @@ void sub_143d804e0(void)
 {
     void *v1;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = *(ptr_u *)&g_1499f7028;
     v2 = *(uint32_u *)&g_1499f7024;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 3;
+        v4 = 0;
         do {
-            sub_14528a6c0(*(uint64_u *)(v1 + v3));
-            v3 = v3 + 8;
-        } while ((uint64_t)v2 << 3 != v3);
+            sub_14528a6c0(*(uint64_u *)(v1 + v4));
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
     return;
 }

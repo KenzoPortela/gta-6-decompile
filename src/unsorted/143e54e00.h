@@ -90,13 +90,13 @@ extern uint64_t g_146c5a630;
 extern uint64_t g_146c5a6e8;
 extern uint64_t g_146c5a7d8;
 
-void sub_143e54e00(void);
+struct class_14655cbf0 *sub_143e54e00(void);
 void sub_143e54e30(uint64_t a1, struct class_14655cbf0 *a2);
 struct class_14659e650 *class_14655cbf0__vf1(void);
 struct class_14659e650 *class_14655bdd0__vf1(void);
 struct class_14659e650 *class_14655bde0__vf1(void);
 struct class_14659e650 *class_14655cbe0__vf1(void);
-void sub_143e55340(void);
+struct class_14655cbe0 *sub_143e55340(void);
 void sub_143e55380(uint64_t a1, struct class_14655cbe0 *a2);
 
 #ifdef __cplusplus

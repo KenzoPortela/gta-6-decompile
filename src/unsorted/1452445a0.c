@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1452445a0.h"
 
-uint128_t sub_1452445a0(void *a1, void *a2)
+void sub_1452445a0(void *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
 
@@ -27,5 +27,5 @@ uint128_t sub_1452445a0(void *a1, void *a2)
     *(uint128_t *)a1 = v12;
     *(uint128_t *)(a1 + 16) = v1;
     *(uint128_t *)(a1 + 32) = v_fmuladd32x4(v10, v_shuffle32x4(v12, v12, 2, 0, 5, 7), v_fmul32x4(v_shuffle32x4(v12, v12, 1, 2, 4, 7), v3));
-    return v1;
+    return;
 }

@@ -5,18 +5,18 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/145ae91d0.h"
 
-void class_14653f738::dtor()
+uint64_t class_14653f738::dtor()
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v9;
+    uint64_t v1, v2, v3, v4, v5, v6, v8, v10;
     uint32_t v7;
-    void *v8;
+    void *v9;
 
-    this->vt = ((struct class_14653f738_vtbl *)((void *)&g_14653f738));
-    sub_145ae9510(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 1344)));
-    sub_145ae94b0(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 1304)));
-    sub_145ae9570(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 1288)));
-    sub_141b32fa0(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 1240)));
-    sub_145ae9430(((struct s_1400f1680_0 *)(((char *)((void *)this)) + 1200)));
+    this->vt = (void *)&g_14653f738;
+    sub_145ae9510((void *)this + 1344);
+    sub_145ae94b0((void *)this + 1304);
+    sub_145ae9570((void *)this + 1288);
+    sub_141b32fa0((void *)this + 1240);
+    sub_145ae9430((void *)this + 1200);
     if (this->f0x4aa_16 != 0) {
         v1 = this->f0x4a0_64;
         if (v1 != 0) {
@@ -55,15 +55,17 @@ void class_14653f738::dtor()
     }
     this->f0xe0_64 = (uint64_t)&g_14653f760;
     v7 = this->f0x114_32;
-    if (v7 != 0) {
-        v8 = ((char *)((void *)this)) + 280;
-        v9 = ((uint64_t)v7 << 5) + ((uint64_t)v7 << 6);
+    if (v7 == 0) {
+        v8 = v7;
+    } else {
+        v9 = (void *)this + 280;
+        v10 = ((uint64_t)v7 << 5) + ((uint64_t)v7 << 6);
         do {
-            VCALL(v8, 0)(v8, 0);
-            v8 = ((char *)(v8)) + 96;
-            v9 = v9 - 96;
-        } while (v9 != 0);
+            v8 = VCALL(v9, 0)(v9, 0);
+            v9 = v9 + 96;
+            v10 = v10 - 96;
+        } while (v10 != 0);
     }
     this->f0x110_64 = 8;
-    return;
+    return v8;
 }

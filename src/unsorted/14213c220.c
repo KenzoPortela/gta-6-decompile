@@ -17,17 +17,19 @@ void sub_14213c220(struct s_14213c220_0 *a1, uint32_t a2, void *a3)
         v2 = *(uint64_u *)&g_14a4a0278;
         v3 = 0;
         do {
-            if (*(uint32_u *)(v2 + 4) == a2 && *(uint32_u *)(v2 + 8) == *(uint32_u *)a3) {
+            if (*(uint32_u *)(v2 + 4) != a2) goto continue_b3;
+            if (*(uint32_u *)(v2 + 8) == *(uint32_u *)a3) {
                 v4 = v3;
-                goto L_b6;
+                goto L_b7;
             }
+        continue_b3:
             v3 = v3 + 1;
             v2 = v2 + 48;
         } while (v1 != v3);
     }
     v4 = 0xffffffff;
     v2 = 0;
-L_b6:
+L_b7:
     a1->f0x0_32 = v4;
     a1->f0x8_64 = v2;
     sub_144d9dab0(&g_14a4a0280); return;

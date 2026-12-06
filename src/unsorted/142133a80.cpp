@@ -46,9 +46,9 @@ void sub_142133a80(struct class_1466a92e0 *a1, struct s_142133a80_1 *a2, void *a
             *(uint8_t *)a3 = 1;
         }
     } else {
-        v2 = ((char *)((void *)v1)) + 4;
-        v3 = (struct s_142133a80_33 *)sub_145229d80(((struct s_14000e2a0_36 *)(v2)));
-        v4 = (struct s_142133a80_34 *)sub_1451ba5a0(((struct s_14000e2a0_36 *)(v2)));
+        v2 = (void *)v1 + 4;
+        v3 = (struct s_142133a80_33 *)sub_145229d80(v2);
+        v4 = (struct s_142133a80_34 *)sub_1451ba5a0(v2);
         if (v4 == NULL || (v4->f0xc_8 & 0x16) == 0) {
             if (v3 == NULL || (v3->f0xc_8 & 0x16) == 0) {
                 *(ptr_u *)&local_d8[40] = a3;
@@ -60,7 +60,7 @@ void sub_142133a80(struct class_1466a92e0 *a1, struct s_142133a80_1 *a2, void *a
                     v7 = a1->f0x300_32;
                     v8 = *(float_u *)local_d8 + 0.5f;
                     v9 = 0;
-                    v10 = ((struct s_142133a80_35 *)(((char *)((void *)v5)) + 516));
+                    v10 = (void *)v5 + 516;
                     do {
                         v11 = (struct s_142133a80_36 *)sub_14509acd0(v2, (uint32_t)v9);
                         if (v11 == NULL) break;
@@ -85,15 +85,15 @@ void sub_142133a80(struct class_1466a92e0 *a1, struct s_142133a80_1 *a2, void *a
                         v10->f0x0_f32 = v19;
                     continue_b11:
                         v9 = v9 + 1;
-                        v10 = ((struct s_142133a80_35 *)(((char *)((void *)v10)) + 160));
+                        v10 = (void *)v10 + 160;
                     } while ((uint64_t)v6 != v9);
                 }
-                a2 = ((struct s_1400016d0_33 *)(*(ptr_u *)&local_d8[48]));
+                a2 = *(ptr_u *)&local_d8[48];
                 ((struct class_1463cd510 *)((struct class_1463cd510 *)((uint64_t)v5 + 352)))->vf13(a2);
                 v21 = *(ptr_u *)&local_d8[40];
                 v1 = (struct s_142133a80_32 *)a1->f0x308_64;
                 if ((*(uint8_t *)v21 & 1) == 0) {
-                    v22 = v_fsub32x4(*(uint128_t *)(((char *)((void *)v1)) + 6064), *(uint128_u *)(((char *)((void *)v1)) + 6144));
+                    v22 = v_fsub32x4(*(uint128_t *)((void *)v1 + 6064), *(uint128_u *)((void *)v1 + 6144));
                     v23 = v_fmul32x4(v22, v22);
                     if (0.5625f >= as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v23, v23, 0, 2, 4, 6), v_shuffle32x4(v23, v23, 1, 3, 5, 7)))) {
                         *(uint8_t *)v21 = 1;
@@ -108,7 +108,7 @@ void sub_142133a80(struct class_1466a92e0 *a1, struct s_142133a80_1 *a2, void *a
         *(uint128_t *)local_d8 = 0;
         *(uint32_u *)&local_d8[16] = 0;
         *(uint8_t *)&local_d8[20] = 1;
-        if ((uint8_t)sub_141a54160(v1, a2, a1->f0x304_32, ((uint64_t)(local_d8)), 0) != 0) {
+        if ((uint8_t)sub_141a54160(v1, a2, a1->f0x304_32, local_d8, 0) != 0) {
             v24 = (struct s_144ec2da0_0 *)sub_144ec2d10(a2->f0x9c_32);
             sub_145415720(v24, *(uint32_u *)local_d8);
             sub_145415650(v24, *(uint32_u *)&local_d8[12], 0);

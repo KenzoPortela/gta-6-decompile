@@ -80,11 +80,11 @@ void sub_145a79bb0(struct s_145a79bb0_0 *a1)
     return;
 }
 
-int32_t sub_145a79be0(struct s_145a79be0_0 *a1)
+void sub_145a79be0(struct s_145a79be0_0 *a1)
 {
     a1->f0x1b34_32 = 467;
     a1->f0x1b28_32 = 467;
-    return 467;
+    return;
 }
 
 void sub_145a79c00(void)
@@ -96,7 +96,7 @@ void sub_145a79c00(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x3d6694a9, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5));
+    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 169), 169);
     v3 = (struct s_145a79c00_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;

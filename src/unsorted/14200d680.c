@@ -8,7 +8,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/145758240.h"
 
-void sub_14200d680(uint32_t a1)
+uint64_t sub_14200d680(uint32_t a1)
 {
     uint32_t v1, v4;
     uint64_t v2, v5, v6, v7, v8;
@@ -23,7 +23,7 @@ void sub_14200d680(uint32_t a1)
         v3 = *(ptr_u *)(*(uint64_u *)&g_1484a5a08 + ((uint64_t)(a1 % v1) << 3));
         for (; v3 != NULL; v3 = v3->f0x8_64) {
             if (v3->f0x0_32 == a1) {
-                return;
+                return (uint64_t)v3;
             }
         }
         v2 = v1;
@@ -45,6 +45,7 @@ void sub_14200d680(uint32_t a1)
         v9->f0x8_64 = v8;
     }
     *(ptr_u *)v7 = v9;
-    *(uint8_t *)(*(uint64_u *)(*(uint64_u *)&g_1484a5a08 + v6) + 4) = 1;
-    return;
+    v3 = *(ptr_u *)(*(uint64_u *)&g_1484a5a08 + v6);
+    *(uint8_t *)((void *)v3 + 4) = 1;
+    return (uint64_t)v3;
 }

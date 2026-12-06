@@ -5,7 +5,7 @@
 
 float class_146401e50::vf22(uint32_t a2)
 {
-    if (__builtin_expect(!!(this->f0x184_32 <= a2), 0)) {
+    if (this->f0x184_32 <= a2) {
         return 0.0f;
     }
     return *(float_u *)(this->f0x188_64 + (uint64_t)a2 * 432 + 404);

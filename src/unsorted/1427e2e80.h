@@ -45,8 +45,10 @@ struct class_1462eef90 * ctor(); uint64_t vf10();
 _Static_assert(sizeof(struct class_1462eef90) == 408, "");
 
 struct class_1462eef90;
+struct class_14659e650;
 
 extern const uint8_t g_1462eef90[];
+extern uint64_t g_146918490;
 extern uint8_t g_1478af370[];
 extern uint32_t g_1478af374;
 extern uint64_t g_1478af378;
@@ -58,8 +60,8 @@ extern uint32_t g_1478af398;
 
 uint64_t sub_1427e2e80(uint64_t a1, uint64_t a2);
 void sub_1427e2f50(void);
-void class_1462eef90__vf24(void);
-void sub_1427e2fa0(void);
+struct class_14659e650 *class_1462eef90__vf24(void);
+struct class_1462eef90 *sub_1427e2fa0(void);
 void sub_1427e2fd0(uint64_t a1, struct class_1462eef90 *a2);
 uint64_t sub_1427e2fe0(uint64_t a1, uint64_t a2);
 void sub_1427e30a0(void);

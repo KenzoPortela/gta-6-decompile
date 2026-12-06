@@ -30,7 +30,7 @@ void class_1461aa870::vf8(struct class_1463178b0 *a2)
                 return;
             }
             v3 = a2->f0x8_64;
-            v4 = ((uint64_t)(sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64)))));
+            v4 = sub_14530dc70(this->f0x30_64);
             if (v3 != v4) {
                 return;
             }

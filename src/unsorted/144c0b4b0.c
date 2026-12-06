@@ -9,17 +9,17 @@
 #include "unsorted/144d9fa40.h"
 #include "unsorted/144ff9810.h"
 
-void sub_144c0b4b0(void *a1)
+uint64_t sub_144c0b4b0(void *a1)
 {
     struct s_144c0b4b0_32 *v1;
-    uint64_t v2, v4, v5, v7, v13, v14, v15;
+    uint64_t v2, v4, v5, v7, v13, v14;
     struct s_144c0b4b0_33 *v3;
     uint32_t v6, v9, v10;
     struct s_144c0b4b0_34 *v8;
-    void *v11, *v16;
+    void *v11, *v15;
     uint128_t v12;
-    uint8_t v17, v19, v20, v21, v22, v23;
-    struct s_144c0b4b0_35 *v18;
+    uint8_t v16, v18, v19, v20, v21, v22;
+    struct s_144c0b4b0_35 *v17;
     uint64_t local_30;
     uint128_t local_28;
 
@@ -39,63 +39,67 @@ void sub_144c0b4b0(void *a1)
     v6 = v3->f0x10_32;
     v7 = (uint64_t)v6 & 0x1ffff;
     if (v7 == 0x1ffff) {
-        return;
+        return (uint64_t)v1;
     }
     v8 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));
     if (v8 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v9 = *(uint32_u *)(v8->f0x28_64 + (v7 << 2));
-    if (((v9 >> 17) & 0x3ff) != v6 >> 22 || (v10 = v8->f0x30_32, (v9 & v10) != v10)) {
-        return;
+    if (((v9 >> 17) & 0x3ff) != v6 >> 22) {
+        return (uint64_t)v1;
+    }
+    v10 = v8->f0x30_32;
+    if ((v9 & v10) != v10) {
+        return (uint64_t)v1;
     }
     v11 = (void *)v8->f0x0_64;
     if (v11 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v12 = *(uint128_u *)((void *)v1 + 16);
     v13 = v1->f0x8_64;
-    v14 = sub_144d9fa40(*(uint32_u *)(v11 + (uint32_t)v7 * v8->f0x8_32 + 156));
-    if (v14 == 0) {
-        return;
+    v1 = (struct s_144c0b4b0_32 *)sub_144d9fa40(*(uint32_u *)(v11 + (uint32_t)v7 * v8->f0x8_32 + 156));
+    if (v1 == NULL) {
+        return (uint64_t)v1;
     }
-    v15 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abc3b18 << 1) * 3;
-    v16 = (void *)(v14 + v15);
-    v17 = *(uint8_t *)(v16 + 24);
-    if (v17 != 30) {
-        v18 = *(ptr_u *)(v14 + ((uint64_t)v17 << 3) + 160);
-        if (v18 != NULL && (v18->f0x12_8 & 4) == 0) goto L_b27;
+    v14 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abc3b18 << 1) * 3;
+    v15 = (void *)v1 + v14;
+    v16 = *(uint8_t *)(v15 + 24);
+    if (v16 != 30) {
+        v17 = *(ptr_u *)((void *)v1 + ((uint64_t)v16 << 3) + 160);
+        if (v17 != NULL && (v17->f0x12_8 & 4) == 0) goto L_b27;
     }
-    v19 = *(uint8_t *)(v14 + (v15 + 1) + 24);
+    v18 = *(uint8_t *)((void *)v1 + (v14 + 1) + 24);
+    if (v18 != 30) {
+        v17 = *(ptr_u *)((void *)v1 + ((uint64_t)v18 << 3) + 160);
+        if (v17 != NULL && (v17->f0x12_8 & 4) == 0) goto L_b27;
+    }
+    v19 = *(uint8_t *)(v15 + 26);
     if (v19 != 30) {
-        v18 = *(ptr_u *)(v14 + ((uint64_t)v19 << 3) + 160);
-        if (v18 != NULL && (v18->f0x12_8 & 4) == 0) goto L_b27;
+        v17 = *(ptr_u *)((void *)v1 + ((uint64_t)v19 << 3) + 160);
+        if (v17 != NULL && (v17->f0x12_8 & 4) == 0) goto L_b27;
     }
-    v20 = *(uint8_t *)(v16 + 26);
+    v20 = *(uint8_t *)(v15 + 27);
     if (v20 != 30) {
-        v18 = *(ptr_u *)(v14 + ((uint64_t)v20 << 3) + 160);
-        if (v18 != NULL && (v18->f0x12_8 & 4) == 0) goto L_b27;
+        v17 = *(ptr_u *)((void *)v1 + ((uint64_t)v20 << 3) + 160);
+        if (v17 != NULL && (v17->f0x12_8 & 4) == 0) goto L_b27;
     }
-    v21 = *(uint8_t *)(v16 + 27);
+    v21 = *(uint8_t *)(v15 + 28);
     if (v21 != 30) {
-        v18 = *(ptr_u *)(v14 + ((uint64_t)v21 << 3) + 160);
-        if (v18 != NULL && (v18->f0x12_8 & 4) == 0) goto L_b27;
+        v17 = *(ptr_u *)((void *)v1 + ((uint64_t)v21 << 3) + 160);
+        if (v17 != NULL && (v17->f0x12_8 & 4) == 0) goto L_b27;
     }
-    v22 = *(uint8_t *)(v16 + 28);
-    if (v22 != 30) {
-        v18 = *(ptr_u *)(v14 + ((uint64_t)v22 << 3) + 160);
-        if (v18 != NULL && (v18->f0x12_8 & 4) == 0) goto L_b27;
+    v22 = *(uint8_t *)(v15 + 29);
+    if (v22 == 30) {
+        return (uint64_t)v1;
     }
-    v23 = *(uint8_t *)(v16 + 29);
-    if (v23 == 30) {
-        return;
-    }
-    v18 = *(ptr_u *)(v14 + ((uint64_t)v23 << 3) + 160);
-    if (v18 == NULL || (v18->f0x12_8 & 4) != 0) {
-        return;
+    v17 = *(ptr_u *)((void *)v1 + ((uint64_t)v22 << 3) + 160);
+    if (v17 == NULL || (v17->f0x12_8 & 4) != 0) {
+        return (uint64_t)v1;
     }
 L_b27:
     local_28 = v12;
-    sub_144ff9810((void *)v18 + 168, v13, &local_28, 2);
-    return;
+    v1 = (struct s_144c0b4b0_32 *)sub_144ff9810((void *)v17 + 168, v13, &local_28, 2);
+    return (uint64_t)v1;
 }

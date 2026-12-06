@@ -11,7 +11,7 @@ int8_t sub_145f1ad20(struct s_145f1ad20_0 *a1, struct class_146636050 *a2)
     struct s_145f1ad20_32 *v1;
     struct s_145f1ad20_33 *v2;
     uint32_t v3, v5;
-    void *v4;
+    struct class_14663bde0 *v4;
 
     v1 = (struct s_145f1ad20_32 *)a1->f0x28_64;
     if (v1 != NULL) {
@@ -21,7 +21,7 @@ int8_t sub_145f1ad20(struct s_145f1ad20_0 *a1, struct class_146636050 *a2)
             v1->f0x0_32 = v3 - 1;
             if (v3 == 1) {
                 v4 = *(ptr_u *)&g_14abcc310;
-                VCALL(v4, 12)(v4, v1);
+                v4->vt->vf12__purecall(v4, v1);
             }
             a1->f0x28_64 = 0;
         } else {

@@ -36,7 +36,7 @@ int32_t sub_1440e3930(struct s_1440e3930_0 *a1)
     if ((uint8_t)sub_1420aebf0(&local_58, v3, local_6c, &local_6d) != 0) {
         v4 = (struct s_1440e3930_32 *)a1->f0x90_64;
         v5 = local_6d;
-        ((void (*)(FD_ANYARGS))sub_1440e3a30)(v4->f0x20_64, v4->f0x9c_32,   &v6);
+        sub_1440e3a30(v4->f0x20_64, v4->f0x9c_32, __noarg,   &v6);
         v7 = (struct s_1440e3930_32 *)a1->f0x90_64;
         v8 = sub_143c5a2d0(v7);
         v9 = f32_min_x86(as_f32((uint32_t)sub_140faa580(v7)), as_f32((uint32_t)v8));

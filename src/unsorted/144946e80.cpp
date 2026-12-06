@@ -4,8 +4,11 @@
 #include "unsorted/140006170.h"
 #include "unsorted/144946e20.h"
 
-void class_146698260::vf2(void *a2)
+int8_t class_146698260::vf2(void *a2)
 {
-    this->f0x8_8 = (uint8_t)sub_140006170(*(uint32_u *)a2);
-    return;
+    uint64_t v1;
+
+    v1 = sub_140006170(*(uint32_u *)a2);
+    this->f0x8_8 = v1;
+    return v1;
 }

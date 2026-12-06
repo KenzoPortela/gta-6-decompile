@@ -14,8 +14,8 @@ struct s_140005030_32;
 #define s_145296550_3 class_14667eb80
 struct class_14667eb80;
 
-void sub_145296530(struct s_145296550_0 *a1, uint32_t a2, struct s_145296550_3 *a3);
-void sub_145296550(struct s_145296550_0 *a1, uint32_t a2, struct s_145296550_2 *a3, struct s_145296550_3 *a4);
+uint64_t sub_145296530(struct s_145296550_0 *a1, uint32_t a2, struct s_145296550_3 *a3);
+uint64_t sub_145296550(struct s_145296550_0 *a1, uint32_t a2, struct s_145296550_2 *a3, struct s_145296550_3 *a4);
 
 #ifdef __cplusplus
 }

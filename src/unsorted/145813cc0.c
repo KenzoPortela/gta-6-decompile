@@ -34,7 +34,7 @@ void sub_145813d20(struct s_145813d20_0 *a1, void *a2)
     if (a2 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(a2, 13)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 13))(a2)   == 0) {
         return;
     }
     VCALL(a2, 8)(a2, &local_1c);

@@ -3,17 +3,17 @@
 #include "unsorted/145161cf0.h"
 #include "unsorted/14011f640.h"
 
-void sub_145161cf0(struct s_145161cf0_0 *a1, struct s_145161cf0_1 *a2)
+struct s_145161cf0_16 *sub_145161cf0(struct s_145161cf0_0 *a1, struct s_145161cf0_1 *a2)
 {
-    struct s_145161cf0_32 *v1;
+    struct s_145161cf0_16 *v1;
     struct s_145161cf0_1 *v2;
     uint64_t v3, v6;
     void *v4, *v5, *v7, *v8, *v9, *v10, *v11, *v12;
 
-    v1 = (struct s_145161cf0_32 *)a1->f0x8_64;
+    v1 = (struct s_145161cf0_16 *)a1->f0x8_64;
     v2 = (struct s_145161cf0_1 *)v1->f0x10_64;
     if (v2 == a2) {
-        return;
+        return v1;
     }
     if (a2 == NULL || v2 == NULL) {
         v3 = 0x700002f0ff;
@@ -44,5 +44,5 @@ void sub_145161cf0(struct s_145161cf0_0 *a1, struct s_145161cf0_1 *a2)
     }
     v1->f0x10_64 = (uint64_t)a2;
     v1->f0x20_64 = v1->f0x20_64 | v3;
-    return;
+    return v1;
 }

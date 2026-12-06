@@ -21,7 +21,7 @@ void sub_140650b40(struct s_140650b40_0 *a1)
     void *v2;
 
     v1 = a1->f0x358_64;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         v2 = (void *)(((uint64_t)a1 + 791) & 0xfffffffffffffff0);
         ((fn_t)v1)(v2);
         v3 = a1->f0x368_64;

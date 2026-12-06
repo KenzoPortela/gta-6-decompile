@@ -22,17 +22,17 @@ void sub_144049fe0(struct s_144049fe0_0 *a1, uint32_t a2)
 {
     struct s_144049fe0_33 *v1;
     struct s_144049fe0_34 *v2, *v5;
-    uint64_t v3, v13, v16, v18, v19;
+    uint64_t v3, v13, v16, v17, v19, v20;
     struct s_144049fe0_35 *v4;
     struct s_144049fe0_36 *v6;
-    void *v7, *v15, *v17;
+    void *v7, *v15, *v18;
     struct s_144049fe0_37 *v8;
-    int32_t v9, v23;
+    int32_t v9, v24;
     struct s_144049fe0_38 *v10;
     uint16_t v11, v14;
     struct s_144049fe0_41 *v12;
-    uint32_t v20, v21;
-    int16_t v22;
+    uint32_t v21, v22;
+    int16_t v23;
     uint8_t local_e8[44];
     uint8_t local_bc[132];
 
@@ -100,18 +100,19 @@ void sub_144049fe0(struct s_144049fe0_0 *a1, uint32_t a2)
         return;
     }
     v15 = (void *)v12->f0x0_64;
-    v16 = 0;
+    v16 = (uint32_t)v14 << 3;
+    v17 = 0;
     do {
-        v17 = v15 + v16;
-        if (*(uint8_t *)(v17 + 4) != 1) goto continue_b23;
-        v18 = sub_14006bb80(v6->f0x20_64, v6->f0x34_16, *(uint32_u *)v17);
-        if ((uint16_t)v18 != 0xffff) {
-            v19 = (uint64_t)local_e8 + ((uint64_t)((uint32_t)(int16_t)v18 >> 5) << 2) + 48;
-            *(uint32_u *)v19 = *(uint32_u *)v19 | ((uint32_t)1 << ((uint8_t)v18 & 0x1f));
+        v18 = v15 + v17;
+        if (*(uint8_t *)(v18 + 4) != 1) goto continue_b23;
+        v19 = sub_14006bb80(v6->f0x20_64, v6->f0x34_16, *(uint32_u *)v18);
+        if ((uint16_t)v19 != 0xffff) {
+            v20 = (uint64_t)local_e8 + ((uint64_t)((uint32_t)(int16_t)v19 >> 5) << 2) + 48;
+            *(uint32_u *)v20 = *(uint32_u *)v20 | ((uint32_t)1 << ((uint8_t)v19 & 0x1f));
         }
     continue_b23:
-        v16 = v16 + 8;
-    } while ((uint32_t)v14 << 3 != v16);
+        v17 = v17 + 8;
+    } while (v16 != v17);
     if ((*(uint32_u *)&local_bc[8] | *(uint32_u *)&local_bc[4]) == 0) {
         if (eq1_256(or256(*(v256_u *)&local_bc[44], *(v256_u *)&local_bc[12]), v256(0, 0, 0, 0))) {
             if ((uint8_t)~movemask32x8(v_eq32x8(*(v256_u *)&local_bc[76], v256(0, 0, 0, 0))) == 0) {
@@ -124,17 +125,17 @@ void sub_144049fe0(struct s_144049fe0_0 *a1, uint32_t a2)
     if ((int32_t)v10->f0x1d4_32 < 1) {
         return;
     }
-    v20 = 0;
+    v21 = 0;
     do {
-        v21 = *(uint32_u *)(sub_144da1090(v10, v20, local_bc) + 28);
-        v22 = (uint16_t)sub_1400b8cd0(v6->f0x20_64, v6->f0x34_16, v10->f0x18_64, v21);
-        if ((*(uint32_u *)(local_e8 + ((uint64_t)((uint32_t)v22 >> 5) << 2) + 48) >> ((uint32_t)(uint16_t)v22 & 0x1f)) & 1) {
-            sub_144f43dd0(v10, v20);
+        v22 = *(uint32_u *)(sub_144da1090(v10, v21, local_bc) + 28);
+        v23 = (uint16_t)sub_1400b8cd0(v6->f0x20_64, v6->f0x34_16, v10->f0x18_64, v22);
+        if ((*(uint32_u *)(local_e8 + ((uint64_t)((uint32_t)v23 >> 5) << 2) + 48) >> ((uint32_t)(uint16_t)v23 & 0x1f)) & 1) {
+            sub_144f43dd0(v10, v21);
         } else {
-            sub_140007d30(v10, v20);
+            sub_140007d30(v10, v21);
         }
-        v23 = v20 + 1;
-        v20 = v23;
-    } while ((int32_t)v20 < (int32_t)v10->f0x1d4_32);
+        v24 = v21 + 1;
+        v21 = v24;
+    } while ((int32_t)v21 < (int32_t)v10->f0x1d4_32);
     return;
 }

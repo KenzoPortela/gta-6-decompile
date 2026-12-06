@@ -16,7 +16,7 @@ struct class_1465f7880 *class_1465f7880::ctor()
     uint64_t v2, v3;
 
     ((struct class_1465f9120 *)((struct class_1465f9120 *)self))->ctor_2();
-    self->vt = ((struct class_1465f7880_vtbl *)((void *)&g_1465f7880));
+    self->vt = (void *)&g_1465f7880;
     v1 = *(uint32_u *)&g_14ab4344c;
     self->f0x140_32 = v1;
     self->f0x144_32 = v1;
@@ -42,9 +42,9 @@ struct class_1465f7880 *class_1465f7880::ctor()
     }
     self->f0x1a4_64 = 0xffffffffffffffff;
     self->f0x1ac_64 = 0x3f8000003f800000;
-    *(uint64_u *)(((char *)((void *)self)) + 436) = 0xffffffff00000000;
-    *(uint64_u *)(((char *)((void *)self)) + 444) = 0x3f800000;
-    sub_144ddb0d0(((char *)((void *)self)) + 452);
+    *(uint64_u *)((void *)self + 436) = 0xffffffff00000000;
+    *(uint64_u *)((void *)self + 444) = 0x3f800000;
+    sub_144ddb0d0((void *)self + 452);
     self->f0x1c6_64 = 0xffffffffffffffff;
     self->f0x1ce_8 = 255;
     self->f0x1cf_64 = 0xa8000ffffff0000;
@@ -56,7 +56,7 @@ struct class_1465f7880 *class_1465f7880::ctor()
     self->f0x1e8_16 = 0;
     self->f0x1ea_8 = 0;
     self->f0x1eb_8 = self->f0x1eb_8 & 0xe0;
-    *(v256_u *)(((char *)((void *)self)) + 256) = v256(0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff);
-    *(v256_u *)(((char *)((void *)self)) + 288) = v256(0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff);
+    *(v256_u *)((void *)self + 256) = v256(0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff);
+    *(v256_u *)((void *)self + 288) = v256(0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff);
     return self;
 }

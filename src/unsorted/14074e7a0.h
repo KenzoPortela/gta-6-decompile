@@ -55,7 +55,7 @@ int32_t sub_14074e7a0(void *a1);
 int8_t sub_14074e860(struct s_14074e8f0_0 *a1);
 int8_t sub_14074e8b0(struct s_14074ead0_0 *a1);
 uint64_t sub_14074e8e0(struct s_14074ead0_0 *a1);
-void sub_14074e8f0(struct s_14074e8f0_0 *a1, struct s_14074e8f0_1 *a2);
+int32_t sub_14074e8f0(struct s_14074e8f0_0 *a1, struct s_14074e8f0_1 *a2);
 void *sub_14074e970(struct s_14074ead0_0 *a1);
 uint64_t sub_14074ead0(struct s_14074ead0_0 *a1);
 

@@ -19,7 +19,9 @@ struct class_1465e7c20 * ctor(); struct class_1465e7c20 * vf1();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465e7c20) == 80, "");
 
-void sub_14434ec60(void);
+struct class_1465e7c20;
+
+struct class_1465e7c20 *sub_14434ec60(void);
 
 #ifdef __cplusplus
 }

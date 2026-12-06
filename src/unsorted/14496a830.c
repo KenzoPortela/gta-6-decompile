@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14496a830.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140004ce0.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/144daa580.h"
@@ -34,14 +34,14 @@ int32_t sub_14496a830(struct s_14496a830_0 *a1, uint32_t a2)
         if ((uint8_t)v4 != 0) {
             return v5;
         }
-        sub_14505ef20(local_78, &local_58);
+        sub_14505ef20(local_78, &local_58, 0);
         *(uint128_t *)local_78 = local_58;
         v1 = *(ptr_u *)local_78;
     } while (v1 != NULL);
     return v5;
 }
 
-void sub_14496a8f0(struct s_14496a8f0_0 *a1)
+int8_t sub_14496a8f0(struct s_14496a8f0_0 *a1)
 {
     struct s_14496a8f0_32 *v1;
     uint64_t v2, v3, v4, v5, v6;
@@ -62,5 +62,5 @@ void sub_14496a8f0(struct s_14496a8f0_0 *a1)
     }
     v6 = sub_14496a830(v3 + 8, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }

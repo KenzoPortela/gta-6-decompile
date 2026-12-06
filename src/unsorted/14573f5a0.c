@@ -8,5 +8,5 @@
 void sub_14573f5a0(struct s_140e36710_0 *a1)
 {
     sub_140e36710(a1, 64);
-    sub_141187a00(a1); return;
+    sub_141187a00(a1, 64); return;
 }

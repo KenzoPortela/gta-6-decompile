@@ -10,6 +10,7 @@ int8_t sub_14205c150(void *a1, uint32_t a2)
     uint128_t v1;
     struct s_14205c150_32 *v2;
     float v3;
+    uint8_t v4;
     uint128_t local_48;
     uint8_t local_38[12];
 
@@ -28,8 +29,9 @@ int8_t sub_14205c150(void *a1, uint32_t a2)
     }
     local_48 = v1;
     sub_144dc3790(&local_48, local_38);
+    v4 = 1;
     if (v3 - *(float_u *)&local_38[8] > 0.4f) {
-        return 1;
+        return v4;
     }
     return 0;
 }

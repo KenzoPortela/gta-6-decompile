@@ -7,7 +7,7 @@
 #include "unsorted/140d36190.h"
 #include "unsorted/1454d8760.h"
 
-void class_1465646b0::sub_140f58d50()
+uint64_t class_1465646b0::sub_140f58d50()
 {
     void *v1, *v3, *v9;
     int32_t v2, v7, v8;
@@ -17,30 +17,30 @@ void class_1465646b0::sub_140f58d50()
     int64_t v10;
 
     v1 = (void *)(this->f0x8_64 & 0xfffffffffffffff0);
-    if ((uint8_t)sub_1408b9260(*(uint32_u *)(((char *)(v1)) + 52), *(uint32_u *)(((char *)(v1)) + 156)) == 0) {
-        sub_1454d8760(((struct s_14046d820_33 *)(((char *)((void *)this)) + 24))); return;
+    if ((uint8_t)sub_1408b9260(*(uint32_u *)(v1 + 52), *(uint32_u *)(v1 + 156)) == 0) {
+        return sub_1454d8760((void *)this + 24);
     }
     v2 = this->f0x20_32;
     if (v2 <= 0) {
-        sub_1454d8760(((struct s_14046d820_33 *)(((char *)((void *)this)) + 24))); return;
+        return sub_1454d8760((void *)this + 24);
     }
     v3 = (void *)this->f0x18_64;
     v4 = 0;
     for (;;) {
-        v5 = ((struct s_140f58d50_32 *)(*(ptr_u *)(((char *)(v3)) + (v4 << 3))));
+        v5 = *(ptr_u *)(v3 + (v4 << 3));
         if (v5 != NULL) break;
         v4 = v4 + 1;
         if ((uint32_t)v2 == v4) {
-            sub_1454d8760(((struct s_14046d820_33 *)(((char *)((void *)this)) + 24))); return;
+            return sub_1454d8760((void *)this + 24);
         }
     }
     for (;;) {
         v6 = v5->f0x0_32;
         if (v5->f0x11_8 == 1) {
-            sub_140d36190(((struct s_140d360e0_0 *)(v1)), v6, 0);
+            sub_140d36190(v1, v6, 0);
         }
         if (v5->f0x10_8 == 1) {
-            sub_140d360e0(((struct s_140d360e0_0 *)(v1)), v6, 0);
+            sub_140d360e0(v1, v6, 0);
         }
         v5 = (struct s_140f58d50_32 *)v5->f0x18_64;
         if (v5 == NULL) {
@@ -50,7 +50,7 @@ void class_1465646b0::sub_140f58d50()
                 v9 = (void *)this->f0x18_64;
                 v10 = (int64_t)v8 + 1;
                 for (;;) {
-                    v5 = ((struct s_140f58d50_32 *)(*(ptr_u *)(((char *)(v9)) + (v10 << 3) - 8)));
+                    v5 = *(ptr_u *)(v9 + (v10 << 3) - 8);
                     if (v5 != NULL) break;
                     if (v10 < v7) {
                         v10 = v10 + 1;
@@ -63,5 +63,5 @@ void class_1465646b0::sub_140f58d50()
         }
         if (v5 == NULL) break;
     }
-    sub_1454d8760(((struct s_14046d820_33 *)(((char *)((void *)this)) + 24))); return;
+    return sub_1454d8760((void *)this + 24);
 }

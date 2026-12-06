@@ -110,6 +110,7 @@ extern uint8_t g_14aa26e40[];
 extern uint32_t g_14aa26e44;
 extern uint32_t g_14aa26e48;
 extern uint32_t g_14aa26e4c;
+extern uint8_t g_14aa2701c[];
 extern uint32_t g_14aa27020;
 extern uint32_t g_14aa27024;
 extern uint32_t g_14aa27028;
@@ -122,7 +123,7 @@ void sub_145212d60(uint32_t a1, uint64_t a2, uint64_t a3, uint64_t a4);
 uint64_t sub_145213ab0(struct s_145213ab0_0 *a1);
 struct s_145213ad0_0 *sub_145213ad0(struct s_145213ad0_0 *a1);
 int8_t sub_145213af0(struct s_145213af0_0 *a1, uint32_t a2);
-int8_t sub_145213b30(struct s_145213b30_0 *a1, uint128_t a2, uint32_t a3);
+void sub_145213b30(struct s_145213b30_0 *a1, uint128_t a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

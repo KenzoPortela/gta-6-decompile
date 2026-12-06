@@ -12,7 +12,7 @@ int8_t class_1462f7170::vf80(uint64_t a2)
     uint8_t v3;
 
     v1 = (struct s_141faea00_32 *)sub_1450f21c0(this->f0x9c_32);
-    v2 = ((uint64_t)(this->vf31()));
+    v2 = this->vf31();
     if (v2 != a2) {
         if (v1 == NULL) {
             v3 = 0;

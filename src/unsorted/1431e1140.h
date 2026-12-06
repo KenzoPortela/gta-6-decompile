@@ -134,9 +134,9 @@ extern const uint8_t g_1463d6b60[];
 
 uint64_t sub_1431e2bc0(uint64_t a1, uint32_t a2);
 void sub_1431e2df0(struct s_1431e2df0_0 *a1, struct s_1403cd410_2 *a2, uint128_t a3, struct s_1431e2df0_3 *a4, uint64_t a5);
-void sub_1431e3630(uint32_t a1, uint8_t a2, struct s_1431e3630_2 *a3, struct s_1431e3630_3 *a4);
+int32_t sub_1431e3630(uint32_t a1, uint8_t a2, struct s_1431e3630_2 *a3, struct s_1431e3630_3 *a4);
 uint128_t sub_1431e3980(struct s_1431e3980_0 *a1);
-int32_t sub_1431e4060(struct class_1463d6900 *a1, uint128_t a2, struct s_1431e4060_2 *a3, struct s_1431e4060_3 *a4, uint64_t a5);
+void sub_1431e4060(struct class_1463d6900 *a1, uint128_t a2, struct s_1431e4060_2 *a3, struct s_1431e4060_3 *a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

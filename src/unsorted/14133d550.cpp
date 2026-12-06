@@ -23,7 +23,7 @@ void sub_14133d560(struct class_146324580 *a1)
     if (*(uint64_u *)&g_14ab6c838 == (uint64_t)a1) {
         return;
     }
-    v1 = ((struct class_1461d20e0 *)(*(ptr_u *)&g_14ab6c840));
+    v1 = *(ptr_u *)&g_14ab6c840;
     if (v1 == NULL) {
         *(ptr_u *)&g_14ab6c840 = a1;
     } else {

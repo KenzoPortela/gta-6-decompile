@@ -105,8 +105,8 @@ void sub_143bb75c0(struct s_1413d3700_0 *a1);
 void sub_143bb75d0(struct s_143bb75d0_0 *a1, uint32_t a2);
 int32_t sub_143bb7620(struct s_143bb7620_0 *a1);
 void sub_143bb7850(struct s_143bb7850_0 *a1, uint32_t a2, struct s_143bb7850_2 *a3);
-uint128_t sub_143bb78e0(void *a1);
-void sub_143bb78f0(struct s_143bb78f0_0 *a1, struct s_143bb78f0_1 *a2);
+void sub_143bb78e0(void *a1);
+void *sub_143bb78f0(struct s_143bb78f0_0 *a1, struct s_143bb78f0_1 *a2);
 void sub_143bb7a20(struct s_143bb7a20_0 *a1, uint16_t a2, struct s_143bb7a20_2 *a3);
 
 #ifdef __cplusplus

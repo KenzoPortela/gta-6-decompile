@@ -22,7 +22,7 @@
 #include "unsorted/1454d82b0.h"
 #include "unsorted/1454d8510.h"
 
-uint128_t sub_140f52350(struct class_146721410 *a1, struct s_140f523d0_1 *a2, struct s_140f53cb0_2 *a3)
+void sub_140f52350(struct class_146721410 *a1, struct s_140f523d0_1 *a2, struct s_140f53cb0_2 *a3)
 {
     if (!(a1->f0x2bc_f32 > 0.0f)) {
         *(uint64_u *)((void *)a1 + 144) = 0x7fc000007fc00000;
@@ -33,12 +33,12 @@ uint128_t sub_140f52350(struct class_146721410 *a1, struct s_140f523d0_1 *a2, st
         *(uint64_u *)((void *)a1 + 184) = 0x7fc000007fc00000;
         *(uint64_u *)((void *)a1 + 192) = 0x7fc000007fc00000;
         *(uint64_u *)((void *)a1 + 200) = 0x7fc000007fc00000;
-        return u128(0x7fc000007fc00000, 0x7fc000007fc00000);
+        return;
     }
     if ((uint8_t)sub_145029a10(a1) == 0) {
-        return sub_140f53cb0(a1, a2, a3);
+        sub_140f53cb0(a1, a2, a3); return;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_140f523d0)(a1, a2, a3);
+    sub_140f523d0(a1, a2, a3); return;
 }
 
 void sub_140f523d0(struct class_146721410 *a1, struct s_140f523d0_1 *a2, void *a3)
@@ -581,7 +581,7 @@ void sub_140f523d0(struct class_146721410 *a1, struct s_140f523d0_1 *a2, void *a
     return;
 }
 
-int8_t sub_140f53cb0(struct class_146721410 *a1, struct s_140f53cb0_1 *a2, struct s_140f53cb0_2 *a3)
+void sub_140f53cb0(struct class_146721410 *a1, struct s_140f53cb0_1 *a2, struct s_140f53cb0_2 *a3)
 {
     uint8_t v1, v11, v46;
     float v2, v3, v4, v7, v8, v9, v10, v15, v51, v286, v287, v306;
@@ -630,7 +630,7 @@ int8_t sub_140f53cb0(struct class_146721410 *a1, struct s_140f53cb0_1 *a2, struc
 
     v1 = (a1->f0x43a_16 != 0xffff) & (a1->f0x438_16 != 0xffff);
     if (v1 != 1) {
-        return v1;
+        return;
     }
     v2 = a1->f0x2cc_f32;
     local_38d = v1;
@@ -1110,5 +1110,5 @@ int8_t sub_140f53cb0(struct class_146721410 *a1, struct s_140f53cb0_1 *a2, struc
             break;
         }
     }
-    return local_38d;
+    return;
 }

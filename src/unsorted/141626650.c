@@ -40,7 +40,7 @@ void sub_141626660(struct s_141626660_0 *a1, uint64_t a2)
         v3 = v4;
     }
     *(uint64_u *)v2 = v3->f0x10_64;
-    sub_144d9c130(v3);
+    sub_144d9c130(v3, 24);
     a1->f0x7bf0_32 = a1->f0x7bf0_32 - 1;
     return;
 }

@@ -11,6 +11,6 @@ int8_t class_1465ea650__vf25(struct class_1465ea650 *self)
     v1 = (void *)self->f0x30_64;
     v2 = (void *)self->f0x38_64;
     v3 = VCALL(v1, 23)(v1);
-    v4 = (uint8_t)VCALL(v2, 17)(v2)   | (uint8_t)v3;
+    v4 = ((uint8_t (*)(FD_ANYARGS))VCALL(v2, 17))(v2)   | (uint8_t)v3;
     return v4;
 }

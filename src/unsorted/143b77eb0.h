@@ -46,8 +46,8 @@ struct s_143b78040_1;
 struct s_140003fc0_0;
 struct s_140003fc0_0;
 
-int32_t sub_143b77eb0(struct s_143b77eb0_0 *a1, struct s_143b77eb0_1 *a2);
-int32_t sub_143b78040(struct s_143b78040_0 *a1, struct s_143b78040_1 *a2);
+void sub_143b77eb0(struct s_143b77eb0_0 *a1, struct s_143b77eb0_1 *a2);
+void sub_143b78040(struct s_143b78040_0 *a1, struct s_143b78040_1 *a2);
 void sub_143b781b0(struct s_143b781b0_0 *a1, struct s_143b781b0_1 *a2);
 
 #ifdef __cplusplus

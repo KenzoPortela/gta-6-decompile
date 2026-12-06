@@ -99,7 +99,7 @@ void sub_14558f170(struct s_14558f170_0 *a1, struct s_14558f170_1 *a2, uint64_t 
                 v22 = a4->f0x4_32;
                 if ((uint32_t)v22 == a4->f0x0_32) {
                     v23 = v22 / 2;
-                    sub_143e1c210(a4, (uint32_t)(((uint32_t)(v22 + 1) > 2 ? v23 : 1) + v22));
+                    sub_143e1c210(a4, (uint32_t)(((uint32_t)(v22 + 1) > 2 ? v23 : 1) + v22), 3, 0x7ffffffffffffff8);
                     v24 = a4->f0x4_32;
                 } else {
                     v24 = (uint32_t)v22;

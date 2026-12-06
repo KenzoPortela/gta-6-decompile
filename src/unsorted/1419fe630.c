@@ -57,13 +57,14 @@ void sub_1419fe6c0(void *a1, void *a2)
         v6 = (uint32_t)v2 << 4;
         do {
             if (*(uint64_u *)v5 == (uint64_t)a1 && *(uint64_u *)(v5 + 8) == v4) {
-                if ((((uint64_t)v5 - (uint64_t)v3) >> 35) & 1) break;
+                if ((((uint64_t)v5 - (uint64_t)v3) >> 35) & 1) goto L_b8;
                 return;
             }
             v5 = v5 + 16;
             v6 = v6 - 16;
         } while (v6 != 0);
     }
+L_b8:
     *(uint64_u *)&local_30[8] = 0;
     sub_1419fe7c0(a1, &local_30[8]);
     *(ptr_u *)local_30 = a1;

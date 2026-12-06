@@ -69,7 +69,7 @@ extern uint64_t g_148fe1088;
 uint64_t sub_141013050(struct s_141013050_0 *a1);
 void sub_1410130f0(uint64_t a1);
 void sub_141013150(struct s_141013150_0 *a1);
-void sub_141013170(void *a1, void *a2);
+uint64_t sub_141013170(void *a1, void *a2);
 void sub_1410131b0(struct s_1410131b0_0 *a1);
 void sub_1410133e0(struct s_1410133e0_0 *a1);
 int8_t sub_1410134c0(void *a1, void *a2);

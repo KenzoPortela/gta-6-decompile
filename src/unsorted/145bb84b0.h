@@ -6,7 +6,6 @@ extern "C" {
 #define s_145bb8910_0 s_141dbe360_0
 #define s_145bb8660_0 s_140003fc0_0
 #define s_145bb8810_0 s_145bb8660_0
-#define s_145bb8730_32 s_145bb8730_16
 #define s_145bb8a20_0 s_140007b80_0
 #define s_145bb8a40_0 s_140181130_2
 

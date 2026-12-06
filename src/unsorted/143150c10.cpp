@@ -24,7 +24,7 @@ int8_t class_14671a840::vf2(struct s_140242850_1 *a2)
         sub_140240750(v2, &local_18, v1, 1, 0);
         v3 = (struct s_143150c10_32 *)local_18;
         if (v3 != NULL) {
-            if ((uint32_t)VCALL(v3, 6)(v3)   == 15) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3)   == 15) {
                 v4 = sub_1431ad100(v3->f0x108_32);
                 v5 = sub_1431ad100(this->f0x20_32);
                 return (int32_t)v4 <= (int32_t)v5;

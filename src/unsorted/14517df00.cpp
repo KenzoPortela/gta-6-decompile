@@ -19,8 +19,8 @@ uint128_t class_146501de0__vf1(struct class_146501de0 *self)
 
 uint128_t class_146208150::vf1()
 {
-    *(v256_u *)(((char *)((void *)this)) + 48) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 48) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 32) = v256(0, 0, 0, 0);
     this->f0x3c_32 = 0x42c80000;
     return 0;
 }

@@ -20,7 +20,7 @@ void sub_141505960(struct s_141505960_0 *a1, struct s_1415059c0_0 *a2, uint32_t 
             return;
         }
         v4 = *(ptr_u *)v2;
-        v3 = (uint32_t)VTCALL(v4, 24)(v2, v4, 0xe44b7716);
+        v3 = ((uint32_t (*)(FD_ANYARGS))VTCALL(v4, 24))(v2, v4, 0xe44b7716);
     }
     sub_142b1d940(a1->f0x4_32, v3, a4); return;
 }

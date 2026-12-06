@@ -10,9 +10,9 @@
 #include "unsorted/145069e80.h"
 #include "unsorted/1451ec740.h"
 
-void sub_14092da60(void)
+int8_t sub_14092da60(void)
 {
-    sub_14092da70(); return;
+    return sub_14092da70();
 }
 
 int8_t sub_14092da70(void)

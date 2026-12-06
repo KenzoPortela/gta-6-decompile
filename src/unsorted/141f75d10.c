@@ -16,7 +16,7 @@ uint64_t sub_141f75d10(uint32_t a1)
     uint64_t local_38;
 
     v1 = *(ptr_u *)&g_1475df010;
-    if ((int32_t)VCALL(v1, 9)(v1, a1, &g_1461e0658, &local_40)   < 0) {
+    if (((int32_t (*)(FD_ANYARGS))VCALL(v1, 9))(v1, a1, &g_1461e0658, &local_40)   < 0) {
         return 0;
     }
     v2 = (struct s_141f75d10_32 *)sub_144f97130(40);

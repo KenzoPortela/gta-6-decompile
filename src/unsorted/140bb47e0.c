@@ -37,9 +37,8 @@ void sub_140bb47e0(uint32_t a1)
         for (;;) {
             v9 = v8;
             v5 = (v9 + 1) % v7;
-            v10 = v1->f0x1e8_16;
+            v10 = atomic_cas16((uint64_t)&v1->f0x1e8_16, v8, (uint16_t)v5);
             v11 = v8 == v10;
-            v1->f0x1e8_16 = v11 ? (uint16_t)v5 : v10;
             v12 = v11 ? v9 : (uint64_t)v10;
             if (v8 != v12) {
                 v8 = v12;

@@ -96,8 +96,7 @@ int32_t sub_1400bc6f0(uint32_t a1, struct s_1400bc6f0_1 *a2, uint8_t a3)
         }
     } else {
         if (a3 != 0) {
-            v4 = v1->f0xa0_32;
-            v1->f0xa0_32 = v4 == 0 ? 0 : v4;
+            v4 = atomic_cas32((uint64_t)&v1->f0xa0_32, 0, 0);
             if (-v4 == 0) {
                 return 0;
             }
@@ -116,35 +115,33 @@ void sub_1400bc770(struct s_1400bc770_0 *a1, struct s_1402b5780_2 *a2)
 
 int32_t sub_1400bc7a0(struct s_1400bc7a0_0 *a1, uint16_t a2)
 {
-    uint8_t v1, v7;
-    uint32_t v2, v3, v4, v5, v8;
-    uint64_t v6;
+    uint32_t v1, v3, v4, v5, v6, v9;
+    uint8_t v2, v8;
+    uint64_t v7;
 
-    a1->f0x3954_32 = a1->f0x3954_32 + 1;
+    v1 = atomic_add32((uint64_t)&a1->f0x3954_32, 1);
     if (a2 == 0xffff) {
-        v1 = a1->f0x3990_32;
-        if (v1 != 2) {
-            v2 = (uint8_t)sub_145350d10(a1, v1);
-            v3 = a1->f0x3954_32;
-            a1->f0x3954_32 = v3 - 1;
-            v4 = v3;
-            v5 = v2 | 2;
-            return v4 == 1 ? v5 : 1;
+        v2 = a1->f0x3990_32;
+        if (v2 != 2) {
+            v3 = (uint8_t)sub_145350d10(a1, v2);
+            v4 = atomic_add32((uint64_t)&a1->f0x3954_32, 0xffffffff);
+            v5 = v4;
+            v6 = v3 | 2;
+            return v5 == 1 ? v6 : 1;
         }
     } else {
-        v6 = (uint32_t)a2 << 5;
-        *(uint32_u *)(a1->f0x3918_64 + v6) = 1;
-        v7 = a1->f0x3990_32;
-        if (v7 != 2) {
-            if ((uint8_t)sub_145350d10(a1, v7) != 0) {
+        v7 = (uint32_t)a2 << 5;
+        *(uint32_u *)(a1->f0x3918_64 + v7) = 1;
+        v8 = a1->f0x3990_32;
+        if (v8 != 2) {
+            if ((uint8_t)sub_145350d10(a1, v8) != 0) {
                 return 0;
             }
         }
-        *(uint32_u *)(a1->f0x3918_64 + v6) = 0xffffffe0;
+        *(uint32_u *)(a1->f0x3918_64 + v7) = 0xffffffe0;
     }
-    v8 = a1->f0x3954_32;
-    a1->f0x3954_32 = v8 - 1;
-    v4 = v8;
-    v5 = 2;
-    return v4 == 1 ? v5 : 1;
+    v9 = atomic_add32((uint64_t)&a1->f0x3954_32, 0xffffffff);
+    v5 = v9;
+    v6 = 2;
+    return v5 == 1 ? v6 : 1;
 }

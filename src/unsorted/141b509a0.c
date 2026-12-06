@@ -69,12 +69,15 @@ void sub_141b509a0(struct s_141b509a0_0 *a1, struct s_140217560_2 *a2, uint128_t
 
 int8_t sub_141b50af0(uint128_t a1, float a2)
 {
+    float v1, v2;
     uint8_t local_50[8];
     uint128_t local_48;
 
+    v1 = 3.1415927f - a2;
+    v2 = a2 + 3.1415927f;
     sub_1407cc710(local_50);
-    *(float_u *)local_50 = a2 + 3.1415927f;
-    *(float_u *)&local_50[4] = 3.1415927f - a2;
+    *(float_u *)local_50 = v2;
+    *(float_u *)&local_50[4] = v1;
     local_48 = *(uint64_u *)local_50;
     return sub_14190b540(&local_48, a1);
 }

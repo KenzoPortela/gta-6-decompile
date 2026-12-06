@@ -6,11 +6,11 @@
 
 struct class_14663f450 *class_14663f450::vf0(uint32_t a2)
 {
-    void *v1;
+    struct class_14663bde0 *v1;
 
     if (a2 != 0) {
         v1 = *(ptr_u *)&g_14abcc310;
-        VCALL(v1, 12)(v1, this);
+        v1->vt->vf12__purecall(v1, this);
     }
     return this;
 }

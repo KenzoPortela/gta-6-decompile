@@ -8,7 +8,7 @@
 
 void sub_143c29c60(struct s_143c29c60_0 *a1)
 {
-    uint64_t v1, v2, v3;
+    uint64_t v1, v2, v3, v4;
     uint8_t local_18[16];
 
     v1 = a1->f0x0_64;
@@ -18,8 +18,9 @@ void sub_143c29c60(struct s_143c29c60_0 *a1)
     if (v1 != 0) {
         v3 = sub_140350170(local_18);
         if (v3 != 0) {
+            v4 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
             sub_140f190c0(v3, 1, 1, 0, 0);
-            sub_1451f29f0(v3, (__clobbered_rdx & 0xffffffffffffff00) | 1); return;
+            sub_1451f29f0(v3, v4); return;
         }
     }
     return;

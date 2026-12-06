@@ -10,7 +10,7 @@ struct class_14639e500;
 extern const uint8_t g_14639e440[];
 extern const uint8_t g_14639e500[];
 
-void sub_141787200(void);
+struct class_14639e500 *sub_141787200(void);
 
 #ifdef __cplusplus
 }

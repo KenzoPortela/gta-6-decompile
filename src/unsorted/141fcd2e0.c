@@ -9,9 +9,9 @@ int8_t sub_141fcd2e0(void)
 {
     uint32_t v1;
     struct s_141fcd2e0_32 *v2;
-    uint64_t v3, v4, v5;
-    void *v6, *v7;
-    uint8_t v8;
+    uint64_t v3, v4, v5, v6;
+    void *v7, *v8;
+    uint8_t v9;
 
     v1 = *(uint32_u *)&g_1498f6ae4;
     if (v1 != 0) {
@@ -19,29 +19,30 @@ int8_t sub_141fcd2e0(void)
         v3 = v1 < 4 ? v1 : 4;
         v4 = sub_140b961d0(v2->f0x70_32);
         if (v4 == 0 || (int32_t)v2->f0x74_32 <= -1) {
-            v5 = 0;
-            v6 = (void *)v2 + 404;
+            v5 = v3 - 1;
+            v6 = 0;
+            v7 = (void *)v2 + 404;
             for (;;) {
-                if (v3 - 1 == v5) {
-                    v5 = v3;
+                if (v5 == v6) {
+                    v6 = v3;
                     break;
                 }
-                v4 = sub_140b961d0(*(uint32_u *)(v6 - 4));
-                v7 = v6 + 288;
-                v5 = v5 + 1;
+                v4 = sub_140b961d0(*(uint32_u *)(v7 - 4));
+                v8 = v7 + 288;
+                v6 = v6 + 1;
                 if (v4 == 0) {
-                    v6 = v7;
+                    v7 = v8;
                     continue;
                 }
-                if (*(int32_u *)v6 > -1) break;
-                v6 = v7;
+                if (*(int32_u *)v7 > -1) break;
+                v7 = v8;
             }
-            v8 = v5 < v3;
+            v9 = v6 < v3;
         } else {
-            v8 = 1;
+            v9 = 1;
         }
     } else {
-        v8 = 0;
+        v9 = 0;
     }
-    return v8;
+    return v9;
 }

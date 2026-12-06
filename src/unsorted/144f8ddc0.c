@@ -4,7 +4,7 @@
 #include "unsorted/14001cc30.h"
 #include "unsorted/141ddebc0.h"
 
-void sub_144f8ddc0(struct s_144f8ddc0_0 *a1, uint64_t a2, uint64_t a3)
+void *sub_144f8ddc0(struct s_144f8ddc0_0 *a1, uint64_t a2, uint64_t a3)
 {
     struct s_144f8ddc0_34 *v1;
     uint64_t v2, v3;
@@ -19,9 +19,9 @@ void sub_144f8ddc0(struct s_144f8ddc0_0 *a1, uint64_t a2, uint64_t a3)
     }
     if (v3 == 0) {
         v4 = (void *)a1->f0x20_64;
-        VCALL(v4, 0)(v4, a2, a3); return;
+        return VCALL(v4, 0)(v4, a2, a3);
     }
-    return;
+    return (void *)v3;
 }
 
 void *class_146188120__vf0(struct class_146188120 *self, uint64_t a2, uint64_t a3)

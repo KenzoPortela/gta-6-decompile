@@ -21,7 +21,7 @@ int32_t sub_141800270(struct s_141800270_0 *a1, struct s_1418002f0_1 *a2, uint32
     }
     v1 = a1->f0x9c_32;
     if ((uint8_t)sub_145430e70(v1, 133) == 0) {
-        v2 = (uint32_t)sub_1452cd3a0(v1);
+        v2 = (uint32_t)sub_1452cd3a0(v1, 133);
     } else {
         v2 = 0;
     }

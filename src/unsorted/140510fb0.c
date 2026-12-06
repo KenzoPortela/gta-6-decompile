@@ -16,7 +16,7 @@ void sub_140510fb0(struct s_140510fb0_0 *a1, uint64_t a2)
 
     if ((int32_t)a1->f0x4_32 >= 89) {
         v1 = *(ptr_u *)(a1->f0x8_64 + 704);
-        if (__builtin_expect(!!(v1 != NULL), 0)) {
+        if (v1 != NULL) {
             v2 = (struct s_144e98dd0_0 *)v1->f0x10_64;
             if (v2 != NULL) {
                 v3 = *(ptr_u *)&g_1499aaf90;

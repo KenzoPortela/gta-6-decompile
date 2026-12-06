@@ -27,8 +27,7 @@ void sub_140b0b380(struct s_140b0b380_0 *a1)
     sub_1452b2630(*(uint64_u *)(a1->f0x1e0_64 + 8));
     v2 = (struct s_140b0b380_34 *)a1->f0x1f0_64;
     if (v2 != NULL) {
-        v3 = v2->f0x8_32;
-        v2->f0x8_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v2, 0)(v2, 1);
         }

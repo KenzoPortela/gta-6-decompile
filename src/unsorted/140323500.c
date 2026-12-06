@@ -5,7 +5,7 @@
 void sub_140323500(void *a1, void *a2, float a3)
 {
     float v1;
-    uint32_t v2;
+    int32_t v2;
     uint128_t v3, v4;
 
     v1 = f32_max_x86(f32_min_x86(a3, 1.0f), 0.0f) * 15.0f;

@@ -9,13 +9,13 @@
 #include "unsorted/141fa09c0.h"
 #include "unsorted/144da10f0.h"
 
-void class_146217320::vf95(struct s_140001440_32 *a2)
+uint64_t class_146217320::vf95(struct s_140001440_32 *a2)
 {
     uint32_t v1, v2, v5;
     struct s_1426ec3a0_32 *v3;
     struct s_1426ec3a0_33 *v4;
-    uint64_t v6;
-    void *v7;
+    uint64_t v6, v7;
+    void *v8;
 
     v1 = this->f0xa4_32;
     if (v1 != 4) {
@@ -31,14 +31,16 @@ void class_146217320::vf95(struct s_140001440_32 *a2)
     }
     v4 = (struct s_1426ec3a0_33 *)sub_144da10f0(a2->f0x9c_32);
     v5 = this->f0xa0_32;
-    if ((int32_t)(v5 | v2) >= 0) {
-        sub_141121d40(((void *)(*(uint64_u *)(((char *)((void *)v4)) + ((uint64_t)v5 << 3) + 1616))), v2);
+    if ((int32_t)(v5 | v2) < 0) {
+        v6 = v5;
+    } else {
+        v6 = sub_141121d40(*(uint64_u *)((void *)v4 + ((uint64_t)v5 << 3) + 1616), v2);
     }
     if (this->f0xac_8 != 1) {
-        return;
+        return v6;
     }
-    v6 = ((uint64_t)(sub_14044cb70(v4)));
-    v7 = (void *)v4->f0x650_64;
-    VCALL(v7, 8)(v7, v6, 5);
-    VCALL(&v4->f0x640_64, 5)(((char *)((void *)v4)) + 1600); return;
+    v7 = sub_14044cb70(v4);
+    v8 = (void *)v4->f0x650_64;
+    VCALL(v8, 8)(v8, v7, 5);
+    return VCALL(&v4->f0x640_64, 5)((void *)v4 + 1600);
 }

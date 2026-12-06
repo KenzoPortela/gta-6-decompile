@@ -3,8 +3,8 @@
 #include "unsorted/1444d60b0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/14007a980.h"
+#include "unsorted/14036a5a0.h"
 #include "unsorted/1407ba630.h"
-#include "unsorted/1410bee90.h"
 #include "unsorted/141980f20.h"
 #include "unsorted/141a5f680.h"
 #include "unsorted/1455db8cc.h"
@@ -43,6 +43,7 @@ int8_t sub_1444d60b0(struct s_1444d60b0_0 *a1, void *a2, struct s_141980f20_1 *a
             v6 = NULL;
         } else {
             v6 = (struct s_1444d60b0_34 *)sub_1407ba630(local_38);
+            v5 = v6 != NULL;
             if (v6 != NULL && (v7 & 2) != 0) {
                 local_60 = 1;
                 local_68 = 1;
@@ -52,7 +53,6 @@ int8_t sub_1444d60b0(struct s_1444d60b0_0 *a1, void *a2, struct s_141980f20_1 *a
             v2 = a1->f0x0_32;
             v3 = a1->f0x4_32;
             v4 = a1->f0x8_32;
-            v5 = v6 != NULL;
         }
     }
     if (v2 != 0 || v3 != 0 || (uint32_t)v4 != 0 || a1->f0xc_32 != 0) {

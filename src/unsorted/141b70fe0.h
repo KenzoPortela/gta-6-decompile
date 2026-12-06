@@ -45,7 +45,7 @@ extern uint64_t g_149e715d0;
 extern uint64_t g_149e715d8;
 extern uint8_t g_149e715e0[];
 
-void sub_141b70fe0(struct s_141b70fe0_0 *a1, uint32_t a2);
+uint64_t sub_141b70fe0(struct s_141b70fe0_0 *a1, uint32_t a2);
 __regs_t sub_141b710b0(uint64_t a1);
 
 #ifdef __cplusplus

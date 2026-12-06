@@ -20,41 +20,45 @@ int32_t sub_143464680(uint32_t a1, void *a2, void *a3)
             if (v3 >= 1) {
                 v4 = 0;
                 do {
-                    if ((uint32_t)*(uint16_u *)((void *)v1 + (v4 << 2) + 850) << 16 == 0x640000) {
-                        v5 = sub_144f3ea40(v1->f0x650_64, 100);
-                        *(uint64_u *)a2 = v5;
-                        if (v5 == 0) goto L_1434646e3;
+                    if ((uint32_t)*(uint16_u *)((void *)v1 + (v4 << 2) + 850) << 16 != 0x640000) goto continue_1434646d4;
+                    v5 = sub_144f3ea40(v1->f0x650_64, 100);
+                    *(uint64_u *)a2 = v5;
+                    if (v5 != 0) {
                         v6 = 100;
                         v7 = (__clobbered_rcx & 0xffffffffffffff00) | 1;
                         *(uint32_u *)a3 = v6;
                         return v7;
                     }
+                    goto L_b7;
+                continue_1434646d4:
                     v4 = v4 + 1;
                 } while ((uint64_t)v3 != v4);
             }
         }
         *(uint64_u *)a2 = 0;
-    L_1434646e3:
+    L_b7:
         if ((v2 >> 33) & 1) {
             v8 = v1->f0x3b8_32;
             if (v8 >= 1) {
                 v9 = 0;
                 do {
-                    if ((uint32_t)*(uint16_u *)((void *)v1 + (v9 << 2) + 850) << 16 == 0x610000) {
-                        v10 = sub_144f3ea40(v1->f0x650_64, 97);
-                        *(uint64_u *)a2 = v10;
-                        if (v10 == 0) goto L_14346471d;
+                    if ((uint32_t)*(uint16_u *)((void *)v1 + (v9 << 2) + 850) << 16 != 0x610000) goto continue_14346470e;
+                    v10 = sub_144f3ea40(v1->f0x650_64, 97);
+                    *(uint64_u *)a2 = v10;
+                    if (v10 != 0) {
                         v6 = 97;
                         v7 = (__clobbered_rcx & 0xffffffffffffff00) | 1;
                         *(uint32_u *)a3 = v6;
                         return v7;
                     }
+                    goto L_b13;
+                continue_14346470e:
                     v9 = v9 + 1;
                 } while ((uint64_t)v8 != v9);
             }
         }
         *(uint64_u *)a2 = 0;
-    L_14346471d:
+    L_b13:
         if ((v2 >> 34) & 1) {
             v11 = v1->f0x3b8_32;
             if (v11 >= 1) {

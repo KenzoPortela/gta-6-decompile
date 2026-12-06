@@ -19,7 +19,7 @@ int8_t sub_14001bd70(struct s_14001bd70_0 *a1)
             v4 = VCALL(v2, 2)(v2);
             v5 = (int32_t)v4 > 0;
             v1 = v5;
-            if (__builtin_expect(!!(v5), 1)) {
+            if (v5) {
                 return v1;
             }
             v3 = v3 + 1;

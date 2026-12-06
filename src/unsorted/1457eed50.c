@@ -13,15 +13,15 @@
 void sub_1457eed50(void *a1)
 {
     sub_141b37510(118, &g_1476462c8, 3);
-    sub_1457eed80(a1); return;
+    sub_1457eed80(a1, 200); return;
 }
 
 void sub_1457eed80(void *a1)
 {
     void *v1;
     uint16_t v2, v4;
-    uint32_t v3;
-    uint64_t v5, v6;
+    uint32_t v3, v6;
+    uint64_t v5, v7;
 
     if (*(uint16_u *)&g_1499ab9a8 != 0) {
         return;
@@ -42,12 +42,13 @@ void sub_1457eed80(void *a1)
             }
             *(uint16_u *)&g_1499ab9a8 = v5 + 1;
             memcpy(((uint32_t)((uint64_t)(uint16_t)v5 * 3) << 6) + *(uint64_u *)&g_1499ab9a0, v1, 192);
+            v6 = v3 + 1;
             if (v3 == -1) break;
-            v3 = v3 + 1;
+            v3 = v6;
         }
     }
-    v6 = sub_140c65040(2) + 36;
-    *(float_u *)v6 = f32_min_x86(*(float_u *)v6, 6.0f);
+    v7 = sub_140c65040(2) + 36;
+    *(float_u *)v7 = f32_min_x86(*(float_u *)v7, 6.0f);
     return;
 }
 

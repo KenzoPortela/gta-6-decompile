@@ -6,7 +6,7 @@
 #include "unsorted/141dd1f20.h"
 #include "unsorted/143253de0.h"
 
-int32_t sub_145ed78a0(void)
+void sub_145ed78a0(void)
 {
     *(uint64_u *)&g_1492ac9c0 = 0;
     *(uint32_u *)&g_1492ac9c8 = 0;
@@ -27,5 +27,5 @@ int32_t sub_145ed78a0(void)
     *(uint64_u *)&g_1492aca30 = 0;
     *(uint128_u *)&g_1492aca48 = 0;
     *(v256_u *)&g_1492acaa0 = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

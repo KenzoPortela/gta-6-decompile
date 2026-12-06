@@ -8,10 +8,10 @@
 
 void sub_144b92b20(void *a1)
 {
-    void *v1;
+    void *v1, *v3;
     uint32_t v2;
-    uint64_t v3;
-    struct s_1453ab2d0_0 *v4;
+    uint64_t v4, v5;
+    struct s_1453ab2d0_0 *v6;
     uint8_t local_38[16];
 
     *(uint128_t *)local_38 = 0;
@@ -19,14 +19,16 @@ void sub_144b92b20(void *a1)
     v1 = *(ptr_u *)&local_38[8];
     v2 = *(uint32_u *)&local_38[4];
     if (v2 != 0) {
-        v3 = 0;
+        v3 = a1 + 280;
+        v4 = (uint64_t)v2 << 3;
+        v5 = 0;
         do {
-            v4 = *(ptr_u *)(v1 + v3);
-            if (v4 != NULL) {
-                sub_1453ab2d0(v4, 1, a1 + 280);
+            v6 = *(ptr_u *)(v1 + v5);
+            if (v6 != NULL) {
+                sub_1453ab2d0(v6, 1, v3);
             }
-            v3 = v3 + 8;
-        } while ((uint64_t)v2 << 3 != v3);
+            v5 = v5 + 8;
+        } while (v4 != v5);
         v1 = *(ptr_u *)&local_38[8];
     }
     *(uint32_u *)&local_38[4] = 0;

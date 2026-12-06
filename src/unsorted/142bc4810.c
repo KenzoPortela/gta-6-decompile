@@ -9,9 +9,9 @@
 
 void sub_142bc4810(uint32_t a1)
 {
-    void *v1, *v4;
+    void *v1, *v5;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     if (a1 != 1) {
         return;
@@ -20,14 +20,15 @@ void sub_142bc4810(uint32_t a1)
     v1 = *(ptr_u *)&g_147bdf010;
     v2 = *(uint32_u *)&g_147bdf00c;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 4;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(v1 + v3 + 8);
-            if (v4 != NULL) {
-                VCALL(v4, 2)(v4);
+            v5 = *(ptr_u *)(v1 + v4 + 8);
+            if (v5 != NULL) {
+                VCALL(v5, 2)(v5);
             }
-            v3 = v3 + 16;
-        } while ((uint64_t)v2 << 4 != v3);
+            v4 = v4 + 16;
+        } while (v3 != v4);
         v1 = *(ptr_u *)&g_147bdf010;
     }
     *(uint32_u *)&g_147bdf00c = 0;

@@ -35,7 +35,9 @@ struct class_1465ca140 * ctor(); void vf1(struct s_14004dc20_0 *a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465ca140) == 24, "");
 
-void sub_1442f8510(void);
+struct class_1465ca140;
+
+struct class_1465ca140 *sub_1442f8510(void);
 
 #ifdef __cplusplus
 }

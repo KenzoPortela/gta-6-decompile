@@ -28,7 +28,7 @@ struct s_140095400_0;
 struct s_1419f8b80_0;
 struct s_1419f8b80_1;
 
-void sub_1419f8ac0(struct s_1419f8ac0_0 *a1);
+void *sub_1419f8ac0(struct s_1419f8ac0_0 *a1);
 void sub_1419f8b80(struct s_1419f8b80_0 *a1, struct s_1419f8b80_1 *a2);
 
 #ifdef __cplusplus

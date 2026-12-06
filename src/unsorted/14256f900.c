@@ -3,7 +3,7 @@
 #include "unsorted/14256f900.h"
 #include "unsorted/140095400.h"
 
-void sub_14256f900(struct s_14256f900_0 *a1)
+void *sub_14256f900(struct s_14256f900_0 *a1)
 {
     void *v1, *v2;
 
@@ -15,5 +15,5 @@ void sub_14256f900(struct s_14256f900_0 *a1)
     if (v2 != NULL) {
         *(uint8_t *)v2 = 0;
     }
-    return;
+    return v2;
 }

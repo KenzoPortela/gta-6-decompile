@@ -9,9 +9,9 @@
 #include "unsorted/144e58ce0.h"
 #include "unsorted/144ef6450.h"
 
-void sub_1401a32b0(struct s_1401a32c0_0 *a1)
+int8_t sub_1401a32b0(struct s_1401a32c0_0 *a1)
 {
-    sub_1401a32c0(a1); return;
+    return sub_1401a32c0(a1);
 }
 
 int8_t sub_1401a32c0(struct s_1401a32c0_0 *a1)

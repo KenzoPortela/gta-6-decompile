@@ -9,7 +9,7 @@ int8_t class_1465abdf0::vf3(uint64_t a2)
     uint64_t v1;
 
     if (this->f0x480_32 != 0) {
-        v1 = ((uint64_t)(sub_144e23ca0(*(uint32_u *)(this->f0x3d0_64 + 3712), ((void *)(a2)))));
+        v1 = sub_144e23ca0(*(uint32_u *)(this->f0x3d0_64 + 3712), a2);
         if ((uint8_t)v1 == 0) {
             return 1;
         }

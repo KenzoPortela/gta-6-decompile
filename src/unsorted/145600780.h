@@ -306,7 +306,7 @@ void sub_145612ab0(void *a1, uint64_t a2, struct s_145612ab0_2 *a3);
 void sub_145612d30(void *a1);
 void sub_145613040(struct s_145613040_0 *a1);
 void sub_145613250(void *a1, uint32_t a2, uint64_t a3);
-int32_t sub_145613400(struct s_145613400_0 *a1, void *a2, void *a3);
+void sub_145613400(struct s_145613400_0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

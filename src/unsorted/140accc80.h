@@ -35,7 +35,7 @@ struct s_1409e66c0_0;
 
 void sub_140accc80(struct s_140accc80_0 *a1);
 int8_t sub_140accd10(uint32_t a1);
-int8_t sub_140accd50(struct s_140accd50_0 *a1);
+void sub_140accd50(struct s_140accd50_0 *a1);
 void sub_140accf60(struct s_140accf60_0 *a1);
 void sub_140acd1a0(struct s_140acd1a0_0 *a1, void *a2, void *a3);
 

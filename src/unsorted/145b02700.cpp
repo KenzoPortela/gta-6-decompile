@@ -31,9 +31,9 @@ void class_146399310::vf32(struct s_141d46eb0_1 *a2)
     if (v1 == NULL) {
         return;
     }
-    v2 = ((char *)((void *)this)) + 0x3010;
+    v2 = (void *)this + 0x3010;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v2)) & 7) == 0) {
-        local_68 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+        local_68 = *(uint128_t *)((void *)v1 + 112);
         sub_144dc3790(&local_68, &local_58);
         *(uint128_t *)v2 = local_58;
     }
@@ -56,8 +56,8 @@ void class_146399310::vf32(struct s_141d46eb0_1 *a2)
     v5 = sub_1409df720(v1);
     v6 = (struct s_145b02700_34 *)sub_1451ae730(v1, __noarg, __noarg, __noarg);
     if (v6 != NULL && v5 != (uint64_t)v6 && (uint8_t)(v6->f0xfa_8 - 12) >= 253) {
-        sub_14145ef90(((struct s_14145ef90_0 *)(local_3c)), v1, v6);
-        sub_1418175e0(((struct s_1418175e0_0 *)(local_3c)));
+        sub_14145ef90(local_3c, v1, v6);
+        sub_1418175e0(local_3c);
     }
     return;
 }

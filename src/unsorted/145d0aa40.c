@@ -44,7 +44,7 @@ int8_t sub_145d0aa40(struct s_145d0aa40_0 *a1, struct s_145d0aa40_1 *a2)
             v2 = v4 * v3->f0x8_32 + v3->f0x0_64;
         }
     }
-    ((void (*)(FD_ANYARGS))sub_144ed0120)(local_128, 2, v2,   &v6);
+    sub_144ed0120(local_128, 2, v2,   &v6);
     v7 = (struct class_146600350 *)a1->f0x48_64;
     if (v7 != NULL) {
         v6 = sub_14519fae0(v7, local_128);

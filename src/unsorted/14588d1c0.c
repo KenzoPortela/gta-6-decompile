@@ -13,6 +13,7 @@ void sub_14588d1c0(struct class_14665b220 *a1)
 {
     struct s_14588d1c0_32 *v1;
     struct s_14588d1c0_33 *v2;
+    uint64_t v3;
 
     if ((a1->f0x1fc_8 & 2) != 0) {
         return;
@@ -22,9 +23,11 @@ void sub_14588d1c0(struct class_14665b220 *a1)
     if (v2 != NULL && (v2->f0x10_8 & 0x20) != 0 && v2->f0x898_64 != 0) {
         if ((uint8_t)sub_142e61aa0(v1) == 0) {
             if ((uint8_t)sub_142e61b30(v1) == 0) {
-                sub_14546c910(a1, 0); return;
+                v3 = 0;
+                sub_14546c910(a1, v3); return;
             }
         }
     }
-    sub_14546c910(a1, 2); return;
+    v3 = 2;
+    sub_14546c910(a1, v3); return;
 }

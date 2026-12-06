@@ -64,7 +64,11 @@ void sub_145d5b6d0(struct s_140d63c20_0 *a1, struct s_145d5b6d0_1 *a2, uint64_t 
     a3 = (uint32_t)a3;
     v14 = v12 & 0x1ffff;
     v15 = *(uint32_u *)(v13->f0x28_64 + ((uint64_t)v14 << 2));
-    if ((v12 ^ v15) > 0x1ffff || (v16 = v13->f0x30_32, (v15 & v16) != v16)) {
+    if ((v12 ^ v15) > 0x1ffff) {
+        return;
+    }
+    v16 = v13->f0x30_32;
+    if ((v15 & v16) != v16) {
         return;
     }
     v17 = (void *)v13->f0x0_64;

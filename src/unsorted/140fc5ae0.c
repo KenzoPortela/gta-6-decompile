@@ -8,15 +8,16 @@
 
 void sub_140fc5ae0(void)
 {
-    int32_t v1, v34;
+    int32_t v1, v35;
     void *v2, *v8, *v16, *v17;
-    uint64_t v3, v6, v12, v33;
+    uint64_t v3, v6, v12, v34;
     struct s_140fc5ae0_32 *v4;
     uint32_t v5, v7, v9, v10, v11, v15, v32;
     struct s_140fc5ae0_33 *v13;
     uint8_t v14;
     uint128_t v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31;
-    int64_t v35;
+    bool v33;
+    int64_t v36;
 
     sub_140004b40(&g_148f05e20);
     v1 = *(uint32_u *)&g_148f05e10;
@@ -86,36 +87,37 @@ void sub_140fc5ae0(void)
                 }
                 v32 = v10 + 1;
                 for (;;) {
+                    v33 = v32 == v9;
                     if (v32 >= v9) {
-                        if (v32 == v9) break;
+                        if (v33) break;
                     } else if (!sub_overflow_s8(0, *(uint8_t *)(v8 + (uint64_t)(v32 >> 4) * 3088 + (v32 & 0xf)))) goto continue_b30;
                     v32 = v32 + 1;
                 }
                 v32 = v9;
             continue_b30:
-                v33 = (v32 & 0xf) * 192 + ((uint64_t)(v32 >> 4) * 3088 + (uint64_t)v8);
-                v13 = (struct s_140fc5ae0_33 *)(v33 + 16);
+                v34 = (v32 & 0xf) * 192 + ((uint64_t)(v32 >> 4) * 3088 + (uint64_t)v8);
+                v13 = (struct s_140fc5ae0_33 *)(v34 + 16);
                 v10 = v32;
-            } while (v33 != (uint64_t)(v4->f0x18_32 & 0xfffffff) * 3088 + v4->f0x20_64);
+            } while (v34 != (uint64_t)(v4->f0x18_32 & 0xfffffff) * 3088 + v4->f0x20_64);
             if ((v14 & 1) != 0) {
                 v4->f0x10_32 = v5;
             }
         }
         v4 = (struct s_140fc5ae0_32 *)v4->f0x28_64;
         if (v4 == NULL) {
-            v34 = v3 + 1;
-            if (v34 < v1) {
-                v35 = (int64_t)v34 + 1;
+            v35 = v3 + 1;
+            if (v35 < v1) {
+                v36 = (int64_t)v35 + 1;
                 for (;;) {
-                    v4 = *(ptr_u *)(v2 + (v35 << 3) - 8);
+                    v4 = *(ptr_u *)(v2 + (v36 << 3) - 8);
                     if (v4 != NULL) break;
-                    if (v35 < v1) {
-                        v35 = v35 + 1;
+                    if (v36 < v1) {
+                        v36 = v36 + 1;
                     } else {
                         break;
                     }
                 }
-                v3 = v35 - 1;
+                v3 = v36 - 1;
             }
         }
         if (v4 == NULL) break;

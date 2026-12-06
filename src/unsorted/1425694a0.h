@@ -727,7 +727,7 @@ extern v256_t g_14ab56e60;
 extern v256_t g_14ab56e80;
 extern v256_t g_14ab56ea0;
 
-void sub_1425694a0(void);
+int32_t sub_1425694a0(void);
 
 #ifdef __cplusplus
 }

@@ -45,9 +45,9 @@ void sub_144a2ab30(void)
     ((struct class_146727710 *)((struct class_146727710 *)&g_14a02dc50))->dtor(); return;
 }
 
-void sub_144a2ab40(void)
+uint64_t sub_144a2ab40(void)
 {
-    ((struct class_14630bae0 *)((struct class_14630bae0 *)&g_14a02de50))->dtor(); return;
+    return ((struct class_14630bae0 *)((struct class_14630bae0 *)&g_14a02de50))->dtor();
 }
 
 void sub_144a2ab50(void)
@@ -58,27 +58,28 @@ void sub_144a2ab50(void)
 void class_1466ca050::dtor()
 {
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3, v5;
+    void *v2, *v5;
+    uint64_t v3, v4, v6;
 
-    this->vt = ((struct class_1466ca050_vtbl *)((void *)&g_1466ca050));
+    this->vt = (void *)&g_1466ca050;
     v1 = this->f0x30_16;
     if (v1 != 0) {
         v2 = (void *)this->f0x28_64;
-        v3 = 0;
+        v3 = (uint32_t)v1 << 3;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(((char *)(v2)) + v3);
-            if (v4 != NULL) {
-                sub_140164010(((void *)(*(uint64_u *)v4)));
-                sub_144d9c130(((uint64_t)(v4)));
+            v5 = *(ptr_u *)(v2 + v4);
+            if (v5 != NULL) {
+                sub_140164010(*(uint64_u *)v5);
+                sub_144d9c130(v5, 32);
             }
-            v3 = v3 + 8;
-        } while ((uint32_t)v1 << 3 != v3);
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
     if (this->f0x32_16 != 0) {
-        v5 = this->f0x28_64;
-        if (v5 != 0) {
-            sub_144d9c130(v5);
+        v6 = this->f0x28_64;
+        if (v6 != 0) {
+            sub_144d9c130(v6);
         }
     }
     ((struct class_146727710 *)((struct class_146727710 *)this))->dtor(); return;
@@ -88,52 +89,54 @@ struct class_1466ca050 *class_1466ca050::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 56);
     }
     return this;
 }
 
 void class_1466c97d0::dtor()
 {
-    uint16_t v1, v5;
-    void *v2, *v6;
-    uint64_t v3, v4, v7, v8, v9, v10;
+    uint16_t v1, v6;
+    void *v2, *v7;
+    uint64_t v3, v4, v5, v8, v9, v10, v11, v12;
 
-    this->vt = ((struct class_1466c97d0_vtbl *)((void *)&g_1466c97d0));
+    this->vt = (void *)&g_1466c97d0;
     v1 = this->f0x18_16;
     if (v1 != 0) {
         v2 = (void *)this->f0x10_64;
-        v3 = 0;
+        v3 = (uint32_t)v1 << 3;
+        v4 = 0;
         do {
-            v4 = *(uint64_u *)(((char *)(v2)) + v3);
-            if (v4 != 0) {
-                sub_144d9c130(v4);
+            v5 = *(uint64_u *)(v2 + v4);
+            if (v5 != 0) {
+                sub_144d9c130(v5, 24);
             }
-            v3 = v3 + 8;
-        } while ((uint32_t)v1 << 3 != v3);
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
-    v5 = this->f0x28_16;
-    if (v5 != 0) {
-        v6 = (void *)this->f0x20_64;
-        v7 = 0;
+    v6 = this->f0x28_16;
+    if (v6 != 0) {
+        v7 = (void *)this->f0x20_64;
+        v8 = (uint32_t)v6 << 3;
+        v9 = 0;
         do {
-            v8 = *(uint64_u *)(((char *)(v6)) + v7);
-            if (v8 != 0) {
-                sub_144d9c130(v8);
+            v10 = *(uint64_u *)(v7 + v9);
+            if (v10 != 0) {
+                sub_144d9c130(v10, 16);
             }
-            v7 = v7 + 8;
-        } while ((uint32_t)v5 << 3 != v7);
+            v9 = v9 + 8;
+        } while (v8 != v9);
     }
     if (this->f0x2a_16 != 0) {
-        v9 = this->f0x20_64;
-        if (v9 != 0) {
-            sub_144d9c130(v9);
+        v11 = this->f0x20_64;
+        if (v11 != 0) {
+            sub_144d9c130(v11);
         }
     }
     if (this->f0x1a_16 != 0) {
-        v10 = this->f0x10_64;
-        if (v10 != 0) {
-            sub_144d9c130(v10);
+        v12 = this->f0x10_64;
+        if (v12 != 0) {
+            sub_144d9c130(v12);
         }
     }
     ((struct class_146727710 *)((struct class_146727710 *)this))->dtor(); return;
@@ -143,7 +146,7 @@ struct class_1466c97d0 *class_1466c97d0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 136);
     }
     return this;
 }

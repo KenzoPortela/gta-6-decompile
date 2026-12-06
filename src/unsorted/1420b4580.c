@@ -61,7 +61,8 @@ void sub_1420b4580(struct s_1420b4580_0 *a1, void *a2)
         v7 = *(ptr_u *)&g_14abb6918;
         v8 = v6 & 0x1ffff;
         v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
-        if ((~v9 & v7->f0x30_32) != 0 || (v9 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b12;
+        if ((~v9 & v7->f0x30_32) != 0) goto continue_b12;
+        if ((v9 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b12;
         v10 = (void *)v7->f0x0_64;
         if (v10 == NULL) goto continue_b12;
         v11 = (struct s_1420b4580_35 *)sub_144da10f0(*(uint32_u *)(v10 + v8 * v7->f0x8_32 + 156));

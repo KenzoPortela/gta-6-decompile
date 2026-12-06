@@ -35,7 +35,7 @@ int32_t sub_143c4b6b0(struct s_143c4b6b0_0 *a1, struct s_140240750_0 *a2, void *
         if (v3 == NULL) {
             return 0xffffffff;
         }
-        if ((uint32_t)VCALL(v3, 6)(v3)   != 24) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3)   != 24) {
             return 0xffffffff;
         }
         v4 = (struct s_143c4b6b0_33 *)v3->f0x220_64;
@@ -52,7 +52,11 @@ int32_t sub_143c4b6b0(struct s_143c4b6b0_0 *a1, struct s_140240750_0 *a2, void *
             return 0xffffffff;
         }
         v8 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));
-        if (((v8 >> 17) & 0x3ff) != v5 >> 22 || (v9 = v7->f0x30_32, (v8 & v9) != v9) || (uint32_t)v6 * v7->f0x8_32 + v7->f0x0_64 != (uint64_t)a3) {
+        if (((v8 >> 17) & 0x3ff) != v5 >> 22) {
+            return 0xffffffff;
+        }
+        v9 = v7->f0x30_32;
+        if ((v8 & v9) != v9 || (uint32_t)v6 * v7->f0x8_32 + v7->f0x0_64 != (uint64_t)a3) {
             return 0xffffffff;
         }
         return sub_14487bdf0(v3->f0x8_64, v4);

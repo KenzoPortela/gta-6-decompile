@@ -26,12 +26,12 @@ extern uint64_t g_146d54a38;
 void sub_144604ab0(uint64_t a1);
 void sub_144604ac0(struct s_144604ac0_0 *a1);
 struct class_14659e650 *sub_144604b00(void);
-void sub_144604b10(void);
+struct s_144604b60_0 *sub_144604b10(void);
 void sub_144604b40(uint64_t a1, struct s_144604b60_0 *a2);
 void sub_144604b50(uint64_t a1, void *a2);
 struct s_144604b60_0 *sub_144604b60(struct s_144604b60_0 *a1);
 struct class_14659e650 *sub_144604b80(void);
-void sub_144604b90(void);
+struct s_14143f0c0_0 *sub_144604b90(void);
 void sub_144604bc0(uint64_t a1, struct s_14143f0c0_0 *a2);
 void sub_144604bd0(uint64_t a1, struct s_144604ac0_0 *a2);
 

@@ -12,5 +12,5 @@ uint64_t sub_143b66c20(void *a1)
     v1 = *(ptr_u *)a1;
     sub_143b5ddf0();
     sub_1406d7ad0(v1);
-    return ((uint64_t (*)(FD_ANYARGS))sub_143b5de00)();
+    return sub_143b5de00();
 }

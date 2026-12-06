@@ -35,9 +35,9 @@ int8_t class_146600e90::vf4(struct s_14004dc20_0 *a2)
     v4 = 0;
     do {
         if ((int32_t)v4 < 0 || (int32_t)v2->f0x1788_32 <= (int32_t)v4) goto continue_b10;
-        v5 = *(ptr_u *)(((char *)((void *)v2)) + (v4 << 3) + 5960);
+        v5 = *(ptr_u *)((void *)v2 + (v4 << 3) + 5960);
         if (v5 == NULL) goto continue_b10;
-        local_b8 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+        local_b8 = *(uint128_t *)((void *)v1 + 112);
         sub_144dc3790(&local_b8, &local_98);
         v6 = local_98;
         local_a8 = v6;

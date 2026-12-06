@@ -22,7 +22,7 @@
 void sub_145be6f40(struct s_145be6f40_0 *a1, struct s_145be6f40_1 *a2)
 {
     uint32_t v1, v3, v4;
-    void *v2;
+    void *v2, *v7;
     struct s_145be6f40_38 *v5;
     struct s_1450467f0_0 *v6;
     uint8_t local_40[32];
@@ -47,8 +47,9 @@ void sub_145be6f40(struct s_145be6f40_0 *a1, struct s_145be6f40_1 *a2)
     }
     v6 = (struct s_1450467f0_0 *)sub_144db7b80(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
     if (v6 != NULL) {
+        v7 = (void *)a1 + 1432;
         sub_1450467f0(v6, local_40);
-        sub_143d524e0((void *)a1 + 1432, local_40);
+        sub_143d524e0(v7, local_40);
         return;
     }
     a1->f0x598_16 = 256;

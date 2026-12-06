@@ -14,7 +14,7 @@ extern "C" {
 #define s_141561fb0_35 s_140004550_0
 #define s_141561fb0_36 s_140007b80_0
 #define s_141561fb0_37 s_140001550_33
-#define s_141561fb0_38 s_1400044d0_32
+#define s_141561fb0_38 s_1400044d0_16
 #define s_14066b190_0 s_140040120_33
 
 #define FD_SLOTS_class_1461ad690 FD_SLOTS_class_1461ad520

@@ -7,16 +7,17 @@
 #include "unsorted/145ab58e0.h"
 #include "unsorted/145eaa390.h"
 
-void class_146568470::vf4()
+uint64_t class_146568470::vf4()
 {
+    uint64_t v1;
     uint8_t local_12;
     uint8_t local_11;
 
-    sub_141969860(&local_11, ((struct s_140040120_33 *)(((char *)((void *)this)) + 32)));
-    sub_145eaa390(&local_12, ((struct s_140040120_33 *)(((char *)((void *)this)) + 48)));
+    sub_141969860(&local_11, (void *)this + 32);
+    v1 = sub_145eaa390(&local_12, (void *)this + 48);
     if ((local_11 & 1) != 0 || (local_12 & 1) != 0) {
-        return;
+        return v1;
     }
-    sub_1419699b0(((struct class_1461ade80 *)(this)), 2);
-    sub_145ab58e0(this); return;
+    sub_1419699b0(this, 2);
+    return sub_145ab58e0(this);
 }

@@ -13,7 +13,7 @@ extern "C" {
 
 struct s_140f03270_0;
 
-float sub_141f828d0(struct s_141f828d0_0 *a1);
+void sub_141f828d0(struct s_141f828d0_0 *a1);
 
 #ifdef __cplusplus
 }

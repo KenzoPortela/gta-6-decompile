@@ -7,8 +7,8 @@
 void sub_143e2b980(uint64_t a1, struct s_143e2b980_1 *a2)
 {
     uint16_t v1;
-    uint64_t v2, v4, v6;
-    void *v3, *v5;
+    uint64_t v2, v4, v5, v7;
+    void *v3, *v6;
 
     v1 = a2->f0x1a_16;
     if (v1 == 0) {
@@ -21,17 +21,18 @@ void sub_143e2b980(uint64_t a1, struct s_143e2b980_1 *a2)
         return;
     }
     v3 = (void *)a2->f0x10_64;
-    v4 = 0;
+    v4 = (uint64_t)v1 * 136;
+    v5 = 0;
     do {
-        v5 = v3 + v4;
-        if (*(uint16_u *)(v5 + 90) == 0) goto continue_b5;
-        v6 = *(uint64_u *)(v5 + 80);
-        if (v6 != 0) {
-            sub_144d9c130(v6);
+        v6 = v3 + v5;
+        if (*(uint16_u *)(v6 + 90) == 0) goto continue_b5;
+        v7 = *(uint64_u *)(v6 + 80);
+        if (v7 != 0) {
+            sub_144d9c130(v7);
         }
     continue_b5:
-        v4 = v4 + 136;
-    } while ((uint64_t)v1 * 136 != v4);
+        v5 = v5 + 136;
+    } while (v4 != v5);
     if (v3 != NULL) {
         sub_144d9c130(v3);
     }

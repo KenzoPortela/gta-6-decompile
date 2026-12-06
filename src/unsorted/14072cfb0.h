@@ -40,7 +40,7 @@ _Static_assert(sizeof(struct class_14667cf40_vtbl) == 136, "");
     };
 struct class_14667cf40 { union { struct class_14667cf40_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14667cf40 
 #ifdef __cplusplus
-float vf13(); float vf14(); struct class_14667cf40 * deleting_dtor(uint32_t a2); uint128_t vf15(void *a2); uint128_t vf16(void *a2); void vf6(struct s_1405ab720_37 *a2, void *a3); void vf7();
+float vf13(); float vf14(); struct class_14667cf40 * deleting_dtor(uint32_t a2); uint128_t vf15(void *a2); uint128_t vf16(void *a2); uint64_t vf6(struct s_1405ab720_37 *a2, void *a3); void vf7();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14667cf40) == 1036, "");

@@ -1,9 +1,9 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1420607a0.h"
-#include "unsorted/14000ae60.h"
 #include "unsorted/140049600.h"
 #include "unsorted/140077e40.h"
+#include "unsorted/140096e60.h"
 #include "unsorted/1406578a0.h"
 #include "unsorted/140fdaec0.h"
 #include "unsorted/141275680.h"
@@ -13,11 +13,11 @@
 
 void sub_1420607a0(struct s_1420607a0_0 *a1, struct s_1420607a0_1 *a2)
 {
-    uint32_t v1, v5, v9;
+    uint32_t v1, v5, v10, v11;
     struct s_141275680_0 *v2;
-    struct s_1420607a0_32 *v3, *v4, *v8;
-    void *v6, *v11;
-    uint64_t v7, v10, v12;
+    struct s_1420607a0_32 *v3, *v4, *v9;
+    void *v6, *v13;
+    uint64_t v7, v8, v12, v14;
     uint8_t local_148[16];
     uint8_t local_138[256];
 
@@ -43,27 +43,29 @@ void sub_1420607a0(struct s_1420607a0_0 *a1, struct s_1420607a0_1 *a2)
         v5 = *(uint32_u *)&local_148[4];
         if (v5 != 0) {
             v6 = *(ptr_u *)&local_148[8];
-            v7 = 0;
+            v7 = (uint64_t)v5 << 2;
+            v8 = 0;
             do {
-                v8 = (struct s_1420607a0_32 *)sub_141af17b0(v3->f0x34_32, v3->f0x38_64, *(uint32_u *)(v6 + v7));
-                v9 = a2->f0x4_32;
-                if (v9 == a2->f0x0_32) {
-                    sub_140fdaec0(a2, (v9 > 1 ? v9 >> 1 : 1) + v9);
-                    v10 = a2->f0x4_32;
+                v9 = (struct s_1420607a0_32 *)sub_141af17b0(v3->f0x34_32, v3->f0x38_64, *(uint32_u *)(v6 + v8));
+                v10 = a2->f0x4_32;
+                if (v10 == a2->f0x0_32) {
+                    v11 = v10 >> 1;
+                    sub_140fdaec0(a2, (v10 > 1 ? v11 : 1) + v10, (uint8_t)v11);
+                    v12 = a2->f0x4_32;
                 } else {
-                    v10 = v9;
+                    v12 = v10;
                 }
-                v11 = (void *)a2->f0x8_64;
-                v7 = v7 + 4;
-                a2->f0x4_32 = v10 + 1;
-                *(ptr_u *)(v11 + ((uint64_t)(uint32_t)v10 << 3)) = v8;
-            } while ((uint64_t)v5 << 2 != v7);
+                v13 = (void *)a2->f0x8_64;
+                v8 = v8 + 4;
+                a2->f0x4_32 = v12 + 1;
+                *(ptr_u *)(v13 + ((uint64_t)(uint32_t)v12 << 3)) = v9;
+            } while (v7 != v8);
         }
     }
     *(uint32_u *)&local_148[4] = 0;
-    v12 = *(uint64_u *)&local_148[8];
-    if (((v12 == 0) | ((uint64_t)local_138 == v12)) == 0) {
-        sub_144d9c130(v12);
+    v14 = *(uint64_u *)&local_148[8];
+    if (((v14 == 0) | ((uint64_t)local_138 == v14)) == 0) {
+        sub_144d9c130(v14);
     }
     return;
 }

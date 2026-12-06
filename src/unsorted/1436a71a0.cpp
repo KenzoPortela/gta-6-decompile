@@ -23,7 +23,7 @@ int32_t class_1464caef0::vf75()
 
     v1 = this->f0x980_32;
     v2 = (struct s_1436a71a0_32 *)sub_140b908e0(v1);
-    v3 = ((struct s_14004cb50_0 *)(*(ptr_u *)&g_14ab83d78));
+    v3 = *(ptr_u *)&g_14ab83d78;
     v4 = this->f0x9d4_16;
     v5 = v3->f0xc_32;
     v6 = (void *)v3->f0x10_64;

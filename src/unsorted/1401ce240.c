@@ -12,7 +12,7 @@ void sub_1401ce240(void *a1, void *a2, void *a3, uint32_t a4)
     v2 = *(ptr_u *)(a1 + ((uint64_t)*(uint16_u *)(v1 + 4) << 3));
     if (v2 == NULL) {
         v3 = 0;
-    } else if ((uint32_t)VCALL(v2, 1)(v2)   != 0) {
+    } else if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2)   != 0) {
         v3 = 0;
     } else {
         VCALL(v2, 2)(v2);

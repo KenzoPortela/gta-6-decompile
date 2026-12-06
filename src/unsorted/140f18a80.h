@@ -18,6 +18,14 @@ struct s_140f18af0_0 {
     uint32_t f0x10_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140f18af0_0) == 20, "");
+struct s_140f18b40_32 {
+    uint64_t f0x0_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140f18b40_32) == 8, "");
+struct s_140f18b40_33 {
+    uint64_t f0x0_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140f18b40_33) == 8, "");
 
 struct s_140f18a80_0;
 struct s_140f18af0_0;

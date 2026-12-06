@@ -14,10 +14,12 @@ uint64_t class_14660b990::vf4(struct s_14004dc20_0 *a2)
 {
     uint64_t rsi;
     struct s_1420e76e0_32 *v1;
+    uint32_t v2;
 
     v1 = (struct s_1420e76e0_32 *)sub_144e6ea00(a2, this->f0x10_32);
+    v2 = (rsi & 0xffffffffffffff00) | 1;
     if ((uint8_t)sub_14527f5c0(v1, 0, 0, 1) != 0) {
-        return (uint32_t)((rsi & 0xffffffffffffff00) | 1);
+        return v2;
     }
     if ((uint8_t)sub_144da28f0(v1->f0x9c_32) != 0) {
         if (*(uint8_t *)(sub_145047900() + 222) == 1) {

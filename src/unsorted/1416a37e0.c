@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1416a37e0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/14019bd30.h"
+#include "unsorted/140007980.h"
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/140544050.h"
 #include "unsorted/1408b2780.h"
@@ -36,7 +36,7 @@ uint64_t sub_1416a37e0(struct s_1416a37e0_0 *a1)
             return   (uint64_t)rax;
         }
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_1416a3870)(rax);
+    return sub_1416a3870(rax);
 }
 
 void sub_1416a3870(struct s_1416a3870_0 *a1)

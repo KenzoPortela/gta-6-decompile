@@ -40,7 +40,7 @@ struct s_1415b9bf0_0;
 struct s_1415b9c80_0;
 struct s_1415b9c80_1;
 
-void sub_1415b9bf0(struct s_1415b9bf0_0 *a1);
+int32_t sub_1415b9bf0(struct s_1415b9bf0_0 *a1);
 int32_t sub_1415b9c80(struct s_1415b9c80_0 *a1, struct s_1415b9c80_1 *a2);
 
 #ifdef __cplusplus

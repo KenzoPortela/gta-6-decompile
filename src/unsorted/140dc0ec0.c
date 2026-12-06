@@ -200,10 +200,10 @@ int8_t sub_140dc12c0(uint32_t a1)
     return v2;
 }
 
-void sub_140dc1300(void)
+int32_t sub_140dc1300(void)
 {
     int32_t v1, v5;
-    uint32_t v2, v3;
+    uint32_t v2, v3, v6;
     uint64_t v4;
     uint64_t local_18;
 
@@ -218,9 +218,14 @@ void sub_140dc1300(void)
             sub_1433a7840(&local_18);
             v5 = *(uint32_u *)&g_148759fb8;
             *(uint64_u *)&g_148759fc0 = 0;
-            if (v5 < 1) break;
+            if (v5 < 1) {
+                v6 = v5;
+                break;
+            }
             v2 = v5;
         }
+    } else {
+        v6 = v1;
     }
-    return;
+    return v6;
 }

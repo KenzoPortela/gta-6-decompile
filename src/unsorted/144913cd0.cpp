@@ -3,7 +3,7 @@
 #include "unsorted/144913cd0.h"
 #include "unsorted/1448db950.h"
 
-void class_14669cd90::vf3()
+int8_t class_14669cd90::vf3()
 {
     struct s_144913cd0_32 *v1;
     uint8_t v2;
@@ -24,5 +24,5 @@ void class_14669cd90::vf3()
     }
     this->f0x61_8 = v2;
     this->f0x62_8 = this->f0x62_8 & 0xfd;
-    return;
+    return v2;
 }

@@ -27,7 +27,7 @@ extern const v256_t g_146169d20;
 extern const v256_t g_146169d40;
 extern const uint8_t g_1463b4700[];
 
-void sub_1418ff460(void);
+struct class_1463b4700 *sub_1418ff460(void);
 
 #ifdef __cplusplus
 }

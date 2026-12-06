@@ -51,7 +51,6 @@ struct class_1466cb1e0;
 
 int8_t sub_1452cb670(uint64_t a1, struct s_1452cb670_1 *a2);
 uint128_t sub_1452cb6a0(struct s_1452cb6a0_0 *a1);
-void sub_1452cb730(struct class_146703e10 *self, struct class_1466cb1e0 *a2);
 
 #ifdef __cplusplus
 }

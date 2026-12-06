@@ -43,7 +43,9 @@ int8_t vf4(); struct class_1465ff7b0 * ctor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465ff7b0) == 40, "");
 
-void sub_1443e41e0(void);
+struct class_1465ff7b0;
+
+struct class_1465ff7b0 *sub_1443e41e0(void);
 
 #ifdef __cplusplus
 }

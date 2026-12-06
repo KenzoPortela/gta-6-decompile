@@ -51,15 +51,13 @@ void sub_145372710(void)
         } while (v6 != 0);
         v5 = *(uint32_u *)&local_b0[4];
     }
-    v8 = *(uint32_u *)&g_147f00b70;
-    *(uint32_u *)&g_147f00b70 = v8 + 1;
+    v8 = atomic_add32((uint64_t)&g_147f00b70, 1);
     v9 = v8;
     for (;;) {
         if (v9 >= (uint32_t)v5) break;
         v10 = (v9 + *(uint32_u *)local_b0) % *(uint32_u *)&g_149e24c9c;
         sub_1406ae120(v10);
-        v11 = *(uint32_u *)&g_147f00b70;
-        *(uint32_u *)&g_147f00b70 = v11 + 1;
+        v11 = atomic_add32((uint64_t)&g_147f00b70, 1);
         v9 = v11;
         v5 = *(uint32_u *)&local_b0[4];
     }

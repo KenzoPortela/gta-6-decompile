@@ -5,12 +5,12 @@
 #include "unsorted/140078fe0.h"
 #include "unsorted/1404ed500.h"
 
-void class_14662f420::vf1()
+int32_t class_14662f420::vf1()
 {
     uint64_t v1, v2;
     uint32_t v3;
 
-    *(v256_u *)(((char *)((void *)this)) + 0x3920) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 0x3920) = v256(0, 0, 0, 0);
     v1 = *(uint64_u *)&g_14ab7ef38;
     v2 = (uint64_t)(uint32_t)v1 * 0x5cdcfaa7 + (v1 >> 32);
     *(uint64_u *)&g_14ab7ef38 = v2;
@@ -18,7 +18,7 @@ void class_14662f420::vf1()
     this->f0x3940_64 = 0;
     this->f0x3948_32 = 0;
     this->f0x3984_32 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 0x395c) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 0x395c) = v256(0, 0, 0, 0);
     this->f0x397c_32 = 0x41200000;
     this->f0x3990_32 = 0;
     this->f0x3994_64 = 0xbf800000bf800000;
@@ -32,5 +32,5 @@ void class_14662f420::vf1()
     this->f0x39a8_64 = 0x3f80000000000000;
     this->f0x39b0_64 = 0;
     this->f0x39b8_16 = 0;
-    return;
+    return 0;
 }

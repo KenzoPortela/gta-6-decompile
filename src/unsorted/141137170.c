@@ -53,25 +53,27 @@ int32_t sub_141137170(struct s_141137170_0 *a1)
             v5 = *(ptr_u *)&g_14abbe2e8;
             v6 = v4 & 0x1ffff;
             v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-            if ((~v7 & v5->f0x30_32) == 0 && (v7 & 0x7fe0000) == (v4 & 0xfffe0000)) {
-                v8 = (void *)v5->f0x0_64;
-                if (v8 != NULL) {
-                    v9 = sub_144eaa5a0(*(uint32_u *)(v8 + v6 * v5->f0x8_32 + 156));
-                    if (v9 != 0) {
-                        sub_1450e13f0(local_1f8, v9, a1->f0x8_64 & 0xfffffffffffffff0);
-                        v10 = sub_141138050(local_1f8);
-                        *(uint32_u *)&local_1f8[412] = 0;
-                        v2 = v10;
-                        v11 = *(uint64_u *)&local_1f8[416];
-                        if (v11 != 0) {
-                            sub_144d9c130(v11);
-                        }
-                        *(uint32_u *)&local_1f8[408] = 0;
-                        *(uint64_u *)&local_1f8[416] = 0;
-                        *(uint32_u *)&local_1f8[380] = 0;
-                        v12 = *(uint64_u *)&local_1f8[384];
-                        if (v12 != 0) {
-                            sub_144d9c130(v12);
+            if ((~v7 & v5->f0x30_32) == 0) {
+                if ((v7 & 0x7fe0000) == (v4 & 0xfffe0000)) {
+                    v8 = (void *)v5->f0x0_64;
+                    if (v8 != NULL) {
+                        v9 = sub_144eaa5a0(*(uint32_u *)(v8 + v6 * v5->f0x8_32 + 156));
+                        if (v9 != 0) {
+                            sub_1450e13f0(local_1f8, v9, a1->f0x8_64 & 0xfffffffffffffff0);
+                            v10 = sub_141138050(local_1f8);
+                            *(uint32_u *)&local_1f8[412] = 0;
+                            v2 = v10;
+                            v11 = *(uint64_u *)&local_1f8[416];
+                            if (v11 != 0) {
+                                sub_144d9c130(v11);
+                            }
+                            *(uint32_u *)&local_1f8[408] = 0;
+                            *(uint64_u *)&local_1f8[416] = 0;
+                            *(uint32_u *)&local_1f8[380] = 0;
+                            v12 = *(uint64_u *)&local_1f8[384];
+                            if (v12 != 0) {
+                                sub_144d9c130(v12);
+                            }
                         }
                     }
                 }

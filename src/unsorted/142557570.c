@@ -15,7 +15,7 @@ void sub_142557570(void *a1, void *a2)
 
     v1 = (void *)sub_144f4a070(0);
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 1)(v1, 0x1f13c983)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x1f13c983)   != 0) {
             v2 = (struct s_14422e440_0 *)sub_140d9a2e0(v1 + 408);
             local_38 = *(uint128_t *)a2;
             sub_14422e440(v2, &local_28, &local_38);

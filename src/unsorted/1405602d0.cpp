@@ -7,32 +7,33 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/144e7e560.h"
 
-void class_1463d1380::vf1()
+uint64_t class_1463d1380::vf1()
 {
-    sub_1405602e0(((struct class_1463d19b0 *)(this->f0x10_64))); return;
+    return sub_1405602e0(((struct class_1463d19b0 *)(this->f0x10_64)));
 }
 
-void sub_1405602e0(struct class_1463d19b0 *a1)
+uint64_t sub_1405602e0(struct class_1463d19b0 *a1)
 {
-    sub_1405602f0(a1); return;
+    return sub_1405602f0(a1);
 }
 
-void sub_1405602f0(struct class_1463d19b0 *a1)
+uint64_t sub_1405602f0(struct class_1463d19b0 *a1)
 {
     void *v1, *v3;
     uint32_t v2;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     v1 = ((char *)((void *)a1)) + 40;
     sub_140004b40(((struct s_140004b40_0 *)(v1)));
     v2 = a1->f0xc_32;
     if (v2 != 0) {
         v3 = (void *)a1->f0x10_64;
-        v4 = 0;
+        v4 = (uint64_t)v2 << 3;
+        v5 = 0;
         do {
-            sub_144e7e560(((struct s_144e7b820_0 *)(*(uint64_u *)(((char *)(v3)) + v4))));
-            v4 = v4 + 8;
-        } while ((uint64_t)v2 << 3 != v4);
+            sub_144e7e560(((struct s_144e7b820_0 *)(*(uint64_u *)(((char *)(v3)) + v5))));
+            v5 = v5 + 8;
+        } while (v4 != v5);
     }
-    sub_144d9dab0(((struct s_140004b40_0 *)(v1))); return;
+    return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(v1)))));
 }

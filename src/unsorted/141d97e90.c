@@ -23,7 +23,7 @@ void sub_141d97e90(struct s_141d97e90_0 *a1)
     v2 = 0;
     do {
         sub_1420371a0(local_88, __noarg, v1);
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_88,   &v3);
+        sub_144fc2180(0, local_88,   &v3);
         v4 = a1->f0x8_32;
         if (v4 != 0) {
             v5 = *(ptr_u *)(a1->f0x0_64 + ((uint64_t)((uint32_t)v3 % v4) << 3));

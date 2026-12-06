@@ -10,8 +10,8 @@ extern "C" {
 
 struct s_140001440_32;
 
-void sub_14410c240(struct s_14410c240_0 *a1);
-void sub_14410c250(uint32_t a1);
+uint64_t sub_14410c240(struct s_14410c240_0 *a1);
+uint64_t sub_14410c250(uint32_t a1);
 
 #ifdef __cplusplus
 }

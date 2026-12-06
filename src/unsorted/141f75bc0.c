@@ -4,7 +4,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145eb1d80.h"
 
-void sub_141f75bc0(void)
+int32_t sub_141f75bc0(void)
 {
     struct s_141f75bc0_33 *v1;
 
@@ -12,5 +12,5 @@ void sub_141f75bc0(void)
     v1->f0x780_16 = 0;
     *(uint128_u *)((void *)v1 + 1928) = 0;
     v1->f0x798_64 = 0;
-    sub_1455dc7f4(sub_145eb1fd0); return;
+    return sub_1455dc7f4(sub_145eb1fd0);
 }

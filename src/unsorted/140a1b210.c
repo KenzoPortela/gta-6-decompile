@@ -5,6 +5,7 @@
 #include "unsorted/140003fc0.h"
 #include "unsorted/140014c60.h"
 #include "unsorted/14003bd80.h"
+#include "unsorted/1400525e0.h"
 #include "unsorted/140086590.h"
 #include "unsorted/14016cf40.h"
 #include "unsorted/1401ef610.h"
@@ -24,8 +25,9 @@ int32_t sub_140a1b210(struct class_1463d2470 *a1, struct s_140a1b210_1 *a2, stru
 {
     uint8_t v1;
     void *v2, *v7;
-    uint64_t v3, v6, v9, v11;
-    uint32_t v4, v5, v8, v10;
+    struct s_144e3bae0_16 *v3;
+    uint32_t v4, v5, v8, v10, v12;
+    uint64_t v6, v9, v11;
     uint8_t local_b5;
     uint32_t local_b4;
     uint32_t local_b0;
@@ -36,7 +38,7 @@ int32_t sub_140a1b210(struct class_1463d2470 *a1, struct s_140a1b210_1 *a2, stru
 
     local_b5 = 0;
     sub_144e62330(a2, 0x999fc3ad, 0, &local_b5);
-    if (__builtin_expect(!!(local_b5 != 0), 1)) {
+    if (local_b5 != 0) {
         return 0;
     }
     sub_1450c0ef0(local_70, 1);
@@ -49,12 +51,12 @@ int32_t sub_140a1b210(struct class_1463d2470 *a1, struct s_140a1b210_1 *a2, stru
             local_ac = 0;
             local_b0 = 0;
             local_b4 = 0x3f800000;
-            v3 = sub_144e3bae0(v2 + 16, &local_ac, &local_b0, &local_b4);
+            v3 = (struct s_144e3bae0_16 *)sub_144e3bae0(v2 + 16, &local_ac, &local_b0, &local_b4);
             v4 = local_b0;
             *(uint64_u *)local_a8 = 0;
             sub_140a1b410(local_70, v4, local_a8);
             v5 = a3->f0x4_32;
-            if (__builtin_expect(!!(v5 == a3->f0x0_32), 0)) {
+            if (v5 == a3->f0x0_32) {
                 v6 = (v5 < 2 ? 1 : v5 >> 1) + v5;
                 *(uint64_u *)&local_a8[8] = v6;
                 v7 = (void *)sub_144d9c140(8, (v6 << 3) + (v6 << 5));
@@ -81,9 +83,10 @@ int32_t sub_140a1b210(struct class_1463d2470 *a1, struct s_140a1b210_1 *a2, stru
             sub_144db7670(local_98);
         } while (*(uint8_t *)&local_98[33] != 1);
     }
+    v12 = ((uint64_t)local_70 & 0xffffffffffffff00) | (v1 ^ 1);
     sub_1451cf650(a2->f0x10_64, 0x999fc3ad, 1);
     sub_144de8280(local_70);
-    return ((uint64_t)local_70 & 0xffffffffffffff00) | (v1 ^ 1);
+    return v12;
 }
 
 void sub_140a1b410(struct s_144e28fc0_0 *a1, uint32_t a2, void *a3)

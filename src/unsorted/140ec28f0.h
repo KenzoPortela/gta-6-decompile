@@ -3,11 +3,12 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_140ec28f0_36 s_140671f60_36
+#define s_140ec28f0_39 s_140671f60_40
 #define s_140ec28f0_32 s_140001550_32
 #define s_140ec28f0_33 s_140003a10_33
 #define s_140ec28f0_37 s_1400b3550_70
 #define s_140ec28f0_38 s_140003a10_33
-#define s_140ec28f0_39 s_1401d69d0_0
 
 struct s_140ec28f0_0 {
     uint32_t f0x0_32;
@@ -32,15 +33,6 @@ struct s_140ec28f0_35 {
     uint64_t f0x8_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140ec28f0_35) == 16, "");
-struct s_140ec28f0_36 {
-    uint64_t f0x0_64;
-    uint32_t f0x8_32;
-    uint32_t f0xc_32;
-    uint16_t f0x10_16;
-    uint8_t f0x12_8;
-    uint8_t f0x13_8;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_140ec28f0_36) == 20, "");
 
 struct s_140ec28f0_0;
 

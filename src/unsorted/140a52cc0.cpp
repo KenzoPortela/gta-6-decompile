@@ -35,7 +35,7 @@ int32_t class_1463a3e60::vf2(struct s_14004dc20_0 *a2)
                 v7 = (void *)v5->f0x8_64;
                 v8 = v5->f0x4_32;
                 v9 = (uint64_t)v8 << 2;
-                v10 = ((char *)(v7)) + v9;
+                v10 = v7 + v9;
                 if (v8 == 0) {
                     v5 = (struct s_140a52cc0_34 *)((v6 & 0xffffffffffffff00) | (uint8_t)(v7 != v10));
                     return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & (uint8_t)(uint64_t)v5);
@@ -45,7 +45,7 @@ int32_t class_1463a3e60::vf2(struct s_14004dc20_0 *a2)
                         v5 = (struct s_140a52cc0_34 *)((v6 & 0xffffffffffffff00) | (uint8_t)(v7 != v10));
                         return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & (uint8_t)(uint64_t)v5);
                     }
-                    v7 = ((char *)(v7)) + 4;
+                    v7 = v7 + 4;
                     v9 = v9 - 4;
                 } while (v9 != 0);
                 v7 = v10;

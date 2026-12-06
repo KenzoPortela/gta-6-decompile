@@ -9,7 +9,9 @@ extern "C" {
 #define s_143c3d370_35 s_140003a10_33
 
 
-void sub_143c3d370(uint64_t a1);
+struct class_146537040;
+
+struct class_146537040 *sub_143c3d370(uint64_t a1);
 
 #ifdef __cplusplus
 }

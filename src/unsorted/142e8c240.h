@@ -12,7 +12,7 @@ extern "C" {
 #define s_142e8c630_36 s_142e8c240_36
 #define s_142e8c240_38 s_140003a10_33
 #define s_142e8c240_40 s_14003bf10_33
-#define s_142e8c240_41 s_140003ab0_36
+#define s_142e8c240_41 s_140001140_32
 #define s_142e8c4a0_1 s_142e8c4a0_0
 #define s_142e8c4d0_33 s_1400f25f0_32
 #define s_142e8c630_0 s_142e8c240_0
@@ -22,7 +22,7 @@ extern "C" {
 #define s_142e8c630_35 s_140003a10_33
 #define s_142e8c630_38 s_140003a10_33
 #define s_142e8c630_40 s_14003bf10_33
-#define s_142e8c630_41 s_140003ab0_36
+#define s_142e8c630_41 s_140001140_32
 
 struct s_142e8c240_0 {
     uint32_t f0x0_32;

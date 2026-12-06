@@ -12,6 +12,6 @@ void sub_141a2e8b0(struct s_144e36e50_0 *a1, float a2)
 
     sub_14538eaf0(local_48);
     *(float_u *)&local_48[12] = a2 + *(float_u *)&local_48[12];
-    sub_140594980(a1, local_48);
+    sub_140594980(a1);
     return;
 }

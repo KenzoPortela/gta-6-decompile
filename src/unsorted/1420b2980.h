@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1420b2980_32 s_140001440_32
-#define s_1420b2980_33 s_1402fe490_32
+#define s_1420b2980_33 s_1400f5270_32
 
 
 #define s_144da3250_0 class_1465fb480

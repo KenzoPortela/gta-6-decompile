@@ -20,7 +20,7 @@ int32_t sub_141b164c0(void *a1, struct s_1400f2190_1 *a2, void *a3)
     *(ptr_u *)&local_50[16] = a1;
     if (v2 << 8 != 0) {
         v3 = v1->f0x38_64 + (((uint32_t)v2 & 0xfffff) << 4);
-        sub_144e95640(v1, &local_38, *(uint32_u *)(v3 - 16));
+        sub_144e95640(v1, &local_38, *(uint32_u *)(v3 - 16), 136);
         v4 = local_38;
         *(uint64_u *)local_50 = v4;
         v5 = *(uint64_u *)(v3 - 8);

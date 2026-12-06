@@ -5,12 +5,12 @@
 #include "unsorted/14143f330.h"
 #include "unsorted/14143f3e0.h"
 
-void sub_14575e250(struct s_14575e250_0 *a1, void *a2)
+uint64_t sub_14575e250(struct s_14575e250_0 *a1, void *a2)
 {
     uint16_t v1;
-    void *v2, *v4, *v5, *v10;
-    uint64_t v3, v6, v7, v9;
-    uint128_t v8;
+    void *v2, *v4, *v5, *v11;
+    uint64_t v3, v6, v7, v8, v10;
+    uint128_t v9;
     uint8_t local_28[16];
 
     *(uint128_t *)local_28 = 0;
@@ -24,28 +24,30 @@ void sub_14575e250(struct s_14575e250_0 *a1, void *a2)
         v5 = v2;
     } else {
         v6 = *(uint64_u *)&local_28[8];
-        v7 = 0;
+        v7 = v3 - 16;
+        v8 = 0;
         for (;;) {
-            v5 = v2 + v7;
+            v5 = v2 + v8;
             if (*(uint64_u *)v5 == (uint64_t)a2 && *(uint64_u *)(v5 + 8) == v6) break;
-            v7 = v7 + 16;
-            if (v3 == v7) {
-                sub_140e0da90((void *)a1 + 304, v4, v4); return;
+            v8 = v8 + 16;
+            if (v3 == v8) {
+                v5 = v4;
+                return sub_140e0da90((void *)a1 + 304, v5, v4);
             }
         }
-        if (v3 - 16 == v7) {
-            sub_140e0da90((void *)a1 + 304, v5, v4); return;
+        if (v7 == v8) {
+            return sub_140e0da90((void *)a1 + 304, v5, v4);
         }
-        v8 = *(uint128_t *)local_28;
-        v9 = v7 + 16;
+        v9 = *(uint128_t *)local_28;
+        v10 = v8 + 16;
         do {
-            v10 = v2 + v9;
-            if (v8 != *(uint128_u *)v10) {
-                *(uint128_u *)v5 = *(uint128_u *)v10;
+            v11 = v2 + v10;
+            if (v9 != *(uint128_u *)v11) {
+                *(uint128_u *)v5 = *(uint128_u *)v11;
                 v5 = v5 + 16;
             }
-            v9 = v9 + 16;
-        } while (v3 != v9);
+            v10 = v10 + 16;
+        } while (v3 != v10);
     }
-    sub_140e0da90((void *)a1 + 304, v5, v4); return;
+    return sub_140e0da90((void *)a1 + 304, v5, v4);
 }

@@ -7,7 +7,7 @@
 #include "unsorted/140a516f0.h"
 #include "unsorted/144fdafd0.h"
 
-void sub_14101e660(struct s_14101e660_0 *a1, void *a2, struct s_14101e660_2 *a3)
+uint64_t sub_14101e660(struct s_14101e660_0 *a1, void *a2, struct s_14101e660_2 *a3)
 {
     void *v1;
     v256_t v2, v4;
@@ -28,5 +28,5 @@ void sub_14101e660(struct s_14101e660_0 *a1, void *a2, struct s_14101e660_2 *a3)
     v4 = *(v256_u *)((void *)a3 + 107);
     *(v256_u *)((void *)a1 + 144) = *(v256_u *)((void *)a3 + 96);
     *(v256_u *)((void *)a1 + 155) = v4;
-    sub_14012ae30((void *)a1 + 192, a2 + 1664); return;
+    return sub_14012ae30((void *)a1 + 192, a2 + 1664);
 }

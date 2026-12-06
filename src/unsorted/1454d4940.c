@@ -26,9 +26,9 @@ void sub_1454d4940(uint64_t a1)
     }
     v5 = *(ptr_u *)(g_1477ae4d8 + v3);
     v6 = (uint64_t)v2 * 568;
-    v7 = v5;
+    v7 = v5 + ((uint64_t)v4 << 3);
     for (;;) {
-        v8 = *(ptr_u *)v7;
+        v8 = *(ptr_u *)v5;
         v9 = *(uint64_u *)(v8->f0x0_64 + 8);
         if (v9 != (uint64_t)class_1465a7060__vf5) {
             if (v9 != (uint64_t)sub_145ea5e80) {
@@ -81,8 +81,8 @@ void sub_1454d4940(uint64_t a1)
                 } while (v21 < v20);
             }
         }
-        v7 = v7 + 8;
-        if ((uint64_t)v7 == (uint64_t)v5 + ((uint64_t)v4 << 3)) break;
+        v5 = v5 + 8;
+        if (v5 == v7) break;
     }
     return;
 }

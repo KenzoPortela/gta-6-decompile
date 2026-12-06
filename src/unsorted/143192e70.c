@@ -64,7 +64,7 @@ int32_t sub_143192e70(uint32_t a1, uint32_t a2, uint32_t a3)
         v9 = a3;
         break;
     case 4:
-        rax = sub_1431bd000(a3);
+        rax = sub_1431bd000(a3, 64);
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & (uint8_t)rax);
     case 5:
         v8 = 0x500000000;

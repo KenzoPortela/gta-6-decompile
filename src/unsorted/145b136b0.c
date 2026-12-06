@@ -123,7 +123,7 @@ void sub_145b138f0(struct s_144f8dc50_0 *a1)
 
     *(v256_u *)&local_48[13] = v256(0, 0, 0, 0);
     *(v256_u *)local_48 = v256(0, 0, 0, 0);
-    if ((uint32_t)sub_1455dd1d0() == 0) {
+    if ((uint32_t)sub_1455dd1d0(45)   == 0) {
         v1 = local_50;
         if ((uint32_t)memcmp("00000000000000000000000000000000000000000000", local_48, v1 < 45 ? v1 : 45) == 0) {
             sub_144f8dc50(a1, local_48, (uint32_t)v1);
@@ -142,7 +142,7 @@ int32_t sub_145b13970(struct s_144f8dc50_0 *a1)
     *(uint64_u *)&local_48[31] = 0;
     local_50 = 0;
     *(v256_u *)local_48 = v256(0, 0, 0, 0);
-    if ((uint32_t)sub_1455dd13c(39, local_48, &local_50)   != 0) {
+    if ((uint32_t)sub_1455dd13c(39)   != 0) {
         v1 = 0;
     } else {
         v2 = local_50;

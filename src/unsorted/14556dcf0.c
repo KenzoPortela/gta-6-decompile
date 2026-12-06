@@ -41,11 +41,10 @@ break_b1:
                         v5 = *(ptr_u *)&g_147bdf730;
                         for (;;) {
                             v3->f0x218_64 = (uint64_t)v5;
-                            v6 = *(ptr_u *)&g_147bdf730;
+                            v6 = (struct s_14556dcf0_32 *)atomic_cas64((uint64_t)&g_147bdf730, (uint64_t)v5, (uint64_t)v3);
                             v7 = v5 == v6;
-                            *(uint64_u *)&g_147bdf730 = v7 ? (uint64_t)v3 : (uint64_t)v6;
-                            if (v7) break;
                             v5 = v7 ? v5 : v6;
+                            if (v7) break;
                         }
                     }
                 }

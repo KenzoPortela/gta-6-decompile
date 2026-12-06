@@ -73,8 +73,7 @@ void sub_143c2b200(struct s_143c2b200_0 *a1, uint32_t a2, void *a3, uint32_t a4,
     uint128_t local_a8;
     uint128_t local_98;
     uint128_t local_88;
-    uint128_t local_78;
-    uint8_t local_68[12];
+    uint8_t local_78[28];
 
     v1 = a6;
     v2 = a5;
@@ -92,14 +91,14 @@ void sub_143c2b200(struct s_143c2b200_0 *a1, uint32_t a2, void *a3, uint32_t a4,
             }
             if (v2 != 0) {
                 if (a2 - 4 < 2) {
-                    sub_140577660(v4->f0x8_64, local_68);
-                    v7 = *(uint32_u *)local_68;
-                    v8 = *(uint32_u *)&local_68[4];
-                    v9 = *(uint32_u *)&local_68[8];
+                    sub_140577660(v4->f0x8_64);
+                    v7 = *(uint32_u *)&local_78[16];
+                    v8 = *(uint32_u *)&local_78[20];
+                    v9 = *(uint32_u *)&local_78[24];
                     v10 = v_fmuladd32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), *(uint128_u *)((void *)a1 + 96), v_fmuladd32x4(v_shuffle32x4(v8, v8, 0, 0, 0, 0), *(uint128_u *)((void *)a1 + 80), v_fmul32x4(v_shuffle32x4(v7, v7, 0, 0, 0, 0), *(uint128_u *)((void *)a1 + 64))));
                     v5 = v_fmul32x4(v10, v5);
                 } else if (a2 <= 1) {
-                    ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(v4->f0x8_64,   &v11);
+                    sub_144dd13d0(v4->f0x8_64,   &v11);
                     v12 = (uint32_t)v11;
                     v13 = v_shuffle32x4(v12, v12, 0, 0, 0, 0);
                     v5 = v_fmul32x4(v13, v5);
@@ -112,8 +111,8 @@ void sub_143c2b200(struct s_143c2b200_0 *a1, uint32_t a2, void *a3, uint32_t a4,
                     sub_14084f010(v4->f0x8_64, &local_88);
                     break;
                 case 1:
-                    local_78 = v5;
-                    sub_1459dbb80(v4->f0x8_64, &local_78);
+                    *(uint128_t *)local_78 = v5;
+                    sub_1459dbb80(v4->f0x8_64, local_78);
                     break;
                 case 2: case 3:
                     break;

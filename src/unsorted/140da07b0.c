@@ -22,8 +22,8 @@ int8_t sub_140da07b0(uint64_t a1, struct s_1402b5780_2 *a2)
 void sub_140da07d0(struct class_1465a8b10 *a1, struct s_1402b5780_2 *a2)
 {
     struct s_140da07d0_36 *v1;
-    uint64_t v2, v4, v5, v18, v23, v24;
-    uint32_t v3, v6, v9, v10, v11, v12, v14, v15, v16, v19, v21;
+    uint64_t v2, v4, v5, v18, v23, v27;
+    uint32_t v3, v6, v9, v10, v11, v12, v14, v15, v16, v19, v21, v24, v25, v26;
     struct s_140da07d0_35 *v7;
     struct s_140da07d0_34 *v8;
     int16_t v13;
@@ -114,29 +114,29 @@ void sub_140da07d0(struct class_1465a8b10 *a1, struct s_1402b5780_2 *a2)
     if (a1->f0xc34_32 != 0) {
         if (((uint8_t)v3 & 0x10) != 0) {
             if ((uint8_t)sub_144f4b630(*(uint64_u *)&g_1499aad40, (uint32_t)(int16_t)a1->f0xf24_16) != 0) {
-                a1->f0xf20_32 = a1->f0xf20_32 + 1;
+                v24 = atomic_add32((uint64_t)&a1->f0xf20_32, 1);
                 sub_1402b5780(*(uint64_u *)&g_1499aad40, (uint32_t)(int16_t)a1->f0xf24_16, a2);
             }
         }
         if (((uint8_t)v3 & 8) != 0) {
             if ((uint8_t)sub_144f4b630(*(uint64_u *)&g_1499aad40, (uint32_t)(int16_t)a1->f0xf26_16) != 0) {
-                a1->f0xf20_32 = a1->f0xf20_32 + 1;
+                v25 = atomic_add32((uint64_t)&a1->f0xf20_32, 1);
                 sub_1402b5780(*(uint64_u *)&g_1499aad40, (uint32_t)(int16_t)a1->f0xf26_16, a2);
             }
         }
         if (((uint8_t)v3 & 4) != 0) {
             if ((uint8_t)sub_144f4b630(*(uint64_u *)&g_1499aad40, (uint32_t)(int16_t)a1->f0xf28_16) != 0) {
-                a1->f0xf20_32 = a1->f0xf20_32 + 1;
+                v26 = atomic_add32((uint64_t)&a1->f0xf20_32, 1);
                 sub_1402b5780(*(uint64_u *)&g_1499aad40, (uint32_t)(int16_t)a1->f0xf28_16, a2);
             }
         }
     }
     if ((uint32_t)v2 != 0) {
-        v24 = 0;
+        v27 = 0;
         for (;;) {
-            sub_1402b5780(*(uint64_u *)&g_1499aad40, (uint32_t)*(int16_u *)(local_b8 + (v24 << 1) + 56), a2);
-            v24 = v24 + 1;
-            if ((uint32_t)v2 == v24) break;
+            sub_1402b5780(*(uint64_u *)&g_1499aad40, (uint32_t)*(int16_u *)(local_b8 + (v27 << 1) + 56), a2);
+            v27 = v27 + 1;
+            if ((uint32_t)v2 == v27) break;
         }
     }
     sub_140da0b00(a1);

@@ -9,6 +9,7 @@
 #include "unsorted/1401154a0.h"
 #include "unsorted/140188d30.h"
 #include "unsorted/1401bcd70.h"
+#include "unsorted/1401ebae0.h"
 #include "unsorted/1404e8620.h"
 #include "unsorted/140682190.h"
 #include "unsorted/1406c54f0.h"
@@ -107,10 +108,10 @@ void sub_145b582c0(void)
     sub_1407c8d40(); return;
 }
 
-void sub_145b582e0(void)
+uint64_t sub_145b582e0(void)
 {
     sub_145b58500();
-    sub_145b58580(); return;
+    return sub_145b58580();
 }
 
 void sub_145b58300(uint32_t a1)
@@ -180,8 +181,8 @@ void sub_145b58400(void)
             }
         }
         v2 = v2 + 1;
-        if (v2 >= *(int32_u *)&g_1495874f8) break;
         v1 = v1 + 8;
+        if (v2 >= *(int32_u *)&g_1495874f8) break;
     }
     *(uint32_u *)&g_1495874f8 = 0;
     return;
@@ -229,7 +230,7 @@ void sub_145b58500(void)
     return;
 }
 
-void sub_145b58580(void)
+struct s_144fd9d80_16 *sub_145b58580(void)
 {
     struct s_145b58580_32 *v1;
     struct s_145b58580_33 *v2;
@@ -246,8 +247,7 @@ void sub_145b58580(void)
     }
     v4 = local_10;
     *(ptr_u *)&g_149feef10 = v1;
-    sub_144fd9d80(v4);
-    return;
+    return (struct s_144fd9d80_16 *)sub_144fd9d80(v4);
 }
 
 void sub_145b58600(void)
@@ -259,7 +259,7 @@ void sub_145b58600(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x636873fe, 128);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5));
+    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 254), 254);
     v3 = (struct s_145b58600_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;
@@ -280,7 +280,7 @@ void sub_145b58680(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x389783cf, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5));
+    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 207), 207);
     v3 = (struct s_145b58680_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;

@@ -42,8 +42,7 @@ void *sub_144e39d60(struct s_144e39d60_0 *a1, struct s_144e39d60_1 *a2, void *a3
     }
     a2->f0x121a4_8 = 1;
     sub_144e39e60(a2, a1);
-    v1 = a1->f0x20_64;
-    a1->f0x20_64 = 2;
+    v1 = atomic_xchg64((uint64_t)&a1->f0x20_64, 2);
     if (v1 == 1) {
         a1->f0x20_64 = 0;
     }

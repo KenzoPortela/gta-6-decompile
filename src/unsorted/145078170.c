@@ -12,7 +12,7 @@ void sub_145078170(void *a1, uint8_t a2, struct s_145078170_2 *a3)
 {
     uint64_t v1, v7, v10, v11, v14, v18, v19;
     void *v2, *v3, *v4, *v9, *v12, *v13, *v17;
-    uint32_t v5, v6, v8, v16;
+    uint32_t v5, v6, v8, v16, v20;
     struct s_145078170_32 *v15;
 
     v1 = *(uint64_u *)(a3->f0x0_64 + 24);
@@ -50,8 +50,7 @@ void sub_145078170(void *a1, uint8_t a2, struct s_145078170_2 *a3)
             do {
                 v15 = *(ptr_u *)(v9 + v14);
                 if (v15 == NULL) goto continue_b17;
-                v16 = v15->f0x10_32;
-                v15->f0x10_32 = v16 - 1;
+                v16 = atomic_add32((uint64_t)&v15->f0x10_32, 0xffffffff);
                 if (v16 == 1) {
                     VCALL(v15, 0)(v15, 1);
                 }
@@ -74,7 +73,7 @@ void sub_145078170(void *a1, uint8_t a2, struct s_145078170_2 *a3)
     *(uint32_u *)v4 = v19 + 1;
     if (v7 != 0) {
         *(ptr_u *)(v7 + ((uint64_t)(uint32_t)v19 << 3)) = a3;
-        a3->f0x10_32 = a3->f0x10_32 + 1;
+        v20 = atomic_add32((uint64_t)&a3->f0x10_32, 1);
     }
     return;
 }

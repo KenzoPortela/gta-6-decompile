@@ -174,7 +174,9 @@ struct s_140073c90_33 {
             uint8_t f0x64_8;
             uint8_t _pad_0x65[43];
             uint32_t f0x90_32;
-            uint8_t _pad_0x94[40];
+            uint8_t _pad_0x94[8];
+            uint32_t f0x9c_32;
+            uint8_t _pad_0xa0[28];
             uint32_t f0xbc_32;
             uint8_t _pad_0xc0[40];
             uint32_t f0xe8_32;

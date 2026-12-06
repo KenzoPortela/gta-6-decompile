@@ -5,7 +5,7 @@
 #include "unsorted/140118050.h"
 #include "unsorted/144da1090.h"
 
-uint64_t sub_140e431b0(struct s_140e431b0_0 *a1, void *a2, uint32_t a3)
+void sub_140e431b0(struct s_140e431b0_0 *a1, void *a2, uint32_t a3)
 {
     void *v1;
     struct s_140e431b0_32 *v2;
@@ -18,9 +18,7 @@ uint64_t sub_140e431b0(struct s_140e431b0_0 *a1, void *a2, uint32_t a3)
     a1->f0x0_32 = 0x3f800000;
     a1->f0x14_32 = 0x3f800000;
     a1->f0x28_32 = 0x3f800000;
-    if (a3 == -1) {
-        v2 = (struct s_140e431b0_32 *)0x3f800000;
-    } else {
+    if (a3 != -1) {
         v2 = (struct s_140e431b0_32 *)sub_144da1090(VCALL(a2, 21)(a2), a3, local_3c);
         *(uint128_t *)((void *)a1 + 48) = *(uint128_t *)((void *)v2 + 16);
         v3 = *(uint128_t *)v2;
@@ -38,5 +36,5 @@ uint64_t sub_140e431b0(struct s_140e431b0_0 *a1, void *a2, uint32_t a3)
         *(uint128_t *)((void *)a1 + 16) = v_shuffle32x4(v11, v_shuffle32x4(v12, v13, 0, 5, 2, 3), 4, 5, 2, 3);
         *(uint128_t *)v1 = v_shuffle32x4(v13, v_shuffle32x4(v11, v12, 0, 5, 2, 3), 4, 5, 2, 3);
     }
-    return (uint64_t)v2;
+    return;
 }

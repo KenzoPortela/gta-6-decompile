@@ -16,7 +16,7 @@ int32_t sub_143439dd0(struct s_143439dd0_0 *a1)
     if (v1 > 6 || !(((uint32_t)98 >> ((uint32_t)v1 & 0x1f)) & 1)) {
         return 0;
     }
-    if ((uint8_t)VCALL(a1, 144)(a1, 1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 144))(a1, 1)   != 0) {
         v2 = 1;
     } else {
         v3 = (struct s_1454ba180_0 *)sub_14515d910(a1->f0x9c_32);

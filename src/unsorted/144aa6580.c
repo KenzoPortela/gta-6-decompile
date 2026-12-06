@@ -46,7 +46,7 @@ void sub_144aa6580(struct s_144aa6580_0 *a1)
     v6 = 0;
     for (;;) {
         v7 = (struct s_144aa6580_35 *)sub_144f2e340(v5->f0x28_64, v6);
-        if ((uint32_t)VCALL(v7, 8)(v7, v6)   == 0) break;
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v7, 8))(v7, v6)   == 0) break;
         v8 = v6 + 1;
         if (v8 >= (int32_t)v5->f0x24_32) {
             return;

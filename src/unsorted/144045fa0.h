@@ -115,7 +115,7 @@ int32_t sub_1440467d0(struct s_1440467d0_0 *a1);
 void sub_1440468c0(struct s_1440468c0_0 *a1);
 void sub_144046b90(uint64_t a1, uint64_t a2, uint64_t a3);
 void sub_144046bd0(uint64_t a1, uint64_t a2, uint64_t a3);
-void sub_144046c10(void *a1);
+uint64_t sub_144046c10(void *a1);
 int32_t sub_144046c20(void);
 void sub_144046c40(void);
 

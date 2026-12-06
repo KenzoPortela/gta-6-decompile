@@ -6,8 +6,9 @@
 
 struct s_141fb9cc0_0 *sub_141fb9cc0(struct s_141fb9cc0_0 *a1, struct s_141fb9cc0_1 *a2)
 {
-    void *v1;
+    void *v1, *v4;
     uint32_t v2, v3;
+    uint64_t v5;
 
     v1 = (void *)a1 + 96;
     a1->f0x0_64 = 8;
@@ -36,10 +37,12 @@ struct s_141fb9cc0_0 *sub_141fb9cc0(struct s_141fb9cc0_0 *a1, struct s_141fb9cc0
         a1->f0x4_32 = 0;
         v3 = a2->f0x4_32;
         if (v3 != 0) {
+            v4 = (void *)a2 + 8;
+            v5 = (uint64_t)v3 << 3;
             if (a1->f0x0_32 < v3) {
                 a1->f0x0_32 = v3;
             }
-            memcpy((void *)a1 + 8, (void *)a2 + 8, (uint64_t)v3 << 3);
+            memcpy((void *)a1 + 8, v4, v5);
             a1->f0x4_32 = v3;
         }
     }

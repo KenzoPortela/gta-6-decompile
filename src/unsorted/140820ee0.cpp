@@ -17,14 +17,14 @@ void class_1463cbb20::sub_140820ee0()
 {
     uint32_t v1, v2, v4, v5, v7, v9, v10, v11, v13, v14, v15, v16, v17, v19, v20, v21;
     struct s_140820ee0_32 *v3;
-    void *v6, *v12, *v24;
+    void *v6, *v12, *v24, *v37;
     uint64_t v8, v23, v36;
     struct s_140820ee0_35 *v18;
     struct s_140820ee0_33 *v22;
-    uint8_t v25, v26, v27, v28, v29, v30, v31, v35, v38;
+    uint8_t v25, v26, v27, v28, v29, v30, v31, v35, v39;
     struct s_140820ee0_34 *v32;
     float v33, v34;
-    struct s_140813cb0_1 *v37;
+    struct s_140813cb0_1 *v38;
 
     v1 = this->f0x18_32;
     v2 = v1 >> 22;
@@ -47,7 +47,7 @@ void class_1463cbb20::sub_140820ee0()
         v15 = v10;
         v16 = v5;
     } else {
-        if ((uint8_t)this->vt->vf10(this, v11, v12)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf10)(this, v11, v12)   != 0) {
             return;
         }
         v17 = this->f0x18_32;
@@ -117,14 +117,15 @@ void class_1463cbb20::sub_140820ee0()
     if (!(v34 >= 0.0f) || !(v33 > 0.0f) || (uint8_t)v36 != 0) {
         return;
     }
+    v37 = ((char *)((void *)this)) + 320;
     if (this->f0x574_8 != 0 || this->f0x4d4_32 != 3) {
-        v37 = (struct s_140813cb0_1 *)this->f0x7c0_64;
-        sub_1453eccc0(((struct s_140380920_0 *)(((char *)((void *)this)) + 320)), v34, ((struct class_146657060 *)(v37 != NULL ? (uint64_t)v37 : (uint64_t)this + 1520))); return;
+        v38 = (struct s_140813cb0_1 *)this->f0x7c0_64;
+        sub_1453eccc0(((struct s_140380920_0 *)(v37)), v34, ((struct class_146657060 *)(v38 != NULL ? (uint64_t)v38 : (uint64_t)this + 1520))); return;
     }
-    v38 = v32->f0x119_8;
-    if ((v38 & 0x10) != 0 || ((v32->f0x116_8 != 0 || (v32->f0x11a_8 & 8) == 0) && (v38 & 8) == 0)) {
+    v39 = v32->f0x119_8;
+    if ((v39 & 0x10) != 0 || ((v32->f0x116_8 != 0 || (v32->f0x11a_8 & 8) == 0) && (v39 & 8) == 0)) {
         sub_140821290(((struct s_14008e810_0 *)(this)));
     }
-    v37 = (struct s_140813cb0_1 *)this->f0x7c0_64;
-    sub_1453eccc0(((struct s_140380920_0 *)(((char *)((void *)this)) + 320)), v34, ((struct class_146657060 *)(v37 != NULL ? (uint64_t)v37 : (uint64_t)this + 1520))); return;
+    v38 = (struct s_140813cb0_1 *)this->f0x7c0_64;
+    sub_1453eccc0(((struct s_140380920_0 *)(v37)), v34, ((struct class_146657060 *)(v38 != NULL ? (uint64_t)v38 : (uint64_t)this + 1520))); return;
 }

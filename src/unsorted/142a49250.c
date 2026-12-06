@@ -11,7 +11,7 @@
 #include "unsorted/14224e140.h"
 #include "unsorted/144f97130.h"
 
-void class_146319ae0__vf8(uint64_t a1, struct s_142a49250_1 *a2)
+uint64_t class_146319ae0__vf8(uint64_t a1, struct s_142a49250_1 *a2)
 {
     uint32_t v1;
     struct s_141a4d0e0_0 *v2;
@@ -405,5 +405,5 @@ void class_146319ae0__vf8(uint64_t a1, struct s_142a49250_1 *a2)
         v52->vt = (void *)&g_1463164e0;
         v52->f0x10_32 = 0x101000e;
     }
-    sub_141a4d070(v36, v52); return;
+    return sub_141a4d070(v36, v52);
 }

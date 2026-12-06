@@ -6,22 +6,27 @@
 
 uint64_t sub_1456471f0(int32_t a1)
 {
-    uint32_t v1, v2;
+    bool v1, v2, v3, v4, v7;
+    uint32_t v5, v6;
 
+    v1 = a1 == -2145844948;
     if (a1 > -2145844948) {
+        v2 = a1 == -2138701812;
         if (a1 > -2138701812) {
+            v3 = a1 == -1994173952;
             if (a1 > -1994173952) {
+                v4 = a1 == 0;
                 if (a1 > 0) {
                     return 1011;
                 }
-                if (a1 == 0) {
+                if (v4) {
                     return 0;
                 }
-                v1 = a1 + 1994173951;
-                if (v1 > 8) {
+                v5 = a1 + 1994173951;
+                if (v5 > 8) {
                     return 1011;
                 }
-                switch ((int64_t)(int32_t)v1) {
+                switch ((int64_t)(int32_t)v5) {
                 case 0:
                     return 1500;
                 case 1:
@@ -42,7 +47,7 @@ uint64_t sub_1456471f0(int32_t a1)
                     __unreachable();
                 }
             } else {
-                if (a1 == -1994173952) {
+                if (v3) {
                     return 1007;
                 }
                 if (a1 == -2089484283) {
@@ -53,14 +58,14 @@ uint64_t sub_1456471f0(int32_t a1)
                 }
             }
         } else {
-            if (a1 == -2138701812) {
+            if (v2) {
                 return 2001;
             }
-            v2 = a1 + 2145844947;
-            if (v2 > 210) {
+            v6 = a1 + 2145844947;
+            if (v6 > 210) {
                 return 1011;
             }
-            switch ((int64_t)(int32_t)v2) {
+            switch ((int64_t)(int32_t)v6) {
             case 0:
                 return 301;
             case 1:
@@ -158,9 +163,10 @@ uint64_t sub_1456471f0(int32_t a1)
             }
         }
     } else {
-        if (a1 == -2145844948) {
+        if (v1) {
             return 300;
         }
+        v7 = a1 == -2147024872;
         if (a1 > -2147024872) {
             if (a1 == -2147024809) {
                 return 1002;
@@ -178,7 +184,7 @@ uint64_t sub_1456471f0(int32_t a1)
                 return 204;
             }
         } else {
-            if (a1 == -2147024872) {
+            if (v7) {
                 return 1004;
             }
             if (a1 == -2147483637) {

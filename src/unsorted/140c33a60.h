@@ -15,7 +15,7 @@ extern "C" {
 #define s_140c33a60_39 s_14000e2a0_37
 #define s_140c34390_2 s_140c341f0_1
 #define s_140c34390_32 s_14005d3e0_0
-#define s_140c34570_2 s_1400044d0_32
+#define s_140c34570_2 s_1400044d0_16
 #define s_140c34600_33 s_140003c30_33
 
 #define FD_SLOTS_class_1465261c0 FD_SLOTS_class_146188928
@@ -113,7 +113,7 @@ struct s_140c341f0_0;
 struct s_140c341f0_1;
 struct s_140c34390_0;
 struct s_140c341f0_1;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 struct s_1407e9e30_0;
 
 extern uint64_t g_149249630;
@@ -141,7 +141,7 @@ void sub_140c33a60(struct class_1465261c0 *a1, void *a2);
 void *sub_140c34090(void *a1, uint32_t a2, uint64_t a3);
 void sub_140c340f0(struct s_140c340f0_0 *a1, struct s_140c340f0_1 *a2);
 float sub_140c341e0(int16_t a1);
-uint64_t sub_140c341f0(struct s_140c341f0_0 *a1, struct s_140c341f0_1 *a2, uint64_t a3, uint8_t a4, uint64_t a5, uint32_t a6);
+void sub_140c341f0(struct s_140c341f0_0 *a1, struct s_140c341f0_1 *a2, uint64_t a3, uint8_t a4, uint64_t a5, uint32_t a6);
 void sub_140c34390(struct s_140c34390_0 *a1, uint32_t a2, struct s_140c34390_2 *a3, uint8_t a4);
 int8_t sub_140c34570(void *a1, int32_t a2, struct s_140c34570_2 *a3, float a4, uint32_t a5);
 void sub_140c34600(struct s_140c34600_0 *a1, void *a2, int32_t a3);

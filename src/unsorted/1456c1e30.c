@@ -5,9 +5,9 @@
 #include "unsorted/14034beb0.h"
 #include "unsorted/145204e60.h"
 
-void class_1465210e0__vf29(uint64_t a1, void *a2, struct s_14034beb0_1 *a3)
+uint64_t class_1465210e0__vf29(uint64_t a1, void *a2, struct s_14034beb0_1 *a3)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
     uint128_t local_48;
     uint8_t local_38[37];
 
@@ -15,6 +15,7 @@ void class_1465210e0__vf29(uint64_t a1, void *a2, struct s_14034beb0_1 *a3)
     *(uint64_u *)&local_38[29] = 0;
     v1 = *(uint64_u *)a2;
     local_48 = 0;
-    *(uint64_u *)a2 = sub_145204e60(0, a3, 1, 2, local_38, 136, 0, &local_48, 0, v1);
-    return;
+    v2 = sub_145204e60(0, a3, 1, 2, local_38, 136, 0, &local_48, 0, v1);
+    *(uint64_u *)a2 = v2;
+    return v2;
 }

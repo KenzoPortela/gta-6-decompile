@@ -27,7 +27,7 @@ struct class_146677a40 *sub_14069c6e0(struct s_14069c6e0_0 *a1)
     v3 = a1->f0x5c_32;
     *(uint64_u *)local_28 = a1->f0x60_64;
     *(uint32_u *)&local_28[8] = v3;
-    sub_14069c9f0(((struct class_1466756e0 *)(v2)), ((void *)(a1->f0x30_64)), a1->f0x2c_32, ((struct s_140004ce0_1 *)(local_28)));
+    sub_14069c9f0(((struct s_14069c9f0_0 *)(v2)), ((void *)(a1->f0x30_64)), a1->f0x2c_32, ((struct s_140004ce0_1 *)(local_28)));
     sub_14069c7e0(v2, ((void *)(a1->f0x938_64)), a1->f0x934_32);
     return v2;
 }

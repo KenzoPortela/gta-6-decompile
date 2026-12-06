@@ -10,7 +10,7 @@ void sub_1422c5390(uint64_t a1, struct class_1461a7f60 *a2)
 {
     if (a2 != NULL) {
         ((struct class_1461a2120 *)((struct class_1461a2120 *)a2))->deleting_dtor();
-        a2->vt = ((struct class_1461a7f60_vtbl *)((void *)&g_1461a7f60));
+        a2->vt = (void *)&g_1461a7f60;
         a2->f0x8_64 = (uint64_t)&g_1461a8160;
         a2->f0x10_64 = (uint64_t)&g_1461a8170;
         a2->f0x18_64 = (uint64_t)&g_1461a8180;

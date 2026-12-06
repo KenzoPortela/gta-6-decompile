@@ -5,8 +5,10 @@
 
 void sub_143bfe740(struct s_143bfe740_0 *a1)
 {
+    uint8_t v1;
+
     if (a1->f0x63_8 != 0) {
-        a1->f0x63_8 = a1->f0x63_8 - 1;
+        v1 = atomic_add8((uint64_t)&a1->f0x63_8, 255);
     }
     return;
 }

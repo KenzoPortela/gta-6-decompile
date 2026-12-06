@@ -12,6 +12,7 @@ int8_t sub_140dbcbb0(struct s_140dbcbb0_0 *a1, uint32_t a2)
 {
     struct s_140dbcbb0_32 *v1;
     uint64_t v2, v3;
+    uint8_t v4;
 
     v1 = (struct s_140dbcbb0_32 *)sub_14504fd40(a1);
     if (v1 == NULL) {
@@ -26,8 +27,9 @@ int8_t sub_140dbcbb0(struct s_140dbcbb0_0 *a1, uint32_t a2)
     }
     if ((*(uint8_t *)(v2 + 117) & 2) != 0 || (*(uint8_t *)(v2 + 257) & 2) != 0) {
         v3 = sub_1436aacf0(a2);
+        v4 = 1;
         if ((uint8_t)v3 != 0) {
-            return 1;
+            return v4;
         }
     }
     return 0;

@@ -25,7 +25,7 @@ struct s_140005a50_0;
 struct s_140005a50_0;
 
 uint64_t sub_1448a3300(struct s_1448a3300_0 *a1, struct s_1448a3300_1 *a2, struct s_1448a3300_2 *a3);
-uint128_t sub_1448a35c0(void *a1, void *a2, void *a3);
+void sub_1448a35c0(void *a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

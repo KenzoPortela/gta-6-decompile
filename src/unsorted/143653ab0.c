@@ -7,7 +7,7 @@
 #include "unsorted/1436308f0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143653ab0(struct s_143653ab0_0 *a1, void *a2, void *a3)
+uint64_t sub_143653ab0(struct s_143653ab0_0 *a1, void *a2, void *a3)
 {
     struct s_1436313d0_0 *v1, *v2;
     uint64_t v3, v5;
@@ -34,7 +34,7 @@ void sub_143653ab0(struct s_143653ab0_0 *a1, void *a2, void *a3)
     }
     v3 = a1->f0x10_64;
     if (v3 == 0) {
-        return;
+        return v3;
     }
     *(uint64_u *)&local_38[24] = 0;
     *(uint32_u *)local_38 = a1->f0x48_32;
@@ -51,8 +51,8 @@ void sub_143653ab0(struct s_143653ab0_0 *a1, void *a2, void *a3)
         }
     }
     *(uint64_u *)&local_38[16] = v5;
-    sub_1436313d0(a1->f0x60_64, local_38);
-    return;
+    v3 = sub_1436313d0(a1->f0x60_64, local_38);
+    return v3;
 }
 
 uint64_t sub_143653b70(void *a1, uint64_t a2, uint64_t a3, uint64_t a4)
@@ -60,7 +60,7 @@ uint64_t sub_143653b70(void *a1, uint64_t a2, uint64_t a3, uint64_t a4)
     struct s_143653bc0_0 *v1;
     struct s_143653bc0_0 *v2;
 
-    v1 = (struct s_143653bc0_0 *)sub_144d9c160(40);
+    v1 = (struct s_143653bc0_0 *)sub_144d9c160(40, 8);
     if (v1 == NULL) {
         v2 = (struct s_143653bc0_0 *)v1;
     } else {

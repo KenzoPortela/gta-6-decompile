@@ -26,7 +26,8 @@ void sub_144d1f050(struct s_144d1f050_0 *a1, void *a2, void *a3)
     uint64_t v5, v6;
     struct s_144d1f050_36 *v7, *v8;
     uint32_t v9, v10, v13, v15;
-    void *v11, *v12, *v14;
+    void *v11, *v12;
+    struct class_14663bde0 *v14;
     uint64_t local_90;
     uint8_t local_88[8];
     uint8_t local_80[8];
@@ -73,11 +74,10 @@ void sub_144d1f050(struct s_144d1f050_0 *a1, void *a2, void *a3)
     }
     v11 = (void *)(local_90 & 0xfffffffffffffffc);
     v12 = v11 + 8;
-    v13 = *(uint32_u *)v12;
-    *(uint32_u *)v12 = v13 - 1;
+    v13 = atomic_add32((uint64_t)v12, 0xffffffff);
     if (v13 == 1) {
         v14 = *(ptr_u *)&g_14abcc310;
-        VCALL(v14, 12)(v14, v11);
+        v14->vt->vf12__purecall(v14, v11);
     }
     v15 = local_78;
     if ((v15 & 0x1e) >= 10) {

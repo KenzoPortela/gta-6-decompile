@@ -37,7 +37,7 @@
 #include "unsorted/14501f4a0.h"
 #include "unsorted/14504c1b0.h"
 
-void sub_145c74140(void)
+uint64_t sub_145c74140(void)
 {
     uint64_t v1, v7;
     struct s_1406eb740_0 *v2;
@@ -87,7 +87,7 @@ void sub_145c74140(void)
         v8 = *(ptr_u *)&g_1486181b8;
         if (v8 != NULL) {
             sub_1427cc510(v8);
-            sub_144d9c130(v8);
+            sub_144d9c130(v8, 64);
         }
         v9 = (struct s_1415e6800_0 *)sub_144f97130(64);
         *(v256_u *)v9 = v256(0, 0, 0, 0);
@@ -97,11 +97,10 @@ void sub_145c74140(void)
         sub_141d20d40(v9, 0, 1350, 32, 0, 0);
     }
     v10 = (struct s_1407b4e10_0 *)sub_14504c1b0();
-    sub_145c74380(v10);
-    return;
+    return sub_145c74380(v10);
 }
 
-void sub_145c74380(struct s_1407b4e10_0 *a1)
+uint64_t sub_145c74380(struct s_1407b4e10_0 *a1)
 {
     struct class_1461e0498 *v1;
     struct s_1416471a0_0 *v2;
@@ -270,7 +269,8 @@ void sub_145c74380(struct s_1407b4e10_0 *a1)
     }
     v32 = *(ptr_u *)&g_148617e08;
     if (v32 != NULL) {
-        *(uint64_u *)&g_148617d80 = sub_140f7d260(v32->f0x8_64, local_b8, *(uint64_u *)&g_148617d80);
+        v32 = (struct s_145c74380_39 *)sub_140f7d260(v32->f0x8_64, local_b8, *(uint64_u *)&g_148617d80);
+        *(ptr_u *)&g_148617d80 = v32;
     }
-    return;
+    return (uint64_t)v32;
 }

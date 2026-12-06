@@ -78,22 +78,22 @@ void sub_1436269f0(struct s_1436269f0_0 *a1, void *a2, uint8_t a3)
     return;
 }
 
-uint64_t sub_143626c70(struct s_143626c70_0 *a1, struct s_143626c70_1 *a2, struct s_143626c70_2 *a3, uint8_t a4)
+void sub_143626c70(struct s_143626c70_0 *a1, struct s_143626c70_1 *a2, struct s_143626c70_2 *a3, uint8_t a4)
 {
-    void *v1;
+    uint64_t v1;
     struct s_143626c70_32 *v2;
     uint128_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18;
     uint8_t local_a8[64];
 
-    v1 = (void *)sub_1450ed6c0(a2->f0x9c_32);
-    if (v1 == NULL) {
-        return (uint64_t)v1;
+    v1 = sub_1450ed6c0(a2->f0x9c_32);
+    if (v1 == 0) {
+        return;
     }
-    if (v1 != a1) {
+    if (v1 != (uint64_t)a1) {
         do {
             v2 = (struct s_143626c70_32 *)a1->f0x10_64;
             if (v2 == NULL) {
-                return (uint64_t)a1;
+                return;
             }
             *(v256_u *)local_a8 = v256(0, 0, 0, 0);
             *(v256_u *)&local_a8[32] = v256(0, 0, 0, 0);
@@ -122,11 +122,9 @@ uint64_t sub_143626c70(struct s_143626c70_0 *a1, struct s_143626c70_1 *a2, struc
             *(uint128_t *)&a3->f0x20_32 = v_fmuladd32x4(v7, v_shuffle32x4(v10, v10, 0, 0, 0, 0), v_fmuladd32x4(v5, v_shuffle32x4(v15, v15, 0, 0, 0, 0), v_fmul32x4(v3, v_shuffle32x4(v14, v14, 0, 0, 0, 0))));
             *(uint128_t *)&a3->f0x30_32 = v_fmuladd32x4(v7, v_shuffle32x4(v11, v11, 0, 0, 0, 0), v_fmuladd32x4(v5, v_shuffle32x4(v18, v18, 0, 0, 0, 0), v17));
             a1 = (struct s_143626c70_0 *)sub_1450ed6c0(v2->f0x9c_32);
-        } while (a1 != NULL && a1 != v1);
+        } while (a1 != NULL && (uint64_t)a1 != v1);
     }
-    if (a1 != NULL) {
-        v1 = (void *)a1;
-    } else {
+    if (a1 == NULL) {
         *(uint64_u *)a3 = 0x3f800000;
         *(uint64_u *)((void *)a3 + 8) = 0;
         *(uint64_u *)&a3->f0x10_32 = 0x3f80000000000000;
@@ -134,7 +132,6 @@ uint64_t sub_143626c70(struct s_143626c70_0 *a1, struct s_143626c70_1 *a2, struc
         *(uint64_u *)&a3->f0x20_32 = 0;
         *(uint64_u *)((void *)a3 + 40) = 0x3f800000;
         *(uint128_t *)&a3->f0x30_32 = 0;
-        v1 = (void *)a1;
     }
-    return (uint64_t)v1;
+    return;
 }

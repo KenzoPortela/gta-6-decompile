@@ -41,9 +41,9 @@ struct class_1462f6210;
 extern uint32_t g_146919b18;
 extern uint32_t g_146919eb0;
 
-void class_1462f6210__vf2(uint64_t a1, void *a2);
-void sub_1427d8f40(uint64_t a1, void *a2);
-void class_1462f3750__vf2(uint64_t a1, void *a2);
+void *class_1462f6210__vf2(uint64_t a1, void *a2);
+void *sub_1427d8f40(uint64_t a1, void *a2);
+void *class_1462f3750__vf2(uint64_t a1, void *a2);
 void sub_1427d8f80(void *a1);
 void sub_1427d8f90(void *a1);
 int8_t class_1462f3750__vf1(uint64_t a1, void *a2);

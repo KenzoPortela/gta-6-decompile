@@ -36,7 +36,7 @@ int32_t class_1466153b0__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
         v4 = (struct s_1420e3110_33 *)sub_144f57850(v3);
         if (v4 != NULL) {
             sub_144d9d8d0((uint16_t)(v3 >> 16), &local_7c);
-            ((void (*)(FD_ANYARGS))sub_1451a2770)(v4->f0x134_32, v4->f0x138_64, local_68, local_7c,   &v5);
+            sub_1451a2770(v4->f0x134_32, v4->f0x138_64, local_68, local_7c,   &v5);
             sub_145241d20(local_68, &local_78);
             v6 = *(uint128_t *)((void *)v1 + 80);
             v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);

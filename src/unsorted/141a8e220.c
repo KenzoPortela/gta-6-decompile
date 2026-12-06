@@ -12,7 +12,7 @@
 int8_t sub_141a8e220(struct s_141a8e220_0 *a1, struct s_141a8e220_1 *a2)
 {
     struct s_141a8e220_32 *v1;
-    uint8_t v2;
+    uint8_t v2, v5;
     uint32_t v3;
     uint64_t v4;
     uint64_t local_18;
@@ -29,8 +29,9 @@ int8_t sub_141a8e220(struct s_141a8e220_0 *a1, struct s_141a8e220_1 *a2)
         sub_14501bda0(v1->f0x308_64, v1->f0x2a45_8, &local_18, v1->f0x2cf4_16, v1->f0x2cf6_8);
         v3 = *(uint32_u *)&g_14a9b3f50;
         v4 = sub_1452d2920(sub_14501bc50(local_18), 0, 0.5f, v3);
+        v5 = 1;
         if ((uint8_t)v4 != 0) {
-            return 1;
+            return v5;
         }
     }
     return 0;

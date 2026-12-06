@@ -4,7 +4,7 @@
 #include "unsorted/140180fe0.h"
 #include "unsorted/140196dd0.h"
 
-void class_146631be0::vf23(struct s_140196dd0_0 *a2)
+uint64_t class_146631be0::vf23(struct s_140196dd0_0 *a2)
 {
-    this->vt->vf24(this, a2, 0, a2->f0x44_8); return;
+    return this->vt->vf24(this, a2, 0, a2->f0x44_8);
 }

@@ -26,8 +26,8 @@ struct s_142b7cb60_0;
 struct s_142b7cba0_0;
 struct s_142b7cbe0_0;
 
-float sub_142b7cb60(struct s_142b7cb60_0 *a1, void *a2, void *a3);
-float sub_142b7cba0(struct s_142b7cba0_0 *a1, void *a2, void *a3);
+void sub_142b7cb60(struct s_142b7cb60_0 *a1, void *a2, void *a3);
+void sub_142b7cba0(struct s_142b7cba0_0 *a1, void *a2, void *a3);
 float sub_142b7cbe0(struct s_142b7cbe0_0 *a1, uint128_t a2, float a3);
 
 #ifdef __cplusplus

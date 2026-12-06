@@ -78,12 +78,12 @@ int8_t sub_141d963f0(struct s_141d963f0_0 *a1, struct s_141d963f0_1 *a2, int32_t
     do {
         v3 = (struct s_141d963f0_32 *)sub_144eb7050(a1, v2);
         if (v3 == NULL) break;
-        if (v3->f0x2c_8 <= 2) goto continue_141d96444;
+        if (v3->f0x2c_8 <= 2) goto continue_b6;
         v4 = sub_144eb6bb0(a2, (void *)v3 + 20, 0, 0);
         if ((uint8_t)v4 != 0) {
             return 1;
         }
-    continue_141d96444:
+    continue_b6:
         v5 = v2 + 1;
         v2 = v5;
     } while ((uint32_t)v1 != v2);

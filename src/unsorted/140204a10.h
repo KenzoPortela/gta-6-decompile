@@ -31,10 +31,10 @@ struct s_1450cc2d0_0;
 extern const uint8_t g_146676580[];
 extern uint64_t g_147bdf870;
 
-void sub_140204a10(struct s_140204a20_0 *a1, struct s_140204a20_1 *a2);
+uint64_t sub_140204a10(struct s_140204a20_0 *a1, struct s_140204a20_1 *a2);
 struct class_146676580 *sub_140204a20(struct s_140204a20_0 *a1, struct s_140204a20_1 *a2);
 uint64_t sub_140204ab0(struct s_144edefa0_0 *a1);
-void sub_140204af0(void *a1, uint32_t a2, uint32_t a3, uint64_t a4);
+uint64_t sub_140204af0(void *a1, uint32_t a2, uint32_t a3, uint64_t a4);
 uint64_t sub_140204b00(uint32_t a1, uint32_t a2, struct s_1450cc2d0_0 *a3);
 uint64_t sub_140204b40(uint32_t a1, uint32_t a2);
 uint64_t sub_140204b50(uint32_t a1, uint32_t a2);

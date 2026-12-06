@@ -9,11 +9,11 @@
 #include "unsorted/141ada450.h"
 #include "unsorted/1440aa8b0.h"
 
-void class_1465e8400::vf2(struct s_1400525e0_35 *a2)
+uint64_t class_1465e8400::vf2(struct s_1400525e0_35 *a2)
 {
     uint32_t local_14;
 
     ((struct class_1465e83c0 *)((struct class_1465e83c0 *)this))->vf2(a2);
     sub_1404610e0(&local_14, this->f0x30_32);
-    sub_14159c650(a2, local_14); return;
+    return sub_14159c650(a2, local_14);
 }

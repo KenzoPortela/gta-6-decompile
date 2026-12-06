@@ -5,7 +5,7 @@
 #include "unsorted/14039dc10.h"
 #include "unsorted/144df2420.h"
 
-void sub_14212bed0(void *a1, void *a2, uint8_t a3)
+uint64_t sub_14212bed0(void *a1, void *a2, uint8_t a3)
 {
     uint32_t v1;
     struct s_14212bed0_32 *v2;
@@ -33,6 +33,5 @@ void sub_14212bed0(void *a1, void *a2, uint8_t a3)
     v6 = v_fmuladd32x4(v_fmul32x4(v5, local_98), *(uint128_u *)local_88, v3);
     local_a8 = u128(0x3f7fbe773f7fbe77, 0x3f7fbe773f7fbe77);
     local_b8 = v6;
-    sub_1403a3400(a1, &local_b8, &local_a8, a3);
-    return;
+    return sub_1403a3400(a1, &local_b8, &local_a8, a3);
 }

@@ -7,32 +7,35 @@
 
 uint64_t sub_1455c6e90(void)
 {
-    uint64_t v1, v2, v4, v5, v6, v7;
-    void *v3;
+    uint64_t v1, v2, v3, v6, v7, v9, v10;
+    void *v4, *v5, *v8;
 
     v1 = *(uint64_u *)&g_14abce180;
     v2 = *(uint64_u *)&g_14abce1a8;
+    v3 = v1 - v2;
     if (v1 == v2) {
         return 0;
     }
-    v3 = *(ptr_u *)&g_14abce1b8;
-    v4 = 0;
-    v5 = 0;
+    v4 = *(ptr_u *)&g_14abce1b8;
+    v5 = v4 + 1;
+    v6 = 0;
+    v7 = 0;
     do {
-        if (*(uint8_t *)(v3 + v4) != 0) goto continue_b2;
-        v6 = 0;
+        if (*(uint8_t *)(v4 + v6) != 0) goto continue_b2;
+        v8 = v5 + v6;
+        v9 = 0;
         for (;;) {
-            v7 = v6 + 1;
-            if (*(uint8_t *)(v3 + 1 + v4 + v6) == 0) {
-                v6 = v7;
+            v10 = v9 + 1;
+            if (*(uint8_t *)(v8 + v9) == 0) {
+                v9 = v10;
             } else {
                 break;
             }
         }
-        v4 = v4 + v7 - 1;
-        v5 = v7 > v5 ? v7 : v5;
+        v6 = v6 + v10 - 1;
+        v7 = v10 > v7 ? v10 : v7;
     continue_b2:
-        v4 = v4 + 1;
-    } while (v4 < v1 - v2);
-    return v5 << 16;
+        v6 = v6 + 1;
+    } while (v6 < v3);
+    return v7 << 16;
 }

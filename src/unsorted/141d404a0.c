@@ -5,9 +5,9 @@
 #include "unsorted/140003730.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/140080df0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1400b1780.h"
 #include "unsorted/1400b28f0.h"
-#include "unsorted/1401774e0.h"
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/140358c00.h"
 #include "unsorted/1403c9020.h"
@@ -60,11 +60,14 @@ void sub_141d404a0(struct class_146344b20 *a1)
         v3 = *(ptr_u *)&g_14abbe940;
         v4 = v2 & 0x1ffff;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-        if ((v2 ^ v5) <= 0x1ffff && (v6 = v3->f0x30_32, (v5 & v6) == v6)) {
-            v7 = (void *)v3->f0x0_64;
-            if (v7 != NULL) {
-                if ((uint8_t)sub_1407d45a0(*(uint32_u *)(v7 + v4 * v3->f0x8_32 + 16)) != 0) {
-                    return;
+        if ((v2 ^ v5) <= 0x1ffff) {
+            v6 = v3->f0x30_32;
+            if ((v5 & v6) == v6) {
+                v7 = (void *)v3->f0x0_64;
+                if (v7 != NULL) {
+                    if ((uint8_t)sub_1407d45a0(*(uint32_u *)(v7 + v4 * v3->f0x8_32 + 16)) != 0) {
+                        return;
+                    }
                 }
             }
         }
@@ -260,7 +263,7 @@ void sub_141d405a0(struct s_141d405a0_0 *a1)
                 v33 = (uint32_t)(((uint64_t)v29 - v32->f0x0_64) / v32->f0x8_32) & 0x1ffff;
                 *(uint32_u *)&local_438[56] = (((uint32_t)v31 & 0x1f) << 17) | v33 | ((*(uint32_u *)(v32->f0x28_64 + ((uint64_t)v33 << 2)) << 5) & 0xffc00000);
                 *(uint8_t *)&local_438[25] = 1;
-                sub_1459d6cd0(&local_248);
+                sub_1459d6cd0(&local_248, 0);
                 *(ptr_u *)&local_128[176] = v29;
                 *(uint32_u *)&local_128[184] = 500;
                 *(uint8_t *)&local_128[192] = 0;

@@ -5,8 +5,8 @@
 #include "unsorted/144bf0270.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145e8f800(void)
+int32_t sub_145e8f800(void)
 {
     ((struct class_1466e58b0 *)((struct class_1466e58b0 *)&g_14aa55248))->ctor();
-    atexit(sub_144bf0270); return;
+    return atexit(sub_144bf0270);
 }

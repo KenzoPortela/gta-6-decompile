@@ -39,7 +39,7 @@ struct s_1400016d0_33;
 
 extern uint8_t g_147b942f8[];
 
-uint64_t sub_1402eb9d0(uint64_t a1, struct s_1402eb9d0_1 *a2, void *a3, struct s_1402eb9d0_3 *a4, uint64_t a5, uint8_t a6, uint8_t a7, uint64_t a8);
+void sub_1402eb9d0(uint64_t a1, struct s_1402eb9d0_1 *a2, void *a3, struct s_1402eb9d0_3 *a4, uint64_t a5, uint8_t a6, uint8_t a7, uint64_t a8);
 
 #ifdef __cplusplus
 }

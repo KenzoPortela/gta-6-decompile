@@ -26,7 +26,7 @@ struct class_1466314a8;
 struct s_141336800_1;
 struct s_141336800_2;
 
-float sub_141336800(struct class_1466314a8 *a1, struct s_141336800_1 *a2, struct s_141336800_2 *a3, uint128_t a4);
+void sub_141336800(struct class_1466314a8 *a1, struct s_141336800_1 *a2, struct s_141336800_2 *a3, uint128_t a4);
 
 #ifdef __cplusplus
 }

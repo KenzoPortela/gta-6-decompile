@@ -590,7 +590,7 @@ extern uint32_t g_14aaeb760;
 extern uint32_t g_14aaeb76c;
 extern uint8_t g_14aaeb7d0[];
 
-void sub_141d41190(void);
+int32_t sub_141d41190(void);
 
 #ifdef __cplusplus
 }

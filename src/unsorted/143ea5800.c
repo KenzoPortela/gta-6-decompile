@@ -16,9 +16,9 @@
 int32_t sub_143ea5800(uint32_t a1, void *a2)
 {
     struct s_140daac10_0 *v1;
-    void *v2, *v4, *v7, *v8;
+    void *v2, *v4, *v8, *v9;
     uint32_t v3, v5;
-    uint64_t v6, v9;
+    uint64_t v6, v7, v10;
     uint32_t local_64;
     uint8_t local_60[57];
 
@@ -47,19 +47,20 @@ int32_t sub_143ea5800(uint32_t a1, void *a2)
     v4 = *(ptr_u *)&local_60[48];
     v5 = *(uint32_u *)&local_60[44];
     if (v5 != 0) {
-        v6 = 0;
+        v6 = ((uint64_t)v5 << 3) + ((uint64_t)v5 << 4);
+        v7 = 0;
         do {
-            v7 = v4 + v6;
-            *(uint32_u *)(v7 + 12) = 0;
-            v8 = v7 + 16;
-            v9 = *(uint64_u *)v8;
-            if (v9 != 0) {
-                sub_144d9c130(v9);
+            v8 = v4 + v7;
+            *(uint32_u *)(v8 + 12) = 0;
+            v9 = v8 + 16;
+            v10 = *(uint64_u *)v9;
+            if (v10 != 0) {
+                sub_144d9c130(v10);
             }
-            *(uint32_u *)(v7 + 8) = 0;
-            *(uint64_u *)v8 = 0;
-            v6 = v6 + 24;
-        } while (((uint64_t)v5 << 3) + ((uint64_t)v5 << 4) != v6);
+            *(uint32_u *)(v8 + 8) = 0;
+            *(uint64_u *)v9 = 0;
+            v7 = v7 + 24;
+        } while (v6 != v7);
     }
     if (v4 == NULL) {
         return v3;

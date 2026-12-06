@@ -45,7 +45,7 @@ void *sub_1410a2050(struct s_14004dc20_0 *a1, int32_t a2)
         v3 = v1->f0x9c_32;
         v1 = (struct s_1410a2050_32 *)sub_144e58940(v3);
         if (v1 == NULL || v1->f0x30_8 != 2) {
-            return ((void *)(sub_144dd7510(v3)));
+            return sub_144dd7510(v3);
         }
         return (void *)v1;
     }

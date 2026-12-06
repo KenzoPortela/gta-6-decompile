@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/144e3ab00.h"
 
-void sub_144e3ab00(void *a1, uint64_t a2, uint64_t a3)
+uint64_t sub_144e3ab00(void *a1, uint64_t a2, uint64_t a3)
 {
     if (a2 == 0) {
-        ((fn_t)a3)(a1, a2, a3); return;
+        return ((fn_t)a3)(a1, a2, a3);
     }
-    ((fn_t)a3)(a2, a1, a3); return;
+    return ((fn_t)a3)(a2, a1, a3);
 }

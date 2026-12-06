@@ -4,18 +4,18 @@
 #include "unsorted/144d4f350.h"
 #include "unsorted/144d558b0.h"
 
-void sub_1458e3ea0(struct s_1458e3f20_0 *a1, struct s_1458e3f20_1 *a2)
+uint64_t sub_1458e3ea0(struct s_1458e3f20_0 *a1, struct s_1458e3f20_1 *a2)
 {
-    sub_1458e3f20(a1, a2); return;
+    return sub_1458e3f20(a1, a2);
 }
 
-void sub_1458e3eb0(struct s_1458e3eb0_0 *a1)
+uint64_t sub_1458e3eb0(struct s_1458e3eb0_0 *a1)
 {
     a1->f0x0_64 = 0x3ff0000000000000;
     *(v256_u *)((void *)a1 + 8) = v256(0, 0, 0, 0);
     a1->f0x28_64 = 0x3ff0000000000000;
     *(uint128_u *)((void *)a1 + 48) = 0;
-    return;
+    return 0x3ff0000000000000;
 }
 
 double sub_1458e3ee0(struct s_1458e3ee0_0 *a1, struct s_1458e3ee0_1 *a2)

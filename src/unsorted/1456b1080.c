@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1456b1080.h"
 
-void sub_1456b1080(void)
+int32_t sub_1456b1080(void)
 {
-    return;
+    return 1;
 }

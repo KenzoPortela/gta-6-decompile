@@ -44,7 +44,7 @@ void sub_145200830(struct s_145200830_0 *a1, struct s_145200830_1 *a2, struct s_
 int8_t sub_145200c30(uint8_t a1, uint8_t a2);
 void *sub_145200c40(uint32_t a1);
 int8_t sub_145200c60(uint32_t a1, uint32_t a2);
-uint128_t sub_145200c70(void *a1, void *a2, struct s_145200c70_2 *a3);
+void sub_145200c70(void *a1, void *a2, struct s_145200c70_2 *a3);
 
 #ifdef __cplusplus
 }

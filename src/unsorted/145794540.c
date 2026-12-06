@@ -47,7 +47,7 @@ int32_t sub_145794540(struct s_145794540_0 *a1, struct s_145794540_1 *a2)
         return v9;
     }
     v10 = VCALL(a1, 3)(a1);
-    if ((uint32_t)v10 != (uint32_t)VCALL(a2, 3)(a2)) {
+    if ((uint32_t)v10 != ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2)) {
         return 0;
     }
     v11 = a1->f0x158_16;

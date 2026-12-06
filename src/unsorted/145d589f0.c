@@ -21,8 +21,11 @@ void sub_145d589f0(struct class_146404bd0 *a1)
     if (v1 != 0x1ffff) {
         v3 = *(ptr_u *)&g_14ab7f648;
         v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
-        if ((v1 ^ v4) <= 0x1ffff && (v5 = v3->f0x30_32, (v4 & v5) == v5)) {
-            v2 = v3->f0x0_64 == 0;
+        if ((v1 ^ v4) <= 0x1ffff) {
+            v5 = v3->f0x30_32;
+            if ((v4 & v5) == v5) {
+                v2 = v3->f0x0_64 == 0;
+            }
         }
     }
     if (v2 != 0) {

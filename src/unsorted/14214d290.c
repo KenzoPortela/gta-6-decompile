@@ -5,13 +5,13 @@
 #include "unsorted/144da42e0.h"
 #include "unsorted/145088850.h"
 
-int8_t sub_14214d290(struct class_146721410 *a1)
+void sub_14214d290(struct class_146721410 *a1)
 {
     struct class_146721a30 *v1;
     uint32_t v2, v4;
     bool v3;
-    uint64_t v5, v7;
-    uint8_t v6, v8;
+    uint64_t v5;
+    uint8_t v6, v7;
 
     v1 = (struct class_146721a30 *)a1->f0x408_64;
     v2 = v1->f0x154_32;
@@ -27,15 +27,13 @@ int8_t sub_14214d290(struct class_146721410 *a1)
     if ((uint8_t)v5 != 0 && (int8_t)v1->f0x14c_8 < 0) {
         v6 = a1->f0x303_8;
         if (v3) {
-            v7 = (v5 & 0xffffffffffffff00) | v6;
+            v7 = v6;
         } else {
             a1->f0x482_8 = a1->f0x482_8 & 0x3f;
-            v7 = (v5 & 0xffffffffffffff00) | (v6 & 0xfb);
+            v7 = v6 & 0xfb;
         }
-        v8 = (uint8_t)v7 & 0xee;
-        a1->f0x303_8 = v8;
+        a1->f0x303_8 = v7 & 0xee;
         a1->f0x2f4_32 = 0xbf800000;
-        v5 = (v7 & 0xffffffffffffff00) | v8;
     }
-    return v5;
+    return;
 }

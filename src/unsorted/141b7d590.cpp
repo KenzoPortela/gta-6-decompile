@@ -6,8 +6,8 @@
 
 struct class_14637feb8 *class_14637feb8::ctor()
 {
-    this->vt = ((struct class_14637feb8_vtbl *)((void *)&g_14637feb8));
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->vt = (void *)&g_14637feb8;
+    *(uint128_u *)((void *)this + 8) = 0;
     this->f0x18_64 = 0;
     return this;
 }

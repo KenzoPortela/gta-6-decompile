@@ -28,14 +28,13 @@ uint64_t sub_145b58a30(uint8_t a1, uint32_t a2, uint8_t a3, uint32_t a4, uint8_t
     *(uint32_u *)local_1c = a4;
     *(uint32_u *)&local_1c[4] = v1;
     *(uint32_u *)&local_1c[8] = 1;
-    v6 = sub_141d72d90(local_38, local_1c);
+    v6 = sub_141d72d90(local_38, local_1c, a3);
     v7 = *(uint8_t *)&local_38[16];
+    v8 = (void *)((v6 & 0xffffffffffffff00) | v7);
     if (v7 == 1) {
         *(uint64_u *)(*(uint64_u *)local_38 + (uint64_t)*(uint32_u *)&local_38[12] * 12 + 4) = *(uint64_u *)&local_1c[4];
     }
-    if (v7 != 0) {
-        v8 = (void *)((v6 & 0xffffffffffffff00) | v7);
-    } else {
+    if (v7 == 0) {
         v8 = *(ptr_u *)local_38;
         v9 = (uint64_t)v8 + (uint64_t)*(uint32_u *)&local_38[12] * 12 + 8;
         *(uint32_u *)v9 = *(uint32_u *)v9 + 1;

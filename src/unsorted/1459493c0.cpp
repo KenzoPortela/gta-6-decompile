@@ -11,15 +11,15 @@ struct class_14650a270 *class_14650a270::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 208);
     }
     return this;
 }
 
 void class_14650a270::dtor()
 {
-    this->vt = ((struct class_14650a270_vtbl *)((void *)&g_14650a270));
+    this->vt = (void *)&g_14650a270;
     this->vf4();
-    sub_141c71620(((struct s_140003910_0 *)(((char *)((void *)this)) + 112)));
+    sub_141c71620((void *)this + 112);
     ((struct class_146509f00 *)((struct class_146509f00 *)this))->ctor(); return;
 }

@@ -11,11 +11,11 @@
 
 int8_t sub_140136050(struct s_140136050_0 *a1)
 {
-    uint8_t v1;
+    uint8_t v1, v4;
     uint32_t v2;
     struct s_140136050_33 *v3;
-    struct s_140136050_32 *v4;
-    uint64_t v5;
+    struct s_140136050_32 *v5;
+    uint64_t v6;
 
     if (a1 == NULL) {
         return 0;
@@ -29,17 +29,19 @@ int8_t sub_140136050(struct s_140136050_0 *a1)
         if ((uint8_t)sub_144dd11b0(v2) != 0) {
             v3 = (struct s_140136050_33 *)sub_144de6230(v2);
             if (v3 != NULL) {
+                v4 = 1;
                 if (v3->f0x30_8 == 3) {
-                    return 1;
+                    return v4;
                 }
             }
         }
     } else {
-        v4 = (struct s_140136050_32 *)sub_144fab120(a1->f0x9c_32);
-        if (v4 != NULL) {
-            v5 = sub_14042a700(v4->f0x8_64);
-            if ((uint8_t)v5 != 0) {
-                return 1;
+        v5 = (struct s_140136050_32 *)sub_144fab120(a1->f0x9c_32);
+        if (v5 != NULL) {
+            v6 = sub_14042a700(v5->f0x8_64);
+            v4 = 1;
+            if ((uint8_t)v6 != 0) {
+                return v4;
             }
         }
     }

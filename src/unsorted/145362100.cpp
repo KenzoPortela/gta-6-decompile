@@ -10,11 +10,11 @@ int8_t class_1463246b0::vf13(void *a2, void *a3)
     uint64_t rax;
     uint16_t v1;
     void *v2;
-    uint64_t v3, v7;
-    uint8_t v4;
-    uint128_t v5, v8, v9, v10, v11, v12;
-    struct class_1465369b0 *v6;
-    uint32_t v13;
+    uint64_t v3, v4, v8;
+    uint8_t v5;
+    uint128_t v6, v9, v10, v11, v12, v13;
+    struct class_1465369b0 *v7;
+    uint32_t v14;
     uint128_t local_88;
 
     v1 = this->f0x10_16;
@@ -22,39 +22,40 @@ int8_t class_1463246b0::vf13(void *a2, void *a3)
         return 0;
     }
     v2 = (void *)this->f0x8_64;
-    v3 = 0;
+    v3 = (uint32_t)v1 << 3;
     v4 = 0;
-    v5 = u128(0x4cbebc204cbebc20, 0x4cbebc204cbebc20);
+    v5 = 0;
+    v6 = u128(0x4cbebc204cbebc20, 0x4cbebc204cbebc20);
     do {
-        v6 = ((struct class_1465369b0 *)(*(ptr_u *)(((char *)(v2)) + v3)));
-        if (v6 == NULL) goto continue_b8;
-        v7 = (uint64_t)v6->vt->vf13;
-        if (v7 != (uint64_t)class_1465369b0__vf13) {
-            rax = ((fn_t)v7)(v6, a2, &local_88);
+        v7 = *(ptr_u *)(v2 + v4);
+        if (v7 == NULL) goto continue_b8;
+        v8 = (uint64_t)v7->vt->vf13;
+        if (v8 != (uint64_t)class_1465369b0__vf13) {
+            rax = ((fn_t)v8)(v7, a2, &local_88);
             if ((uint8_t)rax == 0) goto continue_b8;
         } else {
-            ((int8_t (*)(FD_ANYARGS))class_1465369b0__vf13)(v6, a2, &local_88,   &rax);
+            class_1465369b0__vf13(v7, a2, &local_88,   &rax);
         }
-        v8 = local_88;
-        v9 = v_fsub32x4(v8, *(uint128_u *)a2);
-        v10 = v_shuffle32x4(v_fmul32x4(v9, v9), 0, 0, 1, 2, 7);
-        v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));
+        v9 = local_88;
+        v10 = v_fsub32x4(v9, *(uint128_u *)a2);
+        v11 = v_shuffle32x4(v_fmul32x4(v10, v10), 0, 0, 1, 2, 7);
         v12 = v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7));
-        if ((v4 & 1) != 0) {
-            v13 = movemask32x4(v_fcmp_ugt32x4(v12, v5));
-            if ((uint8_t)v13 != 0) {
-                rax = v13;
+        v13 = v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7));
+        if ((v5 & 1) != 0) {
+            v14 = movemask32x4(v_fcmp_ugt32x4(v13, v6));
+            if ((uint8_t)v14 != 0) {
+                rax = v14;
                 goto continue_b8;
             }
-            rax = v13;
+            rax = v14;
         }
-        v4 = 1;
-        v5 = v12;
-        xmm8 = v8;
+        v5 = 1;
+        v6 = v13;
+        xmm8 = v9;
     continue_b8:
-        v3 = v3 + 8;
-    } while ((uint32_t)v1 << 3 != v3);
-    if ((v4 & 1) != 0) {
+        v4 = v4 + 8;
+    } while (v3 != v4);
+    if ((v5 & 1) != 0) {
         *(uint128_t *)a3 = xmm8;
         return 1;
     }
@@ -66,9 +67,9 @@ int8_t class_1465369b0__vf13(struct class_1465369b0 *self, void *a2, void *a3)
     uint128_t v1, v2, v3, v4, v5, v6, v8, v9, v10, v12, v13, v14, v16, v17, v18, v19, v20, v21, v23;
     float v7, v11, v15, v22;
 
-    v1 = *(uint128_t *)(((char *)((void *)self)) + 16);
+    v1 = *(uint128_t *)((void *)self + 16);
     v2 = *(uint128_t *)a2;
-    v3 = v_fsub32x4(*(uint128_t *)(((char *)((void *)self)) + 32), v1);
+    v3 = v_fsub32x4(*(uint128_t *)((void *)self + 32), v1);
     v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
     v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
     v6 = v_fsub32x4(v2, v1);

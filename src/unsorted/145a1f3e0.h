@@ -42,7 +42,7 @@ struct s_140005030_32;
 extern const uint8_t g_146315a50[];
 
 void sub_145a1f3e0(void *a1, struct s_145a1f3e0_1 *a2, struct s_145a1f3e0_2 *a3);
-void sub_145a1f530(void *a1);
+uint64_t sub_145a1f530(void *a1);
 void sub_145a1f540(struct s_145a1f540_0 *a1, void *a2);
 void sub_145a1f5b0(struct s_145a1f5b0_0 *a1, struct s_145a1f5b0_1 *a2);
 int8_t sub_145a1f610(void *a1, uint32_t a2);

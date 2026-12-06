@@ -13,9 +13,9 @@
 int32_t sub_14089ce20(uint64_t a1, struct s_14089ce20_1 *a2)
 {
     void *v1, *v6, *v8;
-    uint64_t v2, v5, v9, v13, v14, v16;
+    uint64_t v2, v5, v9, v13, v14, v16, v17, v18;
     struct s_14004d4a0_0 *v3;
-    uint8_t v4, v17;
+    uint8_t v4, v19;
     uint32_t v7, v10, v11, v12, v15;
     uint8_t local_62;
     uint8_t local_61;
@@ -82,15 +82,17 @@ L_b12:
     if (v15 == 0) {
         return 0;
     }
-    v16 = 0;
+    v16 = (uint64_t)v8 + v14 + 72;
+    v17 = ((uint64_t)v15 << 5) - 32;
+    v18 = 0;
     for (;;) {
-        v17 = (*(uint8_t *)(v8 + v14 + 72 + v16 + 1) & 4) >> 2;
-        v13 = (v13 & 0xffffffffffffff00) | v17;
-        if (v17 != 0) {
+        v19 = (*(uint8_t *)(v16 + v18 + 1) & 4) >> 2;
+        v13 = (v13 & 0xffffffffffffff00) | v19;
+        if (v19 != 0) {
             return v13;
         }
-        if (((uint64_t)v15 << 5) - 32 != v16) {
-            v16 = v16 + 32;
+        if (v17 != v18) {
+            v18 = v18 + 32;
         } else {
             break;
         }

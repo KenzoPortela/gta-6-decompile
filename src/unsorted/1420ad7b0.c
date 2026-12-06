@@ -10,8 +10,8 @@
 uint64_t sub_1420ad7b0(struct s_1420ad7b0_0 *a1, struct s_1420ad7b0_1 *a2)
 {
     uint32_t v1, v4, v5;
-    uint64_t v2, v7, v8, v11;
-    void *v3, *v6, *v9, *v10;
+    uint64_t v2, v7, v8, v9, v12;
+    void *v3, *v6, *v10, *v11;
 
     v1 = a1->f0x4_32;
     if (v1 != a1->f0x0_32) {
@@ -23,31 +23,32 @@ uint64_t sub_1420ad7b0(struct s_1420ad7b0_0 *a1, struct s_1420ad7b0_1 *a2)
         v5 = a1->f0x4_32;
         if (v5 != 0) {
             v6 = (void *)a1->f0x8_64;
-            v7 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
-            v8 = 0;
+            v7 = (uint64_t)v5 << 5;
+            v8 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
+            v9 = 0;
             for (;;) {
-                v9 = v3 + v8;
-                if (v9 != NULL) {
-                    *(uint128_u *)v9 = 0;
-                    v10 = v6 + v8;
-                    *(uint32_u *)(v9 + 16) = *(uint32_u *)(v10 + 16);
-                    *(uint32_u *)(v9 + 20) = *(uint32_u *)(v10 + 20);
+                v10 = v3 + v9;
+                if (v10 != NULL) {
+                    *(uint128_u *)v10 = 0;
+                    v11 = v6 + v9;
+                    *(uint32_u *)(v10 + 16) = *(uint32_u *)(v11 + 16);
+                    *(uint32_u *)(v10 + 20) = *(uint32_u *)(v11 + 20);
                     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                         sub_1455db994();
                     }
-                    if (*(uint64_u *)v7 == 0) {
-                        *(uint8_t *)(v9 + 24) = 0;
+                    if (*(uint64_u *)v8 == 0) {
+                        *(uint8_t *)(v10 + 24) = 0;
                     }
-                    *(uint8_t *)(v9 + 24) = *(uint8_t *)(v10 + 24);
-                    *(uint8_t *)(v9 + 25) = *(uint8_t *)(v10 + 25);
+                    *(uint8_t *)(v10 + 24) = *(uint8_t *)(v11 + 24);
+                    *(uint8_t *)(v10 + 25) = *(uint8_t *)(v11 + 25);
                 }
-                v8 = v8 + 32;
-                if ((uint64_t)v5 << 5 == v8) break;
+                v9 = v9 + 32;
+                if (v7 == v9) break;
             }
         }
-        v11 = a1->f0x8_64;
-        if (v11 != 0) {
-            sub_144d9c130(v11);
+        v12 = a1->f0x8_64;
+        if (v12 != 0) {
+            sub_144d9c130(v12);
         }
         a1->f0x8_64 = (uint64_t)v3;
         a1->f0x0_32 = v4;

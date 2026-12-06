@@ -28,15 +28,15 @@ extern uint64_t g_149aa3a50;
 extern uint32_t g_149aa3a5c;
 extern uint64_t g_149aa3a60;
 
-void *class_1465d7160__vf1(uint64_t a1, void *a2, uint64_t a3);
+void *class_1465d7160__vf1(uint64_t a1, void *a2);
 int8_t class_1465d7160__vf5(uint64_t a1, uint32_t a2);
 void *class_1465d7160__vf6(uint64_t a1, void *a2);
-void sub_1442cd430(void *a1, uint64_t a2);
+void sub_1442cd430(void *a1);
 void sub_1442cd4a0(uint64_t a1, struct class_1465d7110 *a2);
-void *class_1465d7110__vf1(uint64_t a1, void *a2, uint64_t a3);
+void *class_1465d7110__vf1(uint64_t a1, void *a2);
 int8_t class_1465d7110__vf5(uint64_t a1, uint32_t a2);
 void *class_1465d7110__vf6(uint64_t a1, void *a2);
-void sub_1442cd500(void *a1, uint64_t a2);
+void sub_1442cd500(void *a1);
 
 #ifdef __cplusplus
 }

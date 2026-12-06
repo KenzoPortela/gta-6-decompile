@@ -11,8 +11,9 @@ int32_t class_146479c70__vf2(uint64_t a1, struct s_140ce46e0_1 *a2)
 {
     struct s_140ce46e0_32 *v1;
     uint32_t v2;
-    uint64_t v3, v5;
+    uint64_t v3, v6;
     struct s_140ce46e0_33 *v4;
+    int32_t v5;
 
     v1 = (struct s_140ce46e0_32 *)sub_144f96a30(a2->f0x88_64);
     if (v1 == NULL) {
@@ -20,12 +21,13 @@ int32_t class_146479c70__vf2(uint64_t a1, struct s_140ce46e0_1 *a2)
     } else {
         v3 = sub_140ce4730(v1, v1->f0x54_32);
         v4 = *(ptr_u *)&g_149fefb28;
+        v5 = (uint32_t)v3 + 1;
         if (v4 == NULL) {
-            v5 = 0;
+            v6 = 0;
         } else {
-            v5 = v4->f0x14_32;
+            v6 = v4->f0x14_32;
         }
-        v2 = (v5 & 0xffffffffffffff00) | (uint8_t)((int32_t)((uint32_t)v3 + 1) < (int32_t)v5);
+        v2 = (v6 & 0xffffffffffffff00) | (uint8_t)(v5 < (int32_t)v6);
     }
     return v2;
 }

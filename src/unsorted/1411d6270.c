@@ -74,7 +74,7 @@ void sub_1411d6270(struct s_1411d6270_0 *a1, uint32_t a2, uint128_t a3, void *a4
     v11 = (uint32_t)(((uint64_t)a1 - v10->f0x0_64) / v10->f0x8_32) & 0x1ffff;
     *(uint32_u *)&local_148[116] = (((uint32_t)v9 & 0x1f) << 17) | v11 | ((*(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2)) << 5) & 0xffc00000);
     *(uint32_u *)&local_148[120] = 0x1ffff;
-    v12 = (struct s_144e25b10_0 *)sub_144e258f0(a1);
+    v12 = (struct s_144e25b10_0 *)sub_144e258f0(a1, 0, __noarg);
     sub_144e25b10(v12, local_c8, (uint16_t)a2);
     *(uint64_u *)&local_c8[8] = *(uint64_u *)(*(uint64_u *)&g_14a9b33c0 + 328);
     *(uint32_u *)&local_c8[16] = 0xffffffff;

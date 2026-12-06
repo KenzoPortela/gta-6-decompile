@@ -63,7 +63,7 @@ void sub_141bdf350(struct s_141bdf350_0 *a1)
                 if (v13 != 0) {
                     sub_144d9c130(v13);
                 }
-                sub_144d9c130(v9);
+                sub_144d9c130(v9, 96);
                 v8 = a1->f0x44c_32;
             }
             v7 = v7 + 1;
@@ -122,7 +122,7 @@ void sub_141bdf520(struct s_141bdf520_0 *a1)
             if (v5 != 0) {
                 sub_144d9c130(v5);
             }
-            sub_144d9c130(v4);
+            sub_144d9c130(v4, 40);
             v3 = a1->f0x45c_32;
         }
         v2 = v2 + 1;

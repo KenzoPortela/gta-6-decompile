@@ -8,7 +8,7 @@
 #include "unsorted/145765950.h"
 #include "unsorted/1457659f0.h"
 
-void sub_1414f1e80(uint32_t a1)
+uint64_t sub_1414f1e80(uint32_t a1)
 {
     uint32_t v1, v4, v11;
     uint64_t v2, v5, v6, v7, v9, v10;
@@ -24,7 +24,7 @@ void sub_1414f1e80(uint32_t a1)
         v3 = *(ptr_u *)(*(uint64_u *)&g_147b98dd0 + ((uint64_t)(a1 % v1) << 3));
         for (; v3 != NULL; v3 = v3->f0x1008_64) {
             if (v3->f0x0_32 == a1) {
-                return;
+                return (uint64_t)v3;
             }
         }
         v2 = v1;
@@ -47,12 +47,17 @@ void sub_1414f1e80(uint32_t a1)
     sub_144e523e0(&local_30, a1);
     v9 = local_30;
     v10 = 0;
-    do {
+    for (;;) {
         v9 = (uint64_t)(uint32_t)v9 * 0x5cdcfaa7 + (v9 >> 32);
         v11 = (uint32_t)v9 & 0x7fffffff;
         *(float_u *)((void *)v8 + (v10 << 2) + 4) = (float)(int32_t)(v11 == 0x7fffffff ? 0xc0000001 : v11 + 0xc0000001) * 9.313226e-10f;
-        v10 = v10 + 1;
-    } while (v10 != 1024);
+        v3 = (struct s_1414f1e80_32 *)(v10 + 1);
+        if (v10 != 1023) {
+            v10 = (uint64_t)v3;
+        } else {
+            break;
+        }
+    }
     v8->f0x1004_32 = 1024;
-    return;
+    return (uint64_t)v3;
 }

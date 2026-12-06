@@ -14,22 +14,23 @@ int8_t sub_1408b9290(void)
 void sub_1408b92a0(void)
 {
     void *v1;
-    uint64_t v2, v4;
+    uint64_t v2, v4, v5;
     uint32_t v3;
-    struct s_140395c70_0 *v5;
+    struct s_140395c70_0 *v6;
 
     v1 = *(ptr_u *)&g_147bbccb8;
     v2 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2145;
     *(uint8_t *)v2 = 1;
     v3 = *(uint32_u *)&g_147bbccb4;
     if (v3 != 0) {
-        v4 = 0;
+        v4 = (uint64_t)v3 << 3;
+        v5 = 0;
         for (;;) {
-            v5 = *(ptr_u *)(v1 + v4);
-            sub_140395c70(v5, 0, 0);
-            sub_140396330(v5);
-            v4 = v4 + 8;
-            if ((uint64_t)v3 << 3 == v4) break;
+            v6 = *(ptr_u *)(v1 + v5);
+            sub_140395c70(v6, 0, 0);
+            sub_140396330(v6);
+            v5 = v5 + 8;
+            if (v4 == v5) break;
         }
     }
     *(uint32_u *)&g_147bbcc98 = 0;

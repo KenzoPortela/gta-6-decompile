@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/1458f64f0.h"
 
-uint128_t sub_1458f64f0(void *a1, void *a2, void *a3, uint8_t a4)
+void sub_1458f64f0(void *a1, void *a2, void *a3, uint8_t a4)
 {
     uint128_t xmm3;
-    uint128_t v1, v2, v3, v4, v5, v8;
+    uint128_t v1, v2, v3, v4, v5;
     v256_t v6;
     void *v7;
 
@@ -23,7 +23,6 @@ uint128_t sub_1458f64f0(void *a1, void *a2, void *a3, uint8_t a4)
     v7 = a2 + 16;
     *(v256_u *)v7 = v6;
     *(uint128_t *)v7 = v1;
-    v8 = *(uint128_t *)(a1 + 48);
-    *(uint128_t *)(a2 + 48) = v8;
-    return v8;
+    *(uint128_t *)(a2 + 48) = *(uint128_t *)(a1 + 48);
+    return;
 }

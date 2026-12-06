@@ -8,13 +8,13 @@ void sub_141944cd0(struct s_141944ce0_0 *a1, void *a2)
     sub_141944ce0(a1, a2, a2 + 4); return;
 }
 
-void *sub_141944ce0(struct s_141944ce0_0 *a1, void *a2, void *a3)
+void sub_141944ce0(struct s_141944ce0_0 *a1, void *a2, void *a3)
 {
     uint64_t v1;
     void *v2, *v3, *v4, *v5;
 
     if (a2 == a3) {
-        return a2;
+        return;
     }
     v1 = (int32_t)a1->f0x20_32;
     v2 = (void *)a1 + (v1 << 2);
@@ -30,5 +30,5 @@ void *sub_141944ce0(struct s_141944ce0_0 *a1, void *a2, void *a3)
         v1 = a1->f0x20_32;
     }
     a1->f0x20_32 = (uint32_t)v1 - (uint32_t)(((uint64_t)a3 - (uint64_t)a2) >> 2);
-    return a2;
+    return;
 }

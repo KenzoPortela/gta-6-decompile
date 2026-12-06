@@ -8,23 +8,24 @@
 #include "unsorted/143324d50.h"
 #include "unsorted/145458010.h"
 
-void sub_143324ce0(struct s_143324ce0_0 *a1, struct s_143324ce0_1 *a2, uint64_t a3)
+uint64_t sub_143324ce0(struct s_143324ce0_0 *a1, struct s_143324ce0_1 *a2, uint64_t a3)
 {
-    uint64_t v1, v3;
-    struct s_145458010_0 *v2;
+    uint64_t v1, v2, v4;
+    struct s_145458010_0 *v3;
     uint8_t local_28[12];
     uint8_t local_18[12];
 
     *(uint32_u *)&local_28[8] = a2->f0x8_32;
     *(uint64_u *)local_28 = a2->f0x0_64;
-    if ((uint8_t)sub_143324d50(a1->f0x0_64, local_28, (a3 & 0xffffffffffffff00) | a1->f0x8_8, a1->f0x10_64) != 0) {
+    v1 = sub_143324d50(a1->f0x0_64, local_28, (a3 & 0xffffffffffffff00) | a1->f0x8_8, a1->f0x10_64);
+    if ((uint8_t)v1 != 0) {
         *(uint8_t *)a1->f0x18_64 = 1;
-        v1 = *(uint64_u *)local_28;
-        v2 = *(ptr_u *)&g_1492e0470;
-        v3 = (uint64_t)a1->f0x8_8 | 0x100000000;
+        v2 = *(uint64_u *)local_28;
+        v3 = *(ptr_u *)&g_1492e0470;
+        v4 = (uint64_t)a1->f0x8_8 | 0x100000000;
         *(uint32_u *)&local_18[8] = *(uint32_u *)&local_28[8];
-        *(uint64_u *)local_18 = v1;
-        sub_145458010(v2, local_18, 1, v3);
+        *(uint64_u *)local_18 = v2;
+        v1 = sub_145458010(v3, local_18, 1, v4);
     }
-    return;
+    return v1;
 }

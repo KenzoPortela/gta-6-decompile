@@ -21,7 +21,7 @@ _Static_assert(sizeof(struct class_146315e20_vtbl) == 72, "");
     uint32_t f0x8_32;
 struct class_146315e20 { union { struct class_146315e20_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146315e20 
 #ifdef __cplusplus
-void vf8(struct s_1402a41a0_32 *a2);
+int32_t vf8(struct s_1402a41a0_32 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146315e20) == 12, "");

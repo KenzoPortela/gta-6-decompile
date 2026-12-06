@@ -8,7 +8,7 @@
 #include "unsorted/14041ba60.h"
 #include "unsorted/1456bdcf0.h"
 
-void sub_142405b50(struct class_1461dd150 *a1, struct s_142405b50_1 *a2)
+uint64_t sub_142405b50(struct class_1461dd150 *a1, struct s_142405b50_1 *a2)
 {
     struct s_142405b50_32 *v1;
     uint32_t v2, v3, v5;
@@ -16,8 +16,9 @@ void sub_142405b50(struct class_1461dd150 *a1, struct s_142405b50_1 *a2)
     uint64_t v6;
     void *v7, *v8;
 
-    if ((uint8_t)VCALL(a2, 1)(a2)   == 0) {
-        return;
+    v1 = (struct s_142405b50_32 *)VCALL(a2, 1)(a2);
+    if ((uint8_t)(uint64_t)v1 == 0) {
+        return (uint64_t)v1;
     }
     v1 = (struct s_142405b50_32 *)sub_1456bdcf0(1);
     if (v1 != NULL) {
@@ -32,12 +33,13 @@ void sub_142405b50(struct class_1461dd150 *a1, struct s_142405b50_1 *a2)
             v6 = a1->f0x30_16;
         }
         v7 = (void *)a1->f0x28_64;
+        v1 = (struct s_142405b50_32 *)(uint64_t)((uint32_t)(uint16_t)v6 << 4);
         a1->f0x30_16 = v6 + 1;
-        v8 = v7 + ((uint32_t)(uint16_t)v6 << 4);
+        v8 = v7 + (uint64_t)v1;
         *(uint32_u *)v8 = v2;
         *(uint32_u *)(v8 + 4) = v3;
         *(uint32_u *)(v8 + 8) = v5;
         *(uint8_t *)(v8 + 12) = 1;
     }
-    return;
+    return (uint64_t)v1;
 }

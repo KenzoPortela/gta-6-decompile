@@ -59,7 +59,8 @@ int32_t sub_14472ea20(struct class_146670a50 *a1)
         if (v11 == 0x1ffff) goto continue_b17;
         v12 = v11 & 0x1ffff;
         v13 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v12 << 2));
-        if ((~v13 & v6->f0x30_32) != 0 || (v13 & 0x7fe0000) != (v11 & 0xfffe0000)) goto continue_b17;
+        if ((~v13 & v6->f0x30_32) != 0) goto continue_b17;
+        if ((v13 & 0x7fe0000) != (v11 & 0xfffe0000)) goto continue_b17;
         v14 = (void *)v6->f0x0_64;
         if (v14 == NULL) goto continue_b17;
         v15 = v14 + v12 * v6->f0x8_32;

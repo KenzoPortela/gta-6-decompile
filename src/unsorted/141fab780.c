@@ -6,24 +6,28 @@
 #include "unsorted/140591410.h"
 #include "unsorted/141ac87d0.h"
 
-void sub_141fab780(struct s_141fab780_0 *a1, struct s_141fab780_1 *a2)
+uint64_t sub_141fab780(struct s_141fab780_0 *a1, struct s_141fab780_1 *a2)
 {
     struct s_141fab780_32 *v1;
+    void *v2;
     uint8_t local_20[4];
     uint8_t local_1c[4];
 
     v1 = (struct s_141fab780_32 *)a1->f0x0_64;
     sub_140591110(a2, a1->f0x8_64);
-    if (*(uint8_t *)a1->f0x10_64 != 1) {
-        return;
+    v2 = (void *)a1->f0x10_64;
+    if (*(uint8_t *)v2 != 1) {
+        return (uint64_t)v2;
     }
     if (v1->f0x30_64 == 0) {
         sub_141ac87d0(local_20);
-        if ((uint8_t)VCALL(a2, 3)(a2, local_20)   == 0) {
+        v2 = (void *)VCALL(a2, 3)(a2, local_20);
+        if ((uint8_t)(uint64_t)v2 == 0) {
             sub_141ac87d0(local_1c);
             a2 = (struct s_141fab780_1 *)sub_140593f40(a2, local_1c);
+            v2 = (void *)a2;
         }
         v1->f0x30_64 = (uint64_t)a2;
     }
-    return;
+    return (uint64_t)v2;
 }

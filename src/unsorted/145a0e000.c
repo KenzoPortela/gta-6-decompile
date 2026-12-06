@@ -26,9 +26,9 @@ struct s_145a0e000_0 *sub_145a0e000(struct s_145a0e000_0 *a1, struct s_145a0e000
 void sub_145a0e050(struct s_145a0e050_0 *a1, struct s_145a0e050_1 *a2)
 {
     uint16_t v1, v2, v4;
-    uint64_t v3, v6;
-    void *v5, *v7, *v9;
-    v256_t v8;
+    uint64_t v3, v6, v7;
+    void *v5, *v8, *v10;
+    v256_t v9;
 
     v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
@@ -50,15 +50,16 @@ void sub_145a0e050(struct s_145a0e050_0 *a1, struct s_145a0e050_1 *a2)
         return;
     }
     v5 = (void *)a2->f0x0_64;
-    v6 = 0;
+    v6 = (uint64_t)((uint32_t)v4 << 4) * 3;
+    v7 = 0;
     for (;;) {
-        v7 = v5 + v6;
-        v8 = *(v256_u *)v7;
-        v9 = (void *)(v3 + v6);
-        *(v256_u *)(v9 + 16) = *(v256_u *)(v7 + 16);
-        *(v256_u *)v9 = v8;
-        v6 = v6 + 48;
-        if ((uint64_t)((uint32_t)v4 << 4) * 3 == v6) {
+        v8 = v5 + v7;
+        v9 = *(v256_u *)v8;
+        v10 = (void *)(v3 + v7);
+        *(v256_u *)(v10 + 16) = *(v256_u *)(v8 + 16);
+        *(v256_u *)v10 = v9;
+        v7 = v7 + 48;
+        if (v6 == v7) {
             return;
         }
     }

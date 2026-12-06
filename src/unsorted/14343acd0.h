@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_14343acd0_32 s_1400016d0_33
 #define s_14343ad10_32 s_1400016d0_33
-#define s_14343ad10_33 s_1403c9470_0
+#define s_14343ad10_33 s_1401bd0b0_0
 
 #define FD_SLOTS_class_14640a8f0 \
     fn_t vf0_deleting_dtor; \

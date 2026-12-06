@@ -15,7 +15,7 @@ struct s_1400016d0_33;
 extern uint32_t g_1499aa158;
 extern uint32_t g_1499aa15c;
 
-uint64_t sub_1440e7f30(uint32_t a1, void *a2, struct s_1440e7f30_2 *a3);
+void sub_1440e7f30(uint32_t a1, void *a2, struct s_1440e7f30_2 *a3);
 
 #ifdef __cplusplus
 }

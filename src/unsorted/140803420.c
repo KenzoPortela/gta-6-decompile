@@ -10,9 +10,9 @@
 #include "unsorted/145434fb0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140803420(struct s_140803430_0 *a1)
+int32_t sub_140803420(struct s_140803430_0 *a1)
 {
-    sub_140803430(a1); return;
+    return sub_140803430(a1);
 }
 
 int32_t sub_140803430(struct s_140803430_0 *a1)
@@ -31,12 +31,12 @@ int32_t sub_140803430(struct s_140803430_0 *a1)
     if (v1 == NULL) {
         return v2;
     }
-    if (__builtin_expect(!!(*(int32_u *)&g_149251640 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)), 0)) {
+    if (*(int32_u *)&g_149251640 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
         sub_1455db8cc(&g_149251640);
         if (*(uint32_u *)&g_149251640 == -1) {
             v3 = sub_145434fb0(0x399bb9c4);
             v4 = v3 != 0 ? v3 + 16 : (uint64_t)&g_14aad4060;
-            if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
+            if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                 sub_1455db994();
             }
             if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
@@ -49,7 +49,7 @@ int32_t sub_140803430(struct s_140803430_0 *a1)
         }
     }
     if ((uint8_t)sub_144e8f2f0(a1, &g_149251620) == 0) {
-        if ((uint8_t)VCALL(v1, 16)(v1, &g_149251620)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 16))(v1, &g_149251620)   == 0) {
             return v2;
         }
     }

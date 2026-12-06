@@ -3,7 +3,7 @@
 #include "unsorted/141d90bb0.h"
 #include "unsorted/140014c60.h"
 
-void sub_141d90bb0(struct s_141d90bb0_0 *a1, void *a2)
+void *sub_141d90bb0(struct s_141d90bb0_0 *a1, void *a2)
 {
     uint32_t v1, v2, v4, v7, v8, v9, v11, v13, v14;
     uint64_t v3, v5, v12;
@@ -75,5 +75,5 @@ L_b14:
     a1->f0x8_32 = v13;
     a1->f0xc_32 = v5;
     a1->f0x10_8 = v10;
-    return;
+    return (void *)v3;
 }

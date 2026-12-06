@@ -7,8 +7,8 @@
 
 void sub_141cd3c80(struct s_141cd3c80_0 *a1, uint32_t a2, uint32_t a3)
 {
-    void *v1, *v5, *v6, *v8, *v9, *v12;
-    uint64_t v2, v3, v4, v7, v10, v11, v13, v15, v16;
+    void *v1, *v5, *v6, *v8, *v9, *v12, *v16;
+    uint64_t v2, v3, v4, v7, v10, v11, v13, v15, v17, v18;
     uint16_t v14;
     uint64_t local_58;
     uint64_t local_50;
@@ -56,14 +56,16 @@ void sub_141cd3c80(struct s_141cd3c80_0 *a1, uint32_t a2, uint32_t a3)
     }
     v14 = a1->f0xa_16;
     if (v14 != 0) {
-        v15 = 0;
+        v15 = (uint64_t)v14 * 104;
+        v16 = v1 + 15;
+        v17 = 0;
         for (;;) {
-            v16 = *(uint64_u *)(v1 + v15 + 96);
-            if (v16 != 0) {
-                ((fn_t)v16)(((uint64_t)v1 + 15 + v15) & 0xfffffffffffffff0);
+            v18 = *(uint64_u *)(v1 + v17 + 96);
+            if (v18 != 0) {
+                ((fn_t)v18)(((uint64_t)v16 + v17) & 0xfffffffffffffff0);
             }
-            v15 = v15 + 104;
-            if ((uint64_t)v14 * 104 == v15) break;
+            v17 = v17 + 104;
+            if (v15 == v17) break;
         }
     }
     sub_145507240(v1);

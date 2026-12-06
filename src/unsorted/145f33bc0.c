@@ -9,38 +9,40 @@
 
 void sub_145f33bc0(struct s_145f33bc0_0 *a1)
 {
-    uint32_t v1, v3;
-    struct s_145f33bc0_32 *v2;
-    uint64_t v4, v7;
-    void *v5, *v6;
+    uint32_t v1, v4;
+    uint64_t v2, v5, v6, v9;
+    struct s_145f33bc0_32 *v3;
+    void *v7, *v8;
 
     sub_141722ae0(a1);
     v1 = a1->f0xc4_32;
     if (v1 != 0) {
-        v2 = (void *)a1 + 208;
+        v2 = (uint64_t)a1 + (uint64_t)v1 * 224 + 208;
+        v3 = (void *)a1 + 208;
         do {
-            sub_141722ae0(v2);
-            *(uint128_t *)((void *)v2 + 192) = 0;
-            v2->f0xd0_64 = 0x1ffff;
-            v2->f0xd8_32 = 0xffffffff;
-            v2 = (void *)v2 + 224;
-        } while ((uint64_t)v2 != (uint64_t)a1 + (uint64_t)v1 * 224 + 208);
-        v3 = a1->f0xc4_32;
-        if (v3 != 0) {
-            v4 = 0;
+            sub_141722ae0(v3);
+            *(uint128_t *)((void *)v3 + 192) = 0;
+            v3->f0xd0_64 = 0x1ffff;
+            v3->f0xd8_32 = 0xffffffff;
+            v3 = (void *)v3 + 224;
+        } while ((uint64_t)v3 != v2);
+        v4 = a1->f0xc4_32;
+        if (v4 != 0) {
+            v5 = (uint64_t)v4 * 224;
+            v6 = 0;
             for (;;) {
-                v5 = (void *)a1 + v4;
-                *(uint32_u *)(v5 + 316) = 0;
-                v6 = v5 + 320;
-                v7 = *(uint64_u *)v6;
-                if (v7 != 0) {
-                    sub_144d9c130(v7);
+                v7 = (void *)a1 + v6;
+                *(uint32_u *)(v7 + 316) = 0;
+                v8 = v7 + 320;
+                v9 = *(uint64_u *)v8;
+                if (v9 != 0) {
+                    sub_144d9c130(v9);
                 }
-                *(uint32_u *)(v5 + 312) = 0;
-                *(uint64_u *)v6 = 0;
-                sub_145224170(*(uint64_u *)(v5 + 296));
-                v4 = v4 + 224;
-                if ((uint64_t)v3 * 224 == v4) break;
+                *(uint32_u *)(v7 + 312) = 0;
+                *(uint64_u *)v8 = 0;
+                sub_145224170(*(uint64_u *)(v7 + 296));
+                v6 = v6 + 224;
+                if (v5 == v6) break;
             }
         }
     }

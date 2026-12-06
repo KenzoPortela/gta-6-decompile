@@ -45,7 +45,9 @@ int32_t vf1(struct s_1401af390_1 *a2, struct s_142e57ef0_2 *a3, struct s_1400603
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14638b5a0) == 112, "");
 
-void sub_142e57ec0(void);
+struct class_14638b5a0;
+
+struct class_14638b5a0 *sub_142e57ec0(void);
 
 #ifdef __cplusplus
 }

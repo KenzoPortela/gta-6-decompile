@@ -15,11 +15,11 @@ void class_146706290::sub_1457f5a60()
     uint64_t local_20;
 
     if (this->f0xb8_8 == 1) {
-        sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), &local_20);
+        sub_1453588a0(this->f0x48_64, &local_20);
         v1 = (struct s_1457f5a60_32 *)local_20;
-        sub_14524c040(((struct s_1400716e0_0 *)(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40)));
-        this->sub_144c66b10(((struct class_1463cd830 *)(v1)));
-        sub_1452ec1a0(((struct s_1400716e0_0 *)(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40))); return;
+        sub_14524c040(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);
+        this->sub_144c66b10(v1);
+        sub_1452ec1a0(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40); return;
     }
     return;
 }

@@ -89,9 +89,8 @@ struct s_144ea6770_36;
 void sub_144ea6770(void *a1, struct s_144ea6770_1 *a2, uint64_t a3, struct s_144ea6770_3 *a4);
 void sub_144ea6f20(struct s_144ea6f20_0 *a1);
 struct s_144ea6f40_0 *sub_144ea6f40(struct s_144ea6f40_0 *a1);
-void class_146719690__dtor(struct class_146719690 *self);
 uint64_t sub_144ea6fe0(struct s_144ea6fe0_0 *a1, void *a2, void *a3, void *a4);
-int8_t sub_144ea7050(struct s_144ea7050_0 *a1);
+void sub_144ea7050(struct s_144ea7050_0 *a1);
 uint128_t sub_144ea70d0(struct s_144ea70d0_0 *a1);
 void sub_144ea7210(struct s_144ea7210_0 *a1, void *a2);
 

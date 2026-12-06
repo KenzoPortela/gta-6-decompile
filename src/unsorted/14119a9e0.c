@@ -11,7 +11,7 @@
 #include "unsorted/145171ec0.h"
 #include "unsorted/145171ef0.h"
 
-void sub_14119a9e0(struct s_14119a9e0_0 *a1)
+struct s_14119aa70_16 *sub_14119a9e0(struct s_14119a9e0_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_14119a9e0_32 *v2;
@@ -31,7 +31,7 @@ void sub_14119a9e0(struct s_14119a9e0_0 *a1)
     }
     v5 = (struct s_14119aa70_16 *)sub_14119aa70(v2->f0xa0_64);
     *(ptr_u *)a1->f0x8_64 = v5;
-    return;
+    return v5;
 }
 
 struct s_14119aa70_16 *sub_14119aa70(uint64_t a1)

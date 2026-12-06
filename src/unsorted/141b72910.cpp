@@ -7,9 +7,9 @@
 struct class_146380130 *class_146380130::ctor()
 {
     ((struct class_146380100 *)((struct class_146380100 *)this))->ctor();
-    this->vt = ((struct class_146380130_vtbl *)((void *)&g_146380130));
-    *(v256_u *)(((char *)((void *)this)) + 56) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 24) = v256(0, 0, 0, 0);
+    this->vt = (void *)&g_146380130;
+    *(v256_u *)((void *)this + 56) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 24) = v256(0, 0, 0, 0);
     this->f0x58_16 = 1;
     this->f0x5a_8 = 0;
     this->f0x3c_32 = 0xcf1e51de;

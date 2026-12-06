@@ -43,6 +43,8 @@ void *sub_140c66920(struct s_140c66920_0 *a1, uint32_t a2)
 
 void sub_140c669b0(struct s_140c669b0_0 *a1)
 {
-    a1->f0x34_32 = a1->f0x34_32 + 1;
+    uint32_t v1;
+
+    v1 = atomic_add32((uint64_t)&a1->f0x34_32, 1);
     return;
 }

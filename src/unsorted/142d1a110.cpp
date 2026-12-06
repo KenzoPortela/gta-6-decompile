@@ -39,14 +39,14 @@ int8_t class_146370990::vf7(void *a2, void *a3, struct s_142d1a110_3 *a4)
     v5 = *(ptr_u *)v4;
     if (v5 == NULL) {
         v6 = (void *)(v3 + 16);
-        v7 = ((struct s_14001a900_38 *)(*(ptr_u *)v6));
+        v7 = *(ptr_u *)v6;
         if (v7 != NULL) {
             v8 = (void *)v7->f0x18_64;
             if (v8 != NULL) {
                 VCALL(v8, 4)(v8, &local_58, a3, (uint32_t)v2);
                 if (*(uint8_t *)(v3 + 76) != 1 || *(uint32_u *)(v3 + 68) != 0) {
                     v9 = *(ptr_u *)(*(uint64_u *)v6 + 24);
-                    VCALL(v9, 17)(v9, &local_38, ((char *)((void *)this)) + 56, 0);
+                    VCALL(v9, 17)(v9, &local_38, (void *)this + 56, 0);
                     local_58 = local_38;
                 }
             }
@@ -55,7 +55,7 @@ int8_t class_146370990::vf7(void *a2, void *a3, struct s_142d1a110_3 *a4)
         VCALL(v5, 14)(v5, &local_58, a3, (uint32_t)v2);
         if (*(uint8_t *)(v3 + 76) != 1 || *(uint32_u *)(v3 + 68) != 0) {
             v10 = *(ptr_u *)v4;
-            VCALL(v10, 24)(v10, &local_58, ((char *)((void *)this)) + 56);
+            VCALL(v10, 24)(v10, &local_58, (void *)this + 56);
         }
     }
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, local_58)) & 7) == 0) {
@@ -64,7 +64,7 @@ int8_t class_146370990::vf7(void *a2, void *a3, struct s_142d1a110_3 *a4)
     *(uint8_t *)a3 = *(uint8_t *)a3 | 6;
     local_48 = local_58;
     VCALL(a2, 6)(a2, &local_48);
-    v11 = (struct s_142d1a110_35 *)sub_141266510(((void *)(*(uint64_u *)v4)));
+    v11 = (struct s_142d1a110_35 *)sub_141266510(*(uint64_u *)v4);
     if (v11 == NULL) {
         v12 = (void *)(v3 + 68);
         *(uint32_u *)v12 = *(uint32_u *)v12 + 1;

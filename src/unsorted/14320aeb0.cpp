@@ -46,7 +46,7 @@ void sub_14320aeb0(struct s_14320aeb0_0 *a1, struct s_14320aeb0_1 *a2, float a3,
     if (a4 >= 0.9f) {
         v1 = sub_144e6ea40(a1->f0x9c_32);
         if (v1 != 0) {
-            if (5.0f > as_f32((uint32_t)sub_1401ff510(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v1))))), 0x3fd5e9a))) {
+            if (5.0f > as_f32((uint32_t)sub_1401ff510(sub_144e6e9f0(v1), 0x3fd5e9a))) {
                 return;
             }
         }
@@ -56,7 +56,7 @@ void sub_14320aeb0(struct s_14320aeb0_0 *a1, struct s_14320aeb0_1 *a2, float a3,
     if (v3 == NULL) {
         return;
     }
-    if ((uint8_t)sub_144ead4e0(v3->f0x8_64, ((void *)(v3->f0x28_64))) != 0 || (v3->f0x4ac_8 & 0xf) == 0) {
+    if ((uint8_t)sub_144ead4e0(v3->f0x8_64, v3->f0x28_64) != 0 || (v3->f0x4ac_8 & 0xf) == 0) {
         return;
     }
     if ((uint8_t)sub_144ead9e0(*(uint32_u *)(a1->f0x20_64 + 612)) == 0) {
@@ -78,7 +78,7 @@ void sub_14320aeb0(struct s_14320aeb0_0 *a1, struct s_14320aeb0_1 *a2, float a3,
         sub_1455db8cc(&g_14ab767b8);
         if (*(uint32_u *)&g_14ab767b8 == -1) {
             *(uint64_u *)&g_14ab767a0 = 0;
-            sub_1450e1440(((struct s_1408f7fa0_0 *)(&g_14ab767a8)), 0);
+            sub_1450e1440(&g_14ab767a8, 0);
             sub_1455db934(&g_14ab767b8);
         }
     }
@@ -91,8 +91,8 @@ void sub_14320aeb0(struct s_14320aeb0_0 *a1, struct s_14320aeb0_1 *a2, float a3,
     *(uint8_t *)&local_58[28] = 0;
     *(uint64_u *)&local_58[16] = 0xffffffff00000000;
     *(uint32_u *)&local_58[56] = 0;
-    sub_1451eda70(((struct s_1403315c0_1 *)(local_58)));
-    if ((uint8_t)sub_140332520(a1, ((struct s_1403315c0_1 *)(local_58))) == 0) {
+    sub_1451eda70(local_58);
+    if ((uint8_t)sub_140332520(a1, local_58) == 0) {
         return;
     }
     if ((uint8_t)sub_14506d5a0(a1->f0x9c_32) != 0) {
@@ -102,7 +102,7 @@ void sub_14320aeb0(struct s_14320aeb0_0 *a1, struct s_14320aeb0_1 *a2, float a3,
             v6->vt->vf0(v6, 1);
         } else {
             ((struct class_146209880 *)((struct class_146209880 *)v7))->ctor();
-            v7->vt = ((struct class_146714550_vtbl *)((void *)&g_146714550));
+            v7->vt = (void *)&g_146714550;
             v7->f0x10_32 = 344;
             v7->f0xa0_16 = 0;
             v7->f0xa8_64 = (uint64_t)v6;

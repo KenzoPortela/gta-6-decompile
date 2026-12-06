@@ -14,7 +14,7 @@ int32_t sub_145a4ebf0(void *a1)
 
     v1 = VCALL(a1, 4)(a1);
     *(uint32_u *)local_1c = 0;
-    if ((int32_t)VCALL(a1, 10)(a1, local_1c, 4)   < 1) {
+    if (((int32_t (*)(FD_ANYARGS))VCALL(a1, 10))(a1, local_1c, 4)   < 1) {
         v2 = 1;
     } else {
         v3 = *(uint8_t *)local_1c;
@@ -55,7 +55,7 @@ int32_t sub_145a4ebf0(void *a1)
                         goto L_b3;
                     }
                     VCALL(a1, 14)(a1, 44, 0);
-                    if ((uint32_t)VCALL(a1, 10)(a1, local_1c, 3)   != 3) {
+                    if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 10))(a1, local_1c, 3)   != 3) {
                         v2 = 1;
                         goto L_b3;
                     }

@@ -86,7 +86,7 @@ extern uint8_t g_148fc0180[];
 extern uint8_t g_148fc0190[];
 
 int32_t sub_144f3f640(struct s_144f3f640_0 *a1);
-void sub_144f3f7b0(struct class_1465006b0 *a1, uint64_t a2);
+void sub_144f3f7b0(struct class_1465006b0 *a1);
 int32_t class_146500cd0__vf6(void);
 void class_1465009c0__vf3(struct class_1465009c0 *self);
 void *sub_144f3f960(uint32_t a1, void *a2, uint8_t a3);

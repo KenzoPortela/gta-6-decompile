@@ -14,7 +14,7 @@ struct class_1463d5a10 *class_1463d5a10::vf0(uint32_t a2)
 
     this->ctor();
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1480114b8));
+        v1 = *(ptr_u *)&g_1480114b8;
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -25,6 +25,6 @@ struct class_1463d5a10 *class_1463d5a10::vf0(uint32_t a2)
 
 void class_1463d5a10::ctor()
 {
-    this->vt = ((struct class_1463d5a10_vtbl *)((void *)&g_1463d5a10));
-    sub_140215660(((struct s_140215660_0 *)(((char *)((void *)this)) + 16))); return;
+    this->vt = (void *)&g_1463d5a10;
+    sub_140215660((void *)this + 16); return;
 }

@@ -26,7 +26,7 @@ int8_t class_1466774f0::vf2(struct s_140004550_0 *a2)
     v2 = f32_fma(v1, a2->f0xc_f32, this->f0xe0_f32);
     v3 = (uint32_t)sub_144f39840(v1, this->f0xec_8, v2, this->f0xf0_32, this->f0xf4_32);
     if (v3 > -1) {
-        sub_1401d7270(((struct class_14668b7a0 *)(this)), (uint32_t)v3, a2);
+        sub_1401d7270(this, (uint32_t)v3, a2);
     } else {
         v4 = this->f0x18_32;
         v5 = (uint64_t)(uint32_t)v4 & 0x7fffffff;

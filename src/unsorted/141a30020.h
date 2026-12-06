@@ -10,7 +10,6 @@ extern "C" {
 #define s_141a30210_32 s_1400682f0_33
 #define s_141a302a0_0 s_140095400_0
 #define s_141a30310_1 s_1401d85a0_41
-#define s_140343780_0 s_140095400_0
 
 #define FD_SLOTS_class_1462f3380 \
     fn_t vf0; \
@@ -25,14 +24,14 @@ _Static_assert(sizeof(struct class_1462f3380_vtbl) == 16, "");
     uint64_t f0x18_64;
 struct class_1462f3380 { union { struct class_1462f3380_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462f3380 
 #ifdef __cplusplus
-void vf1(struct s_140095400_0 *a2, struct s_14006aff0_33 *a3);
+void vf1(struct s_140343780_0 *a2, struct s_14006aff0_33 *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462f3380) == 32, "");
 
 struct class_1462f3380;
-struct s_140095400_0;
-struct s_140095400_0;
+struct s_140343780_0;
+struct s_140343780_0;
 struct s_14006aff0_33;
 struct s_140343e30_32;
 struct s_140007b80_0;

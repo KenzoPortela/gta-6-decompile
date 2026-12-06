@@ -29,7 +29,7 @@ struct s_143bea6b0_0;
 
 int8_t sub_143bea560(uint32_t a1, uint32_t a2);
 void sub_143bea670(void *a1);
-uint128_t sub_143bea6a0(void *a1, void *a2);
+void sub_143bea6a0(void *a1, void *a2);
 int8_t sub_143bea6b0(struct s_143bea6b0_0 *a1);
 
 #ifdef __cplusplus

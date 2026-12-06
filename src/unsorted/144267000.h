@@ -7,7 +7,8 @@ extern "C" {
 #define s_144267000_33 s_1403930b0_47
 
 
-int8_t class_1465bad40__vf17(uint64_t a1, void *a2);
+struct class_1465bad40;
+
 
 #ifdef __cplusplus
 }

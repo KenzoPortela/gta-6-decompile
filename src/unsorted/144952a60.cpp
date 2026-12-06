@@ -6,7 +6,7 @@
 void class_146698800::vf4(struct class_146698800 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = ((struct class_146698800_vtbl *)((void *)&g_146698800));
+        a2->vt = (void *)&g_146698800;
         a2->f0x8_64 = this->f0x8_64;
         this->f0x8_64 = 0;
     }

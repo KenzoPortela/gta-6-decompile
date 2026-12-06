@@ -3,7 +3,7 @@
 #include "unsorted/1436290a0.h"
 #include "unsorted/144e71130.h"
 
-uint128_t sub_1436290a0(struct s_1436290a0_0 *a1)
+void sub_1436290a0(struct s_1436290a0_0 *a1)
 {
     void *v1, *v6, *v7, *v8;
     uint64_t v2, v3, v4, v9, v10, v11;
@@ -31,7 +31,7 @@ uint128_t sub_1436290a0(struct s_1436290a0_0 *a1)
     a1->f0x178_32 = 0xffffffff;
     *(v256_u *)((void *)a1 + 384) = v256(0, 0, 0, 0);
     if ((int32_t)a1->f0x140_32 < 1) {
-        return 0;
+        return;
     }
     v5 = 0;
     do {
@@ -40,10 +40,10 @@ uint128_t sub_1436290a0(struct s_1436290a0_0 *a1)
         *(uint16_u *)(v6 + 30) = 0;
         *(uint32_u *)(v6 + 32) = 0;
         v7 = *(ptr_u *)v6;
-        if (v7 == NULL) goto continue_1436291cf;
+        if (v7 == NULL) goto continue_b10;
         v8 = v6 + 28;
         memset(v7, 0, (uint32_t)*(uint16_u *)v8 << 6);
-        if (*(uint16_u *)v8 == 0) goto continue_1436291cf;
+        if (*(uint16_u *)v8 == 0) goto continue_b10;
         v9 = 0;
         v10 = 42;
         do {
@@ -54,12 +54,12 @@ uint128_t sub_1436290a0(struct s_1436290a0_0 *a1)
             *(uint16_u *)(v11 - 2) = 0xffff;
             v10 = v10 + 64;
         } while (v9 < *(uint16_u *)v8);
-    continue_1436291cf:
+    continue_b10:
         *(uint32_u *)(v6 + 40) = 0xffffffff;
         v5 = v5 + 1;
         *(v256_u *)(v6 + 48) = v256(0, 0, 0, 0);
     } while (v5 < (int32_t)a1->f0x140_32);
-    return 0;
+    return;
 }
 
 void sub_143629200(struct s_1436290a0_0 *a1)

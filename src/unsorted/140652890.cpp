@@ -10,12 +10,12 @@
 #include "unsorted/144ffe2e0.h"
 #include "unsorted/1451a3410.h"
 
-void class_14633dd20::vf4(struct s_1406947a0_33 *a2)
+uint64_t class_14633dd20::vf4(struct s_1406947a0_33 *a2)
 {
-    sub_1406528a0(a2, this); return;
+    return sub_1406528a0(a2, this);
 }
 
-void sub_1406528a0(struct s_144ffe2e0_0 *a1, struct class_14633dd20 *a2)
+uint64_t sub_1406528a0(struct s_144ffe2e0_0 *a1, struct class_14633dd20 *a2)
 {
     struct class_14633bb40 *v1;
 
@@ -24,7 +24,7 @@ void sub_1406528a0(struct s_144ffe2e0_0 *a1, struct class_14633dd20 *a2)
         v1 = (struct class_14633bb40 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 240, 16);
     }
     ((struct class_14633bb40 *)(v1))->ctor(a1, a2);
-    sub_144ffe2e0(a1, ((struct class_14633b830 *)(v1)), __noarg, __noarg); return;
+    return sub_144ffe2e0(a1, ((struct class_14633b830 *)(v1)), __noarg, __noarg);
 }
 
 struct class_14633bb40 *class_14633bb40::ctor(void *a2, struct class_14633dd20 *a3)

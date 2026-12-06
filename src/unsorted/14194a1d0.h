@@ -28,7 +28,6 @@ struct class_1463b5c60;
 uint64_t sub_14194ab30(struct s_14194ab40_0 *a1);
 uint64_t sub_14194ab40(struct s_14194ab40_0 *a1);
 void sub_14194ab90(struct s_14194ab90_0 *a1, uint64_t a2);
-void class_1463b44d8__dtor(struct class_1463b44d8 *self);
 void sub_14194ac90(uint64_t a1);
 
 #ifdef __cplusplus

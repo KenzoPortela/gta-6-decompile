@@ -10,9 +10,11 @@
 void sub_1458c9b20(struct s_14066b190_0 *a1, float a2)
 {
     float v1;
+    bool v2;
 
     v1 = *(float_u *)&g_1474f7570;
-    if (v1 == a2) {
+    v2 = f32_unordered(v1, a2);
+    if (!f32_lessgreater(v1, a2) && !v2) {
         (void)(sub_1458c9b60(a1) == 0);
     }
     return;

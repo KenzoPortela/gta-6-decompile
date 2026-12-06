@@ -1,18 +1,20 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143d16c20.h"
+#include "unsorted/14002e160.h"
 #include "unsorted/14038d530.h"
 #include "unsorted/1422e79e0.h"
 #include "unsorted/144e24ee0.h"
 #include "unsorted/145237d80.h"
 
-void sub_143d16c20(struct s_143d16c20_0 *a1)
+uint64_t sub_143d16c20(struct s_143d16c20_0 *a1)
 {
     uint64_t r8;
     uint32_t v1;
-    void *v2, *v4, *v6;
-    int16_t v3;
-    uint64_t v5, v15;
+    void *v2, *v6;
+    struct s_143d16c20_33 *v3;
+    int16_t v4;
+    uint64_t v5;
     uint8_t v7, v8, v9, v10, v11, v12, v13;
     struct s_143d16c20_34 *v14;
 
@@ -22,16 +24,17 @@ void sub_143d16c20(struct s_143d16c20_0 *a1)
         r8 = __clobbered_r8;
     }
     v2 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
-    v3 = *(uint16_u *)(*(uint64_u *)*(uint64_u *)(*(uint64_u *)(v2 + 32) + 248) + 2);
-    if (v3 == -1) {
-        return;
+    v3 = *(ptr_u *)*(uint64_u *)(*(uint64_u *)(v2 + 32) + 248);
+    v4 = v3->f0x2_16;
+    if (v4 == -1) {
+        return (uint64_t)v3;
     }
-    v4 = (void *)a1->f0x30_64;
-    if (v4 == NULL) {
-        return;
+    v3 = (struct s_143d16c20_33 *)a1->f0x30_64;
+    if (v3 == NULL) {
+        return (uint64_t)v3;
     }
     v5 = (uint64_t)((uint32_t)*(uint8_t *)&g_14ab83d80 << 1) * 3;
-    v6 = v4 + v5;
+    v6 = (void *)v3 + v5;
     v7 = *(uint8_t *)(v6 + 24);
     if (v7 != 30) {
         v8 = v7;
@@ -54,7 +57,7 @@ void sub_143d16c20(struct s_143d16c20_0 *a1)
                     } else {
                         v13 = *(uint8_t *)(v6 + 29);
                         if (v13 == 30) {
-                            return;
+                            return (uint64_t)v3;
                         }
                         v8 = v13;
                     }
@@ -62,13 +65,13 @@ void sub_143d16c20(struct s_143d16c20_0 *a1)
             }
         }
     }
-    v14 = *(ptr_u *)(v4 + ((uint64_t)v8 << 3) + 160);
+    v14 = *(ptr_u *)((void *)v3 + ((uint64_t)v8 << 3) + 160);
     if (v14 != NULL) {
-        v15 = sub_144e258f0(v2);
-        if (v15 != 0) {
-            v14->f0x100_64 = v15;
-            v14->f0x108_32 = v3;
+        v3 = (struct s_143d16c20_33 *)sub_144e258f0(v2);
+        if (v3 != NULL) {
+            v14->f0x100_64 = (uint64_t)v3;
+            v14->f0x108_32 = v4;
         }
     }
-    return;
+    return (uint64_t)v3;
 }

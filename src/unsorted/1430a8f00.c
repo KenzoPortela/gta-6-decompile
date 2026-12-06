@@ -11,11 +11,11 @@ int32_t sub_1430a8f00(uint128_t a1, uint32_t a2)
 {
     uint64_t rsi;
     struct s_1430a8f00_32 *v1;
-    float v2, v9;
-    uint128_t v3, v4, v8;
+    float v2, v10;
+    uint128_t v3, v4, v9;
     uint8_t v5;
     struct s_1430a8f00_33 *v6;
-    uint32_t v7;
+    uint32_t v7, v8;
     uint128_t local_48;
 
     v1 = (struct s_1430a8f00_32 *)sub_144d9f7c0(a2);
@@ -32,12 +32,13 @@ int32_t sub_1430a8f00(uint128_t a1, uint32_t a2)
     }
     v6 = (struct s_1430a8f00_33 *)sub_145033e90(v1);
     v7 = v6->f0x10_32;
+    v8 = (rsi & 0xffffffffffffff00) | 1;
     local_48 = *(uint128_t *)v6;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_48, v7, 1,   &v8);
+    sub_144edcc50(&local_48, v7, 1,   &v9);
     if (v5 != 0) {
-        v9 = as_f32((uint32_t)a1) - as_f32((uint32_t)v8);
-        if (f32_max_x86(as_f32((uint32_t)(insert128(a1, as_u32(v9), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v9) > 0.17453292f) {
-            return (rsi & 0xffffffffffffff00) | 1;
+        v10 = as_f32((uint32_t)a1) - as_f32((uint32_t)v9);
+        if (f32_max_x86(as_f32((uint32_t)(insert128(a1, as_u32(v10), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000))), v10) > 0.17453292f) {
+            return v8;
         }
     }
     return 0;

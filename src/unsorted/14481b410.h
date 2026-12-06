@@ -80,13 +80,13 @@ extern const uint8_t g_146680128[];
 extern uint8_t g_149e4fda8[];
 
 uint64_t class_1466800a0__vf1(void);
-uint64_t sub_14481cd40(struct s_14481ce30_0 *a1, struct s_14481cd40_1 *a2, struct s_14481cd40_2 *a3, struct s_14481cd40_3 *a4, uint64_t a5);
+void sub_14481cd40(struct s_14481ce30_0 *a1, struct s_14481cd40_1 *a2, struct s_14481cd40_2 *a3, struct s_14481cd40_3 *a4, uint64_t a5);
 void sub_14481cdd0(void *a1, void *a2, void *a3, void *a4);
-void sub_14481ce20(float a1, void *a2, void *a3);
+int32_t sub_14481ce20(float a1, void *a2, void *a3);
 float sub_14481ce30(struct s_14481ce30_0 *a1, struct s_14481ce30_1 *a2, void *a3);
 uint128_t sub_14481ceb0(struct s_14481ceb0_0 *a1, void *a2, uint32_t a3, void *a4, uint64_t a5, uint64_t a6);
 __regs_t sub_14481d090(struct s_14481d090_0 *a1, void *a2, uint32_t a3, void *a4);
-void sub_14481d170(void *a1, void *a2);
+int32_t sub_14481d170(void *a1, void *a2);
 float sub_14481d1c0(struct s_14481d1c0_0 *a1, float a2, void *a3);
 
 #ifdef __cplusplus

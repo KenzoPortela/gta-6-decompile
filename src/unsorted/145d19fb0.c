@@ -3,37 +3,37 @@
 #include "unsorted/145d19fb0.h"
 #include "unsorted/1406d14d0.h"
 
-void sub_145d19fb0(void)
+uint64_t sub_145d19fb0(void)
 {
-    sub_1406d14d0(&g_146a5d790); return;
+    return sub_1406d14d0(&g_146a5d790);
 }
 
-void sub_145d19fc0(void)
+uint64_t sub_145d19fc0(void)
 {
-    sub_1406d14d0(&g_146a5d7b0); return;
+    return sub_1406d14d0(&g_146a5d7b0);
 }
 
-void sub_145d19fd0(void)
+uint64_t sub_145d19fd0(void)
 {
-    sub_1406d14d0(&g_146a5d7d0); return;
+    return sub_1406d14d0(&g_146a5d7d0);
 }
 
-void sub_145d19fe0(void)
+uint64_t sub_145d19fe0(void)
 {
-    sub_1406d14d0(&g_146a5d7f0); return;
+    return sub_1406d14d0(&g_146a5d7f0);
 }
 
-void sub_145d19ff0(void)
+uint64_t sub_145d19ff0(void)
 {
-    sub_1406d14d0(&g_146a5d810); return;
+    return sub_1406d14d0(&g_146a5d810);
 }
 
-void sub_145d1a000(void)
+uint64_t sub_145d1a000(void)
 {
-    sub_1406d14d0(&g_146a5d830); return;
+    return sub_1406d14d0(&g_146a5d830);
 }
 
-void sub_145d1a010(void)
+uint64_t sub_145d1a010(void)
 {
-    sub_1406d14d0(&g_146a5d850); return;
+    return sub_1406d14d0(&g_146a5d850);
 }

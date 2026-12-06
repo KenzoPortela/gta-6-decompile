@@ -15,16 +15,16 @@ int32_t sub_1445d0e30(struct s_1445d0e30_0 *a1, float a2, float a3, float a4)
 {
     uint64_t v1, v2, v4, v5, v6, v8, v9, v13, v14, v21, v22, v23, v29, v36, v38, v39, v40;
     void *v3;
-    float v7, v15, v16, v17, v18, v27, v33;
+    float v7, v15, v16, v17, v18, v27, v33, v42;
     struct s_1445d0e30_32 *v10, *v12;
     uint128_t v11, v19, v20, v24, v25, v26, v28;
     struct s_1445d0e30_33 *v30;
-    int32_t v31, v35, v45;
+    int32_t v31, v35, v46;
     struct s_1445d0e30_34 *v32;
     bool v34;
     struct s_1445d0e30_35 *v37, *v41;
-    uint32_t v42, v43, v44, v46, v47, v49;
-    struct s_14503e5c0_0 *v48;
+    uint32_t v43, v44, v45, v47, v48, v50, v51;
+    struct s_14503e5c0_0 *v49;
     uint8_t local_1b8[320];
 
     v1 = (uint64_t)local_1b8 & 0xffffffffffffffe0;
@@ -140,25 +140,27 @@ int32_t sub_1445d0e30(struct s_1445d0e30_0 *a1, float a2, float a3, float a4)
     *(uint64_u *)(v1 + 176) = v36;
     sub_1402871a0(v4);
     v41 = *(ptr_u *)v4;
-    v42 = 0;
+    v42 = as_f32((uint32_t)v28) - v33;
     v43 = 0;
+    v44 = 0;
     while (v41 != NULL && (uint64_t)v41 < *(uint64_u *)v40) {
-        v44 = v41->f0x2_16;
-        v45 = ((v41->f0x6_8 & 0x40) == 0 ? v44 : -v44) + v42;
-        if ((float)v45 > as_f32((uint32_t)v28) - v33) break;
-        v43 = v43 + ((uint32_t)v41->f0x4_16 >> 12);
+        v45 = v41->f0x2_16;
+        v46 = ((v41->f0x6_8 & 0x40) == 0 ? v45 : -v45) + v43;
+        if ((float)v46 > v42) break;
+        v44 = v44 + ((uint32_t)v41->f0x4_16 >> 12);
         sub_140286fe0(v4);
         v41 = *(ptr_u *)v4;
-        v42 = v45;
+        v43 = v46;
     }
-    v46 = v32->f0x8_32;
-    v47 = v46 & 0xffffff;
-    v48 = *(ptr_u *)v39;
-    v49 = (int32_t)v32->f0x0_32 > -1 ? v46 : (v47 != 0xffffff ? v47 : 0xffffffff);
-    if (v48 != NULL) {
-        sub_14503e5c0(v48);
+    v47 = v32->f0x8_32;
+    v48 = v47 & 0xffffff;
+    v49 = *(ptr_u *)v39;
+    v50 = (int32_t)v32->f0x0_32 > -1 ? v47 : (v48 != 0xffffff ? v48 : 0xffffffff);
+    v51 = (uint32_t)v8 + v44;
+    if (v49 != NULL) {
+        sub_14503e5c0(v49);
     }
-    return (uint32_t)v8 + v43 + v49;
+    return v51 + v50;
 }
 
 void sub_1445d11d0(void *a1, struct s_1445d11d0_1 *a2, void *a3, struct s_1445d11d0_3 *a4)

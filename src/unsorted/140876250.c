@@ -12,6 +12,7 @@ int32_t sub_140876250(struct s_140876250_0 *a1)
 {
     struct s_140cc2840_0 *v1;
     struct s_140cc2840_2 *v2;
+    uint32_t v3;
     uint8_t local_18[13];
 
     v1 = (struct s_140cc2840_0 *)a1->f0x40_64;
@@ -37,6 +38,7 @@ int32_t sub_140876250(struct s_140876250_0 *a1)
             return 0;
         }
     }
+    v3 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
     sub_14260c950(1);
-    return ((uint64_t)a1 & 0xffffffffffffff00) | 1;
+    return v3;
 }

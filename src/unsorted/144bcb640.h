@@ -20,7 +20,7 @@ _Static_assert(sizeof(struct s_144bcb640_32) == 28, "");
 
 struct s_144bcb640_0;
 
-void sub_144bcb640(struct s_144bcb640_0 *a1);
+uint64_t sub_144bcb640(struct s_144bcb640_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -9,7 +9,7 @@ uint64_t sub_1400bcd80(struct s_1400bcd80_0 *a1)
     void *v3;
 
     v1 = a1->f0x44_32;
-    if (__builtin_expect(!!(v1 == 0), 0)) {
+    if (v1 == 0) {
         v2 = v1;
     } else {
         v3 = (void *)a1->f0x48_64;

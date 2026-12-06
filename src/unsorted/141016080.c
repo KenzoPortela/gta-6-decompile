@@ -5,13 +5,13 @@
 
 void sub_141016080(uint64_t a1, struct s_141016080_1 *a2, struct s_141016080_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
-    if (__builtin_expect(!!(a2->f0xb8_8 != 0), 0)) {
+    if (a2->f0xb8_8 != 0) {
         return;
     }
     sub_1410160b0(*(uint64_u *)(a3->f0x10_64 + 136)); return;
 }
 
-void sub_1410160b0(void *a1)
+uint64_t sub_1410160b0(void *a1)
 {
-    VCALL(a1, 48)(a1); return;
+    return VCALL(a1, 48)(a1);
 }

@@ -6,18 +6,19 @@
 #include "unsorted/144ecf830.h"
 #include "unsorted/14519f120.h"
 
-void class_14633ed90::vf1(struct s_140007b80_0 *a2)
+uint64_t class_14633ed90::vf1(struct s_140007b80_0 *a2)
 {
     void *v1;
-    uint64_t v2;
+    uint64_t v2, v3;
     uint8_t local_120[258];
 
     v1 = (void *)this->f0x10_64;
-    if ((this->f0x18_64 | (uint64_t)v1) == 0) {
-        return;
+    v2 = this->f0x18_64 | (uint64_t)v1;
+    if (v2 == 0) {
+        return v2;
     }
     if (this->f0x8_64 != 0) {
-        v2 = *(uint64_u *)&g_14ab56e38;
+        v3 = *(uint64_u *)&g_14ab56e38;
         *(uint16_u *)local_120 = 0;
         *(uint8_t *)&local_120[2] = 1;
         *(v256_u *)&local_120[8] = v256(0, 0, 0, 0);
@@ -30,17 +31,18 @@ void class_14633ed90::vf1(struct s_140007b80_0 *a2)
         *(v256_u *)&local_120[152] = v256(0, 0, 0, 0);
         *(v256_u *)&local_120[184] = v256(0, 0, 0, 0);
         *(v256_u *)&local_120[226] = v256(0, 0, 0, 0);
-        sub_144ed0120(local_120, 0, ((void *)(v2)));
-        sub_144ed0120(local_120, 1, ((void *)(a2->f0x8_64)));
-        sub_144ed0120(local_120, 2, ((void *)(a2->f0x0_64)));
-        if ((uint8_t)sub_14519fae0(((struct class_146600350 *)(this->f0x8_64)), ((struct s_1400704c0_1 *)(local_120))) != 0) {
+        sub_144ed0120(local_120, 0, v3);
+        sub_144ed0120(local_120, 1, a2->f0x8_64);
+        sub_144ed0120(local_120, 2, a2->f0x0_64);
+        v2 = sub_14519fae0(this->f0x8_64, local_120);
+        if ((uint8_t)v2 != 0) {
             v1 = (void *)this->f0x10_64;
         } else {
             v1 = (void *)this->f0x18_64;
         }
     }
     if (v1 != NULL) {
-        VCALL(v1, 1)(v1);
+        v2 = VCALL(v1, 1)(v1);
     }
-    return;
+    return v2;
 }

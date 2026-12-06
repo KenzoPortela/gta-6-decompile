@@ -11,7 +11,7 @@ void sub_1455a0700(void *a1, uint16_t a2, void *a3, struct s_1455a0700_3 *a4)
     void *v2, *v4, *v6, *v12;
     struct s_1455a0700_33 *v3;
     uint32_t v5, v11;
-    uint64_t v7, v8, v13, v14;
+    uint64_t v7, v8, v13, v14, v15;
     bool v9;
     struct s_1455a0700_34 *v10;
 
@@ -52,10 +52,11 @@ void sub_1455a0700(void *a1, uint16_t a2, void *a3, struct s_1455a0700_3 *a4)
             *(uint32_u *)(v12 + v14) = *(uint32_u *)(a3 + v14);
         }
     L_b10:
-        if (v7 == 1) break;
-        v6 = v6 + 16;
         a3 = a3 + 16;
-        v7 = v7 - 1;
+        v6 = v6 + 16;
+        v15 = v7 - 1;
+        if (v7 == 1) break;
+        v7 = v15;
     }
     return;
 }

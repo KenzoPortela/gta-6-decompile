@@ -48,7 +48,7 @@ int8_t class_146204560::vf11(struct s_14262b7f0_1 *a2, uint32_t a3)
     v256_t v4, v5;
 
     if (a3 < 144) {
-        sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146cb4b88)), 4, 1092, 0x5856e10);
+        sub_1457d1ec0(&g_146cb4b88, 4, 1092, 0x5856e10);
         __trap("bp");
     }
     v1 = a3;
@@ -57,23 +57,23 @@ int8_t class_146204560::vf11(struct s_14262b7f0_1 *a2, uint32_t a3)
         v3 = 1;
         if (a2 != NULL) {
             a2->f0x0_64 = (uint64_t)&g_1465b5ac0;
-            *(uint128_u *)(((char *)((void *)a2)) + 8) = *(uint128_u *)(((char *)((void *)this)) + 8);
+            *(uint128_u *)((void *)a2 + 8) = *(uint128_u *)((void *)this + 8);
             a2->f0x18_64 = this->f0x18_64;
             a2->f0x0_64 = (uint64_t)&g_146397430;
             a2->f0x20_64 = this->f0x20_64;
             a2->f0x0_64 = (uint64_t)&g_1463973c0;
-            *(uint128_t *)(((char *)((void *)a2)) + 48) = *(uint128_t *)(((char *)((void *)this)) + 48);
+            *(uint128_t *)((void *)a2 + 48) = *(uint128_t *)((void *)this + 48);
             a2->f0x0_64 = (uint64_t)&g_1462042c0;
-            v4 = *(v256_u *)(((char *)((void *)this)) + 64);
-            v5 = *(v256_u *)(((char *)((void *)this)) + 107);
-            *(v256_u *)(((char *)((void *)a2)) + 96) = *(v256_u *)(((char *)((void *)this)) + 96);
-            *(v256_u *)(((char *)((void *)a2)) + 64) = v4;
-            *(v256_u *)(((char *)((void *)a2)) + 107) = v5;
+            v4 = *(v256_u *)((void *)this + 64);
+            v5 = *(v256_u *)((void *)this + 107);
+            *(v256_u *)((void *)a2 + 96) = *(v256_u *)((void *)this + 96);
+            *(v256_u *)((void *)a2 + 64) = v4;
+            *(v256_u *)((void *)a2 + 107) = v5;
             a2->f0x0_64 = (uint64_t)&g_146204560;
         }
     } else {
         if (this->vt->vf7(this)   > v1) {
-            sub_1457d1ec0(((struct s_1400554e0_0 *)(&g_146cb4b88)), 4, 1092, 0x5856e10);
+            sub_1457d1ec0(&g_146cb4b88, 4, 1092, 0x5856e10);
             __trap("bp");
         }
         v3 = 0;

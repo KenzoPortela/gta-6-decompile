@@ -17,7 +17,7 @@ void sub_1416f8390(struct class_1463f1b30 *a1, void *a2)
     if ((uint8_t)v1 != 0) {
         v2 = v2 + 88;
     }
-    v3 = (uint32_t)((fn_t)*(uint64_u *)v2)(a2, v2);
+    v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)v2))(a2, v2);
     if (v3 != 0 && v3 <= 240) {
         v4 = (void *)a1 + ((uint64_t)(uint32_t)v3 << 4);
         v5 = *(uint32_u *)(v4 + 1268);

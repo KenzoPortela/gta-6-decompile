@@ -12,7 +12,7 @@
 void sub_143ba2820(void *a1)
 {
     uint16_t v1, v3, v5;
-    uint32_t v2, v10, v12, v14, v17, v18, v20, v22, v23, v24;
+    uint32_t v2, v10, v12, v14, v17, v18, v20, v22, v23, v24, v25;
     uint64_t v4, v8, v11, v15;
     void *v6, *v7, *v9, *v16, *v19, *v21;
     struct s_143ba2820_32 *v13;
@@ -86,17 +86,18 @@ void sub_143ba2820(void *a1)
         *(uint32_u *)(v21 + 432) = (uint32_t)sub_143768640(v21);
         v22 = v15 + 1;
         v23 = v14 > v22 ? v14 : v22;
+        v24 = v23 - 1;
         for (;;) {
-            if (v23 - 1 == (uint32_t)v15) {
+            if (v24 == (uint32_t)v15) {
                 v15 = v23;
                 break;
             }
-            v24 = (uint32_t)v15 + 1;
-            if ((~*(uint32_u *)(v13->f0x28_64 + ((uint64_t)(v24 & 0x1ffff) << 2)) & v13->f0x30_32) == 0) {
-                v15 = v24;
+            v25 = (uint32_t)v15 + 1;
+            if ((~*(uint32_u *)(v13->f0x28_64 + ((uint64_t)(v25 & 0x1ffff) << 2)) & v13->f0x30_32) == 0) {
+                v15 = v25;
                 break;
             }
-            v15 = v24;
+            v15 = v25;
         }
         if ((uint32_t)v15 == v14) {
             sub_143ba1600(local_68);

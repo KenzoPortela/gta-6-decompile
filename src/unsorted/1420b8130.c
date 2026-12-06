@@ -29,7 +29,7 @@ void sub_1420b8130(struct class_1465b6020 *a1, uint32_t a2)
     if (v2 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v2, 135)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 135))(v2)   == 0) {
         return;
     }
     if ((uint8_t)sub_140b79480(0) == 0) {

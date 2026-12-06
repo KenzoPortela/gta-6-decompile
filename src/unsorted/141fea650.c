@@ -21,7 +21,7 @@ int8_t sub_141fea650(struct class_146399310 *a1)
     if (v1 == NULL) {
         return 0;
     }
-    if ((uint8_t)a1->vt->vf17(a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf17)(a1)   != 0) {
         return 0;
     }
     v2 = (struct s_141fea650_33 *)sub_144efb270(v1->f0x9c_32);

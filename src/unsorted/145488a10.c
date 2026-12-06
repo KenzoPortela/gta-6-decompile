@@ -63,7 +63,7 @@ int32_t sub_145488a10(struct s_144f61c10_2 *a1, void *a2, uint16_t a3)
     if (v13 == NULL) {
         return (v12 & 0xffffffffffffff00) | ((uint8_t)v12 & 1);
     }
-    if ((uint8_t)VCALL(v13, 1)(v13, 0xa8d9022d)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 1))(v13, 0xa8d9022d)   == 0) {
         return (v12 & 0xffffffffffffff00) | ((uint8_t)v12 & 1);
     }
     v14 = v13->f0x120_8;

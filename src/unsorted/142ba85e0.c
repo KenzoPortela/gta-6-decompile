@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/142ba85e0.h"
 #include "unsorted/140003340.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140018d40.h"
 #include "unsorted/140080c20.h"
 #include "unsorted/14017ec10.h"
@@ -9,15 +10,17 @@
 #include "unsorted/1415d5f50.h"
 #include "unsorted/1422749d0.h"
 
-int32_t sub_142ba85e0(struct s_142ba8630_0 *a1, uint64_t a2, uint64_t a3)
+int32_t sub_142ba85e0(struct s_142ba8630_0 *a1, uint64_t a2)
 {
-    return sub_142ba8630(a1, a2, a3);
+    uint64_t r8;
+
+    return sub_142ba8630(a1, a2, r8);
 }
 
 int8_t sub_142ba85f0(struct s_142ba85f0_0 *a1, uint64_t a2, struct s_142ba85f0_2 *a3)
 {
-    uint32_t v1;
-    struct s_142ba85f0_32 *v2, *v3;
+    uint32_t v1, v3, v5;
+    struct s_142ba85f0_32 *v2, *v4;
 
     if (a1 != NULL) {
         v1 = a3->f0x4_32;
@@ -25,10 +28,10 @@ int8_t sub_142ba85f0(struct s_142ba85f0_0 *a1, uint64_t a2, struct s_142ba85f0_2
         a3->f0x4_32 = v1 + 1;
         if (v2 != NULL) {
             *(ptr_u *)((void *)v2 + ((uint64_t)v1 << 3)) = a1;
-            a1->f0x10_32 = a1->f0x10_32 + 1;
-            v3 = (struct s_142ba85f0_32 *)a1->f0x18_64;
-            if (v3 != NULL) {
-                v3->f0x10_32 = v3->f0x10_32 + 1;
+            v3 = atomic_add32((uint64_t)&a1->f0x10_32, 1);
+            v4 = (struct s_142ba85f0_32 *)a1->f0x18_64;
+            if (v4 != NULL) {
+                v5 = atomic_add32((uint64_t)&v4->f0x10_32, 1);
             }
         }
     }

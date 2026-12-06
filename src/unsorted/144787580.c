@@ -7,7 +7,7 @@
 #include "unsorted/144da2d90.h"
 #include "unsorted/144da2e30.h"
 
-void sub_144787580(struct s_144787580_0 *a1, uint32_t a2, struct s_144787580_2 *a3, uint32_t a4)
+uint64_t sub_144787580(struct s_144787580_0 *a1, uint32_t a2, struct s_144787580_2 *a3, uint32_t a4)
 {
     struct s_144787580_32 *v1;
     uint32_t v2, v3;
@@ -26,7 +26,8 @@ void sub_144787580(struct s_144787580_0 *a1, uint32_t a2, struct s_144787580_2 *
     if (v4 != 0) {
         v5 = ((a1->f0x10_64 + 0x651e95c4d06fbfb1) ^ v4) * 0x9ddfea08eb382d69;
         v6 = ((v5 >> 47) ^ (v4 ^ v5)) * 0x9ddfea08eb382d69;
-        a1->f0x10_64 = ((v6 >> 47) ^ v6) * 0x9ddfea08eb382d69;
+        v4 = ((v6 >> 47) ^ v6) * 0x9ddfea08eb382d69;
+        a1->f0x10_64 = v4;
     }
-    return;
+    return v4;
 }

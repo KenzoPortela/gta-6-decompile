@@ -26,7 +26,7 @@ void sub_142b865d0(struct s_142b865d0_0 *a1)
         if (v4 != NULL) {
             v4->f0x1608_64 = 123;
             sub_1404b6840(v4);
-            sub_144d9c130(v4);
+            sub_144d9c130(v4, 48);
         }
     }
     return;

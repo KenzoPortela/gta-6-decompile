@@ -5,15 +5,16 @@
 #include "unsorted/1413db550.h"
 #include "unsorted/14157ba40.h"
 
-void class_1465addd0::vf30()
+uint64_t class_1465addd0::vf30()
 {
     float v1, v4, v5;
     uint128_t v2, v3, v6, v7, v8;
     void *v9;
+    uint64_t v10;
     uint8_t local_88[102];
 
     ((struct class_146719da0 *)((struct class_146719da0 *)local_88))->ctor();
-    if ((uint8_t)this->vt->vf31(this, local_88)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf31)(this, local_88)   != 0) {
         if (*(uint8_t *)&local_88[101] == 1) {
             v1 = as_f32((uint32_t)as_u128(tanf(this->f0x120_f32 * 0.008726646f)));
             v2 = insert128(0x358637bd, (uint32_t)-(int32_t)(1e-6f < as_f32(as_u32(v1 + v1) & 0x7fffffff)), 0, 32) & insert128(0x41400000, as_u32(12.0f / v1), 0, 32);
@@ -40,7 +41,9 @@ void class_1465addd0::vf30()
     *(ptr_u *)&local_88[56] = (void *)&g_14671a010;
     v9 = *(ptr_u *)&local_88[64];
     if (v9 != NULL) {
-        VCALL(v9, 0)(v9, 1);
+        v10 = VCALL(v9, 0)(v9, 1);
+    } else {
+        v10 = (uint64_t)&g_146719da0;
     }
-    return;
+    return v10;
 }

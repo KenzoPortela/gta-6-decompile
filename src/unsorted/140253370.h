@@ -85,7 +85,7 @@ struct s_1400016d0_33;
 
 extern uint32_t g_14a4a0178;
 
-void class_146679e20__vf15(uint64_t a1, struct s_140253370_1 *a2, struct s_140253370_2 *a3, struct s_140253370_3 *a4, uint64_t a5);
+uint64_t class_146679e20__vf15(uint64_t a1, struct s_140253370_1 *a2, struct s_140253370_2 *a3, struct s_140253370_3 *a4, uint64_t a5);
 int8_t sub_1402537e0(struct s_1453b65a0_0 *a1);
 
 #ifdef __cplusplus

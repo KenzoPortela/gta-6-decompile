@@ -42,7 +42,7 @@ int8_t class_1466152f0::vf4(struct s_14004dc20_0 *a2)
         } else {
             v7 = *(uint32_u *)(g_146622528 + ((uint64_t)v6 << 2));
         }
-        sub_14002cac0(((struct s_14002cb00_35 *)(VCALL(v1, 82)(v1, v4))), ((struct s_14002cac0_1 *)(&local_18)), v7);
+        sub_14002cac0(VCALL(v1, 82)(v1, v4), &local_18, v7);
         return local_18;
     }
     return 0;

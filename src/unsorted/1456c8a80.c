@@ -249,7 +249,9 @@ int32_t sub_1456c8ec0(struct class_1465c83c0 *a1, void *a2)
                 }
                 v13 = *(uint32_u *)(v12 + v6);
                 v14 = *(uint32_u *)a2;
-                if (((uint8_t)v14 & 0x40) != 0 && (v13 & 0x40) == 0) goto continue_b25;
+                if (((uint8_t)v14 & 0x40) != 0) {
+                    if ((v13 & 0x40) == 0) goto continue_b25;
+                }
                 if ((~v14 & v13 & 0xffffff7f) != 0) goto continue_b25;
                 if ((uint32_t)v11 != v7) {
                     v15 = v7;

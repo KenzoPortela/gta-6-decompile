@@ -44,7 +44,7 @@ int8_t sub_143cea320(uint32_t a1, uint32_t a2, uint32_t a3, void *a4)
 
     v1 = (void *)sub_143cea280(a1, a2, a3);
     if (v1 != NULL) {
-        *(uint32_u *)a4 = (uint32_t)VCALL(v1, 4)(v1);
+        *(uint32_u *)a4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 4))(v1);
     }
     return v1 != NULL;
 }
@@ -82,7 +82,7 @@ int8_t sub_143cea3e0(uint32_t a1, uint32_t a2, uint32_t a3, void *a4)
 
     v1 = (void *)sub_143cea280(a1, a2, a3);
     if (v1 != NULL) {
-        *(uint32_u *)a4 = (uint32_t)VCALL(v1, 6)(v1);
+        *(uint32_u *)a4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 6))(v1);
     }
     return v1 != NULL;
 }
@@ -93,7 +93,7 @@ int8_t sub_143cea410(uint32_t a1, uint32_t a2, uint32_t a3, void *a4)
 
     v1 = (void *)sub_143cea280(a1, a2, a3);
     if (v1 != NULL) {
-        *(uint8_t *)a4 = (uint8_t)VCALL(v1, 3)(v1);
+        *(uint8_t *)a4 = ((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1);
     }
     return v1 != NULL;
 }
@@ -104,7 +104,7 @@ int8_t sub_143cea440(uint32_t a1, uint32_t a2, uint32_t a3, void *a4)
 
     v1 = (void *)sub_143cea290(a1, a2, a3);
     if (v1 != NULL) {
-        *(uint32_u *)a4 = (uint32_t)VCALL(v1, 11)(v1);
+        *(uint32_u *)a4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 11))(v1);
     }
     return v1 != NULL;
 }

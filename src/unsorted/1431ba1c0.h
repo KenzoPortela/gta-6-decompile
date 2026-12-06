@@ -20,7 +20,9 @@ float vf1(struct s_140004850_16 *a2); struct class_1463d71e0 * ctor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463d71e0) == 16, "");
 
-void sub_1431ba1c0(void);
+struct class_1463d71e0;
+
+struct class_1463d71e0 *sub_1431ba1c0(void);
 
 #ifdef __cplusplus
 }

@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/1419ca9d0.h"
 #include "unsorted/1400050a0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/1400189b0.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/140073530.h"
-#include "unsorted/1401ea720.h"
 #include "unsorted/1410d9b40.h"
 #include "unsorted/143160630.h"
 #include "unsorted/143160910.h"
@@ -26,9 +26,9 @@ void sub_1419ca9d0(struct s_1419ca9d0_0 *a1, struct class_14633ab50 *a2)
 
 void sub_1419caa20(struct s_143160630_0 *a1, struct s_1419caa20_1 *a2, uint32_t a3)
 {
-    struct s_1419caa20_32 *v1, *v3;
+    struct s_1419caa20_32 *v1, *v4;
     struct s_1419caa20_33 *v2;
-    uint32_t v4;
+    uint32_t v3, v5;
 
     if ((uint8_t)sub_1454c57a0(a1) == 0) {
         return;
@@ -42,14 +42,13 @@ void sub_1419caa20(struct s_143160630_0 *a1, struct s_1419caa20_1 *a2, uint32_t 
         return;
     }
     if (v1 != NULL) {
-        v1->f0x10_32 = v1->f0x10_32 + 1;
+        v3 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
     }
-    v3 = (struct s_1419caa20_32 *)v2->f0x200_64;
-    if (v3 != NULL) {
-        v4 = v3->f0x10_32;
-        v3->f0x10_32 = v4 - 1;
-        if (v4 == 1) {
-            VCALL(v3, 0)(v3, 1);
+    v4 = (struct s_1419caa20_32 *)v2->f0x200_64;
+    if (v4 != NULL) {
+        v5 = atomic_add32((uint64_t)&v4->f0x10_32, 0xffffffff);
+        if (v5 == 1) {
+            VCALL(v4, 0)(v4, 1);
         }
     }
     v2->f0x200_64 = (uint64_t)v1;

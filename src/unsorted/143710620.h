@@ -44,9 +44,11 @@ struct class_1464fca10 * deleting_dtor(uint32_t a2); uint64_t vf4(struct s_14004
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1464fca10) == 64, "");
 
+struct class_1464fca10;
+
 extern const uint8_t g_1464fca10[];
 
-void sub_143710620(void);
+struct class_1464fca10 *sub_143710620(void);
 
 #ifdef __cplusplus
 }

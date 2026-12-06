@@ -22,12 +22,12 @@ void class_1463cdd30::vf1(uint128_t a2)
     sub_144eda870(&local_30, this->f0x8_32, 1);
     v1 = (struct s_143162b60_32 *)local_30;
     sub_14524c060();
-    sub_14524c040(((struct s_1400716e0_0 *)(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40)));
+    sub_14524c040(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);
     if ((v1->f0x49_8 & 0x18) != 0) {
-        sub_1452ec1a0(((struct s_1400716e0_0 *)(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40)));
+        sub_1452ec1a0(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);
         __trap("bp");
     }
     v1->f0xe48_32 = (uint32_t)sub_145228e90(v1->f0x497_8);
     sub_140518880(v1, a2, 0, 0);
-    sub_1452ec1a0(((struct s_1400716e0_0 *)(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40))); return;
+    sub_1452ec1a0(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40); return;
 }

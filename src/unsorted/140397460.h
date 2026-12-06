@@ -62,10 +62,10 @@ extern uint8_t g_14a942ca0[];
 extern uint64_t g_14a942cb0;
 
 uint64_t sub_140397460(struct s_140397460_0 *a1);
-void class_1466d1590__vf3(uint64_t a1, void *a2);
+void *class_1466d1590__vf3(uint64_t a1, void *a2);
 uint64_t sub_140397570(struct s_140397570_0 *a1);
 void sub_1403975f0(struct s_140397600_0 *a1);
-uint64_t sub_140397600(struct s_140397600_0 *a1);
+void sub_140397600(struct s_140397600_0 *a1);
 uint64_t sub_140397640(uint32_t a1);
 void sub_1403976e0(struct s_1403976e0_0 *a1);
 void *sub_140397780(struct s_140397780_0 *a1);

@@ -26,17 +26,17 @@ int32_t class_14661bd90::vf4(struct s_14004dc20_0 *a2)
     struct s_140d6ce60_0 *v6;
     uint8_t local_48[8];
 
-    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
+    v1 = sub_144e6ea00(a2, this->f0x10_32);
     if (v1 == 0) {
         return 0;
     }
-    v2 = (uint32_t)sub_141088f70(((struct s_140613120_0 *)(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8))), ((void *)(v1)));
+    v2 = (uint32_t)sub_141088f70(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8), v1);
     if (v2 == 0) {
         return 0;
     }
     v3 = 0;
     do {
-        v4 = (struct s_1443f24a0_34 *)sub_141088f90(((struct s_140613120_0 *)(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8))), ((void *)(v1)), (uint32_t)v3);
+        v4 = (struct s_1443f24a0_34 *)sub_141088f90(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8), v1, (uint32_t)v3);
         if (v4 == NULL) goto continue_b4;
         if ((uint8_t)sub_145cca220(v4) == 0) goto continue_b4;
         v5 = (struct s_1443f24a0_35 *)sub_1451e6790(v4->f0x9c_32);
@@ -44,7 +44,7 @@ int32_t class_14661bd90::vf4(struct s_14004dc20_0 *a2)
         v6 = (struct s_140d6ce60_0 *)v5->f0x10_64;
         v7 = sub_140d6ce60(v6);
         v8 = (uint32_t)sub_144dc06c0((uint32_t)v7);
-        sub_14146d8a0(v6, ((struct s_140001830_35 *)(local_48)));
+        sub_14146d8a0(v6, local_48);
         v9 = (uint32_t)sub_1452f70d0(*(uint32_u *)local_48, *(uint32_u *)&local_48[4], 0, 0);
         if (v9 != 2) {
             if (((v8 < 0x2710) & (v9 == 3)) == 0) goto continue_b4;

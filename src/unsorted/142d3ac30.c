@@ -19,9 +19,10 @@ int32_t class_146372bf0__vf12(uint64_t a1, struct s_142d3ac30_1 *a2)
     } else {
         v3 = (void *)v1->f0x650_64;
         v4 = (void *)v1->f0x660_64;
+        v2 = (rsi & 0xffffffffffffff00) | 1;
         if (sub_145203960(v3, v4, 218, 1) == 0) {
             if (sub_145203960(v3, v4, 221, 1) == 0) {
-                return (rsi & 0xffffffffffffff00) | 1;
+                return v2;
             }
         }
         v2 = 0;

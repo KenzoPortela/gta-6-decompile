@@ -54,10 +54,10 @@ extern "C" {
 #define s_144335d50_35 s_14091ab80_33
 #define s_144336860_34 s_14048b700_56
 #define s_144336860_38 s_1403cce30_35
-#define s_144336cc0_34 s_14047a810_33
-#define s_144336e40_16 s_14047a810_33
-#define s_144336e40_32 s_14047a810_33
+#define s_144336cc0_34 s_14047a810_16
+#define s_144336e40_16 s_14047a810_16
 #define s_144336e90_32 s_1403c7ca0_33
+#define s_144336fa0_16 s_1403c7ca0_33
 #define s_144336fa0_32 s_1403c7ca0_33
 #define s_144336ff0_0 s_140096250_33
 #define s_144337100_33 s_140057c80_38
@@ -71,7 +71,7 @@ extern "C" {
 #define s_144337940_35 s_14000bb80_34
 #define s_144337940_36 s_1400dd220_37
 #define s_144337940_37 s_140001830_35
-#define s_144337940_38 s_1400044d0_32
+#define s_144337940_38 s_1400044d0_16
 #define s_144337940_39 s_1400095a0_32
 #define s_144337940_42 s_144312510_37
 #define s_144337940_43 s_1418b8610_37
@@ -90,7 +90,7 @@ extern "C" {
 #define s_144338d90_39 s_140001440_34
 #define s_144339580_32 s_14000bb80_34
 #define s_144339580_33 s_140001830_35
-#define s_144339580_34 s_1400044d0_32
+#define s_144339580_34 s_1400044d0_16
 #define s_144339580_36 s_1400d0d50_35
 #define s_144339c90_32 s_140001550_32
 #define s_144339c90_33 s_1400095a0_32
@@ -267,7 +267,7 @@ struct s_1400016d0_33;
 struct s_144336860_1;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
-struct s_14047a810_33;
+struct s_14047a810_16;
 struct s_1400016d0_33;
 struct s_140096250_33;
 struct s_142c3e400_36;
@@ -300,7 +300,7 @@ int8_t sub_144335460(struct s_144316620_1 *a1, uint64_t a2, struct s_144335460_2
 int32_t sub_1443354c0(struct s_1443354c0_0 *a1, struct s_1443354c0_1 *a2, void *a3, void *a4, uint32_t a5, uint8_t a6);
 int32_t sub_144335d50(struct s_144335d50_0 *a1);
 void *sub_144336860(struct s_144336860_0 *a1, struct s_144336860_1 *a2, uint32_t a3, uint8_t a4);
-void sub_144336cc0(struct s_144336cc0_0 *a1, uint8_t a2);
+void sub_144336cc0(struct s_144336cc0_0 *a1, uint64_t a2);
 int32_t sub_144336de0(struct s_144336de0_0 *a1, uint32_t a2);
 struct s_144336e40_16 *sub_144336e40(uint32_t a1);
 uint64_t sub_144336e90(struct s_144336e90_0 *a1, uint8_t a2, uint8_t a3);

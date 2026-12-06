@@ -35,10 +35,10 @@ struct s_14137f760_0;
 struct s_14518c100_0;
 struct s_14518c100_1;
 
-void sub_14518bae0(void *a1, struct s_14518bae0_1 *a2);
-uint128_t sub_14518c0a0(void *a1, void *a2, void *a3);
+uint64_t sub_14518bae0(void *a1, struct s_14518bae0_1 *a2);
+void sub_14518c0a0(void *a1, void *a2, void *a3);
 int8_t sub_14518c100(struct s_14518c100_0 *a1, struct s_14518c100_1 *a2);
-uint64_t sub_14518c2a0(void *a1, void *a2, void *a3, void *a4);
+void sub_14518c2a0(void *a1, void *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

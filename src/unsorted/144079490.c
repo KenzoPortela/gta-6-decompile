@@ -13,7 +13,7 @@ int8_t sub_144079490(struct s_144079490_0 *a1, void *a2, struct s_144079490_2 *a
     uint8_t v1;
     void *v2, *v4;
     uint64_t v3;
-    struct s_144079490_33 *v5;
+    struct s_144079490_33 *v5, *v6;
 
     v1 = a5;
     if (a2 == NULL) {
@@ -31,7 +31,8 @@ int8_t sub_144079490(struct s_144079490_0 *a1, void *a2, struct s_144079490_2 *a
         return 1;
     }
     v5 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4696);
-    if (v4 != NULL || ((uint32_t)*(uint64_u *)((v5 != NULL ? (uint64_t)v5 : (uint64_t)a1 + 104) + 16) & 0x40000) == 0) {
+    v6 = (struct s_144079490_33 *)(v5 != NULL ? (uint64_t)v5 : (uint64_t)a1 + 104);
+    if (v4 != NULL || ((uint32_t)v6->f0x10_64 & 0x40000) == 0) {
         if (v4 == NULL) {
             return 0;
         }

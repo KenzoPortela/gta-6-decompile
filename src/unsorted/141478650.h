@@ -19,7 +19,7 @@ extern uint64_t g_148d7abc0;
 extern uint32_t g_148d7abcc;
 
 void sub_141478650(struct s_141478650_0 *a1, void *a2);
-uint128_t sub_1414786e0(uint128_t a1);
+void sub_1414786e0(uint128_t a1);
 
 #ifdef __cplusplus
 }

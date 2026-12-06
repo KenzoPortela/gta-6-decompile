@@ -29,7 +29,7 @@ void sub_1456d51d0(struct s_1456d5280_1 *a1, float a2, struct class_1465f0b70 *a
         do {
             sub_1443a23f0(a3, (uint32_t)v3, *(uint8_t *)v2);
             v3 = v3 + 1;
-            v2 = ((char *)(v2)) + 1;
+            v2 = v2 + 1;
         } while ((uint32_t)v3 != 10);
     }
     return;
@@ -38,7 +38,7 @@ void sub_1456d51d0(struct s_1456d5280_1 *a1, float a2, struct class_1465f0b70 *a
 struct class_1465f0b70 *class_1465f0b70::ctor(struct s_14063af60_36 *a2)
 {
     ((struct class_1465f0a70 *)((struct class_1465f0a70 *)this))->ctor_3(a2->f0x8_32);
-    this->vt = ((struct class_1465f0b70_vtbl *)((void *)&g_1465f0b70));
+    this->vt = (void *)&g_1465f0b70;
     this->f0x10_64 = a2->f0x10_64;
     this->f0x18_16 = a2->f0x18_16;
     return this;

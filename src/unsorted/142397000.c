@@ -5,24 +5,23 @@
 #include "unsorted/14225b870.h"
 #include "unsorted/144de8620.h"
 
-void sub_142397000(struct s_142397000_0 *a1)
+uint64_t sub_142397000(struct s_142397000_0 *a1)
 {
     struct s_142397000_32 *v1;
-    uint32_t v2;
-    uint64_t v3, v4;
+    uint64_t v2, v4, v5;
+    uint32_t v3;
     uint8_t local_1c[4];
 
     v1 = (struct s_142397000_32 *)a1->f0x18_64;
     sub_1414f55e0(local_1c);
-    if ((uint8_t)VCALL(&v1->f0x18_64, 2)((void *)v1 + 24, local_1c)   != 0) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
-        if (v2 == 1) {
-            v3 = sub_144de8620();
-            v4 = v1->f0x8_64;
-            v1->f0x8_64 = v3 == v4 ? 0xffffffffffffffff : v4;
-            VCALL(v1, 8)(v1);
+    v2 = VCALL(&v1->f0x18_64, 2)((void *)v1 + 24, local_1c);
+    if ((uint8_t)v2 != 0) {
+        v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+        if (v3 == 1) {
+            v4 = sub_144de8620();
+            v5 = atomic_cas64((uint64_t)&v1->f0x8_64, v4, 0xffffffffffffffff);
+            v2 = VCALL(v1, 8)(v1);
         }
     }
-    return;
+    return v2;
 }

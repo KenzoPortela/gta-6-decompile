@@ -37,7 +37,7 @@ struct s_142029d30_0;
 #define s_142029d30_1 class_1462f7170
 struct class_1462f7170;
 
-uint64_t sub_142029d30(struct s_142029d30_0 *a1, struct s_142029d30_1 *a2, void *a3);
+void sub_142029d30(struct s_142029d30_0 *a1, struct s_142029d30_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

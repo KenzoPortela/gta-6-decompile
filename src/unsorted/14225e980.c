@@ -34,9 +34,8 @@ void sub_14225e980(struct s_14225e980_0 *a1, void *a2, uint32_t a3)
                 v5 = v7;
             } else {
                 v8 = v5 + 1;
-                v9 = a1->f0x8_32;
+                v9 = atomic_cas32((uint64_t)&a1->f0x8_32, (uint32_t)v5, v8);
                 v10 = (uint32_t)v5 == v9;
-                a1->f0x8_32 = v10 ? v8 : v9;
                 v11 = v10 ? v5 : (uint64_t)v9;
                 if ((uint32_t)v5 == v9) {
                     v12 = (uint32_t)v11 & v4;

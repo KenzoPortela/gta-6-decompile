@@ -46,9 +46,8 @@ __regs_t sub_141fe0400(struct s_141fe0400_0 *a1)
                         v9 = v6;
                         break;
                     }
-                    v10 = *(uint32_u *)&g_147c743c0;
+                    v10 = atomic_cas32((uint64_t)&g_147c743c0, (uint32_t)v7, (uint32_t)(v7 + 1));
                     v11 = (uint32_t)v7 == v10;
-                    *(uint32_u *)&g_147c743c0 = v11 ? (uint32_t)(v7 + 1) : v10;
                     v8 = v11 ? (uint64_t)(uint32_t)v7 : (uint64_t)v10;
                     if ((uint32_t)v7 == v10) {
                         *(uint32_u *)(g_147c743c4 + (v8 << 3)) = 0x1ffff;
@@ -96,9 +95,8 @@ __regs_t sub_141fe0400(struct s_141fe0400_0 *a1)
                     v26 = v18;
                     break;
                 }
-                v27 = *(uint32_u *)&g_147c743c0;
+                v27 = atomic_cas32((uint64_t)&g_147c743c0, (uint32_t)v24, (uint32_t)(v24 + 1));
                 v28 = (uint32_t)v24 == v27;
-                *(uint32_u *)&g_147c743c0 = v28 ? (uint32_t)(v24 + 1) : v27;
                 v25 = v28 ? v24 : (uint64_t)v27;
                 if ((uint32_t)v24 == v27) {
                     v26 = (uint32_t)v25;

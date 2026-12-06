@@ -131,22 +131,22 @@ extern uint64_t g_146c6d4c8;
 extern uint64_t g_146c6d6a8;
 extern uint64_t g_146c6d8d0;
 
-void sub_143ed0440(void);
+struct class_1465607d8 *sub_143ed0440(void);
 void sub_143ed0470(uint64_t a1, struct class_1465607d8 *a2);
 struct class_14659e650 *class_1465607c8__vf1(void);
 struct class_14659e650 *class_1465607d8__vf1(void);
-void sub_143ed0670(void);
+struct class_14655f528 *sub_143ed0670(void);
 void sub_143ed06a0(uint64_t a1, struct class_14655f528 *a2);
 struct class_14659e650 *class_14655f528__vf1(void);
-void sub_143ed0780(void);
+struct class_14655f518 *sub_143ed0780(void);
 void sub_143ed07b0(uint64_t a1, struct class_14655f518 *a2);
-void sub_143ed07c0(void);
+struct class_14655f508 *sub_143ed07c0(void);
 void sub_143ed0800(uint64_t a1, struct class_14655f508 *a2);
 struct class_14659e650 *class_14655f508__vf1(void);
-void sub_143ed08d0(void);
+struct class_14655f4f8 *sub_143ed08d0(void);
 void sub_143ed0900(uint64_t a1, struct class_14655f4f8 *a2);
 struct class_14659e650 *class_14655f4f8__vf1(void);
-void sub_143ed0ae0(void);
+struct class_1465607c8 *sub_143ed0ae0(void);
 void sub_143ed0b10(uint64_t a1, struct class_1465607c8 *a2);
 
 #ifdef __cplusplus

@@ -29,8 +29,8 @@ int8_t class_1464fac10::vf4(struct s_14004dc20_0 *a2)
     if (v3->f0x70_64 == 0) {
         return 0;
     }
-    v4 = *(ptr_u *)(((char *)(sub_145200c40(v2))) + 112);
-    v5 = *(uint128_t *)(((char *)(v4)) + 80);
+    v4 = *(ptr_u *)(sub_145200c40(v2) + 112);
+    v5 = *(uint128_t *)(v4 + 80);
     if (this->f0x1c_8 != 1) {
         v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
         v7 = this->f0x14_f32;

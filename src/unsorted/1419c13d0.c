@@ -18,11 +18,11 @@
 #include "unsorted/145264d00.h"
 #include "unsorted/1453c2790.h"
 
-float sub_1419c13d0(struct s_1419c13d0_0 *a1, uint32_t a2, uint128_t a3, uint128_t a4, uint64_t a5, uint64_t a6)
+void sub_1419c13d0(struct s_1419c13d0_0 *a1, uint32_t a2, uint128_t a3, uint128_t a4, uint64_t a5, uint64_t a6)
 {
     void *v1, *v2;
     uint128_t v3;
-    uint32_t v4;
+    float v4;
     uint8_t local_90[16];
     uint8_t local_80[16];
     uint8_t local_70[16];
@@ -57,12 +57,12 @@ float sub_1419c13d0(struct s_1419c13d0_0 *a1, uint32_t a2, uint128_t a3, uint128
     *(float_u *)v1 = f32_max_x86(as_f32((uint32_t)a4), as_f32((uint32_t)sub_144e2d5a0(local_90, a1, local_70, 2, 0)));
     *(float_u *)v2 = f32_max_x86(f32_min_x86(as_f32((uint32_t)a4), 0.3f), f32_min_x86(as_f32((uint32_t)a4), as_f32((uint32_t)sub_144e2d5a0(local_80, a1, local_70, 2, 0))) + -0.7f);
     if ((!(as_f32((uint32_t)a3) > 1.5f) | (uint8_t)a2) != 0) {
-        v4 = as_u32(f32_min_x86(*(float_u *)v1, as_f32((uint32_t)a4) + 0.25f));
+        v4 = f32_min_x86(*(float_u *)v1, as_f32((uint32_t)a4) + 0.25f);
     } else {
-        v4 = as_u32(*(float_u *)v1 + 0.35f);
+        v4 = *(float_u *)v1 + 0.35f;
     }
-    *(uint32_u *)v1 = v4;
-    return as_f32(v4);
+    *(float_u *)v1 = v4;
+    return;
 }
 
 void sub_1419c15e0(struct s_1419c15e0_0 *a1, struct s_141322cd0_2 *a2, struct s_141322cd0_3 *a3)

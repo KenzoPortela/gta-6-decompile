@@ -26,7 +26,7 @@ extern uint64_t g_1499a3e98;
 extern uint16_t g_1499a3ea0;
 extern uint8_t g_1499a3ec0[];
 
-uint64_t sub_144058ce0(void);
+void sub_144058ce0(void);
 void sub_144058e10(void *a1, uint32_t a2, uint32_t a3);
 
 #ifdef __cplusplus

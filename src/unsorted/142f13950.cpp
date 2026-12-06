@@ -7,7 +7,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/14574e910.h"
 
-void class_1463aac60::vf1()
+struct class_14639fda0 *class_1463aac60::vf1()
 {
     struct class_14639fda0 *v1;
 
@@ -15,17 +15,17 @@ void class_1463aac60::vf1()
     if (v1 != NULL) {
         ((struct class_14639fda0 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 struct class_14659e650 *class_1463aac60__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146a623a0));
+    return *(ptr_u *)&g_146a623a0;
 }
 
 struct class_14639fda0 *class_14639fda0::ctor(struct class_1463aac60 *a2)
 {
     ((struct class_14639fcd0 *)((struct class_14639fcd0 *)this))->ctor(a2);
-    this->vt = ((struct class_14639fda0_vtbl *)((void *)&g_14639fda0));
+    this->vt = (void *)&g_14639fda0;
     return this;
 }

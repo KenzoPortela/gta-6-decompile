@@ -11,8 +11,8 @@
 void sub_1456f7ca0(struct s_1456f7ca0_0 *a1, struct s_1456f7ca0_1 *a2)
 {
     struct s_1456f7ca0_32 *v1;
-    uint64_t v2, v3, v13, v16;
-    uint32_t v4, v5, v6, v8, v9, v10, v11, v15;
+    uint64_t v2, v3, v13, v15, v17;
+    uint32_t v4, v5, v6, v8, v9, v10, v11, v16;
     void *v7;
     struct s_1456f7ca0_33 *v12;
     uint8_t v14;
@@ -41,18 +41,19 @@ void sub_1456f7ca0(struct s_1456f7ca0_0 *a1, struct s_1456f7ca0_1 *a2)
     for (;;) {
         v14 = v12->f0x2c_8;
         if ((v14 & 2) != 0 && v12->f0x10_32 == v10 && v12->f0x14_32 == v11) break;
+        v12 = (void *)v12 + 48;
+        v15 = v13 - 48;
         if (v13 == 48) {
             return;
         }
-        v12 = (void *)v12 + 48;
-        v13 = v13 - 48;
+        v13 = v15;
     }
     v12->f0x2c_8 = v14 | 4;
-    v15 = (uint32_t)sub_145ec4e00(v12->f0x0_64);
-    if (v15 == -1) {
+    v16 = (uint32_t)sub_145ec4e00(v12->f0x0_64);
+    if (v16 == -1) {
         return;
     }
-    v16 = (uint64_t)(v15 & 0xf) * 112 + ((uint64_t)(v15 >> 4) * 1808 + *(uint64_u *)&g_147c1cc18) + 122;
-    *(uint8_t *)v16 = *(uint8_t *)v16 | 2;
+    v17 = (uint64_t)(v16 & 0xf) * 112 + ((uint64_t)(v16 >> 4) * 1808 + *(uint64_u *)&g_147c1cc18) + 122;
+    *(uint8_t *)v17 = *(uint8_t *)v17 | 2;
     return;
 }

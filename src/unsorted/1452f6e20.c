@@ -16,5 +16,5 @@ uint64_t sub_1452f6e20(struct s_1452f6e20_0 *a1, uint64_t a2, struct s_1452f6e20
     if (v1 == 0) {
         v1 = sub_144f7c6c0(a3);
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_1452f6e70)(a1, a2, v1);
+    return sub_1452f6e70(a1, a2, v1);
 }

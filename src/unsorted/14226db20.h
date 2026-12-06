@@ -33,7 +33,7 @@ struct s_14003aff0_32;
 
 int8_t sub_14226db20(struct s_14226db20_0 *a1, void *a2);
 int8_t sub_14226db70(struct s_14226db70_0 *a1, void *a2);
-void sub_14226dbb0(struct s_14226db20_0 *a1, void *a2, void *a3);
+int8_t sub_14226dbb0(struct s_14226db20_0 *a1, void *a2, void *a3);
 int32_t sub_14226dbd0(struct s_14226dbd0_0 *a1, uint64_t a2, uint64_t a3, float a4);
 uint64_t sub_14226e360(struct s_14226e360_0 *a1, void *a2);
 

@@ -52,7 +52,7 @@ void sub_144faf530(struct s_144faf530_0 *a1)
     if (v2 != (uint64_t)sub_144faf580) {
         ((fn_t)v2)(v1, sub_144faf580);
     } else {
-        sub_144faf580(v1);
+        sub_144faf580(v1, 128);
     }
     a1->f0x158_64 = 0;
     return;
@@ -64,7 +64,7 @@ void sub_144faf580(struct s_144faf5b0_0 *a1)
         return;
     }
     sub_144faf5b0(a1);
-    sub_144d9c130(a1); return;
+    sub_144d9c130(a1, 24); return;
 }
 
 void sub_144faf5b0(struct s_144faf5b0_0 *a1)

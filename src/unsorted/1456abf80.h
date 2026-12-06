@@ -25,7 +25,7 @@ void sub_1456abf80(struct s_1456ac100_0 *a1, void *a2, void *a3);
 uint64_t sub_1456abf90(uint64_t a1);
 struct class_1461ecda0 *sub_1456abfb0(uint64_t a1);
 void sub_1456ac000(struct class_1461ecda0 *a1, uint64_t a2);
-void *sub_1456ac090(struct s_1456ac090_0 *a1, uint32_t a2);
+void sub_1456ac090(struct s_1456ac090_0 *a1, uint32_t a2);
 void sub_1456ac100(struct s_1456ac100_0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus

@@ -4,11 +4,11 @@
 #include "unsorted/1419181c0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1448c37b0(void)
+struct class_146720420 *sub_1448c37b0(void)
 {
     struct class_146720420 *v1;
 
-    v1 = (struct class_146720420 *)sub_144d9c160(96);
+    v1 = (struct class_146720420 *)sub_144d9c160(96, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_146720420;
         v1->f0x8_32 = 0;
@@ -23,5 +23,5 @@ void sub_1448c37b0(void)
         *(ptr_u *)((void *)v1 + 80) = (void *)&g_146720420;
         *(uint32_u *)((void *)v1 + 88) = 0;
     }
-    return;
+    return v1;
 }

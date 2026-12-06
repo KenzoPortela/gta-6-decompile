@@ -19,18 +19,18 @@
 #include "unsorted/1450efd40.h"
 #include "unsorted/1454352a0.h"
 
-void class_1462f7170::vf85()
+struct s_140b71940_0 *class_1462f7170::vf85()
 {
     struct s_140b71940_0 *v1;
 
     v1 = (struct s_140b71940_0 *)sub_144e63d10(this->f0x9c_32);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_140b71940(v1); return;
+    return sub_140b71940(v1);
 }
 
-void sub_140b71940(struct s_140b71940_0 *a1)
+uint64_t sub_140b71940(struct s_140b71940_0 *a1)
 {
     struct s_140b71940_32 *v1;
     uint64_t v2, v5;
@@ -44,21 +44,21 @@ void sub_140b71940(struct s_140b71940_0 *a1)
     v3 = v1->f0x9c_32;
     v4 = (struct s_140b71940_33 *)sub_1450f21c0(v3);
     if (v4 != NULL) {
-        if ((uint8_t)sub_144ead4e0(v4->f0x8_64, ((void *)(v4->f0x28_64))) != 0) {
+        if ((uint8_t)sub_144ead4e0(v4->f0x8_64, v4->f0x28_64) != 0) {
             if ((uint8_t)v2 == 0) {
-                sub_142d8ffd0(((struct s_1400643a0_34 *)(sub_1450f21c0(v3))), 1, 0, 0, 0, 0, 0xee717723, 0, 0x3f400000, 0);
+                sub_142d8ffd0(sub_1450f21c0(v3), 1, 0, 0, 0, 0, 0xee717723, 0, 0x3f400000, 0);
                 goto L_b5;
             }
-            sub_1454352a0(((struct s_14002cd70_0 *)(a1->f0x860_64)));
+            sub_1454352a0(a1->f0x860_64);
             v1 = (struct s_140b71940_32 *)(a1->f0x8_64 & 0xfffffffffffffff0);
             goto L_b3;
         }
     }
     if ((uint8_t)v2 != 0) {
     L_b3:
-        v5 = ((uint64_t)(sub_144e525d0(v1->f0x9c_32)));
+        v5 = sub_144e525d0(v1->f0x9c_32);
         if (v5 != 0) {
-            sub_14015bd30(((struct s_14015bd30_0 *)(v5 + 16)), 1);
+            sub_14015bd30(v5 + 16, 1);
         }
     }
 L_b5:
@@ -67,8 +67,8 @@ L_b5:
         v7 = (struct s_140b71940_35 *)sub_1450da530(v6->f0x9c_32);
         if (v7 != NULL) {
             v7->f0xa8_8 = 1;
-            sub_1405d2f30(((struct class_14650f780 *)(v7)));
+            sub_1405d2f30(v7);
         }
     }
-    ((struct class_1462e6510 *)((struct class_1462e6510 *)(a1->f0x8_64 & 0xfffffffffffffff0)))->vf85(); return;
+    return ((struct class_1462e6510 *)((struct class_1462e6510 *)(a1->f0x8_64 & 0xfffffffffffffff0)))->vf85();
 }

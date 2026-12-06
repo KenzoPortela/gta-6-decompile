@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14242a080.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14007a980.h"
 #include "unsorted/1404ed900.h"
 #include "unsorted/144dd1ac0.h"
@@ -31,8 +31,8 @@ void sub_14242a080(struct s_14242a080_0 *a1, struct s_14242a0d0_1 *a2)
 int32_t sub_14242a0d0(struct s_14242a0d0_0 *a1, struct s_14242a0d0_1 *a2)
 {
     uint32_t v1, v8;
-    struct s_14242a0d0_32 *v2, *v4;
-    uint64_t v3, v5, v6, v7;
+    struct s_14242a0d0_32 *v2, *v4, *v6;
+    uint64_t v3, v5, v7;
 
     v1 = a1->f0x4_32;
     v2 = (void *)a1 + 8;
@@ -41,19 +41,19 @@ int32_t sub_14242a0d0(struct s_14242a0d0_0 *a1, struct s_14242a0d0_1 *a2)
         v4 = v2;
     } else {
         v5 = (uint64_t)v1 * 88;
+        v6 = (void *)a1 + v5 + 8;
         v4 = v2;
-        v6 = v5;
         for (;;) {
             if (v4->f0x0_64 != 0 && a2->f0x0_64 != 0) {
                 v7 = sub_145434920(v4);
                 if ((uint32_t)v7 == (uint32_t)sub_145434920(a2)) break;
             }
-            if (v6 == 88) {
-                v4 = (void *)a1 + v5 + 8;
+            if (v5 == 88) {
+                v4 = v6;
                 break;
             }
             v4 = (void *)v4 + 88;
-            v6 = v6 - 88;
+            v5 = v5 - 88;
         }
         v3 = a1->f0x4_32;
     }

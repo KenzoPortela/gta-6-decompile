@@ -114,7 +114,7 @@ uint128_t sub_14147ca80(struct s_14147ca80_0 *a1);
 int32_t sub_14147cb20(struct class_1465cc290 *a1);
 int8_t sub_14147cd20(struct s_14147cd20_0 *a1, void *a2, uint128_t a3, float a4, uint32_t a5, uint32_t a6, uint8_t a7, uint64_t a8, uint32_t a9);
 void sub_14147d0f0(struct s_14147d0f0_0 *a1);
-uint128_t sub_14147d120(void *a1, struct s_14147d120_1 *a2, void *a3, uint128_t a4, uint32_t a5);
+void sub_14147d120(void *a1, struct s_14147d120_1 *a2, void *a3, uint128_t a4, uint32_t a5);
 void sub_14147d470(struct class_1465cc290 *a1);
 void sub_14147dae0(struct s_14147dae0_0 *a1);
 

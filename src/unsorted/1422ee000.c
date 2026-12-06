@@ -1,13 +1,14 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1422ee000.h"
+#include "unsorted/140008d70.h"
 #include "unsorted/140013790.h"
 #include "unsorted/1400bc0e0.h"
 #include "unsorted/144faf710.h"
 
-void sub_1422ee000(void *a1, uint32_t a2)
+struct s_144faf870_0 *sub_1422ee000(void *a1, uint32_t a2)
 {
-    void *v1;
+    struct s_144faf870_0 *v1;
 
     v1 = a1 - 16;
     *(ptr_u *)v1 = (void *)&g_146209118;
@@ -15,5 +16,5 @@ void sub_1422ee000(void *a1, uint32_t a2)
     if (a2 != 0) {
         sub_1400bc0e0(v1);
     }
-    return;
+    return v1;
 }

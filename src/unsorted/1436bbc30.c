@@ -12,7 +12,7 @@
 #include "unsorted/142565f20.h"
 #include "unsorted/1436a04c0.h"
 
-void sub_1436bbc30(void *a1)
+uint64_t sub_1436bbc30(void *a1)
 {
     struct s_1436bbc30_32 *v1;
     struct s_1436bbc30_33 *v2;
@@ -51,6 +51,5 @@ void sub_1436bbc30(void *a1)
     }
     sub_142565f20(local_30);
     *(uint8_t *)&local_30[5] = 1;
-    sub_1436a04f0(v1, local_30);
-    return;
+    return sub_1436a04f0(v1, local_30);
 }

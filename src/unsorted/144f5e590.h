@@ -144,10 +144,10 @@ int32_t sub_144f5f380(uint32_t a1, struct s_144f5f380_1 *a2, float a3, float a4,
 void sub_144f5f440(struct s_144f5f440_0 *a1);
 void sub_144f5f540(struct s_144f5f540_0 *a1);
 void sub_144f5f8b0(struct s_144f5f8b0_0 *a1, uint32_t a2, uint128_t a3, uint128_t a4, uint32_t a5);
-float sub_144f5f920(int32_t a1, void *a2, float a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
+void sub_144f5f920(int32_t a1, void *a2, float a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
 int16_t sub_144f5fb40(struct s_144f5fb40_0 *a1, float a2, uint128_t a3);
 int16_t sub_144f5fd40(struct s_144f5fd40_0 *a1, uint64_t a2, uint64_t a3);
-float sub_144f5fdb0(struct s_144f5fdb0_0 *a1, uint64_t a2, uint128_t a3);
+void sub_144f5fdb0(struct s_144f5fdb0_0 *a1, uint64_t a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

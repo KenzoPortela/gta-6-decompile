@@ -149,12 +149,12 @@ extern uint64_t g_146c2eed8;
 
 void sub_143cefb80(struct s_143cefb80_0 *a1);
 struct class_14659e650 *sub_143cefc90(void);
-void sub_143cefca0(void);
+struct s_143cefcf0_0 *sub_143cefca0(void);
 void sub_143cefcd0(uint64_t a1, struct s_143cefcf0_0 *a2);
 void sub_143cefce0(uint64_t a1, struct s_143cef930_0 *a2);
 struct s_143cefcf0_0 *sub_143cefcf0(struct s_143cefcf0_0 *a1);
 struct class_14659e650 *sub_143cefd90(void);
-void sub_143cefda0(void);
+struct s_143cefdf0_0 *sub_143cefda0(void);
 void sub_143cefdd0(uint64_t a1, struct s_143cefdf0_0 *a2);
 void sub_143cefde0(uint64_t a1, struct s_143cefb80_0 *a2);
 struct s_143cefdf0_0 *sub_143cefdf0(struct s_143cefdf0_0 *a1);

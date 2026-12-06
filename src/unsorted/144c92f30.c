@@ -3,7 +3,7 @@
 #include "unsorted/144c92f30.h"
 #include "unsorted/144f97130.h"
 
-void sub_144c92f30(uint64_t a1)
+struct class_14670c780 *sub_144c92f30(uint64_t a1)
 {
     struct class_14670c780 *v1;
 
@@ -12,10 +12,10 @@ void sub_144c92f30(uint64_t a1)
     v1->f0x10_8 = 0;
     *(uint128_u *)((void *)v1 + 24) = 0;
     v1->vt = (void *)&g_14670c780;
-    return;
+    return v1;
 }
 
-void sub_144c92f70(uint64_t a1, void *a2)
+struct class_14670c780 *sub_144c92f70(uint64_t a1, void *a2)
 {
     struct class_14670c780 *v1;
     uint8_t v2;
@@ -27,5 +27,5 @@ void sub_144c92f70(uint64_t a1, void *a2)
     v1->vt = (void *)&g_14670c780;
     v1->f0x10_8 = (v2 & 0xfc) | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 48;
-    return;
+    return v1;
 }

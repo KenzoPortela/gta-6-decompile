@@ -13,7 +13,7 @@ void sub_141533190(struct s_141533190_0 *a1, uint32_t a2, uint32_t a3)
     return;
 }
 
-int32_t sub_1415331d0(uint32_t a1, uint32_t a2, struct s_1415331d0_2 *a3, struct s_1415331d0_3 *a4)
+void sub_1415331d0(uint32_t a1, uint32_t a2, struct s_1415331d0_2 *a3, struct s_1415331d0_3 *a4)
 {
     uint32_t v1;
     uint64_t v2;
@@ -31,5 +31,5 @@ int32_t sub_1415331d0(uint32_t a1, uint32_t a2, struct s_1415331d0_2 *a3, struct
         *(uint32_u *)(*(uint64_u *)(v4 + ((uint64_t)*(uint16_u *)(a4->f0x8_64 + 18) << 3) - 8) + (v2 << 2) + 80) = v1;
         a4 = (struct s_1415331d0_3 *)a4->f0x0_64;
     }
-    return a1;
+    return;
 }

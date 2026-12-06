@@ -25,7 +25,7 @@ void *class_1465c4ac0::vf1(void *a2, struct s_14004dc20_0 *a3)
         *(uint32_u *)a2 = v2;
         return a2;
     }
-    v4 = (uint32_t)sub_1402648b0(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v3))))), 0x648cde51);
+    v4 = (uint32_t)sub_1402648b0(sub_144e6e9f0(v3), 0x648cde51);
     if (v4 > 5) {
         v2 = 0;
         *(uint32_u *)a2 = v2;

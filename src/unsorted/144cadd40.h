@@ -40,7 +40,7 @@ struct class_146720858;
 
 extern const uint8_t g_146720858[];
 
-void sub_144cadd40(void);
+struct class_146720858 *sub_144cadd40(void);
 void sub_144cadd70(uint64_t a1, struct class_146720858 *a2);
 
 #ifdef __cplusplus

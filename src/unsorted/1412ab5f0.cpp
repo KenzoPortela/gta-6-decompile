@@ -4,20 +4,20 @@
 #include "unsorted/140fde930.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1412ab5f0(void)
+struct class_14658f280 *sub_1412ab5f0(void)
 {
     struct class_14658f280 *v1;
 
-    v1 = (struct class_14658f280 *)sub_144d9c160(72);
+    v1 = (struct class_14658f280 *)sub_144d9c160(72, 8);
     if (v1 != NULL) {
         ((struct class_14658f280 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_14658f280 *class_14658f280::ctor()
 {
-    this->vt = ((struct class_14658f280_vtbl *)((void *)&g_14658f280));
-    sub_140fdea70(((struct s_140fdea70_0 *)(((char *)((void *)this)) + 8)));
+    this->vt = (void *)&g_14658f280;
+    sub_140fdea70((void *)this + 8);
     return this;
 }

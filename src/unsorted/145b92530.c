@@ -3,7 +3,7 @@
 #include "unsorted/145b92530.h"
 #include "unsorted/1428da7a0.h"
 
-int32_t sub_145b92530(struct s_145b92530_0 *a1)
+void sub_145b92530(struct s_145b92530_0 *a1)
 {
     a1->f0x604_8 = 0;
     *(uint128_u *)((void *)a1 + 1516) = 0;
@@ -21,5 +21,5 @@ int32_t sub_145b92530(struct s_145b92530_0 *a1)
     a1->f0x5dc_8 = 1;
     a1->f0x5e0_32 = 0xfffac287;
     a1->f0x5e4_64 = 0x3f19999a3f800000;
-    return 0;
+    return;
 }

@@ -297,7 +297,7 @@ void sub_1408dd670(struct s_1408dd670_0 *a1, uint64_t a2, uint32_t a3);
 void sub_1408dd6a0(struct s_1408dd6a0_0 *a1, uint64_t a2, uint64_t a3);
 int8_t sub_1408dd6c0(struct s_1408dd6c0_0 *a1);
 void sub_1408dd740(struct s_1408dd740_0 *a1);
-int8_t sub_1408dd7e0(struct s_1408dd7e0_0 *a1, struct s_14036a3b0_0 *a2, uint32_t a3);
+void sub_1408dd7e0(struct s_1408dd7e0_0 *a1, struct s_14036a3b0_0 *a2, uint32_t a3);
 void sub_1408dda90(struct s_1408dda90_0 *a1, uint32_t a2);
 void sub_1408ddbd0(struct s_1408ddbd0_0 *a1);
 uint64_t sub_1408ddd90(struct class_146307620 *a1);
@@ -307,7 +307,7 @@ void sub_1408dde30(struct s_1408dde30_0 *a1);
 void sub_1408ddec0(struct s_1408ddec0_0 *a1);
 struct class_1461d74c0 *sub_1408ddf40(struct class_1461d74c0 *a1, uint32_t a2);
 int32_t sub_1408de030(struct s_1408de030_0 *a1);
-int32_t sub_1408de0d0(struct s_1408de0d0_0 *a1);
+void sub_1408de0d0(struct s_1408de0d0_0 *a1);
 uint64_t sub_1408de2b0(void *a1);
 
 #ifdef __cplusplus

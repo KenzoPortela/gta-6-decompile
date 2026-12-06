@@ -30,10 +30,10 @@ int32_t sub_143cdbc60(uint32_t a1)
 
 int8_t sub_143cdbcd0(uint32_t a1, uint32_t a2)
 {
-    uint32_t v1, v4, v10;
+    uint32_t v1, v4, v11;
     struct s_143cdbcd0_32 *v2, *v3;
-    uint64_t v5, v6, v7;
-    void *v8, *v9;
+    uint64_t v5, v6, v7, v8;
+    void *v9, *v10;
 
     v1 = *(uint32_u *)&g_1492dfb2c;
     v2 = *(ptr_u *)&g_1492dfb30;
@@ -42,37 +42,38 @@ int8_t sub_143cdbcd0(uint32_t a1, uint32_t a2)
         v4 = 0;
     } else {
         v5 = ((uint64_t)v1 << 2) + ((uint64_t)v1 << 3);
-        v6 = 0;
+        v6 = v5 - 12;
+        v7 = 0;
         for (;;) {
-            v3 = (void *)v2 + v6;
+            v3 = (void *)v2 + v7;
             if ((uint8_t)sub_143cdb240(a1, a2, *(uint32_u *)v3, *(uint32_u *)((void *)v3 + 4)) != 0) break;
-            v6 = v6 + 12;
-            if (v5 == v6) {
+            v7 = v7 + 12;
+            if (v5 == v7) {
                 return v1 != v1;
             }
         }
-        if (v5 - 12 == v6) {
+        if (v6 == v7) {
             v4 = v1;
         } else {
-            v7 = v6 + 12;
+            v8 = v7 + 12;
             do {
-                v8 = (void *)v2 + v7;
-                if ((uint8_t)sub_143cdb240(a1, a2, *(uint32_u *)v8, *(uint32_u *)(v8 + 4)) == 0) {
-                    v3->f0x8_32 = *(uint32_u *)(v8 + 8);
-                    v3->f0x0_64 = *(uint64_u *)v8;
+                v9 = (void *)v2 + v8;
+                if ((uint8_t)sub_143cdb240(a1, a2, *(uint32_u *)v9, *(uint32_u *)(v9 + 4)) == 0) {
+                    v3->f0x8_32 = *(uint32_u *)(v9 + 8);
+                    v3->f0x0_64 = *(uint64_u *)v9;
                     v3 = (void *)v3 + 12;
                 }
-                v7 = v7 + 12;
-            } while (v5 != v7);
+                v8 = v8 + 12;
+            } while (v5 != v8);
             v4 = *(uint32_u *)&g_1492dfb2c;
         }
     }
-    v9 = (void *)v2 + (uint64_t)v1 * 12;
-    if (v3 == v9) {
+    v10 = (void *)v2 + (uint64_t)v1 * 12;
+    if (v3 == v10) {
         return v1 != v4;
     }
-    memmove(v3, v9, (uint64_t)v4 * 12 + *(uint64_u *)&g_1492dfb30 - (uint64_t)v9);
-    v10 = (uint32_t)(((uint64_t)v9 - (uint64_t)v3) >> 2) * 0x55555555 + *(uint32_u *)&g_1492dfb2c;
-    *(uint32_u *)&g_1492dfb2c = v10;
-    return v1 != v10;
+    memmove(v3, v10, (uint64_t)v4 * 12 + *(uint64_u *)&g_1492dfb30 - (uint64_t)v10);
+    v11 = (uint32_t)(((uint64_t)v10 - (uint64_t)v3) >> 2) * 0x55555555 + *(uint32_u *)&g_1492dfb2c;
+    *(uint32_u *)&g_1492dfb2c = v11;
+    return v1 != v11;
 }

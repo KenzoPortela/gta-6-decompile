@@ -9,12 +9,13 @@
 #include "unsorted/140bccbe0.h"
 #include "unsorted/140bcccd0.h"
 #include "unsorted/140dd2cf0.h"
+#include "unsorted/140ec2a50.h"
 #include "unsorted/14121e850.h"
 #include "unsorted/1412d1940.h"
 #include "unsorted/1414a1d50.h"
 #include "unsorted/143345820.h"
 
-void sub_14121e480(struct s_14121e480_0 *a1)
+uint64_t sub_14121e480(struct s_14121e480_0 *a1)
 {
     struct s_14121e480_32 *v1;
     uint64_t v2;
@@ -22,7 +23,7 @@ void sub_14121e480(struct s_14121e480_0 *a1)
     v1 = (struct s_14121e480_32 *)a1->f0x0_64;
     v2 = sub_14121e4b0(v1->f0x0_64, v1->f0x8_32, v1->f0x10_32);
     *(uint64_u *)a1->f0x8_64 = v2;
-    return;
+    return v2;
 }
 
 uint64_t sub_14121e4b0(uint64_t a1, uint32_t a2, uint32_t a3)
@@ -110,7 +111,7 @@ uint64_t sub_14121e6a0(struct s_1412d1d40_0 *a1, struct s_14121e6a0_1 *a2, uint6
 {
     uint16_t v1;
     uint8_t v2, v14;
-    void *v3;
+    struct s_140ec2a50_0 *v3;
     uint64_t v4, v6, v7, v8, v9, v11, v12, v15;
     struct s_14121e6a0_32 *v5, *v10, *v16;
     struct s_14121e6a0_33 *v13;
@@ -123,7 +124,7 @@ uint64_t sub_14121e6a0(struct s_1412d1d40_0 *a1, struct s_14121e6a0_1 *a2, uint6
         if ((v2 & 0x1c) == 0) {
             if (*(uint64_u *)a3 == 0) {
                 local_20 = 0;
-                v3 = (void *)sub_140bccbe0(1);
+                v3 = (struct s_140ec2a50_0 *)sub_140bccbe0(1);
                 v4 = (uint64_t)&local_20;
                 v5 = (struct s_14121e6a0_32 *)v3;
                 sub_140bccb60(v3, v4, 8);
@@ -151,7 +152,7 @@ uint64_t sub_14121e6a0(struct s_1412d1d40_0 *a1, struct s_14121e6a0_1 *a2, uint6
             v9 = *(uint64_u *)local_28;
             local_20 = v9;
             if (v9 + 1 <= 10) {
-                v3 = (void *)sub_140bccbe0((uint32_t)v9 + 1);
+                v3 = (struct s_140ec2a50_0 *)sub_140bccbe0((uint32_t)v9 + 1);
                 v4 = (uint64_t)&local_20;
                 v5 = (struct s_14121e6a0_32 *)v3;
                 sub_140bccb60(v3, v4, 8);

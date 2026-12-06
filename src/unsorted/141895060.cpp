@@ -13,7 +13,7 @@ void class_1463097a0::vf5()
     if (this->f0x38_8 == 0) {
         v1 = (struct s_141895090_1 *)sub_140fe7230(this->f0x10_32);
         if (v1 != NULL) {
-            sub_141895090(((struct s_1405054d0_0 *)(*(uint64_u *)&g_14a9b3e18)), v1); return;
+            sub_141895090(*(uint64_u *)&g_14a9b3e18, v1); return;
         }
     }
     return;

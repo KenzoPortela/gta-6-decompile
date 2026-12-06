@@ -41,7 +41,7 @@ void sub_1413e18b0(void)
             v9 = (struct s_145758750_0 *)v7->f0x8_64;
             if (v9 != NULL) {
                 sub_1457587c0(v9);
-                sub_144d9c130(v9);
+                sub_144d9c130(v9, 48);
             }
             v7->f0x8_64 = 0;
             if (v4 != v8) {

@@ -14,7 +14,7 @@ int8_t sub_14211a9b0(void *a1, void *a2, uint32_t a3)
     if (v2 == NULL) {
         v3 = 0;
     } else {
-        v4 = (uint32_t)VCALL(v2, 1)(v2, a2, v1)   - 5;
+        v4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, a2, v1)   - 5;
         v3 = v4 < 3;
     }
     return v3;

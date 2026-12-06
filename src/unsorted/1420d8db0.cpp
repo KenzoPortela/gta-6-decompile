@@ -22,7 +22,7 @@ void class_1465f9760::vf15()
         if (v4 == NULL) {
             v3 = NULL;
         } else {
-            v3 = (struct s_144de2690_0 *)(v1 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v4)) + v2 * 0x8ad0 + 0x8ab8));
+            v3 = (struct s_144de2690_0 *)(v1 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(v4 + v2 * 0x8ad0 + 0x8ab8));
         }
     }
     v5 = this->f0xb6_16;
@@ -33,7 +33,7 @@ void class_1465f9760::vf15()
         if (v7 == NULL) {
             v6 = NULL;
         } else {
-            v6 = (struct s_144de2690_0 *)(v5 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v7)) + v2 * 0x8ad0 + 0x8ab8));
+            v6 = (struct s_144de2690_0 *)(v5 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(v7 + v2 * 0x8ad0 + 0x8ab8));
         }
     }
     if (v3 != NULL) {

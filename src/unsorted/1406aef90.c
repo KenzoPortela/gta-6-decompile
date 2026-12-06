@@ -8,11 +8,12 @@ int32_t sub_1406aef90(struct s_1406aef90_0 *a1, void *a2, uint32_t a3)
     uint32_t v1, v3, v4, v5, v6, v7, v8, v9, v10;
     void *v2, *v11;
     int32_t v12;
+    uint64_t v13;
 
     v1 = a1->f0x50_32;
     if (v1 == 0) {
         v2 = (void *)a1->f0x20_64;
-        a1->f0x54_32 = (uint32_t)VCALL(v2, 4)(v2);
+        a1->f0x54_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 4))(v2);
         a1->f0x58_8 = 0;
         v3 = a1->f0x50_32;
     } else {
@@ -40,11 +41,12 @@ int32_t sub_1406aef90(struct s_1406aef90_0 *a1, void *a2, uint32_t a3)
     }
     if (v7 != 0) {
         v11 = (void *)a1->f0x20_64;
-        v12 = (uint32_t)VCALL(v11, 10)(v11, a2, v7);
+        v12 = ((uint32_t (*)(FD_ANYARGS))VCALL(v11, 10))(v11, a2, v7);
         a1->f0x54_32 = a1->f0x54_32 + v12;
         v8 = v8 + v12;
+        v13 = v7 - v12;
         if ((int32_t)v7 > v12) {
-            memset(a2 + v12, 0, v7 - v12);
+            memset(a2 + v12, 0, v13);
         }
     }
     return v8;

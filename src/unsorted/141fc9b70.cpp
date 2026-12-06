@@ -4,13 +4,13 @@
 #include "unsorted/14010a790.h"
 #include "unsorted/144dd0bd0.h"
 
-void class_14633c140::vf12()
+uint64_t class_14633c140::vf12()
 {
     void *v1;
 
     v1 = (void *)sub_144dd0bd0(this->f0x28_32);
     if (v1 == NULL) {
-        return;
+        return 0;
     }
-    VCALL(v1, 32)(v1); return;
+    return VCALL(v1, 32)(v1);
 }

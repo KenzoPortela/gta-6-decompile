@@ -49,7 +49,7 @@ void *sub_144fa9df0(void *a1, struct s_144fa9df0_1 *a2, uint64_t a3)
     *(ptr_u *)&local_d9[65] = (void *)sub_142eb7ca0;
     *(ptr_u *)&local_d9[73] = (void *)sub_1408d04c0;
     *(ptr_u *)&local_d9[81] = (void *)sub_140004380;
-    sub_144fa9ad0(v3, local_e8);
+    sub_144fa9ad0(v3, local_e8, 128, sub_1408d04c0);
     v5 = local_118;
     return (void *)(v5 != 0 ? v5 : (uint64_t)&g_1498f78b8);
 }

@@ -20,7 +20,7 @@ void sub_1427f0ec0(void)
             sub_144d9c130(v2);
         }
     }
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 184);
     *(uint64_u *)&g_14aad4500 = 0;
     return;
 }

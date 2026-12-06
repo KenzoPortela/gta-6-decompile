@@ -33,7 +33,7 @@ void sub_14144b7f0(struct s_14144b7f0_0 *a1)
 void sub_14144b860(struct s_14144b860_0 *a1)
 {
     uint32_t v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v4;
 
     v1 = a1->f0x2c_32;
     if (v1 != 0) {
@@ -41,9 +41,10 @@ void sub_14144b860(struct s_14144b860_0 *a1)
         v3 = (uint64_t)v1 * 56;
         for (;;) {
             sub_14144b7f0(v2);
-            if (v3 == 56) break;
             v2 = v2 + 56;
-            v3 = v3 - 56;
+            v4 = v3 - 56;
+            if (v3 == 56) break;
+            v3 = v4;
         }
     }
     a1->f0x2c_32 = 0;

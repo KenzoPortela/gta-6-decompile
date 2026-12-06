@@ -91,19 +91,22 @@ void sub_144db85d0(struct s_144db85d0_0 *a1)
 
 int32_t sub_144db85e0(struct s_144db85e0_0 *a1)
 {
-    uint32_t v1, v3, v4;
+    uint32_t v1, v3, v4, v5;
     uint128_t v2;
+    bool v6;
 
     v1 = a1->f0xd4_32;
     if (v1 != 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_144db8640)((void *)a1 + 208, 0, *(uint32_u *)&g_14a9b3f50 | 8,   &v2);
+        sub_144db8640((void *)a1 + 208, 0, *(uint32_u *)&g_14a9b3f50 | 8,   &v2);
         v3 = as_f32((uint32_t)v2) != 0.0f;
         v4 = v1 - 1;
         for (;;) {
-            if (f32_lessgreater(as_f32((uint32_t)v2), 0.0f) || f32_unordered(as_f32((uint32_t)v2), 0.0f) || v4 == 0) {
+            v5 = v4 - 1;
+            v6 = f32_unordered(as_f32((uint32_t)v2), 0.0f);
+            if (f32_lessgreater(as_f32((uint32_t)v2), 0.0f) || v6 || v4 == 0) {
                 return v3;
             }
-            v4 = v4 - 1;
+            v4 = v5;
         }
     }
     return 0;

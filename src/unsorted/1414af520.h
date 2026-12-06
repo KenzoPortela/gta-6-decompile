@@ -157,7 +157,7 @@ void sub_1414af520(struct s_1414af520_0 *a1);
 uint64_t sub_1414af630(struct class_1461f7650 *a1);
 void sub_1414af820(struct s_1414af820_0 *a1);
 void sub_1414af870(struct s_1414af870_0 *a1);
-int32_t sub_1414afa00(struct s_1414afa00_0 *a1, struct s_1414afa00_1 *a2);
+void sub_1414afa00(struct s_1414afa00_0 *a1, struct s_1414afa00_1 *a2);
 void sub_1414afa90(struct s_1414afa90_0 *a1);
 void sub_1414b0290(uint64_t a1, uint64_t a2);
 

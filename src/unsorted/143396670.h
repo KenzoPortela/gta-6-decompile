@@ -64,10 +64,10 @@ struct s_143396670_0;
 struct s_143396b60_0;
 
 void sub_143396670(struct s_143396670_0 *a1);
-void sub_143396a60(void *a1);
-void sub_143396aa0(void *a1);
-void sub_143396ae0(void *a1);
-void sub_143396b20(void *a1);
+uint64_t sub_143396a60(void *a1);
+uint64_t sub_143396aa0(void *a1);
+uint64_t sub_143396ae0(void *a1);
+uint64_t sub_143396b20(void *a1);
 void sub_143396b60(struct s_143396b60_0 *a1);
 
 #ifdef __cplusplus

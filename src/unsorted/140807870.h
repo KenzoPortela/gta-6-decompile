@@ -67,7 +67,7 @@ struct class_1461d8938 { union { struct class_1461d8938_vtbl *vt; uint64_t f0x0_
 struct class_1461d8938 * ctor(); struct class_1461d8938 * deleting_dtor(uint32_t a2); void dtor();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1461d8938) == 1040, "");
+_Static_assert(sizeof(struct class_1461d8938) == 1640, "");
 struct s_140807870_32 {
     uint8_t _pad_0x0[128];
     union { uint64_t f0x80_64; double f0x80_f64; };
@@ -140,10 +140,10 @@ extern uint64_t g_1475a0ec8;
 
 void sub_140807870(struct s_140807870_0 *a1, double a2);
 void sub_140807af0(struct s_140807af0_0 *a1);
-int8_t sub_140807b30(void *a1);
-void sub_140807b70(void *a1, uint32_t a2);
+void sub_140807b30(void *a1);
+uint64_t sub_140807b70(void *a1, uint32_t a2);
 void sub_140807fb0(struct class_146307460 *a1);
-void sub_140807fe0(struct class_1461da120 *a1);
+uint64_t sub_140807fe0(struct class_1461da120 *a1);
 void sub_140808030(void *a1, struct class_1461d8840 *a2);
 void sub_1408080a0(struct class_1461da120 *a1);
 void sub_140808120(struct class_1461da120 *a1);

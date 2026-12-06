@@ -10,12 +10,12 @@
 #include "unsorted/14544fa40.h"
 #include "unsorted/145457460.h"
 
-void class_1463dea90::vf17()
+uint64_t class_1463dea90::vf17()
 {
-    void *v1, *v4, *v15;
+    void *v1, *v4, *v16;
     uint32_t v2, v11, v13;
     uint128_t v3, v5, v6, v7, v8;
-    uint64_t v9;
+    uint64_t v9, v15;
     struct s_140a2d3a0_32 *v10;
     uint8_t v12;
     float v14;
@@ -62,10 +62,10 @@ void class_1463dea90::vf17()
     v9 = (uint64_t)local_a8;
 L_b2:
     *(uint64_u *)(v9 + 16) = 0x3f80000000000000;
-    sub_1451d1b40(((struct s_140031a00_35 *)(v4)), ((struct s_140001830_35 *)(v9)));
+    v15 = sub_1451d1b40(((struct s_140031a00_35 *)(v4)), ((struct s_140001830_35 *)(v9)));
     if (*(uint8_t *)&g_1497df630 == 1) {
-        v15 = ((char *)((void *)this)) + 5648;
-        memcpy(v15, v4, 1840);
+        v16 = ((char *)((void *)this)) + 5648;
+        memcpy(v16, v4, 1840);
         *(uint64_u *)local_a8 = 0x3f800000;
         *(uint64_u *)&local_a8[8] = 0;
         *(uint64_u *)&local_a8[16] = 0x3f80000000000000;
@@ -73,7 +73,7 @@ L_b2:
         *(uint64_u *)&local_a8[32] = 0;
         *(uint64_u *)&local_a8[40] = 0x3f800000;
         *(uint128_t *)&local_a8[48] = 0;
-        sub_14513f9b0(((struct s_140031a00_35 *)(v15)), local_a8);
+        v15 = sub_14513f9b0(((struct s_140031a00_35 *)(v16)), local_a8);
     }
-    return;
+    return v15;
 }

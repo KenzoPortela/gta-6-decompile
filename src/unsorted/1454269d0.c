@@ -29,7 +29,7 @@ void *sub_1454269d0(void)
     if ((uint64_t)v4 != (uint64_t)v2 + ((uint32_t)v1 << 4) && v4->f0x0_32 == 0x974c7b0e) {
         v8 = (void *)v4->f0x8_64;
         if (v8 != NULL) {
-            v9 = (uint8_t)VCALL(v8, 1)(v8, 0x77b14c55, v3, v5)   != 0 ? v8 : NULL;
+            v9 = ((uint8_t (*)(FD_ANYARGS))VCALL(v8, 1))(v8, 0x77b14c55, v3, v5)   != 0 ? v8 : NULL;
             return v9;
         }
     }

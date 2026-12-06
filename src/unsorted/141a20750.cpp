@@ -40,7 +40,7 @@ int8_t class_14631d450::vf2(struct s_14123ed60_39 *a2)
         v6 = (void *)sub_144d9c140(8, v7 + 128);
         memcpy(v6, v4, v7);
         if (v4 != NULL) {
-            sub_144d9c130(((uint64_t)(v4)));
+            sub_144d9c130(v4);
         }
         this->f0x82_16 = v3 + 16;
         this->f0x78_64 = (uint64_t)v6;
@@ -48,6 +48,6 @@ int8_t class_14631d450::vf2(struct s_14123ed60_39 *a2)
     }
     v8 = (uint16_t)v5;
     this->f0x80_16 = v5 + 1;
-    *(ptr_u *)(((char *)(v6)) + (v8 << 3)) = v2;
+    *(ptr_u *)(v6 + (v8 << 3)) = v2;
     return 1;
 }

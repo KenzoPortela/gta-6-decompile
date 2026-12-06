@@ -16,8 +16,8 @@ __regs_t sub_141422bf0(struct s_141422bf0_0 *a1)
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    uint128_t xmm0;
     uint64_t r8;
+    uint128_t xmm0;
     uint64_t r10;
     uint64_t r11;
     uint64_t v1, v4, v5;

@@ -39,7 +39,7 @@ struct s_14015f080_0;
 struct s_140003fc0_0;
 struct s_140003fc0_0;
 
-void sub_140f17d30(struct s_140f17d30_0 *a1, uint32_t a2, struct s_140f17e90_0 *a3);
+uint64_t sub_140f17d30(struct s_140f17d30_0 *a1, uint32_t a2, struct s_140f17e90_0 *a3);
 void sub_140f17e90(struct s_140f17e90_0 *a1);
 struct s_140f17fb0_0 *sub_140f17fb0(struct s_140f17fb0_0 *a1);
 void sub_140f180f0(struct s_140f180f0_0 *a1);

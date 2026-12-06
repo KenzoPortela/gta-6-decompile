@@ -23,9 +23,11 @@ struct class_14618df80 * deleting_dtor(uint64_t a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14618df80) == 32, "");
 
+struct class_14618df80;
+
 extern const uint8_t g_14618df80[];
 
-void sub_142222540(void);
+struct class_14618df80 *sub_142222540(void);
 
 #ifdef __cplusplus
 }

@@ -3,23 +3,23 @@
 #include "unsorted/14363e470.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14363e470(void)
+struct class_146484160 *sub_14363e470(void)
 {
     struct class_146484160 *v1;
 
-    v1 = (struct class_146484160 *)sub_144d9c160(24);
+    v1 = (struct class_146484160 *)sub_144d9c160(24, 8);
     if (v1 != NULL) {
-        v1->vt = ((struct class_146484160_vtbl *)((void *)&g_146484160));
-        *(uint128_u *)(((char *)((void *)v1)) + 8) = 0;
+        v1->vt = (void *)&g_146484160;
+        *(uint128_u *)((void *)v1 + 8) = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_14363e4a0(uint64_t a1, struct class_146484160 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = ((struct class_146484160_vtbl *)((void *)&g_146484160));
-        *(uint128_u *)(((char *)((void *)a2)) + 8) = 0;
+        a2->vt = (void *)&g_146484160;
+        *(uint128_u *)((void *)a2 + 8) = 0;
     }
     return;
 }
@@ -28,7 +28,7 @@ struct class_146484160 *class_146484160::deleting_dtor(uint32_t a2)
 {
     uint64_t v1;
 
-    this->vt = ((struct class_146484160_vtbl *)((void *)&g_146484160));
+    this->vt = (void *)&g_146484160;
     this->f0xc_32 = 0;
     v1 = this->f0x10_64;
     if (v1 != 0) {
@@ -37,7 +37,7 @@ struct class_146484160 *class_146484160::deleting_dtor(uint32_t a2)
     this->f0x8_32 = 0;
     this->f0x10_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }

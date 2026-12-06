@@ -26,10 +26,12 @@ void sub_14198bb60(uint32_t a1, uint128_t a2)
     }
     v2 = (struct s_14198bbc0_0 *)v1->f0x8_64;
     v3 = v1->f0x4f8_32;
-    if (v2 == NULL || (v3 & 4) != 0) {
-        return;
+    if (v2 != NULL) {
+        if ((v3 & 4) == 0) {
+            sub_14198bbc0(v2, a2); return;
+        }
     }
-    sub_14198bbc0(v2, a2); return;
+    return;
 }
 
 __regs_t sub_14198bbc0(struct s_14198bbc0_0 *a1, uint128_t a2)

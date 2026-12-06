@@ -54,14 +54,14 @@ void sub_142a4bbb0(struct s_142a4bbb0_0 *a1, uint32_t a2, uint128_t a3)
     *(uint32_u *)&local_58[20] = v3;
     *(uint64_u *)&local_58[24] = 0;
     sub_14503e1d0(local_78, local_58);
-    sub_140594980(a1->f0x8_64, local_78);
+    sub_140594980(a1->f0x8_64);
     return;
 }
 
-int16_t sub_142a4bc90(void *a1, uint16_t a2)
+void sub_142a4bc90(void *a1, uint16_t a2)
 {
     *(uint32_u *)(a1 + ((uint64_t)a2 << 2) + 32) = 0;
-    return a2;
+    return;
 }
 
 void sub_142a4bca0(void *a1)

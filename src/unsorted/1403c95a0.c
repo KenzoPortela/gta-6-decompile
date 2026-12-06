@@ -6,7 +6,7 @@ int32_t sub_1403c95a0(uint32_t a1)
 {
     uint32_t v1, v2;
 
-    if (__builtin_expect(!!(a1 != 0), 0)) {
+    if (a1 != 0) {
         v1 = a1;
     } else {
         v2 = *(uint32_u *)(*(uint64_u *)&g_14aad4508 + 264);

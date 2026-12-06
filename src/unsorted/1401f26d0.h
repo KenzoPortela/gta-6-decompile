@@ -203,11 +203,11 @@ extern uint8_t g_148fc01b0[];
 extern uint32_t g_148fc01b4;
 extern uint64_t g_14ab776b8;
 
-void sub_1401f26d0(struct class_1465009c0 *a1, struct s_1401f2cf0_1 *a2);
+uint64_t sub_1401f26d0(struct class_1465009c0 *a1, struct s_1401f2cf0_1 *a2);
 void sub_1401f26e0(void *a1);
 float sub_1401f27d0(uint64_t a1);
 void sub_1401f2960(void);
-void sub_1401f2cf0(struct class_1465009c0 *a1, struct s_1401f2cf0_1 *a2);
+uint64_t sub_1401f2cf0(struct class_1465009c0 *a1, struct s_1401f2cf0_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -48,9 +48,9 @@ int32_t class_146217c00::vf86(struct s_1400016d0_33 *a2)
         } else if ((v3 >> 29) & 1) {
             v4 = 221;
         } else {
-            v6 = (struct s_141fa0a60_34 *)sub_1405c7460(((struct s_14019bd30_0 *)(*(uint64_u *)(sub_144da10f0(v1) + 1616))));
+            v6 = (struct s_141fa0a60_34 *)sub_1405c7460(*(uint64_u *)(sub_144da10f0(v1) + 1616));
             if (v6 == NULL || (v6->f0xd0_32 & 0x7ff) != 36) {
-                sub_144ee9d60(((struct s_144ee9d60_0 *)(local_538)), a2);
+                sub_144ee9d60(local_538, a2);
                 v7 = *(uint64_u *)local_538;
                 if (v7 != 0) {
                     sub_144ee9de0(v7, *(uint32_u *)&local_538[20]);

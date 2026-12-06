@@ -172,9 +172,9 @@ extern const uint8_t g_1464799a0[];
 extern const uint8_t g_1464799d0[];
 extern uint64_t g_146b5df98;
 
-uint64_t sub_14360b000(struct s_14360b000_0 *a1, struct class_146625900 *a2, struct s_140217870_1 *a3, struct s_140217870_0 *a4, uint32_t a5, uint32_t a6, uint32_t a7, uint64_t a8);
+void sub_14360b000(struct s_14360b000_0 *a1, struct class_146625900 *a2, struct s_140217870_1 *a3, struct s_140217870_0 *a4, uint32_t a5, uint32_t a6, uint32_t a7, uint64_t a8);
 void sub_14360b3f0(struct class_146479940 *a1, struct class_146625900 *a2, struct s_140217870_1 *a3, struct s_140217870_0 *a4, uint32_t a5, uint64_t a6);
-uint64_t sub_14360b4f0(struct class_146479940 *a1, void *a2, struct s_14360b4f0_2 *a3, struct s_14360b4f0_3 *a4, uint32_t a5, uint64_t a6);
+void sub_14360b4f0(struct class_146479940 *a1, void *a2, struct s_14360b4f0_2 *a3, struct s_14360b4f0_3 *a4, uint32_t a5, uint64_t a6);
 void sub_14360b730(struct class_146479940 *a1, struct class_146625900 *a2, struct s_140217870_1 *a3, struct s_140217870_0 *a4, uint32_t a5, uint32_t a6, uint64_t a7, uint64_t a8);
 void sub_14360b7d0(void *a1, void *a2, struct s_140217870_1 *a3, struct s_140217870_0 *a4, uint32_t a5);
 void sub_14360b840(void *a1, void *a2, struct s_144db62b0_0 *a3, uint32_t a4);

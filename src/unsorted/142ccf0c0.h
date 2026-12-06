@@ -50,7 +50,9 @@ int32_t vf27(); struct class_14634e140 * ctor(); uint64_t vf20(struct s_142ccf15
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14634e140) == 112, "");
 
-void sub_142ccf0c0(void);
+struct class_14634e140;
+
+struct class_14634e140 *sub_142ccf0c0(void);
 
 #ifdef __cplusplus
 }

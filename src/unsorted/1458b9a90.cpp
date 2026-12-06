@@ -8,15 +8,15 @@ uint64_t class_1465bc570::vf2()
     uint8_t v1, v2, v3, v4, v8, v9;
     uint128_t v5;
     float v6;
-    uint64_t v7, v12, v14;
+    uint64_t v7, v12, v13, v15;
     uint32_t v10;
-    void *v11, *v13;
+    void *v11, *v14;
 
     v1 = this->f0x50_8;
     v2 = ((~v1 << 1) & 2) | v1;
+    v3 = v2;
     this->f0x50_8 = v2;
     if ((v2 & 2) == 0) {
-        v3 = v2;
         v4 = 0;
     } else {
         v5 = this->vt->vf7(this);
@@ -37,15 +37,16 @@ uint64_t class_1465bc570::vf2()
     v10 = this->f0x14_32;
     if (v10 != 0) {
         v11 = (void *)this->f0x18_64;
-        v12 = 0;
+        v12 = (uint64_t)v10 << 3;
+        v13 = 0;
         for (;;) {
-            v13 = *(ptr_u *)(((char *)(v11)) + v12);
-            v14 = VCALL(v13, 1)(v13);
-            v12 = v12 + 8;
-            if ((uint64_t)v10 << 3 == v12) break;
+            v14 = *(ptr_u *)(v11 + v13);
+            v15 = VCALL(v14, 1)(v14);
+            v13 = v13 + 8;
+            if (v12 == v13) break;
         }
     } else {
-        v14 = (v7 & 0xffffffffffffff00) | v9;
+        v15 = (v7 & 0xffffffffffffff00) | v9;
     }
-    return v14;
+    return v15;
 }

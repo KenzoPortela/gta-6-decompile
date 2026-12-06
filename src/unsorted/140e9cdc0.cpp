@@ -11,7 +11,7 @@
 #include "unsorted/1451dc340.h"
 #include "unsorted/14526ac60.h"
 
-void class_1467068d0::sub_140e9cdc0(struct class_14651f720 *a2)
+void class_1467068d0::sub_140e9cdc0(struct s_140200cf0_0 *a2)
 {
     uint128_t v1, v2, v3;
     struct s_140e9cdc0_32 *v4;
@@ -20,22 +20,22 @@ void class_1467068d0::sub_140e9cdc0(struct class_14651f720 *a2)
     uint8_t local_60[37];
 
     if (this->f0xf8_64 != 0) {
-        if ((uint8_t)sub_14526ac60(((struct s_140018d40_0 *)(((char *)((void *)this)) + 248))) == 0) {
+        if ((uint8_t)sub_14526ac60((void *)this + 248) == 0) {
             return;
         }
     }
     if (this->f0x108_64 != 0) {
-        if ((uint8_t)sub_14526ac60(((struct s_140018d40_0 *)(((char *)((void *)this)) + 264))) == 0) {
+        if ((uint8_t)sub_14526ac60((void *)this + 264) == 0) {
             return;
         }
     }
     if (this->f0x118_64 != 0) {
-        if ((uint8_t)sub_14526ac60(((struct s_140018d40_0 *)(((char *)((void *)this)) + 280))) == 0) {
+        if ((uint8_t)sub_14526ac60((void *)this + 280) == 0) {
             return;
         }
     }
     if (this->f0x128_64 != 0) {
-        if ((uint8_t)sub_14526ac60(((struct s_140018d40_0 *)(((char *)((void *)this)) + 296))) == 0) {
+        if ((uint8_t)sub_14526ac60((void *)this + 296) == 0) {
             return;
         }
     }
@@ -45,8 +45,8 @@ void class_1467068d0::sub_140e9cdc0(struct class_14651f720 *a2)
     *(uint32_u *)&local_60[32] = 0;
     *(uint8_t *)&local_60[36] = 0;
     v1 = this->sub_140cfe800(this->f0x40_32);
-    v2 = sub_145100b40(((struct class_146707380 *)(this)));
-    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(this,   &v3);
+    v2 = sub_145100b40(this);
+    sub_145100b00(this,   &v3);
     v4 = (struct s_140e9cdc0_32 *)this->f0x8_64;
     v5 = v4->f0x50_64;
     *(uint64_u *)local_60 = v5;
@@ -55,7 +55,7 @@ void class_1467068d0::sub_140e9cdc0(struct class_14651f720 *a2)
     if (0.0f >= v6) {
         return;
     }
-    this->f0x138_32 = (uint32_t)sub_140e9cf10(a2, ((char *)((void *)v4)) + 96, ((struct s_140e9cf90_2 *)(local_60)));
+    this->f0x138_32 = (uint32_t)sub_140e9cf10(a2, (void *)v4 + 96, local_60);
     return;
 }
 
@@ -71,7 +71,7 @@ int32_t sub_140e9cf10(struct s_140e9cf10_0 *a1, void *a2, struct s_140e9cf90_2 *
     if (v1 == NULL) {
         return 0;
     }
-    v2 = (uint32_t)sub_140e9cf90(((struct class_14651f8c0 *)(v1)), a2, a3, 0);
+    v2 = (uint32_t)sub_140e9cf90(v1, a2, a3, 0);
     if (v2 == 0) {
         v3 = 0;
     } else {

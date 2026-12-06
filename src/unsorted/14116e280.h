@@ -29,7 +29,7 @@ struct s_140cf25b0_0;
 extern const uint8_t g_146472590[];
 extern uint16_t g_14ab5cec2;
 
-void sub_14116e280(struct s_14116e280_0 *a1, void *a2, uint32_t a3);
+uint64_t sub_14116e280(struct s_14116e280_0 *a1, void *a2, uint32_t a3);
 int32_t sub_14116e2d0(void *a1, uint32_t a2);
 int32_t sub_14116e320(struct s_14116e320_0 *a1);
 struct class_146472590 *sub_14116e340(uint32_t a1);

@@ -16,9 +16,9 @@ struct class_146719fb0 *class_146719fb0::ctor()
 {
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
-    this->vt = ((struct class_146719fb0_vtbl *)((void *)&g_146719fb0));
+    this->vt = (void *)&g_146719fb0;
     this->f0x18_64 = 0;
     this->f0x20_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 40) = 0;
+    *(uint128_u *)((void *)this + 40) = 0;
     return this;
 }

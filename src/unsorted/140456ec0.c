@@ -16,12 +16,14 @@ void sub_140456ed0(void)
 
 void sub_140456ee0(uint8_t a1)
 {
+    uint32_t v1, v2;
+
     if (*(uint8_t *)&g_14758a010 == 1) {
         *(uint8_t *)&g_14758a010 = 0;
         if (a1 == 0) {
-            *(uint32_u *)&g_149095b08 = *(uint32_u *)&g_149095b08 - 1;
+            v1 = atomic_add32((uint64_t)&g_149095b08, 0xffffffff);
         }
-        *(uint32_u *)&g_148562620 = *(uint32_u *)&g_148562620 - 1;
+        v2 = atomic_add32((uint64_t)&g_148562620, 0xffffffff);
     }
     return;
 }

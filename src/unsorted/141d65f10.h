@@ -30,9 +30,9 @@ extern uint8_t g_1476d5440;
 extern uint8_t g_1476d5441;
 
 void sub_141d65f10(uint32_t a1);
-int8_t sub_141d66050(void);
+void sub_141d66050(void);
 void sub_141d66080(void *a1);
-void sub_141d660e0(void);
+uint64_t sub_141d660e0(void);
 
 #ifdef __cplusplus
 }

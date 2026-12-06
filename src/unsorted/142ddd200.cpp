@@ -11,18 +11,18 @@ int8_t sub_142ddd200(struct s_142ddd200_0 *a1)
 {
     uint32_t local_14;
 
-    sub_142ddd270(((struct s_142350ba0_1 *)(a1)), &local_14);
+    sub_142ddd270(a1, &local_14);
     return (a1->f0x68_32 - 1 < 2) & (local_14 != 0);
 }
 
 struct s_140118050_0 *class_14637d140::vf20(struct s_140118050_0 *a2)
 {
     *(v256_u *)a2 = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)a2)) + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a2 + 32) = v256(0, 0, 0, 0);
     a2->f0x0_32 = 0x3f800000;
     a2->f0x14_32 = 0x3f800000;
     a2->f0x28_32 = 0x3f800000;
-    this->vt->vf15(this, ((char *)((void *)a2)) + 48);
+    this->vt->vf15(this, (void *)a2 + 48);
     return a2;
 }
 

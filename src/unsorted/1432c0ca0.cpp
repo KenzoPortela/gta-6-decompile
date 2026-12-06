@@ -31,10 +31,10 @@ void sub_1432c0ca0(void)
             *(uint32_u *)&g_14a4a038c = v6;
             v5 = v6;
         }
-        v4 = ((char *)(v4)) + 8;
+        v4 = v4 + 8;
     }
     if (v2 != NULL) {
-        sub_144d9c130(((uint64_t)(v2)));
+        sub_144d9c130(v2);
     }
     *(uint32_u *)&g_14a4a0388 = 0;
     *(uint64_u *)&g_14a4a0390 = 0;

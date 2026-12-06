@@ -72,7 +72,7 @@ void sub_140c169f0(struct s_144e6b090_0 *a1)
 
 void sub_140c16b30(void *a1)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2;
     uint8_t local_18[16];
 

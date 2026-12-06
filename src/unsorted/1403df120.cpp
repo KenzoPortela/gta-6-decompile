@@ -16,7 +16,7 @@ struct class_146678340 *class_146678340::vf0(uint32_t a2)
 
 void class_14668b4c0::sub_1403df150()
 {
-    sub_144ea30b0(64, ((struct class_146675620 *)(this))); return;
+    sub_144ea30b0(64, ((struct class_1466768c0 *)(this))); return;
 }
 
 void class_146678340::ctor()

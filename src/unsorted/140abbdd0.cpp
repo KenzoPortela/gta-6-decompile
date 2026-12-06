@@ -8,22 +8,24 @@
 #include "unsorted/144e7f410.h"
 #include "unsorted/14517acc0.h"
 
-void class_146568df0::vf107(uint32_t a2)
+uint64_t class_146568df0::vf107(uint32_t a2)
 {
     struct s_140abbdd0_32 *v1;
-    void *v2;
+    void *v2, *v3;
 
     v1 = (struct s_140abbdd0_32 *)this->f0x9bb0_64;
     sub_14517acc0(v1, a2, 0);
-    if ((*(uint32_u *)v1->f0x12198_64 & 0xc000000) != 0) {
-        return;
-    }
-    if ((uint8_t)sub_144e88f60(v1) == 0) {
-        return;
-    }
     v2 = (void *)v1->f0x12198_64;
-    while ((*(uint32_u *)v2 & 0xe000000) != 0x2000000) {
-        sub_140037a50(v2, 0, 1);
+    if ((*(uint32_u *)v2 & 0xc000000) != 0) {
+        return (uint64_t)v2;
     }
-    sub_140056cb0(v1, __noarg, __noarg); return;
+    v2 = (void *)sub_144e88f60(v1);
+    if ((uint8_t)(uint64_t)v2 == 0) {
+        return (uint64_t)v2;
+    }
+    v3 = (void *)v1->f0x12198_64;
+    while ((*(uint32_u *)v3 & 0xe000000) != 0x2000000) {
+        sub_140037a50(v3, 0, 1);
+    }
+    return sub_140056cb0(v1, __noarg, __noarg);
 }

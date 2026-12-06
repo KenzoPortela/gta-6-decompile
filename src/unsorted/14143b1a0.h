@@ -110,7 +110,7 @@ struct s_14143b1a0_34;
 struct s_140040120_33;
 
 void sub_14143b1a0(void *a1, struct s_14143b1a0_1 *a2);
-int8_t sub_14143cba0(void *a1, struct s_14143cba0_1 *a2);
+void sub_14143cba0(void *a1, struct s_14143cba0_1 *a2);
 void sub_14143cbe0(struct s_14143cbe0_0 *a1);
 
 #ifdef __cplusplus

@@ -24,6 +24,7 @@ extern "C" {
 #define s_140552700_2 s_1405525d0_33
 #define s_1405527d0_32 s_1400095e0_35
 #define s_1405527d0_33 s_1400095e0_35
+#define s_140552b20_32 s_140552b20_16
 #define s_140552bc0_32 s_1400c3e00_32
 #define s_140552f10_1 s_1402624a0_1
 #define s_140552f40_32 s_1400065c0_32
@@ -82,7 +83,7 @@ _Static_assert(sizeof(struct class_14669adb0_vtbl) == 224, "");
     };
 struct class_1465e2a40 { union { struct class_1465e2a40_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465e2a40 
 #ifdef __cplusplus
-struct class_1465e2a40 * ctor(struct s_140014c20_0 *a2); struct class_1465e2a40 * deleting_dtor(uint32_t a2); void dtor(); void vf14(uint64_t a2, uint32_t a3, void *a4); void vf15(uint64_t a2, uint8_t a3, uint32_t a4, uint64_t a5, uint64_t a6);
+int32_t vf14(uint64_t a2, uint32_t a3, void *a4); int32_t vf15(uint64_t a2, uint8_t a3, uint32_t a4, uint64_t a5, uint64_t a6); struct class_1465e2a40 * ctor(struct s_140014c20_0 *a2); struct class_1465e2a40 * deleting_dtor(uint32_t a2); void dtor();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465e2a40) == 48, "");
@@ -135,12 +136,12 @@ struct s_1405527d0_1 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1405527d0_1) == 278, "");
-struct s_140552b20_32 {
+struct s_140552b20_16 {
     uint32_t f0x0_32;
     uint8_t _pad_0x4[260];
     uint32_t f0x108_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140552b20_32) == 268, "");
+_Static_assert(sizeof(struct s_140552b20_16) == 268, "");
 struct s_140552f30_1 {
     uint8_t _pad_0x0[1110];
     uint8_t f0x456_8;
@@ -226,16 +227,16 @@ void sub_140552680(struct s_1405526a0_0 *a1, uint64_t a2);
 void sub_1405526a0(struct s_1405526a0_0 *a1);
 void sub_1405526b0(struct s_1405526b0_0 *a1);
 void sub_140552700(struct s_1403adf40_0 *a1, uint64_t a2, struct s_140552700_2 *a3);
-int32_t sub_1405527d0(struct s_1405527d0_0 *a1, struct s_1405527d0_1 *a2, uint8_t a3);
+void sub_1405527d0(struct s_1405527d0_0 *a1, struct s_1405527d0_1 *a2, uint8_t a3);
 void sub_140552a80(struct s_140552300_0 *a1, uint64_t a2, uint32_t a3, uint128_t a4, uint64_t a5, uint8_t a6);
 void sub_140552b20(struct s_140552b20_0 *a1);
 int8_t sub_140552b50(struct s_140552b50_0 *a1, uint32_t a2, float a3);
 void sub_140552bc0(struct s_140552bc0_0 *a1, void *a2, uint8_t a3);
-void sub_140552f00(void);
-int32_t sub_140552f20(void *a1, int32_t a2);
+int32_t sub_140552f00(void);
+void sub_140552f20(void *a1, int32_t a2);
 int32_t sub_140553000(struct s_140553000_0 *a1);
-void sub_140553110(struct s_140553230_0 *a1, uint32_t a2, uint32_t a3, void *a4);
-void sub_140553230(struct s_140553230_0 *a1, uint32_t a2, float a3, uint32_t a4, uint64_t a5, uint64_t a6);
+uint64_t sub_140553110(struct s_140553230_0 *a1, uint32_t a2, uint32_t a3, void *a4);
+uint64_t sub_140553230(struct s_140553230_0 *a1, uint32_t a2, float a3, uint32_t a4, uint64_t a5, uint64_t a6);
 uint128_t sub_140553550(void *a1);
 void sub_140553570(struct s_140553570_0 *a1);
 void sub_140553660(uint64_t a1, uint32_t a2, struct s_140553950_0 *a3, void *a4, uint8_t a5);
@@ -243,10 +244,10 @@ void sub_140553950(struct s_140553950_0 *a1, uint64_t a2, uint64_t a3);
 int8_t sub_140553ba0(struct class_14669adb0 *a1);
 uint64_t sub_140553ca0(struct class_1465e2ae0 *a1, int32_t a2, uint8_t a3, uint32_t a4, uint64_t a5, uint64_t a6);
 void sub_140553e00(void *a1, void *a2, void *a3, uint32_t a4, uint8_t a5);
-void sub_140554080(uint64_t a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7);
+int32_t sub_140554080(uint64_t a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7);
 int32_t sub_140554220(uint64_t a1, void *a2, void *a3, void *a4, uint64_t a5);
 void sub_140554340(void *a1, void *a2, uint64_t a3, struct s_140554340_3 *a4);
-void sub_140554530(struct s_140553230_0 *a1, uint32_t a2, uint8_t a3, uint32_t a4, uint64_t a5, uint64_t a6);
+uint64_t sub_140554530(struct s_140553230_0 *a1, uint32_t a2, uint8_t a3, uint32_t a4, uint64_t a5, uint64_t a6);
 int32_t sub_140554740(struct s_140554740_0 *a1);
 
 #ifdef __cplusplus

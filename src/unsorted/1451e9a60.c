@@ -4,12 +4,12 @@
 #include "unsorted/14032c3a0.h"
 #include "unsorted/1443666b0.h"
 
-uint64_t sub_1451e9a60(struct s_1451e9a60_0 *a1, struct s_1451e9a60_1 *a2, uint128_t a3)
+void sub_1451e9a60(struct s_1451e9a60_0 *a1, struct s_1451e9a60_1 *a2, uint128_t a3)
 {
     uint32_t v1;
     uint64_t v2, v13;
-    uint128_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v14;
-    void *v12;
+    uint128_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v15;
+    void *v12, *v14;
 
     v1 = a2->f0x78_32;
     a1->f0x21_8 = 1;
@@ -36,16 +36,16 @@ uint64_t sub_1451e9a60(struct s_1451e9a60_0 *a1, struct s_1451e9a60_1 *a2, uint1
         v12 = (void *)a2 + 32;
         v13 = 2;
         for (;;) {
-            __unknown("unlifted vcvtps2ph",   *(uint32_u *)v12,   &v14);
-            *(uint16_u *)((void *)a1 + ((uint64_t)(uint16_t)v13 << 1) + 12) = v14;
+            v14 = v12 + 12;
+            __unknown("unlifted vcvtps2ph",   *(uint32_u *)v12,   &v15);
+            *(uint16_u *)((void *)a1 + ((uint64_t)(uint16_t)v13 << 1) + 12) = v15;
             if (v13 - v2 != 1) {
-                v12 = v12 + 12;
+                v12 = v14;
                 v13 = v13 + 1;
             } else {
-                v2 = -v2;
                 break;
             }
         }
     }
-    return v2;
+    return;
 }

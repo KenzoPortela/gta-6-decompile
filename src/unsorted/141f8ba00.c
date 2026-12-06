@@ -5,12 +5,12 @@
 
 int32_t sub_141f8ba00(uint32_t a1, void *a2)
 {
-    uint64_t v1, v5, v7;
+    uint64_t v1, v5, v7, v8;
     uint32_t v2;
     struct s_141f8ba00_32 *v3;
     uint16_t v4;
     void *v6;
-    bool v8;
+    bool v9;
 
     v1 = sub_144fc21d0(a2, 0);
     v2 = *(uint32_u *)&g_14764e390;
@@ -32,16 +32,17 @@ int32_t sub_141f8ba00(uint32_t a1, void *a2)
         v5 = 0;
     } else {
         v6 = (void *)v3->f0x8_64;
-        v7 = 0;
+        v7 = ((uint64_t)v4 << 2) - 4;
+        v8 = 0;
         v5 = 0;
         for (;;) {
-            v8 = *(uint32_u *)(v6 + v7) == a1;
-            v5 = (v5 & 0xffffffffffffff00) | (uint8_t)v8;
-            if (v8) {
+            v9 = *(uint32_u *)(v6 + v8) == a1;
+            v5 = (v5 & 0xffffffffffffff00) | (uint8_t)v9;
+            if (v9) {
                 return v5;
             }
-            if (((uint64_t)v4 << 2) - 4 != v7) {
-                v7 = v7 + 4;
+            if (v7 != v8) {
+                v8 = v8 + 4;
             } else {
                 break;
             }

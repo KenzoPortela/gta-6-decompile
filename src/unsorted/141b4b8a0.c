@@ -61,15 +61,15 @@ __regs_t sub_141b4b8a0(struct s_141b4b8a0_0 *a1)
     if ((v11 & 2) != 0) {
         v2 = (void *)sub_144dd9c70(v12, 0xd30a036b);
     } else {
-        v2 = (void *)((void * (*)(FD_ANYARGS))sub_1452cd000)(v12, 0xd30a036b,   &xmm0);
+        v2 = (void *)sub_1452cd000(v12, 0xd30a036b,   &xmm0);
     }
     if (v2 != NULL) {
         v13 = sub_1410c9ca0(a1->f0x0_32);
-        v14 = (struct s_1419c9400_0 *)((void * (*)(FD_ANYARGS))sub_1410c9cc0)(*(uint32_u *)(v2 + 104), *(uint64_u *)(v2 + 112), (uint32_t)v13, a1->f0x8_64,   &xmm0);
+        v14 = (struct s_1419c9400_0 *)sub_1410c9cc0(*(uint32_u *)(v2 + 104), *(uint64_u *)(v2 + 112), (uint32_t)v13, a1->f0x8_64,   &xmm0);
         if (v14 == NULL) {
             v2 = (void *)v14;
         } else {
-            ((void (*)(FD_ANYARGS))sub_1419c9400)(v14,   &xmm0);
+            sub_1419c9400(v14,   &xmm0);
             v15 = *(uint32_u *)(v2 + 312);
             if (v15 != 0) {
                 *(uint32_u *)(v2 + 312) = v15 - 1;

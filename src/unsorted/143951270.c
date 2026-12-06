@@ -4,7 +4,7 @@
 #include "unsorted/14000a040.h"
 #include "unsorted/14185c480.h"
 
-void sub_143951270(void *a1)
+uint64_t sub_143951270(void *a1)
 {
-    sub_14185c480(*(uint32_u *)a1, *(uint32_u *)&g_14abbef4c); return;
+    return sub_14185c480(*(uint32_u *)a1, *(uint32_u *)&g_14abbef4c);
 }

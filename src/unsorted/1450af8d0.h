@@ -141,7 +141,7 @@ void sub_1450b06c0(uint16_t a1, float a2);
 void sub_1450b0730(struct s_1450b0730_0 *a1, struct s_1450b0730_1 *a2, struct s_1450b0730_2 *a3, struct s_1450b0730_3 *a4, uint8_t a5, uint64_t a6);
 void sub_1450b09a0(uint16_t a1, void *a2, float a3);
 int8_t sub_1450b09f0(void *a1, void *a2, void *a3);
-uint64_t sub_1450b0a40(struct s_1450b0a40_0 *a1, void *a2, void *a3);
+void sub_1450b0a40(struct s_1450b0a40_0 *a1, void *a2, void *a3);
 int8_t sub_1450b0d00(struct s_1450b0d00_0 *a1, struct s_1450b0d00_1 *a2);
 
 #ifdef __cplusplus

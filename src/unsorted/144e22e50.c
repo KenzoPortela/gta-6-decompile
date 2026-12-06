@@ -35,10 +35,10 @@ void sub_144e22ed0(struct s_144e22ed0_0 *a1, void *a2)
     if (v1 != (uint64_t)class_1465e67d0__vf11) {
         ((fn_t)v1)(a1, a2, class_1465e67d0__vf11); return;
     }
-    class_1465e67d0__vf11((struct class_1465e67d0 *)a1, a2); return;
+    class_1465e67d0__vf11((struct class_1465e67d0 *)a1, a2, 240); return;
 }
 
-void class_1465e67d0__vf11(struct class_1465e67d0 *self, void *a2)
+void *class_1465e67d0__vf11(struct class_1465e67d0 *self, void *a2)
 {
     struct s_144e22ef0_32 *v1;
     uint64_t v2, v3;
@@ -52,17 +52,17 @@ void class_1465e67d0__vf11(struct class_1465e67d0 *self, void *a2)
         if (v3 == (uint64_t)class_1465e6e10__vf19) {
             *(uint64_u *)a2 = 0x3f8000003f800000;
             *(uint64_u *)(a2 + 8) = 0x3f8000003f800000;
-            return;
+            return a2;
         }
         if (v3 == (uint64_t)sub_144e47ed0) {
             sub_144e47ed0(v1, a2, v2);
-            return;
+            return a2;
         }
         if (v3 == (uint64_t)sub_144e48520) {
             sub_144e48520(v1, a2);
-            return;
+            return a2;
         }
     }
     ((fn_t)v3)(v1, a2, v2);
-    return;
+    return a2;
 }

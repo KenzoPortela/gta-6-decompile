@@ -6,12 +6,13 @@
 #include "unsorted/140591410.h"
 #include "unsorted/14530d380.h"
 
-void class_1461aa630::vf8(struct class_1463178b0 *a2)
+uint64_t class_1461aa630::vf8(struct class_1463178b0 *a2)
 {
-    uint128_t v1;
-    struct s_141f6b640_32 *v2;
-    struct s_14530e230_0 *v3;
-    void *v4;
+    uint32_t v1;
+    uint128_t v2;
+    struct s_141f6b640_32 *v3;
+    struct s_14530e230_0 *v4;
+    void *v5;
     uint32_t local_58;
     uint32_t local_54;
     uint64_t local_50;
@@ -19,17 +20,20 @@ void class_1461aa630::vf8(struct class_1463178b0 *a2)
 
     a2->vt->vf1(a2, &local_54);
     sub_140591580(&local_58);
-    if (local_54 == local_58) {
-        v1 = this->f0x40_64;
+    v1 = local_54;
+    if (v1 == local_58) {
+        v2 = this->f0x40_64;
         if (this->f0x48_8 == 1) {
-            v2 = (struct s_141f6b640_32 *)sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64)));
-            v3 = (struct s_14530e230_0 *)v2->f0x70_64;
-            local_48 = v2->f0x108_64;
-            sub_14530e230(v3, &local_48, &local_50);
-            v1 = v_fmul32x4((uint128_t)local_50, v1);
+            v3 = (struct s_141f6b640_32 *)sub_14530dc70(this->f0x30_64);
+            v4 = (struct s_14530e230_0 *)v3->f0x70_64;
+            local_48 = v3->f0x108_64;
+            sub_14530e230(v4, &local_48, &local_50);
+            v2 = v_fmul32x4((uint128_t)local_50, v2);
         }
-        v4 = (void *)a2->f0x8_64;
-        *(uint64_u *)v4 = v_fadd32x4((uint128_t)*(uint64_u *)v4, v1);
+        v5 = (void *)a2->f0x8_64;
+        *(uint64_u *)v5 = v_fadd32x4((uint128_t)*(uint64_u *)v5, v2);
+    } else {
+        v5 = (void *)(uint64_t)v1;
     }
-    return;
+    return (uint64_t)v5;
 }

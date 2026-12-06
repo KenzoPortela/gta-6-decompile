@@ -9,7 +9,7 @@ int8_t class_1466fe170::vf7(struct s_141400bb0_1 *a2)
     uint32_t v2, v3;
     uint8_t v4;
 
-    if ((uint8_t)this->vt->vf2(this)   == 0 || a2->f0x8_32 != this->f0x8_32) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf2)(this)   == 0 || a2->f0x8_32 != this->f0x8_32) {
         return 0;
     }
     v1 = this->f0x18_64;

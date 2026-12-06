@@ -26,7 +26,7 @@ void sub_1459bfa50(void);
 void sub_1459bfa60(void);
 void sub_1459bfa70(void);
 void sub_1459bfa80(void);
-uint128_t sub_1459bfa90(void);
+void sub_1459bfa90(void);
 void sub_1459bfb20(void);
 void sub_1459bfc10(void);
 void sub_1459bfc20(void);

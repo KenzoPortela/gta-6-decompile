@@ -17,15 +17,14 @@ void class_1466975c0::vf4()
     v1 = 8;
     v2 = 0;
     for (;;) {
-        v3 = ((struct s_1400189b0_35 *)(*(ptr_u *)(this->f0x10_64 + v1)));
-        v4 = v3->f0x10_32;
-        v3->f0x10_32 = v4 - 1;
+        v3 = *(ptr_u *)(this->f0x10_64 + v1);
+        v4 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1);
         }
         v2 = v2 + 1;
-        if (v2 >= this->f0x18_16) break;
         v1 = v1 + 16;
+        if (v2 >= this->f0x18_16) break;
     }
     sub_145a63f10(this); return;
 }

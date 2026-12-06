@@ -3,13 +3,13 @@
 #include "unsorted/145f2c900.h"
 #include "unsorted/144e7f410.h"
 
-void class_14668c120__vf5(uint64_t a1, void *a2)
+uint64_t class_14668c120__vf5(uint64_t a1, void *a2)
 {
     uint64_t v1;
 
     v1 = *(uint64_u *)(*(uint64_u *)a2 + 104);
     if (v1 != (uint64_t)sub_144e89130) {
-        ((fn_t)v1)(a2, a2); return;
+        return ((fn_t)v1)(a2, a2);
     }
-    return;
+    return v1;
 }

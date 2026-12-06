@@ -64,7 +64,7 @@ int8_t sub_1447b3df0(uint64_t a1, uint32_t a2, void *a3)
 {
     uint64_t v1, v2, v4, v5;
     void *v3, *v10;
-    uint32_t v6, v7, v11;
+    uint32_t v6, v7, v11, v13;
     struct s_1447b3df0_32 *v8;
     struct s_1447b3df0_33 *v9;
     uint8_t v12;
@@ -74,13 +74,11 @@ int8_t sub_1447b3df0(uint64_t a1, uint32_t a2, void *a3)
     v3 = *(ptr_u *)&g_149e4ebb8;
     v4 = (((v2 >> 33) ^ v2) % *(uint32_u *)&g_149e4ebc0) << 4;
     v5 = (uint64_t)v3 + v4 + 8;
-    v6 = *(uint32_u *)v5;
-    *(uint32_u *)v5 = v6 == 0 ? 0xffffffff : v6;
+    v6 = atomic_cas32(v5, 0, 0xffffffff);
     if (-v6 != 0) {
         do {
             pause();
-            v7 = *(uint32_u *)v5;
-            *(uint32_u *)v5 = v7 == 0 ? 0xffffffff : v7;
+            v7 = atomic_cas32(v5, 0, 0xffffffff);
         } while (-v7 != 0);
         v3 = *(ptr_u *)&g_149e4ebb8;
     }
@@ -119,7 +117,7 @@ int8_t sub_1447b3df0(uint64_t a1, uint32_t a2, void *a3)
         }
         v8 = (struct s_1447b3df0_32 *)v8->f0x30_64;
     }
-    *(uint32_u *)v5 = *(uint32_u *)v5 + 1;
+    v13 = atomic_add32(v5, 1);
     return v12;
 }
 

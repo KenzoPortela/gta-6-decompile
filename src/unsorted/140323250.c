@@ -34,8 +34,7 @@ void sub_140323250(void *a1, void *a2)
     if ((v2 & 0x10000ff) != 0) {
         return;
     }
-    v3 = v1->f0x48_32;
-    v1->f0x48_32 = v2 == v3 ? v2 | 0x1000000 : v3;
+    v3 = atomic_cas32((uint64_t)&v1->f0x48_32, v2, v2 | 0x1000000);
     if (v2 != v3) {
         return;
     }

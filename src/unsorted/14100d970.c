@@ -7,7 +7,7 @@
 #include "unsorted/14100db40.h"
 #include "unsorted/144f66610.h"
 
-void sub_14100d970(struct s_14100d970_0 *a1, uint32_t a2, uint64_t a3, uint128_t a4)
+void sub_14100d970(struct s_14100d970_0 *a1, uint32_t a2, uint8_t a3, uint128_t a4)
 {
     uint32_t v1, v6, v8, v10, v11;
     uint64_t v2, v3, v5, v7;
@@ -47,13 +47,13 @@ void sub_14100d970(struct s_14100d970_0 *a1, uint32_t a2, uint64_t a3, uint128_t
         v10 = a2 & 0x3fffff;
         v11 = v10 != 0x3fffff ? v10 : 0xffffffff;
         if ((*(uint32_u *)(a1->f0x2b0_64 + ((uint64_t)(v11 >> 5) << 2)) >> (v11 & 0x1f)) & 1) {
-            sub_14100dac0(a1, a2, __noarg, a4); return;
+            sub_14100dac0(a1, a2, a3, a4); return;
         }
     }
     return;
 }
 
-void sub_14100dac0(struct s_14003b530_0 *a1, uint32_t a2, uint64_t a3, uint128_t a4)
+void sub_14100dac0(struct s_14003b530_0 *a1, uint32_t a2, uint8_t a3, uint128_t a4)
 {
-    sub_140a83f00(a1, a2, __noarg, a4); return;
+    sub_140a83f00(a1, a2, a3, a4); return;
 }

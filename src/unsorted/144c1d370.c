@@ -13,7 +13,7 @@ uint64_t sub_144c1d370(void)
     if ((uint8_t)v1 != 0) {
         v1 = *(uint64_u *)&g_14aae3818;
         if (v1 != 0) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_143242f90)(*(uint64_u *)v1);
+            return sub_143242f90(*(uint64_u *)v1);
         }
     }
     return   v1;

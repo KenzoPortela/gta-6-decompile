@@ -13,7 +13,6 @@
 #include "unsorted/1400c8190.h"
 #include "unsorted/1400f1480.h"
 #include "unsorted/140103c40.h"
-#include "unsorted/1401ea720.h"
 #include "unsorted/1401ef860.h"
 #include "unsorted/1403dc2f0.h"
 #include "unsorted/1403dee50.h"
@@ -112,7 +111,7 @@ void sub_144c2d040(void *a1)
                                 v14 = v18;
                             } else {
                                 v19 = *(uint8_t *)(v12 + 29);
-                                if (v19 == 30) goto L_144c2d1d6;
+                                if (v19 == 30) goto L_b13;
                                 v14 = v19;
                             }
                         }
@@ -133,7 +132,7 @@ void sub_144c2d040(void *a1)
             goto L_b18;
         }
     }
-L_144c2d1d6:
+L_b13:
     *(v256_u *)local_138 = v256(0, 0, 0, 0);
     *(v256_u *)&local_138[32] = v256(0, 0, 0, 0);
     *(uint32_u *)local_138 = 0x3f800000;
@@ -275,7 +274,7 @@ void sub_144c2d830(void *a1, struct s_144c2d830_1 *a2, struct s_144c2d830_2 *a3,
     uint32_t local_ac;
     uint8_t local_a8[6];
 
-    v1 = (uint32_t)VCALL(a2, 1)(a2);
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2);
     if (v1 == 3) {
         v2 = (void *)sub_140657ad0(a1);
         if (v2 == NULL) {

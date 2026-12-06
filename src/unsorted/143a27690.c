@@ -5,8 +5,11 @@
 
 void sub_143a27690(uint64_t a1, void *a2)
 {
+    void *v1;
+
     if (a2 != NULL) {
-        sub_145bc6010(a2 + 220); return;
+        v1 = a2 + 220;
+        sub_145bc6010(v1); return;
     }
     return;
 }

@@ -7,13 +7,14 @@
 #include "unsorted/144fc9930.h"
 #include "unsorted/144fd8e70.h"
 
-uint64_t sub_141c85d20(void *a1, uint64_t a2)
+struct s_1406b19e0_16 *sub_141c85d20(void *a1, uint64_t a2)
 {
     void *v1, *v6, *v13, *v16, *v17, *v19, *v25, *v33, *v35, *v41, *v43;
-    uint64_t v2, v3, v5, v7, v9, v10, v14, v21, v22, v28, v30, v37, v38, v42;
+    uint64_t v2, v3, v5, v7, v9, v10, v14, v21, v22, v28, v30, v37, v38;
     uint32_t v4, v8, v11, v12, v20, v23, v24, v26, v29, v31, v32, v34, v36, v39, v40;
     uint8_t v15, v27;
     int32_t v18;
+    struct s_1406b19e0_16 *v42;
     uint8_t local_4a8[40];
     uint64_t local_480;
     uint8_t local_478[40];
@@ -199,7 +200,7 @@ uint64_t sub_141c85d20(void *a1, uint64_t a2)
             }
         }
     }
-    v42 = sub_1406b19e0(*(uint64_u *)&local_450[8], *(uint32_u *)&local_450[4], 0);
+    v42 = (struct s_1406b19e0_16 *)sub_1406b19e0(*(uint64_u *)&local_450[8], *(uint32_u *)&local_450[4], 0);
     *(uint32_u *)&local_450[4] = 0;
     v43 = *(ptr_u *)&local_450[8];
     if ((void *)local_440 != v43 && v43 != NULL) {

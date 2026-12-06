@@ -10,7 +10,7 @@ extern "C" {
 #define s_1427eb480_33 s_140014c20_0
 #define s_1427eb510_32 s_140004ce0_1
 #define s_1427eb590_33 s_142391f30_32
-#define s_1427eb590_34 s_140003ab0_36
+#define s_1427eb590_34 s_140001140_32
 
 #define FD_SLOTS_class_1462ec860 FD_SLOTS_class_146209118 \
     fn_t vf1; \
@@ -192,17 +192,17 @@ extern uint64_t g_146916f50;
 extern uint32_t g_146916f60;
 extern uint32_t g_146916f80;
 
-void class_1462ec930__vf2(uint64_t a1, void *a2);
-void class_1462ec930__vf18(void);
-void class_1462ec930__vf19(void);
-void class_1462ec930__vf25(void);
-void sub_1427eb590(uint32_t a1);
+void *class_1462ec930__vf2(uint64_t a1, void *a2);
+int8_t class_1462ec930__vf18(void);
+uint64_t class_1462ec930__vf19(void);
+int32_t class_1462ec930__vf25(void);
+uint64_t sub_1427eb590(uint32_t a1);
 void sub_1427ebce0(void *a1);
 void sub_1427ebd30(void *a1);
 struct class_14659e650 *sub_1427ebd40(void);
 void sub_1427ebd50(uint64_t a1, struct class_1462ec860 *a2);
-void class_1462ec860__vf1(uint64_t a1, void *a2);
-void class_1462ec860__vf2(uint64_t a1, void *a2);
+int8_t class_1462ec860__vf1(uint64_t a1, void *a2);
+void *class_1462ec860__vf2(uint64_t a1, void *a2);
 void sub_1427ebdc0(void *a1);
 
 #ifdef __cplusplus

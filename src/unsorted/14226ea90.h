@@ -35,7 +35,7 @@ struct class_146197590;
 int8_t sub_14226ea90(struct s_14226ea90_0 *a1, void *a2);
 int8_t sub_14226ead0(struct s_14226ead0_0 *a1, void *a2);
 int32_t sub_14226eb20(struct s_14226eb20_0 *a1, uint64_t a2, struct s_140674770_0 *a3, float a4);
-void sub_14226ebd0(struct class_146197590 *a1, struct s_140c9dc90_0 *a2);
+int32_t sub_14226ebd0(struct class_146197590 *a1, struct s_140c9dc90_0 *a2);
 
 #ifdef __cplusplus
 }

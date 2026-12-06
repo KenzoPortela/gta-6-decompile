@@ -19,8 +19,8 @@ void sub_1416a2690(struct s_1416a2690_0 *a1, struct s_1416a2690_1 *a2)
     void *v2, *v10;
     uint64_t v3, v4, v7, v11;
     uint32_t v5;
-    uint128_t v6, v9, v13;
-    float v8, v12;
+    uint128_t v6, v9, v14;
+    float v8, v12, v13;
     uint64_t local_50;
 
     v1 = (struct s_1416a2690_32 *)sub_1416a2830(a2->f0x9c_32);
@@ -52,9 +52,10 @@ void sub_1416a2690(struct s_1416a2690_0 *a1, struct s_1416a2690_1 *a2)
     sub_144ec35f0(v2, 10, 1);
     v11 = (uint64_t)(uint32_t)v4 * 0x5cdcfaa7 + (v4 >> 32);
     local_50 = v11;
-    v12 = v1->f0x4_f32;
-    ((void (*)(FD_ANYARGS))sub_1408921e0)(  &v13);
-    sub_144ec35f0(v2, 24, as_f32((uint32_t)v13) * v12 > (float)(int32_t)((uint32_t)v11 & 0x7fffff) * 1.1920929e-7f);
+    v12 = (float)(int32_t)((uint32_t)v11 & 0x7fffff) * 1.1920929e-7f;
+    v13 = v1->f0x4_f32;
+    sub_1408921e0((uint8_t)v11,   &v14);
+    sub_144ec35f0(v2, 24, as_f32((uint32_t)v14) * v13 > v12);
     return;
 }
 

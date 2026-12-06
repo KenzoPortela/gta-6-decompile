@@ -32,7 +32,7 @@ void sub_1429755d0(struct s_1429755d0_0 *a1, struct s_1409cca50_0 *a2)
             return;
         }
     }
-    sub_140073530(((struct class_14670d520 *)(local_20)), a1->f0x4b0_32, a1->f0x4b4_32);
+    sub_140073530(local_20, a1->f0x4b0_32, a1->f0x4b4_32);
     if ((uint8_t)sub_144da3550(*(uint64_u *)&local_20[8]) != 0) {
         ((struct class_14670d520 *)((struct class_14670d520 *)local_20))->vf3();
     }

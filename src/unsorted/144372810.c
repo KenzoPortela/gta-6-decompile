@@ -62,25 +62,26 @@ int32_t sub_1443728a0(struct s_1443728a0_0 *a1, uint32_t a2, struct s_1443728a0_
 int8_t sub_1443728d0(uint32_t a1, void *a2, uint32_t a3, void *a4)
 {
     uint8_t v1;
-    uint64_t v2;
-    uint32_t v3, v4;
+    uint64_t v2, v3;
+    uint32_t v4, v5;
 
     if (a1 != a3) {
         v1 = 0;
     } else {
         if (a1 != 0) {
-            v2 = 0;
+            v2 = ((uint64_t)a1 << 2) - 4;
+            v3 = 0;
             for (;;) {
-                v3 = *(uint32_u *)(a2 + v2);
-                v4 = *(uint32_u *)(a4 + v2);
-                v1 = v3 == v4;
-                if (v3 != v4) {
+                v4 = *(uint32_u *)(a2 + v3);
+                v5 = *(uint32_u *)(a4 + v3);
+                v1 = v4 == v5;
+                if (v4 != v5) {
                     return v1;
                 }
-                if (((uint64_t)a1 << 2) - 4 == v2) {
+                if (v2 == v3) {
                     return v1;
                 }
-                v2 = v2 + 4;
+                v3 = v3 + 4;
             }
         }
         v1 = 1;

@@ -8,16 +8,17 @@
 #include "unsorted/140c0f450.h"
 #include "unsorted/140c884b0.h"
 #include "unsorted/14237aec0.h"
+#include "unsorted/14237af30.h"
 #include "unsorted/145887590.h"
 
 uint64_t sub_145ca6b00(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_1468854b8));
+    v1 = *(ptr_u *)&g_1468854b8;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_1468854b8)), ((uint64_t)(sub_14067edf0)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_14237aec0)), ((uint64_t)(sub_14237aef0)), ((uint64_t)(sub_140c10490)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_1468854b8, sub_14067edf0);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_14237aec0, sub_14237aef0, sub_140c10490);
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_145887590());
     }
     return (uint64_t)v1;

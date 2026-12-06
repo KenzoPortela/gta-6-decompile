@@ -10,7 +10,7 @@ struct class_1465d8f10 *class_1465d8f10::ctor()
 {
     uint64_t v1, v2;
 
-    this->vt = ((struct class_1465d8f10_vtbl *)((void *)&g_1465d8f10));
+    this->vt = (void *)&g_1465d8f10;
     this->f0x8_64 = 0;
     this->f0x10_64 = (uint64_t)&g_1465d8f90;
     this->f0x18_32 = 0;
@@ -29,6 +29,6 @@ struct class_1465d8f10 *class_1465d8f10::ctor()
     if (v2 == 0) {
         this->f0x20_32 = 0;
     }
-    *(v256_u *)(((char *)((void *)this)) + 40) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 40) = v256(0, 0, 0, 0);
     return this;
 }

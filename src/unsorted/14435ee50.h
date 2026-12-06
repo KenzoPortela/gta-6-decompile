@@ -15,7 +15,7 @@ struct class_1465e2860;
 struct s_14435ee50_1;
 
 uint64_t class_1465e2860__vf17(void);
-float sub_14435eeb0(struct class_1465e2860 *a1, int32_t a2, uint32_t a3, void *a4);
+void sub_14435eeb0(struct class_1465e2860 *a1, int32_t a2, uint32_t a3, void *a4);
 
 #ifdef __cplusplus
 }

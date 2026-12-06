@@ -17,9 +17,9 @@ struct s_1403097b0_32 *class_14628f0c0::vf120()
     uint64_t local_30;
     uint64_t local_28;
 
-    v1 = (struct s_1426bdf60_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v1 = (struct s_1426bdf60_32 *)sub_145245780(this);
     if (v1 == NULL) {
-        return ((struct s_1403097b0_32 *)(sub_14060d320(((struct class_14626b050 *)(this)))));
+        return sub_14060d320(this);
     }
     local_28 = 0;
     v2 = sub_143858090(v1, &local_28, __noarg, __noarg);
@@ -31,5 +31,5 @@ struct s_1403097b0_32 *class_14628f0c0::vf120()
             return v4;
         }
     }
-    return ((struct s_1403097b0_32 *)(sub_14060d320(((struct class_14626b050 *)(this)))));
+    return sub_14060d320(this);
 }

@@ -5,11 +5,11 @@
 #include "unsorted/1401bd1f0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143ed4120(void)
+struct s_143ed4120_16 *sub_143ed4120(void)
 {
-    struct s_143ed4120_32 *v1;
+    struct s_143ed4120_16 *v1;
 
-    v1 = (struct s_143ed4120_32 *)sub_144d9c160(48);
+    v1 = (struct s_143ed4120_16 *)sub_144d9c160(48, 8);
     if (v1 != NULL) {
         sub_1401bd1f0(v1, 0, 0);
         v1->f0x10_64 = 0;
@@ -17,5 +17,5 @@ void sub_143ed4120(void)
         v1->f0x20_64 = 0;
         v1->f0x28_32 = 0;
     }
-    return;
+    return v1;
 }

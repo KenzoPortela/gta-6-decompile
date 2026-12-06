@@ -4,34 +4,35 @@
 
 float sub_1434a79c0(uint8_t a1, uint8_t a2)
 {
-    bool v1;
-    uint32_t v2, v3;
+    bool v1, v2;
+    uint32_t v3, v4;
 
-    v1 = a1 != 0;
-    if (v1) {
-        if (v1) {
-            v2 = 0x425c0000;
-            v3 = 0x41c80000;
+    v1 = a1 == 0;
+    v2 = a1 != 0;
+    if (v2) {
+        if (v2) {
+            v3 = 0x425c0000;
+            v4 = 0x41c80000;
             if (a2 == 0) {
-                v2 = v3;
+                v3 = v4;
             }
-            return as_f32(v2);
+            return as_f32(v3);
         }
-        v2 = 0x425c0000;
+        v3 = 0x425c0000;
     } else {
-        if (a1 != 0) {
-            v2 = 0x42820000;
-            v3 = 0x41c80000;
+        if (!v1) {
+            v3 = 0x42820000;
+            v4 = 0x41c80000;
             if (a2 == 0) {
-                v2 = v3;
+                v3 = v4;
             }
-            return as_f32(v2);
+            return as_f32(v3);
         }
-        v2 = 0x42820000;
+        v3 = 0x42820000;
     }
-    v3 = 0x420c0000;
+    v4 = 0x420c0000;
     if (a2 == 0) {
-        v2 = v3;
+        v3 = v4;
     }
-    return as_f32(v2);
+    return as_f32(v3);
 }

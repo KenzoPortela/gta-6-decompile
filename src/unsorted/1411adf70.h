@@ -65,7 +65,7 @@ extern uint32_t g_148011470;
 int32_t sub_1411adf70(struct s_1411adf70_0 *a1, uint32_t a2, struct s_1411adf70_2 *a3, struct s_1411adf70_3 *a4, uint64_t a5, uint32_t a6, uint64_t a7);
 uint64_t sub_1411ae160(struct s_1411ae170_0 *a1);
 uint64_t sub_1411ae170(struct s_1411ae170_0 *a1, uint32_t a2);
-float sub_1411ae1a0(struct s_1411ae1a0_0 *a1, uint32_t a2);
+void sub_1411ae1a0(struct s_1411ae1a0_0 *a1, uint32_t a2);
 void sub_1411ae1c0(struct s_1411ae1c0_0 *a1, void *a2, struct s_1453de340_3 *a3);
 int32_t sub_1411ae210(struct s_1411ae720_0 *a1, struct s_1411ae720_2 *a2, struct s_1411ae720_3 *a3, void *a4, uint64_t a5);
 int32_t sub_1411ae2e0(struct s_1411ae720_0 *a1, struct s_1411ae720_2 *a2, struct s_1411ae720_3 *a3, void *a4, uint64_t a5);

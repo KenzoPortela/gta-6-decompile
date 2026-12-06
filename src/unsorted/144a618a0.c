@@ -34,10 +34,13 @@ int32_t sub_144a618c0(uint32_t a1)
     return v1;
 }
 
-void sub_144a618e0(struct s_144a618e0_0 *a1, uint32_t a2)
+uint64_t sub_144a618e0(struct s_144a618e0_0 *a1, uint32_t a2)
 {
-    if ((uint8_t)sub_144a618a0(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x58_8, a2) != 0) {
-        sub_1456b18c0(a1, a2); return;
+    uint64_t v1;
+
+    v1 = sub_144a618a0(((uint64_t)a1 & 0xffffffffffffff00) | a1->f0x58_8, a2);
+    if ((uint8_t)v1 != 0) {
+        return sub_1456b18c0(a1, a2);
     }
-    return;
+    return v1;
 }

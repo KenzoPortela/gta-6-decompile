@@ -26,7 +26,7 @@ void class_146638db0::vf1(void *a2, uint64_t a3)
         }
         v5 = (void *)v2->f0x60_64;
         v2->f0x4c_32 = v4 + 1;
-        *(uint8_t *)(((char *)(a2)) + v1) = *(uint8_t *)(((char *)(v5)) + (uint32_t)v4);
+        *(uint8_t *)(a2 + v1) = *(uint8_t *)(v5 + (uint32_t)v4);
         v1 = v1 + 1;
     } while (a3 != v1);
     return;

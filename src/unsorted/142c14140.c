@@ -10,7 +10,7 @@
 #include "unsorted/141fcf790.h"
 #include "unsorted/142c14420.h"
 
-void sub_142c14140(uint64_t a1, uint64_t a2, struct s_142c14140_2 *a3, uint128_t a4, uint8_t a5)
+uint64_t sub_142c14140(uint64_t a1, uint64_t a2, struct s_142c14140_2 *a3, uint128_t a4, uint8_t a5)
 {
     uint8_t v1;
     float v2;
@@ -46,6 +46,5 @@ void sub_142c14140(uint64_t a1, uint64_t a2, struct s_142c14140_2 *a3, uint128_t
     *(uint32_u *)&local_78[16] = v7;
     *(float_u *)&local_78[20] = v2 * 0.017453292f;
     *(uint8_t *)&local_78[24] = v1;
-    sub_1402e5b80(4, local_58);
-    return;
+    return sub_1402e5b80(4, local_58);
 }

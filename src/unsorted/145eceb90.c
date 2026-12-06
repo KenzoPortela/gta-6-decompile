@@ -6,9 +6,9 @@
 
 void sub_145eceb90(void *a1, uint32_t a2)
 {
-    uint64_t v1;
-    void *v2;
-    uint16_t v3;
+    uint64_t v1, v2;
+    void *v3;
+    uint16_t v4;
 
     if (a2 == 0) {
         if (a1 != NULL) {
@@ -16,15 +16,16 @@ void sub_145eceb90(void *a1, uint32_t a2)
         }
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)a2 << 5;
+    v2 = 0;
     for (;;) {
-        v2 = a1 + v1;
-        v3 = *(uint16_u *)(v2 + 26);
-        if (v3 != 0) {
-            sub_1414a5010(*(uint64_u *)(v2 + 16), v3);
+        v3 = a1 + v2;
+        v4 = *(uint16_u *)(v3 + 26);
+        if (v4 != 0) {
+            sub_1414a5010(*(uint64_u *)(v3 + 16), v4);
         }
-        v1 = v1 + 32;
-        if ((uint64_t)a2 << 5 == v1) break;
+        v2 = v2 + 32;
+        if (v1 == v2) break;
     }
     if (a1 != NULL) {
         sub_144d9c130(a1); return;

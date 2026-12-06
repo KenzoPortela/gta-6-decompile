@@ -11,7 +11,7 @@ int8_t class_146516450::vf4(void *a2, int32_t a3)
     v1 = this->vt->vf1__purecall(this);
     v2 = ((int32_t)this->f0x298_32 > a3) & (a3 > -1) & (uint8_t)v1;
     if (v2 == 1) {
-        *(uint32_u *)a2 = *(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(uint32_t)a3 << 2) + 152);
+        *(uint32_u *)a2 = *(uint32_u *)((void *)this + ((uint64_t)(uint32_t)a3 << 2) + 152);
     }
     return v2;
 }

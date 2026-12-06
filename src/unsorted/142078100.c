@@ -1,23 +1,21 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142078100.h"
-#include "unsorted/140051d40.h"
 #include "unsorted/1407b2900.h"
 #include "unsorted/144dd7160.h"
 #include "unsorted/14503f7e0.h"
 #include "unsorted/14536abf0.h"
 
-void sub_142078100(struct s_142078100_0 *a1)
+uint64_t sub_142078100(struct s_142078100_0 *a1)
 {
     struct s_142078100_32 *v1;
     struct s_142078100_33 *v2;
     struct s_142078100_34 *v3;
     uint128_t v4;
-    struct s_142078100_35 *v5;
 
     v1 = (struct s_142078100_32 *)sub_14536abf0(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156));
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (struct s_142078100_33 *)v1->f0x18_64;
     if (v2 != NULL) {
@@ -27,11 +25,12 @@ void sub_142078100(struct s_142078100_0 *a1)
             a1->f0x27c_f32 = as_f32((uint32_t)sub_14503ff50(0.0, as_f32((uint32_t)v_shuffle32x4(v4, v4, 1, 1, 3, 3)) - as_f32((uint32_t)v4))) + as_f32((uint32_t)v4);
         }
     }
-    v5 = (struct s_142078100_35 *)sub_1407b2900(v1->f0x2c_32);
-    if (v5 != NULL && v5->f0x30_8 == 3) {
-        if (sub_144dd7510(v5->f0x9c_32) == 0) {
+    v1 = (struct s_142078100_32 *)sub_1407b2900(v1->f0x2c_32);
+    if (v1 != NULL && *(uint8_t *)((void *)v1 + 48) == 3) {
+        v1 = (struct s_142078100_32 *)sub_144dd7510(*(uint32_u *)((void *)v1 + 156));
+        if (v1 == NULL) {
             a1->f0x28a_8 = 1;
         }
     }
-    return;
+    return (uint64_t)v1;
 }

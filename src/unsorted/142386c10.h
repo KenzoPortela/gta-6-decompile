@@ -21,7 +21,7 @@ struct class_1461cc640;
 
 extern const uint8_t g_1461cc640[];
 
-void sub_142386c10(void);
+struct class_1461cc640 *sub_142386c10(void);
 void sub_142386c60(uint64_t a1, struct class_1461cc640 *a2);
 
 #ifdef __cplusplus

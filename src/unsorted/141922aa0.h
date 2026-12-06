@@ -35,20 +35,6 @@ struct s_141922c00_16 {
     uint64_t f0x80_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141922c00_16) == 136, "");
-struct s_141922c00_32 {
-    uint8_t _pad_0x0[16];
-    uint32_t f0x10_32;
-    uint8_t _pad_0x14[4];
-    uint32_t f0x18_32;
-    uint8_t _pad_0x1c[4];
-    uint64_t f0x20_64;
-    uint8_t _pad_0x28[64];
-    uint64_t f0x68_64;
-    uint64_t f0x70_64;
-    uint64_t f0x78_64;
-    uint64_t f0x80_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_141922c00_32) == 136, "");
 struct s_141922c90_41 {
     uint8_t _pad_0x0[520];
     uint64_t f0x208_64;

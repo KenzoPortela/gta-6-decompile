@@ -10,7 +10,7 @@ void sub_14281d760(uint64_t a1, struct s_14281d760_1 *a2)
     uint64_t v1;
 
     if (a2 != NULL) {
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v1);
+        sub_144fc2180(0, &g_14678d1bb,   &v1);
         a2->f0x0_32 = v1;
         a2->f0x20_32 = 0;
         *(uint128_t *)((void *)a2 + 16) = 0;

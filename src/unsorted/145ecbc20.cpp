@@ -8,10 +8,10 @@
 void class_14637cee0::vf8()
 {
     if (this->f0x104_32 != 0) {
-        sub_1411a3ea0(((char *)((void *)this)) + 260, 0);
+        sub_1411a3ea0((void *)this + 260, 0);
     }
     if (this->f0x108_32 != 0) {
-        sub_140ae5d10(((char *)((void *)this)) + 264); return;
+        sub_140ae5d10((void *)this + 264); return;
     }
     return;
 }

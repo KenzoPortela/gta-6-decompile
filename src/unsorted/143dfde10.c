@@ -118,7 +118,7 @@ int32_t sub_143dfde10(struct s_143dfde10_0 *a1, void *a2)
                             *(uint8_t *)(v22 + (v24 >> 9)) = 1;
                         }
                     }
-                    v26 = (uint8_t)((fn_t)v19)(local_a0, v22);
+                    v26 = ((uint8_t (*)(FD_ANYARGS))((fn_t)v19))(local_a0, v22);
                 } else {
                     if ((v17 >> 30) & 1) {
                         local_a8 = v16;

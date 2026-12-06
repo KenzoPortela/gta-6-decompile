@@ -3,7 +3,7 @@
 #include "unsorted/143d16c10.h"
 #include "unsorted/140fc0f70.h"
 
-void sub_143d16c10(uint64_t a1, void *a2)
+uint64_t sub_143d16c10(uint64_t a1, void *a2)
 {
-    sub_140fc0fd0(a2); return;
+    return sub_140fc0fd0(a2);
 }

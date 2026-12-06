@@ -77,7 +77,7 @@ struct s_1427f1130_0;
 extern uint64_t g_1478aeea0;
 extern uint64_t g_1478aeec0;
 
-void sub_1427f1130(struct s_1427f1130_0 *a1);
+uint64_t sub_1427f1130(struct s_1427f1130_0 *a1);
 
 #ifdef __cplusplus
 }

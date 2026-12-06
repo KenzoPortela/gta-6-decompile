@@ -49,7 +49,7 @@ extern const v256_t g_14617f460;
 extern const v256_t g_14617f4c0;
 extern const uint8_t g_146640550[];
 
-void sub_144619890(void);
+struct class_146640550 *sub_144619890(void);
 void sub_1446198c0(uint64_t a1, struct class_146640550 *a2);
 
 #ifdef __cplusplus

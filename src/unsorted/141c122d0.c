@@ -45,12 +45,12 @@ void sub_141c12310(void *a1, void *a2, int64_t a3, uint64_t a4)
                 a2 = a1 + v4;
                 v5 = (int64_t)((uint64_t)v3 - (uint64_t)a1) >> 2;
                 if (v5 < 41) {
-                    if ((uint8_t)((fn_t)a4)(a2, a1)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(a2, a1)   != 0) {
                         v6 = *(uint32_u *)a2;
                         *(uint32_u *)a2 = *(uint32_u *)a1;
                         *(uint32_u *)a1 = v6;
                     }
-                    if ((uint8_t)((fn_t)a4)(v3, a2)   == 0) goto L_b40;
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v3, a2)   == 0) goto L_b40;
                     v7 = *(uint32_u *)v3;
                     v8 = (void *)local_78;
                     *(uint32_u *)v3 = *(uint32_u *)a2;
@@ -60,35 +60,35 @@ void sub_141c12310(void *a1, void *a2, int64_t a3, uint64_t a4)
                     v10 = v9 >> 3;
                     v11 = v10 << 2;
                     v8 = a1 + v11;
-                    if ((uint8_t)((fn_t)a4)(v8, a1)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v8, a1)   != 0) {
                         v12 = *(uint32_u *)v8;
                         *(uint32_u *)v8 = *(uint32_u *)a1;
                         *(uint32_u *)a1 = v12;
                     }
                     v13 = v9 & 0xfffffffffffffff8;
                     v14 = a1 + v13;
-                    if ((uint8_t)((fn_t)a4)(v14, v8)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v14, v8)   != 0) {
                         v15 = *(uint32_u *)v14;
                         *(uint32_u *)v14 = *(uint32_u *)v8;
                         *(uint32_u *)v8 = v15;
-                        if ((uint8_t)((fn_t)a4)(v8, a1)   != 0) {
+                        if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v8, a1)   != 0) {
                             v16 = *(uint32_u *)v8;
                             *(uint32_u *)v8 = *(uint32_u *)a1;
                             *(uint32_u *)a1 = v16;
                         }
                     }
                     v17 = a2 - v11;
-                    if ((uint8_t)((fn_t)a4)(a2, v17)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(a2, v17)   != 0) {
                         v18 = *(uint32_u *)a2;
                         *(uint32_u *)a2 = *(uint32_u *)v17;
                         *(uint32_u *)v17 = v18;
                     }
                     v19 = a2 + v11;
-                    if ((uint8_t)((fn_t)a4)(v19, a2)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v19, a2)   != 0) {
                         v20 = *(uint32_u *)v19;
                         *(uint32_u *)v19 = *(uint32_u *)a2;
                         *(uint32_u *)a2 = v20;
-                        if ((uint8_t)((fn_t)a4)(a2, v17)   != 0) {
+                        if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(a2, v17)   != 0) {
                             v21 = *(uint32_u *)a2;
                             *(uint32_u *)a2 = *(uint32_u *)v17;
                             *(uint32_u *)v17 = v21;
@@ -96,32 +96,32 @@ void sub_141c12310(void *a1, void *a2, int64_t a3, uint64_t a4)
                     }
                     v22 = v3 + (-v10 << 2);
                     v23 = v3 - v13;
-                    if ((uint8_t)((fn_t)a4)(v22, v23)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v22, v23)   != 0) {
                         v24 = *(uint32_u *)v22;
                         *(uint32_u *)v22 = *(uint32_u *)v23;
                         *(uint32_u *)v23 = v24;
                     }
-                    if ((uint8_t)((fn_t)a4)(v3, v22)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v3, v22)   != 0) {
                         v25 = *(uint32_u *)v3;
                         *(uint32_u *)v3 = *(uint32_u *)v22;
                         *(uint32_u *)v22 = v25;
-                        if ((uint8_t)((fn_t)a4)(v22, v23)   != 0) {
+                        if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v22, v23)   != 0) {
                             v26 = *(uint32_u *)v22;
                             *(uint32_u *)v22 = *(uint32_u *)v23;
                             *(uint32_u *)v23 = v26;
                         }
                     }
-                    if ((uint8_t)((fn_t)a4)(a2, v8)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(a2, v8)   != 0) {
                         v27 = *(uint32_u *)a2;
                         *(uint32_u *)a2 = *(uint32_u *)v8;
                         *(uint32_u *)v8 = v27;
                     }
-                    if ((uint8_t)((fn_t)a4)(v22, a2)   == 0) goto L_b40;
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v22, a2)   == 0) goto L_b40;
                     v28 = *(uint32_u *)v22;
                     *(uint32_u *)v22 = *(uint32_u *)a2;
                     *(uint32_u *)a2 = v28;
                 }
-                if ((uint8_t)((fn_t)a4)(a2, v8)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(a2, v8)   != 0) {
                     v29 = *(uint32_u *)a2;
                     *(uint32_u *)a2 = *(uint32_u *)v8;
                     *(uint32_u *)v8 = v29;
@@ -130,23 +130,23 @@ void sub_141c12310(void *a1, void *a2, int64_t a3, uint64_t a4)
                 v30 = local_78;
                 while ((uint64_t)a2 > v30) {
                     v31 = a2 - 4;
-                    if ((uint8_t)((fn_t)a4)(v31, a2)   != 0) break;
-                    if ((uint8_t)((fn_t)a4)(a2, v31)   != 0) break;
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v31, a2)   != 0) break;
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(a2, v31)   != 0) break;
                     a2 = v31;
                 }
                 v2 = (void *)local_70;
                 v32 = (void *)(v30 + v4 + 4);
                 while ((uint64_t)v32 < (uint64_t)v2) {
-                    if ((uint8_t)((fn_t)a4)(v32, a2)   != 0) break;
-                    if ((uint8_t)((fn_t)a4)(a2, v32)   != 0) break;
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v32, a2)   != 0) break;
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(a2, v32)   != 0) break;
                     v32 = v32 + 4;
                 }
                 a1 = v32;
                 v33 = a2;
                 for (;;) {
                     if ((uint64_t)v32 < (uint64_t)v2) {
-                        if ((uint8_t)((fn_t)a4)(a2, v32)   == 0) {
-                            if ((uint8_t)((fn_t)a4)(v32, a2)   != 0) goto L_b56;
+                        if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(a2, v32)   == 0) {
+                            if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v32, a2)   != 0) goto L_b56;
                             if (v32 != a1) {
                                 v34 = *(uint32_u *)a1;
                                 *(uint32_u *)a1 = *(uint32_u *)v32;
@@ -163,9 +163,9 @@ void sub_141c12310(void *a1, void *a2, int64_t a3, uint64_t a4)
                     } else {
                         v35 = v33 - 4;
                         for (;;) {
-                            if ((uint8_t)((fn_t)a4)(v35, a2)   != 0) goto continue_b63;
+                            if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v35, a2)   != 0) goto continue_b63;
                             v36 = v35 + 4;
-                            if ((uint8_t)((fn_t)a4)(a2, v35)   != 0) {
+                            if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(a2, v35)   != 0) {
                                 v35 = v36;
                                 break;
                             }
@@ -257,7 +257,7 @@ void sub_141c12310(void *a1, void *a2, int64_t a3, uint64_t a4)
                 v54 = *(uint64_u *)&local_64[4];
                 do {
                     v55 = a1 + (v54 << 3);
-                    if ((uint8_t)((fn_t)a4)(v55 + 8, v55 + 4)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v55 + 8, v55 + 4)   != 0) {
                         v53 = (v54 << 1) + 1;
                     } else {
                         v53 = (v54 << 1) + 2;
@@ -277,7 +277,7 @@ void sub_141c12310(void *a1, void *a2, int64_t a3, uint64_t a4)
                 for (;;) {
                     v57 = (v53 - 1) >> 1;
                     v58 = a1 + (v57 << 2);
-                    if ((uint8_t)((fn_t)a4)(v58, &local_58)   == 0) break;
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v58, &local_58)   == 0) break;
                     *(uint32_u *)(a1 + (v53 << 2)) = *(uint32_u *)v58;
                     if (v57 < v51) {
                         v53 = v57;
@@ -310,7 +310,7 @@ void sub_141c12310(void *a1, void *a2, int64_t a3, uint64_t a4)
                 v67 = (void *)local_78;
                 do {
                     v68 = v67 + (v66 << 3);
-                    if ((uint8_t)((fn_t)a4)(v68 + 8, v68 + 4)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v68 + 8, v68 + 4)   != 0) {
                         v65 = (v66 << 1) + 1;
                     } else {
                         v65 = (v66 << 1) + 2;
@@ -333,7 +333,7 @@ void sub_141c12310(void *a1, void *a2, int64_t a3, uint64_t a4)
                     v70 = v65 - 1;
                     v71 = v70 >> 1;
                     v72 = a1 + (v71 << 2);
-                    if ((uint8_t)((fn_t)a4)(v72, local_54)   == 0) break;
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(v72, local_54)   == 0) break;
                     *(uint32_u *)(a1 + (v65 << 2)) = *(uint32_u *)v72;
                     if (v70 <= 1) {
                         v65 = 0;
@@ -359,7 +359,7 @@ L_b1:
     v74 = a1;
     do {
         *(uint32_u *)local_64 = *(uint32_u *)(v74 + 4);
-        if ((uint8_t)((fn_t)a4)(local_64, a1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)a4))(local_64, a1)   == 0) {
             v75 = ((fn_t)a4)(local_64, v73 - 4);
             v76 = v73;
             while ((uint8_t)v75 != 0) {

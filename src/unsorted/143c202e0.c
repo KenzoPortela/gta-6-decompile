@@ -35,7 +35,7 @@ int32_t sub_143c202e0(uint32_t a1, uint32_t a2, void *a3)
     if ((uint64_t)v5 != (uint64_t)v3 + ((uint32_t)v2 << 4) && v5->f0x0_32 == a2) {
         v9 = (struct s_143c202e0_34 *)v5->f0x8_64;
         if (v9 != NULL) {
-            if ((uint8_t)VCALL(v9, 1)(v9, 0, v4, v6)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 1))(v9, 0, v4, v6)   == 0) {
                 return 0;
             }
             *(uint8_t *)a3 = v9->f0x8_8;

@@ -26,7 +26,7 @@ extern uint64_t g_148d59c18;
 extern uint64_t g_148d59c20;
 extern uint64_t g_148fcf800;
 
-void sub_14076b2d0(struct s_14076b2d0_0 *a1, uint8_t a2, uint64_t a3, uint64_t a4);
+uint64_t sub_14076b2d0(struct s_14076b2d0_0 *a1, uint8_t a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

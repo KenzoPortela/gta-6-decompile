@@ -7,7 +7,7 @@
 #include "unsorted/1450bc1b0.h"
 #include "unsorted/1452e25d0.h"
 
-struct s_1450bc1b0_0 *sub_1441fa950(struct s_1441fa950_0 *a1, struct s_1450bc1b0_0 *a2)
+void sub_1441fa950(struct s_1441fa950_0 *a1, struct s_1450bc1b0_0 *a2)
 {
     void *v1, *v4, *v5;
     uint64_t v2, v3;
@@ -29,5 +29,5 @@ struct s_1450bc1b0_0 *sub_1441fa950(struct s_1441fa950_0 *a1, struct s_1450bc1b0
         sub_1452e2b10(v6, *(uint16_u *)v4);
     }
     *(uint64_u *)v5 = 0;
-    return a2;
+    return;
 }

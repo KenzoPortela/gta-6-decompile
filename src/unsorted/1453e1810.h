@@ -54,7 +54,7 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
-uint128_t sub_1453e1f00(void *a1, void *a2, void *a3, void *a4, uint8_t a5, uint32_t a6, uint32_t a7);
+void sub_1453e1f00(void *a1, void *a2, void *a3, void *a4, uint8_t a5, uint32_t a6, uint32_t a7);
 
 #ifdef __cplusplus
 }

@@ -5,6 +5,7 @@
 #include "unsorted/14031ef90.h"
 #include "unsorted/1408907d0.h"
 #include "unsorted/140ba3fa0.h"
+#include "unsorted/14420d2f0.h"
 #include "unsorted/14420ee70.h"
 #include "unsorted/144eb9380.h"
 #include "unsorted/144f924c0.h"
@@ -36,9 +37,9 @@ int32_t class_14619c610::vf7()
         case 1:
             return sub_144eb9ab0(v2);
         case 2:
-            return sub_14420ee70(((struct s_14031ef90_34 *)(v2->f0x910_64)));
+            return sub_14420ee70(v2->f0x910_64);
         case 3:
-            v4 = sub_140890a40(((void *)(v2->f0x910_64)));
+            v4 = sub_140890a40(v2->f0x910_64);
             if ((uint8_t)v4 == 0) {
                 v5 = (struct s_14420ee70_0 *)v2->f0x910_64;
                 return sub_1450c5670(v5);
@@ -46,7 +47,7 @@ int32_t class_14619c610::vf7()
             v1 = (v4 & 0xffffffffffffff00) | 1;
             break;
         case 4:
-            return sub_140890a40(((void *)(v2->f0x910_64)));
+            return sub_140890a40(v2->f0x910_64);
         case 5:
             v5 = (struct s_14420ee70_0 *)v2->f0x910_64;
             return sub_1450c5670(v5);

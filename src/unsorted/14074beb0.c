@@ -17,7 +17,7 @@ void sub_14074beb0(struct s_14074beb0_0 *a1, uint64_t a2)
     uint64_t v2, v4, v5, v6;
     uint32_t v3;
 
-    if ((uint8_t)VCALL(a1, 5)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1)   == 0) {
         return;
     }
     v1 = (struct s_14074beb0_32 *)sub_1450c9710(a1->f0x8_8);

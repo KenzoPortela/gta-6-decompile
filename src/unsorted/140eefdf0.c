@@ -86,9 +86,9 @@ int32_t sub_140eefdf0(struct s_140eefdf0_0 *a1, uint32_t a2, uint32_t a3, uint32
     return 0xfffffffc;
 }
 
-void sub_140ef0050(uint64_t a1, uint32_t a2, uint32_t a3)
+uint64_t sub_140ef0050(uint64_t a1, uint32_t a2, uint32_t a3)
 {
-    sub_144f97130(a2 * a3); return;
+    return sub_144f97130(a2 * a3);
 }
 
 int32_t sub_140ef0060(struct s_140ef0060_0 *a1)

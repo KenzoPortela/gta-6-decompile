@@ -14,7 +14,7 @@
 #include "unsorted/1451f20f0.h"
 #include "unsorted/1452dfd90.h"
 
-float sub_142cef6a0(struct s_142cef6a0_0 *a1, void *a2, void *a3)
+void sub_142cef6a0(struct s_142cef6a0_0 *a1, void *a2, void *a3)
 {
     float v1, v2, v3, v4, v5, v6;
 
@@ -40,7 +40,7 @@ float sub_142cef6a0(struct s_142cef6a0_0 *a1, void *a2, void *a3)
     }
     a1->f0x44_8 = 1;
     a1->f0x40_8 = a1->f0x40_8 | 0xd6;
-    return v5;
+    return;
 }
 
 int32_t sub_142cef710(void *a1)
@@ -215,6 +215,6 @@ int32_t sub_142cefa90(void *a1, void *a2, void *a3)
     v3 = *(uint32_u *)&g_1469ece78;
     v1->f0x40_32 = *(uint32_u *)a3;
     *(uint32_u *)&g_1469ece78 = v3 <= (int32_t)v2 ? v2 : (uint32_t)v3;
-    sub_140ddc770();
+    sub_140ddc770(__noarg);
     return v2;
 }

@@ -11,9 +11,9 @@
 void sub_143832ab0(int16_t a1, uint32_t a2, uint8_t a3)
 {
     struct s_143832ab0_33 *v1;
-    uint64_t v2, v3, v4, v7, v9, v11;
+    uint64_t v2, v3, v4, v7, v9, v10, v12;
     uint16_t v5, v6;
-    uint32_t v8, v10;
+    uint32_t v8, v11;
 
     if (a1 < 0) {
         return;
@@ -35,7 +35,7 @@ void sub_143832ab0(int16_t a1, uint32_t a2, uint8_t a3)
     } else {
         v7 = v5;
         for (;;) {
-            if ((uint16_t)VCALL(v1, 129)(v1, (uint32_t)v7)   != 0xffff) break;
+            if (((uint16_t (*)(FD_ANYARGS))VCALL(v1, 129))(v1, (uint32_t)v7)   != 0xffff) break;
             v8 = (uint32_t)v7 + 1;
             if (v6 == (uint16_t)v8) {
                 return;
@@ -46,16 +46,17 @@ void sub_143832ab0(int16_t a1, uint32_t a2, uint8_t a3)
     if ((uint16_t)v7 >= v6) {
         return;
     }
+    v9 = a3 == 0 ? (uint64_t)0 : 2560;
     for (;;) {
-        v9 = VCALL(v1, 129)(v1, (uint32_t)v7);
-        sub_1454b6460(v1->f0x8_64, (uint16_t)v9, a3 == 0 ? (uint64_t)0 : 2560);
+        v10 = VCALL(v1, 129)(v1, (uint32_t)v7);
+        sub_1454b6460(v1->f0x8_64, (uint16_t)v10, v9);
         do {
-            v10 = v7 + 1;
-            if ((uint16_t)v10 >= v6) {
+            v11 = v7 + 1;
+            if ((uint16_t)v11 >= v6) {
                 return;
             }
-            v11 = VCALL(v1, 129)(v1, v10);
+            v12 = VCALL(v1, 129)(v1, v11);
             v7 = (uint32_t)v7 + 1;
-        } while ((uint16_t)v11 == 0xffff);
+        } while ((uint16_t)v12 == 0xffff);
     }
 }

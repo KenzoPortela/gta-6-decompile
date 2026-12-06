@@ -11,7 +11,7 @@ int32_t class_146712de0::vf14()
 
     ((struct class_1466feb10 *)((struct class_1466feb10 *)this))->vf14();
     local_9 = 0;
-    if ((uint8_t)sub_145103520(((struct s_140188290_0 *)(((char *)((void *)this)) + 272)), &local_9, 0) == 0) {
+    if ((uint8_t)sub_145103520((void *)this + 272, &local_9, 0) == 0) {
         if (local_9 != 0) {
             return 5;
         }

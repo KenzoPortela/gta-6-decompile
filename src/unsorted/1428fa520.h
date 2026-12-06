@@ -4,11 +4,11 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1428fa520_0 s_140004430_0
+#define s_1428fa520_33 s_140004430_0
 #define s_1428fa760_0 s_140004430_0
 #define s_1428fa760_35 s_140004430_0
+#define s_1428fa760_37 s_140004430_0
 #define s_1428faa60_39 s_140004430_0
-#define s_1428fa760_37 s_140006660_38
-#define s_1428fa520_33 s_140032520_39
 #define s_1428faa60_2 s_140032520_39
 #define s_1428faa60_38 s_140032520_39
 #define s_1428faa60_40 s_140032520_39
@@ -80,6 +80,7 @@ struct s_140032520_39;
 struct s_1428faa60_3;
 
 extern const v256_t g_146163900;
+extern uint64_t g_1492c7430;
 extern uint8_t g_1492c7438;
 extern uint16_t g_1492c743c;
 extern uint16_t g_1492c744e;

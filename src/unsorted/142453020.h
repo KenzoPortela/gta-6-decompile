@@ -34,13 +34,13 @@ struct s_142453230_32 {
     uint64_t f0x10_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_142453230_32) == 24, "");
-struct s_142453260_32 {
+struct s_142453260_16 {
     uint8_t _pad_0x0[16];
     uint64_t f0x10_64;
     uint8_t _pad_0x18[6];
     uint16_t f0x1e_16;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_142453260_32) == 32, "");
+_Static_assert(sizeof(struct s_142453260_16) == 32, "");
 struct s_142454020_1 {
     uint8_t _pad_0x0[16];
     uint32_t f0x10_32;
@@ -113,6 +113,7 @@ _Static_assert(sizeof(struct s_142455180_1) == 68, "");
 #define s_142454020_33 class_146699e40
 
 struct class_1461d82e0;
+struct s_142453260_16;
 struct s_1401279b0_32;
 struct s_142454020_1;
 struct s_142454d70_1;

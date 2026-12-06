@@ -6,42 +6,44 @@
 
 int32_t sub_14261f2d0(uint64_t a1)
 {
-    uint32_t v1, v5, v7, v8, v11, v12, v13, v14, v15;
-    uint64_t v2, v4;
-    void *v3, *v9;
-    uint128_t v6, v10;
+    uint32_t v1, v2, v6, v8, v9, v12, v14, v15, v16, v17;
+    uint64_t v3, v5;
+    void *v4, *v10, *v13;
+    uint128_t v7, v11;
 
     v1 = *(uint32_u *)&g_147676800;
     if (v1 == 0) {
         return 0xffffffff;
     }
-    v2 = ((a1 >> 33) ^ a1) * 0xff51afd7ed558ccd;
-    v3 = *(ptr_u *)&g_147676808;
-    v4 = ((v2 >> 33) ^ v2) * 0xc4ceb9fe1a85ec53;
-    v5 = (v4 >> 33) ^ v4;
-    v6 = (uint8_t)v5 & 0x7f;
-    v7 = v5 >> 7;
+    v2 = v1 - 1;
+    v3 = ((a1 >> 33) ^ a1) * 0xff51afd7ed558ccd;
+    v4 = *(ptr_u *)&g_147676808;
+    v5 = ((v3 >> 33) ^ v3) * 0xc4ceb9fe1a85ec53;
+    v6 = (v5 >> 33) ^ v5;
+    v7 = (uint8_t)v6 & 0x7f;
+    v8 = v6 >> 7;
     for (;;) {
-        v8 = v7 & (v1 - 1);
-        v9 = v3 + (uint64_t)v8 * 528;
-        v10 = *(uint128_t *)v9;
-        v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v11 != 0) {
-            v12 = (uint16_t)v11;
+        v9 = v8 & v2;
+        v10 = v4 + (uint64_t)v9 * 528;
+        v11 = *(uint128_t *)v10;
+        v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+        if (v12 != 0) {
+            v13 = v10 + 16;
+            v14 = (uint16_t)v12;
             do {
-                v13 = ctz32(v12);
-                if (*(uint64_u *)(v9 + 16 + (v13 << 5)) == a1) {
-                    return v13 | (v8 << 4);
+                v15 = ctz32(v14);
+                if (*(uint64_u *)(v13 + (v15 << 5)) == a1) {
+                    return v15 | (v9 << 4);
                 }
-                v14 = (v12 - 1) & v12;
-                v12 = v14;
-            } while (v12 != 0);
+                v16 = (v14 - 1) & v14;
+                v14 = v16;
+            } while (v14 != 0);
         }
-        if (movemask8x16(v_select8x16(v10, v_neg8x16(v10), v10) & v_ne8x16(v10, 0)) != 0) {
-            v15 = 0xffffffff;
+        if (movemask8x16(v_select8x16(v11, v_neg8x16(v11), v11) & v_ne8x16(v11, 0)) != 0) {
+            v17 = 0xffffffff;
             break;
         }
-        v7 = v8 + 1;
+        v8 = v9 + 1;
     }
-    return v15;
+    return v17;
 }

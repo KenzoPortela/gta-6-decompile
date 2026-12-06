@@ -7,10 +7,11 @@
 #include "unsorted/14314c5f0.h"
 #include "unsorted/14314c7b0.h"
 
-void sub_141cea770(struct s_141cea770_0 *a1, uint128_t a2, uint32_t a3)
+void *sub_141cea770(struct s_141cea770_0 *a1, uint128_t a2, uint32_t a3)
 {
     struct s_141cea770_32 *v1;
-    struct s_14314c7b0_0 *v2;
+    void *v2;
+    struct s_14314c7b0_0 *v3;
     uint64_t local_40;
 
     if ((a1->f0x80_8 & 0x10) != 0) {
@@ -26,10 +27,10 @@ void sub_141cea770(struct s_141cea770_0 *a1, uint128_t a2, uint32_t a3)
         a1->f0xe30_32 = v1->f0x20_32;
     }
     sub_14314c5f0(a1, a3, a2);
-    sub_14023e330(a1->f0x93c_32, a1->f0x940_64, &local_40, a3, 0, 1, 0, 0);
-    v2 = (struct s_14314c7b0_0 *)local_40;
-    if (v2 == NULL) {
-        return;
+    v2 = (void *)sub_14023e330(a1->f0x93c_32, a1->f0x940_64, &local_40, a3, 0, 1, 0, 0);
+    v3 = (struct s_14314c7b0_0 *)local_40;
+    if (v3 == NULL) {
+        return v2;
     }
-    sub_14314c7b0(v2, a2); return;
+    return sub_14314c7b0(v3, a2);
 }

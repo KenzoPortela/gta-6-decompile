@@ -31,7 +31,7 @@ int32_t sub_1431609f0(struct s_1431609f0_0 *a1, uint32_t a2)
         v3 = (struct s_1431609f0_33 *)local_30;
         if (v3 == NULL) {
             v2 = 0xffffffff;
-        } else if ((uint8_t)VCALL(v3, 17)(v3)   == 0) {
+        } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 17))(v3)   == 0) {
             v2 = 0xffffffff;
         } else {
             v2 = v3->f0x318_32;

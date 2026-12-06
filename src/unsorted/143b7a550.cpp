@@ -13,7 +13,7 @@ uint64_t class_14652d7a0::vf7(struct s_143b7a550_1 *a2)
     int32_t v8;
     uint8_t v9;
 
-    ((struct class_14652d750 *)((struct class_14652d750 *)this))->vf7(((struct s_141551a40_1 *)(a2)));
+    ((struct class_14652d750 *)((struct class_14652d750 *)this))->vf7(a2);
     v1 = VCALL(a2, 1)(a2, 0xa4c39ac1);
     if ((uint8_t)v1 != 0) {
         v2 = *(uint64_u *)&g_146df5b88;

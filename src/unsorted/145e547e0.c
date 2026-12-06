@@ -5,11 +5,11 @@
 #include "unsorted/144522000.h"
 #include "unsorted/145761eb0.h"
 
-void sub_145e547e0(struct s_145e547e0_0 *a1, void *a2, void *a3)
+uint64_t sub_145e547e0(struct s_145e547e0_0 *a1, void *a2, void *a3)
 {
     void *v1;
     uint32_t v2;
-    uint64_t v3, v4;
+    uint64_t v3;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
@@ -18,14 +18,14 @@ void sub_145e547e0(struct s_145e547e0_0 *a1, void *a2, void *a3)
         *(uint64_u *)v3 = *(uint64_u *)a3;
     } else {
         if (v2 != a1->f0x0_32) {
-            v4 = v2;
+            v3 = v2;
         } else {
             sub_145761eb0(a1, (v2 > 1 ? v2 >> 1 : 1) + v2);
-            v4 = a1->f0x4_32;
+            v3 = a1->f0x4_32;
             v1 = (void *)a1->f0x8_64;
         }
-        a1->f0x4_32 = (uint32_t)v4 + 1;
-        *(uint64_u *)(v1 + (v4 << 3)) = *(uint64_u *)a3;
+        a1->f0x4_32 = (uint32_t)v3 + 1;
+        *(uint64_u *)(v1 + (v3 << 3)) = *(uint64_u *)a3;
     }
-    return;
+    return v3;
 }

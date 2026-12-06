@@ -18,7 +18,7 @@ int32_t class_1465304f0::class_14665cbc0__vf1_off256(struct s_140003340_34 *a2)
         return 7;
     }
     v1 = this->f0x134_32;
-    v2 = ((struct s_140001440_32 *)(*(ptr_u *)(((char *)((void *)this)) - 240)));
+    v2 = *(ptr_u *)((void *)this - 240);
     v3 = (v1 > 1000 ? v1 : 1000) - 1000;
     if (v2 == NULL) {
         v4 = (void *)&g_149e3f610;
@@ -28,7 +28,7 @@ int32_t class_1465304f0::class_14665cbc0__vf1_off256(struct s_140003340_34 *a2)
         v4 = (void *)&g_149e3f614;
     }
     v5 = f32_to_i32_trunc(*(float_u *)v4 * 1000.0f);
-    sub_143bb5b00(((struct s_140003340_34 *)(((char *)((void *)this)) + 288)), (uint32_t)(v3 < v5 ? v3 : v5));
+    sub_143bb5b00((void *)this + 288, (uint32_t)(v3 < v5 ? v3 : v5));
     this->f0x120_8 = this->f0x120_8 | 2;
     return 7;
 }

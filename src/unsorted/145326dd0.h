@@ -45,12 +45,10 @@ struct s_145326dd0_3;
 struct s_14004c170_3;
 struct s_14004c170_3;
 
-extern const uint8_t g_146770e58[];
-
 void sub_145326dd0(struct class_1466d1c00 *a1, void *a2, struct s_145326dd0_2 *a3, struct s_145326dd0_3 *a4);
 uint128_t sub_145327290(struct class_1466d1c00 *a1, void *a2, void *a3, uint32_t a4);
-uint128_t sub_1453273d0(void *a1, uint32_t a2);
-uint64_t sub_145327410(struct s_145327410_0 *a1, void *a2, void *a3, struct s_144e36710_0 *a4, uint8_t a5);
+void sub_1453273d0(void *a1, uint32_t a2);
+void sub_145327410(struct s_145327410_0 *a1, void *a2, void *a3, struct s_144e36710_0 *a4, uint8_t a5);
 void sub_145327730(struct s_145327730_0 *a1, void *a2, void *a3, struct s_144e36710_0 *a4, uint8_t a5);
 
 #ifdef __cplusplus

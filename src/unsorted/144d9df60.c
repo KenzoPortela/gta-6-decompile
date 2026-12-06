@@ -4,10 +4,10 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1400e8a70.h"
 
-uint64_t sub_144d9df60(struct s_144d9df60_0 *a1, struct s_144d9df60_1 *a2)
+void sub_144d9df60(struct s_144d9df60_0 *a1, struct s_144d9df60_1 *a2)
 {
-    uint64_t v1, v2, v3, v6, v12;
-    void *v4, *v7, *v9, *v10, *v11, *v13, *v14, *v15;
+    uint64_t v1, v2, v3, v6;
+    void *v4, *v7, *v9, *v10, *v11, *v12, *v13, *v14;
     uint8_t v5;
     uint128_t v8;
 
@@ -37,13 +37,12 @@ uint64_t sub_144d9df60(struct s_144d9df60_0 *a1, struct s_144d9df60_1 *a2)
     v11 = v9 + 9472;
     *(uint64_u *)v11 = *(uint64_u *)v11 + v3;
     sub_144d9e0b0((void *)a1 + ((uint32_t)((uint64_t)a2->f0x17_8 * 3) << 6) + 48, ((uint32_t)a2->f0x1a_16 >> 5) & 0xf, v2, v3);
-    v12 = a2->f0x16_8;
-    v13 = (void *)a1 + v12 * 24;
-    v14 = v13 + 9624;
-    *(uint128_u *)v14 = v_add64x2(v8, *(uint128_u *)v14);
-    v15 = v13 + 9640;
-    *(uint64_u *)v15 = *(uint64_u *)v15 + v3;
-    return v12 * 3;
+    v12 = (void *)a1 + (uint64_t)a2->f0x16_8 * 24;
+    v13 = v12 + 9624;
+    *(uint128_u *)v13 = v_add64x2(v8, *(uint128_u *)v13);
+    v14 = v12 + 9640;
+    *(uint64_u *)v14 = *(uint64_u *)v14 + v3;
+    return;
 }
 
 uint64_t sub_144d9e070(uint16_t a1, uint8_t a2)
@@ -63,20 +62,18 @@ uint64_t sub_144d9e090(uint16_t a1, uint8_t a2)
     return (uint64_t)a1 << (v1 & 0x3f);
 }
 
-uint64_t sub_144d9e0b0(struct s_144d9e0b0_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4)
+void sub_144d9e0b0(struct s_144d9e0b0_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4)
 {
-    uint64_t v1;
-    uint128_t v2;
-    void *v3, *v4, *v5;
+    uint128_t v1;
+    void *v2, *v3, *v4;
 
-    v1 = a2;
-    v2 = insert128(u128(0x1, 0x1), a3, 64, 64);
-    *(uint128_u *)a1 = v_add64x2(v2, *(uint128_u *)a1);
+    v1 = insert128(u128(0x1, 0x1), a3, 64, 64);
+    *(uint128_u *)a1 = v_add64x2(v1, *(uint128_u *)a1);
     a1->f0x10_64 = a1->f0x10_64 + a4;
-    v3 = (void *)a1 + v1 * 24;
-    v4 = v3 + 24;
-    *(uint128_u *)v4 = v_add64x2(v2, *(uint128_u *)v4);
-    v5 = v3 + 40;
-    *(uint64_u *)v5 = *(uint64_u *)v5 + a4;
-    return v1 * 3;
+    v2 = (void *)a1 + (uint64_t)a2 * 24;
+    v3 = v2 + 24;
+    *(uint128_u *)v3 = v_add64x2(v1, *(uint128_u *)v3);
+    v4 = v2 + 40;
+    *(uint64_u *)v4 = *(uint64_u *)v4 + a4;
+    return;
 }

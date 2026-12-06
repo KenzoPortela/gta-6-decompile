@@ -16,7 +16,7 @@ struct s_145b24cb0_16 *sub_145b24cb0(void)
 {
     struct s_145b24cb0_16 *v1;
 
-    v1 = (struct s_145b24cb0_16 *)sub_144d9c160(80);
+    v1 = (struct s_145b24cb0_16 *)sub_144d9c160(80, 8);
     if (v1 != NULL) {
         *(v256_u *)&v1->f0x30_64 = v256(0, 0, 0, 0);
         *(v256_u *)((void *)v1 + 32) = v256(0, 0, 0, 0);

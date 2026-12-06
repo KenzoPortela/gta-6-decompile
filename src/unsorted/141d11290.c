@@ -7,7 +7,7 @@
 #include "unsorted/141b8fa10.h"
 #include "unsorted/1458874c0.h"
 
-uint64_t sub_141d11290(struct s_141d11290_0 *a1, struct s_141d11290_1 *a2, struct s_141d11290_2 *a3)
+void sub_141d11290(struct s_141d11290_0 *a1, struct s_141d11290_1 *a2, struct s_141d11290_2 *a3)
 {
     struct s_141d11290_2 *r9;
     struct s_141d11290_2 *v1, *v2, *v3, *v4, *v5, *v6, *v8, *v10;
@@ -132,15 +132,15 @@ L_b8:
         }
     }
     if (v7 == 0 && (v2->f0x8_8 & 1) == 0) {
-        v2 = (struct s_141d11290_2 *)sub_141d114a0(a1, v5);
+        sub_141d114a0(a1, v5);
     }
     a3->f0x18_64 = 0;
     *(uint128_u *)&a3->f0x8_8 = 0;
     a1->f0x8_64 = a1->f0x8_64 - 1;
-    return (uint64_t)v2;
+    return;
 }
 
-struct s_141d114a0_1 *sub_141d114a0(void *a1, struct s_141d114a0_1 *a2)
+void sub_141d114a0(void *a1, struct s_141d114a0_1 *a2)
 {
     struct s_141d114a0_1 *v1, *v16;
     struct s_141d114a0_32 *v2;
@@ -155,12 +155,12 @@ struct s_141d114a0_1 *sub_141d114a0(void *a1, struct s_141d114a0_1 *a2)
 
     if (*(uint64_u *)a1 == (uint64_t)a2) {
         a2->f0x8_8 = a2->f0x8_8 & 0xfe;
-        return a2;
+        return;
     }
     do {
         if ((a2->f0x8_8 & 1) != 0) {
             a2->f0x8_8 = a2->f0x8_8 & 0xfe;
-            return a2;
+            return;
         }
         v1 = (struct s_141d114a0_1 *)a2->f0x18_64;
         v2 = (struct s_141d114a0_32 *)v1->f0x10_64;
@@ -275,5 +275,5 @@ struct s_141d114a0_1 *sub_141d114a0(void *a1, struct s_141d114a0_1 *a2)
         a2 = *(ptr_u *)v11;
     } while ((uint64_t)a2 != *(uint64_u *)a1);
     a2->f0x8_8 = a2->f0x8_8 & 0xfe;
-    return a2;
+    return;
 }

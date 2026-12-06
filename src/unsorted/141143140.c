@@ -8,9 +8,11 @@
 void *sub_141143140(uint32_t a1)
 {
     uint64_t v1;
+    void *v2;
 
     sub_140004b40(&g_147895ab8);
     v1 = sub_142772490(a1);
+    v2 = (void *)(v1 != 0 ? v1 + 72 : v1);
     sub_144d9dab0(&g_147895ab8);
-    return (void *)(v1 != 0 ? v1 + 72 : v1);
+    return v2;
 }

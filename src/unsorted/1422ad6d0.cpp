@@ -23,17 +23,16 @@ struct class_1461a4d30 *sub_1422ad6d0(struct class_1461a4d30 *a1, uint32_t a2)
 
     v1 = (struct s_1458fb770_0 *)a1->f0x1088_64;
     if (v1 != NULL) {
-        sub_1458fb770(v1, ((struct s_1419c5fc0_1 *)(((char *)((void *)a1)) + 4200)));
+        sub_1458fb770(v1, (void *)a1 + 4200);
     }
     v2 = (struct s_1422ad6d0_32 *)a1->f0x1060_64;
     if (v2 != NULL) {
-        v3 = (struct s_1422ad6d0_32 *)a1->f0x1060_64;
+        v3 = (struct s_1422ad6d0_32 *)atomic_cas64((uint64_t)&a1->f0x1060_64, (uint64_t)v2, 0);
         v4 = v2 == v3;
-        a1->f0x1060_64 = v4 ? 0 : (uint64_t)v3;
         if ((uint64_t)v2 == (v4 ? (uint64_t)v2 : (uint64_t)v3)) {
-            v5 = ((char *)((void *)a1)) + 4160;
+            v5 = (void *)a1 + 4160;
             v6 = (struct s_1422ad6d0_33 *)v2->f0x18_64;
-            for (; v6 != NULL; v6 = ((struct s_1422ad6d0_33 *)(v6->f0x0_64))) {
+            for (; v6 != NULL; v6 = v6->f0x0_64) {
                 v7 = (struct s_1422ad6d0_34 *)v6->f0x8_64;
                 if (((v5 == v7) & ((uint64_t)v7 != v6->f0x18_64)) == 1) {
                     v6->f0x8_64 = v7->f0x10_64;
@@ -71,7 +70,7 @@ struct class_1461a4d30 *sub_1422ad6d0(struct class_1461a4d30 *a1, uint32_t a2)
     }
     ((struct class_1461a4d30 *)(a1))->ctor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 192);
     }
     return a1;
 }

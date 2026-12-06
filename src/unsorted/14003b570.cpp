@@ -42,7 +42,7 @@ int32_t class_1465fa3f0::vf6(struct s_14003b570_1 *a2, uint128_t a3)
             sub_14003b670(this, 0);
             this->f0x10_32 = a3;
             this->f0xa8_32 = 1;
-            v1 = (uint32_t)this->vt->vf1__purecall(this, a2, this->f0x1c_8, a3);
+            v1 = ((uint32_t (*)(FD_ANYARGS))this->vt->vf1__purecall)(this, a2, this->f0x1c_8, a3);
         }
         this->f0xb0_8 = 0;
     }

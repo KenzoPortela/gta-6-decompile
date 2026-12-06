@@ -4,12 +4,15 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_14599f290_0 s_140007b80_0
+#define s_14599f290_16 s_140003fc0_33
 #define s_14599f290_32 s_140001550_32
 #define s_14599f290_33 s_140003a10_33
 #define s_14599f290_34 s_140003fc0_33
+#define s_14599f350_16 s_140003fc0_33
 #define s_14599f350_32 s_140001550_32
 #define s_14599f350_33 s_140003a10_33
 #define s_14599f350_34 s_140003fc0_33
+#define s_14599f3c0_16 s_140003fc0_33
 #define s_14599f3c0_32 s_140001550_32
 #define s_14599f3c0_33 s_140003a10_33
 #define s_14599f3c0_34 s_140003fc0_33
@@ -19,9 +22,11 @@ extern "C" {
 #define s_14599f4a0_32 s_140001550_32
 #define s_14599f4a0_33 s_140003a10_33
 #define s_14599f4a0_34 s_140003fc0_33
+#define s_14599f510_16 s_140003fc0_33
 #define s_14599f510_32 s_140001550_32
 #define s_14599f510_33 s_140003a10_33
 #define s_14599f510_34 s_140003fc0_33
+#define s_14599f580_16 s_140003fc0_33
 #define s_14599f580_32 s_140001550_32
 #define s_14599f580_33 s_140003a10_33
 #define s_14599f580_34 s_140003fc0_33
@@ -185,7 +190,7 @@ extern uint64_t g_149e41c54;
 extern uint32_t g_149e41c5c;
 extern uint64_t g_149e42240;
 
-int32_t sub_14599f250(void);
+void sub_14599f250(void);
 void sub_14599f260(void);
 void sub_14599f290(struct s_14599f290_0 *a1);
 void sub_14599f300(void);

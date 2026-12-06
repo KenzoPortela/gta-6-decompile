@@ -31,7 +31,7 @@ void sub_14329b0c0(void)
 {
     float v1, v2, v38;
     struct s_14329b0c0_33 *v3;
-    uint64_t v4, v6, v8, v9, v11, v18, v28, v30, v40;
+    uint64_t v4, v6, v8, v9, v11, v18, v28, v30, v41;
     struct s_14329b0c0_34 *v5;
     struct s_14329b0c0_35 *v7;
     int64_t v10;
@@ -41,7 +41,7 @@ void sub_14329b0c0(void)
     void *v15, *v29, *v31, *v32;
     uint32_t v17, v20, v27, v35, v36, v37;
     struct s_14329b0c0_37 *v19;
-    uint8_t v21, v33;
+    uint8_t v21, v33, v40;
     struct s_14329b0c0_38 *v22;
     struct s_14329b0c0_39 *v24, *v25;
     bool v26;
@@ -179,10 +179,11 @@ void sub_14329b0c0(void)
         if (*(uint8_t *)local_cc == 0) {
             if (v36 != 0 || v37 == 4) goto continue_b41;
         } else {
-            v40 = sub_144e724c0(v12, v22->f0x9c_32, (uint8_t)v37);
+            v40 = v36 == 0;
+            v41 = sub_144e724c0(v12, v22->f0x9c_32, (uint8_t)v37);
             v22 = (struct s_14329b0c0_38 *)local_e8;
-            if (((v36 == 0) & (v37 != 4)) == 0) {
-                if ((uint8_t)v40 == (uint8_t)v37) goto continue_b41;
+            if ((v40 & (v37 != 4)) == 0) {
+                if ((uint8_t)v41 == (uint8_t)v37) goto continue_b41;
             }
         }
         *(ptr_u *)local_a8 = v22;

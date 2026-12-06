@@ -52,8 +52,8 @@ struct s_141bc9b10_0 *sub_141bc9b10(struct s_141bc9b10_0 *a1)
 
 void sub_141bc9b60(void)
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v7, v14, v15;
-    void *v8, *v9, *v10, *v11, *v12, *v13;
+    uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v15, v16;
+    void *v9, *v10, *v11, *v12, *v13, *v14;
     uint8_t local_48[24];
 
     *(v256_u *)&g_149a64078 = v256(0, 0, 0, 0);
@@ -134,25 +134,26 @@ void sub_141bc9b60(void)
     }
     *(uint32_u *)&g_149a64084 = 880;
     v7 = *(uint32_u *)&g_149a6401c * (uint64_t)*(uint32_u *)&g_149a6400c + 31;
+    v8 = v7 >> 5;
     if ((uint32_t)(v7 >> 5) != 0) {
-        v8 = *(ptr_u *)&g_149a64010;
-        v9 = *(ptr_u *)&g_149a64028;
-        v10 = *(ptr_u *)&g_149a64040;
-        v11 = *(ptr_u *)&g_149a64058;
-        v12 = *(ptr_u *)&g_149a64070;
-        v13 = *(ptr_u *)&g_149a64088;
-        v14 = 0;
-        v15 = -((v7 >> 5) & 0xffffffff);
+        v9 = *(ptr_u *)&g_149a64010;
+        v10 = *(ptr_u *)&g_149a64028;
+        v11 = *(ptr_u *)&g_149a64040;
+        v12 = *(ptr_u *)&g_149a64058;
+        v13 = *(ptr_u *)&g_149a64070;
+        v14 = *(ptr_u *)&g_149a64088;
+        v15 = 0;
+        v16 = -(v8 & 0xffffffff);
         do {
-            *(v256_t *)(v10 + v14) = v256(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
-            *(v256_t *)(v9 + v14) = v256(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
-            *(v256_t *)(v8 + v14) = v256(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
-            *(v256_t *)(v13 + v14) = v256(0x80000000800000, 0x80000000800000, 0x80000000800000, 0x80000000800000);
-            *(v256_t *)(v12 + v14) = v256(0x80000000800000, 0x80000000800000, 0x80000000800000, 0x80000000800000);
-            *(v256_t *)(v11 + v14) = v256(0x80000000800000, 0x80000000800000, 0x80000000800000, 0x80000000800000);
-            v14 = v14 + 32;
-            v15 = v15 + 1;
-        } while (v15 != 0);
+            *(v256_t *)(v11 + v15) = v256(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
+            *(v256_t *)(v10 + v15) = v256(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
+            *(v256_t *)(v9 + v15) = v256(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
+            *(v256_t *)(v14 + v15) = v256(0x80000000800000, 0x80000000800000, 0x80000000800000, 0x80000000800000);
+            *(v256_t *)(v13 + v15) = v256(0x80000000800000, 0x80000000800000, 0x80000000800000, 0x80000000800000);
+            *(v256_t *)(v12 + v15) = v256(0x80000000800000, 0x80000000800000, 0x80000000800000, 0x80000000800000);
+            v15 = v15 + 32;
+            v16 = v16 + 1;
+        } while (v16 != 0);
     }
     return;
 }

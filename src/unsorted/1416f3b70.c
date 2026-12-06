@@ -46,14 +46,16 @@ uint64_t sub_1416f3b70(struct s_140cb95f0_0 *a1, struct s_1416f3b70_1 *a2, struc
 int8_t sub_1416f3c30(uint32_t a1)
 {
     uint64_t v1, v2, v3;
+    uint8_t v4;
 
     v1 = sub_144f3aef0(a1);
     if (v1 != 0) {
         v2 = sub_1450e52e0(v1 + 16, 76);
         if ((uint32_t)v2 != 0) {
-            v3 = sub_144dc06c0((uint32_t)v2);
+            v3 = sub_144dc06c0((uint32_t)v2, 76);
+            v4 = 1;
             if ((uint32_t)v3 <= 2999) {
-                return 1;
+                return v4;
             }
         }
     }

@@ -3,7 +3,7 @@
 #include "unsorted/1410f27d0.h"
 #include "unsorted/140118050.h"
 
-uint64_t sub_1410f27d0(struct s_1410f27d0_0 *a1, void *a2, struct s_1410f27d0_2 *a3)
+void sub_1410f27d0(struct s_1410f27d0_0 *a1, void *a2, struct s_1410f27d0_2 *a3)
 {
     void *v1, *v9;
     v256_t v2;
@@ -18,7 +18,7 @@ uint64_t sub_1410f27d0(struct s_1410f27d0_0 *a1, void *a2, struct s_1410f27d0_2 
     a3->f0x0_32 = 0x3f800000;
     a3->f0x14_32 = 0x3f800000;
     a3->f0x28_32 = 0x3f800000;
-    if (__builtin_expect(!!(a2 != NULL), 0)) {
+    if (a2 != NULL) {
         v2 = *(v256_u *)(a2 + 64);
         *(v256_u *)((void *)a3 + 16) = *(v256_u *)(a2 + 80);
         *(v256_u *)a3 = v2;
@@ -89,5 +89,5 @@ uint64_t sub_1410f27d0(struct s_1410f27d0_0 *a1, void *a2, struct s_1410f27d0_2 
     v62 = v_select32x4(v_eq32x4(v_sub32x4(v52, v45) & u128(0x200000002, 0x200000002), 0), v60, v60 ^ u128(0x8000000080000000, 0x8000000080000000));
     *(uint128_t *)a3 = v_fmuladd32x4(v29, v61, v_fmul32x4(v47, v62));
     *(uint128_t *)v9 = v_fmuladd32x4(v_fneg32x4(v61), v47, v_fmul32x4(v29, v62));
-    return 0x3f800000;
+    return;
 }

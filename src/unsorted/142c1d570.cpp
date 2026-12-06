@@ -9,7 +9,6 @@
 #include "unsorted/141736bd0.h"
 #include "unsorted/141db2630.h"
 #include "unsorted/141e77260.h"
-#include "unsorted/142533f50.h"
 #include "unsorted/142c19620.h"
 #include "unsorted/144d9a260.h"
 
@@ -73,10 +72,10 @@ void sub_142c1d640(void)
             *(uint32_u *)&g_149fefafc = v5;
             v4 = v5;
         }
-        v3 = ((char *)(v3)) + 8;
+        v3 = v3 + 8;
     }
     if (v1 != NULL) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     *(uint32_u *)&g_149fefaf8 = 0;
     *(uint64_u *)&g_149fefb00 = 0;

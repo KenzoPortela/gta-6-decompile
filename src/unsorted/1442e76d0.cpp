@@ -11,7 +11,7 @@ int8_t class_1465cbc00::vf4(struct s_140a7ba40_1 *a2)
     uint8_t v2;
     uint32_t v3, v4;
 
-    v1 = ((uint64_t)(sub_140db7a60(((struct s_140a7bac0_0 *)(a2->f0x90_64)))));
+    v1 = sub_140db7a60(a2->f0x90_64);
     if (v1 == 0) {
         v2 = 0;
     } else {

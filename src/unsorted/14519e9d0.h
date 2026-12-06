@@ -17,7 +17,7 @@ struct class_1464801c0;
 struct s_14519e9d0_0;
 
 void sub_14519e9d0(struct s_14519e9d0_0 *a1);
-void class_1464801c0__vf45(struct class_1464801c0 *self);
+int32_t class_1464801c0__vf45(struct class_1464801c0 *self);
 void sub_14519ea40(void *a1);
 
 #ifdef __cplusplus

@@ -16,7 +16,7 @@ void class_14635a450__vf19(uint64_t a1, struct s_142ce6bb0_1 *a2)
     v2 = (struct s_140c47c80_0 *)v1->f0x11b8_64;
     if (v2 != NULL) {
         sub_140c47c70(v2);
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 32);
         v1->f0x11b8_64 = 0;
     }
     return;

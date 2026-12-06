@@ -7,7 +7,7 @@
 uint64_t sub_144aac670(uint32_t a1)
 {
     struct s_144aac670_32 *v1;
-    uint32_t v2, v5, v6, v8, v9, v10, v11;
+    uint32_t v2, v5, v6, v8, v9, v10, v11, v12;
     uint64_t v3, v7;
     void *v4;
 
@@ -38,23 +38,24 @@ uint64_t sub_144aac670(uint32_t a1)
         for (;;) {
             if (v8 == a1) break;
             v9 = v3 + 1;
+            v8 = v8 + 1;
             v10 = v2 > v9 ? v2 : v9;
+            v11 = v10 - 1;
             for (;;) {
-                if (v10 - 1 == (uint32_t)v3) {
+                if (v11 == (uint32_t)v3) {
                     v3 = v10;
                     break;
                 }
-                v11 = (uint32_t)v3 + 1;
-                if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v11 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                    v3 = v11;
+                v12 = (uint32_t)v3 + 1;
+                if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v12 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                    v3 = v12;
                     break;
                 }
-                v3 = v11;
+                v3 = v12;
             }
             if ((uint32_t)v3 == v2) {
                 return 0;
             }
-            v8 = v8 + 1;
         }
         v7 = *(uint64_u *)(v1->f0x0_64 + (uint32_t)v3 * v1->f0x8_32 + 96);
     }

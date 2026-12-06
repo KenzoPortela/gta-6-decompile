@@ -34,7 +34,10 @@ void sub_1407c9f10(void *a1)
 
 void class_1461d0fe0::vf35()
 {
-    sub_1407ca000(((char *)((void *)this)) + 0x30e8, this, this->vt->vf40__purecall(this)); return;
+    void *v1;
+
+    v1 = ((char *)((void *)this)) + 0x30e8;
+    sub_1407ca000(v1, this, this->vt->vf40__purecall(this)); return;
 }
 
 uint64_t class_1463099f0__vf12(void)
@@ -44,14 +47,14 @@ uint64_t class_1463099f0__vf12(void)
 
 void class_1463cf6a0::sub_1407c9f80()
 {
-    uint32_t v1, v5, v6;
+    int32_t v1, v5, v6;
     void *v2, *v7;
     uint64_t v3;
     struct s_1407c9f80_32 *v4;
     int64_t v8;
 
     v1 = this->f0x10_32;
-    if (__builtin_expect(!!(v1 <= 0), 1)) {
+    if (v1 <= 0) {
         return;
     }
     v2 = (void *)this->f0x8_64;

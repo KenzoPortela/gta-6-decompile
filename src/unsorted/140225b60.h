@@ -85,7 +85,7 @@ extern uint32_t g_14ab491b8;
 extern uint32_t g_14ab49218;
 extern uint32_t g_14ab49318;
 
-uint64_t sub_140225b60(struct s_140225b60_0 *a1, struct s_140225b60_1 *a2, uint8_t a3, uint8_t a4);
+void sub_140225b60(struct s_140225b60_0 *a1, struct s_140225b60_1 *a2, uint8_t a3, uint8_t a4);
 
 #ifdef __cplusplus
 }

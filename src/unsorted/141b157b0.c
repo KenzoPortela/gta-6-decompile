@@ -24,9 +24,9 @@ void sub_141b157b0(struct s_141b157b0_0 *a1)
     return;
 }
 
-uint128_t sub_141b15820(struct s_141b15820_0 *a1)
+void sub_141b15820(struct s_141b15820_0 *a1)
 {
     a1->f0x24_32 = 0;
     *(v256_u *)((void *)a1 + 4) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

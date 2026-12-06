@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140004b40.h"
 #include "unsorted/140018d40.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/14044bd70.h"
 #include "unsorted/14047ee80.h"
 #include "unsorted/144d9dab0.h"
@@ -14,27 +14,28 @@
 void sub_14529f970(struct s_14529f970_0 *a1, struct s_14529f970_1 *a2)
 {
     int32_t v1;
-    uint64_t v2, v3;
-    void *v4;
-    struct s_1452dfd90_0 *v5;
+    void *v2, *v5;
+    uint64_t v3, v4;
+    struct s_1452dfd90_0 *v6;
 
     v1 = a1->f0x50_32;
     if (v1 >= 1) {
-        v2 = 0;
+        v2 = (void *)a1 + 32;
+        v3 = 0;
         for (;;) {
-            v3 = v2 << 3;
-            if (*(uint64_u *)((void *)a1 + v3 + 32) == (uint64_t)a2) break;
-            v2 = v2 + 1;
-            if ((uint64_t)v1 == v2) goto L_b10;
+            v4 = v3 << 3;
+            if (*(uint64_u *)((void *)a1 + v4 + 32) == (uint64_t)a2) break;
+            v3 = v3 + 1;
+            if ((uint64_t)v1 == v3) goto L_b10;
         }
         if (a2 != NULL) {
-            v4 = (void *)a1 + 32 + v3;
+            v5 = v2 + v4;
             sub_140004b40(&g_14abbf350);
-            v5 = *(ptr_u *)v4;
-            if (v5 != NULL) {
-                sub_1452dfd90(v5, v4);
+            v6 = *(ptr_u *)v5;
+            if (v6 != NULL) {
+                sub_1452dfd90(v6, v5);
             }
-            *(uint64_u *)v4 = 0;
+            *(uint64_u *)v5 = 0;
             sub_144d9dab0(&g_14abbf350);
         }
         sub_14529fa30(a1);

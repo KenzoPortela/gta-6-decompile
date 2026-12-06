@@ -6,10 +6,11 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/140c44260.h"
 
-void sub_140c441d0(struct s_140c441d0_0 *a1)
+int32_t sub_140c441d0(struct s_140c441d0_0 *a1)
 {
-    uint64_t v1, v3, v4, v5;
+    uint64_t v1, v3, v4;
     struct s_140c441d0_32 *v2;
+    int64_t v5;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -25,5 +26,5 @@ void sub_140c441d0(struct s_140c441d0_0 *a1)
     }
     v5 = sub_140c44260(v2->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v5;
-    return;
+    return v5;
 }

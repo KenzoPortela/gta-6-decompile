@@ -22,7 +22,9 @@ extern "C" {
 #define s_1418e13e0_32 s_1414d45a0_32
 #define s_1418e1b60_33 s_1414d45a0_32
 #define s_1418e1380_0 s_140261fe0_0
+#define s_1418e13a0_16 s_140003c30_33
 #define s_1418e13a0_34 s_140003c30_33
+#define s_1418e13e0_16 s_140003c30_33
 #define s_1418e13e0_34 s_140003c30_33
 #define s_1418e1840_32 s_140001550_32
 #define s_1418e1840_34 s_14001a900_38
@@ -110,11 +112,11 @@ void sub_1418e1b60(struct class_146405970 *a1);
 int8_t sub_1418e1ca0(struct class_146405970 *a1);
 void sub_1418e1cd0(struct class_146405970 *a1);
 int32_t sub_1418e1d20(struct class_146405970 *a1);
-float sub_1418e1d50(struct class_146405970 *a1);
+void sub_1418e1d50(struct class_146405970 *a1);
 int8_t sub_1418e1da0(struct class_146405970 *a1);
 void sub_1418e1ef0(struct class_146405970 *a1);
 void sub_1418e21b0(uint32_t a1, void *a2);
-float sub_1418e21d0(struct s_1418e21d0_0 *a1);
+void sub_1418e21d0(struct s_1418e21d0_0 *a1);
 int32_t sub_1418e26e0(struct s_1418e26e0_0 *a1, struct s_1418e26e0_1 *a2, struct s_1418e26e0_2 *a3, float a4);
 void sub_1418e2b50(struct s_1418e2b50_0 *a1, struct s_1418e2b50_1 *a2);
 int32_t sub_1418e2b70(void *a1, struct s_1418e2b70_1 *a2);

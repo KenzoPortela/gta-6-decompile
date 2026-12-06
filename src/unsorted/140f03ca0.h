@@ -100,7 +100,7 @@ struct s_140f04880_0;
 void sub_140f03ca0(struct class_1465f8200 *a1);
 void sub_140f03d10(struct class_1465f8200 *a1);
 void sub_140f03dd0(struct s_140f03dd0_0 *a1);
-int32_t sub_140f041f0(struct s_140f041f0_0 *a1, struct s_140f041f0_1 *a2, uint64_t a3, uint8_t a4, uint8_t a5);
+void sub_140f041f0(struct s_140f041f0_0 *a1, struct s_140f041f0_1 *a2, uint64_t a3, uint8_t a4, uint8_t a5);
 void sub_140f04290(struct s_140f04290_0 *a1, uint32_t a2, struct s_140f04290_2 *a3, uint32_t a4, uint8_t a5);
 void sub_140f04880(struct s_140f04880_0 *a1, uint32_t a2);
 uint64_t sub_140f04970(uint32_t a1, void *a2, uint32_t a3);

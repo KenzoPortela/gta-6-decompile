@@ -4,9 +4,9 @@
 #include "unsorted/1400b06f0.h"
 #include "unsorted/1455b5f60.h"
 
-int8_t sub_1400b0620(struct s_1400b0620_0 *a1, uint8_t a2, uint8_t a3, void *a4)
+void sub_1400b0620(struct s_1400b0620_0 *a1, uint8_t a2, uint8_t a3, void *a4)
 {
-    uint8_t v1, v4;
+    uint8_t v1;
     uint64_t v2;
     void *v3;
 
@@ -23,13 +23,12 @@ int8_t sub_1400b0620(struct s_1400b0620_0 *a1, uint8_t a2, uint8_t a3, void *a4)
     a1->f0x11_8 = 0;
     sub_1400b06f0(a2, v1);
     v3 = (void *)a1 + 8280;
-    if (__builtin_expect(!!((uint8_t)sub_1400b06c0(v3) == 0), 0)) {
+    if ((uint8_t)sub_1400b06c0(v3) == 0) {
         do {
         } while (sub_1455b5f60(v3) != 0);
     }
-    v4 = (a2 == 0) & v1;
-    a1->f0x8060_8 = v4;
-    return v4;
+    a1->f0x8060_8 = (a2 == 0) & v1;
+    return;
 }
 
 int8_t sub_1400b06c0(void *a1)

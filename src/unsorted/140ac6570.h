@@ -20,9 +20,9 @@ struct s_140003a10_33;
 
 extern uint64_t g_14926a768;
 
-void sub_140ac6570(uint64_t a1, struct s_140ac6570_1 *a2);
-void sub_140ac65b0(void *a1);
-void sub_140ac6640(void *a1);
+uint64_t sub_140ac6570(uint64_t a1, struct s_140ac6570_1 *a2);
+uint64_t sub_140ac65b0(void *a1);
+uint64_t sub_140ac6640(void *a1);
 
 #ifdef __cplusplus
 }

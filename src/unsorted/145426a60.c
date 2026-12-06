@@ -35,7 +35,7 @@ void *sub_145426a60(struct s_14093e180_1 *a1)
     if (v5 != v9 && v5->f0x0_32 == v3) {
         v10 = (void *)v5->f0x8_64;
         if (v10 != NULL) {
-            v11 = (uint8_t)VCALL(v10, 1)(v10, 0x77b14c55, v9, v4)   != 0 ? v10 : NULL;
+            v11 = ((uint8_t (*)(FD_ANYARGS))VCALL(v10, 1))(v10, 0x77b14c55, v9, v4)   != 0 ? v10 : NULL;
             return v11;
         }
     }

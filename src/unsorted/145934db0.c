@@ -4,58 +4,59 @@
 #include "unsorted/140014c20.h"
 #include "unsorted/141226960.h"
 
-void sub_145934db0(struct s_145934dc0_0 *a1)
+int32_t sub_145934db0(struct s_145934dc0_0 *a1)
 {
-    sub_145934dc0(a1); return;
+    return sub_145934dc0(a1);
 }
 
 int32_t sub_145934dc0(struct s_145934dc0_0 *a1)
 {
-    uint8_t v1, v3;
-    uint64_t v2;
-    void *v4;
-    uint32_t v5, v6, v7;
+    uint8_t v1, v2, v4;
+    uint64_t v3;
+    void *v5;
+    uint32_t v6, v7, v8;
     uint8_t local_30[29];
 
     sub_14122d3e0(a1->f0x8_32, local_30);
     v1 = *(uint32_u *)&local_30[16];
+    v2 = lshr8(25, v1 & 0x1f) & (v1 < 5);
     if (v1 == 0) {
-        v2 = 16;
+        v3 = 16;
     } else {
         if (v1 == 4) {
-            v3 = *(uint8_t *)&local_30[20];
-            if (v3 == 1 || v3 == 2) {
-                v2 = 24;
-                v4 = (void *)a1 + 24;
+            v4 = *(uint8_t *)&local_30[20];
+            if (v4 == 1 || v4 == 2) {
+                v3 = 24;
+                v5 = (void *)a1 + 24;
             } else {
-                v2 = 20;
-                v4 = (void *)a1 + 20;
+                v3 = 20;
+                v5 = (void *)a1 + 20;
             }
         } else {
-            v2 = 16;
-            v4 = (void *)a1 + 16;
+            v3 = 16;
+            v5 = (void *)a1 + 16;
         }
         if (*(uint8_t *)&local_30[28] != 0) {
-            v2 = (uint32_t)(v2 + ((uint64_t)*(uint32_u *)v4 << 2) + 4);
+            v3 = (uint32_t)(v3 + ((uint64_t)*(uint32_u *)v5 << 2) + 4);
         } else {
-            v5 = *(uint32_u *)local_30;
-            if (v5 != 1) {
-                if (v5 == 2) {
-                    v2 = (uint32_t)v2 + 4;
+            v6 = *(uint32_u *)local_30;
+            if (v6 != 1) {
+                if (v6 == 2) {
+                    v3 = (uint32_t)v3 + 4;
                 }
             } else {
-                v2 = (uint32_t)v2 + 8;
+                v3 = (uint32_t)v3 + 8;
             }
         }
     }
-    if ((lshr8(25, v1 & 0x1f) & (v1 < 5)) != 0) {
-        v6 = *(uint32_u *)&local_30[4] != 1 ? (uint32_t)(v2 + 4) : (uint32_t)v2 + 16;
+    if (v2 != 0) {
+        v7 = *(uint32_u *)&local_30[4] != 1 ? (uint32_t)(v3 + 4) : (uint32_t)v3 + 16;
         if (*(uint32_u *)&local_30[8] == 1) {
-            v2 = v6 + 12;
+            v3 = v7 + 12;
         } else {
-            v2 = v6 + 4;
+            v3 = v7 + 4;
         }
     }
-    v7 = *(uint32_u *)&local_30[12] == 0 ? (uint32_t)v2 : (uint32_t)(v2 + 4);
-    return *(uint32_u *)&local_30[24] == 0 ? v7 : v7 + 4;
+    v8 = *(uint32_u *)&local_30[12] == 0 ? (uint32_t)v3 : (uint32_t)(v3 + 4);
+    return *(uint32_u *)&local_30[24] == 0 ? v8 : v8 + 4;
 }

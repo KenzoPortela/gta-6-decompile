@@ -25,12 +25,12 @@ int32_t class_1464fc350::vf4(struct s_14004dc20_0 *a2)
             v2 = 1;
             v1 = NULL;
         } else {
-            v4 = (struct s_140140130_0 *)sub_144e6e9f0(((void *)(v3)));
+            v4 = (struct s_140140130_0 *)sub_144e6e9f0(v3);
             local_28 = 0;
             sub_140140130(v4, 0xed9a9404, &local_28);
             v5 = local_28;
             local_24 = 0;
-            ((int32_t (*)(FD_ANYARGS))sub_140140130)(v4, 0x4251e263, &local_24,   &v6);
+            sub_140140130(v4, 0x4251e263, &local_24,   &v6);
             v7 = local_24;
             v1 = (struct s_142044d00_32 *)((v6 & 0xffffffffffffff00) | 1);
             if (v7 == 0 || v5 == 0 || v5 == v7) {

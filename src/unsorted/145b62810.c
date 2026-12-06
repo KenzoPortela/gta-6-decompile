@@ -21,8 +21,8 @@ int32_t sub_145b62810(struct s_145b62810_0 *a1, uint32_t a2, struct s_145b62810_
     } else {
         v3 = (struct s_145b62810_32 *)sub_140d58ba0(a1->f0x8_32, a2);
     }
-    if ((uint32_t)VCALL(v3, 5)(v3)   != 1) {
-        if ((uint32_t)VCALL(v3, 5)(v3)   != 3 || v3->f0x18_32 != 1) goto L_145b62860;
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 5))(v3)   != 1) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 5))(v3)   != 3 || v3->f0x18_32 != 1) goto L_145b62860;
         v4 = v3->f0x1c_32;
     } else {
         v4 = v3->f0x18_32;

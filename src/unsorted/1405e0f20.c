@@ -10,6 +10,7 @@ int8_t sub_1405e0f20(struct s_1405e0f20_0 *a1, struct s_1405e0f20_1 *a2)
 {
     struct s_1405e0f20_32 *v1;
     uint32_t v2;
+    uint8_t v3;
     uint32_t local_14;
 
     if (a2 == NULL || a2->f0xb238_32 == 0) {
@@ -20,8 +21,9 @@ int8_t sub_1405e0f20(struct s_1405e0f20_0 *a1, struct s_1405e0f20_1 *a2)
     } else {
         v2 = a2->f0x2b50_32;
         sub_1401331f0(&local_14, a1);
+        v3 = 1;
         if (v2 == local_14) {
-            return 1;
+            return v3;
         }
     }
     return 0;

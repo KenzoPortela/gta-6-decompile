@@ -12,7 +12,7 @@ void sub_1456be820(void *a1, uint64_t a2)
     struct s_145189ef0_0 *v2;
     struct s_145189ef0_0 *v3;
     struct s_1456be820_32 *v4;
-    uint64_t v5;
+    uint64_t v5, v6;
 
     if (a2 == 0) {
         return;
@@ -35,9 +35,10 @@ void sub_1456be820(void *a1, uint64_t a2)
                 sub_1402bd1e0(v4);
             }
         }
-        if (a2 == 1) break;
         v1 = v1 - 32;
-        a2 = a2 - 1;
+        v6 = a2 - 1;
+        if (a2 == 1) break;
+        a2 = v6;
     }
     return;
 }

@@ -5,18 +5,18 @@
 #include "unsorted/1405902f0.h"
 #include "unsorted/140a0a0c0.h"
 
-void sub_1425590c0(struct s_1425590c0_0 *a1)
+struct s_1425590c0_16 *sub_1425590c0(struct s_1425590c0_0 *a1)
 {
-    struct s_1425590c0_33 *v1;
+    struct s_1425590c0_16 *v1;
     uint32_t v2, v5, v6, v7, v9, v10, v12, v14;
     uint64_t v3, v11;
-    struct s_1425590c0_34 *v4;
-    struct s_1425590c0_36 *v8;
-    struct s_1425590c0_35 *v13;
+    struct s_1425590c0_33 *v4;
+    struct s_1425590c0_35 *v8;
+    struct s_1425590c0_34 *v13;
 
-    v1 = (struct s_1425590c0_33 *)sub_140a0aa60(*(uint32_u *)(a1->f0x8_64 + 156));
+    v1 = (struct s_1425590c0_16 *)sub_140a0aa60(*(uint32_u *)(a1->f0x8_64 + 156));
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = a1->f0x0_32;
     if (v2 == 0x1ffff) {
@@ -49,7 +49,7 @@ void sub_1425590c0(struct s_1425590c0_0 *a1)
         v11 = 0;
     }
     if (v11 == v3) {
-        return;
+        return v1;
     }
     if (v3 == 0) {
         v12 = 0x1ffff;
@@ -59,5 +59,5 @@ void sub_1425590c0(struct s_1425590c0_0 *a1)
         v12 = (*(uint32_u *)(v13->f0x28_64 + ((uint64_t)v14 << 2)) & 0xfffe0000) | v14;
     }
     v1->f0x2e8_32 = v12;
-    return;
+    return v1;
 }

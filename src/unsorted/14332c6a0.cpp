@@ -16,8 +16,8 @@ struct class_1463eba40 *class_1463eba40::ctor(struct s_14003be70_32 *a2, float a
     uint32_t local_3c;
 
     this->f0x8_8 = 0;
-    this->vt = ((struct class_1463eba40_vtbl *)((void *)&g_1463eba40));
-    this->f0x10_64 = ((uint64_t)(sub_1452f7180(a2->f0x4_32)));
+    this->vt = (void *)&g_1463eba40;
+    this->f0x10_64 = sub_1452f7180(a2->f0x4_32);
     this->f0x18_64 = sub_140b7d930(a2->f0x4_32);
     this->f0x20_32 = 0;
     this->f0x24_32 = as_u32(a3);

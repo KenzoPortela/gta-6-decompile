@@ -3,7 +3,7 @@
 #include "unsorted/140ec9d00.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140088aa0.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1402f0b40.h"
 #include "unsorted/140ec9e50.h"
 #include "unsorted/144dc06e0.h"
@@ -60,7 +60,7 @@ void sub_140ec9d00(struct s_140ec9d00_0 *a1, int32_t a2)
     v9 = (struct s_140ec9d00_34 *)sub_144eb7050((void *)v1 + 1488, v8);
     if (v9 != NULL && (v9->f0xc_8 & 0x10) != 0) {
         v10 = sub_140ec9e00(a1->f0x10_64);
-        ((uint64_t (*)(FD_ANYARGS))sub_144dc76b0)(v6, v10, __noarg, __noarg,   &v11);
+        sub_144dc76b0(v6, v10, __noarg, __noarg,   &v11);
         v2 = !(as_f32((uint32_t)v11) >= (float)a2 + -1.33f) ? v8 : (uint32_t)(a2 + 1);
     }
     v7 = v2;
@@ -83,6 +83,6 @@ float sub_140ec9e00(struct s_140ec9e00_0 *a1)
     } else {
         v2 = v1->f0xcd0_f32;
     }
-    ((uint64_t (*)(FD_ANYARGS))sub_140ec9e50)(a1, 0,   &v3);
+    sub_140ec9e50(a1, 0,   &v3);
     return as_f32((uint32_t)v3) / v2;
 }

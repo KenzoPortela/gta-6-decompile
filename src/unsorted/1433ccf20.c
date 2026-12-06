@@ -19,10 +19,13 @@ void sub_1433ccf20(void *a1)
     v2 = *(ptr_u *)&g_14ab7f648;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((v1 ^ v4) <= 0x1ffff && (v5 = v2->f0x30_32, (v4 & v5) == v5)) {
-        v6 = (void *)v2->f0x0_64;
-        if (v6 != NULL) {
-            sub_1433f3df0(*(uint64_u *)&g_149df7ad8, v6 + v3 * v2->f0x8_32); return;
+    if ((v1 ^ v4) <= 0x1ffff) {
+        v5 = v2->f0x30_32;
+        if ((v4 & v5) == v5) {
+            v6 = (void *)v2->f0x0_64;
+            if (v6 != NULL) {
+                sub_1433f3df0(*(uint64_u *)&g_149df7ad8, v6 + v3 * v2->f0x8_32); return;
+            }
         }
     }
     return;

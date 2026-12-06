@@ -23,7 +23,7 @@ float sub_14522cf00(uint32_t a1, float a2)
             v2 = 0;
         } else {
             v4 = *(float_u *)(v1->f0x928_64 + 40);
-            ((uint64_t (*)(FD_ANYARGS))sub_14522cf70)(v3,   &v5);
+            sub_14522cf70(v3,   &v5);
             v2 = as_u32(v4 * a2 / as_f32((uint32_t)v5) - v4);
         }
     }

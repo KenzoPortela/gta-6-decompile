@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140c5e160.h"
 #include "unsorted/140004b40.h"
-#include "unsorted/14006bd80.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/140521bf0.h"
 #include "unsorted/140ad6430.h"
 #include "unsorted/144d9dab0.h"
@@ -55,8 +55,8 @@ int32_t sub_140c5e160(struct s_140c5e160_0 *a1, uint32_t a2, uint32_t a3)
         }
     } else {
         v9 = (struct s_140c5e160_32 *)a1->f0xa58_64;
+        v3 = (v1 & 0xffffffffffffff00) | 1;
         if ((uint8_t)sub_1450e54a0(v9->f0x19c_32, v9->f0x218_8, 1) != 0) {
-            v3 = (v1 & 0xffffffffffffff00) | 1;
             sub_144d9dab0(&g_147bc8290);
             return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);
         }

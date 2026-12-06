@@ -15,7 +15,7 @@ struct class_146648590 { union { struct class_146648590_vtbl *vt; uint64_t f0x0_
 float vf18(struct s_144232740_1 *a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146648590) == 1040, "");
+_Static_assert(sizeof(struct class_146648590) == 1640, "");
 struct s_144232740_1 {
     uint8_t _pad_0x0[20];
     union { uint32_t f0x14_32; float f0x14_f32; };

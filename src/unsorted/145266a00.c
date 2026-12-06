@@ -40,10 +40,10 @@ int8_t sub_145266a60(struct s_145266a60_0 *a1)
 void sub_145266a90(struct s_145266a90_0 *a1)
 {
     void *v1;
-    struct s_145266a90_32 *v2, *v4, *v6, *v14, *v16, *v19, *v21, *v23, *v25, *v26, *v27;
+    struct s_145266a90_32 *v2, *v4, *v6, *v15, *v17, *v20, *v22, *v25, *v27, *v29, *v30;
     uint32_t v3;
-    float v5, v11, v17;
-    uint128_t v7, v8, v9, v10, v12, v13, v15, v18, v20, v22, v24;
+    float v5, v11;
+    uint128_t v7, v8, v9, v10, v12, v13, v14, v16, v18, v19, v21, v23, v24, v26, v28;
     uint128_t local_68;
 
     v1 = (void *)a1->f0x0_64;
@@ -56,7 +56,7 @@ void sub_145266a90(struct s_145266a90_0 *a1)
     if ((v2->f0x18_8 & 2) != 0) {
         return;
     }
-    if ((uint8_t)VCALL(v2, 13)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 13))(v2)   == 0) {
         return;
     }
     v3 = a1->f0x58_32;
@@ -81,24 +81,27 @@ void sub_145266a90(struct s_145266a90_0 *a1)
     v10 = v9 ^ u128(0x8000000080000000, 0x8000000080000000);
     v11 = f32_max_x86(as_f32((uint32_t)v10), as_f32((uint32_t)v9));
     v12 = insert128(0xbeaaaaab, as_u32(f32_fma(f32_min_x86(3.0f, v11), -0.33333334f, 1.0f)), 0, 32);
-    v13 = VCALL(v6, 21)(v6, u128(0x3f8000003f800000, 0x3f8000003f800000), v12);
-    v14 = (struct s_145266a90_32 *)a1->f0x8_64;
-    v15 = VCALL(v14, 22)(v14);
-    v16 = (struct s_145266a90_32 *)a1->f0x8_64;
-    v17 = as_f32((uint32_t)v_select32x4(insert128(v10, (uint32_t)-(int32_t)(v11 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), v12));
-    v18 = VCALL(v16, 23)(v16);
-    v19 = (struct s_145266a90_32 *)a1->f0x8_64;
-    v20 = VCALL(v19, 24)(v19);
-    v21 = (struct s_145266a90_32 *)a1->f0x8_64;
-    v22 = VCALL(v21, 25)(v21);
-    v23 = (struct s_145266a90_32 *)a1->f0x8_64;
-    v24 = VCALL(v23, 26)(v23);
+    v13 = v_select32x4(insert128(v10, (uint32_t)-(int32_t)(v11 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), v12);
+    v14 = VCALL(v6, 21)(v6, u128(0x3f8000003f800000, 0x3f8000003f800000), v12);
+    v15 = (struct s_145266a90_32 *)a1->f0x8_64;
+    v16 = VCALL(v15, 22)(v15);
+    v17 = (struct s_145266a90_32 *)a1->f0x8_64;
+    v18 = insert128(v14, as_u32(f32_fma(as_f32((uint32_t)v13), as_f32((uint32_t)v14) - as_f32((uint32_t)v16), as_f32((uint32_t)v16))), 0, 32);
+    v19 = VCALL(v17, 23)(v17);
+    v20 = (struct s_145266a90_32 *)a1->f0x8_64;
+    v21 = VCALL(v20, 24)(v20);
+    v22 = (struct s_145266a90_32 *)a1->f0x8_64;
+    v23 = insert128(v19, as_u32(f32_fma(as_f32((uint32_t)v13), as_f32((uint32_t)v19) - as_f32((uint32_t)v21), as_f32((uint32_t)v21))), 0, 32);
+    v24 = VCALL(v22, 25)(v22);
     v25 = (struct s_145266a90_32 *)a1->f0x8_64;
-    VCALL(v25, 27)(v25, insert128(v13, as_u32(f32_fma(v17, as_f32((uint32_t)v13) - as_f32((uint32_t)v15), as_f32((uint32_t)v15))), 0, 32));
-    v26 = (struct s_145266a90_32 *)a1->f0x8_64;
-    VCALL(v26, 28)(v26, insert128(v18, as_u32(f32_fma(v17, as_f32((uint32_t)v18) - as_f32((uint32_t)v20), as_f32((uint32_t)v20))), 0, 32));
+    v26 = VCALL(v25, 26)(v25);
     v27 = (struct s_145266a90_32 *)a1->f0x8_64;
-    VCALL(v27, 29)(v27, insert128(v22, as_u32(f32_fma(v17, as_f32((uint32_t)v22) - as_f32((uint32_t)v24), as_f32((uint32_t)v24))), 0, 32));
+    v28 = insert128(v24, as_u32(f32_fma(as_f32((uint32_t)v13), as_f32((uint32_t)v24) - as_f32((uint32_t)v26), as_f32((uint32_t)v26))), 0, 32);
+    VCALL(v27, 27)(v27, v18);
+    v29 = (struct s_145266a90_32 *)a1->f0x8_64;
+    VCALL(v29, 28)(v29, v23);
+    v30 = (struct s_145266a90_32 *)a1->f0x8_64;
+    VCALL(v30, 29)(v30, v28);
     return;
 }
 
@@ -116,7 +119,7 @@ void sub_145266c70(struct s_145266c70_0 *a1, float a2)
     if ((v1->f0x18_8 & 2) != 0) {
         return;
     }
-    if ((uint8_t)VCALL(v1, 13)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 13))(v1)   == 0) {
         return;
     }
     v2 = a1->f0x58_32;

@@ -19,8 +19,8 @@ extern "C" {
 #define s_144cbb400_33 s_14005d3e0_42
 #define s_144cbb400_34 s_1404e8560_0
 #define s_144cbb400_35 s_140003730_35
-#define s_144cbb400_39 s_140096f50_45
-#define s_144cbb400_40 s_140096f50_45
+#define s_144cbb400_39 s_140096f50_41
+#define s_144cbb400_40 s_140096f50_41
 #define s_144cbd990_1 s_1400f9050_37
 #define s_144cbdb10_33 s_140001000_32
 #define s_144cbdd00_32 s_1409ecc10_32
@@ -74,8 +74,8 @@ extern uint32_t g_14abbcec8;
 void sub_144cb90a0(struct class_146720e30 *a1, struct s_144cb90a0_1 *a2, struct s_144e1b6c0_0 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_144cb9ba0(struct class_146720e30 *a1, void *a2, void *a3, uint32_t a4, uint64_t a5);
 void sub_144cbb400(struct class_146720e30 *a1, void *a2, struct s_144cbb400_2 *a3, uint32_t a4, uint64_t a5);
-int8_t sub_144cbd990(void *a1, struct s_144cbd990_1 *a2, void *a3);
-uint128_t sub_144cbdb10(struct class_146720e30 *a1, void *a2, void *a3, void *a4, uint8_t a5, uint8_t a6);
+void sub_144cbd990(void *a1, struct s_144cbd990_1 *a2, void *a3);
+void sub_144cbdb10(struct class_146720e30 *a1, void *a2, void *a3, void *a4, uint8_t a5, uint8_t a6);
 void sub_144cbdd00(struct class_146720e30 *a1, uint64_t a2, struct s_144e1b6c0_0 *a3, void *a4, uint64_t a5, uint32_t a6, uint64_t a7);
 
 #ifdef __cplusplus

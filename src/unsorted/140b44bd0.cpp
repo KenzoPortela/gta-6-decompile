@@ -7,7 +7,7 @@
 
 struct class_1463ccb30 *class_1463ccb30::ctor()
 {
-    this->vt = ((struct class_1463ccb30_vtbl *)((void *)&g_1463ccb30));
+    this->vt = (void *)&g_1463ccb30;
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -18,7 +18,7 @@ struct class_1463ccb30 *class_1463ccb30::ctor()
     }
     this->f0x1c_32 = 0xffffffff;
     this->f0x20_64 = 0x3f80000000000000;
-    *(uint128_u *)(((char *)((void *)this)) + 40) = 0;
+    *(uint128_u *)((void *)this + 40) = 0;
     this->f0x38_64 = 0x3f59999a3f800000;
     this->f0x50_64 = 0x3f8000003f800000;
     this->f0x58_32 = 0x3f800000;

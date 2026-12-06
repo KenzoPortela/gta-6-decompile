@@ -13,10 +13,10 @@ uint64_t sub_1406529a0(uint64_t a1, uint64_t a2, uint8_t a3, uint8_t a4, uint8_t
     if (a3 != 0) {
         v2 = v2 + sub_140652a10(a2);
     }
-    if (__builtin_expect(!!(a4 != 0), 0)) {
+    if (a4 != 0) {
         v2 = v2 + sub_140652a20(a1);
     }
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         v2 = v2 + sub_140652b70(a1);
     }
     return v2;
@@ -60,17 +60,18 @@ uint64_t sub_140652a90(struct s_140652a90_0 *a1)
 
 uint64_t sub_140652ac0(void *a1)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
     uint8_t local_58[80];
 
-    if (__builtin_expect(!!(a1 == NULL), 0)) {
-        v1 = 0;
+    v1 = (uint64_t)local_58 & 0xffffffffffffffe0;
+    if (a1 == NULL) {
+        v2 = 0;
     } else {
-        v2 = ((uint64_t)local_58 & 0xffffffffffffffe0) + 32;
-        *(v256_t *)v2 = *(v256_u *)a1;
-        v1 = sub_140652b00(v2);
+        v3 = v1 + 32;
+        *(v256_t *)v3 = *(v256_u *)a1;
+        v2 = sub_140652b00(v3);
     }
-    return v1;
+    return v2;
 }
 
 uint64_t sub_140652b00(void *a1)
@@ -113,7 +114,7 @@ uint64_t sub_140652be0(struct s_140652be0_0 *a1)
     v3 = VCALL(a1, 11)(a1);
     v4 = (int32_t)a1->f0xd4_32;
     v5 = ((((uint64_t)((int32_t)v3 > 4 ? (uint32_t)v3 : 4) << 3) + 15) & 0x7fffffff0) + (((v4 + 15) & 0xfffffffffffffff0) + (v4 << 4));
-    if (__builtin_expect(!!(v2 != 0), 0)) {
+    if (v2 != 0) {
         v5 = v5 + ((uint64_t)(((int64_t)(int32_t)(v2 * (uint32_t)v1) << 2) + 12) & 0xfffffffffffffff0);
     }
     v6 = a1->f0x78_64;

@@ -6,9 +6,9 @@
 
 int8_t sub_14213bb90(void *a1)
 {
-    uint32_t v1, v4, v6, v7, v10, v11, v12, v13;
+    uint32_t v1, v4, v6, v7, v10, v12, v13, v14;
     uint64_t v2;
-    void *v3, *v8;
+    void *v3, *v8, *v11;
     uint128_t v5, v9;
     uint64_t local_20;
     uint128_t local_18;
@@ -30,15 +30,16 @@ int8_t sub_14213bb90(void *a1)
         v9 = *(uint128_t *)v8;
         v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v10 != 0) {
-            v11 = (uint16_t)v10;
+            v11 = v8 + 16;
+            v12 = (uint16_t)v10;
             do {
-                v12 = ctz32(v11);
-                if (*(uint64_u *)(v8 + 16 + (v12 << 4)) == v2) {
-                    return (v12 | (v7 << 4)) != -1;
+                v13 = ctz32(v12);
+                if (*(uint64_u *)(v11 + (v13 << 4)) == v2) {
+                    return (v13 | (v7 << 4)) != -1;
                 }
-                v13 = (v11 - 1) & v11;
-                v11 = v13;
-            } while (v11 != 0);
+                v14 = (v12 - 1) & v12;
+                v12 = v14;
+            } while (v12 != 0);
         }
         if (movemask8x16(v_select8x16(v9, v_neg8x16(v9), v9) & v_ne8x16(v9, 0)) != 0) break;
         v6 = v7 + 1;

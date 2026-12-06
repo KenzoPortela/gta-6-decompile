@@ -3,7 +3,7 @@
 #include "unsorted/1426f2f20.h"
 #include "unsorted/1426f2c50.h"
 
-int8_t sub_1426f2f20(struct class_1463b8840 *a1, uint8_t a2, uint32_t a3, uint8_t a4, uint8_t a5)
+void sub_1426f2f20(struct class_1463b8840 *a1, uint8_t a2, uint32_t a3, uint8_t a4, uint8_t a5)
 {
     uint8_t v1;
 
@@ -12,5 +12,5 @@ int8_t sub_1426f2f20(struct class_1463b8840 *a1, uint8_t a2, uint32_t a3, uint8_
     a1->f0xdc_32 = a3;
     a1->f0xe1_8 = a4;
     a1->f0xe2_8 = v1;
-    return v1;
+    return;
 }

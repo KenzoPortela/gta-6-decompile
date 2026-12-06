@@ -3,7 +3,7 @@
 #include "unsorted/145c19020.h"
 #include "unsorted/1414b5950.h"
 
-void sub_145c19020(void)
+uint64_t sub_145c19020(void)
 {
-    memset(&g_148fcfd70, 0, 0xc000); return;
+    return memset(&g_148fcfd70, 0, 0xc000);
 }

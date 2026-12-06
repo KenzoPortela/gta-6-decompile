@@ -13,12 +13,12 @@
 
 int32_t sub_141a31270(struct s_141a31270_0 *a1)
 {
-    uint32_t v1, v3, v5, v6, v7, v8;
+    uint32_t v1, v3, v5, v6, v7, v8, v9;
     struct s_141a31270_33 *v2;
     void *v4;
-    uint64_t v9;
-    struct s_141a31270_36 *v10;
-    int64_t v11;
+    uint64_t v10;
+    struct s_141a31270_36 *v11;
+    int64_t v12;
     uint32_t local_34;
     uint8_t local_30[32];
 
@@ -49,29 +49,30 @@ int32_t sub_141a31270(struct s_141a31270_0 *a1)
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v9 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5120;
-    v10 = *(ptr_u *)v9;
-    if (v10 == NULL) {
-        v11 = 4;
+    v9 = v8 | v7;
+    v10 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5120;
+    v11 = *(ptr_u *)v10;
+    if (v11 == NULL) {
+        v12 = 4;
     } else {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-            sub_1455db994();
-            v10 = *(ptr_u *)v9;
+            sub_1455db994(4);
+            v11 = *(ptr_u *)v10;
         }
-        if (v10->f0x88_64 == 0) {
-            v11 = 4;
+        if (v11->f0x88_64 == 0) {
+            v12 = 4;
         } else {
             if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                 sub_1455db994();
             }
-            v11 = (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5153) & 1) == 0 ? (uint32_t)17 : 4;
+            v12 = (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5153) & 1) == 0 ? (uint32_t)17 : 4;
         }
     }
     *(ptr_u *)local_30 = &local_34;
     *(ptr_u *)&local_30[8] = (void *)sub_143059ec0;
     *(ptr_u *)&local_30[16] = (void *)sub_1413b41f0;
-    local_34 = v8 | v7;
+    local_34 = v9;
     *(ptr_u *)&local_30[24] = (void *)sub_140004380;
-    sub_1402e5b80(v11, local_30);
+    sub_1402e5b80(v12, local_30);
     return (__clobbered_rdx & 0xffffffffffffff00) | 1;
 }

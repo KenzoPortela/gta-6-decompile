@@ -20,7 +20,7 @@ extern "C" {
 #define s_14079c980_32 s_140001440_34
 #define s_14079c980_33 s_140002320_36
 #define s_14079c980_34 s_1400d5340_47
-#define s_14079cb80_2 s_1400044d0_32
+#define s_14079cb80_2 s_1400044d0_16
 
 struct s_14079c080_34 {
     uint8_t _pad_0x0[7040];
@@ -48,7 +48,7 @@ struct s_14079c2f0_0;
 struct class_14653d470;
 #define s_14079ca80_0 class_14653d470
 struct class_14653d470;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 
 extern uint32_t g_1492dcea8;
 extern uint32_t g_1492dceac;
@@ -64,7 +64,7 @@ int32_t sub_14079c4f0(uint32_t a1, uint32_t a2);
 int32_t sub_14079c5f0(struct s_14079c5f0_0 *a1, void *a2);
 int8_t sub_14079c980(uint32_t a1, uint32_t a2);
 int8_t sub_14079ca80(struct s_14079ca80_0 *a1, void *a2);
-uint128_t sub_14079cb80(void *a1, void *a2, struct s_14079cb80_2 *a3, void *a4);
+void sub_14079cb80(void *a1, void *a2, struct s_14079cb80_2 *a3, void *a4);
 
 #ifdef __cplusplus
 }

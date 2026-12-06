@@ -6,33 +6,35 @@
 
 void sub_145496510(void)
 {
-    uint32_t v1, v5, v6, v7, v8, v9;
-    void *v2;
-    uint64_t v3, v4;
+    uint32_t v1, v6, v7, v8, v9, v10, v11;
+    uint64_t v2, v4, v5;
+    void *v3;
 
     v1 = *(uint32_u *)&g_14ab4e800 + 31;
     if (v1 < 32) {
         return;
     }
-    v2 = *(ptr_u *)&g_14ab4e7e8;
-    v3 = 0;
+    v2 = v1 >> 5;
+    v3 = *(ptr_u *)&g_14ab4e7e8;
+    v4 = 0;
     do {
-        v4 = v3 << 2;
-        v5 = ctz32(*(uint32_u *)(v2 + v4));
-        if (v5 >= 32) goto continue_b3;
-        v6 = v5;
-        v7 = 0xffffffff;
+        v5 = v4 << 2;
+        v6 = ctz32(*(uint32_u *)(v3 + v5));
+        if (v6 >= 32) goto continue_b3;
+        v7 = (uint32_t)v4 << 5;
+        v8 = v6;
+        v9 = 0xffffffff;
         for (;;) {
-            sub_140c147f0((uint64_t)(v6 | ((uint32_t)v3 << 5)) * 752 + *(uint64_u *)&g_14ab4e7e0);
-            v2 = *(ptr_u *)&g_14ab4e7e8;
-            v8 = v7 & ~((uint32_t)1 << (v6 & 0x1f));
-            v9 = ctz32(*(uint32_u *)(v2 + v4) & v8);
-            if (v9 > 31) break;
-            v6 = v9;
-            v7 = v8;
+            sub_140c147f0((uint64_t)(v8 | v7) * 752 + *(uint64_u *)&g_14ab4e7e0);
+            v3 = *(ptr_u *)&g_14ab4e7e8;
+            v10 = v9 & ~((uint32_t)1 << (v8 & 0x1f));
+            v11 = ctz32(*(uint32_u *)(v3 + v5) & v10);
+            if (v11 > 31) break;
+            v8 = v11;
+            v9 = v10;
         }
     continue_b3:
-        v3 = v3 + 1;
-    } while (v3 != v1 >> 5);
+        v4 = v4 + 1;
+    } while (v4 != v2);
     return;
 }

@@ -10,18 +10,18 @@ struct class_1464a5a20 *class_1464a5a20::deleting_dtor(uint32_t a2)
     uint64_t v2, v6;
     struct s_1436b87e0_32 *v4, *v5;
 
-    this->vt = ((struct class_1464a5a20_vtbl *)((void *)&g_1464a59c0));
+    this->vt = (void *)&g_1464a59c0;
     v1 = this->f0x20_32;
     if (v1 != 0) {
         v2 = 0;
         v3 = v1;
         do {
-            v4 = ((struct s_1436b87e0_32 *)(*(ptr_u *)(this->f0x18_64 + (v2 << 3))));
+            v4 = *(ptr_u *)(this->f0x18_64 + (v2 << 3));
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_1436b87e0_32 *)v4->f0xc0_64;
-                sub_140c86150(((struct s_140c82780_0 *)(((char *)((void *)v4)) + 32)));
-                sub_144d9c130(((uint64_t)(v4)));
+                sub_140c86150((void *)v4 + 32);
+                sub_144d9c130(v4, 208);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = this->f0x20_32;
@@ -37,7 +37,7 @@ struct class_1464a5a20 *class_1464a5a20::deleting_dtor(uint32_t a2)
     this->f0x28_32 = 0;
     this->f0x20_32 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 56);
     }
     return this;
 }

@@ -35,14 +35,14 @@ int8_t sub_145e52c50(void *a1, struct s_145e52c50_1 *a2)
     if (v1 == 0) {
         return 0;
     }
-    v3 = ((uint64_t)(sub_14526e340(((struct s_1404372d0_0 *)(local_98)))));
+    v3 = sub_14526e340(local_98);
     if (v3 == 0) {
         return 0;
     }
     v4 = a2->f0x10_64;
     v5 = (struct s_145e52c50_32 *)sub_14130ca10();
     if (v5 != NULL) {
-        ((struct class_146404350 *)((struct class_146404350 *)v5))->ctor(((void *)(v3)), v4);
+        ((struct class_146404350 *)((struct class_146404350 *)v5))->ctor(v3, v4);
     }
     if ((v4 >> 13) & 1) {
         sub_1419e2e40(v5, 0x3a2628ab);
@@ -60,12 +60,12 @@ int8_t sub_145e52c50(void *a1, struct s_145e52c50_1 *a2)
             do {
                 if (v10 == 0) goto continue_145e52dee;
                 v12 = (struct s_145e52c50_35 *)v7->f0x8_64;
-                v13 = *(uint32_u *)(((char *)((void *)v6)) + v9 * (uint32_t)v11 + 40);
+                v13 = *(uint32_u *)((void *)v6 + v9 * (uint32_t)v11 + 40);
                 v14 = v10;
                 v15 = v12;
                 do {
                     v16 = v14 >> 1;
-                    v17 = ((char *)((void *)v15)) + (v16 << 3);
+                    v17 = (void *)v15 + (v16 << 3);
                     v18 = *(uint32_u *)v17;
                     v14 = v18 >= v13 ? v16 : ~v16 + v14;
                     v15 = (struct s_145e52c50_35 *)(v18 < v13 ? (uint64_t)v17 + 8 : (uint64_t)v15);
@@ -79,7 +79,7 @@ int8_t sub_145e52c50(void *a1, struct s_145e52c50_1 *a2)
                 v11 = v11 + 1;
             } while (v11 != v8);
         }
-        sub_1419e2f00(v5, ((struct s_14006bd80_33 *)(local_98)));
+        sub_1419e2f00(v5, local_98);
     }
     v20 = a2->f0x20_f32;
     if (v20 > 0.0f) {
@@ -88,6 +88,6 @@ int8_t sub_145e52c50(void *a1, struct s_145e52c50_1 *a2)
         v5->f0x548_f32 = v20;
     }
     local_58 = *(uint128_u *)a1;
-    sub_141a5f680(((struct s_141322e40_0 *)(&local_58)), ((struct s_1400016d0_33 *)(v5)), 27, 0.0, 0, 0, 0, 0, 0);
+    sub_141a5f680(&local_58, v5, 27, 0.0, 0, 0, 0, 0, 0);
     return 1;
 }

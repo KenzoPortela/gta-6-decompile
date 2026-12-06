@@ -30,7 +30,7 @@ extern "C" {
 #define s_14107d130_32 s_140001550_32
 #define s_14107d130_33 s_140697450_42
 #define s_14107d2e0_1 s_14107d160_0
-#define s_14107d160_33 s_140003ab0_36
+#define s_14107d160_33 s_140001140_32
 #define s_14107d2e0_33 s_14107d160_33
 #define s_14107d160_34 s_140003fc0_0
 #define s_14107d2e0_32 s_140001550_32
@@ -317,10 +317,10 @@ struct s_14107e2e0_1;
 
 extern uint64_t g_149095be0;
 
-void sub_14107d130(struct s_14107d160_0 *a1);
-void sub_14107d160(struct s_14107d160_0 *a1);
+void *sub_14107d130(struct s_14107d160_0 *a1);
+void *sub_14107d160(struct s_14107d160_0 *a1);
 void sub_14107d2e0(uint32_t a1, struct s_14107d2e0_1 *a2, struct s_14107d9d0_2 *a3);
-void sub_14107d4e0(uint32_t a1, uint64_t a2);
+void *sub_14107d4e0(uint32_t a1, uint64_t a2);
 uint64_t sub_14107d8f0(struct s_14107d8f0_0 *a1);
 void sub_14107d9d0(struct s_14107d9d0_0 *a1, void *a2, struct s_14107d9d0_2 *a3);
 void sub_14107e1c0(struct s_14107e1c0_0 *a1);

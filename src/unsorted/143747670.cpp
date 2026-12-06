@@ -5,7 +5,7 @@
 #include "unsorted/14204e710.h"
 #include "unsorted/1437437d0.h"
 
-void class_1465005f0::vf3()
+int32_t class_1465005f0::vf3()
 {
     uint32_t v1, v5, v7, v8;
     uint64_t v2, v4, v6;
@@ -16,10 +16,10 @@ void class_1465005f0::vf3()
 
     v1 = this->f0x124_32;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = 124;
-    v3 = ((char *)((void *)this)) + 32;
+    v3 = (void *)this + 32;
     v4 = 0;
     v5 = v1;
     do {
@@ -39,20 +39,20 @@ void class_1465005f0::vf3()
                 v9->f0x60_32 = *(uint32_u *)(v6 - 400);
                 v11 = *(v256_u *)(v6 - 496);
                 v12 = *(v256_u *)(v6 - 464);
-                *(v256_u *)(((char *)((void *)v9)) + 64) = *(v256_u *)(v6 - 432);
-                *(v256_u *)(((char *)((void *)v9)) + 32) = v12;
+                *(v256_u *)((void *)v9 + 64) = *(v256_u *)(v6 - 432);
+                *(v256_u *)((void *)v9 + 32) = v12;
                 *(v256_u *)v9 = v11;
                 v13 = *(v256_u *)(v6 - 304);
                 v14 = *(v256_u *)(v6 - 272);
-                *(v256_u *)(((char *)((void *)v9)) + 100) = *(v256_u *)(v6 - 336);
-                *(v256_u *)(((char *)((void *)v9)) + 132) = v13;
-                *(v256_u *)(((char *)((void *)v9)) + 164) = v14;
+                *(v256_u *)((void *)v9 + 100) = *(v256_u *)(v6 - 336);
+                *(v256_u *)((void *)v9 + 132) = v13;
+                *(v256_u *)((void *)v9 + 164) = v14;
                 v9->f0xc4_32 = *(uint32_u *)(v6 - 240);
                 v15 = *(v256_u *)(v6 - 144);
                 v16 = *(v256_u *)(v6 - 112);
-                *(v256_u *)(((char *)((void *)v9)) + 200) = *(v256_u *)(v6 - 176);
-                *(v256_u *)(((char *)((void *)v9)) + 232) = v15;
-                *(v256_u *)(((char *)((void *)v9)) + 264) = v16;
+                *(v256_u *)((void *)v9 + 200) = *(v256_u *)(v6 - 176);
+                *(v256_u *)((void *)v9 + 232) = v15;
+                *(v256_u *)((void *)v9 + 264) = v16;
                 v9->f0x128_32 = *(uint32_u *)(v6 - 80);
             }
         }
@@ -61,7 +61,7 @@ void class_1465005f0::vf3()
     continue_b9:
         v4 = v4 + 1;
         v2 = v2 + 126;
-        v3 = ((char *)(v3)) + 4;
+        v3 = v3 + 4;
     } while (v4 < v5);
-    return;
+    return v5;
 }

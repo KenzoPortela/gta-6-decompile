@@ -7,8 +7,8 @@
 
 void class_1466826f0::vf9()
 {
-    sub_145866f80(((struct s_1407aba20_0 *)(this->f0xe0_64)), 0);
-    sub_145866f10(((struct s_1407aba20_0 *)(this->f0xe0_64)), 0);
-    sub_1407aba20(((struct s_1407aba20_0 *)(this->f0xe0_64)), 0.0);
-    sub_14179e740(((struct class_146682670 *)(this))); return;
+    sub_145866f80(this->f0xe0_64, 0);
+    sub_145866f10(this->f0xe0_64, 0);
+    sub_1407aba20(this->f0xe0_64, 0.0);
+    sub_14179e740(this); return;
 }

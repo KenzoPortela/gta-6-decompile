@@ -6,7 +6,7 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/1402298c0.h"
 
-void sub_14529bc80(struct s_14529bc80_0 *a1)
+int8_t sub_14529bc80(struct s_14529bc80_0 *a1)
 {
     struct s_14529bc80_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -28,7 +28,7 @@ void sub_14529bc80(struct s_14529bc80_0 *a1)
     }
     v6 = sub_14529bd20(v3->f0x10_32, v1->f0x8_32, v1->f0x10_64, v1->f0x18_64, v1->f0x20_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }
 
 int8_t sub_14529bd20(uint32_t a1, uint32_t a2, void *a3, void *a4, uint64_t a5)
@@ -49,20 +49,18 @@ int8_t sub_14529bd20(uint32_t a1, uint32_t a2, void *a3, void *a4, uint64_t a5)
         v3 = v2->f0x20_32;
         for (;;) {
             if ((uint32_t)v3 == -1) break;
-            v4 = v2->f0x20_32;
+            v4 = atomic_cas32((uint64_t)&v2->f0x20_32, (uint32_t)v3, (uint32_t)(v3 + 1));
             v5 = (uint32_t)v3 == v4;
-            v2->f0x20_32 = v5 ? (uint32_t)(v3 + 1) : v4;
             if ((uint32_t)v3 == v4) {
-                v6 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v2, a2, 0,   &v7);
+                v6 = sub_140005d90(v2, a2, 0,   &v7);
                 v8 = v6 == 0;
                 if (!v8) {
                     v7 = *(uint128_t *)(v6 + 32);
                 }
                 v9 = v2->f0x20_32;
                 for (;;) {
-                    v10 = v2->f0x20_32;
+                    v10 = atomic_cas32((uint64_t)&v2->f0x20_32, (uint32_t)v9, (uint32_t)(v9 - 1));
                     v11 = (uint32_t)v9 == v10;
-                    v2->f0x20_32 = v11 ? (uint32_t)(v9 - 1) : v10;
                     v12 = v11 ? v9 : (uint64_t)v10;
                     if ((uint32_t)v9 != v10) {
                         v9 = v12;

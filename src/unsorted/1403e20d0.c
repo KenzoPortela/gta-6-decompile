@@ -2,14 +2,14 @@
 #include "imports.h"
 #include "unsorted/1403e20d0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/1400b28f0.h"
+#include "unsorted/1401d85a0.h"
 #include "unsorted/1404de2e0.h"
 #include "unsorted/144ecb080.h"
 #include "unsorted/1451f1730.h"
 
-void sub_1403e20d0(struct s_144ecb080_0 *a1)
+int8_t sub_1403e20d0(struct s_144ecb080_0 *a1)
 {
-    sub_1403e20e0(a1); return;
+    return sub_1403e20e0(a1);
 }
 
 int8_t sub_1403e20e0(struct s_144ecb080_0 *a1)

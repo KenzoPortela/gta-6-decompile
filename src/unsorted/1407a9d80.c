@@ -20,7 +20,7 @@ void sub_1407a9da0(struct s_1407a9da0_0 *a1, struct s_1407a9da0_1 *a2)
     uint64_t v4, v5;
     struct s_1407a9da0_33 *v6;
 
-    if ((uint32_t)VCALL(a2, 26)(a2)   == 3) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 26))(a2)   == 3) {
         return;
     }
     v1 = a2->f0x28_32;

@@ -11,20 +11,23 @@
 #include "unsorted/145250ed0.h"
 #include "unsorted/145386ce0.h"
 
-void sub_142113420(struct s_140468ae0_0 *a1, struct s_142113420_1 *a2)
+uint64_t sub_142113420(struct s_140468ae0_0 *a1, struct s_142113420_1 *a2)
 {
     struct s_142113420_32 *v1;
-    uint32_t v2;
+    uint64_t v2;
+    uint32_t v3;
 
     v1 = (struct s_142113420_32 *)sub_140468ae0(a1, 0xc647b0e0);
     v1->f0x8_32 = 0x1324c9da;
-    if (*(uint8_t *)sub_145386ce0(*(uint64_u *)&g_149e48768, a1, a2) == 1) {
+    v2 = sub_145386ce0(*(uint64_u *)&g_149e48768, a1, a2);
+    if (*(uint8_t *)v2 == 1) {
         a2->f0xc_32 = v1->f0x4_32;
-        v2 = *(uint32_u *)sub_145250ed0(*(uint64_u *)&g_149e48990, a1, a2);
-        sub_1406edf20(a2, v2, 2);
-        if (*(uint8_t *)sub_145386ce0(*(uint64_u *)&g_149e48998, a1, a2) == 1) {
+        v3 = *(uint32_u *)sub_145250ed0(*(uint64_u *)&g_149e48990, a1, a2);
+        sub_1406edf20(a2, v3, 2);
+        v2 = sub_145386ce0(*(uint64_u *)&g_149e48998, a1, a2);
+        if (*(uint8_t *)v2 == 1) {
             v1->f0x10_32 = 1;
         }
     }
-    return;
+    return v2;
 }

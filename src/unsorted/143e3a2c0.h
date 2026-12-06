@@ -60,7 +60,7 @@ extern uint8_t g_146c589ec[];
 extern uint8_t g_1498d54f0[];
 
 uint64_t sub_143e3a2c0(uint64_t a1, uint32_t a2);
-void sub_143e3a350(void);
+struct class_14655b990 *sub_143e3a350(void);
 void sub_143e3a380(uint64_t a1, struct class_14655b990 *a2);
 uint64_t sub_143e3a390(uint64_t a1, uint32_t a2);
 int8_t sub_143e3a3c0(uint64_t a1, uint32_t a2);
@@ -70,7 +70,7 @@ uint64_t sub_143e3a420(uint64_t a1, uint32_t a2);
 uint64_t sub_143e3a450(uint64_t a1, uint32_t a2);
 uint64_t sub_143e3a480(uint64_t a1, uint32_t a2);
 uint64_t sub_143e3a4b0(uint64_t a1, uint32_t a2);
-void sub_143e3a4e0(void);
+struct class_1465560f8 *sub_143e3a4e0(void);
 void sub_143e3a510(uint64_t a1, struct class_1465560f8 *a2);
 int8_t sub_143e3a520(uint64_t a1, uint32_t a2);
 uint64_t sub_143e3a550(uint64_t a1, uint32_t a2);

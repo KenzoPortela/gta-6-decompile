@@ -11,16 +11,16 @@
 #include "unsorted/144dc06e0.h"
 #include "unsorted/144e70f80.h"
 
-float sub_1454384f0(struct s_1454384f0_0 *a1)
+void sub_1454384f0(struct s_1454384f0_0 *a1)
 {
     uint64_t v1, v5, v19;
     void *v2, *v10, *v12, *v13;
     uint8_t v3, v4, v9;
     struct s_1454384f0_32 *v6;
     uint128_t v7, v14, v15, v16, v17;
-    uint32_t v8, v11, v18, v21, v22, v26;
+    uint32_t v8, v11, v18, v21, v22;
     struct s_1454384f0_33 *v20;
-    float v23, v24, v25, v27;
+    float v23, v24, v25, v26;
     uint128_t local_c8;
     uint128_t local_b8;
     uint128_t local_a8;
@@ -88,23 +88,17 @@ float sub_1454384f0(struct s_1454384f0_0 *a1)
     if (a1->f0x5ca4_32 != 0) {
         v25 = f32_fma(v23, 0.2f, v24);
         a1->f0x5d28_f32 = v25;
-        if ((((v25 >= 1.0f) | v4) & 1) == 0) {
-            v26 = as_u32(v25);
-        } else {
+        if ((((v25 >= 1.0f) | v4) & 1) != 0) {
             a1->f0x5d28_32 = 0x3f800000;
             a1->f0x10_8 = a1->f0x10_8 | 1;
-            v26 = as_u32(v25);
         }
     } else {
-        v27 = f32_fma(v23, -0.4f, v24);
-        a1->f0x5d28_f32 = v27;
-        if ((((0.0f >= v27) | v3) & 1) == 0) {
-            v26 = as_u32(v27);
-        } else {
+        v26 = f32_fma(v23, -0.4f, v24);
+        a1->f0x5d28_f32 = v26;
+        if ((((0.0f >= v26) | v3) & 1) != 0) {
             a1->f0x5d28_32 = 0;
             a1->f0x10_8 = a1->f0x10_8 & 0xfe;
-            v26 = as_u32(v27);
         }
     }
-    return as_f32(v26);
+    return;
 }

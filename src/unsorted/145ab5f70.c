@@ -10,8 +10,8 @@ int8_t sub_145ab5f70(void)
     return 1;
 }
 
-void sub_145ab5f90(uint32_t a1)
+int32_t sub_145ab5f90(uint32_t a1)
 {
     sub_141d26950();
-    sub_141d269b0(a1); return;
+    return sub_141d269b0(a1);
 }

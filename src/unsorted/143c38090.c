@@ -89,16 +89,13 @@ int32_t sub_143c381c0(void *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a
     return v20;
 }
 
-int8_t sub_143c38370(uint64_t a1, struct s_143c38370_1 *a2)
+void sub_143c38370(uint64_t a1, struct s_143c38370_1 *a2)
 {
-    uint8_t v1;
-
-    v1 = *(uint8_t *)&g_1492d7938 ^ 3;
-    a2->f0x4c_8 = v1;
+    a2->f0x4c_8 = *(uint8_t *)&g_1492d7938 ^ 3;
     a2->f0x4d_8 = 2;
     a2->f0x44_32 = 0x1010101;
     a2->f0x0_64 = a1;
-    return v1;
+    return;
 }
 
 void sub_143c38390(void *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6)
@@ -106,7 +103,8 @@ void sub_143c38390(void *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5, 
     float v1, v3;
     uint32_t v2;
     int64_t v4;
-    v256_t v5;
+    uint64_t v5;
+    v256_t v6;
     uint128_t local_818;
     uint128_t local_808;
     uint8_t local_7f8[78];
@@ -117,12 +115,13 @@ void sub_143c38390(void *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5, 
     v2 = a5;
     v3 = as_f32((uint32_t)~(int32_t)-(int32_t)(v1 < 0.0f) & as_u32(f32_min_x86(60.0f, v1) * 1000.0f));
     v4 = f32_to_i64_trunc(v3);
+    v5 = (f32_to_i64_trunc(v3 - 9.223372e18f) & (v4 >> 63)) | v4;
     sub_1451d17a0(local_788);
-    v5 = *(v256_t *)&g_146159ba0;
+    v6 = *(v256_t *)&g_146159ba0;
     *(uint64_u *)local_7f8 = 0xffffffffffffffff;
     *(uint64_u *)&local_7f8[8] = 0x7fff0000007f;
     *(uint32_u *)&local_7f8[16] = 0;
-    *(v256_u *)&local_7f8[20] = v5;
+    *(v256_u *)&local_7f8[20] = v6;
     *(uint32_u *)&local_7f8[52] = 0x3f800000;
     *(uint16_u *)&local_7f8[56] = 500;
     *(uint32_u *)&local_7f8[58] = 0x1000101;
@@ -135,7 +134,7 @@ void sub_143c38390(void *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5, 
     local_808 = *(uint128_t *)a2;
     local_818 = *(uint128_t *)a1;
     sub_143c381c0(&local_818, &local_808, a3, a4, v2, local_7a8);
-    sub_143c38370((f32_to_i64_trunc(v3 - 9.223372e18f) & (v4 >> 63)) | v4, local_7f8);
+    sub_143c38370(v5, local_7f8);
     *(uint8_t *)&local_7f8[75] = 1;
     sub_141ab1c10(local_7a8, local_7f8);
     return;

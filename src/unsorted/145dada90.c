@@ -60,7 +60,7 @@
 #include "unsorted/145daf3a0.h"
 #include "unsorted/145daf400.h"
 
-void sub_145dada90(void)
+uint64_t sub_145dada90(void)
 {
     uint64_t v1, v2, v3;
 
@@ -376,5 +376,5 @@ void sub_145dada90(void)
     *(ptr_u *)&g_1492e0dc8 = (void *)&g_1492e0db0;
     *(ptr_u *)&g_1492e0dd8 = (void *)&g_1492e0dc0;
     *(ptr_u *)&g_14abce390 = (void *)&g_1492e0dd0;
-    return;
+    return (uint64_t)&g_1492e0db0;
 }

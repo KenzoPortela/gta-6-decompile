@@ -10,12 +10,12 @@ uint128_t class_1463248d0::vf6(uint64_t a2, void *a3, void *a4)
         v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41,
         v42, v43, v45;
 
-    v1 = ((char *)((void *)this)) + 16;
+    v1 = (void *)this + 16;
     v2 = v_fsub32x4(*(uint128_t *)v1, *(uint128_u *)a3);
     *(uint128_t *)v1 = v2;
     v3 = (uint32_t)v2;
-    v4 = ((char *)(a4)) + 16;
-    v5 = ((char *)(a4)) + 32;
+    v4 = a4 + 16;
+    v5 = a4 + 32;
     v6 = v_fmuladd32x4(v_shuffle32x4(v2, v2, 2, 2, 6, 6), *(uint128_u *)v5, v_fmuladd32x4(v_shuffle32x4(v2, v2, 1, 1, 5, 5), *(uint128_u *)v4, v_fmul32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), *(uint128_u *)a4)));
     *(uint128_t *)v1 = v6;
     *(uint128_t *)v1 = v_fadd32x4(v6, *(uint128_u *)a3);
@@ -56,7 +56,7 @@ uint128_t class_1463248d0::vf6(uint64_t a2, void *a3, void *a4)
     v41 = v_fmul32x4(v40, v40);
     v42 = v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v41, v41), v39), v_fmuladd32x4(v40, v_fmuladd32x4(v40, v_fmuladd32x4(v40, v_fmuladd32x4(v40, u128(0x3b3bd74a3b3bd74a, 0x3b3bd74a3b3bd74a), u128(0xbc846e02bc846e02, 0xbc846e02bc846e02)), u128(0x3d2fc1fe3d2fc1fe, 0x3d2fc1fe3d2fc1fe)), u128(0xbd9a3174bd9a3174, 0xbd9a3174bd9a3174)), u128(0x3dda3d833dda3d83, 0x3dda3d833dda3d83)), v_fmuladd32x4(v_fmul32x4(v40, v39), v_fmuladd32x4(v40, v_fmuladd32x4(v40, u128(0xbe117fc7be117fc7, 0xbe117fc7be117fc7), u128(0x3e4cbbe53e4cbbe5, 0x3e4cbbe53e4cbbe5)), u128(0xbeaaaa6cbeaaaa6c, 0xbeaaaa6cbeaaaa6c)), v_fadd32x4(((v36 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3fc90fdb3fc90fdb, 0x3fc90fdb3fc90fdb)) & v38, v39)));
     v43 = v_select32x4(v_fcmp_oeq32x4(v32, v35), v_select32x4(v_fcmp_olt32x4(0, v33), u128(0x3fc90fdb3fc90fdb, 0x3fc90fdb3fc90fdb), u128(0xbfc90fdbbfc90fdb, 0xbfc90fdbbfc90fdb)), v_select32x4(v_fcmp_olt32x4(v32, v35), v_fadd32x4(v42, v_select32x4(v_fcmp_olt32x4(v33, 0), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb))), v42));
-    v44 = ((char *)((void *)this)) + 48;
+    v44 = (void *)this + 48;
     v45 = v_fadd32x4(v_shuffle32x4(v_select32x4(v31, v43, (uint128_t)(uint64_t)v_fmul32x4(v24, u128(0xbfc90fdbbfc90fdb, 0xbfc90fdbbfc90fdb))), v43, 4, 1, 2, 3), *(uint128_u *)v44);
     *(uint128_t *)v44 = v45;
     return v45;

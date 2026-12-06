@@ -12,7 +12,7 @@
 
 uint64_t sub_14195f6c0(struct s_14195f6c0_0 *a1, uint64_t a2)
 {
-    uint32_t v1, v2, v3, v5, v11;
+    uint32_t v1, v2, v3, v5, v11, v17;
     struct s_14195f6c0_32 *v4;
     uint64_t v6, v7, v13, v14;
     int64_t v8, v9, v10, v15, v16;
@@ -67,7 +67,8 @@ uint64_t sub_14195f6c0(struct s_14195f6c0_0 *a1, uint64_t a2)
             v15 = (uint32_t)v14 & 0x7fffffff;
             v16 = v15 / v12;
             if ((int32_t)v16 != v16) __trap("de");
-            return sub_145335960(a1, (uint32_t)(v15 % v12));
+            v17 = v15 % v12;
+            return sub_145335960(a1, v17);
         }
     }
     return 0;

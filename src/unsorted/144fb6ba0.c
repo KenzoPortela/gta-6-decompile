@@ -5,12 +5,12 @@
 int8_t sub_144fb6ba0(struct s_144fb6ba0_0 *a1, void *a2)
 {
     v256_t v1, v2;
-    void *v3, *v4, *v54, *v56, *v61;
+    void *v3, *v4, *v54, *v56, *v62;
     uint128_t v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23,
         v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42,
         v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v58, v59, v63, v64;
-    uint32_t v53, v62;
-    uint64_t v55, v57, v60;
+    uint32_t v53, v60;
+    uint64_t v55, v57, v61;
 
     v1 = *(v256_u *)a2;
     v2 = *(v256_u *)(a2 + 32);
@@ -88,23 +88,20 @@ int8_t sub_144fb6ba0(struct s_144fb6ba0_0 *a1, void *a2)
         }
         v56 = v56 + 32;
     }
-    v60 = v53;
-    v61 = v54 + ((uint64_t)v53 << 5) - 16;
-    for (;;) {
-        if (v60 <= v57) {
-            v62 = (uint32_t)v55 < v53 ? (uint32_t)v55 : v53;
-            break;
-        }
-        v63 = v_fcmp_ole32x4(v51, *(uint128_u *)v61) & v_fcmp_ole32x4(*(uint128_t *)(v61 - 16), v52);
+    v60 = (uint32_t)v55 < v53 ? (uint32_t)v55 : v53;
+    v61 = v53;
+    v62 = v54 + ((uint64_t)v53 << 5) - 16;
+    while (v61 > v57) {
+        v63 = v_fcmp_ole32x4(v51, *(uint128_u *)v62) & v_fcmp_ole32x4(*(uint128_t *)(v62 - 16), v52);
         v64 = (uint32_t)v63;
         if ((v_shuffle32x4(v64, v64, 0, 0, 0, 0) & v_shuffle32x4(v63, v63, 1, 1, 5, 5) & v_shuffle32x4(v63, v63, 2, 2, 6, 6)) != 0) {
-            v62 = v60;
+            v60 = v61;
             break;
         }
-        v60 = v60 - 1;
-        v61 = v61 - 32;
+        v61 = v61 - 1;
+        v62 = v62 - 32;
     }
     a1->f0x80_64 = (uint64_t)v54 + (v57 << 5);
-    a1->f0x88_32 = v62 - (uint32_t)v55;
-    return v62 != (uint32_t)v55;
+    a1->f0x88_32 = v60 - (uint32_t)v55;
+    return v60 != (uint32_t)v55;
 }

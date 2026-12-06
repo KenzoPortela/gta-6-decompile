@@ -12,7 +12,7 @@ void sub_1415b28d0(struct s_1415b28d0_0 *a1, struct s_1415b28d0_1 *a2, uint32_t 
 {
     uint16_t v1, v2;
     void *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     sub_1415b2960(a1, a2->f0x1c_32, ((uint64_t)a1->f0x1c_32 << 32) | a1->f0x4_32);
     a1->f0x4_32 = a3;
@@ -26,14 +26,15 @@ void sub_1415b28d0(struct s_1415b28d0_0 *a1, struct s_1415b28d0_1 *a2, uint32_t 
         return;
     }
     v3 = (void *)a2->f0x58_64;
-    v4 = 0;
-    while (*(uint64_u *)(v3 + (v4 << 3)) != (((uint64_t)(((uint32_t)v1 & 0x40) >> 6) << 40) | ((uint8_t)a3 | ((a3 >> 8) & 0xff00)) | 0xff00000000)) {
-        v4 = v4 + 1;
-        if (v2 == v4) {
+    v4 = ((uint64_t)(((uint32_t)v1 & 0x40) >> 6) << 40) | ((uint8_t)a3 | ((a3 >> 8) & 0xff00)) | 0xff00000000;
+    v5 = 0;
+    while (*(uint64_u *)(v3 + (v5 << 3)) != v4) {
+        v5 = v5 + 1;
+        if (v2 == v5) {
             return;
         }
     }
-    a1->f0x12_16 = v4;
+    a1->f0x12_16 = v5;
     return;
 }
 

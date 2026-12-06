@@ -6,13 +6,13 @@
 #include "unsorted/14160bca0.h"
 #include "unsorted/14211a9e0.h"
 
-void class_14667dae0__vf10(struct class_14667dae0 *self)
+uint64_t class_14667dae0__vf10(struct class_14667dae0 *self)
 {
     uint32_t v1, v2, v3, v4, v7, v9;
-    uint64_t v5, v6, v11, v12, v13, v17, v20;
+    uint64_t v5, v6, v11, v12, v13, v14, v18, v21;
     struct s_145f2a650_32 *v8, *v10;
-    v256_t v14, v16, v18;
-    void *v15, *v19;
+    v256_t v15, v17, v19;
+    void *v16, *v20;
 
     v1 = self->f0x24_32;
     v2 = self->f0x20_32;
@@ -27,7 +27,7 @@ void class_14667dae0__vf10(struct class_14667dae0 *self)
             v5 = self->f0x28_64;
             self->f0x28_64 = self->f0x38_64;
             self->f0x38_64 = v5;
-            return;
+            return v5;
         }
     }
     if (v1 <= v3) {
@@ -61,24 +61,26 @@ void class_14667dae0__vf10(struct class_14667dae0 *self)
     memcpy(v8->f0x8_64 + v11, v11 + v10->f0x8_64, (v7 - v6) << 6);
 L_b13:
     if ((uint32_t)v6 != 0) {
-        v12 = 0;
+        v12 = (uint64_t)(uint32_t)v6 << 6;
+        v13 = 0;
         do {
-            v13 = self->f0x28_64 + v12;
-            v14 = *(v256_u *)v13;
-            v15 = (void *)(v13 + 32);
-            v16 = *(v256_u *)v15;
-            v17 = self->f0x38_64 + v12;
-            v18 = *(v256_u *)v17;
-            v19 = (void *)(v17 + 32);
-            *(v256_u *)v15 = *(v256_u *)v19;
-            *(v256_u *)v13 = v18;
-            *(v256_u *)v19 = v16;
-            *(v256_u *)v17 = v14;
-            v12 = v12 + 64;
-        } while ((uint64_t)(uint32_t)v6 << 6 != v12);
+            v14 = self->f0x28_64 + v13;
+            v15 = *(v256_u *)v14;
+            v16 = (void *)(v14 + 32);
+            v17 = *(v256_u *)v16;
+            v18 = self->f0x38_64 + v13;
+            v19 = *(v256_u *)v18;
+            v20 = (void *)(v18 + 32);
+            *(v256_u *)v16 = *(v256_u *)v20;
+            *(v256_u *)v14 = v19;
+            *(v256_u *)v20 = v17;
+            *(v256_u *)v18 = v15;
+            v13 = v13 + 64;
+        } while (v12 != v13);
     }
-    v20 = self->f0x20_64;
-    self->f0x20_64 = self->f0x30_64;
-    self->f0x30_64 = v20;
-    return;
+    v5 = self->f0x30_64;
+    v21 = self->f0x20_64;
+    self->f0x20_64 = v5;
+    self->f0x30_64 = v21;
+    return v5;
 }

@@ -8,7 +8,7 @@ void class_14650e110::dtor()
 {
     uint64_t v1, v2;
 
-    this->vt = ((struct class_14650e110_vtbl *)((void *)&g_14650e110));
+    this->vt = (void *)&g_14650e110;
     if (this->f0x2a_16 != 0) {
         v1 = this->f0x20_64;
         if (v1 != 0) {

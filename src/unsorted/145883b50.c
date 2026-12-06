@@ -47,7 +47,7 @@ uint64_t sub_145883bb0(struct s_145883bb0_0 *a1)
     int32_t v2, v4;
     int64_t v3;
 
-    if ((uint8_t)VCALL(a1, 1)(a1, 0xf7f56ee4)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0xf7f56ee4)   != 0) {
         v1 = (uint64_t)a1;
     } else {
         v2 = a1->f0x68_32;

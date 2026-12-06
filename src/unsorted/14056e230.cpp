@@ -18,9 +18,9 @@
 #include "unsorted/1450e66d0.h"
 #include "unsorted/145233d00.h"
 
-void sub_14056e230(struct s_14056e240_0 *a1, struct s_14056e240_1 *a2)
+uint64_t sub_14056e230(struct s_14056e240_0 *a1, struct s_14056e240_1 *a2)
 {
-    sub_14056e240(a1, a2); return;
+    return ((uint64_t)(sub_14056e240(a1, a2)));
 }
 
 struct class_146677fc0 *sub_14056e240(struct s_14056e240_0 *a1, struct s_14056e240_1 *a2)
@@ -71,7 +71,7 @@ struct class_146677fc0 *sub_14056e240(struct s_14056e240_0 *a1, struct s_14056e2
     *(ptr_u *)&local_60[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_60[24] = (void *)sub_140004380;
     sub_140311850(((struct class_14668b560 *)(v2)), v7, local_60, local_40);
-    sub_144ff2930(((struct class_146676680 *)(v2)), ((struct class_146676680 *)(sub_144ff1d80(((struct s_1409f8970_34 *)(((char *)((void *)a1)) + (int32_t)a1->f0xc_32 + 12)), ((struct s_144ff1d80_1 *)(a2))))), 1);
+    sub_144ff2930(((struct class_146676680 *)(v2)), sub_144ff1d80(((struct s_1409f8970_34 *)(((char *)((void *)a1)) + (int32_t)a1->f0xc_32 + 12)), ((struct s_144ff1d80_1 *)(a2))), 1);
     return v2;
 }
 

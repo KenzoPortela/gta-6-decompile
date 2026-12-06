@@ -27,9 +27,9 @@ struct class_146696f80;
 struct class_146696f80;
 struct s_140f53cb0_2;
 
-uint128_t sub_140f52350(struct class_146721410 *a1, struct s_140f523d0_1 *a2, struct s_140f53cb0_2 *a3);
+void sub_140f52350(struct class_146721410 *a1, struct s_140f523d0_1 *a2, struct s_140f53cb0_2 *a3);
 void sub_140f523d0(struct class_146721410 *a1, struct s_140f523d0_1 *a2, void *a3);
-int8_t sub_140f53cb0(struct class_146721410 *a1, struct s_140f53cb0_1 *a2, struct s_140f53cb0_2 *a3);
+void sub_140f53cb0(struct class_146721410 *a1, struct s_140f53cb0_1 *a2, struct s_140f53cb0_2 *a3);
 
 #ifdef __cplusplus
 }

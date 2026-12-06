@@ -20,7 +20,7 @@ uint64_t sub_1412ec0c0(struct s_1412ec0c0_0 *a1, struct s_1412ec0c0_1 *a2)
     v4 = v2 < 0 ? (uint32_t)v2 & 0x3fffffff : 102;
     if (v4 > 87) {
         if (v4 != 102) {
-            if (v4 != 88) goto L_1412ec139;
+            if (v4 != 88) goto L_b14;
             a1->f0x6_8 = 16;
             return   v3;
         }
@@ -31,7 +31,7 @@ uint64_t sub_1412ec0c0(struct s_1412ec0c0_0 *a1, struct s_1412ec0c0_1 *a2)
     } else {
         v5 = v4 - 6;
         if (v5 > 35) {
-            if (v4 != 0) goto L_1412ec139;
+            if (v4 != 0) goto L_b14;
             a1->f0x6_8 = 12;
             return   v3;
         }
@@ -73,7 +73,7 @@ uint64_t sub_1412ec0c0(struct s_1412ec0c0_0 *a1, struct s_1412ec0c0_1 *a2)
             v3 = 0;
             break;
         case 13: case 15: case 16: case 17: case 18: case 19: case 20: case 21: case 22: case 23: case 24: case 25: case 26: case 27: case 28: case 29: case 30: case 31: case 32: case 33: case 34:
-            goto L_1412ec139;
+            goto L_b14;
         case 14:
             a1->f0x6_8 = 13;
             return   v3;
@@ -87,10 +87,10 @@ uint64_t sub_1412ec0c0(struct s_1412ec0c0_0 *a1, struct s_1412ec0c0_1 *a2)
     v6 = a2->f0x70_8;
     a1->f0x7_8 = v6;
     return   (v3 & 0xffffffffffffff00) | v6;
-L_1412ec139:
+L_b14:
     if ((v1 >> 14) & 1) {
         a1->f0x6_8 = 12;
         return   v3;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_141542070)(a1);
+    return sub_141542070(a1);
 }

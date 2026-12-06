@@ -155,7 +155,7 @@ void sub_145eb36b0(struct s_145eb36b0_0 *a1, struct s_145eb36b0_1 *a2);
 void sub_145eb3740(struct s_145eb3740_0 *a1, uint32_t a2);
 struct class_1461f5e00 *sub_145eb3800(struct s_145eb3800_0 *a1);
 void sub_145eb3870(struct s_145eb3870_0 *a1, uint32_t a2);
-int8_t sub_145eb3940(void *a1);
+void sub_145eb3940(void *a1);
 int8_t sub_145eb3950(struct s_145eb3950_0 *a1, struct s_145eb3950_1 *a2);
 int8_t sub_145eb3980(uint32_t a1, void *a2, void *a3);
 void sub_145eb39f0(void);

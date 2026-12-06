@@ -3,13 +3,13 @@
 #include "unsorted/142a4dec0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142a4dec0(void)
+void *sub_142a4dec0(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(668);
+    v1 = (void *)sub_144d9c160(668, 4);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    memset(v1, 0, 668); return;
+    return memset(v1, 0, 668);
 }

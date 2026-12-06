@@ -75,9 +75,8 @@ int8_t sub_141c74600(struct s_141c74600_0 *a1, uint32_t a2)
             if ((uint8_t)sub_1400062d0((void *)a1 + 24, 4, &local_30) != 0) break;
             v2 = local_30;
         } else {
-            v3 = a1->f0x18_64;
+            v3 = atomic_cas64((uint64_t)&a1->f0x18_64, (uint64_t)v2, (uint64_t)(v2 + 17179869184));
             v4 = v2 == v3;
-            a1->f0x18_64 = v4 ? v2 + 17179869184 : v3;
             v2 = v4 ? v2 : v3;
             if (local_30 == (uint64_t)v2) break;
             local_30 = v2;

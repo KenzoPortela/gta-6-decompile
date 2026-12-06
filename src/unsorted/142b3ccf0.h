@@ -73,7 +73,7 @@ void sub_142b3ce60(void *a1);
 void sub_142b3ce90(struct s_142b3ceb0_0 *a1);
 void sub_142b3ceb0(struct s_142b3ceb0_0 *a1);
 void sub_142b3d160(struct s_142b3d160_0 *a1);
-void sub_142b3d370(struct s_141c18b90_0 *a1);
+uint64_t sub_142b3d370(struct s_141c18b90_0 *a1);
 
 #ifdef __cplusplus
 }

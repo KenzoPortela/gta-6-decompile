@@ -12,7 +12,7 @@ void sub_1457ba550(struct s_1457ba550_0 *a1)
 
     if ((uint8_t)sub_14530d6f0(a1) != 0) {
         ((struct class_1461ad6d0 *)((struct class_1461ad6d0 *)local_20))->ctor(*(uint32_u *)(a1->f0x8_64 + 20));
-        sub_1406c5270(a1, ((uint64_t)(local_20)), 0);
+        sub_1406c5270(a1);
     }
     return;
 }
@@ -20,6 +20,6 @@ void sub_1457ba550(struct s_1457ba550_0 *a1)
 struct class_1461ad6d0 *class_1461ad6d0::ctor(uint32_t a2)
 {
     ((struct class_1461ad520 *)((struct class_1461ad520 *)this))->ctor_2(a2);
-    this->vt = ((struct class_1461ad6d0_vtbl *)((void *)&g_1461ad6d0));
+    this->vt = (void *)&g_1461ad6d0;
     return this;
 }

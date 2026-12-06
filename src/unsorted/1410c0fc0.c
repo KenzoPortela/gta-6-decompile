@@ -3,15 +3,15 @@
 #include "unsorted/1410c0fc0.h"
 #include "unsorted/140440660.h"
 
-void sub_1410c0fc0(void)
+int32_t sub_1410c0fc0(void)
 {
-    sub_1410c0fd0(*(uint64_u *)&g_14999abd0); return;
+    return sub_1410c0fd0(*(uint64_u *)&g_14999abd0);
 }
 
-void sub_1410c0fd0(struct s_1410c0fd0_0 *a1)
+int32_t sub_1410c0fd0(struct s_1410c0fd0_0 *a1)
 {
     uint32_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
-        v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32;
+        v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v76;
     void *v33, *v34, *v35, *v36, *v37, *v41, *v42, *v43, *v44, *v48, *v49, *v50, *v51, *v55, *v56, *v57,
         *v58, *v62, *v63, *v64, *v65, *v69, *v70, *v71, *v72;
     v256_t v38, v39, v40, v45, v46, v47, v52, v53, v54, v59, v60, v61, v66, v67, v68, v73, v74, v75;
@@ -134,6 +134,7 @@ void sub_1410c0fd0(struct s_1410c0fd0_0 *a1)
     a1->f0x988_32 = ~a1->f0x988_32 & a1->f0x1008_32;
     a1->f0x98c_32 = ~a1->f0x98c_32 & a1->f0x100c_32;
     a1->f0x990_32 = ~a1->f0x990_32 & a1->f0x1010_32;
-    a1->f0x994_32 = ~a1->f0x994_32 & a1->f0x1014_32;
-    return;
+    v76 = ~a1->f0x994_32 & a1->f0x1014_32;
+    a1->f0x994_32 = v76;
+    return v76;
 }

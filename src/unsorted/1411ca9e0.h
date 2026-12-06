@@ -100,7 +100,7 @@ int32_t sub_1411cac30(void);
 struct s_1411cac60_0 *sub_1411cac60(struct s_1411cac60_0 *a1, void *a2, uint32_t a3, uint32_t a4, uint8_t a5);
 void sub_1411cace0(struct s_1411cace0_0 *a1);
 void sub_1411cad20(uint32_t a1, void *a2);
-int32_t sub_1411cad40(struct s_1411cad40_0 *a1);
+void sub_1411cad40(struct s_1411cad40_0 *a1);
 uint64_t sub_1411cadb0(void *a1);
 void sub_1411cae40(struct s_1411cae40_0 *a1, struct s_1411cae40_1 *a2);
 void sub_1411cae50(struct s_1411cae50_0 *a1, struct s_1411cae50_0 *a2);

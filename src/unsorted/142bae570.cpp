@@ -6,7 +6,7 @@
 #include "unsorted/141c7b900.h"
 #include "unsorted/143ebf590.h"
 
-void sub_142bae570(void)
+uint64_t sub_142bae570(void)
 {
     uint64_t v1;
 
@@ -15,5 +15,5 @@ void sub_142bae570(void)
     if (v1 != 0) {
         ((fn_t)v1)(&g_147c17a40);
     }
-    ((struct class_14630bae0 *)((struct class_14630bae0 *)&g_147c17a08))->dtor(); return;
+    return ((struct class_14630bae0 *)((struct class_14630bae0 *)&g_147c17a08))->dtor();
 }

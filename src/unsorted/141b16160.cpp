@@ -7,7 +7,7 @@
 
 struct class_146204a50 *class_146204a50::ctor_3(uint8_t a2)
 {
-    this->vt = ((struct class_146204a50_vtbl *)((void *)&g_146204a50));
+    this->vt = (void *)&g_146204a50;
     if (a2 != 0) {
         sub_143339f40(this);
     }

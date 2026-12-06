@@ -14,17 +14,17 @@
 #include "unsorted/144e23700.h"
 #include "unsorted/144fdef30.h"
 
-void sub_14542dbf0(struct s_14542dbf0_0 *a1)
+uint64_t sub_14542dbf0(struct s_14542dbf0_0 *a1)
 {
     void *v1, *v2;
     uint32_t v3, v5, v9;
     struct s_14542dbf0_32 *v4;
-    uint64_t v6, v10, v15;
+    uint64_t v6, v10, v15, v16;
     struct s_14542dbf0_33 *v7;
     int32_t v8, v11, v13;
     bool v12;
     struct s_14542dbf0_34 *v14;
-    struct s_140962fb0_0 *v16;
+    struct s_140962fb0_0 *v17;
     uint8_t local_468[48];
     uint8_t local_438[1028];
 
@@ -65,20 +65,20 @@ void sub_14542dbf0(struct s_14542dbf0_0 *a1)
     }
     v14 = (struct s_14542dbf0_34 *)sub_144e23bb0(v5);
     if (v14 == NULL) {
-        sub_140962f70((void *)a1 + 136, v1);
-        return;
+        sub_140962f70((void *)a1 + 136, v1,   &v15);
+        return v15;
     }
     if ((uint8_t)sub_140962f60((__clobbered_rcx & 0xffffffffffff0000) | 4) != 0) {
         if ((v14->f0x10_8 & 1) != 0) {
-            v15 = sub_140a875d0(v14);
+            v16 = sub_140a875d0(v14);
             sub_140a87690(v14, local_438);
-            v16 = (struct s_140962fb0_0 *)sub_141169b70(*(uint32_u *)((v14->f0x8_64 & 0xfffffffffffffff0) + 156));
-            sub_140962fb0(v16, 4, *(uint32_u *)&local_438[16]);
-            if ((((int32_t)v15 < 0) | ((uint8_t)sub_140962f60((__clobbered_rcx & 0xffffffffffff0000) | 8) ^ 1)) == 0) {
-                sub_140962fb0(v16, 8, *(uint32_u *)&local_438[16]);
+            v17 = (struct s_140962fb0_0 *)sub_141169b70(*(uint32_u *)((v14->f0x8_64 & 0xfffffffffffffff0) + 156));
+            sub_140962fb0(v17, 4, *(uint32_u *)&local_438[16]);
+            if ((((int32_t)v16 < 0) | ((uint8_t)sub_140962f60((__clobbered_rcx & 0xffffffffffff0000) | 8) ^ 1)) == 0) {
+                sub_140962fb0(v17, 8, *(uint32_u *)&local_438[16]);
             }
         }
     }
-    sub_140962f70((void *)a1 + 136, v1);
-    return;
+    sub_140962f70((void *)a1 + 136, v1,   &v15);
+    return v15;
 }

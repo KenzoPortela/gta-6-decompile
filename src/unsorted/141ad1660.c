@@ -64,7 +64,7 @@ int8_t sub_141ad17d0(struct s_144efb860_0 *a1, void *a2)
         v3 = *(uint64_u *)v2;
         if (v3 != 0) {
             v4 = *(ptr_u *)&g_14a9b1b48;
-            if ((uint32_t)v4->vt->vf32(v4, v3)   == 1) {
+            if (((uint32_t (*)(FD_ANYARGS))v4->vt->vf32)(v4, v3)   == 1) {
                 v5 = *(ptr_u *)&g_14a9b1b48;
                 v6 = v5->vt->vf34(v5, v1);
                 *(uint8_t *)a2 = v6;

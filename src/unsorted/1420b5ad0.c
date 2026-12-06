@@ -74,12 +74,15 @@ int32_t sub_1420b5ad0(struct s_1420b5ad0_0 *a1, void *a2, void *a3)
                 return v4;
             }
         }
-        if ((v9 & 2) != 0) {
-            if (a1->f0x67_8 == 0) {
-                v4 = 126;
-                sub_1450422a0(local_38);
-                return v4;
-            }
+        if ((v9 & 2) == 0) {
+            v4 = 0;
+            sub_1450422a0(local_38);
+            return v4;
+        }
+        if (a1->f0x67_8 == 0) {
+            v4 = 126;
+            sub_1450422a0(local_38);
+            return v4;
         }
         v4 = 0;
         sub_1450422a0(local_38);

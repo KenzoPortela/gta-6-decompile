@@ -5,23 +5,23 @@
 #include "unsorted/1431720d0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1431724f0(void)
+struct class_1463d2a10 *sub_1431724f0(void)
 {
     struct class_1463d2a10 *v1;
 
-    v1 = (struct class_1463d2a10 *)sub_144d9c160(16);
+    v1 = (struct class_1463d2a10 *)sub_144d9c160(16, 8);
     if (v1 != NULL) {
         ((struct class_1463d0c00 *)((struct class_1463d0c00 *)v1))->ctor();
-        v1->vt = ((struct class_1463d2a10_vtbl *)((void *)&g_1463d2a10));
+        v1->vt = (void *)&g_1463d2a10;
     }
-    return;
+    return v1;
 }
 
 void sub_143172530(uint64_t a1, struct class_1463d2a10 *a2)
 {
     if (a2 != NULL) {
         ((struct class_1463d0c00 *)((struct class_1463d0c00 *)a2))->ctor();
-        a2->vt = ((struct class_1463d2a10_vtbl *)((void *)&g_1463d2a10));
+        a2->vt = (void *)&g_1463d2a10;
     }
     return;
 }

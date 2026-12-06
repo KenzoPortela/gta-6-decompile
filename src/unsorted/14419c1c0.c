@@ -4,7 +4,7 @@
 #include "unsorted/144ed2680.h"
 #include "unsorted/145a08a60.h"
 
-void sub_14419c1c0(void)
+uint64_t sub_14419c1c0(void)
 {
-    sub_145a08e40(sub_144ed2680(), 2); return;
+    return sub_145a08e40(sub_144ed2680(), 2);
 }

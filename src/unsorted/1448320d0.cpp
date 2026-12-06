@@ -20,7 +20,7 @@ struct s_1400065c0_32 *class_1466806f0::vf10(struct s_1400065c0_32 *a2)
         v3->f0x0_8 = v2;
         v3->f0x4_64 = v1;
     }
-    v4 = ((char *)((void *)v3)) + 12;
+    v4 = (void *)v3 + 12;
     *(uint128_u *)a2 = v_shuffle64x2((uint128_t)(uint64_t)v3, (uint128_t)(uint64_t)v4, 0, 2);
     a2->f0x10_64 = (uint64_t)v4;
     return a2;

@@ -12,7 +12,7 @@ struct class_14636ace0 *class_14636ace0::vf4()
 
     v1 = (struct class_14636ace0 *)sub_144f97130(24);
     v2 = (void *)this->f0x8_64;
-    ((struct class_14636ace0 *)(v1))->ctor(((void *)((uint8_t)VCALL(v2, 2)(v2, 0x6eb25677)   != 0 ? (uint64_t)v2 : 0)));
+    ((struct class_14636ace0 *)(v1))->ctor(((uint8_t (*)(FD_ANYARGS))VCALL(v2, 2))(v2, 0x6eb25677)   != 0 ? (uint64_t)v2 : 0);
     v1->f0x10_32 = this->f0x10_32;
     v1->f0x14_8 = this->f0x14_8;
     v1->f0x15_8 = this->f0x15_8;

@@ -11,10 +11,10 @@ void sub_14113e780(uint32_t a1, void *a2)
     struct s_14113e780_33 *v2;
     uint8_t v3;
     bool v4;
-    uint32_t v5, v7, v8;
-    void *v6;
-    uint64_t v9, v10;
-    uint128_t v11;
+    uint32_t v5, v8, v9;
+    void *v6, *v7, *v10;
+    uint64_t v11;
+    uint128_t v12;
 
     if (a1 == 0) {
         return;
@@ -72,9 +72,8 @@ void sub_14113e780(uint32_t a1, void *a2)
         }
         v2 = (void *)v1 + 0x642f0;
     }
-    v3 = v2->f0xcd_8;
+    v3 = atomic_cas8((uint64_t)&v2->f0xcd_8, 5, 6);
     v4 = v3 == 5;
-    v2->f0xcd_8 = v4 ? 6 : v3;
     if ((uint8_t)((uint8_t)(v4 ? (rax & 0xffffffffffffff00) | 5 : (rax & 0xffffffffffffff00) | v3) - 5) > 1) {
         return;
     }
@@ -83,16 +82,17 @@ void sub_14113e780(uint32_t a1, void *a2)
         v6 = a2 + 512;
         *(uint32_u *)v6 = v5;
         if (v5 != 0) {
-            v7 = 0;
+            v7 = (void *)v2 + 384;
+            v8 = 0;
             do {
-                v8 = v7 + 1;
-                v9 = (uint64_t)v2 + 384 + (int64_t)(int32_t)v7 * 12;
-                v10 = *(uint64_u *)(v9 + 4);
-                v11 = *(uint32_u *)v9;
-                *(uint128_t *)a2 = v_shuffle32x4(v_shuffle32x4(insert128(v11, v10, 64, 64), (uint128_t)v10, 0, 2, 5, 7), v11, 0, 1, 2, 4);
-                v7 = v8;
+                v9 = v8 + 1;
+                v10 = v7 + (int64_t)(int32_t)v8 * 12;
+                v11 = *(uint64_u *)(v10 + 4);
+                v12 = *(uint32_u *)v10;
+                *(uint128_t *)a2 = v_shuffle32x4(v_shuffle32x4(insert128(v12, v11, 64, 64), (uint128_t)v11, 0, 2, 5, 7), v12, 0, 1, 2, 4);
+                v8 = v9;
                 a2 = a2 + 16;
-            } while (v7 < *(uint32_u *)v6);
+            } while (v8 < *(uint32_u *)v6);
         }
     }
     v2->f0x8_32 = 0;

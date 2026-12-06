@@ -56,7 +56,7 @@ extern uint64_t g_149eddec8;
 extern uint16_t g_149edded0;
 
 void sub_140cb1e00(struct s_140cb1e00_0 *a1, uint32_t a2);
-int32_t sub_140cb1f20(struct s_140cb1f20_0 *a1, struct s_140cb1fd0_0 *a2);
+void sub_140cb1f20(struct s_140cb1f20_0 *a1, struct s_140cb1fd0_0 *a2);
 void sub_140cb1fd0(struct s_140cb1fd0_0 *a1, uint64_t a2);
 void sub_140cb2080(struct s_140cb2080_0 *a1, uint8_t a2, uint32_t a3, uint32_t a4, uint8_t a5, uint8_t a6);
 void *sub_140cb22a0(uint32_t a1);

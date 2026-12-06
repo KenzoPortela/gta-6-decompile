@@ -43,14 +43,14 @@ void sub_1445464c0(struct class_14662c150 *a1)
     if ((uint8_t)sub_145123660(v2) != 0) {
         return;
     }
-    ((void (*)(FD_ANYARGS))sub_144fb4270)(sub_144da3240(a1->f0x40_64), 13,   &v3);
+    sub_144fb4270(sub_144da3240(a1->f0x40_64), 13,   &v3);
     v4 = *(uint32_u *)(sub_144da3240(a1->f0x40_64) + 156);
     v5 = f32_max_x86(as_f32((uint32_t)v3), f32_fma(as_f32((uint32_t)sub_144fb3de0(v4)), -0.001f, 1.0f));
     sub_1452b3070(&local_3c8);
     *(uint8_t *)&local_4e[28] = *(uint8_t *)&local_4e[28] | 2;
     *(uint8_t *)&local_4e[22] = 0;
     local_3c8 = *(uint128_t *)((void *)a1 + 368);
-    ((void (*)(FD_ANYARGS))sub_1451e3e90)(0xeac4236f, (*(uint8_t *)(a1->f0x40_64 + 1664) & 0x10) >> 4,   &v6);
+    sub_1451e3e90(0xeac4236f, (*(uint8_t *)(a1->f0x40_64 + 1664) & 0x10) >> 4,   &v6);
     *(uint32_u *)&local_4e[18] = v6;
     sub_14544b920(&local_3c8, 0x75277538, v5, 1);
     if (a1->f0xad8_8 == 1) {

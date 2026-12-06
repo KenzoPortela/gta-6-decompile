@@ -3,7 +3,6 @@
 #include "unsorted/1406c5340.h"
 #include "unsorted/14020c490.h"
 #include "unsorted/140487980.h"
-#include "unsorted/1405c8050.h"
 #include "unsorted/140643e70.h"
 #include "unsorted/140a057f0.h"
 #include "unsorted/145098920.h"
@@ -17,7 +16,7 @@ void sub_1406c5340(void)
 
 void sub_1406c5350(void)
 {
-    struct s_1406c5350_32 *v1;
+    struct class_146546b40 *v1;
     uint64_t v2;
 
     sub_1406c5390(*(uint64_u *)&g_1493f35d8);

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1408ffa20.h"
 #include "unsorted/140007980.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140188d30.h"
 #include "unsorted/14020c490.h"
 #include "unsorted/14042eb80.h"
@@ -12,9 +12,9 @@ struct class_1463cb580 *class_1463cb580::vf0(uint32_t a2)
 {
     void *v1, *v2;
     struct s_1408ffa20_32 *v3;
-    uint32_t v4, v5, v6;
-    uint64_t v7, v8, v9;
-    bool v10;
+    uint32_t v4, v5, v6, v8, v10;
+    uint64_t v7, v9, v11;
+    bool v12;
 
     this->vt = ((struct class_1463cb580_vtbl *)((void *)&g_1463cb580));
     v1 = (void *)this->f0xe0_64;
@@ -35,15 +35,15 @@ struct class_1463cb580 *class_1463cb580::vf0(uint32_t a2)
     v5 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
     v6 = v5 < 0xfffe0000 ? v5 + 0x20000 : (v4 & 0x1ffff) | 0x20000;
     v7 = v3->f0x20_64;
-    v3->f0x10_32 = v3->f0x10_32 - 1;
-    v8 = v6 & 0x1ffff;
+    v8 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
+    v9 = v6 & 0x1ffff;
+    v10 = v6 & 0xfffe0000;
     for (;;) {
-        *(uint32_u *)(v3->f0x28_64 + (v8 << 2)) = ((uint32_t)v7 & 0x1ffff) | (v6 & 0xfffe0000);
-        v9 = v3->f0x20_64;
-        v10 = v7 == v9;
-        v3->f0x20_64 = v10 ? ((v7 & 0xffffffff00000000) | v8) + 0x100000000 : v9;
-        if (v7 != v9) {
-            v7 = v10 ? v7 : v9;
+        *(uint32_u *)(v3->f0x28_64 + (v9 << 2)) = ((uint32_t)v7 & 0x1ffff) | v10;
+        v11 = atomic_cas64((uint64_t)&v3->f0x20_64, v7, ((v7 & 0xffffffff00000000) | v9) + 0x100000000);
+        v12 = v7 == v11;
+        if (v7 != v11) {
+            v7 = v12 ? v7 : v11;
         } else {
             break;
         }

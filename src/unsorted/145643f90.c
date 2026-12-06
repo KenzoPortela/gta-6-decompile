@@ -6,10 +6,10 @@
 
 uint64_t sub_145643f90(void *a1, void *a2)
 {
-    uint64_t v1, v4, v13, v15;
+    uint64_t v1, v5, v13, v15;
     uint128_t v2, v3;
-    int64_t v5;
-    void *v6, *v7, *v11, *v12, *v14;
+    void *v4, *v7, *v11, *v12, *v14;
+    int64_t v6;
     uint32_t v8, v9, v10, v16;
 
     v1 = sub_145643e40();
@@ -21,28 +21,28 @@ uint64_t sub_145643f90(void *a1, void *a2)
     }
     v2 = v_shlv32x4(v_zext8to32x4(*(uint32_u *)a1), u128(0x1800000010, 0x800000000));
     v3 = v2 | v_shuffle8x16(v2, v2, 8, 9, 10, 11, 12, 13, 14, 15, -1, -1, -1, -1, -1, -1, -1, -1);
+    v4 = a1 + 4;
     if ((uint32_t)(v3 | v_shuffle8x16(v3, v3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, -1, -1, -1, -1)) == 0x35853740) {
         if (a2 != NULL) {
-            v4 = sub_140090830(4336);
-            *(uint64_u *)a2 = v4;
-            if (v4 != 0) {
-                v5 = 0;
-                v6 = a1 + 4;
+            v5 = sub_140090830(4336);
+            *(uint64_u *)a2 = v5;
+            if (v5 != 0) {
+                v6 = 0;
                 do {
-                    v7 = (void *)(v4 + (v5 << 2));
+                    v7 = (void *)(v5 + (v6 << 2));
                     *(uint32_u *)v7 = 0;
-                    v8 = *(uint8_t *)v6;
+                    v8 = *(uint8_t *)v4;
                     *(uint32_u *)v7 = v8;
-                    v9 = ((uint32_t)*(uint8_t *)(v6 + 1) << 8) | v8;
+                    v9 = ((uint32_t)*(uint8_t *)(v4 + 1) << 8) | v8;
                     *(uint32_u *)v7 = v9;
-                    v10 = ((uint32_t)*(uint8_t *)(v6 + 2) << 16) | v9;
+                    v10 = ((uint32_t)*(uint8_t *)(v4 + 2) << 16) | v9;
                     *(uint32_u *)v7 = v10;
-                    v11 = v6 + 4;
-                    *(uint32_u *)v7 = ((uint32_t)*(uint8_t *)(v6 + 3) << 24) | v10;
-                    v5 = v5 + 1;
-                    v6 = v11;
-                } while (v5 < 60);
-                v12 = (void *)(v4 + 240);
+                    v11 = v4 + 4;
+                    *(uint32_u *)v7 = ((uint32_t)*(uint8_t *)(v4 + 3) << 24) | v10;
+                    v6 = v6 + 1;
+                    v4 = v11;
+                } while (v6 < 60);
+                v12 = (void *)(v5 + 240);
                 v13 = 16;
                 for (;;) {
                     v14 = v11;

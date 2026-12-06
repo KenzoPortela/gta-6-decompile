@@ -3,12 +3,12 @@
 #include "unsorted/1401ef910.h"
 #include "unsorted/1450b1f60.h"
 
-void sub_1401ef910(void)
+int32_t sub_1401ef910(void)
 {
-    sub_1401ef920(); return;
+    return sub_1401ef920();
 }
 
-void sub_1401ef920(void)
+int32_t sub_1401ef920(void)
 {
-    sub_1450b1f60(); return;
+    return sub_1450b1f60();
 }

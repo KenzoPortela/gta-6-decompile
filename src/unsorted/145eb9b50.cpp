@@ -5,6 +5,6 @@
 
 void *class_146220320::vf59(void *a2)
 {
-    *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 192);
+    *(uint128_t *)a2 = *(uint128_t *)((void *)this + 192);
     return a2;
 }

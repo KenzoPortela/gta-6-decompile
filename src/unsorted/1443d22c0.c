@@ -9,8 +9,8 @@
 void sub_1443d22c0(struct s_1443d22c0_0 *a1)
 {
     uint32_t v1, v2, v4, v13;
-    void *v3, *v5, *v7, *v8, *v11, *v15, *v17, *v19;
-    uint64_t v6, v9, v10, v12, v14, v16, v18;
+    void *v3, *v5, *v7, *v8, *v11, *v15, *v17, *v20;
+    uint64_t v6, v9, v10, v12, v14, v16, v18, v19;
 
     v1 = a1->f0x4_32;
     if (v1 <= 15) {
@@ -74,13 +74,14 @@ void sub_1443d22c0(struct s_1443d22c0_0 *a1)
     }
     if (v1 != 16) {
         v17 = (void *)a1->f0x8_64;
-        v18 = 0;
+        v18 = ((uint64_t)v1 << 2) - 64;
+        v19 = 0;
         do {
-            v19 = v17 + v18;
-            sub_144ddb0c0(*(uint16_u *)(v19 + 66));
-            sub_144ddb0c0(*(uint16_u *)(v19 + 64));
-            v18 = v18 + 4;
-        } while (((uint64_t)v1 << 2) - 64 != v18);
+            v20 = v17 + v19;
+            sub_144ddb0c0(*(uint16_u *)(v20 + 66));
+            sub_144ddb0c0(*(uint16_u *)(v20 + 64));
+            v19 = v19 + 4;
+        } while (v18 != v19);
     }
     a1->f0x4_32 = 16;
     return;

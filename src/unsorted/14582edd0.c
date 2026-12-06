@@ -9,20 +9,20 @@
 #include "unsorted/14361b330.h"
 #include "unsorted/1452be290.h"
 
-uint64_t sub_14582edd0(struct s_14582edd0_0 *a1, void *a2, uint64_t a3, uint32_t a4)
+void sub_14582edd0(struct s_14582edd0_0 *a1, void *a2, uint64_t a3, uint32_t a4)
 {
     uint64_t v1, v2;
 
     sub_14582ee50(a1->f0xb0_64, a1->f0xb8_64, __noarg, a4);
     v1 = a1->f0x98_64;
     if (v1 == 0) {
-        return v1;
+        return;
     }
     v2 = a1->f0x90_64;
     if (v2 == 0) {
-        return ((fn_t)v1)(a1, a2);
+        ((fn_t)v1)(a1, a2); return;
     }
-    return ((fn_t)v1)(v2, a1, a2);
+    ((fn_t)v1)(v2, a1, a2); return;
 }
 
 void sub_14582ee30(struct s_1436226c0_0 *a1, struct s_14582ee30_1 *a2, struct s_1436226c0_2 *a3)

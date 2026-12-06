@@ -19,8 +19,8 @@ struct class_1465bcd70;
 struct s_1400095e0_32;
 
 void sub_1453b0e70(struct s_1453b0e70_0 *a1, void *a2);
-void class_1465bcd70__vf4(struct class_1465bcd70 *self);
-void class_1465bca70__vf4(struct class_1465bca70 *self, uint64_t a2);
+uint64_t class_1465bcd70__vf4(struct class_1465bcd70 *self);
+uint64_t class_1465bca70__vf4(struct class_1465bca70 *self);
 
 #ifdef __cplusplus
 }

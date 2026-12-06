@@ -3,7 +3,7 @@
 #include "unsorted/14232a630.h"
 #include "unsorted/14232a0a0.h"
 
-void sub_14232a630(void *a1, uint32_t a2)
+uint64_t sub_14232a630(void *a1, uint32_t a2)
 {
-    ((struct class_1461ba3e0 *)((struct class_1461ba3e0 *)((uint64_t)a1 - 16)))->deleting_dtor(a2); return;
+    return ((struct class_1461ba3e0 *)((struct class_1461ba3e0 *)((uint64_t)a1 - 16)))->deleting_dtor(a2);
 }

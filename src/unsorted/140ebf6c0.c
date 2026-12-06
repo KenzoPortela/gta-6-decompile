@@ -8,11 +8,12 @@
 #include "unsorted/140ebf7c0.h"
 #include "unsorted/14503d800.h"
 
-void sub_140ebf6c0(struct s_140ebf6c0_0 *a1, void *a2, uint64_t a3)
+void *sub_140ebf6c0(struct s_140ebf6c0_0 *a1, void *a2, uint64_t a3)
 {
     uint64_t v1, v2, v3;
     struct s_14503e5c0_0 *v4;
     uint32_t v5, v6;
+    void *v7;
 
     if (a3 == -1) {
         a3 = wcslen(a2);
@@ -42,6 +43,7 @@ L_b2:
     v5 = a1->f0x4c_32;
     v6 = v5 | 4;
     a1->f0x4c_16 = v6;
-    a1->f0x4c_16 = strchr((a1->f0x10_64 & 0xfffffffffffffffc) + 12, 44) == 0 ? v5 | 0x1004 : v6 & 0xffffefff;
-    return;
+    v7 = (void *)strchr((a1->f0x10_64 & 0xfffffffffffffffc) + 12, 44);
+    a1->f0x4c_16 = v7 == NULL ? v5 | 0x1004 : v6 & 0xffffefff;
+    return v7;
 }

@@ -26,7 +26,7 @@ int8_t sub_1443b4500(struct s_1443b4500_0 *a1, uint16_t a2, void *a3)
     if ((uint64_t)v2 != (uint64_t)a1 + ((uint32_t)a2 << 4) && v2->f0x0_32 == 0xb49cd326) {
         v6 = (struct s_1443b4500_32 *)v2->f0x8_64;
         if (v6 != NULL) {
-            if ((uint8_t)VCALL(v6, 1)(v6, 3, a3, v1)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 1))(v6, 3, a3, v1)   != 0) {
                 v7 = v6->f0x8_32;
                 *(uint32_u *)a3 = v7;
                 return 1;

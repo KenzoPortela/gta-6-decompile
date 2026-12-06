@@ -28,15 +28,14 @@ void sub_145452450(struct s_145452450_0 *a1)
         v4 = v4 - 8;
     }
     v5 = (uint64_t)v3 - (uint64_t)v2;
+    v6 = v5 >> 3;
     if ((uint32_t)(v5 >> 3) != -1) {
-        v6 = v1 - 1;
-        if (v6 == (uint32_t)(v5 >> 3)) {
-            v7 = v5 >> 3;
-        } else {
-            *(uint64_u *)(v2 + ((uint64_t)(uint32_t)(v5 >> 3) << 3)) = *(uint64_u *)(v2 + ((uint64_t)v6 << 3));
-            v7 = v6;
+        v7 = v1 - 1;
+        if (v7 != (uint32_t)(v5 >> 3)) {
+            *(uint64_u *)(v2 + ((uint64_t)(uint32_t)(v5 >> 3) << 3)) = *(uint64_u *)(v2 + ((uint64_t)v7 << 3));
+            v6 = v7;
         }
-        *(uint32_u *)&g_14849bc8c = v7;
+        *(uint32_u *)&g_14849bc8c = v6;
         a1->f0xf8_8 = a1->f0xf8_8 & 0xf7;
     }
     sub_144d9dab0(&g_14849bc68); return;

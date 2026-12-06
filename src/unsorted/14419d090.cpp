@@ -12,7 +12,7 @@ struct class_1465b0ac0 *class_1465b0ac0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 112);
     }
     return this;
 }
@@ -39,11 +39,14 @@ float class_1465b0ac0::vf5()
     return as_f32(this->f0x68_32);
 }
 
-void class_1465b0ac0::vf21()
+int32_t class_1465b0ac0::vf21()
 {
-    this->vt->vf20(this);
-    this->vt->vf19(this);
-    return;
+    uint64_t v1;
+    uint32_t v2;
+
+    v1 = this->vt->vf20(this);
+    v2 = ((uint32_t (*)(FD_ANYARGS))this->vt->vf19)(this)   + (uint32_t)v1;
+    return v2;
 }
 
 void class_1465b0ac0::dtor()
@@ -51,16 +54,14 @@ void class_1465b0ac0::dtor()
     struct s_14419d140_32 *v1;
     uint32_t v2, v3;
 
-    this->vt = ((struct class_1465b0ac0_vtbl *)((void *)&g_1465b0ac0));
-    sub_140c2e1d0(((struct s_140c2e1d0_0 *)(((char *)((void *)this)) + 88)));
+    this->vt = (void *)&g_1465b0ac0;
+    sub_140c2e1d0((void *)this + 88);
     v1 = (struct s_14419d140_32 *)this->f0x60_64;
     if (v1 != NULL) {
-        v2 = v1->f0x8_32;
-        v1->f0x8_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1);
-            v3 = v1->f0xc_32;
-            v1->f0xc_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
             if (v3 == 1) {
                 VCALL(v1, 2)(v1);
             }
@@ -73,7 +74,7 @@ struct class_1465b0b70 *class_1465b0b70::deleting_dtor(uint32_t a2)
 {
     ((struct class_1465b0ac0 *)((struct class_1465b0ac0 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 120);
     }
     return this;
 }

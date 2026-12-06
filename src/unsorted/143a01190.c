@@ -44,8 +44,7 @@ void *sub_143a01190(void *a1, uint32_t a2)
                 *(uint32_u *)(*(uint64_u *)(*(uint64_u *)&g_146be92f0 + 8) + ((int64_t)v1 << 2)) = v7;
                 *(uint32_u *)v6 = 0;
             }
-            v8 = *(uint32_u *)&g_149164f58;
-            *(uint32_u *)&g_149164f58 = v8 + 1;
+            v8 = atomic_add32((uint64_t)&g_149164f58, 1);
             *(uint32_u *)a1 = v8;
             v9 = (uint32_t)sub_140930910();
             if (v8 >= v9) {
@@ -85,7 +84,7 @@ void *sub_143a01190(void *a1, uint32_t a2)
                     }
                     v16 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 2736);
                     if (v16 != 0) {
-                        sub_144d9c130(v16);
+                        sub_144d9c130(v16, 64);
                     }
                     v17 = (void *)*(uint64_t __seg_gs *)0x58;
                     *(ptr_u *)(*(uint64_u *)v17 + 2736) = v15;

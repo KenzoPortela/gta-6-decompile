@@ -4,12 +4,13 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/1403dd300.h"
 #include "unsorted/1404610e0.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/14079a840.h"
 #include "unsorted/1407e4b60.h"
 #include "unsorted/14524f840.h"
 #include "unsorted/1453c7f30.h"
 
-void sub_140a97d80(struct s_140a97d80_0 *a1)
+int8_t sub_140a97d80(struct s_140a97d80_0 *a1)
 {
     struct s_140a97d80_32 *v1;
     uint64_t v2, v8, v9, v10, v11;
@@ -37,7 +38,7 @@ void sub_140a97d80(struct s_140a97d80_0 *a1)
     }
     v11 = sub_140a97e30(v8 + 8, v5, v6, v7, v4, v3);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v11;
-    return;
+    return v11;
 }
 
 int8_t sub_140a97e30(struct s_140a97e30_0 *a1, uint32_t a2, struct s_14524f9f0_1 *a3, struct s_14524f9f0_1 *a4, uint32_t a5, uint32_t a6)

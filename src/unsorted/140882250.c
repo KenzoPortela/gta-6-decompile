@@ -31,7 +31,7 @@ void sub_1408822a0(struct s_1408822a0_0 *a1, float a2, uint8_t a3)
     uint128_t v3, v9;
     struct s_1408822a0_33 *v4, *v5;
     float v6, v7, v8, v11;
-    bool v10;
+    bool v10, v12, v13;
 
     v1 = (struct s_1408822a0_32 *)a1->f0x8_64;
     v2 = sub_144f12500(v1->f0x9c_32);
@@ -66,11 +66,13 @@ void sub_1408822a0(struct s_1408822a0_0 *a1, float a2, uint8_t a3)
         v9 = v3;
     }
 L_b5:
-    if (f32_lessgreater(as_f32((uint32_t)v3), as_f32((uint32_t)v9)) || f32_unordered(as_f32((uint32_t)v3), as_f32((uint32_t)v9))) {
+    v12 = f32_unordered(as_f32((uint32_t)v3), as_f32((uint32_t)v9));
+    if (f32_lessgreater(as_f32((uint32_t)v3), as_f32((uint32_t)v9)) || v12) {
         a1->f0x14_8 = 1;
         VCALL(v5, 2)(v5, v2, v9); return;
     }
-    if (!f32_lessgreater(as_f32((uint32_t)v9), 0.0f) && !f32_unordered(as_f32((uint32_t)v9), 0.0f)) {
+    v13 = f32_unordered(as_f32((uint32_t)v9), 0.0f);
+    if (!f32_lessgreater(as_f32((uint32_t)v9), 0.0f) && !v13) {
         if (a1->f0x14_8 == 1) {
             a1->f0x14_8 = 0;
             VCALL(v5, 3)(v5, v2, v9); return;

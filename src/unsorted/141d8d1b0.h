@@ -140,7 +140,7 @@ extern uint32_t g_14a4a01a8;
 
 float sub_141d8d1b0(struct s_141d8d1b0_0 *a1);
 void sub_141d8d250(struct s_141d8d250_0 *a1);
-uint64_t sub_141d8d420(struct s_141d8d420_0 *a1);
+void sub_141d8d420(struct s_141d8d420_0 *a1);
 int32_t sub_141d8d6d0(struct s_141d8d6d0_0 *a1, struct s_141d8d6d0_1 *a2, struct s_141d8d6d0_2 *a3, struct s_141d8d6d0_3 *a4);
 
 #ifdef __cplusplus

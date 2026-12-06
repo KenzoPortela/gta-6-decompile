@@ -16,12 +16,12 @@ struct s_1405420d0_0 *sub_1405420d0(struct s_1405420d0_0 *a1, struct s_1405420d0
     struct s_1450caf90_0 *v3;
     struct s_1450caf90_0 *v4;
     struct s_1450caf90_0 *v5;
-    uint32_t v7, v15, v18;
-    void *v8, *v10, *v14, *v16, *v17, *v19;
-    uint64_t v9;
+    uint32_t v7, v15, v19;
+    void *v8, *v10, *v14, *v16, *v18, *v20;
+    uint64_t v9, v17, v21;
     struct s_1450caf90_0 *v11;
     struct s_1450caf90_0 *v12;
-    struct s_1450caf90_0 *v20;
+    struct s_1450caf90_0 *v22;
 
     v1 = *(v256_u *)a2;
     *(v256_u *)(((char *)((void *)a1)) + 16) = *(v256_u *)(((char *)((void *)a2)) + 16);
@@ -90,24 +90,26 @@ struct s_1405420d0_0 *sub_1405420d0(struct s_1405420d0_0 *a1, struct s_1405420d0
     v15 = a2->f0x204_32;
     if (v15 != 0) {
         v16 = (void *)a2->f0x208_64;
+        v17 = (uint64_t)v15 << 3;
         sub_141e07720(((struct s_14082a380_0 *)(v14)), v15);
-        memcpy(((void *)(a1->f0x208_64)), v16, (uint64_t)v15 << 3);
+        memcpy(((void *)(a1->f0x208_64)), v16, v17);
         a1->f0x204_32 = v15;
     }
-    v17 = ((char *)((void *)a1)) + 528;
-    *(uint128_t *)v17 = 0;
-    v18 = a2->f0x214_32;
-    if (v18 != 0) {
-        v19 = (void *)a2->f0x218_64;
-        sub_141e07720(((struct s_14082a380_0 *)(v17)), v18);
-        memcpy(((void *)(a1->f0x218_64)), v19, (uint64_t)v18 << 3);
-        a1->f0x214_32 = v18;
+    v18 = ((char *)((void *)a1)) + 528;
+    *(uint128_t *)v18 = 0;
+    v19 = a2->f0x214_32;
+    if (v19 != 0) {
+        v20 = (void *)a2->f0x218_64;
+        v21 = (uint64_t)v19 << 3;
+        sub_141e07720(((struct s_14082a380_0 *)(v18)), v19);
+        memcpy(((void *)(a1->f0x218_64)), v20, v21);
+        a1->f0x214_32 = v19;
     }
     a1->f0x220_32 = a2->f0x220_32;
-    v20 = (struct s_1450caf90_0 *)a2->f0x228_64;
-    a1->f0x228_64 = (uint64_t)v20;
-    if (v20 != NULL) {
-        sub_1450caf90(v20, ((char *)((void *)a1)) + 552);
+    v22 = (struct s_1450caf90_0 *)a2->f0x228_64;
+    a1->f0x228_64 = (uint64_t)v22;
+    if (v22 != NULL) {
+        sub_1450caf90(v22, ((char *)((void *)a1)) + 552);
     }
     a1->f0x230_8 = a2->f0x230_8;
     a1->f0x234_32 = a2->f0x234_32;

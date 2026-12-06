@@ -15,10 +15,10 @@ void sub_1458fa430(uint32_t a1)
     return;
 }
 
-void sub_1458fa440(void)
+int32_t sub_1458fa440(void)
 {
     sub_1458fa460();
-    sub_1458fa480(*(uint64_u *)&g_14abcd240); return;
+    return sub_1458fa480(*(uint64_u *)&g_14abcd240);
 }
 
 void sub_1458fa460(void)
@@ -28,10 +28,9 @@ void sub_1458fa460(void)
     return;
 }
 
-void sub_1458fa480(struct s_144079490_0 *a1)
+int32_t sub_1458fa480(struct s_144079490_0 *a1)
 {
-    sub_141795170(a1, "common:/data/walkandtalk", "meta", sub_1458fa4c0(), &g_147c32680);
-    return;
+    return sub_141795170(a1, "common:/data/walkandtalk", "meta", sub_1458fa4c0(), &g_147c32680);
 }
 
 struct class_14659e650 *sub_1458fa4c0(void)

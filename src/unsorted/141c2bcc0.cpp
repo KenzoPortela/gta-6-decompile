@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141c2bcc0.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/14020c490.h"
 #include "unsorted/140d8f5d0.h"
 #include "unsorted/1417cb6d0.h"
@@ -94,35 +94,35 @@ void class_1466736f0::sub_141c2bd90()
     }
     if (((uint8_t)v1 & 0x20) != 0) {
         if (!((v1 >> 8) & 1)) {
-            if ((uint8_t)this->vt->vf144(this)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))this->vt->vf144)(this)   == 0) {
                 if (!(2.0f > this->f0xd4_f32)) {
-                    sub_14546c910(((struct s_1401774e0_36 *)(this)), 3); return;
+                    sub_14546c910(this, 3); return;
                 }
                 return;
             }
             this->vt->vf136__purecall(this, this->f0x10_64);
         }
-        v2 = ((char *)((void *)this)) + 816;
-        sub_1453085a0(((struct s_14012eab0_0 *)(v2)));
+        v2 = (void *)this + 816;
+        sub_1453085a0(v2);
         if ((this->f0x130_8 & 8) == 0) {
-            v3 = (struct s_1452dfc40_1 *)sub_140d90cc0(((struct class_1461f5dd0 *)(v2)));
+            v3 = (struct s_1452dfc40_1 *)sub_140d90cc0(v2);
             if (v3 != NULL) {
-                sub_14020d670(((struct s_1401774e0_36 *)(this)), v3, 0);
+                sub_14020d670(this, v3, 0);
                 v4 = this->f0x130_16;
                 if (((uint8_t)v4 & 8) == 0) {
                     this->f0x130_16 = v4 | 8;
                 }
             }
         }
-        if ((uint8_t)this->vt->vf134(this)   != 0) {
-            sub_14546c910(((struct s_1401774e0_36 *)(this)), 3); return;
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf134)(this)   != 0) {
+            sub_14546c910(this, 3); return;
         }
-        if ((uint8_t)sub_14210f400(((struct s_1401774e0_36 *)(this)), 1) != 0) {
-            sub_141d54c70(((struct s_1401774e0_36 *)(this)), 0, 0, 0);
+        if ((uint8_t)sub_14210f400(this, 1) != 0) {
+            sub_141d54c70(this, 0, 0, 0);
         }
     } else if (((uint8_t)v1 & 1) != 0) {
         if ((uint8_t)sub_1417cba00(*(uint32_u *)(this->f0x10_64 + 156)) == 0) {
-            sub_14546c910(((struct s_1401774e0_36 *)(this)), 3); return;
+            sub_14546c910(this, 3); return;
         }
     }
     if ((uint8_t)this->sub_141cc3d10() == 0) {

@@ -12,7 +12,7 @@
 #include "unsorted/144fe39f0.h"
 #include "unsorted/1451a56d0.h"
 
-void class_1464725d0::vf5()
+uint64_t class_1464725d0::vf5()
 {
     uint64_t v1;
     struct s_14069c4e0_32 *v2;
@@ -21,7 +21,7 @@ void class_1464725d0::vf5()
 
     sub_14069c630(((void *)(*(uint64_u *)&g_14a9e88c0)));
     v1 = this->f0x38_64;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         ((fn_t)v1)(this->f0x48_64);
     }
     v2 = ((struct s_1401338a0_32 *)(*(ptr_u *)&g_14a4b9c48));
@@ -38,7 +38,7 @@ void class_1464725d0::vf5()
             v3 = v4;
         }
     }
-    sub_14069c650(); return;
+    return sub_14069c650();
 }
 
 void sub_14069c560(struct s_14069c560_0 *a1)
@@ -54,7 +54,7 @@ void sub_14069c560(struct s_14069c560_0 *a1)
     if (v1 != 0 && (uint8_t)(*(uint8_t *)(v1 + 250) - 12) >= 3) {
         v2 = (struct s_14069c560_32 *)sub_144fe39f0(*(uint32_u *)(v1 + 156));
         if (v2 != NULL) {
-            v3 = (void *)sub_1451a56d0(((struct s_14019bd30_0 *)(v2->f0x78_64)));
+            v3 = (void *)sub_1451a56d0(((struct class_146628a10 *)(v2->f0x78_64)));
             if (v3 != NULL) {
                 VCALL(v3, 134)(v3); return;
             }
@@ -81,7 +81,7 @@ uint64_t sub_14069c5d0(struct class_1466c1a00 *a1, uint64_t a2)
     v1 = (void *)a1->f0x20_64;
     v2 = a1->f0x68_32 == 0;
     v3 = (v1 == NULL) | v2;
-    if (__builtin_expect(!!(v3 == 0), 0)) {
+    if (v3 == 0) {
         v4 = VCALL(v1, 48)(v1, v3);
         if ((uint8_t)v4 != 0) {
             v5 = (void *)a1->f0x20_64;
@@ -111,7 +111,7 @@ uint128_t sub_14069c630(void *a1)
     return v2;
 }
 
-void sub_14069c650(void)
+uint64_t sub_14069c650(void)
 {
     struct s_14069c650_32 *v1;
     int32_t v2;
@@ -121,7 +121,7 @@ void sub_14069c650(void)
     v1 = ((struct s_1401338a0_32 *)(*(ptr_u *)&g_14a9ec8f0));
     v2 = v1->f0xc_32;
     if (v2 < 1) {
-        return;
+        return (uint64_t)v1;
     }
     v3 = 0;
     do {
@@ -134,7 +134,7 @@ void sub_14069c650(void)
         v6 = v3 + 1;
         v3 = v6;
     } while ((uint32_t)v2 != v3);
-    return;
+    return (uint64_t)v1;
 }
 
 void sub_14069c6c0(struct s_14069c6d0_0 *a1)

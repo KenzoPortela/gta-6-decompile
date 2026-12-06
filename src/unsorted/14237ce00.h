@@ -15,6 +15,7 @@ extern "C" {
 #define s_14237d750_33 s_140063cc0_0
 #define s_14237d980_32 s_140037f30_1
 #define s_14237d980_33 s_140063cc0_0
+#define s_144fd9d80_16 s_1401ebae0_34
 
 #define FD_SLOTS_class_1461c9d50 \
     fn_t vf0; \
@@ -121,7 +122,7 @@ _Static_assert(sizeof(struct class_1461c9dd0) == 24, "");
     };
 struct class_1461cd4e0 { union { struct class_1461cd4e0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461cd4e0 
 #ifdef __cplusplus
-void vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint8_t a8, uint64_t a9);
+uint64_t vf3(uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint8_t a8, uint64_t a9);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461cd4e0) == 40, "");
@@ -148,6 +149,7 @@ struct class_1461cd5b0;
 struct class_14659e650;
 struct class_1467165d0;
 struct s_14127ac00_0;
+struct s_1401ebae0_34;
 
 extern const uint8_t g_1461c9d50[];
 extern const uint8_t g_1461c9d90[];
@@ -173,16 +175,16 @@ int32_t sub_14237d3b0(void *a1, uint64_t a2, uint64_t a3, uint8_t a4, uint64_t a
 uint64_t sub_14237d430(uint64_t a1, void *a2);
 void sub_14237d4c0(uint64_t a1, struct class_1461c9dd0 *a2);
 struct class_1467165d0 *class_1461c9dd0__vf7(uint64_t a1, struct class_1467165d0 *a2);
-void sub_14237d6f0(void);
+struct class_1461c9d90 *sub_14237d6f0(void);
 void sub_14237d720(uint64_t a1, struct class_1461c9d90 *a2);
 struct class_14659e650 *class_1461c9d90__vf4(void);
-void sub_14237d920(void);
+struct class_1461c9d50 *sub_14237d920(void);
 void sub_14237d950(uint64_t a1, struct class_1461c9d50 *a2);
 struct class_14659e650 *class_1461c9d50__vf4(void);
 struct class_14659e650 *class_1461cd530__vf4(void);
-void sub_14237db60(void);
+struct class_1461cd530 *sub_14237db60(void);
 void sub_14237dba0(uint64_t a1, struct class_1461cd530 *a2);
-void sub_14237dbd0(uint64_t a1, struct class_1461cd4e0 *a2);
+struct s_144fd9d80_16 *sub_14237dbd0(uint64_t a1, struct class_1461cd4e0 *a2);
 struct class_1461cd4e0 *sub_14237dc00(struct class_1461cd4e0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

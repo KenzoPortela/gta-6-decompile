@@ -31,7 +31,7 @@ int32_t class_14632ede0::vf6(struct s_1400ca9a0_35 *a2)
             if (v7 == 8) {
                 return 0;
             }
-            v6 = ((struct s_1400554e0_0 *)(((char *)((void *)v6)) + 8));
+            v6 = (void *)v6 + 8;
             v7 = v7 - 8;
         }
         v8 = v6->f0x4_8;

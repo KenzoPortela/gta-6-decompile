@@ -26,7 +26,7 @@ void sub_14202baa0(void *a1, struct s_14202baa0_1 *a2, void *a3)
     }
     v3 = a3 + 0x28a0;
     *(uint8_t *)v1 = 1;
-    ((uint64_t (*)(FD_ANYARGS))sub_145315b90)(a2, v3,   &v4);
+    sub_145315b90(a2, v3,   &v4);
     v5 = 1;
     if (!(as_f32((uint32_t)v4) >= *(float_u *)&g_148767180)) {
         if ((uint8_t)sub_1450b03d0(a2->f0x9c_32) == 0) {

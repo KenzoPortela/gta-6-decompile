@@ -166,9 +166,9 @@ void sub_14146d8a0(struct s_14146d8a0_0 *a1, struct s_14146d8a0_1 *a2)
 uint64_t sub_14146d8f0(struct s_14146d8f0_0 *a1)
 {
     int32_t v1;
-    uint32_t v2, v3, v6, v7, v10, v11, v12, v13, v14;
-    void *v4, *v8;
-    uint128_t v5, v9;
+    uint32_t v2, v3, v4, v7, v8, v11, v13, v14, v15, v16;
+    void *v5, *v9, *v12;
+    uint128_t v6, v10;
 
     if (a1 == NULL) {
         return 0;
@@ -181,33 +181,35 @@ uint64_t sub_14146d8f0(struct s_14146d8f0_0 *a1)
     if (v2 == 0) {
         return 0;
     }
-    v3 = *(uint32_u *)((void *)a1 + (int64_t)v1 * 88 - 32);
-    v4 = *(ptr_u *)&g_14a9b1a90;
-    v5 = (uint8_t)v3 & 0x7f;
-    v6 = v3 >> 7;
+    v3 = v2 - 1;
+    v4 = *(uint32_u *)((void *)a1 + (int64_t)v1 * 88 - 32);
+    v5 = *(ptr_u *)&g_14a9b1a90;
+    v6 = (uint8_t)v4 & 0x7f;
+    v7 = v4 >> 7;
     for (;;) {
-        v7 = v6 & (v2 - 1);
-        v8 = v4 + (uint64_t)v7 * 272;
-        v9 = *(uint128_t *)v8;
-        v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v10 != 0) {
-            v11 = (uint16_t)v10;
+        v8 = v7 & v3;
+        v9 = v5 + (uint64_t)v8 * 272;
+        v10 = *(uint128_t *)v9;
+        v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+        if (v11 != 0) {
+            v12 = v9 + 16;
+            v13 = (uint16_t)v11;
             do {
-                v12 = ctz32(v11);
-                if (*(uint32_u *)(v8 + 16 + (v12 << 4)) != v3) goto continue_14146d97d;
-                v13 = (v7 << 4) | v12;
-                if (v13 != -1) {
-                    return *(uint64_u *)(v4 + (uint64_t)(v13 >> 4) * 272 + ((v12 & 0xf) << 4) + 24);
+                v14 = ctz32(v13);
+                if (*(uint32_u *)(v12 + (v14 << 4)) != v4) goto continue_14146d97d;
+                v15 = (v8 << 4) | v14;
+                if (v15 != -1) {
+                    return *(uint64_u *)(v5 + (uint64_t)(v15 >> 4) * 272 + ((v14 & 0xf) << 4) + 24);
                 }
                 return 0;
             continue_14146d97d:
-                v14 = (v11 - 1) & v11;
-                v11 = v14;
-            } while (v11 != 0);
+                v16 = (v13 - 1) & v13;
+                v13 = v16;
+            } while (v13 != 0);
         }
-        if (movemask8x16(v_select8x16(v9, v_neg8x16(v9), v9) & v_ne8x16(v9, 0)) != 0) {
+        if (movemask8x16(v_select8x16(v10, v_neg8x16(v10), v10) & v_ne8x16(v10, 0)) != 0) {
             return 0;
         }
-        v6 = v7 + 1;
+        v7 = v8 + 1;
     }
 }

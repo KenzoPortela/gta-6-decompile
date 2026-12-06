@@ -3,7 +3,7 @@
 #include "unsorted/142fd0fb0.h"
 #include "unsorted/141b296e0.h"
 
-void sub_142fd0fb0(void)
+int32_t sub_142fd0fb0(void)
 {
     int32_t v1, v2, v3, v4;
 
@@ -23,5 +23,5 @@ void sub_142fd0fb0(void)
         *(uint32_u *)&g_147f0103c = v4 + 1;
         *(uint32_u *)(g_147f01038 + ((int64_t)v4 << 2)) = 0x88ff88ea;
     }
-    return;
+    return v4;
 }

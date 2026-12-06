@@ -24,11 +24,11 @@ void sub_1458025a0(struct s_1458025a0_0 *a1, float a2, uint8_t a3)
     uint32_t v4, v12, v14;
     struct s_1458025a0_34 *v5;
     struct s_1405d5650_0 *v6;
-    uint64_t v7, v10, v15, v16;
+    uint64_t v7, v10, v15, v16, v17, v18;
     struct s_1447f6fa0_0 *v8;
     void *v9, *v11;
     uint8_t v13;
-    bool v17;
+    bool v19;
     uint8_t local_98[48];
     uint8_t local_68[8];
 
@@ -74,17 +74,19 @@ void sub_1458025a0(struct s_1458025a0_0 *a1, float a2, uint8_t a3)
             if (v14 == 0) {
                 v13 = 0;
             } else {
-                v15 = sub_1405d5650(v6, (uint32_t)v7, v12);
-                v16 = 0;
+                v15 = (uint64_t)v14 << 2;
+                v16 = sub_1405d5650(v6, (uint32_t)v7, v12);
+                v17 = v15 - 4;
+                v18 = 0;
                 for (;;) {
-                    v17 = *(uint32_u *)(local_98 + v16 + 56) == (uint32_t)v15;
-                    v13 = v17;
-                    if (v17) break;
-                    if (((uint64_t)v14 << 2) - 4 == v16) {
+                    v19 = *(uint32_u *)(local_98 + v18 + 56) == (uint32_t)v16;
+                    v13 = v19;
+                    if (v19) break;
+                    if (v17 == v18) {
                         v12 = v12 + 1;
                         goto continue_b7;
                     }
-                    v16 = v16 + 4;
+                    v18 = v18 + 4;
                 }
             }
             v12 = v12 + 1;

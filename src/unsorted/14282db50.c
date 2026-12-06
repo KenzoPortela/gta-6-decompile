@@ -38,7 +38,7 @@ void sub_14282db50(uint32_t a1, uint32_t a2)
         v7 = v4->f0xb4_32 == 0 ? (void *)&g_1462f9c60 : (void *)v4 + 180;
         v8 = a1 == 0 ? (uint64_t)&g_1462f9c60 : (uint64_t)&local_1c;
         if (*(uint32_u *)v8 != *(uint32_u *)v7) {
-            sub_141d06660(v7, 0);
+            sub_141d06660(v7, 0, 48);
             sub_141d06660(v8, 1);
         }
         v4->f0xb4_32 = a1;

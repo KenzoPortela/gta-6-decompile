@@ -136,7 +136,7 @@ __regs_t sub_1453e3650(struct s_1453e3650_0 *a1)
             *(uint32_u *)(v11 + 1676) = *(uint32_u *)(v9 - 8);
             v64 = v11 + 1664;
             *(uint64_u *)v64 = *(uint64_u *)v64 | 0x1c0000000;
-            ((float (*)(FD_ANYARGS))sub_1452f1180)(v11,   &xmm0);
+            sub_1452f1180(v11,   &xmm0);
             v65 = *(uint64_u *)v64;
             *(uint64_u *)v64 = v65 | 0x200;
             v2 = (struct s_1453e3650_33 *)a1->f0x0_64;

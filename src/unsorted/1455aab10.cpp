@@ -3,7 +3,7 @@
 #include "unsorted/1455aab10.h"
 #include "unsorted/142264170.h"
 
-void class_1466d3e00::vf3()
+uint64_t class_1466d3e00::vf3()
 {
-    ((fn_t)this->f0x68_64)(((uint64_t)this + 39) & 0xfffffffffffffff0); return;
+    return ((fn_t)this->f0x68_64)(((uint64_t)this + 39) & 0xfffffffffffffff0);
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1428f92e0.h"
 
-float sub_1428f92e0(struct s_1428f92e0_0 *a1)
+void sub_1428f92e0(struct s_1428f92e0_0 *a1)
 {
     float v1, v2, v3;
 
@@ -30,5 +30,5 @@ float sub_1428f92e0(struct s_1428f92e0_0 *a1)
     if (v1 > v2) {
         a1->f0x1c_f32 = v2;
     }
-    return v1;
+    return;
 }

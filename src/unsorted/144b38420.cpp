@@ -19,7 +19,7 @@ uint64_t class_1466d7cc0::vf140()
     } else {
         v4 = v1->f0xd0_32 & 0x7ff;
         if (v4 == 255) {
-            return class_1465f5630__vf140((struct class_1465f5630 *)v1);
+            return ((struct class_1465f5630 *)((struct class_1465f5630 *)v1))->vf140();
         }
         v3 = v4;
     }

@@ -13,12 +13,12 @@
 #include "unsorted/144dc06e0.h"
 #include "unsorted/144e634f0.h"
 
-void class_1463c6ea0::vf31()
+struct s_141b75d90_16 *class_1463c6ea0::vf31()
 {
     struct s_141b75e60_0 *v1;
     struct s_141b75d90_32 *v2;
     struct s_141b75d90_33 *v3;
-    struct s_141b75d90_34 *v4;
+    struct s_141b75d90_16 *v4;
     uint128_t local_38;
     uint8_t local_28[16];
 
@@ -34,15 +34,15 @@ void class_1463c6ea0::vf31()
         sub_14004f4b0(v3);
         v2 = (struct s_141b75d90_32 *)this->f0x10_64;
     }
-    local_38 = *(uint128_t *)(((char *)((void *)v2)) + 112);
+    local_38 = *(uint128_t *)((void *)v2 + 112);
     sub_144dc3790(&local_38, local_28);
     sub_1408d0610(v3, local_28);
-    v4 = (struct s_141b75d90_34 *)sub_144e63d10(*(uint32_u *)(this->f0x10_64 + 156));
+    v4 = (struct s_141b75d90_16 *)sub_144e63d10(*(uint32_u *)(this->f0x10_64 + 156));
     if (v4 != NULL) {
         v4->f0x239_8 = v4->f0x239_8 & 0xf7;
         if (this->f0x905_8 == 1) {
             v4->f0x8c0_32 = 0xbf800000;
         }
     }
-    return;
+    return v4;
 }

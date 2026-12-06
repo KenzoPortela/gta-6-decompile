@@ -92,6 +92,7 @@ extern "C" {
 #define s_143cbd190_35 s_1421de9a0_35
 #define s_143cbd9e0_35 s_1421de9a0_35
 #define s_143cb75d0_1 s_14295e0c0_1
+#define s_143cb2d50_16 s_1401457e0_32
 #define s_143cb2d50_32 s_140183fc0_32
 #define s_143cb2d50_33 s_141f128f0_407
 #define s_143cb2d50_34 s_140183fc0_32
@@ -284,12 +285,12 @@ extern "C" {
 #define s_143cb9800_40 s_140040480_32
 #define s_143cb9800_41 s_1400f25f0_32
 #define s_143cb9800_44 s_14000b830_32
-#define s_143cb9800_47 s_140003ab0_36
+#define s_143cb9800_47 s_140001140_32
 #define s_143cb9800_48 s_14194d430_0
 #define s_143cb9800_49 s_140003c30_33
 #define s_143cb9800_51 s_143cb9800_50
-#define s_143cb9800_54 s_140003ab0_36
-#define s_143cb9800_56 s_140003ab0_36
+#define s_143cb9800_54 s_140001140_32
+#define s_143cb9800_56 s_140001140_32
 #define s_143cb9800_57 s_143cb9800_50
 #define s_143cba1a0_1 s_141702a90_34
 #define s_143cba1a0_32 s_14003aff0_32
@@ -410,14 +411,14 @@ struct class_14653fc20 { union { struct class_14653fc20_vtbl *vt; uint64_t f0x0_
 struct class_14653fc20 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14653fc20) == 1040, "");
+_Static_assert(sizeof(struct class_14653fc20) == 1640, "");
 #define FD_FIELDS_class_146540500 FD_FIELDS_class_14620d720
 struct class_146540500 { union { struct class_146540500_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146540500 
 #ifdef __cplusplus
 struct class_146540500 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146540500) == 1040, "");
+_Static_assert(sizeof(struct class_146540500) == 1640, "");
 struct s_143cb2d50_87 {
     uint8_t _pad_0x0[232];
     uint64_t f0xe8_64;

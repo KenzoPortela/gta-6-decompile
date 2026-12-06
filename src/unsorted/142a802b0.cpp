@@ -24,7 +24,7 @@ void sub_142a802b0(struct s_142a802b0_0 *a1, uint32_t a2, uint32_t a3)
         a1->f0x12c_32 = a3;
     }
     sub_1422fa340(&local_2c);
-    v2 = (struct class_146316660 *)sub_140c80c30(((struct s_140669d40_32 *)(a1->f0x78_64)), local_2c);
+    v2 = (struct class_146316660 *)sub_140c80c30(a1->f0x78_64, local_2c);
     if (a2 == 0) {
         if (v2 == NULL) {
             if (v1 != a3) {
@@ -38,20 +38,20 @@ void sub_142a802b0(struct s_142a802b0_0 *a1, uint32_t a2, uint32_t a3)
             sub_14105b9c0(a1);
             v2 = (struct class_146316660 *)sub_144f97130(72);
             if (v2 == NULL) {
-                sub_14105bb00(((struct s_140669d40_32 *)(a1->f0x78_64)), 0);
+                sub_14105bb00(a1->f0x78_64, 0);
                 __trap("bp");
             }
             v2->f0x40_64 = 0;
-            *(uint128_t *)(((char *)((void *)v2)) + 48) = 0;
+            *(uint128_t *)((void *)v2 + 48) = 0;
             ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)v2))->ctor();
-            v2->vt = ((struct class_146316660_vtbl *)((void *)&g_146316660));
+            v2->vt = (void *)&g_146316660;
             v2->f0x8_64 = (uint64_t)&g_1461b0328;
             v2->f0x10_64 = (uint64_t)&g_1461b0338;
             v2->f0x18_64 = (uint64_t)&g_1461b0348;
             v2->f0x20_64 = (uint64_t)&g_1461b0358;
             v2->f0x28_64 = (uint64_t)&g_1461b0368;
             v2->f0x40_32 = 0;
-            sub_14105bb00(((struct s_140669d40_32 *)(a1->f0x78_64)), ((struct class_1461aa0e0 *)(v2)));
+            sub_14105bb00(a1->f0x78_64, v2);
         }
         v3 = a2;
     }

@@ -6,8 +6,8 @@
 int8_t sub_1452dd1d0(int32_t a1, struct s_1452dd1d0_1 *a2)
 {
     uint8_t v1;
-    uint64_t v2, v3;
-    void *v4;
+    uint64_t v2, v3, v4;
+    void *v5;
 
     if (a1 < 1) {
         v1 = 0;
@@ -16,21 +16,22 @@ int8_t sub_1452dd1d0(int32_t a1, struct s_1452dd1d0_1 *a2)
             return 1;
         }
         v2 = (uint32_t)a1;
-        v3 = 0;
-        v4 = (void *)a2 + 240;
+        v3 = v2 - 1;
+        v4 = 0;
+        v5 = (void *)a2 + 240;
         for (;;) {
-            if (v2 - 1 == v3) {
-                v3 = v2;
+            if (v3 == v4) {
+                v4 = v2;
                 break;
             }
-            v3 = v3 + 1;
-            if (*(uint32_u *)v4 == 0) {
-                v4 = v4 + 160;
+            v4 = v4 + 1;
+            if (*(uint32_u *)v5 == 0) {
+                v5 = v5 + 160;
             } else {
                 break;
             }
         }
-        v1 = v3 < v2;
+        v1 = v4 < v2;
     }
     return v1;
 }

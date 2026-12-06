@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_144e9d8c0_2 s_140008b80_1
+#define s_144e9d8c0_2 s_14005feb0_1
 #define s_144e9d8c0_34 s_1400603b0_0
 #define s_144e9dca0_0 s_1400603b0_0
 #define s_144e9de50_0 s_1400603b0_0
@@ -54,7 +54,7 @@ struct s_140008a30_3;
 struct class_1462e68f0;
 #define s_144e9d8c0_1 class_1462e6510
 struct class_1462e6510;
-struct s_140008b80_1;
+struct s_14005feb0_1;
 struct s_1400ba810_32;
 struct s_140348d30_0;
 struct s_1400603b0_0;
@@ -66,7 +66,7 @@ extern uint64_t g_1487ba850;
 extern uint64_t g_1487ba858;
 extern uint64_t g_1487ba860;
 
-uint64_t sub_144e9d8c0(struct s_144e9d8c0_0 *a1, struct s_144e9d8c0_1 *a2, struct s_144e9d8c0_2 *a3, struct s_144e9d8c0_3 *a4);
+void sub_144e9d8c0(struct s_144e9d8c0_0 *a1, struct s_144e9d8c0_1 *a2, struct s_144e9d8c0_2 *a3, struct s_144e9d8c0_3 *a4);
 void *sub_144e9db60(void);
 void *sub_144e9db70(void);
 void *sub_144e9db80(uint32_t a1, struct s_144e9db80_1 *a2, uint32_t a3);

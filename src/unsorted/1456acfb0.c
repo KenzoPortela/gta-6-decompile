@@ -15,7 +15,7 @@ void sub_1456acfb0(struct s_1456acfb0_0 *a1)
 {
     uint32_t v1, v2, v3, v4, v5;
 
-    v1 = (uint32_t)VCALL(a1, 1)(a1);
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1);
     if (v1 != 4) {
         if (v1 > 1) {
             return;

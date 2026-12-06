@@ -100,7 +100,7 @@ struct s_144f37e40_2;
 struct s_144f37eb0_2;
 struct s_144f37eb0_3;
 
-void sub_144f37eb0(struct class_1466d2390 *a1, uint64_t a2, struct s_144f37eb0_2 *a3, struct s_144f37eb0_3 *a4, uint64_t a5);
+uint64_t sub_144f37eb0(struct class_1466d2390 *a1, uint64_t a2, struct s_144f37eb0_2 *a3, struct s_144f37eb0_3 *a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

@@ -21,7 +21,8 @@ int8_t sub_143828260(struct s_143828260_0 *a1)
     struct s_143828260_33 *v3;
     struct s_1454ba180_0 *v4;
     struct s_143828260_34 *v5;
-    uint128_t v6, v7, v8;
+    uint128_t v6, v8, v9;
+    uint8_t v7;
     uint128_t local_38;
 
     v1 = a1->f0x9c_32;
@@ -56,10 +57,11 @@ int8_t sub_143828260(struct s_143828260_0 *a1)
     if ((uint8_t)sub_1454ba180(v4) != 0) {
         sub_144e40a00(sub_1450bb780(a1->f0x9c_32), &local_38);
         v6 = local_38;
-        v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
-        v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
-        if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7))) > 0.005f) {
-            return 1;
+        v7 = 1;
+        v8 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
+        v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
+        if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7))) > 0.005f) {
+            return v7;
         }
     }
     return 0;

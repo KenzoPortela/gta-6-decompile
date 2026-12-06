@@ -14,19 +14,19 @@ void class_1461fde60::ctor_2()
     struct s_14580d500_0 *v1;
     uint64_t v2, v3, v4, v5, v6, v7, v8;
 
-    this->vt = ((struct class_1461fde60_vtbl *)((void *)&g_1461fde60));
-    sub_141a3aaa0(((struct s_140141730_0 *)(this)));
-    sub_140142470(((struct s_140141730_0 *)(this)));
+    this->vt = (void *)&g_1461fde60;
+    sub_141a3aaa0(this);
+    sub_140142470(this);
     if (this->f0xc0_8 == 1) {
         v1 = (struct s_14580d500_0 *)this->f0xb8_64;
         if (v1 != NULL) {
             sub_14580d500(v1);
-            sub_144d9c130(((uint64_t)(v1)));
+            sub_144d9c130(v1, 64);
         }
         this->f0xc0_8 = 0;
     }
     this->f0xb8_64 = 0;
-    sub_144fefc30(((char *)((void *)this)) + 208);
+    sub_144fefc30((void *)this + 208);
     if (this->f0x92_16 != 0) {
         v2 = this->f0x88_64;
         if (v2 != 0) {
@@ -47,7 +47,7 @@ void class_1461fde60::ctor_2()
     }
     this->f0x60_32 = 0;
     this->f0x68_64 = 0;
-    CloseHandle(((void *)(this->f0x50_64)));
+    CloseHandle(this->f0x50_64);
     this->f0x3c_32 = 0;
     v5 = this->f0x40_64;
     if (v5 != 0) {

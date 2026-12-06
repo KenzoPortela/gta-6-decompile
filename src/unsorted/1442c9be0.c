@@ -34,7 +34,7 @@ void *class_1465d7840__vf1(uint64_t a1, void *a2, struct s_1442c9be0_2 *a3)
         *(uint32_u *)a2 = v2;
         return a2;
     }
-    if ((uint8_t)VCALL(v3, 0)(v3, 0x64156488)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 0))(v3, 0x64156488)   == 0) {
         v2 = 0;
         *(uint32_u *)a2 = v2;
         return a2;
@@ -48,7 +48,7 @@ void *class_1465d7840__vf1(uint64_t a1, void *a2, struct s_1442c9be0_2 *a3)
     }
     v7 = (struct s_1442c9be0_34 *)v3->f0x18_64;
     if (v7 != NULL) {
-        if ((uint8_t)VCALL(v7, 0)(v7, 0x64156488)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 0))(v7, 0x64156488)   != 0) {
             v8 = sub_1405b6560(v7->f0xd4_32, v7->f0xd8_64);
             if (v8 != 0) {
                 v9 = *(ptr_u *)v8;
@@ -56,7 +56,7 @@ void *class_1465d7840__vf1(uint64_t a1, void *a2, struct s_1442c9be0_2 *a3)
             }
             v10 = (struct s_1442c9be0_35 *)v7->f0x18_64;
             if (v10 != NULL) {
-                if ((uint8_t)VCALL(v10, 0)(v10, 0x64156488)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 0))(v10, 0x64156488)   != 0) {
                     v11 = sub_1405b6560(v10->f0xd4_32, v10->f0xd8_64);
                     if (v11 != 0) {
                         v12 = *(ptr_u *)v11;

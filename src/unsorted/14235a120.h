@@ -77,10 +77,10 @@ struct s_14235a3a0_0;
 struct s_141b15990_0;
 
 struct s_14235a3a0_0 *sub_14235a120(struct s_14235a3a0_0 *a1, uint32_t a2);
-void sub_14235a150(void *a1);
+uint64_t sub_14235a150(void *a1);
 void sub_14235a170(void *a1);
-void sub_14235a1c0(void *a1);
-void sub_14235a200(void *a1, struct s_14235a200_1 *a2);
+uint64_t sub_14235a1c0(void *a1);
+uint64_t sub_14235a200(void *a1, struct s_14235a200_1 *a2);
 void sub_14235a230(struct s_1422fda60_0 *a1, struct s_14235a230_1 *a2);
 void sub_14235a3a0(struct s_14235a3a0_0 *a1);
 void sub_14235a4b0(struct s_14235a4b0_0 *a1);

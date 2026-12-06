@@ -59,7 +59,7 @@ int8_t sub_141a42fc0(void *a1, uint32_t a2, void *a3)
     return 0;
 }
 
-int8_t sub_141a43040(uint32_t a1, void *a2)
+void sub_141a43040(uint32_t a1, void *a2)
 {
     struct s_144e7e0f0_0 *v1;
     uint32_t v2;
@@ -71,5 +71,5 @@ int8_t sub_141a43040(uint32_t a1, void *a2)
     if (v3 != 0) {
         *(uint64_u *)a2 = v3 + 8;
     }
-    return v3 != 0;
+    return;
 }

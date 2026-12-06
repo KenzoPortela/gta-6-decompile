@@ -95,13 +95,13 @@ void sub_14222b5e0(struct s_142213be0_0 *a1);
 void sub_14222b700(void *a1);
 void sub_14222b880(struct s_142213be0_0 *a1);
 void sub_14222b8f0(struct s_142213be0_0 *a1);
-uint64_t sub_14222be90(struct s_142213be0_0 *a1, struct s_14222be90_1 *a2, uint64_t a3);
+uint64_t sub_14222be90(struct s_142213be0_0 *a1, struct s_14222be90_1 *a2);
 void sub_14222c0a0(struct s_14222c0a0_0 *a1, struct s_14222c0a0_0 *a2, uint64_t a3);
 void sub_14222c880(struct s_142213be0_0 *a1);
 void sub_14222ce40(uint64_t a1, void *a2, ...);
 void sub_14222cef0(void);
 void sub_14222cf60(uint32_t a1);
-uint64_t sub_14222cfe0(uint32_t a1);
+void sub_14222cfe0(uint32_t a1);
 void sub_14222d090(struct s_142213be0_0 *a1);
 
 #ifdef __cplusplus

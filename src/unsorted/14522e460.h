@@ -9,8 +9,8 @@ extern "C" {
 
 struct s_1411c4e50_0;
 
-void sub_14522e460(void *a1);
-void sub_14522e500(struct s_14522e500_0 *a1, uint32_t a2, void *a3, float a4);
+uint64_t sub_14522e460(void *a1);
+uint64_t sub_14522e500(struct s_14522e500_0 *a1, uint32_t a2, void *a3, float a4);
 
 #ifdef __cplusplus
 }

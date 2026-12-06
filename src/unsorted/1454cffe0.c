@@ -13,16 +13,16 @@
 void sub_1454cffe0(struct s_1454cffe0_0 *a1, struct s_1454cffe0_1 *a2, uint8_t a3)
 {
     uint32_t v1, v5, v6, v23, v24, v25, v27, v28, v30, v32, v33, v34, v38, v39, v41;
-    uint64_t v2, v10, v26, v29, v35, v36, v37, v40, v43, v45, v46;
+    uint64_t v2, v10, v26, v29, v35, v36, v37, v40, v43, v44, v46, v47;
     struct s_1454cffe0_35 *v3;
     struct s_1454cffe0_32 *v4;
     uint128_t v7, v8, v9, v12, v13, v14, v15, v16, v17, v20, v22;
     struct s_1454cffe0_33 *v11;
     float v18, v19;
-    void *v21, *v44;
+    void *v21, *v45;
     struct s_145423410_2 *v31;
     struct s_145423410_2 *v42;
-    int32_t v47;
+    int32_t v48;
     uint64_t local_c0;
     uint128_t local_b8;
     uint128_t local_a8;
@@ -156,24 +156,25 @@ L_b13:
         return;
     }
     v43 = (uint64_t)v24 - 1;
-    v44 = (void *)a1 + 12;
-    v45 = 0;
+    v44 = (v43 < 63 ? v43 : 63) + 1;
+    v45 = (void *)a1 + 12;
+    v46 = 0;
     do {
-        if (*(uint64_u *)(v44 - 12) == 0) goto continue_1454d01d1;
-        if ((a2->f0x250_64 >> (v45 & 0x3f)) & 1) {
-            v46 = (uint64_t)a1 + v45 + 5400;
-            *(uint8_t *)v46 = *(uint8_t *)v46 + 1;
-            v47 = *(uint32_u *)v44;
-            if (v47 <= 2) {
-                a2->f0x299_8 = a2->f0x299_8 | (uint8_t)((uint32_t)1 << ((uint8_t)v47 & 0x1f));
+        if (*(uint64_u *)(v45 - 12) == 0) goto continue_1454d01d1;
+        if ((a2->f0x250_64 >> (v46 & 0x3f)) & 1) {
+            v47 = (uint64_t)a1 + v46 + 5400;
+            *(uint8_t *)v47 = *(uint8_t *)v47 + 1;
+            v48 = *(uint32_u *)v45;
+            if (v48 <= 2) {
+                a2->f0x299_8 = a2->f0x299_8 | (uint8_t)((uint32_t)1 << ((uint8_t)v48 & 0x1f));
             }
         }
-        *(uint8_t *)((void *)a1 + v45 + 5720) = v45;
-        *(uint32_u *)((void *)a1 + (v45 << 2) + 5464) = *(uint32_u *)v44;
+        *(uint8_t *)((void *)a1 + v46 + 5720) = v46;
+        *(uint32_u *)((void *)a1 + (v46 << 2) + 5464) = *(uint32_u *)v45;
     continue_1454d01d1:
-        v45 = v45 + 1;
-        v44 = v44 + 40;
-    } while ((v43 < 63 ? v43 : 63) + 1 != v45);
+        v46 = v46 + 1;
+        v45 = v45 + 40;
+    } while (v44 != v46);
     a1->f0x1698_64 = a1->f0x1698_64 | a2->f0x250_64;
     return;
 }

@@ -36,7 +36,7 @@ struct class_1466cdc10 { union { struct class_1466cdc10_vtbl *vt; uint64_t f0x0_
 int8_t vf2(struct s_1426f6c30_0 *a2); struct class_1466cdc10 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1466cdc10) == 1040, "");
+_Static_assert(sizeof(struct class_1466cdc10) == 1640, "");
 struct s_144a621d0_32 {
     uint8_t _pad_0x0[45604];
     uint32_t f0xb224_32;
@@ -74,7 +74,7 @@ int32_t sub_144a61b80(struct class_1466cd260 *a1);
 void sub_144a61f00(struct class_1466cd260 *a1);
 __regs_t sub_144a620b0(struct class_1466cd260 *a1);
 int32_t sub_144a621d0(struct s_144a621d0_0 *a1);
-void sub_144a62220(struct s_144a62220_0 *a1);
+uint64_t sub_144a62220(struct s_144a62220_0 *a1);
 void sub_144a623e0(void *a1, struct s_144a623e0_1 *a2);
 
 #ifdef __cplusplus

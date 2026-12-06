@@ -18,7 +18,7 @@ struct class_1463df360 *class_1463df360::ctor(struct class_1463e62a0 *a2)
     this->f0x10_64 = (uint64_t)a2;
     this->f0x18_32 = 256;
     this->f0x20_32 = v1;
-    this->vt = ((struct class_1463df360_vtbl *)((void *)&g_1463df360));
+    this->vt = (void *)&g_1463df360;
     if (*(uint32_u *)&g_148564640 == 0) {
         if (*(uint32_u *)&g_148564644 <= 1) {
             sub_145bbd4c0();
@@ -51,7 +51,7 @@ void sub_145bbd4c0(void)
         memcpy(v1, v3, (uint64_t)v2 << 3);
     }
     if (v3 != NULL) {
-        sub_144d9c130(((uint64_t)(v3)));
+        sub_144d9c130(v3);
     }
     *(ptr_u *)&g_148564648 = v1;
     *(uint32_u *)&g_148564640 = 2;

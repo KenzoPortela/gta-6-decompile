@@ -6,10 +6,10 @@
 
 struct class_146559680 *class_146559680::ctor()
 {
-    this->vt = ((struct class_146559680_vtbl *)((void *)&g_146559680));
-    sub_14086c960(((struct s_14086c960_0 *)(((char *)((void *)this)) + 8)));
+    this->vt = (void *)&g_146559680;
+    sub_14086c960((void *)this + 8);
     this->f0x50_32 = 0;
-    *(uint128_t *)(((char *)((void *)this)) + 96) = 0;
+    *(uint128_t *)((void *)this + 96) = 0;
     this->f0x70_32 = 3000;
     this->f0x74_64 = 0x3ecccccd40a00000;
     this->f0x80_64 = 0;

@@ -6,13 +6,14 @@
 #include "unsorted/140a97d80.h"
 #include "unsorted/14524f840.h"
 
-void sub_14524f790(struct s_14524f790_0 *a1)
+int32_t sub_14524f790(struct s_14524f790_0 *a1)
 {
     struct s_14524f790_32 *v1;
-    uint64_t v2, v8, v9, v10, v11;
+    uint64_t v2, v8, v9, v10;
     uint32_t v3, v4, v5;
     struct s_14524f9f0_1 *v6;
     struct s_14524f9f0_1 *v7;
+    int64_t v11;
     uint64_t local_20;
 
     v1 = (struct s_14524f790_32 *)a1->f0x0_64;
@@ -34,5 +35,5 @@ void sub_14524f790(struct s_14524f790_0 *a1)
     }
     v11 = sub_14524f840(v8 + 8, v5, v6, v7, v4, v3, 0);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v11;
-    return;
+    return v11;
 }

@@ -11,7 +11,7 @@
 #include "unsorted/14505b0d0.h"
 #include "unsorted/1452295f0.h"
 
-uint64_t sub_14497a630(struct s_14497a630_0 *a1, struct s_14497a630_1 *a2, uint32_t a3, uint32_t a4)
+void sub_14497a630(struct s_14497a630_0 *a1, struct s_14497a630_1 *a2, uint32_t a3, uint32_t a4)
 {
     uint64_t v1, v4;
     struct s_14497a630_33 *v2;
@@ -27,15 +27,14 @@ uint64_t sub_14497a630(struct s_14497a630_0 *a1, struct s_14497a630_1 *a2, uint3
     v4 = sub_1452295f0(a1->f0xbe6_16);
     if (a3 != 35) {
         if ((uint8_t)v4 != 0) {
-            v4 = sub_14437ea60(a2->f0x63a0_64, a4, a3);
-            if ((uint8_t)v4 != 0) {
+            if ((uint8_t)sub_14437ea60(a2->f0x63a0_64, a4, a3) != 0) {
                 sub_144377e90(a2->f0x20_64, local_50, a3);
                 v5 = *(ptr_u *)&local_50[8];
                 sub_14505efe0(local_50, local_60, (uint32_t)(VCALL(v5, 50)(v5, *(uint8_t *)&local_50[16])   - 1));
                 sub_14505efe0(local_50, local_70, 0);
-                v4 = sub_1448e25b0(a1, v1, v3, *(uint32_u *)&local_60[8], *(uint32_u *)&local_70[8]);
+                sub_1448e25b0(a1, v1, v3, *(uint32_u *)&local_60[8], *(uint32_u *)&local_70[8]);
             }
         }
     }
-    return v4;
+    return;
 }

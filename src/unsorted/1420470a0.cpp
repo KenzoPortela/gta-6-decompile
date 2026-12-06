@@ -15,7 +15,7 @@ int8_t class_1464f85d0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = __clobbered_rcx;
     } else {
-        v2 = ((uint64_t)(sub_145234970(v1, this->f0x14_8, this->f0x15_8))) == (uint64_t)v1;
+        v2 = sub_145234970(v1, this->f0x14_8, this->f0x15_8) == (uint64_t)v1;
     }
     return (v1 != NULL) & v2;
 }

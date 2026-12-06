@@ -44,8 +44,8 @@ struct s_14053a930_0;
 float sub_142553af0(uint32_t a1, uint32_t a2);
 void sub_142553b10(struct s_142553b10_0 *a1);
 void sub_142553b80(void *a1);
-uint128_t sub_142553bc0(struct s_142553bc0_0 *a1);
-int32_t sub_142553c00(struct s_142553c00_0 *a1);
+void sub_142553bc0(struct s_142553bc0_0 *a1);
+void sub_142553c00(struct s_142553c00_0 *a1);
 uint128_t sub_142553c10(struct s_142553c10_0 *a1, uint128_t a2);
 
 #ifdef __cplusplus

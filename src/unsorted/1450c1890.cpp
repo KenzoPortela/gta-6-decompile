@@ -10,13 +10,13 @@ struct class_1465f9120 *class_1465f9120::ctor_2()
     uint128_t v1, v2;
     v256_t v3;
 
-    this->vt = ((struct class_1465f9120_vtbl *)((void *)&g_1465f9120));
+    this->vt = (void *)&g_1465f9120;
     this->f0x20_64 = 0;
     this->f0x28_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    *(uint128_u *)((void *)this + 8) = 0;
     this->f0x7c_32 = 0x5fffffff;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v1,   &v2);
+        sub_1455db994(  &v1,   &v2);
     } else {
         v2 = 0;
         v1 = 0;
@@ -29,7 +29,7 @@ struct class_1465f9120 *class_1465f9120::ctor_2()
     this->f0xf8_16 = 0x6a00;
     this->f0xfa_8 = 0;
     this->f0xfb_8 = this->f0xfb_8 & 0xfc;
-    *(v256_u *)(((char *)((void *)this)) + 180) = v_eq32x8(v3, v3);
+    *(v256_u *)((void *)this + 180) = v_eq32x8(v3, v3);
     this->f0x54_64 = 0xffffffff00000000;
     this->f0xb2_16 = 0;
     this->f0xfe_8 = this->f0xfe_8 & 0xf0;

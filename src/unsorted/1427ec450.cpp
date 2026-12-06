@@ -8,7 +8,7 @@ struct class_1462f3ed0 *class_1462f3ed0::vf0(uint32_t a2)
 {
     sub_1427ec310(this);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 176);
     }
     return this;
 }

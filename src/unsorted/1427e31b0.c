@@ -1,8 +1,9 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1427e31b0.h"
+#include "unsorted/140057650.h"
 
-void class_1462eeec0__vf24(void)
+struct class_14659e650 *class_1462eeec0__vf24(void)
 {
-    return;
+    return *(ptr_u *)&g_146918430;
 }

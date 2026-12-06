@@ -58,7 +58,7 @@ struct class_1466264d0;
 #define s_14199c560_0 class_1466264d0
 struct class_1466264d0;
 
-double sub_14199c210(struct s_14199c210_0 *a1, struct s_14199c210_1 *a2);
+void sub_14199c210(struct s_14199c210_0 *a1, struct s_14199c210_1 *a2);
 double sub_14199c360(struct s_14199c3a0_0 *a1);
 void sub_14199c3a0(struct s_14199c3a0_0 *a1);
 uint128_t sub_14199c400(struct s_14199c400_0 *a1);

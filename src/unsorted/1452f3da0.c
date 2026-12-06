@@ -2,12 +2,11 @@
 #include "imports.h"
 #include "unsorted/1452f3da0.h"
 
-float sub_1452f3da0(struct s_1452f3da0_0 *a1, void *a2, void *a3, void *a4)
+void sub_1452f3da0(struct s_1452f3da0_0 *a1, void *a2, void *a3, void *a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38;
-    float v39;
-    uint32_t v40;
+    float v39, v40;
 
     v1 = v_shuffle32x4(0, *(uint128_u *)((void *)a1 + 80), 4, 5, 6, 3);
     v2 = v_fmul32x4(v1, u128(0x3f22f9833f22f983, 0x3f22f9833f22f983));
@@ -55,10 +54,10 @@ float sub_1452f3da0(struct s_1452f3da0_0 *a1, void *a2, void *a3, void *a4)
     *(uint128_t *)(a3 + 32) = v29;
     v39 = a1->f0x40_f32;
     if (a1->f0x0_8 != 1) {
-        v40 = as_u32(v39 * v39 * 4.1887903f * v39);
+        v40 = v39 * v39 * 4.1887903f * v39;
     } else {
-        v40 = as_u32(v39 * 8.0f * a1->f0x44_f32 * a1->f0x48_f32);
+        v40 = v39 * 8.0f * a1->f0x44_f32 * a1->f0x48_f32;
     }
-    *(uint32_u *)a4 = ~v40;
-    return as_f32(v40);
+    *(uint32_u *)a4 = ~as_u32(v40);
+    return;
 }

@@ -4,12 +4,13 @@
 #include "unsorted/1400065c0.h"
 #include "unsorted/140007de0.h"
 #include "unsorted/14001cc30.h"
+#include "unsorted/140adf130.h"
 #include "unsorted/140b57090.h"
 #include "unsorted/140d078b0.h"
 #include "unsorted/1412c7770.h"
 #include "unsorted/144d0abc0.h"
 
-void sub_144d09c50(uint64_t a1, struct s_144d09c50_1 *a2, struct s_144d09c50_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6)
+uint64_t sub_144d09c50(uint64_t a1, struct s_144d09c50_1 *a2, struct s_144d09c50_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
     struct s_144d09c50_32 *v1;
     void *v2;
@@ -17,8 +18,9 @@ void sub_144d09c50(uint64_t a1, struct s_144d09c50_1 *a2, struct s_144d09c50_2 *
     struct s_144d09c50_35 *v4, *v7;
     uint8_t v5;
     uint64_t v6;
-    uint32_t v8, v10;
-    struct s_144d09c50_37 *v9;
+    uint32_t v8, v11;
+    struct s_144d09c50_36 *v9;
+    struct s_144d09c50_37 *v10;
     uint64_t local_30;
     uint64_t local_28;
     uint64_t local_20;
@@ -48,15 +50,16 @@ void sub_144d09c50(uint64_t a1, struct s_144d09c50_1 *a2, struct s_144d09c50_2 *
         sub_140d0a190(v7, a2);
         a2 = (struct s_144d09c50_1 *)__clobbered_rdx;
     }
-    if (*(uint8_t *)(local_30 + 184) == 0) {
-        sub_1412c7770(local_28, &local_20);
+    v9 = (struct s_144d09c50_36 *)local_30;
+    if (v9->f0xb8_8 == 0) {
+        v9 = (struct s_144d09c50_36 *)sub_1412c7770(local_28, &local_20);
         a2 = (struct s_144d09c50_1 *)__clobbered_rdx;
     }
-    v9 = (struct s_144d09c50_37 *)local_20;
-    v10 = v9->f0x18_32;
-    v9->f0x18_32 = v10 - 1;
-    if (v10 == 1) {
-        sub_140d0a190(v9, a2); return;
+    v10 = (struct s_144d09c50_37 *)local_20;
+    v11 = v10->f0x18_32;
+    v10->f0x18_32 = v11 - 1;
+    if (v11 == 1) {
+        return sub_140d0a190(v10, a2);
     }
-    return;
+    return (uint64_t)v9;
 }

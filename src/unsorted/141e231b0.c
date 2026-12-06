@@ -7,9 +7,10 @@
 void sub_141e231b0(struct s_141e231b0_0 *a1, struct s_141e231b0_1 *a2)
 {
     uint32_t v1, v6, v7, v8, v9, v11, v14, v15, v17;
-    void *v2, *v4, *v12, *v13, *v16, *v18;
+    void *v2, *v4, *v12, *v13, *v16, *v19;
     uint64_t v3, v10;
     struct s_141e231b0_32 *v5;
+    bool v18;
 
     if (a1->f0x28_8 != 0) {
         return;
@@ -102,12 +103,13 @@ void sub_141e231b0(struct s_141e231b0_0 *a1, struct s_141e231b0_1 *a2)
             v11 = v3 + 1;
             for (;;) {
                 v3 = (uint32_t)v3 + 1;
+                v18 = v11 == v8;
                 if (v11 >= v8) {
-                    if (v11 == v8) goto L_141e233b8;
+                    if (v18) goto L_141e233b8;
                 } else {
-                    v18 = v2 + (uint64_t)v11 * 24;
-                    if (*(uint32_u *)v18 != 0 || *(uint32_u *)(v18 + 4) != 0 || *(uint32_u *)(v18 + 8) != 0) goto L_b58;
-                    if (*(uint32_u *)(v18 + 12) != 0) goto continue_b29;
+                    v19 = v2 + (uint64_t)v11 * 24;
+                    if (*(uint32_u *)v19 != 0 || *(uint32_u *)(v19 + 4) != 0 || *(uint32_u *)(v19 + 8) != 0) goto L_b58;
+                    if (*(uint32_u *)(v19 + 12) != 0) goto continue_b29;
                 }
                 v11 = v11 + 1;
             }

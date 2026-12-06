@@ -5,7 +5,7 @@
 #include "unsorted/1428a0300.h"
 #include "unsorted/1458366e0.h"
 
-void class_1462fa8d0::vf2(uint64_t a2)
+uint64_t class_1462fa8d0::vf2(uint64_t a2)
 {
     if ((uint32_t)a2 == 8) {
         sub_141cd6a20(this);
@@ -13,16 +13,18 @@ void class_1462fa8d0::vf2(uint64_t a2)
         this->f0x18_32 = 0;
         a2 = 8;
     }
-    ((struct class_1462fa870 *)((struct class_1462fa870 *)this))->vf2(a2); return;
+    return ((struct class_1462fa870 *)((struct class_1462fa870 *)this))->vf2(a2);
 }
 
-void class_1462fa870::vf2(uint32_t a2)
+uint64_t class_1462fa870::vf2(uint32_t a2)
 {
-    void *v1;
+    uint64_t v1;
+    void *v2;
 
-    if (this->vt->vf5__purecall(this)   == 0) {
-        return;
+    v1 = this->vt->vf5__purecall(this);
+    if (v1 == 0) {
+        return v1;
     }
-    v1 = (void *)this->vt->vf5__purecall(this);
-    VCALL(v1, 1)(v1, a2); return;
+    v2 = (void *)this->vt->vf5__purecall(this);
+    return VCALL(v2, 1)(v2, a2);
 }

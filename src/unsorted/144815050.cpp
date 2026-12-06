@@ -11,87 +11,89 @@
 
 struct class_14667fa28 *class_14667fa28::deleting_dtor(uint32_t a2)
 {
-    uint16_t v1, v12;
-    void *v2, *v4, *v13, *v15;
-    uint64_t v3, v7, v11, v14;
-    struct s_144815050_32 *v5;
-    uint32_t v6, v8;
-    struct s_144815050_33 *v9, *v10;
-    struct s_144815050_34 *v16;
+    uint16_t v1, v13;
+    void *v2, *v5, *v14, *v17;
+    uint64_t v3, v4, v8, v12, v15, v16;
+    struct s_144815050_32 *v6;
+    uint32_t v7, v9;
+    struct s_144815050_33 *v10, *v11;
+    struct s_144815050_34 *v18;
 
-    this->vt = ((struct class_14667fa28_vtbl *)((void *)&g_14667fa28));
+    this->vt = (void *)&g_14667fa28;
     this->vf1();
     v1 = this->f0x7a_16;
     v2 = (void *)this->f0x70_64;
     if (v1 != 0) {
-        v3 = 0;
+        v3 = (uint32_t)v1 << 4;
+        v4 = 0;
         for (;;) {
-            v4 = ((char *)(v2)) + v3;
-            v5 = ((struct s_14023db00_34 *)(*(ptr_u *)v4));
-            if (v5 != NULL && (v5->f0x6c_8 & 4) == 0) {
-                if (*(uint8_t *)(((char *)(v4)) + 12) != 1) {
+            v5 = v2 + v4;
+            v6 = *(ptr_u *)v5;
+            if (v6 != NULL && (v6->f0x6c_8 & 4) == 0) {
+                if (*(uint8_t *)(v5 + 12) != 1) {
                     __trap("bp");
                 }
-                VCALL(v5, 0)(v5, 1);
-                *(uint64_u *)v4 = 0;
+                VCALL(v6, 0)(v6, 1);
+                *(uint64_u *)v5 = 0;
             }
-            v3 = v3 + 16;
-            if ((uint32_t)v1 << 4 == v3) break;
+            v4 = v4 + 16;
+            if (v3 == v4) break;
         }
     }
     if (v2 != NULL) {
-        sub_144d9c130(((uint64_t)(v2)));
+        sub_144d9c130(v2);
     }
     this->f0x70_64 = 0;
     this->f0x78_32 = 0;
-    v6 = this->f0x88_32;
-    if (v6 != 0) {
-        v7 = 0;
-        v8 = v6;
+    v7 = this->f0x88_32;
+    if (v7 != 0) {
+        v8 = 0;
+        v9 = v7;
         do {
-            v9 = ((struct s_144815050_33 *)(*(ptr_u *)(this->f0x80_64 + (v7 << 3))));
-            if (v9 == NULL) goto continue_b16;
+            v10 = *(ptr_u *)(this->f0x80_64 + (v8 << 3));
+            if (v10 == NULL) goto continue_b16;
             do {
-                v10 = (struct s_144815050_33 *)v9->f0x8_64;
-                sub_144d9c130(((uint64_t)(v9)));
-                v9 = v10;
-            } while (v9 != NULL);
-            v8 = this->f0x88_32;
+                v11 = (struct s_144815050_33 *)v10->f0x8_64;
+                sub_144d9c130(v10, 16);
+                v10 = v11;
+            } while (v10 != NULL);
+            v9 = this->f0x88_32;
         continue_b16:
-            v7 = v7 + 1;
-        } while (v7 < v8);
+            v8 = v8 + 1;
+        } while (v8 < v9);
     }
-    v11 = this->f0x80_64;
-    if (v11 != 0) {
-        sub_144d9c130(v11);
+    v12 = this->f0x80_64;
+    if (v12 != 0) {
+        sub_144d9c130(v12);
     }
     this->f0x80_64 = 0;
     this->f0x90_32 = 0;
     this->f0x88_32 = 0;
-    v12 = this->f0x7a_16;
-    if (v12 != 0) {
-        v13 = (void *)this->f0x70_64;
-        v14 = 0;
+    v13 = this->f0x7a_16;
+    if (v13 != 0) {
+        v14 = (void *)this->f0x70_64;
+        v15 = (uint32_t)v13 << 4;
+        v16 = 0;
         for (;;) {
-            v15 = ((char *)(v13)) + v14;
-            v16 = ((struct s_14023db00_34 *)(*(ptr_u *)v15));
-            if (v16 != NULL && (v16->f0x6c_8 & 4) == 0) {
-                if (*(uint8_t *)(((char *)(v15)) + 12) != 1) {
+            v17 = v14 + v16;
+            v18 = *(ptr_u *)v17;
+            if (v18 != NULL && (v18->f0x6c_8 & 4) == 0) {
+                if (*(uint8_t *)(v17 + 12) != 1) {
                     __trap("bp");
                 }
-                VCALL(v16, 0)(v16, 1);
-                *(uint64_u *)v15 = 0;
+                VCALL(v18, 0)(v18, 1);
+                *(uint64_u *)v17 = 0;
             }
-            v14 = v14 + 16;
-            if ((uint32_t)v12 << 4 == v14) break;
+            v16 = v16 + 16;
+            if (v15 == v16) break;
         }
-        if (v13 != NULL) {
-            sub_144d9c130(((uint64_t)(v13)));
+        if (v14 != NULL) {
+            sub_144d9c130(v14);
         }
     }
     ((struct class_14667fa38 *)((struct class_14667fa38 *)this))->dtor();
     if (a2 != 0) {
-        sub_1400bc0e0(((uint64_t)(this)));
+        sub_1400bc0e0(this);
     }
     return this;
 }

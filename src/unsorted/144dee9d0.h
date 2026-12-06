@@ -103,7 +103,7 @@ void sub_144dee9d0(struct s_144dee9d0_0 *a1, struct s_144dee9d0_1 *a2, float a3)
 int8_t sub_144def740(uint32_t a1, uint32_t a2);
 float sub_144def750(struct s_144def750_0 *a1, void *a2, uint32_t a3, float a4);
 uint64_t sub_144def830(void *a1);
-uint64_t sub_144def8b0(struct s_144def8b0_0 *a1, void *a2, void *a3, uint32_t a4);
+void sub_144def8b0(struct s_144def8b0_0 *a1, void *a2, void *a3, uint32_t a4);
 
 #ifdef __cplusplus
 }

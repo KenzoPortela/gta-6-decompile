@@ -40,7 +40,7 @@ int32_t sub_1431619e0(struct class_1463cdd30 *a1, uint32_t a2, uint32_t a3, void
         sub_144eda530(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);
         return v2;
     }
-    if ((uint8_t)VCALL(v3, 19)(v3)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 19))(v3)   == 0) {
         v2 = 0;
         sub_144eda530(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);
         return v2;

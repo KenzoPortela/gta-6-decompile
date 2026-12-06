@@ -61,7 +61,10 @@ int32_t sub_1434f5a00(struct class_146416460 *a1, struct s_1434f5a00_1 *a2)
         return 1;
     }
     v7 = (struct s_1434f5a00_34 *)a1->f0x20_64;
-    if (((v7 == NULL) | (a1->f0x68_32 == 0)) != 0 || (v7->f0xd0_32 & 0x7ff) != 199) {
+    if (((v7 == NULL) | (a1->f0x68_32 == 0)) != 0) {
+        return 0;
+    }
+    if ((v7->f0xd0_32 & 0x7ff) != 199) {
         return 0;
     }
     v8 = (struct s_1434f5a00_35 *)sub_141a2c9d0(a1);

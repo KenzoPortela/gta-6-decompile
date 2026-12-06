@@ -151,9 +151,10 @@ int32_t sub_141d5e710(struct s_141d5e710_0 *a1, struct s_141d5e710_1 *a2, uint32
                 v5 = v3 != NULL;
             } else {
                 v14 = (struct s_141d5e710_38 *)v3->f0x18_64;
+                v2 = (r15 & 0xffffffffffffff00) | 1;
                 if (v14 != NULL) {
                     if (v3->f0x10_32 == 0xfaf4310) {
-                        if ((uint8_t)VCALL(v14, 0)(v14, 0xd4084271)   != 0) {
+                        if (((uint8_t (*)(FD_ANYARGS))VCALL(v14, 0))(v14, 0xd4084271)   != 0) {
                             v15 = a1->f0x110_32;
                             v16 = v14->f0x10_16;
                             local_358 = *(uint128_t *)((void *)a1 + 256);
@@ -162,7 +163,6 @@ int32_t sub_141d5e710(struct s_141d5e710_0 *a1, struct s_141d5e710_1 *a2, uint32
                         }
                     }
                 }
-                v2 = (r15 & 0xffffffffffffff00) | 1;
                 v5 = 0;
             }
             break;

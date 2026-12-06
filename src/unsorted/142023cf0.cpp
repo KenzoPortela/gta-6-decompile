@@ -14,7 +14,7 @@ int32_t class_146405110::vf35()
     if (v1 == NULL) {
         v2 = 3;
     } else {
-        v2 = (uint32_t)*(uint8_t *)(((char *)(sub_1406b8d70(v1))) + 52) + 1;
+        v2 = (uint32_t)*(uint8_t *)(sub_1406b8d70(v1) + 52) + 1;
     }
     return v2;
 }

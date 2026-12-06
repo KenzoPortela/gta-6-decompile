@@ -12,12 +12,15 @@
 #include "unsorted/145122bd0.h"
 #include "unsorted/145326580.h"
 
-void class_1461d7240::vf2()
+uint64_t class_1461d7240::vf2()
 {
-    if (__builtin_expect(!!((uint8_t)sub_14079f960(this) != 0), 0)) {
-        sub_140194900(this); return;
+    uint64_t v1;
+
+    v1 = sub_14079f960(this);
+    if ((uint8_t)v1 != 0) {
+        return sub_140194900(this);
     }
-    return;
+    return v1;
 }
 
 int32_t sub_14079f960(struct s_14079f960_0 *a1)
@@ -87,7 +90,7 @@ void sub_14079fa70(struct s_14079fa70_0 *a1, void *a2)
     uint128_t local_48;
     uint128_t local_38;
 
-    if (__builtin_expect(!!(!(a1->f0x6c_f32 > 0.0f)), 0)) {
+    if (!(a1->f0x6c_f32 > 0.0f)) {
         v1 = 0;
     } else {
         sub_144ec37c0(&local_38);

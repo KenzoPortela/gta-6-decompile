@@ -10,9 +10,7 @@ extern "C" {
 
 struct s_141ffa450_0;
 
-extern const uint8_t g_14675536c[];
-
-uint64_t sub_141ffa540(struct s_141ffa540_0 *a1, void *a2);
+void sub_141ffa540(struct s_141ffa540_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

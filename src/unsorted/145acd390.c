@@ -5,6 +5,7 @@
 #include "unsorted/140003340.h"
 #include "unsorted/140007f90.h"
 #include "unsorted/140014c20.h"
+#include "unsorted/14001cc30.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/1400ff260.h"
 #include "unsorted/14012d480.h"
@@ -232,7 +233,7 @@ int32_t sub_145acd900(uint32_t a1, uint128_t a2, uint128_t a3, float a4, uint8_t
         v3 = (struct s_145acd900_32 *)sub_145033e90(v1);
         v4 = v3->f0x10_32;
         local_b8 = *(uint128_t *)v3;
-        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_b8, v4, 1,   &v5);
+        sub_144edcc50(&local_b8, v4, 1,   &v5);
         v6 = as_f32((uint32_t)a2) - as_f32((uint32_t)v5);
         v7 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v6), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
         v8 = fmodf(v7 + v6, 6.2831855f);
@@ -246,7 +247,7 @@ int32_t sub_145acd900(uint32_t a1, uint128_t a2, uint128_t a3, float a4, uint8_t
     v12 = v11->f0x10_32;
     v13 = (rdi & 0xffffffffffffff00) | 1;
     local_c8 = *(uint128_t *)v11;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_c8, v12, 1,   &v14);
+    sub_144edcc50(&local_c8, v12, 1,   &v14);
     v15 = v_shuffle32x4(a2, a3, 0, 4, 2, 3);
     v16 = (uint32_t)v14;
     v17 = v_fsub32x4(v15, v_shuffle32x4(v16, v16, 0, 0, 0, 0));

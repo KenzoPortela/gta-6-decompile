@@ -27,14 +27,6 @@ struct s_140b97d60_38 {
     uint64_t f0x3b30_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140b97d60_38) == 15160, "");
-struct s_140b97d60_41 {
-    uint8_t _pad_0x0[80];
-    uint64_t f0x50_64;
-    uint64_t f0x58_64;
-    uint8_t _pad_0x60[48];
-    uint8_t f0x90_8;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_140b97d60_41) == 145, "");
 
 struct class_1466984a0;
 struct s_140b97d60_1;

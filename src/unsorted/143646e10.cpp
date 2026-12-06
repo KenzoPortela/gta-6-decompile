@@ -35,20 +35,20 @@ int32_t class_146483bd0::vf4(struct s_14002dec0_36 *a2)
     if (v2 == NULL) {
         return v3;
     }
-    if ((uint8_t)VCALL(v2, 0)(v2, 0xa2e57123)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0xa2e57123)   == 0) {
         return v3;
     }
-    if ((uint8_t)sub_143646f20(v2, ((struct s_143646f20_1 *)(((char *)((void *)this)) + 16)), ((struct s_1400704c0_1 *)(a2))) == 0) {
+    if ((uint8_t)sub_143646f20(v2, (void *)this + 16, a2) == 0) {
         return 0;
     }
-    if ((uint8_t)VCALL(v2, 0)(v2, 0x64156488)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0x64156488)   == 0) {
         return v3;
     }
     v4 = (struct s_143646e10_34 *)v2->f0xe0_64;
     if (v4 == NULL) {
         return v3;
     }
-    if ((uint8_t)VCALL(v4, 0)(v4, 0xa2e57123)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0xa2e57123)   == 0) {
         return v3;
     }
     v5 = this->f0x30_16;
@@ -69,7 +69,7 @@ int32_t class_146483bd0::vf4(struct s_14002dec0_36 *a2)
     if (v9 == (uint64_t)v6 + (uint64_t)v5 * 24 || *(uint32_u *)v9 != v7) {
         return v3;
     }
-    if ((uint8_t)sub_143646f20(v4, ((struct s_143646f20_1 *)(v9 + 8)), ((struct s_1400704c0_1 *)(a2))) != 0) {
+    if ((uint8_t)sub_143646f20(v4, v9 + 8, a2) != 0) {
         return v3;
     }
     return 0;
@@ -88,13 +88,13 @@ int32_t sub_143646f20(struct s_143646f20_0 *a1, struct s_143646f20_1 *a2, struct
     if (v1 == 0) {
         return v2;
     }
-    v3 = (struct s_143646f20_32 *)sub_143634cc0(((struct s_1400095e0_32 *)(sub_1401bcff0(a1))), v1);
+    v3 = (struct s_143646f20_32 *)sub_143634cc0(sub_1401bcff0(a1), v1);
     if (v3 == NULL || (int32_t)v3->f0x48_32 > -1) {
         return v2;
     }
     if (a2->f0x4_32 != 0) {
         v4 = (struct s_143646f20_33 *)VCALL(a1, 32)(a1);
-        if ((uint8_t)sub_1400be6b0(((struct s_1400199d0_0 *)(v4->f0x50_64)), a2->f0x4_32) != 0) {
+        if ((uint8_t)sub_1400be6b0(v4->f0x50_64, a2->f0x4_32) != 0) {
             v5 = (struct class_146600350 *)a2->f0x8_64;
             if (v5 == NULL) {
                 return v2;

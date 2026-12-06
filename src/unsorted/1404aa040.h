@@ -12,8 +12,8 @@ extern "C" {
 #define s_1404aa040_38 s_140003a10_33
 #define s_1404aa040_39 s_140003a10_33
 #define s_1404aa040_41 s_1404a9b80_34
-#define s_1404aa040_42 s_1404a9b80_42
-#define s_1404aa040_43 s_1404a9b80_42
+#define s_1404aa040_42 s_14013a8c0_35
+#define s_1404aa040_43 s_14013a8c0_35
 #define s_1404aa040_44 s_140003a10_33
 #define s_1404aa040_45 s_140003a10_33
 #define s_1404aa040_46 s_140003a10_33
@@ -60,7 +60,7 @@ _Static_assert(sizeof(struct class_1466d18e0_vtbl) == 160, "");
     };
 struct class_1466d18e0 { union { struct class_1466d18e0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466d18e0 
 #ifdef __cplusplus
-struct class_1466d18e0 * ctor(void *a2); struct class_1466d18e0 * ctor_2(); struct class_1466d18e0 * deleting_dtor(uint32_t a2); void vf18(); void vf8();
+int32_t vf8(); struct class_1466d18e0 * ctor(void *a2); struct class_1466d18e0 * ctor_2(); struct class_1466d18e0 * deleting_dtor(uint32_t a2); void vf18();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466d18e0) == 136, "");

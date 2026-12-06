@@ -91,12 +91,12 @@ void sub_141893750(struct s_141893750_0 *a1, struct s_143029d00_2 *a2)
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3, v14, v19;
-    float v4, v10, v11, v12;
-    struct s_141893750_32 *v5, *v6;
-    uint128_t v7, v8, v9;
-    uint32_t v13, v15, v17, v18;
-    struct s_141893750_33 *v16;
+    uint64_t v3, v4, v15, v20;
+    float v5, v11, v12, v13;
+    struct s_141893750_32 *v6, *v7;
+    uint128_t v8, v9, v10;
+    uint32_t v14, v16, v18, v19;
+    struct s_141893750_33 *v17;
     uint64_t local_128;
     uint32_t local_11c;
     uint128_t local_118;
@@ -109,45 +109,46 @@ void sub_141893750(struct s_141893750_0 *a1, struct s_143029d00_2 *a2)
         return;
     }
     v2 = (void *)a1->f0x40_64;
+    v3 = (uint32_t)v1 << 3;
     local_128 = (uint64_t)a1;
-    v3 = 0;
-    v4 = -1.0f;
-    v5 = NULL;
+    v4 = 0;
+    v5 = -1.0f;
+    v6 = NULL;
     do {
-        v6 = *(ptr_u *)(v2 + v3);
+        v7 = *(ptr_u *)(v2 + v4);
         local_118 = *(uint128_t *)((void *)a2 + 112);
         sub_144dc3790(&local_118, local_f8);
-        VCALL(v6, 15)(v6, &local_108);
-        v7 = v_fsub32x4(*(uint128_t *)local_f8, local_108);
-        v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);
-        v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
-        v10 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7)));
-        v11 = as_f32(rsqrtss(as_u32(v10)));
-        v12 = as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v10) & as_u32(f32_fma(f32_fma(-0.5f, v11 * v11 * v10, 0.5f), v11, v11) * v10));
-        if (v12 > 5.0f) goto continue_b7;
-        if (v4 >= 0.0f && v12 > v4) goto continue_b7;
-        v13 = (uint32_t)sub_141fddbe0(v6);
-        v5 = v13 != 0 ? v6 : v5;
-        if (v13 != 0) {
-            v4 = v12;
+        VCALL(v7, 15)(v7, &local_108);
+        v8 = v_fsub32x4(*(uint128_t *)local_f8, local_108);
+        v9 = v_shuffle32x4(v_fmul32x4(v8, v8), 0, 0, 1, 2, 7);
+        v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
+        v11 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)));
+        v12 = as_f32(rsqrtss(as_u32(v11)));
+        v13 = as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v11) & as_u32(f32_fma(f32_fma(-0.5f, v12 * v12 * v11, 0.5f), v12, v12) * v11));
+        if (v13 > 5.0f) goto continue_b7;
+        if (v5 >= 0.0f && v13 > v5) goto continue_b7;
+        v14 = (uint32_t)sub_141fddbe0(v7);
+        v6 = v14 != 0 ? v7 : v6;
+        if (v14 != 0) {
+            v5 = v13;
         }
     continue_b7:
-        v3 = v3 + 8;
-    } while ((uint32_t)v1 << 3 != v3);
-    v14 = local_128;
-    if (v5 != NULL) {
-        sub_143029d00(&local_11c, v5->f0x18_64, a2);
-        v15 = local_11c;
-        if (v15 != 0) {
-            v16 = *(ptr_u *)&g_14abb6918;
-            v17 = (uint32_t)(((uint64_t)a2 - v16->f0x0_64) / v16->f0x8_32) & 0x1ffff;
-            v18 = (*(uint32_u *)(v16->f0x28_64 + ((uint64_t)v17 << 2)) & 0xfffe0000) | v17;
-            v19 = sub_1404a56a0(v15);
-            *(uint64_u *)local_d8 = v14;
-            *(uint32_u *)&local_d8[8] = v18;
+        v4 = v4 + 8;
+    } while (v3 != v4);
+    v15 = local_128;
+    if (v6 != NULL) {
+        sub_143029d00(&local_11c, v6->f0x18_64, a2);
+        v16 = local_11c;
+        if (v16 != 0) {
+            v17 = *(ptr_u *)&g_14abb6918;
+            v18 = (uint32_t)(((uint64_t)a2 - v17->f0x0_64) / v17->f0x8_32) & 0x1ffff;
+            v19 = (*(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2)) & 0xfffe0000) | v18;
+            v20 = sub_1404a56a0(v16);
+            *(uint64_u *)local_d8 = v15;
+            *(uint32_u *)&local_d8[8] = v19;
             *(ptr_u *)local_f8 = local_d8;
             *(ptr_u *)&local_f8[8] = (void *)sub_142dfcee0;
-            *(uint16_u *)&local_d8[12] = v19;
+            *(uint16_u *)&local_d8[12] = v20;
             *(ptr_u *)&local_f8[16] = (void *)sub_1408d04c0;
             *(ptr_u *)&local_f8[24] = (void *)sub_140004380;
             sub_1402e5b80(4, local_f8);

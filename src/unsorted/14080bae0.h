@@ -62,7 +62,7 @@ _Static_assert(sizeof(struct class_1463a0030_vtbl) == 232, "");
     };
 struct class_14639f400 { union { struct class_14639f400_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14639f400 
 #ifdef __cplusplus
-int8_t vf15(uint32_t a2); int8_t vf27(); struct class_14639f400 * ctor_2(struct class_14639f3e0 *a2); uint64_t vf24(); uint64_t vf4(uint8_t a2); void ctor(); void sub_14080bbe0(); void sub_1418abf00(uint64_t a2); void vf1(); void vf26(struct s_140031a00_38 *a2); void vf28(); void vf3(struct s_140003340_34 *a2); void vf5(); void vf7(void *a2); void vf8();
+int8_t vf15(uint32_t a2); int8_t vf27(); struct class_14639f400 * ctor_2(struct class_14639f3e0 *a2); uint64_t sub_1418abf00(uint64_t a2); uint64_t vf24(); uint64_t vf26(struct s_140031a00_38 *a2); uint64_t vf28(); uint64_t vf4(uint8_t a2); uint64_t vf5(); uint64_t vf8(); void ctor(); void sub_14080bbe0(); void vf1(); void vf3(struct s_140003340_34 *a2); void vf7(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14639f400) == 44, "");
@@ -82,7 +82,7 @@ _Static_assert(sizeof(struct class_14639f400) == 44, "");
     };
 struct class_1463a0030 { union { struct class_1463a0030_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463a0030 
 #ifdef __cplusplus
-float vf13(); int32_t vf21(); struct class_1463a0030 * ctor(struct class_14639f3e0 *a2); struct class_1463a0030 * deleting_dtor(uint32_t a2); struct class_1463a7e00 * vf6(); uint64_t vf25(uint32_t a2); void dtor(); void vf1(); void vf18(void *a2, void *a3, void *a4); void vf19(struct s_140007b80_0 *a2); void vf2(uint32_t a2); void vf28(); void vf3(struct s_140003c30_33 *a2); void vf5(struct s_1400095e0_32 *a2);
+float vf13(); int32_t vf18(void *a2, void *a3, void *a4); int32_t vf21(); struct class_1463a0030 * ctor(struct class_14639f3e0 *a2); struct class_1463a0030 * deleting_dtor(uint32_t a2); struct class_1463a7e00 * vf6(); uint64_t vf2(uint32_t a2); uint64_t vf25(uint32_t a2); uint64_t vf28(); uint64_t vf5(struct s_1400095e0_32 *a2); void dtor(); void vf1(); void vf19(struct s_140007b80_0 *a2); void vf3(struct s_140003c30_33 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463a0030) == 64, "");

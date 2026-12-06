@@ -44,6 +44,8 @@ void sub_145895c70(struct class_146333ee0 *a1, struct s_145895d00_1 *a2)
 void sub_145895d00(struct s_145895d00_0 *a1, struct s_145895d00_1 *a2)
 {
     uint32_t v1;
+    void *v2;
+    uint64_t v3;
 
     a1->f0x0_64 = a2->f0x0_64;
     a1->f0x8_32 = a2->f0x8_32;
@@ -53,10 +55,12 @@ void sub_145895d00(struct s_145895d00_0 *a1, struct s_145895d00_1 *a2)
         a1->f0x18_32 = 0;
         v1 = a2->f0x18_32;
         if (v1 != 0) {
+            v2 = (void *)a2 + 28;
+            v3 = (uint64_t)v1 << 2;
             if (a1->f0x14_32 < v1) {
                 a1->f0x14_32 = v1;
             }
-            memcpy((void *)a1 + 28, (void *)a2 + 28, (uint64_t)v1 << 2);
+            memcpy((void *)a1 + 28, v2, v3);
             a1->f0x18_32 = v1;
         }
     }

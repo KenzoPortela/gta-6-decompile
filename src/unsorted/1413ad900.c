@@ -53,7 +53,7 @@ L_b14:
     v8 = 0;
 L_b15:
     v9 = *(ptr_u *)&g_14a9b33c0;
-    if ((uint8_t)v9->vt->vf13(v9, v8, 0xf534a97e)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))v9->vt->vf13)(v9, v8, 0xf534a97e)   != 0) {
         v10 = sub_1413adb00(v1);
         return (v10 & 0xffffffffffffff00) | ((uint8_t)v10 ^ 1);
     }

@@ -38,7 +38,7 @@ int32_t sub_14151f7c0(struct s_14151f7c0_0 *a1, void *a2, uint32_t a3, void *a4,
         *(uint32_u *)local_f8 = 0x3f800000;
         *(uint32_u *)&local_f8[20] = 0x3f800000;
         *(uint32_u *)&local_f8[40] = 0x3f800000;
-        if ((uint8_t)VCALL(v5, 22)(v5)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5)   == 0) {
             v7 = (struct s_144ec0a70_0 *)VCALL(v3, 21)(v3);
         } else {
             v7 = (struct s_144ec0a70_0 *)v5->f0x1a0_64;

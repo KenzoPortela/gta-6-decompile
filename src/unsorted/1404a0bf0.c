@@ -4,8 +4,8 @@
 
 int8_t sub_1404a0bf0(uint32_t a1, void *a2, uint32_t a3)
 {
-    uint64_t v1;
-    bool v2;
+    uint64_t v1, v2;
+    bool v3;
 
     if (a3 == 0) {
         return 0;
@@ -13,15 +13,16 @@ int8_t sub_1404a0bf0(uint32_t a1, void *a2, uint32_t a3)
     if (a1 == 0) {
         return 0;
     }
-    v1 = 0;
+    v1 = (uint64_t)a1 * 56 - 56;
+    v2 = 0;
     for (;;) {
-        v2 = *(uint32_u *)(a2 + v1) == a3;
-        if (v2) break;
-        if ((uint64_t)a1 * 56 - 56 != v1) {
-            v1 = v1 + 56;
+        v3 = *(uint32_u *)(a2 + v2) == a3;
+        if (v3) break;
+        if (v1 != v2) {
+            v2 = v2 + 56;
         } else {
             break;
         }
     }
-    return v2;
+    return v3;
 }

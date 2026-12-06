@@ -44,7 +44,7 @@ uint64_t class_1465e5b10__vf8(struct class_1465e5b10 *self, void *a2, void *a3)
                 v8 = movemask32x4(v2);
                 return ((uint64_t)v8 & 0xffffffffffffff00) | (((~(uint8_t)v8 & 7) == 0) & v3 & v7);
             }
-            v7 = (uint32_t)VCALL(a2, 26)(a2)   != 3;
+            v7 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 26))(a2)   != 3;
             v8 = movemask32x4(v2);
             return ((uint64_t)v8 & 0xffffffffffffff00) | (((~(uint8_t)v8 & 7) == 0) & v3 & v7);
         }

@@ -2,13 +2,13 @@
 #include "imports.h"
 #include "unsorted/140be4000.h"
 
-void sub_140be4000(struct s_140be4000_0 *a1)
+int16_t sub_140be4000(struct s_140be4000_0 *a1)
 {
     uint64_t r8;
     struct s_140be4000_0 *v1;
     uint16_t v2, v13, v16, v18;
-    uint32_t v3, v5, v8, v15, v19, v20;
-    void *v4, *v7, *v14, *v17, *v21, *v27, *v28;
+    uint32_t v3, v5, v8, v14, v19, v20;
+    void *v4, *v7, *v15, *v17, *v21, *v27, *v28;
     uint64_t v6, v9, v10, v11, v22, v23, v24, v26;
     bool v12, v25;
 
@@ -26,9 +26,8 @@ void sub_140be4000(struct s_140be4000_0 *a1)
             v10 = a1->f0xb8_64;
             for (;;) {
                 *(uint16_u *)v7 = (uint16_t)(v10 >> 32);
-                v11 = a1->f0xb8_64;
+                v11 = atomic_cas64((uint64_t)&a1->f0xb8_64, v10, (uint32_t)(v10 + 1) | v9 | ((v10 & 0xffff000000000000) + 0x1000000000000));
                 v12 = v10 == v11;
-                a1->f0xb8_64 = v12 ? (uint32_t)(v10 + 1) | v9 | ((v10 & 0xffff000000000000) + 0x1000000000000) : v11;
                 if (v10 != v11) {
                     v10 = v12 ? v10 : v11;
                 } else {
@@ -36,41 +35,39 @@ void sub_140be4000(struct s_140be4000_0 *a1)
                 }
             }
         } else {
-            v13 = a1->f0xd0_16;
-            a1->f0xd0_16 = 0xffff;
+            v13 = atomic_xchg16((uint64_t)&a1->f0xd0_16, 0xffff);
+            v14 = ((uint64_t)v1 & 0xffffffffffff0000) | v13;
             if (v13 == 0xffff) {
-                return;
+                return v2;
             }
-            v14 = (void *)a1->f0xd8_64;
-            v15 = ((uint64_t)v1 & 0xffffffffffff0000) | v13;
+            v15 = (void *)a1->f0xd8_64;
             v16 = 0xffff;
             for (;;) {
-                v17 = v14 + ((uint64_t)(uint16_t)v15 << 1);
+                v17 = v15 + ((uint64_t)(uint16_t)v14 << 1);
                 v18 = *(uint16_u *)v17;
                 *(uint16_u *)v17 = v16;
                 if (v18 != 0xffff) {
-                    v16 = v15;
-                    v15 = v18;
+                    v16 = v14;
+                    v14 = v18;
                 } else {
                     break;
                 }
             }
-            a1->f0xd2_16 = v15;
+            a1->f0xd2_16 = v14;
             v19 = a1->f0xcc_32;
             v4 = (void *)a1->f0xc0_64;
             v6 = *(uint16_u *)v17;
-            v20 = (uint16_t)v15 * v19;
+            v20 = (uint16_t)v14 * v19;
             v21 = v4 + v20;
             v8 = *(uint32_u *)v21;
             v22 = (uint64_t)(uint16_t)(v20 / v19) << 32;
             v23 = a1->f0xb8_64;
             for (;;) {
                 *(uint16_u *)v21 = (uint16_t)(v23 >> 32);
-                v24 = a1->f0xb8_64;
+                v24 = atomic_cas64((uint64_t)&a1->f0xb8_64, v23, (uint32_t)(v23 + 1) | v22 | ((v23 & 0xffff000000000000) + 0x1000000000000));
                 v25 = v23 == v24;
-                a1->f0xb8_64 = v25 ? (uint32_t)(v23 + 1) | v22 | ((v23 & 0xffff000000000000) + 0x1000000000000) : v24;
-                if (v25) break;
                 v23 = v25 ? v23 : v24;
+                if (v25) break;
             }
         }
         a1->f0xd2_16 = v6;

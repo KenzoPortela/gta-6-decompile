@@ -151,7 +151,7 @@ struct s_1400155c0_1;
 void sub_1452b43a0(void);
 void sub_1452b48b0(struct s_1452b48b0_0 *a1, uint64_t a2);
 int32_t sub_1452b4ff0(void *a1, struct s_1452b4ff0_1 *a2, uint32_t a3);
-float sub_1452b5040(struct s_1452b5040_0 *a1, void *a2);
+void sub_1452b5040(struct s_1452b5040_0 *a1, void *a2);
 int8_t sub_1452b5150(uint32_t a1, uint32_t a2, uint32_t a3);
 void sub_1452b5360(uint32_t a1);
 void sub_1452b58a0(struct s_1452b58a0_0 *a1);

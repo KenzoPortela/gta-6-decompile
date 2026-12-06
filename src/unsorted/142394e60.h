@@ -5,9 +5,9 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_142394f40_0 s_142394e60_0
 #define s_142395320_0 s_142394e60_0
-#define s_142394e60_32 s_140003ab0_36
+#define s_142394e60_32 s_140001140_32
 #define s_142394ee0_33 s_141d6fe80_1
-#define s_1423953d0_32 s_140003ab0_36
+#define s_1423953d0_32 s_140001140_32
 
 struct s_142394e60_0 {
     uint32_t f0x0_32;
@@ -63,18 +63,18 @@ extern const uint8_t g_1461ce204[];
 extern const uint8_t g_1461ce214[];
 extern const uint8_t g_1461ce224[];
 
-void sub_142394e60(struct s_142394e60_0 *a1);
+uint64_t sub_142394e60(struct s_142394e60_0 *a1);
 void sub_142394ee0(struct s_142394ee0_0 *a1);
 void sub_142394f40(struct s_142394f40_0 *a1);
 void sub_1423951f0(struct s_142394f40_0 *a1);
 void *sub_142395200(void *a1, void *a2);
-float sub_142395210(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
-float sub_142395270(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
-float sub_1423952d0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
+void sub_142395210(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
+void sub_142395270(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
+void sub_1423952d0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
 void sub_142395320(struct s_142395320_0 *a1);
 int32_t sub_142395390(int32_t a1);
 int32_t sub_1423953b0(uint32_t a1, uint32_t a2);
-void sub_1423953d0(struct s_142395320_0 *a1);
+uint64_t sub_1423953d0(struct s_142395320_0 *a1);
 
 #ifdef __cplusplus
 }

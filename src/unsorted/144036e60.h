@@ -61,7 +61,7 @@ uint64_t sub_144036f20(struct s_141767b70_0 *a1, struct s_144036f20_1 *a2, uint3
 void *sub_1440370f0(struct s_1440370f0_0 *a1, struct s_1414a67c0_0 *a2, uint64_t a3, uint64_t a4, uint32_t a5);
 int32_t sub_144037180(struct s_144037180_0 *a1);
 int32_t sub_144037540(uint8_t a1, void *a2, void *a3);
-uint128_t sub_144037740(void *a1, uint16_t a2, void *a3, uint32_t a4);
+void sub_144037740(void *a1, uint16_t a2, void *a3, uint32_t a4);
 uint64_t sub_1440377e0(uint64_t a1, uint32_t a2);
 int8_t sub_144037940(void *a1, void *a2, void *a3, void *a4);
 

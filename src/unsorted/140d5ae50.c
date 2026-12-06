@@ -8,10 +8,10 @@
 #include "unsorted/1405618f0.h"
 #include "unsorted/144e7c540.h"
 
-int8_t sub_140d5ae50(struct s_140d5ae50_0 *a1)
+void sub_140d5ae50(struct s_140d5ae50_0 *a1)
 {
     int8_t v1;
-    uint8_t v2, v3;
+    uint8_t v2;
 
     v1 = a1->f0x19d7_8;
     if (v1 > -1) {
@@ -20,9 +20,8 @@ int8_t sub_140d5ae50(struct s_140d5ae50_0 *a1)
     } else {
         v2 = v1;
     }
-    v3 = (v2 & 0x3f) | 0x80;
-    a1->f0x19d7_8 = v3;
-    return v3;
+    a1->f0x19d7_8 = (v2 & 0x3f) | 0x80;
+    return;
 }
 
 void sub_140d5aea0(struct s_140054d50_0 *a1, void *a2)

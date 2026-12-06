@@ -4,9 +4,9 @@
 
 struct class_1463d6310 *class_1463d6310::ctor()
 {
-    this->vt = ((struct class_1463d6310_vtbl *)((void *)&g_1463d6310));
-    *(uint64_u *)(((char *)((void *)this)) + 12) = 0x100000001;
-    *(uint64_u *)(((char *)((void *)this)) + 20) = 1;
+    this->vt = (void *)&g_1463d6310;
+    *(uint64_u *)((void *)this + 12) = 0x100000001;
+    *(uint64_u *)((void *)this + 20) = 1;
     this->f0x1c_8 = 1;
     this->f0x8_32 = 0x655a56e4;
     return this;

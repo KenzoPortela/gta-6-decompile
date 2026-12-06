@@ -14,31 +14,28 @@ void class_146209118::ctor_9()
     struct s_140de8530_33 *v3;
     struct s_140de8530_34 *v5;
 
-    this->vt = ((struct class_146209118_vtbl *)((void *)&g_1465e6d20));
+    this->vt = (void *)&g_1465e6d20;
     v1 = (struct s_140de8530_32 *)this->f0x40_64;
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+    if (v1 != NULL) {
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
     }
     v3 = (struct s_140de8530_33 *)this->f0x38_64;
     if (v3 != NULL) {
-        v4 = v3->f0x10_32;
-        v3->f0x10_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1);
         }
     }
     v5 = (struct s_140de8530_34 *)this->f0x30_64;
     if (v5 != NULL) {
-        v6 = v5->f0x10_32;
-        v5->f0x10_32 = v6 - 1;
+        v6 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
         if (v6 == 1) {
             VCALL(v5, 0)(v5, 1);
         }
     }
-    this->vt = ((struct class_146209118_vtbl *)((void *)&g_146209118));
+    this->vt = (void *)&g_146209118;
     sub_144faf870(this); return;
 }

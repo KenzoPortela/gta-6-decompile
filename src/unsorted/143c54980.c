@@ -9,7 +9,7 @@ void sub_143c54980(struct s_143c54990_0 *a1, void *a2)
     sub_143c54990(a1, a2, a2 + 192); return;
 }
 
-void *sub_143c54990(struct s_143c54990_0 *a1, void *a2, struct s_143c54990_2 *a3)
+void sub_143c54990(struct s_143c54990_0 *a1, void *a2, struct s_143c54990_2 *a3)
 {
     uint64_t v1, v2;
     struct s_143c54990_2 *v3, *v6;
@@ -17,7 +17,7 @@ void *sub_143c54990(struct s_143c54990_0 *a1, void *a2, struct s_143c54990_2 *a3
     v256_t v5;
 
     if (a2 == a3) {
-        return a2;
+        return;
     }
     v1 = (int32_t)a1->f0x300_32;
     v2 = v1 * 192 + (uint64_t)a1;
@@ -42,5 +42,5 @@ void *sub_143c54990(struct s_143c54990_0 *a1, void *a2, struct s_143c54990_2 *a3
         v1 = a1->f0x300_32;
     }
     a1->f0x300_32 = (uint32_t)(((uint64_t)a3 - (uint64_t)a2) >> 6) * 0x55555555 + (uint32_t)v1;
-    return a2;
+    return;
 }

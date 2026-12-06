@@ -4,15 +4,15 @@
 #include "unsorted/140001000.h"
 #include "unsorted/144e525d0.h"
 
-void sub_144f80970(void *a1, struct s_144f80990_0 *a2)
+uint64_t sub_144f80970(void *a1, struct s_144f80990_0 *a2)
 {
     uint64_t v1;
 
     v1 = *(uint64_u *)a1;
     if (v1 != (uint64_t)sub_144f80990) {
-        ((fn_t)v1)(a2, a2); return;
+        return ((fn_t)v1)(a2, a2);
     }
-    sub_144f80990(a2); return;
+    return sub_144f80990(a2);
 }
 
 void *sub_144f80990(struct s_144f80990_0 *a1)

@@ -5,10 +5,10 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_142dc5980_33 s_1400016d0_33
 #define s_142dc56f0_35 s_1400b2bd0_32
+#define s_142dc56f0_36 s_1401d85a0_36
 #define s_142dc56f0_0 s_1401eae70_32
 #define s_142dc56f0_33 s_1404f79e0_1
 #define s_142dc56f0_34 s_1404f79e0_34
-#define s_142dc56f0_36 s_140a48150_34
 #define s_142dc56f0_38 s_142c3e400_36
 #define s_142dc5980_1 s_142c3e400_36
 #define s_142dc56f0_32 s_140001440_32
@@ -51,7 +51,7 @@ struct s_142dc5980_0;
 struct s_142c3e400_36;
 struct s_142dc5ae0_0;
 
-void sub_142dc56f0(struct s_142dc56f0_0 *a1, struct s_142dc56f0_1 *a2);
+int32_t sub_142dc56f0(struct s_142dc56f0_0 *a1, struct s_142dc56f0_1 *a2);
 void sub_142dc5980(struct s_142dc5980_0 *a1, struct s_142dc5980_1 *a2);
 void sub_142dc5ae0(struct s_142dc5ae0_0 *a1);
 

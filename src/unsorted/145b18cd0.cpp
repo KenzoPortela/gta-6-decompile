@@ -14,14 +14,14 @@ void sub_145b18cd0(uint64_t a1, struct class_1463e0ca0 *a2)
 
 struct class_1463e0ca0 *class_1463e0ca0::ctor()
 {
-    this->vt = ((struct class_1463e0ca0_vtbl *)((void *)&g_1463e0ca0));
+    this->vt = (void *)&g_1463e0ca0;
     this->f0x8_32 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
     this->f0x30_32 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 56) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 88) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 120) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 152) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 56) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 88) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 120) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 152) = v256(0, 0, 0, 0);
     this->f0xb8_64 = 0;
     this->f0xc0_64 = 0x3f8000003f800000;
     this->f0xc8_32 = 0x3f800000;

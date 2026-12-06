@@ -104,7 +104,7 @@ void sub_1405f2f00(uint64_t a1, void *a2, uint32_t a3, void *a4, uint64_t a5, ui
                     v20 = *(ptr_u *)(v13 + v19);
                     if (v20 != NULL) {
                         sub_14139b230(v20);
-                        sub_144d9c130(v20);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v20, 48);
                     }
                     v19 = v19 + 8;
                 } while (v14 != v19);

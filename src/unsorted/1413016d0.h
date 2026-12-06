@@ -50,7 +50,7 @@ extern v128_t g_14999ab3c;
 extern uint8_t g_14999ab40[];
 extern uint32_t g_14999ab44;
 
-void sub_1413016e0(uint32_t a1, struct s_142a48960_0 *a2);
+int32_t sub_1413016e0(uint32_t a1, struct s_142a48960_0 *a2);
 int32_t sub_141301750(struct s_141301750_0 *a1);
 void sub_1413017a0(struct s_1413017a0_0 *a1, uint32_t a2);
 

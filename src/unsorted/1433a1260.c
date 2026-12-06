@@ -59,7 +59,7 @@ void sub_1433a1260(struct s_1433a1260_0 *a1)
     v10 = (struct s_1433a1260_34 *)sub_145827980(v9->f0xc_32);
     if (v10 != NULL && v10->f0x0_32 != 0) {
         local_1d8 = *(uint128_t *)&local_1c8[48];
-        ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_1d8, 0,   &v11);
+        sub_144e75ec0(&local_1d8, 0,   &v11);
         v12 = v10->f0x4_f32;
         if (!(as_f32((uint32_t)v11) > v12 * v12)) {
             v13 = *(v256_u *)local_1c8;

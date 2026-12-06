@@ -38,7 +38,7 @@ void *sub_144ace070(void *a1)
             v11 = v9 & 0x1ffff;
             v12 = (~*(uint32_u *)(v5 + ((uint64_t)v11 << 2)) & v6) != 0 ? 0 : v11 * v8 + (uint64_t)v7;
             if (((v12 == (uint64_t)a1) | (v12 == 0)) != 0) goto continue_b8;
-            if ((uint8_t)sub_144e23920(*(uint32_u *)(v12 + 156)) == 0) {
+            if ((uint8_t)sub_144e23920(*(uint32_u *)(v12 + 156), 0)   == 0) {
                 local_b8 = *(uint128_t *)(v12 + 112);
                 sub_144dc3790(&local_b8, &local_a8);
                 v13 = v_fsub32x4(local_a8, v4);

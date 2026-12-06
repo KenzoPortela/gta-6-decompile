@@ -32,7 +32,7 @@ int32_t class_1466196f0::vf4(struct s_1420e1120_1 *a2)
             return 0;
         }
     }
-    v3 = (struct s_1420e1120_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
+    v3 = (struct s_1420e1120_33 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v3 == NULL) {
         return 0;
     }
@@ -42,9 +42,9 @@ int32_t class_1466196f0::vf4(struct s_1420e1120_1 *a2)
     }
     v5 = this->f0x14_32;
     if (v5 != 0) {
-        v6 = (struct s_140a96670_0 *)sub_14308bf90(((void *)(v4->f0x138_64)), v4->f0x140_16, v5, this->f0x18_64, 0);
+        v6 = (struct s_140a96670_0 *)sub_14308bf90(v4->f0x138_64, v4->f0x140_16, v5, this->f0x18_64, 0);
     } else {
-        v6 = (struct s_140a96670_0 *)sub_140a09d30(((void *)(v4->f0x138_64)), v4->f0x140_16, 0);
+        v6 = (struct s_140a96670_0 *)sub_140a09d30(v4->f0x138_64, v4->f0x140_16, 0);
     }
     if (v6 != NULL) {
         if ((uint8_t)sub_14114fcc0(v6) != 0) {

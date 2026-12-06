@@ -62,7 +62,7 @@ int8_t class_146522510::sub_145d9c640(void *a2, void *a3)
         local_128 = v14;
         *(uint16_u *)&local_108[40] = 0xffff;
         local_118 = v_fmuladd32x4(v_fmuladd32x4(v_shuffle32x4(v_shuffle32x4(insert128(v13, as_u32(v22 + v23), 0, 32), insert128(v12, as_u32(v24 - v20), 0, 32), 0, 4, 2, 3), insert128(v13, as_u32(f32_fma(v17, as_f32((uint32_t)v13) * as_f32((uint32_t)v13), as_f32((uint32_t)v15))), 0, 32), 0, 1, 4, 3), v_shuffle32x4(v3, v3, 2, 2, 6, 6), v_fmuladd32x4(v_shuffle32x4(v_shuffle32x4(insert128(v12, as_u32(v21 - v19), 0, 32), insert128(v12, as_u32(f32_fma(v17, as_f32((uint32_t)v12) * as_f32((uint32_t)v12), as_f32((uint32_t)v15))), 0, 32), 0, 4, 2, 3), insert128(v11, as_u32(v20 + v24), 0, 32), 0, 1, 4, 3), v_shuffle32x4(v3, v3, 1, 1, 5, 5), v_fmul32x4(v_shuffle32x4(v25, v25, 0, 0, 0, 0), v_shuffle32x4(v_shuffle32x4(insert128(v11, as_u32(f32_fma(v17, as_f32((uint32_t)v11) * as_f32((uint32_t)v11), as_f32((uint32_t)v15))), 0, 32), insert128(v13, as_u32(v19 + v21), 0, 32), 0, 4, 2, 3), insert128(v13, as_u32(v22 - v23), 0, 32), 0, 1, 4, 3)))), v_shuffle32x4((uint128_t)as_u32(v31), (uint128_t)as_u32(v31), 0, 0, 0, 0), v14);
-        v32 = sub_145774dc0(this, &local_128, &local_118, v6, ((uint64_t)(local_108)));
+        v32 = sub_145774dc0(this, &local_128, &local_118, v6, local_108);
         v2 = (uint8_t)v32 ^ 1;
     }
     return v2;

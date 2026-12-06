@@ -6,8 +6,8 @@
 void sub_140ad3b10(struct s_140ad3b10_0 *a1)
 {
     uint16_t v1;
-    void *v2, *v4, *v5;
-    uint64_t v3, v6;
+    void *v2, *v5, *v6;
+    uint64_t v3, v4, v7;
 
     a1->f0x18_64 = 0;
     a1->f0x20_32 = 0;
@@ -16,16 +16,17 @@ void sub_140ad3b10(struct s_140ad3b10_0 *a1)
         return;
     }
     v2 = (void *)a1->f0x8_64;
-    v3 = 0;
+    v3 = (uint32_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(v2 + v3);
-        if (v4 != NULL) {
-            v5 = (void *)VCALL(v4, 4)(v4);
-            v6 = VCALL(v4, 5)(v4);
-            sub_140ad3b90((void *)a1 + 24, (uint32_t)v6, v5);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 != NULL) {
+            v6 = (void *)VCALL(v5, 4)(v5);
+            v7 = VCALL(v5, 5)(v5);
+            sub_140ad3b90((void *)a1 + 24, (uint32_t)v7, v6);
         }
-        v3 = v3 + 8;
-    } while ((uint32_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return;
 }
 

@@ -27,7 +27,11 @@ void sub_14526ae20(struct s_14526ae20_0 *a1, uint8_t a2)
             return;
         }
         v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-        if (((v5 >> 17) & 0x3ff) != v2 >> 22 || (v6 = v4->f0x30_32, (v5 & v6) != v6) || v4->f0x0_64 == 0) {
+        if (((v5 >> 17) & 0x3ff) != v2 >> 22) {
+            return;
+        }
+        v6 = v4->f0x30_32;
+        if ((v5 & v6) != v6 || v4->f0x0_64 == 0) {
             return;
         }
     }

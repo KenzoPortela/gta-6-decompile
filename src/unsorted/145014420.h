@@ -98,11 +98,11 @@ extern uint32_t g_14ab3cbb4;
 
 void sub_145014420(uint32_t a1, struct s_145014420_1 *a2, struct s_145014420_2 *a3, struct s_145014420_3 *a4);
 void sub_145014fb0(void *a1, uint64_t a2);
-uint64_t sub_145014fd0(struct s_145014fd0_0 *a1, uint32_t a2, uint8_t a3);
+void sub_145014fd0(struct s_145014fd0_0 *a1, uint32_t a2, uint8_t a3);
 void sub_145015020(void *a1, uint8_t a2, void *a3, void *a4, uint64_t a5, uint64_t a6);
 int32_t sub_1450150a0(uint8_t a1);
 void sub_1450150c0(void *a1, struct s_145014fd0_0 *a2, uint32_t a3, uint8_t a4, uint64_t a5, uint64_t a6);
-uint128_t sub_145015f50(void *a1, void *a2);
+void sub_145015f50(void *a1, void *a2);
 
 #ifdef __cplusplus
 }

@@ -13,12 +13,11 @@ int8_t sub_14010e570(void)
     return 1;
 }
 
-int8_t sub_14010e590(void)
+void sub_14010e590(void)
 {
-    uint8_t v1, v2;
+    uint8_t v1;
 
     v1 = *(uint8_t *)&g_14a1e8940;
-    v2 = ((v1 >> 2) & 6) | (v1 & 0xe1);
-    *(uint8_t *)&g_14a1e8940 = v2;
-    return v2;
+    *(uint8_t *)&g_14a1e8940 = ((v1 >> 2) & 6) | (v1 & 0xe1);
+    return;
 }

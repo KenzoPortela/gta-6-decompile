@@ -18,11 +18,11 @@ void sub_141bc5420(struct class_1465a06b0 *a1)
 {
     int32_t v1, v3, v7, v10, v13, v16, v19, v22, v26, v27, v28, v29, v30, v31, v32, v33;
     struct s_141bc5420_32 *v2, *v9, *v15, *v21;
-    uint64_t v4, v23, v39, v43, v45, v46, v47, v48, v51;
+    uint64_t v4, v23, v40, v43, v45, v46, v47, v48, v51;
     uint32_t v5, v8, v11, v14, v17, v20, v25, v34, v35, v41, v42, v49, v50;
     void *v6, *v12, *v18, *v24, *v44, *v52;
-    uint16_t v36, v40;
-    uint8_t v37, v38;
+    uint16_t v36, v37;
+    uint8_t v38, v39;
     uint8_t local_48[34];
     uint8_t local_26[3];
     uint8_t local_23[3];
@@ -178,17 +178,17 @@ L_b49:
     v35 = a1->f0x490_32;
     if (v35 == 4) {
         v36 = a1->f0x92_16;
-        v37 = a1->f0x91_8;
-        v38 = a1->f0x90_8;
+        v37 = bswap16(v36);
+        v38 = a1->f0x91_8;
+        v39 = a1->f0x90_8;
         if (v34 != 1) {
-            v39 = ((uint32_t)v38 << 8) | v37;
-            v40 = bswap16(v36);
+            v40 = ((uint32_t)v39 << 8) | v38;
         } else {
-            v41 = v37 | ((uint32_t)v38 << 8);
-            v39 = ((uint64_t)v41 & 0xffffffffffff0000) | bswap16((uint16_t)v41);
-            v40 = v36;
+            v41 = v38 | ((uint32_t)v39 << 8);
+            v40 = ((uint64_t)v41 & 0xffffffffffff0000) | bswap16((uint16_t)v41);
+            v37 = v36;
         }
-        v42 = (uint32_t)sub_1406ab770(v39, local_26);
+        v42 = (uint32_t)sub_1406ab770(v40, local_26);
         a1->f0x490_32 = v42;
         v43 = v42;
         v44 = (void *)a1 + 144;
@@ -197,7 +197,7 @@ L_b49:
             v43 = v43 - 1;
             v44 = v44 + 1;
         } while (v43 != 0);
-        v45 = sub_1406ab770(v40, local_26);
+        v45 = sub_1406ab770(v37, local_26);
         v46 = a1->f0x490_32;
         a1->f0x490_32 = v46 + v45;
         v47 = (uint64_t)(uint32_t)v45 + 1;

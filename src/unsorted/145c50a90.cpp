@@ -19,7 +19,7 @@
 #include "unsorted/145dabde0.h"
 #include "unsorted/145dabdf0.h"
 
-void sub_145c50a90(void)
+int32_t sub_145c50a90(void)
 {
     uint64_t v1, v3, v4, v5;
     v256_t v2;
@@ -34,7 +34,7 @@ void sub_145c50a90(void)
     *(ptr_u *)&g_14abce390 = (void *)&g_1492d7e20;
     *(uint64_u *)&g_1492d7df8 = v1;
     *(ptr_u *)&g_1492d7e18 = (void *)&g_1492d7e00;
-    sub_145c50e30(((struct s_1400c0460_35 *)(&g_1492d7e30)));
+    sub_145c50e30(&g_1492d7e30);
     atexit(sub_143c4c8b0);
     v2 = *(v256_u *)&g_1465382b8;
     *(uint16_u *)&g_1492d80e0 = 16;
@@ -100,5 +100,5 @@ void sub_145c50a90(void)
     *(ptr_u *)&g_1492d82d0 = (void *)&g_1492d82b8;
     atexit(sub_143c4c930);
     ((struct class_1465379d0 *)((struct class_1465379d0 *)&g_1492d8300))->ctor();
-    atexit(sub_143c4c950); return;
+    return atexit(sub_143c4c950);
 }

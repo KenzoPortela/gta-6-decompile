@@ -74,6 +74,7 @@ void sub_1455b39d0(struct s_1455b39d0_0 *a1)
         v21 = v21 & ~((uint64_t)1 << (v22 & 0x3f));
         v25 = a1->f0x8_64;
         v26 = v22 + 192;
+        v22 = ctz64(v21);
         if (v24 == 0) {
             v27 = ((fn_t)v25)((uint32_t)v26, v23);
         } else {
@@ -82,6 +83,5 @@ void sub_1455b39d0(struct s_1455b39d0_0 *a1)
         if ((uint8_t)v27 == 0 || v21 == 0) {
             return;
         }
-        v22 = ctz64(v21);
     }
 }

@@ -18,7 +18,7 @@ int8_t sub_144edbf70(struct s_144edbf70_0 *a1, void *a2)
     v1 = *(uint64_u *)(a1->f0x0_64 + 16);
     if (v1 != (uint64_t)class_146661740__vf2) {
         if (v1 != (uint64_t)class_146661690__vf2) {
-            if ((uint8_t)((fn_t)v1)(a1)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v1))(a1)   == 0) {
                 return 0;
             }
         } else if ((a1->f0x54_8 & 1) == 0) {

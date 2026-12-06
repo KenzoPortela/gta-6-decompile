@@ -36,7 +36,7 @@ uint64_t sub_140fec5c0(struct s_140fec5c0_0 *a1, int32_t a2, void *a3, struct s_
     *(ptr_u *)(v5 + ((uint64_t)(uint32_t)v4 << 3)) = v2;
     if (a2 < 5) {
         v7 = 0x8000000000000000;
-    } else if ((uint8_t)VCALL(v2, 1)(v2, v6)   == 0) {
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, v6)   == 0) {
         v7 = 0x8000000000000000;
     } else {
         v7 = (uint64_t)((uint32_t)((uint64_t)0x400000 << ((a1->f0x4_8 - 1) & 0x3f)) & 0x7fc00000) | 0x8000000000000000;

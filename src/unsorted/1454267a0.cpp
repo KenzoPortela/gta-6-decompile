@@ -6,12 +6,12 @@
 #include "unsorted/145ea6bf0.h"
 #include "unsorted/145ea6c00.h"
 
-void class_14618c640::vf3(uint32_t a2)
+uint64_t class_14618c640::vf3(uint32_t a2)
 {
     struct s_1454267a0_32 *v1;
     struct s_1454267a0_33 *v2;
-    uint64_t v3, v5;
-    struct s_1454267a0_34 *v4;
+    struct s_1454267a0_34 *v3;
+    uint64_t v4;
 
     v1 = (struct s_1454267a0_32 *)this->f0x140_64;
     for (;;) {
@@ -20,23 +20,23 @@ void class_14618c640::vf3(uint32_t a2)
         v2 = (struct s_1454267a0_33 *)v1->f0x8_64;
         if (v2 == NULL) break;
         do {
-            v3 = *(uint64_u *)(v2->f0x0_64 + 8);
-            if (v3 != (uint64_t)class_14618dec0__vf1) {
-                if (v3 != (uint64_t)class_14618ded0__vf1) {
-                    ((fn_t)v3)(v2);
+            v1 = *(ptr_u *)(v2->f0x0_64 + 8);
+            if ((void *)v1 != class_14618dec0__vf1) {
+                if ((void *)v1 != class_14618ded0__vf1) {
+                    v1 = (struct s_1454267a0_32 *)((fn_t)v1)(v2);
                 } else {
-                    v4 = (struct s_1454267a0_34 *)v2->f0x18_64;
-                    for (; v4 != NULL; v4 = ((struct s_1454267a0_34 *)(v4->f0x10_64))) {
-                        v5 = *(uint64_u *)(v4->f0x0_64 + 8);
-                        if (v5 != (uint64_t)class_14618dec0__vf1) {
-                            ((fn_t)v5)(v4);
+                    v3 = (struct s_1454267a0_34 *)v2->f0x18_64;
+                    for (; v3 != NULL; v3 = v3->f0x10_64) {
+                        v4 = *(uint64_u *)(v3->f0x0_64 + 8);
+                        if (v4 != (uint64_t)class_14618dec0__vf1) {
+                            v1 = (struct s_1454267a0_32 *)((fn_t)v4)(v3);
                         } else {
-                            ((fn_t)v4->f0x18_64)();
+                            v1 = (struct s_1454267a0_32 *)((fn_t)v3->f0x18_64)();
                         }
                     }
                 }
             } else {
-                ((fn_t)v2->f0x18_64)();
+                v1 = (struct s_1454267a0_32 *)((fn_t)v2->f0x18_64)();
             }
             v2 = (struct s_1454267a0_33 *)v2->f0x10_64;
         } while (v2 != NULL);
@@ -44,5 +44,5 @@ void class_14618c640::vf3(uint32_t a2)
     continue_1454267b9:
         v1 = (struct s_1454267a0_32 *)v1->f0x10_64;
     }
-    return;
+    return (uint64_t)v1;
 }

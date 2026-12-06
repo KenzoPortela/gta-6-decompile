@@ -8,11 +8,11 @@ int8_t sub_143dfeba0(double a1)
     return (as_u64(a1) & 0x7fffffffffffffff) == 0x7ff0000000000000;
 }
 
-void sub_143dfebc0(struct s_143dfebc0_0 *a1)
+int8_t sub_143dfebc0(struct s_143dfebc0_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_143dfeba0(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v1;
-    return;
+    return v1;
 }

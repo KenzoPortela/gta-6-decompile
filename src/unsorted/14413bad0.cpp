@@ -14,10 +14,10 @@ int8_t class_1465abdf0::vf4(uint64_t a2, void *a3)
     uint128_t v4, v5, v6;
 
     v1 = (struct s_14413bad0_32 *)this->f0x3d0_64;
-    if ((uint8_t)sub_144e23ca0(v1->f0xe80_32, ((void *)(a2))) == 0) {
-        v2 = sub_145264da0(((char *)((void *)v1)) + 32, ((void *)(a2)));
+    if ((uint8_t)sub_144e23ca0(v1->f0xe80_32, a2) == 0) {
+        v2 = sub_145264da0((void *)v1 + 32, a2);
         if ((int32_t)v2 >= 0) {
-            v3 = ((uint64_t)(sub_1404856a0(((struct class_1465abf80 *)(this)), (uint32_t)v2)));
+            v3 = sub_1404856a0(this, (uint32_t)v2);
             v4 = v_fsub32x4(*(uint128_t *)a3, *(uint128_u *)v3);
             v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
             v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));

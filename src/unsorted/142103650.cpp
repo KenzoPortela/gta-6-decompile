@@ -10,7 +10,7 @@ uint64_t class_146644540::vf4()
     uint128_t v3, v5;
     float v4;
 
-    v1 = ((struct s_142103650_33 *)(*(ptr_u *)(((char *)(sub_145073c10())) + 568)));
+    v1 = *(ptr_u *)(sub_145073c10() + 568);
     if (v1 == NULL) {
         v2 = 0;
     } else {

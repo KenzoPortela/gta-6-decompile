@@ -6,7 +6,7 @@ extern "C" {
 #define s_145e6c2b0_32 s_140fab050_1
 
 
-void sub_145e6c2b0(uint64_t a1, void *a2, void *a3);
+int32_t sub_145e6c2b0(uint64_t a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

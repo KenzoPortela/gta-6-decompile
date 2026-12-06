@@ -5,7 +5,7 @@
 #include "unsorted/140031a00.h"
 #include "unsorted/144f1c6c0.h"
 
-uint128_t sub_1420b5230(struct s_144f1d350_0 *a1, struct s_1420b5230_1 *a2, void *a3, void *a4)
+void sub_1420b5230(struct s_144f1d350_0 *a1, struct s_1420b5230_1 *a2, void *a3, void *a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7;
     uint8_t local_68[64];
@@ -20,5 +20,5 @@ uint128_t sub_1420b5230(struct s_144f1d350_0 *a1, struct s_1420b5230_1 *a2, void
     v7 = v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v6, v5, u128(0xbf800000bf800000, 0xbf800000bf800000))), v6, v6), v4);
     *(uint32_u *)a3 = v7;
     *(uint32_u *)a4 = (uint32_t)(v7 >> 32);
-    return v7;
+    return;
 }

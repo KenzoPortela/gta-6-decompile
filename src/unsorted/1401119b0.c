@@ -10,8 +10,8 @@ void *sub_1401119b0(struct s_1401119b0_0 *a1, uint32_t a2, uint32_t a3)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_1401119b0_32 *v4;
+    uint64_t v3, v4;
+    struct s_1401119b0_32 *v5;
 
     if (a1->f0xb14_16 != 16) {
         return NULL;
@@ -21,15 +21,16 @@ void *sub_1401119b0(struct s_1401119b0_0 *a1, uint32_t a2, uint32_t a3)
         return NULL;
     }
     v2 = (void *)a1->f0x858_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = (struct s_1401119b0_32 *)sub_1438a3fc0(*(uint64_u *)(v2 + v3), a2, a3);
-        if (v4 != NULL) {
-            if ((uint8_t)sub_144f48c60(v4->f0x8c_8) != 0) {
-                return (void *)v4;
+        v5 = (struct s_1401119b0_32 *)sub_1438a3fc0(*(uint64_u *)(v2 + v4), a2, a3);
+        if (v5 != NULL) {
+            if ((uint8_t)sub_144f48c60(v5->f0x8c_8) != 0) {
+                return (void *)v5;
             }
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return NULL;
 }

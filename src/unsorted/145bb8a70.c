@@ -6,8 +6,8 @@
 #include "unsorted/1403db3f0.h"
 #include "unsorted/140bc5c60.h"
 #include "unsorted/141897770.h"
+#include "unsorted/141b6f320.h"
 #include "unsorted/141dbe450.h"
-#include "unsorted/143dc9150.h"
 
 uint64_t sub_145bb8a70(struct class_1465470a0 *a1)
 {
@@ -17,9 +17,9 @@ uint64_t sub_145bb8a70(struct class_1465470a0 *a1)
     return VCALL(v1, 5)(v1, a1->f0x8_32, a1->f0x28_64, a1->f0x30_32, (void *)a1 + 16);
 }
 
-void class_14654d830__vf5(uint64_t a1, uint32_t a2, uint64_t a3, uint32_t a4, uint64_t a5)
+int32_t class_14654d830__vf5(uint64_t a1, uint32_t a2, uint64_t a3, uint32_t a4, uint64_t a5)
 {
-    sub_145bb8ad0(a5, a2, a3, a4); return;
+    return sub_145bb8ad0(a5, a2, a3, a4);
 }
 
 uint64_t sub_145bb8ac0(void)
@@ -34,6 +34,7 @@ int32_t sub_145bb8ad0(struct s_141dbe450_1 *a1, uint32_t a2, uint64_t a3, uint32
 {
     uint64_t rbx;
     struct s_141897a70_0 *v1;
+    uint32_t v2;
     uint32_t local_28;
     uint32_t local_24;
     uint64_t local_20;
@@ -44,6 +45,7 @@ int32_t sub_145bb8ad0(struct s_141dbe450_1 *a1, uint32_t a2, uint64_t a3, uint32
     local_28 = a2;
     sub_141dbe450(&local_20, a1, &local_28, &local_18, &local_24);
     v1 = (struct s_141897a70_0 *)local_20;
+    v2 = (rbx & 0xffffffffffffff00) | (uint8_t)(v1 != NULL);
     sub_141897a40(v1);
-    return (rbx & 0xffffffffffffff00) | (uint8_t)(v1 != NULL);
+    return v2;
 }

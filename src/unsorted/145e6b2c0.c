@@ -29,16 +29,18 @@ float sub_145e6b2c0(struct s_145e6b2c0_0 *a1, struct s_145e6b2c0_1 *a2, void *a3
     sub_140eda8b0(local_c8, a1, a2, 0.0, 0);
     v1 = *(uint128_t *)((void *)a1 + 112);
     v2 = (struct s_145e6b2c0_32 *)sub_144de7c70(a2->f0x60_32);
-    if (v2 == NULL || !(((uint32_t)28 >> (v2->f0x30_32 & 0x1f)) & 1)) {
+    if (v2 == NULL) {
         v3 = 0;
-    } else {
-        v4 = (struct s_144e40a00_0 *)sub_1450bb780(v2->f0x9c_32);
+    } else if (((uint32_t)28 >> (v2->f0x30_32 & 0x1f)) & 1) {
+        v4 = (struct s_144e40a00_0 *)sub_1450bb780(v2->f0x9c_32, 28);
         if (v4 == NULL) {
             v3 = 0;
         } else {
             sub_144e40a00(v4, &local_98);
             v3 = local_98;
         }
+    } else {
+        v3 = 0;
     }
     v5 = a1->f0x9c_32;
     v6 = (struct s_144e40a00_0 *)sub_1450bb780(v5);

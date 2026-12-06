@@ -15,6 +15,6 @@ float sub_140824930(struct s_140824930_0 *a1)
     v5 = VCALL(a1, 33)(a1, a1->f0x24_32);
     v6 = a1->f0x18_f32;
     v7 = f32_max_x86(v4, as_f32((uint32_t)v5) + v3);
-    v8 = f32_max_x86(v7, as_f32((uint32_t)VCALL(a1, 33)(a1, a1->f0x28_32)) + v6);
+    v8 = f32_max_x86(v7, as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(a1, 33))(a1, a1->f0x28_32)) + v6);
     return v8;
 }

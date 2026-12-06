@@ -133,7 +133,7 @@ void sub_1425ad970(struct s_1425ad970_0 *a1, struct s_1425ad970_1 *a2, struct s_
     if (a3 == NULL) {
         return;
     }
-    a1->f0x418_f64 = (double)(int32_t)VCALL(a3, 6)(a3, (void *)a1 + 1064)   * 0.001;
+    a1->f0x418_f64 = (double)((int32_t (*)(FD_ANYARGS))VCALL(a3, 6))(a3, (void *)a1 + 1064)   * 0.001;
     if (a2 != NULL) {
         v1 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
         *(ptr_u *)&local_1c4[4] = a1;

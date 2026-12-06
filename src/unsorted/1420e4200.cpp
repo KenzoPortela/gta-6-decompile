@@ -22,7 +22,7 @@ int32_t class_146612770::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = v1;
     } else {
-        v3 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+        v3 = *(uint128_t *)((void *)v1 + 112);
         v4 = this->f0x14_32;
         if (v1->f0x30_8 != 3) {
             local_38 = v3;

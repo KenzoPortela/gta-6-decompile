@@ -6,9 +6,9 @@
 
 int32_t sub_14415c090(struct s_14415c090_0 *a1)
 {
-    uint64_t v1, v3, v8, v9;
+    uint64_t v1, v3, v7, v8, v9;
     uint32_t v2, v4, v5;
-    void *v6, *v7;
+    void *v6;
 
     v1 = sub_14415c110(a1->f0x0_32);
     v2 = (uint32_t)sub_140e4f0d0(a1->f0x10_32) + (uint32_t)v1;
@@ -17,13 +17,13 @@ int32_t sub_14415c090(struct s_14415c090_0 *a1)
     v5 = a1->f0x24_32;
     if (v5 != 0) {
         v6 = (void *)a1->f0x28_64;
-        v7 = v6;
+        v7 = ((uint64_t)v5 << 5) + (uint64_t)v6;
         do {
-            v8 = sub_14415c110(*(uint32_u *)v7);
-            v9 = sub_14415c110(*(uint32_u *)(v7 + 16));
-            v7 = v7 + 32;
+            v8 = sub_14415c110(*(uint32_u *)v6);
+            v9 = sub_14415c110(*(uint32_u *)(v6 + 16));
+            v6 = v6 + 32;
             v4 = (uint32_t)v8 + v4 + (uint32_t)v9;
-        } while ((uint64_t)v7 != ((uint64_t)v5 << 5) + (uint64_t)v6);
+        } while ((uint64_t)v6 != v7);
     }
     return v4;
 }

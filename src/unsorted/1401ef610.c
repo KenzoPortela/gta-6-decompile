@@ -26,10 +26,10 @@
 int8_t sub_1401ef610(struct class_1463d2470 *a1)
 {
     struct s_1401ef610_32 *v1;
-    void *v2, *v5, *v20;
+    void *v2, *v5, *v20, *v22;
     uint8_t v3;
-    uint64_t v4, v8, v10, v14, v15, v16, v17, v21, v22, v24;
-    uint32_t v6, v11, v19, v23;
+    uint64_t v4, v8, v10, v14, v15, v16, v17, v21, v23, v25;
+    uint32_t v6, v11, v19, v24;
     struct s_1401ef610_35 *v7;
     struct s_1401ef610_36 *v9;
     uint16_t v12, v13, v18;
@@ -118,11 +118,12 @@ int8_t sub_1401ef610(struct class_1463d2470 *a1)
     if ((a1->f0x6c0_8 & 1) != 0) {
         sub_1409af110(a1, v1);
     }
-    v22 = sub_144da4370((__clobbered_rcx & 0xffffffffffffff00) | a1->f0x588_8);
-    v23 = a1->f0x40_32;
+    v22 = (void *)a1 + 376;
+    v23 = sub_144da4370((__clobbered_rcx & 0xffffffffffffff00) | a1->f0x588_8);
+    v24 = a1->f0x40_32;
     sub_14505b090(*(uint64_u *)(*(uint64_u *)(a1->f0x28_64 + 56) + 152), local_9d);
-    v24 = sub_144df8430((void *)a1 + 376);
-    sub_144f99350(local_80, v24, v1, *(uint8_t *)local_9d, v23, (uint8_t)v22, v21);
+    v25 = sub_144df8430(v22);
+    sub_144f99350(local_80, v25, v1, *(uint8_t *)local_9d, v24, (uint8_t)v23, v21);
     sub_1400fbe60(*(uint64_u *)&local_9d[5], local_80);
     return 1;
 }

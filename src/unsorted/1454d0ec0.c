@@ -97,8 +97,8 @@ void sub_1454d0ec0(void)
                                 }
                             }
                             v7 = v7 + 1;
-                            if (v7 >= *(int32_u *)&g_14aa282a0) break;
                             v6 = v6 + 48;
+                            if (v7 >= *(int32_u *)&g_14aa282a0) break;
                         }
                         if ((v8 & 1) != 0) goto L_b8;
                     }

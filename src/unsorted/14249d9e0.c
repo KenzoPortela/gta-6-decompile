@@ -2,23 +2,22 @@
 #include "imports.h"
 #include "unsorted/14249d9e0.h"
 
-uint128_t sub_14249d9e0(void *a1, void *a2, void *a3, void *a4)
+void sub_14249d9e0(void *a1, void *a2, void *a3, void *a4)
 {
-    uint128_t v1, v2, v3;
+    uint128_t v1, v2;
 
     v1 = *(uint128_t *)a4;
     v2 = v_fmin_x86_32x4(v_fmax_x86_32x4(v1, *(uint128_u *)a1), *(uint128_u *)a2);
-    v3 = v_fcmp_une32x4(v2, v1);
-    *(uint128_t *)a3 = v3;
+    *(uint128_t *)a3 = v_fcmp_une32x4(v2, v1);
     *(uint128_t *)a4 = v2;
-    return v3;
+    return;
 }
 
-uint128_t sub_14249da00(void *a1, void *a2, void *a3, void *a4)
+void sub_14249da00(void *a1, void *a2, void *a3, void *a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
-        v40, v41;
+        v40;
     uint128_t local_a8;
     uint128_t local_98;
     uint128_t local_88;
@@ -67,7 +66,6 @@ uint128_t sub_14249da00(void *a1, void *a2, void *a3, void *a4)
     v38 = (uint32_t)v36;
     v39 = v_shuffle32x4(v35, v36, 2, 2, 6, 6);
     v40 = v_shuffle32x4(v36, v35, 2, 2, 6, 6);
-    v41 = v_fadd32x4(v_fmul32x4(v_fmul32x4(v_shuffle32x4(v35, v36, 1, 1, 5, 5), v_shuffle32x4(v38, v38, 0, 0, 0, 0)), v_shuffle32x4(v39, v39, 0, 2, 5, 7)) ^ 0x80000000, v_fmul32x4(v_fmul32x4(v_shuffle32x4(v37, v37, 0, 0, 0, 0), v_shuffle32x4(v36, v35, 1, 1, 5, 5)), v_shuffle32x4(v40, v40, 0, 2, 5, 7)) ^ u128(0x80000000, 0x0));
-    *(uint128_t *)a4 = v41;
-    return v41;
+    *(uint128_t *)a4 = v_fadd32x4(v_fmul32x4(v_fmul32x4(v_shuffle32x4(v35, v36, 1, 1, 5, 5), v_shuffle32x4(v38, v38, 0, 0, 0, 0)), v_shuffle32x4(v39, v39, 0, 2, 5, 7)) ^ 0x80000000, v_fmul32x4(v_fmul32x4(v_shuffle32x4(v37, v37, 0, 0, 0, 0), v_shuffle32x4(v36, v35, 1, 1, 5, 5)), v_shuffle32x4(v40, v40, 0, 2, 5, 7)) ^ u128(0x80000000, 0x0));
+    return;
 }

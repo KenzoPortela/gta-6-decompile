@@ -25,7 +25,7 @@ struct s_1453f7af0_0;
 struct s_1453f7b30_0;
 
 void sub_1453f7af0(struct s_1453f7af0_0 *a1);
-int32_t sub_1453f7b30(struct s_1453f7b30_0 *a1);
+void sub_1453f7b30(struct s_1453f7b30_0 *a1);
 
 #ifdef __cplusplus
 }

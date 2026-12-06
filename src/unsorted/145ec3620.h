@@ -158,7 +158,7 @@ extern uint32_t g_149251c10;
 extern uint32_t g_149251c14;
 extern uint64_t g_149251c18;
 
-uint128_t sub_145ec3620(void);
+void sub_145ec3620(void);
 struct class_14659e650 *sub_145ec3680(void);
 struct class_14659e650 *sub_145ec3690(void);
 void sub_145ec36a0(uint64_t a1, struct s_145ec36a0_1 *a2);
@@ -197,14 +197,14 @@ struct class_14633d530 *class_14633d530__vf0(struct class_14633d530 *self, uint6
 int8_t sub_145ec3c60(void *a1, float a2, uint32_t a3, uint32_t a4);
 int8_t sub_145ec3d30(void *a1, float a2, uint32_t a3, uint32_t a4);
 int8_t sub_145ec3e00(void *a1, float a2, uint32_t a3, uint32_t a4);
-uint128_t sub_145ec3ed0(struct s_145ec3ed0_0 *a1);
-uint128_t sub_145ec3ff0(struct s_145ec3ff0_0 *a1);
+void sub_145ec3ed0(struct s_145ec3ed0_0 *a1);
+void sub_145ec3ff0(struct s_145ec3ff0_0 *a1);
 void sub_145ec4060(void);
 void sub_145ec4070(void);
 void sub_145ec4110(void);
 void sub_145ec41a0(void);
 void sub_145ec4210(void);
-int32_t sub_145ec42c0(struct s_145ec42c0_0 *a1);
+void sub_145ec42c0(struct s_145ec42c0_0 *a1);
 int32_t sub_145ec4330(struct s_145ec4330_0 *a1);
 void sub_145ec4370(void);
 void sub_145ec43f0(void);

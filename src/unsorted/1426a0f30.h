@@ -17,7 +17,7 @@ extern "C" {
 #define s_1426a1810_32 s_140001550_32
 #define s_1426a1810_33 s_140003a10_33
 #define s_1426a1810_34 s_140003fc0_33
-#define s_1426a18e0_0 s_1424a4780_32
+#define s_1426a18e0_0 s_1424a4780_16
 
 #define FD_SLOTS_class_1462095e0 \
     fn_t vf0_deleting_dtor; \
@@ -151,29 +151,29 @@ struct s_14006eb50_1;
 struct s_1426a1700_0;
 struct s_140040120_33;
 struct s_14001b020_1;
-struct s_1424a4780_32;
+struct s_1424a4780_16;
 
 extern const uint8_t g_1462095e0[];
 extern uint64_t g_146901ef0;
 extern uint64_t g_146908258;
 extern uint64_t g_1469082f8;
 
-void sub_1426a0f30(void);
+struct s_1426a1700_0 *sub_1426a0f30(void);
 void sub_1426a0f60(uint64_t a1, struct s_1426a1700_0 *a2);
 void sub_1426a0f70(uint64_t a1, struct s_1426a1360_0 *a2);
 void sub_1426a0f80(void *a1, void *a2);
-uint64_t sub_1426a1170(struct s_1426a1170_0 *a1, void *a2);
+void sub_1426a1170(struct s_1426a1170_0 *a1, void *a2);
 void sub_1426a1360(struct s_1426a1360_0 *a1);
 void sub_1426a1570(struct s_1426a1570_0 *a1);
 struct class_14659e650 *class_1462095e0__vf4(void);
 struct s_1426a1700_0 *sub_1426a1700(struct s_1426a1700_0 *a1);
 struct class_14659e650 *sub_1426a1780(void);
-void sub_1426a1790(void);
+struct s_1426a1810_0 *sub_1426a1790(void);
 void sub_1426a17c0(uint64_t a1, struct s_1426a1810_0 *a2);
-void sub_1426a17d0(struct s_1426a17d0_0 *a1);
+int32_t sub_1426a17d0(struct s_1426a17d0_0 *a1);
 struct s_1426a1810_0 *sub_1426a1810(struct s_1426a1810_0 *a1);
 struct class_14659e650 *sub_1426a1880(void);
-void sub_1426a1890(void);
+struct s_1426a18e0_0 *sub_1426a1890(void);
 void sub_1426a18c0(uint64_t a1, struct s_1426a18e0_0 *a2);
 void sub_1426a18d0(uint64_t a1, struct s_1426a1570_0 *a2);
 struct s_1426a18e0_0 *sub_1426a18e0(struct s_1426a18e0_0 *a1);

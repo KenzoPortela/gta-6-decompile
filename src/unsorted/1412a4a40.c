@@ -3,7 +3,6 @@
 #include "unsorted/1412a4a40.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140004430.h"
-#include "unsorted/140006660.h"
 #include "unsorted/140037a50.h"
 #include "unsorted/140056cb0.h"
 #include "unsorted/140113370.h"
@@ -18,19 +17,19 @@
 #include "unsorted/145563eb0.h"
 #include "unsorted/1455db8cc.h"
 
-struct s_1412a4a40_16 *sub_1412a4a40(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint64_t a5)
+void sub_1412a4a40(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint64_t a5)
 {
     uint8_t v1, v5, v28, v29;
     uint64_t v2, v7, v9, v10, v13, v16, v19, v22, v24, v30, v31, v33, v34, v36, v37;
-    struct s_1412a4a40_16 *v3, *v6, *v12, *v26;
+    struct s_1412a4a40_35 *v3, *v6, *v12, *v26;
     struct s_1454793f0_0 *v4;
     void *v8, *v25;
     uint32_t v11, v15, v18, v21, v35;
-    struct s_1412a4a40_38 *v14;
-    struct s_1412a4a40_40 *v17;
-    struct s_1412a4a40_42 *v20;
-    struct s_1412a4a40_44 *v23;
-    struct s_1412a4a40_47 *v27;
+    struct s_1412a4a40_39 *v14;
+    struct s_1412a4a40_41 *v17;
+    struct s_1412a4a40_43 *v20;
+    struct s_1412a4a40_45 *v23;
+    struct s_1412a4a40_48 *v27;
     uint16_t v32, v38;
     uint128_t local_a8;
 
@@ -148,15 +147,15 @@ struct s_1412a4a40_16 *sub_1412a4a40(uint128_t a1, uint128_t a2, uint128_t a3, u
         sub_1455db994();
     }
     v26 = *(ptr_u *)v2;
-    v27 = (struct s_1412a4a40_47 *)v26->f0x12748_64;
+    v27 = (struct s_1412a4a40_48 *)v26->f0x12748_64;
     if (v27 == NULL) {
         v26->f0x12748_64 = 0;
-        return v26;
+        return;
     }
     v28 = v27->f0xa_8;
     if ((v28 & 0xf) == 0) {
         v26->f0x12748_64 = 0;
-        return v26;
+        return;
     }
     if ((v28 & 1) != 0) {
         v29 = v26->f0x12750_8;
@@ -205,5 +204,5 @@ struct s_1412a4a40_16 *sub_1412a4a40(uint128_t a1, uint128_t a2, uint128_t a3, u
         }
     }
     v26->f0x12748_64 = 0;
-    return v26;
+    return;
 }

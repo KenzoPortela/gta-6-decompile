@@ -17,9 +17,9 @@
 #include "unsorted/145ad1f20.h"
 #include "unsorted/145b38820.h"
 
-void sub_145b385d0(uint64_t a1, uint64_t a2)
+int8_t sub_145b385d0(uint64_t a1, uint64_t a2)
 {
-    sub_145b385e0(a2); return;
+    return sub_145b385e0(a2);
 }
 
 int8_t sub_145b385e0(uint64_t a1)

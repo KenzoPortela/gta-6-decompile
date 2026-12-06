@@ -80,7 +80,7 @@ extern uint32_t g_14856baac;
 
 int32_t class_1463eb4a0__vf0(void);
 int32_t class_1463eb500__vf0(void);
-uint64_t sub_14332c150(struct s_14332c150_0 *a1, struct s_14332c150_1 *a2);
+void sub_14332c150(struct s_14332c150_0 *a1, struct s_14332c150_1 *a2);
 int32_t class_1463eb560__vf0(void);
 
 #ifdef __cplusplus

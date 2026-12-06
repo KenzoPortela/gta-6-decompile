@@ -112,7 +112,7 @@ int32_t sub_140b02ec0(struct s_1402c5300_1 *a1, struct s_140b02ec0_1 *a2)
             sub_1455db994();
             v19 = v12->f0x12ea_16;
             v20 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-            v12->f0x12ea_16 = v19 + 1;
+            v12->f0x12ea_16 = (uint32_t)v19 + 1;
             if (v20->f0x8_8 != 0) {
                 v21 = v19;
             } else {

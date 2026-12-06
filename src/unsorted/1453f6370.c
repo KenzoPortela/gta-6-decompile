@@ -18,7 +18,7 @@
 float sub_1453f6370(struct s_1453f6370_0 *a1, struct s_1453f6370_1 *a2)
 {
     struct s_1453f6370_35 *v1;
-    bool v2;
+    bool v2, v25, v26;
     uint128_t v3, v13, v16, v17, v18, v21;
     uint32_t v4, v9, v23;
     struct s_1453f6370_37 *v5;
@@ -26,11 +26,11 @@ float sub_1453f6370(struct s_1453f6370_0 *a1, struct s_1453f6370_1 *a2)
     struct s_1453f6370_38 *v7;
     struct s_1453f6370_40 *v8;
     struct s_144ec2da0_0 *v10;
-    float v11, v12, v19, v20, v26, v27;
+    float v11, v12, v19, v20, v28, v29;
     struct s_1453f6370_34 *v14, *v24;
-    uint64_t v15, v28;
+    uint64_t v15, v30;
     struct s_1453f6370_43 *v22;
-    void *v25;
+    void *v27;
 
     v1 = (struct s_1453f6370_35 *)sub_14083ebc0(*(uint64_u *)(a1->f0x10_64 + 64));
     v2 = v1 != NULL;
@@ -107,7 +107,8 @@ float sub_1453f6370(struct s_1453f6370_0 *a1, struct s_1453f6370_1 *a2)
         return 0.0f;
     }
     if ((int32_t)a2->f0x18_32 < 2) {
-        if (f32_lessgreater(v12, 0.0f) || f32_unordered(v12, 0.0f) || !(v11 > 0.8f)) {
+        v25 = f32_unordered(v12, 0.0f);
+        if (f32_lessgreater(v12, 0.0f) || v25 || !(v11 > 0.8f)) {
             a1->f0x554_32 = 0;
             return 0.0f;
         }
@@ -120,33 +121,34 @@ float sub_1453f6370(struct s_1453f6370_0 *a1, struct s_1453f6370_1 *a2)
             a1->f0x554_32 = 0;
             return 0.0f;
         }
-        if (v12 != 0.0f) {
+        v26 = f32_unordered(v12, 0.0f);
+        if (f32_lessgreater(v12, 0.0f) || v26) {
             a1->f0x554_32 = 0;
             return 0.0f;
         }
     }
-    v25 = (void *)sub_144da3240(v24);
-    if ((uint8_t)VCALL(v25, 144)(v25, 1)   != 0) {
+    v27 = (void *)sub_144da3240(v24);
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v27, 144))(v27, 1)   != 0) {
         a1->f0x554_32 = 0;
         return 0.0f;
     }
-    v26 = a1->f0x554_f32 + *(float_u *)&g_14abbef4c;
-    a1->f0x554_f32 = v26;
-    if (!(v26 > 0.15f)) {
+    v28 = a1->f0x554_f32 + *(float_u *)&g_14abbef4c;
+    a1->f0x554_f32 = v28;
+    if (!(v28 > 0.15f)) {
         return 0.0f;
     }
-    v27 = f32_fma(v26, 3.3333333f, -0.5f);
-    v23 = as_u32(v27);
-    if (!(1.0f > v27)) {
+    v29 = f32_fma(v28, 3.3333333f, -0.5f);
+    v23 = as_u32(v29);
+    if (!(1.0f > v29)) {
         v23 = 0x3f800000;
-    } else if (!(v27 > 0.0f)) {
+    } else if (!(v29 > 0.0f)) {
         return as_f32(v23);
     }
 L_b36:
     a2->f0x0_f32 = f32_max_x86(0.0f, f32_fma(v22->f0x64_f32, 1.2f, -0.24000001f));
     a2->f0xc_32 = v22->f0xa8_32;
-    v28 = v22->f0x6c_64;
-    a2->f0x4_64 = ((uint64_t)(uint32_t)v28 << 32) | (uint32_t)(v28 >> 32);
+    v30 = v22->f0x6c_64;
+    a2->f0x4_64 = ((uint64_t)(uint32_t)v30 << 32) | (uint32_t)(v30 >> 32);
     a2->f0x18_32 = (int16_t)v22->f0x54_16;
     a2->f0x20_32 = v22->f0x5a_8;
     a2->f0x10_32 = v22->f0x68_32;

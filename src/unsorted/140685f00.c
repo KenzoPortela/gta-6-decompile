@@ -42,29 +42,32 @@ void sub_140685f00(struct s_140685f00_0 *a1, uint32_t a2, uint8_t a3)
 void sub_140685fc0(struct s_140685fc0_0 *a1, int32_t a2, uint8_t a3)
 {
     int32_t v1;
-    uint32_t v2;
-    void *v3;
-    uint64_t v4;
+    uint8_t v2;
+    uint32_t v3;
+    void *v4;
+    uint64_t v5, v6;
 
     v1 = a1->f0xe20_32;
+    v2 = v1 <= a2;
     if (v1 == a2) {
         return;
     }
-    if (((v1 <= a2) | a3) == 0) {
+    if ((v2 | a3) == 0) {
         return;
     }
     a1->f0xe20_32 = a2;
     if ((a1->f0x43c_32 & 0xfffffffe) == 4) {
         sub_1450f99e0((void *)a1 + 3648, a1);
     }
-    v2 = a1->f0x93c_32;
-    if (v2 != 0) {
-        v3 = (void *)a1->f0x940_64;
-        v4 = 0;
+    v3 = a1->f0x93c_32;
+    if (v3 != 0) {
+        v4 = (void *)a1->f0x940_64;
+        v5 = (uint64_t)v3 << 3;
+        v6 = 0;
         do {
-            sub_140686040(*(uint64_u *)(v3 + v4));
-            v4 = v4 + 8;
-        } while ((uint64_t)v2 << 3 != v4);
+            sub_140686040(*(uint64_u *)(v4 + v6));
+            v6 = v6 + 8;
+        } while (v5 != v6);
     }
     return;
 }
@@ -73,19 +76,20 @@ void sub_140686040(struct s_140686040_0 *a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3, v5;
-    struct s_140686040_32 *v4;
+    uint64_t v3, v4, v6;
+    struct s_140686040_32 *v5;
 
     v1 = a1->f0x2d4_32;
     if (v1 != 0 && (a1->f0x6b_8 & 8) == 0) {
         v2 = (void *)a1->f0x2d8_64;
-        v3 = 0;
+        v3 = (uint64_t)v1 << 3;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(v2 + v3);
-            v5 = sub_140241990(a1->f0x18_64, (uint8_t)((v4->f0x8_32 & 2) >> 1), a1);
-            VCALL(v4, 1)(v4, (uint32_t)v5);
-            v3 = v3 + 8;
-        } while ((uint64_t)v1 << 3 != v3);
+            v5 = *(ptr_u *)(v2 + v4);
+            v6 = sub_140241990(a1->f0x18_64, (uint8_t)((v5->f0x8_32 & 2) >> 1), a1);
+            VCALL(v5, 1)(v5, (uint32_t)v6);
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
     return;
 }

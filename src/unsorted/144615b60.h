@@ -17,7 +17,9 @@ struct class_146641da8 * ctor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146641da8) == 88, "");
 
-void sub_144615b60(void);
+struct class_146641da8;
+
+struct class_146641da8 *sub_144615b60(void);
 
 #ifdef __cplusplus
 }

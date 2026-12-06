@@ -67,7 +67,9 @@ void sub_141031f10(struct class_1462f8ca0 *a1, struct s_141031f10_1 *a2)
             v12 = *(ptr_u *)&g_14abb6918;
             v13 = v11 & 0x1ffff;
             v14 = *(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2));
-            if ((~v14 & v12->f0x30_32) != 0 || (v14 & 0x7fe0000) != (v11 & 0xfffe0000)) {
+            if ((~v14 & v12->f0x30_32) != 0) {
+                v15 = v11;
+            } else if ((v14 & 0x7fe0000) != (v11 & 0xfffe0000)) {
                 v15 = v11;
             } else {
                 v16 = (void *)v12->f0x0_64;

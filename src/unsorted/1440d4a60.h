@@ -42,12 +42,14 @@ struct s_1440d5500_0;
 struct s_1440d5540_0;
 struct s_140006c10_32;
 struct s_140006c10_32;
+#define s_14501f900_0 class_14653e240
+struct class_14653e240;
 
 void sub_1440d4a60(struct s_1440d4a60_0 *a1, uint128_t a2, uint64_t a3, uint32_t a4, uint8_t a5);
-void sub_1440d5500(struct s_1440d5500_0 *a1);
+uint64_t sub_1440d5500(struct s_1440d5500_0 *a1);
 void sub_1440d5540(struct s_1440d5540_0 *a1);
 uint64_t sub_1440d5660(void *a1);
-void sub_1440d56a0(void *a1);
+struct s_14501f900_0 *sub_1440d56a0(void *a1);
 void sub_1440d56d0(uint64_t a1, uint8_t a2, struct s_1440d56d0_2 *a3, struct s_1440d56d0_3 *a4, uint8_t a5, uint32_t a6);
 
 #ifdef __cplusplus

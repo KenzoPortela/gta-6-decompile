@@ -99,8 +99,8 @@ void sub_141407eb0(struct s_141407eb0_0 *a1, struct s_141407eb0_1 *a2, struct s_
                 a1->f0x270_8 = 1;
             }
             v7 = v7 + 1;
-            if (v7 >= a2->f0x14_32) break;
             v6 = v6 + 20;
+            if (v7 >= a2->f0x14_32) break;
         }
     }
     if (a2->f0x24_32 == 0) {
@@ -142,8 +142,8 @@ void sub_141407eb0(struct s_141407eb0_0 *a1, struct s_141407eb0_1 *a2, struct s_
             a1->f0x270_8 = 1;
         }
         v23 = v23 + 1;
-        if (v23 >= a2->f0x24_32) break;
         v22 = v22 + 20;
+        if (v23 >= a2->f0x24_32) break;
     }
     return;
 }

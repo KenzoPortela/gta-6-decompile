@@ -19,11 +19,11 @@ int32_t class_14629c4d0::vf97(struct s_1400016d0_33 *a2)
     struct s_140493a30_0 *v3;
 
     if (a2 == NULL) {
-        sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
+        sub_140d27cf0(this, a2);
         return 7;
     }
     if ((uint8_t)sub_144ef6160(a2) == 0) {
-        sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
+        sub_140d27cf0(this, a2);
         return 7;
     }
     v1 = (struct s_1426bc3d0_32 *)sub_1404e2c40(this->f0xf4_32);
@@ -36,6 +36,6 @@ int32_t class_14629c4d0::vf97(struct s_1400016d0_33 *a2)
             }
         }
     }
-    sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
+    sub_140d27cf0(this, a2);
     return 7;
 }

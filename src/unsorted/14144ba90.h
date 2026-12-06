@@ -53,7 +53,7 @@ int8_t sub_14144bf70(void *a1, void *a2, void *a3, void *a4);
 int8_t sub_14144bfc0(void *a1, void *a2, void *a3, void *a4);
 int8_t sub_14144c030(void *a1, void *a2);
 int32_t sub_14144c0c0(struct s_14144c0c0_0 *a1);
-uint128_t sub_14144c110(struct s_14144c110_0 *a1, struct s_14144c110_1 *a2);
+void sub_14144c110(struct s_14144c110_0 *a1, struct s_14144c110_1 *a2);
 
 #ifdef __cplusplus
 }

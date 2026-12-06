@@ -28,11 +28,11 @@ int8_t sub_1452dd880(struct s_1452dd880_0 *a1, void *a2)
                 }
             }
             v3 = v3 - 1;
+            v2 = (void *)v2 - 192;
             if (v3 < 2) {
                 v4 = 0;
                 break;
             }
-            v2 = (void *)v2 - 192;
         }
     } else {
         v4 = 0;

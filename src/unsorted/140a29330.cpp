@@ -12,10 +12,10 @@
 #include "unsorted/1450f85a0.h"
 #include "unsorted/1452ef740.h"
 
-void class_1463de920::vf16()
+uint64_t class_1463de920::vf16()
 {
     sub_140a29370(((struct s_14022d310_0 *)(*(uint64_u *)&g_1492d7930)), (uint64_t)1 << (this->f0xc_8 & 0x3f));
-    sub_140a293f0((uint64_t)1 << (this->f0xc_8 & 0x3f)); return;
+    return sub_140a293f0((uint64_t)1 << (this->f0xc_8 & 0x3f));
 }
 
 void sub_140a29370(struct s_140a29370_0 *a1, uint64_t a2)
@@ -44,7 +44,7 @@ void sub_140a29370(struct s_140a29370_0 *a1, uint64_t a2)
     return;
 }
 
-void sub_140a293f0(uint64_t a1)
+uint64_t sub_140a293f0(uint64_t a1)
 {
     struct s_140a293f0_32 *v1, *v2, *v5, *v6, *v7;
     struct s_140a293f0_33 *v3;
@@ -54,8 +54,7 @@ void sub_140a293f0(uint64_t a1)
     sub_140347fd0(&local_20, ((struct s_1400716e0_0 *)(&g_14ab4e8d0)));
     v1 = ((struct s_140a293f0_32 *)(*(ptr_u *)&g_14ab4e8f8));
     if (v1 == NULL) {
-        sub_1402c59f0(((struct s_140007c20_0 *)(local_20)));
-        return;
+        return sub_1402c59f0(((struct s_140007c20_0 *)(local_20)));
     }
     for (;;) {
         v2 = (struct s_140a293f0_32 *)v1->f0x10_64;
@@ -89,8 +88,7 @@ void sub_140a293f0(uint64_t a1)
             for (;;) {
                 v1 = (struct s_140a293f0_32 *)v7->f0x18_64;
                 if (v1 == NULL) {
-                    sub_1402c59f0(((struct s_140007c20_0 *)(local_20)));
-                    return;
+                    return sub_1402c59f0(((struct s_140007c20_0 *)(local_20)));
                 }
                 if ((uint64_t)v7 != (v1->f0x8_64 & 0xfffffffffffffffe)) break;
                 v7 = v1;

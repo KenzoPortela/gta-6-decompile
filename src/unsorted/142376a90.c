@@ -5,10 +5,10 @@
 
 void sub_142376a90(void *a1, int64_t a2, uint64_t a3, uint64_t a4)
 {
-    int64_t v1, v2, v3, v12;
-    uint64_t v4, v6, v10, v14;
-    void *v5, *v11, *v13;
-    uint32_t v7, v8, v9, v15, v16, v17;
+    int64_t v1, v2, v3, v5, v6, v14;
+    uint64_t v4, v8, v12, v16;
+    void *v7, *v13, *v15;
+    uint32_t v9, v10, v11, v17, v18, v19;
     uint64_t local_88;
     uint64_t local_80;
     uint64_t local_78;
@@ -24,50 +24,52 @@ void sub_142376a90(void *a1, int64_t a2, uint64_t a3, uint64_t a4)
         v3 = local_88;
         do {
             v4 = v3 << 1;
-            v5 = a1 + (v3 << 4);
-            v6 = *(uint64_u *)(v5 + 16);
-            local_78 = *(uint64_u *)(v5 + 8);
-            local_80 = v6;
+            v5 = v4 + 2;
+            v6 = v4 + 1;
+            v7 = a1 + (v3 << 4);
+            v8 = *(uint64_u *)(v7 + 16);
+            local_78 = *(uint64_u *)(v7 + 8);
+            local_80 = v8;
             sub_145472600(local_70, &local_80);
-            v7 = *(uint32_u *)&local_70[12];
-            v8 = *(uint32_u *)((uint64_t)(v7 & 0xf) * 536 + ((uint64_t)(v7 >> 4) * 8592 + *(uint64_u *)local_70) + 548);
-            sub_145472600(local_70, &local_78);
             v9 = *(uint32_u *)&local_70[12];
-            a2 = v8 >= *(uint32_u *)((uint64_t)(v9 & 0xf) * 536 + ((uint64_t)(v9 >> 4) * 8592 + *(uint64_u *)local_70) + 548) ? v4 + 2 : v4 + 1;
+            v10 = *(uint32_u *)((uint64_t)(v9 & 0xf) * 536 + ((uint64_t)(v9 >> 4) * 8592 + *(uint64_u *)local_70) + 548);
+            sub_145472600(local_70, &local_78);
+            v11 = *(uint32_u *)&local_70[12];
+            a2 = v10 >= *(uint32_u *)((uint64_t)(v11 & 0xf) * 536 + ((uint64_t)(v11 >> 4) * 8592 + *(uint64_u *)local_70) + 548) ? v5 : v6;
             *(uint64_u *)(a1 + (v3 << 3)) = *(uint64_u *)(a1 + (a2 << 3));
             v3 = a2;
         } while (v3 < v2);
     }
-    v10 = *(uint64_u *)&local_70[32];
-    if (((uint8_t)v10 & 1) == 0 && a2 == v2) {
+    v12 = *(uint64_u *)&local_70[32];
+    if (((uint8_t)v12 & 1) == 0 && a2 == v2) {
         a2 = *(uint64_u *)&local_70[24];
-        *(uint64_u *)(a1 + (v2 << 3)) = *(uint64_u *)(a1 + (v10 << 3) - 8);
+        *(uint64_u *)(a1 + (v2 << 3)) = *(uint64_u *)(a1 + (v12 << 3) - 8);
     }
-    v11 = *(ptr_u *)&local_70[40];
+    v13 = *(ptr_u *)&local_70[40];
     if (a2 <= (int64_t)local_88) {
-        v12 = a2;
-        *(uint64_u *)(a1 + (v12 << 3)) = *(uint64_u *)v11;
+        v14 = a2;
+        *(uint64_u *)(a1 + (v14 << 3)) = *(uint64_u *)v13;
         return;
     }
     do {
-        v12 = (a2 - 1) >> 1;
-        v13 = a1 + (v12 << 3);
-        v14 = *(uint64_u *)v13;
-        local_78 = *(uint64_u *)v11;
-        local_80 = v14;
+        v14 = (a2 - 1) >> 1;
+        v15 = a1 + (v14 << 3);
+        v16 = *(uint64_u *)v15;
+        local_78 = *(uint64_u *)v13;
+        local_80 = v16;
         sub_145472600(local_70, &local_80);
-        v15 = *(uint32_u *)&local_70[12];
-        v16 = *(uint32_u *)((uint64_t)(v15 & 0xf) * 536 + ((uint64_t)(v15 >> 4) * 8592 + *(uint64_u *)local_70) + 548);
-        sub_145472600(local_70, &local_78);
         v17 = *(uint32_u *)&local_70[12];
-        if (v16 >= *(uint32_u *)((uint64_t)(v17 & 0xf) * 536 + ((uint64_t)(v17 >> 4) * 8592 + *(uint64_u *)local_70) + 548)) {
-            v12 = a2;
-            *(uint64_u *)(a1 + (v12 << 3)) = *(uint64_u *)v11;
+        v18 = *(uint32_u *)((uint64_t)(v17 & 0xf) * 536 + ((uint64_t)(v17 >> 4) * 8592 + *(uint64_u *)local_70) + 548);
+        sub_145472600(local_70, &local_78);
+        v19 = *(uint32_u *)&local_70[12];
+        if (v18 >= *(uint32_u *)((uint64_t)(v19 & 0xf) * 536 + ((uint64_t)(v19 >> 4) * 8592 + *(uint64_u *)local_70) + 548)) {
+            v14 = a2;
+            *(uint64_u *)(a1 + (v14 << 3)) = *(uint64_u *)v13;
             return;
         }
-        *(uint64_u *)(a1 + (a2 << 3)) = *(uint64_u *)v13;
-        a2 = v12;
+        *(uint64_u *)(a1 + (a2 << 3)) = *(uint64_u *)v15;
+        a2 = v14;
     } while (a2 > (int64_t)local_88);
-    *(uint64_u *)(a1 + (v12 << 3)) = *(uint64_u *)v11;
+    *(uint64_u *)(a1 + (v14 << 3)) = *(uint64_u *)v13;
     return;
 }

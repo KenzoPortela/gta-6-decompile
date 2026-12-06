@@ -8,14 +8,14 @@
 void sub_141d268b0(uint32_t a1)
 {
     struct s_141d268b0_32 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = (struct s_141d268b0_32 *)sub_144e591d0(a1);
     if (v1 != NULL) {
         v2 = v1->f0x10_32;
         if (((uint8_t)v2 & 8) != 0) {
             v1->f0x10_32 = v2 & 0xfffffff7;
-            *(uint32_u *)&g_14a210dc4 = *(uint32_u *)&g_14a210dc4 - 1;
+            v3 = atomic_add32((uint64_t)&g_14a210dc4, 0xffffffff);
         }
     }
     return;

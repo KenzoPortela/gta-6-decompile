@@ -18,6 +18,6 @@ struct class_1465ba5a0 *class_146647560::vf1()
 struct class_1465ba5a0 *class_1465ba5a0::ctor_2(struct class_146647560 *a2)
 {
     this->ctor(a2);
-    this->vt = ((struct class_1465ba5a0_vtbl *)((void *)&g_1465ba5a0));
+    this->vt = (void *)&g_1465ba5a0;
     return this;
 }

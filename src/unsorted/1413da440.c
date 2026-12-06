@@ -4,9 +4,9 @@
 #include "unsorted/140049600.h"
 #include "unsorted/14006b940.h"
 
-int32_t sub_1413da440(struct class_1461d7020 *a1, void *a2, void *a3)
+void sub_1413da440(struct class_1461d7020 *a1, void *a2, void *a3)
 {
-    uint32_t v1, v3, v8;
+    uint32_t v1, v3;
     uint8_t v2;
     uint64_t v4, v5, v6, v7;
     uint8_t local_40[48];
@@ -35,7 +35,7 @@ int32_t sub_1413da440(struct class_1461d7020 *a1, void *a2, void *a3)
     }
     if (v1 != 1) {
         if (v1 == 0) {
-            return v1;
+            return;
         }
         v2 = a1->f0x748c_32;
         if ((v2 & 1) == 0) {
@@ -73,7 +73,6 @@ L_1413da594:
     v6 = *(uint64_u *)&g_146df5b88;
     v7 = (uint64_t)(uint32_t)v6 * 0x5cdcfaa7 + (v6 >> 32);
     *(uint64_u *)&g_146df5b88 = v7;
-    v8 = *(uint32_u *)(local_40 + ((uint64_t)f32_to_i32_trunc((float)(int32_t)v1 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v7 & 0x7fff)) << 2) + 44);
-    *(uint32_u *)a3 = v8;
-    return v8;
+    *(uint32_u *)a3 = *(uint32_u *)(local_40 + ((uint64_t)f32_to_i32_trunc((float)(int32_t)v1 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v7 & 0x7fff)) << 2) + 44);
+    return;
 }

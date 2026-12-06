@@ -9,10 +9,10 @@
 int8_t class_1465a3620::vf4(struct s_140014650_34 *a2)
 {
     uint32_t v1, v2;
-    uint64_t v3, v4, v5, v6, v7, v9, v10;
-    uint128_t v8, v11;
+    uint64_t v3, v4, v5, v6, v7, v9, v10, v11;
+    uint128_t v8, v12;
 
-    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(((struct s_1402fe490_32 *)(a2))) == 0) {
+    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(a2) == 0) {
         return 0;
     }
     v1 = this->f0x1c_32;
@@ -32,16 +32,17 @@ int8_t class_1465a3620::vf4(struct s_140014650_34 *a2)
     if ((v_shuffle32x4(v8, v8, 0, 0, 5, 5) & u128(0x8000000000000000, 0x8000000000000000)) != 0) {
         return 0;
     }
-    v9 = 0;
+    v9 = v3 - 1;
+    v10 = 0;
     for (;;) {
-        if (v3 - 1 == v9) {
-            v9 = v3;
+        if (v9 == v10) {
+            v10 = v3;
             break;
         }
-        v10 = v9 << 3;
-        v9 = v9 + 1;
-        v11 = v_fcmp_une32x4((uint128_t)*(uint64_u *)(v6 + v10 + 8), (uint128_t)*(uint64_u *)(v7 + v10 + 8));
-        if ((v_shuffle32x4(v11, v11, 0, 0, 5, 5) & u128(0x8000000000000000, 0x8000000000000000)) != 0) break;
+        v11 = v10 << 3;
+        v10 = v10 + 1;
+        v12 = v_fcmp_une32x4((uint128_t)*(uint64_u *)(v6 + v11 + 8), (uint128_t)*(uint64_u *)(v7 + v11 + 8));
+        if ((v_shuffle32x4(v12, v12, 0, 0, 5, 5) & u128(0x8000000000000000, 0x8000000000000000)) != 0) break;
     }
-    return v9 >= v3;
+    return v10 >= v3;
 }

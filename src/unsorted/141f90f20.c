@@ -16,16 +16,17 @@
 
 void sub_141f90f20(void)
 {
-    float v1, v8, v9, v10;
-    uint32_t v2, v4, v5, v6, v13, v14, v15, v17, v18;
+    float v1, v8, v9, v10, v11, v12;
+    uint32_t v2, v4, v5, v6, v15, v16, v17, v19, v20;
     uint64_t v3;
     struct s_141f90f20_33 *v7;
-    struct s_141f90f20_35 *v11;
-    struct s_141f90f20_36 *v12;
-    struct s_141f90f20_37 *v16;
-    struct s_144e6cf90_0 *v19;
-    struct s_141f90f20_40 *v20;
-    struct s_141f90f20_41 *v21;
+    struct s_141f90f20_35 *v13;
+    struct s_141f90f20_36 *v14;
+    struct s_141f90f20_37 *v18;
+    void *v21;
+    struct s_144e6cf90_0 *v22;
+    struct s_141f90f20_40 *v23;
+    struct s_141f90f20_41 *v24;
     uint32_t local_120;
     uint32_t local_11c;
     uint32_t local_118;
@@ -56,38 +57,41 @@ void sub_141f90f20(void)
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v11 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+    v11 = 1.0f / v8;
+    v12 = v10 * as_f32(as_u32(v9) ^ 0x80000000);
+    v13 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
     if ((uint8_t)sub_144db7900(v7, local_108) != 0) {
-        v12 = (struct s_141f90f20_36 *)v7->f0x0_64;
-        v13 = ((uint32_t)v12->f0xc_16 & 0xfff) * v12->f0x8_32;
-        *(uint32_u *)&local_108[12] = v13;
-        *(uint32_u *)&local_108[8] = v13;
+        v14 = (struct s_141f90f20_36 *)v7->f0x0_64;
+        v15 = ((uint32_t)v14->f0xc_16 & 0xfff) * v14->f0x8_32;
+        *(uint32_u *)&local_108[12] = v15;
+        *(uint32_u *)&local_108[8] = v15;
     }
-    v14 = local_118;
-    v15 = local_11c;
-    v16 = *(ptr_u *)local_108;
-    v16->f0x0_64 = *(uint128_t *)&local_108[64];
-    v16->f0x8_32 = v14;
-    v16->f0xc_32 = 0x40000000;
-    v16->f0x10_f32 = v10;
-    v16->f0x14_f32 = v10 * as_f32(as_u32(v9) ^ 0x80000000);
-    v16->f0x18_32 = v2;
-    v16->f0x1c_32 = v15;
-    v17 = local_120;
-    v18 = local_114;
-    v16->f0x20_64 = v3;
-    v16->f0x28_32 = v4;
-    v16->f0x2c_32 = v5;
-    v16->f0x30_32 = v6;
-    v16->f0x34_32 = v17;
-    v16->f0x38_f32 = v1;
-    v16->f0x3c_f32 = 1.0f / v8;
-    v16->f0x40_64 = 0x3f8000003f800000;
-    v16->f0x48_32 = v18;
-    v16->f0x4c_8 = 1;
+    v16 = local_118;
+    v17 = local_11c;
+    v18 = *(ptr_u *)local_108;
+    v18->f0x0_64 = *(uint128_t *)&local_108[64];
+    v18->f0x8_32 = v16;
+    v18->f0xc_32 = 0x40000000;
+    v18->f0x10_f32 = v10;
+    v18->f0x14_f32 = v12;
+    v18->f0x18_32 = v2;
+    v18->f0x1c_32 = v17;
+    v19 = local_120;
+    v20 = local_114;
+    v18->f0x20_64 = v3;
+    v18->f0x28_32 = v4;
+    v18->f0x2c_32 = v5;
+    v18->f0x30_32 = v6;
+    v18->f0x34_32 = v19;
+    v18->f0x38_f32 = v1;
+    v18->f0x3c_f32 = v11;
+    v18->f0x40_64 = 0x3f8000003f800000;
+    v18->f0x48_32 = v20;
+    v18->f0x4c_8 = 1;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
+    v21 = (void *)v13 + 4776;
     sub_144e8abd0(local_108);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -95,15 +99,15 @@ void sub_141f90f20(void)
             sub_1455db994();
         }
     }
-    v19 = *(ptr_u *)&g_1485644c0;
-    v20 = (struct s_141f90f20_40 *)v11->f0x12a8_64;
-    v21 = *(ptr_u *)((void *)v19 + ((uint64_t)(uint32_t)sub_144e6cf90(v19) << 3));
-    if (v21 != NULL) {
-        if ((uint16_t)((uint32_t)v21->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
-            v20->f0x121a4_8 = 1;
+    v22 = *(ptr_u *)&g_1485644c0;
+    v23 = *(ptr_u *)v21;
+    v24 = *(ptr_u *)((void *)v22 + ((uint64_t)(uint32_t)sub_144e6cf90(v22) << 3));
+    if (v24 != NULL) {
+        if ((uint16_t)((uint32_t)v24->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+            v23->f0x121a4_8 = 1;
             *(uint32_u *)local_10e = 0xffffffff;
             *(uint16_u *)&local_10e[4] = 0xffff;
-            sub_144dbce00(v20, 0, v21, local_10e, 263);
+            sub_144dbce00(v23, 0, v24, local_10e, 263);
         }
     }
     return;

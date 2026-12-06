@@ -2,15 +2,13 @@
 #include "imports.h"
 #include "unsorted/140a8cc40.h"
 
-int8_t sub_140a8cc40(void *a1, void *a2, void *a3, uint8_t a4, uint64_t a5, uint32_t a6)
+void sub_140a8cc40(void *a1, void *a2, void *a3, uint8_t a4, uint64_t a5, uint32_t a6)
 {
     float v1, v35, v38, v43, v46;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v36, v37, v39, v40, v41, v42,
-        v44, v45, v47, v48, v49, v50, v52, v55, v56;
+        v44, v45, v47, v48, v49, v50, v52, v53, v54;
     bool v51;
-    uint32_t v53, v57;
-    uint8_t v54, v58, v59;
 
     v1 = as_f32(a6);
     v2 = *(uint128_t *)(a1 + 16);
@@ -74,7 +72,7 @@ int8_t sub_140a8cc40(void *a1, void *a2, void *a3, uint8_t a4, uint64_t a5, uint
     }
     v46 = as_f32((uint32_t)v37) - v1;
     v47 = insert128(v37, as_u32(v46), 0, 32);
-    if (__builtin_expect(!!(((uint8_t)(v_fcmp_olt32x4(v37, v41) >> 64) & 1) != 0), 0)) {
+    if (((uint8_t)(v_fcmp_olt32x4(v37, v41) >> 64) & 1) != 0) {
         v41 = v_shuffle32x4(v41, v37, 0, 1, 6, 3);
     } else {
         v42 = v_shuffle32x4(v42, v_fmax_x86_32x4(v45, v42), 0, 1, 6, 3);
@@ -98,25 +96,20 @@ int8_t sub_140a8cc40(void *a1, void *a2, void *a3, uint8_t a4, uint64_t a5, uint
     } else {
         v52 = v50;
     }
-    v53 = movemask32x4(v_fcmp_ole32x4(v52, v49));
-    v54 = ~(uint8_t)v53;
-    if ((v54 & 7) != 0) {
-        return v54;
+    if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v52, v49)) & 7) != 0) {
+        return;
     }
-    v55 = v_shuffle32x4(v42, v49, 0, 5, 2, 3);
+    v53 = v_shuffle32x4(v42, v49, 0, 5, 2, 3);
     if (v51) {
-        v56 = v55;
+        v54 = v53;
     } else {
-        v56 = v_shuffle32x4(v55, 0x4cbebc20, 4, 1, 2, 3);
+        v54 = v_shuffle32x4(v53, 0x4cbebc20, 4, 1, 2, 3);
     }
-    v57 = movemask32x4(v_fcmp_ole32x4(v49, v56));
-    v58 = ~(uint8_t)v57;
-    v59 = v58;
-    if (__builtin_expect(!!((v58 & 7) == 0), 0)) {
+    if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v49, v54)) & 7) == 0) {
         if (!v51) {
-            v55 = v50;
+            v53 = v50;
         }
-        *(uint128_t *)a3 = v_shuffle32x4(v49, v55, 4, 1, 2, 3);
+        *(uint128_t *)a3 = v_shuffle32x4(v49, v53, 4, 1, 2, 3);
     }
-    return v59;
+    return;
 }

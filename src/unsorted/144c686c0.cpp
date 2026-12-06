@@ -23,15 +23,15 @@ void class_146712980::vf13()
     if ((this->f0x88_8 & 4) == 0) {
         return;
     }
-    v1 = (struct s_144c686c0_32 *)sub_145228e00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
+    v1 = (struct s_144c686c0_32 *)sub_145228e00((void *)this + 80);
     if (v1 == NULL) {
         return;
     }
     v2 = (struct s_1437e2570_0 *)sub_1406663a0(v1->f0x9c_32);
     if (v2 != NULL) {
-        sub_1403db0b0(((struct s_1400716e0_0 *)(&g_14ab43058)));
+        sub_1403db0b0(&g_14ab43058);
         sub_1437e2570(v2);
-        sub_140522430(((struct s_1400716e0_0 *)(&g_14ab43058)));
+        sub_140522430(&g_14ab43058);
     }
     if (v1->f0x30_8 != 3) {
         return;
@@ -42,9 +42,8 @@ void class_146712980::vf13()
         if ((uint32_t)v4 == v3) {
             return;
         }
-        v5 = *(uint32_u *)&g_14ab4304c;
+        v5 = atomic_cas32((uint64_t)&g_14ab4304c, (uint32_t)v4, (uint32_t)(v4 + 1));
         v6 = (uint32_t)v4 == v5;
-        *(uint32_u *)&g_14ab4304c = v6 ? (uint32_t)(v4 + 1) : v5;
         v7 = v6 ? v4 : (uint64_t)v5;
         if ((uint32_t)v4 != v5) {
             v4 = v7;

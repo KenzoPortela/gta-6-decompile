@@ -4,7 +4,7 @@
 #include "unsorted/14063af30.h"
 #include "unsorted/1443aac60.h"
 
-int8_t sub_1443aacc0(void *a1, int64_t a2, uint64_t a3, struct s_1443aacc0_3 *a4)
+void sub_1443aacc0(void *a1, int64_t a2, uint64_t a3, struct s_1443aacc0_3 *a4)
 {
     int64_t v1, v2, v3, v4, v34;
     uint64_t v5, v6, v7, v20, v21, v36;
@@ -12,7 +12,6 @@ int8_t sub_1443aacc0(void *a1, int64_t a2, uint64_t a3, struct s_1443aacc0_3 *a4
         *v43, *v45, *v47, *v49, *v52, *v54, *v57;
     uint32_t v9, v10, v12, v15, v17, v19, v23, v24, v26, v29, v31, v33, v38, v39, v41, v44, v46, v48,
         v50, v51, v53, v55, v56, v58;
-    uint8_t v59;
     uint64_t local_78;
     uint64_t local_70;
     uint64_t local_68;
@@ -241,7 +240,6 @@ L_b37:
     *(v256_u *)(v49 + 84) = *(v256_u *)((void *)a4 + 84);
     *(uint64_u *)(v49 + 113) = a4->f0x71_64;
     *(uint64_u *)(v49 + 128) = a4->f0x80_64;
-    v59 = a4->f0x88_8;
-    *(uint8_t *)(v49 + 136) = v59;
-    return v59;
+    *(uint8_t *)(v49 + 136) = a4->f0x88_8;
+    return;
 }

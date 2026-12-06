@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14525fc10.h"
 #include "unsorted/140151c40.h"
-#include "unsorted/141722dd0.h"
+#include "unsorted/140180fe0.h"
 #include "unsorted/14503d800.h"
 
 void sub_14525fc10(struct s_14525fc10_0 *a1)
@@ -11,8 +11,7 @@ void sub_14525fc10(struct s_14525fc10_0 *a1)
     void *v2;
     struct s_14503e5b0_0 *v3;
 
-    v1 = a1->f0x8_32;
-    a1->f0x8_32 = v1 - 1;
+    v1 = atomic_add32((uint64_t)&a1->f0x8_32, 0xffffffff);
     if (v1 != 1) {
         return;
     }

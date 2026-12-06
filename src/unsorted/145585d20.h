@@ -16,7 +16,7 @@ _Static_assert(sizeof(struct s_145585d20_33) == 484, "");
 
 extern uint32_t g_149e494e8;
 
-uint64_t sub_145585d20(void);
+void sub_145585d20(void);
 
 #ifdef __cplusplus
 }

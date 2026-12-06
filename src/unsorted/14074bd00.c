@@ -33,7 +33,7 @@ void sub_14074bd00(void *a1, uint32_t a2, struct s_14074bd00_2 *a3)
         }
     }
     if ((uint8_t)v2 == 0) {
-        if ((uint8_t)VCALL(v1, 5)(v1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 5))(v1)   == 0) {
             return;
         }
     }

@@ -19,15 +19,8 @@ extern "C" {
 #define s_141a1dd10_46 s_14000b5b0_33
 #define s_141a1dd10_47 s_1400019e0_34
 #define s_141a1dd10_48 s_1400019e0_34
+#define s_141a1dd10_49 s_140e942d0_16
 
-struct s_141a1dd10_49 {
-    uint8_t _pad_0x0[136];
-    uint64_t f0x88_64;
-    uint8_t _pad_0x90[266];
-    uint8_t f0x19a_8;
-    uint8_t f0x19b_8;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_141a1dd10_49) == 412, "");
 #define s_141a1dd10_37 class_1461f6560
 #define s_141a1dd10_36 class_1462f89e0
 #define s_141a1dd10_0 class_1462f8a10

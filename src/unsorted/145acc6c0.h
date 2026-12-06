@@ -24,8 +24,8 @@ extern uint8_t g_14ab44087;
 extern v128_t g_14ab44088;
 
 void sub_145acc6c0(void);
-int32_t sub_145acc730(void);
-int32_t sub_145acc810(void);
+void sub_145acc730(void);
+void sub_145acc810(void);
 
 #ifdef __cplusplus
 }

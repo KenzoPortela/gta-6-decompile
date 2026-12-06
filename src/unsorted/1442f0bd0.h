@@ -38,7 +38,7 @@ struct s_1442f0bd0_2;
 #define s_1442f1c20_0 class_146699e40
 struct class_146699e40;
 
-uint128_t sub_1442f1bc0(void *a1, void *a2, void *a3);
+void sub_1442f1bc0(void *a1, void *a2, void *a3);
 int8_t sub_1442f1bf0(void *a1, uint8_t a2);
 float sub_1442f1c20(struct s_1442f1c20_0 *a1);
 

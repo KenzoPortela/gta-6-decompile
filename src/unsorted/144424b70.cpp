@@ -19,11 +19,15 @@ uint64_t class_146604e50::vf4(struct s_14004dc20_0 *a2)
     uint128_t local_48;
 
     v1 = (struct s_144424b70_32 *)sub_144e6ea20(a2, this->f0x10_32);
-    if (v1 == NULL || !(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+    if (v1 == NULL) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v3 = (struct s_144e40a00_0 *)sub_1450bb780(v1->f0x9c_32);
+    if (!(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+        v2 = 0;
+        return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
+    }
+    v3 = (struct s_144e40a00_0 *)sub_1450bb780(v1->f0x9c_32, 28);
     if (v3 == NULL) {
         v4 = 0;
     } else {

@@ -7,8 +7,8 @@ void *sub_144fb8980(struct s_144fb8980_0 *a1, uint32_t a2, uint32_t a3)
 {
     uint32_t v1;
     uint16_t v2;
-    void *v3, *v5, *v6;
-    uint64_t v4, v7;
+    void *v3, *v6, *v7;
+    uint64_t v4, v5, v8;
 
     if (a2 != -1) {
         v1 = a2;
@@ -23,18 +23,19 @@ void *sub_144fb8980(struct s_144fb8980_0 *a1, uint32_t a2, uint32_t a3)
     if ((uint8_t)sub_144fb8a10(*(uint32_u *)v3, *(uint32_u *)(v3 + 4), v1, a3) != 0) {
         return v3;
     }
-    v4 = 0;
-    v5 = v3;
+    v4 = (uint64_t)v2 - 1;
+    v5 = 0;
+    v6 = v3;
     do {
-        if ((uint64_t)v2 - 1 == v4) {
+        if (v4 == v5) {
             return v3;
         }
-        v6 = v5 + 56;
-        v7 = sub_144fb8a10(*(uint32_u *)v6, *(uint32_u *)(v5 + 60), v1, a3);
-        v4 = v4 + 1;
-        v5 = v6;
-    } while ((uint8_t)v7 == 0);
-    return v4 < v2 ? v6 : v3;
+        v7 = v6 + 56;
+        v8 = sub_144fb8a10(*(uint32_u *)v7, *(uint32_u *)(v6 + 60), v1, a3);
+        v5 = v5 + 1;
+        v6 = v7;
+    } while ((uint8_t)v8 == 0);
+    return v5 < v2 ? v7 : v3;
 }
 
 int8_t sub_144fb8a10(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4)

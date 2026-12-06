@@ -19,18 +19,18 @@ struct s_1443b40b0_0 *sub_1443b40b0(struct s_1443b40b0_0 *a1)
     return a1;
 }
 
-uint64_t sub_1443b40f0(struct s_1443b40f0_0 *a1, uint16_t a2, uint128_t a3)
+void sub_1443b40f0(struct s_1443b40f0_0 *a1, uint16_t a2, uint128_t a3)
 {
     struct s_1443b40f0_32 *v1;
 
     v1 = (struct s_1443b40f0_32 *)sub_1451d3c80(sub_144da4590(), a2);
     if (v1 != NULL) {
         sub_145026b20((void *)a1 + 1096);
-        v1 = (struct s_1443b40f0_32 *)((sub_140c40d90(v1->f0x45e_16, a1->f0x448_16, a3) & 0xffffffffffffff00) | 1);
+        sub_140c40d90(v1->f0x45e_16, a1->f0x448_16, a3);
         a1->f0x461_8 = 1;
         a1->f0x463_8 = 1;
     }
-    return (uint64_t)v1;
+    return;
 }
 
 void sub_1443b4160(uint32_t a1, uint16_t a2, double a3)

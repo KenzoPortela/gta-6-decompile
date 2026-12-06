@@ -16,8 +16,8 @@ void sub_143324f30(uint64_t a1, struct s_143324f30_1 *a2)
     struct s_143324f30_33 *v2, *v11;
     struct s_143324f30_34 *v4;
     struct s_143324f30_32 *v8, *v10;
-    void *v9;
-    uint64_t v12;
+    void *v9, *v12;
+    uint64_t v13;
     uint32_t local_30;
     uint32_t local_2c;
 
@@ -68,9 +68,10 @@ void sub_143324f30(uint64_t a1, struct s_143324f30_1 *a2)
     if (v9 != NULL) {
         v10 = (struct s_143324f30_32 *)a2->f0x8_64;
         v11 = (struct s_143324f30_33 *)v10->f0x38_64;
-        v12 = (uint64_t)v10->f0x18_32 | 0x100000000;
+        v12 = v9 + 320;
+        v13 = (uint64_t)v10->f0x18_32 | 0x100000000;
         sub_141a7bd10(&local_2c, *(uint32_u *)(v11 != NULL ? (uint64_t)&v11->f0x8_32 : (uint64_t)&g_14671a1d0));
-        sub_145458010(v9 + 320, &local_2c, 2, v12);
+        sub_145458010(v12, &local_2c, 2, v13);
     }
     return;
 }

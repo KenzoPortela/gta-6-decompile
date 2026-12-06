@@ -19,7 +19,7 @@ int32_t class_1464ed990::vf6(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = (void *)sub_144eb7510(((struct s_14019bd30_0 *)(*(uint64_u *)(sub_144da10f0(v1->f0x9c_32) + 1616))), 114);
+        v3 = (void *)sub_144eb7510(*(uint64_u *)(sub_144da10f0(v1->f0x9c_32) + 1616), 114);
         if (v3 == NULL) {
             v2 = 0;
         } else {

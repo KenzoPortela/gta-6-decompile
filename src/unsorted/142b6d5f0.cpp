@@ -3,7 +3,7 @@
 #include "unsorted/142b6d5f0.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/1400189b0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14002fb50.h"
 #include "unsorted/140deb150.h"
 #include "unsorted/1410bf0a0.h"
@@ -21,10 +21,10 @@ int32_t class_146333ee0::vf29()
     uint16_t v4, v5;
     uint32_t local_28;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = (struct s_1410bf0b0_0 *)this->f0x10_64;
     v2 = this->f0x240_32;
-    sub_140debdb0(((struct s_1400016d0_33 *)(v1)), v2, &local_28);
+    sub_140debdb0(v1, v2, &local_28);
     this->f0x2d4_32 = (this->f0x2d4_32 & 0xfffffff7) + ((uint64_t)((local_28 >> 7) & 1) << 3);
     v3 = (struct s_142b6d5f0_32 *)sub_1410bf0a0(v1, v2);
     if (v3 == NULL) {
@@ -78,8 +78,8 @@ void sub_142b6d6d0(struct class_146333ee0 *a1)
 void sub_142b6d710(struct s_142b6d710_0 *a1, struct class_146333ee0 *a2)
 {
     struct s_142b6d710_32 *v1, *v2;
-    struct s_142b6d710_33 *v3, *v4;
-    uint32_t v5, v6;
+    uint32_t v3, v5, v7, v8;
+    struct s_142b6d710_33 *v4, *v6;
 
     if (a2 == NULL) {
         a1->f0x14_16 = 0;
@@ -93,25 +93,23 @@ void sub_142b6d710(struct s_142b6d710_0 *a1, struct class_146333ee0 *a2)
         return;
     }
     if (v1 != NULL) {
-        v1->f0x10_32 = v1->f0x10_32 + 1;
-        v3 = (struct s_142b6d710_33 *)v1->f0x18_64;
-        if (v3 != NULL) {
-            v3->f0x10_32 = v3->f0x10_32 + 1;
+        v3 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
+        v4 = (struct s_142b6d710_33 *)v1->f0x18_64;
+        if (v4 != NULL) {
+            v5 = atomic_add32((uint64_t)&v4->f0x10_32, 1);
         }
         v2 = (struct s_142b6d710_32 *)a1->f0x60_64;
     }
     if (v2 != NULL) {
-        v4 = (struct s_142b6d710_33 *)v2->f0x18_64;
-        v5 = v2->f0x10_32;
-        v2->f0x10_32 = v5 - 1;
-        if (v5 == 1) {
+        v6 = (struct s_142b6d710_33 *)v2->f0x18_64;
+        v7 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
+        if (v7 == 1) {
             VCALL(v2, 0)(v2, 1);
         }
-        if (v4 != NULL) {
-            v6 = v4->f0x10_32;
-            v4->f0x10_32 = v6 - 1;
-            if (v6 == 1) {
-                VCALL(v4, 0)(v4, 1);
+        if (v6 != NULL) {
+            v8 = atomic_add32((uint64_t)&v6->f0x10_32, 0xffffffff);
+            if (v8 == 1) {
+                VCALL(v6, 0)(v6, 1);
             }
         }
     }

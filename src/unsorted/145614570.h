@@ -44,7 +44,7 @@ void sub_145614610(struct s_145614610_0 *a1, void *a2);
 void *sub_145614680(void *a1, void *a2, void *a3, void *a4);
 void sub_1456146f0(uint64_t a1, void *a2, void *a3);
 void sub_145614710(struct s_145614710_0 *a1);
-void sub_145614770(void *a1, void *a2, uint64_t a3);
+void sub_145614770(void *a1, void *a2);
 void sub_1456147f0(struct s_1456147f0_0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus

@@ -5,11 +5,11 @@
 #include "unsorted/140048780.h"
 #include "unsorted/140048a30.h"
 
-int32_t sub_1443d0600(void *a1, void *a2, void *a3)
+void sub_1443d0600(void *a1, void *a2, void *a3)
 {
-    uint32_t v1, v2, v5, v6, v7, v13, v14, v19;
-    bool v3, v8, v10, v15, v17;
-    uint64_t v4, v9, v11, v12, v16, v18;
+    uint32_t v1, v2, v5, v6, v7, v10, v11, v14;
+    bool v3, v8, v12;
+    uint64_t v4, v9, v13;
 
     v1 = *(uint32_u *)a2;
     v2 = *(uint32_u *)a1;
@@ -25,35 +25,29 @@ L_b3:
     v6 = *(uint32_u *)a3;
     v7 = *(uint32_u *)a2;
     v8 = sub_14003bd50(sub_140048a40(v6), "Extra") != 0;
-    v9 = sub_14003bd50(sub_140048a40(v7), "Extra");
-    v10 = v9 == 0;
-    if (v10 ^ v8) {
-        v11 = sub_140048780(v6, 0, 0);
-        v12 = sub_140048780(v7, 0, 0);
-        if ((uint32_t)v11 >= (uint32_t)v12) {
-            return v12;
+    if ((sub_14003bd50(sub_140048a40(v7), "Extra") == 0) ^ v8) {
+        v9 = sub_140048780(v6, 0, 0);
+        if ((uint32_t)v9 >= (uint32_t)sub_140048780(v7, 0, 0)) {
+            return;
         }
     } else if (v8) {
-        return (v9 & 0xffffffffffffff00) | (v10 ^ v8);
+        return;
     }
-    v13 = *(uint32_u *)a3;
+    v10 = *(uint32_u *)a3;
     *(uint32_u *)a3 = *(uint32_u *)a2;
-    *(uint32_u *)a2 = v13;
-    v14 = *(uint32_u *)a1;
-    v15 = sub_14003bd50(sub_140048a40(v13), "Extra") != 0;
-    v16 = sub_14003bd50(sub_140048a40(v14), "Extra");
-    v17 = v16 == 0;
-    if (v17 ^ v15) {
-        v18 = sub_140048780(v13, 0, 0);
-        v12 = sub_140048780(v14, 0, 0);
-        if ((uint32_t)v18 >= (uint32_t)v12) {
-            return v12;
+    *(uint32_u *)a2 = v10;
+    v11 = *(uint32_u *)a1;
+    v12 = sub_14003bd50(sub_140048a40(v10), "Extra") != 0;
+    if ((sub_14003bd50(sub_140048a40(v11), "Extra") == 0) ^ v12) {
+        v13 = sub_140048780(v10, 0, 0);
+        if ((uint32_t)v13 >= (uint32_t)sub_140048780(v11, 0, 0)) {
+            return;
         }
-    } else if (v15) {
-        return (v16 & 0xffffffffffffff00) | (v17 ^ v15);
+    } else if (v12) {
+        return;
     }
-    v19 = *(uint32_u *)a2;
+    v14 = *(uint32_u *)a2;
     *(uint32_u *)a2 = *(uint32_u *)a1;
-    *(uint32_u *)a1 = v19;
-    return (uint64_t)v19;
+    *(uint32_u *)a1 = v14;
+    return;
 }

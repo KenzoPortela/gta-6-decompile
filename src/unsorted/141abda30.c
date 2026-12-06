@@ -7,7 +7,7 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/14014ede0.h"
-#include "unsorted/1401ea720.h"
+#include "unsorted/1401ef860.h"
 #include "unsorted/14021d1d0.h"
 #include "unsorted/1404b0340.h"
 #include "unsorted/1406578a0.h"
@@ -123,12 +123,10 @@ void sub_141abda30(struct class_1463c9590 *a1, struct s_141abda30_1 *a2)
     sub_1430beda0(local_1e8);
     v16 = (struct s_141abda30_36 *)a1->f0x258_64;
     if (v16 != NULL) {
-        v17 = v16->f0x8_32;
-        v16->f0x8_32 = v17 - 1;
+        v17 = atomic_add32((uint64_t)&v16->f0x8_32, 0xffffffff);
         if (v17 == 1) {
             VCALL(v16, 1)(v16);
-            v18 = v16->f0xc_32;
-            v16->f0xc_32 = v18 - 1;
+            v18 = atomic_add32((uint64_t)&v16->f0xc_32, 0xffffffff);
             if (v18 == 1) {
                 VCALL(v16, 2)(v16);
             }

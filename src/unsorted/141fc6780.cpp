@@ -12,7 +12,7 @@ int32_t class_146330ab0::vf28()
     struct s_141fc6780_32 *v1;
     struct s_141fc6780_33 *v2;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = (struct s_141fc6780_32 *)this->f0x10_64;
     if (v1 != NULL && v1->f0x30_8 == 3) {
         v2 = (struct s_141fc6780_33 *)sub_144e63d10(v1->f0x9c_32);

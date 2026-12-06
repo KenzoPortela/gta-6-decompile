@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140485920.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/14000c2b0.h"
 #include "unsorted/14003c8e0.h"
@@ -8,7 +9,6 @@
 #include "unsorted/1400bf270.h"
 #include "unsorted/1400ee6b0.h"
 #include "unsorted/1400febb0.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/140308f80.h"
 #include "unsorted/140386960.h"
 #include "unsorted/14047ee80.h"
@@ -46,7 +46,7 @@
 #include "unsorted/14520f7a0.h"
 #include "unsorted/14549d080.h"
 
-void class_1463cbe70::vf4()
+uint64_t class_1463cbe70::vf4()
 {
     uint32_t v1, v4, v6, v15, v17, v28, v30;
     struct s_140308f90_0 *v2;
@@ -143,7 +143,7 @@ void class_1463cbe70::vf4()
             v21 = *(ptr_u *)(((char *)((void *)v18)) + ((int64_t)v19 << 3) + 32);
             if (v21 == NULL) {
                 v22 = (__clobbered_rdx & 0xffffffffffffff00) | (uint8_t)(sub_144eb7510(v18, 114) != 0);
-            } else if ((uint8_t)VCALL(v21, 50)(v21)   != 0) {
+            } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v21, 50))(v21)   != 0) {
                 v22 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
             } else {
                 v23 = (struct s_140485920_35 *)this->f0x10_64;
@@ -179,7 +179,7 @@ void class_1463cbe70::vf4()
         if (v31 == NULL) {
             v30 = v28;
         } else {
-            class_1461bf888__ctor_5((struct class_1461bf888 *)local_c0);
+            ((struct class_1461bf888 *)((struct class_1461bf888 *)local_c0))->ctor_5();
             if ((uint8_t)sub_145156580(v31->f0x26f0_32, (__clobbered_rdx & 0xffffffffffffff00) | v31->f0x2760_8, *(uint32_u *)&local_c0[64], *(uint32_u *)&local_c0[88]) == 0) {
                 v30 = v28;
             } else {
@@ -190,8 +190,8 @@ void class_1463cbe70::vf4()
     }
     v32 = ((uint64_t)(sub_1450bcca0(v30)));
     if (v32 != 0) {
-        sub_1406c1430(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1144))), ((void *)(v32)));
+        v32 = sub_1406c1430(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 1144))), ((void *)(v32)));
     }
     sub_144ea5b10(((struct s_1409d2a30_0 *)(v3)), 0.0f);
-    return;
+    return v32;
 }

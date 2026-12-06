@@ -25,7 +25,7 @@ int32_t sub_1440ec2c0(void *a1)
         if (v1 == NULL) {
             v2 = 0;
         } else {
-            v2 = (uint32_t)v1->vt->vf22(v1, a1);
+            v2 = ((uint32_t (*)(FD_ANYARGS))v1->vt->vf22)(v1, a1);
         }
         sub_144d9dab0(&g_1498f84e0);
     } else {

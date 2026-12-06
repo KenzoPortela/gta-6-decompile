@@ -12,16 +12,16 @@
 #include "unsorted/14515d910.h"
 #include "unsorted/14546b950.h"
 
-void class_1462e68f0::vf41(uint8_t a2, uint64_t a3, uint8_t a4)
+int32_t class_1462e68f0::vf41(uint8_t a2, uint64_t a3, uint8_t a4)
 {
     uint8_t v1, v2, v3;
-    uint64_t v4, v11, v14;
-    struct s_140604bf0_32 *v5, *v13;
-    uint32_t v6, v9;
+    uint64_t v4, v11, v12, v16;
+    struct s_140604bf0_32 *v5, *v14;
+    uint32_t v6, v9, v15;
     struct s_1401a7390_0 *v7;
     struct s_140604bf0_34 *v8;
     void *v10;
-    struct s_140604bf0_35 *v12;
+    struct s_140604bf0_35 *v13;
 
     v1 = this->f0x30_8;
     v2 = v1;
@@ -51,24 +51,26 @@ void class_1462e68f0::vf41(uint8_t a2, uint64_t a3, uint8_t a4)
                 v9 = v8->f0x1c_32;
                 if (v9 != 0) {
                     v10 = (void *)v8->f0x20_64;
-                    v11 = 0;
+                    v11 = (uint64_t)v9 << 3;
+                    v12 = 0;
                     do {
-                        v12 = ((struct s_140103b90_32 *)(*(ptr_u *)(((char *)(v10)) + v11)));
-                        if (v12->f0x0_64 != 0) {
-                            sub_1405b6590(v12, 1, v4);
+                        v13 = ((struct s_140103b90_32 *)(*(ptr_u *)(((char *)(v10)) + v12)));
+                        if (v13->f0x0_64 != 0) {
+                            sub_1405b6590(v13, 1, v4);
                         }
-                        v11 = v11 + 8;
-                    } while ((uint64_t)v9 << 3 != v11);
+                        v12 = v12 + 8;
+                    } while (v11 != v12);
                 }
             }
         }
     }
 L_b18:
-    v13 = (struct s_140604bf0_32 *)this->f0x38_64;
-    if (v13 != NULL && v13->f0x10_32 != 0) {
-        sub_14546b950(((struct s_140ae7ce0_0 *)(v13)), 1, 0);
+    v14 = (struct s_140604bf0_32 *)this->f0x38_64;
+    if (v14 != NULL && v14->f0x10_32 != 0) {
+        sub_14546b950(((struct s_140ae7ce0_0 *)(v14)), 1, 0);
     }
-    v14 = (uint64_t)this + ((uint32_t)a4 >> 3) + 185;
-    *(uint8_t *)v14 = *(uint8_t *)v14 | (1 << (a4 & 7));
-    return;
+    v15 = (uint32_t)a4 >> 3;
+    v16 = (uint64_t)this + v15 + 185;
+    *(uint8_t *)v16 = *(uint8_t *)v16 | (1 << (a4 & 7));
+    return v15;
 }

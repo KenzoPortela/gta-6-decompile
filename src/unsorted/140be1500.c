@@ -4,7 +4,7 @@
 #include "unsorted/1400065c0.h"
 #include "unsorted/1401175d0.h"
 
-void sub_140be1500(struct s_140be1500_0 *a1)
+int32_t sub_140be1500(struct s_140be1500_0 *a1)
 {
     struct s_140be1500_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -15,7 +15,7 @@ void sub_140be1500(struct s_140be1500_0 *a1)
     v2 = *(uint64_u *)&g_14abce178;
     v3 = (struct s_140be1500_33 *)v1->f0x0_64;
     local_10 = (uint64_t)v3;
-    if (__builtin_expect(!!(((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1), 0)) {
+    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
         v4 = *(uint64_u *)&g_14abce1e8;
         v5 = (uint64_t)&local_10 - v4;
         if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {
@@ -26,7 +26,7 @@ void sub_140be1500(struct s_140be1500_0 *a1)
     }
     v6 = sub_140be1590(v3->f0x10_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint32_t)v6;
-    return;
+    return v6;
 }
 
 uint64_t sub_140be1590(void *a1, uint32_t a2)

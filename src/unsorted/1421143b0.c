@@ -9,17 +9,19 @@
 #include "unsorted/145250ed0.h"
 #include "unsorted/145386ce0.h"
 
-void sub_1421143b0(struct s_140468ae0_0 *a1, struct s_1421143b0_1 *a2)
+void *sub_1421143b0(struct s_140468ae0_0 *a1, struct s_1421143b0_1 *a2)
 {
     struct s_1421143b0_32 *v1;
-    uint32_t v2;
+    void *v2;
+    uint32_t v3;
 
     v1 = (struct s_1421143b0_32 *)sub_140468ae0(a1, 0x1a5b72cc);
     v1->f0x10_32 = 1;
-    if (*(uint8_t *)sub_145386ce0(*(uint64_u *)&g_149e48778, a1, a2) == 1) {
+    v2 = (void *)sub_145386ce0(*(uint64_u *)&g_149e48778, a1, a2);
+    if (*(uint8_t *)v2 == 1) {
         a2->f0xc_32 = v1->f0x4_32;
-        v2 = *(uint32_u *)sub_145250ed0(*(uint64_u *)&g_149e48a88, a1, a2);
-        sub_1406edf20(a2, v2, 2); return;
+        v3 = *(uint32_u *)sub_145250ed0(*(uint64_u *)&g_149e48a88, a1, a2);
+        return sub_1406edf20(a2, v3, 2);
     }
-    return;
+    return v2;
 }

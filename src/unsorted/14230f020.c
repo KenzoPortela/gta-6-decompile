@@ -14,7 +14,7 @@ void sub_14230f020(struct s_14230f020_0 *a1, uint32_t a2)
     v1 = sub_145ba9a80(a1);
     sub_142301ed0(a1);
     sub_145a0ec50(a1, a2);
-    v2 = (uint32_t)VCALL(&a1->f0x8_64, 20)((void *)a1 + 8);
+    v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(&a1->f0x8_64, 20))((void *)a1 + 8);
     sub_145ba9920(a1, 0, (uint32_t)v1 <= v2 ? v2 : (uint32_t)v1, 1, 1);
     return;
 }

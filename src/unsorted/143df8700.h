@@ -13,8 +13,8 @@ struct s_143df8750_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_143df8750_32) == 20, "");
 
-void sub_143df8700(void *a1, uint64_t a2, uint8_t a3);
-void sub_143df8750(void *a1);
+int8_t sub_143df8700(void *a1, uint64_t a2, uint8_t a3);
+int8_t sub_143df8750(void *a1);
 
 #ifdef __cplusplus
 }

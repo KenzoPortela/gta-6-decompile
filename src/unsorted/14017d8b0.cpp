@@ -33,50 +33,50 @@ void *sub_14017d8b0(uint32_t a1)
     }
     switch ((uint64_t)a1) {
     case 0:
-        v1 = (struct class_146209118 *)sub_144d9c160(112);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(112, 16);
         if (v1 == NULL) {
             return NULL;
         }
         ((struct class_14667b950 *)((struct class_14667b950 *)v1))->ctor(1.0f);
         break;
     case 1:
-        v1 = (struct class_146209118 *)sub_144d9c160(128);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(128, 16);
         if (v1 == NULL) {
             return NULL;
         }
         ((struct class_14667b290 *)((struct class_14667b290 *)v1))->ctor();
         break;
     case 2:
-        v1 = (struct class_146209118 *)sub_144d9c160(144);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(144, 16);
         if (v1 == NULL) {
             return NULL;
         }
         ((struct class_14667bba0 *)((struct class_14667bba0 *)v1))->ctor();
         break;
     case 3:
-        v1 = (struct class_146209118 *)sub_144d9c160(112);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(112, 16);
         if (v1 == NULL) {
             return NULL;
         }
         local_18 = u128(0x3f8000003f800000, 0x3f8000003f800000);
-        class_14667b090__ctor((struct class_14667b090 *)v1, &local_18);
+        ((struct class_14667b090 *)((struct class_14667b090 *)v1))->ctor(&local_18);
         break;
     case 4:
-        v1 = (struct class_146209118 *)sub_144d9c160(304);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(304, 16);
         if (v1 == NULL) {
             return NULL;
         }
-        class_14667b510__ctor((struct class_14667b510 *)v1);
+        ((struct class_14667b510 *)((struct class_14667b510 *)v1))->ctor();
         break;
     case 5:
-        v1 = (struct class_146209118 *)sub_144d9c160(336);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(336, 16);
         if (v1 == NULL) {
             return NULL;
         }
         ((struct class_14667b160 *)((struct class_14667b160 *)v1))->ctor_2();
         break;
     case 6:
-        v1 = (struct class_146209118 *)sub_144d9c160(176);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(176, 16);
         if (v1 == NULL) {
             return NULL;
         }
@@ -85,14 +85,14 @@ void *sub_14017d8b0(uint32_t a1)
     case 7: case 10: case 12:
         return NULL;
     case 8:
-        v1 = (struct class_146209118 *)sub_144d9c160(128);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(128, 16);
         if (v1 == NULL) {
             return NULL;
         }
         ((struct class_14667b440 *)((struct class_14667b440 *)v1))->ctor_2();
         break;
     case 9:
-        v1 = (struct class_146209118 *)sub_144d9c160(128);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(128, 16);
         if (v1 == NULL) {
             return NULL;
         }
@@ -124,21 +124,21 @@ void *sub_14017d8b0(uint32_t a1)
         *(uint128_t *)(((char *)((void *)v1)) + 112) = 0;
         return (void *)v1;
     case 11:
-        v1 = (struct class_146209118 *)sub_144d9c160(176);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(176, 16);
         if (v1 == NULL) {
             return NULL;
         }
         ((struct class_14667b6b0 *)((struct class_14667b6b0 *)v1))->ctor();
         break;
     case 13:
-        v1 = (struct class_146209118 *)sub_144d9c160(256);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(256, 16);
         if (v1 == NULL) {
             return NULL;
         }
         ((struct class_14667baa0 *)((struct class_14667baa0 *)v1))->ctor();
         break;
     case 14:
-        v1 = (struct class_146209118 *)sub_144d9c160(144);
+        v1 = (struct class_146209118 *)((uint64_t (*)(FD_ANYARGS))sub_144d9c160)(144, 16);
         if (v1 == NULL) {
             return NULL;
         }

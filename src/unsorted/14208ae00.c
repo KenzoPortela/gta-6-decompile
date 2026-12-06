@@ -49,7 +49,7 @@ int8_t sub_14208ae00(struct s_14208ae00_0 *a1, struct s_14208ae00_1 *a2)
             if (v7 == NULL) {
                 v5 = 0;
             } else {
-                ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v7->f0x20_64,   &v8,   &v9);
+                sub_144ee9db0(v7->f0x20_64,   &v8,   &v9);
                 if (f32_lessgreater(as_f32((uint32_t)v9), 1.0f) || f32_unordered(as_f32((uint32_t)v9), 1.0f)) {
                     if ((a2->f0x154_8 & 1) == 0) {
                         return 1;

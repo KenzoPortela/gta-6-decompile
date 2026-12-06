@@ -46,7 +46,7 @@ void class_146535450::sub_14005b0b0()
                 v7 = as_f32((uint32_t)~(int32_t)-(int32_t)(as_f32((uint32_t)v6) < 0.0001f) & as_u32(1.0f / as_f32((uint32_t)v6)));
             } else {
                 sub_144e3ba40(v2->f0x650_64, &local_c50);
-                v7 = as_f32((uint32_t)VCALL(v5, 8)(v5, local_c50, 0, 0));
+                v7 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v5, 8))(v5, local_c50, 0, 0));
             }
             v3 = (uint128_t)as_u32(v4 * v7 / (1.0f + v2->f0x58c_f32) + as_f32((uint32_t)v3));
         continue_b10:

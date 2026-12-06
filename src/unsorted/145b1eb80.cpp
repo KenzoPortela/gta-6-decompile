@@ -26,6 +26,6 @@ struct class_1463d8570 *class_1463d8570::ctor()
     this->f0x1f8_32 = 0;
     this->f0x200_64 = 0;
     this->f0x208_32 = 0;
-    this->vt = ((struct class_1463d8570_vtbl *)((void *)&g_1463d8570));
+    this->vt = (void *)&g_1463d8570;
     return this;
 }

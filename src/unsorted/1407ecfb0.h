@@ -53,7 +53,7 @@ struct s_1407ecfb0_0;
 
 extern uint8_t g_149d171de;
 
-int8_t sub_1407ecfb0(struct s_1407ecfb0_0 *a1, uint64_t a2, void *a3);
+void sub_1407ecfb0(struct s_1407ecfb0_0 *a1, uint64_t a2, void *a3);
 
 #ifdef __cplusplus
 }

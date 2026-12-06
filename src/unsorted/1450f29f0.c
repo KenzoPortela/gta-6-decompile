@@ -23,7 +23,7 @@ void sub_1450f29f0(void *a1, uint8_t a2)
                 v4 = *(ptr_u *)(v2 - 40);
                 v5 = *(uint64_u *)(v4->f0x0_64 + 56);
                 if (v5 != (uint64_t)class_1465f4fc0__vf7) {
-                    if ((uint8_t)((fn_t)v5)(v4)   == 0) goto continue_b13;
+                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)v5))(v4)   == 0) goto continue_b13;
                 } else {
                     class_1465f4fc0__vf7((struct class_1465f4fc0 *)v4);
                 }
@@ -45,7 +45,7 @@ void sub_1450f29f0(void *a1, uint8_t a2)
             v7 = *(ptr_u *)(v2 - 40);
             v8 = *(uint64_u *)(v7->f0x0_64 + 56);
             if (v8 != (uint64_t)class_1465f4fc0__vf7) {
-                if ((uint8_t)((fn_t)v8)(v7)   == 0) goto continue_b4;
+                if (((uint8_t (*)(FD_ANYARGS))((fn_t)v8))(v7)   == 0) goto continue_b4;
             } else {
                 class_1465f4fc0__vf7((struct class_1465f4fc0 *)v7);
             }

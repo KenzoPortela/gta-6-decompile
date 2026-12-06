@@ -6,7 +6,7 @@
 #include "unsorted/144ab7250.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_144a803b0(struct s_144a803b0_0 *a1)
+uint64_t sub_144a803b0(struct s_144a803b0_0 *a1)
 {
     struct s_144a803b0_32 *v1;
     uint32_t v2;
@@ -23,5 +23,5 @@ void sub_144a803b0(struct s_144a803b0_0 *a1)
     memcpy(local_b8, v1, 144);
     v4 = sub_144ab7250(local_b8, v3, v2);
     *(uint64_u *)a1->f0x8_64 = v4;
-    sub_144d9dab0(&g_14aad44e0); return;
+    return sub_144d9dab0(&g_14aad44e0);
 }

@@ -10,7 +10,7 @@ void sub_141dbc3c0(struct s_141dbc3c0_0 *a1)
 {
     void *v1, *v3, *v5, *v6;
     uint32_t v2;
-    uint64_t v4, v7, v8;
+    uint64_t v4, v7, v8, v9;
 
     v1 = (void *)sub_144d9c140(4, 4);
     v2 = a1->f0x4_32;
@@ -31,14 +31,15 @@ void sub_141dbc3c0(struct s_141dbc3c0_0 *a1)
         } while (v7 != 0);
         for (;;) {
             sub_144e3af50(v3);
-            if (v4 == 4) break;
             v3 = v3 + 4;
-            v4 = v4 - 4;
+            v8 = v4 - 4;
+            if (v4 == 4) break;
+            v4 = v8;
         }
     }
-    v8 = a1->f0x8_64;
-    if (v8 != 0) {
-        sub_144d9c130(v8);
+    v9 = a1->f0x8_64;
+    if (v9 != 0) {
+        sub_144d9c130(v9);
     }
     a1->f0x8_64 = (uint64_t)v1;
     a1->f0x0_32 = 1;

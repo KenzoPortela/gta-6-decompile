@@ -10,7 +10,7 @@
 #include "unsorted/144e641f0.h"
 #include "unsorted/144eaa820.h"
 
-int32_t sub_145a87480(void)
+void sub_145a87480(void)
 {
     v256_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20;
 
@@ -179,5 +179,5 @@ int32_t sub_145a87480(void)
     *(v256_u *)&g_149ae8b2a = v13;
     *(v256_u *)&g_149ae8b4a = v14;
     *(uint32_u *)&g_149ae8c6c = 256;
-    return 0;
+    return;
 }

@@ -64,7 +64,7 @@ void sub_143c34710(uint64_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32
     if (v10 != NULL) {
         v11 = v7 * 0.5f;
         v12 = as_f32((uint32_t)a4) * 0.5f;
-        ((int8_t (*)(FD_ANYARGS))sub_1429e2e70)(v10, insert128(a2, as_u32(as_f32((uint32_t)a2) - v12), 0, 32), insert128(a3, as_u32(as_f32((uint32_t)a3) - v11), 0, 32), insert128(a4, as_u32(v12 + as_f32((uint32_t)a2)), 0, 32), v11 + as_f32((uint32_t)a3),   &v13);
+        sub_1429e2e70(v10, insert128(a2, as_u32(as_f32((uint32_t)a2) - v12), 0, 32), insert128(a3, as_u32(as_f32((uint32_t)a3) - v11), 0, 32), insert128(a4, as_u32(v12 + as_f32((uint32_t)a2)), 0, 32), v11 + as_f32((uint32_t)a3),   &v13);
         v14 = v10->f0x38_8 & 0xe0;
         v15 = v4 > 254 ? 255 : v4;
         v10->f0x38_8 = ((v13 & 0xffffffffffffff00) | v14) + 4;

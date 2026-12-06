@@ -3,11 +3,11 @@
 #include "unsorted/14202ada0.h"
 #include "unsorted/144e91b90.h"
 
-float sub_14202ada0(void *a1, float a2, float a3, float a4)
+void sub_14202ada0(void *a1, float a2, float a3, float a4)
 {
-    float v1, v9;
-    uint64_t v2, v3, v4, v6, v7, v8, v10, v11, v13, v17, v18;
-    uint32_t v5, v12;
+    float v1;
+    uint64_t v2, v3, v4, v6, v7, v8, v9, v10, v13, v17, v18;
+    uint32_t v5, v11, v12;
     uint8_t v14, v16;
     void *v15, *v19;
 
@@ -19,15 +19,15 @@ float sub_14202ada0(void *a1, float a2, float a3, float a4)
     v6 = sub_144e91d50(a2 - a4);
     v7 = sub_144e91d50(a2 + a4);
     v8 = sub_144e91d80(a3 - a4);
-    v9 = a3 + a4;
-    v10 = sub_144e91d80(v9);
+    v9 = sub_144e91d80(a3 + a4);
     if ((uint32_t)v2 > (uint32_t)v3) {
-        return v9;
+        return;
     }
     if ((uint32_t)v4 > v5) {
-        return v9;
+        return;
     }
-    v11 = (uint32_t)v4;
+    v10 = (uint32_t)v4;
+    v11 = (uint32_t)v3 + 1;
     v12 = (uint64_t)v5 + 1;
     v13 = (uint32_t)v2;
     v14 = v5;
@@ -36,11 +36,11 @@ float sub_14202ada0(void *a1, float a2, float a3, float a4)
         v16 = (v13 > (uint32_t)v7) | (v13 < (uint32_t)v6);
         v14 = v16;
         if (v16 == 0) {
-            v17 = v11;
+            v17 = v10;
             do {
                 if (v17 >= (uint32_t)v8) {
                     v14 = 2;
-                    if (v17 <= (uint32_t)v10) {
+                    if (v17 <= (uint32_t)v9) {
                         *(uint8_t *)(v15 + v17) = v14;
                         goto continue_b13;
                     }
@@ -53,7 +53,7 @@ float sub_14202ada0(void *a1, float a2, float a3, float a4)
                 v17 = v17 + 1;
             } while (v12 != (uint32_t)v17);
         } else {
-            v18 = v11;
+            v18 = v10;
             do {
                 v19 = v15 + v18;
                 if (*(uint8_t *)v19 == 0) {
@@ -64,6 +64,6 @@ float sub_14202ada0(void *a1, float a2, float a3, float a4)
         }
         v13 = v13 + 1;
         v15 = v15 + 80;
-    } while ((uint32_t)v3 + 1 != (uint32_t)v13);
-    return v9;
+    } while (v11 != (uint32_t)v13);
+    return;
 }

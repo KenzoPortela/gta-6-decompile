@@ -25,7 +25,10 @@ int8_t sub_145ef7020(struct class_146523ca0 *a1, struct s_145ef7020_1 *a2, struc
         return 0;
     }
     v1 = (struct s_145ef7020_32 *)a1->f0x498_64;
-    if (v1 == NULL || v1->f0x40_32 - 3 > 1) {
+    if (v1 == NULL) {
+        return 0;
+    }
+    if (v1->f0x40_32 - 3 > 1) {
         return 0;
     }
     v2 = a2->f0x0_f32;

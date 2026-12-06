@@ -23,7 +23,7 @@ int8_t class_14661b310::vf4(struct s_14004dc20_0 *a2)
             v3 = v2->f0xfaa0_32;
             if ((uint8_t)sub_1409c7c50(v2, (uint32_t)v3) != 0) {
                 v4 = this->f0x14_32;
-                v5 = *(uint32_u *)(*(uint64_u *)(((char *)((void *)v2)) + (int64_t)v3 * 1744 + 0xfed8) + ((uint64_t)(v4 >> 5) << 2) + 176);
+                v5 = *(uint32_u *)(*(uint64_u *)((void *)v2 + (int64_t)v3 * 1744 + 0xfed8) + ((uint64_t)(v4 >> 5) << 2) + 176);
                 return (v5 >> (v4 & 0x1f)) & 1;
             }
         }

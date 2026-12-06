@@ -3,9 +3,9 @@
 #include "unsorted/144e96580.h"
 #include "unsorted/14011f640.h"
 
-void sub_144e96580(void *a1, struct s_144e96590_1 *a2, uint32_t a3, uint32_t a4)
+uint64_t sub_144e96580(void *a1, struct s_144e96590_1 *a2, uint32_t a3, uint32_t a4)
 {
-    sub_144e96590(a1 + 0x12300, a2, a3, a4); return;
+    return sub_144e96590(a1 + 0x12300, a2, a3, a4);
 }
 
 uint64_t sub_144e96590(void *a1, struct s_144e96590_1 *a2, uint32_t a3, uint32_t a4)

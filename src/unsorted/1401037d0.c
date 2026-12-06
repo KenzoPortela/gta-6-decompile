@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/1401037d0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/1400f1480.h"
 #include "unsorted/14300af80.h"
 #include "unsorted/144d9fa40.h"
@@ -63,7 +62,7 @@ uint64_t sub_1401037d0(struct s_1401037d0_0 *a1, struct s_1401037d0_1 *a2, uint3
         if ((~(uint8_t)v5 & ((a1->f0xee_8 & 4) == 0)) != 0) {
             v9 = NULL;
         } else {
-            v10 = sub_144d9fa40(a1->f0x9c_32);
+            v10 = ((uint64_t (*)(FD_ANYARGS))sub_144d9fa40)(a1->f0x9c_32, 28);
             if (v10 == 0) {
                 v9 = NULL;
             } else {

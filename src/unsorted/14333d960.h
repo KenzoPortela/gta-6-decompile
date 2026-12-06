@@ -89,7 +89,7 @@ struct s_140001440_32;
 uint64_t class_1463f9120__vf13(void);
 uint64_t sub_14333e250(void *a1, uint16_t a2, void *a3, uint32_t a4);
 uint64_t sub_14333e3a0(void *a1, uint16_t a2, struct s_142014a00_1 *a3, struct s_142014a00_2 *a4, uint32_t a5);
-uint64_t sub_14333e4f0(void *a1, uint16_t a2, void *a3, uint32_t a4);
+void sub_14333e4f0(void *a1, uint16_t a2, void *a3, uint32_t a4);
 
 #ifdef __cplusplus
 }

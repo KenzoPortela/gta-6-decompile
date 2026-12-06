@@ -114,9 +114,9 @@ struct s_14041fc70_0;
 extern const uint8_t g_14673dce0[];
 extern const uint8_t g_146744e70[];
 
-void class_146744f70__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d419c0_2 *a3);
+uint64_t class_146744f70__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d419c0_2 *a3);
 void sub_144d41ad0(struct s_144d41ad0_0 *a1, uint64_t a2, uint64_t a3);
-void class_14673dfa0__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d41d60_2 *a3);
+uint64_t class_14673dfa0__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d41d60_2 *a3);
 
 #ifdef __cplusplus
 }

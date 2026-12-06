@@ -37,12 +37,12 @@ void *sub_140bd2f80(struct s_140bd2f80_0 *a1, uint8_t a2)
     }
     v3 = (struct s_144ec2da0_0 *)sub_144ec2d10(v2);
     if (v3 != NULL) {
-        v4 = ((uint128_t (*)(FD_ANYARGS))sub_144ec2d60)(v3,   &v5);
+        v4 = sub_144ec2d60(v3,   &v5);
         if (!(0.1f >= f32_max_x86(as_f32((uint32_t)(v4 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v4)))) {
             if (a2 != 0) {
                 return (void *)((v5 & 0xffffffffffffff00) | 1);
             }
-            v6 = ((uint128_t (*)(FD_ANYARGS))sub_144ec2d60)(v3,   &v7);
+            v6 = sub_144ec2d60(v3,   &v7);
             return (void *)((v7 & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)v6) > 0.0f));
         }
     }

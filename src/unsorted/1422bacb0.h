@@ -30,7 +30,7 @@ extern uint32_t g_146855ae0;
 
 int8_t class_1461a8b00__vf3(uint64_t a1, void *a2);
 void *class_1461a8b00__vf4(uint64_t a1, void *a2);
-void sub_1422bad10(void);
+int32_t sub_1422bad10(void);
 uint64_t class_1461a8b00__vf17(void);
 void sub_1422bb460(void *a1);
 

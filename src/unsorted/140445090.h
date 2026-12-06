@@ -4,12 +4,12 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_140445090_1 s_1400016d0_33
-#define s_140445090_0 s_1401f7500_46
-#define s_140445090_37 s_1401f7500_48
+#define s_140445090_0 s_1401f7500_45
 #define s_140445090_2 s_140007210_32
 #define s_140445090_32 s_140001550_32
 #define s_140445090_33 s_1400095a0_32
 #define s_140445090_36 s_14012c1f0_35
+#define s_140445090_37 s_140088aa0_34
 #define s_140445090_39 s_140001550_33
 
 struct s_140445090_34 {
@@ -28,7 +28,7 @@ struct s_140445090_38 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140445090_38) == 1376, "");
 
-struct s_1401f7500_46;
+struct s_1401f7500_45;
 struct s_1400016d0_33;
 struct s_140007210_32;
 

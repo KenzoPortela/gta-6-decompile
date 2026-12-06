@@ -6,7 +6,7 @@ int8_t sub_143d45f30(struct s_143d45f30_0 *a1, uint32_t a2, uint32_t a3, void *a
 {
     uint32_t v1, v9;
     void *v2, *v6;
-    uint64_t v3, v4, v7, v8, v10, v11;
+    uint64_t v3, v4, v7, v8, v10, v11, v12;
     uint8_t v5;
 
     v1 = a1->f0x47c_32;
@@ -32,14 +32,15 @@ int8_t sub_143d45f30(struct s_143d45f30_0 *a1, uint32_t a2, uint32_t a3, void *a
         if (v7 + v4 * 24 + 24 == v7 + v8) {
             v9 = v1;
         } else {
-            v10 = v3 - 16;
+            v10 = v8 - 24;
+            v11 = v3 - 16;
             do {
-                v11 = v7 + v10;
-                *(uint32_u *)(v11 + 16) = *(uint32_u *)(v11 + 40);
-                *(uint32_u *)(v11 + 8) = *(uint32_u *)(v11 + 32);
-                *(uint64_u *)v11 = *(uint64_u *)(v11 + 24);
-                v10 = v10 + 24;
-            } while (v8 - 24 != v10);
+                v12 = v7 + v11;
+                *(uint32_u *)(v12 + 16) = *(uint32_u *)(v12 + 40);
+                *(uint32_u *)(v12 + 8) = *(uint32_u *)(v12 + 32);
+                *(uint64_u *)v12 = *(uint64_u *)(v12 + 24);
+                v11 = v11 + 24;
+            } while (v10 != v11);
             v9 = a1->f0x47c_32;
         }
         a1->f0x47c_32 = v9 - 1;

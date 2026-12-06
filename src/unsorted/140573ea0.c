@@ -56,7 +56,7 @@ int32_t sub_140573ea0(struct s_1402c4ea0_0 *a1)
 L_b2:
     v5 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5024;
     v6 = *(uint16_u *)v5;
-    *(uint16_u *)v5 = v6 + 1;
+    *(uint16_u *)v5 = (uint32_t)v6 + 1;
     if (v6 != 0) {
         v4 = (struct s_140573ea0_35 *)&g_14aad4568;
     } else {
@@ -103,8 +103,8 @@ L_b5:
                     }
                     v20 = *(uint16_u *)v13;
                     v18 = v18 + 1;
-                    if (v18 >= v20) break;
                     v17 = (void *)v17 + 16;
+                    if (v18 >= v20) break;
                 }
             } else {
                 v20 = 0;

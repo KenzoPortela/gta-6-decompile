@@ -54,26 +54,27 @@ int32_t sub_14513c7c0(void *a1)
 int8_t sub_14513c860(uint32_t a1, void *a2)
 {
     struct s_14513c860_32 *v1;
-    uint32_t v2;
-    void *v3;
-    uint64_t v4, v5;
-    uint8_t v6;
+    uint64_t v2, v5, v6;
+    uint32_t v3;
+    void *v4;
+    uint8_t v7;
 
     if (a1 != 0) {
         v1 = *(ptr_u *)&g_14ab5d000;
-        v2 = v1->f0x0_32;
-        v3 = (void *)v1->f0x8_64;
-        v4 = 0;
+        v2 = ((uint64_t)a1 << 3) - 8;
+        v3 = v1->f0x0_32;
+        v4 = (void *)v1->f0x8_64;
+        v5 = 0;
         for (;;) {
-            v5 = sub_14513c8c0(v2, v3, *(uint64_u *)(a2 + v4));
-            v6 = v5 != 0;
-            if (v5 == 0) {
-                return v6;
+            v6 = sub_14513c8c0(v3, v4, *(uint64_u *)(a2 + v5));
+            v7 = v6 != 0;
+            if (v6 == 0) {
+                return v7;
             }
-            if (((uint64_t)a1 << 3) - 8 == v4) {
-                return v6;
+            if (v2 == v5) {
+                return v7;
             }
-            v4 = v4 + 8;
+            v5 = v5 + 8;
         }
     }
     return 1;

@@ -109,6 +109,7 @@ void sub_14411cbb0(struct s_14411cbb0_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
         if (v11 != 0) {
             v12 = local_2b7 & 1;
             v13 = *(uint8_t *)local_2b6 & 1;
+            v6 = v13;
             *(uint64_u *)&local_2b4[4] = *(uint64_u *)local_e8;
             v14 = 0;
             do {
@@ -135,7 +136,6 @@ void sub_14411cbb0(struct s_14411cbb0_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
             continue_b16:
                 v14 = v14 + 1;
             } while (v14 != *(uint64_u *)&local_2b4[12]);
-            v6 = v13;
             v8 = (uint8_t)(uint64_t)local_2b4;
         }
         v8 = *(uint8_t *)&local_2b4[44];

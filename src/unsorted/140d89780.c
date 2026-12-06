@@ -57,7 +57,7 @@ uint64_t sub_140d89860(struct s_140d89860_0 *a1, struct s_140d89860_1 *a2, struc
         v1 = a3->f0x20_32;
     }
     a1->f0x20_32 = v1;
-    return ((uint64_t (*)(FD_ANYARGS))sub_142524240)(a1, a4);
+    return sub_142524240(a1, a4);
 }
 
 struct s_140d89890_0 *sub_140d89890(struct s_140d89890_0 *a1)

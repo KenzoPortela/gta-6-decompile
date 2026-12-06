@@ -35,25 +35,25 @@ void sub_1444d1da0(struct s_1444d1da0_0 *a1, struct s_1444d1da0_1 *a2, uint8_t a
     if (v1 == 0) {
         return;
     }
-    v3 = (struct s_1444d1da0_32 *)sub_14526e340(((struct s_1404372d0_0 *)(local_2c8)));
+    v3 = (struct s_1444d1da0_32 *)sub_14526e340(local_2c8);
     if (v3 == NULL) {
         return;
     }
-    v4 = (struct s_144b786a0_0 *)sub_144eb7510(((struct s_14019bd30_0 *)(*(uint64_u *)(sub_144da10f0(v3->f0x9c_32) + 1616))), 222);
+    v4 = (struct s_144b786a0_0 *)sub_144eb7510(*(uint64_u *)(sub_144da10f0(v3->f0x9c_32) + 1616), 222);
     if (v4 == NULL) {
         return;
     }
-    v5 = *(v256_u *)(((char *)((void *)a2)) + 8);
-    v6 = *(v256_u *)(((char *)((void *)a2)) + 40);
-    v7 = *(v256_u *)(((char *)((void *)a2)) + 72);
-    *(v256_u *)&local_b8[96] = *(v256_u *)(((char *)((void *)a2)) + 96);
+    v5 = *(v256_u *)((void *)a2 + 8);
+    v6 = *(v256_u *)((void *)a2 + 40);
+    v7 = *(v256_u *)((void *)a2 + 72);
+    *(v256_u *)&local_b8[96] = *(v256_u *)((void *)a2 + 96);
     *(v256_u *)&local_b8[72] = v7;
     *(v256_u *)&local_b8[40] = v6;
     *(v256_u *)&local_b8[8] = v5;
     v8 = a2->f0x0_64;
     ((struct class_14666b770 *)((struct class_14666b770 *)local_2c8))->ctor_2();
     *(uint64_u *)local_b8 = v8;
-    sub_144b78880(((struct s_144b78880_0 *)(local_b8)), ((struct s_144b78880_1 *)(local_2c8)));
+    sub_144b78880(local_b8, local_2c8);
     if ((uint32_t)(v8 >> 32) == 2) {
         v9 = a2->f0x20_32;
         if ((uint8_t)sub_141ca4790(v9, 0) == 0) {
@@ -69,7 +69,7 @@ void sub_1444d1da0(struct s_1444d1da0_0 *a1, struct s_1444d1da0_1 *a2, uint8_t a
     *(uint64_u *)local_2d8 = v10;
     *(uint64_u *)&local_2d8[8] = v11;
     if (v10 != 0) {
-        v12 = (struct s_144b786a0_1 *)sub_140350170(((struct s_1404372d0_0 *)(local_2d8)));
+        v12 = (struct s_144b786a0_1 *)sub_140350170(local_2d8);
         if (v12 != NULL) {
             sub_144b786a0(v4, v12);
         }
@@ -77,6 +77,6 @@ void sub_1444d1da0(struct s_1444d1da0_0 *a1, struct s_1444d1da0_1 *a2, uint8_t a
     if (*(uint8_t *)&local_2c8[456] != a3) {
         *(uint8_t *)&local_2c8[456] = a3;
     }
-    sub_144b78a70(((struct s_144b78a70_0 *)(v4)), ((struct s_144b78a70_1 *)(local_2c8)), (uint32_t)(v8 >> 32) == -1);
+    sub_144b78a70(v4, local_2c8, (uint32_t)(v8 >> 32) == -1);
     return;
 }

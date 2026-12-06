@@ -3,7 +3,7 @@
 #include "unsorted/144363590.h"
 #include "unsorted/1400095e0.h"
 
-struct s_144363590_1 *sub_144363590(void *a1, struct s_144363590_1 *a2)
+void sub_144363590(void *a1, struct s_144363590_1 *a2)
 {
     uint8_t v1;
     uint32_t v2, v4;
@@ -13,7 +13,7 @@ struct s_144363590_1 *sub_144363590(void *a1, struct s_144363590_1 *a2)
     VCALL(a1, 38)(a1, &local_11);
     v1 = local_11;
     if (v1 == 0) {
-        return a2;
+        return;
     }
     if ((v1 & 1) != 0) {
         v2 = a2->f0x4_32;
@@ -27,5 +27,5 @@ struct s_144363590_1 *sub_144363590(void *a1, struct s_144363590_1 *a2)
         a2->f0x4_32 = v4 + 1;
         *(uint32_u *)(v5 + ((uint64_t)v4 << 2)) = 0xec95e0bf;
     }
-    return a2;
+    return;
 }

@@ -21,7 +21,7 @@ extern const uint8_t g_14632f530[];
 
 void sub_145b13500(void);
 void sub_145b13510(void);
-void class_14632f530__vf1(uint64_t a1, void *a2, void *a3, struct class_14632f520 *a4, uint32_t a5);
+uint64_t class_14632f530__vf1(uint64_t a1, void *a2, void *a3, struct class_14632f520 *a4, uint32_t a5);
 void sub_145b13640(void *a1);
 void sub_145b13670(void *a1);
 

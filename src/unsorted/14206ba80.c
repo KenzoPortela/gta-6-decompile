@@ -58,7 +58,7 @@ int8_t sub_14206ba80(void *a1, int32_t a2, struct s_14206ba80_2 *a3, void *a4)
         *(uint32_u *)local_c8 = 0x3f800000;
         *(uint32_u *)&local_c8[20] = 0x3f800000;
         *(uint32_u *)&local_c8[40] = 0x3f800000;
-        ((void * (*)(FD_ANYARGS))sub_145026220)(v1, (uint32_t)a2, local_c8,   &v1);
+        sub_145026220(v1, (uint32_t)a2, local_c8,   &v1);
         v10 = v_fmuladd32x4(v_shuffle32x4(v_shuffle32x4(v12, v13, 2, 6, 3, 7), v_shuffle32x4(v14, 0, 2, 6, 3, 7), 0, 4, 1, 5), v_shuffle32x4(v15, v15, 2, 2, 6, 6), v_fmuladd32x4(v_shuffle32x4(v16, v17, 2, 6, 3, 7), v_shuffle32x4(v15, v15, 1, 1, 5, 5), v_fmul32x4(v_shuffle32x4(v16, v17, 0, 4, 1, 5), v_shuffle32x4(v18, v18, 0, 0, 0, 0))));
         v11 = *(uint128_t *)&local_c8[48];
     }

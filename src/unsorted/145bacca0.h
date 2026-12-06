@@ -6,7 +6,7 @@ extern "C" {
 #define s_145bacca0_34 s_141bfdd50_0
 #define s_145bacca0_1 s_141cfccc0_1
 #define s_145bacca0_38 s_141cfccc0_33
-#define s_145bacca0_39 s_141cfccc0_37
+#define s_145bacca0_16 s_141cfccc0_37
 #define s_145bacca0_37 s_141cfccc0_38
 #define s_145bacca0_33 s_141cfccc0_40
 
@@ -49,6 +49,7 @@ _Static_assert(sizeof(struct s_145bacca0_36) == 16, "");
 
 struct class_1465eaf10;
 struct s_141cfccc0_1;
+struct s_141cfccc0_37;
 
 
 #ifdef __cplusplus

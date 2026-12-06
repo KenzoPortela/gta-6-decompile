@@ -13,7 +13,6 @@
 #include "unsorted/140c8d3e0.h"
 #include "unsorted/1413e6420.h"
 #include "unsorted/1414fb130.h"
-#include "unsorted/141952c80.h"
 #include "unsorted/141b746e0.h"
 #include "unsorted/144db7a10.h"
 #include "unsorted/144dd7160.h"
@@ -29,12 +28,13 @@
 uint128_t sub_141a40880(struct s_141a40880_0 *a1, struct s_141a40880_1 *a2, uint128_t a3, uint64_t a4, uint8_t a5)
 {
     uint64_t r13;
-    float v1, v12, v13, v14, v15, v16, v17, v18, v19, v22;
-    uint128_t v2, v20, v21, v23, v25;
+    float v1, v12, v13, v14, v15, v16, v17, v18, v19, v23;
+    uint128_t v2, v20, v21, v24, v26;
     uint32_t v3, v5, v7, v8;
-    uint64_t v4, v10, v11, v24;
+    uint64_t v4, v10, v11, v25;
     struct s_141a40880_32 *v6;
     uint8_t v9;
+    bool v22;
     uint64_t local_a8;
     uint8_t local_a0[8];
 
@@ -42,7 +42,7 @@ uint128_t sub_141a40880(struct s_141a40880_0 *a1, struct s_141a40880_1 *a2, uint
         return sub_141b74740(a1);
     }
     v1 = *(float_u *)&g_14abbe1c0;
-    ((void * (*)(FD_ANYARGS))sub_14062de50)(a1,   &v2);
+    sub_14062de50(a1,   &v2);
     v3 = a1->f0x9c_32;
     v4 = sub_1414fd870(v3);
     v5 = a2->f0x9c_32;
@@ -99,25 +99,28 @@ L_b13:
         v13 = f32_fma(1.0f - v12, v17 * v17, v12);
     }
     v19 = v1 * v13;
-    ((void (*)(FD_ANYARGS))sub_141a40bf0)(a1->f0x9c_32,   &v20);
+    sub_141a40bf0(a1->f0x9c_32,   &v20);
     if (!(as_f32((uint32_t)v20) >= 0.0f)) {
         v21 = (uint128_t)as_u32(v19);
-    } else if (f32_lessgreater(as_f32((uint32_t)v20), 1.0f) || f32_unordered(as_f32((uint32_t)v20), 1.0f)) {
-        v22 = v19 * as_f32((uint32_t)v20);
-        v21 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v22 < v12), (uint128_t)as_u32(v12), (uint128_t)as_u32(f32_min_x86(v1, v22)));
     } else {
-        v21 = (uint128_t)as_u32(v19);
+        v22 = f32_unordered(as_f32((uint32_t)v20), 1.0f);
+        if (f32_lessgreater(as_f32((uint32_t)v20), 1.0f) || v22) {
+            v23 = v19 * as_f32((uint32_t)v20);
+            v21 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v23 < v12), (uint128_t)as_u32(v12), (uint128_t)as_u32(f32_min_x86(v1, v23)));
+        } else {
+            v21 = (uint128_t)as_u32(v19);
+        }
     }
     if (v9 == 0) {
-        ((void * (*)(FD_ANYARGS))sub_14062de50)(a1,   &v23);
-        if (0.0f >= as_f32((uint32_t)v23) - as_f32((uint32_t)v21)) {
+        sub_14062de50(a1,   &v24);
+        if (0.0f >= as_f32((uint32_t)v24) - as_f32((uint32_t)v21)) {
             v21 = ~insert128(v21, (uint32_t)-(int32_t)(as_f32((uint32_t)v21) < 0.0f), 0, 32) & insert128(v2, as_u32(f32_min_x86(as_f32((uint32_t)v2), as_f32((uint32_t)v21))), 0, 32);
         }
     } else if ((uint8_t)sub_141a40e00(a1, a2, a3, v21) != 0) {
-        v24 = local_a8 + 4;
-        *(uint8_t *)v24 = *(uint8_t *)v24 | 2;
-        ((void * (*)(FD_ANYARGS))sub_14062de50)(a1,   &v25);
-        v21 = (uint128_t)as_u32(f32_max_x86(0.0f, as_f32((uint32_t)v25)));
+        v25 = local_a8 + 4;
+        *(uint8_t *)v25 = *(uint8_t *)v25 | 2;
+        sub_14062de50(a1,   &v26);
+        v21 = (uint128_t)as_u32(f32_max_x86(0.0f, as_f32((uint32_t)v26)));
     }
     return v21;
 }
@@ -203,7 +206,8 @@ int8_t sub_141a40e00(struct s_141a40e00_0 *a1, struct s_141a40e00_1 *a2, float a
     struct s_141a40e00_32 *v1;
     uint32_t v2;
     uint64_t v3, v4;
-    uint128_t v5, v6, v7;
+    uint128_t v5, v7, v8;
+    float v6;
 
     if ((uint8_t)sub_141a40c30(a2, a1->f0x9c_32, a1->f0xe8_32) != 0) {
         if (*(float_u *)&g_14abbe1e0 >= a3) {
@@ -226,11 +230,12 @@ int8_t sub_141a40e00(struct s_141a40e00_0 *a1, struct s_141a40e00_1 *a2, float a
             }
         }
     }
-    ((void * (*)(FD_ANYARGS))sub_14062de50)(a1,   &v5);
-    v6 = sub_140387110(a1);
-    if (f32_max_x86(as_f32((uint32_t)v6), 1.0f) > f32_max_x86(as_f32((uint32_t)v5) - a4, 0.0f)) {
+    sub_14062de50(a1,   &v5);
+    v6 = f32_max_x86(as_f32((uint32_t)v5) - a4, 0.0f);
+    v7 = sub_140387110(a1);
+    if (f32_max_x86(as_f32((uint32_t)v7), 1.0f) > v6) {
         return 1;
     }
-    ((void * (*)(FD_ANYARGS))sub_14062de50)(a1,   &v7);
-    return 0.0f >= as_f32((uint32_t)v7) - a4;
+    sub_14062de50(a1,   &v8);
+    return 0.0f >= as_f32((uint32_t)v8) - a4;
 }

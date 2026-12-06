@@ -146,7 +146,7 @@ extern uint8_t g_14abb32ec[];
 
 void sub_14197cdb0(struct s_14197d2a0_0 *a1, struct s_14197ce10_1 *a2, uint128_t a3, struct s_14197ce10_3 *a4);
 void sub_14197ce10(void *a1, struct s_14197ce10_1 *a2, float a3, struct s_14197ce10_3 *a4);
-uint64_t sub_14197d2a0(struct s_14197d2a0_0 *a1, struct s_14197d2a0_1 *a2, struct s_14197d2a0_2 *a3);
+void sub_14197d2a0(struct s_14197d2a0_0 *a1, struct s_14197d2a0_1 *a2, struct s_14197d2a0_2 *a3);
 
 #ifdef __cplusplus
 }

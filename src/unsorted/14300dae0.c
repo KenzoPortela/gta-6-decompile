@@ -15,12 +15,12 @@
 
 void sub_14300dae0(uint64_t a1, uint32_t a2)
 {
-    uint32_t v1, v6, v10, v11, v13, v15, v16, v30, v33, v34, v36, v38, v40, v41, v42;
-    void *v2, *v3, *v9, *v12, *v23, *v24, *v26, *v27, *v28, *v29, *v37, *v39;
-    uint64_t v4, v5, v8, v14, v18, v21, v22, v25, v31, v32, v35, v43;
+    uint32_t v1, v6, v10, v11, v13, v15, v16, v30, v34, v35, v37, v39, v41, v42, v43;
+    void *v2, *v3, *v9, *v12, *v23, *v24, *v26, *v27, *v28, *v29, *v38, *v40;
+    uint64_t v4, v5, v8, v14, v18, v21, v22, v25, v31, v32, v33, v36, v44;
     struct s_140c4eb90_0 *v7, *v19;
     struct s_140c4eb90_1 *v17, *v20;
-    struct s_143e53e60_0 *v44;
+    struct s_143e53e60_0 *v45;
     uint64_t local_68;
     uint64_t local_60;
 
@@ -32,8 +32,8 @@ void sub_14300dae0(uint64_t a1, uint32_t a2)
         do {
             if (*(uint64_u *)v3 != a1) goto continue_14300db1e;
             v5 = (uint64_t)v3 - (uint64_t)v2;
-            if ((uint32_t)(v5 >> 3) == -1) break;
             v6 = v5 >> 3;
+            if ((uint32_t)(v5 >> 3) == -1) break;
             v7 = *(ptr_u *)&g_147f02878;
             goto L_b32;
         continue_14300db1e:
@@ -122,58 +122,59 @@ L_b32:
     v29 = v26 + 4;
     v30 = *(uint32_u *)v29;
     if (v30 != 0) {
-        v31 = 0;
+        v31 = (uint64_t)v30 << 2;
+        v32 = 0;
         do {
-            if (*(uint32_u *)(v28 + v31) == a2) goto L_b41;
-            v31 = v31 + 4;
-        } while ((uint64_t)v30 << 2 != v31);
+            if (*(uint32_u *)(v28 + v32) == a2) goto L_b41;
+            v32 = v32 + 4;
+        } while (v31 != v32);
     }
     if (v30 != *(uint32_u *)v26) {
-        v32 = v30;
+        v33 = v30;
     } else {
-        v33 = (v30 > 1 ? v30 >> 1 : 1) + v30;
-        v28 = (void *)sub_144d9c140(4, (uint64_t)v33 << 2);
-        v34 = *(uint32_u *)v29;
-        if (v34 != 0) {
-            memcpy(v28, *(uint64_u *)v27, (uint64_t)v34 << 2);
-        }
-        v35 = *(uint64_u *)v27;
+        v34 = (v30 > 1 ? v30 >> 1 : 1) + v30;
+        v28 = (void *)sub_144d9c140(4, (uint64_t)v34 << 2);
+        v35 = *(uint32_u *)v29;
         if (v35 != 0) {
-            sub_144d9c130(v35);
+            memcpy(v28, *(uint64_u *)v27, (uint64_t)v35 << 2);
+        }
+        v36 = *(uint64_u *)v27;
+        if (v36 != 0) {
+            sub_144d9c130(v36);
         }
         *(ptr_u *)v27 = v28;
-        *(uint32_u *)v26 = v33;
-        v32 = *(uint32_u *)v29;
+        *(uint32_u *)v26 = v34;
+        v33 = *(uint32_u *)v29;
     }
-    *(uint32_u *)v29 = (uint32_t)v32 + 1;
-    *(uint32_u *)(v28 + (v32 << 2)) = a2;
+    *(uint32_u *)v29 = (uint32_t)v33 + 1;
+    *(uint32_u *)(v28 + (v33 << 2)) = a2;
 L_b41:
-    v36 = *(uint32_u *)(*(uint64_u *)&g_14a0242c0 + ((a1 % *(uint32_u *)&g_14a0242c8) << 2));
-    if (v36 == -1) {
+    v37 = *(uint32_u *)(*(uint64_u *)&g_14a0242c0 + ((a1 % *(uint32_u *)&g_14a0242c8) << 2));
+    if (v37 == -1) {
         return;
     }
-    v37 = *(ptr_u *)&g_14a0242b0;
-    v38 = v36;
+    v38 = *(ptr_u *)&g_14a0242b0;
+    v39 = v37;
     for (;;) {
-        v39 = v37 + ((uint64_t)v38 << 4);
-        if (*(uint64_u *)v39 == a1) break;
-        v40 = *(uint32_u *)(v39 + 12);
-        if (v40 == -1) {
+        v40 = v38 + ((uint64_t)v39 << 4);
+        if (*(uint64_u *)v40 == a1) break;
+        v41 = *(uint32_u *)(v40 + 12);
+        if (v41 == -1) {
             return;
         }
-        v38 = v40;
+        v39 = v41;
     }
-    v41 = *(uint32_u *)(v39 + 8);
-    if (v41 == -1) {
+    v42 = *(uint32_u *)(v40 + 8);
+    if (v42 == -1) {
         return;
     }
-    v42 = v41 & 0x3fffff;
-    if (v42 != 0x3fffff) {
-        v43 = sub_144da24a0(&g_14a024230, ((*(uint32_u *)&g_14a02423c & 0x3f) << 22) | v42);
-        if (v43 != 0) {
-            v44 = *(ptr_u *)v43;
-            if (v44 != NULL) {
-                sub_143e53e60(v44, a2, 0); return;
+    v43 = v42 & 0x3fffff;
+    if (v43 != 0x3fffff) {
+        v44 = sub_144da24a0(&g_14a024230, ((*(uint32_u *)&g_14a02423c & 0x3f) << 22) | v43);
+        if (v44 != 0) {
+            v45 = *(ptr_u *)v44;
+            if (v45 != NULL) {
+                sub_143e53e60(v45, a2, 0); return;
             }
         }
     }

@@ -9,8 +9,9 @@
 void sub_142101c80(struct s_142101c80_0 *a1, uint32_t a2)
 {
     struct s_142101c80_32 *v1;
-    void *v2, *v4;
+    void *v2;
     uint64_t v3;
+    struct class_14663bde0 *v4;
     uint8_t local_98[40];
 
     v1 = (struct s_142101c80_32 *)a1->f0x50_64;
@@ -19,6 +20,6 @@ void sub_142101c80(struct s_142101c80_0 *a1, uint32_t a2)
     v3 = sub_140d416d0(v2, *(uint64_u *)(*(uint64_u *)(*(uint64_u *)v2 + 584) + 208), 2, 0);
     sub_140d3d2f0(a1, 1, local_98, 0, 0, v3, 0, 0);
     v4 = *(ptr_u *)&g_14abcc310;
-    VCALL(v4, 12)(v4, *(uint64_u *)&local_98[32]);
+    v4->vt->vf12__purecall(v4, *(uint64_u *)&local_98[32]);
     return;
 }

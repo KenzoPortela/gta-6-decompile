@@ -8,15 +8,15 @@
 #include "unsorted/1448aa100.h"
 #include "unsorted/145088850.h"
 
-void sub_1402a82b0(struct s_1402a82b0_0 *a1)
+int32_t sub_1402a82b0(struct s_1402a82b0_0 *a1)
 {
     void *v1;
-    uint8_t v2, v7;
+    uint8_t v2;
     struct s_1402a82b0_32 *v3;
-    uint32_t v4;
+    uint32_t v4, v9;
     struct s_1402a82b0_33 *v5;
     struct s_1402a82b0_34 *v6;
-    uint64_t v8;
+    uint64_t v7, v8;
 
     v1 = (void *)a1->f0x28_64;
     v2 = *(uint8_t *)(v1 + *(uint8_t *)&g_14ab7f600 + 192);
@@ -33,13 +33,14 @@ void sub_1402a82b0(struct s_1402a82b0_0 *a1)
     v6 = *(ptr_u *)((void *)a1 + ((uint64_t)a1->f0x10_32 << 3) + 0x13148);
     v7 = v6->f0xa_8;
     v6->f0xa_8 = v7 + 1;
-    *(ptr_u *)((void *)v6 + ((uint64_t)v7 << 3) + 16) = v5;
+    *(ptr_u *)((void *)v6 + (v7 << 3) + 16) = v5;
     v5->f0x8_16 = 1;
     v5->f0x28_32 = v4;
     v5->f0x30_64 = v3->f0x60_64;
     v8 = *(uint64_u *)sub_145089470(a1->f0x20_64);
     v5->f0x38_64 = v8 != 0 ? v8 + 32 : v8;
     v5->f0x40_8 = v3->f0x70_8;
-    *(ptr_u *)((void *)a1 + ((uint64_t)a1->f0x10_32 << 3) + 0x13148) = v5;
-    return;
+    v9 = a1->f0x10_32;
+    *(ptr_u *)((void *)a1 + ((uint64_t)v9 << 3) + 0x13148) = v5;
+    return v9;
 }

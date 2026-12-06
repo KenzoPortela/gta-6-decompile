@@ -33,8 +33,8 @@ void sub_141833ce0(void *a1, void *a2, void *a3);
 uint64_t sub_141833d10(void *a1);
 void sub_141833d40(void *a1, void *a2, void *a3);
 void sub_141833d80(struct s_141833d80_0 *a1, void *a2, void *a3);
-uint128_t sub_141833dd0(struct s_141833dd0_0 *a1, void *a2, void *a3);
-uint128_t sub_141833e30(struct s_14102d630_0 *a1, void *a2, void *a3, uint128_t a4, uint32_t a5);
+void sub_141833dd0(struct s_141833dd0_0 *a1, void *a2, void *a3);
+void sub_141833e30(struct s_14102d630_0 *a1, void *a2, void *a3, uint128_t a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

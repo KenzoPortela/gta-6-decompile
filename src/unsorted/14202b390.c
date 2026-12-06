@@ -3,7 +3,7 @@
 #include "unsorted/14202b390.h"
 #include "unsorted/1401ef030.h"
 
-uint128_t sub_14202b390(struct s_14202b390_0 *a1)
+void sub_14202b390(struct s_14202b390_0 *a1)
 {
     a1->f0x110_8 = 1;
     if (a1->f0xe1_8 == 1) {
@@ -23,5 +23,5 @@ uint128_t sub_14202b390(struct s_14202b390_0 *a1)
     a1->f0x120_64 = 0;
     *(v256_u *)((void *)a1 + 304) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 336) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

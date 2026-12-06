@@ -2021,7 +2021,7 @@ extern uint64_t g_14abcaa08;
 extern uint64_t g_14abcaa10;
 extern uint64_t g_14abcaa18;
 
-void sub_145e9d2a0(void);
+uint64_t sub_145e9d2a0(void);
 
 #ifdef __cplusplus
 }

@@ -5,18 +5,17 @@
 #include "unsorted/140f29ed0.h"
 #include "unsorted/144ec11e0.h"
 #include "unsorted/1453f62d0.h"
-uint64_t g_146dd58e4(FD_ANYARGS);
 
 int32_t sub_140f2a0c0(struct class_1461d8750 *a1, uint8_t a2)
 {
     void *v1, *v2, *v7;
     struct s_140f2a0c0_32 *v3;
-    uint64_t v4, v10, v11, v13, v15;
-    uint32_t v5, v9, v12, v14;
+    uint64_t v4, v10, v12, v14, v17;
+    uint32_t v5, v9, v11, v13, v15, v16, v18;
     int64_t v6, v8;
 
     v1 = (void *)a1->f0x8_64;
-    if ((uint8_t)VCALL(v1, 9)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 9))(v1)   == 0) {
         return 0;
     }
     v2 = (void *)a1->f0x8_64;
@@ -41,20 +40,20 @@ int32_t sub_140f2a0c0(struct class_1461d8750 *a1, uint8_t a2)
         }
         v9 = (uint32_t)1 << ((uint8_t)v8 & 0x1f);
         v10 = v4 + ((uint64_t)((uint32_t)v8 >> 5) << 2) + 32;
-        *(uint32_u *)v10 = *(uint32_u *)v10 | v9;
-        v11 = v9;
+        v11 = atomic_or32(v10, v9);
+        v12 = v9;
     } else {
-        v12 = (uint32_t)1 << ((uint8_t)v6 & 0x1f);
+        v13 = (uint32_t)1 << ((uint8_t)v6 & 0x1f);
         if (a2 != 0) {
-            v13 = v4 + ((uint64_t)((uint32_t)v6 >> 5) << 2) + 24;
-            *(uint32_u *)v13 = *(uint32_u *)v13 | v12;
-            v11 = v12;
+            v14 = v4 + ((uint64_t)((uint32_t)v6 >> 5) << 2) + 24;
+            v15 = atomic_or32(v14, v13);
+            v12 = v13;
         } else {
-            v14 = ~v12;
-            v15 = v4 + ((uint64_t)((uint32_t)v6 >> 5) << 2) + 24;
-            *(uint32_u *)v15 = *(uint32_u *)v15 & v14;
-            v11 = v14;
+            v16 = ~v13;
+            v17 = v4 + ((uint64_t)((uint32_t)v6 >> 5) << 2) + 24;
+            v18 = atomic_and32(v17, v16);
+            v12 = v16;
         }
     }
-    return (v11 & 0xffffffffffffff00) | 1;
+    return (v12 & 0xffffffffffffff00) | 1;
 }

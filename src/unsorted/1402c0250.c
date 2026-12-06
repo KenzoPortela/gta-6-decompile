@@ -47,7 +47,7 @@ void sub_1402c0250(void *a1, struct s_1402c0250_1 *a2, struct s_1402c0250_2 *a3)
                         *(uint64_u *)(v7 + v10 * 40) = v12;
                     } else if (v12 != -1) {
                         v13 = v7 + v12 * 40;
-                        sub_140d3e8f0((void *)v6 + 24);
+                        ((void (*)(FD_ANYARGS))sub_140d3e8f0)((void *)v6 + 24, v12 * 5);
                         v14 = (struct s_1402c0250_35 *)v6->f0x10_64;
                         v15 = v14->f0x18_32;
                         v14->f0x18_32 = v15 - 1;

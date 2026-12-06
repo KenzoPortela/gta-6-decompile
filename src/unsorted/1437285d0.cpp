@@ -4,23 +4,23 @@
 #include "unsorted/140057650.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1437285d0(void)
+struct class_1464ed040 *sub_1437285d0(void)
 {
     struct class_1464ed040 *v1;
 
-    v1 = (struct class_1464ed040 *)sub_144d9c160(24);
+    v1 = (struct class_1464ed040 *)sub_144d9c160(24, 8);
     if (v1 != NULL) {
-        v1->vt = ((struct class_1464ed040_vtbl *)((void *)&g_1464ed040));
-        *(uint128_u *)(((char *)((void *)v1)) + 8) = 0;
+        v1->vt = (void *)&g_1464ed040;
+        *(uint128_u *)((void *)v1 + 8) = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_143728600(uint64_t a1, struct class_1464ed040 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = ((struct class_1464ed040_vtbl *)((void *)&g_1464ed040));
-        *(uint128_u *)(((char *)((void *)a2)) + 8) = 0;
+        a2->vt = (void *)&g_1464ed040;
+        *(uint128_u *)((void *)a2 + 8) = 0;
     }
     return;
 }
@@ -29,7 +29,7 @@ struct class_1464ed040 *class_1464ed040::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }
@@ -51,14 +51,14 @@ int8_t class_1464ed040::vf4(uint64_t a2, void *a3)
 
     v1 = this->f0xc_32;
     if (v1 != 0) {
-        *(ptr_u *)a3 = ((char *)((void *)this)) + 8;
+        *(ptr_u *)a3 = (void *)this + 8;
     }
     return v1 != 0;
 }
 
 struct class_14659e650 *class_1464ed040__vf5(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b8f0b0));
+    return *(ptr_u *)&g_146b8f0b0;
 }
 
 void class_1464ed040::dtor()
@@ -67,7 +67,7 @@ void class_1464ed040::dtor()
     uint64_t v2, v5;
     void *v4;
 
-    this->vt = ((struct class_1464ed040_vtbl *)((void *)&g_1464ed040));
+    this->vt = (void *)&g_1464ed040;
     v1 = this->f0xc_32;
     if (v1 != 0) {
         v2 = 0;

@@ -672,7 +672,7 @@ void sub_140948c20(struct s_140948c20_0 *a1);
 void sub_140948ca0(struct s_140948ca0_0 *a1);
 void sub_140948d60(struct s_140948d60_0 *a1);
 void sub_140949a10(struct s_140949a10_0 *a1);
-uint128_t sub_14094a120(struct s_1406b1b10_0 *a1);
+void sub_14094a120(struct s_1406b1b10_0 *a1);
 void sub_14094a130(void *a1);
 void sub_14094a140(void *a1);
 void sub_14094a150(struct s_14094a150_0 *a1);

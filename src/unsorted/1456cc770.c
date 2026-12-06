@@ -9,9 +9,9 @@ struct s_1456cc770_0 *sub_1456cc770(struct s_1456cc770_0 *a1, struct s_1456cc770
 {
     struct s_1456cc770_32 *v1;
     uint32_t v2;
-    void *v3;
-    uint64_t v4;
-    int16_t v5;
+    uint64_t v3, v5;
+    void *v4;
+    int16_t v6;
 
     a1->f0x0_64 = (uint64_t)a2;
     a1->f0x8_16 = 0;
@@ -22,17 +22,18 @@ struct s_1456cc770_0 *sub_1456cc770(struct s_1456cc770_0 *a1, struct s_1456cc770
         v2 = v1->f0x154_32;
         a1->f0xa_16 = v2;
         if ((int16_t)v2 >= 1) {
-            v3 = (void *)(v1->f0x158_64 + 8);
-            v4 = 0;
+            v3 = v2 & 0x7fff;
+            v4 = (void *)(v1->f0x158_64 + 8);
+            v5 = 0;
             for (;;) {
-                v5 = *(uint16_u *)v3;
-                if (v5 != -1) {
-                    if (*(uint16_u *)(v1->f0x180_64 + ((uint64_t)(uint32_t)v5 << 1)) != 0xffff) break;
+                v6 = *(uint16_u *)v4;
+                if (v6 != -1) {
+                    if (*(uint16_u *)(v1->f0x180_64 + ((uint64_t)(uint32_t)v6 << 1)) != 0xffff) break;
                 }
-                v4 = v4 + 1;
-                a1->f0x8_16 = v4;
-                if ((v2 & 0x7fff) == v4) break;
-                v3 = v3 + 24;
+                v5 = v5 + 1;
+                a1->f0x8_16 = v5;
+                if (v3 == v5) break;
+                v4 = v4 + 24;
             }
         }
     }

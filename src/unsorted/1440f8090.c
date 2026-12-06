@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/1440f8090.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140018d40.h"
 #include "unsorted/1408ce580.h"
 #include "unsorted/142830350.h"
@@ -9,21 +10,20 @@
 #include "unsorted/144da10f0.h"
 #include "unsorted/144eb7510.h"
 
-void *sub_1440f8090(struct s_1440f8090_0 *a1, struct s_140019720_1 *a2, uint128_t a3)
+void sub_1440f8090(struct s_1440f8090_0 *a1, struct s_140019720_1 *a2, uint128_t a3)
 {
     void *v1;
-    uint64_t v2;
 
     sub_140019720((void *)a1 + 1792, a2);
     a1->f0x720_32 = a3;
     sub_1440f8100(a1);
     v1 = (void *)a1 + 32;
-    v2 = sub_142837d10(v1, a2);
+    sub_142837d10(v1, a2);
     if (a2 == NULL) {
-        v2 = sub_142833f10(v1);
+        sub_142833f10(v1);
         a1->f0x734_32 = 0;
     }
-    return (void *)v2;
+    return;
 }
 
 void sub_1440f8100(struct s_1440f8100_0 *a1)

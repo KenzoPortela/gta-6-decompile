@@ -14,8 +14,8 @@ struct s_140784610_0;
 
 extern uint8_t g_1487668a0[];
 
-uint128_t sub_140784610(struct s_140784610_0 *a1);
-uint128_t sub_140784630(void);
+void sub_140784610(struct s_140784610_0 *a1);
+void sub_140784630(void);
 
 #ifdef __cplusplus
 }

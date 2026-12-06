@@ -46,7 +46,7 @@ extern uint8_t g_146845e50[];
 extern uint8_t g_146845e70[];
 
 int32_t sub_140eefdf0(struct s_140eefdf0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5);
-void sub_140ef0050(uint64_t a1, uint32_t a2, uint32_t a3);
+uint64_t sub_140ef0050(uint64_t a1, uint32_t a2, uint32_t a3);
 int32_t sub_140ef0060(struct s_140ef0060_0 *a1);
 void sub_140ef0110(struct s_140ef0110_0 *a1);
 void sub_140ef0190(struct s_140ef0190_0 *a1);

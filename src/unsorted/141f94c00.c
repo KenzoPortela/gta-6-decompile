@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141f94c00.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1401338a0.h"
 #include "unsorted/14013b5a0.h"
 #include "unsorted/1401dda30.h"
@@ -15,7 +15,7 @@
 void sub_141f94c00(void)
 {
     struct s_141f94c00_32 *v1;
-    uint32_t v2, v5, v6, v7, v10, v24, v38, v40, v41, v42;
+    uint32_t v2, v5, v6, v7, v10, v24, v38, v40, v41, v42, v43;
     uint64_t v3, v8, v15, v23, v25, v27, v39;
     void *v4, *v12, *v16, *v29, *v36;
     struct s_141f94c00_33 *v9;
@@ -139,17 +139,18 @@ void sub_141f94c00(void)
         }
         v40 = v3 + 1;
         v41 = v7 > v40 ? v7 : v40;
+        v42 = v41 - 1;
         for (;;) {
-            if (v41 - 1 == (uint32_t)v3) {
+            if (v42 == (uint32_t)v3) {
                 v3 = v41;
                 break;
             }
-            v42 = (uint32_t)v3 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v42 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                v3 = v42;
+            v43 = (uint32_t)v3 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v43 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                v3 = v43;
                 break;
             }
-            v3 = v42;
+            v3 = v43;
         }
     } while ((uint32_t)v3 != v2);
     *(uint8_t *)&g_149588659 = 0;

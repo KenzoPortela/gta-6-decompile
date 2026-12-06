@@ -136,7 +136,7 @@ extern const v256_t g_14615cfa0;
 extern const v256_t g_14615cfc0;
 extern uint32_t g_147bb9710;
 
-uint128_t sub_1400f9050(struct s_1400f9050_0 *a1, struct s_1400f9050_1 *a2);
+void sub_1400f9050(struct s_1400f9050_0 *a1, struct s_1400f9050_1 *a2);
 void sub_1400f9670(struct s_1400f9670_0 *a1, struct s_1400f9670_1 *a2, void *a3);
 void sub_1400f9780(void *a1, struct s_1400f9bc0_1 *a2, uint64_t a3);
 struct s_1400f9bc0_0 *sub_1400f9bc0(struct s_1400f9bc0_0 *a1, struct s_1400f9bc0_1 *a2, uint64_t a3);

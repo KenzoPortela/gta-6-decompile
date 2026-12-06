@@ -19,8 +19,7 @@ void sub_14006aed0(struct s_14006aed0_0 *a1, struct s_14006aed0_1 *a2, void *a3,
     uint8_t local_458[528];
     uint8_t local_248[529];
 
-    v1 = a2->f0xf0_32;
-    a2->f0xf0_32 = v1 - 1;
+    v1 = atomic_add32((uint64_t)&a2->f0xf0_32, 0xffffffff);
     if (v1 == 4) {
         v2 = a1->f0xb8_64;
         v3 = a5;

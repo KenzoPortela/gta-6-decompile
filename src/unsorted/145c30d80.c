@@ -5,7 +5,7 @@
 #include "unsorted/141e19c20.h"
 #include "unsorted/1441d6070.h"
 
-uint128_t sub_145c30d80(struct s_145c30d80_0 *a1, uint64_t a2)
+void sub_145c30d80(struct s_145c30d80_0 *a1, uint64_t a2)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19;
     uint8_t v9;
@@ -115,5 +115,5 @@ uint128_t sub_145c30d80(struct s_145c30d80_0 *a1, uint64_t a2)
     *(uint64_u *)(a2 + 88) = 0;
     *(uint128_u *)(a2 + 72) = 0;
     *(uint64_u *)&g_149a46d68 = *(uint64_u *)&g_149a46d68 - 1;
-    return 0;
+    return;
 }

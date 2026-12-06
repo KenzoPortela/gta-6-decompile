@@ -27,7 +27,7 @@ uint64_t class_146692b30__vf1(void)
 
 struct class_14659e650 *class_146692b30__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd9088));
+    return *(ptr_u *)&g_146dd9088;
 }
 
 uint64_t class_146692b30__vf3(void)
@@ -60,15 +60,15 @@ uint64_t class_146692b30__vf4(void)
     return ((fn_t)v1)();
 }
 
-void sub_1448bb120(void)
+struct class_146692b00 *sub_1448bb120(void)
 {
     struct class_146692b00 *v1;
 
-    v1 = (struct class_146692b00 *)sub_144d9c160(96);
+    v1 = (struct class_146692b00 *)sub_144d9c160(96, 8);
     if (v1 != NULL) {
         ((struct class_146692b00 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_1448bb150(uint64_t a1, struct class_146692b00 *a2)
@@ -82,10 +82,10 @@ void sub_1448bb150(uint64_t a1, struct class_146692b00 *a2)
 struct class_146692b00 *class_146692b00::ctor()
 {
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
-    this->vt = ((struct class_146692b00_vtbl *)((void *)&g_146692b00));
+    this->vt = (void *)&g_146692b00;
     this->f0x38_32 = 0;
     this->f0x54_64 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 64) = 0;
+    *(uint128_u *)((void *)this + 64) = 0;
     this->f0x4f_32 = 0;
     return this;
 }
@@ -95,18 +95,18 @@ struct class_14671b360 *class_14671b360::class_146692b00__deleting_dtor(uint32_t
     void *v1;
     uint64_t v2;
 
-    this->vt = ((struct class_14671b360_vtbl *)((void *)&g_146692b00));
-    *(uint32_u *)(((char *)((void *)this)) + 68) = 0;
-    v1 = ((char *)((void *)this)) + 72;
+    this->vt = (void *)&g_146692b00;
+    *(uint32_u *)((void *)this + 68) = 0;
+    v1 = (void *)this + 72;
     v2 = *(uint64_u *)v1;
     if (v2 != 0) {
         sub_144d9c130(v2);
     }
-    *(uint32_u *)(((char *)((void *)this)) + 64) = 0;
+    *(uint32_u *)((void *)this + 64) = 0;
     *(uint64_u *)v1 = 0;
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 96);
     }
     return this;
 }
@@ -128,7 +128,7 @@ uint64_t class_146692b00__vf1_off1(void)
 
 struct class_14659e650 *class_146692b00__vf2_off1(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd8db8));
+    return *(ptr_u *)&g_146dd8db8;
 }
 
 uint64_t class_146692b00__vf3_off1(void)

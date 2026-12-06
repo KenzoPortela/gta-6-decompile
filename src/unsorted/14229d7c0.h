@@ -8,7 +8,6 @@ extern "C" {
 #define s_14229d7c0_33 s_1401457e0_40
 #define s_14229d7c0_35 s_140026960_0
 #define s_14229d7c0_36 s_1401438b0_36
-#define s_14229d7c0_37 s_140141810_42
 
 struct s_14229d7c0_32 {
     uint8_t _pad_0x0[232];
@@ -27,7 +26,7 @@ _Static_assert(sizeof(struct s_14229d7c0_34) == 247, "");
 struct class_14619bac0;
 struct s_140141810_42;
 
-struct s_14229d7c0_16 *sub_14229d7c0(struct class_14619bac0 *a1, uint64_t a2);
+struct s_14229d7c0_16 *sub_14229d7c0(struct class_14619bac0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

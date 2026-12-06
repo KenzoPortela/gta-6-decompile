@@ -65,7 +65,7 @@ int32_t sub_140632120(uint32_t a1)
 
     v1 = (struct s_140632120_32 *)sub_144da10f0(a1);
     if (v1 != NULL) {
-        v2 = (struct s_140632120_33 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v1->f0x650_64)), 16);
+        v2 = (struct s_140632120_33 *)sub_144f3ea40(((struct class_146628a10 *)(v1->f0x650_64)), 16);
         if (v2 != NULL) {
             return sub_140632160(v2->f0x330_32);
         }

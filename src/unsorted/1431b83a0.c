@@ -15,62 +15,59 @@
 #include "unsorted/1431b82c0.h"
 #include "unsorted/1451a42b0.h"
 
-uint64_t sub_1431b83a0(struct s_1431b83a0_0 *a1, struct s_1431b83a0_1 *a2, uint128_t a3, uint128_t a4, uint8_t a5, uint32_t a6)
+void sub_1431b83a0(struct s_1431b83a0_0 *a1, struct s_1431b83a0_1 *a2, uint128_t a3, uint128_t a4, uint8_t a5, uint32_t a6)
 {
-    uint8_t v1, v4, v13;
+    uint8_t v1;
     uint32_t v2;
     struct s_1431b83a0_1 *v3;
-    void *v5, *v6;
-    float v7, v8, v10, v11;
-    struct s_1431a5fd0_0 *v9;
-    bool v12;
-    uint64_t v14;
+    void *v4, *v5;
+    float v6, v8, v11, v12;
+    bool v7, v9, v13;
+    struct s_1431a5fd0_0 *v10;
 
     v1 = a5;
     v2 = a6;
     v3 = (struct s_1431b83a0_1 *)a1->f0x28_64;
-    v4 = v3 != a2;
-    if (((v3 != NULL) & v4) != 0) {
-        return ((uint64_t)v3 & 0xffffffffffffff00) | v4;
+    if (((v3 != NULL) & (v3 != a2)) != 0) {
+        return;
     }
-    v5 = (void *)a1 + (uint64_t)v2 * 12;
-    v6 = v5 + 16;
-    v7 = *(float_u *)v6;
-    if (!f32_lessgreater(v7, as_f32((uint32_t)a3)) && !f32_unordered(v7, as_f32((uint32_t)a3))) {
-        v8 = *(float_u *)(v5 + 20);
-        if (!f32_lessgreater(v8, as_f32((uint32_t)a4)) && !f32_unordered(v8, as_f32((uint32_t)a4)) && *(uint8_t *)(v5 + 24) == v1) {
+    v4 = (void *)a1 + (uint64_t)v2 * 12;
+    v5 = v4 + 16;
+    v6 = *(float_u *)v5;
+    v7 = f32_unordered(v6, as_f32((uint32_t)a3));
+    if (!f32_lessgreater(v6, as_f32((uint32_t)a3)) && !v7) {
+        v8 = *(float_u *)(v4 + 20);
+        v9 = f32_unordered(v8, as_f32((uint32_t)a4));
+        if (!f32_lessgreater(v8, as_f32((uint32_t)a4)) && !v9 && *(uint8_t *)(v4 + 24) == v1) {
             if (as_f32((uint32_t)a3) > as_f32((uint32_t)a4)) goto L_b14;
-            return (uint64_t)v2 * 3;
+            return;
         }
     }
-    v9 = (struct s_1431a5fd0_0 *)sub_1431b84c0(a1);
-    if (v9 != NULL) {
+    v10 = (struct s_1431a5fd0_0 *)sub_1431b84c0(a1);
+    if (v10 != NULL) {
         if (as_f32((uint32_t)a4) >= as_f32((uint32_t)a3)) {
-            sub_1431a5fd0(v9, a2->f0x48_64, a3, a4, v1);
+            sub_1431a5fd0(v10, a2->f0x48_64, a3, a4, v1);
         }
-        v10 = *(float_u *)v6;
-        v11 = *(float_u *)(v5 + 20);
-        if (v11 >= v10) {
-            ((void (*)(FD_ANYARGS))sub_1431a6200)(v9, *(uint64_u *)(a1->f0x28_64 + 72), v10, v11, *(uint8_t *)(v5 + 24),   &v9);
+        v11 = *(float_u *)v5;
+        v12 = *(float_u *)(v4 + 20);
+        if (v12 >= v11) {
+            sub_1431a6200(v10, *(uint64_u *)(a1->f0x28_64 + 72), v11, v12, *(uint8_t *)(v4 + 24));
         }
     }
-    *(uint32_u *)v6 = a3;
-    *(uint32_u *)(v5 + 20) = a4;
-    v12 = !(as_f32((uint32_t)a3) > as_f32((uint32_t)a4));
-    v13 = v12 & v1;
-    *(uint8_t *)(v5 + 24) = v13;
-    if (v12) {
-        v14 = ((uint64_t)v9 & 0xffffffffffffff00) | v13;
+    *(uint32_u *)v5 = a3;
+    *(uint32_u *)(v4 + 20) = a4;
+    v13 = !(as_f32((uint32_t)a3) > as_f32((uint32_t)a4));
+    *(uint8_t *)(v4 + 24) = v13 & v1;
+    if (v13) {
         a1->f0x28_64 = (uint64_t)a2;
-        return v14;
+        return;
     }
 L_b14:
-    v14 = sub_1431b8500(a1);
-    if ((uint8_t)v14 == 0) {
+    if ((uint8_t)sub_1431b8500(a1) == 0) {
         a2 = NULL;
         a1->f0x28_64 = (uint64_t)a2;
     }
-    return v14;
+    return;
 }
 
 void *sub_1431b84c0(struct s_1431b84c0_0 *a1)

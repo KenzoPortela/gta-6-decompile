@@ -21,9 +21,6 @@ extern "C" {
 #define s_143b7ccb0_2 s_14117ced0_32
 #define s_143b7ce00_1 s_14117ced0_32
 #define s_143b7cf00_1 s_14117ced0_32
-#define s_143b7c780_32 s_14139f5f0_0
-#define s_143b7cf00_32 s_14139f5f0_0
-#define s_143b7d170_0 s_14139f5f0_0
 #define s_143b7d0d0_1 s_14154fb00_34
 #define s_143b7c490_32 s_141680be0_0
 #define s_143b7ac60_32 s_140050480_35
@@ -42,7 +39,7 @@ extern "C" {
 #define s_143b7b400_33 s_140001440_34
 #define s_143b7b530_32 s_140001440_32
 #define s_143b7b530_33 s_1418b0a00_33
-#define s_143b7b530_34 s_140003ab0_36
+#define s_143b7b530_34 s_140001140_32
 #define s_143b7b630_32 s_140001550_32
 #define s_143b7b630_34 s_1418b0a00_33
 #define s_143b7b630_36 s_141551c20_33
@@ -91,7 +88,7 @@ extern "C" {
 #define s_143b7cd30_1 s_14117c260_1
 #define s_143b7d070_0 s_1400535c0_34
 #define s_143b7d070_32 s_140003730_35
-#define s_143b7d070_33 s_140003ab0_36
+#define s_143b7d070_33 s_140001140_32
 #define s_143b7d0d0_33 s_1401d85a0_41
 #define s_143b7d130_32 s_1405b87a0_35
 #define s_143b7d1b0_32 s_140001550_32
@@ -150,14 +147,14 @@ struct class_14652f330 { union { struct class_14652f330_vtbl *vt; uint64_t f0x0_
 int32_t vf12();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14652f330) == 1040, "");
+_Static_assert(sizeof(struct class_14652f330) == 1640, "");
 #define FD_FIELDS_class_14652f420 FD_FIELDS_class_14652e540
 struct class_14652f420 { union { struct class_14652f420_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14652f420 
 #ifdef __cplusplus
 struct class_14652f420 * deleting_dtor(uint32_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14652f420) == 1040, "");
+_Static_assert(sizeof(struct class_14652f420) == 1640, "");
 #define FD_FIELDS_class_14652f520 FD_FIELDS_class_14652d750 \
     uint8_t _pad_0x74[4];
 struct class_14652f520 { union { struct class_14652f520_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14652f520 
@@ -267,6 +264,9 @@ _Static_assert(sizeof(struct s_143b7d310_0) == 16, "");
 #define s_143b7ce90_0 class_14652d640
 #define s_143b7cf80_0 class_14652d640
 #define s_143b7cfe0_0 class_14652d640
+#define s_143b7c780_32 class_14652e0f0
+#define s_143b7cf00_32 class_14652e0f0
+#define s_143b7d170_0 class_14652e0f0
 #define s_143b7d370_32 class_146628a10
 
 struct class_14652d500;
@@ -329,7 +329,8 @@ struct s_1400535c0_34;
 struct s_1400016d0_33;
 struct s_14154fb00_34;
 struct s_1400016d0_33;
-struct s_14139f5f0_0;
+#define s_143b7d170_0 class_14652e0f0
+struct class_14652e0f0;
 struct s_143b7d310_0;
 struct s_1400bf480_34;
 struct s_1400016d0_33;

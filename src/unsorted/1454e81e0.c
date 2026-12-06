@@ -64,7 +64,7 @@ int8_t sub_1454e81e0(struct class_146415e10 *a1, struct s_1454e81e0_1 *a2)
     }
     v5 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
     if (v5->f0x8_8 == 0) {
-        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v5);
+        sub_1455db994(  &v5);
     }
     *(uint64_u *)&local_5d08[40] = 0;
     if (v4 < 1) {

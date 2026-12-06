@@ -66,8 +66,8 @@ uint64_t sub_141532b00(struct s_141532b00_0 *a1, struct s_141532b00_1 *a2, struc
             v4 = a1->f0xba4_32;
         }
         if (v3 >= v4) break;
-        if ((uint8_t)v1 == 0) break;
         v3 = v3 + 1;
+        if ((uint8_t)v1 == 0) break;
     }
     return v1;
 }

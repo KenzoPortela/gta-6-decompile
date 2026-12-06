@@ -6,10 +6,10 @@
 #include "unsorted/141d5cc70.h"
 #include "unsorted/14354f7d0.h"
 
-void sub_14554f7e0(struct s_14554f7e0_0 *a1, void *a2)
+int32_t sub_14554f7e0(struct s_14554f7e0_0 *a1, void *a2)
 {
     uint32_t v1, v2, v3, v4, v5, v6, v7, v10, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24,
-        v25, v26, v27, v28, v29;
+        v25, v26, v27, v28;
     void *v8, *v11;
     uint8_t v9;
     uint128_t v12;
@@ -57,7 +57,7 @@ void sub_14554f7e0(struct s_14554f7e0_0 *a1, void *a2)
                             a1->f0xc_32 = v19;
                             a1->f0x10_8 = 0;
                             a1->f0x0_64 = (uint64_t)v8;
-                            return;
+                            return v19;
                         }
                         v21 = (v14 - 1) & v14;
                         if (v21 == 0) break;
@@ -76,23 +76,23 @@ void sub_14554f7e0(struct s_14554f7e0_0 *a1, void *a2)
                 *(uint32_u *)&g_14876fc4c = v23 + 1;
                 v26 = (v10 << 4) | v24;
                 if (v26 == v25) {
-                    v27 = v25;
+                    v19 = v25;
                 } else {
-                    v28 = v26;
+                    v27 = v26;
                     do {
-                        if (!sub_overflow_s8(0, *(uint8_t *)(v8 + (uint64_t)(v28 >> 4) * 144 + (v28 & 0xf)))) {
-                            v27 = v28;
+                        if (!sub_overflow_s8(0, *(uint8_t *)(v8 + (uint64_t)(v27 >> 4) * 144 + (v27 & 0xf)))) {
+                            v19 = v27;
                             goto L_b10;
                         }
-                        v29 = v28 + 1;
-                        v28 = v29;
-                    } while (v25 != v28);
-                    v27 = v25;
+                        v28 = v27 + 1;
+                        v27 = v28;
+                    } while (v25 != v27);
+                    v19 = v25;
                 }
             L_b10:
                 a1->f0x0_64 = (uint64_t)v8;
                 a1->f0x8_32 = v25;
-                a1->f0xc_32 = v27;
+                a1->f0xc_32 = v19;
                 a1->f0x10_8 = 1;
                 break;
             }
@@ -100,5 +100,5 @@ void sub_14554f7e0(struct s_14554f7e0_0 *a1, void *a2)
         }
         sub_141d5cc70(v2 << 1);
     }
-    return;
+    return v19;
 }

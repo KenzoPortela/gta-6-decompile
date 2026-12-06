@@ -33,7 +33,7 @@ uint64_t class_146642f60::vf4()
         v4 = v2->f0x40_32;
         v5 = (uint64_t)v4 & 0x1ffff;
         if (v5 != 0x1ffff) {
-            v6 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3))));
+            v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
             if (v6 == NULL) {
                 v3 = 0;
             } else {
@@ -45,12 +45,12 @@ uint64_t class_146642f60::vf4()
             v3 = 0;
         }
     }
-    v9 = *(ptr_u *)(((char *)(sub_145073c10())) + 568);
+    v9 = *(ptr_u *)(sub_145073c10() + 568);
     if (((v3 == 0) | (v9 == NULL)) == 0) {
-        v10 = *(uint128_t *)(((char *)(v9)) + 48);
+        v10 = *(uint128_t *)(v9 + 48);
         local_78 = *(uint128_t *)(v3 + 112);
         sub_144dc3790(&local_78, &local_48);
-        v11 = *(uint128_t *)(((char *)(v9)) + 80);
+        v11 = *(uint128_t *)(v9 + 80);
         v12 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v11, v11, 4, 12, 5, 13, 6, 14, 7, 15), 16));
         v13 = v_fadd32x4(v_fmuladd32x4(v_fneg32x4(v_shuffle64x2(v12, v12, 1, 3)), 0x4200000042000000, v_fneg32x4(v11)), local_48);
         v14 = v_shuffle32x4(v_fmul32x4(v13, v13), 0, 0, 1, 2, 7);
@@ -60,7 +60,7 @@ uint64_t class_146642f60::vf4()
         v18 = *(uint128_t *)(v3 + 80);
         local_68 = v_select32x4(v_fcmp_olt32x4(u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac), v16), v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v17, v17), v16), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v17, v17), v13), v10);
         local_58 = v18;
-        v19 = sub_1454a7a90(((struct s_140005a50_0 *)(&local_68)), ((struct s_140005a50_0 *)(&local_58)));
+        v19 = sub_1454a7a90(&local_68, &local_58);
         v20 = insert128(v19, as_u32(as_f32((uint32_t)v19) * 57.295776f), 0, 32);
         v1 = (uint32_t)(v_fcmp_ole32x4((uint128_t)this->f0x10_32, v20) & v_fcmp_ole32x4(v20, (uint128_t)this->f0x14_32));
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);

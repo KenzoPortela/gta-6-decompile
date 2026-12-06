@@ -11,7 +11,7 @@ int8_t class_146263340::vf107()
 {
     struct s_141f9d370_32 *v1;
 
-    v1 = (struct s_141f9d370_32 *)sub_145403e20(((struct class_14625ec90 *)(this)));
+    v1 = (struct s_141f9d370_32 *)sub_145403e20(this);
     if (v1 != NULL && v1->f0x30_8 == 3) {
         if ((uint8_t)sub_144e238f0(v1->f0x9c_32) != 0) {
             return 1;

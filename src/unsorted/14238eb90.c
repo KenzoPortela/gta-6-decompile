@@ -13,7 +13,7 @@ int32_t class_1461cbf00__vf2(uint64_t a1, void *a2, void *a3, struct s_14127ac00
     uint8_t local_40[6];
     uint8_t local_38[6];
 
-    if ((uint8_t)VCALL(a3, 12)(a3)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 12))(a3)   != 0) {
         v1 = 1;
     } else {
         sub_142383400(&local_44);

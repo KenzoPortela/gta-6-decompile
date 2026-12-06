@@ -28,12 +28,12 @@ int32_t sub_14147a1c0(struct s_14147a1c0_0 *a1, uint32_t a2)
     }
     v7 = 0;
     do {
-        if (a2 == v7) goto continue_14147a242;
+        if (a2 == v7) goto continue_b5;
         v8 = sub_1451ede30(a1, v7);
         if (sub_145305190(v3, v4, (uint32_t)v8) == v5) {
             return v7;
         }
-    continue_14147a242:
+    continue_b5:
         v9 = v7 + 1;
         v7 = v9;
     } while (v7 < v6);

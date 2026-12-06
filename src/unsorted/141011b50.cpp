@@ -5,13 +5,13 @@
 #include "unsorted/141011b00.h"
 #include "unsorted/141011b90.h"
 
-void class_146395230::vf4(uint64_t a2, uint64_t a3, uint64_t a4)
+struct s_1400535c0_34 *class_146395230::vf4(uint64_t a2, uint64_t a3, uint64_t a4)
 {
     struct s_141011b00_0 *v1;
 
     v1 = (struct s_141011b00_0 *)sub_141011b90(this->f0x18_32);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_141011b00(v1, ((void *)(a2)), a3, ((void *)(a4))); return;
+    return sub_141011b00(v1, a2, a3, a4);
 }

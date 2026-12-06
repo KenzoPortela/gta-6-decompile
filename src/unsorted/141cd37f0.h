@@ -11,7 +11,7 @@ struct s_140594db0_1;
 struct s_14035e9b0_0;
 
 int8_t sub_141cd37f0(void *a1);
-float sub_141cd3a40(struct s_141cd3a40_0 *a1, struct s_141cd3a40_1 *a2);
+void sub_141cd3a40(struct s_141cd3a40_0 *a1, struct s_141cd3a40_1 *a2);
 
 #ifdef __cplusplus
 }

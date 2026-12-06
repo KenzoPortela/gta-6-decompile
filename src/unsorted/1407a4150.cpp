@@ -18,12 +18,12 @@ void class_1465f1cc0::vf2()
 {
     struct class_1465f1cc0 *self = this;
     struct s_1407a4150_32 *v1;
-    uint64_t v2, v10, v17, v18, v19, v23, v28, v32;
+    uint64_t v2, v10, v17, v18, v19, v23, v28, v32, v33;
     uint8_t v3, v16;
     uint32_t v4, v8, v25, v31;
     uint128_t v5, v6, v7, v12, v13, v14, v15, v20, v21, v26;
     struct s_142211b40_0 *v9;
-    void *v11, *v29, *v30, *v33;
+    void *v11, *v29, *v30, *v34;
     float v22, v24;
     struct s_142212730_0 *v27;
     uint64_t local_110;
@@ -68,7 +68,7 @@ void class_1465f1cc0::vf2()
                 if (v11 != NULL) {
                     *(uint128_u *)&local_108[12] = 0;
                     *(uint128_t *)local_108 = 0;
-                    if ((uint8_t)VCALL(v11, 22)(v11, local_108)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 22))(v11, local_108)   != 0) {
                         v12 = *(uint64_u *)&local_108[4];
                         v13 = *(uint128_u *)&local_108[12];
                         v14 = v_fmax_x86_32x4(v5 ^ u128(0x8000000080000000, 0x8000000080000000), v5);
@@ -177,14 +177,15 @@ void class_1465f1cc0::vf2()
     v30 = *(ptr_u *)&local_e0[8];
     v31 = *(uint32_u *)&local_e0[4];
     if (v31 != 0) {
-        v32 = 0;
+        v32 = ((uint64_t)v31 << 3) + ((uint64_t)v31 << 6);
+        v33 = 0;
         do {
-            v33 = *(ptr_u *)(((char *)(v30)) + v32 + 32);
-            if (v33 != NULL) {
-                VCALL(v33, 2)(v33);
+            v34 = *(ptr_u *)(((char *)(v30)) + v33 + 32);
+            if (v34 != NULL) {
+                VCALL(v34, 2)(v34);
             }
-            v32 = v32 + 72;
-        } while (((uint64_t)v31 << 3) + ((uint64_t)v31 << 6) != v32);
+            v33 = v33 + 72;
+        } while (v32 != v33);
         v30 = *(ptr_u *)&local_e0[8];
     }
     *(uint32_u *)&local_e0[4] = 0;

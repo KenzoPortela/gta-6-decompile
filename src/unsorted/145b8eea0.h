@@ -60,7 +60,7 @@ _Static_assert(sizeof(struct s_145b8eee0_0) == 161, "");
 
 struct s_145b8eee0_0;
 
-uint128_t sub_145b8eea0(void);
+void sub_145b8eea0(void);
 struct s_145b8eee0_0 *sub_145b8eee0(struct s_145b8eee0_0 *a1);
 uint128_t sub_145b8ef60(uint128_t a1);
 

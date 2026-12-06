@@ -30,7 +30,7 @@ int8_t class_1463ce850__vf34(uint64_t a1, uint64_t a2)
         return 0;
     }
     v4 = *(ptr_u *)&g_14a9b1b48;
-    if ((uint32_t)v4->vt->vf32(v4, v3)   == 1 && (v5 = v3->f0x155_8, (((v5 & 0xfffffffe) != 2) & (v5 - 11 > 5)) == 0)) {
+    if (((uint32_t (*)(FD_ANYARGS))v4->vt->vf32)(v4, v3)   == 1 && (v5 = v3->f0x155_8, (((v5 & 0xfffffffe) != 2) & (v5 - 11 > 5)) == 0)) {
         v6 = (uint16_t)sub_140193d70(v3, a2, 1);
         if (v6 != 0xffff) {
             v7 = (struct s_141ad1850_33 *)v3->f0x1a8_64;

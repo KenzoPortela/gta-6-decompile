@@ -5,9 +5,5 @@
 
 uint64_t sub_1455d4430(struct s_1455d4430_0 *a1, uint64_t a2)
 {
-    uint64_t v1;
-
-    v1 = a1->f0x30_64;
-    a1->f0x30_64 = v1 + ((a2 + 15) & 0xfffffffffffffff0);
-    return v1 + a1->f0x20_64;
+    return atomic_add64((uint64_t)&a1->f0x30_64, (a2 + 15) & 0xfffffffffffffff0) + a1->f0x20_64;
 }

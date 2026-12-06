@@ -9,9 +9,9 @@
 
 void sub_1444ec740(struct s_1444ec740_0 *a1, uint8_t a2)
 {
-    uint64_t v1, v2, v4, v5;
+    uint64_t v1, v2, v4, v5, v6;
     uint128_t v3;
-    struct s_1444ec740_32 *v6;
+    struct s_1444ec740_32 *v7;
     uint8_t local_48[16];
     uint8_t local_38[16];
     uint8_t local_28[24];
@@ -29,16 +29,18 @@ void sub_1444ec740(struct s_1444ec740_0 *a1, uint8_t a2)
     if (a2 == 0) {
         v3 = *(uint128_u *)a1;
         v4 = (uint64_t)local_38;
-        v5 = (__clobbered_r8 & 0xffffffffffffff00) | 1;
+        v5 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
+        v6 = (__clobbered_r8 & 0xffffffffffffff00) | 1;
     } else {
         v3 = *(uint128_u *)a1;
         v4 = (uint64_t)local_28;
-        v5 = 0;
+        v5 = (__clobbered_rdx & 0xffffffffffffff00) | 1;
+        v6 = 0;
     }
     *(uint128_t *)v4 = v3;
-    v6 = (struct s_1444ec740_32 *)sub_145c30a10(v4, __noarg, v5);
-    if (v6 != NULL && v6->f0xa70_32 == 0) {
-        sub_1413f1060(v6, 0, 0, 0); return;
+    v7 = (struct s_1444ec740_32 *)sub_145c30a10(v4, v5, v6);
+    if (v7 != NULL && v7->f0xa70_32 == 0) {
+        sub_1413f1060(v7, 0, 0, 0); return;
     }
     return;
 }

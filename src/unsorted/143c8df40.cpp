@@ -15,9 +15,9 @@ void class_14653d9f0::sub_143c8df40()
 
     v1 = sub_144e6ea40(*(uint32_u *)((this->f0x8_64 & 0xfffffffffffffff0) + 156));
     if (v1 != 0) {
-        v2 = (struct s_1455ba040_0 *)sub_144e6e9f0(((void *)(v1)));
+        v2 = (struct s_1455ba040_0 *)sub_144e6e9f0(v1);
         local_9 = 255;
-        sub_14128a220(v2, 0x33b47841, ((uint64_t)(sub_143c8dfc0)), this, ((uint64_t)(&local_9)));
+        sub_14128a220(v2, 0x33b47841, sub_143c8dfc0, this, &local_9);
     }
     return;
 }

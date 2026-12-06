@@ -72,7 +72,11 @@ int32_t class_146472a20__vf3(uint64_t a1, struct s_1435fb690_1 *a2, uint8_t a3, 
         v14 = *(ptr_u *)&g_14abb6918;
         v15 = v13 & 0x1ffff;
         v16 = *(uint32_u *)(v14->f0x28_64 + ((uint64_t)v15 << 2));
-        if ((~v16 & v14->f0x30_32) != 0 || (v16 & 0x7fe0000) != (v13 & 0xfffe0000)) {
+        if ((~v16 & v14->f0x30_32) != 0) {
+            v1 = 0;
+            return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
+        }
+        if ((v16 & 0x7fe0000) != (v13 & 0xfffe0000)) {
             v1 = 0;
             return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
         }
@@ -121,8 +125,8 @@ int32_t class_146472a20__vf3(uint64_t a1, struct s_1435fb690_1 *a2, uint8_t a3, 
     if (v28 != NULL) {
         v29 = a2->f0x20_32;
         if (v29 != 0) {
+            v1 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
             if (v29 == v28->f0x4_32) {
-                v1 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
                 return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
             }
         }

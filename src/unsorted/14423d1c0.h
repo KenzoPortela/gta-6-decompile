@@ -14,7 +14,7 @@ extern "C" {
 #define s_14423d830_33 s_14423d640_32
 #define s_14423dcd0_32 s_14423d640_32
 #define s_14423e300_32 s_14423d640_32
-#define s_14423e480_33 s_14423d640_32
+#define s_14423e480_16 s_14423d640_32
 #define s_14423d640_34 s_14089c380_34
 #define s_14423dbf0_0 s_14423d7d0_0
 #define s_14423d830_34 s_14033f050_45
@@ -31,7 +31,7 @@ struct class_1465b98a0 { union { struct class_1465b98a0_vtbl *vt; uint64_t f0x0_
 struct class_1465b98a0 * ctor(struct class_14664ffd0 *a2); struct class_1465b98a0 * deleting_dtor(uint32_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465b98a0) == 1040, "");
+_Static_assert(sizeof(struct class_1465b98a0) == 1640, "");
 struct s_14423d310_32 {
     uint64_t f0x0_64;
     uint8_t _pad_0x8[24];
@@ -182,6 +182,15 @@ struct s_14423dcd0_35 {
     uint8_t f0x50_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14423dcd0_35) == 81, "");
+struct s_14423e480_33 {
+    uint8_t _pad_0x0[80];
+    union { uint32_t f0x50_32; float f0x50_f32; };
+    uint8_t _pad_0x54[76];
+    union { uint32_t f0xa0_32; float f0xa0_f32; };
+    uint8_t _pad_0xa4[76];
+    uint32_t f0xf0_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14423e480_33) == 244, "");
 #define s_14423d830_35 class_14653e240
 #define s_14423d830_36 class_14653e240
 #define s_14423d830_37 class_14653e240
@@ -213,9 +222,9 @@ uint128_t sub_14423d300(void *a1);
 void sub_14423d310(struct s_14423d310_0 *a1);
 void sub_14423d470(struct class_1465be570 *a1);
 int8_t sub_14423d7c0(void *a1, void *a2);
-float sub_14423d7d0(struct s_14423d7d0_0 *a1, uint32_t a2, uint32_t a3);
-uint64_t sub_14423d830(struct class_1465be570 *a1, void *a2);
-float sub_14423dbf0(struct s_14423dbf0_0 *a1);
+void sub_14423d7d0(struct s_14423d7d0_0 *a1, uint32_t a2, uint32_t a3);
+void sub_14423d830(struct class_1465be570 *a1, void *a2);
+void sub_14423dbf0(struct s_14423dbf0_0 *a1);
 void *sub_14423dc80(void);
 int8_t sub_14423dca0(void *a1, void *a2);
 void sub_14423dcd0(struct class_1465be570 *a1);

@@ -10,7 +10,7 @@ void sub_140a33280(struct s_140a33280_0 *a1, uint32_t a2)
     struct s_140a33280_32 *v1;
 
     v1 = (struct s_140a33280_32 *)a1->f0x28_64;
-    if ((uint8_t)VCALL(a1, 40)(a1)   == 0 && a1->f0x50_8 != 1) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 40))(a1)   == 0 && a1->f0x50_8 != 1) {
         sub_145450a70(a1->f0x38_64 + 0x220760);
     } else {
         sub_145450ab0(a1->f0x38_64 + 0x220760, *(uint64_u *)(v1->f0x1e8_64 + 8), *(uint64_u *)(v1->f0x208_64 + 8));

@@ -14,9 +14,9 @@
 
 void sub_1459e8500(struct s_1459e8500_0 *a1, struct s_1459e8500_1 *a2)
 {
-    uint32_t v1, v2, v5;
-    uint64_t v3, v6;
-    void *v4, *v7;
+    uint32_t v1, v2, v4, v6, v8;
+    uint64_t v3, v7;
+    void *v5, *v9;
     uint32_t local_3c;
     uint8_t local_38[17];
 
@@ -31,30 +31,33 @@ void sub_1459e8500(struct s_1459e8500_0 *a1, struct s_1459e8500_1 *a2)
     if (v2 != a1->f0x10_32) {
         v3 = v2;
     } else {
-        sub_145761eb0((void *)a1 + 16, (v2 > 1 ? v2 >> 1 : 1) + v2);
+        v4 = v2 >> 1;
+        sub_145761eb0((void *)a1 + 16, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = a1->f0x14_32;
     }
-    v4 = (void *)a1->f0x18_64;
+    v5 = (void *)a1->f0x18_64;
     a1->f0x14_32 = v3 + 1;
-    *(ptr_u *)(v4 + ((uint64_t)(uint32_t)v3 << 3)) = a2;
-    v5 = a1->f0x24_32;
-    if (v5 != a1->f0x20_32) {
-        v6 = v5;
+    *(ptr_u *)(v5 + ((uint64_t)(uint32_t)v3 << 3)) = a2;
+    v6 = a1->f0x24_32;
+    if (v6 != a1->f0x20_32) {
+        v7 = v6;
     } else {
-        sub_140054850((void *)a1 + 32, (v5 > 1 ? v5 >> 1 : 1) + v5);
-        v6 = a1->f0x24_32;
+        v8 = v6 >> 1;
+        sub_140054850((void *)a1 + 32, (v6 > 1 ? v8 : 1) + v6, (uint8_t)v8);
+        v7 = a1->f0x24_32;
     }
-    v7 = (void *)a1->f0x28_64;
-    a1->f0x24_32 = v6 + 1;
-    *(uint32_u *)(v7 + ((uint64_t)(uint32_t)v6 << 2)) = 0;
-    sub_144d9dab0(&g_1499fd188); return;
+    v9 = (void *)a1->f0x28_64;
+    a1->f0x24_32 = v7 + 1;
+    *(uint32_u *)(v9 + ((uint64_t)(uint32_t)v7 << 2)) = 0;
+    sub_144d9dab0(&g_1499fd188, __noarg); return;
 }
 
-struct s_1459e85e0_1 *sub_1459e85e0(struct s_1459e85e0_0 *a1, struct s_1459e85e0_1 *a2, void *a3)
+void sub_1459e85e0(struct s_1459e85e0_0 *a1, struct s_1459e85e0_1 *a2, void *a3)
 {
-    uint32_t v1, v2, v3, v4, v5, v8, v9, v10, v12;
+    uint32_t v1, v2, v3, v4, v5, v8, v10, v11, v14;
     uint64_t v6, v7;
-    uint8_t v11;
+    void *v9, *v12;
+    uint8_t v13;
 
     for (;;) {
         v1 = a1->f0x0_32;
@@ -68,17 +71,19 @@ struct s_1459e85e0_1 *sub_1459e85e0(struct s_1459e85e0_0 *a1, struct s_1459e85e0
         v8 = *(uint32_u *)(v6 + (v7 << 3));
         if (v8 != v2) {
             if (v8 != 0x1ffff) {
+                v9 = (void *)(v6 + 8);
                 do {
-                    v7 = (uint32_t)((v6 + 8 + (v7 << 3) - v6) >> 3) & v3;
-                    v9 = *(uint32_u *)(v6 + (v7 << 3));
-                    if (v9 == v2) goto L_b13;
-                } while (v9 != 0x1ffff);
+                    v7 = (uint32_t)(((uint64_t)v9 + (v7 << 3) - v6) >> 3) & v3;
+                    v10 = *(uint32_u *)(v6 + (v7 << 3));
+                    if (v10 == v2) goto L_b13;
+                } while (v10 != 0x1ffff);
             }
-            v10 = a1->f0x4_32;
-            if (v10 == v1 * 75 / 100) goto continue_b12;
-            *(uint32_u *)(v6 + (v7 << 3)) = v2;
-            a1->f0x4_32 = v10 + 1;
-            v11 = 1;
+            v11 = a1->f0x4_32;
+            v12 = (void *)(v6 + (v7 << 3));
+            if (v11 == v1 * 75 / 100) goto continue_b12;
+            *(uint32_u *)v12 = v2;
+            a1->f0x4_32 = v11 + 1;
+            v13 = 1;
             for (;;) {
                 if (v1 == (uint32_t)v7) {
                     v7 = v1;
@@ -90,19 +95,19 @@ struct s_1459e85e0_1 *sub_1459e85e0(struct s_1459e85e0_0 *a1, struct s_1459e85e0
         }
     L_b13:
         if (v1 == (uint32_t)v7) {
-            v11 = 0;
+            v13 = 0;
             v7 = v1;
             break;
         }
         do {
             if (*(uint32_u *)(v6 + ((uint64_t)(uint32_t)v7 << 3)) != 0x1ffff) {
-                v11 = 0;
+                v13 = 0;
                 goto break_b11;
             }
-            v12 = (uint32_t)v7 + 1;
-            v7 = v12;
-        } while (v1 != v12);
-        v11 = 0;
+            v14 = (uint32_t)v7 + 1;
+            v7 = v14;
+        } while (v1 != v14);
+        v13 = 0;
         v7 = v1;
         break;
     continue_b12:
@@ -112,6 +117,6 @@ break_b11:
     a2->f0x0_64 = v6;
     a2->f0x8_32 = v1;
     a2->f0xc_32 = v7;
-    a2->f0x10_8 = v11;
-    return a2;
+    a2->f0x10_8 = v13;
+    return;
 }

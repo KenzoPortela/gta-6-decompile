@@ -11,9 +11,9 @@ struct class_146384d80;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
-void sub_1457f60e0(struct s_1457f60f0_0 *a1);
-void sub_1457f60f0(struct s_1457f60f0_0 *a1);
-void sub_1457f6120(struct s_1457f6190_1 *a1);
+uint64_t sub_1457f60e0(struct s_1457f60f0_0 *a1);
+uint64_t sub_1457f60f0(struct s_1457f60f0_0 *a1);
+uint64_t sub_1457f6120(struct s_1457f6190_1 *a1);
 
 #ifdef __cplusplus
 }

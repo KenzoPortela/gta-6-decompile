@@ -34,8 +34,9 @@ int8_t sub_144e68bf0(uint8_t a1, uint32_t a2, struct s_144e7e2e0_1 *a3, void *a4
     } else {
         if (a6 == 0) {
             v4 = sub_144e7e340(a1, a2, a3, a4);
+            v3 = 1;
             if ((uint8_t)v4 != 0) {
-                return 1;
+                return v3;
             }
         }
         v3 = 0;

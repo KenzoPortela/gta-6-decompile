@@ -22,12 +22,16 @@ int32_t class_1462215f0::vf86(struct s_1400016d0_33 *a2)
     if (v2 == 0x1ffff) {
         return 337;
     }
-    v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
+    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
         return 337;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-    if (((v4 >> 17) & 0x3ff) != v1 >> 22 || (v5 = v3->f0x30_32, (v4 & v5) != v5) || v3->f0x0_64 == 0) {
+    if (((v4 >> 17) & 0x3ff) != v1 >> 22) {
+        return 337;
+    }
+    v5 = v3->f0x30_32;
+    if ((v4 & v5) != v5 || v3->f0x0_64 == 0) {
         return 337;
     }
     v6 = (struct s_141fa1450_33 *)sub_144ef6110(a2->f0x9c_32);
@@ -40,7 +44,7 @@ int32_t class_1462215f0::vf86(struct s_1400016d0_33 *a2)
         }
     }
     if ((a2->f0xe8_32 & 0x380000) != 0x180000) {
-        return sub_145245880(((struct class_14620b310 *)(this)));
+        return sub_145245880(this);
     }
     return 486;
 }

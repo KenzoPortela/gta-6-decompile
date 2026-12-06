@@ -19,7 +19,7 @@ void class_146368750::vf19(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return;
     }
-    v2 = ((uint64_t)(sub_144e6ea00(a2, this->f0xc_32)));
+    v2 = sub_144e6ea00(a2, this->f0xc_32);
     if (v2 != 0) {
         v3 = this->f0x10_32;
         if (v3 != 0) {

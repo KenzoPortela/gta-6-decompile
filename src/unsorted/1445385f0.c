@@ -39,7 +39,7 @@ void sub_1445385f0(struct class_14662f2f0 *a1, struct s_1404a7310_2 *a2, uint64_
             }
             *(uint8_t *)&local_5e[28] = v4;
             *(uint8_t *)&local_5e[22] = 0;
-            ((uint64_t (*)(FD_ANYARGS))sub_1451e3ee0)(0xcd4212b4,   &v5);
+            sub_1451e3ee0(0xcd4212b4,   &v5);
             *(uint32_u *)&local_5e[18] = v5;
             sub_1404a7310(a1, a3, a2, local_3d8, 1);
             sub_144de1380(local_5e);

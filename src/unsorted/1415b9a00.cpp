@@ -20,14 +20,14 @@ int8_t class_146621310::vf4(struct s_14004dc20_0 *a2)
     if (v2 != 0) {
         v3 = v2;
     } else {
-        v4 = sub_1415b9ab0(((struct class_1463e5de0 *)(v1->f0x20_64)), v1->f0x9c_32, this->f0x14_32, 0, 0, 1, 0, 0);
+        v4 = sub_1415b9ab0(v1->f0x20_64, v1->f0x9c_32, this->f0x14_32, 0, 0, 1, 0, 0);
         if ((uint8_t)v4 != 0) {
             return (v4 & 0xffffffffffffff00) | 1;
         }
         v3 = this->f0x18_8;
     }
     if ((v3 & 1) != 0 || this->f0x19_8 == 1) {
-        v5 = sub_1415b9ab0(((struct class_1463e5de0 *)(v1->f0x20_64)), v1->f0x9c_32, this->f0x14_32, 0, 0, 1, 1, 0);
+        v5 = sub_1415b9ab0(v1->f0x20_64, v1->f0x9c_32, this->f0x14_32, 0, 0, 1, 1, 0);
         return v5;
     }
     return 0;

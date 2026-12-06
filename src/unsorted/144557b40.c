@@ -21,7 +21,7 @@ void sub_144557b40(struct s_140719b90_0 *a1, struct s_144557b40_1 *a2, uint32_t 
     v4 = a2->f0x30_64;
     v5 = v4 >> 6;
     if (v5 >= a2->f0x38_64) {
-        sub_1456d26f0((void *)a2 + 40, v5);
+        sub_1456d26f0((void *)a2 + 40, v5, 0);
         v4 = a2->f0x30_64;
     }
     v6 = *(uint64_u *)(a2->f0x48_64 + (v5 << 3)) + (uint64_t)((uint32_t)v4 & 0x3f) * 56;

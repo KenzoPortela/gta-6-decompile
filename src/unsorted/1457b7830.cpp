@@ -7,7 +7,7 @@
 #include "unsorted/143cb18c0.h"
 #include "unsorted/144d9a260.h"
 
-void class_1465a7c60::vf3()
+uint64_t class_1465a7c60::vf3()
 {
     uint64_t v1;
 
@@ -17,10 +17,10 @@ void class_1465a7c60::vf3()
     }
     this->f0x40_64 = 0;
     this->f0x48_32 = 0;
-    sub_141bd72c0(((struct s_1412da940_0 *)(((char *)((void *)this)) + 112)));
-    sub_141bd72c0(((struct s_1412da940_0 *)(((char *)((void *)this)) + 136)));
-    sub_141bd72c0(((struct s_1412da940_0 *)(((char *)((void *)this)) + 168)));
+    sub_141bd72c0((void *)this + 112);
+    sub_141bd72c0((void *)this + 136);
+    sub_141bd72c0((void *)this + 168);
     this->f0xc98_32 = 0;
-    sub_140d525f0(((struct s_140d525f0_0 *)(((char *)((void *)this)) + 3256)));
-    sub_1416e7bc0(((struct s_1416e7bc0_0 *)(this))); return;
+    sub_140d525f0((void *)this + 3256);
+    return sub_1416e7bc0(this);
 }

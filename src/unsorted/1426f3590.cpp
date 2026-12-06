@@ -13,7 +13,7 @@ struct class_146223130 *class_146223130::vf1()
     if (v1 != NULL) {
         ((struct class_146223130 *)((struct class_146223130 *)v1))->ctor(this->f0xa0_32);
     }
-    sub_140871aa0(((struct class_146215cb0 *)(this)), ((struct class_146216120 *)(v1)));
+    sub_140871aa0(this, v1);
     v2 = (v1->f0xa4_8 & 0xfe) | (this->f0xa4_8 & 1);
     v1->f0xa4_8 = v2;
     v3 = (v2 & 0xfd) | (this->f0xa4_8 & 2);

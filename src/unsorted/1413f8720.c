@@ -11,8 +11,8 @@
 
 void sub_1413f8720(struct s_1413f8720_0 *a1, void *a2, uint32_t a3, uint8_t a4)
 {
-    void *v1;
-    uint32_t v2, v4, v7, v9, v10, v13, v15, v16, v19, v20, v21;
+    void *v1, *v9;
+    uint32_t v2, v4, v7, v10, v13, v15, v16, v19, v20, v21;
     uint64_t v3, v5, v14, v17, v18, v22;
     struct s_1413f8720_32 *v6, *v12;
     bool v8, v11;
@@ -41,10 +41,10 @@ void sub_1413f8720(struct s_1413f8720_0 *a1, void *a2, uint32_t a3, uint8_t a4)
         if (v8) {
             sub_144d9dab0(v1); return;
         }
-        v9 = v4;
     } else {
+        v9 = (void *)(v3 + 8);
         do {
-            v5 = (uint32_t)((v3 + 8 + (v5 << 3) - v3) >> 3) & v4;
+            v5 = (uint32_t)(((uint64_t)v9 + (v5 << 3) - v3) >> 3) & v4;
             v6 = (struct s_1413f8720_32 *)(v3 + (v5 << 3));
             v10 = v6->f0x0_32;
             v11 = v10 == 0;
@@ -52,9 +52,8 @@ void sub_1413f8720(struct s_1413f8720_0 *a1, void *a2, uint32_t a3, uint8_t a4)
         if (v11) {
             sub_144d9dab0(v1); return;
         }
-        v9 = v4;
     }
-    v12 = (struct s_1413f8720_32 *)(v3 + ((uint64_t)(v9 & (uint32_t)(((uint64_t)v6 - v3 + 8) >> 3)) << 3));
+    v12 = (struct s_1413f8720_32 *)(v3 + ((uint64_t)(v4 & (uint32_t)(((uint64_t)v6 - v3 + 8) >> 3)) << 3));
     v13 = v12->f0x0_32;
     v14 = v2;
     v15 = v13;

@@ -16,12 +16,12 @@ int32_t class_14626f710::vf86(struct s_1400016d0_33 *a2)
     uint32_t v2;
     struct s_1404ae1e0_0 *v3;
 
-    v1 = ((uint64_t)(sub_145245780(((struct class_14626b050 *)(this)))));
+    v1 = sub_145245780(this);
     if (v1 == 0) {
         v2 = 138;
     } else {
         if (v1 != (uint64_t)a2) {
-            if (((uint64_t)(sub_1408866d0(this))) == (uint64_t)a2) {
+            if (sub_1408866d0(this) == (uint64_t)a2) {
                 v3 = (struct s_1404ae1e0_0 *)sub_144fdf400(a2->f0x9c_32);
                 if (v3 == NULL) {
                     return 66;

@@ -6,7 +6,7 @@
 void class_14650f240::sub_143ae1ea0(uint8_t a2)
 {
     if (a2 == 0) {
-        *(uint128_u *)(((char *)((void *)this)) + 56) = 0;
+        *(uint128_u *)((void *)this + 56) = 0;
         return;
     }
     return;

@@ -14,7 +14,6 @@ extern "C" {
 #define s_14415fac0_34 s_1400189b0_35
 #define s_14415fac0_36 s_1403b85a0_0
 #define s_144160320_2 s_140014c20_0
-#define s_1401ef860_0 s_1401ea720_1
 #define s_144d9e2f0_0 s_1400525e0_35
 
 #define FD_SLOTS_class_1465adbf0 FD_SLOTS_class_146187b70
@@ -29,7 +28,7 @@ struct class_1465adbf0 * ctor(struct s_140007de0_32 *a2); struct class_1465adbf0
 _Static_assert(sizeof(struct class_1465adbf0) == 4232, "");
 
 struct class_1465adbf0;
-struct s_1401ea720_1;
+struct s_1401ef860_0;
 struct s_1400525e0_35;
 struct s_14003d350_38;
 struct s_140007de0_32;

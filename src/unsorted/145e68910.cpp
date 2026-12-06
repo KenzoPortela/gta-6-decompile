@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145e68910.h"
-#include "unsorted/1407fb6a0.h"
+#include "unsorted/14030ad90.h"
 #include "unsorted/1413db550.h"
 #include "unsorted/1446009b0.h"
 #include "unsorted/144600ac0.h"
@@ -11,7 +11,7 @@ void sub_145e68910(uint64_t a1, struct class_1466500b0 *a2)
 {
     if (a2 != NULL) {
         ((struct class_146647460 *)((struct class_146647460 *)a2))->ctor();
-        a2->vt = ((struct class_1466500b0_vtbl *)((void *)&g_1466500b0));
+        a2->vt = (void *)&g_1466500b0;
         a2->f0x70_64 = (uint64_t)&g_14671a010;
         a2->f0x78_64 = 0;
     }

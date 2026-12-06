@@ -3,10 +3,8 @@
 #include "unsorted/140681600.h"
 #include "unsorted/145361cd0.h"
 
-int8_t sub_140681600(struct s_140681600_0 *a1)
+void sub_140681600(struct s_140681600_0 *a1)
 {
-    uint8_t v1;
-
     a1->f0x0_32 = 0x1ffff;
     a1->f0x8_64 = 0;
     a1->f0x10_32 = 0;
@@ -21,8 +19,7 @@ int8_t sub_140681600(struct s_140681600_0 *a1)
     a1->f0x692_8 = 0;
     a1->f0x693_8 = 0;
     a1->f0x694_8 = 1;
-    v1 = a1->f0x695_8;
-    a1->f0x695_8 = 0;
+    (void)(atomic_xchg8((uint64_t)&a1->f0x695_8, 0));
     sub_145361cd0((void *)a1 + 1552);
     sub_145361cd0((void *)a1 + 1576);
     sub_145361cd0((void *)a1 + 1600);
@@ -31,5 +28,5 @@ int8_t sub_140681600(struct s_140681600_0 *a1)
     a1->f0x510_16 = 0;
     *(v256_u *)((void *)a1 + 32) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 672) = v256(0, 0, 0, 0);
-    return v1;
+    return;
 }

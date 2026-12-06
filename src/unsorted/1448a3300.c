@@ -104,12 +104,9 @@ uint64_t sub_1448a3300(struct s_1448a3300_0 *a1, struct s_1448a3300_1 *a2, struc
     return v1;
 }
 
-uint128_t sub_1448a35c0(void *a1, void *a2, void *a3)
+void sub_1448a35c0(void *a1, void *a2, void *a3)
 {
-    uint128_t v1;
-
     *(uint128_t *)(a1 + 96) = *(uint128_t *)a2;
-    v1 = *(uint128_t *)a3;
-    *(uint128_t *)(a1 + 112) = v1;
-    return v1;
+    *(uint128_t *)(a1 + 112) = *(uint128_t *)a3;
+    return;
 }

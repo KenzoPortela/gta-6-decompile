@@ -9,7 +9,7 @@ extern "C" {
 
 struct class_1461df060;
 
-uint64_t sub_145b9a400(uint32_t a1, uint64_t a2);
+void *sub_145b9a400(uint32_t a1, struct class_1461df060 *a2);
 struct class_1461df060 *sub_145b9a4e0(void);
 void sub_145b9a530(void);
 

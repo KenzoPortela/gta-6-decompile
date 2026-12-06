@@ -13,9 +13,9 @@ uint64_t class_14673fbf0::vf26()
     struct s_141126d90_0 *v2;
     uint8_t local_10[16];
 
-    v1 = ((struct s_1402bc1e0_32 *)(*(ptr_u *)(this->f0x28_64 + 152)));
+    v1 = *(ptr_u *)(this->f0x28_64 + 152);
     v2 = (struct s_141126d90_0 *)v1->f0x1c8_64;
-    *(ptr_u *)local_10 = ((ptr_u)("flash.events.NetStatusEvent"));
+    *(ptr_u *)local_10 = "flash.events.NetStatusEvent";
     *(uint64_u *)&local_10[8] = 27;
-    return ((uint64_t)(sub_1411db8b0(v1, ((struct s_140045f20_0 *)(local_10)), v2)));
+    return sub_1411db8b0(v1, local_10, v2);
 }

@@ -3,7 +3,7 @@
 #include "unsorted/1437424a0.h"
 #include "unsorted/1400b1060.h"
 
-int32_t class_146300e48::sub_1437424a0(void *a2, uint32_t a3, uint32_t a4, uint32_t a5)
+void class_146300e48::sub_1437424a0(void *a2, uint32_t a3, uint32_t a4, uint32_t a5)
 {
     uint32_t v1;
 
@@ -12,5 +12,5 @@ int32_t class_146300e48::sub_1437424a0(void *a2, uint32_t a3, uint32_t a4, uint3
     this->f0x10_32 = a3;
     this->f0x14_32 = a4;
     this->f0x18_32 = v1;
-    return v1;
+    return;
 }

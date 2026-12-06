@@ -20,7 +20,7 @@ struct s_1457e6360_0;
 extern uint32_t g_14a02e22c;
 
 void sub_1457e6290(struct s_1457e6290_0 *a1, float a2);
-int32_t sub_1457e62f0(struct s_1457e62f0_0 *a1, uint64_t a2);
+void sub_1457e62f0(struct s_1457e62f0_0 *a1, uint64_t a2);
 void sub_1457e6360(struct s_1457e6360_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus

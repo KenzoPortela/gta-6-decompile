@@ -17,12 +17,12 @@ void class_1462f2250::vf8(void *a2)
         v1 = (struct s_1459af8f0_32 *)sub_1427d4160(a2);
         if (v1 == NULL) {
             sub_1440330f0(local_1c);
-            this->f0x17f_8 = (uint8_t)VCALL(a2, 1)(a2, local_1c);
+            this->f0x17f_8 = ((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, local_1c);
         } else {
             this->f0x180_8 = v1->f0x10_8;
         }
     }
     this->f0x181_8 = 0;
-    sub_140864100(((struct class_1462f1ef0 *)(this)), 0x4bcd2941);
+    sub_140864100(this, 0x4bcd2941);
     return;
 }

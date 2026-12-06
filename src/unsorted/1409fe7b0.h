@@ -104,7 +104,7 @@ struct s_1400095e0_32;
 struct s_140013e80_0;
 
 int8_t sub_1409fe7b0(struct s_1409fe7b0_0 *a1);
-void sub_1409fe9d0(struct s_140054d50_0 *a1, void *a2);
+int32_t sub_1409fe9d0(struct s_140054d50_0 *a1, void *a2);
 void sub_1409fe9f0(struct s_1409fe9f0_0 *a1, float a2);
 void sub_1409fea20(uint128_t a1, struct s_141176160_0 *a2, struct s_1409fea20_2 *a3, struct s_1409fea20_3 *a4);
 void sub_1409feb10(struct s_1409feb10_0 *a1, struct s_1409feb10_1 *a2, struct s_1409feb10_2 *a3);

@@ -30,7 +30,7 @@ struct s_1458c5600_2;
 struct s_1458c5650_0;
 struct s_1401e87d0_0;
 
-void class_1465d5860__vf4(uint64_t a1, struct s_1458c5600_1 *a2, struct s_1458c5600_2 *a3);
+struct s_1458c5650_0 *class_1465d5860__vf4(uint64_t a1, struct s_1458c5600_1 *a2, struct s_1458c5600_2 *a3);
 int8_t sub_1458c5650(struct s_1458c5650_0 *a1, struct s_1458c5650_1 *a2);
 
 #ifdef __cplusplus

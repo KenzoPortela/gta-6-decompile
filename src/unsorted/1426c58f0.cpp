@@ -26,7 +26,7 @@ int8_t class_146272290::vf163(struct s_1426c58f0_1 *a2)
     if (v4 == 0x1ffff) {
         v5 = 0;
     } else {
-        v6 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3))));
+        v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
         if (v6 == NULL) {
             v5 = 0;
         } else {

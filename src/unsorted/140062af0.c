@@ -3,7 +3,7 @@
 #include "unsorted/140062af0.h"
 #include "unsorted/1400607c0.h"
 
-void class_1465261f0__vf10(struct class_1465261f0 *self, uint64_t a2)
+uint64_t class_1465261f0__vf10(struct class_1465261f0 *self, uint32_t a2)
 {
-    return;
+    return (uint64_t)a2 << 6;
 }

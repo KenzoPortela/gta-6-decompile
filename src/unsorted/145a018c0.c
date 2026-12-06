@@ -28,8 +28,8 @@ void sub_145a01910(struct s_145a01910_0 *a1)
         for (;;) {
             sub_1439cf460(a1->f0x8_64 + v1);
             v2 = v2 + 1;
-            if (v2 >= a1->f0x4_32) break;
             v1 = v1 + 8;
+            if (v2 >= a1->f0x4_32) break;
         }
     }
     a1->f0x4_32 = 0;

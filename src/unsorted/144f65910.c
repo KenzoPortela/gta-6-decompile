@@ -6,9 +6,10 @@
 
 void sub_144f65910(uint32_t a1, uint8_t a2)
 {
-    void *v1, *v7, *v11;
-    uint32_t v2, v3, v4, v6, v8, v10;
-    uint64_t v5, v9;
+    void *v1, *v7, *v12;
+    uint32_t v2, v3, v4, v6, v9, v11;
+    uint64_t v5, v10;
+    uint8_t v8, v13;
 
     if (a1 < 0x200000) {
         return;
@@ -22,22 +23,22 @@ void sub_144f65910(uint32_t a1, uint8_t a2)
             v5 = sub_144fd2910(v4);
             v6 = v4 + 1;
             v7 = v1 + (int32_t)v5;
-            *(uint8_t *)v7 = *(uint8_t *)v7 - 1;
+            v8 = atomic_add8((uint64_t)v7, 255);
             if (v6 >= v3) {
                 return;
             }
             v4 = v6;
         }
     } else {
-        v8 = v2;
+        v9 = v2;
     }
     for (;;) {
-        v9 = sub_144fd2910(v8);
-        v10 = v8 + 1;
-        v11 = v1 + (int32_t)v9;
-        *(uint8_t *)v11 = *(uint8_t *)v11 + 1;
-        if (v10 >= v3) break;
-        v8 = v10;
+        v10 = sub_144fd2910(v9);
+        v11 = v9 + 1;
+        v12 = v1 + (int32_t)v10;
+        v13 = atomic_add8((uint64_t)v12, 1);
+        if (v11 >= v3) break;
+        v9 = v11;
     }
     return;
 }

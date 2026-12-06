@@ -51,9 +51,9 @@ int8_t sub_1416f52c0(struct s_1416f52c0_0 *a1, uint8_t a2)
                 v7 = (void *)v4 + 424;
                 v8 = v6;
                 do {
-                    if ((v7->f0x0_32 ^ v5) > 255) goto continue_1416f53af;
+                    if ((v7->f0x0_32 ^ v5) > 255) goto continue_b16;
                     v9 = v7->f0x4_32;
-                    if (((uint32_t)v9 & 0x7fffffff) != 0x1a032242) goto continue_1416f53af;
+                    if (((uint32_t)v9 & 0x7fffffff) != 0x1a032242) goto continue_b16;
                     if (v9 < 0) {
                         v10 = v7->f0x8_64;
                     } else {
@@ -61,7 +61,7 @@ int8_t sub_1416f52c0(struct s_1416f52c0_0 *a1, uint8_t a2)
                     }
                     if (v10 == 0) break;
                     return 0;
-                continue_1416f53af:
+                continue_b16:
                     v7 = (void *)v7 + 16;
                     v8 = v8 - 1;
                 } while (v8 != 0);

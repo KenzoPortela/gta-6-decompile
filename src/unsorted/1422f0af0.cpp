@@ -5,8 +5,8 @@
 #include "unsorted/141969970.h"
 #include "unsorted/1419e9770.h"
 
-void class_1461ae070::vf6()
+uint64_t class_1461ae070::vf6()
 {
     sub_1419e9f70(this->f0x18_64);
-    sub_1419699b0(((struct class_1461ade80 *)(this)), 0); return;
+    return sub_1419699b0(this, 0);
 }

@@ -28,7 +28,7 @@ void sub_145455e40(struct s_145455e40_0 *a1)
     v1 = (struct s_140004b40_0 *)VCALL(a1, 11)(a1);
     sub_140004b40(v1);
     v2 = VCALL(a1, 2)(a1);
-    v3 = (uint16_t)VCALL(a1, 4)(a1);
+    v3 = ((uint16_t (*)(FD_ANYARGS))VCALL(a1, 4))(a1);
     v4 = a1->f0x814_32;
     v5 = v3 < (uint32_t)v2 ? v3 : (uint32_t)v2;
     v6 = *(ptr_u *)&g_14ab760c8;

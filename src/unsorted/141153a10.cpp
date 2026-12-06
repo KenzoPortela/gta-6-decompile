@@ -14,5 +14,5 @@ void *sub_141153a10(void *a1, struct s_140118360_2 *a2)
 
     ((struct class_14659fa50 *)((struct class_14659fa50 *)local_450))->ctor();
     local_468 = 0;
-    return (void *)sub_144085280(((struct class_14659f810 *)(local_450)), ((uint64_t)(a1)), a2, 0, __unset(stack_28), __unset(stack_30));
+    return (void *)sub_144085280(local_450, a1, a2, 0, __unset(stack_28), __unset(stack_30));
 }

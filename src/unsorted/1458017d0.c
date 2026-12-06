@@ -15,7 +15,7 @@ void sub_1458017d0(struct class_1464036a0 *a1)
 
     v1 = *(uint32_u *)(a1->f0x10_64 + 156);
     if ((uint8_t)sub_145801820(v1) == 0) {
-        v2 = 6 - (uint32_t)(uint8_t)sub_145801850(v1);
+        v2 = 6 - (uint32_t)(uint8_t)sub_145801850(v1, 2);
     } else {
         v2 = 2;
     }

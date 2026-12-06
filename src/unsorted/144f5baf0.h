@@ -41,13 +41,13 @@ struct s_144f5bfc0_1;
 struct s_140007b80_0;
 struct s_144f5bfc0_1;
 
-void sub_144f5baf0(struct s_144f5baf0_0 *a1, uint32_t a2, struct s_144f5baf0_2 *a3);
+uint64_t sub_144f5baf0(struct s_144f5baf0_0 *a1, uint32_t a2, struct s_144f5baf0_2 *a3);
 int8_t sub_144f5bf80(void *a1, uint32_t a2, struct s_144f5bf80_2 *a3);
-void sub_144f5bfc0(struct s_144f5bfc0_0 *a1, struct s_144f5bfc0_1 *a2);
-void sub_144f5c000(struct s_144f5c000_0 *a1, struct s_144f5c000_1 *a2);
-void class_1465e7510__vf1(struct class_1465e7510 *self, struct s_144f5c080_1 *a2);
-void class_1465e7310__vf1(struct class_1465e7310 *self, struct s_144f5c0c0_1 *a2);
-void class_1465ea650__vf1(struct class_1465ea650 *self, struct s_144f5c150_1 *a2);
+uint64_t sub_144f5bfc0(struct s_144f5bfc0_0 *a1, struct s_144f5bfc0_1 *a2);
+uint64_t sub_144f5c000(struct s_144f5c000_0 *a1, struct s_144f5c000_1 *a2);
+uint64_t class_1465e7510__vf1(struct class_1465e7510 *self, struct s_144f5c080_1 *a2);
+uint64_t class_1465e7310__vf1(struct class_1465e7310 *self, struct s_144f5c0c0_1 *a2);
+uint64_t class_1465ea650__vf1(struct class_1465ea650 *self, struct s_144f5c150_1 *a2);
 
 #ifdef __cplusplus
 }

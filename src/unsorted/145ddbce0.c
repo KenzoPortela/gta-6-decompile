@@ -12,8 +12,8 @@ void sub_145ddbce0(uint64_t a1)
     uint8_t local_20[16];
 
     sub_1456eb0f0(local_20, a1, sub_143f3fd10);
-    sub_1413f3460(&g_1499676f0, local_20);
+    sub_1413f3460(&g_1499676f0, local_20, 16);
     sub_1456eb0f0(local_20, a1, sub_143f3fd40);
-    sub_1413f3460(&g_149967780, local_20);
+    sub_1413f3460(&g_149967780, local_20, 64);
     return;
 }

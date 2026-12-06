@@ -5,8 +5,8 @@
 #include "unsorted/140a21470.h"
 #include "unsorted/144c49e00.h"
 
-void class_146714000::vf7()
+int32_t class_146714000::vf7()
 {
     this->f0x90_32 = this->f0x90_32 | 0xc5601;
-    ((struct class_146705a30 *)((struct class_146705a30 *)this))->vf7(); return;
+    return ((struct class_146705a30 *)((struct class_146705a30 *)this))->vf7();
 }

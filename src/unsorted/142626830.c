@@ -8,7 +8,7 @@ int8_t sub_142626830(uint16_t a1, uint32_t a2)
 {
     void *v1, *v4, *v6, *v7, *v9, *v11, *v14;
     uint16_t v2, v3;
-    uint64_t v5;
+    uint64_t v5, v17;
     uint32_t v8, v10, v12, v13;
     int16_t v15, v16;
 
@@ -49,8 +49,9 @@ int8_t sub_142626830(uint16_t a1, uint32_t a2)
     } else {
         v16 = *(uint16_u *)v6;
         *(uint16_u *)v4 = v16;
-        *(uint16_u *)(v1 + (uint64_t)(uint32_t)v16 * 20 + 2) = a1;
-        ((void (*)(FD_ANYARGS))sub_1426268f0)((uint16_t)v5,   &v5);
+        v17 = (uint32_t)v16;
+        *(uint16_u *)(v1 + v17 * 20 + 2) = a1;
+        sub_1426268f0((uint16_t)v5, v17 * 5,   &v5);
     }
     return 1;
 }
@@ -74,7 +75,7 @@ int8_t sub_142626930(uint16_t a1, uint32_t a2)
 {
     void *v1, *v4, *v6, *v7;
     uint16_t v2, v3;
-    uint64_t v5;
+    uint64_t v5, v14;
     uint32_t v8, v9, v10, v11;
     int16_t v12, v13;
 
@@ -111,8 +112,9 @@ int8_t sub_142626930(uint16_t a1, uint32_t a2)
     } else {
         v13 = *(uint16_u *)(v6 + 2);
         *(uint16_u *)(v4 + 2) = v13;
-        *(uint16_u *)(v1 + (uint64_t)(uint32_t)v13 * 20) = a1;
-        ((void (*)(FD_ANYARGS))sub_1426268f0)((uint16_t)v5,   &v5);
+        v14 = (uint32_t)v13;
+        *(uint16_u *)(v1 + v14 * 20) = a1;
+        sub_1426268f0((uint16_t)v5, v14 * 5,   &v5);
     }
     return 1;
 }

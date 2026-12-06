@@ -3,7 +3,7 @@
 #include "unsorted/142107c60.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140007340.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1409e4950.h"
 #include "unsorted/144633560.h"
 #include "unsorted/144dc06e0.h"
@@ -28,7 +28,7 @@ void sub_142107c60(struct s_142107c60_0 *a1, void *a2)
 
     v1 = (struct s_142107c60_32 *)a1->f0x10_64;
     if ((uint8_t)sub_144edb730(sub_144fa1860(v1->f0x9c_32), 101) != 0) {
-        v2 = (struct s_142107c60_33 *)sub_14526f780(v1->f0x9c_32);
+        v2 = (struct s_142107c60_33 *)sub_14526f780(v1->f0x9c_32, 101);
         if (v2 != NULL) {
             v3 = (struct s_142107c60_34 *)v2->f0x1b80_64;
             if (v3 != NULL && (v3->f0x18_8 & 1) != 0) {

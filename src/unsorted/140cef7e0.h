@@ -40,8 +40,8 @@ struct s_140c4ce60_0;
 extern uint64_t g_14a9228d0;
 extern uint8_t g_14a9228e0[];
 
-void sub_140cef7e0(struct s_140cef7f0_0 *a1);
-void sub_140cef7f0(struct s_140cef7f0_0 *a1);
+uint64_t sub_140cef7e0(struct s_140cef7f0_0 *a1);
+uint64_t sub_140cef7f0(struct s_140cef7f0_0 *a1);
 
 #ifdef __cplusplus
 }

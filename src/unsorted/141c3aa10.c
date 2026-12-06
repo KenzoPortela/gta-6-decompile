@@ -52,24 +52,21 @@ int8_t sub_141c3aa10(uint32_t a1, struct s_141c3aa10_1 *a2)
     return 0;
 }
 
-float sub_141c3aae0(struct s_141c3aae0_0 *a1, struct s_141c3aae0_1 *a2)
+void sub_141c3aae0(struct s_141c3aae0_0 *a1, struct s_141c3aae0_1 *a2)
 {
-    uint128_t v1;
-
     a2->f0x10_32 = a1->f0x184_32;
     a2->f0x14_32 = a1->f0x18c_32;
     a2->f0x18_64 = a1->f0x294_64;
     a2->f0x0_32 = a1->f0x280_32;
     a2->f0x4_32 = a1->f0x284_32;
     a2->f0x8_32 = a1->f0x288_32;
-    v1 = sub_145334cc0(a1->f0x1a0_32, a1->f0x1a4_32, a1->f0x280_32, a1->f0x284_32);
-    a2->f0xc_32 = v1;
-    return as_f32((uint32_t)v1);
+    a2->f0xc_32 = (uint32_t)sub_145334cc0(a1->f0x1a0_32, a1->f0x1a4_32, a1->f0x280_32, a1->f0x284_32);
+    return;
 }
 
-float sub_141c3ab60(struct s_141c3ab60_0 *a1, void *a2, struct s_141c3ab60_2 *a3)
+void sub_141c3ab60(struct s_141c3ab60_0 *a1, void *a2, struct s_141c3ab60_2 *a3)
 {
-    uint128_t v1, v2, v3;
+    uint128_t v1, v2;
     uint8_t local_28[8];
 
     a1->f0x14_32 = 0;
@@ -85,7 +82,6 @@ float sub_141c3ab60(struct s_141c3ab60_0 *a1, void *a2, struct s_141c3ab60_2 *a3
         v1 = *(uint32_u *)local_28;
         v2 = *(uint32_u *)&local_28[4];
     }
-    v3 = sub_145334cc0(v1, v2, a3->f0x90_32, a3->f0x94_32);
-    a1->f0xc_32 = v3;
-    return as_f32((uint32_t)v3);
+    a1->f0xc_32 = (uint32_t)sub_145334cc0(v1, v2, a3->f0x90_32, a3->f0x94_32);
+    return;
 }

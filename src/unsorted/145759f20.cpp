@@ -22,10 +22,10 @@ uint64_t class_1466857a0::vf76(uint8_t a2)
     if (v1 != NULL) {
         v2 = (struct s_145759f20_33 *)sub_144fe39f0(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = (struct s_145759f20_34 *)sub_1408a3b20(((struct s_14019bd30_0 *)(v2->f0x80_64)), 1);
+            v3 = (struct s_145759f20_34 *)sub_1408a3b20(v2->f0x80_64, 1);
             if (v3 != NULL) {
                 v4 = v3->f0xa70_64;
-                sub_1454f86a0(((struct s_140005030_32 *)(local_30)), *(uint32_u *)(this->f0x48_64 + 96), 0);
+                sub_1454f86a0(local_30, *(uint32_u *)(this->f0x48_64 + 96), 0);
                 return (((uint32_t)(v4 >> 32) ^ *(uint32_u *)&local_30[4]) | (*(uint32_u *)local_30 ^ (uint32_t)v4)) == 0 ? (uint64_t)v3 : (a2 == 0 ? (uint64_t)v3 : 0);
             }
         }

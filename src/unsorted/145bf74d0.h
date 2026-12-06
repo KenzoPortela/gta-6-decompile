@@ -65,7 +65,7 @@ int32_t sub_145bf7920(struct s_145bf7920_0 *a1);
 void sub_145bf7990(struct class_1466e07f0 *a1, uint32_t a2);
 void sub_145bf7a60(struct class_1466e07f0 *a1);
 void sub_145bf7bb0(struct class_1466e07f0 *a1);
-uint64_t sub_145bf7be0(struct class_1466e07f0 *a1, uint64_t a2, uint64_t a3);
+void sub_145bf7be0(struct class_1466e07f0 *a1, void *a2, uint64_t a3);
 void sub_145bf81d0(struct class_1466e07f0 *a1, void *a2, void *a3, uint32_t a4);
 
 #ifdef __cplusplus

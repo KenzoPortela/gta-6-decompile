@@ -42,9 +42,9 @@ int32_t sub_140fb1f70(struct class_1463fc300 *a1)
             *(v256_u *)&local_138[152] = v256(0, 0, 0, 0);
             *(v256_u *)&local_138[184] = v256(0, 0, 0, 0);
             *(v256_u *)&local_138[226] = v256(0, 0, 0, 0);
-            ((struct class_146713e68 *)((struct class_146713e68 *)local_1d8))->ctor(((struct s_1453576a0_0 *)(local_138)));
-            sub_140e3bc30(((struct s_140321750_0 *)(a1)), ((struct s_140e3bba0_1 *)(local_138)));
-            v2 = (uint32_t)sub_1433c9b80(((struct s_140c3b940_0 *)(((char *)((void *)a1)) + 2016)), local_1dc, v3, ((struct s_14004dc20_0 *)(local_138)));
+            ((struct class_146713e68 *)((struct class_146713e68 *)local_1d8))->ctor(local_138);
+            sub_140e3bc30(a1, local_138);
+            v2 = (uint32_t)sub_1433c9b80((void *)a1 + 2016, local_1dc, v3, local_138);
             *(ptr_u *)local_1d8 = (void *)&g_146713e68;
             *(uint32_u *)&local_1d8[116] = 0;
             v4 = *(uint64_u *)&local_1d8[120];

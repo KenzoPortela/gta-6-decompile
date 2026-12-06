@@ -3,7 +3,7 @@
 #include "unsorted/143e8e2e0.h"
 #include "unsorted/143e9a780.h"
 
-void sub_143e8e2e0(struct s_143e8e2e0_0 *a1)
+int8_t sub_143e8e2e0(struct s_143e8e2e0_0 *a1)
 {
     struct s_143e8e2e0_32 *v1;
     uint32_t v2, v3;
@@ -33,5 +33,5 @@ void sub_143e8e2e0(struct s_143e8e2e0_0 *a1)
     local_90 = v5;
     v7 = sub_143e9aab0(&local_58, &local_48, &local_68, &local_38, &local_28, __unset(stack_30), __unset(stack_38), v4, v2 != 0, v3);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v7;
-    return;
+    return v7;
 }

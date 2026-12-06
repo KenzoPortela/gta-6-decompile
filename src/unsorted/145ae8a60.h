@@ -6,7 +6,7 @@ extern "C" {
 
 struct class_146383c10;
 
-void sub_145ae8a60(void);
+struct class_146383c10 *sub_145ae8a60(void);
 
 #ifdef __cplusplus
 }

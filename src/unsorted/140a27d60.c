@@ -47,9 +47,9 @@ void sub_140a27d60(void)
 
 void sub_140a27e50(struct s_140a27e50_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4, uint64_t a5)
 {
-    uint64_t v1, v3, v7, v8;
-    uint16_t v2, v5;
-    struct s_140a27e50_35 *v4, *v6;
+    uint64_t v1, v3, v5, v8, v9;
+    uint16_t v2, v6;
+    struct s_140a27e50_35 *v4, *v7;
     uint8_t local_168[312];
 
     if (a1->f0xc8_64 == 0) {
@@ -77,8 +77,9 @@ void sub_140a27e50(struct s_140a27e50_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4,
     v3 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776;
     if (v2 != 0) {
         v4 = *(ptr_u *)v3;
+        v5 = (uint32_t)v2 >> 2;
         sub_144d9dcb0(v4, v2, sub_144e51990(v4, v2, local_168, 312, 312, 0));
-        *(uint16_u *)((void *)v4 + ((uint64_t)((uint32_t)v2 >> 2) << 1) + 0x6200) = 0;
+        *(uint16_u *)((void *)v4 + (v5 << 1) + 0x6200) = 0;
     }
     if (a2 != 0) {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -90,16 +91,16 @@ void sub_140a27e50(struct s_140a27e50_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4,
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v5 = *(uint16_u *)&g_14751f608;
-    if (v5 != 0) {
-        v6 = *(ptr_u *)v3;
-        v7 = (uint32_t)v5 >> 2;
-        v8 = (uint64_t)v6 + (v7 << 3) + 64;
-        if (*(uint64_u *)v8 != 0) {
-            *(uint64_u *)v8 = 0;
-            v6->f0x20_64 = v6->f0x20_64 | ((uint64_t)1 << ((uint8_t)v5 & 3));
-            sub_144d9dcb0(v6, v5, 0);
-            *(uint16_u *)((void *)v6 + (v7 << 1) + 0x6200) = 0;
+    v6 = *(uint16_u *)&g_14751f608;
+    if (v6 != 0) {
+        v7 = *(ptr_u *)v3;
+        v8 = (uint32_t)v6 >> 2;
+        v9 = (uint64_t)v7 + (v8 << 3) + 64;
+        if (*(uint64_u *)v9 != 0) {
+            *(uint64_u *)v9 = 0;
+            v7->f0x20_64 = v7->f0x20_64 | ((uint64_t)1 << ((uint8_t)v6 & 3));
+            sub_144d9dcb0(v7, v6, 0);
+            *(uint16_u *)((void *)v7 + (v8 << 1) + 0x6200) = 0;
         }
     }
     return;

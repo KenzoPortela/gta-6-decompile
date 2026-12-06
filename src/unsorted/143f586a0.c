@@ -44,7 +44,7 @@ void sub_143f58730(struct s_143f58730_0 *a1)
     memset(a1->f0x10_64, 0, (uint32_t)a1->f0x18_16 << 2); return;
 }
 
-void sub_143f58780(void)
+int32_t sub_143f58780(void)
 {
     uint32_t v1, v3;
     uint64_t v2, v4;
@@ -52,7 +52,7 @@ void sub_143f58780(void)
 
     v1 = *(uint32_u *)&g_14a951464;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = 0;
     v3 = v1;
@@ -61,16 +61,16 @@ void sub_143f58780(void)
         v5 = *(ptr_u *)v4;
         if (v5 != NULL) {
             sub_143f586a0(v5);
-            sub_144d9c130(v5);
+            sub_144d9c130(v5, 40);
             v3 = *(uint32_u *)&g_14a951464;
         }
         *(uint64_u *)v4 = 0;
         v2 = v2 + 1;
     } while (v2 < v3);
-    return;
+    return v3;
 }
 
-void sub_143f587e0(void)
+int32_t sub_143f587e0(void)
 {
     uint32_t v1, v3;
     uint64_t v2;
@@ -78,7 +78,7 @@ void sub_143f587e0(void)
 
     v1 = *(uint32_u *)&g_14a951464;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = 0;
     v3 = v1;
@@ -90,5 +90,5 @@ void sub_143f587e0(void)
         }
         v2 = v2 + 1;
     } while (v2 < v3);
-    return;
+    return v3;
 }

@@ -18,7 +18,7 @@ void sub_14415a200(void)
     v1 = *(ptr_u *)&g_1499fcb70;
     if (v1 != NULL) {
         sub_1421b9400(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 56);
     }
     v2 = *(ptr_u *)&g_1499fcf78;
     *(uint64_u *)&g_1499fcb70 = 0;
@@ -29,7 +29,7 @@ void sub_14415a200(void)
         }
         *(uint128_u *)&v2->f0x10_64 = 0;
         sub_14257f370(v2);
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 48);
     }
     *(uint64_u *)&g_1499fcf78 = 0;
     return;

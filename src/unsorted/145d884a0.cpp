@@ -5,8 +5,8 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/140080df0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/14014ede0.h"
-#include "unsorted/1401774e0.h"
 #include "unsorted/1401ea900.h"
 #include "unsorted/1403b4de0.h"
 #include "unsorted/14047ee80.h"
@@ -61,7 +61,7 @@ int32_t class_1464fbed0::vf4(struct s_14004dc20_0 *a2)
         if (v8 == NULL) {
             v9 = NULL;
         } else {
-            v9 = (struct s_140a3f350_0 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v8->f0x650_64)), 18);
+            v9 = (struct s_140a3f350_0 *)sub_144f3ea40(v8->f0x650_64, 18);
         }
         if ((uint8_t)sub_1451540e0(v7, 1) != 0) {
             return 1;
@@ -117,7 +117,7 @@ int32_t class_1464fbed0::vf4(struct s_14004dc20_0 *a2)
     }
     v17 = (void *)v10->f0x78_64;
     if (v17 != NULL) {
-        if ((uint8_t)sub_145272f60(((char *)(v17)) + 24, 2, 1) != 0) {
+        if ((uint8_t)sub_145272f60(v17 + 24, 2, 1) != 0) {
             return 1;
         }
     }

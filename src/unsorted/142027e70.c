@@ -49,7 +49,7 @@ uint64_t sub_142027e70(struct s_142027e70_0 *a1, struct s_14050e160_0 *a2)
                 case 1: case 3:
                     return sub_14350c3c0(v8, a2, a1->f0x119_8);
                 case 2:
-                    return sub_14050e160(a2);
+                    return sub_14050e160(a2, 0);
                 default:
                     __unreachable();
                 }

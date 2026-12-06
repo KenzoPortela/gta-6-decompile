@@ -33,9 +33,9 @@ struct s_1406ca770_0;
 struct s_140e054f0_0;
 struct s_14172ef40_32;
 
-uint128_t sub_14172ef40(struct s_14172ef40_0 *a1);
+void sub_14172ef40(struct s_14172ef40_0 *a1);
 void sub_14172f240(struct s_14172f240_0 *a1, uint32_t a2);
-uint128_t sub_14172f260(struct s_14172f260_0 *a1);
+void sub_14172f260(struct s_14172f260_0 *a1);
 void sub_14172f280(struct s_14172f280_0 *a1, uint8_t a2);
 void sub_14172f2e0(uint32_t a1, struct s_14172f2e0_1 *a2);
 

@@ -22,7 +22,7 @@ int32_t sub_14589eb10(void)
     return 0;
 }
 
-uint128_t sub_14589eba0(struct s_14589eba0_0 *a1)
+void sub_14589eba0(struct s_14589eba0_0 *a1)
 {
     a1->f0x28_8 = 0;
     a1->f0x20_64 = 0x3f8000003f800000;
@@ -30,5 +30,5 @@ uint128_t sub_14589eba0(struct s_14589eba0_0 *a1)
     *(uint64_u *)((void *)a1 + 8) = 0x7f7fffff7f7fffff;
     *(uint64_u *)((void *)a1 + 16) = 0xff7fffffff7fffff;
     *(uint64_u *)((void *)a1 + 24) = 0xff7fffffff7fffff;
-    return u128(0x3f8000003f800000, 0x3f8000003f800000);
+    return;
 }

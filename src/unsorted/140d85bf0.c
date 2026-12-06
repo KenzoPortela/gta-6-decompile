@@ -15,5 +15,5 @@ void sub_140d85bf0(uint64_t a1, uint32_t a2, uint32_t a3)
         return;
     }
     v2 = sub_1450bea70(1, a2);
-    sub_140d85c60(v1, __noarg, (uint32_t)v2, a3); return;
+    sub_140d85c60(v1, (uint8_t)a2, (uint32_t)v2, a3); return;
 }

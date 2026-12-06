@@ -4,14 +4,14 @@
 #include "unsorted/143e2e080.h"
 #include "unsorted/144f97130.h"
 
-void class_146559740::vf3()
+struct class_146559740 *class_146559740::vf3()
 {
     struct class_146559740 *v1;
 
     v1 = (struct class_146559740 *)sub_144f97130(168);
     if (v1 != NULL) {
-        v1->vt = ((struct class_146559740_vtbl *)((void *)&g_146559740));
-        memcpy(((char *)((void *)v1)) + 8, ((char *)((void *)this)) + 8, 160);
+        v1->vt = (void *)&g_146559740;
+        memcpy((void *)v1 + 8, (void *)this + 8, 160);
     }
-    return;
+    return v1;
 }

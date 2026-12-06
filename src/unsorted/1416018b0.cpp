@@ -7,12 +7,12 @@
 #include "unsorted/140af2100.h"
 #include "unsorted/144da31b0.h"
 
-void class_1461d2930::vf33()
+uint64_t class_1461d2930::vf33()
 {
-    this->sub_1416018c0(); return;
+    return this->sub_1416018c0();
 }
 
-void class_1461d2930::sub_1416018c0()
+uint64_t class_1461d2930::sub_1416018c0()
 {
     uint32_t v1;
     struct s_144da31b0_0 *v2;
@@ -21,17 +21,17 @@ void class_1461d2930::sub_1416018c0()
 
     v1 = this->f0x84_32;
     if (v1 == 0) {
-        return;
+        return v1;
     }
-    v2 = ((struct s_140837590_37 *)(((char *)((void *)this)) + 424));
+    v2 = (void *)this + 424;
     v3 = (uint64_t)v1 * 304;
     do {
         v4 = (struct s_1409519a0_0 *)sub_144da31b0(v2);
         if (v4 != NULL) {
-            sub_1409519a0(v4, 1, 0x7585d45d);
+            v4 = (struct s_1409519a0_0 *)sub_1409519a0(v4, 1, 0x7585d45d);
         }
-        v2 = ((struct s_140837590_37 *)(((char *)((void *)v2)) + 304));
+        v2 = (void *)v2 + 304;
         v3 = v3 - 304;
     } while (v3 != 0);
-    return;
+    return (uint64_t)v4;
 }

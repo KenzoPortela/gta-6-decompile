@@ -20,12 +20,10 @@ uint64_t sub_1455ea480(void *a1)
         v1 = *(uint64_u *)sub_1455f6830(local_28);
         v2 = *(ptr_u *)&local_28[8];
         if (v2 != NULL) {
-            v3 = v2->f0x8_32;
-            v2->f0x8_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
             if (v3 == 1) {
                 v2->vt->vf0(v2);
-                v4 = v2->f0xc_32;
-                v2->f0xc_32 = v4 - 1;
+                v4 = atomic_add32((uint64_t)&v2->f0xc_32, 0xffffffff);
                 if (v4 == 1) {
                     v2->vt->vf1(v2);
                 }
@@ -39,12 +37,10 @@ uint64_t sub_1455ea480(void *a1)
             *(ptr_u *)a1 = v5;
             v6 = *(ptr_u *)&local_18[8];
             if (v6 != NULL) {
-                v7 = v6->f0x8_32;
-                v6->f0x8_32 = v7 - 1;
+                v7 = atomic_add32((uint64_t)&v6->f0x8_32, 0xffffffff);
                 if (v7 == 1) {
                     v6->vt->vf0(v6);
-                    v8 = v6->f0xc_32;
-                    v6->f0xc_32 = v8 - 1;
+                    v8 = atomic_add32((uint64_t)&v6->f0xc_32, 0xffffffff);
                     if (v8 == 1) {
                         v6->vt->vf1(v6);
                     }

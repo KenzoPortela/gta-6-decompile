@@ -15,7 +15,7 @@ int8_t sub_143205e30(struct s_140aaa150_0 *a1, uint8_t a2)
     uint8_t local_c[4];
 
     if ((uint8_t)sub_1440e4740(a1, a2) == 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1428383b0)(  &v1);
+        sub_1428383b0(  &v1);
         v2 = sub_140aaa030(a1, v1, local_c, local_d);
         v3 = (uint8_t)v2 ^ 1;
     } else {

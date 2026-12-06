@@ -33,7 +33,7 @@ extern uint32_t g_14aaeb780;
 extern uint64_t g_14aaeb7b8;
 extern uint8_t g_14aaeb7c0[];
 
-int32_t sub_140ee11a0(void);
+void sub_140ee11a0(void);
 void sub_140ee11d0(void);
 void sub_140ee1340(void);
 

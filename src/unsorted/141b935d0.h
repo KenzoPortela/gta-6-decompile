@@ -10,10 +10,7 @@ struct class_146638d80_vtbl { FD_SLOTS_class_146638d80 } __attribute__((packed))
 _Static_assert(sizeof(struct class_146638d80_vtbl) == 8, "");
 #define FD_FIELDS_class_146638d80 FD_FIELDS_class_146639ac0 \
     uint32_t f0x8_32; \
-    uint8_t _pad_0xc[12]; \
-    uint64_t f0x18_64;  \
-    uint64_t f0x20_64;  \
-    uint8_t _pad_0x28[8]; \
+    uint8_t _pad_0xc[36]; \
     uint64_t f0x30_64;  \
     uint64_t f0x38_64;  \
     uint8_t f0x40_8;

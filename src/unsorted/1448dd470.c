@@ -34,7 +34,7 @@ uint64_t sub_1448dd4b0(void *a1, struct s_1448dd4b0_1 *a2)
     if (v1 == NULL) {
         return   (uint64_t)a1;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_1448dd5a0)(v1, *(uint32_u *)a1);
+    return sub_1448dd5a0(v1, *(uint32_u *)a1);
 }
 
 void sub_1448dd4d0(struct s_1448dd4d0_0 *a1, struct s_1448dd4d0_1 *a2, uint32_t a3)

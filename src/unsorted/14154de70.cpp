@@ -13,7 +13,7 @@ void class_146537530::vf2(struct s_14154de70_1 *a2)
         sub_1415bb940(a2);
         this->sub_143c54a90(a2);
     }
-    if ((uint32_t)sub_14148f330(((struct s_14148f330_0 *)(this->f0x8_64))) == 0) {
+    if ((uint32_t)sub_14148f330(this->f0x8_64) == 0) {
         this->sub_1410bc880(); return;
     }
     return;

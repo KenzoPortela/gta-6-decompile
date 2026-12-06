@@ -4,12 +4,12 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1401d5fa0.h"
 
-int32_t sub_1419a9390(struct s_1419a9390_0 *a1, void *a2)
+void sub_1419a9390(struct s_1419a9390_0 *a1, void *a2)
 {
     uint32_t v1;
 
     *(uint128_t *)((void *)a1 + 7408) = *(uint128_t *)a2;
-    v1 = a1->f0x1d18_32;
-    a1->f0x1d18_32 = *(uint32_u *)&g_14abbef40;
-    return v1;
+    v1 = *(uint32_u *)&g_14abbef40;
+    (void)(atomic_xchg32((uint64_t)&a1->f0x1d18_32, v1));
+    return;
 }

@@ -9,7 +9,7 @@
 void sub_145cd7270(struct s_145cd7270_0 *a1, int32_t a2, uint32_t a3)
 {
     struct s_1429232b0_0 *v1, *v3, *v18;
-    uint64_t v2, v4, v5, v6, v14, v16, v19;
+    uint64_t v2, v4, v5, v6, v14, v16, v19, v20;
     void *v7, *v8, *v9, *v10, *v11, *v12;
     v256_t v13;
     struct s_145cd7270_32 *v15;
@@ -87,9 +87,10 @@ void sub_145cd7270(struct s_145cd7270_0 *a1, int32_t a2, uint32_t a3)
         v19 = (uint32_t)v17 << 7;
         for (;;) {
             sub_1429232b0(v18);
-            if (v19 == 128) break;
             v18 = (void *)v18 + 128;
-            v19 = v19 - 128;
+            v20 = v19 - 128;
+            if (v19 == 128) break;
+            v19 = v20;
         }
     }
     if (v1 != NULL) {

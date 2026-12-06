@@ -43,9 +43,8 @@ int8_t sub_14006fc20(struct s_14006fc20_0 *a1, uint8_t a2, void *a3)
                 v8 = v10;
             } else {
                 v11 = v8 + 1;
-                v12 = *(uint32_u *)&g_147895a60;
+                v12 = atomic_cas32((uint64_t)&g_147895a60, (uint32_t)v8, v11);
                 v13 = (uint32_t)v8 == v12;
-                *(uint32_u *)&g_147895a60 = v13 ? v11 : v12;
                 v14 = v13 ? v8 : (uint64_t)v12;
                 if ((uint32_t)v8 == v12) {
                     v5 = (uint32_t)v14 & v7;
@@ -71,32 +70,36 @@ int8_t sub_14006fc20(struct s_14006fc20_0 *a1, uint8_t a2, void *a3)
 
 int32_t sub_14006fd00(struct s_14006fd00_0 *a1)
 {
-    void *v1, *v3, *v5;
-    uint32_t v2, v6;
-    uint64_t v4;
+    void *v1, *v3, *v6;
+    uint32_t v2, v7;
+    uint64_t v4, v5;
 
     v1 = (void *)a1 + 80;
     sub_1400fd6e0(v1);
     v2 = a1->f0x44_32;
     if (v2 != 0) {
         v3 = (void *)a1->f0x48_64;
-        v4 = 0;
+        v4 = ((uint64_t)v2 << 6) + ((uint64_t)v2 << 9);
+        v5 = 0;
         for (;;) {
-            v5 = v3 + v4;
-            if (*(uint64_u *)(v5 + 560) == 0 && (*(uint8_t *)(v5 + 568) & ~a1->f0x39_8) == 0) break;
-            v4 = v4 + 576;
-            if (((uint64_t)v2 << 6) + ((uint64_t)v2 << 9) == v4) {
-                v6 = 0;
-                sub_140522430(v1);
-                return v6;
+            v6 = v3 + v5;
+            if (*(uint64_u *)(v6 + 560) == 0) {
+                if ((*(uint8_t *)(v6 + 568) & ~a1->f0x39_8) == 0) {
+                    v7 = 1;
+                    break;
+                }
+            }
+            v5 = v5 + 576;
+            if (v4 == v5) {
+                v7 = 0;
+                break;
             }
         }
-        v6 = 1;
     } else {
-        v6 = 0;
+        v7 = 0;
     }
     sub_140522430(v1);
-    return v6;
+    return v7;
 }
 
 int32_t sub_14006fd70(struct s_14006fd70_0 *a1, uint64_t a2)
@@ -104,7 +107,7 @@ int32_t sub_14006fd70(struct s_14006fd70_0 *a1, uint64_t a2)
     void *v1;
     uint32_t v2;
     struct s_14006fd70_32 *v3;
-    uint64_t v4, v5, v6;
+    uint64_t v4, v5, v6, v7;
 
     v1 = (void *)a1 + 80;
     sub_1400fd6e0(v1);
@@ -121,8 +124,9 @@ int32_t sub_14006fd70(struct s_14006fd70_0 *a1, uint64_t a2)
         for (;;) {
             v4 = (v4 & 0xffffffffffffff00) | (uint8_t)(v5 != v6);
             if (v5 == v6) break;
+            v7 = v6 + 576;
             if (*(uint64_u *)((void *)v3 + v6 + 1136) == a2) break;
-            v6 = v6 + 576;
+            v6 = v7;
         }
     } else {
         v4 = 0;

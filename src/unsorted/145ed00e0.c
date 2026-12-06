@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/145ed00e0.h"
 
-void sub_145ed00e0(struct s_145ed00e0_0 *a1)
+int32_t sub_145ed00e0(struct s_145ed00e0_0 *a1)
 {
     uint16_t v1, v7, v13;
     void *v2, *v4, *v6, *v8, *v10, *v12, *v14, *v16, *v18;
@@ -55,5 +55,5 @@ void sub_145ed00e0(struct s_145ed00e0_0 *a1)
     if ((int32_t)a1->f0x3c_32 < v19) {
         a1->f0x3c_32 = v19;
     }
-    return;
+    return v19;
 }

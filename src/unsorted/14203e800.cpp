@@ -14,7 +14,7 @@ uint64_t class_14647b910::vf4(struct s_14002dec0_36 *a2)
     struct s_14203e800_32 *v6;
     bool v8;
 
-    v1 = ((uint64_t)(sub_144f96a30(a2->f0x80_64)));
+    v1 = sub_144f96a30(a2->f0x80_64);
     if (v1 == 0) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
@@ -29,7 +29,7 @@ uint64_t class_14647b910::vf4(struct s_14002dec0_36 *a2)
     } else {
         v5 = 24;
     }
-    v6 = ((struct s_14000b5b0_32 *)(*(ptr_u *)(v1 + v5)));
+    v6 = *(ptr_u *)(v1 + v5);
     if (v6 == NULL) {
         v4 = 0;
     } else {

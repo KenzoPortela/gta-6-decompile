@@ -53,7 +53,7 @@ extern uint8_t g_148fca220[];
 extern uint8_t g_148fca29c[];
 
 void sub_140a689a0(void);
-uint64_t sub_140a689c0(uint32_t a1);
+void sub_140a689c0(uint32_t a1);
 
 #ifdef __cplusplus
 }

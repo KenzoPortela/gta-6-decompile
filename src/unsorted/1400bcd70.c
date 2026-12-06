@@ -4,6 +4,8 @@
 
 void sub_1400bcd70(void *a1)
 {
-    *(uint32_u *)a1 = *(uint32_u *)a1 + 1;
+    uint32_t v1;
+
+    v1 = atomic_add32((uint64_t)a1, 1);
     return;
 }

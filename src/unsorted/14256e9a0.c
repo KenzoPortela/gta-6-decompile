@@ -4,14 +4,15 @@
 #include "unsorted/140004ce0.h"
 #include "unsorted/14222dd10.h"
 
-void sub_14256e9a0(struct s_14256e9a0_0 *a1)
+uint64_t sub_14256e9a0(struct s_14256e9a0_0 *a1)
 {
     struct s_14256e9a0_33 *v1;
     uint64_t v2, v5;
     int64_t v3, v4;
 
-    if ((uint8_t)sub_14222f8c0(a1) != 0) {
-        return;
+    v1 = (struct s_14256e9a0_33 *)sub_14222f8c0(a1);
+    if ((uint8_t)(uint64_t)v1 != 0) {
+        return (uint64_t)v1;
     }
     v1 = (struct s_14256e9a0_33 *)a1->f0x18_64;
     v2 = *(uint64_u *)(a1->f0x10_64 + 32);
@@ -27,5 +28,5 @@ void sub_14256e9a0(struct s_14256e9a0_0 *a1)
             v4 = v4 + 1;
         }
     }
-    return;
+    return (uint64_t)v1;
 }

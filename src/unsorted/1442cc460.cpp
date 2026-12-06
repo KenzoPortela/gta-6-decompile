@@ -13,9 +13,9 @@
 #include "unsorted/144e634f0.h"
 #include "unsorted/145ab4ba0.h"
 
-void class_1465cd1a0::vf9(struct s_1401a3360_32 *a2, struct s_1400016d0_33 *a3, struct s_140e77940_0 *a4)
+int8_t class_1465cd1a0::vf9(struct s_1401a3360_32 *a2, struct s_1400016d0_33 *a3, struct s_140e77940_0 *a4)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v6;
     struct s_1442cc460_32 *v3;
     uint32_t v4, v5;
 
@@ -27,23 +27,28 @@ void class_1465cd1a0::vf9(struct s_1401a3360_32 *a2, struct s_1400016d0_33 *a3, 
     } else {
         v5 = v3->f0x234_32;
         if (((uint8_t)v5 & 0x40) != 0) {
-            sub_1402b5680(a2, *(uint32_u *)(((char *)((void *)this)) + (((uint64_t)(uint8_t)v2 << 2) + 24))); return;
+            v6 = ((uint64_t)(uint8_t)v2 << 2) + 24;
+            return sub_1402b5680(a2, *(uint32_u *)((void *)this + v6));
         }
         v4 = v5;
     }
     if ((v4 & 0x8000010) == 16) {
-        sub_1402b5680(a2, *(uint32_u *)(((char *)((void *)this)) + 20)); return;
+        v6 = 20;
+        return sub_1402b5680(a2, *(uint32_u *)((void *)this + v6));
     }
-    if ((uint8_t)sub_145ab4ba0(a3, ((struct s_140006c10_32 *)(a4))) == 0) {
+    if ((uint8_t)sub_145ab4ba0(a3, a4) == 0) {
         if ((uint8_t)sub_141352dc0(a4->f0x58_32, a3) != 0) {
             if ((uint8_t)v2 == 0) {
-                sub_1402b5680(a2, this->f0x10_32); return;
+                v6 = 16;
+                return sub_1402b5680(a2, *(uint32_u *)((void *)this + v6));
             }
             sub_1402b5680(a2, this->f0x28_32);
-            sub_1402b5680(a2, this->f0x20_32); return;
+            v6 = 32;
+            return sub_1402b5680(a2, *(uint32_u *)((void *)this + v6));
         }
         if ((uint8_t)v2 != 0) {
-            sub_1402b5680(a2, this->f0x24_32); return;
+            v6 = 36;
+            return sub_1402b5680(a2, *(uint32_u *)((void *)this + v6));
         }
     } else {
         sub_1402b5680(a2, this->f0x28_32);
@@ -52,5 +57,6 @@ void class_1465cd1a0::vf9(struct s_1401a3360_32 *a2, struct s_1400016d0_33 *a3, 
         sub_1402b5680(a2, this->f0x24_32);
     }
     sub_1402b5680(a2, this->f0xc_32);
-    sub_1402b5680(a2, *(uint32_u *)(((char *)((void *)this)) + 8)); return;
+    v6 = 8;
+    return sub_1402b5680(a2, *(uint32_u *)((void *)this + v6));
 }

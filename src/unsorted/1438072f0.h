@@ -4,11 +4,15 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_143807640_1 s_142e56ac0_32
-#define s_143807720_32 s_140003340_34
+#define s_143807720_16 s_140003340_34
+#define s_1418aba10_0 s_140b79aa0_1
 
 
 struct class_14659e650;
+struct s_1418ab9c0_0;
+struct s_140b79aa0_1;
 struct s_142e56ac0_32;
+struct s_140003340_34;
 
 extern uint64_t g_146bca598;
 extern uint64_t g_146bca708;
@@ -36,15 +40,15 @@ void sub_143807450(void);
 void sub_143807580(void);
 struct class_14659e650 *sub_1438075f0(void);
 struct class_14659e650 *sub_143807600(void);
-void sub_143807610(void);
+struct s_1418ab9c0_0 *sub_143807610(void);
 void sub_143807640(uint64_t a1, struct s_143807640_1 *a2);
 struct class_14659e650 *sub_143807710(void);
-void sub_143807720(void);
-void sub_143807770(uint64_t a1, void *a2);
+struct s_143807720_16 *sub_143807720(void);
+uint64_t sub_143807770(uint64_t a1, void *a2);
 struct class_14659e650 *sub_143807780(void);
-void sub_143807790(void);
+struct s_1418aba10_0 *sub_143807790(void);
 struct class_14659e650 *sub_1438077c0(void);
-void sub_1438077d0(void);
+void *sub_1438077d0(void);
 void sub_143807800(void);
 void sub_143807b30(void);
 

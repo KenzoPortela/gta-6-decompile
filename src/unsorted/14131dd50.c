@@ -24,7 +24,7 @@ uint64_t sub_14131dd50(struct s_14131dd50_0 *a1, void *a2, void *a3, uint8_t a4)
             return 2;
         }
     }
-    if ((uint8_t)VCALL(a1, 7)(a1, a3, 1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 7))(a1, a3, 1)   == 0) {
         v1 = (uint64_t)((uint8_t)sub_145229600(a1->f0x22_8) ^ 1) * 3;
         return v1;
     }

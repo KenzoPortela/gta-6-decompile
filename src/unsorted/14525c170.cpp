@@ -9,6 +9,6 @@ void *class_1463def08::sub_14525c170()
 {
     void *v1;
 
-    v1 = *(ptr_u *)(((char *)((void *)this)) + ((int64_t)*(int32_u *)&g_14a210d14 << 3) + 584);
+    v1 = *(ptr_u *)((void *)this + ((int64_t)*(int32_u *)&g_14a210d14 << 3) + 584);
     return *(ptr_u *)(*(uint64_u *)(v1 != NULL ? (uint64_t)v1 + 8 : (uint64_t)&g_149f361d0) + 40);
 }

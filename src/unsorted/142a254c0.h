@@ -20,7 +20,7 @@ uint64_t sub_142a254e0(uint64_t a1, uint32_t a2);
 uint64_t sub_142a25500(uint64_t a1, uint32_t a2);
 uint64_t sub_142a25520(uint64_t a1, uint32_t a2);
 struct class_14659e650 *class_1463174e0__vf2(void);
-void sub_142a25550(void *a1, void *a2);
+uint64_t sub_142a25550(void *a1, void *a2);
 uint64_t sub_142a25590(uint64_t a1, uint32_t a2);
 uint64_t sub_142a255b0(uint64_t a1, uint32_t a2);
 uint64_t sub_142a255d0(uint64_t a1, uint32_t a2);

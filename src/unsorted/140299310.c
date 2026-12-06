@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140299310.h"
-#include "unsorted/14193c4b0.h"
+#include "unsorted/140115100.h"
 #include "unsorted/145162950.h"
 #include "unsorted/14517c090.h"
 #include "unsorted/145274e70.h"
@@ -78,7 +78,7 @@ uint64_t sub_140299310(struct s_140299310_0 *a1, struct s_140299310_1 *a2, struc
             v5 = 1;
         }
         sub_145274e70(a1, a2, v5, a3);
-    } else if ((uint8_t)VCALL(v1, 1)(v1, a1, a2, a3)   != 0) {
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, a1, a2, a3)   != 0) {
         a3->f0x88_8 = a3->f0x88_8 | 0x40;
     }
     return 0;

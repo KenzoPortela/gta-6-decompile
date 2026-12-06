@@ -13,10 +13,10 @@
 void class_146484160::vf1(struct s_1400704c0_1 *a2, struct s_1402d7320_0 *a3, void *a4, uint32_t a5, uint32_t a6, uint64_t a7)
 {
     uint32_t v1, v2, v4;
-    void *v3, *v5;
-    uint64_t v6, v8;
-    struct s_14363e520_32 *v7;
-    struct s_14363df50_2 *v9;
+    void *v3, *v5, *v6;
+    uint64_t v7, v9;
+    struct s_14363e520_32 *v8;
+    struct s_14363df50_2 *v10;
 
     v1 = a6;
     v2 = a5;
@@ -27,29 +27,30 @@ void class_146484160::vf1(struct s_1400704c0_1 *a2, struct s_1402d7320_0 *a3, vo
     }
     v5 = (void *)this->f0x10_64;
     if (v2 == v1) {
-        v6 = (uint64_t)v4 << 2;
+        v6 = v3 + 16;
+        v7 = (uint64_t)v4 << 2;
         for (;;) {
-            v7 = (struct s_14363e520_32 *)sub_1402d7320(a3, v5);
-            if (((v7 == a4) | (v7 == NULL)) != 0) goto continue_b11;
-            if ((uint8_t)sub_14363df50(a2, a3, v7, v2, v1, ((uint64_t)(v3))) == 0) {
-                sub_1402b5680(((struct s_1401a3360_32 *)(((char *)(v3)) + 16 + (uint64_t)*(uint32_u *)v3 * 2520)), v7->f0x10_32);
+            v8 = (struct s_14363e520_32 *)sub_1402d7320(a3, v5);
+            if (((v8 == a4) | (v8 == NULL)) != 0) goto continue_b11;
+            if ((uint8_t)sub_14363df50(a2, a3, v8, v2, v1, v3) == 0) {
+                sub_1402b5680(v6 + (uint64_t)*(uint32_u *)v3 * 2520, v8->f0x10_32);
             }
         continue_b11:
-            if (v6 == 4) {
+            if (v7 == 4) {
                 return;
             }
-            v5 = ((char *)(v5)) + 4;
-            v6 = v6 - 4;
+            v5 = v5 + 4;
+            v7 = v7 - 4;
         }
     }
-    v8 = (uint64_t)v4 << 2;
+    v9 = (uint64_t)v4 << 2;
     do {
-        v9 = (struct s_14363df50_2 *)sub_1402d7320(a3, v5);
-        if (((v9 == a4) | (v9 == NULL)) == 0) {
-            sub_14363df50(a2, a3, v9, v2, v1, ((uint64_t)(v3)));
+        v10 = (struct s_14363df50_2 *)sub_1402d7320(a3, v5);
+        if (((v10 == a4) | (v10 == NULL)) == 0) {
+            sub_14363df50(a2, a3, v10, v2, v1, v3);
         }
-        v5 = ((char *)(v5)) + 4;
-        v8 = v8 - 4;
-    } while (v8 != 0);
+        v5 = v5 + 4;
+        v9 = v9 - 4;
+    } while (v9 != 0);
     return;
 }

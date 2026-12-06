@@ -33,8 +33,8 @@ struct s_14001cf40_32;
 struct s_14001cf40_32;
 
 void sub_1449798b0(struct s_1449798b0_0 *a1, struct class_14669edf0 *a2, uint32_t a3);
-void sub_144979990(struct s_144979990_0 *a1, struct class_14669edf0 *a2, uint32_t a3);
-void sub_144979a90(struct class_14669ab70 *a1, struct s_1450655e0_1 *a2, struct s_1450655e0_2 *a3, struct s_1450655e0_3 *a4, uint64_t a5, uint64_t a6, uint32_t a7);
+uint64_t sub_144979990(struct s_144979990_0 *a1, struct class_14669edf0 *a2, uint32_t a3);
+uint64_t sub_144979a90(struct class_14669ab70 *a1, struct s_1450655e0_1 *a2, struct s_1450655e0_2 *a3, struct s_1450655e0_3 *a4, uint64_t a5, uint64_t a6, uint32_t a7);
 
 #ifdef __cplusplus
 }

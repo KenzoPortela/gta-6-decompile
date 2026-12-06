@@ -21,7 +21,7 @@ void sub_14225e620(struct s_14225e620_0 *a1, void *a2, uint8_t a3, uint8_t a4, u
     v2 = a6;
     v3 = (struct class_146197e30 *)sub_144f97130(32);
     if (v3 != NULL) {
-        v3->vt = ((struct class_146197e30_vtbl *)((void *)&g_146197e30));
+        v3->vt = (void *)&g_146197e30;
         v3->f0x8_64 = sub_144fb5bf0(a2, 0xffffffff);
         v3->f0x10_64 = sub_144fb5bf0(0, 0xffffffff);
         v3->f0x18_32 = v2;
@@ -43,9 +43,8 @@ void sub_14225e620(struct s_14225e620_0 *a1, void *a2, uint8_t a3, uint8_t a4, u
                 v7 = v9;
             } else {
                 v10 = v7 + 1;
-                v11 = a1->f0x8_32;
+                v11 = atomic_cas32((uint64_t)&a1->f0x8_32, (uint32_t)v7, v10);
                 v12 = (uint32_t)v7 == v11;
-                a1->f0x8_32 = v12 ? v10 : v11;
                 v13 = v12 ? v7 : (uint64_t)v11;
                 if ((uint32_t)v7 == v11) {
                     v14 = (uint32_t)v13 & v6;
@@ -83,10 +82,10 @@ void *class_146197e30__vf1(uint64_t a1, void *a2)
 
 struct class_146197e30 *class_146197e30::vf4(uint32_t a2)
 {
-    sub_144fb0750(((void *)(this->f0x10_64)));
-    sub_144fb0750(((void *)(this->f0x8_64)));
+    sub_144fb0750(this->f0x10_64);
+    sub_144fb0750(this->f0x8_64);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 32);
     }
     return this;
 }
@@ -110,7 +109,7 @@ void sub_14225e7a0(struct s_14225e7a0_0 *a1, void *a2, void *a3, uint8_t a4, uin
     v3 = a7;
     v4 = (struct class_146197e30 *)sub_144f97130(32);
     if (v4 != NULL) {
-        v4->vt = ((struct class_146197e30_vtbl *)((void *)&g_146197e30));
+        v4->vt = (void *)&g_146197e30;
         v4->f0x8_64 = sub_144fb5bf0(a2, 0xffffffff);
         v4->f0x10_64 = sub_144fb5bf0(a3, 0xffffffff);
         v4->f0x18_32 = v3;
@@ -132,9 +131,8 @@ void sub_14225e7a0(struct s_14225e7a0_0 *a1, void *a2, void *a3, uint8_t a4, uin
                 v8 = v10;
             } else {
                 v11 = v8 + 1;
-                v12 = a1->f0x8_32;
+                v12 = atomic_cas32((uint64_t)&a1->f0x8_32, (uint32_t)v8, v11);
                 v13 = (uint32_t)v8 == v12;
-                a1->f0x8_32 = v13 ? v11 : v12;
                 v14 = v13 ? v8 : (uint64_t)v12;
                 if ((uint32_t)v8 == v12) {
                     v15 = (uint32_t)v14 & v7;

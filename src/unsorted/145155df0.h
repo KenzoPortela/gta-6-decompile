@@ -35,7 +35,6 @@ struct s_140280e60_1;
 void sub_145155df0(struct s_145155df0_0 *a1, void *a2, void *a3);
 int32_t sub_145156580(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4);
 int8_t sub_1451565c0(int32_t a1, uint32_t a2);
-struct class_1461bf888 *class_1461bf888__ctor_5(struct class_1461bf888 *self);
 void sub_145156630(uint16_t a1, uint32_t a2);
 void sub_145156660(struct s_145156660_0 *a1, struct s_140280e60_0 *a2, struct s_145156660_2 *a3, uint32_t a4);
 

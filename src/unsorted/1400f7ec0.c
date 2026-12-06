@@ -15,7 +15,7 @@
 #include "unsorted/145098030.h"
 #include "unsorted/1455b9660.h"
 
-uint64_t sub_1400f7ec0(struct s_1400f7ec0_0 *a1, uint8_t a2, uint64_t a3, uint64_t a4)
+uint64_t sub_1400f7ec0(struct s_1400f7ec0_0 *a1, uint8_t a2, void *a3, uint64_t a4)
 {
     uint64_t v1, v3, v9, v10, v15;
     uint32_t v2, v5, v6, v7, v12, v13, v18, v19, v24, v26;
@@ -52,7 +52,11 @@ uint64_t sub_1400f7ec0(struct s_1400f7ec0_0 *a1, uint8_t a2, uint64_t a3, uint64
         }
         v5 = v2 >> 22;
         v6 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-        if (((v6 >> 17) & 0x3ff) != v5 || (v7 = v4->f0x30_32, (v6 & v7) != v7)) {
+        if (((v6 >> 17) & 0x3ff) != v5) {
+            return 0;
+        }
+        v7 = v4->f0x30_32;
+        if ((v6 & v7) != v7) {
             return 0;
         }
         if (v4->f0x0_64 == 0) {

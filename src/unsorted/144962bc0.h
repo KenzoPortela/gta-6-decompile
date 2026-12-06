@@ -22,7 +22,7 @@ struct s_140001830_35;
 struct s_144962c00_0;
 
 float sub_144962bc0(uint64_t a1, struct s_144962bc0_1 *a2, uint32_t a3);
-void sub_144962c00(struct s_144962c00_0 *a1);
+void *sub_144962c00(struct s_144962c00_0 *a1);
 
 #ifdef __cplusplus
 }

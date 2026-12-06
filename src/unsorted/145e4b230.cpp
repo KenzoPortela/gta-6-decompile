@@ -35,10 +35,10 @@ uint64_t class_146614090::vf4(struct s_14004dc20_0 *a2)
         v5 = v2->f0x9c_32;
         if ((uint8_t)sub_144e52850(v5) != 0) {
             sub_1453aaed0(&local_2a, v5);
-            v6 = sub_1453aaea0(((void *)(v4->f0x4a8_64)), v4->f0x4b0_16, 94, local_2a);
+            v6 = sub_1453aaea0(v4->f0x4a8_64, v4->f0x4b0_16, 94, local_2a);
             v7 = sub_144dc06c0((uint32_t)v6);
-            sub_1453aaed0(&local_29, v2->f0x9c_32);
-            v8 = sub_1453aaea0(((void *)(v4->f0x4a8_64)), v4->f0x4b0_16, 4, local_29);
+            sub_1453aaed0(&local_29, v2->f0x9c_32, 94);
+            v8 = sub_1453aaea0(v4->f0x4a8_64, v4->f0x4b0_16, 4, local_29);
             v9 = sub_144dc06c0((uint32_t)v8);
             v10 = this->f0x18_32;
             v3 = (uint32_t)(v_fcmp_olt32x4(insert128(xmm0, as_u32((float)(int32_t)v7), 0, 32), v10) | v_fcmp_olt32x4(insert128(xmm1, as_u32((float)(int32_t)v9), 0, 32), v10));

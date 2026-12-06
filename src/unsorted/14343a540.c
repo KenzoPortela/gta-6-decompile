@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14343a540.h"
 #include "unsorted/140001000.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/14025d7f0.h"
 #include "unsorted/1403e4590.h"
@@ -11,13 +11,14 @@
 #include "unsorted/1412129f0.h"
 #include "unsorted/144fe39f0.h"
 
-void sub_14343a540(struct s_14343a540_0 *a1)
+uint64_t sub_14343a540(struct s_14343a540_0 *a1)
 {
     struct s_14343a540_32 *v1;
     struct s_14343a540_33 *v2;
     struct s_14343a540_34 *v3;
     struct s_14343a540_35 *v4;
     struct s_14343a540_36 *v5;
+    uint32_t v6;
 
     v1 = (struct s_14343a540_32 *)a1->f0x18_64;
     v1->f0xa28_64 = v1->f0xa28_64 & 0xfff7ffffffffffff;
@@ -31,13 +32,16 @@ void sub_14343a540(struct s_14343a540_0 *a1)
                 v4->f0x338_8 = v4->f0x338_8 | 8;
             }
         }
-        sub_1412129f0(v2, (void *)a1 + 16);
+        v1 = (struct s_14343a540_32 *)sub_1412129f0(v2, (void *)a1 + 16);
     }
     v5 = (struct s_14343a540_36 *)a1->f0x10_64;
     if (v5 != NULL) {
-        if ((v5->f0xd0_32 & 0x7ff) == 466) {
-            sub_1403f50c0(a1->f0x18_64, a1->f0x0_64, a1->f0x8_64, v5, a1->f0x21_8);
+        v6 = v5->f0xd0_32 & 0x7ff;
+        if (v6 != 466) {
+            v1 = (struct s_14343a540_32 *)(uint64_t)v6;
+        } else {
+            v1 = (struct s_14343a540_32 *)sub_1403f50c0(a1->f0x18_64, a1->f0x0_64, a1->f0x8_64, v5, a1->f0x21_8);
         }
     }
-    return;
+    return (uint64_t)v1;
 }

@@ -18,7 +18,7 @@ void sub_140690be0(uint16_t a1)
     *(uint16_u *)(g_149e57ee0 + ((uint64_t)v2 << 1)) = a1;
     v3 = *(ptr_u *)v1;
     v4 = v3->f0x458_16;
-    if (__builtin_expect(!!(*(uint16_u *)&g_149e580e8 == a1), 0)) {
+    if (*(uint16_u *)&g_149e580e8 == a1) {
         *(uint16_u *)&g_149e580e8 = v4;
     }
     v5 = v3->f0x45a_16;

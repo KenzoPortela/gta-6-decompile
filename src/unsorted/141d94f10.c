@@ -44,7 +44,7 @@ int8_t sub_141d94f10(void *a1, void *a2, uint32_t a3, void *a4)
             }
             v9 = v8 + 1;
             while ((uint64_t)v9 < (uint64_t)v7) {
-                if ((uint32_t)((fn_t)v5)((uint32_t)*(int8_t *)v9)   == 0) break;
+                if (((uint32_t (*)(FD_ANYARGS))((fn_t)v5))((uint32_t)*(int8_t *)v9)   == 0) break;
                 v9 = v9 + 1;
             }
             if ((uint32_t)v6 < a3) {

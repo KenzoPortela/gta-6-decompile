@@ -32,7 +32,9 @@ struct class_146476310 * ctor(); uint64_t vf1(struct s_143613020_1 *a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146476310) == 32, "");
 
-void sub_143612ff0(void);
+struct class_146476310;
+
+struct class_146476310 *sub_143612ff0(void);
 
 #ifdef __cplusplus
 }

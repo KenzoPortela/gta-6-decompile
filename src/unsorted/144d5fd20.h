@@ -112,14 +112,14 @@ extern const uint8_t g_146742c50[];
 extern const uint8_t g_146742db0[];
 
 void *sub_144d5fd20(void *a1, struct s_144d5fd20_1 *a2);
-void sub_144d5fdc0(uint64_t a1, uint64_t a2, struct s_144d5fdc0_2 *a3, uint64_t a4);
+uint64_t sub_144d5fdc0(uint64_t a1, uint64_t a2, struct s_144d5fdc0_2 *a3, uint64_t a4);
 void sub_144d5fe40(uint64_t a1, struct s_144d5fe40_1 *a2, struct s_144d5fe40_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_144d5fe60(uint64_t a1, uint64_t a2, struct s_144d5fe60_2 *a3, uint64_t a4);
 void sub_144d5fee0(struct s_144d5fee0_0 *a1, void *a2);
 void sub_144d5ffd0(struct s_144d5ffd0_0 *a1, void *a2);
 void sub_144d60120(void *a1, struct s_144d60120_1 *a2);
 int8_t sub_144d60280(uint32_t a1, struct s_144d60280_1 *a2);
-void class_146742db0__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d60310_2 *a3);
+uint64_t class_146742db0__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d60310_2 *a3);
 
 #ifdef __cplusplus
 }

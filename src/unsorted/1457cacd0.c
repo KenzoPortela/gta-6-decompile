@@ -7,7 +7,7 @@
 void sub_1457cacd0(struct s_1457cacd0_0 *a1)
 {
     int32_t v1, v3;
-    void *v2;
+    void *v2, *v5;
     uint64_t v4;
 
     v1 = a1->f0x0_32;
@@ -20,8 +20,9 @@ void sub_1457cacd0(struct s_1457cacd0_0 *a1)
     v3 = a1->f0x4_32;
     if (v3 != 1) {
         v4 = v3 + (uint64_t)a1;
+        v5 = (void *)(v4 + 4);
         if (v4 != -4) {
-            sub_144d9c130(v4 + 4); return;
+            sub_144d9c130(v5); return;
         }
     }
     return;

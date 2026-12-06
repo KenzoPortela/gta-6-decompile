@@ -26,7 +26,7 @@ int32_t sub_142be7980(void)
                     if ((uint64_t)v4 + 24 != (uint64_t)v5 && v5 != NULL) {
                         sub_144d9c130(v5);
                     }
-                    sub_144d9c130(v4);
+                    sub_144d9c130(v4, 40);
                     v4 = v6;
                 } while (v4 != NULL);
                 v3 = *(uint32_u *)&g_147c228b0;

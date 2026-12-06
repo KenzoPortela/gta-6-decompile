@@ -129,7 +129,7 @@ void sub_141456960(void)
         v32 = *(ptr_u *)(*(uint64_u *)&g_14ab5cec8 + (v30 << 3) - 8);
         if (v32->f0x2e_8 == 1) {
             if (v32->f0x1c_32 - 4 <= 0xfffffffd) {
-                sub_144d9c130(v32);
+                sub_144d9c130(v32, 224);
                 v33 = (uint32_t)*(uint16_u *)&g_14ab5ced0 - 1;
                 if (v33 > (uint16_t)v31) {
                     v34 = (uint16_t)v31;

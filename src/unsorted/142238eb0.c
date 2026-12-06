@@ -10,7 +10,7 @@
 #include "unsorted/144fefc40.h"
 #include "unsorted/1451fb610.h"
 
-void sub_142238eb0(uint64_t a1, uint64_t a2, struct s_142238eb0_2 *a3)
+int32_t sub_142238eb0(uint64_t a1, uint64_t a2, struct s_142238eb0_2 *a3)
 {
     uint32_t v1, v4, v5, v12;
     uint64_t v2, v7, v10, v11;
@@ -57,10 +57,10 @@ void sub_142238eb0(uint64_t a1, uint64_t a2, struct s_142238eb0_2 *a3)
     }
     *(uint32_u *)&g_147453b04 = v2 + 1;
     if (v3 == NULL) {
-        return;
+        return v2;
     }
     v12 = local_3c;
     v13 = v3 + ((uint64_t)(uint32_t)v2 << 2);
     *(uint32_u *)v13 = 0xfffffff;
-    sub_144fefc40(v13, v12, ((uint64_t)a3 & 0xffffffffffff0000) | 40); return;
+    return sub_144fefc40(v13, v12, ((uint64_t)a3 & 0xffffffffffff0000) | 40);
 }

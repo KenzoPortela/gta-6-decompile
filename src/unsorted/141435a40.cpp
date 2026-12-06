@@ -8,7 +8,7 @@ int32_t class_1461d8dd0::vf43()
 {
     uint32_t v1, v2;
 
-    v1 = (uint32_t)this->vt->vf42(this);
+    v1 = ((uint32_t (*)(FD_ANYARGS))this->vt->vf42)(this);
     if (v1 > 2) {
         v2 = 0xffffffff;
     } else {

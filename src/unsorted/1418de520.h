@@ -95,7 +95,7 @@ struct s_140045f20_0;
 uint64_t sub_1418df430(void *a1, void *a2, int32_t a3);
 int8_t sub_1418df450(void *a1, int32_t a2);
 void sub_1418df550(struct s_1418df550_0 *a1, struct s_1418df550_1 *a2);
-uint64_t sub_1418dfe60(struct s_1418dfe60_0 *a1, void *a2);
+void sub_1418dfe60(struct s_1418dfe60_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

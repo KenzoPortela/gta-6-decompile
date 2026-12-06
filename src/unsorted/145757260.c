@@ -31,7 +31,7 @@ __regs_t sub_145757260(struct s_145757260_0 *a1, struct s_145757260_1 *a2, uint6
     if ((uint8_t)(uint64_t)rax == 0) {
         return __regs(  (uint64_t)rax,   xmm0);
     }
-    rax = (struct s_145757260_32 *)((int32_t (*)(FD_ANYARGS))sub_140dd58e0)(a2, v1,   &xmm0);
+    rax = (struct s_145757260_32 *)sub_140dd58e0(a2, v1,   &xmm0);
     if ((uint8_t)(uint64_t)rax == 0) {
         return __regs(  (uint64_t)rax,   xmm0);
     }
@@ -66,7 +66,7 @@ __regs_t sub_145757260(struct s_145757260_0 *a1, struct s_145757260_1 *a2, uint6
     if ((uint8_t)sub_1415a6af0(v9, v10, 0xccab98b8) != 0) {
         v11 = 32;
     } else {
-        rax = (struct s_145757260_32 *)((int8_t (*)(FD_ANYARGS))sub_1415a6af0)(v9, v10, 0x9f7c37fd,   &xmm0);
+        rax = (struct s_145757260_32 *)sub_1415a6af0(v9, v10, 0x9f7c37fd,   &xmm0);
         if ((uint8_t)(uint64_t)rax == 0) {
             return __regs(  (uint64_t)rax,   xmm0);
         }

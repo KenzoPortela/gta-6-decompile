@@ -34,12 +34,12 @@ uint64_t class_14660c3b0::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    v4 = (void *)sub_1401503e0(((struct s_14012d550_32 *)(*(uint64_u *)(v3->f0x28_64 + 72))));
+    v4 = (void *)sub_1401503e0(*(uint64_u *)(v3->f0x28_64 + 72));
     if (v4 == NULL) {
         return 0;
     }
     v5 = this->f0x14_32;
-    v6 = ((char *)(v4)) + 128;
+    v6 = v4 + 128;
     v7 = v5 % 4;
     if (v7 > 3) {
         v8 = 0;
@@ -49,13 +49,13 @@ uint64_t class_14660c3b0::vf4(struct s_14004dc20_0 *a2)
             v9 = v6;
             break;
         case 1:
-            v9 = ((char *)(v4)) + 129;
+            v9 = v4 + 129;
             break;
         case 2:
-            v9 = ((char *)(v4)) + 130;
+            v9 = v4 + 130;
             break;
         case 3:
-            v9 = ((char *)(v4)) + 131;
+            v9 = v4 + 131;
             break;
         default:
             __unreachable();
@@ -75,13 +75,13 @@ uint64_t class_14660c3b0::vf4(struct s_14004dc20_0 *a2)
             v17 = v16 ? v15 : v14;
             return ((uint64_t)v17 & 0xffffffffffffff00) | (((v11 < v17) & (v11 >= (v8 < v13 ? v15 : v14))) ^ v16);
         case 1:
-            v6 = ((char *)(v4)) + 129;
+            v6 = v4 + 129;
             break;
         case 2:
-            v6 = ((char *)(v4)) + 130;
+            v6 = v4 + 130;
             break;
         case 3:
-            v6 = ((char *)(v4)) + 131;
+            v6 = v4 + 131;
             break;
         default:
             __unreachable();

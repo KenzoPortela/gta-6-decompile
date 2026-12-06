@@ -8,7 +8,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/145879cc0.h"
 
-void class_14671a0c0::vf2()
+struct class_1463da240 *class_14671a0c0::vf2()
 {
     struct class_1463da240 *v1;
 
@@ -16,13 +16,13 @@ void class_14671a0c0::vf2()
     if (v1 != NULL) {
         ((struct class_1463da240 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 struct class_1463da240 *class_1463da240::ctor(struct class_14671a0c0 *a2)
 {
     ((struct class_1463da8e0 *)((struct class_1463da8e0 *)this))->ctor(a2);
-    this->vt = ((struct class_1463da240_vtbl *)((void *)&g_1463da240));
+    this->vt = (void *)&g_1463da240;
     return this;
 }
 
@@ -31,12 +31,12 @@ struct class_1463da8e0 *class_1463da8e0::ctor(struct class_14671a0c0 *a2)
     struct class_1463da8e0 *self = this;
     uint128_t v1;
 
-    ((struct class_1465adf70 *)((struct class_1465adf70 *)self))->ctor(((struct s_140f31930_1 *)(a2)));
-    self->vt = ((struct class_1463da8e0_vtbl *)((void *)&g_1463da8e0));
+    ((struct class_1465adf70 *)((struct class_1465adf70 *)self))->ctor(a2);
+    self->vt = (void *)&g_1463da8e0;
     self->f0x18_64 = (uint64_t)a2;
     *(uint128_u *)&self->f0x20_64 = 0;
     self->f0x2d_64 = 0;
-    self->f0x20_64 = sub_14587a490(((void *)(a2->f0x18_64)));
+    self->f0x20_64 = sub_14587a490(a2->f0x18_64);
     v1 = *(uint64_u *)(self->f0x18_64 + 8);
     self->f0x28_64 = v_shuffle32x4(v1, v1, 1, 0, 6, 7);
     return self;

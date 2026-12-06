@@ -6,22 +6,21 @@
 #include "unsorted/143345b80.h"
 #include "unsorted/144d9a260.h"
 
-void *sub_145bc5250(struct s_145bc5250_0 *a1, void *a2)
+void sub_145bc5250(struct s_145bc5250_0 *a1, void *a2)
 {
-    void *v1, *v3, *v4, *v5, *v7;
+    void *v1, *v3, *v4, *v6;
     uint64_t v2;
-    uint32_t v6;
+    uint32_t v5;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     v3 = v1 + (v2 << 3);
     if ((uint64_t)a2 + 8 != (uint64_t)v3) {
-        v4 = a2;
         for (;;) {
-            v5 = v4 + 8;
-            sub_143345b80(v4, v5);
-            if ((uint64_t)v4 + 16 != (uint64_t)v3) {
-                v4 = v5;
+            v4 = a2 + 8;
+            sub_143345b80(a2, v4);
+            if ((uint64_t)a2 + 16 != (uint64_t)v3) {
+                a2 = v4;
             } else {
                 break;
             }
@@ -29,12 +28,12 @@ void *sub_145bc5250(struct s_145bc5250_0 *a1, void *a2)
         v2 = a1->f0x4_32;
         v1 = (void *)a1->f0x8_64;
     }
-    v6 = (uint32_t)v2 - 1;
-    a1->f0x4_32 = v6;
-    v7 = *(ptr_u *)(v1 + ((uint64_t)v6 << 3));
-    if (v7 != NULL) {
-        sub_140d95680(v7 + 16);
-        sub_144d9c130(v7);
+    v5 = (uint32_t)v2 - 1;
+    a1->f0x4_32 = v5;
+    v6 = *(ptr_u *)(v1 + ((uint64_t)v5 << 3));
+    if (v6 != NULL) {
+        sub_140d95680(v6 + 16);
+        sub_144d9c130(v6, 48);
     }
-    return a2;
+    return;
 }

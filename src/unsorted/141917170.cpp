@@ -6,7 +6,7 @@
 struct class_146558a20 *class_146558a20::vf0(uint32_t a2)
 {
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 144);
     }
     return this;
 }

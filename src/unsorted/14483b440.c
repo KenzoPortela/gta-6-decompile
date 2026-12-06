@@ -18,7 +18,7 @@ void sub_14483b440(struct s_14483b440_0 *a1, uint64_t a2, uint64_t a3)
     sub_1400fd6e0(a1);
     v1 = (struct s_145055290_1 *)sub_1456cffc0(a1->f0x28_32, a1->f0x30_64, a2, 0xc00000000000000);
     if (v1 != NULL) {
-        sub_145055290((void *)a1 + 40, v1, a3);
+        sub_145055290((void *)a1 + 40, v1, a3, 0);
     }
     sub_140522430(a1); return;
 }

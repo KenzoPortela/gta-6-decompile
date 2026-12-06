@@ -11,7 +11,7 @@ void sub_1419f1cd0(struct s_1419f1cd0_0 *a1)
     struct s_1419f1cd0_32 *v1;
     uint32_t v2;
     void *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     if (a1 == NULL) {
         return;
@@ -21,11 +21,12 @@ void sub_1419f1cd0(struct s_1419f1cd0_0 *a1)
         v2 = v1->f0x17c_32;
         if (v2 != 0) {
             v3 = (void *)v1->f0x180_64;
-            v4 = 0;
+            v4 = (uint64_t)v2 << 3;
+            v5 = 0;
             do {
-                sub_1419f1d30(v1, *(uint32_u *)(*(uint64_u *)(v3 + v4) + 24));
-                v4 = v4 + 8;
-            } while ((uint64_t)v2 << 3 != v4);
+                sub_1419f1d30(v1, *(uint32_u *)(*(uint64_u *)(v3 + v5) + 24));
+                v5 = v5 + 8;
+            } while (v4 != v5);
         }
     }
     return;

@@ -139,7 +139,7 @@ struct s_1411d0b20_16 *sub_1411d0b20(struct s_1411d0b20_0 *a1, uint32_t a2, uint
     if (v5 != NULL) {
         v6 = sub_1411d0c30(a1->f0x8_64, 0);
         v7 = sub_1411d0c30(a1->f0x8_64, v3);
-        v8 = ((uint64_t (*)(FD_ANYARGS))sub_1411d0c30)(a1->f0x8_64, 0,   &v9);
+        v8 = sub_1411d0c30(a1->f0x8_64, 0,   &v9);
         *(uint128_u *)v5 = v_eq32x4(v9, v9);
         v5->f0x10_32 = 23;
         v5->f0x18_32 = 0;

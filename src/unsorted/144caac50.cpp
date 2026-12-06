@@ -5,15 +5,15 @@
 #include "unsorted/14314fbd0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_144caac50(void)
+struct class_14671a910 *sub_144caac50(void)
 {
     struct class_14671a910 *v1;
 
-    v1 = (struct class_14671a910 *)sub_144d9c160(40);
+    v1 = (struct class_14671a910 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         ((struct class_14671a910 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_144caac80(uint64_t a1, struct class_14671a910 *a2)
@@ -28,7 +28,7 @@ struct class_14671a910 *class_14671a910::ctor()
 {
     ((struct class_14671a400 *)((struct class_14671a400 *)this))->ctor();
     this->f0x10_32 = 0;
-    this->vt = ((struct class_14671a910_vtbl *)((void *)&g_14671a910));
-    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
+    this->vt = (void *)&g_14671a910;
+    *(uint128_u *)((void *)this + 24) = 0;
     return this;
 }

@@ -18,9 +18,9 @@ uint64_t sub_144adb020(struct s_144adb020_0 *a1)
     v1 = (uint32_t)sub_1455d99a0();
     a1->f0x60a8_32 = v1;
     if (v1 > 511) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_144ed1420)(a1);
+        return sub_144ed1420(a1);
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_144adb280)(g_14a924d98 + (uint64_t)v1 * 3);
+    return sub_144adb280(g_14a924d98 + (uint64_t)v1 * 3);
 }
 
 void sub_144adb070(struct s_144adb070_0 *a1, uint32_t a2, void *a3)
@@ -31,11 +31,11 @@ void sub_144adb070(struct s_144adb070_0 *a1, uint32_t a2, void *a3)
 
     v1 = *(ptr_u *)a3;
     while (a1 != NULL) {
-        if (a1->f0x0_8 != 2) goto continue_144adb0b6;
+        if (a1->f0x0_8 != 2) goto continue_b5;
         if ((uint8_t)sub_14043a710(*(uint32_u *)(g_14a932b10 + ((int64_t)(int16_t)a1->f0x2_16 << 7)), a2) != 0) {
             *(uint32_u *)v1 = *(uint32_u *)v1 + 1;
         }
-    continue_144adb0b6:
+    continue_b5:
         a1 = (struct s_144adb070_0 *)a1->f0x8_64;
     }
     v2 = *(uint32_u *)&g_14a933ac0;
@@ -67,11 +67,11 @@ void sub_144adb120(struct s_144adb120_0 *a1, uint32_t a2, void *a3)
 
     v1 = *(ptr_u *)a3;
     while (a1 != NULL) {
-        if (a1->f0x0_8 != 1) goto continue_144adb166;
+        if (a1->f0x0_8 != 1) goto continue_b5;
         if ((uint8_t)sub_14043a710(*(uint32_u *)(g_14a930af0 + ((int64_t)(int16_t)a1->f0x2_16 << 7)), a2) != 0) {
             *(uint32_u *)v1 = *(uint32_u *)v1 + 1;
         }
-    continue_144adb166:
+    continue_b5:
         a1 = (struct s_144adb120_0 *)a1->f0x8_64;
     }
     v2 = *(uint32_u *)&g_14a931aa0;
@@ -103,11 +103,11 @@ void sub_144adb1d0(struct s_144adb1d0_0 *a1, uint32_t a2, void *a3)
 
     v1 = *(ptr_u *)a3;
     while (a1 != NULL) {
-        if (a1->f0x0_8 != 0) goto continue_144adb213;
+        if (a1->f0x0_8 != 0) goto continue_b5;
         if ((uint8_t)sub_14043a710(*(uint32_u *)(g_14a92ead0 + ((int64_t)(int16_t)a1->f0x2_16 << 7)), a2) != 0) {
             *(uint32_u *)v1 = *(uint32_u *)v1 + 1;
         }
-    continue_144adb213:
+    continue_b5:
         a1 = (struct s_144adb1d0_0 *)a1->f0x8_64;
     }
     v2 = *(uint32_u *)&g_14a92fa80;

@@ -40,7 +40,7 @@ void sub_143c388d0(void *a1, uint32_t a2, uint32_t a3, float a4, uint8_t a5, uin
     *(uint128_t *)local_148 = 0;
     *(uint32_u *)&local_148[16] = 0;
     *(uint64_u *)&local_148[20] = 0xffffffff;
-    ((uint64_t (*)(FD_ANYARGS))sub_141c58180)(local_128,   &v5);
+    sub_141c58180(local_128,   &v5);
     *(uint32_u *)&local_128[24] = 0xfffcffff;
     *(uint32_u *)&local_128[32] = 0;
     *(uint128_u *)&local_128[36] = v_eq32x4(v5, v5);

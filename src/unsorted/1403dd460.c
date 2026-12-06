@@ -8,7 +8,7 @@
 #include "unsorted/144da28d0.h"
 #include "unsorted/144fab310.h"
 
-void sub_1403dd460(uint32_t a1)
+uint64_t sub_1403dd460(uint32_t a1)
 {
     uint64_t v1, v2;
     void *v3;
@@ -68,5 +68,5 @@ void sub_1403dd460(uint32_t a1)
             __unreachable();
         }
     }
-    sub_144da28d0(0x8000); return;
+    return sub_144da28d0(0x8000);
 }

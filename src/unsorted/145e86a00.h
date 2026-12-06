@@ -4,6 +4,8 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
+struct s_141e182a0_0;
+
 extern const v256_t g_146182580;
 extern const v256_t g_1461825a0;
 extern const v256_t g_1461825e0;
@@ -186,7 +188,7 @@ extern v128_t g_14a020c20;
 extern v128_t g_14a020c60;
 extern v128_t g_14a020ca0;
 
-void sub_145e86a00(void);
+struct s_141e182a0_0 *sub_145e86a00(void);
 
 #ifdef __cplusplus
 }

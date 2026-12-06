@@ -37,7 +37,7 @@ __regs_t sub_14404dd50(struct s_14404dd50_0 *a1, uint32_t a2, uint32_t a3)
     sub_145290d80(sub_144e3bfa0(a1), v2);
     v2->f0x8_32 = a2;
     v5 = (struct s_14172cb40_0 *)sub_144e8f430(a1->f0x20_64 + 16, *(uint32_u *)&g_14999ed44);
-    ((void (*)(FD_ANYARGS))sub_14172cb40)(v5, v2->f0x8_32,   &v4);
+    sub_14172cb40(v5, v2->f0x8_32,   &v4);
     v6 = *(ptr_u *)&g_14999ed30;
     v7 = ((uint64_t)v5 - v6->f0x0_64) / v6->f0x8_32;
     v8 = ror32((*(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2)) & 0x7f000000) | v7, 24);

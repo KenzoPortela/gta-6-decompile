@@ -13,7 +13,7 @@ extern "C" {
 
 struct s_140052c00_37;
 
-void sub_143e26b90(void);
+struct s_143e26bd0_0 *sub_143e26b90(void);
 void sub_143e26bc0(uint64_t a1, struct s_143e26bd0_0 *a2);
 struct s_143e26bd0_0 *sub_143e26bd0(struct s_143e26bd0_0 *a1);
 

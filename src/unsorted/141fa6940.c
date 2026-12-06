@@ -9,16 +9,15 @@ void sub_141fa6940(struct s_141fa6940_0 *a1)
 {
     struct s_141fa6940_32 *v1;
     uint32_t v2, v3;
-    uint64_t v4;
-    void *v5;
+    uint64_t v4, v5;
+    void *v6;
 
     v1 = (struct s_141fa6940_32 *)a1->f0x88_64;
     if (v1 != NULL) {
-        v2 = v1->f0x20_32;
-        v1->f0x20_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x20_32, 0xffffffff);
         if (v2 == 1) {
             sub_14521d280(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 72);
         }
     }
     v3 = a1->f0xc_32;
@@ -26,14 +25,15 @@ void sub_141fa6940(struct s_141fa6940_0 *a1)
         a1->f0x8_64 = 14;
         return;
     }
-    v4 = 0;
+    v4 = (uint64_t)v3 << 3;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)((void *)a1 + v4 + 16);
-        if (v5 != NULL) {
-            VCALL(v5, 0)(v5, 1);
+        v6 = *(ptr_u *)((void *)a1 + v5 + 16);
+        if (v6 != NULL) {
+            VCALL(v6, 0)(v6, 1);
         }
-        v4 = v4 + 8;
-    } while ((uint64_t)v3 << 3 != v4);
+        v5 = v5 + 8;
+    } while (v4 != v5);
     a1->f0x8_64 = 14;
     return;
 }

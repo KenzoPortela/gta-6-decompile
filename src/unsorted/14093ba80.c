@@ -48,14 +48,14 @@ int8_t sub_14093ba80(struct s_14093ba80_0 *a1, struct s_14093ba80_1 *a2)
     }
     v8 = 0;
     for (;;) {
-        if (!((a2->f0x250_64 >> (v8 & 0x3f)) & 1)) goto continue_14093bb23;
+        if (!((a2->f0x250_64 >> (v8 & 0x3f)) & 1)) goto continue_b14;
         v9 = (void *)a1 + (int64_t)(int32_t)v8 * 40;
-        if ((*(uint8_t *)(v9 + 32) & 1) != 0) goto continue_14093bb23;
+        if ((*(uint8_t *)(v9 + 32) & 1) != 0) goto continue_b14;
         v10 = *(ptr_u *)v9;
-        if (v10 == NULL) goto continue_14093bb23;
-        if ((uint8_t)sub_145299450(v4, *(uint32_u *)(v9 + 8)) == 0) goto continue_14093bb23;
+        if (v10 == NULL) goto continue_b14;
+        if ((uint8_t)sub_145299450(v4, *(uint32_u *)(v9 + 8)) == 0) goto continue_b14;
         v11 = (struct s_14093ba80_34 *)v10->f0x50_64;
-        if (v11 == NULL || v11->f0x8_16 == 0 || *(uint64_u *)v11->f0x0_64 == 0) goto continue_14093bb23;
+        if (v11 == NULL || v11->f0x8_16 == 0 || *(uint64_u *)v11->f0x0_64 == 0) goto continue_b14;
         v12 = *(uint32_u *)&g_14aaf6bd0;
         v13 = *(uint32_u *)&g_14aaf6bd4;
         for (;;) {
@@ -63,9 +63,8 @@ int8_t sub_14093ba80(struct s_14093ba80_0 *a1, struct s_14093ba80_1 *a2)
                 a2->f0x80_8 = a2->f0x80_8 & 0xef;
                 return 0;
             }
-            v14 = *(uint32_u *)&g_14aaf6bd4;
+            v14 = atomic_cas32((uint64_t)&g_14aaf6bd4, (uint32_t)v13, (uint32_t)(v13 + 1));
             v15 = (uint32_t)v13 == v14;
-            *(uint32_u *)&g_14aaf6bd4 = v15 ? (uint32_t)(v13 + 1) : v14;
             v16 = v15 ? v13 : (uint64_t)v14;
             if ((uint32_t)v13 != v14) {
                 v13 = v16;
@@ -93,7 +92,7 @@ int8_t sub_14093ba80(struct s_14093ba80_0 *a1, struct s_14093ba80_1 *a2)
         v21 = (uint64_t)v20 / *(uint64_u *)&g_1490a2cb0;
         *(uint16_u *)(g_14aaf6bda + v17) = v21;
         return 1;
-    continue_14093bb23:
+    continue_b14:
         v8 = v8 + 1;
         if ((uint32_t)v8 >= a1->f0x1400_32) {
             return 0;

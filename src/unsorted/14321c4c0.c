@@ -5,16 +5,18 @@
 #include "unsorted/140003c30.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/143210dd0.h"
+#include "unsorted/143211990.h"
 #include "unsorted/144fdb1c0.h"
 #include "unsorted/145073c10.h"
 #include "unsorted/14526e340.h"
 
-void sub_14321c4c0(void *a1)
+struct s_14321c4c0_16 *sub_14321c4c0(void *a1)
 {
     struct s_14321c4c0_32 *v1;
-    uint64_t v2, v4, v5, v6, v7, v9;
+    uint64_t v2, v4, v5, v6, v7;
     struct s_14321c4c0_33 *v3;
     struct s_144fdb1c0_1 *v8;
+    struct s_14321c4c0_16 *v9;
     uint64_t local_20;
     uint8_t local_18[16];
 
@@ -41,8 +43,8 @@ void sub_14321c4c0(void *a1)
         v8 = (struct s_144fdb1c0_1 *)sub_14526e340(local_18);
     }
     sub_144fdb1c0(&g_148012958, v8);
-    v9 = *(uint64_u *)(sub_145073c10() + 568) + 196;
-    *(uint16_u *)v9 = *(uint16_u *)v9 | 0x4c;
+    v9 = *(ptr_u *)(sub_145073c10() + 568);
+    v9->f0xc4_16 = v9->f0xc4_16 | 0x4c;
     v3->f0x10_8 = 1;
-    return;
+    return v9;
 }

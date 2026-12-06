@@ -150,7 +150,7 @@
 #include "unsorted/145d23b70.h"
 #include "unsorted/145d23bd0.h"
 
-void sub_142f75220(void)
+int32_t sub_142f75220(void)
 {
     uint64_t v1, v2, v3, v4;
     uint32_t v5, v6;
@@ -1122,7 +1122,7 @@ void sub_142f75220(void)
     if ((*(uint64_u *)&g_147f02570 | *(uint64_u *)&g_147f02560) == 0) {
         v6 = *(uint32_u *)&g_147f02558;
     } else {
-        v6 = (uint32_t)((fn_t)*(uint64_u *)&g_147f02578)(&g_147f02560);
+        v6 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_147f02578))(&g_147f02560);
     }
     *(uint8_t *)&g_147f02580 = (uint8_t)sub_1409d3e70(v6 + v5, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     atexit(sub_142f786c0);
@@ -1143,5 +1143,5 @@ void sub_142f75220(void)
     *(uint32_u *)&g_147f02670 = 0;
     *(uint32_u *)&g_147f0267c = 1000;
     ((struct class_1463b6610 *)((struct class_1463b6610 *)&g_149aa3678))->ctor();
-    atexit(sub_142f78730); return;
+    return atexit(sub_142f78730);
 }

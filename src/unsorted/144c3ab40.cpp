@@ -13,10 +13,10 @@ void class_146716f50::vf13()
     struct s_144c3ab40_32 *v1;
 
     if ((this->f0x88_8 & 8) != 0) {
-        sub_140004b40(((struct s_140004b40_0 *)(&g_14ab46570)));
+        sub_140004b40(&g_14ab46570);
         v1 = (struct s_144c3ab40_32 *)this->f0x8_64;
         sub_143013920(v1->f0x38_32, v1->f0x3c_32, 0);
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab46570))); return;
+        sub_144d9dab0(&g_14ab46570); return;
     }
     return;
 }

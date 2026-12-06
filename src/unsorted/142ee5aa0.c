@@ -10,7 +10,7 @@ int8_t sub_142ee5aa0(uint8_t a1, void *a2, uint32_t a3, uint8_t a4, uint8_t a5, 
 {
     bool v1;
     struct s_142ee5aa0_32 *v2;
-    uint8_t v3, v4;
+    uint8_t v3, v4, v5;
     uint8_t local_34[12];
 
     v1 = a1 == 0;
@@ -30,14 +30,15 @@ int8_t sub_142ee5aa0(uint8_t a1, void *a2, uint32_t a3, uint8_t a4, uint8_t a5, 
             return 0;
         }
         v3 = a5;
-        v4 = a6;
-        *(uint8_t *)local_34 = *(uint8_t *)a2;
+        v4 = *(uint8_t *)a2;
+        v5 = a6;
+        *(uint8_t *)local_34 = v4;
         *(uint32_u *)&local_34[4] = a3;
         *(uint8_t *)&local_34[8] = a4;
         *(uint8_t *)&local_34[9] = v3;
-        *(uint8_t *)&local_34[10] = v4;
+        *(uint8_t *)&local_34[10] = v5;
         *(uint8_t *)&local_34[11] = 1;
-        sub_142edd3c0(v2, local_34);
+        sub_142edd3c0(v2, local_34, v4);
     }
     return 1;
 }

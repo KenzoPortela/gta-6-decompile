@@ -13,7 +13,7 @@ int32_t class_1465f82f0::vf16(uint64_t a2, uint8_t a3)
     void *v3;
 
     if (a2 == 0) {
-        a2 = ((uint64_t)(sub_145366470(this->f0x1e8_32)));
+        a2 = sub_145366470(this->f0x1e8_32);
         if (a2 == 0) {
             return 3;
         }
@@ -24,7 +24,7 @@ int32_t class_1465f82f0::vf16(uint64_t a2, uint8_t a3)
         return 3;
     }
     v3 = (void *)(v1 + ((int64_t)(v2 * 0x86800000000) >> 32));
-    v4 = sub_1451ab760(((struct class_1465f4550 *)(v3)), this->f0x1e8_32);
+    v4 = sub_1451ab760(v3, this->f0x1e8_32);
     if (a3 != 0) {
         return (uint32_t)v4 != 0 ? (uint32_t)((uint32_t)v4 == 2) << 2 : 1;
     }
@@ -38,5 +38,5 @@ int32_t class_1465f82f0::vf16(uint64_t a2, uint8_t a3)
     if ((uint32_t)v4 != 0) {
         return 4;
     }
-    return sub_1412cc4f0(this, ((struct s_144fffa90_1 *)(v3)));
+    return sub_1412cc4f0(this, v3);
 }

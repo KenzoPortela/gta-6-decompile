@@ -6,9 +6,10 @@
 
 int32_t sub_145560820(struct s_145560820_0 *a1, uint32_t a2, struct s_145560820_2 *a3)
 {
-    uint64_t v1, v2, v3, v5;
-    struct s_145560820_2 *v4;
-    uint32_t v6, v7;
+    uint64_t v1, v2, v3, v7;
+    struct s_145560820_2 *v4, *v6;
+    uint8_t v5;
+    uint32_t v8, v9;
     uint32_t local_44;
 
     if (a2 == 0) {
@@ -17,25 +18,27 @@ int32_t sub_145560820(struct s_145560820_0 *a1, uint32_t a2, struct s_145560820_
     v1 = a1->f0x0_64;
     v2 = a1->f0x8_64;
     v3 = a2;
-    v4 = a3;
-    v5 = (v3 << 3) + (v3 << 6);
+    v4 = (void *)a3 + v3 * 72;
+    v5 = (v2 != 0) & (v1 != 0);
+    v6 = a3;
+    v7 = (v3 << 3) + (v3 << 6);
     do {
-        if (((v2 != 0) & (v1 != 0)) == 0) {
-            v6 = a1->f0x10_32;
-            if ((uint8_t)sub_144fc2ca0(v6) != 0 && (v4->f0x0_64 == 0 || v4->f0x8_64 == 0)) {
-                if ((uint8_t)sub_144fc2ca0(v4->f0x10_32) != 0) goto L_b6;
+        if (v5 == 0) {
+            v8 = a1->f0x10_32;
+            if ((uint8_t)sub_144fc2ca0(v8) != 0 && (v6->f0x0_64 == 0 || v6->f0x8_64 == 0)) {
+                if ((uint8_t)sub_144fc2ca0(v6->f0x10_32) != 0) goto L_b6;
             }
-        } else if (v2 == v4->f0x8_64 && v1 == v4->f0x0_64) goto L_b6;
-        v7 = a1->f0x10_32;
-        local_44 = v7;
-        if ((uint8_t)sub_144fc2ca0(v7) != 0 || v7 != v4->f0x10_32) goto continue_b13;
+        } else if (v2 == v6->f0x8_64 && v1 == v6->f0x0_64) goto L_b6;
+        v9 = a1->f0x10_32;
+        local_44 = v9;
+        if ((uint8_t)sub_144fc2ca0(v9) != 0 || v9 != v6->f0x10_32) goto continue_b13;
     L_b6:
-        if (a1->f0x18_32 == v4->f0x18_32 && a1->f0x1c_32 == v4->f0x1c_32 && a1->f0x28_32 == v4->f0x28_32 && a1->f0x2c_32 == v4->f0x2c_32 && a1->f0x30_32 == v4->f0x30_32 && a1->f0x38_32 == v4->f0x38_32) {
-            return (uint32_t)(((uint64_t)v4 - (uint64_t)a3) >> 3) * 0x38e38e39;
+        if (a1->f0x18_32 == v6->f0x18_32 && a1->f0x1c_32 == v6->f0x1c_32 && a1->f0x28_32 == v6->f0x28_32 && a1->f0x2c_32 == v6->f0x2c_32 && a1->f0x30_32 == v6->f0x30_32 && a1->f0x38_32 == v6->f0x38_32) {
+            return (uint32_t)(((uint64_t)v6 - (uint64_t)a3) >> 3) * 0x38e38e39;
         }
     continue_b13:
-        v4 = (void *)v4 + 72;
-        v5 = v5 - 72;
-    } while (v5 != 0);
-    return (uint32_t)(((uint64_t)a3 + v3 * 72 - (uint64_t)a3) >> 3) * 0x38e38e39;
+        v6 = (void *)v6 + 72;
+        v7 = v7 - 72;
+    } while (v7 != 0);
+    return (uint32_t)(((uint64_t)v4 - (uint64_t)a3) >> 3) * 0x38e38e39;
 }

@@ -3,6 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_141b4d8f0_32 s_141b4d8f0_16
 
 #define FD_SLOTS_class_1461e0480 \
     fn_t vf0_deleting_dtor; \
@@ -44,11 +45,11 @@ struct class_1461e0480 * ctor(); struct class_1461e0480 * ctor_2(uint64_t a2); s
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461e0480) == 74390, "");
-struct s_141b4d8f0_32 {
+struct s_141b4d8f0_16 {
     uint8_t _pad_0x0[74120];
     uint64_t f0x12188_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_141b4d8f0_32) == 74128, "");
+_Static_assert(sizeof(struct s_141b4d8f0_16) == 74128, "");
 #define s_141b4d8f0_0 class_1461e0480
 
 struct class_1461e0480;

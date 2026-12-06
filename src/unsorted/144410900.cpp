@@ -41,7 +41,7 @@ int8_t class_14660e1b0::vf4(struct s_14004dc20_0 *a2)
         }
         local_28 = 0;
         local_2c = 4;
-        v5 = (void *)sub_142deb4c0(v3, &local_2c, v4, 0, 0, ((uint64_t)(&local_28)));
+        v5 = (void *)sub_142deb4c0(v3, &local_2c, v4, 0, 0, &local_28);
         if (v5 == NULL) {
             return 0;
         }
@@ -58,7 +58,7 @@ int8_t class_14660e1b0::vf4(struct s_14004dc20_0 *a2)
     if (v7 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v7, 0)(v7, 2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 0))(v7, 2)   == 0) {
         return 0;
     }
     v8 = VCALL(v7, 34)(v7);

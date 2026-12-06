@@ -13,9 +13,9 @@ void sub_144da4020(struct s_144da4020_0 *a1, void *a2)
     uint64_t rbx;
     uint64_t rax;
     uint32_t v1;
-    uint64_t v2, v5;
-    uint8_t v3;
-    void *v4;
+    uint64_t v2, v3, v6;
+    uint8_t v4;
+    void *v5;
     uint64_t local_28;
     uint64_t local_20;
     uint64_t local_18;
@@ -37,25 +37,28 @@ void sub_144da4020(struct s_144da4020_0 *a1, void *a2)
     if ((int32_t)a1->f0x770_32 >= 0) {
         sub_144da40d0(a1, v1);
     }
+    v2 = (((uint64_t)v1 << 3) + 15) & 0xfffffffffffffff0;
     __chkstk();
-    v2 = (uint64_t)&local_28 - ((((uint64_t)v1 << 3) + 15) & 0xfffffffffffffff0);
-    v3 = a1->f0x76c_8;
-    v4 = (void *)a1 + 104;
-    v5 = 0;
+    v3 = (uint64_t)&local_28 - v2;
+    v4 = a1->f0x76c_8;
+    v5 = (void *)a1 + 104;
+    v6 = 0;
     do {
-        *(uint8_t *)(v4 - 85) = v3;
-        *(ptr_u *)(v4 - 8) = a2;
-        *(uint32_u *)v4 = 0;
-        *(ptr_u *)(v2 + (v5 << 3)) = v4 - 96;
-        v5 = v5 + 1;
-        v4 = v4 + 104;
-    } while (v1 != v5);
-    sub_144da40e0(v2, v1);
+        *(uint8_t *)(v5 - 85) = v4;
+        *(ptr_u *)(v5 - 8) = a2;
+        *(uint32_u *)v5 = 0;
+        *(ptr_u *)(v3 + (v6 << 3)) = v5 - 96;
+        v6 = v6 + 1;
+        v5 = v5 + 104;
+    } while (v1 != v6);
+    sub_144da40e0(v3, v1);
     return;
 }
 
 void sub_144da40d0(struct s_144da40d0_0 *a1, uint32_t a2)
 {
-    a1->f0x770_32 = a1->f0x770_32 + a2;
+    uint32_t v1;
+
+    v1 = atomic_add32((uint64_t)&a1->f0x770_32, a2);
     return;
 }

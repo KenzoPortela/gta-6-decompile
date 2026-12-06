@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1402044c0_32 s_140096f50_45
+#define s_1402044c0_32 s_140096f50_41
 #define s_1402044c0_34 s_140014c60_34
 
 struct s_1402044c0_0 {
@@ -68,7 +68,7 @@ struct s_1402044c0_0;
 extern const uint8_t g_146348800[];
 extern const uint8_t g_1463dd3d0[];
 
-float sub_1402044c0(struct s_1402044c0_0 *a1, void *a2, int32_t a3, uint32_t a4, uint8_t a5, uint8_t a6, uint64_t a7);
+void sub_1402044c0(struct s_1402044c0_0 *a1, void *a2, int32_t a3, uint32_t a4, uint8_t a5, uint8_t a6, uint64_t a7);
 
 #ifdef __cplusplus
 }

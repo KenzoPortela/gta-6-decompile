@@ -114,7 +114,7 @@ extern const uint8_t g_1465a93d0[];
 extern v128_t g_148fdceb0;
 
 uint64_t sub_1403ada20(void *a1, uint64_t a2, uint32_t a3, struct class_1465a93d0 *a4);
-void sub_1403adb90(struct s_1403adb90_0 *a1, uint64_t a2, struct s_1403adb90_2 *a3);
+uint64_t sub_1403adb90(struct s_1403adb90_0 *a1, uint64_t a2, struct s_1403adb90_2 *a3);
 void sub_1403adbe0(struct s_1403adbe0_0 *a1, uint64_t a2);
 void sub_1403adcb0(struct s_1403adcb0_0 *a1);
 uint64_t sub_1403adcc0(void *a1);

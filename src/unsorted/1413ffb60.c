@@ -15,7 +15,7 @@ int32_t sub_1413ffb60(struct s_1413ffb60_0 *a1, struct s_1413ffb60_1 *a2)
 {
     struct s_1413ffb60_32 *v1;
     uint32_t v2, v4, v8, v12;
-    uint64_t v3, v7, v10, v14, v15;
+    uint64_t v3, v7, v10, v14, v15, v16;
     struct s_1413ffb60_34 *v5;
     struct s_1413ffb60_36 *v6;
     void *v9, *v13;
@@ -74,15 +74,16 @@ int32_t sub_1413ffb60(struct s_1413ffb60_0 *a1, struct s_1413ffb60_1 *a2)
         return v4;
     }
     v13 = (void *)v11->f0x8_64;
-    v14 = 0;
+    v14 = ((uint64_t)v12 << 2) - 4;
+    v15 = 0;
     for (;;) {
-        v15 = sub_140225380(a2, *(uint32_u *)(v13 + v14));
-        v4 = v15;
-        if ((uint8_t)v15 != 0) {
+        v16 = sub_140225380(a2, *(uint32_u *)(v13 + v15));
+        v4 = v16;
+        if ((uint8_t)v16 != 0) {
             return v4;
         }
-        if (((uint64_t)v12 << 2) - 4 != v14) {
-            v14 = v14 + 4;
+        if (v14 != v15) {
+            v15 = v15 + 4;
         } else {
             break;
         }

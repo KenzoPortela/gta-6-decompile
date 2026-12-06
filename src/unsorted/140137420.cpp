@@ -3,6 +3,7 @@
 #include "unsorted/140137420.h"
 #include "unsorted/140019db0.h"
 #include "unsorted/14008fe30.h"
+#include "unsorted/14032b490.h"
 #include "unsorted/1407e5be0.h"
 #include "unsorted/1407e8bf0.h"
 #include "unsorted/14093cd10.h"
@@ -25,18 +26,19 @@
 #include "unsorted/1411ce190.h"
 #include "unsorted/143296140.h"
 #include "unsorted/144ff02e0.h"
+#include "unsorted/144ff03c0.h"
 #include "unsorted/1452ed610.h"
 
-void class_1463ddb40::vf13()
+uint64_t class_1463ddb40::vf13()
 {
     sub_144ff02e0(((struct class_1463dd760 *)(this)), 66, ((uint64_t)(sub_140cef7e0)), 0, 0);
     if ((uint8_t)sub_1452ed8f0() != 0) {
         this->vf23();
     }
-    this->vf24(); return;
+    return ((uint64_t)(this->vf24()));
 }
 
-void class_1463ddb40::vf24()
+struct s_14032b530_0 *class_1463ddb40::vf24()
 {
     uint64_t v1;
     struct s_140137470_32 *v2;
@@ -88,6 +90,5 @@ void class_1463ddb40::vf24()
     sub_144ff02e0(((struct class_1463dd760 *)(this)), 74, ((uint64_t)(sub_1411ce190)), 0, 0);
     sub_144ff02e0(((struct class_1463dd760 *)(this)), 79, ((uint64_t)(sub_141191bf0)), 0, 0);
     sub_144ff02e0(((struct class_1463dd760 *)(this)), 81, ((uint64_t)(sub_140d01b10)), 0, 0);
-    sub_144ff02e0(((struct class_1463dd760 *)(this)), 82, ((uint64_t)(sub_140c4ce50)), 0, 0);
-    return;
+    return (struct s_144ff03c0_16 *)sub_144ff02e0(((struct class_1463dd760 *)(this)), 82, ((uint64_t)(sub_140c4ce50)), 0, 0);
 }

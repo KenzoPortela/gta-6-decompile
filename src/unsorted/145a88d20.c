@@ -36,8 +36,10 @@ void *class_146367a10__vf21(uint64_t a1, struct s_145a88d20_1 *a2)
     }
     v10 = v9 & 0x1ffff;
     v11 = *(uint32_u *)(v5 + ((uint64_t)v10 << 2));
-    if ((~v11 & v6) == 0 && (v11 & 0x7fe0000) == (v9 & 0xfffe0000) && v4 != NULL) {
-        return v4 + v3 * v10;
+    if ((~v11 & v6) == 0) {
+        if ((v11 & 0x7fe0000) == (v9 & 0xfffe0000) && v4 != NULL) {
+            return v4 + v3 * v10;
+        }
     }
     return sub_144f200a0(v1->f0x68_32);
 }

@@ -7,7 +7,7 @@
 #include "unsorted/1410161a0.h"
 #include "unsorted/144eaa5c0.h"
 
-int8_t sub_1425395a0(struct s_1425395a0_0 *a1, uint32_t a2, struct s_1425395a0_2 *a3)
+void sub_1425395a0(struct s_1425395a0_0 *a1, uint32_t a2, struct s_1425395a0_2 *a3)
 {
     uint32_t v1, v2, v4, v10, v12, v16, v19, v20, v23, v24, v26, v29;
     void *v3, *v5, *v6, *v7, *v8, *v11, *v13, *v14, *v15, *v17, *v18, *v21, *v22, *v25, *v27, *v28, *v30;
@@ -16,7 +16,7 @@ int8_t sub_1425395a0(struct s_1425395a0_0 *a1, uint32_t a2, struct s_1425395a0_2
 
     v1 = a1->f0x4_32;
     if (v1 <= a2) {
-        return v1 > a2;
+        return;
     }
     v2 = a1->f0x14_32;
     v3 = (void *)a1->f0x8_64;
@@ -91,5 +91,5 @@ int8_t sub_1425395a0(struct s_1425395a0_0 *a1, uint32_t a2, struct s_1425395a0_2
             }
         }
     }
-    return v1 > a2;
+    return;
 }

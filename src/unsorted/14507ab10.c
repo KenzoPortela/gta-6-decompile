@@ -11,7 +11,7 @@ uint64_t class_146638f90__vf1(struct class_146638f90 *self, struct s_14507ab10_1
 {
     struct class_146638f90 *v1, *v5, *v6;
     uint32_t v2;
-    void *v3;
+    struct class_14663bde0 *v3;
     uint64_t v4;
     v256_t v7;
     uint32_t local_1c;
@@ -23,7 +23,7 @@ uint64_t class_146638f90__vf1(struct class_146638f90 *self, struct s_14507ab10_1
             v3 = *(ptr_u *)&g_14abcc310;
             v4 = a2->f0x20_64;
             local_1c = 2;
-            v1 = (struct class_146638f90 *)VCALL(v3, 14)(v3, v4, 0x6f28, &local_1c);
+            v1 = (struct class_146638f90 *)v3->vt->vf14__purecall(v3, v4, 0x6f28, &local_1c);
             v1->f0x6f20_64 = 0;
             v5 = (struct class_146638f90 *)a2->f0x8_64;
             *(ptr_u *)(v5 == NULL ? (uint64_t)a2 : (uint64_t)&v5->f0x6f20_64) = v1;

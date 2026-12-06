@@ -21,12 +21,10 @@ int32_t sub_14581fe40(void *a1)
     v2 = sub_14581fef0(local_38);
     v3 = *(ptr_u *)&local_38[8];
     if (v3 != NULL) {
-        v4 = v3->f0x8_32;
-        v3->f0x8_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
         if (v4 == 1) {
             v3->vt->vf1(v3);
-            v5 = v3->f0xc_32;
-            v3->f0xc_32 = v5 - 1;
+            v5 = atomic_add32((uint64_t)&v3->f0xc_32, 0xffffffff);
             if (v5 == 1) {
                 v3->vt->vf2(v3);
             }
@@ -63,12 +61,10 @@ int32_t sub_14581fef0(uint64_t a1)
     }
     v3 = *(ptr_u *)&local_30[8];
     if (v3 != NULL) {
-        v4 = v3->f0x8_32;
-        v3->f0x8_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
         if (v4 == 1) {
             v3->vt->vf1(v3);
-            v5 = v3->f0xc_32;
-            v3->f0xc_32 = v5 - 1;
+            v5 = atomic_add32((uint64_t)&v3->f0xc_32, 0xffffffff);
             if (v5 == 1) {
                 v3->vt->vf2(v3);
             }

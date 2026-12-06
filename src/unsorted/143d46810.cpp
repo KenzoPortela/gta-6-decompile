@@ -16,8 +16,8 @@ struct class_146544d00 *class_146544d00::ctor(uint32_t a2, uint32_t a3, void *a4
 
     v1 = a6;
     v2 = (void *)a5;
-    this->vt = ((struct class_146544d00_vtbl *)((void *)&g_146544d00));
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->vt = (void *)&g_146544d00;
+    *(uint128_u *)((void *)this + 8) = 0;
     this->f0x18_8 = (this->f0x18_8 & 0xf8) | 2;
     this->f0x20_64 = (uint64_t)a4;
     this->f0x28_32 = a3;
@@ -28,21 +28,21 @@ struct class_146544d00 *class_146544d00::ctor(uint32_t a2, uint32_t a3, void *a4
     this->f0x30_32 = 0xffffffff;
     v3 = *(uint32_u *)a4;
     if (v3 != 0) {
-        sub_140289570(v2, v3, ((char *)((void *)this)) + 48);
+        sub_140289570(v2, v3, (void *)this + 48);
     }
     return this;
 }
 
-void class_146544e10::vf4()
+uint64_t class_146544e10::vf4()
 {
-    sub_1405d3a30(((struct s_1400016d0_33 *)(this->f0x40_64)), this->f0x30_32); return;
+    return sub_1405d3a30(this->f0x40_64, this->f0x30_32);
 }
 
-void class_146544e10::vf11(float a2, float a3)
+uint64_t class_146544e10::vf11(float a2, float a3)
 {
     this->f0x10_32 = as_u32(a3);
     this->f0x14_32 = as_u32(a2);
-    sub_1413997d0(this); return;
+    return sub_1413997d0(this);
 }
 
 struct class_146544f20 *class_146544f20::ctor(uint32_t a2, void *a3, void *a4, uint64_t a5)
@@ -51,11 +51,11 @@ struct class_146544f20 *class_146544f20::ctor(uint32_t a2, void *a3, void *a4, u
     uint32_t local_20;
     uint32_t local_1c;
 
-    ((struct class_146544d00 *)((struct class_146544d00 *)this))->ctor(2, a2, a3, ((uint64_t)(a4)), a5);
-    this->vt = ((struct class_146544f20_vtbl *)((void *)&g_146544f20));
+    ((struct class_146544d00 *)((struct class_146544d00 *)this))->ctor(2, a2, a3, a4, a5);
+    this->vt = (void *)&g_146544f20;
     this->f0x50_32 = 0;
     this->f0x54_8 = 0;
-    sub_1405d4340(((struct s_1400016d0_33 *)(this->f0x40_64)), this->f0x30_32, &local_1c, &local_20);
+    sub_1405d4340(this->f0x40_64, this->f0x30_32, &local_1c, &local_20);
     v1 = as_f32(local_1c);
     v2 = as_f32(local_20);
     if (f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v1) ^ u128(0x8000000080000000, 0x8000000080000000))), v1) > f32_max_x86(as_f32(as_u32(v2) ^ 0x80000000), v2)) {

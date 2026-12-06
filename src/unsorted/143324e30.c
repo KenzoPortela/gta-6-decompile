@@ -4,14 +4,17 @@
 #include "unsorted/14001ae10.h"
 #include "unsorted/143324e70.h"
 
-void sub_143324e30(struct s_143324e30_0 *a1, struct s_143324e30_1 *a2)
+uint64_t sub_143324e30(struct s_143324e30_0 *a1, struct s_143324e30_1 *a2)
 {
+    uint64_t v1;
     uint8_t local_18[12];
 
     *(uint32_u *)&local_18[8] = a2->f0x8_32;
     *(uint64_u *)local_18 = a2->f0x0_64;
-    if ((uint8_t)sub_143324e70(a1->f0x0_64, local_18, a1->f0x8_64, a1->f0x10_64) != 0) {
-        *(uint8_t *)a1->f0x18_64 = 1;
+    v1 = sub_143324e70(a1->f0x0_64, local_18, a1->f0x8_64, a1->f0x10_64);
+    if ((uint8_t)v1 != 0) {
+        v1 = a1->f0x18_64;
+        *(uint8_t *)v1 = 1;
     }
-    return;
+    return v1;
 }

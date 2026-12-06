@@ -62,7 +62,7 @@ extern uint8_t g_146cb4768[];
 uint64_t sub_1441cd750(void);
 void sub_1441cd850(struct s_1441cd850_0 *a1);
 void sub_1441cd8d0(struct class_1463dc080 *a1, void *a2);
-uint128_t sub_1441cda10(struct s_1441cda50_0 *a1);
+void sub_1441cda10(struct s_1441cda50_0 *a1);
 void sub_1441cda30(struct s_1441cda50_0 *a1);
 void sub_1441cda50(struct s_1441cda50_0 *a1);
 void sub_1441cda90(struct s_1441cda90_0 *a1);

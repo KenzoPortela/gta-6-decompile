@@ -75,7 +75,7 @@ int32_t sub_1419a91c0(struct s_1419a91c0_0 *a1, uint32_t a2)
     }
     v1 = (struct s_1419a91c0_32 *)sub_14511b7d0(a1->f0x128_32);
     if (v1 != NULL) {
-        v2 = (struct s_142b010a0_0 *)sub_144f93d60(v1->f0x24_32, ((void *)(v1->f0x28_64)), 120);
+        v2 = (struct s_142b010a0_0 *)sub_144f93d60(v1->f0x24_32, v1->f0x28_64, 120);
         if (v2 != NULL) {
             sub_140113f10(a1->f0x8_64, &local_1c);
             return sub_142b01110(v2, a1->f0x158_32, local_1c);

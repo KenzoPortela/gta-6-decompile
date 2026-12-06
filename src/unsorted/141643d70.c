@@ -7,7 +7,7 @@
 #include "unsorted/140b4c230.h"
 #include "unsorted/14100f000.h"
 
-float sub_141643d70(struct s_141643d70_0 *a1, struct s_141643d70_1 *a2, struct s_141643d70_2 *a3, struct s_141643d70_3 *a4)
+void sub_141643d70(struct s_141643d70_0 *a1, struct s_141643d70_1 *a2, struct s_141643d70_2 *a3, struct s_141643d70_3 *a4)
 {
     struct s_141643d70_32 *v1, *v23, *v26;
     uint32_t v2, v27;
@@ -117,7 +117,7 @@ L_b6:
     if (v31 > (float)(int32_t)(int16_t)v35) {
         a2->f0xa_16 = v35 + 1;
     }
-    return v31;
+    return;
 }
 
 void sub_1416441d0(struct s_1416441d0_0 *a1, struct s_1416441d0_1 *a2, struct s_1416441d0_2 *a3)

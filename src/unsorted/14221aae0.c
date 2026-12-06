@@ -13,10 +13,10 @@ void sub_14221aae0(void)
 {
     uint64_t rbx;
     uint64_t v1, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22,
-        v23, v24, v25, v27, v28;
+        v23, v24, v25, v27, v28, v29;
     v256_t v2, v3;
     struct s_14221aae0_32 *v26;
-    struct s_14221aae0_33 *v29;
+    struct s_14221aae0_33 *v30;
     uint8_t local_98[32];
     uint8_t local_78[32];
     uint8_t local_58[40];
@@ -130,15 +130,16 @@ L_b30:
     VCALL(v26, 8)(v26, 0);
     if (v22 != (uint64_t)local_78) {
         v27 = (int64_t)(v22 - (uint64_t)local_78) >> 3;
-        v28 = 0;
+        v28 = v27 + (v27 == 0);
+        v29 = 0;
         do {
-            v29 = *(ptr_u *)(local_98 + (v28 << 3) + 32);
-            if ((uint8_t)sub_1451e1790(v29) != 0) {
-                sub_142219970(v29);
+            v30 = *(ptr_u *)(local_98 + (v29 << 3) + 32);
+            if ((uint8_t)sub_1451e1790(v30) != 0) {
+                sub_142219970(v30);
             }
-            VCALL(v29, 8)(v29, 0);
-            v28 = v28 + 1;
-        } while (v27 + (v27 == 0) != v28);
+            VCALL(v30, 8)(v30, 0);
+            v29 = v29 + 1;
+        } while (v28 != v29);
     }
     *(uint64_u *)&g_14aad45f8 = 0;
     *(v256_u *)&g_14aad45d8 = v256(0, 0, 0, 0);

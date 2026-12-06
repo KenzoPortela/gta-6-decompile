@@ -35,9 +35,11 @@ __regs_t vf2(uint128_t a2, float a3, float a4); struct class_1465284c0 * deletin
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465284c0) == 56, "");
 
+struct class_1465284c0;
+
 extern const uint8_t g_1465284c0[];
 
-void sub_141974d20(void);
+struct class_1465284c0 *sub_141974d20(void);
 
 #ifdef __cplusplus
 }

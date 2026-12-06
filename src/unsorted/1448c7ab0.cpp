@@ -4,23 +4,23 @@
 #include "unsorted/1448bf260.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1448c7ab0(void)
+struct class_146693e18 *sub_1448c7ab0(void)
 {
     struct class_146693e18 *v1;
 
-    v1 = (struct class_146693e18 *)sub_144d9c160(24);
+    v1 = (struct class_146693e18 *)sub_144d9c160(24, 8);
     if (v1 != NULL) {
-        v1->vt = ((struct class_146693e18_vtbl *)((void *)&g_146693e18));
+        v1->vt = (void *)&g_146693e18;
         v1->f0x8_64 = (uint64_t)&g_14671d690;
         v1->f0x10_64 = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_1448c7af0(uint64_t a1, struct class_146693e18 *a2)
 {
     if (a2 != NULL) {
-        a2->vt = ((struct class_146693e18_vtbl *)((void *)&g_146693e18));
+        a2->vt = (void *)&g_146693e18;
         a2->f0x8_64 = (uint64_t)&g_14671d690;
         a2->f0x10_64 = 0;
     }
@@ -29,9 +29,9 @@ void sub_1448c7af0(uint64_t a1, struct class_146693e18 *a2)
 
 struct class_146693e18 *class_146693e18::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_146693e18_vtbl *)((void *)&g_146693e18));
+    this->vt = (void *)&g_146693e18;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }

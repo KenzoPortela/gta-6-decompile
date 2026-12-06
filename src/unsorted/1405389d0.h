@@ -376,8 +376,8 @@ extern uint8_t g_14ab6cc88[];
 
 int8_t sub_1405389d0(void);
 void sub_1405389e0(void);
-uint128_t sub_140538a40(void *a1);
-uint128_t sub_140538a70(void *a1);
+void sub_140538a40(void *a1);
+void sub_140538a70(void *a1);
 uint64_t sub_140538a90(void);
 void sub_140538ae0(void);
 void sub_140538b30(struct s_140538b30_0 *a1);
@@ -385,7 +385,7 @@ void sub_140538ba0(void);
 void sub_140538bf0(void);
 void sub_140538c60(struct s_140538c60_0 *a1);
 void sub_140538e30(void *a1, uint8_t a2);
-uint128_t sub_140538e50(struct s_140538e50_0 *a1, float a2);
+void sub_140538e50(struct s_140538e50_0 *a1, float a2);
 void sub_140538e90(struct s_140538e90_0 *a1);
 int32_t sub_140538f70(void);
 void sub_140538f80(void);
@@ -393,7 +393,7 @@ void *sub_140539010(void);
 int32_t sub_140539020(struct s_140539020_0 *a1);
 int32_t sub_140539040(void);
 void sub_1405390a0(struct s_1405390a0_0 *a1, struct s_1405390a0_1 *a2);
-void sub_1405392e0(void);
+uint64_t sub_1405392e0(void);
 int32_t sub_140539300(void);
 
 #ifdef __cplusplus

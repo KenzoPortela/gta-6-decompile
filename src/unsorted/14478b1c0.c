@@ -7,12 +7,17 @@
 #include "unsorted/144da6210.h"
 #include "unsorted/144ede720.h"
 
-void sub_14478b1c0(struct s_144ede720_0 *a1, struct s_14478b1c0_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5)
+int32_t sub_14478b1c0(struct s_144ede720_0 *a1, struct s_14478b1c0_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5)
 {
+    uint64_t v1;
+    uint32_t v2;
     uint32_t local_c;
 
-    if ((uint8_t)sub_144da6210(a1, a3, a5, &local_c) != 0) {
-        a2->f0x80_32 = local_c;
+    v1 = sub_144da6210(a1, a3, a5, &local_c);
+    if ((uint8_t)v1 != 0) {
+        v2 = local_c;
+        a2->f0x80_32 = v2;
+        v1 = v2;
     }
-    return;
+    return v1;
 }

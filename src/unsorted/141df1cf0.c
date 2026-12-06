@@ -72,7 +72,7 @@ L_b17:
 L_b18:
     a1->f0x13d_8 = a3;
     if (a1->f0x104_32 == 1) {
-        ((uint128_t (*)(FD_ANYARGS))sub_140d83a90)((void *)a1 + 240,   &v1);
+        sub_140d83a90((void *)a1 + 240,   &v1);
     }
     return v1;
 }

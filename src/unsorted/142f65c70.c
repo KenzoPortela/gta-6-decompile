@@ -46,7 +46,7 @@ void sub_142f65c70(struct class_1463a0480 *a1, uint64_t a2)
                     }
                 }
                 v8 = VCALL(v6, 4)(v6);
-                if ((uint32_t)v8 >= (uint32_t)VCALL(v6, 6)(v6)) {
+                if ((uint32_t)v8 >= ((uint32_t (*)(FD_ANYARGS))VCALL(v6, 6))(v6)) {
                     return;
                 }
                 VCALL(v6, 15)(v6, 1, 1);

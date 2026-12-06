@@ -75,9 +75,8 @@ void sub_141a520a0(struct s_141a520a0_0 *a1, uint32_t a2, float a3, float a4, ui
                 v5 = v7;
             } else {
                 v8 = v5 + 1;
-                v9 = a1->f0x348_32;
+                v9 = atomic_cas32((uint64_t)&a1->f0x348_32, (uint32_t)v5, v8);
                 v10 = (uint32_t)v5 == v9;
-                a1->f0x348_32 = v10 ? v8 : v9;
                 v11 = v10 ? v5 : (uint64_t)v9;
                 if ((uint32_t)v5 == v9) {
                     v12 = (uint32_t)v11 & v4;

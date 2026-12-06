@@ -68,7 +68,7 @@ struct s_142cdce10_0;
 extern const uint8_t g_14634eda0[];
 extern uint64_t g_1469f7f80;
 
-void sub_142cdccc0(void);
+struct class_14634eda0 *sub_142cdccc0(void);
 void sub_142cdccf0(uint64_t a1, struct class_14634eda0 *a2);
 int8_t class_14634eda0__vf1(uint64_t a1, uint32_t a2);
 void *class_14634eda0__vf2(uint64_t a1, void *a2);

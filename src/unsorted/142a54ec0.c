@@ -41,19 +41,19 @@ void sub_142a54f00(struct s_142a54f00_0 *a1, uint32_t a2, struct s_142a54f00_2 *
         v5 = a1->f0x194_32;
         *(uint32_u *)local_20 = a1->f0x180_32;
         *(uint32_u *)&local_20[4] = v5;
-        sub_140787a70(v4, local_20);
+        sub_140787a70(v4, local_20, (uint8_t)v5);
     }
     if (a1->f0x17c_8 != 0) {
         return;
     }
     v6 = (void *)a1->f0x158_64;
     if ((void *)v6 != &g_14678d1bb && (v6 == NULL || *(uint8_t *)v6 != 0)) {
-        v7 = (struct s_140787a70_0 *)sub_140787a40();
+        v7 = (struct s_140787a70_0 *)sub_140787a40(187);
         a1->f0x17c_8 = 1;
         v8 = a1->f0x198_32;
         *(uint32_u *)local_20 = a1->f0x180_32;
         *(uint32_u *)&local_20[4] = v8;
-        sub_140787a70(v7, local_20);
+        sub_140787a70(v7, local_20, (uint8_t)v8);
     }
     return;
 }

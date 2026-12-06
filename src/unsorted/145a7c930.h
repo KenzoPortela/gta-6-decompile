@@ -6,8 +6,8 @@ extern "C" {
 #define s_145a7c930_32 s_14003afa0_32
 
 
-void sub_145a7c930(void);
-void sub_145a7c960(uint64_t a1);
+uint64_t sub_145a7c930(void);
+uint64_t sub_145a7c960(uint64_t a1);
 
 #ifdef __cplusplus
 }

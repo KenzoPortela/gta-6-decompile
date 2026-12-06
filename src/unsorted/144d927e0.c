@@ -5,11 +5,11 @@
 void sub_144d927e0(struct s_144d927e0_0 *a1, uint64_t a2, void *a3, void *a4)
 {
     int32_t v1, v4;
-    void *v2, *v7, *v8, *v11;
+    void *v2, *v7, *v8, *v12;
     int64_t v3;
     uint32_t v5;
-    uint64_t v6, v9;
-    uint8_t v10;
+    uint64_t v6, v9, v10;
+    uint8_t v11;
 
     v1 = a1->f0x17c_32;
     if (v1 < 1) {
@@ -24,14 +24,15 @@ void sub_144d927e0(struct s_144d927e0_0 *a1, uint64_t a2, void *a3, void *a4)
         v6 = v3 << 3;
         v7 = *(ptr_u *)(v2 + v6);
         v8 = *(ptr_u *)(a3 + v6);
-        v9 = 0;
+        v9 = v5 + (uint64_t)v7;
+        v10 = 0;
         do {
-            v10 = *(uint8_t *)(v8 + v9);
-            v11 = v7 + (v9 << 1);
-            *(uint8_t *)v11 = v10;
-            *(uint8_t *)(v11 + 1) = v10;
-            v9 = v9 + 1;
-        } while ((uint64_t)v11 + 2 < v5 + (uint64_t)v7);
+            v11 = *(uint8_t *)(v8 + v10);
+            v12 = v7 + (v10 << 1);
+            *(uint8_t *)v12 = v11;
+            *(uint8_t *)(v12 + 1) = v11;
+            v10 = v10 + 1;
+        } while ((uint64_t)v12 + 2 < v9);
         v4 = a1->f0x17c_32;
     continue_b6:
         v3 = v3 + 1;

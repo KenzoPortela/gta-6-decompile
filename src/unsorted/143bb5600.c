@@ -76,23 +76,22 @@ void sub_143bb5600(struct s_143bb5600_0 *a1, void *a2, uint32_t a3, uint8_t a4)
     sub_143bb56f0(a2, *(uint64_u *)v7, *(uint16_u *)(v7 + 8)); return;
 }
 
-float sub_143bb56f0(void *a1, void *a2, uint16_t a3)
+void sub_143bb56f0(void *a1, void *a2, uint16_t a3)
 {
     uint64_t v1, v4, v5, v6;
     bool v2;
-    uint32_t v3;
-    float v7, v8, v9;
+    float v3, v7, v8, v9;
 
     v1 = a3;
     *(uint32_u *)a1 = 0;
     v2 = a3 == 0;
     if (v2) {
-        v3 = 0;
+        v3 = 0.0f;
     } else {
-        v3 = 0;
+        v3 = 0.0f;
         v4 = 0;
         do {
-            v3 = as_u32(as_f32(v3) + *(float_u *)(a2 + (v4 << 3) + 4));
+            v3 = v3 + *(float_u *)(a2 + (v4 << 3) + 4);
             v4 = v4 + 1;
         } while (v1 != v4);
     }
@@ -100,20 +99,20 @@ float sub_143bb56f0(void *a1, void *a2, uint16_t a3)
     v6 = (uint64_t)(uint32_t)v5 * 0x5cdcfaa7 + (v5 >> 32);
     *(uint64_u *)&g_146df5b88 = v6;
     if (v2) {
-        return as_f32(v3);
+        return;
     }
-    v7 = (float)(int32_t)((uint32_t)v6 & 0x7fff) * 3.051851e-5f * as_f32(v3);
+    v7 = (float)(int32_t)((uint32_t)v6 & 0x7fff) * 3.051851e-5f * v3;
     v8 = 0.0f;
     for (;;) {
         v9 = v8 + *(float_u *)(a2 + 4);
+        v8 = v9;
         if (v9 > v7) break;
         if (v1 == 1) {
-            return v7;
+            return;
         }
-        v8 = v9;
         a2 = a2 + 8;
         v1 = v1 - 1;
     }
     *(uint32_u *)a1 = *(uint32_u *)a2;
-    return v7;
+    return;
 }

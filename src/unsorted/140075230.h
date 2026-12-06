@@ -53,7 +53,7 @@ extern uint8_t g_14840db20[];
 extern uint64_t g_148420808;
 
 uint64_t sub_140075230(uint64_t a1, uint8_t a2);
-uint64_t sub_140075240(struct s_140075240_0 *a1);
+void sub_140075240(struct s_140075240_0 *a1);
 uint64_t sub_140075420(void);
 uint64_t sub_140075440(uint64_t a1, uint8_t a2);
 

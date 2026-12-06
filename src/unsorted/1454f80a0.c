@@ -58,9 +58,9 @@ void sub_1454f80a0(struct s_141117b00_1 *a1, void *a2, uint64_t a3, uint64_t a4)
     v6 = (struct s_1454f80a0_33 *)sub_1453b1570(*(uint64_u *)(*(uint64_u *)local_2130 + 0x141a8), v5);
     while (v6 != NULL) {
         v7 = (struct s_1454f80a0_34 *)v6->f0x8_64;
-        if (((uint32_t)sub_145275f20(v7) & 0x80000004) != 4) goto continue_1454f8275;
+        if (((uint32_t)sub_145275f20(v7) & 0x80000004) != 4) goto continue_b17;
         v8 = (struct s_1454f80a0_35 *)v7->f0x20_64;
-        if (v8->f0x10_8 != 5) goto continue_1454f8275;
+        if (v8->f0x10_8 != 5) goto continue_b17;
         v9 = *(uint64_u *)(v8->f0x0_64 + 88);
         if (v9 != (uint64_t)class_14667b510__vf11) {
             v10 = ((fn_t)v9)(v8);
@@ -88,7 +88,7 @@ void sub_1454f80a0(struct s_141117b00_1 *a1, void *a2, uint64_t a3, uint64_t a4)
                 v17 = v11 + 1;
                 v11 = v17;
             } while (v11 < (uint32_t)v16);
-            if ((v14 >> 52) & 1) goto continue_1454f8275;
+            if ((v14 >> 52) & 1) goto continue_b17;
         }
         v18 = (int32_t)v8->f0xd0_32;
         if ((v18 << 1) + (v18 << 2) <= *(uint32_u *)&g_14a9439a0) {
@@ -97,7 +97,7 @@ void sub_1454f80a0(struct s_141117b00_1 *a1, void *a2, uint64_t a3, uint64_t a4)
             local_2148 = *(uint128_t *)local_2160;
             sub_141117b00(*(uint64_u *)(v6->f0x8_64 + 32), a1, &local_2148, v20, v19);
         }
-    continue_1454f8275:
+    continue_b17:
         v6 = (struct s_1454f80a0_33 *)sub_140740520(v5);
     }
     sub_140740bc0(local_2130);

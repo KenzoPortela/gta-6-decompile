@@ -170,16 +170,16 @@ void sub_142fada80(struct s_142fada80_0 *a1, void *a2, void *a3);
 int8_t sub_142fadaa0(struct s_142fadaa0_0 *a1);
 int8_t sub_142fadb10(struct s_142fadb10_0 *a1, struct s_142fadb10_1 *a2);
 void sub_142fadc30(struct class_1465a8b10 *a1, void *a2, struct s_142fadc30_2 *a3, struct s_142fadc30_3 *a4, uint64_t a5);
-void sub_142fade20(struct s_142fade20_0 *a1);
-void sub_142fadee0(struct s_142fadee0_0 *a1);
+uint64_t sub_142fade20(struct s_142fade20_0 *a1);
+uint64_t sub_142fadee0(struct s_142fadee0_0 *a1);
 void sub_142fadf90(struct s_142fadf90_0 *a1, struct s_140fc3930_1 *a2, void *a3, uint8_t a4, uint8_t a5);
-void sub_142fae010(struct s_142fae010_0 *a1, struct s_1419cdaf0_1 *a2, uint64_t a3);
+void sub_142fae010(struct s_142fae010_0 *a1, struct s_1419cdaf0_1 *a2);
 void sub_142fae020(struct s_142fae020_0 *a1, void *a2, uint8_t a3);
 void sub_142fae290(struct s_142fae290_0 *a1);
 void sub_142fae4b0(struct s_142fae4b0_0 *a1);
 void sub_142fae5a0(struct s_142fae5a0_0 *a1, void *a2);
 void sub_142fae5e0(struct s_142fae5e0_0 *a1);
-void sub_142fae830(struct s_142fae830_0 *a1);
+int32_t sub_142fae830(struct s_142fae830_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -32,10 +32,10 @@ uint64_t sub_1426afe60(struct s_1426afe60_0 *a1, struct s_1426afe60_1 *a2, struc
                     return v2;
                 }
                 v3 = (void *)a1 + 544;
-                if ((uint8_t)VCALL(a3, 23)(a3)   != 0 && a4->f0x14_8 != 1) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 23))(a3)   != 0 && a4->f0x14_8 != 1) {
                     return VCALL(a3, 40)(a3, a2, v3);
                 }
-                if ((uint8_t)VCALL(a3, 40)(a3, a2, v3)   == 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 40))(a3, a2, v3)   == 0) {
                     return 0;
                 }
                 if (a1->f0x710_32 == 0) {

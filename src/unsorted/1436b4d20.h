@@ -4,7 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1436b4e30_1 s_1401af510_1
-#define s_1436b5120_34 s_1408d5e80_76
 #define s_1436b4e30_32 s_140001440_32
 #define s_1436b4e30_33 s_140082570_33
 #define s_1436b4ee0_32 s_140001440_32
@@ -52,6 +51,34 @@ struct s_1436b5120_32 {
     uint8_t f0x960_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1436b5120_32) == 2401, "");
+struct s_1436b5120_34 {
+    uint8_t _pad_0x0[16];
+    uint64_t f0x10_64;
+    uint8_t _pad_0x18[184];
+    uint32_t f0xd0_32;
+    uint8_t _pad_0xd4[140];
+    uint64_t f0x160_64;
+    uint8_t _pad_0x168[280];
+    uint64_t f0x280_64;
+    uint8_t _pad_0x288[216];
+    union { uint32_t f0x360_32; float f0x360_f32; };
+    union { uint32_t f0x364_32; float f0x364_f32; };
+    uint8_t _pad_0x368[40];
+    uint32_t f0x390_32;
+    uint8_t _pad_0x394[20];
+    uint32_t f0x3a8_32;
+    uint8_t _pad_0x3ac[1372];
+    uint32_t f0x908_32;
+    uint8_t _pad_0x90c[8];
+    uint32_t f0x914_32;
+    uint8_t _pad_0x918[4];
+    uint32_t f0x91c_32;
+    uint32_t f0x920_32;
+    uint8_t _pad_0x924[203];
+    uint8_t f0x9ef_8;
+    uint8_t f0x9f0_8;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1436b5120_34) == 2545, "");
 #define s_1436b4e90_32 class_1464de9c0
 #define s_1436b4ee0_0 class_1464de9c0
 

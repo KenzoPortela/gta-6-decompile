@@ -23,7 +23,7 @@ void sub_140554960(void *a1, struct s_140554960_1 *a2)
     } else {
         v2 = (struct s_1452ff370_0 *)v1->f0x18_64;
     }
-    if ((uint8_t)VCALL(a2, 81)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 81))(a2)   == 0) {
         v3 = rcpps(u128(0x4200000042000000, 0x4200000042000000));
         v4 = v_fround_rtz32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v3), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v3, v3), 0));
         v5 = v_truncsats32to16x4(v_ftosi_rtz32x4(v4));

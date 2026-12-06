@@ -44,7 +44,7 @@ struct class_14662d490;
 struct s_1400016d0_33;
 
 void sub_141905ba0(void *a1, struct s_141905ba0_1 *a2);
-void sub_141905d30(struct class_14662d490 *a1);
+uint64_t sub_141905d30(struct class_14662d490 *a1);
 
 #ifdef __cplusplus
 }

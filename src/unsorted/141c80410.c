@@ -61,7 +61,7 @@ uint64_t sub_141c80410(struct s_141c80410_0 *a1, int32_t a2, uint32_t a3)
     for (;;) {
         v6 = (uint64_t)a1 + v5 + 232;
         v7 = *(ptr_u *)v6;
-        if ((uint8_t)VCALL(v7, 17)(v7)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 17))(v7)   != 0) {
             v8 = *(ptr_u *)v6;
             VCALL(v8, 16)(v8);
         }

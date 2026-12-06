@@ -76,7 +76,7 @@ int32_t sub_1458925a0(struct s_1458925a0_0 *a1, struct s_1458925a0_1 *a2, struct
     *(uint8_t *)(v14 + 77) = v16;
     *(uint8_t *)(v14 + 78) = 0;
     *(uint8_t *)(v14 + 79) = v17;
-    sub_144d9dab0(v9);
+    sub_144d9dab0(v9, v16);
     v18 = (void *)a10;
     *(v256_u *)local_108 = v256(0, 0, 0, 0);
     v19 = (void *)a9;

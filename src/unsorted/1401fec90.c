@@ -23,9 +23,9 @@ uint128_t sub_1401fed40(uint128_t a1, uint128_t a2)
     return v_select32x4((uint128_t)(uint32_t)-(int32_t)!(0.0f <= as_f32((uint32_t)a1)), a2, a1);
 }
 
-float sub_1401fed50(void *a1, void *a2, float a3, float a4, uint32_t a5, uint32_t a6)
+void sub_1401fed50(void *a1, void *a2, float a3, float a4, uint32_t a5, uint32_t a6)
 {
-    int32_t v1, v2, v3;
+    uint32_t v1, v2;
     uint32_t local_28;
     uint32_t local_24;
 
@@ -35,9 +35,8 @@ float sub_1401fed50(void *a1, void *a2, float a3, float a4, uint32_t a5, uint32_
     local_28 = as_u32(a3);
     sub_1401fedb0(&local_28, &local_24, v1, v2);
     *(uint32_u *)a1 = local_28;
-    v3 = local_24;
-    *(uint32_u *)a2 = v3;
-    return as_f32(v3);
+    *(uint32_u *)a2 = local_24;
+    return;
 }
 
 void sub_1401fedb0(void *a1, void *a2, uint128_t a3, float a4)

@@ -11,7 +11,7 @@
 #include "unsorted/14384aa10.h"
 #include "unsorted/1451edd10.h"
 
-float sub_141267170(struct s_1413060a0_1 *a1, struct s_141267200_0 *a2, int32_t a3, struct s_141267170_3 *a4, uint8_t a5)
+void sub_141267170(struct s_1413060a0_1 *a1, struct s_141267200_0 *a2, int32_t a3, struct s_141267170_3 *a4, uint8_t a5)
 {
     uint64_t v1;
     float v2, v3;
@@ -34,7 +34,7 @@ float sub_141267170(struct s_1413060a0_1 *a1, struct s_141267200_0 *a2, int32_t 
     }
     a4->f0x0_f32 = v2;
     a4->f0x4_f32 = v3;
-    return v3;
+    return;
 }
 
 void sub_141267200(struct s_141267200_0 *a1, struct s_1413060a0_1 *a2, int32_t a3, uint32_t a4, uint64_t a5)

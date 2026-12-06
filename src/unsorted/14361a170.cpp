@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14361a170.h"
-#include "unsorted/1407b2b00.h"
+#include "unsorted/140521ee0.h"
 #include "unsorted/144dc06e0.h"
 
 void *class_14647a890::vf15(void *a2, void *a3)
@@ -12,14 +12,14 @@ void *class_14647a890::vf15(void *a2, void *a3)
     uint128_t local_38;
 
     v1 = (void *)this->f0x20_64;
-    local_48 = *(uint128_t *)(((char *)(v1)) + 112);
+    local_48 = *(uint128_t *)(v1 + 112);
     sub_144dc3790(&local_48, &local_38);
-    v2 = v_shuffle32x4(v_fsub32x4(*(uint128_t *)(((char *)(a3)) + 48), local_38), 0, 0, 1, 6, 3);
+    v2 = v_shuffle32x4(v_fsub32x4(*(uint128_t *)(a3 + 48), local_38), 0, 0, 1, 6, 3);
     v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
     v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
     v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
     if (0.01f > as_f32((uint32_t)v5)) {
-        v6 = *(uint128_t *)(((char *)(v1)) + 80);
+        v6 = *(uint128_t *)(v1 + 80);
         v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
         v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
         v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));

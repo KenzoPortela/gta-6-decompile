@@ -46,9 +46,9 @@ void sub_144da86e0(uint32_t a1, void *a2)
         if ((uint32_t)v6 != v4) {
             for (;;) {
                 v8 = *(ptr_u *)(v5 + ((uint64_t)(uint32_t)v6 << 4) + 8);
-                if ((uint8_t)VCALL(v8, 1)(v8, 0x718e0673)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 1))(v8, 0x718e0673)   != 0) {
                     sub_140006600(v8);
-                } else if ((uint8_t)VCALL(v8, 1)(v8, 0xf881325)   != 0) {
+                } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 1))(v8, 0xf881325)   != 0) {
                     sub_140006630(v8);
                 }
                 for (;;) {

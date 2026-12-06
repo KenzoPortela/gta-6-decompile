@@ -24,7 +24,7 @@ int32_t sub_143c214b0(uint32_t a1, void *a2)
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v2, 0)(v2, 0x5b7e886d)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0x5b7e886d)   == 0) {
         return 0;
     }
     v3 = sub_143c1c5d0(*(uint64_u *)a2, 0);

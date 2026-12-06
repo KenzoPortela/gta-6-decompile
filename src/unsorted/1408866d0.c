@@ -8,7 +8,7 @@ void *sub_1408866d0(void *a1)
     struct s_1408866d0_32 *v1;
 
     v1 = (struct s_1408866d0_32 *)VCALL(a1, 61)(a1);
-    if (__builtin_expect(!!(v1 == NULL || v1->f0x30_8 != 3), 0)) {
+    if (v1 == NULL || v1->f0x30_8 != 3) {
         v1 = NULL;
     }
     return (void *)v1;

@@ -8,14 +8,15 @@
 void sub_1431c7fd0(struct s_1431c7fd0_0 *a1, struct s_1431c7fd0_1 *a2)
 {
     float v1;
-    uint32_t v2, v3;
+    uint32_t v2, v3, v4;
 
     v1 = a2->f0x0_f32;
     v2 = a2->f0x4_32;
     v3 = a2->f0x8_32;
+    v4 = v2 - 1;
     if (v2 != 2) {
         a1->f0x0_f32 = v1;
-        a1->f0x8_32 = v2 - 1;
+        a1->f0x8_32 = v4;
         a1->f0xc_32 = v3;
         if (v2 == 1) {
             sub_1409c7a60(a1, v1);

@@ -20,18 +20,18 @@ void sub_141116690(struct s_141116690_0 *a1)
 void sub_1411166d0(uint32_t a1, struct s_1411166d0_1 *a2)
 {
     struct s_1403d5620_0 *v1;
-    struct s_1411166d0_1 *v2;
+    void *v2;
     uint16_t v3;
 
     if (a1 != 0) {
         v1 = *(ptr_u *)&g_14ab83d78;
-        v2 = a2;
+        v2 = (void *)a2 + (uint64_t)a1 * 12;
         do {
-            v3 = (uint16_t)sub_1403d5620(v1, v2->f0x0_32, 1);
-            v2->f0x8_16 = v3;
+            v3 = (uint16_t)sub_1403d5620(v1, a2->f0x0_32, 1);
+            a2->f0x8_16 = v3;
             if (v3 == 0) break;
-            v2 = (void *)v2 + 12;
-        } while ((uint64_t)v2 != (uint64_t)a2 + (uint64_t)a1 * 12);
+            a2 = (void *)a2 + 12;
+        } while (a2 != v2);
     }
     return;
 }

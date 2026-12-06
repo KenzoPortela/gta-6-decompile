@@ -4,28 +4,37 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1402a2c90_32 s_14000b5b0_32
-#define s_1402a3040_32 s_14003bf10_33
-#define s_1402a3450_0 s_1402a3040_33
-#define s_1402a3450_32 s_1402a3040_33
-#define s_1402a3040_34 s_14003bf10_33
+#define s_1402a3040_16 s_14003bf10_33
+#define s_1402a3040_33 s_1402a3040_32
+#define s_1402a3450_0 s_1402a3040_32
+#define s_1402a3450_16 s_1402a3040_32
 
-struct s_1402a3040_33 {
+struct s_1402a3040_32 {
     uint32_t f0x0_32;
     uint16_t f0x4_16;
-    uint8_t _pad_0x6[194];
+    uint8_t _pad_0x6[6];
+    uint32_t f0xc_32;
+    uint32_t f0x10_32;
+    uint8_t _pad_0x14[180];
     uint64_t f0xc8_64;
     uint64_t f0xd0_64;
     uint32_t f0xd8_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1402a3040_33) == 220, "");
+_Static_assert(sizeof(struct s_1402a3040_32) == 220, "");
+struct s_1402a3450_32 {
+    uint8_t _pad_0x0[208];
+    uint64_t f0xd0_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1402a3450_32) == 216, "");
 struct s_1402a3450_33 {
     uint8_t _pad_0x0[200];
     uint64_t f0xc8_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1402a3450_33) == 208, "");
+#define s_1402a3040_34 class_146628a10
 #define s_1402a3040_35 class_146628a10
 
-struct s_1402a3040_33;
+struct s_1402a3040_32;
 
 extern uint32_t g_146c133d8;
 extern uint64_t g_149276e58;

@@ -60,7 +60,7 @@ int8_t sub_143e9fb80(uint32_t a1, uint32_t a2, void *a3, uint8_t a4)
         do {
             v6 = *(ptr_u *)(*(uint64_u *)(v2->f0x110_64 + (v5 << 3)) + 48);
             if (v6 == NULL) goto continue_b14;
-            if ((uint8_t)VCALL(v6, 1)(v6, 0xe58db361)   == 0) goto continue_b14;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 1))(v6, 0xe58db361)   == 0) goto continue_b14;
             v7 = (struct s_143e9fb80_38 *)sub_142569190(v1, v6->f0x20_32);
             if (v7 == NULL) goto continue_b14;
             v8 = (struct s_143e9fb80_39 *)sub_14536abf0(v7->f0x9c_32);
@@ -81,7 +81,7 @@ int8_t sub_143e9fb80(uint32_t a1, uint32_t a2, void *a3, uint8_t a4)
     for (;;) {
         v13 = *(ptr_u *)(*(uint64_u *)(v2->f0x110_64 + (v12 << 3)) + 48);
         if (v13 == NULL) goto continue_b19;
-        if ((uint8_t)VCALL(v13, 1)(v13, 0xe58db361)   == 0) goto continue_b19;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 1))(v13, 0xe58db361)   == 0) goto continue_b19;
         v7 = (struct s_143e9fb80_38 *)sub_142569190(v1, v13->f0x20_32);
         if (v7 != NULL) {
             v9 = v7;

@@ -25,7 +25,7 @@ void sub_1404ab6d0(struct s_1404ab6d0_0 *a1, struct s_1404ab6d0_1 *a2, void *a3)
     v7 = (v6 >> 16) ^ v6;
     v8 = v7 >> 7;
     v9 = (uint8_t)v7 & 0x7f;
-    if (__builtin_expect(!!(((uint8_t)v3 & 1) != 0), 0)) {
+    if (((uint8_t)v3 & 1) != 0) {
         for (;;) {
             v10 = v8 & v4;
             v11 = v1 + (uint64_t)v10 * 80;
@@ -76,18 +76,18 @@ void sub_1404ab6d0(struct s_1404ab6d0_0 *a1, struct s_1404ab6d0_1 *a2, void *a3)
         for (;;) {
             v27 = v8 & v4;
             v28 = *(uint128_t *)(v1 + (uint64_t)v27 * 80);
+            v8 = v27 + 1;
             v29 = movemask8x16(v_select8x16(v28, v_neg8x16(v28), v28) & v_ne8x16(v28, 0));
-            if (__builtin_expect(!!(v29 != 0), 1)) {
+            if (v29 != 0) {
                 v24 = v27;
                 v25 = v29;
                 v26 = v27;
                 break;
             }
-            v8 = v27 + 1;
         }
     }
     v30 = a1->f0x4_32;
-    if (__builtin_expect(!!(v30 == v2 * 1392 / 100), 0)) {
+    if (v30 == v2 * 1392 / 100) {
         __trap("bp");
     }
     v31 = ctz32(v25);
@@ -95,7 +95,7 @@ void sub_1404ab6d0(struct s_1404ab6d0_0 *a1, struct s_1404ab6d0_1 *a2, void *a3)
     v33 = (v26 << 4) | v31;
     *(uint8_t *)(v1 + v24 * 80 + v31) = v9;
     a1->f0x4_32 = v30 + 1;
-    if (__builtin_expect(!!(v33 == v32), 1)) {
+    if (v33 == v32) {
         v34 = v32;
     } else {
         v35 = v33;

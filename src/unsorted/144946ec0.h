@@ -19,7 +19,7 @@ struct class_1466a2290;
 
 extern const uint8_t g_1466a2290[];
 
-void sub_144946ec0(void);
+struct class_1466a2290 *sub_144946ec0(void);
 void sub_144946ef0(uint64_t a1, struct class_1466a2290 *a2);
 
 #ifdef __cplusplus

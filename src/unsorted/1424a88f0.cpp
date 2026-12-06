@@ -5,6 +5,6 @@
 
 uint128_t class_1461efd60::vf2()
 {
-    *(uint128_t *)(((char *)((void *)this)) + 16) = 0;
+    *(uint128_t *)((void *)this + 16) = 0;
     return 0;
 }

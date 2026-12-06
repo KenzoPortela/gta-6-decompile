@@ -4,6 +4,8 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
+struct class_14659e650;
+
 extern uint8_t g_146a07b6d[];
 extern uint64_t g_146a07cbf;
 extern uint64_t g_146a07f45;
@@ -29,7 +31,7 @@ uint64_t sub_1458d3f90(void);
 uint64_t sub_1458d3fa0(void);
 uint64_t sub_1458d3ff0(void);
 uint64_t sub_1458d4050(void);
-uint64_t sub_1458d4060(void);
+struct class_14659e650 *sub_1458d4060(void);
 uint64_t sub_1458d4080(void);
 
 #ifdef __cplusplus

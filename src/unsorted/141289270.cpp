@@ -17,18 +17,18 @@ int32_t class_146706a60::vf15()
     uint8_t v5;
     uint64_t local_28;
 
-    v1 = ((char *)((void *)this)) + 80;
-    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v1)), 2) == 0) {
+    v1 = (void *)this + 80;
+    if ((uint8_t)sub_14503fa60(v1, 2) == 0) {
         return 5;
     }
-    sub_145100600(((struct s_1403805c0_0 *)(v1)), &local_28);
+    sub_145100600(v1, &local_28);
     v2 = (struct s_141289270_32 *)local_28;
     if (v2 == NULL) {
         v3 = 5;
     } else {
-        v4 = (uint32_t)sub_14023f610(v2, ((struct s_140069d60_32 *)(this)), 0);
+        v4 = (uint32_t)sub_14023f610(v2, this, 0);
         if (v4 == 0) {
-            sub_141289310(((struct s_140001440_32 *)(sub_144eae890(v2->f0x110_32))), ((char *)((void *)this)) + 152);
+            sub_141289310(sub_144eae890(v2->f0x110_32), (void *)this + 152);
             v5 = this->f0x98_8;
             if (v5 > 3) {
                 v3 = 0;

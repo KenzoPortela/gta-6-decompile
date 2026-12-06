@@ -166,7 +166,7 @@ struct s_1440cc250_0;
 extern const uint8_t g_1465a4250[];
 
 int8_t sub_1440cbf60(struct s_1440cbf60_0 *a1);
-void sub_1440cbf70(struct s_1440cbf70_0 *a1, uint8_t a2);
+uint64_t sub_1440cbf70(struct s_1440cbf70_0 *a1, uint8_t a2);
 void sub_1440cc050(void *a1);
 void sub_1440cc0e0(struct s_1440cc0e0_0 *a1);
 int8_t sub_1440cc100(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4);

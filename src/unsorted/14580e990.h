@@ -70,7 +70,7 @@ void sub_14580f050(struct s_14580f050_0 *a1);
 struct class_1465ce7d0 *sub_14580f200(struct class_1465ce7d0 *a1, uint32_t a2);
 void sub_14580f260(struct s_14580f260_0 *a1);
 void sub_14580f360(struct s_14580f360_0 *a1);
-void sub_14580f3d0(struct s_14580f3d0_0 *a1);
+uint64_t sub_14580f3d0(struct s_14580f3d0_0 *a1);
 
 #ifdef __cplusplus
 }

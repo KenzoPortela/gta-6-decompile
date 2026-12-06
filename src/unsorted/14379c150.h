@@ -21,14 +21,16 @@ _Static_assert(sizeof(struct class_14650b290_vtbl) == 96, "");
     uint8_t _pad_0x19[7];
 struct class_14650b290 { union { struct class_14650b290_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14650b290 
 #ifdef __cplusplus
-int8_t vf11(struct s_140086830_43 *a2); void vf10();
+int8_t vf10(); int8_t vf11(struct s_140086830_43 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14650b290) == 32, "");
 
+struct class_14650b290;
+
 extern const uint8_t g_14650b290[];
 
-void sub_14379c150(void);
+struct class_14650b290 *sub_14379c150(void);
 
 #ifdef __cplusplus
 }

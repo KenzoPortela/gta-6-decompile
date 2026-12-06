@@ -7,7 +7,7 @@
 
 void sub_145579520(struct s_145579520_0 *a1, uint64_t a2, struct s_145579520_2 *a3)
 {
-    uint32_t v1, v3, v4, v6, v9, v10;
+    uint32_t v1, v3, v4, v6, v9, v10, v12;
     uint64_t v2, v7, v11;
     void *v5, *v8;
 
@@ -40,11 +40,12 @@ void sub_145579520(struct s_145579520_0 *a1, uint64_t a2, struct s_145579520_2 *
             a3->f0x0_32 = v9;
             v7 = a3->f0x4_32;
         }
+        v12 = v3 + 1;
         a3->f0x4_32 = v7 + 1;
         *(ptr_u *)(v8 + ((uint64_t)(uint32_t)v7 << 3)) = v5;
         if (v3 == -2) break;
         v4 = a1->f0x34_32;
-        v3 = v3 + 1;
+        v3 = v12;
     continue_b3:
         v2 = v2 + 1;
     } while (v2 < v4);

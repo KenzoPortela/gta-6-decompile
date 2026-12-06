@@ -34,8 +34,10 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145c3ecd0.h"
 
-void sub_145c3ea60(void)
+int32_t sub_145c3ea60(void)
 {
+    uint64_t v1;
+
     *(uint64_u *)&g_14908f868 = 40;
     atexit(sub_1438a73b0);
     *(uint64_u *)&g_14908fc40 = 127;
@@ -74,7 +76,7 @@ void sub_145c3ea60(void)
     ((struct class_14651b5a0 *)((struct class_14651b5a0 *)&g_14908fda0))->ctor();
     atexit(sub_1438a74f0);
     ((struct class_14651b9e0 *)((struct class_14651b9e0 *)&g_14908fdc0))->ctor();
-    atexit(sub_1438a7500);
+    v1 = atexit(sub_1438a7500);
     *(uint128_u *)&g_14908fdd8 = 0;
     *(uint128_u *)&g_14908fdf0 = 0;
     *(uint128_u *)&g_14908fe08 = 0;
@@ -92,5 +94,5 @@ void sub_145c3ea60(void)
     *(uint128_u *)&g_14908ff28 = 0;
     *(uint128_u *)&g_14908ff40 = 0;
     *(uint32_u *)&g_14908ff58 = 1;
-    return;
+    return v1;
 }

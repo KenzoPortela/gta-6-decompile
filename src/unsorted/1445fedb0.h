@@ -13,7 +13,7 @@ struct class_146647f20;
 extern const uint8_t g_146647f20[];
 extern uint64_t g_146d6df30;
 
-void sub_1445fedb0(void);
+struct class_146647f20 *sub_1445fedb0(void);
 void sub_1445fede0(uint64_t a1, struct class_146647f20 *a2);
 struct class_14659e650 *class_146647f20__vf3(void);
 

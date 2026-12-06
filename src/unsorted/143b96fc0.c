@@ -8,7 +8,7 @@
 #include "unsorted/145311e80.h"
 #include "unsorted/145da49f0.h"
 
-void sub_143b96fc0(struct s_145da49f0_0 *a1, void *a2, struct s_143b96fc0_2 *a3)
+int32_t sub_143b96fc0(struct s_145da49f0_0 *a1, void *a2, struct s_143b96fc0_2 *a3)
 {
     uint32_t v1, v2, v5, v6;
     uint64_t v3;
@@ -17,30 +17,30 @@ void sub_143b96fc0(struct s_145da49f0_0 *a1, void *a2, struct s_143b96fc0_2 *a3)
     uint32_t local_24;
 
     if (a3 == NULL) {
-        sub_145da49f0(a1, a2, a3); return;
+        return sub_145da49f0(a1, a2, a3);
     }
     if (a3->f0x30_8 != 3) {
-        sub_145da49f0(a1, a2, a3); return;
+        return sub_145da49f0(a1, a2, a3);
     }
     sub_1401331f0(&local_24, a3);
     v1 = local_24;
     if (v1 == 0) {
-        sub_145da49f0(a1, a2, a3); return;
+        return sub_145da49f0(a1, a2, a3);
     }
     if ((uint8_t)sub_145311e80(VCALL(a2, 5)(a2)) == 0) {
-        sub_145da49f0(a1, a2, a3); return;
+        return sub_145da49f0(a1, a2, a3);
     }
     if ((*(uint8_t *)(VCALL(a2, 5)(a2)   + 16) & 0x7f) != 0) {
-        sub_145da49f0(a1, a2, a3); return;
+        return sub_145da49f0(a1, a2, a3);
     }
     v2 = *(uint32_u *)(VCALL(a2, 5)(a2)   + 40);
     v3 = (uint64_t)v2 & 0x1ffff;
     if (v3 == 0x1ffff) {
-        sub_145da49f0(a1, a2, a3); return;
+        return sub_145da49f0(a1, a2, a3);
     }
     v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
     if (v4 == NULL) {
-        sub_145da49f0(a1, a2, a3); return;
+        return sub_145da49f0(a1, a2, a3);
     }
     v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
     if (((v5 >> 17) & 0x3ff) == v2 >> 22) {
@@ -53,5 +53,5 @@ void sub_143b96fc0(struct s_145da49f0_0 *a1, void *a2, struct s_143b96fc0_2 *a3)
             }
         }
     }
-    sub_145da49f0(a1, a2, a3); return;
+    return sub_145da49f0(a1, a2, a3);
 }

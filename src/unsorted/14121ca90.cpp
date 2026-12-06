@@ -7,11 +7,11 @@
 #include "unsorted/1406602a0.h"
 #include "unsorted/14081c020.h"
 
-void class_1466731a0::vf2()
+uint64_t class_1466731a0::vf2()
 {
     this->f0x30_32 = *(uint32_u *)&g_14abbef40;
     this->f0x3d_8 = 0;
-    sub_14121cab0(this); return;
+    return sub_14121cab0(this);
 }
 
 uint64_t sub_14121cab0(struct class_1466731a0 *a1)

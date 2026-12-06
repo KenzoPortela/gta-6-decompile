@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140435400_32 s_140003ab0_36
+#define s_140435400_32 s_140001140_32
 
 #define FD_SLOTS_class_1465b8610 \
     fn_t vf0_deleting_dtor; \
@@ -59,7 +59,7 @@ _Static_assert(sizeof(struct class_1465b8610_vtbl) == 160, "");
     };
 struct class_1465b8610 { union { struct class_1465b8610_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465b8610 
 #ifdef __cplusplus
-struct class_1465b8610 * ctor(); struct class_1465b8610 * deleting_dtor(uint32_t a2); void dtor(); void sub_140d9b250(void *a2, uint16_t a3); void sub_140d9b290(void *a2); void sub_1441f7350(); void sub_1441f7420(); void vf1(); void vf2(struct s_140003fc0_0 *a2, struct s_140003fc0_0 *a3); void vf3();
+struct class_1465b8610 * ctor(); struct class_1465b8610 * deleting_dtor(uint32_t a2); uint64_t sub_140d9b290(void *a2); uint64_t sub_1441f7420(); void dtor(); void sub_140d9b250(void *a2, uint16_t a3); void sub_1441f7350(); void vf1(); void vf2(struct s_140003fc0_0 *a2, struct s_140003fc0_0 *a3); void vf3();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465b8610) == 280, "");

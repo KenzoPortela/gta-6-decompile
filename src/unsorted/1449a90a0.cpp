@@ -9,5 +9,5 @@ uint64_t class_1466bf460::vf135()
     uint64_t rdx;
 
     this->f0x2d6_8 = this->f0x2d6_8 | 0x40;
-    return sub_141a57910(((struct class_1466c1a00 *)(this)), rdx);
+    return sub_141a57910(this, rdx);
 }

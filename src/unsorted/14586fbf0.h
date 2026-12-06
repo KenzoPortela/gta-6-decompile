@@ -48,9 +48,9 @@ void sub_14586fbf0(struct s_14586fbf0_0 *a1, struct s_14586fbf0_1 *a2);
 void sub_14586fd30(struct s_14586fd30_0 *a1, uint32_t a2);
 void sub_14586fd90(struct s_14586fd90_0 *a1, uint32_t a2);
 void sub_14586fdf0(struct s_14586fdf0_0 *a1, uint32_t a2);
-int32_t sub_14586ff80(struct s_14586ff80_0 *a1, struct s_14586ff80_1 *a2);
-int32_t sub_145870020(struct s_145870020_0 *a1, struct s_145870020_1 *a2);
-int32_t sub_1458700c0(struct s_1458700c0_0 *a1, struct s_1458700c0_1 *a2);
+void sub_14586ff80(struct s_14586ff80_0 *a1, struct s_14586ff80_1 *a2);
+void sub_145870020(struct s_145870020_0 *a1, struct s_145870020_1 *a2);
+void sub_1458700c0(struct s_1458700c0_0 *a1, struct s_1458700c0_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -10,7 +10,7 @@
 
 void sub_1423d1c50(struct class_14655ce30 *a1, struct s_1423d1c50_1 *a2, uint32_t a3, uint64_t a4, uint64_t a5)
 {
-    uint64_t v1, v3, v10, v11;
+    uint64_t v1, v3, v10, v11, v12;
     int32_t v2;
     int64_t v4;
     uint32_t v5, v7, v8;
@@ -34,13 +34,14 @@ void sub_1423d1c50(struct class_14655ce30 *a1, struct s_1423d1c50_1 *a2, uint32_
         v8 = v7;
     } else {
         v9 = (void *)a2->f0x148_64;
-        v10 = 0;
+        v10 = (uint64_t)v6 * 368;
+        v11 = 0;
         v8 = v7;
         do {
-            v11 = v10 + 368;
-            v8 = v8 + *(uint16_u *)(v9 + v10 + 152);
-            v10 = v11;
-        } while ((uint64_t)v6 * 368 != v10);
+            v12 = v11 + 368;
+            v8 = v8 + *(uint16_u *)(v9 + v11 + 152);
+            v11 = v12;
+        } while (v10 != v11);
     }
     sub_141f6edb0(a1->f0x8_64, (void *)a2 + 344, v3, v4, v7, a4, v1, v8);
     return;

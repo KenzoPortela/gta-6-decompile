@@ -94,7 +94,7 @@ int32_t sub_141b532d0(struct s_141b532d0_0 *a1, struct s_141b532d0_1 *a2, struct
         v12 = (struct s_141b532d0_38 *)sub_14182ceb0(a1->f0x28_64, a1->f0x80_64);
         if (v12 == NULL) {
             v13 = 0;
-        } else if ((uint8_t)VCALL(v12, 0)(v12, 0x4dd307d3)   == 0) {
+        } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v12, 0))(v12, 0x4dd307d3)   == 0) {
             v13 = 0;
         } else {
             v11 = (struct s_141b532d0_37 *)v12->f0x78_64;

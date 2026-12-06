@@ -4,9 +4,9 @@
 #include "unsorted/140007b80.h"
 #include "unsorted/14001cc30.h"
 
-void class_1465e6290::vf2(struct s_140007b80_0 *a2)
+uint64_t class_1465e6290::vf2(struct s_140007b80_0 *a2)
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9;
+    uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10;
 
     v1 = this->f0x30_64;
     v2 = a2->f0x0_64;
@@ -20,18 +20,18 @@ void class_1465e6290::vf2(struct s_140007b80_0 *a2)
     v5 = a2->f0x0_64;
     v6 = a2->f0x8_64;
     if (v5 == 0) {
-        ((fn_t)v6)(6, v4);
+        v7 = ((fn_t)v6)(6, v4);
     } else {
-        ((fn_t)v6)(v5, 6, v4);
+        v7 = ((fn_t)v6)(v5, 6, v4);
     }
     if (this->f0x48_8 != 2) {
-        return;
+        return v7;
     }
-    v7 = this->f0x40_64;
-    v8 = a2->f0x0_64;
-    v9 = a2->f0x8_64;
-    if (v8 == 0) {
-        ((fn_t)v9)(7, v7); return;
+    v8 = this->f0x40_64;
+    v9 = a2->f0x0_64;
+    v10 = a2->f0x8_64;
+    if (v9 == 0) {
+        return ((fn_t)v10)(7, v8);
     }
-    ((fn_t)v9)(v8, 7, v7); return;
+    return ((fn_t)v10)(v9, 7, v8);
 }

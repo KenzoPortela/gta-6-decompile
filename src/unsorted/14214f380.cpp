@@ -7,16 +7,18 @@
 
 void class_1467236a0::sub_14214f380()
 {
-    uint32_t v1, v2;
+    void *v1;
+    uint32_t v2, v3;
 
     if (this->f0x660_32 != 0) {
-        v1 = 0;
+        v1 = (void *)this + 1152;
+        v2 = 0;
         do {
-            sub_1453589d0(((char *)((void *)this)) + 1152 + ((int64_t)(int32_t)v1 << 3));
-            sub_145358a00(((struct s_1400716e0_0 *)(this->f0x420_64)), (uint64_t)*(uint32_u *)(((char *)((void *)this)) + ((int64_t)(int32_t)(v1 + 9) << 2) + 1484) | 0x2deefadd00000000, 2);
-            v2 = v1 + 1;
-            v1 = v2;
-        } while (v1 < this->f0x660_32);
+            sub_1453589d0(v1 + ((int64_t)(int32_t)v2 << 3));
+            sub_145358a00(this->f0x420_64, (uint64_t)*(uint32_u *)((void *)this + ((int64_t)(int32_t)(v2 + 9) << 2) + 1484) | 0x2deefadd00000000, 2);
+            v3 = v2 + 1;
+            v2 = v3;
+        } while (v2 < this->f0x660_32);
     }
-    sub_1453589d0(((char *)((void *)this)) + 1192); return;
+    sub_1453589d0((void *)this + 1192); return;
 }

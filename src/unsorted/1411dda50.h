@@ -23,12 +23,12 @@ extern "C" {
 #define s_1411de290_32 s_140049ac0_32
 #define s_1411de290_33 s_14004a9e0_33
 #define s_1411de290_34 s_140050480_35
-#define s_1411de290_35 s_140003ab0_36
+#define s_1411de290_35 s_140001140_32
 #define s_1411de290_38 s_1400065c0_32
 #define s_1411de570_32 s_140007210_32
 #define s_1411de570_33 s_140001440_32
 #define s_1411de570_34 s_140007210_32
-#define s_1411de620_34 s_1400044d0_32
+#define s_1411de620_34 s_1400044d0_16
 #define s_1411deb20_32 s_140001440_32
 #define s_1411dede0_32 s_140ed2b00_36
 #define s_1411dede0_33 s_140ed2b00_36
@@ -180,16 +180,16 @@ extern uint8_t g_14a95838c[];
 
 void sub_1411dda50(struct s_1411dda50_0 *a1, float a2, void *a3, void *a4, uint64_t a5);
 int32_t sub_1411de0c0(struct s_1411de0c0_0 *a1);
-int32_t sub_1411de140(struct s_1411de140_0 *a1, uint64_t a2);
+void sub_1411de140(struct s_1411de140_0 *a1, uint64_t a2);
 void sub_1411de290(struct s_1411de290_0 *a1, uint32_t a2, uint128_t a3);
 void sub_1411de4c0(struct s_1411de4c0_0 *a1);
 void sub_1411de4f0(struct s_1411de4f0_0 *a1);
 void sub_1411de570(struct s_1411de570_0 *a1, float a2, void *a3);
-uint128_t sub_1411de620(struct s_1411de620_0 *a1, void *a2, void *a3, uint128_t a4, uint8_t a5, uint32_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint32_t a11);
+void sub_1411de620(struct s_1411de620_0 *a1, void *a2, void *a3, uint128_t a4, uint8_t a5, uint32_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint32_t a11);
 uint128_t sub_1411de9a0(struct s_1411de9a0_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5, uint64_t a6, uint64_t a7, uint8_t a8, uint32_t a9);
 int8_t sub_1411deb20(struct s_1411deb20_0 *a1);
 float sub_1411debd0(uint64_t a1, uint32_t a2, uint128_t a3, void *a4, uint32_t a5, uint64_t a6, uint32_t a7);
-uint64_t sub_1411dede0(struct s_1411dede0_0 *a1, void *a2);
+void sub_1411dede0(struct s_1411dede0_0 *a1, void *a2);
 uint128_t sub_1411df140(uint64_t a1, uint32_t a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6, uint8_t a7);
 float sub_1411df550(struct s_1411df550_0 *a1);
 float sub_1411dfa90(struct s_1411dfa90_0 *a1, void *a2);

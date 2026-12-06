@@ -7,8 +7,8 @@
 
 void sub_1454dbda0(struct s_1454dbda0_0 *a1, struct s_1454dbda0_1 *a2, struct s_1454dbda0_2 *a3)
 {
-    uint32_t v1, v3, v4, v5, v6, v7, v14, v15, v16, v17, v18, v19, v22;
-    uint8_t v2, v8, v9, v10, v20, v21;
+    uint32_t v1, v3, v4, v5, v6, v7, v15, v16, v17, v18, v19, v20, v23;
+    uint8_t v2, v8, v9, v10, v14, v21, v22;
     uint16_t v11, v12;
     uint64_t v13;
 
@@ -52,6 +52,7 @@ void sub_1454dbda0(struct s_1454dbda0_0 *a1, struct s_1454dbda0_1 *a2, struct s_
         v13 = v9 == 3 ? (uint32_t)a1->f0x3c_16 : 1;
         goto L_b7;
     }
+    v14 = v8 & 0xfe;
     if (v9 != 3) {
         v12 = a1->f0x3c_16;
     } else {
@@ -59,46 +60,46 @@ void sub_1454dbda0(struct s_1454dbda0_0 *a1, struct s_1454dbda0_1 *a2, struct s_
         v10 = 3;
     }
     v11 = 1;
-    if ((v8 & 0xfe) == 8) {
+    if (v14 == 8) {
     L_b22:
         v11 = 6;
     }
 L_b6:
     v13 = v12 / v11;
 L_b7:
-    v14 = a3->f0xc_32;
-    if (v14 >= (uint32_t)v13) {
-        v15 = v13 - 1;
-        a3->f0xc_32 = v15;
-        v16 = v15;
+    v15 = a3->f0xc_32;
+    if (v15 >= (uint32_t)v13) {
+        v16 = v13 - 1;
+        a3->f0xc_32 = v16;
+        v17 = v16;
     } else {
-        v16 = v14;
+        v17 = v15;
     }
-    v17 = a3->f0x10_32;
-    v18 = (uint32_t)v13 - v16;
-    if (v17 <= v18) {
-        v19 = v17;
+    v18 = a3->f0x10_32;
+    v19 = (uint32_t)v13 - v17;
+    if (v18 <= v19) {
+        v20 = v18;
     } else {
-        a3->f0x10_32 = v18;
-        v19 = v18;
+        a3->f0x10_32 = v19;
+        v20 = v19;
     }
     if (a3->f0x1a_8 == 0) {
         a3->f0x1a_8 = a1->f0x3f_8;
     }
-    if ((v16 | v4) == 0 && v7 == v2 && v19 == (uint32_t)v13) {
-        v20 = a3->f0x18_8;
-        if (v20 == 1) {
-            v21 = a1->f0x3f_8;
-            if (v21 == 20 || v21 == 118) goto L_1454dbeae;
-        } else if (v20 == 2) goto L_1454dbeae;
+    if ((v17 | v4) == 0 && v7 == v2 && v20 == (uint32_t)v13) {
+        v21 = a3->f0x18_8;
+        if (v21 == 1) {
+            v22 = a1->f0x3f_8;
+            if (v22 == 20 || v22 == 118) goto L_1454dbeae;
+        } else if (v21 == 2) goto L_1454dbeae;
         a2->f0x0_32 = 0xffffffff;
         a2->f0x4_16 = 0xffff;
         return;
     }
 L_1454dbeae:
-    v22 = (uint32_t)a1->f0x3c_16 & 0xfff;
-    a2->f0x0_16 = ((uint32_t)(a3->f0x18_8 == 2) << 4) | ((v16 << 5) | (v4 & 0xf));
-    a2->f0x2_16 = (v19 << 5) | (v7 & 0xf);
-    a2->f0x4_16 = (v10 != 3 ? v22 : 1) | ((uint32_t)v2 << 12);
+    v23 = (uint32_t)a1->f0x3c_16 & 0xfff;
+    a2->f0x0_16 = ((uint32_t)(a3->f0x18_8 == 2) << 4) | ((v17 << 5) | (v4 & 0xf));
+    a2->f0x2_16 = (v20 << 5) | (v7 & 0xf);
+    a2->f0x4_16 = (v10 != 3 ? v23 : 1) | ((uint32_t)v2 << 12);
     return;
 }

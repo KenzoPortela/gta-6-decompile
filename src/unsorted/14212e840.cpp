@@ -8,33 +8,31 @@
 #include "unsorted/1420e76e0.h"
 #include "unsorted/144efb7e0.h"
 
-void class_146697c50::vf4()
+uint64_t class_146697c50::vf4()
 {
     void *v1, *v3;
-    uint64_t v2;
+    struct s_14212e840_37 *v2;
     struct s_14212e840_36 *v4;
-    struct s_14212e840_37 *v5;
-    struct s_14212e840_38 *v6;
-    uint32_t v7;
+    struct s_14212e840_38 *v5;
+    uint32_t v6;
 
     v1 = *(ptr_u *)(*(uint64_u *)(this->f0x28_64 + 56) + 152);
-    v2 = sub_144efb7e0(((struct class_146696f80 *)(*(uint64_u *)(*(uint64_u *)(((char *)(v1)) + ((uint64_t)*(uint8_t *)(((char *)(v1)) + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 40))), 1);
-    if (v2 != 0) {
+    v2 = (struct s_14212e840_37 *)sub_144efb7e0(*(uint64_u *)(*(uint64_u *)(v1 + ((uint64_t)*(uint8_t *)(v1 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 40), 1);
+    if (v2 != NULL) {
         v3 = *(ptr_u *)(*(uint64_u *)(this->f0x28_64 + 56) + 152);
-        v4 = (struct s_14212e840_36 *)sub_1415cab80(((struct class_146696f80 *)(*(uint64_u *)(*(uint64_u *)(((char *)(v3)) + ((uint64_t)*(uint8_t *)(((char *)(v3)) + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 40))));
-        v5 = (struct s_14212e840_37 *)v4->f0x30_64;
-        if (v5 != NULL) {
-            v5->f0xde_8 = 1;
+        v4 = (struct s_14212e840_36 *)sub_1415cab80(*(uint64_u *)(*(uint64_u *)(v3 + ((uint64_t)*(uint8_t *)(v3 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 40));
+        v2 = (struct s_14212e840_37 *)v4->f0x30_64;
+        if (v2 != NULL) {
+            v2->f0xde_8 = 1;
         }
     }
-    v6 = (struct s_14212e840_38 *)this->f0x348_64;
-    if (v6 != NULL) {
-        v7 = v6->f0x10_32;
-        v6->f0x10_32 = v7 - 1;
-        if (v7 == 1) {
-            VCALL(v6, 0)(v6, 1);
+    v5 = (struct s_14212e840_38 *)this->f0x348_64;
+    if (v5 != NULL) {
+        v6 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
+        if (v6 == 1) {
+            v2 = (struct s_14212e840_37 *)VCALL(v5, 0)(v5, 1);
         }
         this->f0x348_64 = 0;
     }
-    return;
+    return (uint64_t)v2;
 }

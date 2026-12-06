@@ -30,7 +30,7 @@ uint64_t sub_143dca020(void *a1)
         if ((uint32_t)sub_1412da520(a1, "%I64u%n", &local_18, &local_1c)   == 1 && v1 == (uint64_t)(int32_t)local_1c) {
             return local_18;
         }
-        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4b08, 4, __noarg, 467, 0xe721cf01, 8, a1);
+        sub_1402675a0(&g_146cb4b08, 4, __noarg, 467, 0xe721cf01, 8, a1);
         v2 = (struct s_1457d1ec0_0 *)&g_146cb4b08;
         v3 = 1;
         v4 = 467;

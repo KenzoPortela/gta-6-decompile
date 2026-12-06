@@ -153,11 +153,11 @@ struct s_1410767b0_0;
 struct s_140be15c0_0;
 struct s_1400ebd90_0;
 
-struct s_141076120_0 *sub_141076050(struct s_141076050_0 *a1, struct s_141076120_0 *a2, struct s_141076050_2 *a3);
+void sub_141076050(struct s_141076050_0 *a1, struct s_141076120_0 *a2, struct s_141076050_2 *a3);
 void sub_1410760e0(struct s_1410760e0_0 *a1);
-int32_t sub_141076120(struct s_141076120_0 *a1, void *a2);
-int32_t sub_141076220(struct s_141076220_0 *a1, void *a2);
-int32_t sub_141076350(struct s_141076350_0 *a1, uint64_t a2, void *a3);
+void sub_141076120(struct s_141076120_0 *a1, void *a2);
+void sub_141076220(struct s_141076220_0 *a1, void *a2);
+void sub_141076350(struct s_141076350_0 *a1, uint64_t a2, void *a3);
 void sub_1410763b0(struct s_1410763b0_0 *a1);
 void sub_141076550(struct s_141076550_0 *a1);
 void sub_141076690(struct s_141076690_0 *a1, uint64_t a2, int32_t a3);

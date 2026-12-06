@@ -6,26 +6,25 @@
 #include "unsorted/144ee6e90.h"
 #include "unsorted/1456cc390.h"
 
-void sub_1431cc420(uint16_t a1, uint32_t a2, uint8_t a3)
+uint64_t sub_1431cc420(uint16_t a1, uint32_t a2, uint8_t a3)
 {
-    uint64_t v1;
-    struct s_1431cc420_32 *v2;
-    uint32_t v3, v4;
+    struct s_1431cc420_32 *v1;
+    uint32_t v2, v3;
 
-    v1 = sub_144ee71a0(a1);
-    if ((int32_t)v1 < 0) {
-        return;
+    v1 = (struct s_1431cc420_32 *)sub_144ee71a0(a1);
+    if ((int32_t)(uint64_t)v1 < 0) {
+        return (uint64_t)v1;
     }
     sub_144ee7210();
-    v2 = (struct s_1431cc420_32 *)sub_144ee7160((uint16_t)v1);
+    v1 = (struct s_1431cc420_32 *)sub_144ee7160((uint16_t)(uint64_t)v1);
     if (a2 != -1) {
-        v3 = (uint32_t)sub_1456cc3e0(a2, a3);
-        v4 = *(uint32_u *)&g_14abbef40;
+        v2 = (uint32_t)sub_1456cc3e0(a2, a3);
+        v3 = *(uint32_u *)&g_14abbef40;
     } else {
-        v3 = 0xffffffff;
-        v4 = 0;
+        v2 = 0xffffffff;
+        v3 = 0;
     }
-    v2->f0xf58_32 = v3;
-    v2->f0xf5c_32 = v4;
-    return;
+    v1->f0xf58_32 = v2;
+    v1->f0xf5c_32 = v3;
+    return (uint64_t)v1;
 }

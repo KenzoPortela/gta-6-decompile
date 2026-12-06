@@ -27,7 +27,7 @@ struct s_144edaee0_0;
 
 extern const uint8_t g_1465a9350[];
 
-void sub_144edacc0(void);
+int32_t sub_144edacc0(void);
 void sub_144edae80(struct s_144edae80_0 *a1);
 void sub_144edaee0(struct s_144edaee0_0 *a1);
 void sub_144edaf00(struct s_144edaf00_0 *a1);

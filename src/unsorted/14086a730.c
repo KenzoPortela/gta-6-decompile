@@ -10,7 +10,7 @@ void sub_14086a730(void *a1, void *a2, uint32_t a3, float a4)
 
     v1 = a3 >> 16;
     v2 = *(ptr_u *)(a1 + ((uint64_t)*(uint16_u *)(a2 + (v1 << 3) + 4) << 3));
-    if ((uint32_t)VCALL(v2, 1)(v2, a2, v1)   != 9) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, a2, v1)   != 9) {
         return;
     }
     if (a4 != 1.0f) {

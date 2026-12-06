@@ -18,7 +18,7 @@ int32_t class_1465b18f0__vf16(void)
     if (v1 != NULL) {
         v3 = (void *)sub_1441677f0(v1);
         if (v3 != NULL) {
-            if ((uint8_t)VCALL(v3, 1)(v3, 0x98f67dde)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0x98f67dde)   != 0) {
                 v2 = 0;
             }
         }

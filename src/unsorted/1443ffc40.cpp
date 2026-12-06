@@ -62,7 +62,7 @@ int32_t class_1466162f0::vf4(struct s_14004dc20_0 *a2)
                 if ((uint8_t)v10 == 0) goto L_b10;
                 v11 = v9 & 0x1ffff;
                 if (v11 == 0x1ffff) goto L_b10;
-                v12 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v9 >> 17) & 0x1f) << 3))));
+                v12 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v9 >> 17) & 0x1f) << 3));
                 if (v12 == NULL) goto L_b10;
                 v13 = *(uint32_u *)(v12->f0x28_64 + ((uint64_t)v11 << 2));
                 if (((v13 >> 17) & 0x3ff) != v9 >> 22) goto L_b10;
@@ -70,7 +70,7 @@ int32_t class_1466162f0::vf4(struct s_14004dc20_0 *a2)
                 if ((v13 & v14) != v14) goto L_b10;
                 v15 = (void *)v12->f0x0_64;
                 if (v15 == NULL) goto L_b10;
-                v8 = ((struct s_1400016d0_33 *)(((char *)(v15)) + v11 * v12->f0x8_32));
+                v8 = v15 + v11 * v12->f0x8_32;
             }
             if (v8->f0x30_8 == 3) goto L_b22;
             v6 = 1;
@@ -86,26 +86,27 @@ L_b10:
     if (v17 == NULL) {
         v8 = NULL;
     } else {
-        v17 = (struct s_1443ffc40_37 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v17->f0x650_64)), 18);
+        v17 = (struct s_1443ffc40_37 *)sub_144f3ea40(v17->f0x650_64, 18);
         if (v17 == NULL) {
             v8 = NULL;
         } else {
-            v18 = (struct s_1443ffc40_37 *)sub_140f038b0(((struct s_1402a1a50_0 *)(v17)));
+            v18 = (struct s_1443ffc40_37 *)sub_140f038b0(v17);
             if ((uint8_t)(uint64_t)v18 == 0) {
                 v8 = NULL;
                 v17 = v18;
             } else {
-                v19 = *(uint32_u *)(sub_140a3ffd0(((struct s_1402a1a50_0 *)(v17))) + 40);
+                v19 = *(uint32_u *)(sub_140a3ffd0(v17) + 40);
                 v8 = (struct s_1443ffc40_37 *)sub_144f200a0(v19);
                 v17 = v8;
             }
         }
     }
     if ((v6 & this->f0x14_8) == 1 && v8 == NULL) {
+        v20 = ((uint64_t)v17 & 0xffffffffffffff00) | 1;
         if (v7->f0x15f2_8 == 0) {
             return 0;
         }
-        return ((uint64_t)v17 & 0xffffffffffffff00) | 1;
+        return v20;
     }
     if (v8 == NULL) {
         return 0;

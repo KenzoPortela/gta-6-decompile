@@ -46,7 +46,7 @@ struct s_140005a50_0;
 void sub_144ed1440(void *a1, struct s_140070d00_0 *a2);
 void sub_144ed1490(struct s_144ed1490_0 *a1);
 void *sub_144ed1510(uint32_t a1);
-int32_t sub_144ed1670(uint32_t a1, void *a2, void *a3, void *a4);
+void sub_144ed1670(uint32_t a1, void *a2, void *a3, void *a4);
 void sub_144ed16a0(struct s_144ed16a0_0 *a1);
 int32_t sub_144ed1960(void *a1, uint8_t a2);
 void sub_144ed19a0(struct s_144ed19a0_0 *a1);

@@ -22,13 +22,13 @@ int8_t class_14660d5b0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = ((uint64_t)(sub_144ef6110(v1->f0x9c_32)));
+        v3 = sub_144ef6110(v1->f0x9c_32);
         v4 = v3 != 0;
         if (!v4) {
             v5 = __clobbered_rcx;
             return v4 & v5;
         }
-        v6 = (struct s_1420e6c50_33 *)sub_144ef6100(((void *)(v3)));
+        v6 = (struct s_1420e6c50_33 *)sub_144ef6100(v3);
         if ((~v6->f0x8_32 & this->f0x14_32) == 0) {
             v7 = ~v6->f0xc_32 & this->f0x18_32;
             if (v7 == 0) {

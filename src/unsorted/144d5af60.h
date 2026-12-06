@@ -158,7 +158,7 @@ struct s_144d5bc60_0;
 struct s_144d5bc60_1;
 
 void sub_144d5af60(uint64_t a1, struct s_144d5af60_1 *a2, struct s_144d5af60_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
-void sub_144d5af80(uint64_t a1, struct s_144d5af80_1 *a2, struct s_144d5af80_2 *a3, uint64_t a4);
+uint64_t sub_144d5af80(uint64_t a1, struct s_144d5af80_1 *a2, struct s_144d5af80_2 *a3, uint64_t a4);
 void sub_144d5aff0(struct s_144d5aff0_0 *a1, uint64_t a2);
 uint128_t sub_144d5bc60(struct s_144d5bc60_0 *a1, struct s_144d5bc60_1 *a2);
 

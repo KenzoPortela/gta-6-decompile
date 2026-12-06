@@ -42,5 +42,5 @@ uint64_t class_14634f030::vf20(struct s_14004dc20_0 *a2)
     *(uint32_u *)&local_38[24] = this->f0x30_32;
     *(uint8_t *)&local_38[28] = this->f0x34_8;
     *(uint8_t *)&local_38[29] = 1;
-    return class_14634ee50__vf28(((uint64_t)((struct class_14634ee50 *)__noarg)), a2, ((struct s_142cdb810_2 *)(local_38)));
+    return class_14634ee50__vf28((struct class_14634ee50 *)__noarg, a2, local_38);
 }

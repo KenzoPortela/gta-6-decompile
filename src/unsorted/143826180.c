@@ -205,13 +205,13 @@ void sub_143826180(uint64_t a1, void *a2, void *a3)
                 memcpy(v4, v35, 172);
                 memcpy(v35, local_ec, 172);
             }
+            v35 = v35 + 172;
             memcpy(local_ec, v4, 172);
             memcpy(v4, v34, 172);
             memcpy(v34, local_ec, 172);
             v34 = v34 + 172;
             v33 = local_100;
             v4 = v4 + 172;
-            v35 = v35 + 172;
             v36 = a2;
         } else {
             v36 = v39 - 172;

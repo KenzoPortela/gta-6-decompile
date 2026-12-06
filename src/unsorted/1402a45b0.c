@@ -15,7 +15,7 @@ void sub_1402a45c0(struct s_1452bfb50_0 *a1, struct s_1402a45c0_1 *a2)
 
     if (a1 != NULL) {
         local_1 = (a2->f0x1210_64 != 0) & (a2->f0x16c_8 >> 1);
-        sub_1452bfb50(a1, &local_1);
+        ((uint64_t (*)(FD_ANYARGS))sub_1452bfb50)(a1, &local_1, __noarg);
     }
     return;
 }

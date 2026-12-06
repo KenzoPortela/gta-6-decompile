@@ -7,7 +7,8 @@
 
 void sub_141102de0(struct s_141102de0_0 *a1, uint8_t a2)
 {
-    uint16_t v1, v2;
+    uint8_t v1, v4;
+    uint16_t v2, v3;
 
     sub_140c38e90();
     sub_140004b40(&g_149265330);
@@ -16,17 +17,17 @@ void sub_141102de0(struct s_141102de0_0 *a1, uint8_t a2)
     }
     if (a2 == 0) {
         a1->f0x0_16 = 0;
-        *(uint8_t *)&g_149265328 = *(uint8_t *)&g_149265328 - 1;
+        v1 = atomic_add8((uint64_t)&g_149265328, 255);
     } else {
-        v1 = *(uint16_u *)&g_149265354;
-        if (v1 == 0xffff) {
-            v2 = 1;
+        v2 = *(uint16_u *)&g_149265354;
+        if (v2 == 0xffff) {
+            v3 = 1;
         } else {
-            v2 = v1 + 1;
+            v3 = v2 + 1;
         }
-        *(uint16_u *)&g_149265354 = v2;
-        a1->f0x0_16 = v2;
-        *(uint8_t *)&g_149265328 = *(uint8_t *)&g_149265328 + 1;
+        *(uint16_u *)&g_149265354 = v3;
+        a1->f0x0_16 = v3;
+        v4 = atomic_add8((uint64_t)&g_149265328, 1);
     }
     a1->f0xb00_32 = 0;
     a1->f0xb04_16 = 0;

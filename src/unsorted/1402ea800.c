@@ -9,21 +9,25 @@ int32_t sub_1402ea800(uint64_t a1, uint8_t a2)
 {
     uint32_t v1;
     void *v2;
+    uint64_t v3;
 
     v1 = *(uint32_u *)((a1 & 0xfffffffffffffff0) + 156);
     v2 = (void *)sub_144d9fa40(v1);
     if ((uint8_t)sub_144e72530(v1) != 0) {
         if (a2 == 3) {
-            return sub_1402ea870(v2, 0xd97c4c50);
+            v3 = 0xd97c4c50;
+            return sub_1402ea870(v2, v3);
         }
         if (a2 != 2) {
             return 0;
         }
     } else if (a2 != 0) {
         if (a2 == 1) {
-            return sub_1402ea870(v2, 0xd97c4c50);
+            v3 = 0xd97c4c50;
+            return sub_1402ea870(v2, v3);
         }
         return 0;
     }
-    return sub_1402ea870(v2, 0x1c2b5199);
+    v3 = 0x1c2b5199;
+    return sub_1402ea870(v2, v3);
 }

@@ -37,9 +37,9 @@ int32_t sub_14511ede0(struct s_14511ede0_0 *a1)
 
 void sub_14511ee30(struct s_14511ee30_0 *a1, struct s_14511ee30_1 *a2)
 {
-    uint8_t v1, v7, v15, v16, v17, v18, v19;
+    uint8_t v1, v7, v15, v16, v17, v18, v19, v20, v21, v22;
     struct s_14511ee30_32 *v2, *v3, *v6;
-    uint64_t v4, v5, v9, v11, v14, v20;
+    uint64_t v4, v5, v9, v11, v14, v23;
     uint32_t v8, v12, v13;
     struct s_14511ee30_33 *v10;
 
@@ -58,7 +58,7 @@ void sub_14511ee30(struct s_14511ee30_0 *a1, struct s_14511ee30_1 *a2)
             if ((a2->f0x216_8 & 1) == 0) {
                 v6 = v3;
             } else {
-                ((void (*)(FD_ANYARGS))sub_14511ee30)(a1, v3,   &v6);
+                sub_14511ee30(a1, v3,   &v6);
             }
             v7 = a2->f0x225_8;
             if (v7 == 0) {
@@ -113,12 +113,15 @@ void sub_14511ee30(struct s_14511ee30_0 *a1, struct s_14511ee30_1 *a2)
     v19 = v18 != 0 ? 1 : ((v17 & 0xc) != 0 ? 1 : (((uint8_t)v5 & 1) != 0 ? 1 : (uint32_t)(uint8_t)v4));
     a2->f0x215_8 = (v17 & 0xfe) | v19;
     if (v19 == 1) {
+        v20 = (uint8_t)v5 | v18;
+        v21 = (v17 & 4) >> 2;
+        v22 = (v17 & 8) >> 3;
         if (v18 == 0) {
-            v20 = 2;
+            v23 = 2;
         } else {
-            v20 = a2->f0x208_32;
+            v23 = a2->f0x208_32;
         }
-        sub_14025eb90(a1->f0x8_64, a2, (uint32_t)((v5 & 0xffffffffffffff00) | (((uint8_t)v5 | v18) & 1)), v20, (v17 & 4) >> 2, (v17 & 8) >> 3, 0);
+        sub_14025eb90(a1->f0x8_64, a2, (uint32_t)((v5 & 0xffffffffffffff00) | (v20 & 1)), v23, v21, v22, 0);
     }
     return;
 }

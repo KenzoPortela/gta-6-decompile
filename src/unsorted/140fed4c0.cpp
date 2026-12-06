@@ -5,7 +5,7 @@
 #include "unsorted/140066af0.h"
 #include "unsorted/140c30ba0.h"
 
-void class_1465d15b0::vf31()
+uint64_t class_1465d15b0::vf31()
 {
     struct class_1465d15b0 *self = this;
     struct s_140fed4c0_32 *v1;
@@ -15,36 +15,32 @@ void class_1465d15b0::vf31()
 
     v1 = (struct s_140fed4c0_32 *)self->f0x248_64;
     if (v1 == NULL) {
-        sub_140c30d20(((struct class_14632f570 *)(self))); return;
+        return sub_140c30d20(self);
     }
     v1->f0x0_64 = 0;
     v2 = (struct s_140fed4c0_33 *)v1->f0x10_64;
-    if (__builtin_expect(!!(v2 != NULL), 0)) {
-        v3 = v2->f0x8_32;
-        v2->f0x8_32 = v3 - 1;
+    if (v2 != NULL) {
+        v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v2, 1)(v2);
-            v4 = v2->f0xc_32;
-            v2->f0xc_32 = v4 - 1;
+            v4 = atomic_add32((uint64_t)&v2->f0xc_32, 0xffffffff);
             if (v4 == 1) {
                 VCALL(v2, 2)(v2);
             }
         }
     }
-    *(uint128_u *)(((char *)((void *)v1)) + 8) = 0;
+    *(uint128_u *)((void *)v1 + 8) = 0;
     v5 = (struct s_140fed4c0_34 *)self->f0x250_64;
     if (v5 != NULL) {
-        v6 = v5->f0x8_32;
-        v5->f0x8_32 = v6 - 1;
+        v6 = atomic_add32((uint64_t)&v5->f0x8_32, 0xffffffff);
         if (v6 == 1) {
             VCALL(v5, 1)(v5);
-            v7 = v5->f0xc_32;
-            v5->f0xc_32 = v7 - 1;
+            v7 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
             if (v7 == 1) {
                 VCALL(v5, 2)(v5);
             }
         }
     }
     *(uint128_u *)&self->f0x248_64 = 0;
-    sub_140c30d20(((struct class_14632f570 *)(self))); return;
+    return sub_140c30d20(self);
 }

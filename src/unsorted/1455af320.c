@@ -14,9 +14,8 @@ void sub_1455af320(struct s_1455af320_0 *a1, uint32_t a2, uint32_t a3)
     v2 = a1->f0x68_32;
     for (;;) {
         if ((uint32_t)v2 == v1) break;
-        v3 = a1->f0x68_32;
+        v3 = atomic_cas32((uint64_t)&a1->f0x68_32, (uint32_t)v2, (uint32_t)(v2 + 1));
         v4 = (uint32_t)v2 == v3;
-        a1->f0x68_32 = v4 ? (uint32_t)(v2 + 1) : v3;
         v5 = v4 ? v2 : (uint64_t)v3;
         if ((uint32_t)v2 == v3) {
             if ((uint32_t)v5 == v1) break;

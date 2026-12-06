@@ -3,14 +3,16 @@
 #include "unsorted/142fd4c10.h"
 #include "unsorted/142fd4b10.h"
 
-void class_1463b6740::vf5(uint64_t a2, void *a3, uint64_t a4, uint64_t a5)
+void *class_1463b6740::vf5(uint64_t a2, void *a3, uint64_t a4, uint64_t a5)
 {
-    uint32_t v1;
+    void *v1;
+    uint32_t v2;
 
-    *(uint32_u *)a5 = 0xbf800000;
-    v1 = this->f0x58_32;
-    if (v1 == 0 || a3 == NULL || v1 == 0x6d328f52) {
-        return;
+    v1 = (void *)a5;
+    *(uint32_u *)v1 = 0xbf800000;
+    v2 = this->f0x58_32;
+    if (v2 == 0 || a3 == NULL || v2 == 0x6d328f52) {
+        return v1;
     }
-    VCALL(a3, 74)(a3, v1, a4, a4); return;
+    return VCALL(a3, 74)(a3, v2, a4, a4);
 }

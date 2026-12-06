@@ -72,7 +72,7 @@ void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
         switch ((uint64_t)v1) {
         case 0:
             if (a1->f0x10_32 == 0) {
-                sub_144ec8b40();
+                sub_144ec8b40(0);
                 sub_1423b1790(sub_1422d33c0());
             }
             sub_144ec8b40();
@@ -82,14 +82,14 @@ void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
             v2 = 0x1e98871d;
             goto L_b14;
         case 1:
-            sub_144ec8b40();
+            sub_144ec8b40(0);
             sub_1422de070(sub_14178a960(), 1);
             sub_144ec8b40();
             sub_1422dddf0(sub_14178a960());
             v2 = 0xa2299e97;
             goto L_b14;
         case 2:
-            sub_144ec8b40();
+            sub_144ec8b40(0);
             sub_1422ddea0(sub_14178a960());
             sub_1403888b0(a1->f0x0_32);
             a1->f0x8_32 = 0;
@@ -101,7 +101,7 @@ void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
         case 3:
             sub_140b2cb00(0xe10c9173, 0, 0, 1.0f, 0);
             v4 = *(ptr_u *)&g_1474fa598;
-            if ((uint8_t)VCALL(v4, 2)(v4)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 2))(v4)   == 0) {
                 *(uint32_u *)&g_146dd88f8 = 0x3dcccccd;
                 v5 = *(float_u *)&g_146dd88f0;
                 v6 = *(float_u *)&g_146dd88f4;
@@ -126,7 +126,7 @@ void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
             sub_1422de070(sub_14178a960(), 0);
             sub_144ec8b40();
             sub_1422dddf0(sub_14178a960());
-            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Expand_Enter",   &v12);
+            sub_144fc2180(0, "Expand_Enter",   &v12);
             sub_1443dd870((uint32_t)v12, "HUD_Map_Expand_Reveal_Sounds", 0);
             a1->f0x10_32 = a2;
             a1->f0x19_8 = 1;
@@ -134,7 +134,7 @@ void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
         case 4:
             sub_142910600(0xe10c9173, 0);
             v13 = *(ptr_u *)&g_1474fa598;
-            if ((uint8_t)VCALL(v13, 2)(v13)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 2))(v13)   == 0) {
                 *(uint32_u *)&g_146dd88f8 = 0x3f800000;
                 v14 = *(float_u *)&g_146dd88f0;
                 v15 = *(float_u *)&g_146dd88f4;
@@ -153,7 +153,7 @@ void sub_142259160(struct s_142259160_0 *a1, uint32_t a2)
             sub_1422b4110(sub_14178a960());
             sub_144ec8b40();
             sub_1422ddea0(sub_14178a960());
-            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Expand_Exit",   &v21);
+            sub_144fc2180(0, "Expand_Exit",   &v21);
             sub_1443dd870((uint32_t)v21, "HUD_Map_Expand_Reveal_Sounds", 0);
             sub_140addfd0(*(uint64_u *)&g_14a9b3e18, 9, 0x9235d667);
             sub_1441cb830(&g_14ab77b90, &local_14, 2);
@@ -175,15 +175,17 @@ L_b14:
     sub_14156df90(*(uint64_u *)&g_14a9b3e18, 10, 0x23292d61);
     v23 = a1->f0x8_32;
     v24 = *(uint32_u *)&g_14a943768;
-    if (v23 == 0 || (int32_t)(v24 - v23) >= (int32_t)a1->f0xc_32) {
-        a1->f0x8_32 = v24 + (v24 == 0);
-        sub_142259540(a1->f0x14_32);
-        a1->f0x10_32 = a2;
-        a1->f0x19_8 = 1;
-        return;
+    if (v23 != 0) {
+        if ((int32_t)(v24 - v23) < (int32_t)a1->f0xc_32) {
+            v25 = 3;
+            sub_142259160(a1, v25);
+            a1->f0x19_8 = 1;
+            return;
+        }
     }
-    v25 = 3;
-    sub_142259160(a1, v25);
+    a1->f0x8_32 = v24 + (v24 == 0);
+    sub_142259540(a1->f0x14_32);
+    a1->f0x10_32 = a2;
     a1->f0x19_8 = 1;
     return;
 }
@@ -195,6 +197,6 @@ void sub_142259540(uint32_t a1)
     if (a1 == 0) {
         return;
     }
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "Reveal",   &v1);
+    sub_144fc2180(0, "Reveal",   &v1);
     sub_1443dd870((uint32_t)v1, "HUD_Map_Expand_Reveal_Sounds", 0); return;
 }

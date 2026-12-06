@@ -44,7 +44,7 @@ uint64_t sub_140d66340(struct s_1406035a0_0 *a1, uint64_t a2, struct s_140d66340
         case 0: case 3: case 5:
             return v2;
         case 1:
-            return sub_144e238f0(a3->f0x9c_32);
+            return sub_144e238f0(a3->f0x9c_32, 120);
         case 2: case 4: case 6: case 7: case 8:
             break;
         case 9:

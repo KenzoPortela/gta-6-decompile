@@ -11,42 +11,45 @@
 
 void sub_145454ca0(struct s_145454ca0_0 *a1, struct s_145454ca0_1 *a2)
 {
-    uint64_t v1, v2, v4;
-    uint16_t v3;
-    uint8_t v5;
-    uint32_t v6;
-    struct s_145454ca0_32 *v7;
+    uint16_t v1, v4;
+    uint64_t v2, v3, v5;
+    uint8_t v6, v8, v9;
+    uint32_t v7;
+    struct s_145454ca0_32 *v10;
 
     if (a2 != NULL) {
         a1->f0x18_64 = a2->f0x18_64;
         a1->f0x20_64 = a2->f0x20_64;
-        a1->f0xc_16 = (a1->f0xc_32 & 0xfffff000) | ((uint32_t)a2->f0xc_16 & 0xfff);
+        v1 = a2->f0xc_16;
+        a1->f0xc_16 = (a1->f0xc_32 & 0xfffff000) | ((uint32_t)v1 & 0xfff);
         a1->f0x8_32 = a2->f0x8_32;
-        sub_144fafef0(((struct class_1461ecda0 *)(a2->f0x28_64)));
-        v1 = *(uint64_u *)a2->f0x0_64;
-        if (v1 != (uint64_t)class_1461ecdb0__deleting_dtor) {
-            ((fn_t)v1)(a2, 1); return;
+        sub_144fafef0(a2->f0x28_64, (uint8_t)v1);
+        v2 = *(uint64_u *)a2->f0x0_64;
+        if (v2 != (uint64_t)class_1461ecdb0__deleting_dtor) {
+            ((fn_t)v2)(a2, 1); return;
         }
         ((struct class_1461e0340 *)((struct class_1461e0340 *)a2))->dtor();
-        sub_144d9c130(((uint64_t)(a2))); return;
+        sub_144d9c130(a2, 80); return;
     }
-    v2 = a1->f0x20_64;
-    if (v2 != 0) {
-        v3 = a1->f0x10_16;
-        if (((uint8_t)v3 & 4) != 0) {
-            v4 = sub_144ecc8f0(a1);
-            v5 = a1->f0x10_16;
+    v3 = a1->f0x20_64;
+    if (v3 != 0) {
+        v4 = a1->f0x10_16;
+        if (((uint8_t)v4 & 4) != 0) {
+            v5 = sub_144ecc8f0(a1);
+            v6 = a1->f0x10_16;
         } else {
-            v5 = v3;
-            v4 = 0;
+            v6 = v4;
+            v5 = 0;
         }
-        v6 = a1->f0x14_32;
-        v7 = (struct s_145454ca0_32 *)sub_140a618e0(2);
-        v7->f0x0_64 = v2;
-        v7->f0x8_64 = v4;
-        v7->f0x10_32 = v6;
-        v7->f0x14_8 = v5 & 3;
-        v7->f0x15_8 = (v5 >> 6) & 1;
+        v7 = a1->f0x14_32;
+        v8 = v6 & 3;
+        v9 = (v6 >> 6) & 1;
+        v10 = (struct s_145454ca0_32 *)sub_140a618e0(2);
+        v10->f0x0_64 = v3;
+        v10->f0x8_64 = v5;
+        v10->f0x10_32 = v7;
+        v10->f0x14_8 = v8;
+        v10->f0x15_8 = v9;
         a1->f0x20_64 = 0;
     }
     a1->f0x8_32 = 0;

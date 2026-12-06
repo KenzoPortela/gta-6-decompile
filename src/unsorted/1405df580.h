@@ -26,10 +26,10 @@ struct s_140088aa0_34;
 extern uint8_t g_147455e70;
 extern uint64_t g_14764b400;
 
-void sub_1405df580(void);
-uint64_t sub_1405df5f0(void *a1, void *a2, uint8_t a3);
-uint64_t sub_1405df600(void *a1, void *a2, uint8_t a3);
-void sub_1405df660(struct s_1405df660_0 *a1);
+uint64_t sub_1405df580(void);
+void sub_1405df5f0(void *a1, void *a2, uint8_t a3);
+void sub_1405df600(void *a1, void *a2, uint8_t a3);
+int32_t sub_1405df660(struct s_1405df660_0 *a1);
 void sub_1405df6f0(struct s_1405df6f0_0 *a1, void *a2);
 
 #ifdef __cplusplus

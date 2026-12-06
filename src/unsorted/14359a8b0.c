@@ -7,7 +7,7 @@
 #include "unsorted/14013aae0.h"
 #include "unsorted/1455db8cc.h"
 
-int32_t sub_14359a8b0(void)
+void sub_14359a8b0(void)
 {
     uint64_t v1, v5;
     struct s_14359a8b0_35 *v2, *v7;
@@ -51,7 +51,7 @@ int32_t sub_14359a8b0(void)
     v6 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
     if ((int32_t)v5 < 0) {
         if (v6 == 0) {
-            ((void (*)(FD_ANYARGS))sub_1455db994)(  &v5);
+            sub_1455db994(  &v5);
         }
         v5 = (v5 & 0xffffffffffffff00) | 2;
     } else if (v6 == 0) {
@@ -61,5 +61,5 @@ int32_t sub_14359a8b0(void)
     v7 = *(ptr_u *)v1;
     v7->f0x12741_8 = 0;
     v7->f0x12742_8 = v5;
-    return v5;
+    return;
 }

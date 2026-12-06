@@ -12,9 +12,9 @@ void sub_141decc30(struct class_146186300 *a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    uint8_t v4;
-    struct s_141decc30_32 *v5;
+    uint64_t v3, v4;
+    uint8_t v5;
+    struct s_141decc30_32 *v6;
 
     sub_1401416f0(a1);
     sub_140141730(a1);
@@ -25,19 +25,20 @@ void sub_141decc30(struct class_146186300 *a1)
         sub_140141710(); return;
     }
     v2 = (void *)a1->f0x40_64;
-    v3 = 0;
-    v4 = __clobbered_r10;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
+    v5 = __clobbered_r10;
     do {
-        v5 = *(ptr_u *)(v2 + v3);
-        if (v5->f0x70_16 != 0 || v5->f0x72_8 != 0) {
-            v4 = 2;
+        v6 = *(ptr_u *)(v2 + v4);
+        if (v6->f0x70_16 != 0 || v6->f0x72_8 != 0) {
+            v5 = 2;
         } else {
-            v4 = 0;
+            v5 = 0;
         }
-        v3 = v3 + 8;
-        v5->f0x74_8 = v4;
-        v5->f0xc8_8 = v4;
-    } while ((uint64_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+        v6->f0x74_8 = v5;
+        v6->f0xc8_8 = v5;
+    } while (v3 != v4);
     sub_140141810(a1);
     sub_140141710(); return;
 }

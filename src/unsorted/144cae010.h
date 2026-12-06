@@ -47,7 +47,7 @@ struct class_1467201d8;
 extern const uint8_t g_1467201c8[];
 extern const uint8_t g_1467201d8[];
 
-void sub_144cae010(void);
+struct class_1467201d8 *sub_144cae010(void);
 void sub_144cae040(uint64_t a1, struct class_1467201d8 *a2);
 struct class_14659e650 *class_1467201d8__vf1(void);
 

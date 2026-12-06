@@ -11,7 +11,8 @@ struct s_14238e440_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14238e440_32) == 650, "");
 
-void class_1461cc060__vf1(uint64_t a1, uint32_t a2);
+struct class_1461cc060;
+
 
 #ifdef __cplusplus
 }

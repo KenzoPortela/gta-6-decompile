@@ -26,7 +26,7 @@ struct class_1462078f0 { union { struct class_1462078f0_vtbl *vt; uint64_t f0x0_
 struct class_1462078f0 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1462078f0) == 1040, "");
+_Static_assert(sizeof(struct class_1462078f0) == 1640, "");
 struct s_1426502d0_0 {
     uint8_t _pad_0x0[100];
     uint64_t f0x64_64;
@@ -57,7 +57,7 @@ extern uint32_t g_1476d4e38;
 void sub_1426501b0(struct s_1426501b0_0 *a1);
 double sub_1426502d0(struct s_1426502d0_0 *a1);
 void sub_142650310(struct s_142650310_0 *a1, uint32_t a2);
-void sub_142650600(struct s_142650600_0 *a1, uint32_t a2, uint32_t a3);
+uint64_t sub_142650600(struct s_142650600_0 *a1, uint32_t a2, uint32_t a3);
 void sub_1426506a0(struct s_1426506a0_0 *a1, struct s_1426506a0_1 *a2, struct s_1426506a0_2 *a3);
 void sub_142650730(uint32_t a1, uint32_t a2);
 

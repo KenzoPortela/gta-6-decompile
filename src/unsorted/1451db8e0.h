@@ -40,7 +40,7 @@ void *sub_1451db9f0(uint32_t a1, void *a2, uint32_t a3);
 int8_t sub_1451dba20(uint64_t a1, struct s_1451dba20_1 *a2, uint64_t a3, void *a4);
 void sub_1451dba70(struct s_1451dba70_0 *a1, void *a2, struct s_1451dba70_2 *a3, struct s_1451dba70_3 *a4);
 uint128_t sub_1451dbb80(struct s_1451dbb80_0 *a1, uint128_t a2, float a3, uint8_t a4);
-int8_t class_1465c7450__vf6(struct class_1465c7450 *self, struct s_1451dba20_1 *a2, uint32_t a3, void *a4, uint64_t a5, uint64_t a6);
+int8_t class_1465c7450__vf6(struct class_1465c7450 *self, struct s_1451dba20_1 *a2, uint64_t a3, void *a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

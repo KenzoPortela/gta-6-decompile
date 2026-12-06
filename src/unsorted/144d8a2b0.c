@@ -4,7 +4,7 @@
 #include "unsorted/1400fded0.h"
 #include "unsorted/1400fe2b0.h"
 
-void sub_144d8a2b0(struct s_144d8a2b0_0 *a1)
+uint64_t sub_144d8a2b0(struct s_144d8a2b0_0 *a1)
 {
     sub_1400fe170(a1, 216);
     if (a1->f0x60_64 != 0) {
@@ -20,7 +20,7 @@ void sub_144d8a2b0(struct s_144d8a2b0_0 *a1)
         sub_1400fe460(a1, 3);
     }
     if (a1->f0x101_8 != 0) {
-        sub_1400fe170(a1, 217); return;
+        return sub_1400fe170(a1, 217);
     }
     if (a1->f0x80_64 != 0) {
         sub_1400fdf90(a1, 0, 0);
@@ -46,5 +46,5 @@ void sub_144d8a2b0(struct s_144d8a2b0_0 *a1)
     if (a1->f0xb8_64 != 0) {
         sub_1400fdf90(a1, 3, 1);
     }
-    sub_1400fe170(a1, 217); return;
+    return sub_1400fe170(a1, 217);
 }

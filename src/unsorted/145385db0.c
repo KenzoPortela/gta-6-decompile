@@ -6,7 +6,8 @@ int8_t sub_145385db0(struct s_145385db0_0 *a1)
 {
     uint8_t v1;
     struct s_145385db0_32 *v2;
-    bool v3;
+    void *v3;
+    bool v4;
 
     v1 = 1;
     if (a1->f0x12d8_16 != 0 || a1->f0x12e0_8 != 0) {
@@ -16,11 +17,12 @@ int8_t sub_145385db0(struct s_145385db0_0 *a1)
     if (v2 == NULL) {
         return 0;
     }
+    v3 = (void *)a1 + 4680;
     v1 = 0;
-    while ((uint64_t)v2 != (uint64_t)a1 + 4680) {
-        v3 = v2->f0x4_32 != -1;
-        v1 = v3;
-        if (v3) break;
+    while (v2 != v3) {
+        v4 = v2->f0x4_32 != -1;
+        v1 = v4;
+        if (v4) break;
         v2 = (struct s_145385db0_32 *)v2->f0x20_64;
         if (v2 == NULL) break;
     }

@@ -62,30 +62,30 @@ void class_1466c5940::sub_144a1a110(struct s_140001440_32 *a2)
     uint128_t local_58;
     uint128_t local_48;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
-    if ((uint8_t)sub_140acb400(((struct s_140acb0b0_0 *)(this))) == 0) {
+    sub_144ecf9d0(this);
+    if ((uint8_t)sub_140acb400(this) == 0) {
         v1 = (struct s_143d1f540_0 *)this->f0x260_64;
         if (v1 != NULL) {
             sub_143d1f540(v1, 1);
             v2 = (struct s_143d1f540_0 *)this->f0x260_64;
             *(uint32_u *)local_70 = 0;
-            sub_144ec2e30(((struct s_140005030_32 *)(local_70)), 1.0f);
+            sub_144ec2e30(local_70, 1.0f);
             local_48 = *(uint64_u *)local_70;
             sub_145299a50(v2, 0xea0151dc00000000, &local_48, 0, 0);
             v3 = (struct s_143d1f540_0 *)this->f0x260_64;
             *(uint32_u *)local_78 = 0;
-            sub_144ec2e30(((struct s_140005030_32 *)(local_78)), 1.0f);
+            sub_144ec2e30(local_78, 1.0f);
             local_58 = *(uint64_u *)local_78;
             sub_145299a50(v3, 0xe83633c00000000, &local_58, 0, 0);
-            sub_140acb490(((struct s_140acb0b0_0 *)(this)), 0.0);
+            sub_140acb490(this, 0.0);
             v4 = (struct s_143d1f540_0 *)this->f0x260_64;
             *(uint32_u *)local_80 = 0;
-            sub_144ec2e30(((struct s_140005030_32 *)(local_80)), 0.0f);
+            sub_144ec2e30(local_80, 0.0f);
             local_68 = *(uint64_u *)local_80;
             sub_145299a50(v4, 0x281e61a500000000, &local_68, 0, 0);
-            sub_143d1f3e0(((struct s_141284f30_0 *)(this->f0x260_64)), 1.0f, 1.0f, 0, 0, 0);
+            sub_143d1f3e0(this->f0x260_64, 1.0f, 1.0f, 0, 0, 0);
             sub_140acb6b0(*(uint32_u *)(this->f0x10_64 + 156));
-            sub_140acb390(((struct s_140acb390_0 *)(sub_144eb3550(a2->f0x9c_32))));
+            sub_140acb390(sub_144eb3550(a2->f0x9c_32));
         }
     }
     sub_144ecf9b0(); return;
@@ -103,7 +103,7 @@ void class_1466c5940::sub_144a1a2a0(uint32_t a2)
     }
     sub_143d1f540(v1, 0);
     *(uint32_u *)local_40 = 0;
-    sub_144ec2e30(((struct s_140005030_32 *)(local_40)), 0.0f);
+    sub_144ec2e30(local_40, 0.0f);
     local_38 = *(uint64_u *)local_40;
     sub_145299a50(v1, 0xe83633c00000000, &local_38, 0, 0);
     sub_140acb6b0(*(uint32_u *)(this->f0x10_64 + 156)); return;

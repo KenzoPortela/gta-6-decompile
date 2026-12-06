@@ -11,7 +11,7 @@
 struct class_14671f3f0 *class_14671f3f0::ctor()
 {
     ((struct class_14671e740 *)((struct class_14671e740 *)this))->ctor();
-    this->vt = ((struct class_14671f3f0_vtbl *)((void *)&g_14671f3f0));
+    this->vt = (void *)&g_14671f3f0;
     this->f0x50_64 = 0;
     this->f0x57_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

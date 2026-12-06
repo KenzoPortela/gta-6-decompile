@@ -40,7 +40,7 @@ int32_t class_1465c5390::vf4(struct s_14004dc20_0 *a2)
         if (v5 == NULL) {
             return v4;
         }
-        if ((uint8_t)sub_14519fae0(v5, ((struct s_1400704c0_1 *)(a2))) != 0) {
+        if ((uint8_t)sub_14519fae0(v5, a2) != 0) {
             return v4;
         }
     }

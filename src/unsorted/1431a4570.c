@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/1431a4570.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/1400682f0.h"
 #include "unsorted/140a5d810.h"
 #include "unsorted/14148da30.h"
@@ -40,9 +39,10 @@ void sub_1431a45e0(struct s_1431a45e0_0 *a1, uint64_t a2, uint64_t a3, uint32_t 
 {
     uint32_t v1, v3, v4, v5, v9;
     void *v2;
-    uint64_t v6, v10;
+    uint64_t v6, v11;
     struct s_1431a45e0_32 *v7;
     struct s_1431a45e0_33 *v8;
+    bool v10;
 
     v1 = a1->f0x8_32;
     v2 = (void *)a1->f0x10_64;
@@ -75,16 +75,17 @@ void sub_1431a45e0(struct s_1431a45e0_0 *a1, uint64_t a2, uint64_t a3, uint32_t 
         }
         v9 = v4 + 1;
         for (;;) {
+            v10 = v9 == v3;
             if (v9 >= v3) {
-                if (v9 == v3) break;
+                if (v10) break;
             } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v9 >> 4) * 272 + (v9 & 0xf)))) goto continue_b16;
             v9 = v9 + 1;
         }
         v9 = v3;
     continue_b16:
-        v10 = ((v9 & 0xf) << 4) + ((uint64_t)(v9 >> 4) * 272 + (uint64_t)v2);
-        v7 = (struct s_1431a45e0_32 *)(v10 + 16);
+        v11 = ((v9 & 0xf) << 4) + ((uint64_t)(v9 >> 4) * 272 + (uint64_t)v2);
+        v7 = (struct s_1431a45e0_32 *)(v11 + 16);
         v4 = v9;
-    } while (v10 != (uint64_t)(a1->f0x8_32 & 0xfffffff) * 272 + a1->f0x10_64);
+    } while (v11 != (uint64_t)(a1->f0x8_32 & 0xfffffff) * 272 + a1->f0x10_64);
     return;
 }

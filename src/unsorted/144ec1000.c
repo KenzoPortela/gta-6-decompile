@@ -5,7 +5,7 @@
 #include "unsorted/140003c30.h"
 #include "unsorted/140007210.h"
 #include "unsorted/14000a5e0.h"
-#include "unsorted/14006bd80.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/1400f3720.h"
 #include "unsorted/14018d860.h"
 #include "unsorted/14028b800.h"
@@ -92,10 +92,10 @@ int32_t sub_144ec1000(struct s_144ec1000_0 *a1)
         v13 = 0;
     } else {
         v14 = (uint32_t)sub_144eb3520(v12 + 128, 3) > 250;
+        v13 = v14;
         if (((uint8_t)sub_144ec4150(v9) & v14) != 0) {
             return 4;
         }
-        v13 = v14;
     }
     v15 = (struct s_144ec1000_37 *)sub_144fe39f0(v9);
     if (v15 == NULL || (v15->f0x5c8_8 & 2) == 0) {

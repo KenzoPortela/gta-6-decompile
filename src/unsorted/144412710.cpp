@@ -20,7 +20,7 @@ int8_t class_14660d850::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v3 = sub_14154b500(v1);
-    v4 = ((float (*)(FD_ANYARGS))sub_14154b500)(v2,   &v5);
+    v4 = sub_14154b500(v2,   &v5);
     if (this->f0x1c_8 == 1) {
         v5 = (v5 & 0xffffffffffffff00) | 1;
         if (as_f32((uint32_t)v3) - as_f32((uint32_t)v4) > this->f0x18_f32) {

@@ -53,7 +53,7 @@ int8_t sub_1411cbe90(struct s_1411cbe90_0 *a1);
 void sub_1411cbea0(struct class_1463c5db0 *a1, struct s_1411cbea0_1 *a2, struct s_1411cbea0_2 *a3);
 int32_t sub_1411cc220(struct class_1463c2af0 *a1, void *a2);
 void sub_1411cc260(struct class_1463c2af0 *a1, float a2, float a3);
-int8_t sub_1411cc290(struct class_1463c2af0 *a1, void *a2, uint8_t a3);
+void sub_1411cc290(struct class_1463c2af0 *a1, void *a2, uint8_t a3);
 void sub_1411cc2c0(struct class_1463c5db0 *a1, void *a2);
 
 #ifdef __cplusplus

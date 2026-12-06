@@ -5,14 +5,14 @@
 #include "unsorted/1407aafc0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_144852cd0(void)
+int32_t sub_144852cd0(void)
 {
-    sub_144852cf0(&g_149e58540); return;
+    return sub_144852cf0(&g_149e58540);
 }
 
-void sub_144852ce0(void)
+int32_t sub_144852ce0(void)
 {
-    sub_144852cf0(&g_149e58558); return;
+    return sub_144852cf0(&g_149e58558);
 }
 
 int32_t sub_144852cf0(struct s_144852cf0_0 *a1)
@@ -40,7 +40,7 @@ int32_t sub_144852cf0(struct s_144852cf0_0 *a1)
                         if (v9 == NULL) goto continue_b8;
                         do {
                             v10 = (struct s_144852cf0_33 *)v9->f0x510_64;
-                            sub_144d9c130(v9);
+                            sub_144d9c130(v9, 24);
                             v9 = v10;
                         } while (v9 != NULL);
                         v8 = v4->f0x10_32;
@@ -52,7 +52,7 @@ int32_t sub_144852cf0(struct s_144852cf0_0 *a1)
                 if (v11 != 0) {
                     sub_144d9c130(v11);
                 }
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 40);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a1->f0x8_32;

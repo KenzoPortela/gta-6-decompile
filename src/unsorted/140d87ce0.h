@@ -36,7 +36,7 @@ struct s_140d87d10_2;
 struct s_140d87d10_2;
 
 void sub_140d87ce0(struct s_140d87d10_2 *a1, struct s_140d87ce0_1 *a2);
-float sub_140d87d10(void *a1, uint32_t a2, struct s_140d87d10_2 *a3);
+void sub_140d87d10(void *a1, uint32_t a2, struct s_140d87d10_2 *a3);
 float sub_140d87d80(float a1, uint128_t a2);
 void sub_140d87da0(struct s_140d87da0_0 *a1, uint32_t a2);
 void *sub_140d87e30(uint32_t a1, uint32_t a2, uint16_t a3);

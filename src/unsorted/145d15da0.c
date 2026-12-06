@@ -9,10 +9,10 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/144fc2180.h"
 
-void sub_145d15da0(void)
+uint64_t sub_145d15da0(void)
 {
     struct s_145d15da0_32 *v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     v1 = (struct s_145d15da0_32 *)sub_144f97130(24);
     if (v1 != NULL) {
@@ -23,9 +23,9 @@ void sub_145d15da0(void)
         sub_141cd3390(v1);
     }
     *(ptr_u *)&g_147ec8890 = v1;
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, "watersystemheightmap",   &v2);
+    sub_144fc2180(0, "watersystemheightmap",   &v2);
     sub_141d26950();
-    sub_141cfc8a0(v1, (uint32_t)v2);
+    v3 = sub_141cfc8a0(v1, (uint32_t)v2);
     *(uint16_u *)&g_147ec8898 = 0;
-    return;
+    return v3;
 }

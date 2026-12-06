@@ -9,14 +9,14 @@
 #include "unsorted/144dc06e0.h"
 #include "unsorted/144ea72a0.h"
 
-uint64_t sub_142d09950(struct s_142d09950_0 *a1, struct s_142d09950_1 *a2)
+void sub_142d09950(struct s_142d09950_0 *a1, struct s_142d09950_1 *a2)
 {
-    uint32_t v1, v7, v13;
-    uint8_t v2;
-    struct s_14173ee40_0 *v3;
-    void *v4, *v10;
-    uint64_t v5, v6, v8, v9;
-    uint128_t v11, v12;
+    struct s_14173ee40_0 *v1;
+    void *v2, *v6;
+    int32_t v3;
+    uint64_t v4, v5;
+    uint128_t v7, v8;
+    uint32_t v9;
     uint8_t local_138[56];
     uint32_t local_100;
     uint32_t local_fc;
@@ -29,55 +29,41 @@ uint64_t sub_142d09950(struct s_142d09950_0 *a1, struct s_142d09950_1 *a2)
     uint8_t local_98[48];
     uint8_t local_68[32];
 
-    v1 = a2->f0x4_32;
-    v2 = v1 == a2->f0x0_32;
-    if (((a1 == NULL) | v2) != 0) {
-        return ((uint64_t)v1 & 0xffffffffffffff00) | v2;
+    if (((a1 == NULL) | (a2->f0x4_32 == a2->f0x0_32)) != 0) {
+        return;
     }
-    v3 = *(ptr_u *)&g_14ab72e08;
+    v1 = *(ptr_u *)&g_14ab72e08;
     local_fc = 8915;
     local_100 = 16;
-    v4 = (void *)a1 + 144;
-    *(v256_u *)local_68 = *(v256_u *)v4;
-    v5 = sub_14173ee40(v3, local_68, local_98, 5, &local_fc, &local_100);
-    if ((int32_t)v5 < 1) {
-        return v5;
+    v2 = (void *)a1 + 144;
+    *(v256_u *)local_68 = *(v256_u *)v2;
+    v3 = (uint32_t)sub_14173ee40(v1, local_68, local_98, 5, &local_fc, &local_100);
+    if (v3 < 1) {
+        return;
     }
-    v6 = 0;
-    for (;;) {
-        v7 = a2->f0x4_32;
-        if (v7 == a2->f0x0_32) {
-            v5 = v7;
-            break;
-        }
-        v8 = *(uint64_u *)(local_138 + (v6 << 3) + 160);
-        v9 = *(uint64_u *)(v8 - 32) & 0xfffffffffffffff0;
-        if (v9 == 0) goto continue_b9;
-        local_b8 = *(uint128_t *)(v9 + 112);
+    v4 = 0;
+    do {
+        if (a2->f0x4_32 == a2->f0x0_32) break;
+        v5 = *(uint64_u *)(*(uint64_u *)(local_138 + (v4 << 3) + 160) - 32) & 0xfffffffffffffff0;
+        if (v5 == 0) goto continue_b9;
+        local_b8 = *(uint128_t *)(v5 + 112);
         sub_144dc3790(&local_b8, &local_a8);
-        v10 = (void *)a1->f0x18_64;
-        if (v10 == NULL) goto continue_b9;
-        v11 = *(uint128_t *)v4;
-        v12 = local_a8;
+        v6 = (void *)a1->f0x18_64;
+        if (v6 == NULL) goto continue_b9;
+        v7 = *(uint128_t *)v2;
+        v8 = local_a8;
         local_d8 = *(uint128_t *)((void *)a1 + 160);
-        local_c8 = v11;
-        local_e8 = v12;
-        local_f8 = v12;
-        v8 = sub_144ea88c0(&local_c8, &local_d8, &local_e8, &local_f8);
-        if ((uint8_t)v8 == 0) goto continue_b9;
-        v8 = VCALL(v10, 8)(v10, &local_a8, &local_e8, &local_f8);
-        if ((uint8_t)v8 != 0) {
-            v13 = a2->f0x4_32;
-            a2->f0x4_32 = v13 + 1;
-            *(uint64_u *)((void *)a2 + ((uint64_t)v13 << 3) + 8) = v9;
-            v8 = v13;
+        local_c8 = v7;
+        local_e8 = v8;
+        local_f8 = v8;
+        if ((uint8_t)sub_144ea88c0(&local_c8, &local_d8, &local_e8, &local_f8) == 0) goto continue_b9;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 8))(v6, &local_a8, &local_e8, &local_f8)   != 0) {
+            v9 = a2->f0x4_32;
+            a2->f0x4_32 = v9 + 1;
+            *(uint64_u *)((void *)a2 + ((uint64_t)v9 << 3) + 8) = v5;
         }
     continue_b9:
-        v6 = v6 + 1;
-        if ((uint32_t)v5 == v6) {
-            v5 = v8;
-            break;
-        }
-    }
-    return v5;
+        v4 = v4 + 1;
+    } while ((uint32_t)v3 != v4);
+    return;
 }

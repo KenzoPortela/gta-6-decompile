@@ -20,8 +20,7 @@ void sub_14541ea00(struct s_14541ea00_0 *a1)
     if ((a1->f0x206_8 & 0x10) == 0) {
         v1 = a1->f0x200_32;
         if (v1 != 0) {
-            v2 = *(uint32_u *)&g_149a9be64;
-            *(uint32_u *)&g_149a9be64 = v2 + 1;
+            v2 = atomic_add32((uint64_t)&g_149a9be64, 1);
             *(uint32_u *)(g_149a9b0a4 + ((uint64_t)v2 << 2)) = v1;
             a1->f0x200_32 = 0;
         }
@@ -89,8 +88,7 @@ void sub_14541ea00(struct s_14541ea00_0 *a1)
         *(ptr_u *)&local_d0[32] = local_f8;
         v32 = a1->f0x200_16;
         sub_14092ecb0((uint64_t)v32 * 208 + 0x149a640a0, local_d0);
-        v33 = *(uint32_u *)&g_149a9b0a0;
-        *(uint32_u *)&g_149a9b0a0 = v33 + 1;
+        v33 = atomic_add32((uint64_t)&g_149a9b0a0, 1);
         v34 = *(uint128_t *)&local_f8[16];
         v35 = (uint64_t)v33 * 48;
         *(uint128_t *)(g_149a90ba0 + v35) = *(uint128_t *)local_f8;

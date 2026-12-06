@@ -42,10 +42,11 @@ void sub_144e7cbc0(void)
                 if (v10 == v5 || *(int8_t *)(v10 + 1020) > -1) goto continue_b5;
                 v11 = *(uint32_u *)(*(uint64_u *)(v10 + 392) + 8);
                 if (v11 == 0x3afe93e) goto continue_b5;
-                if (v11 != 0x67a92bf0 || *(uint32_u *)(v5->f0x188_64 + 8) == 0x67a92bf0) {
-                    sub_140054f30(v10);
-                    v2 = *(ptr_u *)&g_149e58198;
+                if (v11 == 0x67a92bf0) {
+                    if (*(uint32_u *)(v5->f0x188_64 + 8) != 0x67a92bf0) goto continue_b5;
                 }
+                sub_140054f30(v10);
+                v2 = *(ptr_u *)&g_149e58198;
             continue_b5:
                 v12 = v7 + 1;
                 v7 = v12;

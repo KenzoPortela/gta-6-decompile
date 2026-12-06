@@ -7,9 +7,9 @@
 #include "unsorted/144edefa0.h"
 #include "unsorted/144ff1140.h"
 
-void sub_14055ec80(uint64_t a1, struct s_14055ec90_0 *a2)
+uint64_t sub_14055ec80(uint64_t a1, struct s_14055ec90_0 *a2)
 {
-    sub_14055ec90(a2); return;
+    return ((uint64_t)(sub_14055ec90(a2)));
 }
 
 struct class_146678120 *sub_14055ec90(struct s_14055ec90_0 *a1)

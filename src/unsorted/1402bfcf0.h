@@ -22,7 +22,10 @@ _Static_assert(sizeof(struct class_14663ea80_vtbl) == 72, "");
 #define FD_FIELDS_class_14663ea80 FD_FIELDS_class_14663ea30 \
     union { \
         struct __attribute__((packed)) { \
-            uint8_t _pad_0x88[16]; \
+            uint8_t f0x88_8; \
+            uint8_t _pad_0x89[7]; \
+            uint32_t f0x90_32; \
+            uint8_t _pad_0x94[4]; \
             uint32_t f0x98_32; \
             uint32_t f0x9c_32; \
             uint64_t f0xa0_64;  \

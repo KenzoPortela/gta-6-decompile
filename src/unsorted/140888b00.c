@@ -16,10 +16,13 @@ void sub_140888b00(struct s_140888b90_0 *a1)
 
 void sub_140888b20(void *a1)
 {
-    uint32_t v1;
+    void *v1, *v2;
+    uint32_t v3;
 
-    v1 = *(uint32_u *)(sub_1451c4110(a1, 0) + 156);
-    sub_140888b60(v1, a1 + 208, a1 + 212); return;
+    v1 = a1 + 212;
+    v2 = a1 + 208;
+    v3 = *(uint32_u *)(sub_1451c4110(a1, 0) + 156);
+    sub_140888b60(v3, v2, v1); return;
 }
 
 void sub_140888b60(uint32_t a1, void *a2, void *a3)

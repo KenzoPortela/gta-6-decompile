@@ -4,9 +4,10 @@
 
 void *sub_14554a660(uint32_t a1, void *a2, uint32_t a3)
 {
-    uint32_t v1, v2, v3, v5, v7;
+    uint32_t v1, v2, v3, v5, v8;
     uint64_t v4;
-    bool v6, v8;
+    bool v6, v9;
+    void *v7;
 
     if (a1 == 0) {
         return NULL;
@@ -21,12 +22,13 @@ void *sub_14554a660(uint32_t a1, void *a2, uint32_t a3)
     v5 = *(uint32_u *)(a2 + (v4 << 3));
     v6 = v5 == 0x1ffff;
     if (((v5 == a3) | v6) == 0) {
+        v7 = a2 + 8;
         do {
-            v4 = (uint32_t)(((uint64_t)a2 + 8 + (v4 << 3) - (uint64_t)a2) >> 3) & v1;
-            v7 = *(uint32_u *)(a2 + (v4 << 3));
-            v8 = v7 != 0x1ffff;
-        } while ((v8 & (v7 != a3)) != 0);
-        if (!v8) {
+            v4 = (uint32_t)(((uint64_t)v7 + (v4 << 3) - (uint64_t)a2) >> 3) & v1;
+            v8 = *(uint32_u *)(a2 + (v4 << 3));
+            v9 = v8 != 0x1ffff;
+        } while ((v9 & (v8 != a3)) != 0);
+        if (!v9) {
             return NULL;
         }
     } else if (v6) {

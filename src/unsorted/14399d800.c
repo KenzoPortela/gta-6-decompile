@@ -81,7 +81,7 @@ uint64_t sub_14399d800(struct s_14399d800_0 *a1)
     } else {
         v23 = sub_144efaf60(v16, v12);
         if (v3 != NULL && v23 != 0) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_1404a8fb0)(v13, v3, v23);
+            return sub_1404a8fb0(v13, v3, v23);
         }
         v3 = (struct s_14399d800_33 *)v23;
     }

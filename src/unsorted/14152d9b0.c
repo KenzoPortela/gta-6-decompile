@@ -34,20 +34,15 @@ uint64_t sub_14152d9b0(struct s_14152d9b0_0 *a1, struct s_140b79f20_1 *a2, struc
     return v5;
 }
 
-uint64_t sub_14152da70(struct s_14152da70_0 *a1, struct s_14152da70_1 *a2)
+void sub_14152da70(struct s_14152da70_0 *a1, struct s_14152da70_1 *a2)
 {
     struct s_14152da70_32 *v1;
-    struct s_14152da70_33 *v2;
-    uint8_t v3;
 
     v1 = (struct s_14152da70_32 *)sub_1452f7180(a2->f0x4_32);
     if (v1 != NULL) {
         a1->f0x0_64 = sub_1404cbdc0(v1);
         a1->f0x10_32 = (uint32_t)sub_140540ca0(v1->f0x110_64, v1->f0x118_16, a2->f0x0_32);
-        v2 = (struct s_14152da70_33 *)v1->f0x10_64;
-        v3 = (v2->f0x348_8 >> 2) & 1;
-        a1->f0x14_8 = v3;
-        v1 = (struct s_14152da70_32 *)(((uint64_t)v2 & 0xffffffffffffff00) | v3);
+        a1->f0x14_8 = (*(uint8_t *)(v1->f0x10_64 + 840) >> 2) & 1;
     }
-    return (uint64_t)v1;
+    return;
 }

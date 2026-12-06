@@ -21,9 +21,9 @@ struct s_143789890_0;
 extern const uint8_t g_146509640[];
 
 void sub_145a3ca00(uint64_t a1, struct class_146509640 *a2);
-uint128_t sub_145a3ca90(struct class_146509640 *a1);
+void sub_145a3ca90(struct class_146509640 *a1);
 struct s_145a3cac0_0 *sub_145a3cac0(struct s_145a3cac0_0 *a1);
-uint128_t sub_145a3cb20(struct s_145a3cb20_0 *a1);
+void sub_145a3cb20(struct s_145a3cb20_0 *a1);
 
 #ifdef __cplusplus
 }

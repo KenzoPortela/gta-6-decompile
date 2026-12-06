@@ -57,7 +57,7 @@ void sub_1424a05a0(struct s_1424a05a0_0 *a1);
 void sub_1424a0830(struct s_1424a0830_0 *a1);
 struct class_14659e650 *sub_1424a08d0(void);
 struct class_14659e650 *sub_1424a08e0(void);
-void sub_1424a08f0(void);
+struct s_145badb30_0 *sub_1424a08f0(void);
 void sub_1424a0920(uint64_t a1, struct s_145badb30_0 *a2);
 void sub_1424a0930(uint64_t a1, struct s_1424a0830_0 *a2);
 

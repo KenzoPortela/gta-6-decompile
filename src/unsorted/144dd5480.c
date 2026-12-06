@@ -12,7 +12,7 @@ void sub_144dd5480(struct s_144dd5480_0 *a1)
     if (v1 != (uint64_t)sub_144dd54a0) {
         ((fn_t)v1)(a1, sub_144dd54a0); return;
     }
-    sub_144dd54a0(a1); return;
+    sub_144dd54a0(a1, 160); return;
 }
 
 void sub_144dd54a0(struct s_144dd54a0_0 *a1)

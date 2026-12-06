@@ -13,7 +13,7 @@ int32_t sub_1403ad2e0(int32_t a1)
             if (a1 == -680540932) {
                 return 11;
             }
-            if (__builtin_expect(!!(a1 == -304203746), 0)) {
+            if (a1 == -304203746) {
                 return 13;
             }
             v1 = 0;
@@ -27,7 +27,7 @@ int32_t sub_1403ad2e0(int32_t a1)
         }
         v1 = 0;
     } else {
-        if (__builtin_expect(!!(a1 == 236304892), 0)) {
+        if (a1 == 236304892) {
             return 14;
         }
         if (a1 == 705942170) {

@@ -2,12 +2,11 @@
 #include "imports.h"
 #include "unsorted/141625ba0.h"
 
-uint128_t sub_141625ba0(void *a1, float a2, void *a3, void *a4)
+void sub_141625ba0(void *a1, float a2, void *a3, void *a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
-        v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58,
-        v59;
+        v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58;
 
     v1 = *(uint128_t *)a3;
     v2 = *(uint128_t *)a4;
@@ -71,7 +70,6 @@ uint128_t sub_141625ba0(void *a1, float a2, void *a3, void *a4)
     v56 = v_fneg32x4(v_shuffle32x4(v54, v54, 2, 0, 5, 7));
     v57 = v_fmuladd32x4(v56, v_shuffle32x4(v1, v1, 1, 2, 4, 7), v_fmul32x4(v55, v_shuffle32x4(v1, v1, 2, 0, 5, 7)));
     v58 = v_fadd32x4(v57, v57);
-    v59 = v_fadd32x4(v_fmuladd32x4(v58, v_shuffle32x4(v54, v54, 3, 3, 7, 7), v1), v_fmuladd32x4(v56, v_shuffle32x4(v58, v58, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v58, v58, 2, 0, 5, 7), v55)));
-    *(uint128_t *)a1 = v59;
-    return v59;
+    *(uint128_t *)a1 = v_fadd32x4(v_fmuladd32x4(v58, v_shuffle32x4(v54, v54, 3, 3, 7, 7), v1), v_fmuladd32x4(v56, v_shuffle32x4(v58, v58, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v58, v58, 2, 0, 5, 7), v55)));
+    return;
 }

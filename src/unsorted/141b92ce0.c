@@ -35,7 +35,7 @@ void sub_141b92ce0(struct s_141b92ce0_0 *a1, uint32_t a2)
         if (v2 != NULL && v1->f0x34_32 != 0) {
             v3 = *(uint128_t *)((void *)v1 + 32);
             local_68 = v3;
-            if ((uint8_t)VCALL(v2, 13)(v2, &local_68, &local_58)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 13))(v2, &local_68, &local_58)   != 0) {
                 v4 = v_fsub32x4(v3, local_58);
                 v5 = v_fmul32x4(v3, v3);
                 v6 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);

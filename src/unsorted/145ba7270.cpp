@@ -17,7 +17,7 @@ struct class_146360160 *class_146360160::ctor()
 {
     uint64_t v1, v2;
 
-    this->vt = ((struct class_146360160_vtbl *)((void *)&g_146360160));
+    this->vt = (void *)&g_146360160;
     this->f0x8_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -25,14 +25,14 @@ struct class_146360160 *class_146360160::ctor()
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
     v2 = *(uint64_u *)v1;
     if (v2 == 0) {
-        *(v256_u *)(((char *)((void *)this)) + 20) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)this + 20) = v256(0, 0, 0, 0);
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         v2 = *(uint64_u *)v1;
     }
     if (v2 == 0) {
-        *(uint128_u *)(((char *)((void *)this)) + 56) = 0;
+        *(uint128_u *)((void *)this + 56) = 0;
         this->f0x48_64 = 0;
     }
     return this;

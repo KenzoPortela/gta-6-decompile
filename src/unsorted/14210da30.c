@@ -22,6 +22,7 @@ int32_t sub_14210da30(struct class_146663950 *a1)
     struct s_14210da30_33 *v3;
     uint8_t v4;
     struct s_14210da30_34 *v5;
+    uint64_t v8;
 
     v1 = (struct s_14210da30_32 *)sub_140d761f0(a1->f0x140_32);
     if (v1 == NULL) {
@@ -58,8 +59,9 @@ int32_t sub_14210da30(struct class_146663950 *a1)
     }
     v6 = v7;
 L_b9:
-    if ((uint8_t)sub_14385bc40(v6) != 0) {
-        rbx = (rbx & 0xffffffffffffff00) | 1;
+    v8 = sub_14385bc40(v6);
+    rbx = (rbx & 0xffffffffffffff00) | 1;
+    if ((uint8_t)v8 != 0) {
         return rbx;
     }
     rbx = 0;

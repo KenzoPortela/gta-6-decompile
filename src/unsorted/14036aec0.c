@@ -33,7 +33,8 @@ void sub_14036aec0(uint64_t a1, struct s_14036aec0_1 *a2)
             v2 = 56;
         } else {
             v4 = 0;
-            while ((uint32_t)*(uint16_u *)((void *)v1 + (v4 << 2) + 850) << 16 != 0x720000) {
+            for (;;) {
+                if ((uint32_t)*(uint16_u *)((void *)v1 + (v4 << 2) + 850) << 16 == 0x720000) break;
                 v4 = v4 + 1;
                 if ((uint64_t)v3 == v4) {
                     v2 = 56;

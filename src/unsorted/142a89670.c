@@ -36,13 +36,13 @@ void sub_142a89670(void *a1, void *a2, void *a3, uint8_t a4, uint64_t a5)
         v2 = (void *)sub_140968480(local_128, 1);
     }
     sub_140004b40(&g_147bc7f20);
-    if ((uint8_t)VCALL(v2, 58)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 58))(v2)   == 0) {
         v3 = *(ptr_u *)&g_147bc7fc0;
     } else {
         v3 = (struct class_14631cdd0 *)VCALL(v2, 60)(v2);
     }
     v4 = v3->vt->vf85(v3, local_128);
-    v5 = (uint16_t)v4 | ((uint32_t)v3->vt->vf122(v3)   << 16);
+    v5 = (uint16_t)v4 | (((uint32_t (*)(FD_ANYARGS))v3->vt->vf122)(v3)   << 16);
     if (a3 != NULL) {
         *(uint64_u *)a3 = v3->vt->vf93(v3, v5);
     }

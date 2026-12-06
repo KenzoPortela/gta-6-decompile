@@ -3,7 +3,7 @@
 #include "unsorted/1425e5070.h"
 #include "unsorted/14002c970.h"
 
-void sub_1425e5070(uint32_t a1, uint32_t a2)
+int16_t sub_1425e5070(uint32_t a1, uint32_t a2)
 {
     uint16_t v1, v4;
     void *v2, *v5;
@@ -11,7 +11,7 @@ void sub_1425e5070(uint32_t a1, uint32_t a2)
 
     v1 = *(uint16_u *)&g_1491ac9f0;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = *(ptr_u *)&g_1491ac9e8;
     v3 = 0;
@@ -25,5 +25,5 @@ void sub_1425e5070(uint32_t a1, uint32_t a2)
         }
         v3 = v3 + 1;
     } while (v3 < v4);
-    return;
+    return v4;
 }

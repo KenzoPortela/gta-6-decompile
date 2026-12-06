@@ -11,9 +11,10 @@
 
 void sub_140529e70(struct class_1466d0f60 *a1)
 {
-    uint64_t v1, v2, v3, v4, v5;
+    uint64_t v1, v2, v3, v4, v6;
+    void *v5;
 
-    if (__builtin_expect(!!(a1->f0x190_16 == 0), 0)) {
+    if (a1->f0x190_16 == 0) {
         v1 = 0;
     } else {
         v2 = 0;
@@ -23,7 +24,7 @@ void sub_140529e70(struct class_1466d0f60 *a1)
             v2 = v2 + 1;
         } while (v2 < v1);
     }
-    if (__builtin_expect(!!(a1->f0x1c8_16 != 0), 0)) {
+    if (a1->f0x1c8_16 != 0) {
         v3 = 0;
         v4 = 0;
         do {
@@ -34,11 +35,12 @@ void sub_140529e70(struct class_1466d0f60 *a1)
         v1 = a1->f0x190_16;
     }
     if ((uint16_t)v1 != 0) {
-        v5 = 0;
+        v5 = (void *)a1 + 448;
+        v6 = 0;
         do {
-            sub_140529f60(*(uint64_u *)(a1->f0x188_64 + (v5 << 3)), (void *)a1 + 448);
-            v5 = v5 + 1;
-        } while (v5 < a1->f0x190_16);
+            sub_140529f60(*(uint64_u *)(a1->f0x188_64 + (v6 << 3)), v5);
+            v6 = v6 + 1;
+        } while (v6 < a1->f0x190_16);
     }
     return;
 }
@@ -64,7 +66,7 @@ void sub_140529f60(void *a1, struct s_140529f60_1 *a2)
     uint8_t local_60[32];
 
     local_74 = 0;
-    if (__builtin_expect(!!(a2->f0x8_16 != 0), 0)) {
+    if (a2->f0x8_16 != 0) {
         for (;;) {
             *(ptr_u *)local_70 = a2;
             *(ptr_u *)local_60 = local_70;
@@ -85,22 +87,23 @@ void sub_14052a000(struct s_14052a000_0 *a1)
 {
     uint16_t v1;
     void *v2;
-    uint32_t v3, v6;
-    uint64_t v4, v5;
+    uint64_t v3, v5, v6;
+    uint32_t v4, v7;
 
     a1->f0x50_32 = 0;
     v1 = a1->f0x48_16;
     if (v1 != 0) {
         v2 = (void *)a1->f0x40_64;
-        v3 = 0;
+        v3 = (uint32_t)v1 << 2;
         v4 = 0;
+        v5 = 0;
         do {
-            v5 = v4 + 4;
-            v6 = v3 ^ (uint32_t)((v3 >> 2) + (uint64_t)((v3 << 6) + *(uint32_u *)(v2 + v4)) + 0xffffffff9e3779b9);
-            a1->f0x50_32 = v6;
-            v3 = v6;
-            v4 = v5;
-        } while ((uint32_t)v1 << 2 != v4);
+            v6 = v5 + 4;
+            v7 = v4 ^ (uint32_t)((v4 >> 2) + (uint64_t)((v4 << 6) + *(uint32_u *)(v2 + v5)) + 0xffffffff9e3779b9);
+            a1->f0x50_32 = v7;
+            v4 = v7;
+            v5 = v6;
+        } while (v3 != v5);
     }
     return;
 }

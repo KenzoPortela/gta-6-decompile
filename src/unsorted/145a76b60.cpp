@@ -8,10 +8,10 @@
 #include "unsorted/145a76ba0.h"
 #include "unsorted/145a76bc0.h"
 
-void sub_145a76b60(void)
+int32_t sub_145a76b60(void)
 {
-    sub_145a76ba0(((struct s_140958260_33 *)(&g_14a02d040)));
-    sub_145a76bc0(((struct s_145a76bc0_0 *)(&g_14a02d058)));
+    sub_145a76ba0(&g_14a02d040);
+    sub_145a76bc0(&g_14a02d058);
     ((struct class_1466c8670 *)((struct class_1466c8670 *)&g_14a02d0b0))->ctor();
-    atexit(sub_144a2a7e0); return;
+    return atexit(sub_144a2a7e0);
 }

@@ -74,7 +74,7 @@ void sub_141ff1940(struct class_1463c0050 *a1, void *a2, void *a3, void *a4, uin
     v31 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v29, v29, 0, 2, 4, 6), v_shuffle32x4(v29, v29, 1, 3, 5, 7)));
     v32 = as_f32(rsqrtss(as_u32(v31)));
     v33 = f32_fma(f32_fma(v32 * v32 * v31, -0.5f, 0.5f), v32, v32);
-    v34 = as_f32((uint32_t)((fn_t)v6)(v_shuffle64x2(v13, v13, 1, 2), insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v31), 0, 32) & insert128(0xbf000000, as_u32(v33 * v31), 0, 32), 1.1754944e-38f, insert128(0xbf000000, as_u32(v33), 0, 32))) - v30;
+    v34 = as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v6))(v_shuffle64x2(v13, v13, 1, 2), insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v31), 0, 32) & insert128(0xbf000000, as_u32(v33 * v31), 0, 32), 1.1754944e-38f, insert128(0xbf000000, as_u32(v33), 0, 32))) - v30;
     v35 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v34), 0x40490fdb, 0xc0490fdb));
     v36 = fmodf(v35 + v34, 6.2831855f);
     v37 = as_f32((uint32_t)v36) - v35;

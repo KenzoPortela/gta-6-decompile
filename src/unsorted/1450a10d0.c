@@ -58,13 +58,13 @@ void sub_1450a1150(struct s_1450a1150_0 *a1)
     case 0:
         return;
     case 1:
-        sub_1426033d0(v3, v2); return;
+        sub_1426033d0(v3, v2, 80); return;
     case 2:
-        sub_1401e78f0(v3, v2); return;
+        sub_1401e78f0(v3, v2, 80); return;
     case 3:
-        sub_1401e7e10(v3, v2); return;
+        sub_1401e7e10(v3, v2, 80); return;
     case 4:
-        sub_1401e7b80(v3, v2); return;
+        sub_1401e7b80(v3, v2, 80); return;
     default:
         __unreachable();
     }

@@ -53,7 +53,7 @@ void sub_140ef9aa0(struct s_1454d08c0_0 *a1)
             v5 = v1->f0x0_64;
             if (v5 != 0) {
                 if (v1->f0x10_32 == 1) {
-                    v6 = (uint32_t)((fn_t)v5)(a1);
+                    v6 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v5))(a1);
                     v1->f0x10_32 = v6;
                     v3 = v3 | (v6 == 1);
                 }

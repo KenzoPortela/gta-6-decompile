@@ -69,17 +69,18 @@ void sub_140689280(void *a1, void *a2)
     if (v1 != NULL) {
         *(uint8_t *)v1 = 0;
     }
-    v2 = sub_144fc21d0(local_98, 0);
-    sub_140689300(a1, (uint32_t)v2);
+    ((int32_t (*)(FD_ANYARGS))sub_144fc21d0)(local_98, 0,   &v2);
+    ((void (*)(FD_ANYARGS))sub_140689300)(a1, (uint32_t)v2);
     return;
 }
 
-void sub_140689300(void *a1, uint64_t a2)
+void sub_140689300(void *a1)
 {
+    uint64_t rdx;
     uint32_t v1;
     uint32_t local_14;
 
-    sub_140689250(&local_14, a2);
+    sub_140689250(&local_14, rdx);
     v1 = local_14;
     *(uint32_u *)a1 = v1;
     if ((uint8_t)sub_140689220(v1) == 0) {

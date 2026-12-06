@@ -4,7 +4,7 @@
 #include "unsorted/14058f250.h"
 #include "unsorted/1458e6040.h"
 
-uint128_t sub_145e72f90(void)
+void sub_145e72f90(void)
 {
     sub_14058f880(&g_149ed9110);
     sub_14058f880(&g_149ed9150);
@@ -133,5 +133,5 @@ uint128_t sub_145e72f90(void)
     sub_14058f880(&g_149edb010);
     sub_14058f880(&g_149edb050);
     sub_14058f880(&g_149edb090);
-    return sub_14058f880(&g_149edb0d0);
+    sub_14058f880(&g_149edb0d0); return;
 }

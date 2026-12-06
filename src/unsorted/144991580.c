@@ -27,7 +27,7 @@ int32_t sub_144991580(struct s_140f08230_0 *a1, struct s_140f08230_1 *a2, uint32
         v3 = (struct s_144991580_32 *)sub_14366efa0(v1, local_5c, local_88);
         if (v3 == NULL) {
             v2 = 0;
-        } else if ((uint8_t)VCALL(v3, 5)(v3, 0x7352ab98)   == 0) {
+        } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 5))(v3, 0x7352ab98)   == 0) {
             v2 = 0;
         } else {
             v2 = v3->f0x20_16;

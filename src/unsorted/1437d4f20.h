@@ -121,7 +121,7 @@ struct s_1437d4f20_0;
 extern const v256_t g_146173820;
 
 void sub_1437d4f20(struct s_1437d4f20_0 *a1, uint32_t a2, uint128_t a3, uint8_t a4, uint32_t a5, uint64_t a6);
-void sub_1437d55b0(struct s_1437d55b0_0 *a1);
+uint64_t sub_1437d55b0(struct s_1437d55b0_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -24,7 +24,7 @@ int8_t class_146612cb0::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = sub_1452e3580(((struct s_14019bd30_0 *)(v2->f0x650_64)));
+    v3 = sub_1452e3580(v2->f0x650_64);
     if (v3 == 0) {
         return 0;
     }

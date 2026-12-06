@@ -13,7 +13,7 @@ void sub_144a19df0(uint32_t a1)
         v1 = *(ptr_u *)&g_14a01e730;
         if (v1 != NULL) {
             sub_14591efb0(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 56);
         }
         *(uint64_u *)&g_14a01e730 = 0;
     }

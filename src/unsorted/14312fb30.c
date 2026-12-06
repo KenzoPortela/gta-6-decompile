@@ -27,7 +27,7 @@ void sub_14312fb30(struct s_14312fb30_0 *a1, struct s_14312fb30_1 *a2, void *a3)
     if (v2 == NULL) {
         v3 = 0;
     } else {
-        v3 = (uint32_t)VCALL(v2, 6)(v2)   == 28 ? (uint64_t)v2 : 0;
+        v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 28 ? (uint64_t)v2 : 0;
     }
     *(uint64_u *)a3 = v3;
     return;

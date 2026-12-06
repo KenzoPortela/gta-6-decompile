@@ -10,9 +10,9 @@ extern "C" {
 #define s_142390850_0 s_1423907d0_0
 #define s_142390830_0 s_14020ed70_0
 #define s_1423908c0_32 s_140004ce0_1
-#define s_142390cb0_0 s_140096f50_234
+#define s_142390cb0_0 s_140096f50_229
 #define s_142390cc0_0 s_141435150_0
-#define s_142390cf0_0 s_14057eb70_73
+#define s_142390cf0_0 s_14057eb70_70
 #define s_142391030_0 s_142390c70_0
 
 struct s_1423906c0_0 {
@@ -75,9 +75,9 @@ struct s_14020ed70_0;
 struct s_1423907d0_0;
 struct s_1423908c0_1;
 struct s_142390c70_0;
-struct s_140096f50_234;
+struct s_140096f50_229;
 struct s_141435150_0;
-struct s_14057eb70_73;
+struct s_14057eb70_70;
 struct s_142390c70_0;
 
 void sub_1423906c0(struct s_1423906c0_0 *a1);

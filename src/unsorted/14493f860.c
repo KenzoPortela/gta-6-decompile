@@ -21,7 +21,7 @@ uint64_t sub_14493f860(struct s_14493f860_0 *a1, int32_t a2)
     }
     v1 = (uint64_t)(uint32_t)a2 << 3;
     v2 = *(ptr_u *)(a1->f0x90_64 + v1);
-    if ((uint8_t)VCALL(v2, 3)(v2, 1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2, 1)   != 0) {
         *(uint64_u *)&local_3b88[15184] = 0;
         v3 = a1->f0x40_32;
         local_3bc0 = 0;

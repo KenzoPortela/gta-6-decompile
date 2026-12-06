@@ -68,8 +68,7 @@ void sub_142373cc0(struct s_142373cc0_0 *a1)
     v7 = v5->f0x50_32;
     if (v7 < 0 && (((*(uint32_u *)&g_14a9437ac << 4) ^ v7) & 0x7ffffff0) != 0) {
         v8 = (uint32_t)sub_144f244b0((uint8_t)v5->f0x54_32, (uint32_t)(v7 + 1) & 0xf);
-        v9 = v5->f0x50_32;
-        v5->f0x50_32 = (uint32_t)v7 == v9 ? v8 : v9;
+        v9 = atomic_cas32((uint64_t)&v5->f0x50_32, (uint32_t)v7, v8);
         v10 = v8;
     } else {
         v10 = v7;
@@ -108,8 +107,7 @@ void sub_142373cc0(struct s_142373cc0_0 *a1)
     v20 = v18->f0x50_32;
     if (v20 < 0 && (((*(uint32_u *)&g_14a9437ac << 4) ^ v20) & 0x7ffffff0) != 0) {
         v21 = (uint32_t)sub_144f244b0((uint8_t)v18->f0x54_32, (uint32_t)(v20 + 1) & 0xf);
-        v22 = v18->f0x50_32;
-        v18->f0x50_32 = (uint32_t)v20 == v22 ? v21 : v22;
+        v22 = atomic_cas32((uint64_t)&v18->f0x50_32, (uint32_t)v20, v21);
         v23 = v21;
     } else {
         v23 = v20;

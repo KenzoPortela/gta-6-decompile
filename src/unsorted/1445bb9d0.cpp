@@ -8,20 +8,21 @@
 #include "unsorted/14503d800.h"
 #include "unsorted/1453896f0.h"
 
-void class_1466383b0::vf1(uint32_t a2)
+struct class_146639ac0 *class_1466383b0::vf1(uint32_t a2)
 {
-    void *v1, *v6;
+    struct class_146639ac0 *v1;
     struct s_14503e5c0_0 *v2;
     struct s_14503e5c0_0 *v3;
     struct s_14503e5c0_0 *v4;
     struct s_14503e5c0_0 *v5;
+    struct class_14663bde0 *v6;
 
-    v1 = ((char *)((void *)this)) - 16;
-    *(ptr_u *)v1 = (void *)&g_1466383a8;
-    this->vt = ((struct class_1466383b0_vtbl *)((void *)&g_1466383b0));
+    v1 = (void *)this - 16;
+    v1->vt = (void *)&g_1466383a8;
+    this->vt = (void *)&g_1466383b0;
     v2 = (struct s_14503e5c0_0 *)this->f0x20_64;
     if (v2 != NULL) {
-        sub_14503e5c0(v2);
+        sub_14503e5c0(v2, 176);
     }
     v3 = (struct s_14503e5c0_0 *)this->f0x18_64;
     if (v3 != NULL) {
@@ -35,10 +36,10 @@ void class_1466383b0::vf1(uint32_t a2)
     if (v5 != NULL) {
         sub_14503e5c0(v5);
     }
-    ((struct class_146639ac0 *)((struct class_146639ac0 *)v1))->dtor();
+    ((struct class_146639ac0 *)(v1))->dtor();
     if (a2 != 0) {
         v6 = *(ptr_u *)&g_14abcc310;
-        VCALL(v6, 12)(v6, v1);
+        v6->vt->vf12__purecall(v6, v1);
     }
-    return;
+    return v1;
 }

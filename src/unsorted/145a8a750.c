@@ -7,15 +7,14 @@
 #include "unsorted/141621a70.h"
 #include "unsorted/1459925e0.h"
 
-float sub_145a8a750(void *a1)
+void sub_145a8a750(void *a1)
 {
-    float v1, v2;
+    float v1;
 
     sub_145a8a780(a1);
     v1 = *(float_u *)&g_147bb9f50;
-    v2 = v1 * v1;
-    *(float_u *)&g_147bba020 = v2;
-    return v2;
+    *(float_u *)&g_147bba020 = v1 * v1;
+    return;
 }
 
 void sub_145a8a780(void *a1)

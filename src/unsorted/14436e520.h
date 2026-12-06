@@ -18,27 +18,27 @@ extern "C" {
 #define s_14436e960_1 s_1401a3360_32
 #define s_14436e990_1 s_14014bac0_33
 #define s_14436e9d0_1 s_14014bac0_33
+#define s_14436ea10_16 s_140014c20_0
 #define s_14436ea10_32 s_140014c20_0
+#define s_14436ea60_16 s_140014c20_0
 #define s_14436ea60_32 s_140014c20_0
 #define s_14436eab0_16 s_140014c20_0
-#define s_14436eab0_32 s_140014c20_0
+#define s_14436ebf0_16 s_140014c20_0
 #define s_14436ebf0_32 s_140014c20_0
 #define s_14436ec40_16 s_140014c20_0
-#define s_14436ec40_32 s_140014c20_0
 #define s_14436ed60_0 s_1408fec60_37
 #define s_14436f3f0_32 s_140001830_35
 #define s_14436f440_32 s_140001830_35
 #define s_14436f490_16 s_140014c20_0
-#define s_14436f490_32 s_140014c20_0
+#define s_14436f5b0_16 s_140014c20_0
 #define s_14436f5b0_32 s_140014c20_0
+#define s_14436f600_16 s_140014c20_0
 #define s_14436f600_32 s_140014c20_0
 #define s_14436f650_16 s_140014c20_0
-#define s_14436f650_32 s_140014c20_0
+#define s_14436f790_16 s_140014c20_0
 #define s_14436f790_32 s_140014c20_0
 #define s_14436f7e0_16 s_140014c20_0
-#define s_14436f7e0_32 s_140014c20_0
 #define s_14436f8d0_16 s_140014c20_0
-#define s_14436f8d0_32 s_140014c20_0
 #define s_1440ab850_0 s_1400525e0_35
 #define s_144da64b0_0 s_1400525e0_35
 #define s_144dec6e0_0 s_1400525e0_35
@@ -117,9 +117,9 @@ void sub_14436eee0(struct s_1440ab850_0 *a1, void *a2);
 void sub_14436ef30(struct s_1440ab850_0 *a1, void *a2);
 void sub_14436ef80(struct s_1440ab850_0 *a1, void *a2);
 uint64_t sub_14436efd0(struct s_1440ab850_0 *a1, void *a2);
-int32_t sub_14436f020(void *a1, uint32_t a2);
+void sub_14436f020(void *a1, uint32_t a2);
 void sub_14436f040(struct s_144da64b0_0 *a1, void *a2);
-uint128_t sub_14436f070(struct s_14436f070_0 *a1, struct s_14436f070_1 *a2);
+void sub_14436f070(struct s_14436f070_0 *a1, struct s_14436f070_1 *a2);
 void sub_14436f180(struct s_144da64b0_0 *a1, struct class_1466812e0 *a2);
 void sub_14436f1c0(struct s_144da64b0_0 *a1, struct class_1466812e0 *a2);
 void sub_14436f200(struct s_144da64b0_0 *a1, struct class_1466812e0 *a2);

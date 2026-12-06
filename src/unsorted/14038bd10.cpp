@@ -6,7 +6,7 @@
 #include "unsorted/14038bd20.h"
 #include "unsorted/14038c920.h"
 
-void class_1463cd390::vf2(struct s_1400016d0_33 *a2)
+uint64_t class_1463cd390::vf2(struct s_1400016d0_33 *a2)
 {
-    sub_14038bd20(this, a2); return;
+    return sub_14038bd20(this, a2);
 }

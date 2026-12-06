@@ -35,7 +35,7 @@ extern uint64_t g_148765a3c;
 extern uint32_t g_148765a98;
 extern uint32_t g_148765a9c;
 
-float sub_14154e0b0(struct s_14154e0b0_0 *a1, struct s_14154e0b0_1 *a2, struct s_14154e0b0_2 *a3, struct s_14154e0b0_3 *a4);
+void sub_14154e0b0(struct s_14154e0b0_0 *a1, struct s_14154e0b0_1 *a2, struct s_14154e0b0_2 *a3, struct s_14154e0b0_3 *a4);
 float sub_14154e300(struct s_14154e300_0 *a1);
 float sub_14154e390(struct s_14154e390_0 *a1, struct s_14154e390_1 *a2);
 int8_t sub_14154e540(struct s_14154e540_0 *a1, uint32_t a2);

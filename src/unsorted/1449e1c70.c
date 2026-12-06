@@ -19,10 +19,10 @@ void sub_1449e1c70(struct s_1449e1c70_0 *a1)
 {
     uint32_t v1, v3, v4, v5, v13, v14;
     struct s_1449e1c70_32 *v2;
-    void *v6, *v8, *v11;
+    void *v6, *v8, *v11, *v15;
     uint64_t v7, v10, v12;
     struct s_1449e1c70_33 *v9;
-    uint128_t v15;
+    uint128_t v16;
     uint8_t local_58[16];
     uint128_t local_48;
     uint128_t local_38;
@@ -70,9 +70,10 @@ void sub_1449e1c70(struct s_1449e1c70_0 *a1)
     v13 = (uint32_t)sub_1403639b0() * (uint32_t)v12;
     sub_140e001f0(v8, local_58);
     v14 = v13 + *(uint32_u *)&g_14abbef40;
-    v15 = sub_1413b1aa0(v9->f0x40_32);
+    v15 = (void *)(v10 + 72);
+    v16 = sub_1413b1aa0(v9->f0x40_32);
     local_48 = *(uint128_t *)local_58;
-    sub_143127a90(v10 + 72, v9->f0x0_32, v9->f0x24_32, v9->f0x44_32, &local_48, (uint32_t)v15, v14);
+    sub_143127a90(v15, v9->f0x0_32, v9->f0x24_32, v9->f0x44_32, &local_48, (uint32_t)v16, v14);
     *(uint8_t *)(v8 + 101) = 0;
     return;
 }

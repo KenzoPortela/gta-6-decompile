@@ -7,11 +7,11 @@
 int32_t sub_1425c7eb0(struct s_1425c7eb0_0 *a1)
 {
     uint64_t rax;
-    uint32_t v1, v4, v6, v7, v10, v11, v12, v13;
+    uint32_t v1, v4, v6, v7, v10, v12, v13, v14;
     uint64_t v2;
-    void *v3, *v8;
+    void *v3, *v8, *v11;
     uint128_t v5, v9;
-    uint8_t v14, v15;
+    uint8_t v15, v16;
 
     if (a1->f0x6c_8 == 1 && a1->f0x72_16 == 0xffff) {
         v1 = *(uint32_u *)&g_1476611b8;
@@ -29,19 +29,20 @@ int32_t sub_1425c7eb0(struct s_1425c7eb0_0 *a1)
             v9 = *(uint128_t *)v8;
             v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
             if (v10 != 0) {
-                v11 = (uint16_t)v10;
+                v11 = v8 + 16;
+                v12 = (uint16_t)v10;
                 do {
-                    v12 = ctz32(v11);
-                    if (*(uint64_u *)(v8 + 16 + (uint64_t)v12 * 24) == v2) {
-                        if ((v12 | (v7 << 4)) != -1) {
+                    v13 = ctz32(v12);
+                    if (*(uint64_u *)(v11 + (uint64_t)v13 * 24) == v2) {
+                        if ((v13 | (v7 << 4)) != -1) {
                             rax = v4;
                             goto break_b11;
                         }
                         return v4;
                     }
-                    v13 = (v11 - 1) & v11;
-                    v11 = v13;
-                } while (v11 != 0);
+                    v14 = (v12 - 1) & v12;
+                    v12 = v14;
+                } while (v12 != 0);
             }
             if (movemask8x16(v_select8x16(v9, v_neg8x16(v9), v9) & v_ne8x16(v9, 0)) != 0) {
                 return v4;
@@ -50,11 +51,11 @@ int32_t sub_1425c7eb0(struct s_1425c7eb0_0 *a1)
         }
     }
 break_b11:
-    v14 = a1->f0x6d_8;
-    if ((v14 & 5) == 1) {
-        return (rax & 0xffffffffffffff00) | v14;
+    v15 = a1->f0x6d_8;
+    if ((v15 & 5) == 1) {
+        return (rax & 0xffffffffffffff00) | v15;
     }
-    v15 = v14 & 0xfb;
-    a1->f0x6d_8 = (~v14 & 1) | v15;
-    return (rax & 0xffffffffffffff00) | v15;
+    v16 = v15 & 0xfb;
+    a1->f0x6d_8 = (~v15 & 1) | v16;
+    return (rax & 0xffffffffffffff00) | v16;
 }

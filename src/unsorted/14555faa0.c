@@ -5,7 +5,7 @@
 #include "unsorted/1401ebae0.h"
 #include "unsorted/14518c6d0.h"
 
-uint128_t sub_14555faa0(struct s_14555faa0_0 *a1, void *a2, struct s_14555faa0_2 *a3, void *a4)
+void sub_14555faa0(struct s_14555faa0_0 *a1, void *a2, struct s_14555faa0_2 *a3, void *a4)
 {
     uint128_t v1, v2, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v24, v25;
@@ -40,5 +40,5 @@ uint128_t sub_14555faa0(struct s_14555faa0_0 *a1, void *a2, struct s_14555faa0_2
     v25 = *(uint128_t *)v3;
     *(v256_u *)(a4 + 32) = *(v256_u *)a3;
     *(uint128_t *)(a4 + 64) = v25;
-    return v25;
+    return;
 }

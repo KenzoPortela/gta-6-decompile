@@ -25,12 +25,12 @@ void class_1465caa30::vf8(struct s_140a7ba40_1 *a2)
     uint64_t v11;
 
     ((struct class_1465cab40 *)((struct class_1465cab40 *)this))->vf8(a2);
-    v1 = (struct s_141d0cdf0_32 *)sub_144ecff10(((struct s_140051d40_34 *)(this->f0x8_64)));
+    v1 = (struct s_141d0cdf0_32 *)sub_144ecff10(this->f0x8_64);
     if (v1 == NULL) {
         return;
     }
     if ((this->f0x90_8 & 1) == 0) {
-        v2 = (void *)sub_144f3ea40(((struct s_14019bd30_0 *)(*(uint64_u *)(sub_144da10f0(v1->f0x9c_32) + 1632))), 64);
+        v2 = (void *)sub_144f3ea40(*(uint64_u *)(sub_144da10f0(v1->f0x9c_32) + 1632), 64);
         if (v2 == NULL) {
             return;
         }
@@ -38,16 +38,16 @@ void class_1465caa30::vf8(struct s_140a7ba40_1 *a2)
         v4 = (struct s_141d0cdf0_35 *)sub_1450fb340(v3);
         if (v4 != NULL) {
             v5 = v4->f0x30_8;
-            v6 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v5 << 3))));
+            v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v5 << 3));
             v7 = (uint32_t)(((uint64_t)v4 - v6->f0x0_64) / v6->f0x8_32) & 0x1ffff;
             v8 = (((uint32_t)v5 & 0x1f) << 17) | v7 | ((*(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2)) << 5) & 0xffc00000);
         } else {
             v8 = 0x1ffff;
         }
         this->f0x8c_32 = v8;
-        this->f0x94_32 = (uint32_t)VCALL(v2, 152)(v2);
+        this->f0x94_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 152))(v2);
         v9 = (struct s_141d0cdf0_36 *)this->f0x80_64;
-        sub_1415c7d20(((struct s_1415c7d20_0 *)(v9)), ((struct s_1415c7d20_1 *)(VCALL(v2, 150)(v2))));
+        sub_1415c7d20(v9, VCALL(v2, 150)(v2));
         v10 = VCALL(v2, 151)(v2);
         *(uint32_u *)(this->f0x80_64 + 148) = v10;
         v11 = VCALL(v2, 156)(v2);
@@ -55,7 +55,7 @@ void class_1465caa30::vf8(struct s_140a7ba40_1 *a2)
         this->f0x90_8 = this->f0x90_8 | 1;
     }
     sub_144ed0120(a2, 0, v1);
-    sub_141015ba0(a2, ((void *)(this->f0x80_64)));
+    sub_141015ba0(a2, this->f0x80_64);
     this->f0x90_8 = this->f0x90_8 | 1;
     return;
 }

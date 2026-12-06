@@ -7,7 +7,7 @@
 #include "unsorted/145220e00.h"
 #include "unsorted/1453defa0.h"
 
-void sub_1420784e0(struct s_1420784e0_0 *a1, struct s_1420784e0_1 *a2)
+void sub_1420784e0(struct s_1420784e0_0 *a1, struct s_1420784e0_1 *a2, uint64_t a3)
 {
     struct s_1420784e0_32 *v1;
     uint128_t v2;

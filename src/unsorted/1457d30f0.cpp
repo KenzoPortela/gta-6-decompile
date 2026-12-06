@@ -9,7 +9,7 @@
 #include "unsorted/1418a3aa0.h"
 #include "unsorted/145729600.h"
 
-void class_146661150::vf6(struct s_1418a4180_1 *a2)
+int32_t class_146661150::vf6(struct s_1418a4180_1 *a2)
 {
     uint32_t v1, v3, v4, v5, v9;
     struct s_1457d30f0_32 *v2;
@@ -19,37 +19,37 @@ void class_146661150::vf6(struct s_1418a4180_1 *a2)
     sub_1418a4180(this, a2);
     v1 = this->f0x1220_32;
     if (v1 == 0x1ffff) {
-        sub_145729850(((struct s_141020010_0 *)(((char *)((void *)this)) + 2176)), 1); return;
+        return sub_145729850((void *)this + 2176, 1);
     }
-    v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14a02ceb8));
+    v2 = *(ptr_u *)&g_14a02ceb8;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
     if ((v1 ^ v4) > 0x1ffff) {
-        sub_145729850(((struct s_141020010_0 *)(((char *)((void *)this)) + 2176)), 1); return;
+        return sub_145729850((void *)this + 2176, 1);
     }
     v5 = v2->f0x30_32;
     if ((v4 & v5) != v5) {
-        sub_145729850(((struct s_141020010_0 *)(((char *)((void *)this)) + 2176)), 1); return;
+        return sub_145729850((void *)this + 2176, 1);
     }
     v6 = (void *)v2->f0x0_64;
     if (v6 == NULL) {
-        sub_145729850(((struct s_141020010_0 *)(((char *)((void *)this)) + 2176)), 1); return;
+        return sub_145729850((void *)this + 2176, 1);
     }
-    v7 = ((char *)(v6)) + v3 * v2->f0x8_32;
-    if (*(uint32_u *)(((char *)(v7)) + 0x2b58) != 1) {
-        sub_145729850(((struct s_141020010_0 *)(((char *)((void *)this)) + 2176)), 1); return;
+    v7 = v6 + v3 * v2->f0x8_32;
+    if (*(uint32_u *)(v7 + 0x2b58) != 1) {
+        return sub_145729850((void *)this + 2176, 1);
     }
-    v8 = ((char *)(v7)) + 0xb1c8;
+    v8 = v7 + 0xb1c8;
     v9 = *(uint32_u *)v8;
     *(uint32_u *)v8 = v9 - 1;
     if (v9 == 1) {
-        v10 = ((char *)(v7)) + 0xb242;
+        v10 = v7 + 0xb242;
         *(uint8_t *)v10 = *(uint8_t *)v10 & 0xbf;
     }
-    v11 = ((struct s_14001b020_1 *)(*(ptr_u *)&g_149e40e40));
-    v12 = ((char *)(v7)) + 0xb1cc;
+    v11 = *(ptr_u *)&g_149e40e40;
+    v12 = v7 + 0xb1cc;
     if (*(uint32_u *)v12 == (uint32_t)(((uint64_t)a2 - v11->f0x0_64) / v11->f0x8_32)) {
         *(uint32_u *)v12 = 0xffffffff;
     }
-    sub_145729850(((struct s_141020010_0 *)(((char *)((void *)this)) + 2176)), 1); return;
+    return sub_145729850((void *)this + 2176, 1);
 }

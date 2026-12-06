@@ -6,7 +6,7 @@
 #include "unsorted/144ecc4f0.h"
 #include "unsorted/144ecc7f0.h"
 
-uint64_t sub_14555eb70(struct s_14555eb70_0 *a1, uint32_t a2, uint32_t a3)
+void sub_14555eb70(struct s_14555eb70_0 *a1, uint32_t a2, uint32_t a3)
 {
     struct s_14555eb70_32 *v1;
     struct s_14555eb70_33 *v2;
@@ -14,7 +14,7 @@ uint64_t sub_14555eb70(struct s_14555eb70_0 *a1, uint32_t a2, uint32_t a3)
 
     v1 = (struct s_14555eb70_32 *)a1->f0x28_64;
     if (a1->f0x8_32 != 0) {
-        return sub_144ecc510(v1, a3, a2);
+        sub_144ecc510(v1, a3, a2); return;
     }
     v2 = *(ptr_u *)&g_148759d00;
     v3 = *(ptr_u *)(g_1475e7540 + ((uint64_t)a1->f0x3e_8 << 3));
@@ -25,5 +25,5 @@ uint64_t sub_14555eb70(struct s_14555eb70_0 *a1, uint32_t a2, uint32_t a3)
         *(uint128_u *)v4 = *(uint128_u *)v3;
         *(uint128_u *)(v4 + 16) = *(uint128_u *)(v3 + 16);
     }
-    return sub_144ecc830(v1->f0x18_64, 0);
+    sub_144ecc830(v1->f0x18_64, 0); return;
 }

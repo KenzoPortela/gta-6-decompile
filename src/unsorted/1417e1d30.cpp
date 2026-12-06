@@ -16,10 +16,13 @@ int8_t class_146609ef0::vf4(struct s_14004dc20_0 *a2)
     uint32_t local_14;
 
     v1 = (struct s_1417e1d30_32 *)sub_144e6ea20(a2, this->f0x10_32);
-    if (v1 == NULL || !(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+    if (v1 == NULL) {
         return 0;
     }
-    v2 = (struct s_1417e1e50_0 *)sub_144fa4e80(v1->f0x9c_32);
+    if (!(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+        return 0;
+    }
+    v2 = (struct s_1417e1e50_0 *)sub_144fa4e80(v1->f0x9c_32, 28);
     if (v2 == NULL) {
         return 0;
     }

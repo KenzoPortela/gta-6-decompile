@@ -14,7 +14,7 @@ int8_t sub_1419afe80(void *a1, void *a2, uint64_t a3)
     if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v1 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) != 0) {
         v2 = 0;
     } else {
-        ((void (*)(FD_ANYARGS))sub_1419afef0)(v1, v_shuffle32x4(v1, v1, 1, 1, 3, 3), v_shuffle64x2(v1, v1, 1, 2), &local_11, a3,   &v3);
+        sub_1419afef0(v1, v_shuffle32x4(v1, v1, 1, 1, 3, 3), v_shuffle64x2(v1, v1, 1, 2), &local_11, a3,   &v3);
         *(uint32_u *)a2 = v3;
         v2 = local_11;
     }

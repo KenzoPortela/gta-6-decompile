@@ -18,7 +18,8 @@ void sub_145a30bf0(struct s_145a30bf0_0 *a1, uint32_t a2)
 {
     struct s_145a30bf0_32 *v1;
     uint64_t v2, v4;
-    void *v3, *v5;
+    void *v3;
+    struct class_14663bde0 *v5;
     uint8_t local_a0[144];
 
     v1 = (struct s_145a30bf0_32 *)a1->f0x50_64;
@@ -32,7 +33,7 @@ void sub_145a30bf0(struct s_145a30bf0_0 *a1, uint32_t a2)
     }
     sub_140d3d2f0(a1, 6, local_a0, *(uint64_u *)&local_a0[128], *(uint64_u *)&local_a0[136], v4, 0, 0);
     v5 = *(ptr_u *)&g_14abcc310;
-    VCALL(v5, 12)(v5, *(uint64_u *)&local_a0[32]);
+    v5->vt->vf12__purecall(v5, *(uint64_u *)&local_a0[32]);
     return;
 }
 

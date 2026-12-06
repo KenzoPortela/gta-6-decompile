@@ -3,7 +3,7 @@
 #include "unsorted/1432e8e30.h"
 #include "unsorted/140216b30.h"
 
-void *class_146655fc0::sub_1432e8e30()
+void *class_146655fc0::sub_1432e8e30(uint64_t x1)
 {
-    return ((char *)((void *)this)) + 584;
+    return (void *)this + 584;
 }

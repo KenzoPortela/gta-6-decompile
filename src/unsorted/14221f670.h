@@ -11,7 +11,7 @@ void *sub_14221f710(void *a1, void *a2, int32_t a3);
 int8_t sub_14221f7c0(uint8_t a1);
 int32_t sub_14221f7d0(void *a1, void *a2);
 int32_t sub_14221f840(void *a1, int32_t a2);
-int32_t sub_14221f880(void *a1, void *a2);
+void sub_14221f880(void *a1, void *a2);
 int32_t sub_14221f8e0(void *a1, void *a2);
 int32_t sub_14221f960(void *a1);
 void *sub_14221f9a0(void *a1, uint32_t a2);

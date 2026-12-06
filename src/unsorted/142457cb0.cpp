@@ -15,10 +15,10 @@ int8_t class_1461d87a0::vf6()
 
     v1 = (struct s_14241fe60_1 *)this->f0x20_64;
     if (v1 != NULL) {
-        local_68 = *(uint128_t *)(((char *)((void *)this)) + 48);
-        sub_14241fe60(((struct s_14241fe60_0 *)(local_58)), v1, &local_68);
-        this->f0x40_32 = (uint32_t)sub_14241ff60(((struct s_14241ff60_0 *)(local_58)));
-        sub_1403c9020(((struct s_140008d40_0 *)(local_48)));
+        local_68 = *(uint128_t *)((void *)this + 48);
+        sub_14241fe60(local_58, v1, &local_68);
+        this->f0x40_32 = (uint32_t)sub_14241ff60(local_58);
+        sub_1403c9020(local_48);
     }
     return v1 != NULL;
 }

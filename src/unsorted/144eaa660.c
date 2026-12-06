@@ -12,9 +12,9 @@
 void sub_144eaa660(struct s_144eaa660_0 *a1)
 {
     struct s_144eaa660_32 *v1;
-    uint32_t v2, v4;
+    uint32_t v2, v4, v5;
     uint64_t v3;
-    uint8_t v5;
+    uint8_t v6;
     uint32_t local_54;
     uint8_t local_50[12];
     uint64_t local_40;
@@ -42,12 +42,13 @@ void sub_144eaa660(struct s_144eaa660_0 *a1)
         sub_144eaa760(local_50);
         v4 = *(uint32_u *)&local_50[8];
         v1 = *(ptr_u *)local_50;
+        v5 = (__clobbered_rcx & 0xffffffffffffff00) | (uint8_t)(v4 != -1);
         if (v1 == NULL) {
-            v5 = v4 != -1;
+            v6 = v5;
         } else {
-            v5 = 1;
+            v6 = 1;
         }
         v3 = v4;
-    } while (v5 != 0);
+    } while (v6 != 0);
     return;
 }

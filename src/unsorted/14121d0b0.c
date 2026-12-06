@@ -5,7 +5,7 @@
 #include "unsorted/14044f330.h"
 #include "unsorted/145647140.h"
 
-void sub_14121d0b0(struct class_14634d3f0 *a1)
+uint64_t sub_14121d0b0(struct class_14634d3f0 *a1)
 {
     uint32_t v1, v4, v5, v6;
     uint64_t v2, v7, v8, v9;
@@ -16,11 +16,11 @@ void sub_14121d0b0(struct class_14634d3f0 *a1)
     v1 = a1->f0x90_32;
     v2 = (uint64_t)v1 & 0x1ffff;
     if (v2 == 0x1ffff) {
-        return;
+        return v2;
     }
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
-        return;
+        return v2;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
     if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
@@ -33,9 +33,9 @@ void sub_14121d0b0(struct class_14634d3f0 *a1)
                 *(uint32_u *)&local_4020[16384] = 0;
                 v9 = v7 + v8;
                 a1->vt->vf6__purecall(a1, v9, local_4020, v6);
-                a1->vt->vf9(a1, v9, local_4020);
+                v2 = a1->vt->vf9(a1, v9, local_4020);
             }
         }
     }
-    return;
+    return v2;
 }

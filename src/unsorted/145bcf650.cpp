@@ -12,7 +12,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145da9b20.h"
 
-void sub_145bcf650(void)
+int32_t sub_145bcf650(void)
 {
     uint64_t v1, v2, v3;
 
@@ -49,5 +49,5 @@ void sub_145bcf650(void)
     *(v256_u *)&g_1492ab2d0 = v256(0, 0, 0, 0);
     *(ptr_u *)&g_1492ab2a0 = (void *)&g_1492ab288;
     *(uint64_u *)&g_1492ab290 = v3;
-    atexit(sub_143bde600); return;
+    return atexit(sub_143bde600);
 }

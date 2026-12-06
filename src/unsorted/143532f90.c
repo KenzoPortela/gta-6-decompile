@@ -6,11 +6,11 @@
 #include "unsorted/144d9f7c0.h"
 #include "unsorted/144f136d0.h"
 
-float sub_143532f90(void *a1, void *a2, uint8_t a3, float a4, uint64_t a5)
+void sub_143532f90(void *a1, void *a2, uint8_t a3, float a4, uint64_t a5)
 {
     struct s_143532f90_33 *v1;
     bool v2;
-    float v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v14;
+    float v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
     struct s_143532f90_32 *v13;
 
     v1 = (struct s_143532f90_33 *)a5;
@@ -53,7 +53,6 @@ float sub_143532f90(void *a1, void *a2, uint8_t a3, float a4, uint64_t a5)
         }
     }
     *(float_u *)a1 = v10 * *(float_u *)a1;
-    v14 = v12 * *(float_u *)a2;
-    *(float_u *)a2 = v14;
-    return v14;
+    *(float_u *)a2 = v12 * *(float_u *)a2;
+    return;
 }

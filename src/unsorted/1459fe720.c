@@ -7,9 +7,10 @@
 #include "unsorted/1413b3f10.h"
 #include "unsorted/14487ac20.h"
 
-void sub_1459fe720(struct s_1459fe720_0 *a1)
+uint64_t sub_1459fe720(struct s_1459fe720_0 *a1)
 {
     uint32_t v1;
+    uint64_t v2;
     uint32_t local_2c;
     uint8_t local_28[32];
 
@@ -19,7 +20,7 @@ void sub_1459fe720(struct s_1459fe720_0 *a1)
     *(ptr_u *)&local_28[8] = (void *)sub_14487ac20;
     *(ptr_u *)&local_28[16] = (void *)sub_1413b41f0;
     *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-    sub_140242550(local_28);
+    v2 = sub_140242550(local_28);
     a1->f0x128_32 = 0;
-    return;
+    return v2;
 }

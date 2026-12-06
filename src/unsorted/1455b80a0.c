@@ -9,9 +9,9 @@ void *sub_1455b80a0(uint64_t a1)
 {
     uint32_t v1, v4;
     struct s_1455b80a0_32 *v2;
-    uint64_t v3, v6;
+    uint64_t v3, v6, v7;
     void *v5;
-    struct s_1455b80a0_33 *v7;
+    struct s_1455b80a0_33 *v8;
 
     v1 = *(uint32_u *)&g_14a020ec4;
     if (v1 == 0) {
@@ -29,14 +29,15 @@ void *sub_1455b80a0(uint64_t a1)
     v4 = v2->f0x1c_32;
     if (v4 != 0) {
         v5 = (void *)v2->f0x20_64;
-        v6 = 0;
+        v6 = (uint64_t)v4 << 3;
+        v7 = 0;
         do {
-            v7 = *(ptr_u *)(v5 + v6);
-            if (v7->f0x18_64 == a1) {
-                return (void *)v7;
+            v8 = *(ptr_u *)(v5 + v7);
+            if (v8->f0x18_64 == a1) {
+                return (void *)v8;
             }
-            v6 = v6 + 8;
-        } while ((uint64_t)v4 << 3 != v6);
+            v7 = v7 + 8;
+        } while (v6 != v7);
     }
     return NULL;
 }

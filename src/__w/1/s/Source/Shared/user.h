@@ -39,7 +39,7 @@ extern "C" {
 #define s_145615990_34 s_140001550_33
 #define s_145615990_35 s_140001550_33
 #define s_145615990_38 s_140007210_32
-#define s_145615990_39 s_140003ab0_36
+#define s_145615990_39 s_140001140_32
 #define s_145615990_40 s_140003fc0_36
 #define s_145615e70_32 s_140003fc0_36
 #define s_145615ef0_32 s_140003fc0_36
@@ -57,7 +57,7 @@ extern "C" {
 #define s_145616820_33 s_140003fc0_36
 #define s_145616820_34 s_140a9ef80_0
 #define s_145616c10_0 s_140594db0_1
-#define s_145616d50_32 s_140003ab0_36
+#define s_145616d50_32 s_140001140_32
 #define s_145616d50_33 s_1401850f0_32
 #define s_145616d50_34 s_14018ce40_0
 #define s_145617170_0 s_140594db0_1
@@ -213,7 +213,7 @@ struct s_145616d50_1;
 struct s_140594db0_1;
 
 void *xbox__services__User__WrapHandle(void *a1, uint64_t a2);
-void *xbox__services__User__Copy(void *a1, void *a2);
+void xbox__services__User__Copy(void *a1, void *a2);
 uint64_t sub_145615980(struct s_145615980_0 *a1);
 uint64_t xbox__services__User__GetTokenAndSignature(struct s_145615990_0 *a1, struct s_145615990_1 *a2, struct s_145615990_2 *a3, struct s_145615990_3 *a4, uint64_t a5, uint64_t a6, uint8_t a7, uint64_t a8);
 void sub_145615e70(uint64_t a1);
@@ -223,8 +223,8 @@ struct s_145616820_1 *xbox__services__User__GetGamertagComponent(void *a1, struc
 void *sub_145616ae0(struct s_145616ae0_0 *a1, void *a2);
 void sub_145616c10(struct s_145616c10_0 *a1, uint64_t a2);
 void sub_145616cc0(struct s_145616cc0_0 *a1);
-void sub_145616d50(uint64_t a1, struct s_145616d50_1 *a2);
-void sub_145617160(struct s_145616d50_1 *a1);
+uint64_t sub_145616d50(uint64_t a1, struct s_145616d50_1 *a2);
+uint64_t sub_145617160(struct s_145616d50_1 *a1);
 void sub_145617170(struct s_145617170_0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus

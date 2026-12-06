@@ -33,20 +33,21 @@ void sub_143c24c90(uint32_t a1, float a2)
     struct s_143c24c90_32 *v1;
     uint32_t v2;
     void *v3;
-    uint64_t v4;
-    struct s_143c24c90_33 *v5;
+    uint64_t v4, v5;
+    struct s_143c24c90_33 *v6;
 
     v1 = (struct s_143c24c90_32 *)sub_145162130(a1);
     if (v1 != NULL) {
         v2 = v1->f0x2c_32;
         if (v2 != 0) {
             v3 = (void *)v1->f0x30_64;
-            v4 = 0;
+            v4 = (uint64_t)v2 << 3;
+            v5 = 0;
             do {
-                v5 = (struct s_143c24c90_33 *)sub_1407c11b0(v1, *(uint64_u *)(v3 + v4), 0);
-                v4 = v4 + 8;
-                v5->f0xc_32 = as_u32(a2);
-            } while ((uint64_t)v2 << 3 != v4);
+                v6 = (struct s_143c24c90_33 *)sub_1407c11b0(v1, *(uint64_u *)(v3 + v5), 0);
+                v5 = v5 + 8;
+                v6->f0xc_32 = as_u32(a2);
+            } while (v4 != v5);
         }
     }
     return;

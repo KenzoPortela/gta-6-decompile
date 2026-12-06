@@ -20,7 +20,7 @@ void *sub_1422a6070(uint64_t a1, void *a2);
 int32_t sub_1422a6090(void);
 uint64_t sub_1422a60a0(void);
 void sub_1422a60b0(struct s_1422a60b0_0 *a1, uint64_t a2, uint64_t a3);
-void sub_1422a6420(struct s_1422a6420_0 *a1, uint32_t a2);
+void *sub_1422a6420(struct s_1422a6420_0 *a1, uint32_t a2);
 void sub_1422a65b0(void *a1);
 
 #ifdef __cplusplus

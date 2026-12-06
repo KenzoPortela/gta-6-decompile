@@ -26,7 +26,7 @@ struct s_145b16d10_0 *sub_145b16d10(struct s_145b16d10_0 *a1, struct s_145b16d10
 void sub_145b16d60(struct s_145b16d60_0 *a1, struct s_145b16d60_1 *a2)
 {
     uint16_t v1, v2, v4;
-    uint64_t v3, v5, v6;
+    uint64_t v3, v5, v6, v7;
 
     v1 = a1->f0x8_16;
     v2 = a2->f0x8_16;
@@ -48,11 +48,12 @@ void sub_145b16d60(struct s_145b16d60_0 *a1, struct s_145b16d60_1 *a2)
         return;
     }
     v5 = a2->f0x0_64;
-    v6 = 0;
+    v6 = (uint64_t)((uint32_t)v4 << 5) * 5;
+    v7 = 0;
     for (;;) {
-        memcpy(v3 + v6, v5 + v6, 160);
-        v6 = v6 + 160;
-        if ((uint64_t)((uint32_t)v4 << 5) * 5 == v6) {
+        memcpy(v3 + v7, v5 + v7, 160);
+        v7 = v7 + 160;
+        if (v6 == v7) {
             return;
         }
     }

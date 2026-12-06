@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/144605d30.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/140080df0.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/140ac20f0.h"
 #include "unsorted/144605c90.h"
 #include "unsorted/144da10f0.h"
@@ -35,7 +35,7 @@ uint64_t class_1466453e0::vf4()
     if (v5 == NULL) {
         v6 = 0xbf800000;
     } else {
-        if ((uint8_t)VCALL(v5, 132)(v5)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 132))(v5)   != 0) {
             v6 = 0x3f800000;
         } else {
             v6 = 0;
@@ -44,7 +44,7 @@ uint64_t class_1466453e0::vf4()
     }
     v7 = (void *)sub_144f3ea40(v4, 160);
     if (v7 != NULL) {
-        if ((uint8_t)VCALL(v7, 132)(v7)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 132))(v7)   != 0) {
             v6 = 0;
         } else {
             v6 = 0x3f800000;

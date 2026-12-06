@@ -11,6 +11,6 @@ void sub_145767910(struct s_145767910_0 *a1)
 {
     sub_140e95420(a1);
     sub_145309ff0(a1, 0);
-    sub_140beb530(a1);
+    sub_140beb530(a1, 0);
     sub_141511fc0(*(uint64_u *)(a1->f0x20_64 + 56)); return;
 }

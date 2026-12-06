@@ -5,19 +5,19 @@
 #include "unsorted/140007210.h"
 #include "unsorted/140c80690.h"
 
-void sub_143b97500(uint32_t a1)
+uint64_t sub_143b97500(uint32_t a1)
 {
-    sub_143b97620(a1); return;
+    return sub_143b97620(a1);
 }
 
-void sub_143b97510(uint32_t a1)
+uint64_t sub_143b97510(uint32_t a1)
 {
-    sub_143b975a0(a1); return;
+    return sub_143b975a0(a1);
 }
 
-void sub_143b97520(uint32_t a1)
+uint64_t sub_143b97520(uint32_t a1)
 {
-    sub_143b97530(a1); return;
+    return sub_143b97530(a1);
 }
 
 uint64_t sub_143b97530(uint32_t a1)

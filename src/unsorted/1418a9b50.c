@@ -4,16 +4,16 @@
 #include "unsorted/1418a9c10.h"
 #include "unsorted/14518c6d0.h"
 
-uint64_t sub_1418a9b50(struct s_1418a9b50_0 *a1, void *a2, uint128_t a3)
+void *sub_1418a9b50(struct s_1418a9b50_0 *a1, void *a2, uint128_t a3)
 {
     uint128_t v1, v2, v3, v5, v6, v7;
-    uint64_t v4;
+    void *v4;
     uint8_t local_88[64];
 
     v1 = sub_14519d310(a1->f0x24_32, a1->f0x28_64, a3);
     v2 = sub_14519d310(a1->f0x44_32, a1->f0x48_64, a3);
     v3 = sub_14519d310(a1->f0x64_32, a1->f0x68_64, a3);
-    v4 = sub_1418a9c10(a1, local_88);
+    v4 = (void *)sub_1418a9c10(a1, local_88);
     v5 = (uint32_t)v1;
     v6 = (uint32_t)v2;
     v7 = (uint32_t)v3;

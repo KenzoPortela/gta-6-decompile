@@ -14,7 +14,7 @@ void sub_143e953f0(uint32_t a1, uint8_t a2)
     if (v1 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v1, 17)(v1)   == 0 && v1->f0x2b58_32 == 1) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   == 0 && v1->f0x2b58_32 == 1) {
         if ((uint8_t)sub_1452dd4c0(v1->f0xb1b4_32, v1->f0xb1b8_32) != 0) {
             sub_142f47c80(v1, a2); return;
         }

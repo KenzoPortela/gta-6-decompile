@@ -1,7 +1,6 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141b332b0.h"
-uint64_t std__basic_streambuf_char_struct_std_char_traits_char__sputc(FD_ANYARGS);
 
 void *sub_141b332b0(void *a1, void *a2)
 {
@@ -43,7 +42,7 @@ void *sub_141b332b0(void *a1, void *a2)
             v14 = v11 + 1;
             for (;;) {
                 v15 = a1 + *(int32_u *)(*(uint64_u *)a1 + 4);
-                if ((uint32_t)((fn_t)v13)(*(uint64_u *)(v15 + 72), *(uint8_t *)(v15 + 88))   == -1) goto L_b24;
+                if (((uint32_t (*)(FD_ANYARGS))((fn_t)v13))(*(uint64_u *)(v15 + 72), *(uint8_t *)(v15 + 88))   == -1) goto L_b24;
                 v14 = v14 - 1;
                 if (v14 <= 1) {
                     v7 = *(int32_u *)(*(uint64_u *)a1 + 4);
@@ -60,7 +59,7 @@ void *sub_141b332b0(void *a1, void *a2)
             v19 = v12 + 1;
             for (;;) {
                 v20 = a1 + *(int32_u *)(*(uint64_u *)a1 + 4);
-                if ((uint32_t)((fn_t)v18)(*(uint64_u *)(v20 + 72), *(uint8_t *)(v20 + 88))   == -1) break;
+                if (((uint32_t (*)(FD_ANYARGS))((fn_t)v18))(*(uint64_u *)(v20 + 72), *(uint8_t *)(v20 + 88))   == -1) break;
                 v19 = v19 - 1;
                 if (v19 <= 1) goto L_b8;
             }

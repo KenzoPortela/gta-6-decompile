@@ -37,13 +37,16 @@ uint64_t sub_144f20110(struct s_144f20110_0 *a1)
         }
     }
     if (v5) {
-        return sub_144f201c0(v4);
+        v7 = v4;
+        return sub_144f201c0(v7);
     }
     v8 = v2->f0x108_32;
     if (v8 != v4 && (v3->f0x11_8 & 8) != 0 && v3->f0x8e8_64 != 0) {
-        return sub_144f201c0(v8);
+        v7 = v8;
+        return sub_144f201c0(v7);
     }
-    return sub_144f201c0(v4);
+    v7 = v4;
+    return sub_144f201c0(v7);
 }
 
 void *sub_144f201c0(uint64_t a1)

@@ -12,13 +12,13 @@ struct class_14637bdf0 *class_14637bdf0::ctor()
     struct class_14637bdf0 *self = this;
     ((struct class_14637d140 *)((struct class_14637d140 *)self))->ctor();
     ((struct class_14637ff80 *)((struct class_14637ff80 *)&self->f0x70_64))->ctor();
-    *(uint128_t *)(((char *)((void *)self)) + 160) = 0;
+    *(uint128_t *)((void *)self + 160) = 0;
     self->f0xb0_32 = 0;
     self->f0x70_64 = (uint64_t)&g_146383250;
-    *(v256_u *)(((char *)((void *)self)) + 192) = v256(0, 0, 0, 0);
-    self->vt = ((struct class_14637bdf0_vtbl *)((void *)&g_14637bdf0));
-    *(uint128_t *)(((char *)((void *)self)) + 224) = 0;
-    *(uint128_u *)(((char *)((void *)self)) + 236) = 0;
+    *(v256_u *)((void *)self + 192) = v256(0, 0, 0, 0);
+    self->vt = (void *)&g_14637bdf0;
+    *(uint128_t *)((void *)self + 224) = 0;
+    *(uint128_u *)((void *)self + 236) = 0;
     self->f0xfc_32 = 0x1ffff;
     self->f0x104_32 = 0;
     self->f0x108_8 = 0;

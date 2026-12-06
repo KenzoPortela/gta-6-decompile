@@ -20,7 +20,7 @@ int32_t sub_142cfdb00(struct s_142cfdb00_0 *a1)
             if (v3 >= a1->f0x68_32) goto continue_b5;
             v4 = *(ptr_u *)((void *)a1 + (v3 << 3) + 32);
             if (v4 != NULL) {
-                if ((uint8_t)VCALL(v4, 50)(v4)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 50))(v4)   != 0) {
                     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
                 }
             }

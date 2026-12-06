@@ -106,8 +106,8 @@ void sub_145298fe0(struct s_145298fe0_0 *a1, uint32_t a2, struct s_144e6e530_1 *
             }
         }
         v20 = (uint64_t)(v19 >> 4) * 144 + (uint64_t)v12 + ((uint64_t)(v19 & 0xf) << 3);
-        if (v20 == (uint64_t)(a1->f0x0_32 & 0xfffffff) * 144 + a1->f0x10_64) break;
         v17 = (struct s_145298fe0_33 *)(v20 + 16);
+        if (v20 == (uint64_t)(a1->f0x0_32 & 0xfffffff) * 144 + a1->f0x10_64) break;
         v14 = v19;
     }
     return;

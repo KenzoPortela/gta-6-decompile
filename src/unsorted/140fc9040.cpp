@@ -22,7 +22,7 @@ uint64_t class_1466fdb10::vf6(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5
         v3 = a6;
         *(uint64_u *)local_38 = bswap64(bswap64(this->f0x20_64) + add_carry_u64(v2, v3));
         *(uint64_u *)&local_38[8] = bswap64(v2 + v3);
-        if ((uint8_t)this->vt->vf5(this, local_38, 16)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf5)(this, local_38, 16)   == 0) {
             return 0;
         }
     }

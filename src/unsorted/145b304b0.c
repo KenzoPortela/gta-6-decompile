@@ -12,15 +12,15 @@
 #include "unsorted/144dda430.h"
 #include "unsorted/145171a20.h"
 
-void sub_145b304b0(uint32_t a1)
+int32_t sub_145b304b0(uint32_t a1)
 {
-    sub_145b304c0(a1); return;
+    return sub_145b304c0(a1);
 }
 
-void sub_145b304c0(uint32_t a1)
+int32_t sub_145b304c0(uint32_t a1)
 {
     bool v1;
-    uint64_t v2, v7, v9, v13, v16, v17, v18, v19;
+    uint64_t v2, v7, v9, v13, v16, v17, v18, v19, v20;
     struct s_145b304c0_32 *v3;
     struct s_1425abee0_0 *v4, *v12;
     uint32_t v5, v8;
@@ -76,24 +76,25 @@ void sub_145b304c0(uint32_t a1)
         v14 = *(ptr_u *)&g_147599ed0;
         v15 = *(uint16_u *)&g_147599ed8;
         if (v15 != 0) {
-            v16 = 0;
+            v16 = (uint64_t)v15 << 2;
+            v17 = 0;
             do {
-                if (*(uint32_u *)(v14 + v16) == (uint32_t)v13) goto continue_b8;
-                v16 = v16 + 4;
-            } while ((uint64_t)v15 << 2 != v16);
+                if (*(uint32_u *)(v14 + v17) == (uint32_t)v13) goto continue_b8;
+                v17 = v17 + 4;
+            } while (v16 != v17);
         }
-        v17 = sub_1425abee0(v12, v11, (uint32_t)v9);
+        v18 = sub_1425abee0(v12, v11, (uint32_t)v9);
         if (v15 != *(uint16_u *)&g_147599eda) {
-            v18 = v15;
             v19 = v15;
+            v20 = v15;
         } else {
             sub_140dcd300(&g_147599ed0, (uint64_t)v15 + 16, v15);
-            v18 = *(uint16_u *)&g_147599ed8;
+            v19 = *(uint16_u *)&g_147599ed8;
             v14 = *(ptr_u *)&g_147599ed0;
-            v19 = v18;
+            v20 = v19;
         }
-        *(uint16_u *)&g_147599ed8 = (uint32_t)v18 + 1;
-        *(uint32_u *)(v14 + (v19 << 2)) = v17;
+        *(uint16_u *)&g_147599ed8 = (uint32_t)v19 + 1;
+        *(uint32_u *)(v14 + (v20 << 2)) = v18;
     }
-    return;
+    return v9;
 }

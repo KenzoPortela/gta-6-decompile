@@ -6,14 +6,14 @@
 #include "unsorted/141a1b690.h"
 #include "unsorted/145282af0.h"
 
-void sub_1418a5250(uint64_t a1, struct s_1418a5250_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6)
+int32_t sub_1418a5250(uint64_t a1, struct s_1418a5250_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
-    uint8_t v1, v2;
+    uint8_t v1;
+    uint32_t v2, v7, v8;
     struct s_1418a5250_32 *v3;
     struct s_1418a5250_33 *v4;
     struct s_1418a5250_34 *v5;
     uint64_t v6;
-    uint32_t v7;
     uint64_t local_40;
     uint64_t local_38;
     uint64_t local_30;
@@ -23,15 +23,15 @@ void sub_1418a5250(uint64_t a1, struct s_1418a5250_1 *a2, uint64_t a3, uint64_t 
     local_30 = 0xfff8000000000000;
     v1 = a2->f0xb8_8;
     if (v1 != 0) {
-        v2 = v1;
+        v2 = ((uint64_t)0xfff8000000000000 & 0xffffffffffffff00) | v1;
     } else {
         v3 = (struct s_1418a5250_32 *)a6;
         sub_1418a5300(&local_30, v3->f0x10_64, v3->f0x30_64);
         v4 = (struct s_1418a5250_33 *)local_40;
-        v2 = v4->f0xb8_8;
+        v2 = ((uint64_t)v4 & 0xffffffffffffff00) | v4->f0xb8_8;
     }
-    if ((v2 & 1) != 0) {
-        return;
+    if (((uint8_t)v2 & 1) != 0) {
+        return v2;
     }
     v5 = (struct s_1418a5250_34 *)local_38;
     v6 = local_30;
@@ -43,12 +43,13 @@ void sub_1418a5250(uint64_t a1, struct s_1418a5250_1 *a2, uint64_t a3, uint64_t 
             sub_145282af0(v5);
         }
     }
-    v5->f0x0_32 = (v5->f0x0_32 & 0xffffffe0) | 4;
+    v8 = (v5->f0x0_32 & 0xffffffe0) | 4;
+    v5->f0x0_32 = v8;
     v5->f0x10_64 = v6;
-    return;
+    return v8;
 }
 
-double sub_1418a5300(void *a1, uint128_t a2, uint128_t a3)
+void sub_1418a5300(void *a1, uint128_t a2, uint128_t a3)
 {
     uint128_t v1;
 
@@ -62,5 +63,5 @@ double sub_1418a5300(void *a1, uint128_t a2, uint128_t a3)
         v1 = 0x3ff0000000000000;
     }
     *(uint64_u *)a1 = v1;
-    return as_f64((uint64_t)v1);
+    return;
 }

@@ -8,7 +8,7 @@
 #include "unsorted/145265ec0.h"
 #include "unsorted/145265ed0.h"
 
-void sub_145265e20(struct s_145265e20_0 *a1, uint64_t a2)
+uint64_t sub_145265e20(struct s_145265e20_0 *a1, uint64_t a2)
 {
     uint64_t v1;
     struct s_145265e40_0 *v2;
@@ -16,9 +16,9 @@ void sub_145265e20(struct s_145265e20_0 *a1, uint64_t a2)
     v1 = a1->f0x0_64;
     v2 = (struct s_145265e40_0 *)a1->f0x10_64;
     if (v1 != (uint64_t)sub_145265e40) {
-        ((fn_t)v1)(v2, a2, sub_145265e40); return;
+        return ((fn_t)v1)(v2, a2, sub_145265e40);
     }
-    sub_145265e40(v2, a2); return;
+    return sub_145265e40(v2, a2, sub_145265e40);
 }
 
 __regs_t sub_145265e40(struct s_145265e40_0 *a1, uint64_t a2)
@@ -34,11 +34,11 @@ __regs_t sub_145265e40(struct s_145265e40_0 *a1, uint64_t a2)
     if ((uint64_t)v2 != a2) {
         return __regs(  (uint64_t)v2,   xmm0);
     }
-    v2 = (struct s_145265e40_32 *)((void * (*)(FD_ANYARGS))sub_145265ed0)(v1,   &xmm0);
+    v2 = (struct s_145265e40_32 *)sub_145265ed0(v1,   &xmm0);
     if (v2 != NULL) {
         v3 = sub_145265ec0(v2->f0x70_8);
         if ((uint8_t)v3 != 0) {
-            ((void (*)(FD_ANYARGS))sub_144f280c0)(v2,   &v2,   &xmm0);
+            sub_144f280c0(v2,   &v2,   &xmm0);
         } else {
             v2 = (struct s_145265e40_32 *)v3;
         }
@@ -50,8 +50,7 @@ __regs_t sub_145265e40(struct s_145265e40_0 *a1, uint64_t a2)
     if (v4->f0x10_32 != 1) {
         return __tailcall(sub_140424ce0(v4));
     }
-    v5 = v4->f0x10_32;
-    v4->f0x10_32 = v5 - 1;
+    v5 = atomic_add32((uint64_t)&v4->f0x10_32, 0xffffffff);
     if (v5 != 1) {
         v2 = (void *)v4 + 16;
     } else {

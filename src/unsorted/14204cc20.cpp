@@ -14,7 +14,7 @@ int8_t class_1465ef620::vf4(struct s_14204cc20_1 *a2)
     bool v4;
     struct s_14204cc20_34 *v5;
 
-    v1 = (struct s_14204cc20_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
+    v1 = (struct s_14204cc20_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 == NULL) {
         return 0;
     }

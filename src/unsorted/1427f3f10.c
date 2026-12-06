@@ -53,12 +53,12 @@ void sub_1427f3f10(void *a1, struct s_1427f3f10_1 *a2)
     if (v5 == NULL) {
         v6 = 0x3f000000;
     } else {
-        v7 = (void *)sub_1405cbb50(v5->f0x70_64, v5->f0x78_64);
+        v7 = (void *)sub_1405cbb50(v5->f0x70_64, v5->f0x78_64, 2);
         if (v7 == NULL) {
             v6 = 0x3f000000;
         } else {
             v8 = *(ptr_u *)v7;
-            v6 = (uint32_t)VTCALL(v8, 28)(v7, v8, 2);
+            v6 = ((uint32_t (*)(FD_ANYARGS))VTCALL(v8, 28))(v7, v8, 2);
         }
     }
     *(uint128_t *)local_58 = v_fmul32x4(v_shuffle32x4((uint128_t)v6, (uint128_t)v6, 0, 0, 0, 0), *(uint128_u *)local_58);

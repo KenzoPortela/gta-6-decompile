@@ -12,12 +12,12 @@
 
 void sub_1454e44a0(struct s_1454e44a0_0 *a1, struct s_1454e44a0_1 *a2, uint8_t a3)
 {
-    uint32_t v1, v7, v9, v12, v17, v18, v24, v25, v26, v27;
+    uint32_t v1, v7, v9, v12, v17, v18, v24, v25, v26, v27, v39;
     void *v2, *v3, *v4, *v6, *v8, *v10, *v13, *v14, *v16, *v20, *v23, *v29, *v30, *v31, *v32, *v33;
-    uint64_t v5, v11, v19, v21, v22, v28, v34, v35, v36, v37, v39;
+    uint64_t v5, v11, v19, v21, v22, v28, v34, v35, v36, v37, v40, v41;
     int32_t v15;
     uint8_t v38;
-    struct s_140fea830_0 *v40;
+    struct s_140fea830_0 *v42;
     uint8_t local_181;
     uint64_t local_180;
     uint32_t local_174;
@@ -198,13 +198,15 @@ void sub_1454e44a0(struct s_1454e44a0_0 *a1, struct s_1454e44a0_1 *a2, uint8_t a
         return;
     }
     v38 = local_181;
-    v39 = 0;
+    v39 = v38 < 4 ? (uint32_t)(v38 != 0) : 2;
+    v40 = (v34 << 3) + (v34 << 4);
+    v41 = 0;
     do {
-        v40 = *(ptr_u *)(v6 + v39 + 16);
-        if (v40 != NULL) {
-            sub_140fea830(v40, v38 < 4 ? (uint32_t)(v38 != 0) : 2);
+        v42 = *(ptr_u *)(v6 + v41 + 16);
+        if (v42 != NULL) {
+            sub_140fea830(v42, v39);
         }
-        v39 = v39 + 24;
-    } while ((v34 << 3) + (v34 << 4) != v39);
+        v41 = v41 + 24;
+    } while (v40 != v41);
     return;
 }

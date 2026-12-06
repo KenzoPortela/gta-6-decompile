@@ -8,10 +8,10 @@
 
 struct class_146187c20 *sub_144bac670(struct class_146187c20 *a1, uint32_t a2)
 {
-    sub_14094c990(((char *)((void *)a1)) + 48);
+    sub_14094c990((void *)a1 + 48);
     ((struct class_146187c20 *)(a1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 120);
     }
     return a1;
 }

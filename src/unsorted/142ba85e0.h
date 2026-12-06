@@ -58,7 +58,7 @@ struct s_142ba85f0_2;
 struct s_140018d40_32;
 struct s_140018d40_32;
 
-int32_t sub_142ba85e0(struct s_142ba8630_0 *a1, uint64_t a2, uint64_t a3);
+int32_t sub_142ba85e0(struct s_142ba8630_0 *a1, uint64_t a2);
 int8_t sub_142ba85f0(struct s_142ba85f0_0 *a1, uint64_t a2, struct s_142ba85f0_2 *a3);
 int32_t sub_142ba8630(struct s_142ba8630_0 *a1, fn_t a2, uint64_t a3);
 int32_t sub_142ba8810(uint32_t a1, struct s_142ba8810_1 *a2);

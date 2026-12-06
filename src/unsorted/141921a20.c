@@ -20,13 +20,14 @@ void *sub_141921a60(uint32_t a1, void *a2, uint32_t a3)
     void *v1;
 
     if (a1 != 0) {
-        v1 = a2;
+        v1 = a2 + ((uint64_t)a1 << 3);
         do {
-            if ((*(uint32_u *)(*(uint64_u *)v1 + 32) ^ a3) < 256) {
-                return v1;
+            if ((*(uint32_u *)(*(uint64_u *)a2 + 32) ^ a3) < 256) {
+                return a2;
             }
-            v1 = v1 + 8;
-        } while ((uint64_t)v1 < (uint64_t)a2 + ((uint64_t)a1 << 3));
+            a2 = a2 + 8;
+        } while ((uint64_t)a2 < (uint64_t)v1);
     }
-    return NULL;
+    a2 = NULL;
+    return a2;
 }

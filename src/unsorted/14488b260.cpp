@@ -5,7 +5,7 @@
 #include "unsorted/140c39770.h"
 #include "unsorted/142123ff0.h"
 
-void class_146687f10::vf44()
+uint64_t class_146687f10::vf44()
 {
-    ((struct class_146687cd0 *)((struct class_146687cd0 *)this))->vf44(); return;
+    return ((struct class_146687cd0 *)((struct class_146687cd0 *)this))->vf44();
 }

@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/141287800.h"
 
-void sub_141287800(struct s_141287810_0 *a1, uint32_t a2)
+int32_t sub_141287800(struct s_141287810_0 *a1, uint32_t a2)
 {
-    sub_141287810(a1, a2); return;
+    return sub_141287810(a1, a2);
 }
 
 int32_t sub_141287810(struct s_141287810_0 *a1, uint32_t a2)

@@ -20,6 +20,17 @@ struct s_144c86fc0_32 {
     uint64_t f0xc8_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144c86fc0_32) == 208, "");
+struct s_144c875c0_16 {
+    uint8_t _pad_0x0[392];
+    uint32_t f0x188_32;
+    uint8_t _pad_0x18c[1];
+    uint8_t f0x18d_8;
+    uint8_t _pad_0x18e[25];
+    uint8_t f0x1a7_8;
+    uint8_t _pad_0x1a8[1];
+    uint8_t f0x1a9_8;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_144c875c0_16) == 426, "");
 struct s_144c875c0_34 {
     union {
         struct __attribute__((packed)) {
@@ -42,17 +53,6 @@ struct s_144c875c0_34 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144c875c0_34) == 76, "");
-struct s_144c875c0_36 {
-    uint8_t _pad_0x0[392];
-    uint32_t f0x188_32;
-    uint8_t _pad_0x18c[1];
-    uint8_t f0x18d_8;
-    uint8_t _pad_0x18e[25];
-    uint8_t f0x1a7_8;
-    uint8_t _pad_0x1a8[1];
-    uint8_t f0x1a9_8;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_144c875c0_36) == 426, "");
 #define s_144c87150_0 class_1467006d0
 #define s_144c874f0_0 class_1467006d0
 #define s_144c875c0_0 class_1467006d0

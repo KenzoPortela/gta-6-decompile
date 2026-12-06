@@ -38,8 +38,7 @@ void sub_141d77c70(void)
     sub_144d9edb0(*(uint32_u *)&g_14ab42e90, &local_28, *(uint32_u *)v3);
     if ((uint8_t)sub_144e51f40(local_28) == 0) {
         v4 = *(ptr_u *)(g_147528b50 + v2);
-        v5 = v4->f0x18_32;
-        v4->f0x18_32 = v5 - 1;
+        v5 = atomic_add32((uint64_t)&v4->f0x18_32, 0xffffffff);
         if (v5 == 1) {
             VCALL(v4, 0)(v4, 1);
         }

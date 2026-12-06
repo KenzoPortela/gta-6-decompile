@@ -98,19 +98,19 @@ struct s_1428edb50_0;
 struct s_1401222d0_0;
 
 void sub_1428ed750(void *a1, uint32_t a2, uint32_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint8_t a8, uint8_t a9, uint8_t a10);
-uint128_t sub_1428ed880(void *a1);
-uint128_t sub_1428ed8b0(struct s_1428ed8b0_0 *a1);
-uint128_t sub_1428ed8e0(struct s_1428ed8e0_0 *a1);
-uint128_t sub_1428ed900(void *a1);
-uint128_t sub_1428ed920(void *a1);
+void sub_1428ed880(void *a1);
+void sub_1428ed8b0(struct s_1428ed8b0_0 *a1);
+void sub_1428ed8e0(struct s_1428ed8e0_0 *a1);
+void sub_1428ed900(void *a1);
+void sub_1428ed920(void *a1);
 void sub_1428ed940(void *a1);
 void sub_1428ed950(struct s_1428ed950_0 *a1);
-int32_t sub_1428ed990(struct s_1428ed990_0 *a1, void *a2, struct s_1428ed990_2 *a3, struct s_1428ed990_3 *a4, uint64_t a5);
-uint128_t sub_1428edb20(struct s_1428edb20_0 *a1);
-uint128_t sub_1428edb50(struct s_1428edb50_0 *a1);
+void sub_1428ed990(struct s_1428ed990_0 *a1, void *a2, struct s_1428ed990_2 *a3, struct s_1428ed990_3 *a4, uint64_t a5);
+void sub_1428edb20(struct s_1428edb20_0 *a1);
+void sub_1428edb50(struct s_1428edb50_0 *a1);
 void sub_1428edb90(struct s_1428edb90_0 *a1, struct s_1428edb90_1 *a2);
 void sub_1428edc20(struct s_1428edc20_0 *a1);
-uint128_t sub_1428edc90(struct s_1428edb50_0 *a1);
+void sub_1428edc90(struct s_1428edb50_0 *a1);
 void sub_1428edcb0(struct s_1428edcb0_0 *a1, struct s_140004430_0 *a2);
 
 #ifdef __cplusplus

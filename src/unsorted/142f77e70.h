@@ -29,7 +29,7 @@ void sub_142f78250(void);
 void sub_142f78290(void);
 void sub_142f782d0(void);
 void sub_142f78630(void);
-void sub_142f786c0(void);
+uint64_t sub_142f786c0(void);
 void sub_142f786d0(void);
 void sub_142f786e0(void);
 void sub_142f78730(void);

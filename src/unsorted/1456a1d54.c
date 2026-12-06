@@ -12,22 +12,23 @@
 int32_t sub_1456a1d54(void)
 {
     uint64_t rbx;
-    uint64_t v1;
-    uint32_t v2;
-    uint8_t v3;
+    uint8_t v1;
+    uint64_t v2, v6;
+    uint32_t v3;
     void *v4, *v5;
     uint8_t local_18;
 
     if ((uint8_t)sub_1455dd690(1) == 0) {
-        sub_1455e9bcc();
+        sub_1455e9bcc(7);
     } else {
+        v1 = 0;
         local_18 = 0;
-        v1 = sub_1455dd630();
-        v2 = *(uint32_u *)&g_146e04e38;
-        if (v2 != 1) {
-            if (v2 != 0) {
+        v2 = sub_1455dd630();
+        v3 = *(uint32_u *)&g_146e04e38;
+        if (v3 != 1) {
+            if (v3 != 0) {
                 local_18 = 1;
-                v3 = 1;
+                v1 = 1;
             } else {
                 *(uint32_u *)&g_146e04e38 = 1;
                 if ((uint32_t)_initterm_e(&g_1467919e8, &g_146791a08) != 0) {
@@ -36,9 +37,8 @@ int32_t sub_1456a1d54(void)
                 }
                 _initterm(&g_14678f680, &g_146791958);
                 *(uint32_u *)&g_146e04e38 = 2;
-                v3 = 0;
             }
-            sub_1455dd66c((uint8_t)v1);
+            sub_1455dd66c((uint8_t)v2);
             v4 = (void *)sub_1456a1fcc();
             if (*(uint64_u *)v4 != 0) {
                 if ((uint8_t)sub_1455dd598(v4) != 0) {
@@ -52,27 +52,27 @@ int32_t sub_1456a1d54(void)
                 }
             }
             sub_1455e9b14();
-            _get_narrow_winmain_command_line();
-            rbx = (uint32_t)sub_145a91bd0(0x140000000);
+            _get_narrow_winmain_command_line(  &v6);
+            rbx = (uint32_t)sub_145a91bd0(0x140000000, 0, v6);
             if ((uint8_t)__scrt_is_managed_app() == 0) {
                 exit((uint32_t)rbx);
             }
-            if (v3 == 0) {
+            if (v1 == 0) {
                 _cexit();
             }
             sub_1455dd6dc(1, 0);
             return rbx;
         }
-        rbx = (rbx & 0xffffffffffffff00) | (uint8_t)v1;
+        rbx = (rbx & 0xffffffffffffff00) | (uint8_t)v2;
     }
-    sub_1455e9bcc();
+    sub_1455e9bcc(7);
     exit((uint32_t)rbx);
 }
 
-void sub_1456a1ec8(void)
+int32_t sub_1456a1ec8(void)
 {
     __security_init_cookie();
-    sub_1456a1d54(); return;
+    return sub_1456a1d54();
 }
 
 void __security_init_cookie(void)

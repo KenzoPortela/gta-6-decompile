@@ -29,7 +29,7 @@ int8_t class_14661efd0::vf4(struct s_14004dc20_0 *a2)
         if (v4 != 0) {
             v5 = (struct s_1443ea8c0_34 *)sub_144d9f7c0(v2);
             if (v5 != NULL) {
-                if ((uint8_t)sub_144e2caf0(((struct s_140030d60_0 *)(((char *)((void *)v5)) + 5296))) != 0) {
+                if ((uint8_t)sub_144e2caf0((void *)v5 + 5296) != 0) {
                     v6 = v5->f0x170_32 & 0x800;
                     if (v6 == 0) {
                         if (v5->f0x1610_64 == v4) {

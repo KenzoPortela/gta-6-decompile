@@ -3,7 +3,7 @@
 #include "unsorted/1429260c0.h"
 #include "unsorted/140164010.h"
 #include "unsorted/140633ab0.h"
-#include "unsorted/140bec8d0.h"
+#include "unsorted/140c91500.h"
 #include "unsorted/140dc0b50.h"
 #include "unsorted/140fbe6f0.h"
 #include "unsorted/141491040.h"
@@ -39,7 +39,7 @@ void sub_142926140(struct s_1428d4fd0_0 *a1)
     sub_1428d4fd0((void *)a1 + 24); return;
 }
 
-int32_t sub_142926170(struct s_142926170_0 *a1)
+void sub_142926170(struct s_142926170_0 *a1)
 {
     sub_1429260c0(a1);
     sub_1429260c0((void *)a1 + 24);
@@ -47,7 +47,7 @@ int32_t sub_142926170(struct s_142926170_0 *a1)
     a1->f0x40_64 = 0xdeadbeefdeadbeef;
     a1->f0x158_64 = 0;
     a1->f0x270_64 = 0xdeadbeefdeadbeef;
-    return 0;
+    return;
 }
 
 void sub_1429261b0(void)

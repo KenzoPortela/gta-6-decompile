@@ -3,11 +3,11 @@
 #include "unsorted/1407a3da0.h"
 #include "unsorted/140c737e0.h"
 
-uint128_t sub_1407a3da0(void *a1, uint128_t a2, void *a3, void *a4, uint8_t a5, uint64_t a6)
+void sub_1407a3da0(void *a1, uint128_t a2, void *a3, void *a4, uint8_t a5, uint64_t a6)
 {
     uint128_t v1, v2, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40,
-        v41, v42, v43, v44, v45, v46, v47, v48, v49;
+        v41, v42, v43, v44, v45, v46, v47, v48;
     uint8_t v3;
     uint64_t v4;
     uint8_t local_158[32];
@@ -69,7 +69,6 @@ uint128_t sub_1407a3da0(void *a1, uint128_t a2, void *a3, void *a4, uint8_t a5, 
     *(uint128_t *)local_118 = v48;
     *(uint128_t *)&local_118[16] = v_fmuladd32x4(v_fneg32x4(v41), v_shuffle32x4(v48, v48, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v48, v48, 2, 0, 5, 7), v42));
     sub_140c73d40(~insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)a2))), 0, 32), local_d8, local_118, local_158, v3, v4);
-    v49 = *(uint128_t *)&local_158[16];
-    *(uint128_t *)a1 = v49;
-    return v49;
+    *(uint128_t *)a1 = *(uint128_t *)&local_158[16];
+    return;
 }

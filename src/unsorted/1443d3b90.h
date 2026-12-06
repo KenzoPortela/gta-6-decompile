@@ -92,11 +92,11 @@ struct s_14000e2a0_37;
 
 extern const uint8_t g_1465f9b20[];
 
-int32_t sub_1443d3cd0(struct class_1465f9b20 *a1);
+void sub_1443d3cd0(struct class_1465f9b20 *a1);
 void sub_1443d4090(struct class_1465f9b20 *a1, struct s_1443d4290_3 *a2, uint8_t a3, uint128_t a4);
 void sub_1443d41c0(struct class_1465f9b20 *a1, void *a2);
-float sub_1443d4290(uint64_t a1, struct s_1443d4290_1 *a2, struct s_1443d4290_2 *a3, struct s_1443d4290_3 *a4, uint32_t a5);
-float sub_1443d47a0(uint64_t a1, struct s_1443d47a0_1 *a2, struct s_1443d47a0_2 *a3, struct s_1443d47a0_3 *a4, uint32_t a5);
+void sub_1443d4290(uint64_t a1, struct s_1443d4290_1 *a2, struct s_1443d4290_2 *a3, struct s_1443d4290_3 *a4, uint32_t a5);
+void sub_1443d47a0(uint64_t a1, struct s_1443d47a0_1 *a2, struct s_1443d47a0_2 *a3, struct s_1443d47a0_3 *a4, uint32_t a5);
 void sub_1443d4c40(struct class_1465f9b20 *a1, struct s_1443d4c40_1 *a2);
 
 #ifdef __cplusplus

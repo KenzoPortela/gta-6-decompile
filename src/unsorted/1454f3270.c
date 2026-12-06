@@ -9,8 +9,8 @@ struct s_1454f3270_0 *sub_1454f3270(struct s_1454f3270_0 *a1, struct s_1454f3270
 {
     uint32_t v1, v2, v4, v15, v21, v23, v27;
     struct s_1454f3270_1 *v3;
-    uint64_t v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v18, v20, v24, v28;
-    void *v16, *v17, *v19, *v22, *v25;
+    uint64_t v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v17, v18, v20, v24, v28;
+    void *v16, *v19, *v22, *v25;
     uint128_t v26;
 
     *(uint128_u *)a1 = 0;
@@ -52,13 +52,13 @@ struct s_1454f3270_0 *sub_1454f3270(struct s_1454f3270_0 *a1, struct s_1454f3270
         v15 = a2->f0x0_32;
         if (v15 != 0) {
             v16 = (void *)a2->f0x8_64;
-            v17 = v16;
+            v17 = (uint64_t)v15 * 144 + (uint64_t)v16;
             do {
                 v18 = 0;
                 do {
-                    v19 = v17 + v18;
+                    v19 = v16 + v18;
                     if (sub_overflow_s8(0, *(uint8_t *)v19)) goto continue_1454f339c;
-                    v20 = (uint64_t)v17 + (v18 << 3) + 16;
+                    v20 = (uint64_t)v16 + (v18 << 3) + 16;
                     v21 = *(uint32_u *)v20;
                     v22 = (void *)a1->f0x8_64;
                     v23 = a1->f0x0_32 - 1;
@@ -77,8 +77,8 @@ struct s_1454f3270_0 *sub_1454f3270(struct s_1454f3270_0 *a1, struct s_1454f3270
                 continue_1454f339c:
                     v18 = v18 + 1;
                 } while (v18 != 16);
-                v17 = v17 + 144;
-            } while ((uint64_t)v17 != (uint64_t)v15 * 144 + (uint64_t)v16);
+                v16 = v16 + 144;
+            } while ((uint64_t)v16 != v17);
         }
         a1->f0x4_32 = a2->f0x4_32;
         v3 = (void *)a2 + 4;

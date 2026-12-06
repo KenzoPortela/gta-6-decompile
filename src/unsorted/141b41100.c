@@ -9,7 +9,7 @@
 void sub_141b41100(struct s_141b41100_0 *a1, void *a2, float a3)
 {
     struct s_141b41100_32 *v1;
-    uint32_t v2, v5, v6, v7, v30, v31, v32;
+    uint32_t v2, v5, v6, v7, v30, v31, v32, v33;
     uint64_t v3, v13, v28, v29;
     void *v4, *v8, *v11;
     struct s_141b41100_33 *v9;
@@ -81,17 +81,18 @@ void sub_141b41100(struct s_141b41100_0 *a1, void *a2, float a3)
         }
         v30 = v3 + 1;
         v31 = v7 > v30 ? v7 : v30;
+        v32 = v31 - 1;
         for (;;) {
-            if (v31 - 1 == (uint32_t)v3) {
+            if (v32 == (uint32_t)v3) {
                 v3 = v31;
                 break;
             }
-            v32 = (uint32_t)v3 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v32 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                v3 = v32;
+            v33 = (uint32_t)v3 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v33 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                v3 = v33;
                 break;
             }
-            v3 = v32;
+            v3 = v33;
         }
     } while ((uint32_t)v3 != v2);
     return;

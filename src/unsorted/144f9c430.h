@@ -6,7 +6,7 @@ extern "C" {
 #define s_144f9c430_0 s_1400fddc0_0
 #define s_144f9c890_0 s_1400fddc0_0
 #define s_144f9ccb0_0 s_1400fddc0_0
-#define s_144f9c430_32 s_1400fddc0_32
+#define s_144f9c430_32 s_1400fddc0_16
 #define s_144f9c9f0_0 s_1400fde10_0
 #define s_144f9cbd0_0 s_1400fde10_0
 #define s_144f9c890_32 s_140007b80_0
@@ -50,7 +50,7 @@ int8_t sub_144f9c430(struct s_144f9c430_0 *a1, void *a2);
 int8_t sub_144f9c890(struct s_144f9c890_0 *a1, void *a2);
 int8_t sub_144f9c9f0(struct s_144f9c9f0_0 *a1, void *a2, uint32_t a3, void *a4, uint64_t a5);
 int8_t sub_144f9cbd0(struct s_144f9cbd0_0 *a1, uint64_t a2, uint64_t a3);
-void sub_144f9ccb0(struct s_144f9ccb0_0 *a1, struct s_144f9ccb0_1 *a2, void *a3, void *a4, uint32_t a5, uint32_t a6, uint32_t a7);
+int32_t sub_144f9ccb0(struct s_144f9ccb0_0 *a1, struct s_144f9ccb0_1 *a2, void *a3, void *a4, uint32_t a5, uint32_t a6, uint32_t a7);
 uint128_t sub_144f9d4d0(struct s_144f9d4d0_0 *a1);
 
 #ifdef __cplusplus

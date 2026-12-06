@@ -17,9 +17,9 @@ uint64_t sub_140048a40(uint32_t a1)
     return sub_140048d80(a1);
 }
 
-uint64_t sub_140048a50(void *a1, uint64_t a2)
+uint64_t sub_140048a50(void *a1)
 {
-    return VCALL(a1, 19)(a1, a2);
+    return VCALL(a1, 19)(a1);
 }
 
 int32_t sub_140048a60(uint32_t a1)

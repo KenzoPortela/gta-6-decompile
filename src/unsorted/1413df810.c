@@ -57,7 +57,11 @@ void sub_1413df810(struct s_1413df810_0 *a1)
     v10 = *(ptr_u *)&g_14ab7f648;
     v11 = v9 & 0x1ffff;
     v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
-    if ((v9 ^ v12) <= 0x1ffff && (v13 = v10->f0x30_32, (v12 & v13) == v13)) {
+    if ((v9 ^ v12) > 0x1ffff) {
+        return;
+    }
+    v13 = v10->f0x30_32;
+    if ((v12 & v13) == v13) {
         v14 = (void *)v10->f0x0_64;
         if (v14 != NULL) {
             sub_1413df9d0(v2, v14 + v11 * v10->f0x8_32);
@@ -94,16 +98,17 @@ void *sub_1413df910(uint32_t a1)
     return v5;
 }
 
-void sub_1413df960(struct s_1413df960_0 *a1)
+uint64_t sub_1413df960(struct s_1413df960_0 *a1)
 {
     struct s_1413df960_32 *v1;
 
     v1 = (struct s_1413df960_32 *)sub_14012d970(a1->f0x48_32);
     if (v1 != NULL) {
         sub_1413df990(a1);
-        *(uint8_t *)(v1->f0x28_64 + 97) = 0;
+        v1 = (struct s_1413df960_32 *)v1->f0x28_64;
+        *(uint8_t *)((void *)v1 + 97) = 0;
     }
-    return;
+    return (uint64_t)v1;
 }
 
 void sub_1413df990(void *a1)

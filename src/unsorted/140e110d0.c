@@ -18,7 +18,7 @@ void sub_140e110d0(void *a1, uint64_t a2, struct s_140e110d0_2 *a3, struct s_140
         v4 = 0;
         v5 = 0;
         do {
-            v6 = (uint32_t)VCALL(a1, 7)(a1, a2, *(uint32_u *)(a3->f0x0_64 + (v5 << 2)), ((uint64_t)v4 << 2) + a4->f0x8_64)   + v4;
+            v6 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 7))(a1, a2, *(uint32_u *)(a3->f0x0_64 + (v5 << 2)), ((uint64_t)v4 << 2) + a4->f0x8_64)   + v4;
             v5 = v5 + 1;
             v4 = v6;
         } while (v1 != v5);

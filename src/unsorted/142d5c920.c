@@ -28,7 +28,7 @@ int32_t sub_142d5c920(struct s_142d5c920_0 *a1, struct s_142d5c920_1 *a2)
         return 0;
     }
     if (v2 != 0) {
-        v5 = sub_144dc06c0(v2);
+        v5 = sub_144dc06c0(v2, 1);
         if (!((float)(int64_t)(uint64_t)(uint32_t)v5 * 0.001f >= *(float_u *)&g_14a94b53c)) {
             return 0;
         }
@@ -38,7 +38,7 @@ int32_t sub_142d5c920(struct s_142d5c920_0 *a1, struct s_142d5c920_1 *a2)
         if (v4 == 0) {
             return v6;
         }
-        v7 = sub_144dc06c0(v4);
+        v7 = sub_144dc06c0(v4, 1);
         if ((float)(int64_t)(uint64_t)(uint32_t)v7 * 0.001f >= *(float_u *)&g_14a94b53c) {
             return v6;
         }

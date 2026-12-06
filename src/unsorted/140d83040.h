@@ -3,16 +3,15 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_140d83040_0 s_140200cf0_0
 
 struct s_140d83150_0 {
     uint8_t _pad_0x0[3760];
     uint8_t f0xeb0_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140d83150_0) == 3761, "");
-#define s_140d83040_0 class_14651f720
 
-#define s_140d83040_0 class_14651f720
-struct class_14651f720;
+struct s_140200cf0_0;
 struct s_140d83150_0;
 
 extern uint8_t g_147bdea70[];

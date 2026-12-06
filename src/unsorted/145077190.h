@@ -12,7 +12,7 @@ extern "C" {
 struct class_1465e87d0;
 struct s_14445ca30_32;
 
-uint128_t sub_145077190(struct s_145077190_0 *a1, void *a2, struct s_145077190_2 *a3, uint32_t a4);
+void sub_145077190(struct s_145077190_0 *a1, void *a2, struct s_145077190_2 *a3, uint32_t a4);
 void sub_1450773c0(float a1, void *a2);
 
 #ifdef __cplusplus

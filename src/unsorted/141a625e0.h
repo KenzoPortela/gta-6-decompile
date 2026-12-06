@@ -179,10 +179,10 @@ extern uint8_t g_14abbe2f0[];
 
 void sub_141a62690(struct class_146721db0 *a1, struct s_14171a0b0_0 *a2);
 void sub_141a629f0(struct class_146721db0 *a1, struct s_141a629f0_1 *a2, uint8_t a3);
-void sub_141a62b90(struct class_146721db0 *a1, struct s_141a62b90_1 *a2, int32_t a3, struct s_141a62b90_3 *a4);
+uint64_t sub_141a62b90(struct class_146721db0 *a1, struct s_141a62b90_1 *a2, int32_t a3, struct s_141a62b90_3 *a4);
 float sub_141a63f30(struct class_146721db0 *a1, struct s_14171a0b0_0 *a2);
-float sub_141a64420(struct class_146721db0 *a1);
-void sub_141a64500(struct class_146721db0 *a1, struct s_14171a0b0_0 *a2);
+void sub_141a64420(struct class_146721db0 *a1);
+uint64_t sub_141a64500(struct class_146721db0 *a1, struct s_14171a0b0_0 *a2);
 
 #ifdef __cplusplus
 }

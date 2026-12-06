@@ -62,11 +62,13 @@ int8_t sub_140764260(struct s_140764260_0 *a1)
     v10 = *(ptr_u *)&g_14abbe2e8;
     v11 = v8 & 0x1ffff;
     v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
-    if ((~v12 & v10->f0x30_32) == 0 && (v12 & 0x7fe0000) == (v8 & 0xfffe0000)) {
-        v13 = (void *)v10->f0x0_64;
-        if (v13 != NULL) {
-            if ((uint8_t)sub_144edc1d0(*(uint32_u *)(v13 + v11 * v10->f0x8_32 + 156)) != 0) {
-                return 0;
+    if ((~v12 & v10->f0x30_32) == 0) {
+        if ((v12 & 0x7fe0000) == (v8 & 0xfffe0000)) {
+            v13 = (void *)v10->f0x0_64;
+            if (v13 != NULL) {
+                if ((uint8_t)sub_144edc1d0(*(uint32_u *)(v13 + v11 * v10->f0x8_32 + 156)) != 0) {
+                    return 0;
+                }
             }
         }
     }

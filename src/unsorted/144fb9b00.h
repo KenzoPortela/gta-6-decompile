@@ -76,7 +76,7 @@ struct s_140004430_0;
 extern uint16_t g_148fdc57a;
 
 void sub_144fb9b00(struct s_144fba350_0 *a1);
-void sub_144fb9bb0(struct s_144fba350_0 *a1);
+int8_t sub_144fb9bb0(struct s_144fba350_0 *a1);
 void sub_144fba350(struct s_144fba350_0 *a1, uint64_t a2, uint16_t a3, uint16_t a4);
 void sub_144fba3b0(struct s_144fba3b0_0 *a1, uint64_t a2);
 void sub_144fba410(struct s_144fba350_0 *a1);

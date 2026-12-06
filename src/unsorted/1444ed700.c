@@ -3,7 +3,7 @@
 #include "unsorted/1444ed700.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140007b80.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/14025d7f0.h"
 #include "unsorted/1408a0f70.h"
 #include "unsorted/1449e12c0.h"
@@ -12,7 +12,7 @@
 #include "unsorted/144fe39f0.h"
 #include "unsorted/14526e340.h"
 
-void sub_1444ed700(struct s_1444ed700_0 *a1, uint16_t a2)
+void sub_1444ed700(struct s_1444ed700_0 *a1, uint32_t a2)
 {
     uint64_t v1, v2;
     struct s_1444ed700_32 *v3;

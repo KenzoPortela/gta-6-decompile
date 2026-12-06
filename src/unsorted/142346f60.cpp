@@ -15,13 +15,13 @@ int8_t class_1461b4a60__vf3(uint64_t a1, void *a2)
     uint32_t local_18;
     uint32_t local_14;
 
-    ((void (*)(FD_ANYARGS))sub_1423470c0)(&local_14,   &v1);
+    sub_1423470c0(&local_14,   &v1);
     v2 = *(uint32_u *)a2;
     if (local_14 == v2) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v2;
-        v3 = class_1461a9ca0__vf3(((uint64_t)((struct class_1461a9ca0 *)__noarg)), &local_18);
+        v3 = class_1461a9ca0__vf3((struct class_1461a9ca0 *)__noarg, &local_18);
     }
     return v3;
 }
@@ -79,7 +79,7 @@ void sub_142347060(struct class_1461b4a60 *a1)
     }
     if (a1->f0x45_8 == 1) {
         sub_144ec8b40();
-        v1 = *(ptr_u *)(((char *)(sub_14583e680())) + 104);
+        v1 = *(ptr_u *)(sub_14583e680() + 104);
         if (v1 == NULL) {
             v2 = 0;
         } else {

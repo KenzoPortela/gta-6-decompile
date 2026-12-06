@@ -5,11 +5,11 @@
 #include "unsorted/1401412a0.h"
 #include "unsorted/14329d660.h"
 
-uint64_t sub_1425f6240(struct s_1425f6240_0 *a1)
+void sub_1425f6240(struct s_1425f6240_0 *a1)
 {
     uint64_t rdi;
-    uint32_t v1, v4, v5, v20, v21, v25, v32;
-    uint64_t v2, v18, v33, v34;
+    uint32_t v1, v4, v5, v20, v21, v25, v32, v34;
+    uint64_t v2, v18, v33;
     uint8_t v3, v6, v7, v19, v26;
     float v8, v9, v13, v14, v17, v22, v27, v31;
     uint128_t v10, v28;
@@ -20,7 +20,7 @@ uint64_t sub_1425f6240(struct s_1425f6240_0 *a1)
     if (v1 <= 11) {
         switch ((uint64_t)v1) {
         case 0:
-            return *(int32_u *)(g_14674fc30 + ((uint64_t)v1 << 2)) + (uint64_t)g_14674fc30;
+            return;
         case 1: case 7:
             v2 = ((uint64_t)g_14674fc30 & 0xffffffffffffff00) | a1->f0x18_8;
             v3 = a1->f0x4_8;
@@ -105,7 +105,7 @@ uint64_t sub_1425f6240(struct s_1425f6240_0 *a1)
     }
     v32 = a1->f0xc_32;
     if (v32 == 0) {
-        return v32;
+        return;
     }
     v33 = 0;
     v34 = v32;
@@ -119,8 +119,8 @@ uint64_t sub_1425f6240(struct s_1425f6240_0 *a1)
         }
     continue_b27:
         v33 = v33 + 1;
-        if (v33 >= (uint32_t)v34) {
-            return v34;
+        if (v33 >= v34) {
+            return;
         }
     }
 }

@@ -50,7 +50,7 @@ _Static_assert(sizeof(struct class_14674ac10_vtbl) == 32, "");
             uint8_t _pad1_0x38[3]; \
             uint8_t f0x3b_8; \
             uint8_t _pad1_0x3c[4]; \
-            union { uint64_t f0x40_64; struct class_1466314a8 *f0x40_p; }; \
+            uint64_t f0x40_64;  \
             uint64_t f0x48_64; \
             uint64_t f0x50_64;  \
         }; \

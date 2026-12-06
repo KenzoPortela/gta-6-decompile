@@ -82,7 +82,7 @@ int8_t sub_145b6c900(void *a1, void *a2, struct s_145b6c900_2 *a3)
                 return 0;
             }
             *(uint8_t *)local_c0 = 0;
-            v16 = (uint32_t)sub_141ac5880(v2, 124);
+            v16 = (uint32_t)sub_141ac5880(v2, 124, 76);
             if (v16 > 0) {
                 *(uint32_u *)&local_101[21] = v16;
                 *(uint32_u *)&local_128[16] = 0;
@@ -132,7 +132,7 @@ int8_t sub_145b6c900(void *a1, void *a2, struct s_145b6c900_2 *a3)
                                     v28 = *(uint64_u *)&local_128[24];
                                     sub_144dac8f0(local_c0, local_128, v28 < 128 ? v28 : 128);
                                 }
-                                ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(1, local_c0,   &v29);
+                                sub_144f66800(1, local_c0,   &v29);
                                 v30 = *(uint64_u *)&local_128[24];
                                 *(uint64_u *)&local_101[57] = v29;
                                 v31 = sub_141ac58b0(local_c0, v30);
@@ -277,7 +277,7 @@ int8_t sub_145b6c900(void *a1, void *a2, struct s_145b6c900_2 *a3)
                 if (*(uint32_u *)&local_101[21] <= 127) {
                     *(uint8_t *)(local_188 + *(uint64_u *)&local_101[33] + 200) = 0;
                 }
-                ((int32_t (*)(FD_ANYARGS))sub_14221f5b0)(local_c0,   &v57);
+                sub_14221f5b0(local_c0,   &v57);
                 v58 = *(uint32_u *)&local_128[16];
                 v59 = *(uint32_u *)&local_128[12];
                 v60 = *(uint32_u *)&local_128[32];
@@ -296,7 +296,7 @@ int8_t sub_145b6c900(void *a1, void *a2, struct s_145b6c900_2 *a3)
                     if ((uint32_t)(v63 - 2) <= 126) {
                         *(uint8_t *)(local_188 + ((uint32_t)v63 - 1) + 200) = 0;
                     }
-                    ((int32_t (*)(FD_ANYARGS))sub_14221f5b0)(local_c0,   &v64);
+                    sub_14221f5b0(local_c0,   &v64);
                     v58 = 0;
                     v21 = 0;
                     v59 = 0;

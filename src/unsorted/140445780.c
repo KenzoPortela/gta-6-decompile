@@ -8,7 +8,7 @@ void sub_140445780(void)
     uint64_t v2, v6, v7;
 
     v1 = *(uint32_u *)&g_14ab2b96c;
-    if (__builtin_expect(!!(v1 == 0), 1)) {
+    if (v1 == 0) {
         *(uint32_u *)&g_14ab2b96c = 0;
         return;
     }
@@ -17,7 +17,7 @@ void sub_140445780(void)
     v4 = v1;
     for (;;) {
         v5 = *(uint32_u *)(g_14ab2b970 + (v2 << 2));
-        if (__builtin_expect(!!(v3 == 0), 1)) {
+        if (v3 == 0) {
             v6 = 0;
         } else {
             v6 = v3;

@@ -11,11 +11,12 @@
 #include "unsorted/1407bca30.h"
 #include "unsorted/1407bd520.h"
 
-void class_146312440::vf38(struct s_140005030_32 *a2, struct s_140196350_32 *a3)
+int8_t class_146312440::vf38(struct s_140005030_32 *a2, struct s_140196350_32 *a3)
 {
     uint128_t v1, v3;
     struct s_1407bcd50_0 *v2;
     uint32_t v4, v5;
+    uint64_t v6;
     uint64_t local_80;
     uint64_t local_78;
     uint64_t local_70;
@@ -25,7 +26,7 @@ void class_146312440::vf38(struct s_140005030_32 *a2, struct s_140196350_32 *a3)
     v2 = (struct s_1407bcd50_0 *)sub_1405c63d0(this->f0x16c_32, ((void *)(this->f0x170_64)), 0);
     if (v2 != NULL) {
         local_80 = *(uint64_u *)&g_147bc74b0;
-        sub_1407bd2f0(v2, &local_80);
+        ((void (*)(FD_ANYARGS))sub_1407bd2f0)(v2, &local_80, 0);
         v1 = *(uint64_u *)sub_1407bcd50(v2);
     }
     v3 = v_select32x4(v_fcmp_olt32x4(u128(0x7effffff7effffff, 0x7effffff7effffff), v1 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)), u128(0x3f8000003f800000, 0x3f8000003f800000), v1);
@@ -39,8 +40,9 @@ void class_146312440::vf38(struct s_140005030_32 *a2, struct s_140196350_32 *a3)
     if ((uint8_t)sub_1401885b0(this->f0x58_32, this->f0x60_32) != 0) {
         a3->f0x0_32 = v4;
     }
-    if ((uint8_t)sub_1401885b0(this->f0x5c_32, this->f0x64_32) != 0) {
+    v6 = sub_1401885b0(this->f0x5c_32, this->f0x64_32);
+    if ((uint8_t)v6 != 0) {
         a3->f0x4_32 = v5;
     }
-    return;
+    return v6;
 }

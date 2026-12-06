@@ -4,15 +4,15 @@
 #include "unsorted/1408738e0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1428df270(void)
+struct s_140873b80_0 *sub_1428df270(void)
 {
     struct s_140873b80_0 *v1;
 
-    v1 = (struct s_140873b80_0 *)sub_144d9c160(160);
+    v1 = (struct s_140873b80_0 *)sub_144d9c160(160, 16);
     if (v1 != NULL) {
         sub_1428df2b0(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1428df2a0(uint64_t a1, struct s_140873b80_0 *a2)

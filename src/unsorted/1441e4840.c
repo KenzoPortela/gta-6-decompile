@@ -17,10 +17,10 @@ void sub_1441e4840(struct s_1441e4840_0 *a1)
     uint64_t rdi;
     uint64_t rbx;
     void *v1;
-    int32_t v2, v12;
-    uint32_t v3, v14;
-    uint64_t v4, v5, v6, v7, v8, v9, v10, v11, v15;
-    struct s_1441e4840_32 *v13;
+    int32_t v2, v14;
+    uint32_t v3, v16;
+    uint64_t v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v17, v18;
+    struct s_1441e4840_32 *v15;
     uint32_t local_78;
     uint32_t local_70;
     uint32_t local_68;
@@ -57,27 +57,30 @@ void sub_1441e4840(struct s_1441e4840_0 *a1)
         v7 = 2493;
     } else {
         v8 = *(uint64_u *)&local_48[8];
+        v9 = (v8 + 15) & 0xfffffffffffffff0;
         __chkstk();
-        v9 = (uint64_t)local_48 - ((v8 + 15) & 0xfffffffffffffff0);
+        v10 = (uint64_t)local_48 - v9;
         local_38 = 0;
-        v10 = a1->f0x20_64;
-        v11 = v9 - 16;
-        *(uint64_u *)v11 = 0;
-        v12 = (uint32_t)sub_1455de858(v10, v8, v9, &local_38, __unset(stack_28));
-        if (v12 > -1) {
+        v11 = a1->f0x20_64;
+        v12 = v10 - 48;
+        v13 = v10 - 16;
+        *(uint64_u *)v13 = 0;
+        v14 = (uint32_t)sub_1455de858(v11, v8, v10, &local_38, __unset(stack_28));
+        if (v14 > -1) {
             sub_145f053a0(0);
-            v13 = (struct s_1441e4840_32 *)local_38;
-            sub_145df2970(a1->f0x110_64, v13->f0x10_64, v13->f0x18_64);
+            v15 = (struct s_1441e4840_32 *)local_38;
+            sub_145df2970(a1->f0x110_64, v15->f0x10_64, v15->f0x18_64);
             return;
         }
-        v14 = *(uint32_u *)((void *)a1 - 48);
-        v15 = VCALL(v1, 7)(v1);
+        v16 = *(uint32_u *)((void *)a1 - 48);
+        v17 = v10 - 32;
+        v18 = VCALL(v1, 7)(v1);
         VCALL(v1, 8)(v1,   &v5);
-        *(uint32_u *)v11 = v12;
-        *(uint32_u *)(v9 - 24) = v14;
-        *(uint32_u *)(v9 - 32) = v15;
-        *(uint32_u *)(v9 - 40) = 1331;
-        *(uint32_u *)(v9 - 48) = 0xf4c655e5;
+        *(uint32_u *)v13 = v14;
+        *(uint32_u *)(v10 - 24) = v16;
+        *(uint32_u *)v17 = v18;
+        *(uint32_u *)(v10 - 40) = 1331;
+        *(uint32_u *)v12 = 0xf4c655e5;
         v6 = 4;
         v7 = 2500;
     }

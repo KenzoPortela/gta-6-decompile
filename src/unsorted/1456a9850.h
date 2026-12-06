@@ -29,12 +29,12 @@ struct class_1465a4230;
 struct s_1456a9970_0;
 struct s_1456a9990_1;
 
-void sub_1456a9850(struct s_1456a9850_0 *a1, uint64_t a2, uint64_t a3);
-void sub_1456a98c0(void *a1, uint32_t a2, uint64_t a3);
+uint64_t sub_1456a9850(struct s_1456a9850_0 *a1, uint64_t a2, uint64_t a3);
+uint64_t sub_1456a98c0(void *a1, uint32_t a2, uint64_t a3);
 void sub_1456a9920(struct s_1456a9920_0 *a1, struct s_1456a9920_1 *a2);
 void sub_1456a9970(struct s_1456a9970_0 *a1, uint64_t a2);
 void sub_1456a9990(int32_t a1, struct s_1456a9990_1 *a2, uint64_t a3);
-void sub_1456a99d0(uint64_t a1);
+uint64_t sub_1456a99d0(uint64_t a1);
 
 #ifdef __cplusplus
 }

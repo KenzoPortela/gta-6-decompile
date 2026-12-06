@@ -8,7 +8,7 @@
 #include "unsorted/144fe4920.h"
 #include "unsorted/1451db8e0.h"
 
-void class_1465c71d0::vf4(struct s_1400016d0_33 *a2, struct s_140001440_32 *a3)
+uint64_t class_1465c71d0::vf4(struct s_1400016d0_33 *a2, struct s_140001440_32 *a3)
 {
     struct s_144fe4920_0 *v1;
     uint128_t v2, v3;
@@ -19,7 +19,7 @@ void class_1465c71d0::vf4(struct s_1400016d0_33 *a2, struct s_140001440_32 *a3)
         sub_144fe4920(v1, &local_38);
         v2 = v_shuffle32x4(v_fmul32x4(*(uint128_t *)(((char *)((void *)a3)) + 96), local_38), 0, 0, 1, 2, 7);
         v3 = v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7));
-        sub_1451db8e0(((struct class_1465c7450 *)(this)), 0x3537f920, v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7)), a2, 0);
+        v1 = (struct s_144fe4920_0 *)sub_1451db8e0(((struct class_1465c7450 *)(this)), 0x3537f920, v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7)), a2, 0);
     }
-    return;
+    return (uint64_t)v1;
 }

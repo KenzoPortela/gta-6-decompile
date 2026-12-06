@@ -116,13 +116,13 @@ struct s_1400016d0_33;
 
 extern const uint8_t g_146172f00[];
 
-void class_1464d67f0__vf58(uint64_t a1, void *a2);
+uint64_t class_1464d67f0__vf58(uint64_t a1, void *a2);
 void class_1464d67f0__vf59(uint64_t a1, void *a2);
-void class_1464d67f0__vf61(void);
-void class_1464d67f0__vf63(uint64_t a1, struct s_143700300_1 *a2);
+uint64_t class_1464d67f0__vf61(void);
+uint64_t class_1464d67f0__vf63(uint64_t a1, struct s_143700300_1 *a2);
 int8_t sub_1437008c0(struct s_1437008c0_0 *a1);
 void sub_143700a60(uint32_t a1);
-void sub_143700a90(void *a1);
+uint64_t sub_143700a90(void *a1);
 
 #ifdef __cplusplus
 }

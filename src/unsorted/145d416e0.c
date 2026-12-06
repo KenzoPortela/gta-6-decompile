@@ -23,5 +23,5 @@ uint64_t sub_145d416e0(void)
     *(uint32_u *)&g_14849bfc0 = 0xffffffff;
     *(uint64_u *)&g_14849bfc4 = 0x3f80000000000000;
     *(uint32_u *)&g_14849bfcc = 0;
-    return ((uint64_t (*)(FD_ANYARGS))sub_14010bb00)(&g_14849be50);
+    return sub_14010bb00(&g_14849be50);
 }

@@ -4,13 +4,13 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_14329a300_37 s_140004430_0
+#define s_14329a300_54 s_140004430_0
 #define s_14329a8b0_35 s_140004430_0
+#define s_14329a8b0_43 s_140004430_0
 #define s_14329a300_36 s_140032520_39
 #define s_14329a300_40 s_140032520_39
 #define s_14329a300_51 s_140032520_39
-#define s_14329a300_54 s_140032520_39
 #define s_14329a8b0_40 s_140032520_39
-#define s_14329a8b0_43 s_140032520_39
 #define s_14329a300_0 s_140f23eb0_0
 #define s_14329a8b0_0 s_140f23eb0_0
 #define s_14329a110_32 s_140001550_32
@@ -80,7 +80,7 @@ extern uint64_t g_148d7aa80;
 
 int32_t class_1463dde30__vf9(void);
 int8_t sub_14329a110(void *a1);
-uint64_t sub_14329a300(struct s_14329a300_0 *a1);
+void sub_14329a300(struct s_14329a300_0 *a1);
 void sub_14329a8b0(struct s_14329a8b0_0 *a1);
 void sub_14329ad00(struct class_1463dde30 *a1);
 

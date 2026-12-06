@@ -8,18 +8,19 @@
 void sub_14281f930(uint64_t a1, struct s_14281f930_1 *a2)
 {
     uint16_t v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v4;
 
     v1 = a2->f0xa_16;
     if (v1 == 0) {
         return;
     }
     v2 = a2->f0x0_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 * 240;
+    v4 = 0;
     do {
-        sub_14281eff0(v2 + v3);
-        v3 = v3 + 240;
-    } while ((uint64_t)v1 * 240 != v3);
+        sub_14281eff0(v2 + v4);
+        v4 = v4 + 240;
+    } while (v3 != v4);
     if (v2 != 0) {
         sub_144d9c130(v2); return;
     }

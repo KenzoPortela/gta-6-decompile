@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/144546200.h"
 
-void sub_144546200(void)
+uint64_t sub_144546200(void)
 {
-    return;
+    return 0x116664b1;
 }

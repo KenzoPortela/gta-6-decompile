@@ -30,7 +30,8 @@ void sub_141cec890(struct s_141cec890_0 *a1, struct s_141cec890_1 *a2, uint8_t a
             if (v7 == 0x1ffff) goto continue_b10;
             v8 = v7 & 0x1ffff;
             v9 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v8 << 2));
-            if ((~v9 & v3->f0x30_32) != 0 || (v9 & 0x7fe0000) != (v7 & 0xfffe0000)) goto continue_b10;
+            if ((~v9 & v3->f0x30_32) != 0) goto continue_b10;
+            if ((v9 & 0x7fe0000) != (v7 & 0xfffe0000)) goto continue_b10;
             v10 = (void *)v3->f0x0_64;
             if (v10 == NULL) goto continue_b10;
             v11 = v10 + v8 * v3->f0x8_32;

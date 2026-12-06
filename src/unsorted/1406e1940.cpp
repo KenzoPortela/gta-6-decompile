@@ -10,7 +10,7 @@ float class_1466838d0::vf9()
 
     v1 = this->f0x8f0_f32;
     v2 = this->f0x9a8_8 == 0;
-    if (__builtin_expect(!!(v2), 0)) {
+    if (v2) {
         if (v1 > 0.0f && this->f0x950_32 <= 0xfffffffd && this->f0x980_64 == 0) {
             return v1;
         }

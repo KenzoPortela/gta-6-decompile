@@ -26,7 +26,10 @@ int8_t sub_141a31080(struct class_1463c0050 *a1, uint32_t a2)
     }
     v2 = *(ptr_u *)&g_14abbe2e8;
     v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(a2 & 0x1ffff) << 2));
-    if ((~v3 & v2->f0x30_32) != 0 || (v3 & 0x7fe0000) != (a2 & 0xfffe0000)) {
+    if ((~v3 & v2->f0x30_32) != 0) {
+        return v1;
+    }
+    if ((v3 & 0x7fe0000) != (a2 & 0xfffe0000)) {
         return v1;
     }
     if (v2->f0x0_64 == 0) {

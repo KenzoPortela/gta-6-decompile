@@ -17,7 +17,7 @@ void class_146265ec0::vf56(struct class_1463b7370 *a2, struct s_140886cc0_0 *a3)
     if (v1 == NULL) {
         return;
     }
-    sub_145524260(((struct s_142b7ddb0_1 *)(((char *)((void *)a2)) + 264)), v1);
+    sub_145524260((void *)a2 + 264, v1);
     a2->f0xe3_8 = a2->f0xe3_8 | 8;
     sub_140886cc0(a3, v1); return;
 }

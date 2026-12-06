@@ -7,8 +7,9 @@ int8_t sub_140047dc0(struct s_140047dc0_0 *a1, uint64_t a2, void *a3)
 {
     uint16_t v1;
     uint64_t v2, v5;
-    uint32_t v3, v4, v6, v9;
+    uint32_t v3, v4, v6, v10;
     uint8_t v7, v8;
+    void *v9;
 
     if (a1->f0x1c_32 == 0) {
         v1 = a1->f0x6c_16;
@@ -47,11 +48,12 @@ int8_t sub_140047dc0(struct s_140047dc0_0 *a1, uint64_t a2, void *a3)
         v7 = v6 != -1;
         v8 = v7;
         if (((v6 != (uint32_t)a2) & v7) == 1) {
+            v9 = (void *)(v2 + 8);
             do {
-                v5 = (uint32_t)((v2 + 8 + (v5 << 3) - v2) >> 3) & v4;
-                v9 = *(uint32_u *)(v2 + (v5 << 3));
-                v8 = v9 != -1;
-            } while (v9 != -1 && v9 != (uint32_t)a2);
+                v5 = (uint32_t)(((uint64_t)v9 + (v5 << 3) - v2) >> 3) & v4;
+                v10 = *(uint32_u *)(v2 + (v5 << 3));
+                v8 = v10 != -1;
+            } while (v10 != -1 && v10 != (uint32_t)a2);
         }
         if (v8 != 0) {
             a2 = *(uint32_u *)(v2 + (v5 << 3) + 4);

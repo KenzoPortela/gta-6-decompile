@@ -10,6 +10,7 @@
 void sub_144692630(struct s_144692630_0 *a1)
 {
     uint64_t v1;
+    void *v2;
     uint8_t local_74[28];
     uint8_t local_58[48];
 
@@ -19,6 +20,7 @@ void sub_144692630(struct s_144692630_0 *a1)
     }
     if ((uint32_t)sub_140668f90(sub_140669080(a1, 0, 0)) != 4) {
         *(uint32_u *)local_74 = 0;
+        v2 = (void *)(v1 + 5136);
         *(uint128_u *)&local_74[5] = 0;
         *(uint8_t *)&local_74[21] = 1;
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -35,7 +37,7 @@ void sub_144692630(struct s_144692630_0 *a1)
         *(uint16_u *)&local_58[19] = 0;
         *(uint128_u *)&local_58[24] = 0;
         *(uint64_u *)&local_58[40] = 0;
-        sub_1416fc6a0(v1 + 5136, local_58, local_74, 1);
+        sub_1416fc6a0(v2, local_58, local_74, 1);
     }
     return;
 }

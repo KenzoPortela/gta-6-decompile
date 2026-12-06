@@ -136,7 +136,7 @@ void sub_1433bcf30(struct s_1433bcf30_0 *a1)
     }
     v26 = *(ptr_u *)(v22 + 56);
     if (v26 != NULL) {
-        if ((uint8_t)VCALL(v26, 22)(v26)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v26, 22))(v26)   != 0) {
             sub_142697e10(v26);
         }
     }

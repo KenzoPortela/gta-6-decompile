@@ -15,7 +15,7 @@ struct class_1465fd000 *class_1465fd000::ctor()
 {
     this->f0x8_32 = 0xffff0000;
     this->f0xc_8 = 1;
-    this->vt = ((struct class_1465fd000_vtbl *)((void *)&g_1465fd000));
+    this->vt = (void *)&g_1465fd000;
     this->f0x10_64 = 0;
     return this;
 }

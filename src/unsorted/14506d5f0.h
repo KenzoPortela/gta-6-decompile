@@ -48,16 +48,16 @@ struct s_140104bc0_38;
 struct s_140132610_33;
 
 int32_t sub_14506d5f0(struct s_14506d5f0_0 *a1);
-uint128_t sub_14506dc10(uint64_t a1, uint8_t a2, void *a3, struct s_14506dd20_1 *a4);
+void sub_14506dc10(uint64_t a1, uint8_t a2, void *a3, struct s_14506dd20_1 *a4);
 void sub_14506dc30(struct s_14506dc30_0 *a1, void *a2);
-uint128_t sub_14506dc60(struct s_14506dc60_0 *a1, void *a2, uint32_t a3);
+void sub_14506dc60(struct s_14506dc60_0 *a1, void *a2, uint32_t a3);
 void sub_14506dca0(struct s_14506dca0_0 *a1, uint32_t a2);
-uint128_t sub_14506dcb0(void *a1, void *a2);
+void sub_14506dcb0(void *a1, void *a2);
 void sub_14506dcc0(struct s_14506dcc0_0 *a1);
-uint128_t sub_14506dd20(void *a1, struct s_14506dd20_1 *a2, struct s_14506dd20_2 *a3, uint8_t a4);
-void class_1461f7650__vf46(struct class_1461f7650 *self, struct s_1401a5f20_1 *a2, uint32_t a3, uint32_t a4, uint8_t a5);
+void sub_14506dd20(void *a1, struct s_14506dd20_1 *a2, struct s_14506dd20_2 *a3, uint8_t a4);
+uint64_t class_1461f7650__vf46(struct class_1461f7650 *self, struct s_1401a5f20_1 *a2, uint32_t a3, uint32_t a4, uint8_t a5);
 void sub_14506de90(struct s_14506de90_0 *a1, struct s_14506de90_1 *a2);
-void sub_14506dec0(struct s_14506dec0_0 *a1, struct s_14506dec0_1 *a2);
+uint64_t sub_14506dec0(struct s_14506dec0_0 *a1, struct s_14506dec0_1 *a2);
 
 #ifdef __cplusplus
 }

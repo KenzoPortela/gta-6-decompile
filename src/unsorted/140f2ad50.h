@@ -19,7 +19,7 @@ extern "C" {
 #define s_140f2ad50_53 s_14003aff0_32
 #define s_140f2ad50_55 s_14041de50_32
 #define s_140f2ad50_56 s_140025f40_2
-#define s_140f2ad50_57 s_140003ab0_36
+#define s_140f2ad50_57 s_140001140_32
 #define s_140f2ad50_58 s_1400179c0_32
 #define s_140f2ad50_59 s_1404f9e80_0
 #define s_140f2ad50_60 s_1405cc050_32
@@ -107,7 +107,7 @@ struct class_146306770;
 struct s_140f2ad50_1;
 struct s_140f2ad50_2;
 
-void sub_140f2ad50(struct class_146306770 *a1, struct s_140f2ad50_1 *a2, struct s_140f2ad50_2 *a3, uint64_t a4);
+uint64_t sub_140f2ad50(struct class_146306770 *a1, struct s_140f2ad50_1 *a2, struct s_140f2ad50_2 *a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

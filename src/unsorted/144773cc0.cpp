@@ -3,7 +3,7 @@
 #include "unsorted/144773cc0.h"
 #include "unsorted/1401386d0.h"
 
-void class_146679b50::vf5(uint64_t a2, uint16_t a3, uint16_t a4, uint64_t a5)
+uint64_t class_146679b50::vf5(uint64_t a2, uint16_t a3, uint16_t a4, uint64_t a5)
 {
     uint64_t v1;
     uint32_t v2;
@@ -12,12 +12,12 @@ void class_146679b50::vf5(uint64_t a2, uint16_t a3, uint16_t a4, uint64_t a5)
     v1 = a5;
     v2 = this->f0x34_32;
     this->f0x34_32 = v2 + 1;
-    v3 = ((char *)((void *)this)) + (uint64_t)v2 * 24;
-    *(uint64_u *)(((char *)(v3)) + 56) = a2;
-    *(uint16_u *)(((char *)(v3)) + 72) = a4;
-    *(uint64_u *)(((char *)(v3)) + 64) = v1;
+    v3 = (void *)this + (uint64_t)v2 * 24;
+    *(uint64_u *)(v3 + 56) = a2;
+    *(uint16_u *)(v3 + 72) = a4;
+    *(uint64_u *)(v3 + 64) = v1;
     if (this->f0x128_16 < a3) {
         this->f0x128_16 = a3;
     }
-    return;
+    return v1;
 }

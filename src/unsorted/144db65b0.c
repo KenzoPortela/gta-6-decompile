@@ -6,25 +6,26 @@
 int32_t sub_144db65b0(struct s_144db65b0_0 *a1, uint32_t a2, uint64_t a3)
 {
     struct s_144db65b0_32 *v1;
-    uint32_t v2, v3;
-    uint64_t v4;
-    void *v5;
+    uint32_t v2, v3, v4;
+    uint64_t v5;
+    void *v6;
     uint32_t local_8;
 
     v1 = (struct s_144db65b0_32 *)a1->f0x8_64;
     v2 = v1->f0x22_16;
     v3 = v1->f0x20_16 - v2;
+    v4 = (uint32_t)a3 - v3;
     if ((uint32_t)a3 >= v3) {
-        v4 = v1->f0x2c_8;
-        v5 = (void *)a1->f0x38_64;
+        v5 = v1->f0x2c_8;
+        v6 = (void *)a1->f0x38_64;
         local_8 = v2;
-        a3 = (uint32_t)a3 - v3;
+        a3 = v4;
     } else {
-        v4 = v1->f0x2c_8;
-        v5 = (void *)a1->f0x28_64;
+        v5 = v1->f0x2c_8;
+        v6 = (void *)a1->f0x28_64;
         local_8 = v3;
     }
-    return sub_144db6600(v5, a2, a3, v4, local_8);
+    return sub_144db6600(v6, a2, a3, v5, local_8);
 }
 
 int32_t sub_144db6600(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5)

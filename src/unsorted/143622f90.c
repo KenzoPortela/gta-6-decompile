@@ -27,7 +27,7 @@ void sub_143622f90(struct s_143622f90_0 *a1, struct s_143622f90_1 *a2)
     v4 = *(ptr_u *)((void *)v2 + ((uint64_t)v3 << 3) + 112);
     if (v4 != NULL) {
         if ((uint32_t)((int32_t)(v4->f0xd0_32 << 21) >> 21) == a2->f0xc_32) {
-            if ((uint8_t)VCALL(v4, 1)(v4, 0x1cf66632, v3)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0x1cf66632, v3)   != 0) {
                 v5 = (struct s_140210740_0 *)VCALL(v4, 62)(v4);
                 v6 = *(uint32_u *)sub_1436231f0(v1);
                 local_28 = 0;

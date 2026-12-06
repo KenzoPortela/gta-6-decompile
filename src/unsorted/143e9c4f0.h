@@ -3,20 +3,20 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_143e9c4f0_34 s_1406b19e0_16
+#define s_143e9c4f0_36 s_1406b19e0_16
+#define s_143e9c910_33 s_1406b19e0_16
+#define s_143e9c910_35 s_1406b19e0_16
+#define s_143e9ccc0_33 s_1406b19e0_16
+#define s_143e9ceb0_33 s_1406b19e0_16
 #define s_143e9c4f0_32 s_140067900_33
 #define s_143e9c4f0_33 s_140c272f0_34
-#define s_143e9c4f0_34 s_140003340_34
 #define s_143e9c4f0_35 s_140c272f0_34
-#define s_143e9c4f0_36 s_140003340_34
 #define s_143e9c910_32 s_140c272f0_34
-#define s_143e9c910_33 s_140003340_34
 #define s_143e9c910_34 s_140c272f0_34
-#define s_143e9c910_35 s_140003340_34
 #define s_143e9ccc0_32 s_140c272f0_34
-#define s_143e9ccc0_33 s_140003340_34
 #define s_143e9ceb0_1 s_142eba160_0
 #define s_143e9ceb0_32 s_140c272f0_34
-#define s_143e9ceb0_33 s_140003340_34
 
 struct s_143e9c4f0_2 {
     uint32_t f0x0_32;
@@ -88,9 +88,9 @@ struct s_143e9ceb0_0;
 struct s_142eba160_0;
 
 int32_t sub_143e9c4f0(uint32_t a1, uint32_t a2, struct s_143e9c4f0_2 *a3);
-uint64_t sub_143e9c910(struct s_143e9c910_0 *a1, struct s_143e9c910_1 *a2);
-uint64_t sub_143e9ccc0(struct s_143e9ccc0_0 *a1, struct s_143e9ccc0_1 *a2, uint32_t a3);
-uint64_t sub_143e9ceb0(struct s_143e9ceb0_0 *a1, struct s_143e9ceb0_1 *a2);
+void sub_143e9c910(struct s_143e9c910_0 *a1, struct s_143e9c910_1 *a2);
+void sub_143e9ccc0(struct s_143e9ccc0_0 *a1, struct s_143e9ccc0_1 *a2, uint32_t a3);
+void sub_143e9ceb0(struct s_143e9ceb0_0 *a1, struct s_143e9ceb0_1 *a2);
 
 #ifdef __cplusplus
 }

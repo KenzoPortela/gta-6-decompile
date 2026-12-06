@@ -95,7 +95,7 @@ int32_t sub_1439b0440(struct s_1439b0440_0 *a1)
         v13 = *(uint64_u *)&g_149e39c50;
         if (v13 == 0) {
             sub_14004b660(v10, *(uint32_u *)&g_14abbef4c, 0, *(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1272));
-        } else if ((uint8_t)((fn_t)v13)(0x149e39c00, v4)   == 0) {
+        } else if (((uint8_t (*)(FD_ANYARGS))((fn_t)v13))(0x149e39c00, v4)   == 0) {
             sub_14004b660(v10, *(uint32_u *)&g_14abbef4c, 0, *(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1272));
         } else {
             v14 = (void *)v10->f0x30_64;

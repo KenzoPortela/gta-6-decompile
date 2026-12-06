@@ -58,7 +58,7 @@ extern uint32_t g_14856267c;
 extern uint64_t g_1485644b0;
 
 int8_t sub_1408dfb60(void);
-int8_t sub_1408dfb70(void);
+void sub_1408dfb70(void);
 uint64_t sub_1408dfe20(void);
 int8_t sub_1408dfe30(void);
 int8_t sub_1408dfe40(void);

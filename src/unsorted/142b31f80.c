@@ -5,9 +5,10 @@
 
 int8_t sub_142b31f80(struct s_142b31f80_0 *a1, uint32_t a2, void *a3)
 {
-    uint32_t v1, v3, v4, v5, v9, v10, v11, v12;
+    uint32_t v1, v3, v4, v5, v10, v11, v13, v14;
     void *v2;
-    uint64_t v6, v7, v8;
+    uint64_t v6, v7, v8, v9;
+    bool v12;
 
     if (a1 == NULL) {
         return 0;
@@ -40,31 +41,33 @@ int8_t sub_142b31f80(struct s_142b31f80_0 *a1, uint32_t a2, void *a3)
     if (a2 == 0) {
         v8 = v7 + 16;
     } else {
-        v9 = 0;
+        v9 = v6 + 16;
+        v10 = 0;
         do {
             if (v4 == v3) {
-                v10 = v3;
+                v11 = v3;
             } else {
-                v10 = v4 + 1;
+                v11 = v4 + 1;
                 for (;;) {
-                    if (v10 >= v3) {
-                        if (v10 == v3) break;
-                    } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v10 >> 4) * 1040 + (v10 & 0xf)))) goto L_b21;
-                    v10 = v10 + 1;
+                    v12 = v11 == v3;
+                    if (v11 >= v3) {
+                        if (v12) break;
+                    } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v11 >> 4) * 1040 + (v11 & 0xf)))) goto L_b21;
+                    v11 = v11 + 1;
                 }
-                v10 = v3;
+                v11 = v3;
             }
         L_b21:
-            v8 = (uint64_t)(v10 >> 4) * 1040 + ((v10 & 0xf) << 6) + 16;
-            if (v8 == v6 + 16) {
+            v8 = (uint64_t)(v11 >> 4) * 1040 + ((v11 & 0xf) << 6) + 16;
+            if (v8 == v9) {
                 return 0;
             }
-            v11 = v9 + 1;
-            v4 = v10;
-            v9 = v11;
-        } while (v9 != a2);
+            v13 = v10 + 1;
+            v4 = v11;
+            v10 = v13;
+        } while (v10 != a2);
     }
-    v12 = *(uint32_u *)(v2 + v8);
-    *(uint32_u *)a3 = v12;
+    v14 = *(uint32_u *)(v2 + v8);
+    *(uint32_u *)a3 = v14;
     return 1;
 }

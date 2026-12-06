@@ -30,9 +30,9 @@ void sub_14541edb0(struct s_14541edb0_0 *a1, struct s_14541edb0_1 *a2, struct s_
         if (v4 >= a1->f0x4_32) break;
         v7 = (void *)(a1->f0x8_64 + (uint64_t)v4 * 176);
         if (*(uint32_u *)(v7 + 172) != ((uint32_t)(uint8_t)v6 & 0x3f)) break;
+        v4 = v4 + 1;
         sub_14541ee70(v7, a2, v3);
         v5 = a2->f0x5c_32;
-        v4 = v4 + 1;
     continue_b7:
         v8 = v3 + 1;
         if (v8 >= v5) {

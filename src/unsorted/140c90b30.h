@@ -20,7 +20,7 @@ struct s_140627cb0_0;
 struct s_1403c2530_0;
 
 void sub_140c90b30(struct s_140c90b30_0 *a1);
-uint128_t sub_140c90ba0(struct s_140c90ba0_0 *a1, struct s_140c90ba0_1 *a2);
+void sub_140c90ba0(struct s_140c90ba0_0 *a1, struct s_140c90ba0_1 *a2);
 void sub_140c90c10(struct s_140c90c10_0 *a1, struct s_140c90c10_1 *a2);
 
 #ifdef __cplusplus

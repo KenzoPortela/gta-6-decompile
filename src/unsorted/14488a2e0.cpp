@@ -16,7 +16,7 @@ void class_146684de0::vf41(struct class_1463cd830 *a2)
     }
     v1 = local_c;
     if (this->f0x108_32 != v1) {
-        sub_141422130(((struct s_140049600_0 *)(this)), v1, 1, 0, 1);
+        sub_141422130(this, v1, 1, 0, 1);
     }
     return;
 }

@@ -8,9 +8,6 @@ extern "C" {
 #define s_1433b8a00_33 s_1400016d0_33
 #define s_1433b8b60_33 s_1400016d0_33
 #define s_1433b8c80_0 s_1400016d0_33
-#define s_1433b89c0_0 s_1401774e0_36
-#define s_1433b8a00_0 s_1401774e0_36
-#define s_1433b8b60_0 s_1401774e0_36
 #define s_1433b8750_32 s_140001440_32
 #define s_1433b8750_33 s_14000e2a0_37
 #define s_1433b8770_32 s_140001440_32
@@ -36,6 +33,9 @@ struct s_1433b8a00_34 {
     uint8_t f0xb4_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1433b8a00_34) == 181, "");
+#define s_1433b89c0_0 class_1463ca1c0
+#define s_1433b8a00_0 class_1463ca1c0
+#define s_1433b8b60_0 class_1463ca1c0
 #define s_1433b8570_32 class_146628a10
 #define s_1433b8640_32 class_146628a10
 

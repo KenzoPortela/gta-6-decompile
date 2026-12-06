@@ -5,16 +5,16 @@
 #include "unsorted/1406b19e0.h"
 #include "unsorted/145064e60.h"
 
-void sub_1409ea970(struct s_1409ea970_0 *a1)
+struct s_1406b19e0_16 *sub_1409ea970(struct s_1409ea970_0 *a1)
 {
-    uint64_t v1;
+    struct s_1406b19e0_16 *v1;
 
-    v1 = sub_1409ea990(*(uint64_u *)a1->f0x0_64);
-    *(uint64_u *)a1->f0x8_64 = v1;
-    return;
+    v1 = (struct s_1406b19e0_16 *)sub_1409ea990(*(uint64_u *)a1->f0x0_64);
+    *(ptr_u *)a1->f0x8_64 = v1;
+    return v1;
 }
 
-uint64_t sub_1409ea990(struct s_1409ea990_0 *a1)
+struct s_1406b19e0_16 *sub_1409ea990(struct s_1409ea990_0 *a1)
 {
     uint16_t v1;
     void *v2, *v4, *v6;
@@ -38,5 +38,5 @@ uint64_t sub_1409ea990(struct s_1409ea990_0 *a1)
         sub_145064e60(local_408, v6, v7);
     }
     v8 = strlen(local_408);
-    return sub_1406b19e0(local_408, (uint32_t)v8, 0);
+    return (struct s_1406b19e0_16 *)sub_1406b19e0(local_408, (uint32_t)v8, 0);
 }

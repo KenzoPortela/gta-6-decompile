@@ -5,8 +5,11 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/1400beae0.h"
 #define s_1407b64d0_35 s_1400e7bc0_33
+#define s_1407b6b90_16 s_140003340_34
 #define s_1407b6b90_32 s_140003340_34
+#define s_1407b6bb0_16 s_140050480_35
 #define s_1407b6bb0_32 s_140050480_35
+#define s_1407b6bd0_16 s_140003730_35
 #define s_1407b6bd0_32 s_140003730_35
 
 #define FD_SLOTS_class_146515590 FD_SLOTS_class_146514a70
@@ -19,7 +22,7 @@ _Static_assert(sizeof(struct class_146515590_vtbl) == 328, "");
     uint64_t f0x190_64;
 struct class_146515590 { union { struct class_146515590_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146515590 
 #ifdef __cplusplus
-int32_t vf6(struct s_1407b64d0_1 *a2, struct class_1462e6510 *a3, uint64_t a4, uint8_t a5, uint64_t a6, uint64_t a7, uint32_t a8, uint8_t a9); struct class_146515590 * ctor(uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5); void vf38(struct s_1414bd300_1 *a2, uint64_t a3);
+int32_t vf6(struct s_1407b64d0_1 *a2, struct class_1462e6510 *a3, uint64_t a4, uint8_t a5, uint64_t a6, uint64_t a7, uint32_t a8, uint8_t a9); struct class_146515590 * ctor(uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5); uint64_t vf38(struct s_1414bd300_1 *a2, uint64_t a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146515590) == 408, "");

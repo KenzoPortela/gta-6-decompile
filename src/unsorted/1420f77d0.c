@@ -48,7 +48,11 @@ void sub_1420f77d0(uint32_t a1, uint32_t a2)
             } else {
                 for (;;) {
                     v9 = (uint32_t)v4 >> 1;
-                    if (v3 <= v9 || *(uint32_u *)((void *)v1 + ((uint64_t)v9 << 3) + 12) == 0) {
+                    if (v3 <= v9) {
+                        v8 = v9;
+                        break;
+                    }
+                    if (*(uint32_u *)((void *)v1 + ((uint64_t)v9 << 3) + 12) == 0) {
                         v8 = v9;
                         break;
                     }

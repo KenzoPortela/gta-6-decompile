@@ -5,23 +5,18 @@
 #include "unsorted/1420a6230.h"
 #include "unsorted/145098940.h"
 
-int8_t class_146567010::sub_14060ec60()
+void class_146567010::sub_14060ec60()
 {
-    uint8_t v1;
-
-    v1 = this->f0x752_8;
-    if ((v1 & 1) != 0) {
-        return this->sub_14060ec70();
+    if ((this->f0x752_8 & 1) != 0) {
+        this->sub_14060ec70(); return;
     }
-    return v1;
+    return;
 }
 
-int8_t class_146567010::sub_14060ec70()
+void class_146567010::sub_14060ec70()
 {
-    uint64_t v1;
-
     sub_145098940(((struct class_146186300 *)(this)));
-    v1 = this->sub_1420a6230(2);
+    this->sub_1420a6230(2);
     this->f0x752_8 = 0;
-    return v1;
+    return;
 }

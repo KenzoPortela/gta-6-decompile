@@ -5,20 +5,20 @@
 #include "unsorted/144e4cc20.h"
 #include "unsorted/145352350.h"
 
-void sub_14003ba20(struct s_14003ba20_0 *a1, struct s_14003ba20_1 *a2)
+uint64_t sub_14003ba20(struct s_14003ba20_0 *a1, struct s_14003ba20_1 *a2)
 {
-    uint64_t v1;
+    uint64_t v1, v3;
     void *v2;
 
     v1 = a2->f0x110_64;
     v2 = (void *)((int8_t)a2->f0x11f_8 < 0 ? (uint64_t)&a2->f0x110_64 : (v1 != 0 ? v1 : (uint64_t)&g_14678d1bb));
     sub_14003ba90(a1, v2, "common", "common");
-    sub_14003ba90(a1, v2, "%PLATFORM%", "platform");
+    v3 = sub_14003ba90(a1, v2, "%PLATFORM%", "platform");
     a1->f0xa2_8 = 1;
-    return;
+    return v3;
 }
 
-void sub_14003ba90(void *a1, void *a2, uint64_t a3, uint64_t a4)
+uint64_t sub_14003ba90(void *a1, void *a2, uint64_t a3, uint64_t a4)
 {
     uint64_t v1, v2, v3, v4;
     uint8_t local_648[256];
@@ -89,12 +89,12 @@ void sub_14003ba90(void *a1, void *a2, uint64_t a3, uint64_t a4)
     } else {
         v2 = sub_14003bd50(a1, local_348);
         if (v2 == 0) {
-            return;
+            return v2;
         }
         v3 = (uint64_t)local_348;
         v4 = (uint64_t)local_548;
     }
     sub_144e4cc20(local_648, "%s%s", v4, v2 + strlen(v3));
-    sub_145352510(a1, local_648, 128);
-    return;
+    v2 = sub_145352510(a1, local_648, 128);
+    return v2;
 }

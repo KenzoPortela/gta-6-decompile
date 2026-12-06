@@ -31,6 +31,7 @@ int8_t sub_144c0c4f0(uint32_t a1, uint32_t a2, uint32_t a3)
     struct s_144c0c4f0_32 *v1;
     struct s_144c0c4f0_33 *v2;
     uint32_t v3, v4;
+    uint8_t v5;
     uint32_t local_1c;
     uint32_t local_18;
     uint32_t local_14;
@@ -50,8 +51,9 @@ int8_t sub_144c0c4f0(uint32_t a1, uint32_t a2, uint32_t a3)
         v4 = v1->f0x1c4_32;
         if (v4 != 0) {
             sub_144f61e80(&local_1c);
+            v5 = 1;
             if (v4 == local_1c) {
-                return 1;
+                return v5;
             }
         }
     }

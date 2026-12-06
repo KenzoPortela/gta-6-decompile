@@ -5,7 +5,7 @@
 #include "unsorted/144ba5180.h"
 #include "unsorted/144e523e0.h"
 
-void sub_145c72e60(void)
+uint64_t sub_145c72e60(void)
 {
     sub_144e523e0(&g_14a958478, 1);
     *(uint64_u *)&g_14a958430 = 0x3ffffffff;
@@ -19,5 +19,5 @@ void sub_145c72e60(void)
     *(uint32_u *)&g_14a958460 = 0x43fa0000;
     *(uint8_t *)&g_14a958464 = 0;
     *(uint64_u *)&g_14a958468 = 0xa000000ff;
-    return;
+    return 0xa000000ff;
 }

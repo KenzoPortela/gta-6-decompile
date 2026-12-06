@@ -16,7 +16,7 @@ int8_t sub_1406d8ca0(void)
 void sub_1406d8cb0(void)
 {
     sub_143158500(*(uint64_u *)&g_148003108, 1);
-    sub_143156970(1);
+    ((void (*)(FD_ANYARGS))sub_143156970)(1, 1);
     sub_143c482f0(*(uint64_u *)&g_149fd6550);
     sub_143154f50(*(uint64_u *)&g_1493f3638); return;
 }

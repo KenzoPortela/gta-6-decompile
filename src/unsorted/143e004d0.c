@@ -3,9 +3,10 @@
 #include "unsorted/143e004d0.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/140450a80.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/141c85d20.h"
 
-uint64_t sub_143e004d0(struct s_143e004d0_0 *a1, uint64_t a2, void *a3, void *a4)
+struct s_1406b19e0_16 *sub_143e004d0(struct s_143e004d0_0 *a1, uint64_t a2, void *a3, void *a4)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9;
     void *v10;
@@ -47,13 +48,14 @@ uint64_t sub_143e004d0(struct s_143e004d0_0 *a1, uint64_t a2, void *a3, void *a4
     } else {
         v10 = (void *)a1 + 40;
     }
-    return sub_141c85d20(v10, &local_18);
+    return (struct s_1406b19e0_16 *)sub_141c85d20(v10, &local_18);
 }
 
-void sub_143e00600(struct s_143e00600_0 *a1)
+struct s_1406b19e0_16 *sub_143e00600(struct s_143e00600_0 *a1)
 {
     struct s_143e00600_32 *v1;
-    uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
+    uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11;
+    struct s_1406b19e0_16 *v12;
     uint64_t local_20;
     uint64_t local_18;
     uint64_t local_10;
@@ -93,7 +95,7 @@ void sub_143e00600(struct s_143e00600_0 *a1)
             v9 = local_20;
         }
     }
-    v12 = sub_143e004d0(v1->f0x0_64, v9, &local_18, &local_10);
-    *(uint64_u *)a1->f0x8_64 = v12;
-    return;
+    v12 = (struct s_1406b19e0_16 *)sub_143e004d0(v1->f0x0_64, v9, &local_18, &local_10);
+    *(ptr_u *)a1->f0x8_64 = v12;
+    return v12;
 }

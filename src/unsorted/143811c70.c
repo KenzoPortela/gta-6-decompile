@@ -45,7 +45,7 @@ uint64_t sub_143811c70(void)
     if (((uint32_t)v2 | *(uint32_u *)&g_14ab56fa4) != 0) {
         v3 = 0;
     } else {
-        v3 = (uint32_t)((uint8_t)sub_144f862f0() ^ 1) << 1;
+        v3 = (uint32_t)((uint8_t)sub_144f862f0(0)   ^ 1) << 1;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_141a65f40)(v3);
+    return sub_141a65f40(v3);
 }

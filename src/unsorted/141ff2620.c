@@ -11,19 +11,22 @@
 #include "unsorted/144da28f0.h"
 #include "unsorted/144ec8b40.h"
 
-void sub_141ff2620(struct s_141ff2620_0 *a1)
+uint64_t sub_141ff2620(struct s_141ff2620_0 *a1)
 {
-    struct s_141ff2620_33 *v1;
+    uint64_t v1;
+    struct s_141ff2620_33 *v2;
 
-    if ((uint8_t)sub_144da28f0(*(uint32_u *)(a1->f0x10_64 + 156)) != 0) {
+    v1 = sub_144da28f0(*(uint32_u *)(a1->f0x10_64 + 156));
+    if ((uint8_t)v1 != 0) {
         sub_144ec8b40();
-        v1 = (struct s_141ff2620_33 *)sub_141883db0();
-        if ((uint8_t)sub_14006e5d0(v1->f0x20_64, v1->f0x28_16, 0xc2da7498) != 0 || a1->f0x60c_8 == 1) {
+        v2 = (struct s_141ff2620_33 *)sub_141883db0();
+        v1 = sub_14006e5d0(v2->f0x20_64, v2->f0x28_16, 0xc2da7498);
+        if ((uint8_t)v1 != 0 || a1->f0x60c_8 == 1) {
             sub_144ec8b40();
             sub_1423ae9e0(sub_1422d33e0());
-            sub_1423555d0(0xc2da7498, 1);
+            v1 = sub_1423555d0(0xc2da7498, 1);
             a1->f0x60c_8 = 0;
         }
     }
-    return;
+    return v1;
 }

@@ -224,7 +224,7 @@ void sub_1413bb600(struct class_1466d89c0 *a1, void *a2);
 __regs_t sub_1413bb6c0(struct s_1413bb6c0_0 *a1, uint32_t a2, uint8_t a3, uint8_t a4);
 void sub_1413bb780(struct s_1413bb780_0 *a1, uint32_t a2, uint32_t a3);
 void *sub_1413bb7c0(struct class_1466d89c0 *a1, void *a2);
-int8_t sub_1413bb8a0(struct s_1413bb8a0_0 *a1, struct s_1413bb8a0_1 *a2);
+void sub_1413bb8a0(struct s_1413bb8a0_0 *a1, struct s_1413bb8a0_1 *a2);
 void sub_1413bb9d0(void *a1, struct s_1413bb9d0_1 *a2, struct s_1413bb9d0_2 *a3, void *a4);
 void sub_1413bbbb0(struct s_1413bbbb0_0 *a1, struct s_1413bbbb0_1 *a2);
 void sub_1413bbe60(struct class_1466d89c0 *a1, struct s_1413bbe60_1 *a2, struct s_1413bbe60_2 *a3);

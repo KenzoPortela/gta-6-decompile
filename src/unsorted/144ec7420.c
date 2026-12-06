@@ -10,10 +10,10 @@
 uint64_t sub_144ec7420(struct s_144ec7420_0 *a1, uint128_t a2)
 {
     struct s_144ec7420_32 *v1, *v2;
-    float v3, v8, v9, v10;
-    uint64_t v4, v5;
-    void *v6;
-    uint128_t v7, v11;
+    float v3, v9, v10, v11;
+    uint128_t v4, v8, v12;
+    uint64_t v5, v6;
+    void *v7;
     uint32_t local_9c;
 
     local_9c = 0x3f800000;
@@ -22,21 +22,22 @@ uint64_t sub_144ec7420(struct s_144ec7420_0 *a1, uint128_t a2)
     v2 = (struct s_144ec7420_32 *)a1->f0x10_64;
     if (v2->f0x6c4_32 != 0) {
         v3 = as_f32(local_9c);
-        v4 = 1744;
-        v5 = 0;
+        v4 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v3 < 0.0f), u128(0xbf800000bf800000, 0xbf800000bf800000), ~(uint128_t)(uint32_t)-(int32_t)(v3 == 0.0f) & 0x3f800000);
+        v5 = 1744;
+        v6 = 0;
         do {
-            v6 = (void *)v2 + v4;
-            v7 = sub_144ec7590(__noarg, v2->f0x2a8_64, v6);
-            v8 = 1.0f / as_f32((uint32_t)v7);
-            v9 = *(float_u *)(v6 + 20);
+            v7 = (void *)v2 + v5;
+            v8 = sub_144ec7590(__noarg, v2->f0x2a8_64, v7);
+            v9 = 1.0f / as_f32((uint32_t)v8);
+            v10 = *(float_u *)(v7 + 20);
             v2 = (struct s_144ec7420_32 *)a1->f0x10_64;
-            v10 = v8 * (f32_fma(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v3 < 0.0f), u128(0xbf800000bf800000, 0xbf800000bf800000), ~(uint128_t)(uint32_t)-(int32_t)(v3 == 0.0f) & 0x3f800000)), *(float_u *)(v6 + 44), *(float_u *)(v6 + 52) + *(float_u *)(v6 + 48)) * as_f32((uint32_t)a2));
-            v11 = sub_144ec75d0(v6, insert128(0x3f800000, as_u32(v10), 0, 32), v7, a2);
-            v5 = v5 + 1;
-            *(float_u *)(v6 + 24) = f32_fma(v8, as_f32((uint32_t)v11) * as_f32((uint32_t)a2), v9) + v10;
+            v11 = v9 * (f32_fma(as_f32((uint32_t)v4), *(float_u *)(v7 + 44), *(float_u *)(v7 + 52) + *(float_u *)(v7 + 48)) * as_f32((uint32_t)a2));
+            v12 = sub_144ec75d0(v7, insert128(0x3f800000, as_u32(v11), 0, 32), v8, a2);
+            v6 = v6 + 1;
+            *(float_u *)(v7 + 24) = f32_fma(v9, as_f32((uint32_t)v12) * as_f32((uint32_t)a2), v10) + v11;
             v1 = (struct s_144ec7420_32 *)(uint64_t)v2->f0x6c4_32;
-            v4 = v4 + 112;
-        } while (v5 < (uint64_t)v1);
+            v5 = v5 + 112;
+        } while (v6 < (uint64_t)v1);
     }
     return (uint64_t)v1;
 }

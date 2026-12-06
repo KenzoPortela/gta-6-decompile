@@ -44,7 +44,7 @@ void sub_1409c9560(void *a1, struct s_1450e18b0_0 *a2, struct s_1409c9560_2 *a3,
         return;
     }
     v9 = (void *)v5->f0x8_64;
-    if ((uint8_t)VCALL(v9, 5)(v9, 0xd80cbfa9)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 5))(v9, 0xd80cbfa9)   == 0) {
         *(uint32_u *)a1 = 0;
         return;
     }

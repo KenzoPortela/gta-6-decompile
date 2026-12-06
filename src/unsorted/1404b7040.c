@@ -17,7 +17,7 @@ int32_t sub_1404b7040(uint32_t a1)
 
 int8_t sub_1404b7070(struct s_1404b7070_0 *a1)
 {
-    if (__builtin_expect(!!(a1 != NULL), 0)) {
+    if (a1 != NULL) {
         return a1->f0x18_32 == 0x784d94ad;
     }
     return 0;

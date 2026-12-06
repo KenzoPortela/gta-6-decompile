@@ -9,7 +9,7 @@ extern "C" {
 
 struct class_14651c380;
 
-__regs_t class_14651c380__vf71(struct class_14651c380 *self, uint64_t a2);
+__regs_t class_14651c380__vf71(struct class_14651c380 *self);
 
 #ifdef __cplusplus
 }

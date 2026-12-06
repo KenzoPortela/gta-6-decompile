@@ -18,15 +18,15 @@ struct class_146231790 *class_146231790::ctor(struct s_1400016d0_33 *a2, struct 
     v2 = a6;
     v3 = a7;
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
-    v4 = ((char *)((void *)this)) + 160;
+    v4 = (void *)this + 160;
     *(v256_u *)v4 = v256(0, 0, 0, 0);
     this->f0x10_32 = 305;
-    this->vt = ((struct class_146231790_vtbl *)((void *)&g_146231790));
+    this->vt = (void *)&g_146231790;
     if (a2 != NULL) {
-        sub_1402a6520(a2, ((struct s_14007c4d0_32 *)(v4)), 2);
+        sub_1402a6520(a2, v4, 2);
     }
     if (a3 != NULL) {
-        sub_1402a6520(a3, ((struct s_14007c4d0_32 *)(((char *)((void *)this)) + 176)), 2);
+        sub_1402a6520(a3, (void *)this + 176, 2);
     }
     this->f0xc0_32 = as_u32(a4);
     this->f0xc4_32 = v1;
@@ -43,12 +43,12 @@ struct class_146231790 *class_146231790::vf1()
     v1 = (struct class_146231790 *)sub_140871a00();
     if (v1 != NULL) {
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
-        v1->vt = ((struct class_146231790_vtbl *)((void *)&g_1462c2000));
-        v2 = *(v256_u *)(((char *)((void *)this)) + 176);
-        *(v256_u *)(((char *)((void *)v1)) + 160) = *(v256_u *)(((char *)((void *)this)) + 160);
-        *(v256_u *)(((char *)((void *)v1)) + 176) = v2;
+        v1->vt = (void *)&g_1462c2000;
+        v2 = *(v256_u *)((void *)this + 176);
+        *(v256_u *)((void *)v1 + 160) = *(v256_u *)((void *)this + 160);
+        *(v256_u *)((void *)v1 + 176) = v2;
         v1->f0x10_32 = 305;
-        v1->vt = ((struct class_146231790_vtbl *)((void *)&g_146231790));
+        v1->vt = (void *)&g_146231790;
     }
     return v1;
 }
@@ -61,10 +61,10 @@ struct class_1462c2000 *class_1462c2000::vf1()
     v1 = (struct class_1462c2000 *)sub_140871a00();
     if (v1 != NULL) {
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
-        v1->vt = ((struct class_1462c2000_vtbl *)((void *)&g_1462c2000));
-        v2 = *(v256_u *)(((char *)((void *)this)) + 176);
-        *(v256_u *)(((char *)((void *)v1)) + 160) = *(v256_u *)(((char *)((void *)this)) + 160);
-        *(v256_u *)(((char *)((void *)v1)) + 176) = v2;
+        v1->vt = (void *)&g_1462c2000;
+        v2 = *(v256_u *)((void *)this + 176);
+        *(v256_u *)((void *)v1 + 160) = *(v256_u *)((void *)this + 160);
+        *(v256_u *)((void *)v1 + 176) = v2;
         v1->f0x10_32 = 305;
     }
     return v1;

@@ -17,9 +17,9 @@ extern uint64_t g_1492d7c78;
 extern uint32_t g_1492d7c80;
 extern uint64_t g_1492d7c90;
 
-void sub_140ca3d50(void *a1);
+uint64_t sub_140ca3d50(void *a1);
 int8_t sub_140ca3e70(struct s_140ca3e70_0 *a1);
-void sub_140ca3e90(uint64_t a1);
+uint64_t sub_140ca3e90(uint64_t a1);
 
 #ifdef __cplusplus
 }

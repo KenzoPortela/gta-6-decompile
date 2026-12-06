@@ -34,8 +34,8 @@ struct s_1404ecfe0_1;
 #define s_1417aead0_0 class_146344b20
 struct class_146344b20;
 
-void sub_1417ae880(struct s_1417ae880_0 *a1, struct s_1417ae880_1 *a2);
-void sub_1417ae930(struct s_1417ae930_0 *a1, struct s_1417aea70_0 *a2, void *a3);
+uint64_t sub_1417ae880(struct s_1417ae880_0 *a1, struct s_1417ae880_1 *a2);
+uint64_t sub_1417ae930(struct s_1417ae930_0 *a1, struct s_1417aea70_0 *a2, void *a3);
 int8_t sub_1417aea70(struct s_1417aea70_0 *a1, void *a2);
 struct s_1417aeab0_0 *sub_1417aeab0(struct s_1417aeab0_0 *a1);
 void sub_1417aead0(struct s_1417aead0_0 *a1);

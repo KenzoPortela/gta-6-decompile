@@ -24,7 +24,7 @@ struct s_1428dda60_0;
 
 extern const v256_t g_146163180;
 
-void sub_1428dda20(void);
+struct s_1428dda60_0 *sub_1428dda20(void);
 void sub_1428dda50(uint64_t a1, struct s_1428dda60_0 *a2);
 struct s_1428dda60_0 *sub_1428dda60(struct s_1428dda60_0 *a1);
 

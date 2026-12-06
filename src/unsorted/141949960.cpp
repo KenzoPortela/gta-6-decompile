@@ -18,14 +18,14 @@ int32_t class_1465cbc60::vf4(struct s_140a7ba40_1 *a2)
     struct s_141949960_32 *v1;
     uint64_t v2;
 
-    v1 = (struct s_141949960_32 *)sub_140db7a60(((struct s_140a7bac0_0 *)(a2->f0x90_64)));
+    v1 = (struct s_141949960_32 *)sub_140db7a60(a2->f0x90_64);
     if (v1 != NULL) {
         v2 = v1->f0x38_32;
     } else {
-        if ((uint8_t)sub_1419499d0(((struct s_1400016d0_33 *)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0)))) == 0) {
+        if ((uint8_t)sub_1419499d0(sub_144e6ea00(a2, 0)) == 0) {
             return 0;
         }
-        v2 = sub_142fde110(((struct s_1400016d0_33 *)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0))), 0xed680b77);
+        v2 = sub_142fde110(sub_144e6ea00(a2, 0), 0xed680b77);
         rbx = 0;
     }
     return (rbx & 0xffffffffffffff00) | (uint8_t)((uint32_t)v2 == this->f0x10_32);

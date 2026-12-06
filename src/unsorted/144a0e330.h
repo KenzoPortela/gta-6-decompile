@@ -14,7 +14,7 @@ struct s_1444db290_34;
 struct s_140d44ff0_0;
 struct s_1444db290_34;
 
-uint64_t sub_144a0e330(struct s_144a0e330_0 *a1, struct s_140fdecc0_1 *a2);
+void sub_144a0e330(struct s_144a0e330_0 *a1, struct s_140fdecc0_1 *a2);
 int32_t sub_144a0e440(struct s_144a0e440_0 *a1);
 struct s_144a0e4c0_0 *sub_144a0e4c0(struct s_144a0e4c0_0 *a1, uint64_t a2, uint64_t a3);
 

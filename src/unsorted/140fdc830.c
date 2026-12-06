@@ -7,13 +7,13 @@
 #include "unsorted/14142f8a0.h"
 #include "unsorted/145647140.h"
 
-int32_t sub_140fdc830(struct s_140fdc830_0 *a1)
+void sub_140fdc830(struct s_140fdc830_0 *a1)
 {
     int32_t v1;
-    uint32_t v2, v4, v6;
-    uint8_t v3, v9, v12;
-    uint64_t v5, v7, v10, v11;
-    void *v8;
+    uint32_t v2, v5, v9;
+    uint8_t v3, v8;
+    uint64_t v4, v6, v10;
+    void *v7;
     uint8_t local_b268[45616];
 
     __chkstk();
@@ -22,47 +22,43 @@ int32_t sub_140fdc830(struct s_140fdc830_0 *a1)
     v2 = a1->f0x4_32;
     v3 = 1;
     if (v2 == 0) {
-        v4 = v2;
         a1->f0x18_8 = v3;
-        return v4;
+        return;
     }
     if (*(int32_u *)&local_b268[45612] >= v1) {
-        v4 = v2;
         a1->f0x18_8 = v3;
-        return v4;
+        return;
     }
-    v5 = 0;
-    v6 = v2;
-    v7 = 0;
+    v4 = 0;
+    v5 = v2;
+    v6 = 0;
     for (;;) {
-        v8 = (void *)(a1->f0x8_64 + v7);
-        v9 = *(uint8_t *)(v8 + 0xa9f0);
-        if (v9 != 2) {
-            if (v9 != 0 || *(uint8_t *)(v8 + 0xa9f1) != 0) {
-                v3 = v3 & (uint8_t)sub_140fdc920(v8, local_b268);
-                v10 = a1->f0x4_32;
+        v7 = (void *)(a1->f0x8_64 + v6);
+        v8 = *(uint8_t *)(v7 + 0xa9f0);
+        if (v8 != 2) {
+            if (v8 != 0 || *(uint8_t *)(v7 + 0xa9f1) != 0) {
+                v3 = v3 & (uint8_t)sub_140fdc920(v7, local_b268);
+                v9 = a1->f0x4_32;
             } else {
                 v3 = 0;
-                v10 = v6;
+                v9 = v5;
             }
         } else {
-            v10 = v6;
+            v9 = v5;
         }
-        v11 = v5 + 1;
-        if (v11 >= (uint32_t)v10) break;
+        v10 = v4 + 1;
+        if (v10 >= v9) break;
         if (*(int32_u *)&local_b268[45612] < (int32_t)a1->f0x14_32) {
-            v5 = v11;
-            v6 = v10;
-            v7 = v7 + 0xaa00;
+            v4 = v10;
+            v5 = v9;
+            v6 = v6 + 0xaa00;
         } else {
             break;
         }
     }
-    v12 = v5 != v6 - 1;
-    v3 = (~v3 | v12) & 1;
-    v4 = (v10 & 0xffffffffffffff00) | v12;
+    v3 = (~v3 | (v4 != v5 - 1)) & 1;
     a1->f0x18_8 = v3;
-    return v4;
+    return;
 }
 
 struct s_140fdc900_0 *sub_140fdc900(struct s_140fdc900_0 *a1, uint32_t a2)

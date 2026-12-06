@@ -7,8 +7,8 @@ extern "C" {
 #define s_1445bb150_33 s_140b604b0_33
 #define s_1445bb3f0_34 s_140004ce0_1
 #define s_1445bb4c0_33 s_1402430f0_32
-#define s_1445bb5a0_0 s_140003ab0_36
-#define s_1445bb5a0_1 s_140530500_33
+#define s_1445bb5a0_0 s_140001140_32
+#define s_1445bb5a0_1 s_140530500_35
 #define s_1445bb5d0_0 s_140073f60_0
 
 struct s_1445bb150_1 {
@@ -60,8 +60,8 @@ struct class_146637080;
 struct s_1445bb150_1;
 struct s_140132610_33;
 struct s_1445bb3f0_1;
-struct s_140003ab0_36;
-struct s_140530500_33;
+struct s_140001140_32;
+struct s_140530500_35;
 struct s_140073f60_0;
 #define s_1445bb600_0 class_14663d2d0
 struct class_14663d2d0;

@@ -7,7 +7,7 @@
 struct class_14627f6a0 *class_14627f6a0::ctor()
 {
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = ((struct class_14627f6a0_vtbl *)((void *)&g_14627f6a0));
+    this->vt = (void *)&g_14627f6a0;
     this->f0x10_32 = 220;
     return this;
 }

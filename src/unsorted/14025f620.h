@@ -39,10 +39,10 @@ struct s_140015390_0;
 
 void sub_14025f620(struct s_144ede720_0 *a1, struct s_14025f620_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5);
 void sub_14025f660(struct s_144ede720_0 *a1, struct s_14025f660_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5);
-void sub_14025f6a0(struct s_14025f6a0_0 *a1, uint32_t a2);
+int32_t sub_14025f6a0(struct s_14025f6a0_0 *a1, uint32_t a2);
 void sub_14025f6c0(struct s_144ede720_0 *a1, struct s_14025f6c0_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5);
-void sub_14025f700(struct s_14025f700_0 *a1, uint32_t a2);
-void sub_14025f720(struct s_14025f720_0 *a1, uint32_t a2);
+int32_t sub_14025f700(struct s_14025f700_0 *a1, uint32_t a2);
+int8_t sub_14025f720(struct s_14025f720_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

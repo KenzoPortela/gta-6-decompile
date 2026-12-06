@@ -31,18 +31,18 @@ void sub_143011870(struct s_143011870_0 *a1)
         }
     }
     if ((uint8_t)sub_144da28f0(v1->f0x9c_32) != 0) {
-        sub_142637be0(v1, ((struct s_1400016d0_33 *)(a1->f0x8_64)));
+        sub_142637be0(v1, a1->f0x8_64);
         sub_1456a2550(8);
     }
-    v3 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+    v3 = *(ptr_u *)&g_14ab7f658;
     if (v3 != NULL) {
         ((struct class_146246de0 *)((struct class_146246de0 *)local_e0))->ctor(a1->f0x0_64, a1->f0x8_64);
         v3->vt->vf1(v3, local_e0, 0);
-        class_146209880__dtor((struct class_146209880 *)local_e0);
+        ((struct class_146209880 *)((struct class_146209880 *)local_e0))->dtor();
         v4 = (struct s_143011870_32 *)a1->f0x0_64;
         if (v4 != NULL) {
             if ((uint8_t)sub_144da28f0(v4->f0x9c_32) != 0) {
-                sub_1445314e0(((struct class_146627820 *)(*(uint64_u *)&g_14ab73228)));
+                sub_1445314e0(*(uint64_u *)&g_14ab73228);
             }
         }
     }

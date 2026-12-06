@@ -8,15 +8,16 @@
 #include "unsorted/141140f80.h"
 #include "unsorted/1451d2260.h"
 
-void sub_1415224c0(struct s_1415224d0_0 *a1, struct s_1451d2260_0 *a2)
+uint64_t sub_1415224c0(struct s_1415224d0_0 *a1, struct s_1451d2260_0 *a2)
 {
-    sub_1415224d0(a1, a2); return;
+    return sub_1415224d0(a1, a2);
 }
 
-void sub_1415224d0(struct s_1415224d0_0 *a1, struct s_1451d2260_0 *a2)
+uint64_t sub_1415224d0(struct s_1415224d0_0 *a1, struct s_1451d2260_0 *a2)
 {
-    void *v1, *v2, *v4;
+    void *v1, *v2;
     uint64_t v3;
+    struct class_146402000 *v4;
 
     sub_1451d2260(a2, (void *)a1 + 8, 4);
     v1 = (void *)a1 + 12;
@@ -26,6 +27,5 @@ void sub_1415224d0(struct s_1415224d0_0 *a1, struct s_1451d2260_0 *a2)
     sub_141140f80(v2, a2);
     v3 = sub_141140f70(v2);
     v4 = *(ptr_u *)&g_149fe6508;
-    VCALL(v4, 1)(v4, a1->f0x8_32, a2, v3, v1);
-    return;
+    return v4->vt->vf1(v4, a1->f0x8_32, a2, v3, v1);
 }

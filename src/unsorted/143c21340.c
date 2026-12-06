@@ -68,7 +68,7 @@ int8_t sub_143c21340(uint32_t a1, struct s_143c21340_1 *a2, uint8_t a3, uint8_t 
     v17 = v_fadd32x4(v_shuffle32x4(v16, v15, 0, 2, 4, 6), v_shuffle32x4(v16, v15, 1, 3, 5, 7));
     v18 = v_fadd32x4(v_shuffle32x4(v14, v15, 0, 2, 4, 6), v_shuffle32x4(v14, v15, 1, 3, 5, 7));
     local_48 = v_fadd32x4(v_shuffle32x4(v18, v17, 0, 2, 4, 6), v_shuffle32x4(v18, v17, 1, 3, 5, 7));
-    ((void (*)(FD_ANYARGS))sub_1418b3210)(v1, v4, (uint32_t)v7, &local_48, a3, a4,   &v19);
+    sub_1418b3210(v1, v4, (uint32_t)v7, &local_48, a3, a4,   &v19);
     v1 = (struct s_143c21340_32 *)((v19 & 0xffffffffffffff00) | 1);
     return (uint8_t)(uint64_t)v1 & 1;
 }

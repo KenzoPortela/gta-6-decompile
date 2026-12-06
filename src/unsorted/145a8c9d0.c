@@ -8,7 +8,7 @@
 #include "unsorted/145f05120.h"
 #include "unsorted/145f05190.h"
 
-struct s_145a8c9d0_0 *sub_145a8c9d0(struct s_145a8c9d0_0 *a1)
+void sub_145a8c9d0(struct s_145a8c9d0_0 *a1)
 {
     struct s_145a8c9d0_0 *v1, *v16;
     struct s_145a8c9d0_32 *v2;
@@ -23,7 +23,7 @@ struct s_145a8c9d0_0 *sub_145a8c9d0(struct s_145a8c9d0_0 *a1)
 
     if (*(uint64_u *)&g_149a46d48 == (uint64_t)a1) {
         a1->f0x28_8 = a1->f0x28_8 & 0xfe;
-        return a1;
+        return;
     }
     for (;;) {
         if ((a1->f0x28_8 & 1) != 0) break;
@@ -142,9 +142,9 @@ struct s_145a8c9d0_0 *sub_145a8c9d0(struct s_145a8c9d0_0 *a1)
     L_b11:
         if ((uint64_t)a1 == *(uint64_u *)&g_149a46d48) {
             a1->f0x28_8 = a1->f0x28_8 & 0xfe;
-            return a1;
+            return;
         }
     }
     a1->f0x28_8 = a1->f0x28_8 & 0xfe;
-    return a1;
+    return;
 }

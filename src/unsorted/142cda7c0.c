@@ -5,17 +5,16 @@
 #include "unsorted/140d01e10.h"
 #include "unsorted/144f200a0.h"
 
-void class_14635ded0__vf19(uint64_t a1, struct s_142cda7c0_1 *a2)
+uint64_t class_14635ded0__vf19(uint64_t a1, struct s_142cda7c0_1 *a2)
 {
     struct s_142cda7c0_33 *v1;
-    struct s_142cda7c0_34 *v2;
 
     v1 = (struct s_142cda7c0_33 *)sub_144f200a0(*(uint32_u *)(a2->f0x108_64 + 104));
     if (v1 != NULL) {
-        v2 = (struct s_142cda7c0_34 *)sub_140d01e10(v1->f0x9c_32);
-        if (v2 != NULL) {
-            v2->f0x5dd8_8 = 4;
+        v1 = (struct s_142cda7c0_33 *)sub_140d01e10(v1->f0x9c_32);
+        if (v1 != NULL) {
+            *(uint8_t *)((void *)v1 + 0x5dd8) = 4;
         }
     }
-    return;
+    return (uint64_t)v1;
 }

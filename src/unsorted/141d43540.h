@@ -133,9 +133,9 @@ extern v256_t g_14a9b11e0;
 
 struct s_141d43540_0 *sub_141d43540(struct s_141d43540_0 *a1);
 void sub_141d43560(void);
-int32_t sub_141d43610(void);
+void sub_141d43610(void);
 void sub_141d436e0(void);
-int16_t sub_141d43920(uint128_t a1);
+void sub_141d43920(uint128_t a1);
 
 #ifdef __cplusplus
 }

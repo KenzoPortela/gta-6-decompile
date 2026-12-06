@@ -96,9 +96,9 @@ void sub_14578f920(struct s_14578f920_0 *a1, void *a2)
     return;
 }
 
-void sub_14578f9e0(void *a1)
+uint64_t sub_14578f9e0(void *a1)
 {
-    VCALL(a1, 7)(a1); return;
+    return VCALL(a1, 7)(a1);
 }
 
 struct s_14578f9f0_0 *sub_14578f9f0(struct s_14578f9f0_0 *a1, void *a2)

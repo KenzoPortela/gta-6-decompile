@@ -8,14 +8,14 @@
 #include "unsorted/144ff69c0.h"
 #include "unsorted/1451c63c0.h"
 
-uint128_t sub_144efb600(struct s_144efb600_0 *a1, struct s_1400854e0_1 *a2)
+void sub_144efb600(struct s_144efb600_0 *a1, struct s_1400854e0_1 *a2)
 {
     void *v1;
     struct s_144efb600_32 *v2;
     struct s_144efb670_1 *v3;
 
     if (a2 == NULL) {
-        return sub_144ff6b90(a1);
+        sub_144ff6b90(a1); return;
     }
     v1 = (void *)a1 + 16;
     sub_1400854e0(v1, a2);
@@ -24,10 +24,11 @@ uint128_t sub_144efb600(struct s_144efb600_0 *a1, struct s_1400854e0_1 *a2)
     if (v2 != NULL) {
         v3 = (struct s_144efb670_1 *)sub_1451c6b80(v2->f0x0_64, v2->f0x10_32);
         if (v3 != NULL) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_144efb670)(a1, v3);
+            sub_144efb670(a1, v3); return;
         }
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_144efb670)(a1, 0);
+    v3 = NULL;
+    sub_144efb670(a1, v3); return;
 }
 
 void sub_144efb670(struct s_144efb670_0 *a1, struct s_144efb670_1 *a2)

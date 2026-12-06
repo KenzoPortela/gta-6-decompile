@@ -3,11 +3,11 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_144e50640_0 s_140008b80_1
-#define s_144e50760_0 s_140008b80_1
-#define s_144e50940_32 s_140008b80_1
-#define s_144e50c60_0 s_140008b80_1
-#define s_144e50c70_0 s_140008b80_1
+#define s_144e50640_0 s_14005feb0_1
+#define s_144e50760_0 s_14005feb0_1
+#define s_144e50940_32 s_14005feb0_1
+#define s_144e50c60_0 s_14005feb0_1
+#define s_144e50c70_0 s_14005feb0_1
 #define s_144e50940_1 s_144e4f7f0_32
 #define s_144e4f7f0_34 s_1400b64e0_34
 #define s_144e4f7f0_35 s_140006c10_32
@@ -94,13 +94,13 @@ struct s_144e50940_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144e50940_0) == 106, "");
 
-struct s_140008b80_1;
-struct s_140008b80_1;
+struct s_14005feb0_1;
+struct s_14005feb0_1;
 struct s_144e507f0_0;
 struct s_144e50940_0;
 struct s_144e4f7f0_32;
-struct s_140008b80_1;
-struct s_140008b80_1;
+struct s_14005feb0_1;
+struct s_14005feb0_1;
 
 extern uint32_t g_14ab49108;
 extern uint32_t g_14ab4910c;
@@ -111,7 +111,7 @@ uint64_t sub_144e4f7f0(void *a1, uint32_t a2, uint64_t a3, uint64_t a4, uint64_t
 int16_t sub_144e50630(uint16_t a1);
 int32_t sub_144e50640(struct s_144e50640_0 *a1);
 float sub_144e506a0(float a1, float a2, float a3);
-uint128_t sub_144e506f0(void *a1, void *a2, float a3, uint128_t a4);
+void sub_144e506f0(void *a1, void *a2, float a3, uint128_t a4);
 float sub_144e50740(float a1, uint8_t a2);
 int8_t sub_144e50760(struct s_144e50760_0 *a1, uint128_t a2, void *a3);
 float sub_144e507f0(struct s_144e507f0_0 *a1);

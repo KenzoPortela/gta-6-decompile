@@ -45,7 +45,7 @@ void sub_145816050(struct class_14666aed0 *a1)
     if ((uint8_t)sub_145816270(a1) == 0) {
         ((struct class_14666a240 *)((struct class_14666a240 *)a1))->vf132(10); return;
     }
-    sub_14158ea70(((struct s_1403c4850_0 *)(((char *)((void *)v2)) + 1232)), 0xef283a6c);
+    sub_14158ea70((void *)v2 + 1232, 0xef283a6c);
     v3 = a1->f0x158_32;
     v2->f0x5f8_32 = v3;
     v4 = v2->f0x5fc_32;
@@ -57,9 +57,9 @@ void sub_145816050(struct class_14666aed0 *a1)
     if (sub_144f3a220(a1->f0x140_32) != 0) {
         v2->f0x54c_8 = v2->f0x54c_8 | 0x10;
         v5 = a1->f0x140_32;
-        v6 = *(uint32_u *)(((char *)(sub_144f3a220(v5))) + 156);
+        v6 = *(uint32_u *)(sub_144f3a220(v5) + 156);
         if ((uint8_t)sub_144e3fa30(v6) != 0) {
-            sub_1446be080(a1, ((struct s_140001440_32 *)(sub_144f3a220(v5))));
+            sub_1446be080(a1, sub_144f3a220(v5));
         }
     }
     v7 = *(uint32_u *)v1;
@@ -83,8 +83,8 @@ void sub_145816050(struct class_14666aed0 *a1)
                 v12 = v11;
             } else {
                 ((struct class_14641c458 *)((struct class_14641c458 *)local_380))->ctor_4(25, 0xffffffff, 0);
-                sub_140f20540(v13, ((struct class_1461bf888 *)(local_410)), ((struct class_14641c458 *)(local_380)));
-                class_14641c458__dtor((struct class_14641c458 *)local_380);
+                sub_140f20540(v13, local_410, local_380);
+                ((struct class_14641c458 *)((struct class_14641c458 *)local_380))->dtor();
                 v12 = *(uint32_u *)v1;
             }
         }
@@ -101,8 +101,8 @@ void sub_145816050(struct class_14666aed0 *a1)
             }
         }
     }
-    sub_1458c5350(v12, ((struct s_1400016d0_33 *)(sub_1450fb340(a1->f0x128_32))));
-    sub_1451ba480(((struct s_1401774e0_36 *)(a1)), 4);
+    sub_1458c5350(v12, sub_1450fb340(a1->f0x128_32));
+    sub_1451ba480(a1, 4);
     return;
 }
 
@@ -112,12 +112,12 @@ int8_t sub_145816270(struct class_14666aed0 *a1)
     uint64_t v2, v4;
     uint8_t v3;
 
-    v1 = *(uint32_u *)(((char *)(sub_1450fb340(a1->f0x128_32))) + 156);
+    v1 = *(uint32_u *)(sub_1450fb340(a1->f0x128_32) + 156);
     v2 = sub_144eb3780(v1);
     if (v2 == 0) {
         v3 = 0;
     } else {
-        v4 = ((uint64_t)(sub_144db6390(((void *)(v2 + 64)), a1->f0x158_32)));
+        v4 = sub_144db6390(v2 + 64, a1->f0x158_32);
         if (v4 != 0) {
             v3 = v4 == a1->f0x10_64;
         } else {

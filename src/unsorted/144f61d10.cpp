@@ -11,14 +11,14 @@
 
 void class_14639aa60::sub_144f61d10(uint8_t a2)
 {
+    struct class_14639aa60 *self = this;
     uint32_t v1, v2, v3, v5, v8, v10;
     uint64_t v4, v6;
     struct s_144f61db0_0 *v7;
     struct s_144f61d10_32 *v9;
 
-    v1 = this->f0x98_32;
-    this->f0x98_32 = v1 + 1;
-    v2 = this->f0x3c_32;
+    v1 = atomic_add32((uint64_t)&self->f0x98_32, 1);
+    v2 = self->f0x3c_32;
     if (v1 >= v2) {
         return;
     }
@@ -29,13 +29,12 @@ void class_14639aa60::sub_144f61d10(uint8_t a2)
         v5 = v2;
         v6 = v1;
         for (;;) {
-            v7 = (struct s_144f61db0_0 *)sub_144fdebb0(v5, ((void *)(this->f0x40_64)), v6);
+            v7 = (struct s_144f61db0_0 *)sub_144fdebb0(v5, self->f0x40_64, v6);
             if (v7 != NULL) {
                 sub_144f61db0(v7);
-                v5 = this->f0x3c_32;
+                v5 = self->f0x3c_32;
             }
-            v8 = this->f0x98_32;
-            this->f0x98_32 = v8 + 1;
+            v8 = atomic_add32((uint64_t)&self->f0x98_32, 1);
             if (v8 >= v5) {
                 return;
             }
@@ -43,13 +42,12 @@ void class_14639aa60::sub_144f61d10(uint8_t a2)
         }
     }
     do {
-        v9 = (struct s_144f61d10_32 *)sub_144fdebb0(v3, ((void *)(this->f0x40_64)), v4);
+        v9 = (struct s_144f61d10_32 *)sub_144fdebb0(v3, self->f0x40_64, v4);
         if (v9 != NULL && (v9->f0x13_8 & 0x10) != 0) {
-            sub_144f61db0(((struct s_1400c71e0_0 *)(v9)));
-            v3 = this->f0x3c_32;
+            sub_144f61db0(v9);
+            v3 = self->f0x3c_32;
         }
-        v10 = this->f0x98_32;
-        this->f0x98_32 = v10 + 1;
+        v10 = atomic_add32((uint64_t)&self->f0x98_32, 1);
         v4 = v10;
     } while (v10 < v3);
     return;

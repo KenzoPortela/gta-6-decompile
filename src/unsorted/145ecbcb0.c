@@ -9,6 +9,7 @@ void sub_145ecbcb0(struct s_145ecbcb0_0 *a1, struct s_145ecbcb0_1 *a2, struct s_
 {
     uint32_t v1;
     uint8_t v2;
+    uint64_t v3;
 
     if (a3->f0xf_8 != 1) {
         if (a2 == NULL) {
@@ -21,14 +22,17 @@ void sub_145ecbcb0(struct s_145ecbcb0_0 *a1, struct s_145ecbcb0_1 *a2, struct s_
             if (a3->f0x10_8 != 1) {
                 a1->f0x123_8 = v2 & 0xfd;
                 sub_142df0a80(a1);
-                sub_142df0af0(a1, 3, 0, 0); return;
+                v3 = 3;
+                sub_142df0af0(a1, v3, 0, 0); return;
             }
             a1->f0x123_8 = v2 | 2;
-            sub_142df0af0(a1, 0, 0, 0); return;
+            v3 = 0;
+            sub_142df0af0(a1, v3, 0, 0); return;
         }
         return;
     }
     a1->f0x123_8 = a1->f0x123_8 & 0xfd;
     sub_142df0a80(a1);
-    sub_142df0af0(a1, 3, 0, 0); return;
+    v3 = 3;
+    sub_142df0af0(a1, v3, 0, 0); return;
 }

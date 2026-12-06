@@ -16,7 +16,7 @@ int8_t class_146535040__vf1(uint64_t a1, struct s_145a0ddf0_1 *a2, struct s_145a
     if (v1 != NULL) {
         v2 = (struct s_145a0ddf0_32 *)sub_145a0de80(v1->f0x70_64, v1->f0x78_64, 2);
         if (v2 != NULL) {
-            v3 = (uint32_t)sub_145a0de60(a3->f0x18_64, a2);
+            v3 = (uint32_t)sub_145a0de60(a3->f0x18_64, a2, 2);
             VCALL(v2, 5)(v2, (uint32_t)((v3 > 1 ? v3 : 1) - 1));
         }
     }

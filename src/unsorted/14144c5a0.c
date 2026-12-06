@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14144c5a0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140057970.h"
 #include "unsorted/1401a0620.h"
@@ -116,8 +116,9 @@ void sub_14144c790(void *a1, struct s_14144c790_1 *a2, struct s_14144c790_2 *a3,
 {
     uint64_t v1, v3;
     void *v2;
-    struct s_14144c790_33 *v4;
-    uint32_t v5, v6;
+    bool v4;
+    struct s_14144c790_33 *v5;
+    uint32_t v6, v7;
     uint8_t local_68[16];
     uint8_t local_58[16];
     uint8_t local_30[16];
@@ -135,24 +136,25 @@ void sub_14144c790(void *a1, struct s_14144c790_1 *a2, struct s_14144c790_2 *a3,
     sub_1405961f0(local_68, a2, a3, a4, 1);
     if ((*(uint8_t *)local_58 & 0x1f) != 0) {
         v3 = *(uint64_u *)local_68;
-        if (v3 != 2 && ((v3 < 2) & (uint8_t)v3) == 0) {
+        v4 = v3 < 2;
+        if (v3 != 2 && (v4 & (uint8_t)v3) == 0) {
             sub_14134e430(local_68, a1, a2, v1);
             goto L_b7;
         }
     }
     sub_1417f52e0(local_30, 1056, *(uint64_u *)(a2->f0x10_64 + 536));
     sub_145b86540(a2, local_30);
-    v4 = *(ptr_u *)&local_30[8];
-    v5 = v4->f0x18_32;
-    v4->f0x18_32 = v5 - 1;
-    if (v5 == 1) {
-        sub_140d0a190(v4, __noarg);
+    v5 = *(ptr_u *)&local_30[8];
+    v6 = v5->f0x18_32;
+    v5->f0x18_32 = v6 - 1;
+    if (v6 == 1) {
+        sub_140d0a190(v5, __noarg);
     }
     *(uint8_t *)a1 = 0;
 L_b7:
-    v6 = *(uint32_u *)local_58;
-    if ((v6 & 0x1e) >= 10) {
-        if ((v6 >> 9) & 1) {
+    v7 = *(uint32_u *)local_58;
+    if ((v7 & 0x1e) >= 10) {
+        if ((v7 >> 9) & 1) {
             sub_141a1bbd0(local_58);
         } else {
             sub_145282af0(local_58);

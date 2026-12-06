@@ -5,15 +5,15 @@
 #include "unsorted/140d078b0.h"
 #include "unsorted/1420ffa10.h"
 
-void class_146637080::vf59(uint8_t a2)
+uint64_t class_146637080::vf59(uint8_t a2)
 {
     uint32_t v1, v2, v3, v4, v5, v6;
 
-    sub_140d07d00(((struct class_146635500 *)(this)), a2);
+    sub_140d07d00(this, a2);
     if (a2 != 0) {
         v1 = this->f0xb8_32;
         if (((uint8_t)v1 & 8) == 0) {
-            this->vt->vf106(this); return;
+            return this->vt->vf106(this);
         }
         v2 = v1;
         v3 = v2 & 0xfffffff7;
@@ -21,7 +21,7 @@ void class_146637080::vf59(uint8_t a2)
         v4 = *(uint32_u *)(*(uint64_u *)(this->f0x20_64 + 16) + 0x52d0);
         v5 = this->f0xb8_32;
         if ((uint8_t)((v4 >> 11) & 1) == (uint8_t)((v5 & 8) >> 3)) {
-            this->vt->vf106(this); return;
+            return this->vt->vf106(this);
         }
         if ((v4 >> 11) & 1) {
             v3 = v5 | 8;
@@ -32,5 +32,5 @@ void class_146637080::vf59(uint8_t a2)
     }
     this->f0xb8_32 = v3;
     sub_1420ffa10(this);
-    this->vt->vf106(this); return;
+    return this->vt->vf106(this);
 }

@@ -171,14 +171,15 @@ void sub_1408c6530(void *a1, struct s_1408c6530_1 *a2, void *a3, struct s_1408c6
 
 void sub_1408c6af0(uint32_t a1, void *a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a1 != 0) {
-        v1 = 0;
+        v1 = (uint64_t)a1 << 3;
+        v2 = 0;
         do {
-            sub_1408c6b30(((struct s_1408c6b30_0 *)(*(uint64_u *)(((char *)(a2)) + v1))));
-            v1 = v1 + 8;
-        } while ((uint64_t)a1 << 3 != v1);
+            sub_1408c6b30(((struct s_1408c6b30_0 *)(*(uint64_u *)(((char *)(a2)) + v2))));
+            v2 = v2 + 8;
+        } while (v1 != v2);
     }
     return;
 }

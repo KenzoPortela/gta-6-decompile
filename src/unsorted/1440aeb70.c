@@ -1,36 +1,36 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1440aeb70.h"
+#include "unsorted/140014650.h"
 #include "unsorted/1406feaa0.h"
 #include "unsorted/1407e00f0.h"
-#include "unsorted/1431a4c10.h"
 #include "unsorted/144f2a060.h"
 
 int32_t sub_1440aeb70(struct s_1440aeb70_0 *a1)
 {
-    uint64_t v1, v2, v5;
-    uint32_t v3;
-    struct s_1440aec00_0 *v4;
+    uint64_t v1, v3, v5;
+    struct s_1440aec00_0 *v2;
+    uint32_t v4;
     uint32_t local_30;
     uint32_t local_2c;
 
     v1 = a1->f0x20_64;
-    v2 = (uint64_t)a1->f0x1c_32 & 0x7fffffff;
-    if (v2 == 0) {
-        v3 = 0;
+    v2 = (struct s_1440aec00_0 *)(v1 != 1 ? v1 + (uint64_t)a1 + 32 : 0);
+    v3 = (uint64_t)a1->f0x1c_32 & 0x7fffffff;
+    if (v3 == 0) {
+        v4 = 0;
     } else {
-        v4 = (struct s_1440aec00_0 *)(v1 != 1 ? v1 + (uint64_t)a1 + 32 : 0);
-        v3 = 0;
-        v5 = (v2 << 4) + (v2 << 6);
+        v4 = 0;
+        v5 = (v3 << 4) + (v3 << 6);
         do {
-            local_30 = (uint32_t)sub_1440aec00(v4);
-            v3 = (uint32_t)sub_144f2a060(&local_30, 4, v3);
-            v4 = (void *)v4 + 80;
+            local_30 = (uint32_t)sub_1440aec00(v2);
+            v4 = (uint32_t)sub_144f2a060(&local_30, 4, v4);
+            v2 = (void *)v2 + 80;
             v5 = v5 - 80;
         } while (v5 != 0);
     }
     local_2c = a1->f0x28_8;
-    return sub_144f2a060(&local_2c, 4, v3);
+    return sub_144f2a060(&local_2c, 4, v4);
 }
 
 int32_t sub_1440aec00(struct s_1440aec00_0 *a1)

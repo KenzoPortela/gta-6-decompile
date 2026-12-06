@@ -10,7 +10,8 @@ void sub_141fd9120(uint64_t a1, uint32_t a2)
 {
     uint64_t v1;
     struct s_141fd9120_33 *v2;
-    struct s_141fd9120_32 *v3;
+    uint8_t v3, v5;
+    struct s_141fd9120_32 *v4;
 
     v1 = a1 & 0xfffffffffffffff0;
     if ((uint8_t)sub_14121c760(a1) != 0) {
@@ -19,14 +20,14 @@ void sub_141fd9120(uint64_t a1, uint32_t a2)
             if (v2 == NULL) {
                 return;
             }
-            v2->f0x1098_8 = v2->f0x1098_8 | 2;
+            v3 = atomic_or8((uint64_t)&v2->f0x1098_8, 2);
             return;
         }
     }
-    v3 = (struct s_141fd9120_32 *)sub_144f20050(*(uint32_u *)(v1 + 156));
-    if (v3 == NULL) {
+    v4 = (struct s_141fd9120_32 *)sub_144f20050(*(uint32_u *)(v1 + 156));
+    if (v4 == NULL) {
         return;
     }
-    v3->f0x1098_8 = v3->f0x1098_8 & 0xfd;
+    v5 = atomic_and8((uint64_t)&v4->f0x1098_8, 253);
     return;
 }

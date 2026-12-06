@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/14031c540.h"
 #define s_144210ce0_32 s_14004cb50_0
-#define s_144210ce0_33 s_140003ab0_36
+#define s_144210ce0_33 s_140001140_32
 
 #define FD_SLOTS_class_1465c2bb0 FD_SLOTS_class_1465bd570
 struct class_1465c2bb0_vtbl { FD_SLOTS_class_1465c2bb0 } __attribute__((packed));

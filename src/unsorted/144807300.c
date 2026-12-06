@@ -54,11 +54,11 @@ int32_t sub_144807300(int32_t a1, void *a2, void *a3, uint128_t a4, uint64_t a5,
                 if (as_f32((uint32_t)v31) > v14 || v15 > as_f32((uint32_t)v31)) goto L_1448075f6;
                 if (!(as_f32((uint32_t)v31) > v11)) {
                     v32 = as_f32((uint32_t)v31) + v11;
+                    v33 = insert128(v31, as_u32(v32), 0, 32);
                     if (!(v16 > as_f32((uint32_t)v31))) {
                         v33 = 0;
                         v34 = f32_fma(v32, v17, v12);
                     } else {
-                        v33 = insert128(v31, as_u32(v32), 0, 32);
                         v34 = v12;
                     }
                 } else {
@@ -84,11 +84,11 @@ int32_t sub_144807300(int32_t a1, void *a2, void *a3, uint128_t a4, uint64_t a5,
                 if (!(as_f32((uint32_t)v47) > v14) && !(v15 > as_f32((uint32_t)v47))) {
                     if (!(as_f32((uint32_t)v47) > v11)) {
                         v48 = as_f32((uint32_t)v47) + v11;
+                        v49 = insert128(v47, as_u32(v48), 0, 32);
                         if (!(v16 > as_f32((uint32_t)v47))) {
                             v49 = 0;
                             v50 = f32_fma(v48, v17, v12);
                         } else {
-                            v49 = insert128(v47, as_u32(v48), 0, 32);
                             v50 = v12;
                         }
                     } else {

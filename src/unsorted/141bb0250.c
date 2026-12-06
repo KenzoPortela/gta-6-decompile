@@ -384,16 +384,14 @@ void sub_141bb0790(struct s_141bb0790_0 *a1, struct s_141bb0790_1 *a2, float a3)
     return;
 }
 
-uint128_t sub_141bb0a50(struct s_141bb0a50_0 *a1, void *a2)
+void sub_141bb0a50(struct s_141bb0a50_0 *a1, void *a2)
 {
-    uint128_t xmm0;
     v256_t v1;
 
     if (a1->f0xac_8 == 0) {
         v1 = *(v256_u *)a2;
         *(v256_u *)((void *)a1 + 144) = *(v256_u *)(a2 + 32);
         *(v256_u *)((void *)a1 + 112) = v1;
-        xmm0 = trunc128_256(v1);
     }
-    return xmm0;
+    return;
 }

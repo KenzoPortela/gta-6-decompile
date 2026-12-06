@@ -19,7 +19,7 @@ extern "C" {
 #define s_142c172c0_33 s_140003a10_33
 #define s_142c172c0_34 s_140004390_34
 #define s_142c174a0_32 s_1400778c0_32
-#define s_142c176f0_32 s_1400778c0_32
+#define s_142c176f0_16 s_1400778c0_32
 #define s_142c176f0_33 s_140becc00_33
 #define s_142c176f0_34 s_1400b3550_70
 #define s_142c17960_32 s_14086fa70_1
@@ -37,6 +37,14 @@ extern "C" {
 #define s_142c18320_34 s_140003a10_33
 #define s_142c18320_35 s_140038eb0_34
 
+struct s_142c176f0_32 {
+    uint64_t f0x0_64;
+    uint8_t _pad_0x8[8];
+    uint32_t f0x10_32;
+    uint8_t _pad_0x14[20];
+    uint8_t f0x28_8;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_142c176f0_32) == 41, "");
 struct s_142c17d40_0 {
     uint8_t _pad_0x0[120];
     uint64_t f0x78_64;

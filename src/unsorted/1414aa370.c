@@ -3,15 +3,18 @@
 #include "unsorted/1414aa370.h"
 #include "unsorted/14001cc30.h"
 
-void sub_1414aa370(void *a1)
+uint64_t sub_1414aa370(void *a1)
 {
-    sub_1414aa380(a1 + 8); return;
+    return sub_1414aa380(a1 + 8);
 }
 
-void sub_1414aa380(struct s_1414aa380_0 *a1)
+void *sub_1414aa380(struct s_1414aa380_0 *a1)
 {
-    a1->f0x8_64 = sub_1414aa3a0(a1->f0x0_32);
-    return;
+    void *v1;
+
+    v1 = (void *)sub_1414aa3a0(a1->f0x0_32);
+    a1->f0x8_64 = (uint64_t)v1;
+    return v1;
 }
 
 void *sub_1414aa3a0(uint32_t a1)

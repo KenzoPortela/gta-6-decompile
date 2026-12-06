@@ -10,6 +10,7 @@ struct s_145efd280_0 {
     uint64_t f0x8_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_145efd280_0) == 16, "");
+#define s_145efd280_16 class_1465468e0
 #define s_145efd280_32 class_1465468e0
 
 struct s_145efd280_0;

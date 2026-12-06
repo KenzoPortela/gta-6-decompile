@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140646a90.h"
 #include "unsorted/140066af0.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/140e1ff90.h"
 
 int8_t sub_140646a90(struct s_140646a90_0 *a1)
@@ -15,9 +15,11 @@ int8_t sub_140646a90(struct s_140646a90_0 *a1)
     v2 = (int32_t)(v1 << 7) >> 25;
     if (v2 == 5) {
         v3 = (struct s_140646a90_32 *)a1->f0x20_64;
-        if (((v3 == NULL) | (a1->f0x68_32 == 0)) == 0 && (v3->f0xd0_32 & 0x7ff) == 232) {
-            v4 = sub_140e23980(a1->f0x10_64, v1);
-            return (uint8_t)v4 ^ 1;
+        if (((v3 == NULL) | (a1->f0x68_32 == 0)) == 0) {
+            if ((v3->f0xd0_32 & 0x7ff) == 232) {
+                v4 = sub_140e23980(a1->f0x10_64, v1);
+                return (uint8_t)v4 ^ 1;
+            }
         }
     } else if (v2 == 3) {
         return 1;

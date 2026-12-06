@@ -8,15 +8,15 @@
 #include "unsorted/1407b4fc0.h"
 #include "unsorted/140d6e1d0.h"
 
-void class_1463dd9c0::vf22(struct s_14082f580_1 *a2)
+int32_t class_1463dd9c0::vf22(struct s_14082f580_1 *a2)
 {
     uint64_t v1;
     uint32_t v2;
 
-    ((struct class_1463dd810 *)((struct class_1463dd810 *)this))->vf22(((struct s_140096f50_146 *)(a2)));
+    ((struct class_1463dd810 *)((struct class_1463dd810 *)this))->vf22(((struct s_140096f50_141 *)(a2)));
     v1 = sub_14082f600();
     if ((uint32_t)v1 == 0) {
-        return;
+        return v1;
     }
     v2 = *(uint32_u *)(g_1484dc9c0 + (int64_t)*(int32_u *)&g_148527a90 * 13152 + ((int64_t)*(int32_u *)&g_1484ddbd4 << 2) + 0x615c);
     if (((uint8_t)v1 & 0x10) != 0) {
@@ -27,7 +27,7 @@ void class_1463dd9c0::vf22(struct s_14082f580_1 *a2)
         a2->f0x75c_32 = 0;
         a2->f0x760_32 = v2;
     }
-    return;
+    return v1;
 }
 
 int32_t sub_14082f600(void)

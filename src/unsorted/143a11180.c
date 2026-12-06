@@ -11,7 +11,7 @@ int8_t sub_143a11180(struct s_143a11180_0 *a1, struct s_143a11180_1 *a2)
     struct s_143a11180_32 *v1;
     void *v2;
     uint128_t v3, v4;
-    uint32_t v5;
+    uint32_t v5, v6;
     uint128_t local_68;
     uint128_t local_58;
     uint128_t local_48;
@@ -32,10 +32,11 @@ int8_t sub_143a11180(struct s_143a11180_0 *a1, struct s_143a11180_1 *a2)
         local_48 = v4;
         local_58 = v4;
         if ((uint8_t)sub_144ea88c0(&local_28, &local_38, &local_48, &local_58) != 0) {
-            if ((uint8_t)VCALL(v2, 8)(v2, &local_68, &local_48, &local_58)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2, &local_68, &local_48, &local_58)   != 0) {
                 v5 = a2->f0x124_32;
-                a2->f0x124_32 = (*(uint8_t *)a1->f0x8_64 == 0 ? v5 : v5 | 0x80000) | 0x200000;
-                sub_1410ce880(a2);
+                v6 = *(uint8_t *)a1->f0x8_64 == 0 ? v5 : v5 | 0x80000;
+                a2->f0x124_32 = v6 | 0x200000;
+                sub_1410ce880(a2, (uint8_t)v6);
             }
         }
     }

@@ -20,7 +20,7 @@ void sub_144bbd390(struct s_144bbd390_0 *a1, uint32_t a2, uint32_t a3, void *a4,
     uint8_t local_78[72];
 
     v1 = (struct s_144bbd390_32 *)a1->f0xd20_64;
-    if ((uint8_t)VCALL(v1, 81)(v1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 81))(v1)   != 0) {
         sub_14006e840(VCALL(v1, 21)(v1), local_f8, a3);
         if (*(uint8_t *)local_f8 != 0) {
             v2 = *(uint32_u *)&local_f8[4];

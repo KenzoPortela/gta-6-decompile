@@ -11,7 +11,7 @@
 #include "unsorted/14504dbc0.h"
 #include "unsorted/145177040.h"
 
-void sub_14504d8e0(struct s_14504d8e0_0 *a1)
+int32_t sub_14504d8e0(struct s_14504d8e0_0 *a1)
 {
     int32_t v1, v2, v10, v16, v22;
     uint32_t v3, v14, v26;
@@ -27,10 +27,10 @@ void sub_14504d8e0(struct s_14504d8e0_0 *a1)
             v3 = 0x80000000;
         } else {
             v4 = a1->f0x28_64;
+            v5 = (void *)(v4 != 1 ? v4 + (uint64_t)a1 + 40 : 0);
             if (v1 == 0) {
                 v3 = 0;
             } else {
-                v5 = (void *)(v4 != 1 ? v4 + (uint64_t)a1 + 40 : 0);
                 v6 = (uint64_t)(uint32_t)v1 << 5;
                 do {
                     sub_14504dbc0(v5);
@@ -89,8 +89,8 @@ void sub_14504d8e0(struct s_14504d8e0_0 *a1)
         } else {
             v17 = a1->f0x28_64;
             v18 = v17 + (uint64_t)&a1->f0x28_64;
+            v19 = (void *)(v17 != 1 ? v18 : 0);
             if (v16 != 0) {
-                v19 = (void *)(v17 != 1 ? v18 : 0);
                 v20 = (int64_t)v16 << 5;
                 do {
                     sub_14504dbc0(v19);
@@ -109,14 +109,15 @@ void sub_14504d8e0(struct s_14504d8e0_0 *a1)
                         v23 = *(ptr_u *)&g_149e4ff08;
                         v24 = v23;
                         v25 = ((uint64_t)(uint32_t)v22 << 3) + ((uint64_t)(uint32_t)v22 << 4);
-                        do {
+                        for (;;) {
                             if (v24->f0x0_64 == v18) {
                                 v24->f0x10_8 = 0;
                                 break;
                             }
+                            if (v25 == 24) break;
                             v24 = (void *)v24 + 24;
                             v25 = v25 - 24;
-                        } while (v25 != 0);
+                        }
                         if (v22 >= 1) {
                             v26 = v22 - 1;
                             v27 = (void *)v23 + (uint64_t)v26 * 24;
@@ -134,5 +135,5 @@ void sub_14504d8e0(struct s_14504d8e0_0 *a1)
         }
         a1->f0x20_32 = 0;
     }
-    sub_14504dba0(a1); return;
+    return sub_14504dba0(a1);
 }

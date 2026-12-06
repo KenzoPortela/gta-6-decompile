@@ -19,7 +19,7 @@ void *sub_143c963f0(struct s_143c963f0_0 *a1)
                 return NULL;
             }
         }
-        if ((uint8_t)v1->vt->vf0(v1, 0x918dbd5a)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))v1->vt->vf0)(v1, 0x918dbd5a)   != 0) {
             return (void *)v1;
         }
     }

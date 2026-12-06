@@ -50,13 +50,13 @@ int32_t sub_141beba30(uint64_t a1)
         v7 = *(uint8_t *)v6;
         if (v7 == 0 || v7 == 35) continue;
         if ((uint32_t)strcmp(v6, "[VERSION_NUMBER]") == 0) {
+            v4 = v4 + 1;
             v6 = (void *)sub_140f344f0(v3, 1);
             v5 = v5 + ((uint32_t)strcmp(v6, &g_14983d4b0) == 0);
-            v4 = v4 + 1;
         }
         if ((uint32_t)strcmp(v6, "[INSTALL_VERSION_NUMBER]") == 0) {
-            v5 = v5 + ((uint32_t)strcmp(sub_140f344f0(v3, 1), &g_14983d590) == 0);
             v4 = v4 + 1;
+            v5 = v5 + ((uint32_t)strcmp(sub_140f344f0(v3, 1), &g_14983d590) == 0);
         }
     }
     sub_145c90c10(v3);

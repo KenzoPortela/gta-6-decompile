@@ -29,36 +29,38 @@ void sub_14144f840(struct s_14144f840_0 *a1)
 
 void sub_14144f8a0(struct s_14144f8a0_0 *a1, void *a2, void *a3)
 {
-    void *v1, *v4, *v8;
+    void *v1, *v5, *v10;
     uint32_t v2;
-    uint64_t v3, v6, v7;
-    int32_t v5;
+    uint64_t v3, v4, v7, v8, v9;
+    int32_t v6;
 
     v1 = (void *)a1 + 40;
     sub_140004b40(v1);
     v2 = a1->f0xe4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 3;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)((void *)a1 + v3 + 232);
-            VCALL(v4, 5)(v4, a1->f0x130_64, a3, a2);
-            v3 = v3 + 8;
-        } while ((uint64_t)v2 << 3 != v3);
+            v5 = *(ptr_u *)((void *)a1 + v4 + 232);
+            VCALL(v5, 5)(v5, a1->f0x130_64, a3, a2);
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
-    v5 = a1->f0x1c_32;
-    if (v5 < 1) {
+    v6 = a1->f0x1c_32;
+    if (v6 < 1) {
         sub_14129cf90(a1);
         sub_144d9dab0(v1); return;
     }
-    v6 = 0;
+    v7 = (int64_t)v6 << 4;
+    v8 = 0;
     do {
-        v7 = a1->f0x20_64 + v6;
-        v8 = *(ptr_u *)v7;
-        if (((v8 != NULL) & *(uint8_t *)(v7 + 8)) == 1) {
-            VCALL(v8, 5)(v8, a1->f0x130_64, a3, a2);
+        v9 = a1->f0x20_64 + v8;
+        v10 = *(ptr_u *)v9;
+        if (((v10 != NULL) & *(uint8_t *)(v9 + 8)) == 1) {
+            VCALL(v10, 5)(v10, a1->f0x130_64, a3, a2);
         }
-        v6 = v6 + 16;
-    } while ((uint64_t)((int64_t)v5 << 4) != v6);
+        v8 = v8 + 16;
+    } while (v7 != v8);
     sub_14129cf90(a1);
     sub_144d9dab0(v1); return;
 }

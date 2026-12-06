@@ -10,41 +10,13 @@ extern "C" {
 #define FD_SLOTS_class_1465af680 FD_SLOTS_class_1465ae2f0
 struct class_1465af680_vtbl { FD_SLOTS_class_1465af680 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465af680_vtbl) == 304, "");
-#define FD_FIELDS_class_1465af680 FD_FIELDS_class_1465ae2f0 \
-    union { \
-        struct __attribute__((packed)) { \
-            uint32_t f0x410_32; \
-            uint8_t _pad_0x414[8]; \
-            uint32_t f0x41c_32; \
-            uint8_t _pad_0x420[12]; \
-            union { uint32_t f0x42c_32; float f0x42c_f32; }; \
-            uint8_t _pad_0x430[36]; \
-            uint32_t f0x454_32; \
-            uint64_t f0x458_64;  \
-            uint64_t f0x460_64;  \
-            union { uint64_t f0x468_64; struct class_1465b2330 *f0x468_p; }; \
-            union { uint64_t f0x470_64; struct class_1465b2330 *f0x470_p; }; \
-            uint64_t f0x478_64;  \
-            uint64_t f0x480_64;  \
-            uint32_t f0x488_32; \
-            uint32_t f0x48c_32; \
-            uint32_t f0x490_32; \
-            uint32_t f0x494_32; \
-            uint8_t _pad_0x498[8]; \
-            uint8_t f0x4a0_8; \
-            uint8_t f0x4a1_8; \
-        }; \
-        struct __attribute__((packed)) { \
-            uint8_t _pad1_0x410[120]; \
-            uint64_t f0x488_64; \
-        }; \
-    };
+#define FD_FIELDS_class_1465af680 FD_FIELDS_class_1465ae2f0
 struct class_1465af680 { union { struct class_1465af680_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465af680 
 #ifdef __cplusplus
-int8_t vf23(); struct class_1465af680 * ctor(struct s_14595fc40_1 *a2); struct class_1465af680 * deleting_dtor(uint32_t a2); uint64_t vf27(void *a2, void *a3); uint64_t vf28(); void dtor(); void vf35(uint32_t a2); void vf36();
+int8_t vf23(); int8_t vf36(); struct class_1465af680 * ctor(struct s_14595fc40_1 *a2); struct class_1465af680 * deleting_dtor(uint32_t a2); uint64_t vf27(void *a2, void *a3); uint64_t vf28(); void dtor(); void vf35(uint32_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465af680) == 1186, "");
+_Static_assert(sizeof(struct class_1465af680) == 1640, "");
 struct s_1415ae860_34 {
     uint8_t _pad_0x0[48];
     union { uint32_t f0x30_32; float f0x30_f32; };

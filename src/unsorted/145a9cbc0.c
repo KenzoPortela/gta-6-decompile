@@ -3,7 +3,7 @@
 #include "unsorted/145a9cbc0.h"
 #include "unsorted/141d18bc0.h"
 
-void sub_145a9cbc0(struct s_141d18bc0_0 *a1, struct s_141d18bc0_1 *a2)
+int32_t sub_145a9cbc0(struct s_141d18bc0_0 *a1, struct s_141d18bc0_1 *a2)
 {
-    sub_141d18bc0(a1, a2); return;
+    return sub_141d18bc0(a1, a2);
 }

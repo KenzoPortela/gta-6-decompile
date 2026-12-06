@@ -81,7 +81,7 @@ L_b10:
     } else {
         v8 = a2->f0x5c_f32;
         sub_1453af8b0(a2, (void *)a1 + 384);
-        v9 = (uint8_t)a1->vt->vf16(a1);
+        v9 = ((uint8_t (*)(FD_ANYARGS))a1->vt->vf16)(a1);
         if (v9 != 0) {
             if (v8 >= 0.0f) {
                 sub_14546b690((void *)a1 + 568, a1->f0x230_64);

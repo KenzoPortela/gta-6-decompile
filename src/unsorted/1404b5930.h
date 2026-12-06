@@ -51,7 +51,7 @@ struct s_1404b6260_1;
 #define s_1404b6530_0 class_14655e4e0
 struct class_14655e4e0;
 
-uint64_t sub_1404b5930(struct s_1404b5930_0 *a1, struct s_1404b5930_1 *a2, uint64_t a3, uint64_t a4);
+uint64_t sub_1404b5930(struct s_1404b5930_0 *a1, struct s_1404b5930_1 *a2, uint64_t a3);
 void sub_1404b6260(struct s_1404b6260_0 *a1, struct s_1404b6260_1 *a2, void *a3);
 void sub_1404b6380(uint32_t a1, void *a2, uint64_t a3);
 void sub_1404b6530(struct s_1404b6530_0 *a1);

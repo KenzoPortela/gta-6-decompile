@@ -3,7 +3,7 @@
 #include "unsorted/145cd4680.h"
 #include "unsorted/1406d14d0.h"
 
-void sub_145cd4680(void)
+uint64_t sub_145cd4680(void)
 {
-    sub_1406d14d0(&g_1469443f0); return;
+    return sub_1406d14d0(&g_1469443f0);
 }

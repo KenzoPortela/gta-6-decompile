@@ -232,7 +232,7 @@ extern uint32_t g_14875f6c8;
 extern uint8_t g_148765af8[];
 extern uint16_t g_1492defa8;
 
-void sub_1433f4e20(void);
+uint64_t sub_1433f4e20(void);
 
 #ifdef __cplusplus
 }

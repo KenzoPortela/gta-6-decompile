@@ -8,11 +8,11 @@ void sub_14553d6e0(void *a1, uint64_t a2, void *a3)
     void *v3;
 
     v1 = *(uint8_t *)a3;
+    v2 = v1;
     if (v1 == 0) {
         *(uint8_t *)a1 = 0;
         return;
     }
-    v2 = v1;
     v3 = a3 + 1;
     do {
         if (v2 == 46) break;

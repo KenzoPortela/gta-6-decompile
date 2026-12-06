@@ -10,7 +10,7 @@ extern "C" {
 struct class_14650b6c0;
 struct class_14659e650;
 
-void sub_145863480(struct class_14650b6c0 *a1);
+int8_t sub_145863480(struct class_14650b6c0 *a1);
 void sub_1458634f0(struct class_14650b6c0 *a1);
 struct class_14659e650 *sub_145863510(struct class_14650b6c0 *a1);
 

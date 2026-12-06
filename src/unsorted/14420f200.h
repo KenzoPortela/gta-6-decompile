@@ -31,7 +31,7 @@ struct s_14420f200_0;
 #define s_1453af8b0_1 class_1465ad8c0
 struct class_1465ad8c0;
 
-int16_t sub_14420f200(struct s_14420f200_0 *a1, struct s_1453af8b0_1 *a2, float a3, uint32_t a4, uint8_t a5, uint8_t a6);
+void sub_14420f200(struct s_14420f200_0 *a1, struct s_1453af8b0_1 *a2, float a3, uint32_t a4, uint8_t a5, uint8_t a6);
 
 #ifdef __cplusplus
 }

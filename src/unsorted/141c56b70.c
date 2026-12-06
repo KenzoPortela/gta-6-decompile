@@ -8,7 +8,7 @@
 #include "unsorted/14196aa80.h"
 #include "unsorted/144d9dab0.h"
 
-uint64_t sub_141c56b70(struct s_141c56b70_0 *a1, void *a2, void *a3)
+void sub_141c56b70(struct s_141c56b70_0 *a1, void *a2, void *a3)
 {
     int32_t v1;
     uint8_t v2;
@@ -22,26 +22,28 @@ uint64_t sub_141c56b70(struct s_141c56b70_0 *a1, void *a2, void *a3)
     if (v1 < 1) {
         v2 = 0;
         *(uint8_t *)a2 = v2;
-        return sub_144d9dab0(&g_147effe30);
+        sub_144d9dab0(&g_147effe30); return;
     }
     v3 = *(ptr_u *)&g_14abb6918;
     v4 = (void *)a1 + 440;
     v5 = v1;
     do {
         v6 = v4->f0x40_32;
-        if (v6 == 0x1ffff) goto continue_141c56beb;
+        if (v6 == 0x1ffff) goto continue_b6;
         v7 = v6 & 0x1ffff;
         v8 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v7 << 2));
-        if ((~v8 & v3->f0x30_32) == 0 && (v8 & 0x7fe0000) == (v6 & 0xfffe0000) && v7 * v3->f0x8_32 + v3->f0x0_64 == (uint64_t)a3) {
+        if ((~v8 & v3->f0x30_32) != 0) goto continue_b6;
+        if ((v8 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b6;
+        if (v7 * v3->f0x8_32 + v3->f0x0_64 == (uint64_t)a3) {
             v2 = v4->f0x58_8;
             *(uint8_t *)a2 = v2;
-            return sub_144d9dab0(&g_147effe30);
+            sub_144d9dab0(&g_147effe30); return;
         }
-    continue_141c56beb:
+    continue_b6:
         v4 = (void *)v4 + 104;
         v5 = v5 - 1;
     } while (v5 != 0);
     v2 = 0;
     *(uint8_t *)a2 = v2;
-    return sub_144d9dab0(&g_147effe30);
+    sub_144d9dab0(&g_147effe30); return;
 }

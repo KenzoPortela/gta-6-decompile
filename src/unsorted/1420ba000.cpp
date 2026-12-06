@@ -6,7 +6,7 @@
 #include "unsorted/144a1e5f0.h"
 #include "unsorted/144f96b80.h"
 
-void class_146648990::vf14(uint64_t a2)
+uint64_t class_146648990::vf14(uint64_t a2)
 {
     struct s_1420ba000_32 *v1;
     struct s_1420ba000_33 *v2;
@@ -25,17 +25,17 @@ void class_146648990::vf14(uint64_t a2)
     v1 = (struct s_1420ba000_32 *)this->f0x48_64;
     v2 = (struct s_1420ba000_33 *)sub_144f96b80();
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
     v3 = VCALL(v2, 144)(v2, 1);
-    v4 = *(uint128_t *)(((char *)((void *)v2)) + 80);
-    v5 = ((char *)((void *)v2)) + 96;
+    v4 = *(uint128_t *)((void *)v2 + 80);
+    v5 = (void *)v2 + 96;
     v6 = *(uint128_t *)v5;
     v7 = v2->f0x58_32;
     v8 = v_shuffle32x4(v7, v7, 0, 0, 0, 0);
     v9 = *(uint32_u *)&g_14abbef40;
     v10 = v1->f0x6c_8;
-    v11 = *(uint32_u *)(((char *)((void *)v1)) + ((uint64_t)(uint8_t)v3 << 2) + 88);
+    v11 = *(uint32_u *)((void *)v1 + ((uint64_t)(uint8_t)v3 << 2) + 88);
     v12 = v_fmul32x4(v4, v4);
     v13 = (uint32_t)v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7));
     v14 = v_shuffle32x4(v13, v13, 0, 0, 0, 0);
@@ -68,7 +68,7 @@ void class_146648990::vf14(uint64_t a2)
         this->f0x88_32 = 0;
         v6 = *(uint128_t *)v5;
     }
-    v32 = *(uint128_t *)(((char *)((void *)v2)) + 64);
+    v32 = *(uint128_t *)((void *)v2 + 64);
     v33 = v_fcmp_olt32x4(v6, 0);
     v34 = v9 - this->f0x94_32;
     v35 = v_fmul32x4(v32, v32);
@@ -128,9 +128,10 @@ void class_146648990::vf14(uint64_t a2)
         v64 = (v61 - v57) / v62;
         v63 = f32_fma(as_f32((uint32_t)~(int32_t)-(int32_t)(v64 < 0.0f) & as_u32(f32_min_x86(1.0f, v64))), v59 - v60, v60);
     }
+    v2 = (struct s_1420ba000_33 *)(uint64_t)(v9 - this->f0x6c_32);
     v65 = (float)(int64_t)(uint64_t)v1->f0x54_32;
     v66 = (float)(int64_t)(uint64_t)v1->f0x50_32;
-    v67 = (float)(int64_t)(uint64_t)(v9 - this->f0x6c_32);
+    v67 = (float)(int64_t)v2;
     v68 = v65 - v66;
     if (!(v68 >= 1e-6f)) {
         v69 = as_f32((uint32_t)v_select32x4(insert128(u128(0x8000000080000000, 0x8000000080000000), (uint32_t)-(int32_t)(v65 <= v67), 0, 32), (uint128_t)as_u32(v59), (uint128_t)as_u32(v60)));
@@ -139,30 +140,30 @@ void class_146648990::vf14(uint64_t a2)
         v69 = f32_fma(as_f32((uint32_t)~(int32_t)-(int32_t)(v70 < 0.0f) & as_u32(f32_min_x86(1.0f, v70))), v59 - v60, v60);
     }
     v71 = v69 * v63;
+    v72 = v71;
     this->f0xa0_f32 = v71;
-    v72 = this->f0xa8_f32;
-    if (1e-6f >= f32_max_x86(as_f32(as_u32(v72) ^ 0x80000000), v72)) {
-        v73 = v71;
+    v73 = this->f0xa8_f32;
+    if (1e-6f >= f32_max_x86(as_f32(as_u32(v73) ^ 0x80000000), v73)) {
         v74 = this->f0xa4_f32;
     } else {
         v75 = *(float_u *)&g_14a958364;
         v76 = this->f0x9c_f32;
         v77 = this->f0x98_f32;
-        v78 = f32_fma(v72 * (v75 + v75), this->f0xac_f32, 1.0f);
-        v79 = v72 * v72 * v75;
+        v78 = f32_fma(v73 * (v75 + v75), this->f0xac_f32, 1.0f);
+        v79 = v73 * v73 * v75;
         v80 = v79 * v75;
         v81 = 1.0f / (v78 + v80);
-        v73 = f32_fma(v77, v78, f32_fma(v76, v75, v80 * v71)) * v81;
+        v72 = f32_fma(v77, v78, f32_fma(v76, v75, v80 * v71)) * v81;
         v74 = v81 * f32_fma(v79, v71 - v77, v76);
     }
-    this->f0x98_f32 = v73;
+    this->f0x98_f32 = v72;
     this->f0x9c_f32 = v74;
     if (v1->f0x60_f32 > v63) {
         this->f0x6c_32 = v9;
     }
-    this->f0x60_f32 = v73;
+    this->f0x60_f32 = v72;
     if (v1->f0x24_8 == 1) {
-        this->f0x60_f32 = v73 * as_f32((uint32_t)sub_144a203d0(v1->f0xc_32));
+        this->f0x60_f32 = v72 * as_f32((uint32_t)sub_144a203d0(v1->f0xc_32));
     }
-    return;
+    return (uint64_t)v2;
 }

@@ -11,7 +11,7 @@ struct class_1461b4f60 *class_1461b4f60__deleting_dtor(struct class_1461b4f60 *s
     self->vt = (void *)&g_1461b4f60;
     sub_14525fba0((void *)self + 24);
     if (a2 != 0) {
-        sub_144d9c130(self);
+        sub_144d9c130(self, 48);
     }
     return self;
 }

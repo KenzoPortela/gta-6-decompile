@@ -18,9 +18,9 @@
 #include "unsorted/144ea5f40.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_14077d3e0(struct s_14077d3f0_0 *a1)
+int8_t sub_14077d3e0(struct s_14077d3f0_0 *a1)
 {
-    sub_14077d3f0(a1); return;
+    return sub_14077d3f0(a1);
 }
 
 int8_t sub_14077d3f0(struct s_14077d3f0_0 *a1)
@@ -65,7 +65,10 @@ int8_t sub_14077d3f0(struct s_14077d3f0_0 *a1)
     v8 = (struct s_14077d3f0_35 *)a1->f0x20_64;
     if (v8 != NULL) {
         v9 = v8->f0x60_64;
-        if (v9 == 0xfbf1dae41545b75d || v9 == 0x6b13b6b43f959856) {
+        if (v9 == 0xfbf1dae41545b75d) {
+            return (uint64_t)v7;
+        }
+        if (v9 == 0x6b13b6b43f959856) {
             return (uint64_t)v7;
         }
     }

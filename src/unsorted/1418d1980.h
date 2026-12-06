@@ -4,15 +4,15 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1418d1980_1 s_1400016d0_33
-#define s_1418d1980_0 s_1401f7500_46
+#define s_1418d1980_0 s_1401f7500_45
 #define s_1418d1980_33 s_1401f6780_44
 #define s_1418d1980_34 s_14005b6d0_0
 #define s_1418d1980_35 s_1400065c0_32
 #define s_1418d1980_36 s_140003c30_33
 #define s_1418d1980_38 s_1401ee7c0_32
-#define s_1418d1980_39 s_140096f50_131
+#define s_1418d1980_39 s_140096f50_126
 #define s_1418d1980_40 s_140003c30_33
-#define s_1418d1980_41 s_140096f50_131
+#define s_1418d1980_41 s_140096f50_126
 
 struct s_1418d1980_32 {
     union {
@@ -51,7 +51,7 @@ struct s_1418d1980_37 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1418d1980_37) == 251, "");
 
-struct s_1401f7500_46;
+struct s_1401f7500_45;
 struct s_1400016d0_33;
 
 int8_t sub_1418d1980(struct s_1418d1980_0 *a1, struct s_1418d1980_1 *a2, uint8_t a3);

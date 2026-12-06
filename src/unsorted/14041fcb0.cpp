@@ -10,8 +10,10 @@
 
 void class_146734ed0::ctor()
 {
-    void *v1, *v3, *v4, *v5;
+    void *v1, *v3;
     uint64_t v2;
+    struct class_14663bde0 *v4;
+    struct class_14663bde0 *v5;
     uint32_t v6;
 
     this->vt = ((struct class_146734ed0_vtbl *)((void *)&g_146734ed0));
@@ -26,11 +28,11 @@ void class_146734ed0::ctor()
         } while (v2 != 0);
         v1 = (void *)this->f0xc8_64;
     }
-    v4 = *(ptr_u *)&g_14abcc310;
-    VCALL(v4, 12)(v4, v1);
+    v4 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
+    v4->vt->vf12__purecall(v4, v1);
     sub_14041fd70(((void *)(this->f0xb0_64)), this->f0xb8_64);
-    v5 = *(ptr_u *)&g_14abcc310;
-    VCALL(v5, 12)(v5, this->f0xb0_64);
+    v5 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
+    v5->vt->vf12__purecall(v5, this->f0xb0_64);
     v6 = this->f0x60_32;
     if ((v6 & 0x1e) > 9) {
         if ((v6 >> 9) & 1) {

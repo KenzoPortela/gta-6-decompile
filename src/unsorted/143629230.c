@@ -25,7 +25,7 @@ void sub_143629230(struct s_143629230_0 *a1, void *a2)
     *(uint32_u *)&local_438[144] = 0xe4df46d5;
     sub_145225c60(sub_144fa1020(a1->f0x9c_32), &local_298, 0);
     local_448 = v_fmuladd32x4(v1, u128(0x4120000041200000, 0x4120000041200000), local_298);
-    sub_145338810(local_438, &local_448);
+    sub_145338810(local_438, &local_448, 0);
     sub_140908a10(&local_298, 0, 67, 5000, local_438, 1, 1);
     sub_1452a2530(a1, a2, &local_298, 1);
     sub_1452a2430(local_110);

@@ -15,7 +15,8 @@ void sub_1451e2e90(struct s_1451e2e90_0 *a1)
     uint64_t v2, v4;
     struct s_1451e2f50_1 *v3;
     struct s_1451e2e90_33 *v6;
-    uint128_t v7;
+    void *v7, *v8;
+    uint128_t v9;
 
     v1 = (struct s_1451e2e90_32 *)a1->f0x18_64;
     if (v1 == NULL) {
@@ -30,15 +31,17 @@ void sub_1451e2e90(struct s_1451e2e90_0 *a1)
                 v2 = v1->f0x140_32;
             }
         } else {
-            v2 = class_14667ed10__vf5((struct class_14667ed10 *)v1, v3);
+            v2 = class_14667ed10__vf5((struct class_14667ed10 *)v1, v3, 80);
         }
     }
     if ((uint32_t)v2 != a1->f0x1bc_16) {
         v5 = (struct s_1451e2e90_32 *)a1->f0x18_64;
         v6 = (struct s_1451e2e90_33 *)VCALL(v5, 37)(v5, (uint32_t)v2);
         if (v6 != NULL) {
-            v7 = VCALL(v6, 4)(v6);
-            sub_140014c60((void *)a1 + 40, v6->f0x40_64, v7, (void *)a1 + 56);
+            v7 = (void *)a1 + 40;
+            v8 = (void *)a1 + 56;
+            v9 = VCALL(v6, 4)(v6);
+            sub_140014c60(v7, v6->f0x40_64, v9, v8);
         }
         a1->f0x1bc_16 = v2;
     }

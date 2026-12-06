@@ -15,13 +15,11 @@
 #include "unsorted/144f11ef0.h"
 #include "unsorted/145450f20.h"
 
-uint64_t sub_145979de0(struct class_1466582e0 *a1)
+void sub_145979de0(struct class_1466582e0 *a1)
 {
     struct s_140b9f420_0 *v1;
     struct s_140004b40_0 *v2;
-    uint64_t v3, v5;
-    uint32_t v4, v7;
-    uint8_t v6;
+    uint32_t v3, v4, v5;
     uint8_t local_128[201];
 
     v1 = (struct s_140b9f420_0 *)sub_144f124c0(*(uint64_u *)(sub_144f12500(*(uint32_u *)(a1->f0x10_64 + 156)) + 48), 0);
@@ -30,11 +28,11 @@ uint64_t sub_145979de0(struct class_1466582e0 *a1)
     sub_1408e2260((void *)a1 + 808, &g_1466594c0);
     v2 = (struct s_140004b40_0 *)sub_141223540(*(uint32_u *)(a1->f0x10_64 + 156), 1);
     if (v2 == NULL) {
-        return (uint64_t)v2;
+        return;
     }
-    v3 = sub_145450f20(v2, 13);
-    if ((uint32_t)v3 == 0) {
-        return v3;
+    v3 = (uint32_t)sub_145450f20(v2, 13);
+    if (v3 == 0) {
+        return;
     }
     v4 = 0;
     do {
@@ -64,14 +62,11 @@ uint64_t sub_145979de0(struct class_1466582e0 *a1)
         *(uint32_u *)&local_128[192] = 0xffffffff;
         *(uint16_u *)&local_128[196] = 0;
         *(ptr_u *)local_128 = (void *)&g_14665a300;
-        v5 = sub_1412dd620(v2, v4, local_128);
-        if ((uint8_t)v5 != 0) {
-            v6 = *(uint8_t *)&local_128[200];
-            a1->f0x6a8_8 = a1->f0x6a8_8 | v6;
-            v5 = (v5 & 0xffffffffffffff00) | v6;
+        if ((uint8_t)sub_1412dd620(v2, v4, local_128) != 0) {
+            a1->f0x6a8_8 = a1->f0x6a8_8 | *(uint8_t *)&local_128[200];
         }
-        v7 = v4 + 1;
-        v4 = v7;
-    } while ((uint32_t)v3 != v4);
-    return v5;
+        v5 = v4 + 1;
+        v4 = v5;
+    } while (v3 != v4);
+    return;
 }

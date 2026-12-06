@@ -10,7 +10,7 @@ void sub_144aa58d0(struct s_140520fa0_0 *a1, uint32_t a2, int32_t a3)
 {
     uint128_t v1, v2;
 
-    ((void (*)(FD_ANYARGS))sub_14158b360)(a1, 0,   &v1);
+    sub_14158b360(a1, 0,   &v1);
     if (a2 != 0) {
         sub_140520fa0(a1, a2, 2, 0); return;
     }

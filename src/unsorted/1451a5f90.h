@@ -22,10 +22,10 @@ struct class_1461ddad0;
 struct class_1461ddad0;
 
 void sub_1451a5f90(void);
-void class_1461d7390__vf2(struct class_1461d7390 *self);
-void sub_1451a6130(struct s_1451a6130_0 *a1);
-void sub_1451a61b0(struct s_1451a61b0_0 *a1);
-void sub_1451a6270(struct s_1451a6270_0 *a1);
+uint64_t class_1461d7390__vf2(struct class_1461d7390 *self);
+uint64_t sub_1451a6130(struct s_1451a6130_0 *a1);
+uint64_t sub_1451a61b0(struct s_1451a61b0_0 *a1);
+uint64_t sub_1451a6270(struct s_1451a6270_0 *a1);
 
 #ifdef __cplusplus
 }

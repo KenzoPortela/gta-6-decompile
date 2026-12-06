@@ -6,20 +6,20 @@
 
 void sub_1424db8d0(void)
 {
-    void *v1, *v3, *v4, *v6, *v7, *v9, *v11, *v14, *v15;
+    void *v1, *v4, *v6, *v7, *v9, *v11, *v15, *v16;
     uint32_t v2, v12;
-    uint64_t v5, v8, v10, v13, v16;
+    uint64_t v3, v5, v8, v10, v13, v14, v17;
 
     v1 = *(ptr_u *)&g_14763b568;
     v2 = *(uint32_u *)&g_14763b560;
     if (v2 != 0) {
-        v3 = v1 + 56;
-        v4 = v1;
+        v3 = (uint64_t)v2 * 784 + (uint64_t)v1;
+        v4 = v1 + 56;
         do {
             v5 = 0;
-            v6 = v3;
+            v6 = v4;
             do {
-                v7 = v4 + v5;
+                v7 = v1 + v5;
                 if (sub_overflow_s8(0, *(uint8_t *)v7)) goto continue_b9;
                 *(uint8_t *)v7 = 128;
                 *(uint32_u *)(v6 - 4) = 0;
@@ -41,9 +41,9 @@ void sub_1424db8d0(void)
                 v5 = v5 + 1;
                 v6 = v6 + 48;
             } while (v5 != 16);
+            v1 = v1 + 784;
             v4 = v4 + 784;
-            v3 = v3 + 784;
-        } while ((uint64_t)v4 != (uint64_t)v2 * 784 + (uint64_t)v1);
+        } while ((uint64_t)v1 != v3);
         v1 = *(ptr_u *)&g_14763b568;
     }
     *(uint32_u *)&g_14763b564 = 0;
@@ -55,19 +55,20 @@ void sub_1424db8d0(void)
     v11 = *(ptr_u *)&g_14763b558;
     v12 = *(uint32_u *)&g_14763b554;
     if (v12 != 0) {
-        v13 = 0;
+        v13 = ((uint64_t)v12 << 3) + ((uint64_t)v12 << 4);
+        v14 = 0;
         do {
-            v14 = v11 + v13;
-            *(uint32_u *)(v14 + 12) = 0;
-            v15 = v14 + 16;
-            v16 = *(uint64_u *)v15;
-            if (v16 != 0) {
-                sub_144d9c130(v16);
+            v15 = v11 + v14;
+            *(uint32_u *)(v15 + 12) = 0;
+            v16 = v15 + 16;
+            v17 = *(uint64_u *)v16;
+            if (v17 != 0) {
+                sub_144d9c130(v17);
             }
-            *(uint32_u *)(v14 + 8) = 0;
-            *(uint64_u *)v15 = 0;
-            v13 = v13 + 24;
-        } while (((uint64_t)v12 << 3) + ((uint64_t)v12 << 4) != v13);
+            *(uint32_u *)(v15 + 8) = 0;
+            *(uint64_u *)v16 = 0;
+            v14 = v14 + 24;
+        } while (v13 != v14);
         v11 = *(ptr_u *)&g_14763b558;
     }
     *(uint32_u *)&g_14763b554 = 0;

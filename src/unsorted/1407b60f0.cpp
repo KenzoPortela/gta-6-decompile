@@ -7,13 +7,13 @@
 #include "unsorted/144da2360.h"
 #include "unsorted/1454067b0.h"
 
-void class_1461ced80::vf6(uint32_t a2, void *a3)
+struct s_1407b60f0_16 *class_1461ced80::vf6(uint32_t a2, void *a3)
 {
     v256_t v1, v2, v6, v9, v10, v11, v12, v13, v14;
     void *v3;
     uint8_t v4, v5;
     uint64_t v7;
-    struct s_1407b60f0_32 *v8;
+    struct s_1407b60f0_16 *v8;
     uint32_t local_150;
     uint8_t local_14c[116];
     uint8_t local_d0[144];
@@ -33,7 +33,7 @@ void class_1461ced80::vf6(uint32_t a2, void *a3)
     sub_144d9edb0(this->f0x8_32, &local_150, a2);
     sub_1407b6330(local_150);
     v7 = ((uint64_t)(sub_144da24a0(this, a2)));
-    v8 = (struct s_1407b60f0_32 *)VCALL(v3, 1)(v3, a2);
+    v8 = (struct s_1407b60f0_16 *)VCALL(v3, 1)(v3, a2);
     if ((v5 & 1) != 0) {
         v9 = *(v256_u *)a3;
         v10 = *(v256_u *)(((char *)(a3)) + 32);
@@ -56,5 +56,5 @@ void class_1461ced80::vf6(uint32_t a2, void *a3)
     v8->f0xa2_32 = *(uint32_u *)&local_d0[138];
     v8->f0xa6_16 = *(uint16_u *)&local_d0[142];
     *(ptr_u *)v7 = v8;
-    return;
+    return v8;
 }

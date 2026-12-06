@@ -15,7 +15,7 @@
 #include "unsorted/1450bb4a0.h"
 #include "unsorted/14544d110.h"
 
-int32_t sub_140a15b00(struct s_140a15b00_0 *a1, struct s_140a15b00_1 *a2, void *a3, uint8_t a4)
+void sub_140a15b00(struct s_140a15b00_0 *a1, struct s_140a15b00_1 *a2, void *a3, uint8_t a4)
 {
     struct s_140a15b00_32 *v1, *v18, *v32;
     uint32_t v2, v9, v12, v13, v14, v17, v45, v50;
@@ -160,7 +160,7 @@ int32_t sub_140a15b00(struct s_140a15b00_0 *a1, struct s_140a15b00_1 *a2, void *
                 sub_14544d110(local_138, v4, 7, &local_258);
                 v50 = 9;
                 *(uint32_u *)v6 = v50;
-                return v50;
+                return;
             }
             local_238 = v23;
             v51 = (uint64_t)&local_1d8;
@@ -168,7 +168,7 @@ int32_t sub_140a15b00(struct s_140a15b00_0 *a1, struct s_140a15b00_1 *a2, void *
             sub_14544d110(v51, v4, 5, v52);
             v50 = 7;
             *(uint32_u *)v6 = v50;
-            return v50;
+            return;
         }
     }
     if (!v19) {
@@ -176,7 +176,7 @@ int32_t sub_140a15b00(struct s_140a15b00_0 *a1, struct s_140a15b00_1 *a2, void *
         sub_14544d110(a3, v4, 3, &local_268);
         v50 = 5;
         *(uint32_u *)v6 = v50;
-        return v50;
+        return;
     }
     local_278 = v23;
     sub_14544d110(a3, &local_1d8, 3, &local_278);
@@ -186,7 +186,7 @@ int32_t sub_140a15b00(struct s_140a15b00_0 *a1, struct s_140a15b00_1 *a2, void *
     sub_14544d110(v53, v4, 5, v54);
     v50 = 7;
     *(uint32_u *)v6 = v50;
-    return v50;
+    return;
 }
 
 int8_t sub_140a16000(void *a1, void *a2, void *a3)

@@ -44,7 +44,7 @@ extern const uint8_t g_146677c80[];
 extern v256_t g_149e46170;
 extern uint64_t g_149e46188;
 
-void sub_1407656c0(struct s_1407656d0_0 *a1, struct s_1407656d0_1 *a2);
+uint64_t sub_1407656c0(struct s_1407656d0_0 *a1, struct s_1407656d0_1 *a2);
 struct class_146677bc0 *sub_1407656d0(struct s_1407656d0_0 *a1, struct s_1407656d0_1 *a2);
 int8_t sub_1407658b0(struct s_144e28fc0_0 *a1, uint32_t a2, void *a3);
 void sub_1407658e0(struct class_146677bc0 *a1, struct s_1407658e0_1 *a2, uint64_t a3, struct s_1407658e0_3 *a4);

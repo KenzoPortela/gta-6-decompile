@@ -28,13 +28,13 @@ int8_t sub_140ddebc0(struct s_140ddebc0_0 *a1, uint64_t a2)
     if (v5 == NULL) {
         return 0;
     }
+    v2 = 1;
     do {
         v6 = v5->f0x48_64;
         if (v6 != 0) {
             v7 = (struct s_140ddebc0_34 *)sub_145159620(v6);
             if ((v7->f0xb_8 & 2) != 0) {
                 v3 = 1;
-                v2 = 1;
                 return v3 | v2;
             }
         }

@@ -8,7 +8,7 @@ extern "C" {
 #define s_1448f67c0_34 s_14053e3d0_0
 #define s_1448f6b30_33 s_14053e3d0_0
 #define s_1448f7050_33 s_14053e3d0_0
-#define s_1448f7050_35 s_14069d370_33
+#define s_1448f7050_34 s_1400b2080_32
 
 struct s_1448f6b30_2 {
     union { uint32_t f0x0_32; float f0x0_f32; };
@@ -19,22 +19,6 @@ struct s_1448f6b30_2 {
     uint8_t f0x18_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1448f6b30_2) == 25, "");
-struct s_1448f7050_34 {
-    union {
-        struct __attribute__((packed)) {
-            uint8_t _pad_0x0[64];
-            uint8_t f0x40_8;
-            uint8_t _pad_0x41[3];
-            uint32_t f0x44_32;
-            uint16_t f0x48_16;
-        };
-        struct __attribute__((packed)) {
-            uint8_t _pad1_0x0[64];
-            union { uint32_t f0x40_32; float f0x40_f32; };
-        };
-    };
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_1448f7050_34) == 74, "");
 #define s_1448f67c0_32 class_146696f80
 #define s_1448f6b30_32 class_146696f80
 #define s_1448f7050_32 class_146696f80

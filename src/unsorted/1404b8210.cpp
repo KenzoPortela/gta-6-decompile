@@ -17,8 +17,7 @@ struct class_146677fc0 *class_146677fc0::vf0(uint32_t a2)
 
     v1 = (struct s_1404b8210_32 *)this->f0xd0_64;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
@@ -32,7 +31,7 @@ struct class_146677fc0 *class_146677fc0::vf0(uint32_t a2)
 
 void class_14668b4c0::sub_1404b8260()
 {
-    sub_144ea30b0(216, ((struct class_146675620 *)(this))); return;
+    sub_144ea30b0(216, ((struct class_1466768c0 *)(this))); return;
 }
 
 void class_14668b920::ctor()
@@ -60,12 +59,11 @@ void class_14668b920::ctor()
         if (v4 != 0) {
             sub_144d9c130(v4);
         }
-        sub_144d9c130(((uint64_t)(v3)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 24);
     }
     v5 = (struct s_1404b8270_33 *)this->f0x58_64;
     if (v5 != NULL) {
-        v6 = v5->f0x8_32;
-        v5->f0x8_32 = v6 - 1;
+        v6 = atomic_add32((uint64_t)&v5->f0x8_32, 0xffffffff);
         if (v6 == 1) {
             VCALL(v5, 0)(v5, 1);
         }

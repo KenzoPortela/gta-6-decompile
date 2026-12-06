@@ -81,7 +81,7 @@ struct s_14072f9a0_0;
 
 extern const uint8_t g_1465fdbe8[];
 
-float sub_14072f910(struct s_14072f910_0 *a1, uint32_t a2, uint64_t a3);
+float sub_14072f910(struct s_14072f910_0 *a1, uint32_t a2);
 float sub_14072f9a0(struct s_14072f9a0_0 *a1);
 
 #ifdef __cplusplus

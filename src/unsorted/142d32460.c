@@ -10,20 +10,21 @@
 #include "unsorted/142b1d770.h"
 #include "unsorted/144edc640.h"
 
-void class_146374ef0__vf5(uint64_t a1, struct s_142d32460_1 *a2, struct s_142d32460_2 *a3, uint64_t a4, uint32_t a5)
+uint64_t class_146374ef0__vf5(uint64_t a1, struct s_142d32460_1 *a2, struct s_142d32460_2 *a3, uint64_t a4, uint32_t a5)
 {
     uint32_t v1, v4;
     struct s_142d32460_32 *v2;
-    uint64_t v3, v5;
+    void *v3;
+    uint64_t v5;
 
     v1 = a5;
     v2 = (struct s_142d32460_32 *)sub_1414f2740(a3->f0x0_64, a3->f0x8_32);
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
-    v3 = sub_140de5ee0(a2->f0x9c_32);
-    if (v3 == 0) {
-        return;
+    v3 = (void *)sub_140de5ee0(a2->f0x9c_32);
+    if (v3 == NULL) {
+        return (uint64_t)v3;
     }
     v4 = v2->f0x9c_32;
     if (sub_144edc640(v4) == 0) {
@@ -35,11 +36,12 @@ void class_146374ef0__vf5(uint64_t a1, struct s_142d32460_1 *a2, struct s_142d32
             v5 = sub_144edc640(v2->f0x9c_32);
         }
         if (v5 == 0) {
-            return;
+            return v5;
         }
     }
 L_b8:
     VCALL(v2, 57)(v2, 1);
-    *(uint8_t *)(v3 + (uint64_t)v1 * 1392 + 1450) = 1;
-    return;
+    v2 = (struct s_142d32460_32 *)((uint64_t)v1 * 1392);
+    *(uint8_t *)(v3 + (uint64_t)v2 + 1450) = 1;
+    return (uint64_t)v2;
 }

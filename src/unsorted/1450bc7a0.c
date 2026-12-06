@@ -57,5 +57,6 @@ void sub_1450bc7a0(struct s_1450bc7a0_0 *a1)
         v9 = (uint64_t)(v10 >> 4) * 208 + (v10 & 0xf) * 12 + 16;
         v4 = v10;
     } while (v9 != v6);
-    VCALL(a1, 2)(a1, v6, v4, 0); return;
+    v7 = 0;
+    VCALL(a1, 2)(a1, v6, v4, v7); return;
 }

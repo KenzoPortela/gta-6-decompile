@@ -13,9 +13,10 @@ int8_t sub_1417adcd0(void *a1, struct s_1417adcd0_1 *a2, void *a3, struct s_1417
     uint32_t v2;
     struct s_1417adcd0_32 *v3;
     uint8_t v4, v5;
-    float v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v27;
-    uint128_t v18, v19, v20, v21, v22, v25, v26;
-    uint64_t v23, v24;
+    float v6, v7, v8, v9, v10, v12, v13, v14, v15, v16, v17, v18, v28;
+    bool v11;
+    uint128_t v19, v20, v21, v22, v23, v26, v27;
+    uint64_t v24, v25;
     uint8_t local_138[12];
     uint128_t local_128;
     uint128_t local_118;
@@ -58,47 +59,48 @@ int8_t sub_1417adcd0(void *a1, struct s_1417adcd0_1 *a2, void *a3, struct s_1417
     }
     v9 = a4->f0x20_f32;
     v10 = *(float_u *)local_138;
-    if (v9 != 1.0f) {
-        v11 = v10 * v9;
-        *(float_u *)local_138 = v11;
-        v12 = v9 * *(float_u *)&local_138[8];
-        *(float_u *)&local_138[8] = v12;
-        v13 = v11;
+    v11 = f32_unordered(v9, 1.0f);
+    if (f32_lessgreater(v9, 1.0f) || v11) {
+        v12 = v10 * v9;
+        *(float_u *)local_138 = v12;
+        v13 = v9 * *(float_u *)&local_138[8];
+        *(float_u *)&local_138[8] = v13;
+        v14 = v12;
     } else {
-        v13 = v10;
-        v12 = *(float_u *)&local_138[8];
+        v14 = v10;
+        v13 = *(float_u *)&local_138[8];
     }
-    v14 = a4->f0x10_f32;
-    v15 = a4->f0x14_f32;
-    v16 = f32_max_x86(v13, v12) * 0.5f;
-    v17 = f32_fma(0.5f, *(float_u *)&local_138[4], -v16);
-    v18 = v_shuffle32x4((uint128_t)as_u32(v16), (uint128_t)as_u32(v16), 0, 0, 0, 0);
+    v15 = a4->f0x10_f32;
+    v16 = a4->f0x14_f32;
+    v17 = f32_max_x86(v14, v13) * 0.5f;
+    v18 = f32_fma(0.5f, *(float_u *)&local_138[4], -v17);
+    v19 = v_shuffle32x4((uint128_t)as_u32(v17), (uint128_t)as_u32(v17), 0, 0, 0, 0);
     if (v5 != 0) {
-        v19 = *(uint128_t *)(a3 + 32);
-        v20 = *(uint128_t *)(a3 + 48);
-        local_e8 = v18;
-        v21 = (uint128_t)as_u32(f32_max_x86(v14 + v17, 0.0f));
-        v22 = (uint128_t)as_u32(f32_max_x86(v17 - v15, 0.0f));
-        *(uint128_t *)local_b8 = v_fmuladd32x4(v19, v_shuffle32x4(v21, v21, 0, 0, 0, 0), v20);
-        *(uint128_t *)&local_b8[16] = v_fmuladd32x4(v_fneg32x4(v19), v_shuffle32x4(v22, v22, 0, 0, 0, 0), v20);
-        v23 = (uint64_t)local_b8;
-        v24 = (uint64_t)&local_e8;
+        v20 = *(uint128_t *)(a3 + 32);
+        v21 = *(uint128_t *)(a3 + 48);
+        local_e8 = v19;
+        v22 = (uint128_t)as_u32(f32_max_x86(v15 + v18, 0.0f));
+        v23 = (uint128_t)as_u32(f32_max_x86(v18 - v16, 0.0f));
+        *(uint128_t *)local_b8 = v_fmuladd32x4(v20, v_shuffle32x4(v22, v22, 0, 0, 0, 0), v21);
+        *(uint128_t *)&local_b8[16] = v_fmuladd32x4(v_fneg32x4(v20), v_shuffle32x4(v23, v23, 0, 0, 0, 0), v21);
+        v24 = (uint64_t)local_b8;
+        v25 = (uint64_t)&local_e8;
     } else {
         VCALL(v1, 2)(v1, local_b8);
-        v25 = *(uint128_t *)&local_b8[16];
-        v26 = *(uint128_t *)&local_b8[48];
-        local_f8 = v_shuffle32x4((uint128_t)as_u32(v17), (uint128_t)as_u32(v17), 0, 0, 0, 0);
-        local_128 = v26;
-        local_118 = v25;
-        ((void (*)(FD_ANYARGS))sub_1417adf70)(local_d8, a3, &local_118, &local_128, &local_f8,   &v3);
-        v27 = v14 + *(float_u *)&local_d8[8];
-        local_108 = v18;
-        *(float_u *)&local_d8[8] = v27;
-        *(float_u *)&local_d8[24] = v15 + *(float_u *)&local_d8[24];
-        v23 = (uint64_t)local_d8;
-        v24 = (uint64_t)&local_108;
+        v26 = *(uint128_t *)&local_b8[16];
+        v27 = *(uint128_t *)&local_b8[48];
+        local_f8 = v_shuffle32x4((uint128_t)as_u32(v18), (uint128_t)as_u32(v18), 0, 0, 0, 0);
+        local_128 = v27;
+        local_118 = v26;
+        sub_1417adf70(local_d8, a3, &local_118, &local_128, &local_f8,   &v3);
+        v28 = v15 + *(float_u *)&local_d8[8];
+        local_108 = v19;
+        *(float_u *)&local_d8[8] = v28;
+        *(float_u *)&local_d8[24] = v16 + *(float_u *)&local_d8[24];
+        v24 = (uint64_t)local_d8;
+        v25 = (uint64_t)&local_108;
     }
-    sub_1453159b0(a1, v23, v24);
+    sub_1453159b0(a1, v24, v25);
     return 1;
 }
 

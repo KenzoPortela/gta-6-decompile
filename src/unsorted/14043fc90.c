@@ -26,7 +26,7 @@ void sub_14043fc90(struct s_14043fc90_0 *a1, void *a2)
     }
     v4 = (void *)a1->f0x18_64;
     if (v4 != NULL) {
-        if (__builtin_expect(!!((uint32_t)VCALL(v4, 26)(v4)   != 3), 0)) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 26))(v4)   != 3) {
             v5 = (void *)a1->f0x18_64;
             VCALL(v5, 37)(v5, local_b8);
             v6 = *(v256_u *)local_b8;

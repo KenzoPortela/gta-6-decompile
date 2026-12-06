@@ -209,7 +209,7 @@ void sub_1412a7eb0(struct s_1412a7eb0_0 *a1)
                 v4 = (void *)(v27 - 1);
                 goto L_b25;
             }
-            if ((uint8_t)VTCALL(v23, 6)(v8, v1)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VTCALL(v23, 6))(v8, v1)   != 0) {
                 if ((v5->f0x15_8 & 1) == 0) {
                     v8 = (struct s_1412a7eb0_33 *)v5->f0x8_64;
                     if (((uint32_t)v8->f0x30_16 & 0x180) == 0) goto L_b18;

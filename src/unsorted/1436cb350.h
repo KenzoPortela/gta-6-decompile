@@ -32,7 +32,7 @@ extern uint64_t g_146b84280;
 void sub_1436cb350(struct s_1436cb350_0 *a1);
 void sub_1436cb3b0(struct s_1436cb3b0_0 *a1);
 struct class_14659e650 *sub_1436cb410(void);
-void sub_1436cb420(void);
+void *sub_1436cb420(void);
 void sub_1436cb450(uint64_t a1, struct s_1436cb350_0 *a2);
 struct class_14659e650 *sub_1436cb460(void);
 void sub_1436cb470(uint64_t a1, struct s_1436cb3b0_0 *a2);

@@ -12,13 +12,13 @@ void class_1465b08e0::dtor()
 {
     uint64_t v1;
 
-    this->vt = ((struct class_1465b08e0_vtbl *)((void *)&g_1465b08e0));
+    this->vt = (void *)&g_1465b08e0;
     this->vf14();
     this->f0x44_32 = 0;
     v1 = this->f0x48_64;
     if (v1 != 0) {
         sub_144d9c130(v1);
     }
-    *(uint128_u *)(((char *)((void *)this)) + 64) = 0;
+    *(uint128_u *)((void *)this + 64) = 0;
     ((struct class_1465b0700 *)((struct class_1465b0700 *)this))->ctor(); return;
 }

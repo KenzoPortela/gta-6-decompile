@@ -25,7 +25,7 @@ int32_t class_14650d490__vf5(uint64_t a1, struct s_143793c60_1 *a2)
     if (v4 != NULL) {
         v5 = (struct s_143793c60_34 *)v4->f0x10_64;
         if (v5 != NULL) {
-            if ((uint8_t)VCALL(v5, 0)(v5, 11)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 0))(v5, 11)   != 0) {
                 v2 = (rbx & 0xffffffffffffff00) | (uint8_t)(2 - (uint8_t)sub_142de40d0(v5, *(uint64_u *)a2->f0x0_64 + 1664));
             }
         }

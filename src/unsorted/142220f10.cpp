@@ -7,7 +7,7 @@
 #include "unsorted/1422210c0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142220f10(void)
+uint64_t sub_142220f10(void)
 {
     uint64_t v1;
 
@@ -17,5 +17,5 @@ void sub_142220f10(void)
         sub_144d9c130(v1);
     }
     *(uint128_u *)&g_14abcc580 = 0;
-    ((struct class_14655b860 *)((struct class_14655b860 *)&g_14abcc4b8))->dtor(); return;
+    return ((struct class_14655b860 *)((struct class_14655b860 *)&g_14abcc4b8))->dtor();
 }

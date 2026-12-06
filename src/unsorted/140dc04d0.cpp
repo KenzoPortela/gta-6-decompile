@@ -7,7 +7,7 @@ uint64_t class_1461fa540::vf19(void *a2, struct s_1404e9210_1 *a3, uint32_t a4)
 {
     void *v1;
 
-    if ((uint8_t)VCALL(a3, 0)(a3, 0x51873c31)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 0))(a3, 0x51873c31)   == 0) {
         *(uint8_t *)a2 = 0;
         return 0;
     }

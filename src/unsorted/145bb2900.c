@@ -10,7 +10,7 @@ void sub_145bb2900(struct s_145bb2910_0 *a1, struct s_145bb2910_1 *a2)
     sub_145bb2910(a1, a2, (void *)a2 + 112); return;
 }
 
-struct s_145bb2910_1 *sub_145bb2910(struct s_145bb2910_0 *a1, struct s_145bb2910_1 *a2, struct s_145bb2910_2 *a3)
+void sub_145bb2910(struct s_145bb2910_0 *a1, struct s_145bb2910_1 *a2, struct s_145bb2910_2 *a3)
 {
     uint64_t v1, v2, v7, v8;
     struct s_145bb2910_2 *v3;
@@ -18,13 +18,13 @@ struct s_145bb2910_1 *sub_145bb2910(struct s_145bb2910_0 *a1, struct s_145bb2910
     void *v5, *v6;
 
     if ((void *)a2 == a3) {
-        return a2;
+        return;
     }
     v1 = a1->f0x8_16;
     v2 = v1 * 112 + a1->f0x0_64;
     if (v2 == (uint64_t)a3) {
         a1->f0x8_16 = (uint32_t)v1 + (((uint32_t)(uint64_t)a3 - (uint32_t)(uint64_t)a2) >> 4) * 0xffff9249;
-        return a2;
+        return;
     }
     v3 = a3;
     v4 = a2;
@@ -52,5 +52,5 @@ struct s_145bb2910_1 *sub_145bb2910(struct s_145bb2910_0 *a1, struct s_145bb2910
     } while ((uint64_t)v3 != v2);
     v1 = a1->f0x8_16;
     a1->f0x8_16 = (uint32_t)v1 + (((uint32_t)(uint64_t)a3 - (uint32_t)(uint64_t)a2) >> 4) * 0xffff9249;
-    return a2;
+    return;
 }

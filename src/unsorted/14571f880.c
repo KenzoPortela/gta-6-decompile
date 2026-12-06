@@ -13,12 +13,12 @@ void sub_14571f880(struct s_14571f880_0 *a1)
 {
     struct s_140003c80_0 *v1;
     uint32_t v2, v6, v10, v14, v18, v25, v27, v29, v36, v38, v40, v47, v49, v51, v58, v60;
-    uint64_t v3, v4, v7, v8, v11, v12, v15, v16, v21, v32, v43, v54, v61, v62;
+    uint64_t v3, v4, v7, v8, v11, v12, v15, v16, v19, v21, v30, v32, v41, v43, v52, v54, v61, v62;
     struct s_144d9c190_0 *v5;
     struct s_140003c80_0 *v9;
     struct s_144d9c190_0 *v13;
-    void *v17, *v19, *v20, *v22, *v23, *v26, *v28, *v30, *v31, *v33, *v34, *v37, *v39, *v41, *v42, *v44,
-        *v45, *v48, *v50, *v52, *v53, *v55, *v56, *v59;
+    void *v17, *v20, *v22, *v23, *v26, *v28, *v31, *v33, *v34, *v37, *v39, *v42, *v44, *v45, *v48, *v50,
+        *v53, *v55, *v56, *v59;
     struct s_14571f880_32 *v24;
     struct s_14571f880_33 *v35;
     struct s_14571f880_34 *v46;
@@ -128,25 +128,23 @@ void sub_14571f880(struct s_14571f880_0 *a1)
     v17 = (void *)a1->f0x58_64;
     v18 = a1->f0x50_32;
     if (v18 != 0) {
-        v19 = v17 + 32;
-        v20 = v17;
+        v19 = (uint64_t)v18 * 400 + (uint64_t)v17;
+        v20 = v17 + 32;
         do {
             v21 = 0;
-            v22 = v19;
+            v22 = v20;
             do {
-                v23 = v20 + v21;
+                v23 = v17 + v21;
                 if (sub_overflow_s8(0, *(uint8_t *)v23)) goto continue_b35;
                 *(uint8_t *)v23 = 128;
                 v24 = *(ptr_u *)v22;
                 if (v24 == NULL) goto continue_b35;
-                v25 = v24->f0x8_32;
-                v24->f0x8_32 = v25 - 1;
+                v25 = atomic_add32((uint64_t)&v24->f0x8_32, 0xffffffff);
                 if (v25 != 1) goto continue_b35;
                 v26 = (void *)v24->f0x0_64;
-                local_48 = (uint64_t)v20;
+                local_48 = (uint64_t)v17;
                 VTCALL(v26, 1)(v24);
-                v27 = v24->f0xc_32;
-                v24->f0xc_32 = v27 - 1;
+                v27 = atomic_add32((uint64_t)&v24->f0xc_32, 0xffffffff);
                 if (v27 == 1) {
                     VCALL(v24, 2)(v24);
                 }
@@ -154,9 +152,9 @@ void sub_14571f880(struct s_14571f880_0 *a1)
                 v21 = v21 + 1;
                 v22 = v22 + 24;
             } while (v21 != 16);
+            v17 = v17 + 400;
             v20 = v20 + 400;
-            v19 = v19 + 400;
-        } while ((uint64_t)v20 != (uint64_t)v18 * 400 + (uint64_t)v17);
+        } while ((uint64_t)v17 != v19);
         v17 = (void *)a1->f0x58_64;
     }
     a1->f0x54_32 = 0;
@@ -168,25 +166,23 @@ void sub_14571f880(struct s_14571f880_0 *a1)
     v28 = (void *)a1->f0x48_64;
     v29 = a1->f0x40_32;
     if (v29 != 0) {
-        v30 = v28 + 32;
-        v31 = v28;
+        v30 = (uint64_t)v29 * 400 + (uint64_t)v28;
+        v31 = v28 + 32;
         do {
             v32 = 0;
-            v33 = v30;
+            v33 = v31;
             do {
-                v34 = v31 + v32;
+                v34 = v28 + v32;
                 if (sub_overflow_s8(0, *(uint8_t *)v34)) goto continue_b44;
                 *(uint8_t *)v34 = 128;
                 v35 = *(ptr_u *)v33;
                 if (v35 == NULL) goto continue_b44;
-                v36 = v35->f0x8_32;
-                v35->f0x8_32 = v36 - 1;
+                v36 = atomic_add32((uint64_t)&v35->f0x8_32, 0xffffffff);
                 if (v36 != 1) goto continue_b44;
                 v37 = (void *)v35->f0x0_64;
-                local_48 = (uint64_t)v31;
+                local_48 = (uint64_t)v28;
                 VTCALL(v37, 1)(v35);
-                v38 = v35->f0xc_32;
-                v35->f0xc_32 = v38 - 1;
+                v38 = atomic_add32((uint64_t)&v35->f0xc_32, 0xffffffff);
                 if (v38 == 1) {
                     VCALL(v35, 2)(v35);
                 }
@@ -194,9 +190,9 @@ void sub_14571f880(struct s_14571f880_0 *a1)
                 v32 = v32 + 1;
                 v33 = v33 + 24;
             } while (v32 != 16);
+            v28 = v28 + 400;
             v31 = v31 + 400;
-            v30 = v30 + 400;
-        } while ((uint64_t)v31 != (uint64_t)v29 * 400 + (uint64_t)v28);
+        } while ((uint64_t)v28 != v30);
         v28 = (void *)a1->f0x48_64;
     }
     a1->f0x44_32 = 0;
@@ -208,25 +204,23 @@ void sub_14571f880(struct s_14571f880_0 *a1)
     v39 = (void *)a1->f0x38_64;
     v40 = a1->f0x30_32;
     if (v40 != 0) {
-        v41 = v39 + 32;
-        v42 = v39;
+        v41 = (uint64_t)v40 * 400 + (uint64_t)v39;
+        v42 = v39 + 32;
         do {
             v43 = 0;
-            v44 = v41;
+            v44 = v42;
             do {
-                v45 = v42 + v43;
+                v45 = v39 + v43;
                 if (sub_overflow_s8(0, *(uint8_t *)v45)) goto continue_b53;
                 *(uint8_t *)v45 = 128;
                 v46 = *(ptr_u *)v44;
                 if (v46 == NULL) goto continue_b53;
-                v47 = v46->f0x8_32;
-                v46->f0x8_32 = v47 - 1;
+                v47 = atomic_add32((uint64_t)&v46->f0x8_32, 0xffffffff);
                 if (v47 != 1) goto continue_b53;
                 v48 = (void *)v46->f0x0_64;
-                local_48 = (uint64_t)v42;
+                local_48 = (uint64_t)v39;
                 VTCALL(v48, 1)(v46);
-                v49 = v46->f0xc_32;
-                v46->f0xc_32 = v49 - 1;
+                v49 = atomic_add32((uint64_t)&v46->f0xc_32, 0xffffffff);
                 if (v49 == 1) {
                     VCALL(v46, 2)(v46);
                 }
@@ -234,9 +228,9 @@ void sub_14571f880(struct s_14571f880_0 *a1)
                 v43 = v43 + 1;
                 v44 = v44 + 24;
             } while (v43 != 16);
+            v39 = v39 + 400;
             v42 = v42 + 400;
-            v41 = v41 + 400;
-        } while ((uint64_t)v42 != (uint64_t)v40 * 400 + (uint64_t)v39);
+        } while ((uint64_t)v39 != v41);
         v39 = (void *)a1->f0x38_64;
     }
     a1->f0x34_32 = 0;
@@ -248,25 +242,23 @@ void sub_14571f880(struct s_14571f880_0 *a1)
     v50 = (void *)a1->f0x28_64;
     v51 = a1->f0x20_32;
     if (v51 != 0) {
-        v52 = v50 + 32;
-        v53 = v50;
+        v52 = (uint64_t)v51 * 400 + (uint64_t)v50;
+        v53 = v50 + 32;
         do {
             v54 = 0;
-            v55 = v52;
+            v55 = v53;
             do {
-                v56 = v53 + v54;
+                v56 = v50 + v54;
                 if (sub_overflow_s8(0, *(uint8_t *)v56)) goto continue_b62;
                 *(uint8_t *)v56 = 128;
                 v57 = *(ptr_u *)v55;
                 if (v57 == NULL) goto continue_b62;
-                v58 = v57->f0x8_32;
-                v57->f0x8_32 = v58 - 1;
+                v58 = atomic_add32((uint64_t)&v57->f0x8_32, 0xffffffff);
                 if (v58 != 1) goto continue_b62;
                 v59 = (void *)v57->f0x0_64;
-                local_48 = (uint64_t)v53;
+                local_48 = (uint64_t)v50;
                 VTCALL(v59, 1)(v57);
-                v60 = v57->f0xc_32;
-                v57->f0xc_32 = v60 - 1;
+                v60 = atomic_add32((uint64_t)&v57->f0xc_32, 0xffffffff);
                 if (v60 == 1) {
                     VCALL(v57, 2)(v57);
                 }
@@ -274,9 +266,9 @@ void sub_14571f880(struct s_14571f880_0 *a1)
                 v54 = v54 + 1;
                 v55 = v55 + 24;
             } while (v54 != 16);
+            v50 = v50 + 400;
             v53 = v53 + 400;
-            v52 = v52 + 400;
-        } while ((uint64_t)v53 != (uint64_t)v51 * 400 + (uint64_t)v50);
+        } while ((uint64_t)v50 != v52);
         v50 = (void *)a1->f0x28_64;
     }
     a1->f0x24_32 = 0;

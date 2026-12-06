@@ -15,7 +15,7 @@ void sub_1416b0b90(struct s_1416b0b90_0 *a1, void *a2, uint8_t a3)
 
     v1 = *(ptr_u *)*(uint64_u *)a2;
     sub_1416b0c10(v1);
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 32);
     v2 = *(ptr_u *)a2;
     v3 = v2 + 8;
     memmove(v2, v3, ((uint64_t)a1->f0x14_32 << 3) + a1->f0x18_64 - (uint64_t)v3);

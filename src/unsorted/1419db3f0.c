@@ -55,7 +55,8 @@ int32_t sub_1419db420(uint32_t a1)
         v7 = *(ptr_u *)&g_14abb6918;
         v8 = v6 & 0x1ffff;
         v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
-        if ((~v9 & v7->f0x30_32) != 0 || (v9 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b9;
+        if ((~v9 & v7->f0x30_32) != 0) goto continue_b9;
+        if ((v9 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b9;
         v10 = (void *)v7->f0x0_64;
         if (v10 == NULL) goto continue_b9;
         if ((uint8_t)sub_1452b2cb0(*(uint32_u *)(v10 + v8 * v7->f0x8_32 + 156)) == 0) goto continue_b9;

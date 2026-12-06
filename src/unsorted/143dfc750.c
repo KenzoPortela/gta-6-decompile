@@ -2,11 +2,13 @@
 #include "imports.h"
 #include "unsorted/143dfc750.h"
 
-void sub_143dfc750(void *a1)
+void *sub_143dfc750(void *a1)
 {
     struct s_143dfc750_32 *v1;
+    void *v2;
 
     v1 = *(ptr_u *)a1;
-    *(uint64_u *)v1->f0x0_64 = ((int64_t)(int32_t)v1->f0x18_32 * 60 + (int32_t)v1->f0x20_32 + ((int64_t)(int32_t)v1->f0x10_32 * 3600 + (int64_t)(int32_t)v1->f0x8_32 * 86400)) * 1000 + (int32_t)v1->f0x28_32;
-    return;
+    v2 = (void *)v1->f0x0_64;
+    *(uint64_u *)v2 = ((int64_t)(int32_t)v1->f0x18_32 * 60 + (int32_t)v1->f0x20_32 + ((int64_t)(int32_t)v1->f0x10_32 * 3600 + (int64_t)(int32_t)v1->f0x8_32 * 86400)) * 1000 + (int32_t)v1->f0x28_32;
+    return v2;
 }

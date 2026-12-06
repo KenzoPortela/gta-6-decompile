@@ -54,7 +54,7 @@ void sub_142969620(struct s_142969620_0 *a1, uint128_t a2)
 L_142969682:
     local_68 = *(uint128_t *)(v2 + 112);
     sub_144dc3790(&local_68, local_58);
-    ((void (*)(FD_ANYARGS))sub_14506f480)(local_58, 1,   &v8);
+    sub_14506f480(local_58, 1,   &v8);
     a1->f0x3c0_32 = 0;
     sub_141fb7a50(a1);
     a1->f0x72_8 = 0;
@@ -82,13 +82,10 @@ L_142969682:
     return;
 }
 
-uint128_t sub_1429697f0(struct s_1429697f0_0 *a1, uint8_t a2)
+void sub_1429697f0(struct s_1429697f0_0 *a1, uint8_t a2)
 {
-    uint128_t xmm0;
-
     if (a2 != 0) {
         a1->f0x90_64 = 0x3f8000003f800000;
-        xmm0 = u128(0x3f8000003f800000, 0x3f8000003f800000);
     }
-    return xmm0;
+    return;
 }

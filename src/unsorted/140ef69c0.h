@@ -22,9 +22,9 @@ struct class_146696f80;
 struct s_140ef69c0_2;
 
 void sub_140ef69c0(struct class_146721410 *a1, struct s_140ef69c0_1 *a2, struct s_140ef69c0_2 *a3, void *a4, uint64_t a5);
-uint128_t sub_140ef8080(void *a1, void *a2);
+void sub_140ef8080(void *a1, void *a2);
 int8_t sub_140ef8090(struct class_146721410 *a1);
-uint128_t sub_140ef80d0(void *a1, void *a2);
+void sub_140ef80d0(void *a1, void *a2);
 
 #ifdef __cplusplus
 }

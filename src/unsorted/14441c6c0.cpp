@@ -19,12 +19,12 @@ uint64_t class_1466090b0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
     } else {
-        v3 = ((uint64_t)(sub_140a31b90(v1)));
+        v3 = sub_140a31b90(v1);
         v4 = v3 == 0;
         if (v4) {
             v5 = __clobbered_rcx;
         } else {
-            v6 = sub_144333c10(v1, ((struct s_1400b3550_1 *)(sub_1406c11e0(((void *)(v3))))));
+            v6 = sub_144333c10(v1, sub_1406c11e0(v3));
             v7 = sub_1407f5c70((uint32_t)v6);
             v5 = (uint32_t)v6;
             v3 = (v7 & 0xffffffffffffff00) | ((uint8_t)v7 ^ 1);

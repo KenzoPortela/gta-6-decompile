@@ -87,7 +87,7 @@ L_1420483e9:
     v14 = (struct s_142048320_40 *)sub_144efb210(v13->f0x9c_32);
     if (v14 != NULL) {
         v15 = v14->f0x184_32;
-        v16 = sub_141a2a840(((struct class_14637d720 *)(v7->f0x10_64)));
+        v16 = sub_141a2a840(v7->f0x10_64);
         return v15 == (uint32_t)v16;
     }
     return 0;

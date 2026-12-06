@@ -29,7 +29,7 @@ void sub_142751550(struct s_142751550_0 *a1, struct s_142751550_1 *a2)
         return;
     }
     a1->f0x94_8 = a1->f0x94_8 | 0x80;
-    sub_1427514e0(a1, a2);
+    sub_1427514e0(a1, a2, 4114);
     v2 = a1->f0x30_8;
     if (v2 != 4 && v2 != 1) {
         return;

@@ -74,8 +74,8 @@ void sub_1429e5ff0(uint32_t a1)
 
 void sub_1429e6070(void)
 {
-    uint64_t v1, v2, v3, v10, v11;
-    void *v4, *v6, *v7, *v9, *v12;
+    uint64_t v1, v2, v3, v10, v11, v12;
+    void *v4, *v6, *v7, *v9, *v13;
     uint32_t v5;
     int64_t v8;
 
@@ -101,13 +101,14 @@ void sub_1429e6070(void)
                 if ((int64_t)v1 < v8) {
                     v9 = *(ptr_u *)&g_147bc4f40;
                     v10 = (uint32_t)v8;
-                    v11 = v2;
+                    v11 = (v10 << 2) + (v10 << 3);
+                    v12 = v2;
                     do {
-                        v12 = v9 + v11;
-                        *(uint32_u *)(v12 + 8) = *(uint32_u *)(v12 + 20);
-                        *(uint64_u *)v12 = *(uint64_u *)(v12 + 12);
-                        v11 = v11 + 12;
-                    } while ((v10 << 2) + (v10 << 3) != v11);
+                        v13 = v9 + v12;
+                        *(uint32_u *)(v13 + 8) = *(uint32_u *)(v13 + 20);
+                        *(uint64_u *)v13 = *(uint64_u *)(v13 + 12);
+                        v12 = v12 + 12;
+                    } while (v11 != v12);
                 }
                 *(uint16_u *)&g_147bc4f48 = v8;
             }
@@ -126,7 +127,7 @@ void *sub_1429e6150(uint32_t a1)
 
     v1 = (void *)sub_1408bc570(a1);
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 1)(v1, 0x9cec50b6)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x9cec50b6)   != 0) {
             return v1;
         }
     }

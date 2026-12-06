@@ -32,13 +32,13 @@ int8_t class_1464fd910::vf4(struct s_14004dc20_0 *a2)
     }
     v4 = 0;
     for (;;) {
-        if ((uint32_t)*(uint16_u *)(((char *)((void *)v2)) + (v4 << 2) + 850) << 16 == 0x4a0000) break;
+        if ((uint32_t)*(uint16_u *)((void *)v2 + (v4 << 2) + 850) << 16 == 0x4a0000) break;
         v4 = v4 + 1;
         if ((uint64_t)v3 == v4) {
             return 0;
         }
     }
-    v5 = (struct s_14370ea20_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v2->f0x650_64)), 74);
+    v5 = (struct s_14370ea20_34 *)sub_144f3ea40(v2->f0x650_64, 74);
     if (v5 != NULL) {
         return (v5->f0x19b_8 & 4) >> 2;
     }

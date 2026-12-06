@@ -13,9 +13,8 @@ void sub_145ebf400(void *a1)
         v2 = *(uint64_u *)&g_147bbcc80;
         for (;;) {
             *(uint16_u *)a1 = (uint16_t)(v2 >> 32);
-            v3 = *(uint64_u *)&g_147bbcc80;
+            v3 = atomic_cas64((uint64_t)&g_147bbcc80, v2, (uint32_t)(v2 + 1) | (((v2 & 0xffff000000000000) | v1) + 0x1000000000000));
             v4 = v2 == v3;
-            *(uint64_u *)&g_147bbcc80 = v4 ? (uint32_t)(v2 + 1) | (((v2 & 0xffff000000000000) | v1) + 0x1000000000000) : v3;
             if (v2 != v3) {
                 v2 = v4 ? v2 : v3;
             } else {

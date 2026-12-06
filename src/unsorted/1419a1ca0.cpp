@@ -16,7 +16,7 @@ void class_146719cd0::vf0()
     if ((this->f0x20_64 | this->f0x10_64) == 0) {
         v3 = this->f0x8_32;
     } else {
-        v3 = (uint32_t)((fn_t)this->f0x28_64)(((char *)((void *)this)) + 16);
+        v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)this->f0x28_64))((void *)this + 16);
     }
     this->f0x30_8 = (uint8_t)sub_1409d3e70(v3 + v2, v1);
     return;

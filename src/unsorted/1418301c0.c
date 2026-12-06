@@ -61,7 +61,7 @@ int32_t sub_1418301c0(void *a1, void *a2, uint64_t a3, uint64_t a4, uint8_t a5, 
     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
 }
 
-uint128_t sub_1418303e0(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6)
+void sub_1418303e0(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6)
 {
     uint128_t v1, v4, v5, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v20, v21, v22, v23, v24,
         v25, v26;
@@ -117,5 +117,5 @@ uint128_t sub_1418303e0(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uin
         v9 = sub_1453d28d0(&local_88, &local_48, &local_98);
     }
     *(uint32_u *)v2 = v9;
-    return v9;
+    return;
 }

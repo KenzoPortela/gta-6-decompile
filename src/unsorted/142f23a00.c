@@ -3,7 +3,7 @@
 #include "unsorted/142f23a00.h"
 #include "unsorted/14113d760.h"
 
-void sub_142f23a00(struct s_142f23a00_0 *a1)
+int16_t sub_142f23a00(struct s_142f23a00_0 *a1)
 {
     uint16_t v1;
 
@@ -12,5 +12,5 @@ void sub_142f23a00(struct s_142f23a00_0 *a1)
         a1->f0x15b0_16 = (((uint8_t)v1 & 1) == 0 ? (uint32_t)v1 : (uint32_t)v1 & 0xfffffffc) | 2;
         a1->f0x1440_8 = 1;
     }
-    return;
+    return v1;
 }

@@ -10,10 +10,10 @@
 #include "unsorted/14254ad50.h"
 #include "unsorted/1450e1520.h"
 
-void sub_14254ac20(struct s_14254ac20_0 *a1, uint8_t a2)
+uint64_t sub_14254ac20(struct s_14254ac20_0 *a1, uint8_t a2)
 {
     sub_14254ac60(a1->f0x9c_32, 0, a2);
-    sub_14254ac60(a1->f0x9c_32, 1, a2); return;
+    return sub_14254ac60(a1->f0x9c_32, 1, a2);
 }
 
 uint64_t sub_14254ac60(uint32_t a1, uint32_t a2, uint8_t a3)

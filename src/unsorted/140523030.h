@@ -68,7 +68,7 @@ _Static_assert(sizeof(struct class_146505580_vtbl) == 240, "");
     uint8_t f0x99_8;
 struct class_146505580 { union { struct class_146505580_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146505580 
 #ifdef __cplusplus
-int8_t vf1(); int8_t vf14(uint8_t a2); struct class_146505580 * vf0(uint32_t a2); void vf11(); void vf23(); void vf25(); void vf26();
+int8_t vf1(); int8_t vf14(uint8_t a2); struct class_146505580 * vf0(uint32_t a2); uint64_t vf23(); uint64_t vf26(); void vf11(); void vf25();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146505580) == 154, "");
@@ -98,7 +98,7 @@ struct s_140523910_32 {
         struct __attribute__((packed)) {
             uint8_t _pad_0x0[2240];
             uint32_t f0x8c0_32;
-            uint8_t _pad_0x8c4[4];
+            uint32_t f0x8c4_32;
             uint64_t f0x8c8_64;
             uint32_t f0x8d0_32;
             uint8_t _pad_0x8d4[16];
@@ -133,21 +133,33 @@ struct s_140523910_32 {
             uint32_t f0xd38_32;
             uint32_t f0xd3c_32;
             uint32_t f0xd40_32;
-            uint8_t _pad_0xd44[4];
+            uint32_t f0xd44_32;
             uint8_t f0xd48_8;
             uint8_t _pad_0xd49[2];
             uint8_t f0xd4b_8;
             uint8_t f0xd4c_8;
             uint8_t _pad_0xd4d[3];
             uint32_t f0xd50_32;
+            uint8_t _pad_0xd54[4];
+            uint64_t f0xd58_64;
+            uint64_t f0xd60_64;
+            uint32_t f0xd68_32;
+            uint8_t _pad_0xd6c[8];
+            uint32_t f0xd74_32;
         };
         struct __attribute__((packed)) {
-            uint8_t _pad1_0x0[3404];
+            uint8_t _pad1_0x0[3388];
+            uint64_t f0xd3c_64;
+            uint8_t _pad1_0xd44[4];
+            uint64_t f0xd48_64;
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad2_0x0[3404];
             uint32_t f0xd4c_32;
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140523910_32) == 3412, "");
+_Static_assert(sizeof(struct s_140523910_32) == 3448, "");
 struct s_140523910_33 {
     uint8_t _pad_0x0[148];
     uint32_t f0x94_32;

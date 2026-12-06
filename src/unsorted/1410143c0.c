@@ -121,7 +121,9 @@ L_b22:
         v15 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v13 >> 17) & 0x1f) << 3));
         if (v15 == NULL) goto continue_141014523;
         v16 = *(uint32_u *)(v15->f0x28_64 + (v14 << 2));
-        if (((v16 >> 17) & 0x3ff) != v13 >> 22 || (v17 = v15->f0x30_32, (v16 & v17) != v17)) goto continue_141014523;
+        if (((v16 >> 17) & 0x3ff) != v13 >> 22) goto continue_141014523;
+        v17 = v15->f0x30_32;
+        if ((v16 & v17) != v17) goto continue_141014523;
         v18 = (void *)v15->f0x0_64;
         if (v18 == NULL) goto continue_141014523;
         v4 = sub_144de6230(*(uint32_u *)(v18 + (uint32_t)v14 * v15->f0x8_32 + 156));

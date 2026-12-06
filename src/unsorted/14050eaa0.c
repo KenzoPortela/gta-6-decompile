@@ -30,7 +30,7 @@ uint64_t sub_14050eaa0(struct s_14050eaa0_0 *a1, struct s_14050eaa0_1 *a2, uint3
             *(v256_u *)((void *)a2 + 32) = *(v256_u *)&local_b0[32];
             *(v256_u *)a2 = v2;
             *(v256_u *)&a2->f0x38_32 = v3;
-            ((uint128_t (*)(FD_ANYARGS))sub_14050ecf0)(a1, v1, a2,   &v4);
+            ((void (*)(FD_ANYARGS))sub_14050ecf0)(a1, v1, a2,   &v4);
             return v4;
         }
         v5 = 1;
@@ -62,16 +62,15 @@ uint64_t sub_14050eaa0(struct s_14050eaa0_0 *a1, struct s_14050eaa0_1 *a2, uint3
     a2->f0x44_32 = *(uint32_u *)(sub_1452e3a90(a3) + 48);
     a2->f0x50_32 = *(uint32_u *)(sub_1452e3a90(a3) + 52);
     a2->f0x54_32 = *(uint32_u *)(sub_1452e3a90(a3) + 56);
-    return sub_14050ecf0(a1, sub_1452e3a90(a3), a2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14050ecf0)(a1, sub_1452e3a90(a3), a2);
 }
 
-uint128_t sub_14050ecf0(struct s_144f3e760_0 *a1, struct s_14050ecf0_1 *a2, struct s_14350c5f0_0 *a3)
+void sub_14050ecf0(struct s_144f3e760_0 *a1, struct s_14050ecf0_1 *a2, struct s_14350c5f0_0 *a3)
 {
     struct s_14350c520_1 *v1;
-    float v2, v3, v5, v6, v8;
-    void *v4, *v9;
-    uint128_t v7, v10;
-    uint64_t v11;
+    float v2, v3, v5, v6;
+    void *v4;
+    uint64_t v7;
 
     v1 = (struct s_14350c520_1 *)sub_14050e910();
     if (v1 != NULL) {
@@ -89,19 +88,16 @@ uint128_t sub_14050ecf0(struct s_144f3e760_0 *a1, struct s_14050ecf0_1 *a2, stru
     }
     v5 = a2->f0x48_f32;
     v6 = v5 + -1.0f;
-    v7 = (uint128_t)as_u32(v6) ^ u128(0x8000000080000000, 0x8000000080000000);
-    v8 = f32_max_x86(as_f32((uint32_t)v7), v6);
-    if (1e-6f >= v8) {
-        return insert128(v7, as_u32(v8), 0, 32);
+    if (1e-6f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v6) ^ u128(0x8000000080000000, 0x8000000080000000))), v6)) {
+        return;
     }
-    v9 = (void *)((void * (*)(FD_ANYARGS))sub_144f3e760)(a1, 0,   &v10);
-    if (v9 != NULL) {
-        if ((uint8_t)sub_1450e1330(v9, 243) != 0) {
-            v11 = ((void * (*)(FD_ANYARGS))sub_144f3e7f0)(a1, 0,   &v10);
-            if (v11 == (uint64_t)v9) {
-                return sub_14350c5f0(a3, v5);
+    v7 = sub_144f3e760(a1, 0);
+    if (v7 != 0) {
+        if ((uint8_t)sub_1450e1330(v7, 243) != 0) {
+            if (sub_144f3e7f0(a1, 0) == v7) {
+                sub_14350c5f0(a3, v5); return;
             }
         }
     }
-    return v10;
+    return;
 }

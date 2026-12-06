@@ -87,7 +87,7 @@ void *sub_1451cc790(void)
     return *(ptr_u *)&g_147c32790;
 }
 
-int8_t sub_1451cc7a0(uint64_t a1, uint8_t a2)
+int8_t sub_1451cc7a0(void *a1, uint8_t a2)
 {
     struct s_1451cc7a0_32 *v1;
 

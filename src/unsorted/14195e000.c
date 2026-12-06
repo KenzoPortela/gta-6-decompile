@@ -6,12 +6,12 @@
 #include "unsorted/144da28d0.h"
 #include "unsorted/144fab310.h"
 
-void sub_14195e000(uint64_t a1, struct s_14195e010_0 *a2)
+uint64_t sub_14195e000(uint64_t a1, struct s_14195e010_0 *a2)
 {
-    sub_14195e010(a2); return;
+    return sub_14195e010(a2);
 }
 
-void sub_14195e010(struct s_14195e010_0 *a1)
+uint64_t sub_14195e010(struct s_14195e010_0 *a1)
 {
     uint128_t v1, v3, v4, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22,
         v23, v24, v25, v26, v27, v28, v29;
@@ -96,5 +96,5 @@ void sub_14195e010(struct s_14195e010_0 *a1)
     *(uint128_t *)&local_268[192] = v_fmuladd32x4(v24, v28, v_fmul32x4(v29, v26));
     *(uint128_t *)&local_268[208] = v_fmuladd32x4(v_fneg32x4(v26), v24, v_fmul32x4(v29, v28));
     sub_140f2bfb0(local_268);
-    sub_144da28d0(0x4000); return;
+    return sub_144da28d0(0x4000);
 }

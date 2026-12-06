@@ -51,7 +51,7 @@ void class_1463d6d70::vf20()
             }
         }
         sub_144fe4920(v3, local_48);
-        v4 = v_fsub32x4(*(uint128_t *)local_48, *(uint128_u *)(((char *)((void *)v3)) + 2112));
+        v4 = v_fsub32x4(*(uint128_t *)local_48, *(uint128_u *)((void *)v3 + 2112));
     }
     v9 = v_shuffle64x2(v4, v4, 1, 2);
     sub_14067a900(this, v_select32x4(insert128(v9, (uint32_t)-(int32_t)(as_f32((uint32_t)v9) < 0.0f), 0, 32), u128(0xbf800000bf800000, 0xbf800000bf800000), ~insert128(v9, (uint32_t)-(int32_t)(as_f32((uint32_t)v9) == 0.0f), 0, 32) & 0x3f800000), v2->f0x14_32, v2->f0x1c_32);

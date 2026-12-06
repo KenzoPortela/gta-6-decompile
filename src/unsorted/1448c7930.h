@@ -22,13 +22,14 @@ struct class_1466906d0 * ctor(); struct class_1466906d0 * deleting_dtor(uint32_t
 _Static_assert(sizeof(struct class_1466906d0) == 72, "");
 
 struct class_14659e650;
+struct class_1466906d0;
 
 extern uint64_t g_149fea1c0;
 extern uint64_t g_149fea1d8;
 
 uint64_t class_146690700__vf1(void);
 struct class_14659e650 *class_146690700__vf2(void);
-void sub_1448c7990(void);
+struct class_1466906d0 *sub_1448c7990(void);
 uint64_t class_1466906d0__vf1(void);
 
 #ifdef __cplusplus

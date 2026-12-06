@@ -22,7 +22,7 @@ struct class_146696f80;
 struct s_14496db50_0;
 
 float sub_14496db10(struct class_146696f80 *a1, uint32_t a2, uint32_t a3);
-void sub_14496db50(struct s_14496db50_0 *a1);
+void *sub_14496db50(struct s_14496db50_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -12,9 +12,9 @@
 #include "unsorted/1454524e0.h"
 #include "unsorted/14553d6e0.h"
 
-void sub_142721ea0(uint64_t a1, void *a2)
+uint64_t sub_142721ea0(uint64_t a1, void *a2)
 {
-    sub_142721eb0(a2); return;
+    return sub_142721eb0(a2);
 }
 
 uint64_t sub_142721eb0(void *a1)
@@ -37,7 +37,7 @@ uint64_t sub_142721eb0(void *a1)
     sub_140643cd0();
     v1 = (void *)sub_1454524e0(a1);
     sub_14553d6e0(local_118, 256, v1);
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_118,   &v2);
+    sub_144fc2180(0, local_118,   &v2);
     v3 = *(uint32_u *)&g_147c21b60;
     v4 = (void *)(uint64_t)((uint32_t)v2 / v3);
     v5 = *(uint32_u *)(*(uint64_u *)&g_147c21b58 + ((uint64_t)((uint32_t)v2 % v3) << 2));

@@ -90,7 +90,7 @@ int32_t sub_1415161e0(struct s_1415161e0_0 *a1, struct s_1415161e0_1 *a2)
             }
         }
     }
-    if ((uint8_t)VCALL(a2, 22)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 22))(a2)   == 0) {
         return v1;
     }
     v8 = (struct s_1415161e0_33 *)sub_141221a60(a2);
@@ -189,7 +189,7 @@ int32_t sub_1415164b0(struct s_1415164b0_0 *a1, uint8_t a2, uint8_t a3)
                         return ((uint64_t)local_48 & 0xffffffffffffff00) | (uint8_t)!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7))) > v11 * v11);
                     }
                 } else if (v8 == NULL || (v8->f0x53_8 & 0x10) == 0) goto L_141516556;
-                if ((uint8_t)VCALL(v8, 16)(v8, &g_149e714b0)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 16))(v8, &g_149e714b0)   != 0) {
                     return 0;
                 }
                 VCALL(a1, 70)(a1, local_48);

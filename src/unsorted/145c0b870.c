@@ -26,7 +26,7 @@ void sub_145c0b880(void)
     sub_145c0b900(local_48);
     sub_145305f30();
     sub_145c0b920(&g_14618c600);
-    sub_145305f30();
+    sub_145305f30(0);
     sub_145c0b8e0(); return;
 }
 
@@ -37,22 +37,22 @@ void sub_145c0b8e0(void)
     return;
 }
 
-uint128_t sub_145c0b900(void *a1)
+void sub_145c0b900(void *a1)
 {
     v256_t v1;
 
     v1 = *(v256_u *)a1;
     *(v256_u *)&g_147a0b054 = *(v256_u *)(a1 + 20);
     *(v256_u *)&g_147a0b040 = v1;
-    return trunc128_256(v1);
+    return;
 }
 
-uint128_t sub_145c0b920(void *a1)
+void sub_145c0b920(void *a1)
 {
     v256_t v1;
 
     v1 = *(v256_u *)a1;
     *(v256_u *)&g_147a0b154 = *(v256_u *)(a1 + 20);
     *(v256_u *)&g_147a0b140 = v1;
-    return trunc128_256(v1);
+    return;
 }

@@ -12,11 +12,12 @@
 #include "unsorted/144ed86d0.h"
 #include "unsorted/1453f8770.h"
 
-void sub_143a057d0(struct s_143a057d0_0 *a1)
+uint64_t sub_143a057d0(struct s_143a057d0_0 *a1)
 {
-    struct s_143a057d0_32 *v1;
+    struct s_143a057d0_32 *v1, *v28;
     struct s_143a057d0_33 *v2;
-    uint128_t v3, v4, v5, v7, v8, v10, v11, v12, v13, v14, v16, v28;
+    uint128_t v3, v5, v7, v8, v10, v11, v12, v13, v14, v16, v29;
+    uint16_t v4;
     struct s_143a057d0_34 *v6, *v17, *v18;
     struct s_143a057d0_35 *v9;
     uint32_t v15, v19, v22, v23, v24, v25;
@@ -95,14 +96,18 @@ L_b6:
             }
         }
     }
-    if ((uint8_t)sub_144e3f970(*(uint64_u *)(a1->f0x0_64 + 368), a1->f0x18_16) == 0) {
-        __unknown("unlifted vcvtph2ps",   v4,   &v28);
-        if (!(as_f32((uint32_t)v28) >= 0.0f)) {
-            if ((*(uint8_t *)a1->f0x28_64 & 1) == 0) {
-                return;
+    v28 = (struct s_143a057d0_32 *)sub_144e3f970(*(uint64_u *)(a1->f0x0_64 + 368), a1->f0x18_16);
+    if ((uint8_t)(uint64_t)v28 == 0) {
+        __unknown("unlifted vcvtph2ps",   v4,   &v29);
+        if (as_f32((uint32_t)v29) >= 0.0f) {
+            v28 = (struct s_143a057d0_32 *)(uint64_t)v4;
+        } else {
+            v28 = (struct s_143a057d0_32 *)a1->f0x28_64;
+            if ((v28->f0x0_8 & 1) == 0) {
+                return (uint64_t)v28;
             }
         }
         v2->f0x2e6_8 = v2->f0x2e6_8 + 1;
     }
-    return;
+    return (uint64_t)v28;
 }

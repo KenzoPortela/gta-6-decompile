@@ -50,7 +50,7 @@ extern uint64_t g_146d0ed00;
 
 struct class_14659e650 *class_1466122f0__vf10(void);
 void *sub_144407d90(struct s_14004dc20_0 *a1, int32_t a2);
-void sub_144407de0(void);
+struct class_146612290 *sub_144407de0(void);
 void sub_144407e20(uint64_t a1, struct class_146612290 *a2);
 int8_t class_146612290__vf1(uint64_t a1, uint32_t a2);
 void *class_146612290__vf2(uint64_t a1, void *a2);

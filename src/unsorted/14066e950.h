@@ -3,6 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_14066eaf0_0 s_14066eaa0_16
 
 struct s_14066e950_1 {
     uint8_t _pad_0x0[336];
@@ -15,14 +16,14 @@ struct s_14066e950_1 {
     uint8_t f0x168_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14066e950_1) == 361, "");
-struct s_14066eaf0_0 {
+struct s_14066eaa0_16 {
     uint8_t _pad_0x0[384];
     uint8_t f0x180_8;
     uint8_t f0x181_8;
     uint8_t _pad_0x182[10];
     union { uint32_t f0x18c_32; float f0x18c_f32; };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14066eaf0_0) == 400, "");
+_Static_assert(sizeof(struct s_14066eaa0_16) == 400, "");
 #define s_14066e950_0 class_1464015b0
 #define s_14066eb40_0 class_1464015b0
 
@@ -30,7 +31,7 @@ struct class_1464015b0;
 #define s_14066e950_0 class_1464015b0
 struct class_1464015b0;
 struct s_14066e950_1;
-struct s_14066eaf0_0;
+struct s_14066eaa0_16;
 #define s_14066eb40_0 class_1464015b0
 struct class_1464015b0;
 

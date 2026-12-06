@@ -5,7 +5,7 @@
 
 void sub_140176bb0(uint64_t a1, uint32_t a2, struct s_140176bb0_2 *a3)
 {
-    if (__builtin_expect(!!(a1 != 0), 0)) {
+    if (a1 != 0) {
         a3->f0x0_64 = a1;
         a3->f0xc_32 = a2;
         a3->f0x10_32 = 2;

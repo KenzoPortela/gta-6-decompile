@@ -49,24 +49,25 @@ void sub_143dadc30(struct s_143dadc30_0 *a1, struct s_143dadc30_1 *a2)
     sub_143dadca0(v3); return;
 }
 
-void sub_143dadca0(struct s_143dadca0_0 *a1)
+uint64_t sub_143dadca0(struct s_143dadca0_0 *a1)
 {
     int32_t v1;
-    uint64_t v2;
-    struct s_141d4a290_0 *v3;
+    uint64_t v2, v3;
+    struct s_141d4a290_0 *v4;
 
     sub_140004b40(&g_1498c1080);
     v1 = a1->f0x300_32;
     if (v1 == 0) {
-        sub_144d9dab0(&g_1498c1080); return;
+        return sub_144d9dab0(&g_1498c1080);
     }
-    v2 = 0;
+    v2 = (int64_t)v1 << 3;
+    v3 = 0;
     do {
-        v3 = *(ptr_u *)((void *)a1 + v2 + 736);
-        if (v3 != NULL) {
-            sub_141d4a290(v3);
+        v4 = *(ptr_u *)((void *)a1 + v3 + 736);
+        if (v4 != NULL) {
+            sub_141d4a290(v4);
         }
-        v2 = v2 + 8;
-    } while ((uint64_t)((int64_t)v1 << 3) != v2);
-    sub_144d9dab0(&g_1498c1080); return;
+        v3 = v3 + 8;
+    } while (v2 != v3);
+    return sub_144d9dab0(&g_1498c1080);
 }

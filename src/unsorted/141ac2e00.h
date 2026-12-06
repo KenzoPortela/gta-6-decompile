@@ -4,7 +4,10 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_141ac2e00_32 s_1409d8bb0_32
+#define s_144f86de0_0 s_140004c80_0
 
+
+struct s_140004c80_0;
 
 extern const uint8_t g_146683cb8[];
 extern uint8_t g_149e26008[];
@@ -295,7 +298,7 @@ extern v128_t g_149e2fdb0;
 extern v128_t g_149e2fe20;
 extern uint64_t g_14aab7e70;
 
-void sub_141ac2e00(void);
+struct s_144f86de0_0 *sub_141ac2e00(void);
 
 #ifdef __cplusplus
 }

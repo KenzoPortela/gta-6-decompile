@@ -54,8 +54,10 @@ void sub_142d5c0f0(struct s_142d5c0f0_0 *a1, struct s_142d5c0f0_1 *a2)
     v2 = (struct s_142d5c0f0_33 *)sub_144dd7510(a1->f0x9c_32);
     if (v2 != NULL) {
         v3 = v2->f0xfa_8;
-        if (v3 <= 14 && ((uint32_t)0x718d >> ((uint32_t)v3 & 0x1f)) & 1 && v3 <= 11) {
-            VCALL(v2, 138)(v2, &local_258, 0);
+        if (v3 <= 14) {
+            if (((uint32_t)0x718d >> ((uint32_t)v3 & 0x1f)) & 1 && v3 <= 11) {
+                VCALL(v2, 138)(v2, &local_258, 0);
+            }
         }
     }
     v4 = *(float_u *)&g_14a94b62c;

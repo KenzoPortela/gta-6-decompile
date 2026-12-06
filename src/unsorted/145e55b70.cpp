@@ -5,30 +5,35 @@
 #include "unsorted/144dd3140.h"
 #include "unsorted/144f86e10.h"
 
-void class_14662e9f0::vf29()
+struct s_145e55b70_16 *class_14662e9f0::vf29()
 {
-    uint8_t v1, v2;
-    struct s_145e55b70_33 *v3;
-    uint64_t v4;
+    uint8_t v1, v3;
+    void *v2, *v5, *v6, *v7;
+    struct s_145e55b70_32 *v4;
+    struct s_145e55b70_16 *v8;
     uint32_t local_30;
     uint32_t local_2c;
     uint32_t local_28;
     uint32_t local_24;
 
     v1 = *(uint8_t *)&g_149e2f7e0;
+    v2 = (void *)this + 192;
     this->f0x1b8_8 = v1;
-    v2 = v1 + 1;
-    *(uint8_t *)&g_149e2f7e0 = v2 > 31 ? 0 : (uint32_t)v2;
-    v3 = ((struct s_145e55b70_33 *)(*(ptr_u *)(this->f0x48_64 + 16)));
-    sub_144dd3330(((void *)(v3->f0x74_32)), &local_24);
-    sub_144f86e10(((struct s_140004c80_0 *)(((char *)((void *)this)) + 192)), local_24);
-    sub_144dd3330(((void *)(v3->f0x6c_32)), &local_28);
-    sub_144f86e10(((struct s_140004c80_0 *)(((char *)((void *)this)) + 248)), local_28);
-    sub_144dd3330(((void *)(v3->f0x70_32)), &local_2c);
-    sub_144f86e10(((struct s_140004c80_0 *)(((char *)((void *)this)) + 304)), local_2c);
-    sub_144dd3330(((void *)(v3->f0x80_32)), &local_30);
-    sub_144f86e10(((struct s_140004c80_0 *)(((char *)((void *)this)) + 360)), local_30);
-    v4 = this->f0x48_64 + 30;
-    *(uint16_u *)v4 = *(uint16_u *)v4 | 0x200;
-    return;
+    v3 = v1 + 1;
+    *(uint8_t *)&g_149e2f7e0 = v3 > 31 ? 0 : (uint32_t)v3;
+    v4 = *(ptr_u *)(this->f0x48_64 + 16);
+    sub_144dd3330(v4->f0x74_32, &local_24);
+    sub_144f86e10(v2, local_24);
+    v5 = (void *)this + 248;
+    sub_144dd3330(v4->f0x6c_32, &local_28);
+    sub_144f86e10(v5, local_28);
+    v6 = (void *)this + 304;
+    sub_144dd3330(v4->f0x70_32, &local_2c);
+    sub_144f86e10(v6, local_2c);
+    v7 = (void *)this + 360;
+    sub_144dd3330(v4->f0x80_32, &local_30);
+    sub_144f86e10(v7, local_30);
+    v8 = (struct s_145e55b70_16 *)this->f0x48_64;
+    v8->f0x1e_16 = v8->f0x1e_16 | 0x200;
+    return v8;
 }

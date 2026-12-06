@@ -10,12 +10,13 @@
 #include "unsorted/140ea7550.h"
 #include "unsorted/14503d800.h"
 
-uint128_t sub_14515bfa0(struct s_14515bfa0_0 *a1)
+void sub_14515bfa0(struct s_14515bfa0_0 *a1)
 {
     uint64_t v1, v6, v9;
-    void *v2, *v3, *v5, *v7, *v10;
+    void *v2, *v3, *v5, *v7;
     uint32_t v4;
     struct s_140285010_1 *v8;
+    struct class_14663bde0 *v10;
 
     v1 = a1->f0x0_64;
     if (((uint8_t)v1 & 1) != 0) {
@@ -23,11 +24,10 @@ uint128_t sub_14515bfa0(struct s_14515bfa0_0 *a1)
         VCALL(v2, 2)(v2, a1->f0x8_64, 1);
     } else {
         v3 = (void *)a1->f0x8_64;
-        v4 = *(uint32_u *)v3;
-        *(uint32_u *)v3 = v4 - 1;
+        v4 = atomic_add32((uint64_t)v3, 0xffffffff);
         if (v4 != 1) {
             *(uint128_u *)a1 = 0;
-            return 0;
+            return;
         }
         if (v1 != 0) {
             v5 = v3 + 4;
@@ -52,8 +52,8 @@ uint128_t sub_14515bfa0(struct s_14515bfa0_0 *a1)
             } while (v6 != 0);
         }
         v10 = *(ptr_u *)&g_14abcc310;
-        VCALL(v10, 12)(v10, v3);
+        v10->vt->vf12__purecall(v10, v3);
     }
     *(uint128_u *)a1 = 0;
-    return 0;
+    return;
 }

@@ -19,7 +19,7 @@ int8_t sub_1400c08f0(struct s_1400c08f0_0 *a1, void *a2, void *a3, void *a4)
     v5 = (v1 + 1) % (v2 & 0xf);
     v6 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)((uint64_t)a2 + 0x1df2c0) + 136) + 16);
     v7 = *(uint32_u *)(*(uint64_u *)(v6 + ((v4 / 1365) << 4)) + (uint64_t)(v4 % 1365) * 12 + 4);
-    if (__builtin_expect(!!((a1->f0xd2_8 & 1) != 0), 0)) {
+    if ((a1->f0xd2_8 & 1) != 0) {
         v8 = v3 + v5;
         v9 = *(uint8_t *)(*(uint64_u *)(v6 + ((v8 / 1365) << 4)) + (uint64_t)(v8 % 1365) * 12 + 6);
         v10 = (v7 >> 16) & 0xff;

@@ -12,7 +12,7 @@
 #include "unsorted/1451db8e0.h"
 #include "unsorted/1452fec40.h"
 
-void class_1465c73d0::vf4(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3)
+uint64_t class_1465c73d0::vf4(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3)
 {
     uint128_t v1, v2, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40,
@@ -23,8 +23,8 @@ void class_1465c73d0::vf4(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3)
     struct s_1420c6040_33 *v46;
     struct s_1420c6040_34 *v47;
 
-    v1 = *(uint128_t *)(((char *)((void *)a3)) + 96);
-    v2 = *(uint128_t *)(((char *)((void *)a3)) + 80);
+    v1 = *(uint128_t *)((void *)a3 + 96);
+    v2 = *(uint128_t *)((void *)a3 + 80);
     v3 = a3->f0xfa_8;
     v4 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
     v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
@@ -65,7 +65,7 @@ void class_1465c73d0::vf4(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3)
     v40 = v_shuffle32x4(v39, v39, 1, 1, 3, 3);
     v41 = v40 ^ u128(0x8000000080000000, 0x8000000080000000);
     if ((uint8_t)((((uint64_t)a2 & 0xffffffffffffff00) | v3) - 7) >= 2) {
-        if ((uint8_t)sub_144e24560(((struct class_1463e5de0 *)(a3->f0x20_64)), v3) == 0) goto L_b2;
+        if ((uint8_t)sub_144e24560(a3->f0x20_64, v3) == 0) goto L_b2;
     }
     v42 = (struct s_1420c6040_32 *)sub_14000b830(a3);
     if (v42 != NULL) {
@@ -81,7 +81,7 @@ void class_1465c73d0::vf4(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3)
         if (v44 > 0.0f) {
             v46 = (struct s_1420c6040_33 *)sub_144f3e9a0(a2->f0x9c_32, 0, 0xffffffff);
             if (v46 != NULL) {
-                if ((uint8_t)sub_1452fec40(v46->f0xd0_32, ((struct class_1463c0040 *)(v46->f0x1e0_64)), 0) == 0) {
+                if ((uint8_t)sub_1452fec40(v46->f0xd0_32, v46->f0x1e0_64, 0) == 0) {
                     v47 = (struct s_1420c6040_34 *)v46->f0x3f0_64;
                     if (v47 == NULL) {
                         v48 = (uint128_t)as_u32(f32_min_x86(v44, as_f32((uint32_t)v40 & 0x7fffffff)));
@@ -98,7 +98,6 @@ void class_1465c73d0::vf4(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3)
         }
     }
 L_b2:
-    sub_1451db8e0(((struct class_1465c7450 *)(this)), 0x3f4bb8cc, v38, a2, 0);
-    sub_1451db8e0(((struct class_1465c7450 *)(this)), 0xcb2448c6, v41, a2, 0);
-    return;
+    sub_1451db8e0(this, 0x3f4bb8cc, v38, a2, 0);
+    return sub_1451db8e0(this, 0xcb2448c6, v41, a2, 0);
 }

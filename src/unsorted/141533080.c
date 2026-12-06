@@ -9,11 +9,11 @@
 int8_t sub_141533080(struct s_141533080_0 *a1)
 {
     struct s_141533080_32 *v1, *v3, *v4;
-    uint64_t v2, v7;
+    uint64_t v2, v7, v8;
     uint32_t v5;
     void *v6;
-    struct s_141533080_33 *v8;
-    uint8_t v9, v10;
+    struct s_141533080_33 *v9;
+    uint8_t v10, v11;
     uint8_t local_10[16];
 
     v1 = (struct s_141533080_32 *)a1->f0x0_64;
@@ -34,18 +34,19 @@ int8_t sub_141533080(struct s_141533080_0 *a1)
     v5 = v4->f0x3c_32;
     v6 = (void *)v4->f0x40_64;
     if (v5 != 0) {
-        v7 = 0;
+        v7 = ((uint64_t)v5 << 3) - 8;
+        v8 = 0;
         for (;;) {
-            v8 = *(ptr_u *)(v6 + v7);
-            v9 = v8->f0x10d_8;
-            v10 = v9;
-            if ((v9 & 1) != 0) {
-                return v10 & 1;
+            v9 = *(ptr_u *)(v6 + v8);
+            v10 = v9->f0x10d_8;
+            v11 = v10;
+            if ((v10 & 1) != 0) {
+                return v11 & 1;
             }
-            if (((uint64_t)v5 << 3) - 8 == v7) {
-                return v10 & 1;
+            if (v7 == v8) {
+                return v11 & 1;
             }
-            v7 = v7 + 8;
+            v8 = v8 + 8;
         }
     }
     return 0 & 1;

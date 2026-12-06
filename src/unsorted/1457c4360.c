@@ -9,8 +9,9 @@ uint64_t sub_1457c4360(void *a1)
 {
     uint64_t rax;
     uint8_t v1;
-    struct s_1457c4360_16 *v2;
-    v256_t v3, v4;
+    uint64_t v2;
+    struct s_1457c4360_16 *v3;
+    v256_t v4, v5;
 
     if ((*(uint8_t *)&g_14a9af18e | *(uint8_t *)&g_14a9af18c) != 0) {
         if ((*(uint8_t *)&g_14a9af22e | *(uint8_t *)&g_14a9af22c) != 0) {
@@ -44,108 +45,109 @@ uint64_t sub_1457c4360(void *a1)
                                                                                                                         if ((*(uint8_t *)&g_14a9b03ae | *(uint8_t *)&g_14a9b03ac) != 0) {
                                                                                                                             if ((*(uint8_t *)&g_14a9b044e | *(uint8_t *)&g_14a9b044c) != 0) {
                                                                                                                                 v1 = *(uint8_t *)&g_14a9b04ee | *(uint8_t *)&g_14a9b04ec;
+                                                                                                                                v2 = (rax & 0xffffffffffffff00) | v1;
                                                                                                                                 if (v1 != 0) {
-                                                                                                                                    return (rax & 0xffffffffffffff00) | v1;
+                                                                                                                                    return v2;
                                                                                                                                 }
-                                                                                                                                v2 = (struct s_1457c4360_16 *)&g_14a9b0450;
+                                                                                                                                v3 = (struct s_1457c4360_16 *)&g_14a9b0450;
                                                                                                                             } else {
-                                                                                                                                v2 = (struct s_1457c4360_16 *)&g_14a9b03b0;
+                                                                                                                                v3 = (struct s_1457c4360_16 *)&g_14a9b03b0;
                                                                                                                             }
                                                                                                                         } else {
-                                                                                                                            v2 = (struct s_1457c4360_16 *)&g_14a9b0310;
+                                                                                                                            v3 = (struct s_1457c4360_16 *)&g_14a9b0310;
                                                                                                                         }
                                                                                                                     } else {
-                                                                                                                        v2 = (struct s_1457c4360_16 *)&g_14a9b0270;
+                                                                                                                        v3 = (struct s_1457c4360_16 *)&g_14a9b0270;
                                                                                                                     }
                                                                                                                 } else {
-                                                                                                                    v2 = (struct s_1457c4360_16 *)&g_14a9b01d0;
+                                                                                                                    v3 = (struct s_1457c4360_16 *)&g_14a9b01d0;
                                                                                                                 }
                                                                                                             } else {
-                                                                                                                v2 = (struct s_1457c4360_16 *)&g_14a9b0130;
+                                                                                                                v3 = (struct s_1457c4360_16 *)&g_14a9b0130;
                                                                                                             }
                                                                                                         } else {
-                                                                                                            v2 = (struct s_1457c4360_16 *)&g_14a9b0090;
+                                                                                                            v3 = (struct s_1457c4360_16 *)&g_14a9b0090;
                                                                                                         }
                                                                                                     } else {
-                                                                                                        v2 = (struct s_1457c4360_16 *)&g_14a9afff0;
+                                                                                                        v3 = (struct s_1457c4360_16 *)&g_14a9afff0;
                                                                                                     }
                                                                                                 } else {
-                                                                                                    v2 = (struct s_1457c4360_16 *)&g_14a9aff50;
+                                                                                                    v3 = (struct s_1457c4360_16 *)&g_14a9aff50;
                                                                                                 }
                                                                                             } else {
-                                                                                                v2 = (struct s_1457c4360_16 *)&g_14a9afeb0;
+                                                                                                v3 = (struct s_1457c4360_16 *)&g_14a9afeb0;
                                                                                             }
                                                                                         } else {
-                                                                                            v2 = (struct s_1457c4360_16 *)&g_14a9afe10;
+                                                                                            v3 = (struct s_1457c4360_16 *)&g_14a9afe10;
                                                                                         }
                                                                                     } else {
-                                                                                        v2 = (struct s_1457c4360_16 *)&g_14a9afd70;
+                                                                                        v3 = (struct s_1457c4360_16 *)&g_14a9afd70;
                                                                                     }
                                                                                 } else {
-                                                                                    v2 = (struct s_1457c4360_16 *)&g_14a9afcd0;
+                                                                                    v3 = (struct s_1457c4360_16 *)&g_14a9afcd0;
                                                                                 }
                                                                             } else {
-                                                                                v2 = (struct s_1457c4360_16 *)&g_14a9afc30;
+                                                                                v3 = (struct s_1457c4360_16 *)&g_14a9afc30;
                                                                             }
                                                                         } else {
-                                                                            v2 = (struct s_1457c4360_16 *)&g_14a9afb90;
+                                                                            v3 = (struct s_1457c4360_16 *)&g_14a9afb90;
                                                                         }
                                                                     } else {
-                                                                        v2 = (struct s_1457c4360_16 *)&g_14a9afaf0;
+                                                                        v3 = (struct s_1457c4360_16 *)&g_14a9afaf0;
                                                                     }
                                                                 } else {
-                                                                    v2 = (struct s_1457c4360_16 *)&g_14a9afa50;
+                                                                    v3 = (struct s_1457c4360_16 *)&g_14a9afa50;
                                                                 }
                                                             } else {
-                                                                v2 = (struct s_1457c4360_16 *)&g_14a9af9b0;
+                                                                v3 = (struct s_1457c4360_16 *)&g_14a9af9b0;
                                                             }
                                                         } else {
-                                                            v2 = (struct s_1457c4360_16 *)&g_14a9af910;
+                                                            v3 = (struct s_1457c4360_16 *)&g_14a9af910;
                                                         }
                                                     } else {
-                                                        v2 = (struct s_1457c4360_16 *)&g_14a9af870;
+                                                        v3 = (struct s_1457c4360_16 *)&g_14a9af870;
                                                     }
                                                 } else {
-                                                    v2 = (struct s_1457c4360_16 *)&g_14a9af7d0;
+                                                    v3 = (struct s_1457c4360_16 *)&g_14a9af7d0;
                                                 }
                                             } else {
-                                                v2 = (struct s_1457c4360_16 *)&g_14a9af730;
+                                                v3 = (struct s_1457c4360_16 *)&g_14a9af730;
                                             }
                                         } else {
-                                            v2 = (struct s_1457c4360_16 *)&g_14a9af690;
+                                            v3 = (struct s_1457c4360_16 *)&g_14a9af690;
                                         }
                                     } else {
-                                        v2 = (struct s_1457c4360_16 *)&g_14a9af5f0;
+                                        v3 = (struct s_1457c4360_16 *)&g_14a9af5f0;
                                     }
                                 } else {
-                                    v2 = (struct s_1457c4360_16 *)&g_14a9af550;
+                                    v3 = (struct s_1457c4360_16 *)&g_14a9af550;
                                 }
                             } else {
-                                v2 = (struct s_1457c4360_16 *)&g_14a9af4b0;
+                                v3 = (struct s_1457c4360_16 *)&g_14a9af4b0;
                             }
                         } else {
-                            v2 = (struct s_1457c4360_16 *)&g_14a9af410;
+                            v3 = (struct s_1457c4360_16 *)&g_14a9af410;
                         }
                     } else {
-                        v2 = (struct s_1457c4360_16 *)&g_14a9af370;
+                        v3 = (struct s_1457c4360_16 *)&g_14a9af370;
                     }
                 } else {
-                    v2 = (struct s_1457c4360_16 *)&g_14a9af2d0;
+                    v3 = (struct s_1457c4360_16 *)&g_14a9af2d0;
                 }
             } else {
-                v2 = (struct s_1457c4360_16 *)&g_14a9af230;
+                v3 = (struct s_1457c4360_16 *)&g_14a9af230;
             }
         } else {
-            v2 = (struct s_1457c4360_16 *)&g_14a9af190;
+            v3 = (struct s_1457c4360_16 *)&g_14a9af190;
         }
     } else {
-        v2 = (struct s_1457c4360_16 *)&g_14a9af0f0;
+        v3 = (struct s_1457c4360_16 *)&g_14a9af0f0;
     }
-    v2->f0x98_64 = 0x100000000;
-    v3 = *(v256_u *)(a1 + 32);
-    v4 = *(v256_u *)(a1 + 64);
-    *(v256_u *)v2 = *(v256_u *)a1;
-    *(v256_u *)((void *)v2 + 32) = v3;
-    *(v256_u *)((void *)v2 + 64) = v4;
-    return (uint64_t)v2;
+    v3->f0x98_64 = 0x100000000;
+    v4 = *(v256_u *)(a1 + 32);
+    v5 = *(v256_u *)(a1 + 64);
+    *(v256_u *)v3 = *(v256_u *)a1;
+    *(v256_u *)((void *)v3 + 32) = v4;
+    *(v256_u *)((void *)v3 + 64) = v5;
+    return (uint64_t)v3;
 }

@@ -176,7 +176,7 @@ struct s_14002cd70_0;
 
 void sub_1450ee3e0(struct s_1450ee3e0_0 *a1, struct s_1450ee3e0_1 *a2);
 int32_t sub_1450ee8e0(struct s_1450ee8e0_0 *a1, uint64_t a2, uint32_t a3, uint32_t a4);
-void sub_1450ee930(struct s_1450ee930_0 *a1, uint16_t a2, uint16_t a3);
+uint64_t sub_1450ee930(struct s_1450ee930_0 *a1, uint16_t a2, uint16_t a3);
 uint64_t sub_1450ee9b0(struct s_1450ee9b0_0 *a1);
 void sub_1450eed00(void *a1, void *a2, uint64_t a3);
 void sub_1450eefd0(struct s_1450eefd0_0 *a1, struct s_1450eefd0_1 *a2);

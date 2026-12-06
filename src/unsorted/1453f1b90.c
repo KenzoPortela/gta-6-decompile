@@ -7,11 +7,11 @@
 
 void sub_1453f1b90(uint32_t a1, float a2)
 {
-    uint64_t v1, v3, v5;
+    uint64_t v1, v3, v5, v6;
     uint32_t v2;
-    float v4, v8, v9, v10, v11, v12;
-    void *v6, *v7;
-    bool v13;
+    float v4, v9, v10, v12, v13, v14;
+    void *v7, *v8;
+    bool v11, v15;
     uint32_t local_30;
     uint32_t local_2c;
 
@@ -24,34 +24,36 @@ void sub_1453f1b90(uint32_t a1, float a2)
     local_30 = 0;
     v3 = sub_145116c40(0x60a5c72b, &local_30);
     v4 = as_f32(local_30);
-    v5 = 0;
+    v5 = (uint64_t)v2 << 7;
+    v6 = 0;
     do {
-        v6 = (void *)(v1 + v5);
-        if (*(uint8_t *)(v6 + 124) != 1) goto continue_1453f1c0c;
-        v7 = v6 + 112;
-        v8 = *(float_u *)v7;
-        v9 = *(float_u *)(v6 + 116);
-        if (v8 == v9) goto continue_1453f1c0c;
+        v7 = (void *)(v1 + v6);
+        if (*(uint8_t *)(v7 + 124) != 1) goto continue_1453f1c0c;
+        v8 = v7 + 112;
+        v9 = *(float_u *)v8;
+        v10 = *(float_u *)(v7 + 116);
+        v11 = f32_unordered(v9, v10);
+        if (!f32_lessgreater(v9, v10) && !v11) goto continue_1453f1c0c;
         if ((uint8_t)v3 != 0) {
-            v10 = v4;
+            v12 = v4;
         } else {
-            v10 = 1.0f;
+            v12 = 1.0f;
         }
-        v11 = v10 * a2;
-        if (!(v9 > v8)) {
-            if (!(v8 > v9)) goto continue_1453f1c0c;
-            v12 = v8 - v11;
-            v13 = !(v9 > v12);
+        v13 = v12 * a2;
+        if (!(v10 > v9)) {
+            if (!(v9 > v10)) goto continue_1453f1c0c;
+            v14 = v9 - v13;
+            v15 = !(v10 > v14);
         } else {
-            v12 = v11 + v8;
-            v13 = !(v12 > v9);
+            v14 = v13 + v9;
+            v15 = !(v14 > v10);
         }
-        *(float_u *)v7 = v12;
-        if (!v13) {
-            *(float_u *)v7 = v9;
+        *(float_u *)v8 = v14;
+        if (!v15) {
+            *(float_u *)v8 = v10;
         }
     continue_1453f1c0c:
-        v5 = v5 + 128;
-    } while ((uint64_t)v2 << 7 != v5);
+        v6 = v6 + 128;
+    } while (v5 != v6);
     return;
 }

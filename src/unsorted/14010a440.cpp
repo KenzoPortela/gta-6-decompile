@@ -56,7 +56,7 @@ void *sub_14010a4f0(void *a1)
 
 void *sub_14010a510(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0xce735a60)   != 0 ? a1 : NULL;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0xce735a60)   != 0 ? a1 : NULL;
 }
 
 struct class_1463e2020 *class_1463e2020::ctor_2()

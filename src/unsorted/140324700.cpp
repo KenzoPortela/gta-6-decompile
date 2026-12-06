@@ -81,7 +81,7 @@ void sub_140324700(struct s_140324700_0 *a1, void *a2, void *a3)
         *(uint32_u *)&local_58[40] = 0xa5434114;
         *(uint64_u *)&local_58[28] = 0x4000013000;
         if (v20 != 0) {
-            sub_1455db994();
+            ((void (*)(FD_ANYARGS))sub_1455db994)(0);
         }
         *(uint16_u *)&local_58[24] = v21;
         sub_144fc5a80(((struct class_146307100 *)(local_58)), a2, ((struct class_14659e650 *)(VCALL(a1, 1)(a1, a2))));

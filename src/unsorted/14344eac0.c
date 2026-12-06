@@ -52,7 +52,12 @@ int32_t sub_14344eac0(struct class_146404bd0 *a1)
     if (v5 != 0x1ffff) {
         v6 = *(ptr_u *)&g_1499fcb70;
         v7 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)(v5 & 0x1ffff) << 2));
-        if ((v5 ^ v7) <= 0x1ffff && (v8 = v6->f0x30_32, (v7 & v8) == v8) && v6->f0x0_64 != 0) goto L_b11;
+        if ((v5 ^ v7) <= 0x1ffff) {
+            v8 = v6->f0x30_32;
+            if ((v7 & v8) == v8) {
+                if (v6->f0x0_64 != 0) goto L_b11;
+            }
+        }
     }
     sub_144f92f00(local_38, v1);
     if ((uint8_t)sub_144f93220(local_38) != 0) {

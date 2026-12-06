@@ -50,8 +50,7 @@ void sub_140b792b0(void)
         v8 = v5->f0x38_16;
         if (v8 < 8964) {
             v9 = ((uint64_t)v8 << 1) + (uint64_t)g_149e4a210;
-            v10 = *(uint16_u *)v9;
-            *(uint16_u *)v9 = v10 - 1;
+            v10 = atomic_add16(v9, 0xffff);
             if (v10 == 1) {
                 sub_1400b2470(v7, v8);
             }

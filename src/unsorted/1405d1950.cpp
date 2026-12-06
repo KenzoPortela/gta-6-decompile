@@ -47,7 +47,9 @@ uint64_t class_1465fd4b0::vf11(struct s_14004dc20_0 *a2, void *a3)
         v10 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v8 >> 17) & 0x1f) << 3))));
         if (v10 == NULL) goto continue_b11;
         v11 = *(uint32_u *)(v10->f0x28_64 + (v9 << 2));
-        if (((v11 >> 17) & 0x3ff) != v8 >> 22 || (v12 = v10->f0x30_32, (v11 & v12) != v12)) goto continue_b11;
+        if (((v11 >> 17) & 0x3ff) != v8 >> 22) goto continue_b11;
+        v12 = v10->f0x30_32;
+        if ((v11 & v12) != v12) goto continue_b11;
         v13 = v10->f0x0_64;
         if (v13 == 0) goto continue_b11;
         v14 = (uint32_t)v9 * v10->f0x8_32;

@@ -4,15 +4,15 @@
 #include "unsorted/14000ee10.h"
 #include "unsorted/14007a980.h"
 
-void class_1465f49e0::vf7()
+int32_t class_1465f49e0::vf7()
 {
     uint64_t rdx;
-    uint32_t v1, v4, v5, v8, v9, v10, v11, v12;
+    uint32_t v1, v4, v5, v8, v9, v10, v11, v12, v13;
     uint8_t v2, v3, v6, v7;
 
     v1 = this->f0x7c_32;
     if ((v1 >> 18) & 1) {
-        return;
+        return v1;
     }
     v2 = this->f0x38_8;
     v3 = this->f0x80_8;
@@ -43,6 +43,9 @@ void class_1465f49e0::vf7()
     v12 = this->f0x20_32;
     if (v12 != -1 && *(uint32_u *)(*(uint64_u *)&g_14a924088 + 5448) >= v12) {
         this->f0x7c_32 = v10 | 0x10000;
+        v13 = v12;
+    } else {
+        v13 = v12;
     }
-    return;
+    return v13;
 }

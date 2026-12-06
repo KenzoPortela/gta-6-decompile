@@ -30,7 +30,7 @@ void sub_144f62010(struct s_144f62010_0 *a1)
     return;
 }
 
-uint128_t sub_144f62110(struct s_144f62110_0 *a1)
+void sub_144f62110(struct s_144f62110_0 *a1)
 {
     a1->f0x0_32 = 0;
     a1->f0x8_64 = 0;
@@ -38,5 +38,5 @@ uint128_t sub_144f62110(struct s_144f62110_0 *a1)
     *(uint128_t *)((void *)a1 + 32) = 0;
     a1->f0x30_32 = 0;
     sub_144f62180((void *)a1 + 52);
-    return sub_144f62160((void *)a1 + 80);
+    sub_144f62160((void *)a1 + 80); return;
 }

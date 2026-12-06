@@ -12,15 +12,15 @@
 #include "unsorted/14520b510.h"
 #include "unsorted/14520f7a0.h"
 
-void sub_14431a710(struct s_14431a710_0 *a1)
+int8_t sub_14431a710(struct s_14431a710_0 *a1)
 {
-    sub_14431a730(sub_144db7a60(a1->f0x10_64)); return;
+    return sub_14431a730(sub_144db7a60(a1->f0x10_64));
 }
 
 int8_t sub_14431a730(struct s_14431a730_0 *a1)
 {
     struct s_14431a730_32 *v1;
-    uint128_t v2, v3, v4, v7, v8, v9, v12, v15;
+    uint128_t v2, v3, v4, v7, v8, v9, v12, v15, v17;
     float v5, v10, v13, v14, v16;
     uint64_t v6, v11;
     uint8_t local_b8[36];
@@ -59,8 +59,9 @@ int8_t sub_14431a730(struct s_14431a730_0 *a1)
     v14 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v13), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v15 = fmodf(v14 + v13, 6.2831855f);
     v16 = as_f32((uint32_t)v15) - v14;
+    v17 = insert128(v15, as_u32(v16), 0, 32);
     if (!(-3.1415927f >= v16)) {
-        if (0.01f >= as_f32((uint32_t)(insert128(v15, as_u32(v16), 0, 32) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)))) {
+        if (0.01f >= as_f32((uint32_t)(v17 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)))) {
             return 0;
         }
     }

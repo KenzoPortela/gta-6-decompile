@@ -12,7 +12,7 @@ extern "C" {
 #define s_140bed4a0_1 s_1400df830_33
 #define s_140bed550_32 s_1402cd640_33
 #define s_140bed550_33 s_1401ee7c0_32
-#define s_140bed550_34 s_140003ab0_36
+#define s_140bed550_34 s_140001140_32
 #define s_140bed550_35 s_140049ac0_32
 #define s_140bed550_36 s_14004a9e0_33
 #define s_140bed550_37 s_14006e770_32
@@ -52,7 +52,7 @@ struct s_1400016d0_33;
 void sub_140bed320(struct s_140bed320_0 *a1);
 int8_t sub_140bed440(uint32_t a1, struct s_140bed440_1 *a2);
 void sub_140bed4a0(struct s_140bed4a0_0 *a1, struct s_140bed4a0_1 *a2);
-int8_t sub_140bed540(void *a1);
+void sub_140bed540(void *a1);
 uint64_t sub_140bed550(struct s_1450718c0_0 *a1, struct s_140bed550_1 *a2, struct s_140bed550_2 *a3);
 
 #ifdef __cplusplus

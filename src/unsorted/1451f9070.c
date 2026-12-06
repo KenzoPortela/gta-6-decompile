@@ -27,7 +27,7 @@ float sub_1451f9070(struct s_1451f9070_0 *a1)
         } else {
             v2 = *(float_u *)(g_1461778b8 + ((uint64_t)(a1->f0x88_16 < 21) << 2));
         }
-        ((void (*)(FD_ANYARGS))sub_1451f90d0)(a1,   &v3);
+        sub_1451f90d0(a1,   &v3);
         v1 = as_u32(as_f32((uint32_t)v3) + v2);
     }
     return as_f32(v1);

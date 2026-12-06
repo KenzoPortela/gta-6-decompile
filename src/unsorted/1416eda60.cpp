@@ -17,6 +17,6 @@ struct class_1465e36a0 *class_1465e36a0::deleting_dtor(uint32_t a2)
 
 void class_1465e36a0::dtor()
 {
-    this->vt = ((struct class_1465e36a0_vtbl *)((void *)&g_1465e36a0));
+    this->vt = (void *)&g_1465e36a0;
     ((struct class_1465e1ef0 *)((struct class_1465e1ef0 *)this))->ctor_2(); return;
 }

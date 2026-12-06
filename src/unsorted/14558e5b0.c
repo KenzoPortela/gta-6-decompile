@@ -22,10 +22,10 @@
 void sub_14558e5b0(struct s_14558e5b0_0 *a1)
 {
     uint64_t rdi;
-    float v1, v11, v23, v25, v26, v27, v30, v31, v32, v33;
+    float v1, v11, v23, v25, v26, v27, v30, v32, v33, v34;
     struct s_144e40a00_0 *v2;
     uint128_t v3, v4, v5, v6, v7, v8, v9, v10, v12, v24;
-    uint8_t v13, v15, v22, v29;
+    uint8_t v13, v15, v22, v29, v31;
     int64_t v14;
     struct s_14558e5b0_33 *v16;
     uint64_t v17;
@@ -65,9 +65,9 @@ void sub_14558e5b0(struct s_14558e5b0_0 *a1)
     v9 = v_fmuladd32x4(v_fadd32x4(v_shuffle32x4(v8, 0, 0, 2, 4, 6), v_shuffle32x4(v8, 0, 1, 3, 5, 7)), 0x42d055553f80147e, 0xbd2aaaaaba23f146);
     v10 = v_fcmp_uge32x4(v9, 0) & v_fmin_x86_32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v9);
     v11 = f32_max_x86(as_f32((uint32_t)v5), f32_max_x86(as_f32((uint32_t)v10), as_f32((uint32_t)v_shuffle32x4(v10, v10, 1, 1, 7, 7))));
+    v12 = insert128(v5, as_u32(v11), 0, 32);
     a1->f0x110_f32 = v11;
     if ((int32_t)a1->f0x94_32 < 1) {
-        v12 = insert128(v5, as_u32(v11), 0, 32);
         v13 = 0;
     } else {
         v14 = 0;
@@ -118,19 +118,20 @@ void sub_14558e5b0(struct s_14558e5b0_0 *a1)
         v29 = 0;
     }
     v30 = as_f32((uint32_t)v12) - as_f32((uint32_t)v5);
-    v31 = f32_fma(as_f32((uint32_t)v12), -2.0f, 4.0f);
+    v31 = (uint32_t)v_fcmp_olt32x4(0, v12) | (uint32_t)v_fcmp_olt32x4(0, insert128(v12, as_u32(v30), 0, 32));
+    v32 = f32_fma(as_f32((uint32_t)v12), -2.0f, 4.0f);
     if ((v13 & 1) != 0) {
-        v32 = v31;
+        v33 = v32;
     } else {
-        v32 = 0.0f;
+        v33 = 0.0f;
     }
-    if (((uint8_t)((uint32_t)v_fcmp_olt32x4(0, v12) | (uint32_t)v_fcmp_olt32x4(0, insert128(v12, as_u32(v30), 0, 32))) & 1) != 0) {
-        v32 = v31;
+    if ((v31 & 1) != 0) {
+        v33 = v32;
     }
     if (v29 == 0) {
-        v31 = v32;
+        v32 = v33;
     }
-    v33 = f32_max_x86(v30, v31 * *(float_u *)&g_14abbef4c) + as_f32((uint32_t)v5);
-    a1->f0x110_32 = ~insert128(v12, (uint32_t)-(int32_t)(v33 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v33)), 0, 32);
+    v34 = f32_max_x86(v30, v32 * *(float_u *)&g_14abbef4c) + as_f32((uint32_t)v5);
+    a1->f0x110_32 = ~insert128(v12, (uint32_t)-(int32_t)(v34 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v34)), 0, 32);
     return;
 }

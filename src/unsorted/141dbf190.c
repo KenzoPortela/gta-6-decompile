@@ -9,8 +9,8 @@
 void sub_141dbf190(struct s_141dbf190_0 *a1, struct s_1450bc1b0_1 *a2)
 {
     int32_t v1;
-    uint64_t v2, v3;
-    uint8_t v4;
+    uint64_t v2, v3, v4;
+    uint8_t v5;
 
     if (a1->f0x6138_64 == (uint64_t)a2) {
         return;
@@ -20,14 +20,15 @@ void sub_141dbf190(struct s_141dbf190_0 *a1, struct s_1450bc1b0_1 *a2)
     if (v1 < 1) {
         sub_141d131a0(a1, *(uint32_u *)&g_149e44650); return;
     }
-    v2 = 0;
+    v2 = (int64_t)v1 * 464;
+    v3 = 0;
     do {
-        v3 = (uint64_t)a1 + v2 + 520;
-        v4 = *(uint8_t *)v3;
-        if ((v4 & 0x10) == 0) {
-            *(uint8_t *)v3 = v4 | 0x10;
+        v4 = (uint64_t)a1 + v3 + 520;
+        v5 = *(uint8_t *)v4;
+        if ((v5 & 0x10) == 0) {
+            *(uint8_t *)v4 = v5 | 0x10;
         }
-        v2 = v2 + 464;
-    } while ((uint64_t)((int64_t)v1 * 464) != v2);
+        v3 = v3 + 464;
+    } while (v2 != v3);
     sub_141d131a0(a1, *(uint32_u *)&g_149e44650); return;
 }

@@ -3,7 +3,7 @@
 #include "unsorted/14593f6b0.h"
 #include "unsorted/14010e720.h"
 
-void class_14667b160::vf35(uint64_t a2, void *a3, void *a4)
+uint64_t class_14667b160::vf35(uint64_t a2, void *a3, void *a4)
 {
     uint128_t v1, v2, v3, v4;
     uint128_t local_28;
@@ -15,6 +15,5 @@ void class_14667b160::vf35(uint64_t a2, void *a3, void *a4)
     v4 = v_fsub32x4(v2, v3);
     local_18 = v_fadd32x4(v3, v2);
     local_28 = v4;
-    this->vt->vf36(this, v4, v2, &local_28, &local_18);
-    return;
+    return this->vt->vf36(this, v4, v2, &local_28, &local_18);
 }

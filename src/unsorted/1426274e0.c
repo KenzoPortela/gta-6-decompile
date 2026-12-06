@@ -433,10 +433,10 @@ int32_t sub_142627dd0(void)
     return 2;
 }
 
-void sub_142627e70(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
+void sub_142627e70(uint64_t a1, uint64_t a2, uint8_t a3, uint64_t a4)
 {
     *(ptr_u *)&g_1476b8eb8 = (void *)&g_1478cdd58;
-    sub_1428c0f90(&g_1478cdd58, 0x4cccc, __noarg, a4);
+    sub_1428c0f90(&g_1478cdd58, 0x4cccc, a3, a4);
     *(uint8_t *)&g_1476b8eca = 1;
     *(ptr_u *)&g_1476b8ec0 = (void *)&g_1478cdd88;
     sub_1428c0f90(&g_1478cdd88, 0x33334, __noarg, __noarg); return;

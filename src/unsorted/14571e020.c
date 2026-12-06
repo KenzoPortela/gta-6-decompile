@@ -9,7 +9,7 @@
 #include "unsorted/1445b0a20.h"
 #include "unsorted/1451889f0.h"
 
-void sub_14571e020(struct s_14571e020_0 *a1, uint64_t a2, uint64_t a3)
+void sub_14571e020(struct s_14571e020_0 *a1, uint64_t a2)
 {
     uint64_t v1;
     void *v2;

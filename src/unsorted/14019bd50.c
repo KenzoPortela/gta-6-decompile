@@ -24,6 +24,7 @@ void sub_14019bd50(void *a1, struct s_14019bd50_1 *a2, struct s_1451f5590_1 *a3)
     int32_t v7, v10;
     uint64_t v8, v9;
     int64_t v11;
+    void *v12;
     uint64_t local_6f0;
     uint8_t local_6e8[16];
     uint8_t local_6d8[1688];
@@ -62,8 +63,9 @@ void sub_14019bd50(void *a1, struct s_14019bd50_1 *a2, struct s_1451f5590_1 *a3)
         v11 = 1;
         for (;;) {
             if (v8 != 0) {
+                v12 = (void *)(v8 + v9);
                 sub_144e3ba40(v2->f0x650_64, &local_6f0);
-                if ((uint8_t)sub_141414990(v8 + v9, a2, local_6f0) != 0) {
+                if ((uint8_t)sub_141414990(v12, a2, local_6f0) != 0) {
                     sub_14505a930(a1, 14, 1);
                     sub_1451f5410(local_6d8);
                     return;

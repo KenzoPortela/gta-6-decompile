@@ -27,7 +27,7 @@ extern v128_t g_14ab75e90;
 extern uint32_t g_14ab75f10;
 
 void sub_140b43a90(void);
-int8_t sub_140b43ab0(void);
+void sub_140b43ab0(void);
 void sub_140b43b30(void);
 void sub_140b44070(uint32_t a1, void *a2, void *a3);
 

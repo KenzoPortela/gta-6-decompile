@@ -6,20 +6,19 @@
 #include "unsorted/1415f0d80.h"
 #include "unsorted/145a88b10.h"
 
-int8_t sub_145b04230(struct s_145b04230_0 *a1)
+void sub_145b04230(struct s_145b04230_0 *a1)
 {
-    uint8_t v1, v2, v3;
+    uint8_t v1, v2;
 
     sub_145b04280(a1);
-    v1 = *(uint8_t *)(*(uint64_u *)&g_1476503d8 + 19);
-    v2 = *(uint8_t *)(*(uint64_u *)&g_147650408 + 19);
-    v3 = *(uint8_t *)(*(uint64_u *)&g_149188c40 + 19);
-    a1->f0x17_8 = v1;
-    a1->f0x18_8 = v2;
-    a1->f0x19_8 = v3;
+    v1 = *(uint8_t *)(*(uint64_u *)&g_147650408 + 19);
+    v2 = *(uint8_t *)(*(uint64_u *)&g_149188c40 + 19);
+    a1->f0x17_8 = *(uint8_t *)(*(uint64_u *)&g_1476503d8 + 19);
+    a1->f0x18_8 = v1;
+    a1->f0x19_8 = v2;
     a1->f0x1a_32 = 0;
     a1->f0x1e_16 = 5120;
-    return v1;
+    return;
 }
 
 void sub_145b04280(struct s_145b04280_0 *a1)

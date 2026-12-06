@@ -19,7 +19,7 @@ void *sub_1420b6be0(void *a1)
     for (;;) {
         v3 = (void *)g_149a3d120 + v2;
         if (*(uint8_t *)v3 != 0) {
-            if ((uint32_t)((fn_t)v1)(v3, local_128)   == 0) break;
+            if (((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(v3, local_128)   == 0) break;
         }
         if (v2 == 0x27b8) {
             v3 = NULL;

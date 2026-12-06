@@ -11,7 +11,7 @@ int8_t sub_140fe3170(uint32_t a1, void *a2, uint32_t a3)
     uint8_t v2;
     uint16_t v3;
     void *v4;
-    uint64_t v5, v6;
+    uint64_t v5, v6, v7;
 
     if ((uint8_t)sub_1415a6af0(a1, a2, a3) == 0) {
         v1 = (struct s_140fe3170_32 *)sub_140c5f790(a3);
@@ -24,17 +24,18 @@ int8_t sub_140fe3170(uint32_t a1, void *a2, uint32_t a3)
             return v2;
         }
         v4 = (void *)v1->f0x40_64;
-        v5 = 0;
+        v5 = ((uint64_t)v3 << 2) - 4;
+        v6 = 0;
         for (;;) {
-            v6 = sub_1415a6af0(a1, a2, *(uint32_u *)(v4 + v5));
-            if ((uint8_t)v6 != 0) break;
-            if (((uint64_t)v3 << 2) - 4 != v5) {
-                v5 = v5 + 4;
+            v7 = sub_1415a6af0(a1, a2, *(uint32_u *)(v4 + v6));
+            if ((uint8_t)v7 != 0) break;
+            if (v5 != v6) {
+                v6 = v6 + 4;
             } else {
                 break;
             }
         }
-        v2 = (uint8_t)v6 ^ 1;
+        v2 = (uint8_t)v7 ^ 1;
     } else {
         v2 = 0;
     }

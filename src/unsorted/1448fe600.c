@@ -87,7 +87,7 @@ uint64_t sub_1448fe6c0(void *a1, struct s_1448fe6c0_1 *a2)
     if (v1 == NULL) {
         return   (uint64_t)a1;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_1448fe700)(v1, *(uint32_u *)a1);
+    return sub_1448fe700(v1, *(uint32_u *)a1);
 }
 
 void sub_1448fe6e0(struct s_1448fe6e0_0 *a1, struct s_1448fe6e0_1 *a2, uint32_t a3)
@@ -109,21 +109,20 @@ void sub_1448fe700(struct s_1448fe700_0 *a1, float a2)
 
 void sub_1448fe710(struct s_1448fe710_0 *a1, struct s_1448fe710_1 *a2)
 {
-    struct s_1448fe710_1 *v1;
-    uint32_t v2;
+    uint32_t v1, v3;
+    struct s_1448fe710_1 *v2;
 
     if (a1->f0x20_64 == 0) {
         return;
     }
     if (a2 != NULL) {
-        a2->f0x10_32 = a2->f0x10_32 + 1;
+        v1 = atomic_add32((uint64_t)&a2->f0x10_32, 1);
     }
-    v1 = (struct s_1448fe710_1 *)a1->f0x130_64;
-    if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
-        if (v2 == 1) {
-            VCALL(v1, 0)(v1, 1);
+    v2 = (struct s_1448fe710_1 *)a1->f0x130_64;
+    if (v2 != NULL) {
+        v3 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
+        if (v3 == 1) {
+            VCALL(v2, 0)(v2, 1);
         }
     }
     if (a1->f0x130_64 != (uint64_t)a2) {
@@ -133,7 +132,7 @@ void sub_1448fe710(struct s_1448fe710_0 *a1, struct s_1448fe710_1 *a2)
     return;
 }
 
-void sub_1448fe780(struct s_1448fe780_0 *a1)
+uint64_t sub_1448fe780(struct s_1448fe780_0 *a1)
 {
     struct s_1448fe780_32 *v1;
     uint64_t v2, v3, v4, v7, v8, v23, v32, v41, v67;
@@ -160,10 +159,10 @@ void sub_1448fe780(struct s_1448fe780_0 *a1)
     __chkstk();
     v1 = (struct s_1448fe780_32 *)a1->f0x130_64;
     if (v1->f0x20_16 == 0) {
-        return;
+        return (uint64_t)v1;
     }
     if (a1->f0xa8_64 == 0) {
-        return;
+        return (uint64_t)v1;
     }
     *(ptr_u *)&local_3ca8[24] = (void *)a1 + 136;
     *(ptr_u *)&local_3ca8[16] = (void *)a1 + 256;
@@ -238,12 +237,12 @@ void sub_1448fe780(struct s_1448fe780_0 *a1)
                         VCALL(v33, 9)(v33, local_3ce8, (uint32_t)v32);
                         v34 = *(ptr_u *)&local_3ce8[8];
                         if (v34 != NULL) {
-                            if ((uint32_t)VCALL(v34, 51)(v34, *(uint8_t *)&local_3ce8[16])   == 1) {
+                            if (((uint32_t (*)(FD_ANYARGS))VCALL(v34, 51))(v34, *(uint8_t *)&local_3ce8[16])   == 1) {
                                 v8 = local_3d18;
                                 goto L_b15;
                             }
                             v35 = *(ptr_u *)&local_3ce8[8];
-                            if ((uint32_t)VCALL(v35, 51)(v35, *(uint8_t *)&local_3ce8[16])   == 0) {
+                            if (((uint32_t (*)(FD_ANYARGS))VCALL(v35, 51))(v35, *(uint8_t *)&local_3ce8[16])   == 0) {
                                 v8 = local_3d18;
                                 goto L_b15;
                             }
@@ -332,5 +331,5 @@ void sub_1448fe780(struct s_1448fe780_0 *a1)
         v3 = v3 + 1;
         v2 = v2 + 80;
     } while (v3 < v1->f0x20_16);
-    return;
+    return (uint64_t)v1;
 }

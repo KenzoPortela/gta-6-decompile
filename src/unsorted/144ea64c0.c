@@ -26,7 +26,7 @@ void sub_144ea64c0(void)
         v2 = *(uint8_t *)v1;
     }
     if (*(uint8_t *)(g_148767740 + v2) == 1) {
-        sub_144ea6610(); return;
+        sub_144ea6610(64); return;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

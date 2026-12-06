@@ -78,7 +78,7 @@
 #include "unsorted/145d5ac10.h"
 #include "unsorted/145d5ac70.h"
 
-void sub_14599e460(void)
+uint64_t sub_14599e460(void)
 {
     uint128_t xmm6;
     uint64_t v1, v2, v3, v4, v5, v6;
@@ -311,7 +311,7 @@ void sub_14599e460(void)
     *(ptr_u *)&g_14abce390 = (void *)&g_148766138;
     *(uint64_u *)&g_148766120 = v4;
     *(ptr_u *)&g_148766140 = (void *)&g_148766128;
-    sub_14599f290(((struct s_140007b80_0 *)(&g_149a631c0)));
+    sub_14599f290(&g_149a631c0);
     sub_14599f790();
     sub_14599f350();
     sub_14599f3c0();
@@ -370,10 +370,10 @@ void sub_14599e460(void)
     *(uint64_u *)&g_148766360 = 0xffffffff00000000;
     *(uint32_u *)&g_148766370 = 0;
     *(uint32_u *)&g_14876637c = 1000;
-    memcpy(local_2a8, ((void *)(&g_1464197b8)), 656);
+    memcpy(local_2a8, &g_1464197b8, 656);
     *(ptr_u *)local_2b8 = local_2a8;
     *(ptr_u *)&local_2b8[8] = &local_18;
-    sub_141c9c7b0(((struct s_141c9c7b0_0 *)(local_2b8)));
+    sub_141c9c7b0(local_2b8);
     atexit(sub_143503610);
     *(uint64_u *)&g_148766880 = 0;
     *(v256_u *)&g_148766860 = v256(0, 0, 0, 0);
@@ -389,5 +389,5 @@ void sub_14599e460(void)
     *(ptr_u *)&g_14abce390 = (void *)&g_148766900;
     *(uint64_u *)&g_1487668e8 = v6;
     *(ptr_u *)&g_148766908 = (void *)&g_1487668f0;
-    return;
+    return (uint64_t)&g_1487668e0;
 }

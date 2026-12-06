@@ -6,7 +6,6 @@ extern "C" {
 #define s_1416eeba0_32 s_1400016d0_33
 #define s_1416eece0_33 s_1400016d0_33
 #define s_1416eedc0_33 s_1400016d0_33
-#define s_1416eece0_0 s_1401774e0_36
 #define s_1416eeba0_0 s_14067ec80_0
 #define s_1416eec80_0 s_14067ec80_0
 #define s_1416eedc0_0 s_14067ec80_0
@@ -31,6 +30,7 @@ struct s_1416eedc0_32 {
     uint64_t f0x20_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1416eedc0_32) == 40, "");
+#define s_1416eece0_0 class_1463ca1c0
 
 struct class_1463c5db0;
 struct s_140a310b0_32;

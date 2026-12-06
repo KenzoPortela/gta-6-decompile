@@ -3,7 +3,7 @@
 #include "unsorted/143c24dc0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140007b80.h"
-#include "unsorted/14006bd80.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/14061bec0.h"
 #include "unsorted/1407c0ca0.h"
 #include "unsorted/140c51680.h"
@@ -31,11 +31,11 @@ void sub_143c24dc0(struct s_143c24dc0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
 void sub_143c24e20(uint32_t a1, int32_t a2, int32_t a3, int32_t a4)
 {
     struct s_143c24e20_32 *v1;
-    uint32_t v2;
+    uint32_t v2, v8;
     void *v3;
     int32_t v4, v5, v6;
-    uint64_t v7;
-    struct s_143c24e20_33 *v8;
+    uint64_t v7, v9;
+    struct s_143c24e20_33 *v10;
 
     v1 = (struct s_143c24e20_32 *)sub_145162130(a1);
     if (v1 != NULL) {
@@ -45,12 +45,14 @@ void sub_143c24e20(uint32_t a1, int32_t a2, int32_t a3, int32_t a4)
             v4 = a4 > 254 ? 255 : a4;
             v5 = a3 > 254 ? 255 : a3;
             v6 = a2 < 255 ? a2 : 255;
-            v7 = 0;
+            v7 = (uint64_t)v2 << 3;
+            v8 = (uint32_t)(((~(v4 >> 31) & v4) << 16) | (((~(v5 >> 31) & v5) << 8) | (~(v6 >> 31) & v6))) | 0xff000000;
+            v9 = 0;
             do {
-                v8 = (struct s_143c24e20_33 *)sub_1407c11b0(v1, *(uint64_u *)(v3 + v7), 0);
-                v7 = v7 + 8;
-                v8->f0x3c_32 = (uint32_t)(((~(v4 >> 31) & v4) << 16) | (((~(v5 >> 31) & v5) << 8) | (~(v6 >> 31) & v6))) | 0xff000000;
-            } while ((uint64_t)v2 << 3 != v7);
+                v10 = (struct s_143c24e20_33 *)sub_1407c11b0(v1, *(uint64_u *)(v3 + v9), 0);
+                v9 = v9 + 8;
+                v10->f0x3c_32 = v8;
+            } while (v7 != v9);
         }
     }
     return;

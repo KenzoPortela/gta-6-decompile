@@ -16,7 +16,7 @@ uint64_t sub_140075230(uint64_t a1, uint8_t a2)
     return sub_140075440(a1, a2);
 }
 
-uint64_t sub_140075240(struct s_140075240_0 *a1)
+void sub_140075240(struct s_140075240_0 *a1)
 {
     uint64_t v1, v3, v4, v5, v7, v8;
     uint32_t v2, v6, v10, v11;
@@ -25,27 +25,25 @@ uint64_t sub_140075240(struct s_140075240_0 *a1)
 
     v1 = a1->f0x18_64;
     if (v1 == 0) {
-        return v1;
+        return;
     }
     v2 = *(uint32_u *)&g_14840d904;
     if (v2 - a1->f0x4c_32 < 2) {
-        return v1;
+        return;
     }
     if (*(uint32_u *)&g_14840d8f8 >= (*(uint8_t *)&g_1484207d8 != 0 ? (uint32_t)1024 : 384)) {
-        return v1;
+        return;
     }
     if (a1->f0x20_64 == 0) {
-        v1 = sub_14051aaa0(a1->f0x68_64);
-        v3 = v1 & 0xffffffffffff;
+        v3 = sub_14051aaa0(a1->f0x68_64) & 0xffffffffffff;
         a1->f0x38_64 = ((uint64_t)a1->f0x3e_16 << 48) | v3;
         if (v3 < 65) {
-            return v1;
+            return;
         }
         v4 = sub_140075230(v3, 0);
         a1->f0x20_64 = v4;
         if (v4 == 0) {
-            v1 = *(uint32_u *)&g_14840d8a8;
-            v5 = (v1 << 3) + (uint64_t)g_14840db20;
+            v5 = ((uint64_t)*(uint32_u *)&g_14840d8a8 << 3) + (uint64_t)g_14840db20;
             *(uint64_u *)v5 = *(uint64_u *)v5 + 1;
         } else {
             a1->f0x50_32 = *(uint32_u *)&g_14840d904;
@@ -73,8 +71,7 @@ uint64_t sub_140075240(struct s_140075240_0 *a1)
                 *(uint32_u *)&g_148406358 = v10;
             }
             *(uint32_u *)&g_14840635c = v8 + 1;
-            v1 = (uint64_t)(uint32_t)v8 << 4;
-            v13 = v9 + v1;
+            v13 = v9 + ((uint64_t)(uint32_t)v8 << 4);
             *(uint64_u *)v13 = v7;
             *(uint8_t *)(v13 + 8) = 1;
             *(uint32_u *)&g_14840d8f8 = *(uint32_u *)&g_14840d8f8 + 1;
@@ -88,9 +85,8 @@ uint64_t sub_140075240(struct s_140075240_0 *a1)
         }
         a1->f0x18_64 = 0;
         a1->f0x30_32 = 0;
-        v1 = (uint64_t)a1;
     }
-    return v1;
+    return;
 }
 
 uint64_t sub_140075420(void)
@@ -103,7 +99,7 @@ uint64_t sub_140075440(uint64_t a1, uint8_t a2)
     uint64_t v1;
 
     if (a2 == 0) {
-        v1 = sub_140104070(*(uint64_u *)&g_148420808, a1);
+        v1 = ((uint64_t (*)(FD_ANYARGS))sub_140104070)(*(uint64_u *)&g_148420808, a1, 256);
     } else {
         v1 = sub_14221ad20(a1, 256);
     }

@@ -7,8 +7,7 @@ int32_t sub_1440af3d0(void)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)&g_1499a91fc;
-    *(uint32_u *)&g_1499a91fc = 0;
+    v1 = atomic_xchg32((uint64_t)&g_1499a91fc, 0);
     *(uint32_u *)&g_1499a91f8 = 128;
     return v1;
 }

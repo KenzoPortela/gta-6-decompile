@@ -16,7 +16,7 @@ int32_t sub_14314d0d0(uint32_t a1, uint32_t a2)
         v2 = v1;
     } else {
         sub_1454f86a0(&local_20, a1, 0);
-        v2 = (struct s_140e23a00_0 *)sub_140e23a00(v1, local_20);
+        v2 = (struct s_140e23a00_0 *)sub_140e23a00(v1, local_20, 0);
     }
     return (__clobbered_rcx & 0xffffffffffffff00) | ((v1 != NULL) & (uint8_t)(uint64_t)v2);
 }

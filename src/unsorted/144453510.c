@@ -66,9 +66,8 @@ void sub_144453510(struct s_144453510_0 *a1, struct s_144453510_1 *a2)
                             v19 = v12->f0x14_32;
                             for (;;) {
                                 if ((uint32_t)v19 == v18) break;
-                                v20 = v12->f0x14_32;
+                                v20 = atomic_cas32((uint64_t)&v12->f0x14_32, (uint32_t)v19, (uint32_t)(v19 + 1));
                                 v21 = (uint32_t)v19 == v20;
-                                v12->f0x14_32 = v21 ? (uint32_t)(v19 + 1) : v20;
                                 v22 = v21 ? v19 : (uint64_t)v20;
                                 if ((uint32_t)v19 == v20) {
                                     *(uint32_u *)(v12->f0x18_64 + ((uint64_t)(uint32_t)v22 << 2)) = v2;
@@ -91,9 +90,8 @@ void sub_144453510(struct s_144453510_0 *a1, struct s_144453510_1 *a2)
                             v28 = v12->f0x14_32;
                             for (;;) {
                                 if ((uint32_t)v28 == v27) break;
-                                v29 = v12->f0x14_32;
+                                v29 = atomic_cas32((uint64_t)&v12->f0x14_32, (uint32_t)v28, (uint32_t)(v28 + 1));
                                 v30 = (uint32_t)v28 == v29;
-                                v12->f0x14_32 = v30 ? (uint32_t)(v28 + 1) : v29;
                                 v31 = v30 ? v28 : (uint64_t)v29;
                                 if ((uint32_t)v28 == v29) {
                                     *(uint32_u *)(v24 + ((uint64_t)(uint32_t)v31 << 2)) = *(uint32_u *)v25;
@@ -126,9 +124,8 @@ void sub_144453510(struct s_144453510_0 *a1, struct s_144453510_1 *a2)
                 if ((uint32_t)v36 == v35) {
                     return;
                 }
-                v37 = v32->f0x14_32;
+                v37 = atomic_cas32((uint64_t)&v32->f0x14_32, (uint32_t)v36, (uint32_t)(v36 + 1));
                 v38 = (uint32_t)v36 == v37;
-                v32->f0x14_32 = v38 ? (uint32_t)(v36 + 1) : v37;
                 v39 = v38 ? v36 : (uint64_t)v37;
                 if ((uint32_t)v36 != v37) {
                     v36 = v39;

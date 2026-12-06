@@ -4,19 +4,20 @@
 #include "unsorted/1400065c0.h"
 #include "unsorted/1401175d0.h"
 
-void sub_143df8700(void *a1, uint64_t a2, uint8_t a3)
+int8_t sub_143df8700(void *a1, uint64_t a2, uint8_t a3)
 {
-    uint8_t v1, v3;
+    uint8_t v1, v3, v4;
     uint64_t v2;
 
     v1 = (uint32_t)1 << ((uint8_t)a2 & 7);
     v2 = (uint64_t)a1 + ((int32_t)((int32_t)a2 > -1 ? (uint32_t)a2 : (uint32_t)(a2 + 7)) >> 3) + 40;
     v3 = *(uint8_t *)v2;
-    *(uint8_t *)v2 = a3 != 0 ? (uint32_t)(v3 | v1) : (uint32_t)(~v1 & v3);
-    return;
+    v4 = v3 | v1;
+    *(uint8_t *)v2 = a3 != 0 ? (uint32_t)v4 : (uint32_t)(~v1 & v3);
+    return v4;
 }
 
-void sub_143df8750(void *a1)
+int8_t sub_143df8750(void *a1)
 {
     struct s_143df8750_32 *v1;
     uint64_t v2, v4, v5;
@@ -36,6 +37,5 @@ void sub_143df8750(void *a1)
             v3 = (struct s_143df8750_33 *)local_8;
         }
     }
-    sub_143df8700(v3->f0x10_64, v1->f0x8_32, v1->f0x10_32 != 0);
-    return;
+    return sub_143df8700(v3->f0x10_64, v1->f0x8_32, v1->f0x10_32 != 0);
 }

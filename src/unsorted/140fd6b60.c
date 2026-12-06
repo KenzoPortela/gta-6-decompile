@@ -18,11 +18,11 @@
 int8_t sub_140fd6b60(struct s_140fd6b60_0 *a1, uint64_t a2, uint8_t a3)
 {
     struct s_140fd6b60_0 *v1;
-    uint64_t v2, v3, v4, v5, v6, v7, v8, v11, v12, v15;
+    uint64_t v2, v3, v4, v5, v6, v7, v8, v11, v12, v14, v16;
     struct s_140fd6b60_33 *v9;
     struct s_140fd6b60_34 *v10;
     float v13;
-    uint128_t v14;
+    uint128_t v15;
     uint128_t local_58;
     uint8_t local_48[16];
     uint128_t local_38;
@@ -40,21 +40,21 @@ int8_t sub_140fd6b60(struct s_140fd6b60_0 *a1, uint64_t a2, uint8_t a3)
             v1 = (struct s_140fd6b60_0 *)(v2 + 16);
             v3 = sub_1450e52e0(v1, 26);
             if ((uint32_t)v3 != 0) {
-                v4 = sub_144dc06c0((uint32_t)v3);
+                v4 = sub_144dc06c0((uint32_t)v3, 26);
                 if ((uint32_t)v4 <= *(uint32_u *)&g_149e43f8c) {
                     return 1;
                 }
             }
             v5 = sub_1450e52e0(v1, 51);
             if ((uint32_t)v5 != 0) {
-                v6 = sub_144dc06c0((uint32_t)v5);
+                v6 = sub_144dc06c0((uint32_t)v5, 51);
                 if ((uint32_t)v6 <= *(uint32_u *)&g_149e43f88) {
                     return 1;
                 }
             }
             v7 = sub_1450e52e0(v1, 152);
             if ((uint32_t)v7 != 0) {
-                v8 = sub_144dc06c0((uint32_t)v7);
+                v8 = sub_144dc06c0((uint32_t)v7, 152);
                 if ((uint32_t)v8 <= *(uint32_u *)&g_149e43f88) {
                     return 1;
                 }
@@ -79,12 +79,13 @@ int8_t sub_140fd6b60(struct s_140fd6b60_0 *a1, uint64_t a2, uint8_t a3)
             }
         }
         v13 = *(float_u *)&g_149e43f84;
-        v14 = (uint128_t)as_u32(v13 * v13);
-        local_38 = v_shuffle32x4(v14, v14, 0, 0, 0, 0);
+        v14 = a2 == 0 ? (uint64_t)&local_38 : a2;
+        v15 = (uint128_t)as_u32(v13 * v13);
+        local_38 = v_shuffle32x4(v15, v15, 0, 0, 0, 0);
         local_58 = *(uint128_t *)((void *)a1 + 112);
         sub_144dc3790(&local_58, local_48);
-        v15 = sub_144ef66d0(v9, a1, 0x4000204, local_48, a2 == 0 ? (uint64_t)&local_38 : a2, 0);
-        if ((int32_t)v15 > 0) {
+        v16 = sub_144ef66d0(v9, a1, 0x4000204, local_48, v14, 0);
+        if ((int32_t)v16 > 0) {
             return 1;
         }
     }

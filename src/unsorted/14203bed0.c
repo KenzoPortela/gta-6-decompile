@@ -30,12 +30,10 @@ void sub_14203bed0(struct s_14203bed0_0 *a1, uint32_t a2)
         for (;;) {
             v9 = *(ptr_u *)(v3 + v8 + 8);
             if (v9 != NULL) {
-                v10 = v9->f0x8_32;
-                v9->f0x8_32 = v10 - 1;
+                v10 = atomic_add32((uint64_t)&v9->f0x8_32, 0xffffffff);
                 if (v10 == 1) {
                     VCALL(v9, 1)(v9);
-                    v11 = v9->f0xc_32;
-                    v9->f0xc_32 = v11 - 1;
+                    v11 = atomic_add32((uint64_t)&v9->f0xc_32, 0xffffffff);
                     if (v11 == 1) {
                         VCALL(v9, 2)(v9);
                     }

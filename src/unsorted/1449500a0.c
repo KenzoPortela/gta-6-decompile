@@ -12,8 +12,7 @@ uint64_t sub_1449500a0(uint64_t a1, struct s_1449500a0_1 *a2)
     a2->f0x30_64 = (uint64_t)&g_14669b8d0;
     v1 = (struct s_1449500a0_32 *)a2->f0x50_64;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             return VCALL(v1, 0)(v1, 1);
         }

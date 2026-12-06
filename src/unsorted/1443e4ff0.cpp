@@ -27,7 +27,7 @@ uint64_t class_146621b50::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    ((void (*)(FD_ANYARGS))sub_142dc99d0)(v3->f0x1848_32, __noarg, this->f0x1c_32,   &v4);
+    sub_142dc99d0(v3->f0x1848_32, __noarg, this->f0x1c_32,   &v4);
     if (as_f32((uint32_t)v4) >= 0.0f) {
         v5 = this->f0x14_f32;
         if (!(v5 >= 0.0f) || !(v5 > as_f32((uint32_t)v4))) {

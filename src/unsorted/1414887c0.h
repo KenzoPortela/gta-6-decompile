@@ -15,6 +15,8 @@ _Static_assert(sizeof(struct s_1414887c0_2) == 24, "");
 struct class_146697800;
 struct s_1414887c0_2;
 
+extern const uint8_t g_14676ee90[];
+
 
 #ifdef __cplusplus
 }

@@ -38,6 +38,7 @@ extern "C" {
 #define s_140cd0da0_59 s_14019b410_44
 
 
+struct s_1406eb740_2;
 #define s_1407b4e10_0 class_14655b9b0
 struct class_14655b9b0;
 
@@ -141,7 +142,7 @@ extern uint32_t g_148d42aa0;
 extern uint32_t g_148d42aa4;
 extern uint64_t g_148fdc550;
 
-void sub_140cd0da0(struct s_1407b4e10_0 *a1);
+struct s_1406eb740_2 *sub_140cd0da0(struct s_1407b4e10_0 *a1);
 
 #ifdef __cplusplus
 }

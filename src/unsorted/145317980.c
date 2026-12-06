@@ -90,7 +90,7 @@ int8_t sub_145317980(struct s_145317980_0 *a1, uint64_t a2, void *a3, uint64_t a
                     local_108 = v31;
                     v32 = v_fadd32x4(v30, *(uint128_u *)(v29 + 32));
                     local_118 = v32;
-                    ((float (*)(FD_ANYARGS))sub_145317d90)(&local_e8, &local_f8, &local_108, &local_118, &local_a8, &local_b8,   &v33);
+                    sub_145317d90(&local_e8, &local_f8, &local_108, &local_118, &local_a8, &local_b8,   &v33);
                     if ((uint8_t)v33 == 0) goto continue_b10;
                     v34 = v_fsub32x4(v28, v27);
                     v35 = *(uint64_u *)&local_198[120];
@@ -137,11 +137,11 @@ int8_t sub_145317980(struct s_145317980_0 *a1, uint64_t a2, void *a3, uint64_t a
     return 1;
 }
 
-float sub_145317d90(struct s_145317d90_0 *a1, struct s_145317d90_1 *a2, struct s_145317d90_2 *a3, struct s_145317d90_3 *a4, uint64_t a5, uint64_t a6)
+void sub_145317d90(struct s_145317d90_0 *a1, struct s_145317d90_1 *a2, struct s_145317d90_2 *a3, struct s_145317d90_3 *a4, uint64_t a5, uint64_t a6)
 {
     void *v1;
     struct s_145317d90_32 *v2;
-    float v3, v6, v8, v10;
+    float v3, v6, v8;
     uint128_t v4, v5, v7, v9;
 
     v1 = (void *)a6;
@@ -158,7 +158,6 @@ float sub_145317d90(struct s_145317d90_0 *a1, struct s_145317d90_1 *a2, struct s
     v8 = f32_min_x86(a2->f0x4_f32, a4->f0x4_f32);
     v9 = v_shuffle32x4(v7, (uint128_t)as_u32(v8), 0, 4, 2, 3);
     *(uint128_t *)v1 = v9;
-    v10 = f32_min_x86(a2->f0x8_f32, a4->f0x8_f32);
-    *(uint128_t *)v1 = v_shuffle32x4(v9, (uint128_t)as_u32(v10), 0, 1, 4, 3);
-    return v10;
+    *(uint128_t *)v1 = v_shuffle32x4(v9, (uint128_t)as_u32(f32_min_x86(a2->f0x8_f32, a4->f0x8_f32)), 0, 1, 4, 3);
+    return;
 }

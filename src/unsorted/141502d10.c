@@ -11,16 +11,17 @@ void sub_141502d10(uint8_t a1, struct s_141502d10_1 *a2)
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = a2->f0x28_16;
     if (v1 != 0) {
         v2 = (void *)a2->f0x20_64;
-        v3 = 0;
+        v3 = (uint32_t)v1 << 2;
+        v4 = 0;
         do {
-            sub_141502d50(a1, *(uint32_u *)(v2 + v3));
-            v3 = v3 + 4;
-        } while ((uint32_t)v1 << 2 != v3);
+            sub_141502d50(a1, *(uint32_u *)(v2 + v4));
+            v4 = v4 + 4;
+        } while (v3 != v4);
     }
     return;
 }

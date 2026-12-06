@@ -28,14 +28,14 @@ extern "C" {
 #define s_14545bfa0_66 s_1401ce460_34
 #define s_14545bfa0_67 s_14003aff0_32
 #define s_14545bfa0_68 s_1401ce460_34
-#define s_14545bfa0_69 s_1400bf940_32
+#define s_14545bfa0_69 s_1400bf940_16
 #define s_14545bfa0_71 s_1401ce460_34
 #define s_14545bfa0_72 s_14000b810_32
 #define s_14545bfa0_73 s_14001cf20_0
 #define s_14545bfa0_75 s_1401ce460_34
-#define s_14545bfa0_76 s_142002a40_32
+#define s_14545bfa0_76 s_142002a40_16
 #define s_14545bfa0_77 s_140031a00_38
-#define s_14545bfa0_78 s_14007cb10_32
+#define s_14545bfa0_78 s_14007cb10_16
 #define s_14545bfa0_80 s_140003a10_33
 #define s_14545bfa0_83 s_140003a10_33
 #define s_14545bfa0_84 s_140003a10_33

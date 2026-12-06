@@ -35,7 +35,7 @@ float sub_14315de90(struct s_14315de90_0 *a1, uint32_t a2)
         sub_140240750(v1, local_40, a2, 1, 0);
         v2 = *(ptr_u *)local_40;
         if (v2 != NULL) {
-            if ((uint32_t)VCALL(v2, 6)(v2)   == 9) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 9) {
                 v2->f0x100_8 = 1;
                 v3 = v2->f0x108_32;
                 sub_144eda530(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);
@@ -47,7 +47,7 @@ float sub_14315de90(struct s_14315de90_0 *a1, uint32_t a2)
         v4 = (void *)v1 + 2848;
         for (;;) {
             v5 = *(ptr_u *)v4;
-            if ((uint32_t)VCALL(v5, 1)(v5)   != 1) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5)   != 1) {
                 v4 = v5 + 8;
             } else {
                 break;

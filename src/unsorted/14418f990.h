@@ -109,9 +109,9 @@ struct s_141c80690_1;
 extern const uint8_t g_1465af400[];
 
 void sub_14418fa20(struct class_1465af400 *a1);
-int32_t sub_14418fae0(struct class_1465af400 *a1);
+void sub_14418fae0(struct class_1465af400 *a1);
 void sub_14418fe30(struct class_1465af400 *a1);
-int32_t sub_14418ff30(struct class_1465af400 *a1);
+void sub_14418ff30(struct class_1465af400 *a1);
 
 #ifdef __cplusplus
 }

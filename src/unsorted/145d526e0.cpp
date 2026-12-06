@@ -12,12 +12,12 @@ struct class_1463ec260 *class_1463ec260::ctor()
     uint128_t local_28;
 
     this->f0x8_8 = 0;
-    this->vt = ((struct class_1463ec260_vtbl *)((void *)&g_1463ec260));
+    this->vt = (void *)&g_1463ec260;
     v1 = *(ptr_u *)&g_14ab56e38;
     if (v1 != NULL) {
-        local_38 = *(uint128_t *)(((char *)(v1)) + 112);
+        local_38 = *(uint128_t *)(v1 + 112);
         sub_144dc3790(&local_38, &local_28);
-        *(uint128_t *)(((char *)((void *)this)) + 16) = local_28;
+        *(uint128_t *)((void *)this + 16) = local_28;
         this->f0x8_8 = 1;
     }
     return this;

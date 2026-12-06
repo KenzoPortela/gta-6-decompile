@@ -50,7 +50,7 @@ void sub_145cd5cf0(struct s_145cd5cf0_0 *a1)
         *(uint16_u *)&local_88[16] = v11;
         *(uint16_u *)&local_88[18] = a1->f0x8c_16;
         *(uint8_t *)&local_88[20] = a1->f0x88_8;
-        a1->f0xd0_64 = sub_141ae32a0(local_88);
+        a1->f0xd0_64 = sub_141ae32a0(local_88, (uint8_t)v11, (uint8_t)v5, __noarg);
         *(v256_u *)local_88 = *(v256_u *)local_60;
         v12 = (struct s_145cd5cf0_32 *)a1->f0x68_64;
         v13 = *(uint16_u *)&g_148758aec;

@@ -15,5 +15,5 @@ void sub_14586d430(struct class_1466bf460 *a1)
     if (v1 != NULL) {
         ((struct class_1466c1590 *)(v1))->ctor(18);
     }
-    sub_14020d670(((struct s_1401774e0_36 *)(a1)), ((struct s_1401774e0_36 *)(v1)), 0); return;
+    sub_14020d670(a1, v1, 0); return;
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/141b3aea0.h"
 
-uint128_t sub_141b3aea0(void *a1, void *a2, uint32_t a3, void *a4)
+void sub_141b3aea0(void *a1, void *a2, uint32_t a3, void *a4)
 {
     uint128_t v1, v2, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40,
@@ -101,7 +101,7 @@ uint128_t sub_141b3aea0(void *a1, void *a2, uint32_t a3, void *a4)
                 *(uint128_t *)(a1 + 16) = v_fmul32x4(v_fmul32x4(v_shuffle32x4(v59, v60, 0, 5, 6, 3), u128(0x3f8000003f800000, 0x3f800000bf800000)), v62);
                 *(uint128_t *)(a1 + 32) = v_fmuladd32x4(v61, v_fmul32x4(v_shuffle32x4(v58, v58, -1, 1, 5, -1), u128(0xbf8000003f800000, 0xbf8000003f800000)), v_fmul32x4(v63, v_shuffle32x4(v57, v57, 1, 1, 5, 5)));
                 *(uint128_t *)(a1 + 48) = v1;
-                return v1;
+                return;
             case 3:
                 v64 = v_fmul32x4(v2, u128(0x3f22f9833f22f983, 0x3f22f9833f22f983));
                 v65 = (v64 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3f0000003f000000, 0x3f0000003f000000);
@@ -185,5 +185,5 @@ uint128_t sub_141b3aea0(void *a1, void *a2, uint32_t a3, void *a4)
         *(uint128_t *)(a1 + 32) = v_fmuladd32x4(v_fneg32x4(v122), v120, v_fmul32x4(v125, v124));
     }
     *(uint128_t *)(a1 + 48) = v1;
-    return v1;
+    return;
 }

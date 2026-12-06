@@ -5,11 +5,12 @@
 #include "unsorted/14501f4a0.h"
 #include "unsorted/145204e60.h"
 
-void class_146520fd0__vf29(uint64_t a1, void *a2, struct s_145cb45b0_2 *a3)
+uint64_t class_146520fd0__vf29(uint64_t a1, void *a2, struct s_145cb45b0_2 *a3)
 {
     uint16_t v1, v2, v4;
     uint8_t v3;
     uint32_t v5;
+    uint64_t v6;
     uint8_t local_78[16];
     uint8_t local_66[14];
     uint128_t local_58;
@@ -29,6 +30,7 @@ void class_146520fd0__vf29(uint64_t a1, void *a2, struct s_145cb45b0_2 *a3)
     *(uint64_u *)&local_48[29] = 0;
     local_58 = 0;
     *(uint128_u *)local_78 = 0;
-    *(uint64_u *)a2 = sub_145204e60(0, local_66, 1, 2, local_48, 264, 0, &local_58, *(uint64_u *)local_78, __unset(stack_50));
-    return;
+    v6 = sub_145204e60(0, local_66, 1, 2, local_48, 264, 0, &local_58, *(uint64_u *)local_78, __unset(stack_50));
+    *(uint64_u *)a2 = v6;
+    return v6;
 }

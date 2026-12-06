@@ -12,49 +12,49 @@
 int8_t sub_14433e3d0(struct s_14433e3d0_0 *a1, struct s_14433e3d0_1 *a2)
 {
     struct s_14433e3d0_32 *v1;
-    uint64_t v2, v3, v5, v7;
-    uint8_t v4;
-    struct s_14433e3d0_33 *v6;
+    uint64_t v2, v4, v6, v7;
+    struct s_14433e3d0_33 *v3;
+    uint8_t v5;
     struct s_14433e3d0_34 *v8;
     struct s_14433e3d0_35 *v9;
 
     if (a1 != NULL) {
         v1 = (struct s_14433e3d0_32 *)a1->f0x48_64;
         v2 = v1->f0x20_64;
-        v3 = (uint64_t)v1->f0x1c_32 & 0x7fffffff;
-        if (v3 == 0) {
-            v4 = 0;
-            return v4 & (uint8_t)v3;
+        v3 = (struct s_14433e3d0_33 *)(v2 != 1 ? v2 + (uint64_t)v1 + 32 : 0);
+        v4 = (uint64_t)v1->f0x1c_32 & 0x7fffffff;
+        if (v4 == 0) {
+            v5 = 0;
+            return v5 & (uint8_t)v4;
         }
-        v5 = v3 << 3;
-        v6 = (struct s_14433e3d0_33 *)(v2 != 1 ? v2 + (uint64_t)v1 + 32 : 0);
-        v7 = v5 + (v3 << 6);
-        while (v6->f0x40_32 != 0x5d751dbc) {
+        v6 = v4 << 3;
+        v7 = v6 + (v4 << 6);
+        while (v3->f0x40_32 != 0x5d751dbc) {
             if (v7 == 72) {
-                v3 = v5;
-                v4 = 0;
-                return v4 & (uint8_t)v3;
+                v4 = v6;
+                v5 = 0;
+                return v5 & (uint8_t)v4;
             }
-            v6 = (void *)v6 + 72;
+            v3 = (void *)v3 + 72;
             v7 = v7 - 72;
         }
-        v8 = (struct s_14433e3d0_34 *)sub_144d9e2f0(v6, 0x2927259a);
-        v9 = (struct s_14433e3d0_35 *)sub_144d9e2f0(v6, 0xf2fdb384);
-        v4 = 1;
+        v8 = (struct s_14433e3d0_34 *)sub_144d9e2f0(v3, 0x2927259a);
+        v9 = (struct s_14433e3d0_35 *)sub_144d9e2f0(v3, 0xf2fdb384);
+        v5 = 1;
         if (v8 == NULL) {
-            v3 = 0;
-            return v4 & (uint8_t)v3;
+            v4 = 0;
+            return v5 & (uint8_t)v4;
         }
         if (v8->f0x4_8 == 1) {
             a2->f0x0_32 = v8->f0x8_32;
             if (v9 != NULL && v9->f0x4_8 == 1) {
                 a2->f0x4_32 = v9->f0x8_32;
-                v3 = v4;
-                return v4 & (uint8_t)v3;
+                v4 = v5;
+                return v5 & (uint8_t)v4;
             }
         }
-        v3 = 0;
-        return v4 & (uint8_t)v3;
+        v4 = 0;
+        return v5 & (uint8_t)v4;
     }
     return 0;
 }

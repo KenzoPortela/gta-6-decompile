@@ -13,7 +13,7 @@ extern uint64_t g_149e39830;
 
 void sub_1453f8e30(struct class_146659830 *a1);
 void sub_1453f8e90(struct class_146659830 *a1);
-void class_146659830__vf4(struct class_146659830 *self);
+int32_t class_146659830__vf4(struct class_146659830 *self);
 
 #ifdef __cplusplus
 }

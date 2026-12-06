@@ -23,7 +23,7 @@ void sub_14380ca80(struct s_14380ca80_0 *a1)
         return;
     }
     if ((a1->f0x58_32 & 0x40000) == 0) {
-        if ((uint8_t)VCALL(v1, 13)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 13))(v1)   != 0) {
             v2 = (void *)a1->f0xa8_64;
             if (v2 != NULL) {
                 VCALL(v2, 15)(v2, 0); return;

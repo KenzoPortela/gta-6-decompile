@@ -25,17 +25,20 @@ void sub_142d52c50(struct s_142d52c50_0 *a1)
     uint8_t local_d8[20];
 
     v1 = a1->f0xfa_8;
-    if (v1 > 14 || !(((uint32_t)0x718d >> ((uint32_t)v1 & 0x1f)) & 1) || v1 > 11) {
+    if (v1 > 14) {
+        return;
+    }
+    if (!(((uint32_t)0x718d >> ((uint32_t)v1 & 0x1f)) & 1) || v1 > 11) {
         return;
     }
     v2 = *(uint32_u *)&g_14abbef40;
-    if ((uint8_t)sub_1452e9060(2) == 0) {
+    if ((uint8_t)sub_1452e9060(2, 141)   == 0) {
         return;
     }
     if (v2 < *(uint32_u *)&g_147c31fcc) {
         return;
     }
-    if ((uint8_t)sub_140ad67e0(*(uint64_u *)&g_14ab56e38) == 0) {
+    if ((uint8_t)sub_140ad67e0(*(uint64_u *)&g_14ab56e38, 141)   == 0) {
         v3 = *(uint64_u *)&g_14ab56e38;
         if (v3 == 0) {
             *(uint32_u *)&g_147c31fcc = v2 + *(uint32_u *)&g_14a94b15c;

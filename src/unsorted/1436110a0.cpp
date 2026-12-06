@@ -20,7 +20,7 @@ void class_146477030::vf12()
     uint8_t local_12[2];
 
     v1 = (struct s_1436110a0_32 *)this->f0x10_64;
-    v2 = (struct s_1436110a0_33 *)sub_144db7a60(((struct s_140214df0_32 *)(v1)));
+    v2 = (struct s_1436110a0_33 *)sub_144db7a60(v1);
     if (((v1 == NULL) | (v2 == NULL)) != 0) {
         return;
     }

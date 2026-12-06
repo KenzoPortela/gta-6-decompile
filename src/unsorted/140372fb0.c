@@ -26,9 +26,9 @@ int8_t sub_140372ff0(struct s_140372ff0_0 *a1)
     uint64_t v3;
     uint8_t local_14[4];
 
-    ((uint32_t (*)(FD_ANYARGS))sub_1450cd320)(  &v1);
+    ((void (*)(FD_ANYARGS))sub_1450cd320)(  &v1);
     v2 = as_f32((uint32_t)v1) > 0.0f;
-    if (__builtin_expect(!!(a1 != NULL && as_f32((uint32_t)v1) > 0.0f && a1->f0x30_8 == 3), 1)) {
+    if (a1 != NULL && as_f32((uint32_t)v1) > 0.0f && a1->f0x30_8 == 3) {
         sub_144dece10(local_14, a1);
         v3 = sub_144d9d7a0(*(uint16_u *)local_14, *(uint16_u *)&local_14[2]);
         v2 = (uint8_t)v3 ^ 1;

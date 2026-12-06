@@ -7,7 +7,8 @@
 int8_t sub_144daa230(void *a1, int32_t a2, uint32_t a3)
 {
     uint32_t v1;
-    uint64_t v2;
+    float v2;
+    uint64_t v3;
     uint64_t local_48;
     uint64_t local_40;
 
@@ -15,10 +16,11 @@ int8_t sub_144daa230(void *a1, int32_t a2, uint32_t a3)
     *(uint32_u *)a1 = v1;
     if (v1 < a3) {
         sub_144daa2b0(&local_48);
-        v2 = *(uint64_u *)QueryPerformanceCounter;
+        v2 = (float)a2;
+        v3 = *(uint64_u *)QueryPerformanceCounter;
         do {
-            ((fn_t)v2)(&local_40);
-        } while (!((float)(int64_t)(local_40 - local_48) * *(float_u *)&g_149e4f5c4 > (float)a2));
+            ((fn_t)v3)(&local_40);
+        } while (!((float)(int64_t)(local_40 - local_48) * *(float_u *)&g_149e4f5c4 > v2));
     }
     return v1 < a3;
 }

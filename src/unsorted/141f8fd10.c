@@ -3,16 +3,19 @@
 #include "unsorted/141f8fd10.h"
 #include "unsorted/144dacd70.h"
 
-int8_t sub_141f8fd10(void)
+void sub_141f8fd10(void)
 {
     uint64_t rax;
-    uint8_t v1, v2;
+    uint8_t v1;
+    uint64_t v2;
+    bool v3;
 
     v1 = *(uint8_t *)&g_1476b9170;
+    v2 = (rax & 0xffffffffffffff00) | v1;
     if (v1 != 0) {
-        *(uint8_t *)&g_1476b9170 = ((rax & 0xffffffffffffff00) | v1) - 1;
+        *(uint8_t *)&g_1476b9170 = v2 - 1;
     }
-    v2 = ((uint8_t)sub_144dacd70() ^ 1) & (v1 == 0);
-    *(uint8_t *)&g_1476b9002 = v2;
-    return v2;
+    v3 = v1 == 0;
+    *(uint8_t *)&g_1476b9002 = ((uint8_t)sub_144dacd70() ^ 1) & v3;
+    return;
 }

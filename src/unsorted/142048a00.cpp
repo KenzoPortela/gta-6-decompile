@@ -38,7 +38,7 @@ int8_t class_1464f4490::vf4(struct s_14004dc20_0 *a2)
         v4 = (struct s_142e04bc0_0 *)sub_1410fe9d0(v3);
         if (v4 != NULL) {
             sub_142e04bc0(v4, &local_48, (uint32_t)(int8_t)v3->f0x118_8);
-            local_68 = *(uint128_t *)(((char *)((void *)v2)) + 112);
+            local_68 = *(uint128_t *)((void *)v2 + 112);
             sub_144dc3790(&local_68, &local_58);
             v5 = v_fsub32x4(local_48, local_58);
             v6 = sub_144f7b090(v5, v_shuffle32x4(v5, v5, 1, 1, 3, 3));

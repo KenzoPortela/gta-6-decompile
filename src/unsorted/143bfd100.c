@@ -78,7 +78,7 @@ void sub_143bfd310(struct s_143bfd310_0 *a1)
         return;
     }
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
-    if ((uint8_t)VCALL(v1, 107)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 107))(v1)   == 0) {
         sub_143bfd100(a1); return;
     }
     sub_140162420(a1); return;

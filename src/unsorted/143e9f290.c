@@ -10,8 +10,8 @@ int8_t sub_143e9f290(uint32_t a1, uint32_t a2)
     struct s_143e9f290_32 *v1;
     uint16_t v2;
     void *v3;
-    uint64_t v4;
-    bool v5;
+    uint64_t v4, v5;
+    bool v6;
 
     if (a2 + 1 <= 1) {
         return 0;
@@ -25,15 +25,16 @@ int8_t sub_143e9f290(uint32_t a1, uint32_t a2)
         return 0;
     }
     v3 = (void *)v1->f0x30_64;
-    v4 = 0;
+    v4 = (uint64_t)v2 - 1;
+    v5 = 0;
     for (;;) {
-        v5 = *(uint32_u *)(v3 + (v4 << 3)) == a2;
-        v1 = (struct s_143e9f290_32 *)(((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)v5);
-        if (v5) {
+        v6 = *(uint32_u *)(v3 + (v5 << 3)) == a2;
+        v1 = (struct s_143e9f290_32 *)(((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)v6);
+        if (v6) {
             return (uint64_t)v1;
         }
-        if ((uint64_t)v2 - 1 != v4) {
-            v4 = v4 + 1;
+        if (v4 != v5) {
+            v5 = v5 + 1;
         } else {
             break;
         }

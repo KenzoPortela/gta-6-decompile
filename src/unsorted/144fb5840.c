@@ -33,7 +33,7 @@ void sub_144fb5840(void)
         v2 = v2 + 1;
         v3 = v3 + (uint8_t)r12;
         if ((v6->f0xa6_8 & 8) != 0) {
-            sub_14010e5b0(v1);
+            sub_14010e5b0(v1, 1);
             v4 = v4 + 1;
             v5 = v5 + (uint8_t)r12;
         }

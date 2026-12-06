@@ -11,7 +11,7 @@ void *sub_145af4db0(struct s_145af4db0_0 *a1)
 {
     struct class_14674a830 *v1, *v4;
     uint64_t v2;
-    void *v3;
+    struct class_14663bde0 *v3;
     uint32_t local_14;
 
     v1 = (struct class_14674a830 *)a1->f0x40_64;
@@ -28,11 +28,11 @@ void *sub_145af4db0(struct s_145af4db0_0 *a1)
     }
     v3 = *(ptr_u *)&g_14abcc310;
     local_14 = 2;
-    v1 = (struct class_14674a830 *)VCALL(v3, 14)(v3, v2, 104, &local_14);
-    ((struct class_14674a830 *)(v1))->ctor(((void *)(a1->f0x48_64)));
+    v1 = (struct class_14674a830 *)v3->vt->vf14__purecall(v3, v2, 104, &local_14);
+    ((struct class_14674a830 *)(v1))->ctor(a1->f0x48_64);
     v4 = (struct class_14674a830 *)a1->f0x40_64;
     if (v4 != NULL) {
-        sub_140d07710(((struct class_146568df0 *)(v4)));
+        sub_140d07710(v4);
     }
     a1->f0x40_64 = (uint64_t)v1;
     return (void *)v1;

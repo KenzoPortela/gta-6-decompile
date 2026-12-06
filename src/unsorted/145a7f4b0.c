@@ -15,7 +15,7 @@ int8_t sub_145a7f4b0(struct s_145a7f4b0_0 *a1, void *a2)
     v2 = (void *)a1->f0x48_64;
     if (v2 != NULL) {
         v3 = *(ptr_u *)v2;
-        if ((uint8_t)VTCALL(v3, 6)(v2, v3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VTCALL(v3, 6))(v2, v3)   != 0) {
             sub_1456c00f0((void *)a1 - 24);
         }
     }

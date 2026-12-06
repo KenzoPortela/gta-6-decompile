@@ -56,6 +56,7 @@ void sub_143c40230(struct s_1431b83a0_0 *a1, struct s_1431b83a0_1 *a2, uint128_t
         v16 = (uint128_t)as_u32(v9);
     } else {
         v17 = f32_max_x86(as_f32((uint32_t)v11), 0.0f);
+        v15 = insert128(v11, as_u32(v17), 0, 32);
         if (v6 != 0) {
             a4 = 0;
             v16 = 0;
@@ -74,8 +75,6 @@ void sub_143c40230(struct s_1431b83a0_0 *a1, struct s_1431b83a0_1 *a2, uint128_t
                 v16 = (uint128_t)as_u32(v9);
                 v14 = 0;
             }
-        } else {
-            v15 = insert128(v11, as_u32(v17), 0, 32);
         }
     }
     sub_1431b83a0(a1, a2, v14, v15, v2, 0);

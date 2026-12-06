@@ -25,7 +25,7 @@ _Static_assert(sizeof(struct class_14666e300_vtbl) == 1056, "");
 #define FD_FIELDS_class_14666e300 FD_FIELDS_class_1463fa7c0
 struct class_14666e300 { union { struct class_14666e300_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14666e300 
 #ifdef __cplusplus
-int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf28(); struct class_14666e300 * ctor(); struct class_14666e300 * deleting_dtor(uint32_t a2); void vf31();
+int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf28(); struct class_14666e300 * ctor(); struct class_14666e300 * deleting_dtor(uint32_t a2); struct s_140004330_32 * vf31();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14666e300) == 2936, "");

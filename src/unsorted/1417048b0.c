@@ -8,7 +8,7 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/1452dfd90.h"
 
-uint128_t sub_1417048b0(struct s_1417048b0_0 *a1)
+void sub_1417048b0(struct s_1417048b0_0 *a1)
 {
     struct s_1452dfd90_0 *v1;
 
@@ -22,5 +22,5 @@ uint128_t sub_1417048b0(struct s_1417048b0_0 *a1)
         sub_144d9dab0(&g_14abbf350);
     }
     *(uint128_t *)a1 = 0;
-    return 0;
+    return;
 }

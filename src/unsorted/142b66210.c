@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/142b66210.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14095e9b0.h"
 #include "unsorted/140c7afa0.h"
 #include "unsorted/1410323c0.h"
@@ -17,8 +17,8 @@ void sub_142b66210(struct s_142b66210_0 *a1)
     struct s_142b66210_32 *v3;
     void *v4, *v9;
     uint64_t v5, v7;
-    uint128_t v6, v11, v12;
-    float v8, v10;
+    uint128_t v6, v11, v13;
+    float v8, v10, v12;
     uint8_t local_55;
     uint32_t local_54;
     uint32_t local_50;
@@ -70,8 +70,9 @@ void sub_142b66210(struct s_142b66210_0 *a1)
             v9 = (void *)local_48;
             v10 = 1.0f - v8;
             v11 = insert128(0x3f800000, (uint32_t)-(int32_t)(v10 < 0.0f), 0, 32);
-            v12 = VCALL(v9, 4)(v9, v11, 0.0);
-            if (a1->f0x3b4_f32 >= as_f32((uint32_t)(~v11 & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v10)), 0, 32))) * as_f32((uint32_t)v12)) {
+            v12 = as_f32((uint32_t)(~v11 & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v10)), 0, 32)));
+            v13 = VCALL(v9, 4)(v9, v11, 0.0);
+            if (a1->f0x3b4_f32 >= v12 * as_f32((uint32_t)v13)) {
                 return;
             }
         }

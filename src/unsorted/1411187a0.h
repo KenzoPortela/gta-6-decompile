@@ -350,8 +350,8 @@ int8_t sub_1411187a0(void);
 void sub_1411187b0(void);
 void sub_1411187f0(void);
 void sub_141118830(void);
-void sub_141118a30(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6);
-void sub_141118a70(void *a1, struct s_141118a70_1 *a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6);
+int8_t sub_141118a30(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6);
+int8_t sub_141118a70(void *a1, struct s_141118a70_1 *a2, void *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_141118b50(void);
 
 #ifdef __cplusplus

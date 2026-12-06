@@ -71,11 +71,11 @@ struct s_140233fd0_0;
 
 uint64_t class_146622660__vf11(struct class_146622660 *self, void *a2);
 void sub_145322890(struct s_145322890_0 *a1, void *a2);
-void class_14667ae50__vf1(struct class_14667ae50 *self, void *a2, void *a3, void *a4, uint64_t a5);
+void *class_14667ae50__vf1(struct class_14667ae50 *self, void *a2, void *a3, void *a4, uint64_t a5);
 void sub_145322af0(struct s_145322af0_0 *a1);
-void class_14667ae50__vf4(struct class_14667ae50 *self, void *a2);
-void class_14667cf40__vf4(struct class_14667cf40 *self, void *a2);
-void class_146622660__vf12(struct class_146622660 *self, void *a2, void *a3, void *a4);
+void *class_14667ae50__vf4(struct class_14667ae50 *self, void *a2);
+void *class_14667cf40__vf4(struct class_14667cf40 *self, void *a2);
+uint64_t class_146622660__vf12(struct class_146622660 *self, void *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

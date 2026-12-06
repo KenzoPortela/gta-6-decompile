@@ -10,15 +10,15 @@
 void sub_1454f1380(struct s_1454f1380_0 *a1, struct s_1454f1380_1 *a2, uint32_t a3)
 {
     struct s_1454f1380_32 *v1;
-    uint64_t v2, v6, v10, v12, v13, v15, v16, v23;
+    uint64_t v2, v6, v10, v12, v13, v15, v16;
     struct s_1454f1380_33 *v3;
     int32_t v4, v21;
-    void *v5, *v17, *v18, *v19, *v20, *v25;
+    void *v5, *v17, *v18, *v19, *v20, *v22, *v24, *v26;
     uint32_t v7, v9, v11;
     uint8_t v8;
     struct s_1454f1380_34 *v14;
-    int64_t v22;
-    uint128_t v24;
+    int64_t v23;
+    uint128_t v25;
     uint64_t local_68;
     uint64_t local_60;
     uint32_t local_54;
@@ -69,18 +69,19 @@ void sub_1454f1380(struct s_1454f1380_0 *a1, struct s_1454f1380_1 *a2, uint32_t 
             v21 = *(uint32_u *)v20;
             *(uint32_u *)(v16 + 340) = v21;
             if (v21 >= 1) {
-                v22 = 0;
+                v22 = (void *)(v16 + 348);
+                v23 = 0;
                 do {
-                    v23 = v16 + 348 + (v22 << 3);
-                    *(uint8_t *)(v23 - 4) = ((uint32_t)*(uint16_u *)v19 >> ((uint32_t)v22 & 0x1f)) & 1;
-                    ((uint64_t (*)(FD_ANYARGS))sub_14107ff30)(v14->f0x230_64, *(uint64_u *)(v14->f0x2f8_64 + 8), *(uint32_u *)(v13 + (v22 << 2) + 408),   &v24);
-                    *(uint32_u *)v23 = v24;
-                    v22 = v22 + 1;
-                } while (v22 < *(int32_u *)v20);
+                    v24 = v22 + (v23 << 3);
+                    *(uint8_t *)(v24 - 4) = ((uint32_t)*(uint16_u *)v19 >> ((uint32_t)v23 & 0x1f)) & 1;
+                    sub_14107ff30(v14->f0x230_64, *(uint64_u *)(v14->f0x2f8_64 + 8), *(uint32_u *)(v13 + (v23 << 2) + 408),   &v25);
+                    *(uint32_u *)v24 = v25;
+                    v23 = v23 + 1;
+                } while (v23 < *(int32_u *)v20);
             }
-            v25 = (void *)(v16 + 472);
-            sub_14107ffc0(v25, v14->f0x108_64, *(uint64_u *)(v14->f0x2f8_64 + 8), *(uint32_u *)(v13 + 12), 7);
             v11 = v11 + 1;
+            v26 = (void *)(v16 + 472);
+            sub_14107ffc0(v26, v14->f0x108_64, *(uint64_u *)(v14->f0x2f8_64 + 8), *(uint32_u *)(v13 + 12), 7);
         continue_b5:
             v10 = v10 + 1;
         } while (v10 != (uint64_t)v4);

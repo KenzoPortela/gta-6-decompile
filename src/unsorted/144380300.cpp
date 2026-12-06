@@ -11,7 +11,7 @@ void class_1465eaa20::sub_144380300(uint32_t a2)
     uint32_t local_20;
     uint32_t local_1c;
 
-    v1 = ((struct class_1463d19d0 *)(*(ptr_u *)(*(uint64_u *)&g_14ab7ef10 + 24)));
+    v1 = *(ptr_u *)(*(uint64_u *)&g_14ab7ef10 + 24);
     v1->vt->vf178(v1, &local_1c);
     if (this->f0x48_32 == local_1c) {
         sub_144380350(&local_20, a2);

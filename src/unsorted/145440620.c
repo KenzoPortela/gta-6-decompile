@@ -135,8 +135,10 @@ int32_t sub_1454409d0(struct s_1454409d0_0 *a1, void *a2, void *a3, struct s_145
     v4 = v2->f0x15c_32;
     v5 = a4 == NULL;
     if (!v5) {
-        if ((v4 & 1) != 0 && (a4->f0x28_32 & (((uint8_t)v4 & 4) == 0 ? (uint32_t)62 : 1984)) != 0) {
-            return v3;
+        if ((v4 & 1) != 0) {
+            if ((a4->f0x28_32 & (((uint8_t)v4 & 4) == 0 ? (uint32_t)62 : 1984)) != 0) {
+                return v3;
+            }
         }
     }
     if (((uint8_t)v4 & 0x40) != 0) {

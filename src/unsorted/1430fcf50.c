@@ -27,7 +27,7 @@ void sub_1430fcf50(struct s_1430fcf50_0 *a1, struct s_1430fcf50_1 *a2)
         local_58 = *(uint128_t *)((void *)a2 + 112);
         v2 = (void *)v1->f0x18_64;
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 8)(v2, &local_58)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2, &local_58)   != 0) {
                 v3 = a2->f0xb8_16;
                 sub_1411207d0(v3, a1->f0x8_8);
                 v4 = (struct s_1417e2df0_0 *)a1->f0x10_64;
@@ -57,7 +57,7 @@ void sub_1430fcf50(struct s_1430fcf50_0 *a1, struct s_1430fcf50_1 *a2)
             VCALL(v8, 7)(v8, &local_58);
             v10 = (void *)v9->f0x18_64;
             if (v10 == NULL) goto continue_b17;
-            if ((uint8_t)VCALL(v10, 8)(v10, &local_58)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 8))(v10, &local_58)   != 0) {
                 sub_1417e2ae0(v8, a1->f0x8_8);
                 if (a1->f0x10_64 != 0) {
                     if ((uint32_t)v7 != v6) {

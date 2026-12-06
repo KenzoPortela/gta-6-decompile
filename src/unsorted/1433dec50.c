@@ -155,8 +155,8 @@ void sub_1433df050(struct s_1433df050_0 *a1)
     uint32_t v1;
     void *v2, *v7;
     struct s_1403d5620_0 *v3;
-    uint64_t v4, v5, v10, v11;
-    float v6, v8, v9, v12;
+    uint64_t v4, v5, v11, v12;
+    float v6, v8, v9, v10, v13;
 
     a1->f0x0_16 = a1->f0x1_8 + (uint32_t)a1->f0x0_8 * 60;
     v1 = a1->f0xc_32;
@@ -175,14 +175,15 @@ void sub_1433df050(struct s_1433df050_0 *a1)
         v5 = v5 + 12;
         v6 = v8;
     } while (v4 != v5);
-    v9 = 0.0f;
-    v10 = 0;
+    v9 = 1.0f / v8;
+    v10 = 0.0f;
+    v11 = 0;
     do {
-        v11 = (uint64_t)v2 + v10 + 4;
-        v12 = v9 + *(float_u *)v11;
-        *(float_u *)v11 = v12 * (1.0f / v8);
-        v10 = v10 + 12;
-        v9 = v12;
-    } while (v4 != v10);
+        v12 = (uint64_t)v2 + v11 + 4;
+        v13 = v10 + *(float_u *)v12;
+        *(float_u *)v12 = v13 * v9;
+        v11 = v11 + 12;
+        v10 = v13;
+    } while (v4 != v11);
     return;
 }

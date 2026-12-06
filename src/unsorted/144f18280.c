@@ -28,15 +28,13 @@ void sub_144f18280(struct s_144f18280_0 *a1, void *a2, void *a3)
     return;
 }
 
-uint128_t sub_144f18330(void *a1, void *a2)
+void sub_144f18330(void *a1, void *a2)
 {
     void *v1;
-    uint128_t v2;
 
     v1 = a1 + 32;
-    v2 = v_shuffle32x4(*(uint128_t *)a2, *(uint128_u *)v1, 0, 1, 2, 7);
-    *(uint128_t *)v1 = v2;
-    return v2;
+    *(uint128_t *)v1 = v_shuffle32x4(*(uint128_t *)a2, *(uint128_u *)v1, 0, 1, 2, 7);
+    return;
 }
 
 void sub_144f18350(struct s_144f18350_0 *a1, float a2)

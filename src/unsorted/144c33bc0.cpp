@@ -22,15 +22,15 @@ int32_t class_14670a380::vf14()
         if (v1->f0x48_32 == 0 || (v1->f0x4c_8 & 0x10) == 0) {
             return 0;
         }
-        sub_140004b40(((struct s_140004b40_0 *)(&g_14ab43b78)));
-        v2 = ((struct s_1400277e0_0 *)(*(ptr_u *)&g_14ab7ee48));
+        sub_140004b40(&g_14ab43b78);
+        v2 = *(ptr_u *)&g_14ab7ee48;
         v3 = *(uint32_u *)(this->f0x8_64 + 72);
     } else {
-        sub_140004b40(((struct s_140004b40_0 *)(&g_14ab43b78)));
-        v2 = ((struct s_1400277e0_0 *)(*(ptr_u *)&g_14ab7ee48));
+        sub_140004b40(&g_14ab43b78);
+        v2 = *(ptr_u *)&g_14ab7ee48;
         v3 = *(uint32_u *)(this->f0x8_64 + 68);
     }
     v4 = (uint64_t)((uint8_t)sub_140117f00(v2, v3, 33, 1, 0) ^ 1) * 3 + 2;
-    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab43b78)));
+    sub_144d9dab0(&g_14ab43b78);
     return v4;
 }

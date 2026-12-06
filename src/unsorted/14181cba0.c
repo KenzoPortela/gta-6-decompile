@@ -9,7 +9,7 @@ int8_t sub_14181cba0(uint32_t a1)
 {
     uint128_t v1;
 
-    ((void (*)(FD_ANYARGS))sub_14181cbc0)(a1,   &v1);
+    sub_14181cbc0(a1,   &v1);
     return as_f32((uint32_t)v1) > 0.0f;
 }
 

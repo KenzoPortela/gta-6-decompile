@@ -3,7 +3,7 @@
 #include "unsorted/1447cd350.h"
 #include "unsorted/1400c2400.h"
 
-void class_14667b360::vf12()
+int16_t class_14667b360::vf12()
 {
     uint64_t rdx;
     uint16_t v1, v3;
@@ -12,7 +12,7 @@ void class_14667b360::vf12()
 
     v1 = this->f0x9a_16;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = 0;
     v3 = v1;
@@ -24,5 +24,5 @@ void class_14667b360::vf12()
         }
         v2 = v2 + 1;
     } while (v2 < v3);
-    return;
+    return v3;
 }

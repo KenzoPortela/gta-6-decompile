@@ -17,7 +17,7 @@ int32_t sub_142d09ae0(struct s_142d09ae0_0 *a1, uint32_t a2)
     if (v2 == 0) {
         return 0xffffffff;
     }
-    if ((uint32_t)VCALL(v2, 10)(v2, __noarg, a2)   != 1) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 10))(v2, __noarg, a2)   != 1) {
         return 0xffffffff;
     }
     v3 = a1->f0x28_16;

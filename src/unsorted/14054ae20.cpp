@@ -6,7 +6,7 @@
 #include "unsorted/145273380.h"
 #include "unsorted/1452fb930.h"
 
-void class_1466d1480::vf4(struct s_145273380_1 *a2, struct s_144f659f0_2 *a3, struct s_14054ae20_3 *a4, uint64_t a5)
+uint64_t class_1466d1480::vf4(struct s_145273380_1 *a2, struct s_144f659f0_2 *a3, struct s_14054ae20_3 *a4, uint64_t a5)
 {
     struct s_14054ae20_33 *v1;
     struct s_14054ae20_32 *v2;
@@ -42,7 +42,7 @@ void class_1466d1480::vf4(struct s_145273380_1 *a2, struct s_144f659f0_2 *a3, st
             v10 = v2->f0xac_f32 * 1.3333334f * f32_fma(v12, v11, (v11 + v12) * a4->f0x64_f32);
         }
     } else {
-        if (v7 != 2) goto L_14054ae86;
+        if (v7 != 2) goto L_b5;
         if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(v4, v5)) & 7) != 0) {
             v10 = 0.0f;
         } else {
@@ -54,10 +54,10 @@ void class_1466d1480::vf4(struct s_145273380_1 *a2, struct s_144f659f0_2 *a3, st
     }
     v1->f0x1c_f32 = v10 * v1->f0x1c_f32;
     v1->f0x4_32 = f32_to_i64_trunc(v10 * (float)(int32_t)v1->f0x4_32);
-L_14054ae86:
+L_b5:
     if (!v3 && this->f0x1ab_8 != 0) {
         v1->f0x1c_f32 = (float)(int64_t)(uint64_t)v6 * v1->f0x1c_f32;
         v1->f0x4_32 = v6 * v1->f0x4_32;
     }
-    class_1466d1340__vf4(((uint64_t)((struct class_1466d1340 *)__noarg)), __noarg, a3, __noarg, ((uint64_t)(v1))); return;
+    return ((uint64_t)(class_1466d1340__vf4(((uint64_t)((struct class_1466d1340 *)__noarg)), __noarg, a3, __noarg, ((uint64_t)(v1)))));
 }

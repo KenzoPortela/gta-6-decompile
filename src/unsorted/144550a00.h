@@ -40,7 +40,7 @@ struct s_1400016d0_33;
 
 void sub_144550a00(struct s_144550a00_0 *a1, float a2, float a3);
 int32_t sub_144550a60(struct s_144ec3460_0 *a1);
-void sub_144550a70(struct s_144550a70_0 *a1);
+uint64_t sub_144550a70(struct s_144550a70_0 *a1);
 void sub_144550b70(void *a1, struct s_144550b70_1 *a2, void *a3);
 void sub_144550c80(struct s_144550c80_0 *a1);
 

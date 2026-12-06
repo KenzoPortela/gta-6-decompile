@@ -7,7 +7,7 @@
 #include "unsorted/140faa740.h"
 #include "unsorted/141509f20.h"
 
-void sub_141fcfde0(void *a1, struct s_140faa740_0 *a2, struct s_141fcfde0_2 *a3)
+uint64_t sub_141fcfde0(void *a1, struct s_140faa740_0 *a2, struct s_141fcfde0_2 *a3)
 {
     uint64_t v1;
     struct s_141fcfde0_32 *v2;
@@ -29,5 +29,5 @@ void sub_141fcfde0(void *a1, struct s_140faa740_0 *a2, struct s_141fcfde0_2 *a3)
         __unknown("unlifted vcvtph2ps",   v4,   &v6);
         VTCALL(v5, 33)(a1, a2, a3, v6);
     }
-    sub_141509f20(a1, a2, a3); return;
+    return sub_141509f20(a1, a2, a3);
 }

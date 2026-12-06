@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/145669bb3.h"
 
-void sub_145669bb3(uint64_t a1, uint64_t a2, uint64_t a3)
+uint64_t sub_145669bb3(uint64_t a1, uint64_t a2, uint64_t a3)
 {
     uint128_t v1;
 
     v1 = (((uint128_t)a1 << 64) | a2) / (uint128_t)a3;
     if ((uint128_t)(uint64_t)v1 != v1) __trap("de");
-    return;
+    return v1;
 }

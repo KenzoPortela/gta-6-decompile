@@ -11,29 +11,29 @@ struct class_14619b6d0 *class_14619b6d0::deleting_dtor(uint32_t a2)
 {
     uint64_t v1, v2, v3;
 
-    this->vt = ((struct class_14619b6d0_vtbl *)((void *)&g_14619b6d0));
-    sub_14087d240(((struct s_1400598b0_0 *)(((char *)((void *)this)) + 48)));
+    this->vt = (void *)&g_14619b6d0;
+    sub_14087d240((void *)this + 48);
     v1 = this->f0x38_64;
     if (v1 != 0) {
         sub_144d9c130(v1);
     }
     this->f0x38_64 = 0;
-    sub_14228a8c0(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 32)));
+    sub_14228a8c0((void *)this + 32);
     v2 = this->f0x28_64;
     if (v2 != 0) {
         sub_144d9c130(v2);
     }
     this->f0x20_32 = 0;
     this->f0x28_64 = 0;
-    this->vt = ((struct class_14619b6d0_vtbl *)((void *)&g_14619b760));
-    sub_140005570(((struct s_140005570_0 *)(((char *)((void *)this)) + 16)));
+    this->vt = (void *)&g_14619b760;
+    sub_140005570((void *)this + 16);
     v3 = this->f0x18_64;
     if (v3 != 0) {
         sub_144d9c130(v3);
     }
     this->f0x18_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 80);
     }
     return this;
 }

@@ -90,6 +90,7 @@ int32_t sub_142d590c0(uint32_t a1)
     struct s_142d590c0_33 *v1;
     struct s_142d590c0_34 *v2;
     struct s_142d590c0_35 *v3;
+    uint32_t v4;
     uint32_t local_14;
 
     v1 = (struct s_142d590c0_33 *)sub_144efb270(a1);
@@ -106,8 +107,9 @@ int32_t sub_142d590c0(uint32_t a1)
             return 0;
         }
     }
+    v4 = (rdi & 0xffffffffffffff00) | 1;
     if ((uint8_t)sub_141d6e4e0(v2, 0xffffffff, 1) != 0) {
-        return (rdi & 0xffffffffffffff00) | 1;
+        return v4;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

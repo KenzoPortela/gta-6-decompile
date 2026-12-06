@@ -17,7 +17,7 @@ float class_1464a4f80__vf96(uint64_t a1, struct s_1420412f0_1 *a2)
     if (v1 == 0) {
         v2 = 0x40600000;
     } else {
-        ((void (*)(FD_ANYARGS))sub_141124880)(sub_144e2d5a0(v1 + 5264, a2, local_c, 2, 0),   &v3);
+        sub_141124880(sub_144e2d5a0(v1 + 5264, a2, local_c, 2, 0),   &v3);
         v2 = as_u32(as_f32((uint32_t)v3) + 3.5f);
     }
     return as_f32(v2);

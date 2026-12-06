@@ -20,6 +20,7 @@ uint64_t sub_1455311d0(struct s_1455311d0_0 *a1, void *a2, void *a3, uint32_t a4
     uint8_t v21;
     struct s_1456e9e70_0 *v23;
     struct s_1455311d0_37 *v26;
+    struct s_1455311d0_0 *v27;
 
     v1 = a4;
     for (;;) {
@@ -129,11 +130,13 @@ uint64_t sub_1455311d0(struct s_1455311d0_0 *a1, void *a2, void *a3, uint32_t a4
             if (v26 == NULL) break;
             goto continue_1455312d5;
         }
-        return ((fn_t)v17)((void *)v16 + 16, a2, a3, v1);
+        v27 = (void *)v16 + 16;
+        return ((fn_t)v17)(v27, a2, a3, v1);
     continue_1455312d5:
         v17 = *(uint64_u *)(v26->f0x10_64 + 32);
         if (v17 != (uint64_t)sub_1455311d0) {
-            return ((fn_t)v17)((void *)v26 + 16, a2, a3, v1);
+            v27 = (void *)v26 + 16;
+            return ((fn_t)v17)(v27, a2, a3, v1);
         }
         a1 = (void *)v26 + 16;
     }

@@ -5,7 +5,6 @@
 #include "unsorted/141408da0.h"
 #include "unsorted/14231ecd0.h"
 #include "unsorted/14239abd0.h"
-uint64_t g_146c59924(FD_ANYARGS);
 
 uint64_t sub_143e35c40(uint64_t a1, uint32_t a2)
 {

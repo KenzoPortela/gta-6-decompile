@@ -103,11 +103,13 @@ void sub_143d38640(struct s_143d38640_0 *a1)
         v22 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v21, v21, 0, 2, 4, 6), v_shuffle32x4(v21, v21, 1, 3, 5, 7)));
         if (-0.7f > v22) {
             a1->f0x208_8 = 1;
-            break;
+            sub_1451f5410(local_c38);
+            return;
         }
         if (v22 > 0.7f) {
             a1->f0x209_8 = 1;
-            break;
+            sub_1451f5410(local_c38);
+            return;
         }
     continue_b22:
         sub_14033c5e0(local_c68);

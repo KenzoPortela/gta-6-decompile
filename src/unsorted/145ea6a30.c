@@ -3,10 +3,10 @@
 #include "unsorted/145ea6a30.h"
 #include "unsorted/141a625a0.h"
 
-void sub_145ea6a30(void)
+uint64_t sub_145ea6a30(void)
 {
     *(uint64_u *)&g_147446228 = 127;
     *(uint64_u *)&g_147446220 = 0xffffffff00000000;
     *(uint32_u *)&g_147446230 = 0;
-    return;
+    return 0xffffffff00000000;
 }

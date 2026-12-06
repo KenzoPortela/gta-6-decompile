@@ -19,7 +19,7 @@ struct class_1465b95d0 { union { struct class_1465b95d0_vtbl *vt; uint64_t f0x0_
 struct class_1465b95d0 * ctor(struct class_146646b00 *a2); struct class_1465b95d0 * deleting_dtor(uint32_t a2); void dtor();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465b95d0) == 1040, "");
+_Static_assert(sizeof(struct class_1465b95d0) == 1640, "");
 struct s_1442389f0_32 {
     uint8_t _pad_0x0[8];
     uint64_t f0x8_64;
@@ -55,11 +55,11 @@ uint64_t sub_144238850(struct class_1465c0020 *a1);
 int32_t sub_1442388c0(struct class_146646b00 *a1, uint64_t a2);
 uint64_t sub_1442388d0(struct class_1465c0020 *a1);
 uint128_t sub_144238930(struct class_1465c0020 *a1);
-void sub_1442389f0(void);
+uint64_t sub_1442389f0(void);
 uint128_t sub_144238a10(void *a1);
 int8_t sub_144238a30(struct class_146646b00 *a1);
 void sub_144238a40(struct class_1465c0020 *a1);
-void sub_144238af0(struct class_1465c0020 *a1);
+uint64_t sub_144238af0(struct class_1465c0020 *a1);
 
 #ifdef __cplusplus
 }

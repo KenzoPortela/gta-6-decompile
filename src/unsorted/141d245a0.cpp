@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141d245a0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/1401379f0.h"
 #include "unsorted/140269d30.h"
 #include "unsorted/14049e200.h"
@@ -25,12 +25,10 @@ void sub_141d245a0(struct s_141d245a0_0 *a1)
     }
     v3 = (struct class_14633d7c0 *)a1->f0x58_64;
     if (v3 != NULL) {
-        v4 = v3->f0x8_32;
-        v3->f0x8_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
         if (v4 == 1) {
             v3->vt->vf1(v3);
-            v5 = v3->f0xc_32;
-            v3->f0xc_32 = v5 - 1;
+            v5 = atomic_add32((uint64_t)&v3->f0xc_32, 0xffffffff);
             if (v5 == 1) {
                 v3->vt->vf2(v3);
             }
@@ -41,7 +39,7 @@ void sub_141d245a0(struct s_141d245a0_0 *a1)
         v6 = (struct class_14633d7c0 *)sub_144f97130(24);
         if (v6 != NULL) {
             v6->f0x8_64 = 0x100000001;
-            v6->vt = ((struct class_14633d7c0_vtbl *)((void *)&g_14633d7c0));
+            v6->vt = (void *)&g_14633d7c0;
             v6->f0x10_64 = (uint64_t)v1;
             a1->f0x58_64 = (uint64_t)v6;
             return;

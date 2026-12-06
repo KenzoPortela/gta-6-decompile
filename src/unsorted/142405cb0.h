@@ -15,6 +15,7 @@ extern "C" {
 #define s_142406e40_32 s_140080cb0_32
 #define s_1424070c0_32 s_140001440_32
 #define s_142407650_32 s_140001440_32
+#define s_1409519a0_0 s_140318010_0
 #define s_140a078d0_0 s_1404cd4d0_0
 
 #define FD_SLOTS_class_1461dcf60 FD_SLOTS_class_1461d20b0
@@ -60,6 +61,7 @@ _Static_assert(sizeof(struct s_142406cd0_32) == 40, "");
 struct class_1461dccc0;
 struct class_1461dcec0;
 struct class_1461dcf60;
+struct s_140318010_0;
 struct s_1404cd4d0_0;
 #define s_142405cf0_0 class_1461d7020
 struct class_1461d7020;
@@ -75,10 +77,10 @@ extern const uint8_t g_1461dcec0[];
 extern const uint8_t g_1461dcf60[];
 
 uint64_t sub_142405cb0(struct class_1461dccc0 *a1);
-int8_t sub_142405cf0(struct s_142405cf0_0 *a1, void *a2);
-void sub_142405db0(struct s_140a078d0_0 *a1);
+void sub_142405cf0(struct s_142405cf0_0 *a1, void *a2);
+uint64_t sub_142405db0(struct s_140a078d0_0 *a1);
 void sub_1424063f0(struct s_1424063f0_0 *a1);
-void sub_142406640(void *a1);
+struct s_1409519a0_0 *sub_142406640(void *a1);
 int32_t sub_142406670(struct class_1461dcec0 *a1, uint64_t a2);
 void sub_142406c30(struct s_142406c30_0 *a1);
 void sub_142406c80(struct s_142406c80_0 *a1);

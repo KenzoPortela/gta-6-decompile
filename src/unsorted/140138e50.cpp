@@ -3,9 +3,9 @@
 #include "unsorted/140138e50.h"
 #include "unsorted/140138e80.h"
 
-void sub_140138e50(void *a1, struct class_146677800 *a2, uint32_t a3)
+uint64_t sub_140138e50(void *a1, struct class_146677800 *a2, uint32_t a3)
 {
-    ((struct class_146677800 *)(a2))->vf23(a3, *(uint32_u *)a1); return;
+    return ((struct class_146677800 *)(a2))->vf23(a3, *(uint32_u *)a1);
 }
 
 uint64_t class_146677800::vf23(int32_t a2, uint128_t a3)

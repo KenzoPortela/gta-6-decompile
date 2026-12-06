@@ -8,7 +8,7 @@ void class_1463a3dd0::vf1()
 {
     void *v1;
 
-    sub_14552b5f0(((struct class_146622ef0 *)(((char *)((void *)this)) + 88)));
+    sub_14552b5f0((void *)this + 88);
     v1 = (void *)this->f0x18_64;
     if (v1 == NULL) {
         return;

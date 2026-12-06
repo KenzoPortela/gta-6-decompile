@@ -14,7 +14,7 @@ void sub_1408812a0(struct s_1408812a0_0 *a1, struct s_1408812a0_1 *a2)
     struct s_1408812a0_32 *v1;
     uint32_t v2, v4, v12;
     struct s_1408e08a0_0 *v3, *v5, *v7, *v8, *v13;
-    uint64_t v6, v9, v10, v11, v14;
+    uint64_t v6, v9, v10, v11, v14, v15;
     uint64_t local_48;
 
     *(uint128_t *)((void *)a1 + 96) = *(uint128_t *)((void *)a1 + 80);
@@ -58,11 +58,12 @@ void sub_1408812a0(struct s_1408812a0_0 *a1, struct s_1408812a0_1 *a2)
     v12 = a1->f0x14_32;
     if (v12 != 0) {
         v13 = (struct s_1408e08a0_0 *)a1->f0x18_64;
-        v14 = 0;
+        v14 = ((uint64_t)v12 << 6) + ((uint64_t)v12 << 7);
+        v15 = 0;
         do {
-            *(uint64_u *)((void *)v13 + v14 + 128) = 5;
-            v14 = v14 + 192;
-        } while (((uint64_t)v12 << 6) + ((uint64_t)v12 << 7) != v14);
+            *(uint64_u *)((void *)v13 + v15 + 128) = 5;
+            v15 = v15 + 192;
+        } while (v14 != v15);
     }
     a1->f0x14_32 = 0;
     return;

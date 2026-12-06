@@ -6,6 +6,7 @@
 #include "unsorted/140018d40.h"
 #include "unsorted/140188d30.h"
 #include "unsorted/140323f60.h"
+#include "unsorted/14043a470.h"
 #include "unsorted/144d9dab0.h"
 #include "unsorted/1452d2330.h"
 #include "unsorted/1452d2550.h"
@@ -16,11 +17,12 @@ struct s_1452d2390_0 *sub_1452d2390(struct s_1452d2390_0 *a1, struct s_1452d2390
     struct s_1452d2550_1 *v2;
     struct s_1452d2390_33 *v4;
     struct s_1452d2390_34 *v5;
-    uint32_t v6, v7, v13, v15, v16;
+    uint32_t v6, v7, v13, v15, v16, v20;
     void *v8, *v10, *v17;
-    uint64_t v9, v18, v19;
+    uint64_t v9, v19, v21;
     uint16_t v11, v12, v14;
-    bool v20;
+    uint8_t v18;
+    bool v22;
 
     a1->f0x0_32 = a2->f0x0_32;
     a1->f0x10_64 = 0;
@@ -62,16 +64,15 @@ struct s_1452d2390_0 *sub_1452d2390(struct s_1452d2390_0 *a1, struct s_1452d2390
         }
         v16 = ((uint64_t)v10 - v9) / v7;
         v17 = v8 + (v16 >> 3);
-        *(uint8_t *)v17 = *(uint8_t *)v17 & ~(uint8_t)((uint32_t)1 << ((uint8_t)v16 & 7));
-        v18 = v5->f0x20_64;
-        v5->f0x10_32 = v5->f0x10_32 - 1;
+        v18 = atomic_and8((uint64_t)v17, (uint8_t)~(uint8_t)((uint32_t)1 << ((uint8_t)v16 & 7)));
+        v19 = v5->f0x20_64;
+        v20 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
         for (;;) {
-            *(uint32_u *)(v5->f0x0_64 + v5->f0x8_32 * v16) = v18;
-            v19 = v5->f0x20_64;
-            v20 = v18 == v19;
-            v5->f0x20_64 = v20 ? ((v18 & 0xffffffff00000000) | v16) + 0x100000000 : v19;
-            if (v18 != v19) {
-                v18 = v20 ? v18 : v19;
+            *(uint32_u *)(v5->f0x0_64 + v5->f0x8_32 * v16) = v19;
+            v21 = atomic_cas64((uint64_t)&v5->f0x20_64, v19, ((v19 & 0xffffffff00000000) | v16) + 0x100000000);
+            v22 = v19 == v21;
+            if (v19 != v21) {
+                v19 = v22 ? v19 : v21;
             } else {
                 break;
             }

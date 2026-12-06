@@ -63,12 +63,10 @@ int8_t sub_145be7410(void *a1, void *a2)
         L_b14:
             v8 = *(ptr_u *)&local_38[8];
             if (v8 != NULL) {
-                v9 = v8->f0x8_32;
-                v8->f0x8_32 = v9 - 1;
+                v9 = atomic_add32((uint64_t)&v8->f0x8_32, 0xffffffff);
                 if (v9 == 1) {
                     v8->vt->vf1(v8,   &v2);
-                    v10 = v8->f0xc_32;
-                    v8->f0xc_32 = v10 - 1;
+                    v10 = atomic_add32((uint64_t)&v8->f0xc_32, 0xffffffff);
                     if (v10 == 1) {
                         v8->vt->vf2(v8,   &v2);
                     }
@@ -80,11 +78,11 @@ int8_t sub_145be7410(void *a1, void *a2)
     }
     v11 = *(uint16_u *)&local_58[26];
     if (v11 != 0) {
-        ((void (*)(FD_ANYARGS))sub_141c2aea0)(*(uint64_u *)&local_58[16], v11,   &v2);
+        sub_141c2aea0(*(uint64_u *)&local_58[16], v11,   &v2);
     }
     v12 = *(uint16_u *)&local_58[10];
     if (v12 != 0) {
-        ((void (*)(FD_ANYARGS))sub_141c2aea0)(*(uint64_u *)local_58, v12,   &v2);
+        sub_141c2aea0(*(uint64_u *)local_58, v12,   &v2);
     }
     if (v4 != 0) {
         return 1;

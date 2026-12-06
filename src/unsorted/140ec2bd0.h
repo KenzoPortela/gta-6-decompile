@@ -28,22 +28,22 @@ extern "C" {
 #define s_140ec35c0_45 s_1404edde0_35
 #define s_140ec2bd0_33 s_140001440_32
 #define s_140ec2bd0_34 s_140bb0dc0_35
-#define s_140ec2bd0_35 s_140003ab0_36
+#define s_140ec2bd0_35 s_140001140_32
 #define s_140ec2bd0_37 s_140054f30_32
 #define s_140ec2f70_0 s_140ec2de0_0
 #define s_140ec3020_0 s_140ec2de0_0
 #define s_140ec33d0_0 s_140ec2de0_0
 #define s_140ec3480_0 s_140ec2de0_0
 #define s_140ec2de0_33 s_140001440_34
-#define s_140ec2f70_32 s_140003ab0_36
+#define s_140ec2f70_32 s_140001140_32
 #define s_140ec2f70_33 s_140081150_36
-#define s_140ec3040_32 s_140003ab0_36
+#define s_140ec3040_32 s_140001140_32
 #define s_140ec32a0_34 s_140378240_35
 #define s_140ec3480_32 s_140080650_33
 #define s_140ec3480_33 s_140051d40_34
 #define s_140ec3480_34 s_140081150_36
 #define s_140ec35c0_32 s_140001550_32
-#define s_140ec35c0_33 s_140003ab0_36
+#define s_140ec35c0_33 s_140001140_32
 #define s_140ec35c0_34 s_1400e7bc0_33
 #define s_140ec35c0_39 s_140049ac0_32
 #define s_140ec35c0_40 s_14004a9e0_33
@@ -58,7 +58,7 @@ extern "C" {
 #define s_140ec5350_0 s_140ec3e70_0
 #define s_140ec5660_0 s_140ec3e70_0
 #define s_140ec3e70_33 s_1402eb9d0_33
-#define s_140ec3e70_37 s_140003ab0_36
+#define s_140ec3e70_37 s_140001140_32
 #define s_140ec3e70_38 s_1400c0460_34
 #define s_140ec3e70_40 s_1403f0580_32
 #define s_140ec3e70_41 s_14000b0e0_35
@@ -77,7 +77,7 @@ extern "C" {
 #define s_140ec50f0_34 s_1402f1900_34
 #define s_140ec50f0_35 s_14000b5b0_33
 #define s_140ec5350_34 s_140051d40_34
-#define s_140ec5350_35 s_140003ab0_36
+#define s_140ec5350_35 s_140001140_32
 #define s_140ec5660_32 s_140080650_33
 #define s_140ec5660_34 s_14019bd50_35
 #define s_140ec5980_0 s_1401aded0_32
@@ -95,8 +95,8 @@ extern "C" {
 #define s_140ec6860_3 s_140005a50_0
 #define s_140ec6860_32 s_140006c10_32
 #define s_140ec6ff0_2 s_140051d40_34
-#define s_140ec6ff0_32 s_140003ab0_36
-#define s_140ec6ff0_33 s_140003ab0_36
+#define s_140ec6ff0_32 s_140001140_32
+#define s_140ec6ff0_33 s_140001140_32
 #define s_144eb41a0_0 s_1400016d0_33
 #define s_144eb5520_1 s_14006a390_1
 #define s_144eb5520_2 s_14006a390_1
@@ -474,7 +474,7 @@ int32_t sub_140ec6200(void *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t 
 void sub_140ec6570(struct s_140ec6570_0 *a1, struct s_144eb5520_2 *a2, struct s_144eb5520_1 *a3);
 int32_t sub_140ec65c0(uint64_t a1, uint64_t a2);
 void sub_140ec6620(struct s_140ec6620_0 *a1, void *a2);
-float sub_140ec6700(struct s_140ec6700_0 *a1, void *a2, void *a3, void *a4);
+void sub_140ec6700(struct s_140ec6700_0 *a1, void *a2, void *a3, void *a4);
 int32_t sub_140ec6860(struct s_140ec6860_0 *a1, struct s_140ec6860_1 *a2, struct s_140ec6860_2 *a3, struct s_140ec6860_3 *a4, uint64_t a5, uint64_t a6, uint32_t a7);
 void sub_140ec6ff0(struct s_140ec6ff0_0 *a1, struct s_140ec6ff0_1 *a2, struct s_140ec6ff0_2 *a3);
 void sub_140ec7650(uint64_t a1, uint32_t a2);

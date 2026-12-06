@@ -64,7 +64,7 @@ void sub_140193010(struct s_140193010_0 *a1, struct s_140193010_1 *a2)
                     }
                     *(ptr_u *)v11 = (void *)&g_149975278;
                     a1->f0xe9_8 = a1->f0xe9_8 | 0x10;
-                    if ((uint8_t)VCALL(v1, 5)(v1, 1)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 5))(v1, 1)   != 0) {
                         sub_1400935d0(a1);
                         a1->f0xe9_8 = a1->f0xe9_8 | 2;
                         sub_144f23ee0(a1);

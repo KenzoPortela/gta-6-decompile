@@ -12,7 +12,7 @@ struct s_140052c00_37;
 struct s_1400065c0_32;
 
 void sub_1432dbe00(void *a1, void *a2);
-void sub_1432dbe20(struct s_1432dbe20_0 *a1, struct s_1432dbe20_1 *a2);
+uint64_t sub_1432dbe20(struct s_1432dbe20_0 *a1, struct s_1432dbe20_1 *a2);
 void *sub_1432dbe40(void *a1);
 void *sub_1432dbe70(void *a1);
 

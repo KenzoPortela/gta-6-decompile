@@ -5,7 +5,7 @@
 #include "unsorted/1400189b0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14438ea50(struct s_14438ea50_0 *a1, uint32_t a2, uint64_t a3)
+void sub_14438ea50(struct s_14438ea50_0 *a1, uint32_t a2)
 {
     void *v1, *v3, *v6, *v7, *v11;
     uint32_t v2, v10;
@@ -35,8 +35,7 @@ void sub_14438ea50(struct s_14438ea50_0 *a1, uint32_t a2, uint64_t a3)
         do {
             v9 = *(ptr_u *)(v3 + v8);
             if (v9 == NULL) goto continue_b12;
-            v10 = v9->f0x10_32;
-            v9->f0x10_32 = v10 - 1;
+            v10 = atomic_add32((uint64_t)&v9->f0x10_32, 0xffffffff);
             if (v10 == 1) {
                 VCALL(v9, 0)(v9, 1);
             }

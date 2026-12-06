@@ -47,7 +47,7 @@ uint64_t sub_141966de0(struct s_141966de0_0 *a1, uint64_t a2)
     v3 = 0;
     for (;;) {
         v4 = *(uint64_u *)(a1->f0x0_64 + v2);
-        if ((uint32_t)((fn_t)v1)(a2, v4 == 0 ? (uint64_t)"value" : v4)   == 0) break;
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(a2, v4 == 0 ? (uint64_t)"value" : v4)   == 0) break;
         v3 = v3 + 1;
         if (v3 >= a1->f0x8_16) {
             return 0;

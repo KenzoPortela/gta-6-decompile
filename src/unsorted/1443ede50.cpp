@@ -28,12 +28,14 @@ int32_t class_14661d110::vf4(struct s_14004dc20_0 *a2)
     v4 = v3->f0x10_32;
     v5 = (struct s_1443ede50_32 *)v3->f0x8e8_64;
     if (((v5 == NULL) | !((v4 >> 11) & 1)) != 1) {
-        return sub_14362a530(v1, v5);
+        v2 = v5;
+        return sub_14362a530(v1, v2);
     }
     if (((uint8_t)v4 & 0x20) == 0) {
         v6 = NULL;
     } else {
         v6 = (struct s_1443ede50_32 *)v3->f0x898_64;
     }
-    return sub_14362a530(v1, ((struct s_1400016d0_33 *)(v6 != NULL ? (uint64_t)v6 : (uint64_t)v2)));
+    v2 = v6 != NULL ? v6 : v2;
+    return sub_14362a530(v1, v2);
 }

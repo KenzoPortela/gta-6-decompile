@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/1410bca00.h"
 #define s_142a4d330_0 s_141df72d0_0
-#define s_142a4d290_32 s_140003c30_33
+#define s_142a4d290_16 s_140003c30_33
 #define s_142a4d2c0_1 s_140003c30_33
 
 #define FD_SLOTS_class_146318dd0 FD_SLOTS_class_14630e580
@@ -37,6 +37,7 @@ struct class_14659e650;
 struct s_141df72d0_0;
 struct s_142a4d010_0;
 struct s_140003c30_33;
+struct s_140003c30_33;
 struct s_141df72d0_0;
 
 extern const uint8_t g_146318dd0[];
@@ -54,16 +55,16 @@ void sub_142a4d0e0(uint64_t a1, struct class_146318e00 *a2);
 int8_t class_146318e00__vf1(uint64_t a1, void *a2);
 void *class_146318e00__vf2(uint64_t a1, void *a2);
 void *sub_142a4d170(uint64_t a1, void *a2);
-void sub_142a4d190(void);
+struct class_146318dd0 *sub_142a4d190(void);
 void sub_142a4d1d0(uint64_t a1, struct class_146318dd0 *a2);
 int8_t class_146318dd0__vf1(uint64_t a1, void *a2);
 void *class_146318dd0__vf2(uint64_t a1, void *a2);
 struct class_14659e650 *class_146318dd0__vf5(void);
 void sub_142a4d270(uint64_t a1, struct class_14630e580 *a2);
 struct class_14659e650 *sub_142a4d280(void);
-void sub_142a4d290(void);
+struct s_142a4d290_16 *sub_142a4d290(void);
 uint128_t sub_142a4d2c0(uint128_t a1, struct s_142a4d2c0_1 *a2);
-void sub_142a4d2e0(void);
+struct s_141df72d0_0 *sub_142a4d2e0(void);
 void sub_142a4d310(uint64_t a1, struct s_141df72d0_0 *a2);
 void sub_142a4d320(uint64_t a1, struct s_142a4d330_0 *a2);
 void sub_142a4d330(struct s_142a4d330_0 *a1);

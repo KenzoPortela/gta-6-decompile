@@ -11,11 +11,11 @@ void class_146632880::vf9()
     uint32_t local_8;
 
     if (this->f0x40_64 != 0 && this->f0x38_64 != 0) {
-        v1 = ((char *)((void *)this)) + 112;
+        v1 = (void *)this + 112;
         local_10 = (uint64_t)v1;
         local_18 = (uint64_t)v1;
         local_8 = 1;
-        sub_140181070(((struct class_1466327a0 *)(this)));
+        ((struct class_1466327a0 *)(this))->sub_140181070();
     }
     return;
 }

@@ -22,9 +22,9 @@ int32_t sub_1431a4fd0(struct class_14655f2f0 *a1, uint32_t a2, float a3, uint64_
     uint32_t v1, v4;
     uint128_t v2, v5;
     struct s_1431a4fd0_34 *v3;
-    uint64_t v6, v7, v8;
-    struct s_1431a4fd0_35 *v9;
-    struct s_1431a4fd0_36 *v10;
+    uint64_t v6, v7, v8, v9, v10;
+    struct s_1431a4fd0_35 *v11;
+    struct s_1431a4fd0_36 *v12;
     uint8_t local_170[72];
     uint64_t local_128;
     uint8_t local_118[24];
@@ -48,14 +48,16 @@ int32_t sub_1431a4fd0(struct class_14655f2f0 *a1, uint32_t a2, float a3, uint64_
             v6 = (uint64_t)v3->f0x1c_32 & 0x7fffffff;
             if (v6 != 0) {
                 v7 = v3->f0x20_64;
-                v8 = 0;
+                v8 = v7 == 1 ? 0 : v7 + (uint64_t)v3 + 32;
+                v9 = (v6 << 4) + (v6 << 6);
+                v10 = 0;
                 do {
-                    if (*(uint32_u *)((v7 == 1 ? 0 : v7 + (uint64_t)v3 + 32) + v8 + 64) == v4) {
+                    if (*(uint32_u *)(v8 + v10 + 64) == v4) {
                         sub_143ed1b90(a1, v5);
                         break;
                     }
-                    v8 = v8 + 80;
-                } while ((v6 << 4) + (v6 << 6) != v8);
+                    v10 = v10 + 80;
+                } while (v9 != v10);
             }
         } else if (v3->f0x28_8 == 1) {
             sub_143ed1b90(a1, v5);
@@ -67,9 +69,9 @@ int32_t sub_1431a4fd0(struct class_14655f2f0 *a1, uint32_t a2, float a3, uint64_
         sub_14521d3d0(local_118, local_170, local_d8, 144, 1);
         *(ptr_u *)&local_118[16] = (void *)&g_14ab6cf90;
         sub_14521d490(a1, local_118, __noarg);
-        v9 = *(ptr_u *)&local_118[8];
-        v10 = (struct s_1431a4fd0_36 *)v9->f0x0_64;
-        v1 = (uint32_t)sub_140005d30(*(uint64_u *)local_118, v10, v9->f0x30_32, v10->f0x4_32, v10->f0x0_32, a4);
+        v11 = *(ptr_u *)&local_118[8];
+        v12 = (struct s_1431a4fd0_36 *)v11->f0x0_64;
+        v1 = (uint32_t)sub_140005d30(*(uint64_u *)local_118, v12, v11->f0x30_32, v12->f0x4_32, v12->f0x0_32, a4);
         sub_144e3f350(local_118);
         sub_14521d280(local_170);
     }

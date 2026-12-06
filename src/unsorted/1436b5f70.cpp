@@ -5,7 +5,7 @@
 #include "unsorted/140080df0.h"
 #include "unsorted/1400ff240.h"
 #include "unsorted/140329f40.h"
-#include "unsorted/1408d06b0.h"
+#include "unsorted/140439a60.h"
 #include "unsorted/1409c7b80.h"
 #include "unsorted/1413c4300.h"
 #include "unsorted/1430c5850.h"
@@ -34,7 +34,7 @@ int32_t class_1464ae500::vf74(void *a2)
     if (v2 == NULL) {
         v3 = 77;
     } else {
-        v4 = (struct s_1413c4a40_0 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v2->f0x650_64)), 132);
+        v4 = (struct s_1413c4a40_0 *)sub_144f3ea40(v2->f0x650_64, 132);
         if (v4 == NULL) {
             v3 = 65;
         } else {
@@ -70,7 +70,7 @@ int32_t class_1464ae500::vf74(void *a2)
                 if (!v8) {
                     v10 = v6->f0xfaa0_32;
                     if ((uint8_t)sub_1409c7c50(v6, (uint32_t)v10) != 0) {
-                        if ((uint8_t)sub_1430c5850(((char *)((void *)v6)) + (int64_t)v10 * 1744 + 0xfac0, this->f0x24_32) != 0) {
+                        if ((uint8_t)sub_1430c5850((void *)v6 + (int64_t)v10 * 1744 + 0xfac0, this->f0x24_32) != 0) {
                             return 1;
                         }
                     }

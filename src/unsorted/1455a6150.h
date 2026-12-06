@@ -29,7 +29,7 @@ _Static_assert(sizeof(struct s_1455a6150_39) == 24, "");
 #define s_1455a6150_0 class_1466d0d20
 struct class_1466d0d20;
 
-float sub_1455a6150(struct s_1455a6150_0 *a1, void *a2, void *a3, float a4, uint32_t a5, uint8_t a6);
+void sub_1455a6150(struct s_1455a6150_0 *a1, void *a2, void *a3, float a4, uint32_t a5, uint8_t a6);
 
 #ifdef __cplusplus
 }

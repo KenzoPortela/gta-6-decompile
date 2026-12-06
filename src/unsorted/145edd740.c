@@ -15,7 +15,7 @@ float class_14641a8f0__vf0(struct class_14641a8f0 *self, void *a2, struct s_1452
 
     v1 = (void *)self->f0x20_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 1)(v1, a3)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, a3)   == 0) {
             v2 = self->f0x18_32;
             *(uint32_u *)a2 = v2;
             return as_f32(v2);

@@ -18,7 +18,8 @@ int8_t sub_141643b20(struct s_141643b20_0 *a1)
     struct s_141643b20_32 *v4;
     uint16_t v5;
     bool v7;
-    void *v8, *v9;
+    uint8_t v8;
+    void *v9, *v10;
     uint8_t local_f8[173];
 
     v1 = a1->f0x8_32;
@@ -33,22 +34,26 @@ int8_t sub_141643b20(struct s_141643b20_0 *a1)
     }
     v5 = v4->f0x8_16;
     v6 = v1 >> 16;
-    v7 = v4->f0x48_16 != 0;
-    if (v6 >= v5 || ((v5 != 0) | v7) == 0) {
+    v7 = v5 != 0;
+    v8 = v4->f0x48_16 != 0;
+    if (v6 >= v5) {
         return 1;
     }
-    v8 = (void *)v4->f0x0_64;
-    if (v8 == NULL) {
+    if ((v7 | v8) == 0) {
         return 1;
     }
-    v9 = v8 + (uint64_t)v6 * 52;
-    if (*(uint8_t *)(v9 + 44) <= 2 || a1->f0xe_8 == 1) {
+    v9 = (void *)v4->f0x0_64;
+    if (v9 == NULL) {
+        return 1;
+    }
+    v10 = v9 + (uint64_t)v6 * 52;
+    if (*(uint8_t *)(v10 + 44) <= 2 || a1->f0xe_8 == 1) {
         sub_141643c10(local_f8);
         *(uint8_t *)&local_f8[168] = a1->f0x4_8 ^ 1;
         *(uint32_u *)&local_f8[40] = a1->f0x0_32;
         *(uint8_t *)&local_f8[171] = a1->f0xd_8;
         *(uint8_t *)&local_f8[172] = a1->f0xc_8;
-        sub_141309ce0(v3, v9, local_f8, 1);
+        sub_141309ce0(v3, v10, local_f8, 1);
         sub_1411536a0(local_f8);
     }
     return 1;

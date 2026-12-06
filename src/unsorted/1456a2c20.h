@@ -240,7 +240,7 @@ struct s_1456a3260_0;
 extern const uint8_t g_146202d10[];
 
 struct s_1456a2c20_0 *sub_1456a2c20(struct s_1456a2c20_0 *a1);
-uint128_t sub_1456a30e0(void *a1);
+void sub_1456a30e0(void *a1);
 void sub_1456a30f0(struct s_1456a30f0_0 *a1);
 void sub_1456a3120(struct s_1456a3120_0 *a1);
 struct s_1456a31b0_0 *sub_1456a31b0(struct s_1456a31b0_0 *a1);

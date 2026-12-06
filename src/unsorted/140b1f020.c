@@ -45,16 +45,22 @@ int32_t sub_140b1f080(struct s_140b1f080_0 *a1)
         return 0;
     }
     v1 = a1->f0xfa_8;
-    if (v1 == 0 || (v1 <= 8 && ((uint32_t)388 >> ((uint32_t)v1 & 0x1f)) & 1)) {
-        v2 = (void *)(sub_144db7a10(a1->f0x9c_32) + 784);
-        v3 = sub_144dd0c40(v2, 2, 5000, 0);
-        v4 = (rsi & 0xffffffffffffff00) | 1;
-        if ((uint8_t)v3 != 0) {
-            return v4;
+    if (v1 != 0) {
+        if (v1 > 8) {
+            return 0;
         }
-        if ((uint8_t)sub_144dd0c40(v2, 1, 5000, 0) != 0) {
-            return v4;
+        if (!(((uint32_t)388 >> ((uint32_t)v1 & 0x1f)) & 1)) {
+            return 0;
         }
+    }
+    v2 = (void *)(sub_144db7a10(a1->f0x9c_32) + 784);
+    v3 = sub_144dd0c40(v2, 2, 5000, 0);
+    v4 = (rsi & 0xffffffffffffff00) | 1;
+    if ((uint8_t)v3 != 0) {
+        return v4;
+    }
+    if ((uint8_t)sub_144dd0c40(v2, 1, 5000, 0) != 0) {
+        return v4;
     }
     return 0;
 }

@@ -67,7 +67,7 @@ int32_t sub_1440ec200(void)
         if (v1 == NULL) {
             v2 = 0;
         } else {
-            v2 = (uint32_t)v1->vt->vf21(v1, "CFQ7TTC0HX8W");
+            v2 = ((uint32_t (*)(FD_ANYARGS))v1->vt->vf21)(v1, "CFQ7TTC0HX8W");
         }
         sub_144d9dab0(&g_1498f84e0);
     } else {

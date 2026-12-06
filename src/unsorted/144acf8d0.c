@@ -103,7 +103,7 @@
 #include "unsorted/145e8d0a0.h"
 #include "unsorted/145e8d120.h"
 
-void sub_144acf8d0(void)
+uint64_t sub_144acf8d0(void)
 {
     uint64_t v1, v2, v3, v4, v5, v7, v8, v10, v12, v13, v21, v22, v23, v24;
     void *v6;
@@ -315,7 +315,7 @@ void sub_144acf8d0(void)
         if (v11 != 0) {
             v12 = (uint64_t)&g_14a92d6b0;
         } else {
-            sub_1455db994();
+            sub_1455db994(160);
             v12 = *(uint64_u *)&g_14abce390;
         }
     } else {
@@ -742,5 +742,5 @@ void sub_144acf8d0(void)
     *(uint32_u *)&g_14a943728 = 1;
     *(ptr_u *)&g_14a943730 = (void *)sub_145e8d120;
     *(ptr_u *)&g_14a943738 = (void *)&g_14a9436e0;
-    return;
+    return (uint64_t)&g_14a9436e0;
 }

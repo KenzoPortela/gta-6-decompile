@@ -25,15 +25,15 @@ void sub_145b47530(void)
     *(ptr_u *)&local_28[24] = (void *)sub_145955790;
     sub_141c86590(local_28, 0xeb5543d3, 0);
     v1 = *(ptr_u *)&g_149844898;
-    sub_1413ec8b0(sub_141549b40(v1->f0x628_32, v1->f0x630_64, 0x2f4335a5), 1);
+    sub_1413ec8b0(sub_141549b40(v1->f0x628_32, v1->f0x630_64, 0x2f4335a5), 1, 165);
     v2 = *(ptr_u *)&g_149844898;
-    sub_1413ec8b0(sub_141549b40(v2->f0x628_32, v2->f0x630_64, 0x8512cc92), 1);
+    sub_1413ec8b0(sub_141549b40(v2->f0x628_32, v2->f0x630_64, 0x8512cc92), 1, 146);
     *(ptr_u *)local_48 = local_49;
     *(ptr_u *)&local_48[8] = (void *)sub_14597f910;
     *(ptr_u *)&local_48[16] = (void *)sub_145955790;
     *(ptr_u *)&local_48[24] = (void *)sub_145955790;
     sub_141c86590(local_48, 0x7efc4eee, 0);
     v3 = *(ptr_u *)&g_149844898;
-    sub_1413ec8b0(sub_141549b40(v3->f0x628_32, v3->f0x630_64, 0x260f14aa), 1);
+    sub_1413ec8b0(sub_141549b40(v3->f0x628_32, v3->f0x630_64, 0x260f14aa), 1, 170);
     return;
 }

@@ -6,35 +6,35 @@
 #include "unsorted/142c11900.h"
 #include "unsorted/144d9a260.h"
 
-uint64_t sub_142c11450(struct s_142c11450_0 *a1, uint32_t a2, uint32_t a3, float a4, uint32_t a5, uint8_t a6)
+void sub_142c11450(struct s_142c11450_0 *a1, uint32_t a2, uint32_t a3, float a4, uint32_t a5, uint8_t a6)
 {
-    uint32_t v1, v4;
-    uint8_t v2, v8;
-    uint16_t v3;
-    void *v5, *v7, *v11, *v12, *v13, *v14, *v15, *v16, *v17, *v18, *v38, *v39, *v40, *v41, *v42, *v43,
-        *v44, *v45, *v66;
-    uint64_t v6, v9, v10, v21, v23, v31, v32, v48, v50, v58, v59, v65;
+    uint32_t v1, v5;
+    uint8_t v2, v3;
+    uint16_t v4;
+    void *v6, *v8, *v11, *v12, *v13, *v14, *v15, *v16, *v17, *v18, *v38, *v39, *v40, *v41, *v42, *v43,
+        *v44, *v45, *v65;
+    uint64_t v7, v9, v10, v21, v23, v31, v32, v48, v50, v58, v59;
     uint128_t v19, v20, v22, v24, v26, v30, v34, v37, v46, v47, v49, v51, v53, v57, v61, v64;
     v256_t v25, v27, v28, v29, v33, v35, v36, v52, v54, v55, v56, v60, v62, v63;
     uint32_t local_6c;
 
     v1 = a5;
     v2 = a6;
+    v3 = v2;
     sub_142c11900(a1, a2, a3);
-    v3 = a1->f0x78_16;
-    v4 = *(uint32_u *)&g_14abbef40;
-    v5 = (void *)a1->f0x70_64;
-    if (v3 != a1->f0x7a_16) {
-        v6 = v3;
-        v7 = v5;
-        v8 = v2;
+    v4 = a1->f0x78_16;
+    v5 = *(uint32_u *)&g_14abbef40;
+    v6 = (void *)a1->f0x70_64;
+    if (v4 != a1->f0x7a_16) {
+        v7 = v4;
+        v8 = v6;
     } else {
         local_6c = a3;
-        v9 = (uint64_t)v3 << 2;
-        v7 = (void *)sub_144d9c140(4, (v9 + 64) * 5);
-        v10 = v9 + ((uint64_t)v3 << 4);
-        memcpy(v7, v5, v10);
-        v11 = v7 + v10;
+        v9 = (uint64_t)v4 << 2;
+        v8 = (void *)sub_144d9c140(4, (v9 + 64) * 5);
+        v10 = v9 + ((uint64_t)v4 << 4);
+        memcpy(v8, v6, v10);
+        v11 = v8 + v10;
         v12 = v11 + 40;
         v13 = v11 + 60;
         v14 = v11 + 80;
@@ -105,6 +105,7 @@ uint64_t sub_142c11450(struct s_142c11450_0 *a1, uint32_t a2, uint32_t a3, float
         if (((uint8_t)(v50 >> 16) & 1) != 0) {
             *(uint32_u *)v41 = 0;
         }
+        v3 = v2;
         v52 = concat256_128(v_shuffle64x2((uint128_t)(uint64_t)v38, (uint128_t)(uint64_t)v39, 0, 2), v46);
         v53 = v_truncsats32to16x8(v_eq64x4(v52, v256(0, 0, 0, 0)));
         v54 = concat256_128(v_truncsats32to16x8(v52), v53);
@@ -136,21 +137,19 @@ uint64_t sub_142c11450(struct s_142c11450_0 *a1, uint32_t a2, uint32_t a3, float
         if (((uint8_t)(v_truncsats32to16x4(extract128_256(v_shuffle16x16(v60, v60, 0, 1, 2, 3, 4, 5, 4, 6, 8, 9, 10, 11, 12, 13, 12, 14), 128) ^ v64) >> 48) & 1) != 0) {
             *(uint32_u *)v45 = 0;
         }
-        if (v5 != NULL) {
-            sub_144d9c130(v5);
+        if (v6 != NULL) {
+            sub_144d9c130(v6);
         }
-        a1->f0x7a_16 = v3 + 16;
-        a1->f0x70_64 = (uint64_t)v7;
-        v6 = a1->f0x78_16;
-        v8 = v2;
+        a1->f0x7a_16 = v4 + 16;
+        a1->f0x70_64 = (uint64_t)v8;
+        v7 = a1->f0x78_16;
     }
-    v65 = (uint16_t)v6;
-    a1->f0x78_16 = v6 + 1;
-    v66 = v7 + v65 * 20;
-    *(uint32_u *)v66 = a2;
-    *(uint32_u *)(v66 + 4) = a3;
-    *(uint32_u *)(v66 + 8) = !(0.0f >= a4) ? v4 + (uint32_t)f32_to_i64_trunc(a4 * 1000.0f) : 0xffffffff;
-    *(uint32_u *)(v66 + 12) = v1;
-    *(uint8_t *)(v66 + 16) = v8;
-    return v65 * 5;
+    a1->f0x78_16 = v7 + 1;
+    v65 = v8 + (uint64_t)(uint16_t)v7 * 20;
+    *(uint32_u *)v65 = a2;
+    *(uint32_u *)(v65 + 4) = a3;
+    *(uint32_u *)(v65 + 8) = !(0.0f >= a4) ? v5 + (uint32_t)f32_to_i64_trunc(a4 * 1000.0f) : 0xffffffff;
+    *(uint32_u *)(v65 + 12) = v1;
+    *(uint8_t *)(v65 + 16) = v3;
+    return;
 }

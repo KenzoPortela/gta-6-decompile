@@ -30,7 +30,7 @@ struct s_14007c4d0_32;
 
 extern const uint8_t g_14654f550[];
 
-void class_14654d960__vf5(uint64_t a1, uint32_t a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7);
+int32_t class_14654d960__vf5(uint64_t a1, uint32_t a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7);
 int32_t sub_143daf510(struct s_143daf510_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4, uint32_t a5, uint64_t a6);
 int8_t sub_143daf870(struct class_14654f550 *a1, uint32_t a2, uint64_t a3, uint64_t a4, uint32_t a5, uint64_t a6);
 

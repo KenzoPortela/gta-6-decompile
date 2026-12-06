@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_144d08410_1 s_140adf960_34
-#define s_144d08410_34 s_140096f50_45
+#define s_144d08410_34 s_140096f50_41
 #define s_140ea9f40_0 s_14041fc70_0
 
 struct s_144d08410_2 {
@@ -27,7 +27,7 @@ struct s_14041fc70_0;
 struct s_140adf960_34;
 struct s_144d08410_2;
 
-void sub_144d08410(uint64_t a1, struct s_144d08410_1 *a2, struct s_144d08410_2 *a3, struct s_140ea9f40_0 *a4);
+uint64_t sub_144d08410(uint64_t a1, struct s_144d08410_1 *a2, struct s_144d08410_2 *a3, struct s_140ea9f40_0 *a4);
 
 #ifdef __cplusplus
 }

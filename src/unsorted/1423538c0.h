@@ -70,7 +70,7 @@ void sub_1423538c0(uint64_t a1, struct s_1423538c0_1 *a2);
 void sub_142353990(struct s_142353990_0 *a1, uint32_t a2);
 struct class_14659e650 *sub_142353a60(void);
 struct class_14659e650 *sub_142353a70(void);
-void sub_142353a80(void);
+struct s_142353b30_0 *sub_142353a80(void);
 void sub_142353ab0(uint64_t a1, struct s_142353b30_0 *a2);
 void sub_142353ac0(uint64_t a1, struct s_142353ac0_1 *a2);
 struct s_142353b30_0 *sub_142353b30(struct s_142353b30_0 *a1);

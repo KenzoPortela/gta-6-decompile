@@ -9,9 +9,9 @@
 struct s_145cb1050_16 *sub_145cb1050(struct class_146567010 *a1)
 {
     struct s_145cb1050_16 *v1;
-    uint32_t v2;
+    uint32_t v2, v4;
     uint64_t v3;
-    void *v4;
+    void *v5;
 
     v1 = (struct s_145cb1050_16 *)sub_144f97130(192);
     if (v1 != NULL) {
@@ -23,12 +23,13 @@ struct s_145cb1050_16 *sub_145cb1050(struct class_146567010 *a1)
     if (v2 != a1->f0x8_32) {
         v3 = v2;
     } else {
-        sub_145761eb0((void *)a1 + 8, (v2 > 1 ? v2 >> 1 : 1) + v2);
+        v4 = v2 >> 1;
+        sub_145761eb0((void *)a1 + 8, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = a1->f0xc_32;
     }
-    v4 = (void *)a1->f0x10_64;
+    v5 = (void *)a1->f0x10_64;
     a1->f0xc_32 = v3 + 1;
-    *(ptr_u *)(v4 + ((uint64_t)(uint32_t)v3 << 3)) = v1;
+    *(ptr_u *)(v5 + ((uint64_t)(uint32_t)v3 << 3)) = v1;
     v1->f0x0_64 = (uint64_t)sub_143fb4bd0;
     v1->f0x8_32 = 0;
     v1->f0xc_8 = 0;

@@ -7,7 +7,7 @@ int8_t sub_140063c70(struct s_140063c70_0 *a1, void *a2)
     uint32_t v1, v2;
 
     v1 = *(uint32_u *)a2;
-    if (__builtin_expect(!!(v1 > 4), 0)) {
+    if (v1 > 4) {
         return 1;
     }
     switch ((uint64_t)v1) {

@@ -29,7 +29,7 @@ struct class_146716440;
 #define s_144c3c670_0 class_146716440
 struct class_146716440;
 
-void sub_144c3c670(struct s_144c3c670_0 *a1);
+uint64_t sub_144c3c670(struct s_144c3c670_0 *a1);
 
 #ifdef __cplusplus
 }

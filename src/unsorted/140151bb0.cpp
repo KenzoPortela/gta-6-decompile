@@ -9,15 +9,15 @@
 #include "unsorted/145567f70.h"
 #include "unsorted/1455b06f0.h"
 
-void class_1462e68f0::vf64(uint8_t a2)
+uint64_t class_1462e68f0::vf64(uint8_t a2)
 {
     void *v1;
 
     if ((a2 & 1) == 0) {
-        sub_1455b06f0(this); return;
+        return sub_1455b06f0(this);
     }
     if (this->f0x28_64 == 0) {
-        sub_1455b06f0(this); return;
+        return sub_1455b06f0(this);
     }
     sub_1451f2e80(this);
     sub_145567f70(((void *)(this->f0x28_64)), this->f0x30_8);
@@ -32,5 +32,5 @@ void class_1462e68f0::vf64(uint8_t a2)
         this->vt->vf85(this);
         sub_1451f3530(((struct class_1462e6510 *)(this)));
     }
-    sub_1455b06f0(this); return;
+    return sub_1455b06f0(this);
 }

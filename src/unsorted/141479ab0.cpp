@@ -6,7 +6,7 @@
 #include "unsorted/141479b50.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1463093a0__vf10(uint64_t a1, struct s_141479b90_1 *a2)
+uint64_t class_1463093a0__vf10(uint64_t a1, struct s_141479b90_1 *a2)
 {
     uint128_t v1;
     uint8_t local_38[33];
@@ -22,5 +22,5 @@ void class_1463093a0__vf10(uint64_t a1, struct s_141479b90_1 *a2)
     v1 = *(uint128_u *)&local_38[8];
     *(uint128_u *)&g_146963c31 = *(uint128_u *)&local_38[17];
     *(uint128_u *)&g_146963c28 = v1;
-    return;
+    return (uint64_t)&g_146963c20;
 }

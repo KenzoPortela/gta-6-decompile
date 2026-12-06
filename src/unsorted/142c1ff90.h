@@ -13,7 +13,7 @@ _Static_assert(sizeof(struct class_146348050_vtbl) == 56, "");
     uint8_t _pad_0xd4[12];
 struct class_146348050 { union { struct class_146348050_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146348050 
 #ifdef __cplusplus
-struct class_146348050 * ctor(); void vf5();
+struct class_146348050 * ctor(); struct class_146348760 * vf5();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146348050) == 224, "");

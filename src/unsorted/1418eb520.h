@@ -3,19 +3,21 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1418eb880_0 s_1400199d0_0
-#define s_1418eb520_1 s_1401774e0_36
 #define s_1418eb520_35 s_140007210_32
 
 #define s_1418eb520_32 class_1462e6510
+#define s_1418eb880_0 class_14633aab0
+#define s_1418eb520_1 class_1463ca1c0
 #define s_1418eb520_33 class_146560330
 #define s_1418eb520_0 class_146655fc0
 #define s_1418eb520_34 class_14667eb80
 
 struct class_146651560;
 struct class_146655fc0;
-struct s_1401774e0_36;
-struct s_1400199d0_0;
+#define s_1418eb520_1 class_1463ca1c0
+struct class_1463ca1c0;
+#define s_1418eb880_0 class_14633aab0
+struct class_14633aab0;
 #define s_145296550_3 class_14667eb80
 struct class_14667eb80;
 

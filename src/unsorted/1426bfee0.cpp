@@ -5,6 +5,6 @@
 
 void *class_14627fc10::vf148(void *a2)
 {
-    *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 304);
+    *(uint128_t *)a2 = *(uint128_t *)((void *)this + 304);
     return a2;
 }

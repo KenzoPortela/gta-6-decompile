@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1453504a0.h"
 
-int32_t sub_1453504a0(float a1, void *a2, uint64_t a3, uint32_t a4)
+void sub_1453504a0(float a1, void *a2, uint64_t a3, uint32_t a4)
 {
     float v1, v2, v3, v4, v5, v6;
 
@@ -13,5 +13,5 @@ int32_t sub_1453504a0(float a1, void *a2, uint64_t a3, uint32_t a4)
     v5 = (float)(int64_t)(uint64_t)a4;
     v6 = f32_round_floor(v3);
     *(uint128_u *)a2 = v_shuffle32x4(v_ftosi_rtz32x4(v_shuffle32x4((uint128_t)as_u32(v6), (uint128_t)as_u32(f32_round_floor((v3 - v6) * v5)), 0, 4, 2, 3)), v_ftosi_rtz32x4(v_shuffle32x4((uint128_t)as_u32(v4), (uint128_t)as_u32(f32_round_floor((v2 - v4) * v5)), 0, 4, 2, 3)), 0, 4, 1, 5);
-    return a4;
+    return;
 }

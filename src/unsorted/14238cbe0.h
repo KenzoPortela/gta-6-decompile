@@ -42,7 +42,7 @@ uint64_t sub_14238cbe0(uint64_t a1, uint32_t a2);
 uint64_t sub_14238cc00(uint64_t a1, uint32_t a2);
 uint64_t sub_14238cc20(uint64_t a1, uint32_t a2);
 uint64_t class_1461c22c0__vf5(uint64_t a1, uint32_t a2);
-void sub_14238cc60(void);
+struct class_1461c22c0 *sub_14238cc60(void);
 void sub_14238cc90(uint64_t a1, struct class_1461c22c0 *a2);
 struct class_14659e650 *sub_14238cca0(void);
 struct class_14659e650 *sub_14238ccb0(void);

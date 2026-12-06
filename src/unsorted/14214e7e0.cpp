@@ -1,13 +1,12 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14214e7e0.h"
-#include "unsorted/1404b2e80.h"
 #include "unsorted/14072e590.h"
 #include "unsorted/1407db570.h"
 #include "unsorted/140d1a670.h"
 #include "unsorted/1453d8fb0.h"
 
-void class_146722bb0::vf7(void *a2)
+int8_t class_146722bb0::vf7(void *a2)
 {
     struct s_1453d8fb0_0 *v1;
     struct s_14214e7e0_32 *v2;
@@ -42,7 +41,7 @@ void class_146722bb0::vf7(void *a2)
     } else {
         v11 = 0;
         do {
-            *(uint16_u *)(((char *)((void *)this)) + (v11 << 1) + 3496) = *(uint16_u *)(((char *)((void *)v4)) + (v11 << 2) + 24);
+            *(uint16_u *)((void *)this + (v11 << 1) + 3496) = *(uint16_u *)((void *)v4 + (v11 << 2) + 24);
             v11 = v11 + 1;
         } while (v11 < v4->f0x10_16);
         v10 = this->f0xdd0_32;
@@ -54,7 +53,7 @@ void class_146722bb0::vf7(void *a2)
     } else {
         v14 = 0;
         do {
-            *(uint16_u *)(((char *)((void *)this)) + (v14 << 1) + 3508) = *(uint16_u *)(((char *)((void *)v5)) + (v14 << 2) + 24);
+            *(uint16_u *)((void *)this + (v14 << 1) + 3508) = *(uint16_u *)((void *)v5 + (v14 << 2) + 24);
             v14 = v14 + 1;
         } while (v14 < v5->f0x10_16);
         v13 = this->f0xdd0_32;
@@ -88,60 +87,60 @@ void class_146722bb0::vf7(void *a2)
     }
     v26 = v21 & 0xfffffffe;
     this->f0xdd0_32 = v26 + v25;
-    v27 = (*(uint8_t *)(((char *)(sub_1453d8fb0(v1, 10))) + 18) & 0x20) == 0 ? 0 : (uint32_t)v25;
+    v27 = (*(uint8_t *)(sub_1453d8fb0(v1, 10) + 18) & 0x20) == 0 ? 0 : (uint32_t)v25;
     this->f0xdd0_32 = v27 + v26;
-    this->f0xdd0_32 = ((*(uint8_t *)(((char *)(sub_1453d8fb0(v1, 11))) + 18) & 0x20) == 0 ? 0 : v27) | v26;
-    v28 = ((char *)(a2)) + 512;
+    this->f0xdd0_32 = ((*(uint8_t *)(sub_1453d8fb0(v1, 11) + 18) & 0x20) == 0 ? 0 : v27) | v26;
+    v28 = a2 + 512;
     v29 = *(uint8_t *)v28;
-    v30 = ((char *)(a2)) + ((uint64_t)v29 << 3);
+    v30 = a2 + ((uint64_t)v29 << 3);
     *(uint32_u *)v30 = 0x40000;
-    *(uint8_t *)(((char *)(v30)) + 4) = 0;
-    v31 = ((char *)(v30)) + 6;
+    *(uint8_t *)(v30 + 4) = 0;
+    v31 = v30 + 6;
     *(uint8_t *)v31 = (*(uint8_t *)v31 & 0xfc) | 2;
-    v32 = ((char *)(a2)) + 515;
+    v32 = a2 + 515;
     v33 = *(uint8_t *)v32;
-    *(uint8_t *)(((char *)(v30)) + 5) = v33;
+    *(uint8_t *)(v30 + 5) = v33;
     *(uint8_t *)v32 = v33 + 1;
-    v34 = ((char *)(a2)) + ((uint64_t)(uint8_t)(v29 + 1) << 3);
+    v34 = a2 + ((uint64_t)(uint8_t)(v29 + 1) << 3);
     *(uint32_u *)v34 = 0x60002;
-    *(uint8_t *)(((char *)(v34)) + 4) = 6;
-    v35 = ((char *)(v34)) + 6;
+    *(uint8_t *)(v34 + 4) = 6;
+    v35 = v34 + 6;
     *(uint8_t *)v35 = (*(uint8_t *)v35 & 0xfc) | 2;
     v36 = *(uint8_t *)v32;
-    *(uint8_t *)(((char *)(v34)) + 5) = v36;
+    *(uint8_t *)(v34 + 5) = v36;
     *(uint8_t *)v32 = v36 + 1;
-    v37 = ((char *)(a2)) + ((uint64_t)(uint8_t)(v29 + 2) << 3);
+    v37 = a2 + ((uint64_t)(uint8_t)(v29 + 2) << 3);
     *(uint32_u *)v37 = 0x50001;
-    *(uint8_t *)(((char *)(v37)) + 4) = 0;
-    v38 = ((char *)(v37)) + 6;
+    *(uint8_t *)(v37 + 4) = 0;
+    v38 = v37 + 6;
     *(uint8_t *)v38 = (*(uint8_t *)v38 & 0xfc) | 2;
     v39 = *(uint8_t *)v32;
-    *(uint8_t *)(((char *)(v37)) + 5) = v39;
+    *(uint8_t *)(v37 + 5) = v39;
     *(uint8_t *)v32 = v39 + 1;
-    v40 = ((char *)(a2)) + ((uint64_t)(uint8_t)(v29 + 3) << 3);
+    v40 = a2 + ((uint64_t)(uint8_t)(v29 + 3) << 3);
     *(uint32_u *)v40 = 0x70003;
-    *(uint8_t *)(((char *)(v40)) + 4) = 6;
-    v41 = ((char *)(v40)) + 6;
+    *(uint8_t *)(v40 + 4) = 6;
+    v41 = v40 + 6;
     *(uint8_t *)v41 = (*(uint8_t *)v41 & 0xfc) | 2;
     v42 = *(uint8_t *)v32;
-    *(uint8_t *)(((char *)(v40)) + 5) = v42;
+    *(uint8_t *)(v40 + 5) = v42;
     *(uint8_t *)v32 = v42 + 1;
-    v43 = ((char *)(a2)) + ((uint64_t)(uint8_t)(v29 + 4) << 3);
+    v43 = a2 + ((uint64_t)(uint8_t)(v29 + 4) << 3);
     *(uint32_u *)v43 = 0xa0004;
-    *(uint8_t *)(((char *)(v43)) + 4) = 7;
-    v44 = ((char *)(v43)) + 6;
+    *(uint8_t *)(v43 + 4) = 7;
+    v44 = v43 + 6;
     *(uint8_t *)v44 = (*(uint8_t *)v44 & 0xfc) | 2;
     v45 = *(uint8_t *)v32;
-    *(uint8_t *)(((char *)(v43)) + 5) = v45;
+    *(uint8_t *)(v43 + 5) = v45;
     *(uint8_t *)v32 = v45 + 1;
-    v46 = ((char *)(a2)) + ((uint64_t)(uint8_t)(v29 + 5) << 3);
+    v46 = a2 + ((uint64_t)(uint8_t)(v29 + 5) << 3);
     *(uint32_u *)v46 = 0xb0005;
-    *(uint8_t *)(((char *)(v46)) + 4) = 7;
-    v47 = ((char *)(v46)) + 6;
+    *(uint8_t *)(v46 + 4) = 7;
+    v47 = v46 + 6;
     *(uint8_t *)v47 = (*(uint8_t *)v47 & 0xfc) | 2;
     v48 = *(uint8_t *)v32;
-    *(uint8_t *)(((char *)(v46)) + 5) = v48;
+    *(uint8_t *)(v46 + 5) = v48;
     *(uint8_t *)v28 = v29 + 6;
     *(uint8_t *)v32 = v48 + 1;
-    return;
+    return v29;
 }

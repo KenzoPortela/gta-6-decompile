@@ -16,14 +16,12 @@ void *sub_14214d940(void *a1, void *a2)
         return a1;
     }
     v2 = (struct s_14214d940_33 *)v1->f0x18_64;
-    v3 = v1->f0x10_32;
-    v1->f0x10_32 = v3 - 1;
+    v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
     if (v3 == 1) {
         VCALL(v1, 0)(v1, 1);
     }
     if (v2 != NULL) {
-        v4 = v2->f0x10_32;
-        v2->f0x10_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v2, 0)(v2, 1);
         }

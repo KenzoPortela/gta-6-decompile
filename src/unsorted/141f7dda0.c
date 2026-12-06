@@ -10,11 +10,11 @@
 #include "unsorted/144d9f7c0.h"
 #include "unsorted/1453a9440.h"
 
-int32_t sub_141f7dda0(void *a1, struct s_141f7dda0_1 *a2, void *a3, struct s_141f7dda0_3 *a4, uint8_t a5)
+void sub_141f7dda0(void *a1, struct s_141f7dda0_1 *a2, void *a3, struct s_141f7dda0_3 *a4, uint8_t a5)
 {
-    void *v1, *v3, *v5, *v7, *v122, *v145, *v150;
-    v256_t v2, v126, v148;
-    uint8_t v4, v149;
+    void *v1, *v3, *v5, *v7, *v122, *v145, *v148;
+    v256_t v2, v126, v147;
+    uint8_t v4;
     uint32_t v6, v146;
     uint128_t v8, v9, v10, v12, v13, v14, v15, v16, v17, v18, v19, v20, v22, v23, v24, v25, v26, v27,
         v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46,
@@ -23,10 +23,10 @@ int32_t sub_141f7dda0(void *a1, struct s_141f7dda0_1 *a2, void *a3, struct s_141
         v85, v86, v87, v88, v89, v90, v91, v92, v93, v94, v95, v96, v97, v98, v99, v100, v101, v102, v103,
         v104, v105, v106, v107, v108, v109, v110, v111, v112, v113, v114, v115, v116, v117, v118, v119,
         v120, v121, v123, v128, v129, v130, v131, v132, v133, v134, v135, v136, v137, v138, v139, v140,
-        v141, v142, v143, v144, v151, v152;
+        v141, v142, v143, v144, v149, v150;
     struct s_141f7dda0_32 *v11;
     struct s_141f7dda0_33 *v21;
-    uint64_t v124, v125, v147;
+    uint64_t v124, v125;
     struct s_140070620_0 *v127;
     uint128_t local_178;
     uint128_t local_168;
@@ -196,7 +196,7 @@ int32_t sub_141f7dda0(void *a1, struct s_141f7dda0_1 *a2, void *a3, struct s_141
     } else if (v6 == 1) {
         v127 = (struct s_140070620_0 *)sub_144d9f7c0(a2->f0x9c_32);
         if (v127 != NULL) {
-            ((void (*)(FD_ANYARGS))sub_140070290)(v127,   &v128);
+            sub_140070290(v127,   &v128);
             v129 = (uint32_t)v128;
             v130 = (uint128_t)as_u32(as_f32((uint32_t)v128) * 0.63661975f);
             v131 = v_shuffle32x4(v130, v130, 0, 0, 0, 0);
@@ -221,29 +221,20 @@ int32_t sub_141f7dda0(void *a1, struct s_141f7dda0_1 *a2, void *a3, struct s_141
     }
     v146 = *(uint32_u *)a3;
     if ((v4 & (v146 == 2)) == 1) {
-        if (a4->f0x18_8 != 0) {
-            v147 = v146;
-        } else {
-            v148 = *(v256_u *)v1;
+        if (a4->f0x18_8 == 0) {
+            v147 = *(v256_u *)v1;
             *(v256_u *)v5 = *(v256_u *)v3;
-            *(v256_u *)a1 = v148;
-            v147 = v146;
+            *(v256_u *)a1 = v147;
         }
-    } else {
-        v149 = (v146 == 0) & a4->f0x19_8;
-        if (v149 == 1) {
-            v150 = a1 + 48;
-            *(uint128_t *)local_d8 = *(uint128_t *)v150;
-            v147 = sub_1424c6e00(a2, 0x8133de19, a4, local_d8);
-            if ((uint8_t)v147 != 0) {
-                v151 = *(uint32_u *)&local_d8[8];
-                v152 = *(uint128_t *)v150;
-                local_108 = v_shuffle32x4(v151, v151, 0, 0, 0, 0);
-                *(uint128_t *)v150 = v_shuffle32x4(v152, local_108, 0, 1, 6, 3);
-            }
-        } else {
-            v147 = ((uint64_t)v146 & 0xffffffffffffff00) | v149;
+    } else if (((v146 == 0) & a4->f0x19_8) == 1) {
+        v148 = a1 + 48;
+        *(uint128_t *)local_d8 = *(uint128_t *)v148;
+        if ((uint8_t)sub_1424c6e00(a2, 0x8133de19, a4, local_d8) != 0) {
+            v149 = *(uint32_u *)&local_d8[8];
+            v150 = *(uint128_t *)v148;
+            local_108 = v_shuffle32x4(v149, v149, 0, 0, 0, 0);
+            *(uint128_t *)v148 = v_shuffle32x4(v150, local_108, 0, 1, 6, 3);
         }
     }
-    return v147;
+    return;
 }

@@ -20,10 +20,10 @@ int32_t sub_144a53d50(struct class_1466cbc60 *a1)
 {
     uint32_t v1;
     struct s_1405bd470_0 *v2;
-    float v3;
-    uint128_t v4, v6, v7, v8, v9;
-    uint64_t v5, v11;
-    void *v10;
+    float v3, v8;
+    uint128_t v4, v6, v7, v9, v10, v12;
+    uint64_t v5, v13;
+    void *v11;
     uint8_t local_1c8[64];
     uint128_t local_188;
     uint8_t local_178[20];
@@ -44,11 +44,13 @@ int32_t sub_144a53d50(struct class_1466cbc60 *a1)
             v5 = *(uint64_u *)atan2f;
             v6 = *(uint128_u *)&local_1c8[16] ^ u128(0x8000000080000000, 0x8000000080000000);
             v7 = (uint128_t)as_u32(v3) ^ u128(0x8000000080000000, 0x8000000080000000);
-            v8 = ((fn_t)v5)(*(uint32_u *)&local_1c8[32], *(uint32_u *)local_1c8, v7);
-            v9 = ((fn_t)v5)(v6, v4);
-            v10 = (void *)a1 + 736;
+            v8 = f32_max_x86(as_f32((uint32_t)v7), v3) + -1.0f;
+            v9 = ((fn_t)v5)(*(uint32_u *)&local_1c8[32], *(uint32_u *)local_1c8, v7);
+            v10 = ((fn_t)v5)(v6, v4);
+            v11 = (void *)a1 + 736;
+            v12 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v8), v9, v10);
             local_188 = *(uint128_t *)&local_1c8[48];
-            sub_1405bd470(v2, &local_188, 0, v10);
+            sub_1405bd470(v2, &local_188, 0, v11);
             *(ptr_u *)local_178 = (void *)&g_1466e16e8;
             sub_14087ac50(local_158);
             *(ptr_u *)local_178 = (void *)&g_1466e16d8;
@@ -59,17 +61,17 @@ int32_t sub_144a53d50(struct class_1466cbc60 *a1)
             *(uint64_u *)&local_158[216] = 0x4234000041a00000;
             *(uint32_u *)&local_178[16] = 0x471c4000;
             sub_1411f2c10(local_158);
-            v11 = *(uint64_u *)&g_14a955128;
+            v13 = *(uint64_u *)&g_14a955128;
             *(uint8_t *)&local_158[112] = 0;
-            *(uint64_u *)&local_158[136] = v11;
+            *(uint64_u *)&local_158[136] = v13;
             *(uint64_u *)&local_158[120] = 0;
             *(uint32_u *)&local_158[160] = 0xbf800000;
             *(uint32_u *)&local_158[152] = 0;
             *(uint8_t *)&local_158[176] = 0;
             *(uint8_t *)&local_158[192] = 0;
             sub_14087ac80(local_178, 1);
-            sub_1411f2b40(local_178, v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= f32_max_x86(as_f32((uint32_t)v7), v3) + -1.0f), v8, v9));
-            sub_1405bd7f0(v2, local_178, v10);
+            sub_1411f2b40(local_178, v12);
+            sub_1405bd7f0(v2, local_178, v11);
         }
         a1->f0x409_8 = a1->f0x409_8 & 0xf7;
     }

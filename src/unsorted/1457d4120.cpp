@@ -5,14 +5,14 @@
 #include "unsorted/1418af450.h"
 #include "unsorted/141d4c540.h"
 
-float class_1465f1c40::sub_1457d4120()
+void class_1465f1c40::sub_1457d4120()
 {
-    sub_1418af410(((struct s_1418af410_0 *)(((char *)((void *)this)) + 152)));
-    sub_1418af410(((struct s_1418af410_0 *)(((char *)((void *)this)) + 300)));
-    sub_1418af450(((struct s_140003340_34 *)(((char *)((void *)this)) + 448)));
-    sub_1418af450(((struct s_140003340_34 *)(((char *)((void *)this)) + 468)));
-    sub_1418af410(((struct s_1418af410_0 *)(((char *)((void *)this)) + 488)));
-    sub_1418af410(((struct s_1418af410_0 *)(((char *)((void *)this)) + 636)));
-    sub_1418af410(((struct s_1418af410_0 *)(((char *)((void *)this)) + 784)));
-    return sub_1418af410(((struct s_1418af410_0 *)(((char *)((void *)this)) + 932)));
+    sub_1418af410((void *)this + 152);
+    sub_1418af410((void *)this + 300);
+    sub_1418af450((void *)this + 448);
+    sub_1418af450((void *)this + 468);
+    sub_1418af410((void *)this + 488);
+    sub_1418af410((void *)this + 636);
+    sub_1418af410((void *)this + 784);
+    sub_1418af410((void *)this + 932); return;
 }

@@ -5,20 +5,20 @@
 #include "unsorted/1403568b0.h"
 #include "unsorted/1453e9f50.h"
 
-void class_1465bcb70::vf3()
+uint64_t class_1465bcb70::vf3()
 {
     uint8_t v1, v2, v3, v4, v5;
     uint128_t v6;
-    uint32_t v7;
-    void *v8, *v10;
-    uint64_t v9;
+    uint64_t v7, v10, v11;
+    uint32_t v8;
+    void *v9, *v12;
 
     v1 = this->f0x50_8;
     v2 = v1 & 3;
     v3 = (v1 & 0xfd) | ((v2 != 0) << 1);
+    v4 = v3;
     this->f0x50_8 = v3;
     if (v2 == 0) {
-        v4 = v3;
         v5 = 0;
     } else {
         v6 = this->vt->vf7(this);
@@ -27,34 +27,32 @@ void class_1465bcb70::vf3()
     }
     this->f0x50_8 = (v4 & 0xfb) | v5;
     this->f0x44_32 = this->f0x40_32;
-    if ((uint8_t)this->vt->vf29(this)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf29)(this)   != 0) {
         this->vt->vf9(this, 1.0f);
     }
     this->f0x4c_32 = 0x3f800000;
     this->f0x50_8 = this->f0x50_8 & 0x8e;
-    this->sub_140ecca80();
-    v7 = this->f0x14_32;
-    if (v7 != 0) {
-        v8 = (void *)this->f0x18_64;
-        v9 = 0;
+    this->sub_140ecca80((uint64_t)(&v7));
+    v8 = this->f0x14_32;
+    if (v8 != 0) {
+        v9 = (void *)this->f0x18_64;
+        v10 = (uint64_t)v8 << 3;
+        v11 = 0;
         do {
-            v10 = *(ptr_u *)(((char *)(v8)) + v9);
-            VCALL(v10, 2)(v10);
-            v9 = v9 + 8;
-        } while ((uint64_t)v7 << 3 != v9);
+            v12 = *(ptr_u *)(v9 + v11);
+            v7 = VCALL(v12, 2)(v12);
+            v11 = v11 + 8;
+        } while (v10 != v11);
     }
-    return;
+    return v7;
 }
 
-uint128_t class_1465bcb70::sub_140ecca80()
+void class_1465bcb70::sub_140ecca80(uint64_t x1)
 {
-    uint128_t v1;
-
     this->f0x88_64 = 0;
     sub_1453e9f50();
-    v1 = *(uint128_t *)&g_1498c13b0;
-    *(uint128_t *)(((char *)((void *)this)) + 96) = v1;
+    *(uint128_t *)((void *)this + 96) = *(uint128_t *)&g_1498c13b0;
     this->f0x90_32 = 0;
     this->f0x94_8 = 0;
-    return v1;
+    return;
 }

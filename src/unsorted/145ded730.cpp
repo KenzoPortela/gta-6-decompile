@@ -6,7 +6,7 @@
 
 void class_1465a9e00::vf1()
 {
-    sub_141b22b50(((void *)(this->f0x40_64)), ((char *)((void *)this)) + 112);
+    sub_141b22b50(this->f0x40_64, (void *)this + 112);
     this->f0x68_32 = 0xffffffff;
     return;
 }

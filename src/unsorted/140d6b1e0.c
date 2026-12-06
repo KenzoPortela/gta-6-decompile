@@ -17,13 +17,13 @@ uint64_t sub_140d6b210(struct s_140d6b210_0 *a1, struct s_140d6b210_1 *a2)
 {
     struct s_140d6b210_32 *v1, *v4;
     uint32_t v2, v8, v9;
-    uint64_t v3, v5, v7, v10, v11, v14;
+    uint64_t v3, v5, v7, v10, v11, v12, v15;
     uint128_t v6;
-    void *v12, *v13, *v15;
+    void *v13, *v14, *v16;
 
     v1 = (struct s_140d6b210_32 *)a2->f0x8_64;
     if (v1 == NULL) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_1406e9ba0)();
+        return sub_1406e9ba0();
     }
     v2 = a1->f0x4_32;
     if (v2 != 0) {
@@ -48,22 +48,23 @@ uint64_t sub_140d6b210(struct s_140d6b210_0 *a1, struct s_140d6b210_1 *a2)
         v1 = (struct s_140d6b210_32 *)sub_144d9c140(8, ((uint64_t)v8 << 3) + ((uint64_t)v8 << 4));
         v9 = a1->f0x4_32;
         if (v9 != 0) {
-            v10 = a1->f0x8_64 + 16;
-            v11 = 0;
+            v10 = ((uint64_t)v9 << 3) + ((uint64_t)v9 << 4);
+            v11 = a1->f0x8_64 + 16;
+            v12 = 0;
             for (;;) {
-                v12 = (void *)v1 + v11;
-                if (v12 != NULL) {
-                    v13 = (void *)(v10 + v11);
-                    *(uint128_u *)v12 = *(uint128_u *)(v13 - 16);
-                    *(uint8_t *)(v12 + 16) = *(uint8_t *)v13;
+                v13 = (void *)v1 + v12;
+                if (v13 != NULL) {
+                    v14 = (void *)(v11 + v12);
+                    *(uint128_u *)v13 = *(uint128_u *)(v14 - 16);
+                    *(uint8_t *)(v13 + 16) = *(uint8_t *)v14;
                 }
-                v11 = v11 + 24;
-                if (((uint64_t)v9 << 3) + ((uint64_t)v9 << 4) == v11) break;
+                v12 = v12 + 24;
+                if (v10 == v12) break;
             }
         }
-        v14 = a1->f0x8_64;
-        if (v14 != 0) {
-            sub_144d9c130(v14);
+        v15 = a1->f0x8_64;
+        if (v15 != 0) {
+            sub_144d9c130(v15);
         }
         a1->f0x8_64 = (uint64_t)v1;
         a1->f0x0_32 = v8;
@@ -73,8 +74,8 @@ uint64_t sub_140d6b210(struct s_140d6b210_0 *a1, struct s_140d6b210_1 *a2)
     if (v1 == NULL) {
         return (uint64_t)v1;
     }
-    v15 = (void *)v1 + (uint64_t)(uint32_t)v7 * 24;
-    *(uint128_u *)v15 = v6;
-    *(uint8_t *)(v15 + 16) = 0;
+    v16 = (void *)v1 + (uint64_t)(uint32_t)v7 * 24;
+    *(uint128_u *)v16 = v6;
+    *(uint8_t *)(v16 + 16) = 0;
     return (uint64_t)v1;
 }

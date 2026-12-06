@@ -26,20 +26,18 @@ int8_t sub_144da6dc0(uint64_t a1, uint32_t a2, struct s_144da6dc0_2 *a3, uint32_
                 v5 = *(uint32_u *)v4;
                 for (;;) {
                     if ((uint32_t)v5 == -1) break;
-                    v6 = *(uint32_u *)v4;
+                    v6 = atomic_cas32(v4, (uint32_t)v5, (uint32_t)(v5 + 1));
                     v7 = (uint32_t)v5 == v6;
-                    *(uint32_u *)v4 = v7 ? (uint32_t)(v5 + 1) : v6;
                     if ((uint32_t)v5 == v6) {
-                        v8 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v3, a4, (uint32_t)v2,   &v9);
+                        v8 = sub_140005d90(v3, a4, (uint32_t)v2,   &v9);
                         v10 = v8 == 0;
                         if (!v10) {
                             v9 = *(uint128_t *)v8;
                         }
                         v11 = *(uint32_u *)v4;
                         for (;;) {
-                            v12 = *(uint32_u *)v4;
+                            v12 = atomic_cas32(v4, (uint32_t)v11, (uint32_t)(v11 - 1));
                             v13 = (uint32_t)v11 == v12;
-                            *(uint32_u *)v4 = v13 ? (uint32_t)(v11 - 1) : v12;
                             v14 = v13 ? v11 : (uint64_t)v12;
                             if ((uint32_t)v11 != v12) {
                                 v11 = v14;

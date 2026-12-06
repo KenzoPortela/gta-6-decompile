@@ -35,7 +35,7 @@ struct s_141351f90_1;
 struct s_141351f90_1;
 struct s_1407db790_2;
 
-float sub_141352230(struct s_141352230_0 *a1, struct s_141352230_1 *a2);
+void sub_141352230(struct s_141352230_0 *a1, struct s_141352230_1 *a2);
 
 #ifdef __cplusplus
 }

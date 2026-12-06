@@ -11,7 +11,7 @@ uint64_t sub_144dacc50(struct s_144dacc50_0 *a1, uint32_t a2, uint8_t a3)
     void *v1, *v6;
     struct s_140007d30_0 *v2;
     struct s_144dacc50_33 *v3, *v4;
-    uint64_t v5, v9;
+    uint64_t v5, v9, v11;
     uint8_t v7, v8, v10;
 
     v1 = (void *)((uint64_t)a2 * 6 + a1->f0x1c8_64);
@@ -41,10 +41,11 @@ uint64_t sub_144dacc50(struct s_144dacc50_0 *a1, uint32_t a2, uint8_t a3)
         v9 = v7;
     }
     v10 = (uint8_t)v9 != 0;
+    v11 = (v9 & 0xffffffffffffff00) | v10;
     if ((((uint8_t)v5 ^ 1) | v10) == 0) {
         return sub_140007d30(v2, a2);
     }
-    return (v9 & 0xffffffffffffff00) | v10;
+    return v11;
 }
 
 int8_t sub_144dacd10(struct s_144dacd10_0 *a1, uint8_t a2)

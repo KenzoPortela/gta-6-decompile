@@ -20,6 +20,7 @@ void sub_14026e6c0(struct s_14026e6c0_0 *a1, void *a2, uint64_t a3, uint32_t a4)
     uint128_t v6;
     uint64_t v7;
     float v8;
+    bool v9;
     uint8_t local_c4[4];
     uint8_t local_c0[8];
     uint128_t local_b8;
@@ -47,7 +48,8 @@ void sub_14026e6c0(struct s_14026e6c0_0 *a1, void *a2, uint64_t a3, uint32_t a4)
         } else {
             v8 = as_f32((uint32_t)(v7 >> 32));
         }
-        if (v8 != 0.0f) {
+        v9 = f32_unordered(v8, 0.0f);
+        if (f32_lessgreater(v8, 0.0f) || v9) {
             return;
         }
     } else {

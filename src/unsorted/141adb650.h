@@ -23,6 +23,7 @@ extern "C" {
 struct class_146707560;
 #define s_140240750_0 class_1463cd830
 struct class_1463cd830;
+struct s_14062a410_0;
 
 
 #ifdef __cplusplus

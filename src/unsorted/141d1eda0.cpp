@@ -13,7 +13,7 @@ struct class_1461fba10 *class_1461fba10::ctor()
     uint8_t local_58[52];
     uint8_t local_24[20];
 
-    sub_144fc2180(0, ((void *)("Weapon")));
+    sub_144fc2180(0, "Weapon");
     *(uint64_u *)&local_58[32] = 0x5f5f80901f10601;
     *(uint64_u *)&local_58[40] = 0x9fefc080e0c0505;
     *(uint32_u *)&local_58[47] = 0xa0120309;
@@ -26,7 +26,7 @@ struct class_1461fba10 *class_1461fba10::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 19);
-    this->vt = ((struct class_1461fba10_vtbl *)((void *)&g_146727710));
+    this->vt = (void *)&g_146727710;
     this->f0x8_32 = 0x5311674b;
     sub_141279100(this, local_24, 1);
     if (*(uint8_t *)&local_58[51] == 1) {
@@ -36,7 +36,7 @@ struct class_1461fba10 *class_1461fba10::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = ((struct class_1461fba10_vtbl *)((void *)&g_1461fba10));
-    sub_145aab700(((struct s_14026d4b0_1 *)(((char *)((void *)this)) + 16)));
+    this->vt = (void *)&g_1461fba10;
+    sub_145aab700((void *)this + 16);
     return this;
 }

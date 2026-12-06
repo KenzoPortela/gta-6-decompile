@@ -13,7 +13,7 @@ extern v256_t g_14a922b44;
 extern v256_t g_14a922b64;
 extern v256_t g_14a922b84;
 
-uint128_t sub_14597f230(void);
+void sub_14597f230(void);
 uint128_t sub_14597f280(void);
 uint128_t sub_14597f290(void);
 

@@ -18,7 +18,9 @@ struct class_14671df48 * deleting_dtor(uint32_t a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14671df48) == 24, "");
 
-void sub_144ca7ca0(void);
+struct class_14671df48;
+
+struct class_14671df48 *sub_144ca7ca0(void);
 
 #ifdef __cplusplus
 }

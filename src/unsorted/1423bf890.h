@@ -22,7 +22,7 @@ struct s_1423bf890_0;
 extern uint32_t g_1468837b8;
 
 void sub_1423bf890(struct s_1423bf890_0 *a1);
-uint64_t sub_1423bfb10(void);
+void sub_1423bfb10(void);
 void sub_1423bfb50(void *a1);
 void *sub_1423bfb60(void *a1);
 

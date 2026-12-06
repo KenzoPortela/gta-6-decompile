@@ -13,15 +13,16 @@ void sub_140b8af10(struct s_140b8af10_0 *a1)
 {
     void *v1;
     struct s_144ff6d50_1 *v2, *v4;
-    float v3, v5;
-    uint128_t v6;
+    float v3, v6;
+    bool v5, v7;
+    uint128_t v8;
     uint32_t local_60;
     uint32_t local_5c;
     uint128_t local_58;
     uint128_t local_48;
 
     a1->f0x60_32 = 0;
-    if ((uint8_t)VCALL(a1, 2)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 2))(a1)   == 0) {
         return;
     }
     local_5c = 0x7f7fffff;
@@ -31,11 +32,13 @@ void sub_140b8af10(struct s_140b8af10_0 *a1)
         v2 = (struct s_144ff6d50_1 *)sub_140b8b010(v1, *(uint32_u *)&g_147c32490, &local_5c, sub_140b8b1e0);
         v3 = as_f32(local_5c);
         v4 = (struct s_144ff6d50_1 *)sub_140b8b010(v1, f32_min_x86(v3, *(float_u *)&g_147c32490), &local_60, sub_140b8b200);
-        v5 = as_f32(local_60);
-        if (v3 == 3.4028235e38f) {
-            if (v5 == 3.4028235e38f) goto L_b6;
+        v5 = f32_unordered(v3, 3.4028235e38f);
+        v6 = as_f32(local_60);
+        if (!f32_lessgreater(v3, 3.4028235e38f) && !v5) {
+            v7 = f32_unordered(v6, 3.4028235e38f);
+            if (!f32_lessgreater(v6, 3.4028235e38f) && !v7) goto L_b6;
         }
-        if (!(v5 > v3)) {
+        if (!(v6 > v3)) {
             sub_144ff6d50(a1, v4);
             return;
         }
@@ -45,9 +48,9 @@ void sub_140b8af10(struct s_140b8af10_0 *a1)
     }
 L_b6:
     VCALL(a1, 4)(a1, &local_48);
-    v6 = *(uint32_u *)&g_147c32490;
+    v8 = *(uint32_u *)&g_147c32490;
     local_58 = local_48;
-    v4 = (struct s_144ff6d50_1 *)sub_1403b3dc0(&local_58, v6);
+    v4 = (struct s_144ff6d50_1 *)sub_1403b3dc0(&local_58, v8);
     sub_144ff6d50(a1, v4);
     return;
 }

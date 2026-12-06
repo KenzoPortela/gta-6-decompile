@@ -111,7 +111,7 @@ struct s_14002dec0_36;
 
 int32_t sub_1442ea640(struct s_1442ea640_0 *a1, float a2);
 int8_t sub_1442ea700(struct s_1442ea700_0 *a1);
-void sub_1442ea710(void);
+struct class_1465cad70 *sub_1442ea710(void);
 int8_t class_1465cad70__vf1(uint64_t a1, uint32_t a2);
 void *class_1465cad70__vf2(uint64_t a1, void *a2);
 

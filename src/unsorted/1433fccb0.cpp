@@ -15,19 +15,19 @@
 void class_146401bd0::vf7(uint8_t a2)
 {
     struct s_1433fccb0_32 *v1;
-    uint8_t v2, v3, v4, v5, v6, v10, v12, v15;
+    uint8_t v2, v3, v4, v5, v6, v10, v12, v15, v16, v18;
     uint32_t v7;
-    uint64_t v8, v9, v17, v18;
+    uint64_t v8, v9, v19, v20;
     int8_t v11;
     struct s_144e4df70_0 *v13;
     uint128_t v14;
-    struct s_144e4e1b0_0 *v16;
+    struct s_144e4e1b0_0 *v17;
 
     if (a2 != 3) {
         return;
     }
     v1 = (struct s_1433fccb0_32 *)this->f0x8_64;
-    if ((uint8_t)sub_145146220(((struct s_1400c9040_32 *)(v1->f0xa0_64)), 0) != 0) {
+    if ((uint8_t)sub_145146220(v1->f0xa0_64, 0) != 0) {
         v2 = 1;
     } else {
         v2 = v1->f0x642_8 & 1;
@@ -40,7 +40,7 @@ void class_146401bd0::vf7(uint8_t a2)
     v7 = v1->f0x5a8_32;
     v8 = sub_144ee2e60(v1, 7);
     if ((v3 & 2) == 0 && v4 != 0) {
-        v9 = sub_1433fc130(7);
+        v9 = sub_1433fc130(7, 7);
         v10 = (((uint8_t)v9 << 1) | (this->f0x30_8 & 0xfc)) + 1;
         this->f0x30_8 = v10;
         v1 = (struct s_1433fccb0_32 *)this->f0x8_64;
@@ -51,7 +51,7 @@ void class_146401bd0::vf7(uint8_t a2)
     if ((this->f0x11_8 & 8) >> 3 == v12) {
         if (v12 != 0) goto L_b14;
     } else {
-        v13 = (struct s_144e4df70_0 *)sub_145306040(((void *)(v1->f0x8_64)), 3);
+        v13 = (struct s_144e4df70_0 *)sub_145306040(v1->f0x8_64, 3);
         if (v11 > -1) {
             v14 = 0x3e800000;
         } else {
@@ -74,13 +74,15 @@ void class_146401bd0::vf7(uint8_t a2)
     this->f0x2c_32 = 0;
     return;
 L_b14:
-    v16 = (struct s_144e4e1b0_0 *)sub_145306040(((void *)(v1->f0x8_64)), 3);
-    v17 = sub_141924dc0(((struct s_1400016d0_33 *)(v1->f0xa0_64)), v1->f0x648_32);
-    this->f0x28_8 = v17;
-    v18 = sub_1433fcee0((uint8_t)v17);
-    sub_144e4e110(v16, 0xad4c37f3, (uint32_t)v18);
-    sub_144e4e150(v16, 0x23da457c, v4 | (uint8_t)((v7 & 0x20) >> 5));
-    sub_144f99290(v16, 0xe78d47fb, (v6 >> 1) & 1);
+    v16 = v4 | (uint8_t)((v7 & 0x20) >> 5);
+    v17 = (struct s_144e4e1b0_0 *)sub_145306040(v1->f0x8_64, 3);
+    v18 = (v6 >> 1) & 1;
+    v19 = sub_141924dc0(v1->f0xa0_64, v1->f0x648_32);
+    this->f0x28_8 = v19;
+    v20 = sub_1433fcee0((uint8_t)v19);
+    sub_144e4e110(v17, 0xad4c37f3, (uint32_t)v20);
+    sub_144e4e150(v17, 0x23da457c, v16);
+    sub_144f99290(v17, 0xe78d47fb, v18);
     this->f0x10_8 = this->f0x10_8 | 8;
     return;
 }

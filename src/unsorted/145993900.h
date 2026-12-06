@@ -8,7 +8,7 @@ struct class_1465fd450;
 
 extern const uint8_t g_1465fd450[];
 
-void sub_145993900(void);
+struct class_1465fd450 *sub_145993900(void);
 
 #ifdef __cplusplus
 }

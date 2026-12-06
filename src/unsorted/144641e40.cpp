@@ -45,7 +45,7 @@ int8_t class_1466605f0::vf14(uint64_t a2, uint64_t a3, uint128_t a4)
     if ((uint8_t)sub_1413c4ae0(v1->f0x39_8, (uint8_t)v1->f0x678_32, v4) != 0) {
         return 1;
     }
-    if ((uint8_t)sub_141b416a0(((struct s_1413a8250_32 *)(v1))) != 0) {
+    if ((uint8_t)sub_141b416a0(v1) != 0) {
         v6 = (struct s_144641e40_32 *)sub_1413a8320(this->f0x220_32, this->f0x270_8);
         if (v6 != NULL) {
             if ((uint8_t)sub_144f474e0(v6->f0x9c_32, 1) != 0) {

@@ -13,7 +13,7 @@ void sub_14031f430(void *a1, struct s_145033f10_0 *a2)
 
 void sub_14031f440(struct s_14031f440_0 *a1, struct s_145033f10_0 *a2)
 {
-    int32_t v1;
+    uint32_t v1;
     uint8_t local_9;
 
     if (a2 != NULL) {
@@ -30,10 +30,10 @@ uint64_t sub_14031f480(float a1)
     uint64_t v2;
 
     v1 = f32_max_x86(as_f32(as_u32(a1) ^ 0x80000000), a1);
-    if (__builtin_expect(!!(0.25f > v1 || v1 > 3.0f), 1)) {
+    if (0.25f > v1 || v1 > 3.0f) {
         v2 = 0;
     } else {
-        if (__builtin_expect(!!(2.0f >= v1), 1)) {
+        if (2.0f >= v1) {
             return ((uint64_t)!(0.0f >= a1) << 1) + 2;
         }
         v2 = ((uint64_t)!(0.0f >= a1) << 1) + 3;

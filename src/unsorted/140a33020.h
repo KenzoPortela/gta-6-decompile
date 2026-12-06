@@ -8,7 +8,7 @@ extern "C" {
 #define s_140a33020_33 s_140003a10_33
 #define s_140a33020_34 s_14006b090_34
 #define s_140a33020_35 s_140001440_34
-#define s_140a330e0_32 s_140084730_32
+#define s_140a330e0_32 s_140084730_16
 #define s_140a330e0_33 s_14001b020_1
 
 #define FD_SLOTS_class_146567e60 FD_SLOTS_class_1461ae0e0

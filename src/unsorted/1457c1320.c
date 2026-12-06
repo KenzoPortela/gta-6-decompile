@@ -42,7 +42,7 @@ uint64_t sub_1457c1380(struct s_1457c1380_0 *a1)
     uint64_t v1;
     uint32_t v2;
 
-    if ((uint32_t)VCALL(a1, 1)(a1)   == 1) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1)   == 1) {
         v1 = 0x49828f5c;
     } else {
         v2 = a1->f0x8_32;

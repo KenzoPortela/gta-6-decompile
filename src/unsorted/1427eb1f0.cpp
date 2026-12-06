@@ -15,7 +15,7 @@ int8_t class_1462f3f80::vf4()
 
     v1 = (struct s_1427eb1f0_32 *)this->f0x138_64;
     sub_1414f55e0(local_1c);
-    if ((uint8_t)VCALL(&v1->f0x18_64, 2)(((char *)((void *)v1)) + 24, local_1c)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(&v1->f0x18_64, 2))((void *)v1 + 24, local_1c)   == 0) {
         v2 = 0;
     } else {
         v3 = sub_144de8620();

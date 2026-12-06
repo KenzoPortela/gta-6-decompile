@@ -13,7 +13,7 @@ extern "C" {
 
 struct class_146627820;
 
-uint64_t sub_144531520(struct class_146627820 *a1, uint64_t a2, uint32_t a3);
+void sub_144531520(struct class_146627820 *a1, uint64_t a2, uint32_t a3);
 void sub_144531570(struct class_146627820 *a1, uint64_t a2);
 void *sub_144531600(struct class_146627820 *a1, uint64_t a2);
 

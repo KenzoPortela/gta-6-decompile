@@ -10,7 +10,7 @@ struct s_1400155c0_1;
 
 extern uint32_t g_1492dfab4;
 
-int32_t sub_141c19e90(struct s_141c19e90_0 *a1, void *a2);
+void sub_141c19e90(struct s_141c19e90_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

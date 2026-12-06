@@ -37,7 +37,7 @@
 #include "unsorted/145deff60.h"
 #include "unsorted/145deffc0.h"
 
-void sub_1441c1d00(void)
+uint64_t sub_1441c1d00(void)
 {
     uint64_t v1, v2, v3;
 
@@ -237,5 +237,5 @@ void sub_1441c1d00(void)
     *(ptr_u *)&g_14abce390 = (void *)&g_1499ffa60;
     *(ptr_u *)&g_1499ffa58 = (void *)&g_1499ffa40;
     *(ptr_u *)&g_1499ffa68 = (void *)&g_1499ffa50;
-    return;
+    return (uint64_t)&g_1499ffa50;
 }

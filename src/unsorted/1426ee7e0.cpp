@@ -46,7 +46,7 @@ int32_t class_14621ad00::vf55(struct s_140001440_32 *a2)
                     if (v6 >= 1) {
                         v7 = 0;
                         do {
-                            if ((uint32_t)*(uint16_u *)(((char *)((void *)v5)) + (v7 << 2) + 850) << 16 == 0x16e0000) {
+                            if ((uint32_t)*(uint16_u *)((void *)v5 + (v7 << 2) + 850) << 16 == 0x16e0000) {
                                 return 56;
                             }
                             v7 = v7 + 1;

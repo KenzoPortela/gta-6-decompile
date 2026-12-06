@@ -10,7 +10,7 @@
 void sub_140866bd0(struct s_140866bd0_0 *a1)
 {
     int32_t v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v4;
 
     sub_140866c20(a1);
     v1 = a1->f0x198_32;
@@ -18,14 +18,15 @@ void sub_140866bd0(struct s_140866bd0_0 *a1)
         a1->f0x198_32 = 0;
         return;
     }
-    v2 = 0;
+    v2 = (int64_t)v1 << 3;
+    v3 = 0;
     do {
-        v3 = *(uint64_u *)((void *)a1 + v2 + 376);
-        if (v3 != 0) {
-            sub_144d9c130(v3);
+        v4 = *(uint64_u *)((void *)a1 + v3 + 376);
+        if (v4 != 0) {
+            sub_144d9c130(v4);
         }
-        v2 = v2 + 8;
-    } while ((uint64_t)((int64_t)v1 << 3) != v2);
+        v3 = v3 + 8;
+    } while (v2 != v3);
     a1->f0x198_32 = 0;
     return;
 }

@@ -3,7 +3,7 @@
 #include "unsorted/14527aca0.h"
 #include "unsorted/140112f90.h"
 
-void class_14667b510__vf9(struct class_14667b510 *self, uint32_t a2)
+uint64_t class_14667b510__vf9(struct class_14667b510 *self, uint32_t a2)
 {
     uint32_t v1, v2;
 
@@ -16,7 +16,7 @@ void class_14667b510__vf9(struct class_14667b510 *self, uint32_t a2)
         v2 = *(uint8_t *)(self->f0x118_64 + a2);
     }
     if (v2 >= self->f0x120_8) {
-        return;
+        return 0;
     }
-    return;
+    return *(uint64_u *)(self->f0xf0_64 + ((uint64_t)v2 << 3));
 }

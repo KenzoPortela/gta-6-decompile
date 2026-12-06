@@ -5,21 +5,18 @@
 #include "unsorted/140162ff0.h"
 #include "unsorted/1406965c0.h"
 
-int32_t sub_14133b5e0(struct s_14133b5e0_0 *a1, struct s_14133b5e0_1 *a2, uint32_t a3, uint8_t a4)
+void sub_14133b5e0(struct s_14133b5e0_0 *a1, struct s_14133b5e0_1 *a2, uint32_t a3, uint8_t a4)
 {
-    uint64_t rax;
     uint32_t v1, v2, v3, v4, v8, v10, v12, v16, v20, v21, v24, v25, v26, v29, v30, v31;
     uint64_t v5, v6, v15, v17, v22, v23, v27, v28;
     void *v7, *v14;
-    uint8_t v9, v11, v32;
+    uint8_t v9, v11;
     bool v13;
     struct s_14133b5e0_32 *v18, *v19;
 
     if (a3 != 0) {
         v1 = a1->f0x1f8_32;
-        if (v1 == 0) {
-            rax = v1;
-        } else {
+        if (v1 != 0) {
             v2 = ((a3 >> 16) ^ a3) * 0x85ebca6b;
             v3 = ((v2 >> 13) ^ v2) * 0xc2b2ae35;
             v4 = v1 - 1;
@@ -38,25 +35,17 @@ int32_t sub_14133b5e0(struct s_14133b5e0_0 *a1, struct s_14133b5e0_1 *a2, uint32
                     if ((v11 & (v10 != a3)) == 0) break;
                 }
             }
-            if (v9 == 0) {
-                rax = v1;
-            } else {
+            if (v9 != 0) {
                 v12 = (uint32_t)(((uint64_t)v7 - v5) >> 2) * 0xaaaaaaab;
                 for (;;) {
                     v13 = v1 == v12;
-                    if (v13) {
-                        rax = v1;
-                        break;
-                    }
+                    if (v13) break;
                     v14 = (void *)(v5 + (uint64_t)v12 * 12);
                     if (*(uint32_u *)v14 == 0) goto continue_14133b6e7;
-                    if (v13) {
-                        rax = v1;
-                        break;
-                    }
+                    if (v13) break;
                     a2->f0x0_64 = *(uint64_u *)(v14 + 4);
                     if (a4 == 0) {
-                        return (uint64_t)v1;
+                        return;
                     }
                     for (;;) {
                         v15 = v12;
@@ -105,12 +94,10 @@ int32_t sub_14133b5e0(struct s_14133b5e0_0 *a1, struct s_14133b5e0_1 *a2, uint32
                             if (v31 == 0) break;
                             v21 = v31;
                         }
-                    } else {
-                        v22 = v1;
                     }
                     v18->f0x0_32 = 0;
                     a1->f0x1fc_32 = a1->f0x1fc_32 - 1;
-                    return v22;
+                    return;
                 continue_14133b6e7:
                     v12 = v12 + 1;
                 }
@@ -119,7 +106,6 @@ int32_t sub_14133b5e0(struct s_14133b5e0_0 *a1, struct s_14133b5e0_1 *a2, uint32
     }
     a2->f0x0_32 = 0;
     a2->f0x4_16 = a2->f0x4_16 | 0x7ff;
-    v32 = (a2->f0x6_8 & 0xe0) | 0xf;
-    a2->f0x6_8 = v32;
-    return (rax & 0xffffffffffffff00) | v32;
+    a2->f0x6_8 = (a2->f0x6_8 & 0xe0) | 0xf;
+    return;
 }

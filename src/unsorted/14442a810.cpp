@@ -21,8 +21,8 @@ int32_t class_146601a30::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_1403e5eb0_0 *)sub_144dd79f0(v1->f0x9c_32);
         if (v2 != NULL) {
-            sub_141b8a400(v2, ((struct class_1461bf888 *)(local_a0)));
-            v3 = sub_1403e5eb0(v2, ((struct class_1461bf888 *)(local_a0)));
+            sub_141b8a400(v2, local_a0);
+            v3 = sub_1403e5eb0(v2, local_a0);
             return v3;
         }
     }

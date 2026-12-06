@@ -38,8 +38,9 @@ int8_t sub_145792000(struct s_145792000_0 *a1, struct s_145792000_1 *a2)
                 if (a1->f0x110_8 == 1) {
                     v5 = a1->f0x164_16;
                     if (v5 != 5) {
+                        v2 = (struct s_145792000_32 *)((v4 & 0xffffffffffffff00) | 22);
                         if (v5 != 2) {
-                            return (v4 & 0xffffffffffffff00) | 22;
+                            return (uint64_t)v2;
                         }
                     }
                 }
@@ -75,7 +76,9 @@ int8_t sub_145792000(struct s_145792000_0 *a1, struct s_145792000_1 *a2)
                                 v14 = *(ptr_u *)&g_14abb6918;
                                 v15 = v13 & 0x1ffff;
                                 v16 = *(uint32_u *)(v14->f0x28_64 + ((uint64_t)v15 << 2));
-                                if ((~v16 & v14->f0x30_32) != 0 || (v16 & 0x7fe0000) != (v13 & 0xfffe0000)) {
+                                if ((~v16 & v14->f0x30_32) != 0) {
+                                    v2 = (struct s_145792000_32 *)(uint64_t)v15;
+                                } else if ((v16 & 0x7fe0000) != (v13 & 0xfffe0000)) {
                                     v2 = (struct s_145792000_32 *)(uint64_t)v15;
                                 } else {
                                     v17 = v14->f0x0_64;

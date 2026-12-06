@@ -29,18 +29,14 @@ int8_t sub_14447f3c0(struct s_14447f3c0_0 *a1)
     v2 = *(uint32_u *)&g_149dd7bb4;
     if (v2 != 0) {
         v3 = a1->f0x0_32;
-        v4 = v1;
+        v4 = (void *)v1 + (uint64_t)v2 * 40;
         v5 = ((uint64_t)v2 << 3) + ((uint64_t)v2 << 5);
-        for (;;) {
-            if (v4->f0x24_32 == v3) {
+        while (v1->f0x24_32 != v3) {
+            if (v5 == 40) {
                 v1 = v4;
                 break;
             }
-            if (v5 == 40) {
-                v1 = (void *)v1 + (uint64_t)v2 * 40;
-                break;
-            }
-            v4 = (void *)v4 + 40;
+            v1 = (void *)v1 + 40;
             v5 = v5 - 40;
         }
     }

@@ -8,7 +8,7 @@
 struct s_143126800_0 *sub_143126800(struct s_143126800_0 *a1, struct s_143126800_1 *a2)
 {
     uint16_t v1, v2, v3, v5;
-    uint64_t v4, v6, v7, v8, v11;
+    uint64_t v4, v6, v7, v8, v11, v12;
     void *v9, *v10;
 
     if ((void *)a1 == a2) {
@@ -60,11 +60,12 @@ struct s_143126800_0 *sub_143126800(struct s_143126800_0 *a1, struct s_143126800
     }
     if (v3 != 0) {
         v10 = (void *)a2->f0x0_64;
-        v11 = 0;
+        v11 = (uint32_t)v3 << 3;
+        v12 = 0;
         do {
-            *(uint64_u *)(v4 + v11) = *(uint64_u *)(v10 + v11);
-            v11 = v11 + 8;
-        } while ((uint32_t)v3 << 3 != v11);
+            *(uint64_u *)(v4 + v12) = *(uint64_u *)(v10 + v12);
+            v12 = v12 + 8;
+        } while (v11 != v12);
     }
     return a1;
 }

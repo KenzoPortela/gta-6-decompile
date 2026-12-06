@@ -24,13 +24,13 @@
 int8_t sub_14282dc20(uint32_t a1)
 {
     uint64_t rax;
-    uint64_t v1, v3, v6, v12, v15, v16, v17;
+    uint64_t v1, v3, v6, v12, v13, v16, v17, v18;
     struct s_14282dc20_32 *v2;
     uint16_t v4, v10;
-    void *v5, *v11, *v14, *v18, *v20;
+    void *v5, *v11, *v15, *v19, *v21;
     int32_t v7, v9;
-    bool v8, v13;
-    uint32_t v19;
+    bool v8, v14;
+    uint32_t v20;
 
     if (*(uint8_t *)&g_149e44da8 != 1) {
         if (*(uint16_u *)&g_149e44da0 == 0) {
@@ -78,15 +78,16 @@ int8_t sub_14282dc20(uint32_t a1)
             return rax;
         }
         v11 = *(ptr_u *)&g_149e44db8;
-        v12 = 0;
+        v12 = (uint64_t)((uint32_t)v10 << 5) - 32;
+        v13 = 0;
         for (;;) {
-            v13 = *(uint32_u *)(v11 + v12) == a1;
-            rax = (rax & 0xffffffffffffff00) | (uint8_t)v13;
-            if (v13) {
+            v14 = *(uint32_u *)(v11 + v13) == a1;
+            rax = (rax & 0xffffffffffffff00) | (uint8_t)v14;
+            if (v14) {
                 return rax;
             }
-            if ((uint64_t)((uint32_t)v10 << 5) - 32 != v12) {
-                v12 = v12 + 32;
+            if (v12 != v13) {
+                v13 = v13 + 32;
             } else {
                 break;
             }
@@ -97,20 +98,20 @@ int8_t sub_14282dc20(uint32_t a1)
         rax = 0;
         return rax;
     }
-    v14 = *(ptr_u *)&g_149e44db8;
-    v15 = v10;
-    v16 = (uint64_t)v14;
+    v15 = *(ptr_u *)&g_149e44db8;
+    v16 = v10;
+    v17 = (uint64_t)v15;
     do {
-        v17 = v15 >> 1;
-        v18 = (void *)(v16 + (v17 << 5));
-        v19 = *(uint32_u *)v18;
-        v15 = v19 >= a1 ? v17 : ~v17 + v15;
-        v16 = v19 < a1 ? (uint64_t)v18 + 32 : v16;
-    } while ((int64_t)v15 > 0);
-    v20 = v14 + ((uint32_t)v10 << 5);
-    if (v16 != (uint64_t)v20) {
-        if (*(uint32_u *)v16 == a1) {
-            rax = ((uint64_t)v20 & 0xffffffffffffff00) | 1;
+        v18 = v16 >> 1;
+        v19 = (void *)(v17 + (v18 << 5));
+        v20 = *(uint32_u *)v19;
+        v16 = v20 >= a1 ? v18 : ~v18 + v16;
+        v17 = v20 < a1 ? (uint64_t)v19 + 32 : v17;
+    } while ((int64_t)v16 > 0);
+    v21 = v15 + ((uint32_t)v10 << 5);
+    if (v17 != (uint64_t)v21) {
+        rax = ((uint64_t)v21 & 0xffffffffffffff00) | 1;
+        if (*(uint32_u *)v17 == a1) {
             return rax;
         }
     }

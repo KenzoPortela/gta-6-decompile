@@ -8,9 +8,9 @@ extern "C" {
 #define s_1445afc40_2 s_140008a30_3
 
 
-struct class_1466321a0;
 struct class_146636e50;
 struct class_146636f80;
+struct s_1400065c0_32;
 struct s_140008a30_3;
 
 

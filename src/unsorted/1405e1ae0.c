@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1405e1ae0.h"
+#include "unsorted/140003a10.h"
 #include "unsorted/14002cd70.h"
 #include "unsorted/140039480.h"
 #include "unsorted/14005b720.h"
@@ -22,10 +23,11 @@ uint64_t sub_1405e1ae0(struct s_1405e1ae0_0 *a1, uint8_t a2)
     uint8_t v3, v4, v17;
     struct s_1405e1ae0_33 *v6, *v80;
     uint32_t v7, v16;
-    uint64_t v8, v18;
+    uint64_t v8;
     void *v9;
     float v10, v19;
     v256_t v11, v12, v83, v84, v85;
+    struct s_14097bc00_16 *v18;
     uint8_t local_284[4];
     uint8_t local_280[8];
     uint8_t local_278[112];
@@ -90,9 +92,9 @@ uint64_t sub_1405e1ae0(struct s_1405e1ae0_0 *a1, uint8_t a2)
             v16 = movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)((void *)v1 + 96), *(uint128_u *)&local_278[80]));
             v17 = ~(uint8_t)v16;
             if ((v17 & 7) == 0) {
-                v18 = ((uint64_t)v16 & 0xffffffffffffff00) | v17;
+                v18 = (struct s_14097bc00_16 *)(((uint64_t)v16 & 0xffffffffffffff00) | v17);
                 v1->f0x8_8 = v1->f0x8_8 & 0xfd;
-                return v18;
+                return (uint64_t)v18;
             }
         }
     }
@@ -212,12 +214,12 @@ uint64_t sub_1405e1ae0(struct s_1405e1ae0_0 *a1, uint8_t a2)
             sub_1453b4650(v80);
         }
     }
-    v18 = sub_14097bc00(a1, local_278);
+    v18 = (struct s_14097bc00_16 *)sub_14097bc00(a1, local_278);
     v84 = *(v256_u *)local_278;
     v85 = *(v256_u *)&local_278[32];
     *(v256_u *)((void *)v1 + 80) = *(v256_u *)&local_278[64];
     *(v256_u *)((void *)v1 + 48) = v85;
     *(v256_u *)v9 = v84;
     v1->f0x8_8 = v1->f0x8_8 & 0xfd;
-    return v18;
+    return (uint64_t)v18;
 }

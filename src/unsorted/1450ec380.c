@@ -4,11 +4,10 @@
 #include "unsorted/140031a00.h"
 #include "unsorted/140070be0.h"
 
-int8_t sub_1450ec380(struct s_1450ec380_0 *a1)
+void sub_1450ec380(struct s_1450ec380_0 *a1)
 {
     v256_t v1;
     void *v2;
-    uint8_t v3;
 
     v1 = *(v256_u *)((void *)a1 + 2688);
     v2 = (void *)a1 + (uint64_t)*(uint8_t *)*(uint64_u *)&g_14a943ab0 * 480;
@@ -18,7 +17,6 @@ int8_t sub_1450ec380(struct s_1450ec380_0 *a1)
     *(uint128_t *)(v2 + 3248) = *(uint128_t *)((void *)a1 + 2768);
     *(uint128_t *)(v2 + 3264) = *(uint128_t *)((void *)a1 + 2784);
     memcpy(v2 + 3280, (void *)a1 + 2800, 362);
-    v3 = a1->f0xc5a_8;
-    *(uint8_t *)(v2 + 3642) = v3;
-    return v3;
+    *(uint8_t *)(v2 + 3642) = a1->f0xc5a_8;
+    return;
 }

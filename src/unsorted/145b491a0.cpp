@@ -16,7 +16,7 @@ struct class_1465caa30 *class_1465caa30::vf3(uint32_t a2)
 
     this->ctor();
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149feefc0));
+        v1 = *(ptr_u *)&g_149feefc0;
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -29,10 +29,10 @@ void class_1465caa30::ctor()
 {
     uint64_t v1;
 
-    this->vt = ((struct class_1465caa30_vtbl *)((void *)&g_1465caa30));
+    this->vt = (void *)&g_1465caa30;
     v1 = this->f0x80_64;
     if (v1 != 0) {
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 176);
     }
     this->f0x80_64 = 0;
     ((struct class_1465cab40 *)((struct class_1465cab40 *)this))->ctor(); return;

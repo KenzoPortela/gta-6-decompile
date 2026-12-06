@@ -34,11 +34,11 @@
 void sub_144ca1050(struct s_144ca1050_0 *a1)
 {
     struct s_140240750_0 *v1;
-    uint64_t v2, v6, v7;
+    uint64_t v2, v6, v7, v8;
     uint16_t v3;
-    uint8_t v4, v12;
+    uint8_t v4, v13;
     void *v5;
-    uint32_t v8, v9, v10, v11;
+    uint32_t v9, v10, v11, v12;
     uint64_t local_38;
 
     sub_1453588a0(a1->f0x48_64, &local_38);
@@ -52,21 +52,22 @@ void sub_144ca1050(struct s_144ca1050_0 *a1)
         v4 = 0;
     } else {
         v5 = (void *)a1->f0xa8_64;
-        v6 = 0;
+        v6 = (uint64_t)((uint32_t)v3 << 4) * 3;
+        v7 = 0;
         v4 = 0;
         do {
-            v7 = (uint64_t)v5 + v6 + 40;
-            v8 = *(uint32_u *)v7;
-            v9 = (v8 >> 8) & 1;
-            v10 = v9 == 0 ? v8 : v8 & 0xfffffef7;
-            v11 = v10 & 0x90;
-            v12 = (v11 == 144) | (uint8_t)v9;
-            v4 = v12 != 0 ? 1 : (uint32_t)v4;
-            if (v12 == 1) {
-                *(uint32_u *)v7 = v11 != 144 ? v10 : v10 & 0xffffff5f;
+            v8 = (uint64_t)v5 + v7 + 40;
+            v9 = *(uint32_u *)v8;
+            v10 = (v9 >> 8) & 1;
+            v11 = v10 == 0 ? v9 : v9 & 0xfffffef7;
+            v12 = v11 & 0x90;
+            v13 = (v12 == 144) | (uint8_t)v10;
+            v4 = v13 != 0 ? 1 : (uint32_t)v4;
+            if (v13 == 1) {
+                *(uint32_u *)v8 = v12 != 144 ? v11 : v11 & 0xffffff5f;
             }
-            v6 = v6 + 48;
-        } while ((uint64_t)((uint32_t)v3 << 4) * 3 != v6);
+            v7 = v7 + 48;
+        } while (v6 != v7);
     }
     a1->f0xd8_8 = a1->f0xd8_8 | (v4 & 1);
     a1->f0x9c_32 = (uint8_t)v2 != 0 ? ((uint32_t)v4 & 1) ^ 3 : 2;
@@ -121,7 +122,7 @@ int32_t sub_144ca1140(struct s_144ca1140_0 *a1, struct s_140240750_0 *a2)
             sub_140240750(a2, local_70, v7, 1, 0);
             v8 = *(ptr_u *)local_70;
             if (v8 == NULL) goto continue_b50;
-            if ((uint32_t)VCALL(v8, 6)(v8)   != 2) goto continue_b50;
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v8, 6))(v8)   != 2) goto continue_b50;
             v9 = sub_14023f610(v8, a1, 0);
             if ((uint32_t)v9 == 0) {
                 v10 = (struct s_144ca1140_33 *)sub_144eae890(v8->f0x110_32);
@@ -247,9 +248,9 @@ int32_t sub_144ca1140(struct s_144ca1140_0 *a1, struct s_140240750_0 *a2)
                     v5 = 0;
                 }
                 v47 = v4 & (uint8_t)((v12 & 2) >> 1);
+                v4 = v47;
                 if ((v12 & 0x30) != 16) {
                     a2 = (struct s_140240750_0 *)local_80;
-                    v4 = v47;
                 } else {
                     local_9d = v47;
                     v48 = v10->f0x9c_32;

@@ -19,5 +19,5 @@ uint64_t sub_145870800(void)
     }
     sub_145870840();
     sub_141b6f440(3);
-    return sub_141b6f610();
+    return sub_141b6f610(3);
 }

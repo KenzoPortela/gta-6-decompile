@@ -27,9 +27,8 @@ void *sub_1439c18d0(uint32_t a1, uint32_t a2, uint8_t a3, float a4)
         if (*(uint32_u *)(v4->f0x70_64 + 72) != a2 || v4->f0x80_8 != a3) goto continue_1439c1921;
         v5 = v4->f0x7c_f32;
         for (;;) {
-            v6 = v4->f0x7c_f32;
+            v6 = as_f32(atomic_cas32((uint64_t)&v4->f0x7c_32, as_u32(v5), as_u32(v5 + a4)));
             v7 = as_u32(v5) == as_u32(v6);
-            v4->f0x7c_f32 = v7 ? v5 + a4 : v6;
             if (as_u32(v5) != as_u32(v6)) {
                 v5 = as_f32((uint32_t)(v7 ? (uint64_t)as_u32(v5) : (uint64_t)as_u32(v6)));
             } else {

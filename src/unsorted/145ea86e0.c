@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/145ea86e0.h"
 
-void sub_145ea86e0(struct s_145ea86e0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5)
+void *sub_145ea86e0(struct s_145ea86e0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5)
 {
     void *v1;
 
@@ -11,5 +11,5 @@ void sub_145ea86e0(struct s_145ea86e0_0 *a1, void *a2, void *a3, void *a4, uint6
     *(uint32_u *)a3 = a1->f0x200_32;
     *(uint32_u *)a4 = a1->f0x204_32;
     *(uint32_u *)v1 = a1->f0x20c_32;
-    return;
+    return v1;
 }

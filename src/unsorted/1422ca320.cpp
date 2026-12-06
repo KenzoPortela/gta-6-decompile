@@ -7,22 +7,22 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1457988c0.h"
 
-void class_14619e078::vf0(uint32_t a2)
+struct class_14630f060 *class_14619e078::vf0(uint32_t a2)
 {
-    void *v1;
+    struct class_14630f060 *v1;
 
-    v1 = ((char *)((void *)this)) - 8;
-    *(ptr_u *)v1 = (void *)&g_14619de90;
-    this->vt = ((struct class_14619e078_vtbl *)((void *)&g_14619e078));
+    v1 = (void *)this - 8;
+    v1->vt = (void *)&g_14619de90;
+    this->vt = (void *)&g_14619e078;
     this->f0x8_64 = (uint64_t)&g_14619e088;
     this->f0x10_64 = (uint64_t)&g_14619e098;
     this->f0x18_64 = (uint64_t)&g_14619e0a8;
     this->f0x20_64 = (uint64_t)&g_14619e0b8;
     this->f0x160_64 = (uint64_t)&g_14619e0d0;
-    sub_1419e9a40(((struct s_1404f4210_37 *)(((char *)((void *)this)) + 360)));
-    ((struct class_14630f060 *)((struct class_14630f060 *)v1))->dtor();
+    sub_1419e9a40((void *)this + 360);
+    ((struct class_14630f060 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 168);
     }
-    return;
+    return v1;
 }

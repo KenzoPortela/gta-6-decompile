@@ -11,7 +11,7 @@ void sub_145a78280(uint32_t a1)
     return;
 }
 
-void sub_145a78290(void)
+uint64_t sub_145a78290(void)
 {
-    sub_141d02080(); return;
+    return sub_141d02080();
 }

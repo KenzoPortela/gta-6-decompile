@@ -18,7 +18,7 @@ struct s_1400016d0_33;
 extern const uint8_t g_1462f7ee0[];
 extern const uint8_t g_1462f7ee4[];
 
-uint64_t sub_142848190(struct s_142848190_0 *a1, uint64_t a2, uint64_t a3);
+void sub_142848190(struct s_142848190_0 *a1, void *a2, uint64_t a3);
 
 #ifdef __cplusplus
 }

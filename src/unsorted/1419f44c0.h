@@ -22,7 +22,7 @@ struct class_146309ca0;
 extern const uint8_t g_146309ca0[];
 
 int32_t sub_1419f44c0(uint64_t a1, void *a2, uint32_t a3);
-int32_t sub_1419f4530(void *a1, uint64_t a2);
+int32_t sub_1419f4530(void *a1);
 
 #ifdef __cplusplus
 }

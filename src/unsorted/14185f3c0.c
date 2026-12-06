@@ -6,8 +6,9 @@
 #include "unsorted/1400955c0.h"
 #include "unsorted/145033d30.h"
 
-void sub_14185f3c0(struct s_14185f3c0_0 *a1, struct s_14185f3c0_1 *a2, uint64_t a3)
+void sub_14185f3c0(struct s_14185f3c0_0 *a1, struct s_14185f3c0_1 *a2)
 {
+    uint64_t r8;
     int16_t v1, v3;
     struct s_14185f3c0_34 *v2;
     struct s_14185f3c0_35 *v4;
@@ -22,7 +23,7 @@ void sub_14185f3c0(struct s_14185f3c0_0 *a1, struct s_14185f3c0_1 *a2, uint64_t 
         v2 = *(ptr_u *)(a1->f0x10_64 + ((uint64_t)(uint32_t)v1 << 4));
         v1 = v2->f0x28_16;
         if (v2->f0x16_8 == 0) {
-            VCALL(v2, 9)(v2, a2, a3);
+            VCALL(v2, 9)(v2, a2, r8);
         }
     }
     v3 = a2->f0x134_16;
@@ -30,8 +31,9 @@ void sub_14185f3c0(struct s_14185f3c0_0 *a1, struct s_14185f3c0_1 *a2, uint64_t 
         if (v3 == -1) break;
         v4 = *(ptr_u *)(a1->f0x10_64 + ((uint64_t)(uint32_t)v3 << 4));
         v3 = v4->f0x2a_16;
-        if (v4->f0x16_8 == 0 && v4->f0x18_32 != v4->f0x20_32) {
-            VCALL(v4, 9)(v4, a2, a3);
+        if (v4->f0x16_8 != 0) continue;
+        if (v4->f0x18_32 != v4->f0x20_32) {
+            VCALL(v4, 9)(v4, a2, r8);
         }
     }
     v5 = a2->f0x136_16;
@@ -42,7 +44,7 @@ void sub_14185f3c0(struct s_14185f3c0_0 *a1, struct s_14185f3c0_1 *a2, uint64_t 
         v5 = *(uint16_u *)(v7 + 72);
         v8 = *(ptr_u *)(v7 + 48);
         if (v8->f0x16_8 == 0) {
-            VCALL(v8, 9)(v8, a2, a3);
+            VCALL(v8, 9)(v8);
         }
     }
     return;

@@ -8,7 +8,7 @@ void sub_14086d0b0(struct s_14086d0b0_0 *a1, void *a2, uint128_t a3, uint128_t a
     uint128_t xmm11;
     void *v1, *v9, *v39, *v40, *v41, *v42, *v43, *v44, *v45, *v46, *v47, *v48, *v49, *v50;
     int32_t v2, v3, v4, v6;
-    int32_t v5, v10, v11, v12, v13, v14, v30, v33, v34;
+    uint32_t v5, v10, v11, v12, v13, v14, v30, v33, v34;
     uint128_t v7, v15, v16, v17, v18, v19, v23, v24, v25, v26, v27, v28, v29, v31, v32, v35, v36, v37,
         v38;
     float v8, v20, v21, v22;
@@ -81,11 +81,11 @@ void sub_14086d0b0(struct s_14086d0b0_0 *a1, void *a2, uint128_t a3, uint128_t a
     return;
 }
 
-float sub_14086d430(struct s_14086d430_0 *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5)
+void sub_14086d430(struct s_14086d430_0 *a1, void *a2, uint128_t a3, uint128_t a4, uint32_t a5)
 {
-    float v1, v2, v9, v13, v16;
+    float v1, v2, v9, v13;
     uint32_t v3;
-    int32_t v4, v5, v6, v7, v8, v10, v11, v12, v14, v15, v17, v18;
+    int32_t v4, v5, v6, v7, v8, v10, v11, v12, v14, v15, v16, v17;
 
     v1 = as_f32(a5);
     v2 = a1->f0x20_f32;
@@ -102,9 +102,8 @@ float sub_14086d430(struct s_14086d430_0 *a1, void *a2, uint128_t a3, uint128_t 
     v13 = a1->f0x30_f32;
     v14 = v5 > v12 ? v5 : (v12 < v11 ? v12 : v11);
     v15 = a1->f0x1c_32 - 1;
-    v16 = f32_round_floor(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v1 < v13), (uint128_t)as_u32(v13), (uint128_t)as_u32(f32_min_x86(a1->f0x34_f32, v1)))) * a1->f0x4c_f32);
-    v17 = f32_to_i32_trunc(v16);
-    v18 = v6 > v17 ? v6 : (v17 < v15 ? v17 : v15);
-    *(uint32_u *)a2 = (v4 > v10 ? 0 : (v10 < v7 ? v10 : v7) - v4) + (v3 - v4) * (v5 > v14 ? 0 : (v14 < v11 ? v14 : v11) - v5) + (v6 > v18 ? 0 : (v18 < v15 ? v18 : v15) - v6) * a1->f0x4_32;
-    return v16;
+    v16 = f32_to_i32_trunc(f32_round_floor(as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v1 < v13), (uint128_t)as_u32(v13), (uint128_t)as_u32(f32_min_x86(a1->f0x34_f32, v1)))) * a1->f0x4c_f32));
+    v17 = v6 > v16 ? v6 : (v16 < v15 ? v16 : v15);
+    *(uint32_u *)a2 = (v4 > v10 ? 0 : (v10 < v7 ? v10 : v7) - v4) + (v3 - v4) * (v5 > v14 ? 0 : (v14 < v11 ? v14 : v11) - v5) + (v6 > v17 ? 0 : (v17 < v15 ? v17 : v15) - v6) * a1->f0x4_32;
+    return;
 }

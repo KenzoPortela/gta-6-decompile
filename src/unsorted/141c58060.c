@@ -20,7 +20,7 @@ struct s_141c58060_0 *sub_141c58060(struct s_141c58060_0 *a1, uint32_t a2, void 
     *(uint128_t *)((void *)a1 + 112) = 0;
     a1->f0x80_32 = 0;
     a1->f0x84_64 = 0xffffffff;
-    ((uint64_t (*)(FD_ANYARGS))sub_141c58180)((void *)a1 + 144,   &v1);
+    sub_141c58180((void *)a1 + 144,   &v1);
     a1->f0xa8_32 = 0xfffcffff;
     a1->f0xb0_32 = 0;
     *(uint128_u *)((void *)a1 + 180) = v_eq32x4(v1, v1);

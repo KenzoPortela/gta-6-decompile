@@ -44,30 +44,20 @@ void sub_145036060(struct s_145036060_0 *a1, uint128_t a2)
     sub_145036250(a1); return;
 }
 
-uint128_t sub_1450360f0(struct s_1450360f0_0 *a1, float a2)
+void sub_1450360f0(struct s_1450360f0_0 *a1, float a2)
 {
-    uint128_t xmm0;
-    float v1;
-
     if (a1->f0xec_8 == 1) {
-        v1 = f32_fma(a2, 0.00027777778f, a1->f0xe8_f32);
-        a1->f0xe8_f32 = v1;
-        xmm0 = insert128(0x3991a2b4, as_u32(v1), 0, 32);
+        a1->f0xe8_f32 = f32_fma(a2, 0.00027777778f, a1->f0xe8_f32);
     }
-    return xmm0;
+    return;
 }
 
-uint128_t sub_145036120(struct s_145036120_0 *a1, uint128_t a2)
+void sub_145036120(struct s_145036120_0 *a1, float a2)
 {
-    uint128_t xmm0;
-    float v1;
-
     if (a1->f0xe4_8 == 1) {
-        v1 = f32_max_x86(f32_fma(-a1->f0xe0_f32, as_f32((uint32_t)a2), a1->f0xdc_f32), 0.0f);
-        a1->f0xdc_f32 = v1;
-        xmm0 = insert128(a2, as_u32(v1), 0, 32);
+        a1->f0xdc_f32 = f32_max_x86(f32_fma(-a1->f0xe0_f32, a2, a1->f0xdc_f32), 0.0f);
     }
-    return xmm0;
+    return;
 }
 
 int32_t sub_145036150(uint64_t a1)
@@ -135,30 +125,24 @@ void sub_1450361c0(struct s_1450361c0_0 *a1)
     return;
 }
 
-uint64_t sub_145036250(struct s_145036250_0 *a1)
+void sub_145036250(struct s_145036250_0 *a1)
 {
-    uint64_t v1, v3, v4, v6;
+    uint64_t v1, v3;
     struct s_1450ebcd0_0 *v2;
-    uint128_t v5;
-    uint8_t v7;
+    float v4;
 
     v1 = a1->f0x8_64;
     v2 = (struct s_1450ebcd0_0 *)sub_144eb3780(*(uint32_u *)((v1 & 0xfffffffffffffff0) + 156));
     if (v2 != NULL) {
-        v3 = sub_1450362e0(v1, a1->f0xa0_8);
-        if ((uint8_t)v3 != 0) {
-            v4 = sub_145036350(v2, 4);
-            v5 = ((uint128_t (*)(FD_ANYARGS))sub_144e68600)(a1->f0xc4_32, a1->f0xc8_64,   &v6);
-            v7 = f32_unordered(as_f32((uint32_t)v5), 0.0f);
-            if ((f32_lessgreater(as_f32((uint32_t)v5), 0.0f) | v7) == (uint8_t)v4) {
-                return sub_1450ebcd0(v2, 4);
+        if ((uint8_t)sub_1450362e0(v1, a1->f0xa0_8) != 0) {
+            v3 = sub_145036350(v2, 4);
+            v4 = as_f32((uint32_t)sub_144e68600(a1->f0xc4_32, a1->f0xc8_64));
+            if ((f32_lessgreater(v4, 0.0f) | f32_unordered(v4, 0.0f)) == (uint8_t)v3) {
+                sub_1450ebcd0(v2, 4); return;
             }
-            v2 = (struct s_1450ebcd0_0 *)((v6 & 0xffffffffffffff00) | v7);
-        } else {
-            v2 = (struct s_1450ebcd0_0 *)v3;
         }
     }
-    return (uint64_t)v2;
+    return;
 }
 
 uint64_t sub_1450362e0(uint64_t a1, uint8_t a2)

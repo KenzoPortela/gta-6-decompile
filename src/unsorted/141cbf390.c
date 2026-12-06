@@ -3,6 +3,7 @@
 #include "unsorted/141cbf390.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140004b40.h"
+#include "unsorted/140066af0.h"
 #include "unsorted/1404dd870.h"
 #include "unsorted/140826460.h"
 #include "unsorted/140aedd90.h"
@@ -18,7 +19,7 @@
 #include "unsorted/14546c500.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_141cbf390(uint32_t a1, struct s_141cbf390_1 *a2, struct s_141cbf5e0_1 *a3, uint64_t a4)
+void sub_141cbf390(uint32_t a1, struct s_141cbf390_1 *a2, struct s_141cbf5e0_1 *a3)
 {
     void *v1, *v13, *v15;
     struct s_141cbf390_34 *v2, *v8;

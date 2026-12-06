@@ -21,14 +21,14 @@ struct class_1465e2ef0 *sub_140b98160(struct s_140b98260_0 *a1, uint32_t a2, str
     if (v1 != NULL) {
         *(ptr_u *)local_30 = a1;
         *(uint32_u *)&local_30[8] = a2;
-        ((struct class_1465e2ef0 *)(v1))->ctor(((struct s_14001b020_1 *)(local_30)));
+        ((struct class_1465e2ef0 *)(v1))->ctor(local_30);
     }
     if (a3 != NULL) {
         sub_140004b40(a3);
-        sub_140b98260(a1, ((struct class_1465e2540 *)(v1)));
+        sub_140b98260(a1, v1);
         sub_144d9dab0(a3);
     } else {
-        sub_140b98260(a1, ((struct class_1465e2540 *)(v1)));
+        sub_140b98260(a1, v1);
     }
     return v1;
 }
@@ -36,6 +36,6 @@ struct class_1465e2ef0 *sub_140b98160(struct s_140b98260_0 *a1, uint32_t a2, str
 struct class_1465e2ef0 *class_1465e2ef0::ctor(struct s_14001b020_1 *a2)
 {
     ((struct class_1465e2b80 *)((struct class_1465e2b80 *)this))->ctor_2(a2);
-    this->vt = ((struct class_1465e2ef0_vtbl *)((void *)&g_1465e2ef0));
+    this->vt = (void *)&g_1465e2ef0;
     return this;
 }

@@ -2,10 +2,14 @@
 #include "imports.h"
 #include "unsorted/14212e7b0.h"
 #include "unsorted/1404c2f00.h"
+#include "unsorted/140552280.h"
 #include "unsorted/141364f90.h"
 
-void class_14669cb90::vf3()
+struct class_1465e2a40 *class_14669cb90::vf3()
 {
-    *(uint64_u *)(((char *)(sub_141364f90(((struct s_14036ec40_0 *)(this)), 0xffffffff))) + 40) = 0xffffffffffffffff;
-    return;
+    struct class_1465e2a40 *v1;
+
+    v1 = (struct class_1465e2a40 *)sub_141364f90(this, 0xffffffff);
+    v1->f0x28_64 = 0xffffffffffffffff;
+    return v1;
 }

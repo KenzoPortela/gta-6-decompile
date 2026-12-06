@@ -29,7 +29,7 @@ void sub_145e13ab0(struct s_145e13ab0_0 *a1, struct s_145e13ab0_1 *a2, void *a3,
         a1->f0x2d_8 = v5;
         local_88 = v4;
         local_98 = v2;
-        ((void (*)(FD_ANYARGS))sub_140681290)(&local_9a, &local_98, &local_88, a4, ((uint32_t)(uint8_t)v5 << 3) | v3 | 0x20, 0x1ffff);
+        sub_140681290(&local_9a, &local_98, &local_88, a4, ((uint32_t)(uint8_t)v5 << 3) | v3 | 0x20, 0x1ffff);
         v6 = local_9a;
         if (v6 <= 2047) {
             a1->f0x20_16 = v6;

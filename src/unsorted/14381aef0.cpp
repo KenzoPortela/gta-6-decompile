@@ -24,7 +24,7 @@ struct class_146511ec0 *class_146511ec0::ctor(struct s_14006d010_1 *a2)
     uint8_t local_28[8];
 
     ((struct class_146511e90 *)((struct class_146511e90 *)self))->ctor(a2);
-    self->vt = ((struct class_146511ec0_vtbl *)((void *)&g_146511ec0));
+    self->vt = (void *)&g_146511ec0;
     ((struct class_14638be60 *)((struct class_14638be60 *)&self->f0x10_64))->ctor();
     self->f0x98_64 = 6;
     self->f0xd4_32 = 0;
@@ -32,9 +32,9 @@ struct class_146511ec0 *class_146511ec0::ctor(struct s_14006d010_1 *a2)
     self->f0xef_32 = 0;
     self->f0xe8_64 = 0;
     self->f0xf3_8 = 1;
-    sub_144ec2da0(a2, ((struct s_140005030_32 *)(local_28)), 0x74d5e09100000000);
+    sub_144ec2da0(a2, local_28, 0x74d5e09100000000);
     self->f0xd8_32 = (uint32_t)sub_144ec2d90(*(uint32_u *)local_28, *(uint32_u *)&local_28[4]);
-    sub_144ec2da0(a2, ((struct s_140005030_32 *)(local_28)), 0xcf46bc1a00000000);
+    sub_144ec2da0(a2, local_28, 0xcf46bc1a00000000);
     self->f0xdc_32 = (uint32_t)sub_144ec2d90(*(uint32_u *)local_28, *(uint32_u *)&local_28[4]);
     if (*(int32_u *)&g_148fe6a48 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
         sub_1455db8cc(&g_148fe6a48);
@@ -57,7 +57,7 @@ struct class_146511ec0 *class_146511ec0::ctor(struct s_14006d010_1 *a2)
                 v3 = (void *)&g_148fe69c0;
                 goto L_b8;
             }
-            v4 = ((struct s_14381aef0_36 *)(((char *)((void *)v4)) + 40));
+            v4 = (void *)v4 + 40;
             v5 = v5 - 40;
         }
         v7 = (void *)v4->f0x18_64;
@@ -70,8 +70,8 @@ struct class_146511ec0 *class_146511ec0::ctor(struct s_14006d010_1 *a2)
         }
     }
 L_b8:
-    v10 = VCALL(&self->f0x10_64, 1)(((char *)((void *)self)) + 16);
-    sub_14107a070(v3, ((struct class_14659e650 *)(VCALL(v3, 1)(v3))), 0, ((char *)((void *)self)) + 16, v10);
+    v10 = VCALL(&self->f0x10_64, 1)((void *)self + 16);
+    sub_14107a070(v3, VCALL(v3, 1)(v3), 0, (void *)self + 16, v10);
     return self;
 }
 
@@ -88,10 +88,10 @@ void *class_146511ec0__vf1(uint64_t a1, void *a2)
 
 struct class_146511ec0 *class_146511ec0::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_146511ec0_vtbl *)((void *)&g_146511ec0));
+    this->vt = (void *)&g_146511ec0;
     this->f0x98_64 = 6;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 248);
     }
     return this;
 }

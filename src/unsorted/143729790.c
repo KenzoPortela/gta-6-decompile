@@ -11,9 +11,9 @@ void sub_143729790(uint64_t a1, struct s_1437297a0_0 *a2)
 
 void sub_1437297a0(struct s_1437297a0_0 *a1)
 {
-    void *v1, *v2, *v5;
+    void *v1, *v2, *v6;
     uint16_t v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     v1 = (void *)a1->f0x0_64;
     if (v1 != NULL) {
@@ -23,14 +23,15 @@ void sub_1437297a0(struct s_1437297a0_0 *a1)
     v2 = (void *)a1->f0x8_64;
     v3 = a1->f0x10_16;
     if (v3 != 0) {
-        v4 = 0;
+        v4 = (uint32_t)v3 << 3;
+        v5 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
-            if (v5 != NULL) {
-                VCALL(v5, 3)(v5, 1);
+            v6 = *(ptr_u *)(v2 + v5);
+            if (v6 != NULL) {
+                VCALL(v6, 3)(v6, 1);
             }
-            v4 = v4 + 8;
-        } while ((uint32_t)v3 << 3 != v4);
+            v5 = v5 + 8;
+        } while (v4 != v5);
         v2 = (void *)a1->f0x8_64;
     }
     if (v2 != NULL) {

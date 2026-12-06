@@ -16,8 +16,8 @@ void sub_1405c96d0(struct s_1405c96d0_0 *a1)
     uint32_t v1, v4, v5, v50;
     uint64_t v2, v7, v19;
     struct s_1405c96d0_32 *v3;
-    void *v6, *v11, *v13, *v14, *v17, *v20, *v23;
-    int32_t v8, v10, v16, v18;
+    void *v6, *v11, *v13, *v14, *v18, *v20, *v23;
+    int32_t v8, v10, v16, v17;
     struct s_1405c96d0_33 *v9;
     struct s_1405c96d0_34 *v12;
     struct s_1405c96d0_35 *v15;
@@ -69,14 +69,14 @@ void sub_1405c96d0(struct s_1405c96d0_0 *a1)
     v14 = v13 + (int64_t)v10 * 1344;
     v15 = (struct s_1405c96d0_35 *)VCALL(v11, 21)(v11);
     v16 = v15->f0x1d0_32;
+    v17 = v8 - v16;
     if (v8 >= v16) {
-        v17 = (void *)v15 + 416;
-        v18 = v8 - v16;
+        v18 = (void *)v15 + 416;
     } else {
-        v17 = (void *)(v15->f0x18_64 + 48);
-        v18 = v8;
+        v18 = (void *)(v15->f0x18_64 + 48);
+        v17 = v8;
     }
-    v19 = *(uint64_u *)v17 + ((int64_t)v18 << 6);
+    v19 = *(uint64_u *)v18 + ((int64_t)v17 << 6);
     v20 = (void *)(v19 + 16);
     v21 = *(uint128_t *)v20;
     v22 = *(uint128_t *)v19;

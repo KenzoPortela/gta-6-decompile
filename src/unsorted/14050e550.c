@@ -28,7 +28,7 @@ uint64_t sub_14050e550(struct s_143507f80_0 *a1, struct s_14050e550_1 *a2, uint3
             *(v256_u *)&a2->f0x20_32 = *(v256_u *)&local_7c[32];
             *(v256_u *)a2 = v3;
             *(v256_u *)&a2->f0x3c_32 = v4;
-            ((uint128_t (*)(FD_ANYARGS))sub_14050e740)(a1, v2, a2,   &v5);
+            ((void (*)(FD_ANYARGS))sub_14050e740)(a1, v2, a2,   &v5);
             return v5;
         }
         v6 = 1;
@@ -54,16 +54,16 @@ uint64_t sub_14050e550(struct s_143507f80_0 *a1, struct s_14050e550_1 *a2, uint3
     a2->f0x4c_32 = *(uint32_u *)(sub_1452e3ad0(v6) + 64);
     a2->f0x50_32 = *(uint32_u *)(sub_1452e3ad0(v6) + 68);
     a2->f0x58_32 = *(uint32_u *)(sub_1452e3ad0(v6) + 88);
-    return sub_14050e740(a1, sub_1452e3ad0(v6), a2);
+    return ((uint64_t (*)(FD_ANYARGS))sub_14050e740)(a1, sub_1452e3ad0(v6), a2);
 }
 
-uint128_t sub_14050e740(struct s_144f3e760_0 *a1, struct s_14050e740_1 *a2, struct s_14050e740_2 *a3)
+void sub_14050e740(struct s_144f3e760_0 *a1, struct s_14050e740_1 *a2, struct s_14050e740_2 *a3)
 {
     struct s_14050e740_32 *v1;
-    float v2, v5, v6, v7, v8, v10, v11, v13, v14, v16;
-    uint128_t v3, v4, v9, v15, v18;
-    void *v12, *v17;
-    uint64_t v19;
+    float v2, v5, v6, v7, v8, v10, v11, v13, v14;
+    uint128_t v3, v4, v9;
+    void *v12;
+    uint64_t v15;
 
     v1 = (struct s_14050e740_32 *)sub_14050e910();
     if (v1 != NULL) {
@@ -97,19 +97,16 @@ uint128_t sub_14050e740(struct s_144f3e760_0 *a1, struct s_14050e740_1 *a2, stru
     }
     v13 = a2->f0x54_f32;
     v14 = v13 + -1.0f;
-    v15 = (uint128_t)as_u32(v14) ^ u128(0x8000000080000000, 0x8000000080000000);
-    v16 = f32_max_x86(as_f32((uint32_t)v15), v14);
-    if (1e-6f >= v16) {
-        return insert128(v15, as_u32(v16), 0, 32);
+    if (1e-6f >= f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v14) ^ u128(0x8000000080000000, 0x8000000080000000))), v14)) {
+        return;
     }
-    v17 = (void *)((void * (*)(FD_ANYARGS))sub_144f3e760)(a1, 0,   &v18);
-    if (v17 != NULL) {
-        if ((uint8_t)sub_1450e1330(v17, 243) != 0) {
-            v19 = ((void * (*)(FD_ANYARGS))sub_144f3e7f0)(a1, 0,   &v18);
-            if (v19 == (uint64_t)v17) {
-                return sub_14350c2f0(a3, v13);
+    v15 = sub_144f3e760(a1, 0);
+    if (v15 != 0) {
+        if ((uint8_t)sub_1450e1330(v15, 243) != 0) {
+            if (sub_144f3e7f0(a1, 0) == v15) {
+                sub_14350c2f0(a3, v13); return;
             }
         }
     }
-    return v18;
+    return;
 }

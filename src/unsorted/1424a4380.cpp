@@ -10,42 +10,44 @@
 struct class_1461f5d40 *class_1461f5d40::deleting_dtor(uint32_t a2)
 {
     struct class_1461f5d40 *self = this;
-    uint16_t v1, v4;
-    uint64_t v2, v3, v5, v6;
+    uint16_t v1, v5;
+    uint64_t v2, v3, v4, v6, v7, v8;
 
-    self->vt = ((struct class_1461f5d40_vtbl *)((void *)&g_1461f5d40));
+    self->vt = (void *)&g_1461f5d40;
     self->f0x298_64 = (uint64_t)&g_1461f5ce0;
-    sub_14055dec0(((void *)(self->f0x520_64)));
+    sub_14055dec0(self->f0x520_64);
     v1 = self->f0x48a_16;
     if (v1 != 0) {
         v2 = self->f0x480_64;
-        v3 = 0;
+        v3 = (uint64_t)v1 * 176;
+        v4 = 0;
         do {
-            sub_1424a3f90(((struct s_1424a3f90_0 *)(v2 + v3)));
-            v3 = v3 + 176;
-        } while ((uint64_t)v1 * 176 != v3);
+            sub_1424a3f90(v2 + v4);
+            v4 = v4 + 176;
+        } while (v3 != v4);
         if (v2 != 0) {
             sub_144d9c130(v2);
         }
     }
     ((struct class_1461f5cb0 *)((struct class_1461f5cb0 *)&self->f0x298_64))->dtor();
-    self->vt = ((struct class_1461f5d40_vtbl *)((void *)&g_1461f5ce0));
-    sub_14055dec0(((void *)(self->f0x288_64)));
-    v4 = self->f0x1f2_16;
-    if (v4 != 0) {
-        v5 = self->f0x1e8_64;
-        v6 = 0;
+    self->vt = (void *)&g_1461f5ce0;
+    sub_14055dec0(self->f0x288_64);
+    v5 = self->f0x1f2_16;
+    if (v5 != 0) {
+        v6 = self->f0x1e8_64;
+        v7 = (uint64_t)v5 * 176;
+        v8 = 0;
         do {
-            sub_1424a3f90(((struct s_1424a3f90_0 *)(v5 + v6)));
-            v6 = v6 + 176;
-        } while ((uint64_t)v4 * 176 != v6);
-        if (v5 != 0) {
-            sub_144d9c130(v5);
+            sub_1424a3f90(v6 + v8);
+            v8 = v8 + 176;
+        } while (v7 != v8);
+        if (v6 != 0) {
+            sub_144d9c130(v6);
         }
     }
     ((struct class_1461f5cb0 *)((struct class_1461f5cb0 *)self))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(self)));
+        sub_144d9c130(self, 64);
     }
     return self;
 }

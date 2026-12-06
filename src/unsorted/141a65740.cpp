@@ -5,7 +5,7 @@
 #include "unsorted/144d9fb90.h"
 #include "unsorted/144f12bf0.h"
 
-void class_1465f49e0::vf13(struct s_141a65740_1 *a2)
+int32_t class_1465f49e0::vf13(struct s_141a65740_1 *a2)
 {
     struct s_141a65740_32 *v1;
     uint64_t v2;
@@ -16,19 +16,19 @@ void class_1465f49e0::vf13(struct s_141a65740_1 *a2)
         this->f0x7c_8 = a2->f0x13_8;
         this->f0x74_16 = a2->f0x10_16;
         this->f0x64_32 = v1->f0xc_32;
-        v2 = ((uint64_t)(sub_144d9fb90(v1->f0x34_32, ((void *)(v1->f0x38_64)), 0)));
+        v2 = sub_144d9fb90(v1->f0x34_32, v1->f0x38_64, 0);
         this->f0x58_64 = v2;
         this->f0x68_64 = v1->f0x0_64;
         this->f0x70_32 = *(uint32_u *)v2;
     }
-    sub_141a657a0(this); return;
+    return sub_141a657a0(this);
 }
 
-void sub_141a657a0(struct class_1465f49e0 *a1)
+int32_t sub_141a657a0(struct class_1465f49e0 *a1)
 {
     int16_t v1;
     uint64_t v2;
-    uint32_t v3;
+    uint32_t v3, v5;
     void *v4;
 
     a1->f0x7e_8 = a1->f0x7e_8 & 0xf9;
@@ -38,6 +38,7 @@ void sub_141a657a0(struct class_1465f49e0 *a1)
     v3 = ((uint32_t)*(uint16_u *)(v2 + 14) << 16) | a1->f0x74_16;
     v4 = (void *)(v2 + 12);
     *(uint32_u *)v4 = v3;
-    *(uint32_u *)v4 = (v3 & 0xfffcffff) | ((a1->f0x7c_32 & 3) << 16);
-    return;
+    v5 = (a1->f0x7c_32 & 3) << 16;
+    *(uint32_u *)v4 = (v3 & 0xfffcffff) | v5;
+    return v5;
 }

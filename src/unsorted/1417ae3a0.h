@@ -34,8 +34,8 @@ extern uint64_t g_147efeaa8;
 extern uint8_t g_147eff159;
 
 void sub_1417ae3a0(struct s_1417ae3a0_0 *a1, uint32_t a2);
-int32_t sub_1417ae440(struct s_1417ae440_0 *a1, uint32_t a2, uint8_t a3);
-int32_t sub_1417ae520(struct s_1417ae520_0 *a1, uint32_t a2);
+void sub_1417ae440(struct s_1417ae440_0 *a1, uint32_t a2, uint8_t a3);
+void sub_1417ae520(struct s_1417ae520_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

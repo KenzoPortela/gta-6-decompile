@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140a54b10.h"
-#include "unsorted/1407fb6a0.h"
+#include "unsorted/14030ad90.h"
 #include "unsorted/140844220.h"
 #include "unsorted/140a54c40.h"
 #include "unsorted/144fca250.h"
@@ -18,10 +18,10 @@ uint64_t class_146644a20::vf4()
     uint64_t v9;
 
     if (sub_145073c10() != 0) {
-        v1 = (void *)sub_144fca250(((struct class_1465b6020 *)(sub_145073c10())));
+        v1 = (void *)sub_144fca250(sub_145073c10());
         if (v1 != NULL) {
-            v2 = (struct s_140a54b10_32 *)sub_145162240(((struct s_1405cb100_0 *)(((char *)(v1)) + 408)));
-            v3 = sub_140a54c40(((void *)(v2->f0x20_64)), v2->f0x1c94_32);
+            v2 = (struct s_140a54b10_32 *)sub_145162240(v1 + 408);
+            v3 = sub_140a54c40(v2->f0x20_64, v2->f0x1c94_32);
             v4 = (struct s_140a54b10_33 *)VCALL(v1, 6)(v1);
             v5 = v4->f0x8_f32;
             v6 = ~(uint128_t)(uint32_t)-(int32_t)(0.0f <= f32_max_x86(as_f32(as_u32(v5) ^ 0x80000000), v5) + -1.0f) & as_u128(atan2f(*(uint128_u *)v4 ^ u128(0x8000000080000000, 0x8000000080000000), v4->f0x4_32));

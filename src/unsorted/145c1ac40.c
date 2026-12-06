@@ -17,7 +17,7 @@
 
 void sub_145c1ac40(struct class_14666e300 *a1)
 {
-    uint32_t v1, v4, v13, v15, v16, v17;
+    uint32_t v1, v4, v14, v16, v17, v18;
     struct s_145c1ac40_32 *v2;
     struct s_145c1ac40_33 *v3;
     struct s_145c1ac40_35 *v5;
@@ -26,7 +26,7 @@ void sub_145c1ac40(struct class_14666e300 *a1)
     uint128_t v8, v9, v10;
     float v11;
     bool v12;
-    uint8_t v14;
+    uint8_t v13, v15;
     uint128_t local_68;
     uint128_t local_58;
 
@@ -68,38 +68,39 @@ void sub_145c1ac40(struct class_14666e300 *a1)
     v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
     v11 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)));
     v12 = v11 > 10000.0f;
+    v13 = (v1 == 0) & v12;
     if (v12 || v1 != 0) {
-        v13 = v1;
+        v14 = v1;
     } else {
         a1->f0x210_32 = 2;
-        v13 = 2;
+        v14 = 2;
     }
-    v14 = (uint8_t)sub_145c1ae40(((uint64_t)&local_68 & 0xffffffffffffff00) | v7->f0x2c21_8);
-    if (((v1 == 0) & v12 & v14) == 1) {
+    v15 = (uint8_t)sub_145c1ae40(((uint64_t)&local_68 & 0xffffffffffffff00) | v7->f0x2c21_8);
+    if ((v13 & v15) == 1) {
         if ((uint8_t)sub_142e34870(v3, 1) == 0) {
             return;
         }
         if (a1->f0x210_32 != 1) {
             a1->f0x210_32 = 1;
         }
-        v15 = v5->f0x140_32;
-        if (!((v15 >> 17) & 1)) {
-            v5->f0x140_32 = v15 | 0x20000;
+        v16 = v5->f0x140_32;
+        if (!((v16 >> 17) & 1)) {
+            v5->f0x140_32 = v16 | 0x20000;
         }
     } else {
-        if ((v14 | (v13 != 1)) != 0) {
+        if ((v15 | (v14 != 1)) != 0) {
             return;
         }
         if ((uint8_t)sub_142e34870(v3, 0) == 0) {
             return;
         }
-        v16 = (uint32_t)!(v11 > 10000.0f) << 1;
-        if (v16 != a1->f0x210_32) {
-            a1->f0x210_32 = v16;
+        v17 = (uint32_t)!(v11 > 10000.0f) << 1;
+        if (v17 != a1->f0x210_32) {
+            a1->f0x210_32 = v17;
         }
-        v17 = v5->f0x140_32;
-        if ((v17 >> 17) & 1) {
-            v5->f0x140_32 = v17 & 0xfffdffff;
+        v18 = v5->f0x140_32;
+        if ((v18 >> 17) & 1) {
+            v5->f0x140_32 = v18 & 0xfffdffff;
         }
         if ((v5->f0xd0_32 & 0x1fc0000) == 0x100000) {
             v5->f0x3c6_8 = v5->f0x3c6_8 | 4;

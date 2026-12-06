@@ -62,16 +62,16 @@ extern const uint8_t g_1466313e0[];
 extern const uint8_t g_1466384b0[];
 
 uint64_t sub_14457ff50(uint64_t a1, uint64_t a2);
-void sub_14457ff60(struct s_14457ff60_0 *a1);
-void sub_14457ff80(struct s_14457ff80_0 *a1);
-void sub_144580120(uint64_t a1, struct s_1412640e0_0 *a2);
+int32_t sub_14457ff60(struct s_14457ff60_0 *a1);
+int32_t sub_14457ff80(struct s_14457ff80_0 *a1);
+uint64_t sub_144580120(uint64_t a1, struct s_1412640e0_0 *a2);
 void sub_144580130(struct s_144580130_0 *a1);
-void sub_144580140(struct s_144580140_0 *a1);
-void sub_144580150(struct s_1412640e0_0 *a1);
-void sub_144580160(struct s_1412640e0_0 *a1);
-void sub_144580170(void *a1, uint32_t a2);
-void sub_144580180(struct s_144580180_0 *a1);
-void sub_144580740(void *a1, uint32_t a2);
+int32_t sub_144580140(struct s_144580140_0 *a1);
+uint64_t sub_144580150(struct s_1412640e0_0 *a1);
+uint64_t sub_144580160(struct s_1412640e0_0 *a1);
+uint64_t sub_144580170(void *a1, uint32_t a2);
+uint64_t sub_144580180(struct s_144580180_0 *a1);
+uint64_t sub_144580740(void *a1, uint32_t a2);
 uint64_t sub_144580750(void *a1, uint32_t a2);
 
 #ifdef __cplusplus

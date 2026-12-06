@@ -13,11 +13,11 @@
 #include "unsorted/1455af550.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1453830b0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6)
+uint64_t sub_1453830b0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
     sub_1406e0950(sub_144eace20());
     sub_1453830e0(sub_144fcc530());
-    sub_145383100(__noarg, __noarg, __noarg, __noarg, a5, a6); return;
+    return sub_145383100(__noarg, __noarg, __noarg, __noarg, a5, a6);
 }
 
 void sub_1453830e0(struct s_1453830e0_0 *a1)
@@ -28,20 +28,20 @@ void sub_1453830e0(struct s_1453830e0_0 *a1)
     sub_1406e0ad0(a1); return;
 }
 
-void sub_145383100(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint16_t a5, uint16_t a6)
+uint64_t sub_145383100(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint16_t a5, uint16_t a6)
 {
-    uint16_t v1;
+    uint32_t v1;
     uint128_t v2, v3, v4, v5, v6, v7;
     struct s_145383100_34 *v8;
     struct s_1455af550_0 *v9;
-    uint64_t v10;
+    uint64_t v10, v11;
     uint128_t local_38;
 
     v1 = (uint32_t)a6 & 8;
-    if ((a5 & 8) == v1) {
-        return;
+    if ((a5 & 8) == (uint16_t)v1) {
+        return v1;
     }
-    if (v1 != 0) {
+    if ((uint16_t)v1 != 0) {
         sub_1423f45e0(&local_38);
         v2 = v_fmuladd32x4(v_fmin_x86_32x4(v_fmax_x86_32x4(local_38, u128(0xbf800000bf800000, 0xbf800000bf800000)), u128(0x3f8000003f800000, 0x3f8000003f800000)), u128(0xbf0000003f000000, 0xbf0000003f000000), u128(0x3f0000003f000000, 0x3f0000003f000000));
         v3 = v_shuffle32x4(v2, v2, 0, 3, 6, 7);
@@ -64,6 +64,6 @@ void sub_145383100(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint16_t 
         local_38 = u128(0x3fff00003fff, 0x0);
         v10 = (uint64_t)&local_38;
     }
-    sub_1455af550(v9, v10);
-    return;
+    sub_1455af550(v9, v10,   &v11);
+    return v11;
 }

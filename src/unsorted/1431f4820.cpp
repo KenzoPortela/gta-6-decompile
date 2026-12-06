@@ -16,15 +16,15 @@ int8_t class_1463d5f30::vf2(struct s_140004ce0_1 *a2)
     void *v2;
     uint8_t local_21;
 
-    v1 = (struct s_14004cf50_2 *)sub_144e6ea00(((struct s_14004dc20_0 *)(this->f0x8_64)), 0);
-    v2 = ((char *)((void *)this)) + 40;
+    v1 = (struct s_14004cf50_2 *)sub_144e6ea00(this->f0x8_64, 0);
+    v2 = (void *)this + 40;
     if (this->f0x3c_32 != 1) {
-        sub_14004cf50(((struct class_146400d50 *)(v2)), 0x1a6e429f, v1);
+        sub_14004cf50(v2, 0x1a6e429f, v1);
     }
     local_21 = 0;
-    sub_1404b8f10(((struct class_146400d50 *)(v2)), ((uint64_t)(&local_21)));
+    sub_1404b8f10(v2, &local_21);
     if (this->f0x54_32 != 1) {
-        sub_140c3e0b0(((struct class_146400d50 *)(((char *)((void *)this)) + 64)), 0xfe3a5d0a, v1);
+        sub_140c3e0b0((void *)this + 64, 0xfe3a5d0a, v1);
     }
     return ((struct class_1463d5f00 *)((struct class_1463d5f00 *)this))->vf2(a2);
 }

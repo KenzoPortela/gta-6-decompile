@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140dae390.h"
 
-void sub_1435f1e10(struct s_1435f1e10_0 *a1, void *a2)
+int32_t sub_1435f1e10(struct s_1435f1e10_0 *a1, void *a2)
 {
     uint32_t v1, v4, v8, v9, v10;
     uint64_t v2, v3, v5, v6;
@@ -12,7 +12,7 @@ void sub_1435f1e10(struct s_1435f1e10_0 *a1, void *a2)
 
     v1 = a1->f0xb1c_32;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = 0;
     do {
@@ -37,9 +37,9 @@ void sub_1435f1e10(struct s_1435f1e10_0 *a1, void *a2)
             *(uint32_u *)v3 = *(uint32_u *)((void *)a1 + ((uint64_t)v10 << 2) + 2848);
         }
         a1->f0xb1c_32 = v10;
-        return;
+        return v10;
     continue_1435f1ea1:
         v2 = v2 + 1;
     } while (v1 != v2);
-    return;
+    return v1;
 }

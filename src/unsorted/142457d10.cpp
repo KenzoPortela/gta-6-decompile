@@ -11,7 +11,7 @@ int8_t class_1461d87a0::vf7()
 
     v1 = this->f0x40_32;
     if (v1 >= 0) {
-        local_18 = *(uint128_t *)(((char *)((void *)this)) + 48);
+        local_18 = *(uint128_t *)((void *)this + 48);
         sub_142420090((uint32_t)v1, &local_18);
     }
     return 1;

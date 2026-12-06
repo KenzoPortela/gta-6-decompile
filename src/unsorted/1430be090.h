@@ -64,7 +64,7 @@ int8_t sub_1430be510(uint64_t a1, uint32_t a2);
 void sub_1430be520(struct s_1430be520_0 *a1);
 int8_t sub_1430be540(struct s_1430be540_0 *a1);
 int8_t sub_1430be5a0(struct s_141667d80_0 *a1);
-void sub_1430be5c0(struct s_1430be5c0_0 *a1);
+uint64_t sub_1430be5c0(struct s_1430be5c0_0 *a1);
 int8_t sub_1430be640(struct s_141667d80_0 *a1);
 
 #ifdef __cplusplus

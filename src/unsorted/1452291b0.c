@@ -63,11 +63,14 @@ uint64_t sub_1452291b0(struct s_1452291b0_0 *a1, struct s_1452291b0_1 *a2)
             return v4;
         }
         v15 = *(uint32_u *)(v14->f0x28_64 + ((uint64_t)(uint32_t)v4 << 2));
-        if (((v15 >> 17) & 0x3ff) == v13 >> 22 && (v16 = v14->f0x30_32, (v15 & v16) == v16)) {
-            v17 = (void *)v14->f0x0_64;
-            if (v17 != NULL) {
-                v4 = sub_1403810f0(v17 + (uint32_t)v4 * v14->f0x8_32);
-                a1->f0x4d_8 = v4;
+        if (((v15 >> 17) & 0x3ff) == v13 >> 22) {
+            v16 = v14->f0x30_32;
+            if ((v15 & v16) == v16) {
+                v17 = (void *)v14->f0x0_64;
+                if (v17 != NULL) {
+                    v4 = sub_1403810f0(v17 + (uint32_t)v4 * v14->f0x8_32);
+                    a1->f0x4d_8 = v4;
+                }
             }
         }
     } else {

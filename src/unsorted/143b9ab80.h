@@ -4,7 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_143b9ab80_1 s_140093430_1
-#define s_143b9ab80_32 s_143b9ab80_16
 
 struct s_143b9ab80_2 {
     union { uint32_t f0x0_32; float f0x0_f32; };

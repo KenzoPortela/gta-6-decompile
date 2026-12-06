@@ -10,7 +10,7 @@ extern "C" {
 #define s_141970b20_36 s_1400d5340_47
 #define s_141970d90_32 s_140001440_32
 #define s_141970d90_33 s_14038f2e0_39
-#define s_141970d90_34 s_14007cb10_32
+#define s_141970d90_34 s_14007cb10_16
 #define s_141970f70_0 s_140a2e3c0_0
 #define s_14522cfc0_0 s_1400016d0_33
 
@@ -34,7 +34,7 @@ struct s_1400016d0_33;
 extern uint32_t g_149e3f758;
 
 int32_t sub_141970d90(struct s_14522cfc0_0 *a1);
-uint64_t sub_141970e00(struct class_1466503a0 *a1);
+void sub_141970e00(struct class_1466503a0 *a1);
 __regs_t sub_141970ea0(struct class_1466503a0 *a1);
 float sub_141970f70(struct s_141970f70_0 *a1);
 

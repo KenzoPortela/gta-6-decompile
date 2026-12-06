@@ -10,7 +10,7 @@
 struct s_1421ae550_0 *sub_1421ae550(struct s_1421ae550_0 *a1, struct s_1421ae550_1 *a2)
 {
     uint64_t v1, v2, v3, v4, v5;
-    void *v6;
+    void *v6, *v7;
     uint8_t local_98[48];
     uint8_t local_68[48];
 
@@ -19,7 +19,7 @@ struct s_1421ae550_0 *sub_1421ae550(struct s_1421ae550_0 *a1, struct s_1421ae550
     v1 = a2->f0x8_64;
     if (v1 != 0) {
         if (v1 > 0x555555555555555) {
-            sub_14217bc60();
+            sub_14217bc60(86);
             __trap("bp");
         }
         v2 = (v1 << 4) + (v1 << 5);
@@ -34,8 +34,9 @@ struct s_1421ae550_0 *sub_1421ae550(struct s_1421ae550_0 *a1, struct s_1421ae550
         v5 = 1;
         do {
             v6 = (void *)(a2->f0x0_64 + v4);
+            v7 = v6 + 48;
             sub_142179cd0(v6, local_98);
-            sub_142179e10(v6 + 48, local_68, local_98);
+            sub_142179e10(v7, local_68, local_98);
             sub_1421ae640(a1, local_68);
             v5 = v5 + 1;
             v4 = v4 + 48;

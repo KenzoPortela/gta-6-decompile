@@ -37,7 +37,7 @@ void sub_1451c3e50(struct s_1451c3e50_0 *a1);
 void sub_1451c3ed0(struct s_1451c3ed0_0 *a1);
 void sub_1451c3f00(struct s_1451c3f10_0 *a1);
 void sub_1451c3f10(struct s_1451c3f10_0 *a1);
-uint128_t sub_1451c3fd0(void *a1, float a2, void *a3, void *a4);
+void sub_1451c3fd0(void *a1, float a2, void *a3, void *a4);
 uint64_t sub_1451c4020(struct s_1451c4020_0 *a1);
 
 #ifdef __cplusplus

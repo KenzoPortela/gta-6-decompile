@@ -77,7 +77,7 @@ void sub_1406b61d0(struct s_1406b61d0_0 *a1, void *a2, struct s_1406b61d0_2 *a3,
     v17 = v1 + 160;
     *(v256_t *)v17 = v15;
     if (v9 == 0) {
-        if ((uint8_t)sub_144e3daf0(v10, v13, 128) != 0) goto L_1406b6345;
+        if ((uint8_t)sub_144e3daf0(v10, v13, 128) != 0) goto L_b3;
     }
     v18 = *(v256_t *)v13;
     v19 = *(v256_t *)v14;
@@ -94,7 +94,7 @@ void sub_1406b61d0(struct s_1406b61d0_0 *a1, void *a2, struct s_1406b61d0_2 *a3,
         *(uint16_u *)((void *)a1 + (v22 << 1) + 0x6200) = 128;
         a1->f0x20_64 = a1->f0x20_64 | ((uint64_t)1 << ((uint8_t)v21 & 3));
     }
-L_1406b6345:
+L_b3:
     v23 = *(v256_u *)a3;
     *(v256_t *)(v1 + 224) = *(v256_u *)&a3->f0x20_32;
     v24 = v1 + 192;

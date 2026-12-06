@@ -57,38 +57,40 @@ void sub_140d61550(void)
             }
             if ((uint8_t)sub_1450903f0(v10) == 0) {
                 v12 = v8->f0x8c_32;
-                if (((uint8_t)v12 & 4) == 0 && *(uint8_t *)v8->f0x68_64 != 6) {
-                    v8->f0x8c_32 = v12 | 4;
-                    v13 = *(float_u *)(v8->f0x60_64 + 12);
-                    if (v13 > 0.0f) {
-                        v14 = (void *)v8 + 192;
-                        v15 = v_fmuladd32x4(v_shuffle32x4((uint128_t)as_u32(v13), (uint128_t)as_u32(v13), 0, 0, 0, 0), *(uint128_t *)((void *)v8 + 80), *(uint128_u *)v14);
-                        *(uint128_t *)v14 = v15;
-                        local_68 = v15;
-                        if ((uint8_t)sub_143350470(v8, &local_68, local_6c) != 0) {
-                            v16 = v8->f0x2a0_32;
-                            v17 = (uint64_t)v16 & 0x1ffff;
-                            if (v17 == 0x1ffff) {
-                                sub_141551fa0(v8, (void *)v8 + 160);
-                                v5 = *(uint32_u *)&g_14980fab4;
-                            } else {
-                                v18 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v16 >> 17) & 0x1f) << 3));
-                                if (v18 == NULL) {
+                if (((uint8_t)v12 & 4) == 0) {
+                    if (*(uint8_t *)v8->f0x68_64 != 6) {
+                        v8->f0x8c_32 = v12 | 4;
+                        v13 = *(float_u *)(v8->f0x60_64 + 12);
+                        if (v13 > 0.0f) {
+                            v14 = (void *)v8 + 192;
+                            v15 = v_fmuladd32x4(v_shuffle32x4((uint128_t)as_u32(v13), (uint128_t)as_u32(v13), 0, 0, 0, 0), *(uint128_t *)((void *)v8 + 80), *(uint128_u *)v14);
+                            *(uint128_t *)v14 = v15;
+                            local_68 = v15;
+                            if ((uint8_t)sub_143350470(v8, &local_68, local_6c) != 0) {
+                                v16 = v8->f0x2a0_32;
+                                v17 = (uint64_t)v16 & 0x1ffff;
+                                if (v17 == 0x1ffff) {
                                     sub_141551fa0(v8, (void *)v8 + 160);
                                     v5 = *(uint32_u *)&g_14980fab4;
                                 } else {
-                                    v19 = *(uint32_u *)(v18->f0x28_64 + (v17 << 2));
-                                    if (((v19 >> 17) & 0x3ff) != v16 >> 22) {
+                                    v18 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v16 >> 17) & 0x1f) << 3));
+                                    if (v18 == NULL) {
                                         sub_141551fa0(v8, (void *)v8 + 160);
                                         v5 = *(uint32_u *)&g_14980fab4;
                                     } else {
-                                        v20 = v18->f0x30_32;
-                                        if ((v19 & v20) != v20) {
+                                        v19 = *(uint32_u *)(v18->f0x28_64 + (v17 << 2));
+                                        if (((v19 >> 17) & 0x3ff) != v16 >> 22) {
                                             sub_141551fa0(v8, (void *)v8 + 160);
                                             v5 = *(uint32_u *)&g_14980fab4;
-                                        } else if (v18->f0x0_64 == 0) {
-                                            sub_141551fa0(v8, (void *)v8 + 160);
-                                            v5 = *(uint32_u *)&g_14980fab4;
+                                        } else {
+                                            v20 = v18->f0x30_32;
+                                            if ((v19 & v20) != v20) {
+                                                sub_141551fa0(v8, (void *)v8 + 160);
+                                                v5 = *(uint32_u *)&g_14980fab4;
+                                            } else if (v18->f0x0_64 == 0) {
+                                                sub_141551fa0(v8, (void *)v8 + 160);
+                                                v5 = *(uint32_u *)&g_14980fab4;
+                                            }
                                         }
                                     }
                                 }

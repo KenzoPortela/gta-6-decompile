@@ -16,16 +16,16 @@
 void sub_143aa8d20(struct s_143aa8d20_0 *a1, struct s_143aa8d20_1 *a2, struct s_143aa8d20_2 *a3)
 {
     struct s_143aa8d20_32 *v1;
-    void *v2, *v10, *v11, *v12, *v13, *v44;
+    void *v2, *v10, *v11, *v12, *v13, *v45;
     uint128_t v3, v5, v7, v8, v9, v14, v15, v16, v18, v19, v20, v21, v23, v24, v26, v28, v31, v33, v34,
         v35, v38;
     struct s_143aa8d20_33 *v4;
     uint8_t v6;
     float v17, v29, v30, v32, v36;
     struct s_143aa8d20_35 *v22;
-    uint32_t v25, v27, v39, v42, v45, v46;
+    uint32_t v25, v27, v39, v43, v46, v47;
     struct s_143aa8d20_37 *v37;
-    uint64_t v40, v41, v43, v47;
+    uint64_t v40, v41, v42, v44, v48;
     uint128_t local_148;
     uint128_t local_138;
     uint128_t local_128;
@@ -122,14 +122,14 @@ void sub_143aa8d20(struct s_143aa8d20_0 *a1, struct s_143aa8d20_1 *a2, struct s_
                     sub_1452444e0(local_e8, &local_108);
                     v25 = *(uint32_u *)&local_e8[16];
                     local_118 = *(uint128_t *)local_e8;
-                    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_118, v25, 1,   &v26);
+                    sub_144edcc50(&local_118, v25, 1,   &v26);
                     *(uint32_u *)&local_c8[16] = 0;
                     *(uint128_t *)local_c8 = 0;
                     local_128 = v24;
                     sub_1452444e0(local_c8, &local_128);
                     v27 = *(uint32_u *)&local_c8[16];
                     local_138 = *(uint128_t *)local_c8;
-                    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_138, v27, 1,   &v28);
+                    sub_144edcc50(&local_138, v27, 1,   &v28);
                     v29 = as_f32((uint32_t)v28) - as_f32((uint32_t)v26);
                     v30 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v29), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
                     v31 = fmodf(v30 + v29, 6.2831855f);
@@ -169,34 +169,35 @@ L_b28:
     a1->f0xac_32 = 0;
     v39 = v4->f0x35b54_32;
     if (v39 != 0) {
-        v40 = 0;
+        v40 = (uint64_t)v39 << 3;
+        v41 = 0;
         do {
-            v41 = (uint64_t)v4 + v40 + 0x35b58;
-            if (*(uint64_u *)v41 == -1) goto continue_b39;
-            v42 = a1->f0xac_32;
-            if (v42 != a1->f0xa8_32) {
-                v43 = v42;
-                v44 = (void *)a1->f0xb0_64;
+            v42 = (uint64_t)v4 + v41 + 0x35b58;
+            if (*(uint64_u *)v42 == -1) goto continue_b39;
+            v43 = a1->f0xac_32;
+            if (v43 != a1->f0xa8_32) {
+                v44 = v43;
+                v45 = (void *)a1->f0xb0_64;
             } else {
-                v45 = (v42 < 2 ? 1 : v42 >> 1) + v42;
-                v44 = (void *)sub_144d9c140(8, (uint64_t)v45 << 3);
-                v46 = a1->f0xac_32;
-                if (v46 != 0) {
-                    memcpy(v44, a1->f0xb0_64, (uint64_t)v46 << 3);
-                }
-                v47 = a1->f0xb0_64;
+                v46 = (v43 < 2 ? 1 : v43 >> 1) + v43;
+                v45 = (void *)sub_144d9c140(8, (uint64_t)v46 << 3);
+                v47 = a1->f0xac_32;
                 if (v47 != 0) {
-                    sub_144d9c130(v47);
+                    memcpy(v45, a1->f0xb0_64, (uint64_t)v47 << 3);
                 }
-                a1->f0xb0_64 = (uint64_t)v44;
-                a1->f0xa8_32 = v45;
-                v43 = a1->f0xac_32;
+                v48 = a1->f0xb0_64;
+                if (v48 != 0) {
+                    sub_144d9c130(v48);
+                }
+                a1->f0xb0_64 = (uint64_t)v45;
+                a1->f0xa8_32 = v46;
+                v44 = a1->f0xac_32;
             }
-            a1->f0xac_32 = v43 + 1;
-            *(uint64_u *)(v44 + ((uint64_t)(uint32_t)v43 << 3)) = *(uint64_u *)v41;
+            a1->f0xac_32 = v44 + 1;
+            *(uint64_u *)(v45 + ((uint64_t)(uint32_t)v44 << 3)) = *(uint64_u *)v42;
         continue_b39:
-            v40 = v40 + 8;
-        } while ((uint64_t)v39 << 3 != v40);
+            v41 = v41 + 8;
+        } while (v40 != v41);
     }
     if (a1->f0x4b_8 == 0) {
         if ((a1->f0x4c_32 & 0x10) == 0) {

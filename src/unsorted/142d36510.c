@@ -3,7 +3,7 @@
 #include "unsorted/142d36510.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140004ce0.h"
-#include "unsorted/14019bd30.h"
+#include "unsorted/140007980.h"
 #include "unsorted/1405583d0.h"
 #include "unsorted/14068e100.h"
 #include "unsorted/1406983f0.h"
@@ -65,7 +65,7 @@ int32_t class_146373ff0__vf38(uint64_t a1, struct s_142d36510_1 *a2, struct s_14
         sub_14055a8d0(a3->f0x0_64, a3->f0x8_32, local_30);
         v9 = (struct s_142d36510_32 *)sub_14055a9a0(local_30);
         if (v9 != NULL) {
-            if ((uint8_t)VCALL(v9, 0)(v9, 2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 0))(v9, 2)   != 0) {
                 if (sub_142dfbaa0(v9, a2) != 0) {
                     local_58 = *(uint128_t *)((void *)a2 + 112);
                     sub_144dc3790(&local_58, &local_48);

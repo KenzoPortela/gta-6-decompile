@@ -16,8 +16,8 @@ void sub_142352220(struct s_142352220_0 *a1)
     uint64_t v1;
     uint64_t local_18;
 
-    sub_142307a80(((struct class_1461a9480 *)(a1)));
-    sub_1422625b0(((struct s_141f69030_32 *)(((char *)((void *)a1)) + 2744)));
+    sub_142307a80(a1);
+    sub_1422625b0((void *)a1 + 2744);
     v1 = a1->f0xac0_64;
     sub_144fc9930(&local_18, 0);
     if (v1 != 0) {
@@ -25,7 +25,7 @@ void sub_142352220(struct s_142352220_0 *a1)
     }
     sub_144fd9d80(local_18);
     a1->f0xac0_64 = 0;
-    sub_1423b3340(((struct class_1461c5770 *)(((char *)((void *)a1)) + 128)));
+    sub_1423b3340((void *)a1 + 128);
     ((struct class_1461b2890 *)((struct class_1461b2890 *)a1))->dtor();
     return;
 }

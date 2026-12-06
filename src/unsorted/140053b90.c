@@ -23,14 +23,14 @@ void sub_140053b90(struct s_140053b90_0 *a1)
     uint32_t v2, v5, v6, v48;
     uint64_t v3, v8, v24, v50, v51, v54;
     struct s_140053b90_33 *v4;
-    void *v7, *v9, *v22, *v52;
+    void *v7, *v9, *v23, *v52;
     uint8_t v10;
     struct s_140053b90_34 *v11;
     struct s_140053b90_35 *v12;
     struct s_144e25940_0 *v13;
     struct s_140053b90_36 *v14;
     struct s_140053b90_37 *v15;
-    int32_t v16, v21, v23;
+    int32_t v16, v21, v22;
     uint128_t v17, v18, v19, v20, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38,
         v39, v40, v41, v42, v43, v44, v45, v46, v47;
     struct s_140053b90_38 *v49;
@@ -95,21 +95,21 @@ void sub_140053b90(struct s_140053b90_0 *a1)
         return;
     }
     if (((uint32_t)28 >> (*(uint32_u *)(v9 + 48) & 0x1f)) & 1) {
-        if ((uint32_t)sub_1400b6b80(*(uint64_u *)(v9 + 32)) == 0) {
+        if ((uint32_t)((int32_t (*)(FD_ANYARGS))sub_1400b6b80)(*(uint64_u *)(v9 + 32), 28)   == 0) {
             v17 = 0x3f800000;
             v18 = 0x3f80000000000000;
             v19 = u128(0x3f800000, 0x0);
             v20 = 0;
         } else {
             v21 = v15->f0x1d0_32;
+            v22 = v16 - v21;
             if (v16 >= v21) {
-                v22 = (void *)v15 + 416;
-                v23 = v16 - v21;
+                v23 = (void *)v15 + 416;
             } else {
-                v22 = (void *)(v15->f0x18_64 + 48);
-                v23 = v16;
+                v23 = (void *)(v15->f0x18_64 + 48);
+                v22 = v16;
             }
-            v24 = *(uint64_u *)v22 + ((int64_t)v23 << 6);
+            v24 = *(uint64_u *)v23 + ((int64_t)v22 << 6);
             v17 = *(uint128_t *)v24;
             v18 = *(uint128_t *)(v24 + 16);
             v19 = *(uint128_t *)(v24 + 32);

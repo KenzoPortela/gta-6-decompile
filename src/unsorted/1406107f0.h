@@ -21,24 +21,25 @@ struct s_1406107f0_1 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1406107f0_1) == 17, "");
-struct s_140610840_33 {
-    uint8_t _pad_0x0[10456];
-    uint64_t f0x28d8_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_140610840_33) == 10464, "");
-struct s_140610840_34 {
+struct s_140610840_16 {
     uint8_t _pad_0x0[932];
     uint32_t f0x3a4_32;
     uint8_t _pad_0x3a8[1420];
     uint32_t f0x934_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140610840_34) == 2360, "");
+_Static_assert(sizeof(struct s_140610840_16) == 2360, "");
+struct s_140610840_33 {
+    uint8_t _pad_0x0[10456];
+    uint64_t f0x28d8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140610840_33) == 10464, "");
 #define s_1406107f0_32 class_1463c1d50
 
 struct class_1463c1d50;
 struct class_1463c2af0;
 struct s_1406107f0_1;
 struct s_1406107f0_1;
+struct s_140610840_16;
 
 
 #ifdef __cplusplus

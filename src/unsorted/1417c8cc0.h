@@ -85,7 +85,7 @@ extern uint32_t g_14a9519f4;
 
 void sub_1417c8cc0(struct s_1417c8cc0_0 *a1, struct s_1417c8cc0_1 *a2);
 uint64_t sub_1417c9020(void *a1);
-float sub_1417c9030(struct s_1417c9030_0 *a1);
+void sub_1417c9030(struct s_1417c9030_0 *a1);
 struct s_1417c90a0_0 *sub_1417c90a0(struct s_1417c90a0_0 *a1, struct s_1417c90a0_1 *a2);
 
 #ifdef __cplusplus

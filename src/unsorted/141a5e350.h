@@ -62,8 +62,8 @@ struct s_141a5e510_0;
 struct s_141a5e510_1;
 
 struct s_141a5e480_0 *sub_141a5e480(struct s_141a5e480_0 *a1);
-uint128_t sub_141a5e4c0(struct s_141a5e4c0_0 *a1);
-int8_t sub_141a5e510(struct s_141a5e510_0 *a1, struct s_141a5e510_1 *a2);
+void sub_141a5e4c0(struct s_141a5e4c0_0 *a1);
+void sub_141a5e510(struct s_141a5e510_0 *a1, struct s_141a5e510_1 *a2);
 
 #ifdef __cplusplus
 }

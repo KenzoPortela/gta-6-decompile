@@ -11,12 +11,12 @@
 #include "unsorted/145a99bd0.h"
 #include "unsorted/145f00d80.h"
 
-void sub_144033bd0(struct s_144033bd0_0 *a1, uint32_t a2, void *a3)
+uint64_t sub_144033bd0(struct s_144033bd0_0 *a1, uint32_t a2, void *a3)
 {
     struct s_144033bd0_32 *v1;
     uint32_t v2, v3;
     struct s_144033bd0_33 *v4;
-    void *v5;
+    void *v5, *v7;
     struct s_144033bd0_34 *v6;
     uint32_t local_12c;
     uint8_t local_128[256];
@@ -32,12 +32,13 @@ void sub_144033bd0(struct s_144033bd0_0 *a1, uint32_t a2, void *a3)
             v5 = (void *)v1 + 20;
             sub_1414e7eb0(v5, 256, v4->f0x8_64, v4->f0x20_64, 0, local_128);
             v6 = (struct s_144033bd0_34 *)a1->f0xb8_64;
-            sub_145f00d80((void *)v1 + 8, sub_145a99d30(v6->f0x8_64, v6->f0x18_32, v5));
+            v7 = (void *)sub_145f00d80((void *)v1 + 8, sub_145a99d30(v6->f0x8_64, v6->f0x18_32, v5));
             if (v1->f0x8_64 == 0) {
                 __trap("bp");
             }
+            v1 = (struct s_144033bd0_32 *)v7;
         }
-        return;
+        return (uint64_t)v1;
     }
     __trap("bp");
 }

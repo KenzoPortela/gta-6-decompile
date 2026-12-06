@@ -52,15 +52,15 @@ int32_t sub_143422b80(struct s_143422b80_0 *a1, struct s_143422b80_1 *a2)
         if (v4 != NULL) {
             v5 = (struct s_14164c6e0_2 *)sub_144f200a0(a2->f0x38_32);
             if ((v3->f0x18_8 & 0x20) != 0) {
-                v6 = ((uint64_t)(sub_1418b15e0(v4->f0x7d0_32, ((void *)(v4->f0x7d8_64)), v5)));
+                v6 = sub_1418b15e0(v4->f0x7d0_32, v4->f0x7d8_64, v5);
             } else {
-                v6 = ((uint64_t)(sub_140882010(v4, v5)));
+                v6 = sub_140882010(v4, v5);
             }
             if (v6 != 0) {
-                v7 = sub_14164c6e0(v4->f0x10_32, ((void *)(v4->f0x18_64)), v5);
+                v7 = sub_14164c6e0(v4->f0x10_32, v4->f0x18_64, v5);
                 if (v7 != 0) {
-                    if (((int32_t)VCALL(v6, 3)(v6)   > 0 || *(uint8_t *)(v7 + 290) == 1) && (*(uint8_t *)(v7 + 532) & 0x40) != 0) {
-                        v8 = v_fsub32x4(*(uint128_t *)(v7 + 16), *(uint128_u *)(((char *)((void *)a1)) + 16));
+                    if ((((int32_t (*)(FD_ANYARGS))VCALL(v6, 3))(v6)   > 0 || *(uint8_t *)(v7 + 290) == 1) && (*(uint8_t *)(v7 + 532) & 0x40) != 0) {
+                        v8 = v_fsub32x4(*(uint128_t *)(v7 + 16), *(uint128_u *)((void *)a1 + 16));
                         v9 = v_shuffle32x4(v_fmul32x4(v8, v8), 0, 0, 1, 2, 7);
                         v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
                         if (100.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)))) {
@@ -108,14 +108,14 @@ struct class_14640ad70 *class_14640ad70::deleting_dtor(uint32_t a2)
 {
     struct s_1452e2b10_0 *v1;
 
-    this->vt = ((struct class_14640ad70_vtbl *)((void *)&g_14640ad70));
+    this->vt = (void *)&g_14640ad70;
     v1 = (struct s_1452e2b10_0 *)this->f0x48_64;
     if (v1 != NULL) {
         sub_1452e2b10(v1, this->f0x40_16);
     }
     this->f0x48_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 112);
     }
     return this;
 }

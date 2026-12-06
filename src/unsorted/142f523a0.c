@@ -22,7 +22,7 @@ int32_t sub_142f523a0(struct s_142f523a0_0 *a1)
     do {
         v5 = (struct s_142f523a0_32 *)sub_1454382e0(a1->f0x18_64, v4, v3);
         if (v5 == NULL) goto continue_b6;
-        if ((uint8_t)VCALL(v5, 3)(v5, v4, v3)   != 0 && v5->f0x84_32 != 7 && (v5->f0xa6_8 & 1) == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 3))(v5, v4, v3)   != 0 && v5->f0x84_32 != 7 && (v5->f0xa6_8 & 1) == 0) {
             v2 = 0;
             break;
         }

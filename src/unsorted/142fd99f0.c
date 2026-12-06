@@ -41,11 +41,11 @@ void sub_142fd99f0(struct s_142fd99f0_0 *a1, struct s_142fd99f0_1 *a2)
     } else if (!(v2->f0x20_f32 > 0.0f)) {
         v3 = u128(0x3f8000003f800000, 0x3f8000003f800000);
     } else {
-        ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(*(uint64_u *)(sub_1450bb780(a2->f0x9c_32) + 8),   &v4);
+        sub_144dd13d0(*(uint64_u *)(sub_1450bb780(a2->f0x9c_32) + 8),   &v4);
         if (!(v2->f0x20_f32 > as_f32((uint32_t)v4))) {
             v3 = u128(0x3f8000003f800000, 0x3f8000003f800000);
         } else {
-            ((struct s_144dd13d0_16 * (*)(FD_ANYARGS))sub_144dd13d0)(*(uint64_u *)(sub_1450bb780(a2->f0x9c_32) + 8),   &v5);
+            sub_144dd13d0(*(uint64_u *)(sub_1450bb780(a2->f0x9c_32) + 8),   &v5);
             v6 = (uint128_t)as_u32(as_f32((uint32_t)v5) / v2->f0x20_f32);
             v3 = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
         }

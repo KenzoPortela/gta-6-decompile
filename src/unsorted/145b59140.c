@@ -26,9 +26,10 @@
 #include "unsorted/1450cc300.h"
 #include "unsorted/145a65e20.h"
 
-void sub_145b59140(void)
+int8_t sub_145b59140(void)
 {
     struct s_145b59140_32 *v1;
+    uint8_t v2;
 
     v1 = (struct s_145b59140_32 *)sub_144f97130(64);
     *(ptr_u *)&g_1492d8270 = v1;
@@ -41,8 +42,8 @@ void sub_145b59140(void)
     v1->f0x30_8 = 0;
     v1->f0x28_64 = 0;
     v1->f0x34_64 = 0;
-    v1->f0x3c_32 = 0;
-    sub_145b59470();
+    v2 = atomic_xchg32((uint64_t)&v1->f0x3c_32, 0);
+    sub_145b59470(v2);
     sub_145b593f0();
     sub_145b592f0();
     sub_145b59370();
@@ -50,7 +51,7 @@ void sub_145b59140(void)
     sub_145b591e0();
     sub_145b591b0();
     sub_141d731f0();
-    sub_141d73230(); return;
+    return sub_141d73230();
 }
 
 void sub_145b591b0(void)
@@ -236,7 +237,7 @@ void sub_145b59570(void)
 
     v1 = *(ptr_u *)&g_14abbeef0;
     v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0xe801307e, 1);
-    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5));
+    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 126), 126);
     v3 = (struct s_145b59570_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;

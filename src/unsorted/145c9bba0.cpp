@@ -7,16 +7,16 @@
 #include "unsorted/1422cdb50.h"
 #include "unsorted/144f97130.h"
 
-void class_1461a4f10::vf8()
+struct class_1461a4f10 *class_1461a4f10::vf8()
 {
     struct class_1461a4f10 *v1;
 
     v1 = (struct class_1461a4f10 *)sub_144f97130(32);
     if (v1 != NULL) {
         ((struct class_14630fe20 *)((struct class_14630fe20 *)v1))->ctor(this->f0x10_64);
-        v1->vt = ((struct class_1461a4f10_vtbl *)((void *)&g_1461a4f10));
+        v1->vt = (void *)&g_1461a4f10;
         v1->f0x8_64 = (uint64_t)&g_1461a4f68;
         v1->f0x18_16 = this->f0x18_16;
     }
-    return;
+    return v1;
 }

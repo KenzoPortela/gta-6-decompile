@@ -8,8 +8,9 @@
 
 void sub_1456be880(struct s_1456be880_0 *a1)
 {
-    void *v1, *v3, *v4;
+    void *v1, *v4;
     uint64_t v2;
+    struct class_14663bde0 *v3;
     struct s_140d07710_0 *v5;
 
     v1 = (void *)a1->f0x0_64;
@@ -19,7 +20,7 @@ void sub_1456be880(struct s_1456be880_0 *a1)
             return;
         }
         v3 = *(ptr_u *)&g_14abcc310;
-        VCALL(v3, 12)(v3, v1); return;
+        v3->vt->vf12__purecall(v3, v1); return;
     }
     v4 = v1 + (v2 << 4) - 8;
     do {
@@ -35,5 +36,5 @@ void sub_1456be880(struct s_1456be880_0 *a1)
         return;
     }
     v3 = *(ptr_u *)&g_14abcc310;
-    VCALL(v3, 12)(v3, v1); return;
+    v3->vt->vf12__purecall(v3, v1); return;
 }

@@ -8,7 +8,7 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144f96a30.h"
 
-void class_146488b80::vf4(struct s_14002dec0_36 *a2, uint64_t a3)
+void class_146488b80::vf4(struct s_14002dec0_36 *a2)
 {
     struct s_1417c7ba0_32 *v1;
     struct s_1417c7ba0_34 *v2;
@@ -17,7 +17,7 @@ void class_146488b80::vf4(struct s_14002dec0_36 *a2, uint64_t a3)
     void *v5;
     uint128_t v6;
 
-    v1 = (struct s_1417c7ba0_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0);
+    v1 = (struct s_1417c7ba0_32 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
         v2 = NULL;
     } else {
@@ -28,20 +28,20 @@ void class_146488b80::vf4(struct s_14002dec0_36 *a2, uint64_t a3)
             v2 = (struct s_1417c7ba0_34 *)v3->f0x6e70_64;
         }
     }
-    v4 = ((uint64_t)(sub_144f96a30(a2->f0x80_64)));
+    v4 = sub_144f96a30(a2->f0x80_64);
     if (v2 != NULL && v4 != 0) {
         v5 = (void *)(v4 + 16);
         v6 = *(uint128_u *)v5;
-        sub_1417c7c40(((void *)(v2->f0x48_64)), ((uint64_t)(a2)), ((uint64_t)(((char *)((void *)this)) + 8)), a3);
+        sub_1417c7c40(v2->f0x48_64);
         *(uint128_u *)v5 = v6;
     }
     return;
 }
 
-void sub_1417c7c40(void *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+void sub_1417c7c40(void *a1)
 {
     if (a1 == NULL) {
         return;
     }
-    VCALL(a1, 46)(a1, a2, a3, a4); return;
+    VCALL(a1, 46)(a1); return;
 }

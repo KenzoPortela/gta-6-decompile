@@ -21,7 +21,7 @@ void sub_144be0dc0(struct s_144be0dc0_0 *a1, uint32_t a2)
         if (a2 != 0) {
             v2 = a2;
         } else {
-            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v3);
+            sub_144fc2180(0, &g_14678d1bb,   &v3);
             v2 = v3;
         }
         v1->f0x2e8_32 = v2;

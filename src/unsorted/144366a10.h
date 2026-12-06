@@ -10,7 +10,7 @@ extern "C" {
 struct class_1465e2ce0_vtbl { FD_SLOTS_class_1465e2ce0 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465e2ce0_vtbl) == 176, "");
 #define FD_FIELDS_class_1465e2ce0 FD_FIELDS_class_1465e2b80 \
-    uint8_t _pad_0x92[46];
+    uint8_t _pad_0x94[44];
 struct class_1465e2ce0 { union { struct class_1465e2ce0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465e2ce0 
 #ifdef __cplusplus
 struct class_1465e2ce0 * ctor(struct s_14001b020_1 *a2); struct class_1465e2ce0 * deleting_dtor(uint32_t a2); void dtor();

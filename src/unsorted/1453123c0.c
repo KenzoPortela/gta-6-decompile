@@ -73,50 +73,50 @@ int32_t sub_145312430(struct s_145312430_0 *a1)
     if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 1, local_b0) != 0) {
         v2 = 1;
     } else {
+        v3 = 2;
         if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 2, local_b0) != 0) {
-            v3 = 2;
             a1->f0x11_8 = v3;
             return v1;
         }
+        v3 = 3;
         if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 3, local_b0) != 0) {
-            v3 = 3;
             a1->f0x11_8 = v3;
             return v1;
         }
+        v3 = 4;
         if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 4, local_b0) != 0) {
-            v3 = 4;
             a1->f0x11_8 = v3;
             return v1;
         }
+        v3 = 5;
         if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 5, local_b0) != 0) {
-            v3 = 5;
             a1->f0x11_8 = v3;
             return v1;
         }
+        v3 = 6;
         if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 6, local_b0) != 0) {
-            v3 = 6;
             a1->f0x11_8 = v3;
             return v1;
         }
+        v3 = 7;
         if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 7, local_b0) != 0) {
-            v3 = 7;
             a1->f0x11_8 = v3;
             return v1;
         }
+        v3 = 8;
         if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 8, local_b0) != 0) {
-            v3 = 8;
-            a1->f0x11_8 = v3;
-            return v1;
-        }
-        if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 9, local_b0) == 0) {
-            if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 10, local_b0) == 0) {
-                return 0;
-            }
-            v3 = 10;
             a1->f0x11_8 = v3;
             return v1;
         }
         v2 = 9;
+        if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 9, local_b0) == 0) {
+            v3 = 10;
+            if ((uint8_t)sub_1453125d0(a1, (__clobbered_rdx & 0xffffffffffffff00) | 10, local_b0) == 0) {
+                return 0;
+            }
+            a1->f0x11_8 = v3;
+            return v1;
+        }
     }
     a1->f0x11_8 = v2;
     v4 = *(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156);
@@ -172,7 +172,7 @@ int8_t sub_1453125d0(struct s_1453125d0_0 *a1, uint32_t a2, struct s_1405c65c0_1
             v2 = (struct s_1453125d0_32 *)sub_1405c66d0(a1, a3);
             break;
         case 1:
-            v2 = (struct s_1453125d0_32 *)sub_1405c6480(v1);
+            v2 = (struct s_1453125d0_32 *)sub_1405c6480(v1, 12);
             break;
         case 2: case 4:
             return 0;
@@ -183,13 +183,13 @@ int8_t sub_1453125d0(struct s_1453125d0_0 *a1, uint32_t a2, struct s_1405c65c0_1
             v2 = (struct s_1453125d0_32 *)sub_1405c65c0(v1, a3);
             break;
         case 6:
-            sub_1405c6500(a1);
+            sub_1405c6500(a1, 12);
             return 0;
         case 7:
             v2 = (struct s_1453125d0_32 *)sub_1405c6bf0(v1, a3);
             break;
         case 8:
-            v2 = (struct s_1453125d0_32 *)sub_1405c6870(v1);
+            v2 = (struct s_1453125d0_32 *)sub_1405c6870(v1, 12);
             break;
         default:
             __unreachable();
@@ -276,7 +276,7 @@ L_b7:
         if (v15 != 0) {
             v16 = sub_1450e52e0(v15 + 16, 143);
             if ((uint32_t)v16 != 0) {
-                if ((uint32_t)sub_144dc06c0((uint32_t)v16) < 5000) {
+                if ((uint32_t)sub_144dc06c0((uint32_t)v16, 143)   < 5000) {
                     return 0;
                 }
             }

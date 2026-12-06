@@ -36,7 +36,7 @@ void sub_1446be9a0(struct class_14666aed0 *a1);
 void sub_1446beae0(struct class_14666aed0 *a1);
 void sub_1446becd0(struct class_14666a240 *a1);
 void sub_1446bed00(struct class_14666aed0 *a1);
-void sub_1446bed50(void *a1);
+int32_t sub_1446bed50(void *a1);
 void sub_1446bed60(struct class_14666aed0 *a1);
 void sub_1446bee70(struct s_1446bee70_0 *a1, void *a2);
 int32_t sub_1446beed0(struct class_14666aed0 *a1, struct s_14167d380_0 *a2, struct s_1446beed0_2 *a3);

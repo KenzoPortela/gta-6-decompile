@@ -44,7 +44,7 @@ int32_t class_1464b31e0__vf50(uint64_t a1, void *a2)
     v3 = (struct s_1436b3290_33 *)sub_144f3e9a0(v1, 0, 0xffffffff);
     if (v3 == NULL) {
         v2 = 330;
-    } else if ((uint8_t)sub_1409cca30(((struct class_1463c0040 *)(v3->f0x1e0_64)), ((void *)(v3->f0x3f0_64))) == 0) {
+    } else if ((uint8_t)sub_1409cca30(v3->f0x1e0_64, v3->f0x3f0_64) == 0) {
         v2 = 449;
     } else if ((uint32_t)sub_1409cc9a0(v3) != 1) {
         v2 = 917;
@@ -53,7 +53,7 @@ int32_t class_1464b31e0__vf50(uint64_t a1, void *a2)
     } else {
         sub_144ec8b40();
         v4 = (struct s_1436b3290_34 *)sub_144ec8b50();
-        v2 = (uint8_t)sub_14006e5d0(((struct s_1400262f0_0 *)(v4->f0x20_64)), v4->f0x28_16, 0xc2da7498) != 0 ? (uint32_t)850 : 1;
+        v2 = (uint8_t)sub_14006e5d0(v4->f0x20_64, v4->f0x28_16, 0xc2da7498) != 0 ? (uint32_t)850 : 1;
     }
     return v2;
 }
@@ -109,7 +109,7 @@ int32_t sub_1436b3390(uint32_t a1)
 struct class_1464b2cc0 *class_1464b2cc0::ctor(struct s_1400beae0_2 *a2, struct s_1404e9720_34 *a3)
 {
     ((struct class_146488ca0 *)((struct class_146488ca0 *)this))->ctor(0xcaff4c59, a2, a3);
-    this->vt = ((struct class_1464b2cc0_vtbl *)((void *)&g_1464b2cc0));
+    this->vt = (void *)&g_1464b2cc0;
     this->f0x980_64 = 0;
     this->f0x988_32 = 0x1ffff;
     this->f0x98c_8 = 0;
@@ -135,7 +135,7 @@ int32_t class_1464b2cc0::vf50(void *a2)
     if (v3 == NULL) {
         v2 = 330;
     } else {
-        if ((uint8_t)sub_1409cca30(((struct class_1463c0040 *)(v3->f0x1e0_64)), ((void *)(v3->f0x3f0_64))) == 0) {
+        if ((uint8_t)sub_1409cca30(v3->f0x1e0_64, v3->f0x3f0_64) == 0) {
             v4 = v1;
         } else {
             if ((uint8_t)sub_140b79480(0) == 0) {
@@ -151,7 +151,7 @@ int32_t class_1464b2cc0::vf50(void *a2)
         }
         sub_144ec8b40();
         v6 = (struct s_1436b34b0_34 *)sub_144ec8b50();
-        if ((uint8_t)sub_14006e5d0(((struct s_1400262f0_0 *)(v6->f0x20_64)), v6->f0x28_16, 0xc2da7498) != 0) {
+        if ((uint8_t)sub_14006e5d0(v6->f0x20_64, v6->f0x28_16, 0xc2da7498) != 0) {
             if ((uint8_t)sub_1436b3af0(this->f0x24_32) == 0) {
                 return 850;
             }

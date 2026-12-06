@@ -7,7 +7,7 @@
 #include "unsorted/140f4a1b0.h"
 #include "unsorted/142f482d0.h"
 
-int32_t sub_1454d8160(uint32_t a1)
+void sub_1454d8160(uint32_t a1)
 {
     struct s_1454d8160_32 *v1;
     int32_t v2;
@@ -34,7 +34,7 @@ int32_t sub_1454d8160(uint32_t a1)
             if (*(uint32_u *)(v9 + 0x2b58) != a1) goto continue_b3;
             v3 = v3 + 1;
             v4 = v4 + 1;
-            if ((uint32_t)VCALL(v9, 63)(v9, v8)   == 0) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v9, 63))(v9, v8)   == 0) {
                 sub_140f51420(v9);
             }
         continue_b3:
@@ -45,5 +45,5 @@ int32_t sub_1454d8160(uint32_t a1)
     v11 = a1;
     *(uint8_t *)(g_14a1e886c + v11) = v3;
     *(uint8_t *)(g_14a1e8871 + v11) = v4;
-    return a1;
+    return;
 }

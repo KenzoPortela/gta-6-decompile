@@ -5,7 +5,7 @@
 #include "unsorted/141dcfdd0.h"
 #include "unsorted/141dcfe50.h"
 
-int32_t sub_145bd4570(struct s_145bd4570_0 *a1)
+void sub_145bd4570(struct s_145bd4570_0 *a1)
 {
     uint64_t v1;
     uint32_t v2;
@@ -22,5 +22,5 @@ int32_t sub_145bd4570(struct s_145bd4570_0 *a1)
         v2 = 1;
     }
     a1->f0x7c_32 = v2;
-    return v2;
+    return;
 }

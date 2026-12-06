@@ -12,7 +12,7 @@ void sub_144e7e560(struct s_144e7e560_0 *a1)
 {
     void *v1, *v3;
     uint32_t v2;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     if ((uint8_t)sub_144e7e5e0(a1->f0x88_8) == 0) {
         return;
@@ -22,11 +22,12 @@ void sub_144e7e560(struct s_144e7e560_0 *a1)
     v2 = a1->f0x24_32;
     if (v2 != 0) {
         v3 = (void *)a1->f0x28_64;
-        v4 = 0;
+        v4 = (uint64_t)v2 << 3;
+        v5 = 0;
         do {
-            sub_144e7e5f0(*(uint64_u *)(v3 + v4), 0, 0);
-            v4 = v4 + 8;
-        } while ((uint64_t)v2 << 3 != v4);
+            sub_144e7e5f0(*(uint64_u *)(v3 + v5), 0, 0);
+            v5 = v5 + 8;
+        } while (v4 != v5);
     }
     sub_144e7b8c0(a1, 1, 0);
     sub_144d9dab0(v1); return;

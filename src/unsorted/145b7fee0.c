@@ -106,14 +106,14 @@ void sub_145b800d0(struct s_145b800d0_0 *a1)
     return;
 }
 
-void *sub_145b800f0(struct s_145b800f0_0 *a1, void *a2, void *a3)
+void sub_145b800f0(struct s_145b800f0_0 *a1, void *a2, void *a3)
 {
     void *v1, *v3, *v4, *v6;
-    uint64_t v2, v7, v8, v9;
+    uint64_t v2, v7, v8, v9, v10;
     struct s_145ecd2a0_0 *v5;
 
     if (a2 == a3) {
-        return a2;
+        return;
     }
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
@@ -134,13 +134,14 @@ void *sub_145b800f0(struct s_145b800f0_0 *a1, void *a2, void *a3)
     v7 = ((int64_t)((uint64_t)a3 - (uint64_t)a2) >> 3) * -6148914691236517205;
     v8 = v7 & 0xffffffff;
     if (v8 != 0) {
-        v9 = -((v8 << 3) + (v8 << 4));
+        v9 = (uint64_t)v1 + v2 * 24 + 8;
+        v10 = -((v8 << 3) + (v8 << 4));
         do {
-            sub_145b801c0(v1 + v2 * 24 + 8 + v9);
-            v9 = v9 + 24;
-        } while (v9 != 0);
+            sub_145b801c0(v9 + v10);
+            v10 = v10 + 24;
+        } while (v10 != 0);
         v2 = a1->f0x4_32;
     }
     a1->f0x4_32 = (uint32_t)v2 - (uint32_t)v7;
-    return a2;
+    return;
 }

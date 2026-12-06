@@ -14,8 +14,6 @@
 #include "unsorted/142205bd0.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
-uint64_t std__basic_streambuf_char_struct_std_char_traits_char__dtor(FD_ANYARGS);
-uint64_t std__ios_base__dtor(FD_ANYARGS);
 
 int32_t sub_1458523b0(uint64_t a1, uint64_t a2, void *a3)
 {

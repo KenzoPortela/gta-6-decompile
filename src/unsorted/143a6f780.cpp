@@ -5,5 +5,5 @@
 
 void *class_146526c30::sub_143a6f780(int32_t a2)
 {
-    return ((char *)((void *)this)) + (int64_t)a2 * 107488 + 32;
+    return (void *)this + (int64_t)a2 * 107488 + 32;
 }

@@ -6,18 +6,18 @@
 #include "unsorted/142a23ca0.h"
 #include "unsorted/1453896f0.h"
 
-void class_14631ca70::vf1()
+struct class_14674ac30 *class_14631ca70::vf1()
 {
     uint32_t v1;
     uint128_t v2, v3, v6, v7;
-    void *v4;
+    struct class_14663bde0 *v4;
     struct class_14674ac30 *v5;
 
     v1 = this->f0x10_32;
     v2 = this->f0x8_32;
     v3 = this->f0xc_32;
     v4 = *(ptr_u *)&g_14abcc310;
-    v5 = (struct class_14674ac30 *)VCALL(v4, 10)(v4, 80, 0);
+    v5 = (struct class_14674ac30 *)v4->vt->vf10__purecall(v4, 80, 0);
     if (v5 != NULL) {
         v6 = sub_145389d90(v2);
         v7 = sub_145389d90(v3);
@@ -31,8 +31,8 @@ void class_14631ca70::vf1()
         v5->f0x28_64 = 0;
         v5->f0x30_64 = 0xff0000003f800000;
         v5->f0x38_32 = 0;
-        *(uint128_u *)(((char *)((void *)v5)) + 64) = 0;
-        v5->vt = ((struct class_14674ac30_vtbl *)((void *)&g_14674ac30));
+        *(uint128_u *)((void *)v5 + 64) = 0;
+        v5->vt = (void *)&g_14674ac30;
     }
-    return;
+    return v5;
 }

@@ -5,10 +5,13 @@
 #include "unsorted/144e8b4f0.h"
 #include "unsorted/145b280a0.h"
 
-void class_14659d650__vf7(uint64_t a1, void *a2)
+uint64_t class_14659d650__vf7(uint64_t a1, void *a2)
 {
-    if (sub_144e8f430(a2 + 16, *(uint32_u *)&g_14999ecc4) == 0) {
-        sub_145b280a0(a2); return;
+    uint64_t v1;
+
+    v1 = sub_144e8f430(a2 + 16, *(uint32_u *)&g_14999ecc4);
+    if (v1 == 0) {
+        return sub_145b280a0(a2);
     }
-    return;
+    return v1;
 }

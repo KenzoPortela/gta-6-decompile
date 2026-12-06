@@ -38,7 +38,7 @@ struct class_1462e68f0;
 struct class_1462e6510;
 struct s_144f23fb0_0;
 
-void sub_144f23ee0(struct s_144f23ee0_0 *a1);
+int32_t sub_144f23ee0(struct s_144f23ee0_0 *a1);
 void sub_144f23fa0(uint32_t a1);
 int32_t sub_144f23fb0(struct s_144f23fb0_0 *a1);
 void sub_144f23ff0(void *a1);

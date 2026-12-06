@@ -6,9 +6,9 @@ void sub_145649d43(void *a1, void *a2, uint64_t a3, void *a4, uint32_t a5)
 {
     uint32_t v1;
     uint64_t v2, v3, v4;
-    void *v5, *v16, *v24, *v27, *v28, *v31;
+    void *v5, *v16, *v24, *v27, *v28, *v29, *v32;
     uint128_t v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v17, v18, v19, v20, v21, v22, v23, v25, v26,
-        v29, v30;
+        v30, v31;
 
     v1 = a5;
     v2 = a3 >> 4;
@@ -77,23 +77,24 @@ void sub_145649d43(void *a1, void *a2, uint64_t a3, void *a4, uint32_t a5)
         return;
     }
     do {
-        v28 = a4 + 160;
-        v29 = aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(*(uint128_u *)a1 ^ *(uint128_t *)a4, *(uint128_t *)(a4 + 16)), *(uint128_t *)(a4 + 32)), *(uint128_t *)(a4 + 48)), *(uint128_t *)(a4 + 64)), *(uint128_t *)(a4 + 80)), *(uint128_t *)(a4 + 96)), *(uint128_t *)(a4 + 112)), *(uint128_t *)(a4 + 128)), *(uint128_t *)(a4 + 144));
+        v28 = a1 + 16;
+        v29 = a4 + 160;
+        v30 = aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(aesenc(*(uint128_u *)a1 ^ *(uint128_t *)a4, *(uint128_t *)(a4 + 16)), *(uint128_t *)(a4 + 32)), *(uint128_t *)(a4 + 48)), *(uint128_t *)(a4 + 64)), *(uint128_t *)(a4 + 80)), *(uint128_t *)(a4 + 96)), *(uint128_t *)(a4 + 112)), *(uint128_t *)(a4 + 128)), *(uint128_t *)(a4 + 144));
         if (v1 < 12) {
-            v30 = *(uint128_u *)v28;
+            v31 = *(uint128_u *)v29;
             goto continue_b13;
         }
-        v31 = a4 + 192;
-        v29 = aesenc(aesenc(v29, *(uint128_t *)v28), *(uint128_t *)(a4 + 176));
+        v32 = a4 + 192;
+        v30 = aesenc(aesenc(v30, *(uint128_t *)v29), *(uint128_t *)(a4 + 176));
         if (v1 < 14) {
-            v30 = *(uint128_u *)v31;
+            v31 = *(uint128_u *)v32;
         } else {
-            v29 = aesenc(aesenc(v29, *(uint128_t *)v31), *(uint128_t *)(a4 + 208));
-            v30 = *(uint128_u *)(a4 + 224);
+            v30 = aesenc(aesenc(v30, *(uint128_t *)v32), *(uint128_t *)(a4 + 208));
+            v31 = *(uint128_u *)(a4 + 224);
         }
     continue_b13:
-        *(uint128_u *)a2 = aesenclast(v29, v30);
-        a1 = a1 + 16;
+        *(uint128_u *)a2 = aesenclast(v30, v31);
+        a1 = v28;
         a2 = a2 + 16;
         v3 = v3 - 1;
     } while (v3 != 0);

@@ -21,8 +21,11 @@ void sub_14036a300(struct s_144ede720_0 *a1, struct s_14036a300_1 *a2, uint32_t 
     return;
 }
 
-void sub_14036a340(struct s_14036a340_0 *a1, uint32_t a2)
+int32_t sub_14036a340(struct s_14036a340_0 *a1, uint32_t a2)
 {
-    a1->f0xc9_8 = (uint8_t)sub_145122740(a2);
-    return;
+    uint64_t v1;
+
+    v1 = sub_145122740(a2);
+    a1->f0xc9_8 = v1;
+    return v1;
 }

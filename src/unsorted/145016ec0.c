@@ -51,12 +51,15 @@ void sub_145016ec0(struct s_145016ec0_0 *a1, void *a2)
             return;
         }
         v8 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v6 << 2));
-        if (((v8 >> 17) & 0x3ff) == v5 >> 22 && (v9 = v7->f0x30_32, (v8 & v9) == v9)) {
-            v10 = (void *)v7->f0x0_64;
-            if (v10 != NULL) {
-                local_18 = *(uint128_t *)(v10 + v6 * v7->f0x8_32 + 112);
-                sub_144dc3790(&local_18, a2);
-                return;
+        if (((v8 >> 17) & 0x3ff) == v5 >> 22) {
+            v9 = v7->f0x30_32;
+            if ((v8 & v9) == v9) {
+                v10 = (void *)v7->f0x0_64;
+                if (v10 != NULL) {
+                    local_18 = *(uint128_t *)(v10 + v6 * v7->f0x8_32 + 112);
+                    sub_144dc3790(&local_18, a2);
+                    return;
+                }
             }
         }
     }

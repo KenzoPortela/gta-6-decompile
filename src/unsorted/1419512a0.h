@@ -26,9 +26,9 @@ struct s_141951320_0;
 extern uint64_t g_1492de678;
 extern uint16_t g_1492de680;
 
-void sub_141951320(struct s_141951320_0 *a1);
+int64_t sub_141951320(struct s_141951320_0 *a1);
 float sub_1419514f0(float a1, float a2, void *a3, void *a4);
-void sub_141951580(uint32_t a1);
+uint64_t sub_141951580(uint32_t a1);
 
 #ifdef __cplusplus
 }

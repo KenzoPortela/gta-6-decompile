@@ -40,10 +40,10 @@ void sub_143087100(struct class_1463c0050 *a1, uint32_t a2)
     v4 = (void *)a1->f0x138_64;
     v5 = *(ptr_u *)&g_14ab83d70;
     v6 = *(ptr_u *)&g_14abbe2e8;
-    v7 = v4;
+    v7 = v4 + ((uint64_t)v3 << 2);
     v8 = (uint32_t)((uint8_t)v1 ^ 1) << 1;
     do {
-        v9 = *(uint32_u *)v7;
+        v9 = *(uint32_u *)v4;
         if (v9 == 0x1ffff) goto continue_b4;
         v10 = v9 & 0x1ffff;
         v11 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v10 << 2));
@@ -56,7 +56,8 @@ void sub_143087100(struct class_1463c0050 *a1, uint32_t a2)
         if (v14 == 0x1ffff) goto continue_b4;
         v15 = v14 & 0x1ffff;
         v16 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v15 << 2));
-        if ((~v16 & v6->f0x30_32) != 0 || (v16 & 0x7fe0000) != (v14 & 0xfffe0000)) goto continue_b4;
+        if ((~v16 & v6->f0x30_32) != 0) goto continue_b4;
+        if ((v16 & 0x7fe0000) != (v14 & 0xfffe0000)) goto continue_b4;
         v17 = (void *)v6->f0x0_64;
         if (v17 == NULL) goto continue_b4;
         v18 = v17 + v15 * v6->f0x8_32;
@@ -99,8 +100,8 @@ void sub_143087100(struct class_1463c0050 *a1, uint32_t a2)
             v8 = v21;
         }
     continue_b4:
-        v7 = v7 + 4;
-    } while ((uint64_t)v7 != (uint64_t)v4 + ((uint64_t)v3 << 2));
+        v4 = v4 + 4;
+    } while (v4 != v7);
     a1->f0x518_64 = ((uint32_t)(uint8_t)v1 << 14) | (v2 & 0xffffffffffffbfff);
     return;
 }
@@ -133,8 +134,9 @@ int32_t sub_143087310(uint32_t a1)
         if ((v3 & 0x48) == 0) {
             v4 = (rsi & 0xffffffffffffff00) | v3;
         } else {
+            v1 = (rsi & 0xffffffffffffff00) | 1;
             if ((uint8_t)sub_145073ad0(0, 1, 0) != 0) {
-                return (rsi & 0xffffffffffffff00) | 1;
+                return v1;
             }
             v4 = (rsi & 0xffffffffffffff00) | *(uint8_t *)v2;
         }

@@ -5,5 +5,5 @@
 
 void *class_146656b30::sub_1457d99f0()
 {
-    return ((char *)((void *)this)) + 632;
+    return (void *)this + 632;
 }

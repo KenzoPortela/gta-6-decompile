@@ -21,13 +21,13 @@ int32_t class_1461ecef0::vf5(void *a2, uint64_t a3)
         v3 = this->f0x40_64;
         if (v3 == v4) {
             v5 = (void *)this->f0x8_64;
-            v6 = ((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)((int32_t)VCALL(v5, 9)(v5, a2, 0, this->f0x18_32, 0, a3, v2, v4)   > -1);
+            v6 = ((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)(((int32_t (*)(FD_ANYARGS))VCALL(v5, 9))(v5, a2, 0, this->f0x18_32, 0, a3, v2, v4)   > -1);
             return v6;
         }
     }
     v7 = (void *)sub_144f97130(this->f0x38_64);
     v8 = (void *)this->f0x8_64;
-    v9 = (uint32_t)VCALL(v8, 9)(v8, v7, 0, this->f0x18_32, 0, a3, v1, (uint32_t)v3);
+    v9 = ((uint32_t (*)(FD_ANYARGS))VCALL(v8, 9))(v8, v7, 0, this->f0x18_32, 0, a3, v1, (uint32_t)v3);
     v6 = ((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)(v9 > -1);
     if (v9 >= 0) {
         v10 = this->f0x2c_32;

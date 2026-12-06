@@ -5,7 +5,7 @@
 #include "unsorted/140622d30.h"
 #include "unsorted/1406741c0.h"
 
-void sub_140674180(uint64_t a1, struct s_140674180_1 *a2, struct s_1406741e0_0 *a3, float a4)
+int32_t sub_140674180(uint64_t a1, struct s_140674180_1 *a2, struct s_1406741e0_0 *a3, float a4)
 {
     float v1;
     uint32_t v2;
@@ -16,6 +16,5 @@ void sub_140674180(uint64_t a1, struct s_140674180_1 *a2, struct s_1406741e0_0 *
     *(uint64_u *)local_18 = a2->f0x0_64;
     *(float_u *)&local_18[8] = v1;
     *(uint32_u *)&local_18[12] = v2;
-    sub_1406741e0(a3, local_18);
-    return;
+    return sub_1406741e0(a3, local_18);
 }

@@ -1,13 +1,12 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14355d380.h"
-#include "unsorted/140019db0.h"
 #include "unsorted/140038430.h"
 #include "unsorted/14004b990.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/1408738e0.h"
 
-uint64_t sub_14355d380(struct s_14355d380_0 *a1)
+void sub_14355d380(struct s_14355d380_0 *a1)
 {
     uint64_t v1;
     float v2, v3, v4, v9;
@@ -35,5 +34,5 @@ uint64_t sub_14355d380(struct s_14355d380_0 *a1)
     *(v256_u *)((void *)a1 + 80) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 48) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 96) = v256(0, 0, 0, 0);
-    return v1 + (uint64_t)g_14a94bbb0;
+    return;
 }

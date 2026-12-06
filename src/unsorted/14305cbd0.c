@@ -28,18 +28,20 @@ void sub_14305cbd0(struct class_1463bf710 *a1, void *a2)
         do {
             v4 = *(uint32_u *)((void *)a1 + (v3 << 2) + 348);
             v5 = (uint64_t)v4 & 0x1ffff;
-            if (v5 == 0x1ffff) goto continue_14305ccf3;
+            if (v5 == 0x1ffff) goto continue_b15;
             v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
-            if (v6 == NULL) goto continue_14305ccf3;
+            if (v6 == NULL) goto continue_b15;
             v7 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));
-            if (((v7 >> 17) & 0x3ff) != v4 >> 22 || (v8 = v6->f0x30_32, (v7 & v8) != v8)) goto continue_14305ccf3;
+            if (((v7 >> 17) & 0x3ff) != v4 >> 22) goto continue_b15;
+            v8 = v6->f0x30_32;
+            if ((v7 & v8) != v8) goto continue_b15;
             v9 = (void *)v6->f0x0_64;
-            if (v9 == NULL) goto continue_14305ccf3;
+            if (v9 == NULL) goto continue_b15;
             if (sub_144de6230(*(uint32_u *)(v9 + (uint32_t)v5 * v6->f0x8_32 + 156)) != (uint64_t)a2) {
                 a1->f0xc4_8 = a1->f0xc4_8 | 1;
                 sub_144ecf9b0(); return;
             }
-        continue_14305ccf3:
+        continue_b15:
             v3 = v3 + 1;
         } while (v3 < v1);
         v2 = 0;

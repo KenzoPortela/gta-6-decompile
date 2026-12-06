@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14557b0c0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14011f640.h"
 #include "unsorted/144e332b0.h"
 
@@ -10,8 +10,8 @@ void *sub_14557b0c0(uint64_t a1, struct s_14557b0c0_1 *a2, struct s_14557b0c0_2 
     void *v1, *v3, *v7, *v10, *v12;
     uint16_t v2, v8;
     uint64_t v4, v6, v9, v13, v14, v15;
-    uint32_t v5, v11, v16, v17, v18;
-    int32_t v19;
+    uint32_t v5, v11, v16, v17, v18, v19;
+    int32_t v20;
 
     v1 = (void *)sub_144e333d0((uint32_t)(a4 << 2), 4, 1, 1);
     v2 = a3->f0x8_16;
@@ -52,20 +52,21 @@ void *sub_14557b0c0(uint64_t a1, struct s_14557b0c0_1 *a2, struct s_14557b0c0_2 
             v17 = v16;
             goto continue_b9;
         }
+        v18 = (uint32_t)v8 - 1;
         for (;;) {
-            if ((uint32_t)v8 - 1 == (uint32_t)v15) {
+            if (v18 == (uint32_t)v15) {
                 return v1;
             }
             v15 = (uint32_t)v15 + 1;
-            v18 = *(uint32_u *)(v3 + (v15 << 2));
-            if (v18 != 0) {
-                v17 = v18;
+            v19 = *(uint32_u *)(v3 + (v15 << 2));
+            if (v19 != 0) {
+                v17 = v19;
                 break;
             }
         }
     continue_b9:
-        v19 = ((uint32_t)v15 << 5) | ctz32(v17);
-        v6 = (uint32_t)v19;
-    } while (v19 < a3->f0xa_16 && v19 != -1);
+        v20 = ((uint32_t)v15 << 5) | ctz32(v17);
+        v6 = (uint32_t)v20;
+    } while (v20 < a3->f0xa_16 && v20 != -1);
     return v1;
 }

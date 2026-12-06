@@ -19,12 +19,12 @@
 #include "unsorted/1452d22e0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140fc5720(struct s_140fc5730_0 *a1)
+int8_t sub_140fc5720(struct s_140fc5730_0 *a1)
 {
-    sub_140fc5730(a1); return;
+    return sub_140fc5730(a1);
 }
 
-void sub_140fc5730(struct s_140fc5730_0 *a1)
+int8_t sub_140fc5730(struct s_140fc5730_0 *a1)
 {
     void *v1, *v3, *v4, *v14;
     uint64_t v2, v6, v8;
@@ -134,6 +134,5 @@ void sub_140fc5730(struct s_140fc5730_0 *a1)
         sub_1455db994();
     }
     sub_144fa7ab0(*(uint64_u *)v2);
-    sub_145003da0();
-    return;
+    return sub_145003da0();
 }

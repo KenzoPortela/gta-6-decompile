@@ -4,20 +4,21 @@
 
 void sub_140bd14b0(uint32_t a1, void *a2, uint32_t a3, void *a4, uint64_t a5)
 {
-    uint64_t v1, v2;
-    void *v3;
+    uint64_t v1, v2, v3;
+    void *v4;
 
     v1 = a5;
     if (a1 == 0) {
         return;
     }
-    v2 = 0;
+    v2 = (uint64_t)a1 << 3;
+    v3 = 0;
     do {
-        v3 = *(ptr_u *)(a2 + v2);
-        if ((uint32_t)VCALL(v3, 0)(v3)   == a3) {
-            VCALL(v3, 1)(v3, a4, v1);
+        v4 = *(ptr_u *)(a2 + v3);
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4)   == a3) {
+            VCALL(v4, 1)(v4, a4, v1);
         }
-        v2 = v2 + 8;
-    } while ((uint64_t)a1 << 3 != v2);
+        v3 = v3 + 8;
+    } while (v2 != v3);
     return;
 }

@@ -10,7 +10,7 @@ void *sub_143a21870(void *a1, void *a2, void *a3)
 
     v1 = *(ptr_u *)*(uint64_u *)a2;
     local_18 = *(uint128_t *)a3;
-    if ((uint8_t)VCALL(v1, 27)(v1, &local_18, &local_28)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 27))(v1, &local_18, &local_28)   == 0) {
         *(uint64_u *)a1 = 0x7f7fffff7f7fffff;
         *(uint64_u *)(a1 + 8) = 0x7f7fffff7f7fffff;
     } else {

@@ -40,11 +40,11 @@ extern v256_t g_1476d4cea;
 extern v128_t g_1476d4d1c;
 extern uint8_t g_1476d4d34;
 
-int32_t sub_145bb36e0(void);
+void sub_145bb36e0(void);
 void sub_145bb3740(void);
 void sub_145bb37a0(void);
-int32_t sub_145bb3880(void);
-int32_t sub_145bb3970(void);
+void sub_145bb3880(void);
+void sub_145bb3970(void);
 
 #ifdef __cplusplus
 }

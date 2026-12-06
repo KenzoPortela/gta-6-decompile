@@ -94,11 +94,11 @@ void sub_1413b96c0(struct s_1413b96c0_0 *a1);
 void sub_1413b9730(struct s_1413b9730_0 *a1);
 void sub_1413b97c0(struct s_1413b97c0_0 *a1);
 int32_t sub_1413b9860(struct s_1413b9860_0 *a1);
-int8_t sub_1413b9fc0(struct s_1413b9fc0_0 *a1, uint64_t a2);
+void sub_1413b9fc0(struct s_1413b9fc0_0 *a1, uint64_t a2);
 int32_t sub_1413ba260(struct s_1413ba260_0 *a1);
 int32_t sub_1413ba5f0(uint64_t a1);
 int32_t sub_1413ba650(struct s_1424b1a90_0 *a1, uint64_t a2, void *a3, uint32_t a4, uint64_t a5, uint64_t a6);
-int8_t sub_1413ba740(struct s_1413ba740_0 *a1, uint8_t a2);
+void sub_1413ba740(struct s_1413ba740_0 *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

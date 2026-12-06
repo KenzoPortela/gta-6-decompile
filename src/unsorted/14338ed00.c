@@ -5,10 +5,10 @@
 
 void sub_14338ed00(struct s_14338ed00_0 *a1, struct s_14338ed00_1 *a2)
 {
-    int32_t v1, v7;
-    uint64_t v2, v8, v9;
-    void *v3, *v4, *v6, *v10;
-    v256_t v5;
+    int32_t v1, v8;
+    uint64_t v2, v3, v10, v11;
+    void *v4, *v5, *v7, *v9, *v12, *v13;
+    v256_t v6;
 
     a1->f0x0_64 = a2->f0x0_64;
     *(uint128_t *)((void *)a1 + 16) = *(uint128_t *)((void *)a2 + 16);
@@ -17,31 +17,34 @@ void sub_14338ed00(struct s_14338ed00_0 *a1, struct s_14338ed00_1 *a2)
     v1 = a2->f0x530_32;
     a1->f0x530_32 = v1;
     if (v1 != 0) {
-        v2 = 48;
+        v2 = (uint64_t)a2 + (int64_t)v1 * 80 + 48;
+        v3 = 48;
         do {
-            v3 = (void *)a2 + v2;
-            v4 = (void *)a1 + v2;
-            *(uint128_t *)v4 = *(uint128_t *)v3;
-            *(uint128_t *)(v4 + 16) = *(uint128_t *)(v3 + 16);
-            v5 = *(v256_u *)(v3 + 48);
-            *(v256_u *)(v4 + 32) = *(v256_u *)(v3 + 32);
-            *(v256_u *)(v4 + 48) = v5;
-            v2 = v2 + 80;
-        } while ((uint64_t)v3 + 80 != (uint64_t)a2 + (int64_t)v1 * 80 + 48);
+            v4 = (void *)a2 + v3;
+            v5 = (void *)a1 + v3;
+            *(uint128_t *)v5 = *(uint128_t *)v4;
+            *(uint128_t *)(v5 + 16) = *(uint128_t *)(v4 + 16);
+            v6 = *(v256_u *)(v4 + 48);
+            *(v256_u *)(v5 + 32) = *(v256_u *)(v4 + 32);
+            *(v256_u *)(v5 + 48) = v6;
+            v3 = v3 + 80;
+        } while ((uint64_t)v4 + 80 != v2);
     }
-    v6 = (void *)a1 + 1344;
-    memset(v6, 0, 384);
-    v7 = a2->f0x6c0_32;
-    a1->f0x6c0_32 = v7;
-    if (v7 != 0) {
-        v8 = 0;
+    v7 = (void *)a1 + 1344;
+    memset(v7, 0, 384);
+    v8 = a2->f0x6c0_32;
+    a1->f0x6c0_32 = v8;
+    if (v8 != 0) {
+        v9 = (void *)a2 + 1344;
+        v10 = ((int64_t)v8 << 3) + ((int64_t)v8 << 4);
+        v11 = 0;
         do {
-            v9 = (uint64_t)a2 + 1344 + v8;
-            v10 = v6 + v8;
-            *(uint64_u *)(v10 + 16) = *(uint64_u *)(v9 + 16);
-            *(uint128_u *)v10 = *(uint128_u *)v9;
-            v8 = v8 + 24;
-        } while ((uint64_t)(((int64_t)v7 << 3) + ((int64_t)v7 << 4)) != v8);
+            v12 = v9 + v11;
+            v13 = v7 + v11;
+            *(uint64_u *)(v13 + 16) = *(uint64_u *)(v12 + 16);
+            *(uint128_u *)v13 = *(uint128_u *)v12;
+            v11 = v11 + 24;
+        } while (v10 != v11);
     }
     a1->f0x6c4_64 = a2->f0x6c4_64;
     a2->f0x0_64 = 0;

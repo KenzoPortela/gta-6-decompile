@@ -19,9 +19,9 @@ void sub_1450bbf20(void *a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5, ui
     v2 = (void *)a7;
     v3 = a8;
     ((struct class_1465e8fd0 *)((struct class_1465e8fd0 *)local_158))->ctor_3(a2, a3, a4, a5);
-    sub_144e079f0(((struct s_14001cf40_0 *)(local_158)), v1, v2, v3);
-    sub_144e08210(&local_168, a1, ((struct s_14001cf40_0 *)(local_158)), 0, 1);
-    *(uint128_t *)(((char *)(a1)) + 32) = local_168;
-    sub_144df1cf0(((struct class_1465e8fd0 *)(local_158)));
+    sub_144e079f0(local_158, v1, v2, v3);
+    sub_144e08210(&local_168, a1, local_158, 0, 1);
+    *(uint128_t *)(a1 + 32) = local_168;
+    sub_144df1cf0(local_158);
     return;
 }

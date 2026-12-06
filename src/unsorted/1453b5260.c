@@ -3,16 +3,15 @@
 #include "unsorted/1453b5260.h"
 #include "unsorted/143253de0.h"
 
-float sub_1453b5260(struct s_1453b5260_0 *a1, struct s_1453b5260_1 *a2)
+void sub_1453b5260(struct s_1453b5260_0 *a1, struct s_1453b5260_1 *a2)
 {
     struct s_1453b5260_32 *v1;
     uint64_t v2, v6, v10, v12, v14, v16, v18, v22, v26, v28, v30, v32, v34, v38, v40, v42;
     uint8_t v3, v7, v11, v15, v19, v23, v27, v31, v35, v39;
     uint32_t v4, v20;
     void *v5, *v9, *v13, *v17, *v21, *v25, *v29, *v33, *v37, *v41;
-    uint128_t v8, v24, v36;
-    int32_t v43;
-    float v44;
+    uint128_t v8, v24, v36, v43;
+    int32_t v44;
 
     v1 = (struct s_1453b5260_32 *)a1->f0x0_64;
     v2 = *(uint64_u *)&g_148420a48 + ((uint32_t)((uint64_t)v1->f0xd14_16 * 3) << 4);
@@ -96,18 +95,18 @@ float sub_1453b5260(struct s_1453b5260_0 *a1, struct s_1453b5260_1 *a2)
         v42 = *(uint64_u *)(v1->f0x0_64 + 80) + ((uint32_t)v39 << 4);
         v40 = *(uint64_u *)(*(uint64_u *)(a1->f0x8_64 + ((uint64_t)*(uint16_u *)(v42 - 8) << 3)) + *(uint16_u *)(v41 + (uint64_t)*(uint16_u *)v41 * 24 + (uint64_t)*(uint16_u *)(v42 - 6) * 24 + 12));
     }
+    v43 = insert128(v36, v40, 64, 64);
     *(uint128_u *)a2 = insert128(v8, v12, 64, 64);
     a2->f0x10_32 = v4;
     a2->f0x14_64 = v16;
     a2->f0x1c_32 = v20;
     *(uint128_u *)((void *)a2 + 32) = insert128(v24, v28, 64, 64);
-    v43 = (uint8_t)sub_1453b5690(*(uint16_u *)(a1->f0x0_64 + 3348));
+    v44 = (uint8_t)sub_1453b5690(*(uint16_u *)(a1->f0x0_64 + 3348));
     a2->f0x30_64 = v32;
-    v44 = (float)v43;
-    a2->f0x38_f32 = v44;
+    a2->f0x38_f32 = (float)v44;
     a2->f0x3c_32 = 0;
-    *(uint128_u *)((void *)a2 + 64) = insert128(v36, v40, 64, 64);
-    return v44;
+    *(uint128_u *)((void *)a2 + 64) = v43;
+    return;
 }
 
 int8_t sub_1453b5690(uint16_t a1)

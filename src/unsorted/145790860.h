@@ -25,7 +25,7 @@ struct s_14045ddf0_32;
 struct s_14045e3c0_0;
 
 void sub_145790860(void *a1, struct s_145790860_1 *a2, uint64_t a3);
-uint64_t sub_145790930(void *a1, struct s_14045cde0_0 *a2, uint32_t a3);
+void sub_145790930(void *a1, struct s_14045cde0_0 *a2, uint32_t a3);
 void sub_1457909e0(void *a1, struct s_1457909e0_1 *a2, uint64_t a3);
 void sub_145790d00(uint64_t a1, struct s_145790d00_1 *a2, uint64_t a3, uint64_t a4);
 void sub_145790e80(uint64_t a1, struct s_145790e80_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5);

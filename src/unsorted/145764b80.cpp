@@ -13,17 +13,17 @@ struct class_1466e16d8 *class_1466e16d8::ctor_8(void *a2)
     void *v1;
     uint128_t local_38;
 
-    v1 = ((char *)((void *)this)) + 32;
-    this->vt = ((struct class_1466e16d8_vtbl *)((void *)&g_1466e16e8));
-    sub_14087ac50(((struct class_1464029b0 *)(v1)));
-    this->vt = ((struct class_1466e16d8_vtbl *)((void *)&g_1466e16d8));
+    v1 = (void *)this + 32;
+    this->vt = (void *)&g_1466e16e8;
+    sub_14087ac50(v1);
+    this->vt = (void *)&g_1466e16d8;
     this->f0xd0_8 = 0;
     this->f0xd4_32 = 0x3f800000;
     this->f0xe0_8 = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 240) = 0x3f3333333ecccccd;
-    *(uint64_u *)(((char *)((void *)this)) + 248) = 0x4234000041a00000;
+    *(uint64_u *)((void *)this + 240) = 0x3f3333333ecccccd;
+    *(uint64_u *)((void *)this + 248) = 0x4234000041a00000;
     this->f0x10_32 = 0x471c4000;
-    sub_1411f2c10(((struct class_1464029b0 *)(v1)));
+    sub_1411f2c10(v1);
     this->f0x90_8 = 0;
     this->f0xa8_64 = *(uint64_u *)&g_14a955128;
     this->f0x98_64 = 0;

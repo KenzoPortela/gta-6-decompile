@@ -11,7 +11,7 @@
 #include "unsorted/1459c0da0.h"
 #include "unsorted/1459f1c50.h"
 
-void sub_145bdca90(void *a1)
+int8_t sub_145bdca90(void *a1)
 {
     uint64_t v1;
     uint8_t v2;
@@ -20,7 +20,7 @@ void sub_145bdca90(void *a1)
 
     v1 = *(uint64_u *)&g_149e24f70;
     if (v1 != 0) {
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 12);
     }
     sub_1459f2b60(local_30);
     v2 = *(uint8_t *)&local_30[8];
@@ -28,8 +28,7 @@ void sub_145bdca90(void *a1)
     *(uint8_t *)&g_149e24f78 = v2;
     sub_141dd8a40(local_20);
     sub_145bdcb00(local_30);
-    sub_145bdcb40(a1);
-    return;
+    return sub_145bdcb40(a1);
 }
 
 void sub_145bdcb00(struct s_145bdcb00_0 *a1)
@@ -39,7 +38,7 @@ void sub_145bdcb00(struct s_145bdcb00_0 *a1)
 
     v1 = a1->f0x0_64;
     if (v1 != 0) {
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 12);
     }
     v2 = a1->f0x1a_16;
     if (v2 != 0) {
@@ -48,7 +47,7 @@ void sub_145bdcb00(struct s_145bdcb00_0 *a1)
     return;
 }
 
-void sub_145bdcb40(void *a1)
+int8_t sub_145bdcb40(void *a1)
 {
     uint8_t local_a8[9];
     uint8_t local_90[127];
@@ -59,8 +58,7 @@ void sub_145bdcb40(void *a1)
     *(uint64_u *)&local_90[8] = 0;
     *(uint32_u *)&local_90[120] = 0;
     *(uint32_u *)&local_90[123] = 0;
-    sub_141621a70(local_a8, a1, "zmt", local_90);
-    return;
+    return sub_141621a70(local_a8, a1, "zmt", local_90);
 }
 
 void sub_145bdcba0(struct s_145bdcba0_0 *a1)

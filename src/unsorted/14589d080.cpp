@@ -14,10 +14,10 @@ struct class_1465c7250 *class_1465c7250::vf3(uint32_t a2)
 {
     struct s_14589d080_32 *v1;
 
-    this->vt = ((struct class_1465c7250_vtbl *)((void *)&g_1465d1b90));
-    sub_14589d0e0(((struct s_140070be0_0 *)(((char *)((void *)this)) + 8)));
+    this->vt = (void *)&g_1465d1b90;
+    sub_14589d0e0((void *)this + 8);
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149a9e888));
+        v1 = *(ptr_u *)&g_149a9e888;
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);

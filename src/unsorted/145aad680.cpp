@@ -3,15 +3,15 @@
 #include "unsorted/145aad680.h"
 #include "unsorted/141d20660.h"
 
-void class_1463dbfa8::vf1()
+uint64_t class_1463dbfa8::vf1()
 {
     void *v1;
 
     v1 = (void *)this->f0x8_64;
     if (v1 != NULL) {
-        VCALL(v1, 0)(v1, 1);
+        v1 = (void *)VCALL(v1, 0)(v1, 1);
     }
     this->f0x8_64 = 0;
     this->f0x10_32 = 0xff00;
-    return;
+    return (uint64_t)v1;
 }

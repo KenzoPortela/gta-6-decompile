@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/1422dd580.h"
 #include "unsorted/14050c330.h"
-#include "unsorted/1406b19e0.h"
 #include "unsorted/140cab0f0.h"
 #include "unsorted/141619090.h"
 #include "unsorted/1416190a0.h"
@@ -93,9 +92,9 @@ void sub_1422dd670(struct s_1422dd670_0 *a1)
 
 void sub_1422dd720(struct s_1422dd720_0 *a1)
 {
-    uint32_t v1, v3, v4, v6;
-    uint64_t v2, v7;
-    void *v5;
+    uint32_t v1, v4, v5, v7;
+    void *v2, *v6;
+    uint64_t v3, v8;
     uint32_t local_4c;
     uint8_t local_48[17];
 
@@ -108,21 +107,22 @@ void sub_1422dd720(struct s_1422dd720_0 *a1)
     if (v1 == 0) {
         return;
     }
-    v2 = ((uint64_t)v1 << 2) + a1->f0x270_64;
+    v2 = (void *)a1 + 648;
+    v3 = ((uint64_t)v1 << 2) + a1->f0x270_64;
     do {
-        v2 = v2 - 4;
-        v3 = *(uint32_u *)v2;
-        local_4c = v3;
-        sub_14583f440((void *)a1 + 648, local_48, &local_4c);
-        v4 = *(uint32_u *)&local_48[12];
-        v5 = *(ptr_u *)local_48;
-        v6 = v4 & 0xf;
-        v7 = v4 >> 4;
+        v3 = v3 - 4;
+        v4 = *(uint32_u *)v3;
+        local_4c = v4;
+        sub_14583f440(v2, local_48, &local_4c);
+        v5 = *(uint32_u *)&local_48[12];
+        v6 = *(ptr_u *)local_48;
+        v7 = v5 & 0xf;
+        v8 = v5 >> 4;
         if (*(uint8_t *)&local_48[16] == 1) {
-            *(uint32_u *)(v5 + v7 * 272 + (v6 << 4) + 16) = v3;
+            *(uint32_u *)(v6 + v8 * 272 + (v7 << 4) + 16) = v4;
         }
-        sub_1422bc770(a1, *(uint64_u *)(v5 + v7 * 272 + (v6 << 4) + 24), 0, 1);
-    } while (v2 != a1->f0x270_64);
+        sub_1422bc770(a1, *(uint64_u *)(v6 + v8 * 272 + (v7 << 4) + 24), 0, 1);
+    } while (v3 != a1->f0x270_64);
     if (a1->f0x308_8 == 2) {
         a1->f0x308_8 = 3;
     }

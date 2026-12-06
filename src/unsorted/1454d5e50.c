@@ -32,8 +32,8 @@ void sub_1454d5e50(struct s_1454d5e50_0 *a1)
                 a1->f0x154_32 = v6;
                 v5 = v6;
             }
-            if (v5 == 0) break;
             v4 = v4 + 8;
+            if (v5 == 0) break;
         }
     }
     if (v2 != NULL) {

@@ -42,7 +42,7 @@ struct s_1456bef00_0;
 
 extern const uint8_t g_146632f10[];
 
-void sub_1456bed80(struct s_1456bed80_0 *a1, uint8_t a2);
+uint64_t sub_1456bed80(struct s_1456bed80_0 *a1, uint8_t a2);
 void sub_1456beea0(struct s_1456beea0_0 *a1);
 struct s_1456bef00_0 *sub_1456bef00(struct s_1456bef00_0 *a1);
 

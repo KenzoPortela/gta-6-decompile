@@ -5,7 +5,7 @@
 #include "unsorted/140e758e0.h"
 #include "unsorted/144596970.h"
 
-void class_146634c20__vf10(uint64_t a1, struct s_1445afe60_1 *a2)
+struct class_146638f40 *class_146634c20__vf10(uint64_t a1, struct s_1445afe60_1 *a2)
 {
     struct s_1445afe60_32 *v1;
     uint64_t v2;
@@ -23,5 +23,5 @@ void class_146634c20__vf10(uint64_t a1, struct s_1445afe60_1 *a2)
     if (v3 != NULL) {
         v3->vt = (void *)&g_146638f40;
     }
-    return;
+    return v3;
 }

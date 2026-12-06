@@ -3,7 +3,7 @@
 #include "unsorted/140f6b560.h"
 #include "unsorted/140f6b5b0.h"
 
-void sub_140f6b560(struct s_140f6b560_0 *a1)
+uint64_t sub_140f6b560(struct s_140f6b560_0 *a1)
 {
     struct s_140f6b5b0_0 *v1;
     struct s_140f6b560_32 *v2, *v3;
@@ -13,11 +13,18 @@ void sub_140f6b560(struct s_140f6b560_0 *a1)
         sub_140f6b5b0(v1);
     }
     v2 = (struct s_140f6b560_32 *)a1->f0x68_64;
-    while (v2 != NULL) {
-        v3 = (struct s_140f6b560_32 *)v2->f0x38_64;
-        v2->f0x38_64 = 0;
-        v2 = v3;
+    if (v2 != NULL) {
+        for (;;) {
+            v3 = (struct s_140f6b560_32 *)v2->f0x38_64;
+            v2->f0x38_64 = 0;
+            if (v3 != NULL) {
+                v2 = v3;
+            } else {
+                v2 = v3;
+                break;
+            }
+        }
     }
     a1->f0x68_64 = 0;
-    return;
+    return (uint64_t)v2;
 }

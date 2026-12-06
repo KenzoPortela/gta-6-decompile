@@ -7,7 +7,7 @@ extern "C" {
 #define s_1433d5f90_1 s_1433d5c90_0
 #define s_1433d5ea0_0 s_14000cce0_41
 #define s_1433d5f20_0 s_140003fc0_0
-#define s_1433d5ff0_1 s_14201b7e0_32
+#define s_1433d5ff0_1 s_14201b7e0_16
 
 
 struct class_14659e650;
@@ -15,7 +15,7 @@ struct s_140003fc0_0;
 struct s_14000cce0_41;
 struct s_140003fc0_0;
 struct s_140003fc0_0;
-struct s_14201b7e0_32;
+struct s_14201b7e0_16;
 
 extern uint64_t g_146b238e0;
 extern uint64_t g_146b239d8;

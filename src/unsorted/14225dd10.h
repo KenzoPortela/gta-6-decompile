@@ -64,7 +64,7 @@ extern const uint8_t g_146625920[];
 
 struct s_14225df00_0 *sub_14225dd10(struct s_14225df00_0 *a1, uint32_t a2);
 uint64_t sub_14225dd40(struct s_14225dd40_0 *a1);
-void sub_14225ddb0(struct s_14225ddb0_0 *a1);
+uint64_t sub_14225ddb0(struct s_14225ddb0_0 *a1);
 int8_t sub_14225de10(struct s_14225de10_0 *a1);
 int8_t sub_14225de60(struct s_14225de60_0 *a1);
 uint64_t sub_14225deb0(struct s_14225deb0_0 *a1);

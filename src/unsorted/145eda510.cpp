@@ -7,7 +7,7 @@ struct class_1463ecc80 *class_1463ecc80::ctor(int32_t a2)
 {
     uint32_t v1;
 
-    this->vt = ((struct class_1463ecc80_vtbl *)((void *)&g_1463ecc80));
+    this->vt = (void *)&g_1463ecc80;
     this->f0x10_32 = a2;
     if (a2 != 1568796667) {
         if (a2 > -1) {

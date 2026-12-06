@@ -18,8 +18,8 @@ void sub_140d99e30(struct s_144ea31c0_0 *a1, uint32_t a2, void *a3)
 
     v1 = (struct class_146676a40 *)sub_1401379f0(152);
     *(v256_u *)local_48 = *(v256_u *)a3;
-    ((struct class_146676a40 *)(v1))->ctor(((struct s_1400548c0_2 *)(local_48)), a2);
-    sub_144ea3190(((struct class_146675d60 *)(v1)), a1); return;
+    ((struct class_146676a40 *)(v1))->ctor(local_48, a2);
+    sub_144ea3190(v1, a1); return;
 }
 
 struct class_146676a40 *class_146676a40::ctor(struct s_1400548c0_2 *a2, uint32_t a3)
@@ -27,8 +27,8 @@ struct class_146676a40 *class_146676a40::ctor(struct s_1400548c0_2 *a2, uint32_t
     struct class_146676a40 *self = this;
     uint64_t v1, v2;
 
-    class_146675860__ctor((struct class_146675860 *)self);
-    self->vt = ((struct class_146676a40_vtbl *)((void *)&g_146676a40));
+    ((struct class_146675860 *)((struct class_146675860 *)self))->ctor();
+    self->vt = (void *)&g_146676a40;
     v1 = a2->f0x0_64;
     if (v1 == 0) {
         v2 = a2->f0x8_64;

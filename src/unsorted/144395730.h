@@ -45,7 +45,7 @@ void sub_144395960(struct s_144395960_0 *a1);
 void sub_144395ac0(struct s_144395ac0_0 *a1);
 struct class_14659e650 *sub_144395bb0(void);
 struct class_14659e650 *sub_144395bc0(void);
-void sub_144395bd0(void);
+struct s_144395c20_0 *sub_144395bd0(void);
 void sub_144395c00(uint64_t a1, struct s_144395c20_0 *a2);
 void sub_144395c10(uint64_t a1, struct s_144395960_0 *a2);
 struct s_144395c20_0 *sub_144395c20(struct s_144395c20_0 *a1);

@@ -22,7 +22,7 @@ void sub_143167e90(struct s_143167e90_0 *a1, struct class_1466854c0 *a2)
     if (a1->f0x20_8 != 0 || a1->f0x24_32 != 0) {
         return;
     }
-    if ((uint32_t)a2->vt->vf6(a2)   != 2) {
+    if (((uint32_t (*)(FD_ANYARGS))a2->vt->vf6)(a2)   != 2) {
         return;
     }
     v1 = (struct s_143167e90_32 *)sub_144eae890(a2->f0x110_32);

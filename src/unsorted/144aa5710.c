@@ -12,6 +12,7 @@ void sub_144aa5710(struct s_144aa5710_0 *a1, uint8_t a2)
     uint64_t v1, v2;
     struct s_144aa5710_32 *v3;
     struct s_144aa5710_33 *v4;
+    uint32_t v5, v6, v7, v8, v9, v10;
     uint8_t local_18[16];
 
     v1 = a1->f0x0_64;
@@ -30,19 +31,19 @@ void sub_144aa5710(struct s_144aa5710_0 *a1, uint8_t a2)
         return;
     }
     if ((a2 & 1) != 0) {
-        v4->f0x10_32 = v4->f0x10_32 | 0x100;
+        v5 = atomic_or32((uint64_t)&v4->f0x10_32, 256);
     } else {
-        v4->f0x10_32 = v4->f0x10_32 & 0xfffffeff;
+        v6 = atomic_and32((uint64_t)&v4->f0x10_32, 0xfffffeff);
     }
     if ((a2 & 2) != 0) {
-        v4->f0x10_32 = v4->f0x10_32 | 0x800;
+        v7 = atomic_or32((uint64_t)&v4->f0x10_32, 2048);
     } else {
-        v4->f0x10_32 = v4->f0x10_32 & 0xfffff7ff;
+        v8 = atomic_and32((uint64_t)&v4->f0x10_32, 0xfffff7ff);
     }
     if ((a2 & 4) != 0) {
-        v4->f0x10_32 = v4->f0x10_32 | 0x1000;
+        v9 = atomic_or32((uint64_t)&v4->f0x10_32, 4096);
     } else {
-        v4->f0x10_32 = v4->f0x10_32 & 0xffffefff;
+        v10 = atomic_and32((uint64_t)&v4->f0x10_32, 0xffffefff);
     }
     return;
 }

@@ -17,13 +17,14 @@
 #include "unsorted/1459df040.h"
 #include "unsorted/145f3c870.h"
 
-void class_14653ec90__vf1_off1(struct s_141d0c560_0 *a1)
+uint64_t class_14653ec90__vf1_off1(struct s_141d0c560_0 *a1)
 {
-    void *v1, *v4, *v5, *v6, *v8;
+    void *v1, *v4, *v5, *v7, *v9;
     uint8_t v2;
     bool v3;
-    struct s_1458356b0_0 *v7;
-    struct s_1458356b0_0 *v9;
+    uint64_t v6;
+    struct s_1458356b0_0 *v8;
+    struct s_1458356b0_0 *v10;
     uint8_t local_50[40];
     uint64_t local_28;
 
@@ -48,33 +49,33 @@ void class_14653ec90__vf1_off1(struct s_141d0c560_0 *a1)
     *(ptr_u *)&local_50[16] = (void *)sub_1401167b0;
     local_28 = (uint64_t)a1;
     *(ptr_u *)&local_50[24] = (void *)sub_140004380;
-    sub_1402e5b80(4, local_50);
+    v6 = sub_1402e5b80(4, local_50);
     if (!v3) {
-        return;
+        return v6;
     }
     *(v256_u *)&local_50[8] = v256(0, 0, 0, 0);
     sub_145842280(a1, &local_50[8]);
     *(ptr_u *)local_50 = a1;
-    v6 = (void *)a1 + 4928;
-    if ((void *)v6 != local_50) {
-        *(uint128_u *)v6 = *(uint128_u *)local_50;
+    v7 = (void *)a1 + 4928;
+    if ((void *)v7 != local_50) {
+        *(uint128_u *)v7 = *(uint128_u *)local_50;
     }
-    v7 = *(ptr_u *)&local_50[32];
-    if (v7 != NULL) {
-        sub_1458356b0(v7, local_50);
+    v8 = *(ptr_u *)&local_50[32];
+    if (v8 != NULL) {
+        sub_1458356b0(v8, local_50);
     }
     *(v256_u *)&local_50[8] = v256(0, 0, 0, 0);
     sub_145f3c870(a1, &local_50[8]);
     *(ptr_u *)local_50 = a1;
-    v8 = (void *)a1 + 4968;
-    if ((void *)v8 != local_50) {
-        *(uint128_u *)v8 = *(uint128_u *)local_50;
+    v9 = (void *)a1 + 4968;
+    if ((void *)v9 != local_50) {
+        *(uint128_u *)v9 = *(uint128_u *)local_50;
     }
-    v9 = *(ptr_u *)&local_50[32];
-    if (v9 != NULL) {
-        sub_1458356b0(v9, local_50);
+    v10 = *(ptr_u *)&local_50[32];
+    if (v10 != NULL) {
+        sub_1458356b0(v10, local_50);
     }
-    sub_141bf2af0(&g_14ab63370, v6);
-    sub_141bf2af0(&g_14ab633b0, v8);
-    return;
+    sub_141bf2af0(&g_14ab63370, v7);
+    v6 = sub_141bf2af0(&g_14ab633b0, v9);
+    return v6;
 }

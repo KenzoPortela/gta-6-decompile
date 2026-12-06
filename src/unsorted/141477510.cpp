@@ -10,7 +10,7 @@ struct class_14655d110 *class_14655d110::ctor_3(uint8_t a2, void *a3)
     uint64_t v2;
 
     this->f0x8_32 = 0;
-    this->vt = ((struct class_14655d110_vtbl *)((void *)&g_14655d110));
+    this->vt = (void *)&g_14655d110;
     this->f0x10_8 = a2;
     if (a3 != NULL) {
         v1 = *(ptr_u *)a3;

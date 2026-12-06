@@ -8,6 +8,6 @@ int8_t class_14662e570::vf25()
 {
     bool v1;
 
-    v1 = sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 104))) == 0;
+    v1 = sub_144da31b0((void *)this + 104) == 0;
     return v1;
 }

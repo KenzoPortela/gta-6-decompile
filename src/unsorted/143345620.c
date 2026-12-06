@@ -1,18 +1,18 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143345620.h"
-#include "unsorted/1402f0b40.h"
+#include "unsorted/1400f5270.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143345620(void)
+struct s_143345660_0 *sub_143345620(void)
 {
     struct s_143345660_0 *v1;
 
-    v1 = (struct s_143345660_0 *)sub_144d9c160(24);
+    v1 = (struct s_143345660_0 *)sub_144d9c160(24, 4);
     if (v1 != NULL) {
         sub_143345660(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_143345650(uint64_t a1, struct s_143345660_0 *a2)

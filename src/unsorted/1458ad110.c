@@ -9,6 +9,7 @@ struct s_1458ad110_0 *sub_1458ad110(struct s_1458ad110_0 *a1, struct s_1458ad110
 {
     uint32_t v1;
     void *v2;
+    uint64_t v3;
 
     a1->f0x0_64 = a2->f0x0_64;
     a1->f0x8_8 = a2->f0x8_8;
@@ -20,8 +21,9 @@ struct s_1458ad110_0 *sub_1458ad110(struct s_1458ad110_0 *a1, struct s_1458ad110
         v1 = a2->f0x3c_32;
         if (v1 != 0) {
             v2 = (void *)a2->f0x40_64;
+            v3 = (uint64_t)v1 << 3;
             sub_141bc5a80((void *)a1 + 56, v1);
-            memcpy(a1->f0x40_64, v2, (uint64_t)v1 << 3);
+            memcpy(a1->f0x40_64, v2, v3);
             a1->f0x3c_32 = v1;
         }
     }

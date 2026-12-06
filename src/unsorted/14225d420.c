@@ -30,7 +30,7 @@ void sub_14225d420(struct s_14225d420_0 *a1)
     do {
         v5 = *(ptr_u *)(a1->f0x1440_64 + ((uint64_t)v3 << 3));
         if (v5->f0x50_8 != 0) goto continue_b5;
-        if ((uint8_t)VCALL(v5, 11)(v5)   == 1) goto continue_b5;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 11))(v5)   == 1) goto continue_b5;
         v6 = v5->f0x48_32;
         if (!((a1->f0x1454_32 >> (v6 & 0x1f)) & 1)) goto continue_b5;
         if ((uint8_t)sub_1458214c0(v2, v6) != 0) {

@@ -5,8 +5,8 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1452d6a20_36 s_140337170_32
 #define s_1452d6a20_32 s_14035ca10_32
-#define s_1452d6740_0 s_1406f0c70_33
-#define s_1452d6a20_0 s_1406f0c70_33
+#define s_1452d6740_0 s_14108ec20_1
+#define s_1452d6a20_0 s_14108ec20_1
 #define s_1452d6a20_2 s_1452d6740_2
 #define s_1452d6740_32 s_14019fcc0_41
 #define s_1452d6a20_33 s_1452d6740_32
@@ -23,9 +23,9 @@ struct s_1452d6740_2 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1452d6740_2) == 32, "");
 
-struct s_1406f0c70_33;
+struct s_14108ec20_1;
 struct s_1452d6740_2;
-struct s_1406f0c70_33;
+struct s_14108ec20_1;
 struct s_1452d6740_2;
 
 extern uint8_t g_1491876e0[];

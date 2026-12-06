@@ -5,9 +5,9 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_14062aa30_1 s_140051d40_34
 
+struct class_14634d350;
 struct s_140051d40_34;
 
-int8_t class_14634d350__vf7(uint64_t a1, struct s_14062aa30_1 *a2);
 
 #ifdef __cplusplus
 }

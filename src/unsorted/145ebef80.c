@@ -6,7 +6,7 @@
 #include "unsorted/141a67930.h"
 #include "unsorted/144ead3c0.h"
 
-void sub_145ebef80(struct s_145ebef80_0 *a1)
+int32_t sub_145ebef80(struct s_145ebef80_0 *a1)
 {
     uint32_t v1, v4, v6;
     struct s_145ebef80_32 *v2;
@@ -16,7 +16,7 @@ void sub_145ebef80(struct s_145ebef80_0 *a1)
 
     v1 = a1->f0x174_32;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = (void *)a1 + 376;
     v3 = 0;
@@ -41,8 +41,8 @@ void sub_145ebef80(struct s_145ebef80_0 *a1)
             v4 = a1->f0x174_32;
         }
         v3 = v3 + 1;
-        if (v3 >= v4) break;
         v2 = (void *)v2 + 56;
+        if (v3 >= v4) break;
     }
-    return;
+    return v4;
 }

@@ -51,7 +51,7 @@ extern uint64_t g_148012a08;
 extern uint64_t g_148012a10;
 extern uint8_t g_1498c13c4;
 
-uint64_t sub_144f857b0(struct s_144f857b0_0 *a1);
+void sub_144f857b0(struct s_144f857b0_0 *a1);
 int32_t sub_144f85f50(struct s_144f85f50_0 *a1, struct s_144f85f50_1 *a2);
 uint64_t sub_144f86050(struct s_144f86050_0 *a1);
 void sub_144f86240(struct s_144f86240_0 *a1, uint8_t a2);

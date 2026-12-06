@@ -57,11 +57,11 @@ int32_t sub_1421aa402(struct s_1421aa402_0 *a1, void *a2, void *a3, void *a4, ui
                 if (!v3) {
                     sub_142158fa8(local_458);
                 }
-                ((__regs_t (*)(FD_ANYARGS))sub_14215dece)(local_458, a4, a5,   &v4);
+                sub_14215dece(local_458, a4, a5,   &v4);
                 if ((uint32_t)v4 != 0) {
                     v5 = 0xffffff91;
                 } else {
-                    ((__regs_t (*)(FD_ANYARGS))sub_14215dece)(local_c78, v2, v1,   &v6);
+                    sub_14215dece(local_c78, v2, v1,   &v6);
                     if ((uint32_t)v6 != 0) {
                         v5 = 0xffffff91;
                     } else {
@@ -102,7 +102,7 @@ int32_t sub_1421aa402(struct s_1421aa402_0 *a1, void *a2, void *a3, void *a4, ui
     if ((uint32_t)sub_142158e45(local_c78) != 0) {
         return 0xffffff92;
     }
-    ((__regs_t (*)(FD_ANYARGS))sub_14215dece)(local_c78, v2, v1,   &v12);
+    sub_14215dece(local_c78, v2, v1,   &v12);
     if ((uint32_t)v12 != 0) {
         sub_142158f70(local_c78);
         return 0xffffff91;

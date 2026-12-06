@@ -60,7 +60,7 @@ struct s_140f41a50_0;
 extern const uint8_t g_1465457f0[];
 
 uint64_t sub_140f418d0(void *a1, uint64_t a2, uint32_t a3, struct class_1465457f0 *a4);
-void sub_140f41a00(struct s_140f41a00_0 *a1, uint64_t a2, struct s_140f41a00_2 *a3);
+uint64_t sub_140f41a00(struct s_140f41a00_0 *a1, uint64_t a2, struct s_140f41a00_2 *a3);
 void sub_140f41a50(struct s_140f41a50_0 *a1, uint64_t a2);
 uint64_t sub_140f41ef0(uint8_t a1);
 

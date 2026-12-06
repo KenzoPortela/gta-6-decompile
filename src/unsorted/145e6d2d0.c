@@ -17,6 +17,7 @@ int8_t sub_145e6d2d0(struct class_146669180 *a1)
     struct s_145282ed0_0 *v6;
     struct s_145e6d2d0_33 *v7;
     uint64_t v10;
+    uint8_t v11;
     uint128_t local_28;
 
     v1 = a1->f0x1c8_32;
@@ -53,8 +54,9 @@ int8_t sub_145e6d2d0(struct class_146669180 *a1)
                 goto L_b6;
             }
             v10 = sub_144dc06c0(v9);
+            v11 = 1;
             if ((uint32_t)v10 < 1001) goto L_b6;
-            return 1;
+            return v11;
         }
     }
     a1->f0x1d8_32 = 0;

@@ -3,14 +3,14 @@
 #include "unsorted/14467ad30.h"
 #include "unsorted/140d01e10.h"
 
-void sub_14467ad30(void *a1)
+void *sub_14467ad30(void *a1)
 {
-    uint64_t v1;
+    void *v1;
 
-    v1 = sub_140d01e10(*(uint32_u *)(*(uint64_u *)a1 + 156));
-    if (v1 != 0) {
+    v1 = (void *)sub_140d01e10(*(uint32_u *)(*(uint64_u *)a1 + 156));
+    if (v1 != NULL) {
         *(uint8_t *)(v1 + 0x5ddf) = 1;
         *(uint8_t *)(v1 + 0x5ddb) = 0;
     }
-    return;
+    return v1;
 }

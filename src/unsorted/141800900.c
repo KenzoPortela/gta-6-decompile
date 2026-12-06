@@ -28,7 +28,7 @@ int32_t sub_141800900(struct s_141800900_0 *a1)
                 }
             continue_b6:
                 sub_144fb0750(v4->f0xf8_64);
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 48);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a1->f0x8_32;

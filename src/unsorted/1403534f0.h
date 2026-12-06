@@ -6,8 +6,8 @@ extern "C" {
 #include "unsorted/14049bb10.h"
 #define s_1403537e0_1 s_140196350_32
 #define s_140353920_33 s_1401decb0_36
-#define s_140353610_32 s_140283d30_33
-#define s_1403537e0_32 s_140283d30_33
+#define s_140353610_32 s_140283d30_16
+#define s_1403537e0_32 s_140283d30_16
 #define s_140353920_32 s_14025b9a0_34
 #define s_140353920_34 s_1402af490_58
 #define s_140353920_35 s_1402af490_58
@@ -58,7 +58,7 @@ _Static_assert(sizeof(struct class_146681bb0) == 88, "");
     };
 struct class_146681d20 { union { struct class_146681d20_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146681d20 
 #ifdef __cplusplus
-int32_t vf1(); int8_t vf11(uint8_t a2, uint32_t a3, struct s_140f6a430_0 *a4); int8_t vf9(struct s_1413e26d0_1 *a2); struct class_146681d20 * deleting_dtor(uint32_t a2); void dtor(); void vf10(struct s_1408d8fa0_1 *a2, void *a3); void vf2(); void vf3(); void vf8();
+int32_t vf1(); int32_t vf10(struct s_1408d8fa0_1 *a2, void *a3); int8_t vf11(uint8_t a2, uint32_t a3, struct s_140f6a430_0 *a4); int8_t vf9(struct s_1413e26d0_1 *a2); struct class_146681d20 * deleting_dtor(uint32_t a2); void dtor(); void vf2(); void vf3(); void vf8();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146681d20) == 100, "");
@@ -162,7 +162,7 @@ void sub_140353560(void);
 int8_t class_146681da0__vf26(struct class_146681da0 *self);
 int8_t sub_140353630(struct s_140353630_0 *a1, struct s_140353630_1 *a2);
 void sub_140353910(int32_t a1);
-uint64_t sub_140353920(void);
+void sub_140353920(void);
 void sub_140353e10(struct s_140353e10_0 *a1);
 int32_t sub_140354050(struct s_140354050_0 *a1, void *a2);
 int8_t sub_1403543b0(uint32_t a1);
@@ -171,9 +171,9 @@ uint64_t sub_1403543d0(struct s_1403543d0_0 *a1, uint128_t a2);
 void sub_1403544a0(struct s_1403544a0_0 *a1, float a2, void *a3);
 int8_t sub_140354580(void *a1, void *a2);
 void sub_1403545b0(void *a1, void *a2, uint128_t a3, uint32_t a4, uint64_t a5);
-uint128_t sub_1403549b0(void *a1, void *a2);
+void sub_1403549b0(void *a1, void *a2);
 void sub_140354a80(uint64_t a1);
-void sub_140354ac0(void *a1);
+uint64_t sub_140354ac0(void *a1);
 
 #ifdef __cplusplus
 }

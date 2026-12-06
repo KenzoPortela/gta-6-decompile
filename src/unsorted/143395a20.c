@@ -6,12 +6,11 @@
 #include "unsorted/140b6ab70.h"
 #include "unsorted/144e8b4f0.h"
 
-uint64_t sub_143395a20(struct s_143395a20_0 *a1)
+void sub_143395a20(struct s_143395a20_0 *a1)
 {
-    uint64_t v1, v3;
+    uint64_t v1;
     struct s_143395a20_32 *v2;
-    uint8_t v4;
-    float v5;
+    float v3;
     uint8_t local_29;
     uint8_t local_28[24];
 
@@ -23,16 +22,14 @@ uint64_t sub_143395a20(struct s_143395a20_0 *a1)
     if (v2 != NULL) {
         sub_144e90590(v2, a1->f0x20_64, a1->f0x28_32, 0, 0);
         sub_140b6c670(v2, (void *)a1 + 48);
-        v3 = sub_144e90390(v2, 0xf997622b, a1->f0x70_32);
-        v4 = a1->f0x7c_8;
-        v2->f0x388_8 = v4;
+        sub_144e90390(v2, 0xf997622b, a1->f0x70_32);
+        v2->f0x388_8 = a1->f0x7c_8;
         if (local_29 == 1) {
-            v5 = a1->f0x78_f32;
-            v2->f0x35c_32 = (uint32_t)~(int32_t)-(int32_t)(v5 < 0.0f) & as_u32(f32_min_x86(50.0f, v5));
+            v3 = a1->f0x78_f32;
+            v2->f0x35c_32 = (uint32_t)~(int32_t)-(int32_t)(v3 < 0.0f) & as_u32(f32_min_x86(50.0f, v3));
             v2->f0x3bf_8 = v2->f0x3bf_8 | 1;
-            return sub_140b6c9d0(v2);
+            sub_140b6c9d0(v2); return;
         }
-        v2 = (struct s_143395a20_32 *)((v3 & 0xffffffffffffff00) | v4);
     }
-    return (uint64_t)v2;
+    return;
 }

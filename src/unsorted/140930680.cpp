@@ -8,9 +8,9 @@
 #include "unsorted/144da9e30.h"
 #include "unsorted/144e3f0d0.h"
 
-void class_14659e8d0::vf5()
+int32_t class_14659e8d0::vf5()
 {
-    sub_140930690(((struct s_14074c9e0_0 *)(((char *)((void *)this)) + 40))); return;
+    return sub_140930690(((struct s_14074c9e0_0 *)(((char *)((void *)this)) + 40)));
 }
 
 int32_t sub_140930690(struct s_140930690_0 *a1)

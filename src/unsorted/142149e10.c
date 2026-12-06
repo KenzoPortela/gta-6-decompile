@@ -48,7 +48,7 @@ int8_t sub_142149e10(struct s_142149e10_0 *a1, void *a2, uint8_t a3)
             sub_140240750(local_a0, local_98, v6, 1, 0);
             v7 = *(ptr_u *)local_98;
             if (v7 != NULL) {
-                if ((uint32_t)VCALL(v7, 6)(v7)   == 24) {
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v7, 6))(v7)   == 24) {
                     sub_145100c20(a1->f0x48_64, &local_a8);
                     sub_140659390(v7, local_98, local_a8);
                     *(uint128_t *)(a2 + 16) = *(uint128_t *)&local_98[48];

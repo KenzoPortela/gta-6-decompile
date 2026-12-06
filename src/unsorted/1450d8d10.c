@@ -11,7 +11,7 @@ void sub_1450d8d10(void *a1, uint32_t a2, uint8_t a3)
 
     if (a3 != 0) {
         v1 = *(ptr_u *)a1;
-        if ((uint8_t)VCALL(v1, 16)(v1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 16))(v1)   == 0) {
             sub_140195f10(*(uint64_u *)a1, 0); return;
         }
     }
@@ -24,6 +24,6 @@ void sub_1450d8d10(void *a1, uint32_t a2, uint8_t a3)
         ((fn_t)v5)(v4, v3);
         sub_140195f10(*(uint64_u *)a1, 0); return;
     }
-    sub_1450d8d70(v4);
+    sub_1450d8d70(v4, 112);
     sub_140195f10(*(uint64_u *)a1, 0); return;
 }

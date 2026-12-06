@@ -83,10 +83,15 @@ void sub_141793980(struct s_141793980_0 *a1, void *a2, struct s_141793980_2 *a3,
         v12 = *(ptr_u *)&g_14ab7f648;
         v13 = v10 & 0x1ffff;
         v14 = *(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2));
-        if ((v10 ^ v14) > 0x1ffff || (v15 = v12->f0x30_32, (v14 & v15) != v15)) {
+        if ((v10 ^ v14) > 0x1ffff) {
             v11 = NULL;
         } else {
-            v11 = (struct s_140685d30_1 *)(v13 * v12->f0x8_32 + v12->f0x0_64);
+            v15 = v12->f0x30_32;
+            if ((v14 & v15) != v15) {
+                v11 = NULL;
+            } else {
+                v11 = (struct s_140685d30_1 *)(v13 * v12->f0x8_32 + v12->f0x0_64);
+            }
         }
     }
     v16 = a1->f0x30_32;

@@ -46,7 +46,7 @@ extern "C" {
 #define s_1440993d0_32 s_140108a20_32
 #define s_1440996a0_1 s_1400095e0_35
 #define s_1402a6b20_0 s_140150ab0_32
-#define s_14408c2b0_1 s_1402fe490_32
+#define s_14408c2b0_1 s_1400f5270_32
 #define s_1440959a0_16 s_142fd10f0_32
 
 #define FD_SLOTS_class_1465a3030 FD_SLOTS_class_1465a3800
@@ -182,7 +182,7 @@ struct class_1465a3800;
 struct class_1465a3840;
 struct class_1465a3860;
 struct s_140150ab0_32;
-struct s_1402fe490_32;
+struct s_1400f5270_32;
 struct s_142fd10f0_32;
 struct s_142fd10f0_32;
 struct s_140003c30_33;
@@ -233,6 +233,7 @@ extern uint64_t g_146ca9008;
 extern uint64_t g_146ca9028;
 extern uint64_t g_146ca9208;
 extern uint64_t g_146ca9450;
+extern uint64_t g_146ca9470;
 extern uint64_t g_146cab168;
 extern uint64_t g_146cab1b8;
 extern uint64_t g_146cab208;
@@ -244,45 +245,45 @@ extern uint64_t g_146cab358;
 struct class_14659e650 *class_1465a3860__vf2(void);
 void *sub_144096a90(void *a1, void *a2, uint16_t a3);
 void *sub_144096c20(void *a1, void *a2, uint16_t a3);
-void sub_144096e30(void);
+struct class_1465a3840 *sub_144096e30(void);
 void sub_144096e90(uint64_t a1, struct class_1465a3840 *a2);
 struct class_14659e650 *class_1465a3840__vf2(void);
-void sub_144097100(void);
+struct class_1465a30b0 *sub_144097100(void);
 void sub_144097130(uint64_t a1, struct class_1465a30b0 *a2);
 struct class_14659e650 *class_1465a30b0__vf2(void);
-void sub_144097190(void);
+struct class_1465a3090 *sub_144097190(void);
 void sub_1440971c0(uint64_t a1, struct class_1465a3090 *a2);
 struct class_14659e650 *class_1465a3090__vf2(void);
-void sub_1440973d0(void);
+struct class_1465a3070 *sub_1440973d0(void);
 void sub_144097400(uint64_t a1, struct class_1465a3070 *a2);
 struct class_14659e650 *class_1465a3070__vf2(void);
-void sub_144097460(void);
+struct class_1465a3050 *sub_144097460(void);
 void sub_144097490(uint64_t a1, struct class_1465a3050 *a2);
 struct class_14659e650 *class_1465a3050__vf2(void);
-void sub_1440974f0(void);
+struct class_1465a3030 *sub_1440974f0(void);
 void sub_144097520(uint64_t a1, struct class_1465a3030 *a2);
 struct class_14659e650 *class_1465a3030__vf2(void);
-void sub_144097730(void);
+struct class_1465a3800 *sub_144097730(void);
 void sub_144097770(uint64_t a1, struct class_1465a3800 *a2);
 void *sub_1440977a0(void);
 uint64_t class_1465a2f80__vf7(void);
 struct class_14659e650 *class_1465a2f80__vf8(void);
 void *sub_1440979c0(void);
 int8_t sub_144097ba0(struct s_144097ba0_0 *a1, struct s_144097ba0_1 *a2);
-void sub_144097c20(struct class_1465a28e0 *a1);
+int32_t sub_144097c20(struct class_1465a28e0 *a1);
 uint64_t class_1465a2f30__vf7(void);
 struct class_14659e650 *class_1465a2f30__vf8(void);
 void *sub_144097c70(void);
 int8_t sub_144097e40(struct s_144097e40_0 *a1, struct s_144097e40_1 *a2);
 int8_t sub_144097e70(struct s_144097e70_0 *a1, struct s_144097e70_1 *a2);
-void sub_144097ea0(struct s_144097ea0_0 *a1);
+int32_t sub_144097ea0(struct s_144097ea0_0 *a1);
 uint64_t class_1465a2ee0__vf7(void);
 struct class_14659e650 *class_1465a2ee0__vf8(void);
 void *sub_144097ee0(void);
 uint64_t class_1465a2e90__vf7(void);
 struct class_14659e650 *class_1465a2e90__vf8(void);
 void *sub_144098180(void);
-void class_1465a2e78__vf1(void);
+struct class_14659e650 *class_1465a2e78__vf1(void);
 uint64_t class_1465a2e30__vf7(void);
 int32_t sub_1440983f0(struct class_1465a2e30 *a1);
 int8_t sub_144098440(struct s_144098440_0 *a1, struct s_144098440_1 *a2);
@@ -293,7 +294,7 @@ uint64_t sub_1440990b0(struct s_1440990b0_0 *a1, uint32_t a2);
 int8_t sub_144099150(void *a1, uint32_t a2);
 uint64_t sub_144099170(struct s_144099170_0 *a1, struct s_144099170_1 *a2);
 struct class_1465a2e30 *sub_144099230(struct class_1465a2e30 *a1, struct s_144099230_1 *a2);
-int8_t sub_144099260(struct s_144099260_0 *a1, struct s_144099260_1 *a2, uint64_t a3);
+void sub_144099260(struct s_144099260_0 *a1, struct s_144099260_1 *a2, uint64_t a3);
 void sub_1440993d0(struct s_1440993d0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

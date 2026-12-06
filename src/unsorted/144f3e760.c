@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/144f3e760.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/1400095e0.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/140014250.h"
@@ -14,7 +15,6 @@
 #include "unsorted/140080df0.h"
 #include "unsorted/1400b28f0.h"
 #include "unsorted/140155f70.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/1401fef90.h"
 #include "unsorted/140358c00.h"
@@ -118,16 +118,18 @@ int8_t sub_144f3e890(void)
 {
     struct s_144f3e890_32 *v1;
     uint64_t v2;
+    uint8_t v3;
 
     v1 = (struct s_144f3e890_32 *)sub_140040480(*(uint64_u *)&g_14a9b3e18, 0xd8f68cc);
     if (v1 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v1, 1)(v1, 0xd5cbb7e8)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0xd5cbb7e8)   != 0) {
         if (sub_1436f9800(v1->f0x58_32) != 0) {
             v2 = sub_1436f9ed0(v1->f0x24_32, v1->f0x988_64);
+            v3 = 1;
             if ((uint8_t)v2 != 0) {
-                return 1;
+                return v3;
             }
         }
     }

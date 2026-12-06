@@ -10,17 +10,17 @@
 
 struct class_1461bb870 *class_1461bb870::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_1461bb870_vtbl *)((void *)&g_1461bb870));
+    this->vt = (void *)&g_1461bb870;
     this->f0x8_64 = (uint64_t)&g_1461bb908;
     this->f0x10_64 = (uint64_t)&g_1461bb918;
     this->f0x18_64 = (uint64_t)&g_1461bb928;
     this->f0x20_64 = (uint64_t)&g_1461bb938;
     this->f0x28_64 = (uint64_t)&g_1461bb948;
     this->f0x50_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(((void *)(this->f0x60_64)));
-    sub_14232d3e0(((struct class_1461a9ca0 *)(this)));
+    sub_144fb0750(this->f0x60_64);
+    sub_14232d3e0(this);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 104);
     }
     return this;
 }

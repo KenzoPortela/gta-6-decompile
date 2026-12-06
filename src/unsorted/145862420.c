@@ -29,7 +29,7 @@ void sub_145862420(void *a1, struct s_1458624c0_1 *a2, uint32_t a3)
         v7 = (void *)v2->f0x0_64;
         if (v7 != NULL) {
             v8 = v7 + v3 * v2->f0x8_32;
-            if ((uint8_t)VCALL(v8, 3)(v8, v5, v6)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 3))(v8, v5, v6)   != 0) {
                 sub_1458624c0(local_2c, a2, a3);
                 *(uint64_u *)(v8 + 176) = *(uint64_u *)local_2c;
                 *(uint32_u *)(v8 + 184) = *(uint32_u *)&local_2c[8];

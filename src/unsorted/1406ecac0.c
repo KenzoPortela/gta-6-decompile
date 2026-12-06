@@ -7,7 +7,7 @@
 #include "unsorted/141b7bdd0.h"
 #include "unsorted/145385c20.h"
 
-int8_t sub_1406ecac0(void)
+void sub_1406ecac0(void)
 {
     struct s_1406ecac0_33 *v1, *v2, *v3;
     struct s_1406ecac0_34 *v4;
@@ -15,7 +15,6 @@ int8_t sub_1406ecac0(void)
     struct s_1406ecac0_37 *v6;
     struct s_1406ecac0_35 *v7;
     struct s_1406ecac0_32 *v8;
-    uint8_t v9;
 
     v1 = *(ptr_u *)&g_14ab7eb48;
     while (v1 != NULL) {
@@ -76,8 +75,7 @@ int8_t sub_1406ecac0(void)
             v1 = v3;
         }
     }
-    v9 = *(uint8_t *)&g_14ab7ec18;
-    *(uint8_t *)&g_14ab7ec19 = v9;
+    *(uint8_t *)&g_14ab7ec19 = *(uint8_t *)&g_14ab7ec18;
     *(uint8_t *)&g_14ab7ec18 = 0;
-    return v9;
+    return;
 }

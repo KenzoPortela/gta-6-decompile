@@ -14,6 +14,7 @@ int32_t sub_142cfba70(struct s_140088980_1 *a1, struct s_142cfba70_1 *a2)
 {
     uint64_t v1;
     struct s_142cfba70_32 *v2;
+    bool v3;
     uint8_t local_12[2];
 
     if (((a2 == NULL) | (a1 == NULL)) != 0) {
@@ -32,6 +33,7 @@ int32_t sub_142cfba70(struct s_140088980_1 *a1, struct s_142cfba70_1 *a2)
             a1 = (struct s_140088980_1 *)(uint64_t)(uint32_t)sub_140fd0ce0(v2->f0xfa4_32, v2->f0xfa8_64, 0xf62dec9d);
         }
     }
+    v3 = v2 != NULL;
     sub_140133500(*(uint8_t *)local_12, *(uint8_t *)&local_12[1]);
-    return ((uint64_t)v2 & 0xffffffffffffff00) | ((v2 != NULL) & (uint8_t)(uint64_t)a1);
+    return ((uint64_t)v2 & 0xffffffffffffff00) | (v3 & (uint8_t)(uint64_t)a1);
 }

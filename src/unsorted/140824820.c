@@ -31,7 +31,7 @@ void sub_140824860(struct s_140824860_0 *a1, struct class_14655f2f0 *a2, uint64_
     a1->f0x14_32 = 0x3f800000;
     a1->f0x28_32 = 0x3f800000;
     if (v1 != 0) {
-        sub_1408249e0(a1, a2, __noarg, 0);
+        sub_1408249e0(a1, a2, (uint8_t)a3, 0);
     } else {
         sub_1408248e0(a1, a2, a3, 0);
     }

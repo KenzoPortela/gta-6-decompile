@@ -15,7 +15,7 @@
 #include "unsorted/144d9f7c0.h"
 #include "unsorted/144e2c5b0.h"
 
-uint64_t sub_1434a7a40(struct class_146412310 *a1)
+void sub_1434a7a40(struct class_146412310 *a1)
 {
     uint128_t v1, v6, v7, v8;
     struct s_140066b50_0 *v2;
@@ -28,7 +28,7 @@ uint64_t sub_1434a7a40(struct class_146412310 *a1)
     uint8_t local_58[25];
 
     local_69 = 0;
-    ((void (*)(FD_ANYARGS))sub_1434ac710)(a1, &local_69,   &v1);
+    sub_1434ac710(a1, &local_69,   &v1);
     if ((a1->f0x1f4_8 & 1) != 0) {
         v2 = (struct s_140066b50_0 *)sub_1434a03a0(a1->f0x10_64);
         if (v2 != NULL) {
@@ -60,7 +60,7 @@ uint64_t sub_1434a7a40(struct class_146412310 *a1)
             a1->f0x1f9_8 = a1->f0x1f9_8 & 0x7f;
             a1->f0x1fa_8 = a1->f0x1fa_8 & 0xfd;
             sub_1434a03b0(a1, 0);
-            v9 = (struct s_1400b25e0_0 *)sub_1434a03a0(a1->f0x10_64);
+            v9 = (struct s_1400b25e0_0 *)sub_1434a03a0(a1->f0x10_64, 0);
             if ((uint8_t)sub_1401ff310(v9, 0x53ec80c8) != 0) {
                 sub_1400b25e0(v9, 0x53ec80c8);
             }
@@ -70,5 +70,6 @@ uint64_t sub_1434a7a40(struct class_146412310 *a1)
     *(uint64_u *)&local_58[16] = 0x3f00000000000000;
     *(uint8_t *)&local_58[24] = 2;
     sub_144e2d0f0(local_58, v1);
-    return sub_143499d20(a1, local_58);
+    sub_143499d20(a1, local_58);
+    return;
 }

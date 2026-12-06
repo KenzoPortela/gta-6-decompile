@@ -10,7 +10,7 @@
 uint64_t sub_145870f70(uint32_t a1)
 {
     *(uint64_u *)&g_14aad3d10 = sub_141ade3c0();
-    return ((uint64_t (*)(FD_ANYARGS))sub_145870fb0)(a1 < 32 ? (uint64_t)a1 * 96 + (uint64_t)g_14aa53888 : (uint64_t)&g_14aa4d490);
+    return sub_145870fb0(a1 < 32 ? (uint64_t)a1 * 96 + (uint64_t)g_14aa53888 : (uint64_t)&g_14aa4d490);
 }
 
 void sub_145870fb0(struct s_145870fb0_0 *a1)

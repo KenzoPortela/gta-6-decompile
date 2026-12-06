@@ -14,18 +14,18 @@ uint64_t sub_1420c0de0(void *a1, void *a2)
     if (a2 != NULL) {
         v1 = (void *)sub_144f97130(160);
         ((struct class_146681330 *)((struct class_146681330 *)v1))->ctor();
-        v2 = *(v256_u *)(((char *)(a2)) + 32);
-        v3 = *(v256_u *)(((char *)(a2)) + 64);
-        v4 = *(v256_u *)(((char *)(a2)) + 96);
-        *(v256_u *)(((char *)(v1)) + 16) = *(v256_u *)a2;
-        *(v256_u *)(((char *)(v1)) + 48) = v2;
-        *(v256_u *)(((char *)(v1)) + 80) = v3;
-        *(v256_u *)(((char *)(v1)) + 112) = v4;
-        *(uint32_u *)(((char *)(v1)) + 144) = 2;
+        v2 = *(v256_u *)(a2 + 32);
+        v3 = *(v256_u *)(a2 + 64);
+        v4 = *(v256_u *)(a2 + 96);
+        *(v256_u *)(v1 + 16) = *(v256_u *)a2;
+        *(v256_u *)(v1 + 48) = v2;
+        *(v256_u *)(v1 + 80) = v3;
+        *(v256_u *)(v1 + 112) = v4;
+        *(uint32_u *)(v1 + 144) = 2;
     } else {
         v1 = (void *)sub_144f97130(32);
-        class_146681060__ctor((struct class_146681060 *)v1);
-        *(uint128_t *)(((char *)(v1)) + 16) = *(uint128_t *)a1;
+        ((struct class_146681060 *)((struct class_146681060 *)v1))->ctor();
+        *(uint128_t *)(v1 + 16) = *(uint128_t *)a1;
     }
     return (uint64_t)v1;
 }

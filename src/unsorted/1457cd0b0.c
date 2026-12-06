@@ -5,20 +5,22 @@
 
 void sub_1457cd0b0(void *a1, uint32_t a2)
 {
-    void *v1, *v2, *v3;
+    uint64_t v1;
+    void *v2, *v3, *v4;
 
-    v1 = a1;
+    v1 = ((uint64_t)a2 << 4) + (uint64_t)a1;
+    v2 = a1;
     do {
-        v2 = *(ptr_u *)v1;
-        if (v2 != NULL) {
-            VCALL(v2, 0)(v2, 1);
-        }
-        v3 = *(ptr_u *)(v1 + 8);
+        v3 = *(ptr_u *)v2;
         if (v3 != NULL) {
             VCALL(v3, 0)(v3, 1);
         }
-        v1 = v1 + 16;
-    } while ((uint64_t)v1 != ((uint64_t)a2 << 4) + (uint64_t)a1);
+        v4 = *(ptr_u *)(v2 + 8);
+        if (v4 != NULL) {
+            VCALL(v4, 0)(v4, 1);
+        }
+        v2 = v2 + 16;
+    } while ((uint64_t)v2 != v1);
     if (a1 == NULL) {
         return;
     }

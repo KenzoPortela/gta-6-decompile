@@ -12,7 +12,7 @@ uint64_t sub_1420cc430(struct s_1420cc430_0 *a1, struct s_1401b82d0_0 *a2)
     void *v1;
     struct s_1420cc430_32 *v2, *v4;
     struct s_1401b8360_1 *v3;
-    uint32_t v5;
+    uint32_t v5, v6;
     uint128_t local_28;
 
     v1 = (void *)a1 + 64;
@@ -30,13 +30,12 @@ uint64_t sub_1420cc430(struct s_1420cc430_0 *a1, struct s_1401b82d0_0 *a2)
                 v2 = v4;
             } else {
                 if (v2 != NULL) {
-                    v2->f0x10_32 = v2->f0x10_32 + 1;
+                    v5 = atomic_add32((uint64_t)&v2->f0x10_32, 1);
                     v4 = (struct s_1420cc430_32 *)a1->f0x20_64;
                 }
                 if (v4 != NULL) {
-                    v5 = v4->f0x10_32;
-                    v4->f0x10_32 = v5 - 1;
-                    if (v5 == 1) {
+                    v6 = atomic_add32((uint64_t)&v4->f0x10_32, 0xffffffff);
+                    if (v6 == 1) {
                         VCALL(v4, 0)(v4, 1);
                     }
                 }

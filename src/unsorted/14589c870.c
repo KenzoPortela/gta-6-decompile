@@ -5,7 +5,6 @@
 #include "unsorted/140003730.h"
 #include "unsorted/14001ae10.h"
 #include "unsorted/14001c8c0.h"
-#include "unsorted/1401ea720.h"
 #include "unsorted/1401ef860.h"
 #include "unsorted/1401ff730.h"
 #include "unsorted/1413124e0.h"
@@ -26,23 +25,25 @@ void sub_14589c8a0(struct s_14589c960_0 *a1, struct s_14589c960_0 *a2, uint32_t 
 {
     struct class_1463d1380 *v1;
     bool v2;
-    uint64_t v3;
-    struct class_1463d1380 *v4;
+    struct s_14589c960_0 *v3;
+    uint64_t v4;
+    struct class_1463d1380 *v5;
 
     if (a2 == NULL) {
         return;
     }
     v1 = *(ptr_u *)&g_14ab7ef10;
-    if ((uint8_t)v1->vt->vf20(v1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))v1->vt->vf20)(v1)   != 0) {
         v2 = (uint8_t)a3 != 0;
+        v3 = v2 ? a2 : a1;
         sub_141bae480(a4, v2 ? (uint64_t)a1 : (uint64_t)a2, 0xc0f108d7);
-        sub_141bae480(a4, v2 ? (uint64_t)a2 : (uint64_t)a1, 0x7471f383);
+        sub_141bae480(a4, v3, 0x7471f383);
         sub_141bae480(a4, a2, 0x112cbc3d);
-        v3 = sub_14589c960(a2);
-        if (v3 != 0) {
-            v4 = *(ptr_u *)&g_14ab7ef10;
-            if ((uint8_t)v4->vt->vf20(v4, v3)   != 0) {
-                sub_141bae480(a4, v3, 0xa69f1bd3); return;
+        v4 = sub_14589c960(a2);
+        if (v4 != 0) {
+            v5 = *(ptr_u *)&g_14ab7ef10;
+            if (((uint8_t (*)(FD_ANYARGS))v5->vt->vf20)(v5, v4)   != 0) {
+                sub_141bae480(a4, v4, 0xa69f1bd3); return;
             }
         }
     }

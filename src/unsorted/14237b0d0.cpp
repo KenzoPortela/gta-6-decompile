@@ -6,21 +6,21 @@
 #include "unsorted/141958810.h"
 #include "unsorted/1422f0200.h"
 
-void sub_14237b0d0(uint64_t a1, struct class_1461aef30 *a2)
+uint64_t sub_14237b0d0(uint64_t a1, struct class_1461aef30 *a2)
 {
-    sub_14237b0e0(a2); return;
+    return sub_14237b0e0(a2);
 }
 
-void sub_14237b0e0(struct class_1461aef30 *a1)
+uint64_t sub_14237b0e0(struct class_1461aef30 *a1)
 {
-    ((struct class_1461aef30 *)(a1))->dtor(); return;
+    return ((struct class_1461aef30 *)(a1))->dtor();
 }
 
 struct class_1461c9fd0 *class_1461c9fd0::deleting_dtor(uint32_t a2)
 {
-    sub_14237b0e0(((struct class_1461aef30 *)(this)));
+    sub_14237b0e0(this);
     if (a2 != 0) {
-        sub_1400bc0e0(((uint64_t)(this)));
+        sub_1400bc0e0(this);
     }
     return this;
 }

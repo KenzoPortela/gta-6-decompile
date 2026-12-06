@@ -16,22 +16,23 @@
 #include "unsorted/1444898b0.h"
 #include "unsorted/1444b3e00.h"
 
-void sub_1458be450(struct s_1458be450_0 *a1)
+struct s_141bd52d0_16 *sub_1458be450(struct s_1458be450_0 *a1)
 {
     struct s_140117550_0 *v1;
     void *v2, *v3;
+    struct s_141bd52d0_16 *v4;
 
     v1 = (struct s_140117550_0 *)sub_140117500(0);
     v2 = (void *)a1 + 0x24a80;
     v3 = (void *)a1 + 0xb040;
     sub_1458be4c0(v3, v1, a1, v2);
     sub_1458be4c0((void *)a1 + 0x13900, v1, a1, v2);
-    sub_1458be4c0((void *)a1 + 0x1c1c0, v1, a1, v2);
+    v4 = (struct s_141bd52d0_16 *)sub_1458be4c0((void *)a1 + 0x1c1c0, v1, a1, v2);
     a1->f0xb030_64 = (uint64_t)v3;
-    return;
+    return v4;
 }
 
-void sub_1458be4c0(struct s_1458be4c0_0 *a1, struct s_140117550_0 *a2, struct s_141bd51b0_0 *a3, void *a4)
+struct s_141bd52d0_16 *sub_1458be4c0(struct s_1458be4c0_0 *a1, struct s_140117550_0 *a2, struct s_141bd51b0_0 *a3, void *a4)
 {
     uint8_t local_78[16];
     uint32_t local_4c;
@@ -63,6 +64,5 @@ void sub_1458be4c0(struct s_1458be4c0_0 *a1, struct s_140117550_0 *a2, struct s_
     *(uint32_u *)local_44 = *(uint32_u *)(a1->f0x8898_64 + 8);
     *(uint32_u *)&local_44[4] = *(uint32_u *)(a1->f0x88a0_64 + 8);
     *(uint32_u *)&local_44[8] = *(uint32_u *)(a1->f0x88a8_64 + 8);
-    sub_141bd52d0((void *)a1 + 0x8850, a2, local_44, 3, 1, 0, 0, 0x4e20);
-    return;
+    return (struct s_141bd52d0_16 *)sub_141bd52d0((void *)a1 + 0x8850, a2, local_44, 3, 1, 0, 0, 0x4e20);
 }

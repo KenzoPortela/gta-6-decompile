@@ -13,5 +13,5 @@ void class_1462eb3a0::vf1()
     if (v1 == NULL) {
         return;
     }
-    sub_142e860c0(((struct s_141fe4440_1 *)(v1->f0xd8_64)), 13); return;
+    sub_142e860c0(v1->f0xd8_64, 13); return;
 }

@@ -5,6 +5,9 @@
 
 void sub_144051e20(uint64_t a1, void *a2)
 {
+    void *v1;
+
+    v1 = a2 + 72;
     sub_144fb0780(a2 + 104);
-    sub_144fb0780(a2 + 72); return;
+    sub_144fb0780(v1); return;
 }

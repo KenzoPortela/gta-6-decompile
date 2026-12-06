@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1404b6c80.h"
-#include "unsorted/140013790.h"
+#include "unsorted/14002d460.h"
 #include "unsorted/14002fb50.h"
 #include "unsorted/140062d70.h"
 #include "unsorted/140062dd0.h"
@@ -16,9 +16,9 @@
 #include "unsorted/144ff1140.h"
 #include "unsorted/144ff3740.h"
 
-void sub_1404b6c80(struct s_1404b6c90_0 *a1, struct s_1404b6c90_1 *a2)
+uint64_t sub_1404b6c80(struct s_1404b6c90_0 *a1, struct s_1404b6c90_1 *a2)
 {
-    sub_1404b6c90(a1, a2); return;
+    return ((uint64_t)(sub_1404b6c90(a1, a2)));
 }
 
 struct class_146678bd0 *sub_1404b6c90(struct s_1404b6c90_0 *a1, struct s_1404b6c90_1 *a2)
@@ -39,12 +39,12 @@ struct class_146678bd0 *sub_1404b6c90(struct s_1404b6c90_0 *a1, struct s_1404b6c
     v3 = (struct class_146675980 *)sub_1401379f0(48);
     ((struct class_146675980 *)(v3))->ctor();
     sub_1404b6d70(((struct class_146675860 *)(v3)), ((struct class_14633ce90 *)(a2->f0x8_64)), 0);
-    sub_144ea3190(((struct class_146675d60 *)(v3)), ((struct class_146676680 *)(v2)));
+    ((uint64_t (*)(FD_ANYARGS))sub_144ea3190)(v3, v2, 0);
     v4 = (struct class_1466759b0 *)sub_1401379f0(56);
     ((struct class_1466759b0 *)(v4))->ctor(a1->f0x8_32);
     sub_1404b6dc0(v4, ((struct class_14633ce90 *)(a2->f0x8_64)));
     sub_144ea3190(((struct class_146675d60 *)(v4)), ((struct class_146676680 *)(v2)));
-    sub_144ff2930(((struct class_146676680 *)(v2)), ((struct class_146676680 *)(sub_144ff1d80(((struct s_1409f8970_34 *)(((char *)((void *)a1)) + (int32_t)a1->f0xc_32 + 12)), ((struct s_144ff1d80_1 *)(a2))))), 1);
+    sub_144ff2930(((struct class_146676680 *)(v2)), sub_144ff1d80(((struct s_1409f8970_34 *)(((char *)((void *)a1)) + (int32_t)a1->f0xc_32 + 12)), ((struct s_144ff1d80_1 *)(a2))), 1);
     return v2;
 }
 
@@ -57,7 +57,7 @@ void sub_1404b6d70(struct class_146675860 *a1, struct s_144ff22e0_0 *a2, void *a
 
 struct class_146675980 *class_146675980::ctor()
 {
-    class_146675860__ctor((struct class_146675860 *)this);
+    ((struct class_146675860 *)((struct class_146675860 *)this))->ctor();
     this->vt = ((struct class_146675980_vtbl *)((void *)&g_146675980));
     this->f0x28_64 = 0;
     return this;
@@ -78,7 +78,7 @@ void sub_1404b6de0(struct s_1404b6de0_0 *a1, struct class_1466759b0 *a2)
 
 struct class_1466759b0 *class_1466759b0::ctor(uint32_t a2)
 {
-    class_146675860__ctor((struct class_146675860 *)this);
+    ((struct class_146675860 *)((struct class_146675860 *)this))->ctor();
     this->vt = ((struct class_1466759b0_vtbl *)((void *)&g_1466759b0));
     this->f0x28_64 = 0;
     this->f0x30_32 = a2;

@@ -39,7 +39,7 @@ int32_t sub_141bc18d0(struct s_141bc18d0_0 *a1, struct class_1465b59c0 *a2)
                 return (rbx & 0xffffffffffffff00) | 1;
             }
             local_828 = 0;
-            ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2->f0x8_64,   &v5);
+            sub_144fc2180(0, a2->f0x8_64,   &v5);
             v6 = a1->f0x1e44_32;
             a1->f0x1e44_32 = v5;
             v7 = (uint32_t)v5;
@@ -47,9 +47,9 @@ int32_t sub_141bc18d0(struct s_141bc18d0_0 *a1, struct class_1465b59c0 *a2)
             v8 = sub_141de8eb0(a1);
             a1->f0x1e48_32 = (uint8_t)sub_1441dad80(a1->f0x1e58_32, v8, (uint32_t)v5, (void *)a1 + 7756);
             if ((uint32_t)v5 != v6) {
-                if ((uint8_t)a2->vt->vf1(a2)   == 0) {
+                if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf1)(a2)   == 0) {
                     v9 = 1;
-                } else if ((uint8_t)sub_1441dae60(a1, (uint32_t)a2->vt->vf2(a2), &local_828)   == 0) {
+                } else if ((uint8_t)sub_1441dae60(a1, ((uint32_t (*)(FD_ANYARGS))a2->vt->vf2)(a2), &local_828)   == 0) {
                     if (local_828 != 1) {
                         return 0;
                     }
@@ -57,7 +57,7 @@ int32_t sub_141bc18d0(struct s_141bc18d0_0 *a1, struct class_1465b59c0 *a2)
                     if ((a1->f0x1e48_8 & 8) == 0) {
                         return v10;
                     }
-                    if ((uint8_t)a2->vt->vf3(a2, a1->f0x1e4c_32)   == 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf3)(a2, a1->f0x1e4c_32)   == 0) {
                         return v10;
                     }
                     v9 = 1;

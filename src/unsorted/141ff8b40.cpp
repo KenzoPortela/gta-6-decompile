@@ -7,7 +7,10 @@
 
 void class_1463cc6a0::vf2()
 {
-    ((struct class_14651d140 *)((struct class_14651d140 *)this))->vf2();
-    this->f0x870_32 = this->f0x870_32 + 1;
+    struct class_1463cc6a0 *self = this;
+    uint32_t v1;
+
+    ((struct class_14651d140 *)((struct class_14651d140 *)self))->vf2();
+    v1 = atomic_add32((uint64_t)&self->f0x870_32, 1);
     return;
 }

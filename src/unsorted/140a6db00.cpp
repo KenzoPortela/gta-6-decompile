@@ -25,34 +25,34 @@ struct class_146546000 *class_146546000::ctor(struct s_14000a690_32 *a2)
     struct s_140a6db00_32 *v24;
     struct s_144e32150_1 *v25;
 
-    v1 = ((char *)((void *)this)) + 24;
-    this->vt = ((struct class_146546000_vtbl *)((void *)&g_146546000));
+    v1 = (void *)this + 24;
+    this->vt = (void *)&g_146546000;
     this->f0x10_64 = (uint64_t)&g_14abcdd98;
     ((struct class_14655e360 *)((struct class_14655e360 *)v1))->ctor();
     v2 = sub_144d9fa40(a2->f0x9c_32);
     v3 = (uint64_t)((uint32_t)*(uint8_t *)&g_14abc3b18 << 1) * 3;
     v4 = (void *)(v2 + v3);
-    v5 = *(uint8_t *)(((char *)(v4)) + 24);
+    v5 = *(uint8_t *)(v4 + 24);
     if (v5 != 30) {
         v6 = v5;
     } else {
-        v7 = *(uint8_t *)(((char *)(v4)) + 25);
+        v7 = *(uint8_t *)(v4 + 25);
         if (v7 != 30) {
             v6 = v7;
         } else {
-            v8 = *(uint8_t *)(((char *)(v4)) + 26);
+            v8 = *(uint8_t *)(v4 + 26);
             if (v8 != 30) {
                 v6 = v8;
             } else {
-                v9 = *(uint8_t *)(((char *)(v4)) + 27);
+                v9 = *(uint8_t *)(v4 + 27);
                 if (v9 != 30) {
                     v6 = v9;
                 } else {
-                    v10 = *(uint8_t *)(((char *)(v4)) + 28);
+                    v10 = *(uint8_t *)(v4 + 28);
                     if (v10 != 30) {
                         v6 = v10;
                     } else {
-                        v11 = *(uint8_t *)(((char *)(v4)) + 29);
+                        v11 = *(uint8_t *)(v4 + 29);
                         if (v11 == 30) {
                             v12 = 0;
                             goto L_b8;
@@ -70,27 +70,27 @@ L_b8:
     v13 = sub_144d9fa40(a2->f0x9c_32);
     v14 = (uint64_t)((uint32_t)*(uint8_t *)&g_14ab83d80 << 1) * 3;
     v15 = (void *)(v13 + v14);
-    v16 = *(uint8_t *)(((char *)(v15)) + 24);
+    v16 = *(uint8_t *)(v15 + 24);
     if (v16 != 30) {
         v17 = v16;
     } else {
-        v18 = *(uint8_t *)(((char *)(v15)) + 25);
+        v18 = *(uint8_t *)(v15 + 25);
         if (v18 != 30) {
             v17 = v18;
         } else {
-            v19 = *(uint8_t *)(((char *)(v15)) + 26);
+            v19 = *(uint8_t *)(v15 + 26);
             if (v19 != 30) {
                 v17 = v19;
             } else {
-                v20 = *(uint8_t *)(((char *)(v15)) + 27);
+                v20 = *(uint8_t *)(v15 + 27);
                 if (v20 != 30) {
                     v17 = v20;
                 } else {
-                    v21 = *(uint8_t *)(((char *)(v15)) + 28);
+                    v21 = *(uint8_t *)(v15 + 28);
                     if (v21 != 30) {
                         v17 = v21;
                     } else {
-                        v22 = *(uint8_t *)(((char *)(v15)) + 29);
+                        v22 = *(uint8_t *)(v15 + 29);
                         if (v22 == 30) {
                             v23 = 0;
                             goto L_b16;
@@ -110,7 +110,7 @@ L_b16:
     if (v24 != NULL) {
         v25 = (struct s_144e32150_1 *)v24->f0x80_64;
         if (v25 != NULL) {
-            sub_144e32150(((struct class_14655e3d0 *)(v1)), v25);
+            sub_144e32150(v1, v25);
         }
     }
     return this;

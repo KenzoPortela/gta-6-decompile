@@ -63,8 +63,8 @@ void sub_1452bde40(struct s_1452bde40_0 *a1)
             }
         }
         v4 = v4 + 1;
-        if (v4 >= v5) break;
         v3 = v3 + 16;
+        if (v4 >= v5) break;
     }
     return;
 }

@@ -5,28 +5,30 @@
 #include "unsorted/14005bce0.h"
 #include "unsorted/140066af0.h"
 
-void class_146480500::vf10(struct s_14005bce0_47 *a2)
+uint64_t class_146480500::vf10(struct s_14005bce0_47 *a2)
 {
     uint32_t v1;
-    void *v2, *v3;
-    struct s_143632a40_32 *v4;
-    uint64_t v5;
+    void *v2, *v3, *v4;
+    struct s_143632a40_32 *v5;
+    uint64_t v6;
 
     v1 = this->f0x2c_32;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = (void *)this->f0x30_64;
-    v3 = v2;
+    v3 = (void *)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
+    v4 = v2 + ((uint64_t)v1 << 3);
     do {
-        v4 = ((struct s_140014c60_34 *)(*(ptr_u *)v3));
-        if (v4 == NULL) goto continue_b5;
-        v5 = v4->f0x18_64;
-        if (v5 != 0) {
-            if ((uint8_t)((fn_t)a2->f0x50_64)(((uint64_t)a2 + 15) & 0xfffffffffffffff0, v5)   == 0) break;
+        v5 = *(ptr_u *)v2;
+        if (v5 == NULL) goto continue_b5;
+        v6 = v5->f0x18_64;
+        if (v6 != 0) {
+            v5 = (struct s_143632a40_32 *)((fn_t)a2->f0x50_64)(v3, v6);
+            if ((uint8_t)(uint64_t)v5 == 0) break;
         }
     continue_b5:
-        v3 = ((char *)(v3)) + 8;
-    } while ((uint64_t)v3 != (uint64_t)v2 + ((uint64_t)v1 << 3));
-    return;
+        v2 = v2 + 8;
+    } while (v2 != v4);
+    return (uint64_t)v5;
 }

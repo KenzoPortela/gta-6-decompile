@@ -18,7 +18,7 @@ void class_1463cbb20::vf12()
     if (this->f0x137_8 != 1) {
         return;
     }
-    if ((uint8_t)this->vt->vf19(this)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf19)(this)   == 0) {
         return;
     }
     v1 = this->f0x18_32;
@@ -26,7 +26,7 @@ void class_1463cbb20::vf12()
     if (v2 == 0x1ffff) {
         return;
     }
-    v3 = ((struct s_14000b5b0_33 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
+    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
         return;
     }
@@ -36,11 +36,11 @@ void class_1463cbb20::vf12()
     }
     v5 = v3->f0x30_32;
     if ((v4 & v5) == v5 && v3->f0x0_64 != 0) {
-        if ((uint8_t)this->vt->vf3(this)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf3)(this)   != 0) {
             this->f0x4d4_32 = 4;
             sub_14008e810(this, 0);
             v6 = this->f0x18_32;
-            v7 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3))));
+            v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));
             v8 = v6 & 0x1ffff;
             v9 = v7->f0x30_32;
             v10 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));

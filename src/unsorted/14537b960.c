@@ -18,7 +18,7 @@
 void sub_14537b960(struct s_14537b960_0 *a1)
 {
     uint32_t v1, v12, v13;
-    uint64_t v2, v3, v6, v20;
+    uint64_t v2, v3, v6, v20, v21;
     uint8_t v4, v5, v7;
     float v8, v9, v10, v11, v14, v16;
     uint128_t v15, v17;
@@ -92,10 +92,11 @@ L_b6:
         return;
     }
     v19 = (void *)a1->f0x38_64;
-    v20 = 0;
-    while (*(uint8_t *)(v19 + v20 + 12) != 1) {
-        v20 = v20 + 16;
-        if ((uint32_t)v18 << 4 == v20) {
+    v20 = (uint32_t)v18 << 4;
+    v21 = 0;
+    while (*(uint8_t *)(v19 + v21 + 12) != 1) {
+        v21 = v21 + 16;
+        if (v20 == v21) {
             return;
         }
     }

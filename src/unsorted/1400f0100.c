@@ -6,7 +6,7 @@
 #include "unsorted/140013e80.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_1400f0100(struct s_1400f0100_0 *a1, uint32_t a2, struct s_1400f0100_2 *a3)
+void sub_1400f0100(struct s_1400f0100_0 *a1, uint32_t a2, struct s_1400f0100_2 *a3)
 {
     uint32_t v1, v5, v9, v12, v13;
     void *v2, *v3, *v4, *v6, *v11, *v14;
@@ -16,7 +16,7 @@ int32_t sub_1400f0100(struct s_1400f0100_0 *a1, uint32_t a2, struct s_1400f0100_
 
     v1 = a1->f0x14c_32;
     if (v1 == 0) {
-        return v1;
+        return;
     }
     v2 = (void *)a1->f0x150_64;
     v3 = (void *)a3 + 16;
@@ -62,5 +62,5 @@ int32_t sub_1400f0100(struct s_1400f0100_0 *a1, uint32_t a2, struct s_1400f0100_
         v2 = v2 + 32;
         v4 = v4 + 32;
     } while ((uint64_t)v2 != ((uint64_t)v5 << 5) + (uint64_t)v6);
-    return v5;
+    return;
 }

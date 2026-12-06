@@ -86,10 +86,10 @@ int8_t sub_1403ac8e0(struct s_1403ac8e0_0 *a1)
     if ((uint8_t)sub_144def740(v3->f0x10_32, 1) != 0) {
         return 0;
     }
-    if ((uint8_t)sub_144e238f0(v1) != 0) {
+    if ((uint8_t)((int32_t (*)(FD_ANYARGS))sub_144e238f0)(v1, 1)   != 0) {
         return 0;
     }
-    if ((uint8_t)sub_14523a420(a1) == 0) {
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_14523a420)(a1, 1)   == 0) {
         return 0;
     }
     v4 = (struct s_1403ac8e0_33 *)sub_144fdf400(a1->f0x9c_32);

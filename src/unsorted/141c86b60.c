@@ -4,9 +4,9 @@
 
 int8_t sub_141c86b60(void *a1, int32_t a2)
 {
-    uint64_t v1, v3, v5, v7, v10, v14;
-    uint32_t v2, v13, v16;
-    uint8_t v4, v8, v9, v12, v15;
+    uint64_t v1, v3, v5, v7, v10, v14, v15;
+    uint32_t v2, v13, v17;
+    uint8_t v4, v8, v9, v12, v16;
     bool v6;
     void *v11;
 
@@ -93,20 +93,21 @@ int8_t sub_141c86b60(void *a1, int32_t a2)
         if (v13 > 13) {
             return 0;
         }
-        v14 = 0;
+        v14 = (uint32_t)v1 & 0x1f;
+        v15 = 0;
         v3 = v13;
         do {
-            v15 = *(uint8_t *)(a1 + v14);
-            v3 = (v3 & 0xffffffffffffff00) | v15;
-            if ((uint8_t)(v3 - 48) < 10 || (uint8_t)((v15 & 0xdf) - 65) < 26) goto continue_b11;
-            v16 = (uint32_t)v15 - 32;
-            if (v16 > 63 || !(((uint64_t)0x8000000000002001 >> ((uint64_t)v16 & 0x3f)) & 1)) {
+            v16 = *(uint8_t *)(a1 + v15);
+            v3 = (v3 & 0xffffffffffffff00) | v16;
+            if ((uint8_t)(v3 - 48) < 10 || (uint8_t)((v16 & 0xdf) - 65) < 26) goto continue_b11;
+            v17 = (uint32_t)v16 - 32;
+            if (v17 > 63 || !(((uint64_t)0x8000000000002001 >> ((uint64_t)v17 & 0x3f)) & 1)) {
                 return 0;
             }
             v3 = 0;
         continue_b11:
-            v14 = v14 + 1;
-        } while (((uint32_t)v1 & 0x1f) != v14);
+            v15 = v15 + 1;
+        } while (v14 != v15);
     }
     return (v3 & 0xffffffffffffff00) | 1;
 }

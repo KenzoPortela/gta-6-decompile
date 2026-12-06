@@ -11,7 +11,7 @@ struct s_145a7ce20_16 *sub_145a7ce20(struct s_145a7ce20_0 *a1, struct s_140bdbfb
     struct s_145a7ce20_16 *v1;
     uint128_t v2;
 
-    v1 = (struct s_145a7ce20_16 *)((uint64_t (*)(FD_ANYARGS))sub_140aa0b20)(a1, ((uint64_t)a3 << 3) + 80, a1->f0x0_8,   &v2);
+    v1 = (struct s_145a7ce20_16 *)sub_140aa0b20(a1, ((uint64_t)a3 << 3) + 80, a1->f0x0_8,   &v2);
     if (v1 != NULL) {
         *(uint128_u *)v1 = v_eq32x4(v2, v2);
         v1->f0x10_32 = 6;

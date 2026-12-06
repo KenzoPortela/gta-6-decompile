@@ -7,7 +7,7 @@
 #include "unsorted/14040dae0.h"
 #include "unsorted/144f97130.h"
 
-void class_1463854a0::vf1(void *a2, struct s_140050480_35 *a3, uint16_t a4, uint16_t a5)
+struct class_146385f90 *class_1463854a0::vf1(void *a2, struct s_140050480_35 *a3, uint16_t a4, uint16_t a5)
 {
     uint16_t v1;
     struct class_146385f90 *v2;
@@ -18,5 +18,5 @@ void class_1463854a0::vf1(void *a2, struct s_140050480_35 *a3, uint16_t a4, uint
         ((struct class_1463854c0 *)((struct class_1463854c0 *)v2))->ctor(*(uint32_u *)a2, a3, ((struct class_146385460 *)(this)), a4, v1);
         v2->vt = ((struct class_146385f90_vtbl *)((void *)&g_146385f90));
     }
-    return;
+    return v2;
 }

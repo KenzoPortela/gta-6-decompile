@@ -6,11 +6,11 @@
 #include "unsorted/14072e550.h"
 #include "unsorted/144dcc370.h"
 
-int32_t sub_144ebb050(struct s_144ebb050_0 *a1)
+void sub_144ebb050(struct s_144ebb050_0 *a1)
 {
-    uint32_t v1, v2, v10, v13;
+    uint32_t v1, v10, v14;
+    uint64_t v2, v4, v6, v7, v8, v9, v12, v13;
     void *v3;
-    uint64_t v4, v6, v7, v8, v9, v12;
     int32_t v5, v11;
     uint8_t local_468[36];
     uint8_t local_444[1060];
@@ -18,10 +18,10 @@ int32_t sub_144ebb050(struct s_144ebb050_0 *a1)
     *(uint32_u *)&local_444[1056] = 0;
     v1 = a1->f0x68_32;
     if (v1 == 0) {
-        v2 = a1->f0x68_32;
-        a1->f0x68_32 = 0;
-        return v2;
+        (void)(atomic_xchg32((uint64_t)&a1->f0x68_32, 0));
+        return;
     }
+    v2 = (uint64_t)a1 + ((uint64_t)v1 << 3) + 108;
     v3 = (void *)a1 + 108;
     do {
         v4 = *(uint64_u *)v3;
@@ -46,19 +46,19 @@ int32_t sub_144ebb050(struct s_144ebb050_0 *a1)
         *(uint64_u *)(local_468 + ((int64_t)v5 << 3) + 36) = v4;
     continue_144ebb0fe:
         v3 = v3 + 8;
-    } while ((uint64_t)v3 != (uint64_t)a1 + ((uint64_t)v1 << 3) + 108);
+    } while ((uint64_t)v3 != v2);
     v11 = *(uint32_u *)&local_444[1056];
     if (v11 != 0) {
-        v12 = (uint64_t)local_444;
+        v12 = (uint64_t)local_468 + ((int64_t)v11 << 3) + 36;
+        v13 = (uint64_t)local_444;
         do {
-            v13 = *(uint32_u *)v12;
-            sub_144ebb160(sub_144dccaf0(*(uint32_u *)(v12 + 4)), v13);
-            v12 = v12 + 8;
-        } while (v12 != (uint64_t)local_468 + ((int64_t)v11 << 3) + 36);
+            v14 = *(uint32_u *)v13;
+            sub_144ebb160(sub_144dccaf0(*(uint32_u *)(v13 + 4)), v14);
+            v13 = v13 + 8;
+        } while (v13 != v12);
     }
-    v2 = a1->f0x68_32;
-    a1->f0x68_32 = 0;
-    return v2;
+    (void)(atomic_xchg32((uint64_t)&a1->f0x68_32, 0));
+    return;
 }
 
 void sub_144ebb160(struct s_144ebb160_0 *a1, uint32_t a2)

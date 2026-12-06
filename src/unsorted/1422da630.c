@@ -32,19 +32,20 @@ int32_t sub_1422da630(struct s_1422da630_0 *a1, struct class_1461b9f10 *a2)
 
 int32_t sub_1422da6a0(uint32_t a1, void *a2, struct class_1461b9f10 *a3)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a1 == 0) {
         v1 = 0;
     } else {
-        v2 = 0;
+        v2 = ((uint64_t)a1 << 3) - 8;
+        v3 = 0;
         for (;;) {
-            v1 = sub_1422da6f0(*(uint64_u *)(a2 + v2), a3);
+            v1 = sub_1422da6f0(*(uint64_u *)(a2 + v3), a3);
             if ((uint8_t)v1 != 0) {
                 return v1;
             }
-            if (((uint64_t)a1 << 3) - 8 != v2) {
-                v2 = v2 + 8;
+            if (v2 != v3) {
+                v3 = v3 + 8;
             } else {
                 break;
             }
@@ -105,7 +106,7 @@ void sub_1422da760(struct s_1422da760_0 *a1, struct class_1461b9f10 *a2)
         v3 = a1->f0x2c_32 - 1;
     }
     a1->f0x2c_32 = v3;
-    sub_144d9c130(v5); return;
+    sub_144d9c130(v5, 16); return;
 }
 
 void sub_1422da800(struct s_1422be0e0_0 *a1, struct class_1461b9f10 *a2)

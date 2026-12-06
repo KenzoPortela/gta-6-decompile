@@ -28,7 +28,7 @@ struct class_146532670 { union { struct class_146532670_vtbl *vt; uint64_t f0x0_
 int32_t vf86(struct s_140001440_32 *a2); int32_t vf97(struct s_1400016d0_33 *a2); struct class_146532670 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146532670) == 1040, "");
+_Static_assert(sizeof(struct class_146532670) == 1640, "");
 struct s_1426e4280_35 {
     uint8_t _pad_0x0[952];
     uint32_t f0x3b8_32;

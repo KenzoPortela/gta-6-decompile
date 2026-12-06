@@ -5,10 +5,11 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/14046ac80.h"
 
-void sub_14142f440(struct s_14142f440_0 *a1)
+int32_t sub_14142f440(struct s_14142f440_0 *a1)
 {
     struct s_14142f440_32 *v1;
-    uint64_t v2, v3, v4, v5, v6;
+    uint64_t v2, v3, v4, v5;
+    int64_t v6;
     uint64_t local_10;
 
     v1 = (struct s_14142f440_32 *)a1->f0x0_64;
@@ -26,26 +27,27 @@ void sub_14142f440(struct s_14142f440_0 *a1)
     }
     v6 = sub_14142f4d0(v3 + 8, v1->f0x8_32, v1->f0x10_32);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v6;
-    return;
+    return v6;
 }
 
 int32_t sub_14142f4d0(struct s_14142f4d0_0 *a1, uint32_t a2, uint32_t a3)
 {
-    uint32_t v1;
-    uint64_t v2, v3;
-    int64_t v4, v5, v6;
+    int32_t v1;
+    uint32_t v2;
+    uint64_t v3, v4;
+    int64_t v5, v6;
 
+    v1 = a3 - a2;
     if (a3 == a2) {
-        v1 = a2;
+        v2 = a2;
     } else {
-        v2 = a1->f0x8_64;
-        v3 = (uint64_t)(uint32_t)v2 * 0x5cdcfaa7 + (v2 >> 32);
-        a1->f0x8_64 = v3;
-        v4 = (uint32_t)v3 & 0x7fffffff;
-        v5 = (int32_t)(a3 - a2);
-        v6 = v4 / v5;
+        v3 = a1->f0x8_64;
+        v4 = (uint64_t)(uint32_t)v3 * 0x5cdcfaa7 + (v3 >> 32);
+        a1->f0x8_64 = v4;
+        v5 = (uint32_t)v4 & 0x7fffffff;
+        v6 = v5 / v1;
         if ((int32_t)v6 != v6) __trap("de");
-        v1 = a2 + (uint32_t)(v4 % v5);
+        v2 = a2 + (uint32_t)(v5 % v1);
     }
-    return v1;
+    return v2;
 }

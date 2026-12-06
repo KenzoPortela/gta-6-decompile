@@ -11,8 +11,10 @@ void sub_141d0d970(struct s_141d0d970_0 *a1, void *a2)
 {
     uint32_t v1, v6, v8, v9;
     void *v2, *v4;
-    uint64_t v3, v5, v10, v11;
+    uint64_t v3, v5, v10, v12;
     struct s_141d0d970_32 *v7;
+    uint8_t v11;
+    bool v13;
     uint8_t local_38[16];
 
     *(uint128_t *)local_38 = 0;
@@ -35,10 +37,12 @@ void sub_141d0d970(struct s_141d0d970_0 *a1, void *a2)
         if ((~v9 & v7->f0x30_32) != 0) goto continue_b9;
         if ((v9 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b9;
         v10 = v7->f0x0_64;
-        v11 = v8 * v7->f0x8_32 + v10;
+        v11 = a2 == NULL;
+        v12 = v8 * v7->f0x8_32 + v10;
+        v13 = v12 == (uint64_t)a2;
         if (v10 == 0) goto continue_b9;
-        if (((a2 == NULL) | (v11 == (uint64_t)a2)) != 0) {
-            sub_145a8bc80(a1, v11);
+        if ((v11 | v13) != 0) {
+            sub_145a8bc80(a1, v12);
         }
     continue_b9:
         v5 = v5 + 4;

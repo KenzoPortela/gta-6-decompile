@@ -38,16 +38,14 @@ int32_t sub_1454e85f0(struct s_1454e85f0_0 *a1, uint8_t a2)
         v5 = v4->f0x4088_32;
         for (;;) {
             if ((v5 & 0x1ff0000) == 0) {
-                v6 = v4->f0x4088_32;
+                v6 = atomic_cas32((uint64_t)&v4->f0x4088_32, v5, v5 + 1);
                 v7 = v5 == v6;
-                v4->f0x4088_32 = v7 ? v5 + 1 : v6;
                 if (v7) break;
                 v5 = v7 ? (uint64_t)v5 : (uint64_t)v6;
             } else {
                 v8 = v5;
-                v9 = v4->f0x4088_32;
+                v9 = atomic_cas32((uint64_t)&v4->f0x4088_32, v5, v5 + 256);
                 v10 = v5 == v9;
-                v4->f0x4088_32 = v10 ? v5 + 256 : v9;
                 if (v5 != v9) {
                     v5 = v10 ? v8 : (uint64_t)v9;
                     continue;
@@ -60,9 +58,8 @@ int32_t sub_1454e85f0(struct s_1454e85f0_0 *a1, uint8_t a2)
                         pause();
                         v11 = v4->f0x4090_64;
                     } else {
-                        v14 = v4->f0x4090_64;
+                        v14 = atomic_cas64((uint64_t)&v4->f0x4090_64, (uint64_t)v11, (uint64_t)(v11 + -4294967296));
                         v15 = v11 == v14;
-                        v4->f0x4090_64 = v15 ? v11 + -4294967296 : v14;
                         v16 = v15 ? v11 : v14;
                         if (v11 == v16) goto L_b16;
                         v11 = v16;
@@ -75,9 +72,8 @@ int32_t sub_1454e85f0(struct s_1454e85f0_0 *a1, uint8_t a2)
                     for (; v17 <= 4294967295; v17 = local_48) {
                         if ((uint8_t)sub_140006180((void *)v4 + 0x4090, 1, &local_48) != 0) goto L_b16;
                     }
-                    v18 = v4->f0x4090_64;
+                    v18 = atomic_cas64((uint64_t)&v4->f0x4090_64, (uint64_t)v17, (uint64_t)(v17 + -4294967296));
                     v19 = v17 == v18;
-                    v4->f0x4090_64 = v19 ? v17 + -4294967296 : v18;
                     v17 = v19 ? v17 : v18;
                 } while (local_48 != (uint64_t)v17);
             L_b16:

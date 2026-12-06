@@ -9,8 +9,8 @@
 
 struct s_1450bc1b0_0 *sub_1424322d0(struct s_1450bc1b0_0 *a1)
 {
-    uint64_t v1, v2, v3, v4;
-    struct s_1452e2b10_0 *v5;
+    uint64_t v1, v2, v3, v4, v5;
+    struct s_1452e2b10_0 *v6;
 
     v1 = *(uint32_u *)&g_14759493c - 1;
     v2 = v1 << 4;
@@ -20,11 +20,12 @@ struct s_1450bc1b0_0 *sub_1424322d0(struct s_1450bc1b0_0 *a1)
     }
     *(uint32_u *)&g_14759493c = v1;
     v3 = v1 << 4;
-    v4 = v3 + (uint64_t)g_147594948;
-    v5 = *(ptr_u *)v4;
-    if (v5 != NULL) {
-        sub_1452e2b10(v5, *(uint16_u *)(g_147594940 + v3));
+    v4 = v3 + (uint64_t)g_147594940;
+    v5 = v3 + (uint64_t)g_147594948;
+    v6 = *(ptr_u *)v5;
+    if (v6 != NULL) {
+        sub_1452e2b10(v6, *(uint16_u *)v4);
     }
-    *(uint64_u *)v4 = 0;
+    *(uint64_u *)v5 = 0;
     return a1;
 }

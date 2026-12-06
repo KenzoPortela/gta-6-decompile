@@ -6,7 +6,7 @@
 #include "unsorted/144561450.h"
 #include "unsorted/145182060.h"
 
-int32_t sub_1402ba3f0(void *a1, struct s_145183cc0_1 *a2, struct s_1402ba3f0_2 *a3, void *a4, uint64_t a5, uint8_t a6)
+void sub_1402ba3f0(void *a1, struct s_145183cc0_1 *a2, struct s_1402ba3f0_2 *a3, void *a4, uint64_t a5, uint8_t a6)
 {
     void *v1;
     uint64_t v2, v3;
@@ -29,5 +29,5 @@ int32_t sub_1402ba3f0(void *a1, struct s_145183cc0_1 *a2, struct s_1402ba3f0_2 *
     v5 = local_78;
     v6 = v_shuffle32x4(v_fadd32x4(v5, u128(0x3f8000003f800000, 0x3f8000003f800000)), v_fsub32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v5), 0, 5, 2, 7);
     *(uint128_t *)a1 = v_fmul32x4(v_fmul32x4(v_shuffle64x2(v4, v4, 0, 0), u128(0x3f0000003f000000, 0x3f0000003f000000)), v_shuffle32x4(v6, v6, 0, 3, 6, 5));
-    return v2;
+    return;
 }

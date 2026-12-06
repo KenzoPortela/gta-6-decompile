@@ -29,7 +29,7 @@ void sub_141d8e4d0(void)
     if (v2 == NULL || (uint32_t)v1 != 0) {
         __trap("bp");
     }
-    if ((int32_t)VCALL(v2, 8)(v2, 0x2000000)   > -1) {
+    if (((int32_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2, 0x2000000)   > -1) {
         sub_145a5ae50(); return;
     }
     __trap("bp");

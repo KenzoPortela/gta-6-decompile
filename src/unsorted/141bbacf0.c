@@ -23,9 +23,9 @@ uint64_t sub_141bbacf0(struct s_141bbacf0_0 *a1, uint8_t a2, uint8_t a3, float a
     struct s_145299b70_0 *v2;
     struct s_141bbacf0_32 *v3;
     struct s_141bbacf0_33 *v4;
-    uint8_t v5, v7, v9, v10;
-    uint64_t v6, v8, v12;
-    uint128_t v11, v13;
+    uint8_t v5, v7, v10, v11;
+    uint64_t v6, v8, v9, v13;
+    uint128_t v12, v14;
     uint8_t local_80[17];
     uint8_t local_68[32];
 
@@ -48,17 +48,18 @@ uint64_t sub_141bbacf0(struct s_141bbacf0_0 *a1, uint8_t a2, uint8_t a3, float a
                 v5 = 0;
             } else {
                 v7 = ~v3->f0x7e8_8;
+                v8 = (v6 & 0xffffffffffffff00) | v7;
                 if ((v7 & 5) == 0) {
-                    return (v6 & 0xffffffffffffff00) | v7;
+                    return v8;
                 }
                 v5 = 1;
             }
         }
-        v8 = sub_1408f0f80(a1, 0);
-        if ((uint8_t)v8 == 0) {
-            return v8;
+        v9 = sub_1408f0f80(a1, 0);
+        if ((uint8_t)v9 == 0) {
+            return v9;
         }
-        v9 = a5;
+        v10 = a5;
         *(ptr_u *)local_80 = a1;
         *(uint8_t *)&local_80[8] = a3;
         *(uint8_t *)&local_80[9] = v5;
@@ -67,24 +68,24 @@ uint64_t sub_141bbacf0(struct s_141bbacf0_0 *a1, uint8_t a2, uint8_t a3, float a
         *(ptr_u *)&local_68[8] = (void *)sub_14384eae0;
         *(ptr_u *)&local_68[16] = (void *)sub_141b7b630;
         *(ptr_u *)&local_68[24] = (void *)sub_140004380;
-        *(uint8_t *)&local_80[16] = v9;
+        *(uint8_t *)&local_80[16] = v10;
         sub_1402e5b80(4, local_68);
     }
-    v10 = a6;
+    v11 = a6;
     if (a2 != 0) {
-        v11 = 0x3f800000;
+        v12 = 0x3f800000;
     } else {
-        v11 = 0;
+        v12 = 0;
     }
-    v12 = sub_145299b70(v2, v11, 0);
-    if (v10 == 0) {
-        return v12;
+    v13 = sub_145299b70(v2, v12, 0);
+    if (v11 == 0) {
+        return v13;
     }
     if (a3 != 0) {
-        v13 = 0x3f800000;
+        v14 = 0x3f800000;
     } else {
-        v13 = 0;
+        v14 = 0;
     }
-    v2 = (struct s_145299b70_0 *)sub_1402edd00(v2, v13);
+    v2 = (struct s_145299b70_0 *)sub_1402edd00(v2, v14);
     return (uint64_t)v2;
 }

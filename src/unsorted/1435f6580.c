@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1435f6580.h"
 
-void sub_1435f6580(void *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+uint64_t sub_1435f6580(void *a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     void *v1;
     v256_t v2;
@@ -24,6 +24,5 @@ void sub_1435f6580(void *a1, uint64_t a2, uint64_t a3, uint64_t a4)
     *(uint128_t *)&local_48[48] = v_shuffle32x4(v_shuffle32x4(v4, v_fmuladd32x4(v_fneg32x4(v7), u128(0x4200000042000000, 0x4200000042000000), v4), 4, 5, 2, 3), ((uint128_t)v8 << 64) | v8, 0, 1, 2, 4);
     *(uint128_t *)&local_48[16] = v_shuffle32x4(v5, *(uint128_u *)&local_48[16], 0, 1, 2, 7);
     *(uint128_t *)&local_48[32] = v_shuffle32x4(v6, *(uint128_u *)&local_48[32], 0, 1, 2, 7);
-    VCALL(v1, 46)(v1, local_48, 1, 1, 0);
-    return;
+    return VCALL(v1, 46)(v1, local_48, 1, 1, 0);
 }

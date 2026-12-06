@@ -7,22 +7,23 @@
 #include "unsorted/1418a98d0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_141b5cfe0(struct s_141b5cfe0_0 *a1)
+struct s_1406b19e0_16 *sub_141b5cfe0(struct s_141b5cfe0_0 *a1)
 {
     struct s_141b5cfe0_32 *v1;
-    uint64_t v2;
+    struct s_1406b19e0_16 *v2;
 
     v1 = (struct s_141b5cfe0_32 *)a1->f0x0_64;
-    v2 = sub_141b5d010(v1->f0x0_64, v1->f0x8_64, v1->f0x10_64);
-    *(uint64_u *)a1->f0x8_64 = v2;
-    return;
+    v2 = (struct s_1406b19e0_16 *)sub_141b5d010(v1->f0x0_64, v1->f0x8_64, v1->f0x10_64);
+    *(ptr_u *)a1->f0x8_64 = v2;
+    return v2;
 }
 
-uint64_t sub_141b5d010(struct s_141b5d010_0 *a1, struct s_141b5d010_1 *a2, struct s_141b5d010_2 *a3)
+struct s_1406b19e0_16 *sub_141b5d010(struct s_141b5d010_0 *a1, struct s_141b5d010_1 *a2, struct s_141b5d010_2 *a3)
 {
     void *v1, *v2, *v8, *v9, *v16, *v23, *v31, *v33, *v39, *v42;
     uint32_t v3, v6, v7, v11, v13, v14, v18, v21, v22, v25, v26, v27, v28, v29, v34, v37, v38;
-    uint64_t v4, v5, v10, v12, v15, v17, v19, v20, v24, v30, v32, v35, v36, v40, v41;
+    uint64_t v4, v5, v10, v12, v15, v17, v19, v20, v24, v30, v32, v35, v36, v40;
+    struct s_1406b19e0_16 *v41;
     uint64_t local_468;
     uint64_t local_460;
     uint64_t local_458;
@@ -212,7 +213,7 @@ uint64_t sub_141b5d010(struct s_141b5d010_0 *a1, struct s_141b5d010_1 *a2, struc
             v1 = v2 + *(uint32_u *)(local_460 + 8);
         }
     } while (v2 != NULL);
-    v41 = sub_1406b19e0(local_448, *(uint32_u *)&local_450[4], 0);
+    v41 = (struct s_1406b19e0_16 *)sub_1406b19e0(local_448, *(uint32_u *)&local_450[4], 0);
     *(uint32_u *)&local_450[4] = 0;
     v42 = (void *)local_448;
     if ((void *)local_440 != v42 && v42 != NULL) {

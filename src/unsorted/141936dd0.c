@@ -111,14 +111,14 @@ void sub_141936fe0(struct s_1419370f0_0 *a1, void *a2)
 
 void sub_141937030(struct s_1419370f0_0 *a1, void *a2)
 {
-    uint64_t v1;
+    struct s_141937030_32 *v1;
 
-    v1 = *(uint64_u *)a2;
-    if (v1 == 0) {
-        v1 = sub_1419370f0(a1);
-        *(uint64_u *)a2 = v1;
+    v1 = *(ptr_u *)a2;
+    if (v1 == NULL) {
+        v1 = (struct s_141937030_32 *)sub_1419370f0(a1);
+        *(ptr_u *)a2 = v1;
     }
-    *(uint8_t *)(v1 + 16) = 125;
+    v1->f0x10_8 = 125;
     *(uint64_u *)v1 = 0x402030301020000;
     *(uint64_u *)((void *)v1 + 8) = 0x100000404050503;
     memcpy(*(uint64_u *)a2 + 17, &g_1466a2b50, 162);
@@ -128,14 +128,14 @@ void sub_141937030(struct s_1419370f0_0 *a1, void *a2)
 
 void sub_141937090(struct s_1419370f0_0 *a1, void *a2)
 {
-    uint64_t v1;
+    struct s_141937090_32 *v1;
 
-    v1 = *(uint64_u *)a2;
-    if (v1 == 0) {
-        v1 = sub_1419370f0(a1);
-        *(uint64_u *)a2 = v1;
+    v1 = *(ptr_u *)a2;
+    if (v1 == NULL) {
+        v1 = (struct s_141937090_32 *)sub_1419370f0(a1);
+        *(ptr_u *)a2 = v1;
     }
-    *(uint8_t *)(v1 + 16) = 119;
+    v1->f0x10_8 = 119;
     *(uint64_u *)v1 = 0x304040201020000;
     *(uint64_u *)((void *)v1 + 8) = 0x201000404050704;
     memcpy(*(uint64_u *)a2 + 17, &g_1466a2c20, 162);

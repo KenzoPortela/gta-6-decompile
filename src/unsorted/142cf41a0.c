@@ -9,7 +9,7 @@ struct s_1410a18a0_0 *sub_142cf41a0(struct s_1410a18a0_0 *a1, uint32_t a2)
 {
     sub_1410a18a0(a1);
     if (a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 112);
     }
     return a1;
 }

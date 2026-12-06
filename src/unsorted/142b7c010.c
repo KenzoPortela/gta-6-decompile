@@ -4,7 +4,7 @@
 #include "unsorted/1400044d0.h"
 #include "unsorted/14052fa30.h"
 
-void sub_142b7c010(struct s_142b7c010_0 *a1, struct s_142b7c010_1 *a2)
+void *sub_142b7c010(struct s_142b7c010_0 *a1, struct s_142b7c010_1 *a2)
 {
     void *v1, *v2, *v4;
     uint128_t v3, v5;
@@ -20,5 +20,5 @@ void sub_142b7c010(struct s_142b7c010_0 *a1, struct s_142b7c010_1 *a2)
     v6 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7)));
     v7 = as_f32(rsqrtss(as_u32(v6)));
     *(float_u *)v4 = f32_max_x86(*(float_u *)v4, as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v6) & as_u32(f32_fma(f32_fma(v7 * v7 * v6, -0.5f, 0.5f), v7, v7) * v6)));
-    return;
+    return v4;
 }

@@ -19,7 +19,7 @@ int8_t class_146621c10::vf4(struct s_1443e4c90_1 *a2)
     uint128_t local_88;
     uint128_t local_78;
 
-    v1 = (struct s_1443e4c90_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
+    v1 = (struct s_1443e4c90_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 == NULL) {
         return 0;
     }

@@ -14,8 +14,9 @@ int32_t sub_145b202d0(struct s_145b202d0_0 *a1, struct s_145b202d0_1 *a2, struct
     uint128_t local_28;
 
     if (a1->f0x88_f32 >= 0.0f) {
+        v1 = (rdi & 0xffffffffffffff00) | 1;
         if ((uint8_t)sub_14527f5c0(a4, 1, 0, 1) != 0) {
-            return (rdi & 0xffffffffffffff00) | 1;
+            return v1;
         }
     }
     sub_141d57d20(&local_28, a3, 1);

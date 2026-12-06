@@ -14,10 +14,10 @@ _Static_assert(sizeof(struct s_142651fa0_0) == 10, "");
 
 struct s_142651fa0_0;
 
-void sub_142651f40(void);
+struct s_142651fa0_0 *sub_142651f40(void);
 void sub_142651f70(uint64_t a1, struct s_142651fa0_0 *a2);
 struct s_142651fa0_0 *sub_142651f80(struct s_142651fa0_0 *a1);
-int32_t sub_142651fa0(struct s_142651fa0_0 *a1);
+void sub_142651fa0(struct s_142651fa0_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -36,13 +36,13 @@ void class_1465e8fd0::vf4()
             *(ptr_u *)&local_40[8] = (void *)sub_144377130;
             *(ptr_u *)&local_40[16] = (void *)sub_1408d04c0;
             *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-            sub_144df20e0(v4, v1->f0x11c_32, v1->f0x120_32, ((struct s_140007b80_0 *)(local_40)));
+            sub_144df20e0(v4, v1->f0x11c_32, v1->f0x120_32, local_40);
         } else {
             *(ptr_u *)local_20 = local_50;
             *(ptr_u *)&local_20[8] = (void *)sub_144377130;
             *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
             *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-            sub_144df21d0(v4->f0x4_32, ((void *)(v4->f0x10_64)), ((struct s_14001cf40_32 *)(((char *)((void *)this)) + 40)), ((struct s_140007b80_0 *)(local_20)));
+            sub_144df21d0(v4->f0x4_32, v4->f0x10_64, (void *)this + 40, local_20);
         }
     }
     return;

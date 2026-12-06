@@ -47,7 +47,7 @@ int8_t sub_14305ddf0(struct class_1463bf710 *a1)
     v3 = (struct s_14305ddf0_33 *)sub_144ecfea0(v2);
     v4 = v3->f0x10_32;
     local_78 = *(uint128_t *)v3;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_78, v4, 1,   &v5);
+    sub_144edcc50(&local_78, v4, 1,   &v5);
     v6 = a1->f0x130_32;
     if (((uint8_t)v6 & 2) != 0) {
         v7 = (void *)a1 + 672;

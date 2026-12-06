@@ -18,9 +18,9 @@
 
 void sub_145b6a490(void *a1)
 {
-    void *v1, *v3, *v5;
+    void *v1, *v3, *v6;
     uint16_t v2;
-    uint64_t v4, v6;
+    uint64_t v4, v5, v7;
     uint64_t local_50;
     uint8_t local_48[32];
 
@@ -31,37 +31,38 @@ void sub_145b6a490(void *a1)
     local_50 = (uint64_t)v1;
     if (v2 != 0) {
         v3 = *(ptr_u *)&g_147f05630;
-        v4 = 0;
+        v4 = (uint32_t)v2 << 3;
+        v5 = 0;
         for (;;) {
-            v5 = *(ptr_u *)(((char *)(v3)) + v4);
-            if (v5 == v1) goto L_b2;
-            if (((v5 == NULL) | (v1 == NULL)) == 0) {
-                if ((uint32_t)strcmp(v5, v1) == 0) goto L_b2;
+            v6 = *(ptr_u *)(v3 + v5);
+            if (v6 == v1) goto L_b2;
+            if (((v6 == NULL) | (v1 == NULL)) == 0) {
+                if ((uint32_t)strcmp(v6, v1) == 0) goto L_b2;
             }
-            v4 = v4 + 8;
-            if ((uint32_t)v2 << 3 == v4) break;
+            v5 = v5 + 8;
+            if (v4 == v5) break;
         }
     }
-    sub_141b83c60(((struct s_140a9d040_1 *)(&g_147f05630)), &local_50);
-    sub_145b6a590(((struct s_1400f2190_33 *)(*(uint64_u *)&g_14abcd240)), a1);
+    sub_141b83c60(&g_147f05630, &local_50);
+    sub_145b6a590(*(uint64_u *)&g_14abcd240, a1);
 L_b2:
     sub_144fb0750(v1);
     *(ptr_u *)local_48 = (void *)&g_14667d140;
-    v6 = *(uint64_u *)&local_48[24];
+    v7 = *(uint64_u *)&local_48[24];
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4696) = v6;
+    *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4696) = v7;
     return;
 }
 
 void sub_145b6a590(struct s_144079490_0 *a1, void *a2)
 {
-    sub_141795170(a1, a2, ((void *)("meta")), sub_145b6a5d0(), ((uint64_t)(&g_147f05640)));
+    sub_141795170(a1, a2, "meta", sub_145b6a5d0(), &g_147f05640);
     return;
 }
 
 struct class_14659e650 *sub_145b6a5d0(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146ab0140));
+    return *(ptr_u *)&g_146ab0140;
 }

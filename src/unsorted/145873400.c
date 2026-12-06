@@ -31,7 +31,7 @@ void sub_145873400(struct class_1463b0070 *a1, struct s_145873400_1 *a2)
     if (a1 == NULL) {
         return;
     }
-    v1 = (uint32_t)VCALL(a2, 6)(a2);
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 6))(a2);
     if (a1->f0x3b8_32 != v1) {
         a1->f0x3b8_32 = v1;
     }

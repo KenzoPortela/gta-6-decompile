@@ -39,12 +39,12 @@
 #include "unsorted/145378ae0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_14107cbb0(struct s_14107cbc0_0 *a1)
+int8_t sub_14107cbb0(struct s_14107cbc0_0 *a1)
 {
-    sub_14107cbc0(a1); return;
+    return sub_14107cbc0(a1);
 }
 
-void sub_14107cbc0(struct s_14107cbc0_0 *a1)
+int8_t sub_14107cbc0(struct s_14107cbc0_0 *a1)
 {
     void *v1;
     uint64_t v2, v11;
@@ -98,7 +98,7 @@ void sub_14107cbc0(struct s_14107cbc0_0 *a1)
     v6 = (struct s_14107cbc0_41 *)sub_1450cc790();
     if (v6 != NULL) {
         v7 = (struct s_14107cbc0_42 *)v6->f0x8_64;
-        if ((uint16_t)(v7->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v7->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_40[4] = v6->f0x16_16;
             *(uint32_u *)local_40 = v6->f0x12_32;
             v3->f0x121a4_8 = 1;
@@ -108,7 +108,7 @@ void sub_14107cbc0(struct s_14107cbc0_0 *a1)
     v8 = (struct s_14107cbc0_43 *)sub_1450cc7c0();
     if (v8 != NULL) {
         v9 = (struct s_14107cbc0_44 *)v8->f0x8_64;
-        if ((uint16_t)(v9->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v9->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_40[4] = v8->f0x16_16;
             *(uint32_u *)local_40 = v8->f0x12_32;
             v3->f0x121a4_8 = 1;
@@ -184,6 +184,5 @@ L_b36:
     sub_1452d22e0(v3, 4);
     sub_1435cc350(1, 0);
     sub_144fa7ab0(v3);
-    sub_145004160();
-    return;
+    return sub_145004160();
 }

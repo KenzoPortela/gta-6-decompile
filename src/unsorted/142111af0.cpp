@@ -9,8 +9,8 @@ void *class_1466753e0::vf4(void *a2)
     uint128_t v1, v2, v3, v4, v5, v6, v7;
     uint8_t local_38[16];
 
-    v1 = *(uint128_t *)(((char *)((void *)this)) + 48);
-    sub_144daa460(((struct class_146696f80 *)(this->f0x20_64)), local_38, this->f0x60_32);
+    v1 = *(uint128_t *)((void *)this + 48);
+    sub_144daa460(this->f0x20_64, local_38, this->f0x60_32);
     v2 = *(uint128_t *)local_38;
     v3 = v_shuffle32x4(v2, v2, 1, 2, 4, 7);
     v4 = v_fneg32x4(v_shuffle32x4(v2, v2, 2, 0, 5, 7));

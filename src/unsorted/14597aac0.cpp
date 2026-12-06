@@ -77,7 +77,7 @@
 #include "unsorted/145cd8220.h"
 #include "unsorted/145cd8280.h"
 
-void sub_14597aac0(void)
+uint64_t sub_14597aac0(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10;
 
@@ -139,20 +139,20 @@ void sub_14597aac0(void)
     atexit(sub_14295efa0);
     ((struct class_1463032d0 *)((struct class_1463032d0 *)&g_147bb8898))->ctor();
     atexit(sub_14295efb0);
-    sub_144e3ac30(((struct s_140008b80_1 *)(&g_147bb88d0)));
+    sub_144e3ac30(&g_147bb88d0);
     atexit(sub_14295efc0);
     *(uint32_u *)&g_147bb8ca0 = 0x3f800000;
     *(uint32_u *)&g_147bb8d10 = 0x3f800000;
-    sub_141c8c100(((struct s_141c8c100_0 *)(&g_147bb8d80)));
-    sub_141c8c100(((struct s_141c8c100_0 *)(&g_147bb8e40)));
-    sub_141c8c100(((struct s_141c8c100_0 *)(&g_147bb8f00)));
-    sub_141c8c100(((struct s_141c8c100_0 *)(&g_147bb8fc0)));
-    sub_141c8c100(((struct s_141c8c100_0 *)(&g_147bb9080)));
-    sub_141c8c100(((struct s_141c8c100_0 *)(&g_147bb9140)));
-    sub_141c8c100(((struct s_141c8c100_0 *)(&g_147bb9200)));
-    sub_141c8c100(((struct s_141c8c100_0 *)(&g_147bb92c0)));
-    sub_141c8c100(((struct s_141c8c100_0 *)(&g_147bb9380)));
-    sub_141c8c100(((struct s_141c8c100_0 *)(&g_147bb9440)));
+    sub_141c8c100(&g_147bb8d80);
+    sub_141c8c100(&g_147bb8e40);
+    sub_141c8c100(&g_147bb8f00);
+    sub_141c8c100(&g_147bb8fc0);
+    sub_141c8c100(&g_147bb9080);
+    sub_141c8c100(&g_147bb9140);
+    sub_141c8c100(&g_147bb9200);
+    sub_141c8c100(&g_147bb92c0);
+    sub_141c8c100(&g_147bb9380);
+    sub_141c8c100(&g_147bb9440);
     v5 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_147bb9648 = (void *)sub_145cd7d90;
     *(ptr_u *)&g_147bb9658 = (void *)sub_145cd7da0;
@@ -221,7 +221,7 @@ void sub_14597aac0(void)
     *(uint16_u *)&g_147bb9792 = 0;
     *(uint16_u *)&g_147bb9794 = 0;
     *(uint16_u *)&g_147bb9796 = 512;
-    sub_141c8c380(((struct s_140145b90_0 *)(&g_147bb9780)), 512);
+    sub_141c8c380(&g_147bb9780, 512);
     *(uint16_u *)&g_147bb9788 = 512;
     atexit(sub_14295eff0);
     ((struct class_1463057b0 *)((struct class_1463057b0 *)&g_147bb9798))->ctor();
@@ -468,5 +468,5 @@ void sub_14597aac0(void)
     *(ptr_u *)&g_147bb9f28 = (void *)&g_147bb9f10;
     *(ptr_u *)&g_147bb9f38 = (void *)&g_147bb9f20;
     *(ptr_u *)&g_14abce390 = (void *)&g_147bb9f30;
-    return;
+    return (uint64_t)&g_147bb9f10;
 }

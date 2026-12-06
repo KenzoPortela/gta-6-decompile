@@ -25,9 +25,9 @@ int32_t sub_1451c26e0(struct s_1451c26e0_0 *a1, struct s_1451c26e0_1 *a2)
             rbp = (rbp & 0xffffffffffffff00) | (uint8_t)((int32_t)v2 < v3);
             if ((int32_t)v2 >= v3) break;
             v4 = (struct s_1451c26e0_32 *)sub_14509acd0(a2, v2);
-            if (v4 == NULL || (v4->f0x14_8 & 2) == 0) goto continue_1451c2738;
+            if (v4 == NULL || (v4->f0x14_8 & 2) == 0) goto continue_b5;
             if ((uint8_t)sub_144a65070(a1->f0x9c_32) != 0) break;
-        continue_1451c2738:
+        continue_b5:
             v2 = v2 + 1;
         }
     }

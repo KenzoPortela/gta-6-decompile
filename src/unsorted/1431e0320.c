@@ -3,34 +3,31 @@
 #include "unsorted/1431e0320.h"
 #include "unsorted/1401fc5c0.h"
 
-uint128_t sub_1431e0320(struct s_1431e0320_0 *a1, void *a2, void *a3, float a4, uint64_t a5)
+void sub_1431e0320(struct s_1431e0320_0 *a1, void *a2, void *a3, float a4, uint64_t a5)
 {
     void *v1;
-    uint128_t v2, v4, v5;
-    float v3, v6;
+    float v2;
+    uint128_t v3, v4;
     uint32_t local_5c;
     uint128_t local_58;
     uint128_t local_48;
 
     v1 = (void *)a5;
     if (!(a1->f0x20_f32 > 0.0f)) {
-        v2 = *(uint128_t *)a2;
-        *(uint128_t *)a3 = v2;
-        v3 = a4;
+        *(uint128_t *)a3 = *(uint128_t *)a2;
+        v2 = a4;
     } else {
-        v4 = v_fmul32x4(u128(0x3d0888893d088889, 0x3d0888893d088889), *(uint128_u *)a2);
+        v3 = v_fmul32x4(u128(0x3d0888893d088889, 0x3d0888893d088889), *(uint128_u *)a2);
         local_48 = 0;
         local_5c = 0;
-        local_58 = v4;
+        local_58 = v3;
         sub_1431e03e0(a1, &local_58, &local_48, a4 * 0.033333335f, &local_5c);
-        v5 = rcpps(u128(0x3d0888893d088889, 0x3d0888893d088889));
-        *(uint128_t *)a3 = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v5), u128(0x3d0888893d088889, 0x3d0888893d088889), u128(0x3f8000003f800000, 0x3f8000003f800000)), v5, v5), local_48);
-        v6 = as_f32(local_5c);
-        v3 = v6 * 29.999998f;
-        v2 = (uint128_t)as_u32(v6);
+        v4 = rcpps(u128(0x3d0888893d088889, 0x3d0888893d088889));
+        *(uint128_t *)a3 = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v4), u128(0x3d0888893d088889, 0x3d0888893d088889), u128(0x3f8000003f800000, 0x3f8000003f800000)), v4, v4), local_48);
+        v2 = as_f32(local_5c) * 29.999998f;
     }
-    *(float_u *)v1 = v3;
-    return v2;
+    *(float_u *)v1 = v2;
+    return;
 }
 
 void sub_1431e03e0(struct s_1431e03e0_0 *a1, void *a2, void *a3, float a4, uint64_t a5)

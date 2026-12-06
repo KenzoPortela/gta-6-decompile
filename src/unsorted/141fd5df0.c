@@ -15,7 +15,7 @@ void sub_141fd5df0(struct class_146308290 *a1)
 {
     uint16_t v1, v4;
     uint32_t v2, v6, v11, v16;
-    uint64_t v3, v8, v9, v12, v14, v18;
+    uint64_t v3, v8, v9, v12, v14, v18, v19;
     struct s_141fd5df0_32 *v5, *v10;
     void *v7, *v15, *v17;
     int64_t v13;
@@ -74,11 +74,12 @@ void sub_141fd5df0(struct class_146308290 *a1)
         } while (v3 < v8);
         v17 = *(ptr_u *)local_50;
         if ((uint16_t)v6 != 0) {
-            v18 = 0;
+            v18 = (uint32_t)(uint16_t)v6 << 2;
+            v19 = 0;
             do {
-                sub_142d438b0(*(uint32_u *)(v17 + v18));
-                v18 = v18 + 4;
-            } while ((uint32_t)(uint16_t)v6 << 2 != v18);
+                sub_142d438b0(*(uint32_u *)(v17 + v19));
+                v19 = v19 + 4;
+            } while (v18 != v19);
         }
         if (((v17 == NULL) | (*(uint16_u *)&local_50[10] == 0)) == 0) {
             sub_144d9c130(v17);

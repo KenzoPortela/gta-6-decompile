@@ -3,7 +3,7 @@
 #include "unsorted/145428f40.h"
 #include "unsorted/140007b80.h"
 
-void sub_145428f40(struct s_145428f40_0 *a1, void *a2, void *a3)
+uint64_t sub_145428f40(struct s_145428f40_0 *a1, void *a2, void *a3)
 {
     struct s_145428f40_32 *v1;
     uint64_t v2, v3, v4, v7, v8;
@@ -22,7 +22,7 @@ void sub_145428f40(struct s_145428f40_0 *a1, void *a2, void *a3)
     a1->f0x38_64 = (uint64_t)local_48;
     if (v1 == NULL) {
         a1->f0x38_64 = v2;
-        return;
+        return (uint64_t)v1;
     }
     for (;;) {
         v3 = v1->f0x0_64;
@@ -54,10 +54,11 @@ void sub_145428f40(struct s_145428f40_0 *a1, void *a2, void *a3)
             }
         }
         if ((uint64_t)v1 == *(uint64_u *)&local_48[24]) {
-            v2 = *(uint64_u *)a1->f0x38_64;
+            v1 = (struct s_145428f40_32 *)a1->f0x38_64;
+            v2 = v1->f0x0_64;
             break;
         }
     }
     a1->f0x38_64 = v2;
-    return;
+    return (uint64_t)v1;
 }

@@ -144,8 +144,8 @@ extern uint8_t g_14712cac4[];
 extern uint32_t g_147131c30;
 extern uint64_t g_147131c68;
 
-int32_t sub_145c14de0(void);
-int32_t sub_145c14e30(void);
+void sub_145c14de0(void);
+void sub_145c14e30(void);
 void sub_145c14e80(void);
 
 #ifdef __cplusplus

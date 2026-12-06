@@ -8,6 +8,7 @@ void class_1463d9490::vf35(struct s_143220260_1 *a2, uint128_t a3)
 {
     float v1, v2, v3, v4;
     uint128_t v5;
+    void *v6;
 
     if (a2->f0x278_32 == 0 || a2->f0x2c8_32 != 0) {
         v1 = (float)(int32_t)a2->f0x25c_32;
@@ -25,5 +26,6 @@ void class_1463d9490::vf35(struct s_143220260_1 *a2, uint128_t a3)
         this->f0x3e8_32 = 0;
         v5 = 0;
     }
-    sub_145ed6470(((char *)((void *)this)) + 32, v5, sub_14321e820(*(uint32_u *)(this->f0x3e0_64 + 68)), 0.0f); return;
+    v6 = (void *)this + 32;
+    sub_145ed6470(v6, v5, sub_14321e820(*(uint32_u *)(this->f0x3e0_64 + 68)), 0.0f); return;
 }

@@ -3,7 +3,7 @@
 #include "unsorted/142263e10.h"
 #include "unsorted/140bd3130.h"
 
-void sub_142263e10(void *a1)
+int32_t sub_142263e10(void *a1)
 {
-    sub_140bd3130(((uint64_t)a1 & 0xffffffffffff0000) | 16, *(uint32_u *)a1); return;
+    return sub_140bd3130(((uint64_t)a1 & 0xffffffffffff0000) | 16, *(uint32_u *)a1);
 }

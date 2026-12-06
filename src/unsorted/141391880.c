@@ -47,5 +47,5 @@ uint64_t sub_141391880(struct s_141391880_0 *a1, struct s_141391880_1 *a2, uint1
     a1->f0x8c_32 = 0xffffffff;
     a1->f0x54_64 = a2->f0x24_64;
     sub_1454b5560(a1);
-    return ((uint64_t (*)(FD_ANYARGS))sub_145513010)(a1);
+    return sub_145513010(a1);
 }

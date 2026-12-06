@@ -8,21 +8,22 @@
 void sub_1425e4f00(void)
 {
     int32_t v1;
-    uint64_t v2;
-    void *v3;
+    uint64_t v2, v3;
+    void *v4;
 
     sub_141d26950();
     v1 = *(uint32_u *)&g_1476514c0;
     if (v1 == 0) {
         return;
     }
-    v2 = 0;
+    v2 = (int64_t)v1 << 4;
+    v3 = 0;
     do {
-        v3 = (void *)sub_1406fe130(*(uint64_u *)(g_1476513c0 + v2));
-        if (v3 != NULL) {
-            VCALL(v3, 7)(v3);
+        v4 = (void *)sub_1406fe130(*(uint64_u *)(g_1476513c0 + v3));
+        if (v4 != NULL) {
+            VCALL(v4, 7)(v4);
         }
-        v2 = v2 + 16;
-    } while ((uint64_t)((int64_t)v1 << 4) != v2);
+        v3 = v3 + 16;
+    } while (v2 != v3);
     return;
 }

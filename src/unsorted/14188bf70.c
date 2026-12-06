@@ -128,7 +128,7 @@ void *sub_14188c390(struct s_14188c390_0 *a1)
         if (v2 != NULL) {
             v3 = (void *)sub_145418be0(v2, (void *)a1 + 312);
             if (v3 != NULL) {
-                if ((uint8_t)VCALL(v3, 1)(v3, 0x1e6ebbda)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0x1e6ebbda)   != 0) {
                     return v3;
                 }
             }

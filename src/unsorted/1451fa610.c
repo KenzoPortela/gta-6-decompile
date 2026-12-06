@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/1451fa610.h"
 #include "unsorted/14001ae10.h"
-#include "unsorted/140095400.h"
 #include "unsorted/140180fe0.h"
 #include "unsorted/140343780.h"
 #include "unsorted/140d07540.h"
@@ -13,6 +12,7 @@ void *sub_1451fa610(void *a1, struct s_1451fa610_1 *a2)
     struct s_1451fa610_32 *v1;
     uint64_t v2, v4;
     void *v3;
+    uint32_t v5;
 
     v1 = (struct s_1451fa610_32 *)(a2->f0x0_64 & 0xfffffffffffffffc);
     v2 = sub_1451fa680(a2);
@@ -22,7 +22,7 @@ void *sub_1451fa610(void *a1, struct s_1451fa610_1 *a2)
         *(uint64_u *)a1 = sub_140d07540(v3, v4 & 0x7fffffffffffffff, v4 & 0x8000000000000000, (void *)v1 + 12, v4 & 0x7fffffffffffffff);
     } else {
         *(ptr_u *)a1 = v1;
-        v1->f0x8_32 = v1->f0x8_32 + 1;
+        v5 = atomic_add32((uint64_t)&v1->f0x8_32, 1);
     }
     return a1;
 }

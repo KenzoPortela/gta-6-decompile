@@ -23,20 +23,18 @@ void sub_14109d6d0(struct s_144f1f360_0 *a1, struct s_14109d6d0_1 *a2, uint32_t 
     return;
 }
 
-uint128_t sub_14109d720(void *a1, void *a2)
+void sub_14109d720(void *a1, void *a2)
 {
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a2;
-    return sub_14109d740(a1 + 80, &local_18);
+    sub_14109d740(a1 + 80, &local_18);
+    return;
 }
 
-uint128_t sub_14109d740(struct s_14109d740_0 *a1, void *a2)
+void sub_14109d740(struct s_14109d740_0 *a1, void *a2)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_t *)a2;
-    *(uint128_t *)((void *)a1 + 32) = v1;
+    *(uint128_t *)((void *)a1 + 32) = *(uint128_t *)a2;
     a1->f0x44_8 = a1->f0x44_8 | 1;
-    return v1;
+    return;
 }

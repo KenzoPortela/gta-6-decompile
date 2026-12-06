@@ -13,9 +13,9 @@
 #include "unsorted/144ff1140.h"
 #include "unsorted/14507b4b0.h"
 
-void sub_1401bc740(struct s_1401bc750_0 *a1, struct s_1401bc750_1 *a2)
+uint64_t sub_1401bc740(struct s_1401bc750_0 *a1, struct s_1401bc750_1 *a2)
 {
-    sub_1401bc750(a1, a2); return;
+    return ((uint64_t)(sub_1401bc750(a1, a2)));
 }
 
 struct class_146678080 *sub_1401bc750(struct s_1401bc750_0 *a1, struct s_1401bc750_1 *a2)
@@ -45,12 +45,12 @@ struct class_146678080 *sub_1401bc750(struct s_1401bc750_0 *a1, struct s_1401bc7
         if (v6 == 3 || v6 != 1) {
             v7 = ((char *)((void *)a1)) + 12;
         } else {
-            local_30 = ((fn_t)*(uint64_u *)&g_149e46148)(&g_149e46130, a1->f0xc_32, v4, 0);
             v7 = ((char *)((void *)a1)) + 16;
+            local_30 = ((fn_t)*(uint64_u *)&g_149e46148)(&g_149e46130, a1->f0xc_32, v4, 0);
         }
     } else {
-        sub_14507b4b0(v5, a1->f0xc_32, &local_30);
         v7 = ((char *)((void *)a1)) + 16;
+        sub_14507b4b0(v5, a1->f0xc_32, &local_30);
     }
     if ((v3 & 0x30) == 32) {
         sub_144e295e0(v5, *(uint32_u *)v7, local_31);

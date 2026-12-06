@@ -39,7 +39,7 @@ int8_t sub_1456c89f0(struct class_1465c83c0 *a1, struct s_1456c89f0_1 *a2)
         }
         v5 = (struct s_14004d4a0_0 *)sub_144e6e9f0(v4);
         local_11 = 0;
-        ((int32_t (*)(FD_ANYARGS))sub_14004d4a0)(v5, 0x38a797caf, &local_11,   &rax);
+        sub_14004d4a0(v5, 0x38a797caf, &local_11,   &rax);
         if (local_11 == 0) {
             return 0;
         }

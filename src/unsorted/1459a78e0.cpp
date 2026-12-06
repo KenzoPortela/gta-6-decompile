@@ -16,7 +16,7 @@ struct class_146325580 *class_146325580::ctor()
     v256_t v1;
 
     v1 = *(v256_t *)&g_146165560;
-    this->vt = ((struct class_146325580_vtbl *)((void *)&g_146325580));
-    *(v256_u *)(((char *)((void *)this)) + 8) = v1;
+    this->vt = (void *)&g_146325580;
+    *(v256_u *)((void *)this + 8) = v1;
     return this;
 }

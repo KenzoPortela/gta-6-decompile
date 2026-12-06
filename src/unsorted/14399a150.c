@@ -18,9 +18,8 @@ void sub_14399a150(struct s_14399a150_0 *a1, struct s_14399a150_1 *a2)
     if (a2 == NULL) {
         return;
     }
-    v1 = a2->f0x20_64;
+    v1 = atomic_cas64((uint64_t)&a2->f0x20_64, (uint64_t)&a1->f0x690_64, 0);
     v2 = (uint64_t)&a1->f0x690_64 == v1;
-    a2->f0x20_64 = v2 ? 0 : v1;
     if ((uint64_t)&a1->f0x690_64 != (v2 ? (uint64_t)&a1->f0x690_64 : v1)) {
         return;
     }

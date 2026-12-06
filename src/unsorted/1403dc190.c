@@ -9,13 +9,14 @@ int32_t sub_1403dc190(uint32_t a1, void *a2, uint32_t a3)
     uint64_t v2;
     int32_t v3;
 
-    if (__builtin_expect(!!(a1 == 0), 1)) {
+    if (a1 == 0) {
         return 0xffffffff;
     }
     v1 = a2;
     v2 = 0;
-    for (; *(uint32_u *)v1 != a3; v1 = (uint64_t)v1 + 12) {
+    while (*(uint32_u *)v1 != a3) {
         v2 = v2 + 1;
+        v1 = v1 + 12;
         if (a1 == v2) {
             return 0xffffffff;
         }

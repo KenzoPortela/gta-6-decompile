@@ -33,13 +33,13 @@ void sub_141924500(struct s_1454526b0_1 *a1, uint32_t a2, float a3)
     sub_1454526b0(local_68, a1, 0);
     v1 = *(ptr_u *)local_68;
     v2 = *(uint8_t *)&local_68[8];
+    v3 = v2;
     *(uint64_u *)local_50 = 0;
     *(uint8_t *)&local_50[8] = 255;
     *(uint32_u *)&local_50[12] = 0xffffffff;
     *(uint8_t *)&local_50[16] = 0;
     *(uint16_u *)&local_50[20] = 0;
     if (((v2 != 255) | (v1 != NULL)) == 1) {
-        v3 = v2;
         do {
             v4 = sub_1401c0010(v1, *(uint16_u *)(*(uint64_u *)(v1->f0x30_64 + 24) + (uint64_t)v3 * 432 + 386));
             v5 = *(ptr_u *)local_68;

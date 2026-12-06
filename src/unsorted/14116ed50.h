@@ -39,7 +39,7 @@ _Static_assert(sizeof(struct class_14631a200_vtbl) == 176, "");
     uint8_t _pad_0x24[4];
 struct class_14631a200 { union { struct class_14631a200_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14631a200 
 #ifdef __cplusplus
-int32_t sub_14116edf0(uint32_t a2); int32_t vf10(struct s_14116ed60_0 *a2); int8_t vf17(); struct class_14631a200 * vf5(uint32_t a2); void vf7(struct s_14116ed60_0 *a2);
+int32_t sub_14116edf0(uint32_t a2); int32_t vf10(struct s_14116ed60_0 *a2); int32_t vf7(struct s_14116ed60_0 *a2); int8_t vf17(); struct class_14631a200 * vf5(uint32_t a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14631a200) == 40, "");

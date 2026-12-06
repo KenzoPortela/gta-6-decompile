@@ -15,12 +15,12 @@
 #include "unsorted/1451a33f0.h"
 #include "unsorted/1451a3410.h"
 
-void class_14633c050::vf4(struct s_1406947a0_33 *a2)
+uint64_t class_14633c050::vf4(struct s_1406947a0_33 *a2)
 {
-    sub_1402e34c0(a2, this); return;
+    return sub_1402e34c0(a2, this);
 }
 
-void sub_1402e34c0(struct s_144ffe2e0_0 *a1, struct class_14633c050 *a2)
+uint64_t sub_1402e34c0(struct s_144ffe2e0_0 *a1, struct class_14633c050 *a2)
 {
     struct class_14633b850 *v1;
 
@@ -29,7 +29,7 @@ void sub_1402e34c0(struct s_144ffe2e0_0 *a1, struct class_14633c050 *a2)
         v1 = (struct class_14633b850 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 456, 16);
     }
     ((struct class_14633b850 *)(v1))->ctor(a1, a2);
-    sub_144ffe2e0(a1, ((struct class_14633b830 *)(v1)), __noarg, __noarg); return;
+    return sub_144ffe2e0(a1, ((struct class_14633b830 *)(v1)), __noarg, __noarg);
 }
 
 struct class_14633b850 *class_14633b850::ctor(void *a2, struct class_14633c050 *a3)
@@ -120,7 +120,7 @@ void sub_1402e37c0(void *a1, uint8_t a2, uint8_t a3)
     return;
 }
 
-int8_t sub_1402e37d0(struct s_1402e37d0_0 *a1, uint64_t a2, uint64_t a3, uint8_t a4, uint8_t a5)
+void sub_1402e37d0(struct s_1402e37d0_0 *a1, uint64_t a2, uint64_t a3, uint8_t a4, uint8_t a5)
 {
     uint8_t v1;
 
@@ -130,5 +130,5 @@ int8_t sub_1402e37d0(struct s_1402e37d0_0 *a1, uint64_t a2, uint64_t a3, uint8_t
     a1->f0xd5_8 = a1->f0xd5_8 & 0xf3;
     a1->f0xd3_8 = v1;
     a1->f0xd2_8 = a4;
-    return v1;
+    return;
 }

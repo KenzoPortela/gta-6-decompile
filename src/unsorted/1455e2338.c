@@ -13,7 +13,7 @@ int32_t sub_1455e2338(uint64_t a1)
 
     local_18 = 0xfffffffffffffffe;
     shadow_3 = 0;
-    v1 = (uint32_t)sub_1455de048();
+    v1 = (uint32_t)sub_1455de048(&g_145f41190, &g_145f411a0);
     if (v1 < 0) {
         v2 = v1;
     } else {

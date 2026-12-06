@@ -62,7 +62,7 @@ int8_t class_1466129b0::vf4(struct s_14004dc20_0 *a2)
         if (v9 == NULL) {
             return 0;
         }
-        if ((uint8_t)VCALL(v9, 0)(v9, 5)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 0))(v9, 5)   == 0) {
             return 0;
         }
         v5 = (struct s_1406b01f0_34 *)VCALL(&v9->f0xf0_64, 1)(((char *)((void *)v9)) + 240);

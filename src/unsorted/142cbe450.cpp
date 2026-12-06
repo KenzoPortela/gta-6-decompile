@@ -26,7 +26,7 @@ void class_146368cd0::vf19(struct s_14004dc20_0 *a2)
     if (sub_1453df200(v1->f0x30_8) != 0) {
         v3 = (void *)VCALL(v1, 45)(v1, 1);
         if (v3 != NULL) {
-            v4 = (struct s_1416f5440_0 *)sub_1452cd000(((struct class_1461d2350 *)(VCALL(v3, 44)(v3))), 0xe61709e7);
+            v4 = (struct s_1416f5440_0 *)sub_1452cd000(VCALL(v3, 44)(v3), 0xe61709e7);
             if (v4 != NULL) {
                 sub_1416f53f0(v4, v2); return;
             }

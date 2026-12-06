@@ -5,40 +5,42 @@
 
 int32_t sub_141db7be0(uint16_t a1)
 {
-    uint32_t v1, v2, v3, v4, v6, v7, v10, v11, v12, v13, v14;
-    uint128_t v5, v9;
-    uint64_t v8;
+    uint32_t v1, v2, v3, v4, v5, v7, v8, v11, v13, v14, v15, v16;
+    uint128_t v6, v10;
+    uint64_t v9, v12;
 
     v1 = *(uint32_u *)&g_14750ced0;
     if (v1 == 0) {
         return 0xffffffff;
     }
-    v2 = (uint32_t)a1 * 0x85ebca6b;
-    v3 = ((v2 >> 13) ^ v2) * 0xc2b2ae35;
-    v4 = (v3 >> 16) ^ v3;
-    v5 = (uint8_t)v4 & 0x7f;
-    v6 = v4 >> 7;
+    v2 = v1 - 1;
+    v3 = (uint32_t)a1 * 0x85ebca6b;
+    v4 = ((v3 >> 13) ^ v3) * 0xc2b2ae35;
+    v5 = (v4 >> 16) ^ v4;
+    v6 = (uint8_t)v5 & 0x7f;
+    v7 = v5 >> 7;
     for (;;) {
-        v7 = v6 & (v1 - 1);
-        v8 = (uint64_t)v7 * 400;
-        v9 = *(uint128_t *)(g_14750cee0 + v8);
-        v10 = movemask8x16(v_eq8x16(v9, v_shuffle8x16(v5, v5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v10 != 0) {
-            v11 = (uint16_t)v10;
+        v8 = v7 & v2;
+        v9 = (uint64_t)v8 * 400;
+        v10 = *(uint128_t *)(g_14750cee0 + v9);
+        v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+        if (v11 != 0) {
+            v12 = v9 + (uint64_t)&g_14750cef0;
+            v13 = (uint16_t)v11;
             do {
-                v12 = ctz32(v11);
-                if (*(uint16_u *)((void *)&g_14750cef0 + v8 + (uint64_t)v12 * 24) == a1) {
-                    return v12 | (v7 << 4);
+                v14 = ctz32(v13);
+                if (*(uint16_u *)(v12 + (uint64_t)v14 * 24) == a1) {
+                    return v14 | (v8 << 4);
                 }
-                v13 = (v11 - 1) & v11;
-                v11 = v13;
-            } while (v11 != 0);
+                v15 = (v13 - 1) & v13;
+                v13 = v15;
+            } while (v13 != 0);
         }
-        if (movemask8x16(v_select8x16(v9, v_neg8x16(v9), v9) & v_ne8x16(v9, 0)) != 0) {
-            v14 = 0xffffffff;
+        if (movemask8x16(v_select8x16(v10, v_neg8x16(v10), v10) & v_ne8x16(v10, 0)) != 0) {
+            v16 = 0xffffffff;
             break;
         }
-        v6 = v7 + 1;
+        v7 = v8 + 1;
     }
-    return v14;
+    return v16;
 }

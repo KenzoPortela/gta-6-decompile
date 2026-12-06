@@ -9,6 +9,7 @@ void sub_1405270e0(uint32_t a1, struct class_1461f5e00 *a2)
     struct s_1405270e0_32 *v1;
     uint32_t v2, v3, v4, v6, v7, v8, v10, v11, v12, v16, v18, v19, v20, v21;
     void *v5, *v9, *v13, *v14, *v15, *v17;
+    uint8_t v22;
 
     if ((int32_t)a1 < 0 || *(uint32_u *)&g_14763a734 <= a1) {
         return;
@@ -69,7 +70,7 @@ void sub_1405270e0(uint32_t a1, struct class_1461f5e00 *a2)
     }
     v1->f0x4_32 = v19 - 1;
     if (v19 == 1) {
-        *(uint8_t *)&g_14763a938 = *(uint8_t *)&g_14763a938 - 1;
+        v22 = atomic_add8((uint64_t)&g_14763a938, 255);
     }
     return;
 }

@@ -40,9 +40,9 @@ struct s_1414908b0_0;
 extern const uint8_t g_14650fd50[];
 
 uint64_t sub_1414906f0(void *a1, uint64_t a2, uint32_t a3, struct class_14650fd50 *a4);
-void sub_141490860(struct s_141490860_0 *a1, uint64_t a2, struct s_141490860_2 *a3);
+uint64_t sub_141490860(struct s_141490860_0 *a1, uint64_t a2, struct s_141490860_2 *a3);
 void sub_1414908b0(struct s_1414908b0_0 *a1, uint64_t a2);
-void sub_141490970(struct s_1403dd960_0 *a1, uint64_t a2);
+int32_t sub_141490970(struct s_1403dd960_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

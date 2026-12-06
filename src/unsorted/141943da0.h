@@ -23,7 +23,6 @@ extern uint8_t g_1476611b8[];
 extern uint64_t g_1476611c0;
 extern uint16_t g_147662712;
 extern uint32_t g_147662768;
-extern uint8_t g_147662778[];
 extern uint8_t g_147662780[];
 extern uint8_t g_1476627a0[];
 extern uint8_t g_1476627b0[];

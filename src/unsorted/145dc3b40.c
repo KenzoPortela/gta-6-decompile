@@ -9,8 +9,8 @@
 void sub_145dc3b40(void *a1)
 {
     uint64_t v1, v6, v7, v11, v12;
-    uint32_t v2, v4, v5, v8, v9, v10, v13, v15, v16;
-    void *v3, *v14;
+    uint32_t v2, v4, v5, v8, v9, v10, v13, v16, v17;
+    void *v3, *v14, *v15;
 
     v1 = *(uint64_u *)&g_1498f7838;
     v2 = *(uint32_u *)&g_1498f7830;
@@ -38,18 +38,19 @@ void sub_145dc3b40(void *a1)
             } else {
                 *(uint32_u *)a1 = v5;
                 v14 = a1 + 8;
+                v15 = v3 + 8;
                 sub_140d957a0(v14);
-                sub_14192d780(v14, v3 + 8);
-                v15 = *(uint32_u *)&g_1498f7830;
+                sub_14192d780(v14, v15);
+                v16 = *(uint32_u *)&g_1498f7830;
                 v1 = *(uint64_u *)&g_1498f7838;
-                v13 = v15 - 1;
+                v13 = v16 - 1;
                 a1 = v3;
-                v6 = v15;
+                v6 = v16;
             }
             v3 = (void *)(v1 + (uint64_t)(((uint32_t)(((uint64_t)v3 - v1 + 40) >> 3) * 0xcccccccd) & v13) * 40);
-            v16 = *(uint32_u *)v3;
-            if (v16 == 0) break;
-            v5 = v16;
+            v17 = *(uint32_u *)v3;
+            if (v17 == 0) break;
+            v5 = v17;
         }
     }
     *(uint32_u *)a1 = 0;

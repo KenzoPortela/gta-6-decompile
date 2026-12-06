@@ -10,15 +10,15 @@
 #include "unsorted/144079490.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145946cc0(void)
+int32_t sub_145946cc0(void)
 {
-    sub_145946cd0(); return;
+    return sub_145946cd0();
 }
 
-void sub_145946cd0(void)
+int32_t sub_145946cd0(void)
 {
     sub_145946cf0();
-    sub_145946d30(*(uint64_u *)&g_14abcd240); return;
+    return sub_145946d30(*(uint64_u *)&g_14abcd240);
 }
 
 void sub_145946cf0(void)
@@ -34,10 +34,9 @@ void sub_145946cf0(void)
     return;
 }
 
-void sub_145946d30(struct s_144079490_0 *a1)
+int32_t sub_145946d30(struct s_144079490_0 *a1)
 {
-    sub_141795170(a1, "common:/data/ai/Ladders", "meta", sub_145946d70(), &g_1491ad530);
-    return;
+    return sub_141795170(a1, "common:/data/ai/Ladders", "meta", sub_145946d70(), &g_1491ad530);
 }
 
 struct class_14659e650 *sub_145946d70(void)

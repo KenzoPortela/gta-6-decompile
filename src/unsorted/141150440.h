@@ -473,7 +473,7 @@ int8_t sub_141150440(void);
 void sub_141150450(void);
 struct s_1411505b0_0 *sub_1411505b0(struct s_1411505b0_0 *a1);
 void sub_1411505e0(struct s_1411505e0_0 *a1);
-uint64_t sub_141150770(struct s_141150770_0 *a1);
+void sub_141150770(struct s_141150770_0 *a1);
 
 #ifdef __cplusplus
 }

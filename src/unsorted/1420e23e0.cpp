@@ -43,7 +43,7 @@ int8_t class_146616ad0::vf4(struct s_14004dc20_0 *a2)
         if (this->f0x16_8 == 1) {
             v5 = (struct s_1420e23e0_32 *)sub_144eda820(v3);
             if (v5 != NULL) {
-                if ((uint8_t)sub_1453d8250(((struct s_1453d8250_0 *)(v5)), 1, 1, 1) != 0) {
+                if ((uint8_t)sub_1453d8250(v5, 1, 1, 1) != 0) {
                     return (v2 | (uint8_t)rbp) & 1;
                 }
             }

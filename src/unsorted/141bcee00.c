@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/141bcee00.h"
 #include "unsorted/140073530.h"
+#include "unsorted/14036b000.h"
 #include "unsorted/140521ee0.h"
-#include "unsorted/140685a10.h"
 #include "unsorted/140e52d10.h"
 #include "unsorted/145defb30.h"
 
-void sub_141bcee00(struct class_1465b26a0 *a1, uint64_t a2, uint64_t a3, void *a4)
+void sub_141bcee00(struct s_141bcee00_0 *a1, uint64_t a2, uint64_t a3, void *a4)
 {
     v256_t v1;
     uint32_t local_3c;
@@ -24,9 +24,9 @@ void sub_141bcee00(struct class_1465b26a0 *a1, uint64_t a2, uint64_t a3, void *a
         a1->f0x80_64 = 0;
         *(uint128_t *)((void *)a1 + 112) = 0;
         sub_140522130(a1, 1);
-        a1->vt->vf4(a1, 1);
+        VCALL(a1, 4)(a1, 1);
         a1->f0x90_64 = a2;
-        a1->vt->vf7(a1, a3);
+        VCALL(a1, 7)(a1, a3);
         sub_145defb30(a1->f0x90_64);
     }
     return;

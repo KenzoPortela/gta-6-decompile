@@ -9,7 +9,7 @@ struct class_146704570 *sub_140a8f230(uint64_t a1, void *a2)
 {
     struct class_146704570 *v1;
 
-    v1 = ((struct class_146704570 *)(*(ptr_u *)a2));
+    v1 = *(ptr_u *)a2;
     ((struct class_146704570 *)(v1))->ctor(a1);
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 176;
@@ -18,8 +18,8 @@ struct class_146704570 *sub_140a8f230(uint64_t a1, void *a2)
 
 struct class_146704570 *class_146704570::ctor(uint64_t a2)
 {
-    ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->ctor(((void *)(a2)));
-    this->vt = ((struct class_146704570_vtbl *)((void *)&g_146704570));
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)this))->ctor(a2);
+    this->vt = (void *)&g_146704570;
     this->f0x98_64 = 0x800000000fffffff;
     this->f0xa0_8 = this->f0xa0_8 & 0xfe;
     return this;

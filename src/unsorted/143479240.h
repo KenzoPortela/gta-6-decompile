@@ -12,7 +12,7 @@ extern "C" {
 struct class_14640ee90;
 struct s_1400016d0_33;
 
-uint128_t sub_143479240(struct class_14640ee90 *a1, struct s_143479340_1 *a2);
+void sub_143479240(struct class_14640ee90 *a1, struct s_143479340_1 *a2);
 void sub_1434792a0(struct class_14640ee90 *a1, void *a2);
 float sub_143479340(struct class_14640ee90 *a1, struct s_143479340_1 *a2);
 

@@ -14,7 +14,7 @@ struct class_146215cb0 *class_146215cb0::vf1()
     struct s_1413919e0_32 *v1;
     struct s_1413919e0_16 *v2;
 
-    v1 = (struct s_1413919e0_32 *)this->vf140();
+    v1 = (struct s_1413919e0_32 *)this->vf140((uint64_t)(0));
     v2 = (struct s_1413919e0_16 *)sub_140871a00();
     if (v2 == NULL) {
         if (v1 != NULL) {
@@ -22,14 +22,14 @@ struct class_146215cb0 *class_146215cb0::vf1()
         }
     } else {
         ((struct class_146215cb0 *)((struct class_146215cb0 *)v2))->ctor(this->f0xa0_32, v1, this->f0xb0_8, this->f0xb1_8, 0);
-        sub_140871aa0(this, ((struct class_146216120 *)(v2)));
+        sub_140871aa0(this, v2);
         v2->f0xb4_64 = this->f0xb4_64;
         v2->f0xb2_8 = this->f0xb2_8;
     }
     return v2;
 }
 
-uint64_t class_146215cb0::vf140()
+uint64_t class_146215cb0::vf140(uint64_t x1)
 {
     void *v1;
 
@@ -40,9 +40,9 @@ uint64_t class_146215cb0::vf140()
     return VCALL(v1, 5)(v1);
 }
 
-void sub_141391a90(void *a1)
+uint64_t sub_141391a90(void *a1)
 {
-    VCALL(a1, 4)(a1); return;
+    return VCALL(a1, 4)(a1);
 }
 
 struct class_146215cb0 *class_146215cb0::ctor(uint32_t a2, struct s_1400016d0_33 *a3, uint8_t a4, uint8_t a5, uint8_t a6)
@@ -53,13 +53,13 @@ struct class_146215cb0 *class_146215cb0::ctor(uint32_t a2, struct s_1400016d0_33
     v1 = a5;
     v2 = a6;
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
-    this->vt = ((struct class_146215cb0_vtbl *)((void *)&g_146215cb0));
+    this->vt = (void *)&g_146215cb0;
     this->f0xa0_32 = a2;
     this->f0xa8_64 = (uint64_t)a3;
     if (a3 == NULL) {
         v3 = a2;
     } else {
-        sub_1450caf90(a3, ((char *)((void *)this)) + 168);
+        sub_1450caf90(a3, (void *)this + 168);
         v3 = this->f0xa0_32;
     }
     this->f0xb0_8 = a4;
@@ -97,7 +97,7 @@ int32_t class_146215cb0::vf3()
             if (v4 == 348) {
                 local_10 = 472;
                 local_11 = 0;
-                sub_143031be0(local_c, &local_10, &local_11, ((struct s_1400016d0_33 *)(v2)));
+                sub_143031be0(local_c, &local_10, &local_11, v2);
                 return local_10;
             }
             if (this->f0xb0_8 != 0) {

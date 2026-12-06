@@ -5,18 +5,19 @@
 #include "unsorted/141f8fd10.h"
 #include "unsorted/14504c1b0.h"
 
-void sub_1425ef710(void)
+uint64_t sub_1425ef710(void)
 {
-    sub_1425ef720(); return;
+    return sub_1425ef720();
 }
 
-void sub_1425ef720(void)
+uint64_t sub_1425ef720(void)
 {
     uint32_t v1;
+    uint64_t v2;
 
     v1 = *(uint32_u *)(sub_14504c1b0() + 108);
-    sub_141ebc1e0(v1);
+    v2 = sub_141ebc1e0(v1);
     *(uint8_t *)&g_1476b9170 = 2;
     *(uint8_t *)&g_1476b9002 = 0;
-    return;
+    return v2;
 }

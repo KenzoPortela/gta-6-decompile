@@ -17,8 +17,8 @@ extern "C" {
 struct s_140095400_0;
 struct s_140095400_0;
 
-void sub_143194680(struct s_143194680_0 *a1);
-void sub_143194710(struct s_143194710_0 *a1);
+void *sub_143194680(struct s_143194680_0 *a1);
+int8_t sub_143194710(struct s_143194710_0 *a1);
 int8_t sub_143194790(uint32_t a1);
 uint64_t sub_143194850(uint32_t a1);
 uint128_t sub_1431948b0(uint32_t a1);

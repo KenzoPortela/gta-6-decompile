@@ -39,10 +39,10 @@ void sub_144f23ad0(void);
 void sub_144f23d20(void);
 void *sub_144f23d30(struct s_144f23d30_0 *a1);
 void sub_144f23d90(struct s_144f23d90_0 *a1);
-void class_1462f7170__vf97(struct class_1462f7170 *self);
-void class_1461f7650__vf97(struct class_1461f7650 *self);
-void sub_144f23e50(struct s_144f23e50_0 *a1);
-void sub_144f23e90(struct s_144f23e90_0 *a1);
+uint64_t class_1462f7170__vf97(struct class_1462f7170 *self);
+struct s_144f23e50_0 *class_1461f7650__vf97(struct class_1461f7650 *self);
+uint64_t sub_144f23e50(struct s_144f23e50_0 *a1);
+uint64_t sub_144f23e90(struct s_144f23e90_0 *a1);
 
 #ifdef __cplusplus
 }

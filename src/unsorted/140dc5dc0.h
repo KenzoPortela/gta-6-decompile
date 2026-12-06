@@ -46,7 +46,7 @@ extern const v256_t g_1461730c0;
 extern const v256_t g_1461730e0;
 extern const uint8_t g_146500530[];
 
-void sub_140dc5dc0(struct s_140dc5e10_1 *a1, struct s_140dc5e10_3 *a2, uint64_t a3, uint64_t a4);
+struct class_146500530 *sub_140dc5dc0(struct s_140dc5e10_1 *a1, struct s_140dc5e10_3 *a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

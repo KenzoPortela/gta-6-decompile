@@ -77,7 +77,7 @@ void sub_141b0daf0(struct class_1463339b0 *a1)
             sub_140a00ca0(v5);
             sub_140fc8c50(v5);
             sub_140a00d80(v5, 0);
-            sub_141476b70(v5);
+            sub_141476b70(v5, 0);
             sub_1409e5b40(v5, sub_142b49700, a1);
             a1->f0x340_32 = 0;
             a1->f0x324_8 = a1->f0x324_8 | 0x30;

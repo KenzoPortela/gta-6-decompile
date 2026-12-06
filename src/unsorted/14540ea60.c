@@ -26,7 +26,7 @@ uint64_t sub_14540ea60(void *a1)
             if (v6->f0x0_8 != 45) goto continue_b5;
             v7 = (void *)sub_1408c6dd0(v6);
             if (v7 == NULL) goto continue_b5;
-            if ((uint32_t)((fn_t)v4)(a1, v7, v1)   != 0) goto continue_b5;
+            if (((uint32_t (*)(FD_ANYARGS))((fn_t)v4))(a1, v7, v1)   != 0) goto continue_b5;
             v8 = v7 + v1;
             v9 = *(uint8_t *)v8;
             if (v9 == 0) {

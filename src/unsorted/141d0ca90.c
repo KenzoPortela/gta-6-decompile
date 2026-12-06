@@ -36,5 +36,5 @@ uint64_t sub_141d0ca90(void *a1)
     v6 = sub_145ebede0(v1);
     sub_145f03660((uint32_t)v6);
     v7 = sub_145ebee10(v1);
-    return ((uint64_t (*)(FD_ANYARGS))sub_145f03670)((uint32_t)v7);
+    return sub_145f03670((uint32_t)v7);
 }

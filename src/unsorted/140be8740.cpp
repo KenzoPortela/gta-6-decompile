@@ -29,13 +29,13 @@ void class_14651fbb0::dtor()
     struct s_1452e2b10_0 *v20;
     struct s_1452e2b10_0 *v21;
 
-    this->vt = ((struct class_14651fbb0_vtbl *)((void *)&g_14651fbb0));
+    this->vt = (void *)&g_14651fbb0;
     v1 = this->f0x14c_32;
     if (v1 > 0) {
         v2 = 0;
         v3 = v1;
         for (;;) {
-            v4 = *(ptr_u *)(((char *)((void *)this)) + ((uint32_t)*(uint16_u *)(((char *)((void *)this)) + (v2 << 1) + 300) << 4) + 16);
+            v4 = *(ptr_u *)((void *)this + ((uint32_t)*(uint16_u *)((void *)this + (v2 << 1) + 300) << 4) + 16);
             if (v4 != NULL) {
                 VCALL(v4, 0)(v4, 1);
                 v3 = this->f0x14c_32;
@@ -46,7 +46,7 @@ void class_14651fbb0::dtor()
     }
     v5 = *(v256_t *)&g_14615c000;
     this->f0x14c_32 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 264) = v5;
+    *(v256_u *)((void *)this + 264) = v5;
     this->f0x128_16 = 16;
     v6 = (struct s_1452e2b10_0 *)this->f0x100_64;
     if (v6 != NULL) {

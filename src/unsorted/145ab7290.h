@@ -37,7 +37,7 @@ struct class_1465a0700;
 struct s_145ab73e0_1;
 struct s_140006410_0;
 
-void sub_145ab73e0(struct class_1465a0700 *a1, struct s_145ab73e0_1 *a2, uint64_t a3);
+int32_t sub_145ab73e0(struct class_1465a0700 *a1, struct s_145ab73e0_1 *a2, uint64_t a3);
 void sub_145ab76b0(struct class_1465a0700 *a1, uint64_t a2, void *a3, uint8_t a4);
 void sub_145ab7780(struct s_145ab77e0_0 *a1, void *a2, uint32_t a3, uint8_t a4);
 void sub_145ab77e0(struct s_145ab77e0_0 *a1, uint8_t a2, uint8_t a3);

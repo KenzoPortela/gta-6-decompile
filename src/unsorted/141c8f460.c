@@ -5,8 +5,8 @@
 void *sub_141c8f460(void *a1, void *a2, uint64_t a3)
 {
     void *v1;
-    uint64_t v2, v5, v6;
-    uint8_t v3, v4, v7;
+    uint64_t v2, v5, v6, v7;
+    uint8_t v3, v4, v8;
 
     if (a3 == 0) {
         v1 = a1;
@@ -19,25 +19,26 @@ void *sub_141c8f460(void *a1, void *a2, uint64_t a3)
         v2 = (int32_t)strlen(a1);
     }
     v3 = *(uint8_t *)a2;
+    v4 = v3;
     v1 = a1 + v2;
     if (v3 == 0 || ~v2 + a3 == 0) {
         *(uint8_t *)v1 = 0;
         return a1;
     }
-    v4 = v3;
-    v5 = 0;
+    v5 = a3 - v2 - 2;
+    v6 = 0;
     for (;;) {
-        *(uint8_t *)(v1 + v5) = v4;
-        v6 = v5 + 1;
-        v7 = *(uint8_t *)(a2 + v5 + 1);
-        if (v7 == 0 || a3 - v2 - 2 == v5) {
+        *(uint8_t *)(v1 + v6) = v4;
+        v7 = v6 + 1;
+        v8 = *(uint8_t *)(a2 + v6 + 1);
+        v4 = v8;
+        if (v8 == 0 || v5 == v6) {
             break;
         } else {
-            v4 = v7;
-            v5 = v6;
+            v6 = v7;
         }
     }
-    v1 = v1 + v6;
+    v1 = v1 + v7;
     *(uint8_t *)v1 = 0;
     return a1;
 }

@@ -15,7 +15,7 @@ int32_t sub_145400190(void)
     if (v1 != (uint64_t)sub_145400200) {
         v2 = ((fn_t)v1)(&g_1475de450);
     } else {
-        v2 = sub_145400200();
+        v2 = sub_145400200(0);
     }
     if ((uint8_t)v2 == 0 && *(uint8_t *)&g_147b98468 != 0) {
         return *(uint32_u *)&g_147b98470;

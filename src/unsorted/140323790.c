@@ -5,7 +5,7 @@
 #include "unsorted/140323760.h"
 #include "unsorted/145072460.h"
 
-void class_146195790__vf9(struct class_146195790 *self)
+uint64_t class_146195790__vf9(struct class_146195790 *self)
 {
     struct class_146194cc0 *v1;
     uint64_t v2;
@@ -13,7 +13,7 @@ void class_146195790__vf9(struct class_146195790 *self)
     v1 = (struct class_146194cc0 *)self->f0x8_64;
     v2 = (uint64_t)v1->vt->vf9;
     if (v2 != (uint64_t)class_146194cc0__vf9) {
-        ((fn_t)v2)(v1, class_146194cc0__vf9); return;
+        return ((fn_t)v2)(v1, class_146194cc0__vf9);
     }
-    class_146194cc0__vf9(v1); return;
+    return ((void * (*)(FD_ANYARGS))class_146194cc0__vf9)(v1, 16);
 }

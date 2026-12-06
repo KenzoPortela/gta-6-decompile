@@ -16,7 +16,7 @@ int8_t sub_1454432a0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     struct s_1454432a0_34 *v10;
     struct s_1454432a0_35 *v17;
     uint16_t v18;
-    bool v20;
+    bool v20, v21;
 
     v1 = a5;
     v2 = *(ptr_u *)a2;
@@ -59,8 +59,9 @@ int8_t sub_1454432a0(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     if (v17 != NULL) {
         v18 = v17->f0x8_16;
         v19 = v14 >> 16;
-        v20 = v17->f0x48_16 != 0;
-        if (v19 >= v18 || ((v18 != 0) | v20) == 0) {
+        v20 = v18 != 0;
+        v21 = v17->f0x48_16 != 0;
+        if (v19 >= v18 || (v20 | v21) == 0) {
             v16 = 0;
             *(uint64_u *)a2 = v16;
             return (v16 != 0) & ((v16 != v1) | (v1 == 0));

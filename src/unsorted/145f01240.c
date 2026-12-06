@@ -19,7 +19,7 @@ int32_t sub_145f01240(struct s_145f01240_0 *a1, struct s_145f01240_1 *a2, void *
         return 0xc00000;
     }
     v1 = (void *)a1->f0x38_64;
-    v2 = (uint32_t)VCALL(v1, 9)(v1, a2->f0x10_32);
+    v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 9))(v1, a2->f0x10_32);
     if ((int32_t)a2->f0x10_32 >= 5) {
         v3 = (struct s_145f01240_32 *)a2->f0x20_64;
         v4 = VCALL(v3, 4)(v3);
@@ -27,15 +27,15 @@ int32_t sub_145f01240(struct s_145f01240_0 *a1, struct s_145f01240_1 *a2, void *
         v6 = ((v3->f0x46_8 & 2) == 0 ? (uint32_t)v3->f0x44_8 : 1) * (uint32_t)v5;
         if (v6 > 1) {
             v7 = (struct s_145f01240_32 *)a2->f0x20_64;
-            if ((int32_t)VCALL(v7, 4)(v7, v6)   >= 200) {
+            if (((int32_t (*)(FD_ANYARGS))VCALL(v7, 4))(v7, v6)   >= 200) {
                 v8 = (struct s_145f01240_32 *)a2->f0x20_64;
-                if ((int32_t)VCALL(v8, 4)(v8)   < 203) goto L_b32;
+                if (((int32_t (*)(FD_ANYARGS))VCALL(v8, 4))(v8)   < 203) goto L_b32;
             }
             v9 = (struct s_145f01240_32 *)a2->f0x20_64;
-            if ((uint32_t)VCALL(v9, 4)(v9)   != 66) goto L_b3;
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v9, 4))(v9)   != 66) goto L_b3;
         L_b32:
             v10 = (struct s_145f01240_32 *)a2->f0x20_64;
-            v11 = (uint32_t)VCALL(v10, 4)(v10);
+            v11 = ((uint32_t (*)(FD_ANYARGS))VCALL(v10, 4))(v10);
             if (v11 > 200) {
                 if (v11 == 201) {
                     if (*(uint8_t *)&g_14999ac01 != 0) {

@@ -8,8 +8,8 @@
 #include "unsorted/144089bd0.h"
 #include "unsorted/14016d020.h"
 
-void class_1465e9160::vf1(struct s_1400525e0_35 *a2)
+uint64_t class_1465e9160::vf1(struct s_1400525e0_35 *a2)
 {
     ((struct class_1465eaa20 *)(this))->sub_14159c010(a2);
-    ((struct class_146723b00 *)((struct class_146723b00 *)((uint64_t)this + 80)))->vf1(a2); return;
+    return ((struct class_146723b00 *)((struct class_146723b00 *)((uint64_t)this + 80)))->vf1(a2);
 }

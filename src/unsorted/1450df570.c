@@ -4,7 +4,7 @@
 #include "unsorted/14020ab20.h"
 #include "unsorted/1450df5f0.h"
 
-uint128_t sub_1450df570(struct s_1450df570_0 *a1)
+void sub_1450df570(struct s_1450df570_0 *a1)
 {
     sub_1450df5f0(a1);
     a1->f0x60_64 = 0;
@@ -18,5 +18,5 @@ uint128_t sub_1450df570(struct s_1450df570_0 *a1)
     a1->f0xac_64 = 0x3f8000003f000000;
     a1->f0xd5_16 = 0;
     a1->f0xb4_32 = 0x3f800000;
-    return 0;
+    return;
 }

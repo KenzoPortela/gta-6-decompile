@@ -21,8 +21,8 @@ struct class_1462a8ca0 *class_1462a8ca0::ctor_3(struct s_1400016d0_33 *a2, struc
     v6 = a8;
     local_38 = *(uint128_t *)a5;
     local_48 = *(uint128_t *)a4;
-    ((struct class_1462a87e0 *)((struct class_1462a87e0 *)this))->ctor_2(a2, a3, &local_48, ((uint64_t)(&local_38)), v2, v1, v3, v4);
-    this->vt = ((struct class_1462a8ca0_vtbl *)((void *)&g_1462a8ca0));
+    ((struct class_1462a87e0 *)((struct class_1462a87e0 *)this))->ctor_2(a2, a3, &local_48, &local_38, v2, v1, v3, v4);
+    this->vt = (void *)&g_1462a8ca0;
     this->f0x110_32 = 0x1ffff;
     this->f0x118_64 = 0xffffffff00000000;
     this->f0x120_8 = v6;

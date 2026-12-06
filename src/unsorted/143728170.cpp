@@ -25,7 +25,7 @@ int8_t class_1464f1eb0::vf4(struct s_14004dc20_0 *a2)
     if (v2 != NULL) {
         v3 = (struct s_143728170_34 *)sub_144fce000(v2->f0x14_32);
         if (v3 != NULL) {
-            if ((uint32_t)VCALL(v3, 1)(v3)   == 2) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3)   == 2) {
                 v4 = sub_142f56620(v3->f0x100_32);
                 if ((uint8_t)v4 != 0) {
                     return 1;

@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140048060.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140047f30.h"
 #include "unsorted/1456a3610.h"
 
@@ -21,7 +21,7 @@ void *sub_140048060(void *a1, void *a2, uint8_t a3)
     *(uint128_t *)a2 = 0;
     if (VCALL(a1, 16)(a1)   != 0) {
         local_90 = (uint64_t)a2;
-        v1 = (uint16_t)VCALL(a1, 5)(a1, 0);
+        v1 = ((uint16_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1, 0);
         if (v1 >= 1) {
             v2 = 0;
             for (;;) {

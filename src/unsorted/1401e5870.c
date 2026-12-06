@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1401e5870.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1401dda30.h"
 #include "unsorted/1435c9e90.h"
 #include "unsorted/145162130.h"
@@ -100,22 +100,25 @@ void sub_1401e5870(struct s_1401e5870_0 *a1)
             local_68 = *(uint128_t *)local_88;
             v26 = sub_1401df6e0(&local_68);
             v27 = v7->f0x48_16;
-            if (v25 >= v27 || *(uint32_u *)(v7->f0x40_64 + ((uint64_t)(uint32_t)v25 << 2)) != (uint32_t)v26) {
-                if (v27 == 0) break;
-                v28 = v7->f0x40_64;
-                v29 = v28;
-                v30 = (uint32_t)v27 << 2;
-                while (*(uint32_u *)v29 != (uint32_t)v26) {
-                    if (v30 == 4) {
-                        return;
-                    }
-                    v29 = v29 + 4;
-                    v30 = v30 - 4;
+            if (v25 < v27) {
+                if (*(uint32_u *)(v7->f0x40_64 + ((uint64_t)(uint32_t)v25 << 2)) == (uint32_t)v26) {
+                    v20 = (uint32_t)v25;
+                    goto L_b26;
                 }
-                v20 = (v29 - v28) >> 2;
-            } else {
-                v20 = (uint32_t)v25;
             }
+            if (v27 == 0) break;
+            v28 = v7->f0x40_64;
+            v29 = v28;
+            v30 = (uint32_t)v27 << 2;
+            while (*(uint32_u *)v29 != (uint32_t)v26) {
+                if (v30 == 4) {
+                    return;
+                }
+                v29 = v29 + 4;
+                v30 = v30 - 4;
+            }
+            v20 = (v29 - v28) >> 2;
+        L_b26:
             if ((uint32_t)v20 == -1) break;
             v31 = v24 + 1;
             v32 = a1->f0xf8_64 + v24 * 80 + 68;

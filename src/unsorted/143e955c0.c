@@ -8,9 +8,10 @@
 uint64_t sub_143e955c0(uint32_t a1, uint32_t a2)
 {
     void *rax;
-    uint32_t v1, v2, v4, v7;
-    uint64_t v3, v6;
+    uint32_t v1, v2, v4, v8;
+    uint64_t v3, v7;
     uint8_t v5;
+    void *v6;
 
     if (a2 != 0) {
         v1 = *(uint32_u *)&g_149e407a8;
@@ -24,12 +25,13 @@ uint64_t sub_143e955c0(uint32_t a1, uint32_t a2)
         if (((v4 == a2) | (v4 == 0)) != 0) {
             v5 = v4 != 0;
         } else {
+            v6 = rax + 56;
             do {
-                v3 = ((uint32_t)((v3 * 56 + ((uint64_t)rax + 56) - (uint64_t)rax) >> 3) * 0xb6db6db7) & v2;
-                v6 = v3 * 56;
-                v7 = *(uint32_u *)(rax + v6);
-                v5 = v7 != 0;
-            } while (v7 != 0 && v7 != a2);
+                v3 = ((uint32_t)((v3 * 56 + (uint64_t)v6 - (uint64_t)rax) >> 3) * 0xb6db6db7) & v2;
+                v7 = v3 * 56;
+                v8 = *(uint32_u *)(rax + v7);
+                v5 = v8 != 0;
+            } while (v8 != 0 && v8 != a2);
         }
         if (v5 == 0) {
             return   (uint64_t)rax;
@@ -39,5 +41,5 @@ uint64_t sub_143e955c0(uint32_t a1, uint32_t a2)
     if (rax == NULL || *(uint32_u *)(rax + 0x2b58) != 1) {
         return   (uint64_t)rax;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_142f51b70)(rax, a2);
+    return sub_142f51b70(rax, a2);
 }

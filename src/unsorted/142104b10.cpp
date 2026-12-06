@@ -11,6 +11,6 @@ int8_t class_146642b40::vf4()
     uint64_t v2;
 
     v1 = (struct s_142104b10_32 *)sub_144eb0860();
-    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(1,   &v2);
+    sub_144ed0ab0(1,   &v2);
     return (uint32_t)v2 - v1->f0x134_32 <= this->f0x10_32;
 }

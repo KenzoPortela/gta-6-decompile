@@ -21,10 +21,9 @@ void sub_14575b130(struct s_14575b130_0 *a1, uint32_t a2)
     return;
 }
 
-int8_t sub_14575b170(struct s_14575b170_0 *a1, uint32_t a2)
+void sub_14575b170(struct s_14575b170_0 *a1, uint32_t a2)
 {
     uint64_t v1, v2;
-    uint8_t v3;
     uint8_t local_11;
 
     a1->f0x13c_32 = a2;
@@ -34,7 +33,6 @@ int8_t sub_14575b170(struct s_14575b170_0 *a1, uint32_t a2)
     local_11 = 1;
     v1 = sub_144da2350((void *)a1 + 408);
     v2 = sub_1453c6a60(&local_11);
-    v3 = *(uint8_t *)v1;
-    *(uint8_t *)v1 = v2;
-    return v3;
+    (void)(atomic_xchg8(v1, (uint8_t)v2));
+    return;
 }

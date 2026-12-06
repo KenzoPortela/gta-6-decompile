@@ -84,9 +84,9 @@ void sub_1444810e0(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t 
             } else {
                 v20 = sub_142df0000(v19->f0x50_64, v19->f0x58_16);
                 v11 = v19->f0xe8_16;
+                v12 = (uint32_t)v20 == 0;
                 sub_142dd95e0(v19, local_54);
                 v10 = *(uint32_u *)local_54;
-                v12 = (uint32_t)v20 == 0;
             }
         }
     }

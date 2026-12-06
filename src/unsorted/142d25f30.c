@@ -13,7 +13,7 @@ struct class_1463711e0 *sub_142d25f30(struct class_1463711e0 *a1, uint32_t a2)
     a1->f0xb0_64 = (uint64_t)&g_1461f6a70;
     a1->f0xe0_64 = 6;
     if (a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 16, &g_1461f6a70, &g_1463710b0);
     }
     return a1;
 }

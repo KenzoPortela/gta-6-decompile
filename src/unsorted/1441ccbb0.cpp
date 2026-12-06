@@ -10,9 +10,10 @@
 #include "unsorted/1441ccec0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1441ccbb0(void)
+void *sub_1441ccbb0(void)
 {
     uint32_t v1, v2;
+    void *v3;
 
     *(uint16_u *)&g_1499ffa8c = 1285;
     *(uint16_u *)&g_1499ffa90 = 50;
@@ -35,7 +36,7 @@ void sub_1441ccbb0(void)
     if ((*(uint64_u *)&g_149a2eeb8 | *(uint64_u *)&g_149a2eea8) == 0) {
         v2 = *(uint32_u *)&g_149a2eea0;
     } else {
-        v2 = (uint32_t)((fn_t)*(uint64_u *)&g_149a2eec0)(&g_149a2eea8);
+        v2 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_149a2eec0))(&g_149a2eea8);
     }
     *(uint8_t *)&g_149a2eec8 = (uint8_t)sub_1409d3e70(v2 + v1, 0);
     atexit(sub_1441ccf60);
@@ -93,9 +94,9 @@ void sub_1441ccbb0(void)
     *(uint64_u *)&g_149a35e72 = 0;
     *(uint32_u *)&g_149a35e80 = 0xfffffffe;
     *(uint32_u *)&g_149a36ae0 = 0;
-    memset(&g_149a35e84, 0, 3146);
+    v3 = (void *)memset(&g_149a35e84, 0, 3146);
     *(uint64_u *)&g_149a36ad0 = 0;
     *(uint64_u *)&g_149a36ad6 = 0;
     *(uint16_u *)&g_149a36ae4 = 0xffff;
-    return;
+    return v3;
 }

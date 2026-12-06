@@ -12,15 +12,15 @@ struct class_1466861c0 *sub_141492230(void *a1, void *a2)
 {
     struct class_1466861c0 *v1;
 
-    v1 = ((struct class_1466861c0 *)(*(ptr_u *)a2));
+    v1 = *(ptr_u *)a2;
     ((struct class_146685fb0 *)((struct class_146685fb0 *)v1))->ctor(a1);
-    v1->vt = ((struct class_1466861c0_vtbl *)((void *)&g_1466861c0));
-    ((struct class_146688960 *)((struct class_146688960 *)((uint64_t)v1 + 448)))->ctor(((struct s_1401cb250_32 *)(((char *)(a1)) + 160)));
+    v1->vt = (void *)&g_1466861c0;
+    ((struct class_146688960 *)((struct class_146688960 *)((uint64_t)v1 + 448)))->ctor(a1 + 160);
     v1->f0x550_64 = 0;
     v1->f0x538_64 = (uint64_t)v1;
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 1376;
-    sub_1414922a0(((struct class_146685fb0 *)(v1)), a2);
+    sub_1414922a0(v1, a2);
     return v1;
 }
 
@@ -34,7 +34,7 @@ void class_146685fb0::sub_1414922b0(void *a2)
     struct s_1414922b0_32 *v1;
     void *v2, *v3;
 
-    sub_14042a940(((struct class_146687200 *)(this)), a2);
+    sub_14042a940(this, a2);
     v1 = (struct s_1414922b0_32 *)this->f0x8_64;
     v2 = (void *)v1->f0x90_64;
     if (v2 != NULL) {

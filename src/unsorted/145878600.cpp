@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145878600.h"
-#include "unsorted/140014c60.h"
+#include "unsorted/1400c3d00.h"
 #include "unsorted/140151c40.h"
 #include "unsorted/140180fe0.h"
 #include "unsorted/14025e270.h"
@@ -13,12 +13,12 @@
 
 struct class_146635a98 *class_146635a98::deleting_dtor(uint32_t a2)
 {
-    void *v1;
+    struct class_14663bde0 *v1;
 
     this->dtor();
     if (a2 != 0) {
         v1 = *(ptr_u *)&g_14abcc310;
-        VCALL(v1, 12)(v1, this);
+        v1->vt->vf12__purecall(v1, this);
     }
     return this;
 }
@@ -36,7 +36,7 @@ void class_146635a98::dtor()
     struct s_14503e5c0_0 *v7;
     struct s_145878630_34 *v8;
 
-    self->vt = ((struct class_146635a98_vtbl *)((void *)&g_146635a98));
+    self->vt = (void *)&g_146635a98;
     v1 = (struct s_145878630_32 *)self->f0x10_64;
     if (v1 != NULL) {
         v2 = self->f0x18_64;

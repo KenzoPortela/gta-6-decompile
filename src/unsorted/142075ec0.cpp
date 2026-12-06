@@ -10,5 +10,5 @@ void class_146528800::sub_142075ec0()
     if (this->f0x72_16 == 0xffff) {
         return;
     }
-    sub_1404327b0(((struct s_1400f70b0_0 *)(*(uint64_u *)&g_1492dce40)), ((char *)((void *)this)) + 114); return;
+    sub_1404327b0(*(uint64_u *)&g_1492dce40, (void *)this + 114); return;
 }

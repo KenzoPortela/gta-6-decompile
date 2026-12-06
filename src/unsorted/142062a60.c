@@ -38,7 +38,7 @@ int32_t sub_142062a60(uint32_t a1)
         if ((uint8_t)v3 != 0) {
             return rdi;
         }
-        if ((uint8_t)sub_144eada80(v2, 4) != 0 || v2->f0x16f0_32 == 0xb283e4e4) {
+        if ((uint8_t)sub_144eada80(v2, 4, 4)   != 0 || v2->f0x16f0_32 == 0xb283e4e4) {
             return rdi;
         }
     }

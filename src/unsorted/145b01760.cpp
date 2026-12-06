@@ -16,7 +16,7 @@ int32_t class_146627e80::vf7()
     sub_141d46870(this);
     v1 = sub_145b017c0(this);
     if ((uint32_t)v1 == 1) {
-        sub_145b017a0(((struct class_146627820 *)(*(uint64_u *)&g_14ab73228)), ((struct class_146627d10 *)(this)));
+        sub_145b017a0(*(uint64_u *)&g_14ab73228, this);
         v1 = (uint32_t)v1;
     }
     return v1;
@@ -41,7 +41,7 @@ int32_t sub_145b017c0(struct class_146627e80 *a1)
         v2 = 0;
         v1 = 1;
         do {
-            v3 = (uint32_t)sub_140d2aee0(((struct class_1466264d0 *)(*(uint64_u *)(a1->f0x568_64 + (v2 << 3)))));
+            v3 = (uint32_t)sub_140d2aee0(*(uint64_u *)(a1->f0x568_64 + (v2 << 3)));
             if (v3 == 1) goto continue_b3;
             if (v3 != 0) {
                 return 2;

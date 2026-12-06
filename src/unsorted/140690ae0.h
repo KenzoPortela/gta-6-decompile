@@ -16,11 +16,12 @@ struct s_140690af0_1 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140690af0_1) == 2224, "");
 
+struct class_146678560;
 struct s_140014c20_0;
 struct s_140690af0_1;
 
-void sub_140690ae0(struct s_140690af0_0 *a1, struct s_140690af0_1 *a2);
-void sub_140690af0(struct s_140690af0_0 *a1, struct s_140690af0_1 *a2);
+uint64_t sub_140690ae0(struct s_140690af0_0 *a1, struct s_140690af0_1 *a2);
+struct class_146678560 *sub_140690af0(struct s_140690af0_0 *a1, struct s_140690af0_1 *a2);
 
 #ifdef __cplusplus
 }

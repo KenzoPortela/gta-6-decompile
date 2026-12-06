@@ -4,7 +4,7 @@
 #include "unsorted/141b17990.h"
 #include "unsorted/14225baf0.h"
 
-void sub_14225ba30(void *a1)
+uint64_t sub_14225ba30(void *a1)
 {
     ((struct class_1463158c0 *)((struct class_1463158c0 *)((uint64_t)a1 + 3960)))->dtor();
     ((struct class_1463158c0 *)((struct class_1463158c0 *)((uint64_t)a1 + 3656)))->dtor();
@@ -19,5 +19,5 @@ void sub_14225ba30(void *a1)
     ((struct class_1463158c0 *)((struct class_1463158c0 *)((uint64_t)a1 + 920)))->dtor();
     ((struct class_1463158c0 *)((struct class_1463158c0 *)((uint64_t)a1 + 616)))->dtor();
     ((struct class_1463158c0 *)((struct class_1463158c0 *)((uint64_t)a1 + 312)))->dtor();
-    ((struct class_1463158c0 *)((struct class_1463158c0 *)((uint64_t)a1 + 8)))->dtor(); return;
+    return ((struct class_1463158c0 *)((struct class_1463158c0 *)((uint64_t)a1 + 8)))->dtor();
 }

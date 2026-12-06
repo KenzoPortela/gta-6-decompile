@@ -45,7 +45,7 @@ struct s_141b157b0_0;
 struct s_141b15820_0;
 
 void sub_141b157b0(struct s_141b157b0_0 *a1);
-uint128_t sub_141b15820(struct s_141b15820_0 *a1);
+void sub_141b15820(struct s_141b15820_0 *a1);
 
 #ifdef __cplusplus
 }

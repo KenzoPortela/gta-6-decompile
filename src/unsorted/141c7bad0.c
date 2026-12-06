@@ -33,7 +33,7 @@
 #include "unsorted/145e76450.h"
 #include "unsorted/145effb40.h"
 
-void sub_141c7bad0(void)
+uint64_t sub_141c7bad0(void)
 {
     struct s_141c7bad0_32 *v1;
     void *v2, *v7, *v15;
@@ -91,5 +91,5 @@ void sub_141c7bad0(void)
     sub_145dd1820(v21);
     sub_145dced30(v21);
     sub_145e71ae0((int64_t)(int32_t)sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x9024a51c, 1));
-    sub_145e6e210((int64_t)(int32_t)sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x72fe19de, 1)); return;
+    return sub_145e6e210((int64_t)(int32_t)sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x72fe19de, 1));
 }

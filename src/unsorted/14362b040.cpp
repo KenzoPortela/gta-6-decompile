@@ -10,17 +10,17 @@ uint64_t sub_14362b040(uint32_t a1, float a2)
     if (a1 == 1) {
         v1 = (void *)sub_144f97130(24);
         if (v1 != NULL) {
-            *(uint32_u *)(((char *)(v1)) + 8) = 1;
-            *(float_u *)(((char *)(v1)) + 12) = a2;
+            *(uint32_u *)(v1 + 8) = 1;
+            *(float_u *)(v1 + 12) = a2;
             *(ptr_u *)v1 = (void *)&g_14647b1d8;
-            *(uint32_u *)(((char *)(v1)) + 16) = 0;
+            *(uint32_u *)(v1 + 16) = 0;
             return (uint64_t)v1;
         }
     } else if (a1 == 0) {
         v1 = (void *)sub_144f97130(16);
         if (v1 != NULL) {
-            *(uint32_u *)(((char *)(v1)) + 8) = 0;
-            *(float_u *)(((char *)(v1)) + 12) = a2;
+            *(uint32_u *)(v1 + 8) = 0;
+            *(float_u *)(v1 + 12) = a2;
             *(ptr_u *)v1 = (void *)&g_14647b1c8;
             return (uint64_t)v1;
         }
@@ -48,7 +48,8 @@ uint128_t class_14647b1d8::vf1(float a2, uint128_t a3, float a4)
 
 uint128_t class_14647b1c8::vf1(uint128_t a2, uint128_t a3, float a4)
 {
-    float v1, v2, v3;
+    float v1, v2, v4;
+    uint128_t v3, v5;
 
     v1 = this->f0xc_f32;
     if (0.0f > v1) {
@@ -60,14 +61,16 @@ uint128_t class_14647b1c8::vf1(uint128_t a2, uint128_t a3, float a4)
             return a3;
         }
         v2 = f32_fma(-v1, a4, as_f32((uint32_t)a2));
+        v3 = insert128(a2, as_u32(v2), 0, 32);
         if (!(as_f32((uint32_t)a3) > v2)) {
-            a3 = insert128(a2, as_u32(v2), 0, 32);
+            a3 = v3;
             return a3;
         }
     } else {
-        v3 = f32_fma(v1, a4, as_f32((uint32_t)a2));
-        if (!(v3 > as_f32((uint32_t)a3))) {
-            a3 = insert128(a2, as_u32(v3), 0, 32);
+        v4 = f32_fma(v1, a4, as_f32((uint32_t)a2));
+        v5 = insert128(a2, as_u32(v4), 0, 32);
+        if (!(v4 > as_f32((uint32_t)a3))) {
+            a3 = v5;
             return a3;
         }
     }

@@ -7,7 +7,7 @@
 #include "unsorted/144fde440.h"
 #include "unsorted/1452290f0.h"
 
-void sub_1413f8920(struct s_1413f8920_0 *a1, struct s_1452290f0_2 *a2, uint32_t a3)
+int32_t sub_1413f8920(struct s_1413f8920_0 *a1, struct s_1452290f0_2 *a2, uint32_t a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
@@ -15,7 +15,7 @@ void sub_1413f8920(struct s_1413f8920_0 *a1, struct s_1452290f0_2 *a2, uint32_t 
         v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v71, v72, v73, v74, v77, v78, v79, v80;
     uint64_t v70;
     v256_t v75, v76, v81, v82;
-    uint32_t v83;
+    uint32_t v83, v84;
     uint128_t local_188;
     uint8_t local_178[48];
     uint8_t local_148[48];
@@ -133,8 +133,9 @@ void sub_1413f8920(struct s_1413f8920_0 *a1, struct s_1452290f0_2 *a2, uint32_t 
     *(v256_u *)a1 = concat256_128(v78, v77);
     *(v256_u *)((void *)a1 + 16) = concat256_128(v80, v79);
     sub_144fdafd0((void *)a1 + 48, local_118);
-    v83 = *(uint32_u *)&local_118[27];
-    a1->f0x48_32 = *(uint32_u *)&local_118[24];
-    a1->f0x4b_32 = v83;
-    return;
+    v83 = *(uint32_u *)&local_118[24];
+    v84 = *(uint32_u *)&local_118[27];
+    a1->f0x48_32 = v83;
+    a1->f0x4b_32 = v84;
+    return v83;
 }

@@ -4,7 +4,7 @@
 #include "unsorted/140057650.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_1437a1900(struct s_1437a1900_0 *a1)
+void sub_1437a1900(struct s_1437a1900_0 *a1)
 {
     uint64_t v1, v2, v4;
     uint16_t v3;
@@ -32,7 +32,7 @@ int32_t sub_1437a1900(struct s_1437a1900_0 *a1)
     }
     a1->f0x4_32 = 0;
     a1->f0x1_32 = 0;
-    return 0;
+    return;
 }
 
 void sub_1437a1980(struct s_1437a1980_0 *a1)
@@ -48,7 +48,7 @@ void sub_1437a1980(struct s_1437a1980_0 *a1)
             v4 = *(uint64_u *)(a1->f0x28_64 + (v2 << 3));
             if (v4 != 0) {
                 sub_1437a1980(v4);
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 64);
                 v3 = a1->f0x30_16;
             }
             v2 = v2 + 1;
@@ -80,15 +80,15 @@ struct class_14659e650 *sub_1437a1a20(void)
     return *(ptr_u *)&g_146bbc780;
 }
 
-void sub_1437a1a30(void)
+struct s_1437a1a80_0 *sub_1437a1a30(void)
 {
     struct s_1437a1a80_0 *v1;
 
-    v1 = (struct s_1437a1a80_0 *)sub_144d9c160(64);
+    v1 = (struct s_1437a1a80_0 *)sub_144d9c160(64, 8);
     if (v1 != NULL) {
         sub_1437a1a80(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1437a1a60(uint64_t a1, struct s_1437a1a80_0 *a2)

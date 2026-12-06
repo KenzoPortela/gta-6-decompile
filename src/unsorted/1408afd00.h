@@ -115,12 +115,12 @@ struct s_140001440_32;
 extern uint64_t g_1499aafe0;
 
 int32_t sub_1408afd00(struct s_1408afd00_0 *a1);
-int32_t sub_1408afda0(struct s_1408afda0_0 *a1);
+void sub_1408afda0(struct s_1408afda0_0 *a1);
 void sub_1408afe20(struct s_1408afe20_0 *a1);
-void sub_1408b00c0(struct s_1408b00c0_0 *a1);
-void sub_1408b03c0(struct s_1408b03c0_0 *a1, struct s_1408b0940_2 *a2, struct s_1408b0940_1 *a3);
+uint64_t sub_1408b00c0(struct s_1408b00c0_0 *a1);
+int32_t sub_1408b03c0(struct s_1408b03c0_0 *a1, struct s_1408b0940_2 *a2, struct s_1408b0940_1 *a3);
 void sub_1408b03f0(struct s_1408b03f0_0 *a1);
-void sub_1408b04d0(void *a1, void *a2, struct s_1408b0940_2 *a3, struct s_1408b0940_1 *a4);
+int8_t sub_1408b04d0(void *a1, void *a2, struct s_1408b0940_2 *a3, struct s_1408b0940_1 *a4);
 uint64_t sub_1408b0940(struct s_1408b0940_0 *a1, struct s_1408b0940_1 *a2, struct s_1408b0940_2 *a3, uint32_t a4);
 int8_t sub_1408b0b30(struct s_1408b0b60_0 *a1, uint16_t a2);
 int8_t sub_1408b0b40(struct s_1408b0b60_0 *a1, uint16_t a2);

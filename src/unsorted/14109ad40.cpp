@@ -11,7 +11,7 @@ uint64_t class_14627bad0::vf18(struct s_140001440_32 *a2)
 
     v1 = sub_144da10f0(a2->f0x9c_32);
     if (v1 != 0) {
-        v2 = sub_144e92640(((struct s_1404e0980_0 *)(v1 + 288)), 402);
+        v2 = sub_144e92640(v1 + 288, 402);
         if ((uint32_t)v2 != -1) {
             return (v2 & 0xffffffffffffff00) | 1;
         }

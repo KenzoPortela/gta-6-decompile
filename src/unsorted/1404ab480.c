@@ -29,23 +29,24 @@ void sub_1404ab480(void)
 
 void sub_1404ab4e0(void *a1, uint16_t a2, struct s_14077b0f0_1 *a3, void *a4)
 {
-    uint64_t v1, v3;
-    struct s_1404ab4e0_32 *v2;
+    uint64_t v1, v2, v4;
+    struct s_1404ab4e0_32 *v3;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint32_t)a2 << 3;
+    v2 = 0;
     do {
-        v2 = *(ptr_u *)(a1 + v1);
-        if ((uint8_t)sub_1404ab550(v2, a3) == 0) goto continue_b3;
-        v3 = v2->f0x30_64;
-        if (v3 != 0) {
-            ((fn_t)v3)(v2, a3, a4);
+        v3 = *(ptr_u *)(a1 + v2);
+        if ((uint8_t)sub_1404ab550(v3, a3) == 0) goto continue_b3;
+        v4 = v3->f0x30_64;
+        if (v4 != 0) {
+            ((fn_t)v4)(v3, a3, a4);
         }
     continue_b3:
-        v1 = v1 + 8;
-    } while ((uint32_t)a2 << 3 != v1);
+        v2 = v2 + 8;
+    } while (v1 != v2);
     return;
 }
 

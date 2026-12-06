@@ -15,11 +15,11 @@
 void sub_142f7bba0(struct s_142f7bba0_0 *a1, uint32_t a2, uint8_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
 {
     void *v1, *v2, *v3, *v4, *v11;
-    uint32_t v5, v8, v9, v13;
+    uint32_t v5, v8, v9, v14;
     struct s_142f7bba0_32 *v6;
     struct s_142f7bba0_33 *v7;
     uint8_t v10;
-    uint64_t v12, v14;
+    uint64_t v12, v13, v15;
     uint8_t local_108[32];
     uint8_t local_e8[32];
     uint8_t local_c8[32];
@@ -41,10 +41,12 @@ void sub_142f7bba0(struct s_142f7bba0_0 *a1, uint32_t a2, uint8_t a3, uint64_t a
         }
     }
     if (a3 == 0) {
-        sub_142f7bdc0(a1, 0x74a70540); return;
+        v5 = 0x74a70540;
+        sub_142f7bdc0(a1, v5); return;
     }
     if ((uint8_t)sub_142f7bd90(a1->f0x9c_32) != 0) {
-        sub_142f7bdc0(a1, 0x74a70540); return;
+        v5 = 0x74a70540;
+        sub_142f7bdc0(a1, v5); return;
     }
     v6 = (struct s_142f7bba0_32 *)sub_144fa1860(a1->f0x9c_32);
     if (v6 != NULL) {
@@ -71,25 +73,26 @@ L_b9:
         v10 = 1;
     } else {
         v11 = *(ptr_u *)&g_147f02638;
-        v12 = 0;
+        v12 = ((uint64_t)v9 << 2) - 4;
+        v13 = 0;
         for (;;) {
-            v13 = *(uint32_u *)(v11 + v12);
-            if (v13 == v5) break;
-            if (((uint64_t)v9 << 2) - 4 != v12) {
-                v12 = v12 + 4;
+            v14 = *(uint32_u *)(v11 + v13);
+            if (v14 == v5) break;
+            if (v12 != v13) {
+                v13 = v13 + 4;
             } else {
                 break;
             }
         }
-        v10 = v13 != v5;
+        v10 = v14 != v5;
     }
-    v14 = *(uint64_u *)&g_14ab56d70;
+    v15 = *(uint64_u *)&g_14ab56d70;
     *(uint8_t *)&local_60[18] = v10;
     *(uint8_t *)&local_60[19] = 0;
     *(v256_u *)local_c8 = v256(0, 0, 0, 0);
     *(v256_u *)local_e8 = *(v256_u *)v1;
     *(v256_u *)local_108 = *(v256_u *)v2;
-    sub_1427ad520(v14, local_a8, v5, local_108, local_e8, local_c8);
+    sub_1427ad520(v15, local_a8, v5, local_108, local_e8, local_c8);
     sub_140155cf0(local_60);
     return;
 }

@@ -12,7 +12,7 @@
 #include "unsorted/144dda430.h"
 #include "unsorted/1450865c0.h"
 
-uint128_t sub_14242ecb0(struct s_14242ecb0_0 *a1)
+void sub_14242ecb0(struct s_14242ecb0_0 *a1)
 {
     uint64_t v1, v2, v4, v5, v11;
     struct s_14242ecb0_32 *v3;
@@ -74,5 +74,5 @@ uint128_t sub_14242ecb0(struct s_14242ecb0_0 *a1)
     a1->f0x62c_32 = 0;
     *(uint64_u *)((void *)a1 + 1588) = 0;
     *(uint64_u *)((void *)a1 + 1596) = 0x4cbebc2000000000;
-    return u128(0x4cbebc2000000000, 0x0);
+    return;
 }

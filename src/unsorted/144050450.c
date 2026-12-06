@@ -3,7 +3,7 @@
 #include "unsorted/144050450.h"
 #include "unsorted/140057650.h"
 #include "unsorted/14056e730.h"
-#include "unsorted/14080e220.h"
+#include "unsorted/140a4db30.h"
 #include "unsorted/141079720.h"
 #include "unsorted/144d9a260.h"
 
@@ -35,7 +35,7 @@ void sub_144050450(struct s_144050450_0 *a1)
                 sub_144d9c130(v7);
             }
         }
-        sub_144d9c130(v6);
+        sub_144d9c130(v6, 16);
         v5 = a1->f0x10_16;
     continue_b7:
         v4 = v4 + 1;
@@ -55,29 +55,29 @@ struct class_14659e650 *sub_1440504e0(void)
     return *(ptr_u *)&g_146c939e0;
 }
 
-void sub_1440504f0(void)
+void *sub_1440504f0(void)
 {
-    uint64_t v1;
+    void *v1;
 
-    v1 = sub_144d9c160(24);
-    if (v1 != 0) {
+    v1 = (void *)sub_144d9c160(24, 4);
+    if (v1 != NULL) {
         *(uint32_u *)v1 = 0;
     }
-    return;
+    return v1;
 }
 
-void sub_144050510(void)
+struct s_144050510_16 *sub_144050510(void)
 {
-    struct s_144050510_32 *v1;
+    struct s_144050510_16 *v1;
 
-    v1 = (struct s_144050510_32 *)sub_144d9c160(56);
+    v1 = (struct s_144050510_16 *)sub_144d9c160(56, 8);
     if (v1 != NULL) {
         v1->f0x8_64 = 0;
         v1->f0x10_32 = 0;
         v1->f0x0_8 = 1;
         v1->f0x18_32 = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_144050540(uint64_t a1, struct s_144050450_0 *a2)

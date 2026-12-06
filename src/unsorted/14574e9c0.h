@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/14080bae0.h"
 #define s_14574ec00_0 s_140107cf0_0
-#define s_14574eb70_0 s_14333ab00_0
+#define s_14574eb70_0 s_1412cfa50_32
 #define s_14574ed50_0 s_14574eb10_0
 
 #define FD_SLOTS_class_14639ff40 FD_SLOTS_class_1463a0030
@@ -30,13 +30,14 @@ struct class_14639abd0;
 struct class_14639ac80;
 struct class_14639acb0;
 struct class_14639ace0;
+struct class_14639fcd0;
 struct class_14639fda0;
 struct class_14639ff40;
 struct class_1463aac20;
 struct class_1463aac40;
 struct class_1463aad00;
 struct s_14574eb10_0;
-struct s_14333ab00_0;
+struct s_1412cfa50_32;
 struct s_140107cf0_0;
 struct s_14574eb10_0;
 #define s_1458737a0_1 class_14639abb0
@@ -47,7 +48,7 @@ extern const uint8_t g_14639ace0[];
 extern const uint8_t g_14639ff40[];
 extern uint64_t g_146a63900;
 
-void sub_14574e9f0(struct s_1458737a0_1 *a1);
+struct class_14639acb0 *sub_14574e9f0(struct s_1458737a0_1 *a1);
 struct s_14574eb70_0 *sub_14574eb10(struct s_14574eb10_0 *a1);
 struct s_14574eb70_0 *sub_14574eb70(struct s_14574eb70_0 *a1);
 void sub_14574eba0(void *a1, void *a2, void *a3);

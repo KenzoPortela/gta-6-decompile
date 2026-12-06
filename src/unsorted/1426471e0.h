@@ -30,7 +30,9 @@ void vf2(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466746f0) == 16, "");
 
-void sub_1426471e0(void);
+struct class_1466746f0;
+
+struct class_1466746f0 *sub_1426471e0(void);
 
 #ifdef __cplusplus
 }

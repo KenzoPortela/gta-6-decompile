@@ -58,7 +58,7 @@ extern v128_t g_146bd07f0;
 extern v128_t g_146bd0800;
 extern v128_t g_146bd0810;
 
-float sub_1438e9f30(struct s_1438e9f30_0 *a1, float a2);
+void sub_1438e9f30(struct s_1438e9f30_0 *a1, float a2);
 void sub_1438ea080(struct s_1438ea080_0 *a1, uint128_t a2, void *a3);
 float sub_1438eae50(struct s_1438eae50_0 *a1, void *a2);
 uint128_t sub_1438eaf70(struct s_1438eaf70_0 *a1, void *a2, int32_t a3, void *a4);

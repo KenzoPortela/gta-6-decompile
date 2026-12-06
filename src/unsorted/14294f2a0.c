@@ -15,7 +15,7 @@ uint64_t sub_14294f2a0(uint32_t a1, uint32_t a2)
         v2 = (int16_t)v1;
         v3 = v2 * 72;
         if (*(uint32_u *)(g_147bb53d4 + v3) == a2) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_145ebee40)(g_147bb53c0 + v3);
+            return sub_145ebee40(g_147bb53c0 + v3);
         }
         v1 = v2 * 9;
     }

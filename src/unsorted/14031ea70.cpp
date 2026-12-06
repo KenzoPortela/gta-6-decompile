@@ -20,12 +20,13 @@
 #include "unsorted/1454352a0.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1462e6510::vf85()
+uint64_t class_1462e6510::vf85()
 {
     struct s_14031ea70_33 *v1;
     uint32_t v2, v4;
     struct s_144f82c90_0 *v3;
     struct s_14031ea70_35 *v5;
+    uint64_t v6;
 
     v1 = (struct s_14031ea70_33 *)this->f0x38_64;
     if ((uint8_t)sub_144dd11b0(this->f0x9c_32) != 0) {
@@ -52,14 +53,17 @@ void class_1462e6510::vf85()
             sub_1454352a0(v1);
         }
     }
-    if ((uint8_t)sub_144ef4040(((struct s_1400016d0_33 *)(this))) != 0) {
-        return;
+    v5 = (struct s_14031ea70_35 *)sub_144ef4040(((struct s_1400016d0_33 *)(this)));
+    if ((uint8_t)(uint64_t)v5 != 0) {
+        return (uint64_t)v5;
     }
     v5 = (struct s_14031ea70_35 *)sub_144ed8740(this->f0x9c_32);
     if (v5 != NULL) {
-        if ((uint8_t)sub_144ffea40(v5->f0x54_32) != 0 || (v5->f0x5c_8 & 8) != 0) {
-            sub_1451f2f80(this); return;
+        v6 = sub_144ffea40(v5->f0x54_32);
+        if ((uint8_t)v6 != 0 || (v5->f0x5c_8 & 8) != 0) {
+            return ((uint64_t)(sub_1451f2f80(this)));
         }
+        v5 = (struct s_14031ea70_35 *)v6;
     }
-    return;
+    return (uint64_t)v5;
 }

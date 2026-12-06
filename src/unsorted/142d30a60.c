@@ -66,6 +66,6 @@ int32_t sub_142d30a60(struct s_142d30a60_0 *a1, void *a2, struct s_142d30a60_2 *
     if ((uint8_t)sub_140de63c0(a4->f0x0_64, a4->f0x8_32, 0x6e71b88c, 0) != 0) {
         return v4;
     }
-    v4 = (v4 & 0xffffffffffffff00) | ((uint8_t)v10 & (uint8_t)VCALL(a1, 36)(a1, a3, a4, 0, 0xbf800000, 0xbf800000, v9));
+    v4 = (v4 & 0xffffffffffffff00) | ((uint8_t)v10 & ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 36))(a1, a3, a4, 0, 0xbf800000, 0xbf800000, v9));
     return v4;
 }

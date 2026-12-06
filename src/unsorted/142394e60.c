@@ -9,7 +9,7 @@
 #include "unsorted/1414f55e0.h"
 #include "unsorted/141517f60.h"
 
-void sub_142394e60(struct s_142394e60_0 *a1)
+uint64_t sub_142394e60(struct s_142394e60_0 *a1)
 {
     void *v1;
     struct class_146194cc0 *v2;
@@ -24,7 +24,7 @@ void sub_142394e60(struct s_142394e60_0 *a1)
     sub_142395200(a1, (void *)a1 + 64);
     a1->f0x38_64 = (uint64_t)a1;
     v2 = *(ptr_u *)(*(uint64_u *)&g_14aad3ce0 + 8);
-    v2->vt->vf27(v2, (void *)a1 + 56); return;
+    return v2->vt->vf27(v2, (void *)a1 + 56);
 }
 
 void sub_142394ee0(struct s_142394ee0_0 *a1)
@@ -123,68 +123,62 @@ void *sub_142395200(void *a1, void *a2)
     return a1;
 }
 
-float sub_142395210(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
+void sub_142395210(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
 {
     void *v1, *v2, *v3;
-    float v4;
-    uint64_t v5;
-    uint32_t v6;
+    uint64_t v4;
+    uint32_t v5;
 
     v1 = (void *)a6;
     v2 = (void *)a7;
     v3 = (void *)a5;
-    v4 = (float)(int32_t)a1;
     *(uint8_t *)a8 = 0;
-    *(float_u *)a2 = v4;
+    *(float_u *)a2 = (float)(int32_t)a1;
     *(uint32_u *)a3 = 0;
     *(uint32_u *)a4 = 0x40000000;
     *(uint32_u *)v3 = 0xde282a3a;
     if (a1 <= 2) {
-        v5 = (uint64_t)a1 << 2;
-        v6 = *(uint32_u *)(g_1461ce1f8 + v5);
-        *(uint32_u *)v1 = *(uint32_u *)(g_1461ce1ec + v5);
-        *(uint32_u *)v2 = v6;
+        v4 = (uint64_t)a1 << 2;
+        v5 = *(uint32_u *)(g_1461ce1f8 + v4);
+        *(uint32_u *)v1 = *(uint32_u *)(g_1461ce1ec + v4);
+        *(uint32_u *)v2 = v5;
     }
-    return v4;
+    return;
 }
 
-float sub_142395270(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
+void sub_142395270(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
 {
     void *v1, *v2, *v3;
-    uint32_t v4, v7;
-    float v5;
-    uint64_t v6;
+    uint32_t v4, v6;
+    uint64_t v5;
 
     v1 = (void *)a6;
     v2 = (void *)a7;
     v3 = (void *)a5;
     v4 = a1 - 1;
-    v5 = (float)(int32_t)v4;
     *(uint8_t *)a8 = 1;
-    *(float_u *)a2 = v5;
+    *(float_u *)a2 = (float)(int32_t)v4;
     *(uint32_u *)a3 = 0;
     *(uint32_u *)a4 = 0x40400000;
     *(uint32_u *)v3 = 0x1dcc7dd0;
     if (v4 <= 3) {
-        v6 = (uint64_t)v4 << 2;
-        v7 = *(uint32_u *)(g_1461ce214 + v6);
-        *(uint32_u *)v1 = *(uint32_u *)(g_1461ce204 + v6);
-        *(uint32_u *)v2 = v7;
+        v5 = (uint64_t)v4 << 2;
+        v6 = *(uint32_u *)(g_1461ce214 + v5);
+        *(uint32_u *)v1 = *(uint32_u *)(g_1461ce204 + v5);
+        *(uint32_u *)v2 = v6;
     }
-    return v5;
+    return;
 }
 
-float sub_1423952d0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
+void sub_1423952d0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8)
 {
     void *v1, *v2, *v3;
-    float v4;
 
     v1 = (void *)a7;
     v2 = (void *)a5;
     v3 = (void *)a6;
-    v4 = (float)(int32_t)a1;
     *(uint8_t *)a8 = 1;
-    *(float_u *)a2 = v4;
+    *(float_u *)a2 = (float)(int32_t)a1;
     *(uint32_u *)a3 = 0;
     *(uint32_u *)a4 = 0x40400000;
     *(uint32_u *)v2 = 0xd1785886;
@@ -192,7 +186,7 @@ float sub_1423952d0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5, uint
     if (a1 <= 3) {
         *(uint32_u *)v1 = *(uint32_u *)(g_1461ce224 + ((uint64_t)a1 << 2));
     }
-    return v4;
+    return;
 }
 
 void sub_142395320(struct s_142395320_0 *a1)
@@ -232,7 +226,7 @@ int32_t sub_1423953b0(uint32_t a1, uint32_t a2)
     return a2 == 0 ? a2 : (a1 == 3 ? a1 : (uint32_t)(a1 == 2) + 1);
 }
 
-void sub_1423953d0(struct s_142395320_0 *a1)
+uint64_t sub_1423953d0(struct s_142395320_0 *a1)
 {
     void *v1, *v2;
     struct class_146194cc0 *v3;
@@ -243,5 +237,5 @@ void sub_1423953d0(struct s_142395320_0 *a1)
     v2 = (void *)a1 + 56;
     *(uint128_u *)v2 = 0;
     v3 = *(ptr_u *)(*(uint64_u *)&g_14aad3ce0 + 8);
-    v3->vt->vf28(v3, v2); return;
+    return v3->vt->vf28(v3, v2);
 }

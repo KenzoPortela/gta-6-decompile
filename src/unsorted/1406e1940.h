@@ -54,7 +54,7 @@ _Static_assert(sizeof(struct class_1466838d0_vtbl) == 80, "");
     uint8_t _pad_0x9a9[7];
 struct class_1466838d0 { union { struct class_1466838d0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466838d0 
 #ifdef __cplusplus
-float vf9(); struct class_1466838d0 * ctor(); struct class_1466838d0 * deleting_dtor(uint32_t a2); void vf4(struct s_141631c00_1 *a2); void vf5(uint128_t a2, uint32_t a3); void vf7();
+float vf9(); struct class_1466838d0 * ctor(); struct class_1466838d0 * deleting_dtor(uint32_t a2); uint64_t vf7(); void vf4(struct s_141631c00_1 *a2); void vf5(uint128_t a2, uint32_t a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466838d0) == 2480, "");

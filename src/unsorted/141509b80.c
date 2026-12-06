@@ -43,38 +43,41 @@ int8_t sub_141509bf0(struct s_141509bf0_0 *a1)
 
 void sub_141509c10(uint32_t a1, void *a2)
 {
-    uint64_t v1;
-    void *v2;
+    uint64_t v1, v2;
+    void *v3;
 
     if (a1 != 0) {
-        v1 = 0;
+        v1 = (uint64_t)a1 * 352;
+        v2 = 0;
         do {
-            v2 = a2 + v1;
-            sub_141509c50(*(uint32_u *)(v2 + 4), *(uint64_u *)(v2 + 8));
-            v1 = v1 + 352;
-        } while ((uint64_t)a1 * 352 != v1);
+            v3 = a2 + v2;
+            sub_141509c50(*(uint32_u *)(v3 + 4), *(uint64_u *)(v3 + 8));
+            v2 = v2 + 352;
+        } while (v1 != v2);
     }
     return;
 }
 
 void sub_141509c50(uint32_t a1, void *a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a1 != 0) {
-        v1 = 0;
+        v1 = (uint64_t)a1 << 3;
+        v2 = 0;
         do {
-            sub_1401d6990(*(uint64_u *)(a2 + v1), 0);
-            v1 = v1 + 8;
-        } while ((uint64_t)a1 << 3 != v1);
+            sub_1401d6990(*(uint64_u *)(a2 + v2), 0);
+            v2 = v2 + 8;
+        } while (v1 != v2);
     }
     return;
 }
 
 void sub_141509c90(uint32_t a1, void *a2)
 {
-    uint32_t v1, v2, v3, v7;
-    uint64_t v4, v5, v6;
+    uint32_t v1, v2, v3, v9;
+    uint64_t v4, v5, v6, v8;
+    void *v7;
 
     v1 = a1 << 4;
     if (v1 == 0) {
@@ -96,27 +99,29 @@ void sub_141509c90(uint32_t a1, void *a2)
     if (v5 == v4) {
         return;
     }
-    v6 = v5 + 16;
+    v6 = v4 + 16;
+    v7 = a2 + 8;
+    v8 = v5 + 16;
     do {
-        sub_141509d90(a2 + 8 + v6);
+        sub_141509d90(v7 + v8);
         if (v2 == v1) {
-            v7 = v1;
+            v9 = v1;
             goto continue_b10;
         }
-        v7 = v2 + 1;
+        v9 = v2 + 1;
         for (;;) {
-            if (v7 >= v1) {
-                if (v7 == v1) {
-                    v7 = v1;
+            if (v9 >= v1) {
+                if (v9 == v1) {
+                    v9 = v1;
                     break;
                 }
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(a2 + (uint64_t)(v7 >> 4) * 1936 + (v7 & 0xf)))) break;
-            v7 = v7 + 1;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(a2 + (uint64_t)(v9 >> 4) * 1936 + (v9 & 0xf)))) break;
+            v9 = v9 + 1;
         }
     continue_b10:
-        v6 = (uint64_t)(v7 >> 4) * 1936 + (v7 & 0xf) * 120 + 16;
-        v2 = v7;
-    } while (v6 != v4 + 16);
+        v8 = (uint64_t)(v9 >> 4) * 1936 + (v9 & 0xf) * 120 + 16;
+        v2 = v9;
+    } while (v8 != v6);
     return;
 }
 

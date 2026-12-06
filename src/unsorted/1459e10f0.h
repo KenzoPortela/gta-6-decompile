@@ -20,9 +20,9 @@ struct class_1461dccc0;
 
 void sub_1459e11b0(struct s_1459e11c0_0 *a1);
 void sub_1459e11c0(struct s_1459e11c0_0 *a1);
-uint64_t sub_1459e11f0(struct s_1459e11f0_0 *a1, uint32_t a2);
+struct class_1461dd630 *sub_1459e11f0(struct s_1459e11f0_0 *a1, uint32_t a2);
 int32_t sub_1459e1220(struct s_1459e1220_0 *a1, uint32_t a2, uint64_t a3);
-void sub_1459e1270(struct s_1459e1270_0 *a1);
+int8_t sub_1459e1270(struct s_1459e1270_0 *a1);
 
 #ifdef __cplusplus
 }

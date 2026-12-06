@@ -10,12 +10,12 @@
 
 void sub_145daa8c0(struct s_145daa8c0_0 *a1, uint16_t a2)
 {
-    uint64_t v1, v2, v8;
+    uint64_t v1, v2, v8, v9;
     struct s_145daa8c0_32 *v3;
     uint32_t v4, v6;
     struct s_145daa8c0_33 *v5;
     void *v7;
-    struct s_145daa8c0_34 *v9;
+    struct s_145daa8c0_34 *v10;
     uint8_t local_30[16];
 
     v1 = a1->f0x0_64;
@@ -45,13 +45,14 @@ void sub_145daa8c0(struct s_145daa8c0_0 *a1, uint16_t a2)
     v6 = v5->f0x2c_32;
     if (v6 != 0) {
         v7 = (void *)v5->f0x30_64;
-        v8 = 0;
+        v8 = (uint64_t)v6 << 3;
+        v9 = 0;
         do {
-            v9 = *(ptr_u *)(v7 + v8);
-            v9->f0x88_16 = a2;
-            VCALL(v9, 52)(v9);
-            v8 = v8 + 8;
-        } while ((uint64_t)v6 << 3 != v8);
+            v10 = *(ptr_u *)(v7 + v9);
+            v10->f0x88_16 = a2;
+            VCALL(v10, 52)(v10);
+            v9 = v9 + 8;
+        } while (v8 != v9);
     }
     return;
 }

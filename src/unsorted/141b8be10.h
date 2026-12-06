@@ -42,7 +42,7 @@ extern uint8_t g_148765742;
 
 void sub_141b8be10(struct class_146415e10 *a1, struct s_1411f0150_0 *a2, float a3, struct s_141b8be10_3 *a4, uint8_t a5, uint64_t a6);
 struct s_14521eb60_0 *sub_141b8c520(struct s_14521eb60_0 *a1, void *a2, void *a3, void *a4, uint8_t a5, uint64_t a6);
-uint128_t sub_141b8c5a0(struct s_14521eb60_0 *a1, struct s_141b8c5a0_1 *a2);
+void sub_141b8c5a0(struct s_14521eb60_0 *a1, struct s_141b8c5a0_1 *a2);
 int32_t sub_141b8c690(struct s_141b8c690_0 *a1, struct s_1411f0150_0 *a2, struct s_141b8c690_2 *a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7);
 
 #ifdef __cplusplus

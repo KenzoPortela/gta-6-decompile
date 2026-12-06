@@ -11,6 +11,7 @@ int8_t sub_14488ca40(struct s_14488ca40_0 *a1, uint32_t a2)
     void *v2, *v6;
     uint64_t v3, v4, v7, v8;
     struct s_144d9f880_0 *v5;
+    uint8_t v9;
 
     if (a1 == NULL) {
         return 0;
@@ -43,8 +44,9 @@ int8_t sub_14488ca40(struct s_14488ca40_0 *a1, uint32_t a2)
         }
     } else {
         v8 = sub_14488ca40(a1->f0x8_64, a2);
+        v9 = 1;
         if ((uint8_t)v8 != 0) {
-            return 1;
+            return v9;
         }
     }
     return 0;

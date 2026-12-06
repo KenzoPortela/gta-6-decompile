@@ -20,34 +20,36 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f91410.h"
 
-void sub_143e58470(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
+void sub_143e58470(void *a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
-    void *v1, *v9;
-    uint32_t v2, v4, v6, v7, v8;
-    uint64_t v3;
-    struct s_143e58470_32 *v5;
+    void *v1, *v11;
+    uint32_t v2, v5, v7, v8, v9, v10;
+    uint64_t v3, v4;
+    struct s_143e58470_32 *v6;
 
     v1 = *(ptr_u *)&g_1498dda40;
     v2 = *(uint32_u *)&g_1498dda3c;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 2;
+        v4 = 0;
         do {
-            v4 = *(uint32_u *)(v1 + v3);
-            if (v4 == 0x1ffff) goto continue_b7;
-            v5 = *(ptr_u *)&g_1498d79a8;
-            v6 = v4 & 0x1ffff;
-            v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-            if ((v4 ^ v7) > 0x1ffff) goto continue_b7;
-            v8 = v5->f0x30_32;
-            if ((v7 & v8) != v8) goto continue_b7;
-            v9 = (void *)v5->f0x0_64;
-            if (v9 != NULL) {
-                sub_1400f7ec0(v9 + v6 * v5->f0x8_32, 1, __noarg, a4);
+            v5 = *(uint32_u *)(v1 + v4);
+            if (v5 == 0x1ffff) goto continue_b7;
+            v6 = *(ptr_u *)&g_1498d79a8;
+            v7 = v5 & 0x1ffff;
+            v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
+            if ((v5 ^ v8) > 0x1ffff) goto continue_b7;
+            v9 = v6->f0x30_32;
+            v10 = v8 & v9;
+            if (v10 != v9) goto continue_b7;
+            v11 = (void *)v6->f0x0_64;
+            if (v11 != NULL) {
+                sub_1400f7ec0(v11 + v7 * v6->f0x8_32, 1, (uint8_t)v10, a4);
                 a4 = __clobbered_r9;
             }
         continue_b7:
-            v3 = v3 + 4;
-        } while ((uint64_t)v2 << 2 != v3);
+            v4 = v4 + 4;
+        } while (v3 != v4);
         v1 = *(ptr_u *)&g_1498dda40;
     }
     *(uint32_u *)&g_1498dda3c = 0;

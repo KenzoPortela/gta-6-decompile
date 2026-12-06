@@ -16,22 +16,24 @@
 
 void sub_142caa0f0(struct s_142caa0f0_0 *a1)
 {
-    struct s_1450cb0e0_0 *v1;
+    void *v1;
     struct s_1450cb0e0_0 *v2;
+    struct s_1450cb0e0_0 *v3;
 
     sub_142caa170(a1);
     sub_143b6e510((void *)a1 + 200);
+    v1 = (void *)a1 + 176;
     sub_1452d56f0((void *)a1 + 192);
-    sub_14501e9e0((void *)a1 + 176);
+    sub_14501e9e0(v1);
     sub_141102d60((void *)a1 + 164);
-    v1 = (struct s_1450cb0e0_0 *)a1->f0x78_64;
-    if (v1 != NULL) {
-        sub_1450cb0e0(v1, (void *)a1 + 120);
+    v2 = (struct s_1450cb0e0_0 *)a1->f0x78_64;
+    if (v2 != NULL) {
+        sub_1450cb0e0(v2, (void *)a1 + 120);
     }
     a1->f0x78_64 = 0;
-    v2 = (struct s_1450cb0e0_0 *)a1->f0x70_64;
-    if (v2 != NULL) {
-        sub_1450cb0e0(v2, (void *)a1 + 112);
+    v3 = (struct s_1450cb0e0_0 *)a1->f0x70_64;
+    if (v3 != NULL) {
+        sub_1450cb0e0(v3, (void *)a1 + 112);
     }
     a1->f0x70_64 = 0;
     return;

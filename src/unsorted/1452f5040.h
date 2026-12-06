@@ -45,7 +45,7 @@ struct s_1452f5480_1;
 struct s_1400ebd90_0;
 
 void sub_1452f5040(struct s_1452f5040_0 *a1, void *a2, void *a3);
-uint64_t sub_1452f5480(struct s_1452f5480_0 *a1, struct s_1452f5480_1 *a2);
+void sub_1452f5480(struct s_1452f5480_0 *a1, struct s_1452f5480_1 *a2);
 
 #ifdef __cplusplus
 }

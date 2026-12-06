@@ -1,8 +1,8 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1442e9490.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14002dec0.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/140c2faa0.h"
 #include "unsorted/1442e9450.h"
 #include "unsorted/144da10f0.h"
@@ -20,10 +20,10 @@ int32_t class_1465cb240::vf4(struct s_14002dec0_36 *a2)
     if (sub_144f96a30(a2->f0x80_64) == 0) {
         return 0;
     }
-    if (sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0) == 0) {
+    if (sub_144e6ea00(a2, 0) == 0) {
         return 0;
     }
-    v1 = *(uint32_u *)(((char *)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0))) + 156);
+    v1 = *(uint32_u *)(sub_144e6ea00(a2, 0) + 156);
     v2 = (struct s_1442e9490_33 *)sub_144da10f0(v1);
     v3 = this->f0x10_32;
     if (v3 > 3) {

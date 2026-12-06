@@ -6,8 +6,8 @@ int8_t sub_144db8d90(struct s_144db8d90_0 *a1, uint64_t a2)
 {
     uint8_t v1, v2;
     uint32_t v3;
-    uint64_t v4, v5, v7;
-    void *v6, *v8;
+    uint64_t v4, v5, v6, v8;
+    void *v7, *v9;
 
     v1 = a1->f0x0_8;
     v2 = a1->f0x1_8;
@@ -21,21 +21,22 @@ int8_t sub_144db8d90(struct s_144db8d90_0 *a1, uint64_t a2)
             return 1;
         }
     }
-    v5 = 0;
-    v6 = (void *)a1 + 56;
+    v5 = v1 + (uint64_t)v2 - 1;
+    v6 = 0;
+    v7 = (void *)a1 + 56;
     for (;;) {
-        if (v1 + (uint64_t)v2 - 1 == v5) {
-            v5 = v3;
+        if (v5 == v6) {
+            v6 = v3;
             break;
         }
-        v7 = *(uint64_u *)(v6 - 8);
-        v8 = v6 + 24;
-        v5 = v5 + 1;
-        if (v7 > a2 || v7 + *(uint64_u *)v6 <= a2) {
-            v6 = v8;
+        v8 = *(uint64_u *)(v7 - 8);
+        v9 = v7 + 24;
+        v6 = v6 + 1;
+        if (v8 > a2 || v8 + *(uint64_u *)v7 <= a2) {
+            v7 = v9;
         } else {
             break;
         }
     }
-    return v5 < v3;
+    return v6 < v3;
 }

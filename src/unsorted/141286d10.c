@@ -84,7 +84,7 @@ void sub_141286e50(struct s_141286e50_0 *a1, struct s_141286e50_1 *a2)
     uint8_t local_88[64];
     uint8_t local_48[20];
 
-    if ((uint32_t)VCALL(a2, 4)(a2)   != 1) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 4))(a2)   != 1) {
         return;
     }
     v1 = a2->f0x48_16;

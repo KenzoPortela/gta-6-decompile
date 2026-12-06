@@ -30,7 +30,7 @@ void class_14635f7c0::vf19(struct s_14004dc20_0 *a2)
         v3 = (struct s_141743130_3 *)sub_144e6ea00(a2, this->f0x10_32);
     }
     if (this->f0x1d_8 == 1) {
-        v1 = (struct s_145797f40_32 *)sub_14060bdf0(((struct s_1402112f0_0 *)(sub_144f013e0(v1->f0x9c_32))), 0);
+        v1 = (struct s_145797f40_32 *)sub_14060bdf0(sub_144f013e0(v1->f0x9c_32), 0);
         if (v1 == NULL) {
             return;
         }

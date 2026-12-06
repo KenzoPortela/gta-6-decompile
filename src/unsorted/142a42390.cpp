@@ -26,16 +26,16 @@ void sub_142a423a0(struct s_142a423a0_0 *a1)
     ((struct class_146310470 *)((struct class_146310470 *)a1))->dtor(); return;
 }
 
-void sub_142a423f0(void *a1, uint32_t a2)
+uint64_t sub_142a423f0(void *a1, uint32_t a2)
 {
-    ((struct class_1463112e0 *)((struct class_1463112e0 *)((uint64_t)a1 - 40)))->deleting_dtor(a2); return;
+    return ((struct class_1463112e0 *)((struct class_1463112e0 *)((uint64_t)a1 - 40)))->deleting_dtor(a2);
 }
 
 struct class_1463112e0 *class_1463112e0::deleting_dtor(uint32_t a2)
 {
     sub_142a423a0(this);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 0);
     }
     return this;
 }

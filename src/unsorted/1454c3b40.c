@@ -100,8 +100,8 @@ void sub_1454c3b40(struct s_1454c3b40_0 *a1, struct s_1454c3b40_1 *a2)
         for (;;) {
             sub_140de1b70(&local_b10, a1->f0x40_64 + v10);
             v11 = v11 + 1;
-            if (v11 >= a1->f0x8_32) break;
             v10 = v10 + 96;
+            if (v11 >= a1->f0x8_32) break;
         }
     }
     if ((uint16_t)a2->f0x14_32 == 0) {

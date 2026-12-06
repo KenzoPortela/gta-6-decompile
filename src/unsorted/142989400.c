@@ -10,9 +10,9 @@
 
 struct s_141417630_0 *sub_142989400(struct s_141417630_0 *a1, struct s_142989400_1 *a2)
 {
-    uint32_t v1, v3, v4, v5;
+    uint32_t v1, v3, v4, v6;
     struct s_142989400_32 *v2;
-    struct s_1414176e0_0 *v6;
+    struct s_1414176e0_0 *v5;
 
     if ((void *)a1 == a2) {
         return a1;
@@ -22,14 +22,19 @@ struct s_141417630_0 *sub_142989400(struct s_141417630_0 *a1, struct s_142989400
         v2 = *(ptr_u *)&g_149eddc80;
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-        if ((v1 ^ v4) > 0x1ffff || (v5 = v2->f0x30_32, (v4 & v5) != v5)) {
-            v6 = NULL;
+        if ((v1 ^ v4) > 0x1ffff) {
+            v5 = NULL;
         } else {
-            v6 = (struct s_1414176e0_0 *)(v3 * v2->f0x8_32 + v2->f0x0_64);
+            v6 = v2->f0x30_32;
+            if ((v4 & v6) != v6) {
+                v5 = NULL;
+            } else {
+                v5 = (struct s_1414176e0_0 *)(v3 * v2->f0x8_32 + v2->f0x0_64);
+            }
         }
     } else {
-        v6 = NULL;
+        v5 = NULL;
     }
-    sub_141417630(a1, v6);
+    sub_141417630(a1, v5);
     return a1;
 }

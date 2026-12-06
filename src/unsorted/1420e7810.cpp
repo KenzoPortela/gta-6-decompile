@@ -23,7 +23,7 @@ int8_t class_14660b7b0::vf4(struct s_14004dc20_0 *a2)
         if (v2 != NULL) {
             v3 = (struct s_1420e7810_34 *)v2->f0x11e8_64;
             if (v3 != NULL) {
-                class_1461bf888__ctor_5((struct class_1461bf888 *)local_a0);
+                ((struct class_1461bf888 *)((struct class_1461bf888 *)local_a0))->ctor_5();
                 v2 = (struct s_1420e7810_33 *)sub_145156580(v3->f0x26f0_32, (__clobbered_rdx & 0xffffffffffffff00) | v3->f0x2760_8, *(uint32_u *)&local_a0[64], *(uint32_u *)&local_a0[88]);
                 v4 = 1;
                 return (uint8_t)(uint64_t)v2 & v4;

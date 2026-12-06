@@ -126,7 +126,7 @@ void sub_140f10900(struct class_14652c090 *a1);
 void sub_140f10920(struct class_14652c090 *a1);
 void sub_140f10970(struct class_14652c090 *a1);
 void sub_140f109a0(struct class_14652c090 *a1);
-uint64_t sub_140f10dc0(struct class_14652c090 *a1);
+void sub_140f10dc0(struct class_14652c090 *a1);
 int8_t sub_140f10ec0(struct class_1462e68f0 *a1, uint128_t a2);
 void sub_140f10f10(struct class_14652c090 *a1);
 void sub_140f10fd0(struct s_140f111b0_0 *a1, uint32_t a2, uint32_t a3);

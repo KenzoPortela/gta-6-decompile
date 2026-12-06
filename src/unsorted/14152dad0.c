@@ -6,10 +6,10 @@
 #include "unsorted/140b79aa0.h"
 #include "unsorted/145302dc0.h"
 
-int8_t sub_14152dad0(struct s_14152dad0_0 *a1, struct s_140b79d70_0 *a2)
+void sub_14152dad0(struct s_14152dad0_0 *a1, struct s_140b79d70_0 *a2)
 {
     uint64_t v1;
-    uint8_t v2, v3, v4, v5;
+    uint8_t v2, v3, v4;
 
     sub_145302dc0((void *)a1 + 552, a2);
     v1 = sub_140b79d70(a2);
@@ -19,7 +19,6 @@ int8_t sub_14152dad0(struct s_14152dad0_0 *a1, struct s_140b79d70_0 *a2)
     a1->f0x230_8 = v3;
     v4 = (v3 & 0xfb) | ((uint8_t)sub_140b79db0(a2) << 2);
     a1->f0x230_8 = v4;
-    v5 = (uint8_t)sub_140b79dd0(a2) << 3;
-    a1->f0x230_8 = (v4 & 0xf7) | v5;
-    return v5;
+    a1->f0x230_8 = (v4 & 0xf7) | ((uint8_t)sub_140b79dd0(a2) << 3);
+    return;
 }

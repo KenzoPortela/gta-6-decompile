@@ -70,7 +70,7 @@ struct class_146696f80;
 struct class_146696f80;
 
 void sub_144f626a0(struct s_144f626a0_0 *a1, struct s_144f626a0_1 *a2, struct s_144f62a80_2 *a3, uint8_t a4);
-void sub_144f62ad0(struct s_14516d840_0 *a1, struct s_144e2abb0_3 *a2, struct s_144f62ad0_2 *a3);
+uint64_t sub_144f62ad0(struct s_14516d840_0 *a1, struct s_144e2abb0_3 *a2, struct s_144f62ad0_2 *a3);
 int8_t sub_144f62bc0(struct s_144f62bc0_0 *a1);
 uint64_t sub_144f62bf0(void *a1);
 int32_t class_1463ce850__vf65(uint64_t a1, struct s_144f62c40_1 *a2);

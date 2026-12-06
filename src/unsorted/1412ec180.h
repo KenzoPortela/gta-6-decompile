@@ -26,7 +26,7 @@ extern uint64_t g_14764a8d0;
 extern uint64_t g_14764a8d8;
 extern uint64_t g_14764a8e0;
 
-void sub_1412ec180(uint16_t a1, uint8_t a2, uint8_t a3);
+void *sub_1412ec180(uint16_t a1, uint8_t a2, uint8_t a3);
 void *sub_1412ec1f0(void);
 void *sub_1412ec210(void);
 void *sub_1412ec230(void *a1, int16_t a2, uint8_t a3, uint8_t a4, uint64_t a5);

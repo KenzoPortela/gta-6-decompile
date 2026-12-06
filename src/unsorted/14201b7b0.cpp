@@ -10,7 +10,7 @@ int32_t class_1463fcbc0::vf35()
     struct s_14201b7b0_32 *v1;
     uint32_t v2;
 
-    v1 = (struct s_14201b7b0_32 *)sub_141802bc0(((struct s_14050c730_0 *)(this->f0x20_64)), this->f0x68_32);
+    v1 = (struct s_14201b7b0_32 *)sub_141802bc0(this->f0x20_64, this->f0x68_32);
     if (v1 == NULL || (v1->f0x59c_8 & 0x20) == 0) {
         v2 = 0;
     } else {

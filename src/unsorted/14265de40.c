@@ -4,7 +4,7 @@
 #include "unsorted/140003fc0.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_14265de40(struct s_14265de40_0 *a1, struct s_14265de40_1 *a2)
+void sub_14265de40(struct s_14265de40_0 *a1, struct s_14265de40_1 *a2)
 {
     uint32_t v1, v2, v6;
     void *v3, *v4, *v5, *v7;
@@ -60,5 +60,5 @@ L_b15:
     a1->f0x8_64 = a2->f0x8_64;
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
-    return 0;
+    return;
 }

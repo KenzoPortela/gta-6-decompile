@@ -17,7 +17,7 @@ uint64_t sub_1453be9a0(struct s_1453be9a0_0 *a1, uint32_t a2)
         a1->f0x118_32 = v2 > 0 ? v2 : -1;
     }
     if ((uint8_t)sub_144da4370(a1->f0x11c_16) != 0) {
-        if ((uint8_t)VCALL(a1, 5)(a1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1)   == 0) {
             return sub_141921780(a1, (__clobbered_rdx & 0xffffffffffffff00) | 2);
         }
     }

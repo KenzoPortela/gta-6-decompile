@@ -7,15 +7,15 @@
 
 void sub_144fbcd30(struct s_144fbcd30_0 *a1, void *a2)
 {
-    int64_t v1, v10, v12, v24;
-    float v2, v3, v4, v11, v13, v18, v21, v23;
-    uint64_t v5, v6, v8, v28;
+    int64_t v1, v10, v12, v26;
+    float v2, v3, v4, v11, v13, v18, v21, v23, v24, v25;
+    uint64_t v5, v6, v8, v30;
     struct s_144fbcd30_32 *v7;
     int32_t v9;
     struct s_144fbcd30_33 *v14;
-    uint128_t v15, v16, v17, v19, v20, v22, v25, v29, v30, v31;
-    uint32_t v26;
-    struct s_144fbcd30_34 *v27;
+    uint128_t v15, v16, v17, v19, v20, v22, v27, v31, v32, v33;
+    uint32_t v28;
+    struct s_144fbcd30_34 *v29;
     uint8_t local_178[224];
 
     if ((int32_t)a1->f0x94_32 < 1) {
@@ -82,25 +82,27 @@ void sub_144fbcd30(struct s_144fbcd30_0 *a1, void *a2)
         return;
     }
     v23 = 1.0f / v2;
-    v24 = 0;
-    v25 = 0;
+    v24 = v3 * v23;
+    v25 = v4 * v23;
     v26 = 0;
+    v27 = 0;
+    v28 = 0;
     do {
-        v27 = *(ptr_u *)(a1->f0x98_64 + (v24 << 3));
-        if ((uint8_t)sub_144fbcfc0(v27->f0xa0_32, v27->f0x110_64, 0) == 0) goto continue_b21;
-        v28 = (uint64_t)local_178 + (v24 << 2);
-        if (!(v3 * v23 > *(float_u *)(v28 + 32)) && !(v4 * v23 > *(float_u *)(v28 + 128))) {
-            v25 = v_fadd32x4(v25, *(uint128_u *)((void *)v27 + 240));
-            v26 = as_u32(as_f32(v26) + 1.0f);
+        v29 = *(ptr_u *)(a1->f0x98_64 + (v26 << 3));
+        if ((uint8_t)sub_144fbcfc0(v29->f0xa0_32, v29->f0x110_64, 0) == 0) goto continue_b21;
+        v30 = (uint64_t)local_178 + (v26 << 2);
+        if (!(v24 > *(float_u *)(v30 + 32)) && !(v25 > *(float_u *)(v30 + 128))) {
+            v27 = v_fadd32x4(v27, *(uint128_u *)((void *)v29 + 240));
+            v28 = as_u32(as_f32(v28) + 1.0f);
         }
     continue_b21:
-        v24 = v24 + 1;
-    } while (v24 < (int32_t)a1->f0x94_32);
-    if (as_f32(v26) != 0.0f) {
-        v29 = v26;
-        v30 = v_shuffle32x4(v29, v29, 0, 0, 0, 0);
-        v31 = rcpps(v30);
-        v22 = v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v31, v30, u128(0xbf800000bf800000, 0xbf800000bf800000))), v31, v31), v25);
+        v26 = v26 + 1;
+    } while (v26 < (int32_t)a1->f0x94_32);
+    if (as_f32(v28) != 0.0f) {
+        v31 = v28;
+        v32 = v_shuffle32x4(v31, v31, 0, 0, 0, 0);
+        v33 = rcpps(v32);
+        v22 = v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v33, v32, u128(0xbf800000bf800000, 0xbf800000bf800000))), v33, v33), v27);
         *(uint128_t *)a2 = v22;
         return;
     }

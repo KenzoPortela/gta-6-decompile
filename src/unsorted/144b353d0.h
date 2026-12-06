@@ -28,7 +28,7 @@ extern "C" {
 #define s_144b36bc0_3 s_140911530_33
 #define s_144b35620_34 s_140050480_35
 #define s_144b35620_35 s_1400705e0_33
-#define s_144b35d40_32 s_1418390c0_33
+#define s_144b35d40_32 s_143a06460_45
 #define s_144b36340_32 s_140003340_34
 #define s_144b366d0_32 s_140001550_32
 #define s_144b366d0_35 s_140003a10_33
@@ -209,12 +209,12 @@ struct s_1400016d0_33;
 extern const uint8_t g_146184628[];
 extern uint32_t g_14a94fbc4;
 
-uint64_t sub_144b35470(struct s_144b35470_0 *a1, struct s_143549ea0_1 *a2, struct s_144b35470_2 *a3);
+void sub_144b35470(struct s_144b35470_0 *a1, struct s_143549ea0_1 *a2, struct s_144b35470_2 *a3);
 int32_t sub_144b355c0(struct s_144b355c0_0 *a1);
 int32_t sub_144b355d0(float a1, struct s_14090a820_0 *a2, uint32_t a3);
 void sub_144b35620(struct class_1466d7820 *a1, struct s_144b35620_1 *a2, struct s_144b35620_2 *a3);
 void sub_144b35b80(struct s_14541a640_0 *a1, struct s_144b35b80_1 *a2, struct s_144b35b80_2 *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
-uint64_t sub_144b35d40(struct class_1466d7820 *a1, struct s_14541a640_0 *a2, struct s_144b35d40_2 *a3, struct s_144b35d40_3 *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
+void sub_144b35d40(struct class_1466d7820 *a1, struct s_14541a640_0 *a2, struct s_144b35d40_2 *a3, struct s_144b35d40_3 *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
 int8_t sub_144b36340(void *a1, uint32_t a2, void *a3, void *a4, uint8_t a5);
 float sub_144b36540(struct s_14541a640_0 *a1);
 void sub_144b36560(void *a1, void *a2, void *a3, struct s_144b36560_3 *a4);
@@ -227,7 +227,7 @@ void sub_144b37080(struct s_144b37080_0 *a1, struct s_144b37080_1 *a2);
 int8_t sub_144b37470(uint32_t a1, struct s_144b37470_1 *a2);
 void sub_144b374d0(struct s_144b374d0_0 *a1, struct s_144b374d0_1 *a2);
 int32_t sub_144b375c0(struct class_1466d7820 *a1, struct s_144b375c0_1 *a2, struct s_144b375c0_2 *a3, struct s_144b375c0_3 *a4);
-uint64_t sub_144b37dd0(struct s_144b37dd0_0 *a1, struct s_144b37dd0_1 *a2);
+void sub_144b37dd0(struct s_144b37dd0_0 *a1, struct s_144b37dd0_1 *a2);
 void sub_144b38000(struct s_144b38000_0 *a1);
 
 #ifdef __cplusplus

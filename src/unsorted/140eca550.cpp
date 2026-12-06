@@ -7,7 +7,7 @@
 #include "unsorted/144f3fde0.h"
 #include "unsorted/144f97130.h"
 
-void sub_140eca550(struct s_140eca590_1 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+struct class_1465006b0 *sub_140eca550(struct s_140eca590_1 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     struct class_1465006b0 *v1;
 
@@ -15,7 +15,7 @@ void sub_140eca550(struct s_140eca590_1 *a1, uint64_t a2, uint64_t a3, uint64_t 
     if (v1 != NULL) {
         ((struct class_1465006b0 *)(v1))->ctor(a1, a4);
     }
-    return;
+    return v1;
 }
 
 struct class_1465006b0 *class_1465006b0::ctor(struct s_140eca590_1 *a2, uint64_t a3)
@@ -23,16 +23,16 @@ struct class_1465006b0 *class_1465006b0::ctor(struct s_140eca590_1 *a2, uint64_t
     struct s_140eca590_1 *v1;
 
     ((struct class_1465004b0 *)((struct class_1465004b0 *)this))->ctor(6, a3, 0);
-    this->vt = ((struct class_1465006b0_vtbl *)((void *)&g_1465006b0));
+    this->vt = (void *)&g_1465006b0;
     this->f0x20_64 = 0xffffffffffffffff;
-    *(v256_u *)(((char *)((void *)this)) + 40) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 72) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 40) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 72) = v256(0, 0, 0, 0);
     this->f0x68_8 = 1;
     this->f0x70_64 = (uint64_t)a2;
-    sub_140eca610(this);
+    sub_140eca610(this, 6);
     v1 = (struct s_140eca590_1 *)this->f0x70_64;
     if (VCALL(v1, 21)(v1)   != 0) {
-        sub_1402758a0(this, ((struct s_1402758a0_1 *)(*(uint64_u *)(*(uint64_u *)(a2->f0x28_64 + 8) + 24))), 0);
+        sub_1402758a0(this, *(uint64_u *)(*(uint64_u *)(a2->f0x28_64 + 8) + 24), 0);
     }
     return this;
 }
@@ -56,7 +56,7 @@ void *sub_140eca610(struct s_140eca610_0 *a1)
             v6 = (void *)sub_144d9c140(2, v5);
             v7 = a1->f0x3c_32;
             if (v7 != 0) {
-                memcpy(v6, ((void *)(a1->f0x40_64)), (uint64_t)v7 << 1);
+                memcpy(v6, a1->f0x40_64, (uint64_t)v7 << 1);
             }
             v8 = a1->f0x40_64;
             if (v8 != 0) {

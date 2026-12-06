@@ -27,9 +27,9 @@ uint64_t sub_1409699c0(struct s_1409699c0_0 *a1, struct s_14004dc20_0 *a2)
     return VCALL(a1, 11)(a1, a2, v1);
 }
 
-void sub_140969a00(uint64_t a1, uint64_t a2, struct s_140969b10_0 *a3)
+int8_t sub_140969a00(uint64_t a1, uint64_t a2, struct s_140969b10_0 *a3)
 {
-    sub_140969b10(a3); return;
+    return sub_140969b10(a3);
 }
 
 int8_t class_1464fe930__vf11(uint64_t a1, uint64_t a2, struct s_140969a10_2 *a3)
@@ -74,7 +74,7 @@ uint64_t sub_140969a30(struct s_140969a30_0 *a1, struct s_14004dc20_0 *a2)
             if (a1->f0x1c_8 != 0) {
                 return (uint64_t)v5;
             }
-            if ((uint8_t)VCALL(v5, 16)(v5)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 16))(v5)   == 0) {
                 return (uint64_t)v5;
             }
         }

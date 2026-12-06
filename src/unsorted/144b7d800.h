@@ -13,7 +13,6 @@ extern "C" {
 #define s_144b7e7a0_1 s_1400016d0_33
 #define s_144b7e800_2 s_1400016d0_33
 #define s_144b7e8b0_2 s_1400016d0_33
-#define s_144b7e4d0_0 s_1401774e0_36
 #define s_144b7ea10_2 s_140341340_1
 #define s_144b7e2c0_32 s_1403e5eb0_0
 #define s_144b7e4d0_33 s_1438cfb70_0
@@ -89,6 +88,7 @@ struct s_144b7dd10_0 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144b7dd10_0) == 572, "");
+#define s_144b7e4d0_0 class_1463ca1c0
 #define s_144b7e4d0_35 class_146628a10
 #define s_144b7db60_0 class_1466de130
 #define s_144b7df70_0 class_1466de130

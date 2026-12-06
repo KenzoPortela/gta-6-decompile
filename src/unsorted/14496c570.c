@@ -14,12 +14,13 @@ void sub_14496c570(struct s_144e48c60_0 *a1, uint32_t a2)
     return;
 }
 
-void sub_14496c5a0(struct s_14496c5a0_0 *a1)
+void *sub_14496c5a0(struct s_14496c5a0_0 *a1)
 {
     struct s_14496c5a0_32 *v1;
     uint64_t v2, v4, v5;
     struct s_14496c5a0_33 *v3;
     uint128_t v6;
+    void *v7;
     uint64_t local_10;
 
     v1 = (struct s_14496c5a0_32 *)a1->f0x0_64;
@@ -35,8 +36,9 @@ void sub_14496c5a0(struct s_14496c5a0_0 *a1)
             v3 = (struct s_14496c5a0_33 *)local_10;
         }
     }
-    ((void (*)(FD_ANYARGS))sub_14496c570)(v3->f0x10_64, v1->f0x8_32,   &v6);
+    sub_14496c570(v3->f0x10_64, v1->f0x8_32,   &v6);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v6;
-    return;
+    v7 = (void *)a1->f0x8_64;
+    *(uint32_u *)v7 = v6;
+    return v7;
 }

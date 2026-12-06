@@ -41,7 +41,7 @@ void sub_142076690(struct class_146528920 *a1, void *a2, struct s_142076690_2 *a
         *(uint64_u *)&local_50[8] = 0xffffffff00000000;
         *(uint16_u *)&local_50[16] = 1;
         if ((a3->f0x18_8 & 0x20) == 0) {
-            if ((uint8_t)VCALL(a3, 97)(a3, local_50)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 97))(a3, local_50)   != 0) {
                 return;
             }
         }

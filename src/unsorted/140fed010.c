@@ -12,10 +12,10 @@ int32_t sub_140fed010(struct s_140fed010_0 *a1, uint64_t a2, struct s_140fed010_
 {
     uint64_t rbp;
     void *v1, *v2, *v3, *v7, *v10, *v14;
-    float v4, v5, v6, v15, v21, v25;
-    uint32_t v8, v12, v20, v24, v29, v30;
+    float v4, v5, v6, v15, v22, v25;
+    uint32_t v8, v12, v21, v24, v29, v30;
     uint64_t v9, v13, v16;
-    uint8_t v11, v17, v18, v19, v22, v23, v28;
+    uint8_t v11, v17, v18, v19, v20, v23, v28;
     uint128_t v26, v27;
     uint32_t local_80;
     uint32_t local_7c;
@@ -59,28 +59,27 @@ int32_t sub_140fed010(struct s_140fed010_0 *a1, uint64_t a2, struct s_140fed010_
                     goto L_b16;
                 }
             }
-            v18 = v11 & 4;
-            if (v18 == 0) {
-                v19 = 1;
+            v18 = 1;
+            v19 = v11 & 4;
+            if (v19 == 0) {
+                v20 = 1;
             } else {
-                v20 = movemask32x4(v_fcmp_olt32x4(u128(0xff7fffffff7fffff, 0xff7fffffff7fffff), *(uint128_u *)v16));
-                v19 = (~(uint8_t)v20 & 7) == 0;
+                v21 = movemask32x4(v_fcmp_olt32x4(u128(0xff7fffffff7fffff, 0xff7fffffff7fffff), *(uint128_u *)v16));
+                v20 = (~(uint8_t)v21 & 7) == 0;
             }
-            v21 = *(float_u *)(v16 + 12);
-            v22 = v11 & 2;
-            if (v22 == 0) {
-                v23 = 1;
-            } else {
+            v22 = *(float_u *)(v16 + 12);
+            v23 = v11 & 2;
+            if (v23 != 0) {
                 v24 = movemask32x4(v_fcmp_olt32x4(u128(0xff7fffffff7fffff, 0xff7fffffff7fffff), *(uint128_u *)v14));
-                v23 = (~(uint8_t)v24 & 7) == 0;
+                v18 = (~(uint8_t)v24 & 7) == 0;
             }
-            if (((f32_lessgreater(v21, -3.4028235e38f) | f32_unordered(v21, -3.4028235e38f)) & v19) == 1) {
-                if (v23 != 0) {
+            if (((f32_lessgreater(v22, -3.4028235e38f) | f32_unordered(v22, -3.4028235e38f)) & v20) == 1) {
+                if (v18 != 0) {
                     v17 = v12;
                     goto L_b16;
                 }
             }
-            sub_1411b1c00(a1, a2, local_7c, local_80, v5, v22 >> 1, v18 >> 2, a1->f0xa0_8);
+            sub_1411b1c00(a1, a2, local_7c, local_80, v5, v23 >> 1, v19 >> 2, a1->f0xa0_8);
             v17 = a1->f0xa1_8;
         L_b16:
             v25 = *(float_u *)(v16 + 12);

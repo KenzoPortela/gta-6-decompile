@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1408c89f0_0 s_14001cf40_32
 #define s_1408c98b0_32 s_1408c7210_32
-#define s_1408c7210_33 s_140096f50_41
+#define s_1408c7210_33 s_140096f50_37
 #define s_1408c98b0_33 s_1408c7210_33
 #define s_1408c7210_34 s_140592830_32
 #define s_1408c7210_35 s_14001bfc0_32
@@ -168,26 +168,26 @@ extern const uint8_t g_14669b230[];
 extern const uint8_t g_14669db98[];
 
 uint64_t sub_1408c7210(struct class_146697fb0 *a1, struct s_144f62a80_2 *a2);
-uint128_t sub_1408c80d0(void *a1, void *a2);
+void sub_1408c80d0(void *a1, void *a2);
 uint64_t sub_1408c8140(struct s_1408c8140_0 *a1, void *a2, uint32_t a3);
 uint64_t sub_1408c82b0(struct class_146697fb0 *a1, void *a2, struct s_1408c82b0_2 *a3);
-uint128_t sub_1408c85d0(void *a1, struct s_1408c85d0_1 *a2);
-uint128_t sub_1408c8770(struct s_1408c8770_0 *a1, void *a2, void *a3);
-void sub_1408c8940(struct s_1408c8940_0 *a1);
+void sub_1408c85d0(void *a1, struct s_1408c85d0_1 *a2);
+void sub_1408c8770(struct s_1408c8770_0 *a1, void *a2, void *a3);
+uint64_t sub_1408c8940(struct s_1408c8940_0 *a1);
 void sub_1408c8980(struct s_1408c8980_0 *a1, uint32_t a2, void *a3);
-void sub_1408c89f0(struct s_1408c89f0_0 *a1, void *a2, void *a3);
+uint64_t sub_1408c89f0(struct s_1408c89f0_0 *a1, void *a2, void *a3);
 void sub_1408c8c30(struct s_1408c8c30_0 *a1, void *a2, uint8_t a3);
 void sub_1408c9240(struct s_1408c9240_0 *a1, struct s_1408c9240_1 *a2);
 uint64_t sub_1408c9370(struct class_146697fb0 *a1, struct s_1408c9370_1 *a2, struct s_1408c9370_2 *a3);
-uint128_t sub_1408c95f0(void *a1, struct s_1408c95f0_1 *a2);
+void sub_1408c95f0(void *a1, struct s_1408c95f0_1 *a2);
 int32_t sub_1408c98b0(struct class_146697fb0 *a1, struct s_1408c98b0_1 *a2, void *a3);
-void sub_1408ca820(struct s_14536c320_0 *a1, uint8_t a2, uint128_t a3, uint128_t a4, uint32_t a5, uint64_t a6);
+uint64_t sub_1408ca820(struct s_14536c320_0 *a1, uint8_t a2, uint128_t a3, uint128_t a4, uint32_t a5, uint64_t a6);
 int32_t sub_1408ca8b0(struct s_1408ca940_0 *a1);
 void sub_1408ca900(struct s_1408ca940_0 *a1, uint64_t a2);
 void sub_1408ca940(struct s_1408ca940_0 *a1, struct s_1408ca940_1 *a2);
-void sub_1408caa00(void *a1, void *a2);
-void sub_1408caa60(void *a1);
-void sub_1408caa70(struct s_144df0d70_0 *a1, uint64_t a2, struct s_1408caa70_2 *a3);
+uint64_t sub_1408caa00(void *a1, void *a2);
+void *sub_1408caa60(void *a1);
+uint64_t sub_1408caa70(struct s_144df0d70_0 *a1, uint64_t a2, struct s_1408caa70_2 *a3);
 int8_t sub_1408cac00(void *a1, void *a2, uint32_t a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
 
 #ifdef __cplusplus

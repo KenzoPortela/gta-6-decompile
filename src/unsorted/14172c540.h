@@ -15,15 +15,15 @@ _Static_assert(sizeof(struct class_14662a4c0_vtbl) == 288, "");
 #define FD_FIELDS_class_14662a4c0 FD_FIELDS_class_1461d2110
 struct class_14662a4c0 { union { struct class_14662a4c0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14662a4c0 
 #ifdef __cplusplus
-int8_t vf24(); struct class_14662a4c0 * ctor(uint64_t a2); struct class_14662a4c0 * deleting_dtor(uint32_t a2); uint64_t vf15(uint32_t a2); void vf1(); void vf2(); void vf33();
+int8_t vf24(); struct class_14662a4c0 * ctor(uint64_t a2); struct class_14662a4c0 * deleting_dtor(uint32_t a2); uint64_t vf15(uint32_t a2); uint64_t vf2(); uint64_t vf33(); void vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14662a4c0) == 1040, "");
+_Static_assert(sizeof(struct class_14662a4c0) == 1640, "");
 #define s_14172c550_0 class_14662a4c0
 
 struct class_14662a4c0;
 
-void sub_14172c550(struct class_14662a4c0 *a1);
+uint64_t sub_14172c550(struct class_14662a4c0 *a1);
 
 #ifdef __cplusplus
 }

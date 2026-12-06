@@ -137,8 +137,8 @@ extern const uint8_t g_14668ad10[];
 extern const uint8_t g_14668adb0[];
 
 int8_t sub_14489a190(struct class_14668a620 *a1, uint8_t a2, struct s_14489a190_2 *a3, struct s_14489a190_3 *a4);
-float sub_14489ab80(struct class_14668ad10 *a1, uint128_t a2);
-void class_14668a760__vf18(struct class_14668a760 *self, void *a2, uint8_t a3);
+void sub_14489ab80(struct class_14668ad10 *a1, uint128_t a2);
+int32_t class_14668a760__vf18(struct class_14668a760 *self, void *a2, uint8_t a3);
 
 #ifdef __cplusplus
 }

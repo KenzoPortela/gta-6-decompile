@@ -29,8 +29,8 @@ struct s_145273380_1;
 
 extern v128_t g_149e1da00;
 
-uint64_t sub_140d750e0(struct s_140d750e0_0 *a1, void *a2, uint32_t a3, void *a4, uint64_t a5, uint8_t a6);
-uint128_t sub_140d75250(void *a1, void *a2, void *a3);
+void sub_140d750e0(struct s_140d750e0_0 *a1, void *a2, uint32_t a3, void *a4, uint64_t a5, uint8_t a6);
+void sub_140d75250(void *a1, void *a2, void *a3);
 void sub_140d752a0(struct s_140d752a0_0 *a1, void *a2, void *a3, void *a4);
 int32_t sub_140d753e0(struct s_140d753e0_0 *a1, float a2, void *a3);
 

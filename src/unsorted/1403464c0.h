@@ -166,7 +166,7 @@ struct class_14669ab70;
 
 extern const uint8_t g_14669f8c8[];
 
-void sub_1403464c0(struct s_1403464c0_0 *a1, uint64_t a2);
+uint64_t sub_1403464c0(struct s_1403464c0_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

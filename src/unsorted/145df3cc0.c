@@ -7,20 +7,21 @@
 
 void sub_145df3cc0(struct s_145df3cc0_0 *a1, void *a2)
 {
-    uint32_t v1;
+    uint32_t v1, v3;
     uint64_t v2;
-    void *v3, *v4;
+    void *v4, *v5;
 
     v1 = a1->f0xc_32;
     if (v1 != a1->f0x8_32) {
         v2 = v1;
     } else {
-        sub_145791040((void *)a1 + 8, (v1 > 1 ? v1 >> 1 : 1) + v1);
+        v3 = v1 >> 1;
+        sub_145791040((void *)a1 + 8, (v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = a1->f0xc_32;
     }
-    v3 = (void *)a1->f0x10_64;
-    a1->f0xc_32 = v2 + 1;
-    *(ptr_u *)(v3 + ((uint64_t)(uint32_t)v2 << 3)) = a2;
     v4 = (void *)a1->f0x10_64;
-    sub_1458c7c90(v4, v4 + ((uint64_t)a1->f0xc_32 << 3)); return;
+    a1->f0xc_32 = v2 + 1;
+    *(ptr_u *)(v4 + ((uint64_t)(uint32_t)v2 << 3)) = a2;
+    v5 = (void *)a1->f0x10_64;
+    sub_1458c7c90(v5, v5 + ((uint64_t)a1->f0xc_32 << 3)); return;
 }

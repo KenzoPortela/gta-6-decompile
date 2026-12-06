@@ -12,7 +12,7 @@ struct class_1463999d0 *class_1463999d0::ctor_2(uint32_t a2, uint64_t a3, struct
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a5;
-    ((struct class_1463998b0 *)((struct class_1463998b0 *)this))->ctor(a2, a3, ((struct class_146398d60 *)(a4)), ((uint64_t)(&local_18)));
-    this->vt = ((struct class_1463999d0_vtbl *)((void *)&g_1463999d0));
+    ((struct class_1463998b0 *)((struct class_1463998b0 *)this))->ctor(a2, a3, a4, &local_18);
+    this->vt = (void *)&g_1463999d0;
     return this;
 }

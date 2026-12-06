@@ -12,7 +12,7 @@ __regs_t class_14653f5f0::vf5(uint64_t a2, uint128_t a3, struct s_14048a690_39 *
     struct s_140573450_0 *v1;
     uint128_t v2;
 
-    v1 = (struct s_140573450_0 *)((void * (*)(FD_ANYARGS))sub_1408a0540)(this, a4, 1, a3,   &v2);
+    v1 = (struct s_140573450_0 *)this->sub_1408a0540(a4, 1, a3, (uint64_t)(&v2));
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   v2);
     }

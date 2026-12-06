@@ -48,7 +48,7 @@ int8_t sub_1406c9820(struct s_1406c9820_0 *a1)
             return 0;
         }
     }
-    if ((uint8_t)VCALL(a1, 24)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 24))(a1)   == 0) {
         return 0;
     }
     local_14 = 0xffffffff;

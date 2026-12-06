@@ -29,8 +29,8 @@ uint64_t sub_1408cddf0(void)
                 sub_1408cdef0(v1);
                 sub_14302c200(v1);
                 v2 = v2 + 1;
-                if (v2 >= *(uint32_u *)&g_149e408cc) break;
                 v1 = (void *)v1 + 24;
+                if (v2 >= *(uint32_u *)&g_149e408cc) break;
             }
         }
         sub_1408cdef0(&g_149e408b0);

@@ -7,12 +7,12 @@
 
 int32_t sub_1453c4830(struct s_1453c4830_0 *a1, uint32_t a2, int32_t a3, uint8_t a4)
 {
-    uint32_t v1, v4, v15, v21, v23, v29, v36;
+    uint32_t v1, v4, v15, v21, v23, v29, v38;
     struct s_1453c4830_32 *v2;
     struct s_1453c4830_33 *v3;
-    void *v5, *v6, *v7, *v8, *v13, *v14, *v25, *v27, *v31, *v32, *v34;
-    uint64_t v9, v10, v11, v20, v22, v24, v26, v28, v30;
-    int32_t v12, v16, v17, v18, v19, v33, v35;
+    void *v5, *v6, *v7, *v8, *v13, *v14, *v25, *v27, *v31, *v33, *v34, *v36;
+    uint64_t v9, v10, v11, v20, v22, v24, v26, v28, v30, v32;
+    int32_t v12, v16, v17, v18, v19, v35, v37;
     uint32_t local_68;
     uint32_t local_64;
     uint64_t local_60;
@@ -121,30 +121,32 @@ int32_t sub_1453c4830(struct s_1453c4830_0 *a1, uint32_t a2, int32_t a3, uint8_t
     v29 = a1->f0x4_32;
     v11 = ((uint64_t)v14 & 0xffffffffffffff00) | 1;
     if (v29 != 0) {
-        v30 = 0;
+        v30 = (uint64_t)v29 << 5;
+        v31 = (void *)a1 + 8;
+        v32 = 0;
         do {
-            if ((uint64_t)a1 + 8 + v30 == (uint64_t)v2) goto continue_1453c49d3;
-            v31 = (void *)a1 + v30;
-            v32 = v31 + 20;
-            v33 = *(uint32_u *)v32;
-            if (v33 >= (int32_t)v10) {
-                *(uint32_u *)v32 = v33 + 1;
-            }
-            v34 = v31 + 28;
+            if ((uint64_t)v31 + v32 == (uint64_t)v2) goto continue_1453c49d3;
+            v33 = (void *)a1 + v32;
+            v34 = v33 + 20;
             v35 = *(uint32_u *)v34;
             if (v35 >= (int32_t)v10) {
                 *(uint32_u *)v34 = v35 + 1;
             }
+            v36 = v33 + 28;
+            v37 = *(uint32_u *)v36;
+            if (v37 >= (int32_t)v10) {
+                *(uint32_u *)v36 = v37 + 1;
+            }
         continue_1453c49d3:
-            v30 = v30 + 32;
-        } while ((uint64_t)v29 << 5 != v30);
+            v32 = v32 + 32;
+        } while (v30 != v32);
     }
 L_b32:
     if (a4 == 0) {
         return v11;
     }
-    v36 = v2->f0x14_32;
+    v38 = v2->f0x14_32;
     v2->f0x14_32 = v10;
     v2->f0x18_32 = 0;
-    return (v11 & 0xffffffffffffff00) | ((uint8_t)v11 | (v36 != (uint32_t)v10));
+    return (v11 & 0xffffffffffffff00) | ((uint8_t)v11 | (v38 != (uint32_t)v10));
 }

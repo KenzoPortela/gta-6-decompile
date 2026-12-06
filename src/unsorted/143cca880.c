@@ -63,7 +63,13 @@ void sub_143cca880(struct s_143cca880_0 *a1)
         return;
     }
     v8 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));
-    if (((v8 >> 17) & 0x3ff) != v5 >> 22 || (v9 = v7->f0x30_32, (v8 & v9) != v9)) {
+    if (((v8 >> 17) & 0x3ff) != v5 >> 22) {
+        v4 = 0;
+        sub_1431fdf90((void *)a1 + 4416, v2, v4);
+        return;
+    }
+    v9 = v7->f0x30_32;
+    if ((v8 & v9) != v9) {
         v4 = 0;
         sub_1431fdf90((void *)a1 + 4416, v2, v4);
         return;

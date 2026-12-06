@@ -45,9 +45,11 @@ struct class_1462fad20 * deleting_dtor(uint32_t a2); void dtor(); void sub_14288
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462fad20) == 64, "");
 
+struct class_1462fad20;
+
 extern const uint8_t g_1462fad20[];
 
-void sub_14288c4d0(void);
+struct class_1462fad20 *sub_14288c4d0(void);
 
 #ifdef __cplusplus
 }

@@ -17,7 +17,7 @@
 #include "unsorted/143a204a0.h"
 #include "unsorted/1452d64e0.h"
 
-int32_t sub_145ef6820(void)
+void sub_145ef6820(void)
 {
     *(ptr_u *)&g_1491876f0 = (void *)sub_1416d35a0;
     *(uint32_u *)&g_1491876f8 = 0;
@@ -57,5 +57,5 @@ int32_t sub_145ef6820(void)
     *(ptr_u *)&g_1491878c0 = (void *)sub_141c091d0;
     *(uint32_u *)&g_149187ac8 = 0;
     *(ptr_u *)&g_149187ac0 = (void *)sub_143a204a0;
-    return 0;
+    return;
 }

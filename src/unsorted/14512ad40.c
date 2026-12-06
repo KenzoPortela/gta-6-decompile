@@ -45,8 +45,8 @@ void sub_14512ad40(struct s_14512ad40_0 *a1)
         L_b8:;
         }
         v3 = v3 + 1;
-        if (v3 >= a1->f0x30_16) break;
         v2 = v2 + 16;
+        if (v3 >= a1->f0x30_16) break;
     }
     if (a1->f0x32_16 != 0) {
         v1 = a1->f0x28_64;

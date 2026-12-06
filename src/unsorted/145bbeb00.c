@@ -18,7 +18,7 @@
 #include "unsorted/142e63320.h"
 #include "unsorted/142e669e0.h"
 
-int32_t sub_145bbeb00(void)
+void sub_145bbeb00(void)
 {
     sub_141dc4e80(&g_14a4dc080);
     sub_141dc4e80(&g_14a6fc7e0);
@@ -134,7 +134,7 @@ int32_t sub_145bbeb00(void)
     *(v256_u *)&g_14a922a68 = v256(0, 0, 0, 0);
     *(uint32_u *)&g_14a91d448 = 3;
     *(uint32_u *)&g_14a91d720 = 3;
-    return 3;
+    return;
 }
 
 void sub_145bbeec0(void)

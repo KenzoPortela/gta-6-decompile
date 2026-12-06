@@ -31,8 +31,8 @@ void sub_143c225d0(void *a1, float a2)
     *(uint64_u *)&local_128[32] = 0;
     *(uint64_u *)&local_128[40] = 0x3f800000;
     local_148 = *(uint128_t *)a1;
-    sub_144ea6fe0(((struct class_1466d3c90 *)(local_f8)), &local_148, local_128, &local_138);
+    sub_144ea6fe0(local_f8, &local_148, local_128, &local_138);
     sub_145866b10(local_f8, 0);
-    class_146719690__dtor((struct class_146719690 *)local_f8);
+    ((struct class_146719690 *)((struct class_146719690 *)local_f8))->dtor();
     return;
 }

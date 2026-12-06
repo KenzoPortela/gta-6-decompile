@@ -49,10 +49,12 @@ uint64_t class_1462064c0::vf2(void *a2, uint64_t a3)
     v3 = v2;
     if (*(uint8_t *)&g_1468fdc5a == 1) {
         v4 = (struct s_1401648f0_32 *)this->f0x50_64;
-        if (v4 != NULL && v4->f0x110_64 == 0x8a1937b322ba6557) {
-            v5 = this->f0x58_32;
-            if (v5 == 16 || v5 == 13) {
-                v3 = v2 | (v1 == *(uint64_u *)&g_14ab56e38);
+        if (v4 != NULL) {
+            if (v4->f0x110_64 == 0x8a1937b322ba6557) {
+                v5 = this->f0x58_32;
+                if (v5 == 16 || v5 == 13) {
+                    v3 = v2 | (v1 == *(uint64_u *)&g_14ab56e38);
+                }
             }
         }
     }
@@ -90,11 +92,9 @@ uint64_t class_1462064c0::vf2(void *a2, uint64_t a3)
     v8 = ((char *)((void *)this)) + 48;
     v11 = *(uint128_t *)v8;
     v12 = *(uint128_t *)a2;
+    v9 = (rbx & 0xffffffffffffff00) | 1;
     v10 = v_fsub32x4(v12, v11);
-    if ((v3 & 1) != 0) {
-        v9 = (rbx & 0xffffffffffffff00) | 1;
-        goto L_b21;
-    }
+    if ((v3 & 1) != 0) goto L_b21;
 L_b16:
     if (this->f0x10_64 == 0) {
         v13 = movemask32x4(v_fcmp_ole32x4(v_fadd32x4(v12, u128(0xb4000000b4000000, 0xb4000000b4000000)), v11) & v_fcmp_ole32x4(v11, v_fadd32x4(v12, u128(0x3400000034000000, 0x3400000034000000))));

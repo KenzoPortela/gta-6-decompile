@@ -30,7 +30,7 @@ void class_1465d1f60::vf5(struct s_140001440_32 *a2)
         if (v4 == 0) {
             this->f0x59_8 = 0;
         } else {
-            v5 = (uint8_t)sub_140066b50(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v4))))), 0xbc4f021a);
+            v5 = (uint8_t)sub_140066b50(sub_144e6e9f0(v4), 0xbc4f021a);
             this->f0x59_8 = v5;
             if (v5 != 0) {
                 this->f0x64_32 = this->f0x60_32;
@@ -46,5 +46,5 @@ void class_1465d1f60::vf5(struct s_140001440_32 *a2)
         this->f0x60_32 = v2;
         this->f0x5c_32 = ((uint64_t)(v2 > v6) << 1) - 1;
     }
-    sub_140562dc0(((struct class_1465c7020 *)(this)), a2); return;
+    sub_140562dc0(this, a2); return;
 }

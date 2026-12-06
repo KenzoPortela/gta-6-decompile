@@ -30,11 +30,11 @@ struct class_1465449e0;
 struct s_1458071b0_0;
 struct s_1458071d0_1;
 
-void sub_1458070c0(struct s_1458070c0_0 *a1, uint32_t a2, uint64_t a3);
+uint64_t sub_1458070c0(struct s_1458070c0_0 *a1, uint32_t a2, uint64_t a3);
 void sub_145807150(struct s_145807150_0 *a1, struct s_145807150_1 *a2);
 void sub_1458071b0(struct s_1458071b0_0 *a1, uint64_t a2);
 void sub_1458071d0(int32_t a1, struct s_1458071d0_1 *a2, uint64_t a3);
-void sub_145807210(uint64_t a1);
+uint64_t sub_145807210(uint64_t a1);
 
 #ifdef __cplusplus
 }

@@ -9,13 +9,13 @@
 #include "unsorted/140661230.h"
 #include "unsorted/145856ba0.h"
 
-void sub_141d86090(struct s_145856ba0_0 *a1)
+uint64_t sub_141d86090(struct s_145856ba0_0 *a1)
 {
     struct s_141d86090_32 *v1;
-    uint32_t v2;
-    uint64_t v3, v6;
-    struct s_141d86090_33 *v4;
-    void *v5;
+    uint32_t v2, v4;
+    uint64_t v3, v7, v8;
+    struct s_141d86090_33 *v5;
+    void *v6;
     uint8_t local_e8[32];
     uint8_t local_c8[32];
     uint8_t local_a8[32];
@@ -38,22 +38,23 @@ void sub_141d86090(struct s_145856ba0_0 *a1)
     v2 = v1->f0x4_32 + 1;
     v3 = 0xffffffffffffff40;
     for (;;) {
+        v4 = v2 - 1;
         if (v2 == 1) {
-            v4 = (void *)v1 + 96;
+            v5 = (void *)v1 + 96;
             break;
         }
-        v5 = (void *)v1->f0x8_64;
-        v6 = v3 + 192;
-        if (*(uint32_u *)(v5 + v3 + 336) == 286) {
-            v4 = v5 + v6;
+        v6 = (void *)v1->f0x8_64;
+        v7 = v3 + 192;
+        if (*(uint32_u *)(v6 + v3 + 336) == 286) {
+            v5 = v6 + v7;
             break;
         }
-        v2 = v2 - 1;
-        v3 = v6;
+        v2 = v4;
+        v3 = v7;
     }
-    sub_1403c9020(local_68);
-    if (v4->f0x94_32 == -1) {
-        return;
+    sub_1403c9020(local_68,   &v8);
+    if (v5->f0x94_32 == -1) {
+        return v8;
     }
-    sub_145856ba0(a1, v4); return;
+    return sub_145856ba0(a1, v5);
 }

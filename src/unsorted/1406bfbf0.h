@@ -15,7 +15,7 @@ extern "C" {
 struct class_146528800;
 struct s_1400016d0_33;
 
-void sub_1406bfbf0(uint64_t a1, struct s_144e25680_0 *a2, struct s_1406bfbf0_2 *a3);
+uint64_t sub_1406bfbf0(uint64_t a1, struct s_144e25680_0 *a2, struct s_1406bfbf0_2 *a3);
 int8_t sub_1406bfe10(uint8_t a1, uint128_t a2, void *a3);
 
 #ifdef __cplusplus

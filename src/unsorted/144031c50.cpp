@@ -5,15 +5,15 @@
 #include "unsorted/14150e5f0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_144031c50(void)
+struct class_1465980c0 *sub_144031c50(void)
 {
     struct class_1465980c0 *v1;
 
-    v1 = (struct class_1465980c0 *)sub_144d9c160(256);
+    v1 = (struct class_1465980c0 *)sub_144d9c160(256, 8);
     if (v1 != NULL) {
         ((struct class_1465980c0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_144031c80(uint64_t a1, struct class_1465980c0 *a2)
@@ -28,13 +28,13 @@ struct class_1465980c0 *class_1465980c0::ctor()
 {
     ((struct class_14658e0b0 *)((struct class_14658e0b0 *)this))->ctor();
     this->f0xf8_32 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 192) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 32) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 64) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 96) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 128) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 160) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 212) = v256(0, 0, 0, 0);
-    this->vt = ((struct class_1465980c0_vtbl *)((void *)&g_1465980c0));
+    *(v256_u *)((void *)this + 192) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 32) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 64) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 128) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 160) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 212) = v256(0, 0, 0, 0);
+    this->vt = (void *)&g_1465980c0;
     return this;
 }

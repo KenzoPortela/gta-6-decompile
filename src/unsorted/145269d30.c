@@ -105,10 +105,11 @@ void sub_145269e90(struct s_145269e90_0 *a1, struct s_145269e90_1 *a2)
             *(uint16_u *)(v7 + ((uint64_t)v6 << 1)) = *(uint16_u *)(v7 + ((uint64_t)v8 << 1));
             *(uint16_u *)v5 = 0xffff;
             if (a1->f0x840_16 <= v6) {
-                sub_144e98dd0((void *)a1 + 2136, (uint32_t)v3, 0); return;
+                v9 = 2136;
+                sub_144e98dd0((void *)a1 + v9, (uint32_t)v3, 0); return;
             }
-            v9 = v6;
-            v10 = 2136;
+            v10 = v6;
+            v9 = 2136;
         } else {
             v11 = *(ptr_u *)&g_14abb6918;
             v3 = ((uint64_t)a2 - v11->f0x0_64) / v11->f0x8_32;
@@ -124,10 +125,11 @@ void sub_145269e90(struct s_145269e90_0 *a1, struct s_145269e90_1 *a2)
             *(uint16_u *)(v7 + ((uint64_t)v13 << 1)) = *(uint16_u *)(v7 + ((uint64_t)v14 << 1));
             *(uint16_u *)v12 = 0xffff;
             if (a1->f0x810_16 <= v13) {
-                sub_144e98dd0((void *)a1 + 2088, (uint32_t)v3, 0); return;
+                v9 = 2088;
+                sub_144e98dd0((void *)a1 + v9, (uint32_t)v3, 0); return;
             }
-            v9 = v13;
-            v10 = 2088;
+            v10 = v13;
+            v9 = 2088;
         }
     } else {
         v15 = *(ptr_u *)&g_14abbe2e8;
@@ -144,11 +146,12 @@ void sub_145269e90(struct s_145269e90_0 *a1, struct s_145269e90_1 *a2)
         *(uint16_u *)(v7 + ((uint64_t)v17 << 1)) = *(uint16_u *)(v7 + ((uint64_t)v18 << 1));
         *(uint16_u *)v16 = 0xffff;
         if (a1->f0x7e0_16 <= v17) {
-            sub_144e98dd0((void *)a1 + 2040, (uint32_t)v3, 0); return;
+            v9 = 2040;
+            sub_144e98dd0((void *)a1 + v9, (uint32_t)v3, 0); return;
         }
-        v9 = v17;
-        v10 = 2040;
+        v10 = v17;
+        v9 = 2040;
     }
-    *(uint16_u *)(v4 + ((uint64_t)*(uint16_u *)(v7 + (v9 << 1)) << 1)) = v9;
-    sub_144e98dd0((void *)a1 + v10, (uint32_t)v3, 0); return;
+    *(uint16_u *)(v4 + ((uint64_t)*(uint16_u *)(v7 + (v10 << 1)) << 1)) = v10;
+    sub_144e98dd0((void *)a1 + v9, (uint32_t)v3, 0); return;
 }

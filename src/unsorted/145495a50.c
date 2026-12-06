@@ -25,8 +25,11 @@ void sub_145495a50(struct s_145495a50_0 *a1)
     }
     v3 = *(ptr_u *)&g_14ab5cff8;
     v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)(v2 & 0x1ffff) << 2));
-    if ((v2 ^ v4) <= 0x1ffff && (v5 = v3->f0x30_32, (v4 & v5) == v5) && v3->f0x0_64 != 0) {
-        sub_1439c1ea0((void *)a1 + 1408); return;
+    if ((v2 ^ v4) <= 0x1ffff) {
+        v5 = v3->f0x30_32;
+        if ((v4 & v5) == v5 && v3->f0x0_64 != 0) {
+            sub_1439c1ea0((void *)a1 + 1408); return;
+        }
     }
     return;
 }

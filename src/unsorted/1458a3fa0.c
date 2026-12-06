@@ -30,7 +30,7 @@ void sub_1458a3fe0(void)
 {
     uint16_t v1;
     struct s_1424a4ae0_0 *v2, *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     v1 = *(uint16_u *)&g_14abbef12;
     v2 = *(ptr_u *)&g_14abbef08;
@@ -39,9 +39,10 @@ void sub_1458a3fe0(void)
         v4 = (uint64_t)((uint32_t)v1 << 4) * 9;
         for (;;) {
             sub_1424a4ae0(v3);
-            if (v4 == 144) break;
             v3 = (void *)v3 + 144;
-            v4 = v4 - 144;
+            v5 = v4 - 144;
+            if (v4 == 144) break;
+            v4 = v5;
         }
     }
     if (v2 != NULL) {

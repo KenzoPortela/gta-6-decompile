@@ -34,9 +34,11 @@ struct class_1463d5350 * deleting_dtor(uint32_t a2); void dtor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463d5350) == 40, "");
 
+struct class_1463d5350;
+
 extern const uint8_t g_1463d5350[];
 
-void sub_1431c5510(void);
+struct class_1463d5350 *sub_1431c5510(void);
 
 #ifdef __cplusplus
 }

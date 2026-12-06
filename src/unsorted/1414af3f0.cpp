@@ -13,7 +13,7 @@
 #include "unsorted/14515d910.h"
 #include "unsorted/14518c6d0.h"
 
-void class_1461f7650::vf130()
+uint64_t class_1461f7650::vf130()
 {
     uint32_t v1, v4, v5, v7, v15;
     struct s_1414af3f0_32 *v2;
@@ -32,7 +32,7 @@ void class_1461f7650::vf130()
         } else {
             v5 = 0;
             do {
-                v6 = (void *)sub_144f2e340(((void *)(v2->f0x28_64)), v5);
+                v6 = (void *)sub_144f2e340(v2->f0x28_64, v5);
                 VCALL(v6, 10)(v6, 3);
                 v7 = v5 + 1;
                 v5 = v7;
@@ -43,7 +43,7 @@ void class_1461f7650::vf130()
         v4 = v1;
     }
     if ((uint8_t)(this->f0xfa_8 - 9) < 3) {
-        v8 = ((uint64_t)(((char *)(sub_144db7a10(v4))) + 545));
+        v8 = sub_144db7a10(v4) + 545;
         *(uint8_t *)v8 = *(uint8_t *)v8 | 0x20;
         v4 = this->f0x9c_32;
     }
@@ -58,7 +58,7 @@ void class_1461f7650::vf130()
             v12 = 0;
             do {
                 v13 = v12 + 1;
-                v14 = *(uint64_u *)(((char *)(v11)) + (v12 << 3)) + 4496;
+                v14 = *(uint64_u *)(v11 + (v12 << 3)) + 4496;
                 *(uint64_u *)v14 = (*(uint64_u *)v14 & 0xfffffffffff9ffff) | 0x40000;
                 v12 = v13;
             } while ((uint64_t)v10 != v12);
@@ -69,6 +69,6 @@ void class_1461f7650::vf130()
     if (v16 != NULL && *(uint32_u *)(v16->f0x18_64 + 16) != 0) {
         sub_1401e0ae0(v15);
     }
-    sub_1414af520(((struct s_1400016d0_33 *)(this)));
-    sub_1414af630(this); return;
+    sub_1414af520(this);
+    return sub_1414af630(this);
 }

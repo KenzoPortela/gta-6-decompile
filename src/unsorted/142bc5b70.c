@@ -48,20 +48,20 @@ int8_t sub_142bc5b70(struct s_142bc5b70_0 *a1, uint32_t a2)
         if (v6 == 0) {
             v3 = v5;
         } else {
-            ((uint64_t (*)(FD_ANYARGS))memcpy)(v5, a1->f0x8_64, (uint64_t)v6 << 2,   &v3);
+            memcpy(v5, a1->f0x8_64, (uint64_t)v6 << 2,   &v3);
         }
         v7 = a1->f0x8_64;
         if (v7 != 0) {
-            ((void (*)(FD_ANYARGS))sub_144d9c130)(v7,   &v3);
+            sub_144d9c130(v7,   &v3);
         }
         a1->f0x8_64 = (uint64_t)v5;
         a1->f0x0_32 = v4;
     }
     v8 = *(ptr_u *)local_48;
-    v9 = v8;
+    v9 = v8 + ((uint64_t)v4 << 3);
     for (;;) {
-        if (*(uint32_u *)(v9 + 4) != 1) goto continue_b23;
-        v10 = *(uint32_u *)v9;
+        if (*(uint32_u *)(v8 + 4) != 1) goto continue_b23;
+        v10 = *(uint32_u *)v8;
         v11 = a1->f0x4_32;
         if (v11 != a1->f0x0_32) {
             v12 = v11;
@@ -85,8 +85,8 @@ int8_t sub_142bc5b70(struct s_142bc5b70_0 *a1, uint32_t a2)
         a1->f0x4_32 = v12 + 1;
         *(uint32_u *)((void *)v13 + ((uint64_t)v3 << 2)) = v10;
     continue_b23:
-        v9 = v9 + 8;
-        if ((uint64_t)v9 == (uint64_t)v8 + ((uint64_t)v4 << 3)) {
+        v8 = v8 + 8;
+        if (v8 == v9) {
             return a1->f0x4_32 != 0;
         }
     }

@@ -27,9 +27,8 @@ int32_t sub_1455034a0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5)
         v2 = (void *)v2 + 0x6f10;
         v3 = v3 - 1;
     }
-    v4 = v2->f0xcd_8;
+    v4 = atomic_cas8((uint64_t)&v2->f0xcd_8, 5, 6);
     v5 = v4 == 5;
-    v2->f0xcd_8 = v5 ? 6 : v4;
     if ((uint8_t)((uint8_t)(v5 ? (v3 & 0xffffffffffffff00) | 5 : (v3 & 0xffffffffffffff00) | v4) - 5) > 1) {
         v6 = 21;
     } else {

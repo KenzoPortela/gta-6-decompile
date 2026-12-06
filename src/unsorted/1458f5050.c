@@ -19,7 +19,7 @@
 #include "unsorted/1452cbb00.h"
 #include "unsorted/14549ce10.h"
 
-void sub_1458f5050(struct s_1458f5050_0 *a1)
+struct s_1458f5180_1 *sub_1458f5050(struct s_1458f5050_0 *a1)
 {
     uint32_t v1, v6, v7;
     uint64_t v2, v3;
@@ -44,9 +44,9 @@ void sub_1458f5050(struct s_1458f5050_0 *a1)
     }
     v8 = (struct s_1458f5180_1 *)sub_1458f50f0(v4, v2);
     if (v8 == NULL) {
-        return;
+        return v8;
     }
-    sub_1458f5180(a1, v8); return;
+    return sub_1458f5180(a1, v8);
 }
 
 uint64_t sub_1458f50f0(void *a1, uint64_t a2)
@@ -80,11 +80,11 @@ uint64_t sub_1458f5140(void *a1, uint8_t a2)
     return sub_1452cd000(v1, 0xc84f9b2d);
 }
 
-void sub_1458f5180(struct s_1458f5180_0 *a1, struct s_1458f5180_1 *a2)
+int8_t sub_1458f5180(struct s_1458f5180_0 *a1, struct s_1458f5180_1 *a2)
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11;
-    struct s_1458f5180_32 *v12;
-    struct s_1452cda60_1 *v13;
+    uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
+    struct s_1458f5180_32 *v13;
+    struct s_1452cda60_1 *v14;
     uint8_t local_44[4];
 
     v1 = *(uint64_u *)(a2->f0x48_64 + 16);
@@ -112,12 +112,13 @@ void sub_1458f5180(struct s_1458f5180_0 *a1, struct s_1458f5180_1 *a2)
     } else {
         v11 = *(uint64_u *)v4;
     }
-    if ((uint8_t)sub_1458f5280(a2, a1->f0xc_32, a1->f0x10_8, v8 | v9, v11, v5 | v6) == 0) {
-        return;
+    v12 = sub_1458f5280(a2, a1->f0xc_32, a1->f0x10_8, v8 | v9, v11, v5 | v6);
+    if ((uint8_t)v12 == 0) {
+        return v12;
     }
-    v12 = (struct s_1458f5180_32 *)a2->f0x48_64;
-    v13 = (struct s_1452cda60_1 *)sub_1452cda10(a2->f0x40_64);
-    sub_1452cda60(v12, v13, 1, 1); return;
+    v13 = (struct s_1458f5180_32 *)a2->f0x48_64;
+    v14 = (struct s_1452cda60_1 *)sub_1452cda10(a2->f0x40_64);
+    return sub_1452cda60(v13, v14, 1, 1);
 }
 
 int8_t sub_1458f5280(struct s_1458f5280_0 *a1, int32_t a2, uint8_t a3, uint64_t a4, uint64_t a5, uint64_t a6)

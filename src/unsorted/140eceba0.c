@@ -9,7 +9,7 @@
 void sub_140eceba0(struct s_140eceba0_0 *a1, struct s_140eceba0_1 *a2)
 {
     uint16_t v1, v2, v7;
-    uint64_t v3, v5, v9;
+    uint64_t v3, v5, v9, v10;
     void *v4, *v6, *v8;
 
     v1 = a1->f0x8_16;
@@ -46,11 +46,12 @@ void sub_140eceba0(struct s_140eceba0_0 *a1, struct s_140eceba0_1 *a2)
         if (v8 != v4) {
             sub_145302dc0(v4, *(uint64_u *)v8);
         }
+        v4 = v4 + 8;
+        v8 = v8 + 8;
+        v10 = v9 - 8;
         if (v9 == 8) {
             return;
         }
-        v8 = v8 + 8;
-        v4 = v4 + 8;
-        v9 = v9 - 8;
+        v9 = v10;
     }
 }

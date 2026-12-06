@@ -6,5 +6,5 @@
 
 void class_14646e7e0::vf5()
 {
-    sub_145237ba0(((struct class_14646d8b0 *)(this))); return;
+    sub_145237ba0(this); return;
 }

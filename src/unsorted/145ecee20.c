@@ -10,7 +10,7 @@ void sub_145ecee20(struct s_145ecee20_0 *a1, uint32_t a2)
 {
     struct s_140f0ba30_0 *v1, *v3, *v4;
     uint32_t v2;
-    uint64_t v5, v6;
+    uint64_t v5, v6, v7;
 
     v1 = (struct s_140f0ba30_0 *)sub_144d9c140(4, (uint64_t)a2 << 3);
     v2 = a1->f0x4_32;
@@ -22,15 +22,16 @@ void sub_145ecee20(struct s_145ecee20_0 *a1, uint32_t a2)
             if (v3 != NULL) {
                 sub_140f0ba30(v3, v4);
             }
-            if (v5 == 8) break;
-            v3 = (void *)v3 + 8;
             v4 = (void *)v4 + 8;
-            v5 = v5 - 8;
+            v3 = (void *)v3 + 8;
+            v6 = v5 - 8;
+            if (v5 == 8) break;
+            v5 = v6;
         }
     }
-    v6 = a1->f0x8_64;
-    if (v6 != 0) {
-        sub_144d9c130(v6);
+    v7 = a1->f0x8_64;
+    if (v7 != 0) {
+        sub_144d9c130(v7);
     }
     a1->f0x8_64 = (uint64_t)v1;
     a1->f0x0_32 = a2;

@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1400f5200_0 s_140004c80_0
 
-struct s_1400f5200_32 {
+struct s_1400f5200_16 {
     union {
         struct __attribute__((packed)) {
             uint8_t f0x0_8;
@@ -35,7 +35,14 @@ struct s_1400f5200_32 {
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1400f5200_32) == 44, "");
+_Static_assert(sizeof(struct s_1400f5200_16) == 44, "");
+struct s_1400f5200_32 {
+    uint8_t _pad_0x0[4];
+    uint8_t f0x4_8;
+    uint8_t _pad_0x5[11];
+    uint32_t f0x10_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1400f5200_32) == 20, "");
 
 struct s_140004c80_0;
 

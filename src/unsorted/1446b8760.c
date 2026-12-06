@@ -17,10 +17,10 @@ void sub_1446b8760(struct class_1466652d0 *a1)
         return;
     }
     v1 = *(uint32_u *)(a1->f0x10_64 + 156);
-    if ((uint8_t)sub_144db7b40(v1) != 0) {
+    if ((uint8_t)sub_144db7b40(v1, 160)   != 0) {
         v2 = 40;
     } else {
-        v2 = sub_144e58980(v1) == 0 ? (uint32_t)29 : 40;
+        v2 = sub_144e58980(v1, 40)   == 0 ? (uint32_t)29 : 40;
     }
     sub_140ecd880(a1, v2); return;
 }

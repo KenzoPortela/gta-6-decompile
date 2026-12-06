@@ -62,7 +62,7 @@ int8_t sub_14554a890(struct s_14554a890_0 *a1, struct s_14554a890_1 *a2)
         }
         v6->f0x38_16 = v11 + 1;
         *(ptr_u *)(v8 + ((uint64_t)(uint16_t)v11 << 3)) = a2;
-        ((void (*)(FD_ANYARGS))sub_144f23d20)(  &v12);
+        sub_144f23d20(  &v12);
         v13 = v1->f0x40_8;
         v1->f0x40_8 = (v13 & 0x80) | ((uint8_t)(((v12 & 0xffffffffffffff00) | v13) + 1) & 0x7f);
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

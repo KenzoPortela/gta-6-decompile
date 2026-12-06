@@ -5,8 +5,8 @@
 #include "unsorted/144fefc30.h"
 #include "unsorted/145bc85c0.h"
 
-void sub_1428def40(void)
+int32_t sub_1428def40(void)
 {
     sub_145bca3f0();
-    sub_144fefc30(&g_147b94568); return;
+    return sub_144fefc30(&g_147b94568);
 }

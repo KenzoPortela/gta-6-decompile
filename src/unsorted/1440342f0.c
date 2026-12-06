@@ -93,8 +93,7 @@ void sub_1440342f0(void)
             }
         }
     L_b24:
-        v14 = v9->f0x18_32;
-        v9->f0x18_32 = v14 - 1;
+        v14 = atomic_add32((uint64_t)&v9->f0x18_32, 0xffffffff);
         if (v14 == 1) {
             VCALL(v9, 0)(v9, 1);
         }

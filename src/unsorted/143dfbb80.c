@@ -5,12 +5,14 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/1407c5f70.h"
 
-uint64_t sub_143dfbb80(void *a1, uint64_t a2, uint64_t a3)
+uint64_t sub_143dfbb80(void *a1, uint64_t a2)
 {
-    return VCALL(a1, 8)(a1, ((uint32_t)a2 & 3) == 1 ? (uint64_t)&g_14abc4750 : a2 & 0xfffffffffffffff8, a3);
+    uint64_t r8;
+
+    return VCALL(a1, 8)(a1, ((uint32_t)a2 & 3) == 1 ? (uint64_t)&g_14abc4750 : a2 & 0xfffffffffffffff8, r8);
 }
 
-void sub_143dfbbb0(struct s_143dfbbb0_0 *a1)
+int8_t sub_143dfbbb0(struct s_143dfbbb0_0 *a1)
 {
     struct s_143dfbbb0_32 *v1;
     uint64_t v2, v3, v4, v5, v8, v9, v10;
@@ -46,5 +48,5 @@ void sub_143dfbbb0(struct s_143dfbbb0_0 *a1)
     }
     v10 = sub_143dfbb80(v3 + 8, v7->f0x10_64, ((uint64_t)v6 & 0xffffffffffffff00) | (uint8_t)(v6 != 0));
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v10;
-    return;
+    return v10;
 }

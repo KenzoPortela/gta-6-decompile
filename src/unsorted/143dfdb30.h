@@ -15,7 +15,7 @@ struct s_141406f30_0;
 struct s_143dfdb50_0;
 
 int8_t sub_143dfdb30(struct s_141406f30_0 *a1, void *a2);
-void sub_143dfdb50(struct s_143dfdb50_0 *a1);
+int8_t sub_143dfdb50(struct s_143dfdb50_0 *a1);
 
 #ifdef __cplusplus
 }

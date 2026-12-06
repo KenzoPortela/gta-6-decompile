@@ -38,7 +38,7 @@ __regs_t sub_140938790(uint32_t a1, struct s_140938790_1 *a2)
                 }
                 *(ptr_u *)&g_1475ddb90 = v3;
             }
-            ((int8_t (*)(FD_ANYARGS))sub_14248dc30)(v3,   &xmm0,   &v4);
+            ((void (*)(FD_ANYARGS))sub_14248dc30)(v3,   &xmm0,   &v4);
             return __regs(  (uint64_t)(uint8_t)v4 - 1,   xmm0);
         }
         *(uint8_t *)&g_1475e7c10 = 1;

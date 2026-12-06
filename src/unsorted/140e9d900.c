@@ -9,6 +9,7 @@
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/1403d5ca0.h"
 #include "unsorted/140668d50.h"
+#include "unsorted/1407637d0.h"
 #include "unsorted/140962fb0.h"
 #include "unsorted/140b2ce50.h"
 #include "unsorted/140cd9740.h"
@@ -40,7 +41,7 @@ int8_t sub_140e9d900(struct class_14665f830 *a1, struct s_140e9d900_1 *a2, struc
     struct s_140e9d900_33 *v4;
     void *v7, *v11;
     struct s_140e9d900_34 *v8;
-    uint64_t v9;
+    struct class_146673230 *v9;
     struct s_140e9d900_35 *v10;
 
     v1 = a3->f0x9c_32;
@@ -76,8 +77,8 @@ int8_t sub_140e9d900(struct class_14665f830 *a1, struct s_140e9d900_1 *a2, struc
             return 0;
         }
     }
-    v9 = sub_14467ba50(a2, a3);
-    if (v9 == 0) {
+    v9 = (struct class_146673230 *)sub_14467ba50(a2, a3);
+    if (v9 == NULL) {
         return 0;
     }
     v10 = (struct s_140e9d900_35 *)sub_144da10f0(a2->f0x9c_32);

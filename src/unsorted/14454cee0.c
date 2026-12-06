@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14454cee0.h"
 
-void sub_14454cee0(void)
+uint64_t sub_14454cee0(void)
 {
-    return;
+    return 0x431375e1;
 }

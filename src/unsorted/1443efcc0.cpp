@@ -32,9 +32,9 @@ int8_t class_14661c270::vf4(struct s_14004dc20_0 *a2)
         if (v3 != NULL) {
             v4 = (void *)v3->f0xe0_64;
             if (v4 != NULL) {
-                local_48 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+                local_48 = *(uint128_t *)((void *)v1 + 112);
                 sub_144dc3790(&local_48, &local_28);
-                local_58 = *(uint128_t *)(((char *)(v4)) + 112);
+                local_58 = *(uint128_t *)(v4 + 112);
                 sub_144dc3790(&local_58, &local_38);
                 v5 = v_fsub32x4(local_28, local_38);
                 v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);

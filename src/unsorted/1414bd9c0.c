@@ -17,7 +17,7 @@ void sub_1414bd9c0(struct s_1414bd9c0_0 *a1, void *a2)
         v2 = (uint64_t)a1 + (v1 << 3) + 8;
         v3 = *(ptr_u *)v2;
         if (v3 == NULL) goto continue_b5;
-        if ((uint8_t)VCALL(v3, 18)(v3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 18))(v3)   != 0) {
             v4 = *(ptr_u *)v2;
             VCALL(v4, 5)(v4, a2);
         }

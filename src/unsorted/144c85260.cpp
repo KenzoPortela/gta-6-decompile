@@ -53,19 +53,19 @@ void class_146700eb0::vf40(struct s_14023cbc0_0 *a2, uint32_t a3)
             v5 = (struct s_144c85260_34 *)v2->f0x8_64;
             if (v5 != NULL) {
                 if ((uint8_t)sub_144c85390(v5) != 0) {
-                    ((void (*)(FD_ANYARGS))sub_144c53980)(this->f0x8_64 + 56, a2,   &v6);
+                    sub_144c53980(this->f0x8_64 + 56, a2,   &v6);
                     sub_144c853b0(v2, v6); return;
                 }
             }
         } else {
             sub_144c651f0(v2);
-            ((void (*)(FD_ANYARGS))sub_144c53980)(this->f0x8_64 + 56, a2,   &v7);
+            sub_144c53980(this->f0x8_64 + 56, a2,   &v7);
             v2->f0xe8_f32 = as_f32((uint32_t)v7) * 1000.0f;
         }
     } else {
         VCALL(v2, 52)(v2);
-        ((void (*)(FD_ANYARGS))sub_144c53980)(this->f0x8_64 + 56, a2,   &v8);
-        v9 = (struct s_1413f1bb0_0 *)sub_145227ef0(((struct class_1466cb1e0 *)(v2->f0x160_64)));
+        sub_144c53980(this->f0x8_64 + 56, a2,   &v8);
+        v9 = (struct s_1413f1bb0_0 *)sub_145227ef0(v2->f0x160_64);
         if (v9 != NULL) {
             sub_1413f1bb0(v9, v8); return;
         }
@@ -78,7 +78,7 @@ int8_t sub_144c85390(void *a1)
     struct s_144d9f880_0 *v1;
 
     v1 = (struct s_144d9f880_0 *)VCALL(a1, 2)(a1);
-    return sub_144d9f880(v1, ((void *)(*(uint64_u *)&g_146dd7e70)));
+    return sub_144d9f880(v1, *(uint64_u *)&g_146dd7e70);
 }
 
 void sub_144c853b0(struct s_144c853b0_0 *a1, uint128_t a2)
@@ -100,7 +100,7 @@ void sub_144c853b0(struct s_144c853b0_0 *a1, uint128_t a2)
         return;
     }
     v3 = (void *)a1->f0x8_64;
-    v4 = *(uint8_t *)(((char *)(v3)) + 581);
+    v4 = *(uint8_t *)(v3 + 581);
     if (v4 == 0) {
         v5 = (__clobbered_r9 & 0xffffffffffffff00) | 8;
     } else {
@@ -113,7 +113,7 @@ void sub_144c853b0(struct s_144c853b0_0 *a1, uint128_t a2)
             sub_1439c23e0(v2, a2, a1->f0x138_32, (uint32_t)v8);
             v9 = (__clobbered_rdx & 0xffffffffffffff00) | 3;
         } else {
-            v9 = (__clobbered_rdx & 0xffffffffffffff00) | *(uint8_t *)(((char *)(v3)) + 582);
+            v9 = (__clobbered_rdx & 0xffffffffffffff00) | *(uint8_t *)(v3 + 582);
         }
         v5 = (uint32_t)sub_1450bea70(1, v9);
     }

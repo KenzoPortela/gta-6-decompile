@@ -34,8 +34,7 @@ void sub_141c97d50(struct s_141c97d50_0 *a1)
     v2 = (struct s_141c97d50_32 *)a1->f0x238_64;
     if (v2 != NULL) {
         v2->f0x22c_8 = v2->f0x22c_8 | 4;
-        v3 = v2->f0x228_32;
-        v2->f0x228_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x228_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v2, 0)(v2, 1);
         }

@@ -2,10 +2,13 @@
 #include "imports.h"
 #include "unsorted/1417b3760.h"
 
-void sub_1417b3760(struct s_1417b3760_0 *a1)
+uint64_t sub_1417b3760(struct s_1417b3760_0 *a1)
 {
-    a1->f0x60_64 = sub_1417b3780(a1->f0x58_32);
-    return;
+    uint64_t v1;
+
+    v1 = sub_1417b3780(a1->f0x58_32);
+    a1->f0x60_64 = v1;
+    return v1;
 }
 
 uint64_t sub_1417b3780(uint32_t a1)

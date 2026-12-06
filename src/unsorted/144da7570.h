@@ -41,13 +41,13 @@ struct class_14659e6c0;
 struct s_140006410_0;
 struct s_144da79f0_0;
 
-void sub_144da7570(struct s_144da7570_0 *a1, void *a2, struct s_144da75c0_2 *a3);
+uint64_t sub_144da7570(struct s_144da7570_0 *a1, void *a2, struct s_144da75c0_2 *a3);
 uint64_t class_14659fa50__vf3(struct class_14659fa50 *self, void *a2, struct s_144da7930_2 *a3);
 uint64_t sub_144da75c0(void *a1, void *a2, struct s_144da75c0_2 *a3);
 uint64_t sub_144da7930(struct class_14659fa50 *a1, void *a2, struct s_144da7930_2 *a3);
-void sub_144da79f0(struct s_144da79f0_0 *a1, void *a2, struct s_144da79f0_2 *a3);
-void sub_144da7d30(struct s_144da7db0_0 *a1, void *a2, ...);
-void sub_144da7d60(struct s_144da7db0_0 *a1, void *a2, void *a3);
+int32_t sub_144da79f0(struct s_144da79f0_0 *a1, void *a2, struct s_144da79f0_2 *a3);
+int32_t sub_144da7d30(struct s_144da7db0_0 *a1, void *a2, ...);
+int32_t sub_144da7d60(struct s_144da7db0_0 *a1, void *a2, void *a3);
 int32_t sub_144da7db0(struct s_144da7db0_0 *a1, void *a2, int32_t a3);
 void sub_144da7ea0(struct s_144da7ea0_0 *a1);
 uint64_t sub_144da7ee0(uint32_t a1, void *a2);

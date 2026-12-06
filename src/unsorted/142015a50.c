@@ -99,6 +99,6 @@ int8_t sub_142015a50(struct s_142015a50_0 *a1, uint64_t a2)
     *(uint32_u *)&local_d8[80] = v14;
     *(uint128_t *)&local_d8[64] = *(uint128_t *)(v15 != 0 ? (uint64_t)&local_f8 : (uint64_t)&local_e8);
     *(uint64_u *)&local_d8[104] = a2;
-    sub_14547d500(local_d8);
+    sub_14547d500(local_d8, 0);
     return 1;
 }

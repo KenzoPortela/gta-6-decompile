@@ -29,10 +29,11 @@
 void sub_14581fb00(struct class_146663950 *a1)
 {
     struct s_14581fb00_32 *v1;
-    uint32_t v2, v5, v7;
+    uint32_t v2, v6, v8;
     uint64_t v3;
     struct s_14581fb00_33 *v4;
-    struct s_14581fc60_0 *v6;
+    void *v5;
+    struct s_14581fc60_0 *v7;
 
     v1 = (struct s_14581fb00_32 *)a1->f0x10_64;
     v2 = v1->f0x9c_32;
@@ -48,19 +49,20 @@ void sub_14581fb00(struct class_146663950 *a1)
     sub_141a919f0(a1);
     if ((uint8_t)sub_141a91a00(a1) != 0) {
         sub_1419bac20((void *)a1 + 968, sub_1410eaa40(a1, 1));
-        sub_1418da780(v3 + 1232, sub_144f3a220(a1->f0x3d8_32));
+        v5 = (void *)(v3 + 1232);
+        sub_1418da780(v5, sub_144f3a220(a1->f0x3d8_32));
     }
-    v5 = a1->f0x140_32;
-    v6 = (struct s_14581fc60_0 *)sub_1450fb340(v5);
-    if ((uint8_t)sub_14581fca0(v1->f0x9c_32, v6) != 0) {
+    v6 = a1->f0x140_32;
+    v7 = (struct s_14581fc60_0 *)sub_1450fb340(v6);
+    if ((uint8_t)sub_14581fca0(v1->f0x9c_32, v7) != 0) {
         if (sub_144f3a220(a1->f0x3d8_32) == 0) {
-            v7 = a1->f0x310_32;
-            if ((uint8_t)sub_140803cf0(sub_1450fb340(v5), v7, 28) == 0) {
+            v8 = a1->f0x310_32;
+            if ((uint8_t)sub_140803cf0(sub_1450fb340(v6), v8, 28) == 0) {
                 sub_141801ff0(a1, 16, 1);
             }
         }
     }
-    if ((uint8_t)sub_14581fc60(v6, a1->f0x310_32) != 0) {
+    if ((uint8_t)sub_14581fc60(v7, a1->f0x310_32) != 0) {
         sub_141801ff0(a1, 16, 0); return;
     }
     return;
@@ -113,11 +115,11 @@ int8_t sub_14581fca0(uint32_t a1, struct s_14581fca0_1 *a2)
     if ((uint8_t)sub_145430e70(a1, 78) != 0) {
         return 0;
     }
-    v2 = (struct s_14581fca0_33 *)sub_144d9f7c0(a1);
+    v2 = (struct s_14581fca0_33 *)sub_144d9f7c0(a1, 78);
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_14581fca0_34 *)sub_144dd7540(a1);
+    v3 = (struct s_14581fca0_34 *)sub_144dd7540(a1, 78);
     if (v3 == NULL) {
         return 0;
     }
@@ -128,7 +130,7 @@ int8_t sub_14581fca0(uint32_t a1, struct s_14581fca0_1 *a2)
     if (0.0f > v4) {
         v4 = v2->f0x14a0_f32;
     }
-    v5 = sub_144e52850(a1);
+    v5 = sub_144e52850(a1, 78);
     if ((uint8_t)v5 != 0) {
         v6 = 1.01f;
     } else {

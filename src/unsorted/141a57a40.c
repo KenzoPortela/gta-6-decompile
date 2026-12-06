@@ -180,7 +180,9 @@ void sub_141a57a40(struct s_141a57a40_0 *a1, uint64_t a2, void *a3)
                     v47 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v37 >> 17) & 0x1f) << 3));
                     if (v47 == NULL) goto L_141a57e20;
                     v48 = *(uint32_u *)(v47->f0x28_64 + (v38 << 2));
-                    if (((v48 >> 17) & 0x3ff) != v37 >> 22 || (v49 = v47->f0x30_32, (v48 & v49) != v49)) goto L_141a57e20;
+                    if (((v48 >> 17) & 0x3ff) != v37 >> 22) goto L_141a57e20;
+                    v49 = v47->f0x30_32;
+                    if ((v48 & v49) != v49) goto L_141a57e20;
                     v50 = (void *)v47->f0x0_64;
                     if (v50 == NULL) goto L_141a57e20;
                     v15 = v50 + v47->f0x8_32 * (uint32_t)v38;
@@ -399,17 +401,14 @@ void sub_141a58220(struct s_141a58220_0 *a1, struct s_141a58220_1 *a2, struct s_
     return;
 }
 
-double sub_141a58550(struct s_141a58550_0 *a1, void *a2)
+void sub_141a58550(struct s_141a58550_0 *a1, void *a2)
 {
-    uint64_t v1;
-
     *(uint64_u *)a2 = a1->f0x20_64;
     *(uint64_u *)(a2 + 8) = 0;
     *(uint64_u *)(a2 + 16) = a1->f0x10_64;
     *(uint64_u *)(a2 + 24) = 0;
     *(uint128_t *)(a2 + 32) = 0;
-    v1 = a1->f0x0_64;
-    *(uint64_u *)(a2 + 48) = v1;
+    *(uint64_u *)(a2 + 48) = a1->f0x0_64;
     *(uint64_u *)(a2 + 56) = 0;
-    return as_f64(v1);
+    return;
 }

@@ -15,8 +15,7 @@ void sub_14068f100(struct s_14068f100_0 *a1, struct s_1402b5780_2 *a2)
 {
     uint32_t v1;
 
-    v1 = a1->f0x3958_32;
-    a1->f0x3958_32 = v1 - 1;
+    v1 = atomic_add32((uint64_t)&a1->f0x3958_32, 0xffffffff);
     if (v1 == 1) {
         sub_143f2ecd0(a1, a2);
     }

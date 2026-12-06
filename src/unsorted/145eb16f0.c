@@ -5,7 +5,7 @@
 #include "unsorted/141331c80.h"
 #include "unsorted/1423f4a80.h"
 
-uint128_t sub_145eb16f0(void)
+void sub_145eb16f0(void)
 {
     v256_t v1, v2;
 
@@ -15,5 +15,5 @@ uint128_t sub_145eb16f0(void)
     *(uint32_u *)&g_149f14930 = 0;
     *(v256_u *)&g_149f14938 = v1;
     *(v256_u *)&g_149f14958 = v2;
-    return trunc128_256(v1);
+    return;
 }

@@ -32,7 +32,7 @@ int32_t class_14641aab0__vf1(struct class_14641aab0 *self, struct s_140448540_1 
             v7 = class_14641abb0__vf1(v5, a2);
         } else {
             if (v6 != (uint64_t)class_14641ad30__vf1) {
-                if ((uint8_t)((fn_t)v6)(v5, a2)   == 0) break;
+                if (((uint8_t (*)(FD_ANYARGS))((fn_t)v6))(v5, a2)   == 0) break;
                 v4 = self->f0x14_32;
                 goto continue_b9;
             }

@@ -19,7 +19,7 @@ int8_t class_146495c20::sub_1414083c0(struct s_1414083c0_1 *a2)
     uint32_t v2, v3, v4;
     uint64_t local_20;
 
-    if ((uint8_t)this->vt->vf168(this)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf168)(this)   == 0) {
         return 0;
     }
     v1 = (struct s_1414083c0_32 *)a2->f0x10_64;
@@ -44,7 +44,7 @@ int8_t class_146495c20::sub_1414083c0(struct s_1414083c0_1 *a2)
     }
     sub_14501bda0(v1->f0x308_64, v1->f0x2a45_8, &local_20, this->f0x2e8_16, this->f0x2ea_8);
     v4 = *(uint32_u *)&g_14a9b3f50;
-    if ((uint8_t)sub_1452d2920(((struct s_140a04c00_0 *)(sub_14501bc50(((struct s_140384900_34 *)(local_20))))), 0, 0.5f, v4) != 0) {
+    if ((uint8_t)sub_1452d2920(sub_14501bc50(local_20), 0, 0.5f, v4) != 0) {
         this->f0xa54_32 = *(uint32_u *)&g_14abbef40;
     }
     return 0;

@@ -41,7 +41,6 @@ struct s_1400bdce0_32;
 struct s_1400016d0_33;
 struct s_140003fc0_0;
 
-extern const uint8_t g_14675acb0[];
 extern uint64_t g_14ab03000;
 
 void sub_140dcac40(void *a1, struct s_140dcac40_1 *a2, uint8_t a3);
@@ -51,7 +50,7 @@ void sub_140dcaed0(struct s_140938fd0_0 *a1);
 void *sub_140dcb050(struct s_140dcb050_0 *a1);
 void sub_140dcb080(int8_t a1);
 void sub_140dcb0a0(struct s_140dcb0a0_0 *a1);
-uint64_t sub_140dcb150(struct s_140dcb150_0 *a1, struct s_143e46150_3 *a2);
+void sub_140dcb150(struct s_140dcb150_0 *a1, struct s_143e46150_3 *a2);
 
 #ifdef __cplusplus
 }

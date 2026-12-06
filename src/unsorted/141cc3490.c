@@ -16,14 +16,14 @@
 
 uint64_t sub_141cc3490(struct s_141cc3490_0 *a1, struct s_141cc3490_1 *a2)
 {
-    uint64_t v1, v9, v10, v11;
+    uint64_t v1, v9, v10, v11, v12;
     double v2, v3, v6;
     struct s_1405dbe70_0 *v4;
     struct s_14451e4e0_2 *v5;
     struct s_1405dbe70_0 *v7;
-    uint32_t v8, v14;
-    float v12;
-    uint128_t v13;
+    uint32_t v8, v15, v16;
+    float v13;
+    uint128_t v14;
     uint64_t local_60;
     uint64_t local_58;
     uint64_t local_50;
@@ -56,21 +56,22 @@ uint64_t sub_141cc3490(struct s_141cc3490_0 *a1, struct s_141cc3490_1 *a2)
     }
     v8 = a1->f0x14c_32;
     if (v8 != 0) {
-        v9 = 0;
+        v9 = (uint64_t)v8 * 56;
+        v10 = 0;
         do {
-            sub_144ddb0c0(*(uint16_u *)((void *)a1 + v9 + 352));
-            v9 = v9 + 56;
-        } while ((uint64_t)v8 * 56 != v9);
+            sub_144ddb0c0(*(uint16_u *)((void *)a1 + v10 + 352));
+            v10 = v10 + 56;
+        } while (v9 != v10);
     }
     a1->f0x148_64 = 16;
     a1->f0x570_64 = v1;
     a1->f0x5a4_32 = a2->f0x10_32;
-    v10 = *(uint64_u *)&g_14ab7ef38;
-    v11 = (uint64_t)(uint32_t)v10 * 0x5cdcfaa7 + (v10 >> 32);
-    *(uint64_u *)&g_14ab7ef38 = v11;
-    v12 = a2->f0x5c_f32;
-    v13 = (uint128_t)as_u32(f32_min_x86(v12, 1.0f));
-    a1->f0x5b4_32 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v12), v13, insert128(__clobbered_xmm1, as_u32((float)(int32_t)((uint32_t)v11 & 0x7fffff) * 8.940697e-8f), 0, 32));
+    v11 = *(uint64_u *)&g_14ab7ef38;
+    v12 = (uint64_t)(uint32_t)v11 * 0x5cdcfaa7 + (v11 >> 32);
+    *(uint64_u *)&g_14ab7ef38 = v12;
+    v13 = a2->f0x5c_f32;
+    v14 = (uint128_t)as_u32(f32_min_x86(v13, 1.0f));
+    a1->f0x5b4_32 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v13), v14, insert128(__clobbered_xmm1, as_u32((float)(int32_t)((uint32_t)v12 & 0x7fffff) * 8.940697e-8f), 0, 32));
     a1->f0x5c0_8 = a2->f0x68_8;
     a1->f0x5b8_32 = a2->f0x40_32;
     a1->f0x5bc_32 = a2->f0x4c_32;
@@ -80,8 +81,8 @@ uint64_t sub_141cc3490(struct s_141cc3490_0 *a1, struct s_141cc3490_1 *a2)
     a1->f0x5c6_8 = a2->f0x74_8;
     a1->f0x5c7_8 = a2->f0x75_8;
     a1->f0x5c8_8 = 0;
-    v14 = *(uint32_u *)&g_149eddca0 + 1;
-    *(uint32_u *)&g_149eddca0 = v14;
-    a1->f0x598_32 = v14;
-    return VCALL(a1, 44)(a1, a2, v13, 0.0);
+    v15 = atomic_add32((uint64_t)&g_149eddca0, 1);
+    v16 = v15 + 1;
+    a1->f0x598_32 = v16;
+    return VCALL(a1, 44)(a1, a2, v14, 0.0);
 }

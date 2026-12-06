@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/14093e180.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/1404adea0.h"
 #include "unsorted/140551300.h"
 #include "unsorted/140769570.h"
@@ -114,7 +115,7 @@ void sub_14093e180(void *a1, struct s_14093e180_1 *a2, uint32_t a3)
             if (v16 == v20 || v16->f0x0_32 != v14) goto continue_b33;
             v21 = (struct s_14093e180_35 *)v16->f0x8_64;
             if (v21 == NULL) goto continue_b33;
-            if ((uint8_t)VCALL(v21, 1)(v21, 0xb0220d24, v20, v15)   == 0 || v21->f0x290_32 != v3) goto continue_b33;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v21, 1))(v21, 0xb0220d24, v20, v15)   == 0 || v21->f0x290_32 != v3) goto continue_b33;
             local_ec = v10;
             local_e8 = (uint64_t)a1;
             sub_145450140(local_dc);

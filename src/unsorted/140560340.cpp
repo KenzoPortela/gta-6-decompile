@@ -1,25 +1,28 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140560340.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140007210.h"
 #include "unsorted/14006b080.h"
 #include "unsorted/1402a3ee0.h"
 
-void class_14667ed10::vf7(struct s_140003ab0_36 *a2, struct s_140007210_32 *a3)
+uint64_t class_14667ed10::vf7(struct s_140001140_32 *a2, struct s_140007210_32 *a3)
 {
     uint16_t v1;
-    uint64_t v2;
+    uint64_t v2, v3, v4;
 
     v1 = this->f0x128_16;
-    if (v1 != 0) {
-        v2 = 0;
+    if (v1 == 0) {
+        v2 = v1;
+    } else {
+        v3 = (uint64_t)v1 * 56;
+        v4 = 0;
         do {
-            sub_1405603a0(((struct s_14006b090_0 *)(this->f0x120_64 + v2)), ((void *)(a2->f0x8_64)), a3->f0x8_64);
-            v2 = v2 + 56;
-        } while ((uint64_t)v1 * 56 != v2);
+            v2 = sub_1405603a0(((struct s_14006b090_0 *)(this->f0x120_64 + v4)), ((void *)(a2->f0x8_64)), a3->f0x8_64);
+            v4 = v4 + 56;
+        } while (v3 != v4);
     }
-    return;
+    return v2;
 }
 
 uint64_t sub_1405603a0(struct s_1405603a0_0 *a1, void *a2, uint64_t a3)
@@ -36,7 +39,7 @@ uint64_t sub_1405603a0(struct s_1405603a0_0 *a1, void *a2, uint64_t a3)
     *(uint32_u *)local_20 = v1;
     *(ptr_u *)&local_20[8] = v3;
     v4 = (void *)a1->f0x10_64;
-    if (__builtin_expect(!!(v4 == NULL), 0)) {
+    if (v4 == NULL) {
         if (v1 != 0) {
             return ((uint64_t)(memset(v3, 0, (uint64_t)v1 << 2)));
         }

@@ -32,7 +32,7 @@ struct s_1408afc30_0;
 extern uint32_t g_1492dcfe0;
 
 void sub_1408afbc0(struct s_1408afbc0_0 *a1);
-int32_t sub_1408afc30(struct s_1408afc30_0 *a1);
+void sub_1408afc30(struct s_1408afc30_0 *a1);
 void sub_1408afc70(void *a1);
 
 #ifdef __cplusplus

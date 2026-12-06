@@ -12,7 +12,7 @@ struct s_14075c920_0;
 struct s_14075c920_0;
 
 int32_t sub_1457dab30(struct s_1457dab30_0 *a1);
-int8_t sub_1457dab60(struct s_1457dab60_0 *a1);
+void sub_1457dab60(struct s_1457dab60_0 *a1);
 
 #ifdef __cplusplus
 }

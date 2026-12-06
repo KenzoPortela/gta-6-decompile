@@ -32,8 +32,8 @@ int8_t sub_1446784a0(uint32_t a1, uint8_t a2)
     v5 = *(uint32_u *)sub_140081740(v1, local_34);
     v6 = (struct s_1446784a0_33 *)sub_1452fb8a0(v5, 0);
     if (v6 == NULL) {
+        v7 = 1;
         if (v4 != 0) {
-            v7 = 1;
             if (a2 != 0 || ((((int32_t)v1->f0xcc80_32 < 3) | v7) & 1) != 0) {
                 return 1;
             }

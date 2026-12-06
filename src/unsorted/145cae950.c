@@ -58,7 +58,7 @@ void sub_145cae950(struct s_145cae950_0 *a1, void *a2, float a3)
     v22 = VCALL(v8, 7)(v8, local_d0, 1, 0, 0);
     v23 = a1->f0x118_64;
     v24 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + (((uint32_t)v23 & 0xffff) << 4));
-    v25 = as_f32((uint32_t)VCALL(v24, 7)(v24, v23, 1, 0, 0));
+    v25 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v24, 7))(v24, v23, 1, 0, 0));
     v26 = (uint128_t)as_u32(a3);
     v27 = v_shuffle32x4(v26, v26, 0, 0, 0, 0);
     v28 = rcpps(v27);

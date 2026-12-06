@@ -22,7 +22,7 @@ struct s_140adf960_34;
 struct s_144d09a10_2;
 struct s_140242ce0_33;
 
-void sub_144d09a10(uint64_t a1, struct s_144d09a10_1 *a2, struct s_144d09a10_2 *a3, struct s_144d09a10_3 *a4);
+int32_t sub_144d09a10(uint64_t a1, struct s_144d09a10_1 *a2, struct s_144d09a10_2 *a3, struct s_144d09a10_3 *a4);
 
 #ifdef __cplusplus
 }

@@ -11,9 +11,9 @@
 struct class_146738650 *class_146738650::vf2(uint32_t a2)
 {
     struct s_14503e5c0_0 *v1;
-    void *v2;
+    struct class_14663bde0 *v2;
 
-    this->vt = ((struct class_146738650_vtbl *)((void *)&g_146738650));
+    this->vt = (void *)&g_146738650;
     v1 = (struct s_14503e5c0_0 *)this->f0x40_64;
     if (v1 != NULL) {
         sub_14503e5c0(v1);
@@ -21,7 +21,7 @@ struct class_146738650 *class_146738650::vf2(uint32_t a2)
     ((struct class_14663e320 *)((struct class_14663e320 *)this))->ctor_4();
     if (a2 != 0) {
         v2 = *(ptr_u *)&g_14abcc310;
-        VCALL(v2, 12)(v2, this);
+        v2->vt->vf12__purecall(v2, this);
     }
     return this;
 }

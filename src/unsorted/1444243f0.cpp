@@ -10,9 +10,9 @@ int8_t class_146605270::vf4(struct s_14004dc20_0 *a2)
 {
     uint64_t v1, v2;
 
-    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
+    v1 = sub_144e6ea00(a2, this->f0x10_32);
     if (v1 != 0) {
-        v2 = sub_14267ea90(((void *)(v1)), this->f0x14_32);
+        v2 = sub_14267ea90(v1, this->f0x14_32);
         if ((uint8_t)v2 != 0) {
             return 1;
         }

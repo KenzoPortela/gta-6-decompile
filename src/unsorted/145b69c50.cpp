@@ -10,14 +10,14 @@ struct class_1467117f0 *sub_145b69c50(uint64_t a1, void *a2)
 {
     struct class_1467117f0 *v1;
 
-    v1 = ((struct class_1467117f0 *)(*(ptr_u *)a2));
+    v1 = *(ptr_u *)a2;
     ((struct class_1467114d0 *)((struct class_1467114d0 *)v1))->ctor(a1);
-    v1->vt = ((struct class_1467117f0_vtbl *)((void *)&g_1467117f0));
+    v1->vt = (void *)&g_1467117f0;
     v1->f0x108_32 = 0;
     v1->f0x100_64 = 0;
-    *(uint128_u *)(((char *)((void *)v1)) + 272) = 0;
+    *(uint128_u *)((void *)v1 + 272) = 0;
     v1->f0x120_64 = 0;
-    sub_14175ba70(((char *)((void *)v1)) + 296);
+    sub_14175ba70((void *)v1 + 296);
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 304;
     return v1;

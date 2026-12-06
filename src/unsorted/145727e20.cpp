@@ -4,8 +4,11 @@
 #include "unsorted/1402713e0.h"
 #include "unsorted/140fca020.h"
 
-void class_1465096e0::vf9(struct s_1402720a0_2 *a2)
+uint64_t class_1465096e0::vf9(struct s_1402720a0_2 *a2)
 {
-    a2->f0x118_32 = (uint32_t)this->vt->vf7(this);
-    return;
+    uint64_t v1;
+
+    v1 = this->vt->vf7(this);
+    a2->f0x118_32 = v1;
+    return v1;
 }

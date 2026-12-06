@@ -164,11 +164,10 @@ void sub_14140b820(struct s_14140b820_0 *a1, struct s_14140b820_1 *a2, uint64_t 
         v15 = a2->f0x0_64;
         for (;;) {
             *(uint16_u *)v7 = (uint16_t)(v15 >> 32);
-            v16 = a2->f0x0_64;
+            v16 = atomic_cas64((uint64_t)a2, v15, (uint32_t)(v15 + 1) | (((v15 & 0xffff000000000000) | v14) + 0x1000000000000));
             v17 = v15 == v16;
-            a2->f0x0_64 = v17 ? (uint32_t)(v15 + 1) | (((v15 & 0xffff000000000000) | v14) + 0x1000000000000) : v16;
-            if (v17) break;
             v15 = v17 ? v15 : v16;
+            if (v17) break;
         }
     L_b9:
         v18 = *(uint16_u *)v4;

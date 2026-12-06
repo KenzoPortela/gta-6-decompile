@@ -23,9 +23,9 @@ void sub_144adb410(struct s_144adb410_0 *a1)
     v2 = 0;
     v3 = v1;
     do {
-        v4 = ((struct s_140006c10_32 *)(*(ptr_u *)(a1->f0x38_64 + (v2 << 3))));
+        v4 = *(ptr_u *)(a1->f0x38_64 + (v2 << 3));
         if (v4 != NULL && v4->f0xc_32 == 0) {
-            sub_144adb460(((struct s_144adb470_0 *)(v4)));
+            sub_144adb460(v4);
             v3 = a1->f0x40_16;
         }
         v2 = v2 + 1;
@@ -65,7 +65,7 @@ void sub_144adb470(struct s_144adb470_0 *a1)
     }
     v4 = v3->f0x80_64;
     if (v4 != 0) {
-        sub_140bfb010(((void *)(v4)));
+        sub_140bfb010(v4);
         v3->f0x80_64 = 0;
     }
     v3->vt->vf0_deleting_dtor(v3, 1);
@@ -79,11 +79,11 @@ struct class_1466d0f58 *class_1466d0f58::ctor_2()
     void *v1;
     uint64_t v2, v3;
 
-    self->vt = ((struct class_1466d0f58_vtbl *)((void *)&g_1466d0f58));
+    self->vt = (void *)&g_1466d0f58;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v1 = ((char *)((void *)self)) + 8;
+    v1 = (void *)self + 8;
     v2 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
     v3 = *(uint64_u *)v2;
     if (v3 == 0) {
@@ -95,7 +95,7 @@ struct class_1466d0f58 *class_1466d0f58::ctor_2()
         v3 = *(uint64_u *)v2;
     }
     if (v3 == 0) {
-        *(v256_u *)(((char *)((void *)self)) + 48) = v256(0, 0, 0, 0);
+        *(v256_u *)((void *)self + 48) = v256(0, 0, 0, 0);
         self->f0x50_64 = 0;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -105,8 +105,8 @@ struct class_1466d0f58 *class_1466d0f58::ctor_2()
     self->f0x88_8 = 0;
     self->f0x89_32 = 0xffffffff;
     self->f0x8d_16 = 511;
-    *(v256_u *)(((char *)((void *)self)) + 96) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)self)) + 72) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)self + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)self + 72) = v256(0, 0, 0, 0);
     *(v256_u *)&self->f0x28_64 = v256(0, 0, 0, 0);
     *(v256_u *)v1 = v256(0, 0, 0, 0);
     return self;

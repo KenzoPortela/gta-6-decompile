@@ -184,8 +184,10 @@ int32_t sub_14467c050(struct s_14467c050_0 *a1, struct s_14467c050_1 *a2)
         v31 = *(ptr_u *)&g_14abb6918;
         v32 = v30 & 0x1ffff;
         v33 = *(uint32_u *)(v31->f0x28_64 + ((uint64_t)v32 << 2));
-        if ((~v33 & v31->f0x30_32) == 0 && (v33 & 0x7fe0000) == (v30 & 0xfffe0000) && v32 * v31->f0x8_32 + v31->f0x0_64 == (uint64_t)a1 && (v13->f0x10_32 & 8) != 0) {
-            return ((uint64_t)v29 & 0xffffffffffffff00) | 1;
+        if ((~v33 & v31->f0x30_32) == 0) {
+            if ((v33 & 0x7fe0000) == (v30 & 0xfffe0000) && v32 * v31->f0x8_32 + v31->f0x0_64 == (uint64_t)a1 && (v13->f0x10_32 & 8) != 0) {
+                return ((uint64_t)v29 & 0xffffffffffffff00) | 1;
+            }
         }
     }
     if (((a1->f0xe8_32 >> 18) & 0xf) - 1 > 4) {

@@ -40,7 +40,7 @@ struct s_14344ad60_36;
 struct s_14344ad60_36;
 
 void sub_14344c660(struct s_14344c660_0 *a1, struct s_14344c660_0 *a2, int64_t a3);
-int8_t sub_14344d330(void *a1, int64_t a2, uint64_t a3, struct s_14344d330_3 *a4);
+void sub_14344d330(void *a1, int64_t a2, uint64_t a3, struct s_14344d330_3 *a4);
 void sub_14344d680(struct s_14344d680_0 *a1, struct s_14344d680_1 *a2);
 
 #ifdef __cplusplus

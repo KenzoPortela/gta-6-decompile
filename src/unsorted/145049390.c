@@ -14,7 +14,7 @@
 void sub_145049390(void)
 {
     struct s_145049390_33 *v1;
-    uint32_t v2, v5, v6, v8, v14, v16, v17, v18, v19;
+    uint32_t v2, v5, v6, v8, v14, v16, v17, v18, v19, v20;
     uint64_t v3, v9, v12, v13, v15;
     void *v4, *v7;
     int32_t v10;
@@ -61,7 +61,7 @@ void sub_145049390(void)
                 } else {
                     v12 = *(uint64_u *)(v11->f0x0_64 + 16);
                     if (v12 != (uint64_t)class_1461ece20__vf2) {
-                        if ((uint8_t)((fn_t)v12)(v11, (uint32_t)v9, local_50, 8)   == 0) {
+                        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v12))(v11, (uint32_t)v9, local_50, 8)   == 0) {
                             v8 = 0xffffffff;
                         } else {
                             v13 = *(uint64_u *)local_50;
@@ -88,17 +88,18 @@ void sub_145049390(void)
         v16 = v1->f0xc_32;
         v17 = v3 + 1;
         v18 = v16 > v17 ? v16 : v17;
+        v19 = v18 - 1;
         for (;;) {
-            if (v18 - 1 == (uint32_t)v3) {
+            if (v19 == (uint32_t)v3) {
                 v3 = v18;
                 break;
             }
-            v19 = (uint32_t)v3 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v19 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                v3 = v19;
+            v20 = (uint32_t)v3 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v20 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                v3 = v20;
                 break;
             }
-            v3 = v19;
+            v3 = v20;
         }
     } while ((uint32_t)v3 != v2);
     return;

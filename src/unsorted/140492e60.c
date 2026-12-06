@@ -42,9 +42,8 @@ void sub_140492e80(struct s_140492e80_0 *a1, struct s_140492e80_1 *a2, void *a3)
     v3 = a1->f0x11c_32;
     for (;;) {
         if ((uint32_t)v3 == v2) break;
-        v4 = a1->f0x11c_32;
+        v4 = atomic_cas32((uint64_t)&a1->f0x11c_32, (uint32_t)v3, (uint32_t)(v3 + 1));
         v5 = (uint32_t)v3 == v4;
-        a1->f0x11c_32 = v5 ? (uint32_t)(v3 + 1) : v4;
         v6 = v5 ? v3 : (uint64_t)v4;
         if ((uint32_t)v3 == v4) {
             v7 = a1->f0x120_64;
@@ -135,7 +134,7 @@ void sub_140492e80(struct s_140492e80_0 *a1, struct s_140492e80_1 *a2, void *a3)
             sub_1455db994();
             v28 = v21->f0x12ea_16;
             v29 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-            v21->f0x12ea_16 = v28 + 1;
+            v21->f0x12ea_16 = (uint32_t)v28 + 1;
             if (v29->f0x8_8 != 0) {
                 v30 = v28;
             } else {

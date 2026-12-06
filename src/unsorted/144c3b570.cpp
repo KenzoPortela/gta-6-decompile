@@ -26,28 +26,28 @@ int32_t class_146716c30::vf31()
     if (v1 == NULL || v1->f0x78_32 != 0x98f71ba4) {
         return 3;
     }
-    v2 = ((char *)((void *)this)) + 80;
-    v3 = sub_145101ec0(((struct s_1403805c0_0 *)(v2)));
+    v2 = (void *)this + 80;
+    v3 = sub_145101ec0(v2);
     if ((uint32_t)v3 != 3) {
         return v3;
     }
-    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v2)), 4) == 0) {
+    if ((uint8_t)sub_14503fa60(v2, 4) == 0) {
         return 3;
     }
-    sub_145100600(((struct s_1403805c0_0 *)(v2)), &local_20);
+    sub_145100600(v2, &local_20);
     v4 = (struct s_144c3b570_33 *)local_20;
     if (v4 == NULL) {
         return 3;
     }
     v5 = (struct s_144c3b570_34 *)sub_1453d5d80(v4->f0x110_32);
     if (v5 == NULL) {
-        return sub_145101f10(((struct class_1466851e0 *)(v4)), ((struct s_140069d60_32 *)(this)), 0);
+        return sub_145101f10(v4, this, 0);
     }
     v6 = v5->f0x9c_32;
     if (sub_144eaa5a0(v6) == 0) {
         return 3;
     }
-    v7 = ((uint64_t)(sub_144eaa530(v6)));
+    v7 = sub_144eaa530(v6);
     if (v7 == 0) {
         return 2;
     }

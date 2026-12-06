@@ -57,7 +57,7 @@ void sub_140d99f30(void *a1, struct s_140d99f30_1 *a2)
             v16 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v15, v15, 4, 12, 5, 13, 6, 14, 7, 15), 16));
             v17 = v_fmuladd32x4(v_shuffle64x2(v16, v16, 1, 3), 0x4200000042000000, v15);
         } else {
-            if ((uint8_t)VCALL(v1, 1)(v1, 0x1f13c983)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x1f13c983)   == 0) {
                 v18 = *(uint128_t *)(sub_1454a6dc0(v13) + 16);
             } else {
                 sub_140d9a1f0(sub_140d9a2e0(v13), &local_88);

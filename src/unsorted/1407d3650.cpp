@@ -62,7 +62,7 @@ void class_14667abc0__vf9(struct class_14667abc0 *self)
     struct s_1407d36f0_33 *v1;
     struct s_1407d36f0_34 *v2;
     uint64_t v3;
-    uint32_t v4, v5, v6, v7, v8, v9;
+    uint32_t v4, v5, v6, v7, v8, v9, v10, v11, v12;
 
     v1 = ((struct s_1400076c0_35 *)(*(ptr_u *)(self->f0x8_64 + 128)));
     if (v1 != NULL) {
@@ -78,39 +78,33 @@ void class_14667abc0__vf9(struct class_14667abc0 *self)
             return;
         }
     }
-    v4 = self->f0x20_32;
-    self->f0x20_32 = v4 == 0 ? 0xffffffff : v4;
+    v4 = atomic_cas32((uint64_t)&self->f0x20_32, 0, 0xffffffff);
     if (-v4 != 0) {
         do {
             pause();
-            v5 = self->f0x20_32;
-            self->f0x20_32 = v5 == 0 ? 0xffffffff : v5;
+            v5 = atomic_cas32((uint64_t)&self->f0x20_32, 0, 0xffffffff);
         } while (-v5 != 0);
     }
     sub_1407d3ba0(((struct s_14076b190_32 *)(((char *)((void *)self)) + 32)));
-    self->f0x20_32 = self->f0x20_32 + 1;
-    v6 = self->f0x38_32;
-    self->f0x38_32 = v6 == 0 ? 0xffffffff : v6;
-    if (-v6 != 0) {
+    v6 = atomic_add32((uint64_t)&self->f0x20_32, 1);
+    v7 = atomic_cas32((uint64_t)&self->f0x38_32, 0, 0xffffffff);
+    if (-v7 != 0) {
         do {
             pause();
-            v7 = self->f0x38_32;
-            self->f0x38_32 = v7 == 0 ? 0xffffffff : v7;
-        } while (-v7 != 0);
+            v8 = atomic_cas32((uint64_t)&self->f0x38_32, 0, 0xffffffff);
+        } while (-v8 != 0);
     }
     sub_1407d3ba0(((struct s_14076b190_32 *)(((char *)((void *)self)) + 56)));
-    self->f0x38_32 = self->f0x38_32 + 1;
-    v8 = self->f0x50_32;
-    self->f0x50_32 = v8 == 0 ? 0xffffffff : v8;
-    if (-v8 != 0) {
+    v9 = atomic_add32((uint64_t)&self->f0x38_32, 1);
+    v10 = atomic_cas32((uint64_t)&self->f0x50_32, 0, 0xffffffff);
+    if (-v10 != 0) {
         do {
             pause();
-            v9 = self->f0x50_32;
-            self->f0x50_32 = v9 == 0 ? 0xffffffff : v9;
-        } while (-v9 != 0);
+            v11 = atomic_cas32((uint64_t)&self->f0x50_32, 0, 0xffffffff);
+        } while (-v11 != 0);
     }
-    sub_1407d3ba0(((struct s_14076b190_32 *)(((char *)((void *)self)) + 80)));
-    self->f0x50_32 = self->f0x50_32 + 1;
+    ((void (*)(FD_ANYARGS))sub_1407d3ba0)(((char *)((void *)self)) + 80, 255);
+    v12 = atomic_add32((uint64_t)&self->f0x50_32, 1);
     self->f0xa8_64 = 0;
     return;
 }

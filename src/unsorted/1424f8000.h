@@ -31,7 +31,7 @@ struct s_140008a30_3;
 struct s_14026f7a0_32;
 struct s_14026f7a0_33;
 
-int8_t sub_1424f8000(struct s_1424f8000_0 *a1, struct s_1424f8000_1 *a2, struct s_1424f8000_2 *a3, uint8_t a4, uint64_t a5, uint8_t a6, uint8_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11);
+void sub_1424f8000(struct s_1424f8000_0 *a1, struct s_1424f8000_1 *a2, struct s_1424f8000_2 *a3, uint8_t a4, uint64_t a5, uint8_t a6, uint8_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11);
 uint128_t sub_1424f83c0(uint128_t a1);
 
 #ifdef __cplusplus

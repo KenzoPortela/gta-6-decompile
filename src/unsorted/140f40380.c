@@ -215,7 +215,7 @@ uint64_t sub_140f40380(struct s_140f40380_0 *a1, struct s_140f40380_1 *a2, uint3
                     v44 = *(uint32_u *)(local_58 + 20);
                     *(uint32_u *)local_70 = (uint32_t)sub_144f14c70(v44, 1);
                     local_75 = (uint8_t)sub_144f14c70(v44, 0);
-                    v45 = sub_145268800(v1);
+                    v45 = sub_145268800(v1, 0);
                     v46 = sub_140bcf210(*(uint32_u *)v2, 1);
                     v47 = v23->f0xf_8;
                     *(uint64_u *)&local_4c[4] = v46;
@@ -269,7 +269,7 @@ uint64_t sub_140f40380(struct s_140f40380_0 *a1, struct s_140f40380_1 *a2, uint3
                     v62 = 0x8451f94f;
                     a1->f0x1808_32 = 2;
                     v63 = v61 == 0 ? v62 : 0x621cb850;
-                    goto L_b76;
+                    goto L_b77;
                 L_140f40808:
                     v64 = (struct s_140140130_0 *)local_68;
                     *(uint32_u *)local_4c = 0;
@@ -286,7 +286,7 @@ uint64_t sub_140f40380(struct s_140f40380_0 *a1, struct s_140f40380_1 *a2, uint3
                         a1->f0x1808_32 = 2;
                         v63 = v67 == 0 ? v65 : 0x621cb850;
                     }
-                L_b76:
+                L_b77:
                     a1->f0x17fc_32 = v63;
                     v68 = local_76;
                     v8 = v68;

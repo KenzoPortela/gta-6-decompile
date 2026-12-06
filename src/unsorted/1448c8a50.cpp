@@ -6,15 +6,15 @@
 #include "unsorted/1419181c0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1448c8a50(void)
+struct class_146690260 *sub_1448c8a50(void)
 {
     struct class_146690260 *v1;
 
-    v1 = (struct class_146690260 *)sub_144d9c160(128);
+    v1 = (struct class_146690260 *)sub_144d9c160(128, 16);
     if (v1 != NULL) {
         ((struct class_146690260 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_1448c8a80(uint64_t a1, struct class_146690260 *a2)
@@ -28,21 +28,21 @@ void sub_1448c8a80(uint64_t a1, struct class_146690260 *a2)
 struct class_146690260 *class_146690260::ctor()
 {
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
-    this->vt = ((struct class_146690260_vtbl *)((void *)&g_146690260));
-    (*(uint32_u *)((char *)(this) + 0x38)) = 0;
+    this->vt = (void *)&g_146690260;
+    this->f0x38_32 = 0;
     this->f0x40_64 = (uint64_t)&g_146720420;
     this->f0x48_32 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 80) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 80) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 96) = v256(0, 0, 0, 0);
     return this;
 }
 
 struct class_146690260 *class_146690260::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_146690260_vtbl *)((void *)&g_146690260));
+    this->vt = (void *)&g_146690260;
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 128);
     }
     return this;
 }

@@ -13,10 +13,10 @@ void sub_1422f9d90(uint32_t a1, void *a2, struct s_1422f9d90_2 *a3)
     if (a1 == 0) {
         return;
     }
-    v1 = a2;
+    v1 = a2 + ((uint64_t)a1 << 3);
     do {
-        v2 = *(uint32_u *)v1;
-        v3 = *(uint32_u *)(v1 + 4);
+        v2 = *(uint32_u *)a2;
+        v3 = *(uint32_u *)(a2 + 4);
         v4 = a3->f0x0_64;
         v5 = a3->f0x8_64;
         if (v4 == 0) {
@@ -28,7 +28,7 @@ void sub_1422f9d90(uint32_t a1, void *a2, struct s_1422f9d90_2 *a3)
             *(uint32_u *)&local_28[4] = v3;
             ((fn_t)v5)(v4, local_28, v2);
         }
-        v1 = v1 + 8;
-    } while ((uint64_t)v1 != (uint64_t)a2 + ((uint64_t)a1 << 3));
+        a2 = a2 + 8;
+    } while (a2 != v1);
     return;
 }

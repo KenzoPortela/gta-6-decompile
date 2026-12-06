@@ -73,13 +73,13 @@ uint64_t class_146693250__vf1(void);
 struct class_14659e650 *class_146693250__vf2(void);
 uint64_t class_146693250__vf3(void);
 uint64_t class_146693250__vf4(void);
-void sub_1448c4140(void);
+struct class_146691640 *sub_1448c4140(void);
 void sub_1448c4170(uint64_t a1, struct class_146691640 *a2);
 uint64_t class_146691640__vf1(void);
 struct class_14659e650 *class_146691640__vf2(void);
 uint64_t class_146691640__vf3(void);
 uint64_t class_146691640__vf4(void);
-void sub_1448c4330(void);
+struct class_146693250 *sub_1448c4330(void);
 void sub_1448c4380(uint64_t a1, struct class_146693250 *a2);
 
 #ifdef __cplusplus

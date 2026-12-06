@@ -11,7 +11,7 @@
 uint64_t sub_1413d8400(struct s_1413d84d0_0 *a1, struct s_1413d8400_1 *a2)
 {
     struct s_1413d8400_32 *v1, *v3;
-    uint64_t v2, v7, v8;
+    uint64_t v2, v7, v8, v9;
     bool v4;
     uint32_t v5;
     void *v6;
@@ -36,14 +36,15 @@ uint64_t sub_1413d8400(struct s_1413d84d0_0 *a1, struct s_1413d8400_1 *a2)
     v5 = a2->f0x4_32;
     if (v5 != 0) {
         v6 = (void *)a2->f0x8_64;
-        v7 = 0;
+        v7 = (uint64_t)v5 << 5;
+        v8 = 0;
         do {
-            v8 = *(uint64_u *)(v6 + v7 + 16);
-            if (v8 != 0) {
-                v2 = VCALL(v1, 7)(v1, v8);
+            v9 = *(uint64_u *)(v6 + v8 + 16);
+            if (v9 != 0) {
+                v2 = VCALL(v1, 7)(v1, v9);
             }
-            v7 = v7 + 32;
-        } while ((uint64_t)v5 << 5 != v7);
+            v8 = v8 + 32;
+        } while (v7 != v8);
     }
     if (v4) {
         v1 = (struct s_1413d8400_32 *)v2;
@@ -63,7 +64,7 @@ void *sub_1413d84d0(struct s_1413d84d0_0 *a1)
     if (v1 == NULL) {
         return NULL;
     }
-    if ((uint8_t)VCALL(v1, 0)(v1, 0x64156488)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0x64156488)   != 0) {
         v2 = VCALL(a1, 0)(a1, 0x30141933);
         v3 = (void *)VCALL(v1, 58)(v1, (uint8_t)v2 != 0 ? (uint64_t)a1 : 0);
         if (v3 != NULL) {
@@ -72,7 +73,7 @@ void *sub_1413d84d0(struct s_1413d84d0_0 *a1)
     }
     v4 = (struct s_1413d84d0_32 *)a1->f0x18_64;
     if (v4 != NULL) {
-        if ((uint8_t)VCALL(v4, 0)(v4, 0x299c2d7b)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0x299c2d7b)   != 0) {
             return (void *)v4->f0x58_64;
         }
     }

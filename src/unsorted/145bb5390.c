@@ -7,7 +7,7 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/145978850.h"
 
-void sub_145bb5390(void)
+uint64_t sub_145bb5390(void)
 {
     sub_140004b40(&g_149ab35f0);
     if (*(uint8_t *)&g_149ab3680 == 0) {
@@ -15,5 +15,5 @@ void sub_145bb5390(void)
             sub_141dbc550(1);
         }
     }
-    sub_144d9dab0(&g_149ab35f0); return;
+    return sub_144d9dab0(&g_149ab35f0);
 }

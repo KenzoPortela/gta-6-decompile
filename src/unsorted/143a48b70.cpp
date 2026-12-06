@@ -13,7 +13,7 @@
 
 void class_146522ee0::vf12(struct s_140088f00_0 *a2)
 {
-    uint32_t v1, v4, v7;
+    uint32_t v1, v4, v7, v9;
     struct s_143a48b70_33 *v2;
     uint64_t v3, v5, v8;
     uint8_t v6;
@@ -35,15 +35,15 @@ void class_146522ee0::vf12(struct s_140088f00_0 *a2)
         *(uint32_u *)&local_28[8] = *(uint32_u *)&local_38[8];
         *(uint64_u *)local_28 = v3;
         *(uint32_u *)&local_28[12] = v4;
-        sub_1401e3b80(v2, local_28);
-        *(uint128_t *)(((char *)((void *)v2)) + 1568) = *(uint128_t *)local_38;
+        sub_1401e3b80(v2, local_28, v4);
+        *(uint128_t *)((void *)v2 + 1568) = *(uint128_t *)local_38;
         if ((int8_t)v2->f0x234_8 <= -1) {
             v5 = v2->f0x8_64 & 0xfffffffffffffff0;
             v6 = *(uint8_t *)(v5 + 48);
             if ((uint8_t)sub_144dd12a0(v6, *(uint32_u *)(v5 + 156), &local_3c) != 0) {
                 v7 = local_3c;
                 v8 = *(uint64_u *)(*(uint64_u *)(g_14a951468 + ((uint64_t)v6 << 3)) + 16) + ((uint64_t)(v7 >> 5) << 2);
-                *(uint32_u *)v8 = *(uint32_u *)v8 | ((uint32_t)1 << ((uint8_t)v7 & 0x1f));
+                v9 = atomic_or32(v8, (uint32_t)1 << ((uint8_t)v7 & 0x1f));
             }
         }
     }

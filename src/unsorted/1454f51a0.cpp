@@ -21,7 +21,7 @@ struct class_14659e790 *class_14659e790::ctor(struct class_14659e730 *a2, struct
     uint32_t v17, v18;
     bool v22;
 
-    this->vt = ((struct class_14659e790_vtbl *)((void *)&g_14659e790));
+    this->vt = (void *)&g_14659e790;
     this->f0x8_64 = (uint64_t)a4;
     this->f0x10_64 = (uint64_t)a2;
     this->f0x18_64 = (uint64_t)a3;
@@ -38,7 +38,7 @@ struct class_14659e790 *class_14659e790::ctor(struct class_14659e730 *a2, struct
         if (v3 != (uint64_t)sub_14004bc80) {
             v4 = ((fn_t)v3)(a3);
         } else {
-            v4 = sub_14004bc80(((struct class_14659e730 *)(a3)));
+            v4 = sub_14004bc80(a3);
         }
     } else {
         v4 = class_1465a13c0__vf4(a3);
@@ -57,10 +57,10 @@ struct class_14659e790 *class_14659e790::ctor(struct class_14659e730 *a2, struct
         if (v9 != (uint64_t)sub_14004bc60) {
             v10 = ((fn_t)v9)(v8, class_1465a13c0__vf5);
         } else {
-            v10 = sub_14004bc60(((struct class_14659e730 *)(v8)));
+            v10 = sub_14004bc60(v8, 112);
         }
     } else {
-        v10 = class_1465a13c0__vf5(v8);
+        v10 = class_1465a13c0__vf5(v8, 112);
     }
     v11 = this->f0x20_64;
     v12 = (struct s_1454f51a0_1 *)this->f0x10_64;
@@ -126,7 +126,7 @@ struct class_14659e790 *class_14659e790::ctor(struct class_14659e730 *a2, struct
             return this;
         case 13:
             v20 = v15->f0x1d_8;
-            v21 = *(uint16_u *)(((char *)(sub_1454f5400(v15))) + 30);
+            v21 = *(uint16_u *)(sub_1454f5400(v15) + 30);
             if (v20 != 1) {
                 if (v20 == 3) {
                     v19 = (uint64_t)sub_14405f2e0;

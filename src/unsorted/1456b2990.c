@@ -6,26 +6,28 @@
 #include "unsorted/1452a2430.h"
 #include "unsorted/1452a3c20.h"
 
-void *sub_1456b2990(struct s_1456b2990_0 *a1, void *a2)
+void sub_1456b2990(struct s_1456b2990_0 *a1, void *a2)
 {
-    uint64_t v1, v3;
-    struct s_1456b2990_32 *v2;
-    uint32_t v4;
+    uint64_t v1, v4;
+    void *v2;
+    struct s_1456b2990_32 *v3;
+    uint32_t v5;
 
     v1 = a1->f0x4_32;
-    v2 = a2 + 24;
-    v3 = (uint64_t)a1 + v1 * 24 + 8;
-    if ((uint64_t)v2 != v3) {
+    v2 = (void *)a1 + 8;
+    v3 = a2 + 24;
+    v4 = (uint64_t)a1 + v1 * 24 + 8;
+    if ((uint64_t)v3 != v4) {
         do {
-            sub_1452a3c20((void *)v2 - 24, v2->f0x0_64);
-            *(uint16_u *)((void *)v2 - 8) = v2->f0x10_16;
-            *(uint64_u *)((void *)v2 - 16) = v2->f0x8_64;
-            v2 = (void *)v2 + 24;
-        } while ((uint64_t)v2 != v3);
+            sub_1452a3c20((void *)v3 - 24, v3->f0x0_64);
+            *(uint16_u *)((void *)v3 - 8) = v3->f0x10_16;
+            *(uint64_u *)((void *)v3 - 16) = v3->f0x8_64;
+            v3 = (void *)v3 + 24;
+        } while ((uint64_t)v3 != v4);
         v1 = a1->f0x4_32;
     }
-    v4 = (uint32_t)v1 - 1;
-    a1->f0x4_32 = v4;
-    sub_1452a2430((void *)a1 + 8 + (uint64_t)v4 * 24);
-    return a2;
+    v5 = (uint32_t)v1 - 1;
+    a1->f0x4_32 = v5;
+    sub_1452a2430(v2 + (uint64_t)v5 * 24);
+    return;
 }

@@ -23,17 +23,17 @@ int32_t class_14665b220::vf28()
     struct s_1453b2fa0_0 *v6;
     float v7, v9;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = (struct s_14210af70_33 *)this->f0x10_64;
     v2 = sub_144fa1860(v1->f0x9c_32) + 3678;
     *(uint8_t *)v2 = *(uint8_t *)v2 | 4;
-    v3 = ((uint64_t)(sub_1452da260(v1)));
+    v3 = sub_1452da260(v1);
     if (v3 != 0) {
         v4 = this->f0x1c4_32;
         if (v4 != 0) {
             if (v4 != this->f0x1cc_32) {
-                v5 = (struct s_141508910_0 *)sub_145451dc0(((void *)(v3)));
-                sub_141508900(v5, v4, this->f0x1c8_32, ((char *)((void *)this)) + 464, 0);
+                v5 = (struct s_141508910_0 *)sub_145451dc0(v3);
+                sub_141508900(v5, v4, this->f0x1c8_32, (void *)this + 464, 0);
                 this->f0x1cc_32 = this->f0x1c4_32;
             }
         }

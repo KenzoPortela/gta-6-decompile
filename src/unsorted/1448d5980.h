@@ -40,7 +40,7 @@ uint64_t class_14668c710__vf1(void);
 struct class_14659e650 *class_14668c710__vf2(void);
 uint64_t class_14668c710__vf3(void);
 uint64_t class_14668c710__vf4(void);
-void sub_1448d5a80(void);
+struct class_14668c6e0 *sub_1448d5a80(void);
 void sub_1448d5ab0(uint64_t a1, struct class_14668c6e0 *a2);
 uint64_t class_14668c6e0__vf1(void);
 struct class_14659e650 *class_14668c6e0__vf2(void);

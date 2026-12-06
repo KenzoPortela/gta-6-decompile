@@ -203,7 +203,7 @@ void sub_142c10ca0(struct s_142c10cb0_0 *a1, struct s_142c10cb0_1 *a2);
 void sub_142c10cb0(struct s_142c10cb0_0 *a1, struct s_142c10cb0_1 *a2);
 float sub_142c10fd0(struct s_142c10fd0_0 *a1, uint32_t a2);
 void sub_142c11070(struct s_142bed770_0 *a1);
-uint64_t sub_142c11080(struct s_142c11080_0 *a1, struct s_142c11080_1 *a2);
+void sub_142c11080(struct s_142c11080_0 *a1, struct s_142c11080_1 *a2);
 
 #ifdef __cplusplus
 }

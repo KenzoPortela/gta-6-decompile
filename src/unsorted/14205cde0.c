@@ -5,14 +5,14 @@
 #include "unsorted/1405d1f50.h"
 #include "unsorted/141aba480.h"
 
-void sub_14205cde0(struct s_14205cde0_0 *a1, uint8_t a2)
+int32_t sub_14205cde0(struct s_14205cde0_0 *a1, uint8_t a2)
 {
-    uint32_t v1, v2;
+    uint32_t v1, v2, v3;
     uint32_t local_14;
 
     v1 = a1->f0x58_32;
     if ((uint8_t)((int8_t)v1 < 0) == a2) {
-        return;
+        return v1;
     }
     if (a2 == 0) {
         if ((v1 >> 18) & 1 || (*(uint8_t *)(a1->f0x8_64 + 24) & 3) != 0) {
@@ -26,6 +26,7 @@ void sub_14205cde0(struct s_14205cde0_0 *a1, uint8_t a2)
         sub_141aba480(a1, 1.0f, 0, &local_14, 0, 1);
         v2 = 128;
     }
-    a1->f0x58_32 = (a1->f0x58_32 & 0xffffff7f) | v2;
-    return;
+    v3 = (a1->f0x58_32 & 0xffffff7f) | v2;
+    a1->f0x58_32 = v3;
+    return v3;
 }

@@ -5,8 +5,10 @@
 
 int8_t sub_14255c7b0(uint32_t a1, uint32_t a2)
 {
-    uint8_t v1;
+    bool v1;
+    uint8_t v2;
 
-    v1 = (uint8_t)sub_1401eab30(a1) & (a2 == 0x2da8d93a);
-    return v1;
+    v1 = a2 == 0x2da8d93a;
+    v2 = (uint8_t)sub_1401eab30(a1) & v1;
+    return v2;
 }

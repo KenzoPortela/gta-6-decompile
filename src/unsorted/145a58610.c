@@ -14,9 +14,9 @@
 #include "unsorted/144ef6cc0.h"
 #include "unsorted/144ef6ea0.h"
 
-void sub_145a58610(struct s_140938fd0_0 *a1, uint32_t a2, uint8_t a3)
+struct s_145a58610_16 *sub_145a58610(struct s_140938fd0_0 *a1, uint32_t a2, uint8_t a3)
 {
-    struct s_145a58610_32 *v1;
+    struct s_145a58610_16 *v1;
     int32_t v2, v8;
     uint64_t v3, v9, v10, v12, v16, v18;
     uint16_t v4;
@@ -24,11 +24,11 @@ void sub_145a58610(struct s_140938fd0_0 *a1, uint32_t a2, uint8_t a3)
     void *v6, *v14;
     uint32_t v7, v11, v15, v19, v20, v21;
     int64_t v13;
-    struct s_145a58610_33 *v17;
+    struct s_145a58610_32 *v17;
 
-    v1 = (struct s_145a58610_32 *)sub_140938fd0(a1);
+    v1 = (struct s_145a58610_16 *)sub_140938fd0(a1);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = v1->f0x1414_32;
     if (v2 >= 1) {
@@ -56,7 +56,7 @@ void sub_145a58610(struct s_140938fd0_0 *a1, uint32_t a2, uint8_t a3)
     v7 = *(uint32_u *)&g_14ab03024;
     v8 = v7 - 1;
     if (v8 < 0) {
-        sub_144d9dab0(&g_14ab03000); return;
+        return sub_144d9dab0(&g_14ab03000);
     }
     v9 = ((uint64_t)(uint32_t)v8 << 3) + ((uint64_t)(uint32_t)v8 << 4);
     v10 = *(uint64_u *)&g_14ab03028;
@@ -79,13 +79,15 @@ void sub_145a58610(struct s_140938fd0_0 *a1, uint32_t a2, uint8_t a3)
         } else {
             v18 = 0;
         }
-        if (v18 == (uint64_t)a1 && *(uint32_u *)*(uint64_u *)v14 == a2) {
+        if (v18 != (uint64_t)a1) goto continue_b15;
+        if (*(uint32_u *)*(uint64_u *)v14 == a2) {
             memmove(v14, v14 + 24, v12 + (uint64_t)v11 * 24);
             v21 = *(uint32_u *)&g_14ab03024 - 1;
             *(uint32_u *)&g_14ab03024 = v21;
             v10 = *(uint64_u *)&g_14ab03028;
             v11 = v21;
         }
+    continue_b15:
         if (v13 > 1) {
             v9 = v9 - 24;
             v12 = v12 + 24;
@@ -94,5 +96,5 @@ void sub_145a58610(struct s_140938fd0_0 *a1, uint32_t a2, uint8_t a3)
             break;
         }
     }
-    sub_144d9dab0(&g_14ab03000); return;
+    return sub_144d9dab0(&g_14ab03000);
 }

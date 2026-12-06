@@ -79,7 +79,7 @@ int8_t sub_1417c86b0(struct s_1417c86b0_0 *a1, void *a2, void *a3)
                 return 1;
             }
         L_b18:
-            ((void (*)(FD_ANYARGS))sub_1430f6fc0)(v3->f0x0_64, v3->f0x8_16, local_6c, a1, *(uint32_u *)a3, 1,   &v6);
+            sub_1430f6fc0(v3->f0x0_64, v3->f0x8_16, local_6c, a1, *(uint32_u *)a3, 1,   &v6);
             return 1;
         }
     }

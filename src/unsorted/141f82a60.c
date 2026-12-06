@@ -7,7 +7,7 @@
 
 void sub_141f82a60(struct s_141f82a60_0 *a1, int32_t a2, void *a3, void *a4)
 {
-    uint64_t v1, v5;
+    uint64_t v1, v5, v6;
     void *v2, *v4;
     uint16_t v3;
 
@@ -26,14 +26,15 @@ void sub_141f82a60(struct s_141f82a60_0 *a1, int32_t a2, void *a3, void *a4)
         v3 = *(uint16_u *)(v2 + 1182);
         if (v3 == 0) goto continue_b10;
         v4 = *(ptr_u *)(v2 + 1152);
-        v5 = 0;
+        v5 = (uint32_t)v3 << 6;
+        v6 = 0;
         do {
-            if ((uint32_t)sub_1451ee010(*(uint64_u *)(v4 + v5 + 32)) == 0) {
+            if ((uint32_t)sub_1451ee010(*(uint64_u *)(v4 + v6 + 32)) == 0) {
                 *(uint8_t *)a4 = 1;
                 return;
             }
-            v5 = v5 + 64;
-        } while ((uint32_t)v3 << 6 != v5);
+            v6 = v6 + 64;
+        } while (v5 != v6);
     continue_b10:
         v1 = v1 + 1;
     } while (v1 != (uint32_t)a2);

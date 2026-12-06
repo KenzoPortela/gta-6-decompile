@@ -13,6 +13,7 @@ struct s_140095400_0;
 struct s_1400155c0_1;
 struct s_1400155c0_1;
 
+extern uint64_t g_1499faa50;
 extern uint64_t g_1499faa58;
 extern uint32_t g_1499faa60;
 extern uint64_t g_149edddf8;

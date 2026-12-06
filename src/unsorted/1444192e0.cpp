@@ -21,9 +21,9 @@ int8_t class_14660a850::vf4(struct s_14004dc20_0 *a2)
     if (v1->f0x30_8 == 3) {
         v2 = (struct s_1444192e0_33 *)sub_1451cc460(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = sub_143401800(((struct s_143401800_0 *)(v2->f0xb8_64)), &local_18);
+            v3 = sub_143401800(v2->f0xb8_64, &local_18);
             if ((uint8_t)v3 != 0) {
-                v4 = v_fsub32x4(local_18, *(uint128_u *)(((char *)((void *)this)) + 32));
+                v4 = v_fsub32x4(local_18, *(uint128_u *)((void *)this + 32));
                 v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
                 v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));
                 v7 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7)));

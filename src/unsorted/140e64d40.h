@@ -17,7 +17,7 @@ extern "C" {
 #define s_140e64e60_33 s_14004a9e0_33
 #define s_140e64e60_34 s_140086070_32
 #define s_140e64e60_36 s_140007210_32
-#define s_140e64e60_37 s_1402fe490_32
+#define s_140e64e60_37 s_1400f5270_32
 #define s_140e64e60_41 s_14006eb50_1
 #define s_140e64e60_44 s_1400763f0_34
 #define s_140e64e60_45 s_140150f90_33
@@ -122,7 +122,7 @@ void sub_140e64d40(struct s_140e64d40_0 *a1);
 int8_t sub_140e64da0(struct class_1462e6510 *a1);
 void sub_140e64e60(struct s_140e64e60_0 *a1, struct s_140e64e60_1 *a2);
 void sub_140e65c20(struct s_14396d770_0 *a1, struct s_140e65c20_1 *a2);
-uint64_t sub_140e65e00(struct s_140e65e00_0 *a1);
+void sub_140e65e00(struct s_140e65e00_0 *a1);
 void sub_140e66250(struct s_140e66250_0 *a1);
 
 #ifdef __cplusplus

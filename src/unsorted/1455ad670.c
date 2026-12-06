@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1455ad670.h"
 
-uint128_t sub_1455ad670(struct s_1455ad670_0 *a1)
+void sub_1455ad670(struct s_1455ad670_0 *a1)
 {
     float v1;
 
@@ -12,5 +12,5 @@ uint128_t sub_1455ad670(struct s_1455ad670_0 *a1)
             a1->f0x8c_32 = a1->f0x8c_32 + 1;
         }
     }
-    return 0;
+    return;
 }

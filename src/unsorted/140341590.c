@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/140341590.h"
 
-void sub_140341590(void)
+int8_t sub_140341590(void)
 {
-    sub_1403415a0(); return;
+    return sub_1403415a0();
 }
 
 int8_t sub_1403415a0(void)

@@ -4,14 +4,14 @@
 #include "unsorted/140004ce0.h"
 #include "unsorted/140180fe0.h"
 
-struct s_1445830e0_16 *sub_1445830e0(uint32_t a1, uint8_t a2, void *a3)
+struct s_1445830e0_16 *sub_1445830e0(uint32_t a1, uint8_t a2, struct class_14663bde0 *a3)
 {
     struct s_1445830e0_16 *v1;
 
     if (a3 == NULL) {
         a3 = *(ptr_u *)&g_14abcc310;
     }
-    v1 = (struct s_1445830e0_16 *)VCALL(a3, 10)(a3, ((uint64_t)(a1 - 1) << 2) + 12, 0);
+    v1 = (struct s_1445830e0_16 *)a3->vt->vf10__purecall(a3, ((uint64_t)(a1 - 1) << 2) + 12, 0);
     if (v1 != NULL) {
         v1->f0x0_32 = 1;
         v1->f0x4_16 = a1;

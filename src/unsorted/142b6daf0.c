@@ -44,7 +44,7 @@ void sub_142b6db70(struct class_146333ee0 *a1, struct s_142b6db70_1 *a2, uint8_t
         v1 = (struct s_1453d8250_0 *)sub_144eda820(a2->f0x9c_32);
         if (v1 != NULL) {
             if ((uint8_t)sub_1453d8250(v1, 0, 0, 1) != 0) {
-                sub_143038b90(a2);
+                sub_143038b90(a2, 0, 0);
                 a1->f0x2d5_8 = a1->f0x2d5_8 | 2;
             }
         }

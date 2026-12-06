@@ -11,13 +11,13 @@
 #include "unsorted/1451d8c80.h"
 #include "unsorted/1454a7930.h"
 
-void sub_1407ffa40(struct s_1407ffa40_0 *a1)
+int32_t sub_1407ffa40(struct s_1407ffa40_0 *a1)
 {
     struct s_14073c5a0_0 *v1;
 
     v1 = (struct s_14073c5a0_0 *)sub_1454a7930();
     sub_1407ffa70(v1, a1->f0x8_64);
-    sub_144e6a4b0(a1->f0x8_64, 0xffffffff); return;
+    return sub_144e6a4b0(a1->f0x8_64, 0xffffffff);
 }
 
 uint64_t sub_1407ffa70(struct s_14073c5a0_0 *a1, struct s_14073c5a0_2 *a2)

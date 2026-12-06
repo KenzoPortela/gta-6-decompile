@@ -16,7 +16,7 @@ int32_t sub_141363dc0(uint32_t a1)
     if (v1 != NULL) {
         v2 = (struct s_141363dc0_33 *)v1->f0x28_64;
         if ((uint8_t)sub_144ead4e0(v1->f0x8_64, v2) != 0 && v2->f0x156_8 == 1) {
-            ((__regs_t (*)(FD_ANYARGS))sub_144ee9db0)(v2->f0x20_64,   &v3);
+            sub_144ee9db0(v2->f0x20_64,   &v3);
             return (uint32_t)(as_f32((uint32_t)v3) != 0.0f);
         }
     }

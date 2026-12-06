@@ -166,7 +166,7 @@ void sub_1408ea700(struct s_1408ea700_0 *a1, uint64_t a2, uint64_t a3);
 int32_t sub_1408ead80(uint32_t a1);
 int32_t sub_1408ead90(uint32_t a1);
 int32_t sub_1408eadb0(uint32_t a1);
-uint64_t sub_1408eaef0(uint32_t a1, struct s_1408eaef0_1 *a2, uint64_t a3, struct s_1408eaef0_3 *a4);
+void sub_1408eaef0(uint32_t a1, struct s_1408eaef0_1 *a2, uint64_t a3, struct s_1408eaef0_3 *a4);
 int8_t sub_1408eb140(uint32_t a1, void *a2, uint32_t a3);
 void *sub_1408eb170(struct s_1408eb170_0 *a1, uint64_t a2);
 void sub_1408eb1a0(uint32_t a1, struct class_146682458 *a2, void *a3);

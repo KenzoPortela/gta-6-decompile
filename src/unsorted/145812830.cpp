@@ -14,7 +14,7 @@ struct class_146641410 *sub_145812830(struct s_145812830_0 *a1)
     if (v1 != NULL) {
         ((struct class_146641410 *)(v1))->ctor();
     }
-    v1->f0x18_32 = (uint32_t)VCALL(a1, 3)(a1);
+    v1->f0x18_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1);
     v1->f0x8_32 = a1->f0x8_32;
     return v1;
 }

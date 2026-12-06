@@ -33,10 +33,10 @@ int8_t class_1464f1ad0::vf4(struct s_14004dc20_0 *a2)
         v3 = (struct s_143729df0_33 *)sub_144f02e30(v2, 1);
         if (v3 != NULL) {
             v4 = (struct s_1404856a0_0 *)v3->f0x1250_64;
-            v5 = sub_145264da0(((char *)((void *)v3)) + 32, v1);
-            v6 = ((uint64_t)(sub_1404856a0(v4, (uint32_t)v5)));
+            v5 = sub_145264da0((void *)v3 + 32, v1);
+            v6 = sub_1404856a0(v4, (uint32_t)v5);
             v7 = *(uint128_t *)v6;
-            local_48 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+            local_48 = *(uint128_t *)((void *)v1 + 112);
             sub_144dc3790(&local_48, &local_38);
             v8 = v_fsub32x4(v7, local_38);
             v9 = v_shuffle32x4(v_fmul32x4(v8, v8), 0, 0, 1, 2, 7);

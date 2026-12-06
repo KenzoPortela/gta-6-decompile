@@ -10,6 +10,7 @@ int8_t sub_1450c1070(struct s_1450c1070_0 *a1, uint8_t a2)
     uint32_t v1;
     uint64_t v2;
     uint8_t v3, v4;
+    bool v5;
 
     if (a1 == NULL) {
         return 0;
@@ -28,7 +29,8 @@ int8_t sub_1450c1070(struct s_1450c1070_0 *a1, uint8_t a2)
     }
     v4 = *(uint8_t *)(v2 + 480);
     if (v4 != 14) {
-        if ((*(uint8_t *)(v2 + 17) & 0x40) == 0 && ((v4 != 31) | a2) != 0) {
+        v5 = v4 != 31;
+        if ((*(uint8_t *)(v2 + 17) & 0x40) == 0 && (v5 | a2) != 0) {
             return v3;
         }
     }

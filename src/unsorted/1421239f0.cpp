@@ -8,7 +8,7 @@
 #include "unsorted/145227760.h"
 #include "unsorted/145359720.h"
 
-void class_146685a80::vf44()
+uint64_t class_146685a80::vf44()
 {
     uint32_t v1, v2, v4, v5, v6;
     struct s_1421239f0_32 *v3;
@@ -31,10 +31,10 @@ void class_146685a80::vf44()
         v5 = v6;
     }
     v7 = (struct s_1421239f0_33 *)this->f0x48_64;
-    if ((uint8_t)sub_145359720(((struct s_14023e560_33 *)(v3)), v7, 4) == 0) {
-        if ((uint8_t)sub_145228e20(((struct s_14023d040_32 *)(v7->f0x8_64)), v7->f0x48_32) != 0) {
+    if ((uint8_t)sub_145359720(v3, v7, 4) == 0) {
+        if ((uint8_t)sub_145228e20(v7->f0x8_64, v7->f0x48_32, 4)   != 0) {
             this->f0x78_32 = v5 | 2;
         }
     }
-    ((struct class_1466851e0 *)((struct class_1466851e0 *)this))->vf44(); return;
+    return ((struct class_1466851e0 *)((struct class_1466851e0 *)this))->vf44();
 }

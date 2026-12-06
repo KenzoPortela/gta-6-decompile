@@ -114,7 +114,7 @@ int8_t sub_1416e9df0(struct s_1416e9df0_0 *a1);
 int32_t sub_1416e9e00(struct s_1416e9e00_0 *a1, uint32_t a2, uint32_t a3, float a4, uint32_t a5, uint8_t a6, uint8_t a7);
 int32_t sub_1416e9f00(struct s_14142e680_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint8_t a7, uint8_t a8);
 int8_t sub_1416ea0b0(struct s_1416ea0b0_0 *a1);
-uint128_t sub_1416ea0f0(struct s_1416ea0f0_0 *a1, struct s_1416ea0f0_1 *a2, uint8_t a3);
+void sub_1416ea0f0(struct s_1416ea0f0_0 *a1, struct s_1416ea0f0_1 *a2, uint8_t a3);
 float sub_1416ea180(struct s_1416ea180_0 *a1, void *a2, struct s_1416ea180_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint8_t a9, uint8_t a10);
 void sub_1416eaa20(struct s_1416eaa20_0 *a1);
 int8_t sub_1416eaad0(struct s_1416eaad0_0 *a1, uint32_t a2, uint32_t a3, struct s_1416eaad0_3 *a4);

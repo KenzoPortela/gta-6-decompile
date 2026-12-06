@@ -9,21 +9,21 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1419f84a0(void)
+struct class_1461b6940 *sub_1419f84a0(void)
 {
     struct class_1461b6940 *v1;
 
-    v1 = (struct class_1461b6940 *)sub_144d9c160(80);
+    v1 = (struct class_1461b6940 *)sub_144d9c160(80, 8);
     if (v1 != NULL) {
         ((struct class_1461b6940 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_1461b6940 *class_1461b6940::ctor()
 {
     ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)this))->ctor();
-    this->vt = ((struct class_1461b6940_vtbl *)((void *)&g_1461b6940));
+    this->vt = (void *)&g_1461b6940;
     this->f0x8_64 = (uint64_t)&g_1461aa7d8;
     this->f0x10_64 = (uint64_t)&g_1461aa7e8;
     this->f0x18_64 = (uint64_t)&g_1461aa7f8;

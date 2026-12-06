@@ -5,12 +5,12 @@
 #include "unsorted/1447b4d00.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1447b4d80(void)
+struct s_1447b4d80_16 *sub_1447b4d80(void)
 {
-    struct s_1447b4d80_32 *v1;
+    struct s_1447b4d80_16 *v1;
     v256_t v2, v3, v4;
 
-    v1 = (struct s_1447b4d80_32 *)sub_144d9c160(140);
+    v1 = (struct s_1447b4d80_16 *)sub_144d9c160(140, 4);
     if (v1 != NULL) {
         v2 = *(v256_t *)&g_146180ce0;
         v3 = *(v256_t *)&g_146180d00;
@@ -22,5 +22,5 @@ void sub_1447b4d80(void)
         v1->f0x80_64 = 0x3f8000003d4ccccd;
         v1->f0x88_32 = 0;
     }
-    return;
+    return v1;
 }

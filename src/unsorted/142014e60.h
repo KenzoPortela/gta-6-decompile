@@ -12,7 +12,7 @@ extern "C" {
 
 struct s_1400016d0_33;
 
-uint64_t sub_142014e60(struct s_142014e60_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4);
+void sub_142014e60(struct s_142014e60_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4);
 
 #ifdef __cplusplus
 }

@@ -10,8 +10,8 @@ void sub_145361ab0(struct s_145361ab0_0 *a1, struct s_145361ab0_1 *a2, float a3,
     uint128_t v1, v3, v5, v6;
     struct s_145361ab0_32 *v2;
     uint32_t v4;
-    uint64_t v7, v9, v10;
-    void *v8;
+    uint64_t v7, v8, v10, v11;
+    void *v9;
     uint8_t local_118[256];
 
     v1 = insert128(a4, as_u32(as_f32((uint32_t)a4) * 0.5f), 0, 32);
@@ -29,15 +29,16 @@ void sub_145361ab0(struct s_145361ab0_0 *a1, struct s_145361ab0_1 *a2, float a3,
     v5 = (uint128_t)as_u32(a3);
     v6 = *(uint128_t *)a2;
     v7 = (uint64_t)!(a3 >= 1.0f) + 1;
-    v8 = (void *)&g_1465260c0;
-    v9 = 0;
-    v10 = (uint64_t)local_118;
+    v8 = (uint32_t)v7 << 4;
+    v9 = (void *)&g_1465260c0;
+    v10 = 0;
+    v11 = (uint64_t)local_118;
     do {
-        v9 = v9 + v7;
-        *(uint128_t *)v10 = v_fmuladd32x4(*(uint128_t *)v8, v_shuffle32x4(v5, v5, 0, 0, 0, 0), v6);
-        v8 = v8 + ((uint32_t)v7 << 4);
-        v10 = v10 + 16;
-    } while (v9 < 16);
+        v10 = v10 + v7;
+        *(uint128_t *)v11 = v_fmuladd32x4(*(uint128_t *)v9, v_shuffle32x4(v5, v5, 0, 0, 0, 0), v6);
+        v9 = v9 + v8;
+        v11 = v11 + 16;
+    } while (v10 < 16);
     sub_14521e1e0(a1, local_118, ((uint64_t)(a3 >= 1.0f) << 3) + 8);
     v2->f0x520_f32 = a3;
     return;

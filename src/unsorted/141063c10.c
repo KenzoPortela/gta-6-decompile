@@ -20,7 +20,7 @@ void sub_141063c10(struct s_141063c10_0 *a1)
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
     if ((*(uint8_t *)(v1 + 232) & 2) == 0) {
         if ((*(uint8_t *)(v1 + 55) & 1) == 0) {
-            ((void (*)(FD_ANYARGS))class_1462e68f0__vf67)((struct class_1462e68f0 *)v1, local_28,   &v2);
+            class_1462e68f0__vf67((struct class_1462e68f0 *)v1, local_28,   &v2);
             v3 = *(uint32_u *)local_28;
             local_38 = *(uint64_u *)&local_28[4];
             if ((uint8_t)sub_144e3bf50(v3, &local_38, v2) != 0) {

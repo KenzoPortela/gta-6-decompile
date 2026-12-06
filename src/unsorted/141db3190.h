@@ -10,7 +10,7 @@ struct s_141db3190_0 {
     uint8_t _pad_0x4c[4];
     uint64_t f0x50_64;
     uint64_t f0x58_64;
-    uint32_t f0x60_32;
+    uint8_t _pad_0x60[4];
     uint32_t f0x64_32;
     uint64_t f0x68_64;
     uint64_t f0x70_64;

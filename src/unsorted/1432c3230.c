@@ -3,15 +3,15 @@
 #include "unsorted/1432c3230.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1432c3230(void)
+struct class_1463ea300 *sub_1432c3230(void)
 {
     struct class_1463ea300 *v1;
 
-    v1 = (struct class_1463ea300 *)sub_144d9c160(56);
+    v1 = (struct class_1463ea300 *)sub_144d9c160(56, 8);
     if (v1 != NULL) {
         *(v256_u *)((void *)v1 + 8) = v256(0, 0, 0, 0);
         v1->vt = (void *)&g_1463ea300;
         *(uint128_u *)((void *)v1 + 40) = 0;
     }
-    return;
+    return v1;
 }

@@ -7,12 +7,12 @@
 struct s_145abc920_0 *sub_145abc920(struct s_145abc920_0 *a1, uint64_t a2)
 {
     a1->f0x0_64 = a2;
-    a1->f0x8_64 = sub_145abc960(a2);
+    a1->f0x8_64 = sub_145abc960();
     a1->f0x10_64 = sub_145abc990(a2);
     return a1;
 }
 
-uint64_t sub_145abc960(uint64_t a1)
+uint64_t sub_145abc960(void)
 {
     uint64_t local_10;
 

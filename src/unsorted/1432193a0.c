@@ -7,10 +7,11 @@
 #include "unsorted/1407994f0.h"
 #include "unsorted/144e6abc0.h"
 
-void sub_1432193a0(struct s_1432193a0_0 *a1)
+void *sub_1432193a0(struct s_1432193a0_0 *a1)
 {
     uint64_t v1, v2, v3, v4, v6;
     struct s_1407994f0_0 *v5;
+    void *v7;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -29,6 +30,7 @@ void sub_1432193a0(struct s_1432193a0_0 *a1)
     } else {
         v6 = sub_1407994f0(v5) != 0;
     }
-    *(uint64_u *)a1->f0x8_64 = v6;
-    return;
+    v7 = (void *)a1->f0x8_64;
+    *(uint64_u *)v7 = v6;
+    return v7;
 }

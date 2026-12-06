@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140e5eee0.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1408f6da0.h"
 #include "unsorted/1453c7fe0.h"
 
@@ -16,7 +16,7 @@ uint64_t sub_140e5eee0(struct s_140e5eee0_0 *a1, void *a2)
 
     v1 = a1->f0x8_32;
     a1->f0x8_32 = v1 + 1;
-    if (__builtin_expect(!!((a1->f0x14_8 & 1) != 0), 0)) {
+    if ((a1->f0x14_8 & 1) != 0) {
         v2 = *(uint64_u *)a2;
         v3 = (uint64_t)a1 + ((uint64_t)v1 << 3) + 40;
         *(uint64_u *)v3 = v2;
@@ -26,7 +26,7 @@ uint64_t sub_140e5eee0(struct s_140e5eee0_0 *a1, void *a2)
         } else {
             v6 = *(uint64_u *)&g_14abce1e8;
             v5 = v3 - v6;
-            if (__builtin_expect(!!(v3 >= v6 && v5 <= 0xffffff), 1)) {
+            if (v3 >= v6 && v5 <= 0xffffff) {
                 v7 = v5 >> 9;
                 *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + v7) = 1;
                 return v7;
@@ -38,7 +38,7 @@ uint64_t sub_140e5eee0(struct s_140e5eee0_0 *a1, void *a2)
         if ((v8->f0x6c_8 & 1) != 0) {
             v10 = v1 * a1->f0x10_32;
             v11 = (void *)a1 + v10 + 40;
-            if (__builtin_expect(!!(v9 != 4), 0)) {
+            if (v9 != 4) {
                 if (v9 != 16) {
                     return memcpy(v11, a2, v9);
                 }
@@ -52,7 +52,7 @@ uint64_t sub_140e5eee0(struct s_140e5eee0_0 *a1, void *a2)
             v13 = (uint64_t)a1 + v1 * a1->f0x10_32 + 40;
             v14 = *(uint64_u *)&g_14abce1e8;
             v5 = v13 - v14;
-            if (__builtin_expect(!!(v13 >= v14 && v5 < 0x1000000), 1)) {
+            if (v13 >= v14 && v5 < 0x1000000) {
                 return sub_1453c7fe0(v13, a2, v9);
             }
             if (v13 != (uint64_t)a2) {

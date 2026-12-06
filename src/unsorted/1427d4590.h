@@ -41,15 +41,17 @@ struct class_1462f2160 * ctor(); struct class_1462f2160 * deleting_dtor(uint32_t
 _Static_assert(sizeof(struct class_1462f2160) == 408, "");
 
 struct class_1462f2160;
+struct class_14659e650;
 
 extern const uint8_t g_1462f2160[];
+extern uint64_t g_14691a800;
 extern uint32_t g_14691a810;
 
-void sub_1427d4590(void);
+struct class_1462f2160 *sub_1427d4590(void);
 void sub_1427d45c0(uint64_t a1, struct class_1462f2160 *a2);
-void class_1462f2160__vf1(uint64_t a1, void *a2);
-void class_1462f2160__vf2(uint64_t a1, void *a2);
-void class_1462f2160__vf24(void);
+int8_t class_1462f2160__vf1(uint64_t a1, void *a2);
+void *class_1462f2160__vf2(uint64_t a1, void *a2);
+struct class_14659e650 *class_1462f2160__vf24(void);
 void sub_1427d46f0(void *a1);
 
 #ifdef __cplusplus

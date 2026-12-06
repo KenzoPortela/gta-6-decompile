@@ -39,7 +39,7 @@ uint64_t sub_144992060(struct s_143661470_1 *a1)
         return 0;
     }
     v10 = (void *)v5->f0x8_64;
-    if ((uint8_t)VCALL(v10, 5)(v10, 0x860340e3, v9, v4)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 5))(v10, 0x860340e3, v9, v4)   != 0) {
         v11 = (void *)sub_143661470(v10, a1);
         if (v11 != NULL) {
             v12 = (struct s_144992060_34 *)sub_142132d90(v11);

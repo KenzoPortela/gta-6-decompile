@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/1450e0910.h"
 #include "unsorted/140004ce0.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140018ce0.h"
-#include "unsorted/140018d40.h"
 
 uint64_t sub_1450e0910(struct s_1450e0910_0 *a1)
 {
@@ -14,8 +14,7 @@ uint64_t sub_1450e0910(struct s_1450e0910_0 *a1)
     v1 = sub_1450e0950(a1);
     v2 = (struct s_1450e0910_32 *)a1->f0x50_64;
     if (v2 != NULL) {
-        v3 = v2->f0x228_32;
-        v2->f0x228_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x228_32, 0xffffffff);
         if (v3 == 1) {
             v1 = VCALL(v2, 0)(v2, 1);
         }
@@ -38,8 +37,7 @@ int32_t sub_1450e0950(struct s_1450e0950_0 *a1)
 
     v1 = (struct s_1450e0950_32 *)a1->f0x40_64;
     if (v1 != NULL) {
-        v2 = v1->f0x8_32;
-        v1->f0x8_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
@@ -55,8 +53,7 @@ int32_t sub_1450e0950(struct s_1450e0950_0 *a1)
                 for (;;) {
                     v7 = (struct s_1450e0950_35 *)v6->f0x8_64;
                     if (v7 != NULL) {
-                        v8 = v7->f0x8_32;
-                        v7->f0x8_32 = v8 - 1;
+                        v8 = atomic_add32((uint64_t)&v7->f0x8_32, 0xffffffff);
                         if (v8 == 1) {
                             VCALL(v7, 0)(v7, 1);
                         }

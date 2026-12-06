@@ -83,7 +83,7 @@ int32_t sub_144e3f690(struct s_144e3f690_0 *a1)
         if (v9 != (uint64_t)class_1462e6510__vf21) {
             v2 = (struct s_144e3f690_34 *)((fn_t)v9)(v8, class_1462e6510__vf21);
         } else {
-            v2 = (struct s_144e3f690_34 *)class_1462e6510__vf21((struct class_1462e6510 *)v8);
+            v2 = (struct s_144e3f690_34 *)class_1462e6510__vf21((struct class_1462e6510 *)v8, 160);
         }
         if (v2 != NULL) {
             local_78 = 0xffffffff;

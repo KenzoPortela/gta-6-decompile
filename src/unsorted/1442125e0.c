@@ -34,11 +34,11 @@ int8_t sub_144212620(struct s_144212620_0 *a1)
         do {
             v3 = *(ptr_u *)(a1->f0x38_64 + (v2 << 3));
             v4 = *(ptr_u *)(*(uint64_u *)(v3->f0x10_64 + ((uint64_t)(v3->f0xc_32 - 1) << 3)) + 8);
-            if ((uint8_t)VCALL(v4, 11)(v4)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 11))(v4)   != 0) {
                 rbp = (rbp & 0xffffffffffffff00) | 1;
             } else {
                 v5 = *(ptr_u *)(*(uint64_u *)(v3->f0x10_64 + ((uint64_t)(v3->f0xc_32 - 1) << 3)) + 8);
-                rbp = (rbp & 0xffffffffffffff00) | (uint8_t)(as_f32((uint32_t)VCALL(v5, 7)(v5)) > 1e-6f);
+                rbp = (rbp & 0xffffffffffffff00) | (uint8_t)(as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v5, 7))(v5)) > 1e-6f);
             }
             v6 = sub_144202440(a1->f0x38_64, a1->f0x68_64, (uint32_t)v2);
             v7 = (as_f32((uint32_t)v6) > 0.999999f) & (uint8_t)rbp;

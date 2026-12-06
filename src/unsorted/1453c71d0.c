@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1453c71d0.h"
 #include "unsorted/140076c60.h"
-#include "unsorted/140115100.h"
+#include "unsorted/1401936f0.h"
 #include "unsorted/1403dfea0.h"
 #include "unsorted/145162950.h"
 #include "unsorted/1451f5410.h"
@@ -17,8 +17,7 @@ uint64_t sub_1453c71d0(struct s_1453c71d0_0 *a1)
     bool v12;
 
     a1->f0x84_16 = 0xffff;
-    v1 = a1->f0x8b_8;
-    a1->f0x8b_8 = 0;
+    v1 = atomic_xchg8((uint64_t)&a1->f0x8b_8, 0);
     if (v1 == 0) {
         return v1;
     }
@@ -39,9 +38,8 @@ uint64_t sub_1453c71d0(struct s_1453c71d0_0 *a1)
             v10 = v6->f0x150_64;
             for (;;) {
                 *(uint16_u *)v8 = (uint16_t)(v10 >> 32);
-                v11 = v6->f0x150_64;
+                v11 = atomic_cas64((uint64_t)&v6->f0x150_64, v10, (uint32_t)(v10 + 1) | (((v10 & 0xffff000000000000) | v9) + 0x1000000000000));
                 v12 = v10 == v11;
-                v6->f0x150_64 = v12 ? (uint32_t)(v10 + 1) | (((v10 & 0xffff000000000000) | v9) + 0x1000000000000) : v11;
                 v5 = v12 ? v10 : v11;
                 if (v10 != v11) {
                     v10 = v5;

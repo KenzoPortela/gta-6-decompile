@@ -11,9 +11,10 @@
 void *sub_141f7f290(uint32_t a1)
 {
     struct s_141f7f290_32 *v1;
-    uint32_t v2, v4, v6, v9, v10;
-    uint64_t v3, v7;
-    void *v5, *v8, *v11;
+    uint32_t v2, v4, v6, v12, v13;
+    uint64_t v3, v8, v9;
+    void *v5, *v10, *v14;
+    bool v7, v11;
     uint32_t local_50;
     uint8_t local_4c[12];
 
@@ -27,31 +28,34 @@ void *sub_141f7f290(uint32_t a1)
         v5 = (void *)v1->f0x160_64;
         *(ptr_u *)&local_4c[4] = v1;
         v6 = v4 & 0xfffffff;
-        v7 = 0;
+        v7 = v6 != 0xfffffff;
+        v8 = (uint64_t)v2 << 3;
+        v9 = 0;
         do {
-            v8 = *(ptr_u *)(v5 + v7);
-            sub_144f16940(v8, local_4c);
-            v9 = *(uint32_u *)local_4c & 0xfffffff;
-            if ((uint8_t)(v9 == 0xfffffff ? (uint32_t)(v6 == 0xfffffff) : (uint32_t)((v6 == v9) & (v6 != 0xfffffff))) != 0) {
-                return v8;
+            v10 = *(ptr_u *)(v5 + v9);
+            v11 = v6 == 0xfffffff;
+            sub_144f16940(v10, local_4c);
+            v12 = *(uint32_u *)local_4c & 0xfffffff;
+            if ((uint8_t)(v12 == 0xfffffff ? (uint32_t)v11 : (uint32_t)((v6 == v12) & v7)) != 0) {
+                return v10;
             }
-            v7 = v7 + 8;
-        } while ((uint64_t)v2 << 3 != v7);
+            v9 = v9 + 8;
+        } while (v8 != v9);
         v1 = *(ptr_u *)&local_4c[4];
         v3 = v1->f0x15c_32;
     }
     if ((uint32_t)v3 >= v1->f0x158_32) {
         return NULL;
     }
-    v8 = (void *)sub_144f97130(4);
-    if (v8 != NULL) {
-        v10 = local_50;
-        *(uint32_u *)v8 = 0xfffffff;
-        sub_144fefc40(v8, v10, (__clobbered_r8 & 0xffffffffffff0000) | 31);
+    v10 = (void *)sub_144f97130(4);
+    if (v10 != NULL) {
+        v13 = local_50;
+        *(uint32_u *)v10 = 0xfffffff;
+        sub_144fefc40(v10, v13, (__clobbered_r8 & 0xffffffffffff0000) | 31);
         v3 = v1->f0x15c_32;
     }
-    v11 = (void *)v1->f0x160_64;
+    v14 = (void *)v1->f0x160_64;
     v1->f0x15c_32 = v3 + 1;
-    *(ptr_u *)(v11 + ((uint64_t)(uint32_t)v3 << 3)) = v8;
-    return v8;
+    *(ptr_u *)(v14 + ((uint64_t)(uint32_t)v3 << 3)) = v10;
+    return v10;
 }

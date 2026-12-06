@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1445e0870.h"
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/1400aea90.h"
 #include "unsorted/140180fe0.h"
@@ -23,7 +23,7 @@ void sub_1445e0870(struct s_1445e0870_0 *a1, struct s_1445e0870_1 *a2, uint32_t 
     struct s_1445e0870_35 *v4;
     struct s_1445e0870_36 *v6;
     struct s_1445e0870_34 *v9;
-    void *v18;
+    struct class_14663bde0 *v18;
     uint32_t local_19c;
     uint8_t local_198[32];
     uint8_t local_178[16];
@@ -112,7 +112,7 @@ L_b2:
     v17 = *(uint64_u *)&local_148[256];
     if (v16 == 0) {
         v18 = *(ptr_u *)&g_14abcc310;
-        VCALL(v18, 12)(v18, v17);
+        v18->vt->vf12__purecall(v18, v17);
         return;
     }
     v19 = v16 < 9 ? (uint64_t)local_148 : v17;
@@ -133,6 +133,6 @@ L_b2:
     } while (v20 < local_150);
     v17 = *(uint64_u *)&local_148[256];
     v18 = *(ptr_u *)&g_14abcc310;
-    VCALL(v18, 12)(v18, v17);
+    v18->vt->vf12__purecall(v18, v17);
     return;
 }

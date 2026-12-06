@@ -22,7 +22,7 @@ extern uint32_t g_14ab4649c;
 extern uint32_t g_14ab464a0;
 
 void sub_140ce91a0(void);
-float sub_140ce92f0(struct s_140ce92f0_0 *a1, struct s_140ce92f0_1 *a2, float a3);
+void sub_140ce92f0(struct s_140ce92f0_0 *a1, struct s_140ce92f0_1 *a2, float a3);
 
 #ifdef __cplusplus
 }

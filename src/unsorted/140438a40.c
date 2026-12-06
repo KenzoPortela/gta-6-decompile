@@ -13,7 +13,7 @@ int32_t sub_140438a40(struct s_140438a40_0 *a1, struct s_140438a40_1 *a2)
 
     v1 = a2->f0x6c_8;
     v2 = (uint32_t)v1 & 0xf;
-    if (__builtin_expect(!!(v2 == 3), 1)) {
+    if (v2 == 3) {
         a2->f0x6c_8 = (v1 & 0xf0) | 4;
         v3 = 1;
         a2->f0x8_64 = (uint64_t)a2 + 80;
@@ -35,7 +35,7 @@ int32_t sub_140438a40(struct s_140438a40_0 *a1, struct s_140438a40_1 *a2)
     v6 = a2->f0x2c_8;
     v7 = (void *)a2 + 16;
     v8 = (uint32_t)v6 & 0xf;
-    if (__builtin_expect(!!(v8 == 3), 1)) {
+    if (v8 == 3) {
         v9 = (v6 & 0xf0) | 4;
         a2->f0x2c_8 = v9;
         a2->f0x8_64 = (uint64_t)v7;

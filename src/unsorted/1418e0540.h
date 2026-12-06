@@ -96,7 +96,7 @@ extern uint8_t g_146ba75f0[];
 extern uint8_t g_146dd09b8[];
 extern uint16_t g_147ed0c90;
 
-void sub_1418e0540(struct s_1418e0540_0 *a1);
+int32_t sub_1418e0540(struct s_1418e0540_0 *a1);
 uint64_t sub_1418e1050(struct s_145537290_0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus

@@ -20,8 +20,8 @@ struct class_146509640 *class_146509640::ctor()
 {
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
     this->f0x10_32 = 0;
-    this->vt = ((struct class_146509640_vtbl *)((void *)&g_146509640));
-    sub_145a3cac0(((struct s_143789890_0 *)(((char *)((void *)this)) + 32)));
+    this->vt = (void *)&g_146509640;
+    sub_145a3cac0((void *)this + 32);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -32,14 +32,12 @@ struct class_146509640 *class_146509640::ctor()
     return this;
 }
 
-uint128_t sub_145a3ca90(struct class_146509640 *a1)
+void sub_145a3ca90(struct class_146509640 *a1)
 {
-    uint128_t v1;
-
-    *(uint128_t *)(((char *)((void *)a1)) + 128) = 0;
-    v1 = sub_145a3cb20(((struct s_143789890_0 *)(((char *)((void *)a1)) + 32)));
+    *(uint128_t *)((void *)a1 + 128) = 0;
+    sub_145a3cb20((void *)a1 + 32);
     a1->f0x90_32 = 0;
-    return v1;
+    return;
 }
 
 struct s_145a3cac0_0 *sub_145a3cac0(struct s_145a3cac0_0 *a1)
@@ -54,11 +52,11 @@ struct s_145a3cac0_0 *sub_145a3cac0(struct s_145a3cac0_0 *a1)
     return a1;
 }
 
-uint128_t sub_145a3cb20(struct s_145a3cb20_0 *a1)
+void sub_145a3cb20(struct s_145a3cb20_0 *a1)
 {
     a1->f0x0_64 = 0;
-    *(v256_u *)(((char *)((void *)a1)) + 16) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a1 + 16) = v256(0, 0, 0, 0);
     a1->f0x50_32 = 0;
-    *(uint128_t *)(((char *)((void *)a1)) + 64) = 0;
-    return 0;
+    *(uint128_t *)((void *)a1 + 64) = 0;
+    return;
 }

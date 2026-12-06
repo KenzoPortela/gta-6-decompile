@@ -8,10 +8,12 @@ uint64_t class_1465f7e20::vf7()
 {
     uint64_t rax;
     uint8_t v1;
+    uint64_t v2;
 
     v1 = (this->f0x23b_8 & 0x40) >> 6;
+    v2 = (rax & 0xffffffffffffff00) | v1;
     if ((((int16_t)this->f0x234_16 > -1) | v1) != 1 || this->f0x232_16 != 0xffff) {
-        return (rax & 0xffffffffffffff00) | v1;
+        return v2;
     }
-    return ((uint64_t)(sub_1454d8120(((struct s_14147e780_42 *)(this)), 0.0f)));
+    return sub_1454d8120(this, 0.0f);
 }

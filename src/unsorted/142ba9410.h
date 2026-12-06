@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/140051f40.h"
 #define s_142ba9570_32 s_1400262f0_0
-#define s_142ba9610_0 s_14006bd80_33
+#define s_142ba9610_0 s_140036d30_32
 #define s_142ba9610_32 s_1400262f0_0
 #define s_142ba96c0_32 s_140001550_32
 #define s_142ba96c0_33 s_140001550_33

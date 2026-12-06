@@ -8,12 +8,14 @@ extern "C" {
 
 
 struct class_14658ead0;
+struct class_14659e650;
 
+extern uint64_t g_146c70c28;
 extern uint32_t g_146c70c38;
 
-void class_14658ead0__vf1(uint64_t a1, void *a2);
-void class_14658ead0__vf2(uint64_t a1, void *a2);
-void class_14658ead0__vf24(void);
+int8_t class_14658ead0__vf1(uint64_t a1, void *a2);
+void *class_14658ead0__vf2(uint64_t a1, void *a2);
+struct class_14659e650 *class_14658ead0__vf24(void);
 void sub_144031470(void *a1);
 
 #ifdef __cplusplus

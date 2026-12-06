@@ -16,8 +16,9 @@ uint64_t sub_1452396a0(struct s_1452396a0_0 *a1, struct s_1452396a0_1 *a2, uint3
 {
     uint32_t v1, v3, v6, v7, v9, v10, v11;
     uint8_t v2;
-    uint64_t v4, v8;
+    uint64_t v4;
     struct s_1452396a0_32 *v5;
+    void *v8;
     uint64_t local_d0;
     uint8_t local_c8[24];
     uint64_t local_b0;
@@ -48,7 +49,7 @@ uint64_t sub_1452396a0(struct s_1452396a0_0 *a1, struct s_1452396a0_1 *a2, uint3
         *(v256_u *)((void *)a1 + 272) = v256(0, 0, 0, 0);
         *(v256_u *)((void *)a1 + 288) = v256(0, 0, 0, 0);
         a1->f0x150_8 = v2;
-        v8 = 0;
+        v8 = NULL;
     } else {
         v9 = a2->f0x120_32;
         v10 = a2->f0x11c_32;
@@ -59,7 +60,7 @@ uint64_t sub_1452396a0(struct s_1452396a0_0 *a1, struct s_1452396a0_1 *a2, uint3
         sub_140aa8120(&local_a8, v11, local_c8);
         sub_145a40de0(a2, local_88);
         sub_140f6b510(a2, local_98);
-        v8 = ((uint64_t (*)(FD_ANYARGS))sub_1406b8420)(a1, local_98, local_88, local_c8, local_b0, local_d0, v10, v9, a3, a4, v1, v2);
+        v8 = (void *)sub_1406b8420(a1, local_98, local_88, local_c8, local_b0, local_d0, v10, v9, a3, a4, v1, v2);
     }
-    return v8;
+    return (uint64_t)v8;
 }

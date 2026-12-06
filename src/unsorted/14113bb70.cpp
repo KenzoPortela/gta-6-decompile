@@ -18,7 +18,7 @@ void class_1465f6400::sub_14113bb70(struct s_1406d1880_0 *a2)
         if (v2 != 0) {
             v3 = sub_14113bbe0(v2, this->f0x194_16);
             v4 = v1->f0x50_64 + (uint64_t)(uint16_t)v3 * 240;
-            sub_1406d1880(a2, ((struct s_140001550_33 *)(v4 + 200)), *(uint32_u *)(v4 + 100)); return;
+            sub_1406d1880(a2, v4 + 200, *(uint32_u *)(v4 + 100)); return;
         }
     }
     sub_1406d1ae0(a2); return;

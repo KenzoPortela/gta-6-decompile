@@ -29,10 +29,12 @@ void sub_14012d160(struct s_14012d160_0 *a1, struct s_14012d160_1 *a2)
     }
     v1 = a2->f0x9c_32;
     v2 = (struct s_14012d160_32 *)sub_144faf160(v1);
-    if (v2 == NULL || (((uint32_t)1 << (a2->f0x30_8 & 0x1f)) & 0x1c) == 0) {
+    if (v2 == NULL) {
         v3 = 0;
-    } else {
+    } else if ((((uint32_t)1 << (a2->f0x30_8 & 0x1f)) & 0x1c) != 0) {
         v3 = v2->f0xb0_8;
+    } else {
+        v3 = 0;
     }
     v4 = (struct s_144e40a00_0 *)sub_1450bb780(v1);
     if (v3 == 0 && v4 != NULL) {

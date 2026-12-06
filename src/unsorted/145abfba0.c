@@ -42,7 +42,7 @@ int32_t sub_145abfba0(struct s_145abfba0_0 *a1)
         return 0;
     }
     v6 = v5->f0xb25c_32;
-    if (v6 < (int32_t)VCALL(a1, 3)(a1)) {
+    if (v6 < ((int32_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1)) {
         return 0;
     }
     v7 = v2->f0x9c_32;

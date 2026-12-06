@@ -10,19 +10,20 @@
 #include "unsorted/144da6540.h"
 #include "unsorted/144dd7160.h"
 
-void sub_145aac400(struct s_145aac400_0 *a1, uint32_t a2)
+int32_t sub_145aac400(struct s_145aac400_0 *a1, uint32_t a2)
 {
     void *v1;
     uint64_t v2, v3;
     bool v4;
     uint128_t v5;
+    uint32_t v6;
 
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
     v2 = sub_145aac470(v1);
     v3 = sub_145aac4f0(v1);
     v4 = (uint8_t)v2 != 0;
     if (!v4 && (uint8_t)v3 == 0) {
-        return;
+        return v3;
     }
     if (v4) {
         v5 = 0x3dcccccd;
@@ -30,8 +31,9 @@ void sub_145aac400(struct s_145aac400_0 *a1, uint32_t a2)
         v5 = 0x3ca3d70a;
     }
     sub_14112d920(50, v5, 0);
-    a1->f0x5c_32 = a2 == 0 ? a2 : *(uint32_u *)&g_14abbef40 + a2;
-    return;
+    v6 = a2 == 0 ? a2 : *(uint32_u *)&g_14abbef40 + a2;
+    a1->f0x5c_32 = v6;
+    return (uint64_t)v6;
 }
 
 int8_t sub_145aac470(void *a1)

@@ -8,10 +8,10 @@
 void class_1463812a0::vf33(struct s_1400016d0_33 *a2, uint32_t a3)
 {
     if (a3 == 0x33202f8f) {
-        sub_141248390(((struct class_14637e0e0 *)(this)), a2, 0x33202f8f); return;
+        sub_141248390(this, a2, 0x33202f8f); return;
     }
     if (this->f0x68_32 == 0) {
         return;
     }
-    sub_1412482b0(((struct class_14637e0e0 *)(this)), 0); return;
+    sub_1412482b0(this, 0); return;
 }

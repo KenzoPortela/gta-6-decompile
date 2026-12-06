@@ -11,6 +11,7 @@ int8_t class_14660d430::vf4(struct s_144413000_1 *a2)
     struct s_144413000_32 *v1;
     uint32_t v2, v4;
     struct s_144413000_33 *v3;
+    uint8_t v5;
 
     v1 = (struct s_144413000_32 *)a2->f0x8_64;
     if (v1 == NULL) {
@@ -22,14 +23,15 @@ int8_t class_14660d430::vf4(struct s_144413000_1 *a2)
         if (v3 == NULL) {
             return 0;
         }
-        v1 = (struct s_144413000_32 *)sub_141787c50(((void *)(v3->f0x10_64)), v3->f0x18_16, v2);
+        v1 = (struct s_144413000_32 *)sub_141787c50(v3->f0x10_64, v3->f0x18_16, v2);
         if (v1 == NULL) {
             return 0;
         }
     }
     v4 = ~v1->f0x10_32 & this->f0x10_32;
+    v5 = 1;
     if (v4 != 0) {
         return 0;
     }
-    return 1;
+    return v5;
 }

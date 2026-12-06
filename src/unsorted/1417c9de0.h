@@ -8,8 +8,8 @@ extern "C" {
 #define s_1417ca070_0 s_14052fe70_1
 #define s_1417c9de0_32 s_14052fe70_33
 #define s_1417c9de0_33 s_140622d30_33
-#define s_1417ca070_1 s_1400044d0_32
-#define s_1417ca070_32 s_1400044d0_32
+#define s_1417ca070_1 s_1400044d0_16
+#define s_1417ca070_32 s_1400044d0_16
 #define s_1417ca130_32 s_140132610_33
 
 #define FD_SLOTS_class_146319690 \
@@ -64,7 +64,7 @@ _Static_assert(sizeof(struct s_1417c9de0_35) == 324, "");
 struct class_146319690;
 struct s_14052fe70_1;
 struct s_14052fe70_1;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 
 extern uint8_t g_14999a930[];
 extern uint32_t g_14999aadc;

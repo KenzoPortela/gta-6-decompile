@@ -42,7 +42,7 @@ int8_t class_1464fc110::vf4(struct s_14004dc20_0 *a2)
         if ((uint8_t)v6 != 0) {
             return 1;
         }
-        v7 = ((uint64_t)(sub_145234970(v3, 0, 0)));
+        v7 = sub_145234970(v3, 0, 0);
         return v7 != (uint64_t)v1;
     }
     return 0;

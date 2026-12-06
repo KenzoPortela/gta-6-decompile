@@ -22,7 +22,7 @@ struct class_1463fd610 *class_1463fd610::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 0);
-    this->vt = ((struct class_1463fd610_vtbl *)((void *)&g_146727710));
+    this->vt = (void *)&g_146727710;
     this->f0x8_32 = 0xabf4582c;
     sub_141279100(this, local_18, 1);
     if (*(uint8_t *)&local_48[47] == 1) {
@@ -32,6 +32,6 @@ struct class_1463fd610 *class_1463fd610::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = ((struct class_1463fd610_vtbl *)((void *)&g_1463fd610));
+    this->vt = (void *)&g_1463fd610;
     return this;
 }

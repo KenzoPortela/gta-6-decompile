@@ -15,15 +15,15 @@ void class_146187b70::ctor_15()
     uint16_t v2;
     uint64_t v3, v4;
 
-    this->vt = ((struct class_146187b70_vtbl *)((void *)&g_1466dff70));
+    this->vt = (void *)&g_1466dff70;
     if (this->f0x18_64 != 0) {
-        v1 = (struct s_14553e950_32 *)sub_1453b9a20(((struct class_1466dff70 *)(this)));
+        v1 = (struct s_14553e950_32 *)sub_1453b9a20(this);
         if (v1 != NULL) {
             v2 = this->f0x10_16;
             if (v2 != 0) {
                 v3 = 0;
                 do {
-                    sub_1453b5fd0(v1->f0x1790_32, ((void *)(v1->f0x1798_64)), *(uint32_u *)(this->f0x8_64 + (v3 << 2)), this->f0x18_64);
+                    sub_1453b5fd0(v1->f0x1790_32, v1->f0x1798_64, *(uint32_u *)(this->f0x8_64 + (v3 << 2)), this->f0x18_64);
                     v3 = v3 + 1;
                 } while (v2 != v3);
             }
@@ -31,7 +31,7 @@ void class_146187b70::ctor_15()
     }
     this->f0x10_16 = 0;
     this->f0x20_64 = 0;
-    this->vt = ((struct class_146187b70_vtbl *)((void *)&g_146187b70));
+    this->vt = (void *)&g_146187b70;
     if (this->f0x12_16 != 0) {
         v4 = this->f0x8_64;
         if (v4 != 0) {

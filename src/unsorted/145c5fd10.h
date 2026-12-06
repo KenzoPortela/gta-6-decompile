@@ -13,7 +13,7 @@ extern uint32_t g_14a951b98;
 extern uint32_t g_14a951ba4;
 
 struct s_145c5fd10_0 *sub_145c5fd10(struct s_145c5fd10_0 *a1);
-int32_t sub_145c5fd20(void);
+void sub_145c5fd20(void);
 
 #ifdef __cplusplus
 }

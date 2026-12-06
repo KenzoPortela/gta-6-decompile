@@ -43,7 +43,7 @@ struct class_14655d0b0;
 #define s_145810100_0 class_14655d0b0
 struct class_14655d0b0;
 
-int8_t sub_14580ffc0(struct class_14655d1a0 *a1, void *a2);
+void sub_14580ffc0(struct class_14655d1a0 *a1, void *a2);
 void sub_145810040(struct s_145810040_0 *a1, struct class_14655d0b0 *a2);
 void sub_1458100e0(struct s_1458100e0_0 *a1, uint32_t a2);
 void sub_145810100(struct s_145810100_0 *a1, uint32_t a2);

@@ -17,52 +17,52 @@
 #include "unsorted/1453c62e0.h"
 #include "unsorted/1456d6ff0.h"
 
-uint64_t sub_140794060(struct s_140794060_0 *a1, uint32_t a2)
+void sub_140794060(struct s_140794060_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v11;
-    struct s_140794060_32 *v2;
-    void *v3, *v4, *v5, *v6, *v9;
+    uint64_t v1, v10, v12;
+    void *v2, *v3, *v4, *v6, *v9;
+    struct s_140794060_32 *v5;
     uint32_t v7, v8;
-    struct s_1418f3060_0 *v10;
+    struct s_1418f3060_0 *v11;
 
     v1 = a2;
-    v2 = (struct s_140794060_32 *)(v1 * 3);
-    v3 = (void *)a1 + v1 * 12;
-    if (*(uint32_u *)(v3 + 112) == 2) {
-        return (uint64_t)v2;
+    v2 = (void *)a1 + v1 * 12;
+    if (*(uint32_u *)(v2 + 112) == 2) {
+        return;
     }
-    v4 = (void *)a1 + (v1 << 4);
-    v5 = v4 + 140;
-    if (*(uint32_u *)v5 != 0) {
-        return (uint64_t)v2;
+    v3 = (void *)a1 + (v1 << 4);
+    v4 = v3 + 140;
+    if (*(uint32_u *)v4 != 0) {
+        return;
     }
-    v2 = (struct s_140794060_32 *)sub_140794120(v3 + 108);
-    if (v2 == NULL) {
-        return (uint64_t)v2;
+    v5 = (struct s_140794060_32 *)sub_140794120(v2 + 108);
+    if (v5 == NULL) {
+        return;
     }
-    v6 = v4 + 136;
-    if (v2 == v6) {
-        v7 = *(uint32_u *)v5;
+    v6 = v3 + 136;
+    if (v5 == v6) {
+        v7 = *(uint32_u *)v4;
     } else {
-        *(uint32_u *)v5 = 0;
-        v8 = v2->f0x4_32;
+        *(uint32_u *)v4 = 0;
+        v8 = v5->f0x4_32;
         if (v8 == 0) {
             v7 = 0;
         } else {
-            v9 = (void *)v2->f0x8_64;
+            v9 = (void *)v5->f0x8_64;
+            v10 = (uint64_t)v8 << 5;
             sub_1456d6ff0(v6, v8);
-            memcpy(*(uint64_u *)(v4 + 144), v9, (uint64_t)v8 << 5);
-            *(uint32_u *)v5 = v8;
+            memcpy(*(uint64_u *)(v3 + 144), v9, v10);
+            *(uint32_u *)v4 = v8;
             v7 = v8;
         }
     }
-    v10 = *(ptr_u *)(v4 + 144);
-    v11 = v7;
-    sub_1418f3060(v10, (void *)v10 + (v11 << 5), v11);
+    v11 = *(ptr_u *)(v3 + 144);
+    v12 = v7;
+    sub_1418f3060(v11, (void *)v11 + (v12 << 5), v12);
     sub_140794240(a1);
-    v2 = (struct s_140794060_32 *)VCALL(a1, 7)(a1);
+    VCALL(a1, 7)(a1);
     a1->f0x42_8 = 1;
-    return (uint64_t)v2;
+    return;
 }
 
 void *sub_140794120(struct s_140794120_0 *a1)

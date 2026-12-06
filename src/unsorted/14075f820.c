@@ -1,7 +1,6 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14075f820.h"
-#include "unsorted/140070be0.h"
 #include "unsorted/140080df0.h"
 #include "unsorted/1400f6200.h"
 #include "unsorted/1400fb5b0.h"
@@ -230,8 +229,8 @@ void sub_14075f820(uint32_t a1, struct s_14075f820_1 *a2, uint64_t a3, struct s_
                             v38 = *(ptr_u *)(*(uint64_u *)v37 + ((uint64_t)(v13 % v36) << 3));
                             for (; v38 != NULL; v38 = v38->f0x8_64) {
                                 if (v13 == v38->f0x0_32) {
-                                    sub_144f578c0((void *)v21 + 48, &local_148);
                                     v39 = (void *)v38 + 4;
+                                    sub_144f578c0((void *)v21 + 48, &local_148);
                                     goto L_b32;
                                 }
                             }
@@ -296,7 +295,7 @@ void sub_14075f820(uint32_t a1, struct s_14075f820_1 *a2, uint64_t a3, struct s_
                 if (v55 != NULL) {
                     do {
                         v56 = (struct s_14075f820_36 *)v55->f0x8_64;
-                        sub_144d9c130(v55);
+                        ((void (*)(FD_ANYARGS))sub_144d9c130)(v55, 16);
                         v55 = v56;
                     } while (v55 != NULL);
                     v54 = *(uint32_u *)&local_270[176];
@@ -322,7 +321,7 @@ void sub_14075f820(uint32_t a1, struct s_14075f820_1 *a2, uint64_t a3, struct s_
             if (v61 != NULL) {
                 do {
                     v62 = (struct s_14075f820_37 *)v61->f0x8_64;
-                    sub_144d9c130(v61);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v61, 16);
                     v61 = v62;
                 } while (v61 != NULL);
                 v60 = *(uint32_u *)&local_270[144];
@@ -347,7 +346,7 @@ void sub_14075f820(uint32_t a1, struct s_14075f820_1 *a2, uint64_t a3, struct s_
             if (v67 != NULL) {
                 do {
                     v68 = (struct s_14075f820_38 *)v67->f0x8_64;
-                    sub_144d9c130(v67);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v67, 16);
                     v67 = v68;
                 } while (v67 != NULL);
                 v66 = *(uint32_u *)&local_270[112];
@@ -372,7 +371,7 @@ void sub_14075f820(uint32_t a1, struct s_14075f820_1 *a2, uint64_t a3, struct s_
             if (v73 != NULL) {
                 do {
                     v74 = (struct s_14075f820_39 *)v73->f0x8_64;
-                    sub_144d9c130(v73);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v73, 16);
                     v73 = v74;
                 } while (v73 != NULL);
                 v72 = *(uint32_u *)&local_270[80];
@@ -397,7 +396,7 @@ void sub_14075f820(uint32_t a1, struct s_14075f820_1 *a2, uint64_t a3, struct s_
             if (v79 != NULL) {
                 do {
                     v80 = (struct s_14075f820_40 *)v79->f0x8_64;
-                    sub_144d9c130(v79);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v79, 16);
                     v79 = v80;
                 } while (v79 != NULL);
                 v78 = *(uint32_u *)&local_270[48];
@@ -422,7 +421,7 @@ void sub_14075f820(uint32_t a1, struct s_14075f820_1 *a2, uint64_t a3, struct s_
             if (v85 != NULL) {
                 do {
                     v86 = (struct s_14075f820_41 *)v85->f0x8_64;
-                    sub_144d9c130(v85);
+                    ((void (*)(FD_ANYARGS))sub_144d9c130)(v85, 16);
                     v85 = v86;
                 } while (v85 != NULL);
                 v84 = *(uint32_u *)&local_270[16];
@@ -552,7 +551,7 @@ float sub_140760560(uint32_t a1, struct s_1402538c0_0 *a2, uint64_t a3, void *a4
     return as_f32(v1);
 }
 
-float sub_140760710(uint32_t a1, uint32_t a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12, uint32_t a13, uint8_t a14)
+void sub_140760710(uint32_t a1, uint32_t a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12, uint32_t a13, uint8_t a14)
 {
     struct s_140760710_32 *v1;
     uint8_t v2, v7, v23, v25, v26, v27, v28, v29, v30, v31, v32;
@@ -672,5 +671,5 @@ float sub_140760710(uint32_t a1, uint32_t a2, uint64_t a3, uint64_t a4, uint64_t
         v34 = v34 + 1;
         v35 = v35 + 32;
     } while (v34 != 4);
-    return v33;
+    return;
 }

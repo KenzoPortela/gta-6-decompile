@@ -6,29 +6,31 @@
 #include "unsorted/1405b6930.h"
 #include "unsorted/1453c5d00.h"
 
-void *sub_145f0bfa0(struct s_145f0bfa0_0 *a1, void *a2)
+void sub_145f0bfa0(struct s_145f0bfa0_0 *a1, void *a2)
 {
-    uint64_t v1, v2;
-    struct s_1453c5d00_1 *v3;
-    uint32_t v4;
+    uint64_t v1, v3;
+    void *v2;
+    struct s_1453c5d00_1 *v4;
+    uint32_t v5;
 
     v1 = a1->f0x4_32;
-    v2 = (uint64_t)a1 + v1 * 0x27f0 + 16;
-    if ((uint64_t)a2 + 0x27f0 != v2) {
-        v3 = a2 + 0x2800;
+    v2 = (void *)a1 + 16;
+    v3 = (uint64_t)a1 + v1 * 0x27f0 + 16;
+    if ((uint64_t)a2 + 0x27f0 != v3) {
+        v4 = a2 + 0x2800;
         for (;;) {
-            *(uint32_u *)((void *)v3 - 0x2800) = *(uint32_u *)((void *)v3 - 16);
-            sub_1453c5d00((void *)v3 - 0x27f0, v3);
-            if ((uint64_t)v3 + 0x27e0 != v2) {
-                v3 = (void *)v3 + 0x27f0;
+            *(uint32_u *)((void *)v4 - 0x2800) = *(uint32_u *)((void *)v4 - 16);
+            sub_1453c5d00((void *)v4 - 0x27f0, v4);
+            if ((uint64_t)v4 + 0x27e0 != v3) {
+                v4 = (void *)v4 + 0x27f0;
             } else {
                 break;
             }
         }
         v1 = a1->f0x4_32;
     }
-    v4 = (uint32_t)v1 - 1;
-    a1->f0x4_32 = v4;
-    sub_1405b7c30((void *)a1 + 16 + (uint64_t)v4 * 0x27f0 + 16);
-    return a2;
+    v5 = (uint32_t)v1 - 1;
+    a1->f0x4_32 = v5;
+    sub_1405b7c30(v2 + (uint64_t)v5 * 0x27f0 + 16);
+    return;
 }

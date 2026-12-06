@@ -91,7 +91,7 @@ int32_t sub_140b62870(struct s_140b62870_0 *a1)
                     return ((v4 >> 11) ^ v4) * 0x8001;
                 }
                 v5 = a1->f0x28_32;
-                if (sub_144dd0bd0(v5) != 0) {
+                if (sub_144dd0bd0(v5, 4)   != 0) {
                     local_24 = v5;
                     v3 = (uint32_t)sub_144dd1920(&local_24, 4, (uint32_t)v2);
                 }
@@ -116,7 +116,7 @@ int32_t sub_140b62870(struct s_140b62870_0 *a1)
     return 0;
 }
 
-int32_t sub_140b62980(struct class_14665a4f0 *a1, struct s_140b62980_1 *a2)
+void sub_140b62980(struct class_14665a4f0 *a1, struct s_140b62980_1 *a2)
 {
     struct s_140b62980_32 *v1;
     uint32_t v2, v4, v13, v16, v20, v22;
@@ -222,5 +222,5 @@ L_b17:
     a1->f0x850_32 = 0;
     a1->f0x8e8_32 = 0;
     a1->f0x8f4_32 = 0;
-    return 0;
+    return;
 }

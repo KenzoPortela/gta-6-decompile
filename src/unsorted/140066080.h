@@ -26,7 +26,7 @@ struct s_140066080_2;
 
 extern uint32_t g_1498c1934;
 
-uint64_t sub_140066080(void *a1, struct class_14654fd20 *a2, struct s_140066080_2 *a3, uint64_t a4, uint32_t a5);
+void sub_140066080(void *a1, struct class_14654fd20 *a2, struct s_140066080_2 *a3, uint64_t a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

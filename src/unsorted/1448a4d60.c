@@ -38,7 +38,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145935320.h"
 
-void sub_1448a4d60(void)
+uint64_t sub_1448a4d60(void)
 {
     sub_141c45c40(&g_149fe5f50);
     atexit(sub_1448a5090);
@@ -85,5 +85,5 @@ void sub_1448a4d60(void)
     sub_141d25640(&g_149fe6338, 29, 208);
     sub_141d25640(&g_149fe6350, 34, 88);
     sub_141d25640(&g_149fe6368, 35, 272);
-    sub_141d25640(&g_149fe6380, 37, 320); return;
+    return sub_141d25640(&g_149fe6380, 37, 320);
 }

@@ -4,13 +4,14 @@
 #include "unsorted/14052fa30.h"
 #include "unsorted/140591360.h"
 
-void class_146311fe0__vf82(uint64_t a1, void *a2)
+struct s_145cdd820_16 *class_146311fe0__vf82(uint64_t a1, void *a2)
 {
-    struct s_145cdd820_32 *v1;
+    struct s_145cdd820_16 *v1;
+    uint32_t v2;
 
-    v1 = (struct s_145cdd820_32 *)sub_140591360(a2);
+    v1 = (struct s_145cdd820_16 *)sub_140591360(a2);
     if (v1 != NULL) {
-        v1->f0x148_32 = v1->f0x148_32 | 0x8000;
+        v2 = atomic_or32((uint64_t)&v1->f0x148_32, 0x8000);
     }
-    return;
+    return v1;
 }

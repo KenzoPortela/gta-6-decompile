@@ -34,7 +34,7 @@ void class_1465b2120::sub_145f04400()
     v2 = (void *)self->f0x128_64;
     v3 = 0;
     for (;;) {
-        v4 = ((struct s_14014ca00_0 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
+        v4 = *(ptr_u *)(v2 + (v3 << 3));
         if (v4 != NULL) break;
         v3 = v3 + 1;
         if ((uint64_t)v1 == v3) {
@@ -51,10 +51,10 @@ void class_1465b2120::sub_145f04400()
         v8 = VCALL(v7, 6)(v7);
         v9 = (void *)self->f0x148_64;
         v10 = (uint64_t)v5 << 2;
-        if ((uint32_t)v8 != *(uint32_u *)(((char *)(v9)) + v10)) {
+        if ((uint32_t)v8 != *(uint32_u *)(v9 + v10)) {
             v8 = VCALL(v7, 6)(v7, v9);
             v9 = (void *)self->f0x148_64;
-            *(uint32_u *)(((char *)(v9)) + v10) = v8;
+            *(uint32_u *)(v9 + v10) = v8;
             v6 = 1;
         }
         self->f0x150_8 = self->f0x150_8 | ((uint32_t)v8 != 0);
@@ -66,7 +66,7 @@ void class_1465b2120::sub_145f04400()
         v13 = (void *)self->f0x128_64;
         v14 = (int64_t)v12 + 1;
         for (;;) {
-            v4 = ((struct s_14014ca00_0 *)(*(ptr_u *)(((char *)(v13)) + (v14 << 3) - 8)));
+            v4 = *(ptr_u *)(v13 + (v14 << 3) - 8);
             if (v4 != NULL) break;
             if (v14 < v11) {
                 v14 = v14 + 1;
@@ -81,7 +81,7 @@ void class_1465b2120::sub_145f04400()
     if ((v6 & 1) == 0) {
         return;
     }
-    sub_145a094f0(((struct s_140074d80_33 *)(local_68)), v9, ((char *)(v9)) + ((uint64_t)self->f0x144_32 << 2));
+    sub_145a094f0(local_68, v9, v9 + ((uint64_t)self->f0x144_32 << 2));
     if ((void *)&self->f0xf8_64 == local_68) {
         v15 = *(uint64_u *)local_50;
         if (v15 == 0) goto L_b33;

@@ -10,7 +10,7 @@ int8_t class_1462f76c0::sub_141face60()
     uint128_t v1;
     struct s_141face60_32 *v2;
 
-    v1 = sub_1407649c0(((struct s_14026efb0_33 *)(this)));
+    v1 = sub_1407649c0(this);
     if (as_f32((uint32_t)v1) > 0.0f) {
         v2 = (struct s_141face60_32 *)this->f0x60_64;
         if (v2 != NULL) {

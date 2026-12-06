@@ -136,7 +136,7 @@ extern uint8_t g_148769ba0[];
 extern uint64_t g_149188c38;
 
 void sub_1415f0d80(void);
-uint64_t sub_1415f2010(struct s_1415f2010_0 *a1, uint32_t a2, struct s_1415f2010_2 *a3);
+void sub_1415f2010(struct s_1415f2010_0 *a1, uint32_t a2, struct s_1415f2010_2 *a3);
 void sub_1415f2080(struct s_1415f2080_0 *a1, uint32_t a2, uint32_t a3, uint64_t a4, uint32_t a5, uint64_t a6);
 void sub_1415f2100(struct s_140cc94e0_1 *a1, uint8_t a2, uint8_t a3, uint64_t a4, uint64_t a5, uint64_t a6);
 int32_t sub_1415f2180(void);

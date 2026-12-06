@@ -12,7 +12,7 @@
 void sub_141fd9cb0(struct s_141fd9cb0_0 *a1, struct class_146400770 *a2)
 {
     uint32_t v1, v4, v5, v14, v15, v17;
-    uint64_t v2, v3, v7, v8, v11, v13, v18;
+    uint64_t v2, v3, v7, v8, v11, v13, v18, v19;
     void *v6, *v9, *v10, *v12, *v16;
     uint8_t local_58[16];
     uint8_t local_48[16];
@@ -77,13 +77,14 @@ void sub_141fd9cb0(struct s_141fd9cb0_0 *a1, struct class_146400770 *a2)
     v16 = *(ptr_u *)&local_48[8];
     v17 = *(uint32_u *)&local_48[4];
     if (v17 != 0) {
-        v18 = 0;
+        v18 = (uint64_t)v17 << 2;
+        v19 = 0;
         for (;;) {
-            if (*(uint32_u *)a2->f0x10_64 == *(uint32_u *)(v16 + v18)) {
+            if (*(uint32_u *)a2->f0x10_64 == *(uint32_u *)(v16 + v19)) {
                 sub_1419d1020(a2, a1->f0x28_64, a1->f0x8_64 & 0xfffffffffffffff0);
             }
-            v18 = v18 + 4;
-            if ((uint64_t)v17 << 2 == v18) break;
+            v19 = v19 + 4;
+            if (v18 == v19) break;
         }
     }
     if (v16 != NULL) {

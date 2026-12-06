@@ -28,7 +28,7 @@ _Static_assert(sizeof(struct s_143c0c760_32) == 24, "");
 
 struct s_143c0c760_0;
 
-void sub_143c0c760(struct s_143c0c760_0 *a1);
+uint64_t sub_143c0c760(struct s_143c0c760_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -43,7 +43,7 @@ extern "C" {
 #define s_143d1e9e0_37 s_14003aff0_32
 #define s_143d1e9e0_38 s_14003aff0_32
 #define s_143d1e9e0_40 s_14004cb50_0
-#define s_143d1e9e0_41 s_140096f50_198
+#define s_143d1e9e0_41 s_140096f50_193
 #define s_143d1e9e0_42 s_1411e1da0_38
 #define s_143d1ed80_33 s_140006c10_32
 #define s_143d1edf0_0 s_140003fc0_0
@@ -214,7 +214,7 @@ int8_t sub_143d1ddc0(uint32_t a1, void *a2, uint32_t a3);
 void sub_143d1dde0(struct s_143d1dde0_0 *a1, uint64_t a2);
 void sub_143d1de20(struct s_143d1de20_0 *a1, int32_t a2);
 void sub_143d1e0d0(void *a1, uint16_t a2);
-uint64_t sub_143d1e200(struct s_143d1e200_0 *a1, uint32_t a2, uint8_t a3);
+void sub_143d1e200(struct s_143d1e200_0 *a1, uint32_t a2, uint8_t a3);
 void sub_143d1e490(struct s_143d1e560_0 *a1, uint32_t a2);
 void sub_143d1e560(struct s_143d1e560_0 *a1, struct s_143d1e560_1 *a2, uint8_t a3, uint8_t a4);
 int8_t sub_143d1e9b0(uint32_t a1, void *a2, uint32_t a3);
@@ -223,7 +223,7 @@ void sub_143d1ed80(uint32_t a1, void *a2, void *a3, uint32_t a4);
 void sub_143d1edf0(struct s_143d1edf0_0 *a1, uint32_t a2);
 void sub_143d1ee50(struct s_143d1ee50_0 *a1);
 void sub_143d1f2b0(struct s_145299ca0_0 *a1, uint128_t a2);
-uint64_t sub_143d1f340(struct s_144ec2da0_0 *a1, uint8_t a2);
+void sub_143d1f340(struct s_144ec2da0_0 *a1, uint8_t a2);
 int8_t sub_143d1f3a0(struct s_144ec2da0_0 *a1);
 int8_t sub_143d1f3e0(struct s_144ec2f60_0 *a1, float a2, float a3, uint8_t a4, uint8_t a5, uint8_t a6);
 void sub_143d1f4b0(struct s_144ec2da0_0 *a1, uint128_t a2, uint32_t a3);
@@ -231,7 +231,7 @@ void sub_143d1f540(struct s_143d1f540_0 *a1, uint8_t a2);
 uint128_t sub_143d1f570(struct s_143d1f570_0 *a1, float a2, uint128_t a3, int32_t a4);
 float sub_143d200b0(struct s_143d200b0_0 *a1);
 void sub_143d20140(struct s_143d20140_0 *a1, uint64_t a2, struct s_143d20140_2 *a3, struct s_143d20140_3 *a4);
-void sub_143d20260(struct s_143d20260_0 *a1, uint32_t a2);
+void *sub_143d20260(struct s_143d20260_0 *a1, uint32_t a2);
 void sub_143d20450(struct s_143d20450_0 *a1);
 void sub_143d204c0(struct s_143d204c0_0 *a1);
 

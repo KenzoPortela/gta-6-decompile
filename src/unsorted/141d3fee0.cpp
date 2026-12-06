@@ -23,7 +23,7 @@ struct class_14639a6e0 *class_14639a6e0::ctor()
         *(uint8_t *)(v2 + 51) = (uint8_t)(v1 + 65) ^ *(uint8_t *)(v2 + 32);
         v1 = v1 + 1;
     } while (v1 != 18);
-    this->vt = ((struct class_14639a6e0_vtbl *)((void *)&g_146727710));
+    this->vt = (void *)&g_146727710;
     this->f0x8_32 = 0x6d5a7ea4;
     sub_141279100(this, local_25, 4);
     if (*(uint8_t *)&local_58[50] == 1) {
@@ -33,9 +33,9 @@ struct class_14639a6e0 *class_14639a6e0::ctor()
             v3 = v3 + 1;
         } while (v3 != 0);
     }
-    this->vt = ((struct class_14639a6e0_vtbl *)((void *)&g_14639a6e0));
-    sub_145af43f0(((char *)((void *)this)) + 16);
-    sub_145af4400(((char *)((void *)this)) + 24);
-    sub_145af4420(((struct s_145af4420_0 *)(((char *)((void *)this)) + 32)));
+    this->vt = (void *)&g_14639a6e0;
+    sub_145af43f0((void *)this + 16);
+    sub_145af4400((void *)this + 24);
+    sub_145af4420((void *)this + 32);
     return this;
 }

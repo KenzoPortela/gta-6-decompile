@@ -4,7 +4,7 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/141ccc3c0.h"
 
-void sub_145a1d520(void *a1)
+uint64_t sub_145a1d520(void *a1)
 {
     struct s_145a1d520_32 *v1;
     uint64_t v2, v3, v4, v5, v10;
@@ -38,6 +38,5 @@ void sub_145a1d520(void *a1)
     *(v256_u *)local_48 = v6;
     *(v256_u *)local_68 = v7;
     *(v256_u *)local_88 = v8;
-    sub_141ccc3c0(v3 + 8, v10, &local_18, v9, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), __unset(stack_48), __unset(stack_50), __unset(stack_58), __unset(stack_60), __unset(stack_68), __unset(stack_70), __unset(stack_78), __unset(stack_80));
-    return;
+    return sub_141ccc3c0(v3 + 8, v10, &local_18, v9, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), __unset(stack_48), __unset(stack_50), __unset(stack_58), __unset(stack_60), __unset(stack_68), __unset(stack_70), __unset(stack_78), __unset(stack_80));
 }

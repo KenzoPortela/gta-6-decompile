@@ -3,7 +3,7 @@
 #include "unsorted/144daa200.h"
 #include "unsorted/1400c3d00.h"
 
-void *class_146636ac0::vf24()
+void *class_146636ac0::vf24(uint64_t x1)
 {
-    return ((char *)((void *)this)) + 152;
+    return (void *)this + 152;
 }

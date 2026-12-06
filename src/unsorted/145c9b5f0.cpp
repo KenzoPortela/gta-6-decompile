@@ -23,7 +23,7 @@ void class_1461a3e80::sub_145c9b5f0()
     }
     this->f0x204_8 = this->f0x204_8 + 1;
     sub_145848230(this);
-    sub_141a2e8b0(((struct s_14052fd70_32 *)(this->f0x340_64)), this->f0x1e0_f32 + -3.0f);
+    sub_141a2e8b0(this->f0x340_64, this->f0x1e0_f32 + -3.0f);
     if (this->f0x22d_8 == 0) {
         this->sub_14597f1c0();
     }

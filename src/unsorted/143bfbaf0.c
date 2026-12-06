@@ -8,7 +8,7 @@
 int8_t sub_143bfbaf0(void)
 {
     struct s_143bfbaf0_32 *v1;
-    uint32_t v2, v5, v6, v8, v11, v12, v13;
+    uint32_t v2, v5, v6, v8, v11, v12, v13, v14;
     uint64_t v3, v10;
     void *v4, *v7, *v9;
 
@@ -44,17 +44,18 @@ int8_t sub_143bfbaf0(void)
         }
         v11 = v3 + 1;
         v12 = v2 > v11 ? v2 : v11;
+        v13 = v12 - 1;
         for (;;) {
-            if (v12 - 1 == (uint32_t)v3) {
+            if (v13 == (uint32_t)v3) {
                 v3 = v12;
                 break;
             }
-            v13 = (uint32_t)v3 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v13 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                v3 = v13;
+            v14 = (uint32_t)v3 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v14 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                v3 = v14;
                 break;
             }
-            v3 = v13;
+            v3 = v14;
         }
         if ((uint32_t)v3 == v2) {
             return 0;

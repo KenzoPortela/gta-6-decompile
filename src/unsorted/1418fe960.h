@@ -7,9 +7,8 @@ extern "C" {
 
 #define s_1418fe960_1 class_1463c0040
 
-struct class_1463c0050;
-#define s_1418fe960_1 class_1463c0040
 struct class_1463c0040;
+struct class_1463c0050;
 
 extern const v256_t g_14616ab60;
 extern const v256_t g_14616ab80;

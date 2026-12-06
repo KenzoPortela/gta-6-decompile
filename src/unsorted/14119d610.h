@@ -4,15 +4,15 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_14119d610_32 s_1407fcfe0_32
-#define s_14119d8a0_32 s_140283d30_33
+#define s_14119d8a0_32 s_140283d30_16
 #define s_14119ddf0_35 s_14004cb50_0
-#define s_14119ddf0_36 s_140003ab0_36
+#define s_14119ddf0_36 s_140001140_32
 #define s_14119ddf0_37 s_14004cb50_0
-#define s_14119ddf0_38 s_140003ab0_36
-#define s_14119ddf0_39 s_140003ab0_36
-#define s_14119ddf0_40 s_140096f50_45
+#define s_14119ddf0_38 s_140001140_32
+#define s_14119ddf0_39 s_140001140_32
+#define s_14119ddf0_40 s_140096f50_41
 #define s_14119ddf0_41 s_14004cb50_0
-#define s_14119ddf0_42 s_140003ab0_36
+#define s_14119ddf0_42 s_140001140_32
 #define s_14119ddf0_43 s_1400065c0_32
 #define s_14119ddf0_44 s_14003d350_38
 #define s_14119ddf0_45 s_14003d350_38

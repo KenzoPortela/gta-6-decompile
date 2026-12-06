@@ -21,17 +21,17 @@ void sub_145922780(uint64_t a1, struct class_1466476d0 *a2)
 struct class_1466476d0 *class_1466476d0::ctor()
 {
     ((struct class_146647b40 *)((struct class_146647b40 *)this))->ctor();
-    this->vt = ((struct class_1466476d0_vtbl *)((void *)&g_1466476d0));
+    this->vt = (void *)&g_1466476d0;
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
     this->f0x1c_64 = 0x40a000003f333333;
     this->f0x24_32 = 0x3f800000;
-    sub_145922840(((struct s_140e002e0_0 *)(((char *)((void *)this)) + 48)));
-    sub_145922870(((struct s_14276f660_0 *)(((char *)((void *)this)) + 96)));
-    sub_145922890(((struct s_14276f660_0 *)(((char *)((void *)this)) + 112)));
-    sub_145922820(((struct s_14276f660_0 *)(((char *)((void *)this)) + 128)));
-    sub_145922820(((struct s_14276f660_0 *)(((char *)((void *)this)) + 144)));
-    sub_145922820(((struct s_14276f660_0 *)(((char *)((void *)this)) + 160)));
+    sub_145922840((void *)this + 48);
+    sub_145922870((void *)this + 96);
+    sub_145922890((void *)this + 112);
+    sub_145922820((void *)this + 128);
+    sub_145922820((void *)this + 144);
+    sub_145922820((void *)this + 160);
     this->f0xb0_8 = 0;
     return this;
 }

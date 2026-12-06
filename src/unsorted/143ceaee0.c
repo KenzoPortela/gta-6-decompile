@@ -32,7 +32,7 @@ void sub_143ceaee0(uint32_t a1, struct s_143ceaee0_1 *a2, void *a3, uint8_t a4)
     if (v2 != 0) {
         v4 = sub_140350170(local_48);
         if (v4 != 0) {
-            if ((uint8_t)VCALL(v1, 1)(v1, 0x38e933fa)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x38e933fa)   != 0) {
                 VCALL(v1, 10)(v1, v4);
                 sub_14322b7e0(v1, 0);
                 local_38 = *(uint128_t *)a3;

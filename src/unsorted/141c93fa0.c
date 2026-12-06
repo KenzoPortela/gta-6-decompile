@@ -52,7 +52,8 @@ void *sub_141c93fa0(void *a1, struct s_141c93fa0_1 *a2, struct s_144f412b0_0 *a3
         v11 = *(ptr_u *)&g_14abbe2e8;
         v12 = v10 & 0x1ffff;
         v13 = *(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2));
-        if ((~v13 & v11->f0x30_32) != 0 || (v13 & 0x7fe0000) != (v10 & 0xfffe0000)) goto continue_b10;
+        if ((~v13 & v11->f0x30_32) != 0) goto continue_b10;
+        if ((v13 & 0x7fe0000) != (v10 & 0xfffe0000)) goto continue_b10;
         v14 = (void *)v11->f0x0_64;
         if (v14 == NULL) goto continue_b10;
         v15 = v14 + v12 * v11->f0x8_32;

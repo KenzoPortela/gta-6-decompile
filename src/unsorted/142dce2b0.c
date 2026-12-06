@@ -6,7 +6,7 @@
 
 void sub_142dce2b0(uint64_t a1, struct s_142dce2b0_1 *a2)
 {
-    uint64_t v1, v2, v5;
+    uint64_t v1, v2, v5, v6;
     void *v3;
     uint32_t v4;
 
@@ -27,11 +27,12 @@ void sub_142dce2b0(uint64_t a1, struct s_142dce2b0_1 *a2)
     v3 = (void *)a2->f0x8_64;
     v4 = a2->f0x4_32;
     if (v4 != 0) {
-        v5 = 0;
+        v5 = (uint64_t)v4 << 4;
+        v6 = 0;
         do {
-            sub_140164010(*(uint64_u *)(v3 + v5));
-            v5 = v5 + 16;
-        } while ((uint64_t)v4 << 4 != v5);
+            sub_140164010(*(uint64_u *)(v3 + v6));
+            v6 = v6 + 16;
+        } while (v5 != v6);
         v3 = (void *)a2->f0x8_64;
     }
     a2->f0x4_32 = 0;

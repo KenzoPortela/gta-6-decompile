@@ -7,18 +7,18 @@
 #include "unsorted/144f7b6a0.h"
 #include "unsorted/145497740.h"
 
-void class_1461dd890::vf9()
+int32_t class_1461dd890::vf9()
 {
     uint128_t xmm0;
     uint128_t v1;
     uint64_t v2;
 
     if ((uint8_t)sub_140c18ac0(this) != 0) {
-        ((void (*)(FD_ANYARGS))sub_145497740)(this,   &xmm0);
+        sub_145497740(this,   &xmm0);
     }
     v1 = insert128(xmm0, as_u32((float)(int64_t)(uint64_t)this->f0x58_32 * 0.05f), 0, 32);
     v2 = this->vt->vf5(this, v1);
-    sub_1405daf30(((struct class_1461dcdf0 *)(this)), (uint16_t)v2, v1); return;
+    return sub_1405daf30(this, (uint16_t)v2, v1);
 }
 
 int8_t sub_140c18ac0(struct class_1461dd890 *a1)

@@ -7,47 +7,50 @@
 #include "unsorted/14230fa60.h"
 #include "unsorted/14515bfa0.h"
 
-void class_146638f90__vf3(struct class_146638f90 *self, struct s_14515bec0_1 *a2)
+struct class_146638f90 *class_146638f90__vf3(void *a1, struct s_14515bec0_1 *a2)
 {
     uint64_t v1, v2;
-    void *v3, *v5, *v9;
+    void *v3, *v6, *v10;
     uint32_t v4;
-    struct s_14515bec0_32 *v6, *v7;
-    uint8_t v8;
+    struct class_14663bde0 *v5;
+    struct s_14515bec0_32 *v7, *v8;
+    uint8_t v9;
+    struct class_14663bde0 *v11;
 
-    v1 = (uint64_t)self->vt->vf0;
+    v1 = *(uint64_u *)*(uint64_u *)a1;
     if (v1 != (uint64_t)class_146638f90__deleting_dtor) {
-        ((fn_t)v1)(self, 0);
+        ((fn_t)v1)(a1, 0);
     } else {
-        self->vt = (void *)&g_146638f90;
-        v2 = self->f0x90_64;
+        *(ptr_u *)a1 = (void *)&g_146638f90;
+        v2 = *(uint64_u *)(a1 + 144);
         if (((uint8_t)v2 & 1) != 0) {
             v3 = (void *)(v2 & 0xfffffffffffffffe);
-            v4 = *(uint32_u *)v3;
-            *(uint32_u *)v3 = v4 - 1;
+            v4 = atomic_add32((uint64_t)v3, 0xffffffff);
             if (v4 == 1) {
                 v5 = *(ptr_u *)&g_14abcc310;
-                VCALL(v5, 12)(v5, v3);
+                v5->vt->vf12__purecall(v5, v3);
             }
         }
-        self->vt = (void *)&g_14663fbb0;
-        if (self->f0x40_64 != 0) {
-            sub_14515bfa0((void *)self + 64);
+        *(ptr_u *)a1 = (void *)&g_14663fbb0;
+        v6 = a1 + 64;
+        if (*(uint64_u *)v6 != 0) {
+            sub_14515bfa0(v6);
         }
     }
-    v6 = (struct s_14515bec0_32 *)a2->f0x0_64;
-    if (v6 != NULL) {
+    v7 = (struct s_14515bec0_32 *)a2->f0x0_64;
+    if (v7 != NULL) {
         do {
-            v7 = (struct s_14515bec0_32 *)v6->f0x6f20_64;
-            v8 = ((uint64_t)&v6->f0x6f20_64 > (uint64_t)self) & ((uint64_t)v6 <= (uint64_t)self);
-            v6 = v7;
-        } while (((v6 != NULL) & (v8 ^ 1)) != 0);
-        if (v8 != 0) {
-            self->vt = (void *)a2->f0x18_64;
-            a2->f0x18_64 = (uint64_t)self;
-            return;
+            v8 = (struct s_14515bec0_32 *)v7->f0x6f20_64;
+            v9 = ((uint64_t)&v7->f0x6f20_64 > (uint64_t)a1) & ((uint64_t)v7 <= (uint64_t)a1);
+            v7 = v8;
+        } while (((v7 != NULL) & (v9 ^ 1)) != 0);
+        if (v9 != 0) {
+            v10 = (void *)a2->f0x18_64;
+            *(ptr_u *)a1 = v10;
+            a2->f0x18_64 = (uint64_t)a1;
+            return (struct class_146638f90 *)v10;
         }
     }
-    v9 = *(ptr_u *)&g_14abcc310;
-    VCALL(v9, 12)(v9, self); return;
+    v11 = *(ptr_u *)&g_14abcc310;
+    return v11->vt->vf12__purecall(v11, a1);
 }

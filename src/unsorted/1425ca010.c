@@ -6,7 +6,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144fefc30.h"
 
-void sub_1425ca010(void)
+int32_t sub_1425ca010(void)
 {
     uint64_t v1, v2, v3, v4;
 
@@ -37,5 +37,5 @@ void sub_1425ca010(void)
     sub_144fefc30(&g_14980fa50);
     sub_144fefc30(&g_14980fa4c);
     sub_144fefc30(&g_14980fa48);
-    sub_144fefc30(&g_14980fa44); return;
+    return sub_144fefc30(&g_14980fa44);
 }

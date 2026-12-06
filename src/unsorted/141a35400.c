@@ -4,6 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/14001ae10.h"
 #include "unsorted/1400b28f0.h"
+#include "unsorted/1401d85a0.h"
 #include "unsorted/140c485f0.h"
 #include "unsorted/140dd4cc0.h"
 #include "unsorted/141a35550.h"
@@ -15,6 +16,7 @@ void sub_141a35400(struct s_141a35400_0 *a1, struct s_141a35400_1 *a2, struct s_
 {
     uint64_t v1, v3;
     uint128_t v2;
+    uint8_t v4;
     uint8_t local_58[56];
 
     v1 = a2->f0x20_64;
@@ -34,10 +36,11 @@ void sub_141a35400(struct s_141a35400_0 *a1, struct s_141a35400_1 *a2, struct s_
         v3 = a3->f0x0_64;
         *(uint32_u *)&local_58[20] = (uint32_t)(v3 >> 32);
         *(uint32_u *)&local_58[24] = v3;
-        *(uint8_t *)&local_58[28] = a1->f0x4381_8;
+        v4 = a1->f0x4381_8;
+        *(uint8_t *)&local_58[28] = v4;
         *(ptr_u *)&local_58[32] = (void *)a1 + 16;
         *(uint128_u *)&local_58[40] = *(uint128_u *)((void *)a2 + 16);
-        ((void (*)(FD_ANYARGS))sub_141a354d0)(local_58, a1->f0x43b8_64,   &v2);
+        sub_141a354d0(local_58, a1->f0x43b8_64, v4,   &v2);
     }
     a3->f0x8_32 = v2;
     return;

@@ -9,7 +9,7 @@ int8_t class_146311690::vf108()
     struct s_142a40e40_32 *v1;
     uint8_t v2;
 
-    v1 = (struct s_142a40e40_32 *)sub_1419db280(((void *)(this->f0xe8_64)));
+    v1 = (struct s_142a40e40_32 *)sub_1419db280(this->f0xe8_64);
     if (v1 == NULL) {
         v2 = 1;
     } else if (v1->f0x20_32 == 0) {

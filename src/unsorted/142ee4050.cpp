@@ -19,14 +19,14 @@ int8_t sub_142ee4050(struct s_142ee4050_0 *a1, void *a2, uint32_t a3)
     struct s_142ee4050_34 *v5;
     struct s_142ee4050_35 *v6;
 
-    v1 = ((struct s_1400b2cf0_1 *)(*(ptr_u *)(a1->f0x78_64 + 40)));
+    v1 = *(ptr_u *)(a1->f0x78_64 + 40);
     v2 = v1->f0x118_16;
     v3 = (void *)v1->f0x110_64;
     v4 = (uint32_t)sub_140540ca0(v3, v2, a3);
     if (((v4 < v2) & (v4 != -1)) != 1) {
         return 0;
     }
-    v5 = ((struct s_142ee4050_34 *)(*(ptr_u *)(((char *)(v3)) + ((uint64_t)v4 << 3))));
+    v5 = *(ptr_u *)(v3 + ((uint64_t)v4 << 3));
     if (v5 == NULL) {
         return 0;
     }
@@ -34,7 +34,7 @@ int8_t sub_142ee4050(struct s_142ee4050_0 *a1, void *a2, uint32_t a3)
         v6 = (struct s_142ee4050_35 *)v5->f0x10_64;
         v7 = v6->f0x8_32;
         if (v7 != 0) {
-            v6 = (struct s_142ee4050_35 *)sub_140531750(((struct class_146396d00 *)(((char *)(a2)) + 400)), v7);
+            v6 = (struct s_142ee4050_35 *)sub_140531750(a2 + 400, v7);
             if ((uint8_t)(uint64_t)v6 != 0) {
                 return 0;
             }
@@ -58,11 +58,11 @@ int8_t sub_142ee40e0(struct s_1452206a0_0 *a1, struct s_142ee40e0_1 *a2)
         return 1;
     }
     ((struct class_146300e48 *)((struct class_146300e48 *)local_38))->ctor_23();
-    if ((uint8_t)sub_1452206a0(a1, ((struct s_140050480_35 *)(local_38))) == 0) {
+    if ((uint8_t)sub_1452206a0(a1, local_38) == 0) {
         return 0;
     }
     v2 = a2->f0x20_32;
-    v3 = (struct s_142ee40e0_33 *)sub_1403744e0(((void *)(*(uint64_u *)&local_38[8])));
+    v3 = (struct s_142ee40e0_33 *)sub_1403744e0(*(uint64_u *)&local_38[8]);
     v4 = (void *)v3->f0x8_64;
     v5 = v3->f0x4_32;
     if (v5 == 0) {
@@ -74,11 +74,11 @@ int8_t sub_142ee40e0(struct s_1452206a0_0 *a1, struct s_142ee40e0_1 *a2)
             if (v7 == 4) {
                 return 0;
             }
-            v6 = ((char *)(v6)) + 4;
+            v6 = v6 + 4;
             v7 = v7 - 4;
         }
     }
-    v1 = ((struct s_142ee4050_35 *)(((char *)(v4)) + ((uint64_t)v5 << 2)));
+    v1 = v4 + ((uint64_t)v5 << 2);
     if (v6 != v1) {
         return 1;
     }

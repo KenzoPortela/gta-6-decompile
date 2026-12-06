@@ -43,7 +43,7 @@ int32_t sub_14315b550(struct class_1463cdd30 *a1, uint8_t a2)
             sub_144eda530(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);
             return v2;
         }
-        ((void (*)(FD_ANYARGS))sub_140646f60)(v1,   &v3);
+        sub_140646f60(v1,   &v3);
         v4 = v1->f0x480_f32;
         if (a2 != 0) {
             local_a1 = 0;

@@ -10,16 +10,18 @@
 #include "unsorted/1443d5910.h"
 #include "unsorted/14530d380.h"
 
-void sub_14598a920(struct class_1465fb480 *a1)
+uint64_t sub_14598a920(struct class_1465fb480 *a1)
 {
+    uint64_t v1;
+
     ((struct class_1465fb480 *)(a1))->vf2();
     sub_141c93550(a1);
     sub_14530d570();
     sub_14598a960();
     sub_14530d570();
-    sub_14598a9e0();
+    v1 = sub_14598a9e0();
     *(uint8_t *)&g_149ce48c8 = 1;
-    return;
+    return v1;
 }
 
 void sub_14598a960(void)
@@ -43,10 +45,13 @@ void sub_14598a9c0(struct s_14598a9c0_0 *a1, uint64_t a2)
     return;
 }
 
-void sub_14598a9e0(void)
+uint64_t sub_14598a9e0(void)
 {
-    if ((uint8_t)sub_14598a9a0() == 0) {
-        return;
+    uint64_t v1;
+
+    v1 = sub_14598a9a0();
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
-    ((fn_t)*(uint64_u *)(*(uint64_u *)&g_1498cc0f0 + 104))(&g_1498cc0f0, sub_1443d7c20); return;
+    return ((fn_t)*(uint64_u *)(*(uint64_u *)&g_1498cc0f0 + 104))(&g_1498cc0f0, sub_1443d7c20);
 }

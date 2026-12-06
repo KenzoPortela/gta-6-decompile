@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/14336d610.h"
 #include "unsorted/140007210.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/140080df0.h"
 #include "unsorted/1400c8190.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/140229980.h"
 #include "unsorted/1404f3640.h"
 #include "unsorted/1407b2650.h"
@@ -26,7 +26,7 @@
 #include "unsorted/144f3e760.h"
 #include "unsorted/14516b710.h"
 
-float sub_14336d610(struct s_14336d610_0 *a1, uint8_t a2, void *a3)
+void sub_14336d610(struct s_14336d610_0 *a1, uint8_t a2, void *a3)
 {
     uint8_t v1;
     struct s_14336d610_32 *v2;
@@ -34,7 +34,7 @@ float sub_14336d610(struct s_14336d610_0 *a1, uint8_t a2, void *a3)
     struct s_14336d610_34 *v4;
     struct s_14336d610_35 *v5;
     struct s_14336d610_36 *v6;
-    uint64_t v7, v12, v23, v29, v31, v32, v34, v35;
+    uint64_t v7, v12, v23, v29, v31, v32, v33, v35, v36, v37;
     struct s_14336d610_44 *v8;
     struct s_14336d610_45 *v9;
     struct s_14336d610_46 *v10;
@@ -44,7 +44,7 @@ float sub_14336d610(struct s_14336d610_0 *a1, uint8_t a2, void *a3)
     struct s_14336d610_50 *v15;
     v256_t v16, v21;
     void *v17;
-    uint32_t v18, v30, v33;
+    float v18;
     int32_t v19;
     struct s_14336d610_39 *v20;
     struct s_14336d610_40 *v22;
@@ -53,6 +53,7 @@ float sub_14336d610(struct s_14336d610_0 *a1, uint8_t a2, void *a3)
     struct s_144f3ea40_0 *v26;
     struct s_14336d610_43 *v27;
     struct s_14336d610_49 *v28;
+    uint32_t v30, v34;
     uint8_t local_34[4];
     uint8_t local_30[4];
     uint8_t local_2c[4];
@@ -120,7 +121,7 @@ float sub_14336d610(struct s_14336d610_0 *a1, uint8_t a2, void *a3)
                             a1->f0x60_32 = *(uint32_u *)(v15->f0x28_64 + 192);
                             a1->f0x88_32 = (uint32_t)sub_14390a440(v14, (void *)a1 + 384, v17, (void *)a1 + 100, (void *)a1 + 128, (void *)a1 + 132);
                         }
-                        v18 = as_u32(v2->f0x28_f32 - a1->f0x5c_f32);
+                        v18 = v2->f0x28_f32 - a1->f0x5c_f32;
                         goto L_b41;
                     }
                     v19 = a1->f0x84_32;
@@ -138,7 +139,7 @@ float sub_14336d610(struct s_14336d610_0 *a1, uint8_t a2, void *a3)
                         a1->f0x170_64 = v23;
                         a1->f0x8c_32 = (uint32_t)sub_14390a1e0(v14, (uint32_t)v19, (void *)a1 + 1408, (void *)a1 + 1920, local_2c, local_30, local_34);
                     }
-                    v18 = as_u32(v2->f0x28_f32 - a1->f0x5c_f32);
+                    v18 = v2->f0x28_f32 - a1->f0x5c_f32;
                     goto L_b34;
                 }
             }
@@ -161,33 +162,35 @@ float sub_14336d610(struct s_14336d610_0 *a1, uint8_t a2, void *a3)
             __unreachable();
         }
     }
-    v18 = as_u32(v2->f0x28_f32 - a1->f0x5c_f32);
+    v18 = v2->f0x28_f32 - a1->f0x5c_f32;
     if (a2 == 1) {
     L_b34:
         v30 = a1->f0x8c_32;
         if (v30 == 0) {
-            return as_f32(v18);
+            return;
         }
-        v31 = 0;
+        v31 = (uint64_t)v30 << 4;
+        v32 = 0;
         do {
-            v32 = (uint64_t)a1 + v31 + 1416;
-            *(float_u *)v32 = as_f32(v18) + *(float_u *)v32;
-            v31 = v31 + 16;
-        } while ((uint64_t)v30 << 4 != v31);
-        return as_f32(v18);
+            v33 = (uint64_t)a1 + v32 + 1416;
+            *(float_u *)v33 = v18 + *(float_u *)v33;
+            v32 = v32 + 16;
+        } while (v31 != v32);
+        return;
     }
 L_b41:
-    v33 = a1->f0x88_32;
-    if (v33 == 0) {
-        return as_f32(v18);
+    v34 = a1->f0x88_32;
+    if (v34 == 0) {
+        return;
     }
-    v34 = 0;
+    v35 = (uint64_t)v34 << 4;
+    v36 = 0;
     for (;;) {
-        v35 = (uint64_t)a1 + v34 + 392;
-        *(float_u *)v35 = as_f32(v18) + *(float_u *)v35;
-        v34 = v34 + 16;
-        if ((uint64_t)v33 << 4 == v34) {
-            return as_f32(v18);
+        v37 = (uint64_t)a1 + v36 + 392;
+        *(float_u *)v37 = v18 + *(float_u *)v37;
+        v36 = v36 + 16;
+        if (v35 == v36) {
+            return;
         }
     }
 }

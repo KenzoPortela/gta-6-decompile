@@ -4,17 +4,19 @@
 #include "unsorted/14014ca70.h"
 #include "unsorted/14116c150.h"
 
-void sub_143d48ed0(void *a1)
+uint64_t sub_143d48ed0(void *a1)
 {
     uint32_t v1;
-    struct s_14116c150_0 *v2;
+    uint64_t v2;
+    struct s_14116c150_0 *v3;
 
     v1 = *(uint32_u *)a1;
+    v2 = (uint16_t)v1;
     if ((uint16_t)v1 < *(uint16_u *)&g_14a951d10) {
-        v2 = *(ptr_u *)(*(uint64_u *)&g_14a951d08 + ((uint64_t)(uint16_t)v1 << 3));
-        if (v2 != NULL) {
-            sub_14116c150(v2, v1); return;
+        v3 = *(ptr_u *)(*(uint64_u *)&g_14a951d08 + (v2 << 3));
+        if (v3 != NULL) {
+            return sub_14116c150(v3, v1);
         }
     }
-    return;
+    return v2;
 }

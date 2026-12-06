@@ -15,9 +15,9 @@ void sub_143998510(struct s_143998510_0 *a1)
     struct s_143998510_33 *v3;
     uint8_t v4;
     void *v6;
-    uint64_t v7, v10;
-    struct s_143998510_34 *v8;
-    struct s_143998510_35 *v9;
+    uint64_t v7, v8, v11;
+    struct s_143998510_34 *v9;
+    struct s_143998510_35 *v10;
 
     v1 = *(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156);
     v2 = (struct s_143998510_32 *)sub_145162130(v1);
@@ -35,19 +35,20 @@ void sub_143998510(struct s_143998510_0 *a1)
         return;
     }
     v6 = (void *)v2->f0x30_64;
-    v7 = 0;
+    v7 = (uint64_t)v5 << 3;
+    v8 = 0;
     do {
-        v8 = *(ptr_u *)(v6 + v7);
-        v9 = (struct s_143998510_35 *)v8->f0xe0_64;
-        if (v9 == NULL) goto continue_b11;
+        v9 = *(ptr_u *)(v6 + v8);
+        v10 = (struct s_143998510_35 *)v9->f0xe0_64;
+        if (v10 == NULL) goto continue_b11;
         if (a1->f0x3b9_8 != 1) {
-            v10 = (__clobbered_rdx & 0xffffffffffffff00) | (((v9->f0x9a_8 & 8) == 0) ^ v4);
+            v11 = (__clobbered_rdx & 0xffffffffffffff00) | (((v10->f0x9a_8 & 8) == 0) ^ v4);
         } else {
-            v10 = (__clobbered_rdx & 0xffffffffffffff00) | a1->f0x3ba_8;
+            v11 = (__clobbered_rdx & 0xffffffffffffff00) | a1->f0x3ba_8;
         }
-        sub_1450436f0(v8, v10);
+        sub_1450436f0(v9, v11);
     continue_b11:
-        v7 = v7 + 8;
-    } while ((uint64_t)v5 << 3 != v7);
+        v8 = v8 + 8;
+    } while (v7 != v8);
     return;
 }

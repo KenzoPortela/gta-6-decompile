@@ -1,33 +1,31 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1457c0bd0.h"
+#include "unsorted/14016d020.h"
 
-uint64_t sub_1457c0bd0(void *a1, struct s_1457c0bd0_1 *a2)
+void sub_1457c0bd0(void *a1, struct s_1457c0bd0_1 *a2)
 {
-    void *v1;
-    uint32_t v2, v3;
+    struct s_1457c0bd0_32 *v1;
+    uint32_t v2;
 
-    v1 = (void *)a2 + 16;
-    if (a2->f0x18_64 != (uint64_t)v1) {
+    if (a2->f0x18_64 != (uint64_t)a2 + 16) {
         *(uint8_t *)a1 = 1;
-        return (uint64_t)v1;
+        return;
     }
-    v1 = (void *)a2->f0x0_64;
-    v2 = *(uint32_u *)(v1 + 16) & 0x1f;
+    v1 = (struct s_1457c0bd0_32 *)a2->f0x0_64;
+    v2 = v1->f0x10_32 & 0x1f;
     if (v2 == 16) {
-        if (*(uint32_u *)(v1 + 24) != 6) {
-            return (uint64_t)v1;
+        if (v1->f0x18_32 != 6) {
+            return;
         }
     } else {
         if (v2 != 15) {
-            return (uint64_t)v1;
+            return;
         }
-        v3 = *(uint32_u *)(v1 + 24) & 0xfffffffe;
-        if (v3 != 12) {
-            return v3;
+        if ((v1->f0x18_32 & 0xfffffffe) != 12) {
+            return;
         }
-        v1 = (void *)(uint64_t)v3;
     }
     *(uint8_t *)a1 = 1;
-    return (uint64_t)v1;
+    return;
 }

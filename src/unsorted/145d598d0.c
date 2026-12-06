@@ -26,7 +26,8 @@ void *sub_145d598d0(struct class_146404350 *a1, uint8_t a2)
     uint64_t v2, v3, v7;
     struct s_140e5ba30_1 *v4;
     uint32_t v5, v8;
-    void *v6, *v9;
+    void *v6;
+    struct class_14665a9a0 *v9;
     uint8_t local_e0[5];
     uint8_t local_d8[100];
 
@@ -78,6 +79,6 @@ void *sub_145d598d0(struct class_146404350 *a1, uint8_t a2)
     *(uint32_u *)&local_d8[72] = 8000;
     *(uint32_u *)&local_d8[64] = v5;
     *(uint32_u *)&local_d8[96] = *(uint32_u *)&local_d8[96] | 0x200041;
-    v9 = (void *)sub_14040c660(v1, local_d8);
-    return v9;
+    v9 = (struct class_14665a9a0 *)sub_14040c660(v1, local_d8);
+    return (void *)v9;
 }

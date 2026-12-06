@@ -15,16 +15,16 @@ uint64_t sub_1457c7350(struct s_1457c7350_0 *a1)
     uint64_t v2;
 
     if (a1->f0x48_32 == 1) {
-        sub_1441d2f40(((struct s_140005030_32 *)(((char *)((void *)a1)) + 72)));
+        sub_1441d2f40((void *)a1 + 72);
     }
     a1->f0x4c_32 = 0;
     a1->f0x48_32 = 0;
     sub_144f1fc30(a1);
-    sub_144f1fbc0(((char *)((void *)a1)) + 8);
-    v1 = ((char *)((void *)a1)) + 80;
-    v2 = sub_14180fee0(((struct s_14003ac60_0 *)(v1)));
+    sub_144f1fbc0((void *)a1 + 8);
+    v1 = (void *)a1 + 80;
+    v2 = sub_14180fee0(v1);
     ((struct class_1463a01e0 *)((struct class_1463a01e0 *)v1))->vf30();
-    *(uint128_u *)(((char *)((void *)a1)) + 172) = 0;
+    *(uint128_u *)((void *)a1 + 172) = 0;
     a1->f0xf4_8 = 1;
     return v2;
 }

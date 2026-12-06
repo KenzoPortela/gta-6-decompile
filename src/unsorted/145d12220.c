@@ -9,9 +9,9 @@ void sub_145d12220(struct s_145d12220_0 *a1)
 {
     uint32_t v1, v2, v3, v5, v6, v7, v8;
     void *v4;
-    uint64_t v9, v10, v12, v13, v15;
-    struct s_141984f30_0 *v11;
-    struct s_141984f30_0 *v14;
+    uint64_t v9, v10, v11, v13, v14, v16;
+    struct s_141984f30_0 *v12;
+    struct s_141984f30_0 *v15;
 
     v1 = a1->f0x4_32;
     if (v1 == 0) {
@@ -28,11 +28,12 @@ void sub_145d12220(struct s_145d12220_0 *a1)
             v7 = v2;
             v8 = v3;
         } else {
-            v9 = 16;
+            v9 = (uint64_t)v6 * 0xfffffffffffff2d0;
+            v10 = 16;
             for (;;) {
-                sub_141984f30((void *)a1 + v9);
-                if ((uint64_t)v6 * 0xfffffffffffff2d0 + v9 != -3360) {
-                    v9 = v9 + 3376;
+                sub_141984f30((void *)a1 + v10);
+                if (v9 + v10 != -3360) {
+                    v10 = v10 + 3376;
                 } else {
                     break;
                 }
@@ -41,24 +42,24 @@ void sub_145d12220(struct s_145d12220_0 *a1)
             v8 = a1->f0x0_32;
         }
         if (v7 != v8) {
-            v10 = (uint64_t)v7 * 3376;
-            v11 = v4 + v10;
-            v12 = (uint64_t)v8 * 3376 - v10;
+            v11 = (uint64_t)v7 * 3376;
+            v12 = v4 + v11;
+            v13 = (uint64_t)v8 * 3376 - v11;
             do {
-                sub_141984f30(v11);
-                v11 = (void *)v11 + 3376;
-                v12 = v12 - 3376;
-            } while (v12 != 0);
+                sub_141984f30(v12);
+                v12 = (void *)v12 + 3376;
+                v13 = v13 - 3376;
+            } while (v13 != 0);
         }
     } else {
-        v13 = (uint64_t)v2 * 3376;
-        v14 = v4 + v13;
-        v15 = (uint64_t)v5 * 3376 - v13;
+        v14 = (uint64_t)v2 * 3376;
+        v15 = v4 + v14;
+        v16 = (uint64_t)v5 * 3376 - v14;
         do {
-            sub_141984f30(v14);
-            v14 = (void *)v14 + 3376;
-            v15 = v15 - 3376;
-        } while (v15 != 0);
+            sub_141984f30(v15);
+            v15 = (void *)v15 + 3376;
+            v16 = v16 - 3376;
+        } while (v16 != 0);
     }
     a1->f0x4_32 = 0;
     a1->f0x8_64 = 0;

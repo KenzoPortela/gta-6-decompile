@@ -22,8 +22,8 @@ void sub_145b45fd0(void)
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     sub_141c86590(local_20, 0x7deb7a6f, 0);
     v1 = *(ptr_u *)&g_149844898;
-    sub_1413ec8b0(sub_141549b40(v1->f0x628_32, v1->f0x630_64, 0x84ffd3e5), 1);
+    sub_1413ec8b0(sub_141549b40(v1->f0x628_32, v1->f0x630_64, 0x84ffd3e5), 1, 229);
     v2 = *(ptr_u *)&g_149844898;
-    sub_1413ec8b0(sub_141549b40(v2->f0x628_32, v2->f0x630_64, 0xa599b5cb), 1);
+    sub_1413ec8b0(sub_141549b40(v2->f0x628_32, v2->f0x630_64, 0xa599b5cb), 1, 203);
     return;
 }

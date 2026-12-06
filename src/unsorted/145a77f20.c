@@ -32,11 +32,11 @@ void sub_145a77f30(struct s_145a77f30_0 *a1, void *a2, uint32_t a3)
     if ((uint16_t)a3 == 0xffff) {
         return;
     }
-    if ((uint8_t)VCALL(a2, 116)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 116))(a2)   == 0) {
         return;
     }
     v1 = a3;
-    v2 = (uint32_t)VCALL(a2, 93)(a2, v1);
+    v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 93))(a2, v1);
     v3 = (struct s_1409df920_2 *)sub_144f97130((int64_t)v2);
     v4 = VCALL(a2, 100)(a2, v1);
     if (v4 != -1) {
@@ -60,7 +60,7 @@ void sub_145a77f30(struct s_145a77f30_0 *a1, void *a2, uint32_t a3)
     }
     sub_140107cf0(local_d0, local_b8, 0);
     if (v3 != NULL) {
-        sub_144d9c130(v3);
+        sub_144d9c130(v3, 1);
     }
     return;
 }

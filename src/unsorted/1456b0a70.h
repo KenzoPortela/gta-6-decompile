@@ -74,7 +74,7 @@ void sub_1456b0b70(void);
 void sub_1456b0c00(void);
 struct s_1456b0ca0_0 *sub_1456b0ca0(struct s_1456b0ca0_0 *a1);
 void sub_1456b0cc0(void);
-int32_t sub_1456b0e50(void);
+void sub_1456b0e50(void);
 void sub_1456b0ef0(void);
 
 #ifdef __cplusplus

@@ -21,8 +21,8 @@
 
 void sub_1409aec40(struct s_1409aec40_0 *a1, uint64_t a2)
 {
-    uint32_t v1, v7, v10, v11, v21, v25, v26, v27, v28;
-    uint8_t v2, v4, v8, v20, v29;
+    uint32_t v1, v7, v10, v11, v21, v25, v26, v27, v28, v29;
+    uint8_t v2, v4, v8, v20, v30;
     uint64_t v3, v14;
     struct s_1409aec40_34 *v5;
     struct s_1409aec40_35 *v6;
@@ -146,15 +146,16 @@ void sub_1409aec40(struct s_1409aec40_0 *a1, uint64_t a2)
     }
 L_b35:
     v27 = a1->f0x64_32;
-    v28 = ((v11 ^ v27) & 0x20) ^ ((v27 & 0xffffffbf) | (uint8_t)(v8 << 6)) ^ (((v10 ^ v27) & 0x10) | (v27 & 0x80));
-    a1->f0x64_32 = v28;
-    v29 = (uint8_t)sub_143ae2650(v28);
-    if (((v4 == v29) & (v2 ^ 1)) == 0) {
+    v28 = v27 & 0x80;
+    v29 = ((v11 ^ v27) & 0x20) ^ ((v27 & 0xffffffbf) | (uint8_t)(v8 << 6)) ^ (((v10 ^ v27) & 0x10) | v28);
+    a1->f0x64_32 = v29;
+    v30 = (uint8_t)((int32_t (*)(FD_ANYARGS))sub_143ae2650)(v29, (uint8_t)v28);
+    if (((v4 == v30) & (v2 ^ 1)) == 0) {
         *(ptr_u *)local_f8 = a1;
         *(uint8_t *)&local_f8[8] = v2;
         *(ptr_u *)local_e8 = local_f8;
         *(ptr_u *)&local_e8[8] = (void *)sub_143ae2670;
-        *(uint8_t *)&local_f8[9] = v29;
+        *(uint8_t *)&local_f8[9] = v30;
         *(ptr_u *)&local_e8[16] = (void *)sub_1408d04c0;
         *(ptr_u *)&local_e8[24] = (void *)sub_140004380;
         sub_1402e5b80(6, local_e8);

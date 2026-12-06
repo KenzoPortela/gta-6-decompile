@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/142d30900.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/140114490.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/14025d7f0.h"
 #include "unsorted/1402eb9d0.h"
 #include "unsorted/144da10f0.h"
@@ -57,11 +57,11 @@ int32_t sub_142d30900(uint64_t a1, struct s_142d30900_1 *a2)
     if (sub_145203960(v9, v10, 218, 1) != 0) {
         return 0;
     }
+    v5 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
     if (sub_145203960(v9, v10, 221, 1) != 0) {
         return 0;
     }
     v7 = sub_145203960(v9, v10, 264, 1);
-    v5 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
     if (v7 == 0) {
         return v5;
     }

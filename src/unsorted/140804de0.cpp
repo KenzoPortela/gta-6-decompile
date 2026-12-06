@@ -16,7 +16,7 @@ struct class_14647cd10 *class_14647cd10::ctor(uint64_t a2)
     this->f0x50_8 = this->f0x50_8 & 0xc0;
     v1 = (struct s_140804de0_32 *)this->f0x30_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 0)(v1, 0x64156488)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0x64156488)   != 0) {
             this->f0x48_64 = (uint64_t)v1;
             v1->f0x100_8 = 1;
             return this;

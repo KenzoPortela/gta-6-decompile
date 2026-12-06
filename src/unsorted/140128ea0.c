@@ -3,7 +3,7 @@
 #include "unsorted/140128ea0.h"
 #include "unsorted/140067d10.h"
 
-int32_t sub_140128ea0(struct s_140128ea0_0 *a1)
+void sub_140128ea0(struct s_140128ea0_0 *a1)
 {
     uint32_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14;
 
@@ -36,5 +36,5 @@ int32_t sub_140128ea0(struct s_140128ea0_0 *a1)
     a1->f0x218_32 = v14;
     a1->f0x218_32 = ((-(int32_t)(a1->f0x229_8 != 0) ^ v1) & 0x2000) ^ v14;
     a1->f0x23f_8 = 0;
-    return v1;
+    return;
 }

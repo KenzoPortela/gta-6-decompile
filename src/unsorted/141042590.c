@@ -175,7 +175,7 @@ void *sub_141042870(uint32_t a1)
     if (v1 != NULL) {
         v2 = (void *)v1->f0x10_64;
         if (v2 != NULL) {
-            v3 = (uint8_t)VCALL(v2, 0)(v2, 4)   != 0 ? v2 : NULL;
+            v3 = ((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 4)   != 0 ? v2 : NULL;
             return v3;
         }
     }

@@ -5,6 +5,8 @@
 
 void sub_1403280a0(struct s_1403280a0_0 *a1)
 {
-    a1->f0x1dc_16 = a1->f0x1dc_16 + 1;
+    uint16_t v1;
+
+    v1 = atomic_add16((uint64_t)&a1->f0x1dc_16, 1);
     return;
 }

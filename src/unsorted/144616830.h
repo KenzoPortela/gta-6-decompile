@@ -60,12 +60,12 @@ extern const uint8_t g_146641b70[];
 extern uint64_t g_146d46d78;
 extern uint64_t g_146d46ee0;
 
-void sub_144616830(void);
+struct class_146641b70 *sub_144616830(void);
 void sub_144616860(uint64_t a1, struct class_146641b70 *a2);
 struct class_14659e650 *class_146641b70__vf1(void);
 void sub_144616960(struct s_144616960_0 *a1);
 struct class_14659e650 *sub_1446169c0(void);
-void sub_1446169d0(void);
+struct s_144616a20_0 *sub_1446169d0(void);
 void sub_144616a00(uint64_t a1, struct s_144616a20_0 *a2);
 void sub_144616a10(uint64_t a1, struct s_144616960_0 *a2);
 struct s_144616a20_0 *sub_144616a20(struct s_144616a20_0 *a1);

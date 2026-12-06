@@ -4,12 +4,12 @@
 #include "unsorted/140eec590.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142885a80(void)
+struct s_142885a80_16 *sub_142885a80(void)
 {
-    struct s_142885a80_32 *v1;
+    struct s_142885a80_16 *v1;
     v256_t v2;
 
-    v1 = (struct s_142885a80_32 *)sub_144d9c160(160);
+    v1 = (struct s_142885a80_16 *)sub_144d9c160(160, 16);
     if (v1 != NULL) {
         v1->f0x0_64 = 0x1d632ba1;
         *(uint128_t *)((void *)v1 + 16) = 0;
@@ -25,5 +25,5 @@ void sub_142885a80(void)
         v1->f0x90_64 = 0;
         v1->f0x80_32 = 0;
     }
-    return;
+    return v1;
 }

@@ -47,7 +47,7 @@ void sub_141ff7a50(struct s_141ff7a50_0 *a1)
     if (v4 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v4, 3)(v4)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 3))(v4)   == 0) {
         return;
     }
     v5 = (struct s_141ff7a50_33 *)a1->f0x258_64;

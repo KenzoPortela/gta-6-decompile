@@ -25,7 +25,7 @@ int32_t sub_14211acd0(int32_t a1, void *a2, float a3, struct s_141478990_1 *a4, 
         do {
             v5 = (void *)a5;
             local_98 = *(uint128_t *)a2;
-            ((void (*)(FD_ANYARGS))sub_141478990)(&local_98, a4, v5, &local_a8, &local_b8,   &v6);
+            sub_141478990(&local_98, a4, v5, &local_a8, &local_b8,   &v6);
             if (a3 >= as_f32((uint32_t)v6)) {
                 v7 = local_b8;
                 v8 = (int32_t)v1;

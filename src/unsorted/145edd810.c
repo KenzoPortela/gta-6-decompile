@@ -44,7 +44,7 @@ int8_t class_14641a910__vf0(struct class_14641a910 *self, void *a2, struct s_145
         } else if (v9 != (uint64_t)sub_1452617d0) {
             ((fn_t)v9)((uint32_t)v5, a3,   &rax);
         } else {
-            ((uint64_t (*)(FD_ANYARGS))sub_1452617d0)((uint32_t)v5, a3, v4, a4,   &rax);
+            sub_1452617d0((uint32_t)v5, a3, v4, a4,   &rax);
         }
     }
     if (*(uint8_t *)(v6 + 278) != 1) {

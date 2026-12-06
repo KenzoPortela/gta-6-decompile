@@ -100,7 +100,7 @@ void class_14639fcd0::vf6(uint64_t a2, struct s_14080bcf0_2 *a3, uint64_t a4)
         *(uint64_u *)local_2a8 = v1->f0x10_64;
         sub_1409e4820(((struct s_1400947e0_0 *)(&local_310)), ((struct s_1400947e0_0 *)(local_2a8)));
         v1->f0x24_8 = 1;
-        if (((uint8_t)this->vt->vf20(this)   | (uint8_t)a4) == 0) {
+        if ((((uint8_t (*)(FD_ANYARGS))this->vt->vf20)(this)   | (uint8_t)a4) == 0) {
             return;
         }
         v5 = 1;
@@ -132,16 +132,16 @@ void class_14639fcd0::vf6(uint64_t a2, struct s_14080bcf0_2 *a3, uint64_t a4)
         sub_1409e4820(((struct s_1400947e0_0 *)(&local_310)), ((struct s_1400947e0_0 *)(local_2a8)));
         if ((uint32_t)v6 != (uint32_t)sub_144f260b0(((struct s_1400947e0_0 *)(((char *)((void *)v1)) + 16)))) {
             v10 = (void *)v1->f0x8_64;
-            if ((uint8_t)VCALL(v10, 9)(v10, local_2a8)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 9))(v10, local_2a8)   == 0) {
                 v11 = (void *)v1->f0x8_64;
-                if ((uint8_t)VCALL(v11, 10)(v11)   == 0) goto L_b17;
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 10))(v11)   == 0) goto L_b17;
             }
             if ((uint32_t)v6 == 0) {
                 v5 = 0;
                 goto L_b24;
             }
             v12 = (void *)v1->f0x8_64;
-            if (((uint8_t)VCALL(v12, 10)(v12)   | (uint8_t)a4) == 0) {
+            if ((((uint8_t (*)(FD_ANYARGS))VCALL(v12, 10))(v12)   | (uint8_t)a4) == 0) {
                 return;
             }
             v5 = 0;
@@ -175,7 +175,7 @@ L_b24:
     if ((uint8_t)sub_141fe8ef0() != 0) {
         return;
     }
-    if ((uint8_t)this->vt->vf11(this)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf11)(this)   == 0) {
         return;
     }
     sub_1402c1480(this);
@@ -187,12 +187,12 @@ L_b24:
         if (*(uint32_u *)local_2a8 != 0) {
             sub_142f12540(((struct class_1467165d0 *)(local_2a8)), v1, local_310, local_318);
             v17 = *(uint64_u *)local_2a0;
-            v18 = ((struct class_146501920 *)(*(ptr_u *)&local_308[8]));
+            v18 = ((struct class_1465018d0 *)(*(ptr_u *)&local_308[8]));
             *(uint64_u *)local_2a0 = 0;
             *(uint64_u *)&local_308[8] = v17;
             if (v18 != NULL) {
                 sub_1411e2830(v18);
-                v19 = ((struct class_146501920 *)(*(ptr_u *)local_2a0));
+                v19 = ((struct class_1465018d0 *)(*(ptr_u *)local_2a0));
                 *(ptr_u *)local_2a8 = (void *)&g_1467165d0;
                 if (v19 != NULL) {
                     sub_1411e2830(v19);
@@ -213,7 +213,7 @@ L_b24:
             sub_1415046f0(((struct s_140c3f7d0_33 *)(local_2a0)), ((struct s_1414c0120_0 *)(local_1d0)));
             sub_1411e2b50(((struct s_140c3f7d0_33 *)(local_1d0)));
             *(ptr_u *)local_2b8 = (void *)&g_1467165d0;
-            v22 = ((struct class_146501920 *)(*(ptr_u *)&local_2b8[8]));
+            v22 = ((struct class_1465018d0 *)(*(ptr_u *)&local_2b8[8]));
             if (v22 != NULL) {
                 sub_1411e2830(v22);
             }
@@ -227,12 +227,12 @@ L_b24:
             VCALL(v24, 6)(v24, &local_2c0);
             ((struct class_1467165d0 *)((struct class_1467165d0 *)local_1d0))->ctor_2(local_2c0, ((uint64_t)(local_2a8)));
             v25 = *(uint64_u *)&local_1d0[8];
-            v26 = ((struct class_146501920 *)(*(ptr_u *)&local_308[8]));
+            v26 = ((struct class_1465018d0 *)(*(ptr_u *)&local_308[8]));
             *(uint64_u *)&local_1d0[8] = 0;
             *(uint64_u *)&local_308[8] = v25;
             if (v26 != NULL) {
                 sub_1411e2830(v26);
-                v27 = ((struct class_146501920 *)(*(ptr_u *)&local_1d0[8]));
+                v27 = ((struct class_1465018d0 *)(*(ptr_u *)&local_1d0[8]));
                 *(ptr_u *)local_1d0 = (void *)&g_1467165d0;
                 if (v27 != NULL) {
                     sub_1411e2830(v27);
@@ -322,12 +322,12 @@ L_b24:
         sub_144faf870(((struct class_146209118 *)(local_1d0)));
     }
     *(ptr_u *)local_308 = (void *)&g_1467165d0;
-    v47 = ((struct class_146501920 *)(*(ptr_u *)&local_308[8]));
+    v47 = ((struct class_1465018d0 *)(*(ptr_u *)&local_308[8]));
     if (v47 != NULL) {
         sub_1411e2830(v47);
     }
     *(ptr_u *)&local_2e0[8] = (void *)&g_1467165d0;
-    v48 = ((struct class_146501920 *)(*(ptr_u *)&local_2e0[16]));
+    v48 = ((struct class_1465018d0 *)(*(ptr_u *)&local_2e0[16]));
     if (v48 != NULL) {
         sub_1411e2830(v48);
     }

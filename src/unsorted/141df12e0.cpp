@@ -25,15 +25,15 @@ void class_146527878::sub_141df12e0()
     v2 = *(ptr_u *)&g_14924f8d0;
     v3 = v1;
     for (;;) {
-        v4 = ((char *)(v2)) + (uint64_t)v3 * 12;
+        v4 = v2 + (uint64_t)v3 * 12;
         if (*(uint32_u *)v4 == 0x9b8cbf7c) break;
-        v5 = *(uint32_u *)(((char *)(v4)) + 8);
+        v5 = *(uint32_u *)(v4 + 8);
         if (v5 == -1) {
             return;
         }
         v3 = v5;
     }
-    v6 = *(uint32_u *)(((char *)(v4)) + 4);
+    v6 = *(uint32_u *)(v4 + 4);
     if (v6 == -1) {
         return;
     }
@@ -46,7 +46,7 @@ void class_146527878::sub_141df12e0()
         v9 = this->f0x1caa8_32;
         if (v9 != this->f0x1caa4_32) {
             this->f0x1caa8_32 = v9 + 1;
-            v10 = ((char *)((void *)this)) + ((uint64_t)v9 << 2) + 0x1caac;
+            v10 = (void *)this + ((uint64_t)v9 << 2) + 0x1caac;
             *(uint32_u *)v10 = 0xfffffff;
             sub_144fefc00(v10, &local_18);
         }

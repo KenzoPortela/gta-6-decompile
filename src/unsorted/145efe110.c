@@ -4,12 +4,14 @@
 
 int8_t sub_145efe110(void *a1, uint64_t a2)
 {
-    struct s_145efe110_32 *v1;
+    uint64_t v1;
+    struct s_145efe110_32 *v2;
 
-    v1 = a1 + 176;
+    v1 = (a2 + 7) & 0xfffffffffffffff8;
+    v2 = a1 + 176;
     do {
-        v1 = (struct s_145efe110_32 *)v1->f0x0_64;
-        if (v1 == NULL) break;
-    } while (v1->f0x18_64 - v1->f0x10_64 < ((a2 + 7) & 0xfffffffffffffff8));
-    return v1 != NULL;
+        v2 = (struct s_145efe110_32 *)v2->f0x0_64;
+        if (v2 == NULL) break;
+    } while (v2->f0x18_64 - v2->f0x10_64 < v1);
+    return v2 != NULL;
 }

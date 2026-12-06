@@ -41,6 +41,7 @@ extern "C" {
 #define s_14329d0a0_1 s_140007b80_0
 #define s_14329d1a0_0 s_140006c10_32
 #define s_14329d1a0_32 s_140001550_32
+#define s_14329d1a0_35 s_143288fb0_37
 #define s_14329d1a0_38 s_140003a10_33
 #define s_14329d1a0_39 s_140003a10_33
 #define s_14329d1a0_40 s_140003a10_33
@@ -83,6 +84,31 @@ struct s_14329c100_39 {
     uint8_t f0x12_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14329c100_39) == 19, "");
+struct s_14329cef0_16 {
+    union {
+        struct __attribute__((packed)) {
+            uint8_t _pad_0x0[74592];
+            uint64_t f0x12360_64;
+            uint8_t _pad_0x12368[4];
+            uint8_t f0x1236c_8;
+            uint8_t _pad_0x1236d[1];
+            uint16_t f0x1236e_16;
+            uint8_t _pad_0x12370[8];
+            uint16_t f0x12378_16;
+            uint8_t _pad_0x1237a[114];
+            uint8_t f0x123ec_8;
+            uint8_t _pad_0x123ed[1];
+            uint16_t f0x123ee_16;
+            uint8_t _pad_0x123f0[304];
+            uint64_t f0x12520_64;
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad1_0x0[75042];
+            uint8_t f0x12522_8;
+        };
+    };
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14329cef0_16) == 75048, "");
 struct s_14329cef0_34 {
     uint8_t _pad_0x0[4776];
     uint64_t f0x12a8_64;
@@ -91,7 +117,9 @@ _Static_assert(sizeof(struct s_14329cef0_34) == 4784, "");
 struct s_14329cef0_35 {
     union {
         struct __attribute__((packed)) {
-            uint8_t _pad_0x0[74592];
+            uint8_t _pad_0x0[8];
+            uint8_t f0x8_8;
+            uint8_t _pad_0x9[74583];
             uint64_t f0x12360_64;
             uint8_t _pad_0x12368[4];
             uint8_t f0x1236c_8;
@@ -145,13 +173,6 @@ struct s_14329d1a0_34 {
     uint32_t f0x114_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14329d1a0_34) == 280, "");
-struct s_14329d1a0_35 {
-    uint8_t _pad_0x0[8];
-    uint8_t f0x8_8;
-    uint8_t _pad_0x9[4767];
-    uint64_t f0x12a8_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_14329d1a0_35) == 4784, "");
 
 struct class_1463ddfb0;
 struct s_14329c030_0;
@@ -164,8 +185,8 @@ extern uint8_t g_146ade730[];
 extern uint8_t g_146ade734[];
 extern uint8_t g_146ade740[];
 
-void sub_14329c020(struct s_14329c030_0 *a1);
-void sub_14329c030(struct s_14329c030_0 *a1);
+int8_t sub_14329c020(struct s_14329c030_0 *a1);
+int8_t sub_14329c030(struct s_14329c030_0 *a1);
 void sub_14329c100(struct s_14329c100_0 *a1);
 int32_t sub_14329ceb0(void);
 void sub_14329ced0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5, uint8_t a6);

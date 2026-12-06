@@ -13,11 +13,11 @@
 #include "unsorted/145473dc0.h"
 #include "unsorted/1455db8cc.h"
 
-int32_t sub_14599f250(void)
+void sub_14599f250(void)
 {
     *(uint32_u *)&g_149e24f1b = 0;
     *(uint32_u *)&g_149e24f18 = 0;
-    return 0;
+    return;
 }
 
 void sub_14599f260(void)

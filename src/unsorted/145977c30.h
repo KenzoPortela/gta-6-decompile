@@ -11,7 +11,7 @@ struct class_146712de0;
 struct s_14023cbc0_0;
 struct s_14023cbc0_0;
 
-void sub_145977cd0(struct s_145977cd0_0 *a1, struct class_146712de0 *a2);
+void *sub_145977cd0(struct s_145977cd0_0 *a1, struct class_146712de0 *a2);
 
 #ifdef __cplusplus
 }

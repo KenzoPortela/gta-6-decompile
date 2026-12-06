@@ -2,16 +2,15 @@
 #include "imports.h"
 #include "unsorted/1436aba20.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/14006e5d0.h"
 #include "unsorted/140080df0.h"
 #include "unsorted/1400c6b50.h"
 #include "unsorted/140117cd0.h"
 #include "unsorted/14012ac20.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1401d63c0.h"
 #include "unsorted/1401f16c0.h"
-#include "unsorted/140551300.h"
 #include "unsorted/1405c9a70.h"
 #include "unsorted/140c23180.h"
 #include "unsorted/140e826c0.h"
@@ -97,10 +96,12 @@ int32_t sub_1436aba30(struct s_1436aba30_0 *a1)
     v11 = sub_14006e5d0(v10->f0x20_64, v10->f0x28_16, 0x1c46ad2);
     sub_14501bda0(*(uint64_u *)&g_14ab77bd8, *(uint8_t *)&g_14ab7a315, &local_28, *(uint16_u *)&g_14ab7a414, *(uint8_t *)&g_14ab7a416);
     v12 = sub_14501bc50(local_28);
-    if ((uint8_t)v11 == 0 && ((*(uint8_t *)(v12 + 70) ^ 1) & *(uint8_t *)(v12 + 69)) == 0) {
-        if ((uint8_t)sub_14523c910() == 0) {
-            if ((uint8_t)sub_140fba6d0() == 0) {
-                return 20;
+    if ((uint8_t)v11 == 0) {
+        if (((*(uint8_t *)(v12 + 70) ^ 1) & *(uint8_t *)(v12 + 69)) == 0) {
+            if ((uint8_t)sub_14523c910() == 0) {
+                if ((uint8_t)sub_140fba6d0() == 0) {
+                    return 20;
+                }
             }
         }
     }

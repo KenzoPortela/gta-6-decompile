@@ -14,7 +14,7 @@ struct s_145676980_1;
 struct s_145676980_1;
 struct s_140053760_32;
 
-int8_t sub_14569fbed(struct s_14569fbed_0 *a1, struct s_14569fbed_1 *a2, struct s_14569fbed_2 *a3, uint64_t a4);
+void sub_14569fbed(struct s_14569fbed_0 *a1, struct s_14569fbed_1 *a2, struct s_14569fbed_2 *a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

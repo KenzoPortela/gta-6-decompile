@@ -4,7 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1406689f0_2 s_140005030_32
-#define s_140668bc0_1 s_1400049b0_16
 #define s_140668c30_1 s_14025e1e0_0
 
 struct s_140668840_0 {
@@ -40,6 +39,12 @@ struct s_140668bc0_0 {
     uint32_t f0x28_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140668bc0_0) == 44, "");
+struct s_140668bc0_1 {
+    uint8_t _pad_0x0[24];
+    uint64_t f0x18_64;
+    uint32_t f0x20_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140668bc0_1) == 36, "");
 struct s_140668c30_0 {
     uint8_t _pad_0x0[16];
     uint64_t f0x10_64;
@@ -54,7 +59,7 @@ struct s_1406689f0_0;
 struct s_1406689f0_1;
 struct s_140005030_32;
 struct s_140668bc0_0;
-struct s_1400049b0_16;
+struct s_140668bc0_1;
 struct s_140668c30_0;
 struct s_14025e1e0_0;
 
@@ -72,12 +77,12 @@ extern v256_t g_14ab49fe8;
 extern v128_t g_14ab49ff8;
 
 void sub_140668840(struct s_140668840_0 *a1, uint32_t a2);
-double sub_1406689a0(void *a1);
-double sub_1406689e0(void *a1);
-float sub_1406689f0(struct s_1406689f0_0 *a1, struct s_1406689f0_1 *a2, struct s_1406689f0_2 *a3, uint32_t a4, uint32_t a5, uint8_t a6);
-uint128_t sub_140668bb0(void *a1);
-uint128_t sub_140668bc0(struct s_140668bc0_0 *a1, struct s_140668bc0_1 *a2, void *a3, uint32_t a4, uint32_t a5);
-float sub_140668c30(struct s_140668c30_0 *a1, struct s_140668c30_1 *a2, void *a3, float a4);
+void sub_1406689a0(void *a1);
+void sub_1406689e0(void *a1);
+void sub_1406689f0(struct s_1406689f0_0 *a1, struct s_1406689f0_1 *a2, struct s_1406689f0_2 *a3, uint32_t a4, uint32_t a5, uint8_t a6);
+void sub_140668bb0(void *a1);
+void sub_140668bc0(struct s_140668bc0_0 *a1, struct s_140668bc0_1 *a2, void *a3, uint32_t a4, uint32_t a5);
+void sub_140668c30(struct s_140668c30_0 *a1, struct s_140668c30_1 *a2, void *a3, float a4);
 
 #ifdef __cplusplus
 }

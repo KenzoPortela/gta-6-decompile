@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_140cb5900_33 s_1400fb700_33
 #define s_140cb5900_34 s_1406710f0_33
-#define s_140cb5900_35 s_140003ab0_36
+#define s_140cb5900_35 s_140001140_32
 
 #define FD_SLOTS_class_1463091a0 \
     fn_t vf0; \

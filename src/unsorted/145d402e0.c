@@ -7,8 +7,8 @@
 #include "unsorted/143211990.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145d402e0(void)
+int32_t sub_145d402e0(void)
 {
     sub_141643cf0(&g_148012fe0, sub_1421b60c0, class_1463dae60__ctor, sub_1421b60e0);
-    atexit(sub_143212250); return;
+    return atexit(sub_143212250, 192, 0, 224);
 }

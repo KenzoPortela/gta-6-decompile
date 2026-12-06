@@ -57,7 +57,7 @@ uint64_t sub_143e08470(struct s_143e08470_0 *a1)
     return (uint64_t)v8;
 }
 
-void sub_143e08580(struct s_143e08580_0 *a1)
+uint64_t sub_143e08580(struct s_143e08580_0 *a1)
 {
     uint64_t v1, v2, v3, v4, v5;
     uint64_t local_10;
@@ -75,7 +75,7 @@ void sub_143e08580(struct s_143e08580_0 *a1)
     }
     v5 = sub_143e08470(v1 + 8);
     *(uint64_u *)a1->f0x8_64 = v5;
-    return;
+    return v5;
 }
 
 uint64_t sub_143e08600(void *a1)
@@ -126,7 +126,7 @@ uint64_t sub_143e08600(void *a1)
     return v6;
 }
 
-void sub_143e086c0(struct s_143e086c0_0 *a1)
+uint64_t sub_143e086c0(struct s_143e086c0_0 *a1)
 {
     uint64_t v1, v2, v3, v4, v5;
     uint64_t local_10;
@@ -144,7 +144,7 @@ void sub_143e086c0(struct s_143e086c0_0 *a1)
     }
     v5 = sub_143e08600(v1 + 8);
     *(uint64_u *)a1->f0x8_64 = v5;
-    return;
+    return v5;
 }
 
 uint64_t sub_143e08740(uint32_t a1, void *a2, uint32_t a3)

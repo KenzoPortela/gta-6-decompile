@@ -13,7 +13,7 @@ void sub_143192c30(struct s_143192c30_0 *a1, uint32_t a2)
     uint32_t v1, v3, v4, v8;
     struct s_143192c30_32 *v2;
     void *v5;
-    uint64_t v6, v9, v10;
+    uint64_t v6, v9, v10, v11;
     struct s_140d7dd50_0 *v7;
 
     v1 = a1->f0x8_32;
@@ -44,31 +44,35 @@ void sub_143192c30(struct s_143192c30_0 *a1, uint32_t a2)
     }
     switch ((uint64_t)v8) {
     case 0:
-        sub_140d7dd50(v7, a2); return;
+        v9 = a2;
+        sub_140d7dd50(v7, v9, 0); return;
     case 1:
-        sub_140d7dd50(v7, (uint64_t)a2 | 0x100000000); return;
+        v9 = (uint64_t)a2 | 0x100000000;
+        sub_140d7dd50(v7, v9, 0); return;
     case 2:
-        sub_140d7dd50(v7, (uint64_t)a2 | 0x200000000); return;
+        v9 = (uint64_t)a2 | 0x200000000;
+        sub_140d7dd50(v7, v9, 0); return;
     case 3:
-        v9 = 0x300000000;
-        v10 = a2;
+        v10 = 0x300000000;
+        v11 = a2;
         break;
     case 4:
         sub_1431d7140(a2); return;
     case 5:
-        v9 = 0x500000000;
-        v10 = a2;
+        v10 = 0x500000000;
+        v11 = a2;
         break;
     case 6:
-        v9 = 0x600000000;
-        v10 = a2;
+        v10 = 0x600000000;
+        v11 = a2;
         break;
     case 7:
-        v9 = 0x700000000;
-        v10 = a2;
+        v10 = 0x700000000;
+        v11 = a2;
         break;
     default:
         __unreachable();
     }
-    sub_140d7dd50(v7, v9 | v10); return;
+    v9 = v10 | v11;
+    sub_140d7dd50(v7, v9, 0); return;
 }

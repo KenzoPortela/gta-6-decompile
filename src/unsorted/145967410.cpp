@@ -5,9 +5,9 @@
 #include "unsorted/140c65930.h"
 #include "unsorted/141fbdbc0.h"
 
-void class_146319d20::vf7(uint64_t a2)
+int8_t class_146319d20::vf7(uint64_t a2)
 {
-    sub_145967430(this->f0xc_8, a2, (uint8_t)f32_to_i32_trunc(this->f0x8_f32 * 255.0f)); return;
+    return sub_145967430(this->f0xc_8, a2, (uint8_t)f32_to_i32_trunc(this->f0x8_f32 * 255.0f));
 }
 
 int8_t sub_145967430(uint8_t a1, uint64_t a2, uint8_t a3)
@@ -20,8 +20,8 @@ int8_t sub_145967430(uint8_t a1, uint64_t a2, uint8_t a3)
     uint8_t local_22;
     uint8_t local_21;
 
-    v1 = ((uint64_t)(sub_140420340(((void *)(a2)))));
-    sub_140c65a70(a1, &local_21, &local_22, &local_23, ((uint64_t)(&local_24)));
+    v1 = sub_140420340(a2);
+    sub_140c65a70(a1, &local_21, &local_22, &local_23, &local_24);
     v2 = local_21;
     if (v2 == 1) {
         *(uint8_t *)(v1 + 51) = a3;

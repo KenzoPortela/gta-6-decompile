@@ -11,8 +11,8 @@ struct class_1462eeec0;
 
 extern uint32_t g_146918440;
 
-void class_1462eeec0__vf1(uint64_t a1, void *a2);
-void class_1462eeec0__vf2(uint64_t a1, void *a2);
+int8_t class_1462eeec0__vf1(uint64_t a1, void *a2);
+void *class_1462eeec0__vf2(uint64_t a1, void *a2);
 void sub_1427e3420(void *a1);
 
 #ifdef __cplusplus

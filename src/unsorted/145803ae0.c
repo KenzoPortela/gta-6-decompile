@@ -36,15 +36,15 @@ uint64_t sub_145803ae0(struct s_145803ae0_0 *a1, struct s_145803ae0_1 *a2)
                 if (v3 != 0) {
                     local_28 = *(uint128_t *)v4;
                     sub_141029040(a1, v2, v3, &local_28);
-                    goto L_145803b14;
+                    goto L_b2;
                 }
                 if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)v4)) & 7) != 0) {
                     local_38 = *(uint128_t *)v4;
                     sub_14096b6e0(a1, v2, &local_38, 0);
-                    goto L_145803b14;
+                    goto L_b2;
                 }
                 sub_145224ba0(a1, v2, 0);
-                goto L_145803b14;
+                goto L_b2;
             }
         }
     }
@@ -53,7 +53,7 @@ uint64_t sub_145803ae0(struct s_145803ae0_0 *a1, struct s_145803ae0_1 *a2)
         local_48 = *(uint128_t *)v5;
         sub_145338810(a1, &local_48);
     }
-L_145803b14:
+L_b2:
     v6 = a2->f0x14_32;
     if (v6 != 0) {
         a1->f0x34_32 = v6;

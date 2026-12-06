@@ -121,7 +121,7 @@ struct s_1414887c0_2;
 extern const uint8_t g_14676eec8[];
 extern v128_t g_149fee560;
 
-void sub_1419714b0(struct class_146697800 *a1, struct s_1419714c0_1 *a2);
+uint64_t sub_1419714b0(struct class_146697800 *a1, struct s_1419714c0_1 *a2);
 uint64_t sub_1419714c0(struct class_146697800 *a1, struct s_1419714c0_1 *a2);
 
 #ifdef __cplusplus

@@ -37,13 +37,13 @@ void sub_143530010(struct s_143530010_0 *a1, struct s_143530010_1 *a2, uint8_t a
                 }
                 v4 = (struct s_143530010_32 *)v4->f0x8_64;
             } while (v4 != NULL);
-            if (v3) goto L_143530081;
+            if (v3) goto L_b6;
         }
         v5 = v2;
         v6 = a1->f0x17a7_8 == 0;
         goto L_b10;
     }
-L_143530081:
+L_b6:
     v7 = (uint32_t)sub_1400f6200(10);
     a1->f0x1798_32 = v7;
     a1->f0x1790_64 = sub_144f97130(v7 > -1 ? (uint64_t)(uint32_t)v7 << 3 : 0xffffffffffffffff);

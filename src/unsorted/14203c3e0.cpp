@@ -70,7 +70,7 @@ int32_t class_14647d8d0::vf4(struct s_14004dc20_0 *a2)
         v12 = this->f0x18_32;
         return sub_1409c4860(v10, v11, v12);
     case 1:
-        return sub_140315760(v3->f0x44_32, ((void *)(v3->f0x48_64)), this->f0x18_32);
+        return sub_140315760(v3->f0x44_32, v3->f0x48_64, this->f0x18_32);
     case 2:
         v13 = v3->f0x44_32;
         v14 = this->f0x18_32;
@@ -94,5 +94,6 @@ int32_t class_14647d8d0::vf4(struct s_14004dc20_0 *a2)
     default:
         __unreachable();
     }
-    return sub_1409c4860(v10, v11, v15);
+    v12 = v15;
+    return sub_1409c4860(v10, v11, v12);
 }

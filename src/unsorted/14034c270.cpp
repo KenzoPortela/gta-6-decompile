@@ -11,9 +11,9 @@
 #include "unsorted/144edefa0.h"
 #include "unsorted/144ff1140.h"
 
-void sub_14034c270(struct s_14034c280_0 *a1, struct s_14034c280_1 *a2)
+uint64_t sub_14034c270(struct s_14034c280_0 *a1, struct s_14034c280_1 *a2)
 {
-    sub_14034c280(a1, a2); return;
+    return ((uint64_t)(sub_14034c280(a1, a2)));
 }
 
 struct class_146678b10 *sub_14034c280(struct s_14034c280_0 *a1, struct s_14034c280_1 *a2)
@@ -42,7 +42,7 @@ struct class_146678b10 *sub_14034c280(struct s_14034c280_0 *a1, struct s_14034c2
         v3 = v4;
     }
     v2->f0x98_32 = v3;
-    sub_144ff2930(((struct class_146676680 *)(v2)), ((struct class_146676680 *)(sub_144ff1d80(((struct s_1409f8970_34 *)(((char *)((void *)a1)) + (int32_t)a1->f0xc_32 + 12)), ((struct s_144ff1d80_1 *)(a2))))), 1);
+    sub_144ff2930(((struct class_146676680 *)(v2)), sub_144ff1d80(((struct s_1409f8970_34 *)(((char *)((void *)a1)) + (int32_t)a1->f0xc_32 + 12)), ((struct s_144ff1d80_1 *)(a2))), 1);
     return v2;
 }
 

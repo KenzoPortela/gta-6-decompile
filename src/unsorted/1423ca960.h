@@ -31,7 +31,7 @@ void sub_1423ca960(uint8_t a1);
 int32_t sub_1423cac30(struct s_1423cac30_0 *a1, uint32_t a2);
 void sub_1423cad10(struct s_1423cad10_0 *a1, struct s_1423cad10_1 *a2);
 void sub_1423cadc0(struct s_1423cadc0_0 *a1, uint32_t a2, uint64_t a3);
-uint64_t sub_1423caff0(uint64_t a1);
+void sub_1423caff0(uint64_t a1);
 void sub_1423cb230(void);
 int8_t sub_1423cb280(void);
 

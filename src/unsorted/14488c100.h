@@ -46,7 +46,7 @@ extern const uint8_t g_1466878f0[];
 extern uint64_t g_149f15f28;
 
 void sub_14488c2f0(struct s_14488c2f0_0 *a1);
-void sub_14488c440(void);
+uint64_t sub_14488c440(void);
 void sub_14488c4a0(struct s_14488c4a0_0 *a1);
 void sub_14488c5f0(void *a1);
 void sub_14488c600(struct s_14488c600_0 *a1);

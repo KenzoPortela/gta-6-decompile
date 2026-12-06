@@ -16,9 +16,8 @@ int8_t sub_145cabd90(struct s_145cabd90_0 *a1, struct class_1461ece20 *a2, uint3
     for (;;) {
         v2 = -(uint32_t)v1 & (uint32_t)v1;
         if (v2 == 0) break;
-        v3 = *(uint32_u *)&g_146891a08;
+        v3 = atomic_cas32((uint64_t)&g_146891a08, (uint32_t)v1, v2 ^ (uint32_t)v1);
         v4 = (uint32_t)v1 == v3;
-        *(uint32_u *)&g_146891a08 = v4 ? v2 ^ (uint32_t)v1 : v3;
         v5 = v4 ? v1 : (uint64_t)v3;
         if ((uint32_t)v1 == (uint32_t)v5) {
             v6 = ctz32((uint32_t)v1);

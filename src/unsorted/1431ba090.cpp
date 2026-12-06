@@ -4,14 +4,14 @@
 #include "unsorted/1417c51c0.h"
 #include "unsorted/1431ba030.h"
 
-void class_1463d7240::vf1(uint64_t a2)
+void *class_1463d7240::vf1(uint64_t a2)
 {
-    uint64_t v1;
+    void *v1;
     uint32_t v2;
 
-    v1 = ((uint64_t)(sub_1417c51c0(this->f0xc_32, ((void *)(a2)))));
-    if (v1 == 0) {
-        return;
+    v1 = (void *)sub_1417c51c0(this->f0xc_32, a2);
+    if (v1 == NULL) {
+        return v1;
     }
     v2 = this->f0x8_32;
     if (v2 == 2) {
@@ -21,5 +21,5 @@ void class_1463d7240::vf1(uint64_t a2)
     } else if (v2 == 0) {
         *(uint8_t *)(v1 + 300) = this->f0x10_8;
     }
-    return;
+    return v1;
 }

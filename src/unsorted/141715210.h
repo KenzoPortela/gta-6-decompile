@@ -10,7 +10,6 @@ extern "C" {
 #define s_141715210_0 s_14036ec40_0
 #define s_141715210_34 s_14039dc10_41
 #define s_1417159c0_34 s_14039dc10_41
-#define s_1417159c0_37 s_1407f4f10_0
 #define s_141715210_2 s_1408bb260_34
 #define s_141715210_35 s_14001de10_33
 #define s_141715210_36 s_140060340_1
@@ -32,7 +31,7 @@ extern uint8_t g_149feca10[];
 
 void sub_141715210(struct class_14669cb90 *a1, uint32_t a2, struct s_141715210_2 *a3);
 void sub_141715800(struct class_14669cb90 *a1, void *a2, struct class_146699460 *a3);
-void sub_1417159c0(struct class_14669cb90 *a1);
+uint64_t sub_1417159c0(struct class_14669cb90 *a1);
 
 #ifdef __cplusplus
 }

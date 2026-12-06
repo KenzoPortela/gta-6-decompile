@@ -10,6 +10,7 @@ int32_t sub_142429c60(struct s_142429c60_0 *a1, uint32_t a2, uint8_t a3, uint8_t
     uint64_t rdi;
     uint32_t v1, v3, v4, v5;
     uint8_t v2, v6, v7;
+    bool v8;
     uint32_t local_40;
     uint32_t local_3c;
 
@@ -36,7 +37,8 @@ int32_t sub_142429c60(struct s_142429c60_0 *a1, uint32_t a2, uint8_t a3, uint8_t
             return v4;
         }
     }
-    if ((((uint8_t)sub_1406f9080(a1) ^ 1) | (v1 == a2)) != 0) {
+    v8 = v1 == a2;
+    if ((((uint8_t)sub_1406f9080(a1) ^ 1) | v8) != 0) {
         return v4;
     }
     a1->f0x18_32 = a2;

@@ -41,7 +41,10 @@ uint64_t sub_141516130(uint32_t a1)
     v4 = *(ptr_u *)&g_14abbe2e8;
     v5 = v3 & 0x1ffff;
     v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-    if ((~v6 & v4->f0x30_32) != 0 || (v6 & 0x7fe0000) != (v3 & 0xfffe0000)) {
+    if ((~v6 & v4->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v6 & 0x7fe0000) != (v3 & 0xfffe0000)) {
         return 0;
     }
     v7 = (void *)v4->f0x0_64;

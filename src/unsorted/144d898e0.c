@@ -14,11 +14,12 @@ void sub_144d898e0(struct s_144d898e0_0 *a1, uint64_t a2, void *a3)
 {
     struct s_144d898e0_32 *v1;
     uint64_t v2, v4, v5, v6, v8, v9, v10, v11, v19, v22;
-    void *v3, *v14, *v17, *v20, *v23, *v24;
+    void *v3, *v14, *v17, *v20, *v24;
     struct s_144d898e0_33 *v7;
     uint32_t v12, v13, v18, v21;
     struct s_144d898e0_37 *v15;
     struct s_144d898e0_34 *v16;
+    struct class_14663bde0 *v23;
 
     v1 = *(ptr_u *)a3;
     if (v1 == NULL) {
@@ -94,7 +95,7 @@ void sub_144d898e0(struct s_144d898e0_0 *a1, uint64_t a2, void *a3)
                                 v22 = v7->f0x0_64;
                                 if (v22 != 0) {
                                     v23 = *(ptr_u *)&g_14abcc310;
-                                    VCALL(v23, 12)(v23, v22);
+                                    v23->vt->vf12__purecall(v23, v22);
                                     v7->f0x0_64 = 0;
                                 }
                                 v7->f0x10_64 = 0;

@@ -18,7 +18,9 @@ float vf4(); struct class_14634a480 * ctor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14634a480) == 32, "");
 
-void sub_142c1f3e0(void);
+struct class_14634a480;
+
+struct class_14634a480 *sub_142c1f3e0(void);
 
 #ifdef __cplusplus
 }

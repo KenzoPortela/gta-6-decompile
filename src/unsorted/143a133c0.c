@@ -10,7 +10,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144faf600.h"
 
-int32_t sub_143a133c0(void)
+void sub_143a133c0(void)
 {
     struct s_143a133c0_32 *v1;
     struct s_144faf600_0 *v2;
@@ -39,7 +39,7 @@ int32_t sub_143a133c0(void)
             v1->f0x10_64 = 0;
         }
         sub_142495980(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 64);
         *(uint64_u *)&g_149165390 = 0;
     }
     v5 = *(ptr_u *)&g_149165398;
@@ -60,7 +60,7 @@ int32_t sub_143a133c0(void)
             v5->f0x10_64 = 0;
         }
         sub_142495980(v5);
-        sub_144d9c130(v5);
+        sub_144d9c130(v5, 64);
         *(uint64_u *)&g_149165398 = 0;
     }
     sub_144faf600(*(uint64_u *)&g_149165418);
@@ -71,5 +71,5 @@ int32_t sub_143a133c0(void)
     *(uint64_u *)&g_149165388 = 0;
     *(uint64_u *)&g_149165378 = 0;
     *(uint64_u *)&g_149165380 = 0;
-    return 0;
+    return;
 }

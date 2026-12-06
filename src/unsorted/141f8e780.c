@@ -36,7 +36,7 @@ void sub_141f8e780(struct s_141f8e780_0 *a1, struct s_141f8e780_1 *a2, void *a3)
         if (*(uint64_u *)v6 != v3) {
             *(uint64_u *)v6 = v3;
             v5->f0x20_64 = v5->f0x20_64 | ((uint64_t)1 << ((uint8_t)v2 & 3));
-            ((void (*)(FD_ANYARGS))sub_144d9dcb0)(v5, v2, 0,   &v3);
+            sub_144d9dcb0(v5, v2, 0,   &v3);
             *(uint16_u *)((void *)v5 + (v4 << 1) + 0x6200) = 0;
         }
     }

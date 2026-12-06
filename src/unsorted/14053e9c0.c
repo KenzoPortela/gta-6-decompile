@@ -34,7 +34,7 @@ uint128_t sub_14053e9c0(struct s_14053e9c0_0 *a1, void *a2)
             if (((v6 != NULL) & (v5->f0x10_8 >> 5)) == 1) {
                 VCALL(v6, 65)(v6, &local_58);
                 v3 = local_58;
-                *(uint32_u *)a2 = (uint32_t)VCALL(v6, 66)(v6);
+                *(uint32_u *)a2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v6, 66))(v6);
             }
         }
         v7 = (void *)a1->f0x40_64;

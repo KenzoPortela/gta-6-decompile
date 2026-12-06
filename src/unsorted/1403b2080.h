@@ -13,7 +13,7 @@ struct s_1401104c0_0;
 
 extern const uint8_t g_14617ce60[];
 
-uint64_t sub_1403b2080(struct s_1403b2080_0 *a1);
+void sub_1403b2080(struct s_1403b2080_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -19,7 +19,7 @@ uint64_t sub_1459bf7e0(struct class_1463b0070 *a1)
 {
     uint128_t v1;
 
-    ((void (*)(FD_ANYARGS))sub_141b7ea50)(a1,   &v1);
+    sub_141b7ea50(a1,   &v1);
     return sub_1459bf830(a1, sub_1412eab00(a1, 1, 1), v1, 1.0f);
 }
 
@@ -62,7 +62,10 @@ uint64_t sub_1459bf830(struct class_1463b0070 *a1, struct s_1459bf830_1 *a2, flo
     v8 = v6;
     do {
         v9 = v4->f0x20_64;
-        if (v9 == 1 || v9 == 0xffffffffffffffe0 - (uint64_t)v4) {
+        if (v9 == 1) {
+            return v7;
+        }
+        if (v9 == 0xffffffffffffffe0 - (uint64_t)v4) {
             return v7;
         }
         v10 = v9 + (uint64_t)&v4->f0x20_64;

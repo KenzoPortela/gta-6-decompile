@@ -47,8 +47,8 @@ int32_t sub_1456c4b10(struct s_1404e37a0_0 *a1, uint8_t a2)
             v3 = 34;
         }
     } else {
-        v2 = sub_1404e37a0(a1, 92);
         v3 = 92;
+        v2 = sub_1404e37a0(a1, 92);
     }
     if ((uint8_t)v2 == 0) {
         return 0;

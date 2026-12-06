@@ -59,7 +59,7 @@ struct s_141849f50_35;
 
 void sub_1430af820(struct class_1463c9130 *a1);
 void sub_1430af840(struct class_1463c9130 *a1, struct s_1430af9f0_1 *a2, struct s_1430af840_2 *a3);
-uint64_t sub_1430af9f0(struct class_1463c9130 *a1, struct s_1430af9f0_1 *a2, struct s_1430af9f0_2 *a3, struct s_1430af9f0_3 *a4);
+void sub_1430af9f0(struct class_1463c9130 *a1, struct s_1430af9f0_1 *a2, struct s_1430af9f0_2 *a3, struct s_1430af9f0_3 *a4);
 void sub_1430afc00(struct class_1463c9130 *a1, struct s_1430afc00_1 *a2, void *a3);
 void sub_1430afd90(struct s_1430afd90_0 *a1, void *a2);
 

@@ -52,7 +52,7 @@ struct s_1425e3500_1;
 
 extern const uint8_t g_1461ffe40[];
 
-int16_t sub_1425e3500(struct class_1461ffe40 *a1, struct s_1425e3500_1 *a2, uint16_t a3, uint32_t a4, uint32_t a5);
+void sub_1425e3500(struct class_1461ffe40 *a1, struct s_1425e3500_1 *a2, uint16_t a3, uint32_t a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

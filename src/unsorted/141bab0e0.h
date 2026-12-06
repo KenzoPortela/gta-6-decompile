@@ -6,7 +6,6 @@ extern "C" {
 #include "unsorted/140215840.h"
 #define s_141bab170_33 s_1400016d0_33
 #define s_141bab170_36 s_1400016d0_33
-#define s_141bab170_0 s_1401774e0_36
 #define s_141bab170_32 s_140001550_32
 #define s_141bab170_34 s_140001440_32
 #define s_141bab170_37 s_140007210_32
@@ -20,7 +19,7 @@ _Static_assert(sizeof(struct class_14653a4b0_vtbl) == 1056, "");
 #define FD_FIELDS_class_14653a4b0 FD_FIELDS_class_1463fa7c0
 struct class_14653a4b0 { union { struct class_14653a4b0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14653a4b0 
 #ifdef __cplusplus
-float vf28(); int32_t vf27(int32_t a2, uint32_t a3); struct class_14653a4b0 * ctor(struct s_1411e4d50_1 *a2, uint8_t a3); struct class_14653a4b0 * vf4(); void vf31();
+float vf28(); int32_t vf27(int32_t a2, uint32_t a3); struct class_14653a4b0 * ctor(struct s_1411e4d50_1 *a2, uint8_t a3); struct class_14653a4b0 * vf4(); uint64_t vf31();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14653a4b0) == 2936, "");
@@ -40,6 +39,7 @@ struct s_141bab170_38 {
     uint64_t f0x580_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141bab170_38) == 1416, "");
+#define s_141bab170_0 class_1463ca1c0
 
 struct class_14653a4b0;
 

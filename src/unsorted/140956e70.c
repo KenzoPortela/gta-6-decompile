@@ -68,7 +68,7 @@ int32_t sub_140956e70(struct s_140956e70_0 *a1, struct s_140956e70_1 *a2)
     v5 = sub_144da10f0(a1->f0x9c_32);
     if (v5 != 0) {
         if ((uint32_t)sub_144e92640(v5 + 288, 20) != -1) {
-            v6 = (struct s_144ef62d0_0 *)sub_144e59150(v1);
+            v6 = (struct s_144ef62d0_0 *)((uint64_t (*)(FD_ANYARGS))sub_144e59150)(v1, 20);
             if (v6 != NULL) {
                 v7 = sub_144ef62d0(v6, 0);
                 r14 = (r14 & 0xffffffffffffff00) | 1;

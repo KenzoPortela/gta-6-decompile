@@ -41,7 +41,7 @@ struct s_14052fe70_1;
 extern const uint8_t g_14630e6d0[];
 
 int8_t sub_142a52430(void *a1, struct s_142a52530_0 *a2, struct s_142a52430_2 *a3);
-double sub_142a524d0(struct s_142a524d0_0 *a1, void *a2);
+void sub_142a524d0(struct s_142a524d0_0 *a1, void *a2);
 int8_t sub_142a52530(struct s_142a52530_0 *a1, struct s_142a52530_1 *a2);
 
 #ifdef __cplusplus

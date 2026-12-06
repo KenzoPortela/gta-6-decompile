@@ -23,14 +23,14 @@ int8_t class_14671a5b0::vf3(struct s_140242850_1 *a2, void *a3)
     if (v2 == NULL) {
         v3 = NULL;
     } else {
-        v3 = (uint32_t)VCALL(v2, 6)(v2)   == 17 ? v2 : NULL;
+        v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 17 ? v2 : NULL;
     }
     sub_140240750(v1, &local_30, this->f0x14_32, 1, 0);
     v4 = (struct s_143150180_33 *)local_30;
     if (v4 == NULL) {
         v5 = NULL;
     } else {
-        v5 = (uint32_t)VCALL(v4, 6)(v4)   == 17 ? v4 : NULL;
+        v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4)   == 17 ? v4 : NULL;
     }
     *(uint8_t *)a3 = 1;
     if (((uint64_t)v3 | (uint64_t)v5) == 0) {

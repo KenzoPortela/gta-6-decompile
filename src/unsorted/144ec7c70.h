@@ -22,7 +22,7 @@ struct s_144ec7e70_33 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144ec7e70_33) == 3968, "");
 
-uint64_t sub_144ec7c70(uint64_t a1, uint64_t a2, void *a3, void *a4);
+uint64_t sub_144ec7c70(uint64_t a1, uint64_t a2, uint64_t a3, void *a4);
 uint64_t sub_144ec7c90(uint64_t a1, uint32_t a2, uint64_t a3, void *a4);
 void *sub_144ec7d70(uint64_t a1);
 uint64_t sub_144ec7e70(uint64_t a1, void *a2);

@@ -23,7 +23,7 @@ int32_t sub_140613060(struct s_140613120_0 *a1, struct s_140613060_1 *a2)
         v2 = 0xdd676155;
     } else {
         v3 = (void *)(*(uint64_u *)(*(uint64_u *)&g_14a9ec5b0 + 8) + 344);
-        sub_140004b40(v3);
+        ((void * (*)(FD_ANYARGS))sub_140004b40)(v3, 1);
         v4 = (struct s_140613060_33 *)sub_140613120(a1, a2);
         if (v4 != NULL) {
             v2 = v4->f0x10_32;

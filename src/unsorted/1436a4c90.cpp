@@ -35,15 +35,15 @@ void class_1464ce790::vf62(struct s_1400016d0_33 *a2)
     do {
         v5 = v5 >> 1;
         v8 = v5 * 464;
-        if (*(uint32_u *)(((char *)(v6)) + v8) < v4) {
+        if (*(uint32_u *)(v6 + v8) < v4) {
             v5 = ~v5 + v7;
-            v6 = ((char *)(v6)) + 464 + v8;
+            v6 = v6 + 464 + v8;
         }
         v7 = v5;
     } while (v7 > 0);
     if ((uint64_t)v6 != (uint64_t)v3 + (uint64_t)v2 * 464 && *(uint32_u *)v6 == v4) {
         this->f0x8a_8 = this->f0x8a_8 | 8;
-        sub_14286ebd0(v1, ((struct s_1403097b0_32 *)(((char *)(v6)) + 16))); return;
+        sub_14286ebd0(v1, v6 + 16); return;
     }
     return;
 }

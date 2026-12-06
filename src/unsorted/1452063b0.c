@@ -149,7 +149,7 @@ void sub_1452063b0(struct s_1452063b0_0 *a1)
                         v12 = ((uint64_t)v22 & 0xffffffffffffff00) | local_6d;
                         a1 = (struct s_1452063b0_0 *)local_68;
                         v27 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                        v19->f0x12ea_16 = v26 + 1;
+                        v19->f0x12ea_16 = (uint32_t)v26 + 1;
                         if (v27->f0x8_8 != 0) {
                             v28 = v26;
                         } else {

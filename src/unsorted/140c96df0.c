@@ -47,7 +47,7 @@ void *sub_140c96df0(struct s_140c96df0_0 *a1, uint64_t a2)
         v11 = (void *)(a1->f0x30_64 + v7);
         v12 = *(ptr_u *)(v11 + 8);
         if ((v12->f0x18_8 & 1) != 0 || (*(uint32_u *)(v11 + 88) & 0x40000) != 0) goto continue_b12;
-        sub_144e25ab0(v5, &local_48, v12->f0x30_32);
+        sub_144e25ab0(v5, &local_48, v12->f0x30_32, 0);
         v13 = local_48;
         if ((v8 > 63 ? v13 : v13 & (shl64(1, v8) - 1)) == *(uint64_u *)&local_70[32]) {
             return v11;
@@ -60,9 +60,9 @@ void *sub_140c96df0(struct s_140c96df0_0 *a1, uint64_t a2)
             }
         }
         sub_144e25ab0(v5, local_70, *(uint32_u *)(v11 + 104));
+        v8 = 48;
         if ((*(uint64_u *)local_70 & 0xffffffffffff) != *(uint64_u *)&local_70[24]) {
             v10 = a1->f0x24_32;
-            v8 = 48;
             goto continue_b12;
         }
         return v11;

@@ -15,19 +15,19 @@
 
 void sub_1451614e0(struct s_1451614e0_0 *a1, float a2, void *a3)
 {
-    void *v1, *v3, *v12, *v13, *v26, *v27, *v39, *v40, *v49, *v56, *v65, *v66, *v72;
+    void *v1, *v3, *v12, *v13, *v26, *v27, *v39, *v40, *v49, *v56, *v65, *v66, *v73;
     uint32_t v2, v6, v9, v10, v11, v16, v17, v18, v20, v23, v24, v25, v30, v32, v33, v36, v41, v44, v46,
-        v48, v51, v52, v53, v55, v57, v58, v59, v61, v62, v63, v64;
+        v48, v51, v52, v53, v55, v57, v58, v59, v61, v62, v63, v64, v72;
     float v4;
-    uint128_t v5, v19, v34, v74, v75, v76, v78, v79;
-    uint64_t v7, v21, v42, v47, v54, v77;
+    uint128_t v5, v19, v34, v75, v76, v77, v79, v80;
+    uint64_t v7, v21, v42, v47, v54, v78;
     struct s_1451614e0_39 *v8;
     uint8_t v14, v28, v31;
     struct s_1451614e0_40 *v15;
     struct s_1451614e0_37 *v22;
     struct s_1451614e0_38 *v29;
     struct s_1451614e0_32 *v35;
-    int32_t v37, v45, v69, v70, v71, v73;
+    int32_t v37, v45, v69, v70, v71, v74;
     int64_t v38;
     struct s_1451614e0_36 *v43;
     uint16_t v50;
@@ -180,7 +180,7 @@ void sub_1451614e0(struct s_1451614e0_0 *a1, float a2, void *a3)
                             if (*(uint32_u *)(g_14909a448 + ((uint64_t)v50 << 2)) != 0) goto continue_b31;
                             local_140 = (uint64_t)v39;
                             local_148 = (uint64_t)v43;
-                            sub_140053b00(v50);
+                            sub_140053b00(v50, 144);
                             v43 = (struct s_1451614e0_36 *)local_148;
                             v51 = v43->f0xc_32;
                             if (v48 == v51) {
@@ -263,20 +263,21 @@ void sub_1451614e0(struct s_1451614e0_0 *a1, float a2, void *a3)
         sub_145026220(v67, (uint32_t)v69, local_138);
         v70 = v68->f0xa0_32;
         v71 = v67->f0x1d0_32;
+        v72 = v70 - v71;
         if (v70 >= v71) {
-            v72 = (void *)v67 + 416;
-            v73 = v70 - v71;
+            v73 = (void *)v67 + 416;
+            v74 = v72;
         } else {
-            v72 = (void *)(v67->f0x18_64 + 48);
-            v73 = v70;
+            v73 = (void *)(v67->f0x18_64 + 48);
+            v74 = v70;
         }
-        v74 = v68->f0x60_32;
-        v75 = v68->f0x64_32;
-        v76 = v68->f0x68_32;
-        v77 = *(uint64_u *)v72 + ((int64_t)v73 << 6);
-        v78 = v_fmuladd32x4(v_shuffle32x4(v76, v76, 0, 0, 0, 0), *(uint128_u *)(v77 + 32), v_fmuladd32x4(v_shuffle32x4(v75, v75, 0, 0, 0, 0), *(uint128_u *)(v77 + 16), v_fmuladd32x4(*(uint128_t *)v77, v_shuffle32x4(v74, v74, 0, 0, 0, 0), *(uint128_u *)(v77 + 48))));
-        v79 = (uint32_t)v78;
-        *(uint128_t *)((void *)v68 + 112) = v_fmuladd32x4(v_shuffle32x4(v78, v78, 2, 2, 6, 6), *(uint128_u *)&local_138[32], v_fmuladd32x4(v_shuffle32x4(v78, v78, 1, 1, 5, 5), *(uint128_u *)&local_138[16], v_fmuladd32x4(*(uint128_t *)local_138, v_shuffle32x4(v79, v79, 0, 0, 0, 0), *(uint128_u *)&local_138[48])));
+        v75 = v68->f0x60_32;
+        v76 = v68->f0x64_32;
+        v77 = v68->f0x68_32;
+        v78 = *(uint64_u *)v73 + ((int64_t)v74 << 6);
+        v79 = v_fmuladd32x4(v_shuffle32x4(v77, v77, 0, 0, 0, 0), *(uint128_u *)(v78 + 32), v_fmuladd32x4(v_shuffle32x4(v76, v76, 0, 0, 0, 0), *(uint128_u *)(v78 + 16), v_fmuladd32x4(*(uint128_t *)v78, v_shuffle32x4(v75, v75, 0, 0, 0, 0), *(uint128_u *)(v78 + 48))));
+        v80 = (uint32_t)v79;
+        *(uint128_t *)((void *)v68 + 112) = v_fmuladd32x4(v_shuffle32x4(v79, v79, 2, 2, 6, 6), *(uint128_u *)&local_138[32], v_fmuladd32x4(v_shuffle32x4(v79, v79, 1, 1, 5, 5), *(uint128_u *)&local_138[16], v_fmuladd32x4(*(uint128_t *)local_138, v_shuffle32x4(v80, v80, 0, 0, 0, 0), *(uint128_u *)&local_138[48])));
         v68 = (struct s_1451614e0_35 *)v68->f0x10_64;
         if (v68 == NULL) break;
     }
@@ -298,8 +299,10 @@ int32_t sub_145161b40(struct s_145161b40_0 *a1, void *a2)
             v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v2 << 2));
             if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
                 v5 = v3->f0x30_32;
-                if ((v4 & v5) == v5 && v3->f0x0_64 != 0) {
-                    return v5;
+                if ((v4 & v5) == v5) {
+                    if (v3->f0x0_64 != 0) {
+                        return v5;
+                    }
                 }
             }
         }

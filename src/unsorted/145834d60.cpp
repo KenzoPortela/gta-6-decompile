@@ -10,7 +10,7 @@
 struct class_1463b7340 *class_1463b7340::ctor_2()
 {
     ((struct class_1463b72e0 *)((struct class_1463b72e0 *)this))->ctor();
-    this->vt = ((struct class_1463b7340_vtbl *)((void *)&g_1463b7340));
+    this->vt = (void *)&g_1463b7340;
     this->f0x168_64 = 0;
     this->f0x170_32 = 0;
     this->f0x160_64 = sub_145834db0();
@@ -22,7 +22,6 @@ int32_t sub_145834db0(void)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)&g_146a97e98 + 1;
-    *(uint32_u *)&g_146a97e98 = v1;
-    return v1;
+    v1 = atomic_add32((uint64_t)&g_146a97e98, 1);
+    return v1 + 1;
 }

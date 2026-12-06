@@ -58,31 +58,32 @@ void sub_140c41530(struct s_1450ec120_0 *a1, struct s_140c41530_1 *a2, uint32_t 
     return;
 }
 
-uint128_t sub_140c41580(void *a1, void *a2)
+void sub_140c41580(void *a1, void *a2)
 {
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a2;
-    return sub_14027f110(a1 + 80, &local_18);
+    sub_14027f110(a1 + 80, &local_18);
+    return;
 }
 
-void sub_140c415a0(struct s_140c415a0_0 *a1, void *a2)
+int32_t sub_140c415a0(struct s_140c415a0_0 *a1, void *a2)
 {
     uint128_t v1;
     uint32_t v2, v3, v4;
 
     v1 = *(uint128_t *)a2;
     v2 = a1->f0x90_32;
-    if (__builtin_expect(!!(as_f32((uint32_t)v1) > 0.0f), 0)) {
+    if (as_f32((uint32_t)v1) > 0.0f) {
         v3 = v2 | 0x100;
     } else {
         v3 = v2 & 0xfffffeff;
     }
-    if (__builtin_expect(!!(((uint8_t)(v_fcmp_olt32x4(0, v1) >> 32) & 1) != 0), 0)) {
+    if (((uint8_t)(v_fcmp_olt32x4(0, v1) >> 32) & 1) != 0) {
         v4 = v3 | 0x200;
     } else {
         v4 = v3 & 0xfffffdff;
     }
     a1->f0x90_32 = v4;
-    return;
+    return v4;
 }

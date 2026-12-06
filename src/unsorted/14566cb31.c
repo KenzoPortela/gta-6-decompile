@@ -4,14 +4,14 @@
 #include "unsorted/1411bf390.h"
 #include "unsorted/14218ff2c.h"
 
-int8_t sub_14566cb31(struct s_14566cb31_0 *a1, struct s_14566cb31_1 *a2, struct s_14566cb31_2 *a3)
+void sub_14566cb31(struct s_14566cb31_0 *a1, struct s_14566cb31_1 *a2, struct s_14566cb31_2 *a3)
 {
     uint64_t v1, v2, v4, v5, v7, v8, v10, v11, v13, v14, v16, v17, v19, v20, v22, v23, v25, v26, v28,
         v29, v31, v32, v34, v35, v37, v38, v40, v41, v43, v44, v46, v47, v49, v50, v52, v53, v55, v56,
         v58, v59, v61, v62, v64, v65, v67, v68, v70, v71, v73, v74, v76, v77, v79, v80, v82, v83, v85,
-        v86, v88, v89, v91, v92, v94, v95;
+        v86, v88, v89, v91, v92, v93;
     bool v3, v6, v9, v12, v15, v18, v21, v24, v27, v30, v33, v36, v39, v42, v45, v48, v51, v54, v57, v60,
-        v63, v66, v69, v72, v75, v78, v81, v84, v87, v90, v93;
+        v63, v66, v69, v72, v75, v78, v81, v84, v87, v90;
 
     v1 = a2->f0x0_64;
     v2 = a3->f0x0_64;
@@ -135,10 +135,8 @@ int8_t sub_14566cb31(struct s_14566cb31_0 *a1, struct s_14566cb31_1 *a2, struct 
     v91 = a2->f0xf0_64;
     a1->f0xe8_64 = v88 - v89 - v87;
     v92 = a3->f0xf0_64;
-    v93 = sbb_borrow_u64(v91, v92, v90);
-    v94 = a2->f0xf8_64;
+    v93 = a2->f0xf8_64;
     a1->f0xf0_64 = v91 - v92 - v90;
-    v95 = a3->f0xf8_64;
-    a1->f0xf8_64 = v94 - v95 - v93;
-    return (int64_t)-(int32_t)sbb_borrow_u64(v94, v95, v93);
+    a1->f0xf8_64 = v93 - a3->f0xf8_64 - sbb_borrow_u64(v91, v92, v90);
+    return;
 }

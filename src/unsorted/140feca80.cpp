@@ -5,7 +5,7 @@
 #include "unsorted/14204ea50.h"
 #include "unsorted/144f97130.h"
 
-void sub_140feca80(struct s_141a18440_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+struct class_146500730 *sub_140feca80(struct s_141a18440_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     struct class_146500730 *v1;
 
@@ -14,5 +14,5 @@ void sub_140feca80(struct s_141a18440_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
         ((struct class_146500730 *)(v1))->ctor(a4);
         v1->f0x28_32 = (uint32_t)sub_141a18440(a1);
     }
-    return;
+    return v1;
 }

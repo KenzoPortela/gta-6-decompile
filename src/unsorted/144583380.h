@@ -33,7 +33,7 @@ _Static_assert(sizeof(struct class_146632b40_vtbl) == 168, "");
     union { \
         struct __attribute__((packed)) { \
             uint32_t f0x8_32; \
-            uint32_t f0xc_32; \
+            uint8_t _pad_0xc[4]; \
             uint32_t f0x10_32; \
             uint32_t f0x14_32; \
             uint32_t f0x18_32; \

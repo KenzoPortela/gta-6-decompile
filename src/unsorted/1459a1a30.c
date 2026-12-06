@@ -8,7 +8,7 @@
 void sub_1459a1a30(struct s_1459a1a30_0 *a1)
 {
     void *v1, *v2;
-    uint64_t v3, v5;
+    uint64_t v3, v5, v6;
     uint32_t v4;
 
     if (a1->f0x4_32 == 0) {
@@ -28,9 +28,10 @@ void sub_1459a1a30(struct s_1459a1a30_0 *a1)
         v5 = (uint64_t)v4 << 2;
         for (;;) {
             sub_144fefc30(v1);
-            if (v5 == 4) break;
             v1 = v1 + 4;
-            v5 = v5 - 4;
+            v6 = v5 - 4;
+            if (v5 == 4) break;
+            v5 = v6;
         }
     }
     a1->f0x0_64 = 10;

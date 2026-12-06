@@ -21,10 +21,10 @@ uint128_t sub_145158630(void *a1, int32_t a2, void *a3)
     }
     v4 = *(uint64_u *)(v3 + 56);
     if (v4 == (uint64_t)class_14653f680__vf7) {
-        return class_14653f680__vf7((struct class_14653f680 *)v2);
+        return class_14653f680__vf7((struct class_14653f680 *)v2, 144);
     }
     if (v4 == (uint64_t)class_14653f5f0__vf7) {
-        return class_14653f5f0__vf7((struct class_14653f5f0 *)v2);
+        return class_14653f5f0__vf7((struct class_14653f5f0 *)v2, 112);
     }
     return ((fn_t)v4)(v2, class_14653f5f0__vf7, a3);
 }

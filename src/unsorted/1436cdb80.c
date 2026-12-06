@@ -23,7 +23,7 @@ int32_t sub_1436cdb80(void)
                 if (v5 != 0) {
                     ((fn_t)v5)(((uint64_t)v4 + 23) & 0xfffffffffffffff0);
                 }
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 120);
                 v4 = v6;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_148efdb98;

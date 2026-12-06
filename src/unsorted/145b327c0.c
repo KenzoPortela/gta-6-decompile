@@ -13,8 +13,8 @@ void sub_145b327c0(struct class_146398560 *a1)
     sub_145309ff0(a1, 1); return;
 }
 
-uint128_t sub_145b32800(struct class_146398560 *a1)
+void sub_145b32800(struct class_146398560 *a1)
 {
     *(uint128_t *)((void *)a1 + 512) = 0;
-    return 0;
+    return;
 }

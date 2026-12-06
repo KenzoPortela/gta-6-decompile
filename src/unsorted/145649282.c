@@ -2,8 +2,9 @@
 #include "imports.h"
 #include "unsorted/145649282.h"
 
-void sub_145649282(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint32_t a6)
+uint64_t sub_145649282(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint32_t a6)
 {
+    uint64_t rdi;
     uint32_t v1;
     void *v2, *v7, *v8, *v9, *v10, *v11, *v12, *v23, *v33, *v36, *v44, *v47;
     uint64_t v3, v4, v5;
@@ -97,10 +98,11 @@ void sub_145649282(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint3
         a2 = v7 + 192;
     }
     if (v5 == 0) {
-        return;
+        return rdi;
     }
     do {
         v43 = *(uint128_u *)a1;
+        a1 = a1 + 16;
         v44 = v2 + 160;
         v45 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(v43 ^ *(uint128_t *)v2, *(uint128_t *)(v2 + 16)), *(uint128_t *)(v2 + 32)), *(uint128_t *)(v2 + 48)), *(uint128_t *)(v2 + 64)), *(uint128_t *)(v2 + 80)), *(uint128_t *)(v2 + 96)), *(uint128_t *)(v2 + 112)), *(uint128_t *)(v2 + 128)), *(uint128_t *)(v2 + 144));
         if (v1 < 12) {
@@ -117,10 +119,9 @@ void sub_145649282(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint3
         }
     continue_b13:
         *(uint128_u *)a2 = aesdeclast(v45, v46) ^ v6;
-        a1 = a1 + 16;
         v6 = v43;
         a2 = a2 + 16;
         v5 = v5 - 1;
     } while (v5 != 0);
-    return;
+    return rdi;
 }

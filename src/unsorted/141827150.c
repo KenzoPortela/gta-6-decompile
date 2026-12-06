@@ -15,9 +15,9 @@ uint64_t sub_141827150(struct s_141827150_0 *a1, struct s_141827150_1 *a2, struc
     uint64_t v4, v10;
     struct s_141827150_33 *v5;
     struct s_140d64990_1 *v6;
-    bool v9;
+    bool v9, v12;
     double v11;
-    uint128_t v12, v13, v14;
+    uint128_t v13, v14, v15;
     uint64_t local_20;
 
     v1 = a2->f0x0_32;
@@ -82,7 +82,8 @@ uint64_t sub_141827150(struct s_141827150_0 *a1, struct s_141827150_1 *a2, struc
         return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
     case 3:
         v11 = as_f64((uint64_t)as_u128(modf(a2->f0x10_64, &local_20)));
-        if (v11 != 0.0) {
+        v12 = f64_unordered(v11, 0.0);
+        if (f64_lessgreater(v11, 0.0) || v12) {
             v4 = (__clobbered_rax & 0xffffffffffffff00) | 1;
             if (v8 == 4) {
                 return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
@@ -101,15 +102,15 @@ uint64_t sub_141827150(struct s_141827150_0 *a1, struct s_141827150_1 *a2, struc
                 v4 = (v4 & 0xffffffffffffff00) | (uint8_t)v9;
                 return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
             }
-            v12 = local_20;
-            v13 = 0x41dfffffffc00000;
-            v14 = 0xc1e0000000000000;
+            v13 = local_20;
+            v14 = 0x41dfffffffc00000;
+            v15 = 0xc1e0000000000000;
         } else {
-            v12 = local_20;
-            v13 = 0x41efffffffe00000;
-            v14 = 0;
+            v13 = local_20;
+            v14 = 0x41efffffffe00000;
+            v15 = 0;
         }
-        v4 = (uint32_t)(v_fcmp_ole64x2(v14, v12) & v_fcmp_ole64x2(v12, v13));
+        v4 = (uint32_t)(v_fcmp_ole64x2(v15, v13) & v_fcmp_ole64x2(v13, v14));
         return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
     case 4: case 5: case 6: case 7: case 8: case 11:
         v4 = 0;

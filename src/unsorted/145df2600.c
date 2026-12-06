@@ -12,8 +12,7 @@ void sub_145df2600(struct s_145df2600_0 *a1)
     struct s_145df2600_32 *v2;
 
     sub_140004b40(&g_149a620e0);
-    v1 = a1->f0x20_64;
-    a1->f0x20_64 = v1 == 0 ? (uint64_t)&g_149a62110 : v1;
+    v1 = atomic_cas64((uint64_t)&a1->f0x20_64, 0, (uint64_t)&g_149a62110);
     if (-v1 != 0) {
         sub_144d9dab0(&g_149a620e0); return;
     }

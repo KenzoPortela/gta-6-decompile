@@ -24,7 +24,7 @@ _Static_assert(sizeof(struct s_142ce1030_37) == 45384, "");
 
 struct s_142ce1030_1;
 
-void class_14635c300__vf19(uint64_t a1, struct s_142ce1030_1 *a2);
+uint64_t class_14635c300__vf19(uint64_t a1, struct s_142ce1030_1 *a2);
 
 #ifdef __cplusplus
 }

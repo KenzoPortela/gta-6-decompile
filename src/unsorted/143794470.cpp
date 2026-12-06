@@ -16,7 +16,7 @@ int8_t class_14650d2b0::vf5(struct s_140086830_43 *a2)
     uint128_t v6, v7, v8;
     uint128_t local_38;
 
-    v1 = (struct s_143794470_32 *)sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8);
+    v1 = (struct s_143794470_32 *)sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
     if (v1 == NULL) {
         return 2 - (this->f0x10_f32 > 0.0f);
     }

@@ -72,14 +72,14 @@ struct s_14318c830_1;
 struct s_1400095a0_32;
 struct s_14318c860_1;
 
-void sub_14318c540(struct s_14318c540_0 *a1);
-void sub_14318c5d0(struct s_14318c5d0_0 *a1);
-void sub_14318c650(void *a1);
-void sub_14318c6e0(void *a1);
-void sub_14318c770(void *a1);
-void sub_14318c800(struct s_14318c800_0 *a1, struct s_14318c800_1 *a2);
-void sub_14318c830(struct s_14318c830_0 *a1, struct s_14318c830_1 *a2);
-void sub_14318c860(struct s_14318c860_0 *a1, struct s_14318c860_1 *a2);
+int32_t sub_14318c540(struct s_14318c540_0 *a1);
+uint64_t sub_14318c5d0(struct s_14318c5d0_0 *a1);
+uint64_t sub_14318c650(void *a1);
+uint64_t sub_14318c6e0(void *a1);
+uint64_t sub_14318c770(void *a1);
+uint64_t sub_14318c800(struct s_14318c800_0 *a1, struct s_14318c800_1 *a2);
+uint64_t sub_14318c830(struct s_14318c830_0 *a1, struct s_14318c830_1 *a2);
+uint64_t sub_14318c860(struct s_14318c860_0 *a1, struct s_14318c860_1 *a2);
 uint64_t sub_14318c890(uint64_t a1);
 int32_t sub_14318c8c0(uint32_t a1);
 

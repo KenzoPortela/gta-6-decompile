@@ -11,6 +11,7 @@ extern "C" {
 #define s_1412ce0d0_35 s_1400019e0_34
 #define s_1412ce4c0_0 s_140129c40_0
 #define s_1412ce560_2 s_140103c40_33
+#define s_1412ce560_16 s_140005a50_0
 #define s_1412ce560_32 s_140005a50_0
 
 struct s_1412ce050_32 {
@@ -55,7 +56,7 @@ struct s_1412ce050_32;
 struct s_1412ce560_0;
 struct s_140103c40_33;
 
-int32_t sub_1412cdfe0(void);
+void sub_1412cdfe0(void);
 void sub_1412ce050(struct s_1412ce050_0 *a1, uint16_t a2, uint16_t a3);
 void sub_1412ce0d0(struct s_1412ce0d0_0 *a1, struct s_1412ce0d0_1 *a2, uint32_t a3);
 int8_t sub_1412ce4c0(struct s_1412ce4c0_0 *a1);

@@ -33,7 +33,7 @@ void sub_14587db70(void)
     return;
 }
 
-int32_t sub_14587dbc0(void)
+void sub_14587dbc0(void)
 {
     *(uint32_u *)&g_14a1e8028 = 0xffffffff;
     *(v256_u *)&g_14a1e8030 = v256(0, 0, 0, 0);
@@ -91,7 +91,7 @@ int32_t sub_14587dbc0(void)
     *(uint8_t *)&g_14a1e82cc = 0;
     *(uint32_u *)&g_14a1e82d0 = 0;
     *(uint128_u *)&g_14a1e82d8 = 0;
-    return 0xffffffff;
+    return;
 }
 
 void sub_14587dd60(void)

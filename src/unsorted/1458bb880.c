@@ -7,8 +7,8 @@
 
 int8_t sub_1458bb880(struct s_1458bb880_0 *a1)
 {
-    uint64_t v1, v6;
-    uint8_t v2, v4, v5;
+    uint64_t v1, v7;
+    uint8_t v2, v4, v5, v6;
     uint128_t v3;
     uint128_t local_38;
     uint128_t local_28;
@@ -24,8 +24,9 @@ int8_t sub_1458bb880(struct s_1458bb880_0 *a1)
         v5 = (a1->f0x518_32 >> 21) & 1;
         local_38 = *(uint128_t *)((void *)a1 + 2544);
         local_28 = v3;
-        v6 = sub_141bd1800(&local_28, &local_38);
-        v2 = (uint8_t)v6 | (v5 & v4);
+        v6 = v5 & v4;
+        v7 = sub_141bd1800(&local_28, &local_38);
+        v2 = (uint8_t)v7 | v6;
     }
     return v2;
 }

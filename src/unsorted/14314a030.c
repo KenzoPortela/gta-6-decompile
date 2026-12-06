@@ -26,7 +26,7 @@ uint64_t sub_14314a030(struct s_14314a030_0 *a1, uint32_t a2, uint32_t a3, struc
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v2, 11)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 11))(v2)   == 0) {
         v3 = 0;
     } else {
         sub_14312d920(a1, &local_34, a3, v1);

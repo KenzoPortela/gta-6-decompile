@@ -5,7 +5,6 @@
 #include "unsorted/140004380.h"
 #include "unsorted/1401167b0.h"
 #include "unsorted/140148d00.h"
-#include "unsorted/140148d10.h"
 #include "unsorted/140229100.h"
 #include "unsorted/141c86590.h"
 #include "unsorted/1422a2c90.h"
@@ -13,7 +12,7 @@
 #include "unsorted/144f2aa50.h"
 #include "unsorted/144f97130.h"
 
-struct s_141c86590_16 *sub_1422996e0(struct class_14619bac0 *a1, uint64_t a2)
+struct s_141c86590_16 *sub_1422996e0(struct class_14619bac0 *a1, void *a2)
 {
     struct s_141c86590_16 *v1;
     uint64_t v2, v4, v10;
@@ -38,7 +37,7 @@ struct s_141c86590_16 *sub_1422996e0(struct class_14619bac0 *a1, uint64_t a2)
         if (v4 != 0) {
             ((fn_t)v4)(((uint64_t)v3 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v3);
+        sub_144d9c130(v3, 104);
     }
     v5 = (struct s_1422996e0_33 *)sub_144f97130(104);
     if (v5 != NULL) {
@@ -67,7 +66,7 @@ struct s_141c86590_16 *sub_1422996e0(struct class_14619bac0 *a1, uint64_t a2)
         v10 = v7->f0xf08_16;
     }
     v7->f0xf08_16 = v10 + 1;
-    *(uint64_u *)(v11 + ((uint64_t)(uint16_t)v10 << 3)) = a2;
+    *(ptr_u *)(v11 + ((uint64_t)(uint16_t)v10 << 3)) = a2;
     v6->f0xf6_8 = 1;
     return v1;
 }

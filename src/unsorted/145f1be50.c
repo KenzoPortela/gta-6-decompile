@@ -9,6 +9,7 @@ void sub_145f1be50(void *a1, uint64_t a2)
 {
     void *v1, *v2;
     uint32_t v3;
+    uint64_t v4;
 
     if (a2 == 0) {
         return;
@@ -25,9 +26,10 @@ void sub_145f1be50(void *a1, uint64_t a2)
             }
         }
         sub_140a86af0(v1);
-        if (a2 == 1) break;
         v1 = v1 - 48;
-        a2 = a2 - 1;
+        v4 = a2 - 1;
+        if (a2 == 1) break;
+        a2 = v4;
     }
     return;
 }

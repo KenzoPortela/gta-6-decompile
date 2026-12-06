@@ -15,19 +15,20 @@ int8_t sub_1408aadb0(void)
 void sub_1408aadc0(void)
 {
     uint32_t v1;
-    uint64_t v2;
-    void *v3;
+    uint64_t v2, v3;
+    void *v4;
 
     sub_144fab4b0(1);
     v1 = *(uint32_u *)&g_149f360f8;
     *(uint8_t *)&g_147c18b80 = 1;
     if (v1 != 0) {
-        v2 = 0;
+        v2 = (uint64_t)v1 << 4;
+        v3 = 0;
         do {
-            v3 = *(ptr_u *)(g_149f160f8 + v2);
-            VCALL(v3, 63)(v3, 2);
-            v2 = v2 + 16;
-        } while ((uint64_t)v1 << 4 != v2);
+            v4 = *(ptr_u *)(g_149f160f8 + v3);
+            VCALL(v4, 63)(v4, 2);
+            v3 = v3 + 16;
+        } while (v2 != v3);
     }
     *(uint8_t *)&g_147c18b80 = 0;
     *(uint32_u *)&g_149f160f4 = 0;

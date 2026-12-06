@@ -18,10 +18,10 @@ int8_t class_146614150::vf4(struct s_144403e10_1 *a2)
         v2 = 0;
     } else {
         if (v1->f0x4_8 == 0) {
-            v3 = ((uint64_t)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0)));
+            v3 = sub_144e6ea00(a2, 0);
             if (v3 != 0) {
                 v1->f0x4_8 = 1;
-                v1->f0x0_32 = (uint32_t)sub_14317cc70(((void *)(v3)), ((void *)(a2->f0x50_64)));
+                v1->f0x0_32 = (uint32_t)sub_14317cc70(v3, a2->f0x50_64);
             }
         }
         v4 = v1->f0x0_32;

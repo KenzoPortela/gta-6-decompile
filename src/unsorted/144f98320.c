@@ -6,6 +6,7 @@
 #include "unsorted/140005a50.h"
 #include "unsorted/1400065c0.h"
 #include "unsorted/140007210.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000ae60.h"
 #include "unsorted/14000dce0.h"
 #include "unsorted/14001ae10.h"
@@ -19,7 +20,6 @@
 #include "unsorted/1400fbd10.h"
 #include "unsorted/14011c6a0.h"
 #include "unsorted/14014ede0.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1401edbd0.h"
 #include "unsorted/1403ac7f0.h"
 #include "unsorted/1403acc30.h"
@@ -567,6 +567,7 @@ void *sub_144f98d80(struct s_144f98d80_0 *a1)
     uint32_t v1, v3, v4, v5, v7, v8, v9, v10, v11;
     struct s_144f98d80_32 *v2;
     struct s_144f98d80_33 *v6;
+    bool v12, v13;
 
     if ((a1->f0x18_8 & 1) == 0) {
         v1 = a1->f0xc_32;
@@ -592,7 +593,9 @@ void *sub_144f98d80(struct s_144f98d80_0 *a1)
     v9 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v8 << 2));
     v10 = ~v9 & v6->f0x30_32;
     v11 = v9 & 0x7fe0000;
-    if ((v10 != 0 || v11 != v7) && ((v10 == 0) & (v11 == v7)) != 1) {
+    v12 = v11 == v7;
+    v13 = v10 == 0;
+    if ((v10 != 0 || v11 != v7) && (v13 & v12) != 1) {
         return NULL;
     }
     return (void *)(v8 * v6->f0x8_32 + v6->f0x0_64);

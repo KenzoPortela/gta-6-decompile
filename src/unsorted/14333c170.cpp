@@ -39,7 +39,7 @@ int8_t class_1463f95a0::vf9(struct s_1400016d0_33 *a2, struct s_140001440_32 *a3
         local_28 = (uint64_t)a3;
         v3 = (uint64_t)&local_14;
     }
-    sub_14333c350(v1, v2, ((void *)(v3)), a2, local_28);
+    sub_14333c350(v1, v2, v3, a2, local_28);
     v5 = local_14;
     if (v5 == 0) {
         return 0;

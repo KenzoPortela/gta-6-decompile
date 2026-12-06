@@ -20,10 +20,10 @@ int32_t class_1463c5260::vf166(struct s_140679050_1 *a2)
     struct s_141ff5520_32 *v5, *v10;
     struct s_140066b50_0 *v9;
 
-    if ((uint8_t)sub_140679520(((struct class_1463c2af0 *)(this)), a2) != 0) {
+    if ((uint8_t)sub_140679520(this, a2) != 0) {
         return 0;
     }
-    v1 = sub_140679260(((struct class_1463c2af0 *)(this)));
+    v1 = sub_140679260(this);
     v2 = (rdi & 0xffffffffffffff00) | 1;
     if ((uint8_t)v1 != 0) {
         return v2;
@@ -61,7 +61,7 @@ int32_t class_1463c5260::vf166(struct s_140679050_1 *a2)
                     if ((this->f0x420_8 & 0x10) != 0) {
                         return v2;
                     }
-                    if ((uint8_t)sub_140679420(((struct class_1463c2af0 *)(this))) != 0) {
+                    if ((uint8_t)sub_140679420(this) != 0) {
                         return v2;
                     }
                     goto L_b16;
@@ -88,10 +88,10 @@ int32_t class_1463c5260::vf166(struct s_140679050_1 *a2)
 L_b16:
     v8 = sub_144e6ea40(*(uint32_u *)(this->f0x10_64 + 156));
     if (v8 != 0) {
-        v9 = (struct s_140066b50_0 *)sub_144e6e9f0(((void *)(v8)));
+        v9 = (struct s_140066b50_0 *)sub_144e6e9f0(v8);
         v10 = (struct s_141ff5520_32 *)this->f0x290_64;
         v11 = (uint8_t)sub_140066b50(v9, 0x7e4a226);
-        return (rdi & 0xffffffffffffff00) | (uint8_t)!(((uint32_t)*(uint8_t *)(((char *)((void *)v10)) + (v11 >> 3) + 369) >> (v11 & 7)) & 1);
+        return (rdi & 0xffffffffffffff00) | (uint8_t)!(((uint32_t)*(uint8_t *)((void *)v10 + (v11 >> 3) + 369) >> (v11 & 7)) & 1);
     }
     return 0;
 }

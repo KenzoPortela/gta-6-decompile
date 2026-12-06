@@ -35,7 +35,11 @@ struct s_140dcd060_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140dcd060_32) == 1482, "");
 struct s_140dcd060_33 {
-    uint8_t _pad_0x0[908];
+    uint64_t f0x0_64;
+    uint8_t _pad_0x8[440];
+    uint64_t f0x1c0_64;
+    uint8_t _pad_0x1c8[448];
+    uint32_t f0x388_32;
     uint32_t f0x38c_32;
     uint8_t _pad_0x390[40];
     uint32_t f0x3b8_32;

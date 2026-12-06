@@ -34,7 +34,7 @@ int32_t sub_141cf05d0(struct s_141cf05d0_0 *a1, uint64_t a2, uint8_t a3, uint64_
             v2 = local_44;
             if (v2 >= 0) {
                 v3 = (float)(int32_t)(v2 - local_4c) + a1->f0x1e0_f32;
-                ((void (*)(FD_ANYARGS))sub_140f2e770)(a1,   &v4);
+                sub_140f2e770(a1,   &v4);
                 a1->f0x1fc_f32 = v3 - (as_f32((uint32_t)v4) + as_f32((uint32_t)v4));
                 return a1->f0x1e4_32;
             }

@@ -39,7 +39,7 @@ struct class_1465c7770;
 struct s_1400016d0_33;
 
 int32_t sub_140bbe2c0(struct s_140bbe2c0_0 *a1);
-int32_t sub_140bbe450(void *a1, struct s_140bbe450_1 *a2, struct s_140bbe450_2 *a3, void *a4, uint64_t a5, uint64_t a6);
+void sub_140bbe450(void *a1, struct s_140bbe450_1 *a2, struct s_140bbe450_2 *a3, void *a4, uint64_t a5, uint64_t a6);
 void sub_140bbe510(uint32_t a1, uint8_t a2, uint64_t a3);
 void sub_140bbe710(struct s_140bbe710_0 *a1, struct s_140bbe710_1 *a2, uint8_t a3);
 

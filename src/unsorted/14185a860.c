@@ -6,21 +6,21 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_14185a860(struct s_14185a870_0 *a1)
+uint64_t sub_14185a860(struct s_14185a870_0 *a1)
 {
-    sub_14185a870(a1); return;
+    return sub_14185a870(a1);
 }
 
-void sub_14185a870(struct s_14185a870_0 *a1)
+uint64_t sub_14185a870(struct s_14185a870_0 *a1)
 {
     struct s_1441e1bd0_0 *v1;
 
     sub_140004b40(&g_149a62470);
     v1 = (struct s_1441e1bd0_0 *)a1->f0x8_64;
     if (v1 == NULL) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 56);
     } else {
         sub_1441e1bd0(v1);
     }
-    sub_144d9dab0(&g_149a62470); return;
+    return sub_144d9dab0(&g_149a62470);
 }

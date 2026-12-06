@@ -6,8 +6,7 @@ void *sub_1451fb610(void *a1, void *a2)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)a2;
-    *(uint32_u *)a2 = 0xfffffff;
+    v1 = atomic_xchg32((uint64_t)a2, 0xfffffff);
     *(uint32_u *)a1 = v1;
     return a1;
 }

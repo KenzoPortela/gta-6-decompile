@@ -11,7 +11,7 @@ void class_146401bd0::vf3(uint8_t a2)
 
     if (a2 == 0) {
         if (this->f0x2c_f32 > 0.0f) {
-            v1 = ((struct s_140001440_32 *)(*(ptr_u *)(this->f0x8_64 + 160)));
+            v1 = *(ptr_u *)(this->f0x8_64 + 160);
             if (v1 != NULL) {
                 sub_1451a8a40(v1->f0x9c_32); return;
             }

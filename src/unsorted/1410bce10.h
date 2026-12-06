@@ -13,7 +13,7 @@ struct s_140001440_32;
 #define s_1410bce40_0 class_14651e490
 struct class_14651e490;
 
-void sub_1410bce10(struct s_1410bce10_0 *a1);
+struct s_1410bce40_0 *sub_1410bce10(struct s_1410bce10_0 *a1);
 __regs_t sub_1410bce40(struct s_1410bce40_0 *a1);
 
 #ifdef __cplusplus

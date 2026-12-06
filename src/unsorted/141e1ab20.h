@@ -13,10 +13,11 @@ extern "C" {
 #define s_141e1ab20_36 class_146628a10
 #define s_141e1ab20_2 class_146660100
 
-struct class_146660100;
 struct s_1400016d0_33;
+#define s_141e1ab20_2 class_146660100
+struct class_146660100;
 
-uint64_t sub_141e1ab20(struct s_141e1ab20_0 *a1, uint32_t a2, struct class_146660100 *a3, uint32_t a4, uint8_t a5, uint64_t a6, uint32_t a7);
+uint64_t sub_141e1ab20(struct s_141e1ab20_0 *a1, uint32_t a2, struct s_141e1ab20_2 *a3, uint32_t a4, uint8_t a5, uint64_t a6, uint32_t a7);
 
 #ifdef __cplusplus
 }

@@ -24,7 +24,7 @@ uint64_t sub_14230a660(struct s_14230a660_0 *a1, void *a2)
             v5 = NULL;
         } else {
             local_34 = v3;
-            v5 = (uint8_t)VCALL(v4, 3)(v4, &local_34)   == 0 ? NULL : v4;
+            v5 = ((uint8_t (*)(FD_ANYARGS))VCALL(v4, 3))(v4, &local_34)   == 0 ? NULL : v4;
             v3 = *(uint32_u *)a2;
         }
         if (v5 != NULL) {

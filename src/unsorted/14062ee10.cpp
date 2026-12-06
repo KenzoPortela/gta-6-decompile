@@ -9,7 +9,7 @@
 #include "unsorted/140a173f0.h"
 #include "unsorted/14536bbd0.h"
 
-void sub_14062ee10(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
+struct class_146675460 *sub_14062ee10(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
 {
     struct class_146675460 *v1;
 
@@ -17,10 +17,10 @@ void sub_14062ee10(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
     if (v1 != NULL) {
         ((struct class_146675460 *)(v1))->ctor(a1, a2, a3, a4);
     }
-    return;
+    return v1;
 }
 
-void sub_14062ee60(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
+struct class_146675520 *sub_14062ee60(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
 {
     struct class_146675520 *v1;
 
@@ -28,7 +28,7 @@ void sub_14062ee60(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
     if (v1 != NULL) {
         ((struct class_146675520 *)(v1))->ctor(a1, a2, a3, a4);
     }
-    return;
+    return v1;
 }
 
 int32_t class_146675580::vf1()
@@ -45,7 +45,7 @@ int32_t class_146675580::vf1()
     return 0;
 }
 
-void sub_14062eef0(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
+struct class_146675580 *sub_14062eef0(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
 {
     struct class_146675580 *v1;
 
@@ -53,7 +53,7 @@ void sub_14062eef0(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
     if (v1 != NULL) {
         ((struct class_146675580 *)(v1))->ctor(a1, a2, a3, a4);
     }
-    return;
+    return v1;
 }
 
 struct class_146675580 *class_146675580::ctor(uint16_t a2, uint16_t a3, uint16_t a4, uint16_t a5)
@@ -106,7 +106,7 @@ struct class_146675520 *class_146675520::ctor(uint16_t a2, uint16_t a3, uint16_t
     *(uint64_u *)(((char *)((void *)this)) + 40) = 0xffffffffffffffff;
     v2 = sub_14062f270(0);
     v3 = ((char *)((void *)this)) + 56;
-    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
+    if ((uint8_t)v2 == 0) {
         this->f0x58_64 = 0;
         *(v256_u *)v3 = v256(0, 0, 0, 0);
     } else {
@@ -159,7 +159,7 @@ struct class_146675460 *class_146675460::ctor(uint16_t a2, uint16_t a3, uint16_t
     v5 = ((char *)((void *)this)) + 72;
     this->f0x40_64 = 0xffffffffffffffff;
     *(v256_u *)(((char *)((void *)this)) + 32) = v256(0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff, 0xffffffffffffffff);
-    if (__builtin_expect(!!((uint8_t)v4 == 0), 0)) {
+    if ((uint8_t)v4 == 0) {
         this->f0x68_64 = 0;
         *(v256_u *)v5 = v256(0, 0, 0, 0);
     } else {

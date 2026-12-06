@@ -3,12 +3,11 @@
 #include "unsorted/142d60f80.h"
 #include "unsorted/144d9a260.h"
 
-int8_t sub_142d60f80(void *a1, int64_t a2, uint64_t a3, struct s_142d60f80_3 *a4, uint64_t a5)
+void sub_142d60f80(void *a1, int64_t a2, uint64_t a3, struct s_142d60f80_3 *a4, uint64_t a5)
 {
     uint64_t v1, v6, v11, v17, v24, v28;
     int64_t v2, v3, v4, v5, v7, v20;
     void *v8, *v9, *v10, *v12, *v13, *v14, *v15, *v16, *v18, *v19, *v21, *v22, *v23, *v25, *v26, *v27;
-    uint8_t v29;
     uint64_t local_58;
     uint64_t local_50;
     uint64_t local_48;
@@ -27,7 +26,7 @@ int8_t sub_142d60f80(void *a1, int64_t a2, uint64_t a3, struct s_142d60f80_3 *a4
             v6 = v5 << 1;
             v7 = v6 + 2;
             v4 = v6 + 1;
-            if ((uint8_t)((fn_t)v1)(a1 + (v7 << 6), a1 + (v4 << 6))   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v1))(a1 + (v7 << 6), a1 + (v4 << 6))   == 0) {
                 v4 = v7;
             }
             v8 = a1 + (v5 << 6);
@@ -77,7 +76,7 @@ int8_t sub_142d60f80(void *a1, int64_t a2, uint64_t a3, struct s_142d60f80_3 *a4
     while (v4 > a2) {
         v20 = (v4 - 1) >> 1;
         v21 = a1 + (v20 << 6);
-        if ((uint8_t)((fn_t)v1)(v21, a4)   == 0) break;
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v1))(v21, a4)   == 0) break;
         v22 = a1 + (v4 << 6);
         *(v256_u *)v22 = *(v256_u *)v21;
         v23 = v21 + 32;
@@ -112,7 +111,6 @@ int8_t sub_142d60f80(void *a1, int64_t a2, uint64_t a3, struct s_142d60f80_3 *a4
     a4->f0x28_64 = 0;
     a4->f0x30_32 = 0;
     a4->f0x20_8 = 1;
-    v29 = a4->f0x38_8;
-    *(uint8_t *)(v27 + 56) = v29;
-    return v29;
+    *(uint8_t *)(v27 + 56) = a4->f0x38_8;
+    return;
 }

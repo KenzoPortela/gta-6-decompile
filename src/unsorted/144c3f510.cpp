@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/144c3f510.h"
 #include "unsorted/140001000.h"
-#include "unsorted/14004b660.h"
 #include "unsorted/1406ce4d0.h"
 #include "unsorted/140987b30.h"
 #include "unsorted/1439964c0.h"
@@ -22,7 +21,7 @@ void class_146708a60::vf41(uint64_t a2, uint32_t a3)
             local_14 = 0;
             v1 = sub_140987f10(this);
             v2 = (struct s_144c3f510_32 *)this->f0x8_64;
-            if ((uint8_t)sub_145467f40(v2->f0x44_32, ((struct s_145467f50_1 *)(v2->f0x48_64)), v1, &local_14) != 0) {
+            if ((uint8_t)sub_145467f40(v2->f0x44_32, v2->f0x48_64, v1, &local_14) != 0) {
                 sub_144c3f5e0(this, local_14);
             }
         }
@@ -39,7 +38,7 @@ void class_146708a60::vf42(uint64_t a2, uint32_t a3)
     if (a3 != 8) {
         return;
     }
-    v1 = (struct s_144c3f570_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
+    v1 = (struct s_144c3f570_32 *)sub_14503fa30((void *)this + 80);
     if (v1 != NULL) {
         v2 = (struct s_1439964c0_0 *)sub_144f12500(v1->f0x9c_32);
         if (v2 != NULL) {
@@ -55,20 +54,19 @@ void class_146708a60::vf42(uint64_t a2, uint32_t a3)
     return;
 }
 
-void sub_144c3f5e0(struct class_146708a60 *a1, uint128_t a2)
+uint64_t sub_144c3f5e0(struct class_146708a60 *a1, uint128_t a2)
 {
     struct s_144c3f5e0_32 *v1;
     uint32_t v2;
-    struct s_1406cf720_0 *v3;
 
-    v1 = (struct s_144c3f5e0_32 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)a1)) + 80)));
+    v1 = (struct s_144c3f5e0_32 *)sub_14503fa30((void *)a1 + 80);
     if (v1 != NULL) {
         v2 = v1->f0x9c_32;
-        v3 = (struct s_1406cf720_0 *)sub_144f12500(v2);
-        if (v3 != NULL) {
+        v1 = (struct s_144c3f5e0_32 *)sub_144f12500(v2);
+        if (v1 != NULL) {
             sub_1406cf5d0(v2, 0, 0.0, -2.0f, 0xbf800000);
-            sub_1406cf720(v3, a2, 0.0f, -1.0f, 0x40000000);
+            v1 = (struct s_144c3f5e0_32 *)sub_1406cf720(v1, a2, 0.0f, -1.0f, 0x40000000);
         }
     }
-    return;
+    return (uint64_t)v1;
 }

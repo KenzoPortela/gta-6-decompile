@@ -21,7 +21,7 @@ void sub_145b21f60(void)
     sub_145b22080(v1, 0, 150.0f, 1);
     sub_145b22080(v1, 1, 80.0f, 0);
     sub_145b22080(v1, 2, 2000.0f, 0);
-    sub_145b220d0(&g_14aad4020);
+    sub_145b220d0(&g_14aad4020, 2);
     v2 = sub_14001d1c0(&g_14aad3da0);
     sub_1455448d0(&g_14aad4030, (uint32_t)v2);
     v3 = sub_14001d1c0(&g_14aad3da0);

@@ -1,28 +1,28 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1404f4c20.h"
-#include "unsorted/140013790.h"
-#include "unsorted/14002d3d0.h"
+#include "unsorted/14002d460.h"
 #include "unsorted/140062d70.h"
+#include "unsorted/140062dd0.h"
 #include "unsorted/140062fc0.h"
 #include "unsorted/1401379f0.h"
 #include "unsorted/144ea3070.h"
 #include "unsorted/144ff1140.h"
 #include "unsorted/144ff3740.h"
 
-void sub_1404f4c20(void *a1, struct s_144ea31c0_0 *a2, struct s_144ff22e0_0 *a3)
+void sub_1404f4c20(void *a1, struct class_14668b560 *a2, struct s_144ff22e0_0 *a3)
 {
     struct class_1466759e0 *v1;
 
     v1 = (struct class_1466759e0 *)sub_1401379f0(64);
     ((struct class_1466759e0 *)(v1))->ctor(((uint64_t)(a1)));
-    sub_144ea3190(((struct class_146675d60 *)(v1)), a2);
+    sub_144ea3190(((struct class_146675d60 *)(v1)), ((struct class_146676680 *)(a2)));
     ((struct class_1466759e0 *)(v1))->sub_1404f4cb0(a3); return;
 }
 
 struct class_1466759e0 *class_1466759e0::ctor(uint64_t a2)
 {
-    class_146675860__ctor((struct class_146675860 *)this);
+    ((struct class_146675860 *)((struct class_146675860 *)this))->ctor();
     this->vt = ((struct class_1466759e0_vtbl *)((void *)&g_1466759e0));
     *(uint128_u *)(((char *)((void *)this)) + 40) = 0;
     this->f0x38_64 = a2;

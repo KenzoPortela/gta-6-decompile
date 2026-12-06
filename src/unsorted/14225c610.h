@@ -27,12 +27,14 @@ _Static_assert(sizeof(struct class_1466259f8_vtbl) == 16, "");
     uint64_t f0xc0_64;
 struct class_1466259f8 { union { struct class_1466259f8_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466259f8 
 #ifdef __cplusplus
-void ctor(uint32_t a2); void ctor_2(uint32_t a2); void ctor_3(uint32_t a2); void ctor_4(uint32_t a2); void ctor_5(uint32_t a2); void ctor_6(uint32_t a2); void ctor_7(uint32_t a2);
+struct class_146209118 * ctor(uint32_t a2); struct class_146209118 * ctor_2(uint32_t a2); struct class_146209118 * ctor_3(uint32_t a2); struct class_146209118 * ctor_4(uint32_t a2); struct class_146209118 * ctor_5(uint32_t a2); struct class_146209118 * ctor_6(uint32_t a2); struct class_146209118 * ctor_7(uint32_t a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466259f8) == 200, "");
 
 struct class_1466259f8;
+#define s_144faf870_0 class_146209118
+struct class_146209118;
 
 
 #ifdef __cplusplus

@@ -16,13 +16,13 @@ struct s_1456da270_0 *sub_1456da270(struct s_1456da270_0 *a1, struct s_1456da340
     uint32_t v3;
     uint64_t v4, v5;
 
-    v1 = ((char *)((void *)a1)) + 32;
+    v1 = (void *)a1 + 32;
     ((struct class_1465f4440 *)((struct class_1465f4440 *)v1))->ctor_2();
     *(v256_u *)&a1->f0x1e0_64 = v256(0, 0, 0, 0);
     a1->f0x8_64 = (uint64_t)a2;
     a1->f0x10_64 = (uint64_t)a3;
     a1->f0x18_64 = (uint64_t)a4;
-    sub_1456da340(((struct class_1465f4440 *)(v1)), a2);
+    sub_1456da340(v1, a2);
     if (a4 == NULL) {
         v2 = a3->f0x8_32;
         v3 = mulhi_s32((uint32_t)v2, 0x55555556) + (uint32_t)((uint64_t)((int64_t)v2 * 1431655766) >> 63);
@@ -53,13 +53,13 @@ void sub_1456da340(struct s_1456da340_0 *a1, struct s_1456da340_1 *a2)
 
 struct class_1465f4440 *class_1465f4440::ctor_2()
 {
-    *(v256_u *)(((char *)((void *)this)) + 308) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 288) = v256(0, 0, 0, 0);
-    this->vt = ((struct class_1465f4440_vtbl *)((void *)&g_1465f4440));
-    *(v256_u *)(((char *)((void *)this)) + 352) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 308) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 288) = v256(0, 0, 0, 0);
+    this->vt = (void *)&g_1465f4440;
+    *(v256_u *)((void *)this + 352) = v256(0, 0, 0, 0);
     this->f0x180_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 392) = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 404) = 0;
+    *(uint128_u *)((void *)this + 392) = 0;
+    *(uint128_u *)((void *)this + 404) = 0;
     this->f0x1a4_8 = 1;
     this->f0x1a8_32 = 0;
     this->f0x1b0_64 = 0;

@@ -22,24 +22,27 @@ void *class_14636cb60::vf5(void *a2)
         v2 = this->f0x38_32;
         v3 = (uint64_t)v2 & 0x1ffff;
         if (v3 == 0x1ffff) {
-            *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 64);
+            *(uint128_t *)a2 = *(uint128_t *)((void *)this + 64);
             return a2;
         }
-        v4 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
+        v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v4 == NULL) {
-            *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 64);
+            *(uint128_t *)a2 = *(uint128_t *)((void *)this + 64);
             return a2;
         }
         v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-        if (((v5 >> 17) & 0x3ff) == v2 >> 22 && (v6 = v4->f0x30_32, (v5 & v6) == v6)) {
-            v7 = (void *)v4->f0x0_64;
-            if (v7 != NULL) {
-                local_28 = *(uint128_t *)(((char *)(v7)) + (uint32_t)v3 * v4->f0x8_32 + 112);
-                sub_144dc3790(&local_28, a2);
-                return a2;
+        if (((v5 >> 17) & 0x3ff) == v2 >> 22) {
+            v6 = v4->f0x30_32;
+            if ((v5 & v6) == v6) {
+                v7 = (void *)v4->f0x0_64;
+                if (v7 != NULL) {
+                    local_28 = *(uint128_t *)(v7 + (uint32_t)v3 * v4->f0x8_32 + 112);
+                    sub_144dc3790(&local_28, a2);
+                    return a2;
+                }
             }
         }
-        *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 64);
+        *(uint128_t *)a2 = *(uint128_t *)((void *)this + 64);
     } else {
         sub_144fa4390(v1, a2);
     }

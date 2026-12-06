@@ -43,7 +43,7 @@ void sub_144a9c690(struct s_144a9c690_0 *a1, uint32_t a2, uint8_t a3, uint8_t a4
     if ((uint8_t)sub_145430270(v5, 1) != 0) {
         return;
     }
-    v6 = (struct s_143d6a8d0_0 *)sub_14518cf10(v4);
+    v6 = (struct s_143d6a8d0_0 *)sub_14518cf10(v4, 1);
     if (v6 == NULL) {
         sub_14052a0c0(*(uint64_u *)&g_14ab56e30, v3, v3->f0xc0_16, 0x30031, 1, 1, 1, 1, 5);
         v6 = (struct s_143d6a8d0_0 *)sub_14518cf10(v3->f0x9c_32);

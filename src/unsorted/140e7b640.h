@@ -84,7 +84,7 @@ struct s_14048dba0_0;
 extern const uint8_t g_146546310[];
 extern const uint8_t g_146546320[];
 
-void sub_140e7b640(struct s_140e7b640_0 *a1, uint32_t a2, struct s_140e7bad0_0 *a3);
+uint64_t sub_140e7b640(struct s_140e7b640_0 *a1, uint32_t a2, struct s_140e7bad0_0 *a3);
 void sub_140e7b7a0(struct s_140e7b7a0_0 *a1, struct s_140e7b7a0_1 *a2);
 void *sub_140e7b870(uint32_t a1);
 uint64_t sub_140e7b890(struct s_140e7b890_0 *a1);

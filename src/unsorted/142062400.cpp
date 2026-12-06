@@ -7,13 +7,13 @@
 #include "unsorted/144dd79f0.h"
 #include "unsorted/144ecf830.h"
 
-void class_14651ad40::vf31()
+uint64_t class_14651ad40::vf31()
 {
     int8_t v1;
     struct s_142062400_33 *v2;
     struct s_142062400_34 *v3;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = this->f0x2a8_8;
     if (v1 < 0) {
         this->f0x2a8_8 = v1 & 0x7f;
@@ -25,6 +25,6 @@ void class_14651ad40::vf31()
             v3->f0x28e2_8 = v3->f0x28e2_8 & 0x79;
         }
     }
-    sub_140c30d70(((struct class_146417b70 *)(this)));
-    sub_144ecf9b0(); return;
+    sub_140c30d70(this);
+    return sub_144ecf9b0();
 }

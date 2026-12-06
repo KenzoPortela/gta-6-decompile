@@ -31,6 +31,7 @@ int32_t sub_144383200(struct s_14185e550_0 *a1, void *a2, void *a3)
 {
     uint128_t v1, v3, v4, v5, v6, v7;
     float v2;
+    uint32_t v8;
     uint128_t local_148;
     uint128_t local_138;
     uint128_t local_128;
@@ -63,7 +64,8 @@ int32_t sub_144383200(struct s_14185e550_0 *a1, void *a2, void *a3)
     local_148 = v_fmuladd32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), local_f8, v4);
     v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
     v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
+    v8 = ((uint64_t)&local_e8 & 0xffffffffffffff00) | (uint8_t)!(v2 * v2 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7))));
     sub_144e46c00(&local_118, local_a8, &local_148);
     *(uint128_t *)a3 = local_118;
-    return ((uint64_t)&local_e8 & 0xffffffffffffff00) | (uint8_t)!(v2 * v2 > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7))));
+    return v8;
 }

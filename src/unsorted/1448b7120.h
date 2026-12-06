@@ -68,7 +68,7 @@ struct s_14123b2d0_0;
 
 extern const uint8_t g_1466930e0[];
 
-void sub_1448b7120(void);
+struct class_1466930e0 *sub_1448b7120(void);
 void sub_1448b7150(uint64_t a1, struct class_1466930e0 *a2);
 struct s_1448b7200_0 *sub_1448b7200(struct s_1448b7200_0 *a1);
 struct s_1448b7230_0 *sub_1448b7230(struct s_1448b7230_0 *a1);

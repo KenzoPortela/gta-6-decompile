@@ -3,7 +3,7 @@
 #include "unsorted/145c8f660.h"
 #include "unsorted/142213c90.h"
 
-void class_146187af0::vf5()
+uint64_t class_146187af0::vf5()
 {
-    this->vt->vf8(this); return;
+    return this->vt->vf8(this);
 }

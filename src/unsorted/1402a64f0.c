@@ -2,14 +2,14 @@
 #include "imports.h"
 #include "unsorted/1402a64f0.h"
 
-void sub_1402a64f0(void)
+int8_t sub_1402a64f0(void)
 {
-    sub_1402a6500(); return;
+    return sub_1402a6500();
 }
 
-void sub_1402a6500(void)
+int8_t sub_1402a6500(void)
 {
-    sub_1402a6510(); return;
+    return sub_1402a6510();
 }
 
 int8_t sub_1402a6510(void)

@@ -80,7 +80,7 @@ int32_t sub_1416b4490(uint32_t a1, struct s_1416b4490_1 *a2, void *a3, struct s_
         return v31;
     }
     if (v29 > v22->f0x5c_f32) {
-        ((void * (*)(FD_ANYARGS))sub_1454190d0)(a2, (void *)v2 + 0x28b0,   &v32);
+        sub_1454190d0(a2, (void *)v2 + 0x28b0,   &v32);
         if (((uint8_t)v3 | !(1.001f > as_f32((uint32_t)v32))) == 0) {
             v33 = as_f32((uint32_t)v21) - as_f32((uint32_t)v6);
             v34 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v33), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));

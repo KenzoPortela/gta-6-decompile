@@ -8,15 +8,16 @@
 #include "unsorted/140e810f0.h"
 #include "unsorted/1451dbdb0.h"
 
-void sub_140e81000(struct s_140e810f0_0 *a1, struct s_140e81000_1 *a2, struct s_140e81000_2 *a3)
+int32_t sub_140e81000(struct s_140e810f0_0 *a1, struct s_140e81000_1 *a2, struct s_140e81000_2 *a3)
 {
-    struct s_140e81040_0 *v1;
+    uint64_t v1;
+    struct s_140e81040_0 *v2;
 
     a3->f0x1ad_8 = 1;
-    sub_140e810f0(a1, a2, a3);
-    v1 = (struct s_140e81040_0 *)sub_1451dc190(a2->f0x0_64);
-    if (v1 != NULL) {
-        sub_140e81040(v1); return;
+    v1 = sub_140e810f0(a1, a2, a3);
+    v2 = (struct s_140e81040_0 *)sub_1451dc190(a2->f0x0_64);
+    if (v2 != NULL) {
+        return sub_140e81040(v2);
     }
-    return;
+    return v1;
 }

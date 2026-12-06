@@ -4,13 +4,15 @@
 #include "unsorted/140003c30.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/143210dd0.h"
+#include "unsorted/143211990.h"
 #include "unsorted/144fdb1c0.h"
 #include "unsorted/145073c10.h"
 
-void sub_14321c580(void *a1)
+struct s_14321c580_16 *sub_14321c580(void *a1)
 {
     struct s_14321c580_32 *v1;
-    uint64_t v2, v3, v4, v5;
+    uint64_t v2, v3, v4;
+    struct s_14321c580_16 *v5;
     uint64_t local_10;
 
     v1 = *(ptr_u *)*(uint64_u *)a1;
@@ -25,8 +27,8 @@ void sub_14321c580(void *a1)
         }
     }
     sub_144fdb1c0(&g_148012958, 0);
-    v5 = *(uint64_u *)(sub_145073c10() + 568) + 196;
-    *(uint16_u *)v5 = *(uint16_u *)v5 | 0x4c;
+    v5 = *(ptr_u *)(sub_145073c10() + 568);
+    v5->f0xc4_16 = v5->f0xc4_16 | 0x4c;
     v1->f0x10_8 = 0;
-    return;
+    return v5;
 }

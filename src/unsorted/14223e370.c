@@ -3,7 +3,7 @@
 #include "unsorted/14223e370.h"
 #include "unsorted/140001000.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/14037ffb0.h"
+#include "unsorted/140250010.h"
 #include "unsorted/1407ccb90.h"
 #include "unsorted/14223d9a0.h"
 #include "unsorted/14501bc50.h"
@@ -17,7 +17,7 @@ uint64_t sub_14223e370(struct s_14501bc50_0 *a1, uint32_t a2)
     return sub_14501bce0(sub_14501bc50(a1), a2, 0.5f, v1);
 }
 
-void sub_14223e3a0(struct s_14223e3a0_0 *a1)
+int8_t sub_14223e3a0(struct s_14223e3a0_0 *a1)
 {
     struct s_14223e3a0_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -39,5 +39,5 @@ void sub_14223e3a0(struct s_14223e3a0_0 *a1)
     }
     v6 = sub_14223e370(v3->f0x38_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }

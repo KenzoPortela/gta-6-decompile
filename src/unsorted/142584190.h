@@ -128,7 +128,7 @@ void sub_1425857b0(struct s_1425857b0_0 *a1, struct s_1425857b0_0 *a2, uint64_t 
 void sub_142585fd0(void *a1, void *a2, uint64_t a3);
 void sub_142586780(struct s_142586780_0 *a1, struct s_142586780_1 *a2, int64_t a3);
 void sub_142587f60(struct s_142587f60_0 *a1, struct s_142587f60_0 *a2, uint64_t a3);
-uint64_t sub_1425889d0(void *a1, int64_t a2, uint64_t a3, struct s_1425889d0_3 *a4);
+void sub_1425889d0(void *a1, int64_t a2, uint64_t a3, struct s_1425889d0_3 *a4);
 void sub_142588c50(struct s_142588c50_0 *a1, struct s_142588c50_1 *a2, struct s_142588c50_2 *a3);
 void sub_142589170(void *a1, int64_t a2, uint64_t a3, struct s_142589170_3 *a4);
 void sub_1425893a0(struct s_1425893a0_0 *a1, void *a2, void *a3);

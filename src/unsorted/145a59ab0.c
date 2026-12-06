@@ -41,7 +41,7 @@ void sub_145a59b40(void)
     void *v1;
 
     if (*(uint64_u *)&g_149975a58 == 0) {
-        v1 = (void *)sub_144d9c160(16);
+        v1 = (void *)sub_144d9c160(16, 8);
         if (v1 != NULL) {
             sub_145741480(v1);
         }

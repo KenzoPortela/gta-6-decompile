@@ -24,8 +24,8 @@ int32_t class_1464024e0::vf8(struct s_143422550_1 *a2, void *a3)
             v5 = (rax & 0xffffffffffffff00) | v3;
         } else {
             v6 = v2->f0x34_32;
-            local_18 = *(uint128_t *)(((char *)((void *)v2)) + 16);
-            v5 = VCALL(a3, 8)(a3, &local_18, v6, ((char *)((void *)v2)) + 48);
+            local_18 = *(uint128_t *)((void *)v2 + 16);
+            v5 = VCALL(a3, 8)(a3, &local_18, v6, (void *)v2 + 48);
         }
         v1 = (rsi & 0xffffffffffffff00) | (v4 & (uint8_t)v5);
     }

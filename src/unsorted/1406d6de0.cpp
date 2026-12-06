@@ -8,21 +8,22 @@ void class_146530b90::vf5(uint64_t a2, struct s_1406d6e90_2 *a3)
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_1406d6e90_0 *v4;
+    uint64_t v3, v4;
+    struct s_1406d6e90_0 *v5;
 
     v1 = this->f0x30_16;
     if (v1 == 0) {
         return;
     }
     v2 = (void *)this->f0x28_64;
-    v3 = 0;
+    v3 = (uint32_t)v1 << 2;
+    v4 = 0;
     do {
-        v4 = (struct s_1406d6e90_0 *)sub_1406d6e40(*(uint32_u *)(((char *)(v2)) + v3));
-        if (v4 != NULL) {
-            sub_1406d6e90(v4, ((void *)(a2)), a3);
+        v5 = (struct s_1406d6e90_0 *)sub_1406d6e40(*(uint32_u *)(((char *)(v2)) + v4));
+        if (v5 != NULL) {
+            sub_1406d6e90(v5, ((void *)(a2)), a3);
         }
-        v3 = v3 + 4;
-    } while ((uint32_t)v1 << 2 != v3);
+        v4 = v4 + 4;
+    } while (v3 != v4);
     return;
 }

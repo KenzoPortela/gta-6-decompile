@@ -110,7 +110,7 @@ extern const uint8_t g_146194de0[];
 extern const uint8_t g_146194de4[];
 extern const uint8_t g_146194dec[];
 
-void sub_145b37870(struct s_145b37870_0 *a1);
+int8_t sub_145b37870(struct s_145b37870_0 *a1);
 void sub_145b37a20(struct s_145b37a20_0 *a1);
 void sub_145b37a40(struct s_145b37a40_0 *a1);
 void sub_145b37ad0(struct s_145b37ad0_0 *a1);

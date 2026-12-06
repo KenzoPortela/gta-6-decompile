@@ -23,7 +23,7 @@ extern uint64_t g_14764e688;
 
 int32_t sub_140048a30(uint32_t a1);
 uint64_t sub_140048a40(uint32_t a1);
-uint64_t sub_140048a50(void *a1, uint64_t a2);
+uint64_t sub_140048a50(void *a1);
 int32_t sub_140048a60(uint32_t a1);
 int32_t sub_140048ad0(struct s_140048ad0_0 *a1, uint32_t a2);
 

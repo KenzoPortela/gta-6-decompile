@@ -15,7 +15,7 @@ struct s_14028b720_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14028b720_32) == 290, "");
 
-uint64_t sub_14028b720(uint32_t a1);
+void sub_14028b720(uint32_t a1);
 
 #ifdef __cplusplus
 }

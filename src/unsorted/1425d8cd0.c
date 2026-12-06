@@ -4,10 +4,10 @@
 #include "unsorted/14010f240.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1425d8cd0(uint64_t a1, struct s_1425d8cd0_1 *a2, struct s_1425d8cd0_2 *a3)
+uint64_t sub_1425d8cd0(uint64_t a1, struct s_1425d8cd0_1 *a2, struct s_1425d8cd0_2 *a3)
 {
     uint32_t v1, v4, v5;
-    uint64_t v2, v6;
+    uint64_t v2, v6, v7;
     void *v3;
 
     v1 = a3->f0x454_32;
@@ -31,6 +31,7 @@ void sub_1425d8cd0(uint64_t a1, struct s_1425d8cd0_1 *a2, struct s_1425d8cd0_2 *
     }
     a3->f0x454_32 = v2 + 1;
     memcpy(v3 + (uint64_t)(uint32_t)v2 * 280, a2, 280);
-    a3->f0x680_64 = a3->f0x680_64 + a2->f0x100_64;
-    return;
+    v7 = a2->f0x100_64;
+    a3->f0x680_64 = a3->f0x680_64 + v7;
+    return v7;
 }

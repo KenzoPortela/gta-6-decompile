@@ -63,7 +63,7 @@ float sub_140ae6ec0(float a1)
     return v1;
 }
 
-uint128_t sub_140ae6f00(struct s_140ae6f00_0 *a1)
+void sub_140ae6f00(struct s_140ae6f00_0 *a1)
 {
     *(uint128_t *)a1 = 0;
     *(uint64_u *)((void *)a1 + 16) = 0;
@@ -88,5 +88,5 @@ uint128_t sub_140ae6f00(struct s_140ae6f00_0 *a1)
     a1->f0xe8_16 = 0;
     a1->f0xea_8 = 0;
     a1->f0xec_32 = 0;
-    return 0;
+    return;
 }

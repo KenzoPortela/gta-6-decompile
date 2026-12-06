@@ -20,7 +20,7 @@ struct class_146598800 *class_146598800::vf4(uint32_t a2)
         sub_144fd9d80(local_20);
     }
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 80);
     }
     return this;
 }

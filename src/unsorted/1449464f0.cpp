@@ -4,7 +4,7 @@
 #include "unsorted/140057650.h"
 #include "unsorted/144f97130.h"
 
-void class_1466a23b0__vf1(void)
+struct class_1466982c0 *class_1466a23b0__vf1(void)
 {
     struct class_1466982c0 *v1;
 
@@ -12,17 +12,17 @@ void class_1466a23b0__vf1(void)
     if (v1 != NULL) {
         ((struct class_1466982c0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_14659e650 *class_1466a23b0__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146db6a50));
+    return *(ptr_u *)&g_146db6a50;
 }
 
 struct class_1466982c0 *class_1466982c0::ctor()
 {
-    this->vt = ((struct class_1466982c0_vtbl *)((void *)&g_1466982c0));
+    this->vt = (void *)&g_1466982c0;
     this->f0x8_32 = 0;
     return this;
 }

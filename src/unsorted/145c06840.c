@@ -25,7 +25,7 @@ int8_t sub_145c06840(uint32_t a1, uint64_t a2, void *a3, struct s_145c06840_3 *a
     sub_141897a40(v1);
     if (v1 == NULL) {
         a4->f0x4_32 = 0xffffffff;
-        a4->f0x0_32 = 2;
+        (void)(atomic_xchg32((uint64_t)a4, 2));
     }
     return v1 != NULL;
 }

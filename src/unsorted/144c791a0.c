@@ -16,13 +16,13 @@
 #include "unsorted/145227760.h"
 #include "unsorted/1452e25d0.h"
 
-void sub_144c791a0(struct s_144c791a0_0 *a1)
+uint64_t sub_144c791a0(struct s_144c791a0_0 *a1)
 {
     void *v1, *v18, *v20, *v22, *v24, *v36;
     struct s_144c791a0_32 *v2;
     v256_t v3;
     uint128_t v4, v5, v11, v26, v29, v30, v33;
-    uint64_t v6;
+    uint64_t v6, v41;
     struct s_144c791a0_33 *v7, *v39;
     uint32_t v8, v15, v17, v40;
     uint8_t v9;
@@ -35,8 +35,8 @@ void sub_144c791a0(struct s_144c791a0_0 *a1)
     float v25, v27, v28, v31, v32, v34, v35;
     struct s_1450bc1b0_1 *v37;
     struct s_1425571c0_0 *v38;
-    struct s_1452e2b10_0 *v41;
     struct s_1452e2b10_0 *v42;
+    struct s_1452e2b10_0 *v43;
     uint8_t local_248[160];
     uint8_t local_1a8[109];
     uint128_t local_138;
@@ -91,7 +91,7 @@ void sub_144c791a0(struct s_144c791a0_0 *a1)
     if (v7->f0x3c_8 != 1) {
         v10 = v8;
     } else {
-        sub_144c79700(v2, local_e8);
+        sub_144c79700(v2, local_e8, 0xffffffff00000000);
         v11 = *(uint128_t *)local_e8;
         local_138 = v11;
         v12 = (struct s_144c791a0_34 *)a1->f0x18_64;
@@ -210,22 +210,23 @@ void sub_144c791a0(struct s_144c791a0_0 *a1)
             *(uint128_t *)local_e8 = *(uint128_t *)((void *)v39 + 96);
             *(uint32_u *)&local_e8[16] = v40;
             *(uint8_t *)&local_e8[20] = v9;
-            if ((uint8_t)sub_1425571c0(v38, a1->f0x18_64, local_248, local_e8) != 0) goto L_b35;
+            v41 = sub_1425571c0(v38, a1->f0x18_64, local_248, local_e8);
+            if ((uint8_t)v41 != 0) goto L_b35;
         }
     }
     *(uint8_t *)&local_1a8[104] = 1;
-    sub_140e0a0a0(a1->f0x18_64, local_248, 0, 0);
+    v41 = sub_140e0a0a0(a1->f0x18_64, local_248, 0, 0);
 L_b35:
-    v41 = *(ptr_u *)&local_1a8[24];
-    if (v41 != NULL) {
-        sub_1452e2b10(v41, *(uint16_u *)&local_1a8[16]);
+    v42 = *(ptr_u *)&local_1a8[24];
+    if (v42 != NULL) {
+        v41 = sub_1452e2b10(v42, *(uint16_u *)&local_1a8[16]);
     }
     *(uint64_u *)&local_1a8[24] = 0;
-    v42 = *(ptr_u *)&local_1a8[8];
-    if (v42 != NULL) {
-        sub_1452e2b10(v42, *(uint16_u *)local_1a8);
+    v43 = *(ptr_u *)&local_1a8[8];
+    if (v43 != NULL) {
+        v41 = sub_1452e2b10(v43, *(uint16_u *)local_1a8);
     }
-    return;
+    return v41;
 }
 
 void sub_144c79700(struct s_144c79700_0 *a1, void *a2)

@@ -37,14 +37,14 @@ uint64_t class_1466857a0::vf75(void *a2)
         v5 = self->f0x110_32;
         v3 = *(uint64_u *)a2;
     }
-    v6 = (void *)sub_145e75cf0(((struct s_140007de0_32 *)(self->f0x48_64)), v5, v3);
+    v6 = (void *)sub_145e75cf0(self->f0x48_64, v5, v3);
     if (v6 != NULL) {
         return VCALL(v6, 83)(v6, *(uint64_u *)a2);
     }
     if ((uint8_t)sub_144882580(__noarg, __noarg) != 0) {
         v7 = (struct s_141121d20_0 *)sub_1406663a0(v2->f0x9c_32);
         if (v7 != NULL) {
-            v8 = sub_141121d60(((struct s_141121d60_0 *)(self->f0x48_64)), 0);
+            v8 = sub_141121d60(self->f0x48_64, 0);
             if ((uint8_t)sub_141121d20(v7, (uint8_t)v8) == 0) {
                 return 0;
             }

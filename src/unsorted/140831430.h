@@ -114,7 +114,7 @@ extern uint8_t g_1498c15af;
 
 int8_t sub_140831430(struct class_1465b6020 *a1, struct s_1450bc1b0_1 *a2);
 int32_t sub_140831490(struct class_1465b6020 *a1, struct s_1450bc1b0_1 *a2, void *a3, void *a4);
-int32_t sub_140831510(void);
+void sub_140831510(void);
 int8_t sub_140831790(void);
 void sub_1408317a0(struct class_1465b6020 *a1, struct s_1450bc1b0_1 *a2, struct s_1408317a0_2 *a3, void *a4, uint64_t a5);
 

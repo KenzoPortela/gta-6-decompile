@@ -92,7 +92,7 @@ void sub_143e446e0(void);
 void sub_143e44840(struct s_143e449c0_1 *a1);
 int32_t sub_143e449c0(void *a1, struct s_143e449c0_1 *a2);
 int8_t sub_143e44a00(void *a1, struct s_143e44a00_1 *a2);
-int32_t sub_143e44a50(void *a1, struct s_143e44d30_1 *a2, uint32_t a3);
+void sub_143e44a50(void *a1, struct s_143e44d30_1 *a2, uint32_t a3);
 int32_t sub_143e44d20(uint32_t a1, void *a2);
 int32_t sub_143e44d30(uint32_t a1, struct s_143e44d30_1 *a2);
 int32_t sub_143e44d50(void *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint32_t a5);

@@ -81,18 +81,20 @@ void sub_14092b620(struct s_14092b620_0 *a1, struct s_14092b620_1 *a2, struct s_
                 v19 = *(ptr_u *)&g_14abbe2e8;
                 v20 = v18 & 0x1ffff;
                 v21 = *(uint32_u *)(v19->f0x28_64 + ((uint64_t)v20 << 2));
-                if ((~v21 & v19->f0x30_32) == 0 && (v21 & 0x7fe0000) == (v18 & 0xfffe0000)) {
-                    v22 = (void *)v19->f0x0_64;
-                    if (v22 != NULL) {
-                        v23 = (struct s_14092b620_36 *)sub_144fbbe70(*(uint32_u *)(v22 + v20 * v19->f0x8_32 + 156));
-                        if (v23 != NULL) {
-                            v24 = (struct s_14092b620_37 *)v23->f0x40_64;
-                            v25 = v24->f0xe4_16;
-                            __unknown("unlifted vcvtph2ps",   v24->f0xee_16,   &v26);
-                            __unknown("unlifted vcvtph2ps",   v25,   &v27);
-                            v28 = as_f32((uint32_t)v26) - as_f32((uint32_t)v27);
-                            if (f32_max_x86(as_f32(as_u32(v28) ^ 0x80000000), v28) > 0.001f) {
-                                a1->f0x103_8 = 1;
+                if ((~v21 & v19->f0x30_32) == 0) {
+                    if ((v21 & 0x7fe0000) == (v18 & 0xfffe0000)) {
+                        v22 = (void *)v19->f0x0_64;
+                        if (v22 != NULL) {
+                            v23 = (struct s_14092b620_36 *)sub_144fbbe70(*(uint32_u *)(v22 + v20 * v19->f0x8_32 + 156));
+                            if (v23 != NULL) {
+                                v24 = (struct s_14092b620_37 *)v23->f0x40_64;
+                                v25 = v24->f0xe4_16;
+                                __unknown("unlifted vcvtph2ps",   v24->f0xee_16,   &v26);
+                                __unknown("unlifted vcvtph2ps",   v25,   &v27);
+                                v28 = as_f32((uint32_t)v26) - as_f32((uint32_t)v27);
+                                if (f32_max_x86(as_f32(as_u32(v28) ^ 0x80000000), v28) > 0.001f) {
+                                    a1->f0x103_8 = 1;
+                                }
                             }
                         }
                     }
@@ -148,18 +150,20 @@ L_b18:
                 v45 = *(ptr_u *)&g_14abbe2e8;
                 v46 = v44 & 0x1ffff;
                 v47 = *(uint32_u *)(v45->f0x28_64 + ((uint64_t)v46 << 2));
-                if ((~v47 & v45->f0x30_32) == 0 && (v47 & 0x7fe0000) == (v44 & 0xfffe0000)) {
-                    v48 = v45->f0x0_64;
-                    if (v48 != 0) {
-                        v49 = (struct s_14092b620_33 *)sub_144fbbe70(*(uint32_u *)(v48 + v46 * v45->f0x8_32 + 156));
-                        if (v49 != NULL) {
-                            __unknown("unlifted vcvtph2ps",   *(uint16_u *)(v49->f0x40_64 + 228),   &v50);
-                            if (0.0f > as_f32((uint32_t)v50)) {
-                                v50 = v50 ^ u128(0x8000000080000000, 0x8000000080000000);
-                            }
-                            if (as_f32((uint32_t)v50) > 0.7f) {
-                                v51 = 0;
-                                goto L_b32;
+                if ((~v47 & v45->f0x30_32) == 0) {
+                    if ((v47 & 0x7fe0000) == (v44 & 0xfffe0000)) {
+                        v48 = v45->f0x0_64;
+                        if (v48 != 0) {
+                            v49 = (struct s_14092b620_33 *)sub_144fbbe70(*(uint32_u *)(v48 + v46 * v45->f0x8_32 + 156));
+                            if (v49 != NULL) {
+                                __unknown("unlifted vcvtph2ps",   *(uint16_u *)(v49->f0x40_64 + 228),   &v50);
+                                if (0.0f > as_f32((uint32_t)v50)) {
+                                    v50 = v50 ^ u128(0x8000000080000000, 0x8000000080000000);
+                                }
+                                if (as_f32((uint32_t)v50) > 0.7f) {
+                                    v51 = 0;
+                                    goto L_b32;
+                                }
                             }
                         }
                     }

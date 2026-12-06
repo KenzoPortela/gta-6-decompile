@@ -9,14 +9,14 @@
 #include "unsorted/142cc93e0.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_146364290::vf19(struct s_14004dc20_0 *a2)
+uint64_t class_146364290::vf19(struct s_14004dc20_0 *a2)
 {
     uint64_t v1;
     uint32_t v2;
     uint8_t local_38[16];
     uint8_t local_28[32];
 
-    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x8_32)));
+    v1 = sub_144e6ea00(a2, this->f0x8_32);
     if (v1 != 0) {
         v2 = this->f0xc_32;
         *(ptr_u *)local_28 = local_38;
@@ -25,7 +25,7 @@ void class_146364290::vf19(struct s_14004dc20_0 *a2)
         *(ptr_u *)&local_28[8] = (void *)sub_142cc93e0;
         *(ptr_u *)&local_28[16] = (void *)sub_1408d04c0;
         *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-        sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_28)));
+        v1 = sub_1402e5b80(4, local_28);
     }
-    return;
+    return v1;
 }

@@ -17,11 +17,11 @@ int32_t sub_1454f5080(void)
     } else {
         QueryPerformanceCounter(&local_10);
         v2 = (float)(int64_t)(local_10 - *(uint64_u *)&g_1471bfee8) * *(float_u *)&g_14abc3ca4 >= (float)*(int32_u *)&g_146844a18;
+        v1 = ((uint64_t)&local_10 & 0xffffffffffffff00) | (uint8_t)v2;
         if (v2) {
             sub_1410d6410();
         }
         sub_144d9dab0(&g_1471bfec0);
-        v1 = ((uint64_t)&local_10 & 0xffffffffffffff00) | (uint8_t)v2;
     }
     return v1;
 }

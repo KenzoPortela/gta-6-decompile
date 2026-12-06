@@ -39,13 +39,13 @@ extern "C" {
 #define s_14563afd0_38 s_140003fc0_36
 #define s_14563afd0_42 s_140014c20_0
 #define s_14563afd0_43 s_140057810_32
-#define s_14563b870_32 s_1455f7950_32
-#define s_14563b8a0_32 s_1455f7950_32
+#define s_14563b870_32 s_1455f7950_16
+#define s_14563b8a0_32 s_1455f7950_16
 #define s_14563b930_32 s_140003fc0_36
 #define s_14563bb20_32 s_140006c10_32
 #define s_14563bbd0_32 s_140057810_32
 #define s_14563bc30_0 s_14030c430_0
-#define s_14563bc30_32 s_1455f7950_32
+#define s_14563bc30_32 s_1455f7950_16
 #define s_14563bc70_32 s_140003fc0_36
 #define s_14563c5d0_0 s_14563c330_0
 #define s_14563c7d0_0 s_14563c330_0
@@ -92,7 +92,7 @@ _Static_assert(sizeof(struct xbox__services__Function_Tafcaf13e__Callable_Tfb3ec
     uint64_t f0x18_64;
 struct xbox__services__Function_Tafcaf13e__Callable_Tfb3ec937 { union { struct xbox__services__Function_Tafcaf13e__Callable_Tfb3ec937_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_xbox__services__Function_Tafcaf13e__Callable_Tfb3ec937 
 #ifdef __cplusplus
-struct xbox__services__Function_Tafcaf13e__Callable_Tfb3ec937 * vf0(uint8_t a2); void * vf2(void *a2); void vf1(struct s_14563b9f0_1 *a2);
+struct xbox__services__Function_Tafcaf13e__Callable_Tfb3ec937 * vf0(uint8_t a2); uint64_t vf1(struct s_14563b9f0_1 *a2); void * vf2(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct xbox__services__Function_Tafcaf13e__Callable_Tfb3ec937) == 32, "");
@@ -349,6 +349,11 @@ struct s_14563c9f0_0 {
     uint64_t f0x8_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14563c9f0_0) == 16, "");
+struct s_14563c9f0_16 {
+    uint64_t f0x0_64;
+    uint64_t f0x8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14563c9f0_16) == 16, "");
 struct s_14563c9f0_32 {
     uint64_t f0x0_64;
     uint64_t f0x8_64;
@@ -525,35 +530,35 @@ struct xbox__services__Function_Tafcaf13e__Callable_Tfb3ec937;
 extern const uint8_t g_145fc6a32[];
 extern const uint8_t vtable_xbox__services__Function_Tafcaf13e__Callable_Tfb3ec937[];
 
-void xbox__services__real_time_activity__RealTimeActivityManager__dtor(struct s_14563a720_0 *a1);
+uint64_t xbox__services__real_time_activity__RealTimeActivityManager__dtor(struct s_14563a720_0 *a1);
 void sub_14563a830(struct s_14563a830_0 *a1);
-uint64_t sub_14563aa10(struct s_14563aa10_0 *a1, struct s_145615980_0 *a2, struct s_14563aa10_2 *a3);
+void sub_14563aa10(struct s_14563aa10_0 *a1, struct s_145615980_0 *a2, struct s_14563aa10_2 *a3);
 void sub_14563ace0(void *a1, struct s_145615980_0 *a2, uint32_t a3);
 void sub_14563ad50(void *a1, struct s_145615980_0 *a2, uint32_t a3);
-void sub_14563adc0(void *a1);
+uint64_t sub_14563adc0(void *a1);
 void *sub_14563adf0(struct s_14563adf0_0 *a1, void *a2);
 void sub_14563af70(struct s_14563af70_0 *a1);
 uint64_t sub_14563afd0(struct s_14563afd0_0 *a1, struct s_14563afd0_1 *a2);
-void *sub_14563b4b0(struct s_1455f79b0_0 *a1, void *a2, struct s_14563b4b0_2 *a3);
+void sub_14563b4b0(struct s_1455f79b0_0 *a1, void *a2, struct s_14563b4b0_2 *a3);
 uint64_t sub_14563b540(struct s_14563b540_0 *a1, void *a2);
 struct s_14563b770_0 *sub_14563b770(struct s_14563b770_0 *a1, struct s_14563b770_1 *a2);
-void sub_14563b870(void *a1);
+uint64_t sub_14563b870(void *a1);
 void sub_14563b8a0(void *a1, void *a2, struct s_14563b8a0_2 *a3);
 void sub_14563b930(void *a1, void *a2, struct s_14563b930_2 *a3);
 void sub_14563bc30(struct s_14563bc30_0 *a1);
 void sub_14563bc70(uint64_t a1, struct s_14563bc70_1 *a2);
 uint64_t sub_14563bce0(void *a1, struct s_14563bce0_1 *a2, void *a3, uint8_t a4);
 struct s_14563be60_0 *sub_14563be60(struct s_14563be60_0 *a1, uint64_t a2, uint64_t a3, void *a4, uint64_t a5);
-void xbox__services__log_hc_output__vf2(uint64_t a1, uint32_t a2, uint64_t a3);
+uint64_t xbox__services__log_hc_output__vf2(uint64_t a1, uint32_t a2, uint64_t a3);
 struct s_14563c330_0 *sub_14563c330(struct s_14563c330_0 *a1, struct s_145614dd0_1 *a2, struct s_14563c330_2 *a3, struct s_14563c330_3 *a4, uint64_t a5);
-void sub_14563c5d0(struct s_14563c5d0_0 *a1);
-int32_t sub_14563c7d0(struct s_14563c7d0_0 *a1);
+uint64_t sub_14563c5d0(struct s_14563c5d0_0 *a1);
+void sub_14563c7d0(struct s_14563c7d0_0 *a1);
 void sub_14563c980(void *a1);
 void sub_14563c9f0(struct s_14563c9f0_0 *a1);
 void sub_14563ca70(uint64_t a1, struct s_14563ca70_1 *a2);
 struct s_14563cb10_0 *sub_14563cb10(struct s_14563cb10_0 *a1, struct s_145614dd0_1 *a2, struct s_14563cb10_2 *a3);
 struct s_14563cbc0_0 *sub_14563cbc0(struct s_14563cbc0_0 *a1, struct s_145614dd0_1 *a2, void *a3, struct s_14563cbc0_3 *a4, uint64_t a5);
-void sub_14563ce00(struct s_14563ce00_0 *a1);
+uint64_t sub_14563ce00(struct s_14563ce00_0 *a1);
 void sub_14563d0b0(struct s_14563d0b0_0 *a1);
 void sub_14563d160(void *a1, void *a2, struct s_14563d160_2 *a3);
 void sub_14563d200(void *a1, void *a2, struct s_14563d200_2 *a3);

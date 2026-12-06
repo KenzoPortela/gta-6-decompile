@@ -5,12 +5,12 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/144975080.h"
 
-void sub_14496f310(uint64_t a1, uint8_t a2, uint32_t a3, uint128_t a4, uint64_t a5)
+uint64_t sub_14496f310(uint64_t a1, uint8_t a2, uint32_t a3, uint128_t a4, uint64_t a5)
 {
-    sub_144975080(a1, a2, a3, a4, a5); return;
+    return sub_144975080(a1, a2, a3, a4, a5);
 }
 
-void sub_14496f320(void *a1)
+uint64_t sub_14496f320(void *a1)
 {
     struct s_14496f320_32 *v1;
     uint64_t v2, v4, v5;
@@ -30,6 +30,5 @@ void sub_14496f320(void *a1)
             v3 = (struct s_14496f320_33 *)local_8;
         }
     }
-    sub_14496f310(v3->f0x10_64, (uint8_t)v1->f0x8_32, v1->f0x10_32, v1->f0x18_32, v1->f0x20_32 != 0);
-    return;
+    return sub_14496f310(v3->f0x10_64, (uint8_t)v1->f0x8_32, v1->f0x10_32, v1->f0x18_32, v1->f0x20_32 != 0);
 }

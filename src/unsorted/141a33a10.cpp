@@ -7,7 +7,7 @@ int8_t class_146319dd0::vf17()
 {
     uint64_t v1;
 
-    v1 = ((uint64_t)(sub_141a33a30(this->f0x10_32)));
+    v1 = sub_141a33a30(this->f0x10_32);
     this->f0x18_64 = v1;
     return v1 != 0;
 }
@@ -29,15 +29,15 @@ void *sub_141a33a30(uint32_t a1)
     v5 = v1;
     do {
         v3 = v3 >> 1;
-        v6 = ((char *)(v4)) + v3 * 56;
+        v6 = v4 + v3 * 56;
         if (*(uint32_u *)v6 < a1) {
             v3 = ~v3 + v5;
-            v4 = ((char *)(v6)) + 56;
+            v4 = v6 + 56;
         }
         v5 = v3;
     } while (v5 > 0);
     if ((uint64_t)v4 != (uint64_t)v2 + (uint64_t)v1 * 56 && *(uint32_u *)v4 == a1) {
-        return ((char *)(v4)) + 8;
+        return v4 + 8;
     }
     return NULL;
 }

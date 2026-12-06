@@ -49,7 +49,7 @@ void sub_141c87070(struct class_146707560 *a1, void *a2)
                 *(uint32_u *)a2 = 0;
                 return;
             }
-            if ((uint32_t)VCALL(v8, 6)(v8)   != 29) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v8, 6))(v8)   != 29) {
                 *(uint32_u *)a2 = 0;
                 return;
             }

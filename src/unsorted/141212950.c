@@ -6,11 +6,10 @@
 #include "unsorted/1412129c0.h"
 #include "unsorted/144f855e0.h"
 
-void sub_141212950(struct s_141212950_0 *a1)
+uint64_t sub_141212950(struct s_141212950_0 *a1)
 {
     void *v1;
     struct s_141212950_32 *v2;
-    struct s_141212950_33 *v3;
 
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
     v2 = (struct s_141212950_32 *)sub_144f855e0(*(uint32_u *)(v1 + 156));
@@ -19,10 +18,10 @@ void sub_141212950(struct s_141212950_0 *a1)
         sub_1412129c0(v1);
         a1->f0x4c8_8 = 1;
         a1->f0x64_8 = a1->f0x64_8 | 2;
-        v3 = (struct s_141212950_33 *)sub_1408835d0(a1->f0x8_64, a1->f0x78_64);
-        if (v3 != NULL) {
-            v3->f0x335_8 = v3->f0x335_8 | 0x80;
+        v2 = (struct s_141212950_32 *)sub_1408835d0(a1->f0x8_64, a1->f0x78_64);
+        if (v2 != NULL) {
+            *(uint8_t *)((void *)v2 + 821) = *(uint8_t *)((void *)v2 + 821) | 0x80;
         }
     }
-    return;
+    return (uint64_t)v2;
 }

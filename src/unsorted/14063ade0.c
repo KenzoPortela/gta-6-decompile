@@ -40,9 +40,9 @@ int32_t sub_14063ae90(struct s_14063ae90_0 *a1)
     return v1;
 }
 
-uint128_t sub_14063aea0(struct s_14063aea0_0 *a1, float a2)
+void sub_14063aea0(struct s_14063aea0_0 *a1, float a2)
 {
-    v256_t v1, v2, v4, v5, v8;
+    v256_t v1, v2, v4, v5;
     void *v3, *v6, *v7;
 
     v1 = zext256_32(as_u32(a2));
@@ -54,7 +54,6 @@ uint128_t sub_14063aea0(struct s_14063aea0_0 *a1, float a2)
     v6 = (void *)a1 + 144;
     *(v256_u *)v6 = and256(v_eq32x8(and256(v5, v256(0x800000004000, 0x200000001000, 0x80000000400, 0x20000000100)), v256(0x800000004000, 0x200000001000, 0x80000000400, 0x20000000100)), v_fmin_x86_32x8(v_fadd32x8(v2, *(v256_u *)v6), v256(0x5a0e1bca5a0e1bca, 0x5a0e1bca5a0e1bca, 0x5a0e1bca5a0e1bca, 0x5a0e1bca5a0e1bca)));
     v7 = (void *)a1 + 176;
-    v8 = and256(v_eq32x8(and256(v5, v256(0x80000000400000, 0x20000000100000, 0x8000000040000, 0x2000000010000)), v256(0x80000000400000, 0x20000000100000, 0x8000000040000, 0x2000000010000)), v_fmin_x86_32x8(v_fadd32x8(v2, *(v256_u *)v7), v256(0x5a0e1bca5a0e1bca, 0x5a0e1bca5a0e1bca, 0x5a0e1bca5a0e1bca, 0x5a0e1bca5a0e1bca)));
-    *(v256_u *)v7 = v8;
-    return trunc128_256(v8);
+    *(v256_u *)v7 = and256(v_eq32x8(and256(v5, v256(0x80000000400000, 0x20000000100000, 0x8000000040000, 0x2000000010000)), v256(0x80000000400000, 0x20000000100000, 0x8000000040000, 0x2000000010000)), v_fmin_x86_32x8(v_fadd32x8(v2, *(v256_u *)v7), v256(0x5a0e1bca5a0e1bca, 0x5a0e1bca5a0e1bca, 0x5a0e1bca5a0e1bca, 0x5a0e1bca5a0e1bca)));
+    return;
 }

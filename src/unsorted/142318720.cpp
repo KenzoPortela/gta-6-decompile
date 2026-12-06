@@ -26,13 +26,13 @@ void sub_142318720(struct s_142318720_0 *a1, struct s_142318720_1 *a2)
         }
     }
     ((struct class_1461aced0 *)((struct class_1461aced0 *)local_28))->ctor(*(uint32_u *)(a1->f0x8_64 + 20), v1);
-    sub_1406c5270(a1, ((uint64_t)(local_28)), 0);
+    sub_1406c5270(a1);
     return;
 }
 
 struct class_1461aced0 *class_1461aced0::ctor(uint32_t a2, uint32_t a3)
 {
     ((struct class_1461adb50 *)((struct class_1461adb50 *)this))->ctor(a2, a3);
-    this->vt = ((struct class_1461aced0_vtbl *)((void *)&g_1461aced0));
+    this->vt = (void *)&g_1461aced0;
     return this;
 }

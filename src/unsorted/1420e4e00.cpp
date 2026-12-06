@@ -16,7 +16,7 @@ uint64_t class_146610b50::vf4(struct s_14004dc20_0 *a2)
         if (this->f0x14_32 != 0) {
             v2 = (void *)sub_145009180(v1->f0x9c_32);
             if (v2 != NULL) {
-                return VCALL(v2, 13)(v2, ((char *)((void *)this)) + 20, this->f0x18_8);
+                return VCALL(v2, 13)(v2, (void *)this + 20, this->f0x18_8);
             }
         }
     }

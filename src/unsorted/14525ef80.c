@@ -26,17 +26,17 @@ __regs_t sub_14525ef80(struct s_14525ef80_0 *a1, void *a2, struct s_14525ef80_2 
     uint64_t r10;
     uint64_t r11;
     float v1, v2, v3, v4, v5, v6, v7, v8, v21;
-    uint64_t v9, v10, v13, v15, v17, v20, v22, v24, v25, v26, v28;
+    uint64_t v9, v10, v13, v15, v17, v20, v22, v24, v25, v26, v27, v30;
     struct s_14525ef80_33 *v11;
     uint128_t v12;
     uint16_t v14;
     struct s_14525ef80_32 *v16;
-    uint32_t v18;
-    struct s_14041de20_0 *v19, *v30;
+    uint32_t v18, v29;
+    struct s_14041de20_0 *v19, *v32;
     struct s_14525ef80_34 *v23;
-    bool v27;
-    void *v29;
-    struct s_14525ef80_35 *v31;
+    bool v28;
+    void *v31;
+    struct s_14525ef80_35 *v33;
     uint8_t local_68[16];
     uint128_t local_58;
     uint64_t local_40;
@@ -80,7 +80,7 @@ __regs_t sub_14525ef80(struct s_14525ef80_0 *a1, void *a2, struct s_14525ef80_2 
         v9 = 0;
         do {
             v10 = (uint32_t)v9;
-            v11 = (struct s_14525ef80_33 *)((uint64_t (*)(FD_ANYARGS))sub_14525f1f0)(a1, a3, (uint32_t)v9,   &v12);
+            v11 = (struct s_14525ef80_33 *)sub_14525f1f0(a1, a3, (uint32_t)v9,   &v12);
             if ((uint8_t)(uint64_t)v11 == 0) goto continue_b5;
             v13 = (uint64_t)a1 + (v9 << 1) + 24;
             v14 = *(uint16_u *)v13;
@@ -98,7 +98,7 @@ __regs_t sub_14525ef80(struct s_14525ef80_0 *a1, void *a2, struct s_14525ef80_2 
                     v15 = v16->f0x0_64;
                     if (v15 != 0) {
                         v19 = (struct s_14041de20_0 *)(v15 + v14 * v16->f0x8_32);
-                        ((__regs_t (*)(FD_ANYARGS))sub_14525ef80)(v19, a2, a3,   &v12,   &v11);
+                        sub_14525ef80(v19, a2, a3,   &v12,   &v11);
                         r9 = __clobbered_r9;
                         r10 = __clobbered_r10;
                         r11 = __clobbered_r11;
@@ -138,30 +138,30 @@ __regs_t sub_14525ef80(struct s_14525ef80_0 *a1, void *a2, struct s_14525ef80_2 
                 __trap("bp");
             continue_14525f158:
                 v25 = (uint64_t)(uint32_t)v24 << 2;
-                v26 = v23->f0x20_64;
-                v27 = v24 == v26;
-                v23->f0x20_64 = v27 ? (*(uint32_u *)(v23->f0x28_64 + v25) & 0xffffff) | (v24 & 0xffffffff00000000) : v26;
-                if (v24 != v26) {
-                    v24 = v27 ? v24 : v26;
+                v26 = (*(uint32_u *)(v23->f0x28_64 + v25) & 0xffffff) | (v24 & 0xffffffff00000000);
+                v27 = atomic_cas64((uint64_t)&v23->f0x20_64, v24, v26);
+                v28 = v24 == v27;
+                if (v24 != v27) {
+                    v24 = v28 ? v24 : v27;
                 } else {
                     break;
                 }
             }
-            v23->f0x10_32 = v23->f0x10_32 + 1;
-            v28 = v23->f0x28_64 + v25;
-            *(uint32_u *)v28 = *(uint32_u *)v28 | v23->f0x30_32;
-            v29 = (void *)v23->f0x0_64;
-            if (v29 == NULL) {
+            v29 = atomic_add32((uint64_t)&v23->f0x10_32, 1);
+            v30 = v23->f0x28_64 + v25;
+            *(uint32_u *)v30 = *(uint32_u *)v30 | v23->f0x30_32;
+            v31 = (void *)v23->f0x0_64;
+            if (v31 == NULL) {
                 __trap("bp");
             }
-            v30 = v29 + v23->f0x8_32 * (uint32_t)v24;
+            v32 = v31 + v23->f0x8_32 * (uint32_t)v24;
             if (v23->f0x18_64 != 0) {
-                sub_14004c030(v23, v30);
+                sub_14004c030(v23, v32);
             }
-            sub_14041de20(v30, local_68, a1->f0x20_32 - 1);
-            v31 = *(ptr_u *)&g_149f148f0;
-            *(uint16_u *)v13 = ((uint64_t)v30 - v31->f0x0_64) / v31->f0x8_32;
-            ((__regs_t (*)(FD_ANYARGS))sub_14525ef80)(v30, a2, a3,   &v12,   &v11);
+            sub_14041de20(v32, local_68, a1->f0x20_32 - 1);
+            v33 = *(ptr_u *)&g_149f148f0;
+            *(uint16_u *)v13 = ((uint64_t)v32 - v33->f0x0_64) / v33->f0x8_32;
+            sub_14525ef80(v32, a2, a3,   &v12,   &v11);
             r9 = __clobbered_r9;
             r10 = __clobbered_r10;
             r11 = __clobbered_r11;
@@ -171,7 +171,7 @@ __regs_t sub_14525ef80(struct s_14525ef80_0 *a1, void *a2, struct s_14525ef80_2 
         return __regs(  (uint64_t)v11,   v12);
     }
 L_b18:
-    v11 = (struct s_14525ef80_33 *)((uint64_t (*)(FD_ANYARGS))sub_144f97130)(16,   &v12);
+    v11 = (struct s_14525ef80_33 *)sub_144f97130(16,   &v12);
     v11->f0x0_64 = (uint64_t)a2;
     v11->f0x8_64 = a1->f0x10_64;
     a1->f0x10_64 = (uint64_t)v11;

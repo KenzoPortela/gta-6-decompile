@@ -38,9 +38,9 @@ struct s_1442d4150_1;
 struct s_1442d4170_0;
 struct s_1442d41f0_0;
 
-void sub_1442d4150(struct s_1442d41f0_0 *a1, struct s_1442d4150_1 *a2);
+uint64_t sub_1442d4150(struct s_1442d41f0_0 *a1, struct s_1442d4150_1 *a2);
 int8_t sub_1442d4170(struct s_1442d4170_0 *a1);
-void sub_1442d41f0(struct s_1442d41f0_0 *a1, uint128_t a2, uint128_t a3, float a4);
+uint64_t sub_1442d41f0(struct s_1442d41f0_0 *a1, uint128_t a2, uint128_t a3, float a4);
 
 #ifdef __cplusplus
 }

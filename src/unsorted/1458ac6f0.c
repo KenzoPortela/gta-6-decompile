@@ -16,7 +16,7 @@ int8_t sub_1458ac6f0(uint32_t a1)
     }
     v2 = *(ptr_u *)(v1->f0x660_64 + 32);
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 47)(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 47))(v2)   != 0) {
             v3 = v2->f0xd0_32 & 0x7ff;
             if (v3 == 198) {
                 return 1;

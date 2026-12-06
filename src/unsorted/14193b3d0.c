@@ -49,10 +49,12 @@ int32_t class_146354b80__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
             v7 = *(ptr_u *)&g_14abb6918;
             v8 = v6 & 0x1ffff;
             v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
-            if ((~v9 & v7->f0x30_32) == 0 && (v9 & 0x7fe0000) == (v6 & 0xfffe0000)) {
-                v10 = (void *)v7->f0x0_64;
-                if (v10 != NULL) {
-                    if ((uint8_t)sub_14193b500(v3, v10 + v8 * v7->f0x8_32) != 0) goto L_b15;
+            if ((~v9 & v7->f0x30_32) == 0) {
+                if ((v9 & 0x7fe0000) == (v6 & 0xfffe0000)) {
+                    v10 = (void *)v7->f0x0_64;
+                    if (v10 != NULL) {
+                        if ((uint8_t)sub_14193b500(v3, v10 + v8 * v7->f0x8_32) != 0) goto L_b15;
+                    }
                 }
             }
         }

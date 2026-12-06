@@ -49,9 +49,9 @@ struct s_1406b1b60_0;
 extern const uint8_t g_1463c84b0[];
 
 struct s_1406b1ad0_0 *sub_1406b1ad0(struct s_1406b1ad0_0 *a1);
-uint128_t sub_1406b1b10(struct s_1406b1b10_0 *a1);
+void sub_1406b1b10(struct s_1406b1b10_0 *a1);
 void sub_1406b1b50(struct s_1406b1b50_0 *a1);
-uint128_t sub_1406b1b60(struct s_1406b1b60_0 *a1);
+void sub_1406b1b60(struct s_1406b1b60_0 *a1);
 struct s_1406b1b80_0 *sub_1406b1b80(struct s_1406b1b80_0 *a1);
 
 #ifdef __cplusplus

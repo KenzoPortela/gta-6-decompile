@@ -13,7 +13,7 @@ struct class_146377d40 *class_146377d40::ctor()
     uint8_t local_68[56];
     uint8_t local_30[32];
 
-    sub_144fc2180(0, ((void *)("Game Logic")));
+    sub_144fc2180(0, "Game Logic");
     *(uint64_u *)&local_68[32] = 0xd090addb9fcfce6;
     *(uint64_u *)&local_68[40] = 0x1af8c3160f050d0d;
     *(uint64_u *)&local_68[47] = 0xac1e0f150a08141a;
@@ -26,8 +26,8 @@ struct class_146377d40 *class_146377d40::ctor()
         v1 = v1 + 1;
         v2 = v2 - 1;
     } while (v1 != 23);
-    this->vt = ((struct class_146377d40_vtbl *)((void *)&g_146727710));
-    *(uint32_u *)(((char *)((void *)this)) + 8) = 0xfe3d112b;
+    this->vt = (void *)&g_146727710;
+    *(uint32_u *)((void *)this + 8) = 0xfe3d112b;
     sub_141279100(this, local_30, 1);
     if (*(uint8_t *)&local_68[55] == 1) {
         v4 = 0xffffffffffffffe9;
@@ -36,6 +36,6 @@ struct class_146377d40 *class_146377d40::ctor()
             v4 = v4 + 1;
         } while (v4 != 0);
     }
-    this->vt = ((struct class_146377d40_vtbl *)((void *)&g_146377d40));
+    this->vt = (void *)&g_146377d40;
     return this;
 }

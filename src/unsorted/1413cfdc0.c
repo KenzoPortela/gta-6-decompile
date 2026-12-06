@@ -22,10 +22,10 @@ void sub_1413cfdc0(struct s_1450ec120_0 *a1, struct s_1413cfdc0_1 *a2, uint32_t 
     return;
 }
 
-void sub_1413cfe10(struct s_1413cfe10_0 *a1, void *a2)
+int32_t sub_1413cfe10(struct s_1413cfe10_0 *a1, void *a2)
 {
     uint128_t v1, v4;
-    uint32_t v2, v3, v6, v7;
+    uint32_t v2, v3, v6, v7, v8;
     uint8_t v5;
 
     v1 = *(uint128_t *)a2;
@@ -43,6 +43,7 @@ void sub_1413cfe10(struct s_1413cfe10_0 *a1, void *a2)
     } else {
         v7 = v6 & 0xfffffbff;
     }
-    a1->f0x90_32 = (((uint32_t)(v4 >> 96) & 1) << 11) | (v7 & 0xfffff7ff);
-    return;
+    v8 = v7 & 0xfffff7ff;
+    a1->f0x90_32 = (((uint32_t)(v4 >> 96) & 1) << 11) | v8;
+    return v8;
 }

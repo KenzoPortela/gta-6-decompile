@@ -7,7 +7,7 @@ uint64_t class_14636b720::vf11()
 {
     uint64_t v1;
 
-    if ((uint8_t)this->vt->vf36(this)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf36)(this)   == 0) {
         v1 = 0;
     } else {
         v1 = this->f0x20_64;

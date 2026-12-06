@@ -8,7 +8,7 @@ void sub_1402bace0(void *a1, void *a2, struct s_1402bace0_2 *a3)
     uint128_t v1, v2, v3, v4, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19;
     void *v5;
 
-    if (__builtin_expect(!!(a3 == NULL), 0)) {
+    if (a3 == NULL) {
         *(uint128_t *)a1 = *(uint128_t *)a2;
     } else {
         v1 = *(uint128_t *)((void *)a3 + 80);

@@ -5,7 +5,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1457a7180.h"
 
-int32_t sub_141d5a8d0(struct s_141d5a8d0_0 *a1)
+void sub_141d5a8d0(struct s_141d5a8d0_0 *a1)
 {
     uint32_t v1, v3;
     uint64_t v2, v6;
@@ -21,7 +21,7 @@ int32_t sub_141d5a8d0(struct s_141d5a8d0_0 *a1)
             do {
                 v5 = (struct s_141d5a8d0_32 *)v4->f0x28_64;
                 sub_1457a7180(v4->f0x10_64, v4->f0x1a_16);
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 48);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a1->f0x8_32;
@@ -36,5 +36,5 @@ int32_t sub_141d5a8d0(struct s_141d5a8d0_0 *a1)
     a1->f0x0_64 = 0;
     a1->f0x10_32 = 0;
     a1->f0x8_32 = 0;
-    return 0;
+    return;
 }

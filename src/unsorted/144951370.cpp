@@ -7,36 +7,36 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/145c4d2d0.h"
 
-void sub_144951370(void)
+struct class_1466a0b90 *sub_144951370(void)
 {
     struct class_1466a0b90 *v1;
 
-    v1 = (struct class_1466a0b90 *)sub_144d9c160(64);
+    v1 = (struct class_1466a0b90 *)sub_144d9c160(64, 8);
     if (v1 != NULL) {
         ((struct class_14669e6d0 *)((struct class_14669e6d0 *)v1))->ctor_2();
-        v1->vt = ((struct class_1466a0b90_vtbl *)((void *)&g_1466a0b90));
+        v1->vt = (void *)&g_1466a0b90;
     }
-    return;
+    return v1;
 }
 
 void sub_1449513b0(uint64_t a1, struct class_1466a0b90 *a2)
 {
     if (a2 != NULL) {
         ((struct class_14669e6d0 *)((struct class_14669e6d0 *)a2))->ctor_2();
-        a2->vt = ((struct class_1466a0b90_vtbl *)((void *)&g_1466a0b90));
+        a2->vt = (void *)&g_1466a0b90;
     }
     return;
 }
 
-void class_1466a0b90::vf1()
+struct class_1466a0b90 *class_1466a0b90::vf1()
 {
     struct class_1466a0b90 *v1;
 
     v1 = (struct class_1466a0b90 *)sub_144f97130(64);
     if (v1 != NULL) {
-        ((struct class_14669e6d0 *)((struct class_14669e6d0 *)v1))->ctor(((struct class_14669e6d0 *)(this)));
+        ((struct class_14669e6d0 *)((struct class_14669e6d0 *)v1))->ctor(this);
         v1->f0x38_64 = this->f0x38_64;
-        v1->vt = ((struct class_1466a0b90_vtbl *)((void *)&g_1466a0b90));
+        v1->vt = (void *)&g_1466a0b90;
     }
-    return;
+    return v1;
 }

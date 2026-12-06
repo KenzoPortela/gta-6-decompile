@@ -8,7 +8,7 @@
 
 void class_1463fbe50::dtor()
 {
-    this->vt = ((struct class_1463fbe50_vtbl *)((void *)&g_1463fbe50));
+    this->vt = (void *)&g_1463fbe50;
     if ((this->f0xc6_8 & 2) == 0) {
         sub_140f96fc0(this);
     }

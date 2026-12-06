@@ -9,17 +9,17 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1450caf90.h"
 
-uint64_t sub_142f7c140(struct s_142f7c140_0 *a1, void *a2, struct s_142f7c140_2 *a3)
+void sub_142f7c140(struct s_142f7c140_0 *a1, void *a2, struct s_142f7c140_2 *a3)
 {
     uint32_t v1, v4, v6, v8, v15, v16;
     int32_t v2;
-    uint64_t v3, v9, v11, v17, v18, v20;
-    uint8_t v5, v23;
+    uint64_t v3, v9, v11, v17, v18;
+    uint8_t v5;
     void *v7, *v10, *v14;
     struct s_142f7c140_32 *v12, *v13;
     struct s_142f7c140_33 *v19;
+    struct s_1450caf90_0 *v20;
     struct s_1450caf90_0 *v21;
-    struct s_1450caf90_0 *v22;
 
     v1 = a1->f0x8_32;
     if (v1 == 0) {
@@ -79,31 +79,28 @@ uint64_t sub_142f7c140(struct s_142f7c140_0 *a1, void *a2, struct s_142f7c140_2 
     v18 = *(uint64_u *)(v7 + v17);
     v19 = (struct s_142f7c140_33 *)sub_144f97130(120);
     if (v19 == NULL) {
-        v20 = (uint64_t)v19;
         *(ptr_u *)(v7 + v17) = v19;
-        return v20;
+        return;
     }
     v19->f0x0_32 = v16;
-    v21 = (struct s_1450caf90_0 *)a3->f0x0_64;
-    v19->f0x8_64 = (uint64_t)v21;
-    if (v21 != NULL) {
-        sub_1450caf90(v21, (void *)v19 + 8);
+    v20 = (struct s_1450caf90_0 *)a3->f0x0_64;
+    v19->f0x8_64 = (uint64_t)v20;
+    if (v20 != NULL) {
+        sub_1450caf90(v20, (void *)v19 + 8);
     }
     *(uint128_u *)((void *)v19 + 16) = *(uint128_u *)((void *)a3 + 8);
-    v22 = (struct s_1450caf90_0 *)a3->f0x18_64;
-    v19->f0x20_64 = (uint64_t)v22;
-    if (v22 != NULL) {
-        sub_1450caf90(v22, (void *)v19 + 32);
+    v21 = (struct s_1450caf90_0 *)a3->f0x18_64;
+    v19->f0x20_64 = (uint64_t)v21;
+    if (v21 != NULL) {
+        sub_1450caf90(v21, (void *)v19 + 32);
     }
     v19->f0x40_64 = a3->f0x38_64;
     *(uint128_u *)((void *)v19 + 48) = *(uint128_u *)((void *)a3 + 40);
     v19->f0x28_64 = (uint64_t)&g_1463b6720;
     *(v256_u *)((void *)v19 + 72) = *(v256_u *)((void *)a3 + 64);
-    v23 = a3->f0x60_8;
-    v19->f0x68_8 = v23;
+    v19->f0x68_8 = a3->f0x60_8;
     v19->f0x70_64 = v18;
     v7 = (void *)a1->f0x0_64;
-    v20 = ((uint64_t)&g_1463b6720 & 0xffffffffffffff00) | v23;
     *(ptr_u *)(v7 + v17) = v19;
-    return v20;
+    return;
 }

@@ -5,12 +5,12 @@
 #include "unsorted/14074c0d0.h"
 #include "unsorted/140c758a0.h"
 
-float class_1465b7930::sub_145f05ca0()
+void class_1465b7930::sub_145f05ca0()
 {
     uint32_t v1, v9;
     struct class_1466458d0 *v2;
     uint64_t v3, v7;
-    float v4, v10;
+    float v4;
     int32_t v5, v6, v8;
 
     v1 = this->f0x1f4_32;
@@ -23,7 +23,6 @@ float class_1465b7930::sub_145f05ca0()
     *(uint64_u *)&g_146df5b88 = v7;
     v8 = f32_to_i32_trunc(as_f32(v1 ^ 0x80000000) * v4);
     v9 = v5 + v8;
-    v10 = (float)(int32_t)(f32_to_i32_trunc((float)(int32_t)(v6 + v8 - v9 + 1) * 3.0517578e-5f * (float)(int32_t)((uint32_t)v7 & 0x7fff)) + v9);
-    this->f0x1e4_f32 = v10;
-    return v10;
+    this->f0x1e4_f32 = (float)(int32_t)(f32_to_i32_trunc((float)(int32_t)(v6 + v8 - v9 + 1) * 3.0517578e-5f * (float)(int32_t)((uint32_t)v7 & 0x7fff)) + v9);
+    return;
 }

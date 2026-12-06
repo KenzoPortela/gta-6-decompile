@@ -8,14 +8,15 @@
 #include "unsorted/144e23700.h"
 #include "unsorted/144eb14c0.h"
 
-void class_14662b050::vf29()
+int8_t class_14662b050::vf29()
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     v1 = this->f0x48_64 + 30;
     *(uint16_u *)v1 = *(uint16_u *)v1 | 0x200;
-    this->f0x78_8 = (uint8_t)sub_141479a80(((struct class_1465fb480 *)(this->f0x40_64)));
-    return;
+    v2 = sub_141479a80(this->f0x40_64);
+    this->f0x78_8 = v2;
+    return v2;
 }
 
 int8_t sub_141479a80(struct s_144da3250_0 *a1)

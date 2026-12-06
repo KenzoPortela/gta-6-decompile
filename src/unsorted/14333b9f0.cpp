@@ -12,11 +12,11 @@
 #include "unsorted/144da28f0.h"
 #include "unsorted/144dd7160.h"
 
-void class_1463f97a0::vf10(uint64_t a2, struct s_140001440_32 *a3)
+uint64_t class_1463f97a0::vf10(uint64_t a2, struct s_140001440_32 *a3)
 {
     uint32_t v1, v3, v5;
     struct s_14333b9f0_32 *v2;
-    uint64_t v4, v6;
+    uint64_t v4, v6, v7;
     uint64_t local_48;
     uint8_t local_40[32];
 
@@ -34,7 +34,7 @@ void class_1463f97a0::vf10(uint64_t a2, struct s_140001440_32 *a3)
             local_48 = v4;
             *(ptr_u *)&local_40[16] = (void *)sub_1401167b0;
             *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-            sub_1402e5b80(6, ((struct s_140007b80_0 *)(local_40)));
+            sub_1402e5b80(6, local_40);
             v5 = a3->f0x9c_32;
             if ((uint8_t)sub_144da28f0(v5) == 0) {
                 v3 = v5;
@@ -44,9 +44,10 @@ void class_1463f97a0::vf10(uint64_t a2, struct s_140001440_32 *a3)
             }
         }
     }
-    if ((uint8_t)sub_144da28f0(v3) != 0) {
-        v6 = this->vt->vf13(this);
-        sub_143332500((uint32_t)v6, 0, 0, ((void *)(a2)));
+    v6 = sub_144da28f0(v3);
+    if ((uint8_t)v6 != 0) {
+        v7 = this->vt->vf13(this);
+        v6 = sub_143332500((uint32_t)v7, 0, 0, a2);
     }
-    return;
+    return v6;
 }

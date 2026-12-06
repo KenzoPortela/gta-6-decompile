@@ -17,7 +17,7 @@ void sub_1418d3b20(struct s_1418d3b20_0 *a1, uint64_t a2, uint32_t a3)
             v1 = (struct s_1418d3b20_32 *)local_18;
             a1->f0x98_8 = 1;
             sub_1418d3b90(v1, 2);
-            if ((uint8_t)VCALL(v1, 17)(v1)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   != 0) {
                 sub_14065de60(v1, a1); return;
             }
         }

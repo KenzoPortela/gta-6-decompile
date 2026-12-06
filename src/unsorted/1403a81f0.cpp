@@ -23,7 +23,7 @@ void class_1465e8db0::dtor()
     v1 = (struct s_144355d30_0 *)this->f0x90_64;
     if (v1 != NULL) {
         sub_144355d30(v1);
-        sub_144d9c130(((uint64_t)(v1)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 40);
     }
     this->f0xa0_64 = 256;
     ((struct class_1465e22a0 *)((struct class_1465e22a0 *)this))->dtor(); return;

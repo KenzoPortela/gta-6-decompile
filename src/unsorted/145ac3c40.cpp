@@ -9,9 +9,7 @@
 #include "unsorted/140c884b0.h"
 #include "unsorted/140e44d30.h"
 #include "unsorted/142645210.h"
-#include "unsorted/144abec20.h"
-#include "unsorted/144abec30.h"
-#include "unsorted/144abec60.h"
+#include "unsorted/144abec00.h"
 #include "unsorted/1458178e0.h"
 #include "unsorted/145818170.h"
 #include "unsorted/145ab0be0.h"
@@ -20,10 +18,10 @@ uint64_t sub_145ac3c40(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146dca348));
+    v1 = *(ptr_u *)&g_146dca348;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146dca348)), ((uint64_t)(sub_1458178e0)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_145ab0be0)), ((uint64_t)(sub_142645210)), ((uint64_t)(sub_140c10490)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146dca348, sub_1458178e0);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_145ab0be0, sub_142645210, sub_140c10490);
         *(uint64_u *)&g_1468e947d = sub_145ac3cb0();
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_140e46fe0());
     }
@@ -39,10 +37,10 @@ uint64_t sub_145ac3cc0(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146dca218));
+    v1 = *(ptr_u *)&g_146dca218;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146dca218)), ((uint64_t)(sub_144abec20)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_144abec30)), ((uint64_t)(sub_144abec60)), ((uint64_t)(sub_140004380)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146dca218, sub_144abec20);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_144abec30, sub_144abec60, sub_140004380);
     }
     return (uint64_t)v1;
 }

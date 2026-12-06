@@ -31,9 +31,9 @@ struct s_143ef78f0_0;
 struct s_140095400_0;
 
 int8_t sub_143ef7840(struct s_143ef7840_0 *a1);
-void sub_143ef7870(struct s_143ef7870_0 *a1);
+int8_t sub_143ef7870(struct s_143ef7870_0 *a1);
 uint64_t sub_143ef78f0(struct s_143ef78f0_0 *a1);
-void sub_143ef7930(struct s_143ef7930_0 *a1);
+uint64_t sub_143ef7930(struct s_143ef7930_0 *a1);
 
 #ifdef __cplusplus
 }

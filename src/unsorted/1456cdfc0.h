@@ -193,7 +193,7 @@ extern v128_t g_147447cad;
 extern uint32_t g_147447cc0;
 extern uint32_t g_147447cd0;
 
-int32_t sub_1456cdfc0(void);
+void sub_1456cdfc0(void);
 
 #ifdef __cplusplus
 }

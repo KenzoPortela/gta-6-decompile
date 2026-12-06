@@ -21,9 +21,9 @@ void sub_1406f66a0(struct s_1406f66a0_0 *a1, void *a2)
 
 void sub_1406f66f0(struct s_1406f66f0_0 *a1)
 {
-    uint32_t v1;
+    uint32_t v1, v3;
     uint64_t v2;
-    void *v3;
+    void *v4;
 
     sub_1400fd6e0(((struct s_1400716e0_0 *)(&g_149ce1f40)));
     a1->f0x2c0_32 = 2;
@@ -31,11 +31,12 @@ void sub_1406f66f0(struct s_1406f66f0_0 *a1)
     if (v1 != *(uint32_u *)&g_149e8c710) {
         v2 = v1;
     } else {
-        sub_1456d22b0((v1 > 1 ? v1 >> 1 : 1) + v1);
+        v3 = v1 >> 1;
+        ((void (*)(FD_ANYARGS))sub_1456d22b0)((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_149e8c714;
     }
-    v3 = *(ptr_u *)&g_149e8c718;
+    v4 = *(ptr_u *)&g_149e8c718;
     *(uint32_u *)&g_149e8c714 = v2 + 1;
-    *(ptr_u *)(((char *)(v3)) + ((uint64_t)(uint32_t)v2 << 3)) = a1;
-    sub_140522430(((struct s_1400716e0_0 *)(&g_149ce1f40))); return;
+    *(ptr_u *)(((char *)(v4)) + ((uint64_t)(uint32_t)v2 << 3)) = a1;
+    ((void (*)(FD_ANYARGS))sub_140522430)(&g_149ce1f40, __noarg); return;
 }

@@ -4,7 +4,7 @@
 #include "unsorted/141444ff0.h"
 #include "unsorted/144e71130.h"
 
-void class_14640aac0::vf3()
+uint64_t class_14640aac0::vf3()
 {
     void *v1, *v5, *v9;
     uint64_t v2, v3, v4, v6, v7, v8, v10, v11, v12;
@@ -72,5 +72,5 @@ void class_14640aac0::vf3()
     }
     this->f0xb8_64 = 0x300000002;
     this->f0xa8_64 = 0xffffffffffffffff;
-    return;
+    return 0x300000002;
 }

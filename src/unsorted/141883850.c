@@ -16,7 +16,7 @@ int32_t sub_141883880(struct s_141883880_0 *a1)
 
     if (a1 == NULL) {
         v1 = 0xffffffff;
-    } else if ((uint8_t)VCALL(a1, 1)(a1, 0xb0220d24)   == 0) {
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0xb0220d24)   == 0) {
         v1 = 0xffffffff;
     } else {
         v1 = a1->f0x290_32;

@@ -5,7 +5,7 @@
 #include "unsorted/14017d8b0.h"
 #include "unsorted/144ee3000.h"
 
-void class_14667baa0::vf16(struct class_14667b360 *a2, void *a3)
+int8_t class_14667baa0::vf16(struct class_14667b360 *a2, void *a3)
 {
     void *v1, *v2;
     uint128_t v3, v4;
@@ -27,5 +27,5 @@ void class_14667baa0::vf16(struct class_14667b360 *a2, void *a3)
     *(uint128_t *)(((char *)((void *)this)) + 208) = v_fmuladd32x4(v_fsub32x4(*(uint128_t *)(((char *)((void *)a2)) + 208), v3), *(uint128_u *)a3, v4);
     *(uint128_t *)(((char *)((void *)this)) + 224) = v_fmuladd32x4(v_fsub32x4(*(uint128_t *)(((char *)((void *)a2)) + 224), v3), *(uint128_u *)a3, v4);
     this->vt->vf24(this, v4);
-    return;
+    return 1;
 }

@@ -60,14 +60,14 @@ struct class_146244110 { union { struct class_146244110_vtbl *vt; uint64_t f0x0_
 int32_t vf7(void *a2, uint64_t a3); struct class_146244110 * ctor(uint32_t a2, uint32_t a3, void *a4, uint64_t a5); struct class_146244110 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146244110) == 1040, "");
+_Static_assert(sizeof(struct class_146244110) == 1640, "");
 #define FD_FIELDS_class_1462449f0 FD_FIELDS_class_1462d25f0
 struct class_1462449f0 { union { struct class_1462449f0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462449f0 
 #ifdef __cplusplus
 int32_t vf7(struct s_14003aff0_32 *a2, uint64_t a3); struct class_1462449f0 * ctor(uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint64_t a6, uint64_t a7); struct class_1462449f0 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1462449f0) == 1040, "");
+_Static_assert(sizeof(struct class_1462449f0) == 1640, "");
 #define FD_FIELDS_class_1464eb790 FD_FIELDS_class_14648d780
 struct class_1464eb790 { union { struct class_1464eb790_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1464eb790 
 #ifdef __cplusplus

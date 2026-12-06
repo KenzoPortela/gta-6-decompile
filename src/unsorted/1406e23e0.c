@@ -12,7 +12,7 @@ int8_t sub_1406e23e0(struct s_1406e23e0_0 *a1)
         return 0;
     }
     v1 = a1->f0xfa_8;
-    if (__builtin_expect(!!(v1 <= 6), 1)) {
+    if (v1 <= 6) {
         if (((uint32_t)98 >> ((uint32_t)v1 & 0x1f)) & 1) {
             return 0;
         }

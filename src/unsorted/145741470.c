@@ -6,5 +6,5 @@
 
 void sub_145741470(struct s_1409ea7e0_0 *a1)
 {
-    sub_1409ea7e0(a1); return;
+    sub_1409ea7e0(a1, 0); return;
 }

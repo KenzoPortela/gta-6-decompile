@@ -39,28 +39,28 @@ void sub_142de5520(struct s_142de5520_0 *a1, uint32_t a2, uint8_t a3)
     return;
 }
 
-int8_t sub_142de55e0(struct s_142de55e0_0 *a1)
+void sub_142de55e0(struct s_142de55e0_0 *a1)
 {
-    uint8_t v1, v5;
+    uint8_t v1;
     uint16_t v2;
     void *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     v1 = a1->f0x48d_8;
     a1->f0x48d_8 = v1 | 0x10;
     v2 = a1->f0x28_16;
     if (v2 == 0) {
-        return v1;
+        return;
     }
     v3 = (void *)a1->f0x20_64;
-    v4 = 0;
-    while ((*(uint32_u *)(*(uint64_u *)(v3 + v4) + 400) | 2) == 3) {
-        v4 = v4 + 8;
-        if ((uint32_t)v2 << 3 == v4) {
-            return v1;
+    v4 = (uint32_t)v2 << 3;
+    v5 = 0;
+    while ((*(uint32_u *)(*(uint64_u *)(v3 + v5) + 400) | 2) == 3) {
+        v5 = v5 + 8;
+        if (v4 == v5) {
+            return;
         }
     }
-    v5 = v1 & 0xef;
-    a1->f0x48d_8 = v5;
-    return v5;
+    a1->f0x48d_8 = v1 & 0xef;
+    return;
 }

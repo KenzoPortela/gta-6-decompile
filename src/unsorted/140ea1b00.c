@@ -55,7 +55,8 @@ void sub_140ea1b10(void)
         if (v14 == 0x1ffff) goto continue_b12;
         v15 = v14 & 0x1ffff;
         v16 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)v15 << 2));
-        if ((~v16 & v8->f0x30_32) != 0 || (v16 & 0x7fe0000) != (v14 & 0xfffe0000)) goto continue_b12;
+        if ((~v16 & v8->f0x30_32) != 0) goto continue_b12;
+        if ((v16 & 0x7fe0000) != (v14 & 0xfffe0000)) goto continue_b12;
         v17 = (void *)v8->f0x0_64;
         if (v17 == NULL) goto continue_b12;
         v18 = v17 + v15 * v8->f0x8_32;

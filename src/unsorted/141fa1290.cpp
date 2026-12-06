@@ -22,7 +22,7 @@ int32_t class_14621fa20::vf86(struct s_1400016d0_33 *a2)
         v2 = 332;
     } else {
         if ((uint8_t)sub_1400825f0(a2) == 0) {
-            return sub_145245880(((struct class_14620b310 *)(this)));
+            return sub_145245880(this);
         }
         v2 = 56;
     }

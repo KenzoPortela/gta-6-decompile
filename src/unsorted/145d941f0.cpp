@@ -15,16 +15,16 @@
 
 int8_t class_14650c8a0::vf5(struct s_140086830_43 *a2)
 {
-    uint32_t v1;
+    uint32_t v1, v11;
     struct s_145d941f0_33 *v2;
     uint8_t v3, v5, v7;
     struct s_145d941f0_35 *v4;
     struct s_145d941f0_34 *v6;
     uint16_t v8, v13, v17;
-    void *v9, *v11, *v14, *v16;
-    uint64_t v10, v12, v15, v18;
+    void *v9, *v12, *v14, *v16;
+    uint64_t v10, v15, v18;
 
-    v1 = *(uint32_u *)(((char *)(sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8))) + 156);
+    v1 = *(uint32_u *)(sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8) + 156);
     v2 = (struct s_145d941f0_33 *)sub_144e63d10(v1);
     if (v2 == NULL) {
         v3 = 2;
@@ -54,17 +54,17 @@ int8_t class_14650c8a0::vf5(struct s_140086830_43 *a2)
         if (v8 != 0) {
             v9 = (void *)this->f0x10_64;
             v10 = (uint32_t)v8 << 2;
-            v11 = v9;
-            v12 = v10;
-            while (*(uint32_u *)v11 != ((uint32_t)v7 & 0x1f)) {
-                if (v12 == 4) {
+            v11 = (uint32_t)v7 & 0x1f;
+            v12 = v9 + v10;
+            while (*(uint32_u *)v9 != v11) {
+                if (v10 == 4) {
                     v5 = 0;
                     return 2 - v5;
                 }
-                v11 = ((char *)(v11)) + 4;
-                v12 = v12 - 4;
+                v9 = v9 + 4;
+                v10 = v10 - 4;
             }
-            if ((uint64_t)v11 == (uint64_t)v9 + v10) {
+            if (v9 == v12) {
                 v5 = 0;
                 return 2 - v5;
             }
@@ -79,7 +79,7 @@ int8_t class_14650c8a0::vf5(struct s_140086830_43 *a2)
             }
             v14 = (void *)this->f0x20_64;
             v15 = (uint32_t)v13 << 2;
-            v16 = ((char *)(v14)) + v15;
+            v16 = v14 + v15;
             for (;;) {
                 if (*(uint32_u *)v14 == (uint32_t)(uint64_t)v6) {
                     v5 = v14 != v16;
@@ -90,7 +90,7 @@ int8_t class_14650c8a0::vf5(struct s_140086830_43 *a2)
                     v5 = v14 != v16;
                     return 2 - v5;
                 }
-                v14 = ((char *)(v14)) + 4;
+                v14 = v14 + 4;
                 v15 = v15 - 4;
             }
         }
@@ -102,13 +102,13 @@ int8_t class_14650c8a0::vf5(struct s_140086830_43 *a2)
         }
         v14 = (void *)this->f0x30_64;
         v18 = (uint32_t)v17 << 2;
-        v16 = ((char *)(v14)) + v18;
+        v16 = v14 + v18;
         do {
             if (*(uint32_u *)v14 == (uint32_t)(uint64_t)v6) {
                 v5 = v14 != v16;
                 return 2 - v5;
             }
-            v14 = ((char *)(v14)) + 4;
+            v14 = v14 + 4;
             v18 = v18 - 4;
         } while (v18 != 0);
         v14 = v16;

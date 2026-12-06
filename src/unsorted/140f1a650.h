@@ -18,13 +18,6 @@ extern "C" {
 #define s_140f1c220_1 s_1400016d0_33
 #define s_140f1c3b0_1 s_1400016d0_33
 #define s_140f1c580_1 s_1400016d0_33
-#define s_140f1af80_1 s_1401774e0_36
-#define s_140f1b8f0_0 s_1401774e0_36
-#define s_140f1bb30_0 s_1401774e0_36
-#define s_140f1bd30_0 s_1401774e0_36
-#define s_140f1bd30_34 s_1401774e0_36
-#define s_140f1c3b0_0 s_1401774e0_36
-#define s_140f1c560_0 s_1401774e0_36
 #define s_140f1aea0_0 s_140632300_0
 #define s_140f1b050_0 s_140632300_0
 #define s_140f1b130_0 s_140632300_0
@@ -34,7 +27,6 @@ extern "C" {
 #define s_140f1bfe0_0 s_140632300_0
 #define s_140f1c220_0 s_140632300_0
 #define s_140f1c580_0 s_140632300_0
-#define s_140f1c580_33 s_1408d5e80_76
 #define s_140f1a650_32 s_140001550_32
 #define s_140f1a650_33 s_140003a10_33
 #define s_140f1a650_34 s_140046740_34
@@ -60,7 +52,7 @@ extern "C" {
 #define s_140f1b640_36 s_1400c87d0_33
 #define s_140f1b8f0_32 s_140004330_32
 #define s_140f1b8f0_35 s_1401ee9a0_33
-#define s_140f1bb30_33 s_1401f7500_49
+#define s_140f1bb30_33 s_1401f7500_47
 #define s_140f1bb30_34 s_140004330_32
 #define s_140f1bd30_33 s_1403497a0_34
 #define s_140f1bd30_35 s_140002320_36
@@ -221,11 +213,19 @@ struct s_140f1c580_34 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140f1c580_34) == 4336, "");
 #define s_140f1ba10_0 class_1462e6510
+#define s_140f1af80_1 class_1463ca1c0
+#define s_140f1b8f0_0 class_1463ca1c0
+#define s_140f1bb30_0 class_1463ca1c0
+#define s_140f1bd30_0 class_1463ca1c0
+#define s_140f1bd30_34 class_1463ca1c0
+#define s_140f1c3b0_0 class_1463ca1c0
+#define s_140f1c560_0 class_1463ca1c0
 #define s_140f1b230_33 class_1464de9c0
 #define s_140f1ba50_0 class_146517f10
 #define s_140f1baa0_0 class_146517f10
 #define s_140f1bb30_32 class_146628a10
 #define s_140f1c220_33 class_146628a10
+#define s_140f1c580_33 class_146660100
 #define s_140f1b230_0 class_1466e16d8
 
 struct class_1463fa7c0;
@@ -250,7 +250,8 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
-struct s_1401774e0_36;
+#define s_140f1c560_0 class_1463ca1c0
+struct class_1463ca1c0;
 struct s_1400016d0_33;
 
 extern const uint8_t g_146518340[];
@@ -267,7 +268,7 @@ void sub_140f1aff0(struct s_140f1aff0_0 *a1, uint64_t a2);
 void sub_140f1b050(struct class_146517f10 *a1);
 int32_t sub_140f1b0f0(struct s_140f1b110_0 *a1);
 void *sub_140f1b110(struct s_140f1b110_0 *a1);
-int32_t sub_140f1b130(struct class_146517f10 *a1, struct s_140f1b130_1 *a2);
+void sub_140f1b130(struct class_146517f10 *a1, struct s_140f1b130_1 *a2);
 int8_t sub_140f1b230(struct s_140f1b230_0 *a1);
 void *sub_140f1b390(struct s_140f1b390_0 *a1);
 __regs_t sub_140f1b3b0(struct class_146517f10 *a1);

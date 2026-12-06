@@ -12,9 +12,9 @@
 int32_t class_146660100::vf7()
 {
     struct s_145e6a480_32 *v1;
-    uint32_t v2, v4;
+    uint32_t v2, v4, v5;
     struct s_145e6a480_33 *v3;
-    struct s_145e6a480_34 *v5;
+    struct s_145e6a480_34 *v6;
 
     v1 = (struct s_145e6a480_32 *)this->f0x18_64;
     if (v1 == NULL) {
@@ -38,9 +38,10 @@ int32_t class_146660100::vf7()
     }
     v4 = v3->f0x9c_32;
     if (sub_144f3a1d0(v4) != 0) {
-        v5 = (struct s_145e6a480_34 *)sub_144ef65c0(((struct class_1463e5de0 *)(v3->f0x20_64)), v4, 0, 1, 1);
-        if (v5 != NULL && (*(uint8_t *)(v5->f0x10_64 + 840) & 0x10) != 0) {
-            return ((uint64_t)v3 & 0xffffffffffffff00) | 1;
+        v5 = ((uint64_t)v3 & 0xffffffffffffff00) | 1;
+        v6 = (struct s_145e6a480_34 *)sub_144ef65c0(v3->f0x20_64, v4, 0, 1, 1);
+        if (v6 != NULL && (*(uint8_t *)(v6->f0x10_64 + 840) & 0x10) != 0) {
+            return v5;
         }
     }
     return 0;

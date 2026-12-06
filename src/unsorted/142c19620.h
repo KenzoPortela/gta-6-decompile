@@ -1329,10 +1329,11 @@ extern uint64_t g_147c26038;
 extern uint64_t g_1485680f8;
 extern uint32_t g_149aa1b90;
 extern uint8_t g_149aa2798[];
+extern uint8_t g_149aa29d0[];
 extern uint8_t g_149dc61d0[];
 extern uint8_t g_149e40640[];
 
-void sub_142c19620(void);
+uint64_t sub_142c19620(void);
 
 #ifdef __cplusplus
 }

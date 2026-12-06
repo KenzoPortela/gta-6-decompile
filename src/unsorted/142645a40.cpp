@@ -4,13 +4,13 @@
 #include "unsorted/14036c0a0.h"
 #include "unsorted/14462f100.h"
 
-void sub_142645a40(struct s_142645a40_0 *a1)
+uint64_t sub_142645a40(struct s_142645a40_0 *a1)
 {
     a1->f0xc0_8 = 0;
-    sub_142645a50(((struct class_1466594f0 *)(a1))); return;
+    return sub_142645a50(a1);
 }
 
-void sub_142645a50(struct class_1466594f0 *a1)
+uint64_t sub_142645a50(struct class_1466594f0 *a1)
 {
-    ((struct class_1466594f0 *)(a1))->ctor_2(); return;
+    return ((struct class_1466594f0 *)(a1))->ctor_2();
 }

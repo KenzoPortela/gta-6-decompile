@@ -19,10 +19,10 @@ extern "C" {
 struct class_1465be1f0;
 
 void sub_1442827c0(struct class_1465be1f0 *a1);
-uint128_t sub_144282840(struct class_1465be1f0 *a1);
+void sub_144282840(struct class_1465be1f0 *a1);
 void sub_1442828b0(struct class_1465be1f0 *a1);
-float sub_144282910(struct class_1465be1f0 *a1, void *a2, void *a3, uint128_t a4, uint32_t a5);
-float sub_1442829d0(struct class_1465be1f0 *a1, void *a2, void *a3);
+void sub_144282910(struct class_1465be1f0 *a1, void *a2, void *a3, uint128_t a4, uint32_t a5);
+void sub_1442829d0(struct class_1465be1f0 *a1, void *a2, void *a3);
 float sub_144282a10(struct class_1465be1f0 *a1);
 void sub_144282a70(struct class_1465be1f0 *a1);
 

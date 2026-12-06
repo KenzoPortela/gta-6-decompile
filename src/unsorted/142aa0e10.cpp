@@ -10,7 +10,7 @@ int32_t class_14631f590::vf2()
 {
     struct s_1451dc740_0 *v1;
 
-    v1 = (struct s_1451dc740_0 *)sub_14546afb0(((struct s_1403222f0_0 *)(this->f0x38_64)));
+    v1 = (struct s_1451dc740_0 *)sub_14546afb0(this->f0x38_64);
     if (v1 == NULL) {
         return 0;
     }

@@ -20,8 +20,8 @@ int8_t class_1464f6830::vf4(struct s_14004dc20_0 *a2)
     } else {
         v4 = this->f0x18_8;
         v5 = this->f0x19_8;
-        v6 = ((uint64_t)(sub_145478e80(v1, v4, v5)));
-        v7 = ((uint64_t)(sub_145478e80(v2, v4, v5)));
+        v6 = sub_145478e80(v1, v4, v5);
+        v7 = sub_145478e80(v2, v4, v5);
         v3 = v6 == v7;
     }
     return v3;

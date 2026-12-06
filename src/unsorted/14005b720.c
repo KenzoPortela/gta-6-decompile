@@ -49,10 +49,10 @@ int32_t sub_14005b720(struct s_14005b720_0 *a1, struct s_145068250_0 *a2, uint16
         return 0;
     }
     if (!v8) {
-        if ((uint8_t)VCALL(v4, 65)(v4, v5)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 65))(v4, v5)   == 0) {
             return 0;
         }
-        if ((uint8_t)VCALL(v5, 65)(v5, v4)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 65))(v5, v4)   == 0) {
             return 0;
         }
     }
@@ -72,9 +72,8 @@ int32_t sub_14005b720(struct s_14005b720_0 *a1, struct s_145068250_0 *a2, uint16
                 v13 = v15;
             } else {
                 v16 = v13 + 1;
-                v17 = a1->f0x8_32;
+                v17 = atomic_cas32((uint64_t)&a1->f0x8_32, (uint32_t)v13, v16);
                 v18 = (uint32_t)v13 == v17;
-                a1->f0x8_32 = v18 ? v16 : v17;
                 v13 = v18 ? v13 : (uint64_t)v17;
                 if (v18) {
                     v19 = (uint64_t)((uint32_t)v13 & v12) << 2;

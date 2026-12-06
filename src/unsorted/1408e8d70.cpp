@@ -7,10 +7,10 @@ uint64_t class_14639afb0::vf50()
     uint64_t rax;
     void *v1;
 
-    if (__builtin_expect(!!(this->f0x1e_8 != 3), 1)) {
+    if (this->f0x1e_8 != 3) {
         return 0;
     }
-    if (__builtin_expect(!!(this->f0x1f_8 != 0), 0)) {
+    if (this->f0x1f_8 != 0) {
         return (rax & 0xffffffffffffff00) | 1;
     }
     v1 = (void *)this->f0x8_64;

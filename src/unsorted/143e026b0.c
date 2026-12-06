@@ -9,9 +9,8 @@
 
 int8_t sub_143e026b0(uint64_t a1, void *a2)
 {
-    uint8_t v1;
+    uint8_t v1, v3;
     void *v2;
-    bool v3;
     struct s_1453d3ce0_0 *v4;
     uint64_t v5;
 
@@ -35,7 +34,7 @@ int8_t sub_143e026b0(uint64_t a1, void *a2)
     return v1;
 }
 
-void sub_143e02720(struct s_143e02720_0 *a1)
+int8_t sub_143e02720(struct s_143e02720_0 *a1)
 {
     struct s_143e02720_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -57,5 +56,5 @@ void sub_143e02720(struct s_143e02720_0 *a1)
     }
     v6 = sub_143e026b0(v3->f0x10_64, v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }

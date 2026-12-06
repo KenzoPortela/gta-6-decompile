@@ -20,6 +20,7 @@ void sub_1409c9b10(struct class_14665a4f0 *a1, struct s_140a38360_0 *a2)
     void *v4;
     uint8_t v8, v10;
     uint64_t v12;
+    bool v13;
     uint8_t local_45;
     uint32_t local_44;
 
@@ -49,8 +50,9 @@ void sub_1409c9b10(struct class_14665a4f0 *a1, struct s_140a38360_0 *a2)
         v10 = 0;
     }
     if ((v6 >> 17) & 1) {
+        v13 = v5 == 0;
         if (((uint8_t)(v6 >> 10) & (v7 != v3)) == 0) {
-            if (((v5 == 0) | (v10 ^ 1)) != 0) {
+            if ((v13 | (v10 ^ 1)) != 0) {
                 if ((uint8_t)sub_1409c9c90(v4, a2, v1) == 0) {
                     return;
                 }

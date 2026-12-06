@@ -3,7 +3,7 @@
 #include "unsorted/141b9f860.h"
 #include "unsorted/144d9a260.h"
 
-void sub_141b9f860(struct s_141b9f860_0 *a1, uint32_t a2)
+int32_t sub_141b9f860(struct s_141b9f860_0 *a1, uint32_t a2)
 {
     uint32_t v1, v4, v5;
     uint64_t v2;
@@ -35,5 +35,5 @@ void sub_141b9f860(struct s_141b9f860_0 *a1, uint32_t a2)
     }
     a1->f0xcc_32 = v2 + 1;
     *(uint32_u *)(v3 + ((uint64_t)(uint32_t)v2 << 2)) = a2;
-    return;
+    return v2;
 }

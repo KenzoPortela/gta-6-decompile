@@ -12,11 +12,11 @@ void sub_141d77ae0(void)
 {
     struct s_141d77ae0_32 *v1;
     int32_t v2;
-    uint64_t v3, v5, v7, v8;
-    int64_t v4;
-    struct s_141d77ae0_33 *v6, *v12;
-    struct s_141d77ae0_34 *v9;
-    uint32_t v10, v11;
+    uint64_t v3, v5, v8, v9;
+    int64_t v4, v6;
+    struct s_141d77ae0_33 *v7, *v13;
+    struct s_141d77ae0_34 *v10;
+    uint32_t v11, v12;
     uint8_t local_d8[32];
     uint8_t local_b8[32];
     uint8_t local_98[32];
@@ -42,37 +42,38 @@ void sub_141d77ae0(void)
     v4 = v3 + 1;
     v5 = (v3 << 6) + (v3 << 7);
     for (;;) {
+        v6 = v4 - 1;
         if (v4 < 2) {
-            v6 = (void *)v1 + 96;
+            v7 = (void *)v1 + 96;
             break;
         }
-        v7 = v1->f0x8_64;
-        v8 = v5 - 192;
-        if (*(uint32_u *)(v7 + v5 - 48) == 19) {
-            v6 = (struct s_141d77ae0_33 *)(v7 + v8);
+        v8 = v1->f0x8_64;
+        v9 = v5 - 192;
+        if (*(uint32_u *)(v8 + v5 - 48) == 19) {
+            v7 = (struct s_141d77ae0_33 *)(v8 + v9);
             break;
         }
-        v4 = v4 - 1;
-        v5 = v8;
+        v4 = v6;
+        v5 = v9;
     }
     sub_1403c9020(local_58);
     for (;;) {
     continue_b5:
-        if (v6->f0x94_32 == -1) break;
-        sub_145b5f460(v6);
-        v9 = *(ptr_u *)&g_14abcd238;
-        v10 = v9->f0x4_32;
-        v11 = v6->f0x94_32 + 1;
+        if (v7->f0x94_32 == -1) break;
+        sub_145b5f460(v7);
+        v10 = *(ptr_u *)&g_14abcd238;
+        v11 = v10->f0x4_32;
+        v12 = v7->f0x94_32 + 1;
         for (;;) {
-            if (v11 >= v10) break;
-            v12 = (struct s_141d77ae0_33 *)(v9->f0x8_64 + (uint64_t)v11 * 192);
-            if (v12->f0x90_32 == v6->f0x90_32) {
-                v6 = v12;
+            if (v12 >= v11) break;
+            v13 = (struct s_141d77ae0_33 *)(v10->f0x8_64 + (uint64_t)v12 * 192);
+            if (v13->f0x90_32 == v7->f0x90_32) {
+                v7 = v13;
                 goto continue_b5;
             }
-            v11 = v11 + 1;
+            v12 = v12 + 1;
         }
-        v6 = (void *)v9 + 96;
+        v7 = (void *)v10 + 96;
     }
     return;
 }

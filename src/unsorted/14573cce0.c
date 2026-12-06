@@ -10,7 +10,7 @@
 void *sub_14573cce0(void *a1)
 {
     uint64_t v1, v4;
-    void *v2, *v3, *v6, *v7, *v8;
+    void *v2, *v3, *v6, *v7, *v8, *v9;
     uint32_t v5;
 
     v1 = *(uint32_u *)&g_147c228dc;
@@ -30,14 +30,15 @@ void *sub_14573cce0(void *a1)
     v5 = (uint32_t)v1 - 1;
     *(uint32_u *)&g_147c228dc = v5;
     v6 = v2 + (uint64_t)v5 * 48;
+    v7 = v6 + 16;
     *(uint32_u *)(v6 + 20) = 0;
-    v7 = v6 + 24;
-    v8 = *(ptr_u *)v7;
-    if ((uint64_t)v6 + 32 != (uint64_t)v8 && v8 != NULL) {
-        sub_144d9c130(v8);
+    v8 = v6 + 24;
+    v9 = *(ptr_u *)v8;
+    if ((uint64_t)v6 + 32 != (uint64_t)v9 && v9 != NULL) {
+        sub_144d9c130(v9);
     }
-    *(uint32_u *)(v6 + 16) = 1;
-    *(uint64_u *)v7 = 0;
+    *(uint32_u *)v7 = 1;
+    *(uint64_u *)v8 = 0;
     return a1;
 }
 

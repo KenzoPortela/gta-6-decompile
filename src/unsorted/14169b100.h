@@ -80,7 +80,7 @@ int32_t sub_14169b100(uint64_t a1);
 void sub_14169b300(struct s_14169b300_0 *a1);
 void sub_14169b4c0(struct s_14169b4c0_0 *a1);
 void sub_14169b550(struct s_14169b550_0 *a1);
-void sub_14169b5a0(void);
+uint64_t sub_14169b5a0(void);
 int8_t sub_14169b6b0(struct s_14169b6b0_0 *a1);
 int8_t sub_14169b720(struct s_14169b720_0 *a1);
 int8_t sub_14169b7f0(struct s_14169b7f0_0 *a1);

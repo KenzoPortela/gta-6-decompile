@@ -64,19 +64,20 @@ void sub_140b717b0(struct s_140b717b0_0 *a1, uint32_t a2)
 
 void sub_140b718b0(uint32_t a1, void *a2)
 {
-    uint64_t v1;
-    struct s_140b718b0_32 *v2;
+    uint64_t v1, v2;
+    struct s_140b718b0_32 *v3;
 
     if (a1 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)a1 << 3;
+    v2 = 0;
     do {
-        v2 = *(ptr_u *)*(uint64_u *)(a2 + v1);
-        if (v2 != NULL) {
-            v2->f0x19_8 = v2->f0x19_8 | 0x10;
+        v3 = *(ptr_u *)*(uint64_u *)(a2 + v2);
+        if (v3 != NULL) {
+            v3->f0x19_8 = v3->f0x19_8 | 0x10;
         }
-        v1 = v1 + 8;
-    } while ((uint64_t)a1 << 3 != v1);
+        v2 = v2 + 8;
+    } while (v1 != v2);
     return;
 }

@@ -44,7 +44,7 @@ extern uint32_t g_149c60b78;
 extern uint32_t g_149c60b7c;
 extern uint8_t g_149c60b80[];
 
-void sub_140ca5120(void *a1, struct s_144fb99d0_0 *a2);
+int32_t sub_140ca5120(void *a1, struct s_144fb99d0_0 *a2);
 void sub_140ca5140(struct s_140ca5140_0 *a1, struct s_140ca5140_1 *a2);
 int32_t sub_140ca5190(struct class_1465f7b50 *a1, struct s_140ca5190_1 *a2, void *a3, uint8_t a4);
 struct s_140ca54a0_0 *sub_140ca54a0(struct s_140ca54a0_0 *a1, struct s_140ca54a0_1 *a2, struct class_1465f7b50 *a3, struct s_140ca54a0_3 *a4, uint64_t a5);

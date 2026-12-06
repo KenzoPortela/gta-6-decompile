@@ -10,14 +10,14 @@
 struct class_1465f4440 *class_1465f4440::ctor(struct s_14098c0e0_32 *a2)
 {
     struct class_1465f4440 *self = this;
-    *(v256_u *)(((char *)((void *)self)) + 308) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)self)) + 288) = v256(0, 0, 0, 0);
-    self->vt = ((struct class_1465f4440_vtbl *)((void *)&g_1465f4440));
+    *(v256_u *)((void *)self + 308) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)self + 288) = v256(0, 0, 0, 0);
+    self->vt = (void *)&g_1465f4440;
     self->f0x160_64 = (uint64_t)a2;
     *(uint128_u *)&self->f0x168_64 = 0;
-    *(uint128_u *)(((char *)((void *)self)) + 372) = 0;
-    *(uint128_u *)(((char *)((void *)self)) + 392) = 0;
-    *(uint128_u *)(((char *)((void *)self)) + 404) = 0;
+    *(uint128_u *)((void *)self + 372) = 0;
+    *(uint128_u *)((void *)self + 392) = 0;
+    *(uint128_u *)((void *)self + 404) = 0;
     self->f0x1a4_8 = 1;
     self->f0x1b0_64 = 0;
     self->f0x1b8_8 = 0;

@@ -29,8 +29,8 @@ int32_t sub_144ef32a0(struct s_144ef32a0_0 *a1, void *a2)
     struct s_144ef32a0_35 *v10;
     struct s_144ef32a0_40 *v11;
     uint128_t v13, v14, v15, v16, v17;
-    float v22, v23, v25;
-    uint8_t v24;
+    float v22, v23, v24, v26;
+    uint8_t v25;
     uint32_t local_60;
     uint32_t local_5c;
 
@@ -100,15 +100,16 @@ int32_t sub_144ef32a0(struct s_144ef32a0_0 *a1, void *a2)
     }
     sub_144ef3540(v6, *(uint32_u *)(g_14a15e080 + v20), &local_5c, &local_60, (uint8_t)v3);
     v22 = as_f32(local_5c);
-    v23 = as_f32(local_60);
-    v24 = 1;
-    v25 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7)));
-    if (v23 * v23 > v25) {
+    v23 = v22 * v22;
+    v24 = as_f32(local_60);
+    v25 = 1;
+    v26 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7)));
+    if (v24 * v24 > v26) {
         if ((uint8_t)sub_144f862e0() == 0) {
-            v24 = (*(uint32_u *)&g_14ab44324 & 0x1002) == 2;
+            v25 = (*(uint32_u *)&g_14ab44324 & 0x1002) == 2;
         }
     }
-    return (v3 & 0xffffffffffffff00) | (!(v22 * v22 > v25) & v24);
+    return (v3 & 0xffffffffffffff00) | (!(v23 > v26) & v25);
 }
 
 int32_t sub_144ef3500(struct s_140080290_0 *a1, uint32_t a2)

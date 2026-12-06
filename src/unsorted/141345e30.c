@@ -119,6 +119,7 @@ int8_t sub_141345e30(struct s_141345e30_0 *a1, struct s_141345e30_1 *a2, struct 
         v17 = v16->f0x28_32;
     }
     v19 = (a2 == NULL) | a4;
+    v12 = (struct s_141345e30_37 *)(((uint64_t)v16 & 0xffffffffffffff00) | v19);
     if (v19 == 0) {
         v12 = (struct s_141345e30_37 *)a2->f0x20_64;
         if (v12 == NULL) {
@@ -132,7 +133,6 @@ int8_t sub_141345e30(struct s_141345e30_0 *a1, struct s_141345e30_1 *a2, struct 
         }
     } else {
         v21 = 0x7f7fffff;
-        v12 = (struct s_141345e30_37 *)(((uint64_t)v16 & 0xffffffffffffff00) | v19);
     }
     if (v1 > 0.0f && v1 > as_f32((uint32_t)v21)) {
         return 0;

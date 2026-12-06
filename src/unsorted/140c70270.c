@@ -43,18 +43,15 @@ void sub_140c70280(void)
         v9 = *(ptr_u *)&g_147676598;
         if (v5->f0xcd_8 == 0 && v5->f0xcc_8 == 0) {
             if (!(v5->f0x50_f32 >= *(float_u *)&g_147676558)) {
-                if ((v5->f0xd0_8 & 0x10) == 0) {
-                    v5->f0x88_32 = 0;
-                    v10 = ((uint64_t)v6 & 0xffffffffffffff00) | 4;
-                    goto L_b14;
-                }
+                if ((v5->f0xd0_8 & 0x10) == 0) goto L_140c703df;
             }
-            if ((int32_t)v5->f0xc8_32 <= 0) {
-                v5->f0x88_32 = 0;
-                v10 = ((uint64_t)v6 & 0xffffffffffffff00) | 4;
-                goto L_b14;
-            }
+            if ((int32_t)v5->f0xc8_32 > 0) goto L_b5;
+        L_140c703df:
+            v5->f0x88_32 = 0;
+            v10 = ((uint64_t)v6 & 0xffffffffffffff00) | 4;
+            goto L_b14;
         }
+    L_b5:
         if ((uint8_t)sub_1455affe0(*(uint32_u *)(v7 + 24)) == 0) {
             sub_141f90ee0(v5);
             v5->f0x88_32 = 0;

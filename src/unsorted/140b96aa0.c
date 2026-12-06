@@ -12,13 +12,13 @@
 #include "unsorted/1452dd400.h"
 #include "unsorted/1455db8cc.h"
 
-float sub_140b96aa0(uint32_t a1)
+void sub_140b96aa0(uint32_t a1)
 {
     uint64_t v1, v2, v4, v19;
     void *v3, *v5, *v17, *v20;
     uint32_t v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v18, v26;
     struct s_140b96aa0_38 *v16;
-    uint128_t v21, v22, v23, v24, v25, v28, v29, v31;
+    uint128_t v21, v22, v23, v24, v25, v28, v29;
     float v27, v30;
     uint32_t local_10c;
     uint8_t local_108[61];
@@ -128,9 +128,8 @@ float sub_140b96aa0(uint32_t a1)
     } else {
         v30 = 1.0f - as_f32((uint32_t)v21) / as_f32((uint32_t)v_shuffle64x2(v21, v21, 1, 2));
     }
-    v31 = powf(v27 * f32_max_x86(v30 - as_f32((uint32_t)v25), 0.0f), v26);
-    *(uint32_u *)&g_14765996c = v31;
-    return as_f32((uint32_t)v31);
+    *(uint32_u *)&g_14765996c = (uint32_t)as_u128(powf(v27 * f32_max_x86(v30 - as_f32((uint32_t)v25), 0.0f), v26));
+    return;
 }
 
 int8_t sub_140b96f50(struct s_140b96f50_0 *a1, struct s_140b96f50_1 *a2, struct s_140b96f50_2 *a3)

@@ -16,8 +16,8 @@ struct class_1465a1bc0 *class_1465a1bc0::ctor_7(struct s_1400ebd90_0 *a2, uint32
     this->f0x18_32 = 0;
     this->f0x1c_32 = a3;
     this->f0x20_32 = a2->f0x300_32;
-    this->vt = ((struct class_1465a1bc0_vtbl *)((void *)&g_1465a1bc0));
-    v1 = (struct s_144fe65b0_33 *)sub_144f59440(((void *)(a2->f0x230_64)), ((void *)(*(uint64_u *)(a2->f0x2f8_64 + 8))), a3);
+    this->vt = (void *)&g_1465a1bc0;
+    v1 = (struct s_144fe65b0_33 *)sub_144f59440(a2->f0x230_64, *(uint64_u *)(a2->f0x2f8_64 + 8), a3);
     if (v1 == NULL) {
         return this;
     }

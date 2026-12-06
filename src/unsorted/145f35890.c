@@ -19,5 +19,5 @@ void sub_145f35890(struct s_145f35890_0 *a1)
     a1->f0x410_32 = 0;
     a1->f0x418_64 = 0;
     sub_140997e00((void *)a1 + 160);
-    sub_144d9c130(a1); return;
+    sub_144d9c130(a1, 32); return;
 }

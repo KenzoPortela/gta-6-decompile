@@ -58,7 +58,7 @@ int8_t sub_144dd07a0(struct s_144dd07a0_0 *a1)
         }
     }
     if (v4 <= 6 && ((uint32_t)98 >> ((uint32_t)v4 & 0x1f)) & 1) {
-        if ((uint8_t)VCALL(a1, 144)(a1, 1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 144))(a1, 1)   != 0) {
             return 0;
         }
     }

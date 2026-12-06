@@ -3,6 +3,7 @@
 #include "unsorted/145a50af0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/14000ae60.h"
+#include "unsorted/1401e8e10.h"
 #include "unsorted/1402d9de0.h"
 #include "unsorted/140901c60.h"
 #include "unsorted/140bc0b90.h"
@@ -11,7 +12,7 @@
 #include "unsorted/144d9f7c0.h"
 #include "unsorted/145a50ca0.h"
 
-uint128_t sub_145a50af0(struct class_146523ca0 *a1, struct s_145a50af0_1 *a2, uint32_t a3)
+void sub_145a50af0(struct class_146523ca0 *a1, struct s_145a50af0_1 *a2, uint32_t a3)
 {
     struct s_140bc1710_0 *v1;
     struct s_145a50af0_32 *v2;
@@ -21,7 +22,7 @@ uint128_t sub_145a50af0(struct class_146523ca0 *a1, struct s_145a50af0_1 *a2, ui
     struct s_145a50af0_34 *v6;
     void *v9;
     v256_t v10;
-    uint128_t v11, v12;
+    uint128_t v11;
     uint128_t local_a8;
     uint8_t local_90[56];
     uint8_t local_58[64];
@@ -69,8 +70,8 @@ uint128_t sub_145a50af0(struct class_146523ca0 *a1, struct s_145a50af0_1 *a2, ui
             *(uint128_t *)&local_58[32] = v11;
             *(uint128_t *)&local_58[48] = local_a8;
             sub_1415c3660(v2, local_90);
-            v12 = sub_145a50ca0(v2->f0x28_64, a2);
-            return v12;
+            sub_145a50ca0(v2->f0x28_64, a2);
+            return;
         }
     }
     a2->f0x58_64 = 0;
@@ -79,5 +80,5 @@ uint128_t sub_145a50af0(struct class_146523ca0 *a1, struct s_145a50af0_1 *a2, ui
     *(v256_u *)((void *)a2 + 50) = v256(0, 0, 0, 0);
     a2->f0x60_64 = 0x4cbebc2000000000;
     a2->f0x68_32 = 0;
-    return 0;
+    return;
 }

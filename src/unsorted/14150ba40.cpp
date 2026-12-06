@@ -18,7 +18,7 @@ void sub_14150ba40(struct s_14150ba40_0 *a1)
             sub_141927470(v1, a1->f0x40_64);
         }
     }
-    sub_14150bae0(((struct s_14150bae0_0 *)(a1)));
+    sub_14150bae0(a1);
     a1->f0x58_32 = 0x1ffff;
     ((struct class_1466836d0 *)((struct class_1466836d0 *)((uint64_t)a1 + 16)))->dtor(); return;
 }

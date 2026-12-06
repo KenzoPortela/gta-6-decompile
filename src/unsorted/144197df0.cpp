@@ -3,7 +3,7 @@
 #include "unsorted/144197df0.h"
 #include "unsorted/14322d7f0.h"
 
-void class_1465b0060::vf4()
+int8_t class_1465b0060::vf4()
 {
-    return;
+    return this->f0x88_8;
 }

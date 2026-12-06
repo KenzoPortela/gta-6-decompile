@@ -6,29 +6,29 @@
 
 int32_t sub_1413c9190(struct s_1413c9190_0 *a1, uint16_t a2, uint32_t a3, uint32_t a4)
 {
-    struct s_1413c9190_0 *v1;
+    uint64_t v1, v4, v5;
     uint16_t v2;
     void *v3;
-    uint64_t v4;
 
     if (a2 == 0) {
         return 0;
     }
-    v1 = a1;
+    v1 = ((uint32_t)a2 << 6) + (uint64_t)a1;
     do {
-        v2 = v1->f0x8_16;
+        v2 = a1->f0x8_16;
         if (v2 == 0) goto continue_1413c91bf;
-        v3 = (void *)v1->f0x0_64;
-        v4 = 0;
+        v3 = (void *)a1->f0x0_64;
+        v4 = (uint32_t)v2 << 3;
+        v5 = 0;
         do {
-            if (*(uint32_u *)(v3 + v4) == a4) {
-                return sub_1413c91e0(v1, a3);
+            if (*(uint32_u *)(v3 + v5) == a4) {
+                return sub_1413c91e0(a1, a3);
             }
-            v4 = v4 + 8;
-        } while ((uint32_t)v2 << 3 != v4);
+            v5 = v5 + 8;
+        } while (v4 != v5);
     continue_1413c91bf:
-        v1 = (void *)v1 + 64;
-    } while ((uint64_t)v1 != ((uint32_t)a2 << 6) + (uint64_t)a1);
+        a1 = (void *)a1 + 64;
+    } while ((uint64_t)a1 != v1);
     return 0;
 }
 

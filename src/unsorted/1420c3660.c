@@ -4,7 +4,7 @@
 #include "unsorted/1405618f0.h"
 #include "unsorted/144f97130.h"
 
-void class_1465d45d0__vf1(uint64_t a1, void *a2)
+struct class_1465d1d90 *class_1465d45d0__vf1(uint64_t a1, void *a2)
 {
     struct class_1465d1d90 *v1;
     v256_t v2;
@@ -20,5 +20,5 @@ void class_1465d45d0__vf1(uint64_t a1, void *a2)
         v1->f0x54_32 = 0;
         v1->vt = (void *)&g_1465d1d90;
     }
-    return;
+    return v1;
 }

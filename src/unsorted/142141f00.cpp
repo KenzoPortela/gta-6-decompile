@@ -8,7 +8,7 @@
 #include "unsorted/144fab310.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1466e1e30::vf2(uint64_t a2)
+uint64_t class_1466e1e30::vf2(uint64_t a2)
 {
     void *v1, *v2;
 
@@ -16,13 +16,13 @@ void class_1466e1e30::vf2(uint64_t a2)
         sub_1455db994();
     }
     if ((*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824) & 1) == 0) {
-        sub_140004b40(((struct s_140004b40_0 *)(&g_14a95dc00)));
+        sub_140004b40(&g_14a95dc00);
         sub_144fab4b0(1);
         v1 = (void *)this->f0x20_64;
         VCALL(v1, 2)(v1, a2);
         sub_144da28d0(1);
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14a95dc00))); return;
+        return sub_144d9dab0(&g_14a95dc00);
     }
     v2 = (void *)this->f0x20_64;
-    VCALL(v2, 2)(v2, a2); return;
+    return VCALL(v2, 2)(v2, a2);
 }

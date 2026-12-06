@@ -30,7 +30,7 @@ struct class_14632f0e0 *sub_142acae20(struct class_14632f0e0 *a1, uint32_t a2)
     a1->f0x10_32 = 0;
     a1->f0x18_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 64);
     }
     return a1;
 }

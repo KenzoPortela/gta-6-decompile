@@ -6,9 +6,9 @@
 
 int32_t sub_145873030(struct s_145873030_0 *a1, uint64_t a2)
 {
-    uint32_t v1, v2;
+    uint32_t v1, v2, v4;
     uint64_t v3;
-    void *v4;
+    void *v5;
     uint128_t local_20;
 
     v1 = a1->f0x28_32;
@@ -18,12 +18,13 @@ int32_t sub_145873030(struct s_145873030_0 *a1, uint64_t a2)
     if (v2 != a1->f0x18_32) {
         v3 = v2;
     } else {
-        sub_1456f42f0((void *)a1 + 24, (v2 > 1 ? v2 >> 1 : 1) + v2);
+        v4 = v2 >> 1;
+        sub_1456f42f0((void *)a1 + 24, (v2 > 1 ? v4 : 1) + v2, (uint8_t)v4);
         v3 = a1->f0x1c_32;
     }
-    v4 = (void *)a1->f0x20_64;
+    v5 = (void *)a1->f0x20_64;
     a1->f0x1c_32 = v3 + 1;
-    *(uint128_u *)(v4 + ((uint64_t)(uint32_t)v3 << 4)) = local_20;
+    *(uint128_u *)(v5 + ((uint64_t)(uint32_t)v3 << 4)) = local_20;
     return v1;
 }
 

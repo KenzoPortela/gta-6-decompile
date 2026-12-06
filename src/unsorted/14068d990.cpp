@@ -7,7 +7,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/145247960.h"
 
-void sub_14068d990(struct s_14068d9d0_1 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+struct class_146500c90 *sub_14068d990(struct s_14068d9d0_1 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     struct class_146500c90 *v1;
 
@@ -15,7 +15,7 @@ void sub_14068d990(struct s_14068d9d0_1 *a1, uint64_t a2, uint64_t a3, uint64_t 
     if (v1 != NULL) {
         ((struct class_146500c90 *)(v1))->ctor(a1, a4);
     }
-    return;
+    return v1;
 }
 
 struct class_146500c90 *class_146500c90::ctor(struct s_14068d9d0_1 *a2, uint64_t a3)
@@ -30,7 +30,7 @@ struct class_146500c90 *class_146500c90::ctor(struct s_14068d9d0_1 *a2, uint64_t
     *(v256_u *)(((char *)((void *)this)) + 64) = v256(0, 0, 0, 0);
     this->f0x60_32 = 0;
     this->f0x64_64 = 256;
-    v2 = (struct s_144e671e0_0 *)sub_145248630(*(uint32_u *)(a2->f0x20_64 + 92));
+    v2 = (struct s_144e671e0_0 *)((void * (*)(FD_ANYARGS))sub_145248630)(*(uint32_u *)(a2->f0x20_64 + 92), 20);
     this->f0x70_64 = (uint64_t)v2;
     this->f0x54_32 = (uint32_t)sub_144e67170(((struct s_140461c60_34 *)(v2)));
     this->f0x58_32 = (uint32_t)sub_144e671e0(v2, ((struct class_1462e6510 *)(a2)));

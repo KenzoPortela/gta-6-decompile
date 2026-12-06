@@ -13,7 +13,7 @@ extern "C" {
 #define s_142f1f6c0_36 s_1400856c0_33
 #define s_142f1f6c0_37 s_140003a10_33
 #define s_142f1f6c0_38 s_140003a10_33
-#define s_142f1f6c0_39 s_140096f50_45
+#define s_142f1f6c0_39 s_140096f50_41
 #define s_142f1f6c0_40 s_140003a10_33
 #define s_142f1f6c0_42 s_14005d3e0_42
 #define s_142f1f6c0_47 s_1400682f0_33
@@ -67,7 +67,6 @@ struct s_140307320_34;
 
 extern const uint8_t g_146397b60[];
 
-void class_146397b60__vf6(uint64_t a1, struct s_142f1f6c0_1 *a2);
 int32_t sub_142f20220(void);
 void *sub_142f202b0(struct s_140c16380_0 *a1, void *a2, void *a3, uint32_t a4, uint64_t a5);
 void sub_142f20300(void *a1);

@@ -95,19 +95,20 @@ int32_t sub_14241ff60(struct s_14241ff60_0 *a1)
 void sub_142420090(uint32_t a1, void *a2)
 {
     uint32_t v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     v1 = *(uint32_u *)&g_1475935c4;
     if (v1 == 0) {
         return;
     }
-    v2 = 0;
+    v2 = (uint64_t)v1 << 6;
+    v3 = 0;
     do {
-        if (*(uint32_u *)(g_1475935fc + v2) == a1) {
-            *(uint128_t *)(g_1475935d0 + v2) = *(uint128_t *)a2;
+        if (*(uint32_u *)(g_1475935fc + v3) == a1) {
+            *(uint128_t *)(g_1475935d0 + v3) = *(uint128_t *)a2;
         }
-        v2 = v2 + 64;
-    } while ((uint64_t)v1 << 6 != v2);
+        v3 = v3 + 64;
+    } while (v2 != v3);
     return;
 }
 

@@ -3,11 +3,12 @@
 #include "unsorted/1400fda80.h"
 #include "unsorted/14497d2b0.h"
 
-void sub_1400fda80(struct s_1400fda80_0 *a1, uint64_t a2, void *a3, uint32_t a4, uint64_t a5, uint64_t a6, uint32_t a7)
+uint64_t sub_1400fda80(struct s_1400fda80_0 *a1, uint64_t a2, void *a3, uint32_t a4, uint64_t a5, uint64_t a6, uint32_t a7)
 {
     void *v1, *v2, *v6, *v20;
-    uint32_t v3, v4, v7, v8, v9, v10, v11, v12, v14, v15, v17, v19, v22, v23;
+    uint32_t v3, v4, v7, v9, v10, v11, v12, v14, v15, v17, v19, v22, v23;
     struct s_1400fda80_32 *v5;
+    uint64_t v8;
     int32_t v13, v16;
     int64_t v18, v21;
 
@@ -16,19 +17,19 @@ void sub_1400fda80(struct s_1400fda80_0 *a1, uint64_t a2, void *a3, uint32_t a4,
     v3 = a7;
     v4 = *(uint32_u *)a3;
     if (v4 >= a4) {
-        return;
+        return v4;
     }
     v5 = (struct s_1400fda80_32 *)a1->f0x1b0_64;
     v6 = (void *)v5 + 16;
     v7 = v3;
     v8 = v4;
-    do {
+    for (;;) {
         if (*(uint32_u *)v2 >= v7) break;
         v9 = v5->f0x64_32;
-        v10 = a4 - v8;
+        v10 = a4 - (uint32_t)v8;
         v11 = a1->f0x12c_32 - v9;
         v12 = v11 >= v10 ? v10 : v11;
-        VCALL(&a1->f0x1c8_64, 1)(a1, a2 + ((uint64_t)v8 << 3), v6, v9, v12);
+        VCALL(&a1->f0x1c8_64, 1)(a1, a2 + ((uint64_t)(uint32_t)v8 << 3), v6, v9, v12);
         *(uint32_u *)a3 = *(uint32_u *)a3 + v12;
         v13 = v5->f0x64_32 + v12;
         v5->f0x64_32 = v13;
@@ -69,11 +70,15 @@ void sub_1400fda80(struct s_1400fda80_0 *a1, uint64_t a2, void *a3, uint32_t a4,
             } while (v21 < (int32_t)a1->f0x4c_32);
         }
         *(uint32_u *)v2 = v7;
-        return;
+        return (uint64_t)v2;
     continue_1400fdb5c:
         v23 = *(uint32_u *)a3;
+        if (v23 >= a4) {
+            v8 = v23;
+            break;
+        }
         v7 = v7;
         v8 = v23;
-    } while (v8 < a4);
-    return;
+    }
+    return v8;
 }

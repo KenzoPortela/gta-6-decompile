@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1412c76b0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140007de0.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140d04d10.h"
@@ -21,29 +21,29 @@ int8_t class_146728d00::vf12(struct s_1412c76b0_1 *a2, struct s_140ea9c60_2 *a3)
     uint8_t local_19;
     uint64_t local_18;
 
-    v1 = ((struct s_1412c76b0_33 *)(*(ptr_u *)(this->f0x98_64 + 16)));
+    v1 = *(ptr_u *)(this->f0x98_64 + 16);
     v2 = a2->f0x0_32 & 0x1f;
     if (v2 != 10) {
         if (v2 != 12) {
             if (v2 == 0) {
-                sub_1412c77c0(((struct s_14041fc70_0 *)(a3)), ((struct s_140003730_35 *)(v1->f0x218_64 + 128)));
+                sub_1412c77c0(a3, v1->f0x218_64 + 128);
                 return 1;
             }
         } else if (a2->f0x10_64 == 0) {
-            sub_1412c77c0(((struct s_14041fc70_0 *)(a3)), ((struct s_140003730_35 *)(v1->f0x218_64 + 128)));
+            sub_1412c77c0(a3, v1->f0x218_64 + 128);
             return 1;
         }
     } else {
         v3 = (struct s_1412c76b0_34 *)a2->f0x10_64;
         if (v3->f0x8_64 + 128 == (uint64_t)v3) {
-            sub_1412c77c0(((struct s_14041fc70_0 *)(a3)), ((struct s_140003730_35 *)(v1->f0x218_64 + 128)));
+            sub_1412c77c0(a3, v1->f0x218_64 + 128);
             return 1;
         }
     }
     v4 = (struct s_1412c76b0_35 *)v1->f0x218_64;
     local_18 = (uint64_t)v4 + 72;
     v4->f0x60_32 = v4->f0x60_32 + 1;
-    sub_141126550(((struct s_140aa0d40_1 *)(a2)), &local_19, &local_18);
+    sub_141126550(a2, &local_19, &local_18);
     if (local_19 == 1) {
         sub_1412c7770(a3, &local_18);
         v5 = (struct s_1412c76b0_36 *)local_18;

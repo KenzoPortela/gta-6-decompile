@@ -45,7 +45,7 @@ _Static_assert(sizeof(struct s_14175e380_34) == 4784, "");
 
 extern uint8_t g_148fca260[];
 
-uint64_t sub_14175e380(uint32_t a1);
+void sub_14175e380(uint32_t a1);
 
 #ifdef __cplusplus
 }

@@ -46,7 +46,7 @@ void sub_145563a10(void)
         if (v8 == NULL) goto continue_b7;
         v9 = *(uint64_u *)(v2->f0x0_64 + 464);
         if (v9 != (uint64_t)class_1462e68f0__vf58) {
-            if ((uint8_t)((fn_t)v9)(v2, v7, v5)   == 0) goto L_b6;
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v9))(v2, v7, v5)   == 0) goto L_b6;
         } else if (v2->f0xb8_8 == 0) goto L_b6;
         sub_140128760(v8);
         v10 = (void *)sub_144fd4840(v8->f0x16_16);

@@ -3,7 +3,7 @@
 #include "unsorted/14052b720.h"
 #include "unsorted/1400f9050.h"
 
-uint128_t sub_14052b720(void *a1, void *a2)
+void sub_14052b720(void *a1, void *a2)
 {
     uint128_t v1;
     uint128_t local_18;
@@ -13,12 +13,12 @@ uint128_t sub_14052b720(void *a1, void *a2)
     local_18 = v1;
     sub_14052b760(&local_18, a1, a1 + 16);
     *(uint128_t *)(a1 + 48) = 0;
-    return 0;
+    return;
 }
 
-uint128_t sub_14052b760(struct s_14052b760_0 *a1, void *a2, void *a3)
+void sub_14052b760(struct s_14052b760_0 *a1, void *a2, void *a3)
 {
-    uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17;
+    uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16;
 
     v1 = *(uint128_t *)a1;
     v2 = v1 ^ u128(0x8000000080000000, 0x8000000080000000);
@@ -37,7 +37,6 @@ uint128_t sub_14052b760(struct s_14052b760_0 *a1, void *a2, void *a3)
     v14 = v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7));
     v15 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));
     v16 = rsqrtps(v15);
-    v17 = v_fmul32x4(v12, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v16, v16), v15), u128(0x3f0000003f000000, 0x3f0000003f000000)), v16, v16));
-    *(uint128_t *)a3 = v17;
-    return v17;
+    *(uint128_t *)a3 = v_fmul32x4(v12, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v16, v16), v15), u128(0x3f0000003f000000, 0x3f0000003f000000)), v16, v16));
+    return;
 }

@@ -6,35 +6,33 @@
 #include "unsorted/14051ab40.h"
 #include "unsorted/1405618f0.h"
 
-uint64_t sub_1413daea0(struct s_1413daea0_0 *a1, uint32_t a2, uint8_t a3)
+uint64_t sub_1413daea0(struct s_1413daea0_0 *a1, uint64_t a2, uint8_t a3)
 {
-    uint64_t v1, v2, v3, v4;
-    struct s_1413daf20_0 *v5;
+    uint64_t v1;
+    struct s_1413daf20_0 *v2;
     uint8_t local_48;
     uint8_t local_38[16];
 
-    v1 = sub_14042ceb0(a1->f0xc0_64);
+    sub_14042ceb0(a1->f0xc0_64);
     sub_1413daf50(a1->f0xc0_64, local_38);
-    v2 = (uint32_t)v1;
-    v3 = a2;
     local_48 = a3;
-    v4 = sub_1413daf20((void *)a1 + 3080, local_38, v2, v3);
-    v5 = (struct s_1413daf20_0 *)a1->f0xc40_64;
-    if (v5 != NULL) {
+    v1 = sub_1413daf20((void *)a1 + 3080);
+    v2 = (struct s_1413daf20_0 *)a1->f0xc40_64;
+    if (v2 != NULL) {
         local_48 = a3;
-        v4 = sub_1413daf20(v5, local_38, v2, v3);
+        v1 = sub_1413daf20(v2);
     }
-    return v4;
+    return v1;
 }
 
-uint64_t sub_1413daf20(struct s_1413daf20_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+uint64_t sub_1413daf20(struct s_1413daf20_0 *a1)
 {
     uint64_t v1;
 
     v1 = a1->f0x8_64 + 244;
     *(uint8_t *)v1 = *(uint8_t *)v1 | 2;
     a1->f0x10_16 = 0;
-    return VCALL(a1, 8)(a1, a2, a3, a4);
+    return VCALL(a1, 8)(a1);
 }
 
 void sub_1413daf40(struct s_1413daf40_0 *a1)

@@ -10,7 +10,7 @@
 
 void class_14639cab0__vf66(struct class_14639cab0 *self, struct s_1404ed450_1 *a2)
 {
-    int32_t v1;
+    uint32_t v1;
 
     if (a2 == NULL) {
         return;
@@ -19,25 +19,25 @@ void class_14639cab0__vf66(struct class_14639cab0 *self, struct s_1404ed450_1 *a
         return;
     }
     v1 = a2->f0x8_32 - 1;
-    if (__builtin_expect(!!(v1 > 5), 0)) {
+    if (v1 > 5) {
         return;
     }
     switch ((uint64_t)v1) {
     case 0:
         self->f0x21_8 = 1;
-        sub_1409e4820((void *)self + 36, a2); return;
+        ((struct s_1409e4820_0 * (*)(FD_ANYARGS))sub_1409e4820)((void *)self + 36, a2, 212); return;
     case 1:
         self->f0x21_8 = 1;
-        sub_144f26070((void *)self + 36, a2); return;
+        ((struct s_144f26070_0 * (*)(FD_ANYARGS))sub_144f26070)((void *)self + 36, a2, 212); return;
     case 2:
         self->f0x21_8 = 1;
-        sub_142f14cb0((void *)self + 36, a2); return;
+        ((struct s_142f14cb0_0 * (*)(FD_ANYARGS))sub_142f14cb0)((void *)self + 36, a2, 212); return;
     case 3:
         self->f0x21_8 = 1;
-        sub_141fe91a0((void *)self + 36, a2->f0x0_64); return;
+        ((int32_t (*)(FD_ANYARGS))sub_141fe91a0)((void *)self + 36, a2->f0x0_64, 212); return;
     case 4:
         self->f0x21_8 = 1;
-        sub_140094800((void *)self + 36, a2->f0x0_64); return;
+        ((int32_t (*)(FD_ANYARGS))sub_140094800)((void *)self + 36, a2->f0x0_64, 212); return;
     case 5:
         self->vt->vf5__purecall(self);
         self->f0x21_8 = 1;

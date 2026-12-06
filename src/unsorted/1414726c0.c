@@ -24,7 +24,7 @@ int8_t sub_1414726c0(struct s_1414726c0_0 *a1, struct s_1414727a0_0 *a2)
     }
     v1 = (void *)a1->f0x2538_64;
     v2 = a1->f0x2540_32;
-    ((void (*)(FD_ANYARGS))sub_1414727d0)(v1, v2, &local_3c, a2,   &v3);
+    sub_1414727d0(v1, v2, &local_3c, a2,   &v3);
     v4 = local_3c;
     if (v4 != 0) {
         v3 = (struct s_1414726c0_32 *)sub_1419cdf40(v1, v2, v4);

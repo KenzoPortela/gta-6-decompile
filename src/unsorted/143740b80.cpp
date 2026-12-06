@@ -20,7 +20,7 @@ int32_t class_1465eea20::vf4(struct s_143740b80_1 *a2)
         if (v2 != NULL) {
             v3 = (struct s_143740b80_33 *)sub_144e258f0(v2);
             if (v3 != NULL) {
-                return sub_144e34620(((struct s_140007c20_0 *)(v3->f0x170_64)));
+                return sub_144e34620(v3->f0x170_64);
             }
         }
     }

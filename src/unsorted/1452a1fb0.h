@@ -38,7 +38,7 @@ struct class_146544f20;
 struct class_146544f20;
 
 void sub_1452a1fb0(struct s_1452a1fb0_0 *a1, uint128_t a2, uint8_t a3);
-uint64_t sub_1452a2030(struct s_1452a2030_0 *a1, uint8_t a2);
+void sub_1452a2030(struct s_1452a2030_0 *a1, uint8_t a2);
 int32_t sub_1452a2130(uint32_t a1, uint32_t a2);
 void sub_1452a2160(struct s_1452a2160_0 *a1);
 

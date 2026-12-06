@@ -5,8 +5,8 @@
 #include "unsorted/142403ab0.h"
 #include "unsorted/140358c00.h"
 
-void class_1461de0e0::vf1()
+int32_t class_1461de0e0::vf1()
 {
     this->f0x8_32 = 10;
-    ((struct class_1461dde10 *)(this))->sub_141a70110(0x45ba2894, 0x3ee21ade); return;
+    return ((struct class_1461dde10 *)(this))->sub_141a70110(0x45ba2894, 0x3ee21ade);
 }

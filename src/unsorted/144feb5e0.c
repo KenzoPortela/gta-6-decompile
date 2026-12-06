@@ -20,7 +20,7 @@ int32_t sub_144feb5e0(struct s_144feb630_0 *a1)
     v3 = (struct s_144feb5e0_33 *)sub_144f1ba00(v2->f0xc_32, v2->f0x10_64, (uint16_t)v1);
     if (v3 == NULL) {
         v4 = 0;
-    } else if ((uint8_t)VCALL(v3, 1)(v3, 0xa8d9022d, (uint32_t)v1)   == 0) {
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0xa8d9022d, (uint32_t)v1)   == 0) {
         v4 = 0;
     } else {
         v4 = v3->f0xd8_32;

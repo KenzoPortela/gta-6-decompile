@@ -14,11 +14,11 @@ int8_t sub_1412663c0(struct s_1412663c0_0 *a1)
     uint8_t v3;
 
     if ((a1->f0x38_8 & 1) != 0) {
-        ((void (*)(FD_ANYARGS))sub_141266420)(a1, (void *)a1 + 32,   &rax);
+        sub_141266420(a1, (void *)a1 + 32,   &rax);
     }
     v1 = (struct s_1412663c0_32 *)a1->f0x8_64;
     if (v1 != NULL && (v1->f0x18_8 & 1) != 0) {
-        ((void (*)(FD_ANYARGS))sub_141266420)(a1, v1,   &rax);
+        sub_141266420(a1, v1,   &rax);
     }
     if ((a1->f0x38_8 & 1) == 0) {
         v2 = (struct s_1412663c0_32 *)a1->f0x8_64;

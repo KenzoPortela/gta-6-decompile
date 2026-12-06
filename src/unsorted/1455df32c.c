@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/1455df32c.h"
 #include "unsorted/1455db8cc.h"
+#include "unsorted/1455df210.h"
 #include "unsorted/1456a2070.h"
 
 void sub_1455df32c(void)
@@ -12,7 +13,7 @@ void sub_1455df32c(void)
     local_18 = 0xfffffffffffffffe;
     shadow_1 = 0;
     sub_1455ddff0();
-    if ((int32_t)sub_1455de048() >= 0) {
+    if ((int32_t)sub_1455de048(&g_145f410a0, &g_145f410b0)   >= 0) {
         sub_1456a2070();
         sub_1456a2070();
     }

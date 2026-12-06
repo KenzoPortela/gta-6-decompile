@@ -65,8 +65,8 @@ void sub_1452212a0(struct s_1452212a0_0 *a1);
 void class_1462f7170__vf103(struct class_1462f7170 *self, struct s_140374e20_1 *a2, uint64_t a3);
 void sub_145221330(struct s_145221330_0 *a1, struct s_140374e20_1 *a2, uint64_t a3);
 uint64_t sub_1452216f0(struct s_1452216f0_0 *a1, struct s_1452216f0_1 *a2);
-float sub_145221720(struct s_145221720_0 *a1, struct s_145221720_1 *a2);
-int8_t sub_145221810(struct s_145221810_0 *a1, struct s_145221810_1 *a2, void *a3);
+void sub_145221720(struct s_145221720_0 *a1, struct s_145221720_1 *a2);
+void sub_145221810(struct s_145221810_0 *a1, struct s_145221810_1 *a2, void *a3);
 int8_t sub_145221ad0(struct s_145221ad0_0 *a1, void *a2);
 
 #ifdef __cplusplus

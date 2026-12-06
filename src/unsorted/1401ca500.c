@@ -7,10 +7,10 @@ void sub_1401ca500(struct s_1401ca500_0 *a1)
 {
     uint32_t v1, v9, v13, v14, v26;
     void *v2, *v4;
-    uint64_t v3, v6, v8, v10, v11, v12, v15, v16, v17, v18, v20, v21, v22, v23, v24, v25, v27;
+    uint64_t v3, v6, v8, v10, v11, v12, v15, v16, v17, v18, v20, v21, v22, v23, v24, v25, v28;
     struct s_1401ca500_32 *v5;
     uint8_t v7;
-    bool v19;
+    bool v19, v27;
     uint64_t local_50;
     uint64_t local_48;
 
@@ -97,8 +97,9 @@ void sub_1401ca500(struct s_1401ca500_0 *a1)
             }
             v26 = (uint32_t)v3 + 1;
             for (;;) {
+                v27 = v26 == v1;
                 if (v26 >= v1) {
-                    if (v26 == v1) break;
+                    if (v27) break;
                 } else {
                     v25 = v26;
                     if (*(uint32_u *)(v2 + v25 * 104) != 0) goto continue_b34;
@@ -115,11 +116,11 @@ void sub_1401ca500(struct s_1401ca500_0 *a1)
 L_b35:
     a1->f0x120_8 = 0;
     if (a1->f0x6c_32 != 0) {
-        v27 = 0;
+        v28 = 0;
         do {
-            sub_143dde930(a1, *(uint32_u *)(a1->f0x70_64 + (v27 << 2)));
-            v27 = v27 + 1;
-        } while (v27 < a1->f0x6c_32);
+            sub_143dde930(a1, *(uint32_u *)(a1->f0x70_64 + (v28 << 2)));
+            v28 = v28 + 1;
+        } while (v28 < a1->f0x6c_32);
     }
     a1->f0x6c_32 = 0;
     return;

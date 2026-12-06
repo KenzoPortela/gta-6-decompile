@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/1436963a0.h"
-#define s_14369aba0_1 s_1400bf940_32
+#define s_14369aba0_1 s_1400bf940_16
 #define s_14369abe0_0 s_1401da720_35
 #define s_14369acb0_32 s_140001440_34
 #define s_14369acb0_33 s_14003aff0_32
@@ -161,7 +161,7 @@ struct class_1464ec6d0;
 struct class_14659e650;
 struct s_14004dc20_0;
 struct s_1400beae0_2;
-struct s_1400bf940_32;
+struct s_1400bf940_16;
 struct s_1401da720_35;
 #define s_14369acb0_0 class_14648d780
 struct class_14648d780;
@@ -190,19 +190,19 @@ void *class_14648d780__vf2(uint64_t a1, void *a2);
 void class_1464eb800__vf12(uint64_t a1, struct s_14369aba0_1 *a2);
 void sub_14369abe0(struct s_14369abe0_0 *a1);
 void sub_14369ac30(void *a1, void *a2);
-void sub_14369ac70(uint32_t a1);
-void sub_14369aca0(void *a1);
-uint64_t sub_14369acb0(struct s_14369acb0_0 *a1);
-uint64_t sub_14369adc0(struct s_14369adc0_0 *a1);
+uint64_t sub_14369ac70(uint32_t a1);
+int32_t sub_14369aca0(void *a1);
+void sub_14369acb0(struct s_14369acb0_0 *a1);
+void sub_14369adc0(struct s_14369adc0_0 *a1);
 struct s_14369aed0_0 *sub_14369aed0(struct s_14369aed0_0 *a1);
 void sub_14369aef0(struct s_14369aef0_0 *a1);
-void sub_14369af80(void *a1);
-void sub_14369af90(void);
+int32_t sub_14369af80(void *a1);
+struct class_1464ec6d0 *sub_14369af90(void);
 void sub_14369afd0(uint64_t a1, struct class_1464ec6d0 *a2);
 int8_t class_1464ec6d0__vf1(uint64_t a1, uint32_t a2);
 void *class_1464ec6d0__vf2(uint64_t a1, void *a2);
 struct class_14659e650 *class_1464ec6d0__vf10(void);
-void sub_14369b060(void);
+struct class_1464ec670 *sub_14369b060(void);
 void sub_14369b0a0(uint64_t a1, struct class_1464ec670 *a2);
 int8_t class_1464ec670__vf1(uint64_t a1, uint32_t a2);
 void *class_1464ec670__vf2(uint64_t a1, void *a2);
@@ -211,7 +211,7 @@ void *sub_14369b1d0(struct s_14369b1d0_0 *a1, struct s_145224ba0_1 *a2);
 void sub_14369b280(uint64_t a1, struct class_1464ec610 *a2);
 int8_t class_1464ec610__vf1(uint64_t a1, uint32_t a2);
 void *class_1464ec610__vf2(uint64_t a1, void *a2);
-void sub_14369b330(void);
+struct class_1464ec5b0 *sub_14369b330(void);
 void sub_14369b370(uint64_t a1, struct class_1464ec5b0 *a2);
 int8_t class_1464ec5b0__vf1(uint64_t a1, uint32_t a2);
 void *class_1464ec5b0__vf2(uint64_t a1, void *a2);

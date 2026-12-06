@@ -29,6 +29,7 @@ uint64_t sub_1457efef0(struct s_1409f21f0_1 *a1, uint32_t a2)
 {
     void *v1;
     struct s_1457efef0_32 *v2;
+    uint32_t v3;
     uint8_t local_20[16];
 
     v1 = (void *)sub_1409f21f0(local_20, a1, 0xf264d14a);
@@ -37,7 +38,7 @@ uint64_t sub_1457efef0(struct s_1409f21f0_1 *a1, uint32_t a2)
         sub_1457eff40(v2, a2);
         v2->f0x18_8 = 1;
         v1 = *(ptr_u *)local_20;
-        *(uint32_u *)v1 = *(uint32_u *)v1 - 1;
+        v3 = atomic_add32((uint64_t)v1, 0xffffffff);
     }
     return (uint64_t)v1;
 }

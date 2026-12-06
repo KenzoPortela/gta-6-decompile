@@ -6,11 +6,11 @@
 #include "unsorted/14190d670.h"
 #include "unsorted/144d9a260.h"
 
-struct s_142a76740_1 *sub_142a76740(struct s_142a76740_0 *a1, struct s_142a76740_1 *a2)
+void sub_142a76740(struct s_142a76740_0 *a1, struct s_142a76740_1 *a2)
 {
     uint32_t v1, v2, v4;
-    void *v3, *v5, *v7;
-    uint64_t v6;
+    void *v3, *v5, *v8;
+    uint64_t v6, v7;
 
     v1 = a2->f0x4_32;
     if (v1 == 0 || a2->f0x0_32 != 0) {
@@ -24,14 +24,15 @@ struct s_142a76740_1 *sub_142a76740(struct s_142a76740_0 *a1, struct s_142a76740
             v2 = 0;
         } else {
             v5 = (void *)a2->f0x8_64;
-            v6 = 0;
+            v6 = (uint64_t)v4 << 3;
+            v7 = 0;
             do {
-                v7 = v3 + v6;
-                if (v7 != NULL) {
-                    *(uint64_u *)v7 = *(uint64_u *)(v5 + v6);
+                v8 = v3 + v7;
+                if (v8 != NULL) {
+                    *(uint64_u *)v8 = *(uint64_u *)(v5 + v7);
                 }
-                v6 = v6 + 8;
-            } while ((uint64_t)v4 << 3 != v6);
+                v7 = v7 + 8;
+            } while (v6 != v7);
             v2 = v4;
         }
     }
@@ -46,5 +47,5 @@ struct s_142a76740_1 *sub_142a76740(struct s_142a76740_0 *a1, struct s_142a76740
     a1->f0x8_64 = a2->f0x8_64;
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
-    return a2;
+    return;
 }

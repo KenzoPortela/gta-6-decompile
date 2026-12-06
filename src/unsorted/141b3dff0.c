@@ -10,11 +10,11 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_141b3dff0(struct s_141b3dff0_0 *a1)
+void sub_141b3dff0(struct s_141b3dff0_0 *a1, uint64_t a2)
 {
-    void *v1, *v6, *v7;
-    uint32_t v2, v4;
-    uint64_t v3, v5;
+    void *v1, *v8, *v9;
+    uint32_t v2, v5, v10;
+    uint64_t v3, v4, v6, v7;
     uint8_t local_b4[4];
     uint8_t local_b0[16];
     uint8_t local_a0[128];
@@ -32,24 +32,26 @@ void sub_141b3dff0(struct s_141b3dff0_0 *a1)
     v1 = *(ptr_u *)&local_b0[8];
     v2 = *(uint32_u *)&local_b0[4];
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 4;
+        v4 = 0;
         do {
-            sub_140ee8de0(*(uint64_u *)(v1 + v3 + 8));
-            v3 = v3 + 16;
-        } while ((uint64_t)v2 << 4 != v3);
+            sub_140ee8de0(*(uint64_u *)(v1 + v4 + 8));
+            v4 = v4 + 16;
+        } while (v3 != v4);
         v1 = *(ptr_u *)&local_b0[8];
-        v4 = *(uint32_u *)&local_b0[4];
-        if (v4 != 0) {
-            v5 = 0;
+        v5 = *(uint32_u *)&local_b0[4];
+        if (v5 != 0) {
+            v6 = (uint64_t)v5 << 4;
+            v7 = 0;
             do {
-                v6 = v1 + v5;
-                if (*(uint64_u *)(v6 + 8) != 0) {
-                    v7 = *(ptr_u *)v6;
-                    *(uint32_u *)v7 = *(uint32_u *)v7 - 1;
+                v8 = v1 + v7;
+                if (*(uint64_u *)(v8 + 8) != 0) {
+                    v9 = *(ptr_u *)v8;
+                    v10 = atomic_add32((uint64_t)v9, 0xffffffff);
                 }
-                v5 = v5 + 16;
-                *(uint128_u *)v6 = 0;
-            } while ((uint64_t)v4 << 4 != v5);
+                v7 = v7 + 16;
+                *(uint128_u *)v8 = 0;
+            } while (v6 != v7);
             v1 = *(ptr_u *)&local_b0[8];
         }
     }

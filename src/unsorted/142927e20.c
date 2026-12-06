@@ -4,7 +4,7 @@
 #include "unsorted/1403c9020.h"
 #include "unsorted/1429273f0.h"
 
-void sub_142927e20(void)
+uint64_t sub_142927e20(void)
 {
-    sub_1403c9020(&g_147bb4f48); return;
+    return sub_1403c9020(&g_147bb4f48);
 }

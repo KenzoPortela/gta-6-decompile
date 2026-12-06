@@ -20,7 +20,7 @@ struct s_14012e600_0;
 extern const uint8_t g_1466c2770[];
 extern const uint8_t g_146753f54[];
 
-__regs_t sub_14572b150(struct s_14572b150_0 *a1, struct s_14572b150_1 *a2, uint64_t a3, uint32_t a4);
+__regs_t sub_14572b150(struct s_14572b150_0 *a1, struct s_14572b150_1 *a2, uint8_t a3, uint32_t a4);
 uint64_t sub_14572b7b0(struct s_14572b7b0_0 *a1, void *a2);
 uint64_t sub_14572ba90(struct s_14572ba90_0 *a1);
 

@@ -3,15 +3,15 @@
 #include "unsorted/141969720.h"
 #include "unsorted/144d9a260.h"
 
-void sub_141969720(void)
+void *sub_141969720(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(44);
+    v1 = (void *)sub_144d9c160(44, 4);
     if (v1 != NULL) {
         sub_141969750(v1);
     }
-    return;
+    return v1;
 }
 
 void *sub_141969750(void *a1)

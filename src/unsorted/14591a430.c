@@ -21,7 +21,7 @@
 #include "unsorted/145311e50.h"
 #include "unsorted/145478af0.h"
 
-void sub_14591a430(struct s_14591a430_0 *a1, struct s_14591a430_1 *a2)
+uint64_t sub_14591a430(struct s_14591a430_0 *a1, struct s_14591a430_1 *a2)
 {
     bool v1;
     struct s_14591a430_32 *v2;
@@ -39,8 +39,7 @@ void sub_14591a430(struct s_14591a430_0 *a1, struct s_14591a430_1 *a2)
     v1 = (uint8_t)sub_144e238f0(a2->f0x9c_32) != 0;
     if (v1) {
         if ((uint8_t)sub_144ef6160(a1) != 0) {
-            sub_144d9dab0(&g_149298b98);
-            return;
+            return sub_144d9dab0(&g_149298b98);
         }
     }
     v2 = (struct s_14591a430_32 *)sub_140fbd5d0(a1, 0, __noarg, __noarg);
@@ -48,7 +47,7 @@ void sub_14591a430(struct s_14591a430_0 *a1, struct s_14591a430_1 *a2)
     if (v3 != 0) {
         v4 = (void *)(v3 + 16);
         v5 = sub_1450e52e0(v4, 174);
-        v6 = sub_144dc06c0((uint32_t)v5);
+        v6 = sub_144dc06c0((uint32_t)v5, 174);
         if ((uint32_t)v6 > *(uint32_u *)&g_14a94b314) {
             sub_1407d1e30(local_1f8);
             if (v2 == NULL) {
@@ -75,19 +74,16 @@ void sub_14591a430(struct s_14591a430_0 *a1, struct s_14591a430_1 *a2)
             }
             if ((uint8_t)sub_141774370(a1, local_1f8, 0) != 0) {
                 sub_145478af0(v4, 174, *(uint32_u *)&g_14abbef40);
-                sub_1403c9020(local_d8);
+                sub_1403c9020(local_d8, 174);
                 if (*(uint16_u *)&local_1f8[226] == 0) {
-                    sub_144d9dab0(&g_149298b98);
-                    return;
+                    return sub_144d9dab0(&g_149298b98);
                 }
                 v15 = *(uint64_u *)&local_1f8[216];
                 if (v15 == 0) {
-                    sub_144d9dab0(&g_149298b98);
-                    return;
+                    return sub_144d9dab0(&g_149298b98);
                 }
                 sub_144d9c130(v15);
-                sub_144d9dab0(&g_149298b98);
-                return;
+                return sub_144d9dab0(&g_149298b98);
             }
             sub_1403c9020(local_d8);
             if (*(uint16_u *)&local_1f8[226] != 0) {
@@ -99,10 +95,8 @@ void sub_14591a430(struct s_14591a430_0 *a1, struct s_14591a430_1 *a2)
         }
     }
     if (v2 == NULL) {
-        sub_144d9dab0(&g_149298b98);
-        return;
+        return sub_144d9dab0(&g_149298b98);
     }
     sub_141c2c8a0(v2, a1, a2);
-    sub_144d9dab0(&g_149298b98);
-    return;
+    return sub_144d9dab0(&g_149298b98);
 }

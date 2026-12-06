@@ -44,7 +44,7 @@ int8_t class_1464fe810::vf4(struct s_14004dc20_0 *a2)
             v4 = 0;
             return v4 & v3;
         }
-        v7 = ((uint64_t)(sub_1408820a0(v6->f0x7d0_32, ((void *)(v6->f0x7d8_64)), 0)));
+        v7 = sub_1408820a0(v6->f0x7d0_32, v6->f0x7d8_64, 0);
         v8 = v7 == 0;
         if (v8) {
             v9 = __clobbered_rcx;
@@ -56,11 +56,13 @@ int8_t class_1464fe810::vf4(struct s_14004dc20_0 *a2)
                     v3 = v8 | v9;
                     return v4 & v3;
                 }
-            } else if (this->f0x15_8 != 0) {
+            } else {
                 v9 = 1;
-                v4 = 1;
-                v3 = v8 | v9;
-                return v4 & v3;
+                if (this->f0x15_8 != 0) {
+                    v4 = 1;
+                    v3 = v8 | v9;
+                    return v4 & v3;
+                }
             }
             v9 = 0;
         }

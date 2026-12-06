@@ -336,7 +336,7 @@ int32_t sub_143ea05a0(uint32_t a1, uint8_t a2)
     v1 = (void *)sub_141397390(a1);
     v2 = (rsi & 0xffffffffffffff00) | (uint8_t)(v1 != NULL);
     if (((v1 == NULL) | a2) == 0) {
-        if ((uint8_t)VCALL(v1, 17)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   != 0) {
             v2 = 0;
         }
     }

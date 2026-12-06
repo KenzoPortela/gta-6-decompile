@@ -24,7 +24,7 @@ int8_t class_14628e5e0::vf163(struct s_1400189b0_35 *a2)
     v2 = this->f0xf0_32;
     v3 = (uint64_t)v2 & 0x1ffff;
     if (v3 != 0x1ffff) {
-        v4 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3))));
+        v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v2 >> 17) & 0x1f) << 3));
         if (v4 != NULL) {
             v5 = v4->f0x30_32;
             v6 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));

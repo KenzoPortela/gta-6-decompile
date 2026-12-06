@@ -19,9 +19,9 @@ void sub_1424d3870(struct s_1424d3870_0 *a1)
     *(uint32_u *)&local_c8[4] = (uint32_t)(v1 >> 32);
     *(uint32_u *)&local_c8[8] = v2;
     *(uint32_u *)&local_c8[12] = (uint32_t)(v2 >> 32);
-    ((struct class_146229270 *)((struct class_146229270 *)local_b8))->ctor(((struct s_14007c4d0_32 *)(local_c8)));
-    v3 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+    ((struct class_146229270 *)((struct class_146229270 *)local_b8))->ctor(local_c8);
+    v3 = *(ptr_u *)&g_14ab7f658;
     v3->vt->vf1(v3, local_b8, 0);
-    class_146209880__dtor((struct class_146209880 *)local_b8);
+    ((struct class_146209880 *)((struct class_146209880 *)local_b8))->dtor();
     return;
 }

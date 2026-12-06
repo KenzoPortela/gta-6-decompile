@@ -17,9 +17,9 @@ int32_t class_1465ef500::vf4(struct s_14000b830_32 *a2)
         v2 = 0;
     } else {
         v3 = this->f0x10_32;
-        sub_144f92060(v1, ((struct s_1401a1ca0_37 *)(&local_28)));
+        sub_144f92060(v1, &local_28);
         local_38 = local_28;
-        v2 = ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_14337e130)(&local_38, v3)));
+        v2 = sub_14337e130(&local_38, v3);
     }
     return v2;
 }

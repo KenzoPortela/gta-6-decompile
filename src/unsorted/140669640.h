@@ -19,7 +19,7 @@ void sub_140669650(void);
 void sub_140669670(void);
 void sub_140669680(void);
 void sub_1406696a0(void);
-int32_t sub_1406696f0(void);
+void sub_1406696f0(void);
 int8_t sub_140669740(void);
 void sub_140669760(struct s_140669860_0 *a1);
 int8_t sub_140669860(struct s_140669860_0 *a1, void *a2);

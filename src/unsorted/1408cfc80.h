@@ -7,7 +7,7 @@ extern "C" {
 #define s_1408cfe10_1 s_1408cfcf0_0
 #define s_1408cffe0_1 s_1408cfcf0_0
 
-struct s_1408cfc80_32 {
+struct s_1408cfc80_16 {
     union {
         struct __attribute__((packed)) {
             uint64_t f0x0_64;
@@ -22,7 +22,7 @@ struct s_1408cfc80_32 {
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1408cfc80_32) == 24, "");
+_Static_assert(sizeof(struct s_1408cfc80_16) == 24, "");
 struct s_1408cfe10_0 {
     uint8_t _pad_0x0[248];
     uint64_t f0xf8_64;
@@ -50,16 +50,17 @@ struct s_1408cffe0_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1408cffe0_0) == 560, "");
 
+struct s_1408cfc80_16;
 struct s_140007b80_0;
 struct s_1408cfe10_0;
 struct s_140007b80_0;
 struct s_1408cffe0_0;
 struct s_140007b80_0;
 
-void sub_1408cfc80(void *a1, struct s_1408cfcf0_0 *a2);
-void sub_1408cfcf0(struct s_1408cfcf0_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
-void sub_1408cfe10(struct s_1408cfe10_0 *a1, struct s_1408cfe10_1 *a2);
-void sub_1408cffe0(struct s_1408cffe0_0 *a1, struct s_1408cffe0_1 *a2, uint64_t a3, uint64_t a4);
+struct s_1408cfc80_16 *sub_1408cfc80(void *a1, struct s_1408cfcf0_0 *a2);
+uint64_t sub_1408cfcf0(struct s_1408cfcf0_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
+uint64_t sub_1408cfe10(struct s_1408cfe10_0 *a1, struct s_1408cfe10_1 *a2);
+uint64_t sub_1408cffe0(struct s_1408cffe0_0 *a1, struct s_1408cffe0_1 *a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

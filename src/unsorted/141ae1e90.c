@@ -47,14 +47,14 @@ void sub_141ae1e90(struct s_141ae1e90_0 *a1)
         v4 = *(ptr_u *)v3;
         while (v4 != NULL) {
             v5 = (struct s_141ae1e90_33 *)v4->f0x8_64;
-            sub_144d9c130(v4);
+            sub_144d9c130(v4, 16);
             v4 = v5;
         }
         *(uint64_u *)v3 = 0;
         v6 = (struct s_1419f6ec0_16 *)sub_1419f6ec0((void *)a1 + 600, 0);
         if (v6 != NULL) {
             sub_141b0c140(v6);
-            sub_144d9c130(v6);
+            sub_144d9c130(v6, 40);
         }
         v3 = (void *)a1->f0x258_64;
     } while (v3 != NULL);

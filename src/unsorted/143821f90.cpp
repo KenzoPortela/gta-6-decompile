@@ -23,12 +23,12 @@ uint64_t class_146511fe0::vf4(struct s_1402cd640_33 *a2)
     uint128_t local_28;
 
     v1 = (struct s_143821f90_32 *)this->f0x8_64;
-    v2 = *(uint8_t *)(((char *)(sub_140830a50(v1->f0x8_64))) + 250);
+    v2 = *(uint8_t *)(sub_140830a50(v1->f0x8_64) + 250);
     sub_142234130(a2, &local_38, v2);
     v3 = *(uint32_u *)&g_14a9b3f50;
-    ((uint64_t (*)(FD_ANYARGS))sub_144db8640)(sub_14501bc50(((struct s_140384900_34 *)(local_38))), 0, v3,   &v4);
+    sub_144db8640(sub_14501bc50(local_38), 0, v3,   &v4);
     *(uint32_u *)local_30 = 0;
-    sub_144ec2e30(((struct s_140005030_32 *)(local_30)), v4);
+    sub_144ec2e30(local_30, v4);
     local_28 = *(uint64_u *)local_30;
-    return ((uint64_t)(sub_145299a50(v1, 0xc90654b700000000, &local_28, 1024, 0)));
+    return sub_145299a50(v1, 0xc90654b700000000, &local_28, 1024, 0);
 }

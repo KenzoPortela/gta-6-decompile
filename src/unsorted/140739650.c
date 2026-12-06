@@ -3,6 +3,7 @@
 #include "unsorted/140739650.h"
 #include "unsorted/140001000.h"
 #include "unsorted/14000aa70.h"
+#include "unsorted/14001cc30.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/1400ff260.h"
 #include "unsorted/140102410.h"
@@ -39,7 +40,7 @@ void sub_140739650(struct s_140739650_0 *a1, uint32_t a2)
     }
     sub_14120a580(&local_1c, v6);
     v7 = local_1c;
-    if (__builtin_expect(!!(v7 == 0), 1)) {
+    if (v7 == 0) {
         return;
     }
     v8 = a1->f0xcf8_32;
@@ -70,7 +71,7 @@ uint64_t sub_140739750(struct s_1400ff260_0 *a1, uint16_t a2, struct s_140739750
 void sub_140739770(struct s_140739770_0 *a1, uint32_t a2)
 {
     uint32_t v1, v5;
-    void *v2;
+    void *v2, *v8;
     struct s_140739770_32 *v3, *v4;
     struct s_144e510e0_0 *v6;
     uint64_t v7;
@@ -108,13 +109,14 @@ void sub_140739770(struct s_140739770_0 *a1, uint32_t a2)
         v6 = (void *)v3 + 64;
         v7 = (uint64_t)v5 * 88;
         do {
+            v8 = (void *)v6 - 40;
             sub_144e510e0(v6);
-            sub_144e510e0((void *)v6 - 40);
+            sub_144e510e0(v8);
             v6 = (void *)v6 + 88;
             v7 = v7 - 88;
         } while (v7 != 0);
     }
-    sub_144d9c130(v3);
+    ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 208);
     a1->f0x10_32 = a1->f0x10_32 - 1;
     return;
 }

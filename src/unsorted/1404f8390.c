@@ -14,12 +14,8 @@ int8_t sub_1404f8390(void)
 
 int32_t sub_1404f83b0(void)
 {
-    uint32_t v1;
-
     *(uint32_u *)&g_14751a590 = 0;
-    v1 = *(uint32_u *)&g_14751a594;
-    *(uint32_u *)&g_14751a594 = 0;
-    return v1;
+    return atomic_xchg32((uint64_t)&g_14751a594, 0);
 }
 
 void sub_1404f83d0(void)

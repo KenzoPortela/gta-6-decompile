@@ -15,7 +15,7 @@ struct class_14667fb20 *sub_1413a1cd0(void *a1, struct class_14667fb20 *a2)
 struct class_14667fb20 *class_14667fb20::ctor(void *a2)
 {
     ((struct class_14667fa50 *)((struct class_14667fa50 *)this))->ctor(a2);
-    this->vt = ((struct class_14667fb20_vtbl *)((void *)&g_14667fb20));
-    sub_14415bf40(((struct s_141981ba0_0 *)(((char *)((void *)this)) + 232)), a2);
+    this->vt = (void *)&g_14667fb20;
+    sub_14415bf40((void *)this + 232, a2);
     return this;
 }

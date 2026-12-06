@@ -22,14 +22,14 @@
 
 int32_t sub_14253a5e0(struct s_14253a5e0_0 *a1, void *a2)
 {
-    uint128_t v1, v2, v3, v4, v6, v8, v15, v17, v23;
+    uint128_t v1, v2, v3, v4, v6, v8, v15, v17, v24;
     struct s_14253a5e0_33 *v5;
     struct s_14253a5e0_34 *v7;
     uint32_t v9, v10, v11, v14, v18;
     struct s_14253a5e0_38 *v12;
     struct s_14253a5e0_36 *v13;
     uint64_t v16, v20;
-    struct s_14253a5e0_42 *v19;
+    struct s_14253a5e0_42 *v19, *v23;
     struct s_14253a5e0_40 *v21;
     struct s_14253a5e0_39 *v22;
     uint8_t local_130[8];
@@ -103,9 +103,10 @@ int32_t sub_14253a5e0(struct s_14253a5e0_0 *a1, void *a2)
             }
             if ((v_fcmp_uge32x4(v4, v_shuffle32x4(v17, v17, 0, 0, 0, 0)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
                 v22 = (struct s_14253a5e0_39 *)v7->f0x10_64;
+                v23 = (struct s_14253a5e0_42 *)(v19 != NULL ? (uint64_t)v19 : (uint64_t)v22 + 404);
                 if ((v22->f0x348_8 & 0x10) != 0) {
-                    v23 = *(uint32_u *)((v19 != NULL ? (uint64_t)v19 : (uint64_t)v22 + 404) + 32);
-                    if ((uint8_t)movemask32x4(v_fcmp_uge32x4(v4, v_shuffle32x4(v23, v23, 0, 0, 0, 0))) == 0) {
+                    v24 = v23->f0x20_32;
+                    if ((uint8_t)movemask32x4(v_fcmp_uge32x4(v4, v_shuffle32x4(v24, v24, 0, 0, 0, 0))) == 0) {
                         return v20;
                     }
                 }

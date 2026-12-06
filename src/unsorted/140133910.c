@@ -12,8 +12,7 @@ void sub_140133910(struct s_140133910_0 *a1, struct s_140133910_1 *a2)
     bool v5;
 
     sub_1400fd6e0(&g_149fe5f10);
-    v1 = a2->f0x16_8;
-    a2->f0x16_8 = 1;
+    v1 = atomic_xchg8((uint64_t)&a2->f0x16_8, 1);
     if (v1 != 0) {
         sub_140522430(&g_149fe5f10); return;
     }
@@ -23,9 +22,8 @@ void sub_140133910(struct s_140133910_0 *a1, struct s_140133910_1 *a2)
         if ((uint32_t)v3 == v2) {
             sub_140522430(&g_149fe5f10); return;
         }
-        v4 = a1->f0x3c_32;
+        v4 = atomic_cas32((uint64_t)&a1->f0x3c_32, (uint32_t)v3, (uint32_t)(v3 + 1));
         v5 = (uint32_t)v3 == v4;
-        a1->f0x3c_32 = v5 ? (uint32_t)(v3 + 1) : v4;
         v6 = v5 ? v3 : (uint64_t)v4;
         if ((uint32_t)v3 != v4) {
             v3 = v6;

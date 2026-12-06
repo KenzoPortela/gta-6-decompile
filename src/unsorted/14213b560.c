@@ -12,7 +12,7 @@ int8_t sub_14213b560(uint32_t a1, void *a2)
     v1 = (void *)sub_140e49db0(a1);
     if (v1 != NULL) {
         local_18 = *(uint128_t *)a2;
-        if ((uint8_t)VCALL(v1, 18)(v1, &local_18)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 18))(v1, &local_18)   != 0) {
             sub_141416e80();
             return 1;
         }

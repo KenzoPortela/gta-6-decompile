@@ -11,25 +11,26 @@
 
 __regs_t sub_1456d97c0(struct s_1456d97c0_0 *a1)
 {
-    uint64_t v1;
-    uint128_t v2;
-    uint32_t v3;
+    uint32_t v1;
+    uint64_t v2;
+    uint128_t v3;
 
     if (a1->f0x2dc8_8 != 0) {
-        return __tailcall(sub_141d26d70(a1, 4));
+        v1 = 4;
+        return __tailcall(sub_141d26d70(a1, v1));
     }
-    v1 = ((int32_t (*)(FD_ANYARGS))sub_1407e4aa0)(a1,   &v2);
-    if ((uint8_t)v1 != 0) {
-        return __regs(  v1,   v2);
+    v2 = sub_1407e4aa0(a1,   &v3);
+    if ((uint8_t)v2 != 0) {
+        return __regs(  v2,   v3);
     }
     if ((uint8_t)sub_1456d9830(a1) == 0) {
-        v3 = 4;
+        v1 = 4;
     } else {
         sub_1407e4a20((void *)a1 + 32);
         sub_1407e4a20((void *)a1 + 3872);
-        v3 = 5;
+        v1 = 5;
     }
-    return __tailcall(sub_141d26d70(a1, v3));
+    return __tailcall(sub_141d26d70(a1, v1));
 }
 
 int32_t sub_1456d9830(struct s_1456d9830_0 *a1)

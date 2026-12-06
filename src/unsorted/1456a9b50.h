@@ -32,11 +32,11 @@ struct s_1456a9c60_1;
 #define s_1456a9d00_0 class_146529090
 struct class_146529090;
 
-void sub_1456a9b50(struct s_1456a9b50_0 *a1, uint32_t a2, struct s_1456a9d00_0 *a3);
+uint64_t sub_1456a9b50(struct s_1456a9b50_0 *a1, uint32_t a2, struct s_1456a9d00_0 *a3);
 void sub_1456a9be0(struct s_1456a9be0_0 *a1, struct s_1456a9be0_1 *a2);
 void sub_1456a9c40(struct s_1456a9c40_0 *a1, uint64_t a2);
 void sub_1456a9c60(int32_t a1, struct s_1456a9c60_1 *a2, uint64_t a3);
-void sub_1456a9ca0(struct s_1456a9d00_0 *a1);
+uint64_t sub_1456a9ca0(struct s_1456a9d00_0 *a1);
 void sub_1456a9d00(struct s_1456a9d00_0 *a1);
 
 #ifdef __cplusplus

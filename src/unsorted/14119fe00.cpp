@@ -58,7 +58,7 @@ void sub_14119fe20(struct class_146669e00 *a1, struct s_14119fe20_1 *a2)
     if (v5 == 0) {
         return;
     }
-    if ((uint32_t)sub_1450e1d80(((struct s_1404e0980_0 *)(v5 + 64)), a2) == -1) {
+    if ((uint32_t)sub_1450e1d80(v5 + 64, a2) == -1) {
         return;
     }
     if ((uint8_t)sub_1405009a0(v4) == 0) {
@@ -107,9 +107,9 @@ void sub_14119fef0(struct class_146669e00 *a1, struct s_14119fef0_1 *a2, uint64_
             goto L_b5;
         }
     }
-    local_a8 = *(uint128_t *)(((char *)((void *)a2)) + 112);
+    local_a8 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_a8, local_98);
-    local_c8 = v_fmuladd32x4(*(uint128_t *)(((char *)((void *)a2)) + 80), u128(0x4120000041200000, 0x4120000041200000), *(uint128_u *)local_98);
+    local_c8 = v_fmuladd32x4(*(uint128_t *)((void *)a2 + 80), u128(0x4120000041200000, 0x4120000041200000), *(uint128_u *)local_98);
     v4 = 0;
 L_b5:
     v5 = (struct s_140b26900_2 *)local_b0;
@@ -124,7 +124,7 @@ L_b5:
         if (v9 == NULL) {
             sub_14210ce80(a1, &local_c8);
         } else {
-            v10 = *(uint32_u *)(((char *)(sub_140394a60(v9, a2))) + 52) & 0x1000;
+            v10 = *(uint32_u *)(sub_140394a60(v9, a2) + 52) & 0x1000;
             if ((uint8_t)sub_144da28f0(v6) == 0) {
                 sub_14210ce80(a1, &local_c8);
             } else if (v10 == 0) {
@@ -132,8 +132,8 @@ L_b5:
             }
         }
     }
-    sub_1451b9ca0(((char *)((void *)a1)) + 416, &local_c8);
-    v11 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14ab56668));
+    sub_1451b9ca0((void *)a1 + 416, &local_c8);
+    v11 = *(ptr_u *)&g_14ab56668;
     v12 = local_c8;
     v13 = (uint32_t)(((uint64_t)a1 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;
     *(uint32_u *)local_98 = (*(uint32_u *)(v11->f0x28_64 + ((uint64_t)v13 << 2)) & 0xfffe0000) | v13;
@@ -145,6 +145,6 @@ L_b5:
     *(ptr_u *)&local_68[8] = (void *)sub_1446d0380;
     *(ptr_u *)&local_68[16] = (void *)sub_1446d0400;
     *(ptr_u *)&local_68[24] = (void *)sub_140004380;
-    sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_68)));
+    sub_1402e5b80(4, local_68);
     return;
 }

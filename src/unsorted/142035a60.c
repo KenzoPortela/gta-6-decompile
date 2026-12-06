@@ -8,10 +8,10 @@
 #include "unsorted/1450b8210.h"
 #include "unsorted/145250430.h"
 
-void sub_142035a60(struct s_142035a60_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+uint64_t sub_142035a60(struct s_142035a60_0 *a1, void *a2, uint64_t a3, uint64_t a4)
 {
     struct s_142035a60_32 *v1;
-    uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11;
+    uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
     uint8_t local_18[6];
 
     v1 = (struct s_142035a60_32 *)sub_145250430();
@@ -46,11 +46,11 @@ void sub_142035a60(struct s_142035a60_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
     if (v9 == 0) {
         *(uint32_u *)local_18 = 0xffffffff;
         *(uint16_u *)&local_18[4] = 0xffff;
-        ((fn_t)v10)(v11, local_18, 2, 0);
+        v12 = ((fn_t)v10)(v11, local_18, 2, 0);
     } else {
         *(uint32_u *)local_18 = 0xffffffff;
         *(uint16_u *)&local_18[4] = 0xffff;
-        ((fn_t)v10)(v9, v11, local_18, 2, 0);
+        v12 = ((fn_t)v10)(v9, v11, local_18, 2, 0);
     }
-    return;
+    return v12;
 }

@@ -24,7 +24,8 @@ int32_t class_1464f3e30::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     if (this->f0x15_8 != 0) {
-        return sub_1409559f0(v2, this->f0x14_8, 1, 1 & 1);
+        v3 = 1;
+        return sub_1409559f0(v2, this->f0x14_8, 1, v3 & 1);
     }
     if (this->f0x16_8 != 1) {
         v3 = 0;

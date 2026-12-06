@@ -8,7 +8,7 @@ uint64_t class_1466386e0::vf12(struct s_144583380_1 *a2)
 {
     void *v1;
 
-    if ((uint8_t)this->vt->vf11(this, a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf11)(this, a2)   == 0) {
         return ((struct class_146632b40 *)((struct class_146632b40 *)this))->vf12(a2);
     }
     v1 = (void *)this->f0x10_64;

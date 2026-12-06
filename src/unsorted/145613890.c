@@ -7,7 +7,7 @@ void *sub_145613890(void *a1, uint64_t a2)
 {
     *(uint64_u *)a1 = 0;
     if (a2 != 0) {
-        sub_1455dd938(a2, a1);
+        sub_1455dd938();
     }
     return a1;
 }

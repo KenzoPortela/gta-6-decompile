@@ -6,44 +6,36 @@
 #include "unsorted/14002cb00.h"
 #include "unsorted/140038190.h"
 
-uint64_t sub_140057720(struct s_140057720_0 *a1, uint32_t a2, void *a3, void *a4)
+void sub_140057720(struct s_140057720_0 *a1, uint32_t a2, void *a3, void *a4)
 {
-    uint64_t v1, v3, v8;
+    int16_t v1, v6;
     struct s_140057720_32 *v2;
-    uint128_t v4;
-    struct s_140057720_33 *v5;
-    void *v6;
-    int16_t v7;
+    uint128_t v3;
+    struct s_140057720_33 *v4;
+    void *v5;
 
     *(uint32_u *)a3 = 0x447a0000;
     *(uint32_u *)a4 = 0x447a0000;
     if (a1 == NULL) {
-        return 0x447a0000;
+        return;
     }
-    v1 = sub_140038190(a1, a2);
-    if ((uint16_t)v1 == 0xffff) {
-        return v1;
+    v1 = (uint16_t)sub_140038190(a1, a2);
+    if (v1 == -1) {
+        return;
     }
     v2 = (struct s_140057720_32 *)a1->f0x1a8_64;
-    v3 = (int16_t)v1;
     if (v2 != NULL) {
-        __unknown("unlifted vcvtph2ps",   *(uint16_u *)(v2->f0x20_64 + v3 * 112 + 50),   &v4);
-        *(uint32_u *)a4 = v4;
-        *(uint32_u *)a3 = v4;
+        __unknown("unlifted vcvtph2ps",   *(uint16_u *)(v2->f0x20_64 + (int64_t)v1 * 112 + 50),   &v3);
+        *(uint32_u *)a4 = v3;
+        *(uint32_u *)a3 = v3;
     }
-    v5 = (struct s_140057720_33 *)a1->f0x170_64;
-    if (v5 == NULL) {
-        v1 = v3;
-    } else {
-        v6 = (void *)v5->f0x158_64;
-        v7 = *(uint16_u *)(v5->f0x180_64 + ((uint64_t)(uint32_t)(int16_t)v1 << 1));
-        if (((v6 == NULL) | (v7 == -1)) != 0) {
-            v1 = v7;
-        } else {
-            v8 = (uint32_t)v7;
-            *(uint32_u *)a3 = *(uint32_u *)(v6 + v8 * 24);
-            v1 = v8 * 3;
+    v4 = (struct s_140057720_33 *)a1->f0x170_64;
+    if (v4 != NULL) {
+        v5 = (void *)v4->f0x158_64;
+        v6 = *(uint16_u *)(v4->f0x180_64 + ((uint64_t)(uint32_t)v1 << 1));
+        if (((v5 == NULL) | (v6 == -1)) == 0) {
+            *(uint32_u *)a3 = *(uint32_u *)(v5 + (uint64_t)(uint32_t)v6 * 24);
         }
     }
-    return v1;
+    return;
 }

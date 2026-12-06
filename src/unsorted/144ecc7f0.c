@@ -15,16 +15,16 @@ void sub_144ecc7f0(struct s_144ecc940_0 *a1, struct s_144ecc940_1 *a2, uint32_t 
     sub_144ecc940(a1, a2, a3, a4); return;
 }
 
-uint64_t sub_144ecc800(uint64_t a1, uint64_t a2, uint64_t a3)
+void sub_144ecc800(uint64_t a1, uint64_t a2, uint64_t a3)
 {
     void *v1;
 
     v1 = *(ptr_u *)&g_148759d00;
     VCALL(v1, 70)(v1, a1, a2, a3);
-    return sub_144ecc830(a3, 0);
+    sub_144ecc830(a3, 0); return;
 }
 
-uint64_t sub_144ecc830(uint64_t a1, uint32_t a2)
+void sub_144ecc830(uint64_t a1, uint32_t a2)
 {
     uint64_t v1, v2;
     void *v3;
@@ -36,55 +36,49 @@ uint64_t sub_144ecc830(uint64_t a1, uint32_t a2)
             __unknown("unlifted clwb mem=read",   v2);
             v2 = v2 + 64;
             if (v2 > v1) {
-                return v1;
+                return;
             }
         }
     }
     v3 = *(ptr_u *)&g_148759d00;
-    v1 = VCALL(v3, 24)(v3, 1, *(uint64_u *)&g_1475e7010 + a1, a1, 1);
-    return v1;
+    VCALL(v3, 24)(v3, 1, *(uint64_u *)&g_1475e7010 + a1, a1, 1);
+    return;
 }
 
-uint64_t sub_144ecc890(struct s_144ecc890_0 *a1, struct s_144ecc890_1 *a2)
+void sub_144ecc890(struct s_144ecc890_0 *a1, struct s_144ecc890_1 *a2)
 {
-    uint64_t v1, v3, v4;
-    uint32_t v2, v5, v6;
+    uint64_t v1;
+    uint32_t v2;
 
     v1 = a2->f0x0_64;
     a1->f0x0_64 = v1;
     v2 = (uint32_t)(v1 >> 32) - 1;
     a1->f0x8_32 = a2->f0x8_32;
     if (v2 > 9) {
-        return v2;
+        return;
     }
     switch ((uint64_t)v2) {
     case 0: case 4:
-        v3 = a2->f0x20_64;
-        a1->f0x20_64 = v3;
+        a1->f0x20_64 = a2->f0x20_64;
         break;
     case 1: case 7: case 8:
         a1->f0x18_32 = a2->f0x18_32;
     case 6:
-        v4 = a2->f0x10_64;
-        a1->f0x10_64 = v4;
-        return v4;
+        a1->f0x10_64 = a2->f0x10_64;
+        return;
     case 2: case 9:
-        v5 = a2->f0x20_32;
-        a1->f0x20_32 = v5;
-        v3 = v5;
+        a1->f0x20_32 = a2->f0x20_32;
         break;
     case 3:
-        v3 = *(int32_u *)(g_14674e29c + ((uint64_t)v2 << 2)) + (uint64_t)g_14674e29c;
         break;
     case 5:
-        v6 = a2->f0x10_32;
-        a1->f0x10_32 = v6;
-        return v6;
+        a1->f0x10_32 = a2->f0x10_32;
+        return;
     default:
         __unreachable();
     }
     *(uint128_u *)&a1->f0x10_32 = *(uint128_u *)&a2->f0x10_32;
-    return v3;
+    return;
 }
 
 uint64_t sub_144ecc8f0(struct s_144ecc8f0_0 *a1)

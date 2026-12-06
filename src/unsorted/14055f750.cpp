@@ -6,9 +6,9 @@
 #include "unsorted/1422d0090.h"
 #include "unsorted/145073a70.h"
 
-void class_14619c910::vf7()
+int32_t class_14619c910::vf7()
 {
-    sub_14055f760(this->f0x8_8); return;
+    return sub_14055f760(this->f0x8_8);
 }
 
 int32_t sub_14055f760(uint8_t a1)

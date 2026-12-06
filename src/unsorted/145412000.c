@@ -4,7 +4,7 @@
 #include "unsorted/1403032c0.h"
 #include "unsorted/1408d06b0.h"
 
-struct s_145412000_1 *sub_145412000(struct s_145412000_0 *a1, struct s_145412000_1 *a2, uint32_t a3)
+void sub_145412000(struct s_145412000_0 *a1, struct s_145412000_1 *a2, uint32_t a3)
 {
     uint32_t v1, v2, v3, v4, v7;
     uint128_t v5, v6;
@@ -34,5 +34,5 @@ struct s_145412000_1 *sub_145412000(struct s_145412000_0 *a1, struct s_145412000
     if (a1->f0xa7_8 == 1) {
         a2->f0x8_32 = *(uint32_u *)(a1->f0x50_64 + (uint64_t)a3 * 24 + 16);
     }
-    return a2;
+    return;
 }

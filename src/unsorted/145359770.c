@@ -13,7 +13,7 @@ int8_t sub_145359770(struct class_1466854c0 *a1)
 
     v1 = sub_1453597b0(a1->f0x8_64, 35);
     if ((uint8_t)v1 != 0) {
-        v1 = sub_1450fcb50(a1);
+        v1 = sub_1450fcb50(a1, 35);
         if ((uint8_t)v1 == 0) {
             v2 = *(uint8_t *)&g_149fd6618;
             if ((v2 & 2) != 0) {

@@ -66,7 +66,7 @@ extern uint8_t g_14a9e9060[];
 
 void sub_1424a0d00(void);
 void sub_1424a0d10(struct s_1424a0d10_0 *a1);
-void sub_1424a11f0(void);
+struct s_145a3cc70_0 *sub_1424a11f0(void);
 void sub_1424a1220(uint64_t a1, struct s_145a3cc70_0 *a2);
 void sub_1424a1230(uint64_t a1, struct s_1424a0d10_0 *a2);
 

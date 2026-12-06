@@ -117,13 +117,16 @@ void sub_141cc8cc0(struct s_141cc8cc0_0 *a1, struct s_141cc8cc0_1 *a2, struct s_
             v13 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3));
             if (v13 != NULL) {
                 v14 = *(uint32_u *)(v13->f0x28_64 + (v12 << 2));
-                if (((v14 >> 17) & 0x3ff) == v11 >> 22 && (v15 = v13->f0x30_32, (v14 & v15) == v15)) {
-                    v16 = (void *)v13->f0x0_64;
-                    if (v16 != NULL) {
-                        if (*(uint8_t *)(v16 + (uint32_t)v12 * v13->f0x8_32 + 48) == 2) {
-                            local_44 = 0xffffffff;
-                            if ((uint8_t)sub_14124ea50(a3->f0x9c_32, &local_44) != 0) {
-                                a1->f0x74_32 = local_44;
+                if (((v14 >> 17) & 0x3ff) == v11 >> 22) {
+                    v15 = v13->f0x30_32;
+                    if ((v14 & v15) == v15) {
+                        v16 = (void *)v13->f0x0_64;
+                        if (v16 != NULL) {
+                            if (*(uint8_t *)(v16 + (uint32_t)v12 * v13->f0x8_32 + 48) == 2) {
+                                local_44 = 0xffffffff;
+                                if ((uint8_t)sub_14124ea50(a3->f0x9c_32, &local_44) != 0) {
+                                    a1->f0x74_32 = local_44;
+                                }
                             }
                         }
                     }

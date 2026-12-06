@@ -33,9 +33,8 @@ uint64_t sub_141ba5db0(struct s_141ba5db0_0 *a1, uint32_t a2, uint32_t a3, uint8
     v1 = a1->f0x30_32;
     for (;;) {
         if ((v1 & 0x10000ff) == 0) {
-            v2 = a1->f0x30_32;
+            v2 = atomic_cas32((uint64_t)&a1->f0x30_32, v1, v1 | 0x1000000);
             v3 = v1 == v2;
-            a1->f0x30_32 = v3 ? v1 | 0x1000000 : v2;
             if (v1 != v2) {
                 v1 = v3 ? (uint64_t)v1 : (uint64_t)v2;
                 continue;
@@ -114,9 +113,8 @@ uint64_t sub_141ba5db0(struct s_141ba5db0_0 *a1, uint32_t a2, uint32_t a3, uint8
             return sub_140465670((void *)a1 + 48);
         }
         v44 = v1;
-        v45 = a1->f0x30_32;
+        v45 = atomic_cas32((uint64_t)&a1->f0x30_32, v1, v1 + 0x10000);
         v46 = v1 == v45;
-        a1->f0x30_32 = v46 ? v1 + 0x10000 : v45;
         if (v1 != v45) {
             v1 = v46 ? v44 : (uint64_t)v45;
             continue;
@@ -129,9 +127,8 @@ uint64_t sub_141ba5db0(struct s_141ba5db0_0 *a1, uint32_t a2, uint32_t a3, uint8
                 pause();
                 v48 = a1->f0x40_64;
             } else {
-                v50 = a1->f0x40_64;
+                v50 = atomic_cas64((uint64_t)&a1->f0x40_64, (uint64_t)v48, (uint64_t)(v48 + -4294967296));
                 v51 = v48 == v50;
-                a1->f0x40_64 = v51 ? v48 + -4294967296 : v50;
                 v52 = v51 ? v48 : v50;
                 if (v48 == v52) goto L_b16;
                 v48 = v52;
@@ -144,9 +141,8 @@ uint64_t sub_141ba5db0(struct s_141ba5db0_0 *a1, uint32_t a2, uint32_t a3, uint8
             for (; v53 <= 4294967295; v53 = *(uint64_u *)local_50) {
                 if ((uint8_t)sub_140006180((void *)a1 + 64, 1, local_50) != 0) goto L_b16;
             }
-            v54 = a1->f0x40_64;
+            v54 = atomic_cas64((uint64_t)&a1->f0x40_64, (uint64_t)v53, (uint64_t)(v53 + -4294967296));
             v55 = v53 == v54;
-            a1->f0x40_64 = v55 ? v53 + -4294967296 : v54;
             v53 = v55 ? v53 : v54;
         } while (*(uint64_u *)local_50 != (uint64_t)v53);
     L_b16:

@@ -72,7 +72,7 @@
 #include "unsorted/145e753c0.h"
 #include "unsorted/145e75410.h"
 
-void sub_1459895b0(void)
+int32_t sub_1459895b0(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
@@ -491,6 +491,5 @@ void sub_1459895b0(void)
     sub_141c93140();
     local_60 = 34;
     local_58 = (uint64_t)sub_140004810;
-    sub_141c930f0(local_50, &local_60, &local_58);
-    return;
+    return sub_141c930f0(local_50, &local_60, &local_58);
 }

@@ -38,12 +38,12 @@ int8_t sub_144e52300(struct s_144e52300_0 *a1)
         }
     } else {
         v11 = (uint64_t)v1 == v2;
+        v9 = ((uint64_t)(uint32_t)v7 & 0xffffffffffffff00) | v11;
         v12 = a1->f0x62_8 & 0x40;
         if (((v12 == 0) | v11) == 0) {
             v9 = (a1->f0x63_8 & 0x10) == 0;
             v10 = *(float_u *)(g_14763b8ec + (v9 << 2)) > v8;
         } else {
-            v9 = ((uint64_t)(uint32_t)v7 & 0xffffffffffffff00) | v11;
             v10 = v12 >> 6;
         }
     }

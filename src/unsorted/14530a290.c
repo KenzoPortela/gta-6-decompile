@@ -11,9 +11,9 @@
 int8_t sub_14530a290(struct s_14530a290_0 *a1)
 {
     uint32_t v1, v3, v5, v8;
-    uint64_t v2, v9, v11;
+    uint64_t v2, v9, v11, v12;
     struct s_14530a290_32 *v4;
-    void *v6, *v10, *v12, *v13;
+    void *v6, *v10, *v13, *v14;
     struct s_14530a290_33 *v7;
     uint64_t local_40;
     uint64_t local_38;
@@ -50,21 +50,22 @@ int8_t sub_14530a290(struct s_14530a290_0 *a1)
     }
     v9 = a1->f0x10_64;
     v10 = (void *)v7->f0x20_64;
-    v11 = 0;
+    v11 = ((uint64_t)v8 << 3) + ((uint64_t)v8 << 4);
+    v12 = 0;
     do {
-        v12 = v10 + v11;
-        v13 = v12 + 8;
-        sub_140198500(*(uint64_u *)v13, &local_38);
+        v13 = v10 + v12;
+        v14 = v13 + 8;
+        sub_140198500(*(uint64_u *)v14, &local_38);
         if (local_38 != v9) {
-            sub_140198500(*(uint64_u *)v13, &local_40);
+            sub_140198500(*(uint64_u *)v14, &local_40);
             if (local_40 != v9) goto continue_14530a362;
         }
-        if (*(uint8_t *)(v12 + 18) < 3) {
+        if (*(uint8_t *)(v13 + 18) < 3) {
             return 1;
         }
     continue_14530a362:
-        v11 = v11 + 24;
+        v12 = v12 + 24;
         v7 = NULL;
-    } while (((uint64_t)v8 << 3) + ((uint64_t)v8 << 4) != v11);
+    } while (v11 != v12);
     return 0;
 }

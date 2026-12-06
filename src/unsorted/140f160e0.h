@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_140f162b0_1 s_140f160e0_0
-#define s_140f162b0_32 s_1400715f0_34
+#define s_140f162b0_32 s_1400715f0_33
 
 #define FD_SLOTS_class_1461fed18 \
     fn_t vf0; \
@@ -52,7 +52,7 @@ _Static_assert(sizeof(struct class_1461fed88_vtbl) == 16, "");
     };
 struct class_1461fed18 { union { struct class_1461fed18_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461fed18 
 #ifdef __cplusplus
-struct class_1461fed18 * ctor(); void vf1(struct s_1404a5170_0 *a2, struct s_141f8c340_2 *a3);
+struct class_1461fed18 * ctor(); uint64_t vf1(struct s_1404a5170_0 *a2, struct s_141f8c340_2 *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461fed18) == 48, "");
@@ -63,7 +63,7 @@ _Static_assert(sizeof(struct class_1461fed18) == 48, "");
     uint8_t _pad_0x24[12];
 struct class_1461fed48 { union { struct class_1461fed48_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461fed48 
 #ifdef __cplusplus
-struct class_1461fed48 * ctor(); void vf1(struct s_1404a5170_0 *a2, struct s_1425ab5b0_2 *a3);
+struct class_1461fed48 * ctor(); uint64_t vf1(struct s_1404a5170_0 *a2, struct s_1425ab5b0_2 *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461fed48) == 48, "");
@@ -74,7 +74,7 @@ _Static_assert(sizeof(struct class_1461fed48) == 48, "");
     uint8_t _pad_0x14[4];
 struct class_1461fed58 { union { struct class_1461fed58_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461fed58 
 #ifdef __cplusplus
-struct class_1461fed58 * ctor(); void vf1(struct s_1404a5170_0 *a2, struct s_1425ab560_2 *a3);
+struct class_1461fed58 * ctor(); uint64_t vf1(struct s_1404a5170_0 *a2, struct s_1425ab560_2 *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461fed58) == 24, "");
@@ -85,7 +85,7 @@ _Static_assert(sizeof(struct class_1461fed58) == 24, "");
     uint32_t f0x14_32;
 struct class_1461fed68 { union { struct class_1461fed68_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461fed68 
 #ifdef __cplusplus
-struct class_1461fed68 * ctor(); void vf1(struct s_1404a5170_0 *a2, struct s_141f8c2d0_2 *a3);
+struct class_1461fed68 * ctor(); uint64_t vf1(struct s_1404a5170_0 *a2, struct s_141f8c2d0_2 *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461fed68) == 24, "");
@@ -103,7 +103,7 @@ _Static_assert(sizeof(struct class_1461fed78) == 16, "");
     uint8_t _pad_0xc[20];
 struct class_1461fed88 { union { struct class_1461fed88_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461fed88 
 #ifdef __cplusplus
-struct class_1461fed88 * ctor(); void vf1(struct s_140110880_33 *a2);
+struct class_1461fed88 * ctor(); uint64_t vf1(struct s_140110880_33 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461fed88) == 32, "");

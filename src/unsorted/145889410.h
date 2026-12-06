@@ -97,7 +97,7 @@ void sub_145889900(struct s_145889900_0 *a1, struct s_145889900_1 *a2);
 void *sub_145889970(struct s_141b94730_0 *a1, struct s_141b94730_0 *a2);
 void *sub_1458899e0(struct s_1458899e0_0 *a1, struct s_1458899e0_1 *a2);
 int8_t sub_145889a60(struct s_145889a60_0 *a1, uint32_t a2, struct s_145889a60_2 *a3, uint32_t a4);
-struct s_145889bb0_1 *sub_145889bb0(struct s_145889bb0_0 *a1, struct s_145889bb0_1 *a2);
+void sub_145889bb0(struct s_145889bb0_0 *a1, struct s_145889bb0_1 *a2);
 void sub_145889cc0(struct s_145889cc0_0 *a1, struct s_145889cc0_1 *a2, uint64_t a3);
 
 #ifdef __cplusplus

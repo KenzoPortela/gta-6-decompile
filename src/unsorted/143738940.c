@@ -3,10 +3,10 @@
 #include "unsorted/143738940.h"
 #include "unsorted/1400065c0.h"
 
-void sub_143738940(struct s_143738940_0 *a1)
+uint64_t sub_143738940(struct s_143738940_0 *a1)
 {
     void *v1;
 
     v1 = (void *)a1->f0x10_64;
-    VCALL(v1, 7)(v1); return;
+    return VCALL(v1, 7)(v1);
 }

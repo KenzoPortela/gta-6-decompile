@@ -12,7 +12,7 @@ uint64_t class_146476610::vf5()
     struct s_143613370_33 *v2;
     uint64_t v3;
 
-    v1 = (struct s_143613370_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
+    v1 = (struct s_143613370_32 *)sub_144db7a60(this->f0x10_64);
     if (v1 != NULL) {
         v2 = (struct s_143613370_33 *)sub_1450bd950(v1->f0x9c_32);
         if (v2 != NULL) {

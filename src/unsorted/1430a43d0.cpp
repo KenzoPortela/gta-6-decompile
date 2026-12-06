@@ -10,7 +10,7 @@ void class_1463c2af0::vf146(void *a2)
 
     v1 = (struct s_1430a43d0_32 *)this->f0x18_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 1)(v1, 0x342fb499)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x342fb499)   != 0) {
             ((struct class_1463c1d50 *)((struct class_1463c1d50 *)this->f0x18_64))->vf146(a2); return;
         }
     }

@@ -49,11 +49,11 @@ struct s_14458bf70_3;
 extern const uint8_t g_146632c90[];
 extern const uint8_t g_146632c92[];
 
-int32_t sub_14458b820(struct s_14458b820_0 *a1, struct s_14458b820_1 *a2, struct s_14458bf70_3 *a3, uint32_t a4, uint32_t a5, uint32_t a6);
+void sub_14458b820(struct s_14458b820_0 *a1, struct s_14458b820_1 *a2, struct s_14458bf70_3 *a3, uint32_t a4, uint32_t a5, uint32_t a6);
 uint64_t sub_14458ba30(struct s_14458ba30_0 *a1, void *a2);
 int32_t sub_14458ba70(float a1, uint32_t a2, uint32_t a3, int32_t a4, uint64_t a5);
 void sub_14458bae0(struct s_14458bae0_0 *a1);
-float sub_14458be90(struct s_14458be90_0 *a1, uint128_t a2);
+void sub_14458be90(struct s_14458be90_0 *a1, float a2);
 void sub_14458bee0(void);
 int32_t sub_14458bf10(uint16_t a1, uint32_t a2);
 int32_t sub_14458bf70(struct s_14458bf70_0 *a1, float a2, struct s_14458bf70_2 *a3, struct s_14458bf70_3 *a4, uint32_t a5);

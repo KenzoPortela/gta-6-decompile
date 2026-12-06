@@ -46,19 +46,17 @@ int8_t sub_14556eca0(uint64_t a1, uint32_t a2, struct s_14556eca0_2 *a3, uint32_
                 v6 = *(uint32_u *)v5;
                 for (;;) {
                     if ((uint32_t)v6 == -1) break;
-                    v7 = *(uint32_u *)v5;
+                    v7 = atomic_cas32(v5, (uint32_t)v6, (uint32_t)(v6 + 1));
                     v8 = (uint32_t)v6 == v7;
-                    *(uint32_u *)v5 = v8 ? (uint32_t)(v6 + 1) : v7;
                     if ((uint32_t)v6 == v7) {
-                        v9 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v4, a4, (uint32_t)v2,   &v10);
+                        v9 = sub_140005d90(v4, a4, (uint32_t)v2,   &v10);
                         if (v9 != 0) {
                             v10 = *(uint128_t *)(v9 + 32);
                         }
                         v11 = *(uint32_u *)v5;
                         for (;;) {
-                            v12 = *(uint32_u *)v5;
+                            v12 = atomic_cas32(v5, (uint32_t)v11, (uint32_t)(v11 - 1));
                             v13 = (uint32_t)v11 == v12;
-                            *(uint32_u *)v5 = v13 ? (uint32_t)(v11 - 1) : v12;
                             v14 = v13 ? v11 : (uint64_t)v12;
                             if ((uint32_t)v11 != v12) {
                                 v11 = v14;
@@ -83,21 +81,19 @@ int8_t sub_14556eca0(uint64_t a1, uint32_t a2, struct s_14556eca0_2 *a3, uint32_
                 v17 = *(uint32_u *)v16;
                 for (;;) {
                     if ((uint32_t)v17 == -1) break;
-                    v18 = *(uint32_u *)v16;
+                    v18 = atomic_cas32(v16, (uint32_t)v17, (uint32_t)(v17 + 1));
                     v19 = (uint32_t)v17 == v18;
-                    *(uint32_u *)v16 = v19 ? (uint32_t)(v17 + 1) : v18;
                     if ((uint32_t)v17 != v18) {
                         v17 = v19 ? v17 : (uint64_t)v18;
                     } else {
-                        v9 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v15, a4, (uint32_t)v2,   &v10);
+                        v9 = sub_140005d90(v15, a4, (uint32_t)v2,   &v10);
                         if (v9 != 0) {
                             v10 = *(uint128_t *)(v9 + 32);
                         }
                         v20 = *(uint32_u *)v16;
                         for (;;) {
-                            v21 = *(uint32_u *)v16;
+                            v21 = atomic_cas32(v16, (uint32_t)v20, (uint32_t)(v20 - 1));
                             v22 = (uint32_t)v20 == v21;
-                            *(uint32_u *)v16 = v22 ? (uint32_t)(v20 - 1) : v21;
                             v14 = v22 ? v20 : (uint64_t)v21;
                             if ((uint32_t)v20 == v21) goto break_b27;
                             v20 = v14;
@@ -116,11 +112,10 @@ int8_t sub_14556eca0(uint64_t a1, uint32_t a2, struct s_14556eca0_2 *a3, uint32_
                 v25 = *(uint32_u *)v24;
                 for (;;) {
                     if ((uint32_t)v25 == -1) break;
-                    v26 = *(uint32_u *)v24;
+                    v26 = atomic_cas32(v24, (uint32_t)v25, (uint32_t)(v25 + 1));
                     v27 = (uint32_t)v25 == v26;
-                    *(uint32_u *)v24 = v27 ? (uint32_t)(v25 + 1) : v26;
                     if ((uint32_t)v25 == v26) {
-                        v28 = (struct s_14556eca0_32 *)((void * (*)(FD_ANYARGS))sub_140005d90)(v23, a4, (uint32_t)v2,   &v29);
+                        v28 = (struct s_14556eca0_32 *)sub_140005d90(v23, a4, (uint32_t)v2,   &v29);
                         v30 = v28 == NULL;
                         if (!v30) {
                             v31 = v28->f0x30_32;
@@ -128,9 +123,8 @@ int8_t sub_14556eca0(uint64_t a1, uint32_t a2, struct s_14556eca0_2 *a3, uint32_
                         }
                         v32 = *(uint32_u *)v24;
                         for (;;) {
-                            v33 = *(uint32_u *)v24;
+                            v33 = atomic_cas32(v24, (uint32_t)v32, (uint32_t)(v32 - 1));
                             v34 = (uint32_t)v32 == v33;
-                            *(uint32_u *)v24 = v34 ? (uint32_t)(v32 - 1) : v33;
                             v14 = v34 ? v32 : (uint64_t)v33;
                             if ((uint32_t)v32 != v33) {
                                 v32 = v14;
@@ -169,20 +163,18 @@ L_14556ecec:
         v37 = *(uint32_u *)v36;
         for (;;) {
             if ((uint32_t)v37 == -1) break;
-            v38 = *(uint32_u *)v36;
+            v38 = atomic_cas32(v36, (uint32_t)v37, (uint32_t)(v37 + 1));
             v39 = (uint32_t)v37 == v38;
-            *(uint32_u *)v36 = v39 ? (uint32_t)(v37 + 1) : v38;
             if ((uint32_t)v37 == v38) {
-                v40 = ((void * (*)(FD_ANYARGS))sub_140005d90)(v35, a4, (uint32_t)v2,   &v41);
+                v40 = sub_140005d90(v35, a4, (uint32_t)v2,   &v41);
                 v42 = v40 == 0;
                 if (!v42) {
                     v41 = *(uint128_t *)(v40 + 32);
                 }
                 v43 = *(uint32_u *)v36;
                 for (;;) {
-                    v44 = *(uint32_u *)v36;
+                    v44 = atomic_cas32(v36, (uint32_t)v43, (uint32_t)(v43 - 1));
                     v45 = (uint32_t)v43 == v44;
-                    *(uint32_u *)v36 = v45 ? (uint32_t)(v43 - 1) : v44;
                     v14 = v45 ? v43 : (uint64_t)v44;
                     if ((uint32_t)v43 != v44) {
                         v43 = v14;

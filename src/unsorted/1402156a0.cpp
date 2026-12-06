@@ -1,14 +1,14 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1402156a0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14002fb50.h"
 #include "unsorted/140070400.h"
 #include "unsorted/1401bd0a0.h"
 #include "unsorted/14020c490.h"
 #include "unsorted/140215840.h"
-#include "unsorted/1403c9470.h"
 #include "unsorted/1408ff700.h"
+#include "unsorted/14093d2e0.h"
 #include "unsorted/140f60c90.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/144ea5460.h"
@@ -24,7 +24,7 @@ void class_1463c2af0::dtor()
     v1 = (struct s_140f60c90_0 *)this->f0x4e0_64;
     if (v1 != NULL) {
         sub_140f60c90(v1);
-        sub_144d9c130(((uint64_t)(v1)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 168);
     }
     if ((this->f0xc6_8 & 2) == 0) {
         sub_1408ff780(this);
@@ -57,7 +57,7 @@ void class_1463c2af0::dtor()
     if (v5 != NULL) {
         v5->vt->vf0(v5, 1);
     }
-    sub_144ea5460(((struct s_1403c9470_0 *)(((char *)((void *)this)) + 672)));
+    sub_144ea5460(((struct s_1401bd0b0_0 *)(((char *)((void *)this)) + 672)));
     ((struct class_14633ab50 *)((struct class_14633ab50 *)((uint64_t)this + 560)))->dtor();
     ((struct class_1466503a0 *)((struct class_1466503a0 *)this))->dtor(); return;
 }

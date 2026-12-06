@@ -17,6 +17,7 @@ int8_t sub_14283ab00(struct s_14283ab00_0 *a1, struct s_14283ab00_1 *a2)
     struct s_14283ab00_32 *v1;
     uint64_t v2, v4;
     struct s_14283ab00_33 *v3;
+    uint8_t v5;
     uint128_t local_68;
     uint8_t local_58[12];
     uint8_t local_48[16];
@@ -25,7 +26,7 @@ int8_t sub_14283ab00(struct s_14283ab00_0 *a1, struct s_14283ab00_1 *a2)
     if (a1->f0xfa_8 != 1) {
         return 0;
     }
-    if ((uint8_t)VCALL(a1, 144)(a1, 1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 144))(a1, 1)   == 0) {
         return 0;
     }
     v1 = (struct s_14283ab00_32 *)sub_144e63d10(a2->f0x9c_32);
@@ -41,8 +42,9 @@ int8_t sub_14283ab00(struct s_14283ab00_0 *a1, struct s_14283ab00_1 *a2)
             sub_14096d100(a1, a2, local_38, local_48, (uint32_t)v4, 0);
             local_68 = *(uint128_t *)((void *)a2 + 112);
             sub_144dc3790(&local_68, local_58);
+            v5 = 1;
             if (as_f32((uint32_t)((uint128_t)as_u32(*(float_u *)&local_58[8] - *(float_u *)&local_38[8]) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) > 0.5f) {
-                return 1;
+                return v5;
             }
         }
     }

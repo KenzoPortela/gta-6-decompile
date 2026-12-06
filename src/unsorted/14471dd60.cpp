@@ -19,7 +19,8 @@ uint64_t class_14666dee0::vf68(uint64_t a2, uint64_t a3)
     } else {
         v5 = v1->f0xd0_32 & 0x7ff;
         if (v5 == 123) {
-            return VCALL(v1, 68)(v1, v5, v3);
+            v4 = v5;
+            return VCALL(v1, 68)(v1, v4, v3);
         }
         v4 = v5;
     }

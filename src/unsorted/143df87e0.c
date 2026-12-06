@@ -4,12 +4,12 @@
 #include "unsorted/140014c20.h"
 #include "unsorted/1401175d0.h"
 
-void sub_143df87e0(struct s_143df87e0_0 *a1, uint64_t a2)
+uint64_t sub_143df87e0(struct s_143df87e0_0 *a1, uint64_t a2)
 {
-    memset((void *)a1 + 40, (a2 & 0xffffffffffffff00) | (uint8_t)-(uint8_t)a2, a1->f0x8_32); return;
+    return memset((void *)a1 + 40, (a2 & 0xffffffffffffff00) | (uint8_t)-(uint8_t)a2, a1->f0x8_32);
 }
 
-void sub_143df87f0(void *a1)
+uint64_t sub_143df87f0(void *a1)
 {
     struct s_143df87f0_32 *v1;
     uint64_t v2, v4, v5;
@@ -29,6 +29,5 @@ void sub_143df87f0(void *a1)
             v3 = (struct s_143df87f0_33 *)local_8;
         }
     }
-    sub_143df87e0(v3->f0x10_64, ((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)(v1->f0x8_32 != 0));
-    return;
+    return sub_143df87e0(v3->f0x10_64, ((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)(v1->f0x8_32 != 0));
 }

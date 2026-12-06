@@ -124,8 +124,10 @@ int8_t sub_1405511d0(struct s_1405511d0_0 *a1, struct s_1405511d0_1 *a2)
     v6 = (struct s_1405511d0_34 *)sub_144ef6110(v1);
     if (v6 != NULL) {
         v7 = v6->f0x158_32 - 2;
-        if (v7 <= 10 && ((uint32_t)1543 >> (v7 & 0x1f)) & 1) {
-            return 0;
+        if (v7 <= 10) {
+            if (((uint32_t)1543 >> (v7 & 0x1f)) & 1) {
+                return 0;
+            }
         }
         if (sub_144f81f90(v6->f0x128_32) != 0) {
             return 0;

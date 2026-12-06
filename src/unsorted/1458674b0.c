@@ -33,7 +33,7 @@ int32_t sub_1458674d0(struct s_1458674d0_0 *a1)
     if (v4 == NULL) {
         *(uint128_t *)local_48 = 0;
         v5 = (void *)a1->f0xb0_64;
-        if ((uint8_t)VCALL(v5, 5)(v5, local_48)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 5))(v5, local_48)   == 0) {
             return 0;
         }
         v6 = *(uint128_t *)local_48;

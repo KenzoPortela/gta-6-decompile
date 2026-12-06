@@ -11,7 +11,7 @@ uint128_t sub_14451e470(struct class_146627820 *a1)
     uint128_t v3, v4;
 
     v1 = sub_145b551d0(a1);
-    v2 = (void *)((void * (*)(FD_ANYARGS))sub_1405dbe70)(a1, 1,   &v3);
+    v2 = (void *)sub_1405dbe70(a1, 1,   &v3);
     if ((uint32_t)v1 == -1) {
         if (v2 != NULL) {
             return VCALL(v2, 37)(v2);

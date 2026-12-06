@@ -4,7 +4,8 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_142ef5600_33 s_1401ff740_32
-#define s_142ef5c00_1 s_141fe7610_32
+#define s_142ef5c00_1 s_141fe7610_16
+#define s_14583bb40_0 s_14000e2a0_40
 
 struct s_142ef4fc0_0 {
     uint32_t f0x0_32;
@@ -135,12 +136,14 @@ struct s_142ef57f0_0 {
 _Static_assert(sizeof(struct s_142ef57f0_0) == 168, "");
 
 struct class_14659e650;
+struct s_141653e50_0;
 struct s_142ef4fc0_0;
 struct s_142ef54d0_0;
 struct s_142ef55a0_0;
 struct s_142ef5600_0;
 struct s_142ef57f0_0;
-struct s_141fe7610_32;
+struct s_141fe7610_16;
+struct s_14000e2a0_40;
 
 extern uint64_t g_146a6fa10;
 extern uint64_t g_146a6fc58;
@@ -156,18 +159,18 @@ void sub_142ef55a0(struct s_142ef55a0_0 *a1);
 void sub_142ef5600(struct s_142ef5600_0 *a1);
 void sub_142ef57f0(struct s_142ef57f0_0 *a1);
 struct class_14659e650 *sub_142ef5ba0(void);
-void sub_142ef5bb0(void);
+struct s_141653e50_0 *sub_142ef5bb0(void);
 void sub_142ef5be0(uint64_t a1, struct s_142ef5600_0 *a2);
 struct class_14659e650 *sub_142ef5bf0(void);
 uint128_t sub_142ef5c00(uint128_t a1, struct s_142ef5c00_1 *a2);
 void sub_142ef5c40(uint64_t a1, struct s_142ef57f0_0 *a2);
 struct class_14659e650 *sub_142ef5c50(void);
-void sub_142ef5c60(void);
+struct s_14583bb40_0 *sub_142ef5c60(void);
 void sub_142ef5c90(uint64_t a1, struct s_142ef4fc0_0 *a2);
 struct class_14659e650 *sub_142ef5ca0(void);
 struct class_14659e650 *sub_142ef5cb0(void);
 struct class_14659e650 *sub_142ef5cc0(void);
-void sub_142ef5cd0(void);
+void *sub_142ef5cd0(void);
 void sub_142ef5d00(uint64_t a1, struct s_142ef54d0_0 *a2);
 struct class_14659e650 *sub_142ef5d10(void);
 void sub_142ef5d20(uint64_t a1, struct s_142ef55a0_0 *a2);

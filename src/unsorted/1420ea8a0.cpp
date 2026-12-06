@@ -18,7 +18,7 @@ int8_t class_146607070::vf4(struct s_14004dc20_0 *a2)
     uint16_t v5;
     void *v6, *v8, *v14;
     uint64_t v7, v12, v13, v15;
-    int64_t v9;
+    int64_t v9, v17;
     uint32_t v10;
     uint8_t v11, v16;
 
@@ -41,7 +41,7 @@ int8_t class_146607070::vf4(struct s_14004dc20_0 *a2)
     v5 = this->f0x20_16;
     v6 = (void *)this->f0x18_64;
     v7 = (uint32_t)v5 << 2;
-    v8 = ((char *)(v6)) + v7;
+    v8 = v6 + v7;
     v9 = (uint32_t)(v4 - 1);
     v10 = this->f0x2c_32;
     v11 = 0;
@@ -61,20 +61,21 @@ int8_t class_146607070::vf4(struct s_14004dc20_0 *a2)
                     v14 = v8;
                     break;
                 }
-                v14 = ((char *)(v14)) + 4;
+                v14 = v14 + 4;
                 v15 = v15 - 4;
             }
         }
         v16 = v11 + (v14 != v8);
+        v11 = v16;
         if (v16 >= this->f0x28_8) {
             return 1;
         }
+        v17 = v9 - 1;
         if (v9 < 1) {
             return 0;
         }
-        v9 = v9 - 1;
+        v9 = v17;
         v10 = v10;
-        v11 = v16;
     }
     return 0;
 }

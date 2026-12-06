@@ -54,7 +54,7 @@ void sub_1422caed0(struct s_1422caed0_0 *a1)
         v8 = v7 & 0x3fffff;
         if (v8 != 0x3fffff) {
             v9 = ((*(uint32_u *)&g_14ab42e94 & 0x3f) << 22) | v8;
-            if (*(uint64_u *)sub_14003b530(&g_14ab42e88, v9) != 0) {
+            if (*(uint64_u *)sub_14003b530(&g_14ab42e88, v9, &g_14ab42e88)   != 0) {
                 sub_14528d8a0(*(uint32_u *)&g_14ab42e90, v9, 2);
                 a1->f0x14_8 = 1;
             }

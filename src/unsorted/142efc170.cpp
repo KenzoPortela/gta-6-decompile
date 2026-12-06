@@ -10,6 +10,6 @@ void class_1463ada20::vf1(struct s_140163360_0 *a2)
 {
     uint64_t v1;
 
-    v1 = sub_1405e6ae0(a2, ((char *)((void *)this)) + 12, 0);
-    sub_14179b870(a2, ((char *)((void *)this)) + 8, (uint8_t)v1); return;
+    v1 = sub_1405e6ae0(a2, (void *)this + 12, 0);
+    sub_14179b870(a2, (void *)this + 8, (uint8_t)v1); return;
 }

@@ -67,7 +67,7 @@ struct s_14150a120_0;
 struct s_142c15bc0_0;
 struct s_1400016d0_33;
 
-void sub_141509f20(void *a1, struct s_144e25680_0 *a2, struct s_141509f20_2 *a3);
+uint64_t sub_141509f20(void *a1, struct s_144e25680_0 *a2, struct s_141509f20_2 *a3);
 int32_t sub_14150a0a0(uint64_t a1, struct s_14150a0a0_1 *a2);
 int32_t sub_14150a0e0(uint64_t a1, struct s_14150a0e0_1 *a2);
 uint64_t sub_14150a120(struct s_14150a120_0 *a1, uint32_t a2, struct s_142c15bc0_0 *a3, uint128_t a4, uint32_t a5, uint8_t a6);

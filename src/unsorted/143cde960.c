@@ -13,7 +13,7 @@ void sub_143cde960(uint32_t a1, float a2)
     if (v1 != NULL) {
         if ((uint8_t)sub_141dd2290(sub_144ee7630(), a1) != 0) {
             v1->f0x78_32 = as_u32(a2);
-            if ((uint8_t)VCALL(v1, 1)(v1, 0x913fbc61)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x913fbc61)   != 0) {
                 v1->f0x4a2_8 = 1;
             }
         }

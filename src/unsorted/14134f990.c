@@ -15,7 +15,7 @@ void sub_14134f990(struct s_14134f990_0 *a1, struct s_14134f990_1 *a2, void *a3)
 
     v1 = (struct s_14134f990_32 *)a2->f0xb0_64;
     sub_14134fa20(local_2c);
-    if ((uint8_t)VCALL(v1, 0)(v1, local_2c)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, local_2c)   != 0) {
         v2 = v1->f0x28_64;
         if (v2 != 0) {
             v3 = sub_1416bd550(a1->f0x490_32, a1->f0x498_64, v2);

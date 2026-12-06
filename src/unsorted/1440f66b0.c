@@ -30,7 +30,7 @@ void sub_1440f66b0(struct s_1440f66b0_0 *a1, uint64_t a2, void *a3, struct s_144
     v3 = local_ac;
     v4 = *(uint128_t *)a3;
     local_a8 = v4;
-    ((void (*)(FD_ANYARGS))sub_1419c3eb0)(a1, a4, local_98, local_88, &local_a8, v3, v2, &local_78,   &v5);
+    sub_1419c3eb0(a1, a4, local_98, local_88, &local_a8, v3, v2, &local_78,   &v5);
     v6 = local_78;
     v7 = v_fsub32x4(v4, v6);
     v8 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);

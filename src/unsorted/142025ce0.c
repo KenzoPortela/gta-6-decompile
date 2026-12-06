@@ -12,10 +12,11 @@
 uint64_t sub_142025ce0(struct class_14640f810 *a1, struct s_142025ce0_1 *a2, float a3, uint128_t a4)
 {
     struct s_1452cd0d0_0 *v1;
-    uint64_t v2, v5;
+    uint64_t v2, v6;
     uint32_t v3;
-    struct s_142025ce0_33 *v4;
-    struct class_146600350 *v6;
+    float v4;
+    struct s_142025ce0_33 *v5;
+    struct class_146600350 *v7;
     uint8_t local_140[258];
 
     if (a2 == NULL) {
@@ -36,7 +37,7 @@ uint64_t sub_142025ce0(struct class_14640f810 *a1, struct s_142025ce0_1 *a2, flo
     sub_144ed0120(local_140, 0, a1->f0x10_64);
     v1 = (struct s_1452cd0d0_0 *)sub_145311f50(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v1 != NULL) {
-        v2 = sub_1452cd0d0(v1);
+        v2 = sub_1452cd0d0(v1, 0);
         if (v2 != 0) {
             sub_144ed0120(local_140, 1, v2);
         }
@@ -45,22 +46,23 @@ uint64_t sub_142025ce0(struct class_14640f810 *a1, struct s_142025ce0_1 *a2, flo
     if (v3 == 0) {
         return 0;
     }
-    v4 = (struct s_142025ce0_33 *)a2->f0x8_64;
-    v5 = ((uint64_t)v3 << 4) + ((uint64_t)v3 << 6);
+    v4 = as_f32((uint32_t)(a4 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) * 57.295776f;
+    v5 = (struct s_142025ce0_33 *)a2->f0x8_64;
+    v6 = ((uint64_t)v3 << 4) + ((uint64_t)v3 << 6);
     do {
-        if (as_f32((uint32_t)(a4 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) * 57.295776f > v4->f0x48_f32) goto continue_b11;
-        if (!(a3 > v4->f0x10_f32)) goto continue_b11;
-        if (!(v4->f0x14_f32 >= a3)) goto continue_b11;
-        v6 = (struct class_146600350 *)v4->f0x0_64;
-        if (v6 == NULL) {
-            return (uint64_t)v4;
+        if (v4 > v5->f0x48_f32) goto continue_b11;
+        if (!(a3 > v5->f0x10_f32)) goto continue_b11;
+        if (!(v5->f0x14_f32 >= a3)) goto continue_b11;
+        v7 = (struct class_146600350 *)v5->f0x0_64;
+        if (v7 == NULL) {
+            return (uint64_t)v5;
         }
-        if ((uint8_t)sub_14519fae0(v6, local_140) != 0) {
-            return (uint64_t)v4;
+        if ((uint8_t)sub_14519fae0(v7, local_140) != 0) {
+            return (uint64_t)v5;
         }
     continue_b11:
-        v4 = (void *)v4 + 80;
-        v5 = v5 - 80;
-    } while (v5 != 0);
+        v5 = (void *)v5 + 80;
+        v6 = v6 - 80;
+    } while (v6 != 0);
     return 0;
 }

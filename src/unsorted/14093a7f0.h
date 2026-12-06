@@ -36,6 +36,7 @@ extern "C" {
 #define s_14093b1c0_41 s_14093b1c0_32
 #define s_14093b1c0_42 s_140003a10_33
 #define s_14093b1c0_43 s_140003a10_33
+#define s_14093b990_32 s_14093b990_16
 #define s_140329f40_0 s_1400016d0_33
 
 struct s_14093a7f0_2 {
@@ -247,7 +248,7 @@ struct s_14093b2f0_32 {
     union { uint32_t f0x6c_32; float f0x6c_f32; };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14093b2f0_32) == 112, "");
-struct s_14093b990_32 {
+struct s_14093b990_16 {
     uint8_t _pad_0x0[64];
     uint32_t f0x40_32;
     uint32_t f0x44_32;
@@ -265,7 +266,7 @@ struct s_14093b990_32 {
     uint8_t _pad_0xa8[4];
     uint32_t f0xac_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14093b990_32) == 176, "");
+_Static_assert(sizeof(struct s_14093b990_16) == 176, "");
 
 struct s_1400016d0_33;
 struct s_1400bdce0_32;
@@ -295,17 +296,17 @@ void sub_14093a7f0(struct s_14093a7f0_0 *a1, void *a2, struct s_14093a7f0_2 *a3,
 void sub_14093ac30(struct s_14093ac30_0 *a1);
 uint32_t sub_14093ac50(void *a1, uint16_t a2);
 void *sub_14093aca0(void *a1);
-void sub_14093ae00(struct s_14093ae00_0 *a1, struct s_14093b2f0_0 *a2);
-void sub_14093aee0(struct s_14093aee0_0 *a1, struct s_14093aee0_1 *a2);
+uint64_t sub_14093ae00(struct s_14093ae00_0 *a1, struct s_14093b2f0_0 *a2);
+uint64_t sub_14093aee0(struct s_14093aee0_0 *a1, struct s_14093aee0_1 *a2);
 void sub_14093af10(uint64_t a1, struct s_14093af10_1 *a2);
 struct s_14093b070_0 *sub_14093b070(struct s_14093b070_0 *a1, uint8_t a2, uint8_t a3, void *a4);
 void sub_14093b0a0(void *a1);
-int32_t sub_14093b0f0(struct s_14093b0f0_0 *a1, uint8_t a2, uint8_t a3, void *a4);
-int32_t sub_14093b1c0(void *a1, void *a2, void *a3);
-void sub_14093b2f0(struct s_14093b2f0_0 *a1, struct s_140329f40_0 *a2, uint8_t a3, void *a4);
+void sub_14093b0f0(struct s_14093b0f0_0 *a1, uint8_t a2, uint8_t a3, void *a4);
+void sub_14093b1c0(void *a1, void *a2, void *a3);
+uint64_t sub_14093b2f0(struct s_14093b2f0_0 *a1, struct s_140329f40_0 *a2, uint8_t a3, void *a4);
 void sub_14093b570(struct s_14093b570_0 *a1, struct s_14093b570_1 *a2);
 uint64_t sub_14093b900(uint32_t a1, uint32_t a2);
-int8_t sub_14093b930(void *a1, uint8_t a2, float a3, uint128_t a4);
+void sub_14093b930(void *a1, uint8_t a2, float a3, uint128_t a4);
 void sub_14093b990(struct s_14093b990_0 *a1);
 
 #ifdef __cplusplus

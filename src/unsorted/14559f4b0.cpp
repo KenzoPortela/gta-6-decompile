@@ -11,8 +11,8 @@ void *class_14667ad00::vf17(void *a2, uint64_t a3)
 
     v1 = (uint8_t)sub_145022fb0(self, a3);
     if (v1 != 255) {
-        self = ((struct class_14667ad00 *)(*(ptr_u *)(((char *)((void *)self)) + ((uint64_t)v1 << 3) + 784)));
+        self = *(ptr_u *)((void *)self + ((uint64_t)v1 << 3) + 784);
     }
-    *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)self)) + 224);
+    *(uint128_t *)a2 = *(uint128_t *)((void *)self + 224);
     return a2;
 }

@@ -185,7 +185,7 @@ void sub_14162ba40(uint32_t a1)
             v37 = *(ptr_u *)(v10 + (v36 << 3));
             while (v37 != NULL) {
                 v38 = (struct s_14162ba40_37 *)v37->f0x8_64;
-                sub_144d9c130(v37);
+                sub_144d9c130(v37, 16);
                 v37 = v38;
             }
             v36 = v36 + 1;

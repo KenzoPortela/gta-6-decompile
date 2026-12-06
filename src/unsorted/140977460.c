@@ -12,7 +12,7 @@ int8_t class_14664d230__vf4(void)
     v1 = sub_140350420() + 32;
     v2 = *(ptr_u *)v1;
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 11)(v2)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 11))(v2)   == 0) {
             return 0;
         }
         v3 = *(ptr_u *)v1;

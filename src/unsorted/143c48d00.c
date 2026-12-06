@@ -27,7 +27,7 @@ int8_t sub_143c48d00(struct s_143c48d00_0 *a1, struct s_143c48d00_1 *a2, uint128
         v4 = sub_144d9f880(v3, *(uint64_u *)&g_146d8f7f8);
         if ((uint8_t)v4 != 0) {
             local_58 = 0;
-            ((int8_t (*)(FD_ANYARGS))sub_145467f40)(a1->f0x14_32, a1->f0x18_64, a3, &local_58,   &v5);
+            sub_145467f40(a1->f0x14_32, a1->f0x18_64, a3, &local_58,   &v5);
             __unknown("unlifted vcvtps2ph",   local_58,   &v6);
             a2->f0x80_16 = v6;
             v7 = a1->f0x20_8;

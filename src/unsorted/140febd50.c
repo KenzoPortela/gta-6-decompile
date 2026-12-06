@@ -75,7 +75,7 @@ void sub_140febd50(void)
     sub_140704900(sub_140643cd0());
     v6 = *(ptr_u *)&g_147b97b50;
     *(uint8_t *)&g_147b97b58 = (uint8_t)sub_144f28cd0(v6->f0xc80_64, v6->f0xcf8_16, 0xe3981f81);
-    *(uint16_u *)&g_147b97b5a = (uint16_t)sub_1408e8930(0xe90deb2a, 3);
+    *(uint16_u *)&g_147b97b5a = (uint16_t)sub_1408e8930(0xe90deb2a, 3, 129);
     *(uint16_u *)&g_147b97b5c = (uint16_t)sub_1408e8930(0x984fd7fd, 0);
     *(uint16_u *)&g_147b97b5e = (uint16_t)sub_1408e8930(0x87c4cd95, 0);
     *(uint16_u *)&g_147b97b60 = (uint16_t)sub_1408e8930(0x65f07a66, 0);

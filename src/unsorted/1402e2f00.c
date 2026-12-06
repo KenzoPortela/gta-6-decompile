@@ -18,8 +18,8 @@ int32_t sub_1402e2f00(struct s_1402e2f00_0 *a1, uint32_t a2, uint32_t a3)
     v2 = (void *)sub_140358990(a1->f0x4_32, a1->f0x8_64, a2, v1);
     if (v2 == NULL) {
         v3 = (v1 & 0xffffffffffffff00) | 1;
-    } else if ((uint8_t)VCALL(v2, 11)(v2)   == 0) {
-        v3 = ((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)(1e-6f > as_f32((uint32_t)VCALL(v2, 7)(v2)));
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 11))(v2)   == 0) {
+        v3 = ((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)(1e-6f > as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v2, 7))(v2)));
     } else {
         v3 = 0;
     }

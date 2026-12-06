@@ -9,7 +9,7 @@
 void sub_1453f2500(struct s_1453f2500_0 *a1)
 {
     uint32_t v1, v2;
-    void *v3, *v5;
+    void *v3, *v5, *v7;
     uint64_t v4, v6;
 
     if ((uint8_t)sub_1451d9750(a1->f0x28_64) == 0) {
@@ -33,9 +33,10 @@ void sub_1453f2500(struct s_1453f2500_0 *a1)
     if (v1 != *(uint32_u *)&g_14aabc4c0) {
         *(uint32_u *)&g_14aabc4c4 = v1 + 1;
         v6 = (uint64_t)v1 * 80;
+        v7 = (void *)&g_14aabc4d0 + v6;
         *(uint32_u *)(g_14aabc500 + v6) = 0xfffcffff;
         sub_1451159a0((void *)&g_14aabc4e0 + v6);
-        sub_1451159c0((void *)&g_14aabc4d0 + v6, a1); return;
+        sub_1451159c0(v7, a1); return;
     }
     return;
 }

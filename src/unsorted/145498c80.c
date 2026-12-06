@@ -15,7 +15,7 @@
 int8_t sub_145498c80(struct s_145498c80_0 *a1)
 {
     uint64_t rdx;
-    uint64_t v1, v3, v5, v6, v7, v9, v12, v15, v18, v20, v23, v24, v25, v26, v27, v28;
+    uint64_t v1, v3, v5, v6, v7, v9, v12, v15, v18, v20, v23, v24, v25, v26, v27, v28, v29;
     uint32_t v2, v10, v11, v17, v21;
     void *v4, *v13;
     struct s_145498c80_32 *v8;
@@ -127,11 +127,12 @@ int8_t sub_145498c80(struct s_145498c80_0 *a1)
     if (v21 == 0) {
         return v22 & 1;
     }
-    v28 = 0;
+    v28 = (v27 << 7) + (v27 << 3);
+    v29 = 0;
     for (;;) {
-        *(uint64_u *)(local_1638 + v28 + 144) = 16;
-        v28 = v28 + 136;
-        if ((v27 << 7) + (v27 << 3) == v28) {
+        *(uint64_u *)(local_1638 + v29 + 144) = 16;
+        v29 = v29 + 136;
+        if (v28 == v29) {
             return v22 & 1;
         }
     }

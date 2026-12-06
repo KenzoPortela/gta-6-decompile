@@ -6,18 +6,18 @@
 #include "unsorted/140d11850.h"
 #include "unsorted/14121bb50.h"
 
-void sub_140f58c60(struct s_140f58c60_0 *a1)
+struct s_14121bbf0_0 *sub_140f58c60(struct s_140f58c60_0 *a1)
 {
     struct s_14121bbf0_0 *v1;
 
     v1 = (struct s_14121bbf0_0 *)sub_140d12720(a1->f0x9c_32);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_140f58c90(v1); return;
+    return sub_140f58c90(v1);
 }
 
-void sub_140f58c90(struct s_14121bbf0_0 *a1)
+uint64_t sub_140f58c90(struct s_14121bbf0_0 *a1)
 {
-    sub_14121bbf0(a1); return;
+    return sub_14121bbf0(a1);
 }

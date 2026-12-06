@@ -4,12 +4,12 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1418c7f20_0 s_140308b60_1
-#define s_1418c7f20_35 s_140308b60_32
 #define s_1418c7e00_0 s_140cb2520_33
 #define s_1418c7f20_32 s_1400b7600_35
 #define s_1418c7f20_33 s_1400b7600_35
 #define s_1418c7f20_34 s_1400b7600_35
 
+#define s_1418c7f20_16 class_1466d0d18
 
 struct s_140cb2520_33;
 struct s_140308b60_1;

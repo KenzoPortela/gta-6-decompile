@@ -6,7 +6,7 @@
 #include "unsorted/140e28840.h"
 #include "unsorted/144e2c5b0.h"
 
-int8_t class_1466dcaa0::vf144()
+int8_t class_1466dcaa0::vf144(uint64_t x1)
 {
     uint32_t v1, v3;
     uint64_t v2;
@@ -24,13 +24,13 @@ int8_t class_1466dcaa0::vf144()
             if ((uint8_t)sub_1406618e0(v3, 6) != 0) {
                 return 0;
             }
-            return ((struct class_1466dd400 *)((struct class_1466dd400 *)this))->vf144();
+            return ((struct class_1466dd400 *)((struct class_1466dd400 *)this))->vf144((uint64_t)(6));
         }
     }
     return 1;
 }
 
-int8_t class_1466dd400::vf144()
+int8_t class_1466dd400::vf144(uint64_t x1)
 {
     uint8_t v1;
     uint128_t v2;
@@ -39,7 +39,7 @@ int8_t class_1466dd400::vf144()
     if ((this->f0x494_8 & 1) == 0) {
         v1 = 0;
     } else {
-        v2 = sub_144e2d5a0(((struct s_140341340_1 *)(((char *)((void *)this)) + 1732)), ((struct s_1400016d0_33 *)(this->f0x10_64)), local_4, 2, 0);
+        v2 = sub_144e2d5a0((void *)this + 1732, this->f0x10_64, local_4, 2, 0);
         v1 = as_f32((uint32_t)v2) > 0.5f;
     }
     return v1;

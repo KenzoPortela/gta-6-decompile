@@ -5,9 +5,9 @@
 
 void sub_1459a5f80(struct s_1459a5f80_0 *a1)
 {
-    void *v1, *v4;
-    uint32_t v2, v5;
-    uint64_t v3, v6, v7, v8;
+    void *v1, *v5;
+    uint32_t v2, v6;
+    uint64_t v3, v4, v7, v8, v9, v10;
 
     *(uint128_t *)((void *)a1 + 16) = 0;
     a1->f0x70_16 = 0;
@@ -87,11 +87,12 @@ void sub_1459a5f80(struct s_1459a5f80_0 *a1)
     v1 = (void *)a1->f0x830_64;
     v2 = a1->f0x82c_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 7;
+        v4 = 0;
         for (;;) {
-            *(uint64_u *)(v1 + v3 + 32) = 2;
-            v3 = v3 + 128;
-            if ((uint64_t)v2 << 7 == v3) break;
+            *(uint64_u *)(v1 + v4 + 32) = 2;
+            v4 = v4 + 128;
+            if (v3 == v4) break;
         }
     }
     a1->f0x82c_32 = 0;
@@ -175,33 +176,34 @@ void sub_1459a5f80(struct s_1459a5f80_0 *a1)
     a1->f0x7d4_64 = 0x4cbebc20;
     a1->f0x7dc_32 = 0;
     a1->f0x801_8 = 0;
-    v4 = (void *)a1->f0x840_64;
-    v5 = a1->f0x83c_32;
-    if (v5 != 0) {
-        v6 = 0;
+    v5 = (void *)a1->f0x840_64;
+    v6 = a1->f0x83c_32;
+    if (v6 != 0) {
+        v7 = (uint64_t)v6 << 7;
+        v8 = 0;
         for (;;) {
-            *(uint64_u *)(v4 + v6 + 32) = 2;
-            v6 = v6 + 128;
-            if ((uint64_t)v5 << 7 == v6) break;
+            *(uint64_u *)(v5 + v8 + 32) = 2;
+            v8 = v8 + 128;
+            if (v7 == v8) break;
         }
     }
     a1->f0x83c_32 = 0;
-    if (v4 != NULL) {
-        sub_144d9c130(v4);
+    if (v5 != NULL) {
+        sub_144d9c130(v5);
     }
     a1->f0x840_64 = 0;
     a1->f0x838_32 = 0;
     a1->f0x80c_32 = 0;
-    v7 = a1->f0x810_64;
-    if (v7 != 0) {
-        sub_144d9c130(v7);
+    v9 = a1->f0x810_64;
+    if (v9 != 0) {
+        sub_144d9c130(v9);
     }
     a1->f0x810_64 = 0;
     a1->f0x808_32 = 0;
     a1->f0x81c_32 = 0;
-    v8 = a1->f0x820_64;
-    if (v8 != 0) {
-        sub_144d9c130(v8);
+    v10 = a1->f0x820_64;
+    if (v10 != 0) {
+        sub_144d9c130(v10);
     }
     a1->f0x820_64 = 0;
     a1->f0x818_32 = 0;

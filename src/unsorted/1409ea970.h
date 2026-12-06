@@ -29,11 +29,12 @@ struct s_1409ea990_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1409ea990_0) == 16, "");
 
+struct s_1406b19e0_16;
 struct s_140095400_0;
 struct s_1409ea990_0;
 
-void sub_1409ea970(struct s_1409ea970_0 *a1);
-uint64_t sub_1409ea990(struct s_1409ea990_0 *a1);
+struct s_1406b19e0_16 *sub_1409ea970(struct s_1409ea970_0 *a1);
+struct s_1406b19e0_16 *sub_1409ea990(struct s_1409ea990_0 *a1);
 
 #ifdef __cplusplus
 }

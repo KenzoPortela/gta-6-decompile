@@ -173,7 +173,7 @@ void sub_143a8a380(void *a1);
 void sub_143a8a3c0(struct s_143a8a3c0_0 *a1, uint16_t a2, struct s_143a8a3c0_2 *a3);
 void sub_143a8b3d0(struct s_143a8b3d0_0 *a1, struct s_143a8b3d0_1 *a2);
 int8_t sub_143a8c300(struct s_143a8c300_0 *a1);
-uint64_t sub_143a8c350(void *a1, struct s_143a8c350_1 *a2, struct s_143a8c350_2 *a3);
+void sub_143a8c350(void *a1, struct s_143a8c350_1 *a2, struct s_143a8c350_2 *a3);
 int8_t sub_143a8c470(struct s_1407ea160_0 *a1, void *a2, struct s_143a8c470_2 *a3);
 int8_t sub_143a8c760(void *a1, uint64_t a2, void *a3);
 int32_t sub_143a8c850(uint64_t a1);

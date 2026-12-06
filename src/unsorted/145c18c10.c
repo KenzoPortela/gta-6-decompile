@@ -28,8 +28,8 @@ void sub_145c18c10(struct s_145c18c10_0 *a1)
                 v4 = a1->f0x40_16;
             }
             v3 = v3 + 1;
-            if (v3 >= v4) break;
             v2 = v2 + 16;
+            if (v3 >= v4) break;
         }
     }
     v6 = a1->f0x38_64;

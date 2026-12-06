@@ -42,9 +42,9 @@ int32_t sub_140c57940(uint32_t a1);
 void sub_140c57960(struct s_1452c44c0_0 *a1, uint64_t a2);
 void sub_140c579a0(struct class_14640f810 *a1);
 void sub_140c579f0(struct class_14640f810 *a1);
-int32_t sub_140c57b90(struct class_14640f810 *a1);
+void sub_140c57b90(struct class_14640f810 *a1);
 int32_t sub_140c57e10(struct class_14640f810 *a1);
-uint128_t sub_140c58100(struct s_140c58100_0 *a1, void *a2, void *a3, float a4);
+void sub_140c58100(struct s_140c58100_0 *a1, void *a2, void *a3, float a4);
 void sub_140c58130(struct class_14640f810 *a1);
 int32_t sub_140c58460(struct s_1452c44c0_0 *a1, void *a2);
 

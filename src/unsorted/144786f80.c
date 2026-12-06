@@ -3,26 +3,25 @@
 #include "unsorted/144786f80.h"
 #include "unsorted/1400189b0.h"
 
-void sub_144786f80(struct s_144786f80_0 *a1, struct s_144786f80_1 *a2)
+uint64_t sub_144786f80(struct s_144786f80_0 *a1, struct s_144786f80_1 *a2)
 {
     struct s_144786f80_0 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = (struct s_144786f80_0 *)a2->f0x48_64;
     if (v1 == a1) {
-        return;
+        return (uint64_t)v1;
     }
     if (a1 != NULL) {
-        a1->f0x10_32 = a1->f0x10_32 + 1;
+        v2 = atomic_add32((uint64_t)&a1->f0x10_32, 1);
         v1 = (struct s_144786f80_0 *)a2->f0x48_64;
     }
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
-        if (v2 == 1) {
-            VCALL(v1, 0)(v1, 1);
+        v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+        if (v3 == 1) {
+            v1 = (struct s_144786f80_0 *)VCALL(v1, 0)(v1, 1);
         }
     }
     a2->f0x48_64 = (uint64_t)a1;
-    return;
+    return (uint64_t)v1;
 }

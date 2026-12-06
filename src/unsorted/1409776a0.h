@@ -34,7 +34,7 @@ _Static_assert(sizeof(struct s_1409776a0_0) == 154, "");
 struct s_1409776a0_0;
 struct s_140006c10_32;
 
-float sub_1409776a0(struct s_1409776a0_0 *a1, struct s_1409776a0_1 *a2, void *a3, float a4);
+void sub_1409776a0(struct s_1409776a0_0 *a1, struct s_1409776a0_1 *a2, void *a3, float a4);
 
 #ifdef __cplusplus
 }

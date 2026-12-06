@@ -482,7 +482,7 @@
 #include "unsorted/145e7da70.h"
 #include "unsorted/145e7daf0.h"
 
-void sub_145f2c920(void)
+uint64_t sub_145f2c920(void)
 {
     uint64_t v1;
 
@@ -1836,5 +1836,5 @@ void sub_145f2c920(void)
     *(ptr_u *)&g_149fe90f0 = (void *)&g_149fe90d8;
     *(ptr_u *)&g_149fe9100 = (void *)&g_149fe90e8;
     *(ptr_u *)&g_149fe9120 = (void *)&g_149fe90f8;
-    return;
+    return (uint64_t)&g_149fe9118;
 }

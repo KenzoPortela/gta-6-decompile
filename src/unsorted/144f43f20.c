@@ -3,7 +3,6 @@
 #include "unsorted/144f43f20.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140003a10.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140003fc0.h"
 #include "unsorted/140007de0.h"
 #include "unsorted/14002dec0.h"
@@ -49,6 +48,7 @@ void sub_144f43f20(void *a1)
 void sub_144f43f80(void *a1, void *a2, void *a3, void *a4)
 {
     struct s_144f43f80_32 *v1;
+    void *v2;
     uint128_t local_68;
     uint128_t local_58;
     uint128_t local_48;
@@ -57,7 +57,8 @@ void sub_144f43f80(void *a1, void *a2, void *a3, void *a4)
     uint128_t local_18;
 
     v1 = *(ptr_u *)a1;
-    if ((uint64_t)v1 == 0x14aad3ff0 || (((uint128_t)v1->f0x80_64 ^ (uint128_t)*(uint64_u *)&g_14aad4070) | (*(uint128_u *)((void *)v1 + 112) ^ *(uint128_u *)&g_14aad4060)) == 0) {
+    v2 = (void *)v1 + 112;
+    if ((uint64_t)v1 == 0x14aad3ff0 || (((uint128_t)v1->f0x80_64 ^ (uint128_t)*(uint64_u *)&g_14aad4070) | (*(uint128_u *)v2 ^ *(uint128_u *)&g_14aad4060)) == 0) {
         local_48 = *(uint128_t *)a4;
         local_58 = *(uint128_t *)a3;
         local_68 = *(uint128_t *)a2;
@@ -120,9 +121,9 @@ void sub_144f44030(void *a1, void *a2, void *a3, void *a4)
             v10 = v10 + 16;
             v12 = v12 - 1;
         } while (v12 != 0);
+        v2 = v2 + v4;
         sub_144f44240(local_1fe8, local_1f98, (v11 - (uint64_t)local_1f98) >> 3);
         if ((int32_t)v3 > (int32_t)v4) {
-            v2 = v2 + v4;
             v3 = v3 - v4;
             a2 = (void *)local_1ff0;
             a3 = (void *)local_1ff8;
@@ -237,8 +238,8 @@ void sub_144f44370(struct s_144f44370_0 *a1)
     struct s_144f44370_32 *v1, *v6;
     struct s_144f44370_33 *v2;
     uint64_t v3, v4;
-    uint32_t v5, v7;
-    void *v8;
+    uint32_t v5, v7, v8;
+    void *v9;
 
     v1 = (struct s_144f44370_32 *)a1->f0x0_64;
     if (v1->f0x5c_32 != 8) {
@@ -256,10 +257,11 @@ void sub_144f44370(struct s_144f44370_0 *a1)
         v6 = (struct s_144f44370_32 *)a1->f0x0_64;
         v2 = (struct s_144f44370_33 *)v6->f0x90_64;
         v7 = v2->f0x4_32;
+        v8 = v7 - v5;
         if (v7 != v5) {
-            v8 = (void *)v6->f0x98_64;
-            *(uint64_u *)v8 = *(uint64_u *)v8 | ((uint64_t)1 << ((uint8_t)v4 & 0x3f));
-            *(uint32_u *)(v6->f0xa0_64 + (v4 << 2)) = v7 - v5;
+            v9 = (void *)v6->f0x98_64;
+            *(uint64_u *)v9 = *(uint64_u *)v9 | ((uint64_t)1 << ((uint8_t)v4 & 0x3f));
+            *(uint32_u *)(v6->f0xa0_64 + (v4 << 2)) = v8;
         }
         v4 = v4 + 1;
         v3 = v3 + 96;

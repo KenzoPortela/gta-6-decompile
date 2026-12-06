@@ -42,7 +42,7 @@ void sub_142750330(struct s_142750330_0 *a1)
         a1->f0xe8_32 = v2;
     }
     if ((v2 & 0x600) == 1024) {
-        if ((uint8_t)VCALL(a1, 74)(a1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 74))(a1)   == 0) {
             sub_140073cd0(a1); return;
         }
     }

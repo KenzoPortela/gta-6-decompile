@@ -8,7 +8,7 @@
 uint64_t sub_14522dd70(void)
 {
     if (*(uint8_t *)(g_1477d8d10 + *(int32_u *)&g_14a210d14) == 1) {
-        return sub_14522dd90();
+        return sub_14522dd90(16);
     }
     return 0;
 }

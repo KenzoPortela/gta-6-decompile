@@ -4,15 +4,15 @@
 #include "unsorted/140057650.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143739a70(void)
+struct class_1464ec960 *sub_143739a70(void)
 {
     struct class_1464ec960 *v1;
 
-    v1 = (struct class_1464ec960 *)sub_144d9c160(24);
+    v1 = (struct class_1464ec960 *)sub_144d9c160(24, 8);
     if (v1 != NULL) {
         ((struct class_1464ec960 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_143739aa0(uint64_t a1, struct class_1464ec960 *a2)
@@ -25,7 +25,7 @@ void sub_143739aa0(uint64_t a1, struct class_1464ec960 *a2)
 
 struct class_1464ec960 *class_1464ec960::ctor()
 {
-    this->vt = ((struct class_1464ec960_vtbl *)((void *)&g_1464ec960));
+    this->vt = (void *)&g_1464ec960;
     this->f0x10_64 = 0;
     return this;
 }
@@ -34,39 +34,42 @@ struct class_1464ec960 *class_1464ec960::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }
 
-void class_1464ec960::vf1(void *a2)
+uint64_t class_1464ec960::vf1(void *a2)
 {
-    void *v1;
-    uint64_t v2, v4;
-    uint32_t v3;
+    struct s_143739b00_32 *v1;
+    void *v2;
+    uint64_t v3, v5;
+    uint32_t v4;
 
-    if (VCALL(a2, 2)(a2)   != 0) {
-        if (*(uint64_u *)(VCALL(a2, 2)(a2)   + 0x2ab0) != 0) {
-            v1 = *(ptr_u *)(VCALL(a2, 2)(a2)   + 0x2ab0);
-            v2 = this->f0x10_64;
-            v3 = this->f0x8_32;
-            v4 = VCALL(a2, 2)(a2);
-            VCALL(v1, 11)(v1, v4, v3, v2); return;
+    v1 = (struct s_143739b00_32 *)VCALL(a2, 2)(a2);
+    if (v1 != NULL) {
+        v1 = (struct s_143739b00_32 *)VCALL(a2, 2)(a2);
+        if (v1->f0x2ab0_64 != 0) {
+            v2 = *(ptr_u *)(VCALL(a2, 2)(a2)   + 0x2ab0);
+            v3 = this->f0x10_64;
+            v4 = this->f0x8_32;
+            v5 = VCALL(a2, 2)(a2);
+            return VCALL(v2, 11)(v2, v5, v4, v3);
         }
     }
-    return;
+    return (uint64_t)v1;
 }
 
 struct class_14659e650 *class_1464ec960__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146b85050));
+    return *(ptr_u *)&g_146b85050;
 }
 
 void class_1464ec960::dtor()
 {
     void *v1;
 
-    this->vt = ((struct class_1464ec960_vtbl *)((void *)&g_1464ec960));
+    this->vt = (void *)&g_1464ec960;
     v1 = (void *)this->f0x10_64;
     if (v1 == NULL) {
         return;

@@ -16,6 +16,7 @@ void sub_14576b040(struct s_14576b040_0 *a1, void *a2, uint8_t a3, uint8_t a4)
     struct s_14576b040_32 *v1;
     struct s_14576b040_33 *v2;
     struct s_14576b040_34 *v3;
+    uint8_t v4;
     uint64_t local_38;
 
     if (a1->f0xc3_8 == 1) {
@@ -26,7 +27,7 @@ void sub_14576b040(struct s_14576b040_0 *a1, void *a2, uint8_t a3, uint8_t a4)
             if (v2 != NULL) {
                 v3 = (struct s_14576b040_34 *)sub_144fbf8e0(v2->f0x9c_32);
                 if (v3 != NULL) {
-                    v3->f0x40_8 = v3->f0x40_8 - 1;
+                    v4 = atomic_add8((uint64_t)&v3->f0x40_8, 255);
                 }
             }
         }

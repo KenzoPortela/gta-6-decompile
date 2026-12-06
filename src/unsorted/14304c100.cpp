@@ -23,7 +23,7 @@ void class_146624270::vf132()
                 v4 = this->f0x140_8;
                 *(uint64_u *)&local_28[8] = 2;
                 *(uint64_u *)local_28 = 0x3f000000bf800000;
-                sub_140e232d0(v3, v2, v4 + 3, 0.0, 0, 0, ((uint64_t)(local_28)));
+                sub_140e232d0(v3, v2, v4 + 3, 0.0, 0, 0, local_28);
             }
         }
     }

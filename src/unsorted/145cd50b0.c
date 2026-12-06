@@ -6,10 +6,10 @@
 #include "unsorted/141ae32a0.h"
 #include "unsorted/141b8fa10.h"
 
-void sub_145cd50b0(struct s_145cd50b0_0 *a1)
+uint64_t sub_145cd50b0(struct s_145cd50b0_0 *a1)
 {
     uint16_t v1;
-    uint64_t v2, v3, v4, v7, v10;
+    uint64_t v2, v3, v4, v7, v10, v12;
     struct s_145cd50b0_33 *v5, *v8, *v11;
     uint128_t v6, v9;
     uint8_t local_68[32];
@@ -48,6 +48,7 @@ void sub_145cd50b0(struct s_145cd50b0_0 *a1)
     *(uint64_u *)local_68 = *(uint64_u *)(v11->f0xc78_64 + ((uint64_t)((*(uint32_u *)(v11->f0xc68_64 + ((uint64_t)a1->f0x378_8 << 2)) >> 15) & 0x1ff) << 3) + 8);
     *(uint64_u *)&local_68[23] = v10;
     *(uint8_t *)&local_68[31] = 0;
-    a1->f0x398_64 = sub_141ae32a0(local_68);
-    return;
+    v12 = sub_141ae32a0(local_68);
+    a1->f0x398_64 = v12;
+    return v12;
 }

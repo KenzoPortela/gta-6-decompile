@@ -7,11 +7,11 @@
 #include "unsorted/1418be980.h"
 #include "unsorted/14442e7b0.h"
 
-uint64_t sub_140320330(struct s_140320330_0 *a1)
+void sub_140320330(struct s_140320330_0 *a1)
 {
     struct s_140320330_32 *v1, *v2, *v6, *v7, *v12, *v15;
     bool v3;
-    uint8_t v4, v5, v8, v9, v10, v16, v17, v18, v19;
+    uint8_t v4, v5, v8, v9, v10, v16, v17, v18;
     uint32_t v11, v13, v14;
 
     v1 = (struct s_140320330_32 *)a1->f0x8_64;
@@ -83,29 +83,28 @@ L_b21:
     v14 = (v13 & 0x7fffffff) | ((v13 >> 29) & 1 ? 0 : (~v13 << 1) & 0x80000000);
     a1->f0x298_32 = v14;
     if (v12 == NULL) {
-        return (uint64_t)v12;
+        return;
     }
     v15 = (struct s_140320330_32 *)a1->f0x8_64;
     v16 = v12->f0x1c4_8 == 9;
     v17 = v16;
     if (v15 == NULL || a1->f0x5f2_8 != 1) {
         if (v17 == 0) {
-            return (uint64_t)v15;
+            return;
         }
-        return ((uint64_t (*)(FD_ANYARGS))sub_14442f340)(v15);
+        sub_14442f340(v15); return;
     }
     v18 = a1->f0x8ae_8;
     if (((v18 ^ 1) | v16) == 0) {
-        v19 = v15->f0x1c4_8;
-        if (v19 != 6) {
-            return ((uint64_t)v15 & 0xffffffffffffff00) | v19;
+        if (v15->f0x1c4_8 != 6) {
+            return;
         }
         v15 = (struct s_140320330_32 *)a1->f0x8_64;
-        return ((uint64_t (*)(FD_ANYARGS))sub_14442f340)(v15);
+        sub_14442f340(v15); return;
     }
     v17 = v18 | v16;
     if (v17 != 0) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_14442f340)(v15);
+        sub_14442f340(v15); return;
     }
-    return (uint64_t)v15;
+    return;
 }

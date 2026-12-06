@@ -22,7 +22,7 @@ struct s_140007b80_0;
 extern const uint8_t g_1465f43a0[];
 
 void sub_1443a45a0(void);
-uint128_t sub_1443a4710(void *a1, uint128_t a2);
+void sub_1443a4710(void *a1, uint128_t a2);
 void sub_1443a4960(void);
 void sub_1443a4970(void);
 

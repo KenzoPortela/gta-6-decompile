@@ -7,8 +7,7 @@ void sub_140ee7860(struct s_140ee7860_0 *a1)
 {
     uint64_t v1, v2, v3;
 
-    v1 = *(uint64_u *)&g_1471b6378;
-    *(uint64_u *)&g_1471b6378 = v1 + 1;
+    v1 = atomic_add64((uint64_t)&g_1471b6378, 1);
     a1->f0x0_64 = v1;
     v2 = *(uint64_u *)&g_1471b6388;
     v3 = (uint64_t)(uint32_t)v2 * 0x5cdcfaa7 + (v2 >> 32);

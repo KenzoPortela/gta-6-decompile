@@ -43,6 +43,6 @@ void sub_144faf650(struct s_144faf650_0 *a1)
     if (v1 != (uint64_t)class_1461e0360__deleting_dtor) {
         ((fn_t)v1)(a1, 1); return;
     }
-    ((struct class_1461e0350 *)((struct class_1461e0350 *)a1))->dtor();
-    sub_144d9c130(((uint64_t)(a1))); return;
+    ((struct class_1461e0350 *)((struct class_1461e0350 *)a1))->dtor((uint64_t)(class_1461e0360__deleting_dtor));
+    sub_144d9c130(a1, 64); return;
 }

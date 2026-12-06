@@ -19,7 +19,7 @@ void class_146505a00::vf6()
     }
     v2 = 0;
     do {
-        v3 = ((struct s_143780b50_0 *)(*(ptr_u *)(this->f0x50_64 + (v2 << 3))));
+        v3 = *(ptr_u *)(this->f0x50_64 + (v2 << 3));
         if (v3 == NULL) goto continue_b13;
         if (v3->f0x32_16 != 0) {
             v4 = v3->f0x28_64;
@@ -39,7 +39,7 @@ void class_146505a00::vf6()
                 sub_144d9c130(v6);
             }
         }
-        sub_144d9c130(((uint64_t)(v3)));
+        sub_144d9c130(v3, 56);
     continue_b13:
         v2 = v2 + 1;
     } while (v1 != v2);

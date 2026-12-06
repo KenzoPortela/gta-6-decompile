@@ -20,9 +20,11 @@ uint64_t sub_144f82a00(struct s_144f82a00_0 *a1, uint64_t a2, uint32_t a3, uint3
         v4 = v2;
         v5 = (uint64_t)v3 << 4;
         do {
-            if (v4->f0x0_64 == a2 && v4->f0x8_8 == a4) {
-                v4->f0xa_8 = v1;
-                return v5;
+            if (v4->f0x0_64 == a2) {
+                if (v4->f0x8_8 == a4) {
+                    v4->f0xa_8 = v1;
+                    return v5;
+                }
             }
             v4 = (void *)v4 + 16;
             v5 = v5 - 16;

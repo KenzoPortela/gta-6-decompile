@@ -59,12 +59,10 @@ struct class_1461ecdb0;
 struct s_144ecc940_0;
 struct s_1403441f0_0;
 
-extern const uint8_t g_14674e29c[];
-
 void sub_144ecc7f0(struct s_144ecc940_0 *a1, struct s_144ecc940_1 *a2, uint32_t a3, uint8_t a4);
-uint64_t sub_144ecc800(uint64_t a1, uint64_t a2, uint64_t a3);
-uint64_t sub_144ecc830(uint64_t a1, uint32_t a2);
-uint64_t sub_144ecc890(struct s_144ecc890_0 *a1, struct s_144ecc890_1 *a2);
+void sub_144ecc800(uint64_t a1, uint64_t a2, uint64_t a3);
+void sub_144ecc830(uint64_t a1, uint32_t a2);
+void sub_144ecc890(struct s_144ecc890_0 *a1, struct s_144ecc890_1 *a2);
 uint64_t sub_144ecc8f0(struct s_144ecc8f0_0 *a1);
 void sub_144ecc940(struct s_144ecc940_0 *a1, struct s_144ecc940_1 *a2, uint32_t a3, uint8_t a4);
 

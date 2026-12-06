@@ -8,12 +8,12 @@
 struct class_1465a7560 *class_1465a7560::ctor()
 {
     this->f0x8_64 = 0;
-    this->vt = ((struct class_1465a7560_vtbl *)((void *)&g_1465a7560));
+    this->vt = (void *)&g_1465a7560;
     this->f0x12c_32 = 71;
-    sub_145b20a60(((struct s_1402c6290_65 *)(((char *)((void *)this)) + 16)));
+    sub_145b20a60((void *)this + 16);
     this->f0x130_64 = 0;
-    sub_1451acce0(((struct s_14012ea30_0 *)(((char *)((void *)this)) + 312)));
-    sub_1451acce0(((struct s_14012ea30_0 *)(((char *)((void *)this)) + 344)));
+    sub_1451acce0((void *)this + 312);
+    sub_1451acce0((void *)this + 344);
     this->f0x178_8 = this->f0x178_8 & 0xfc;
     return this;
 }

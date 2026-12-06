@@ -17,14 +17,14 @@
 
 struct class_14652c420 *class_14652c420::deleting_dtor(uint32_t a2)
 {
-    void *v1, *v5, *v6, *v8;
-    uint32_t v2, v9, v13, v14, v15;
+    void *v1, *v5, *v6, *v9;
+    uint32_t v2, v10, v14, v15, v16, v18, v20;
     struct s_1452d56f0_0 *v3;
-    uint64_t v4, v11, v16, v17, v18;
+    uint64_t v4, v8, v12, v17, v19, v21;
     struct s_1452e2b10_0 *v7;
-    struct class_14652c0d8 *v10;
-    struct s_140077470_32 *v12;
-    bool v19;
+    struct class_14652c0d8 *v11;
+    struct s_140077470_32 *v13;
+    bool v22;
 
     this->vt = ((struct class_14652c420_vtbl *)((void *)&g_14652c420));
     v1 = (void *)this->f0xd8_64;
@@ -44,9 +44,10 @@ struct class_14652c420 *class_14652c420::deleting_dtor(uint32_t a2)
                 sub_1452e2b10(v7, *(uint16_u *)(((char *)((void *)v3)) - 120));
             }
             *(uint64_u *)v6 = 0;
-            if (v4 == 168) break;
             v3 = ((struct s_1404dfad0_0 *)(((char *)((void *)v3)) + 168));
-            v4 = v4 - 168;
+            v8 = v4 - 168;
+            if (v4 == 168) break;
+            v4 = v8;
         }
         v1 = (void *)this->f0xd8_64;
     }
@@ -56,21 +57,21 @@ struct class_14652c420 *class_14652c420::deleting_dtor(uint32_t a2)
     }
     this->f0xd0_32 = 0;
     this->f0xd8_64 = 0;
-    v8 = (void *)this->f0xc8_64;
-    v9 = this->f0xc4_32;
-    if (v9 != 0) {
-        v10 = ((struct class_14652c0d8 *)(((char *)(v8)) + 40));
-        v11 = (uint64_t)v9 * 200;
+    v9 = (void *)this->f0xc8_64;
+    v10 = this->f0xc4_32;
+    if (v10 != 0) {
+        v11 = ((struct class_14652c0d8 *)(((char *)(v9)) + 40));
+        v12 = (uint64_t)v10 * 200;
         do {
-            ((struct class_14652c0d8 *)(v10))->ctor_2();
-            v10 = ((struct class_14652c0d8 *)(((char *)((void *)v10)) + 200));
-            v11 = v11 - 200;
-        } while (v11 != 0);
-        v8 = (void *)this->f0xc8_64;
+            ((struct class_14652c0d8 *)(v11))->ctor_2();
+            v11 = ((struct class_14652c0d8 *)(((char *)((void *)v11)) + 200));
+            v12 = v12 - 200;
+        } while (v12 != 0);
+        v9 = (void *)this->f0xc8_64;
     }
     this->f0xc4_32 = 0;
-    if (v8 != NULL) {
-        sub_144d9c130(((uint64_t)(v8)));
+    if (v9 != NULL) {
+        sub_144d9c130(((uint64_t)(v9)));
     }
     this->f0xc0_32 = 0;
     this->f0xc8_64 = 0;
@@ -78,26 +79,26 @@ struct class_14652c420 *class_14652c420::deleting_dtor(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v12 = ((struct class_146628a10 *)(*(ptr_u *)&g_149275070));
-    v13 = ((uint64_t)this - v12->f0x0_64) / v12->f0x8_32;
-    v14 = (*(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2)) & 0xfffe0000) | v13;
-    v15 = v14 < 0xfffe0000 ? v14 + 0x20000 : (v13 & 0x1ffff) | 0x20000;
-    v16 = v12->f0x20_64;
-    v12->f0x10_32 = v12->f0x10_32 - 1;
-    v17 = v15 & 0x1ffff;
+    v13 = ((struct class_146628a10 *)(*(ptr_u *)&g_149275070));
+    v14 = ((uint64_t)this - v13->f0x0_64) / v13->f0x8_32;
+    v15 = (*(uint32_u *)(v13->f0x28_64 + ((uint64_t)v14 << 2)) & 0xfffe0000) | v14;
+    v16 = v15 < 0xfffe0000 ? v15 + 0x20000 : (v14 & 0x1ffff) | 0x20000;
+    v17 = v13->f0x20_64;
+    v18 = atomic_add32((uint64_t)&v13->f0x10_32, 0xffffffff);
+    v19 = v16 & 0x1ffff;
+    v20 = v16 & 0xfffe0000;
     for (;;) {
-        *(uint32_u *)(v12->f0x28_64 + (v17 << 2)) = ((uint32_t)v16 & 0x1ffff) | (v15 & 0xfffe0000);
-        v18 = v12->f0x20_64;
-        v19 = v16 == v18;
-        v12->f0x20_64 = v19 ? ((v16 & 0xffffffff00000000) | v17) + 0x100000000 : v18;
-        if (v16 != v18) {
-            v16 = v19 ? v16 : v18;
+        *(uint32_u *)(v13->f0x28_64 + (v19 << 2)) = ((uint32_t)v17 & 0x1ffff) | v20;
+        v21 = atomic_cas64((uint64_t)&v13->f0x20_64, v17, ((v17 & 0xffffffff00000000) | v19) + 0x100000000);
+        v22 = v17 == v21;
+        if (v17 != v21) {
+            v17 = v22 ? v17 : v21;
         } else {
             break;
         }
     }
-    if (v12->f0x18_64 != 0) {
-        sub_140189080(v12, this);
+    if (v13->f0x18_64 != 0) {
+        sub_140189080(v13, this);
     }
     return this;
 }

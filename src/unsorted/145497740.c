@@ -13,12 +13,11 @@ void sub_145497740(struct class_1461dd890 *a1)
 {
     uint64_t v1;
     struct s_145497740_32 *v2;
-    uint32_t v3, v4, v7, v9, v11, v15, v16, v23;
-    uint128_t v5, v12, v14, v17, v21, v22;
-    float v6, v18, v20;
+    uint32_t v3, v4, v7, v9, v11, v15, v16, v17, v23;
+    uint128_t v5, v12, v14, v18, v21, v22;
+    float v6, v19, v20;
     void *v8, *v10;
     struct s_145497740_33 *v13;
-    int64_t v19;
     bool v24;
     uint32_t local_90;
     uint32_t local_8c;
@@ -55,23 +54,23 @@ void sub_145497740(struct class_1461dd890 *a1)
             local_90 = v11;
             if (v11 != 0) {
                 sub_142d04970(v10, local_88);
-                ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_88,   &v12);
+                sub_144ea5f40(local_88,   &v12);
                 v13 = *(ptr_u *)&g_14758fc18;
                 if (v13->f0x8_f32 > as_f32((uint32_t)v12)) {
                     v14 = *(uint32_u *)(v10 + 336);
                     v15 = *(uint32_u *)(v10 + 352);
                     v16 = *(uint32_u *)(v10 + 360) + *(uint32_u *)(v10 + 356) + *(uint32_u *)(v10 + 364) + *(uint32_u *)(v10 + 368);
                     local_8c = v15;
-                    v17 = sub_142d04950(v14);
-                    v18 = (float)(int64_t)(uint64_t)local_90;
-                    v19 = v16 + v15;
+                    v17 = v16 + v15;
+                    v18 = sub_142d04950(v14);
+                    v19 = (float)(int64_t)(uint64_t)local_90;
                     if (!(v13->f0xc_f32 > as_f32((uint32_t)v12))) {
-                        v20 = 1.0f / v18;
+                        v20 = 1.0f / v19;
                         v21 = v_shuffle32x4(v5, v5, 1, 1, 3, 3);
-                        v5 = v_shuffle32x4(v5, insert128(v21, as_u32(f32_fma(v20, as_f32((uint32_t)v17) * (float)(int64_t)(uint64_t)local_8c, as_f32((uint32_t)v21))), 0, 32), 0, 4, 2, 3);
-                        v6 = f32_fma(v20, (float)v19, v6);
+                        v5 = v_shuffle32x4(v5, insert128(v21, as_u32(f32_fma(v20, as_f32((uint32_t)v18) * (float)(int64_t)(uint64_t)local_8c, as_f32((uint32_t)v21))), 0, 32), 0, 4, 2, 3);
+                        v6 = f32_fma(v20, (float)(int64_t)(uint64_t)v17, v6);
                     } else {
-                        v5 = insert128(v5, as_u32(as_f32((uint32_t)v5) + as_f32((uint32_t)v17) * (float)v19 / v18), 0, 32);
+                        v5 = insert128(v5, as_u32(as_f32((uint32_t)v5) + as_f32((uint32_t)v18) * (float)(int64_t)(uint64_t)v17 / v19), 0, 32);
                     }
                     a1->f0x58_32 = a1->f0x58_32 + local_90;
                     v7 = v7 + 1;

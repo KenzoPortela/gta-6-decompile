@@ -68,7 +68,7 @@ void sub_142018190(struct s_142018190_0 *a1, void *a2, void *a3, uint64_t a4)
     v6 = (void *)a1 + 112;
     local_1c8 = *(uint128_t *)v6;
     sub_144dc3790(&local_1c8, local_158);
-    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_158, 0,   &v7);
+    sub_144e75ec0(local_158, 0,   &v7);
     v8 = v2->f0xc4_f32;
     if (as_f32((uint32_t)v7) > v8 * v8) {
         return;
@@ -106,8 +106,7 @@ void sub_142018190(struct s_142018190_0 *a1, void *a2, void *a3, uint64_t a4)
         v19 = *(uint16_u *)&local_108[114];
         if (v19 <= 8963) {
             v20 = ((uint64_t)v19 << 1) + (uint64_t)g_149e4a210;
-            v21 = *(uint16_u *)v20;
-            *(uint16_u *)v20 = v21 - 1;
+            v21 = atomic_add16(v20, 0xffff);
             if (v21 == 1) {
                 sub_1400b2470(v18, v19);
             }

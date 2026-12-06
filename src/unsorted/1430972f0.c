@@ -1,13 +1,15 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1430972f0.h"
+#include "unsorted/140018bd0.h"
+#include "unsorted/14002d460.h"
 #include "unsorted/1405618f0.h"
 #include "unsorted/144f11ef0.h"
 
-int32_t sub_1430972f0(uint32_t a1, struct s_1430972f0_1 *a2)
+int32_t sub_1430972f0(uint32_t a1, struct class_14633aab0 *a2)
 {
     uint32_t v1, v2;
-    struct s_1430972f0_34 *v3;
+    struct class_14633ce90 *v3;
 
     v1 = *(uint32_u *)(sub_144f124c0(*(uint64_u *)(sub_144f12500(a1) + 48), 0) + 776);
     if ((uint8_t)sub_14056a4b0(v1) != 0) {
@@ -15,7 +17,7 @@ int32_t sub_1430972f0(uint32_t a1, struct s_1430972f0_1 *a2)
     } else if (a2 == NULL) {
         v2 = 1;
     } else {
-        v3 = (struct s_1430972f0_34 *)a2->f0x8_64;
+        v3 = (struct class_14633ce90 *)a2->f0x8_64;
         if (v3 == NULL) {
             v2 = 1;
         } else {

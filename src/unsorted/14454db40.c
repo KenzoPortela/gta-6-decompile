@@ -22,7 +22,7 @@ void sub_14454db40(struct s_14454db40_0 *a1)
     uint8_t local_50[32];
     uint8_t local_30[32];
 
-    ((struct s_145020cc0_16 * (*)(FD_ANYARGS))sub_145020cc0)(sub_14506c3d0(a1->f0x9c_32),   &v1);
+    sub_145020cc0(sub_14506c3d0(a1->f0x9c_32),   &v1);
     if (as_f32((uint32_t)v1) >= 1.0f) {
         if ((uint8_t)sub_144e6bf20() == 0) {
             return;

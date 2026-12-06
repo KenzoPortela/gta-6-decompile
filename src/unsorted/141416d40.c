@@ -23,11 +23,8 @@ void sub_141416db0(struct s_141416db0_0 *a1, uint8_t a2)
     return;
 }
 
-uint128_t sub_141416dc0(struct s_141416dc0_0 *a1, float a2)
+void sub_141416dc0(struct s_141416dc0_0 *a1, float a2)
 {
-    uint128_t v1;
-
-    v1 = (uint128_t)(uint32_t)-(int32_t)(0.0f <= a2 + 99.0f) & as_u128(exp2f(a2 * 0.1660964f));
-    a1->f0x4_32 = v1;
-    return v1;
+    a1->f0x4_32 = (uint128_t)(uint32_t)-(int32_t)(0.0f <= a2 + 99.0f) & as_u128(exp2f(a2 * 0.1660964f));
+    return;
 }

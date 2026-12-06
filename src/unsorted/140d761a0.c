@@ -17,10 +17,10 @@ int32_t sub_140d761a0(struct s_140d761a0_0 *a1)
         v1 = 0;
     } else {
         v2 = (struct s_140d761a0_32 *)sub_144dd7540(a1->f0x9c_32);
+        v1 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
         if ((uint8_t)sub_1454bf6c0(v2->f0x8_64, 1) == 0) {
             return sub_145234ca0(v2, 1);
         }
-        v1 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
     }
     return v1;
 }

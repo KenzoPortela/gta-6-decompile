@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/144993de0.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140018d40.h"
 #include "unsorted/140019da0.h"
 #include "unsorted/14003bd80.h"
@@ -26,12 +27,12 @@ void sub_144993de0(struct s_144993de0_0 *a1)
 {
     struct s_144993de0_32 *v1;
     struct s_144993de0_33 *v2;
-    uint32_t v3, v6, v9, v10, v13, v14, v15, v16, v17;
+    uint32_t v3, v6, v8, v10, v11, v14, v16, v17, v18, v20;
     struct s_144e4e3b0_3 *v4;
     struct s_144993de0_34 *v5;
-    void *v7, *v11;
-    uint128_t v8, v12;
-    struct s_1453de340_3 *v18;
+    void *v7, *v12, *v15, *v19;
+    uint128_t v9, v13;
+    struct s_1453de340_3 *v21;
     uint32_t local_28;
     uint8_t local_24[4];
 
@@ -54,42 +55,45 @@ void sub_144993de0(struct s_144993de0_0 *a1)
             v4 = NULL;
         } else {
             v7 = (void *)v5->f0x28_64;
-            v8 = (uint8_t)v3 & 0x7f;
-            v9 = v3 >> 7;
+            v8 = v6 - 1;
+            v9 = (uint8_t)v3 & 0x7f;
+            v10 = v3 >> 7;
             for (;;) {
-                v10 = v9 & (v6 - 1);
-                v11 = v7 + (uint64_t)v10 * 272;
-                v12 = *(uint128_t *)v11;
-                v13 = movemask8x16(v_eq8x16(v12, v_shuffle8x16(v8, v8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v13 != 0) {
-                    v14 = (uint16_t)v13;
+                v11 = v10 & v8;
+                v12 = v7 + (uint64_t)v11 * 272;
+                v13 = *(uint128_t *)v12;
+                v14 = movemask8x16(v_eq8x16(v13, v_shuffle8x16(v9, v9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+                if (v14 != 0) {
+                    v15 = v12 + 16;
+                    v16 = (uint16_t)v14;
                     do {
-                        v15 = ctz32(v14);
-                        if (*(uint32_u *)(v11 + 16 + (v15 << 4)) != v3) goto continue_144993e9d;
-                        v16 = (v10 << 4) | v15;
-                        if (v16 == -1) {
+                        v17 = ctz32(v16);
+                        if (*(uint32_u *)(v15 + (v17 << 4)) != v3) goto continue_144993e9d;
+                        v18 = (v11 << 4) | v17;
+                        if (v18 == -1) {
                             v4 = NULL;
                             goto L_b14;
                         }
+                        v19 = v7 + (uint64_t)(v18 >> 4) * 272 + ((v17 & 0xf) << 4) + 20;
                         sub_1408e52a0(v2, &local_28);
-                        v4 = (struct s_144e4e3b0_3 *)sub_1403854c0(v7 + (uint64_t)(v16 >> 4) * 272 + ((v15 & 0xf) << 4) + 20, &local_28);
+                        v4 = (struct s_144e4e3b0_3 *)sub_1403854c0(v19, &local_28);
                         goto L_b14;
                     continue_144993e9d:
-                        v17 = (v14 - 1) & v14;
-                        v14 = v17;
-                    } while (v14 != 0);
+                        v20 = (v16 - 1) & v16;
+                        v16 = v20;
+                    } while (v16 != 0);
                 }
-                if (movemask8x16(v_select8x16(v12, v_neg8x16(v12), v12) & v_ne8x16(v12, 0)) != 0) break;
-                v9 = v10 + 1;
+                if (movemask8x16(v_select8x16(v13, v_neg8x16(v13), v13) & v_ne8x16(v13, 0)) != 0) break;
+                v10 = v11 + 1;
             }
             v4 = NULL;
         }
     }
 L_b14:
     sub_140019da0(v2->f0x28_32, &local_28);
-    v18 = (struct s_1453de340_3 *)sub_1402a23d0(local_28, 0x6f0783f5);
+    v21 = (struct s_1453de340_3 *)sub_1402a23d0(local_28, 0x6f0783f5);
     if (v4 != NULL) {
-        sub_144993f50(a1->f0x10_64, v4, v18, v2->f0x20_32); return;
+        sub_144993f50(a1->f0x10_64, v4, v21, v2->f0x20_32); return;
     }
     return;
 }

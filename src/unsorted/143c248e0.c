@@ -12,5 +12,5 @@ uint64_t sub_143c248e0(uint8_t a1)
     } else {
         sub_140b2cb00(0xba6f5e18, 20, 0, 1.0f, 0);
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_145b7d8f0)(3);
+    return sub_145b7d8f0(3);
 }

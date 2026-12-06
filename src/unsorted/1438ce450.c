@@ -22,7 +22,7 @@ int8_t sub_1438ce450(uint32_t a1)
     v1 = (struct s_1438ce450_32 *)sub_144d9f7c0(a1);
     v2 = v1->f0x1550_32;
     local_28 = *(uint128_t *)((void *)v1 + 5440);
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_28, v2, 1,   &v3);
+    sub_144edcc50(&local_28, v2, 1,   &v3);
     v4 = (struct s_144e2d5a0_0 *)sub_144edcaf0(v1);
     sub_141083180(v1->f0x8_64, local_30, v4, v3);
     v5 = *(float_u *)local_30;

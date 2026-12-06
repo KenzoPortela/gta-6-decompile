@@ -38,8 +38,8 @@ void *sub_142822360(struct s_142822360_0 *a1, uint8_t a2)
     for (;;) {
         v5 = *(ptr_u *)((void *)v1 + (v4 << 3));
         if (v5 == NULL) goto continue_b11;
-        if ((uint8_t)VCALL(v5, 5)(v5)   == 0) goto continue_b11;
-        if ((uint8_t)VCALL(v5, 1)(v5, a1->f0x110_64)   == 0) goto continue_b11;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 5))(v5)   == 0) goto continue_b11;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, a1->f0x110_64)   == 0) goto continue_b11;
         v6 = v5->f0x8_8;
         if (v6 == a2) {
             return (void *)v5;

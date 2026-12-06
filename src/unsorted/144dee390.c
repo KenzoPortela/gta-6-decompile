@@ -35,16 +35,15 @@ float sub_144dee390(struct s_144dee390_0 *a1, struct s_144dee390_1 *a2, struct s
     return as_f32(v1);
 }
 
-uint128_t sub_144dee4c0(void *a1, void *a2, void *a3, void *a4)
+void sub_144dee4c0(void *a1, void *a2, void *a3, void *a4)
 {
-    uint128_t v1, v2, v3, v4, v5, v6;
+    uint128_t v1, v2, v3, v4, v5;
 
     v1 = *(uint128_t *)a4;
     v2 = *(uint128_t *)a3;
     v3 = v_fmax_x86_32x4(v_fmuladd32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), v_fsub32x4(v2, v1), v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fadd32x4(v2, v1), *(uint128_u *)a2) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)), 0);
     v4 = v_fmul32x4(v3, v3);
     v5 = (uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
-    v6 = v_shuffle32x4(v5, v5, 0, 0, 0, 0);
-    *(uint128_t *)a1 = v6;
-    return v6;
+    *(uint128_t *)a1 = v_shuffle32x4(v5, v5, 0, 0, 0, 0);
+    return;
 }

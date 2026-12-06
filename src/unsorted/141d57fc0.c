@@ -12,6 +12,7 @@ uint64_t sub_141d57fc0(struct s_141d57fc0_0 *a1, uint64_t a2)
     uint64_t v2;
 
     v1 = a1->f0x1e08_8;
+    v2 = (rax & 0xffffffffffffff00) | v1;
     if (v1 == 0) {
         return sub_1457d1ec0(&g_146cb4798, 1, 1363, 0x5e4d2b66);
     }
@@ -19,7 +20,6 @@ uint64_t sub_141d57fc0(struct s_141d57fc0_0 *a1, uint64_t a2)
         v2 = sub_1402675a0(&g_146cb4798, 1, __noarg, 1364, 0x4abe96d, 0);
     } else {
         a1->f0x1f90_64 = a2;
-        v2 = (rax & 0xffffffffffffff00) | v1;
     }
     return v2;
 }

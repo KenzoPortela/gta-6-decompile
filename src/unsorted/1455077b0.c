@@ -90,8 +90,8 @@ void sub_1455077b0(uint64_t a1)
             v7 = v3->f0x98_16;
         }
         v6 = v6 + 1;
-        if (v6 >= v7) break;
         v5 = v5 + 12;
+        if (v6 >= v7) break;
     }
     return;
 }

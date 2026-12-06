@@ -12,7 +12,7 @@ int8_t class_1464b2280::vf23()
     uint64_t v2;
 
     if (this->f0x24_32 == 0x67f7ba9f) {
-        v1 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
+        v1 = *(ptr_u *)&g_14ab56e38;
         if (v1 != NULL) {
             v2 = sub_1424bc490(v1->f0x9c_32);
             if ((uint8_t)v2 != 0) {

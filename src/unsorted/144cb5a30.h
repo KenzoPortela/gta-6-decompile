@@ -36,10 +36,10 @@ struct s_14002d460_32;
 struct s_14002cd70_41;
 struct s_144cb5ad0_0;
 
-void sub_144cb5a30(void *a1, struct s_144cb5a30_1 *a2);
+int32_t sub_144cb5a30(void *a1, struct s_144cb5a30_1 *a2);
 void sub_144cb5a40(struct s_144cb5a40_0 *a1, struct s_144cb5a40_1 *a2, uint32_t a3);
 void sub_144cb5a80(struct s_144cb5a80_0 *a1, struct s_144cb5a80_1 *a2, uint32_t a3);
-void sub_144cb5ad0(struct s_144cb5ad0_0 *a1, uint8_t a2);
+int32_t sub_144cb5ad0(struct s_144cb5ad0_0 *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

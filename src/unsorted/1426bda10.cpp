@@ -3,6 +3,7 @@
 #include "unsorted/1426bda10.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140003c30.h"
+#include "unsorted/14000aa70.h"
 #include "unsorted/14001a900.h"
 #include "unsorted/1401edbd0.h"
 #include "unsorted/140886700.h"
@@ -34,7 +35,7 @@ int32_t class_14628f0c0::vf8()
     if ((uint8_t)v1 != 0) {
         return v2;
     }
-    v3 = (struct s_1426bda10_32 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v3 = (struct s_1426bda10_32 *)sub_145245780(this);
     if (v3 == NULL) {
         return v2;
     }
@@ -46,7 +47,7 @@ int32_t class_14628f0c0::vf8()
         if (v4 != 0) {
             v5 = (struct s_1426bda10_35 *)sub_144f1f810(v4);
             if (v5 != NULL) {
-                local_38 = *(uint128_t *)(((char *)((void *)v3)) + 112);
+                local_38 = *(uint128_t *)((void *)v3 + 112);
                 sub_144dc3790(&local_38, local_48);
                 v6 = (void *)v5->f0x18_64;
                 if (v6 != NULL) {
@@ -65,7 +66,7 @@ int32_t class_14628f0c0::vf8()
         }
         v9 = (struct s_1426bda10_34 *)sub_1450572a0(v8->f0x9c_32);
         if (v9 != NULL && (v9->f0x10_8 & 4) != 0) {
-            if (((uint64_t)(sub_145234970(v8, 0, 0))) == (uint64_t)v3) {
+            if (sub_145234970(v8, 0, 0) == (uint64_t)v3) {
                 return v2;
             }
         }

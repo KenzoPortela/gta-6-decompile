@@ -14,10 +14,11 @@
 #include "unsorted/144d08bd0.h"
 #include "unsorted/145282af0.h"
 
-void sub_144d1cc90(uint64_t a1, struct s_144d1cc90_1 *a2, struct s_140d5fa90_0 *a3, struct s_1412c7770_0 *a4, uint32_t a5, uint64_t a6)
+uint64_t sub_144d1cc90(uint64_t a1, struct s_144d1cc90_1 *a2, struct s_140d5fa90_0 *a3, struct s_1412c7770_0 *a4, uint32_t a5, uint64_t a6)
 {
     struct s_144d1cc90_33 *v1;
     uint32_t v2, v3, v4;
+    uint64_t v5;
     uint8_t local_40[16];
     uint8_t local_20[16];
 
@@ -37,12 +38,12 @@ void sub_144d1cc90(uint64_t a1, struct s_144d1cc90_1 *a2, struct s_140d5fa90_0 *
         sub_144d08bd0((uint8_t)v3, a2, local_40, a4, v3, a6);
     }
     v4 = *(uint32_u *)local_40;
-    if ((v4 & 0x1e) >= 10) {
-        if ((v4 >> 9) & 1) {
-            sub_141a1bbd0(local_40);
-        } else {
-            sub_145282af0(local_40);
-        }
+    if ((v4 & 0x1e) < 10) {
+        v5 = v4;
+    } else if ((v4 >> 9) & 1) {
+        sub_141a1bbd0(local_40,   &v5);
+    } else {
+        v5 = sub_145282af0(local_40);
     }
-    return;
+    return v5;
 }

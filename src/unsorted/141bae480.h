@@ -4,7 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_141bae480_34 s_1400ca9a0_35
-#define s_1401ef860_0 s_1401ea720_1
 
 struct s_141bae480_32 {
     uint8_t _pad_0x0[8];
@@ -18,7 +17,7 @@ struct s_141bae480_33 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141bae480_33) == 36, "");
 
-struct s_1401ea720_1;
+struct s_1401ef860_0;
 
 int32_t sub_141bae480(struct s_1401ef860_0 *a1, void *a2, uint32_t a3);
 

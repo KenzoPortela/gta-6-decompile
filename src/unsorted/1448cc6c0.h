@@ -49,6 +49,7 @@ struct class_14668f170 * ctor();
 _Static_assert(sizeof(struct class_14668f170) == 64, "");
 
 struct class_14659e650;
+struct class_14668f110;
 struct class_14668f140;
 struct class_14668f170;
 
@@ -72,19 +73,19 @@ uint64_t class_14668f1a0__vf1(void);
 struct class_14659e650 *class_14668f1a0__vf2(void);
 uint64_t class_14668f1a0__vf3(void);
 uint64_t class_14668f1a0__vf4(void);
-void sub_1448cc7c0(void);
+struct class_14668f170 *sub_1448cc7c0(void);
 void sub_1448cc7f0(uint64_t a1, struct class_14668f170 *a2);
 uint64_t class_14668f170__vf1(void);
 struct class_14659e650 *class_14668f170__vf2(void);
 uint64_t class_14668f170__vf3(void);
 uint64_t class_14668f170__vf4(void);
-void sub_1448cc930(void);
+struct class_14668f140 *sub_1448cc930(void);
 void sub_1448cc960(uint64_t a1, struct class_14668f140 *a2);
 uint64_t class_14668f140__vf1(void);
 struct class_14659e650 *class_14668f140__vf2(void);
 uint64_t class_14668f140__vf3(void);
 uint64_t class_14668f140__vf4(void);
-void sub_1448ccaa0(void);
+struct class_14668f110 *sub_1448ccaa0(void);
 uint64_t class_14668f110__vf1(void);
 
 #ifdef __cplusplus

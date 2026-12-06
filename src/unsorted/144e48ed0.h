@@ -83,11 +83,11 @@ void sub_144e491e0(struct s_144e491e0_0 *a1, float a2);
 void sub_144e49280(struct s_144e49280_0 *a1, struct s_144e49280_1 *a2);
 void sub_144e49380(struct s_144e499c0_0 *a1, struct s_144e49820_0 *a2, uint128_t a3, uint8_t a4);
 __regs_t sub_144e493a0(struct s_144e493a0_0 *a1, struct s_144e493a0_1 *a2);
-uint128_t sub_144e49680(void *a1);
+void sub_144e49680(void *a1);
 void sub_144e49690(uint8_t a1, uint64_t a2);
-uint128_t sub_144e49760(struct s_144e49760_0 *a1, struct s_144e49760_1 *a2);
+void sub_144e49760(struct s_144e49760_0 *a1, struct s_144e49760_1 *a2);
 void sub_144e49790(struct s_144e49790_0 *a1);
-float sub_144e497e0(struct s_144e497e0_0 *a1, struct s_144e497e0_1 *a2);
+void sub_144e497e0(struct s_144e497e0_0 *a1, struct s_144e497e0_1 *a2);
 void sub_144e49820(struct s_144e49820_0 *a1);
 void sub_144e498a0(uint8_t a1, void *a2);
 

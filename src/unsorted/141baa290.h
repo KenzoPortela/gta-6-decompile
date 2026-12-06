@@ -47,7 +47,7 @@ int8_t sub_141baa2e0(uint32_t a1);
 int8_t sub_141baa310(uint32_t a1);
 int32_t sub_141baa340(struct s_141baa340_0 *a1);
 int8_t sub_141baa3c0(struct s_140fd6b60_0 *a1);
-int32_t sub_141baa3d0(void *a1, struct s_141baa3d0_1 *a2, uint32_t a3);
+void sub_141baa3d0(void *a1, struct s_141baa3d0_1 *a2, uint32_t a3);
 int8_t sub_141baa400(struct s_141baa400_0 *a1);
 
 #ifdef __cplusplus

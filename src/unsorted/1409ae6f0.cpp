@@ -63,7 +63,7 @@ int8_t sub_1409ae7e0(void *a1)
 
 void *sub_1409ae800(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0xb383e9b2)   != 0 ? a1 : NULL;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0xb383e9b2)   != 0 ? a1 : NULL;
 }
 
 void sub_1409ae830(void *a1, void *a2)
@@ -130,7 +130,7 @@ struct class_1463e2020 *class_1463e2020::ctor_33()
     return this;
 }
 
-struct class_1463e2020 *class_1463e2020::ctor_34()
+struct class_1463e2020 *class_1463e2020::ctor_34(uint64_t x1)
 {
     this->f0x8_64 = 0;
     *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
@@ -163,10 +163,10 @@ int32_t sub_1409ae9b0(void *a1, void *a2)
     return v3;
 }
 
-int8_t sub_1409aea00(uint32_t a1, void *a2)
+void sub_1409aea00(uint32_t a1, void *a2)
 {
     uint64_t v1, v2;
-    uint8_t v3, v4, v5, v6;
+    uint8_t v3, v4, v5;
     uint64_t local_18;
 
     sub_144e523e0(&local_18, a1);
@@ -176,10 +176,9 @@ int8_t sub_1409aea00(uint32_t a1, void *a2)
     v4 = (uint32_t)v2 - (uint32_t)((((uint64_t)((uint32_t)v2 & 0x7fffffff) * 0x55555556) >> 32) * 3);
     *(uint8_t *)a2 = v4;
     v5 = (v3 == v4) + v3;
-    v6 = (v4 ^ 3) - v5;
     *(uint8_t *)(((char *)(a2)) + 1) = v5;
-    *(uint8_t *)(((char *)(a2)) + 2) = v6;
-    return v6;
+    *(uint8_t *)(((char *)(a2)) + 2) = (v4 ^ 3) - v5;
+    return;
 }
 
 int32_t sub_1409aea70(void *a1)
@@ -192,5 +191,5 @@ int32_t sub_1409aea70(void *a1)
 
 void *sub_1409aea90(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0xdbf263ce)   != 0 ? a1 : NULL;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0xdbf263ce)   != 0 ? a1 : NULL;
 }

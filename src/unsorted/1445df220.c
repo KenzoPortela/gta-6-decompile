@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1445df220.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/1402bc1e0.h"
 #include "unsorted/1402bfcf0.h"
@@ -19,13 +19,13 @@ void sub_1445df220(struct s_1445df220_0 *a1, struct s_1445df220_1 *a2, struct s_
 {
     struct s_1445df220_33 *v1;
     struct s_1445df220_32 *v2;
-    uint32_t v3, v8, v11, v12, v16, v18, v19;
+    uint32_t v3, v8, v12, v13, v16, v18, v19;
     uint64_t v4, v6;
     struct s_1445df220_39 *v5;
     struct s_1445df220_41 *v7;
-    uint8_t v9, v14, v15;
-    struct s_1445df220_34 *v10;
-    struct s_1445df220_35 *v13;
+    uint8_t v9, v10, v15;
+    struct s_1445df220_34 *v11;
+    struct s_1445df220_35 *v14;
     struct s_1445df220_38 *v17;
     uint8_t local_70[16];
     uint64_t local_60;
@@ -66,25 +66,25 @@ void sub_1445df220(struct s_1445df220_0 *a1, struct s_1445df220_1 *a2, struct s_
     }
 L_b2:
     v9 = a1->f0xb8_8;
+    v10 = v9;
     if (v9 == 0) {
-        v10 = *(ptr_u *)&local_48[32];
-        v11 = v10->f0x0_32;
-        v12 = v11 & 0x1f;
-        if (v12 == 12) {
-            v13 = (struct s_1445df220_35 *)v10->f0x10_64;
-            if ((*(uint8_t *)(v13->f0x28_64 + 136) & 2) != 0) {
-                VCALL(v13, 8)(v13, local_70, local_58);
-                v14 = a1->f0xb8_8;
+        v11 = *(ptr_u *)&local_48[32];
+        v12 = v11->f0x0_32;
+        v13 = v12 & 0x1f;
+        if (v13 == 12) {
+            v14 = (struct s_1445df220_35 *)v11->f0x10_64;
+            if ((*(uint8_t *)(v14->f0x28_64 + 136) & 2) != 0) {
+                VCALL(v14, 8)(v14, local_70, local_58);
+                v10 = a1->f0xb8_8;
                 v15 = *(uint8_t *)local_70;
             } else {
-                v14 = v9;
                 v15 = 0;
             }
-            if ((v14 & 1) != 0) goto L_b16;
-            v10 = *(ptr_u *)&local_48[32];
-            v16 = v10->f0x0_32;
+            if ((v10 & 1) != 0) goto L_b16;
+            v11 = *(ptr_u *)&local_48[32];
+            v16 = v11->f0x0_32;
         } else {
-            if (v12 < 5 || v12 == 10) {
+            if (v13 < 5 || v13 == 10) {
                 sub_1417f52e0(local_70, 1120, *(uint64_u *)(a1->f0x10_64 + 536));
                 sub_145b86540(a1, local_70);
                 v17 = *(ptr_u *)&local_70[8];
@@ -94,18 +94,18 @@ L_b2:
                 sub_140d0a190(v17, __noarg);
                 goto L_b16;
             }
-            v16 = v11;
+            v16 = v12;
             v15 = 0;
         }
         if ((v16 & 0x1e) >= 10) {
             if ((v16 >> 9) & 1) {
-                sub_141a1bbd0(v10);
+                sub_141a1bbd0(v11);
             } else {
-                sub_145282af0(v10);
+                sub_145282af0(v11);
             }
         }
-        v10->f0x0_32 = (v10->f0x0_32 & 0xffffffe0) + 1;
-        v10->f0x10_8 = v15;
+        v11->f0x0_32 = (v11->f0x0_32 & 0xffffffe0) + 1;
+        v11->f0x10_8 = v15;
     }
 L_b16:
     v19 = *(uint32_u *)local_48;

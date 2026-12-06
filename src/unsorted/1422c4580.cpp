@@ -8,16 +8,16 @@
 #include "unsorted/144fc9930.h"
 #include "unsorted/144fd8e70.h"
 
-void class_1461a8760::vf0(uint32_t a2)
+struct class_1461a2120 *class_1461a8760::vf0(uint32_t a2)
 {
-    void *v1;
+    struct class_1461a2120 *v1;
     uint64_t v2;
     uint64_t local_30;
 
-    v1 = ((char *)((void *)this)) - 16;
-    *(ptr_u *)v1 = (void *)&g_1461a8550;
-    *(ptr_u *)(((char *)((void *)this)) - 8) = (void *)&g_1461a8750;
-    this->vt = ((struct class_1461a8760_vtbl *)((void *)&g_1461a8760));
+    v1 = (void *)this - 16;
+    v1->vt = (void *)&g_1461a8550;
+    *(ptr_u *)((void *)this - 8) = (void *)&g_1461a8750;
+    this->vt = (void *)&g_1461a8760;
     this->f0x8_64 = (uint64_t)&g_1461a8770;
     this->f0x10_64 = (uint64_t)&g_1461a8780;
     this->f0x18_64 = (uint64_t)&g_1461a8790;
@@ -33,9 +33,9 @@ void class_1461a8760::vf0(uint32_t a2)
     sub_144fc9930(&local_30, 0);
     sub_144fd9d80(local_30);
     this->f0x170_64 = 0;
-    ((struct class_1461a2120 *)((struct class_1461a2120 *)v1))->dtor();
+    ((struct class_1461a2120 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 144);
     }
-    return;
+    return v1;
 }

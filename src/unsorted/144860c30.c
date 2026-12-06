@@ -7,18 +7,19 @@
 void sub_144860c30(uint64_t a1, struct s_144860c30_1 *a2)
 {
     int32_t v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     *(uint64_u *)&g_14aa4baf0 = a1;
     if ((void *)a2 != g_14aa4ba90) {
         v1 = a2->f0x50_32;
         *(uint32_u *)&g_14aa4bae0 = v1;
         if (v1 != 0) {
-            v2 = 0;
+            v2 = (int64_t)v1 << 3;
+            v3 = 0;
             do {
-                *(uint64_u *)(g_14aa4ba90 + v2) = *(uint64_u *)((void *)a2 + v2);
-                v2 = v2 + 8;
-            } while ((uint64_t)((int64_t)v1 << 3) != v2);
+                *(uint64_u *)(g_14aa4ba90 + v3) = *(uint64_u *)((void *)a2 + v3);
+                v3 = v3 + 8;
+            } while (v2 != v3);
         }
     }
     *(uint32_u *)&g_14aa4bae8 = a2->f0x58_32;

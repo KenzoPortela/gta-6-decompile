@@ -48,25 +48,25 @@ int32_t class_14621ad00::vf97(struct s_1400016d0_33 *a2)
     if (a2 != NULL) {
         v1 = (struct s_141ac4ed0_32 *)sub_144da10f0(a2->f0x9c_32);
         if (v1 == NULL || (v1->f0x3c2_8 & 4) == 0) {
-            sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
+            sub_140d27cf0(this, a2);
             return 7;
         }
         v2 = v1->f0x3b8_32;
         if (v2 < 1) {
-            sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
+            sub_140d27cf0(this, a2);
             return 7;
         }
         v3 = 0;
         for (;;) {
-            if ((uint32_t)*(uint16_u *)(((char *)((void *)v1)) + (v3 << 2) + 850) << 16 == 0x1920000) break;
+            if ((uint32_t)*(uint16_u *)((void *)v1 + (v3 << 2) + 850) << 16 == 0x1920000) break;
             v3 = v3 + 1;
             if ((uint64_t)v2 == v3) {
-                sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
+                sub_140d27cf0(this, a2);
                 return 7;
             }
         }
         return 451;
     }
-    sub_140d27cf0(((struct class_14626b050 *)(this)), a2);
+    sub_140d27cf0(this, a2);
     return 7;
 }

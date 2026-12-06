@@ -18,15 +18,15 @@ uint64_t sub_1459994f0(uint32_t a1)
     uint8_t v2;
     uint64_t v3;
 
-    v1 = ((struct class_1463f1b30 *)(*(ptr_u *)&g_14a922f98));
+    v1 = *(ptr_u *)&g_14a922f98;
     v2 = a1 != 2;
     if (((v1 != NULL) | v2) == 0) {
-        v1 = (struct class_1463f1b30 *)sub_144d9c160(8272);
+        v1 = (struct class_1463f1b30 *)sub_144d9c160(8272, 8);
         if (v1 == NULL) {
             v3 = (uint64_t)v1;
         } else {
             ((struct class_1463f1b30 *)(v1))->ctor();
-            v1->vt = ((struct class_1463f1b30_vtbl *)((void *)&g_1463f1b30));
+            v1->vt = (void *)&g_1463f1b30;
             v3 = (uint64_t)&g_1463f1b30;
         }
         *(ptr_u *)&g_14a922f98 = v1;

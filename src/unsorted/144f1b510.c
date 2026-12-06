@@ -25,7 +25,9 @@ void sub_144f1b510(void *a1, uint32_t a2)
         if (v3 == NULL) goto continue_b9;
         v4 = v2 & 0x1ffff;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-        if (((v5 >> 17) & 0x3ff) != v2 >> 22 || (v6 = v3->f0x30_32, (v5 & v6) != v6)) goto continue_b9;
+        if (((v5 >> 17) & 0x3ff) != v2 >> 22) goto continue_b9;
+        v6 = v3->f0x30_32;
+        if ((v5 & v6) != v6) goto continue_b9;
         v7 = (void *)v3->f0x0_64;
         if (v7 == NULL) goto continue_b9;
         v8 = v7 + v4 * v3->f0x8_32;

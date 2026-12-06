@@ -9,7 +9,7 @@
 #include "unsorted/144f3aa30.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140eef6b0(struct s_140eef6b0_0 *a1, struct s_140eef7d0_1 *a2)
+uint64_t sub_140eef6b0(struct s_140eef6b0_0 *a1, struct s_140eef7d0_1 *a2)
 {
     uint32_t v1, v3, v4;
     struct s_140eef6b0_35 *v2;
@@ -30,13 +30,11 @@ void sub_140eef6b0(struct s_140eef6b0_0 *a1, struct s_140eef7d0_1 *a2)
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
         if ((~v4 & v2->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
             v5 = (struct s_140eef7d0_2 *)(v3 * v2->f0x8_32 + v2->f0x0_64);
-            sub_140eef7d0((void *)a1 + 3792, a2, v5, &local_14);
-            return;
+            return sub_140eef7d0((void *)a1 + 3792, a2, v5, &local_14);
         }
     }
     v5 = NULL;
-    sub_140eef7d0((void *)a1 + 3792, a2, v5, &local_14);
-    return;
+    return sub_140eef7d0((void *)a1 + 3792, a2, v5, &local_14);
 }
 
 void sub_140eef780(struct s_140eef780_0 *a1, void *a2)

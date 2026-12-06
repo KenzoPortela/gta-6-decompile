@@ -12,7 +12,7 @@ _Static_assert(sizeof(struct s_141f758a0_32) == 395768, "");
 
 extern v256_t g_1475e6f20;
 
-int32_t sub_141f758a0(void);
+void sub_141f758a0(void);
 
 #ifdef __cplusplus
 }

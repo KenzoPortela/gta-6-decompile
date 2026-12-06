@@ -25,7 +25,7 @@ void sub_145bac000(struct s_145bac000_0 *a1)
     void *v1;
     uint64_t v2;
     struct s_145bac000_35 *v3;
-    uint32_t v4;
+    uint32_t v4, v5;
 
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -41,12 +41,11 @@ void sub_145bac000(struct s_145bac000_0 *a1)
     }
     *(ptr_u *)v2 = a1;
     if (a1 != NULL) {
-        a1->f0x18_32 = a1->f0x18_32 + 1;
+        v4 = atomic_add32((uint64_t)&a1->f0x18_32, 1);
     }
     if (v3 != NULL) {
-        v4 = v3->f0x18_32;
-        v3->f0x18_32 = v4 - 1;
-        if (v4 == 1) {
+        v5 = atomic_add32((uint64_t)&v3->f0x18_32, 0xffffffff);
+        if (v5 == 1) {
             VCALL(v3, 0)(v3, 1); return;
         }
     }

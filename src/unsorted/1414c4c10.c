@@ -3,9 +3,9 @@
 #include "unsorted/1414c4c10.h"
 #include "unsorted/1401d5fa0.h"
 
-void class_14661fc30__vf11(uint64_t a1, struct s_1414c4c10_1 *a2)
+int8_t class_14661fc30__vf11(uint64_t a1, struct s_1414c4c10_1 *a2)
 {
-    sub_1414c4c20(a2->f0x8_64); return;
+    return sub_1414c4c20(a2->f0x8_64);
 }
 
 int8_t sub_1414c4c20(struct s_1414c4c20_0 *a1)

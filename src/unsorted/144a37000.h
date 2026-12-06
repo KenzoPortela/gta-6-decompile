@@ -19,7 +19,7 @@ struct class_1466cb1e0;
 struct class_1466cb1e0;
 
 uint64_t sub_144a37000(struct s_144a37000_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4);
-uint128_t sub_144a37140(struct s_144a37140_0 *a1);
+void sub_144a37140(struct s_144a37140_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -17,7 +17,7 @@ int32_t sub_141f6cf20(uint32_t a1)
     for (;;) {
         v3 = *(uint64_u *)&g_14ab46528 + v1;
         v4 = *(uint64_u *)v3;
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(int8_t *)(v3 + 15) < 0 ? v3 : (v4 == 0 ? (uint64_t)&g_14678d1bb : v4),   &v5);
+        sub_144fc2180(0, *(int8_t *)(v3 + 15) < 0 ? v3 : (v4 == 0 ? (uint64_t)&g_14678d1bb : v4),   &v5);
         if ((uint32_t)v5 == a1) break;
         v2 = v2 + 1;
         if (v2 >= *(uint16_u *)&g_14ab46530) {

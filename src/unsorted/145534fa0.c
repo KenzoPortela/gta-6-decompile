@@ -26,8 +26,8 @@ int32_t sub_145534fa0(struct s_145534fa0_0 *a1, uint8_t a2)
         v5 = 1;
     }
     if (a1->f0x38_64 != 0) {
-        v6 = (v1 & (uint32_t)sub_144e65310(a1, 1)) != 0;
         v2 = v2 + 1;
+        v6 = (v1 & (uint32_t)sub_144e65310(a1, 1)) != 0;
         v5 = v5 + v6;
         v3 = v6 ? v4 : v3;
     }

@@ -11,13 +11,14 @@ struct class_14652eb90_vtbl { FD_SLOTS_class_14652eb90 } __attribute__((packed))
 _Static_assert(sizeof(struct class_14652eb90_vtbl) == 208, "");
 #define FD_FIELDS_class_14652eb90 FD_FIELDS_class_14652e780
 struct class_14652eb90 { union { struct class_14652eb90_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14652eb90 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14652eb90) == 1040, "");
+_Static_assert(sizeof(struct class_14652eb90) == 1640, "");
 
+struct class_14652eb90;
 struct s_1400016d0_33;
 
 extern const uint8_t g_14652eb90[];
 
-void class_14652f230__vf1(uint64_t a1, uint32_t a2, uint64_t a3, struct s_1450caf90_0 *a4);
+struct class_14652eb90 *class_14652f230__vf1(uint64_t a1, uint32_t a2, uint64_t a3, struct s_1450caf90_0 *a4);
 
 #ifdef __cplusplus
 }

@@ -10,7 +10,7 @@ int32_t class_1462a9160::vf2(struct s_1400189b0_35 *a2)
     uint32_t v2, v5, v6, v7;
     struct s_14082a620_32 *v4;
 
-    if (__builtin_expect(!!(a2->f0x10_32 != 259), 1)) {
+    if (a2->f0x10_32 != 259) {
         return 0;
     }
     v1 = VCALL(a2, 57)(a2);

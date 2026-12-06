@@ -65,7 +65,7 @@ struct class_1462e68f0;
 struct s_1402452f0_33;
 struct s_140003340_34;
 
-void sub_1452ca210(struct class_14655ce30 *a1, struct s_1452ca210_1 *a2, uint32_t a3);
+uint64_t sub_1452ca210(struct class_14655ce30 *a1, struct s_1452ca210_1 *a2, uint32_t a3);
 void class_14655ce30__vf16(uint64_t a1, struct s_1452ca300_1 *a2);
 int8_t sub_1452ca400(uint32_t a1, struct s_1452ca400_1 *a2);
 uint64_t sub_1452ca440(struct class_1462e68f0 *a1);

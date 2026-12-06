@@ -6,18 +6,19 @@
 uint64_t sub_142e42940(struct s_142e42940_0 *a1)
 {
     int32_t v1;
-    uint64_t v2, v3, v4;
+    uint64_t v2, v3, v4, v5;
 
     v1 = a1->f0xb30_32;
     if (v1 < 1) {
         return 0;
     }
-    v2 = 0;
+    v2 = (int64_t)v1 * 44;
     v3 = 0;
+    v4 = 0;
     do {
-        v4 = v2 + 44;
-        v3 = (v3 & 0xffffffffffffff00) | (uint8_t)((uint8_t)v3 + (*(uint32_u *)((void *)a1 + v2 + 60) == 3));
-        v2 = v4;
-    } while ((uint64_t)((int64_t)v1 * 44) != v2);
-    return v3;
+        v5 = v3 + 44;
+        v4 = (v4 & 0xffffffffffffff00) | (uint8_t)((uint8_t)v4 + (*(uint32_u *)((void *)a1 + v3 + 60) == 3));
+        v3 = v5;
+    } while (v2 != v3);
+    return v4;
 }

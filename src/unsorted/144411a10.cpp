@@ -23,7 +23,7 @@ int32_t class_14660dc10::vf4(struct s_144411a10_1 *a2)
     if (v1 == NULL) {
         return v2;
     }
-    v3 = (struct s_144411a10_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
+    v3 = (struct s_144411a10_33 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v3 != NULL) {
         v4 = (void *)sub_140de5ee0(v3->f0x9c_32);
         if (v4 != NULL) {

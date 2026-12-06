@@ -75,19 +75,17 @@ int32_t sub_144ff0810(struct s_144ff0810_0 *a1, void *a2)
                 v3 = v5;
                 continue;
             }
-            if ((~v4 & 0x7f00) != 0) {
-                v6 = v4;
-            } else {
-                v6 = ((uint32_t)a1->f0x34_8 << 8) | (uint8_t)v4;
+            v6 = v4 & 0x8000;
+            if ((~v4 & 0x7f00) == 0) {
+                v4 = ((uint32_t)a1->f0x34_8 << 8) | (uint8_t)v4;
             }
-            return (v6 & 0xffff7fff) | (v4 & 0x8000);
+            return (v4 & 0xffff7fff) | v6;
         }
     }
     v4 = 0;
-    if ((~v4 & 0x7f00) != 0) {
-        v6 = v4;
-    } else {
-        v6 = ((uint32_t)a1->f0x34_8 << 8) | (uint8_t)v4;
+    v6 = v4 & 0x8000;
+    if ((~v4 & 0x7f00) == 0) {
+        v4 = ((uint32_t)a1->f0x34_8 << 8) | (uint8_t)v4;
     }
-    return (v6 & 0xffff7fff) | (v4 & 0x8000);
+    return (v4 & 0xffff7fff) | v6;
 }

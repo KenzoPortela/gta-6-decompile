@@ -31,8 +31,8 @@ struct s_1406d1880_0;
 struct s_140001550_33;
 struct s_1406d1880_0;
 
-uint64_t sub_1406d17d0(struct s_1406d17d0_0 *a1, struct s_1406d1880_0 *a2);
-uint64_t sub_1406d1850(struct s_1406d1850_0 *a1, uint16_t a2, struct s_1406d1880_0 *a3);
+void sub_1406d17d0(struct s_1406d17d0_0 *a1, struct s_1406d1880_0 *a2);
+void sub_1406d1850(struct s_1406d1850_0 *a1, uint16_t a2, struct s_1406d1880_0 *a3);
 struct s_1406d1880_0 *sub_1406d1880(struct s_1406d1880_0 *a1, struct s_1406d1880_1 *a2, float a3);
 struct s_1406d18b0_0 *sub_1406d18b0(struct s_1406d18b0_0 *a1, uint32_t a2);
 

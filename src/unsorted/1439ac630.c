@@ -18,7 +18,7 @@ int8_t sub_1439ac630(uint64_t a1, uint32_t a2, void *a3)
         *(uint128_t *)a3 = *(uint128_t *)((void *)v1 + 112);
         return 0;
     }
-    if ((uint8_t)VCALL(v1, 81)(v1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 81))(v1)   != 0) {
         sub_14006e840(VCALL(v1, 21)(v1), local_38, a2);
         if (*(uint8_t *)local_38 != 0) {
             v2 = *(uint32_u *)&local_38[4];

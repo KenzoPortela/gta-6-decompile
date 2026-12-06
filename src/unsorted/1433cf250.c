@@ -17,7 +17,7 @@
 #include "unsorted/1450563d0.h"
 #include "unsorted/145883d30.h"
 
-void sub_1433cf250(struct class_1463fba30 *a1)
+void sub_1433cf250(struct class_1463fba30 *a1, uint64_t a2)
 {
     struct s_1433cf250_33 *v1;
     struct s_1433cf250_34 *v2;
@@ -32,7 +32,7 @@ void sub_1433cf250(struct class_1463fba30 *a1)
         if (v2 != NULL) {
             v3 = (struct s_145883d30_0 *)sub_1450572a0(v2->f0x9c_32);
             if (v3 != NULL) {
-                sub_145883d30(v3);
+                sub_145883d30(v3, 1);
             }
             *(ptr_u *)local_30 = &local_38;
             *(ptr_u *)&local_30[8] = (void *)sub_1433cfcc0;

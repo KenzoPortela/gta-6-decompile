@@ -34,16 +34,16 @@ extern "C" {
 #define s_140d95960_38 s_14004a9e0_33
 #define s_140d95960_39 s_140014c20_0
 #define s_140d95960_41 s_1402c47a0_36
-#define s_140d95960_42 s_140096f50_41
+#define s_140d95960_42 s_140096f50_37
 #define s_140d95960_44 s_140001550_33
 #define s_140d95960_46 s_140049ac0_32
 #define s_140d95960_47 s_14004a9e0_33
 #define s_140d95960_48 s_1400aee10_36
-#define s_140d95960_49 s_140096f50_41
+#define s_140d95960_49 s_140096f50_37
 #define s_140d95960_52 s_14004a9e0_33
 #define s_140d95960_53 s_14004a9e0_33
 #define s_140d95960_54 s_14004a9e0_33
-#define s_140d95960_55 s_140096f50_45
+#define s_140d95960_55 s_140096f50_41
 #define s_140d95960_57 s_140707720_35
 #define s_140d95960_58 s_1400f3720_47
 #define s_140d95960_61 s_14004a9e0_33
@@ -51,7 +51,7 @@ extern "C" {
 #define s_140d96e50_33 s_140001440_34
 #define s_140d96e50_34 s_1400e7bc0_33
 #define s_140d96e50_36 s_140001550_33
-#define s_140d96e50_37 s_1400044d0_32
+#define s_140d96e50_37 s_1400044d0_16
 #define s_140d96ff0_1 s_14006be10_32
 #define s_140d96ff0_32 s_140001550_32
 #define s_140d96ff0_33 s_140003a10_33
@@ -76,13 +76,13 @@ extern "C" {
 #define s_140d976e0_35 s_14008e140_35
 #define s_140d976e0_36 s_140001550_33
 #define s_140d976e0_37 s_14000b5b0_32
-#define s_140d976e0_38 s_1400044d0_32
-#define s_140d976e0_39 s_140096f50_41
-#define s_140d976e0_40 s_140003ab0_36
+#define s_140d976e0_38 s_1400044d0_16
+#define s_140d976e0_39 s_140096f50_37
+#define s_140d976e0_40 s_140001140_32
 #define s_140d976e0_41 s_1402cc570_33
-#define s_140d976e0_42 s_140096f50_41
-#define s_140d976e0_44 s_140003ab0_36
-#define s_140d976e0_46 s_140096f50_41
+#define s_140d976e0_42 s_140096f50_37
+#define s_140d976e0_44 s_140001140_32
+#define s_140d976e0_46 s_140096f50_37
 #define s_140d976e0_50 s_1405ff5b0_37
 #define s_140d976e0_52 s_140d976e0_51
 #define s_140d976e0_53 s_1400bd5f0_0
@@ -103,6 +103,7 @@ extern "C" {
 #define s_140d99730_38 s_140005d90_32
 #define s_140d99730_39 s_140006c10_32
 #define s_140d99730_40 s_140014250_35
+#define s_140d99e10_16 s_14001cf20_0
 #define s_140d99e10_32 s_14001cf20_0
 
 #define FD_SLOTS_class_1461f7bf8 \
@@ -395,7 +396,7 @@ extern uint64_t g_14aad4518;
 
 void sub_140d95330(void);
 void sub_140d95680(struct s_140d95680_0 *a1);
-uint64_t sub_140d957a0(struct s_140d957a0_0 *a1);
+void sub_140d957a0(struct s_140d957a0_0 *a1);
 struct s_140d95900_0 *sub_140d95900(struct s_140d95900_0 *a1, void *a2);
 int32_t sub_140d95960(struct s_140d95960_0 *a1);
 void *sub_140d96d90(uint32_t a1, void *a2, uint32_t a3);

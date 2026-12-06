@@ -18,7 +18,7 @@ int8_t sub_141a16110(struct s_141a16110_0 *a1)
 
     v1 = (void *)a1->f0xe0_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 2)(v1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 2))(v1)   == 0) {
             return 0;
         }
     }

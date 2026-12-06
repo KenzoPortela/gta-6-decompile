@@ -23,7 +23,7 @@ struct class_14671d150;
 
 extern const uint8_t g_14671d150[];
 
-void sub_144ca57f0(void);
+struct class_14671d150 *sub_144ca57f0(void);
 void sub_144ca5820(uint64_t a1, struct class_14671d150 *a2);
 struct class_14659e650 *class_14671d150__vf1(void);
 

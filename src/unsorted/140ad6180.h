@@ -28,11 +28,11 @@ struct s_140ad6180_0;
 struct s_14007c4d0_32;
 struct s_140ad6180_0;
 
-void sub_140ad6180(struct s_140ad6180_0 *a1, int32_t a2, uint32_t a3);
-void sub_140ad61e0(struct s_140ad61e0_0 *a1);
-void sub_140ad6200(struct s_140ad6200_0 *a1, struct s_140ad6200_1 *a2);
+int32_t sub_140ad6180(struct s_140ad6180_0 *a1, int32_t a2, uint32_t a3);
+int8_t sub_140ad61e0(struct s_140ad61e0_0 *a1);
+uint64_t sub_140ad6200(struct s_140ad6200_0 *a1, struct s_140ad6200_1 *a2);
 int8_t sub_140ad63c0(uint32_t a1, void *a2);
-void sub_140ad63d0(struct s_140ad63d0_0 *a1);
+int8_t sub_140ad63d0(struct s_140ad63d0_0 *a1);
 
 #ifdef __cplusplus
 }

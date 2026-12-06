@@ -3,27 +3,26 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_14493e940_34 s_1407f4f10_0
-#define s_14493e940_33 s_140096f50_41
-#define s_14493e940_35 s_14001de10_33
-#define s_14493e940_36 s_140f6c490_2
-#define s_14493e940_37 s_14001de10_33
-#define s_14493e940_38 s_14029af50_1
-#define s_14493e940_40 s_14001de10_33
-#define s_14493e940_41 s_14039dc10_71
+#define s_14493e940_33 s_140096f50_37
+#define s_14493e940_34 s_14001de10_33
+#define s_14493e940_35 s_140f6c490_2
+#define s_14493e940_36 s_14001de10_33
+#define s_14493e940_37 s_14029af50_1
+#define s_14493e940_39 s_14001de10_33
+#define s_14493e940_40 s_14039dc10_71
+#define s_14493e940_41 s_14001de10_33
 #define s_14493e940_42 s_14001de10_33
-#define s_14493e940_43 s_14001de10_33
-#define s_14493e940_44 s_14039dc10_71
-#define s_14493e940_45 s_14001de10_33
-#define s_14493e940_46 s_14039dc10_72
-#define s_14493e940_47 s_140014250_35
-#define s_14493e940_48 s_1404b09f0_33
-#define s_14493e940_49 s_14001de10_33
-#define s_14493e940_50 s_140f6c490_2
-#define s_14493e940_51 s_140096f50_198
-#define s_14493e940_52 s_14001de10_33
-#define s_14493e940_53 s_14029af50_1
-#define s_14493e940_54 s_140096f50_198
+#define s_14493e940_43 s_14039dc10_71
+#define s_14493e940_44 s_14001de10_33
+#define s_14493e940_45 s_14039dc10_72
+#define s_14493e940_46 s_140014250_35
+#define s_14493e940_47 s_1404b09f0_33
+#define s_14493e940_48 s_14001de10_33
+#define s_14493e940_49 s_140f6c490_2
+#define s_14493e940_50 s_140096f50_193
+#define s_14493e940_51 s_14001de10_33
+#define s_14493e940_52 s_14029af50_1
+#define s_14493e940_53 s_140096f50_193
 #define s_14493f430_2 s_140014c20_0
 #define s_14493f430_32 s_14001de10_33
 #define s_14493f430_33 s_14029af50_1
@@ -33,7 +32,7 @@ struct s_14493e940_32 {
     uint64_t f0x38_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14493e940_32) == 64, "");
-struct s_14493e940_39 {
+struct s_14493e940_38 {
     uint8_t _pad_0x0[24];
     union { uint32_t f0x18_32; float f0x18_f32; };
     uint32_t f0x1c_32;
@@ -57,7 +56,7 @@ struct s_14493e940_39 {
     uint32_t f0x110_32;
     uint32_t f0x114_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14493e940_39) == 280, "");
+_Static_assert(sizeof(struct s_14493e940_38) == 280, "");
 struct s_14493f430_1 {
     uint8_t _pad_0x0[15152];
     uint64_t f0x3b30_64;

@@ -10,21 +10,27 @@
 #include "unsorted/144e8b4f0.h"
 #include "unsorted/144fbbe70.h"
 
-void class_146535930::vf164(int16_t a2, uint8_t a3)
+uint64_t class_146535930::vf164(int16_t a2, uint8_t a3)
 {
-    __unknown("unlifted vcvtph2ps",   *(uint16_u *)(*(uint64_u *)(this->f0x1a8_64 + 32) + (int64_t)a2 * 112 + 86));
-    if (a3 == 0) {
-        sub_1410e60f0(this, (uint16_t)a2);
+    uint16_t v1;
+    uint64_t v2;
+
+    v1 = *(uint16_u *)(*(uint64_u *)(this->f0x1a8_64 + 32) + (int64_t)a2 * 112 + 86);
+    __unknown("unlifted vcvtph2ps",   v1);
+    if (a3 != 0) {
+        v2 = v1;
+    } else {
+        v2 = sub_1410e60f0(this, (uint16_t)a2);
     }
-    return;
+    return v2;
 }
 
-void sub_1410e60f0(struct class_146535930 *a1, uint16_t a2)
+uint64_t sub_1410e60f0(struct class_146535930 *a1, uint16_t a2)
 {
-    sub_1410e6100(a1, a2); return;
+    return sub_1410e6100(a1, a2);
 }
 
-float sub_1410e6100(struct class_146535930 *a1, uint16_t a2)
+void sub_1410e6100(struct class_146535930 *a1, uint16_t a2)
 {
     struct s_1410e6100_32 *v1;
     void *v2;
@@ -33,37 +39,37 @@ float sub_1410e6100(struct class_146535930 *a1, uint16_t a2)
     uint32_t v5;
 
     if (a2 == 0xffff) {
-        return 1.0f;
+        return;
     }
     v1 = (struct s_1410e6100_32 *)a1->f0x48_64;
     if (((v1 == NULL) | ((a1->f0x154_8 & 1) == 0)) != 0) {
-        return 1.0f;
+        return;
     }
     if (v1->f0xc0_16 != 12) {
         v2 = (void *)sub_144e3bfa0(v1);
         v3 = (struct s_1410e6100_35 *)sub_144e8f430(v2, *(uint32_u *)&g_149dc628c);
         if (v3 == NULL) {
-            return 1.0f;
+            return;
         }
         if (v3->f0x12_8 != 0) {
-            return 1.0f;
+            return;
         }
     } else {
         v4 = (struct s_1410e6100_33 *)sub_144fbbe70(v1->f0x9c_32);
         if (v4 == NULL) {
-            return 1.0f;
+            return;
         }
         v5 = (uint32_t)sub_140f46e20(a1, v4, a2);
         if (v5 == 0) {
-            return 0.0f;
+            return;
         }
         if (v5 != 1) {
             if ((*(uint32_u *)(v4->f0x40_64 + 52) & 0x202000) == 8192) {
-                return 1.0f;
+                return;
             }
         } else if ((*(uint32_u *)(v4->f0x40_64 + 52) & 0x210000) == 0x10000) {
-            return 1.0f;
+            return;
         }
     }
-    return 0.0f;
+    return;
 }

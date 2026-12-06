@@ -7,5 +7,5 @@
 
 void class_14633eec0::vf3(struct s_14000a5e0_0 *a2)
 {
-    sub_145290d30(((struct s_1400016d0_33 *)(a2->f0x8_64)), this->f0x8_32); return;
+    sub_145290d30(a2->f0x8_64, this->f0x8_32); return;
 }

@@ -13,10 +13,10 @@ void sub_1413b4310(struct s_1413b4310_0 *a1, uint32_t a2)
 
     if (a1->f0x30_32 != a2) {
         a1->f0x30_32 = a2;
-        v1 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+        v1 = *(ptr_u *)&g_14ab7f658;
         ((struct class_146247250 *)((struct class_146247250 *)local_d8))->ctor(a1->f0x28_64, a1->f0x0_32, a2);
         v1->vt->vf1(v1, local_d8, 0, a2);
-        class_146209880__dtor((struct class_146209880 *)local_d8);
+        ((struct class_146209880 *)((struct class_146209880 *)local_d8))->dtor();
     }
     return;
 }

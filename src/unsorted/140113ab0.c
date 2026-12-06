@@ -19,7 +19,7 @@ int8_t sub_140113ab0(struct s_140493a30_0 *a1, struct s_140113ab0_1 *a2, uint8_t
     if (v1 != NULL) {
         v2 = (struct s_140113ab0_33 *)sub_144fce000(v1->f0x14_32);
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 3)(v2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2)   != 0) {
                 v3 = sub_144fcdfb0(v2->f0x88_32);
                 v4 = sub_1452a8db0(a2, a1, a3);
                 return (v3 == v4) & (v3 != 0);

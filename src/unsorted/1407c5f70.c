@@ -9,7 +9,7 @@
 #include "unsorted/142098ef0.h"
 #include "unsorted/143345820.h"
 
-void sub_1407c5f70(struct s_1407c5f70_0 *a1)
+int8_t sub_1407c5f70(struct s_1407c5f70_0 *a1)
 {
     struct s_1407c5f70_32 *v1;
     uint64_t v2, v4, v5, v7, v8, v9;
@@ -44,7 +44,7 @@ void sub_1407c5f70(struct s_1407c5f70_0 *a1)
     }
     v9 = sub_1407c6060(v3->f0x10_64, v6);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v9;
-    return;
+    return v9;
 }
 
 uint64_t sub_1407c6060(uint64_t a1, struct s_1407c6060_1 *a2)
@@ -115,11 +115,13 @@ uint64_t sub_1407c6060(uint64_t a1, struct s_1407c6060_1 *a2)
     v2 = (struct s_1407c6060_32 *)(a1 & 0xfffffffffffffff8);
     if (((uint32_t)a1 & 3) != 1) {
         if ((v2->f0x6c_8 & 0x20) == 0) {
-            return sub_1407c62b0(v2, &g_14abc4750);
+            v3 = (struct s_1407c6060_33 *)&g_14abc4750;
+            return sub_1407c62b0(v2, v3);
         }
         v17 = v2->f0x68_32;
         if (v17 == 0 || v2->f0x34_32 != 0x8000005b) {
-            return sub_1407c62b0(v2, &g_14abc4750);
+            v3 = (struct s_1407c6060_33 *)&g_14abc4750;
+            return sub_1407c62b0(v2, v3);
         }
         v18 = (struct s_1407c6060_34 *)v2->f0x50_64;
         v19 = (uint32_t)sub_142098ef0(v18->f0xf0_64, v17);
@@ -152,7 +154,9 @@ uint64_t sub_1407c6060(uint64_t a1, struct s_1407c6060_1 *a2)
                 }
             }
         }
-        return sub_1407c62b0(v2, v1 & 0xfffffffffffffff8);
+        v3 = (struct s_1407c6060_33 *)(v1 & 0xfffffffffffffff8);
+        return sub_1407c62b0(v2, v3);
     }
-    return sub_1407c62b0(v2, v1 & 0xfffffffffffffff8);
+    v3 = (struct s_1407c6060_33 *)(v1 & 0xfffffffffffffff8);
+    return sub_1407c62b0(v2, v3);
 }

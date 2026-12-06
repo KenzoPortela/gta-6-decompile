@@ -10,7 +10,7 @@
 #include "unsorted/144e74ba0.h"
 #include "unsorted/145f03fc0.h"
 
-void class_14664c390__vf4(void)
+uint64_t class_14664c390__vf4(void)
 {
     void *v1;
     uint64_t v2;
@@ -18,9 +18,9 @@ void class_14664c390__vf4(void)
     v1 = (void *)sub_144e76200();
     v2 = *(uint64_u *)(*(uint64_u *)v1 + 208);
     if (v2 != (uint64_t)class_1465adf70__vf30) {
-        ((fn_t)v2)(v1); return;
+        return ((fn_t)v2)(v1);
     }
-    sub_1450162e0(sub_144e761d0()); return;
+    return sub_1450162e0(sub_144e761d0(192));
 }
 
 int8_t sub_1450162e0(struct s_1450162e0_0 *a1)

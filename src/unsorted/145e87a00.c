@@ -20,7 +20,7 @@ uint64_t sub_145e87a00(void *a1)
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v2 = (uint8_t)VCALL(v1, 3)(v1, 0x2e032780)   != 0 ? v1 : 0;
+        v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1, 0x2e032780)   != 0 ? v1 : 0;
     }
     return v2;
 }

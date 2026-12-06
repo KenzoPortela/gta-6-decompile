@@ -17,7 +17,7 @@ struct s_140058f30_0;
 struct s_140058f30_0;
 
 void sub_145a84fd0(uint32_t a1);
-struct s_145a85210_0 *sub_145a85210(struct s_145a85210_0 *a1, struct s_145a85270_1 *a2, uint64_t a3);
+struct s_145a85210_0 *sub_145a85210(struct s_145a85210_0 *a1, struct s_145a85270_1 *a2);
 void sub_145a85270(struct s_145a85270_0 *a1, struct s_145a85270_1 *a2);
 void sub_145a85310(struct s_145a85310_0 *a1, uint32_t a2);
 

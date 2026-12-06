@@ -4,7 +4,7 @@
 
 float sub_143b707c0(int32_t a1, void *a2, int32_t a3)
 {
-    uint64_t v1, v2, v3;
+    uint64_t v1, v2, v3, v4, v5;
 
     if (a1 < 1) {
         return 1.0f;
@@ -13,15 +13,17 @@ float sub_143b707c0(int32_t a1, void *a2, int32_t a3)
         return 1.0f;
     }
     v1 = (uint32_t)a1;
-    v2 = 0xffffffffffffffff;
+    v2 = 1 - v1;
+    v3 = v1 - 1;
+    v4 = 0xffffffffffffffff;
     for (;;) {
-        if (1 - v1 + v2 == -1) {
-            v3 = v1 - 1;
+        if (v2 + v4 == -1) {
+            v5 = v3;
             break;
         }
-        v3 = v2 + 1;
-        if (*(int32_u *)(a2 + (v2 << 3) + 16) >= a3) break;
-        v2 = v3;
+        v5 = v4 + 1;
+        if (*(int32_u *)(a2 + (v4 << 3) + 16) >= a3) break;
+        v4 = v5;
     }
-    return *(float_u *)(a2 + (v3 << 3) + 4);
+    return *(float_u *)(a2 + (v5 << 3) + 4);
 }

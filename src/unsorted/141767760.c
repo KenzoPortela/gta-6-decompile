@@ -12,9 +12,9 @@ uint64_t sub_141767760(struct s_141767760_0 *a1)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v32;
-    uint64_t v26, v38;
-    float v27, v28, v31, v36;
-    uint8_t v29, v33, v35, v37;
+    uint64_t v26, v39;
+    float v27, v28, v31, v37;
+    uint8_t v29, v33, v35, v36, v38;
     bool v30;
     int8_t v34;
     uint128_t local_248;
@@ -94,21 +94,22 @@ uint64_t sub_141767760(struct s_141767760_0 *a1)
     v34 = v33 << 4;
     *(uint8_t *)&local_228[384] = (v34 & 0x30) | (*(uint8_t *)&local_228[384] & 0xcf);
     *(uint128_t *)&local_228[16] = *(uint128_t *)((void *)a1 + 48);
-    v35 = ((v33 >> 1) & 0x20) | ((((int8_t)v33 < 0) & (a1->f0xa8_32 == 0)) << 4) | (((v33 >> 2) & 0xf) | ((v29 & 0x80) | (v30 << 6)));
-    *(uint8_t *)&local_228[385] = v35;
+    v35 = (((int8_t)v33 < 0) & (a1->f0xa8_32 == 0)) << 4;
+    v36 = ((v33 >> 1) & 0x20) | v35 | (((v33 >> 2) & 0xf) | ((v29 & 0x80) | (v30 << 6)));
+    *(uint8_t *)&local_228[385] = v36;
     *(uint32_u *)&local_228[316] = a1->f0xc8_32;
-    if ((uint8_t)sub_145d9b640(a1->f0x50_64) != 0) {
-        v36 = *(float_u *)&g_1499a3c78;
-        v37 = (v35 & 0xfd) | ((*(uint8_t *)&g_1499a3c88 << 1) & (v34 >> 7));
-        *(uint8_t *)&local_228[385] = v37;
-        if (v36 != 1.0f) {
-            *(uint8_t *)&local_228[385] = v37 | 0x40;
-            *(float_u *)&local_228[124] = v31 * v36;
+    if ((uint8_t)sub_145d9b640(a1->f0x50_64, v35)   != 0) {
+        v37 = *(float_u *)&g_1499a3c78;
+        v38 = (v36 & 0xfd) | ((*(uint8_t *)&g_1499a3c88 << 1) & (v34 >> 7));
+        *(uint8_t *)&local_228[385] = v38;
+        if (v37 != 1.0f) {
+            *(uint8_t *)&local_228[385] = v38 | 0x40;
+            *(float_u *)&local_228[124] = v31 * v37;
         }
         *(float_u *)&local_228[200] = v27 * *(float_u *)&g_1499a3c84;
         *(uint64_u *)&local_228[112] = v_fmul32x4((uint128_t)v26, (uint128_t)*(uint64_u *)&g_1499a3c7c);
     }
-    v38 = sub_141bfa3d0(local_228);
+    v39 = sub_141bfa3d0(local_228);
     sub_141181db0(*(uint32_u *)&local_228[28]);
-    return v38;
+    return v39;
 }

@@ -20,9 +20,11 @@ struct class_1465cea00 * deleting_dtor(uint32_t a2); uint64_t vf3(struct s_14021
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465cea00) == 56, "");
 
+struct class_1465cea00;
+
 extern const uint8_t g_1465cea00[];
 
-void sub_1442bbac0(void);
+struct class_1465cea00 *sub_1442bbac0(void);
 
 #ifdef __cplusplus
 }

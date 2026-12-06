@@ -887,7 +887,7 @@ void sub_143fb6450(struct s_14179e3c0_0 *a1);
 void sub_143fb6460(struct s_143fba6f0_0 *a1);
 void sub_143fb6470(struct s_14179e3c0_0 *a1);
 int8_t sub_143fb6480(void);
-void sub_143fb6490(void);
+int8_t sub_143fb6490(void);
 void sub_143fb64a0(struct s_14179e3c0_0 *a1);
 void sub_143fb64b0(struct s_143fb8ad0_0 *a1);
 void sub_143fb64c0(struct s_143fb8270_0 *a1);

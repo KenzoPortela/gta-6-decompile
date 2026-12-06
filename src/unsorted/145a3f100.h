@@ -12,7 +12,7 @@ struct class_14659d310;
 
 extern const uint8_t g_14659d310[];
 
-void class_14659d2d0__vf7(uint64_t a1, void *a2);
+uint64_t class_14659d2d0__vf7(uint64_t a1, void *a2);
 uint64_t sub_145a3f130(void *a1);
 
 #ifdef __cplusplus

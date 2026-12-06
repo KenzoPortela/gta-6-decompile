@@ -14,6 +14,8 @@ struct class_146306c50;
 struct s_140c9ef60_32;
 struct s_140dda4f0_34;
 
+extern const uint8_t g_146751904[];
+
 
 #ifdef __cplusplus
 }

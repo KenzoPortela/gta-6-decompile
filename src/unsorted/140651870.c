@@ -25,10 +25,10 @@
 void sub_140651870(struct s_140651870_0 *a1)
 {
     struct s_140651870_32 *v1;
-    uint128_t v2;
+    uint128_t v2, v26;
     bool v3;
-    uint64_t v4, v16, v18, v25;
-    void *v5, *v6, *v11, *v24, *v26;
+    uint64_t v4, v16, v18, v25, v27;
+    void *v5, *v6, *v11, *v24, *v28;
     struct s_14128acf0_0 *v7;
     struct s_140651870_33 *v8;
     struct s_140651870_34 *v9;
@@ -151,12 +151,14 @@ L_b21:
     v23 = v20->f0x9a_16;
     if (v23 != 0) {
         v24 = (void *)v20->f0x88_64;
-        v25 = 0;
+        v25 = (uint32_t)v23 << 4;
+        v26 = insert128(u128(0x10000, 0x10000), v16, 64, 64);
+        v27 = 0;
         do {
-            v26 = v24 + v25;
-            *(uint128_u *)v26 = insert128(u128(0x10000, 0x10000), v16, 64, 64) | *(uint128_u *)v26;
-            v25 = v25 + 16;
-        } while ((uint32_t)v23 << 4 != v25);
+            v28 = v24 + v27;
+            *(uint128_u *)v28 = v26 | *(uint128_u *)v28;
+            v27 = v27 + 16;
+        } while (v25 != v27);
     }
     sub_140d0edd0(a1, 28);
     return;

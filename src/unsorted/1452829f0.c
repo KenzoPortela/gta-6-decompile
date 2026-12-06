@@ -4,10 +4,10 @@
 
 float sub_1452829f0(void *a1, uint16_t a2)
 {
-    uint128_t v1, v2, v6, v7;
-    uint64_t v3;
-    float v4;
-    void *v5;
+    uint128_t v1, v2, v7, v8;
+    uint64_t v3, v4;
+    float v5;
+    void *v6;
     uint128_t local_88;
     uint128_t local_78;
     uint128_t local_68;
@@ -16,19 +16,20 @@ float sub_1452829f0(void *a1, uint16_t a2)
         v1 = 0;
     } else {
         v2 = *(uint64_u *)a1;
-        v3 = 16;
-        v4 = 0.0f;
+        v3 = (uint64_t)((uint32_t)a2 - 1) << 4;
+        v4 = 16;
+        v5 = 0.0f;
         do {
-            v5 = a1 + v3;
-            v6 = *(uint64_u *)(v5 + 16);
-            local_78 = *(uint64_u *)v5;
+            v6 = a1 + v4;
+            v7 = *(uint64_u *)(v6 + 16);
+            local_78 = *(uint64_u *)v6;
             local_68 = v2;
-            local_88 = v6;
-            v7 = sub_145282ac0(&local_68, &local_78, &local_88);
-            v4 = as_f32((uint32_t)v7) + v4;
-            v3 = v3 + 16;
-        } while ((uint64_t)((uint32_t)a2 - 1) << 4 != v3);
-        v1 = insert128(v7, as_u32(v4 * 0.5f), 0, 32);
+            local_88 = v7;
+            v8 = sub_145282ac0(&local_68, &local_78, &local_88);
+            v5 = as_f32((uint32_t)v8) + v5;
+            v4 = v4 + 16;
+        } while (v3 != v4);
+        v1 = insert128(v8, as_u32(v5 * 0.5f), 0, 32);
     }
     return f32_max_x86(as_f32((uint32_t)(v1 ^ u128(0x8000000080000000, 0x8000000080000000))), as_f32((uint32_t)v1));
 }

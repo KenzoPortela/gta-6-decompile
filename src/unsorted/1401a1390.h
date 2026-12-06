@@ -85,7 +85,7 @@ struct s_1401a14c0_0;
 
 void sub_1401a1390(struct s_1401a1390_0 *a1);
 void sub_1401a1480(struct s_1401a1490_0 *a1);
-int32_t sub_1401a1490(struct s_1401a1490_0 *a1);
+void sub_1401a1490(struct s_1401a1490_0 *a1);
 void sub_1401a14c0(struct s_1401a14c0_0 *a1);
 
 #ifdef __cplusplus

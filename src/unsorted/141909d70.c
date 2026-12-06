@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/141909d70.h"
 #include "unsorted/140004b40.h"
-#include "unsorted/140040480.h"
 #include "unsorted/1407e9c50.h"
 #include "unsorted/140873750.h"
 #include "unsorted/144d9dab0.h"
@@ -10,7 +9,7 @@
 #include "unsorted/1454a5030.h"
 #include "unsorted/1456f8050.h"
 
-uint64_t sub_141909d70(struct class_1461fd2b0 *a1, uint32_t a2)
+void sub_141909d70(struct class_1461fd2b0 *a1, uint32_t a2)
 {
     uint32_t v1, v2, v3, v7;
     uint64_t v4, v10;
@@ -18,7 +17,6 @@ uint64_t sub_141909d70(struct class_1461fd2b0 *a1, uint32_t a2)
     struct s_141909d70_33 *v6;
     struct s_141909d70_34 *v8;
     struct s_141909d70_35 *v9;
-    struct s_141909d70_39 *v11;
 
     v1 = a2 & 0x1ff;
     v2 = a2 >> 9;
@@ -47,11 +45,9 @@ uint64_t sub_141909d70(struct class_1461fd2b0 *a1, uint32_t a2)
     }
     if (v9 != NULL) {
         sub_141909ec0(v9, a2);
-        v11 = (struct s_141909d70_39 *)v9->f0xe0_64;
-        v11->f0x24_32 = v10;
-        v10 = (uint64_t)v11;
+        *(uint32_u *)(v9->f0xe0_64 + 36) = v10;
     }
-    return v10;
+    return;
 }
 
 void sub_141909ec0(struct s_141909ec0_0 *a1, uint32_t a2)

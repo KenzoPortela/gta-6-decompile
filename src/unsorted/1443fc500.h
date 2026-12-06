@@ -41,7 +41,7 @@ struct s_14004dc20_0;
 extern const uint8_t g_1465fce70[];
 extern uint64_t g_146d17910;
 
-void sub_1443fc500(void);
+struct class_1465fce70 *sub_1443fc500(void);
 void sub_1443fc530(uint64_t a1, struct class_1465fce70 *a2);
 int8_t class_1465fce70__vf1(uint64_t a1, uint32_t a2);
 void *class_1465fce70__vf2(uint64_t a1, void *a2);

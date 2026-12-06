@@ -12,19 +12,21 @@
 
 uint64_t sub_144b85880(struct s_144b85880_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v3;
+    void *v2;
     uint8_t local_28[16];
 
     v1 = sub_144d9f7c0(a2);
     if (v1 != 0) {
         if (a1->f0x3c0_64 == 0) {
+            v2 = (void *)(v1 + 8144);
             a1->f0x3c0_64 = 0;
             sub_144b85aa0(a1, (void *)a1 + 960);
             a1->f0x3b8_64 = (uint64_t)a1;
-            v2 = a1->f0x3b8_64;
+            v3 = a1->f0x3b8_64;
             *(uint64_u *)&local_28[8] = a1->f0x3c0_64;
-            *(uint64_u *)local_28 = v2;
-            v1 = sub_140d6b1e0(v1 + 8144, local_28);
+            *(uint64_u *)local_28 = v3;
+            v1 = sub_140d6b1e0(v2, local_28);
         }
     }
     return v1;

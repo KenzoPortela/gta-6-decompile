@@ -56,7 +56,7 @@ struct s_1450e0060_0;
 
 void sub_1450dfb70(struct s_1450dfb70_0 *a1);
 void sub_1450dfc80(struct class_14647c600 *a1);
-void class_14647c600__vf7(struct class_14647c600 *self);
+int32_t class_14647c600__vf7(struct class_14647c600 *self);
 int8_t sub_1450dfd50(struct class_14647c600 *a1);
 void class_14647f7a0__vf9(struct class_14647f7a0 *self);
 void class_14647f600__vf9(struct class_14647f600 *self);

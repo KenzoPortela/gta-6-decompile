@@ -5,14 +5,14 @@
 #include "unsorted/1413042a0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1425e56d0(void *a1, void *a2)
+int32_t sub_1425e56d0(void *a1, void *a2)
 {
-    sub_1425e5700(1, *(uint32_u *)a1, *(uint32_u *)a2); return;
+    return sub_1425e5700(1, *(uint32_u *)a1, *(uint32_u *)a2);
 }
 
-void sub_1425e56f0(void *a1, void *a2)
+int32_t sub_1425e56f0(void *a1, void *a2)
 {
-    sub_1425e5700(0, *(uint32_u *)a1, *(uint32_u *)a2); return;
+    return sub_1425e5700(0, *(uint32_u *)a1, *(uint32_u *)a2);
 }
 
 int32_t sub_1425e5700(uint32_t a1, uint32_t a2, uint32_t a3)

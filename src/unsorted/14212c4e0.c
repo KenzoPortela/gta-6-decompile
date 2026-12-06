@@ -5,7 +5,7 @@
 #include "unsorted/1404c2f00.h"
 #include "unsorted/144e4cd10.h"
 
-void sub_14212c4e0(struct class_1466985d0 *a1)
+uint64_t sub_14212c4e0(struct class_1466985d0 *a1)
 {
     uint128_t v1;
 
@@ -14,5 +14,5 @@ void sub_14212c4e0(struct class_1466985d0 *a1)
     } else {
         v1 = 0;
     }
-    sub_144e4df00(sub_14036ec00(a1->f0x10_64), 0x1d88c273, v1); return;
+    return sub_144e4df00(sub_14036ec00(a1->f0x10_64), 0x1d88c273, v1);
 }

@@ -51,7 +51,7 @@ void *sub_1454b91b0(void *a1, uint8_t a2)
         local_88 = *(uint128_t *)(a1 + 112);
         sub_144dc3790(&local_88, &local_78);
         v8 = v_fsub32x4(local_78, local_98);
-        ((void * (*)(FD_ANYARGS))sub_140d141a0)(v6, 0,   &v9);
+        sub_140d141a0(v6, 0,   &v9);
         if ((a2 & 2) == 0) {
             return v6;
         }

@@ -5,7 +5,7 @@
 #include "unsorted/14066ca40.h"
 #include "unsorted/1454fd370.h"
 
-uint64_t sub_1411684a0(struct s_1411684a0_0 *a1, int32_t a2, struct s_1411684a0_2 *a3)
+void sub_1411684a0(struct s_1411684a0_0 *a1, int32_t a2, struct s_1411684a0_2 *a3)
 {
     struct s_1411684a0_32 *v1;
     void *v2;
@@ -16,7 +16,7 @@ uint64_t sub_1411684a0(struct s_1411684a0_0 *a1, int32_t a2, struct s_1411684a0_
 
     v1 = (struct s_1411684a0_32 *)a3->f0x10_64;
     if ((int32_t)v1->f0x44_32 > 0) {
-        return (uint64_t)v1;
+        return;
     }
     v2 = (void *)a1 + (int64_t)a2 * 112;
     *(ptr_u *)(v2 + 96) = a3;
@@ -31,15 +31,13 @@ uint64_t sub_1411684a0(struct s_1411684a0_0 *a1, int32_t a2, struct s_1411684a0_
     v6 = f32_to_i64_trunc(v3 * v3);
     a1->f0x454_32 = v4 <= v6 ? v6 : v4;
     a1->f0x458_32 = v5 < v6 ? v5 : v6;
-    v1 = (struct s_1411684a0_32 *)a3->f0x10_64;
-    v7 = v1->f0x40_f32;
+    v7 = *(float_u *)(a3->f0x10_64 + 64);
     if (v7 != 0.0f) {
         v8 = *(uint32_u *)(v2 + 164);
         if (v8 != 0xf225a922 && v8 != 0x232d2b5f) {
-            return v8;
+            return;
         }
-        v1 = (struct s_1411684a0_32 *)(uint64_t)v8;
     }
     a1->f0x4a9_8 = a1->f0x4a9_8 & 0xef;
-    return (uint64_t)v1;
+    return;
 }

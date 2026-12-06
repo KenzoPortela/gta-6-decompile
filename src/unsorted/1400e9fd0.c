@@ -10,8 +10,8 @@
 void sub_1400e9fd0(struct s_1400e9fd0_0 *a1)
 {
     uint32_t v1;
-    uint64_t v2, v5, v6, v9, v10, v11;
-    void *v3, *v4, *v8;
+    uint64_t v2, v5, v6, v9, v11, v12;
+    void *v3, *v4, *v8, *v10;
     struct s_14017dc60_0 *v7;
 
     if (a1->f0xea_8 != 1) {
@@ -63,11 +63,12 @@ void sub_1400e9fd0(struct s_1400e9fd0_0 *a1)
             v4 = v8 - 16;
             v9 = *(uint64_u *)v4;
             if (v9 != 0) {
-                v10 = v9 * 240;
+                v10 = v8 - 240;
+                v11 = v9 * 240;
                 do {
-                    sub_1400e9fd0(v8 - 240 + v10);
-                    v10 = v10 - 240;
-                } while (v10 != 0);
+                    sub_1400e9fd0(v10 + v11);
+                    v11 = v11 - 240;
+                } while (v11 != 0);
             }
             break;
         default:
@@ -81,9 +82,9 @@ void sub_1400e9fd0(struct s_1400e9fd0_0 *a1)
         sub_144d9c130(v2); return;
     }
 L_b3:
-    v11 = a1->f0xc0_64;
-    if (v11 != 0) {
-        sub_144d9c130(v11);
+    v12 = a1->f0xc0_64;
+    if (v12 != 0) {
+        sub_144d9c130(v12);
     }
     v2 = a1->f0xd8_64;
     if (v2 != 0) {

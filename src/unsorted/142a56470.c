@@ -4,7 +4,7 @@
 #include "unsorted/140591410.h"
 #include "unsorted/14127ac00.h"
 
-void sub_142a56470(void *a1, void *a2)
+uint64_t sub_142a56470(void *a1, void *a2)
 {
     uint64_t v1, v2, v4, v5, v8;
     struct s_14127ac00_0 *v3;
@@ -31,6 +31,5 @@ void sub_142a56470(void *a1, void *a2)
     *(uint32_u *)local_60 = v7;
     *(uint16_u *)&local_58[4] = v6;
     *(uint16_u *)&local_60[4] = *(uint16_u *)&local_50[4];
-    sub_140592930(v3, v4, (uint32_t)v5, local_60, v8, v1, (uint8_t)v2, local_58);
-    return;
+    return sub_140592930(v3, v4, (uint32_t)v5, local_60, v8, v1, (uint8_t)v2, local_58);
 }

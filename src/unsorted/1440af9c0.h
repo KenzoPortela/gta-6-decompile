@@ -44,7 +44,7 @@ void sub_1440af9e0(uint64_t a1, struct s_1440af9e0_1 *a2);
 void sub_1440afa10(uint64_t a1, struct s_145a8abe0_0 *a2);
 int8_t sub_1440afa30(struct s_1440afa30_0 *a1);
 float sub_1440afad0(uint64_t a1);
-float sub_1440afb10(uint64_t a1);
+void sub_1440afb10(uint64_t a1);
 
 #ifdef __cplusplus
 }

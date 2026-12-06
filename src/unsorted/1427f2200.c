@@ -10,6 +10,7 @@ uint64_t sub_1427f2200(struct s_1427f2200_0 *a1)
     struct s_1427f2200_32 *v1;
     uint64_t v2, v3, v4, v5;
     bool v6;
+    uint32_t v7;
     uint8_t local_1c[4];
 
     v1 = (struct s_1427f2200_32 *)a1->f0x50_64;
@@ -21,12 +22,11 @@ uint64_t sub_1427f2200(struct s_1427f2200_0 *a1)
         if (v2 != v3) {
             VCALL(v1, 7)(v1);
             v4 = sub_144de8620();
-            v5 = v1->f0x8_64;
+            v5 = atomic_cas64((uint64_t)&v1->f0x8_64, 0xffffffffffffffff, v4);
             v6 = v5 == -1;
-            v1->f0x8_64 = v6 ? v4 : v5;
             v2 = v6 ? 0xffffffffffffffff : v5;
         }
-        v1->f0x10_32 = v1->f0x10_32 + 1;
+        v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
     }
     return v2;
 }

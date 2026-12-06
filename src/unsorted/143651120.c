@@ -4,16 +4,16 @@
 #include "unsorted/140066af0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143651120(void)
+struct class_146482e10 *sub_143651120(void)
 {
     struct class_146482e10 *v1;
 
-    v1 = (struct class_146482e10 *)sub_144d9c160(64);
+    v1 = (struct class_146482e10 *)sub_144d9c160(64, 8);
     if (v1 != NULL) {
         v1->f0x8_32 = 0;
         v1->vt = (void *)&g_146482e10;
         *(v256_u *)((void *)v1 + 16) = v256(0, 0, 0, 0);
         *(v256_u *)((void *)v1 + 32) = v256(0, 0, 0, 0);
     }
-    return;
+    return v1;
 }

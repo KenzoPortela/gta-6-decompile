@@ -6,9 +6,9 @@
 #include "unsorted/144eed230.h"
 #include "unsorted/144eed250.h"
 
-void class_146600110::vf35(void *a2, struct class_14659e730 *a3)
+int32_t class_146600110::vf35(void *a2, struct class_14659e730 *a3)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     v1 = *(uint64_u *)(a3->f0x0_64 + 32);
     if (v1 != (uint64_t)sub_144eed230) {
@@ -16,6 +16,7 @@ void class_146600110::vf35(void *a2, struct class_14659e730 *a3)
     } else {
         v2 = sub_144eed230((struct class_14659e730 *)a3);
     }
-    this->f0x28_32 = (uint32_t)sub_144eed250(this->f0x28_32, a2, (uint32_t)v2);
-    return;
+    v3 = sub_144eed250(this->f0x28_32, a2, (uint32_t)v2);
+    this->f0x28_32 = v3;
+    return v3;
 }

@@ -6,22 +6,23 @@
 
 void sub_14573bbb0(uint32_t a1)
 {
-    uint64_t v1, v3, v4;
+    uint64_t v1, v3, v4, v5;
     uint32_t v2;
-    void *v5;
+    void *v6;
 
     v1 = sub_144d9c140(16, (uint64_t)a1 * 1840);
     v2 = *(uint32_u *)&g_14856e4bc;
     v3 = *(uint64_u *)&g_14856e4c0;
     if (v2 != 0) {
-        v4 = 0;
+        v4 = (uint64_t)v2 * 1840;
+        v5 = 0;
         do {
-            v5 = (void *)(v1 + v4);
-            if (v5 != NULL) {
-                memcpy(v5, v3 + v4, 1840);
+            v6 = (void *)(v1 + v5);
+            if (v6 != NULL) {
+                memcpy(v6, v3 + v5, 1840);
             }
-            v4 = v4 + 1840;
-        } while ((uint64_t)v2 * 1840 != v4);
+            v5 = v5 + 1840;
+        } while (v4 != v5);
     }
     if (v3 != 0) {
         sub_144d9c130(v3);

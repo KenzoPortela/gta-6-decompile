@@ -1,44 +1,46 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145a77ad0.h"
-#include "unsorted/140a585f0.h"
+#include "unsorted/140b82a20.h"
 #include "unsorted/1413cfe90.h"
 #include "unsorted/1427fac00.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145a77ad0(void *a1)
+struct class_1462f97e0 *sub_145a77ad0(void *a1)
 {
-    struct s_145a77ad0_32 *v1;
+    struct class_1462f97e0 *v1;
 
     v1 = *(ptr_u *)a1;
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v1->f0x164_8 = v1->f0x164_8 & 0x7f;
-    sub_145a77af0(a1); return;
+    return sub_145a77af0(a1);
 }
 
-void sub_145a77af0(void *a1)
+int32_t sub_145a77af0(void *a1)
 {
-    uint32_t v1;
-    uint64_t v2, v4;
-    void *v3;
+    uint32_t v1, v3;
+    uint64_t v2, v5;
+    void *v4;
 
     v1 = *(uint32_u *)&g_1478b2274;
     if (v1 != *(uint32_u *)&g_1478b2270) {
         v2 = v1;
     } else {
-        sub_145a77b50((v1 > 1 ? v1 >> 1 : 1) + v1);
+        v3 = v1 >> 1;
+        sub_145a77b50((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_1478b2274;
     }
-    v3 = *(ptr_u *)&g_1478b2278;
+    v4 = *(ptr_u *)&g_1478b2278;
     *(uint32_u *)&g_1478b2274 = v2 + 1;
-    if (v3 != NULL) {
-        v4 = *(uint64_u *)a1;
+    if (v4 != NULL) {
+        v5 = *(uint64_u *)a1;
+        v2 = (uint32_t)v2;
         *(uint64_u *)a1 = 0;
-        *(uint64_u *)(v3 + ((uint64_t)(uint32_t)v2 << 3)) = v4;
+        *(uint64_u *)(v4 + (v2 << 3)) = v5;
     }
-    return;
+    return v2;
 }
 
 void sub_145a77b50(uint32_t a1)

@@ -8,15 +8,17 @@
 
 void sub_145742bb0(struct s_145742bb0_0 *a1, uint32_t a2, uint32_t a3)
 {
-    void *v1, *v2;
+    void *v1, *v3;
+    uint64_t v2;
 
     v1 = (void *)a1->f0x0_64;
-    v2 = (void *)sub_144fac3c0(sub_144fc99c0(0, 0), (uint64_t)a2 << 3, 4);
-    memcpy(v2, v1, (uint64_t)a3 << 3);
+    v2 = (uint64_t)a2 << 3;
+    v3 = (void *)sub_144fac3c0(sub_144fc99c0(0, 0), v2, 4);
+    memcpy(v3, v1, (uint64_t)a3 << 3);
     if (v1 != NULL) {
         sub_140093420(sub_144fc99c0(0, 0), v1);
     }
     a1->f0xa_16 = a2;
-    a1->f0x0_64 = (uint64_t)v2;
+    a1->f0x0_64 = (uint64_t)v3;
     return;
 }

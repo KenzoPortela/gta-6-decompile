@@ -30,12 +30,19 @@ struct class_14659e650 *class_1463174e0__vf2(void)
     return *(ptr_u *)&g_1469761d8;
 }
 
-void sub_142a25550(void *a1, void *a2)
+uint64_t sub_142a25550(void *a1, void *a2)
 {
-    if ((((uint64_t)a1 + 140 == (uint64_t)a2) | (((uint64_t)a1 + 136 == (uint64_t)a2) | ((uint64_t)a1 + 128 == (uint64_t)a2))) == 1) {
-        sub_141a34480(a1); return;
+    void *v1;
+    uint8_t v2;
+    uint64_t v3;
+
+    v1 = a1 + 140;
+    v2 = (v1 == a2) | (((uint64_t)a1 + 136 == (uint64_t)a2) | ((uint64_t)a1 + 128 == (uint64_t)a2));
+    v3 = ((uint64_t)v1 & 0xffffffffffffff00) | v2;
+    if (v2 == 1) {
+        return sub_141a34480(a1);
     }
-    return;
+    return v3;
 }
 
 uint64_t sub_142a25590(uint64_t a1, uint32_t a2)

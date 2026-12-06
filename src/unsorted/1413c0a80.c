@@ -24,7 +24,7 @@ void *sub_1413c0a80(struct s_1413c0a80_0 *a1, uint64_t a2, uint32_t a3, uint32_t
     *(v256_u *)&local_68[32] = v256(0, 0, 0, 0);
     *(v256_u *)local_68 = v256(0, 0, 0, 0);
     v1->vt->vf8(v1, a2, local_68, 64);
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_68,   &v2);
+    sub_144fc2180(0, local_68,   &v2);
     v3 = a1->f0x10_16;
     if (v3 == 0) {
         return NULL;

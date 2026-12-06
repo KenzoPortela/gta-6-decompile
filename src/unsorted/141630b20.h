@@ -23,17 +23,16 @@ struct s_141630b50_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141630b50_0) == 212, "");
 
-#define s_14036b000_0 class_1465b2740
-struct class_1465b2740;
+struct s_14036b000_0;
 #define s_140e216b0_0 class_1465b2740
 struct class_1465b2740;
 struct s_141630b20_0;
 struct s_141630b50_0;
 struct s_141630b50_0;
 
-void sub_141630b20(struct s_141630b20_0 *a1, void *a2);
-void sub_141630b50(struct s_141630b50_0 *a1, struct s_140e216b0_0 *a2);
-void sub_141630c80(struct s_141630c80_0 *a1, struct s_14036b000_0 *a2);
+struct s_14036b000_0 *sub_141630b20(struct s_141630b20_0 *a1, void *a2);
+uint64_t sub_141630b50(struct s_141630b50_0 *a1, struct s_140e216b0_0 *a2);
+uint64_t sub_141630c80(struct s_141630c80_0 *a1, struct s_14036b000_0 *a2);
 
 #ifdef __cplusplus
 }

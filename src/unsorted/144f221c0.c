@@ -15,7 +15,7 @@ void sub_144f221c0(struct s_144f221c0_0 *a1, void *a2)
     v1 = (struct class_146187fe0 *)a1->f0x40_64;
     v2 = (uint64_t)v1->vt->vf24__purecall;
     if (v2 != (uint64_t)class_146187fe0__vf24) {
-        if ((uint8_t)((fn_t)v2)(v1, a2)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v2))(v1, a2)   == 0) {
             if (a2 == NULL) {
                 return;
             }

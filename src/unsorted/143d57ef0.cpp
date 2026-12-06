@@ -11,10 +11,10 @@
 
 struct s_143d57ef0_0 *class_146545980__vf0_off1(struct s_143d57ef0_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v21, v22, v23;
+    uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v21, v23, v25;
     struct s_143d57ef0_32 *v17;
-    uint32_t v18, v19, v20;
-    bool v24;
+    uint32_t v18, v19, v20, v22, v24;
+    bool v26;
 
     ((struct class_1461f7b20 *)((struct class_1461f7b20 *)((uint64_t)a1 + 992)))->dtor();
     a1->f0x3cc_32 = 0;
@@ -132,20 +132,20 @@ struct s_143d57ef0_0 *class_146545980__vf0_off1(struct s_143d57ef0_0 *a1, uint32
     if (a2 == 0) {
         return a1;
     }
-    v17 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499ab338));
+    v17 = *(ptr_u *)&g_1499ab338;
     v18 = ((uint64_t)a1 - v17->f0x0_64) / v17->f0x8_32;
     v19 = (*(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2)) & 0xfffe0000) | v18;
     v20 = v19 < 0xfffe0000 ? v19 + 0x20000 : (v18 & 0x1ffff) | 0x20000;
     v21 = v17->f0x20_64;
-    v17->f0x10_32 = v17->f0x10_32 - 1;
-    v22 = v20 & 0x1ffff;
+    v22 = atomic_add32((uint64_t)&v17->f0x10_32, 0xffffffff);
+    v23 = v20 & 0x1ffff;
+    v24 = v20 & 0xfffe0000;
     for (;;) {
-        *(uint32_u *)(v17->f0x28_64 + (v22 << 2)) = ((uint32_t)v21 & 0x1ffff) | (v20 & 0xfffe0000);
-        v23 = v17->f0x20_64;
-        v24 = v21 == v23;
-        v17->f0x20_64 = v24 ? ((v21 & 0xffffffff00000000) | v22) + 0x100000000 : v23;
-        if (v21 != v23) {
-            v21 = v24 ? v21 : v23;
+        *(uint32_u *)(v17->f0x28_64 + (v23 << 2)) = ((uint32_t)v21 & 0x1ffff) | v24;
+        v25 = atomic_cas64((uint64_t)&v17->f0x20_64, v21, ((v21 & 0xffffffff00000000) | v23) + 0x100000000);
+        v26 = v21 == v25;
+        if (v21 != v25) {
+            v21 = v26 ? v21 : v25;
         } else {
             break;
         }

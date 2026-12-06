@@ -4,7 +4,7 @@
 #include "unsorted/140e0f020.h"
 #include "unsorted/144f6ad10.h"
 
-void class_14667da50::vf7(void *a2)
+uint64_t class_14667da50::vf7(void *a2)
 {
     uint64_t v1, v2, v3, v4, v11, v16;
     uint128_t v5, v6, v7, v13, v14, v15, v18, v19, v21, v22;
@@ -17,15 +17,16 @@ void class_14667da50::vf7(void *a2)
         v2 = *(uint32_u *)(this->f0x68_64 + 20);
     }
     if ((int32_t)v2 >= 1) {
+        v2 = (uint64_t)(uint32_t)v2 << 6;
         v3 = 0;
         do {
             v4 = this->f0x28_64 + v3;
             v5 = *(uint32_u *)v4;
             v6 = *(uint32_u *)(v4 + 4);
             v7 = *(uint32_u *)(v4 + 8);
-            v8 = ((char *)(a2)) + 48;
-            v9 = ((char *)(a2)) + 16;
-            v10 = ((char *)(a2)) + 32;
+            v8 = a2 + 48;
+            v9 = a2 + 16;
+            v10 = a2 + 32;
             *(uint128_t *)v4 = v_shuffle32x4(v_fmuladd32x4(v_shuffle32x4(v7, v7, 0, 0, 0, 0), *(uint128_u *)v10, v_fmuladd32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), *(uint128_u *)v9, v_fmuladd32x4(*(uint128_t *)a2, v_shuffle32x4(v5, v5, 0, 0, 0, 0), *(uint128_u *)v8))), *(uint128_u *)v4, 0, 1, 2, 7);
             v11 = this->f0x28_64 + v3;
             v12 = (void *)(v11 + 16);
@@ -43,7 +44,7 @@ void class_14667da50::vf7(void *a2)
             *(uint64_u *)v17 = v22;
             *(uint32_u *)v20 = (uint32_t)(v22 >> 64);
             v3 = v3 + 64;
-        } while ((uint64_t)(uint32_t)v2 << 6 != v3);
+        } while (v2 != v3);
     }
-    return;
+    return v2;
 }

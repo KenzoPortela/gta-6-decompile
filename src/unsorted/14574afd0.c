@@ -10,7 +10,7 @@
 
 void sub_14574afd0(struct s_14574afd0_0 *a1, struct s_14574afd0_1 *a2)
 {
-    uint64_t v1, v2, v4, v5, v6;
+    uint64_t v1, v2, v4, v5, v6, v7;
     struct s_14574afd0_32 *v3;
 
     sub_140c75480(a1);
@@ -35,10 +35,11 @@ void sub_14574afd0(struct s_14574afd0_0 *a1, struct s_14574afd0_1 *a2)
         }
         sub_140c75480(a1);
         sub_14574b060(a1, v3);
+        v7 = v2 - 1;
         if (v2 == 0 || a1->f0x30_64 == 0) {
             break;
         } else {
-            v2 = v2 - 1;
+            v2 = v7;
         }
     }
     sub_144e9b630(a1); return;

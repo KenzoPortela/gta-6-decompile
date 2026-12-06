@@ -11,7 +11,7 @@
 void *sub_14202a960(uint32_t a1, uint32_t a2)
 {
     void *v1, *v3, *v6, *v8, *v9, *v16;
-    uint64_t v2, v4, v5, v7, v10, v11, v13, v14, v17;
+    uint64_t v2, v4, v5, v7, v10, v11, v13, v14, v17, v18;
     struct class_14666d4a8 *v12;
     uint16_t v15;
     uint64_t local_58;
@@ -85,9 +85,10 @@ void *sub_14202a960(uint32_t a1, uint32_t a2)
         v17 = (uint64_t)v15 * 168;
         for (;;) {
             VCALL(v16, 0)(v16, 0);
-            if (v17 == 168) break;
             v16 = v16 + 168;
-            v17 = v17 - 168;
+            v18 = v17 - 168;
+            if (v17 == 168) break;
+            v17 = v18;
         }
     }
     if (v1 != NULL) {

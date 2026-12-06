@@ -56,7 +56,7 @@ void sub_141a15d00(void *a1, uint32_t a2, int32_t a3, uint32_t a4)
             return;
         }
     }
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, &g_14678d1bb,   &v16);
+    sub_144fc2180(0, &g_14678d1bb,   &v16);
     v17 = v5->f0x18_16;
     if (v17 == 0) {
         return;

@@ -13,8 +13,8 @@ extern "C" {
 struct class_146697800;
 
 void sub_141801210(struct class_146697800 *a1);
-int32_t sub_141801280(struct class_146697800 *a1);
-int32_t sub_1418012c0(struct class_146697800 *a1);
+void sub_141801280(struct class_146697800 *a1);
+void sub_1418012c0(struct class_146697800 *a1);
 
 #ifdef __cplusplus
 }

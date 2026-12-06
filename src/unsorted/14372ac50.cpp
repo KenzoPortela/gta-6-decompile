@@ -49,14 +49,14 @@ int8_t class_1464f1530::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     if (this->f0x34_8 == 1) {
-        if ((*(uint8_t *)(((char *)(sub_144f03110(v6))) + 110) & 0x20) == 0) {
+        if ((*(uint8_t *)(sub_144f03110(v6) + 110) & 0x20) == 0) {
             return 0;
         }
     }
     if ((uint8_t)sub_14003eee0(v6, v1) == 0) {
         return 0;
     }
-    v7 = ((uint64_t)(sub_144da6540(v1->f0x9c_32)));
+    v7 = sub_144da6540(v1->f0x9c_32);
     if (v7 == 0) {
         return 0;
     }

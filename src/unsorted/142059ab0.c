@@ -4,7 +4,7 @@
 #include "unsorted/140003fc0.h"
 #include "unsorted/1400702a0.h"
 #include "unsorted/14015aa60.h"
-#include "unsorted/1403c9470.h"
+#include "unsorted/1401bd0b0.h"
 #include "unsorted/1404d7bc0.h"
 #include "unsorted/140a0b770.h"
 #include "unsorted/144d9a260.h"
@@ -16,9 +16,9 @@ void sub_142059ab0(struct s_142059ab0_0 *a1)
 {
     struct s_1452d2330_0 *v1;
     uint32_t v2, v5, v8, v11, v14, v17, v20, v23, v26, v29, v32, v35, v38, v41, v44, v47, v50, v53, v56,
-        v59, v62, v65, v69, v72, v73, v75, v78, v81;
+        v59, v62, v65, v69, v73, v74, v76, v79, v82;
     uint64_t v3, v6, v9, v12, v15, v18, v21, v24, v27, v30, v33, v36, v39, v42, v45, v48, v51, v54, v57,
-        v60, v63, v67, v70, v76, v79, v82, v83;
+        v60, v63, v67, v70, v71, v77, v80, v83, v84;
     struct s_1452d2330_0 *v4;
     struct s_1452d2330_0 *v7;
     struct s_1452d2330_0 *v10;
@@ -41,10 +41,10 @@ void sub_142059ab0(struct s_142059ab0_0 *a1)
     struct s_1452d2330_0 *v61;
     void *v64, *v68;
     struct s_14205a680_0 *v66;
-    struct s_142059ab0_32 *v71;
-    struct s_1452d2330_0 *v74;
-    struct s_1452d2330_0 *v77;
-    struct s_1452d2330_0 *v80;
+    struct s_142059ab0_32 *v72;
+    struct s_1452d2330_0 *v75;
+    struct s_1452d2330_0 *v78;
+    struct s_1452d2330_0 *v81;
 
     v1 = (struct s_1452d2330_0 *)a1->f0x208_64;
     v2 = a1->f0x204_32;
@@ -425,22 +425,21 @@ void sub_142059ab0(struct s_142059ab0_0 *a1)
     v68 = (void *)a1->f0x98_64;
     v69 = a1->f0x94_32;
     if (v69 != 0) {
-        v70 = 0;
+        v70 = (uint64_t)v69 << 4;
+        v71 = 0;
         do {
-            v71 = *(ptr_u *)(v68 + v70 + 8);
-            if (v71 == NULL) goto continue_b159;
-            v72 = v71->f0x8_32;
-            v71->f0x8_32 = v72 - 1;
-            if (v72 != 1) goto continue_b159;
-            VCALL(v71, 1)(v71);
-            v73 = v71->f0xc_32;
-            v71->f0xc_32 = v73 - 1;
-            if (v73 == 1) {
-                VCALL(v71, 2)(v71);
+            v72 = *(ptr_u *)(v68 + v71 + 8);
+            if (v72 == NULL) goto continue_b159;
+            v73 = atomic_add32((uint64_t)&v72->f0x8_32, 0xffffffff);
+            if (v73 != 1) goto continue_b159;
+            VCALL(v72, 1)(v72);
+            v74 = atomic_add32((uint64_t)&v72->f0xc_32, 0xffffffff);
+            if (v74 == 1) {
+                VCALL(v72, 2)(v72);
             }
         continue_b159:
-            v70 = v70 + 16;
-        } while ((uint64_t)v69 << 4 != v70);
+            v71 = v71 + 16;
+        } while (v70 != v71);
         v68 = (void *)a1->f0x98_64;
     }
     a1->f0x94_32 = 0;
@@ -449,61 +448,61 @@ void sub_142059ab0(struct s_142059ab0_0 *a1)
     }
     a1->f0x90_32 = 0;
     a1->f0x98_64 = 0;
-    v74 = (struct s_1452d2330_0 *)a1->f0x80_64;
-    v75 = a1->f0x7c_32;
-    if (v75 != 0) {
-        v76 = ((uint64_t)v75 << 3) + ((uint64_t)v75 << 4);
+    v75 = (struct s_1452d2330_0 *)a1->f0x80_64;
+    v76 = a1->f0x7c_32;
+    if (v76 != 0) {
+        v77 = ((uint64_t)v76 << 3) + ((uint64_t)v76 << 4);
         do {
-            sub_1452d2330(v74);
-            v74 = (void *)v74 + 24;
-            v76 = v76 - 24;
-        } while (v76 != 0);
-        v74 = (struct s_1452d2330_0 *)a1->f0x80_64;
+            sub_1452d2330(v75);
+            v75 = (void *)v75 + 24;
+            v77 = v77 - 24;
+        } while (v77 != 0);
+        v75 = (struct s_1452d2330_0 *)a1->f0x80_64;
     }
     a1->f0x7c_32 = 0;
-    if (v74 != NULL) {
-        sub_144d9c130(v74);
+    if (v75 != NULL) {
+        sub_144d9c130(v75);
     }
     a1->f0x78_32 = 0;
     a1->f0x80_64 = 0;
-    v77 = (struct s_1452d2330_0 *)a1->f0x70_64;
-    v78 = a1->f0x6c_32;
-    if (v78 != 0) {
-        v79 = ((uint64_t)v78 << 3) + ((uint64_t)v78 << 4);
+    v78 = (struct s_1452d2330_0 *)a1->f0x70_64;
+    v79 = a1->f0x6c_32;
+    if (v79 != 0) {
+        v80 = ((uint64_t)v79 << 3) + ((uint64_t)v79 << 4);
         do {
-            sub_1452d2330(v77);
-            v77 = (void *)v77 + 24;
-            v79 = v79 - 24;
-        } while (v79 != 0);
-        v77 = (struct s_1452d2330_0 *)a1->f0x70_64;
+            sub_1452d2330(v78);
+            v78 = (void *)v78 + 24;
+            v80 = v80 - 24;
+        } while (v80 != 0);
+        v78 = (struct s_1452d2330_0 *)a1->f0x70_64;
     }
     a1->f0x6c_32 = 0;
-    if (v77 != NULL) {
-        sub_144d9c130(v77);
+    if (v78 != NULL) {
+        sub_144d9c130(v78);
     }
     a1->f0x68_32 = 0;
     a1->f0x70_64 = 0;
-    v80 = (struct s_1452d2330_0 *)a1->f0x60_64;
-    v81 = a1->f0x5c_32;
-    if (v81 != 0) {
-        v82 = ((uint64_t)v81 << 3) + ((uint64_t)v81 << 4);
+    v81 = (struct s_1452d2330_0 *)a1->f0x60_64;
+    v82 = a1->f0x5c_32;
+    if (v82 != 0) {
+        v83 = ((uint64_t)v82 << 3) + ((uint64_t)v82 << 4);
         do {
-            sub_1452d2330(v80);
-            v80 = (void *)v80 + 24;
-            v82 = v82 - 24;
-        } while (v82 != 0);
-        v80 = (struct s_1452d2330_0 *)a1->f0x60_64;
+            sub_1452d2330(v81);
+            v81 = (void *)v81 + 24;
+            v83 = v83 - 24;
+        } while (v83 != 0);
+        v81 = (struct s_1452d2330_0 *)a1->f0x60_64;
     }
     a1->f0x5c_32 = 0;
-    if (v80 != NULL) {
-        sub_144d9c130(v80);
+    if (v81 != NULL) {
+        sub_144d9c130(v81);
     }
     a1->f0x58_32 = 0;
     a1->f0x60_64 = 0;
     a1->f0x4c_32 = 0;
-    v83 = a1->f0x50_64;
-    if (v83 != 0) {
-        sub_144d9c130(v83);
+    v84 = a1->f0x50_64;
+    if (v84 != 0) {
+        sub_144d9c130(v84);
     }
     a1->f0x48_32 = 0;
     a1->f0x50_64 = 0;

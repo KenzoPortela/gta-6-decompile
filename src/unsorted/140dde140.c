@@ -9,7 +9,7 @@
 void sub_140dde140(struct s_140dde140_0 *a1)
 {
     struct s_140dde140_32 *v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v4;
     uint8_t local_38[16];
 
     if (a1 != NULL) {
@@ -19,9 +19,10 @@ void sub_140dde140(struct s_140dde140_0 *a1)
             v2 = v1->f0x78_64;
             v3 = v1->f0x8_64;
             v1->f0x78_64 = v2 & 0xffffffffffffff7f;
+            v4 = (uint32_t)v2 & 0x80;
             sub_140dde1d0(v3, v1->f0x84_8, local_38);
             VCALL(&v1->f0x10_64, 2)((void *)v1 + 16, local_38);
-            v1->f0x78_64 = (v1->f0x78_64 & 0xffffffffffffff7f) | ((uint32_t)v2 & 0x80);
+            v1->f0x78_64 = (v1->f0x78_64 & 0xffffffffffffff7f) | v4;
         }
     }
     return;

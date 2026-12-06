@@ -13,13 +13,13 @@
 void sub_140163e40(struct s_140163e40_0 *a1)
 {
     uint16_t v1, v3;
-    uint64_t v2, v4, v14, v15, v16;
+    uint64_t v2, v4, v14, v16, v18;
     struct s_140163e40_32 *v5;
-    uint32_t v6, v7, v11, v12, v13;
+    uint32_t v6, v7, v11, v12, v13, v15, v17;
     struct s_140163e40_34 *v8;
     void *v9;
     struct s_140163e40_33 *v10;
-    bool v17;
+    bool v19;
     uint8_t local_60[12];
     uint8_t local_50[16];
 
@@ -57,15 +57,15 @@ void sub_140163e40(struct s_140163e40_0 *a1)
         v12 = ((*(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2)) & 0x7f000000) | v11) + 0x1000000;
         v13 = (v12 & 0x7f000000) != 0 ? v12 : (v11 & 0xffffff) | 0x1000000;
         v14 = v10->f0x20_64;
-        v10->f0x10_32 = v10->f0x10_32 - 1;
-        v15 = v13 & 0xffffff;
+        v15 = atomic_add32((uint64_t)&v10->f0x10_32, 0xffffffff);
+        v16 = v13 & 0xffffff;
+        v17 = v13 & 0x7f000000;
         for (;;) {
-            *(uint32_u *)(v10->f0x28_64 + (v15 << 2)) = ((uint32_t)v14 & 0xffffff) | (v13 & 0x7f000000);
-            v16 = v10->f0x20_64;
-            v17 = v14 == v16;
-            v10->f0x20_64 = v17 ? ((v14 & 0xffffffff00000000) | v15) + 0x100000000 : v16;
-            if (v14 != v16) {
-                v14 = v17 ? v14 : v16;
+            *(uint32_u *)(v10->f0x28_64 + (v16 << 2)) = ((uint32_t)v14 & 0xffffff) | v17;
+            v18 = atomic_cas64((uint64_t)&v10->f0x20_64, v14, ((v14 & 0xffffffff00000000) | v16) + 0x100000000);
+            v19 = v14 == v18;
+            if (v14 != v18) {
+                v14 = v19 ? v14 : v18;
             } else {
                 break;
             }

@@ -48,7 +48,7 @@ void sub_1401c2540(struct s_1401c2540_0 *a1, void *a2, struct s_145083020_0 *a3,
     if ((uint16_t)(v2 >> 96) == 0xfffe) {
         v15 = (v11 & 0xffffffffffff0000) | 0xfffe;
     } else {
-        if ((uint16_t)(v2 >> 96) >= (uint16_t)VCALL(v10, 128)(v10, 0xfffe)) {
+        if ((uint16_t)(v2 >> 96) >= ((uint16_t (*)(FD_ANYARGS))VCALL(v10, 128))(v10, 0xfffe)) {
             a3 = (struct s_145083020_0 *)v9->f0x60_64;
             sub_145081080(a4 + (uint64_t)v6 * 184, v7, v7->f0x60_64, 0);
             sub_145081080(a4 + v8 * 184, v9, a3, 0); return;

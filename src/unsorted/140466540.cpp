@@ -9,13 +9,13 @@
 #include "unsorted/144ecf830.h"
 #include "unsorted/14519f120.h"
 
-void class_14632db10::vf1(struct s_140001550_33 *a2)
+uint64_t class_14632db10::vf1(struct s_140001550_33 *a2)
 {
-    uint64_t v1, v4;
+    uint64_t v1, v3, v5;
     uint16_t v2;
-    void *v3;
-    struct class_146600350 *v5;
-    uint32_t v6, v7;
+    void *v4;
+    struct class_146600350 *v6;
+    uint32_t v7, v8;
     uint32_t local_134;
     uint8_t local_130[258];
 
@@ -36,29 +36,29 @@ void class_14632db10::vf1(struct s_140001550_33 *a2)
     sub_144ed0120(local_130, 0, ((void *)(v1)));
     v2 = this->f0x38_16;
     if (v2 == 0) {
-        sub_140466780(((struct s_140466780_0 *)(a2)));
-        return;
+        v3 = sub_140466780(((struct s_140466780_0 *)(a2)));
+        return v3;
     }
-    v3 = (void *)this->f0x30_64;
-    v4 = (uint32_t)v2 << 4;
+    v4 = (void *)this->f0x30_64;
+    v5 = (uint32_t)v2 << 4;
     for (;;) {
-        v5 = ((struct class_146600350 *)(*(ptr_u *)(((char *)(v3)) + 8)));
-        if (v5 == NULL) break;
-        if ((uint8_t)sub_14519fae0(v5, ((struct s_1400704c0_1 *)(local_130))) != 0) break;
-        if (v4 == 16) {
-            sub_140466780(((struct s_140466780_0 *)(a2)));
-            return;
+        v6 = ((struct class_146600350 *)(*(ptr_u *)(((char *)(v4)) + 8)));
+        if (v6 == NULL) break;
+        if ((uint8_t)sub_14519fae0(v6, ((struct s_1400704c0_1 *)(local_130))) != 0) break;
+        if (v5 == 16) {
+            v3 = sub_140466780(((struct s_140466780_0 *)(a2)));
+            return v3;
         }
-        v3 = ((char *)(v3)) + 16;
-        v4 = v4 - 16;
+        v4 = ((char *)(v4)) + 16;
+        v5 = v5 - 16;
     }
-    v6 = this->f0x28_32;
-    if (v6 != 0) {
-        v7 = v6;
+    v7 = this->f0x28_32;
+    if (v7 != 0) {
+        v8 = v7;
     } else {
-        v7 = a2->f0x4_32;
+        v8 = a2->f0x4_32;
     }
-    local_134 = v7;
-    sub_140466a70(((struct s_140466780_0 *)(a2)), &local_134, v3, 0, 0);
-    return;
+    local_134 = v8;
+    v3 = sub_140466a70(((struct s_140466780_0 *)(a2)), &local_134, v4, 0, 0);
+    return v3;
 }

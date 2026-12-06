@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1453fa130.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140526fa0.h"
+#include "unsorted/140526b10.h"
 #include "unsorted/1405270e0.h"
 #include "unsorted/140f32de0.h"
 #include "unsorted/14249eb20.h"
@@ -14,6 +14,7 @@ uint64_t sub_1453fa130(uint32_t a1, struct s_1453fa130_1 *a2, uint64_t a3)
     struct s_1453fa130_32 *v2;
     uint32_t v3, v5, v7, v8, v9, v10, v14, v15, v16;
     void *v4, *v6, *v11, *v12;
+    uint8_t v17;
     uint8_t local_40[13];
 
     v1 = a1;
@@ -67,7 +68,7 @@ uint64_t sub_1453fa130(uint32_t a1, struct s_1453fa130_1 *a2, uint64_t a3)
         v2->f0x4_32 = v2->f0x4_32 + 1;
         v1 = sub_1453fa2a0(a2, a1);
         if (v2->f0x4_32 == 1) {
-            *(uint8_t *)&g_14763a938 = *(uint8_t *)&g_14763a938 + 1;
+            v17 = atomic_add8((uint64_t)&g_14763a938, 1);
         }
     }
     return v1;

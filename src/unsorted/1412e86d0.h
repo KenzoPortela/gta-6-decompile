@@ -80,7 +80,7 @@ struct class_1462f89e0;
 struct s_14001b020_1;
 
 void sub_1412e86d0(struct s_1412e86d0_0 *a1, struct s_1412e86d0_1 *a2);
-uint128_t sub_1412e8b50(void *a1, void *a2);
+void sub_1412e8b50(void *a1, void *a2);
 int8_t sub_1412e8b60(uint16_t a1);
 void sub_1412e8b80(struct s_1412e8b80_0 *a1, struct s_1412e8b80_1 *a2);
 void sub_1412e8ba0(struct s_1412e8ba0_0 *a1, struct s_1412e8ba0_1 *a2);

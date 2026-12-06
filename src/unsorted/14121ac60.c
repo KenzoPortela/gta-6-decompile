@@ -17,8 +17,8 @@ void sub_14121ac60(struct s_14121ac60_0 *a1)
     struct s_14121ac60_32 *v1, *v12;
     uint32_t v2;
     uint8_t v3;
-    uint128_t v4, v6, v8, v14, v15, v16, v17, v18, v19, v20, v21, v22;
-    uint16_t v5, v13;
+    uint128_t v4, v6, v8, v14, v15, v16, v17, v19, v20, v21, v22, v23;
+    uint16_t v5, v13, v18;
     struct s_14121ac60_33 *v7;
     float v9;
     void *v10, *v11;
@@ -59,16 +59,17 @@ void sub_14121ac60(struct s_14121ac60_0 *a1)
         v12->f0xea_16 = v14;
         __unknown("unlifted vcvtph2ps",   v14,   &v16);
         __unknown("unlifted vcvtph2ps",   v_shuffle16x8(v15, v15, 1, 1, 1, 1, 4, 5, 6, 7),   &v17);
-        __unknown("unlifted vcvtph2ps",   v15,   &v18);
-        v19 = insert128((uint128_t)(0.0f > as_f32((uint32_t)v16) ? (uint32_t)0xffff : 0), (uint16_t)(0.0f > as_f32((uint32_t)v17) ? (uint32_t)0xffff : 0), 16, 16);
-        v20 = v_fcmp_olt32x4(v_select32x4(v_shuffle16x8(v19, v19, 0, 8, 1, 9, 2, 10, 3, 11), v18 ^ u128(0x8000000080000000, 0x8000000080000000), v18), u128(0x3ba3d70a3ba3d70a, 0x3ba3d70a3ba3d70a));
-        if (!parity8((uint8_t)movemask64x2(v_shuffle32x4(v20, v20, 0, 0, 5, 5)))) {
+        v18 = 0.0f > as_f32((uint32_t)v17) ? (uint32_t)0xffff : 0;
+        __unknown("unlifted vcvtph2ps",   v15,   &v19);
+        v20 = insert128((uint128_t)(0.0f > as_f32((uint32_t)v16) ? (uint32_t)0xffff : 0), v18, 16, 16);
+        v21 = v_fcmp_olt32x4(v_select32x4(v_shuffle16x8(v20, v20, 0, 8, 1, 9, 2, 10, 3, 11), v19 ^ u128(0x8000000080000000, 0x8000000080000000), v19), u128(0x3ba3d70a3ba3d70a, 0x3ba3d70a3ba3d70a));
+        if (!parity8((uint8_t)movemask64x2(v_shuffle32x4(v21, v21, 0, 0, 5, 5)))) {
             sub_1409aec40(a1, 0);
         }
     } else {
-        __unknown("unlifted vcvtph2ps",   v12->f0xe4_16,   &v21);
-        __unknown("unlifted vcvtps2ph",   v21,   &v22);
-        v12->f0xe8_16 = v22;
+        __unknown("unlifted vcvtph2ps",   v12->f0xe4_16,   &v22);
+        __unknown("unlifted vcvtps2ph",   v22,   &v23);
+        v12->f0xe8_16 = v23;
         sub_14153d8b0(a1, 1, 0);
     }
     sub_143ae2610(a1); return;

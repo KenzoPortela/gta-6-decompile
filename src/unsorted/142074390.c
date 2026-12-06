@@ -97,13 +97,14 @@ void sub_142074390(struct s_142074390_0 *a1, struct s_142074390_1 *a2, struct s_
             v38 = v28->f0x80_f32;
             v39 = v28->f0x88_f32;
             v40 = v29 + v36;
+            v29 = v40;
             v27 = f32_max_x86(v30, f32_max_x86(f32_fma(1.0f - v37 / v36, v39 - v38, v38), v39));
+            v30 = v27;
             if (!(0.5f > v40)) break;
             if (!(as_f32((uint32_t)v6) > v27)) break;
-            v29 = v40;
-            v30 = v27;
         }
     }
+    v23 = as_f32((uint32_t)v6) > v27;
     if (v16 != 0) {
         if (!(as_f32((uint32_t)v6) > v27)) {
             return;
@@ -111,7 +112,6 @@ void sub_142074390(struct s_142074390_0 *a1, struct s_142074390_1 *a2, struct s_
         v24 = 0;
         goto L_b18;
     }
-    v23 = as_f32((uint32_t)v6) > v27;
     v24 = 0;
 L_b9:
     if (!(0.5f > v22) || !(as_f32((uint32_t)v6) > v18)) {
@@ -136,10 +136,10 @@ L_b9:
             }
             v49 = v3->f0x80_f32;
             v50 = v22 + v47;
-            v41 = f32_max_x86(v18, f32_max_x86(v49, (v3->f0x88_f32 - v49) * v48 / v47 + v49));
             v22 = v50;
+            v41 = f32_max_x86(v18, f32_max_x86(v49, (v3->f0x88_f32 - v49) * v48 / v47 + v49));
             v18 = v41;
-        } while (0.5f > v22 && as_f32((uint32_t)v6) > v18);
+        } while (0.5f > v50 && as_f32((uint32_t)v6) > v41);
     }
     if ((v23 & (as_f32((uint32_t)v6) > v41)) == 0) {
         return;

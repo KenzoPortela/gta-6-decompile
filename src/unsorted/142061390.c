@@ -37,7 +37,7 @@ int32_t sub_142061390(uint64_t a1, struct s_142061390_1 *a2)
 
     v1 = *(uint8_t *)(a1 + 250);
     if (v1 > 6 || !(((uint32_t)98 >> ((uint32_t)v1 & 0x1f)) & 1)) {
-        if ((uint8_t)VCALL(a1, 144)(a1, 1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 144))(a1, 1)   != 0) {
             return 0;
         }
         v2 = v_shuffle32x4(v_fmul32x4(*(uint128_t *)(a1 + 96), u128(0x3f800000, 0x0)), 0, 0, 1, 2, 7);
@@ -169,7 +169,7 @@ int32_t sub_142061390(uint64_t a1, struct s_142061390_1 *a2)
             }
         }
     } else {
-        if ((uint8_t)VCALL(a1, 144)(a1, 1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 144))(a1, 1)   == 0) {
             return 0;
         }
         if ((uint8_t)sub_144f1bda0(*(uint32_u *)(a1 + 104)) != 0) {

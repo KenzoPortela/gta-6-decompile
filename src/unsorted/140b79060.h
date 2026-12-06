@@ -52,7 +52,7 @@ struct s_140051d40_34;
 
 void sub_140b79060(struct s_140b79060_0 *a1);
 void sub_140b790a0(struct s_140b790a0_0 *a1, struct s_140b790a0_1 *a2);
-float sub_140b79240(struct s_140b79240_0 *a1, struct s_140b79240_1 *a2);
+void sub_140b79240(struct s_140b79240_0 *a1, struct s_140b79240_1 *a2);
 
 #ifdef __cplusplus
 }

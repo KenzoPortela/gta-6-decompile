@@ -30,7 +30,7 @@ void class_1465b2120::sub_141cc3f30()
             v3 = self->f0x128_64;
             v4 = 0;
             for (;;) {
-                v5 = ((struct s_141cc3f30_32 *)(*(ptr_u *)(v3 + (v4 << 3))));
+                v5 = *(ptr_u *)(v3 + (v4 << 3));
                 if (v5 != NULL) break;
                 v4 = v4 + 1;
                 if ((uint32_t)v1 == v4) {
@@ -42,18 +42,18 @@ void class_1465b2120::sub_141cc3f30()
             do {
                 v7 = (void *)v5->f0x8_64;
                 if (v7 != NULL) {
-                    v8 = (uint32_t)VCALL(v7, 6)(v7, v3);
+                    v8 = ((uint32_t (*)(FD_ANYARGS))VCALL(v7, 6))(v7, v3);
                     v9 = self->f0x144_32;
                     if (v9 != self->f0x140_32) {
                         v10 = v9;
                     } else {
-                        sub_140054850(((struct s_140054850_0 *)(((char *)((void *)self)) + 320)), (v9 < 2 ? 1 : v9 >> 1) + v9);
+                        sub_140054850((void *)self + 320, (v9 < 2 ? 1 : v9 >> 1) + v9);
                         v10 = self->f0x144_32;
                     }
                     v11 = (void *)self->f0x148_64;
                     v12 = v10 + 1;
                     self->f0x144_32 = v12;
-                    *(uint32_u *)(((char *)(v11)) + ((uint64_t)(uint32_t)v10 << 2)) = v8;
+                    *(uint32_u *)(v11 + ((uint64_t)(uint32_t)v10 << 2)) = v8;
                     self->f0x150_8 = self->f0x150_8 | (v8 != 0);
                     v6 = self->f0x130_32;
                     v3 = v12;
@@ -69,7 +69,7 @@ void class_1465b2120::sub_141cc3f30()
                 v3 = v6;
                 v15 = (int64_t)v13 + 1;
                 for (;;) {
-                    v5 = ((struct s_141cc3f30_32 *)(*(ptr_u *)(((char *)(v14)) + (v15 << 3) - 8)));
+                    v5 = *(ptr_u *)(v14 + (v15 << 3) - 8);
                     if (v5 != NULL) break;
                     if (v15 < (int64_t)v3) {
                         v15 = v15 + 1;
@@ -83,7 +83,7 @@ void class_1465b2120::sub_141cc3f30()
         }
     L_b19:
         v16 = (void *)self->f0x148_64;
-        sub_145a094f0(((struct s_140074d80_33 *)(local_68)), v16, ((char *)(v16)) + (v2 << 2));
+        sub_145a094f0(local_68, v16, v16 + (v2 << 2));
         if ((void *)&self->f0xf8_64 == local_68) {
             v17 = *(uint64_u *)local_50;
             if (v17 == 0) goto L_b28;

@@ -14,7 +14,7 @@ uint64_t sub_144ff04d0(struct s_144ff04d0_0 *a1, uint32_t a2)
     struct s_144ff04d0_32 *v2, *v9;
     int16_t v3;
     void *v7, *v12, *v15, *v18, *v19, *v22;
-    uint32_t v8;
+    uint32_t v8, v24;
     uint16_t v10, v13, v16, v23;
     int32_t v21;
     uint8_t local_f8[184];
@@ -41,7 +41,7 @@ uint64_t sub_144ff04d0(struct s_144ff04d0_0 *a1, uint32_t a2)
                     *(v256_t *)v11 = *(v256_u *)(v12 + 80);
                     if ((uint8_t)sub_1444bb420(v11) == 0) {
                         sub_144ff0730(v12 + 32, *(uint64_u *)(v12 + 16));
-                        v8 = (uint32_t)v4 | (uint32_t)VCALL(v12, 8)(v12, a2);
+                        v8 = (uint32_t)v4 | ((uint32_t (*)(FD_ANYARGS))VCALL(v12, 8))(v12, a2);
                         v7 = (void *)a1->f0x20_64;
                         v9 = (struct s_144ff04d0_32 *)a1->f0x18_64;
                     }
@@ -53,7 +53,7 @@ uint64_t sub_144ff04d0(struct s_144ff04d0_0 *a1, uint32_t a2)
                     *(v256_t *)v14 = *(v256_u *)(v15 + 80);
                     if ((uint8_t)sub_1444bb420(v14) == 0) {
                         sub_144ff0730(v15 + 32, *(uint64_u *)(v15 + 16));
-                        v8 = v8 | (uint32_t)VCALL(v15, 8)(v15, a2);
+                        v8 = v8 | ((uint32_t (*)(FD_ANYARGS))VCALL(v15, 8))(v15, a2);
                         v7 = (void *)a1->f0x20_64;
                         v9 = (struct s_144ff04d0_32 *)a1->f0x18_64;
                     }
@@ -65,7 +65,7 @@ uint64_t sub_144ff04d0(struct s_144ff04d0_0 *a1, uint32_t a2)
                 *(v256_t *)v17 = *(v256_u *)(v18 + 80);
                 if ((uint8_t)sub_1444bb420(v17) == 0) {
                     sub_144ff0730(v18 + 32, *(uint64_u *)(v18 + 16));
-                    v8 = v8 | (uint32_t)VCALL(v18, 8)(v18, a2);
+                    v8 = v8 | ((uint32_t (*)(FD_ANYARGS))VCALL(v18, 8))(v18, a2);
                 }
             continue_b20:
                 v6 = v6 + 112;
@@ -86,10 +86,11 @@ uint64_t sub_144ff04d0(struct s_144ff04d0_0 *a1, uint32_t a2)
             for (;;) {
                 v22 = (void *)(a1->f0x18_64 + (uint64_t)(uint16_t)v21 * 272);
                 sub_144ff0730(v22 + 32, *(uint64_u *)(v22 + 16));
-                v4 = (uint32_t)v4 | (uint32_t)VCALL(v22, 8)(v22, a2);
+                v4 = (uint32_t)v4 | ((uint32_t (*)(FD_ANYARGS))VCALL(v22, 8))(v22, a2);
                 v23 = a1->f0x30_16;
+                v24 = v21 + 1;
                 if (((v23 != 0) & ((int32_t)((uint32_t)v23 - 1) > v21)) == 0) break;
-                v21 = v21 + 1;
+                v21 = v24;
             }
         }
     }

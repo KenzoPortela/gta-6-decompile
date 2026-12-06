@@ -34,7 +34,7 @@ void *class_1464786e0::vf1(void *a2, struct s_14004dc20_0 *a3)
             if (v5 != NULL) {
                 v6 = (void *)v5->f0x10_64;
                 if (v6 != NULL) {
-                    if ((uint8_t)VCALL(v6, 43)(v6)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 43))(v6)   != 0) {
                         *(uint32_u *)a2 = 0x604b1507;
                     }
                 }

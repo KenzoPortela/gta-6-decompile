@@ -111,7 +111,7 @@ void sub_1450b1260(uint32_t a1, uint64_t a2, struct s_1450b1260_2 *a3);
 void sub_1450b12c0(struct s_1450b12c0_0 *a1, void *a2, uint32_t a3, void *a4, uint64_t a5);
 uint64_t sub_1450b1c60(struct s_1450b1c60_0 *a1);
 int8_t class_1465e71e0__vf3(struct class_1465e71e0 *self, void *a2);
-void sub_1450b1cc0(struct s_1450b1cc0_0 *a1, void *a2);
+int8_t sub_1450b1cc0(struct s_1450b1cc0_0 *a1, void *a2);
 void *sub_1450b1cd0(struct s_1450b1cd0_0 *a1);
 uint64_t sub_1450b1d10(struct s_1450b1d10_0 *a1, struct s_1450b1ed0_1 *a2);
 void *class_14633c140__vf8(struct class_14633c140 *self);

@@ -112,9 +112,9 @@ extern uint8_t g_149298200[];
 extern uint8_t g_149298bb8[];
 
 uint64_t sub_140ec0cc0(void *a1, uint64_t a2, uint32_t a3, struct class_146378900 *a4);
-void sub_140ec0df0(struct s_140ec0df0_0 *a1, uint64_t a2, struct s_140ec0df0_2 *a3);
+uint64_t sub_140ec0df0(struct s_140ec0df0_0 *a1, uint64_t a2, struct s_140ec0df0_2 *a3);
 void sub_140ec0e40(struct s_140ec0e40_0 *a1, uint64_t a2);
-void class_146378900__vf1_off1(struct s_140ec1010_0 *a1);
+uint64_t class_146378900__vf1_off1(struct s_140ec1010_0 *a1);
 void *sub_140ec1190(uint32_t a1, void *a2, uint32_t a3);
 int32_t sub_140ec1250(struct s_140ec1250_0 *a1);
 void sub_140ec12d0(struct s_140ec12d0_0 *a1);

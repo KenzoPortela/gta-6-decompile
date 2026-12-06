@@ -12,6 +12,7 @@ int8_t sub_144939790(struct s_144939790_0 *a1)
     struct s_144939790_32 *v1;
     struct s_144939790_34 *v2;
     uint8_t v3;
+    uint64_t v4, v5;
     uint8_t local_108[209];
 
     v1 = (struct s_144939790_32 *)a1->f0x18_64;
@@ -29,7 +30,8 @@ int8_t sub_144939790(struct s_144939790_0 *a1)
     sub_1414886b0(local_108);
     if (v3 != 0) {
         QueryPerformanceCounter(local_108);
-        v2->f0xb0_64 = v2->f0xb0_64 + (*(uint64_u *)local_108 - r15);
+        v4 = *(uint64_u *)local_108 - r15;
+        v5 = atomic_add64((uint64_t)&v2->f0xb0_64, v4);
     }
     return 1;
 }

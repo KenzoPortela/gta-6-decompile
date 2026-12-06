@@ -84,15 +84,15 @@ extern const uint8_t g_146475b60[];
 extern const uint8_t g_146475c70[];
 extern uint64_t g_146b58f90;
 
-void sub_143615380(void);
+struct class_146475b60 *sub_143615380(void);
 void sub_1436153b0(uint64_t a1, struct class_146475b60 *a2);
 int8_t class_146475b60__vf5(uint64_t a1, uint32_t a2);
 void *class_146475b60__vf6(uint64_t a1, void *a2);
 struct class_14659e650 *class_146475b60__vf8(void);
 int8_t class_146475c70__vf0(uint64_t a1, uint32_t a2);
 void *class_146475c70__vf1(uint64_t a1, void *a2);
-void sub_143615660(struct s_143615660_0 *a1);
-void sub_143615b90(struct s_143615b90_0 *a1);
+uint64_t sub_143615660(struct s_143615660_0 *a1);
+uint64_t sub_143615b90(struct s_143615b90_0 *a1);
 
 #ifdef __cplusplus
 }

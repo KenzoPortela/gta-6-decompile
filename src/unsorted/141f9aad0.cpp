@@ -15,7 +15,7 @@ int8_t class_1462732e0::vf8()
     if ((uint8_t)v1 != 0) {
         v2 = 1;
     } else {
-        v3 = ((uint64_t)(sub_145245780(((struct class_14626b050 *)(this)))));
+        v3 = sub_145245780(this);
         v2 = v3 == 0;
     }
     return v2;

@@ -14,8 +14,7 @@ void sub_1442be300(void *a1, uint32_t a2, struct s_1442be300_2 *a3, struct s_144
 {
     struct s_1442be300_35 *v1;
     uint32_t v2, v5, v7, v9, v13, v15, v22, v23;
-    uint64_t v3, v12, v16, v18, v25, v29;
-    struct s_1442be300_2 *v4;
+    uint64_t v3, v4, v12, v16, v18, v25, v29;
     bool v6;
     struct s_1442be300_32 *v8;
     uint8_t v10;
@@ -35,19 +34,19 @@ void sub_1442be300(void *a1, uint32_t a2, struct s_1442be300_2 *a3, struct s_144
     local_48 = (uint64_t)a1;
     v3 = (uint64_t)a2 << 4;
     if (v1 != NULL) {
-        v4 = a3;
+        v4 = v3 + (uint64_t)a3;
         do {
             v5 = v1->f0x8_32;
             v6 = v5 == 0;
             if (!v6) {
-                v7 = v4->f0x0_32;
+                v7 = a3->f0x0_32;
                 v8 = *(ptr_u *)(v1->f0x0_64 + ((uint64_t)(v7 % v5) << 3));
                 if (v8 != NULL) {
                     for (;;) {
                         if (v7 == v8->f0x0_32) goto continue_b28;
                         v8 = (struct s_1442be300_32 *)v8->f0x8_64;
                         if (v8 == NULL) {
-                            if (v6) goto L_1442be37c;
+                            if (v6) goto L_b9;
                             break;
                         }
                     }
@@ -56,7 +55,7 @@ void sub_1442be300(void *a1, uint32_t a2, struct s_1442be300_2 *a3, struct s_144
                 v10 = v1->f0x17_8 == 0;
                 goto L_b13;
             }
-        L_1442be37c:
+        L_b9:
             v11 = (uint32_t)sub_1400f6200(10);
             v1->f0x8_32 = v11;
             v1->f0x0_64 = sub_144f97130(v11 < 0 ? 0xffffffffffffffff : (uint64_t)(uint32_t)v11 << 3);
@@ -105,7 +104,7 @@ void sub_1442be300(void *a1, uint32_t a2, struct s_1442be300_2 *a3, struct s_144
                 v1->f0x0_64 = (uint64_t)v14;
                 v9 = v22;
             }
-            v23 = v4->f0x0_32;
+            v23 = a3->f0x0_32;
             v24 = v14 + ((uint64_t)(v23 % v9) << 3);
             v25 = *(uint64_u *)v24;
             v26 = (struct s_1442be300_34 *)sub_144f97130(16);
@@ -115,30 +114,26 @@ void sub_1442be300(void *a1, uint32_t a2, struct s_1442be300_2 *a3, struct s_144
                 v26->f0x8_64 = v25;
             }
             *(ptr_u *)v24 = v26;
-            v27 = (struct class_146600350 *)v4->f0x8_64;
+            v27 = (struct class_146600350 *)a3->f0x8_64;
             if (v27 == NULL) {
-                a3 = v4;
                 v2 = a3->f0x0_32;
                 *(uint32_u *)a1 = v2;
                 return;
             }
             if ((uint8_t)sub_14519fae0(v27, a4) != 0) {
-                a3 = v4;
                 v2 = a3->f0x0_32;
                 *(uint32_u *)a1 = v2;
                 return;
             }
         continue_b28:
-            v4 = (void *)v4 + 16;
-        } while ((uint64_t)v4 != v3 + (uint64_t)a3);
+            a3 = (void *)a3 + 16;
+        } while ((uint64_t)a3 != v4);
         v2 = 0;
         *(uint32_u *)a1 = v2;
         return;
     }
     v28 = (struct class_146600350 *)a3->f0x8_64;
     if (v28 == NULL) {
-        v4 = a3;
-        a3 = v4;
         v2 = a3->f0x0_32;
         *(uint32_u *)a1 = v2;
         return;

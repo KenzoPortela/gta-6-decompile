@@ -37,11 +37,11 @@ struct s_140007b80_0;
 int8_t sub_143debbd0(struct s_143debbd0_0 *a1, struct s_143debbd0_1 *a2);
 void *sub_143debc10(uint32_t a1, void *a2, uint32_t a3);
 int32_t sub_143dec030(uint32_t a1, uint64_t a2);
-uint64_t sub_143dec100(uint64_t a1, uint64_t a2);
+uint64_t sub_143dec100(void);
 void sub_143dec110(uint32_t a1);
 void sub_143dec270(struct s_143dec270_0 *a1, struct s_140051860_0 *a2);
 int32_t sub_143dec370(struct s_143dec370_0 *a1);
-int8_t sub_143dec3c0(struct s_143dec3c0_0 *a1);
+void sub_143dec3c0(struct s_143dec3c0_0 *a1);
 void sub_143dec3d0(struct s_143dec3d0_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus

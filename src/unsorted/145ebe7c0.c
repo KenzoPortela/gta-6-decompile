@@ -4,10 +4,10 @@
 #include "unsorted/14011f640.h"
 #include "unsorted/142912d20.h"
 
-int32_t sub_145ebe7c0(void)
+void sub_145ebe7c0(void)
 {
     *(uint16_u *)&g_147659a78 = 0;
     *(uint16_u *)&g_147659a7a = 0;
     *(uint16_u *)&g_147659a7c = 0;
-    return 0;
+    return;
 }

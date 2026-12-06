@@ -13,7 +13,6 @@ void sub_145833f80(struct s_145833f80_0 *a1, struct s_145833fe0_1 *a2)
 {
     uint16_t v1;
     uint64_t v2;
-    uint32_t v3;
 
     v1 = a1->f0x8_16;
     if (v1 == a1->f0xa_16) {
@@ -22,12 +21,11 @@ void sub_145833f80(struct s_145833f80_0 *a1, struct s_145833fe0_1 *a2)
     } else {
         v2 = v1;
     }
-    v3 = v2 + 1;
-    a1->f0x8_16 = v3;
-    sub_145833fe0(((uint32_t)(uint16_t)v2 << 4) + a1->f0x0_64, a2, v3); return;
+    a1->f0x8_16 = v2 + 1;
+    sub_145833fe0(((uint32_t)(uint16_t)v2 << 4) + a1->f0x0_64, a2, __noarg); return;
 }
 
-struct s_145833fe0_0 *sub_145833fe0(struct s_145833fe0_0 *a1, struct s_145833fe0_1 *a2, uint64_t a3)
+struct s_145833fe0_0 *sub_145833fe0(struct s_145833fe0_0 *a1, struct s_145833fe0_1 *a2)
 {
     uint16_t v1;
 

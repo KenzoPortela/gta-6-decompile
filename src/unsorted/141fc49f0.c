@@ -22,11 +22,11 @@ void sub_141fc49f0(struct s_141fc49f0_0 *a1)
         return;
     }
     v2 = (void *)a1->f0x18_64;
-    v3 = v2;
+    v3 = v2 + ((uint64_t)v1 << 2);
     v4 = *(uint32_u *)&g_14abcc550;
     v5 = *(ptr_u *)&g_14abcc548;
     do {
-        v6 = *(uint32_u *)v3;
+        v6 = *(uint32_u *)v2;
         v7 = *(uint32_u *)(v5 + ((uint64_t)(v6 % v4) << 2));
         if (v7 == -1) goto continue_b11;
         v8 = *(ptr_u *)&g_14abcc538;
@@ -48,7 +48,7 @@ void sub_141fc49f0(struct s_141fc49f0_0 *a1)
             v5 = *(ptr_u *)&g_14abcc548;
         }
     continue_b11:
-        v3 = v3 + 4;
-    } while ((uint64_t)v3 != (uint64_t)v2 + ((uint64_t)v1 << 2));
+        v2 = v2 + 4;
+    } while (v2 != v3);
     return;
 }

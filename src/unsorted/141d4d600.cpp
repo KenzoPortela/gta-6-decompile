@@ -15,7 +15,7 @@ struct class_1465bb800 *class_1465bb800::ctor(struct class_146646f60 *a2)
     uint32_t v1;
 
     ((struct class_1465be8f0 *)((struct class_1465be8f0 *)self))->ctor(a2);
-    self->vt = ((struct class_1465bb800_vtbl *)((void *)&g_1465bb800));
+    self->vt = (void *)&g_1465bb800;
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)self + 96)))->ctor();
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)self + 144)))->ctor();
     ((struct class_1466412a0 *)((struct class_1466412a0 *)&self->f0xc0_64))->ctor();
@@ -40,7 +40,7 @@ struct class_1465bb800 *class_1465bb800::ctor(struct class_146646f60 *a2)
     ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)self + 416)))->ctor();
     ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)self + 448)))->ctor();
     self->f0x1f8_64 = 0;
-    *(uint128_u *)(((char *)((void *)self)) + 488) = 0;
+    *(uint128_u *)((void *)self + 488) = 0;
     self->f0x200_64 = 0x1ffffffff;
     self->f0x208_32 = 0;
     self->f0x20c_8 = 0;

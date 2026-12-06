@@ -9,6 +9,7 @@ uint64_t sub_143989f30(struct s_143989f30_0 *a1, struct s_143989f30_1 *a2)
 {
     uint8_t v1;
     uint32_t v2;
+    uint64_t v3;
 
     if ((uint8_t)sub_144ead9f0(a1->f0x264_32) == 0) {
         return 0xefea2be9;
@@ -22,8 +23,9 @@ uint64_t sub_143989f30(struct s_143989f30_0 *a1, struct s_143989f30_1 *a2)
     }
     if (v1 == 4) {
         v2 = a1->f0x1c8_32;
+        v3 = v2 - 5 < 0xfffffffe ? (uint32_t)0x8969fe06 : 0xdd01e97e;
         if (v2 <= 4 && v2 != 2) {
-            return v2 - 5 < 0xfffffffe ? (uint32_t)0x8969fe06 : 0xdd01e97e;
+            return v3;
         }
     }
     return 0;

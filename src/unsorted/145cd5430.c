@@ -7,11 +7,12 @@
 #include "unsorted/14140f340.h"
 #include "unsorted/141ae32a0.h"
 
-void sub_145cd5430(struct s_145cd5430_0 *a1)
+uint64_t sub_145cd5430(struct s_145cd5430_0 *a1)
 {
     uint16_t v1, v2;
     uint8_t v3;
     struct s_145cd5430_32 *v4, *v5;
+    uint64_t v6;
     uint8_t local_58[32];
 
     sub_14140f340(local_58);
@@ -44,6 +45,7 @@ void sub_145cd5430(struct s_145cd5430_0 *a1)
     a1->f0x30_64 = sub_141ae32a0(local_58);
     *(uint8_t *)&local_58[23] = 26;
     *(uint64_u *)&local_58[24] = 0;
-    a1->f0x38_64 = sub_141ae32a0(local_58);
-    return;
+    v6 = sub_141ae32a0(local_58);
+    a1->f0x38_64 = v6;
+    return v6;
 }

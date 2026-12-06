@@ -20,11 +20,11 @@ int32_t sub_141324e60(void *a1)
 
 int16_t sub_141324e90(void *a1)
 {
-    uint64_t v1, v2, v4, v7;
-    uint16_t v3, v5;
-    uint32_t v6;
-    uint128_t v8, v9, v11;
-    void *v10;
+    uint64_t v1, v2, v4, v5;
+    uint16_t v3, v6;
+    uint32_t v7;
+    void *v8, *v11;
+    uint128_t v9, v10, v12;
     uint128_t local_48;
 
     v1 = (uint64_t)(uint32_t)sub_140a2dde0() * 0x19fd0;
@@ -33,24 +33,25 @@ int16_t sub_141324e90(void *a1)
     if (v3 == 0) {
         return v3;
     }
-    v4 = 0;
-    v5 = v3;
+    v4 = v1 + (uint64_t)g_147676880;
+    v5 = 0;
+    v6 = v3;
     for (;;) {
-        v6 = *(uint32_u *)(*(uint64_u *)(g_147690830 + v1) + (v4 << 2));
-        if ((int32_t)v6 >= 0 && v6 < *(uint32_u *)(g_147676884 + v1)) {
-            v7 = v1 + (uint64_t)g_147676880 + (int64_t)(int32_t)v6 * 304;
-            v8 = *(uint32_u *)(v7 + 40);
-            v9 = v_shuffle32x4(v8, v8, 0, 0, 0, 0);
-            v10 = (void *)(v7 + 80);
-            v11 = v_shuffle32x4(v9, *(uint128_u *)v10, 4, 5, 6, 3);
-            if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)a1, v_fsub32x4(v11, v9)) & v_fcmp_ole32x4(v_fadd32x4(v9, v11), *(uint128_u *)(a1 + 16))) & 3) == 0 && 0.0f > *(float_u *)(v7 + 48)) {
-                local_48 = *(uint128_t *)v10;
-                sub_14261f880(v7 + 16, &local_48);
-                v5 = *(uint16_u *)v2;
+        v7 = *(uint32_u *)(*(uint64_u *)(g_147690830 + v1) + (v5 << 2));
+        if ((int32_t)v7 >= 0 && v7 < *(uint32_u *)(g_147676884 + v1)) {
+            v8 = (void *)(v4 + (int64_t)(int32_t)v7 * 304);
+            v9 = *(uint32_u *)(v8 + 40);
+            v10 = v_shuffle32x4(v9, v9, 0, 0, 0, 0);
+            v11 = v8 + 80;
+            v12 = v_shuffle32x4(v10, *(uint128_u *)v11, 4, 5, 6, 3);
+            if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)a1, v_fsub32x4(v12, v10)) & v_fcmp_ole32x4(v_fadd32x4(v10, v12), *(uint128_u *)(a1 + 16))) & 3) == 0 && 0.0f > *(float_u *)(v8 + 48)) {
+                local_48 = *(uint128_t *)v11;
+                sub_14261f880(v8 + 16, &local_48);
+                v6 = *(uint16_u *)v2;
             }
         }
-        v4 = v4 + 1;
-        if (v4 >= v5) break;
+        v5 = v5 + 1;
+        if (v5 >= v6) break;
     }
-    return v5;
+    return v6;
 }

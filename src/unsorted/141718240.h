@@ -29,7 +29,7 @@ struct class_1461adc50;
 
 extern const uint8_t g_1461adc50[];
 
-void sub_141718240(void);
+struct class_1461adc50 *sub_141718240(void);
 
 #ifdef __cplusplus
 }

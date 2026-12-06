@@ -19,9 +19,8 @@ void sub_1428783b0(void)
     if (v1 == NULL) {
         return;
     }
-    v2 = *(ptr_u *)&g_1478ccb38;
+    v2 = (struct s_1428783b0_32 *)atomic_cas64((uint64_t)&g_1478ccb38, (uint64_t)v1, 0);
     v3 = v1 == v2;
-    *(uint64_u *)&g_1478ccb38 = v3 ? 0 : (uint64_t)v2;
     if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
         return;
     }
@@ -74,9 +73,8 @@ void sub_1428784a0(void)
     if (v1 == NULL) {
         return;
     }
-    v2 = *(ptr_u *)&g_1478ccb70;
+    v2 = (struct s_1428784a0_32 *)atomic_cas64((uint64_t)&g_1478ccb70, (uint64_t)v1, 0);
     v3 = v1 == v2;
-    *(uint64_u *)&g_1478ccb70 = v3 ? 0 : (uint64_t)v2;
     if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
         return;
     }

@@ -71,9 +71,9 @@ uint64_t sub_143aa5440(struct s_143aa5440_0 *a1, struct s_143aa5440_1 *a2)
 {
     uint128_t v1, v2, v4, v5, v6;
     uint32_t v3;
-    uint64_t v7, v8, v16, v17;
+    uint64_t v7, v8, v15, v17, v18, v19;
     float v9, v10, v12, v14;
-    int64_t v11, v13, v15;
+    int64_t v11, v13, v16;
 
     v1 = a2->f0x4_32;
     v2 = a2->f0x14_32;
@@ -91,10 +91,12 @@ uint64_t sub_143aa5440(struct s_143aa5440_0 *a1, struct s_143aa5440_1 *a2)
     v12 = as_f32((uint32_t)v_shuffle32x4(v6, v6, 1, 1, 3, 3)) * v9;
     v13 = f32_to_i64_trunc(v12);
     v14 = as_f32((uint32_t)v_shuffle64x2(v6, v6, 1, 2)) * (float)(int32_t)v8;
-    v15 = f32_to_i64_trunc(v14);
-    v16 = sub_143aa5570(((uint32_t)v11 | ((uint32_t)f32_to_i64_trunc(v10 - 9.223372e18f) & (uint32_t)(v11 >> 63))) & (uint32_t)v7);
-    v17 = sub_143aa5580(((uint32_t)v13 | ((uint32_t)f32_to_i64_trunc(v12 - 9.223372e18f) & (uint32_t)(v13 >> 63))) & (uint32_t)v7);
-    return sub_143aa5590(((uint32_t)v15 | ((uint32_t)f32_to_i64_trunc(v14 - 9.223372e18f) & (uint32_t)(v15 >> 63))) & (uint32_t)v8) | (v17 | v16);
+    v15 = ((uint32_t)v13 | ((uint32_t)f32_to_i64_trunc(v12 - 9.223372e18f) & (uint32_t)(v13 >> 63))) & (uint32_t)v7;
+    v16 = f32_to_i64_trunc(v14);
+    v17 = ((uint32_t)v16 | ((uint32_t)f32_to_i64_trunc(v14 - 9.223372e18f) & (uint32_t)(v16 >> 63))) & (uint32_t)v8;
+    v18 = sub_143aa5570(((uint32_t)v11 | ((uint32_t)f32_to_i64_trunc(v10 - 9.223372e18f) & (uint32_t)(v11 >> 63))) & (uint32_t)v7);
+    v19 = sub_143aa5580(v15);
+    return sub_143aa5590(v17) | (v19 | v18);
 }
 
 uint64_t sub_143aa5570(uint64_t a1)

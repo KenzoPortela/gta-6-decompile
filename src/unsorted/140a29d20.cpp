@@ -14,7 +14,7 @@ int8_t class_14647bae0::vf5()
     return *(uint64_u *)(this->f0x8_64 + 64) != 0;
 }
 
-void sub_140a29d50(struct class_14647bae0 *a1)
+uint64_t sub_140a29d50(struct class_14647bae0 *a1)
 {
     uint8_t v1;
     uint64_t v2;
@@ -41,10 +41,10 @@ void sub_140a29d50(struct class_14647bae0 *a1)
         }
     }
     if ((uint8_t)v2 != 0) {
-        sub_140c58c70(((struct class_14647bb40 *)(a1)));
+        v2 = sub_140c58c70(((struct class_14647bb40 *)(a1)));
         a1->f0x38_8 = 1;
     }
-    return;
+    return v2;
 }
 
 void sub_140a29e10(struct class_14647bae0 *a1, uint8_t a2)

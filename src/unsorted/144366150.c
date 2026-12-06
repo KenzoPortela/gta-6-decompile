@@ -3,15 +3,15 @@
 #include "unsorted/144366150.h"
 #include "unsorted/14585df60.h"
 
-void sub_144366150(uint32_t a1, void *a2)
+void *sub_144366150(uint32_t a1, void *a2)
 {
     uint128_t v1;
-    uint64_t v2;
+    void *v2;
 
     v1 = *(uint128_t *)a2;
-    v2 = sub_14585df60(a1);
-    if (v2 != 0) {
+    v2 = (void *)sub_14585df60(a1);
+    if (v2 != NULL) {
         *(uint128_t *)(v2 + 576) = v1;
     }
-    return;
+    return v2;
 }

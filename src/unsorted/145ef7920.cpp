@@ -21,9 +21,9 @@ void class_146527878::sub_145ef7920()
     this->f0x110_32 = 0;
     v3 = v1 != 0;
     if (v3) {
-        sub_145bf66b0(((struct s_140145b90_0 *)(((char *)((void *)this)) + 264)), v1, 0);
+        sub_145bf66b0((void *)this + 264, v1, 0);
         if (this->f0x112_16 < v1) {
-            sub_145bf66b0(((struct s_140145b90_0 *)(((char *)((void *)this)) + 264)), v1, this->f0x110_16);
+            sub_145bf66b0((void *)this + 264, v1, this->f0x110_16);
         }
         this->f0x110_16 = v1;
         v4 = 0;
@@ -42,10 +42,10 @@ void class_146527878::sub_145ef7920()
     if (!v3) {
         return;
     }
-    sub_14042a0a0(((struct s_140145b90_0 *)(((char *)((void *)this)) + 1328)), v1, 0);
+    sub_14042a0a0((void *)this + 1328, v1, 0);
     if (this->f0x53a_16 < v1) {
-        sub_14042a0a0(((struct s_140145b90_0 *)(((char *)((void *)this)) + 1328)), v1, this->f0x538_16);
+        sub_14042a0a0((void *)this + 1328, v1, this->f0x538_16);
     }
     this->f0x538_16 = v1;
-    memset(((void *)(this->f0x530_64)), 0, v1); return;
+    memset(this->f0x530_64, 0, v1); return;
 }

@@ -6,17 +6,19 @@
 
 void class_1465f4d30::vf9(int32_t a2, uint128_t a3)
 {
-    uint8_t v1, v2;
+    uint8_t v1, v3;
+    bool v2;
 
     if (a2 != 838802376) {
         ((struct class_1465f4c40 *)((struct class_1465f4c40 *)this))->vf9((uint32_t)a2, a3); return;
     }
     v1 = this->f0x38_8;
-    if (f32_lessgreater(as_f32((uint32_t)a3), 0.0f) || f32_unordered(as_f32((uint32_t)a3), 0.0f)) {
-        v2 = v1 & 0xfe;
+    v2 = f32_unordered(as_f32((uint32_t)a3), 0.0f);
+    if (f32_lessgreater(as_f32((uint32_t)a3), 0.0f) || v2) {
+        v3 = v1 & 0xfe;
     } else {
-        v2 = v1 | 1;
+        v3 = v1 | 1;
     }
-    this->f0x38_8 = v2;
+    this->f0x38_8 = v3;
     return;
 }

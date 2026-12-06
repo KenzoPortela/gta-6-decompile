@@ -42,7 +42,7 @@ int32_t class_146600a70::vf4(struct s_14004dc20_0 *a2)
     v5 = (struct s_14442ce30_35 *)sub_144ecfea0(v3);
     v6 = v5->f0x10_32;
     local_68 = *(uint128_t *)v5;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_68, v6, 1,   &v7);
+    sub_144edcc50(&local_68, v6, 1,   &v7);
     v8 = v_shuffle32x4(v7, (uint128_t)v4->f0x3a4_32, 0, 4, 2, 3);
     v9 = this->f0x1a_8;
     v10 = v_select32x4(v_fcmp_ole32x4(v8, u128(0x40490fdb40490fdb, 0x40490fdb40490fdb)), v_select32x4(v_fcmp_ole32x4(0, v_fadd32x4(v8, u128(0x40490fdb40490fdb, 0x40490fdb40490fdb))), v8, v_fadd32x4(v8, u128(0x40c90fdb40c90fdb, 0x40c90fdb40c90fdb))), v_fadd32x4(v8, u128(0xc0c90fdbc0c90fdb, 0xc0c90fdbc0c90fdb)));

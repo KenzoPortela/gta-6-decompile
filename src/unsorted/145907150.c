@@ -40,7 +40,7 @@ int8_t sub_145907150(uint8_t a1, struct s_145907150_1 *a2)
     v7 = *(uint32_u *)(v1->f0x28_64 + (v3 << 2));
     if (((v7 >> 17) & 0x3ff) == v2 >> 22 && (v8 = v1->f0x30_32, (v7 & v8) == v8) && v1->f0x0_64 != 0) {
         local_18 = *(uint128_t *)((void *)a2 + 96);
-        ((void (*)(FD_ANYARGS))sub_1417b1710)(v2, a2->f0x330_64, &local_28, &local_18,   &v1);
+        sub_1417b1710(v2, a2->f0x330_64, &local_28, &local_18,   &v1);
         v4 = v_fsub32x4(u128(0x3f99999a41e5ae14, 0x45778266c53d42e1), local_28);
         v5 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);
         v6 = v_fadd32x4(v_shuffle32x4(v5, v5, 0, 2, 4, 6), v_shuffle32x4(v5, v5, 1, 3, 5, 7));

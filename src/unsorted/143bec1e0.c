@@ -25,7 +25,7 @@ void sub_143bec1e0(struct s_143bec1e0_0 *a1)
         sub_140ac0a80(v1, v3);
     }
     if (a1->f0x4_8 != 0 || a1->f0x7_8 == 1) {
-        sub_14015dfe0(v1);
+        sub_14015dfe0(v1, __noarg);
         sub_140ac0b10(v1, a1->f0x5_8, a1->f0x6_8, a1->f0x7_8); return;
     }
     return;

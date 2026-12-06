@@ -71,8 +71,9 @@ uint64_t sub_1408bc310(struct s_1408bc310_0 *a1, struct s_1408bc310_1 *a2, struc
     } else {
         v11 = (struct s_1408bc310_33 *)a1->f0x158_64;
         v12 = v10->f0x8_32 != v5;
+        v8 = (struct s_1408bc310_34 *)(((uint64_t)v8 & 0xffffffffffffff00) | v12);
         if ((v12 & (v11 != NULL)) == 0) {
-            return ((uint64_t)v8 & 0xffffffffffffff00) | v12;
+            return (uint64_t)v8;
         }
     }
     v8 = (struct s_1408bc310_34 *)sub_1431f7bf0(v11, v5);

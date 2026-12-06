@@ -9,12 +9,12 @@ float class_146531680::vf2(struct s_140130150_34 *a2)
     uint32_t v1;
 
     *(uint64_u *)a2 = 0x3f800000;
-    *(uint64_u *)(((char *)((void *)a2)) + 8) = 0;
-    *(uint64_u *)(((char *)((void *)a2)) + 16) = 0x3f80000000000000;
-    *(uint64_u *)(((char *)((void *)a2)) + 24) = 0;
-    *(uint64_u *)(((char *)((void *)a2)) + 32) = 0;
-    *(uint64_u *)(((char *)((void *)a2)) + 40) = 0x3f800000;
-    *(uint128_t *)(((char *)((void *)a2)) + 48) = 0;
+    *(uint64_u *)((void *)a2 + 8) = 0;
+    *(uint64_u *)((void *)a2 + 16) = 0x3f80000000000000;
+    *(uint64_u *)((void *)a2 + 24) = 0;
+    *(uint64_u *)((void *)a2 + 32) = 0;
+    *(uint64_u *)((void *)a2 + 40) = 0x3f800000;
+    *(uint128_t *)((void *)a2 + 48) = 0;
     a2->f0x34_32 = this->f0x7c_32;
     v1 = this->f0x78_32;
     a2->f0x38_32 = v1;

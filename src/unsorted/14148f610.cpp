@@ -22,7 +22,7 @@ void class_1461b1c30::sub_14148f610(void *a2, uint32_t a3, void *a4)
         *(ptr_u *)&local_50[16] = (void *)sub_1401167b0;
         local_60 = (uint64_t)local_58;
         *(ptr_u *)&local_50[24] = (void *)sub_140004380;
-        sub_14059c060(v1, ((uint64_t)(local_50)));
+        sub_14059c060(v1, local_50);
         this->vt->vf7(this, a2, a3, a4);
     }
     return;

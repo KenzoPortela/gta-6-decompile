@@ -43,7 +43,7 @@ void sub_14383a020(void *a1, struct s_143685aa0_1 *a2, void *a3)
         return;
     }
     v10 = (struct s_14383a020_34 *)v6->f0x8_64;
-    if ((uint8_t)VCALL(v10, 5)(v10, 0xb80c9200, a3, v6)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 5))(v10, 0xb80c9200, a3, v6)   != 0) {
         v11 = (void *)sub_143685aa0(v10, a2, a3);
         if (v11 != NULL) {
             v12 = (struct s_14383a020_35 *)sub_1418ed7f0(v11);

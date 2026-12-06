@@ -33,7 +33,7 @@ extern uint32_t g_147b95cfc;
 extern uint32_t g_147b95d00;
 extern uint32_t g_147b95d04;
 
-uint128_t sub_1428fb7a0(struct s_1428fb7a0_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5);
+void sub_1428fb7a0(struct s_1428fb7a0_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

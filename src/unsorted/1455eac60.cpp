@@ -9,7 +9,7 @@ struct std__basic_stringbuf_Tb77902bc *std__basic_stringbuf_Tb77902bc::deleting_
 {
     this->dtor();
     if ((a2 & 1) != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 120);
     }
     return this;
 }

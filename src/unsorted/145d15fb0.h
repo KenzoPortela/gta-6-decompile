@@ -9,10 +9,10 @@ extern uint8_t g_146a4ec80[];
 extern uint8_t g_146a4eca0[];
 extern uint8_t g_146a4ecc0[];
 
-void sub_145d15fb0(void);
-void sub_145d15fc0(void);
-void sub_145d15fd0(void);
-void sub_145d15fe0(void);
+uint64_t sub_145d15fb0(void);
+uint64_t sub_145d15fc0(void);
+uint64_t sub_145d15fd0(void);
+uint64_t sub_145d15fe0(void);
 
 #ifdef __cplusplus
 }

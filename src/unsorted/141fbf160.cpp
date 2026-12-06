@@ -5,9 +5,10 @@
 #include "unsorted/1409ed480.h"
 #include "unsorted/144f66800.h"
 
-void class_14631cdd0::vf87(uint32_t a2)
+uint64_t class_14631cdd0::vf87(uint32_t a2)
 {
     void *v1;
+    uint64_t v2;
     uint8_t local_108[256];
 
     this->vf89(a2, local_108, 256, 0);
@@ -15,6 +16,6 @@ void class_14631cdd0::vf87(uint32_t a2)
     if (v1 != NULL) {
         *(uint8_t *)v1 = 0;
     }
-    sub_144f66800(1, local_108);
-    return;
+    sub_144f66800(1, local_108,   &v2);
+    return v2;
 }

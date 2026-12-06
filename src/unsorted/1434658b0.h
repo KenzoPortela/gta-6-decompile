@@ -7,7 +7,6 @@ extern "C" {
 #define s_143465b70_32 s_1400016d0_33
 #define s_143465c00_32 s_1400016d0_33
 #define s_143465ca0_32 s_1400016d0_33
-#define s_143465ca0_0 s_1401774e0_36
 #define s_143465cf0_32 s_140003340_34
 
 #define FD_SLOTS_class_14640a350 FD_SLOTS_class_1463fa7c0 \
@@ -22,6 +21,7 @@ int32_t vf27(int32_t a2, uint32_t a3, uint64_t a4); int32_t vf28(); struct class
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14640a350) == 2936, "");
+#define s_143465ca0_0 class_1463ca1c0
 #define s_143465b70_33 class_1463e5de0
 #define s_143465b70_0 class_14640a350
 #define s_143465bb0_0 class_14640a350
@@ -38,7 +38,7 @@ void sub_143465b70(struct class_14640a350 *a1, uint64_t a2, uint64_t a3, uint64_
 int32_t sub_143465bb0(struct class_14640a350 *a1);
 void sub_143465c00(struct class_14640a350 *a1);
 void sub_143465ca0(struct class_14640a350 *a1);
-float sub_143465cf0(void *a1, uint32_t a2, void *a3, void *a4);
+void sub_143465cf0(void *a1, uint32_t a2, void *a3, void *a4);
 void sub_143465e10(struct class_14640a350 *a1);
 
 #ifdef __cplusplus

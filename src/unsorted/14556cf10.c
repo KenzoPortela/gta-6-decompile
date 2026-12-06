@@ -13,6 +13,7 @@ void sub_14556cf10(struct s_14556cf10_0 *a1)
     struct s_144e6cf90_0 *v2;
     uint64_t v3;
     uint32_t v4;
+    uint16_t v5, v6;
 
     v1 = (struct s_14556cf10_32 *)sub_144e3e2d0(a1->f0x18_32);
     if (v1 == NULL) {
@@ -23,9 +24,9 @@ void sub_14556cf10(struct s_14556cf10_0 *a1)
         v3 = sub_144e6cf90(v2);
         v4 = (uint32_t)1 << ((uint8_t)(((uint32_t)v3 << 2) + a1->f0x1c_32) & 0x1f);
         if (a1->f0x10_8 != 1) {
-            v1->f0xa4_16 = v1->f0xa4_16 & (uint16_t)~v4;
+            v5 = atomic_and16((uint64_t)&v1->f0xa4_16, (uint16_t)~v4);
         } else {
-            v1->f0xa4_16 = v1->f0xa4_16 | (uint16_t)v4;
+            v6 = atomic_or16((uint64_t)&v1->f0xa4_16, (uint16_t)v4);
         }
     }
     return;

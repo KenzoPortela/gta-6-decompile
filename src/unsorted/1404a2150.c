@@ -58,7 +58,7 @@ int32_t sub_1404a2150(uint32_t a1, void *a2, struct s_1404a2150_2 *a3, int32_t a
         do {
             v10 = v8 % v7;
             v11 = *(uint32_u *)(local_478 + ((uint64_t)(uint32_t)(((v10 >> 31) & v7) + v10) << 2) + 56);
-            v12 = (struct s_1404a2150_33 *)sub_144e929d0(v11);
+            v12 = (struct s_1404a2150_33 *)((void * (*)(FD_ANYARGS))sub_144e929d0)(v11, __noarg);
             if (v12 == NULL || (v12->f0x99_8 & 7) != 5) goto continue_b14;
             if (a6 != 0 && (v12->f0x84_8 & 8) == 0) goto continue_b14;
             v13 = v12->f0x60_64;

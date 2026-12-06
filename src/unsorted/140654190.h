@@ -5,6 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_140654190_32 s_14000e2a0_37
 #define s_140654190_33 s_140003340_34
+#define s_140654290_16 s_1400c02e0_32
 #define s_140654290_32 s_1400c02e0_32
 #define s_140654320_32 s_1400955c0_34
 #define s_140654320_33 s_1400095e0_35
@@ -28,7 +29,7 @@ struct class_14668ad08;
 #define s_140654410_0 class_14668ad08
 struct class_14668ad08;
 
-void sub_140654190(struct s_140654190_0 *a1, uint16_t a2);
+void sub_140654190(struct s_140654190_0 *a1, uint64_t a2);
 void sub_140654290(struct s_140654290_0 *a1, uint16_t a2);
 int8_t sub_140654310(void *a1, uint16_t a2, uint16_t a3);
 int8_t sub_140654320(struct s_140654320_0 *a1);

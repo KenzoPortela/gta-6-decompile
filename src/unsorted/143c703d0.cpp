@@ -28,7 +28,7 @@ int32_t class_146539c30::vf118(uint32_t a2, uint32_t a3)
         }
     } else {
         if (a2 != 0) {
-            sub_14546c910(((struct s_1401774e0_36 *)(this)), 0);
+            sub_14546c910(this, 0);
         }
         v1 = 0;
     }

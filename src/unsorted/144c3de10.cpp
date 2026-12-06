@@ -21,9 +21,8 @@ void class_146709870::vf41(uint64_t a2, uint32_t a3)
         if ((uint32_t)v2 == v1) {
             return;
         }
-        v3 = *(uint32_u *)&g_14ab4428c;
+        v3 = atomic_cas32((uint64_t)&g_14ab4428c, (uint32_t)v2, (uint32_t)(v2 + 1));
         v4 = (uint32_t)v2 == v3;
-        *(uint32_u *)&g_14ab4428c = v4 ? (uint32_t)(v2 + 1) : v3;
         v5 = v4 ? v2 : (uint64_t)v3;
         if ((uint32_t)v2 != v3) {
             v2 = v5;

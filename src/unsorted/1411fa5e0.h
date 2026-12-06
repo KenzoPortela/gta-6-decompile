@@ -52,7 +52,7 @@ extern const uint8_t g_146722b70[];
 extern const uint8_t g_146722b80[];
 extern const uint8_t g_146722b90[];
 
-void sub_1411fa5e0(struct class_146722bb0 *a1, struct s_1411fa5e0_1 *a2, struct s_1411fa5e0_2 *a3);
+uint64_t sub_1411fa5e0(struct class_146722bb0 *a1, struct s_1411fa5e0_1 *a2, struct s_1411fa5e0_2 *a3);
 void sub_1411fbd40(void *a1, void *a2, void *a3);
 void sub_1411fc180(struct s_1411fc180_0 *a1, struct s_1411fc180_1 *a2, struct s_1411fc180_2 *a3);
 

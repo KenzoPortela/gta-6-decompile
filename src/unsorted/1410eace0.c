@@ -6,12 +6,12 @@
 int32_t sub_1410eace0(struct s_1410eace0_0 *a1)
 {
     uint64_t rdi;
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v3;
     void *v4;
 
     v1 = a1->f0x68_32;
-    if (__builtin_expect(!!(v1 < 1), 0)) {
+    if (v1 < 1) {
         v2 = 0;
     } else {
         v3 = 0;
@@ -20,7 +20,7 @@ int32_t sub_1410eace0(struct s_1410eace0_0 *a1)
             if (v3 >= a1->f0x68_32) goto continue_b6;
             v4 = *(ptr_u *)((void *)a1 + (v3 << 3) + 32);
             if (v4 != NULL) {
-                if ((uint8_t)VCALL(v4, 50)(v4)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 50))(v4)   != 0) {
                     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
                 }
             }

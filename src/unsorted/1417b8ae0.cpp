@@ -9,15 +9,14 @@ int8_t class_1463df840::vf4()
     return 1;
 }
 
-double sub_1417b8af0(struct class_1463df840 *a1)
+void sub_1417b8af0(struct class_1463df840 *a1)
 {
     struct class_1463df7f0 *v1;
     float v2, v3;
     uint8_t v4, v6;
     int32_t v5;
-    uint32_t v7, v8, v9, v11, v12, v14;
+    uint32_t v7, v8, v9, v11, v12, v13;
     uint128_t v10;
-    double v13;
 
     v1 = (struct class_1463df7f0 *)a1->f0x10_64;
     v2 = 1.0f + v1->f0x18_f32;
@@ -35,16 +34,15 @@ double sub_1417b8af0(struct class_1463df840 *a1)
     a1->f0x30_32 = v11;
     v12 = (((uint32_t)f64_to_i64_trunc((double)(1.0f + v1->f0x20_f32) * 127.0) & 0xff) << 16) | v11;
     a1->f0x34_32 = v12;
-    v13 = (double)(1.0f + *(float_u *)(a1->f0x10_64 + 36)) * 127.0;
-    v14 = (((uint32_t)f64_to_i64_trunc(v13) & 0xff) << 16) | v11;
-    a1->f0x38_32 = v14;
+    v13 = (((uint32_t)f64_to_i64_trunc((double)(1.0f + *(float_u *)(a1->f0x10_64 + 36)) * 127.0) & 0xff) << 16) | v11;
+    a1->f0x38_32 = v13;
     a1->f0x3c_32 = v7;
     a1->f0x40_32 = v7;
     a1->f0x44_32 = v12;
     a1->f0x48_32 = v8;
     a1->f0x4c_32 = v8;
-    a1->f0x50_32 = v14;
-    return v13;
+    a1->f0x50_32 = v13;
+    return;
 }
 
 int8_t sub_1417b8c90(uint32_t a1)

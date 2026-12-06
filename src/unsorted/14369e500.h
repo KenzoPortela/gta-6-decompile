@@ -10,7 +10,8 @@ extern "C" {
 #define s_14369e500_36 s_140fa3c40_37
 
 
-int32_t class_1464e8e50__vf48(uint64_t a1, void *a2, int32_t a3);
+struct class_1464e8e50;
+
 
 #ifdef __cplusplus
 }

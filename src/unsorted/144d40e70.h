@@ -34,7 +34,7 @@ struct s_144d40f20_1;
 extern const uint8_t g_146734798[];
 
 void *sub_144d40e70(void *a1, struct s_144d40e70_1 *a2);
-void sub_144d40f20(uint64_t a1, struct s_144d40f20_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6);
+uint64_t sub_144d40f20(uint64_t a1, struct s_144d40f20_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

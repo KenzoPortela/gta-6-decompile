@@ -23,7 +23,7 @@ struct class_14650cd60;
 
 extern const uint8_t g_14650cd60[];
 
-void sub_143795750(void);
+struct class_14650cd60 *sub_143795750(void);
 void sub_1437957d0(uint64_t a1, struct class_14650cd60 *a2);
 
 #ifdef __cplusplus

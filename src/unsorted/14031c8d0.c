@@ -68,7 +68,7 @@ void sub_14031c8d0(void *a1, struct s_14031c8d0_1 *a2)
                         *(uint64_u *)&local_80[16] = v12;
                         *(uint8_t *)&local_80[24] = v2;
                         *(uint64_u *)&local_80[32] = v10;
-                        if ((uint8_t)((fn_t)*(uint64_u *)v11)(local_80, v12)   != 0) {
+                        if (((uint8_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)v11))(local_80, v12)   != 0) {
                             sub_14031cbb0(a2, v4, v13);
                             sub_1451d7fc0(a2, v4, v13);
                         }

@@ -9,7 +9,7 @@
 struct class_1466cd410 *class_1466cd410::ctor(struct s_1400016d0_33 *a2)
 {
     ((struct class_1466cd890 *)((struct class_1466cd890 *)this))->ctor(a2);
-    this->vt = ((struct class_1466cd410_vtbl *)((void *)&g_1466cd410));
+    this->vt = (void *)&g_1466cd410;
     this->f0x30_64 = 0;
     this->f0x36_64 = 0;
     return this;

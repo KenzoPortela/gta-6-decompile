@@ -34,9 +34,9 @@ struct s_140118050_0;
 struct class_1466d0d20;
 struct s_140118050_0;
 
-void class_1466d1a20__vf7(uint64_t a1, void *a2, struct s_14524cff0_2 *a3, uint64_t a4, uint64_t a5);
+uint64_t class_1466d1a20__vf7(uint64_t a1, void *a2, struct s_14524cff0_2 *a3, uint64_t a4, uint64_t a5);
 void sub_14524d120(struct s_14524d120_0 *a1, struct s_14524d120_1 *a2, void *a3);
-uint64_t sub_14524d2e0(struct s_14524d2e0_0 *a1, struct s_14524d2e0_1 *a2, void *a3);
+void sub_14524d2e0(struct s_14524d2e0_0 *a1, struct s_14524d2e0_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

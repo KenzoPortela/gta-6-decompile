@@ -7,13 +7,15 @@ uint64_t class_1463c1270::vf146(uint64_t a2, uint64_t a3)
 {
     uint64_t rax;
     void *v1;
-    uint8_t v2, v3;
+    uint8_t v2, v4;
+    uint64_t v3;
 
     v1 = (void *)this->f0x20_64;
     v2 = this->f0x68_32 == 0;
-    v3 = (v1 == NULL) | v2;
-    if (v3 == 0) {
-        return VCALL(v1, 146)(v1, a2, v3);
+    v3 = (rax & 0xffffffffffffff00) | v2;
+    v4 = (v1 == NULL) | v2;
+    if (v4 == 0) {
+        return VCALL(v1, 146)(v1, a2, v4);
     }
-    return (rax & 0xffffffffffffff00) | v2;
+    return v3;
 }

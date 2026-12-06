@@ -1,10 +1,10 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140a001b0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140a45890.h"
 
-uint64_t class_146393660::vf4(struct s_140003ab0_36 *a2)
+uint64_t class_146393660::vf4(struct s_140001140_32 *a2)
 {
     struct class_146393660 *self = this;
     void *v1;

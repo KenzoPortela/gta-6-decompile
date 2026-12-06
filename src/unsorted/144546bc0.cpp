@@ -5,7 +5,7 @@
 
 uint128_t class_14662c270::vf1()
 {
-    *(uint128_u *)(((char *)((void *)this)) + 332) = 0;
+    *(uint128_u *)((void *)this + 332) = 0;
     this->f0x17c_8 = this->f0x17c_8 & 0xe0;
     return 0;
 }

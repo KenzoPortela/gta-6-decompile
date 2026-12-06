@@ -148,11 +148,12 @@ void *sub_1450af530(uint64_t a1, uint64_t a2)
 
 int8_t sub_1450af540(uint64_t a1, uint32_t a2)
 {
-    uint32_t v1, v4, v6, v7, v8, v10, v13;
+    uint32_t v1, v4, v6, v7, v8, v10, v14;
     struct s_1450af540_32 *v2;
     struct s_1450af540_33 *v3;
-    uint64_t v5, v9, v12;
-    uint8_t v11, v14, v15;
+    uint64_t v5, v9, v13;
+    uint8_t v11, v15, v16;
+    void *v12;
 
     v1 = *(uint32_u *)((a1 & 0xfffffffffffffff0) + 156);
     v2 = (struct s_1450af540_32 *)sub_1450af630(v1);
@@ -176,22 +177,23 @@ int8_t sub_1450af540(uint64_t a1, uint32_t a2)
         v10 = *(uint32_u *)(v5 + (v9 << 5));
         v11 = v10 != 0;
         if (v10 != 0 && v10 != a2) {
+            v12 = (void *)(v5 + 32);
             do {
-                v9 = (uint32_t)(((v9 << 5) + (v5 + 32) - v5) >> 5) & v6;
-                v12 = v9 << 5;
-                v13 = *(uint32_u *)(v5 + v12);
-                v14 = v13 != 0;
-            } while ((v14 & (v13 != a2)) != 0);
-            v11 = v14;
+                v9 = (uint32_t)(((v9 << 5) + (uint64_t)v12 - v5) >> 5) & v6;
+                v13 = v9 << 5;
+                v14 = *(uint32_u *)(v5 + v13);
+                v15 = v14 != 0;
+            } while ((v15 & (v14 != a2)) != 0);
+            v11 = v15;
         }
         if (v11 != 0) {
             return 1;
         }
-        v15 = 0;
+        v16 = 0;
     } else {
-        v15 = 1;
+        v16 = 1;
     }
-    return v15;
+    return v16;
 }
 
 void *sub_1450af630(uint32_t a1)
@@ -211,48 +213,49 @@ void *sub_1450af630(uint32_t a1)
 
 int32_t sub_1450af680(struct s_1450af680_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v3, v4, v5, v7, v8, v11, v12, v13, v14, v15, v16;
-    void *v2, *v9;
-    uint128_t v6, v10;
+    uint32_t v1, v2, v4, v5, v6, v8, v9, v12, v13, v14, v15, v16, v17;
+    void *v3, *v10;
+    uint128_t v7, v11;
 
     v1 = a1->f0x2df0_32;
     if (v1 == 0) {
         return 0;
     }
-    v2 = (void *)a1 + 0x2e00;
-    v3 = ((a2 >> 16) ^ a2) * 0x85ebca6b;
-    v4 = ((v3 >> 13) ^ v3) * 0xc2b2ae35;
-    v5 = (v4 >> 16) ^ v4;
-    v6 = (uint8_t)v5 & 0x7f;
-    v7 = v5 >> 7;
+    v2 = v1 - 1;
+    v3 = (void *)a1 + 0x2e00;
+    v4 = ((a2 >> 16) ^ a2) * 0x85ebca6b;
+    v5 = ((v4 >> 13) ^ v4) * 0xc2b2ae35;
+    v6 = (v5 >> 16) ^ v5;
+    v7 = (uint8_t)v6 & 0x7f;
+    v8 = v6 >> 7;
     for (;;) {
-        v8 = v7 & (v1 - 1);
-        v9 = v2 + (uint64_t)v8 * 144;
-        v10 = *(uint128_t *)v9;
-        v11 = movemask8x16(v_eq8x16(v10, v_shuffle8x16(v6, v6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v11 != 0) {
-            v12 = (uint16_t)v11;
+        v9 = v8 & v2;
+        v10 = v3 + (uint64_t)v9 * 144;
+        v11 = *(uint128_t *)v10;
+        v12 = movemask8x16(v_eq8x16(v11, v_shuffle8x16(v7, v7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+        if (v12 != 0) {
+            v13 = (uint16_t)v12;
             for (;;) {
-                v13 = ctz32(v12);
-                if (*(uint32_u *)(v9 + ((uint64_t)v13 << 3) + 16) == a2) {
-                    v14 = (v8 << 4) | v13;
-                    if (v14 == -1) {
+                v14 = ctz32(v13);
+                if (*(uint32_u *)(v10 + ((uint64_t)v14 << 3) + 16) == a2) {
+                    v15 = (v9 << 4) | v14;
+                    if (v15 == -1) {
                         return 0;
                     }
-                    return *(uint32_u *)(v2 + (uint64_t)(v14 >> 4) * 144 + ((uint64_t)(v13 & 0xf) << 3) + 20);
+                    return *(uint32_u *)(v3 + (uint64_t)(v15 >> 4) * 144 + ((uint64_t)(v14 & 0xf) << 3) + 20);
                 }
-                v15 = (v12 - 1) & v12;
-                if (v15 == 0) break;
-                v12 = v15;
+                v16 = (v13 - 1) & v13;
+                if (v16 == 0) break;
+                v13 = v16;
             }
         }
-        if (movemask8x16(v_select8x16(v10, v_neg8x16(v10), v10) & v_ne8x16(v10, 0)) != 0) {
-            v16 = 0;
+        if (movemask8x16(v_select8x16(v11, v_neg8x16(v11), v11) & v_ne8x16(v11, 0)) != 0) {
+            v17 = 0;
             break;
         }
-        v7 = v8 + 1;
+        v8 = v9 + 1;
     }
-    return v16;
+    return v17;
 }
 
 int8_t sub_1450af750(void *a1)

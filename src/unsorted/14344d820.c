@@ -31,7 +31,7 @@ void sub_14344d820(struct class_146405e60 *a1, struct s_14344d820_1 *a2)
     sub_141a0ea10(&g_14ab5ce68, local_98);
     v4 = atan2f(a2->f0x44_32, a2->f0x54_32);
     local_b8 = v_fsub32x4(v3, v2);
-    ((void (*)(FD_ANYARGS))sub_140681290)(&local_ca, &local_a8, &local_b8, v4, 7, 0x1ffff);
+    sub_140681290(&local_ca, &local_a8, &local_b8, v4, 7, 0x1ffff);
     a1->f0x37a_16 = local_ca;
     a1->f0x378_8 = 1;
     sub_141153750(local_98);

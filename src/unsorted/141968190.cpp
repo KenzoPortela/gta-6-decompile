@@ -7,20 +7,22 @@
 #include "unsorted/144dc06d0.h"
 #include "unsorted/144fd51c0.h"
 
-void class_146398d60::vf34(struct s_140b2f780_2 *a2)
+uint64_t class_146398d60::vf34(struct s_140b2f780_2 *a2)
 {
-    uint64_t v1;
-    void *v2;
+    uint64_t v1, v2;
+    void *v3;
 
     v1 = sub_144fd53c0();
-    if ((uint32_t)sub_144dc06d0(this->f0x2c44_32, (uint32_t)v1) > 0x240c83ff) {
-        this->f0x2c44_32 = (uint32_t)sub_144fd53c0();
+    v2 = sub_144dc06d0(this->f0x2c44_32, (uint32_t)v1);
+    if ((uint32_t)v2 > 0x240c83ff) {
+        v2 = sub_144fd53c0();
+        this->f0x2c44_32 = v2;
     }
-    v2 = (void *)this->f0x2ab8_64;
-    if (v2 == NULL) {
-        return;
+    v3 = (void *)this->f0x2ab8_64;
+    if (v3 == NULL) {
+        return v2;
     }
-    sub_1419681f0(v2, this, a2->f0x84_32, a2->f0x40_32); return;
+    return sub_1419681f0(v3, this, a2->f0x84_32, a2->f0x40_32);
 }
 
 uint64_t sub_1419681f0(void *a1, struct class_146398d60 *a2, int32_t a3, uint32_t a4)

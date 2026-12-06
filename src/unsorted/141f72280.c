@@ -14,8 +14,8 @@ uint128_t sub_141f72280(uint128_t a1)
 {
     struct s_14504fd40_0 *v1;
     struct s_141f72280_32 *v2;
-    struct s_141f72280_33 *v3;
-    struct s_144d9ff70_0 *v4;
+    struct s_144d9ff70_0 *v3;
+    struct s_141f72280_33 *v4;
 
     if (as_f32((uint32_t)a1) > 1.0f) {
         return 0x3f800000;
@@ -24,15 +24,17 @@ uint128_t sub_141f72280(uint128_t a1)
     v2 = (struct s_141f72280_32 *)sub_14504fd40(v1);
     if (v2 != NULL) {
         if ((uint8_t)sub_144e737c0(v2->f0x70_64, v2->f0x78_64, 5) != 0) {
-            return sub_144d9ff70(&g_14759a2d8, a1);
+            v3 = (struct s_144d9ff70_0 *)&g_14759a2d8;
+            return sub_144d9ff70(v3, a1);
         }
     }
-    v3 = (struct s_141f72280_33 *)sub_14504fd40(v1);
-    if (v3 != NULL) {
-        if ((uint8_t)sub_144e737c0(v3->f0x70_64, v3->f0x78_64, 7) != 0) {
-            return sub_144d9ff70(&g_14759a2a0, a1);
+    v4 = (struct s_141f72280_33 *)sub_14504fd40(v1);
+    if (v4 != NULL) {
+        if ((uint8_t)sub_144e737c0(v4->f0x70_64, v4->f0x78_64, 7) != 0) {
+            v3 = (struct s_144d9ff70_0 *)&g_14759a2a0;
+            return sub_144d9ff70(v3, a1);
         }
     }
-    v4 = (*(uint32_u *)&g_14759a1b8 & 0xfffffffe) == 10 ? (struct s_144d9ff70_0 *)&g_14759a268 : (struct s_144d9ff70_0 *)&g_14759a230;
-    return sub_144d9ff70(v4, a1);
+    v3 = (*(uint32_u *)&g_14759a1b8 & 0xfffffffe) == 10 ? (struct s_144d9ff70_0 *)&g_14759a268 : (struct s_144d9ff70_0 *)&g_14759a230;
+    return sub_144d9ff70(v3, a1);
 }

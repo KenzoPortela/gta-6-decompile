@@ -4,12 +4,12 @@
 #include "unsorted/1407e0c50.h"
 #include "unsorted/1407e0ca0.h"
 
-void sub_1407e0c00(struct s_1407e0c00_0 *a1, uint64_t a2)
+uint64_t sub_1407e0c00(struct s_1407e0c00_0 *a1, uint64_t a2)
 {
     uint8_t v1;
 
     v1 = (a1->f0x14_32 >> 29) & 1;
     sub_1407e0c50(a1, a2);
     a1->f0x39_8 = (uint8_t)a2 != 0 ? (uint32_t)*(uint8_t *)&g_146b08c68 : 0;
-    sub_1407e0ca0(a1->f0x14_32, v1, (uint32_t)a2); return;
+    return sub_1407e0ca0(a1->f0x14_32, v1, (uint32_t)a2);
 }

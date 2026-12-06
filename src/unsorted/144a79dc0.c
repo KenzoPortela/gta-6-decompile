@@ -14,8 +14,8 @@ void sub_144a79dc0(struct s_144a79dc0_0 *a1, uint64_t a2, void *a3)
 {
     struct s_144a79dc0_32 *v1;
     int32_t v2;
-    void *v3, *v5, *v6, *v8, *v11;
-    uint64_t v4, v7, v9, v10;
+    void *v3, *v6, *v7, *v10, *v13;
+    uint64_t v4, v5, v8, v9, v11, v12;
     uint64_t local_68;
     uint32_t local_54;
     uint8_t local_50[16];
@@ -32,34 +32,36 @@ void sub_144a79dc0(struct s_144a79dc0_0 *a1, uint64_t a2, void *a3)
             return;
         }
         v3 = (void *)v1->f0x0_64;
-        v4 = 0;
+        v4 = ((uint64_t)(uint32_t)v2 << 2) + ((uint64_t)(uint32_t)v2 << 3);
+        v5 = 0;
         do {
-            if (*(uint32_u *)(a1->f0x0_64 + ((uint64_t)*(uint16_u *)(*(uint64_u *)a1->f0x8_64 + v4 + 10) << 2)) != -1) {
-                v5 = v3 + v4;
-                sub_144a79ed0(local_50, v5, a1, *(uint16_u *)(v5 + 10));
+            if (*(uint32_u *)(a1->f0x0_64 + ((uint64_t)*(uint16_u *)(*(uint64_u *)a1->f0x8_64 + v5 + 10) << 2)) != -1) {
+                v6 = v3 + v5;
+                sub_144a79ed0(local_50, v6, a1, *(uint16_u *)(v6 + 10));
             }
-            v4 = v4 + 12;
-        } while (((uint64_t)(uint32_t)v2 << 2) + ((uint64_t)(uint32_t)v2 << 3) != v4);
+            v5 = v5 + 12;
+        } while (v4 != v5);
     } else {
         if (v2 < 1) {
             return;
         }
-        v6 = (void *)v1->f0x0_64;
-        v7 = 0;
+        v7 = (void *)v1->f0x0_64;
+        v8 = ((uint64_t)(uint32_t)v2 << 2) + ((uint64_t)(uint32_t)v2 << 3);
+        v9 = 0;
         do {
             local_54 = 0x3f800000;
-            if (*(uint32_u *)(a1->f0x0_64 + ((uint64_t)*(uint16_u *)(*(uint64_u *)a1->f0x8_64 + v7 + 10) << 2)) == -1) goto continue_b7;
-            v8 = v6 + v7;
-            v9 = *(uint32_u *)v8;
-            v10 = *(uint32_u *)(v8 + 4);
-            v11 = *(ptr_u *)a3;
+            if (*(uint32_u *)(a1->f0x0_64 + ((uint64_t)*(uint16_u *)(*(uint64_u *)a1->f0x8_64 + v9 + 10) << 2)) == -1) goto continue_b7;
+            v10 = v7 + v9;
+            v11 = *(uint32_u *)v10;
+            v12 = *(uint32_u *)(v10 + 4);
+            v13 = *(ptr_u *)a3;
             local_68 = (uint64_t)&local_54;
-            if ((uint8_t)VTCALL(v11, 5)(a3, v10, v9)   != 0) {
-                sub_144a79ed0(local_50, v8, a1, *(uint16_u *)(v8 + 10));
+            if (((uint8_t (*)(FD_ANYARGS))VTCALL(v13, 5))(a3, v12, v11)   != 0) {
+                sub_144a79ed0(local_50, v10, a1, *(uint16_u *)(v10 + 10));
             }
         continue_b7:
-            v7 = v7 + 12;
-        } while (((uint64_t)(uint32_t)v2 << 2) + ((uint64_t)(uint32_t)v2 << 3) != v7);
+            v9 = v9 + 12;
+        } while (v8 != v9);
     }
     return;
 }
@@ -252,27 +254,26 @@ __regs_t sub_144a7a330(void *a1, void *a2, uint32_t a3, uint32_t a4, uint32_t a5
     v10 = *(uint16_u *)(v8 + 10);
     switch ((uint64_t)v7) {
     case 0:
-        return __tailcall(sub_140135d00(a1 + (v9 << 2), a1 + (v10 << 2)));
+        return __tailcall(sub_140135d00(a1 + (v9 << 2), a1 + (v10 << 2), 0));
     case 1:
-        return __tailcall(sub_140135d00(a1 + (v9 << 2), a1 + (v10 << 2)));
+        return __tailcall(sub_140135d00(a1 + (v9 << 2), a1 + (v10 << 2), 0));
     case 2:
-        return __tailcall(sub_140135d00(a1 + (v9 << 2), a1 + (v10 << 2)));
+        return __tailcall(sub_140135d00(a1 + (v9 << 2), a1 + (v10 << 2), 0));
     case 3:
-        return __tailcall(sub_144a7a470(a1 + (v9 << 2), a1 + (v10 << 2)));
+        return __tailcall(sub_144a7a470(a1 + (v9 << 2), a1 + (v10 << 2), 0));
     case 4:
-        return __tailcall(sub_144e9ec20(a1 + (v9 << 2), a1 + (v10 << 2)));
+        return __tailcall(sub_144e9ec20(a1 + (v9 << 2), a1 + (v10 << 2), 0));
     default:
         __unreachable();
     }
 }
 
-double sub_144a7a470(void *a1, void *a2)
+void sub_144a7a470(void *a1, void *a2)
 {
-    uint64_t v1, v2;
+    uint64_t v1;
 
-    v1 = *(uint64_u *)a2;
-    v2 = *(uint64_u *)a1;
-    *(uint64_u *)a1 = v1;
-    *(uint64_u *)a2 = v2;
-    return as_f64(v1);
+    v1 = *(uint64_u *)a1;
+    *(uint64_u *)a1 = *(uint64_u *)a2;
+    *(uint64_u *)a2 = v1;
+    return;
 }

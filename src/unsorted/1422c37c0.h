@@ -20,6 +20,8 @@ int8_t vf3(void *a2); struct class_1461a87a0 * deleting_dtor(uint32_t a2); void 
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461a87a0) == 400, "");
 
+struct class_1461a87a0;
+
 extern const uint8_t g_1461a87a0[];
 extern const uint8_t g_1461a89a0[];
 extern const uint8_t g_1461a89b0[];
@@ -27,7 +29,7 @@ extern const uint8_t g_1461a89c0[];
 extern const uint8_t g_1461a89d0[];
 extern const uint8_t g_1461a89e0[];
 
-void sub_1422c37c0(void);
+struct class_1461a87a0 *sub_1422c37c0(void);
 
 #ifdef __cplusplus
 }

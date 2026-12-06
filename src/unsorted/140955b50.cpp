@@ -13,7 +13,7 @@ int32_t class_146514960::vf8(struct s_140007b80_0 *a2)
     v1 = this->f0x58_32;
     v2 = a2->f0x0_64;
     v3 = a2->f0x8_64;
-    if (__builtin_expect(!!(v2 == 0), 0)) {
+    if (v2 == 0) {
         *(uint64_u *)local_10 = 2;
         *(uint32_u *)&local_10[8] = v1;
         *(uint16_u *)&local_10[12] = 0xffff;

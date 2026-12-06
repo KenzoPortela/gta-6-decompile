@@ -7,21 +7,24 @@
 #include "unsorted/140669c40.h"
 #include "unsorted/14076bde0.h"
 
-void sub_141bdca40(struct s_141bdca40_0 *a1, uint64_t a2)
+uint64_t sub_141bdca40(struct s_141bdca40_0 *a1, uint64_t a2)
 {
     struct s_14066b190_0 *v1;
+    uint64_t v2;
     uint8_t local_24[4];
 
     v1 = (struct s_14066b190_0 *)a1->f0x88_64;
-    if ((uint8_t)sub_140299090(v1) != 0) {
+    v2 = sub_140299090(v1);
+    if ((uint8_t)v2 != 0) {
         sub_14066b470(local_24);
-        if (sub_14066b190(v1, local_24) != 0) {
-            return;
+        v2 = sub_14066b190(v1, local_24);
+        if (v2 != 0) {
+            return v2;
         }
     }
     if (a1->f0x198_64 == a2) {
-        return;
+        return v2;
     }
     a1->f0x198_64 = a2;
-    sub_14076c100(a1, 512); return;
+    return sub_14076c100(a1, 512);
 }

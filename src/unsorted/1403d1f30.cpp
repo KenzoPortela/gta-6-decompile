@@ -32,7 +32,7 @@ int32_t class_1467149b0::vf86(struct s_1400016d0_33 *a2)
     uint128_t local_38;
 
     if (this->vt->vf58(this)   == (uint64_t)a2) {
-        if ((uint8_t)this->vt->vf156(this)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf156)(this)   == 0) {
             return 341;
         }
     }
@@ -102,7 +102,7 @@ int32_t class_1467149b0::vf86(struct s_1400016d0_33 *a2)
             local_58 = *(uint128_t *)(((char *)((void *)a2)) + 112);
             sub_144dc3790(&local_58, &local_38);
             sub_1426a42f0(this, &local_48);
-            v17 = as_f32((uint32_t)this->vt->vf118(this));
+            v17 = as_f32(((uint32_t (*)(FD_ANYARGS))this->vt->vf118)(this));
             v18 = v_fsub32x4(local_48, local_38);
             v19 = (uint128_t)as_u32(v17 * v17);
             v20 = v_shuffle32x4(v_fmul32x4(v18, v18), 0, 0, 1, 2, 7);

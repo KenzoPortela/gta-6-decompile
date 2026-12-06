@@ -55,7 +55,7 @@ extern uint32_t g_14a94fc34;
 extern uint32_t g_14a94fc38;
 extern uint32_t g_14a94fc3c;
 
-int8_t sub_142ca95c0(struct s_142ca95c0_0 *a1, struct s_142ca95c0_1 *a2);
+void sub_142ca95c0(struct s_142ca95c0_0 *a1, struct s_142ca95c0_1 *a2);
 int8_t sub_142ca9650(struct s_142ca9650_0 *a1, int32_t a2);
 float sub_142ca96d0(struct s_142ca96d0_0 *a1, struct s_142ca96d0_1 *a2);
 int32_t sub_142ca9770(struct s_142ca9770_0 *a1, void *a2, void *a3);
@@ -63,7 +63,7 @@ int32_t sub_142ca97f0(uint32_t a1);
 void sub_142ca9800(struct s_142ca9800_0 *a1);
 int8_t sub_142ca9820(uint32_t a1, int32_t a2);
 void *sub_142ca9830(struct s_142ca9830_0 *a1, uint128_t a2, struct s_142ca9830_2 *a3, uint128_t a4, uint64_t a5, uint32_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10);
-float sub_142ca9d10(struct s_142ca9d10_0 *a1, void *a2, struct s_142ca9d10_2 *a3, void *a4, uint64_t a5, uint64_t a6);
+void sub_142ca9d10(struct s_142ca9d10_0 *a1, void *a2, struct s_142ca9d10_2 *a3, void *a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

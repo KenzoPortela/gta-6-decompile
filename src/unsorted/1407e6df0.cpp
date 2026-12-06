@@ -35,7 +35,7 @@ int32_t class_146601430::vf4(struct s_14004dc20_0 *a2)
 {
     struct s_1407e6df0_33 *v1;
     struct s_1407e6df0_34 *v2;
-    uint64_t v3, v23, v27, v28, v29, v31, v32, v34, v35, v78, v79, v82, v84, v85, v86, v96, v97;
+    uint64_t v3, v23, v27, v28, v29, v31, v32, v34, v35, v78, v79, v82, v84, v85, v86, v96, v97, v107;
     void *v4, *v30, *v37, *v87, *v92, *v102;
     uint32_t v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v20, v24, v25, v26, v33,
         v88, v94, v98, v99, v100, v104, v106;
@@ -324,9 +324,11 @@ int32_t class_146601430::vf4(struct s_14004dc20_0 *a2)
                     }
                     v30 = *(ptr_u *)&local_2208[72];
                     v34 = *(uint64_u *)&local_2208[80];
-                    if (this->f0x3e_8 == 1 && (uint16_t)*(uint32_u *)(((char *)(v37)) + 160) != (uint16_t)v1->f0xa0_32) {
-                        v31 = *(uint32_u *)&local_2208[68];
-                        goto L_b19;
+                    if (this->f0x3e_8 == 1) {
+                        if ((uint16_t)*(uint32_u *)(((char *)(v37)) + 160) != (uint16_t)v1->f0xa0_32) {
+                            v31 = *(uint32_u *)&local_2208[68];
+                            goto L_b19;
+                        }
                     }
                     v91 = (struct s_1407e6df0_38 *)sub_144dd7540(v88);
                     if (v91 != NULL) {
@@ -444,8 +446,9 @@ int32_t class_146601430::vf4(struct s_14004dc20_0 *a2)
             }
         L_b19:
             v3 = (v3 & 0xffffffffffffff00) | (uint8_t)(v29 < v35);
+            v107 = v29 + 1;
             if (v34 + v29 == 0) break;
-            v29 = v29 + 1;
+            v29 = v107;
         }
     }
     return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & 1);

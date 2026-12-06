@@ -6,7 +6,7 @@
 uint64_t sub_1404c7be0(struct s_1404c7be0_0 *a1, void *a2)
 {
     uint128_t v1, v2, v3;
-    int32_t v4;
+    uint32_t v4;
 
     if (a2 == NULL) {
         return 0;

@@ -7,7 +7,7 @@
 #include "unsorted/140113370.h"
 #include "unsorted/1401399d0.h"
 #include "unsorted/14013a6f0.h"
-#include "unsorted/140537400.h"
+#include "unsorted/1406ee1d0.h"
 #include "unsorted/14335cfa0.h"
 #include "unsorted/145003f30.h"
 #include "unsorted/1451da8c0.h"
@@ -68,6 +68,6 @@ void sub_140cd94a0(void)
         v5->f0x12378_16 = v7;
         v5->f0x12522_8 = v5->f0x12522_8 | 0x20;
     }
-    sub_1451da8c0(1.0f);
+    sub_1451da8c0(1.0f, __noarg);
     return;
 }

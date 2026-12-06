@@ -17,11 +17,11 @@ uint64_t sub_143e001b0(void *a1)
     return sub_14088a550(v1->f0x2a8_64, *(uint64_u *)a1, 0);
 }
 
-void sub_143e001f0(struct s_143e001f0_0 *a1)
+uint64_t sub_143e001f0(struct s_143e001f0_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_143e001b0(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = v1;
-    return;
+    return v1;
 }

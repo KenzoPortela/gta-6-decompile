@@ -15,5 +15,5 @@ uint64_t class_14661b6d0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    return sub_1437b5f00(v1, this->f0x14_32, ((char *)((void *)this)) + 24);
+    return sub_1437b5f00(v1, this->f0x14_32, (void *)this + 24);
 }

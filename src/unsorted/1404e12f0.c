@@ -39,16 +39,16 @@ void sub_1404e12f0(uint64_t a1, struct s_1404e12f0_1 *a2)
 
 void sub_1404e13c0(int32_t a1)
 {
-    uint32_t v1, v2, v3;
+    uint32_t v1, v3, v4;
+    void *v2;
 
-    v1 = *(uint32_u *)&g_1498f6080;
-    *(uint32_u *)&g_1498f6080 = v1 + 1;
-    v2 = v1;
-    while (v2 < *(uint16_u *)&g_1499aa6e0) {
-        sub_144f65ff0(*(uint64_u *)(*(uint64_u *)&g_1499aa6d8 + ((uint64_t)v2 << 3)), g_1498f1500 + (int64_t)a1 * 2416);
-        v3 = *(uint32_u *)&g_1498f6080;
-        *(uint32_u *)&g_1498f6080 = v3 + 1;
-        v2 = v3;
+    v1 = atomic_add32((uint64_t)&g_1498f6080, 1);
+    v2 = (void *)g_1498f1500 + (int64_t)a1 * 2416;
+    v3 = v1;
+    while (v3 < *(uint16_u *)&g_1499aa6e0) {
+        sub_144f65ff0(*(uint64_u *)(*(uint64_u *)&g_1499aa6d8 + ((uint64_t)v3 << 3)), v2);
+        v4 = atomic_add32((uint64_t)&g_1498f6080, 1);
+        v3 = v4;
     }
     return;
 }

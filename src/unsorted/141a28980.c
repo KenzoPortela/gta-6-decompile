@@ -3,7 +3,7 @@
 #include "unsorted/141a28980.h"
 #include "unsorted/140117760.h"
 
-void sub_141a28980(struct s_141a28980_0 *a1, void *a2)
+uint64_t sub_141a28980(struct s_141a28980_0 *a1, void *a2)
 {
     v256_t v1;
     uint64_t v2, v3;
@@ -14,6 +14,5 @@ void sub_141a28980(struct s_141a28980_0 *a1, void *a2)
     v3 = a1->f0x0_64;
     *(v256_u *)local_48 = *(v256_u *)a2;
     *(v256_u *)&local_48[32] = v1;
-    ((fn_t)v3)(v2, local_48);
-    return;
+    return ((fn_t)v3)(v2, local_48);
 }

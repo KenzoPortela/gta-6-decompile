@@ -65,6 +65,6 @@ int8_t sub_1423dfe40(struct s_1423dfe40_0 *a1)
     *(uint128_t *)&local_27378[160592] = *(uint128_u *)((void *)a1 + 72);
     *(uint8_t *)&local_27378[111024] = v3 & 1;
     *(uint8_t *)&local_27378[111025] = (v3 >> 1) & 1;
-    sub_145203d50(local_27378);
+    sub_145203d50(local_27378, __noarg);
     return 1;
 }

@@ -6,12 +6,12 @@
 #include "unsorted/14003aff0.h"
 #include "unsorted/1451cd7b0.h"
 
-void sub_1402b56f0(void *a1, struct s_1402b56f0_1 *a2)
+int32_t sub_1402b56f0(void *a1, struct s_1402b56f0_1 *a2)
 {
-    sub_1402b5710((uint64_t)a2->f0x20_32 * 784 + *(uint64_u *)(*(uint64_u *)a1 + 408)); return;
+    return sub_1402b5710((uint64_t)a2->f0x20_32 * 784 + *(uint64_u *)(*(uint64_u *)a1 + 408));
 }
 
-void sub_1402b5710(struct s_1402b5710_0 *a1)
+int32_t sub_1402b5710(struct s_1402b5710_0 *a1)
 {
     uint32_t v1, v4;
     uint64_t v2, v3, v5;
@@ -19,7 +19,7 @@ void sub_1402b5710(struct s_1402b5710_0 *a1)
 
     v1 = a1->f0x4_32;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = 16;
     v3 = 0;
@@ -34,5 +34,5 @@ void sub_1402b5710(struct s_1402b5710_0 *a1)
         v3 = v3 + 1;
         v2 = v2 + 24;
     } while (v3 < v4);
-    return;
+    return v4;
 }

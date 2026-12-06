@@ -9,9 +9,9 @@
 #include "unsorted/14082fec0.h"
 #include "unsorted/14082fee0.h"
 
-void sub_1416c4410(void *a1, struct s_1416c4420_0 *a2)
+uint64_t sub_1416c4410(void *a1, struct s_1416c4420_0 *a2)
 {
-    sub_1416c4420(a2, a1); return;
+    return sub_1416c4420(a2, a1);
 }
 
 uint64_t sub_1416c4420(struct s_1416c4420_0 *a1, void *a2)
@@ -42,8 +42,7 @@ uint64_t sub_1416c4420(struct s_1416c4420_0 *a1, void *a2)
         v3 = (uint8_t)(uint64_t)local_a8;
     } else {
         v4 = a1->f0x344_8;
-        v5 = a1->f0x344_8;
-        a1->f0x344_8 = v4 == v5 ? 3 : v5;
+        v5 = atomic_cas8((uint64_t)&a1->f0x344_8, v4, 3);
         v2 = 1;
         v3 = v4;
     }
@@ -81,9 +80,8 @@ uint64_t sub_1416c4420(struct s_1416c4420_0 *a1, void *a2)
     }
     if (v2 != 0) {
         v18 = a1->f0x344_8;
-        v19 = a1->f0x344_8;
+        v19 = atomic_cas8((uint64_t)&a1->f0x344_8, v18, v3);
         v20 = v18 == v19;
-        a1->f0x344_8 = v20 ? v3 : v19;
         v17 = v20 ? (v17 & 0xffffffffffffff00) | v18 : (v17 & 0xffffffffffffff00) | v19;
     }
     if (*(uint8_t *)&local_a8[96] == 1) {

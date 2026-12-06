@@ -12,7 +12,7 @@
 #include "unsorted/141be5130.h"
 #include "unsorted/14245c960.h"
 #include "unsorted/142462c30.h"
-#include "unsorted/144c06090.h"
+#include "unsorted/144c088c0.h"
 #include "unsorted/144fc2180.h"
 #include "unsorted/145103000.h"
 #include "unsorted/145103080.h"
@@ -66,7 +66,7 @@ void sub_144c0bda0(void *a1, struct s_142462c30_0 *a2)
             if ((uint32_t)sub_142462c30(a2) != 1) {
                 sub_1453c8340(local_20, "%dA", (uint32_t)sub_142462c30(a2));
                 v1 = *(uint64_u *)local_20;
-                ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, *(int8_t *)&local_20[15] < 0 ? (uint64_t)local_20 : (v1 != 0 ? v1 : (uint64_t)&g_14678d1bb),   &v2);
+                sub_144fc2180(0, *(int8_t *)&local_20[15] < 0 ? (uint64_t)local_20 : (v1 != 0 ? v1 : (uint64_t)&g_14678d1bb),   &v2);
                 *(uint32_u *)a1 = v2;
                 sub_1403c9020(local_20);
                 return;

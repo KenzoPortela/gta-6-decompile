@@ -22,11 +22,11 @@ int32_t sub_14201d410(uint32_t a1, void *a2)
     v1 = (struct s_14201d410_33 *)sub_144f91750(a1);
     if (v1 != NULL) {
         v2 = sub_144f1fce0(v1->f0x4c_16, 0);
-        v3 = (void *)sub_144f1b9b0((uint16_t)v2);
+        v3 = (void *)sub_144f1b9b0((uint16_t)v2, 0);
         if (v3 == NULL) {
             return 0;
         }
-        if ((uint8_t)VCALL(v3, 1)(v3, 0xfb9ad9d7)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0xfb9ad9d7)   == 0) {
             return 0;
         }
         if ((uint8_t)sub_1452861d0(v1, (uint32_t)v2, 1, 1) == 0) {

@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/1458cbc50.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140018d40.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/140560450.h"
@@ -19,8 +20,8 @@ void class_1465c79a0::vf4()
     uint64_t local_18;
 
     local_18 = 0;
-    local_20 = ((uint64_t)(sub_1457daf00(this, ((uint64_t)(sub_140560450)), 0, &local_18)));
-    sub_1410c0d70(((void *)(this->f0x10_64)), &local_20, 0, ((uint64_t)(&local_18)));
+    local_20 = sub_1457daf00(this, sub_140560450, 0, &local_18);
+    sub_1410c0d70(this->f0x10_64, &local_20, 0);
     sub_1458cbca0(this); return;
 }
 
@@ -42,11 +43,11 @@ void sub_1458cbca0(struct class_1465c79a0 *a1)
             v3 = (struct s_140019720_1 *)sub_144e58980(v2->f0x9c_32);
             if (v3 != NULL) {
                 v4 = sub_14523f890(v1);
-                v5 = ((char *)((void *)a1)) + 48;
-                sub_140e9d580(((struct s_1403c9470_0 *)(v5)), v2, ((void *)(v4)), *(uint32_u *)(a1->f0x8_64 + 16));
-                sub_140f2f4f0(((struct s_1403c9470_0 *)(v5)), 1);
+                v5 = (void *)a1 + 48;
+                sub_140e9d580(v5, v2, v4, *(uint32_u *)(a1->f0x8_64 + 16));
+                sub_140f2f4f0(v5, 1);
                 a1->f0xd4_8 = a1->f0xd4_8 | 4;
-                sub_140019720(((struct s_140019720_0 *)(((char *)((void *)a1)) + 112)), v3); return;
+                sub_140019720((void *)a1 + 112, v3); return;
             }
         }
     }

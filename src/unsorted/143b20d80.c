@@ -32,7 +32,9 @@ int32_t sub_143b20d80(void)
             v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
             if (v7 == NULL) goto continue_143b20e61;
             v8 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));
-            if (((v8 >> 17) & 0x3ff) != v5 >> 22 || (v9 = v7->f0x30_32, (v8 & v9) != v9)) goto continue_143b20e61;
+            if (((v8 >> 17) & 0x3ff) != v5 >> 22) goto continue_143b20e61;
+            v9 = v7->f0x30_32;
+            if ((v8 & v9) != v9) goto continue_143b20e61;
             v10 = (void *)v7->f0x0_64;
             if (v10 == NULL) goto continue_143b20e61;
             v11 = *(uint32_u *)(v10 + (uint32_t)v6 * v7->f0x8_32 + 156);

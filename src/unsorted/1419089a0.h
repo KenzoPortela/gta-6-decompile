@@ -52,8 +52,8 @@ struct s_140d37020_0;
 struct s_140d37020_0;
 
 void sub_1419089a0(struct s_1419089a0_0 *a1, void *a2, struct s_1419089a0_2 *a3);
-int32_t sub_141909190(struct s_141909190_0 *a1, struct s_141909190_1 *a2, void *a3);
-int32_t sub_1419092e0(struct s_1419092e0_0 *a1, void *a2, void *a3, void *a4);
+void sub_141909190(struct s_141909190_0 *a1, struct s_141909190_1 *a2, void *a3);
+void sub_1419092e0(struct s_1419092e0_0 *a1, void *a2, void *a3, void *a4);
 void sub_1419095f0(struct s_1419095f0_0 *a1, void *a2, float a3, void *a4);
 
 #ifdef __cplusplus

@@ -9,17 +9,17 @@
 uint64_t sub_14544e060(uint64_t a1, struct s_14544e060_1 *a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7)
 {
     struct s_14544e060_32 *v1;
-    void *v2, *v5, *v6, *v22, *v28, *v65;
-    int32_t v3, v59, v96, v103, v104;
-    uint64_t v4, v8, v9, v16, v23, v99;
+    void *v2, *v5, *v6, *v22, *v28, *v65, *v99;
+    int32_t v3, v59, v96, v104, v105;
+    uint64_t v4, v8, v9, v16, v23, v100;
     uint128_t v7, v10, v11, v12, v13, v14, v17, v18, v19, v20, v21, v24, v25, v26, v27, v29, v30, v31,
         v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50,
         v51, v52, v53, v54, v55, v56, v57, v58, v61, v62, v63, v64, v66, v67, v68, v69, v70, v71, v72,
         v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85, v86, v87, v88, v89, v90, v91,
-        v92, v93, v94, v95, v101;
+        v92, v93, v94, v95, v102;
     uint32_t v15, v60, v97;
     struct s_14544e060_33 *v98;
-    int64_t v100, v102;
+    int64_t v101, v103;
     uint8_t local_1a8[64];
     uint8_t local_168[192];
     uint128_t local_a8;
@@ -213,25 +213,26 @@ L_b20:
         return v23;
     }
     v98 = (struct s_14544e060_33 *)a7;
-    v99 = (uint64_t)local_168;
-    v100 = 0;
+    v99 = (void *)v98 + 208;
+    v100 = (uint64_t)local_168;
+    v101 = 0;
     do {
-        v101 = *(uint128_t *)v99;
-        v102 = (int32_t)v1->f0x80_32;
-        v103 = v98->f0x190_32;
-        if (v103 != 12) {
-            v98->f0x190_32 = v103 + 1;
-            *(uint128_t *)((void *)v98 + 208 + ((int64_t)v103 << 4)) = v101;
-        }
-        if (v100 >= v102) goto continue_14544e428;
-        v104 = v98->f0xc0_32;
+        v102 = *(uint128_t *)v100;
+        v103 = (int32_t)v1->f0x80_32;
+        v104 = v98->f0x190_32;
         if (v104 != 12) {
-            v98->f0xc0_32 = v104 + 1;
-            *(uint128_t *)((void *)v98 + ((int64_t)v104 << 4)) = v101;
+            v98->f0x190_32 = v104 + 1;
+            *(uint128_t *)(v99 + ((int64_t)v104 << 4)) = v102;
+        }
+        if (v101 >= v103) goto continue_14544e428;
+        v105 = v98->f0xc0_32;
+        if (v105 != 12) {
+            v98->f0xc0_32 = v105 + 1;
+            *(uint128_t *)((void *)v98 + ((int64_t)v105 << 4)) = v102;
         }
     continue_14544e428:
-        v100 = v100 + 1;
-        v99 = v99 + 16;
-    } while (v100 < *(int32_u *)v2);
+        v101 = v101 + 1;
+        v100 = v100 + 16;
+    } while (v101 < *(int32_u *)v2);
     return v23;
 }

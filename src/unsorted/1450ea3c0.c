@@ -37,12 +37,12 @@ void sub_1450ea3c0(void *a1, void *a2)
             v6 = *(uint16_u *)v3 != 0xffff;
             v7 = a1 + ((uint64_t)((uint32_t)v2 >> 5) << 2);
             *(uint32_u *)v7 = (*(uint32_u *)v7 & ~((uint32_t)1 << ((uint32_t)v2 & 0x1f))) | (((uint32_t)1 << ((uint8_t)v2 & 0x1f)) & -(int32_t)v6);
-            if (!v6) goto continue_1450ea462;
+            if (!v6) goto continue_b5;
             if ((uint32_t)sub_1402251c0(v3) == 0) {
                 *(uint32_u *)&g_14ab7a310 = v2;
             }
         }
-    continue_1450ea462:
+    continue_b5:
         if (v2 > 0) {
             v2 = v2 - 1;
         } else {

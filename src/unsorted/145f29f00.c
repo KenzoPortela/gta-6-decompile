@@ -6,12 +6,12 @@
 #include "unsorted/14160bca0.h"
 #include "unsorted/145f29e10.h"
 
-void class_14667d1e0__vf10(struct class_14667d1e0 *self)
+uint64_t class_14667d1e0__vf10(struct class_14667d1e0 *self)
 {
     uint32_t v1, v2, v3, v4, v7, v9;
-    uint64_t v5, v6, v11, v12, v13, v15, v16;
+    uint64_t v5, v6, v11, v12, v13, v14, v16, v17;
     struct s_145f29f00_32 *v8, *v10;
-    uint128_t v14;
+    uint128_t v15;
 
     v1 = self->f0x2c_32;
     v2 = self->f0x28_32;
@@ -26,7 +26,7 @@ void class_14667d1e0__vf10(struct class_14667d1e0 *self)
             v5 = self->f0x30_64;
             self->f0x30_64 = self->f0x40_64;
             self->f0x40_64 = v5;
-            return;
+            return v5;
         }
     }
     if (v1 <= v3) {
@@ -60,18 +60,20 @@ void class_14667d1e0__vf10(struct class_14667d1e0 *self)
     memcpy(v8->f0x8_64 + v11, v11 + v10->f0x8_64, (v7 - v6) << 4);
 L_b13:
     if ((uint32_t)v6 != 0) {
-        v12 = 0;
+        v12 = (uint64_t)(uint32_t)v6 << 4;
+        v13 = 0;
         do {
-            v13 = self->f0x30_64 + v12;
-            v14 = *(uint128_t *)v13;
-            v15 = self->f0x40_64 + v12;
-            *(uint128_t *)v13 = *(uint128_t *)v15;
-            *(uint128_t *)v15 = v14;
-            v12 = v12 + 16;
-        } while ((uint64_t)(uint32_t)v6 << 4 != v12);
+            v14 = self->f0x30_64 + v13;
+            v15 = *(uint128_t *)v14;
+            v16 = self->f0x40_64 + v13;
+            *(uint128_t *)v14 = *(uint128_t *)v16;
+            *(uint128_t *)v16 = v15;
+            v13 = v13 + 16;
+        } while (v12 != v13);
     }
-    v16 = self->f0x28_64;
-    self->f0x28_64 = self->f0x38_64;
-    self->f0x38_64 = v16;
-    return;
+    v5 = self->f0x38_64;
+    v17 = self->f0x28_64;
+    self->f0x28_64 = v5;
+    self->f0x38_64 = v17;
+    return v5;
 }

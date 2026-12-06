@@ -7,8 +7,8 @@
 void sub_142515930(struct s_142515930_0 *a1, struct s_142515930_1 *a2, struct s_142515930_2 *a3)
 {
     uint32_t v1, v5, v8, v10;
-    void *v2, *v4, *v6, *v7, *v9;
-    uint64_t v3, v11;
+    void *v2, *v4, *v6, *v9;
+    uint64_t v3, v7, v11;
 
     v1 = a2->f0x8_32;
     if (v1 != 0) {
@@ -30,12 +30,12 @@ void sub_142515930(struct s_142515930_0 *a1, struct s_142515930_1 *a2, struct s_
     v5 = a3->f0x8_32;
     if (v5 != 0) {
         v6 = (void *)a3->f0x0_64;
-        v7 = v6;
+        v7 = ((uint64_t)v5 << 4) + (uint64_t)v6;
         do {
-            *(uint64_u *)v7 = 0;
-            *(ptr_u *)(v7 + 8) = (void *)sub_140004870;
-            v7 = v7 + 16;
-        } while ((uint64_t)v7 != ((uint64_t)v5 << 4) + (uint64_t)v6);
+            *(uint64_u *)v6 = 0;
+            *(ptr_u *)(v6 + 8) = (void *)sub_140004870;
+            v6 = v6 + 16;
+        } while ((uint64_t)v6 != v7);
     }
     v8 = a2->f0x8_32;
     if (v8 != 0) {

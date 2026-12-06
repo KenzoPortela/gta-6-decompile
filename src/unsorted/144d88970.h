@@ -163,8 +163,8 @@ void sub_144d89250(void *a1, struct s_144d89250_1 *a2, struct s_144d89250_2 *a3,
 void sub_144d89380(void *a1, struct s_144d89380_1 *a2, void *a3, void *a4, uint64_t a5);
 void sub_144d89450(void *a1, struct s_144d89450_1 *a2, void *a3, void *a4, uint64_t a5);
 void sub_144d89530(void *a1, struct s_144d89530_1 *a2, struct s_144d89530_2 *a3, void *a4, uint64_t a5);
-uint64_t sub_144d89620(struct s_144d89620_0 *a1, struct s_14538ddc0_2 *a2);
-int8_t sub_144d89740(struct s_144d89740_0 *a1, struct s_144d89740_1 *a2);
+void sub_144d89620(struct s_144d89620_0 *a1, struct s_14538ddc0_2 *a2);
+void sub_144d89740(struct s_144d89740_0 *a1, struct s_144d89740_1 *a2);
 
 #ifdef __cplusplus
 }

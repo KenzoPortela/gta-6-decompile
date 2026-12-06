@@ -88,7 +88,7 @@ struct s_1418c1be0_1;
 
 extern const uint8_t g_14669deb0[];
 
-void sub_1418c2270(struct class_146697e90 *a1, struct s_1418c2270_1 *a2, uint128_t a3);
+uint64_t sub_1418c2270(struct class_146697e90 *a1, struct s_1418c2270_1 *a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

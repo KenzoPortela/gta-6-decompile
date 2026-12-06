@@ -39,7 +39,7 @@ extern uint64_t g_14ab1a488;
 void sub_141bcad10(struct s_1400be080_0 *a1, uint32_t a2);
 void *sub_141bcae50(uint32_t a1);
 void *sub_141bcae80(struct s_141bcae80_0 *a1);
-uint64_t sub_141bcaf80(struct s_141bcaf80_0 *a1, struct s_141bcaf80_1 *a2, struct s_141bcaf80_2 *a3);
+void sub_141bcaf80(struct s_141bcaf80_0 *a1, struct s_141bcaf80_1 *a2, struct s_141bcaf80_2 *a3);
 void sub_141bcb220(uint32_t a1, void *a2);
 
 #ifdef __cplusplus

@@ -24,18 +24,18 @@ void class_1463aa7a0::vf1(struct s_140123730_33 *a2)
     uint32_t v2, v9;
     struct s_141d91960_33 *v3;
     uint16_t v4, v5, v8;
-    struct s_141d91960_34 *v6, *v7;
-    void *v10;
-    uint64_t v11, v12, v13;
+    struct s_141d91960_34 *v6;
+    void *v7, *v10;
+    uint64_t v11, v12, v13, v14;
     uint8_t local_48[12];
     uint8_t local_38[12];
 
     *(uint64_u *)local_48 = 0;
     *(uint32_u *)&local_48[8] = 0;
     v1 = (struct s_141d91960_32 *)sub_140203e00();
-    sub_141d91ab0(((struct s_1410d5b60_33 *)(v1)), this->f0xc_32, ((struct s_140123730_33 *)(local_48)));
+    sub_141d91ab0(v1, this->f0xc_32, local_48);
     v2 = this->f0x8_32;
-    v3 = (struct s_141d91960_33 *)sub_141d91a70(((struct s_140004ce0_1 *)(sub_140504440(((void *)(v1->f0x20_64)), v1->f0x28_32, this->f0x10_32))), v2);
+    v3 = (struct s_141d91960_33 *)sub_141d91a70(sub_140504440(v1->f0x20_64, v1->f0x28_32, this->f0x10_32), v2);
     if (v3 != NULL) {
         v4 = v3->f0x8_16;
         if (a2->f0xa_16 >= v4) {
@@ -46,32 +46,33 @@ void class_1463aa7a0::vf1(struct s_140123730_33 *a2)
         }
         if (v5 != 0) {
             v6 = (struct s_141d91960_34 *)v3->f0x0_64;
-            v7 = v6;
+            v7 = (void *)v6 + (uint64_t)v5 * 12;
             do {
                 v8 = *(uint16_u *)&local_48[8];
                 if (v8 == 0) goto continue_b9;
-                v9 = v7->f0x8_32;
+                v9 = v6->f0x8_32;
                 v10 = *(ptr_u *)local_48;
-                v11 = 0;
+                v11 = (uint32_t)v8 << 2;
+                v12 = 0;
                 do {
-                    if (*(uint32_u *)(((char *)(v10)) + v11) == v9) {
-                        v12 = (v11 & 0xffffffffffffff00) | this->f0x14_8;
-                        *(uint32_u *)&local_38[8] = v7->f0x8_32;
-                        *(uint64_u *)local_38 = v7->f0x0_64;
-                        sub_1412d0d50(a2, ((struct s_1401807d0_0 *)(local_38)), v12);
+                    if (*(uint32_u *)(v10 + v12) == v9) {
+                        v13 = (v12 & 0xffffffffffffff00) | this->f0x14_8;
+                        *(uint32_u *)&local_38[8] = v6->f0x8_32;
+                        *(uint64_u *)local_38 = v6->f0x0_64;
+                        sub_1412d0d50(a2, local_38, v13);
                         goto continue_b9;
                     }
-                    v11 = v11 + 4;
-                } while ((uint32_t)v8 << 2 != v11);
+                    v12 = v12 + 4;
+                } while (v11 != v12);
             continue_b9:
-                v7 = ((struct s_14001b020_1 *)(((char *)((void *)v7)) + 12));
-            } while ((uint64_t)v7 != (uint64_t)v6 + (uint64_t)v5 * 12);
+                v6 = (void *)v6 + 12;
+            } while (v6 != v7);
         }
     }
     if (*(uint16_u *)&local_48[10] != 0) {
-        v13 = *(uint64_u *)local_48;
-        if (v13 != 0) {
-            sub_144d9c130(v13);
+        v14 = *(uint64_u *)local_48;
+        if (v14 != 0) {
+            sub_144d9c130(v14);
         }
     }
     return;
@@ -89,7 +90,7 @@ void *sub_141d91a70(struct s_141d91a70_0 *a1, uint32_t a2)
     if (v1 == 0) {
         return NULL;
     }
-    v2 = ((struct s_141d91a70_32 *)(*(ptr_u *)(a1->f0x0_64 + ((uint64_t)(a2 % v1) << 3))));
+    v2 = *(ptr_u *)(a1->f0x0_64 + ((uint64_t)(a2 % v1) << 3));
     if (v2 == NULL) {
         return NULL;
     }
@@ -148,10 +149,10 @@ void sub_141d91ab0(struct s_141d91ab0_0 *a1, int32_t a2, struct s_141d91ab0_2 *a
     v3 = (uint64_t)local_60;
 L_b12:
     *(uint64_u *)(v3 + 24) = v2;
-    sub_1433291d0(a1->f0x3f0_32, ((void *)(a1->f0x3f8_64)), ((struct s_140007b80_0 *)(v3)));
+    sub_1433291d0(a1->f0x3f0_32, a1->f0x3f8_64, v3);
     return;
 L_141d91b93:
-    sub_143329260(((struct s_14331d520_0 *)(((char *)((void *)a1)) + 128)), &local_74, a3);
+    sub_143329260((void *)a1 + 128, &local_74, a3);
     if (a3->f0x8_16 != 0) {
         return;
     }
@@ -163,7 +164,7 @@ L_141d91b93:
         __unknown("unlifted vpmaskmovd mem=rw",   v5,   trunc128_256(v7),   0.0,   extract128_256(v7, 128),   0);
         __unknown("unlifted vpmaskmovd mem=rw",   v5,   trunc128_256(v7),   0.0,   extract128_256(v7, 128),   0);
         if (v4 != NULL) {
-            sub_144d9c130(((uint64_t)(v4)));
+            sub_144d9c130(v4);
         }
         a3->f0xa_16 = 16;
         a3->f0x0_64 = (uint64_t)v5;
@@ -173,6 +174,6 @@ L_141d91b93:
         v8 = 0;
     }
     a3->f0x8_16 = v8 + 1;
-    *(uint32_u *)(((char *)(v4)) + ((uint64_t)(uint16_t)v8 << 2)) = a2;
+    *(uint32_u *)(v4 + ((uint64_t)(uint16_t)v8 << 2)) = a2;
     return;
 }

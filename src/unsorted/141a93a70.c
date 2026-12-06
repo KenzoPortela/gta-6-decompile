@@ -9,11 +9,12 @@
 #include "unsorted/1451e8d80.h"
 #include "unsorted/14536b740.h"
 
-void sub_141a93a70(struct s_141a93a70_0 *a1)
+void *sub_141a93a70(struct s_141a93a70_0 *a1)
 {
     struct s_141a93a70_32 *v1;
     uint64_t v2, v4, v5;
     struct s_141a93a70_33 *v3;
+    void *v6;
     uint64_t local_40;
     uint128_t local_38;
     uint128_t local_28;
@@ -33,8 +34,9 @@ void sub_141a93a70(struct s_141a93a70_0 *a1)
     }
     local_28 = *(uint128_u *)((void *)v1 + 24);
     sub_141a93b20(v3->f0x10_64, &local_38, v1->f0x8_32, v1->f0x10_32, &local_28);
-    *(uint128_u *)a1->f0x8_64 = local_38;
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint128_u *)v6 = local_38;
+    return v6;
 }
 
 void sub_141a93b20(struct class_146696f80 *a1, void *a2, uint32_t a3, uint64_t a4, uint64_t a5)

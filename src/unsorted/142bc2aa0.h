@@ -69,12 +69,12 @@ extern uint32_t g_14983c024;
 extern uint32_t g_14983c06c;
 
 float sub_142bc2aa0(void);
-int32_t sub_142bc2b30(struct s_142bc2b30_0 *a1, struct s_142bc2b30_1 *a2);
-void sub_142bc2c00(struct s_142bc2c00_0 *a1, uint32_t a2);
+void sub_142bc2b30(struct s_142bc2b30_0 *a1, struct s_142bc2b30_1 *a2);
+uint64_t sub_142bc2c00(struct s_142bc2c00_0 *a1, uint32_t a2);
 void sub_142bc2d60(uint32_t a1, void *a2);
 void sub_142bc2dc0(void);
 void *sub_142bc2eb0(void *a1, void *a2);
-int32_t sub_142bc2ee0(void);
+void sub_142bc2ee0(void);
 void *sub_142bc2f40(void);
 uint64_t sub_142bc2f70(void *a1);
 void sub_142bc2f80(void);

@@ -3,7 +3,7 @@
 #include "unsorted/1425706f0.h"
 #include "unsorted/14047eca0.h"
 
-void sub_1425706f0(struct s_1425706f0_0 *a1)
+uint64_t sub_1425706f0(struct s_1425706f0_0 *a1)
 {
     struct s_1425706f0_32 *v1;
     struct s_1425706f0_33 *v2;
@@ -72,7 +72,7 @@ void sub_1425706f0(struct s_1425706f0_0 *a1)
     }
 L_b26:
     if ((int32_t)v5 < v6) {
-        VCALL(v1, 2)(v1); return;
+        return VCALL(v1, 2)(v1);
     }
     v15 = v1->f0xee_8;
     v16 = v15;
@@ -84,5 +84,5 @@ L_b26:
     if (a1->f0x25_8 == 1 && ((~v1->f0xb_8 | v16) & 1) != 0) {
         v1->f0xe0_8 = 1;
     }
-    VCALL(v1, 2)(v1); return;
+    return VCALL(v1, 2)(v1);
 }

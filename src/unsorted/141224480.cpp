@@ -8,7 +8,7 @@
 
 void class_146732690::ctor()
 {
-    this->vt = ((struct class_146732690_vtbl *)((void *)&g_146732690));
-    sub_140d04a30(((char *)((void *)this)) + 64);
+    this->vt = (void *)&g_146732690;
+    sub_140d04a30((void *)this + 64);
     ((struct class_14663e320 *)((struct class_14663e320 *)this))->ctor_4(); return;
 }

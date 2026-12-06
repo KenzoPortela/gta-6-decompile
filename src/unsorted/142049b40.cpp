@@ -18,9 +18,9 @@ int32_t class_1464ece30::vf1(struct s_14004dc20_0 *a2, void *a3)
     if (v1 != NULL) {
         v2 = (struct s_142049b40_33 *)sub_144fc0920(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = ((uint64_t)(sub_144fc0990(v2->f0x24_32, ((void *)(v2->f0x28_64)), this->f0x10_8)));
+            v3 = sub_144fc0990(v2->f0x24_32, v2->f0x28_64, this->f0x10_8);
             if (v3 != 0) {
-                sub_144ed0120(a3, this->f0x8_32, ((void *)(v3)));
+                sub_144ed0120(a3, this->f0x8_32, v3);
                 return ((uint64_t)this & 0xffffffffffffff00) | 1;
             }
         }

@@ -36,10 +36,10 @@ int8_t sub_141a1b4e0(struct s_141a1b4e0_0 *a1, struct s_141a1b4e0_1 *a2)
 int32_t sub_141a1b550(uint32_t a1, void *a2, struct s_141a1b550_2 *a3)
 {
     uint64_t rax;
-    uint64_t v1, v4, v5, v7;
-    uint32_t v2, v6;
+    uint64_t v1, v4, v5, v6, v8;
+    uint32_t v2, v7;
     void *v3;
-    uint8_t v8, v9, v10, v11;
+    uint8_t v9, v10, v11, v12;
 
     v1 = (rax & 0xffffffffffffff00) | 1;
     if (a3->f0x12_8 != 0) {
@@ -51,39 +51,40 @@ int32_t sub_141a1b550(uint32_t a1, void *a2, struct s_141a1b550_2 *a3)
     }
     v3 = (void *)a3->f0x8_64;
     if (a3->f0x10_8 != 0) {
-        v4 = 0;
+        v4 = (uint64_t)v2 - 1;
+        v5 = 0;
         for (;;) {
-            v1 = sub_141a1b600(*(uint32_u *)(v3 + (v4 << 2)), a1, a2);
+            v1 = sub_141a1b600(*(uint32_u *)(v3 + (v5 << 2)), a1, a2);
             if ((uint8_t)v1 == 0) {
                 return v1;
             }
-            if ((uint64_t)v2 - 1 != v4) {
-                v4 = v4 + 1;
+            if (v4 != v5) {
+                v5 = v5 + 1;
             } else {
                 break;
             }
         }
     } else {
-        v5 = 0;
+        v6 = 0;
         for (;;) {
-            v6 = *(uint32_u *)(v3 + (v5 << 2));
-            v7 = sub_141a1b600(v6, a1, a2);
-            if ((uint8_t)v7 != 0) {
-                v8 = a3->f0x11_8;
-                v9 = v8 ^ 1;
-                v10 = v9;
-                v11 = v8;
+            v7 = *(uint32_u *)(v3 + (v6 << 2));
+            v8 = sub_141a1b600(v7, a1, a2);
+            if ((uint8_t)v8 != 0) {
+                v9 = a3->f0x11_8;
+                v10 = v9 ^ 1;
+                v11 = v10;
+                v12 = v9;
                 break;
             }
-            v5 = v5 + 1;
-            if (v2 == v5) {
-                v9 = 1;
-                v10 = 0;
-                v11 = a3->f0x11_8;
+            v6 = v6 + 1;
+            if (v2 == v6) {
+                v10 = 1;
+                v11 = 0;
+                v12 = a3->f0x11_8;
                 break;
             }
         }
-        v1 = (v11 & 1) != 0 ? (uint32_t)v9 : (uint32_t)v10;
+        v1 = (v12 & 1) != 0 ? (uint32_t)v10 : (uint32_t)v11;
     }
     return v1;
 }

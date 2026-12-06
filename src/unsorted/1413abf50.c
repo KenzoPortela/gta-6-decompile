@@ -11,7 +11,7 @@
 #include "unsorted/14461a3c0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1413abf50(void)
+int32_t sub_1413abf50(void)
 {
     uint64_t v1;
 
@@ -39,5 +39,5 @@ void sub_1413abf50(void)
     *(uint32_u *)&g_149e38b48 = 0;
     *(uint64_u *)&g_149e38b50 = 127;
     *(uint64_u *)&g_149e38b58 = 127;
-    return;
+    return 127;
 }

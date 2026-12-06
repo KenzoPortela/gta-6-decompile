@@ -8,7 +8,7 @@
 void sub_1457d99b0(struct s_140203db0_0 *a1, void *a2)
 {
     if (a2 != NULL) {
-        a1 = (void *)a1 + ((uint32_t)(uint8_t)VCALL(a2, 9)(a2)   << 4);
+        a1 = (void *)a1 + ((uint32_t)((uint8_t (*)(FD_ANYARGS))VCALL(a2, 9))(a2)   << 4);
     }
     sub_1409620b0(a1, 1); return;
 }

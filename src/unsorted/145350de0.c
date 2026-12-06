@@ -14,10 +14,10 @@
 void sub_145350de0(void)
 {
     struct s_145350de0_32 *v1;
-    uint32_t v2, v4, v7;
+    uint32_t v2, v4, v7, v8;
     uint64_t v3, v5;
     struct s_145350de0_33 *v6;
-    uint8_t v8;
+    uint8_t v9;
     uint32_t local_3c;
     uint8_t local_38[12];
     uint64_t local_28;
@@ -43,12 +43,13 @@ void sub_145350de0(void)
         sub_144eaa760(local_38);
         v7 = *(uint32_u *)&local_38[8];
         v1 = *(ptr_u *)local_38;
+        v8 = (__clobbered_rcx & 0xffffffffffffff00) | (uint8_t)(v7 != -1);
         if (v1 == NULL) {
-            v8 = v7 != -1;
+            v9 = v8;
         } else {
-            v8 = 1;
+            v9 = 1;
         }
         v3 = v7;
-    } while (v8 != 0);
+    } while (v9 != 0);
     return;
 }

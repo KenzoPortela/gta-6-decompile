@@ -80,7 +80,7 @@ int8_t sub_141b8a0e0(struct s_141b8a0e0_0 *a1, void *a2, uint8_t a3)
                 sub_141b8a400(v11, &local_e8);
                 v13 = (struct s_141b8a0e0_32 *)sub_145091b60(v11, &local_e8);
                 if (v13 != NULL) {
-                    if ((uint8_t)VCALL(v13, 7)(v13)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 7))(v13)   != 0) {
                         VCALL(v13, 6)(v13, &local_e8);
                         local_118 = *(uint128_t *)((void *)a1 + 112);
                         sub_144dc3790(&local_118, &local_f8);

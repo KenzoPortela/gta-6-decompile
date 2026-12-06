@@ -43,7 +43,7 @@ void *sub_141894990(void *a1)
         v1 = NULL;
     } else {
         sub_14134fa20(local_14);
-        v1 = (uint8_t)VCALL(a1, 0)(a1, local_14)   != 0 ? a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, local_14)   != 0 ? a1 : NULL;
     }
     return v1;
 }

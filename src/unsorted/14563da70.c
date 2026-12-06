@@ -28,12 +28,10 @@ struct s_14563da70_0 *sub_14563da70(struct s_14563da70_0 *a1, struct s_145614dd0
     a4->f0x8_64 = 0;
     v1 = (struct s_14563da70_32 *)a3->f0x8_64;
     if (v1 != NULL) {
-        v2 = v1->f0x8_32;
-        v1->f0x8_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1);
-            v3 = v1->f0xc_32;
-            v1->f0xc_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
             if (v3 == 1) {
                 VCALL(v1, 1)(v1);
             }
@@ -41,12 +39,10 @@ struct s_14563da70_0 *sub_14563da70(struct s_14563da70_0 *a1, struct s_145614dd0
     }
     v4 = (struct s_14563da70_33 *)a4->f0x8_64;
     if (v4 != NULL) {
-        v5 = v4->f0x8_32;
-        v4->f0x8_32 = v5 - 1;
+        v5 = atomic_add32((uint64_t)&v4->f0x8_32, 0xffffffff);
         if (v5 == 1) {
             VCALL(v4, 0)(v4);
-            v6 = v4->f0xc_32;
-            v4->f0xc_32 = v6 - 1;
+            v6 = atomic_add32((uint64_t)&v4->f0xc_32, 0xffffffff);
             if (v6 == 1) {
                 VCALL(v4, 1)(v4);
             }

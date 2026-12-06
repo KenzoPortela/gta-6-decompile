@@ -35,7 +35,7 @@ int8_t class_14661c630::vf4(struct s_14004dc20_0 *a2)
         if (v5 == 0) {
             return 0;
         }
-        v4 = (struct s_1443ef250_35 *)sub_1440f73b0(((struct s_14003d350_38 *)(v3->f0xf90_64)), v3->f0xf98_32, v5);
+        v4 = (struct s_1443ef250_35 *)sub_1440f73b0(v3->f0xf90_64, v3->f0xf98_32, v5);
         if (v4 == NULL) {
             return 0;
         }

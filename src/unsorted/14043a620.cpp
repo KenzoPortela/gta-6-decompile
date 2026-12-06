@@ -8,16 +8,16 @@
 #include "unsorted/14043a730.h"
 #include "unsorted/14526f790.h"
 
-void class_1466d21b0::vf11(void *a2, struct s_14000b830_32 *a3)
+uint64_t class_1466d21b0::vf11(void *a2, struct s_14000b830_32 *a3)
 {
-    sub_14043a630(this, a2, a3); return;
+    return sub_14043a630(this, a2, a3);
 }
 
-void sub_14043a630(struct class_1466d21b0 *a1, void *a2, struct s_14526f7b0_2 *a3)
+uint64_t sub_14043a630(struct class_1466d21b0 *a1, void *a2, struct s_14526f7b0_2 *a3)
 {
     struct s_14043a630_32 *v1;
     uint32_t v2;
-    uint64_t v3, v6;
+    uint64_t v3, v6, v7;
     int32_t v4;
     struct s_14043a630_33 *v5;
 
@@ -34,7 +34,7 @@ void sub_14043a630(struct class_1466d21b0 *a1, void *a2, struct s_14526f7b0_2 *a
     }
     v4 = *(uint32_u *)&g_14a938ae0;
     if (v4 <= 0) {
-        return;
+        return v4;
     }
     v5 = ((struct s_140082520_32 *)(((char *)((void *)&g_14a938ae0)) - ((int64_t)v4 << 7)));
     v6 = 129 - (int64_t)v4;
@@ -42,9 +42,10 @@ void sub_14043a630(struct class_1466d21b0 *a1, void *a2, struct s_14526f7b0_2 *a
         if ((uint8_t)sub_14043a710(v5->f0x50_32, v2) != 0) {
             sub_14526f790(((void *)(*(uint64_u *)a2)), a3, ((struct s_14526f7b0_0 *)(v5)));
         }
-        if ((uint32_t)v6 == 128) break;
         v5 = ((struct s_140082520_32 *)(((char *)((void *)v5)) + 128));
-        v6 = v6 + 1;
+        v7 = v6 + 1;
+        if ((uint32_t)v6 == 128) break;
+        v6 = v7;
     }
-    return;
+    return v7;
 }

@@ -7,10 +7,10 @@
 
 int8_t sub_141b8b3a0(struct s_141b8b3a0_0 *a1, void *a2, struct s_141b8b3a0_2 *a3)
 {
-    uint32_t v1, v6;
-    void *v2, *v5;
-    uint64_t v3;
-    struct s_141b8b3a0_32 *v4;
+    uint32_t v1, v7;
+    void *v2, *v6;
+    uint64_t v3, v4;
+    struct s_141b8b3a0_32 *v5;
     uint8_t local_138[258];
 
     *(uint16_u *)local_138 = 0;
@@ -32,22 +32,23 @@ int8_t sub_141b8b3a0(struct s_141b8b3a0_0 *a1, void *a2, struct s_141b8b3a0_2 *a
         return 0;
     }
     v2 = (void *)a1->f0x8_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(v2 + v3);
-        if (v4->f0x4_32 == 0) goto continue_b5;
-        v5 = (void *)v4->f0x18_64;
-        if (v5 == NULL) break;
-        if ((uint8_t)VCALL(v5, 4)(v5, local_138)   != 0) break;
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5->f0x4_32 == 0) goto continue_b5;
+        v6 = (void *)v5->f0x18_64;
+        if (v6 == NULL) break;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 4))(v6, local_138)   != 0) break;
     continue_b5:
-        v3 = v3 + 8;
-        if ((uint64_t)v1 << 3 == v3) {
+        v4 = v4 + 8;
+        if (v3 == v4) {
             a3->f0x4_32 = 0;
             return 0;
         }
     }
-    v6 = v4->f0x10_32;
-    a3->f0x10_32 = v6;
-    *(uint128_u *)a3 = *(uint128_u *)v4;
+    v7 = v5->f0x10_32;
+    a3->f0x10_32 = v7;
+    *(uint128_u *)a3 = *(uint128_u *)v5;
     return 1;
 }

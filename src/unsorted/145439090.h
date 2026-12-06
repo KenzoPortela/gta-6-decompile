@@ -33,6 +33,8 @@ _Static_assert(sizeof(struct s_1454390f0_38) == 40, "");
 
 struct s_140831c50_44;
 
+extern const uint8_t g_146767ea8[];
+
 void sub_145439090(struct s_1454390f0_0 *a1, uint8_t a2, float a3, uint64_t a4);
 void sub_1454390f0(struct s_1454390f0_0 *a1, void *a2, void *a3, uint128_t a4);
 

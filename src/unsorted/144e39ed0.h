@@ -69,13 +69,13 @@ struct s_140009e40_0;
 struct s_144e39ed0_1;
 struct s_144e3a900_1;
 
-void sub_144e39ed0(struct s_144e39ed0_0 *a1, struct s_144e39ed0_1 *a2);
+uint64_t sub_144e39ed0(struct s_144e39ed0_0 *a1, struct s_144e39ed0_1 *a2);
 uint64_t sub_144e3a600(void *a1, uint32_t a2, uint32_t a3);
 uint64_t sub_144e3a610(struct s_144e3a610_0 *a1, uint32_t a2, uint32_t a3);
 uint64_t sub_144e3a780(uint16_t a1, uint8_t a2, uint32_t a3);
 uint64_t sub_144e3a820(uint16_t a1, uint32_t a2);
 int32_t sub_144e3a8e0(struct s_140035d70_0 *a1, uint64_t a2);
-void sub_144e3a900(struct s_144e3a900_0 *a1, struct s_144e3a900_1 *a2, uint32_t a3);
+uint64_t sub_144e3a900(struct s_144e3a900_0 *a1, struct s_144e3a900_1 *a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

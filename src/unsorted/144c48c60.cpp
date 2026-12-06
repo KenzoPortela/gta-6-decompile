@@ -10,10 +10,10 @@
 void class_146714230::vf16()
 {
     if (this->f0x98_64 != 0) {
-        sub_140004b40(((struct s_140004b40_0 *)(&g_14ab440e0)));
+        sub_140004b40(&g_14ab440e0);
         sub_145823680(this->f0x98_64);
         this->f0x98_64 = 0;
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14ab440e0))); return;
+        sub_144d9dab0(&g_14ab440e0); return;
     }
     return;
 }

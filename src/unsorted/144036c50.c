@@ -5,9 +5,10 @@
 
 void *sub_144036c50(struct s_144036c50_0 *a1, void *a2, uint64_t a3)
 {
-    uint32_t v1, v3, v4, v5, v10;
-    void *v2, *v9;
-    uint64_t v6, v7, v8;
+    uint32_t v1, v3, v4, v5, v11;
+    void *v2, *v10;
+    uint64_t v6, v7, v8, v9;
+    bool v12;
 
     *(uint32_u *)a2 = 0;
     v1 = a1->f0x10_32;
@@ -32,29 +33,31 @@ void *sub_144036c50(struct s_144036c50_0 *a1, void *a2, uint64_t a3)
     if (v7 == v6) {
         return a2;
     }
-    v8 = v7 + 16;
+    v8 = v6 + 16;
+    v9 = v7 + 16;
     for (;;) {
-        v9 = v2 + v8;
-        if (*(uint64_u *)(v9 + 8) == a3) break;
+        v10 = v2 + v9;
+        if (*(uint64_u *)(v10 + 8) == a3) break;
         if (v4 == v3) {
-            v10 = v3;
+            v11 = v3;
             goto continue_b17;
         }
-        v10 = v4 + 1;
+        v11 = v4 + 1;
         for (;;) {
-            if (v10 >= v3) {
-                if (v10 == v3) break;
-            } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v10 >> 4) * 272 + (v10 & 0xf)))) goto continue_b17;
-            v10 = v10 + 1;
+            v12 = v11 == v3;
+            if (v11 >= v3) {
+                if (v12) break;
+            } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v11 >> 4) * 272 + (v11 & 0xf)))) goto continue_b17;
+            v11 = v11 + 1;
         }
-        v10 = v3;
+        v11 = v3;
     continue_b17:
-        v8 = (uint64_t)(v10 >> 4) * 272 + (uint8_t)(v10 << 4) + 16;
-        if (v8 == v6 + 16) {
+        v9 = (uint64_t)(v11 >> 4) * 272 + (uint8_t)(v11 << 4) + 16;
+        if (v9 == v8) {
             return a2;
         }
-        v4 = v10;
+        v4 = v11;
     }
-    *(uint32_u *)a2 = *(uint32_u *)v9;
+    *(uint32_u *)a2 = *(uint32_u *)v10;
     return a2;
 }

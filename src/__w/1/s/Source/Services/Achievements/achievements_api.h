@@ -86,7 +86,7 @@ _Static_assert(sizeof(struct class_14654cfc0_vtbl) == 160, "");
     uint64_t f0x8_64;
 struct xbox__services__Function_Tafcaf13e__Callable_T34187383 { union { struct xbox__services__Function_Tafcaf13e__Callable_T34187383_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_xbox__services__Function_Tafcaf13e__Callable_T34187383 
 #ifdef __cplusplus
-void * vf2(void *a2); void vf1(struct s_1455eb9a0_1 *a2);
+uint64_t vf1(struct s_1455eb9a0_1 *a2); void * vf2(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct xbox__services__Function_Tafcaf13e__Callable_T34187383) == 16, "");
@@ -115,7 +115,7 @@ _Static_assert(sizeof(struct xbox__services__Function_Tb2148b33__Callable_T2f8c1
     uint64_t f0x40_64;
 struct xbox__services__Function_T3d9b6d77__Callable_T9944c7c2 { union { struct xbox__services__Function_T3d9b6d77__Callable_T9944c7c2_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_xbox__services__Function_T3d9b6d77__Callable_T9944c7c2 
 #ifdef __cplusplus
-struct xbox__services__Function_T3d9b6d77__Callable_T9944c7c2 * ctor(struct s_1455ecc80_1 *a2); struct xbox__services__Function_T3d9b6d77__Callable_T9944c7c2 * vf0(uint8_t a2); void * vf2(void *a2); void vf1(uint32_t a2, struct s_1400b64e0_34 *a3);
+int32_t vf1(uint32_t a2, struct s_1400b64e0_34 *a3); struct xbox__services__Function_T3d9b6d77__Callable_T9944c7c2 * ctor(struct s_1455ecc80_1 *a2); struct xbox__services__Function_T3d9b6d77__Callable_T9944c7c2 * vf0(uint8_t a2); struct xbox__services__Function_T3d9b6d77__Callable_T9944c7c2 * vf0(uint8_t a2, uint64_t x1); struct xbox__services__Function_T3d9b6d77__Callable_T9944c7c2 * vf0(uint8_t a2, uint64_t x1, uint64_t x2); void * vf2(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct xbox__services__Function_T3d9b6d77__Callable_T9944c7c2) == 72, "");
@@ -144,7 +144,7 @@ _Static_assert(sizeof(struct xbox__services__Function_T3d9b6d77__Callable_T9944c
     };
 struct xbox__services__Function_T3d9b6d77__Callable_T837e8a35 { union { struct xbox__services__Function_T3d9b6d77__Callable_T837e8a35_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_xbox__services__Function_T3d9b6d77__Callable_T837e8a35 
 #ifdef __cplusplus
-struct xbox__services__Function_T3d9b6d77__Callable_T837e8a35 * ctor(struct s_1455ecea0_1 *a2); struct xbox__services__Function_T3d9b6d77__Callable_T837e8a35 * vf0(uint8_t a2); void * vf2(void *a2); void vf1(uint32_t a2, void *a3);
+struct xbox__services__Function_T3d9b6d77__Callable_T837e8a35 * ctor(struct s_1455ecea0_1 *a2); struct xbox__services__Function_T3d9b6d77__Callable_T837e8a35 * vf0(uint8_t a2); uint64_t vf1(uint32_t a2, void *a3); void * vf2(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct xbox__services__Function_T3d9b6d77__Callable_T837e8a35) == 108, "");
@@ -439,14 +439,14 @@ extern const uint8_t vtable_xbox__services__Function_T3d9b6d77__Callable_T9944c7
 extern const uint8_t vtable_xbox__services__Function_Tafcaf13e__Callable_T34187383[];
 extern const uint8_t vtable_xbox__services__Function_Tb2148b33__Callable_T2f8c1b7a[];
 
-void class_14654d830__vf6(uint64_t a1, uint32_t a2, uint32_t a3, uint64_t a4, uint64_t a5);
+int32_t class_14654d830__vf6(uint64_t a1, uint32_t a2, uint32_t a3, uint64_t a4, uint64_t a5);
 int32_t sub_143db9950(struct s_143db9950_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 int8_t sub_143db9c70(struct s_143db9c70_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 uint64_t class_14654cfc0__vf7(void);
 uint64_t sub_143db9e00(void);
 uint64_t class_14654cfc0__vf9(void);
 int8_t sub_143dba010(struct class_14654e8f0 *a1, uint32_t a2, uint64_t a3, uint32_t a4);
-void sub_143dba090(struct s_143dba090_0 *a1);
+uint64_t sub_143dba090(struct s_143dba090_0 *a1);
 int64_t sub_143dba360(uint128_t a1, float a2);
 uint64_t sub_143dba3a0(uint32_t a1, uint32_t a2);
 uint64_t class_14654e8f0__vf7(void);

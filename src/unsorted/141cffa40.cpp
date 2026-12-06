@@ -42,14 +42,14 @@ int32_t class_1466aa4b0::vf27(int32_t a2, uint32_t a3)
                 return 0;
             }
             if (a3 == 1) {
-                local_18 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+                local_18 = *(uint128_t *)((void *)v1 + 112);
                 sub_1449eff10(this, &local_18);
                 return 0;
             }
             if (a3 != 0) {
                 return 0;
             }
-            local_28 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+            local_28 = *(uint128_t *)((void *)v1 + 112);
             sub_1449efcb0(this, &local_28);
             return 0;
         }

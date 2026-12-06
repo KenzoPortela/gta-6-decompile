@@ -148,7 +148,7 @@ void sub_143b13e10(struct s_143b13e10_0 *a1);
 int8_t sub_143b13ef0(struct s_143b13ef0_0 *a1);
 void sub_143b13f30(struct s_143b13f30_0 *a1);
 void sub_143b140e0(struct s_143b140e0_0 *a1, uint128_t a2);
-uint128_t sub_143b14140(struct s_143b14140_0 *a1, void *a2, void *a3, void *a4, uint32_t a5);
+void sub_143b14140(struct s_143b14140_0 *a1, void *a2, void *a3, void *a4, uint32_t a5);
 void sub_143b142e0(struct s_143b142e0_0 *a1, void *a2);
 void sub_143b14980(struct s_143b14980_0 *a1, uint8_t a2);
 float sub_143b149b0(struct s_143b149b0_0 *a1);

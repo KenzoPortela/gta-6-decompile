@@ -28,39 +28,45 @@
 #include "unsorted/14532beb0.h"
 #include "unsorted/1455db8cc.h"
 
-void class_146535930::vf109(struct s_140936030_1 *a2, struct s_140095710_34 *a3)
+uint64_t class_146535930::vf109(struct s_140936030_1 *a2, struct s_140095710_34 *a3)
 {
-    struct s_140935d20_32 *v1;
-    void *v2;
+    uint32_t v1;
+    struct s_140935d20_32 *v2;
 
     ((struct class_146208640 *)((struct class_146208640 *)this))->vf109(a2, a3);
-    if ((uint32_t)this->f0x155_8 - 3 >= 2 && (this->f0x154_8 & 1) != 0) {
-        v1 = (struct s_140935d20_32 *)this->f0x48_64;
-        if (v1 != NULL) {
-            v2 = (void *)sub_1450bb780(v1->f0x9c_32);
+    v1 = (uint32_t)this->f0x155_8 - 3;
+    if (v1 < 2 || (this->f0x154_8 & 1) == 0) {
+        v2 = (struct s_140935d20_32 *)(uint64_t)v1;
+    } else {
+        v2 = (struct s_140935d20_32 *)this->f0x48_64;
+        if (v2 != NULL) {
+            v2 = (struct s_140935d20_32 *)sub_1450bb780(v2->f0x9c_32);
             if (v2 != NULL) {
-                VCALL(v2, 31)(v2, this, a2, a3); return;
+                return VCALL(v2, 31)(v2, this, a2, a3);
             }
         }
     }
-    return;
+    return (uint64_t)v2;
 }
 
-void class_146535450::vf31()
+uint64_t class_146535450::vf31()
 {
-    uint64_t v1, v4;
+    uint64_t v1, v3;
     uint8_t v2;
-    uint32_t v3;
+    uint32_t v4, v6;
+    void *v5;
     uint32_t local_c;
 
     v1 = this->f0x8_64 & 0xfffffffffffffff0;
     v2 = *(uint8_t *)(v1 + 48);
-    if ((uint8_t)sub_144dd12a0(v2, *(uint32_u *)(v1 + 156), &local_c) != 0) {
-        v3 = local_c;
-        v4 = *(uint64_u *)(*(uint64_u *)(g_14a951468 + ((uint64_t)v2 << 3)) + 16) + ((uint64_t)(v3 >> 5) << 2);
-        *(uint32_u *)v4 = *(uint32_u *)v4 | ((uint32_t)1 << ((uint8_t)v3 & 0x1f));
+    v3 = sub_144dd12a0(v2, *(uint32_u *)(v1 + 156), &local_c);
+    if ((uint8_t)v3 != 0) {
+        v4 = local_c;
+        v3 = *(uint64_u *)(*(uint64_u *)(g_14a951468 + ((uint64_t)v2 << 3)) + 16);
+        v5 = (void *)(v3 + ((uint64_t)(v4 >> 5) << 2));
+        v6 = atomic_or32((uint64_t)v5, (uint32_t)1 << ((uint8_t)v4 & 0x1f));
     }
-    return;
+    return v3;
 }
 
 void class_146208640::vf109(struct s_140936030_1 *a2, struct s_140095710_34 *a3)
@@ -199,7 +205,7 @@ void sub_140936030(struct s_140936030_0 *a1, struct s_140936030_1 *a2, uint32_t 
         if (a1->f0x155_8 == 3) {
             v1 = (struct s_140936030_35 *)a1->f0x170_64;
             if (((a2 == NULL) | (v1 == NULL)) == 0) {
-                if ((uint8_t)VCALL(a2, 22)(a2)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 22))(a2)   != 0) {
                     if (v1->f0x4a0_64 == 0) {
                         v2 = (struct s_142685530_1 *)a2->f0x170_64;
                         if (v2 != NULL) {

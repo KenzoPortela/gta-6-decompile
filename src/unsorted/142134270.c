@@ -37,7 +37,7 @@ __regs_t sub_142134270(struct class_1466a6a90 *a1)
         return __regs(  ((uint64_t)v5 & 0xffffffffffffff00) | v6,   v2);
     }
     local_28 = *(uint128_t *)v1;
-    ((int8_t (*)(FD_ANYARGS))sub_1452fe170)(a1, &local_28,   &v2);
+    sub_1452fe170(a1, &local_28,   &v2);
     v7 = a1->f0x140_32;
     if ((v7 >> 18) & 1) {
         v8 = v7;
@@ -60,7 +60,7 @@ __regs_t sub_142134270(struct class_1466a6a90 *a1)
         v10->f0x140_32 = v11 | 0x40000;
     }
     local_48 = *(uint128_t *)v1;
-    ((uint128_t (*)(FD_ANYARGS))sub_1402f1240)(v10, &local_48,   &v2);
+    sub_1402f1240(v10, &local_48,   &v2);
     v12 = v10->f0xd0_32 & 0x7ff;
     if (v12 == 462) {
         v13 = sub_1414ae980(a1->f0x10_64, a1->f0x3f0_32, v1);

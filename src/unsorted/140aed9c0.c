@@ -34,12 +34,12 @@ void sub_140aed9c0(struct s_140aed9c0_0 *a1)
         return;
     }
     v2 = a1->f0x1f4_32;
-    if (__builtin_expect(!!(v2 != 1), 0)) {
-        if (__builtin_expect(!!(v2 != 2), 0)) {
+    if (v2 != 1) {
+        if (v2 != 2) {
             return;
         }
         local_28 = *(uint128_t *)a1;
-        ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(&local_28,   &v3);
+        sub_144ea5f40(&local_28,   &v3);
         v4 = f32_sqrt(as_f32((uint32_t)v3));
         v5 = as_f32((uint32_t)sub_144d9ff70(&g_147bc8988, insert128(v3, as_u32(v4), 0, 32)));
         *(float_u *)&g_147bd179c = f32_max_x86(*(float_u *)&g_147bd179c, v5);
@@ -51,7 +51,7 @@ void sub_140aed9c0(struct s_140aed9c0_0 *a1)
             }
         }
     } else {
-        if (__builtin_expect(!!((uint8_t)sub_140aedbd0() == 0), 1)) {
+        if ((uint8_t)sub_140aedbd0() == 0) {
             v6 = *(uint64_u *)&g_14ab56e38;
             if (v6 != 0) {
                 v7 = a1->f0x19c_32;
@@ -68,7 +68,7 @@ void sub_140aed9c0(struct s_140aed9c0_0 *a1)
                 if (v12 == NULL || v12->f0x40_64 != v6) goto L_b11;
             L_b16:
                 local_28 = *(uint128_t *)a1;
-                ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(&local_28,   &v13);
+                sub_144ea5f40(&local_28,   &v13);
                 v14 = as_f32((uint32_t)sub_144d9ff70(&g_147bc8988, insert128(v13, as_u32(f32_sqrt(as_f32((uint32_t)v13))), 0, 32)));
                 if (v14 > *(float_u *)&g_147bd17b0) {
                     *(float_u *)&g_147bd17b0 = v14;
@@ -83,7 +83,7 @@ void sub_140aed9c0(struct s_140aed9c0_0 *a1)
         v16 = (struct s_140aed9c0_35 *)sub_145213ad0(v15->f0x40_64);
         if (v16 != NULL) {
             v17 = sub_144dd7510(v16->f0x9c_32);
-            if (__builtin_expect(!!(v17 != 0 && v17 == *(uint64_u *)&g_14ab760c8), 0)) {
+            if (v17 != 0 && v17 == *(uint64_u *)&g_14ab760c8) {
                 *(float_u *)&g_147bd17b4 = f32_max_x86(1.0f, *(float_u *)&g_147bd17b4);
             }
         }

@@ -57,7 +57,9 @@ void sub_145801880(struct class_1464036a0 *a1)
                 v7 = *(ptr_u *)&g_14abb6918;
                 v8 = v5 & 0x1ffff;
                 v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
-                if ((~v9 & v7->f0x30_32) != 0 || (v9 & 0x7fe0000) != (v5 & 0xfffe0000)) {
+                if ((~v9 & v7->f0x30_32) != 0) {
+                    v6 = v3;
+                } else if ((v9 & 0x7fe0000) != (v5 & 0xfffe0000)) {
                     v6 = v3;
                 } else {
                     v10 = (void *)v7->f0x0_64;

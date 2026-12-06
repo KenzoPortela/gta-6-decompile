@@ -4,15 +4,25 @@
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/140253860.h"
 
-void class_146415300::vf153()
+int32_t class_146415300::vf153()
 {
-    if ((this->f0xd0_32 & 0x1fc0000) == 0x1c0000) {
-        if (this->f0x2d8_32 != 0) {
+    uint32_t v1, v2, v3, v4;
+
+    v1 = this->f0xd0_32 & 0x1fc0000;
+    if (v1 != 0x1c0000) {
+        v2 = v1;
+    } else {
+        v3 = this->f0x2d8_32;
+        if (v3 != 0) {
             sub_140255b70();
-            this->f0x2dc_32 = this->f0x2d8_32;
+            v4 = this->f0x2d8_32;
+            this->f0x2dc_32 = v4;
             this->f0x2d8_32 = 0;
+            v2 = v4;
+        } else {
+            v2 = v3;
         }
         this->f0x2b1_8 = this->f0x2b1_8 | 0x10;
     }
-    return;
+    return v2;
 }

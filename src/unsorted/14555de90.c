@@ -5,5 +5,5 @@
 
 void sub_14555de90(void *a1)
 {
-    sub_144d9c130(a1); return;
+    sub_144d9c130(a1, 16); return;
 }

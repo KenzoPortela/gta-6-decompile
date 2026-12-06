@@ -51,13 +51,13 @@ extern uint64_t g_149fe9f68;
 extern uint64_t g_149fe9f70;
 extern uint64_t g_149fe9f78;
 
-void sub_1448cb760(void);
+struct class_14668f2c0 *sub_1448cb760(void);
 void sub_1448cb790(uint64_t a1, struct class_14668f2c0 *a2);
 uint64_t class_14668f2c0__vf1(void);
 struct class_14659e650 *class_14668f2c0__vf2(void);
 uint64_t class_14668f2c0__vf3(void);
 uint64_t class_14668f2c0__vf4(void);
-void sub_1448cb940(void);
+struct class_14668f290 *sub_1448cb940(void);
 void sub_1448cb970(uint64_t a1, struct class_14668f290 *a2);
 uint64_t class_14668f290__vf1(void);
 struct class_14659e650 *class_14668f290__vf2(void);

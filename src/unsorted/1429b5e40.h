@@ -14,7 +14,7 @@ struct s_14004d0b0_0;
 struct s_140c27880_0;
 struct s_1429a0350_2;
 
-void sub_1429b5fc0(uint64_t a1, struct s_1429b5fc0_1 *a2, struct s_1429b5fc0_2 *a3);
+uint64_t sub_1429b5fc0(uint64_t a1, struct s_1429b5fc0_1 *a2, struct s_1429b5fc0_2 *a3);
 void sub_1429b61c0(void *a1, uint64_t a2, struct s_1429b61c0_2 *a3);
 
 #ifdef __cplusplus

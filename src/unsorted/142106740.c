@@ -59,7 +59,7 @@ void *sub_142106740(uint32_t a1)
                 v6 = v4;
             } else {
                 v7 = (uint64_t)v3 << 3;
-                v6 = (void *)sub_144d9c140(8, v7 + 128);
+                v6 = (void *)sub_144d9c140(8, v7 + 128, 48);
                 memcpy(v6, v4, v7);
                 if (v4 != NULL) {
                     sub_144d9c130(v4);

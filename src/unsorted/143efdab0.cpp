@@ -4,7 +4,7 @@
 #include "unsorted/140b4a300.h"
 #include "unsorted/14587a540.h"
 
-void class_1465608e0::vf1(void *a2)
+int32_t class_1465608e0::vf1(void *a2)
 {
-    sub_14587a550(this, a2); return;
+    return sub_14587a550(this, a2);
 }

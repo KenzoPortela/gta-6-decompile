@@ -98,12 +98,12 @@ int8_t sub_1456c43d0(struct s_1456c43d0_0 *a1, void *a2)
 
 uint64_t sub_1456c4400(uint64_t a1)
 {
-    uint64_t v1, v2, v3, v7, v17;
+    uint64_t v1, v2, v3, v7, v18;
     v256_t v4, v6;
     uint128_t v5;
     uint8_t v8, v9;
     int32_t v10;
-    uint32_t v11, v12, v13, v14, v15, v16;
+    uint32_t v11, v12, v13, v14, v15, v16, v17;
     uint8_t local_218[72];
     uint32_t local_1d0;
     uint32_t local_1cc;
@@ -262,43 +262,44 @@ uint64_t sub_1456c4400(uint64_t a1)
     v13 = local_1c4;
     v14 = local_1c8;
     v15 = local_1bc;
+    v16 = v11 - 1900;
     if (v9 != 0) {
-        v16 = local_1cc - 1;
+        v17 = local_1cc - 1;
     } else if ((uint32_t)_strnicmp("Jan", local_1b8, 3) == 0) {
-        v16 = 0;
+        v17 = 0;
     } else if ((uint32_t)_strnicmp("Feb", local_1b8, 3) == 0) {
-        v16 = 1;
+        v17 = 1;
     } else if ((uint32_t)_strnicmp("Mar", local_1b8, 3) == 0) {
-        v16 = 2;
+        v17 = 2;
     } else if ((uint32_t)_strnicmp("Apr", local_1b8, 3) == 0) {
-        v16 = 3;
+        v17 = 3;
     } else if ((uint32_t)_strnicmp("May", local_1b8, 3) == 0) {
-        v16 = 4;
+        v17 = 4;
     } else if ((uint32_t)_strnicmp("Jun", local_1b8, 3) == 0) {
-        v16 = 5;
+        v17 = 5;
     } else if ((uint32_t)_strnicmp("Jul", local_1b8, 3) == 0) {
-        v16 = 6;
+        v17 = 6;
     } else if ((uint32_t)_strnicmp("Aug", local_1b8, 3) == 0) {
-        v16 = 7;
+        v17 = 7;
     } else if ((uint32_t)_strnicmp("Sep", local_1b8, 3) == 0) {
-        v16 = 8;
+        v17 = 8;
     } else if ((uint32_t)_strnicmp("Oct", local_1b8, 3) == 0) {
-        v16 = 9;
+        v17 = 9;
     } else if ((uint32_t)_strnicmp("Nov", local_1b8, 3) == 0) {
-        v16 = 10;
+        v17 = 10;
     } else {
-        v16 = (uint32_t)_strnicmp("Dec", local_1b8, 3) != 0 ? (uint32_t)0 : 11;
+        v17 = (uint32_t)_strnicmp("Dec", local_1b8, 3) != 0 ? (uint32_t)0 : 11;
     }
     *(uint32_u *)&local_88[36] = v14;
     *(uint32_u *)&local_88[40] = v13;
     *(uint32_u *)&local_88[44] = v12;
     *(uint32_u *)&local_88[48] = v15;
-    *(uint32_u *)&local_88[52] = v16;
-    *(uint32_u *)&local_88[56] = v11 - 1900;
+    *(uint32_u *)&local_88[52] = v17;
+    *(uint32_u *)&local_88[56] = v16;
     *(uint64_u *)&local_88[60] = 0;
     *(uint32_u *)&local_88[68] = 0;
-    v17 = sub_1456c4ac0();
-    return v17;
+    v18 = sub_1456c4ac0();
+    return v18;
 }
 
 uint64_t sub_1456c4ac0(void)

@@ -3,7 +3,7 @@
 #include "unsorted/14555be40.h"
 #include "unsorted/144efc6a0.h"
 
-void sub_14555be40(void *a1, void *a2, struct s_14555be40_2 *a3)
+uint64_t sub_14555be40(void *a1, void *a2, struct s_14555be40_2 *a3)
 {
     uint64_t v1;
     uint8_t v2;
@@ -14,9 +14,10 @@ void sub_14555be40(void *a1, void *a2, struct s_14555be40_2 *a3)
         if (v2 == 1 && *(uint32_u *)a2 != (uint32_t)v1) {
             *(uint8_t *)(a1 + 41) = 1;
             *(uint8_t *)(a1 + 37) = 1;
+            v1 = (v1 & 0xffffffffffffff00) | 1;
         }
     } else {
         *(uint32_u *)a2 = v1;
     }
-    return;
+    return v1;
 }

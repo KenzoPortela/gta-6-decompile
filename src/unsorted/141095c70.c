@@ -16,7 +16,7 @@ void sub_141095c70(struct s_141095c70_0 *a1, struct s_141095c70_1 *a2)
     uint64_t local_40;
     uint8_t local_34[12];
 
-    if (__builtin_expect(!!(a2 == NULL), 0)) {
+    if (a2 == NULL) {
         a1->f0x24_32 = 0x3f800000;
         *(uint128_u *)&a1->f0x28_64 = 0;
         *(uint128_u *)&a1->f0x34_64 = 0;
@@ -34,7 +34,7 @@ void sub_141095c70(struct s_141095c70_0 *a1, struct s_141095c70_1 *a2)
             v6 = (uint64_t)local_34;
         } else {
             v7 = *(uint32_u *)(v5->f0x10_64 + 184);
-            if (__builtin_expect(!!(v7 != 0), 0)) {
+            if (v7 != 0) {
                 if (v7 != 1) goto L_141095d22;
                 sub_141095de0(v4, local_34, &local_40, v2);
                 v6 = (uint64_t)local_34;
@@ -67,7 +67,7 @@ float sub_141095dc0(void *a1, float a2, uint8_t a3)
     return f32_fma(a2, *(float_u *)(v1 + 244) - v2, v2);
 }
 
-int8_t sub_141095de0(void *a1, struct s_141095de0_1 *a2, void *a3, uint8_t a4)
+void sub_141095de0(void *a1, struct s_141095de0_1 *a2, void *a3, uint8_t a4)
 {
     uint64_t v1, v4, v5, v6;
     void *v2;
@@ -86,10 +86,10 @@ int8_t sub_141095de0(void *a1, struct s_141095de0_1 *a2, void *a3, uint8_t a4)
     *(uint64_u *)a3 = v6;
     a2->f0x0_64 = v_fmuladd32x4(v_sitof32x4(insert128((uint128_t)(uint32_t)v6, (uint32_t)v5, 32, 32) & u128(0x7fffff007fffff, 0x7fffff007fffff)), v_fmul32x4(v_fsub32x4(v8, v9), u128(0x3400000034000000, 0x3400000034000000)), v9);
     a2->f0x8_f32 = v7;
-    return a4;
+    return;
 }
 
-int8_t sub_141095ec0(void *a1, struct s_141095ec0_1 *a2, void *a3, uint8_t a4)
+void sub_141095ec0(void *a1, struct s_141095ec0_1 *a2, void *a3, uint8_t a4)
 {
     uint64_t v1, v4, v5, v6;
     void *v2;
@@ -108,5 +108,5 @@ int8_t sub_141095ec0(void *a1, struct s_141095ec0_1 *a2, void *a3, uint8_t a4)
     *(uint64_u *)a3 = v6;
     a2->f0x0_64 = v_fmuladd32x4(v_sitof32x4(insert128((uint128_t)(uint32_t)v6, (uint32_t)v5, 32, 32) & u128(0x7fffff007fffff, 0x7fffff007fffff)), v_fmul32x4(v_fsub32x4(v8, v9), u128(0x3400000034000000, 0x3400000034000000)), v9);
     a2->f0x8_f32 = v7;
-    return a4;
+    return;
 }

@@ -25,7 +25,7 @@ struct s_14006be10_32;
 extern const uint8_t g_146516410[];
 extern const uint8_t g_146516450[];
 
-int8_t sub_140be6c90(struct s_140be6c90_0 *a1, struct s_140be6c90_1 *a2, struct s_140be6c90_2 *a3, struct s_140be6c90_3 *a4, uint64_t a5);
+void sub_140be6c90(struct s_140be6c90_0 *a1, struct s_140be6c90_1 *a2, struct s_140be6c90_2 *a3, struct s_140be6c90_3 *a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

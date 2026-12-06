@@ -180,7 +180,7 @@ extern uint32_t g_14ab563cc;
 
 void sub_14025f740(void);
 void sub_14025f750(void);
-uint128_t sub_14025f7b0(struct s_14025f7b0_0 *a1, uint64_t a2, uint128_t a3);
+void sub_14025f7b0(struct s_14025f7b0_0 *a1, uint64_t a2, uint128_t a3);
 void sub_14025f7f0(void);
 void sub_14025f830(void);
 void sub_14025f870(void *a1);

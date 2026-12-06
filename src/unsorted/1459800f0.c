@@ -17,13 +17,13 @@ void sub_1459800f0(struct class_1466bf460 *a1)
 {
     struct s_1459800f0_32 *v1;
     uint32_t v2, v3;
-    void *v4, *v10, *v11;
-    uint64_t v5;
+    void *v4, *v11, *v12;
+    uint64_t v5, v10;
     uint16_t v6;
     bool v7;
     struct s_1459800f0_33 *v8;
     uint8_t v9;
-    struct s_1459800f0_34 *v12;
+    struct s_1459800f0_34 *v13;
 
     v1 = (struct s_1459800f0_32 *)a1->f0x10_64;
     v2 = *(uint32_u *)&g_14abbef40;
@@ -63,25 +63,26 @@ void sub_1459800f0(struct class_1466bf460 *a1)
     if ((uint8_t)sub_141b68a90(v2, v6) == 0) {
         v8 = (struct s_1459800f0_33 *)a1->f0x298_64;
         v9 = !((v6 >> 12) & 1) & (((uint8_t)v5 & 1) == 0);
+        v10 = ((uint64_t)v6 & 0xffffffffffffff00) | v9;
         if (v9 == 0) {
             sub_14586d520(v8);
             v8 = (struct s_1459800f0_33 *)a1->f0x298_64;
         }
         sub_14586d520(v8);
         sub_14179ef30(a1->f0x298_64);
-        sub_141b696b0(a1, ((uint64_t)v6 & 0xffffffffffffff00) | v9);
+        sub_141b696b0(a1, v10);
         if ((a1->f0xd0_32 & 0x1fc0000) != 0x80000) {
             return;
         }
         if (a1->f0x68_32 == 0) {
-            v10 = NULL;
+            v11 = NULL;
         } else {
-            v10 = (void *)a1->f0x20_64;
+            v11 = (void *)a1->f0x20_64;
         }
-        if (v10 == NULL || *(uint8_t *)(v10 + 560) == 1) {
-            v11 = v10 + 416;
-            if (*(uint8_t *)v11 != 0) {
-                *(uint8_t *)v11 = 0;
+        if (v11 == NULL || *(uint8_t *)(v11 + 560) == 1) {
+            v12 = v11 + 416;
+            if (*(uint8_t *)v12 != 0) {
+                *(uint8_t *)v12 = 0;
             }
         }
     } else {
@@ -89,8 +90,8 @@ void sub_1459800f0(struct class_1466bf460 *a1)
             a1->f0x2d6_8 = a1->f0x2d6_8 & 0xfb;
             sub_14546c910(a1, 3); return;
         }
-        v12 = (struct s_1459800f0_34 *)a1->f0x290_64;
-        if ((int32_t)v12->f0x15f4_32 >= (int32_t)(v12->f0x15f0_32 - 1)) {
+        v13 = (struct s_1459800f0_34 *)a1->f0x290_64;
+        if ((int32_t)v13->f0x15f4_32 >= (int32_t)(v13->f0x15f0_32 - 1)) {
             a1->f0x2d6_8 = a1->f0x2d6_8 & 0xfb;
             sub_14546c910(a1, 3); return;
         }

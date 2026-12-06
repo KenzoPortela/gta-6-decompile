@@ -28,7 +28,7 @@ int32_t sub_1417e1280(struct s_1417e1280_0 *a1, struct s_1417e1280_1 *a2, uint64
         v1 = 250.0f;
     }
     sub_144e43930(a2, local_50);
-    v2 = as_f32((uint32_t)VCALL(a2, 7)(a2, *(uint64_u *)local_50, 1, 1, 0));
+    v2 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(a2, 7))(a2, *(uint64_u *)local_50, 1, 1, 0));
     if (!(v1 > v2)) {
         v3 = sub_1417e13b0(a2);
         return v3;
@@ -74,7 +74,7 @@ int32_t sub_1417e13b0(struct s_1417e13b0_0 *a1)
     if (*(int8_t *)(v1->f0x20_64 + 81) < 0) {
         return 0;
     }
-    if (0.25f > as_f32((uint32_t)VCALL(v1, 66)(v1))) {
+    if (0.25f > as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v1, 66))(v1))) {
         return 0;
     }
     if (v1->f0x30_8 != 2) {

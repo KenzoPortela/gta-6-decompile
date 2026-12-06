@@ -14,6 +14,7 @@ _Static_assert(sizeof(struct s_1402ab5e0_0) == 17, "");
 
 struct s_1402ab5e0_0;
 
+extern uint8_t g_1487a1150[];
 extern uint8_t g_1487a3980[];
 extern uint32_t g_1487a3984;
 extern uint8_t g_1487a3990[];

@@ -20,11 +20,11 @@ void class_1463127c0::vf16(struct s_140591190_1 *a2)
     if (!v2) {
         sub_14105be80(&local_34);
         if (v1 != local_34) {
-            sub_140591190(((struct s_14050c330_0 *)(this)), a2);
+            sub_140591190(this, a2);
             return;
         }
     }
     sub_142a2fb80(this, v2);
-    sub_140591190(((struct s_14050c330_0 *)(this)), a2);
+    sub_140591190(this, a2);
     return;
 }

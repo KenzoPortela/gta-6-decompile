@@ -10,11 +10,11 @@ extern uint8_t g_146965810[];
 extern uint8_t g_146965830[];
 extern uint8_t g_146965850[];
 
-void sub_145cd95d0(void);
-void sub_145cd95e0(void);
-void sub_145cd95f0(void);
-void sub_145cd9600(void);
-void sub_145cd9610(void);
+uint64_t sub_145cd95d0(void);
+uint64_t sub_145cd95e0(void);
+uint64_t sub_145cd95f0(void);
+uint64_t sub_145cd9600(void);
+uint64_t sub_145cd9610(void);
 
 #ifdef __cplusplus
 }

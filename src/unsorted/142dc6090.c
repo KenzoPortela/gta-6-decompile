@@ -6,8 +6,8 @@
 #include "unsorted/140070440.h"
 #include "unsorted/1400b0ec0.h"
 #include "unsorted/1400b28f0.h"
+#include "unsorted/1401d85a0.h"
 #include "unsorted/1401ea900.h"
-#include "unsorted/140323c90.h"
 #include "unsorted/1408e7310.h"
 #include "unsorted/1409c9560.h"
 #include "unsorted/140c79e00.h"
@@ -30,7 +30,7 @@
 #include "unsorted/145315c50.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_142dc6090(void *a1)
+uint64_t sub_142dc6090(void *a1)
 {
     struct s_142dc6090_32 *v1;
     uint64_t v2;
@@ -38,7 +38,7 @@ void sub_142dc6090(void *a1)
     v1 = *(ptr_u *)a1;
     v2 = v1->f0x8_64;
     v1->f0x180c_8 = 1;
-    sub_142dc60b0(v1, v2 & 0xfffffffffffffff0); return;
+    return sub_142dc60b0(v1, v2 & 0xfffffffffffffff0);
 }
 
 uint64_t sub_142dc60b0(struct s_142dc60b0_0 *a1, struct s_142dc60b0_1 *a2)

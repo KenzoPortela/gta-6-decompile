@@ -70,9 +70,11 @@ struct class_146369f90 * deleting_dtor(uint32_t a2); void dtor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146369f90) == 56, "");
 
+struct class_146369f90;
+
 extern const uint8_t g_146369f90[];
 
-void sub_142d33d80(void);
+struct class_146369f90 *sub_142d33d80(void);
 
 #ifdef __cplusplus
 }

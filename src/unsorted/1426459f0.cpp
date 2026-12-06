@@ -12,7 +12,7 @@ void sub_1426459f0(uint64_t a1, struct class_14665a2d0 *a2)
         return;
     }
     ((struct class_146659760 *)((struct class_146659760 *)a2))->ctor();
-    a2->vt = ((struct class_14665a2d0_vtbl *)((void *)&g_14665a2d0));
+    a2->vt = (void *)&g_14665a2d0;
     a2->f0xc8_32 = 0;
-    sub_142645a40(((struct s_14036c0e0_0 *)(((char *)((void *)a2)) + 208))); return;
+    sub_142645a40((void *)a2 + 208); return;
 }

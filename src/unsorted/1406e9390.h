@@ -478,7 +478,7 @@ int32_t sub_1406ea710(uint32_t a1);
 void sub_1406ea720(struct s_1406ea720_0 *a1);
 uint64_t sub_1406ea7d0(struct s_1405f0ff0_0 *a1);
 struct s_1406ea850_0 *sub_1406ea850(struct s_1406ea850_0 *a1, struct s_1406ea850_1 *a2, struct s_1406ea850_2 *a3);
-uint128_t sub_1406ea9d0(struct s_1406ea9d0_0 *a1);
+void sub_1406ea9d0(struct s_1406ea9d0_0 *a1);
 struct s_1406eaa90_0 *sub_1406eaa90(struct s_1406eaa90_0 *a1);
 void sub_1406eaab0(struct s_1406eaab0_0 *a1, struct s_1406eaab0_1 *a2);
 struct s_1406eac40_1 *sub_1406eac40(struct s_14003b530_0 *a1, struct s_1406eac40_1 *a2, void *a3);

@@ -38,7 +38,7 @@ struct s_145b867d0_2;
 #define s_145b86870_1 class_14663e220
 struct class_14663e220;
 
-void class_146732350__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_145b867d0_2 *a3);
+uint64_t class_146732350__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_145b867d0_2 *a3);
 
 #ifdef __cplusplus
 }

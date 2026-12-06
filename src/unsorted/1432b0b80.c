@@ -4,7 +4,7 @@
 #include "unsorted/140003fc0.h"
 #include "unsorted/140014c60.h"
 
-struct s_1432b0b80_1 *sub_1432b0b80(struct s_1432b0b80_0 *a1, struct s_1432b0b80_1 *a2, void *a3)
+void sub_1432b0b80(struct s_1432b0b80_0 *a1, struct s_1432b0b80_1 *a2, void *a3)
 {
     uint32_t v1, v4, v7, v9, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v25, v26, v27;
     uint64_t v2, v5, v6;
@@ -54,7 +54,7 @@ struct s_1432b0b80_1 *sub_1432b0b80(struct s_1432b0b80_0 *a1, struct s_1432b0b80
                 a2->f0xc_32 = v17;
                 a2->f0x10_8 = 0;
                 a2->f0x0_64 = (uint64_t)v3;
-                return a2;
+                return;
             continue_1432b0c34:
                 v20 = (v13 - 1) & v13;
                 v13 = v20;
@@ -93,5 +93,5 @@ struct s_1432b0b80_1 *sub_1432b0b80(struct s_1432b0b80_0 *a1, struct s_1432b0b80
     continue_1432b0c49:
         v9 = (v9 + 1) & v4;
     }
-    return a2;
+    return;
 }

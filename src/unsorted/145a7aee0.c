@@ -530,7 +530,7 @@ void sub_145a7bd80(void)
     sub_14513ccb0(&g_14a9f12b0, 0); return;
 }
 
-int32_t sub_145a7be90(void)
+void sub_145a7be90(void)
 {
     *(uint128_t *)&g_14a9f2d60 = 0;
     *(uint16_u *)&g_14a9f2dc0 = 0;
@@ -686,5 +686,5 @@ int32_t sub_145a7be90(void)
     *(uint64_u *)&g_14a9f34d0 = 0;
     *(uint64_u *)&g_14a9f3524 = 0x4cbebc20;
     *(uint32_u *)&g_14a9f352c = 0;
-    return 0;
+    return;
 }

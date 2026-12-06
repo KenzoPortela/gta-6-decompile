@@ -91,11 +91,11 @@ L_b1:
     if (*(uint8_t *)(v4 + 22) == 1) {
         v22 = *(float_u *)(v4 + 8);
         v23 = f32_min_x86(f32_max_x86((as_f32((uint32_t)a3) - v22) / (*(float_u *)(v4 + 12) - v22), 0.0f), 1.0f);
+        v24 = as_u32(v23);
         *(float_u *)(a1 + ((uint64_t)v2 << 2) + 1060) = v23;
         if (v3 > 3) {
             return;
         }
-        v24 = as_u32(v23);
     } else {
         *(uint32_u *)(a1 + ((uint64_t)v2 << 2) + 1060) = 0x3f800000;
         if (v3 >= 4) {

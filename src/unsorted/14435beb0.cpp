@@ -10,14 +10,14 @@
 
 struct class_1465e1ef0 *class_1465e1ef0::ctor_3()
 {
-    this->vt = ((struct class_1465e1ef0_vtbl *)((void *)&g_1465e1ef0));
+    this->vt = (void *)&g_1465e1ef0;
     this->f0x8_64 = 0;
     return this;
 }
 
-void sub_14435bed0(void *a1, void *a2)
+uint64_t sub_14435bed0(void *a1, void *a2)
 {
-    memcpy(a1, a2, *(uint32_u *)(VCALL(a1, 17)(a1)   + 4)); return;
+    return memcpy(a1, a2, *(uint32_u *)(VCALL(a1, 17)(a1)   + 4));
 }
 
 int32_t sub_14435bf00(void)
@@ -37,6 +37,6 @@ int32_t sub_14435bf00(void)
 struct class_1465e1f90 *class_1465e1f90::ctor_2()
 {
     ((struct class_1465e1ef0 *)((struct class_1465e1ef0 *)this))->ctor_3();
-    this->vt = ((struct class_1465e1f90_vtbl *)((void *)&g_1465e1f90));
+    this->vt = (void *)&g_1465e1f90;
     return this;
 }

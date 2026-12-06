@@ -8,10 +8,11 @@
 uint64_t sub_144cd4a90(void *a1)
 {
     struct s_144cd4a90_32 *v1;
-    uint64_t v2, v4, v5, v7;
-    void *v3, *v8;
-    bool v6, v9;
-    v256_t v10, v11, v12;
+    uint64_t v2, v4, v5, v6, v9;
+    void *v3, *v10;
+    bool v7, v11;
+    uint32_t v8;
+    v256_t v12, v13, v14;
 
     v1 = *(ptr_u *)&g_14abbd520;
     v2 = v1->f0x20_64;
@@ -21,34 +22,34 @@ uint64_t sub_144cd4a90(void *a1)
             break;
         }
         v4 = (uint64_t)(uint32_t)v2 << 2;
-        v5 = v1->f0x20_64;
-        v6 = v2 == v5;
-        v1->f0x20_64 = v6 ? (*(uint32_u *)(v1->f0x28_64 + v4) & 0x1ffff) | (v2 & 0xffffffff00000000) : v5;
-        if (v2 == v5) {
-            v1->f0x10_32 = v1->f0x10_32 + 1;
-            v7 = v1->f0x28_64 + v4;
-            *(uint32_u *)v7 = *(uint32_u *)v7 | v1->f0x30_32;
-            v8 = (void *)v1->f0x0_64;
-            v3 = v8 + v1->f0x8_32 * (uint32_t)v2;
-            v9 = v8 == NULL;
-            if (v9 || v1->f0x18_64 == 0) {
-                if (v9) break;
+        v5 = (*(uint32_u *)(v1->f0x28_64 + v4) & 0x1ffff) | (v2 & 0xffffffff00000000);
+        v6 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v5);
+        v7 = v2 == v6;
+        if (v2 == v6) {
+            v8 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
+            v9 = v1->f0x28_64 + v4;
+            *(uint32_u *)v9 = *(uint32_u *)v9 | v1->f0x30_32;
+            v10 = (void *)v1->f0x0_64;
+            v3 = v10 + v1->f0x8_32 * (uint32_t)v2;
+            v11 = v10 == NULL;
+            if (v11 || v1->f0x18_64 == 0) {
+                if (v11) break;
             } else {
                 sub_14004c030(v1, v3);
             }
             memset(v3, 0, 656);
             memcpy(v3, a1 + 224, 272);
             memcpy(v3 + 272, a1 + 496, 272);
-            v10 = *(v256_u *)(a1 + 112);
-            v11 = *(v256_u *)(a1 + 144);
-            v12 = *(v256_u *)(a1 + 192);
+            v12 = *(v256_u *)(a1 + 112);
+            v13 = *(v256_u *)(a1 + 144);
+            v14 = *(v256_u *)(a1 + 192);
             *(v256_u *)(v3 + 608) = *(v256_u *)(a1 + 176);
-            *(v256_u *)(v3 + 544) = v10;
-            *(v256_u *)(v3 + 576) = v11;
-            *(v256_u *)(v3 + 624) = v12;
+            *(v256_u *)(v3 + 544) = v12;
+            *(v256_u *)(v3 + 576) = v13;
+            *(v256_u *)(v3 + 624) = v14;
             break;
         }
-        v2 = v6 ? v2 : v5;
+        v2 = v7 ? v2 : v6;
     }
     return (uint64_t)v3;
 }

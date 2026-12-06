@@ -10,7 +10,6 @@ extern "C" {
 #define s_140a4e170_33 s_140003fc0_33
 #define s_140a4e170_34 s_140003a10_33
 #define s_140a4e170_35 s_140003a10_33
-#define s_140a4e3c0_0 s_14080e220_1
 
 struct s_140a4e170_0 {
     union {
@@ -69,12 +68,19 @@ struct s_140a4e390_0 {
     uint8_t f0x18_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140a4e390_0) == 25, "");
+struct s_140a4e3c0_0 {
+    uint8_t _pad_0x0[8];
+    uint64_t f0x8_64;
+    uint16_t f0x10_16;
+    uint16_t f0x12_16;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140a4e3c0_0) == 20, "");
 
 struct class_146370910;
 struct class_1466c8640;
 struct s_140a4e170_0;
 struct s_140a4e390_0;
-struct s_14080e220_1;
+struct s_140a4e3c0_0;
 
 extern const uint8_t g_146370910[];
 extern const uint8_t g_146372060[];
@@ -84,7 +90,6 @@ extern const uint8_t g_146372098[];
 extern const uint8_t g_1466c8640[];
 
 void *sub_140a4df40(void *a1);
-struct class_1466c8640 *class_1466c8640__ctor(struct class_1466c8640 *self);
 struct s_140a4e170_0 *sub_140a4e170(struct s_140a4e170_0 *a1);
 struct s_140a4e390_0 *sub_140a4e390(struct s_140a4e390_0 *a1);
 void sub_140a4e3c0(struct s_140a4e3c0_0 *a1, void *a2);

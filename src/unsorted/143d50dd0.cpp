@@ -10,5 +10,5 @@ void sub_143d50dd0(void *a1, void *a2)
         return;
     }
     *(v256_u *)a1 = *(v256_u *)a2;
-    ((struct class_146334660 *)((struct class_146334660 *)((uint64_t)a1 + 32)))->ctor_3(((struct s_1404184a0_37 *)(((char *)(a2)) + 32))); return;
+    ((struct class_146334660 *)((struct class_146334660 *)((uint64_t)a1 + 32)))->ctor_3(a2 + 32); return;
 }

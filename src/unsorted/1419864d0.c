@@ -35,21 +35,21 @@
 #include "unsorted/1454164a0.h"
 #include "unsorted/1457ef410.h"
 
-struct s_1419866a0_0 *sub_1419864d0(struct s_141986500_0 *a1, struct s_141986500_1 *a2, struct s_1457ef410_1 *a3, struct s_1419866a0_0 *a4, uint8_t a5)
+void sub_1419864d0(struct s_141986500_0 *a1, struct s_141986500_1 *a2, struct s_1457ef410_1 *a3, struct s_1419866a0_0 *a4, uint8_t a5)
 {
     uint8_t v1;
 
     v1 = a5;
     if (a2 != NULL) {
-        return sub_141986500(a1, a2, a4, ((uint64_t)a4 & 0xffffffffffffff00) | v1);
+        sub_141986500(a1, a2, a4, ((uint64_t)a4 & 0xffffffffffffff00) | v1); return;
     }
     if (a3 == NULL) {
-        return a4;
+        return;
     }
-    return sub_1457ef410(a1, a3, a4);
+    sub_1457ef410(a1, a3, a4); return;
 }
 
-uint64_t sub_141986500(struct s_141986500_0 *a1, struct s_141986500_1 *a2, struct s_1419866a0_0 *a3, uint32_t a4)
+void sub_141986500(struct s_141986500_0 *a1, struct s_141986500_1 *a2, struct s_1419866a0_0 *a3, uint32_t a4)
 {
     uint64_t v1, v7, v10, v11;
     void *v2;
@@ -72,7 +72,7 @@ uint64_t sub_141986500(struct s_141986500_0 *a1, struct s_141986500_1 *a2, struc
             v3 = NULL;
             v4 = 0;
         } else {
-            v5 = (struct s_1450ab140_0 *)sub_1406c11e0(v2);
+            v5 = (struct s_1450ab140_0 *)sub_1406c11e0(v2, 0);
             local_80 = (uint64_t)v5;
             v6 = v5 != NULL;
             if (v6) {
@@ -125,7 +125,8 @@ L_b6:
         }
     }
     a1->f0x90_32 = v14;
-    return sub_1419867e0(a1, a3, (uint8_t)v11);
+    sub_1419867e0(a1, a3, (uint8_t)v11);
+    return;
 }
 
 int32_t sub_1419866a0(struct s_1419866a0_0 *a1, struct s_1419866a0_1 *a2)
@@ -166,15 +167,17 @@ int8_t sub_141986730(uint32_t a1, void *a2)
 {
     void *v1, *v3;
     uint16_t v2;
-    uint64_t v4, v5;
-    v256_t v6;
+    uint64_t v4, v5, v6;
+    v256_t v7;
 
     v1 = *(ptr_u *)&g_1499aac20;
     v2 = *(uint16_u *)&g_1499aac28;
     if (v2 != 0) {
         v3 = v1;
         v4 = (uint64_t)((uint32_t)v2 << 4) * 3;
-        for (; *(uint32_u *)v3 != a1; v3 = (uint64_t)v3 + 48, v4 = v4 - 48) {
+        for (; *(uint32_u *)v3 != a1; v4 = v5) {
+            v3 = v3 + 48;
+            v5 = v4 - 48;
             if (v4 == 48) {
                 return 0;
             }
@@ -182,11 +185,11 @@ int8_t sub_141986730(uint32_t a1, void *a2)
     } else {
         v3 = v1;
     }
-    v5 = (uint32_t)((uint64_t)v2 * 3) << 4;
-    if ((uint64_t)v3 != (uint64_t)v1 + v5) {
-        v6 = *(v256_u *)v3;
+    v6 = (uint32_t)((uint64_t)v2 * 3) << 4;
+    if ((uint64_t)v3 != (uint64_t)v1 + v6) {
+        v7 = *(v256_u *)v3;
         *(v256_u *)(a2 + 16) = *(v256_u *)(v3 + 16);
-        *(v256_u *)a2 = v6;
+        *(v256_u *)a2 = v7;
         return 1;
     }
     return 0;
@@ -218,13 +221,13 @@ int32_t sub_1419867a0(void *a1)
     return v2;
 }
 
-uint64_t sub_1419867e0(struct s_1419867e0_0 *a1, struct s_1419867e0_1 *a2, uint64_t a3)
+void sub_1419867e0(struct s_1419867e0_0 *a1, struct s_1419867e0_1 *a2, uint64_t a3)
 {
     bool v1;
     uint32_t v2, v4, v6, v9;
     struct s_1419867e0_32 *v3;
     struct s_141986a10_1 *v5;
-    uint64_t v7, v11, v14, v15, v20, v21;
+    uint64_t v7, v11, v14, v15, v20;
     uint8_t v8, v10;
     int32_t v12;
     struct s_1419867e0_36 *v13;
@@ -320,10 +323,9 @@ uint64_t sub_1419867e0(struct s_1419867e0_0 *a1, struct s_1419867e0_1 *a2, uint6
     }
     *(uint128_t *)((void *)a1 + 48) = *(uint128_t *)local_78;
     a1->f0x48_32 = *(uint32_u *)&local_78[24];
-    v21 = ((uint64_t)v8 << 35) | v14 | *(uint64_u *)&local_78[32];
-    a1->f0x40_64 = v21;
+    a1->f0x40_64 = ((uint64_t)v8 << 35) | v14 | *(uint64_u *)&local_78[32];
     a1->f0x4c_32 = v9;
-    return v21;
+    return;
 }
 
 int8_t sub_141986a10(uint32_t a1, struct s_141986a10_1 *a2, void *a3, void *a4)
@@ -345,7 +347,7 @@ int8_t sub_141986a10(uint32_t a1, struct s_141986a10_1 *a2, void *a3, void *a4)
             *(uint64_u *)a4 = 0;
             v2 = 0;
         } else {
-            v4 = (struct s_141986a10_32 *)sub_1406c11e0(v3);
+            v4 = (struct s_141986a10_32 *)sub_1406c11e0(v3, 0);
             *(ptr_u *)a4 = v4;
             if (v4 == NULL) {
                 v2 = 0;

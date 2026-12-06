@@ -19,9 +19,8 @@ void sub_1444bb810(void)
     v2 = *(ptr_u *)&g_149e24ba0;
     do {
         if (v2 != NULL) {
-            v3 = v2->f0x20_64;
+            v3 = atomic_cas64((uint64_t)&v2->f0x20_64, (uint64_t)&g_149e24ba0, 0);
             v4 = v3 == (uint64_t)&g_149e24ba0;
-            v2->f0x20_64 = v4 ? 0 : v3;
             if ((v4 ? (uint64_t)&g_149e24ba0 : v3) != (uint64_t)&g_149e24ba0) continue;
             v5 = *(ptr_u *)&g_149e24bb8;
             for (; v5 != NULL; v5 = v5->f0x0_64) {

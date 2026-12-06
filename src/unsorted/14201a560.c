@@ -55,7 +55,7 @@ int32_t sub_14201a560(struct class_1463fc300 *a1)
         v3 = 0;
     } else {
         v4 = (void *)local_50;
-        v3 = (uint32_t)VCALL(v4, 1)(v4, 0x9b3abb7d);
+        v3 = ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0x9b3abb7d);
     }
     v5 = (struct s_14201a560_34 *)sub_144fbf8e0(*(uint32_u *)(a1->f0x10_64 + 156));
     if (v5 != NULL) {
@@ -148,7 +148,7 @@ L_b15:
     }
 L_b25:
     if ((uint8_t)sub_140d8aa30(v11, 0) == 0) {
-        if ((uint8_t)sub_141a61f30(v11) == 0) {
+        if ((uint8_t)sub_141a61f30(v11, 0)   == 0) {
             if (((uint8_t)v3 & v14) != 1) {
                 if ((v15 & v10) != 1) {
                     v12 = 0;

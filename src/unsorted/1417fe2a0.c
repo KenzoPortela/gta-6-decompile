@@ -7,12 +7,12 @@
 #include "unsorted/1417fe340.h"
 #include "unsorted/144fc2180.h"
 
-void sub_1417fe2a0(struct s_1417fe2a0_0 *a1, struct s_1417fe2a0_1 *a2, uint32_t a3)
+uint64_t sub_1417fe2a0(struct s_1417fe2a0_0 *a1, struct s_1417fe2a0_1 *a2, uint32_t a3)
 {
     uint128_t xmm0;
     uint32_t v1;
     void *v2;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v5;
     uint8_t local_48[40];
 
     if (a3 == 1) {
@@ -38,9 +38,9 @@ void sub_1417fe2a0(struct s_1417fe2a0_0 *a1, struct s_1417fe2a0_1 *a2, uint32_t 
     *(uint64_u *)&local_48[32] = 0;
     v4 = (uint64_t)local_48;
 L_b6:
-    sub_1417fe340(a1->f0x18_64, v4);
+    v5 = sub_1417fe340(a1->f0x18_64);
     if ((*(uint8_t *)(v4 + 24) & 0x40) != 0) {
-        sub_140eaec00(local_48, *(uint64_u *)&local_48[32]);
+        v5 = sub_140eaec00(local_48, *(uint64_u *)&local_48[32]);
     }
-    return;
+    return v5;
 }

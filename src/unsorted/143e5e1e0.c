@@ -22,9 +22,8 @@ int8_t sub_143e5e1e0(void *a1)
         for (;;) {
             v8 = v7;
             v4 = (v8 + 1) % v6;
-            v9 = v1->f0x7c0_16;
+            v9 = atomic_cas16((uint64_t)&v1->f0x7c0_16, v7, (uint16_t)v4);
             v10 = v7 == v9;
-            v1->f0x7c0_16 = v10 ? (uint16_t)v4 : v9;
             v11 = v10 ? v8 : (uint64_t)v9;
             if (v7 != v11) {
                 v7 = v11;

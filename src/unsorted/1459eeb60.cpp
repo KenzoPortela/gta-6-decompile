@@ -9,12 +9,12 @@
 #include "unsorted/14580bc40.h"
 #include "unsorted/140a21470.h"
 
-void class_14650c940::vf10()
+int8_t class_14650c940::vf10()
 {
-    sub_1459eeb70(this); return;
+    return sub_1459eeb70(this);
 }
 
-void sub_1459eeb70(struct class_14650c940 *a1)
+int8_t sub_1459eeb70(struct class_14650c940 *a1)
 {
     uint8_t local_38[17];
 
@@ -24,9 +24,8 @@ void sub_1459eeb70(struct class_14650c940 *a1)
     *(uint32_u *)&local_38[8] = 1;
     *(uint8_t *)&local_38[16] = 0;
     *(ptr_u *)local_38 = (void *)&g_14650c940;
-    sub_1459eebe0(((struct class_14650c940 *)(local_38)));
-    ((struct class_14650a740 *)(local_38))->sub_14580bce0(((struct class_14650a740 *)(a1)));
-    return;
+    sub_1459eebe0(local_38);
+    return ((struct class_14650a740 *)(local_38))->sub_14580bce0(a1);
 }
 
 void sub_1459eebe0(struct class_14650c940 *a1)
@@ -37,7 +36,7 @@ void sub_1459eebe0(struct class_14650c940 *a1)
 struct class_14659e650 *sub_1459eec00(struct class_14650c940 *a1)
 {
     if (a1 == NULL) {
-        return ((struct class_14659e650 *)(*(ptr_u *)&g_146bbf6d0));
+        return *(ptr_u *)&g_146bbf6d0;
     }
-    return ((struct class_14659e650 *)(a1->vt->vf9(a1)));
+    return a1->vt->vf9(a1);
 }

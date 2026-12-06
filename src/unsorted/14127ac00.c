@@ -25,9 +25,9 @@ int32_t sub_14127ac00(struct s_14127ac00_0 *a1, uint64_t a2, uint32_t a3, uint32
     uint64_t rdi;
     uint64_t rbx;
     uint64_t rax;
-    uint64_t v1, v3, v4, v5, v7, v8;
+    uint64_t v1, v3, v5, v6, v7, v9, v10;
     void *v2;
-    uint32_t v6;
+    uint32_t v4, v8;
     uint64_t local_48;
     uint64_t local_40;
     uint64_t local_38;
@@ -77,49 +77,51 @@ int32_t sub_14127ac00(struct s_14127ac00_0 *a1, uint64_t a2, uint32_t a3, uint32
                 return 2;
             }
             v3 = strlen(v2);
+            v4 = v3 + 1;
+            v5 = (uint64_t)(((int64_t)(int32_t)v3 << 1) + 17) & 0xfffffffffffffff0;
             __chkstk();
-            v4 = (uint64_t)&local_48 - ((uint64_t)(((int64_t)(int32_t)v3 << 1) + 17) & 0xfffffffffffffff0);
-            sub_1418af1f0(v4, v2, (uint32_t)(v3 + 1));
+            v6 = (uint64_t)&local_48 - v5;
+            sub_1418af1f0(v6, v2, v4);
             a1->f0x8_16 = 0;
-            v5 = wcslen(v4);
-            sub_1428d4e80(a1, v4, (uint32_t)v5);
+            v7 = wcslen(v6);
+            sub_1428d4e80(a1, v6, (uint32_t)v7);
             break;
         default:
             __unreachable();
         }
     } else {
-        v6 = (uint32_t)(uint8_t)a3 - 7;
-        if (v6 > 8) {
+        v8 = (uint32_t)(uint8_t)a3 - 7;
+        if (v8 > 8) {
             return 0;
         }
-        switch ((uint64_t)v6) {
+        switch ((uint64_t)v8) {
         case 0: case 2: case 3:
             return sub_1422e27e0(v2, v1, a1);
         case 1:
             return sub_1422e2830(v2, v1, a1);
         case 4: case 5:
             if ((uint8_t)a4 == 255) {
-                v7 = 0;
+                v9 = 0;
             } else {
-                ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)((uint8_t)a4, v2,   &v7);
+                sub_144fc2180((uint8_t)a4, v2,   &v9);
             }
-            if (a1->f0x0_32 == (uint32_t)v7) {
+            if (a1->f0x0_32 == (uint32_t)v9) {
                 return 1;
             }
-            a1->f0x0_32 = v7;
+            a1->f0x0_32 = v9;
             break;
         case 6:
             return 0;
         case 7: case 8:
             if ((uint8_t)a4 == 255) {
-                v8 = 0;
+                v10 = 0;
             } else {
-                ((uint64_t (*)(FD_ANYARGS))sub_144f66800)((uint8_t)a4, v2,   &v8);
+                sub_144f66800((uint8_t)a4, v2,   &v10);
             }
-            if (a1->f0x0_64 == v8) {
+            if (a1->f0x0_64 == v10) {
                 return 1;
             }
-            a1->f0x0_64 = v8;
+            a1->f0x0_64 = v10;
             break;
         default:
             __unreachable();

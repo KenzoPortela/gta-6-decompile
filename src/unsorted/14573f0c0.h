@@ -19,7 +19,7 @@ struct s_14573f140_0;
 int8_t sub_14573f0c0(void);
 void sub_14573f0e0(uint32_t a1);
 void sub_14573f0f0(struct s_14573f140_0 *a1, uint32_t a2);
-void sub_14573f140(struct s_14573f140_0 *a1);
+int32_t sub_14573f140(struct s_14573f140_0 *a1);
 
 #ifdef __cplusplus
 }

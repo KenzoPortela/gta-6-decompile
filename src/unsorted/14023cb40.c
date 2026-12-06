@@ -5,19 +5,21 @@
 
 int32_t sub_14023cb40(void *a1, uint16_t a2)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3, v4;
 
     if (a2 != 0) {
-        v1 = 0;
+        v1 = ((uint64_t)a2 << 3) - 8;
+        v2 = 0;
         for (;;) {
-            v2 = sub_1406e5f20(*(uint64_u *)(a1 + v1), 0, 0);
-            if ((uint8_t)v2 != 0) {
-                return v2;
+            v3 = sub_1406e5f20(*(uint64_u *)(a1 + v2), 0, 0);
+            if ((uint8_t)v3 != 0) {
+                return v3;
             }
-            if (((uint64_t)a2 << 3) - 8 == v1) {
-                return v2;
+            v4 = v2 + 8;
+            if (v1 == v2) {
+                return v3;
             }
-            v1 = v1 + 8;
+            v2 = v4;
         }
     }
     return 0;

@@ -11,13 +11,13 @@ void class_146702620::vf38()
     uint64_t local_28;
     uint64_t local_20;
 
-    v1 = ((char *)((void *)this)) + 80;
-    sub_145227d00(((struct s_1403805c0_0 *)(v1)), &local_28);
+    v1 = (void *)this + 80;
+    sub_145227d00(v1, &local_28);
     if (local_28 != 0) {
-        sub_145227d00(((struct s_1403805c0_0 *)(v1)), &local_20);
+        sub_145227d00(v1, &local_20);
         v2 = (void *)local_20;
-        if ((uint32_t)VCALL(v2, 6)(v2)   == 24) {
-            sub_145227d00(((struct s_1403805c0_0 *)(v1)), &local_28);
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 24) {
+            sub_145227d00(v1, &local_28);
             if (*(uint32_u *)(local_28 + 468) == 1) {
                 sub_1415a5c10(this); return;
             }

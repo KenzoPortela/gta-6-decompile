@@ -23,7 +23,7 @@ int8_t sub_1446bb940(struct class_1466652d0 *a1)
     v1 = (struct s_14195eee0_0 *)sub_1411d14d0(a1->f0x140_32);
     v2 = (struct s_1446bb940_32 *)sub_144ed5ad0(v1, a1->f0x310_32);
     if (v2 != NULL && v2->f0x34_32 == 4) {
-        if ((uint8_t)sub_14383e4a0(((struct s_1400016d0_33 *)(a1->f0x10_64)), v1, &local_48, local_28) != 0) {
+        if ((uint8_t)sub_14383e4a0(a1->f0x10_64, v1, &local_48, local_28) != 0) {
             ((struct class_1466652d0 *)(a1))->vf139(&local_38);
             v3 = *(float_u *)&g_149e413cc;
             v4 = v_fsub32x4(local_48, local_38);

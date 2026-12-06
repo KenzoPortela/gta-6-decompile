@@ -11,10 +11,10 @@
 #include "unsorted/14525fbb0.h"
 #include "unsorted/1452f16a0.h"
 
-void class_1463cf2e0::vf3(struct s_140001440_32 *a2)
+uint64_t class_1463cf2e0::vf3(struct s_140001440_32 *a2)
 {
     uint32_t v1, v3;
-    uint64_t v2, v6, v7, v8;
+    uint64_t v2, v6, v7, v8, v9;
     struct s_141fff820_32 *v4;
     struct s_141fff820_33 *v5;
     uint64_t local_48;
@@ -52,11 +52,12 @@ void class_1463cf2e0::vf3(struct s_140001440_32 *a2)
                 }
             }
         }
-        sub_140073530(((struct class_14670d520 *)(&local_48)), (uint32_t)v2, this->f0x24_32);
+        sub_140073530(&local_48, (uint32_t)v2, this->f0x24_32);
         ((struct class_14670d520 *)((struct class_14670d520 *)&local_48))->vf3();
     }
     sub_14525fbb0(&local_48);
-    this->f0x20_64 = local_48;
+    v9 = local_48;
+    this->f0x20_64 = v9;
     this->f0x28_32 = 0;
-    return;
+    return v9;
 }

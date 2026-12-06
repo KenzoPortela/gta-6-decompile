@@ -59,7 +59,7 @@ extern uint64_t g_149feff40;
 void sub_1403dd6f0(struct s_1403dd6f0_0 *a1);
 int32_t sub_1403dd700(struct s_1403dd700_0 *a1, void *a2, uint64_t a3);
 void sub_1403dd790(struct s_1403dd790_0 *a1);
-void sub_1403dd960(struct s_1403dd960_0 *a1, uint32_t a2, uint8_t a3);
+int32_t sub_1403dd960(struct s_1403dd960_0 *a1, uint32_t a2, uint8_t a3);
 uint64_t sub_1403dd990(struct s_1403dd990_0 *a1, void *a2, struct s_1450495c0_0 *a3, uint32_t a4);
 int32_t sub_1403dda10(struct s_1403dda10_0 *a1);
 int32_t sub_1403dda50(uint32_t a1);

@@ -16,14 +16,14 @@ void sub_1456f1530(void)
     return;
 }
 
-int32_t sub_1456f1580(void)
+void sub_1456f1580(void)
 {
     *(uint32_u *)&g_1471b9551 = 0;
     *(uint64_u *)&g_1471c0f00 = 0;
     *(uint16_u *)&g_1471b9555 = 0;
     *(uint16_u *)&g_1471b955e = 0;
     *(uint16_u *)&g_1471b9558 = 0;
-    return 0;
+    return;
 }
 
 void sub_1456f15b0(void)

@@ -5,14 +5,6 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/140215840.h"
 #define s_14345dc50_32 s_1400016d0_33
-#define s_14345db40_0 s_1401774e0_36
-#define s_14345dc10_0 s_1401774e0_36
-#define s_14345dc50_0 s_1401774e0_36
-#define s_14345de80_0 s_1401774e0_36
-#define s_14345df90_0 s_1401774e0_36
-#define s_14345dfb0_0 s_1401774e0_36
-#define s_14345e0b0_0 s_1401774e0_36
-#define s_14345e1a0_0 s_1401774e0_36
 #define s_14345daf0_32 s_140001440_32
 #define s_14345daf0_33 s_14000e2a0_37
 #define s_14345db40_32 s_140001440_34
@@ -31,7 +23,7 @@ _Static_assert(sizeof(struct class_14653be80_vtbl) == 1056, "");
 #define FD_FIELDS_class_14653a8f0 FD_FIELDS_class_1463fa7c0
 struct class_14653a8f0 { union { struct class_14653a8f0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14653a8f0 
 #ifdef __cplusplus
-int32_t vf118(int32_t a2, uint32_t a3, uint64_t a4); int32_t vf27(int32_t a2, uint32_t a3, uint64_t a4); int32_t vf28(); struct class_14653a8f0 * ctor(struct s_14048a690_39 *a2, struct s_14048a690_39 *a3); struct class_14653a8f0 * deleting_dtor(uint32_t a2); struct class_14653a8f0 * vf4();
+int32_t vf118(int32_t a2, uint32_t a3, uint64_t a4); int32_t vf27(uint64_t a2, uint64_t a3, uint64_t a4); int32_t vf28(); struct class_14653a8f0 * ctor(struct s_14048a690_39 *a2, struct s_14048a690_39 *a3); struct class_14653a8f0 * deleting_dtor(uint32_t a2); struct class_14653a8f0 * vf4();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14653a8f0) == 2936, "");
@@ -45,6 +37,14 @@ _Static_assert(sizeof(struct class_14653be80) == 2936, "");
 #define s_14345de80_32 class_14632f570
 #define s_14345dfb0_32 class_14632f570
 #define s_14345e220_32 class_14632f570
+#define s_14345db40_0 class_1463ca1c0
+#define s_14345dc10_0 class_1463ca1c0
+#define s_14345dc50_0 class_1463ca1c0
+#define s_14345de80_0 class_1463ca1c0
+#define s_14345df90_0 class_1463ca1c0
+#define s_14345dfb0_0 class_1463ca1c0
+#define s_14345e0b0_0 class_1463ca1c0
+#define s_14345e1a0_0 class_1463ca1c0
 #define s_14345e220_0 class_146407490
 #define s_14345dc50_33 class_146628a10
 #define s_14345dd70_32 class_146628a10

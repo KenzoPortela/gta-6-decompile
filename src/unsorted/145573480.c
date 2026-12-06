@@ -4,7 +4,7 @@
 #include "unsorted/14001ae10.h"
 #include "unsorted/144e23510.h"
 
-void class_146696f80__vf35(struct class_146696f80 *self, int32_t a2, void *a3)
+uint64_t class_146696f80__vf35(struct class_146696f80 *self, int32_t a2, void *a3)
 {
-    sub_144e23510((void *)self + 16, (uint32_t)a2, a3); return;
+    return sub_144e23510((void *)self + 16, (uint32_t)a2, a3);
 }

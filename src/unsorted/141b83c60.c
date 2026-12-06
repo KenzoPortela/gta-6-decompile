@@ -10,7 +10,7 @@ void sub_141b83c60(struct s_141b83c60_0 *a1, void *a2)
 {
     uint16_t v1, v10;
     void *v2, *v4, *v7, *v8, *v9;
-    uint64_t v3, v5, v6, v11;
+    uint64_t v3, v5, v6, v11, v12;
 
     v1 = a1->f0x8_16;
     v2 = (void *)a1->f0x0_64;
@@ -44,11 +44,12 @@ void sub_141b83c60(struct s_141b83c60_0 *a1, void *a2)
         *(uint64_u *)(v9 + 120) = 0;
         v10 = a1->f0xa_16;
         if (v10 != 0) {
-            v11 = 0;
+            v11 = (uint32_t)v10 << 3;
+            v12 = 0;
             for (;;) {
-                sub_144fb0750(*(uint64_u *)(v2 + v11));
-                v11 = v11 + 8;
-                if ((uint32_t)v10 << 3 == v11) break;
+                sub_144fb0750(*(uint64_u *)(v2 + v12));
+                v12 = v12 + 8;
+                if (v11 == v12) break;
             }
         }
         if (v2 != NULL) {

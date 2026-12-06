@@ -14,12 +14,12 @@ void class_146632e80::ctor()
     struct s_14503e5c0_0 *v1;
     void *v2;
 
-    this->vt = ((struct class_146632e80_vtbl *)((void *)&g_146632ec0));
+    this->vt = (void *)&g_146632ec0;
     v1 = (struct s_14503e5c0_0 *)this->f0x30_64;
     if (v1 != NULL) {
         sub_14503e5c0(v1);
     }
-    this->vt = ((struct class_146632e80_vtbl *)((void *)&g_146632e80));
+    this->vt = (void *)&g_146632e80;
     v2 = (void *)this->f0x20_64;
     if (v2 != NULL) {
         VCALL(v2, 0)(v2, 1);

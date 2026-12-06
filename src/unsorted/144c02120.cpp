@@ -37,7 +37,7 @@ int32_t sub_144c02120(struct s_144c02120_0 *a1)
     return sub_1411e2f40(*(uint64_u *)&local_20[8], &local_30);
 }
 
-void sub_144c02200(struct s_144c02200_0 *a1)
+int8_t sub_144c02200(struct s_144c02200_0 *a1)
 {
     uint64_t v1, v2, v3, v4, v5;
     uint64_t local_10;
@@ -53,7 +53,7 @@ void sub_144c02200(struct s_144c02200_0 *a1)
             v1 = local_10;
         }
     }
-    v5 = sub_144c02120(((struct s_140007210_32 *)(v1 + 8)));
+    v5 = sub_144c02120(v1 + 8);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v5;
-    return;
+    return v5;
 }

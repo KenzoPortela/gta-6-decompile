@@ -26,7 +26,7 @@ int8_t class_146483b10::vf4(struct s_14002dec0_36 *a2)
     }
     v2 = (struct s_143647100_33 *)v1->f0x18_64;
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 0)(v2, 0xa2e57123)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0xa2e57123)   != 0) {
             v3 = (struct s_143634cc0_0 *)sub_1401bcff0(v2);
             v4 = (struct s_143647100_34 *)sub_143634cc0(v3, this->f0x10_32);
             if (v4 != NULL) {

@@ -23,8 +23,6 @@ extern "C" {
 #define s_1417ed8b0_32 s_14039dc10_41
 #define s_1417eda90_32 s_14039dc10_41
 #define s_1417ee020_33 s_14039dc10_41
-#define s_1417edd50_32 s_1407f4f10_0
-#define s_1417edd50_35 s_1407f4f10_0
 #define s_1417ee8f0_48 s_140cf2a60_34
 #define s_1417ee8f0_49 s_140cf2a60_36
 #define s_1417ee8f0_1 s_1416dcbd0_1
@@ -37,9 +35,9 @@ extern "C" {
 #define s_1417ed8b0_33 s_14001de10_33
 #define s_1417ed8b0_34 s_140f6c490_2
 #define s_1417ed8b0_35 s_14029af50_1
-#define s_1417edd50_33 s_14001de10_33
-#define s_1417edd50_34 s_140f6c490_2
-#define s_1417edd50_36 s_14029af50_1
+#define s_1417edd50_32 s_14001de10_33
+#define s_1417edd50_33 s_140f6c490_2
+#define s_1417edd50_34 s_14029af50_1
 #define s_1417ee020_35 s_140014250_35
 #define s_1417ee020_36 s_1406f96b0_32
 #define s_1417ee020_37 s_14001de10_33
@@ -287,6 +285,7 @@ _Static_assert(sizeof(struct s_1417ef910_34) == 40, "");
 #define s_1417ed620_0 class_14669d2f0
 #define s_1417ee8f0_37 class_14669d2f0
 
+struct class_1465e2ae0;
 struct class_146696f80;
 struct class_1466998a0;
 struct class_14669d2f0;
@@ -306,11 +305,11 @@ extern const uint8_t g_146697e70[];
 uint64_t sub_1417ed450(struct class_14669d2f0 *a1, uint32_t a2, struct s_1417ed450_2 *a3);
 void sub_1417ed620(struct class_14669d2f0 *a1);
 void sub_1417ed680(struct class_14669d2f0 *a1, struct class_1466998a0 *a2);
-uint64_t sub_1417ed720(struct class_14669d2f0 *a1, struct class_1466998a0 *a2);
+void sub_1417ed720(struct class_14669d2f0 *a1, struct class_1466998a0 *a2);
 void sub_1417ed8b0(struct class_14669d2f0 *a1, struct class_1466998a0 *a2);
 void sub_1417eda90(struct class_14669d2f0 *a1, struct class_1466998a0 *a2);
-void sub_1417edc70(void *a1, struct class_1466998a0 *a2, uint64_t a3);
-void sub_1417edcf0(void *a1, struct s_1417edcf0_1 *a2);
+void sub_1417edc70(struct class_1465e2ae0 *a1, struct class_1466998a0 *a2, uint64_t a3);
+void sub_1417edcf0(struct class_1465e2ae0 *a1, struct s_1417edcf0_1 *a2);
 void sub_1417edd50(struct class_14669d2f0 *a1, struct class_1466998a0 *a2);
 void sub_1417ee020(struct class_14669d2f0 *a1, struct s_1417ee020_1 *a2);
 void sub_1417ee8f0(struct class_14669d2f0 *a1, struct s_1417ee8f0_1 *a2);

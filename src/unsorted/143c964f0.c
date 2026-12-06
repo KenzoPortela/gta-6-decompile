@@ -18,13 +18,12 @@ void sub_143c964f0(struct s_143c964f0_0 *a1)
     }
     v2 = *(ptr_u *)v1;
     if (v2 != NULL) {
-        v3 = v2->f0x10_32;
-        v2->f0x10_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v2, 0)(v2, 1);
         }
     }
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 8);
     a1->f0x1e50_64 = 0;
     return;
 }

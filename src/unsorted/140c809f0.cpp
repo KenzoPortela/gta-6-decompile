@@ -39,8 +39,8 @@ void class_1461b39c0::vf8(struct class_1463178b0 *a2)
         return;
     }
     a2->vt->vf1(a2, &local_74);
-    v1 = (struct s_140c809f0_32 *)sub_14530dc70(((struct s_140669d40_32 *)(this->f0x30_64)));
-    local_80 = ((uint64_t)(sub_140c80b80()));
+    v1 = (struct s_140c809f0_32 *)sub_14530dc70(this->f0x30_64);
+    local_80 = sub_140c80b80();
     sub_140f2c1c0(&local_54);
     v2 = local_74;
     if (v2 == local_54) {
@@ -55,8 +55,8 @@ void class_1461b39c0::vf8(struct class_1463178b0 *a2)
         v7 = sub_14530e200((uint16_t)v1->f0x148_32);
         sub_140f2c1b0(&local_5c);
         v8 = v2 == local_5c;
-        v9 = sub_140c80b90(((struct s_14050c330_0 *)(v1)));
-        v10 = ((uint8_t)v9 & v8) | (uint8_t)sub_140c80c60(((struct s_14050c330_0 *)(v1)));
+        v9 = sub_140c80b90(v1);
+        v10 = ((uint8_t)v9 & v8) | (uint8_t)sub_140c80c60(v1);
         if (!v8) {
             if ((v10 & 1) == 0) {
                 return;

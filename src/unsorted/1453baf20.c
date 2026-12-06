@@ -143,25 +143,27 @@ int8_t sub_1453baf20(struct s_1453baf20_0 *a1, void *a2)
 int8_t sub_1453bb390(void *a1, uint16_t a2)
 {
     uint32_t v1;
-    uint64_t v2, v3;
-    uint8_t v4;
-    bool v5;
+    uint64_t v2, v3, v4, v7;
+    uint8_t v5;
+    bool v6;
 
     if (a2 != 0) {
         v1 = *(uint32_u *)&g_14abbef40;
         v2 = a2;
-        v3 = 0;
-        v4 = v2 * 5;
+        v3 = v2 * 20 - 20;
+        v4 = 0;
+        v5 = v2 * 5;
         for (;;) {
-            v5 = v1 < *(uint32_u *)(a1 + v3 + 8);
-            v4 = v5;
-            if (v5) {
-                return v4;
+            v6 = v1 < *(uint32_u *)(a1 + v4 + 8);
+            v5 = v6;
+            if (v6) {
+                return v5;
             }
-            if (v2 * 20 - 20 == v3) {
-                return v4;
+            v7 = v4 + 20;
+            if (v3 == v4) {
+                return v5;
             }
-            v3 = v3 + 20;
+            v4 = v7;
         }
     }
     return 0;

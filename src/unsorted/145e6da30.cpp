@@ -14,18 +14,18 @@ int32_t class_1465304f0::class_146673230__vf1_off256(struct s_1400189b0_35 *a2)
     v1 = a2->f0x10_32;
     if (v1 != 165) {
         if (v1 == 79) {
-            return sub_1430ab880(((char *)((void *)this)) + 8, a2);
+            return sub_1430ab880((void *)this + 8, a2);
         }
         if (v1 - 259 >= 2) {
             return 7;
         }
     }
-    v2 = ((uint64_t)(sub_144f3a220(this->f0x48_32)));
+    v2 = sub_144f3a220(this->f0x48_32);
     if (v2 == 0) {
         return 7;
     }
     if (v2 != VCALL(a2, 58)(a2)) {
-        v3 = ((uint64_t)(sub_144f3a220(this->f0x48_32)));
+        v3 = sub_144f3a220(this->f0x48_32);
         if (v3 != VCALL(a2, 62)(a2)) {
             return 7;
         }

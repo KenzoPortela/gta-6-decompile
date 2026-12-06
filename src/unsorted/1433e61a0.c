@@ -26,7 +26,7 @@ uint64_t sub_1433e61a0(struct s_1433e61a0_0 *a1, uint64_t a2, void *a3)
         v5 = *(ptr_u *)(v4 + 40);
         if (v5 == NULL) goto continue_b6;
         local_58 = *(uint128_t *)a3;
-        if ((uint8_t)VCALL(v5, 22)(v5, &local_58)   == 0) goto continue_b6;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5, &local_58)   == 0) goto continue_b6;
         if ((uint8_t)sub_1404a2380(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14a9ec8e0 + 88) + ((uint64_t)*(uint32_u *)(v4 + 48) << 3)), a2, 0) != 0) {
             return (uint64_t)v4;
         }

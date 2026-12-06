@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142bc9490.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140018ce0.h"
 #include "unsorted/140018d40.h"
 #include "unsorted/1400f6200.h"
@@ -8,7 +9,7 @@
 #include "unsorted/1404bf940.h"
 #include "unsorted/142bc5900.h"
 
-void sub_142bc9490(struct s_142bc9490_0 *a1, void *a2, void *a3)
+void sub_142bc9490(struct class_14633aab0 *a1, void *a2, void *a3)
 {
     uint32_t v1, v2, v6, v7, v9, v11, v13, v21, v22;
     struct s_142bc9490_32 *v3;
@@ -32,25 +33,25 @@ void sub_142bc9490(struct s_142bc9490_0 *a1, void *a2, void *a3)
             }
         } else {
             for (;;) {
-                if (v1 == v3->f0x0_32) goto L_b26;
+                if (v1 == v3->f0x0_32) goto L_b27;
                 v3 = (struct s_142bc9490_32 *)v3->f0x18_64;
                 if (v3 == NULL) {
                     if (*(uint32_u *)a2 == 0) {
                         return;
                     }
                     if (v2 != 0) break;
-                    goto L_142bc94fc;
+                    goto L_b9;
                 }
             }
         }
         v4 = v2;
         v5 = a1->f0x1b7_8 == 0;
-        goto L_b14;
+        goto L_b15;
     }
     if (*(uint32_u *)a2 == 0) {
         return;
     }
-L_142bc94fc:
+L_b9:
     v6 = (uint32_t)sub_1400f6200(10);
     a1->f0x1a8_32 = v6;
     a1->f0x1a0_64 = sub_1401379f0((uint64_t)v6 << 3);
@@ -65,7 +66,7 @@ L_142bc94fc:
     a1->f0x1b7_8 = 1;
     v4 = v7;
     v5 = 0;
-L_b14:
+L_b15:
     v9 = a1->f0x1b0_32 + 1;
     a1->f0x1b0_32 = v9;
     if (v9 != (uint32_t)v4 || v5 != 0) {
@@ -105,7 +106,7 @@ L_b14:
     }
     *(ptr_u *)(a1->f0x1a0_64 + v18) = v20;
     v3 = *(ptr_u *)(a1->f0x1a0_64 + v18);
-L_b26:
+L_b27:
     sub_142bc5900((void *)v3 + 8, *(uint32_u *)a2);
     if (*(uint32_u *)a2 != 0) {
         return;

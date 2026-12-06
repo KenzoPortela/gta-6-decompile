@@ -42,7 +42,7 @@
 #include "unsorted/145defb00.h"
 #include "unsorted/145defb10.h"
 
-void sub_145c79430(void)
+uint64_t sub_145c79430(void)
 {
     uint64_t v1, v2, v3, v4;
 
@@ -128,7 +128,7 @@ void sub_145c79430(void)
     *(ptr_u *)&g_1499ff030 = (void *)&g_1499ff018;
     *(ptr_u *)&g_14abce390 = (void *)&g_1499ff028;
     *(ptr_u *)&g_1499ff020 = (void *)&g_1499ff008;
-    sub_141ebf1a0(((struct s_141ebf1a0_0 *)(&g_14a9453a0)));
+    sub_141ebf1a0(&g_14a9453a0);
     atexit(sub_1441a91b0);
     v4 = *(uint64_u *)&g_14abce390;
     *(uint64_u *)&g_1499ff0e0 = 0;
@@ -232,5 +232,5 @@ void sub_145c79430(void)
     *(ptr_u *)&g_1499ff378 = (void *)&g_1499ff360;
     *(ptr_u *)&g_1499ff398 = (void *)&g_1499ff380;
     *(ptr_u *)&g_1499ff3b8 = (void *)&g_1499ff3a0;
-    return;
+    return (uint64_t)&g_1499ff390;
 }

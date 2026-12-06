@@ -18,17 +18,18 @@ struct s_143e8d640_32 {
             uint32_t f0x8_32;
             uint8_t _pad_0xc[4];
             uint64_t f0x10_64;
+            uint32_t f0x18_32;
         };
         struct __attribute__((packed)) {
             uint64_t f0x0_64;
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_143e8d640_32) == 24, "");
+_Static_assert(sizeof(struct s_143e8d640_32) == 28, "");
 
 struct s_143e8d640_0;
 
-void sub_143e8d640(struct s_143e8d640_0 *a1);
+uint64_t sub_143e8d640(struct s_143e8d640_0 *a1);
 
 #ifdef __cplusplus
 }

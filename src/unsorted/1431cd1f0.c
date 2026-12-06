@@ -11,7 +11,7 @@
 #include "unsorted/145245390.h"
 #include "unsorted/1452453e0.h"
 
-float sub_1431cd1f0(struct s_1431cd1f0_0 *a1, struct s_1431cd1f0_1 *a2, struct s_1431cd1f0_2 *a3)
+void sub_1431cd1f0(struct s_1431cd1f0_0 *a1, struct s_1431cd1f0_1 *a2, struct s_1431cd1f0_2 *a3)
 {
     uint128_t v1, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40,
@@ -23,7 +23,7 @@ float sub_1431cd1f0(struct s_1431cd1f0_0 *a1, struct s_1431cd1f0_1 *a2, struct s
         v132, v133, v134, v135, v136, v137, v138, v139, v140, v141, v143, v144, v145, v146, v147, v148,
         v149;
     uint32_t v2, v3;
-    float v49, v50, v150;
+    float v49, v50;
     uint64_t v142;
     uint128_t local_398;
     uint128_t local_388;
@@ -85,9 +85,9 @@ float sub_1431cd1f0(struct s_1431cd1f0_0 *a1, struct s_1431cd1f0_1 *a2, struct s
     v42 = v_shuffle32x4(v40, v40, 1, 0, 7, 7);
     v43 = v_fadd32x4(v39, v42);
     v44 = v_fadd32x4(v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v42, v39), v43, 0, 4, 1, 5), v_shuffle32x4(v32, v43, 2, 1, 5, 7), 2, 1, 4, 6), *(uint128_u *)a1);
-    ((void (*)(FD_ANYARGS))sub_145245350)(__noarg, v2, v3,   &v45);
+    sub_145245350(__noarg, v2, v3,   &v45);
     sub_1451580f0(&local_2e8, a2, 0.0f, v45);
-    ((void (*)(FD_ANYARGS))sub_145245350)(&local_2e8, v3, v2,   &v46);
+    sub_145245350(&local_2e8, v3, v2,   &v46);
     v47 = local_2e8;
     v48 = v_fmul32x4(v47, v47);
     v49 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v48, v48, 0, 2, 4, 6), v_shuffle32x4(v48, v48, 1, 3, 5, 7)));
@@ -219,7 +219,6 @@ float sub_1431cd1f0(struct s_1431cd1f0_0 *a1, struct s_1431cd1f0_1 *a2, struct s
     v148 = v_fadd32x4(v_shuffle32x4(v147, v147, 0, 2, 4, 6), v_shuffle32x4(v147, v147, 1, 3, 5, 7));
     v149 = rsqrtps(v148);
     *(uint128_t *)a3 = v_shuffle32x4(v_fmuladd32x4(v145, *(uint128_u *)local_308, v143), v_fcmp_ole32x4(u128(0x80000000800000, 0x80000000800000), v148) & v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v149, v149), v148), u128(0x3f0000003f000000, 0x3f0000003f000000)), v149, v149), v148), 0, 1, 2, 7);
-    v150 = 1.0f - as_f32((uint32_t)v145);
-    a3->f0x20_f32 = v150;
-    return v150;
+    a3->f0x20_f32 = 1.0f - as_f32((uint32_t)v145);
+    return;
 }

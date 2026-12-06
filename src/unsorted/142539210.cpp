@@ -57,7 +57,7 @@ void sub_142539270(struct class_1461fb860 *a1)
         a1->f0x28_32 = 0x3f800000;
         ((struct class_146300e48 *)((struct class_146300e48 *)local_38))->ctor_27();
         v2 = *(uint64_u *)(a1->f0x10_64 + 16);
-        sub_14505b690(((struct class_1465eac40 *)(local_38)), ((void *)(v2)));
+        sub_14505b690(local_38, v2);
         v3 = (void *)v1->f0x348_64;
         if (v3 != NULL) {
             v4 = (struct s_1401e85f0_0 *)VCALL(v3, 11)(v3, v2);
@@ -91,12 +91,12 @@ void sub_142539320(struct class_1461fb860 *a1)
     if (v3 == NULL) {
         return;
     }
-    v4 = (struct s_142539320_33 *)sub_1453bc3d0(((struct class_1462e6510 *)(v3->f0x340_64)));
+    v4 = (struct s_142539320_33 *)sub_1453bc3d0(v3->f0x340_64);
     if (v4 == NULL) {
         return;
     }
     ((struct class_146300e48 *)((struct class_146300e48 *)local_38))->ctor_27();
-    sub_14505b690(((struct class_1465eac40 *)(local_38)), ((void *)(*(uint64_u *)(a1->f0x10_64 + 16))));
+    sub_14505b690(local_38, *(uint64_u *)(a1->f0x10_64 + 16));
     v5 = *(float_u *)(*(uint64_u *)&local_38[8] + 44);
     if (!(v5 > 0.0f)) {
         v6 = a1->f0x30_f32;
@@ -121,6 +121,6 @@ void sub_142539320(struct class_1461fb860 *a1)
     }
 L_b12:
     v10 = (struct s_142539320_36 *)v4->f0x8_64;
-    sub_1400f9df0(((void *)(v4->f0x0_64)), ((void *)(v10->f0x0_64)), v10->f0x30_32, 0x2deefadd, 0x1ced18c3, v6);
+    sub_1400f9df0(v4->f0x0_64, v10->f0x0_64, v10->f0x30_32, 0x2deefadd, 0x1ced18c3, v6);
     return;
 }

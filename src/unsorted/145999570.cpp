@@ -23,5 +23,5 @@ void class_1463f1b30::vf1(uint64_t a2)
 
 void class_1463f1ac0::vf1(uint32_t a2)
 {
-    sub_141c9acf0(((uint64_t)(((char *)((void *)this)) + 8)), a2); return;
+    sub_141c9acf0((void *)this + 8, a2); return;
 }

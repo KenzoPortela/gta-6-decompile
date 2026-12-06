@@ -5,18 +5,21 @@
 #include "unsorted/140040480.h"
 #include "unsorted/1400552e0.h"
 
-void class_14662e0f0::vf2()
+uint64_t class_14662e0f0::vf2()
 {
     void *v1;
     struct s_14094ea50_32 *v2;
+    uint128_t v3;
+    uint64_t v4;
 
     v1 = (void *)this->f0x40_64;
     v2 = (struct s_14094ea50_32 *)VCALL(v1, 20)(v1, 1);
     if (v2 != NULL) {
         this->f0x90_32 = v2->f0xb44_32;
     }
-    this->f0x94_32 = (uint32_t)sub_14094eaa0(this);
-    return;
+    v3 = ((float (*)(FD_ANYARGS))sub_14094eaa0)(this,   &v4);
+    this->f0x94_32 = v3;
+    return v4;
 }
 
 float sub_14094eaa0(struct class_14662e0f0 *a1)

@@ -4,7 +4,7 @@
 #include "unsorted/1403c9020.h"
 #include "unsorted/140430810.h"
 
-void sub_141b7b540(struct s_141b7b540_0 *a1)
+uint64_t sub_141b7b540(struct s_141b7b540_0 *a1)
 {
     uint64_t v1;
 
@@ -13,5 +13,5 @@ void sub_141b7b540(struct s_141b7b540_0 *a1)
         ((fn_t)v1)(((uint64_t)a1 + 47) & 0xfffffffffffffff0);
     }
     sub_1403c9020((void *)a1 + 16);
-    sub_1403c9020(a1); return;
+    return sub_1403c9020(a1);
 }

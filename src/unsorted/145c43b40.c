@@ -8,7 +8,7 @@
 void sub_145c43b40(struct s_145c43b40_0 *a1, uint32_t a2)
 {
     struct s_145c43b40_0 *v1;
-    uint64_t v2, v3, v4;
+    uint64_t v2, v3, v4, v6;
     struct s_1450cb0e0_0 *v5;
 
     if (a2 == 0) {
@@ -39,9 +39,10 @@ void sub_145c43b40(struct s_145c43b40_0 *a1, uint32_t a2)
             sub_1450cb0e0(v5, v1);
         }
         v1->f0x0_64 = 0;
-        if (v2 == 56) break;
         v1 = (void *)v1 + 56;
-        v2 = v2 - 56;
+        v6 = v2 - 56;
+        if (v2 == 56) break;
+        v2 = v6;
     }
     if (a1 != NULL) {
         sub_144d9c130(a1); return;

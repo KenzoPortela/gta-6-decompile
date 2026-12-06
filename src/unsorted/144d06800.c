@@ -6,11 +6,12 @@
 #include "unsorted/140d078b0.h"
 #include "unsorted/1412c7770.h"
 
-void sub_144d06800(uint64_t a1, struct s_144d06800_1 *a2, uint64_t a3, struct s_1412c7770_0 *a4)
+uint64_t sub_144d06800(uint64_t a1, struct s_144d06800_1 *a2, uint64_t a3, struct s_1412c7770_0 *a4)
 {
     struct s_144d06800_33 *v1;
     void *v2;
-    uint32_t v3, v4;
+    uint32_t v3;
+    uint64_t v4;
     uint64_t local_28;
     uint64_t local_20;
     uint64_t local_18;
@@ -30,8 +31,8 @@ void sub_144d06800(uint64_t a1, struct s_144d06800_1 *a2, uint64_t a3, struct s_
         a2 = (struct s_144d06800_1 *)__clobbered_rdx;
     }
     v1->f0x60_32 = v4;
-    if (v4 == 0) {
-        sub_140d0a190(v2, a2); return;
+    if ((uint32_t)v4 == 0) {
+        return sub_140d0a190(v2, a2);
     }
-    return;
+    return v4;
 }

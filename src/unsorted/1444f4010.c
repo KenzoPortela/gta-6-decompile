@@ -52,8 +52,9 @@ int32_t sub_1444f4010(struct s_1444f4010_0 *a1, uint8_t a2)
     }
     v7 = (struct s_1444f4010_34 *)sub_144f3e9a0(v4, 0, 0xffffffff);
     if (v7 != NULL && v7->f0x770_32 == 11) {
+        v5 = (struct s_1444f4010_33 *)(((uint64_t)v5 & 0xffffffffffffff00) | 1);
         if ((uint8_t)sub_1412a8910(v7, 1, 1) != 0) {
-            return ((uint64_t)v5 & 0xffffffffffffff00) | 1;
+            return (uint64_t)v5;
         }
     }
     return 0;

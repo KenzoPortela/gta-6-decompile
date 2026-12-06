@@ -3,16 +3,16 @@
 #include "unsorted/1443f5080.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1443f5080(void)
+struct class_14661a710 *sub_1443f5080(void)
 {
     struct class_14661a710 *v1;
 
-    v1 = (struct class_14661a710 *)sub_144d9c160(16);
+    v1 = (struct class_14661a710 *)sub_144d9c160(16, 8);
     if (v1 != NULL) {
         v1->f0x8_64 = 0;
         v1->vt = (void *)&g_14661a710;
     }
-    return;
+    return v1;
 }
 
 void sub_1443f50b0(uint64_t a1, struct class_14661a710 *a2)

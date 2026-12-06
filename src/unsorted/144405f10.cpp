@@ -22,9 +22,9 @@ int8_t class_146613010::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 1;
     }
-    v3 = ((uint64_t)(sub_14106b3a0(v1->f0x9c_32)));
+    v3 = sub_14106b3a0(v1->f0x9c_32);
     if (v3 != 0) {
-        return sub_1412c7460(v2->f0x9c_32, ((void *)(v3 + 16)));
+        return sub_1412c7460(v2->f0x9c_32, v3 + 16);
     }
     return 0;
 }

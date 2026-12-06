@@ -4,38 +4,36 @@
 #include "unsorted/140001000.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/14014bac0.h"
-#include "unsorted/1403b4de0.h"
 #include "unsorted/14049c1f0.h"
 #include "unsorted/14089a6e0.h"
 #include "unsorted/14363eff0.h"
 #include "unsorted/144d9f7c0.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_14647e790::vf1(struct s_14004dc20_0 *a2)
+uint64_t class_14647e790::vf1(struct s_14004dc20_0 *a2)
 {
     struct s_145d6ed00_32 *v1;
-    struct s_145d6ed00_33 *v2;
-    struct s_14049c360_0 *v3;
-    uint32_t v4;
+    struct s_14049c360_0 *v2;
+    uint32_t v3;
 
     v1 = (struct s_145d6ed00_32 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    v2 = (struct s_145d6ed00_33 *)sub_144d9f7c0(v1->f0x9c_32);
+    v1 = (struct s_145d6ed00_32 *)sub_144d9f7c0(v1->f0x9c_32);
+    if (v1 == NULL) {
+        return (uint64_t)v1;
+    }
+    v2 = *(ptr_u *)((void *)v1 + 0x6e68);
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    v3 = (struct s_14049c360_0 *)v2->f0x6e68_64;
-    if (v3 == NULL) {
-        return;
+    v3 = this->f0x10_32;
+    if (v3 == 0) {
+        return sub_14049c360(v2, this->f0x14_32);
     }
-    v4 = this->f0x10_32;
-    if (v4 == 0) {
-        sub_14049c360(v3, this->f0x14_32); return;
+    if (v3 == 1) {
+        return sub_14089ac80(v2, this->f0x14_32);
     }
-    if (v4 == 1) {
-        sub_14089ac80(v3, this->f0x14_32); return;
-    }
-    return;
+    return v3;
 }

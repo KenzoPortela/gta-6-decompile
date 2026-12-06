@@ -25,7 +25,7 @@ struct class_14649e400;
 struct s_14594a840_1;
 struct s_14594a840_1;
 
-void sub_14594a8c0(struct class_14649e400 *a1, struct s_14594a8c0_1 *a2);
+uint64_t sub_14594a8c0(struct class_14649e400 *a1, struct s_14594a8c0_1 *a2);
 
 #ifdef __cplusplus
 }

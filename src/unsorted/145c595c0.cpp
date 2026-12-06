@@ -28,9 +28,9 @@ void class_14651c9a0::sub_145c595c0(void *a2, struct s_145c595c0_2 *a3)
     v6 = (struct s_145c595c0_34 *)a3->f0x10_64;
     v7 = v1;
     do {
-        v8 = ((struct s_145c595c0_35 *)(*(ptr_u *)(((char *)(v3)) + ((uint64_t)v7 << 3))));
+        v8 = *(ptr_u *)(v3 + ((uint64_t)v7 << 3));
         if ((v8->f0xdb_8 & 0x20) == 0) goto continue_145c59605;
-        v9 = ((struct s_1401468a0_35 *)(*(ptr_u *)a2));
+        v9 = *(ptr_u *)a2;
         if (v4 != NULL) {
             v10 = v4->f0xce_16;
             v11 = v8->f0xce_16;

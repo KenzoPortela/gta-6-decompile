@@ -27,7 +27,8 @@ int32_t sub_145383df0(struct s_145383df0_0 *a1)
     float v8, v9, v13;
     struct s_145383df0_36 *v11;
     struct s_145383df0_37 *v12;
-    struct s_145383df0_34 *v14;
+    bool v14;
+    struct s_145383df0_34 *v15;
     uint32_t local_1c;
 
     if (a1 == NULL) {
@@ -83,17 +84,18 @@ int32_t sub_145383df0(struct s_145383df0_0 *a1)
                     return 0;
                 }
                 v13 = *(float_u *)(g_149e56ec4 + ((uint64_t)*(uint8_t *)&g_149e56ed0 << 2));
-                if (v13 != 0.0f) {
+                v14 = f32_unordered(v13, 0.0f);
+                if (f32_lessgreater(v13, 0.0f) || v14) {
                     return 0;
                 }
             }
         }
     }
-    v14 = (struct s_145383df0_34 *)sub_144de6230(v10);
-    if (v14 == NULL) {
+    v15 = (struct s_145383df0_34 *)sub_144de6230(v10);
+    if (v15 == NULL) {
         return v2;
     }
-    if (v14->f0x30_8 != 2) {
+    if (v15->f0x30_8 != 2) {
         return v2;
     }
     return 0;

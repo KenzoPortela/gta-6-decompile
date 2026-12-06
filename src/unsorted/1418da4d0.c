@@ -21,12 +21,12 @@ void sub_1418da4d0(struct class_146663950 *a1)
     struct s_1418da4d0_33 *v1;
     void *v2, *v22;
     uint32_t v3, v5, v8, v10, v16;
-    struct s_1418da4d0_34 *v4;
+    struct s_1418da4d0_2 *v4;
     struct s_14546b690_1 *v6;
     uint64_t v7, v12, v14, v18, v19, v20;
-    struct s_1418da4d0_35 *v9;
+    struct s_1418da4d0_34 *v9;
     int32_t v11, v13, v17;
-    struct s_1418da4d0_36 *v15;
+    struct s_1418da4d0_35 *v15;
     struct s_1450cb0e0_0 *v21;
     uint8_t local_168[40];
     uint8_t local_140[24];
@@ -41,7 +41,10 @@ void sub_1418da4d0(struct class_146663950 *a1)
             v5 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)(v3 & 0x1ffff) << 2));
             if ((~v5 & v4->f0x30_32) == 0) {
                 if ((v5 & 0x7fe0000) == (v3 & 0xfffe0000)) {
-                    if (v4->f0x0_64 != 0 && (v1->f0x4e0_32 == 0x4b18d6cd || (a1->f0xd0_32 & 0x1fc0000) != 0x1c0000)) {
+                    if (v4->f0x0_64 != 0) {
+                        if (v1->f0x4e0_32 != 0x4b18d6cd) {
+                            if ((a1->f0xd0_32 & 0x1fc0000) == 0x1c0000) goto L_b1;
+                        }
                         sub_1418da780(v2, sub_144f3a220(v3));
                         v6 = (struct s_14546b690_1 *)sub_1450fb340(a1->f0x140_32);
                         *(uint64_u *)local_140 = 0;
@@ -79,7 +82,7 @@ void sub_1418da4d0(struct class_146663950 *a1)
                                 v15 = *(ptr_u *)(local_168 + ((int64_t)v13 << 3) + 56);
                                 v16 = v15->f0xd0_32 & 0x7ff;
                                 if (v16 == 159) {
-                                    if ((uint8_t)VCALL(v15, 133)(v15, local_140, v16)   == 0) break;
+                                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v15, 133))(v15, local_140, v16)   == 0) break;
                                     goto L_b30;
                                 }
                                 v17 = v15->f0x68_32;
@@ -113,6 +116,7 @@ void sub_1418da4d0(struct class_146663950 *a1)
             }
         }
     }
+L_b1:
     v22 = (void *)a1->f0x28_64;
     if (((v22 == NULL) | (a1->f0x68_32 < 2)) == 0) {
         local_128 = 0;

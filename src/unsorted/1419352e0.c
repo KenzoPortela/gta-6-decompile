@@ -6,7 +6,7 @@
 #include "unsorted/1413493f0.h"
 #include "unsorted/144e23700.h"
 
-int8_t sub_1419352e0(struct s_1419352e0_0 *a1, struct s_1419352e0_1 *a2, uint32_t a3, uint32_t a4)
+int8_t sub_1419352e0(struct s_1419352e0_0 *a1, struct s_1419352e0_1 *a2, uint64_t a3, uint32_t a4)
 {
     uint64_t v1, v6, v9;
     struct s_1419352e0_32 *v2;
@@ -27,14 +27,14 @@ int8_t sub_1419352e0(struct s_1419352e0_0 *a1, struct s_1419352e0_1 *a2, uint32_
             }
         }
     }
-    v1 = sub_1413493f0(a1, a2, __noarg, a4);
+    v1 = sub_1413493f0(a1, a2, a3, a4);
     if ((uint8_t)v1 != 0) {
         return 0;
     }
-    if (((a4 == 0) | (a3 == 0)) != 0) {
+    if (((a4 == 0) | ((uint32_t)a3 == 0)) != 0) {
         return 1;
     }
-    v2 = (struct s_1419352e0_32 *)sub_1404502a0(a3);
+    v2 = (struct s_1419352e0_32 *)sub_1404502a0((uint32_t)a3);
     if (v2 == NULL) {
         return 0;
     }

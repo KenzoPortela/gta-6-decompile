@@ -13,16 +13,16 @@
 
 int32_t sub_1406c5930(struct s_1406c5930_0 *a1, void *a2, uint64_t a3, struct class_1465462d0 *a4, uint32_t a5, uint32_t a6, uint32_t a7, uint64_t a8, uint16_t a9, uint8_t a10, uint16_t a11, uint8_t a12, uint8_t a13, uint8_t a14)
 {
-    uint32_t v1, v2, v9, v15, v17, v18, v19, v25;
-    uint64_t v3, v16, v24, v26, v29, v31, v35;
-    void *v4, *v23, *v27, *v32, *v33, *v34;
-    uint8_t v5, v6, v8, v12, v13, v14, v22, v30;
+    uint32_t v1, v2, v9, v15, v17, v18, v19, v26;
+    uint64_t v3, v16, v25, v30, v32, v36;
+    void *v4, *v23, *v24, *v27, *v28, *v33, *v34, *v35;
+    uint8_t v5, v6, v8, v12, v13, v14, v22, v31;
     struct s_1406c5930_32 *v7;
     struct s_1406c5930_33 *v10;
     uint16_t v11;
     struct s_1406c5930_34 *v20;
     struct s_1406c5930_53 *v21;
-    struct s_1406c5930_36 *v28;
+    struct s_1406c5930_36 *v29;
     uint64_t local_60;
     uint8_t local_58[17];
 
@@ -105,47 +105,48 @@ int32_t sub_1406c5930(struct s_1406c5930_0 *a1, void *a2, uint64_t a3, struct cl
         v10->f0x4c_8 = (v10->f0x4c_8 & 0xf) | (v22 << 4);
         return v18;
     }
-    v24 = 0;
+    v24 = (void *)v10 + 16;
+    v25 = 0;
     do {
-        sub_1437e6220(local_58, *(uint64_u *)(v7->f0x8_64 + (v24 << 3)));
-        v25 = *(uint32_u *)local_58;
-        v26 = (uint64_t)v10 + 16 + (v24 << 5);
-        *(uint32_u *)(v26 + 24) = v25;
-        if ((~v25 & 0x3fffff) == 0) goto continue_b34;
-        v27 = (void *)(v26 + 28);
-        *(uint8_t *)v27 = (*(uint8_t *)v27 & 0xf0) + 1;
-        v28 = (struct s_1406c5930_36 *)VCALL(a2, 10)(a2);
-        if (v28->f0x4_32 != v7->f0x4_32) {
-            v29 = *(uint64_u *)(*(uint64_u *)(local_60 + 16) + 24);
-            v30 = *(uint8_t *)(sub_144e6fb20(v29, (uint32_t)v24) + 4);
+        sub_1437e6220(local_58, *(uint64_u *)(v7->f0x8_64 + (v25 << 3)));
+        v26 = *(uint32_u *)local_58;
+        v27 = v24 + (v25 << 5);
+        *(uint32_u *)(v27 + 24) = v26;
+        if ((~v26 & 0x3fffff) == 0) goto continue_b34;
+        v28 = v27 + 28;
+        *(uint8_t *)v28 = (*(uint8_t *)v28 & 0xf0) + 1;
+        v29 = (struct s_1406c5930_36 *)VCALL(a2, 10)(a2);
+        if (v29->f0x4_32 != v7->f0x4_32) {
+            v30 = *(uint64_u *)(*(uint64_u *)(local_60 + 16) + 24);
+            v31 = *(uint8_t *)(sub_144e6fb20(v30, (uint32_t)v25) + 4);
         } else {
-            v30 = *(uint8_t *)(*(uint64_u *)(VCALL(a2, 10)(a2)   + 8) + v24);
+            v31 = *(uint8_t *)(*(uint64_u *)(VCALL(a2, 10)(a2)   + 8) + v25);
         }
-        v31 = (uint32_t)v24;
-        *(uint8_t *)v27 = (*(uint8_t *)v27 & 0xf) | (v30 << 4);
-        if (VCALL(a2, 11)(a2, v31)   == 0) goto continue_b34;
-        if (*(uint32_u *)(VCALL(a2, 11)(a2, v31)   + 4) == 0) goto continue_b34;
-        if (*(uint8_t *)*(uint64_u *)(VCALL(a2, 11)(a2, v31)   + 8) == 1) {
-            v32 = (void *)(v26 + 30);
-            *(uint8_t *)v32 = *(uint8_t *)v32 | 4;
+        v32 = (uint32_t)v25;
+        *(uint8_t *)v28 = (*(uint8_t *)v28 & 0xf) | (v31 << 4);
+        if (VCALL(a2, 11)(a2, v32)   == 0) goto continue_b34;
+        if (*(uint32_u *)(VCALL(a2, 11)(a2, v32)   + 4) == 0) goto continue_b34;
+        if (*(uint8_t *)*(uint64_u *)(VCALL(a2, 11)(a2, v32)   + 8) == 1) {
+            v33 = v27 + 30;
+            *(uint8_t *)v33 = *(uint8_t *)v33 | 4;
         }
-        if (*(uint32_u *)(VCALL(a2, 11)(a2, v31)   + 4) < 2) goto continue_b34;
-        if (*(uint8_t *)(*(uint64_u *)(VCALL(a2, 11)(a2, v31)   + 8) + 1) == 1) {
-            v33 = (void *)(v26 + 30);
-            *(uint8_t *)v33 = *(uint8_t *)v33 | 8;
+        if (*(uint32_u *)(VCALL(a2, 11)(a2, v32)   + 4) < 2) goto continue_b34;
+        if (*(uint8_t *)(*(uint64_u *)(VCALL(a2, 11)(a2, v32)   + 8) + 1) == 1) {
+            v34 = v27 + 30;
+            *(uint8_t *)v34 = *(uint8_t *)v34 | 8;
         }
-        if (*(uint32_u *)(VCALL(a2, 11)(a2, v31)   + 4) < 3) goto continue_b34;
-        if (*(uint8_t *)(*(uint64_u *)(VCALL(a2, 11)(a2, v31)   + 8) + 2) == 1) {
-            v34 = (void *)(v26 + 30);
-            *(uint8_t *)v34 = *(uint8_t *)v34 | 0x10;
+        if (*(uint32_u *)(VCALL(a2, 11)(a2, v32)   + 4) < 3) goto continue_b34;
+        if (*(uint8_t *)(*(uint64_u *)(VCALL(a2, 11)(a2, v32)   + 8) + 2) == 1) {
+            v35 = v27 + 30;
+            *(uint8_t *)v35 = *(uint8_t *)v35 | 0x10;
         }
-        if (*(uint32_u *)(VCALL(a2, 11)(a2, v31)   + 4) < 4) goto continue_b34;
-        v35 = 3;
+        if (*(uint32_u *)(VCALL(a2, 11)(a2, v32)   + 4) < 4) goto continue_b34;
+        v36 = 3;
         do {
-            v35 = v35 + 1;
-        } while (v35 < *(uint32_u *)(VCALL(a2, 11)(a2, v31)   + 4));
+            v36 = v36 + 1;
+        } while (v36 < *(uint32_u *)(VCALL(a2, 11)(a2, v32)   + 4));
     continue_b34:
-        v24 = v24 + 1;
-    } while (v24 < v7->f0x4_32);
+        v25 = v25 + 1;
+    } while (v25 < v7->f0x4_32);
     return v18;
 }

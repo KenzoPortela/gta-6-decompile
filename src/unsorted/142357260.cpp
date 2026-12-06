@@ -13,7 +13,7 @@ void class_1461b24f0::vf3()
     if (v1 != 0) {
         v2 = this->f0xc_32;
         if (v2 != 0) {
-            sub_141d28d60(((struct class_1465facf0 *)(&g_14ab43450)), v1, v2, 0, 0, 0xc2c80000);
+            sub_141d28d60(&g_14ab43450, v1, v2, 0, 0, 0xc2c80000);
         }
     }
     return;

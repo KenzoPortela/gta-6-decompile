@@ -6,7 +6,7 @@
 #include "unsorted/14004ca20.h"
 #include "unsorted/140080df0.h"
 #include "unsorted/1400882c0.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/144da10f0.h"
 #include "unsorted/144e23700.h"
 #include "unsorted/144e6d7e0.h"
@@ -46,7 +46,7 @@ int32_t sub_1402a19a0(uint32_t a1)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = (struct s_1402a1a00_0 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v1->f0x650_64)), 18);
+        v3 = (struct s_1402a1a00_0 *)sub_144f3ea40(((struct class_146628a10 *)(v1->f0x650_64)), 18);
         v4 = v3 != NULL;
         if (v4) {
             v5 = sub_1402a1a00(v3, 35);
@@ -90,7 +90,7 @@ int8_t sub_1402a1a80(uint32_t a1)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = (struct s_1402a1a80_33 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v1->f0x650_64)), 18);
+        v3 = (struct s_1402a1a80_33 *)sub_144f3ea40(((struct class_146628a10 *)(v1->f0x650_64)), 18);
         v4 = v3 != NULL;
         if (v4) {
             v5 = (uint8_t)sub_140005970((__clobbered_rcx & 0xffffffffffffff00) | v3->f0x150_8);

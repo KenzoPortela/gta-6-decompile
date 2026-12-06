@@ -5,7 +5,7 @@
 #include "unsorted/140804b20.h"
 #include "unsorted/140804c50.h"
 
-uint128_t sub_141f8ee70(struct s_141f8ee70_0 *a1, void *a2)
+void sub_141f8ee70(struct s_141f8ee70_0 *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
     uint128_t local_58;
@@ -29,5 +29,6 @@ uint128_t sub_141f8ee70(struct s_141f8ee70_0 *a1, void *a2)
     *(uint128_t *)&a1->f0x10_32 = v_fmuladd32x4(u128(0x3f800000, 0x0), v_shuffle32x4(v5, v5, 0, 0, 0, 0), v_fmuladd32x4(v8, v_shuffle32x4(v10, v10, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0), v7)));
     *(uint128_t *)&a1->f0x20_32 = v_fmuladd32x4(u128(0x3f800000, 0x0), v_shuffle32x4(v6, v6, 0, 0, 0, 0), v_fmuladd32x4(v8, v_shuffle32x4(v12, v12, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v11, v11, 0, 0, 0, 0), v7)));
     local_58 = u128(0x3f0000003f000000, 0x3f0000003f000000);
-    return sub_140804c50(a1, &local_58);
+    sub_140804c50(a1, &local_58);
+    return;
 }

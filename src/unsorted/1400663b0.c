@@ -10,9 +10,9 @@
 void sub_1400663b0(struct s_1400663b0_0 *a1, uint64_t a2, struct class_14646e7e0 *a3, uint32_t a4, uint64_t a5)
 {
     struct s_1400663b0_32 *v1;
-    uint64_t v2, v5, v7, v9, v15, v19, v23, v27;
+    uint64_t v2, v5, v7, v9, v15, v19, v23, v27, v28;
     uint32_t v3, v11, v12, v13, v14, v16, v18, v21, v22, v24;
-    void *v4, *v8, *v17, *v20, *v25, *v28, *v29;
+    void *v4, *v8, *v17, *v20, *v25, *v29, *v30;
     uint8_t v6;
     struct s_1400663b0_33 *v10;
     v256_t v26;
@@ -105,18 +105,19 @@ void sub_1400663b0(struct s_1400663b0_0 *a1, uint64_t a2, struct class_14646e7e0
     *(uint8_t *)(v25 + 12) = ctz32((uint32_t)v1->f0x9_8 & 0x1f);
     if (v24 >= 64) {
         v26 = *(v256_u *)((void *)a1 + 1180);
+        v27 = (uint64_t)v24 << 4;
         *(v256_u *)&local_78[16] = *(v256_u *)((void *)a1 + 1196);
         *(v256_u *)local_78 = v26;
         a1->f0x4dc_16 = 256;
-        v27 = 0;
+        v28 = 0;
         do {
-            v28 = v20 + v27;
-            a1->f0x4d8_32 = *(uint32_u *)(v28 + 8);
-            *(uint8_t *)&local_78[9] = (*(uint8_t *)&local_78[9] & 0xe0) | ((uint8_t)((uint32_t)1 << (*(uint8_t *)(v28 + 12) & 0x1f)) & 0x1f);
-            v29 = *(ptr_u *)v28;
-            VCALL(v29, 6)(v29, local_78);
-            v27 = v27 + 16;
-        } while ((uint64_t)v24 << 4 != v27);
+            v29 = v20 + v28;
+            a1->f0x4d8_32 = *(uint32_u *)(v29 + 8);
+            *(uint8_t *)&local_78[9] = (*(uint8_t *)&local_78[9] & 0xe0) | ((uint8_t)((uint32_t)1 << (*(uint8_t *)(v29 + 12) & 0x1f)) & 0x1f);
+            v30 = *(ptr_u *)v29;
+            VCALL(v30, 6)(v30, local_78);
+            v28 = v28 + 16;
+        } while (v27 != v28);
         a1->f0x4dc_16 = 1;
         v10->f0x4_32 = 0;
     }

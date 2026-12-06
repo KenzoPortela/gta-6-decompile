@@ -43,7 +43,7 @@ int32_t sub_1444f5990(struct s_1444f5990_0 *a1, void *a2, void *a3)
     } else if ((uint8_t)sub_1405a6740(v4) != 0) {
         v5 = 2;
     } else {
-        ((__regs_t (*)(FD_ANYARGS))sub_143472d80)(v1, a1,   &v6);
+        sub_143472d80(v1, a1,   &v6);
         *(uint32_u *)a2 = v6;
         v5 = 3;
     }

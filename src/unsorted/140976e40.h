@@ -3,12 +3,13 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140976e40_0 s_14067b160_1
-#define s_140976f10_32 s_14067ae20_34
+#define s_140976f10_32 s_14067ae20_33
 
+#define s_140976e40_0 class_1465460e0
 
 struct class_146501850;
-struct s_14067b160_1;
+#define s_140976e40_0 class_1465460e0
+struct class_1465460e0;
 
 extern const uint8_t g_146501850[];
 extern uint8_t g_1498fa980[];

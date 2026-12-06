@@ -15,11 +15,11 @@ int32_t sub_1456b18f0(struct s_1456b18f0_0 *a1, uint32_t a2)
 {
     uint64_t r14;
     uint64_t rsi;
-    uint64_t v1, v3, v4, v9, v21;
+    uint64_t v1, v3, v4, v9, v23;
     struct s_1456b18f0_32 *v2;
     struct s_1456b18f0_33 *v5;
     float v6, v7;
-    uint128_t v8, v10, v11, v12, v13, v14, v15, v16, v17, v19, v20;
+    uint128_t v8, v10, v11, v12, v13, v14, v15, v16, v17, v19, v20, v21, v22;
     uint8_t v18;
     uint8_t local_b8[8];
     uint8_t local_a8[8];
@@ -66,15 +66,17 @@ int32_t sub_1456b18f0(struct s_1456b18f0_0 *a1, uint32_t a2)
         v19 = v_shuffle32x4(v16, v16, 1, 1, 3, 3);
     }
     v20 = v_shuffle32x4(v12, v12, 1, 1, 3, 3);
+    v21 = v_select32x4(insert128(v20, (uint32_t)-(int32_t)(as_f32((uint32_t)v20) <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v20) + 3.1415927f), v20, v19), v19);
     if ((v18 & 1) != 0) {
         v16 = 0x40490fdb;
     }
+    v22 = v_select32x4(insert128(v12, (uint32_t)-(int32_t)(as_f32((uint32_t)v12) <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v12) + 3.1415927f), v12, v16), v16);
     sub_1402f49e0(a1->f0x30_8, a1->f0x9c_32, 6.0f);
-    if ((uint8_t)sub_1402f6f70(a1, v_select32x4(insert128(v20, (uint32_t)-(int32_t)(as_f32((uint32_t)v20) <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v20) + 3.1415927f), v20, v19), v19), v_select32x4(insert128(v12, (uint32_t)-(int32_t)(as_f32((uint32_t)v12) <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v12) + 3.1415927f), v12, v16), v16), 0) == 0) {
+    if ((uint8_t)sub_1402f6f70(a1, v21, v22, 0) == 0) {
         r14 = 0;
         return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & (uint8_t)r14);
     }
-    v21 = sub_141a544b0(a1, (void *)v2 + 1488, 3.4028235e38f);
-    r14 = ((uint64_t)(uint32_t)v21 & 0xffffffffffffff00) | ((uint8_t)v21 ^ 1);
+    v23 = sub_141a544b0(a1, (void *)v2 + 1488, 3.4028235e38f);
+    r14 = ((uint64_t)(uint32_t)v23 & 0xffffffffffffff00) | ((uint8_t)v23 ^ 1);
     return (v3 & 0xffffffffffffff00) | ((uint8_t)v3 & (uint8_t)r14);
 }

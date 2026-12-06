@@ -28,15 +28,15 @@ extern uint32_t g_1468832b8;
 extern uint32_t g_146883390;
 
 void *sub_1423bffa0(void *a1, void *a2, uint64_t a3);
-void class_1461c9580__vf7(uint64_t a1, void *a2);
+int8_t class_1461c9580__vf7(uint64_t a1, void *a2);
 void sub_1423c0050(void *a1);
-void class_1461c9580__vf8(uint64_t a1, void *a2);
+void *class_1461c9580__vf8(uint64_t a1, void *a2);
 void *sub_1423c01b0(void *a1, void *a2, uint64_t a3);
-void class_1461c9650__vf7(uint64_t a1, void *a2);
+int8_t class_1461c9650__vf7(uint64_t a1, void *a2);
 void sub_1423c0290(void *a1);
-void class_1461c9650__vf8(uint64_t a1, void *a2);
-void class_1461c9710__vf7(uint64_t a1, void *a2);
-void class_1461c9710__vf8(uint64_t a1, void *a2);
+void *class_1461c9650__vf8(uint64_t a1, void *a2);
+int8_t class_1461c9710__vf7(uint64_t a1, void *a2);
+void *class_1461c9710__vf8(uint64_t a1, void *a2);
 void *sub_1423c0760(void *a1, void *a2, uint64_t a3);
 
 #ifdef __cplusplus

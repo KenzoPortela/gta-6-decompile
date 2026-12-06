@@ -17,9 +17,9 @@ void *sub_143d38ac0(struct s_143d38ac0_0 *a1, uint8_t a2, float a3)
 {
     uint32_t v1, v4, v5, v6, v9, v10;
     struct s_141c150d0_0 *v2;
-    struct s_143d38ac0_33 *v3;
+    struct s_143d38ac0_34 *v3;
     uint64_t v7, v22, v23;
-    struct s_143d38ac0_34 *v8;
+    struct s_143d38ac0_33 *v8;
     void *v11;
     v256_t v12;
     uint128_t v13, v14, v15, v16, v17, v18, v19, v20, v21;

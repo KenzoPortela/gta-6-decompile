@@ -61,8 +61,8 @@ void *sub_1418e02c0(struct s_1418e02c0_0 *a1, void *a2, uint32_t a3, uint128_t a
             v10 = (void *)a1 + v9;
             v11 = sub_144dc06c0(*(uint32_u *)(v10 + 48));
             if ((uint32_t)v11 > a3) goto continue_b30;
+            v1 = (v11 & 0xffffffffffffff00) | 1;
             if (*(uint64_u *)(v10 + 8) == (uint64_t)a2) {
-                v1 = (v11 & 0xffffffffffffff00) | 1;
                 return (void *)((v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1));
             }
             v4 = insert128(v4, as_u32(as_f32((uint32_t)v4) + *(float_u *)(v10 + 52)), 0, 32);

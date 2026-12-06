@@ -20,7 +20,7 @@ extern "C" {
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
-uint64_t sub_14302f4e0(void *a1, struct s_14302f4e0_1 *a2, struct s_140ac8600_0 *a3, void *a4, uint64_t a5, uint32_t a6, uint64_t a7, uint8_t a8);
+void sub_14302f4e0(void *a1, struct s_14302f4e0_1 *a2, struct s_140ac8600_0 *a3, void *a4, uint64_t a5, uint32_t a6, uint64_t a7, uint8_t a8);
 
 #ifdef __cplusplus
 }

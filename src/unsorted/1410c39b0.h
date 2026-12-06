@@ -6,7 +6,7 @@ extern "C" {
 #define s_1410c3ae0_2 s_1402e9420_0
 #define s_1410c3b80_0 s_1402e9420_0
 #define s_1410c39b0_33 s_14001b020_1
-#define s_1410c39b0_34 s_14032f930_33
+#define s_1410c39b0_34 s_14032f930_16
 #define s_1410c3ae0_0 s_14004cb50_0
 #define s_1410c3b30_33 s_14004cba0_33
 #define s_1410c3b30_34 s_14001b020_1
@@ -102,9 +102,9 @@ extern uint64_t g_1499a3fa0;
 extern uint8_t g_1499a3fa8[];
 
 uint64_t sub_1410c39b0(void *a1, uint64_t a2, uint32_t a3, struct class_14651f970 *a4);
-void sub_1410c3ae0(struct s_1410c3ae0_0 *a1, uint64_t a2, struct s_1410c3ae0_2 *a3);
+uint64_t sub_1410c3ae0(struct s_1410c3ae0_0 *a1, uint64_t a2, struct s_1410c3ae0_2 *a3);
 void sub_1410c3b30(struct s_1410c3b30_0 *a1, uint64_t a2);
-void class_14651f970__vf1_off1(struct s_1410c3b80_0 *a1);
+uint64_t class_14651f970__vf1_off1(struct s_1410c3b80_0 *a1);
 uint64_t sub_1410c3d60(uint64_t a1);
 uint64_t sub_1410c3db0(uint32_t a1);
 uint64_t sub_1410c3de0(void *a1);

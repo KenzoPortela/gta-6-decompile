@@ -67,7 +67,7 @@ void *class_146479d10__vf1(uint64_t a1, void *a2, struct s_1436093a0_2 *a3)
             *(uint32_u *)a2 = v2;
             return a2;
         }
-        if ((uint8_t)VCALL(v7, 1)(v7, 0xff9df153)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 1))(v7, 0xff9df153)   == 0) {
             v2 = 0xe4df46d5;
             *(uint32_u *)a2 = v2;
             return a2;

@@ -6,7 +6,7 @@
 #include "unsorted/144859640.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145871aa0(void)
+int32_t sub_145871aa0(void)
 {
     ((struct class_1466e58b0 *)((struct class_1466e58b0 *)&g_14aa54488))->ctor();
     ((struct class_1466e58b0 *)((struct class_1466e58b0 *)&g_14aa544e0))->ctor();
@@ -48,5 +48,5 @@ void sub_145871aa0(void)
     ((struct class_1466e58b0 *)((struct class_1466e58b0 *)&g_14aa55140))->ctor();
     ((struct class_1466e58b0 *)((struct class_1466e58b0 *)&g_14aa55198))->ctor();
     ((struct class_1466e58b0 *)((struct class_1466e58b0 *)&g_14aa551f0))->ctor();
-    atexit(sub_14485c6f0); return;
+    return atexit(sub_14485c6f0);
 }

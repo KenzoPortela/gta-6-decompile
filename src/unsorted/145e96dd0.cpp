@@ -25,10 +25,10 @@ int32_t class_146701b30::vf14()
             return 2;
         }
         if (v2 == 0) {
-            v3 = ((struct s_1403805c0_0 *)(((char *)((void *)this)) + 160));
+            v3 = (void *)this + 160;
             v4 = 4;
         } else {
-            v3 = ((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80));
+            v3 = (void *)this + 80;
             v4 = 2;
         }
         if ((uint8_t)sub_14503fa60(v3, v4) == 0) {
@@ -37,7 +37,7 @@ int32_t class_146701b30::vf14()
             sub_145100600(v3, &local_28);
             v5 = (struct s_140243830_0 *)local_28;
         }
-        sub_1402422a0(((struct class_1466fe7f0 *)(this)), v5);
+        sub_1402422a0(this, v5);
         v1 = 2;
     }
     return v1;

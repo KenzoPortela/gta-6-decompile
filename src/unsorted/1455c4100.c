@@ -3,9 +3,9 @@
 #include "unsorted/1455c4100.h"
 #include "unsorted/14149b460.h"
 
-uint128_t sub_1455c4100(struct s_1455c4100_0 *a1, void *a2, void *a3)
+void sub_1455c4100(struct s_1455c4100_0 *a1, void *a2, void *a3)
 {
-    uint128_t v1, v3, v5, v6, v10, v11;
+    uint128_t v1, v3, v5, v6, v10;
     float v2, v4, v7, v8, v9;
 
     v1 = *(uint128_t *)a3;
@@ -25,7 +25,6 @@ uint128_t sub_1455c4100(struct s_1455c4100_0 *a1, void *a2, void *a3)
     } else {
         v1 = *(uint128_t *)((void *)a1 + 288);
     }
-    v11 = v_fsub32x4(v1, *(uint128_u *)((void *)a1 + 304));
-    *(uint128_t *)a2 = v11;
-    return v11;
+    *(uint128_t *)a2 = v_fsub32x4(v1, *(uint128_u *)((void *)a1 + 304));
+    return;
 }

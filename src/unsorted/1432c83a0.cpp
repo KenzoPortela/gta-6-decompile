@@ -6,27 +6,27 @@
 #include "unsorted/140ed14d0.h"
 #include "unsorted/14181d2d0.h"
 
-void class_1463e4480::vf6()
+uint64_t class_1463e4480::vf6()
 {
-    sub_1432c83c0(this->f0x10_32); return;
+    return sub_1432c83c0(this->f0x10_32);
 }
 
 struct class_14659e650 *class_1463e4480__vf8(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146aff010));
+    return *(ptr_u *)&g_146aff010;
 }
 
 uint64_t sub_1432c83c0(uint32_t a1)
 {
     struct s_1432c83c0_32 *v1;
     uint8_t v2;
-    uint32_t v3, v7, v9, v10, v14, v15, v16, v20;
-    void *v4, *v5, *v19;
-    uint64_t v6, v12, v13, v17, v18;
-    struct s_1432c83c0_33 *v8;
-    int32_t v11;
+    uint32_t v3, v8, v10, v11, v15, v16, v17, v22;
+    void *v4, *v5, *v21;
+    uint64_t v6, v7, v13, v14, v18, v19, v20;
+    struct s_1432c83c0_33 *v9;
+    int32_t v12;
 
-    v1 = ((struct s_140ed14d0_32 *)(*(ptr_u *)&g_14a922fa0));
+    v1 = *(ptr_u *)&g_14a922fa0;
     if (((a1 == 0) | (v1 == NULL)) != 0) {
         return a1;
     }
@@ -38,71 +38,73 @@ uint64_t sub_1432c83c0(uint32_t a1)
         }
         v4 = (void *)v1->f0x18_64;
         v5 = *(ptr_u *)&g_14ab83ec0;
-        v6 = 0;
+        v6 = (uint64_t)v3 << 2;
+        v7 = 0;
         for (;;) {
-            v7 = *(uint32_u *)(((char *)(v4)) + v6);
-            v8 = ((struct s_140ed14d0_33 *)(((char *)(v5)) + v7));
-            if (*(uint32_u *)((v7 != 0 ? (uint64_t)v8 : (uint64_t)v7) + 32) == a1) {
-                v9 = v3;
+            v8 = *(uint32_u *)(v4 + v7);
+            v9 = v5 + v8;
+            if (*(uint32_u *)((v8 != 0 ? (uint64_t)v9 : (uint64_t)v8) + 32) == a1) {
+                v10 = v3;
                 break;
             }
-            v6 = v6 + 4;
-            if ((uint64_t)v3 << 2 == v6) {
+            v7 = v7 + 4;
+            if (v6 == v7) {
                 return a1;
             }
         }
     } else {
-        v10 = v1->f0x14_32;
-        v11 = v10 - 1;
-        if (v11 < 0) {
+        v11 = v1->f0x14_32;
+        v12 = v11 - 1;
+        if (v12 < 0) {
             return a1;
         }
         v4 = (void *)v1->f0x18_64;
         v5 = *(ptr_u *)&g_14ab83ec0;
-        v12 = 0;
-        v13 = (uint32_t)v11;
+        v13 = 0;
+        v14 = (uint32_t)v12;
         for (;;) {
-            v14 = (uint32_t)(v12 + v13) >> 1;
-            v15 = *(uint32_u *)(((char *)(v4)) + ((uint64_t)v14 << 2));
-            v8 = ((struct s_140ed14d0_33 *)(((char *)(v5)) + v15));
-            v16 = *(uint32_u *)((v15 != 0 ? (uint64_t)v8 : (uint64_t)v15) + 32);
-            if (v16 == a1) {
-                v9 = v10;
+            v15 = (uint32_t)(v13 + v14) >> 1;
+            v16 = *(uint32_u *)(v4 + ((uint64_t)v15 << 2));
+            v9 = v5 + v16;
+            v17 = *(uint32_u *)((v16 != 0 ? (uint64_t)v9 : (uint64_t)v16) + 32);
+            if (v17 == a1) {
+                v10 = v11;
                 break;
             }
-            if (v16 > a1) {
-                v13 = v14 - 1;
+            if (v17 > a1) {
+                v14 = v15 - 1;
             } else {
-                v12 = v14 + 1;
+                v13 = v15 + 1;
             }
-            if ((int32_t)v12 > (int32_t)v13) {
+            if ((int32_t)v13 > (int32_t)v14) {
                 return a1;
             }
         }
     }
-    if (v8 == NULL || v8->f0x19_8 != 1) {
+    if (v9 == NULL || v9->f0x19_8 != 1) {
         return a1;
     }
-    if (v9 == 0) {
-        return VCALL(v8, 0)(v8, 1);
+    if (v10 == 0) {
+        return VCALL(v9, 0)(v9, 1);
     }
-    v17 = (uint64_t)v9 << 2;
-    v18 = 0;
+    v18 = (uint64_t)v10 << 2;
+    v19 = v18 - 4;
+    v20 = 0;
     for (;;) {
-        v19 = ((char *)(v4)) + v18;
-        v20 = *(uint32_u *)v19;
-        if ((v20 == 0 ? (uint64_t)v20 : (uint64_t)v5 + v20) == (uint64_t)v8) break;
-        v18 = v18 + 4;
-        if (v17 == v18) {
-            return VCALL(v8, 0)(v8, 1);
+        v21 = v4 + v20;
+        v22 = *(uint32_u *)v21;
+        if ((v22 == 0 ? (uint64_t)v22 : (uint64_t)v5 + v22) == (uint64_t)v9) break;
+        v20 = v20 + 4;
+        if (v18 == v20) {
+            return VCALL(v9, 0)(v9, 1);
         }
     }
-    if (v17 - 4 != v18) {
-        memmove(v19, ((char *)(v19)) + 4, v17 - v18 - 4);
-        v9 = v1->f0x14_32;
+    if (v19 != v20) {
+        memmove(v21, v21 + 4, v18 - v20 - 4);
+        v10 = v1->f0x14_32;
     }
-    v1->f0x14_32 = v9 - 1;
+    v1->f0x14_32 = v10 - 1;
     v1->f0x22_8 = 1;
     v1->f0x21_8 = v2;
-    return VCALL(v8, 0)(v8, 1);
+    return VCALL(v9, 0)(v9, 1);
 }

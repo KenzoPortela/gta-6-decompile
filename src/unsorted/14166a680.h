@@ -16,7 +16,7 @@ struct class_1466778c0;
 struct s_140014c20_0;
 struct s_14166a690_1;
 
-void sub_14166a680(struct s_14166a690_0 *a1, struct s_14166a690_1 *a2);
+uint64_t sub_14166a680(struct s_14166a690_0 *a1, struct s_14166a690_1 *a2);
 struct class_1466778c0 *sub_14166a690(struct s_14166a690_0 *a1, struct s_14166a690_1 *a2);
 
 #ifdef __cplusplus

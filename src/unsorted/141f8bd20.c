@@ -4,7 +4,7 @@
 #include "unsorted/1400175e0.h"
 #include "unsorted/145046910.h"
 
-void class_1465f9120__vf2(struct class_1465f9120 *self, uint64_t a2, uint8_t a3)
+uint64_t class_1465f9120__vf2(struct class_1465f9120 *self, uint64_t a2, uint8_t a3)
 {
     uint128_t v1;
     uint64_t v2;
@@ -16,7 +16,7 @@ void class_1465f9120__vf2(struct class_1465f9120 *self, uint64_t a2, uint8_t a3)
     }
     v2 = (uint64_t)self->vt->vf3;
     if (v2 != (uint64_t)class_1465f9120__vf3) {
-        ((fn_t)v2)(self, a2, v1); return;
+        return ((fn_t)v2)(self, a2, v1);
     }
-    class_1465f9120__vf3(self, a2, v1); return;
+    return class_1465f9120__vf3(self, a2, v1);
 }

@@ -11,7 +11,7 @@ extern "C" {
 
 struct s_140007210_32;
 
-void class_1462059e0__vf6(uint64_t a1, struct s_1419f9060_1 *a2);
+uint64_t class_1462059e0__vf6(uint64_t a1, struct s_1419f9060_1 *a2);
 
 #ifdef __cplusplus
 }

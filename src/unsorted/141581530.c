@@ -13,22 +13,24 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/1451d3c50.h"
 
-void sub_141581530(struct s_141581530_0 *a1, struct class_146627c40 *a2)
+uint64_t sub_141581530(struct s_141581530_0 *a1, struct class_146627c40 *a2)
 {
     struct s_141581780_0 *v1;
-    uint128_t v2, v4;
-    uint64_t v3;
+    uint128_t v2, v5;
+    void *v3;
+    uint64_t v4;
 
     sub_141581630(a1->f0x5b8_64, a2);
     v1 = (struct s_141581780_0 *)a2->f0x4a0_64;
     v2 = (uint128_t)as_u64(a2->f0x4b8_f64 - a1->f0x5e8_f64);
-    v3 = sub_141581780(v1);
-    v4 = sub_141581790(v1);
-    sub_1415817a0((void *)a1 + 104, v2, insert128(v4, as_u64((double)as_f32((uint32_t)v4)), 0, 64), (uint32_t)v3);
-    sub_1415815b0(*(uint64_u *)&g_149e25fc8, a2); return;
+    v3 = (void *)a1 + 104;
+    v4 = sub_141581780(v1);
+    v5 = sub_141581790(v1);
+    sub_1415817a0(v3, v2, insert128(v5, as_u64((double)as_f32((uint32_t)v5)), 0, 64), (uint32_t)v4);
+    return sub_1415815b0(*(uint64_u *)&g_149e25fc8, a2);
 }
 
-void sub_1415815b0(struct s_1415815b0_0 *a1, struct class_146627c40 *a2)
+uint64_t sub_1415815b0(struct s_1415815b0_0 *a1, struct class_146627c40 *a2)
 {
     void *v1;
     uint8_t v2;
@@ -43,7 +45,7 @@ void sub_1415815b0(struct s_1415815b0_0 *a1, struct class_146627c40 *a2)
     if (a1->f0x8_64 == (uint64_t)a2) {
         sub_140ac46a0(a1);
     }
-    sub_144d9dab0(v1); return;
+    return sub_144d9dab0(v1);
 }
 
 void sub_141581610(uint8_t a1)

@@ -17,13 +17,13 @@ void *sub_143601f20(struct s_143601f20_0 *a1, void *a2, struct s_143601f20_2 *a3
     }
     v2 = (void *)a1->f0x8_64;
     v3 = a3->f0x20_64;
-    v4 = v2;
+    v4 = v2 + ((uint64_t)v1 << 3);
     do {
-        v5 = *(ptr_u *)v4;
+        v5 = *(ptr_u *)v2;
         if (v5 != NULL) {
-            if ((uint8_t)VCALL(v5, 1)(v5, v3, a2)   != 0) break;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, v3, a2)   != 0) break;
         }
-        v4 = v4 + 8;
-    } while ((uint64_t)v4 != (uint64_t)v2 + ((uint64_t)v1 << 3));
+        v2 = v2 + 8;
+    } while (v2 != v4);
     return a2;
 }

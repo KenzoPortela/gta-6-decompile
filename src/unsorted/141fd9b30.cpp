@@ -20,10 +20,10 @@ void *sub_141fd9b30(uint64_t a1, uint8_t a2)
     v1 = *(uint32_u *)((a1 & 0xfffffffffffffff0) + 156);
     v2 = (struct s_141fd9b30_32 *)sub_144da10f0(v1);
     if (v2 != NULL) {
-        v3 = (struct class_1463fc300 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v2->f0x650_64)), 114);
+        v3 = (struct class_1463fc300 *)sub_144f3ea40(v2->f0x650_64, 114);
         if (v3 != NULL) {
             if ((uint8_t)sub_1411731d0(v3) != 0) {
-                return ((void *)(((struct class_1463fc300 *)(v3))->vf132()));
+                return ((struct class_1463fc300 *)(v3))->vf132();
             }
             return NULL;
         }

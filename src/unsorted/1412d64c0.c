@@ -1,8 +1,8 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1412d64c0.h"
-#include "unsorted/140013790.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/14002d460.h"
+#include "unsorted/140066af0.h"
 #include "unsorted/14020c490.h"
 #include "unsorted/140ba7fb0.h"
 #include "unsorted/140e0cdc0.h"
@@ -17,7 +17,7 @@ void sub_1412d64c0(struct s_1412d64c0_0 *a1, struct s_1412d64c0_1 *a2, float a3,
     bool v3;
     struct s_144ff22e0_0 *v4;
     struct s_1412d64c0_1 *v5;
-    uint32_t v6;
+    uint32_t v6, v7;
     uint32_t local_2c;
     uint64_t local_28;
 
@@ -45,15 +45,14 @@ void sub_1412d64c0(struct s_1412d64c0_0 *a1, struct s_1412d64c0_1 *a2, float a3,
     v5 = (struct s_1412d64c0_1 *)a1->f0x2c0_64;
     if (v5 != NULL) {
         v5->f0x22c_8 = v5->f0x22c_8 | 4;
-        v6 = v5->f0x228_32;
-        v5->f0x228_32 = v6 - 1;
+        v6 = atomic_add32((uint64_t)&v5->f0x228_32, 0xffffffff);
         if (v6 == 1) {
             VCALL(v5, 0)(v5, 1);
         }
     }
     a1->f0x2c0_64 = (uint64_t)a2;
     if (!v3) {
-        a2->f0x228_32 = a2->f0x228_32 + 1;
+        v7 = atomic_add32((uint64_t)&a2->f0x228_32, 1);
     }
     return;
 }

@@ -11,7 +11,7 @@ extern "C" {
 #define s_1438b8080_33 s_1401af780_32
 #define s_1438b80f0_32 s_140001440_32
 #define s_1438b80f0_33 s_1401af780_32
-#define s_1438b8180_32 s_1403e6e60_35
+#define s_1438b8180_2 s_1403e6e60_35
 #define s_1438b83a0_33 s_1401af780_32
 
 struct s_1438b7f40_1 {

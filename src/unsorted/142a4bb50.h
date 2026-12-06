@@ -20,7 +20,7 @@ int8_t class_1463193d0__vf0(uint64_t a1, void *a2);
 void *class_1463193d0__vf1(uint64_t a1, void *a2);
 int32_t class_1463193d0__vf4(void);
 void sub_142a4bbb0(struct s_142a4bbb0_0 *a1, uint32_t a2, uint128_t a3);
-int16_t sub_142a4bc90(void *a1, uint16_t a2);
+void sub_142a4bc90(void *a1, uint16_t a2);
 void sub_142a4bca0(void *a1);
 
 #ifdef __cplusplus

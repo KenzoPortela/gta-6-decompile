@@ -28,7 +28,8 @@ void sub_142077260(struct s_142077260_0 *a1, struct s_142077260_1 *a2)
     struct s_142077260_34 *v9;
     struct s_142077260_35 *v10;
     struct s_142077260_36 *v11;
-    uint128_t v12, v14;
+    uint128_t v12, v15;
+    float v14;
     uint64_t local_5c0;
     uint128_t local_5b8;
     uint8_t local_5a8[16];
@@ -75,19 +76,20 @@ void sub_142077260(struct s_142077260_0 *a1, struct s_142077260_1 *a2)
     if (v11 != NULL) {
         if ((*(uint8_t *)(v11->f0x10_64 + 867) & 2) != 0) {
             if ((uint8_t)sub_144eb1320(a2->f0x9c_32) != 0) {
-                ((void * (*)(FD_ANYARGS))sub_14062de50)(a2,   &v12);
+                sub_14062de50(a2,   &v12);
                 v13 = v9->f0x10_32;
                 *(uint32_u *)&local_598[24] = 0;
+                v14 = f32_max_x86(0.0f, as_f32((uint32_t)v12));
                 *(uint32_u *)&local_598[28] = v13;
                 sub_1450e1440(&local_598[32], 0);
                 local_5c0 = 0;
                 sub_140ecb270(local_568);
                 local_5b8 = *(uint128_t *)(v8 + 112);
                 sub_144dc3790(&local_5b8, local_5a8);
-                v14 = *(uint128_u *)&local_598[24];
+                v15 = *(uint128_u *)&local_598[24];
                 *(uint64_u *)&local_598[16] = *(uint64_u *)&local_598[40];
-                *(uint128_t *)local_598 = v14;
-                sub_14152d9b0(local_568, v3, a2, local_598, f32_max_x86(0.0f, as_f32((uint32_t)v12)), local_5a8, &local_5c0, 0xffffffff00000000);
+                *(uint128_t *)local_598 = v15;
+                sub_14152d9b0(local_568, v3, a2, local_598, v14, local_5a8, &local_5c0, 0xffffffff00000000);
                 sub_141ac9120(local_568, 512, (__clobbered_r8 & 0xffffffffffffff00) | 1);
                 sub_1404b6960(local_568);
             }

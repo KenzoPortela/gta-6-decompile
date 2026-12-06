@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_14050eaa0_1 s_14050e160_0
 #define s_14050eaa0_32 s_140025f40_2
-#define s_14050eaa0_33 s_1400044d0_32
+#define s_14050eaa0_33 s_1400044d0_16
 #define s_14050eaa0_34 s_140004550_0
 #define s_14050eaa0_35 s_140003340_34
 #define s_14050eaa0_36 s_140040480_32
@@ -17,7 +17,7 @@ extern "C" {
 #define s_14050eaa0_42 s_140007f90_1
 #define s_14050eaa0_43 s_1401fc5c0_126
 #define s_14050eaa0_44 s_1401fc5c0_126
-#define s_14050eaa0_45 s_14006bd80_33
+#define s_14050eaa0_45 s_140036d30_32
 #define s_14050eaa0_46 s_1400df830_33
 #define s_14350c5f0_0 s_14050e160_0
 
@@ -40,7 +40,7 @@ struct s_14050e160_0;
 struct class_1462e6510;
 
 uint64_t sub_14050eaa0(struct s_14050eaa0_0 *a1, struct s_14050eaa0_1 *a2, uint32_t a3);
-uint128_t sub_14050ecf0(struct s_144f3e760_0 *a1, struct s_14050ecf0_1 *a2, struct s_14350c5f0_0 *a3);
+void sub_14050ecf0(struct s_144f3e760_0 *a1, struct s_14050ecf0_1 *a2, struct s_14350c5f0_0 *a3);
 
 #ifdef __cplusplus
 }

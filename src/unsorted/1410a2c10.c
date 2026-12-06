@@ -8,34 +8,29 @@
 #include "unsorted/1454f43f0.h"
 #include "unsorted/1455db8cc.h"
 
-uint64_t sub_1410a2c10(void *a1, void *a2, uint32_t a3, void *a4)
+void sub_1410a2c10(void *a1, void *a2, uint32_t a3, void *a4)
 {
-    uint64_t v1, v4;
-    void *v2;
-    uint8_t v3;
+    void *v1;
+    uint64_t v2;
     uint64_t local_50;
     uint8_t local_48[32];
 
-    v1 = sub_144daa2b0(&local_50);
+    sub_144daa2b0(&local_50);
     if (eq1_256(*(v256_u *)a4, v256(0, 0, 0, 0))) {
-        return v1;
+        return;
     }
-    v2 = a1 + 1096;
-    v3 = eq1_256(*(v256_u *)v2, v256(0, 0, 0, 0));
-    if ((v3 & ((uint8_t)a3 ^ 1)) != 0) {
-        v1 = (v1 & 0xffffffffffffff00) | v3;
-    } else {
-        if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
+    v1 = a1 + 1096;
+    if ((eq1_256(*(v256_u *)v1, v256(0, 0, 0, 0)) & ((uint8_t)a3 ^ 1)) == 0) {
+        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
-        *(v256_u *)local_48 = *(v256_u *)v2;
+        *(v256_u *)local_48 = *(v256_u *)v1;
         sub_1410a2cf0(*(uint64_u *)a1, a2, local_48, a3);
         QueryPerformanceCounter(local_48);
-        v1 = *(uint64_u *)local_48 - local_50;
-        v4 = *(uint64_u *)a1 + 40;
-        *(float_u *)v4 = f32_fma((float)(int64_t)v1, *(float_u *)&g_149e4f5c4, *(float_u *)v4);
+        v2 = *(uint64_u *)a1 + 40;
+        *(float_u *)v2 = f32_fma((float)(int64_t)(*(uint64_u *)local_48 - local_50), *(float_u *)&g_149e4f5c4, *(float_u *)v2);
     }
-    return v1;
+    return;
 }
 
 void sub_1410a2cf0(struct s_1410a2cf0_0 *a1, uint64_t a2, uint64_t a3, uint32_t a4)
@@ -65,7 +60,7 @@ void sub_1410a2dd0(struct s_1410a2dd0_0 *a1, uint8_t a2)
     void *v2, *v3, *v8;
     uint64_t v4, v5;
 
-    if (__builtin_expect(!!(a2 != 0), 0)) {
+    if (a2 != 0) {
         v1 = a1->f0x10c_32;
         if (v1 != 0) {
             v2 = (void *)a1->f0x110_64;
@@ -76,7 +71,7 @@ void sub_1410a2dd0(struct s_1410a2dd0_0 *a1, uint8_t a2)
             do {
                 v7 = *(uint32_u *)(v2 + v4);
                 v8 = v3 + v4;
-                if (__builtin_expect(!!(*(uint32_u *)v8 != v7), 0)) {
+                if (*(uint32_u *)v8 != v7) {
                     *(uint32_u *)v8 = v7;
                     v6 = a1->f0x10c_32;
                 }

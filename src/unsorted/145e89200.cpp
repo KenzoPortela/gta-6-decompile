@@ -5,14 +5,14 @@
 #include "unsorted/140fa4230.h"
 #include "unsorted/1415a7750.h"
 
-void class_1466b2310::vf138()
+struct s_140fa4240_0 *class_1466b2310::vf138()
 {
-    struct s_145e89200_33 *v1;
+    struct s_145e89200_16 *v1;
     uint32_t v2;
 
-    v1 = (struct s_145e89200_33 *)sub_14066f0d0(*(uint32_u *)(this->f0x10_64 + 156));
+    v1 = (struct s_145e89200_16 *)sub_14066f0d0(*(uint32_u *)(this->f0x10_64 + 156));
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = (int32_t)(this->f0xd0_32 << 7) >> 25;
     if (v2 != 1) {
@@ -22,5 +22,5 @@ void class_1466b2310::vf138()
     } else {
         v1->f0x1c0_8 = v1->f0x1c0_8 | 4;
     }
-    return;
+    return v1;
 }

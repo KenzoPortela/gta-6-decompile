@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/145abee50.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140007b80.h"
 #include "unsorted/1403365c0.h"
 #include "unsorted/140350170.h"
@@ -55,7 +54,7 @@ void sub_145abee50(struct s_145abee50_0 *a1, uint8_t a2)
                 sub_1419bb030(v3);
             }
         } else {
-            sub_141d291e0(v3);
+            sub_141d291e0(v3, 0);
         }
     } else if ((uint8_t)sub_141a23380(v3) == 0) {
         return;

@@ -5,7 +5,7 @@
 #include "unsorted/144946790.h"
 #include "unsorted/144f97130.h"
 
-void class_1466a2370::vf1()
+struct class_146698320 *class_1466a2370::vf1()
 {
     struct class_146698320 *v1;
 
@@ -13,18 +13,18 @@ void class_1466a2370::vf1()
     if (v1 != NULL) {
         ((struct class_146698320 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 struct class_14659e650 *class_1466a2370__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146db6900));
+    return *(ptr_u *)&g_146db6900;
 }
 
 struct class_146698320 *class_146698320::ctor(struct class_1466a2370 *a2)
 {
-    this->vt = ((struct class_146698320_vtbl *)((void *)&g_146698320));
+    this->vt = (void *)&g_146698320;
     this->f0x8_64 = (uint64_t)a2;
-    *(uint128_t *)(((char *)((void *)this)) + 16) = *(uint128_t *)(((char *)((void *)a2)) + 48);
+    *(uint128_t *)((void *)this + 16) = *(uint128_t *)((void *)a2 + 48);
     return this;
 }

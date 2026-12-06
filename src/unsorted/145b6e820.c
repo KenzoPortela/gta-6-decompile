@@ -17,8 +17,8 @@ void sub_145b6e820(void)
     uint32_t v1, v3, v4, v5, v7, v8, v9, v11, v12;
     void *v2, *v6, *v10, *v14;
     uint16_t v13;
-    uint64_t v15;
-    struct s_142bebe50_0 *v16;
+    uint64_t v15, v16;
+    struct s_142bebe50_0 *v17;
 
     sub_145b6ea30();
     sub_145b6e9a0();
@@ -35,8 +35,8 @@ void sub_145b6e820(void)
                 *(uint32_u *)&g_149eddce4 = v4;
                 v3 = v4;
             }
-            if (v3 == 0) break;
             v2 = v2 + 16;
+            if (v3 == 0) break;
         }
     }
     v5 = *(uint32_u *)&g_149eddcf4;
@@ -50,8 +50,8 @@ void sub_145b6e820(void)
                 *(uint32_u *)&g_149eddcf4 = v8;
                 v7 = v8;
             }
-            if (v7 == 0) break;
             v6 = v6 + 16;
+            if (v7 == 0) break;
         }
     }
     v9 = *(uint32_u *)&g_149eddd7c;
@@ -65,8 +65,8 @@ void sub_145b6e820(void)
                 *(uint32_u *)&g_149eddd7c = v12;
                 v11 = v12;
             }
-            if (v11 == 0) break;
             v10 = v10 + 8;
+            if (v11 == 0) break;
         }
     }
     v13 = *(uint16_u *)&g_149eddcb8;
@@ -75,15 +75,16 @@ void sub_145b6e820(void)
         return;
     }
     v14 = *(ptr_u *)&g_149eddcb0;
-    v15 = 0;
+    v15 = (uint32_t)v13 << 4;
+    v16 = 0;
     for (;;) {
-        v16 = *(ptr_u *)(v14 + v15);
-        if (v16 != NULL) {
-            sub_142bebe50(v16);
-            sub_144d9c130(v16);
+        v17 = *(ptr_u *)(v14 + v16);
+        if (v17 != NULL) {
+            sub_142bebe50(v17);
+            sub_144d9c130(v17, 80);
         }
-        v15 = v15 + 16;
-        if ((uint32_t)v13 << 4 == v15) break;
+        v16 = v16 + 16;
+        if (v15 == v16) break;
     }
     *(uint16_u *)&g_149eddcb8 = 0;
     return;
@@ -115,53 +116,46 @@ void sub_145b6e940(struct s_145b6e940_0 *a1)
             a1->f0x4_32 = v5;
             v3 = v5;
         }
-        if (v3 == 0) break;
         v2 = (void *)v2 + 24;
+        if (v3 == 0) break;
     }
     return;
 }
 
-int8_t sub_145b6e9a0(void)
+void sub_145b6e9a0(void)
 {
-    uint32_t v1, v2, v6;
-    uint8_t v3, v4, v11;
-    uint64_t v5, v8;
-    void *v7;
-    struct s_145b6e9a0_32 *v9, *v10;
+    uint32_t v1, v2, v4;
+    uint64_t v3, v6;
+    void *v5;
+    struct s_145b6e9a0_32 *v7, *v8;
 
     v1 = *(uint32_u *)&g_149eddd08;
     v2 = *(uint32_u *)&g_149eddd10;
-    v3 = v1 != 0;
-    if (((v2 != 0) & v3) != 1) {
-        v4 = v3;
+    if (((v2 != 0) & (v1 != 0)) != 1) {
         *(uint32_u *)&g_149eddd10 = 0;
-        return v4;
+        return;
     }
-    v5 = 0;
-    v6 = v2;
+    v3 = 0;
+    v4 = v2;
     for (;;) {
-        v7 = *(ptr_u *)&g_149eddd00;
-        v8 = v5 << 3;
-        v9 = *(ptr_u *)(v7 + v8);
-        if (v9 != NULL) {
+        v5 = *(ptr_u *)&g_149eddd00;
+        v6 = v3 << 3;
+        v7 = *(ptr_u *)(v5 + v6);
+        if (v7 != NULL) {
             do {
-                v10 = (struct s_145b6e9a0_32 *)v9->f0x10_64;
-                sub_144d9c130(v9);
-                v6 = v6 - 1;
-                v9 = v10;
-            } while (v9 != NULL);
-            v7 = *(ptr_u *)&g_149eddd00;
+                v8 = (struct s_145b6e9a0_32 *)v7->f0x10_64;
+                sub_144d9c130(v7, 24);
+                v4 = v4 - 1;
+                v7 = v8;
+            } while (v7 != NULL);
+            v5 = *(ptr_u *)&g_149eddd00;
         }
-        *(uint64_u *)(v7 + v8) = 0;
-        v5 = v5 + 1;
-        v11 = v5 < v1;
-        if ((v11 & (v6 != 0)) == 0) {
-            v4 = v11;
-            break;
-        }
+        *(uint64_u *)(v5 + v6) = 0;
+        v3 = v3 + 1;
+        if (((v3 < v1) & (v4 != 0)) == 0) break;
     }
     *(uint32_u *)&g_149eddd10 = 0;
-    return v4;
+    return;
 }
 
 int32_t sub_145b6ea30(void)
@@ -175,8 +169,9 @@ int32_t sub_145b6ea30(void)
     if (v1 != 0) {
         v3 = v2;
         v4 = 0;
-        for (; *(uint64_u *)v3 == 0; v3 = (uint64_t)v3 + 16) {
+        while (*(uint64_u *)v3 == 0) {
             v4 = v4 + 1;
+            v3 = v3 + 16;
             if (v1 == v4) goto L_b2;
         }
     } else {

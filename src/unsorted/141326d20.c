@@ -61,7 +61,7 @@ void sub_141326d90(void)
                     sub_14524bcd0(v5);
                     v6 = v5 + 72;
                     if ((*(uint8_t *)(*(uint64_u *)v6 + 30) & 8) == 0) goto continue_b18;
-                    if ((uint8_t)VCALL(v5, 22)(v5)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5)   != 0) {
                         v7 = *(uint64_u *)v6 + 30;
                         *(uint16_u *)v7 = *(uint16_u *)v7 | 0x800;
                         VCALL(v5, 2)(v5);

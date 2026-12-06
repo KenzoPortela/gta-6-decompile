@@ -4,10 +4,9 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_140ebf7c0_0 s_140343780_0
-#define s_140343780_0 s_140095400_0
 
 
-struct s_140095400_0;
+struct s_140343780_0;
 
 void sub_140ebf7c0(struct s_140ebf7c0_0 *a1, void *a2, int64_t a3);
 uint64_t sub_140ebf880(void *a1, int64_t a2);

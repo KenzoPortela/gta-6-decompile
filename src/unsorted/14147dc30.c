@@ -5,7 +5,7 @@
 #include "unsorted/1403aa170.h"
 #include "unsorted/140cba630.h"
 
-int32_t sub_14147dc30(void)
+void sub_14147dc30(void)
 {
     uint64_t v1;
     uint128_t v2;
@@ -33,7 +33,7 @@ int32_t sub_14147dc30(void)
     *(uint32_u *)&g_147c17380 = 0;
     *(uint128_u *)&g_147c17388 = 0;
     *(uint64_u *)&g_147c17398 = 0;
-    return 0;
+    return;
 }
 
 struct s_14147dd00_0 *sub_14147dd00(struct s_14147dd00_0 *a1, uint128_t a2)

@@ -4,13 +4,13 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/14591b950.h"
 
-void sub_1448cf6b0(void)
+struct class_14668e570 *sub_1448cf6b0(void)
 {
     struct class_14668e570 *v1;
 
-    v1 = (struct class_14668e570 *)sub_144d9c160(16);
+    v1 = (struct class_14668e570 *)sub_144d9c160(16, 8);
     if (v1 != NULL) {
         ((struct class_14668e570 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }

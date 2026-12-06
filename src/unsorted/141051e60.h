@@ -30,7 +30,7 @@ struct s_141051e60_0;
 
 extern uint64_t g_149ab12a8;
 
-void sub_141051e60(struct s_141051e60_0 *a1);
+uint64_t sub_141051e60(struct s_141051e60_0 *a1);
 uint64_t sub_141051f30(uint32_t a1);
 
 #ifdef __cplusplus

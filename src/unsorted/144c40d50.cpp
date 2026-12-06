@@ -4,15 +4,16 @@
 #include "unsorted/140c92be0.h"
 #include "unsorted/144c40bc0.h"
 
-void class_146715ae0::vf44()
+uint64_t class_146715ae0::vf44()
 {
-    uint32_t v1;
+    uint32_t v1, v2;
 
     v1 = this->f0x80_32;
     this->f0x80_32 = v1 | 8;
     if (*(uint8_t *)(this->f0x8_64 + 61) != 1) {
-        sub_140c92be0(((struct class_146707380 *)(this)), 1); return;
+        return sub_140c92be0(this, 1);
     }
-    this->f0x80_32 = v1 | 0x28;
-    return;
+    v2 = v1 | 0x28;
+    this->f0x80_32 = v2;
+    return v2;
 }

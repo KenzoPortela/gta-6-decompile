@@ -11,7 +11,7 @@ void sub_1430267d0(uint32_t a1)
     if (a1 == 4) {
         v1 = *(uint64_u *)&g_149e40e48;
         if (v1 != 0) {
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 208);
         }
         *(uint64_u *)&g_149e40e48 = 0;
     }

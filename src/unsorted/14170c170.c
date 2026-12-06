@@ -24,15 +24,15 @@
 #include "unsorted/142564f90.h"
 #include "unsorted/1450a9db0.h"
 
-void sub_14170c170(void *a1, int32_t a2)
+struct s_14170c170_16 *sub_14170c170(void *a1, int32_t a2)
 {
-    struct s_14170c170_32 *v1;
+    struct s_14170c170_16 *v1;
 
-    v1 = (struct s_14170c170_32 *)sub_140ae0ae0(a1, (uint32_t)a2);
+    v1 = (struct s_14170c170_16 *)sub_140ae0ae0(a1, (uint32_t)a2);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_14170c1a0(*(uint64_u *)a1, v1->f0x8_64); return;
+    return sub_14170c1a0(*(uint64_u *)a1, v1->f0x8_64);
 }
 
 int32_t sub_14170c1a0(struct s_14170c1a0_0 *a1, struct s_14170c1c0_1 *a2)
@@ -75,9 +75,11 @@ int32_t sub_14170c1c0(uint64_t a1, struct s_14170c1c0_1 *a2)
     if (v3 != 0x1ffff) {
         v4 = *(ptr_u *)&g_14abbe2e8;
         v5 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)(v3 & 0x1ffff) << 2));
-        if ((~v5 & v4->f0x30_32) == 0 && (v5 & 0x7fe0000) == (v3 & 0xfffe0000)) {
-            if (v4->f0x0_64 != 0) {
-                return 0xffffffff;
+        if ((~v5 & v4->f0x30_32) == 0) {
+            if ((v5 & 0x7fe0000) == (v3 & 0xfffe0000)) {
+                if (v4->f0x0_64 != 0) {
+                    return 0xffffffff;
+                }
             }
         }
     }

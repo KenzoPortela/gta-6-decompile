@@ -69,9 +69,8 @@ void sub_14559a040(uint64_t a1, uint64_t a2, struct s_14559a040_2 *a3)
                                     v17 = v19;
                                 } else {
                                     v20 = v17 + 1;
-                                    v21 = v12->f0x8_32;
+                                    v21 = atomic_cas32((uint64_t)&v12->f0x8_32, (uint32_t)v17, v20);
                                     v22 = (uint32_t)v17 == v21;
-                                    v12->f0x8_32 = v22 ? v20 : v21;
                                     v23 = v22 ? v17 : (uint64_t)v21;
                                     if ((uint32_t)v17 == v21) {
                                         v24 = (uint64_t)((uint32_t)v23 & v16) << 2;
@@ -134,9 +133,8 @@ void sub_14559a040(uint64_t a1, uint64_t a2, struct s_14559a040_2 *a3)
                                         v41 = v43;
                                     } else {
                                         v44 = v41 + 1;
-                                        v45 = v35->f0x8_32;
+                                        v45 = atomic_cas32((uint64_t)&v35->f0x8_32, (uint32_t)v41, v44);
                                         v46 = (uint32_t)v41 == v45;
-                                        v35->f0x8_32 = v46 ? v44 : v45;
                                         v47 = v46 ? v41 : (uint64_t)v45;
                                         if ((uint32_t)v41 == v45) {
                                             v48 = (uint64_t)((uint32_t)v47 & v40) << 2;

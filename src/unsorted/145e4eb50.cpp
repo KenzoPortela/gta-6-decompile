@@ -15,7 +15,7 @@ int8_t class_146607130::vf4(struct s_14004dc20_0 *a2)
     struct s_145e4eb50_33 *v2;
     struct s_145e4eb50_34 *v3;
     int32_t v4;
-    uint64_t v5, v6, v7;
+    uint64_t v5, v6, v7, v8;
 
     v1 = (struct s_145e4eb50_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 == NULL) {
@@ -33,16 +33,17 @@ int8_t class_146607130::vf4(struct s_14004dc20_0 *a2)
     if (v4 < 1) {
         return 0;
     }
-    v5 = 0;
+    v5 = (uint64_t)(uint32_t)v4 * 88;
+    v6 = 0;
     do {
-        v6 = v2->f0x10_64 + v5;
-        if (*(uint8_t *)(v6 + 80) != 1) goto continue_b10;
-        v7 = sub_141a99690(*(uint64_u *)(v6 + 64));
-        if ((uint32_t)v7 != -1) {
-            return (this->f0x14_32 >> ((uint32_t)v7 & 0x1f)) & 1;
+        v7 = v2->f0x10_64 + v6;
+        if (*(uint8_t *)(v7 + 80) != 1) goto continue_b10;
+        v8 = sub_141a99690(*(uint64_u *)(v7 + 64));
+        if ((uint32_t)v8 != -1) {
+            return (this->f0x14_32 >> ((uint32_t)v8 & 0x1f)) & 1;
         }
     continue_b10:
-        v5 = v5 + 88;
-    } while ((uint64_t)(uint32_t)v4 * 88 != v5);
+        v6 = v6 + 88;
+    } while (v5 != v6);
     return 0;
 }

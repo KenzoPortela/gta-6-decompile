@@ -238,7 +238,7 @@ int32_t sub_1453e4b10(void *a1)
 
 int8_t sub_1453e4b50(struct s_1453e4b50_0 *a1)
 {
-    uint64_t v1, v5, v6;
+    uint64_t v1, v5, v6, v7;
     uint16_t v2;
     uint8_t v3;
     void *v4;
@@ -256,17 +256,18 @@ int8_t sub_1453e4b50(struct s_1453e4b50_0 *a1)
         if (*(uint64_u *)v4 == v1) {
             v3 = 1;
         } else {
-            v5 = 0;
+            v5 = (uint64_t)v2 - 1;
+            v6 = 0;
             for (;;) {
-                if ((uint64_t)v2 - 1 == v5) {
-                    v6 = v2;
+                if (v5 == v6) {
+                    v7 = v2;
                     break;
                 }
-                v6 = v5 + 1;
-                if (*(uint64_u *)(v4 + (v5 << 3) + 8) == v1) break;
-                v5 = v6;
+                v7 = v6 + 1;
+                if (*(uint64_u *)(v4 + (v6 << 3) + 8) == v1) break;
+                v6 = v7;
             }
-            v3 = v6 < v2;
+            v3 = v7 < v2;
         }
     }
     return v3;

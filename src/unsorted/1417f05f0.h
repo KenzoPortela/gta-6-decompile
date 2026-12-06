@@ -6,7 +6,7 @@ extern "C" {
 #define s_1417f12b0_32 s_14002cd70_0
 #define s_1417f0790_1 s_140c6e030_1
 #define s_1417f05f0_32 s_14002d130_34
-#define s_1417f0680_32 s_140003ab0_36
+#define s_1417f0680_32 s_140001140_32
 #define s_1417f0680_33 s_140025f40_2
 #define s_1417f0790_34 s_140166af0_37
 #define s_1417f0790_35 s_14001a900_38
@@ -68,7 +68,7 @@ _Static_assert(sizeof(struct class_146529090_vtbl) == 40, "");
     };
 struct class_146529090 { union { struct class_146529090_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146529090 
 #ifdef __cplusplus
-struct class_146529090 * ctor(); struct class_146529090 * vf0(uint32_t a2); void vf1(); void vf2();
+int32_t vf1(); struct class_146529090 * ctor(); struct class_146529090 * vf0(uint32_t a2); void vf2();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146529090) == 2138, "");

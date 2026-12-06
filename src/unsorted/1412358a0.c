@@ -4,7 +4,7 @@
 #include "unsorted/140014c60.h"
 #include "unsorted/145744aa0.h"
 
-struct s_1412358a0_1 *sub_1412358a0(struct s_1412358a0_0 *a1, struct s_1412358a0_1 *a2, void *a3)
+void sub_1412358a0(struct s_1412358a0_0 *a1, struct s_1412358a0_1 *a2, void *a3)
 {
     uint32_t v1, v2, v3, v4, v5, v9, v10, v11, v12, v15, v16, v17;
     uint64_t v6, v7, v14;
@@ -85,5 +85,5 @@ break_b8:
     a2->f0x8_32 = v15;
     a2->f0xc_32 = v7;
     a2->f0x10_8 = v13;
-    return a2;
+    return;
 }

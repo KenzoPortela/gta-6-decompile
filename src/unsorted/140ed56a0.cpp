@@ -37,7 +37,7 @@ void *class_1465b88f0::vf3()
     v26 = v_shuffle32x4(v22, v22, 2, 0, 5, 7);
     v27 = v_shuffle32x4(v23, v23, 1, 2, 4, 7);
     v28 = v_shuffle32x4(v23, v23, 2, 0, 5, 7);
-    v29 = ((char *)((void *)this)) + 16;
+    v29 = (void *)this + 16;
     *(uint128_t *)v29 = v_shuffle32x4(v_fmuladd32x4(v26, v23, v_fmul32x4(v27, v24)), v_shuffle32x4(v_fmuladd32x4(v_fneg32x4(v24), v28, v_fmul32x4(v25, v23)), v_fmuladd32x4(v_fneg32x4(v28), v26, v_fneg32x4(v_fmuladd32x4(v25, v27, u128(0xbf800000bf800000, 0xbf800000bf800000)))), 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)v2 = *(uint128_t *)v29;
     return v2;

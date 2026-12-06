@@ -45,7 +45,7 @@ struct s_140004ce0_1;
 struct class_1461f5e90;
 struct s_14002dec0_2;
 
-void sub_140947ff0(struct s_140947ff0_0 *a1, struct s_140947ff0_1 *a2);
+uint64_t sub_140947ff0(struct s_140947ff0_0 *a1, struct s_140947ff0_1 *a2);
 int8_t class_14652a450__vf3(uint64_t a1, uint32_t a2);
 int8_t sub_140948150(uint32_t a1, void *a2);
 int32_t sub_1409481e0(struct s_144f85f50_0 *a1, void *a2);

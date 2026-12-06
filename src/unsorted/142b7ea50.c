@@ -7,7 +7,7 @@
 #include "unsorted/143be2d60.h"
 #include "unsorted/144db7a10.h"
 
-void sub_142b7ea50(struct s_142b7ea50_0 *a1)
+uint64_t sub_142b7ea50(struct s_142b7ea50_0 *a1)
 {
     uint32_t v1, v3, v4, v5;
     struct s_142b7ea50_32 *v2;
@@ -22,7 +22,7 @@ void sub_142b7ea50(struct s_142b7ea50_0 *a1)
     v6 = (struct s_143be2d60_0 *)sub_144db7a10(*(uint32_u *)(((((v1 >> 22) ^ ((v5 >> 17) & 0x3ff)) | ((v5 & v4) ^ v4)) == 0 ? v3 * v2->f0x8_32 + v2->f0x0_64 : 0) + 156));
     if (v6 != NULL) {
         *(v256_u *)local_28 = v256(0, 0, 0, 0);
-        sub_143be2d60(v6, a1->f0x0_32, 0.0, 0.0, 0, 1, local_28);
+        v6 = (struct s_143be2d60_0 *)sub_143be2d60(v6, a1->f0x0_32, 0.0, 0.0, 0, 1, local_28);
     }
-    return;
+    return (uint64_t)v6;
 }

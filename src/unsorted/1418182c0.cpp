@@ -7,12 +7,13 @@
 #include "unsorted/14315de90.h"
 #include "unsorted/144da3550.h"
 
-void sub_1418182c0(struct s_1418182c0_0 *a1)
+void *sub_1418182c0(struct s_1418182c0_0 *a1)
 {
     struct s_1418182c0_32 *v1;
     uint64_t v2, v4, v5;
     struct s_1418182c0_33 *v3;
     uint128_t v6;
+    void *v7;
     uint64_t local_10;
 
     v1 = (struct s_1418182c0_32 *)a1->f0x0_64;
@@ -28,10 +29,11 @@ void sub_1418182c0(struct s_1418182c0_0 *a1)
             v3 = (struct s_1418182c0_33 *)local_10;
         }
     }
-    ((void (*)(FD_ANYARGS))sub_141818360)(v3->f0x10_64, v1->f0x8_32,   &v6);
+    sub_141818360(v3->f0x10_64, v1->f0x8_32,   &v6);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v6;
-    return;
+    v7 = (void *)a1->f0x8_64;
+    *(uint32_u *)v7 = v6;
+    return v7;
 }
 
 void sub_141818360(uint64_t a1, uint32_t a2)
@@ -40,7 +42,7 @@ void sub_141818360(uint64_t a1, uint32_t a2)
 
     ((struct class_1463cdd30 *)((struct class_1463cdd30 *)local_28))->ctor(a1);
     if ((uint8_t)sub_144da3550(*(uint64_u *)&local_28[8]) != 0) {
-        sub_14315de90(((struct s_140014c20_0 *)(local_28)), a2);
+        sub_14315de90(local_28, a2);
     }
     return;
 }

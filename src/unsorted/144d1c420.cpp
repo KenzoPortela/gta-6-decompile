@@ -18,7 +18,7 @@ void class_146728bc0::vf12(struct s_140ea9c60_2 *a2, void *a3, struct s_140aa0d4
     uint8_t local_19;
     uint64_t local_18;
 
-    v1 = ((struct s_140007de0_32 *)(*(ptr_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 152) + 16) + 536)));
+    v1 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 152) + 16) + 536);
     local_18 = (uint64_t)v1 + 72;
     v1->f0x60_32 = v1->f0x60_32 + 1;
     if (*(uint32_u *)a3 == 0) {

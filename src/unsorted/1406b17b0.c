@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/1406b17b0.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/140073ea0.h"
 #include "unsorted/140180b50.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/14025d7f0.h"
 #include "unsorted/1406b1950.h"
 #include "unsorted/144eb14c0.h"
@@ -33,7 +33,7 @@ int8_t sub_1406b17e0(struct s_1406b17e0_0 *a1)
 
     v1 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
     v2 = sub_1406b1880(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 64), *(uint16_u *)(v1 + 194));
-    if (__builtin_expect(!!((uint8_t)v2 == 0), 0)) {
+    if ((uint8_t)v2 == 0) {
         v3 = 1;
     } else {
         if ((*(uint32_u *)(v1 + 232) & 0x380000) == 0x180000) {
@@ -84,7 +84,7 @@ int32_t sub_1406b18e0(struct s_144f3ea40_0 *a1)
 
     v1 = sub_144eb7510(a1, 515);
     v2 = (rbx & 0xffffffffffffff00) | 1;
-    if (__builtin_expect(!!(v1 != 0), 1)) {
+    if (v1 != 0) {
         return v2;
     }
     if (sub_144eb7510(a1, 514) == 0) {

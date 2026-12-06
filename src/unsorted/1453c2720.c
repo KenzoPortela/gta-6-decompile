@@ -8,10 +8,10 @@
 void sub_1453c2720(int16_t a1)
 {
     struct s_1453c2720_32 *v1;
-    uint32_t v2, v6, v8;
+    uint32_t v2, v7, v9;
     void *v3;
-    uint64_t v4, v5, v7, v10;
-    bool v9;
+    uint64_t v4, v5, v6, v8, v11;
+    bool v10;
 
     if (a1 < 0) {
         return;
@@ -20,29 +20,29 @@ void sub_1453c2720(int16_t a1)
     v2 = v1->f0x4_32;
     if (v2 != 0) {
         v3 = (void *)v1->f0x8_64;
-        v4 = 0;
+        v4 = (uint64_t)v2 << 1;
+        v5 = 0;
         do {
-            v5 = (uint64_t)v3 + v4 + 1;
-            *(uint8_t *)v5 = *(uint8_t *)v5 & 0xfd;
-            v4 = v4 + 2;
-        } while ((uint64_t)v2 << 1 != v4);
+            v6 = (uint64_t)v3 + v5 + 1;
+            *(uint8_t *)v6 = *(uint8_t *)v6 & 0xfd;
+            v5 = v5 + 2;
+        } while (v4 != v5);
     }
-    v6 = *(uint32_u *)&g_1489821e0;
-    v7 = *(uint32_u *)&g_1489821e4;
+    v7 = *(uint32_u *)&g_1489821e0;
+    v8 = *(uint32_u *)&g_1489821e4;
     for (;;) {
-        if ((uint32_t)v7 == v6) {
+        if ((uint32_t)v8 == v7) {
             return;
         }
-        v8 = *(uint32_u *)&g_1489821e4;
-        v9 = (uint32_t)v7 == v8;
-        *(uint32_u *)&g_1489821e4 = v9 ? (uint32_t)(v7 + 1) : v8;
-        v10 = v9 ? v7 : (uint64_t)v8;
-        if ((uint32_t)v7 != v8) {
-            v7 = v10;
+        v9 = atomic_cas32((uint64_t)&g_1489821e4, (uint32_t)v8, (uint32_t)(v8 + 1));
+        v10 = (uint32_t)v8 == v9;
+        v11 = v10 ? v8 : (uint64_t)v9;
+        if ((uint32_t)v8 != v9) {
+            v8 = v11;
         } else {
             break;
         }
     }
-    *(uint16_u *)(*(uint64_u *)&g_1489821e8 + ((uint64_t)(uint32_t)v10 << 1)) = a1;
+    *(uint16_u *)(*(uint64_u *)&g_1489821e8 + ((uint64_t)(uint32_t)v11 << 1)) = a1;
     return;
 }

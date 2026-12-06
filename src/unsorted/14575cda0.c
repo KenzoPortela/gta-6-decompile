@@ -35,11 +35,11 @@ int32_t sub_14575cda0(struct s_14575cda0_0 *a1, struct s_14575cda0_1 *a2, void *
         }
         v4 = movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)a3));
         v5 = ~(uint8_t)v4;
+        v3 = ((uint64_t)v4 & 0xffffffffffffff00) | v5;
         if ((v5 & 7) == 0) {
             v3 = sub_144fa06a0((void *)a1 + 16, &local_58);
         } else {
             local_58 = *(uint128_t *)a3;
-            v3 = ((uint64_t)v4 & 0xffffffffffffff00) | v5;
         }
         *(uint128_t *)a2 = v_fsub32x4(local_58, local_68);
         a2->f0x8_32 = 0;

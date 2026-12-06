@@ -6,6 +6,7 @@
 #include "unsorted/140070be0.h"
 #include "unsorted/1400f6200.h"
 #include "unsorted/14011f640.h"
+#include "unsorted/140164330.h"
 #include "unsorted/14043b290.h"
 #include "unsorted/141922710.h"
 #include "unsorted/1419d5110.h"
@@ -16,9 +17,10 @@
 
 void sub_142224350(struct class_146195780 *a1)
 {
-    void *v1, *v4, *v5, *v6;
+    struct class_1463b72c0 *v1, *v6;
     struct s_142224350_32 *v2;
     uint64_t v3, v9, v12, v15, v18, v19, v20;
+    void *v4, *v5;
     struct s_142224350_33 *v7;
     uint16_t v8, v10;
     uint32_t v11, v13, v14, v17;
@@ -30,9 +32,9 @@ void sub_142224350(struct class_146195780 *a1)
     uint64_t local_d0;
     uint8_t local_c8[127];
 
-    v1 = (void *)a1->f0x20_64;
+    v1 = (struct class_1463b72c0 *)a1->f0x20_64;
     if (v1 != NULL) {
-        VCALL(v1, 0)(v1, 1);
+        v1->vt->vf0_deleting_dtor(v1, 1);
     }
     a1->f0x20_64 = a1->vt->vf1__purecall(a1);
     *(uint128_t *)local_c8 = 0;
@@ -48,7 +50,7 @@ void sub_142224350(struct class_146195780 *a1)
     }
     if (v2->f0x8_16 == 0) {
         sub_141f67ab0(v2->f0x0_64, v2->f0xa_16);
-        sub_144d9c130(v2); return;
+        sub_144d9c130(v2, 16); return;
     }
     local_e8 = (uint64_t)v2;
     v3 = 0;
@@ -57,9 +59,9 @@ void sub_142224350(struct class_146195780 *a1)
         local_e0 = v3;
         v5 = v4 + (v3 << 5);
         if ((uint8_t)sub_142224530(v5) == 0) goto continue_b25;
-        v6 = (void *)a1->f0x20_64;
+        v6 = (struct class_1463b72c0 *)a1->f0x20_64;
         v7 = *(ptr_u *)(v5 + 16);
-        VCALL(v6, 1)(v6, v7);
+        v6->vt->vf1(v6, v7);
         v8 = v7->f0x10_16;
         if (v8 == 0) goto continue_b25;
         local_d8 = (uint64_t)v7;
@@ -109,7 +111,7 @@ void sub_142224350(struct class_146195780 *a1)
         v3 = local_e0 + 1;
     } while (v3 < v2->f0x8_16);
     sub_141f67ab0(v2->f0x0_64, v2->f0xa_16);
-    sub_144d9c130(v2); return;
+    sub_144d9c130(v2, 16); return;
 }
 
 int8_t sub_142224530(struct s_142224530_0 *a1)

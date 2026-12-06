@@ -9,7 +9,7 @@ int8_t sub_143cea070(uint32_t a1, uint32_t a2, void *a3)
 
     v1 = (void *)sub_143ce9ec0(a1, a2);
     if (v1 != NULL) {
-        *(uint8_t *)a3 = (uint8_t)VCALL(v1, 3)(v1);
+        *(uint8_t *)a3 = ((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1);
     }
     return v1 != NULL;
 }

@@ -12,8 +12,9 @@ void sub_143141400(struct s_143141400_0 *a1)
 {
     uint32_t v1, v3, v4, v5, v8, v10, v12;
     void *v2, *v9, *v11;
-    uint64_t v6, v13, v14;
+    uint64_t v6, v14, v15;
     struct s_143141400_32 *v7;
+    bool v13;
     uint64_t local_50;
     uint8_t local_48[8];
 
@@ -48,7 +49,7 @@ void sub_143141400(struct s_143141400_0 *a1)
                     v11 = *(ptr_u *)v9;
                     if (v11 != NULL) {
                         sub_14024d710(*(uint64_u *)v11);
-                        sub_144d9c130(v11);
+                        sub_144d9c130(v11, 16);
                         v10 = v7->f0xc_32;
                     }
                     *(uint64_u *)v9 = 0;
@@ -61,22 +62,23 @@ void sub_143141400(struct s_143141400_0 *a1)
             }
             v12 = v4 + 1;
             for (;;) {
+                v13 = v12 == v3;
                 if (v12 >= v3) {
-                    if (v12 == v3) break;
+                    if (v13) break;
                 } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v12 >> 4) * 400 + (v12 & 0xf)))) goto continue_b21;
                 v12 = v12 + 1;
             }
             v12 = v3;
         continue_b21:
-            v13 = (uint64_t)(v12 >> 4) * 400 + (uint64_t)v2 + (uint64_t)(v12 & 0xf) * 24;
-            v7 = (struct s_143141400_32 *)(v13 + 16);
+            v14 = (uint64_t)(v12 >> 4) * 400 + (uint64_t)v2 + (uint64_t)(v12 & 0xf) * 24;
+            v7 = (struct s_143141400_32 *)(v14 + 16);
             v4 = v12;
-        } while (v13 != (uint64_t)(a1->f0xb0_32 & 0xfffffff) * 400 + a1->f0xb8_64);
+        } while (v14 != (uint64_t)(a1->f0xb0_32 & 0xfffffff) * 400 + a1->f0xb8_64);
     }
     sub_140c7bd70(local_50);
-    v14 = a1->f0xb8_64;
-    if (v14 != 0) {
-        sub_144d9c130(v14);
+    v15 = a1->f0xb8_64;
+    if (v15 != 0) {
+        sub_144d9c130(v15);
     }
     a1->f0xb8_64 = 0;
     a1->f0xb0_32 = 0;

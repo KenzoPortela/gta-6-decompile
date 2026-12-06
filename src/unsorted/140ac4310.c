@@ -4,11 +4,11 @@
 #include "unsorted/14088cec0.h"
 #include "unsorted/1409cade0.h"
 
-float sub_140ac4310(void)
+void sub_140ac4310(void)
 {
     uint64_t v1;
-    uint32_t v2, v3, v4, v5, v6, v7, v17;
-    float v8, v10, v12, v14, v16;
+    uint32_t v2, v3, v4, v5, v6, v7;
+    float v8, v10, v12, v14, v16, v17;
     uint128_t v9, v11, v13, v15;
 
     v1 = sub_14088d610();
@@ -41,12 +41,12 @@ float sub_140ac4310(void)
     v15 = sub_140ac4480(v2, v5);
     v16 = v8 / as_f32((uint32_t)v15) + *(float_u *)&g_147c844a4;
     if (v16 > 4096.0f) {
-        v17 = as_u32(v16 + -2048.0f);
+        v17 = v16 + -2048.0f;
     } else {
-        v17 = as_u32(v16);
+        v17 = v16;
     }
-    *(uint32_u *)&g_147c844a4 = v17;
-    return as_f32(v17);
+    *(float_u *)&g_147c844a4 = v17;
+    return;
 }
 
 float sub_140ac4480(float a1, uint128_t a2)

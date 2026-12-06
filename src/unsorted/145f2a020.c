@@ -5,7 +5,7 @@
 #include "unsorted/1447dae30.h"
 #include "unsorted/144f6ad10.h"
 
-void class_14667d150__vf13(struct class_14667d150 *self, uint64_t a2, struct s_144f75940_2 *a3, void *a4, uint64_t a5)
+int8_t class_14667d150__vf13(struct class_14667d150 *self, uint64_t a2, struct s_144f75940_2 *a3, void *a4, uint64_t a5)
 {
     uint64_t v1, v3, v4, v5, v6, v8;
     void *v2, *v7;
@@ -25,10 +25,9 @@ void class_14667d150__vf13(struct class_14667d150 *self, uint64_t a2, struct s_1
     }
     v8 = *(uint64_u *)(v2 + 16);
     if (v8 != (uint64_t)class_14667d1e0__vf2) {
-        v9 = (uint32_t)((fn_t)v8)(self, v7);
+        v9 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v8))(self, v7);
     } else {
         v9 = self->f0x10_16;
     }
-    sub_144f75940(v9, v7, a3, a4, v1, v5, v4, v3);
-    return;
+    return sub_144f75940(v9, v7, a3, a4, v1, v5, v4, v3);
 }

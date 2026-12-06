@@ -44,7 +44,7 @@ void sub_1439dd5d0(void)
     v3 = *(ptr_u *)&g_149188b40;
     if (v3 != NULL) {
         v4 = (struct s_1439dd5d0_38 *)v3->f0x8_64;
-        if ((uint16_t)(v4->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v4->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             *(uint16_u *)&local_18[4] = v3->f0x1c_16;
             *(uint32_u *)local_18 = v3->f0x18_32;
             v2->f0x121a4_8 = 1;

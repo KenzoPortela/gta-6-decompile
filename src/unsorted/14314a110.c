@@ -27,7 +27,7 @@ uint64_t sub_14314a110(struct s_14314a110_0 *a1, uint32_t a2, struct class_14671
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v2, 11)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 11))(v2)   == 0) {
         return 0;
     }
     v3 = a7;

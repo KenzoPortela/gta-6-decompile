@@ -24,9 +24,9 @@ int32_t sub_140be4460(struct s_140be4460_0 *a1)
         return v2;
     }
     v3 = (void *)a1->f0x30_64;
-    v4 = v3;
+    v4 = v3 + ((uint64_t)v1 << 3);
     do {
-        v5 = *(uint64_u *)a1->f0x10_64 + ((uint64_t)*(uint32_u *)v4 << 4);
+        v5 = *(uint64_u *)a1->f0x10_64 + ((uint64_t)*(uint32_u *)v3 << 4);
         v6 = *(ptr_u *)v5;
         *(uint64_u *)v5 = 0;
         v7 = (struct s_140be4460_33 *)a1->f0x8_64;
@@ -71,15 +71,14 @@ int32_t sub_140be4460(struct s_140be4460_0 *a1)
         }
     L_b3:
         if (v6 == NULL) goto continue_b5;
-        v17 = v6->f0x10_32;
-        v6->f0x10_32 = v17 - 1;
+        v17 = atomic_add32((uint64_t)&v6->f0x10_32, 0xffffffff);
         if (v17 == 1) {
             VCALL(v6, 0)(v6, 1);
         }
     continue_b5:
-        v2 = sub_144fefc30(v4 + 4);
-        v4 = v4 + 8;
-    } while ((uint64_t)v4 != (uint64_t)v3 + ((uint64_t)v1 << 3));
+        v2 = sub_144fefc30(v3 + 4);
+        v3 = v3 + 8;
+    } while (v3 != v4);
     a1->f0x2d_8 = 0;
     return v2;
 }

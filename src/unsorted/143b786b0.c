@@ -6,6 +6,6 @@ int8_t sub_143b786b0(void *a1)
 {
     bool v1;
 
-    v1 = (uint32_t)VCALL(a1, 2)(a1)   == 2;
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 2))(a1)   == 2;
     return v1;
 }

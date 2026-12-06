@@ -33,7 +33,7 @@ struct class_1465ad3a0;
 
 void sub_1407b21f0(struct class_1465ad3a0 *a1, struct s_1407b21f0_1 *a2, struct s_1407b21f0_2 *a3, uint8_t a4);
 void sub_1407b2540(struct s_1407b2540_0 *a1, void *a2);
-uint128_t sub_1407b2560(uint32_t a1, void *a2, void *a3, void *a4);
+void sub_1407b2560(uint32_t a1, void *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

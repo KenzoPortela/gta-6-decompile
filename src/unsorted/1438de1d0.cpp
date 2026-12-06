@@ -22,7 +22,7 @@ void class_146535930::vf113(void *a2)
     }
     v2 = (struct s_145c646e0_0 *)sub_144e63d10(v1->f0x9c_32);
     if (v2 != NULL) {
-        sub_145c646e0(v2, ((struct class_14651c380 *)(this)), a2); return;
+        sub_145c646e0(v2, this, a2); return;
     }
     return;
 }

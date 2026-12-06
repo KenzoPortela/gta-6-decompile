@@ -8,7 +8,7 @@
 void sub_14256de60(uint64_t a1, struct s_14256de60_1 *a2)
 {
     uint16_t v1;
-    uint64_t v2, v3, v4;
+    uint64_t v2, v3, v4, v5;
 
     v1 = a2->f0x1a_16;
     if (v1 == 0) {
@@ -21,11 +21,12 @@ void sub_14256de60(uint64_t a1, struct s_14256de60_1 *a2)
         return;
     }
     v3 = a2->f0x10_64;
-    v4 = 0;
+    v4 = (uint64_t)v1 * 104;
+    v5 = 0;
     do {
-        sub_14256ded0(v3 + v4);
-        v4 = v4 + 104;
-    } while ((uint64_t)v1 * 104 != v4);
+        sub_14256ded0(v3 + v5);
+        v5 = v5 + 104;
+    } while (v4 != v5);
     if (v3 != 0) {
         sub_144d9c130(v3);
     }

@@ -29,10 +29,12 @@ int32_t sub_145292680(uint32_t a1)
     v4 = *(uint32_u *)v2->f0x40_64;
     if (((uint8_t)v4 & 1) != 0) {
         v5 = (struct s_145292680_33 *)v2->f0x10_64;
-        if (v5 != NULL && (uint32_t)(int16_t)v5->f0x18_16 == a1) {
-            v1 = v5->f0xc_32;
-            sub_144d9dab0(&g_14aa283a0);
-            return v1;
+        if (v5 != NULL) {
+            if ((uint32_t)(int16_t)v5->f0x18_16 == a1) {
+                v1 = v5->f0xc_32;
+                sub_144d9dab0(&g_14aa283a0);
+                return v1;
+            }
         }
     }
     if (v3 == 1) {

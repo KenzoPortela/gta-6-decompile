@@ -10,7 +10,7 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/1455db8cc.h"
 
-uint128_t sub_14205d410(struct s_14205d410_0 *a1)
+void sub_14205d410(struct s_14205d410_0 *a1)
 {
     uint32_t v1, v7;
     void *v2, *v4, *v5, *v6, *v8, *v10, *v11, *v12;
@@ -43,7 +43,7 @@ uint128_t sub_14205d410(struct s_14205d410_0 *a1)
     }
     if (a1->f0xc_32 == 0) {
         *(uint128_u *)a1 = 0;
-        return 0;
+        return;
     }
     sub_140644b10(local_38, 2);
     v7 = a1->f0xc_32;
@@ -68,5 +68,5 @@ uint128_t sub_14205d410(struct s_14205d410_0 *a1)
     sub_144d9dab0(v10);
     sub_140644920(local_38);
     *(uint128_u *)a1 = 0;
-    return 0;
+    return;
 }

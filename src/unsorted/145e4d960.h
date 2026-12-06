@@ -8,9 +8,11 @@ extern "C" {
 #define s_145e4d960_34 s_140003fc0_33
 
 
+struct class_14660ac70;
+
 extern const uint8_t g_14660ac70[];
 
-void sub_145e4d960(void);
+struct class_14660ac70 *sub_145e4d960(void);
 
 #ifdef __cplusplus
 }

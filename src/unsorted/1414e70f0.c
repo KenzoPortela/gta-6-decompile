@@ -43,8 +43,8 @@ void sub_1414e7100(struct s_1425726e0_0 *a1, uint32_t a2)
             }
         }
         v3 = v3 + 1;
-        if (v3 >= *(int32_u *)&g_1491cad00) break;
         v1 = v1 + 48;
+        if (v3 >= *(int32_u *)&g_1491cad00) break;
     }
     return;
 }

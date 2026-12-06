@@ -28,7 +28,7 @@
 #include "unsorted/145c3be10.h"
 #include "unsorted/145d96490.h"
 
-void sub_145c3b9b0(void)
+uint64_t sub_145c3b9b0(void)
 {
     uint64_t v1, v2, v3;
 
@@ -129,5 +129,5 @@ void sub_145c3b9b0(void)
     *(uint64_u *)&g_149e2ff20 = 0x3e99999abf800000;
     *(uint32_u *)&g_149e2ff28 = 0xbf800000;
     *(uint8_t *)&g_149e2ff2c = *(uint8_t *)&g_149e2ff2c & 0x80;
-    return;
+    return (uint64_t)&g_148fe6980;
 }

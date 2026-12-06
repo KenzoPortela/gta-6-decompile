@@ -5,10 +5,10 @@
 #include "unsorted/144fcb2d0.h"
 #include "unsorted/145a782a0.h"
 
-void sub_141d02080(void)
+uint64_t sub_141d02080(void)
 {
     v256_t v1;
-    uint64_t v2, v4, v5;
+    uint64_t v2, v4, v5, v6;
     uint8_t v3;
     uint8_t local_1c8[40];
     uint8_t local_1a0[54];
@@ -35,21 +35,26 @@ void sub_141d02080(void)
     if (*(uint8_t *)&g_1476d4e10 != 0) {
         *(uint64_u *)&g_1476d4d90 = *(uint64_u *)&g_1476d4d98;
     }
-    sub_141d02160();
+    v5 = sub_141d02160();
     if (*(uint8_t *)&local_1a0[53] == 1) {
-        v5 = 0xffffffffffffffd3;
-        do {
-            *(uint8_t *)(local_1c8 + v5 + 139) = 0;
-            v5 = v5 + 1;
-        } while (v5 != 0);
+        v6 = 0xffffffffffffffd3;
+        for (;;) {
+            *(uint8_t *)(local_1c8 + v6 + 139) = 0;
+            v5 = v6 + 1;
+            if (v6 != -1) {
+                v6 = v5;
+            } else {
+                break;
+            }
+        }
     }
-    return;
+    return v5;
 }
 
-void sub_141d02160(void)
+uint64_t sub_141d02160(void)
 {
     v256_t v1;
-    uint64_t v2, v4, v5;
+    uint64_t v2, v4, v5, v6;
     uint8_t v3;
     uint8_t local_1d8[40];
     uint8_t local_1b0[63];
@@ -71,16 +76,22 @@ void sub_141d02160(void)
     } while (v2 != 54);
     sub_144fcb2d0(local_118, 256, "%s.%s", local_171, "zmt");
     sub_145a783d0(local_130);
-    sub_141621ae0(local_130, local_1b0, local_118, &g_1476d4988);
+    v5 = sub_141621ae0(local_130, local_1b0, local_118, &g_1476d4988);
     if (*(uint8_t *)&g_1476d4a00 != 0) {
-        *(uint64_u *)&g_1476d4980 = *(uint64_u *)&g_1476d4988;
+        v5 = *(uint64_u *)&g_1476d4988;
+        *(uint64_u *)&g_1476d4980 = v5;
     }
     if (*(uint8_t *)&local_1b0[62] == 1) {
-        v5 = 0xffffffffffffffca;
-        do {
-            *(uint8_t *)(local_1d8 + v5 + 157) = 0;
-            v5 = v5 + 1;
-        } while (v5 != 0);
+        v6 = 0xffffffffffffffca;
+        for (;;) {
+            *(uint8_t *)(local_1d8 + v6 + 157) = 0;
+            v5 = v6 + 1;
+            if (v6 != -1) {
+                v6 = v5;
+            } else {
+                break;
+            }
+        }
     }
-    return;
+    return v5;
 }

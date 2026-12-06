@@ -9,7 +9,7 @@
 #include "unsorted/145dc3b40.h"
 #include "unsorted/145eff650.h"
 
-void sub_143eb93e0(void *a1)
+uint64_t sub_143eb93e0(void *a1)
 {
     uint64_t v1;
     void *v2, *v3, *v4;
@@ -30,5 +30,5 @@ void sub_143eb93e0(void *a1)
     if (v4 != NULL) {
         sub_145dc3b40(v4);
     }
-    sub_144d9dab0(&g_1498f77a8); return;
+    return sub_144d9dab0(&g_1498f77a8);
 }

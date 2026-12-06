@@ -40,7 +40,10 @@ int32_t sub_141f7c440(struct s_141f7c440_0 *a1, struct class_1466a6a00 *a2)
         return v5;
     }
     v9 = a1->f0x514_32;
-    if (v9 < 0 || v9 >= v8->f0x18_16) {
+    if (v9 < 0) {
+        return v5;
+    }
+    if (v9 >= v8->f0x18_16) {
         return v5;
     }
     v10 = *(ptr_u *)(v8->f0x10_64 + ((int64_t)v9 << 3));

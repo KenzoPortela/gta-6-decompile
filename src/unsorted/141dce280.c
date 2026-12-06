@@ -1,10 +1,12 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141dce280.h"
-#include "unsorted/14080e220.h"
+#include "unsorted/140670e00.h"
+#include "unsorted/140a4db30.h"
 #include "unsorted/140bccb60.h"
 #include "unsorted/140bccbe0.h"
 #include "unsorted/140d95330.h"
+#include "unsorted/140ec2a50.h"
 #include "unsorted/14192ce10.h"
 #include "unsorted/144f97130.h"
 #include "unsorted/145171ef0.h"
@@ -15,9 +17,10 @@ uint64_t sub_141dce280(void *a1, uint32_t a2, uint64_t a3, struct s_141dce280_3 
 {
     struct s_141dce280_3 *v1;
     uint16_t v2;
-    void *v3, *v7, *v8;
+    void *v3, *v8;
     uint64_t v4, v6, v9;
     uint32_t v5, v10, v11, v12, v13;
+    struct s_140ec2a50_0 *v7;
     int32_t v14;
     struct s_141dce280_32 *v15;
     uint64_t local_68;
@@ -41,7 +44,7 @@ uint64_t sub_141dce280(void *a1, uint32_t a2, uint64_t a3, struct s_141dce280_3 
         do {
             if (*(int16_u *)(*(uint64_u *)&g_14aad4518 + ((uint64_t)(uint32_t)v6 << 1)) < 0) {
                 *(uint64_u *)local_58 = 0;
-                v7 = (void *)sub_140bccbe0(1);
+                v7 = (struct s_140ec2a50_0 *)sub_140bccbe0(1);
                 sub_140bccb60(v7, local_58, 8);
                 return (uint64_t)v7;
             }

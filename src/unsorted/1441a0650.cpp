@@ -22,19 +22,19 @@ int32_t class_1465b1580::vf5()
     struct s_1441a0650_33 *v4;
 
     v1 = (void *)this->f0x58_64;
-    if (*(uint8_t *)(((char *)(v1)) + 88) == 0) {
+    if (*(uint8_t *)(v1 + 88) == 0) {
         if ((uint8_t)sub_140b79480(0) != 0) {
             return 0;
         }
         v1 = (void *)this->f0x58_64;
     }
-    if (*(uint8_t *)(((char *)(v1)) + 89) == 1) {
+    if (*(uint8_t *)(v1 + 89) == 1) {
         v2 = this->f0x30_64;
-        if (v2 == ((uint64_t)(sub_14520d610()))) {
+        if (v2 == sub_14520d610()) {
             return 0;
         }
     }
-    if (*(uint8_t *)(((char *)(v1)) + 90) == 0) {
+    if (*(uint8_t *)(v1 + 90) == 0) {
         v3 = (struct s_1441a0650_32 *)this->f0x30_64;
         if (v3 != NULL && v3->f0x30_8 == 3) {
             v4 = (struct s_1441a0650_33 *)v3->f0x20_64;
@@ -51,14 +51,14 @@ int32_t class_1465b1580::vf5()
     return ((struct class_1465b0510 *)((struct class_1465b0510 *)this))->vf5();
 }
 
-void class_1465b1580::vf6()
+uint64_t class_1465b1580::vf6()
 {
-    ((struct class_1465b0510 *)((struct class_1465b0510 *)this))->vf6(); return;
+    return ((struct class_1465b0510 *)((struct class_1465b0510 *)this))->vf6();
 }
 
-void class_1465b1580::vf7()
+uint64_t class_1465b1580::vf7()
 {
-    ((struct class_1465b0510 *)((struct class_1465b0510 *)this))->vf7(); return;
+    return ((struct class_1465b0510 *)((struct class_1465b0510 *)this))->vf7();
 }
 
 void class_1465b1580::vf11()

@@ -29,9 +29,9 @@ void sub_143bfb950(struct s_143bfb950_0 *a1)
 
     v1 = a1->f0x9c_32;
     if ((uint8_t)sub_144f9f020(v1) != 0) {
-        sub_143bfba00(((struct class_146535860 *)(sub_1454bc500(v1)))); return;
+        sub_143bfba00(sub_1454bc500(v1)); return;
     }
-    v2 = (struct s_143bfb950_32 *)sub_140651480(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), a1, 51, 0, 0, 5);
+    v2 = (struct s_143bfb950_32 *)sub_140651480(*(uint64_u *)&g_14ab56e30, a1, 51, 0, 0, 5);
     if (v2 == NULL) {
         return;
     }
@@ -41,7 +41,7 @@ void sub_143bfb950(struct s_143bfb950_0 *a1)
         ((fn_t)v3)(v4);
     }
     if (v4 != NULL) {
-        *(ptr_u *)(((char *)(v4)) + 8) = a1;
+        *(ptr_u *)(v4 + 8) = a1;
     }
     v2->f0x60_64 = (uint64_t)sub_143bfbac0;
     v2->f0x68_64 = (uint64_t)sub_1408d04c0;
@@ -51,11 +51,11 @@ void sub_143bfb950(struct s_143bfb950_0 *a1)
 
 void sub_143bfba00(struct s_143bfba00_0 *a1)
 {
-    uint64_t v1, v5;
+    uint64_t v1, v5, v6;
     struct s_143bfba00_32 *v2;
-    uint32_t v3, v7;
+    uint32_t v3, v8;
     void *v4;
-    struct s_144e682e0_0 *v6;
+    struct s_144e682e0_0 *v7;
     uint8_t local_68[40];
 
     if ((a1->f0x2b8_8 & 2) != 0) {
@@ -77,20 +77,21 @@ void sub_143bfba00(struct s_143bfba00_0 *a1)
         return;
     }
     v4 = (void *)v2->f0x318_64;
-    v5 = 0;
+    v5 = (uint64_t)v3 << 3;
+    v6 = 0;
     do {
-        v6 = ((struct class_1463e2310 *)(*(ptr_u *)(((char *)(v4)) + v5)));
+        v7 = *(ptr_u *)(v4 + v6);
         ((struct class_1463e2020 *)((struct class_1463e2020 *)local_68))->ctor_38();
-        if ((uint8_t)sub_144e682e0(v6, ((struct s_144e68240_1 *)(local_68))) == 0) goto continue_b7;
-        v7 = *(uint32_u *)sub_140ac0740(((void *)(*(uint64_u *)&local_68[32])));
-        if (v7 != 0) {
-            sub_140ac0a80(a1, v7);
+        if ((uint8_t)sub_144e682e0(v7, local_68) == 0) goto continue_b7;
+        v8 = *(uint32_u *)sub_140ac0740(*(uint64_u *)&local_68[32]);
+        if (v8 != 0) {
+            sub_140ac0a80(a1, v8);
             sub_140ac0b10(a1, 0, 0, 0);
             return;
         }
     continue_b7:
-        v5 = v5 + 8;
-    } while ((uint64_t)v3 << 3 != v5);
+        v6 = v6 + 8;
+    } while (v5 != v6);
     sub_140ac0b10(a1, 0, 0, 0);
     return;
 }

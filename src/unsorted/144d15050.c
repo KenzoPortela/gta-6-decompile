@@ -10,14 +10,15 @@
 #include "unsorted/144d0abc0.h"
 #include "unsorted/145282af0.h"
 
-void sub_144d15050(struct s_144d15050_0 *a1, uint32_t a2, void *a3)
+uint64_t sub_144d15050(struct s_144d15050_0 *a1, uint32_t a2, void *a3)
 {
     struct s_144d15050_34 *v1;
-    uint64_t v2, v6, v8;
-    uint32_t v3, v9, v10;
+    uint64_t v2, v5, v7;
+    uint32_t v3, v10, v11;
     uint8_t v4;
-    struct s_144d15050_35 *v5;
-    struct s_144d15050_36 *v7;
+    struct s_144d15050_35 *v6;
+    struct s_144d15050_36 *v8;
+    void *v9;
     uint8_t local_51;
     uint64_t local_50;
     uint8_t local_48[24];
@@ -32,36 +33,37 @@ void sub_144d15050(struct s_144d15050_0 *a1, uint32_t a2, void *a3)
     sub_141126550(local_48, &local_51, &local_50);
     v3 = *(uint32_u *)local_48;
     v4 = local_51;
-    if ((v3 & 0x1e) >= 10) {
-        if ((v3 >> 9) & 1) {
-            sub_141a1bbd0(local_48);
-        } else {
-            sub_145282af0(local_48);
-        }
-    }
-    v5 = (struct s_144d15050_35 *)local_50;
-    if (v4 == 0) {
-        v6 = __clobbered_rdx;
+    if ((v3 & 0x1e) < 10) {
+        v5 = v3;
+    } else if ((v3 >> 9) & 1) {
+        sub_141a1bbd0(local_48,   &v5);
     } else {
-        v7 = (struct s_144d15050_36 *)a1->f0x10_64;
-        v5->f0x18_32 = v5->f0x18_32 + 1;
-        sub_144d0d480(v7, v7->f0x18_64, v7->f0x8_64 + 1);
-        v8 = v7->f0x0_64 + (v7->f0x8_64 << 4);
-        *(ptr_u *)(v8 - 16) = v5;
-        v9 = v5->f0x18_32;
-        *(uint32_u *)(v8 - 8) = a2;
-        v5->f0x18_32 = v9;
-        if (v9 != 0) {
-            v6 = v9;
+        v5 = sub_145282af0(local_48);
+    }
+    v6 = (struct s_144d15050_35 *)local_50;
+    if (v4 == 0) {
+        v7 = __clobbered_rdx;
+    } else {
+        v8 = (struct s_144d15050_36 *)a1->f0x10_64;
+        v6->f0x18_32 = v6->f0x18_32 + 1;
+        sub_144d0d480(v8, v8->f0x18_64, v8->f0x8_64 + 1);
+        v5 = v8->f0x0_64;
+        v9 = (void *)(v5 + (v8->f0x8_64 << 4));
+        *(ptr_u *)(v9 - 16) = v6;
+        v10 = v6->f0x18_32;
+        *(uint32_u *)(v9 - 8) = a2;
+        v6->f0x18_32 = v10;
+        if (v10 != 0) {
+            v7 = v10;
         } else {
-            sub_140d0a190(v5, v9);
-            v6 = __clobbered_rdx;
+            v5 = sub_140d0a190(v6, v10);
+            v7 = __clobbered_rdx;
         }
     }
-    v10 = v5->f0x18_32;
-    v5->f0x18_32 = v10 - 1;
-    if (v10 == 1) {
-        sub_140d0a190(v5, v6);
+    v11 = v6->f0x18_32;
+    v6->f0x18_32 = v11 - 1;
+    if (v11 == 1) {
+        v5 = sub_140d0a190(v6, v7);
     }
-    return;
+    return v5;
 }

@@ -81,7 +81,6 @@ extern uint8_t g_14aa2716c[];
 extern uint8_t g_14aa27190[];
 extern uint8_t g_14aa271b4[];
 extern uint8_t g_14aa271d8[];
-extern uint8_t g_14aa27210[];
 extern uint8_t g_14aa27228[];
 extern uint8_t g_14aa27240[];
 extern uint8_t g_14aa27258[];
@@ -184,8 +183,8 @@ extern uint32_t g_14aa27b50;
 extern uint32_t g_14aa27b5c;
 
 void sub_141e78860(void);
-int32_t sub_141e790a0(void);
-int32_t sub_141e79130(void);
+void sub_141e790a0(void);
+void sub_141e79130(void);
 
 #ifdef __cplusplus
 }

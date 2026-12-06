@@ -26,5 +26,5 @@ void *sub_144fcd060(struct s_144fcd060_0 *a1, uint64_t a2, uint64_t a3)
     if (v5 == 0 || (uint8_t)a3 == 0) {
         return NULL;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_144fcd0b0)(v5, a2, 1);
+    return sub_144fcd0b0(v5, a2, 1);
 }

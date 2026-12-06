@@ -18,7 +18,7 @@ void class_146674170::vf133(void *a2)
     struct s_145d0ecf0_0 *v4;
 
     *(uint8_t *)a2 = 0;
-    v1 = (struct s_141bdf310_0 *)sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x320_64)));
+    v1 = (struct s_141bdf310_0 *)sub_1451dc190(this->f0x320_64);
     if (v1 == NULL) {
         return;
     }

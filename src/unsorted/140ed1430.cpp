@@ -17,35 +17,37 @@ void class_1463df420::vf5()
 
 void class_1463df010::vf5()
 {
-    uint32_t v1, v5;
-    void *v2, *v4, *v6, *v8;
-    uint64_t v3, v7;
+    uint32_t v1, v6;
+    void *v2, *v5, *v7, *v10;
+    uint64_t v3, v4, v8, v9;
 
     v1 = this->f0x2c_32;
     if (v1 == 0) {
         return;
     }
     v2 = (void *)this->f0x30_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(((char *)(v2)) + v3);
-        if (v4 != NULL) {
-            VCALL(v4, 5)(v4);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 != NULL) {
+            VCALL(v5, 5)(v5);
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)v1 << 3 != v3);
-    v5 = this->f0x2c_32;
-    if (v5 == 0) {
+        v4 = v4 + 8;
+    } while (v3 != v4);
+    v6 = this->f0x2c_32;
+    if (v6 == 0) {
         return;
     }
-    v6 = (void *)this->f0x30_64;
-    v7 = 0;
+    v7 = (void *)this->f0x30_64;
+    v8 = (uint64_t)v6 << 3;
+    v9 = 0;
     do {
-        v8 = *(ptr_u *)(((char *)(v6)) + v7);
-        if (v8 != NULL) {
-            VCALL(v8, 6)(v8);
+        v10 = *(ptr_u *)(v7 + v9);
+        if (v10 != NULL) {
+            VCALL(v10, 6)(v10);
         }
-        v7 = v7 + 8;
-    } while ((uint64_t)v5 << 3 != v7);
+        v9 = v9 + 8;
+    } while (v8 != v9);
     return;
 }

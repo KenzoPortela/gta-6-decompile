@@ -37,7 +37,7 @@ void *class_146354540__vf1(struct class_146354540 *self);
 void sub_144e29fb0(struct s_144e29fb0_0 *a1);
 void *sub_144e29fc0(struct s_144e29fc0_0 *a1);
 void sub_144e29fd0(struct s_144e29fd0_0 *a1);
-uint64_t sub_144e2a030(void *a1, struct class_14668b450 *a2, void *a3);
+void sub_144e2a030(void *a1, struct class_14668b450 *a2, void *a3);
 int32_t class_14668b450__vf11(struct class_14668b450 *self, void *a2, struct s_14002dec0_2 *a3, uint64_t a4, uint64_t a5);
 
 #ifdef __cplusplus

@@ -5,24 +5,20 @@
 #include "unsorted/1454198e0.h"
 #include "unsorted/145908ca0.h"
 
-int32_t sub_1442cd220(struct s_1442cd220_0 *a1, void *a2)
+void sub_1442cd220(struct s_1442cd220_0 *a1, void *a2)
 {
-    uint64_t v1;
-    uint32_t v2;
-    bool v3;
+    uint32_t v1, v2;
     uint8_t local_28[16];
 
     sub_14590e080(local_28, a1->f0x9c_32);
-    v1 = sub_1454198e0(local_28, a1);
-    if ((uint32_t)v1 == 0) {
+    v1 = (uint32_t)sub_1454198e0(local_28, a1);
+    if (v1 == 0) {
         v2 = 1;
-    } else if ((uint32_t)v1 < 3) {
+    } else if (v1 < 3) {
         v2 = 2;
     } else {
-        v3 = (uint32_t)v1 != 3;
-        v2 = (uint32_t)v3 + 3;
-        v1 = (v1 & 0xffffffffffffff00) | (uint8_t)v3;
+        v2 = (uint32_t)(v1 != 3) + 3;
     }
     *(uint32_u *)a2 = v2;
-    return v1;
+    return;
 }

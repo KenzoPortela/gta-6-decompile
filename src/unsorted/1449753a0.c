@@ -27,19 +27,19 @@ struct s_1449753a0_16 *sub_1449753a0(struct s_1415f44f0_1 *a1)
     local_18 = (uint64_t)v1;
     v2 = (struct s_1449753a0_16 *)sub_141213ab0(&local_18);
     v3 = (struct s_1449753a0_32 *)v2->f0x10_64;
-    v4 = v3->f0x30_32;
-    v3->f0x30_32 = v4 - 1;
+    v4 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
     if (v4 == 1) {
         sub_144e3f350(v3);
-        sub_144d9c130(v3);
+        sub_144d9c130(v3, 64);
     }
     return v2;
 }
 
-void sub_144975400(struct s_144975400_0 *a1)
+struct s_1449753a0_16 *sub_144975400(struct s_144975400_0 *a1)
 {
-    uint64_t v1, v3, v4, v5;
+    uint64_t v1, v3, v4;
     struct s_144975400_32 *v2;
+    struct s_1449753a0_16 *v5;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -53,7 +53,7 @@ void sub_144975400(struct s_144975400_0 *a1)
             v2 = (struct s_144975400_32 *)local_10;
         }
     }
-    v5 = sub_1449753a0(v2->f0x10_64);
-    *(uint64_u *)a1->f0x8_64 = v5;
-    return;
+    v5 = (struct s_1449753a0_16 *)sub_1449753a0(v2->f0x10_64);
+    *(ptr_u *)a1->f0x8_64 = v5;
+    return v5;
 }

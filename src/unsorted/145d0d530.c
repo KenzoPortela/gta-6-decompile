@@ -12,7 +12,7 @@
 #include "unsorted/144e23700.h"
 #include "unsorted/144e72170.h"
 
-void sub_145d0d530(struct s_145d0d530_0 *a1, struct s_145d0d530_1 *a2, uint64_t a3, uint32_t a4)
+void sub_145d0d530(struct s_145d0d530_0 *a1, struct s_145d0d530_1 *a2, uint8_t a3, uint32_t a4)
 {
     uint32_t v1, v5, v8;
     struct s_145d0d530_32 *v2;
@@ -30,7 +30,7 @@ void sub_145d0d530(struct s_145d0d530_0 *a1, struct s_145d0d530_1 *a2, uint64_t 
     if ((uint8_t)sub_144e725b0(v1) != 0) {
         return;
     }
-    v2 = (struct s_145d0d530_32 *)sub_140fbd5d0(a1, 0, __noarg, a4);
+    v2 = (struct s_145d0d530_32 *)sub_140fbd5d0(a1, 0, a3, a4);
     if (v2 == NULL) {
         return;
     }
@@ -46,7 +46,7 @@ void sub_145d0d530(struct s_145d0d530_0 *a1, struct s_145d0d530_1 *a2, uint64_t 
     *(uint8_t *)&local_d8[172] = 1;
     *(uint32_u *)&local_d8[16] = 0x615c7c06;
     *(uint32_u *)&local_1f8[140] = 1;
-    if ((uint8_t)sub_140fbd330(a1, local_1f8) != 0) {
+    if ((uint8_t)sub_140fbd330(a1, local_1f8, __noarg)   != 0) {
         sub_141774140(&g_147ed14a0, *(uint32_u *)&g_14a94b36c, *(uint32_u *)&g_14a94b058);
     }
     sub_1403c9020(local_d8);

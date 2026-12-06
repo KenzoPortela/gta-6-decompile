@@ -9,8 +9,8 @@ extern "C" {
 
 struct class_146209258;
 
-void sub_1406b9da0(void);
-void sub_1406b9db0(void);
+int8_t sub_1406b9da0(void);
+int8_t sub_1406b9db0(void);
 
 #ifdef __cplusplus
 }

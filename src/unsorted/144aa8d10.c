@@ -73,7 +73,8 @@ int32_t sub_144aa8d10(struct s_144aa8d10_0 *a1)
                 v14 = v13->f0x3b8_32;
                 if (v14 >= 1) {
                     v15 = 0;
-                    while ((uint32_t)*(uint16_u *)((void *)v13 + (v15 << 2) + 850) << 16 != 0x560000) {
+                    for (;;) {
+                        if ((uint32_t)*(uint16_u *)((void *)v13 + (v15 << 2) + 850) << 16 == 0x560000) break;
                         v15 = v15 + 1;
                         if ((uint64_t)v14 == v15) goto L_b8;
                     }
@@ -102,7 +103,8 @@ int32_t sub_144aa8d10(struct s_144aa8d10_0 *a1)
         v21 = v20->f0x3b8_32;
         if (v21 < 1) goto continue_b13;
         v22 = 0;
-        while ((uint32_t)*(uint16_u *)((void *)v20 + (v22 << 2) + 850) << 16 != 0x560000) {
+        for (;;) {
+            if ((uint32_t)*(uint16_u *)((void *)v20 + (v22 << 2) + 850) << 16 == 0x560000) break;
             v22 = v22 + 1;
             if ((uint64_t)v21 == v22) goto continue_b13;
         }

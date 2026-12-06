@@ -27,7 +27,7 @@ void sub_1457558f0(struct class_14669bcd0 *a1)
         v5 = *(double_u *)v4;
         v6 = insert128((uint128_t)as_u64(v5), as_u32((float)v5), 0, 32);
     } else {
-        ((int8_t (*)(FD_ANYARGS))sub_14036eed0)(v2,   &v6);
+        sub_14036eed0(v2,   &v6);
     }
     sub_144e4df00(v1, 0x9c979992, v6); return;
 }

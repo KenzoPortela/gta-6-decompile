@@ -4,7 +4,7 @@
 #include "unsorted/143f09cd0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145dd8370(void)
+int32_t sub_145dd8370(void)
 {
     *(ptr_u *)&g_149961488 = (void *)&g_149961490;
     *(uint64_u *)&g_149961480 = 8;
@@ -14,5 +14,5 @@ void sub_145dd8370(void)
     *(uint64_u *)&g_1499615a0 = 32;
     *(uint128_u *)&g_1499617b0 = 0;
     *(ptr_u *)&g_149961478 = (void *)&g_146565740;
-    atexit(sub_143f09cd0); return;
+    return atexit(sub_143f09cd0);
 }

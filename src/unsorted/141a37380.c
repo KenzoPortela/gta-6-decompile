@@ -83,7 +83,7 @@ int8_t sub_141a373b0(struct s_141a373b0_0 *a1, uint64_t a2, uint8_t a3)
                 } else {
                     if (v6 != 1) {
                         if (*(uint8_t *)&local_b8[63] == 0) {
-                            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4b08, 4, 8, 817, 0xd07b819d, 3, v6);
+                            sub_1402675a0(&g_146cb4b08, 4, 8, 817, 0xd07b819d, 3, v6);
                             v13 = (struct s_1457d1ec0_0 *)&g_146cb4b08;
                             v14 = 1;
                             v15 = 817;

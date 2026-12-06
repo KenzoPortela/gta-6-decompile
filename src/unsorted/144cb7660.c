@@ -6,10 +6,10 @@
 #include "unsorted/141876d10.h"
 #include "unsorted/145026bd0.h"
 
-uint128_t sub_144cb7660(struct class_146720e30 *a1, int32_t a2)
+void sub_144cb7660(struct class_146720e30 *a1, int32_t a2)
 {
     uint64_t v1, v7;
-    uint128_t v2, v3, v4, v5, v6, v8, v11;
+    uint128_t v2, v3, v4, v5, v6, v8;
     struct s_145027180_0 *v9;
     uint8_t v10;
     uint128_t local_a8;
@@ -45,11 +45,9 @@ uint128_t sub_144cb7660(struct class_146720e30 *a1, int32_t a2)
         local_a8 = *(uint128_t *)v7;
         local_98 = v8;
         sub_1418783e0(v9, v10, &local_88, &local_98, &local_a8, local_78);
-        v11 = local_88;
-        *(uint128_t *)v7 = v11;
+        *(uint128_t *)v7 = local_88;
     } else {
-        v11 = *(uint128_t *)((void *)a1 + 896);
-        *(uint128_t *)((void *)a1 + (v1 << 4) + 944) = v11;
+        *(uint128_t *)((void *)a1 + (v1 << 4) + 944) = *(uint128_t *)((void *)a1 + 896);
     }
-    return v11;
+    return;
 }

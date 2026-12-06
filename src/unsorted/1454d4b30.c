@@ -2,38 +2,39 @@
 #include "imports.h"
 #include "unsorted/1454d4b30.h"
 
-void sub_1454d4b30(struct s_1454d4b30_0 *a1, uint64_t a2)
+int32_t sub_1454d4b30(struct s_1454d4b30_0 *a1, uint64_t a2)
 {
-    uint32_t v1, v2;
-    uint64_t v3, v4, v5, v7, v8;
-    uint16_t v6;
-    void *v9;
+    uint32_t v1, v2, v3, v4;
+    uint64_t v5, v6, v8, v9;
+    uint16_t v7;
+    void *v10;
 
-    if (((uint32_t)a2 & 0x3e0000) != 0x60000) {
-        return;
+    v1 = (uint32_t)a2 & 0x3e0000;
+    if (v1 != 0x60000) {
+        return v1;
     }
-    v1 = a1->f0x1c_32;
-    if (v1 == 0) {
-        return;
+    v2 = a1->f0x1c_32;
+    if (v2 == 0) {
+        return v2;
     }
-    v2 = v1;
-    v3 = 0;
-    v4 = 8;
-    v5 = a2;
+    v3 = (uint32_t)a2 & 0x1ffff;
+    v4 = v2;
+    v5 = 0;
+    v6 = 8;
     do {
-        v6 = *(uint16_u *)(a1->f0x28_64 + ((uint64_t)(v2 * ((uint32_t)a2 & 0x1ffff) + (uint32_t)v3) << 1));
-        if (v6 == 0xffff) goto continue_b4;
-        v7 = a1->f0x38_64 + v4;
-        v8 = *(uint64_u *)(v7 - 8);
-        if (v8 != 0) {
-            v9 = *(ptr_u *)(a1->f0x10_64 + (v3 << 3));
-            VCALL(v9, 2)(v9, v5, v8 + v6 * *(uint64_u *)v7);
-            v2 = a1->f0x1c_32;
-            v5 = (uint32_t)v5;
+        v7 = *(uint16_u *)(a1->f0x28_64 + ((uint64_t)(v4 * v3 + (uint32_t)v5) << 1));
+        if (v7 == 0xffff) goto continue_b4;
+        v8 = a1->f0x38_64 + v6;
+        v9 = *(uint64_u *)(v8 - 8);
+        if (v9 != 0) {
+            v10 = *(ptr_u *)(a1->f0x10_64 + (v5 << 3));
+            VCALL(v10, 2)(v10, a2, v9 + v7 * *(uint64_u *)v8);
+            v4 = a1->f0x1c_32;
+            a2 = (uint32_t)a2;
         }
     continue_b4:
-        v3 = v3 + 1;
-        v4 = v4 + 16;
-    } while (v3 < v2);
-    return;
+        v5 = v5 + 1;
+        v6 = v6 + 16;
+    } while (v5 < v4);
+    return v4;
 }

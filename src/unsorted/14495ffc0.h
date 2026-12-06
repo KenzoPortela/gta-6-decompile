@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_14495ffc0_32 s_140006c10_32
+#define s_14495ffc0_16 s_140006c10_32
 
 struct s_14495ffc0_0 {
     uint8_t _pad_0x0[64];
@@ -22,9 +22,10 @@ struct s_14495ffd0_33 {
 _Static_assert(sizeof(struct s_14495ffd0_33) == 24, "");
 
 struct s_14495ffc0_0;
+struct s_140006c10_32;
 
-void sub_14495ffc0(struct s_14495ffc0_0 *a1, float a2);
-void sub_14495ffd0(void *a1);
+struct s_14495ffc0_16 *sub_14495ffc0(struct s_14495ffc0_0 *a1, float a2);
+struct s_14495ffc0_16 *sub_14495ffd0(void *a1);
 
 #ifdef __cplusplus
 }

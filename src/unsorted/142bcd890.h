@@ -172,7 +172,7 @@ struct s_145b3ab70_1;
 void sub_142bcd890(struct s_142bcd890_0 *a1);
 uint64_t sub_142bcd940(uint32_t a1);
 void sub_142bcd950(struct s_142bcd950_0 *a1, uint32_t a2);
-void sub_142bcd9a0(struct s_142bcdb30_0 *a1, uint64_t a2, uint64_t a3);
+void sub_142bcd9a0(struct s_142bcdb30_0 *a1, uint64_t a2);
 int8_t sub_142bcd9b0(struct s_145b3ab70_1 *a1, uint64_t a2, struct s_142bcd9b0_2 *a3);
 void *sub_142bcda10(uint32_t a1);
 void sub_142bcdb30(struct s_142bcdb30_0 *a1, fn_t a2, uint64_t a3);

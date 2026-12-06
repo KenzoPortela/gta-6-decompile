@@ -19,7 +19,7 @@ __regs_t sub_14447efc0(struct s_14447efc0_0 *a1, uint128_t a2)
     *(ptr_u *)local_28 = v1;
     *(uint64_u *)&local_28[8] = v2;
     if (v1 != NULL) {
-        v1 = (struct s_14447efc0_32 *)((void * (*)(FD_ANYARGS))sub_14526e340)(local_28,   &xmm0);
+        v1 = (struct s_14447efc0_32 *)sub_14526e340(local_28,   &xmm0);
         if (v1 != NULL) {
             v1 = (struct s_14447efc0_32 *)sub_14100fa50(v1->f0x9c_32);
             if (v1 != NULL) {

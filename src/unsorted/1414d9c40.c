@@ -12,7 +12,7 @@ int32_t sub_1414d9c40(struct s_1414d9c40_0 *a1, struct s_1414d9c40_1 *a2)
 {
     uint64_t rsi;
     struct s_1414d9c40_33 *v1;
-    uint32_t v2, v3, v5;
+    uint32_t v2, v3, v5, v8;
     struct s_1414d9c40_35 *v4;
     uint8_t v6;
     struct s_1414d9d80_0 *v7;
@@ -34,10 +34,11 @@ int32_t sub_1414d9c40(struct s_1414d9c40_0 *a1, struct s_1414d9c40_1 *a2)
             v6 = v4->f0xc_8;
             v7 = (struct s_1414d9d80_0 *)sub_1414d9d20(a2->f0x0_32);
             if (v7 != NULL) {
+                v8 = ((uint32_t)1 << ((uint8_t)v5 & 0x1f)) & 0x1f;
                 if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
                     sub_1455db994();
                 }
-                local_3c = ((uint32_t)1 << ((uint8_t)v5 & 0x1f)) & 0x1f;
+                local_3c = v8;
                 if ((uint8_t)sub_1414d9d80(v7, &local_3c, v6) == 0) {
                     return v2;
                 }

@@ -15,10 +15,11 @@
 void sub_1427fa510(struct s_1427fa510_0 *a1)
 {
     struct s_1427fa510_32 *v1;
-    uint64_t v2, v6, v8;
+    uint64_t v2, v6, v9;
     struct s_1427fa510_33 *v3;
     uint32_t v4, v7;
     struct s_1427fa510_34 *v5;
+    uint8_t v8;
     uint128_t local_38;
 
     v1 = (struct s_1427fa510_32 *)sub_144fa1860(a1->f0x9c_32);
@@ -49,12 +50,13 @@ void sub_1427fa510(struct s_1427fa510_0 *a1)
                     sub_1439f05e0(v3, (uint8_t)v6);
                 }
                 v7 = v5->f0x14_32 & 4;
+                v8 = v7 >> 2;
                 if ((uint8_t)(v7 >> 2) != v3->f0x6c_8) {
-                    sub_1439f05d0(v3, (uint8_t)(v7 >> 2));
+                    sub_1439f05d0(v3, v8);
                 }
             }
-            v8 = sub_144ead9e0(*(uint32_u *)(a1->f0x20_64 + 612));
-            if (v2 == 0 && (uint8_t)v8 == 0) {
+            v9 = sub_144ead9e0(*(uint32_u *)(a1->f0x20_64 + 612));
+            if (v2 == 0 && (uint8_t)v9 == 0) {
                 sub_14280f380(a1, v5);
             }
         }

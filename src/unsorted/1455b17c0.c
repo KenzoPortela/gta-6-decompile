@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/1455b17c0.h"
 
-void class_14667b440__vf6(uint64_t a1, void *a2)
+int8_t class_14667b440__vf6(uint64_t a1, void *a2)
 {
     *(uint64_u *)a2 = 0x3f800000;
     *(uint64_u *)(a2 + 8) = 0;
-    return;
+    return 1;
 }

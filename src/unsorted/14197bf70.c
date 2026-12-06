@@ -9,7 +9,7 @@
 #include "unsorted/1451ee9b0.h"
 #include "unsorted/1453f8750.h"
 
-void sub_14197bf70(void *a1, void *a2, void *a3)
+uint64_t sub_14197bf70(void *a1, void *a2, void *a3)
 {
     struct s_14197bf70_32 *v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v13, v14, v15, v16, v17, v18, v19, v21, v23, v24,
@@ -23,10 +23,10 @@ void sub_14197bf70(void *a1, void *a2, void *a3)
 
     v1 = (struct s_14197bf70_32 *)sub_1453f8750(a1, &g_14ab440c8);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     if ((*(uint8_t *)(a1 + 28) & 8) != 0 || (*(uint8_t *)(a1 + 26) & 0x20) != 0) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = *(uint128_t *)a3;
     if (sub_144ece020(v1) == 0) {
@@ -115,6 +115,6 @@ void sub_14197bf70(void *a1, void *a2, void *a3)
     if (v51 != NULL) {
         v51->f0x8_8 = v51->f0x8_8 | 1;
     }
-    VCALL(v1, 15)(v1);
-    return;
+    v1 = (struct s_14197bf70_32 *)VCALL(v1, 15)(v1);
+    return (uint64_t)v1;
 }

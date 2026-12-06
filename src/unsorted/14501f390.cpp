@@ -18,8 +18,8 @@ void sub_14501f390(void *a1, uint32_t a2, struct s_14501f390_2 *a3)
     v1 = (struct class_1461ecdb0 *)sub_144d9c140(8, sub_14501f470(a2));
     if (v1 != NULL) {
         ((struct class_1461e0340 *)((struct class_1461e0340 *)v1))->ctor_2();
-        sub_14501f4a0(((struct s_1403441f0_0 *)(((char *)((void *)v1)) + 56)), 0, 0, 0, 1, 0, 255, 1, 1);
-        v1->vt = ((struct class_1461ecdb0_vtbl *)((void *)&g_1461ecdb0));
+        sub_14501f4a0((void *)v1 + 56, 0, 0, 0, 1, 0, 255, 1, 1);
+        v1->vt = (void *)&g_1461ecdb0;
     }
     v1->f0x28_64 = 0;
     if (((uint8_t)a2 & 8) != 0) {

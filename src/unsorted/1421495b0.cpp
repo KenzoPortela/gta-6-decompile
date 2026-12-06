@@ -17,9 +17,9 @@ int32_t class_1466ffbe0::vf14()
         if (*(uint32_u *)(this->f0x8_64 + 56) == 0) {
             return 2;
         }
-        sub_140004b40(((struct s_140004b40_0 *)(&g_14aaf3fe0)));
-        this->f0x98_64 = ((uint64_t)(sub_140f31970(((struct s_1401f45a0_32 *)(*(uint64_u *)&g_14ab5d090)), *(uint32_u *)(this->f0x8_64 + 56))));
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14aaf3fe0)));
+        sub_140004b40(&g_14aaf3fe0);
+        this->f0x98_64 = sub_140f31970(*(uint64_u *)&g_14ab5d090, *(uint32_u *)(this->f0x8_64 + 56));
+        sub_144d9dab0(&g_14aaf3fe0);
         v1 = (struct s_1421495b0_32 *)this->f0x98_64;
         if (v1 == NULL) {
             return 2;

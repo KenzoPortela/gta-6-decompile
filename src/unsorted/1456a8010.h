@@ -165,7 +165,7 @@ int8_t sub_1456a83e0(struct s_1456a83e0_0 *a1, struct s_1456a83e0_1 *a2);
 void sub_1456a8490(struct s_1456a8490_0 *a1, uint32_t a2);
 void sub_1456a8530(struct s_1456a8530_0 *a1, uint32_t a2);
 struct s_1456a86c0_0 *sub_1456a86c0(struct s_1456a86c0_0 *a1);
-uint64_t sub_1456a8b70(struct s_1456a8b70_0 *a1, void *a2, void *a3, void *a4);
+void sub_1456a8b70(struct s_1456a8b70_0 *a1, void *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

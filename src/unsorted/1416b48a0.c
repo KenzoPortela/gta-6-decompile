@@ -65,9 +65,9 @@ void sub_1416b48a0(struct s_1416b48a0_0 *a1, struct s_14120a580_1 *a2)
     return;
 }
 
-uint128_t sub_1416b49d0(struct s_1416b49d0_0 *a1)
+void sub_1416b49d0(struct s_1416b49d0_0 *a1)
 {
     a1->f0x928_64 = 0;
     *(uint128_u *)((void *)a1 + 2328) = 0;
-    return 0;
+    return;
 }

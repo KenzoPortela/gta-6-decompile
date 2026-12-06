@@ -21,7 +21,7 @@ struct class_146675d38;
 struct class_146675d38;
 struct s_140ac6850_1;
 
-int32_t sub_140ac6850(struct s_140ac6850_0 *a1, struct s_140ac6850_1 *a2);
+void sub_140ac6850(struct s_140ac6850_0 *a1, struct s_140ac6850_1 *a2);
 
 #ifdef __cplusplus
 }

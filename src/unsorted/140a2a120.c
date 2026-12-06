@@ -42,7 +42,7 @@ void sub_140a2a140(void)
         *(v256_u *)(g_149eb2e70 + v3) = v2;
         v6 = (int64_t)*(int8_t *)&g_149ed8878 * 150736;
         *(uint16_u *)(g_149eb2ed8 + v6) = v5;
-        *(uint8_t *)(g_149eb2eda + v6) = v4 > as_f32((uint32_t)sub_1409e25b0());
+        *(uint8_t *)(g_149eb2eda + v6) = v4 > as_f32((uint32_t)((float (*)(FD_ANYARGS))sub_1409e25b0)((uint8_t)v5));
     }
     if ((uint8_t)sub_145211da0(*(uint32_u *)&g_149eb2ed0) != 0) {
         sub_140a2a240(&g_149e8e210);

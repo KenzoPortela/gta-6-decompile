@@ -13,7 +13,7 @@
 #include "unsorted/144f9fd70.h"
 #include "unsorted/145311e80.h"
 
-void sub_142d33220(uint64_t a1, struct s_142d33220_1 *a2, struct s_142d33220_2 *a3)
+uint64_t sub_142d33220(uint64_t a1, struct s_142d33220_1 *a2, struct s_142d33220_2 *a3)
 {
     struct s_142d33220_32 *v1;
     void *v2, *v8, *v11, *v16, *v19;
@@ -32,21 +32,21 @@ void sub_142d33220(uint64_t a1, struct s_142d33220_1 *a2, struct s_142d33220_2 *
 
     v1 = (struct s_142d33220_32 *)sub_144da6540(a2->f0x9c_32);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (void *)sub_142d33c80(a3->f0x0_64, a3->f0x8_32);
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
     VCALL(v2, 65)(v2, local_178);
     if ((uint8_t)sub_145311e80(local_138) == 0) {
-        sub_1403c9020(local_170);
-        return;
+        sub_1403c9020(local_170,   &v1);
+        return (uint64_t)v1;
     }
     v3 = (struct s_142d33220_33 *)v1->f0x2788_64;
     if (v3 == NULL) {
-        sub_1403c9020(local_170);
-        return;
+        sub_1403c9020(local_170,   &v1);
+        return (uint64_t)v1;
     }
     *(uint64_u *)&local_228[96] = 0x3f8000000000300d;
     *(uint64_u *)&local_228[104] = 0xc8000000c8;
@@ -106,6 +106,6 @@ void sub_142d33220(uint64_t a1, struct s_142d33220_1 *a2, struct s_142d33220_2 *
     *(v256_u *)v19 = v17;
     sub_144fa06a0(local_138, local_228);
     *(uint128_t *)((void *)v3 + 48) = *(uint128_t *)local_228;
-    sub_1403c9020(local_170);
-    return;
+    sub_1403c9020(local_170,   &v1);
+    return (uint64_t)v1;
 }

@@ -98,15 +98,15 @@ uint64_t sub_143e39a40(uint64_t a1, uint32_t a2)
     return (uint64_t)&g_146c590f0;
 }
 
-void sub_143e39a90(void)
+struct class_146556bd8 *sub_143e39a90(void)
 {
     struct class_146556bd8 *v1;
 
-    v1 = (struct class_146556bd8 *)sub_144d9c160(24);
+    v1 = (struct class_146556bd8 *)sub_144d9c160(24, 8);
     if (v1 != NULL) {
         ((struct class_146556bd8 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_143e39ac0(uint64_t a1, struct class_146556bd8 *a2)

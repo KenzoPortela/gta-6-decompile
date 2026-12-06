@@ -35,7 +35,7 @@
 #include "unsorted/145d9bcf0.h"
 #include "unsorted/145d9bd40.h"
 
-void sub_145bc5320(void)
+int32_t sub_145bc5320(void)
 {
     uint64_t v1, v2, v3;
 
@@ -199,7 +199,7 @@ void sub_145bc5320(void)
     *(ptr_u *)&g_1491ad398 = (void *)&g_1491ad380;
     *(ptr_u *)&g_1491ad3a8 = (void *)&g_1491ad390;
     *(ptr_u *)&g_1491ad3b0 = (void *)&g_1465244b0;
-    sub_145bc5eb0(((struct s_143a270b0_0 *)(&g_149aa3130)));
+    sub_145bc5eb0(&g_149aa3130);
     atexit(sub_143a26b90);
     v2 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_1491ad3b8 = (void *)sub_145d9bd40;
@@ -247,12 +247,12 @@ void sub_145bc5320(void)
     *(ptr_u *)&g_14abce390 = (void *)&g_1491ad520;
     *(ptr_u *)&g_1491ad4e8 = (void *)&g_1491ad4d0;
     *(ptr_u *)&g_1491ad528 = (void *)&g_1491ad4f0;
-    sub_145bc5e80(((struct s_1415d5f10_0 *)(&g_1491ad550)));
-    sub_145bc5e80(((struct s_1415d5f10_0 *)(&g_1491ad574)));
+    sub_145bc5e80(&g_1491ad550);
+    sub_145bc5e80(&g_1491ad574);
     sub_145741480(&g_1491ad598);
     sub_145741480(&g_1491ad5a8);
-    sub_145bc5f00(((struct s_14000b810_32 *)(&g_1491ad5b8)));
-    sub_145bc5f80(((struct s_14020bbd0_32 *)(&g_1491ad630)));
+    sub_145bc5f00(&g_1491ad5b8);
+    sub_145bc5f80(&g_1491ad630);
     sub_145bc5e70(&g_1491ad6c0);
-    atexit(sub_143a26c10); return;
+    return atexit(sub_143a26c10);
 }

@@ -18,7 +18,7 @@ struct s_140007210_32;
 #define s_143e4e100_2 class_14659e760
 struct class_14659e760;
 
-void class_14655a290__vf35_off1(struct s_143e4e100_0 *a1, uint64_t a2, struct s_143e4e100_2 *a3);
+uint64_t class_14655a290__vf35_off1(struct s_143e4e100_0 *a1, uint64_t a2, struct s_143e4e100_2 *a3);
 
 #ifdef __cplusplus
 }

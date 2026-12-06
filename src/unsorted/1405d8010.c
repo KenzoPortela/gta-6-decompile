@@ -21,7 +21,7 @@ uint64_t sub_1405d8010(uint32_t a1, void *a2, struct s_1405d8010_2 *a3, struct s
     } else {
         v5 = v3;
     }
-    if (__builtin_expect(!!((v4 & 8) != 0 && (*(uint8_t *)(a2 + 12) & 0x40) != 0), 0)) {
+    if ((v4 & 8) != 0 && (*(uint8_t *)(a2 + 12) & 0x40) != 0) {
         v5 = (uint32_t)v5 + (uint32_t)f32_to_i64_trunc(v2 * 4.0f);
     }
     return v5;

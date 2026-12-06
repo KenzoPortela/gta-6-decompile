@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/142a824f0.h"
 
-void sub_142a824f0(void *a1, uint64_t a2)
+void sub_142a824f0(void *a1)
 {
     void *v1;
     uint64_t local_18;
@@ -13,6 +13,6 @@ void sub_142a824f0(void *a1, uint64_t a2)
     v1 = *(ptr_u *)a1;
     local_10 = (uint64_t)local_8;
     local_18 = (uint64_t)local_4;
-    VTCALL(v1, 90)(a1, a2);
+    VTCALL(v1, 90)(a1);
     return;
 }

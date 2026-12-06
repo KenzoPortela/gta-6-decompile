@@ -11,11 +11,12 @@ float sub_14495d3d0(struct s_14495d3d0_0 *a1)
     return *(float_u *)(a1->f0x30_64 + 696);
 }
 
-void sub_14495d3f0(struct s_14495d3f0_0 *a1)
+void *sub_14495d3f0(struct s_14495d3f0_0 *a1)
 {
     struct s_14495d3f0_32 *v1;
     uint64_t v2, v3, v4, v5;
     uint128_t v6;
+    void *v7;
     uint64_t local_10;
 
     v1 = (struct s_14495d3f0_32 *)a1->f0x0_64;
@@ -32,6 +33,7 @@ void sub_14495d3f0(struct s_14495d3f0_0 *a1)
     }
     v6 = sub_14495d3d0(v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v6;
-    return;
+    v7 = (void *)a1->f0x8_64;
+    *(uint32_u *)v7 = v6;
+    return v7;
 }

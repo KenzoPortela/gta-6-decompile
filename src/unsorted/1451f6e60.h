@@ -106,7 +106,7 @@ struct s_140340b60_0;
 struct s_14002cd70_0;
 struct s_14002cd70_0;
 
-void sub_1451f6e60(struct s_140340b60_0 *a1);
+int32_t sub_1451f6e60(struct s_140340b60_0 *a1);
 int32_t sub_1451f6ef0(struct s_1451f6ef0_0 *a1);
 void sub_1451f6f30(struct s_1451f6f30_0 *a1);
 void sub_1451f7060(struct s_1451f7060_0 *a1);

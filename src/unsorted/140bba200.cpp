@@ -30,7 +30,7 @@ int8_t class_14661d8f0::vf4(struct s_14004dc20_0 *a2)
         sub_1453aaed0(&local_19, v1->f0x9c_32);
         v3 = (struct s_140bba200_34 *)sub_144f3aef0(v2->f0x9c_32);
         if (v3 != NULL) {
-            v4 = sub_140bba290(v3->f0xb04_32, ((void *)(v3->f0xb08_64)), local_19);
+            v4 = sub_140bba290(v3->f0xb04_32, v3->f0xb08_64, local_19);
             if ((uint32_t)v4 >= this->f0x18_32) {
                 return 1;
             }

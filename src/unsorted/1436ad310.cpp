@@ -6,7 +6,7 @@
 #include "unsorted/1436a6980.h"
 #include "unsorted/1436ad320.h"
 
-void class_1464b7f40::vf63(struct s_1400016d0_33 *a2)
+int32_t class_1464b7f40::vf63(struct s_1400016d0_33 *a2)
 {
-    this->sub_1436ad320(a2); return;
+    return this->sub_1436ad320(a2);
 }

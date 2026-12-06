@@ -11,63 +11,65 @@
 #include "unsorted/142df0140.h"
 #include "unsorted/1457656c0.h"
 
-uint128_t sub_1414daf60(struct s_1414daf60_0 *a1, struct s_1414daf60_1 *a2)
+void sub_1414daf60(struct s_1414daf60_0 *a1, struct s_1414daf60_1 *a2)
 {
     struct s_1419ceba0_1 *v1;
-    uint128_t v2;
-    int32_t v3;
+    int32_t v2;
+    bool v3;
     uint8_t v4;
-    float v5;
+    uint128_t v5;
+    float v6;
 
-    v1 = (struct s_1419ceba0_1 *)VCALL(a2, 94)(a2,   &v2);
-    v3 = a2->f0x10_32;
-    if (v3 < 161) {
-        if (v3 == 160 || v3 == 39) {
+    v1 = (struct s_1419ceba0_1 *)VCALL(a2, 94)(a2);
+    v2 = a2->f0x10_32;
+    v3 = v2 == 160;
+    if (v2 < 161) {
+        if (v3 || v2 == 39) {
             if (v1 == NULL) {
-                return v2;
+                return;
             }
             if (sub_1406e5ea0(a1->f0xf0_64, a1->f0xf8_16, v1, 0) == 0) {
-                return v2;
+                return;
             }
-            return sub_142df0140(a1, v1);
+            sub_142df0140(a1, v1); return;
         }
-        if (v3 != 41) {
-            return v2;
+        if (v2 != 41) {
+            return;
         }
     } else {
-        if (v3 == 165) {
+        if (v2 == 165) {
             v4 = a2->f0x158_8;
             if (v1 != NULL) {
                 if (sub_1406e5ea0(a1->f0xf0_64, a1->f0xf8_16, v1, 0) != 0) {
-                    ((void (*)(FD_ANYARGS))sub_142df0300)(a1, v1, v4,   &v2);
+                    sub_142df0300(a1, v1, v4, 0);
                 }
             }
             if (v4 != 0) {
-                return v2;
+                return;
             }
             if ((uint8_t)sub_1414db0f0(a1->f0x214_32, a1->f0x48e_8) == 0) {
-                return v2;
+                return;
             }
-            ((void (*)(FD_ANYARGS))sub_1414db100)(a1,   &v2);
-            if (!(as_f32((uint32_t)v2) >= 0.0f)) {
-                return v2;
+            sub_1414db100(a1,   &v5);
+            if (!(as_f32((uint32_t)v5) >= 0.0f)) {
+                return;
             }
-            if (a1->f0x3a4_8 != 1 || (v5 = a1->f0x39c_f32, as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v5 == 0.0f), u128(0xbf800000bf800000, 0xbf800000bf800000), (uint128_t)as_u32((a1->f0x390_f32 - a1->f0x398_f32) / v5))) > as_f32((uint32_t)v2))) {
-                return sub_1457656c0((void *)a1 + 912, v2);
+            if (a1->f0x3a4_8 != 1 || (v6 = a1->f0x39c_f32, as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v6 == 0.0f), u128(0xbf800000bf800000, 0xbf800000bf800000), (uint128_t)as_u32((a1->f0x390_f32 - a1->f0x398_f32) / v6))) > as_f32((uint32_t)v5))) {
+                sub_1457656c0((void *)a1 + 912, v5); return;
             }
-            return v2;
+            return;
         }
-        if (v3 != 161) {
-            return v2;
+        if (v2 != 161) {
+            return;
         }
     }
     if (v1 == NULL) {
-        return v2;
+        return;
     }
     if (sub_1406e5ea0(a1->f0xf0_64, a1->f0xf8_16, v1, 0) == 0) {
-        return v2;
+        return;
     }
-    return sub_142df0220(a1, v1);
+    sub_142df0220(a1, v1); return;
 }
 
 int8_t sub_1414db0f0(uint32_t a1, uint8_t a2)

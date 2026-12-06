@@ -23,25 +23,21 @@ void sub_14193d200(struct s_14193d200_0 *a1, struct s_144e25a70_0 *a2, uint16_t 
     return;
 }
 
-uint64_t sub_14193d280(struct s_14193d280_0 *a1, uint16_t a2, float a3)
+void sub_14193d280(struct s_14193d280_0 *a1, uint16_t a2, float a3)
 {
     void *v1, *v2;
-    uint64_t v3;
-    struct s_14193d280_34 *v4;
-    float v5, v6;
+    struct s_14193d280_34 *v3;
+    float v4, v5;
 
     v1 = *(ptr_u *)(sub_144e25990(*(uint32_u *)(a1->f0x10_64 + 156)) + 24);
     VCALL(v1, 124)(v1);
     v2 = (void *)a1->f0x20_64;
-    v3 = a2;
-    if (*(int32_u *)(v2 + v3 * 72 + 4) < 0) {
-        v4 = (struct s_14193d280_34 *)(v3 * 9);
-    } else {
-        v4 = (struct s_14193d280_34 *)sub_140682120(v2, a2);
-        v5 = v4->f0x3c_f32;
-        v6 = v4->f0x40_f32;
-        v4->f0x2b_8 = 0;
-        v4->f0x38_f32 = f32_fma(v5 - v6, a3, v6);
+    if (*(int32_u *)(v2 + (uint64_t)a2 * 72 + 4) >= 0) {
+        v3 = (struct s_14193d280_34 *)sub_140682120(v2, a2);
+        v4 = v3->f0x3c_f32;
+        v5 = v3->f0x40_f32;
+        v3->f0x2b_8 = 0;
+        v3->f0x38_f32 = f32_fma(v4 - v5, a3, v5);
     }
-    return (uint64_t)v4;
+    return;
 }

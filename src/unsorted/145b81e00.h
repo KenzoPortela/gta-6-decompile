@@ -97,12 +97,12 @@ extern v256_t g_1476b8780;
 extern v256_t g_1476b87a0;
 
 void sub_145b81e00(void);
-int32_t sub_145b81fb0(void);
-int32_t sub_145b82010(void);
+void sub_145b81fb0(void);
+void sub_145b82010(void);
 void sub_145b82110(void);
-double sub_145b82230(void);
+void sub_145b82230(void);
 void sub_145b82250(void);
-int32_t sub_145b82310(void);
+void sub_145b82310(void);
 
 #ifdef __cplusplus
 }

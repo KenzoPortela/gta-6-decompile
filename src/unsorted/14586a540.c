@@ -205,13 +205,12 @@ void sub_14586a8e0(void)
     ((fn_t)*(uint64_u *)(*(uint64_u *)&g_149e3e078 + 8))(&g_149e3e078); return;
 }
 
-void sub_14586a980(struct s_141b66df0_0 *a1)
+uint64_t sub_14586a980(struct s_141b66df0_0 *a1)
 {
-    sub_141b66df0(a1, 0, 18, 1.0f, 0);
-    return;
+    return sub_141b66df0(a1, 0, 18, 1.0f, 0);
 }
 
-void sub_14586a9b0(struct s_141b66df0_0 *a1)
+uint64_t sub_14586a9b0(struct s_141b66df0_0 *a1)
 {
     sub_141b66df0(a1, 0, 8, 100.0f, 0x4040);
     sub_141b66df0(a1, 0, 9, 1.0f, 32);
@@ -221,8 +220,7 @@ void sub_14586a9b0(struct s_141b66df0_0 *a1)
     sub_141b66df0(a1, 5, 8, 1.0f, 0x4012);
     sub_141b66df0(a1, 5, 13, 1.0f, 8);
     sub_141b66df0(a1, 20, 10, 1.0f, 128);
-    sub_141b66df0(a1, 13, 8, 1.0f, 0x4050);
-    return;
+    return sub_141b66df0(a1, 13, 8, 1.0f, 0x4050);
 }
 
 struct s_14586aaf0_0 *sub_14586aaf0(struct s_14586aaf0_0 *a1)
@@ -304,14 +302,14 @@ struct s_14586ac30_0 *sub_14586ac30(struct s_14586ac30_0 *a1)
     return a1;
 }
 
-void sub_14586acf0(struct s_141b66df0_0 *a1)
+uint64_t sub_14586acf0(struct s_141b66df0_0 *a1)
 {
     sub_141b66df0(a1, 0, 9, 1.0f, 32);
     sub_141b66df0(a1, 0, 15, 1.0f, 2048);
     sub_141b66df0(a1, 0, 10, 2.0f, 192);
     sub_141b66df0(a1, 0, 14, 0.75f, 1024);
     sub_141b66df0(a1, 0, 8, 100.0f, 0x4040);
-    sub_14586b260(a1);
+    sub_14586b260(a1, 0, 8);
     sub_141b66df0(a1, 4, 11, 1.0f, 256);
     sub_141b66df0(a1, 4, 29, 1.0f, 0x20000);
     sub_141b66df0(a1, 4, 24, 1.0f, 0x10000);
@@ -348,8 +346,7 @@ void sub_14586acf0(struct s_141b66df0_0 *a1)
     sub_141b66df0(a1, 20, 10, 1.0f, 128);
     sub_141b66df0(a1, 20, 16, 9.0f, 4160);
     sub_141b66df0(a1, 20, 17, 1.0f, 8192);
-    sub_141b66df0(a1, 20, 14, 0.75f, 1024);
-    return;
+    return sub_141b66df0(a1, 20, 14, 0.75f, 1024);
 }
 
 void sub_14586b260(struct s_14586b260_0 *a1)
@@ -505,8 +502,8 @@ struct s_14586b410_0 *sub_14586b410(struct s_14586b410_0 *a1)
         for (;;) {
             sub_144fdb1c0(v1, 0);
             v2 = v2 + 1;
-            if (v2 >= a1->f0x8_32) break;
             v1 = (void *)v1 + 16;
+            if (v2 >= a1->f0x8_32) break;
         }
     }
     a1->f0x8_32 = 0;

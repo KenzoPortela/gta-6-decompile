@@ -4,7 +4,9 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
-void sub_1433dc380(void);
+struct class_1463fe9b0;
+
+struct class_1463fe9b0 *sub_1433dc380(void);
 
 #ifdef __cplusplus
 }

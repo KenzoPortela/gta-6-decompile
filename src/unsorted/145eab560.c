@@ -5,7 +5,7 @@
 #include "unsorted/140b0bec0.h"
 #include "unsorted/142370940.h"
 
-float sub_145eab560(struct s_145eab560_0 *a1, float a2)
+void sub_145eab560(struct s_145eab560_0 *a1, float a2)
 {
     float v1, v2, v3, v4, v5, v6;
 
@@ -21,5 +21,5 @@ float sub_145eab560(struct s_145eab560_0 *a1, float a2)
     *(float_u *)&g_14ab463e4 = f32_fma(a2, a1->f0x10_f32 - v5, v5);
     v6 = *(float_u *)&g_14ab463e8;
     *(float_u *)&g_14ab463e8 = f32_fma(a2, a1->f0x14_f32 - v6, v6);
-    return v6;
+    return;
 }

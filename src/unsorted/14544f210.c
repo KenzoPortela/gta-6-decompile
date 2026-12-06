@@ -33,8 +33,8 @@ uint64_t sub_14544f210(struct s_14544f210_0 *a1)
             }
             v1 = (int32_t)a1->f0x8c_32;
             v3 = v3 + 1;
-            if (v3 >= (int64_t)v1) break;
             v2 = v2 + 136;
+            if (v3 >= (int64_t)v1) break;
         }
     }
     if (a1->f0x320_8 == 0) {

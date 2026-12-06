@@ -26,7 +26,8 @@ void sub_14110f960(void *a1, uint8_t a2)
             v8 = *(ptr_u *)&g_14abbe2e8;
             v9 = v7 & 0x1ffff;
             v10 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2));
-            if ((~v10 & v8->f0x30_32) != 0 || (v10 & 0x7fe0000) != (v7 & 0xfffe0000)) goto continue_b7;
+            if ((~v10 & v8->f0x30_32) != 0) goto continue_b7;
+            if ((v10 & 0x7fe0000) != (v7 & 0xfffe0000)) goto continue_b7;
             v11 = (void *)v8->f0x0_64;
             if (v11 != NULL) {
                 sub_14006cfb0(v11 + v9 * v8->f0x8_32, v1, 0);
@@ -51,11 +52,14 @@ void sub_14110f960(void *a1, uint8_t a2)
             v18 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v16 >> 17) & 0x1f) << 3));
             if (v18 != NULL) {
                 v19 = *(uint32_u *)(v18->f0x28_64 + (v17 << 2));
-                if (((v19 >> 17) & 0x3ff) == v16 >> 22 && (v20 = v18->f0x30_32, (v19 & v20) == v20)) {
-                    v21 = (void *)v18->f0x0_64;
-                    if (v21 != NULL) {
-                        sub_14006cfb0(v21 + (uint32_t)v17 * v18->f0x8_32, v1, 0);
-                        v15 = *(uint32_u *)v12;
+                if (((v19 >> 17) & 0x3ff) == v16 >> 22) {
+                    v20 = v18->f0x30_32;
+                    if ((v19 & v20) == v20) {
+                        v21 = (void *)v18->f0x0_64;
+                        if (v21 != NULL) {
+                            sub_14006cfb0(v21 + (uint32_t)v17 * v18->f0x8_32, v1, 0);
+                            v15 = *(uint32_u *)v12;
+                        }
                     }
                 }
             }

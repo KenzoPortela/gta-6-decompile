@@ -2,8 +2,10 @@
 #include "imports.h"
 #include "unsorted/140549460.h"
 
-void sub_140549460(struct s_140549460_0 *a1)
+void *sub_140549460(struct s_140549460_0 *a1)
 {
+    void *v1;
+
     a1->f0x8_32 = 0;
     a1->f0xce_8 = 0;
     *(v256_u *)((void *)a1 + 16) = v256(0, 0, 0, 0);
@@ -24,7 +26,7 @@ void sub_140549460(struct s_140549460_0 *a1)
     *(v256_u *)((void *)a1 + 208) = v256(0, 0, 0, 0);
     a1->f0x130_16 = 0;
     *(v256_u *)((void *)a1 + 272) = v256(0, 0, 0, 0);
-    memset((void *)a1 + 960, 0, 544);
+    v1 = (void *)memset((void *)a1 + 960, 0, 544);
     *(uint128_u *)((void *)a1 + 1516) = 0;
     a1->f0x5fc_64 = 0x3f8000003d4ccccd;
     a1->f0x604_16 = 0;
@@ -32,5 +34,5 @@ void sub_140549460(struct s_140549460_0 *a1)
     a1->f0x608_64 = 0;
     a1->f0x60d_64 = 0;
     *(v256_u *)((void *)a1 + 1568) = v256(0, 0, 0, 0);
-    return;
+    return v1;
 }

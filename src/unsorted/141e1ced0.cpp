@@ -17,7 +17,6 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/1455deb88.h"
 #include "unsorted/145b1a6e0.h"
-uint64_t g_146842880(FD_ANYARGS);
 
 void sub_141e1ced0(void)
 {
@@ -33,7 +32,7 @@ void sub_141e1ced0(void)
     *(v256_u *)&g_1471bf9b0 = v3;
     *(v256_u *)&g_1471bf9d0 = v4;
     if (v1 == 1) {
-        if ((uint8_t)sub_1422103b0(&g_146842880) != 0) {
+        if ((uint8_t)sub_1422103b0(&g_146842880, 80)   != 0) {
             *(uint64_u *)&g_1471bf9e8 = *(uint64_u *)&g_1471bf9e8 + 0xfffffffff2400000;
             *(uint128_t *)&g_1471bf9d0 = v_add64x2(*(uint128_t *)&g_1471bf9d0, u128(0x14f00000, 0xfffffffff8d00000));
         }
@@ -58,12 +57,15 @@ void sub_141e1cf60(void)
     }
     *(uint8_t *)&g_1471bf9f8 = 1;
     v1 = (uint32_t)sub_1455deb88();
-    if (v1 > 8 || !(((uint32_t)450 >> (v1 & 0x1f)) & 1)) {
+    if (v1 > 8) {
+        __trap("bp");
+    }
+    if (!(((uint32_t)450 >> (v1 & 0x1f)) & 1)) {
         __trap("bp");
     }
     *(v256_u *)local_68 = v256(0, 0, 0, 0);
-    v2 = ((uint64_t)((uint8_t)sub_140075140() ^ 1) | 2) << 33;
-    *(uint32_u *)&local_68[4] = (uint32_t)sub_144da2350(((void *)(((uint32_t)(v2 >> 12) + 0x3fffff) >> 22))) + 2;
+    v2 = ((uint64_t)((uint8_t)sub_140075140(194)   ^ 1) | 2) << 33;
+    *(uint32_u *)&local_68[4] = (uint32_t)sub_144da2350(((uint32_t)(v2 >> 12) + 0x3fffff) >> 22) + 2;
     if ((int32_t)D3D12ConfigureVirtualMemoryX(local_68)   <= -1) {
         __trap("bp");
     }
@@ -97,7 +99,7 @@ void sub_141e1cf60(void)
     do {
         ((struct class_146187c20 *)((struct class_146187c20 *)v5))->ctor();
         v8 = *(uint64_u *)(g_1471bf9b0 + v6);
-        v5->vt = ((struct class_146188a00_vtbl *)((void *)&g_146188a00));
+        v5->vt = (void *)&g_146188a00;
         if (v8 == 0) {
             if (v6 != 24) {
                 *(ptr_u *)(g_14aad45b8 + v6) = v5;
@@ -174,9 +176,9 @@ void sub_141e1cf60(void)
                 }
                 v14->f0x0_64 = v15;
                 v14->f0x8_64 = v8;
-                ((struct class_1461883a0 *)((struct class_1461883a0 *)&g_1471c2808))->ctor(v8, v15, 0x20000, ((uint64_t)(&g_1471c28b0)));
+                ((struct class_1461883a0 *)((struct class_1461883a0 *)&g_1471c2808))->ctor(v8, v15, 0x20000, &g_1471c28b0);
                 v16 = (struct class_146188a00 *)&g_1471c2808;
-                sub_141cff250(((struct class_146187d60 *)(v16)));
+                sub_141cff250(v16);
                 *(ptr_u *)(g_14aad45b8 + v6) = v16;
                 goto continue_b60;
             case 4:
@@ -242,17 +244,17 @@ void sub_141e1cf60(void)
                 v19->f0x8_64 = v8;
                 v21 = (struct class_146188a00 *)&g_1474438b0;
                 ((struct class_146187fe0 *)((struct class_146187fe0 *)v21))->ctor(v20, v8);
-                sub_141cff250(((struct class_146187d60 *)(v21)));
+                sub_141cff250(v21);
                 *(ptr_u *)(g_14aad45b8 + v6) = v21;
                 goto continue_b60;
             default:
                 __unreachable();
             }
-            sub_141cff250(((struct class_146187d60 *)(v12)));
+            sub_141cff250(v12);
             *(ptr_u *)(g_14aad45b8 + v6) = v12;
         }
     continue_b60:
-        v5 = ((struct class_146188a00 *)(((char *)((void *)v5)) + 32));
+        v5 = (void *)v5 + 32;
         v6 = v6 + 8;
         v7 = v7 + 1;
     } while (v6 != 72);

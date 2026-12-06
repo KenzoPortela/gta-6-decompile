@@ -8,15 +8,15 @@
 #include "unsorted/14493fec0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14493fd50(void)
+void *sub_14493fd50(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(492);
+    v1 = (void *)sub_144d9c160(492, 4);
     if (v1 != NULL) {
         sub_14493fd90(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_14493fd80(uint64_t a1, void *a2)

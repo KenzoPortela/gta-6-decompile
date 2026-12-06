@@ -3,12 +3,12 @@
 #include "unsorted/140fe71a0.h"
 #include "unsorted/14005b720.h"
 
-uint128_t sub_140fe71a0(struct s_140fe71a0_0 *a1, uint8_t a2, void *a3, void *a4)
+void sub_140fe71a0(struct s_140fe71a0_0 *a1, uint8_t a2, void *a3, void *a4)
 {
     void *v1, *v3;
-    uint128_t v2, v4, v5, v6;
+    uint128_t v2, v4, v5;
 
-    if (__builtin_expect(!!((a1->f0x26e_8 & 2) != 0), 0)) {
+    if ((a1->f0x26e_8 & 2) != 0) {
         v1 = *(ptr_u *)((void *)a1 + ((uint64_t)a2 << 3) + 784);
         v2 = *(uint128_t *)(v1 + 48);
         v3 = v1 + 224;
@@ -19,7 +19,6 @@ uint128_t sub_140fe71a0(struct s_140fe71a0_0 *a1, uint8_t a2, void *a3, void *a4
         v3 = (void *)a1 + 256;
     }
     *(uint128_t *)a3 = v5;
-    v6 = *(uint128_t *)v3;
-    *(uint128_t *)a4 = v6;
-    return v6;
+    *(uint128_t *)a4 = *(uint128_t *)v3;
+    return;
 }

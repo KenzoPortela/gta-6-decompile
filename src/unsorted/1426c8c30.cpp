@@ -15,7 +15,7 @@ int32_t class_146265ec0::vf117(struct s_1400016d0_33 *a2)
     if (v2 == 0x1ffff) {
         return sub_14060c420(this, a2);
     }
-    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
+    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
         return sub_14060c420(this, a2);
     }

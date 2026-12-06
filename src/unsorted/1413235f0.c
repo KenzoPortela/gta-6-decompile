@@ -6,8 +6,8 @@
 #include "unsorted/14001a900.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/140069d60.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/14014ede0.h"
-#include "unsorted/1401774e0.h"
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/1403495d0.h"
 #include "unsorted/140624d20.h"
@@ -49,7 +49,7 @@ void *sub_1413235f0(struct s_141323730_0 *a1, uint32_t a2, void *a3)
     v1 = *(uint64_t __seg_gs *)0x58;
     v2 = *(ptr_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
     if (v2->f0x8_8 == 0) {
-        ((void (*)(FD_ANYARGS))sub_1455db994)(  &v2);
+        sub_1455db994(  &v2);
         v1 = __clobbered_rcx;
     }
     *(uint32_u *)&local_54[24] = 1;
@@ -126,7 +126,7 @@ uint64_t sub_141323730(struct s_141323730_0 *a1, struct s_141323950_1 *a2)
         return sub_141323920(a1, a2);
     }
     v4 = a1->f0x9c_32;
-    v5 = (struct s_141323730_32 *)sub_144da10f0(v4);
+    v5 = (struct s_141323730_32 *)sub_144da10f0(v4, 112);
     if (v5 != NULL) {
         v6 = (struct s_145311de0_0 *)sub_144f3ea40(v5->f0x650_64, 398);
         if (v6 == NULL) {
@@ -144,7 +144,9 @@ uint64_t sub_141323730(struct s_141323730_0 *a1, struct s_141323950_1 *a2)
                 v13 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3));
                 if (v13 == NULL) goto L_b16;
                 v14 = *(uint32_u *)(v13->f0x28_64 + (v12 << 2));
-                if (((v14 >> 17) & 0x3ff) != v11 >> 22 || (v15 = v13->f0x30_32, (v14 & v15) != v15)) goto L_b16;
+                if (((v14 >> 17) & 0x3ff) != v11 >> 22) goto L_b16;
+                v15 = v13->f0x30_32;
+                if ((v14 & v15) != v15) goto L_b16;
                 v16 = (uint32_t)v12 * v13->f0x8_32 + v13->f0x0_64;
                 break;
             continue_141323851:

@@ -14,7 +14,7 @@ void sub_142073440(struct s_142073440_0 *a1)
     struct s_142073440_32 *v1;
     uint16_t v2;
     struct s_142073440_33 *v3;
-    uint64_t v4;
+    uint64_t v4, v6;
     struct s_142073440_34 *v5;
     uint32_t local_34;
 
@@ -39,9 +39,10 @@ void sub_142073440(struct s_142073440_0 *a1)
                 sub_143a8c350(a1, v5, v3);
             }
         }
-        if (v4 == 12) break;
         v3 = (void *)v3 + 12;
-        v4 = v4 - 12;
+        v6 = v4 - 12;
+        if (v4 == 12) break;
+        v4 = v6;
     }
     return;
 }

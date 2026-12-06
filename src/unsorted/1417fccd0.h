@@ -13,7 +13,7 @@ struct class_1465ab260;
 extern const uint8_t g_1465ab260[];
 
 uint64_t class_1465abb40__vf1(uint64_t a1, uint64_t a2);
-int32_t sub_1417fd0c0(struct class_1465ab260 *a1);
+void sub_1417fd0c0(struct class_1465ab260 *a1);
 void sub_1417fd0f0(struct class_1465ab260 *a1);
 
 #ifdef __cplusplus

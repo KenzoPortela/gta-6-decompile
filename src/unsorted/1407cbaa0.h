@@ -129,11 +129,11 @@ extern uint32_t g_149954fa4;
 extern uint64_t g_149954fa8;
 
 uint64_t sub_1407cbaa0(void *a1, uint64_t a2, uint32_t a3, struct class_1465431d0 *a4);
-void sub_1407cbcd0(struct s_1407cbcd0_0 *a1, uint64_t a2, struct s_1407cbcd0_2 *a3);
+uint64_t sub_1407cbcd0(struct s_1407cbcd0_0 *a1, uint64_t a2, struct s_1407cbcd0_2 *a3);
 void sub_1407cbdc0(struct s_1407cbdc0_0 *a1, uint64_t a2);
 void sub_1407cbe10(struct s_1407cbe10_0 *a1, uint64_t a2);
 void sub_1407cbe60(uint32_t a1);
-uint128_t sub_1407cc4a0(struct s_1407cc4a0_0 *a1);
+void sub_1407cc4a0(struct s_1407cc4a0_0 *a1);
 struct s_1407cc4d0_0 *sub_1407cc4d0(struct s_1407cc4d0_0 *a1);
 
 #ifdef __cplusplus

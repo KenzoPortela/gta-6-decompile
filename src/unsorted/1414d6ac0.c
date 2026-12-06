@@ -26,9 +26,9 @@ void sub_1414d6b20(void *a1, uint32_t a2, void *a3, struct s_144e6e530_1 *a4, ui
 {
     void *v1;
     uint32_t v2;
-    uint64_t v3;
-    struct s_1414d6b20_32 *v4;
-    struct class_146600350 *v5;
+    uint64_t v3, v4;
+    struct s_1414d6b20_32 *v5;
+    struct class_146600350 *v6;
 
     v1 = (void *)a5;
     if (a2 == 0) {
@@ -36,23 +36,24 @@ void sub_1414d6b20(void *a1, uint32_t a2, void *a3, struct s_144e6e530_1 *a4, ui
         *(uint32_u *)a1 = v2;
         return;
     }
-    v3 = 0;
+    v3 = (uint64_t)a2 << 3;
+    v4 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(a3 + v3);
-        v5 = (struct class_146600350 *)v4->f0x18_64;
-        if (v5 == NULL) break;
-        if ((uint8_t)sub_14519fae0(v5, a4) != 0) break;
-        v3 = v3 + 8;
-        if ((uint64_t)a2 << 3 == v3) {
+        v5 = *(ptr_u *)(a3 + v4);
+        v6 = (struct class_146600350 *)v5->f0x18_64;
+        if (v6 == NULL) break;
+        if ((uint8_t)sub_14519fae0(v6, a4) != 0) break;
+        v4 = v4 + 8;
+        if (v3 == v4) {
             v2 = 0;
             *(uint32_u *)a1 = v2;
             return;
         }
     }
     if (v1 != NULL) {
-        *(ptr_u *)v1 = v4;
+        *(ptr_u *)v1 = v5;
     }
-    v2 = v4->f0x8_32;
+    v2 = v5->f0x8_32;
     *(uint32_u *)a1 = v2;
     return;
 }

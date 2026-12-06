@@ -6,7 +6,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1463ff310::vf6()
+struct class_1463ff310 *class_1463ff310::vf6()
 {
     struct class_1463ff310 *v1;
 
@@ -14,12 +14,12 @@ void class_1463ff310::vf6()
     if (v1 != NULL) {
         ((struct class_1463ff310 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 struct class_1463ff310 *class_1463ff310::ctor(struct class_1463ff310 *a2)
 {
-    this->vt = ((struct class_1463ff310_vtbl *)((void *)&g_1463ff310));
+    this->vt = (void *)&g_1463ff310;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

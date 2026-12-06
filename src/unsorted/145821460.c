@@ -3,8 +3,9 @@
 #include "unsorted/145821460.h"
 #include "unsorted/141928f80.h"
 
-int32_t sub_145821460(struct s_145821460_0 *a1, uint64_t a2)
+int32_t sub_145821460(struct s_145821460_0 *a1)
 {
+    uint64_t rdx;
     uint32_t v1;
     uint64_t v2, v3;
 
@@ -19,6 +20,6 @@ int32_t sub_145821460(struct s_145821460_0 *a1, uint64_t a2)
     } else {
         v2 = 1;
     }
-    v3 = VCALL(a1, 34)(a1, a2, 0);
+    v3 = VCALL(a1, 34)(a1, rdx, 0);
     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & (((uint8_t)v3 ^ 1) | (a1->f0x10_32 == 56)));
 }

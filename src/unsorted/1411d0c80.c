@@ -28,7 +28,7 @@ void sub_1411d0c80(struct s_1411d0c80_0 *a1)
     if (v3 != NULL) {
         v4 = (struct s_1411d0c80_34 *)sub_144fce000(v3->f0x14_32);
         if (v4 != NULL) {
-            if ((uint8_t)VCALL(v4, 3)(v4)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 3))(v4)   != 0) {
                 v5 = (struct class_14631d910 *)a1->f0x18_64;
                 local_14 = 0x3ed4a537;
                 v6 = v5->vt->vf13(v5, &local_14, 0);

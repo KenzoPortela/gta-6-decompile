@@ -13,5 +13,5 @@ uint64_t sub_143c8b290(uint32_t a1, uint8_t a2)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_143c8b2c0)(v1, a2);
+    return sub_143c8b2c0(v1, a2);
 }

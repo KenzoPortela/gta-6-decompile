@@ -47,7 +47,7 @@ uint64_t sub_145a6f2b0(struct s_145a6f2b0_0 *a1)
             }
         } else {
             v6 = (struct s_141cffc10_0 *)a1->f0xf8_64;
-            sub_141cffc10(v6, &local_1c, sub_144de7c70(v1->f0x2a78_32));
+            sub_141cffc10(v6, &local_1c, sub_144de7c70(v1->f0x2a78_32, 255));
             v7 = local_1c;
             if (v7 == 0) {
                 return 0;

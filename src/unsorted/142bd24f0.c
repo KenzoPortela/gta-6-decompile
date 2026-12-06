@@ -50,9 +50,9 @@ L_b5:
 
 void sub_142bd2570(uint8_t a1)
 {
-    uint64_t v1, v3, v4, v5, v6, v8, v9, v10;
+    uint64_t v1, v3, v4, v5, v6, v7, v9, v10, v11;
     uint32_t v2;
-    uint8_t v7, v11;
+    uint8_t v8, v12;
 
     if (*(uint8_t *)&g_14abbe2e0 == 0) {
         if ((uint8_t)sub_144f7b6a0() == 0) {
@@ -75,31 +75,31 @@ L_b5:
     for (;;) {
         v4 = v3 * 176;
         if ((uint8_t)sub_144e3e3b0(*(uint32_u *)(g_147be0418 + v4), *(uint8_t *)(g_147be0423 + v4)) == 0) goto continue_b17;
-        v5 = v4 + (uint64_t)g_147be041c;
-        *(uint16_u *)(g_147be041e + v4) = *(uint16_u *)v5;
-        v6 = v4 + (uint64_t)g_147be0420;
-        if (*(uint8_t *)v6 == 0) goto continue_b17;
-        v7 = 0;
+        v5 = v4 + (uint64_t)&g_147be0378;
+        v6 = v4 + (uint64_t)g_147be041c;
+        *(uint16_u *)(g_147be041e + v4) = *(uint16_u *)v6;
+        v7 = v4 + (uint64_t)g_147be0420;
+        if (*(uint8_t *)v7 == 0) goto continue_b17;
         v8 = 0;
+        v9 = 0;
         for (;;) {
-            if ((v7 & 1) == 0) {
-                v9 = v8 + 1;
-                v10 = *(uint64_u *)&g_147be02c8 + (uint64_t)*(uint32_u *)((void *)&g_147be0378 + v4 + (v8 << 2) + 144) * 20 + 17;
-                v11 = *(uint8_t *)v10;
-                *(uint8_t *)v10 = 0;
-                if (v9 >= *(uint8_t *)v6) {
-                    if ((v11 & 1) == 0) goto continue_b17;
+            if ((v8 & 1) == 0) {
+                v10 = v9 + 1;
+                v11 = *(uint64_u *)&g_147be02c8 + (uint64_t)*(uint32_u *)(v5 + (v9 << 2) + 144) * 20 + 17;
+                v12 = atomic_xchg8(v11, 0);
+                if (v10 >= *(uint8_t *)v7) {
+                    if ((v12 & 1) == 0) goto continue_b17;
                     break;
                 }
-                v7 = v11;
-                v8 = v9;
+                v8 = v12;
+                v9 = v10;
             } else {
-                v8 = v8 + 1;
-                if (v8 >= *(uint8_t *)v6) break;
-                v7 = 1;
+                v9 = v9 + 1;
+                if (v9 >= *(uint8_t *)v7) break;
+                v8 = 1;
             }
         }
-        *(uint16_u *)v5 = 0;
+        *(uint16_u *)v6 = 0;
     continue_b17:
         if (v3 == 1279) {
             return;

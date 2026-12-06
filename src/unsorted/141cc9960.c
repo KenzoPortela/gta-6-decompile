@@ -79,14 +79,14 @@ void sub_141cc9960(struct s_141cc9960_0 *a1)
         a1->f0x18_32 = 20;
         return;
     case 1: case 6:
-        sub_141cc99c0(a1); return;
+        sub_141cc99c0(a1, 92); return;
     case 2: case 3:
         break;
     case 7:
         a1->f0x18_32 = 14;
         return;
     case 8: case 9: case 10:
-        sub_1424649c0(a1); return;
+        sub_1424649c0(a1, 92); return;
     case 11: case 12: case 13:
         a1->f0x18_32 = 22;
         return;

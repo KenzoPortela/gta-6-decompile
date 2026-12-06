@@ -28,13 +28,10 @@ int32_t sub_145266070(uint64_t a1)
     return (uint8_t)a1 < 7 ? (uint32_t)(uint8_t)(a1 - 1) : 255;
 }
 
-int8_t sub_145266090(void *a1, void *a2)
+void sub_145266090(void *a1, void *a2)
 {
-    uint8_t v1;
-
     *(uint8_t *)a1 = *(uint8_t *)a2;
-    v1 = *(uint8_t *)(a2 + 1);
-    *(uint8_t *)(a1 + 1) = v1;
+    *(uint8_t *)(a1 + 1) = *(uint8_t *)(a2 + 1);
     *(uint8_t *)(a1 + 2) = 2;
-    return v1;
+    return;
 }

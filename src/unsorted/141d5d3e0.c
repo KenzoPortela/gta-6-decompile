@@ -27,7 +27,7 @@ void sub_141d5d3e0(struct s_141d5d3e0_0 *a1)
         }
     }
     if ((uint8_t)class_1462e6510__vf107((struct class_1462e6510 *)a1) == 0) {
-        if ((uint8_t)VCALL(a1, 108)(a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 108))(a1)   != 0) {
             v3 = (void *)sub_1450bb780(a1->f0x9c_32);
             VCALL(v3, 59)(v3, 1, 2, 0); return;
         }

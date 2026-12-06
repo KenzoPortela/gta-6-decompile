@@ -21,21 +21,21 @@ struct s_14405dd00_0 *sub_14405dd00(struct s_14405dd00_0 *a1, struct s_14405dd00
     }
     switch ((uint64_t)v1) {
     case 0:
-        sub_144ec6720();
-        a1->f0x8_64 = sub_141d86b50(a2, ((uint64_t)(a3)));
+        sub_144ec6720(144);
+        a1->f0x8_64 = sub_141d86b50(a2, a3);
         sub_144ec6670();
         return a1;
     case 1:
-        v2 = ((struct class_14659e800 *)(((char *)((void *)a1)) + 16));
-        ((struct class_14659e800 *)(v2))->ctor(((struct class_14659e730 *)(a2->f0x10_64)), ((struct class_1465a13c0 *)(a2->f0x18_64)), a3);
+        v2 = (void *)a1 + 16;
+        ((struct class_14659e800 *)(v2))->ctor(a2->f0x10_64, a2->f0x18_64, a3);
         break;
     case 2:
-        v2 = ((struct class_14659e800 *)(((char *)((void *)a1)) + 16));
-        ((struct class_14659e8a0 *)((struct class_14659e8a0 *)v2))->ctor(((struct class_14659e730 *)(a2->f0x10_64)), ((struct class_14659e700 *)(a2->f0x18_64)), a3);
+        v2 = (void *)a1 + 16;
+        ((struct class_14659e8a0 *)((struct class_14659e8a0 *)v2))->ctor(a2->f0x10_64, a2->f0x18_64, a3);
         break;
     case 3:
-        v2 = ((struct class_14659e800 *)(((char *)((void *)a1)) + 16));
-        ((struct class_14659e940 *)((struct class_14659e940 *)v2))->ctor(((struct class_14659e730 *)(a2->f0x10_64)), ((struct class_14659e700 *)(a2->f0x18_64)), a3);
+        v2 = (void *)a1 + 16;
+        ((struct class_14659e940 *)((struct class_14659e940 *)v2))->ctor(a2->f0x10_64, a2->f0x18_64, a3);
         break;
     default:
         __unreachable();

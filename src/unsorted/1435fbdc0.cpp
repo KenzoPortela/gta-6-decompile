@@ -18,7 +18,7 @@ int32_t class_146472900::vf1()
     for (;;) {
         v3 = *(ptr_u *)(this->f0x8_64 + (v2 << 3));
         if (v3 == NULL) break;
-        if ((uint8_t)VCALL(v3, 1)(v3)   == 0) break;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3)   == 0) break;
         v2 = v2 + 1;
         if (v2 >= this->f0x10_16) {
             return v1;

@@ -9,9 +9,9 @@
 struct s_141abbfd0_0 *sub_141abbfd0(struct s_141abbfd0_0 *a1, struct s_141abbfd0_1 *a2)
 {
     uint16_t v1, v2, v3, v4;
-    uint64_t v5, v6, v7, v8, v11;
-    void *v9, *v10, *v12, *v15;
-    v256_t v13, v14;
+    uint64_t v5, v6, v7, v8, v11, v12;
+    void *v9, *v10, *v13, *v16;
+    v256_t v14, v15;
 
     if ((void *)a1 == a2) {
         return a1;
@@ -56,17 +56,18 @@ struct s_141abbfd0_0 *sub_141abbfd0(struct s_141abbfd0_0 *a1, struct s_141abbfd0
     }
     if (v4 != 0) {
         v10 = (void *)a2->f0x0_64;
-        v11 = 0;
+        v11 = (uint64_t)((uint32_t)v4 << 4) * 5;
+        v12 = 0;
         do {
-            v12 = v10 + v11;
-            v13 = *(v256_u *)v12;
-            v14 = *(v256_u *)(v12 + 32);
-            v15 = (void *)(v6 + v11);
-            *(v256_u *)(v15 + 48) = *(v256_u *)(v12 + 48);
-            *(v256_u *)(v15 + 32) = v14;
-            *(v256_u *)v15 = v13;
-            v11 = v11 + 80;
-        } while ((uint64_t)((uint32_t)v4 << 4) * 5 != v11);
+            v13 = v10 + v12;
+            v14 = *(v256_u *)v13;
+            v15 = *(v256_u *)(v13 + 32);
+            v16 = (void *)(v6 + v12);
+            *(v256_u *)(v16 + 48) = *(v256_u *)(v13 + 48);
+            *(v256_u *)(v16 + 32) = v15;
+            *(v256_u *)v16 = v14;
+            v12 = v12 + 80;
+        } while (v11 != v12);
     }
     return a1;
 }

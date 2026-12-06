@@ -17,7 +17,7 @@ void class_14663e700::vf19(struct s_140aa0d40_1 *a2, struct s_14041fc70_0 *a3, u
     uint8_t local_31;
     uint64_t local_30;
 
-    v1 = ((struct s_140007de0_32 *)(*(ptr_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 152) + 16) + 536)));
+    v1 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x28_64 + 152) + 16) + 536);
     local_30 = (uint64_t)v1 + 72;
     v1->f0x60_32 = v1->f0x60_32 + 1;
     sub_141126550(a2, &local_31, &local_30);

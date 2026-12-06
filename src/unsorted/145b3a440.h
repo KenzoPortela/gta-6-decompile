@@ -11,7 +11,7 @@ extern "C" {
 struct class_1465ab7b0;
 struct s_14065f9a0_0;
 
-uint64_t sub_145b3a440(struct s_145b3a440_0 *a1, uint32_t a2, uint64_t a3);
+void *sub_145b3a440(struct s_145b3a440_0 *a1, uint32_t a2, struct class_1465ab7b0 *a3);
 struct class_1465ab7b0 *sub_145b3a500(void);
 void sub_145b3a550(void);
 

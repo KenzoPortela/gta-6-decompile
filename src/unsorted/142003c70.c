@@ -21,7 +21,7 @@ struct s_142003c70_0 *sub_142003c70(struct s_142003c70_0 *a1)
     a1->f0xa8_8 = 2;
     *(v256_u *)((void *)a1 + 176) = v1;
     a1->f0xd0_64 = 0x3fc90fdbbfc90fdb;
-    sub_145127760((void *)a1 + 224);
+    sub_145127760((void *)a1 + 224, __noarg);
     a1->f0x110_8 = 0;
     a1->f0x120_8 = 0;
     a1->f0x16b_8 = a1->f0x16b_8 & 0xe0;

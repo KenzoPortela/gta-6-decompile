@@ -21,28 +21,29 @@ int8_t sub_1407b74a0(struct s_1407b74a0_0 *a1)
 
 int8_t sub_1407b74c0(struct s_1407b74c0_0 *a1, struct s_1407b74c0_1 *a2)
 {
-    uint32_t v1, v4;
-    uint64_t v2, v5;
-    struct s_1407b7640_0 *v3;
+    uint32_t v1, v5;
+    uint64_t v2, v3, v6;
+    struct s_1407b7640_0 *v4;
     uint128_t local_38;
 
     v1 = a1->f0x3c_32;
     if (v1 == 0) {
         return 0;
     }
-    v2 = 64;
+    v2 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
+    v3 = 64;
     for (;;) {
-        v3 = (struct s_1407b7640_0 *)sub_14528cc50((void *)a1 + v2);
-        if (v3 == NULL) goto continue_b4;
-        v4 = a2->f0x9c_32;
+        v4 = (struct s_1407b7640_0 *)sub_14528cc50((void *)a1 + v3);
+        if (v4 == NULL) goto continue_b4;
+        v5 = a2->f0x9c_32;
         local_38 = *(uint128_t *)((void *)a2 + 112);
-        v5 = sub_1407b7550(a1, &local_38, v4, v3);
-        if ((uint8_t)v5 != 0) {
+        v6 = sub_1407b7550(a1, &local_38, v5, v4);
+        if ((uint8_t)v6 != 0) {
             return 1;
         }
     continue_b4:
-        if (v2 - (((uint64_t)v1 << 3) + ((uint64_t)v1 << 4)) != 40) {
-            v2 = v2 + 24;
+        if (v3 - v2 != 40) {
+            v3 = v3 + 24;
         } else {
             break;
         }

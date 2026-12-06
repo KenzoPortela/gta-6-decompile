@@ -39,7 +39,7 @@ int32_t class_146617cd0::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
+        v3 = sub_144e6ea00(a2, this->f0x14_32);
         if (v3 == 0) {
             v2 = 0;
         } else {
@@ -52,7 +52,7 @@ int32_t class_146617cd0::vf4(struct s_14004dc20_0 *a2)
                 v7 = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
                 local_178 = v5;
                 sub_144dc3790(&local_178, &local_118);
-                v8 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+                v8 = *(uint128_t *)((void *)v1 + 112);
                 local_188 = v8;
                 sub_144dc3790(&local_188, &local_128);
                 v9 = v_fsub32x4(local_128, local_118);
@@ -77,7 +77,7 @@ int32_t class_146617cd0::vf4(struct s_14004dc20_0 *a2)
                             if (v15 == NULL || (int32_t)v14->f0x14_32 < 1) {
                                 return 0;
                             }
-                            class_1461bf888__ctor_5((struct class_1461bf888 *)local_108);
+                            ((struct class_1461bf888 *)((struct class_1461bf888 *)local_108))->ctor_5();
                             if ((uint8_t)sub_145156580(v15->f0x26f0_32, (__clobbered_rdx & 0xffffffffffffff00) | v15->f0x2760_8, *(uint32_u *)&local_108[64], *(uint32_u *)&local_108[88]) == 0) {
                                 return 0;
                             }
@@ -85,7 +85,7 @@ int32_t class_146617cd0::vf4(struct s_14004dc20_0 *a2)
                             local_148 = v_shuffle32x4((uint128_t)as_u32(v12), (uint128_t)as_u32(v12), 0, 0, 0, 0);
                             local_198 = v8;
                             sub_144dc3790(&local_198, local_158);
-                            if ((uint8_t)sub_1453110b0(v14, local_158, &local_148, local_108, ((uint64_t)(local_138)), ((uint64_t)(local_1ac)), 0, 0xffffffff, 0, 0, 0, 0, 0, 0) == 0) {
+                            if ((uint8_t)sub_1453110b0(v14, local_158, &local_148, local_108, local_138, local_1ac, 0, 0xffffffff, 0, 0, 0, 0, 0, 0) == 0) {
                                 v2 = 0;
                             } else {
                                 local_1a8 = v5;

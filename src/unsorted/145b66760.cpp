@@ -26,7 +26,7 @@ uint64_t sub_145b66760(uint64_t a1, uint64_t a2)
         a1 = (uint32_t)a1;
     }
     local_4c = (uint32_t)a2 & 0x3ff;
-    v1 = (struct s_140872980_1 *)sub_1415a98f0(a1);
+    v1 = (struct s_140872980_1 *)sub_1415a98f0(a1, __noarg);
     if (v1 == NULL) {
         v2 = 0xffffffff;
     } else {
@@ -41,12 +41,12 @@ struct class_146309e20 *class_146309e20::ctor(struct s_1400016d0_33 *a2, void *a
     uint64_t v1, v2;
 
     ((struct class_146309480 *)((struct class_146309480 *)this))->ctor(42, 0xffffffff);
-    this->vt = ((struct class_146309e20_vtbl *)((void *)&g_146309e20));
+    this->vt = (void *)&g_146309e20;
     v1 = sub_145b66870(a2, 0, a3);
     if ((uint32_t)v1 != -1) {
         v2 = sub_145b66840((uint32_t)v1);
         if (v2 != 0) {
-            this->f0x10_32 = (uint32_t)sub_140d3ba90(((void *)(v2)));
+            this->f0x10_32 = (uint32_t)sub_140d3ba90(v2);
         }
     }
     return this;

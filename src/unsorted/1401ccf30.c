@@ -12,13 +12,13 @@ uint64_t sub_1401ccf30(struct s_1401ccf30_0 *a1, uint8_t a2)
     uint8_t v1;
     void *v2;
     uint32_t v3;
-    int64_t v4, v5, v6, v8;
+    uint64_t v4, v5, v6, v8;
     struct s_1401ccf30_32 *v7;
     uint8_t local_1538[16];
     uint8_t local_1528[5376];
 
     __chkstk();
-    if (__builtin_expect(!!(a1 == NULL), 0)) {
+    if (a1 == NULL) {
         return 0;
     }
     v1 = a1->f0x138_8;
@@ -54,7 +54,7 @@ uint64_t sub_1401ccf30(struct s_1401ccf30_0 *a1, uint8_t a2)
         } while (v5 != v8);
     }
     *(uint32_u *)&local_1538[4] = 0;
-    if (__builtin_expect(!!((void *)local_1528 != v2 && v2 != NULL), 0)) {
+    if ((void *)local_1528 != v2 && v2 != NULL) {
         sub_144d9c130(v2);
     }
     return v4;
@@ -64,8 +64,8 @@ void sub_1401cd020(struct s_1401cd020_0 *a1, struct s_1407aa0f0_1 *a2)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_1401cd020_32 *v4;
+    uint64_t v3, v4;
+    struct s_1401cd020_32 *v5;
 
     if (a1->f0xb14_16 != 16) {
         return;
@@ -75,14 +75,15 @@ void sub_1401cd020(struct s_1401cd020_0 *a1, struct s_1407aa0f0_1 *a2)
         return;
     }
     v2 = (void *)a1->f0x858_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(v2 + v3);
-        if (__builtin_expect(!!(v4->f0x4_32 == 0xd418625e), 0)) {
-            sub_1407aa0f0(v4, a2);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5->f0x4_32 == 0xd418625e) {
+            sub_1407aa0f0(v5, a2);
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return;
 }
 
@@ -92,6 +93,7 @@ uint64_t sub_1401cd080(struct s_1401cd080_0 *a1, uint8_t a2)
     void *v2, *v4;
     uint64_t v3;
     uint32_t v5;
+    bool v6;
 
     v1 = a1->f0x18_16;
     if (v1 == 0) {
@@ -103,7 +105,8 @@ uint64_t sub_1401cd080(struct s_1401cd080_0 *a1, uint8_t a2)
         v4 = *(ptr_u *)(v2 + (v3 << 3));
         if (v4 == NULL) goto continue_1401cd0bd;
         v5 = *(uint32_u *)(*(uint64_u *)v4 + 3344);
-        if (__builtin_expect(!!(v5 == 0xfa9cc069 || ((v5 == 0x389206d1) & a2) != 0), 0)) {
+        v6 = v5 == 0x389206d1;
+        if (v5 == 0xfa9cc069 || (v6 & a2) != 0) {
             return (uint64_t)v4;
         }
     continue_1401cd0bd:

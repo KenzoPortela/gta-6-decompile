@@ -16,18 +16,18 @@ struct class_1463a6030 *class_1463a6030::ctor(void *a2, struct s_14003d350_38 *a
     struct s_145b1cab0_32 *v4;
 
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
-    this->vt = ((struct class_1463a6030_vtbl *)((void *)&g_1463a64a0));
-    v1 = *(v256_u *)(((char *)(a2)) + 32);
-    *(v256_u *)(((char *)((void *)this)) + 160) = *(v256_u *)a2;
-    *(v256_u *)(((char *)((void *)this)) + 192) = v1;
+    this->vt = (void *)&g_1463a64a0;
+    v1 = *(v256_u *)(a2 + 32);
+    *(v256_u *)((void *)this + 160) = *(v256_u *)a2;
+    *(v256_u *)((void *)this + 192) = v1;
     this->f0x10_32 = 417;
-    this->vt = ((struct class_1463a6030_vtbl *)((void *)&g_1463a6030));
+    this->vt = (void *)&g_1463a6030;
     this->f0xe0_32 = 0x1ffff;
     if (a3 == NULL) {
         v2 = 0x1ffff;
     } else {
         v3 = a3->f0x30_8;
-        v4 = ((struct s_1400019e0_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)v3 << 3))));
+        v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v3 << 3));
         v5 = (uint32_t)(((uint64_t)a3 - v4->f0x0_64) / v4->f0x8_32) & 0x1ffff;
         v2 = (((uint32_t)v3 & 0x1f) << 17) | v5 | ((*(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2)) << 5) & 0xffc00000);
     }

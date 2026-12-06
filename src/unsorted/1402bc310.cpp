@@ -11,7 +11,7 @@ void sub_1402bc310(struct class_146636ac0 *a1)
 {
     struct s_1402bc310_32 *v1;
     uint32_t v2;
-    void *v3;
+    struct class_14663bde0 *v3;
     struct class_146636410 *v4;
     uint64_t v5, v10;
     struct class_14663e450 *v6;
@@ -23,8 +23,8 @@ void sub_1402bc310(struct class_146636ac0 *a1)
         v2 = a1->f0x30_32;
         while (v1->f0x20_32 <= v2) {
             a1->f0x28_64 = v1->f0x8_64;
-            v3 = *(ptr_u *)&g_14abcc310;
-            v4 = (struct class_146636410 *)VCALL(v3, 10)(v3, 144, 0);
+            v3 = ((struct class_14663bde0 *)(*(ptr_u *)&g_14abcc310));
+            v4 = (struct class_146636410 *)v3->vt->vf10__purecall(v3, 144, 0);
             v5 = a1->f0x88_64;
             ((struct class_146636410 *)(v4))->ctor(((struct class_146636410 *)(*(uint64_u *)(a1->f0x50_64 + 40))), ((void *)(v5 == 0 ? v5 : v5 + 16)), 0);
             v6 = (struct class_14663e450 *)a1->f0x18_64;
@@ -40,7 +40,7 @@ void sub_1402bc310(struct class_146636ac0 *a1)
         return;
     }
     do {
-        if ((uint8_t)VCALL(v7, 2)(v7)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 2))(v7)   == 0) {
             return;
         }
         v7 = (struct s_1402bc310_34 *)v7->f0x8_64;

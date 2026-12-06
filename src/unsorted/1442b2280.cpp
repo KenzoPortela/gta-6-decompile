@@ -29,7 +29,7 @@ void class_1465d0300::vf1(struct s_1407133b0_0 *a2)
     uint32_t v9, v12;
     struct s_1442b2280_38 *v14;
 
-    if (sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0) == 0) {
+    if (sub_144e6ea00(a2, 0) == 0) {
         return;
     }
     v1 = (struct s_1442b2280_32 *)sub_144f96a30(a2->f0x80_64);
@@ -40,10 +40,10 @@ void class_1465d0300::vf1(struct s_1407133b0_0 *a2)
     if (v2 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v2, 0)(v2, 0x299c2d7b)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0x299c2d7b)   == 0) {
         return;
     }
-    v3 = (struct s_1442b2280_34 *)sub_145f06840(v2->f0x2c_32, ((void *)(v2->f0x30_64)));
+    v3 = (struct s_1442b2280_34 *)sub_145f06840(v2->f0x2c_32, v2->f0x30_64);
     if (v3 == NULL) {
         return;
     }
@@ -51,24 +51,24 @@ void class_1465d0300::vf1(struct s_1407133b0_0 *a2)
     if (v4 != NULL && v4->f0x104_32 == 1) {
         return;
     }
-    v5 = (struct s_1442b2280_36 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
-    v6 = (struct s_141743130_1 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x18_32);
+    v5 = (struct s_1442b2280_36 *)sub_144e6ea00(a2, this->f0x10_32);
+    v6 = (struct s_141743130_1 *)sub_144e6ea00(a2, this->f0x18_32);
     v7 = (void *)a2->f0x98_64;
     if (v7 != NULL) {
-        v8 = ((struct s_140004ce0_1 *)(*(ptr_u *)v7));
+        v8 = *(ptr_u *)v7;
         if (v8 != NULL) {
             v9 = this->f0x14_32;
-            v10 = (void *)sub_140504440(((void *)(v8->f0x0_64)), v8->f0x8_32, v9);
+            v10 = (void *)sub_140504440(v8->f0x0_64, v8->f0x8_32, v9);
             if (v10 != NULL) {
-                if ((uint8_t)VCALL(v10, 35)(v10, __noarg, v9)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 35))(v10, __noarg, v9)   != 0) {
                     v5 = (struct s_1442b2280_36 *)VCALL(v10, 10)(v10);
                 }
             }
-            v11 = ((struct s_140004ce0_1 *)(*(ptr_u *)v7));
+            v11 = *(ptr_u *)v7;
             v12 = this->f0x1c_32;
-            v13 = (void *)sub_140504440(((void *)(v11->f0x0_64)), v11->f0x8_32, v12);
+            v13 = (void *)sub_140504440(v11->f0x0_64, v11->f0x8_32, v12);
             if (v13 != NULL) {
-                if ((uint8_t)VCALL(v13, 35)(v13, __noarg, v12)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 35))(v13, __noarg, v12)   != 0) {
                     v6 = (struct s_141743130_1 *)VCALL(v13, 10)(v13);
                 }
             }

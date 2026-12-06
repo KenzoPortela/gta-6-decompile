@@ -109,8 +109,8 @@ void sub_1454d6f60(struct s_1454d6f60_0 *a1)
         }
     L_b23:
         v17 = (v4 & 0xf) * 80 + ((uint64_t)(v4 >> 4) * 1296 + (uint64_t)v2);
-        if (v17 == (uint64_t)(a1->f0x50_32 & 0xfffffff) * 1296 + a1->f0x58_64) break;
         v7 = (void *)(v17 + 16);
+        if (v17 == (uint64_t)(a1->f0x50_32 & 0xfffffff) * 1296 + a1->f0x58_64) break;
     }
     return;
 }

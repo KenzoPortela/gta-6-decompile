@@ -15,11 +15,11 @@ int32_t class_1465ed940::vf4(struct s_14002fbc0_0 *a2)
     uint128_t local_58;
     uint128_t local_48;
 
-    v1 = ((uint64_t)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0)));
+    v1 = sub_144e6ea00(a2, 0);
     if (v1 == 0) {
         return 0;
     }
-    v2 = ((uint64_t)(sub_1451f5350(a2->f0xc0_64)));
+    v2 = sub_1451f5350(a2->f0xc0_64);
     if (v2 == 0) {
         v3 = 0;
     } else {

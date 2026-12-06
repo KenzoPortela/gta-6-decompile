@@ -17,7 +17,7 @@ struct class_14652f3a0_vtbl { FD_SLOTS_class_14652f3a0 } __attribute__((packed))
 _Static_assert(sizeof(struct class_14652f3a0_vtbl) == 120, "");
 #define FD_FIELDS_class_14652f3a0 FD_FIELDS_class_14652d5d0
 struct class_14652f3a0 { union { struct class_14652f3a0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14652f3a0 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14652f3a0) == 1040, "");
+_Static_assert(sizeof(struct class_14652f3a0) == 1640, "");
 struct s_141551c20_33 {
     uint64_t f0x0_64;
     uint8_t _pad_0x8[4];

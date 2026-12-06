@@ -30,7 +30,7 @@ void sub_142039950(struct s_142039950_0 *a1, void *a2, struct s_142039950_2 *a3,
         if (!(*(float_u *)&g_14a951108 > f32_max_x86(as_f32((uint32_t)v4), v3))) {
             v5 = *(uint64_u *)atan2f;
             v6 = ((fn_t)v5)((uint128_t)a4->f0x0_32 ^ u128(0x8000000080000000, 0x8000000080000000), a4->f0x4_32, v4);
-            v7 = as_f32((uint32_t)((fn_t)v5)((uint128_t)a4->f0x10_32 ^ u128(0x8000000080000000, 0x8000000080000000), a4->f0x14_32)) - as_f32((uint32_t)v6);
+            v7 = as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v5))((uint128_t)a4->f0x10_32 ^ u128(0x8000000080000000, 0x8000000080000000), a4->f0x14_32)) - as_f32((uint32_t)v6);
             v8 = a4->f0x6c_8;
             v9 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v7), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
             v10 = fmodf(v9 + v7, 6.2831855f);

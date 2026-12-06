@@ -33,7 +33,7 @@ void sub_140735990(struct s_140735990_0 *a1, void *a2, struct s_140735990_2 *a3,
     if (!(((uint32_t)28 >> (a3->f0x30_32 & 0x1f)) & 1)) {
         return;
     }
-    v2 = (struct s_140735990_32 *)sub_144e34680(a3->f0x9c_32);
+    v2 = (struct s_140735990_32 *)((void * (*)(FD_ANYARGS))sub_144e34680)(a3->f0x9c_32, 28);
     v3 = 1;
     if (v2 == NULL) {
         *(uint8_t *)a2 = v3;
@@ -62,7 +62,7 @@ void sub_140735990(struct s_140735990_0 *a1, void *a2, struct s_140735990_2 *a3,
         return;
     }
     v10 = *(uint32_u *)v7;
-    if ((uint8_t)VCALL(a3, 81)(a3, __noarg, v8)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 81))(a3, __noarg, v8)   == 0) {
         *(uint8_t *)a2 = v3;
         return;
     }

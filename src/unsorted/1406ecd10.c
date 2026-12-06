@@ -19,7 +19,7 @@ void sub_1406ecd10(struct s_1406ecd10_0 *a1)
 
     sub_144e409c0(sub_144db7a10(*(uint32_u *)(a1->f0x1160_64 + 156)), &local_38);
     v1 = a1->f0x1190_64;
-    if (__builtin_expect(!!((v1 >> 29) & 1), 0)) {
+    if ((v1 >> 29) & 1) {
         v2 = local_38;
         v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
         v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
@@ -33,7 +33,7 @@ void sub_1406ecd10(struct s_1406ecd10_0 *a1)
     } else {
         a1->f0x12e0_32 = 0;
     }
-    if (__builtin_expect(!!((uint8_t)sub_1406ece50(a1) == 0), 1)) {
+    if ((uint8_t)sub_1406ece50(a1) == 0) {
         return;
     }
     if ((v1 >> 29) & 1) {

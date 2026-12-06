@@ -92,7 +92,7 @@ void sub_142670ca0(uint32_t a1)
         }
     }
     if (*(uint32_u *)&g_1476d57d4 == 0) {
-        *(uint32_u *)&g_1476d57d4 = 0;
+        (void)(atomic_xchg32((uint64_t)&g_1476d57d4, 0));
         return;
     }
     v14 = 0;
@@ -103,6 +103,6 @@ void sub_142670ca0(uint32_t a1)
         }
         v14 = v14 + 1;
     } while (v14 < *(uint32_u *)&g_1476d57d4);
-    *(uint32_u *)&g_1476d57d4 = 0;
+    (void)(atomic_xchg32((uint64_t)&g_1476d57d4, 0));
     return;
 }

@@ -16,9 +16,9 @@ int8_t sub_145751180(struct s_1422fec20_0 *a1, struct s_145751180_1 *a2)
     uint8_t local_1c[4];
 
     sub_14131dd20(local_1c);
-    if ((uint8_t)VCALL(a2, 0)(a2, local_1c)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_1c)   == 0) {
         sub_141d675f0(local_20);
-        if ((uint8_t)VCALL(a2, 0)(a2, local_20)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_20)   == 0) {
             return 0;
         }
         sub_1422fec20(a1, a2->f0x10_64);

@@ -24,7 +24,7 @@ int32_t class_1465f9940::vf6(void *a2)
         if (v3 == NULL) {
             v4 = NULL;
         } else {
-            v4 = (struct s_144f1eaf0_0 *)(v1 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v3)) + v2 * 0x8ad0 + 0x8ab8));
+            v4 = (struct s_144f1eaf0_0 *)(v1 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(v3 + v2 * 0x8ad0 + 0x8ab8));
         }
     } else {
         v4 = NULL;
@@ -35,7 +35,7 @@ int32_t class_1465f9940::vf6(void *a2)
         if (v6 == NULL) {
             v7 = NULL;
         } else {
-            v7 = (struct s_144f1eaf0_0 *)(v5 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(((char *)(v6)) + v2 * 0x8ad0 + 0x8ab8));
+            v7 = (struct s_144f1eaf0_0 *)(v5 * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(v6 + v2 * 0x8ad0 + 0x8ab8));
         }
     } else {
         v7 = NULL;

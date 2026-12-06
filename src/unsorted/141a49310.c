@@ -11,7 +11,11 @@ int8_t sub_141a49310(void *a1, void *a2, void *a3)
     uint64_t v1, v6, v11;
     uint32_t v2, v3, v8, v13, v17, v21;
     bool v4;
-    void *v5, *v7, *v9, *v10, *v12, *v14, *v15, *v16, *v18, *v19, *v20, *v22;
+    void *v5, *v7, *v10, *v12, *v15, *v16, *v19, *v20;
+    struct class_14663bde0 *v9;
+    struct class_14663bde0 *v14;
+    struct class_14663bde0 *v18;
+    struct class_14663bde0 *v22;
     uint64_t local_48;
     uint64_t local_40;
 
@@ -30,12 +34,11 @@ int8_t sub_141a49310(void *a1, void *a2, void *a3)
     v5 = (void *)(local_40 & 0xfffffffffffffffc);
     v6 = strcmp(v5 + 12, "img://");
     v7 = v5 + 8;
-    v8 = *(uint32_u *)v7;
-    *(uint32_u *)v7 = v8 - 1;
+    v8 = atomic_add32((uint64_t)v7, 0xffffffff);
     if (v8 != 1) {
     } else {
         v9 = *(ptr_u *)&g_14abcc310;
-        VCALL(v9, 12)(v9, v5);
+        v9->vt->vf12__purecall(v9, v5);
     }
     if ((uint32_t)v6 == 0) {
         if (a2 != NULL) {
@@ -46,23 +49,21 @@ int8_t sub_141a49310(void *a1, void *a2, void *a3)
         v10 = (void *)(local_40 & 0xfffffffffffffffc);
         v11 = strcmp(v10 + 12, "imgps://");
         v12 = v10 + 8;
-        v13 = *(uint32_u *)v12;
-        *(uint32_u *)v12 = v13 - 1;
+        v13 = atomic_add32((uint64_t)v12, 0xffffffff);
         if (v13 != 1) {
         } else {
             v14 = *(ptr_u *)&g_14abcc310;
-            VCALL(v14, 12)(v14, v10);
+            v14->vt->vf12__purecall(v14, v10);
         }
         if ((uint32_t)v11 != 0) {
             v15 = (void *)(local_48 & 0xfffffffffffffffc);
             v16 = v15 + 8;
-            v17 = *(uint32_u *)v16;
-            *(uint32_u *)v16 = v17 - 1;
+            v17 = atomic_add32((uint64_t)v16, 0xffffffff);
             if (v17 != 1) {
                 return 0;
             }
             v18 = *(ptr_u *)&g_14abcc310;
-            VCALL(v18, 12)(v18, v15);
+            v18->vt->vf12__purecall(v18, v15);
             return 0;
         }
         if (a2 != NULL) {
@@ -74,11 +75,10 @@ int8_t sub_141a49310(void *a1, void *a2, void *a3)
     }
     v19 = (void *)(local_48 & 0xfffffffffffffffc);
     v20 = v19 + 8;
-    v21 = *(uint32_u *)v20;
-    *(uint32_u *)v20 = v21 - 1;
+    v21 = atomic_add32((uint64_t)v20, 0xffffffff);
     if (v21 == 1) {
         v22 = *(ptr_u *)&g_14abcc310;
-        VCALL(v22, 12)(v22, v19);
+        v22->vt->vf12__purecall(v22, v19);
     }
     return 1;
 }

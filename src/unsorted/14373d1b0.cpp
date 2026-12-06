@@ -37,7 +37,7 @@ int32_t class_146358240::vf4(struct s_14004dc20_0 *a2)
     }
     v5 = (struct s_14373d1b0_34 *)sub_144da10f0(v1->f0x9c_32);
     if (v5 != NULL) {
-        v6 = (struct s_141816170_0 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v5->f0x650_64)), 361);
+        v6 = (struct s_141816170_0 *)sub_144f3ea40(v5->f0x650_64, 361);
         if (v6 != NULL) {
             return sub_141816170(v6);
         }

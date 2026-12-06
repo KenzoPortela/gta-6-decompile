@@ -145,8 +145,8 @@ void sub_14584af10(void);
 void sub_14584af90(void);
 void sub_14584b0f0(void);
 struct s_14584b1e0_0 *sub_14584b1e0(struct s_14584b1e0_0 *a1);
-int32_t sub_14584b240(void);
-int32_t sub_14584b470(void);
+void sub_14584b240(void);
+void sub_14584b470(void);
 void sub_14584ba80(void);
 
 #ifdef __cplusplus

@@ -4,7 +4,8 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
-struct s_14019bd30_0;
+#define s_14019bd30_0 class_146628a10
+struct class_146628a10;
 
 int8_t sub_14019bd10(struct s_14019bd30_0 *a1, uint64_t a2);
 

@@ -24,7 +24,7 @@ void sub_145b65d10(void *a1, struct s_145b65d10_1 *a2)
         if (v3 != NULL) {
             sub_1427ef950(v3, v2, v1);
             sub_1427ef770(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         } else {
             sub_141d822a0(v1, v2);
         }

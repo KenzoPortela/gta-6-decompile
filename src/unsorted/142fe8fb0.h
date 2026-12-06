@@ -106,13 +106,13 @@ void sub_142feb670(void);
 int8_t sub_142feb930(void);
 void sub_142feb950(void);
 int8_t sub_142febc30(void);
-void sub_142febc40(void);
+int8_t sub_142febc40(void);
 int8_t sub_142febc50(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4);
-void sub_142febc60(void);
+int32_t sub_142febc60(void);
 int8_t sub_142febc70(void);
-void sub_142febc80(void);
+int8_t sub_142febc80(void);
 int8_t sub_142febc90(void);
-void sub_142febca0(void);
+int8_t sub_142febca0(void);
 
 #ifdef __cplusplus
 }

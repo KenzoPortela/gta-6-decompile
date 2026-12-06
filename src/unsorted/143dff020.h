@@ -20,7 +20,7 @@ struct s_140450a80_32;
 struct s_143dff070_0;
 
 int8_t sub_143dff020(struct s_143dff020_0 *a1, void *a2);
-void sub_143dff070(struct s_143dff070_0 *a1);
+int8_t sub_143dff070(struct s_143dff070_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -6,7 +6,7 @@
 #include "unsorted/141eb9c20.h"
 #include "unsorted/14504c1b0.h"
 
-void sub_1457db5e0(void)
+uint64_t sub_1457db5e0(void)
 {
     uint32_t v1;
 
@@ -16,7 +16,7 @@ void sub_1457db5e0(void)
     sub_141ec4860(v1);
     *(uint128_u *)&g_1497df868 = 0;
     *(uint128_t *)&g_14877ded0 = 0;
-    sub_1419011b0(1); return;
+    return sub_1419011b0(1);
 }
 
 void sub_1457db630(void)
@@ -27,7 +27,8 @@ void sub_1457db630(void)
 
 void sub_1457db640(uint32_t a1)
 {
-    float v1, v2, v3, v4;
+    float v1, v2, v3, v5;
+    bool v4, v6;
     uint32_t local_18;
     uint32_t local_14;
 
@@ -35,21 +36,23 @@ void sub_1457db640(uint32_t a1)
     v1 = as_f32(local_14);
     v2 = *(float_u *)&g_149188510;
     v3 = as_f32(local_18);
-    if (v1 == v2) {
-        v4 = *(float_u *)&g_146be96e0;
-        if (v3 == v4) {
+    v4 = f32_unordered(v1, v2);
+    if (!f32_lessgreater(v1, v2) && !v4) {
+        v5 = *(float_u *)&g_146be96e0;
+        if (v3 == v5) {
             return;
         }
     }
     *(float_u *)&g_149188510 = v1;
     *(float_u *)&g_146be96e0 = v3;
-    if (v2 != 0.0f) {
+    v6 = f32_unordered(v2, 0.0f);
+    if (f32_lessgreater(v2, 0.0f) || v6) {
         sub_1419011e0(1); return;
     }
     return;
 }
 
-float sub_1457db6b0(uint32_t a1, void *a2, void *a3)
+void sub_1457db6b0(uint32_t a1, void *a2, void *a3)
 {
     uint32_t v1, v2;
     uint64_t v3;
@@ -64,5 +67,5 @@ float sub_1457db6b0(uint32_t a1, void *a2, void *a3)
     }
     *(uint32_u *)a2 = v1;
     *(uint32_u *)a3 = v2;
-    return as_f32(v1);
+    return;
 }

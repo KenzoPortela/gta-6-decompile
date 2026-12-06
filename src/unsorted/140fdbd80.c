@@ -18,10 +18,10 @@ int32_t sub_140fdbd80(uint64_t a1)
 int32_t sub_140fdbda0(struct s_140fdbda0_0 *a1, uint64_t a2)
 {
     uint64_t rbx;
-    uint32_t v1, v5, v9, v10, v11;
+    uint32_t v1, v5, v6, v10, v11, v12;
     void *v2, *v4;
-    uint64_t v3, v6, v7;
-    struct s_140fdbda0_32 *v8;
+    uint64_t v3, v7, v8;
+    struct s_140fdbda0_32 *v9;
     uint64_t local_48;
 
     sub_140347fd0(&local_48, &g_149e58260);
@@ -30,36 +30,39 @@ int32_t sub_140fdbda0(struct s_140fdbda0_0 *a1, uint64_t a2)
     v3 = ((uint64_t)v1 << 2) + ((uint64_t)v1 << 3);
     v4 = (void *)a1 + v3 + 8;
     if (v1 == 0) {
+        v5 = (rbx & 0xffffffffffffff00) | (uint8_t)(v2 != v4);
         sub_1402c59f0(local_48);
-        return (rbx & 0xffffffffffffff00) | (uint8_t)(v2 != v4);
+        return v5;
     }
     do {
-        v5 = *(uint32_u *)v2;
-        v6 = (uint64_t)v5 & 0x1ffff;
-        if (v6 == 0x1ffff) {
-            v7 = 0;
-            rbx = v5;
+        v6 = *(uint32_u *)v2;
+        v7 = (uint64_t)v6 & 0x1ffff;
+        if (v7 == 0x1ffff) {
+            v8 = 0;
+            rbx = v6;
         } else {
-            v8 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
-            if (v8 == NULL) {
-                v7 = 0;
-                rbx = v5;
+            v9 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));
+            if (v9 == NULL) {
+                v8 = 0;
+                rbx = v6;
             } else {
-                v9 = *(uint32_u *)(v8->f0x28_64 + (v6 << 2));
-                v10 = v8->f0x30_32;
-                v11 = ((v5 >> 22) ^ ((v9 >> 17) & 0x3ff)) | ((v9 & v10) ^ v10);
-                v7 = v11 != 0 ? 0 : v8->f0x8_32 * (uint32_t)v6 + v8->f0x0_64;
-                rbx = v11;
+                v10 = *(uint32_u *)(v9->f0x28_64 + (v7 << 2));
+                v11 = v9->f0x30_32;
+                v12 = ((v6 >> 22) ^ ((v10 >> 17) & 0x3ff)) | ((v10 & v11) ^ v11);
+                v8 = v12 != 0 ? 0 : v9->f0x8_32 * (uint32_t)v7 + v9->f0x0_64;
+                rbx = v12;
             }
         }
-        if (v7 == a2) {
+        if (v8 == a2) {
+            v5 = (rbx & 0xffffffffffffff00) | (uint8_t)(v2 != v4);
             sub_1402c59f0(local_48);
-            return (rbx & 0xffffffffffffff00) | (uint8_t)(v2 != v4);
+            return v5;
         }
         v2 = v2 + 12;
         v3 = v3 - 12;
     } while (v3 != 0);
     v2 = v4;
+    v5 = (rbx & 0xffffffffffffff00) | (uint8_t)(v2 != v4);
     sub_1402c59f0(local_48);
-    return (rbx & 0xffffffffffffff00) | (uint8_t)(v2 != v4);
+    return v5;
 }

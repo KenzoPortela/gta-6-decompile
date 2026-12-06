@@ -4,9 +4,9 @@
 
 void *sub_145efc3a0(void *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v4, v7, v9;
+    uint32_t v1, v2, v3, v4, v7, v10;
     uint64_t v5;
-    void *v6, *v8;
+    void *v6, *v8, *v9;
 
     v1 = *(uint32_u *)a1;
     if (v1 == 0) {
@@ -23,12 +23,13 @@ void *sub_145efc3a0(void *a1, uint32_t a2)
     v7 = *(uint32_u *)v6;
     if (((v7 == a2) | (v7 == 0)) == 0) {
         v8 = a1 + 8;
+        v9 = a1 + 16;
         do {
-            v5 = (uint32_t)(((uint64_t)a1 + 16 + (v5 << 3) - (uint64_t)v8) >> 3) & v2;
+            v5 = (uint32_t)(((uint64_t)v9 + (v5 << 3) - (uint64_t)v8) >> 3) & v2;
             v6 = v8 + (v5 << 3);
-            v9 = *(uint32_u *)v6;
-        } while (((v9 != 0) & (v9 != a2)) != 0);
-        if (v9 != 0) {
+            v10 = *(uint32_u *)v6;
+        } while (((v10 != 0) & (v10 != a2)) != 0);
+        if (v10 != 0) {
             return v6;
         }
     } else if (v7 != 0) {

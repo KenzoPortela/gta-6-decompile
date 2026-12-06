@@ -21,8 +21,8 @@ struct s_140050480_35;
 
 void sub_1418f7480(struct s_1418f7480_0 *a1, struct s_1418f74d0_2 *a2);
 void sub_1418f74d0(struct s_1418f74d0_0 *a1, void *a2, struct s_1418f74d0_2 *a3);
-void sub_1418f7560(uint32_t a1, void *a2, uint64_t a3);
-void sub_1418f75a0(struct s_1418f75a0_0 *a1, uint64_t a2);
+void sub_1418f7560(uint32_t a1, void *a2);
+void sub_1418f75a0(struct s_1418f75a0_0 *a1);
 
 #ifdef __cplusplus
 }

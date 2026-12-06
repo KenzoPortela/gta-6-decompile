@@ -14,11 +14,11 @@
 int8_t class_146725b40::vf10(uint64_t a2, uint16_t a3)
 {
     struct s_1405dfb20_32 *v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     v1 = (struct s_1405dfb20_32 *)this->f0x40_64;
     if ((uint8_t)sub_144ee2e60(v1, 28) != 0) {
-        if (__builtin_expect(!!((uint8_t)sub_14529a9c0(v1->f0x5b4_32, 28) != 0), 1)) {
+        if ((uint8_t)sub_14529a9c0(v1->f0x5b4_32, 28) != 0) {
             return 0;
         }
         if (this->f0x334_8 == 255) {
@@ -32,31 +32,37 @@ int8_t class_146725b40::vf10(uint64_t a2, uint16_t a3)
     }
     switch ((uint64_t)a3) {
     case 0:
-        return sub_1405dfd30(this);
+        return ((int8_t (*)(FD_ANYARGS))sub_1405dfd30)(this, 28);
     case 1:
-        return sub_1405dfc10(this, 0);
+        v2 = 0;
+        return sub_1405dfc10(this, v2);
     case 2:
-        return sub_1405dfc10(this, 1);
+        v2 = 1;
+        return sub_1405dfc10(this, v2);
     case 3:
-        return sub_1405dfc10(this, 2);
+        v2 = 2;
+        return sub_1405dfc10(this, v2);
     case 4:
         if ((this->f0x335_8 & 1) != 0) {
-            return sub_1405dfc10(this, 3);
+            v2 = 3;
+            return sub_1405dfc10(this, v2);
         }
         break;
     case 5:
         if ((this->f0x335_8 & 1) != 0) {
-            return sub_1405dfc10(this, 4);
+            v2 = 4;
+            return sub_1405dfc10(this, v2);
         }
         break;
     default:
         __unreachable();
     }
-    v2 = sub_1405dfc10(this, 0);
-    if ((uint8_t)v2 != 0) {
+    v3 = sub_1405dfc10(this, 0);
+    if ((uint8_t)v3 != 0) {
         return 1;
     }
-    return sub_1405dfc10(this, 1);
+    v2 = 1;
+    return sub_1405dfc10(this, v2);
 }
 
 int8_t sub_1405dfc10(struct class_146725b40 *a1, uint32_t a2)
@@ -67,7 +73,7 @@ int8_t sub_1405dfc10(struct class_146725b40 *a1, uint32_t a2)
     ((void (*)(FD_ANYARGS))sub_1405dfc70)(a1, a2,   &v1);
     if (!(as_f32((uint32_t)v1) > 0.0f)) {
         ((void (*)(FD_ANYARGS))sub_1453b87f0)(a1, a2,   &v2);
-        if (__builtin_expect(!!(as_f32((uint32_t)v2) > 0.0f), 1)) {
+        if (as_f32((uint32_t)v2) > 0.0f) {
             v3 = 1;
         } else {
             ((void (*)(FD_ANYARGS))sub_140760f90)(a1, a2,   &v4);
@@ -88,7 +94,7 @@ void sub_1405dfc70(struct class_146725b40 *a1, uint32_t a2)
     uint8_t v12;
     float v13;
 
-    if (__builtin_expect(!!(a2 > 4), 1)) {
+    if (a2 > 4) {
         v1 = (struct s_1453222b0_0 *)a1->f0x10_64;
         v2 = (void *)a1->f0x18_64;
         v3 = 0;
@@ -114,7 +120,7 @@ void sub_1405dfc70(struct class_146725b40 *a1, uint32_t a2)
             goto L_b4;
         case 3: case 4:
             v12 = a1->f0x335_8;
-            v8 = (struct s_1405dfc70_32 *)sub_1453222b0(((struct s_14062ec80_32 *)(a1->f0x10_64)), ((void *)(a1->f0x18_64)), (uint16_t)(a2 + 4));
+            v8 = (struct s_1405dfc70_32 *)((void * (*)(FD_ANYARGS))sub_1453222b0)(a1->f0x10_64, a1->f0x18_64, (uint16_t)(a2 + 4), 92);
             if ((v12 & 1) == 0) goto L_b4;
             return;
         default:
@@ -136,7 +142,7 @@ L_b4:
 
 int8_t sub_1405dfd30(struct class_146725b40 *a1)
 {
-    if (__builtin_expect(!!((uint8_t)sub_1405dfc10(a1, 0) != 0), 1)) {
+    if ((uint8_t)sub_1405dfc10(a1, 0) != 0) {
         return 1;
     }
     if ((uint8_t)sub_1405dfc10(a1, 1) != 0) {

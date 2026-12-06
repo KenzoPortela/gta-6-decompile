@@ -19,9 +19,8 @@ int32_t sub_1428c0e70(void)
     sub_142878860(local_30);
     *(uint32_u *)local_30 = 1;
     *(uint16_u *)&local_30[28] = 257;
-    if ((uint8_t)sub_1428be2d0(local_30, 1) != 0) {
-        v1 = (rbx & 0xffffffffffffff00) | 1;
-    } else {
+    v1 = (rbx & 0xffffffffffffff00) | 1;
+    if ((uint8_t)sub_1428be2d0(local_30, 1) == 0) {
         v1 = (uint32_t)sub_142895d80(local_30);
     }
     return v1;

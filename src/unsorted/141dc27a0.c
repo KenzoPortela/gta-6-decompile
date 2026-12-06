@@ -30,7 +30,7 @@ int32_t sub_141dc27a0(struct s_141dc27a0_0 *a1, struct s_141dc27a0_1 *a2)
         if (v4 != 0) {
             sub_144d9c130(v4);
         }
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 56);
         v3 = (uint32_t)v3;
     } else {
         a1->f0x10_64 = (uint64_t)v1;

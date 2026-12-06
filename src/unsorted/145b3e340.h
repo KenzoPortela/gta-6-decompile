@@ -44,8 +44,8 @@ struct s_1400016d0_33;
 struct s_145b3e380_0;
 struct s_145b3e380_1;
 
-uint128_t sub_145b3e340(struct s_141a61c00_1 *a1, struct s_145b3e380_1 *a2);
-double sub_145b3e380(struct s_145b3e380_0 *a1, struct s_145b3e380_1 *a2);
+void sub_145b3e340(struct s_141a61c00_1 *a1, struct s_145b3e380_1 *a2);
+void sub_145b3e380(struct s_145b3e380_0 *a1, struct s_145b3e380_1 *a2);
 
 #ifdef __cplusplus
 }

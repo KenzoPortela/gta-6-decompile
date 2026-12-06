@@ -49,7 +49,7 @@ int32_t class_1465a5750::vf27(uint32_t a2, uint32_t a3)
             return 0;
         case 2:
             if (a3 == 2) {
-                sub_1440dad10(((struct s_140001440_32 *)(this->f0x10_64)), this->f0x290_32);
+                sub_1440dad10(this->f0x10_64, this->f0x290_32);
                 return 0;
             }
             if (a3 == 1) {
@@ -100,7 +100,7 @@ void sub_141a24da0(struct class_1465a5750 *a1)
 {
     if (a1->f0xd4_f32 > 0.1f) {
         if ((uint8_t)sub_141a24df0(*(uint32_u *)(a1->f0x10_64 + 156)) == 0) {
-            sub_14546c910(((struct s_1401774e0_36 *)(a1)), 5); return;
+            sub_14546c910(a1, 5); return;
         }
     }
     return;

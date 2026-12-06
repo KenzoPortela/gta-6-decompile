@@ -3,12 +3,12 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_142bcc1a0_0 s_140003340_34
 
+#define s_142bcc1a0_0 class_14633aab0
 
-struct s_140003340_34;
+struct class_14633aab0;
 
-void sub_142bcc1a0(struct s_142bcc1a0_0 *a1, uint32_t a2);
+void sub_142bcc1a0(struct class_14633aab0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

@@ -29,12 +29,12 @@ extern uint8_t g_1492e1a8c;
 extern uint8_t g_1492e1aa4;
 extern v128_t g_1492e1aa8;
 
-float sub_145af7060(void);
-double sub_145af70b0(void);
+void sub_145af7060(void);
+void sub_145af70b0(void);
 struct s_145af7110_0 *sub_145af7110(struct s_145af7110_0 *a1);
 struct s_145af7170_0 *sub_145af7170(struct s_145af7170_0 *a1);
-uint128_t sub_145af7230(void);
-int8_t sub_145af7290(void);
+void sub_145af7230(void);
+void sub_145af7290(void);
 
 #ifdef __cplusplus
 }

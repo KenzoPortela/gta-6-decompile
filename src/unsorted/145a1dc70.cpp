@@ -15,9 +15,9 @@ struct class_1465ffe70 *class_1465ffe70::ctor()
 {
     this->f0x8_32 = 0xffff0000;
     this->f0xc_8 = 1;
-    this->vt = ((struct class_1465ffe70_vtbl *)((void *)&g_1465ffe70));
-    *(uint64_u *)(((char *)((void *)this)) + 16) = 0x43340000c3340000;
-    *(uint64_u *)(((char *)((void *)this)) + 24) = 0x4334000000000000;
+    this->vt = (void *)&g_1465ffe70;
+    *(uint64_u *)((void *)this + 16) = 0x43340000c3340000;
+    *(uint64_u *)((void *)this + 24) = 0x4334000000000000;
     this->f0x20_8 = 0;
     return this;
 }

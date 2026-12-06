@@ -12,7 +12,7 @@ void sub_145bb6c80(void)
     struct class_1463c0030 *v1;
 
     if (*(uint64_u *)&g_148efed98 == 0) {
-        v1 = (struct class_1463c0030 *)sub_144d9c160(192);
+        v1 = (struct class_1463c0030 *)sub_144d9c160(192, 8);
         if (v1 != NULL) {
             ((struct class_1463c0030 *)(v1))->ctor_2();
         }
@@ -23,7 +23,7 @@ void sub_145bb6c80(void)
 
 struct class_1463c0030 *class_1463c0030::ctor_2()
 {
-    this->vt = ((struct class_1463c0030_vtbl *)((void *)&g_1463c0030));
+    this->vt = (void *)&g_1463c0030;
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
     this->f0x8_8 = 1;
@@ -45,7 +45,7 @@ struct class_1463c0030 *class_1463c0030::ctor_2()
     this->f0xa0_64 = 0;
     this->f0xa8_32 = 0;
     this->f0x98_8 = 1;
-    *(uint64_u *)(((char *)((void *)this)) + 176) = 0;
-    *(uint32_u *)(((char *)((void *)this)) + 184) = 0;
+    *(uint64_u *)((void *)this + 176) = 0;
+    *(uint32_u *)((void *)this + 184) = 0;
     return this;
 }

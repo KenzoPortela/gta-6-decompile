@@ -16,7 +16,7 @@
 #include "unsorted/14527ab10.h"
 #include "unsorted/1455db8cc.h"
 
-uint64_t sub_14558c490(struct s_14558c490_0 *a1, void *a2, int64_t a3)
+void sub_14558c490(struct s_14558c490_0 *a1, void *a2, int64_t a3)
 {
     int32_t v1, v5;
     uint64_t v2, v10, v11, v12, v15, v24, v27, v28, v40, v42, v47, v48, v54, v55, v58, v59, v71, v73,
@@ -51,7 +51,7 @@ uint64_t sub_14558c490(struct s_14558c490_0 *a1, void *a2, int64_t a3)
     v1 = a1->f0x94_32;
     if (v1 < 1) {
         *(uint64_u *)a2 = 0xffffffff00000000;
-        return 0xffffffff00000000;
+        return;
     }
     v2 = (uint8_t)a3 != 0 ? (uint64_t)664 : 280;
     v3 = 0;
@@ -77,7 +77,7 @@ uint64_t sub_14558c490(struct s_14558c490_0 *a1, void *a2, int64_t a3)
                     v16 = ((fn_t)v15)(v14, v10, 1, 0, 0);
                 } else {
                     local_e8 = 0;
-                    ((uint64_t (*)(FD_ANYARGS))class_14651ccc0__vf7)(v14, v10, ((uint64_t)a3 & 0xffffffffffffff00) | 1, 0,   &v16);
+                    class_14651ccc0__vf7(v14, v10, ((uint64_t)a3 & 0xffffffffffffff00) | 1, 0,   &v16);
                 }
                 a3 = __clobbered_r8;
                 v5 = a1->f0x94_32;
@@ -159,7 +159,7 @@ uint64_t sub_14558c490(struct s_14558c490_0 *a1, void *a2, int64_t a3)
                                     sub_1455db994();
                                     v37 = v18->f0x12ea_16;
                                     v38 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-                                    v18->f0x12ea_16 = v37 + 1;
+                                    v18->f0x12ea_16 = (uint32_t)v37 + 1;
                                     if (v38 != 0) {
                                         v36 = v37;
                                     } else {
@@ -302,7 +302,7 @@ uint64_t sub_14558c490(struct s_14558c490_0 *a1, void *a2, int64_t a3)
                                     sub_1455db994();
                                     v68 = v18->f0x12ea_16;
                                     v69 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-                                    v18->f0x12ea_16 = v68 + 1;
+                                    v18->f0x12ea_16 = (uint32_t)v68 + 1;
                                     if (v69 != 0) {
                                         v67 = v68;
                                     } else {
@@ -420,8 +420,8 @@ uint64_t sub_14558c490(struct s_14558c490_0 *a1, void *a2, int64_t a3)
     } while (v3 < v5);
     if (v7 > (uint32_t)(v5 / 2)) {
         *(uint64_u *)a2 = ((uint64_t)v9 << 48) | ((uint64_t)v4 << 32) | v8;
-        return v8;
+        return;
     }
     *(uint64_u *)a2 = 0xffffffff00000000;
-    return 0xffffffff00000000;
+    return;
 }

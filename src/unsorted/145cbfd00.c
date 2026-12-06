@@ -5,5 +5,5 @@
 
 uint64_t sub_145cbfd00(void)
 {
-    return sub_144d9c160(1792);
+    return sub_144d9c160(1792, 64);
 }

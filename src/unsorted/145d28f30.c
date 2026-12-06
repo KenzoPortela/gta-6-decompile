@@ -24,7 +24,7 @@ float sub_145d28f30(uint32_t a1, struct s_145d28f30_1 *a2)
     if (v2 == NULL) {
         v3 = 0x3f800000;
     } else {
-        ((uint64_t (*)(FD_ANYARGS))sub_14522cf70)(v2,   &v3);
+        sub_14522cf70(v2,   &v3);
     }
     return as_f32((uint32_t)v3) * v1;
 }

@@ -3,7 +3,7 @@
 #include "unsorted/143e45f70.h"
 #include "unsorted/143e45e40.h"
 
-uint64_t sub_143e45f70(void *a1, uint32_t a2, uint32_t a3)
+struct s_143e45e40_16 *sub_143e45f70(void *a1, uint32_t a2, uint32_t a3)
 {
-    return sub_143e45e40(a1, a2, a3, 0xe11a32c5, 1);
+    return (struct s_143e45e40_16 *)sub_143e45e40(a1, a2, a3, 0xe11a32c5, 1);
 }

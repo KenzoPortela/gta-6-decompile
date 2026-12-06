@@ -8,7 +8,7 @@ void sub_143ba6520(float a1, struct s_143ba6520_1 *a2, struct s_143ba6520_2 *a3)
 {
     uint128_t v1;
 
-    ((void (*)(FD_ANYARGS))sub_1413adb20)(a2->f0x48_64,   &v1);
+    sub_1413adb20(a2->f0x48_64,   &v1);
     if (a3 != NULL) {
         if (as_f32((uint32_t)v1) > 0.0f) {
             if ((*(uint8_t *)(a3->f0x10_64 + 840) & 8) == 0) {

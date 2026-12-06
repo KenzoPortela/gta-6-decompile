@@ -38,7 +38,7 @@ struct s_142b45d40_0;
 struct s_142b45d40_1;
 
 int8_t sub_142b45cb0(struct s_142b45cb0_0 *a1);
-void sub_142b45ce0(void *a1);
+uint64_t sub_142b45ce0(void *a1);
 void sub_142b45d10(struct s_142b45d10_0 *a1);
 float sub_142b45d20(void);
 float sub_142b45d30(void);

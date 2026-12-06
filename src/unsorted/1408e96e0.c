@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140003730.h"
 #include "unsorted/14000aa70.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140031d50.h"
 #include "unsorted/140068c00.h"
 #include "unsorted/140073ea0.h"
@@ -50,7 +50,9 @@ void sub_1408e96f0(void)
     v3 = 0;
     do {
         v4 = *(ptr_u *)(local_2048 + (v3 << 3) + 48);
-        if (!(v4 == NULL)) {
+        if (v4 == NULL) {
+            *(uint32_u *)(g_147c1dfb0 + (v3 << 2)) = 0x1ffff;
+        } else {
             v5 = (uint16_t)sub_1408e97e0(v4->f0x20_64, v4);
             v4->f0xc2_16 = v5;
             if (*(uint32_u *)&g_14a9b1208 > v5) {
@@ -60,8 +62,6 @@ void sub_1408e96f0(void)
                 }
             }
             sub_14066f180(v4);
-        } else {
-            *(uint32_u *)(g_147c1dfb0 + (v3 << 2)) = 0x1ffff;
         }
         v3 = v3 + 1;
     } while (v3 < (uint64_t)v2);
@@ -83,11 +83,11 @@ int16_t sub_1408e97e0(struct s_1408e97e0_0 *a1, struct s_1408e97e0_1 *a2)
 {
     uint64_t v1, v2;
 
-    if (__builtin_expect(!!(a1 == NULL), 0)) {
+    if (a1 == NULL) {
         v1 = 0;
     } else {
         v1 = sub_1451f9a70(a1->f0x50_64);
-        if (__builtin_expect(!!(((a2 != NULL) & (uint8_t)v1) == 1), 0)) {
+        if (((a2 != NULL) & (uint8_t)v1) == 1) {
             v2 = sub_1408e9830((a2->f0xb4_32 >> 1) & 0x1f);
             v1 = (v2 & 0xffffffffffff0000) | 12;
             if ((uint8_t)v2 != 0) {
@@ -140,15 +140,15 @@ void sub_1408e9850(struct s_1408e9850_0 *a1, int32_t a2)
 void sub_1408e98d0(void *a1, uint32_t a2)
 {
     bool v1;
-    uint64_t v2, v4, v7, v10, v25, v31;
-    uint32_t v3, v28, v29;
-    void *v5, *v9, *v26, *v33;
+    uint64_t v2, v4, v7, v10, v25, v31, v33;
+    uint32_t v3, v28, v29, v30;
+    void *v5, *v9, *v26, *v35;
     struct s_1408e98d0_1 *v6;
     struct s_14184a330_0 *v8;
     int32_t v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24;
     struct s_1408e98d0_32 *v27;
-    struct s_1408e98d0_33 *v30;
-    struct s_1408e98d0_34 *v32;
+    struct s_1408e98d0_33 *v32;
+    struct s_1408e98d0_34 *v34;
     uint8_t local_f8[125];
     uint8_t local_70[24];
     uint8_t local_58[24];
@@ -263,24 +263,26 @@ void sub_1408e98d0(void *a1, uint32_t a2)
         v28 = v27->f0xa4_32;
         if ((~v28 & 0x7ffe) != 0) {
             v29 = (v28 >> 1) & 0x3fff;
+            v30 = (uint32_t)1 << ((uint8_t)(v28 >> 1) & 7);
+            v31 = v29 >> 3;
             if (((uint8_t)v28 & 1) != 0) {
-                v30 = *(ptr_u *)&g_1498e6408;
+                v32 = *(ptr_u *)&g_1498e6408;
             } else {
-                v30 = *(ptr_u *)&g_1498e6400;
+                v32 = *(ptr_u *)&g_1498e6400;
             }
-            if ((((uint32_t)1 << ((uint8_t)(v28 >> 1) & 7)) & *(uint8_t *)(v30->f0x28_64 + (v29 >> 3))) != 0) {
-                v31 = v29 * v30->f0x8_32 + v30->f0x0_64;
-                if (v31 != 0) {
-                    v32 = (struct s_1408e98d0_34 *)sub_140863660(v27);
-                    if (v32 != NULL) {
-                        v32->f0x18_32 = v27->f0xa0_32;
-                        v33 = (void *)(*(uint8_t *)(*(uint64_u *)(v31 + 32) + 48) != 0 ? 0 : v31);
-                        v32->f0x10_64 = (uint64_t)v33;
-                        if (v33 == NULL) {
+            if ((v30 & *(uint8_t *)(v32->f0x28_64 + v31)) != 0) {
+                v33 = v29 * v32->f0x8_32 + v32->f0x0_64;
+                if (v33 != 0) {
+                    v34 = (struct s_1408e98d0_34 *)sub_140863660(v27);
+                    if (v34 != NULL) {
+                        v34->f0x18_32 = v27->f0xa0_32;
+                        v35 = (void *)(*(uint8_t *)(*(uint64_u *)(v33 + 32) + 48) != 0 ? 0 : v33);
+                        v34->f0x10_64 = (uint64_t)v35;
+                        if (v35 == NULL) {
                             sub_140337310(v27, 1, 1, 0, 0, 0);
                             goto continue_b49;
                         }
-                        sub_1450b2310(v33, v27);
+                        sub_1450b2310(v35, v27);
                         goto continue_b49;
                     }
                 }

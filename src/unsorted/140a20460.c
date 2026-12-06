@@ -11,7 +11,7 @@
 #include "unsorted/144f8c4b0.h"
 #include "unsorted/1451ec740.h"
 
-int32_t sub_140a20460(void)
+void sub_140a20460(void)
 {
     uint32_t v1;
     uint8_t local_18[16];
@@ -32,7 +32,7 @@ int32_t sub_140a20460(void)
         }
     }
     *(uint32_u *)&g_1498d79c0 = v1;
-    return v1;
+    return;
 }
 
 int8_t sub_140a204f0(void)

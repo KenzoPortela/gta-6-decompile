@@ -25,17 +25,17 @@ void sub_141f86620(void *a1, void *a2, struct s_141f86620_2 *a3)
     v2 = 0;
     do {
         v3 = *(ptr_u *)(g_147645500 + v2);
-        if (v3 == NULL || v3->f0x20_64 != (uint64_t)a2) goto continue_141f86663;
+        if (v3 == NULL || v3->f0x20_64 != (uint64_t)a2) goto continue_b2;
         v4 = v3->f0x28_32;
         v5 = v1->f0x28_64 + ((uint32_t)(uint16_t)v4 << 4);
-        if (*(uint16_u *)(v5 + 8) != (uint16_t)(v4 >> 16)) goto continue_141f86663;
+        if (*(uint16_u *)(v5 + 8) != (uint16_t)(v4 >> 16)) goto continue_b2;
         v6 = *(ptr_u *)v5;
-        if (v6 == NULL) goto continue_141f86663;
+        if (v6 == NULL) goto continue_b2;
         v7 = sub_144ee3c10(v6, v3->f0x2c_32);
         if ((uint16_t)v7 != 0xffff && (*(uint32_u *)(a1 + ((uint64_t)((uint32_t)(int16_t)v7 >> 5) << 2)) >> ((uint32_t)v7 & 0x1f)) & 1) {
             v3->f0x28_32 = a3->f0x10_32;
         }
-    continue_141f86663:
+    continue_b2:
         v2 = v2 + 8;
     } while (v2 != 256);
     sub_1402c59f0(local_40);

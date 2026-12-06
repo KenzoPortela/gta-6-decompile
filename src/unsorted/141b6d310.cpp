@@ -6,19 +6,18 @@
 
 uint64_t class_146597d30::ctor()
 {
+    struct class_146597d30 *self = this;
     uint64_t v1, v3, v4;
     uint32_t v2;
 
-    this->vt = ((struct class_146597d30_vtbl *)((void *)&g_146597d30));
+    self->vt = (void *)&g_146597d30;
     v1 = sub_144de8620();
-    if (v1 == this->f0x8_64) {
-        v2 = this->f0x10_32;
-        this->f0x10_32 = v2 - 1;
+    if (v1 == self->f0x8_64) {
+        v2 = atomic_add32((uint64_t)&self->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             v3 = sub_144de8620();
-            v4 = this->f0x8_64;
-            this->f0x8_64 = v3 == v4 ? 0xffffffffffffffff : v4;
-            return this->vt->vf8(this);
+            v4 = atomic_cas64((uint64_t)&self->f0x8_64, v3, 0xffffffffffffffff);
+            return self->vt->vf8(self);
         }
     }
     return v1;

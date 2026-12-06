@@ -17,8 +17,8 @@ void sub_141483390(uint64_t a1, struct s_141483390_1 *a2, struct s_141483390_2 *
     sub_1414833b0(a3->f0x10_64, v1->f0x10_32, v1->f0x30_64); return;
 }
 
-void sub_1414833b0(struct s_1414833b0_0 *a1, uint64_t a2, double a3)
+uint64_t sub_1414833b0(struct s_1414833b0_0 *a1, uint64_t a2, double a3)
 {
     sub_141483400(a1, (a2 & 0xffffffffffffff00) | 1);
-    sub_140eab150(a1->f0x40_64, (uint32_t)a2 | ((uint32_t)f64_to_i64_trunc(a3 * 255.0) << 24)); return;
+    return sub_140eab150(a1->f0x40_64, (uint32_t)a2 | ((uint32_t)f64_to_i64_trunc(a3 * 255.0) << 24));
 }

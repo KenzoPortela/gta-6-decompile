@@ -4,7 +4,7 @@
 #include "unsorted/141ed0060.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143e221b0(void)
+uint64_t sub_143e221b0(void)
 {
     uint64_t v1, v2, v3;
 
@@ -18,5 +18,5 @@ void sub_143e221b0(void)
         *(uint128_u *)v2 = 0;
         v1 = v1 - 16;
     } while (v1 != -16);
-    return;
+    return v2;
 }

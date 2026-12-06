@@ -3,8 +3,8 @@
 #include "unsorted/14488b1f0.h"
 #include "unsorted/140c39770.h"
 
-void class_146687f10::vf22()
+uint64_t class_146687f10::vf22()
 {
     sub_140c3a200(this);
-    this->vt->vf23(this); return;
+    return this->vt->vf23(this);
 }

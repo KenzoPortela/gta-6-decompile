@@ -8,8 +8,8 @@ extern "C" {
 
 struct s_140005a50_0;
 
-uint128_t sub_1452a8bf0(void *a1, void *a2, void *a3);
-uint128_t sub_1452a8ce0(void *a1, struct s_1452a8ce0_1 *a2, void *a3, void *a4);
+void sub_1452a8bf0(void *a1, void *a2, void *a3);
+void sub_1452a8ce0(void *a1, struct s_1452a8ce0_1 *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

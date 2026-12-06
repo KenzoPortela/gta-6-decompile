@@ -13,7 +13,7 @@ extern uint32_t g_14745173c;
 extern uint64_t g_147451740;
 extern uint8_t g_147451748[];
 
-void sub_141dc3b60(uint64_t a1, struct s_141dc3b60_1 *a2);
+uint64_t sub_141dc3b60(uint64_t a1, struct s_141dc3b60_1 *a2);
 
 #ifdef __cplusplus
 }

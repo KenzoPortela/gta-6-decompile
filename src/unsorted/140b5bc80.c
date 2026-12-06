@@ -16,7 +16,7 @@ int8_t sub_140b5bc80(void)
     return 1;
 }
 
-int32_t sub_140b5bc90(void)
+void sub_140b5bc90(void)
 {
     struct s_140b5bc90_32 *v1;
     uint64_t v2, v15;
@@ -47,5 +47,5 @@ int32_t sub_140b5bc90(void)
     *(uint32_u *)&g_149588ac4 = v3;
     *(uint32_u *)&g_149588ac8 = v4;
     v1->f0x8_8 = v2;
-    return v2;
+    return;
 }

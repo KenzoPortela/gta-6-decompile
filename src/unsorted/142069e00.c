@@ -8,12 +8,12 @@
 #include "unsorted/145227370.h"
 #include "unsorted/145315c50.h"
 
-void sub_142069e00(struct s_142069e00_0 *a1, uint64_t a2, uint64_t a3)
+void sub_142069e00(struct s_142069e00_0 *a1, void *a2, uint64_t a3)
 {
     uint32_t v1;
-    uint64_t v2;
-    void *v3;
-    struct s_142069e00_33 *v4;
+    void *v2, *v3, *v5;
+    uint64_t v4;
+    struct s_142069e00_33 *v6;
 
     v1 = *(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156);
     if ((*(uint8_t *)(sub_144e59150(v1) + 16) & 2) != 0) {
@@ -24,20 +24,22 @@ void sub_142069e00(struct s_142069e00_0 *a1, uint64_t a2, uint64_t a3)
             return;
         }
     }
-    v2 = 0;
-    v3 = (void *)&g_14670ec90;
+    v2 = (void *)a1 + 88;
+    v3 = (void *)a1 + 136;
+    v4 = 0;
+    v5 = (void *)&g_14670ec90;
     do {
-        if (((uint64_t)1551 >> (v2 & 0x3f)) & 1) {
-            v4 = (void *)a1 + 136 + (int64_t)*(int32_u *)v3 * 40;
+        if (((uint64_t)1551 >> (v4 & 0x3f)) & 1) {
+            v6 = v3 + (int64_t)*(int32_u *)v5 * 40;
         } else {
-            v4 = (struct s_142069e00_33 *)&g_14ab6c948;
+            v6 = (struct s_142069e00_33 *)&g_14ab6c948;
         }
-        if ((uint8_t)sub_145315c50(v4->f0x8_64) != 0) {
-            sub_1416b6b50((void *)a1 + 88, (uint32_t)v2, (a3 & 0xffffffffffffff00) | 1);
+        if ((uint8_t)sub_145315c50(v6->f0x8_64) != 0) {
+            sub_1416b6b50(v2, (uint32_t)v4, (a3 & 0xffffffffffffff00) | 1);
             a3 = __clobbered_r8;
         }
-        v2 = v2 + 1;
-        v3 = v3 + 4;
-    } while (v2 != 18);
+        v4 = v4 + 1;
+        v5 = v5 + 4;
+    } while (v4 != 18);
     return;
 }

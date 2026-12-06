@@ -16,5 +16,5 @@ int32_t class_146209ce0::vf68(struct s_140001440_32 *a2)
             return 0;
         }
     }
-    return sub_14096a5d0(((struct class_14620ae90 *)(this)), a2);
+    return sub_14096a5d0(this, a2);
 }

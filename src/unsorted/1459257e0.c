@@ -10,7 +10,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1459257e0(struct s_1459257e0_0 *a1)
+uint64_t sub_1459257e0(struct s_1459257e0_0 *a1)
 {
     void *v1;
 
@@ -21,8 +21,7 @@ void sub_1459257e0(struct s_1459257e0_0 *a1)
     }
     sub_1455dcd58(sub_145925880(), a1, sub_142211c80, (void *)a1 + 1360);
     v1 = (void *)sub_1459258a0();
-    VCALL(v1, 9)(v1, 0, 0x40000, 1, 2, a1, sub_142211cc0, (void *)a1 + 1368);
-    return;
+    return VCALL(v1, 9)(v1, 0, 0x40000, 1, 2, a1, sub_142211cc0, (void *)a1 + 1368);
 }
 
 uint64_t sub_145925880(void)
@@ -69,8 +68,11 @@ void *sub_1459258a0(void)
 
 void sub_145925920(void *a1)
 {
+    void *v1;
+
+    v1 = a1 + 680;
     sub_1459259c0(a1 + 40, 0);
-    sub_1459259c0(a1 + 680, 0);
+    sub_1459259c0(v1, 0);
     sub_1459259c0(a1 + 200, 1);
     sub_1459259c0(a1 + 840, 1);
     sub_1459259c0(a1 + 360, 2);

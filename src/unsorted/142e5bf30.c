@@ -28,15 +28,15 @@ struct class_14659e650 *sub_142e5bf70(void)
     return *(ptr_u *)&g_146a3cd68;
 }
 
-void sub_142e5bf80(void)
+struct s_142e5bfd0_0 *sub_142e5bf80(void)
 {
     struct s_142e5bfd0_0 *v1;
 
-    v1 = (struct s_142e5bfd0_0 *)sub_144d9c160(32);
+    v1 = (struct s_142e5bfd0_0 *)sub_144d9c160(32, 8);
     if (v1 != NULL) {
         sub_142e5bfd0(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_142e5bfb0(uint64_t a1, struct s_142e5bfd0_0 *a2)

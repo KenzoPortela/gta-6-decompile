@@ -22,11 +22,10 @@ void sub_145237ba0(struct class_14646d8b0 *a1)
     uint64_t v1, v3;
     uint32_t v2;
 
-    sub_145237f20(((struct s_1401a2420_33 *)(a1)), 0);
+    sub_145237f20(a1, 0);
     if ((a1->f0x2d_8 & 0x20) != 0) {
         v1 = sub_140dd89c0(a1) + 44;
-        v2 = *(uint32_u *)v1;
-        *(uint32_u *)v1 = v2 - 1;
+        v2 = atomic_add32(v1, 0xffffffff);
         if (v2 == 1) {
             sub_1403aa830(a1);
         }
@@ -49,7 +48,7 @@ void class_14646d530::deleting_dtor(uint8_t a2)
             return;
         }
     } else if (a2 != 0 || *(uint8_t *)&g_1477ae3a2 != 0 || this->f0x10_32 == *(uint32_u *)&g_1477ae494) {
-        sub_140004b40(((struct s_140004b40_0 *)(&g_1477ae450)));
+        sub_140004b40(&g_1477ae450);
         v1 = (uint64_t)*(uint32_u *)&g_1477ae490 << 4;
         v2 = v1 + (uint64_t)g_1477ae478;
         v3 = *(uint16_u *)v2;
@@ -61,7 +60,7 @@ void class_14646d530::deleting_dtor(uint8_t a2)
             v8 = (void *)sub_144d9c140(8, v7 + 128);
             memcpy(v8, v5, v7);
             if (v5 != NULL) {
-                sub_144d9c130(((uint64_t)(v5)));
+                sub_144d9c130(v5);
             }
             *(uint16_u *)v6 = v3 + 16;
             *(ptr_u *)v4 = v8;
@@ -71,16 +70,16 @@ void class_14646d530::deleting_dtor(uint8_t a2)
             v9 = v3;
         }
         *(uint16_u *)v2 = v9 + 1;
-        *(ptr_u *)(((char *)(v5)) + ((uint64_t)(uint16_t)v9 << 3)) = this;
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_1477ae450))); return;
+        *(ptr_u *)(v5 + ((uint64_t)(uint16_t)v9 << 3)) = this;
+        sub_144d9dab0(&g_1477ae450); return;
     }
     v10 = (uint64_t)this->vt->vf14;
     if (v10 == (uint64_t)class_14646d6d0__deleting_dtor) {
-        *(v256_u *)(((char *)((void *)this)) + 736) = v256(0, 0, 0, 0);
-        this->vt = ((struct class_14646d530_vtbl *)((void *)&g_14646d530));
-        sub_144fb0750(((void *)(this->f0x268_64)));
+        *(v256_u *)((void *)this + 736) = v256(0, 0, 0, 0);
+        this->vt = (void *)&g_14646d530;
+        sub_144fb0750(this->f0x268_64, 48);
         ((struct class_14646d8b0 *)((struct class_14646d8b0 *)this))->dtor();
-        sub_144d9c130(((uint64_t)(this))); return;
+        sub_144d9c130(this, 64); return;
     }
     ((fn_t)v10)(this, 1); return;
 }

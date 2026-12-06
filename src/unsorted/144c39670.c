@@ -9,7 +9,7 @@ void sub_144c39670(void *a1, struct s_144c39670_1 *a2)
     void *v1;
 
     if (a2 != NULL) {
-        if ((uint8_t)VCALL(a2, 17)(a2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 17))(a2)   != 0) {
             *(ptr_u *)a1 = a2;
             v1 = (void *)a2->f0x8_64;
             if (*(uint8_t *)(v1 + 89) == 1 && *(uint8_t *)(v1 + 74) != 1) {

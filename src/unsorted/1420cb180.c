@@ -4,7 +4,7 @@
 #include "unsorted/140007b80.h"
 #include "unsorted/14001cc30.h"
 
-void class_1465eab90__vf0(struct class_1465eab90 *self, struct s_1420cb180_1 *a2)
+uint64_t class_1465eab90__vf0(struct class_1465eab90 *self, struct s_1420cb180_1 *a2)
 {
     uint64_t v1, v2, v3, v4, v5, v6;
 
@@ -20,7 +20,7 @@ void class_1465eab90__vf0(struct class_1465eab90 *self, struct s_1420cb180_1 *a2
     v5 = a2->f0x0_64;
     v6 = a2->f0x8_64;
     if (v5 == 0) {
-        ((fn_t)v6)(5, v4); return;
+        return ((fn_t)v6)(5, v4);
     }
-    ((fn_t)v6)(v5, 5, v4); return;
+    return ((fn_t)v6)(v5, 5, v4);
 }

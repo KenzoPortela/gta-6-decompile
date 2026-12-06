@@ -3,12 +3,12 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_1435a08c0_16 s_140004430_0
 #define s_1435a08c0_35 s_140004430_0
 #define s_1435a0ac0_35 s_140004430_0
+#define s_1435a0ac0_37 s_140004430_0
+#define s_1435a0cb0_16 s_140004430_0
 #define s_1435a0cb0_38 s_140004430_0
-#define s_1435a0ac0_37 s_140006660_38
-#define s_1435a08c0_40 s_140032520_39
-#define s_1435a08c0_37 s_140032520_50
 #define s_14359ea30_32 s_1400682f0_33
 #define s_14359ea30_33 s_14000b5b0_33
 #define s_14359f750_0 s_140095400_0
@@ -16,9 +16,9 @@ extern "C" {
 #define s_1435a08c0_32 s_140001550_32
 #define s_1435a08c0_33 s_140003a10_33
 #define s_1435a08c0_34 s_1400313f0_36
-#define s_1435a08c0_36 s_140003a10_33
 #define s_1435a08c0_38 s_140003a10_33
-#define s_1435a08c0_39 s_140003a10_33
+#define s_1435a08c0_39 s_140125ba0_53
+#define s_1435a08c0_40 s_140125ba0_53
 #define s_1435a08c0_41 s_140003a10_33
 #define s_1435a0ac0_32 s_140001550_32
 #define s_1435a0ac0_33 s_140003a10_33
@@ -72,6 +72,34 @@ struct s_1435a06c0_33 {
     uint32_t f0x30_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1435a06c0_33) == 52, "");
+struct s_1435a08c0_36 {
+    union {
+        struct __attribute__((packed)) {
+            uint8_t _pad_0x0[8];
+            uint8_t f0x8_8;
+            uint8_t _pad_0x9[7];
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad1_0x0[8];
+            uint64_t f0x8_64;
+        };
+    };
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1435a08c0_36) == 16, "");
+struct s_1435a08c0_37 {
+    union {
+        struct __attribute__((packed)) {
+            uint8_t _pad_0x0[8];
+            uint8_t f0x8_8;
+            uint8_t _pad_0x9[7];
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad1_0x0[8];
+            uint64_t f0x8_64;
+        };
+    };
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1435a08c0_37) == 16, "");
 struct s_1435a0ac0_0 {
     uint8_t _pad_0x0[76];
     union { uint32_t f0x4c_32; float f0x4c_f32; };

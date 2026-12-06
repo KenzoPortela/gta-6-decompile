@@ -23,7 +23,7 @@ int32_t class_1466899e0::vf63(void *a2, uint8_t a3, void *a4)
     } else {
         v5 = *(uint128_t *)a2;
         if (a3 == 0) {
-            sub_1450fcbe0(((void *)(this->f0x48_64)), local_a8);
+            sub_1450fcbe0(this->f0x48_64, local_a8);
             v6 = *(uint128_t *)local_a8;
             v7 = *(uint32_u *)&local_a8[12];
             v8 = v_shuffle32x4(v7, v7, 0, 0, 0, 0);

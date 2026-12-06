@@ -8,8 +8,6 @@
 #include "unsorted/141c47940.h"
 #include "unsorted/14239abd0.h"
 #include "unsorted/144d9a260.h"
-uint64_t g_146c57c90(FD_ANYARGS);
-uint64_t g_146c57ce8(FD_ANYARGS);
 
 uint64_t sub_143e3d9d0(uint64_t a1, uint32_t a2)
 {
@@ -34,15 +32,15 @@ uint64_t sub_143e3d9d0(uint64_t a1, uint32_t a2)
     return (uint64_t)&g_146c57d1c;
 }
 
-void sub_143e3da50(void)
+struct class_1465557c8 *sub_143e3da50(void)
 {
     struct class_1465557c8 *v1;
 
-    v1 = (struct class_1465557c8 *)sub_144d9c160(40);
+    v1 = (struct class_1465557c8 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         ((struct class_1465557c8 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_143e3da80(uint64_t a1, struct class_1465557c8 *a2)

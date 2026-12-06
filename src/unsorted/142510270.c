@@ -32,7 +32,7 @@ int32_t sub_142510270(struct s_142510270_0 *a1, uint32_t a2, uint32_t a3)
         }
         v9 = *(ptr_u *)((void *)a1 + (v2 << 3) + 64);
         if (v9 == NULL) goto continue_b10;
-        if ((uint32_t)VCALL(v9, 27)(v9, v6, v7, v8)   == a3) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v9, 27))(v9, v6, v7, v8)   == a3) {
             v10 = v2;
             break;
         }

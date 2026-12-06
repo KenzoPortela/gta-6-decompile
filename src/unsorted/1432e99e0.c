@@ -15,7 +15,7 @@ void sub_1432e99e0(struct s_1432e99e0_0 *a1, struct s_1432e99e0_1 *a2, void *a3,
     sub_1432e9a10(a1->f0x10_64, a3, a4); return;
 }
 
-int8_t sub_1432e9a10(struct s_1432e9a10_0 *a1, void *a2, uint8_t a3)
+void sub_1432e9a10(struct s_1432e9a10_0 *a1, void *a2, uint8_t a3)
 {
     uint32_t v1;
 
@@ -25,7 +25,7 @@ int8_t sub_1432e9a10(struct s_1432e9a10_0 *a1, void *a2, uint8_t a3)
         v1 = *(uint32_u *)(a1->f0x80_64 + ((uint64_t)a3 << 2));
     }
     *(uint32_u *)a2 = v1;
-    return a3;
+    return;
 }
 
 void sub_1432e9a30(uint32_t a1, void *a2, void *a3, uint8_t a4)

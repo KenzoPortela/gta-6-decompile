@@ -4,7 +4,7 @@
 #include "unsorted/1401bd0b0.h"
 #include "unsorted/140a2a660.h"
 
-void sub_1433f1530(struct s_1433f1530_0 *a1, void *a2)
+uint64_t sub_1433f1530(struct s_1433f1530_0 *a1, void *a2)
 {
     void *v1, *v4;
     int32_t v2;
@@ -12,7 +12,7 @@ void sub_1433f1530(struct s_1433f1530_0 *a1, void *a2)
 
     v1 = (void *)a1->f0x170_64;
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = *(uint32_u *)a2;
     if (v2 > -485329029) {
@@ -22,7 +22,7 @@ void sub_1433f1530(struct s_1433f1530_0 *a1, void *a2)
             v3 = 4;
         } else {
             if (v2 != 1945557107) {
-                return;
+                return (uint64_t)v1;
             }
             v3 = 1;
         }
@@ -32,12 +32,12 @@ void sub_1433f1530(struct s_1433f1530_0 *a1, void *a2)
         v3 = 2;
     } else {
         if (v2 != -817092826) {
-            return;
+            return (uint64_t)v1;
         }
         v3 = 3;
     }
     v4 = v1 + (v3 << 5);
-    sub_1401bd0b0(v4 + 8);
+    v1 = (void *)sub_1401bd0b0(v4 + 8);
     *(uint8_t *)(v4 + 32) = 1;
-    return;
+    return (uint64_t)v1;
 }

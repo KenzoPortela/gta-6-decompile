@@ -47,23 +47,24 @@ void sub_145949650(uint64_t a1)
 
 void sub_1459496a0(struct s_14139b400_1 *a1)
 {
-    uint32_t v1;
+    uint32_t v1, v3;
     uint64_t v2;
-    void *v3;
+    void *v4;
 
     v1 = *(uint32_u *)&g_1478aba34;
     if (v1 != *(uint32_u *)&g_1478aba30) {
         v2 = v1;
     } else {
-        sub_145949710((v1 > 1 ? v1 >> 1 : 1) + v1);
+        v3 = v1 >> 1;
+        sub_145949710((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_1478aba34;
     }
-    v3 = *(ptr_u *)&g_1478aba38;
+    v4 = *(ptr_u *)&g_1478aba38;
     *(uint32_u *)&g_1478aba34 = v2 + 1;
-    if (v3 == NULL) {
+    if (v4 == NULL) {
         return;
     }
-    sub_14139b400(v3 + (uint64_t)(uint32_t)v2 * 12, a1); return;
+    sub_14139b400(v4 + (uint64_t)(uint32_t)v2 * 12, a1); return;
 }
 
 void sub_145949710(uint32_t a1)

@@ -150,7 +150,9 @@ void sub_144f99bc0(struct s_1450a7200_0 *a1, uint32_t a2)
     struct s_144f99bc0_33 *v2;
     uint32_t v3, v5, v6, v7, v8, v9;
     struct s_144f99bc0_34 *v4;
-    void *v10, *v11;
+    bool v10;
+    uint8_t v11;
+    void *v12, *v13;
 
     v1 = (struct s_144f99bc0_32 *)sub_1450e1520(a2);
     if (v1 == NULL) {
@@ -170,13 +172,18 @@ void sub_144f99bc0(struct s_1450a7200_0 *a1, uint32_t a2)
     v7 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v6 << 2));
     v8 = ~v7 & v4->f0x30_32;
     v9 = v7 & 0x7fe0000;
-    if ((v8 == 0 && v9 == v5) || ((v8 == 0) & (v9 == v5)) == 1) {
-        v10 = (void *)v4->f0x0_64;
-        if (v10 != NULL) {
-            v11 = v10 + v6 * v4->f0x8_32;
-            if (*(uint64_u *)(v11 + 56) != 0) {
-                sub_1400fc330(a1, v11); return;
-            }
+    v10 = v9 == v5;
+    v11 = v8 == 0;
+    if (v8 != 0 || v9 != v5) {
+        if ((v11 & v10) != 1) {
+            return;
+        }
+    }
+    v12 = (void *)v4->f0x0_64;
+    if (v12 != NULL) {
+        v13 = v12 + v6 * v4->f0x8_32;
+        if (*(uint64_u *)(v13 + 56) != 0) {
+            sub_1400fc330(a1, v13); return;
         }
     }
     return;
@@ -349,9 +356,9 @@ void sub_144f99de0(struct s_1450a7200_0 *a1, uint32_t a2, void *a3, uint32_t a4)
 
 void sub_144f99f30(struct s_1450a7200_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v3, v8, v9;
-    uint32_t v2, v4, v7;
-    int32_t v5, v10, v11;
+    uint64_t v1, v3, v9, v10;
+    uint32_t v2, v4, v7, v8;
+    int32_t v5, v11, v12;
     struct s_144f99f30_32 *v6;
     uint8_t local_118[56];
 
@@ -370,20 +377,21 @@ void sub_144f99f30(struct s_1450a7200_0 *a1, uint32_t a2)
             sub_1400fc330(a1, v6);
         }
         v7 = v6->f0x9c_32;
-        v8 = sub_144f99da0(v7);
-        v9 = sub_144f99dc0(v7);
-        if ((int32_t)v3 > 20 || v8 == 0) {
-            v3 = (uint32_t)(v3 - 1);
+        v8 = v3 - 1;
+        v9 = sub_144f99da0(v7);
+        v10 = sub_144f99dc0(v7);
+        if ((int32_t)v3 > 20 || v9 == 0) {
+            v3 = v8;
         } else {
-            v10 = v4 == 19 ? 0 : v4 + 1;
-            *(uint64_u *)(local_118 + ((int64_t)v10 << 3) + 40) = v8;
-            v4 = v10;
-        }
-        if ((((int32_t)v3 < 20) & (v9 != 0)) == 1) {
             v11 = v4 == 19 ? 0 : v4 + 1;
             *(uint64_u *)(local_118 + ((int64_t)v11 << 3) + 40) = v9;
-            v3 = (uint32_t)v3 + 1;
             v4 = v11;
+        }
+        if ((((int32_t)v3 < 20) & (v10 != 0)) == 1) {
+            v12 = v4 == 19 ? 0 : v4 + 1;
+            *(uint64_u *)(local_118 + ((int64_t)v12 << 3) + 40) = v10;
+            v3 = (uint32_t)v3 + 1;
+            v4 = v12;
         }
         v2 = v5;
     } while ((uint32_t)v3 != 0);

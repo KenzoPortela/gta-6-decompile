@@ -33,7 +33,7 @@ uint64_t sub_1429712c0(struct s_1429712c0_0 *a1, void *a2, void *a3, uint8_t a4)
                 v6 = (void *)sub_144e3bfa0(v5);
                 sub_144e8f430(v6, *(uint32_u *)&g_147bba034);
                 local_58 = *(uint128_t *)a2;
-                if ((uint8_t)VCALL(v5, 22)(v5, &local_58)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5, &local_58)   != 0) {
                     return (uint64_t)v5;
                 }
                 v4 = a1->f0x1788_32;
@@ -52,7 +52,7 @@ uint64_t sub_1429712c0(struct s_1429712c0_0 *a1, void *a2, void *a3, uint8_t a4)
             sub_144e8f430(v8, *(uint32_u *)&g_147bba034);
             if (sub_14266e110(v5) == v2) {
                 local_58 = *(uint128_t *)a2;
-                if ((uint8_t)VCALL(v5, 22)(v5, &local_58)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5, &local_58)   != 0) {
                     return (uint64_t)v5;
                 }
             }
@@ -68,7 +68,7 @@ uint64_t sub_1429712c0(struct s_1429712c0_0 *a1, void *a2, void *a3, uint8_t a4)
             v11 = (struct s_14266d3d0_0 *)sub_144e8f430(v10, *(uint32_u *)&g_147bba034);
             if ((uint8_t)sub_14266d3d0(v11, *(uint32_u *)a3, v2, 0) != 0) {
                 local_58 = *(uint128_t *)a2;
-                if ((uint8_t)VCALL(v5, 22)(v5, &local_58, v2, 0)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5, &local_58, v2, 0)   != 0) {
                     return (uint64_t)v5;
                 }
             }
@@ -85,7 +85,7 @@ uint64_t sub_1429712c0(struct s_1429712c0_0 *a1, void *a2, void *a3, uint8_t a4)
             if (sub_14266e110(v5) != v2) goto continue_b8;
             if ((uint8_t)sub_14266d3d0(v14, *(uint32_u *)a3, v2, 1) != 0) {
                 local_58 = *(uint128_t *)a2;
-                if ((uint8_t)VCALL(v5, 22)(v5, &local_58, v2, 1)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5, &local_58, v2, 1)   != 0) {
                     return (uint64_t)v5;
                 }
             }

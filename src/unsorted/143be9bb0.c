@@ -48,7 +48,7 @@ void sub_143be9c00(struct s_143be9c00_0 *a1, struct s_143be9c00_1 *a2)
     sub_145efad60(a1, 11);
     sub_145efad60(a1, 4);
     if ((a1->f0x10_8 & 0x20) == 0) {
-        if ((uint8_t)sub_141169360(a1) == 0) {
+        if ((uint8_t)sub_141169360(a1, 4)   == 0) {
             v3 = (__clobbered_r8 & 0xffffffffffffff00) | 1;
         } else {
             v4 = a2->f0x9c_32;

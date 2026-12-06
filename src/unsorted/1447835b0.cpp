@@ -7,12 +7,14 @@
 #include "unsorted/14016cf40.h"
 #include "unsorted/144dc9ca0.h"
 
-void sub_1447835b0(struct s_144dc9cb0_0 *a1, struct class_14668baa0 *a2, uint32_t a3, uint32_t a4, uint32_t a5)
+uint64_t sub_1447835b0(struct s_144dc9cb0_0 *a1, struct class_14668baa0 *a2, uint32_t a3, uint32_t a4, uint32_t a5)
 {
+    uint64_t v1;
     uint32_t local_14;
 
-    if ((uint8_t)sub_144dc9ca0(a1, a3, a5, &local_14) == 0) {
-        return;
+    v1 = sub_144dc9ca0(a1, a3, a5, &local_14);
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
-    ((struct class_14668baa0 *)(a2))->vf23(a4, local_14); return;
+    return ((struct class_14668baa0 *)(a2))->vf23(a4, local_14);
 }

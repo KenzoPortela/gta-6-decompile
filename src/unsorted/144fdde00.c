@@ -5,16 +5,15 @@
 #include "unsorted/141ba6780.h"
 #include "unsorted/142b08d60.h"
 
-void sub_144fdde00(void)
+int32_t sub_144fdde00(void)
 {
     uint32_t v1, v2, v5;
     struct class_146324b70 *v3;
     uint64_t v4;
 
-    v1 = *(uint32_u *)&g_14ab5d5b0;
-    *(uint32_u *)&g_14ab5d5b0 = v1 + 1;
+    v1 = atomic_add32((uint64_t)&g_14ab5d5b0, 1);
     if (v1 > 108) {
-        return;
+        return v1;
     }
     v2 = v1;
     do {
@@ -27,9 +26,8 @@ void sub_144fdde00(void)
             class_146324b70__vf1(v3);
         }
     continue_b5:
-        v5 = *(uint32_u *)&g_14ab5d5b0;
-        *(uint32_u *)&g_14ab5d5b0 = v5 + 1;
+        v5 = atomic_add32((uint64_t)&g_14ab5d5b0, 1);
         v2 = v5;
     } while (v2 < 109);
-    return;
+    return v5;
 }

@@ -27,8 +27,7 @@ void sub_145ebf390(uint16_t a1, uint16_t a2)
     v5 = 2048;
     do {
         v6 = *(uint64_u *)v3;
-        v7 = *(uint64_u *)v3;
-        *(uint64_u *)v3 = v6 == v7 ? v6 | v4 : v7;
+        v7 = atomic_cas64(v3, v6, v6 | v4);
         if (v6 == v7) {
             return;
         }

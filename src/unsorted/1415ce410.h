@@ -61,7 +61,7 @@ extern "C" {
 #define s_1415d3270_35 s_14001de10_33
 #define s_1415d3270_36 s_140060340_1
 #define s_1415d3270_37 s_1404184a0_51
-#define s_1415d4170_34 s_1403a4fc0_34
+#define s_1415d4170_34 s_1403a4fc0_33
 #define s_1415d42b0_3 s_140006c10_32
 #define s_1415d42b0_33 s_14001de10_33
 #define s_1415d42b0_36 s_14001de10_33
@@ -184,11 +184,11 @@ struct s_140006c10_32;
 
 void sub_1415ce410(struct class_146697800 *a1, struct class_1466998a0 *a2, struct s_1415d18e0_0 *a3, void *a4, uint64_t a5, uint64_t a6);
 void sub_1415cfa00(struct class_146697800 *a1, void *a2, struct class_146696f80 *a3, uint32_t a4, uint64_t a5, uint64_t a6);
-uint128_t sub_1415cfc30(void *a1, struct s_1415cfc30_1 *a2, struct s_1415cfc30_2 *a3, void *a4);
+void sub_1415cfc30(void *a1, struct s_1415cfc30_1 *a2, struct s_1415cfc30_2 *a3, void *a4);
 void sub_1415cfea0(struct class_146697800 *a1, void *a2);
-uint128_t sub_1415d01f0(struct class_146697800 *a1, void *a2, void *a3);
+void sub_1415d01f0(struct class_146697800 *a1, void *a2, void *a3);
 void sub_1415d0790(struct class_146697800 *a1, struct s_1415d0790_1 *a2, struct class_146696f80 *a3, void *a4, uint64_t a5);
-uint128_t sub_1415d0d00(struct s_1415d0d00_0 *a1, void *a2, void *a3, void *a4);
+void sub_1415d0d00(struct s_1415d0d00_0 *a1, void *a2, void *a3, void *a4);
 void sub_1415d0da0(struct class_146697800 *a1, void *a2, struct class_146696f80 *a3, void *a4, uint64_t a5);
 uint128_t sub_1415d0f00(void *a1, void *a2);
 void sub_1415d0f10(void *a1, void *a2, struct class_146696f80 *a3, uint32_t a4, uint64_t a5);
@@ -198,10 +198,10 @@ int8_t sub_1415d18e0(struct s_1415d18e0_0 *a1, void *a2);
 void sub_1415d1a80(struct s_1415d1a80_0 *a1, void *a2, struct class_146696f80 *a3);
 int8_t sub_1415d25b0(struct s_1415d25b0_0 *a1, struct class_146696f80 *a2, uint64_t a3, uint32_t a4);
 void sub_1415d2ad0(struct s_1415d2ad0_0 *a1, void *a2, struct class_146699e40 *a3, void *a4, uint8_t a5, uint8_t a6, uint8_t a7);
-uint128_t sub_1415d3130(void *a1, void *a2, void *a3);
-uint128_t sub_1415d3190(void *a1, void *a2, void *a3, void *a4);
-uint128_t sub_1415d3200(void *a1, void *a2, void *a3);
-uint128_t sub_1415d3250(void *a1, void *a2, void *a3);
+void sub_1415d3130(void *a1, void *a2, void *a3);
+void sub_1415d3190(void *a1, void *a2, void *a3, void *a4);
+void sub_1415d3200(void *a1, void *a2, void *a3);
+void sub_1415d3250(void *a1, void *a2, void *a3);
 void sub_1415d3270(struct class_146697800 *a1, struct class_146696f80 *a2, struct s_1415d3270_2 *a3);
 void sub_1415d4110(void *a1, void *a2, void *a3);
 void *sub_1415d4150(struct class_146699460 *a1, void *a2);

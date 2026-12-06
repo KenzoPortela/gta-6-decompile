@@ -10,7 +10,7 @@
 #include "unsorted/14446da20.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145e51790(void)
+int32_t sub_145e51790(void)
 {
     *(uint128_u *)&g_149dd7bb0 = 0;
     atexit(sub_14445c040);
@@ -28,5 +28,5 @@ void sub_145e51790(void)
     *(uint64_u *)&g_149dd7d20 = 0xffffffff00000000;
     *(uint32_u *)&g_149dd7d30 = 0;
     *(uint32_u *)&g_149dd7d3c = 1000;
-    return;
+    return 127;
 }

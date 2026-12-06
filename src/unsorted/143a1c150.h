@@ -66,12 +66,12 @@ void sub_143a1c5e0(struct s_143a1c5e0_0 *a1);
 void sub_143a1cce0(struct s_143a1cce0_0 *a1);
 void sub_143a1d140(struct s_143a1d140_0 *a1);
 void sub_143a1d6d0(struct s_143a1d6d0_0 *a1);
-void sub_143a1d900(void *a1);
+uint64_t sub_143a1d900(void *a1);
 int8_t sub_143a1d980(struct class_1462e68f0 *a1);
-uint64_t sub_143a1d9a0(struct s_143a1d9a0_0 *a1, void *a2, void *a3);
-int32_t sub_143a1d9d0(void *a1);
+void sub_143a1d9a0(struct s_143a1d9a0_0 *a1, void *a2, void *a3);
+void sub_143a1d9d0(void *a1);
 void sub_143a1da90(uint128_t a1);
-uint64_t sub_143a1db20(void *a1, uint64_t a2, void *a3, void *a4, uint64_t a5);
+void sub_143a1db20(void *a1, uint64_t a2, void *a3, void *a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

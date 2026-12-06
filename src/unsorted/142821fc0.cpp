@@ -18,7 +18,7 @@ uint128_t class_1462f9b60::vf3(struct s_1400016d0_33 *a2, uint8_t a3)
     struct s_142232cf0_0 *v1;
     uint64_t v2, v3;
     float v4, v6;
-    uint128_t v5;
+    uint128_t v5, v7;
 
     v1 = (struct s_142232cf0_0 *)sub_1450718b0(a2, 1);
     if ((uint32_t)this->f0x8_8 - 1 == a3) {
@@ -42,8 +42,9 @@ uint128_t class_1462f9b60::vf3(struct s_1400016d0_33 *a2, uint8_t a3)
         v4 = this->f0x38_f32;
         v5 = (uint128_t)as_u32(v4) ^ u128(0x8000000080000000, 0x8000000080000000);
         v6 = f32_max_x86(as_f32((uint32_t)v5), v4);
+        v7 = insert128(v5, as_u32(v6), 0, 32);
         if (!(1e-5f > v6)) {
-            return insert128(v5, as_u32(v6), 0, 32);
+            return v7;
         }
     }
     return this->vt->vf2(this, 0);

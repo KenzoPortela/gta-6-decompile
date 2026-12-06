@@ -8,7 +8,7 @@
 #include "unsorted/145338110.h"
 #include "unsorted/145534890.h"
 
-void sub_145338020(struct s_145338020_0 *a1, void *a2, struct s_145338020_2 *a3)
+uint64_t sub_145338020(struct s_145338020_0 *a1, void *a2, struct s_145338020_2 *a3)
 {
     struct s_145338020_34 *v1;
     void *v2;
@@ -18,13 +18,12 @@ void sub_145338020(struct s_145338020_0 *a1, void *a2, struct s_145338020_2 *a3)
     v1 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4696);
     if (*(int8_t *)((v1 != NULL ? (uint64_t)v1 : *(uint64_u *)&g_14abcd240 + 104) + 20) < 0) {
         sub_145534890(local_68, "0x%016I64x", *(uint64_u *)a2);
-        VCALL(a1, 37)(a1, a2, local_68, a3);
-        return;
+        return VCALL(a1, 37)(a1, a2, local_68, a3);
     }
     v2 = (void *)sub_145338110(*(uint8_t *)(a3->f0x8_64 + 34), *(uint64_u *)a2);
     v3 = *(uint64_u *)(a1->f0x0_64 + 296);
     if (v3 != (uint64_t)class_14659fc90__vf37) {
-        ((fn_t)v3)(a1, a2, v2, a3); return;
+        return ((fn_t)v3)(a1, a2, v2, a3);
     }
-    class_14659fc90__vf37((struct class_14659fc90 *)a1, __noarg, v2, a3); return;
+    return class_14659fc90__vf37((struct class_14659fc90 *)a1, __noarg, v2, a3);
 }

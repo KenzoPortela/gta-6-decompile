@@ -11,7 +11,7 @@ uint64_t sub_143dfda60(uint64_t a1, uint32_t a2)
     return sub_140aeb590(a2, a2, ((uint32_t)a1 & 3) != 1 ? a1 & 0xfffffffffffffff8 : (uint64_t)&g_14abc4750);
 }
 
-void sub_143dfda80(struct s_143dfda80_0 *a1)
+uint64_t sub_143dfda80(struct s_143dfda80_0 *a1)
 {
     struct s_143dfda80_32 *v1;
     uint64_t v2, v5, v6, v7;
@@ -34,5 +34,5 @@ void sub_143dfda80(struct s_143dfda80_0 *a1)
     }
     v7 = sub_143dfda60(v4->f0x10_64, v3);
     *(uint64_u *)a1->f0x8_64 = v7;
-    return;
+    return v7;
 }

@@ -15,7 +15,7 @@ void sub_141dbc500(struct s_141dbc500_0 *a1)
     if ((a1->f0x20_64 | a1->f0x10_64) == 0) {
         v3 = a1->f0x8_32;
     } else {
-        v3 = (uint32_t)((fn_t)a1->f0x28_64)((void *)a1 + 16);
+        v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)a1->f0x28_64))((void *)a1 + 16);
     }
     a1->f0x30_32 = (uint32_t)sub_1451cce80(v3 + v2, v1);
     return;

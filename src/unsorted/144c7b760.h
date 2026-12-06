@@ -7,7 +7,7 @@ extern "C" {
 #define s_144c7b7f0_32 s_1400016d0_33
 #define s_144c7b860_32 s_1400016d0_33
 #define s_144c7b910_32 s_144c7b760_33
-#define s_144c7b8c0_32 s_140096f50_45
+#define s_144c7b8c0_32 s_140096f50_41
 #define s_144c7b9c0_1 s_140ac32e0_1
 
 struct s_144c7b760_33 {

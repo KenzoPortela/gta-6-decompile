@@ -99,8 +99,7 @@ void sub_1402b5780(struct s_1402b5780_0 *a1, uint32_t a2, struct s_1402b5780_2 *
         *(uint8_t *)local_6e0 = 2;
         v16 = (uint64_t)local_ac0;
     } else {
-        v17 = v1->f0x70_16;
-        v1->f0x70_16 = v17 - 1;
+        v17 = atomic_add16((uint64_t)&v1->f0x70_16, 0xffff);
         if (v17 != 1) {
             return;
         }

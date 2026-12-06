@@ -23,7 +23,7 @@ int32_t class_1461d8660::vf7(struct s_140005030_32 *a2)
     float v7, v8;
     uint32_t local_3c;
 
-    v1 = (struct s_142457980_32 *)sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x1f0_64)));
+    v1 = (struct s_142457980_32 *)sub_1451dc190(this->f0x1f0_64);
     if (v1 == NULL) {
         return 0;
     }
@@ -38,7 +38,7 @@ int32_t class_1461d8660::vf7(struct s_140005030_32 *a2)
         return v2;
     }
     local_3c = 0;
-    v4 = ((uint64_t)(sub_142ab15d0(((struct s_142ab15d0_0 *)(v3)), &local_3c)));
+    v4 = sub_142ab15d0(v3, &local_3c);
     if (v4 == 0) {
         return v2;
     }
@@ -47,7 +47,7 @@ int32_t class_1461d8660::vf7(struct s_140005030_32 *a2)
     if (v6) {
         v7 = 0.0f;
     } else {
-        v7 = (float)(int32_t)VCALL(v3, 10)(v3);
+        v7 = (float)((int32_t (*)(FD_ANYARGS))VCALL(v3, 10))(v3);
     }
     if (v6) {
         v8 = 0.0f;

@@ -12,7 +12,7 @@ float class_146372070::vf1(void *a2)
     local_18 = *(uint128_t *)a2;
     v1 = this->sub_1404e22b0(&local_18);
     v2 = this->f0x8_32;
-    if (__builtin_expect(!!(v2 < 1), 0)) {
+    if (v2 < 1) {
         v3 = 0x3f800000;
     } else {
         v3 = as_u32(1.0f - (float)(int32_t)v1 / (float)v2);

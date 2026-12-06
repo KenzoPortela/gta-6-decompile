@@ -75,7 +75,7 @@ struct s_140003fc0_0;
 struct s_140003fc0_0;
 struct s_1400155c0_1;
 
-int32_t sub_14549b1f0(void *a1, void *a2);
+void sub_14549b1f0(void *a1, void *a2);
 int8_t sub_14549c410(uint64_t a1, struct s_14549c410_1 *a2);
 int8_t sub_14549c420(struct s_14549c420_0 *a1, struct s_14549c420_1 *a2, struct s_14549c420_2 *a3);
 void sub_14549c940(struct s_14549c940_0 *a1, uint32_t a2);

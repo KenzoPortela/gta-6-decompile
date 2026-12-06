@@ -10,7 +10,7 @@ void sub_1407dfc40(void *a1)
 
     sub_1407dfca0(&local_20, 0);
     *(uint128_u *)a1 = local_20;
-    if (__builtin_expect(!!(*(uint8_t *)&g_14849c02c != 0), 0)) {
+    if (*(uint8_t *)&g_14849c02c != 0) {
         sub_1407dfca0(&local_20, 1);
         v1 = local_20;
     } else {

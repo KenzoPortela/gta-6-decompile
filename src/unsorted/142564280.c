@@ -22,7 +22,7 @@ void sub_142564280(struct s_142564280_0 *a1, uint32_t a2, uint8_t a3)
     }
     v3 = (uint32_t)1 << ((uint8_t)a2 & 0x1f);
     a1->f0x15c_32 = (-(uint32_t)a3 & v3) | (~v3 & v1);
-    v4 = (struct s_1419f1d30_0 *)sub_1450e1520(*(uint32_u *)(a1->f0x10_64 + 156));
+    v4 = (struct s_1419f1d30_0 *)sub_1450e1520(*(uint32_u *)(a1->f0x10_64 + 156), (uint8_t)v3);
     if (v4 == NULL) {
         return;
     }

@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/1409cdb00.h"
 #include "unsorted/140576380.h"
+#include "unsorted/1409cd730.h"
 #include "unsorted/140c4eb90.h"
 #include "unsorted/141b774b0.h"
 #include "unsorted/144d9a260.h"
@@ -10,12 +11,13 @@
 void sub_1409cdb00(uint64_t a1, void *a2, void *a3)
 {
     void *v1, *v3, *v5, *v6, *v13, *v16, *v20, *v23, *v24, *v25, *v30, *v32, *v34, *v35, *v37, *v39, *v41,
-        *v42, *v43, *v44, *v47, *v48, *v50, *v52, *v54, *v55, *v57, *v63, *v67, *v68, *v69, *v70, *v73;
+        *v42, *v43, *v44, *v47, *v48, *v50, *v52, *v54, *v55, *v57, *v63, *v67, *v69, *v70, *v73;
     uint64_t v2, v4, v7, v8, v9, v10, v11, v12, v19, v26, v31, v33, v45, v46, v58, v59, v71, v72, v74;
     struct s_1409cdb00_32 *v14, *v15, *v56;
     uint32_t v17, v18, v21, v22, v28, v29, v36, v38, v49, v51, v60, v61, v62, v65, v66;
     struct s_1409cdb00_33 *v27;
     bool v40, v53, v64;
+    struct s_140c4eb90_1 *v68;
     uint32_t local_90;
     uint8_t local_88[48];
 

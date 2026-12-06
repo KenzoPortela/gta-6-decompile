@@ -59,7 +59,7 @@ extern uint16_t g_14abc4fc0;
 void sub_143e215d0(void);
 uint64_t sub_143e21ac0(void *a1);
 uint64_t sub_143e21b10(void *a1);
-int32_t sub_143e21b90(uint32_t a1, struct class_146551200 *a2, struct s_143e21b90_2 *a3);
+void sub_143e21b90(uint32_t a1, struct class_146551200 *a2, struct s_143e21b90_2 *a3);
 void sub_143e21d30(void);
 
 #ifdef __cplusplus

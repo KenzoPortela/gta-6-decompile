@@ -43,7 +43,7 @@ void sub_14135ab30(struct s_14135ab30_0 *a1, struct s_140f5dd90_0 *a2)
         a1->f0x7e8_32 = a1->f0x6d0_32;
         a1->f0x7d8_32 = a1->f0x6c0_32;
         v3 = a1->f0x6c4_32;
-        if ((uint8_t)VCALL(v1, 11)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 11))(v1)   != 0) {
             v4 = (void *)a1->f0x7d0_64;
             VCALL(v4, 14)(v4, &local_34);
             if ((local_34 & 1) != 0) {

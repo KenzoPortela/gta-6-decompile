@@ -1,7 +1,6 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145bf4820.h"
-#include "unsorted/1400049b0.h"
 #include "unsorted/1400063f0.h"
 #include "unsorted/1400095a0.h"
 #include "unsorted/1400095e0.h"
@@ -14,6 +13,7 @@
 #include "unsorted/1401f4640.h"
 #include "unsorted/14027aa70.h"
 #include "unsorted/1405f23c0.h"
+#include "unsorted/140668840.h"
 #include "unsorted/1406e9390.h"
 #include "unsorted/1407cc710.h"
 #include "unsorted/1408e8930.h"
@@ -39,10 +39,10 @@
 
 void sub_145bf4820(struct s_145bf4820_0 *a1)
 {
-    uint64_t v1, v2, v3;
+    uint64_t v1, v2, v3, v6;
     uint32_t v4;
     void *v5;
-    struct s_141defe60_0 *v6;
+    struct s_141defe60_0 *v7;
 
     *(uint32_u *)&g_149ff0078 = a1->f0x20_32;
     *(uint64_u *)&g_149ff007c = a1->f0x24_64;
@@ -71,18 +71,19 @@ void sub_145bf4820(struct s_145bf4820_0 *a1)
         v4 = a1->f0x4_32;
         if (v4 != 0) {
             v5 = (void *)a1->f0x8_64;
+            v6 = (uint64_t)v4 << 2;
             sub_1418d8b20(&g_149ff00b8, v4);
-            memcpy(*(uint64_u *)&g_149ff00c0, v5, (uint64_t)v4 << 2);
+            memcpy(*(uint64_u *)&g_149ff00c0, v5, v6);
             *(uint32_u *)&g_149ff00bc = v4;
         }
     }
     sub_145bf49d0((void *)a1 + 16);
     sub_141defe60(&g_149ff00f0, (void *)a1 + 84, 43);
     if (*(uint64_u *)&g_149ff82c0 == 0) {
-        v6 = (struct s_141defe60_0 *)sub_144f97130(0x81d0);
-        sub_145c17740(v6);
-        *(ptr_u *)&g_149ff82c0 = v6;
-        sub_141defe60(v6, (void *)a1 + 120, 29);
+        v7 = (struct s_141defe60_0 *)sub_144f97130(0x81d0);
+        sub_145c17740(v7);
+        *(ptr_u *)&g_149ff82c0 = v7;
+        sub_141defe60(v7, (void *)a1 + 120, 29);
     }
     sub_145bf4ae0();
     sub_145bf4bb0(); return;
@@ -91,9 +92,9 @@ void sub_145bf4820(struct s_145bf4820_0 *a1)
 void sub_145bf49d0(struct s_145bf49d0_0 *a1)
 {
     uint32_t v1;
-    void *v2, *v3, *v5;
-    uint64_t v4, v6;
-    uint128_t v7;
+    void *v2, *v3, *v4, *v7, *v8;
+    uint64_t v5, v6;
+    uint128_t v9;
 
     if ((void *)a1 == &g_149ff00d8) {
         return;
@@ -106,20 +107,22 @@ void sub_145bf49d0(struct s_145bf49d0_0 *a1)
     v2 = (void *)a1->f0x8_64;
     sub_145bf4a70(v1);
     v3 = *(ptr_u *)&g_149ff00e0;
-    v4 = 0;
+    v4 = v2 + 20;
+    v5 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 5);
+    v6 = 0;
     do {
-        v5 = v3 + v4;
-        if (v5 != NULL) {
-            v6 = (uint64_t)v2 + 20 + v4;
-            *(uint32_u *)(v5 + 8) = *(uint32_u *)(v6 - 12);
-            *(uint64_u *)v5 = *(uint64_u *)(v6 - 20);
-            *(uint64_u *)(v5 + 12) = *(uint64_u *)(v6 - 8);
-            v7 = *(uint128_u *)v6;
-            *(uint128_u *)(v5 + 32) = *(uint128_u *)(v6 + 12);
-            *(uint128_u *)(v5 + 20) = v7;
+        v7 = v3 + v6;
+        if (v7 != NULL) {
+            v8 = v4 + v6;
+            *(uint32_u *)(v7 + 8) = *(uint32_u *)(v8 - 12);
+            *(uint64_u *)v7 = *(uint64_u *)(v8 - 20);
+            *(uint64_u *)(v7 + 12) = *(uint64_u *)(v8 - 8);
+            v9 = *(uint128_u *)v8;
+            *(uint128_u *)(v7 + 32) = *(uint128_u *)(v8 + 12);
+            *(uint128_u *)(v7 + 20) = v9;
         }
-        v4 = v4 + 48;
-    } while (((uint64_t)v1 << 4) + ((uint64_t)v1 << 5) != v4);
+        v6 = v6 + 48;
+    } while (v5 != v6);
     *(uint32_u *)&g_149ff00dc = v1;
     return;
 }

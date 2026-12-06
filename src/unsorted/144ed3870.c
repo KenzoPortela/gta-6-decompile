@@ -15,8 +15,8 @@ void sub_144ed3870(struct s_144ed3870_0 *a1)
         for (;;) {
             sub_144ed38e0(a1->f0x0_64 + v1);
             v2 = v2 + 1;
-            if (v2 >= a1->f0x8_16) break;
             v1 = v1 + 24;
+            if (v2 >= a1->f0x8_16) break;
         }
     }
     v3 = a1->f0x0_64;

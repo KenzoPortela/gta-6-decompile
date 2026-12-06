@@ -36,9 +36,8 @@ int32_t sub_14575e650(void *a1, void *a2, void *a3)
         for (;;) {
             v6 = *(uint64_u *)&g_14a9af050;
             *(uint16_u *)(v6 + ((uint64_t)v1 << 1)) = v5;
-            v7 = *(uint16_u *)&g_14a9af048;
+            v7 = atomic_cas16((uint64_t)&g_14a9af048, (uint16_t)v5, v1);
             v8 = (uint16_t)v5 == v7;
-            *(uint16_u *)&g_14a9af048 = v8 ? v1 : v7;
             if ((uint16_t)v5 == v7) {
                 return (v6 & 0xffffffffffffff00) | 1;
             }

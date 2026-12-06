@@ -23,12 +23,12 @@ struct s_142f1b560_36 {
 _Static_assert(sizeof(struct s_142f1b560_36) == 24, "");
 
 struct class_14639efb0;
+struct class_14639efe0;
 struct s_140123730_33;
 
 extern const uint8_t g_14639efe0[];
 
-void class_14639efe0__vf1(uint64_t a1, struct s_142f1b560_1 *a2);
-void class_14639efe0__vf2(void);
+struct class_14639efe0 *class_14639efe0__vf2(void);
 
 #ifdef __cplusplus
 }

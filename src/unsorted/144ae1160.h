@@ -27,7 +27,7 @@ struct s_1405bcc30_0;
 extern uint32_t g_14a943c88;
 extern uint32_t g_14a943c8c;
 
-float sub_144ae1160(struct s_144ae1160_0 *a1, uint8_t a2);
+void sub_144ae1160(struct s_144ae1160_0 *a1, uint8_t a2);
 void sub_144ae1300(struct s_144ae1300_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus

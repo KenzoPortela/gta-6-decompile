@@ -50,7 +50,7 @@ extern uint64_t g_149e249a8;
 extern uint64_t g_149e249b0;
 
 void sub_14131c000(struct class_146308290 *a1);
-void sub_14131c030(void *a1, struct s_14131c030_1 *a2);
+uint64_t sub_14131c030(void *a1, struct s_14131c030_1 *a2);
 void sub_14131c090(uint32_t a1);
 void *sub_14131c0b0(void);
 void sub_14131c0c0(uint32_t a1);
@@ -97,7 +97,7 @@ void sub_14131d230(void *a1);
 void sub_14131d240(void *a1);
 void sub_14131d250(void *a1);
 void sub_14131d260(void *a1);
-void sub_14131d270(struct s_14131d270_0 *a1, void *a2);
+uint64_t sub_14131d270(struct s_14131d270_0 *a1, void *a2);
 void sub_14131d610(uint32_t a1);
 void sub_14131d9b0(struct s_14131d9b0_0 *a1);
 void sub_14131d9d0(void *a1);

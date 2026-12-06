@@ -19,7 +19,7 @@ struct s_140007b80_0;
 
 extern uint64_t g_14a91d030;
 
-void sub_140ed9aa0(struct s_140ed9aa0_0 *a1);
+uint64_t sub_140ed9aa0(struct s_140ed9aa0_0 *a1);
 
 #ifdef __cplusplus
 }

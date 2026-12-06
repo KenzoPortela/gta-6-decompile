@@ -3,7 +3,7 @@
 #include "unsorted/1451e2f80.h"
 #include "unsorted/14003bd80.h"
 
-void class_14667eb80::vf37(uint64_t a2)
+uint64_t class_14667eb80::vf37(uint32_t a2)
 {
-    return;
+    return *(uint64_u *)(this->f0x60_64 + ((uint64_t)a2 << 4));
 }

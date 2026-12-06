@@ -22,11 +22,10 @@ void sub_1453007e0(struct class_146622c78 *a1, uint16_t a2, uint16_t a3, uint64_
     return;
 }
 
-void class_146622c78__vf1(struct class_146622c78 *self, struct s_140557080_0 *a2, uint16_t a3, uint64_t a4)
+uint64_t class_146622c78__vf1(struct class_146622c78 *self, struct s_140557080_0 *a2, uint16_t a3, uint64_t a4)
 {
     uint128_t local_18;
 
     local_18 = *(uint128_t *)((void *)self + 96);
-    sub_140557080(a2, self->f0x58_64, a4, &local_18, a3);
-    return;
+    return sub_140557080(a2, self->f0x58_64, a4, &local_18, a3);
 }

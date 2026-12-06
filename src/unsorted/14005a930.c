@@ -36,7 +36,7 @@ void sub_14005a930(void)
     }
     v4 = (struct s_14005a930_37 *)sub_14005aa70();
     if (v4 != NULL) {
-        if ((uint16_t)(v4->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+        if ((uint16_t)((uint32_t)v4->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
             v2->f0x121a4_8 = 1;
             *(uint32_u *)local_16 = 0xffffffff;
             *(uint16_u *)&local_16[4] = 0xffff;

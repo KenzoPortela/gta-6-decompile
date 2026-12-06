@@ -14,7 +14,7 @@ void sub_140134b30(struct s_140134b30_0 *a1, uint32_t a2)
     float v11, v21, v22, v23, v26;
     uint128_t v25;
 
-    if (__builtin_expect(!!(a1->f0x30_8 == 1), 0)) {
+    if (a1->f0x30_8 == 1) {
         a1->f0x30_8 = 0;
         v1 = *(uint64_u *)&g_14ab7ef38;
         v2 = a1->f0x14_32;
@@ -29,7 +29,7 @@ void sub_140134b30(struct s_140134b30_0 *a1, uint32_t a2)
         v7 = (void *)a1 + 44;
     } else {
         if (a1->f0x1c_32 <= a2) {
-            if (__builtin_expect(!!(a1->f0x32_8 == 1), 1)) {
+            if (a1->f0x32_8 == 1) {
                 if (a1->f0x31_8 != 0) {
                     a1->f0x32_8 = 1;
                     v8 = (void *)a1 + 4;

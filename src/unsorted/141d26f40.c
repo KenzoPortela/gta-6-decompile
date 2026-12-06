@@ -7,23 +7,24 @@
 void sub_141d26f40(struct s_141d26f40_0 *a1)
 {
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3, v5;
+    void *v2, *v5;
+    uint64_t v3, v4, v6;
 
     v1 = a1->f0x12_16;
     v2 = (void *)a1->f0x8_64;
     if (v1 != 0) {
-        v3 = 0;
+        v3 = (uint32_t)v1 << 5;
+        v4 = 0;
         do {
-            v4 = v2 + v3;
-            if (*(uint16_u *)(v4 + 26) == 0) goto continue_b5;
-            v5 = *(uint64_u *)(v4 + 16);
-            if (v5 != 0) {
-                sub_144d9c130(v5);
+            v5 = v2 + v4;
+            if (*(uint16_u *)(v5 + 26) == 0) goto continue_b5;
+            v6 = *(uint64_u *)(v5 + 16);
+            if (v6 != 0) {
+                sub_144d9c130(v6);
             }
         continue_b5:
-            v3 = v3 + 32;
-        } while ((uint32_t)v1 << 5 != v3);
+            v4 = v4 + 32;
+        } while (v3 != v4);
     }
     if (v2 != NULL) {
         sub_144d9c130(v2);

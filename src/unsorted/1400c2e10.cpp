@@ -72,7 +72,7 @@ struct class_14667b360 *class_146530210::vf4()
     this->vt->vf2__purecall(this, local_88);
     v6 = (struct class_14667b090 *)sub_144f97130(112);
     local_98 = u128(0x3f8000003f800000, 0x3f8000003f800000);
-    class_14667b090__ctor(v6, &local_98);
+    ((struct class_14667b090 *)(v6))->ctor(&local_98);
     v6->f0x18_32 = 0xc21c1aec;
     this->vt->vf16__purecall(this, &local_a8);
     local_158 = local_a8;
@@ -257,7 +257,7 @@ struct class_14667b360 *class_146530210::vf4()
     if (this->f0x13_8 == 1) {
         v67 = (struct class_14667b090 *)sub_144f97130(112);
         local_148 = u128(0x3c23d70a3c23d70a, 0x3c23d70a3c23d70a);
-        class_14667b090__ctor(v67, &local_148);
+        ((struct class_14667b090 *)(v67))->ctor(&local_148);
         v67->f0x11_8 = v67->f0x11_8 | 0x80;
         v67->f0x18_32 = 0x329617b0;
         sub_1450349c0(((struct s_14002eb40_35 *)(v5)), this->f0x1a_16, ((struct s_14002eb40_35 *)(v67)), 1, 0);

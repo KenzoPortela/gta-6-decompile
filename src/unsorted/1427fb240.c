@@ -10,13 +10,14 @@
 
 void sub_1427fb240(struct s_1427fb240_0 *a1, void *a2)
 {
-    uint32_t v1, v4, v5, v12, v13;
+    uint32_t v1, v4, v5, v13, v14;
     uint64_t v2;
     struct s_1427fb240_32 *v3;
-    void *v6, *v7, *v14, *v15;
-    float v8, v9, v17;
-    uint128_t v10, v16;
-    struct s_1427fb240_33 *v11;
+    void *v6, *v7, *v15, *v16;
+    float v8, v9, v18;
+    uint128_t v10, v17, v19;
+    bool v11, v20;
+    struct s_1427fb240_33 *v12;
 
     v1 = a1->f0x28_32;
     v2 = (uint64_t)v1 & 0x1ffff;
@@ -50,23 +51,26 @@ void sub_1427fb240(struct s_1427fb240_0 *a1, void *a2)
     }
     v9 = f32_fma(v8, *(float_u *)&g_14a943774, a1->f0x50_f32);
     v10 = ~(uint128_t)(uint32_t)-(int32_t)(v9 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v9)), 0, 32);
+    v11 = f32_unordered(as_f32((uint32_t)v10), 0.0f);
     a1->f0x50_32 = v10;
-    if (f32_lessgreater(as_f32((uint32_t)v10), 0.0f) || f32_unordered(as_f32((uint32_t)v10), 0.0f)) {
+    if (f32_lessgreater(as_f32((uint32_t)v10), 0.0f) || v11) {
         if ((uint32_t)v2 != 0x1ffff) {
-            v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
-            if (v11 != NULL) {
-                v12 = *(uint32_u *)(v11->f0x28_64 + (v2 << 2));
-                if (((v12 >> 17) & 0x3ff) == v1 >> 22) {
-                    v13 = v11->f0x30_32;
-                    if ((v12 & v13) == v13) {
-                        v14 = (void *)v11->f0x0_64;
-                        if (v14 != NULL) {
-                            v15 = v14 + v11->f0x8_32 * (uint32_t)v2;
-                            ((uint128_t (*)(FD_ANYARGS))sub_1427fb420)(a1, a2, v15,   &v16);
-                            v17 = as_f32((uint32_t)v10) * as_f32((uint32_t)v16);
-                            if (v17 != 0.0f) {
-                                if (*(uint8_t *)(v15 + 48) == 3) {
-                                    sub_1432a9910(v15, insert128(v10, as_u32(v17), 0, 32));
+            v12 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
+            if (v12 != NULL) {
+                v13 = *(uint32_u *)(v12->f0x28_64 + (v2 << 2));
+                if (((v13 >> 17) & 0x3ff) == v1 >> 22) {
+                    v14 = v12->f0x30_32;
+                    if ((v13 & v14) == v14) {
+                        v15 = (void *)v12->f0x0_64;
+                        if (v15 != NULL) {
+                            v16 = v15 + v12->f0x8_32 * (uint32_t)v2;
+                            sub_1427fb420(a1, a2, v16,   &v17);
+                            v18 = as_f32((uint32_t)v10) * as_f32((uint32_t)v17);
+                            v19 = insert128(v10, as_u32(v18), 0, 32);
+                            v20 = f32_unordered(v18, 0.0f);
+                            if (f32_lessgreater(v18, 0.0f) || v20) {
+                                if (*(uint8_t *)(v16 + 48) == 3) {
+                                    sub_1432a9910(v16, v19);
                                 }
                             } else {
                                 a1->f0x28_32 = 0x1ffff;

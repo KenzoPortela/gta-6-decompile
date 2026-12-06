@@ -7,26 +7,29 @@
 #include "unsorted/1451cce80.h"
 #include "unsorted/145bb0e70.h"
 
-void class_146186f60__vf1(void)
+int32_t class_146186f60__vf1(void)
 {
     sub_1419bce00();
     sub_1457f6fe0();
     sub_1457f6f60();
     sub_1457f6fa0(__noarg, __noarg);
-    sub_1457f6f80(__noarg, __noarg); return;
+    return sub_1457f6f80(__noarg, __noarg);
 }
 
-float sub_1457f6f60(void)
+void sub_1457f6f60(void)
 {
     sub_145bb0f50();
     sub_145bb1470();
-    return sub_145bb1720();
+    sub_145bb1720(); return;
 }
 
-void sub_1457f6f80(uint64_t a1, uint64_t a2)
+int32_t sub_1457f6f80(uint64_t a1, uint64_t a2)
 {
-    *(uint8_t *)&g_14875e8e8 = (uint8_t)sub_1409d3e70(0xb6a2650, (a2 & 0xffffffffffffff00) | *(uint8_t *)&g_14875e8e8);
-    return;
+    uint64_t v1;
+
+    v1 = sub_1409d3e70(0xb6a2650, (a2 & 0xffffffffffffff00) | *(uint8_t *)&g_14875e8e8);
+    *(uint8_t *)&g_14875e8e8 = v1;
+    return v1;
 }
 
 void sub_1457f6fa0(uint64_t a1, uint64_t a2)

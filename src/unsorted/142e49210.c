@@ -16,7 +16,7 @@ __regs_t sub_142e49210(uint32_t a1)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        ((void (*)(FD_ANYARGS))sub_144e40a00)(v1, &local_18,   &v1);
+        sub_144e40a00(v1, &local_18,   &v1);
         v3 = local_18;
         v4 = v_fmul32x4(v3, v3);
         v5 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7)));

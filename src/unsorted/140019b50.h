@@ -3,6 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_140019b50_32 s_140001440_32
 #define s_144de8710_2 s_1420ad210_0
 
 struct s_140019b50_0 {
@@ -40,7 +41,7 @@ struct s_140019b50_0 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140019b50_0) == 194, "");
-struct s_140019b50_32 {
+struct s_140019b50_16 {
     union {
         struct __attribute__((packed)) {
             uint8_t _pad_0x0[36];
@@ -54,7 +55,7 @@ struct s_140019b50_32 {
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140019b50_32) == 160, "");
+_Static_assert(sizeof(struct s_140019b50_16) == 160, "");
 
 struct s_140019b50_0;
 struct s_1420ad210_0;

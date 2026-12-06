@@ -9,7 +9,7 @@ struct class_1465e2418 *class_1465e2418::ctor_2(float a2, float a3, float a4, ui
     uint32_t v1;
 
     v1 = a5;
-    this->vt = ((struct class_1465e2418_vtbl *)((void *)&g_1465e2418));
+    this->vt = (void *)&g_1465e2418;
     this->f0x8_32 = as_u32(a2);
     this->f0xc_32 = as_u32(a3);
     this->f0x10_32 = as_u32(a4);

@@ -8,5 +8,5 @@ uint64_t sub_14501c0b0(void *a1, uint32_t a2)
     uint64_t local_8;
 
     local_8 = (uint64_t)a1;
-    return ((uint64_t (*)(FD_ANYARGS))sub_14014f380)(&local_8, 1, a2);
+    return sub_14014f380(&local_8, 1, a2);
 }

@@ -58,7 +58,7 @@ void sub_1417c8cc0(struct s_1417c8cc0_0 *a1, struct s_1417c8cc0_1 *a2)
                     if (v1 != v8->f0x0_64) {
                         for (;;) {
                             v10 = (struct s_1417c8cc0_37 *)v8->f0x140_64;
-                            if (v10 == NULL) goto break_1417c8d9f;
+                            if (v10 == NULL) goto break_b12;
                             if (v1 == v10->f0x0_64) {
                                 v7 = (void *)v8 + 320;
                                 v8 = v10;
@@ -68,7 +68,7 @@ void sub_1417c8cc0(struct s_1417c8cc0_0 *a1, struct s_1417c8cc0_1 *a2)
                         }
                     }
                     *(uint64_u *)v7 = v8->f0x140_64;
-                    sub_144d9c130(v8);
+                    sub_144d9c130(v8, 72);
                     a1->f0x56f8_32 = a1->f0x56f8_32 - 1;
                     break;
                 }
@@ -77,7 +77,7 @@ void sub_1417c8cc0(struct s_1417c8cc0_0 *a1, struct s_1417c8cc0_1 *a2)
             }
         }
     }
-break_1417c8d9f:
+break_b12:
     a2->f0xe9_8 = 1;
     sub_1417c9030(a2);
     v11 = a1->f0x56f0_32;
@@ -154,12 +154,11 @@ uint64_t sub_1417c9020(void *a1)
     return sub_1451c4110(a1, 0);
 }
 
-float sub_1417c9030(struct s_1417c9030_0 *a1)
+void sub_1417c9030(struct s_1417c9030_0 *a1)
 {
     uint64_t v1, v2, v5;
     uint32_t v3;
     int32_t v4;
-    float v6;
 
     v1 = sub_144fd53c0();
     v2 = *(uint64_u *)&g_146df5b88;
@@ -167,9 +166,8 @@ float sub_1417c9030(struct s_1417c9030_0 *a1)
     v4 = *(uint32_u *)&g_14a9519f4 - v3;
     v5 = (uint64_t)(uint32_t)v2 * 0x5cdcfaa7 + (v2 >> 32);
     *(uint64_u *)&g_146df5b88 = v5;
-    v6 = (float)v4 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v5 & 0x7fff);
-    a1->f0x12c_32 = (uint32_t)v1 + v3 + f32_to_i32_trunc(v6);
-    return v6;
+    a1->f0x12c_32 = (uint32_t)v1 + v3 + f32_to_i32_trunc((float)v4 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v5 & 0x7fff));
+    return;
 }
 
 struct s_1417c90a0_0 *sub_1417c90a0(struct s_1417c90a0_0 *a1, struct s_1417c90a0_1 *a2)

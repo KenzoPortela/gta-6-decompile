@@ -23,9 +23,9 @@ int8_t sub_140ecc120(struct s_1402eb370_0 *a1, void *a2, uint8_t a3, uint8_t a4)
         return 0;
     }
     if (a3 == 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_140c22eb0)(v1,   &v2);
+        sub_140c22eb0(v1,   &v2);
     } else {
-        ((void (*)(FD_ANYARGS))sub_140f4bc40)(v1,   &v2);
+        sub_140f4bc40(v1,   &v2);
     }
     v3 = v_fsub32x4(*(uint128_t *)((void *)v1 + 0x2ad0), *(uint128_u *)a2);
     v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);

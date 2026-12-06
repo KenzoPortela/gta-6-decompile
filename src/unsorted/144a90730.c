@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/144a90730.h"
 #include "unsorted/140004b40.h"
-#include "unsorted/140bec8d0.h"
+#include "unsorted/140c91500.h"
 #include "unsorted/1422d3120.h"
 #include "unsorted/144aa0f70.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_144a90730(struct s_144a90730_0 *a1)
+uint64_t sub_144a90730(struct s_144a90730_0 *a1)
 {
     struct s_144a90730_32 *v1;
     uint128_t v2;
@@ -28,5 +28,5 @@ void sub_144a90730(struct s_144a90730_0 *a1)
     local_48 = *(uint128_u *)v1;
     v4 = sub_144aa0f70(&local_48, v3, local_38);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v4;
-    sub_144d9dab0(&g_14aad44e0); return;
+    return sub_144d9dab0(&g_14aad44e0);
 }

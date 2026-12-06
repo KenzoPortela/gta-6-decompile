@@ -8,7 +8,7 @@ void *sub_144d01d60(void *a1, void *a2)
 {
     uint8_t local_38[40];
 
-    sub_144d01b60(local_38, __noarg, "%I64d", *(uint64_u *)a2);
+    sub_144d01b60(local_38, a2, "%I64d", *(uint64_u *)a2);
     sub_143e21590(a1, local_38);
     return a1;
 }

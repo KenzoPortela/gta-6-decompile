@@ -8,9 +8,8 @@ int32_t sub_14017dc60(struct s_14017dc60_0 *a1, uint8_t a2)
     uint32_t v1, v2;
     void *v3;
 
-    v1 = a1->f0x3c_32;
+    v1 = atomic_add32((uint64_t)&a1->f0x3c_32, 0xffffffff);
     v2 = v1 - 1;
-    a1->f0x3c_32 = v2;
     if (v1 == 1) {
         v3 = (void *)a1->f0x0_64;
         if (a2 == 0) {

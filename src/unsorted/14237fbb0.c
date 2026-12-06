@@ -21,7 +21,7 @@ void sub_14237fbb0(uint64_t a1, struct s_14237fbb0_1 *a2)
             do {
                 v5 = (struct s_14237fbb0_32 *)v4->f0x20_64;
                 sub_14237fc30((void *)v4 + 8);
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 40);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a2->f0x8_32;

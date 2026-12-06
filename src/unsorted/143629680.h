@@ -90,11 +90,11 @@ extern uint32_t g_14a94aec8;
 extern uint32_t g_14a94b198;
 extern uint32_t g_14aaf30c8;
 
-uint128_t sub_143629680(struct s_143629680_0 *a1, struct s_143629680_1 *a2, struct s_143629680_2 *a3);
-uint64_t sub_143629760(struct s_143629760_0 *a1, uint32_t a2, uint32_t a3, float a4);
+void sub_143629680(struct s_143629680_0 *a1, struct s_143629680_1 *a2, struct s_143629680_2 *a3);
+void sub_143629760(struct s_143629760_0 *a1, uint32_t a2, uint32_t a3, float a4);
 int8_t sub_1436298e0(struct s_1436298e0_0 *a1, struct s_1436298e0_1 *a2);
 void sub_143629b00(struct s_143629b00_0 *a1, struct s_140a60be0_0 *a2, struct s_143629b00_2 *a3);
-int32_t sub_143629d60(struct s_143629d60_0 *a1);
+void sub_143629d60(struct s_143629d60_0 *a1);
 int32_t sub_143629d70(void *a1, uint32_t a2, struct s_143629d70_2 *a3);
 int32_t sub_14362a0b0(void *a1, uint64_t a2, uint32_t a3);
 

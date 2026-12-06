@@ -44,9 +44,9 @@ int8_t class_1466083f0::vf4(struct s_14004dc20_0 *a2)
 int32_t sub_1407debc0(void *a1, uint64_t a2, uint16_t a3, uint8_t a4)
 {
     uint64_t r15;
-    uint32_t v1, v2, v5, v6, v11;
-    uint64_t v3, v4, v7, v9, v10;
-    uint8_t v8;
+    uint32_t v1, v2, v4, v6, v7, v12;
+    uint64_t v3, v5, v8, v10, v11;
+    uint8_t v9;
 
     v1 = (uint32_t)sub_1404e8550(a3);
     if (v1 == 0) {
@@ -57,35 +57,36 @@ int32_t sub_1407debc0(void *a1, uint64_t a2, uint16_t a3, uint8_t a4)
         for (;;) {
             v3 = ((uint64_t)(sub_1407dec90(a2, a3, v2)));
             if (v3 != 0) {
-                v4 = sub_145214910(a1, *(uint8_t *)v3, 1);
-                if ((uint8_t)v4 == *(uint8_t *)(v3 + 1)) {
-                    return (r15 & 0xffffffffffffff00) | 1;
+                v4 = (r15 & 0xffffffffffffff00) | 1;
+                v5 = sub_145214910(a1, *(uint8_t *)v3, 1);
+                if ((uint8_t)v5 == *(uint8_t *)(v3 + 1)) {
+                    return v4;
                 }
             }
-            v5 = v2 + 1;
-            if (v1 == v5) {
+            v6 = v2 + 1;
+            if (v1 == v6) {
                 return 0;
             }
-            v2 = v5;
+            v2 = v6;
             r15 = 0;
         }
     }
-    v6 = 0;
+    v7 = 0;
     for (;;) {
-        v7 = ((uint64_t)(sub_1407dec90(a2, a3, v6)));
-        if (v7 != 0) {
-            v8 = *(uint8_t *)v7;
-            v9 = sub_145214910(a1, v8, 1);
-            if ((uint8_t)v9 == *(uint8_t *)(v7 + 1)) {
-                v10 = sub_140369690(a1, v8);
-                if ((uint8_t)v10 == *(uint8_t *)(v7 + 2)) {
-                    return (v7 & 0xffffffffffffff00) | 1;
+        v8 = ((uint64_t)(sub_1407dec90(a2, a3, v7)));
+        if (v8 != 0) {
+            v9 = *(uint8_t *)v8;
+            v10 = sub_145214910(a1, v9, 1);
+            if ((uint8_t)v10 == *(uint8_t *)(v8 + 1)) {
+                v11 = sub_140369690(a1, v9);
+                if ((uint8_t)v11 == *(uint8_t *)(v8 + 2)) {
+                    return (v8 & 0xffffffffffffff00) | 1;
                 }
             }
         }
-        v11 = v6 + 1;
-        if (v1 == v11) break;
-        v6 = v11;
+        v12 = v7 + 1;
+        if (v1 == v12) break;
+        v7 = v12;
     }
     return 0;
 }

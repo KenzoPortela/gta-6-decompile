@@ -4,55 +4,61 @@
 #include "unsorted/1418abd90.h"
 #include "unsorted/144f61e40.h"
 
-void class_14639f2f0::vf18(void *a2, void *a3, void *a4)
+uint64_t class_14639f2f0::vf18(void *a2, void *a3, void *a4)
 {
-    uint16_t v1;
-    void *v2, *v5, *v7, *v9;
-    uint64_t v3, v6, v8, v10;
-    struct s_142f12080_32 *v4;
+    uint64_t rax;
+    uint8_t v1;
+    uint64_t v2, v5, v6, v10, v12;
+    uint16_t v3;
+    void *v4, *v8, *v9, *v11;
+    struct s_142f12080_32 *v7;
 
-    *(uint8_t *)a4 = *(uint8_t *)a4 | this->f0x14_8;
-    v1 = this->f0x28_16;
-    if (v1 == 0) {
-        return;
+    v1 = this->f0x14_8;
+    v2 = (rax & 0xffffffffffffff00) | v1;
+    *(uint8_t *)a4 = *(uint8_t *)a4 | v1;
+    v3 = this->f0x28_16;
+    if (v3 == 0) {
+        return v2;
     }
-    v2 = (void *)this->f0x20_64;
-    v3 = 0;
+    v4 = (void *)this->f0x20_64;
+    v5 = (uint32_t)v3 << 3;
+    v6 = 0;
     do {
-        v4 = ((struct s_142f12080_32 *)(*(ptr_u *)(((char *)(v2)) + v3)));
-        if (v4 == NULL) goto continue_b15;
-        if ((uint8_t)sub_144f61e40((uint8_t)v4->f0x10_32) != 0) goto continue_b15;
-        v5 = (void *)v4->f0x8_64;
-        if (v5 == NULL) {
-            v6 = 0;
+        v7 = *(ptr_u *)(v4 + v6);
+        if (v7 == NULL) goto continue_b15;
+        v2 = sub_144f61e40((uint8_t)v7->f0x10_32);
+        if ((uint8_t)v2 != 0) goto continue_b15;
+        v8 = (void *)v7->f0x8_64;
+        if (v8 == NULL) {
+            v2 = 0;
         } else {
-            v6 = VCALL(v5, 46)(v5);
-            if ((uint32_t)v6 != 1) {
-                v7 = (void *)v4->f0x8_64;
-                if (v7 != NULL) {
-                    v8 = VCALL(v7, 47)(v7);
-                    v9 = (void *)v4->f0x8_64;
-                    *(uint32_u *)a2 = *(uint32_u *)a2 + (uint32_t)v8;
-                    if (v9 == NULL) {
-                        v6 = (uint32_t)v6;
+            v2 = VCALL(v8, 46)(v8);
+            if ((uint32_t)v2 != 1) {
+                v9 = (void *)v7->f0x8_64;
+                if (v9 != NULL) {
+                    v10 = VCALL(v9, 47)(v9);
+                    v11 = (void *)v7->f0x8_64;
+                    *(uint32_u *)a2 = *(uint32_u *)a2 + (uint32_t)v10;
+                    if (v11 == NULL) {
+                        v2 = (uint32_t)v2;
                     } else {
-                        v10 = VCALL(v9, 50)(v9);
-                        v6 = (uint32_t)v6;
-                        if ((uint8_t)v10 != 0) {
+                        v12 = VCALL(v11, 50)(v11);
+                        v2 = (uint32_t)v2;
+                        if ((uint8_t)v12 != 0) {
                             *(uint32_u *)a2 = *(uint32_u *)a2 + 1;
                         }
                     }
                 }
-            } else if ((v4->f0x10_8 & 1) != 0) {
-                v6 = 1;
+            } else if ((v7->f0x10_8 & 1) != 0) {
+                v2 = 1;
                 *(uint32_u *)a2 = *(uint32_u *)a2 + 1;
             } else {
-                v6 = 1;
+                v2 = 1;
             }
         }
-        *(uint32_u *)a3 = *(uint32_u *)a3 + (uint32_t)v6;
+        *(uint32_u *)a3 = *(uint32_u *)a3 + (uint32_t)v2;
     continue_b15:
-        v3 = v3 + 8;
-    } while ((uint32_t)v1 << 3 != v3);
-    return;
+        v6 = v6 + 8;
+    } while (v5 != v6);
+    return v2;
 }

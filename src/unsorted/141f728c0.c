@@ -10,7 +10,7 @@ uint64_t sub_141f728c0(struct s_141f728c0_0 *a1)
 {
     int32_t v1;
     uint64_t v2, v9;
-    int64_t v3;
+    int64_t v3, v13;
     void *v4, *v6, *v7, *v10;
     struct s_1409519a0_0 *v5;
     uint32_t v8, v12;
@@ -47,10 +47,11 @@ uint64_t sub_141f728c0(struct s_141f728c0_0 *a1)
             v12 = v3;
             v9 = v8;
         }
+        v2 = v2 - 48;
+        v13 = v3 - 1;
         a1->f0x64_32 = v12 - 1;
         if (v3 < 2) break;
-        v2 = v2 - 48;
-        v3 = v3 - 1;
+        v3 = v13;
     }
     return v9;
 }

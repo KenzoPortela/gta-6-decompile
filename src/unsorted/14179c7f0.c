@@ -3,9 +3,9 @@
 #include "unsorted/14179c7f0.h"
 #include "unsorted/1405618f0.h"
 
-void class_146622470__vf4(void)
+int8_t class_146622470__vf4(void)
 {
-    sub_14179c800(); return;
+    return sub_14179c800();
 }
 
 int8_t sub_14179c800(void)

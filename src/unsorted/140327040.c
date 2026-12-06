@@ -71,9 +71,8 @@ int32_t sub_140327040(struct s_145049d20_0 *a1, uint32_t a2, struct s_140327040_
                             if (local_98 != (uint32_t)v17) goto continue_b15;
                             v18 = sub_140327440(a1, (__clobbered_rdx & 0xffffffffffffff00) | a3->f0x4d6_8, (uint16_t)(int32_t)(int8_t)a3->f0x4d4_8, *(uint32_u *)(v11 - 8), *(uint32_u *)(v11 - 4), *(uint32_u *)v11);
                             v19 = local_99;
-                            if (v19 != 255) {
-                                v20 = (__clobbered_rcx & 0xffffffffffffff00) | v19;
-                            } else {
+                            v20 = (__clobbered_rcx & 0xffffffffffffff00) | v19;
+                            if (v19 == 255) {
                                 v21 = (int32_t)a3->f0x4cc_32;
                                 v20 = (__clobbered_rcx & 0xffffffffffffff00) | *(uint8_t *)((void *)a3 + v21 + 1152);
                                 v13 = *(uint32_u *)((void *)a3 + (v21 << 2) + 1024);

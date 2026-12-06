@@ -17,11 +17,11 @@ float class_1465346b0::vf4(struct s_143b9bd20_1 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = ((uint64_t)(sub_14525f330(v1->f0x9c_32)));
+        v3 = sub_14525f330(v1->f0x9c_32);
         if (v3 == 0) {
             v2 = 0;
         } else {
-            v4 = ((struct s_140567160_44 *)(*(ptr_u *)(v3 + ((int64_t)(int32_t)this->f0x8_32 << 3) + 48)));
+            v4 = *(ptr_u *)(v3 + ((int64_t)(int32_t)this->f0x8_32 << 3) + 48);
             if (v4 == NULL) {
                 v2 = 0;
             } else {

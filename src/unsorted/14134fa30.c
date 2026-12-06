@@ -27,7 +27,7 @@ uint64_t sub_14134fa30(struct s_14134fa30_0 *a1, void *a2)
         v4 = NULL;
         v5 = 1;
     } else {
-        if ((uint8_t)VCALL(v2, 28)(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 28))(v2)   != 0) {
             sub_142a48960(a1);
         }
         v6 = (void *)a1->f0xb0_64;
@@ -51,7 +51,7 @@ uint64_t sub_14134fa30(struct s_14134fa30_0 *a1, void *a2)
             v7 = (void *)a1->f0xb0_64;
         }
     }
-    if ((uint8_t)VCALL(v7, 28)(v7)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 28))(v7)   != 0) {
         sub_145752aa0(a1);
     }
     v8 = (void *)a1->f0xb0_64;

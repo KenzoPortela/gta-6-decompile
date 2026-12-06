@@ -40,7 +40,7 @@ extern "C" {
 #define s_14561faf0_36 s_145617680_0
 #define s_145617a10_0 s_145617920_0
 #define s_145618e40_0 s_145617920_0
-#define s_145617920_32 s_140003ab0_36
+#define s_145617920_32 s_140001140_32
 #define s_145617a10_34 s_140001550_33
 #define s_145617a10_35 s_140001550_33
 #define s_145617a10_36 s_140014c20_0
@@ -60,7 +60,7 @@ extern "C" {
 #define s_145617a10_57 s_140057810_32
 #define s_145617a10_58 s_140001550_33
 #define s_145617a10_59 s_140001550_33
-#define s_145618c90_32 s_140003ab0_36
+#define s_145618c90_32 s_140001140_32
 #define s_145618e40_35 s_140014c20_0
 #define s_145618e40_36 s_140003fc0_36
 #define s_145618e40_37 s_140014c20_0
@@ -102,7 +102,7 @@ extern "C" {
 #define s_14561d260_0 s_14561d010_0
 #define s_14561d010_32 s_140003fc0_36
 #define s_14561d260_32 s_14561d010_32
-#define s_14561d320_0 s_140003ab0_36
+#define s_14561d320_0 s_140001140_32
 #define s_14561d320_33 s_140014c20_0
 #define s_14561d320_34 s_140014c20_0
 #define s_14561d320_35 s_140057810_32
@@ -140,7 +140,6 @@ extern "C" {
 #define s_14561e660_0 s_145614a40_0
 #define s_14561e770_0 s_140001830_35
 #define s_14561e770_16 s_140001830_35
-#define s_14561e770_32 s_140001830_35
 #define s_14561e7a0_2 s_1455e5ea0_0
 #define s_14561e820_1 s_14002fbc0_0
 #define s_14561e820_3 s_1455e5ea0_0
@@ -597,7 +596,7 @@ struct s_1455f1830_0;
 struct s_14561d010_0;
 struct s_14561d010_0;
 struct s_14561d010_0;
-struct s_140003ab0_36;
+struct s_140001140_32;
 struct s_1455ebf70_0;
 struct s_14561d430_0;
 struct s_14561d490_0;
@@ -680,7 +679,7 @@ uint64_t xbox__services__achievements__AchievementsService__UpdateAchievement(st
 int32_t sub_145618c90(struct s_145618e40_0 *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint8_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint64_t a9);
 uint64_t sub_145618e40(struct s_145618e40_0 *a1, uint64_t a2, struct s_14561ae20_2 *a3, uint64_t a4, uint8_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint64_t a9, uint64_t a10);
 void sub_1456194c0(struct s_1456194c0_0 *a1);
-uint64_t xbox__services__achievements__AchievementsService__DeserializeAchievement(struct s_145619720_0 *a1, struct s_145619720_1 *a2);
+void xbox__services__achievements__AchievementsService__DeserializeAchievement(struct s_145619720_0 *a1, struct s_145619720_1 *a2);
 struct s_1455eb7d0_0 *xbox__services__achievements__AchievementsService__GetAchievementsSubpath(struct s_1455eb7d0_0 *a1, uint64_t a2, struct s_14561ae20_2 *a3, uint32_t a4, uint8_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint64_t a9);
 int32_t xbox__services__achievements__AchievementsService__WriteOfflineUpdateAchievement(struct s_14561b570_0 *a1, struct s_14561b570_1 *a2, uint32_t a3);
 void *sub_14561b890(void *a1, struct s_14561b890_1 *a2);
@@ -691,7 +690,7 @@ struct s_14561c320_0 *sub_14561c320(struct s_14561c320_0 *a1, struct s_14561c320
 void *xbox__services__achievements__AchievementsService__DeserializeReward(void *a1, struct s_14561c670_1 *a2);
 struct s_14561ccd0_0 *sub_14561ccd0(struct s_14561ccd0_0 *a1, struct s_14561ccd0_1 *a2);
 struct s_14561cd90_0 *sub_14561cd90(struct s_14561cd90_0 *a1, struct s_145614dd0_1 *a2);
-struct s_14561cee0_0 *sub_14561cee0(struct s_14561cee0_0 *a1, struct s_14561cee0_1 *a2, uint32_t a3, uint64_t a4);
+struct s_14561cee0_0 *sub_14561cee0(struct s_14561cee0_0 *a1, struct s_14561cee0_1 *a2, uint32_t a3);
 void sub_14561d010(struct s_14561d010_0 *a1, struct s_14561d010_1 *a2);
 struct s_14561d1b0_0 *sub_14561d1b0(struct s_14561d1b0_0 *a1, struct s_14561d1b0_1 *a2);
 void sub_14561d260(struct s_14561d260_0 *a1);
@@ -719,13 +718,13 @@ uint64_t sub_14561e900(fn_t a1, struct s_14561e900_1 *a2, struct s_14561e900_2 *
 int64_t sub_14561eaf0(struct s_14561eaf0_0 *a1);
 uint64_t sub_14561eb20(fn_t a1, struct s_14561eb20_1 *a2, struct s_14561eb20_2 *a3, struct s_14561eb20_3 *a4, uint8_t a5);
 void *sub_14561ecc0(struct s_14561ecc0_0 *a1);
-void *sub_14561eda0(struct s_14561eda0_0 *a1, void *a2, struct s_14561eda0_2 *a3);
+void sub_14561eda0(struct s_14561eda0_0 *a1, void *a2, struct s_14561eda0_2 *a3);
 void sub_14561f260(struct s_14561f260_0 *a1);
 void sub_14561f2c0(struct s_14561f2c0_0 *a1, void *a2, void *a3);
 void sub_14561f460(struct s_14561f460_0 *a1, void *a2, struct s_14561f460_2 *a3);
 void sub_14561f5f0(struct s_14561f5f0_0 *a1, void *a2, void *a3);
 void sub_14561f730(struct s_14561f730_0 *a1, void *a2, struct s_14561f730_2 *a3);
-uint64_t sub_14561f8c0(struct s_14561f8c0_0 *a1, void *a2, void *a3);
+void sub_14561f8c0(struct s_14561f8c0_0 *a1, void *a2, void *a3);
 struct std__Func_impl_no_alloc_T0cf37148 *sub_14561fab0(uint64_t a1, struct std__Func_impl_no_alloc_T0cf37148 *a2);
 uint64_t std__Func_impl_no_alloc_T0cf37148__vf3(void);
 struct std__Func_impl_no_alloc_Tffa057a2 *sub_14561fad0(uint64_t a1, struct std__Func_impl_no_alloc_Tffa057a2 *a2);

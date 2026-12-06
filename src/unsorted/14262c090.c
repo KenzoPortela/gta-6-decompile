@@ -18,9 +18,8 @@ void sub_14262c090(void)
     if (v1 == NULL) {
         return;
     }
-    v2 = *(ptr_u *)&g_1476bca88;
+    v2 = (struct s_14262c090_32 *)atomic_cas64((uint64_t)&g_1476bca88, (uint64_t)v1, 0);
     v3 = v1 == v2;
-    *(uint64_u *)&g_1476bca88 = v3 ? 0 : (uint64_t)v2;
     if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
         return;
     }

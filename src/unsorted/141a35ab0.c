@@ -155,7 +155,10 @@ L_b17:
     v27 = *(ptr_u *)&g_14abbe2e8;
     v28 = v26 & 0x1ffff;
     v29 = *(uint32_u *)(v27->f0x28_64 + ((uint64_t)v28 << 2));
-    if ((~v29 & v27->f0x30_32) != 0 || (v29 & 0x7fe0000) != (v26 & 0xfffe0000)) {
+    if ((~v29 & v27->f0x30_32) != 0) {
+        return (v7 & 0xffffffffffffff00) | 1;
+    }
+    if ((v29 & 0x7fe0000) != (v26 & 0xfffe0000)) {
         return (v7 & 0xffffffffffffff00) | 1;
     }
     v30 = (void *)v27->f0x0_64;
@@ -173,44 +176,46 @@ L_b17:
 int32_t sub_141a35d90(struct class_1465cef20 *a1)
 {
     struct s_140d8a700_0 *rsi;
-    uint32_t v1, v4, v5;
-    void *v2, *v6;
-    uint64_t v3, v7;
-    struct s_140d8a700_0 *v8;
+    uint32_t v1, v5, v6;
+    void *v2, *v7;
+    uint64_t v3, v4, v8, v9;
+    struct s_140d8a700_0 *v10;
 
     v1 = a1->f0x34_32;
     if (v1 != 0) {
         v2 = (void *)a1->f0x38_64;
-        v3 = 0;
+        v3 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
+        v4 = 0;
         do {
-            rsi = *(ptr_u *)(v2 + v3 + 16);
+            rsi = *(ptr_u *)(v2 + v4 + 16);
             if ((uint8_t)sub_140299090(rsi) == 0) {
                 return 0;
             }
             if ((uint8_t)sub_140d8a6f0(rsi) == 0) {
                 return 0;
             }
-            v3 = v3 + 24;
-        } while (((uint64_t)v1 << 3) + ((uint64_t)v1 << 4) != v3);
+            v4 = v4 + 24;
+        } while (v3 != v4);
     }
-    v4 = a1->f0x44_32;
-    v5 = ((uint64_t)rsi & 0xffffffffffffff00) | 1;
-    if (v4 == 0) {
-        return v5;
+    v5 = a1->f0x44_32;
+    v6 = ((uint64_t)rsi & 0xffffffffffffff00) | 1;
+    if (v5 == 0) {
+        return v6;
     }
-    v6 = (void *)a1->f0x48_64;
-    v7 = 0;
+    v7 = (void *)a1->f0x48_64;
+    v8 = ((uint64_t)v5 << 3) + ((uint64_t)v5 << 4);
+    v9 = 0;
     for (;;) {
-        v8 = *(ptr_u *)(v6 + v7 + 16);
-        if ((uint8_t)sub_140299090(v8) == 0) {
+        v10 = *(ptr_u *)(v7 + v9 + 16);
+        if ((uint8_t)sub_140299090(v10) == 0) {
             return 0;
         }
-        if ((uint8_t)sub_140d8a6f0(v8) == 0) {
+        if ((uint8_t)sub_140d8a6f0(v10) == 0) {
             return 0;
         }
-        v7 = v7 + 24;
-        if (((uint64_t)v4 << 3) + ((uint64_t)v4 << 4) == v7) {
-            return v5;
+        v9 = v9 + 24;
+        if (v8 == v9) {
+            return v6;
         }
     }
 }

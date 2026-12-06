@@ -56,7 +56,7 @@ extern uint32_t g_1468501d8;
 
 int8_t class_14619cb40__vf1(uint64_t a1, void *a2);
 void *class_14619cb40__vf2(uint64_t a1, void *a2);
-void class_14619cb40__vf7(void);
+int32_t class_14619cb40__vf7(void);
 struct class_14659e650 *class_14619cb40__vf8(void);
 int32_t sub_1422cf170(void);
 void sub_1422cf180(void *a1);

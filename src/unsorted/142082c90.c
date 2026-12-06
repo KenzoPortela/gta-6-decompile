@@ -6,6 +6,7 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/140358c00.h"
 #include "unsorted/14045ca60.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/14079a840.h"
 #include "unsorted/1408d04c0.h"
 #include "unsorted/140aeb590.h"
@@ -16,9 +17,10 @@
 
 int8_t sub_142082c90(void *a1, float a2, uint32_t a3, void *a4)
 {
-    uint64_t v1, v2, v3, v6, v7, v8, v9, v10, v11, v12;
+    uint64_t v1, v2, v3, v7, v8, v9, v10, v11, v12;
     uint16_t v4;
     uint8_t v5;
+    struct s_140aeb590_16 *v6;
     uint8_t local_340[12];
     uint64_t local_330;
     uint8_t local_319[89];
@@ -62,19 +64,19 @@ int8_t sub_142082c90(void *a1, float a2, uint32_t a3, void *a4)
     v4 = *(uint16_u *)&local_340[8];
     v5 = 1;
     if (v4 != 0) {
-        v6 = sub_140aeb590(v4, 0, &g_14abc4288);
-        *(uint64_u *)a4 = v6;
+        v6 = (struct s_140aeb590_16 *)sub_140aeb590(v4, 0, &g_14abc4288);
+        *(ptr_u *)a4 = v6;
         v7 = *(uint64_u *)&g_14abce178;
-        if (v7 <= v6 && v7 + 0x1fffff >= v6) {
+        if (v7 <= (uint64_t)v6 && v7 + 0x1fffff >= (uint64_t)v6) {
             v8 = *(uint64_u *)&g_14abce1e8;
             v9 = (uint64_t)a4 - v8;
             if (((v9 > 0xffffff) | ((uint64_t)a4 < v8)) == 0) {
                 *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v9 >> 9)) = 1;
-                v6 = *(uint64_u *)a4;
+                v6 = *(ptr_u *)a4;
             }
         }
-        if (v6 != 0) {
-            memcpy(v6 + 40, *(uint64_u *)local_340, (uint32_t)*(uint16_u *)&local_340[8] << 2);
+        if (v6 != NULL) {
+            memcpy((void *)v6 + 40, *(uint64_u *)local_340, (uint32_t)*(uint16_u *)&local_340[8] << 2);
             v5 = 0;
         }
     }
@@ -90,7 +92,7 @@ int8_t sub_142082c90(void *a1, float a2, uint32_t a3, void *a4)
     if (*(uint16_u *)&local_340[10] != 0) {
         v12 = *(uint64_u *)local_340;
         if (v12 != 0) {
-            ((void (*)(FD_ANYARGS))sub_144d9c130)(v12,   &v11);
+            sub_144d9c130(v12,   &v11);
         }
     }
     if (v5 == 0) {

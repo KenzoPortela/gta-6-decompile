@@ -32,8 +32,10 @@ void sub_142ab3980(struct s_142ab3980_0 *a1, void *a2)
         return;
     }
     v1 = *(uint8_t *)(a2 + 250);
-    if (v1 <= 11 && ((uint32_t)3080 >> ((uint32_t)v1 & 0x1f)) & 1) {
-        return;
+    if (v1 <= 11) {
+        if (((uint32_t)3080 >> ((uint32_t)v1 & 0x1f)) & 1) {
+            return;
+        }
     }
     if ((uint8_t)sub_140ad67e0(a1) == 0) {
         sub_1407d1e30(local_1e8);

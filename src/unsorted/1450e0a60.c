@@ -5,7 +5,7 @@
 #include "unsorted/14020c490.h"
 #include "unsorted/14072fac0.h"
 
-int32_t sub_1450e0a60(struct s_1450e0a60_0 *a1, uint8_t a2)
+void sub_1450e0a60(struct s_1450e0a60_0 *a1, uint8_t a2)
 {
     uint32_t v1;
     int32_t v2, v6, v7;
@@ -84,5 +84,5 @@ break_b2:
     a1->f0x10_64 = 0;
     a1->f0x20_32 = 0;
     a1->f0x18_32 = 0;
-    return 0;
+    return;
 }

@@ -61,7 +61,7 @@ void sub_144990310(struct s_144990310_0 *a1, struct s_1403b63a0_0 *a2, void *a3,
                     if (v17 == NULL) {
                         v18 = 1.0f;
                     } else {
-                        ((uint64_t (*)(FD_ANYARGS))sub_14522cf70)(v17,   &v19);
+                        sub_14522cf70(v17,   &v19);
                         v18 = as_f32((uint32_t)v19);
                     }
                     v20 = sub_1408d8000(v16, class_1462e6510__vf21((struct class_1462e6510 *)v3), 1.0f);

@@ -4,10 +4,8 @@
 #include "unsorted/144e3af50.h"
 #include "unsorted/144fefc30.h"
 
-int8_t sub_141ba2b90(struct s_141ba2b90_0 *a1)
+void sub_141ba2b90(struct s_141ba2b90_0 *a1)
 {
-    uint8_t v1;
-
     a1->f0x0_64 = 0;
     *(v256_u *)((void *)a1 + 56) = v256(0, 0, 0, 0);
     a1->f0x6f_8 = a1->f0x6f_8 & 0x7f;
@@ -25,8 +23,7 @@ int8_t sub_141ba2b90(struct s_141ba2b90_0 *a1)
     a1->f0x74_32 = 0;
     a1->f0x6e_8 = a1->f0x6e_8 & 0x3f;
     a1->f0x78_16 = 0xffff;
-    v1 = (a1->f0x6f_8 & 0x80) + 1;
-    a1->f0x6f_8 = v1;
+    a1->f0x6f_8 = (a1->f0x6f_8 & 0x80) + 1;
     a1->f0x60_64 = 0;
-    return v1;
+    return;
 }

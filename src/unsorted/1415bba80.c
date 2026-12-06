@@ -105,7 +105,8 @@ int32_t sub_1415bbb30(struct class_146660100 *a1, struct s_1415bbb30_1 *a2)
 
 uint128_t sub_1415bbc00(struct class_146660100 *a1)
 {
-    uint128_t v1, v2, v3;
+    uint128_t v1, v3, v4;
+    void *v2;
     uint128_t local_48;
     uint128_t local_38;
     uint128_t local_28;
@@ -113,12 +114,13 @@ uint128_t sub_1415bbc00(struct class_146660100 *a1)
     if ((uint8_t)sub_14501bbd0(a1->f0x1a0_32, a1->f0x1f0_8) == 0) {
         v1 = 0x7f7fffff;
     } else {
+        v2 = (void *)a1 + 320;
         local_48 = *(uint128_t *)(a1->f0x10_64 + 112);
         sub_144dc3790(&local_48, &local_28);
-        sub_141159b80((void *)a1 + 320, &local_38);
-        v2 = v_fsub32x4(local_28, local_38);
-        v3 = v_fmul32x4(v2, v2);
-        v1 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
+        sub_141159b80(v2, &local_38);
+        v3 = v_fsub32x4(local_28, local_38);
+        v4 = v_fmul32x4(v3, v3);
+        v1 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
     }
     return v1;
 }

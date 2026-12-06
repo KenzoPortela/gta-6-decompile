@@ -3,13 +3,13 @@
 #include "unsorted/14040dc40.h"
 #include "unsorted/14040d1b0.h"
 
-void class_146385f90::vf1()
+uint64_t class_146385f90::vf1()
 {
-    struct s_14040dc40_32 *v1, *v2;
+    struct s_14040dc40_32 *v1, *v2, *v28;
     float v3;
     uint128_t v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22,
-        v24, v25, v26, v27, v29, v30, v31, v32, v33, v34, v35, v36, v37;
-    void *v23, *v28;
+        v24, v25, v26, v27, v30, v31, v32, v33, v34, v35, v36, v37, v38;
+    void *v23, *v29;
     uint128_t local_b8;
     uint128_t local_a8;
     uint128_t local_98;
@@ -52,26 +52,27 @@ void class_146385f90::vf1()
     v26 = v_sitof32x4(v_zext8to32x4(v2->f0x7c_32));
     v27 = v_fdiv32x4(v_fsub32x4(v25, v24), v26);
     this->f0xe1c0_64 = v27;
-    v28 = *(ptr_u *)(this->f0x28_64 + 24);
-    if (v28 == NULL) {
-        v29 = 0;
+    v28 = (struct s_14040dc40_32 *)this->f0x28_64;
+    v29 = (void *)v28->f0x18_64;
+    if (v29 == NULL) {
+        v30 = 0;
     } else {
-        VCALL(v28, 4)(v28, &local_98, v27, v26);
+        v28 = (struct s_14040dc40_32 *)VCALL(v29, 4)(v29, &local_98, v27, v26);
         v24 = local_a8;
-        v29 = local_98;
+        v30 = local_98;
         v25 = local_b8;
     }
-    v30 = v_fmul32x4(v18, v24);
-    v31 = v_fmul32x4(v24, v19);
-    v32 = v_shuffle32x4(v30, v30, 1, 0, 7, 7);
-    v33 = v_shuffle32x4(v_fadd32x4(v32, v31), v_fsub32x4(v32, v31), 0, 5, 2, 3);
-    *(uint64_u *)(((char *)((void *)this)) + 0xe1a0) = v_fadd32x4(v_shuffle32x4(v33, v33, 1, 0, 6, 7), v29);
+    v31 = v_fmul32x4(v18, v24);
+    v32 = v_fmul32x4(v24, v19);
+    v33 = v_shuffle32x4(v31, v31, 1, 0, 7, 7);
+    v34 = v_shuffle32x4(v_fadd32x4(v33, v32), v_fsub32x4(v33, v32), 0, 5, 2, 3);
+    *(uint64_u *)(((char *)((void *)this)) + 0xe1a0) = v_fadd32x4(v_shuffle32x4(v34, v34, 1, 0, 6, 7), v30);
     *(uint64_u *)(((char *)((void *)this)) + 0xe1a8) = 0;
-    v34 = v_fmul32x4(v18, v25);
-    v35 = v_fmul32x4(v25, v19);
-    v36 = v_shuffle32x4(v34, v34, 1, 0, 7, 7);
-    v37 = v_shuffle32x4(v_fadd32x4(v36, v35), v_fsub32x4(v36, v35), 0, 5, 2, 3);
-    *(uint64_u *)(((char *)((void *)this)) + 0xe1b0) = v_fadd32x4(v_shuffle32x4(v37, v37, 1, 0, 6, 7), v29);
+    v35 = v_fmul32x4(v18, v25);
+    v36 = v_fmul32x4(v25, v19);
+    v37 = v_shuffle32x4(v35, v35, 1, 0, 7, 7);
+    v38 = v_shuffle32x4(v_fadd32x4(v37, v36), v_fsub32x4(v37, v36), 0, 5, 2, 3);
+    *(uint64_u *)(((char *)((void *)this)) + 0xe1b0) = v_fadd32x4(v_shuffle32x4(v38, v38, 1, 0, 6, 7), v30);
     *(uint64_u *)(((char *)((void *)this)) + 0xe1b8) = 0;
-    return;
+    return (uint64_t)v28;
 }

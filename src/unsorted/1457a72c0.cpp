@@ -10,7 +10,7 @@ struct class_1465066c0 *class_1465066c0::deleting_dtor(uint32_t a2)
 {
     uint64_t v1;
 
-    this->vt = ((struct class_1465066c0_vtbl *)((void *)&g_1465066c0));
+    this->vt = (void *)&g_1465066c0;
     if (this->f0x9a_16 != 0) {
         v1 = this->f0x90_64;
         if (v1 != 0) {
@@ -19,7 +19,7 @@ struct class_1465066c0 *class_1465066c0::deleting_dtor(uint32_t a2)
     }
     ((struct class_146506680 *)((struct class_146506680 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 160);
     }
     return this;
 }
@@ -28,7 +28,7 @@ void class_146506680::dtor()
 {
     uint64_t v1, v2, v3, v4;
 
-    this->vt = ((struct class_146506680_vtbl *)((void *)&g_146506680));
+    this->vt = (void *)&g_146506680;
     if (this->f0x72_16 != 0) {
         v1 = this->f0x68_64;
         if (v1 != 0) {

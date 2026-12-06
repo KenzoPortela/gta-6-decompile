@@ -32,5 +32,5 @@ uint64_t sub_1413b4260(struct s_1413b4260_0 *a1, struct s_144fdb1c0_1 *a2, uint3
     }
     sub_1413b4310(a1, 0);
     v2 = (struct s_1413b42f0_0 *)sub_144ef6280(*(uint32_u *)(a1->f0x28_64 + 156));
-    return ((uint64_t (*)(FD_ANYARGS))sub_1413b42f0)(v2, a1->f0x0_32, a1->f0x30_8);
+    return sub_1413b42f0(v2, a1->f0x0_32, a1->f0x30_8);
 }

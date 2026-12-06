@@ -50,7 +50,7 @@ int32_t sub_1413a56a0(struct s_1413a56a0_0 *a1, struct s_1413a56a0_1 *a2, uint32
     }
     if (v1 == NULL) {
         v4 = 0xffffffff;
-    } else if ((uint32_t)v1->vt->vf0(v1)   != 0) {
+    } else if (((uint32_t (*)(FD_ANYARGS))v1->vt->vf0)(v1)   != 0) {
         if (a3 + 1 >= a1->f0x1c_32) {
             v4 = 0xffffffff;
         } else {
@@ -80,7 +80,7 @@ int32_t sub_1413a56a0(struct s_1413a56a0_0 *a1, struct s_1413a56a0_1 *a2, uint32
                     v12 = *(uint32_u *)&local_118[16];
                     if (v12 == -1) break;
                     v13 = (struct s_1413a56a0_35 *)v1->vt->vf1(v1, v12);
-                    if ((uint32_t)VCALL(v13, 1)(v13)   != 0) goto continue_b19;
+                    if (((uint32_t (*)(FD_ANYARGS))VCALL(v13, 1))(v13)   != 0) goto continue_b19;
                     v14 = v13->f0x10_8;
                     v15 = v8->f0x14c_32;
                     if ((v15 <= -1 && v14 != 0) || ((v15 & 0x40) != 0 && v14 != 2)) break;
@@ -112,7 +112,7 @@ int32_t sub_1413a56a0(struct s_1413a56a0_0 *a1, struct s_1413a56a0_1 *a2, uint32
     *(uint64_u *)&local_c8[24] = v17;
     *(uint128_t *)&local_c8[32] = *(uint128_u *)((void *)a2 + 8);
     *(ptr_u *)&local_c8[48] = v16;
-    v19 = (uint32_t)VCALL(v18, 9)(v18, local_c8, v17);
+    v19 = ((uint32_t (*)(FD_ANYARGS))VCALL(v18, 9))(v18, local_c8, v17);
     if (v19 == -1) {
         return v4;
     }
@@ -120,7 +120,7 @@ int32_t sub_1413a56a0(struct s_1413a56a0_0 *a1, struct s_1413a56a0_1 *a2, uint32
     return v20 < v4 ? v20 : v4;
 }
 
-uint128_t sub_1413a5960(void *a1, void *a2, void *a3)
+void sub_1413a5960(void *a1, void *a2, void *a3)
 {
     uint128_t v1, v2;
     uint128_t local_28;
@@ -130,16 +130,14 @@ uint128_t sub_1413a5960(void *a1, void *a2, void *a3)
     v2 = *(uint128_u *)a2;
     local_28 = v_shuffle32x4(v1, v1, 0, 1, 0, 0);
     local_18 = v_shuffle32x4(v2, v2, 0, 1, 0, 0);
-    return sub_1413a5990(a1, &local_18, &local_28);
+    sub_1413a5990(a1, &local_18, &local_28);
+    return;
 }
 
-uint128_t sub_1413a5990(void *a1, void *a2, void *a3)
+void sub_1413a5990(void *a1, void *a2, void *a3)
 {
-    uint128_t v1;
-
-    v1 = v_fsub32x4(*(uint128_t *)a3, *(uint128_u *)a2);
-    *(uint128_t *)a1 = v1;
-    return v1;
+    *(uint128_t *)a1 = v_fsub32x4(*(uint128_t *)a3, *(uint128_u *)a2);
+    return;
 }
 
 struct s_1413a59a0_0 *sub_1413a59a0(struct s_1413a59a0_0 *a1, void *a2, struct s_1413a59a0_2 *a3, uint64_t a4, uint64_t a5)

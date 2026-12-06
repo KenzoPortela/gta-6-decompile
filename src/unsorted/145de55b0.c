@@ -21,7 +21,7 @@
 #include "unsorted/145de5a40.h"
 #include "unsorted/145de5a50.h"
 
-void sub_145de55b0(void)
+uint64_t sub_145de55b0(void)
 {
     uint64_t v1;
 
@@ -135,5 +135,5 @@ void sub_145de55b0(void)
     *(ptr_u *)&g_1499aa870 = (void *)&g_1499aa858;
     *(ptr_u *)&g_1499aa890 = (void *)&g_1499aa878;
     *(ptr_u *)&g_1499aa8b0 = (void *)&g_1499aa898;
-    return;
+    return (uint64_t)&g_1499aa888;
 }

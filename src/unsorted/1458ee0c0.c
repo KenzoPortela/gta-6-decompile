@@ -13,12 +13,14 @@ void sub_1458ee0c0(void)
     return;
 }
 
-void sub_1458ee0d0(void)
+uint64_t sub_1458ee0d0(void)
 {
+    uint64_t v1;
+
     if (*(uint64_u *)&g_149dc62c8 == 0) {
         __trap("bp");
     }
-    sub_141c03810();
+    v1 = sub_141c03810();
     *(uint8_t *)&g_14875b588 = 0;
-    return;
+    return v1;
 }

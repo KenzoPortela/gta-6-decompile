@@ -14,8 +14,9 @@ struct s_14062f890_33 {
     uint16_t f0x10_16;
     uint8_t _pad_0x12[366];
     uint64_t f0x180_64;
+    uint32_t f0x188_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14062f890_33) == 392, "");
+_Static_assert(sizeof(struct s_14062f890_33) == 396, "");
 #define s_14062f890_0 class_1463fc300
 
 struct class_1463fc300;

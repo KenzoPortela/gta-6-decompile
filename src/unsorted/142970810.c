@@ -8,9 +8,12 @@
 
 void sub_142970810(uint64_t a1)
 {
+    uint64_t v1;
+
     if (*(uint8_t *)&g_147c34218 != 1) {
         return;
     }
+    v1 = a1 & 0xfffffffffffffff0;
     sub_1451cabb0(a1);
-    sub_14047edd0(sub_144da10f0(*(uint32_u *)((a1 & 0xfffffffffffffff0) + 156))); return;
+    sub_14047edd0(sub_144da10f0(*(uint32_u *)(v1 + 156))); return;
 }

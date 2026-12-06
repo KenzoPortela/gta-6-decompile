@@ -5,7 +5,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void class_1463fee10::vf6()
+struct class_1463fee10 *class_1463fee10::vf6()
 {
     struct class_1463fee10 *v1;
 
@@ -13,7 +13,7 @@ void class_1463fee10::vf6()
     if (v1 != NULL) {
         ((struct class_1463fee10 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 struct class_1463fee10 *class_1463fee10::ctor(struct class_1463fee10 *a2)
@@ -23,7 +23,7 @@ struct class_1463fee10 *class_1463fee10::ctor(struct class_1463fee10 *a2)
     void *v2, *v4, *v6, *v7;
     uint64_t v3, v8;
 
-    self->vt = ((struct class_1463fee10_vtbl *)((void *)&g_1463fee10));
+    self->vt = (void *)&g_1463fee10;
     self->f0x8_32 = 0;
     *(v256_u *)&self->f0x10_32 = v256(0, 0, 0, 0);
     self->f0x8_32 = a2->f0x8_32;
@@ -58,7 +58,7 @@ struct class_1463fee10 *class_1463fee10::ctor(struct class_1463fee10 *a2)
     v8 = (uint64_t)v5 << 2;
     if (self->f0x20_32 < v5) {
         if (v7 != NULL) {
-            sub_144d9c130(((uint64_t)(v7)));
+            sub_144d9c130(v7);
         }
         self->f0x28_64 = 0;
         self->f0x20_32 = 0;

@@ -123,22 +123,22 @@ void sub_144c0be30(struct s_1402a6520_1 *a1, struct s_144c0be30_1 *a2, uint8_t a
                             v22 = (void *)v11 + v21;
                             v23 = *(uint32_u *)(v22 + 624);
                             v24 = (uint64_t)v23 & 0x1ffff;
-                            if (v24 == 0x1ffff) goto continue_144c0bf7a;
+                            if (v24 == 0x1ffff) goto continue_b15;
                             v25 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v23 >> 17) & 0x1f) << 3));
-                            if (v25 == NULL) goto continue_144c0bf7a;
+                            if (v25 == NULL) goto continue_b15;
                             v26 = *(uint32_u *)(v25->f0x28_64 + (v24 << 2));
-                            if (((v26 >> 17) & 0x3ff) != v23 >> 22) goto continue_144c0bf7a;
+                            if (((v26 >> 17) & 0x3ff) != v23 >> 22) goto continue_b15;
                             v27 = v25->f0x30_32;
-                            if ((v26 & v27) != v27) goto continue_144c0bf7a;
+                            if ((v26 & v27) != v27) goto continue_b15;
                             v28 = (void *)v25->f0x0_64;
-                            if (v28 == NULL) goto continue_144c0bf7a;
+                            if (v28 == NULL) goto continue_b15;
                             if (*(uint32_u *)(v22 + 628) != 1) {
                                 v6 = NULL;
                                 break;
                             }
                             v6 = v28 + (uint32_t)v24 * v25->f0x8_32;
                             if ((uint8_t)sub_14525ef70(*(uint32_u *)((v6->f0x30_8 == 2 ? (uint64_t)v6 : 0) + 156)) != 0) break;
-                        continue_144c0bf7a:
+                        continue_b15:
                             v21 = v21 + 192;
                             if (v13 == v21) {
                                 v6 = NULL;

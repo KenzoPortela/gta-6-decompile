@@ -10,8 +10,7 @@ void sub_145ef51b0(struct s_145ef51b0_0 *a1, struct s_145ef51b0_1 *a2)
     if (a2 == NULL) {
         return;
     }
-    v1 = a2->f0x20_64;
-    a2->f0x20_64 = v1 == 0 ? (uint64_t)&a1->f0x690_64 : v1;
+    v1 = atomic_cas64((uint64_t)&a2->f0x20_64, 0, (uint64_t)&a1->f0x690_64);
     if (-v1 != 0) {
         return;
     }

@@ -12,7 +12,7 @@
 #include "unsorted/144dd79f0.h"
 #include "unsorted/145449c80.h"
 
-void class_146416460::vf31()
+uint64_t class_146416460::vf31()
 {
     struct s_145d59f40_32 *v1;
     uint32_t v2, v4;
@@ -21,7 +21,7 @@ void class_146416460::vf31()
 
     v1 = (struct s_145d59f40_32 *)this->f0x10_64;
     if (v1 == NULL) {
-        ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31(); return;
+        return ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31();
     }
     v2 = v1->f0x9c_32;
     v3 = (struct s_145d59f40_33 *)sub_144dd79f0(v2);
@@ -31,11 +31,11 @@ void class_146416460::vf31()
         v3->f0x1630_32 = 0;
         v4 = v1->f0x9c_32;
     }
-    if ((uint8_t)sub_145449c80(((struct s_142362d70_32 *)(*(uint64_u *)&g_1499aad30)), v4) == 0) {
-        v5 = ((uint64_t)(sub_14074f4f0(v1->f0x9c_32)));
+    if ((uint8_t)sub_145449c80(*(uint64_u *)&g_1499aad30, v4) == 0) {
+        v5 = sub_14074f4f0(v1->f0x9c_32);
         if (v5 != 0) {
-            sub_140424c20(((void *)(v5)));
+            sub_140424c20(v5);
         }
     }
-    ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31(); return;
+    return ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31();
 }

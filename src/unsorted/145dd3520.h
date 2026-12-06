@@ -6,7 +6,7 @@ extern "C" {
 
 extern const uint8_t g_146561d30[];
 
-void sub_145dd3520(void);
+int32_t sub_145dd3520(void);
 
 #ifdef __cplusplus
 }

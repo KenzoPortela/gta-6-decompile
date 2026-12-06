@@ -8,11 +8,11 @@
 
 void sub_144defd30(struct s_144defd30_0 *a1, int32_t a2, uint8_t a3)
 {
-    uint64_t v1, v2, v3, v4, v5, v7, v14, v20;
+    uint64_t v1, v2, v3, v4, v5, v7, v14, v19, v21;
     int32_t v6, v11, v12, v13;
     int64_t v8, v9, v10, v16, v17, v18;
-    uint32_t v15, v21;
-    uint8_t v19;
+    uint32_t v15, v22;
+    uint8_t v20;
     uint8_t local_468[40];
     uint64_t local_440;
 
@@ -60,29 +60,30 @@ void sub_144defd30(struct s_144defd30_0 *a1, int32_t a2, uint8_t a3)
             if ((int32_t)v18 != v18) __trap("de");
             v15 = v16 % v17;
         }
+        v19 = (uint32_t)-v12;
         v14 = 1;
-        v19 = 0;
+        v20 = 0;
         for (;;) {
             if ((uint8_t)sub_144deff30((uint32_t)v14, (uint32_t)a2) == 0) goto continue_b7;
-            v20 = v19;
-            if (v15 == v19) {
+            v21 = v20;
+            if (v15 == v20) {
                 a1->f0x8_32 = v14;
                 break;
             }
-            *(uint32_u *)(local_468 + (v20 << 2) + 48) = v14;
-            v19 = v20 + 1;
+            *(uint32_u *)(local_468 + (v21 << 2) + 48) = v14;
+            v20 = v21 + 1;
         continue_b7:
-            if ((uint32_t)((uint32_t)-v12 + v14 + 1) == 1) {
+            if ((uint32_t)(v19 + v14 + 1) == 1) {
                 v14 = 1;
                 break;
             }
             v14 = (uint32_t)v14 + 1;
         }
-        if (((v19 != 0) & ((uint32_t)v14 == 1)) == 1) {
+        if (((v20 != 0) & ((uint32_t)v14 == 1)) == 1) {
             v7 = (uint64_t)(uint32_t)v7 * 0x5cdcfaa7 + (v7 >> 32);
-            v21 = *(uint32_u *)(local_468 + ((uint64_t)(((uint32_t)v7 & 0x7fffffff) % v19) << 2) + 48);
-            a1->f0x8_32 = v21;
-            v14 = v21;
+            v22 = *(uint32_u *)(local_468 + ((uint64_t)(((uint32_t)v7 & 0x7fffffff) % v20) << 2) + 48);
+            a1->f0x8_32 = v22;
+            v14 = v22;
         }
     L_b13:
         if (((uint8_t)((uint32_t)(v7 >> 32) + (uint32_t)v7) & 1) != 0) {
@@ -105,7 +106,10 @@ int32_t sub_144deff30(uint64_t a1, uint32_t a2)
     v3 = -a2;
     v4 = (a1 & 0xffffffffffffff00) | 1;
     v5 = v3 < 0 ? a2 : (uint32_t)v3;
-    if (v2 == 1 || v2 == v5 - 1) {
+    if (v2 == 1) {
+        return v4;
+    }
+    if (v2 == v5 - 1) {
         return v4;
     }
     if (((uint8_t)(v5 | v2) & 1) == 0) {

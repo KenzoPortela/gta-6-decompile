@@ -40,7 +40,7 @@ void sub_141acbaa0(struct s_141acbaa0_0 *a1, uint64_t a2, uint8_t a3, uint32_t a
     v3 = a3 == 0;
     if (!v3) {
         v4 = a1->f0x6c_f32;
-        ((void (*)(FD_ANYARGS))sub_144fb4270)(sub_144da3240(a1->f0x40_64), 16,   &v5);
+        sub_144fb4270(sub_144da3240(a1->f0x40_64), 16,   &v5);
         if (!(f32_max_x86(as_f32((uint32_t)v5), v4) > 0.0f) || !(a1->f0x6c_f32 > 0.0f)) {
             return;
         }

@@ -36,7 +36,11 @@ int8_t sub_143c33960(void *a1, struct s_140d15620_1 *a2, uint32_t a3)
         return 0;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-    if (((v4 >> 17) & 0x3ff) != v1 >> 22 || (v5 = v3->f0x30_32, (v4 & v5) != v5)) {
+    if (((v4 >> 17) & 0x3ff) != v1 >> 22) {
+        return 0;
+    }
+    v5 = v3->f0x30_32;
+    if ((v4 & v5) != v5) {
         return 0;
     }
     v6 = (void *)v3->f0x0_64;
@@ -49,14 +53,14 @@ int8_t sub_143c33960(void *a1, struct s_140d15620_1 *a2, uint32_t a3)
     }
     sub_1418d02b0(&local_20, a2);
     v8 = (struct s_143c33960_33 *)sub_1440b12b0(v7);
-    if (v8 == NULL) {
-        return 0;
+    if (v8 != NULL) {
+        v9 = sub_140d15620(v8, a2);
+        if ((uint8_t)v9 == 0) {
+            v10 = local_20;
+            if (v10 == 0 || v10 != v8->f0x20_32) goto L_b12;
+            v9 = v10;
+        }
+        return 1;
     }
-    v9 = sub_140d15620(v8, a2);
-    if ((uint8_t)v9 == 0) {
-        v10 = local_20;
-        if (v10 == 0 || v10 != v8->f0x20_32) goto L_b12;
-        v9 = v10;
-    }
-    return 1;
+    return 0;
 }

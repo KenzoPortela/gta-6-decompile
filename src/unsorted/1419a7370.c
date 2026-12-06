@@ -50,7 +50,7 @@ int32_t sub_1419a7370(struct class_146519440 *a1)
         if (v7 == NULL) {
             return v8;
         }
-        if ((uint8_t)VCALL(v7, 8)(v7, local_38)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 8))(v7, local_38)   == 0) {
             return v8;
         }
     }

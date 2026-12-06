@@ -21,7 +21,7 @@ void class_14633bc60::vf3(uint8_t a2, uint8_t a3, void *a4)
     }
     switch ((uint64_t)v1) {
     case 0:
-        sub_14436b360(((struct s_140cb9a00_0 *)(*(uint64_u *)(((char *)(sub_144db7840(((void *)(this->f0x8_64))))) + 120)))); return;
+        sub_14436b360(*(uint64_u *)(sub_144db7840(this->f0x8_64, 180)   + 120)); return;
     case 1:
         if ((uint32_t)((uint64_t)a3 - 1) <= 2) {
             sub_144e746d0(this, a3); return;
@@ -37,13 +37,13 @@ void class_14633bc60::vf3(uint8_t a2, uint8_t a3, void *a4)
             sub_144db77b0(this, a3); return;
         }
         if (a3 == 3) {
-            sub_144f27ff0(this); return;
+            sub_144f27ff0(this, 180); return;
         }
         break;
     case 5:
-        sub_141fc9cd0(((void *)(this->f0x8_64))); return;
+        sub_141fc9cd0(this->f0x8_64, 180); return;
     case 9:
-        sub_141fc9c40(this); return;
+        sub_141fc9c40(this, 180); return;
     case 10:
         sub_141824110(this, *(uint64_u *)a4); return;
     default:

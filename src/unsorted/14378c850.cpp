@@ -15,7 +15,7 @@ void class_14650a460::ctor()
     uint64_t v2, v3, v6, v7;
     void *v5;
 
-    this->vt = ((struct class_14650a460_vtbl *)((void *)&g_14650a460));
+    this->vt = (void *)&g_14650a460;
     v1 = this->f0xa8_16;
     if (v1 != 0) {
         v2 = 8;
@@ -50,30 +50,30 @@ struct class_14650ee08 *class_14650ee08::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 176);
     }
     return this;
 }
 
 struct class_14659e650 *class_14650edf8__vf1(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146bc3a10));
+    return *(ptr_u *)&g_146bc3a10;
 }
 
 struct class_14659e650 *class_1465094e8__vf1(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146bc3920));
+    return *(ptr_u *)&g_146bc3920;
 }
 
-void sub_14378c940(void)
+struct class_1465094e8 *sub_14378c940(void)
 {
     struct class_1465094e8 *v1;
 
-    v1 = (struct class_1465094e8 *)sub_144d9c160(208);
+    v1 = (struct class_1465094e8 *)sub_144d9c160(208, 8);
     if (v1 != NULL) {
         ((struct class_1465094e8 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_14378c970(uint64_t a1, struct class_1465094e8 *a2)
@@ -97,13 +97,13 @@ struct class_1465094e8 *class_1465094e8::ctor()
     self->f0x10_32 = 0;
     self->f0xa0_64 = 0;
     self->f0xa8_32 = 0;
-    *(uint128_u *)(((char *)((void *)self)) + 24) = 0;
+    *(uint128_u *)((void *)self + 24) = 0;
     self->f0x90_32 = 0;
     self->f0x93_32 = 0;
     self->f0x98_8 = 1;
     ((struct class_1466c7160 *)((struct class_1466c7160 *)&self->f0xb0_64))->ctor();
     self->f0xc0_32 = 0;
-    self->vt = ((struct class_1465094e8_vtbl *)((void *)&g_1465094e8));
+    self->vt = (void *)&g_1465094e8;
     self->f0xb0_64 = (uint64_t)&g_1465094f8;
     self->f0xc8_32 = 0;
     sub_14378ca30(self);

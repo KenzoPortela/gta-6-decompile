@@ -10,7 +10,7 @@
 void sub_1454ab3d0(struct s_1454ab3d0_0 *a1, struct s_1454ab3d0_1 *a2, uint64_t a3)
 {
     void *v1, *v3, *v9, *v12, *v13, *v17;
-    uint32_t v2, v7, v8, v16, v18;
+    uint32_t v2, v7, v8, v16, v18, v21;
     uint64_t v4, v5, v10, v11, v14, v19, v20;
     struct class_146202fc0 *v6;
     struct s_1454ab3d0_32 *v15;
@@ -53,14 +53,12 @@ void sub_1454ab3d0(struct s_1454ab3d0_0 *a1, struct s_1454ab3d0_1 *a2, uint64_t 
             do {
                 v15 = *(ptr_u *)(v9 + v14 + 8);
                 if (v15 == NULL) goto continue_b22;
-                v16 = v15->f0x8_32;
-                v15->f0x8_32 = v16 - 1;
+                v16 = atomic_add32((uint64_t)&v15->f0x8_32, 0xffffffff);
                 if (v16 != 1) goto continue_b22;
                 v17 = (void *)v15->f0x0_64;
                 local_48 = (uint64_t)v9;
                 VTCALL(v17, 1)(v15, a1);
-                v18 = v15->f0xc_32;
-                v15->f0xc_32 = v18 - 1;
+                v18 = atomic_add32((uint64_t)&v15->f0xc_32, 0xffffffff);
                 if (v18 == 1) {
                     VCALL(v15, 2)(v15, a1);
                 }
@@ -101,7 +99,7 @@ void sub_1454ab3d0(struct s_1454ab3d0_0 *a1, struct s_1454ab3d0_1 *a2, uint64_t 
 L_b11:
     a2->f0x8_64 = (uint64_t)v6;
     if (v6 != NULL) {
-        v6->f0x8_32 = v6->f0x8_32 + 1;
+        v21 = atomic_add32((uint64_t)&v6->f0x8_32, 1);
     }
     return;
 }

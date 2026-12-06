@@ -19,8 +19,8 @@ __regs_t class_1461d94a0::vf12()
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        ((void (*)(FD_ANYARGS))sub_140b425b0)(v1->f0x9c_32,   &v3);
-        rax = (struct s_140256f90_16 *)((struct s_140256f90_16 * (*)(FD_ANYARGS))sub_140256f90)(v1, 1,   &v4);
+        sub_140b425b0(v1->f0x9c_32,   &v3);
+        rax = (struct s_140256f90_16 *)sub_140256f90(v1, 1,   &v4);
         if (!(as_f32((uint32_t)v4) >= 1e-6f)) {
             v2 = insert128(v4, (uint32_t)-(int32_t)(as_f32((uint32_t)v4) <= as_f32((uint32_t)v3)), 0, 32) & 0x3f800000;
         } else {
@@ -37,7 +37,7 @@ void sub_140b425b0(uint32_t a1)
 
     v1 = (void *)sub_144dd3120(a1);
     if (v1 != NULL) {
-        (void)(sub_144dd9c70(((struct class_146629d10 *)(VCALL(v1, 44)(v1))), 0x172feb5a) == 0);
+        (void)(sub_144dd9c70(VCALL(v1, 44)(v1), 0x172feb5a) == 0);
     }
     return;
 }

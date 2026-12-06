@@ -3,22 +3,24 @@
 #include "unsorted/142cf3ff0.h"
 #include "unsorted/140844220.h"
 
-void sub_142cf3ff0(struct s_142cf3ff0_0 *a1)
+uint64_t sub_142cf3ff0(struct s_142cf3ff0_0 *a1)
 {
     uint32_t v1;
-    void *v2;
-    uint64_t v3;
+    uint64_t v2, v4;
+    void *v3;
 
     v1 = a1->f0x34_32;
-    if (v1 != 0) {
-        v2 = (void *)a1 + 56;
-        v3 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
+    if (v1 == 0) {
+        v2 = v1;
+    } else {
+        v3 = (void *)a1 + 56;
+        v4 = ((uint64_t)v1 << 5) + ((uint64_t)v1 << 6);
         do {
-            VCALL(v2, 0)(v2, 0);
-            v2 = v2 + 96;
-            v3 = v3 - 96;
-        } while (v3 != 0);
+            v2 = VCALL(v3, 0)(v3, 0);
+            v3 = v3 + 96;
+            v4 = v4 - 96;
+        } while (v4 != 0);
     }
     a1->f0x30_64 = 2;
-    return;
+    return v2;
 }

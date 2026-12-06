@@ -15,7 +15,7 @@ struct class_146706f70 *class_146706f70::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 40);
     }
     return this;
 }
@@ -30,7 +30,7 @@ void class_146706f70::dtor()
     struct s_1413f3290_37 *v11;
     struct s_1413f3290_38 *v14;
 
-    self->vt = ((struct class_146706f70_vtbl *)((void *)&g_146706f70));
+    self->vt = (void *)&g_146706f70;
     self->f0x158_64 = (uint64_t)&g_146707170;
     if (*(int32_u *)&g_14ab43bb4 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
         sub_1455db8cc(&g_14ab43bb4);
@@ -45,26 +45,22 @@ void class_146706f70::dtor()
             v1->f0x0_64 = 0;
             v2 = (struct s_1413f3290_35 *)v1->f0x10_64;
             if (v2 != NULL) {
-                v3 = v2->f0x8_32;
-                v2->f0x8_32 = v3 - 1;
+                v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
                 if (v3 == 1) {
                     VCALL(v2, 1)(v2);
-                    v4 = v2->f0xc_32;
-                    v2->f0xc_32 = v4 - 1;
+                    v4 = atomic_add32((uint64_t)&v2->f0xc_32, 0xffffffff);
                     if (v4 == 1) {
                         VCALL(v2, 2)(v2);
                     }
                 }
             }
-            *(uint128_u *)(((char *)((void *)v1)) + 8) = 0;
+            *(uint128_u *)((void *)v1 + 8) = 0;
             v5 = (struct s_1413f3290_36 *)self->f0x220_64;
             if (v5 != NULL) {
-                v6 = v5->f0x8_32;
-                v5->f0x8_32 = v6 - 1;
+                v6 = atomic_add32((uint64_t)&v5->f0x8_32, 0xffffffff);
                 if (v6 == 1) {
                     VCALL(v5, 1)(v5);
-                    v7 = v5->f0xc_32;
-                    v5->f0xc_32 = v7 - 1;
+                    v7 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
                     if (v7 == 1) {
                         VCALL(v5, 2)(v5);
                     }
@@ -75,12 +71,10 @@ void class_146706f70::dtor()
     }
     v8 = (struct s_1413f3290_36 *)self->f0x220_64;
     if (v8 != NULL) {
-        v9 = v8->f0x8_32;
-        v8->f0x8_32 = v9 - 1;
+        v9 = atomic_add32((uint64_t)&v8->f0x8_32, 0xffffffff);
         if (v9 == 1) {
             VCALL(v8, 1)(v8);
-            v10 = v8->f0xc_32;
-            v8->f0xc_32 = v10 - 1;
+            v10 = atomic_add32((uint64_t)&v8->f0xc_32, 0xffffffff);
             if (v10 == 1) {
                 VCALL(v8, 2)(v8);
             }
@@ -88,12 +82,10 @@ void class_146706f70::dtor()
     }
     v11 = (struct s_1413f3290_37 *)self->f0x208_64;
     if (v11 != NULL) {
-        v12 = v11->f0x8_32;
-        v11->f0x8_32 = v12 - 1;
+        v12 = atomic_add32((uint64_t)&v11->f0x8_32, 0xffffffff);
         if (v12 == 1) {
             VCALL(v11, 1)(v11);
-            v13 = v11->f0xc_32;
-            v11->f0xc_32 = v13 - 1;
+            v13 = atomic_add32((uint64_t)&v11->f0xc_32, 0xffffffff);
             if (v13 == 1) {
                 VCALL(v11, 2)(v11);
             }
@@ -101,19 +93,17 @@ void class_146706f70::dtor()
     }
     v14 = (struct s_1413f3290_38 *)self->f0x1f8_64;
     if (v14 != NULL) {
-        v15 = v14->f0x8_32;
-        v14->f0x8_32 = v15 - 1;
+        v15 = atomic_add32((uint64_t)&v14->f0x8_32, 0xffffffff);
         if (v15 == 1) {
             VCALL(v14, 1)(v14);
-            v16 = v14->f0xc_32;
-            v14->f0xc_32 = v16 - 1;
+            v16 = atomic_add32((uint64_t)&v14->f0xc_32, 0xffffffff);
             if (v16 == 1) {
                 VCALL(v14, 2)(v14);
             }
         }
     }
-    sub_1407485e0(((struct class_14633d7c0 *)(self->f0x1d8_64)));
+    sub_1407485e0(self->f0x1d8_64);
     ((struct class_146712d10 *)((struct class_146712d10 *)((uint64_t)self + 368)))->dtor();
-    sub_144d9c180(((struct s_140003c80_0 *)(((char *)((void *)self)) + 352)));
+    sub_144d9c180((void *)self + 352);
     ((struct class_146712b10 *)((struct class_146712b10 *)self))->dtor(); return;
 }

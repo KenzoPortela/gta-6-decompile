@@ -29,7 +29,7 @@ void sub_140e75ae0(struct s_140e75ae0_0 *a1)
                 do {
                     v5 = (struct s_140e75ae0_32 *)v4->f0x230_64;
                     sub_1419001f0((void *)v4 + 16);
-                    sub_144d9c130(v4);
+                    sub_144d9c130(v4, 64);
                     v4 = v5;
                 } while (v4 != NULL);
                 v3 = a1->f0x3a0_32;

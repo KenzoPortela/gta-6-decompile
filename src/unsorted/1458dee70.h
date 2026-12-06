@@ -26,7 +26,7 @@ extern uint32_t g_14a94b0fc;
 extern uint32_t g_14a94b104;
 extern uint32_t g_14a94b3f8;
 
-void sub_1458dee70(struct s_1458dee70_0 *a1, struct s_1458dee70_1 *a2, uint64_t a3, uint64_t a4);
+void sub_1458dee70(struct s_1458dee70_0 *a1, struct s_1458dee70_1 *a2, uint8_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

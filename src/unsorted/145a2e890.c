@@ -11,7 +11,7 @@ void sub_145a2e890(uint32_t a1, uint8_t a2)
     if (a1 <= 6) {
         v1 = (struct s_145a2e890_32 *)sub_1452005b0(55);
         if (v1 != NULL) {
-            if ((uint8_t)VCALL(v1, 0)(v1, 0xa6d9bafa)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0xa6d9bafa)   != 0) {
                 sub_145a2e8f0(v1->f0x98_64, a1, a2); return;
             }
         }

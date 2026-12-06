@@ -79,7 +79,7 @@ void sub_14008dec0(void);
 void sub_14008df00(float a1);
 void sub_14008e040(void);
 void sub_14008e070(void);
-int32_t sub_14008e140(void);
+void sub_14008e140(void);
 void sub_14008e3d0(void);
 
 #ifdef __cplusplus

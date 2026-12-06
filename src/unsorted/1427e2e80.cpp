@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/1427e2e80.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140057650.h"
 #include "unsorted/14150e4b0.h"
 #include "unsorted/14150e5f0.h"
 #include "unsorted/1427d15e0.h"
@@ -47,20 +48,20 @@ void sub_1427e2f50(void)
     return;
 }
 
-void class_1462eef90__vf24(void)
+struct class_14659e650 *class_1462eef90__vf24(void)
 {
-    return;
+    return *(ptr_u *)&g_146918490;
 }
 
-void sub_1427e2fa0(void)
+struct class_1462eef90 *sub_1427e2fa0(void)
 {
     struct class_1462eef90 *v1;
 
-    v1 = (struct class_1462eef90 *)sub_144d9c160(40);
+    v1 = (struct class_1462eef90 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         ((struct class_1462eef90 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_1427e2fd0(uint64_t a1, struct class_1462eef90 *a2)
@@ -113,7 +114,7 @@ void sub_1427e30a0(void)
 struct class_1462eef90 *class_1462eef90::ctor()
 {
     ((struct class_14658e0b0 *)((struct class_14658e0b0 *)this))->ctor();
-    this->vt = ((struct class_1462eef90_vtbl *)((void *)&g_1462eef90));
+    this->vt = (void *)&g_1462eef90;
     this->f0x20_32 = 0x3cf08fea;
     return this;
 }

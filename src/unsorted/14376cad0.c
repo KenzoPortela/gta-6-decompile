@@ -13,13 +13,14 @@
 #include "unsorted/144e8b4f0.h"
 #include "unsorted/145290580.h"
 
-void sub_14376cad0(struct class_1463e5de0 *a1, void *a2, struct s_14404d670_2 *a3, uint64_t a4)
+void sub_14376cad0(struct class_1463e5de0 *a1, void *a2, struct s_14404d670_2 *a3)
 {
-    void *v1, *v9;
+    void *v1, *v11;
     struct s_14404d670_0 *v2;
     struct s_14376cad0_32 *v3;
-    uint64_t v4, v5, v6, v8;
-    bool v7;
+    uint64_t v4, v5, v6, v7, v10;
+    bool v8;
+    uint32_t v9;
 
     v1 = (void *)a1 + 16;
     v2 = (struct s_14404d670_0 *)sub_144e8f430(v1, *(uint32_u *)&g_14999e70c);
@@ -32,16 +33,16 @@ void sub_14376cad0(struct class_1463e5de0 *a1, void *a2, struct s_14404d670_2 *a
     for (;;) {
         if ((uint32_t)v4 == 0xfffffe) break;
         v5 = (uint64_t)(uint32_t)v4 << 2;
-        v6 = v3->f0x20_64;
-        v7 = v4 == v6;
-        v3->f0x20_64 = v7 ? (*(uint32_u *)(v3->f0x28_64 + v5) & 0xffffff) | (v4 & 0xffffffff00000000) : v6;
-        if (v4 == v6) {
-            v3->f0x10_32 = v3->f0x10_32 + 1;
-            v8 = v3->f0x28_64 + v5;
-            *(uint32_u *)v8 = *(uint32_u *)v8 | v3->f0x30_32;
-            v9 = (void *)v3->f0x0_64;
-            if (v9 == NULL) break;
-            v2 = v9 + v3->f0x8_32 * (uint32_t)v4;
+        v6 = (*(uint32_u *)(v3->f0x28_64 + v5) & 0xffffff) | (v4 & 0xffffffff00000000);
+        v7 = atomic_cas64((uint64_t)&v3->f0x20_64, v4, v6);
+        v8 = v4 == v7;
+        if (v4 == v7) {
+            v9 = atomic_add32((uint64_t)&v3->f0x10_32, 1);
+            v10 = v3->f0x28_64 + v5;
+            *(uint32_u *)v10 = *(uint32_u *)v10 | v3->f0x30_32;
+            v11 = (void *)v3->f0x0_64;
+            if (v11 == NULL) break;
+            v2 = v11 + v3->f0x8_32 * (uint32_t)v4;
             if (v3->f0x18_64 != 0) {
                 sub_14004c030(v3, v2);
             }
@@ -51,7 +52,7 @@ void sub_14376cad0(struct class_1463e5de0 *a1, void *a2, struct s_14404d670_2 *a
             sub_145290d80(sub_144e3bfa0(a1), v2);
             sub_14404d670(v2, a2, a3); return;
         }
-        v4 = v7 ? v4 : v6;
+        v4 = v8 ? v4 : v7;
     }
     __trap("bp");
 }

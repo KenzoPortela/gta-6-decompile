@@ -5,7 +5,7 @@
 #include "unsorted/145effa50.h"
 #include "unsorted/145effab0.h"
 
-void sub_1420a1d20(void)
+int32_t sub_1420a1d20(void)
 {
     void *v1;
 
@@ -13,5 +13,5 @@ void sub_1420a1d20(void)
     *(uint128_u *)(v1 + 4024) = 0;
     sub_1455dc7f4(sub_145effa50);
     *(uint128_u *)(v1 + 4040) = 0;
-    sub_1455dc7f4(sub_145effab0); return;
+    return sub_1455dc7f4(sub_145effab0);
 }

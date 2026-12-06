@@ -10,7 +10,7 @@ int32_t sub_140a6e800(struct s_140a6e800_0 *a1, void *a2)
     uint64_t v2, v6;
     void *v3;
 
-    if ((uint8_t)VCALL(a2, 13)(a2)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 13))(a2)   != 0) {
         VCALL(a2, 12)(a2);
     }
     v1 = a1->f0x3c_32;

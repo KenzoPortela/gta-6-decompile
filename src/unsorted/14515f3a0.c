@@ -8,8 +8,8 @@ int8_t sub_14515f3a0(uint32_t a1, uint8_t a2)
     uint32_t v1, v4;
     struct s_14515f3a0_32 *v2;
     uint16_t v3;
-    bool v5;
-    void *v6;
+    bool v5, v6;
+    void *v7;
 
     if ((a2 & 2) == 0) {
         return 0;
@@ -24,11 +24,12 @@ int8_t sub_14515f3a0(uint32_t a1, uint8_t a2)
     }
     v3 = v2->f0x8_16;
     v4 = a1 >> 16;
-    v5 = v2->f0x48_16 != 0;
-    if (v4 < v3 && ((v3 != 0) | v5) != 0) {
-        v6 = (void *)v2->f0x0_64;
-        if (v6 != NULL) {
-            if ((*(uint8_t *)(v6 + (uint64_t)v4 * 52 + 12) & 0x10) != 0) {
+    v5 = v3 != 0;
+    v6 = v2->f0x48_16 != 0;
+    if (v4 < v3 && (v5 | v6) != 0) {
+        v7 = (void *)v2->f0x0_64;
+        if (v7 != NULL) {
+            if ((*(uint8_t *)(v7 + (uint64_t)v4 * 52 + 12) & 0x10) != 0) {
                 return 1;
             }
         }

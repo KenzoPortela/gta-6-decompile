@@ -12,7 +12,7 @@ float class_146506420::vf1()
     this->f0x8_16 = 0xffff;
     v1 = this->f0x20_32;
     if (v1 != 0) {
-        this->f0x18_64 = ((uint64_t)(sub_1413d7dc0(((struct s_1413d7dc0_0 *)(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 104))), v1)));
+        this->f0x18_64 = sub_1413d7dc0(*(uint64_u *)(*(uint64_u *)&g_14abb6490 + 104), v1);
     }
     v2 = this->f0x2c_f32;
     if (v2 > this->f0x30_f32) {

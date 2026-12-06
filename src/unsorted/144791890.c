@@ -40,8 +40,8 @@ void sub_1447918b0(void)
 void sub_144791930(void)
 {
     struct s_144791930_32 *v1;
-    uint64_t v2, v10, v11;
-    uint32_t v3, v4, v5, v6, v7, v8;
+    uint64_t v2, v11, v12, v13;
+    uint32_t v3, v4, v5, v6, v7, v8, v10;
     bool v9;
 
     v1 = *(ptr_u *)&g_149e47988;
@@ -65,15 +65,16 @@ void sub_144791930(void)
             v6 = v5 + 1;
             v7 = *(uint32_u *)(v1->f0x58_64 + ((uint64_t)(v5 & v4) << 2));
             if (v7 != v6) continue;
-            v8 = v1->f0x4c_32;
+            v8 = atomic_cas32((uint64_t)&v1->f0x4c_32, v5, v6);
             v9 = v5 == v8;
-            v1->f0x4c_32 = v9 ? v6 : v8;
+            v10 = v9 ? (uint64_t)v5 : (uint64_t)v8;
             if (!v9) continue;
-            v10 = (uint32_t)(v9 ? (uint64_t)v5 : (uint64_t)v8) & v4;
-            v11 = *(uint64_u *)(v1->f0x60_64 + (v10 << 4) + 8);
-            *(uint32_u *)(v1->f0x58_64 + (v10 << 2)) = v5 + v3;
-            if (v11 == 0) break;
-            sub_144d9c130(v11);
+            v11 = v10 & v4;
+            v12 = *(uint64_u *)(v1->f0x60_64 + (v11 << 4) + 8);
+            v13 = v1->f0x58_64 + (v11 << 2);
+            (void)(atomic_xchg32(v13, v5 + v3));
+            if (v12 == 0) break;
+            sub_144d9c130(v12);
             break;
         } while (v6 <= v7);
     }

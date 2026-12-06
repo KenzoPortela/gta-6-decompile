@@ -16,7 +16,7 @@ struct s_141fcf220_0;
 
 void sub_145b6e820(void);
 void sub_145b6e940(struct s_145b6e940_0 *a1);
-int8_t sub_145b6e9a0(void);
+void sub_145b6e9a0(void);
 int32_t sub_145b6ea30(void);
 
 #ifdef __cplusplus

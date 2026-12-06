@@ -128,13 +128,13 @@ extern uint32_t g_1499f76c0;
 
 int8_t sub_143d20bd0(uint64_t a1);
 int32_t sub_143d20bf0(void *a1, uint32_t a2);
-void sub_143d20c20(void *a1, uint64_t a2, uint32_t a3);
+uint64_t sub_143d20c20(void *a1, uint8_t a2, uint32_t a3);
 void *sub_143d20c30(struct s_143d20c30_0 *a1);
 void sub_143d20cd0(struct s_143d20cd0_0 *a1, int32_t a2);
 void sub_143d20d50(void *a1, struct s_141631780_1 *a2, struct s_141631780_2 *a3);
 void sub_143d20d60(void *a1, struct s_142093360_1 *a2, struct s_142093360_2 *a3);
 int8_t sub_143d20d70(int32_t a1, struct s_143d20d70_1 *a2, uint32_t a3);
-void sub_143d20dc0(struct s_143d20dc0_0 *a1, uint32_t a2);
+uint64_t sub_143d20dc0(struct s_143d20dc0_0 *a1, uint32_t a2);
 int32_t sub_143d20e40(uint32_t a1);
 void sub_143d20e60(struct s_143d20e60_0 *a1, uint32_t a2);
 int8_t sub_143d20e70(uint64_t a1);

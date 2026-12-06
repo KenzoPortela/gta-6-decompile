@@ -19,9 +19,8 @@ void sub_1422193b0(struct s_1422193b0_0 *a1)
     if (a1 == NULL) {
         return;
     }
-    v1 = a1->f0x20_64;
+    v1 = atomic_cas64((uint64_t)&a1->f0x20_64, (uint64_t)&g_149ab3028, 0);
     v2 = v1 == (uint64_t)&g_149ab3028;
-    a1->f0x20_64 = v2 ? 0 : v1;
     if ((v2 ? (uint64_t)&g_149ab3028 : v1) != (uint64_t)&g_149ab3028) {
         return;
     }

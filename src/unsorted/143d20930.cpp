@@ -12,9 +12,9 @@ int32_t class_14650f7a0::class_146544090__vf11_off1()
     struct s_143d20930_32 *v2;
 
     v1 = (void *)(this->f0x8_64 & 0xfffffffffffffff0);
-    v2 = (struct s_143d20930_32 *)sub_144ed8740(*(uint32_u *)(((char *)(v1)) + 156));
+    v2 = (struct s_143d20930_32 *)sub_144ed8740(*(uint32_u *)(v1 + 156));
     if (v2 == NULL || (v2->f0x5c_8 & 4) == 0) {
         return 0;
     }
-    return sub_1402523c0(((struct s_1400016d0_33 *)(v1)), this);
+    return sub_1402523c0(v1, this);
 }

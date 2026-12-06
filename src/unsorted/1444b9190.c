@@ -5,12 +5,12 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144ed8b80.h"
 
-void sub_1444b9190(struct s_1444b9190_0 *a1, uint64_t a2)
+void *sub_1444b9190(struct s_1444b9190_0 *a1, uint64_t a2)
 {
     struct s_1444b9190_32 *v1;
     uint32_t v2, v5, v6;
     uint64_t v3, v7, v8;
-    void *v4;
+    void *v4, *v9;
 
     v1 = (struct s_1444b9190_32 *)a1->f0x0_64;
     v2 = v1->f0x4_32;
@@ -35,6 +35,7 @@ void sub_1444b9190(struct s_1444b9190_0 *a1, uint64_t a2)
     v8 = ((uint32_t)(uint16_t)sub_144ed9290(0) << 15) | ((uint32_t)a2 & 0x7fff);
     v1->f0x4_32 = v3 + 1;
     *(uint64_u *)(v4 + ((uint64_t)(uint32_t)v3 << 3)) = v8 | (a2 & 0xffffffffffff0000);
-    *(uint8_t *)a1->f0x8_64 = 1;
-    return;
+    v9 = (void *)a1->f0x8_64;
+    *(uint8_t *)v9 = 1;
+    return v9;
 }

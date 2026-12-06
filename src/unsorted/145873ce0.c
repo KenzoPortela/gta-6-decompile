@@ -18,23 +18,23 @@ uint64_t sub_145873cf0(void)
     return sub_145873d50();
 }
 
-uint64_t sub_145873d00(void)
+struct class_14659e650 *sub_145873d00(void)
 {
-    uint64_t v1;
+    struct class_14659e650 *v1;
 
-    v1 = *(uint64_u *)&g_146886400;
-    if (v1 == 0) {
+    v1 = *(ptr_u *)&g_146886400;
+    if (v1 == NULL) {
         return sub_140c884b0(&g_146886400, sub_1458178e0);
     }
     return v1;
 }
 
-uint64_t sub_145873d10(void)
+struct class_14659e650 *sub_145873d10(void)
 {
-    uint64_t v1;
+    struct class_14659e650 *v1;
 
-    v1 = *(uint64_u *)&g_1468860e0;
-    if (v1 == 0) {
+    v1 = *(ptr_u *)&g_1468860e0;
+    if (v1 == NULL) {
         return sub_140c884b0(&g_1468860e0, sub_14067edf0);
     }
     return v1;

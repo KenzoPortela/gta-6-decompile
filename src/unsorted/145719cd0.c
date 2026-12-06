@@ -7,21 +7,22 @@
 
 int32_t sub_145719cd0(uint32_t a1, void *a2)
 {
-    uint32_t v1, v2, v3, v4;
+    uint32_t v1, v2, v3, v4, v5;
     uint32_t local_14;
 
     sub_145719d10(&local_14, a2);
     if (a1 != 0) {
         v1 = *(uint32_u *)a2;
         v2 = local_14;
-        v3 = 0;
-        v4 = a1;
+        v3 = -v1;
+        v4 = 0;
+        v5 = a1;
         for (;;) {
-            v3 = (uint32_t)(v1 + (uint64_t)(v3 + v2) - 1) & -v1;
-            if (v4 == 1) {
-                return v3;
+            v4 = (uint32_t)(v1 + (uint64_t)(v4 + v2) - 1) & v3;
+            if (v5 == 1) {
+                return v4;
             }
-            v4 = v4 - 1;
+            v5 = v5 - 1;
         }
     }
     return 0;

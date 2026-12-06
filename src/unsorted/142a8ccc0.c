@@ -73,7 +73,7 @@
 #include "unsorted/145cdf9d0.h"
 #include "unsorted/145cdf9e0.h"
 
-void sub_142a8ccc0(void)
+int32_t sub_142a8ccc0(void)
 {
     uint64_t v1, v2, v3;
 
@@ -424,7 +424,7 @@ void sub_142a8ccc0(void)
     sub_144f86dc0(&g_147bd09d8);
     sub_144f86dc0(&g_147bd0a10);
     sub_144f86dc0(&g_147bd0a48);
-    sub_141e78860();
+    sub_141e78860(72);
     atexit(sub_142a8f340);
     v3 = *(uint64_u *)&g_14abce390;
     *(ptr_u *)&g_147bd0a80 = (void *)sub_145cdf970;
@@ -724,5 +724,5 @@ void sub_142a8ccc0(void)
     sub_141ac4360(&g_147bd1770);
     atexit(sub_142a8fc40);
     sub_141ac4360(&g_147bd1780);
-    atexit(sub_142a8fc50); return;
+    return atexit(sub_142a8fc50);
 }

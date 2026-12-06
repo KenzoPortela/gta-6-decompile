@@ -77,10 +77,10 @@ void sub_140469720(struct s_140469720_0 *a1, void *a2, void *a3, void *a4)
     if (v8 != 0) {
         v18 = (void *)v1->f0xc88_64;
         v19 = v3->f0x50_64 + ((uint32_t)v8 << 4);
-        if (*(float_u *)(*(uint64_u *)(a1->f0x8_64 + ((uint64_t)*(uint16_u *)(v19 - 8) << 3)) + *(uint16_u *)(v18 + (uint64_t)*(uint16_u *)v18 * 24 + (uint64_t)*(uint16_u *)(v19 - 6) * 24 + 12)) > 0.0f) goto L_140469947;
+        if (*(float_u *)(*(uint64_u *)(a1->f0x8_64 + ((uint64_t)*(uint16_u *)(v19 - 8) << 3)) + *(uint16_u *)(v18 + (uint64_t)*(uint16_u *)v18 * 24 + (uint64_t)*(uint16_u *)(v19 - 6) * 24 + 12)) > 0.0f) goto L_b15;
     }
     if (as_f32((uint32_t)v9) > as_f32((uint32_t)sub_1404696d0())) {
-    L_140469947:
+    L_b15:
         *(uint8_t *)a4 = 1;
     }
     if ((uint8_t)v6 == 0) {

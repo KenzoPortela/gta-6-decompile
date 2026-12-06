@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140765de0.h"
 
-void sub_144107e10(struct s_140765de0_0 *a1)
+uint64_t sub_144107e10(struct s_140765de0_0 *a1)
 {
-    sub_140765de0(a1); return;
+    return sub_140765de0(a1);
 }

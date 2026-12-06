@@ -19,7 +19,7 @@ void sub_1436831a0(struct s_1436831a0_0 *a1, struct s_1436831a0_1 *a2)
             sub_1436537b0(a1, 8); return;
         }
     } else {
-        if ((uint8_t)VCALL(a2, 5)(a2, 0x5b6a4971)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 5))(a2, 0x5b6a4971)   == 0) {
             return;
         }
         if (sub_14107aee0(a1, (void *)a2 + 8) != 0) {

@@ -8,7 +8,7 @@ void sub_145872560(struct s_145872570_0 *a1, void *a2)
     sub_145872570(a1, a2, a2 + 16); return;
 }
 
-void *sub_145872570(struct s_145872570_0 *a1, void *a2, void *a3)
+void sub_145872570(struct s_145872570_0 *a1, void *a2, void *a3)
 {
     uint16_t v1;
     uint64_t v2;
@@ -16,7 +16,7 @@ void *sub_145872570(struct s_145872570_0 *a1, void *a2, void *a3)
     void *v4, *v5, *v6;
 
     if (a2 == a3) {
-        return a2;
+        return;
     }
     v1 = a1->f0x8_16;
     v2 = ((uint32_t)v1 << 4) + a1->f0x0_64;
@@ -34,5 +34,5 @@ void *sub_145872570(struct s_145872570_0 *a1, void *a2, void *a3)
         v3 = a1->f0x8_16;
     }
     a1->f0x8_16 = v3 - (((uint32_t)(uint64_t)a3 - (uint32_t)(uint64_t)a2) >> 4);
-    return a2;
+    return;
 }

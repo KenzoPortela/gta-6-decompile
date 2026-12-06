@@ -24,7 +24,7 @@ struct s_145034a50_0;
 
 void sub_145034960(struct s_145034960_0 *a1);
 void sub_1450349c0(struct s_1450349c0_0 *a1, uint64_t a2, struct s_1450349c0_2 *a3, uint8_t a4, uint8_t a5);
-int8_t sub_145034a50(struct s_145034a50_0 *a1);
+void sub_145034a50(struct s_145034a50_0 *a1);
 
 #ifdef __cplusplus
 }

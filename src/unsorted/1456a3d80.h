@@ -12,7 +12,7 @@ struct s_1456a3d80_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1456a3d80_32) == 56, "");
 
-float sub_1456a3d80(int32_t a1, void *a2, void *a3, void *a4);
+void sub_1456a3d80(int32_t a1, void *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

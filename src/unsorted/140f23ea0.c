@@ -29,12 +29,12 @@
 #include "unsorted/1455db840.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140f23ea0(struct s_140f23eb0_0 *a1)
+int8_t sub_140f23ea0(struct s_140f23eb0_0 *a1)
 {
-    sub_140f23eb0(a1); return;
+    return sub_140f23eb0(a1);
 }
 
-void sub_140f23eb0(struct s_140f23eb0_0 *a1)
+int8_t sub_140f23eb0(struct s_140f23eb0_0 *a1)
 {
     void *v1, *v4;
     uint64_t v2, v3, v5, v13;
@@ -55,7 +55,7 @@ void sub_140f23eb0(struct s_140f23eb0_0 *a1)
     sub_140369a50(*(uint64_u *)v2, 12);
     v3 = sub_144ebe510();
     sub_144ed7e80(4);
-    sub_145003f00();
+    sub_145003f00(4);
     if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -122,7 +122,7 @@ void sub_140f23eb0(struct s_140f23eb0_0 *a1)
     if ((v12->f0x10_16 & 0x1f80) != 2432) {
         if ((uint16_t)(v12->f0x12_16 - 1) >= *(uint16_u *)&g_14a943ab8) {
             sub_145003ee0(0, __noarg);
-            sub_145004160(); return;
+            return sub_145004160();
         }
         v10->f0x121a4_8 = 1;
         *(uint32_u *)local_2e = 0xffffffff;
@@ -131,7 +131,7 @@ void sub_140f23eb0(struct s_140f23eb0_0 *a1)
     } else {
         if ((uint16_t)(v12->f0x12_16 - 1) >= *(uint16_u *)&g_14a943ab8) {
             sub_145003ee0(0, __noarg);
-            sub_145004160(); return;
+            return sub_145004160();
         }
         *(uint16_u *)&local_34[4] = v11->f0x16_16;
         *(uint32_u *)local_34 = v11->f0x12_32;
@@ -140,5 +140,5 @@ void sub_140f23eb0(struct s_140f23eb0_0 *a1)
     }
     sub_144dbce00(v10, 0, v12, v13, 259);
     sub_145003ee0(0, __noarg);
-    sub_145004160(); return;
+    return sub_145004160();
 }

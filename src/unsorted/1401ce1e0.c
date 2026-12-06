@@ -13,7 +13,7 @@ void sub_1401ce1e0(void *a1, void *a2, struct class_1465a1bc0 *a3, uint32_t a4)
     v2 = *(ptr_u *)(a1 + ((uint64_t)*(uint16_u *)(v1 + 4) << 3));
     if (v2 == NULL) {
         v3 = 0;
-    } else if ((uint32_t)VCALL(v2, 1)(v2)   != 0) {
+    } else if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2)   != 0) {
         v3 = 0;
     } else {
         v3 = *(uint128_t *)(v2->f0x50_64 + ((uint32_t)*(uint16_u *)(v1 + 2) << 4));

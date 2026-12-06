@@ -17,10 +17,12 @@ void sub_143c91b30(void *a1)
     v2 = *(ptr_u *)&g_14abb6918;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((~v4 & v2->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
-        v5 = (void *)v2->f0x0_64;
-        if (v5 != NULL) {
-            sub_141bd3180(v5 + v3 * v2->f0x8_32); return;
+    if ((~v4 & v2->f0x30_32) == 0) {
+        if ((v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
+            v5 = (void *)v2->f0x0_64;
+            if (v5 != NULL) {
+                sub_141bd3180(v5 + v3 * v2->f0x8_32); return;
+            }
         }
     }
     return;

@@ -24,8 +24,8 @@ extern uint64_t g_149fedd90;
 uint64_t sub_1408af940(void);
 struct class_1463d21c0 *sub_1408af980(void);
 struct s_1408afa30_0 *sub_1408afa10(struct s_1408afa30_0 *a1);
-uint128_t sub_1408afa30(struct s_1408afa30_0 *a1);
-uint128_t sub_1408afa50(void *a1);
+void sub_1408afa30(struct s_1408afa30_0 *a1);
+void sub_1408afa50(void *a1);
 
 #ifdef __cplusplus
 }

@@ -11,17 +11,18 @@
 #include "unsorted/144ff02e0.h"
 #include "unsorted/144ff03c0.h"
 
-void sub_14032b490(struct class_1463dd810 *a1, uint32_t a2)
+void *sub_14032b490(struct class_1463dd810 *a1, uint32_t a2)
 {
     struct class_14641ce20 *v1;
-    uint64_t v2, v3;
+    uint64_t v2;
+    void *v3;
 
     sub_14032b500(a1->f0x770_64);
     v1 = *(ptr_u *)&g_149c3b740;
     v2 = sub_144ff0330(a1);
-    v3 = sub_14032b530(sub_144ff03c0(v1, a2, sub_14047df60, a1, v2, 0));
+    v3 = (void *)sub_14032b530(sub_144ff03c0(v1, a2, sub_14047df60, a1, v2, 0));
     *(uint64_u *)v3 = a1->f0x770_64 + 32;
-    return;
+    return v3;
 }
 
 void sub_14032b500(uint64_t a1)
@@ -37,9 +38,9 @@ void sub_14032b500(uint64_t a1)
     return;
 }
 
-void sub_14032b522(void)
+uint64_t sub_14032b522(void)
 {
-    sub_14032b50b(); return;
+    return sub_14032b50b();
 }
 
 void *sub_14032b530(struct s_14032b530_0 *a1)

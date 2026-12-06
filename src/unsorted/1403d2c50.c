@@ -5,7 +5,7 @@
 #include "unsorted/1401f4640.h"
 #include "unsorted/144d9dab0.h"
 
-void class_1461cf360__vf17(struct class_1461cf360 *self, uint32_t a2)
+uint64_t class_1461cf360__vf17(struct class_1461cf360 *self, uint32_t a2)
 {
     void *v1, *v4, *v7;
     int32_t v2;
@@ -27,5 +27,5 @@ void class_1461cf360__vf17(struct class_1461cf360 *self, uint32_t a2)
         self->f0xd4_32 = v6 + 1;
         *(uint32_u *)(v7 + ((uint64_t)v6 << 2)) = a2;
     }
-    sub_144d9dab0(v1); return;
+    return sub_144d9dab0(v1);
 }

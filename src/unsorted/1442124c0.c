@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/1442124c0.h"
 
-uint128_t sub_1442124c0(struct s_1442124c0_0 *a1)
+void sub_1442124c0(struct s_1442124c0_0 *a1)
 {
     *(v256_u *)((void *)a1 + 32) = v256(0, 0, 0, 0);
     a1->f0x40_64 = 0x3f8000003f800000;
     a1->f0x48_32 = 0x3f800000;
     a1->f0x4c_16 = 256;
-    return 0;
+    return;
 }

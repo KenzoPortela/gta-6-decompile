@@ -8,25 +8,25 @@
 #include "unsorted/14154ef30.h"
 #include "unsorted/1451dbdb0.h"
 
-void class_14631d310::vf14()
+uint64_t class_14631d310::vf14()
 {
     struct s_140d87a10_0 *v1;
 
-    v1 = (struct s_140d87a10_0 *)sub_1451dc190(((struct s_1403222f0_0 *)(this->f0x260_64)));
+    v1 = (struct s_140d87a10_0 *)sub_1451dc190(this->f0x260_64);
     if (v1 != NULL) {
         sub_140d87a10(v1, 0);
-        sub_14068ade0(((struct s_140322280_0 *)(((char *)((void *)this)) + 608)));
+        sub_14068ade0((void *)this + 608);
     }
-    ((struct class_14631d270 *)((struct class_14631d270 *)this))->vf14(); return;
+    return ((struct class_14631d270 *)((struct class_14631d270 *)this))->vf14();
 }
 
-void class_14631d270::vf14()
+uint64_t class_14631d270::vf14()
 {
-    sub_14154ef30(((struct class_146627d10 *)(this)));
+    sub_14154ef30(this);
     this->f0x68_64 = 0;
     this->f0x70_32 = 0x1ffff;
     this->f0x250_64 = 0xffff00000000;
     this->f0x258_16 = 1;
     this->f0x25c_32 = 0xffffffff;
-    return;
+    return 0xffff00000000;
 }

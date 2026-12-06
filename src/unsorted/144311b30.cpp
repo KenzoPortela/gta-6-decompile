@@ -24,9 +24,9 @@ uint64_t class_1465c6050::vf1(struct s_14004dc20_0 *a2)
         return   (uint64_t)v1;
     }
     if ((this->f0x14_8 & 1) != 0) {
-        if ((uint8_t)sub_144e52850(v2) != 0 && (*(uint8_t *)(((char *)((void *)v1)) + 16) & 0x10) == 0) {
+        if ((uint8_t)sub_144e52850(v2) != 0 && (*(uint8_t *)((void *)v1 + 16) & 0x10) == 0) {
             return   (uint64_t)v1;
         }
     }
-    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_142aa4240)(((struct class_146377960 *)(v1)), this->f0x10_32)));
+    return sub_142aa4240(v1, this->f0x10_32);
 }

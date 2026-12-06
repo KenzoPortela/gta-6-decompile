@@ -10,15 +10,16 @@
 void sub_14459fae0(struct s_14459fae0_0 *a1, struct s_14459fae0_1 *a2, uint32_t a3)
 {
     uint64_t v1, v4;
-    void *v2, *v5;
+    struct class_14663bde0 *v2;
     int32_t v3, v6;
+    void *v5;
     uint8_t v7;
     uint32_t v8;
 
     v1 = a1->f0x38_64;
     if (v1 != 0) {
         v2 = *(ptr_u *)&g_14abcc310;
-        VCALL(v2, 12)(v2, v1);
+        v2->vt->vf12__purecall(v2, v1);
         a1->f0x38_64 = 0;
     }
     a1->f0x38_64 = sub_1420ff520(a2, a2->f0x38_64);

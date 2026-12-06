@@ -3,6 +3,9 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_1409519a0_0 s_140318010_0
+
+struct s_140318010_0;
 
 extern uint8_t g_14aa4cbd4[];
 extern uint8_t g_14aa4cc34[];
@@ -21,7 +24,7 @@ extern uint8_t g_14aa4d0b4[];
 extern uint8_t g_14aa4d114[];
 extern uint8_t g_14aa4d174[];
 
-void sub_1424027b0(void);
+struct s_1409519a0_0 *sub_1424027b0(void);
 
 #ifdef __cplusplus
 }

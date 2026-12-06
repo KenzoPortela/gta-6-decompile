@@ -13,8 +13,8 @@
 
 int8_t sub_144f99480(struct s_144f99480_0 *a1, uint32_t a2, void *a3, uint8_t a4)
 {
-    uint64_t v1, v2, v4;
-    struct s_144f99480_32 *v3;
+    uint64_t v1, v3, v4;
+    struct s_144f99480_32 *v2;
     struct s_144f99590_0 *v5;
     struct s_144f99480_33 *v6;
     uint32_t v7;
@@ -22,20 +22,20 @@ int8_t sub_144f99480(struct s_144f99480_0 *a1, uint32_t a2, void *a3, uint8_t a4
     uint64_t local_28;
 
     v1 = a1->f0x20_64;
-    v2 = (uint64_t)a1->f0x1c_32 & 0x7fffffff;
-    if (v2 == 0) {
+    v2 = (struct s_144f99480_32 *)(v1 != 1 ? v1 + (uint64_t)a1 + 32 : 0);
+    v3 = (uint64_t)a1->f0x1c_32 & 0x7fffffff;
+    if (v3 == 0) {
         return 0;
     }
-    v3 = (struct s_144f99480_32 *)(v1 != 1 ? v1 + (uint64_t)a1 + 32 : 0);
-    v4 = (v2 << 3) + (v2 << 6);
-    while (v3->f0x40_32 != 0x6f8ef1cc) {
+    v4 = (v3 << 3) + (v3 << 6);
+    while (v2->f0x40_32 != 0x6f8ef1cc) {
         if (v4 == 72) {
             return 0;
         }
-        v3 = (void *)v3 + 72;
+        v2 = (void *)v2 + 72;
         v4 = v4 - 72;
     }
-    sub_144debac0(&local_28, sub_144d9e2f0(v3, 0x2e88ed58));
+    sub_144debac0(&local_28, sub_144d9e2f0(v2, 0x2e88ed58));
     v5 = (struct s_144f99590_0 *)sub_144f99560(local_28);
     if (v5 == NULL) {
         return 0;

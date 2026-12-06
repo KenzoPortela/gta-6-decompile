@@ -73,30 +73,32 @@ void sub_141325ea0(void *a1, uint16_t a2, struct s_141325f40_1 *a3, uint32_t a4,
 {
     uint64_t rbp;
     uint8_t v1;
-    uint64_t v2;
-    uint32_t v3, v5, v6, v7;
-    struct s_141325ea0_32 *v4;
-    void *v8;
+    uint32_t v2, v5, v7, v8, v9;
+    uint64_t v3, v4;
+    struct s_141325ea0_32 *v6;
+    void *v10;
 
     v1 = a5;
     if (a2 == 0) {
         return;
     }
-    v2 = 0;
+    v2 = (rbp & 0xffffffffffffff00) | v1;
+    v3 = (uint32_t)a2 << 2;
+    v4 = 0;
     do {
-        v3 = *(uint32_u *)(a1 + v2);
-        if (v3 == 0x1ffff) goto continue_b7;
-        v4 = *(ptr_u *)&g_14ab83d70;
-        v5 = v3 & 0x1ffff;
-        v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
-        if ((v3 ^ v6) > 0x1ffff || (v7 = v4->f0x30_32, (v6 & v7) != v7)) goto continue_b7;
-        v8 = (void *)v4->f0x0_64;
-        if (v8 != NULL) {
-            sub_141325f40(v8 + v5 * v4->f0x8_32, a3, a4, (uint32_t)((rbp & 0xffffffffffffff00) | v1));
+        v5 = *(uint32_u *)(a1 + v4);
+        if (v5 == 0x1ffff) goto continue_b7;
+        v6 = *(ptr_u *)&g_14ab83d70;
+        v7 = v5 & 0x1ffff;
+        v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
+        if ((v5 ^ v8) > 0x1ffff || (v9 = v6->f0x30_32, (v8 & v9) != v9)) goto continue_b7;
+        v10 = (void *)v6->f0x0_64;
+        if (v10 != NULL) {
+            sub_141325f40(v10 + v7 * v6->f0x8_32, a3, a4, v2);
         }
     continue_b7:
-        v2 = v2 + 4;
-    } while ((uint32_t)a2 << 2 != v2);
+        v4 = v4 + 4;
+    } while (v3 != v4);
     return;
 }
 
@@ -144,12 +146,14 @@ void sub_141325f40(struct s_141325f40_0 *a1, struct s_141325f40_1 *a2, uint32_t 
         v2 = *(ptr_u *)&g_14abbe2e8;
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-        if ((~v4 & v2->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
-            v5 = (void *)v2->f0x0_64;
-            if (v5 != NULL) {
-                v6 = 0;
-                v7 = v5 + v3 * v2->f0x8_32;
-                goto L_b11;
+        if ((~v4 & v2->f0x30_32) == 0) {
+            if ((v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
+                v5 = (void *)v2->f0x0_64;
+                if (v5 != NULL) {
+                    v6 = 0;
+                    v7 = v5 + v3 * v2->f0x8_32;
+                    goto L_b11;
+                }
             }
         }
     }

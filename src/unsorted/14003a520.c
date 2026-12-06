@@ -20,9 +20,8 @@ int8_t sub_14003a520(struct s_140005d90_0 *a1, void *a2, void *a3, uint32_t a4, 
         v3 = *(uint32_u *)v2;
         for (;;) {
             if ((uint32_t)v3 == -1) break;
-            v4 = *(uint32_u *)v2;
+            v4 = atomic_cas32(v2, (uint32_t)v3, (uint32_t)(v3 + 1));
             v5 = (uint32_t)v3 == v4;
-            *(uint32_u *)v2 = v5 ? (uint32_t)(v3 + 1) : v4;
             if ((uint32_t)v3 == v4) {
                 *(uint128_t *)a2 = 0;
                 *(uint64_u *)(a3 + 16) = 0xbf800000bf800000;
@@ -35,9 +34,8 @@ int8_t sub_14003a520(struct s_140005d90_0 *a1, void *a2, void *a3, uint32_t a4, 
                 }
                 v8 = *(uint32_u *)v2;
                 for (;;) {
-                    v9 = *(uint32_u *)v2;
+                    v9 = atomic_cas32(v2, (uint32_t)v8, (uint32_t)(v8 - 1));
                     v10 = (uint32_t)v8 == v9;
-                    *(uint32_u *)v2 = v10 ? (uint32_t)(v8 - 1) : v9;
                     if ((uint32_t)v8 != v9) {
                         v8 = v10 ? v8 : (uint64_t)v9;
                     } else {

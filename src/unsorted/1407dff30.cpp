@@ -13,18 +13,20 @@
 #include "unsorted/1451a3410.h"
 #include "unsorted/1453dd7b0.h"
 
-void class_14633ddb0::vf4(struct s_1400535c0_34 *a2)
+uint64_t class_14633ddb0::vf4(struct s_1400535c0_34 *a2)
 {
     void *v1;
+    uint64_t v2;
 
     v1 = (void *)a2->f0x0_64;
-    if (VCALL(v1, 32)(v1)   == 0) {
-        return;
+    v2 = VCALL(v1, 32)(v1);
+    if (v2 == 0) {
+        return v2;
     }
-    sub_1407dff70(((struct s_1406947a0_33 *)(a2)), this); return;
+    return sub_1407dff70(((struct s_1406947a0_33 *)(a2)), this);
 }
 
-void sub_1407dff70(struct s_144ffe2e0_0 *a1, struct class_14633ddb0 *a2)
+uint64_t sub_1407dff70(struct s_144ffe2e0_0 *a1, struct class_14633ddb0 *a2)
 {
     struct class_14633bae0 *v1;
 
@@ -33,7 +35,7 @@ void sub_1407dff70(struct s_144ffe2e0_0 *a1, struct class_14633ddb0 *a2)
         v1 = (struct class_14633bae0 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 176, 16);
     }
     ((struct class_14633bae0 *)(v1))->ctor(a1, a2);
-    sub_144ffe2e0(a1, ((struct class_14633b830 *)(v1)), __noarg, __noarg); return;
+    return sub_144ffe2e0(a1, ((struct class_14633b830 *)(v1)), __noarg, __noarg);
 }
 
 struct class_14633bae0 *class_14633bae0::ctor(void *a2, struct class_14633ddb0 *a3)

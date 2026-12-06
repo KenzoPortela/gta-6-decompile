@@ -11,9 +11,10 @@
 
 uint64_t sub_142c8c440(struct s_142c8c440_0 *a1, struct s_142c8c440_1 *a2)
 {
-    uint32_t v1, v3, v5;
+    uint32_t v1, v3, v6;
     struct s_142c8c440_32 *v2;
-    struct s_1418916e0_0 *v4;
+    uint64_t v4;
+    struct s_1418916e0_0 *v5;
 
     if (a2 == NULL) {
         return 0;
@@ -23,14 +24,16 @@ uint64_t sub_142c8c440(struct s_142c8c440_0 *a1, struct s_142c8c440_1 *a2)
     if (v2 != NULL) {
         v3 = v2->f0x10_32;
         if (v3 != 0) {
-            return sub_1400ff260(a1->f0x248_64, a1->f0x250_16, v3);
+            v4 = v3;
+            return sub_1400ff260(a1->f0x248_64, a1->f0x250_16, v4);
         }
     }
-    v4 = (struct s_1418916e0_0 *)sub_144fa4a90(v1);
-    if (v4 != NULL) {
-        v5 = (uint32_t)sub_1418916e0(v4);
-        if (v5 != 0) {
-            return sub_1400ff260(a1->f0x248_64, a1->f0x250_16, v5);
+    v5 = (struct s_1418916e0_0 *)sub_144fa4a90(v1);
+    if (v5 != NULL) {
+        v6 = (uint32_t)sub_1418916e0(v5);
+        if (v6 != 0) {
+            v4 = v6;
+            return sub_1400ff260(a1->f0x248_64, a1->f0x250_16, v4);
         }
     }
     return 0;

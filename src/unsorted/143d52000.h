@@ -25,7 +25,7 @@ struct s_143d52000_0;
 #define s_143d520b0_1 class_146208640
 struct class_146208640;
 
-int32_t sub_143d52000(struct s_143d52000_0 *a1);
+void sub_143d52000(struct s_143d52000_0 *a1);
 void sub_143d520b0(struct s_143d520b0_0 *a1, struct s_143d520b0_1 *a2, uint64_t a3);
 
 #ifdef __cplusplus

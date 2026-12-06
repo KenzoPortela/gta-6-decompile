@@ -278,46 +278,46 @@ void sub_1414e9810(struct s_1414e9810_0 *a1, uint32_t a2)
 
 void sub_1414e9940(struct s_1414e9940_0 *a1, struct s_1414e9940_1 *a2)
 {
-    uint64_t v1, v2;
-    void *v3, *v4, *v6, *v7, *v8, *v9, *v10;
-    uint32_t v5;
+    uint64_t v1, v3;
+    uint32_t v2;
+    void *v4, *v5, *v6, *v7, *v8, *v9, *v10;
 
     v1 = a2->f0x0_64;
+    v2 = v1 >> 32;
     if ((uint32_t)(v1 >> 32) == 0) {
-        v2 = v1;
+        v3 = v1;
     } else if ((uint32_t)v1 > 4) {
-        v2 = v1;
+        v3 = v1;
     } else {
         if (a1->f0x0_32 < (uint32_t)(v1 >> 32)) {
-            v3 = (void *)a1->f0x8_64;
-            v4 = (void *)a1 + 16;
-            if (((v3 == NULL) | (v4 == v3)) == 0) {
-                sub_144d9c130(v3);
+            v4 = (void *)a1->f0x8_64;
+            v5 = (void *)a1 + 16;
+            if (((v4 == NULL) | (v5 == v4)) == 0) {
+                sub_144d9c130(v4);
             }
-            a1->f0x8_64 = (uint64_t)v4;
+            a1->f0x8_64 = (uint64_t)v5;
             a1->f0x0_32 = 4;
             if ((uint32_t)(v1 >> 32) < 5) {
                 a1->f0x0_32 = (uint32_t)(v1 >> 32);
-                v5 = a2->f0x4_32;
-                v6 = v4;
+                v2 = a2->f0x4_32;
+                v6 = v5;
             } else {
                 v6 = (void *)sub_144d9c140(2, (uint64_t)(uint32_t)(v1 >> 32) << 2);
                 a1->f0x8_64 = (uint64_t)v6;
                 if (v6 == NULL) {
-                    a1->f0x8_64 = (uint64_t)v4;
-                    v6 = v4;
+                    a1->f0x8_64 = (uint64_t)v5;
+                    v6 = v5;
                 }
                 a1->f0x0_32 = (uint32_t)(v1 >> 32);
-                v5 = a2->f0x4_32;
+                v2 = a2->f0x4_32;
             }
         } else {
-            v5 = v1 >> 32;
             v6 = (void *)a1->f0x8_64;
         }
-        memcpy(v6, a2->f0x8_64, (uint64_t)v5 << 2);
-        v2 = a2->f0x0_64;
+        memcpy(v6, a2->f0x8_64, (uint64_t)v2 << 2);
+        v3 = a2->f0x0_64;
     }
-    a1->f0x0_64 = v2;
+    a1->f0x0_64 = v3;
     a2->f0x0_64 = 0;
     v7 = (void *)a1 + 16;
     v8 = (void *)a1->f0x8_64;

@@ -10,8 +10,7 @@
 
 uint64_t class_1462fd480::vf10(struct s_140314330_1 *a2, void *a3, uint32_t a4)
 {
-    uint64_t v1;
-    uint32_t v2;
+    uint64_t v1, v2;
     uint32_t local_2c;
 
     if (a3 == NULL) {
@@ -23,8 +22,8 @@ uint64_t class_1462fd480::vf10(struct s_140314330_1 *a2, void *a3, uint32_t a4)
         return sub_141330560(this, a2, a3, v1);
     }
     v2 = local_2c;
-    if ((uint8_t)class_1462fd480__vf94(this, v2)   == 0) {
-        if ((uint8_t)this->vt->vf126(this, 0xe0c12d7a5d4884c5, v2)   == 0) {
+    if ((uint8_t)class_1462fd480__vf94(this) == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf126)(this, 0xe0c12d7a5d4884c5, v2)   == 0) {
             return sub_1428cf940(this, a2, a3, v1);
         }
     }

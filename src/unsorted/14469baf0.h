@@ -33,7 +33,7 @@ extern uint32_t g_149e3f4e8;
 
 void sub_14469baf0(void *a1);
 struct s_14469bb20_0 *sub_14469bb20(struct s_14469bb20_0 *a1);
-int8_t sub_14469bb30(struct s_14469bb30_0 *a1, struct s_14469bb30_1 *a2);
+void sub_14469bb30(struct s_14469bb30_0 *a1, struct s_14469bb30_1 *a2);
 void sub_14469bfc0(struct s_142318f90_0 *a1, float a2, struct s_14469bfc0_2 *a3, struct s_14469bfc0_3 *a4);
 
 #ifdef __cplusplus

@@ -4,7 +4,7 @@
 #include "__w/1/s/Source/Services/RealTimeActivityManager/real_time_activity_connection.h"
 #include "unsorted/14014ede0.h"
 
-void sub_145f3fab0(uint64_t a1, struct s_145f3fab0_1 *a2)
+uint64_t sub_145f3fab0(uint64_t a1, struct s_145f3fab0_1 *a2)
 {
-    sub_145660570(a2->f0x70_64); return;
+    return sub_145660570(a2->f0x70_64);
 }

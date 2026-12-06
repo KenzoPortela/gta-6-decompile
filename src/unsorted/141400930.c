@@ -12,7 +12,7 @@
 #include "unsorted/1451f20f0.h"
 #include "unsorted/145461e90.h"
 
-void sub_141400930(struct s_141400930_0 *a1, uint32_t a2, uint32_t a3)
+uint64_t sub_141400930(struct s_141400930_0 *a1, uint32_t a2, uint32_t a3)
 {
     uint8_t v1, v2, v4;
     uint64_t v3;
@@ -22,7 +22,7 @@ void sub_141400930(struct s_141400930_0 *a1, uint32_t a2, uint32_t a3)
 
     v1 = a1->f0x30_8;
     if (v1 > 12 || !(((uint32_t)4114 >> ((uint32_t)v1 & 0x1f)) & 1)) {
-        return;
+        return v1;
     }
     a1->f0x94_8 = a1->f0x94_8 | 0x80;
     v2 = (uint8_t)a2 ^ 1;
@@ -31,7 +31,7 @@ void sub_141400930(struct s_141400930_0 *a1, uint32_t a2, uint32_t a3)
     v4 = a1->f0x30_8;
     if (v4 != 1) {
         if (v4 != 4) {
-            return;
+            return v4;
         }
         if ((uint8_t)sub_144f40600(a1->f0x9c_32) != 0) {
             VCALL(a1, 60)(a1, 12, v2, v3);
@@ -65,16 +65,16 @@ void sub_141400930(struct s_141400930_0 *a1, uint32_t a2, uint32_t a3)
             }
         }
         sub_14055e2a0(a1, __noarg, __noarg);
-        VCALL(a1, 41)(a1, 1, 1, 4); return;
+        return VCALL(a1, 41)(a1, 1, 1, 4);
     }
 L_b22:
     if (v7 != NULL) {
         if ((uint8_t)sub_144ffea40(v7->f0x54_32) != 0) {
             sub_14055e2a0(a1, __noarg, __noarg);
-            VCALL(a1, 40)(a1, 0, 1, 0); return;
+            return VCALL(a1, 40)(a1, 0, 1, 0);
         }
     }
     sub_145461e90(a1, 1, 0);
     sub_14055e2a0(a1, __noarg, __noarg);
-    VCALL(a1, 40)(a1, 0, 1, 0); return;
+    return VCALL(a1, 40)(a1, 0, 1, 0);
 }

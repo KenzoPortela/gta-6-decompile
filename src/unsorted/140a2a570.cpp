@@ -4,10 +4,11 @@
 #include "unsorted/140054280.h"
 #include "unsorted/1403050b0.h"
 
-void class_146681ab0::vf1()
+int64_t class_146681ab0::vf1()
 {
     float v1, v2, v3, v5, v6, v9;
-    uint32_t v4, v7, v8;
+    uint32_t v4, v7;
+    int64_t v8;
 
     v1 = this->f0x12854_f32;
     v2 = *(float_u *)&g_149ed84a4;
@@ -34,6 +35,6 @@ void class_146681ab0::vf1()
             v8 = f32_to_i64_trunc(f32_fma(f32_round_floor(v3 * 100.0f), 0.01f, -v6) / v9);
         }
     }
-    this->f0x12860_32 = v7 <= v8 ? 0xffffffff : (*(uint32_u *)&g_149ed84ac <= v4 ? 0xffffffff : v7 * v4 + v8);
-    return;
+    this->f0x12860_32 = v7 <= (uint32_t)v8 ? 0xffffffff : (*(uint32_u *)&g_149ed84ac <= v4 ? 0xffffffff : v7 * v4 + (uint32_t)v8);
+    return v8;
 }

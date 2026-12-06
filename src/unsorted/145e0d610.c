@@ -4,12 +4,12 @@
 #include "unsorted/1407f2800.h"
 #include "unsorted/14595c180.h"
 
-void class_1465eb060__vf3(void)
+struct class_1465eb0f0 *class_1465eb060__vf3(void)
 {
     struct class_1465eb0f0 *v1;
     uint128_t v2;
 
-    v1 = (struct class_1465eb0f0 *)((void * (*)(FD_ANYARGS))sub_1407f2880)(72,   &v2);
+    v1 = (struct class_1465eb0f0 *)sub_1407f2880(72,   &v2);
     if (v1 != NULL) {
         v1->f0x8_64 = 0x7f7fffffffffffff;
         v1->f0x10_8 = 0;
@@ -21,5 +21,5 @@ void class_1465eb060__vf3(void)
         v1->f0x40_32 = 0;
         v1->f0x45_8 = 0;
     }
-    return;
+    return v1;
 }

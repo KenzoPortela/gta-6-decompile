@@ -17,12 +17,12 @@ void sub_1409f7000(struct s_1409f7000_0 *a1)
     a1->f0x24_32 = 0;
     v1 = (void *)a1->f0x38_64;
     a1->f0x38_64 = 0;
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
+    if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
     }
     v2 = (void *)a1->f0x28_64;
     a1->f0x28_64 = 0;
-    if (__builtin_expect(!!(v2 != NULL), 0)) {
+    if (v2 != NULL) {
         VCALL(v2, 0)(v2, 1); return;
     }
     return;

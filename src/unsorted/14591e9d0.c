@@ -46,7 +46,10 @@ void sub_14591e9d0(void)
 
 void sub_14591eb50(struct s_141c33560_0 *a1)
 {
+    void *v1;
+
     sub_141c33560(a1);
+    v1 = (void *)a1 + 896;
     sub_1453758b0((void *)a1 + 784, 0.001f, 1);
     sub_1453758b0((void *)a1 + 800, 0.001f, 1);
     sub_1453758b0((void *)a1 + 816, 0.001f, 1);
@@ -54,5 +57,5 @@ void sub_14591eb50(struct s_141c33560_0 *a1)
     sub_1453758b0((void *)a1 + 848, 0.001f, 1);
     sub_1453758b0((void *)a1 + 864, 0.001f, 1);
     sub_1453758b0((void *)a1 + 880, 0.001f, 1);
-    sub_1453758b0((void *)a1 + 896, 0.1f, 0); return;
+    sub_1453758b0(v1, 0.1f, 0); return;
 }

@@ -6,14 +6,15 @@
 #include "unsorted/142205bd0.h"
 #include "unsorted/143e40490.h"
 
-void sub_145bb97f0(struct s_145bb97f0_0 *a1, struct s_145bb97f0_1 *a2, struct s_145bb97f0_2 *a3)
+int32_t sub_145bb97f0(struct s_145bb97f0_0 *a1, struct s_145bb97f0_1 *a2, struct s_145bb97f0_2 *a3)
 {
-    uint32_t v1;
+    uint32_t v1, v2;
 
     v1 = a3->f0x434_32;
     if (a2->f0x434_32 != v1) {
         sub_143e411f0(a1, v1);
     }
-    a1->f0xe0_32 = a3->f0x430_32;
-    return;
+    v2 = a3->f0x430_32;
+    a1->f0xe0_32 = v2;
+    return v2;
 }

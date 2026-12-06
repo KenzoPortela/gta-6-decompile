@@ -58,7 +58,7 @@ extern uint8_t g_149891f0d;
 
 void sub_14003abe0(void);
 int32_t sub_14003ac60(struct s_14003ac60_0 *a1, uint32_t a2);
-void sub_14003ac90(void);
+uint64_t sub_14003ac90(void);
 void sub_14003ad80(void);
 void sub_14003aea0(void);
 

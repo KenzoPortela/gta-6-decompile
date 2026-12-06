@@ -19,7 +19,7 @@ void sub_145764740(struct s_145764740_0 *a1, float a2)
     }
     v2 = *(ptr_u *)(*(uint64_u *)(sub_144da10f0(v1->f0x9c_32) + 1632) + 32);
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 47)(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 47))(v2)   != 0) {
             if ((v2->f0xd0_32 & 0x7ff) == 186) {
                 v3 = (void *)VCALL(v2, 51)(v2);
                 sub_1414066e0(v3, a1->f0x150_32); return;

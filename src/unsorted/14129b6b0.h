@@ -18,7 +18,7 @@ struct class_146509620 { union { struct class_146509620_vtbl *vt; uint64_t f0x0_
 struct class_146509620 * ctor(); struct class_146509620 * deleting_dtor(uint32_t a2); void dtor(); void vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146509620) == 1040, "");
+_Static_assert(sizeof(struct class_146509620) == 1640, "");
 
 struct class_146509620;
 struct s_1400682f0_33;

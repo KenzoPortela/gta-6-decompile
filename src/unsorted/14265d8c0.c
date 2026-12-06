@@ -3,10 +3,13 @@
 #include "unsorted/14265d8c0.h"
 #include "unsorted/144ebf810.h"
 
-void sub_14265d8c0(void *a1, uint32_t a2, void *a3)
+uint64_t sub_14265d8c0(void *a1, uint32_t a2, void *a3)
 {
-    if (VCALL(a1, 21)(a1)   == 0) {
-        return;
+    uint64_t v1;
+
+    v1 = VCALL(a1, 21)(a1);
+    if (v1 == 0) {
+        return v1;
     }
-    sub_144ec07b0(VCALL(a1, 21)(a1), a2, a3); return;
+    return sub_144ec07b0(VCALL(a1, 21)(a1), a2, a3);
 }

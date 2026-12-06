@@ -243,114 +243,114 @@ uint64_t sub_141511340(void *a1, struct class_1461d8840 *a2, int32_t a3)
                                                                                     local_f0 = (uint64_t)v29;
                                                                                     local_100 = (uint64_t)v32;
                                                                                     if (v33 != 0) {
-                                                                                        if ((int32_t)VCALL(v2, 19)(v2, v29, v27, v25)   < a3) {
+                                                                                        if (((int32_t (*)(FD_ANYARGS))VCALL(v2, 19))(v2, v29, v27, v25)   < a3) {
                                                                                             v3 = a1;
                                                                                             v4 = 0;
                                                                                         } else {
                                                                                             v34 = *(ptr_u *)v3;
-                                                                                            if ((int32_t)VCALL(v34, 19)(v34)   < a3) {
+                                                                                            if (((int32_t (*)(FD_ANYARGS))VCALL(v34, 19))(v34)   < a3) {
                                                                                                 v4 = 1;
                                                                                             } else {
                                                                                                 v35 = *(ptr_u *)v5;
-                                                                                                if ((int32_t)VCALL(v35, 19)(v35)   < a3) {
+                                                                                                if (((int32_t (*)(FD_ANYARGS))VCALL(v35, 19))(v35)   < a3) {
                                                                                                     v3 = v5;
                                                                                                     v4 = 2;
                                                                                                 } else {
                                                                                                     v36 = *(ptr_u *)v6;
-                                                                                                    if ((int32_t)VCALL(v36, 19)(v36)   < a3) {
+                                                                                                    if (((int32_t (*)(FD_ANYARGS))VCALL(v36, 19))(v36)   < a3) {
                                                                                                         v3 = v6;
                                                                                                         v4 = 3;
                                                                                                     } else {
                                                                                                         v3 = (void *)local_80;
                                                                                                         v37 = *(ptr_u *)v3;
-                                                                                                        if ((int32_t)VCALL(v37, 19)(v37)   < a3) {
+                                                                                                        if (((int32_t (*)(FD_ANYARGS))VCALL(v37, 19))(v37)   < a3) {
                                                                                                             v4 = 4;
                                                                                                         } else {
                                                                                                             v3 = (void *)local_88;
                                                                                                             v38 = *(ptr_u *)v3;
-                                                                                                            if ((int32_t)VCALL(v38, 19)(v38)   < a3) {
+                                                                                                            if (((int32_t (*)(FD_ANYARGS))VCALL(v38, 19))(v38)   < a3) {
                                                                                                                 v4 = 5;
                                                                                                             } else {
                                                                                                                 v3 = (void *)local_90;
                                                                                                                 v39 = *(ptr_u *)v3;
-                                                                                                                if ((int32_t)VCALL(v39, 19)(v39)   < a3) {
+                                                                                                                if (((int32_t (*)(FD_ANYARGS))VCALL(v39, 19))(v39)   < a3) {
                                                                                                                     v4 = 6;
                                                                                                                 } else {
                                                                                                                     v3 = (void *)local_98;
                                                                                                                     v40 = *(ptr_u *)v3;
-                                                                                                                    if ((int32_t)VCALL(v40, 19)(v40)   < a3) {
+                                                                                                                    if (((int32_t (*)(FD_ANYARGS))VCALL(v40, 19))(v40)   < a3) {
                                                                                                                         v4 = 7;
                                                                                                                     } else {
                                                                                                                         v3 = (void *)local_a0;
                                                                                                                         v41 = *(ptr_u *)v3;
-                                                                                                                        if ((int32_t)VCALL(v41, 19)(v41)   < a3) {
+                                                                                                                        if (((int32_t (*)(FD_ANYARGS))VCALL(v41, 19))(v41)   < a3) {
                                                                                                                             v4 = 8;
                                                                                                                         } else {
                                                                                                                             v3 = (void *)local_a8;
                                                                                                                             v42 = *(ptr_u *)v3;
-                                                                                                                            if ((int32_t)VCALL(v42, 19)(v42)   < a3) {
+                                                                                                                            if (((int32_t (*)(FD_ANYARGS))VCALL(v42, 19))(v42)   < a3) {
                                                                                                                                 v4 = 9;
                                                                                                                             } else {
                                                                                                                                 v3 = (void *)local_b0;
                                                                                                                                 v43 = *(ptr_u *)v3;
-                                                                                                                                if ((int32_t)VCALL(v43, 19)(v43)   < a3) {
+                                                                                                                                if (((int32_t (*)(FD_ANYARGS))VCALL(v43, 19))(v43)   < a3) {
                                                                                                                                     v4 = 10;
                                                                                                                                 } else {
                                                                                                                                     v3 = (void *)local_b8;
                                                                                                                                     v44 = *(ptr_u *)v3;
-                                                                                                                                    if ((int32_t)VCALL(v44, 19)(v44)   < a3) {
+                                                                                                                                    if (((int32_t (*)(FD_ANYARGS))VCALL(v44, 19))(v44)   < a3) {
                                                                                                                                         v4 = 11;
                                                                                                                                     } else {
                                                                                                                                         v3 = (void *)local_c0;
                                                                                                                                         v45 = *(ptr_u *)v3;
-                                                                                                                                        if ((int32_t)VCALL(v45, 19)(v45)   < a3) {
+                                                                                                                                        if (((int32_t (*)(FD_ANYARGS))VCALL(v45, 19))(v45)   < a3) {
                                                                                                                                             v4 = 12;
                                                                                                                                         } else {
                                                                                                                                             v3 = (void *)local_c8;
                                                                                                                                             v46 = *(ptr_u *)v3;
-                                                                                                                                            if ((int32_t)VCALL(v46, 19)(v46)   < a3) {
+                                                                                                                                            if (((int32_t (*)(FD_ANYARGS))VCALL(v46, 19))(v46)   < a3) {
                                                                                                                                                 v4 = 13;
                                                                                                                                             } else {
                                                                                                                                                 v3 = (void *)local_d0;
                                                                                                                                                 v47 = *(ptr_u *)v3;
-                                                                                                                                                if ((int32_t)VCALL(v47, 19)(v47)   < a3) {
+                                                                                                                                                if (((int32_t (*)(FD_ANYARGS))VCALL(v47, 19))(v47)   < a3) {
                                                                                                                                                     v4 = 14;
                                                                                                                                                 } else {
                                                                                                                                                     v3 = (void *)local_d8;
                                                                                                                                                     v48 = *(ptr_u *)v3;
-                                                                                                                                                    if ((int32_t)VCALL(v48, 19)(v48)   < a3) {
+                                                                                                                                                    if (((int32_t (*)(FD_ANYARGS))VCALL(v48, 19))(v48)   < a3) {
                                                                                                                                                         v4 = 15;
                                                                                                                                                     } else {
                                                                                                                                                         v3 = (void *)local_e0;
                                                                                                                                                         v49 = *(ptr_u *)v3;
-                                                                                                                                                        if ((int32_t)VCALL(v49, 19)(v49)   < a3) {
+                                                                                                                                                        if (((int32_t (*)(FD_ANYARGS))VCALL(v49, 19))(v49)   < a3) {
                                                                                                                                                             v4 = 16;
                                                                                                                                                         } else {
                                                                                                                                                             v3 = (void *)local_e8;
                                                                                                                                                             v50 = *(ptr_u *)v3;
-                                                                                                                                                            if ((int32_t)VCALL(v50, 19)(v50)   < a3) {
+                                                                                                                                                            if (((int32_t (*)(FD_ANYARGS))VCALL(v50, 19))(v50)   < a3) {
                                                                                                                                                                 v4 = 17;
                                                                                                                                                             } else {
                                                                                                                                                                 v3 = (void *)local_f0;
                                                                                                                                                                 v51 = *(ptr_u *)v3;
-                                                                                                                                                                if ((int32_t)VCALL(v51, 19)(v51)   < a3) {
+                                                                                                                                                                if (((int32_t (*)(FD_ANYARGS))VCALL(v51, 19))(v51)   < a3) {
                                                                                                                                                                     v4 = 18;
                                                                                                                                                                 } else {
                                                                                                                                                                     v3 = (void *)local_f8;
                                                                                                                                                                     v52 = *(ptr_u *)v3;
-                                                                                                                                                                    if ((int32_t)VCALL(v52, 19)(v52)   < a3) {
+                                                                                                                                                                    if (((int32_t (*)(FD_ANYARGS))VCALL(v52, 19))(v52)   < a3) {
                                                                                                                                                                         v4 = 19;
                                                                                                                                                                     } else {
                                                                                                                                                                         v3 = (void *)local_100;
                                                                                                                                                                         v53 = *(ptr_u *)v3;
-                                                                                                                                                                        if ((int32_t)VCALL(v53, 19)(v53)   >= a3) {
+                                                                                                                                                                        if (((int32_t (*)(FD_ANYARGS))VCALL(v53, 19))(v53)   >= a3) {
                                                                                                                                                                             v54 = a1;
                                                                                                                                                                             v55 = *(float_u *)(*(uint64_u *)a2->f0x78_64 + 1600);
                                                                                                                                                                             v4 = 0xffffffff;
                                                                                                                                                                             v56 = 0;
                                                                                                                                                                             do {
                                                                                                                                                                                 v57 = *(ptr_u *)v54;
-                                                                                                                                                                                if ((uint32_t)VCALL(v57, 19)(v57)   == (uint32_t)a3) {
+                                                                                                                                                                                if (((uint32_t (*)(FD_ANYARGS))VCALL(v57, 19))(v57)   == (uint32_t)a3) {
                                                                                                                                                                                     v58 = *(float_u *)(*(uint64_u *)*(uint64_u *)(*(uint64_u *)v54 + 120) + 1600);
                                                                                                                                                                                     v4 = v58 > v55 ? (uint32_t)v56 : (uint32_t)v4;
                                                                                                                                                                                     v55 = f32_max_x86(v58, v55);

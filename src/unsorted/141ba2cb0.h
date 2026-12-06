@@ -34,7 +34,7 @@ struct class_14654cc80;
 
 extern const uint8_t g_14654cc80[];
 
-uint64_t sub_141ba2cb0(uint64_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint8_t a8, uint32_t a9);
+void sub_141ba2cb0(uint64_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint8_t a8, uint32_t a9);
 
 #ifdef __cplusplus
 }

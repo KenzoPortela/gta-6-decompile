@@ -7,7 +7,7 @@
 void class_146197370::vf6(void *a2, uint32_t a3)
 {
     *(uint128_t *)a2 = 0;
-    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)(((char *)((void *)this)) + 80))) & 7) == 0) {
+    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)((void *)this + 80))) & 7) == 0) {
         ((struct class_146197250 *)((struct class_146197250 *)this))->vf6(a2, a3); return;
     }
     return;

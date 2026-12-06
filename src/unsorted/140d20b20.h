@@ -51,7 +51,7 @@ struct s_140d20e50_0;
 
 void sub_140d20b20(struct s_140d20b20_0 *a1);
 void sub_140d20ba0(struct s_140d20ba0_0 *a1);
-int32_t sub_140d20e50(struct s_140d20e50_0 *a1);
+void sub_140d20e50(struct s_140d20e50_0 *a1);
 
 #ifdef __cplusplus
 }

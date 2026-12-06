@@ -8,22 +8,22 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144fb0750.h"
 
-void class_1461bd1b8::vf0(uint32_t a2)
+struct class_1461a9ca0 *class_1461bd1b8::vf0(uint32_t a2)
 {
-    void *v1;
+    struct class_1461a9ca0 *v1;
 
-    v1 = ((char *)((void *)this)) - 32;
-    *(ptr_u *)v1 = (void *)&g_1461bd0f0;
-    *(ptr_u *)(((char *)((void *)this)) - 24) = (void *)&g_1461bd188;
-    *(ptr_u *)(((char *)((void *)this)) - 16) = (void *)&g_1461bd198;
-    *(ptr_u *)(((char *)((void *)this)) - 8) = (void *)&g_1461bd1a8;
-    this->vt = ((struct class_1461bd1b8_vtbl *)((void *)&g_1461bd1b8));
+    v1 = (void *)this - 32;
+    v1->vt = (void *)&g_1461bd0f0;
+    *(ptr_u *)((void *)this - 24) = (void *)&g_1461bd188;
+    *(ptr_u *)((void *)this - 16) = (void *)&g_1461bd198;
+    *(ptr_u *)((void *)this - 8) = (void *)&g_1461bd1a8;
+    this->vt = (void *)&g_1461bd1b8;
     this->f0x8_64 = (uint64_t)&g_1461bd1c8;
     this->f0x50_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(((void *)(this->f0x60_64)));
-    ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)v1))->dtor();
+    sub_144fb0750(this->f0x60_64);
+    ((struct class_1461a9ca0 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 136);
     }
-    return;
+    return v1;
 }

@@ -39,7 +39,7 @@ int8_t class_1461a6c40__vf1(uint64_t a1, void *a2);
 void *class_1461a6c40__vf2(uint64_t a1, void *a2);
 void sub_1422ce9d0(void *a1);
 struct class_14659e650 *class_14619cc80__vf8(void);
-void sub_1422ce9f0(void);
+struct class_14619cc80 *sub_1422ce9f0(void);
 void sub_1422cea20(uint64_t a1, struct class_14619cc80 *a2);
 int8_t class_14619cc80__vf1(uint64_t a1, void *a2);
 void *class_14619cc80__vf2(uint64_t a1, void *a2);

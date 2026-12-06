@@ -12,7 +12,7 @@ int8_t sub_1416a3030(struct s_1416a3030_0 *a1)
     if ((uint8_t)sub_1416a3080(a1, 1) != 0) {
         return 0;
     }
-    if ((uint8_t)VCALL(a1, 2)(a1, 0xaf3f3689)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 2))(a1, 0xaf3f3689)   != 0) {
         v1 = (struct s_1416a3030_32 *)a1->f0x2f0_64;
         if (v1 != NULL) {
             v2 = v1->f0x50_32;

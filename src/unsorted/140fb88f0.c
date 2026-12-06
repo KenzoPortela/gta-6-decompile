@@ -112,7 +112,7 @@ L_b15:
                 if ((uint8_t)sub_144f47310(a1->f0x9c_32, 0) != 0) {
                     v19 = (v2 & 0xfffffffe7ffffff7) | 0x100000000;
                     if (a4 != NULL) {
-                        sub_145224f50(a4);
+                        sub_145224f50(a4, 0);
                     }
                     v20 = *(uint64_u *)&local_118[8];
                     v21 = *(uint32_u *)&local_118[4];

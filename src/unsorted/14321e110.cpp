@@ -14,7 +14,7 @@ void *class_1463d8fe0::vf27(void *a2, void *a3)
     v1 = (struct s_14321e110_32 *)this->f0x2d0_64;
     v2 = (void *)v1->f0x1b8_64;
     if (v2 != NULL && v1->f0x1b1_8 == 1) {
-        *(uint128_t *)a2 = *(uint128_t *)(((char *)(v2)) + 208);
+        *(uint128_t *)a2 = *(uint128_t *)(v2 + 208);
         *(uint32_u *)a3 = 0x3f800000;
     }
     return v2;

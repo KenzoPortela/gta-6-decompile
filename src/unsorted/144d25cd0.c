@@ -3,6 +3,7 @@
 #include "unsorted/144d25cd0.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/1404a4970.h"
+#include "unsorted/140adf130.h"
 #include "unsorted/140d078b0.h"
 #include "unsorted/1412dc7a0.h"
 #include "unsorted/141a1b690.h"
@@ -14,17 +15,18 @@ void sub_144d25cd0(void *a1, void *a2)
     VCALL(a1, 1)(a1, 2, "The method class_::TextField::isFontCompatible() is not implemented\n"); return;
 }
 
-void class_14672bdc0__vf16(uint64_t a1, struct s_144d25cf0_1 *a2, struct s_144d25cf0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6)
+uint64_t class_14672bdc0__vf16(uint64_t a1, struct s_144d25cf0_1 *a2, struct s_144d25cf0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
     struct s_144d25cf0_32 *v1;
     struct s_144d25cf0_33 *v2;
     struct s_144d25cf0_34 *v3;
     void *v4, *v5, *v6, *v8, *v9;
     struct s_144d25cf0_35 *v7;
-    uint32_t v10, v12, v15;
+    uint32_t v10, v12, v16, v17;
     struct s_144d25cf0_38 *v11;
-    struct s_144d25cf0_40 *v13;
-    uint8_t v14;
+    struct s_144d25cf0_39 *v13;
+    struct s_144d25cf0_40 *v14;
+    uint8_t v15;
     uint64_t local_38;
     uint64_t local_30;
     uint8_t local_28[24];
@@ -72,20 +74,22 @@ void class_14672bdc0__vf16(uint64_t a1, struct s_144d25cf0_1 *a2, struct s_144d2
     if (v12 == 1) {
         sub_140d0a190(v11, a2);
     }
-    if (*(uint8_t *)(local_38 + 184) != 0) {
-        return;
+    v13 = (struct s_144d25cf0_39 *)local_38;
+    if (v13->f0xb8_8 != 0) {
+        return (uint64_t)v13;
     }
-    v13 = (struct s_144d25cf0_40 *)local_30;
-    v14 = *(uint8_t *)local_28;
-    v15 = v13->f0x0_32;
-    if ((v15 & 0x1e) >= 10) {
-        if ((v15 >> 9) & 1) {
-            sub_141a1bbd0(v13);
+    v14 = (struct s_144d25cf0_40 *)local_30;
+    v15 = *(uint8_t *)local_28;
+    v16 = v14->f0x0_32;
+    if ((v16 & 0x1e) >= 10) {
+        if ((v16 >> 9) & 1) {
+            sub_141a1bbd0(v14);
         } else {
-            sub_145282af0(v13);
+            sub_145282af0(v14);
         }
     }
-    v13->f0x0_32 = (v13->f0x0_32 & 0xffffffe0) + 1;
-    v13->f0x10_8 = v14;
-    return;
+    v17 = (v14->f0x0_32 & 0xffffffe0) + 1;
+    v14->f0x0_32 = v17;
+    v14->f0x10_8 = v15;
+    return v17;
 }

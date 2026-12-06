@@ -14,10 +14,10 @@ extern uint8_t g_1498c16ca;
 extern uint8_t g_1498c16d4[];
 
 int8_t sub_14049f3f0(void);
-uint128_t sub_14049f410(void);
+void sub_14049f410(void);
 void sub_14049f420(void);
 void sub_14049f430(void);
-uint128_t sub_14049f440(void);
+void sub_14049f440(void);
 void sub_14049f470(void);
 void sub_14049f4e0(void);
 

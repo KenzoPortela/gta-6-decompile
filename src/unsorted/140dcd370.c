@@ -8,7 +8,7 @@
 void sub_140dcd370(struct s_140dcd370_0 *a1, struct s_140dcd370_1 *a2)
 {
     uint16_t v1, v2, v4;
-    uint64_t v3, v6;
+    uint64_t v3, v6, v7;
     void *v5;
 
     v1 = a1->f0x8_16;
@@ -31,11 +31,12 @@ void sub_140dcd370(struct s_140dcd370_0 *a1, struct s_140dcd370_1 *a2)
         return;
     }
     v5 = (void *)a2->f0x0_64;
-    v6 = 0;
+    v6 = (uint32_t)v4 << 1;
+    v7 = 0;
     for (;;) {
-        *(uint16_u *)(v3 + v6) = *(uint16_u *)(v5 + v6);
-        v6 = v6 + 2;
-        if ((uint32_t)v4 << 1 == v6) {
+        *(uint16_u *)(v3 + v7) = *(uint16_u *)(v5 + v7);
+        v7 = v7 + 2;
+        if (v6 == v7) {
             return;
         }
     }

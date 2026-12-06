@@ -50,7 +50,7 @@ extern uint32_t g_1478af35c;
 extern uint64_t g_1478af360;
 extern uint32_t g_1478af368;
 
-void sub_1427e31c0(void);
+struct class_1462eeec0 *sub_1427e31c0(void);
 void sub_1427e31f0(uint64_t a1, struct class_1462eeec0 *a2);
 uint64_t sub_1427e3200(uint64_t a1, uint64_t a2);
 void sub_1427e32d0(void);

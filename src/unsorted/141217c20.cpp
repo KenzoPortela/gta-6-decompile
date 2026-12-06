@@ -4,7 +4,7 @@
 #include "unsorted/1408a9ba0.h"
 #include "unsorted/141217c70.h"
 
-void sub_141217c20(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
+struct class_146401d60 *sub_141217c20(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
 {
     struct class_146401d60 *v1;
 
@@ -12,5 +12,5 @@ void sub_141217c20(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4)
     if (v1 != NULL) {
         ((struct class_146401d60 *)(v1))->ctor(a1, a2, a3, a4);
     }
-    return;
+    return v1;
 }

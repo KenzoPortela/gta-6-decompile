@@ -45,12 +45,12 @@ void sub_145becce0(void)
     return;
 }
 
-void sub_145beccf0(struct s_145beccf0_0 *a1, struct s_145beccf0_1 *a2)
+uint64_t sub_145beccf0(struct s_145beccf0_0 *a1, struct s_145beccf0_1 *a2)
 {
     struct s_145beccf0_34 *v1;
     uint64_t v2, v4;
-    uint32_t v3;
-    void *v5;
+    uint32_t v3, v5;
+    void *v6;
 
     if (*(int32_u *)&g_147c1f018 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
         sub_1455db8cc(&g_147c1f018);
@@ -70,8 +70,7 @@ void sub_145beccf0(struct s_145beccf0_0 *a1, struct s_145beccf0_1 *a2)
     *(v256_u *)&v1->f0x20_64 = v256(0, 0, 0, 0);
     *(uint128_t *)v1 = *(uint128_t *)a1;
     v1->f0x10_64 = a1->f0x10_64;
-    v2 = a2->f0x20_64;
-    a2->f0x20_64 = v2 == 0 ? (uint64_t)&v1->f0x20_64 : v2;
+    v2 = atomic_cas64((uint64_t)&a2->f0x20_64, 0, (uint64_t)&v1->f0x20_64);
     if (-v2 == 0) {
         v1->f0x28_64 = (uint64_t)a2;
         v1->f0x20_64 = (uint64_t)a2;
@@ -82,13 +81,14 @@ void sub_145beccf0(struct s_145beccf0_0 *a1, struct s_145beccf0_1 *a2)
     if (v3 != *(uint32_u *)&g_147c1cca0) {
         v4 = v3;
     } else {
-        sub_145bece60((v3 > 1 ? v3 >> 1 : 1) + v3);
+        v5 = v3 >> 1;
+        sub_145bece60((v3 > 1 ? v5 : 1) + v3, (uint8_t)v5);
         v4 = *(uint32_u *)&g_147c1cca4;
     }
-    v5 = *(ptr_u *)&g_147c1cca8;
+    v6 = *(ptr_u *)&g_147c1cca8;
     *(uint32_u *)&g_147c1cca4 = v4 + 1;
-    *(ptr_u *)(v5 + ((uint64_t)(uint32_t)v4 << 3)) = v1;
-    sub_144d9dab0(&g_147c1eff8); return;
+    *(ptr_u *)(v6 + ((uint64_t)(uint32_t)v4 << 3)) = v1;
+    return sub_144d9dab0(&g_147c1eff8, __noarg);
 }
 
 void sub_145bece60(uint32_t a1)

@@ -9,7 +9,7 @@
 struct s_140f0ba30_0 *sub_140f0b940(struct s_140f0b940_0 *a1, struct s_140f0ba30_1 *a2)
 {
     uint32_t v1, v4, v5;
-    uint64_t v2, v8, v9;
+    uint64_t v2, v8, v9, v10;
     struct s_140f0ba30_0 *v3, *v6, *v7;
 
     a1->f0x59_8 = 1;
@@ -29,15 +29,16 @@ struct s_140f0ba30_0 *sub_140f0b940(struct s_140f0b940_0 *a1, struct s_140f0ba30
                 if (v6 != NULL) {
                     sub_140f0ba30(v6, v7);
                 }
-                if (v8 == 8) break;
-                v6 = (void *)v6 + 8;
                 v7 = (void *)v7 + 8;
-                v8 = v8 - 8;
+                v6 = (void *)v6 + 8;
+                v9 = v8 - 8;
+                if (v8 == 8) break;
+                v8 = v9;
             }
         }
-        v9 = a1->f0x40_64;
-        if (v9 != 0) {
-            sub_144d9c130(v9);
+        v10 = a1->f0x40_64;
+        if (v10 != 0) {
+            sub_144d9c130(v10);
         }
         a1->f0x40_64 = (uint64_t)v3;
         a1->f0x38_32 = v4;

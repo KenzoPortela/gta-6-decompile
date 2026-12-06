@@ -52,7 +52,7 @@ void sub_14455af70(struct s_14455af70_0 *a1, struct s_14455af70_1 *a2, struct s_
         v14 = 7;
     } else {
         v15 = (void *)a3->f0x10_64;
-        if ((uint32_t)VCALL(v15, 4)(v15)   != 9) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v15, 4))(v15)   != 9) {
             v16 = (void *)a3->f0x10_64;
             v17 = (struct s_14503e5b0_0 *)VCALL(v16, 21)(v16, *(uint64_u *)(a1->f0x18_64 + 112));
             v18 = (uint64_t)local_e0;

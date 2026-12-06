@@ -6,7 +6,7 @@
 #include "unsorted/1406ab800.h"
 #include "unsorted/144074740.h"
 
-int32_t sub_144d975c0(struct class_1465a06b0 *a1)
+void sub_144d975c0(struct class_1465a06b0 *a1)
 {
     uint64_t v1;
     int32_t v2, v4;
@@ -43,5 +43,5 @@ int32_t sub_144d975c0(struct class_1465a06b0 *a1)
             a1->f0x490_32 = v6;
         }
     }
-    return v1;
+    return;
 }

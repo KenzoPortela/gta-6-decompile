@@ -16,7 +16,7 @@ void sub_140d31110(void)
     struct s_140d31110_32 *v1, *v3, *v4;
     struct s_140d31110_33 *v2, *v6, *v7, *v8, *v13, *v14;
     v256_t v5, v9, v15;
-    uint64_t v10, v12;
+    uint64_t v10, v12, v16;
     void *v11;
 
     v1 = *(ptr_u *)&g_14957f170;
@@ -113,7 +113,7 @@ void sub_140d31110(void)
         } while (v10 != 6);
         *(ptr_u *)&g_1476b8fa0 = v11;
         *(ptr_u *)&g_1476b8fa8 = v6;
-        *(ptr_u *)&g_14957f170 = (void *)v2 - (uint64_t)v1 + *(uint64_u *)&g_14957f170;
+        v16 = atomic_add64((uint64_t)&g_14957f170, (uint64_t)v2 - (uint64_t)v1);
         return;
     }
 }

@@ -4,7 +4,7 @@
 
 int32_t sub_14019b050(void *a1)
 {
-    if (__builtin_expect(!!((uint8_t)(*(uint8_t *)(a1 + 29) - 11) > 1), 0)) {
+    if ((uint8_t)(*(uint8_t *)(a1 + 29) - 11) > 1) {
         return 255;
     }
     return *(uint8_t *)(a1 + 34);

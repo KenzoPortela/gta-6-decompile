@@ -24,10 +24,10 @@ void sub_141134820(struct s_14128ba10_0 *a1, void *a2)
         return;
     }
     v2 = local_125;
+    v3 = v2;
     if (v2 == 0) {
         return;
     }
-    v3 = v2;
     v4 = (uint64_t)&local_125;
     for (;;) {
         if (v3 != 47) {
@@ -39,7 +39,7 @@ void sub_141134820(struct s_14128ba10_0 *a1, void *a2)
             }
         }
         *(uint8_t *)v4 = 0;
-        if ((uint32_t)VCALL(v1, 45)(v1, local_128)   == -1) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 45))(v1, local_128)   == -1) {
             VCALL(v1, 26)(v1, local_128);
         }
         *(uint8_t *)v4 = v3;

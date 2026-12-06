@@ -4,7 +4,7 @@
 #include "unsorted/14006be10.h"
 #include "unsorted/145b892c0.h"
 
-void sub_141b17440(uint64_t a1, struct s_141b17440_1 *a2)
+uint64_t sub_141b17440(uint64_t a1, struct s_141b17440_1 *a2)
 {
     uint32_t v1;
     uint64_t v2, v4, v5, v6, v7;
@@ -41,7 +41,7 @@ L_b9:
     v7 = a2->f0x60_64;
     if (v7 != 0) {
         v8 = (void *)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
-        ((fn_t)v7)(v8);
+        v7 = ((fn_t)v7)(v8);
     }
-    return;
+    return v7;
 }

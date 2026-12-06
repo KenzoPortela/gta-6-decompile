@@ -5,17 +5,19 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/144daa4c0.h"
 
-int8_t sub_14496a470(void *a1, uint64_t a2)
+int8_t sub_14496a470(void *a1)
 {
-    uint64_t v1;
+    void *v1;
+    uint64_t v2;
     uint128_t local_18;
 
-    v1 = VCALL(a1, 30)(a1, a2);
+    v1 = a1 + 16;
+    v2 = VCALL(a1, 30)(a1);
     local_18 = u128(0x3400000034000000, 0x3400000034000000);
-    return sub_144daa4c0(a1 + 16, (uint32_t)v1, 0, &local_18);
+    return sub_144daa4c0(v1, (uint32_t)v2, 0, &local_18);
 }
 
-void sub_14496a4b0(struct s_14496a4b0_0 *a1)
+int8_t sub_14496a4b0(struct s_14496a4b0_0 *a1)
 {
     struct s_14496a4b0_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -37,5 +39,5 @@ void sub_14496a4b0(struct s_14496a4b0_0 *a1)
     }
     v6 = sub_14496a470(v3->f0x10_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }

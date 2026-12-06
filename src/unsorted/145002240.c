@@ -8,6 +8,7 @@ void *sub_145002240(uint32_t a1, uint32_t a2)
 {
     struct s_145002240_32 *v1;
     uint32_t v2, v3, v4, v5, v6;
+    bool v7, v8;
 
     if ((a1 & 0x10000) == 0) {
         return NULL;
@@ -21,7 +22,9 @@ void *sub_145002240(uint32_t a1, uint32_t a2)
     v4 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v3 << 2));
     v5 = ~v4 & v1->f0x30_32;
     v6 = v4 & 0x7fe0000;
-    if ((v5 == 0 && v6 == v2) || ((v5 == 0) & (v6 == v2)) == 1) {
+    v7 = v6 == v2;
+    v8 = v5 == 0;
+    if ((v5 == 0 && v6 == v2) || (v8 & v7) == 1) {
         return (void *)(v3 * v1->f0x8_32 + v1->f0x0_64);
     }
     return NULL;

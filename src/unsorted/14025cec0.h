@@ -88,7 +88,7 @@ struct class_146625d80;
 
 extern uint8_t g_149890ef4[];
 
-int32_t sub_14025cec0(struct s_14025cec0_0 *a1);
+void sub_14025cec0(struct s_14025cec0_0 *a1);
 void sub_14025cf80(uint32_t a1, uint8_t a2);
 
 #ifdef __cplusplus

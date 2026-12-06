@@ -32,23 +32,24 @@ struct s_140673d20_1 {
     uint64_t f0x10_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140673d20_1) == 24, "");
-struct s_140673d20_32 {
+struct s_140673d20_16 {
     uint8_t _pad_0x0[1776];
     uint64_t f0x6f0_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140673d20_32) == 1784, "");
+_Static_assert(sizeof(struct s_140673d20_16) == 1784, "");
 
 struct class_1466755b0;
 struct class_1466755d0;
 struct s_140673d20_0;
 struct s_140673d20_1;
+struct s_140673d20_16;
 struct s_140055dd0_32;
 struct s_1400189b0_35;
 
 extern const uint8_t g_1466755b0[];
 extern const uint8_t g_1466755d0[];
 
-void sub_140673d20(struct s_140673d20_0 *a1, struct s_140673d20_1 *a2);
+struct s_140673d20_16 *sub_140673d20(struct s_140673d20_0 *a1, struct s_140673d20_1 *a2);
 void *sub_140673d60(struct s_140673d60_0 *a1, void *a2);
 
 #ifdef __cplusplus

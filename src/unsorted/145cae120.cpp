@@ -6,10 +6,9 @@
 #include "unsorted/141dd1f20.h"
 #include "unsorted/1424dbab0.h"
 
-int32_t sub_145cae120(void)
+void sub_145cae120(void)
 {
     v256_t v1, v2, v3, v4;
-    uint32_t v5;
 
     *(uint64_u *)&g_14763b9a4 = 0;
     ((struct class_1461f7bf8 *)((struct class_1461f7bf8 *)&g_14763ba40))->ctor();
@@ -56,7 +55,6 @@ int32_t sub_145cae120(void)
     *(v256_u *)&g_14763ba00 = v3;
     *(v256_u *)&g_14763ba20 = v4;
     *(uint32_u *)&g_14763b9a4 = 0;
-    v5 = *(uint32_u *)&g_14763b9a8;
-    *(uint32_u *)&g_14763b9a8 = 0;
-    return v5;
+    (void)(atomic_xchg32((uint64_t)&g_14763b9a8, 0));
+    return;
 }

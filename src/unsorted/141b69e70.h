@@ -52,7 +52,7 @@ struct s_141b69e70_1;
 struct s_141b6a730_0;
 
 void sub_141b69e70(struct s_141b69e70_0 *a1, struct s_141b69e70_1 *a2);
-uint128_t sub_141b6a730(struct s_141b6a730_0 *a1, void *a2, void *a3, float a4, uint32_t a5, uint32_t a6);
+void sub_141b6a730(struct s_141b6a730_0 *a1, void *a2, void *a3, float a4, uint32_t a5, uint32_t a6);
 __regs_t sub_141b6a780(struct s_14198e650_0 *a1, uint8_t a2);
 
 #ifdef __cplusplus

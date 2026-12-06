@@ -22,12 +22,12 @@ int8_t class_1465fe100::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x14_32 == 0) {
         return 0;
     }
-    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
+    v1 = sub_144e6ea00(a2, this->f0x10_32);
     if (v1 != 0) {
         v2 = this->f0x14_32;
         v3 = (struct s_1443f1be0_32 *)sub_145168730(v2);
         if (v3 != NULL) {
-            if (v1 == ((uint64_t)(sub_144fdec90(((struct s_14012eab0_0 *)(v3->f0x38_64)))))) {
+            if (v1 == sub_144fdec90(v3->f0x38_64)) {
                 sub_141aaa7a0(&local_1c, v2, 0);
                 v4 = local_1c;
                 return v4 == this->f0x18_32;

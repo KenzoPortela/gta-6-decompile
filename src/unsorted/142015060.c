@@ -46,14 +46,14 @@ void sub_142015060(void *a1, uint8_t a2, uint8_t a3, uint8_t a4)
         if (v9 == NULL) goto continue_b3;
         local_68 = *(uint128_t *)((void *)v9 + 112);
         sub_144dc3790(&local_68, local_58);
-        if ((uint8_t)VCALL(a1, 22)(a1, local_58, v7)   == 0) goto continue_b3;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 22))(a1, local_58, v7)   == 0) goto continue_b3;
         if (a2 != 0) {
             v10 = *(ptr_u *)(v8 + 24);
             if (v10 == NULL || (v10->f0x60_8 & 0x40) == 0) goto continue_b3;
         }
         v11 = (void *)v9->f0xe0_64;
         if (v11 != NULL) {
-            if ((uint8_t)VCALL(v11, 2)(v11)   == 0) goto continue_b3;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 2))(v11)   == 0) goto continue_b3;
         }
         v12 = (void *)sub_144e3bfa0(v9);
         if (sub_144e8f430(v12, *(uint32_u *)&g_14aae383c) != 0) goto continue_b3;

@@ -234,7 +234,7 @@ L_b10:
         local_d8 = *(uint128_t *)a2;
         sub_14534fd20(&local_d8, local_f0);
         local_e8 = *(uint128_t *)a2;
-        ((void (*)(FD_ANYARGS))sub_141f90cf0)(&local_e8,   &v81);
+        sub_141f90cf0(&local_e8,   &v81);
         *(uint128_t *)((void *)a1 + 176) = v_fmul32x4(v_shuffle32x4((uint128_t)*(uint64_u *)local_f0, (uint128_t)*(uint32_u *)local_f0, 0, 1, 5, 4), u128(0x4120000041200000, 0x4120000041200000));
         a1->f0xc0_32 = v81;
     }

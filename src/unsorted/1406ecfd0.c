@@ -13,13 +13,13 @@ void sub_1406ecfd0(void *a1, void *a2, int32_t a3)
     struct s_1406ecfd0_33 *v4;
 
     *(uint32_u *)a1 = 0x3fffff;
-    if (__builtin_expect(!!(a3 < 0 || ((uint32_t)((uint64_t)1551 >> ((uint8_t)a3 & 0x3f)) & 1) == 0), 0)) {
+    if (a3 < 0 || ((uint32_t)((uint64_t)1551 >> ((uint8_t)a3 & 0x3f)) & 1) == 0) {
         v1 = (void *)&g_14ab6c948;
     } else {
         v1 = a2 + (int64_t)*(int32_u *)(g_14670ec90 + ((uint64_t)(uint32_t)a3 << 2)) * 40 + 136;
     }
     v2 = *(ptr_u *)v1;
-    if (__builtin_expect(!!(v2 == NULL), 1)) {
+    if (v2 == NULL) {
         return;
     }
     v3 = v2->f0x18_32;

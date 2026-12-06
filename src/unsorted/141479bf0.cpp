@@ -4,9 +4,10 @@
 #include "unsorted/140cb5b20.h"
 #include "unsorted/144f2a060.h"
 
-void class_1466fe170::sub_141479bf0()
+int32_t class_1466fe170::sub_141479bf0()
 {
     uint32_t v1, v2, v3;
+    uint64_t v4;
     uint64_t local_1c;
     uint8_t local_14[12];
 
@@ -17,6 +18,7 @@ void class_1466fe170::sub_141479bf0()
     *(uint32_u *)local_14 = v1;
     *(uint32_u *)&local_14[4] = 0;
     *(uint32_u *)&local_14[8] = v2;
-    this->f0xc_32 = (uint32_t)sub_144f2a060(local_14, 12, v3);
-    return;
+    v4 = sub_144f2a060(local_14, 12, v3);
+    this->f0xc_32 = v4;
+    return v4;
 }

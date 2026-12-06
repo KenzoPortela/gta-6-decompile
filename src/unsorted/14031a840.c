@@ -36,29 +36,30 @@ void *sub_14031a8f0(uint32_t a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_14031a8f0_32 *v4;
+    uint64_t v3, v4;
+    struct s_14031a8f0_32 *v5;
 
     v1 = *(uint32_u *)&g_14927f8ec;
     if (v1 != 0) {
         v2 = *(ptr_u *)&g_14927f8f0;
-        v3 = 0;
+        v3 = (uint64_t)v1 << 3;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)(v2 + v3);
-            if (v4->f0x70_32 == a1) {
-                return (void *)v4;
+            v5 = *(ptr_u *)(v2 + v4);
+            if (v5->f0x70_32 == a1) {
+                return (void *)v5;
             }
-            v3 = v3 + 8;
-        } while ((uint64_t)v1 << 3 != v3);
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
     return NULL;
 }
 
-int32_t sub_14031a920(void *a1, void *a2, void *a3, void *a4)
+void sub_14031a920(void *a1, void *a2, void *a3, void *a4)
 {
     *(uint32_u *)a1 = 0xfffffc00;
     *(uint32_u *)a2 = 1024;
     *(uint32_u *)a3 = 0xfffffc00;
     *(uint32_u *)a4 = 1024;
-    return 0xfffffc00;
+    return;
 }

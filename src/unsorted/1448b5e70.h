@@ -7,7 +7,7 @@ extern "C" {
 
 struct s_14005c400_0;
 
-void class_146678340__vf5(uint64_t a1, struct s_14108dca0_0 *a2);
+uint64_t class_146678340__vf5(uint64_t a1, struct s_14108dca0_0 *a2);
 
 #ifdef __cplusplus
 }

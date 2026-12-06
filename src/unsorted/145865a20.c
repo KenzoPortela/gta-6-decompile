@@ -22,9 +22,9 @@
 #include "unsorted/14479beb0.h"
 #include "unsorted/1452f5cd0.h"
 
-void sub_145865a20(struct s_141b5cb70_0 *a1)
+uint64_t sub_145865a20(struct s_141b5cb70_0 *a1)
 {
-    uint64_t v1, v2, v3, v4;
+    uint64_t v1, v2, v3, v4, v5;
     uint64_t local_38;
     uint32_t local_2c;
 
@@ -143,6 +143,7 @@ void sub_145865a20(struct s_141b5cb70_0 *a1)
     sub_141b5cb70(a1, &local_38, 0x38e05d1b, 1, 0, 0x42c80000);
     *(uint64_u *)&g_149e489f0 = local_38;
     sub_141b5cb70(a1, &local_38, 0x4dc2ace3, 1, 0, 0x42c80000);
-    *(uint64_u *)&g_149e489f8 = local_38;
-    return;
+    v5 = local_38;
+    *(uint64_u *)&g_149e489f8 = v5;
+    return v5;
 }

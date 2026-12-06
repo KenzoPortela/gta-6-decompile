@@ -20,7 +20,7 @@ int8_t sub_1444d0a50(uint32_t a1, uint32_t a2)
     v1 = (struct s_141b15010_0 *)sub_145f183a0();
     if (v1 != NULL) {
         ((struct class_1461a9a50 *)((struct class_1461a9a50 *)local_30))->ctor(a1, a2);
-        v2 = sub_14583f040(v1, ((struct s_14131c280_1 *)(local_30)));
+        v2 = sub_14583f040(v1, local_30);
         v3 = (uint8_t)v2 & *(uint8_t *)&local_30[20];
     } else {
         v3 = 0;
@@ -28,7 +28,7 @@ int8_t sub_1444d0a50(uint32_t a1, uint32_t a2)
     return v3;
 }
 
-void sub_1444d0aa0(struct s_1444d0aa0_0 *a1)
+int8_t sub_1444d0aa0(struct s_1444d0aa0_0 *a1)
 {
     struct s_1444d0aa0_32 *v1;
     uint64_t v2, v4, v5, v6;
@@ -50,5 +50,5 @@ void sub_1444d0aa0(struct s_1444d0aa0_0 *a1)
     }
     v6 = sub_1444d0a50(v3->f0x10_32, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }

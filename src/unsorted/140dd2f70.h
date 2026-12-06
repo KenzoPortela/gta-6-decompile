@@ -118,7 +118,7 @@ void sub_140dd3000(uint32_t a1, uint32_t a2);
 void sub_140dd3010(struct s_140dd3010_0 *a1);
 void sub_140dd30f0(struct s_140dd30f0_0 *a1);
 int8_t class_1466127d0__vf4(void);
-void sub_140dd3270(struct s_140dd3270_0 *a1, uint8_t a2);
+uint64_t sub_140dd3270(struct s_140dd3270_0 *a1, uint8_t a2);
 int32_t sub_140dd32c0(void);
 int8_t sub_140dd32f0(uint32_t a1);
 void sub_140dd3320(uint32_t a1, uint32_t a2, uint32_t a3);

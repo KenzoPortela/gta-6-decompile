@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/1432821d0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140008b80.h"
 #include "unsorted/140019db0.h"
+#include "unsorted/14005feb0.h"
 #include "unsorted/140063c30.h"
 #include "unsorted/14013b5a0.h"
 #include "unsorted/14040ebd0.h"
@@ -27,8 +27,10 @@ float sub_1432821d0(struct s_1432821d0_0 *a1, struct s_1432821d0_1 *a2)
         sub_1455db994();
         v1 = (void *)*(uint64_t __seg_gs *)0x58;
         v2 = *(uint64_u *)v1 + 4824;
-        if ((*(uint8_t *)v2 & 6) == 0 && *(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-            sub_1455db994();
+        if ((*(uint8_t *)v2 & 6) == 0) {
+            if (*(uint8_t *)(*(uint64_u *)(v1 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+                sub_1455db994();
+            }
         }
     } else {
         v2 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4824;

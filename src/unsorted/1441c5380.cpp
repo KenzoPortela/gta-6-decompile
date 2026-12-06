@@ -5,7 +5,7 @@
 #include "unsorted/14074a3b0.h"
 #include "unsorted/1441c52c0.h"
 
-void class_1465b4d40::vf5(struct s_1402432d0_32 *a2, uint32_t a3)
+uint64_t class_1465b4d40::vf5(struct s_1402432d0_32 *a2, uint32_t a3)
 {
     uint32_t v1, v2, v6;
     struct s_1441c5380_32 *v3;
@@ -35,12 +35,12 @@ void class_1465b4d40::vf5(struct s_1402432d0_32 *a2, uint32_t a3)
     v12 = f32_to_i32_trunc(f32_fma(v8, (float)(int32_t)(v6 & 0xff), 0.5f));
     v13 = v11 > 254 ? 255 : v11;
     v14 = v12 < 255 ? v12 : 255;
-    ((struct class_1465f0ab0 *)((struct class_1465f0ab0 *)local_50))->ctor((uint32_t)(((~(v10 >> 31) & v10) << 16) | (((~(v13 >> 31) & v13) << 8) | (~(v14 >> 31) & v14))) | 0xff000000);
+    ((struct class_1465f0ab0 *)((struct class_1465f0ab0 *)local_50))->ctor((uint32_t)(((~(v10 >> 31) & v10) << 16) | (((~(v13 >> 31) & v13) << 8) | (~(v14 >> 31) & v14))) | 0xff000000, (uint64_t)(__noarg));
     v15 = (void *)(((uint64_t)a2 + 15) & 0xfffffffffffffff0);
     ((fn_t)a2->f0x50_64)(v15, local_50, 0.5f, (uint32_t)v12);
     v16 = a2->f0x60_64;
     if (v16 != 0) {
-        ((fn_t)v16)(v15);
+        v16 = ((fn_t)v16)(v15);
     }
-    return;
+    return v16;
 }

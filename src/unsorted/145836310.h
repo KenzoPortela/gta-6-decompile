@@ -21,10 +21,10 @@ struct class_14647b7c0 * ctor(uint64_t a2); struct class_14647b7c0 * vf3(uint32_
 _Static_assert(sizeof(struct class_14647b7c0) == 36, "");
 
 struct class_14647b7c0;
+struct class_146482fd0;
 
 extern const uint8_t g_14647b7c0[];
 
-void class_146482fd0__vf4(uint64_t a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

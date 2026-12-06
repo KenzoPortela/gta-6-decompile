@@ -121,7 +121,7 @@ extern uint32_t g_149e4136c;
 extern uint32_t g_149e413a4;
 extern uint32_t g_149e41dbc;
 
-uint128_t sub_1416a0350(struct s_1416a0350_0 *a1, struct s_1416a0350_1 *a2, struct s_1416a0350_2 *a3);
+void sub_1416a0350(struct s_1416a0350_0 *a1, struct s_1416a0350_1 *a2, struct s_1416a0350_2 *a3);
 int8_t sub_1416a1120(struct s_1416a1120_0 *a1, void *a2);
 int32_t sub_1416a1170(struct s_1416a1300_0 *a1, uint32_t a2, struct s_1416a1170_2 *a3);
 int8_t sub_1416a11c0(struct s_1416a11c0_0 *a1, uint32_t a2, void *a3);

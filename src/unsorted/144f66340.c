@@ -14,10 +14,10 @@
 void sub_144f66340(void)
 {
     struct s_144f66340_32 *v1;
-    int32_t v2, v17;
+    int32_t v2, v18;
     struct s_144f66340_33 *v3;
-    void *v4, *v6, *v8, *v11, *v16, *v19;
-    uint32_t v5, v7, v13, v14, v15, v18, v20, v21, v22;
+    void *v4, *v6, *v8, *v11, *v16, *v22;
+    uint32_t v5, v7, v13, v14, v15, v17, v19, v20, v21, v23, v24, v25, v26;
     struct s_144f66340_35 *v9;
     struct s_144f66340_34 *v10;
     uint64_t v12;
@@ -50,29 +50,29 @@ void sub_144f66340(void)
                 v15 = ((uint64_t)v8 - v10->f0x0_64) / v10->f0x8_32;
                 v16 = v11 + ((uint64_t)((v15 >> 5) & 0x7ff) << 2);
                 if ((*(uint32_u *)v16 >> (v15 & 0x1f)) & 1) goto continue_b4;
-                v17 = v3->f0x80_32 + 1;
-                v3->f0x80_32 = v17;
-                if (v17 > (int32_t)v3->f0x84_32) {
-                    v3->f0x80_32 = v3->f0x80_32 - 1;
+                v17 = atomic_add32((uint64_t)&v3->f0x80_32, 1);
+                v18 = v17 + 1;
+                if (v18 > (int32_t)v3->f0x84_32) {
+                    v19 = atomic_add32((uint64_t)&v3->f0x80_32, 0xffffffff);
                     goto continue_b4;
                 }
-                *(uint32_u *)v16 = *(uint32_u *)v16 | ((uint32_t)1 << ((uint8_t)v15 & 0x1f));
+                v20 = atomic_or32((uint64_t)v16, (uint32_t)1 << ((uint8_t)v15 & 0x1f));
                 sub_144e98dd0(v4, v15, 0);
                 goto continue_b4;
             }
         }
-        v18 = ((uint64_t)v8 - v10->f0x0_64) / v10->f0x8_32;
-        v19 = v11 + ((uint64_t)((v18 >> 5) & 0x7ff) << 2);
-        v20 = v18 & 0x1f;
-        if (!(lshr32(*(uint32_u *)v19, v20) & 1)) goto continue_b4;
-        v21 = *(uint32_u *)v19;
-        *(uint32_u *)v19 = v21 & ~shl32(1, v20);
-        if (!(lshr32(v21, v20) & 1)) goto continue_b4;
-        v3->f0x80_32 = v3->f0x80_32 - 1;
-        sub_144e98dd0(v4, v18, 0);
+        v21 = ((uint64_t)v8 - v10->f0x0_64) / v10->f0x8_32;
+        v22 = v11 + ((uint64_t)((v21 >> 5) & 0x7ff) << 2);
+        v23 = v21 & 0x1f;
+        if (!(lshr32(*(uint32_u *)v22, v23) & 1)) goto continue_b4;
+        v24 = *(uint32_u *)v22;
+        *(uint32_u *)v22 = v24 & ~shl32(1, v23);
+        if (!(lshr32(v24, v23) & 1)) goto continue_b4;
+        v25 = atomic_add32((uint64_t)&v3->f0x80_32, 0xffffffff);
+        sub_144e98dd0(v4, v21, 0);
     continue_b4:
-        v22 = v5 + 1;
-        v5 = v22;
+        v26 = v5 + 1;
+        v5 = v26;
     } while ((uint32_t)v2 != v5);
     return;
 }

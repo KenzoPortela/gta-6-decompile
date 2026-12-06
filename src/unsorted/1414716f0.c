@@ -34,9 +34,8 @@ uint64_t sub_1414716f0(struct s_1414716f0_0 *a1)
     if (v2 != NULL) {
         if (v2->f0x0_32 == 1) {
             v2->f0x4_32 = 0xffffffff;
-            v3 = v2->f0x0_32;
+            v3 = atomic_cas32((uint64_t)v2, 1, 4);
             v4 = v3 == 1;
-            v2->f0x0_32 = v4 ? 4 : v3;
             v1 = v4 ? 1 : (uint64_t)v3;
         }
     }
@@ -48,9 +47,8 @@ uint64_t sub_1414716f0(struct s_1414716f0_0 *a1)
     if (v5 != NULL) {
         if (v5->f0x0_32 == 1) {
             v5->f0x4_32 = 0xffffffff;
-            v6 = v5->f0x0_32;
+            v6 = atomic_cas32((uint64_t)v5, 1, 4);
             v7 = v6 == 1;
-            v5->f0x0_32 = v7 ? 4 : v6;
             v1 = v7 ? 1 : (uint64_t)v6;
         }
     }
@@ -64,9 +62,8 @@ uint64_t sub_1414716f0(struct s_1414716f0_0 *a1)
     if (v8 != NULL) {
         if (v8->f0x0_32 == 1) {
             v8->f0x4_32 = 0xffffffff;
-            v9 = v8->f0x0_32;
+            v9 = atomic_cas32((uint64_t)v8, 1, 4);
             v10 = v9 == 1;
-            v8->f0x0_32 = v10 ? 4 : v9;
             v1 = v10 ? 1 : (uint64_t)v9;
         }
     }
@@ -78,9 +75,8 @@ uint64_t sub_1414716f0(struct s_1414716f0_0 *a1)
     if (v11 != NULL) {
         if (v11->f0x0_32 == 1) {
             v11->f0x4_32 = 0xffffffff;
-            v12 = v11->f0x0_32;
+            v12 = atomic_cas32((uint64_t)v11, 1, 4);
             v13 = v12 == 1;
-            v11->f0x0_32 = v13 ? 4 : v12;
             v1 = v13 ? 1 : (uint64_t)v12;
         }
     }
@@ -94,9 +90,8 @@ uint64_t sub_1414716f0(struct s_1414716f0_0 *a1)
     if (v14 != NULL) {
         if (v14->f0x0_32 == 1) {
             v14->f0x4_32 = 0xffffffff;
-            v15 = v14->f0x0_32;
+            v15 = atomic_cas32((uint64_t)v14, 1, 4);
             v16 = v15 == 1;
-            v14->f0x0_32 = v16 ? 4 : v15;
             v1 = v16 ? 1 : (uint64_t)v15;
         }
     }
@@ -108,9 +103,8 @@ uint64_t sub_1414716f0(struct s_1414716f0_0 *a1)
     if (v17 != NULL) {
         if (v17->f0x0_32 == 1) {
             v17->f0x4_32 = 0xffffffff;
-            v18 = v17->f0x0_32;
+            v18 = atomic_cas32((uint64_t)v17, 1, 4);
             v19 = v18 == 1;
-            v17->f0x0_32 = v19 ? 4 : v18;
             v1 = v19 ? 1 : (uint64_t)v18;
         }
     }

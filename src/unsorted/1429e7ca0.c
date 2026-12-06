@@ -36,7 +36,7 @@ void sub_1429e7ca0(uint32_t a1, struct s_1429e7ca0_1 *a2)
         *(ptr_u *)v7 = v6;
     }
     if (v8 != NULL) {
-        sub_144d9c130(v8); return;
+        sub_144d9c130(v8, 4); return;
     }
     return;
 }

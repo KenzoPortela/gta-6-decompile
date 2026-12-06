@@ -107,9 +107,9 @@ L_b6:
     return;
 }
 
-uint128_t sub_14141e710(void *a1, void *a2, void *a3)
+void sub_14141e710(void *a1, void *a2, void *a3)
 {
-    uint128_t v1, v2, v3, v4, v5, v6, v7;
+    uint128_t v1, v2, v3, v4, v5, v6;
 
     v1 = *(uint128_t *)a3;
     v2 = *(uint128_t *)a2;
@@ -122,7 +122,6 @@ uint128_t sub_14141e710(void *a1, void *a2, void *a3)
     *(uint64_u *)(a1 + 24) = 0;
     v6 = insert128(0, (uint64_t)v_shuffle32x4(v5, 0xbf800000, 0, 4, 2, 3), 64, 64);
     *(uint128_t *)(a1 + 32) = v6;
-    v7 = v_shuffle32x4(v6, v_fmul32x4(v5, v2), -1, -1, 4, -1);
-    *(uint128_t *)(a1 + 48) = v7;
-    return v7;
+    *(uint128_t *)(a1 + 48) = v_shuffle32x4(v6, v_fmul32x4(v5, v2), -1, -1, 4, -1);
+    return;
 }

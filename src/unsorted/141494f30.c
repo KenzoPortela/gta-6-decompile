@@ -5,12 +5,12 @@
 #include "unsorted/1400c70c0.h"
 #include "unsorted/141494f60.h"
 
-int8_t sub_141494f30(uint32_t a1, uint64_t a2)
+int8_t sub_141494f30(uint32_t a1)
 {
     struct s_141494f30_32 *v1;
 
     if (*(uint64_u *)&g_1492e0468 != 0) {
-        v1 = (struct s_141494f30_32 *)sub_141494f60(a1, a2);
+        v1 = (struct s_141494f30_32 *)sub_141494f60(a1);
         if (v1 != NULL) {
             return v1->f0x10_8 & 1;
         }

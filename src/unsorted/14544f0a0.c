@@ -75,21 +75,22 @@ uint64_t class_146394710__vf11(struct class_146394710 *self, void *a2)
 {
     uint32_t v1, v3;
     void *v2;
-    uint64_t v4;
-    struct s_14544f1d0_32 *v5;
+    uint64_t v4, v5;
+    struct s_14544f1d0_32 *v6;
 
     v1 = self->f0x16c_32;
     if (v1 != 0) {
         v2 = (void *)self->f0x170_64;
         v3 = *(uint32_u *)a2;
-        v4 = 0;
+        v4 = (uint64_t)v1 << 3;
+        v5 = 0;
         do {
-            v5 = *(ptr_u *)(v2 + v4);
-            if (v3 == v5->f0x8_32) {
-                return (uint64_t)v5;
+            v6 = *(ptr_u *)(v2 + v5);
+            if (v3 == v6->f0x8_32) {
+                return (uint64_t)v6;
             }
-            v4 = v4 + 8;
-        } while ((uint64_t)v1 << 3 != v4);
+            v5 = v5 + 8;
+        } while (v4 != v5);
     }
     return 0;
 }

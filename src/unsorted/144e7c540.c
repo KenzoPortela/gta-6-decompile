@@ -55,7 +55,7 @@ void sub_144e7c540(struct s_144e7c540_0 *a1)
     }
     v9 = *(uint64_u *)(*(uint64_u *)v8 + 64);
     if (v9 != (uint64_t)sub_14503f490) {
-        v10 = (uint8_t)((fn_t)v9)(v8, 0xffffffff);
+        v10 = ((uint8_t (*)(FD_ANYARGS))((fn_t)v9))(v8, 0xffffffff);
     } else {
         v10 = 0;
     }

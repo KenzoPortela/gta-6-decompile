@@ -19,7 +19,7 @@ int8_t sub_14583e6e0(uint32_t a1, struct s_14583e6e0_1 *a2)
 
     sub_140091c80(a2);
     if (a1 > 3) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146c31b38, 1, __noarg, 3541, 0xe9c0d73e, 2, a1);
+        sub_1402675a0(&g_146c31b38, 1, __noarg, 3541, 0xe9c0d73e, 2, a1);
     } else {
         if ((uint8_t)sub_141b13400(a1) != 0) {
             sub_14583e7a0(a2);

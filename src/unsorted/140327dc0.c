@@ -6,7 +6,7 @@ void *sub_140327dc0(struct s_140327dc0_0 *a1)
 {
     int32_t v1;
 
-    if (__builtin_expect(!!(a1 != NULL), 0)) {
+    if (a1 != NULL) {
         v1 = a1->f0x370_32;
         if (v1 != 0) {
             return (void *)a1 + (int64_t)v1 * 88 - 88;

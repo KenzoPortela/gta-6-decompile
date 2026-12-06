@@ -22,7 +22,7 @@ int8_t sub_14014ca20(uint32_t a1, uint32_t a2, void *a3)
             v2 = (void *)(v6 < a1 ? (uint64_t)v5 + 4 : (uint64_t)v2);
         } while ((int64_t)v3 > 0);
     }
-    if (__builtin_expect(!!((uint64_t)v2 == (uint64_t)a3 + (v1 << 2)), 0)) {
+    if ((uint64_t)v2 == (uint64_t)a3 + (v1 << 2)) {
         return 0;
     }
     return *(uint32_u *)v2 == a1;

@@ -17,11 +17,14 @@ int8_t sub_140086020(struct s_140086020_0 *a1)
         return 0;
     }
     v2 = a1->f0xfa_8;
-    if (v2 > 8 || !(((uint32_t)388 >> ((uint32_t)v2 & 0x1f)) & 1)) {
-        if ((uint8_t)sub_144e67ff0(v1) == 0) {
-            v3 = sub_144efb330(a1->f0x9c_32);
-            return (uint8_t)v3 ^ 1;
+    if (v2 <= 8) {
+        if (((uint32_t)388 >> ((uint32_t)v2 & 0x1f)) & 1) {
+            return 0;
         }
+    }
+    if ((uint8_t)sub_144e67ff0(v1) == 0) {
+        v3 = sub_144efb330(a1->f0x9c_32);
+        return (uint8_t)v3 ^ 1;
     }
     return 0;
 }

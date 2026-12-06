@@ -7,8 +7,8 @@
 
 void *sub_1455bd7d0(uint8_t a1, uint32_t a2, void *a3)
 {
-    uint64_t v1, v2;
-    void *v3;
+    uint64_t v1, v2, v3;
+    void *v4;
 
     if (a2 == 0) {
         if (*(int32_u *)&g_148565ecc > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
@@ -23,16 +23,17 @@ void *sub_1455bd7d0(uint8_t a1, uint32_t a2, void *a3)
         a3 = (void *)&g_148565eb8;
     } else {
         v1 = a2;
-        v2 = 0;
+        v2 = (v1 << 2) + (v1 << 4);
+        v3 = 0;
         for (;;) {
-            v3 = a3 + v2;
-            if (*(uint8_t *)v3 == a1) break;
-            v2 = v2 + 20;
-            if ((v1 << 2) + (v1 << 4) == v2) {
+            v4 = a3 + v3;
+            if (*(uint8_t *)v4 == a1) break;
+            v3 = v3 + 20;
+            if (v2 == v3) {
                 return a3;
             }
         }
-        a3 = v3;
+        a3 = v4;
     }
     return a3;
 }

@@ -5,24 +5,27 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/140591410.h"
 
-void sub_142131500(struct s_142131500_0 *a1)
+int32_t sub_142131500(struct s_142131500_0 *a1)
 {
-    uint64_t v1, v3, v4, v5;
-    struct s_142131500_33 *v2;
+    struct s_142131500_32 *v1;
+    uint64_t v2, v4, v5, v6;
+    struct s_142131500_33 *v3;
     uint64_t local_10;
 
-    v1 = *(uint64_u *)&g_14abce178;
-    v2 = *(ptr_u *)a1->f0x0_64;
-    local_10 = (uint64_t)v2;
-    if (((v1 + 0x1fffff >= (uint64_t)v2) & (v1 <= (uint64_t)v2)) == 1) {
-        v3 = *(uint64_u *)&g_14abce1e8;
-        v4 = (uint64_t)&local_10 - v3;
-        if (((v4 > 0xffffff) | ((uint64_t)&local_10 < v3)) == 0) {
-            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v4 >> 9)) = 1;
-            v2 = (struct s_142131500_33 *)local_10;
+    v1 = (struct s_142131500_32 *)a1->f0x0_64;
+    v2 = *(uint64_u *)&g_14abce178;
+    v3 = (struct s_142131500_33 *)v1->f0x0_64;
+    local_10 = (uint64_t)v3;
+    if (((v2 + 0x1fffff >= (uint64_t)v3) & (v2 <= (uint64_t)v3)) == 1) {
+        v4 = *(uint64_u *)&g_14abce1e8;
+        v5 = (uint64_t)&local_10 - v4;
+        if (((v5 > 0xffffff) | ((uint64_t)&local_10 < v4)) == 0) {
+            *(uint8_t *)(*(uint64_u *)&g_14abce1f8 + (v5 >> 9)) = 1;
+            v1 = (struct s_142131500_32 *)a1->f0x0_64;
+            v3 = (struct s_142131500_33 *)local_10;
         }
     }
-    v5 = sub_140591ea0(v2->f0x10_64);
-    *(uint64_u *)a1->f0x8_64 = (uint32_t)v5;
-    return;
+    v6 = sub_140591ea0(v3->f0x10_64, v1->f0x8_32);
+    *(uint64_u *)a1->f0x8_64 = (uint32_t)v6;
+    return v6;
 }

@@ -8,10 +8,10 @@
 
 int8_t class_1461d7c70::vf10(uint32_t a2)
 {
-    uint64_t v1, v4;
+    uint64_t v1, v4, v5;
     uint32_t v2;
     void *v3;
-    struct s_142451480_32 *v5;
+    struct s_142451480_32 *v6;
 
     if (a2 > 1) {
         return 0;
@@ -22,12 +22,13 @@ int8_t class_1461d7c70::vf10(uint32_t a2)
         return 0;
     }
     v3 = *(ptr_u *)(g_1475a09a8 + v1);
-    v4 = 0;
+    v4 = (uint64_t)v2 << 2;
+    v5 = 0;
     for (;;) {
-        v5 = (struct s_142451480_32 *)sub_144dd9c90(((struct class_146629d10 *)(this)), *(uint32_u *)(((char *)(v3)) + v4));
-        if (v5 != NULL && (v5->f0x1e_8 & 8) != 0) break;
-        v4 = v4 + 4;
-        if ((uint64_t)v2 << 2 == v4) {
+        v6 = (struct s_142451480_32 *)sub_144dd9c90(this, *(uint32_u *)(v3 + v5));
+        if (v6 != NULL && (v6->f0x1e_8 & 8) != 0) break;
+        v5 = v5 + 4;
+        if (v4 == v5) {
             return 0;
         }
     }

@@ -12,8 +12,10 @@ struct s_143030d40_0 {
 _Static_assert(sizeof(struct s_143030d40_0) == 16, "");
 
 struct s_143030d40_0;
+#define s_145a6af40_0 class_146535670
+struct class_146535670;
 
-void sub_143030d40(struct s_143030d40_0 *a1);
+struct s_145a6af40_0 *sub_143030d40(struct s_143030d40_0 *a1);
 
 #ifdef __cplusplus
 }

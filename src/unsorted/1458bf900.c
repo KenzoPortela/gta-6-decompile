@@ -7,7 +7,7 @@
 #include "unsorted/144ea5460.h"
 #include "unsorted/14540ab70.h"
 
-int32_t sub_1458bf900(struct class_146523ca0 *a1)
+void sub_1458bf900(struct class_146523ca0 *a1)
 {
     uint8_t v1;
     uint8_t local_14[4];
@@ -56,5 +56,5 @@ int32_t sub_1458bf900(struct class_146523ca0 *a1)
     a1->f0x824_32 = 0;
     a1->f0x7fc_32 = 0;
     a1->f0x95c_64 = 0x3d4ccccd;
-    return 0;
+    return;
 }

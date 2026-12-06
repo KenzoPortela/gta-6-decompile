@@ -8,7 +8,8 @@ void sub_14041fdc0(void *a1)
 {
     struct s_14041fdc0_32 *v1;
     uint64_t v2, v3, v5;
-    void *v4, *v6;
+    void *v4;
+    struct class_14663bde0 *v6;
 
     v1 = *(ptr_u *)a1;
     if (v1 == NULL) {
@@ -26,7 +27,7 @@ void sub_14041fdc0(void *a1)
         v5 = v5 - 1;
     } while (v5 != 0);
     v6 = *(ptr_u *)&g_14abcc310;
-    VCALL(v6, 12)(v6, v1, v3);
+    v6->vt->vf12__purecall(v6, v1, v3);
     *(uint64_u *)a1 = 0;
     return;
 }

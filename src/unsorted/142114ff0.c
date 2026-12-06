@@ -32,7 +32,7 @@ int32_t sub_142114ff0(struct s_142114ff0_0 *a1)
             if ((uint32_t)v6 == 10) {
                 return v7;
             }
-            if ((uint32_t)VCALL(v5, 8)(v5)   == 11) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 8))(v5)   == 11) {
                 return v7;
             }
             v4 = v1->f0x24_32;

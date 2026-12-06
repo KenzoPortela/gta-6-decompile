@@ -32,7 +32,8 @@ int32_t sub_144e70fe0(uint32_t a1)
         return 0;
     }
     v5 = 0;
-    while ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 850) << 16 != 0x650000) {
+    for (;;) {
+        if ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 850) << 16 == 0x650000) break;
         v5 = v5 + 1;
         if ((uint64_t)v4 == v5) {
             return 0;

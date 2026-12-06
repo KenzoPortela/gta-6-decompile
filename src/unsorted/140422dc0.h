@@ -18,7 +18,7 @@ struct s_1401013c0_1;
 int32_t sub_140422dc0(struct s_140422dc0_0 *a1, struct s_140422dc0_1 *a2, void *a3, uint8_t a4);
 int8_t sub_140422f70(uint32_t a1);
 int8_t sub_140422f90(uint32_t a1);
-float sub_140422fc0(uint32_t a1);
+void sub_140422fc0(uint32_t a1);
 
 #ifdef __cplusplus
 }

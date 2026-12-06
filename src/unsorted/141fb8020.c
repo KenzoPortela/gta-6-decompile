@@ -30,12 +30,12 @@ uint64_t sub_141fb8020(struct s_141fb8020_0 *a1)
         v2 = (struct s_141fb8020_32 *)(((uint64_t)v2 & 0xffffffffffffff00) | v5);
     } else if ((v3 & 8) != 0) {
         if (v1 == a1->f0x1800_32) {
-            v2 = (struct s_141fb8020_32 *)sub_140c0a390(a1, 1);
+            v2 = (struct s_141fb8020_32 *)sub_140c0a390(a1, 1, 0);
         } else {
             v2 = (struct s_141fb8020_32 *)sub_1450703d0(a1, (void *)a1 + 6348, 0);
         }
     } else {
-        v6 = sub_1417f4e90(v2, 0);
+        v6 = sub_1417f4e90(v2, 0, 0);
         v2->f0x254_8 = v2->f0x254_8 | 8;
         v2 = (struct s_141fb8020_32 *)v6;
     }

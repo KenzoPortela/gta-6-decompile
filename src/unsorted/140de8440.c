@@ -6,13 +6,13 @@
 #include "unsorted/144f61f00.h"
 #include "unsorted/144f61f30.h"
 
-void sub_140de8440(struct s_140de8440_0 *a1)
+uint64_t sub_140de8440(struct s_140de8440_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_140de8460(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = v1;
-    return;
+    return v1;
 }
 
 uint64_t sub_140de8460(struct s_140de8460_0 *a1)

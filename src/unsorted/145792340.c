@@ -6,7 +6,7 @@
 #include "unsorted/140253860.h"
 #include "unsorted/140b8d6d0.h"
 #include "unsorted/140ec9e50.h"
-#include "unsorted/141636520.h"
+#include "unsorted/14155a5c0.h"
 #include "unsorted/1452fb540.h"
 
 void sub_145792340(void *a1, struct s_145792340_1 *a2, uint8_t a3)
@@ -66,16 +66,18 @@ void sub_145792340(void *a1, struct s_145792340_1 *a2, uint8_t a3)
                 v16 = v14 & 0x1ffff;
                 v17 = *(uint32_u *)(v15->f0x28_64 + ((uint64_t)v16 << 2));
                 v18 = ~v17 & v15->f0x30_32;
-                if (v18 == 0 && (v17 & 0x7fe0000) == (v14 & 0xfffe0000)) {
-                    v19 = (void *)v15->f0x0_64;
-                    if (v19 != NULL) {
-                        v20 = v19 + v16 * v15->f0x8_32;
-                        VCALL(v20, 138)(v20, local_2b8, 0, v18);
-                        v21 = u128(0x4080000040800000, 0x4080000040800000);
-                        v22 = *(uint128_t *)((void *)a2 + 48);
-                        v23 = (uint64_t)local_2b8;
-                        v1 = v_fmuladd32x4(v22, v21, *(uint128_u *)v23);
-                        break;
+                if (v18 == 0) {
+                    if ((v17 & 0x7fe0000) == (v14 & 0xfffe0000)) {
+                        v19 = (void *)v15->f0x0_64;
+                        if (v19 != NULL) {
+                            v20 = v19 + v16 * v15->f0x8_32;
+                            VCALL(v20, 138)(v20, local_2b8, 0, v18);
+                            v21 = u128(0x4080000040800000, 0x4080000040800000);
+                            v22 = *(uint128_t *)((void *)a2 + 48);
+                            v23 = (uint64_t)local_2b8;
+                            v1 = v_fmuladd32x4(v22, v21, *(uint128_u *)v23);
+                            break;
+                        }
                     }
                 }
             }
@@ -128,7 +130,7 @@ void sub_145792340(void *a1, struct s_145792340_1 *a2, uint8_t a3)
                         v41 = v41 * 0.5f;
                         goto L_b38;
                     }
-                    ((uint64_t (*)(FD_ANYARGS))sub_140ec9e50)(v31, 0,   &v42);
+                    sub_140ec9e50(v31, 0,   &v42);
                     v41 = f32_max_x86(as_f32((uint32_t)v42) * 2.5f, v41);
                     if (a3 == 5) {
                         v41 = v41 * 0.5f;
@@ -173,12 +175,11 @@ void sub_145792340(void *a1, struct s_145792340_1 *a2, uint8_t a3)
     return;
 }
 
-uint128_t sub_145792710(void *a1, void *a2)
+void sub_145792710(void *a1, void *a2)
 {
-    uint128_t v1, v2;
+    uint128_t v1;
 
     v1 = *(uint128_t *)a1;
-    v2 = v_fmuladd32x4(u128(0x8000000080000000, 0xbf80000080000000), v_shuffle32x4(v1, v1, 2, 0, 5, 7), v_fmul32x4(v_shuffle32x4(v1, v1, 1, 2, 4, 7), 0x3f800000));
-    *(uint128_t *)a2 = v2;
-    return v2;
+    *(uint128_t *)a2 = v_fmuladd32x4(u128(0x8000000080000000, 0xbf80000080000000), v_shuffle32x4(v1, v1, 2, 0, 5, 7), v_fmul32x4(v_shuffle32x4(v1, v1, 1, 2, 4, 7), 0x3f800000));
+    return;
 }

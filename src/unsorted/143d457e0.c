@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/143d457e0.h"
 
-void sub_143d457e0(struct s_143d457e0_0 *a1, uint64_t a2, uint8_t a3)
+uint64_t sub_143d457e0(struct s_143d457e0_0 *a1, uint64_t a2, uint8_t a3)
 {
     uint64_t rax;
     uint8_t v1, v2, v5;
@@ -17,5 +17,5 @@ void sub_143d457e0(struct s_143d457e0_0 *a1, uint64_t a2, uint8_t a3)
     v4 = v3 ? (uint32_t)v2 : (uint32_t)((uint8_t)(((rax & 0xffffffffffffff00) | v1) << 1) & 4);
     v5 = (((v3 << 2) | 0xf9) & v1) | (uint8_t)v4;
     a1->f0x4e8_8 = v5;
-    VCALL(a1, 5)(a1, v5, v4, v2); return;
+    return VCALL(a1, 5)(a1, v5, v4, v2);
 }

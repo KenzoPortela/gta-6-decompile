@@ -10,7 +10,7 @@
 #include "unsorted/14526e340.h"
 #include "unsorted/145dc3940.h"
 
-void sub_143e87f20(struct s_143e87f20_0 *a1)
+uint64_t sub_143e87f20(struct s_143e87f20_0 *a1)
 {
     struct s_143e87f20_32 *v1;
     uint32_t v2, v3;
@@ -35,8 +35,8 @@ void sub_143e87f20(struct s_143e87f20_0 *a1)
     } else {
         v6 = NULL;
     }
-    ((void (*)(FD_ANYARGS))sub_145dc3940)(v6, v3, v2 != 0,   &v7);
+    sub_145dc3940(v6, v3, v2 != 0,   &v7);
     *(uint64_u *)a1->f0x8_64 = 0;
     *(uint32_u *)a1->f0x8_64 = v7;
-    sub_144d9dab0(&g_14aad44e0); return;
+    return sub_144d9dab0(&g_14aad44e0);
 }

@@ -5,10 +5,10 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_145c39a90_34 s_1400016d0_33
 #define s_145c39a90_33 s_1418d0340_0
+#define s_145c39a90_35 s_1418d0340_0
 #define s_145c39a90_0 s_140c958e0_0
 #define s_145c39a90_1 s_1457e09b0_1
 #define s_145c39a90_32 s_140001550_32
-#define s_145c39a90_35 s_140003340_34
 #define s_145c39a90_36 s_1400019e0_34
 #define s_145c39a90_37 s_140003a10_33
 #define s_145c39a90_39 s_140e2dda0_44

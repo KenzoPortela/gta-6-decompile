@@ -8,15 +8,15 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145879170.h"
 
-void sub_1427da170(void)
+struct class_1462f1720 *sub_1427da170(void)
 {
     struct class_1462f1720 *v1;
 
-    v1 = (struct class_1462f1720 *)sub_144d9c160(152);
+    v1 = (struct class_1462f1720 *)sub_144d9c160(152, 8);
     if (v1 != NULL) {
         ((struct class_1462f1720 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_1427da1a0(uint64_t a1, struct class_1462f1720 *a2)
@@ -69,9 +69,9 @@ void sub_1427da270(void)
 struct class_1462f1720 *class_1462f1720::ctor()
 {
     ((struct class_1462f2660 *)((struct class_1462f2660 *)this))->ctor();
-    this->vt = ((struct class_1462f1720_vtbl *)((void *)&g_1462f1720));
-    *(uint64_u *)(((char *)((void *)this)) + 120) = 0xe3a5566327c36328;
-    *(uint64_u *)(((char *)((void *)this)) + 128) = 0x535f608f25de0acd;
+    this->vt = (void *)&g_1462f1720;
+    *(uint64_u *)((void *)this + 120) = 0xe3a5566327c36328;
+    *(uint64_u *)((void *)this + 128) = 0x535f608f25de0acd;
     this->f0x88_8 = 1;
     this->f0x8c_64 = 0x753000000000;
     this->f0x94_32 = 0;

@@ -4,24 +4,26 @@
 
 int8_t sub_145f05c60(uint32_t a1, void *a2, uint64_t a3)
 {
-    uint8_t v1, v3;
-    uint64_t v2;
-    bool v4;
+    uint8_t v1, v2;
+    uint64_t v3, v4, v6;
+    bool v5;
 
     v1 = a3 == 0;
+    v2 = v1;
     if (((a1 == 0) | v1) == 0) {
-        v2 = 0;
-        v3 = v1;
+        v3 = ((uint64_t)a1 << 4) - 16;
+        v4 = 0;
         for (;;) {
-            v4 = *(uint64_u *)(a2 + v2 + 8) == a3;
-            v3 = v4;
-            if (v4) {
-                return v3;
+            v5 = *(uint64_u *)(a2 + v4 + 8) == a3;
+            v2 = v5;
+            if (v5) {
+                return v2;
             }
-            if (((uint64_t)a1 << 4) - 16 == v2) {
-                return v3;
+            v6 = v4 + 16;
+            if (v3 == v4) {
+                return v2;
             }
-            v2 = v2 + 16;
+            v4 = v6;
         }
     }
     return 0;

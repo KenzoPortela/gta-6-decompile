@@ -65,7 +65,8 @@ int32_t sub_1407bf380(struct s_1407bf380_0 *a1)
             if (v16 != 0x13e9b8db) goto continue_1407bf482;
             sub_14013dc10(&g_149fefaf8, local_30, &local_34);
             v17 = *(uint32_u *)(*(uint64_u *)local_30 + ((uint64_t)*(uint32_u *)&local_30[12] << 3) + 4);
-            if ((int32_t)v17 < 0 || !((*(uint32_u *)(v3 + ((uint64_t)(v17 >> 5) << 2) + 24) >> (v17 & 0x1f)) & 1)) break;
+            if ((int32_t)v17 < 0) break;
+            if (!((*(uint32_u *)(v3 + ((uint64_t)(v17 >> 5) << 2) + 24) >> (v17 & 0x1f)) & 1)) break;
             return sub_14048d380();
         continue_1407bf482:
             v14 = (uint32_t)((v15 + 8) >> 3) & v13;

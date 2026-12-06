@@ -102,7 +102,10 @@ int8_t sub_14185d6c0(uint32_t a1, uint32_t a2)
     }
     v8 = *(ptr_u *)&g_14abbe2e8;
     v9 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)(v7 & 0x1ffff) << 2));
-    if ((~v9 & v8->f0x30_32) != 0 || (v9 & 0x7fe0000) != (v7 & 0xfffe0000) || v8->f0x0_64 == 0 || (int32_t)v6->f0x358_32 < 0 || (v6->f0x34d_8 & 0x10) != 0) {
+    if ((~v9 & v8->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v9 & 0x7fe0000) != (v7 & 0xfffe0000) || v8->f0x0_64 == 0 || (int32_t)v6->f0x358_32 < 0 || (v6->f0x34d_8 & 0x10) != 0) {
         return 0;
     }
     v10 = (struct s_14185d6c0_38 *)sub_144da6540(a2);

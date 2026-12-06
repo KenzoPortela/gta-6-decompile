@@ -6,9 +6,9 @@
 #include "unsorted/140456e60.h"
 #include "unsorted/140606b60.h"
 
-void sub_140606ab0(struct s_140606ac0_0 *a1)
+int8_t sub_140606ab0(struct s_140606ac0_0 *a1)
 {
-    sub_140606ac0(a1); return;
+    return sub_140606ac0(a1);
 }
 
 int8_t sub_140606ac0(struct s_140606ac0_0 *a1)
@@ -19,7 +19,7 @@ int8_t sub_140606ac0(struct s_140606ac0_0 *a1)
         rax = sub_140606b10(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 64), a1->f0xc2_16);
         if ((uint8_t)rax != 0) {
             rax = sub_140606b60(a1, 1, 1, 1);
-            if (__builtin_expect(!!((uint8_t)rax != 0), 0)) {
+            if ((uint8_t)rax != 0) {
                 return 3;
             }
         }

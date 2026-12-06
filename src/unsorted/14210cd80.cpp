@@ -9,7 +9,7 @@ int8_t class_146669e00::vf21()
 {
     struct s_144ed04c0_0 *v1;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = (struct s_144ed04c0_0 *)this->f0x10_64;
     if (v1 != NULL) {
         sub_144ed04c0(v1, this->f0xd0_32, 1);

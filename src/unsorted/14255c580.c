@@ -10,21 +10,21 @@
 #include "unsorted/1451cabb0.h"
 #include "unsorted/145310cd0.h"
 
-void sub_14255c580(struct s_14255c580_0 *a1)
+struct s_14255c580_16 *sub_14255c580(struct s_14255c580_0 *a1)
 {
-    struct s_14255c580_33 *v1;
+    struct s_14255c580_16 *v1;
     void *v2;
 
     sub_1418b4e80(a1->f0x0_64, (void *)a1 + 8);
-    v1 = (struct s_14255c580_33 *)sub_1451cada0(*(uint32_u *)(a1->f0x0_64 + 156));
+    v1 = (struct s_14255c580_16 *)sub_1451cada0(*(uint32_u *)(a1->f0x0_64 + 156));
     if (v1 != NULL) {
         if (v1->f0x77c_8 == 0) {
             v2 = (void *)v1 + 1600;
-            sub_14255c680(v2, a1->f0x20_32, a1->f0x24_32); return;
+            return sub_14255c680(v2, a1->f0x20_32, a1->f0x24_32);
         }
         v1->f0x77c_8 = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_14255c5e0(struct s_14255c5e0_0 *a1)

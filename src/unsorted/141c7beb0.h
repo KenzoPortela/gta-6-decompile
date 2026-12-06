@@ -82,7 +82,7 @@ void sub_141c7c5d0(struct s_141c7c5d0_0 *a1, struct s_141c7c5d0_1 *a2, void *a3)
 void sub_141c7c9b0(struct s_141c7c9b0_0 *a1);
 void sub_141c7ca10(struct s_141c7ca10_0 *a1);
 void sub_141c7ca90(void *a1, void *a2, int64_t a3, void *a4);
-uint64_t sub_141c7d1c0(struct s_141c7d1c0_0 *a1, struct s_141c7d1c0_1 *a2, void *a3);
+void sub_141c7d1c0(struct s_141c7d1c0_0 *a1, struct s_141c7d1c0_1 *a2, void *a3);
 void sub_141c7d870(void *a1, uint32_t a2, struct s_141c7d870_2 *a3);
 void sub_141c7db10(struct s_141c7db10_0 *a1);
 void sub_141c7dec0(struct s_141c7dec0_0 *a1, struct s_141c7dec0_1 *a2);

@@ -27,11 +27,11 @@ int32_t sub_1411476d0(struct s_1411476d0_0 *a1)
     if (v2 == NULL) {
         v3 = v1;
     } else {
-        v3 = (uint32_t)v1 + (uint32_t)VCALL(v2, 4)(v2);
+        v3 = (uint32_t)v1 + ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 4))(v2);
     }
     v4 = (void *)a1->f0x98_64;
     if (v4 != NULL) {
-        v3 = v3 + (uint32_t)VCALL(v4, 4)(v4);
+        v3 = v3 + ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 4))(v4);
     }
     return v3;
 }

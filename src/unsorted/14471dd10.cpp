@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14471dd10.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/140a71f30.h"
 
 uint64_t class_14666dee0::vf67(uint64_t a2, uint64_t a3, uint64_t a4)
@@ -19,7 +19,8 @@ uint64_t class_14666dee0::vf67(uint64_t a2, uint64_t a3, uint64_t a4)
     } else {
         v5 = v1->f0xd0_32 & 0x7ff;
         if (v5 == 123) {
-            return VCALL(v1, 67)(v1, a2, v5, v3);
+            v4 = v5;
+            return VCALL(v1, 67)(v1, a2, v4, v3);
         }
         v4 = v5;
     }

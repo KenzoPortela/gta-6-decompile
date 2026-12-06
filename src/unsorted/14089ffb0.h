@@ -18,7 +18,8 @@ struct s_1408a0000_0 {
             uint8_t _pad_0x26[114];
             uint64_t f0x98_64;
             uint64_t f0xa0_64;
-            uint8_t _pad_0xa8[3032];
+            uint8_t f0xa8_8;
+            uint8_t _pad_0xa9[3031];
             uint32_t f0xc80_32;
             uint32_t f0xc84_32;
         };
@@ -35,7 +36,7 @@ _Static_assert(sizeof(struct s_1408a0000_0) == 3208, "");
 struct s_1408a0000_0;
 
 void sub_14089ffb0(struct s_1408a0000_0 *a1, void *a2);
-int32_t sub_14089fff0(struct s_1408a0000_0 *a1, void *a2, uint32_t a3);
+void sub_14089fff0(struct s_1408a0000_0 *a1, void *a2, uint32_t a3);
 int32_t sub_1408a0000(struct s_1408a0000_0 *a1, void *a2, uint32_t a3);
 
 #ifdef __cplusplus

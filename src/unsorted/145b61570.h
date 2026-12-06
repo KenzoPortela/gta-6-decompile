@@ -31,7 +31,7 @@ struct s_145b61570_0;
 struct s_145b615b0_0;
 struct s_143df8300_1;
 
-void sub_145b61570(struct s_145b61570_0 *a1);
+int32_t sub_145b61570(struct s_145b61570_0 *a1);
 uint64_t sub_145b615a0(struct s_145b615b0_0 *a1, struct s_145b615b0_1 *a2);
 uint64_t sub_145b615b0(struct s_145b615b0_0 *a1, struct s_145b615b0_1 *a2);
 

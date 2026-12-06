@@ -114,8 +114,8 @@ void sub_1455a7560(void)
         }
     L_b14:
         v16 = (uint64_t)(v4 >> 4) * 208 + (uint64_t)v2 + (uint64_t)(v4 & 0xf) * 12;
-        if (v16 == (uint64_t)(*(uint32_u *)&g_14ab44130 & 0xfffffff) * 208 + *(uint64_u *)&g_14ab44140) break;
         v7 = (struct s_1455a7560_32 *)(v16 + 16);
+        if (v16 == (uint64_t)(*(uint32_u *)&g_14ab44130 & 0xfffffff) * 208 + *(uint64_u *)&g_14ab44140) break;
     }
     sub_144d9dab0(&g_14ab44108); return;
 }

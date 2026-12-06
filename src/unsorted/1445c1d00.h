@@ -4,9 +4,8 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_141725940_0 s_140343780_0
-#define s_140343780_0 s_140095400_0
 
-struct s_140095400_0;
+struct s_140343780_0;
 
 extern const uint8_t g_146634ca0[];
 

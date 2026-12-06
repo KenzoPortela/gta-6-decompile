@@ -6,12 +6,12 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/14540eb20.h"
 
-void sub_14496edb0(struct s_14540eb20_0 *a1)
+uint64_t sub_14496edb0(struct s_14540eb20_0 *a1)
 {
-    sub_14540eb20(a1, 0); return;
+    return sub_14540eb20(a1, 0);
 }
 
-void sub_14496edc0(void *a1)
+uint64_t sub_14496edc0(void *a1)
 {
     uint64_t v1, v3, v4;
     struct s_14496edc0_32 *v2;
@@ -28,6 +28,5 @@ void sub_14496edc0(void *a1)
             v2 = (struct s_14496edc0_32 *)local_8;
         }
     }
-    sub_14496edb0(v2->f0x10_64);
-    return;
+    return sub_14496edb0(v2->f0x10_64);
 }

@@ -54,9 +54,6 @@ extern "C" {
 #define s_143a41230_38 s_14002fc40_0
 #define s_143a46160_32 s_14002fc40_0
 #define s_143a41230_39 s_14014bcc0_33
-#define s_143a426b0_0 s_1401774e0_36
-#define s_143a433c0_0 s_1401774e0_36
-#define s_143a43540_0 s_1401774e0_36
 #define s_143a447b0_34 s_140ea2340_32
 #define s_143a45be0_35 s_140ea2340_32
 #define s_143a40620_33 s_1403930b0_43
@@ -103,7 +100,7 @@ extern "C" {
 #define s_143a42fb0_36 s_140402b00_34
 #define s_143a42fb0_37 s_14040bfb0_1
 #define s_143a42fb0_38 s_1402ee3f0_34
-#define s_143a42fb0_39 s_1401f7500_49
+#define s_143a42fb0_39 s_1401f7500_47
 #define s_143a43450_34 s_14003eee0_32
 #define s_143a43540_34 s_14003eee0_32
 #define s_143a43540_35 s_1400f3720_60
@@ -114,7 +111,7 @@ extern "C" {
 #define s_143a44160_32 s_14000bb80_34
 #define s_143a44160_33 s_1401774e0_33
 #define s_143a44160_34 s_140001830_35
-#define s_143a44160_35 s_1400044d0_32
+#define s_143a44160_35 s_1400044d0_16
 #define s_143a447b0_33 s_14003eee0_32
 #define s_143a449d0_34 s_14003eee0_32
 #define s_143a44a90_36 s_140007b80_0
@@ -161,7 +158,7 @@ extern "C" {
 #define s_143a47870_34 s_14188cbc0_34
 #define s_143a47b20_34 s_14003eee0_32
 #define s_143a47c20_32 s_140003c30_33
-#define s_143a47da0_0 s_14006bd80_33
+#define s_143a47da0_0 s_140036d30_32
 #define s_143a47df0_34 s_14003eee0_32
 #define s_143a47df0_35 s_1401d36d0_35
 #define s_143a47eb0_0 s_1437edee0_0
@@ -542,6 +539,9 @@ _Static_assert(sizeof(struct s_143a47f20_33) == 28280, "");
 #define s_143a47870_32 class_1462e6510
 #define s_143a47df0_32 class_1462e6510
 #define s_143a47eb0_32 class_1462e6510
+#define s_143a426b0_0 class_1463ca1c0
+#define s_143a433c0_0 class_1463ca1c0
+#define s_143a43540_0 class_1463ca1c0
 #define s_143a40b20_0 class_146522550
 #define s_143a40cd0_0 class_146522550
 #define s_143a40e40_0 class_146522550
@@ -628,7 +628,7 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
-struct s_14006bd80_33;
+struct s_140036d30_32;
 struct s_1437edee0_0;
 #define s_1442c7d30_0 class_1462e6510
 struct class_1462e6510;
@@ -688,13 +688,13 @@ void sub_143a43680(struct class_146522550 *a1);
 void sub_143a43790(struct class_146522550 *a1, uint64_t a2);
 void sub_143a439f0(struct class_146522550 *a1);
 void sub_143a43b10(struct class_146522550 *a1);
-uint64_t sub_143a43f20(struct class_146522550 *a1);
+void sub_143a43f20(struct class_146522550 *a1);
 void sub_143a44160(struct class_146522550 *a1);
 void sub_143a447a0(struct s_143a447b0_0 *a1, uint32_t a2);
 void sub_143a447b0(struct s_143a447b0_0 *a1, uint32_t a2, uint32_t a3);
 void sub_143a44860(void *a1);
 int8_t sub_143a448a0(struct class_146522550 *a1);
-uint64_t sub_143a44970(uint32_t a1);
+void sub_143a44970(uint32_t a1);
 void sub_143a449d0(struct class_146522550 *a1);
 void sub_143a44a90(struct class_146522550 *a1, uint32_t a2);
 void sub_143a45070(struct class_146522550 *a1);

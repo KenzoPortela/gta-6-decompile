@@ -54,7 +54,7 @@ void sub_140c96fd0(struct s_140c96fd0_0 *a1, struct s_140c96fd0_1 *a2)
     }
     v5 = (struct s_140c96fd0_34 *)sub_144d9f7c0(v1);
     if (v5 != NULL) {
-        ((struct s_140c97140_16 * (*)(FD_ANYARGS))sub_140c97140)(*(uint32_u *)(v5->f0x14b0_64 + 156),   &v6);
+        sub_140c97140(*(uint32_u *)(v5->f0x14b0_64 + 156),   &v6);
         if (v3 > as_f32((uint32_t)v6)) {
             v3 = as_f32((uint32_t)v6);
         }

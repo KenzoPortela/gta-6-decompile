@@ -18,7 +18,7 @@ extern "C" {
 #define s_141aebd60_0 s_141667fe0_0
 #define s_141aeb990_32 s_140002320_36
 #define s_141aebaf0_32 s_140564540_44
-#define s_141aebaf0_33 s_141668db0_32
+#define s_141aebaf0_33 s_141668db0_16
 #define s_141aebc50_33 s_1400b3140_34
 #define s_141aebcb0_32 s_140001440_34
 #define s_141aebd60_32 s_140082570_33
@@ -34,7 +34,7 @@ struct class_14622d500 { union { struct class_14622d500_vtbl *vt; uint64_t f0x0_
 struct class_14622d500 * ctor(struct s_1400016d0_33 *a2, uint64_t a3, uint32_t a4); struct class_14622d500 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14622d500) == 1040, "");
+_Static_assert(sizeof(struct class_14622d500) == 1640, "");
 struct s_141aebc50_32 {
     uint8_t _pad_0x0[4264];
     uint64_t f0x10a8_64;

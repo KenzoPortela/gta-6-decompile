@@ -19,7 +19,7 @@ int8_t class_14660c6b0::vf4(struct s_14004dc20_0 *a2)
     }
     v2 = (struct s_1420e71b0_32 *)sub_14529f510(v1);
     if (v2 != NULL) {
-        v3 = ((uint64_t)(sub_14529f640(v2->f0x9c_32)));
+        v3 = sub_14529f640(v2->f0x9c_32);
         if (v3 != 0 && *(uint8_t *)(v3 + 329) == 0) {
             if (*(uint8_t *)(v3 + 324) != 1) {
                 return 1;

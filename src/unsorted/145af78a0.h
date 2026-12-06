@@ -26,7 +26,7 @@ struct s_145af7a40_0;
 
 extern uint32_t g_149aa5d90;
 
-int32_t sub_145af78a0(void);
+void sub_145af78a0(void);
 void sub_145af7980(void);
 struct s_145af7a40_0 *sub_145af7a40(struct s_145af7a40_0 *a1);
 void *sub_145af7ad0(void *a1);

@@ -15,7 +15,7 @@ extern v128_t g_146963c28;
 extern v128_t g_146963c31;
 extern uint32_t g_147bc4fe8;
 
-void class_1463093a0__vf10(uint64_t a1, struct s_141479b90_1 *a2);
+uint64_t class_1463093a0__vf10(uint64_t a1, struct s_141479b90_1 *a2);
 
 #ifdef __cplusplus
 }

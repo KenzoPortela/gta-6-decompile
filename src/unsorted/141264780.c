@@ -4,11 +4,12 @@
 #include "unsorted/140180fe0.h"
 #include "unsorted/1406feaa0.h"
 
-uint64_t sub_141264780(struct s_141264780_0 *a1)
+void sub_141264780(struct s_141264780_0 *a1)
 {
     uint128_t xmm0;
-    void *v1, *v3, *v4;
+    void *v1, *v3;
     uint128_t v2;
+    struct class_14663bde0 *v4;
 
     v1 = (void *)a1->f0x8_64;
     v2 = v_eq32x4(xmm0, xmm0);
@@ -23,5 +24,5 @@ uint64_t sub_141264780(struct s_141264780_0 *a1)
         a1->f0x20_64 = 0;
     }
     v4 = *(ptr_u *)&g_14abcc310;
-    return VCALL(v4, 12)(v4, a1);
+    v4->vt->vf12__purecall(v4, a1); return;
 }

@@ -20,11 +20,14 @@ int8_t sub_14576a130(uint8_t a1)
     return a1 == 16;
 }
 
-void class_146625900::vf1(struct s_140005030_32 *a2)
+int32_t class_146625900::vf1(struct s_140005030_32 *a2)
 {
+    uint32_t v1;
+
     this->f0xf8_32 = a2->f0x0_32;
-    this->f0xfc_32 = a2->f0x4_32;
-    return;
+    v1 = a2->f0x4_32;
+    this->f0xfc_32 = v1;
+    return v1;
 }
 
 uint64_t sub_14576a160(struct s_141a2c290_0 *a1, uint32_t a2)
@@ -43,7 +46,7 @@ uint64_t sub_14576a160(struct s_141a2c290_0 *a1, uint32_t a2)
         *(ptr_u *)&local_28[16] = (void *)sub_1401167b0;
         local_30 = (uint64_t)&local_38;
         *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-        sub_145809010(a1, a2, ((uint64_t)(local_28)));
+        sub_145809010(a1, a2, local_28);
         v1 = local_38;
     }
     return v1;

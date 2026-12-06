@@ -228,6 +228,7 @@ int32_t sub_14186df00(struct s_14186df00_0 *a1, struct s_14186df00_1 *a2, uint8_
 
 int32_t sub_14186e100(struct s_14186e100_0 *a1)
 {
+    uint32_t v1;
     uint128_t local_48;
     uint128_t local_38;
     uint8_t local_28[24];
@@ -245,9 +246,10 @@ int32_t sub_14186e100(struct s_14186e100_0 *a1)
     }
     local_38 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_38, local_28);
+    v1 = ((uint64_t)a1 & 0xffffffffffffff00) | 1;
     local_48 = u128(0x3f8000003f800000, 0x3f8000003f800000);
     if ((uint8_t)sub_14537a960(local_28, &local_48, 1) != 0) {
-        return ((uint64_t)a1 & 0xffffffffffffff00) | 1;
+        return v1;
     }
     return 0;
 }

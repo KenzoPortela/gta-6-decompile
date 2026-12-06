@@ -44,7 +44,7 @@ struct s_143df6c00_1;
 struct s_143df6c60_0;
 
 uint64_t sub_143df6c00(struct s_143df6c00_0 *a1, struct s_143df6c00_1 *a2);
-void sub_143df6c60(struct s_143df6c60_0 *a1);
+uint64_t sub_143df6c60(struct s_143df6c60_0 *a1);
 
 #ifdef __cplusplus
 }

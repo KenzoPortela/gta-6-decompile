@@ -59,7 +59,7 @@ void sub_141e177e0(struct s_141e177e0_0 *a1)
             }
             if ((uint32_t)v11 != -1) {
                 v17 = v6 + ((uint64_t)(uint32_t)v11 << 4) + 8;
-                sub_14405b4b0(v17);
+                sub_14405b4b0(v17, 255);
                 goto continue_b52;
             }
         L_b15:
@@ -246,7 +246,7 @@ void sub_141e17d40(struct s_141e17d40_0 *a1)
             }
             if ((uint32_t)v11 != -1) {
                 v17 = v6 + ((uint64_t)(uint32_t)v11 << 4) + 8;
-                sub_14405b4b0(v17);
+                sub_14405b4b0(v17, 255);
                 goto continue_b52;
             }
         L_b15:

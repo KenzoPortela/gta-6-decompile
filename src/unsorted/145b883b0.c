@@ -40,7 +40,7 @@ int32_t sub_145b883b0(struct s_145b883b0_0 *a1, struct s_145b883b0_1 *a2)
         *(v256_u *)&local_98[32] = v256(0, 0, 0, 0);
         *(v256_u *)local_98 = v256(0, 0, 0, 0);
         local_a4 = 128;
-        if ((uint32_t)((fn_t)*(uint64_u *)&g_146793cf8)(v1, local_98, &local_a4)   == 0) {
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_146793cf8))(v1, local_98, &local_a4)   == 0) {
             sub_145b884d0(local_a0, local_98);
             v6 = *(uint16_u *)&local_a0[4];
             if (v6 == 0) {

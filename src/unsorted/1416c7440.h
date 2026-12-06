@@ -31,10 +31,10 @@ struct s_1400016d0_33;
 struct s_140579ad0_0;
 struct s_14041bc50_35;
 
-uint64_t sub_1416c7440(struct s_1416c7440_0 *a1);
+void sub_1416c7440(struct s_1416c7440_0 *a1);
 void sub_1416c77b0(struct s_1416c77b0_0 *a1);
 void sub_1416c77e0(struct s_1416c77e0_0 *a1);
-uint64_t sub_1416c7810(struct s_1416c7c30_1 *a1, uint32_t a2, void *a3);
+void sub_1416c7810(struct s_1416c7c30_1 *a1, uint32_t a2, void *a3);
 uint64_t sub_1416c7c30(struct s_1416c7c30_0 *a1, struct s_1416c7c30_1 *a2, uint32_t a3);
 int8_t sub_1416c7f20(struct s_1416c7f20_0 *a1);
 int8_t sub_1416c81b0(struct s_1416c81b0_0 *a1, struct s_140e2c7d0_0 *a2);

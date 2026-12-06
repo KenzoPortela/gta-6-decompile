@@ -13,7 +13,7 @@ void sub_14044dc50(struct s_14044dc50_0 *a1)
         v3 = (void *)a1 + 144;
         VCALL(v1, 9)(v1, v3, v2);
         v4 = (void *)a1->f0x18_64;
-        a1->f0x88_32 = (uint32_t)VCALL(v4, 10)(v4, v3, v2);
+        a1->f0x88_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 10))(v4, v3, v2);
     }
     return;
 }

@@ -15,20 +15,20 @@ void sub_145a69210(struct s_145a69210_0 *a1)
     uint32_t local_14;
 
     sub_141cfc800(&local_14);
-    if (sub_140c80c30(((struct s_140669d40_32 *)(a1->f0x78_64)), local_14) != 0) {
+    if (sub_140c80c30(a1->f0x78_64, local_14) != 0) {
         return;
     }
     sub_14105b9c0(a1);
     v1 = (struct class_1461aa390 *)sub_144f97130(80);
     ((struct class_1461aa390 *)(v1))->ctor();
     v1->f0x38_32 = 0xeac849ad;
-    sub_14105bb00(((struct s_140669d40_32 *)(a1->f0x78_64)), ((struct class_1461aa0e0 *)(v1))); return;
+    sub_14105bb00(a1->f0x78_64, v1); return;
 }
 
 struct class_1461aa390 *class_1461aa390::ctor()
 {
     ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)this))->ctor();
-    this->vt = ((struct class_1461aa390_vtbl *)((void *)&g_1461aa390));
+    this->vt = (void *)&g_1461aa390;
     this->f0x8_64 = (uint64_t)&g_1461aa428;
     this->f0x10_64 = (uint64_t)&g_1461aa438;
     this->f0x18_64 = (uint64_t)&g_1461aa448;

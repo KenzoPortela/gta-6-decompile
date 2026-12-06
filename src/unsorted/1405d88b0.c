@@ -103,12 +103,11 @@ uint64_t class_1463cbb20__vf7(struct class_1463cbb20 *self)
         v9 = v22->f0x110_32;
         v10 = v2->f0x444_32;
         v23 = v22->f0x119_8;
+        v24 = v23;
         if ((v23 & 0x10) != 0) {
             v11 = 0;
         } else {
-            if (v22->f0x116_8 != 0) {
-                v24 = v23;
-            } else {
+            if (v22->f0x116_8 == 0) {
                 v24 = v23 | v22->f0x11a_8;
             }
             if ((v24 & 8) != 0) {

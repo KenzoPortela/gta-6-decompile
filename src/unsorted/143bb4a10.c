@@ -52,7 +52,7 @@ void sub_143bb4a10(struct s_143bb4a10_0 *a1, struct s_1414029f0_2 *a2)
         v7 = *(uint32_u *)&g_14a9ad830;
         *(uint32_u *)&local_478[8] = f32_to_i32_trunc(v6 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v3 & 0x7fff)) + v4;
         *(uint32_u *)&local_478[4] = f32_to_i32_trunc((float)(int32_t)(*(uint32_u *)&g_14a9ad834 - v7) * 3.0517578e-5f * (float)(int32_t)((uint32_t)v5 & 0x7fff)) + v7;
-        sub_1452a2590(local_438);
+        sub_1452a2590(local_438, (uint8_t)v7, (uint8_t)v5);
         *(uint32_u *)&local_438[144] = *(uint32_u *)&g_14a9ad844;
         sub_145224ba0(local_438, a2, 0);
         sub_140ba5e90(local_298, 0, 100, local_478, local_438, 1, 0);

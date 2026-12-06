@@ -57,7 +57,7 @@ extern const uint8_t g_14647d680[];
 
 void sub_140e107d0(struct s_140e107d0_0 *a1);
 void sub_140e10850(struct s_140e10850_0 *a1);
-uint128_t sub_140e10c00(void *a1, uint32_t a2);
+void sub_140e10c00(void *a1, uint32_t a2);
 __regs_t sub_140e10c50(struct s_140e10c50_0 *a1, struct s_140e10c50_1 *a2);
 
 #ifdef __cplusplus

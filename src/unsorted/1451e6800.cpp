@@ -6,11 +6,11 @@
 #include "unsorted/144e46cc0.h"
 #include "unsorted/144f136d0.h"
 
-void class_1465e9e50::vf29(void *a2, void *a3)
+uint64_t class_1465e9e50::vf29(void *a2, void *a3)
 {
     uint32_t v1;
-    uint64_t v2;
-    uint128_t v3, v4, v5, v6, v7, v8, v9, v10;
+    uint64_t v2, v5;
+    uint128_t v3, v4, v6, v7, v8, v9, v10, v11;
     uint128_t local_c8;
     uint128_t local_b8;
     uint128_t local_98;
@@ -26,25 +26,25 @@ void class_1465e9e50::vf29(void *a2, void *a3)
     if (v2 != (uint64_t)sub_144e0a940) {
         ((fn_t)v2)(this, &local_b8, 0);
     } else {
-        sub_144e0a940(((struct class_1465e9810 *)(this)), ((struct s_140003c30_33 *)(&local_b8)), 0);
+        sub_144e0a940(this, &local_b8, 0);
     }
     v3 = local_b8;
     local_98 = local_c8;
     local_88 = v3;
     sub_1451e6930(&local_68, &local_88, &local_98);
     v4 = local_68;
-    sub_144e47a20(((struct class_1465e9810 *)(this)), local_58, v1);
-    v5 = *(uint128_t *)local_58;
-    v6 = v_shuffle32x4(v5, v5, 1, 2, 4, 7);
-    v7 = v_fneg32x4(v_shuffle32x4(v5, v5, 2, 0, 5, 7));
-    v8 = v_fmuladd32x4(v7, v_shuffle32x4(v4, v4, 1, 2, 4, 7), v_fmul32x4(v6, v_shuffle32x4(v4, v4, 2, 0, 5, 7)));
-    v9 = v_fadd32x4(v8, v8);
-    v10 = *(uint32_u *)&local_58[12];
-    *(uint128_t *)a3 = v_fadd32x4(v_fmuladd32x4(v9, v_shuffle32x4(v10, v10, 0, 0, 0, 0), v_fadd32x4(v4, *(uint128_u *)&local_58[16])), v_fmuladd32x4(v7, v_shuffle32x4(v9, v9, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v9, v9, 2, 0, 5, 7), v6)));
-    return;
+    v5 = sub_144e47a20(this, local_58, v1);
+    v6 = *(uint128_t *)local_58;
+    v7 = v_shuffle32x4(v6, v6, 1, 2, 4, 7);
+    v8 = v_fneg32x4(v_shuffle32x4(v6, v6, 2, 0, 5, 7));
+    v9 = v_fmuladd32x4(v8, v_shuffle32x4(v4, v4, 1, 2, 4, 7), v_fmul32x4(v7, v_shuffle32x4(v4, v4, 2, 0, 5, 7)));
+    v10 = v_fadd32x4(v9, v9);
+    v11 = *(uint32_u *)&local_58[12];
+    *(uint128_t *)a3 = v_fadd32x4(v_fmuladd32x4(v10, v_shuffle32x4(v11, v11, 0, 0, 0, 0), v_fadd32x4(v4, *(uint128_u *)&local_58[16])), v_fmuladd32x4(v8, v_shuffle32x4(v10, v10, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v10, v10, 2, 0, 5, 7), v7)));
+    return v5;
 }
 
-uint128_t sub_1451e6930(void *a1, void *a2, void *a3)
+void sub_1451e6930(void *a1, void *a2, void *a3)
 {
     uint128_t v1;
     uint128_t local_28;
@@ -53,5 +53,6 @@ uint128_t sub_1451e6930(void *a1, void *a2, void *a3)
     v1 = v_fmul32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), *(uint128_u *)a2);
     local_28 = *(uint128_t *)a3;
     local_18 = v1;
-    return sub_144f15840(a1, &local_18, &local_28);
+    sub_144f15840(a1, &local_18, &local_28);
+    return;
 }

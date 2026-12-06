@@ -20,6 +20,6 @@ void sub_140a90550(void *a1, struct class_14652a450 *a2)
         ((struct class_14652a450 *)(a2))->sub_143b451d0();
     }
     *(ptr_u *)&local_448[40] = a2;
-    sub_141fc53a0(((struct class_146307100 *)(local_448)), a1);
+    sub_141fc53a0(local_448, a1);
     return;
 }

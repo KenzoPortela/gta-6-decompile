@@ -30,15 +30,15 @@ struct class_14659e650 *sub_14238aa60(void)
     return *(ptr_u *)&g_1468780a0;
 }
 
-void sub_14238aa70(void)
+struct s_1459f5cc0_0 *sub_14238aa70(void)
 {
     struct s_1459f5cc0_0 *v1;
 
-    v1 = (struct s_1459f5cc0_0 *)sub_144d9c160(12);
+    v1 = (struct s_1459f5cc0_0 *)sub_144d9c160(12, 4);
     if (v1 != NULL) {
         sub_1459f5cc0(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_14238aaa0(uint64_t a1, struct s_1459f5cc0_0 *a2)
@@ -74,9 +74,9 @@ uint64_t sub_14238ab20(uint64_t a1, uint32_t a2)
     return *(uint32_u *)&g_14999ac0c == a2 ? (uint64_t)&g_146886920 : 0;
 }
 
-void class_1461c3820__vf6(void)
+struct class_14659e650 *class_1461c3820__vf6(void)
 {
-    return;
+    return *(ptr_u *)&g_146877e68;
 }
 
 uint64_t sub_14238ab50(uint64_t a1, uint32_t a2)
@@ -294,9 +294,9 @@ uint64_t sub_14238b070(uint64_t a1, uint32_t a2)
     return *(uint32_u *)&g_14999ac0c == a2 ? (uint64_t)&g_146886874 : 0;
 }
 
-void class_1461c3170__vf6(void)
+struct class_14659e650 *class_1461c3170__vf6(void)
 {
-    return;
+    return *(ptr_u *)&g_146877450;
 }
 
 uint64_t sub_14238b0a0(uint64_t a1, uint32_t a2)
@@ -414,15 +414,15 @@ struct class_14659e650 *sub_14238b340(void)
     return *(ptr_u *)&g_146876f60;
 }
 
-void sub_14238b350(void)
+struct s_14238b410_0 *sub_14238b350(void)
 {
     struct s_14238b410_0 *v1;
 
-    v1 = (struct s_14238b410_0 *)sub_144d9c160(40);
+    v1 = (struct s_14238b410_0 *)sub_144d9c160(40, 4);
     if (v1 != NULL) {
         sub_14238b410(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_14238b380(uint64_t a1, struct s_14238b410_0 *a2)
@@ -496,15 +496,15 @@ struct class_14659e650 *sub_14238b4e0(void)
     return *(ptr_u *)&g_14691bd00;
 }
 
-void sub_14238b4f0(void)
+struct s_145b1f800_0 *sub_14238b4f0(void)
 {
     struct s_145b1f800_0 *v1;
 
-    v1 = (struct s_145b1f800_0 *)sub_144d9c160(16);
+    v1 = (struct s_145b1f800_0 *)sub_144d9c160(16, 8);
     if (v1 != NULL) {
         sub_145b1f800(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_14238b520(uint64_t a1, struct s_145b1f800_0 *a2)

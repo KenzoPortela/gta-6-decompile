@@ -14,7 +14,8 @@ int8_t class_146522ee0::vf32(uint32_t a2, void *a3)
     uint32_t v2, v4;
     struct s_14206e280_32 *v3;
     uint64_t v5, v6;
-    uint8_t v7;
+    bool v7;
+    uint8_t v8;
 
     if (a3 == NULL) {
         v1 = 0xffffffff;
@@ -42,10 +43,11 @@ int8_t class_146522ee0::vf32(uint32_t a2, void *a3)
     } else {
         v6 = 0;
     }
+    v7 = v1 == 426;
     if (v1 > 425) {
-        v7 = (uint8_t)v6 ^ 1;
-        if (((v1 == 426) & v7) == 0) {
-            rax = (v6 & 0xffffffffffffff00) | v7;
+        v8 = (uint8_t)v6 ^ 1;
+        if ((v7 & v8) == 0) {
+            rax = (v6 & 0xffffffffffffff00) | v8;
             return 1;
         }
     }

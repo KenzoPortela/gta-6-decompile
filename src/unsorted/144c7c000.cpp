@@ -3,14 +3,18 @@
 #include "unsorted/144c7c000.h"
 #include "unsorted/144c7bf40.h"
 
-void class_14670fdd0::vf7()
+int32_t class_14670fdd0::vf7()
 {
-    uint32_t v1;
+    uint32_t v1, v2, v3;
 
     v1 = this->f0x90_32;
     this->f0x90_32 = v1 | 0x101;
-    if (*(uint8_t *)(this->f0x8_64 + 56) == 1) {
-        this->f0x90_32 = v1 | 0x4040101;
+    if (*(uint8_t *)(this->f0x8_64 + 56) != 1) {
+        v2 = v1;
+    } else {
+        v3 = v1 | 0x4040101;
+        this->f0x90_32 = v3;
+        v2 = v3;
     }
-    return;
+    return v2;
 }

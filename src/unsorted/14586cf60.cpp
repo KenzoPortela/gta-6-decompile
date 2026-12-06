@@ -25,12 +25,12 @@ uint64_t sub_14586cf60(void)
     uint64_t local_28;
     uint64_t local_20;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146d78070));
+    v1 = *(ptr_u *)&g_146d78070;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146d78070)), ((uint64_t)(sub_1458178e0)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_145a68990)), ((uint64_t)(sub_142647210)), ((uint64_t)(sub_140c10490)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146d78070, sub_1458178e0);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_145a68990, sub_142647210, sub_140c10490);
         *(uint64_u *)&g_1468d6f5d = sub_14586d030();
-        sub_141293be0(&g_1468d6f9d, (uint32_t)sub_140115aa0(((void *)("SOMEONE_CALL_911")), 0));
+        sub_141293be0(&g_1468d6f9d, (uint32_t)sub_140115aa0("SOMEONE_CALL_911", 0));
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_140e46fe0());
         ((struct class_14659e650 *)(v1))->sub_1410424f0(1);
         local_20 = 0;

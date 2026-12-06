@@ -3,7 +3,7 @@
 #include "unsorted/145ecdd00.h"
 #include "unsorted/1403032c0.h"
 
-int32_t sub_145ecdd00(struct s_145ecdd00_0 *a1, void *a2, void *a3, void *a4)
+void sub_145ecdd00(struct s_145ecdd00_0 *a1, void *a2, void *a3, void *a4)
 {
     float v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16;
 
@@ -31,5 +31,5 @@ int32_t sub_145ecdd00(struct s_145ecdd00_0 *a1, void *a2, void *a3, void *a4)
         *(float_u *)a3 = v16 * (f32_fma(v7, v2, v10 + v14) + (f32_fma(-v8, v1, -v12) - v15));
         *(float_u *)a4 = v16 * (f32_fma(v5, v8, v13) + v15 + f32_fma(-v7, v6, -(v11 + v14)));
     }
-    return 0;
+    return;
 }

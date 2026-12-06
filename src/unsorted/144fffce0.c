@@ -93,8 +93,7 @@ void sub_144ffff70(struct s_144ffff70_0 *a1, uint32_t a2, uint64_t a3)
     uint16_t v2;
 
     v1 = a1->f0x28_64 + (uint64_t)a2 * 72 + 62;
-    v2 = *(uint16_u *)v1;
-    *(uint16_u *)v1 = v2 - 1;
+    v2 = atomic_add16(v1, 0xffff);
     if (v2 == 1) {
         sub_144ffff90(a1, a2, a3); return;
     }
@@ -107,8 +106,7 @@ void sub_144ffff90(struct s_144ffff90_0 *a1, uint32_t a2, uint64_t a3)
     uint16_t v2;
 
     v1 = a1->f0x28_64 + (uint64_t)a2 * 72 + 64;
-    v2 = *(uint16_u *)v1;
-    *(uint16_u *)v1 = v2 - 1;
+    v2 = atomic_add16(v1, 0xffff);
     if (v2 == 1) {
         sub_144ffffb0(a1, a2, a3); return;
     }
@@ -155,8 +153,7 @@ void sub_144ffffb0(struct s_144ffffb0_0 *a1, uint32_t a2, uint64_t a3)
         do {
             v7 = *(uint16_u *)(*(uint64_u *)(v1 + 48) + (v6 << 1));
             v8 = a1->f0x28_64 + v7 * 72 + 56;
-            v9 = *(uint16_u *)v8;
-            *(uint16_u *)v8 = v9 - 1;
+            v9 = atomic_add16(v8, 0xffff);
             if (v9 == 1) {
                 sub_14256fe80(a1, v7, v4);
             }

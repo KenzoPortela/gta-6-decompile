@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1408c6090.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/1400554e0.h"
 #include "unsorted/1400f0e10.h"
 #include "unsorted/1412dc950.h"
@@ -32,7 +32,7 @@ int32_t sub_1408c6090(struct s_1408c6090_0 *a1)
 int32_t sub_1408c6110(uint32_t a1, struct s_1451a42b0_0 *a2)
 {
     uint64_t rax;
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a1 == 0) {
         return (rax & 0xffffffffffffff00) | 1;
@@ -41,9 +41,10 @@ int32_t sub_1408c6110(uint32_t a1, struct s_1451a42b0_0 *a2)
     for (;;) {
         v2 = sub_1451a42b0(a2);
         if ((uint8_t)v2 == 0) break;
-        if (v1 == 0) break;
+        v3 = v1 - 8;
         a2 = (void *)a2 + 8;
-        v1 = v1 - 8;
+        if (v1 == 0) break;
+        v1 = v3;
     }
     return v2;
 }
@@ -51,7 +52,7 @@ int32_t sub_1408c6110(uint32_t a1, struct s_1451a42b0_0 *a2)
 int32_t sub_1408c6160(uint32_t a1, struct s_14526ac60_0 *a2)
 {
     uint64_t rax;
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a1 == 0) {
         return (rax & 0xffffffffffffff00) | 1;
@@ -60,9 +61,10 @@ int32_t sub_1408c6160(uint32_t a1, struct s_14526ac60_0 *a2)
     for (;;) {
         v2 = sub_14526ac60(a2);
         if ((uint8_t)v2 == 0) break;
-        if (v1 == 0) break;
+        v3 = v1 - 16;
         a2 = (void *)a2 + 16;
-        v1 = v1 - 16;
+        if (v1 == 0) break;
+        v1 = v3;
     }
     return v2;
 }
@@ -70,7 +72,7 @@ int32_t sub_1408c6160(uint32_t a1, struct s_14526ac60_0 *a2)
 int32_t sub_1408c61b0(uint32_t a1, struct s_1412dc950_0 *a2)
 {
     uint64_t rax;
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a1 == 0) {
         return (rax & 0xffffffffffffff00) | 1;
@@ -79,9 +81,10 @@ int32_t sub_1408c61b0(uint32_t a1, struct s_1412dc950_0 *a2)
     for (;;) {
         v2 = sub_1412dc950(a2);
         if ((uint8_t)v2 == 0) break;
-        if (v1 == 0) break;
+        v3 = v1 - 8;
         a2 = (void *)a2 + 8;
-        v1 = v1 - 8;
+        if (v1 == 0) break;
+        v1 = v3;
     }
     return v2;
 }
@@ -89,7 +92,7 @@ int32_t sub_1408c61b0(uint32_t a1, struct s_1412dc950_0 *a2)
 int32_t sub_1408c6200(uint32_t a1, struct s_142badd80_0 *a2)
 {
     uint64_t rax;
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a1 == 0) {
         return (rax & 0xffffffffffffff00) | 1;
@@ -98,9 +101,10 @@ int32_t sub_1408c6200(uint32_t a1, struct s_142badd80_0 *a2)
     for (;;) {
         v2 = sub_142badd80(a2);
         if ((uint8_t)v2 == 0) break;
-        if (v1 == 0) break;
+        v3 = v1 - 8;
         a2 = (void *)a2 + 8;
-        v1 = v1 - 8;
+        if (v1 == 0) break;
+        v1 = v3;
     }
     return v2;
 }
@@ -108,7 +112,7 @@ int32_t sub_1408c6200(uint32_t a1, struct s_142badd80_0 *a2)
 int32_t sub_1408c6250(uint32_t a1, struct s_14526aca0_0 *a2)
 {
     uint64_t rax;
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a1 == 0) {
         return (rax & 0xffffffffffffff00) | 1;
@@ -117,9 +121,10 @@ int32_t sub_1408c6250(uint32_t a1, struct s_14526aca0_0 *a2)
     for (;;) {
         v2 = sub_14526aca0(a2);
         if ((uint8_t)v2 == 0) break;
-        if (v1 == 0) break;
+        v3 = v1 - 16;
         a2 = (void *)a2 + 16;
-        v1 = v1 - 16;
+        if (v1 == 0) break;
+        v1 = v3;
     }
     return v2;
 }
@@ -127,7 +132,7 @@ int32_t sub_1408c6250(uint32_t a1, struct s_14526aca0_0 *a2)
 int32_t sub_1408c62a0(uint32_t a1, struct s_141c71b90_0 *a2)
 {
     uint64_t rax;
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a1 == 0) {
         return (rax & 0xffffffffffffff00) | 1;
@@ -136,9 +141,10 @@ int32_t sub_1408c62a0(uint32_t a1, struct s_141c71b90_0 *a2)
     for (;;) {
         v2 = sub_141c71b90(a2);
         if ((uint8_t)v2 == 0) break;
-        if (v1 == 0) break;
+        v3 = v1 - 8;
         a2 = (void *)a2 + 8;
-        v1 = v1 - 8;
+        if (v1 == 0) break;
+        v1 = v3;
     }
     return v2;
 }

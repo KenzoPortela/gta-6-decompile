@@ -5,10 +5,10 @@
 #include "unsorted/1422cdfa0.h"
 #include "unsorted/144dda0f0.h"
 
-void sub_141f6a650(struct s_141f6a650_0 *a1)
+int8_t sub_141f6a650(struct s_141f6a650_0 *a1)
 {
     if (a1->f0xc_32 == -1) {
-        sub_1422cdfa0(a1); return;
+        return sub_1422cdfa0(a1);
     }
-    sub_144dda230(a1); return;
+    return sub_144dda230(a1);
 }

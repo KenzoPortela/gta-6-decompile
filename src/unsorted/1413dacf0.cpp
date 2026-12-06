@@ -14,6 +14,6 @@ struct class_146675550 *class_146675550::vf0(uint32_t a2)
 
 void class_146675550::ctor()
 {
-    this->vt = ((struct class_146675550_vtbl *)((void *)&g_146675550));
+    this->vt = (void *)&g_146675550;
     return;
 }

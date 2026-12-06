@@ -10,32 +10,35 @@
 __regs_t sub_1455b7a10(struct s_1455b7a10_0 *a1)
 {
     uint64_t rax;
-    float v1, v2, v4, v6;
-    uint128_t v3;
-    uint64_t v5;
+    float v1, v3, v6, v8;
+    bool v2, v4;
+    uint128_t v5;
+    uint64_t v7;
 
     v1 = a1->f0x8bc_f32;
-    if (v1 == 0.0f) {
+    v2 = f32_unordered(v1, 0.0f);
+    if (!f32_lessgreater(v1, 0.0f) && !v2) {
         return __regs(  rax,   0);
     }
-    v2 = a1->f0x8b4_f32;
-    if (v2 == 1.0f) {
+    v3 = a1->f0x8b4_f32;
+    v4 = f32_unordered(v3, 1.0f);
+    if (!f32_lessgreater(v3, 1.0f) && !v4) {
         return __tailcall(sub_142d7b890(a1));
     }
     if ((a1->f0x4ac_32 & 0xf) != 3) {
         rax = (uint64_t)a1;
-        v3 = (uint128_t)as_u32(v2);
+        v5 = (uint128_t)as_u32(v3);
     } else {
         if (*(uint8_t *)(a1->f0x28_64 + 342) == 1) {
-            v4 = a1->f0x8b0_f32 + *(float_u *)&g_14abbef4c;
-            a1->f0x8b0_f32 = v4;
-            v5 = sub_14061b860(2, 2);
-            v6 = v4 / (v1 + 1e-6f);
-            a1->f0x8b4_32 = (uint32_t)((fn_t)v5)(~(uint128_t)(uint32_t)-(int32_t)(v6 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v6)), 0, 32), 2, 0.0);
+            v6 = a1->f0x8b0_f32 + *(float_u *)&g_14abbef4c;
+            a1->f0x8b0_f32 = v6;
+            v7 = sub_14061b860(2, 2);
+            v8 = v6 / (v1 + 1e-6f);
+            a1->f0x8b4_32 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v7))(~(uint128_t)(uint32_t)-(int32_t)(v8 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v8)), 0, 32), 2, 0.0);
             return __tailcall(sub_1405dfaf0(*(uint64_u *)(a1->f0x28_64 + 32)));
         }
         rax = (uint64_t)a1;
-        v3 = (uint128_t)as_u32(v2);
+        v5 = (uint128_t)as_u32(v3);
     }
-    return __regs(  rax,   v3);
+    return __regs(  rax,   v5);
 }

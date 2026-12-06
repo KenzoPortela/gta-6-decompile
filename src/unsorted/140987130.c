@@ -3,10 +3,10 @@
 #include "unsorted/140987130.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140006c10.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/140073030.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/140456d50.h"
 #include "unsorted/140456de0.h"
 #include "unsorted/14146d650.h"
@@ -123,10 +123,10 @@ L_b13:
             if (v16 >= 0) {
                 v17 = *(ptr_u *)((void *)v15 + ((int64_t)v16 << 3) + 32);
                 if (v17 != NULL) {
-                    if ((uint8_t)VCALL(v17, 58)(v17, v4)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v17, 58))(v17, v4)   != 0) {
                         return;
                     }
-                    if ((uint8_t)VCALL(v17, 57)(v17)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v17, 57))(v17)   != 0) {
                         return;
                     }
                 }
@@ -153,7 +153,7 @@ L_b13:
             if (v22 >= 0) {
                 v23 = *(ptr_u *)((void *)v21 + ((int64_t)v22 << 3) + 32);
                 if (v23 != NULL) {
-                    if ((uint8_t)VCALL(v23, 58)(v23, v4)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v23, 58))(v23, v4)   != 0) {
                         return;
                     }
                 }
@@ -171,7 +171,7 @@ L_b13:
         if (v25 >= 0) {
             v26 = *(ptr_u *)((void *)v24 + ((int64_t)v25 << 3) + 32);
             if (v26 != NULL) {
-                if ((uint8_t)VCALL(v26, 57)(v26, v4)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v26, 57))(v26, v4)   != 0) {
                     return;
                 }
             }

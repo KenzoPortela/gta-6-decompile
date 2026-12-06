@@ -32,8 +32,8 @@ struct s_1404306f0_1;
 #define s_144ff22e0_0 class_14633ce90
 struct class_14633ce90;
 
-void sub_1404306e0(struct s_1404306f0_0 *a1, struct s_1404306f0_1 *a2);
-void sub_1404306f0(struct s_1404306f0_0 *a1, struct s_1404306f0_1 *a2);
+uint64_t sub_1404306e0(struct s_1404306f0_0 *a1, struct s_1404306f0_1 *a2);
+struct class_1466768c0 *sub_1404306f0(struct s_1404306f0_0 *a1, struct s_1404306f0_1 *a2);
 void sub_1404307d0(struct class_1466768c0 *a1, struct s_144ff22e0_0 *a2, uint64_t a3, void *a4, uint64_t a5, uint32_t a6);
 
 #ifdef __cplusplus

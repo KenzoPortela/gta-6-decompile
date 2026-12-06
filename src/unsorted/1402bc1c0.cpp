@@ -6,6 +6,6 @@ int32_t class_1461dda40::vf4()
 {
     uint32_t v1;
 
-    v1 = (uint32_t)this->vt->vf2__purecall(this)   << 1;
+    v1 = ((uint32_t (*)(FD_ANYARGS))this->vt->vf2__purecall)(this)   << 1;
     return v1;
 }

@@ -18,9 +18,9 @@ int8_t sub_1408319a0(struct s_1408319a0_0 *a1)
     if (a1->f0xa0_32 != 0 && a1->f0x98_64 != 0 && a1->f0x60_32 == 0) {
         return 0;
     }
-    if (__builtin_expect(!!(v1 == 3), 1)) {
+    if (v1 == 3) {
         v3 = a1->f0x44_32;
-        if (__builtin_expect(!!(v3 == 0), 1)) {
+        if (v3 == 0) {
             return v2;
         }
         v4 = (void *)a1->f0x48_64;
@@ -28,7 +28,7 @@ int8_t sub_1408319a0(struct s_1408319a0_0 *a1)
         do {
             v6 = *(uint64_u *)(v4 + (v5 << 3)) == 0;
             v2 = v6;
-            if (__builtin_expect(!!(!v6), 1)) {
+            if (!v6) {
                 return v2;
             }
             v5 = v5 + 1;

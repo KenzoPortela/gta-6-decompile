@@ -33,21 +33,25 @@ void sub_14001ae10(struct s_14001ae10_0 *a1)
     return;
 }
 
-void sub_14001aec0(struct s_14001aef0_0 *a1)
+int32_t sub_14001aec0(struct s_14001aef0_0 *a1)
 {
-    if ((uint8_t)sub_144df8330(a1, 1) == 0) {
-        return;
+    uint64_t v1;
+
+    v1 = sub_144df8330(a1, 1);
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
-    sub_14001aef0(a1); return;
+    return ((int32_t (*)(FD_ANYARGS))sub_14001aef0)(a1, 1);
 }
 
-void sub_14001aef0(struct s_14001aef0_0 *a1)
+int32_t sub_14001aef0(struct s_14001aef0_0 *a1)
 {
+    uint64_t v1;
     uint128_t local_28;
 
-    sub_144daa460(((struct class_146696f80 *)(a1->f0x20_64 + 16)), &local_28, *(uint32_u *)(((char *)((void *)a1)) + (uint64_t)(a1->f0x3b74_32 - 1) * 48 + 0x3b80));
+    v1 = sub_144daa460(((struct class_146696f80 *)(a1->f0x20_64 + 16)), &local_28, *(uint32_u *)(((char *)((void *)a1)) + (uint64_t)(a1->f0x3b74_32 - 1) * 48 + 0x3b80));
     *(uint128_t *)(((char *)((void *)a1)) + 0x5f60) = local_28;
-    return;
+    return v1;
 }
 
 struct s_14001af40_1 *sub_14001af40(struct s_14001af40_0 *a1, struct s_14001af40_1 *a2, uint32_t a3)

@@ -11,7 +11,7 @@ uint64_t sub_14221af30(struct s_14221af30_0 *a1, uint64_t a2)
     if (v1 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v1, 25)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 25))(v1)   == 0) {
         v1 = (void *)a1->f0x20_64;
         v2 = *(ptr_u *)v1;
     } else {

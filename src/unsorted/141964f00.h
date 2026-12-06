@@ -76,7 +76,7 @@ void sub_1419651d0(struct s_1419651d0_0 *a1);
 void sub_141965470(struct s_141965470_0 *a1);
 void sub_1419655d0(struct s_141965660_0 *a1);
 void sub_141965660(struct s_141965660_0 *a1);
-uint128_t sub_141965aa0(struct s_141965aa0_0 *a1);
+void sub_141965aa0(struct s_141965aa0_0 *a1);
 void sub_141965b70(struct s_141965b70_0 *a1);
 void sub_141965bf0(struct s_141965bf0_0 *a1);
 void sub_141965c60(struct s_141965c80_0 *a1);

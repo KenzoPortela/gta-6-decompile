@@ -28,13 +28,13 @@ struct s_140003c30_33;
 
 extern uint64_t g_146b15c98;
 
-void sub_1433450b0(void);
+struct s_1433453d0_0 *sub_1433450b0(void);
 void sub_1433450e0(uint64_t a1, struct s_1433453d0_0 *a2);
 void sub_1433450f0(uint64_t a1, struct s_1433450f0_1 *a2);
 void sub_1433452c0(struct s_1433452c0_0 *a1);
 struct s_1433453d0_0 *sub_1433453d0(struct s_1433453d0_0 *a1);
 struct class_14659e650 *sub_143345400(void);
-void sub_143345410(void);
+struct s_143345480_0 *sub_143345410(void);
 void sub_143345440(uint64_t a1, struct s_143345480_0 *a2);
 void sub_143345450(uint64_t a1, struct s_143345450_1 *a2);
 struct s_143345480_0 *sub_143345480(struct s_143345480_0 *a1);

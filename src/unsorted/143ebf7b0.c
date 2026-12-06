@@ -21,7 +21,7 @@ void *sub_143ebf7b0(void *a1, ...)
     return a1;
 }
 
-void sub_143ebf7f0(struct s_143ebf7f0_0 *a1)
+uint64_t sub_143ebf7f0(struct s_143ebf7f0_0 *a1)
 {
     struct s_143ebf7f0_32 *v1;
     void *v2, *v5;
@@ -32,8 +32,7 @@ void sub_143ebf7f0(struct s_143ebf7f0_0 *a1)
     sub_143ebf7b0(local_198, __noarg, (void *)a1 + 14, a1->f0x0_64 + 24);
     v1 = *(ptr_u *)&g_1498f8558;
     if (v1 == NULL) {
-        sub_144d9dab0(&g_1498f8610);
-        return;
+        return sub_144d9dab0(&g_1498f8610);
     }
     v2 = (void *)a1->f0x0_64;
     do {
@@ -49,11 +48,9 @@ void sub_143ebf7f0(struct s_143ebf7f0_0 *a1)
             ((fn_t)v4)(v3, v5, local_198);
         }
         sub_140004b40(&g_1498f8610);
-        sub_144d9dab0(&g_1498f8610);
-        return;
+        return sub_144d9dab0(&g_1498f8610);
     continue_143ebf83c:
         v1 = (struct s_143ebf7f0_32 *)v1->f0x118_64;
     } while (v1 != NULL);
-    sub_144d9dab0(&g_1498f8610);
-    return;
+    return sub_144d9dab0(&g_1498f8610);
 }

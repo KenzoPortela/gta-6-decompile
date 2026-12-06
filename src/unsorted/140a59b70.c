@@ -160,7 +160,7 @@ struct s_140a59b70_0 *sub_140a59b70(struct s_140a59b70_0 *a1, struct s_140a59b70
                 sub_1455db994();
                 v36 = v30->f0x12ea_16;
                 v37 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-                v30->f0x12ea_16 = v36 + 1;
+                v30->f0x12ea_16 = (uint64_t)v36 + 1;
                 a1->f0xc_32 = v36;
                 if (v37 != 0) {
                     v38 = v36;

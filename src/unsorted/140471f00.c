@@ -8,7 +8,7 @@
 void sub_140471f00(struct s_140471f00_0 *a1)
 {
     uint64_t v1;
-    void *v2;
+    void *v2, *v3;
     uint8_t local_230[264];
     uint8_t local_128[258];
 
@@ -27,7 +27,8 @@ void sub_140471f00(struct s_140471f00_0 *a1)
     *(v256_u *)&local_128[226] = v256(0, 0, 0, 0);
     v2 = (void *)(v1 & 0xfffffffffffffff0);
     sub_145298f80(local_128, v2);
+    v3 = (void *)a1 + 16;
     memcpy(local_230, local_128, 264);
-    sub_145298fe0((void *)a1 + 16, *(uint32_u *)(v2 + 156), local_230);
+    sub_145298fe0(v3, *(uint32_u *)(v2 + 156), local_230);
     return;
 }

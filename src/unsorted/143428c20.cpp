@@ -14,7 +14,7 @@ void class_1465f6400::sub_143428c20()
     struct s_143428c20_32 *v1;
     struct s_143428c20_33 *v2;
 
-    v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
+    v1 = *(ptr_u *)&g_14abb6918;
     v2 = (struct s_143428c20_33 *)sub_144db7b80(*(uint32_u *)(v1->f0x0_64 + (this->f0xf4_32 & 0x1ffff) * v1->f0x8_32 + 156));
     if (v2 == NULL || (v2->f0x14_8 & 4) != 0) {
         this->sub_1410ebc30(); return;

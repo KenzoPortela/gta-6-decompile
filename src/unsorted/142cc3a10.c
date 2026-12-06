@@ -4,8 +4,8 @@
 #include "unsorted/140001000.h"
 #include "unsorted/14003aff0.h"
 #include "unsorted/140066af0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1400fba90.h"
-#include "unsorted/1401774e0.h"
 #include "unsorted/1408e7310.h"
 #include "unsorted/140d11850.h"
 #include "unsorted/142037c40.h"
@@ -42,7 +42,10 @@ void class_146366820__vf19(uint64_t a1, struct s_142cc3a10_1 *a2)
     v2 = *(ptr_u *)&g_14abb6918;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((~v4 & v2->f0x30_32) != 0 || (v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+    if ((~v4 & v2->f0x30_32) != 0) {
+        return;
+    }
+    if ((v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
         return;
     }
     v5 = (void *)v2->f0x0_64;
@@ -77,7 +80,8 @@ void class_146366820__vf19(uint64_t a1, struct s_142cc3a10_1 *a2)
         return;
     }
     v15 = 0;
-    while ((uint32_t)*(uint16_u *)((void *)v13 + (v15 << 2) + 850) << 16 != 0x16e0000) {
+    for (;;) {
+        if ((uint32_t)*(uint16_u *)((void *)v13 + (v15 << 2) + 850) << 16 == 0x16e0000) break;
         v15 = v15 + 1;
         if ((uint64_t)v14 == v15) {
             return;

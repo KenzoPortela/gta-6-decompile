@@ -5,13 +5,13 @@
 #include "unsorted/1403311d0.h"
 #include "unsorted/144fdeec0.h"
 
-void class_1463d1320__vf3(uint64_t a1, void *a2)
+struct s_140331b00_0 *class_1463d1320__vf3(uint64_t a1, void *a2)
 {
     struct s_140331b00_0 *v1;
 
     v1 = (struct s_140331b00_0 *)sub_144fdeec0(a2);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_140331b00(v1); return;
+    return ((struct class_1462e6510 * (*)(FD_ANYARGS))sub_140331b00)(v1);
 }

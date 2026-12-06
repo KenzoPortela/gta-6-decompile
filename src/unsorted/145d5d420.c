@@ -26,9 +26,9 @@ void sub_145d5d420(void)
     uint128_t xmm8;
     uint128_t xmm7;
     uint128_t xmm6;
-    uint32_t v1, v5;
-    uint64_t v2, v3;
-    uint16_t v4;
+    uint32_t v1, v6;
+    uint64_t v2, v3, v4;
+    uint16_t v5;
     uint8_t local_498[8];
     uint8_t local_490[472];
     uint8_t local_2b8[256];
@@ -77,8 +77,9 @@ void sub_145d5d420(void)
     *(uint64_u *)&g_14876fb00 = sub_140b5afd0(local_1b8, *(uint16_u *)&local_1b8[128], 0, 0);
     v1 = *(uint32_u *)&g_14876faf0;
     v2 = *(uint16_u *)&local_1b8[134] * v1;
+    v3 = (v2 + 15) & 0xfffffffffffffff0;
     __chkstk();
-    v3 = (uint64_t)local_498 - ((v2 + 15) & 0xfffffffffffffff0);
+    v4 = (uint64_t)local_498 - v3;
     *(v256_u *)local_2b8 = v256(0, 0, 0, 0);
     *(v256_u *)&local_2b8[224] = v256(0, 0, 0, 0);
     *(v256_u *)&local_2b8[192] = v256(0, 0, 0, 0);
@@ -87,7 +88,7 @@ void sub_145d5d420(void)
     *(v256_u *)&local_2b8[96] = v256(0, 0, 0, 0);
     *(v256_u *)&local_2b8[64] = v256(0, 0, 0, 0);
     *(v256_u *)&local_2b8[32] = v256(0, 0, 0, 0);
-    *(uint64_u *)local_2b8 = v3;
+    *(uint64_u *)local_2b8 = v4;
     sub_1411bf390(local_490, local_1b8, v1, local_2b8);
     *(uint64_u *)local_e8 = 0x3f0000003f000000;
     *(uint64_u *)&local_e8[8] = 0x3f800000bf000000;
@@ -191,14 +192,14 @@ void sub_145d5d420(void)
     *(uint64_u *)local_e8 = 0xbf000000bf000000;
     *(uint64_u *)&local_e8[8] = 0x3f8000003f000000;
     sub_1411bdee0(local_490, 33, local_e8);
-    v4 = *(uint16_u *)&local_1b8[134];
-    v5 = *(uint32_u *)&g_14876faf0;
-    *(uint64_u *)local_e8 = v3;
+    v5 = *(uint16_u *)&local_1b8[134];
+    v6 = *(uint32_u *)&g_14876faf0;
+    *(uint64_u *)local_e8 = v4;
     *(uint64_u *)&local_e8[8] = v2;
     *(uint128_u *)&local_e8[16] = 0;
     *(uint64_u *)&local_e8[29] = 0;
-    *(uint8_t *)(v3 - 8) = 0;
-    *(uint32_u *)(v3 - 16) = 1;
-    *(uint64_u *)&g_14876faf8 = sub_1411bf2e0(v5, v4, 0, local_e8, __unset(stack_28), __unset(stack_30));
+    *(uint8_t *)(v4 - 8) = 0;
+    *(uint32_u *)(v4 - 16) = 1;
+    *(uint64_u *)&g_14876faf8 = sub_1411bf2e0(v6, v5, 0, local_e8, __unset(stack_28), __unset(stack_30));
     return;
 }

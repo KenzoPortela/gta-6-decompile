@@ -3,7 +3,7 @@
 #include "unsorted/140cacb50.h"
 #include "unsorted/1400548c0.h"
 
-void sub_140cacb50(struct s_140cacb50_0 *a1)
+uint64_t sub_140cacb50(struct s_140cacb50_0 *a1)
 {
     struct s_140cacb50_32 *v1;
     uint64_t v2, v3, v4, v7, v8;
@@ -22,7 +22,7 @@ void sub_140cacb50(struct s_140cacb50_0 *a1)
     a1->f0x18_64 = (uint64_t)local_38;
     if (v1 == NULL) {
         a1->f0x18_64 = v2;
-        return;
+        return (uint64_t)v1;
     }
     do {
         v3 = v1->f0x0_64;
@@ -53,7 +53,8 @@ void sub_140cacb50(struct s_140cacb50_0 *a1)
             *(ptr_u *)&local_38[8] = v1;
         }
     } while ((uint64_t)v1 != *(uint64_u *)&local_38[24]);
-    v2 = *(uint64_u *)a1->f0x18_64;
+    v1 = (struct s_140cacb50_32 *)a1->f0x18_64;
+    v2 = v1->f0x0_64;
     a1->f0x18_64 = v2;
-    return;
+    return (uint64_t)v1;
 }

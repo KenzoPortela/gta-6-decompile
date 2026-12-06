@@ -36,7 +36,7 @@ extern "C" {
 #define s_1406cff70_32 s_1402af490_56
 #define s_1406d1100_0 s_1406d0010_0
 #define s_1406d0010_32 s_140001440_32
-#define s_1406d0010_33 s_140096f50_198
+#define s_1406d0010_33 s_140096f50_193
 #define s_1406d0010_34 s_140001440_32
 #define s_1406d0010_35 s_14005b270_35
 #define s_1406d0010_36 s_140001440_32
@@ -268,10 +268,10 @@ void sub_1406ce680(struct s_1406ce680_0 *a1, uint128_t a2);
 void sub_1406ce820(struct s_1406ce820_0 *a1, float a2, float a3);
 void sub_1406ce830(struct s_1406ce830_0 *a1, uint128_t a2, float a3);
 void sub_1406ce860(struct s_1406ce8b0_0 *a1, uint128_t a2);
-uint128_t sub_1406ce8b0(struct s_1406ce8b0_0 *a1, uint128_t a2);
+void sub_1406ce8b0(struct s_1406ce8b0_0 *a1, uint128_t a2);
 void sub_1406ce920(struct s_1406ce920_0 *a1);
 void sub_1406ce9d0(struct s_1406ce9d0_0 *a1);
-float sub_1406cea90(struct s_1406cea90_0 *a1, uint128_t a2);
+void sub_1406cea90(struct s_1406cea90_0 *a1, uint128_t a2);
 int32_t sub_1406ceb60(uint32_t a1);
 int8_t sub_1406ceba0(struct s_1406ceba0_0 *a1, uint128_t a2);
 void sub_1406cec40(struct s_1406cec40_0 *a1, float a2);
@@ -283,8 +283,8 @@ void sub_1406cf160(struct s_1406cf160_0 *a1, float a2);
 void sub_1406cf560(uint64_t a1);
 void *sub_1406cf5a0(uint64_t a1);
 __regs_t sub_1406cf5d0(uint32_t a1, uint32_t a2, float a3, uint128_t a4, uint32_t a5);
-void sub_1406cf720(struct s_1406cf720_0 *a1, uint128_t a2, float a3, float a4, uint32_t a5);
-uint128_t sub_1406cf950(struct s_1406cf950_0 *a1, float a2, uint128_t a3);
+uint64_t sub_1406cf720(struct s_1406cf720_0 *a1, uint128_t a2, float a3, float a4, uint32_t a5);
+void sub_1406cf950(struct s_1406cf950_0 *a1, float a2, uint128_t a3);
 void sub_1406cfa60(struct s_1406cfa60_0 *a1, float a2);
 void sub_1406cfc50(struct s_1406cfc50_0 *a1, struct s_1406cfc50_1 *a2);
 uint64_t sub_1406cfe30(uint32_t a1);
@@ -297,7 +297,7 @@ int32_t sub_1406d1100(struct s_1406d1100_0 *a1);
 int8_t sub_1406d1200(struct s_144da3250_0 *a1);
 int8_t sub_1406d1230(struct s_144da3250_0 *a1);
 int8_t sub_1406d1260(struct s_1406d1260_0 *a1, uint32_t a2);
-__regs_t sub_1406d12d0(uint128_t a1, uint32_t a2, uint64_t a3);
+__regs_t sub_1406d12d0(uint128_t a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

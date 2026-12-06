@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142974740.h"
-#include "unsorted/140551300.h"
+#include "unsorted/1409cc560.h"
 #include "unsorted/141162450.h"
 #include "unsorted/144d9a260.h"
 
@@ -48,7 +48,7 @@ void sub_142974740(struct s_142974740_0 *a1, uint32_t a2)
             v6 = v7;
         }
         *(uint64_u *)v5 = v6->f0x10_64;
-        sub_144d9c130(v6);
+        sub_144d9c130(v6, 24);
         a1->f0x60_32 = a1->f0x60_32 - 1;
         break;
     continue_14297476d:

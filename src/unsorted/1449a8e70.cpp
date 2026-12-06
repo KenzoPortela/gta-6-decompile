@@ -27,11 +27,11 @@ void sub_1449a8e70(struct class_1466bf8f0 *a1)
     if (v1 == NULL) {
         return;
     }
-    v2 = ((char *)((void *)a1)) + 800;
-    if ((uint8_t)sub_143121490(((struct s_14000e2a0_36 *)(v2)), v1) != 0) {
+    v2 = (void *)a1 + 800;
+    if ((uint8_t)sub_143121490(v2, v1) != 0) {
         return;
     }
-    v3 = (uint32_t)sub_144eb6c10(((struct s_14000e2a0_36 *)(v2)));
+    v3 = (uint32_t)sub_144eb6c10(v2);
     v4 = v3 - 2;
     if (v4 > 31) {
         return;
@@ -45,10 +45,10 @@ void sub_1449a8e70(struct class_1466bf8f0 *a1)
     do {
         if ((uint8_t)sub_1454432a0(v7, &local_58, &local_48, local_50, 0) == 0) break;
         v9 = v8 + 1;
-        sub_14509a710(((struct s_14000e2a0_36 *)(v2)), (uint32_t)v8, ((void *)(local_58 + 20)));
+        sub_14509a710(v2, (uint32_t)v8, local_58 + 20);
         v8 = v9;
     } while (v9 != 35);
-    sub_140589610(((struct s_14000e2a0_36 *)(v2)), v5);
-    sub_1402f4cc0(((struct s_14000e2a0_36 *)(v2)), v5, 0);
+    sub_140589610(v2, v5);
+    sub_1402f4cc0(v2, v5, 0);
     return;
 }

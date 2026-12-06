@@ -4,7 +4,7 @@
 #include "unsorted/140093420.h"
 #include "unsorted/144fc99c0.h"
 
-void sub_141f678a0(void *a1, void *a2, uint64_t a3)
+void sub_141f678a0(void *a1, void *a2)
 {
     if (a1 == NULL) {
         return;

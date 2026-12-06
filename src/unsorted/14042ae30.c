@@ -4,7 +4,7 @@
 #include "unsorted/140019db0.h"
 #include "unsorted/1455af8e0.h"
 
-void sub_14042ae30(void)
+uint64_t sub_14042ae30(void)
 {
     uint64_t v1;
 
@@ -64,14 +64,14 @@ void sub_14042ae30(void)
     sub_14042b130(v1 + 0x1497e0540);
     sub_14042b130(v1 + 0x1497e0558);
     sub_14042b130(v1 + 0x1497e0570);
-    sub_14042b130(v1 + 0x1497e0588); return;
+    return sub_14042b130(v1 + 0x1497e0588);
 }
 
-void sub_14042b130(struct s_14042b130_0 *a1)
+struct s_14042b130_16 *sub_14042b130(struct s_14042b130_0 *a1)
 {
     uint128_t xmm4;
     uint32_t v1;
-    struct s_14042b130_32 *v2;
+    struct s_14042b130_16 *v2;
     struct s_1455af8e0_0 *v3;
     uint128_t v4, v9;
     uint64_t v5, v6, v11, v15, v16, v18, v20, v21;
@@ -80,14 +80,14 @@ void sub_14042b130(struct s_14042b130_0 *a1)
 
     v1 = a1->f0x4_32;
     if (v1 == 0) {
-        v2 = (struct s_14042b130_32 *)a1->f0x10_64;
+        v2 = (struct s_14042b130_16 *)a1->f0x10_64;
         if (v2 != NULL) {
             v3 = (struct s_1455af8e0_0 *)v2->f0x770_64;
             if (v3 != NULL) {
-                sub_1455af8e0(v3); return;
+                return sub_1455af8e0(v3);
             }
         }
-        return;
+        return v2;
     }
     v4 = v_eq32x4(xmm4, xmm4);
     v5 = (uint64_t)v1 * 48 - 48;
@@ -137,12 +137,12 @@ void sub_14042b130(struct s_14042b130_0 *a1)
         v11 = v11 + 8;
         v12 = v12 + 384;
     } while (v6 != v11);
-    v2 = (struct s_14042b130_32 *)a1->f0x10_64;
+    v2 = (struct s_14042b130_16 *)a1->f0x10_64;
     if (v2 != NULL) {
         v3 = (struct s_1455af8e0_0 *)v2->f0x770_64;
         if (v3 != NULL) {
-            sub_1455af8e0(v3); return;
+            return sub_1455af8e0(v3);
         }
     }
-    return;
+    return v2;
 }

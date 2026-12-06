@@ -4,8 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/140215840.h"
-#define s_14345ea50_0 s_1401774e0_36
-#define s_14345eb80_0 s_1401774e0_36
 #define s_14345e940_32 s_140001440_32
 #define s_14345eba0_32 s_14345e940_32
 #define s_14345e940_33 s_140568120_33
@@ -21,6 +19,8 @@ int32_t vf27(uint32_t a2, uint32_t a3); struct class_146407d10 * ctor(struct s_1
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146407d10) == 2936, "");
+#define s_14345ea50_0 class_1463ca1c0
+#define s_14345eb80_0 class_1463ca1c0
 #define s_14345f210_0 class_1463fa7c0
 #define s_14345e940_0 class_146407d10
 #define s_14345ea80_0 class_146407d10
@@ -42,7 +42,7 @@ extern uint8_t g_148763438;
 
 void sub_14345e940(struct class_146407d10 *a1);
 void sub_14345ea50(struct class_146407d10 *a1);
-uint128_t sub_14345ea80(struct class_146407d10 *a1);
+void sub_14345ea80(struct class_146407d10 *a1);
 void sub_14345eaa0(struct class_146407d10 *a1);
 void sub_14345eb80(struct class_1463fa7c0 *a1);
 void sub_14345eba0(struct class_146407d10 *a1);

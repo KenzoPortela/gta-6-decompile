@@ -309,6 +309,7 @@ int8_t sub_140dcd170(float a1)
 int8_t sub_140dcd180(struct s_140dcd180_0 *a1, uint32_t a2)
 {
     uint64_t v1, v2;
+    uint8_t v3;
 
     if (a1 == NULL) {
         return 0;
@@ -317,8 +318,9 @@ int8_t sub_140dcd180(struct s_140dcd180_0 *a1, uint32_t a2)
         v1 = sub_144ec34b0(a1->f0x9c_32);
         if (v1 != 0) {
             v2 = sub_144ec34a0(v1 + 48, 23);
+            v3 = 1;
             if ((uint32_t)v2 == 1) {
-                return 1;
+                return v3;
             }
         }
     }

@@ -9,7 +9,7 @@ __regs_t sub_140b1a130(struct s_1454817e0_0 *a1, uint128_t a2)
     struct s_140b1a170_0 *v1;
     uint128_t v2;
 
-    v1 = (struct s_140b1a170_0 *)((void * (*)(FD_ANYARGS))sub_1454817e0)(a1,   &v2);
+    v1 = (struct s_140b1a170_0 *)sub_1454817e0(a1,   &v2);
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   v2);
     }

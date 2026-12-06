@@ -59,7 +59,7 @@ __regs_t sub_1445502c0(struct s_1445502c0_0 *a1)
     if ((v12 & 2) != 0) {
         v8 = sub_144dd9c70(v13, 0x222368d4);
     } else {
-        v8 = ((void * (*)(FD_ANYARGS))sub_1452cd000)(v13, 0x222368d4,   &xmm0);
+        v8 = sub_1452cd000(v13, 0x222368d4,   &xmm0);
     }
     if (v8 == 0) {
         return __regs(  v8,   xmm0);

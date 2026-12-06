@@ -27,8 +27,8 @@ void sub_1451d8910(struct s_1451d8910_0 *a1)
                 a1->f0x14_32 = v5;
                 v4 = v5;
             }
-            if (v4 == 0) break;
             v3 = v3 + 48;
+            if (v4 == 0) break;
         }
     }
     if (a1->f0x10_32 > 8) {

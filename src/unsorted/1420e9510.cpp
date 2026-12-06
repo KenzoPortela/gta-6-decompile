@@ -13,8 +13,8 @@ int8_t class_146608270::vf4(struct s_14004dc20_0 *a2)
 {
     struct s_1420e9510_32 *v1;
     void *v2, *v6;
-    uint8_t v3, v8, v9, v10;
-    uint64_t v4, v7;
+    uint8_t v3, v9, v10, v11;
+    uint64_t v4, v7, v8, v12;
     uint16_t v5;
     uint8_t local_22;
     uint8_t local_21;
@@ -41,18 +41,20 @@ int8_t class_146608270::vf4(struct s_14004dc20_0 *a2)
         return 1;
     }
     v6 = (void *)this->f0x18_64;
-    v7 = 0;
-    v8 = 1;
+    v7 = (uint64_t)v5 - 1;
+    v8 = 0;
+    v9 = 1;
     for (;;) {
-        v9 = *(uint8_t *)(((char *)(v6)) + v7);
-        v10 = local_22;
-        v8 = v9 != v10;
-        if (v9 == v10) {
-            return v8;
+        v10 = *(uint8_t *)(v6 + v8);
+        v11 = local_22;
+        v9 = v10 != v11;
+        if (v10 == v11) {
+            return v9;
         }
-        if ((uint64_t)v5 - 1 == v7) {
-            return v8;
+        v12 = v8 + 1;
+        if (v7 == v8) {
+            return v9;
         }
-        v7 = v7 + 1;
+        v8 = v12;
     }
 }

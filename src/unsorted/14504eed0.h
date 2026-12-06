@@ -82,7 +82,7 @@ void *sub_14504f500(uint32_t a1);
 void *sub_14504f550(uint32_t a1);
 int32_t sub_14504f5a0(uint32_t a1, void *a2);
 void sub_14504f5d0(struct s_14504f5d0_0 *a1);
-void sub_14504f640(struct s_14504f640_0 *a1, uint64_t a2);
+void sub_14504f640(struct s_14504f640_0 *a1);
 void sub_14504f6b0(struct s_14504f6b0_0 *a1);
 void sub_14504f7b0(struct s_14504f7b0_0 *a1, struct s_14504fc60_0 *a2);
 float sub_14504fbd0(struct s_14504fbd0_0 *a1, void *a2, void *a3);

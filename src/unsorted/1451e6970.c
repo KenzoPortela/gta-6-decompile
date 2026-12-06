@@ -18,8 +18,7 @@ void sub_1451e6970(void)
     v1 = *(ptr_u *)&g_1499ab828;
     v2 = v1->f0xc_32;
     for (;;) {
-        v3 = *(uint32_u *)&g_1499ab7c8;
-        *(uint32_u *)&g_1499ab7c8 = v3 + 1;
+        v3 = atomic_add32((uint64_t)&g_1499ab7c8, 1);
         if (v3 >= v2) break;
         v4 = v3 & 0x1ffff;
         v5 = (void *)v1->f0x0_64;

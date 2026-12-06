@@ -9,13 +9,13 @@
 
 struct class_14669ae90 *class_14669ae90::vf2(uint32_t a2)
 {
-    this->vt = ((struct class_14669ae90_vtbl *)((void *)&g_14669ae90));
+    this->vt = (void *)&g_14669ae90;
     this->f0x20_64 = 8;
     if (a2 != 0) {
-        if ((uint8_t)sub_144eca830(((struct s_140435860_1 *)(&g_149fee338)), ((uint64_t)(this))) == 0) {
-            sub_140093420(sub_144fc99c0(0, 0), ((uint64_t)(this)));
+        if ((uint8_t)sub_144eca830(&g_149fee338, this) == 0) {
+            sub_140093420(sub_144fc99c0(0, 0), this);
         } else {
-            sub_144eca860(((struct s_14033ded0_1 *)(&g_149fee338)), this);
+            sub_144eca860(&g_149fee338, this);
         }
     }
     return this;

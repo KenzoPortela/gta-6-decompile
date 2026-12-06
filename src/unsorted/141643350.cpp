@@ -12,14 +12,14 @@
 #include "unsorted/145793d10.h"
 #include "unsorted/1457c21e0.h"
 
-int32_t class_146330ab0::vf27(uint32_t a2, uint64_t a3, uint64_t a4)
+int32_t class_146330ab0::vf27(uint64_t a2, uint64_t a3, uint64_t a4)
 {
     uint32_t v1;
 
     if ((int32_t)a2 >= 0) {
-        if (a2 == 1) {
+        if ((uint32_t)a2 == 1) {
             if ((uint32_t)a3 == 1) {
-                sub_141643510(this, __noarg, a3, a4);
+                sub_141643510(this, a2, a3, a4);
                 return 0;
             }
             if ((uint32_t)a3 == 2) {
@@ -32,10 +32,10 @@ int32_t class_146330ab0::vf27(uint32_t a2, uint64_t a3, uint64_t a4)
             sub_145793d10(this);
             return 0;
         }
-        if (a2 > 7) {
+        if ((uint32_t)a2 > 7) {
             return 1;
         }
-        switch ((uint64_t)a2) {
+        switch ((uint64_t)(uint32_t)a2) {
         case 0:
             if ((uint32_t)a3 == 2) {
                 v1 = 0;
@@ -43,7 +43,7 @@ int32_t class_146330ab0::vf27(uint32_t a2, uint64_t a3, uint64_t a4)
                 return v1;
             }
             if ((uint32_t)a3 == 1) {
-                sub_145793c20(((struct class_14666a240 *)(this)));
+                sub_145793c20(this);
                 return 0;
             }
             if ((uint32_t)a3 != 0) {
@@ -65,7 +65,7 @@ int32_t class_146330ab0::vf27(uint32_t a2, uint64_t a3, uint64_t a4)
             if ((uint32_t)a3 != 0) {
                 return 0;
             }
-            sub_142b510c0(this, ((struct s_14003d350_38 *)(this->f0x10_64)));
+            sub_142b510c0(this, this->f0x10_64);
             return 0;
         case 3:
             if ((uint32_t)a3 == 2) {
@@ -88,7 +88,7 @@ int32_t class_146330ab0::vf27(uint32_t a2, uint64_t a3, uint64_t a4)
                 return v1;
             }
             if ((uint32_t)a3 == 1) {
-                sub_142b513a0(this, __noarg, a3, ((uint64_t)(&g_1467526dc)));
+                sub_142b513a0(this, a2, a3, &g_1467526dc);
                 return 0;
             }
             if ((uint32_t)a3 != 0) {
@@ -147,7 +147,7 @@ void sub_141643510(struct class_146330ab0 *a1, uint64_t a2, uint64_t a3, uint64_
     struct s_141643510_32 *v1;
     uint32_t local_c;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(a1)));
+    sub_144ecf9d0(a1);
     v1 = (struct s_141643510_32 *)a1->f0x238_64;
     if (v1 != NULL && (v1->f0x40_8 & 2) != 0) {
         sub_142b51ef0(a1, v1->f0x10_32, v1->f0x14_32);
@@ -156,7 +156,7 @@ void sub_141643510(struct class_146330ab0 *a1, uint64_t a2, uint64_t a3, uint64_
     }
     if (a1->f0xd4_f32 > 0.35f) {
         local_c = 1;
-        if ((uint8_t)sub_141643590(((struct class_1463fa7c0 *)(a1)), &local_c, a3, a4) != 0) {
+        if ((uint8_t)sub_141643590(a1, &local_c, a3, a4) != 0) {
             ((struct class_14666a240 *)((struct class_14666a240 *)a1))->vf132(local_c);
         }
     }

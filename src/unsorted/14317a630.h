@@ -199,7 +199,7 @@ extern const uint8_t g_1463cf400[];
 extern uint8_t g_146abacc8[];
 extern uint64_t g_146d86f10;
 
-void class_1466936a0__vf1(uint64_t a1, uint64_t a2, uint32_t a3);
+struct class_1463cf400 *class_1466936a0__vf1(uint64_t a1, uint64_t a2, uint32_t a3);
 uint64_t class_1463cf400__vf1(void);
 uint64_t sub_14317ade0(struct class_1463cf400 *a1, struct s_14317ade0_1 *a2);
 void sub_14317b1b0(struct class_1463cf400 *a1);

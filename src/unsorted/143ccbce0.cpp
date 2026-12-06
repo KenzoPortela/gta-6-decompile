@@ -3,7 +3,7 @@
 #include "unsorted/143ccbce0.h"
 #include "unsorted/1402e3f20.h"
 
-void class_14653f3f0::vf4()
+int8_t class_14653f3f0::vf4()
 {
-    return;
+    return this->f0x2c_32 == 2;
 }

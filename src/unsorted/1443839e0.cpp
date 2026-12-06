@@ -3,13 +3,13 @@
 #include "unsorted/1443839e0.h"
 #include "unsorted/14001b330.h"
 
-void class_1465e69a0::vf16()
+uint64_t class_1465e69a0::vf16()
 {
     void *v1;
 
     v1 = (void *)this->f0x20_64;
     if (v1 == NULL) {
-        return;
+        return 0;
     }
-    VCALL(v1, 16)(v1); return;
+    return VCALL(v1, 16)(v1);
 }

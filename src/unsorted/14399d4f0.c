@@ -62,7 +62,7 @@ uint64_t sub_14399d4f0(struct s_14399d4f0_0 *a1)
     if (v3 != NULL) {
         v3 = (struct s_14399d4f0_33 *)sub_144ffa120(v3, v9);
         if (v20 != NULL && v3 != NULL) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_1404a8fb0)(v19, v20, v3);
+            return sub_1404a8fb0(v19, v20, v3);
         }
     }
     return (uint64_t)v3;

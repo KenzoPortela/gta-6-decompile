@@ -31,7 +31,7 @@ int32_t sub_1450703d0(struct s_1450703d0_0 *a1, void *a2, uint32_t a3)
             *(uint32_u *)a2 = 0xffffffff;
             return v1;
         }
-        sub_1401a7830((void *)v4 + 416, a3);
+        sub_1401a7830((void *)v4 + 416, a3, 0);
         v5 = v4->f0x1a0_32;
         if (v5 == 0) {
             v1 = 1;

@@ -34,7 +34,7 @@ void sub_140fb20b0(void *a1, void *a2)
         v4 = *(uint32_u *)(a1 + (v3 << 2) + 40);
         if ((v4 & 0x3f8000) == 0x128000) break;
         v3 = v3 + 1;
-        if (__builtin_expect(!!(v1 == v3), 1)) {
+        if (v1 == v3) {
             v2 = 0;
             *(uint64_u *)a2 = v2;
             return;

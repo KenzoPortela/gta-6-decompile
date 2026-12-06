@@ -97,7 +97,7 @@ struct s_14458ade0_1;
 struct s_14458ade0_34;
 struct s_140285ff0_0;
 
-int8_t sub_14458ad40(struct s_14458ad40_0 *a1, uint32_t a2);
+void sub_14458ad40(struct s_14458ad40_0 *a1, uint32_t a2);
 int8_t sub_14458ad90(struct s_14458ad90_0 *a1, uint32_t a2);
 int8_t sub_14458ade0(struct s_14458ade0_0 *a1, struct s_14458ade0_1 *a2);
 uint64_t sub_14458b060(struct s_14458b060_0 *a1);

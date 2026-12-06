@@ -13,7 +13,7 @@ extern "C" {
 #define s_145b5ec10_32 s_140001440_32
 #define s_145b5ec10_33 s_140049ac0_32
 #define s_145b5ec10_34 s_14004a9e0_33
-#define s_145b5ec10_38 s_144d91030_32
+#define s_145b5ec10_38 s_144d91030_16
 #define s_145b5ef50_0 s_1400095e0_32
 #define s_1456eda40_0 s_140003fc0_0
 
@@ -55,8 +55,8 @@ struct s_140b21070_33;
 void sub_145b5eb70(struct s_145b5eb70_0 *a1);
 void sub_145b5ebd0(struct class_1465a8b10 *a1, struct s_145b5ebd0_1 *a2);
 void sub_145b5ec10(struct s_145b5ec10_0 *a1);
-void *sub_145b5ee70(struct s_145b5ee70_0 *a1, void *a2, struct s_145b5ee70_2 *a3);
-void *sub_145b5ef50(struct s_145b5ef50_0 *a1, void *a2, struct s_145b5ef50_2 *a3);
+void sub_145b5ee70(struct s_145b5ee70_0 *a1, void *a2, struct s_145b5ee70_2 *a3);
+void sub_145b5ef50(struct s_145b5ef50_0 *a1, void *a2, struct s_145b5ef50_2 *a3);
 
 #ifdef __cplusplus
 }

@@ -4,7 +4,7 @@
 #include "unsorted/144f1fbc0.h"
 #include "unsorted/144f1fc30.h"
 
-int32_t sub_141d3e860(struct s_141d3e860_0 *a1)
+void sub_141d3e860(struct s_141d3e860_0 *a1)
 {
     void *v1, *v3;
     uint64_t v2;
@@ -21,5 +21,5 @@ int32_t sub_141d3e860(struct s_141d3e860_0 *a1)
         v2 = v2 + 8;
         v3 = v3 + 64;
     } while (v2 != 0);
-    return 0;
+    return;
 }

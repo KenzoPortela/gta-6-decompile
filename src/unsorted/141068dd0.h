@@ -123,7 +123,6 @@ int8_t sub_1410695f0(void *a1, uint8_t a2, float a3, float a4);
 int32_t sub_1410696d0(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4);
 int32_t sub_1410697d0(struct s_1410697d0_0 *a1, struct s_1410697d0_1 *a2, uint32_t a3);
 int32_t sub_141069f30(struct s_1410a9b90_0 *a1);
-void class_1466e56b8__dtor(struct class_1466e56b8 *self);
 void sub_14106a0d0(struct s_14106a0d0_0 *a1);
 void sub_14106a2e0(struct class_1466e56c0 *a1, uint32_t a2, struct s_1410a9e60_3 *a3, void *a4, uint64_t a5, uint8_t a6);
 

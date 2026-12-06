@@ -13,10 +13,11 @@
 int32_t sub_141fd6f30(uint32_t a1, void *a2, struct s_140fbd490_1 *a3)
 {
     struct s_141fd6f30_32 *v1;
-    uint32_t v2, v7, v8, v11;
-    uint64_t v3, v4, v5, v6;
-    struct s_141fd6f30_33 *v9;
-    struct s_140fbd490_0 *v10;
+    uint32_t v2, v8, v9, v12;
+    uint64_t v3, v5, v6, v7;
+    void *v4;
+    struct s_141fd6f30_33 *v10;
+    struct s_140fbd490_0 *v11;
 
     v1 = (struct s_141fd6f30_32 *)sub_144eb3780(a1);
     if (v1 == NULL) {
@@ -24,24 +25,25 @@ int32_t sub_141fd6f30(uint32_t a1, void *a2, struct s_140fbd490_1 *a3)
     }
     v2 = (uint32_t)sub_144db6280(v1->f0x8_64);
     v3 = *(uint64_u *)&g_14ab7ef38;
-    v4 = (uint64_t)(uint32_t)v3 * 0x5cdcfaa7 + (v3 >> 32);
-    *(uint64_u *)&g_14ab7ef38 = v4;
-    v5 = ((uint32_t)v4 & 0x7fffffff) % v2;
-    v6 = 0;
-    v7 = v2;
+    v4 = (void *)v1 + 64;
+    v5 = (uint64_t)(uint32_t)v3 * 0x5cdcfaa7 + (v3 >> 32);
+    *(uint64_u *)&g_14ab7ef38 = v5;
+    v6 = ((uint32_t)v5 & 0x7fffffff) % v2;
+    v7 = 0;
+    v8 = v2;
     do {
-        v8 = (uint32_t)(v6 + v5) % v2;
-        v9 = (struct s_141fd6f30_33 *)sub_144db6390((void *)v1 + 64, v8);
-        if (((v9 == a2) | (v9 == NULL)) != 0) goto continue_b3;
-        v10 = (struct s_140fbd490_0 *)sub_144dd30d0(v9->f0x9c_32);
-        if (v10 == NULL) goto continue_b3;
-        v11 = (uint32_t)sub_140fbd490(v10, a3) - 75;
-        if (v11 <= 4) {
-            return *(uint32_u *)(g_1466e58e8 + ((uint64_t)v11 << 2));
+        v9 = (uint32_t)(v7 + v6) % v2;
+        v10 = (struct s_141fd6f30_33 *)sub_144db6390(v4, v9);
+        if (((v10 == a2) | (v10 == NULL)) != 0) goto continue_b3;
+        v11 = (struct s_140fbd490_0 *)sub_144dd30d0(v10->f0x9c_32);
+        if (v11 == NULL) goto continue_b3;
+        v12 = (uint32_t)sub_140fbd490(v11, a3) - 75;
+        if (v12 <= 4) {
+            return *(uint32_u *)(g_1466e58e8 + ((uint64_t)v12 << 2));
         }
     continue_b3:
-        v6 = (uint32_t)v6 + 1;
-        v7 = v7 - 1;
-    } while (v7 != 0);
+        v7 = (uint32_t)v7 + 1;
+        v8 = v8 - 1;
+    } while (v8 != 0);
     return 0;
 }

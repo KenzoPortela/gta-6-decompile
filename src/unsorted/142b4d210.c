@@ -16,7 +16,7 @@ int32_t sub_142b4d210(struct s_142b4d210_0 *a1, struct s_142b4d210_1 *a2)
     if (!(((uint32_t)28 >> (a1->f0x30_32 & 0x1f)) & 1)) {
         return 0;
     }
-    v1 = sub_144efd450(a1->f0x9c_32);
+    v1 = sub_144efd450(a1->f0x9c_32, 28);
     if (v1 == 0) {
         return 0;
     }

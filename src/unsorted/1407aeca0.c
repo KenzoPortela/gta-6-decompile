@@ -10,7 +10,7 @@ void *sub_1407aeca0(uint32_t a1, uint32_t a2, uint32_t a3)
     struct s_1407aeca0_32 *v5;
     void *v6;
 
-    if (__builtin_expect(!!(a2 != 0), 0)) {
+    if (a2 != 0) {
         if (a2 != 1) {
             if (a2 != 2) {
                 return NULL;
@@ -62,7 +62,7 @@ void *sub_1407aeca0(uint32_t a1, uint32_t a2, uint32_t a3)
         v6 = NULL;
     } else {
         v7 = *(uint32_u *)&g_149e58530;
-        if (__builtin_expect(!!(v7 == 0), 0)) {
+        if (v7 == 0) {
             return NULL;
         }
         v5 = *(ptr_u *)(*(uint64_u *)&g_149e58528 + ((uint64_t)(a1 % v7) << 3));

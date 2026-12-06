@@ -6,10 +6,10 @@
 #include "unsorted/1401ad1e0.h"
 #include "unsorted/1405df4f0.h"
 
-void class_146528580::vf24(uint8_t a2)
+int32_t class_146528580::vf24(uint8_t a2)
 {
     if (a2 != 0) {
-        sub_1405df4f0(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14a02dfb8 + 1088) + 56))), this); return;
+        return sub_1405df4f0(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14a02dfb8 + 1088) + 56))), this);
     }
-    sub_1405df4f0(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 424))), this); return;
+    return sub_1405df4f0(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 424))), this);
 }

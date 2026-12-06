@@ -21,7 +21,7 @@ int32_t sub_142368ff0(struct s_1401331f0_1 *a1, struct s_142368ff0_1 *a2)
     v1 = (rdi & 0xffffffffffffff00) | 1;
     v2 = (void *)sub_1452a8db0(a1, a2, 1);
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 17)(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 17))(v2)   != 0) {
             return 0;
         }
     }

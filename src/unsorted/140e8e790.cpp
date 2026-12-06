@@ -13,7 +13,7 @@ void class_1466ccae0::vf4()
     if (v1 > -1) {
         v2 = (int64_t)v1 * 320;
         *(uint32_u *)(g_14a030b94 + v2) = *(uint32_u *)(g_14a030bb0 + v2);
-        sub_140cf2580(((struct s_140cf2580_0 *)(((char *)((void *)&g_14a030ba8)) + v2)));
+        sub_140cf2580((void *)&g_14a030ba8 + v2, 80);
         *(uint32_u *)(g_14a030b98 + v2) = 0;
         this->f0x10c_32 = 0xffffffff;
     }

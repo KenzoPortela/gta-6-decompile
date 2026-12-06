@@ -62,7 +62,7 @@ void sub_1411a7720(struct s_1411a7720_0 *a1, struct s_1411a7720_1 *a2, uint64_t 
             v19 = v_ftosi_rtz32x4(v_shuffle32x4(v18, v18, 1, 2, 6, 7));
             *(uint64_u *)&local_b8[112] = v_truncsats32to16x4(v_ftosi_rtz32x4(v_shuffle32x4(v_fround_rdn32x4(v_fmax_x86_32x4(v_fmin_x86_32x4(v_fmul32x4(v_fsub32x4(v_fmin_x86_32x4(v11, v12), v13), v17), u128(0x46fffe0046fffe00, 0x46fffe0046fffe00)), u128(0xc7000000c7000000, 0xc7000000c7000000))), v18, 0, 1, 2, 4)));
             *(uint32_u *)&local_b8[120] = v_shuffle16x8(v19, v19, 0, 2, 2, 3, 4, 5, 6, 7);
-            sub_1452586f0(a2->f0x50_64, a2->f0x58_32, local_b8);
+            sub_1452586f0(a2->f0x50_64, a2->f0x58_32, local_b8, 148);
             return;
         case 2:
             return;
@@ -88,7 +88,7 @@ void sub_1411a7720(struct s_1411a7720_0 *a1, struct s_1411a7720_1 *a2, uint64_t 
             v29 = v_ftosi_rtz32x4(v_shuffle32x4(v28, v28, 1, 2, 6, 7));
             *(uint64_u *)&local_b8[128] = v_truncsats32to16x4(v_ftosi_rtz32x4(v_shuffle32x4(v_fround_rdn32x4(v_fmax_x86_32x4(v_fmin_x86_32x4(v_fmul32x4(v_fsub32x4(v_fmin_x86_32x4(v21, v20), v_fadd32x4(v22, v26)), v27), u128(0x46fffe0046fffe00, 0x46fffe0046fffe00)), u128(0xc7000000c7000000, 0xc7000000c7000000))), v28, 0, 1, 2, 4)));
             *(uint32_u *)&local_b8[136] = v_shuffle16x8(v29, v29, 0, 2, 2, 3, 4, 5, 6, 7);
-            sub_1451e4980(a2->f0x50_64, a2->f0x58_32, local_b8);
+            sub_1451e4980(a2->f0x50_64, a2->f0x58_32, local_b8, 148);
             return;
         case 4:
             v30 = a1->f0x44_32;

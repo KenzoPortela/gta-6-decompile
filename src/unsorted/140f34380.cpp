@@ -19,24 +19,25 @@
 
 int32_t class_146651560::vf168()
 {
-    uint32_t v1, v5;
+    uint32_t v1, v4;
     uint64_t v2, v6;
     uint8_t v3;
-    void *v4;
+    void *v5;
 
     v1 = *(uint32_u *)(this->f0x10_64 + 156);
     v2 = sub_144db7b40(v1);
     v3 = (uint8_t)v2 ^ 1;
-    v4 = (void *)sub_141223540(v1, 1);
-    if (v4 == NULL) {
-        v5 = ((uint64_t)(uint32_t)v2 & 0xffffffffffffff00) | v3;
-    } else if ((uint8_t)sub_140f343f0(((struct class_1462e6510 *)(this->f0x10_64))) != 0) {
-        v5 = 0;
-    } else {
-        v6 = sub_145450f20(v4, 3);
-        v5 = (v6 & 0xffffffffffffff00) | (((uint32_t)v6 != 0) | v3);
+    v4 = ((uint64_t)(uint32_t)v2 & 0xffffffffffffff00) | v3;
+    v5 = (void *)sub_141223540(v1, 1);
+    if (v5 != NULL) {
+        if ((uint8_t)sub_140f343f0(this->f0x10_64) != 0) {
+            v4 = 0;
+        } else {
+            v6 = sub_145450f20(v5, 3);
+            v4 = (v6 & 0xffffffffffffff00) | (((uint32_t)v6 != 0) | v3);
+        }
     }
-    return v5;
+    return v4;
 }
 
 int32_t sub_140f343f0(struct s_140f343f0_0 *a1)
@@ -56,12 +57,12 @@ int32_t sub_140f343f0(struct s_140f343f0_0 *a1)
     if (*(uint32_u *)&g_14abbef40 <= v1->f0x1a0_32) {
         return v2;
     }
-    v3 = ((uint64_t)(class_1462e6510__vf36((struct class_1462e6510 *)a1)));
+    v3 = class_1462e6510__vf36((struct class_1462e6510 *)a1);
     v4 = *(uint8_t *)(v3 + *(uint8_t *)&g_14a952378 + 192);
     if (v4 != 255) {
-        v5 = ((struct s_1406f96b0_32 *)(*(ptr_u *)(v3 + ((uint64_t)v4 << 3) + 16)));
+        v5 = *(ptr_u *)(v3 + ((uint64_t)v4 << 3) + 16);
         if (v5 != NULL) {
-            if ((uint8_t)sub_140f34460(((struct s_14521d610_0 *)(v5->f0x68_64))) != 0) {
+            if ((uint8_t)sub_140f34460(v5->f0x68_64) != 0) {
                 return v2;
             }
         }
@@ -81,6 +82,6 @@ int8_t sub_140f34460(struct s_14521d610_0 *a1)
     local_31 = 0;
     local_30 = (uint64_t)&local_31;
     *(ptr_u *)&local_28[24] = (void *)sub_140004380;
-    sub_14521d610(a1, ((struct s_140045f20_0 *)(local_28)));
+    sub_14521d610(a1, local_28);
     return local_31;
 }

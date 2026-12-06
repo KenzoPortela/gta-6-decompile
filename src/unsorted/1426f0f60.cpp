@@ -4,7 +4,7 @@
 #include "unsorted/14086fec0.h"
 #include "unsorted/1426f0e00.h"
 
-void class_14621d120::vf140()
+struct class_14621d120 *class_14621d120::vf140()
 {
     struct class_14621d120 *v1;
     uint8_t v2;
@@ -18,5 +18,5 @@ void class_14621d120::vf140()
         local_c = this->f0xb8_32;
         ((struct class_14621d120 *)(v1))->ctor(&local_c, v3, v2);
     }
-    return;
+    return v1;
 }

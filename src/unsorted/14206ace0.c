@@ -10,9 +10,9 @@
 void sub_14206ace0(struct s_14206ace0_0 *a1)
 {
     uint32_t v1;
-    uint64_t v2;
+    uint64_t v2, v4;
     uint128_t v3;
-    float v4;
+    float v5;
 
     if (a1->f0x8_64 < 16) {
         return;
@@ -25,11 +25,12 @@ void sub_14206ace0(struct s_14206ace0_0 *a1)
             return;
         }
     }
-    a1->f0x1d08_32 = (uint32_t)sub_144fd53c0();
+    v4 = sub_144fd53c0();
+    (void)(atomic_xchg32((uint64_t)&a1->f0x1d08_32, (uint32_t)v4));
     a1->f0x1a24_8 = 0;
-    v4 = a1->f0x1650_f32;
-    if (v4 > 0.0f) {
-        sub_14109b1c0(sub_145451dc0(a1), 88, 0, f32_to_i64_trunc(v4 * 1000.0f), 5);
+    v5 = a1->f0x1650_f32;
+    if (v5 > 0.0f) {
+        sub_14109b1c0(sub_145451dc0(a1), 88, 0, f32_to_i64_trunc(v5 * 1000.0f), 5);
     }
     return;
 }

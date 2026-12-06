@@ -17,10 +17,11 @@
 
 uint64_t sub_141971180(struct s_141971180_0 *a1, uint128_t a2, uint8_t a3)
 {
-    uint64_t v1, v3, v4, v6, v7;
-    float v2, v8, v9;
+    uint64_t v1, v3, v4, v7, v8;
+    float v2, v9, v10;
     bool v5;
-    uint128_t v10;
+    uint8_t v6;
+    uint128_t v11;
 
     v1 = sub_144df8430(a1) + 64;
     v2 = *(float_u *)v1;
@@ -34,13 +35,14 @@ uint64_t sub_141971180(struct s_141971180_0 *a1, uint128_t a2, uint8_t a3)
         if ((uint8_t)sub_144da28f0(*(uint32_u *)(v4 + 156)) != 0) {
             v5 = !(0.0f >= v2 + as_f32((uint32_t)a2));
             if (v5 || a1->f0xac_32 <= *(uint32_u *)&g_14abbef40) {
-                v6 = sub_140313300(0xdabab33f);
-                if (((a3 ^ 1) | v5) == 0) {
-                    if ((uint8_t)v6 == 0) {
+                v6 = (a3 ^ 1) | v5;
+                v7 = sub_140313300(0xdabab33f);
+                if (v6 == 0) {
+                    if ((uint8_t)v7 == 0) {
                         sub_140b2cb00(0xdabab33f, 0, 0, 1.0f, 0);
                         sub_140b2b210(0xdabab33f, 1.0f, 0);
                     }
-                } else if ((uint8_t)v6 != 0) {
+                } else if ((uint8_t)v7 != 0) {
                     if ((uint32_t)sub_142912670(0xdabab33f) == 0) {
                         sub_142910600(0xdabab33f, 0);
                     }
@@ -48,24 +50,24 @@ uint64_t sub_141971180(struct s_141971180_0 *a1, uint128_t a2, uint8_t a3)
             }
         }
     }
-    v7 = sub_1408dc3e0(sub_1405926e0(a1), a2, 0);
+    v8 = sub_1408dc3e0(sub_1405926e0(a1), a2, 0);
     if (0.0f > as_f32((uint32_t)a2)) {
-        v8 = a1->f0x70_f32;
+        v9 = a1->f0x70_f32;
         a1->f0x98_f32 = a1->f0x98_f32 - as_f32((uint32_t)a2);
-        if (!(v8 >= *(float_u *)v1)) {
-            return v7;
+        if (!(v9 >= *(float_u *)v1)) {
+            return v8;
         }
-        v7 = (v7 & 0xffffffffffffff00) | 1;
+        v8 = (v8 & 0xffffffffffffff00) | 1;
     } else {
-        v9 = *(float_u *)v1;
-        v7 = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_141971360)(a1,   &v10)).reg[0]);
-        if (!(v9 > as_f32((uint32_t)v10))) {
-            return v7;
+        v10 = *(float_u *)v1;
+        v8 = sub_141971360(a1,   &v11);
+        if (!(v10 > as_f32((uint32_t)v11))) {
+            return v8;
         }
-        v7 = 0;
+        v8 = 0;
     }
-    a1->f0x78_8 = v7;
-    return v7;
+    a1->f0x78_8 = v8;
+    return v8;
 }
 
 int8_t sub_141971320(uint64_t a1)

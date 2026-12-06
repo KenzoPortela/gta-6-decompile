@@ -27,7 +27,7 @@ void sub_1457c6f50(struct class_1466bf8f0 *a1, struct s_1457c6f50_1 *a2)
     *(uint32_u *)&local_158[88] = 0;
     *(uint8_t *)&local_158[100] = 0;
     *(uint128_t *)&local_158[112] = 0;
-    *(uint128_t *)&local_158[128] = *(uint128_t *)(((char *)((void *)a1)) + 384);
+    *(uint128_t *)&local_158[128] = *(uint128_t *)((void *)a1 + 384);
     *(uint128_t *)&local_158[144] = 0;
     *(uint8_t *)&local_158[160] = a1->f0x1a0_8;
     *(uint128_u *)&local_158[168] = 0;
@@ -41,7 +41,7 @@ void sub_1457c6f50(struct class_1466bf8f0 *a1, struct s_1457c6f50_1 *a2)
     *(uint32_u *)&local_158[240] = a1->f0x1f0_32;
     *(uint32_u *)&local_158[244] = a1->f0x1f4_32;
     *(uint128_t *)&local_158[256] = 0;
-    *(uint128_t *)&local_158[272] = *(uint128_t *)(((char *)((void *)a1)) + 528);
+    *(uint128_t *)&local_158[272] = *(uint128_t *)((void *)a1 + 528);
     *(uint128_t *)&local_158[288] = 0;
     *(uint8_t *)&local_158[304] = a1->f0x230_8;
     *(uint64_u *)&local_158[92] = 0;
@@ -49,7 +49,7 @@ void sub_1457c6f50(struct class_1466bf8f0 *a1, struct s_1457c6f50_1 *a2)
         sub_1449a7f30(a1, a2);
         v1 = sub_1449a7b90(a1, a2);
         if (as_f32((uint32_t)v1) >= 0.0f) {
-            sub_1453e5f00(((struct s_14184df20_33 *)(local_158)), v1);
+            sub_1453e5f00(local_158, v1);
         }
     } else {
         a1->f0x5a4_32 = 0x1ffff;
@@ -57,11 +57,11 @@ void sub_1457c6f50(struct class_1466bf8f0 *a1, struct s_1457c6f50_1 *a2)
         a1->f0x5c8_32 = 0x1ffff;
         a1->f0x5bc_32 = 0x1ffff;
     }
-    sub_14020d670(((struct s_1401774e0_36 *)(a1)), ((struct s_1401774e0_36 *)(sub_1402fa380(a2->f0xfa_8, ((struct s_140fdecc0_1 *)(local_158)), 1))), 0);
-    v2 = ((uint64_t)(((char *)(sub_144dc4490(a2->f0x9c_32))) + 0x3d38));
-    sub_140bca730(((void *)(v2)), 1, 5, 0);
-    sub_140bca730(((void *)(v2)), 0, 5, 0);
-    sub_140bca730(((void *)(v2)), 11, 5, 0);
-    sub_140bca730(((void *)(v2)), 10, 5, 0);
+    sub_14020d670(a1, sub_1402fa380(a2->f0xfa_8, local_158, 1), 0);
+    v2 = sub_144dc4490(a2->f0x9c_32) + 0x3d38;
+    sub_140bca730(v2, 1, 5, 0);
+    sub_140bca730(v2, 0, 5, 0);
+    sub_140bca730(v2, 11, 5, 0);
+    sub_140bca730(v2, 10, 5, 0);
     return;
 }

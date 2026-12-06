@@ -14,16 +14,16 @@ struct class_146506680 *class_146506680::ctor(uint32_t a2)
 
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
     this->f0x10_32 = 0;
-    this->vt = ((struct class_146506680_vtbl *)((void *)&g_146506680));
+    this->vt = (void *)&g_146506680;
     this->f0x30_64 = 0;
     this->f0x38_32 = 0;
     this->f0x40_64 = 0;
     this->f0x48_32 = 0;
     this->f0x50_64 = 0;
     this->f0x58_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
+    *(uint128_u *)((void *)this + 24) = 0;
     this->f0x28_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 96) = 0;
+    *(uint128_u *)((void *)this + 96) = 0;
     this->f0x70_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();

@@ -10,14 +10,16 @@ uint128_t class_1463d6020::vf1()
 {
     uint128_t xmm0;
     float v1;
-    void *v2;
+    uint128_t v2;
+    void *v3;
 
     v1 = (float)(int64_t)(uint64_t)(*(uint32_u *)&g_14abbef40 - this->f0x18_32) * 0.001f;
+    v2 = insert128(xmm0, as_u32(v1), 0, 32);
     if (v1 >= this->f0x1c_f32) {
-        v2 = (void *)sub_144e6ea40(*(uint32_u *)(this->f0x10_64 + 156));
-        if (v2 != NULL) {
-            return sub_140c5aec0(v2, this->f0x24_32, 1, f32_to_i64_trunc(this->f0x20_f32 * 1000.0f));
+        v3 = (void *)sub_144e6ea40(*(uint32_u *)(this->f0x10_64 + 156));
+        if (v3 != NULL) {
+            return sub_140c5aec0(v3, this->f0x24_32, 1, f32_to_i64_trunc(this->f0x20_f32 * 1000.0f));
         }
     }
-    return insert128(xmm0, as_u32(v1), 0, 32);
+    return v2;
 }

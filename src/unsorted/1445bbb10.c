@@ -11,7 +11,7 @@ void sub_1445bbb10(void *a1)
     struct s_1445bbb10_32 *v1;
     uint64_t v2, v3, v4, v5, v7;
     struct s_14503e5c0_0 *v6;
-    void *v8;
+    struct class_14663bde0 *v8;
 
     v1 = *(ptr_u *)a1;
     if (v1 == NULL) {
@@ -35,7 +35,7 @@ void sub_1445bbb10(void *a1)
     v7 = *(uint64_u *)a1;
     if (v7 != 0) {
         v8 = *(ptr_u *)&g_14abcc310;
-        VCALL(v8, 12)(v8, v7);
+        v8->vt->vf12__purecall(v8, v7);
     }
     *(uint64_u *)a1 = 0;
     return;

@@ -9,35 +9,32 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/145aab440.h"
 
-uint128_t sub_145aab360(void)
+void sub_145aab360(void)
 {
     struct s_145aab3f0_0 *v1;
 
     if (*(uint64_u *)&g_147c26480 == 0) {
-        v1 = (struct s_145aab3f0_0 *)sub_144d9c160(312);
+        v1 = (struct s_145aab3f0_0 *)sub_144d9c160(312, 8);
         if (v1 != NULL) {
             sub_145aab3f0(v1);
         }
         *(ptr_u *)&g_147c26480 = v1;
     }
     sub_145aab3d0();
-    return sub_145aab3b0();
+    sub_145aab3b0(); return;
 }
 
-uint128_t sub_145aab3b0(void)
+void sub_145aab3b0(void)
 {
     *(uint64_u *)&g_147c24d40 = 0xc00000000;
     *(uint64_u *)((void *)&g_147c24d40 + 8) = 0x1b00000011;
-    return u128(0x1b00000011, 0xc00000000);
+    return;
 }
 
-uint128_t sub_145aab3d0(void)
+void sub_145aab3d0(void)
 {
-    v256_t v1;
-
-    v1 = *(v256_t *)&g_1461672a0;
-    *(v256_t *)&g_147c24d20 = v1;
-    return trunc128_256(v1);
+    *(v256_t *)&g_147c24d20 = *(v256_t *)&g_1461672a0;
+    return;
 }
 
 struct s_145aab3f0_0 *sub_145aab3f0(struct s_145aab3f0_0 *a1)

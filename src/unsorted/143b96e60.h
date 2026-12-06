@@ -14,7 +14,7 @@ extern "C" {
 struct s_140051d40_34;
 struct s_140be86b0_0;
 
-void sub_143b96e60(struct s_145da48f0_0 *a1, void *a2, struct s_143b96e60_2 *a3);
+int8_t sub_143b96e60(struct s_145da48f0_0 *a1, void *a2, struct s_143b96e60_2 *a3);
 
 #ifdef __cplusplus
 }

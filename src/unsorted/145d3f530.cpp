@@ -4,8 +4,9 @@
 #include "unsorted/1404ddef0.h"
 #include "unsorted/14130ca10.h"
 #include "unsorted/1413df3e0.h"
+#include "unsorted/142003bd0.h"
 
-struct class_1463c5260 *class_1463d7eb0__vf6(uint64_t a1, uint64_t a2, uint64_t a3)
+struct class_1463c5260 *class_1463d7eb0::vf6(uint64_t a2, uint64_t a3)
 {
     struct class_1463c5260 *v1;
 

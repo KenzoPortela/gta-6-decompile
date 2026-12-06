@@ -6,25 +6,26 @@
 
 float sub_1406e3340(int32_t a1, int32_t a2)
 {
-    uint32_t v1, v3;
-    float v2;
-    uint128_t v4;
-    int32_t v5, v6;
+    float v1, v3;
+    uint32_t v2, v4;
+    uint128_t v5;
+    int32_t v6, v7;
 
     if (a1 >= 1) {
-        v1 = a1;
-        v2 = 1.0f;
-        v3 = 0;
+        v1 = 1.0f / (float)a2;
+        v2 = a1;
+        v3 = 1.0f;
+        v4 = 0;
         for (;;) {
-            v2 = 1.0f / (float)a2 * v2;
-            v4 = sub_140598d10(v1, (uint32_t)a2);
-            v5 = (int32_t)v1 / a2;
-            v3 = as_u32(f32_fma(v2, (float)as_f64((uint64_t)v4), as_f32(v3)));
-            v6 = f64_to_i32_trunc(as_f64((uint64_t)sub_1406e33d0((uint32_t)v5)));
-            if (v6 <= 0) {
-                return as_f32(v3);
+            v3 = v1 * v3;
+            v5 = sub_140598d10(v2, (uint32_t)a2);
+            v6 = (int32_t)v2 / a2;
+            v4 = as_u32(f32_fma(v3, (float)as_f64((uint64_t)v5), as_f32(v4)));
+            v7 = f64_to_i32_trunc(as_f64((uint64_t)((double (*)(FD_ANYARGS))sub_1406e33d0)((uint32_t)v6, __noarg)));
+            if (v7 <= 0) {
+                return as_f32(v4);
             }
-            v1 = v6;
+            v2 = v7;
         }
     }
     return 0.0f;

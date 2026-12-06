@@ -19,7 +19,7 @@
 #include "unsorted/1451fcd00.h"
 #include "unsorted/1452b3070.h"
 
-void class_1461dcec0::vf9()
+int32_t class_1461dcec0::vf9()
 {
     uint64_t rdx;
     struct s_140a07620_32 *v1;
@@ -83,8 +83,7 @@ L_b4:
     if (v8 == 0) {
         v9 = 0;
         v10 = 0;
-        sub_1405daf30(((struct class_1461dcdf0 *)(this)), v9, v10);
-        return;
+        return sub_1405daf30(((struct class_1461dcdf0 *)(this)), v9, v10);
     }
     v10 = sub_144d9ff70(((struct s_140004c80_0 *)(((char *)((void *)this)) + 1624)), insert128(__clobbered_xmm1, as_u32((float)(int64_t)(uint64_t)v8), 0, 32));
     if (as_f32((uint32_t)v10) >= *(float_u *)(((char *)((void *)this)) + ((uint64_t)this->f0x724_8 << 2) + 1816)) {
@@ -96,8 +95,7 @@ L_b4:
     } else {
         v9 = 0;
     }
-    sub_1405daf30(((struct class_1461dcdf0 *)(this)), v9, v10);
-    return;
+    return sub_1405daf30(((struct class_1461dcdf0 *)(this)), v9, v10);
 }
 
 void sub_140a07820(struct class_1461dcec0 *a1)
@@ -139,14 +137,14 @@ void sub_140a078d0(struct s_140a078d0_0 *a1)
     return;
 }
 
-void sub_140a07900(struct s_140a07900_0 *a1)
+uint64_t sub_140a07900(struct s_140a07900_0 *a1)
 {
     struct s_1414ea9b0_0 *v1;
 
     v1 = (struct s_1414ea9b0_0 *)a1->f0x18_64;
     if (v1 != NULL) {
-        sub_1414ea9b0(v1, 0);
+        v1 = (struct s_1414ea9b0_0 *)sub_1414ea9b0(v1, 0);
         a1->f0x18_64 = 0;
     }
-    return;
+    return (uint64_t)v1;
 }

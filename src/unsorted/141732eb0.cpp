@@ -4,7 +4,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void class_1463fefa0::vf6()
+struct class_1463fefa0 *class_1463fefa0::vf6()
 {
     struct class_1463fefa0 *v1;
 
@@ -12,7 +12,7 @@ void class_1463fefa0::vf6()
     if (v1 != NULL) {
         ((struct class_1463fefa0 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 struct class_1463fefa0 *class_1463fefa0::ctor(struct class_1463fefa0 *a2)
@@ -22,14 +22,14 @@ struct class_1463fefa0 *class_1463fefa0::ctor(struct class_1463fefa0 *a2)
     void *v2, *v4;
     uint64_t v3;
 
-    self->vt = ((struct class_1463fefa0_vtbl *)((void *)&g_1463fefa0));
+    self->vt = (void *)&g_1463fefa0;
     *(uint128_t *)&self->f0x60_32 = 0;
     self->f0x8_32 = a2->f0x8_32;
-    *(uint128_t *)(((char *)((void *)self)) + 16) = *(uint128_t *)(((char *)((void *)a2)) + 16);
-    *(uint128_t *)(((char *)((void *)self)) + 32) = *(uint128_t *)(((char *)((void *)a2)) + 32);
+    *(uint128_t *)((void *)self + 16) = *(uint128_t *)((void *)a2 + 16);
+    *(uint128_t *)((void *)self + 32) = *(uint128_t *)((void *)a2 + 32);
     self->f0x30_32 = a2->f0x30_32;
-    *(uint128_t *)(((char *)((void *)self)) + 64) = *(uint128_t *)(((char *)((void *)a2)) + 64);
-    *(uint128_t *)(((char *)((void *)self)) + 80) = *(uint128_t *)(((char *)((void *)a2)) + 80);
+    *(uint128_t *)((void *)self + 64) = *(uint128_t *)((void *)a2 + 64);
+    *(uint128_t *)((void *)self + 80) = *(uint128_t *)((void *)a2 + 80);
     if ((void *)a2 == self) {
         self->f0x70_8 = a2->f0x70_8;
         return self;

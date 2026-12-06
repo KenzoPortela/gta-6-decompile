@@ -9,21 +9,25 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/14523f8e0.h"
 
-void class_1465c4870::vf4()
+uint64_t class_1465c4870::vf4()
 {
+    void *v1;
+    uint64_t v2;
     uint64_t local_20;
     uint64_t local_18;
 
     sub_140bdc940(this);
-    if ((uint8_t)sub_140214b50(((struct s_140214ba0_0 *)(sub_14523f8e0(((void *)(this->f0x10_64))))), ((char *)((void *)this)) + 56) != 0) {
+    v1 = (void *)this + 56;
+    v2 = sub_140214b50(sub_14523f8e0(this->f0x10_64), v1);
+    if ((uint8_t)v2 != 0) {
         local_18 = 0;
-        local_20 = ((uint64_t)(sub_140bdcb00(this, ((uint64_t)(sub_14089a6e0)), 0, &local_18)));
-        sub_140f19390(((void *)(this->f0x10_64)), &local_20, 0);
+        local_20 = sub_140bdcb00(this, sub_14089a6e0, 0, &local_18);
+        v2 = sub_140f19390(this->f0x10_64, &local_20, 0);
     }
-    return;
+    return v2;
 }
 
-void sub_140f19390(void *a1, void *a2, uint64_t a3)
+uint64_t sub_140f19390(void *a1, void *a2, uint64_t a3)
 {
     struct s_140f19390_32 *v1;
     uint128_t v2;
@@ -33,7 +37,7 @@ void sub_140f19390(void *a1, void *a2, uint64_t a3)
 
     v1 = (struct s_140f19390_32 *)sub_14523f8e0(a1);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = *(uint128_u *)a2;
     v3 = v1->f0xb4_32;
@@ -61,6 +65,6 @@ void sub_140f19390(void *a1, void *a2, uint64_t a3)
         v4 = v1->f0xb4_32;
     }
     v1->f0xb4_32 = v4 + 1;
-    *(uint128_u *)(((char *)(v5)) + ((uint64_t)(uint32_t)v4 << 4)) = v2;
-    return;
+    *(uint128_u *)(v5 + ((uint64_t)(uint32_t)v4 << 4)) = v2;
+    return (uint64_t)v5;
 }

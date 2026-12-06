@@ -24,7 +24,7 @@ struct s_1409305d0_0 *sub_1409305d0(struct s_1409305d0_0 *a1, struct s_1409305d0
     }
     switch ((uint64_t)v1) {
     case 0:
-        sub_144ec6720();
+        ((struct s_144ec6720_16 * (*)(FD_ANYARGS))sub_144ec6720)(240);
         a1->f0x8_64 = sub_1410dc7e0(a2, ((uint64_t)(a3)));
         sub_144ec6670();
         return a1;

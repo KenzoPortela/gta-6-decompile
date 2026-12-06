@@ -6,7 +6,7 @@
 
 void sub_1455aef50(void)
 {
-    uint32_t v1, v2, v3;
+    uint32_t v1, v2, v3, v4;
 
     v1 = *(uint32_u *)&g_14aa41294;
     if (v1 == 0) {
@@ -24,9 +24,10 @@ void sub_1455aef50(void)
             }
             sub_1425a5970();
         }
+        v4 = v3 - 1;
         if (v3 == 0) break;
         v2 = *(uint32_u *)&g_14aa41294;
-        v3 = v3 - 1;
+        v3 = v4;
     }
     if (*(uint8_t *)&g_14aa412da != 1 || *(uint64_u *)&g_14764e848 == 0) {
         return;

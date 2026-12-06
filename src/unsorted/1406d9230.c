@@ -12,7 +12,7 @@ void sub_1406d9230(struct s_1406d9230_0 *a1, struct s_1406d9230_1 *a2, void *a3)
     uint128_t v8;
 
     v1 = a1->f0x0_32;
-    if (__builtin_expect(!!(v1 == 0), 1)) {
+    if (v1 == 0) {
         __trap("bp");
     }
     v2 = *(uint32_u *)a3;

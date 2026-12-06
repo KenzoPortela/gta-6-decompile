@@ -9,7 +9,7 @@
 #include "unsorted/142a85be0.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_145488600(struct s_140ba7ea0_0 *a1)
+uint64_t sub_145488600(struct s_140ba7ea0_0 *a1)
 {
     void *v1, *v2;
     uint64_t v3;
@@ -35,5 +35,5 @@ void sub_145488600(struct s_140ba7ea0_0 *a1)
         v3 = v3 + 1;
     } while (v3 != 64);
     sub_140ba7ea0(a1);
-    sub_144d9dab0(v1); return;
+    return sub_144d9dab0(v1);
 }

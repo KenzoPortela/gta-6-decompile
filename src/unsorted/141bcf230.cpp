@@ -6,12 +6,12 @@
 #include "unsorted/142ef0cf0.h"
 #include "unsorted/145d203a0.h"
 
-void class_1463ae7f0::vf1()
+uint64_t class_1463ae7f0::vf1()
 {
     uint32_t v1;
 
     v1 = this->f0x8_32;
-    sub_141bcf240(v1, this->f0xc_32); return;
+    return sub_141bcf240(v1, this->f0xc_32);
 }
 
 uint64_t sub_141bcf240(uint32_t a1, uint32_t a2)
@@ -44,7 +44,7 @@ uint64_t sub_141bcf240(uint32_t a1, uint32_t a2)
         } while (v3 < v1);
     }
     if ((uint32_t)v1 == *(uint32_u *)&g_147eff2a8) {
-        sub_145d203a0(((uint32_t)v1 > 1 ? (uint32_t)v1 >> 1 : 1) + (uint32_t)v1);
+        sub_145d203a0(((uint32_t)v1 > 1 ? (uint32_t)v1 >> 1 : 1) + (uint32_t)v1, __noarg);
         v1 = *(uint32_u *)&g_147eff2ac;
     }
     v9 = *(ptr_u *)&g_147eff2b0;
@@ -52,5 +52,5 @@ uint64_t sub_141bcf240(uint32_t a1, uint32_t a2)
     if (v9 == NULL) {
         return v1;
     }
-    return ((uint64_t)(sub_142ef0cf0(((struct s_1402ab5e0_0 *)(((char *)(v9)) + (uint64_t)(uint32_t)v1 * 24)), a1, a2)));
+    return sub_142ef0cf0(v9 + (uint64_t)(uint32_t)v1 * 24, a1, a2);
 }

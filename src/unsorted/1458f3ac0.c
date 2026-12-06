@@ -6,23 +6,23 @@
 #include "unsorted/1406b19e0.h"
 #include "unsorted/14196a2c0.h"
 
-void sub_1458f3ac0(struct s_1458f3ac0_0 *a1)
+struct s_1406b19e0_16 *sub_1458f3ac0(struct s_1458f3ac0_0 *a1)
 {
-    uint64_t v1;
+    struct s_1406b19e0_16 *v1;
 
-    v1 = sub_1458f3af0(*(uint64_u *)*(uint64_u *)a1->f0x0_64);
-    *(uint64_u *)a1->f0x8_64 = v1;
-    return;
+    v1 = (struct s_1406b19e0_16 *)sub_1458f3af0(*(uint64_u *)*(uint64_u *)a1->f0x0_64);
+    *(ptr_u *)a1->f0x8_64 = v1;
+    return v1;
 }
 
-uint64_t sub_1458f3af0(uint64_t a1)
+struct s_1406b19e0_16 *sub_1458f3af0(uint64_t a1)
 {
     uint64_t v1;
     uint8_t local_108[256];
 
     sub_1458f3b30(a1, local_108);
     v1 = strlen(local_108);
-    return sub_1406b19e0(local_108, (uint32_t)v1, 0);
+    return (struct s_1406b19e0_16 *)sub_1406b19e0(local_108, (uint32_t)v1, 0);
 }
 
 void sub_1458f3b30(uint64_t a1, void *a2)

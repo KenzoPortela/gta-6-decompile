@@ -12,17 +12,19 @@
 void sub_145835ac0(struct class_1466bde30 *a1)
 {
     uint64_t v1, v2;
-    struct s_145924730_0 *v3;
+    void *v3;
+    struct s_145924730_0 *v4;
 
     v1 = a1->f0x10_64 + 156;
     v2 = sub_144dc4490(*(uint32_u *)v1);
     if (v2 != 0) {
         if (sub_14198efc0(a1->f0x1f0_32) != 0) {
-            sub_144dc42f0(v2 + 32, sub_14198efc0(a1->f0x1f0_32), 10, 0, 1);
+            v3 = (void *)(v2 + 32);
+            sub_144dc42f0(v3, sub_14198efc0(a1->f0x1f0_32), 10, 0, 1);
         }
     }
-    v3 = (struct s_145924730_0 *)sub_144db7a10(*(uint32_u *)v1);
+    v4 = (struct s_145924730_0 *)sub_144db7a10(*(uint32_u *)v1);
     sub_14198efc0(a1->f0x1f0_32);
-    sub_145924730(v3);
+    sub_145924730(v4);
     sub_14546c910(a1, 1); return;
 }

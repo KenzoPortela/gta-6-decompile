@@ -3,10 +3,8 @@
 #include "unsorted/14574bca0.h"
 #include "unsorted/1450bc1b0.h"
 
-int8_t sub_14574bca0(struct s_14574bca0_0 *a1, struct s_14574bca0_1 *a2)
+void sub_14574bca0(struct s_14574bca0_0 *a1, struct s_14574bca0_1 *a2)
 {
-    uint8_t v1;
-
     *(uint128_t *)a1 = *(uint128_t *)a2;
     *(uint128_t *)((void *)a1 + 16) = *(uint128_t *)((void *)a2 + 16);
     *(uint128_t *)((void *)a1 + 32) = *(uint128_t *)((void *)a2 + 32);
@@ -19,7 +17,6 @@ int8_t sub_14574bca0(struct s_14574bca0_0 *a1, struct s_14574bca0_1 *a2)
     a1->f0x64_32 = a2->f0x64_32;
     a1->f0x68_64 = a2->f0x68_64;
     a1->f0x70_8 = a2->f0x70_8;
-    v1 = a2->f0x71_8;
-    a1->f0x71_8 = v1;
-    return v1;
+    a1->f0x71_8 = a2->f0x71_8;
+    return;
 }

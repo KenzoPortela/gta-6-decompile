@@ -13,27 +13,28 @@
 void class_146335940__vf6(uint64_t a1, struct s_144bc3070_1 *a2, struct s_144bc3070_2 *a3)
 {
     uint32_t v1;
-    uint64_t v2;
-    void *v3;
-    struct s_144bc3070_32 *v4;
-    struct s_144bc3070_33 *v5;
+    uint64_t v2, v3;
+    void *v4;
+    struct s_144bc3070_32 *v5;
+    struct s_144bc3070_33 *v6;
 
     v1 = a3->f0x1c_32;
     if (v1 == 0) {
         return;
     }
-    v2 = 0;
+    v2 = (uint64_t)v1 * 120;
+    v3 = 0;
     do {
-        v3 = (void *)a3 + v2;
-        v4 = *(ptr_u *)(v3 + 88);
-        if ((*(uint8_t *)((v4 == NULL ? (uint64_t)&g_14a9b1b90 : ((*(uint8_t *)(v3 + 144) & 1) != 0 ? (uint64_t)v4 : (uint64_t)&g_14a9b1b90)) + 192) & 4) == 0) goto continue_b5;
-        v5 = (struct s_144bc3070_33 *)a2->f0x18_64;
-        if ((uint8_t)sub_144e3fa30(v5->f0x9c_32) == 0) {
-            sub_14191d9b0(v5, 0.0);
-            sub_141fc7af0(v5, 6);
+        v4 = (void *)a3 + v3;
+        v5 = *(ptr_u *)(v4 + 88);
+        if ((*(uint8_t *)((v5 == NULL ? (uint64_t)&g_14a9b1b90 : ((*(uint8_t *)(v4 + 144) & 1) != 0 ? (uint64_t)v5 : (uint64_t)&g_14a9b1b90)) + 192) & 4) == 0) goto continue_b5;
+        v6 = (struct s_144bc3070_33 *)a2->f0x18_64;
+        if ((uint8_t)sub_144e3fa30(v6->f0x9c_32) == 0) {
+            sub_14191d9b0(v6, 0.0, 0);
+            sub_141fc7af0(v6, 6);
         }
     continue_b5:
-        v2 = v2 + 120;
-    } while ((uint64_t)v1 * 120 != v2);
+        v3 = v3 + 120;
+    } while (v2 != v3);
     return;
 }

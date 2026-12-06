@@ -68,13 +68,13 @@ extern const uint8_t g_146333800[];
 extern uint64_t g_1469b40f0;
 extern uint64_t g_1469b4360;
 
-void sub_142b43ff0(void);
+struct class_146333800 *sub_142b43ff0(void);
 void sub_142b44020(uint64_t a1, struct class_146333800 *a2);
 struct s_142b440c0_0 *sub_142b440c0(struct s_142b440c0_0 *a1);
 struct class_14659e650 *class_146333800__vf2(void);
 void sub_142b44190(struct s_142b44190_0 *a1);
 struct class_14659e650 *sub_142b441d0(void);
-void sub_142b441e0(void);
+struct s_142b440c0_0 *sub_142b441e0(void);
 void sub_142b44210(uint64_t a1, struct s_142b440c0_0 *a2);
 void sub_142b44220(uint64_t a1, struct s_142b44190_0 *a2);
 

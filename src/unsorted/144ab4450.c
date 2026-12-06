@@ -4,6 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140007b80.h"
 #include "unsorted/1401175d0.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/14079a840.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/140b268c0.h"
@@ -21,12 +22,12 @@
 
 int32_t sub_144ab4450(struct s_144ab4450_0 *a1, struct s_144ab4450_1 *a2, void *a3)
 {
-    uint64_t v1, v2, v4, v5, v6, v8, v10, v11, v15, v16, v17, v18, v19, v21, v24;
+    uint64_t v1, v2, v4, v5, v6, v8, v10, v11, v16, v17, v18, v19, v21, v24;
     struct s_144ab4450_32 *v3;
     uint32_t v7, v13, v23, v26;
     void *v9, *v20;
     int32_t v12;
-    struct s_144ab4450_33 *v14, *v22;
+    struct s_144ab4450_33 *v14, *v15, *v22;
     float v25;
     uint8_t local_a8[44];
     uint32_t local_7c;
@@ -85,10 +86,10 @@ int32_t sub_144ab4450(struct s_144ab4450_0 *a1, struct s_144ab4450_1 *a2, void *
     }
     v14 = *(ptr_u *)a3;
     if (v14 == NULL) {
-        v15 = sub_140aeb590(0, (uint32_t)v12, &g_14abc4288);
-        *(uint64_u *)a3 = v15;
+        v15 = (struct s_144ab4450_33 *)sub_140aeb590(0, (uint32_t)v12, &g_14abc4288);
+        *(ptr_u *)a3 = v15;
         v16 = *(uint64_u *)&g_14abce178;
-        if (((v16 + 0x1fffff >= v15) & (v16 <= v15)) == 1) {
+        if (((v16 + 0x1fffff >= (uint64_t)v15) & (v16 <= (uint64_t)v15)) == 1) {
             v17 = *(uint64_u *)&g_14abce1e8;
             v18 = (uint64_t)a3 - v17;
             if (((v18 > 0xffffff) | ((uint64_t)a3 < v17)) == 0) {

@@ -64,35 +64,37 @@ void *sub_144d1ceb0(struct s_144d1ceb0_0 *a1, void *a2, void *a3, uint32_t a4)
 
 void sub_144d1cf20(struct s_144d1cf20_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v2, v3, v4, v5, v6;
-    void *v7, *v8;
+    uint64_t v1, v2, v3, v4, v5, v6, v7;
+    struct class_14663bde0 *v8;
+    struct class_14663bde0 *v9;
     uint32_t local_34;
 
     v1 = a1->f0x58_64;
     v2 = a2;
+    v3 = v2 - v1;
     if (v2 > v1) {
-        v3 = a1->f0x60_64;
-        if (v3 < v2) {
-            v4 = a1->f0x50_64;
-            v5 = (a2 >> 2) + v2;
-            if (v3 != v5) {
-                v6 = (v5 + 3) & 0xfffffffffffffffc;
-                if (v4 == 0) {
-                    v7 = *(ptr_u *)&g_14abcc310;
-                    local_34 = 2;
-                    v4 = VCALL(v7, 14)(v7, (void *)a1 + 80, v6, &local_34);
-                } else {
+        v4 = a1->f0x60_64;
+        if (v4 < v2) {
+            v5 = a1->f0x50_64;
+            v6 = (a2 >> 2) + v2;
+            if (v4 != v6) {
+                v7 = (v6 + 3) & 0xfffffffffffffffc;
+                if (v5 == 0) {
                     v8 = *(ptr_u *)&g_14abcc310;
-                    v4 = VCALL(v8, 11)(v8, v4, v6);
+                    local_34 = 2;
+                    v5 = v8->vt->vf14__purecall(v8, (void *)a1 + 80, v7, &local_34);
+                } else {
+                    v9 = *(ptr_u *)&g_14abcc310;
+                    v5 = v9->vt->vf11__purecall(v9, v5, v7);
                 }
-                a1->f0x50_64 = v4;
-                a1->f0x60_64 = v6;
+                a1->f0x50_64 = v5;
+                a1->f0x60_64 = v7;
             }
         } else {
-            v4 = a1->f0x50_64;
+            v5 = a1->f0x50_64;
         }
         a1->f0x58_64 = v2;
-        memset(v4 + v1, 0, v2 - v1);
+        memset(v5 + v1, 0, v3);
     }
     a1->f0x48_32 = a2;
     if (a1->f0x44_32 > a2) {
@@ -101,12 +103,11 @@ void sub_144d1cf20(struct s_144d1cf20_0 *a1, uint32_t a2)
     return;
 }
 
-void sub_144d1cfe0(void *a1, struct s_1445db0b0_2 *a2)
+int8_t sub_144d1cfe0(void *a1, struct s_1445db0b0_2 *a2)
 {
     uint8_t local_1[1];
 
-    sub_1445db0b0(a1 + 336, local_1, a2);
-    return;
+    return sub_1445db0b0(a1 + 336, local_1, a2);
 }
 
 int8_t sub_144d1d000(void *a1)

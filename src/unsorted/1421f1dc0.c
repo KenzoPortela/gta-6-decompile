@@ -29,7 +29,7 @@ int8_t sub_1421f1dc0(void)
     }
     if ((uint8_t)sub_140229100() == 0 || *(uint8_t *)&g_14abbe2e0 != 0) {
         v6 = 0;
-    } else if ((uint8_t)sub_144f7b6a0() != 0) {
+    } else if ((uint8_t)sub_144f7b6a0(0)   != 0) {
         v6 = 0;
     } else {
         v6 = *(uint8_t *)&g_14abbe2e1 == 0 ? v2 : 0;

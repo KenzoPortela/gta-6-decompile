@@ -6,9 +6,12 @@
 
 void sub_1443522e0(uint64_t a1, void *a2)
 {
+    void *v1;
+
     if (a2 == NULL) {
         return;
     }
     *(v256_u *)a2 = v256(0, 0, 0, 0);
-    ((struct class_1465e5ab0 *)((struct class_1465e5ab0 *)((uint64_t)a2 + 32)))->ctor(); return;
+    v1 = a2 + 32;
+    ((struct class_1465e5ab0 *)((struct class_1465e5ab0 *)v1))->ctor(); return;
 }

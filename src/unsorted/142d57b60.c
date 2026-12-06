@@ -165,7 +165,10 @@ void sub_142d57da0(struct s_142d57da0_0 *a1, struct s_142d57da0_1 *a2)
         v9 = *(ptr_u *)&g_14abb6918;
         v10 = v8 & 0x1ffff;
         v11 = *(uint32_u *)(v9->f0x28_64 + ((uint64_t)v10 << 2));
-        if ((~v11 & v9->f0x30_32) != 0 || (v11 & 0x7fe0000) != (v8 & 0xfffe0000)) {
+        if ((~v11 & v9->f0x30_32) != 0) {
+            return;
+        }
+        if ((v11 & 0x7fe0000) != (v8 & 0xfffe0000)) {
             return;
         }
         v12 = (void *)v9->f0x0_64;
@@ -262,7 +265,10 @@ void sub_142d58080(struct s_142d58080_0 *a1, struct s_142d58080_1 *a2)
     v3 = *(ptr_u *)&g_14abb6918;
     v4 = v2 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((~v5 & v3->f0x30_32) != 0 || (v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
+    if ((~v5 & v3->f0x30_32) != 0) {
+        return;
+    }
+    if ((v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
         return;
     }
     v6 = (void *)v3->f0x0_64;

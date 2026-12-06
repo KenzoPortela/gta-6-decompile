@@ -3,8 +3,8 @@
 #include "unsorted/1430c0f60.h"
 #include "unsorted/1401bd0b0.h"
 
-void sub_1430c0f60(struct s_1430c0f60_0 *a1)
+uint64_t sub_1430c0f60(struct s_1430c0f60_0 *a1)
 {
     a1->f0xb9a_8 = a1->f0xb9a_8 | 0x80;
-    sub_1401bd0b0((void *)a1 + 816); return;
+    return sub_1401bd0b0((void *)a1 + 816);
 }

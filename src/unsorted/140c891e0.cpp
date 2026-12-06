@@ -8,9 +8,9 @@
 #include "unsorted/144ed5a70.h"
 #include "unsorted/144f1bb50.h"
 
-void class_1464f7190::vf4(struct s_14004dc20_0 *a2)
+int8_t class_1464f7190::vf4(struct s_14004dc20_0 *a2)
 {
-    sub_140c89200(((struct s_1400016d0_33 *)(sub_144e587b0(a2, this->f0x10_32)))); return;
+    return sub_140c89200(sub_144e587b0(a2, this->f0x10_32));
 }
 
 int8_t sub_140c89200(struct s_140c89200_0 *a1)

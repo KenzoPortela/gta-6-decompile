@@ -20,7 +20,7 @@ int32_t sub_14574cb80(struct s_14574cb80_0 *a1)
 {
     uint64_t rsi;
     struct s_14574cb80_32 *v1;
-    uint32_t v2, v3, v5, v6, v10, v12, v14, v15;
+    uint32_t v2, v3, v5, v6, v10, v12, v14, v15, v18;
     int32_t v4;
     struct s_14574cb80_33 *v7;
     bool v8;
@@ -99,12 +99,10 @@ int32_t sub_14574cb80(struct s_14574cb80_0 *a1)
     sub_142b6c8f0(local_40, &local_30);
     v13 = (struct s_14574cb80_34 *)a1->f0x60_64;
     if (v13 != NULL) {
-        v14 = v13->f0x8_32;
-        v13->f0x8_32 = v14 - 1;
+        v14 = atomic_add32((uint64_t)&v13->f0x8_32, 0xffffffff);
         if (v14 == 1) {
             VCALL(v13, 1)(v13);
-            v15 = v13->f0xc_32;
-            v13->f0xc_32 = v15 - 1;
+            v15 = atomic_add32((uint64_t)&v13->f0xc_32, 0xffffffff);
             if (v15 == 1) {
                 VCALL(v13, 2)(v13);
             }
@@ -117,7 +115,7 @@ int32_t sub_14574cb80(struct s_14574cb80_0 *a1)
     *(uint64_u *)local_50 = v16;
     *(ptr_u *)&local_50[8] = v17;
     if (v17 != NULL) {
-        v17->f0xc_32 = v17->f0xc_32 + 1;
+        v18 = atomic_add32((uint64_t)&v17->f0xc_32, 1);
     }
     sub_143053520(v1->f0x9c_32, (uint8_t)((a1->f0x78_32 & 4) >> 2), local_50);
     return v2;

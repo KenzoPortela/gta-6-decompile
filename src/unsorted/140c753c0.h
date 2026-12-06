@@ -107,7 +107,7 @@ struct s_140c754e0_0;
 struct s_140c753c0_32;
 
 void sub_140c753c0(struct s_140c753c0_0 *a1);
-uint64_t sub_140c75480(struct s_140c75480_0 *a1);
+void sub_140c75480(struct s_140c75480_0 *a1);
 void sub_140c754d0(void *a1, struct s_140c754e0_1 *a2);
 void sub_140c754e0(struct s_140c754e0_0 *a1, struct s_140c754e0_1 *a2);
 

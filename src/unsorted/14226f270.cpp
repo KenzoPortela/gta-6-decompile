@@ -8,7 +8,7 @@
 #include "unsorted/14226db20.h"
 #include "unsorted/142a72030.h"
 
-void sub_14226f270(struct class_146197590 *a1, struct s_140c9dc90_0 *a2)
+int32_t sub_14226f270(struct class_146197590 *a1, struct s_140c9dc90_0 *a2)
 {
     uint128_t local_78;
     uint128_t local_68;
@@ -23,6 +23,5 @@ void sub_14226f270(struct class_146197590 *a1, struct s_140c9dc90_0 *a2)
     sub_140c9dcd0(a2, &local_58);
     local_78 = local_48;
     local_68 = 0;
-    sub_142a72030(a2, 1, &local_68, &local_78, 0);
-    return;
+    return sub_142a72030(a2, 1, &local_68, &local_78, 0);
 }

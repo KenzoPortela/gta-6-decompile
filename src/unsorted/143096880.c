@@ -34,8 +34,8 @@ int32_t sub_143096880(struct s_143096880_0 *a1, int32_t a2, uint32_t a3, uint32_
         return 30;
     }
     v5 = a4;
-    if ((uint8_t)VCALL(v4, 3)(v4, v5, (uint32_t)((int32_t)(a1->f0xd0_32 << 21) >> 21))   != 0) {
-        if ((uint8_t)VCALL(v4, 5)(v4, a3, v5, (uint32_t)((int32_t)(a1->f0xd0_32 << 21) >> 21))   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 3))(v4, v5, (uint32_t)((int32_t)(a1->f0xd0_32 << 21) >> 21))   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 5))(v4, a3, v5, (uint32_t)((int32_t)(a1->f0xd0_32 << 21) >> 21))   == 0) {
             return 30;
         }
         return v4->f0xc_32;

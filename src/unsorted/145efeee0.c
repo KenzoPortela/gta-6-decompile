@@ -5,7 +5,7 @@
 #include "unsorted/141df5040.h"
 #include "unsorted/143e571f0.h"
 
-uint64_t sub_145efeee0(uint8_t a1)
+void sub_145efeee0(uint8_t a1)
 {
     bool v1;
     uint32_t v2, v3, v8;
@@ -47,5 +47,5 @@ uint64_t sub_145efeee0(uint8_t a1)
     }
     *(uint32_u *)&g_14a15e090 = v8;
     *(v256_u *)&g_14a15e094 = v256(0x3f8000003f800000, 0x3f8000003f800000, 0x3f8000003f800000, 0x3f8000003f800000);
-    return 0x3f800000;
+    return;
 }

@@ -3,7 +3,7 @@
 #include "unsorted/144fad540.h"
 #include "unsorted/1400c2400.h"
 
-uint128_t sub_144fad540(struct class_14667b950 *a1, float a2)
+void sub_144fad540(struct class_14667b950 *a1, float a2)
 {
     uint128_t v1, v2;
     void *v3;
@@ -21,9 +21,9 @@ uint128_t sub_144fad540(struct class_14667b950 *a1, float a2)
     }
     v4 = (uint64_t)a1->vt->vf24;
     if (v4 != (uint64_t)class_14667b950__vf24) {
-        return ((fn_t)v4)(a1, v2, class_14667b950__vf24);
+        ((fn_t)v4)(a1, v2, class_14667b950__vf24); return;
     }
-    return class_14667b950__vf24(a1);
+    class_14667b950__vf24(a1, 144); return;
 }
 
 float class_14667b950__vf24(struct class_14667b950 *self)

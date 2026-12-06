@@ -12,7 +12,7 @@
 
 void sub_1407a4ca0(void *a1, struct s_1407a4ca0_1 *a2, void *a3, struct s_1407a4ca0_3 *a4, uint32_t a5)
 {
-    uint32_t v1, v7, v8, v9;
+    uint32_t v1, v7, v8, v9, v10;
     uint64_t v2, v3, v5;
     struct s_144e7e0f0_0 *v4;
     struct s_1407a4ca0_1 *v6;
@@ -38,14 +38,15 @@ void sub_1407a4ca0(void *a1, struct s_1407a4ca0_1 *a2, void *a3, struct s_1407a4
     }
     v7 = *(uint32_u *)a3;
     *(ptr_u *)(*(uint64_u *)a1 + ((uint64_t)v7 << 3)) = v6;
-    *(uint32_u *)a3 = v7 + 1;
-    if ((uint32_t)sub_14083e670(*(uint8_t *)(a2->f0x100_64 + 77)) != 0) {
-        v8 = 0;
+    v8 = v7 + 1;
+    *(uint32_u *)a3 = v8;
+    if ((uint32_t)((int8_t (*)(FD_ANYARGS))sub_14083e670)(*(uint8_t *)(a2->f0x100_64 + 77), (uint8_t)v8)   != 0) {
+        v9 = 0;
         for (;;) {
-            sub_1407a4ca0(a1, sub_1407a4d90(a2, v8), a3, a4, v1);
-            v9 = v8 + 1;
-            if (v9 < (uint32_t)sub_14083e670(*(uint8_t *)(a2->f0x100_64 + 77))) {
-                v8 = v9;
+            sub_1407a4ca0(a1, sub_1407a4d90(a2, v9), a3, a4, v1);
+            v10 = v9 + 1;
+            if (v10 < (uint32_t)sub_14083e670(*(uint8_t *)(a2->f0x100_64 + 77))) {
+                v9 = v10;
             } else {
                 break;
             }

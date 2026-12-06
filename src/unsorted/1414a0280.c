@@ -18,14 +18,14 @@
 
 void sub_1414a0280(struct class_1463c0050 *a1)
 {
-    uint64_t v1, v14, v16, v20, v23;
+    uint64_t v1, v10, v14, v16, v20, v23;
     uint32_t v2, v13, v18, v21;
     struct s_1414a0280_33 *v3;
     struct s_1414a0280_34 *v4;
-    uint16_t v5, v8, v10;
+    uint16_t v5, v8, v11;
     float v6;
     struct s_1414a0280_35 *v7;
-    void *v9, *v11, *v17;
+    void *v9, *v17;
     struct s_1414a0280_36 *v12, *v15;
     struct s_1414a0280_37 *v19;
     int32_t v22;
@@ -61,13 +61,13 @@ void sub_1414a0280(struct class_1463c0050 *a1)
                 v6 = 1.0f;
             } else {
                 v9 = (void *)v4->f0x8_64;
-                v10 = v8;
-                v11 = v9;
+                v10 = ((uint32_t)v5 << 5) + (uint64_t)v9;
+                v11 = v8;
                 do {
-                    if (v10 != 0) {
+                    if (v11 != 0) {
                         v12 = *(ptr_u *)&g_14ab72eb8;
-                        v13 = *(uint32_u *)v11;
-                        v14 = v10;
+                        v13 = *(uint32_u *)v9;
+                        v14 = v11;
                         v15 = v12;
                         do {
                             v16 = v14 >> 1;
@@ -76,18 +76,18 @@ void sub_1414a0280(struct class_1463c0050 *a1)
                             v14 = v18 >= v13 ? v16 : ~v16 + v14;
                             v15 = (struct s_1414a0280_36 *)(v18 < v13 ? (uint64_t)v17 + 16 : (uint64_t)v15);
                         } while ((int64_t)v14 > 0);
-                        if ((uint64_t)v15 == (uint64_t)v12 + ((uint32_t)v10 << 4) || v15->f0x0_32 != v13) goto continue_b20;
+                        if ((uint64_t)v15 == (uint64_t)v12 + ((uint32_t)v11 << 4) || v15->f0x0_32 != v13) goto continue_b20;
                         v19 = (struct s_1414a0280_37 *)v15->f0x8_64;
                         if (v19 == NULL || v19->f0x184_32 == 0) goto continue_b20;
                         if ((uint8_t)sub_142d9c2e0(v7, (void *)v19 + 384) != 0) {
                             v6 = 2.0f;
                             goto L_b7;
                         }
-                        v10 = *(uint16_u *)&g_14ab72ec0;
+                        v11 = *(uint16_u *)&g_14ab72ec0;
                     }
                 continue_b20:
-                    v11 = v11 + 32;
-                } while ((uint64_t)v11 != ((uint32_t)v5 << 5) + (uint64_t)v9);
+                    v9 = v9 + 32;
+                } while ((uint64_t)v9 != v10);
                 v6 = 1.0f;
             }
         } else {

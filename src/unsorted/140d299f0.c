@@ -17,12 +17,12 @@
 #include "unsorted/1452151f0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140d299f0(struct s_140d29a00_0 *a1)
+int8_t sub_140d299f0(struct s_140d29a00_0 *a1)
 {
-    sub_140d29a00(a1); return;
+    return sub_140d29a00(a1);
 }
 
-void sub_140d29a00(struct s_140d29a00_0 *a1)
+int8_t sub_140d29a00(struct s_140d29a00_0 *a1)
 {
     void *v1;
     uint64_t v2, v3, v6;
@@ -57,7 +57,7 @@ void sub_140d29a00(struct s_140d29a00_0 *a1)
     }
     sub_145003f00();
     sub_140d29b50(a1->f0x4a0a_8);
-    sub_145004160(); return;
+    return sub_145004160();
 }
 
 void sub_140d29b50(uint8_t a1)

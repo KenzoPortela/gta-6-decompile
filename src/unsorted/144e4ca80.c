@@ -5,7 +5,7 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/142475aa0.h"
 
-uint64_t sub_144e4ca80(struct s_144e4ca80_0 *a1)
+void sub_144e4ca80(struct s_144e4ca80_0 *a1)
 {
     void *v1;
     uint8_t local_18[16];
@@ -18,10 +18,11 @@ uint64_t sub_144e4ca80(struct s_144e4ca80_0 *a1)
     }
     *(v256_u *)((void *)a1 + 0x1fa00) = v256(0, 0, 0, 0);
     *(uint128_u *)((void *)a1 + 0x1f9c8) = 0;
-    return sub_144e4cb00((uint64_t)a1 + 0xfffffffffffed880);
+    sub_144e4cb00((uint64_t)a1 + 0xfffffffffffed880);
+    return;
 }
 
-uint64_t sub_144e4cb00(struct s_144e4cb00_0 *a1)
+void sub_144e4cb00(struct s_144e4cb00_0 *a1)
 {
     uint128_t xmm0;
     uint128_t ymm0h;
@@ -55,12 +56,12 @@ uint64_t sub_144e4cb00(struct s_144e4cb00_0 *a1)
     *(uint64_u *)((void *)a1 + 0x12730) = 0x3400000034000000;
     *(uint64_u *)((void *)a1 + 0x12738) = 0x3400000034000000;
     a1->f0x12778_8 = 0;
-    return sub_144e4cc00(a1);
+    sub_144e4cc00(a1); return;
 }
 
-uint64_t sub_144e4cc00(struct s_144e4cc00_0 *a1)
+void sub_144e4cc00(struct s_144e4cc00_0 *a1)
 {
     a1->f0x18_64 = 0;
     a1->f0x20_64 = a1->f0x20_64 | 0xffffffffff;
-    return 0xffffffffff;
+    return;
 }

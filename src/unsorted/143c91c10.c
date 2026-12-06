@@ -3,22 +3,18 @@
 #include "unsorted/143c91c10.h"
 #include "unsorted/143a402d0.h"
 
-int32_t sub_143c91c10(struct s_143c91c10_0 *a1, uint32_t a2)
+void sub_143c91c10(struct s_143c91c10_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v3;
-    uint8_t v2, v4;
+    uint32_t v1;
+    uint8_t v2;
 
     v1 = a1->f0x6ec8_32;
     v2 = a2 != 0;
-    if (((v1 == a2) & v2) != 0) {
-        v3 = v1;
-    } else {
-        v4 = v1 != a2;
-        sub_143c91c50(a1, v2 & v4);
-        v3 = ((uint64_t)v1 & 0xffffffffffffff00) | v4;
+    if (((v1 == a2) & v2) == 0) {
+        sub_143c91c50(a1, v2 & (v1 != a2));
     }
     a1->f0x6ec8_32 = a2;
-    return v3;
+    return;
 }
 
 void sub_143c91c50(void *a1, uint8_t a2)

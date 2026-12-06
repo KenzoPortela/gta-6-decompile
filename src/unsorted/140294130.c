@@ -197,7 +197,7 @@ __regs_t sub_140294130(struct s_140294130_0 *a1, uint64_t a2, struct s_14037bd30
         } else {
             v4 = (struct s_140294130_34 *)a4->f0x10_64;
             local_b8 = v4->f0x0_64;
-            ((double (*)(FD_ANYARGS))sub_140b45710)(v3, &local_b8,   &xmm0);
+            ((void (*)(FD_ANYARGS))sub_140b45710)(v3, &local_b8,   &xmm0);
         }
         break;
     case 37:
@@ -229,7 +229,7 @@ __regs_t sub_140294130(struct s_140294130_0 *a1, uint64_t a2, struct s_14037bd30
             v4 = (struct s_140294130_34 *)a4->f0x10_64;
             v25 = v4->f0x8_32;
             local_a8 = v4->f0x0_64;
-            ((double (*)(FD_ANYARGS))sub_14407d470)(v3, &local_a8, v25,   &xmm0);
+            ((void (*)(FD_ANYARGS))sub_14407d470)(v3, &local_a8, v25,   &xmm0);
         }
         break;
     default:

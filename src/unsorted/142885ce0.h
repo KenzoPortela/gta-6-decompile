@@ -93,13 +93,13 @@ extern const uint8_t g_1462fc3f0[];
 extern uint64_t g_146934748;
 extern uint64_t g_146934830;
 
-void sub_142885ce0(void);
+struct class_1462fc3f0 *sub_142885ce0(void);
 void sub_142885d20(uint64_t a1, struct class_1462fc3f0 *a2);
 struct class_14659e650 *class_1462fc3f0__vf2(void);
 void sub_142885e00(struct s_142885e00_0 *a1);
 struct class_14659e650 *sub_142885e80(void);
 struct class_14659e650 *sub_142885e90(void);
-void sub_142885ea0(void);
+struct s_142885ef0_0 *sub_142885ea0(void);
 void sub_142885ed0(uint64_t a1, struct s_142885ef0_0 *a2);
 void sub_142885ee0(uint64_t a1, struct s_142885e00_0 *a2);
 struct s_142885ef0_0 *sub_142885ef0(struct s_142885ef0_0 *a1);

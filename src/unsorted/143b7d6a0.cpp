@@ -4,7 +4,7 @@
 #include "unsorted/1403f7e30.h"
 #include "unsorted/14139edb0.h"
 
-void class_1465304f0::class_14652e0f0__deleting_dtor_thunk(uint32_t a2)
+uint64_t class_1465304f0::class_14652e0f0__deleting_dtor_thunk(uint32_t a2)
 {
-    ((struct class_14652e0f0 *)((struct class_14652e0f0 *)((uint64_t)this - 256)))->deleting_dtor(a2); return;
+    return ((struct class_14652e0f0 *)((struct class_14652e0f0 *)((uint64_t)this - 256)))->deleting_dtor(a2);
 }

@@ -27,14 +27,14 @@
 #include "unsorted/1451db530.h"
 #include "unsorted/145c3a290.h"
 
-void sub_142970050(struct s_142970050_0 *a1)
+uint64_t sub_142970050(struct s_142970050_0 *a1)
 {
     void *v1, *v2;
     uint32_t v3, v4, v6;
     struct s_142069d50_0 *v5;
     struct s_140cf0200_0 *v7;
     struct s_142970050_32 *v8;
-    uint64_t v9;
+    uint64_t v9, v12;
     struct s_141163fa0_0 *v10;
     struct s_141e25510_0 *v11;
     uint64_t local_70;
@@ -90,16 +90,17 @@ void sub_142970050(struct s_142970050_0 *a1)
         sub_145c3a290(v11);
         v6 = *(uint32_u *)v2;
     }
-    if (sub_1451db530(v6) != 0) {
-        sub_141fb8140(a1, 0);
+    v12 = sub_1451db530(v6);
+    if (v12 != 0) {
+        v12 = sub_141fb8140(a1, 0);
     }
     sub_1400f2130((void *)a1 + 5912, v1);
-    return;
+    return v12;
 }
 
-void sub_142970200(void *a1)
+uint64_t sub_142970200(void *a1)
 {
-    sub_140cb4bf0(*(uint64_u *)a1); return;
+    return sub_140cb4bf0(*(uint64_u *)a1);
 }
 
 int8_t sub_142970210(uint32_t a1)

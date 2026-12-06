@@ -8,10 +8,10 @@
 void *sub_1432efd10(struct s_1432efd10_0 *a1)
 {
     struct s_1432efd10_32 *v1;
-    uint32_t v2, v8, v9, v11, v12, v16;
+    uint32_t v2, v8, v9, v11, v12, v17;
     int32_t v3;
     void *v4, *v5, *v10, *v13, *v14;
-    uint64_t v6, v7, v15;
+    uint64_t v6, v7, v15, v16;
 
     v1 = *(ptr_u *)&g_148568460;
     if (v1 == NULL) {
@@ -50,15 +50,16 @@ void *sub_1432efd10(struct s_1432efd10_0 *a1)
     if (v12 != 0) {
         v13 = (void *)v1->f0x18_64;
         v14 = *(ptr_u *)&g_14ab83ec0;
-        v15 = 0;
+        v15 = (uint64_t)v12 << 2;
+        v16 = 0;
         do {
-            v16 = *(uint32_u *)(v13 + v15);
-            v10 = v14 + v16;
-            if (*(uint32_u *)((v16 != 0 ? (uint64_t)v10 : (uint64_t)v16) + 8) == v2) {
+            v17 = *(uint32_u *)(v13 + v16);
+            v10 = v14 + v17;
+            if (*(uint32_u *)((v17 != 0 ? (uint64_t)v10 : (uint64_t)v17) + 8) == v2) {
                 return v10;
             }
-            v15 = v15 + 4;
-        } while ((uint64_t)v12 << 2 != v15);
+            v16 = v16 + 4;
+        } while (v15 != v16);
     }
     return NULL;
 }

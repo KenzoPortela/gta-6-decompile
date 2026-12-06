@@ -9,8 +9,8 @@
 int32_t class_1463ac860__vf4(uint64_t a1, struct s_142f09150_1 *a2)
 {
     uint64_t rsi;
-    void *v1, *v4;
-    uint32_t v2, v7, v9, v11, v12, v13;
+    void *v1, *v4, *v13;
+    uint32_t v2, v7, v9, v11, v12, v14;
     struct s_142f09150_32 *v3;
     struct s_142f09150_33 *v5;
     struct s_142f09150_34 *v6;
@@ -48,11 +48,12 @@ int32_t class_1463ac860__vf4(uint64_t a1, struct s_142f09150_1 *a2)
     if (v11 == 0 || v11 == 0x2e68fbbb) {
         v12 = v11;
     } else {
+        v13 = (void *)(v8 + 8);
         do {
-            v10 = (uint32_t)((v8 + 8 + (v10 << 3) - v8) >> 3) & v9;
-            v13 = *(uint32_u *)(v8 + (v10 << 3));
-        } while (v13 != 0x2e68fbbb && v13 != 0);
-        v12 = v13;
+            v10 = (uint32_t)(((uint64_t)v13 + (v10 << 3) - v8) >> 3) & v9;
+            v14 = *(uint32_u *)(v8 + (v10 << 3));
+        } while (v14 != 0x2e68fbbb && v14 != 0);
+        v12 = v14;
     }
     if (v12 != 0 && *(int32_u *)(v8 + (v10 << 3) + 4) >= 1) {
         if ((uint32_t)sub_142b30050(v5->f0x0_32) == 9) {

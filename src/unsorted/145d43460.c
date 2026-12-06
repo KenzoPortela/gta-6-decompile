@@ -26,7 +26,7 @@ void sub_145d43460(void)
     v1 = (struct s_145d43460_32 *)sub_141adcc20("terrain_geometry", 0);
     *(ptr_u *)&g_148420818 = v1;
     *(uint8_t *)&g_148420820 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v1->f0xcf8_16, 0x4593e16c);
-    *(uint16_u *)&g_148420822 = (uint16_t)sub_1408e8930(0xe2240c86, 3);
+    *(uint16_u *)&g_148420822 = (uint16_t)sub_1408e8930(0xe2240c86, 3, 108);
     *(uint16_u *)&g_148420824 = (uint16_t)sub_1408e8930(0x5ca7cb60, 0);
     *(uint16_u *)&g_148420826 = (uint16_t)sub_1408e8930(0xe8737d37, 0);
     *(uint16_u *)&g_148420828 = (uint16_t)sub_1408e8930(0xfc4cc2ef, 0);

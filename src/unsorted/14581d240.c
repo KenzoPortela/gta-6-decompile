@@ -3,7 +3,7 @@
 #include "unsorted/14581d240.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140003730.h"
-#include "unsorted/14006bd80.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/1413dadd0.h"
 #include "unsorted/141449a70.h"
 #include "unsorted/1450705d0.h"
@@ -15,6 +15,7 @@ __regs_t sub_14581d240(struct s_14581d240_0 *a1, struct s_14581d240_1 *a2, float
     uint32_t v1, v2, v3;
     void *v4, *v5;
     float v6;
+    uint128_t v7;
 
     if (a1 == NULL) {
         return __regs(  (uint64_t)rax,   xmm0);
@@ -26,7 +27,10 @@ __regs_t sub_14581d240(struct s_14581d240_0 *a1, struct s_14581d240_1 *a2, float
     rax = *(ptr_u *)&g_14abbe2e8;
     v2 = v1 & 0x1ffff;
     v3 = *(uint32_u *)(rax->f0x28_64 + ((uint64_t)v2 << 2));
-    if ((~v3 & rax->f0x30_32) != 0 || (v3 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+    if ((~v3 & rax->f0x30_32) != 0) {
+        return __regs(  (uint64_t)rax,   xmm0);
+    }
+    if ((v3 & 0x7fe0000) != (v1 & 0xfffe0000)) {
         return __regs(  (uint64_t)rax,   xmm0);
     }
     v4 = (void *)rax->f0x0_64;
@@ -44,10 +48,13 @@ __regs_t sub_14581d240(struct s_14581d240_0 *a1, struct s_14581d240_1 *a2, float
     v6 = f32_max_x86(*(float_u *)((void *)rax + 136) - a3, 0.0f);
     if (a2 == NULL) {
         if (!(a3 > 0.5f)) {
-            return __tailcall(sub_14144aed0(rax, v6, v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a4)), a4, 0x3e4ccccd)));
+            v7 = 0x3e4ccccd;
+            return __tailcall(sub_14144aed0(rax, v6, v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a4)), a4, v7)));
         }
     } else if (!(a3 > 0.5f) && (a2->f0x3c_32 & 0x20000000) == 0) {
-        return __tailcall(sub_14144aed0(rax, v6, v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a4)), a4, 0x3e4ccccd)));
+        v7 = 0x3e4ccccd;
+        return __tailcall(sub_14144aed0(rax, v6, v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a4)), a4, v7)));
     }
-    return __tailcall(sub_14144aed0(rax, v6, v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a4)), a4, 0x3f000000)));
+    v7 = 0x3f000000;
+    return __tailcall(sub_14144aed0(rax, v6, v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)a4)), a4, v7)));
 }

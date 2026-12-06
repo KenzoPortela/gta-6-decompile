@@ -35,7 +35,7 @@ struct s_14191fb20_0;
 extern const uint8_t g_14650fe80[];
 
 uint64_t sub_14191f920(void *a1, uint64_t a2, uint32_t a3, struct class_14650fe80 *a4);
-void sub_14191fa90(struct s_14191fa90_0 *a1, uint64_t a2, struct s_14191fa90_2 *a3);
+uint64_t sub_14191fa90(struct s_14191fa90_0 *a1, uint64_t a2, struct s_14191fa90_2 *a3);
 void sub_14191fb20(struct s_14191fb20_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus

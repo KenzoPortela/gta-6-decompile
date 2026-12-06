@@ -7,14 +7,15 @@
 
 int8_t sub_1458d2ad0(struct s_1458d2ad0_0 *a1, void *a2)
 {
-    void *v1;
+    void *v1, *v2;
 
+    v1 = (void *)a1 - 264;
     a1->f0x400_64 = *(uint64_u *)((void *)a1 - 248);
     sub_140406bd0((void *)a1 + 984, a2, 0.0, 0.0, 0);
     a1->f0x414_32 = 0x40400000;
-    if ((uint8_t)sub_1403e9fc0((void *)a1 - 264, 23) == 0) {
-        v1 = (void *)a1 - 68;
-        *(uint8_t *)v1 = *(uint8_t *)v1 | 1;
+    if ((uint8_t)sub_1403e9fc0(v1, 23) == 0) {
+        v2 = (void *)a1 - 68;
+        *(uint8_t *)v2 = *(uint8_t *)v2 | 1;
     }
     return 1;
 }

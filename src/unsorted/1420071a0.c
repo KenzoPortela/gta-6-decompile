@@ -7,8 +7,9 @@
 
 int8_t sub_1420071a0(struct s_1420071a0_0 *a1)
 {
-    uint64_t v1, v3, v4;
+    uint64_t v1, v3, v5;
     struct s_14004d4a0_0 *v2;
+    uint8_t v4;
     uint8_t local_12;
     uint8_t local_11;
 
@@ -23,11 +24,12 @@ int8_t sub_1420071a0(struct s_1420071a0_0 *a1)
     local_12 = 0;
     v3 = sub_14004d4a0(v2, 0x1a7580441, &local_12);
     if ((uint8_t)v3 != 0) {
+        v4 = 1;
         if (local_12 != 0) {
-            return 1;
+            return v4;
         }
     }
     local_11 = 0;
-    v4 = sub_14004d4a0(v2, 0xa7580441, &local_11);
-    return (uint8_t)v4 & local_11;
+    v5 = sub_14004d4a0(v2, 0xa7580441, &local_11);
+    return (uint8_t)v5 & local_11;
 }

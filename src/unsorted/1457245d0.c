@@ -29,7 +29,7 @@ int8_t sub_1457245d0(uint32_t a1)
         v6 = v4 << 3;
         v7 = *(ptr_u *)(v1->f0x28_64 + v6);
         if (v7 == NULL) goto continue_b12;
-        if ((uint32_t)VCALL(v7, 4)(v7)   != 194) goto continue_b12;
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v7, 4))(v7)   != 194) goto continue_b12;
         v8 = (void *)v1->f0x28_64;
         v9 = v1->f0x24_32;
         v10 = v8 + v6;

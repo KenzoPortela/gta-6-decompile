@@ -39,7 +39,7 @@ struct s_140003fc0_0;
 void sub_1423ad9a0(struct s_1423ad9a0_0 *a1, void *a2, void *a3, uint8_t a4, uint8_t a5, uint8_t a6, uint32_t a7);
 struct s_1423ada50_0 *sub_1423ada50(struct s_1423ada50_0 *a1, void *a2, void *a3, uint8_t a4, uint8_t a5, uint8_t a6);
 void sub_1423adab0(struct s_1423adab0_0 *a1, struct s_1423adab0_1 *a2, uint64_t a3);
-int32_t sub_1423adcd0(struct s_1423adcd0_0 *a1, struct s_1423adcd0_1 *a2);
+void sub_1423adcd0(struct s_1423adcd0_0 *a1, struct s_1423adcd0_1 *a2);
 void sub_1423add70(struct s_1423add70_0 *a1, uint32_t a2);
 void sub_1423addb0(struct s_1423addb0_0 *a1, uint32_t a2);
 

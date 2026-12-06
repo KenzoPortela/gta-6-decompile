@@ -17,12 +17,12 @@
 #include "unsorted/144f1bb50.h"
 #include "unsorted/1451f88f0.h"
 
-void class_1464f7130::vf4(struct s_14004dc20_0 *a2)
+int32_t class_1464f7130::vf4(struct s_14004dc20_0 *a2)
 {
     struct s_140c1e3b0_0 *v1;
 
     v1 = (struct s_140c1e3b0_0 *)sub_144e587b0(a2, this->f0x14_32);
-    sub_140c1e3b0(v1, ((struct s_1400016d0_33 *)(sub_144e6ea00(a2, this->f0x10_32)))); return;
+    return sub_140c1e3b0(v1, sub_144e6ea00(a2, this->f0x10_32));
 }
 
 int32_t sub_140c1e3b0(struct s_140c1e3b0_0 *a1, struct s_140c1e520_1 *a2)
@@ -42,7 +42,7 @@ int32_t sub_140c1e3b0(struct s_140c1e3b0_0 *a1, struct s_140c1e520_1 *a2)
     }
     v1 = (void *)a1->f0x20_64;
     v2 = v1 == NULL;
-    if (!v2 && (*(uint8_t *)(((char *)(v1)) + 986) & 0x1f) == 11) {
+    if (!v2 && (*(uint8_t *)(v1 + 986) & 0x1f) == 11) {
         return 0;
     }
     if ((uint8_t)sub_140c1e520(a1, a2) != 0) {
@@ -60,7 +60,7 @@ int32_t sub_140c1e3b0(struct s_140c1e3b0_0 *a1, struct s_140c1e520_1 *a2)
         v6 = v3;
         goto L_b15;
     }
-    if ((*(uint8_t *)(((char *)(v1)) + 1050) & 8) != 0) {
+    if ((*(uint8_t *)(v1 + 1050) & 8) != 0) {
         v6 = v3;
     } else {
         v7 = (struct s_140c1e3b0_33 *)sub_144f1bf10(v3);
@@ -80,7 +80,7 @@ int32_t sub_140c1e3b0(struct s_140c1e3b0_0 *a1, struct s_140c1e520_1 *a2)
             }
             v11 = (struct s_144dc4670_1 *)sub_1451f88f0(v8, v9, 2);
             if (v11 != NULL) {
-                v12 = ((uint64_t)(sub_144dc4670(a1, v11, 0, 0)));
+                v12 = sub_144dc4670(a1, v11, 0, 0);
                 v6 = (uint32_t)v12;
                 if (!v5 && (uint8_t)v12 != 0) goto L_b15;
                 return v6;
@@ -91,7 +91,7 @@ int32_t sub_140c1e3b0(struct s_140c1e3b0_0 *a1, struct s_140c1e520_1 *a2)
         return (v6 & 0xffffffffffffff00) | 1;
     }
 L_b15:
-    v13 = (struct s_140c1e3b0_34 *)sub_144eb37f0(((char *)((void *)v4)) + 64);
+    v13 = (struct s_140c1e3b0_34 *)sub_144eb37f0((void *)v4 + 64);
     if (v13 == NULL) {
         return (v6 & 0xffffffffffffff00) | 1;
     }

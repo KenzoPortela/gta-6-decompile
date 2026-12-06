@@ -10,12 +10,12 @@
 #include "unsorted/1451ae770.h"
 #include "unsorted/1453159b0.h"
 
-int32_t sub_145d28b90(struct s_144f65410_1 *a1, void *a2, void *a3, uint128_t a4, uint64_t a5, uint32_t a6, uint8_t a7, uint8_t a8)
+void sub_145d28b90(struct s_144f65410_1 *a1, void *a2, void *a3, uint128_t a4, uint64_t a5, uint32_t a6, uint8_t a7, uint8_t a8)
 {
     void *v1, *v5;
     uint8_t v2, v9;
     uint128_t v3, v4, v6;
-    uint64_t v7, v10, v11;
+    uint64_t v7, v10;
     uint32_t v8;
     uint128_t local_918;
     uint8_t local_908[32];
@@ -51,15 +51,15 @@ int32_t sub_145d28b90(struct s_144f65410_1 *a1, void *a2, void *a3, uint128_t a4
     sub_1451ae770(local_8e8, v1, v8, 0);
     v9 = a7;
     *(uint64_u *)&local_8e8[1144] = 0x800000;
-    v10 = sub_1400d0610(local_8e8, v9);
+    sub_1400d0610(local_8e8, v9);
     *(uint64_u *)&local_2b8[48] = 128;
     *(uint32_u *)&local_8e8[1572] = 0;
-    v11 = *(uint64_u *)&local_8e8[1576];
-    if ((uint64_t)local_2b8 != v11 && v11 != 0) {
-        sub_144d9c130(v11);
+    v10 = *(uint64_u *)&local_8e8[1576];
+    if ((uint64_t)local_2b8 != v10 && v10 != 0) {
+        sub_144d9c130(v10);
     }
     *(uint32_u *)&local_8e8[1568] = 6;
     *(uint64_u *)&local_8e8[1576] = 0;
     sub_144f67c80(local_8e8);
-    return v10;
+    return;
 }

@@ -9,7 +9,7 @@ void class_1465e1ef0::ctor_2()
 
     this->vt = ((struct class_1465e1ef0_vtbl *)((void *)&g_1465e1ef0));
     v1 = (void *)this->f0x8_64;
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
+    if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1); return;
     }
     return;

@@ -3,7 +3,7 @@
 #include "unsorted/142d9e230.h"
 #include "unsorted/140096250.h"
 
-void sub_142d9e230(struct s_142d9e230_0 *a1, uint32_t a2)
+int32_t sub_142d9e230(struct s_142d9e230_0 *a1, uint32_t a2)
 {
     uint32_t v1;
 
@@ -12,5 +12,5 @@ void sub_142d9e230(struct s_142d9e230_0 *a1, uint32_t a2)
         a1->f0x20_32 = v1 + 1;
         *(uint32_u *)((void *)a1 + ((uint64_t)v1 << 2) + 36) = a2;
     }
-    return;
+    return v1;
 }

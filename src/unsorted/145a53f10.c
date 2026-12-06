@@ -19,7 +19,7 @@ void sub_145a53f10(void *a1, struct s_145a53f10_1 *a2)
     struct s_145a53f10_33 *v5;
     uint8_t local_50[48];
 
-    if ((uint8_t)VCALL(a1, 85)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 85))(a1)   == 0) {
         return;
     }
     v1 = sub_1450e1520(a2->f0x9c_32);

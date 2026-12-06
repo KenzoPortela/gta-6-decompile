@@ -8,16 +8,17 @@
 void sub_14093a7a0(struct s_14093a7a0_0 *a1, uint16_t a2)
 {
     uint32_t v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     v1 = a1->f0x1414_32;
     if (v1 == 0) {
         return;
     }
-    v2 = 0;
-    while (*(uint16_u *)((void *)a1 + v2 + 5144) != a2) {
-        v2 = v2 + 2;
-        if ((uint64_t)v1 << 1 == v2) {
+    v2 = (uint64_t)v1 << 1;
+    v3 = 0;
+    while (*(uint16_u *)((void *)a1 + v3 + 5144) != a2) {
+        v3 = v3 + 2;
+        if (v2 == v3) {
             return;
         }
     }

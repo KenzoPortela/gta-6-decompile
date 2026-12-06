@@ -19,9 +19,9 @@ void sub_142076d00(struct s_142076d00_0 *a1, uint8_t a2, uint128_t a3)
     struct s_1452dfd90_0 *v1;
     struct s_142076d00_32 *v2;
     uint32_t v3, v6, v9;
-    v256_t v4, v10, v12;
-    uint64_t v5, v7, v8, v11, v15;
-    uint128_t v13, v14;
+    v256_t v4, v11, v12, v14;
+    uint64_t v5, v7, v8, v10, v13, v17;
+    uint128_t v15, v16;
 
     if (a1->f0x88_64 != 0) {
         sub_140004b40(&g_14abbf350);
@@ -63,25 +63,27 @@ void sub_142076d00(struct s_142076d00_0 *a1, uint8_t a2, uint128_t a3)
         if (*(uint64_u *)(g_149251530 + (v5 << 3)) == (uint64_t)v2) {
             v9 = v6 - 1;
             if (v9 > v5) {
-                v10 = zext256_64(~v5 + v9);
-                v11 = 0;
+                v10 = (v7 + v9) & 0xfffffffffffffffc;
+                v11 = zext256_64(~v5 + v9);
+                v12 = xor256(v_shuffle64x4(v11, v11, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
+                v13 = 0;
                 do {
-                    v12 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v11), zext256_64(v11), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), xor256(v_shuffle64x4(v10, v10, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000))), v_eq32x8(v4, v4));
-                    __unknown("unlifted vpmaskmovq mem=read",   v11,   v8,   trunc128_256(v12),   extract128_256(v12, 128),   &v13,   &v14);
-                    __unknown("unlifted vpmaskmovq mem=rw",   v11,   v8,   trunc128_256(v12),   v14,   extract128_256(v12, 128),   v13);
-                    v11 = v11 + 4;
-                } while (((v7 + v9) & 0xfffffffffffffffc) != v11);
+                    v14 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v13), zext256_64(v13), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v12), v_eq32x8(v4, v4));
+                    __unknown("unlifted vpmaskmovq mem=read",   v13,   v8,   trunc128_256(v14),   extract128_256(v14, 128),   &v15,   &v16);
+                    __unknown("unlifted vpmaskmovq mem=rw",   v13,   v8,   trunc128_256(v14),   v16,   extract128_256(v14, 128),   v15);
+                    v13 = v13 + 4;
+                } while (v10 != v13);
             }
             *(uint32_u *)&g_149251580 = v9;
-            v15 = v9;
+            v17 = v9;
             v6 = v9;
         } else {
-            v15 = v6;
+            v17 = v6;
         }
         v5 = v5 + 1;
-        if (v5 >= v15) break;
         v7 = v7 - 1;
         v8 = v8 + 8;
+        if (v5 >= v17) break;
     }
     return;
 }

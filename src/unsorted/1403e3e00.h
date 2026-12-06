@@ -54,7 +54,7 @@ extern uint32_t g_14aac16c4;
 extern uint8_t g_14aac16e0;
 
 void sub_1403e3e00(uint32_t a1);
-uint128_t sub_1403e3ec0(void *a1, uint32_t a2);
+void sub_1403e3ec0(void *a1, uint32_t a2);
 void sub_1403e3ef0(void);
 void sub_1403e3f90(uint32_t a1, int32_t a2, uint8_t a3);
 

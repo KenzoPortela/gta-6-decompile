@@ -51,8 +51,8 @@ void sub_14047dca0(struct class_1466b0810 *a1, struct s_14047dca0_1 *a2)
     uint128_t local_48;
     uint128_t local_38;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(a1)));
-    sub_1452fe1d0(((struct s_1401774e0_36 *)(a1)), &local_38);
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(a1)));
+    sub_1452fe1d0(((struct class_1463ca1c0 *)(a1)), &local_38);
     VCALL(a2, 142)(a2, local_88, (a1->f0x140_32 >> 10) & 1);
     VCALL(a2, 137)(a2, &local_48, (a1->f0x140_32 >> 10) & 1);
     v1 = local_38;

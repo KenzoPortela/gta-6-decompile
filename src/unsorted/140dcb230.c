@@ -37,8 +37,12 @@ void sub_140dcb230(struct s_140dcb230_0 *a1, struct s_140dcb230_1 *a2)
     v4 = lshr32((uint32_t)v1->f0x38_16, v3);
     v5 = ((uint32_t)a2->f0x12_8 >> 1) & 0xf;
     v6 = lshr32((uint32_t)v2->f0x38_16, v5);
-    if (v4 + (v4 == 0) == v6 + (v6 == 0) && (v7 = lshr32((uint32_t)v1->f0x3a_16, v3), v8 = lshr32((uint32_t)v2->f0x3a_16, v5), v7 + (v7 == 0) == v8 + (v8 == 0)) && (v9 = lshr32(v1->f0x3e_8 != 3 ? 1 : (uint32_t)v1->f0x3c_16, v3), v10 = lshr32(v2->f0x3e_8 != 3 ? 1 : (uint32_t)v2->f0x3c_16, v5), v9 + (v9 == 0) == v10 + (v10 == 0))) {
-        sub_1404f40b0(a2, a1); return;
+    if (v4 + (v4 == 0) == v6 + (v6 == 0) && (v7 = lshr32((uint32_t)v1->f0x3a_16, v3), v8 = lshr32((uint32_t)v2->f0x3a_16, v5), v7 + (v7 == 0) == v8 + (v8 == 0))) {
+        v9 = lshr32(v1->f0x3e_8 != 3 ? 1 : (uint32_t)v1->f0x3c_16, v3);
+        v10 = lshr32(v2->f0x3e_8 != 3 ? 1 : (uint32_t)v2->f0x3c_16, v5);
+        if (v9 + (v9 == 0) == v10 + (v10 == 0)) {
+            sub_1404f40b0(a2, a1); return;
+        }
     }
     *(v256_u *)local_a8 = v256(0, 0, 0, 0);
     *(uint64_u *)&local_a8[32] = 0x3f8000003f800000;

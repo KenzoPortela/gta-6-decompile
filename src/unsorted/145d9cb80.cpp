@@ -33,7 +33,7 @@ void class_146522ee0::vf31()
         } else if ((v3->f0x10_8 & 0x20) != 0) {
             v4 = v2;
         } else if ((uint8_t)sub_144dd11b0(v2) != 0) {
-            if (((uint64_t)(sub_144de6230(v2))) != (uint64_t)v5) {
+            if (sub_144de6230(v2) != (uint64_t)v5) {
                 v4 = v2;
             } else {
                 sub_143a48c90(v1);
@@ -48,7 +48,7 @@ void class_146522ee0::vf31()
     v7 = (struct s_1452d2330_0 *)this->f0x130_64;
     if (v7 != NULL) {
         sub_1452d2330(v7);
-        sub_144d9c130(((uint64_t)(v7)));
+        sub_144d9c130(v7, 24);
         this->f0x130_64 = 0;
     }
     return;

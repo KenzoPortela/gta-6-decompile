@@ -46,7 +46,7 @@ int32_t class_14666e300::vf28()
     if (v7 > 13 || !(((uint32_t)9864 >> (v7 & 0x1f)) & 1)) {
         sub_14157b6c0(v1, 1, 0);
     } else {
-        sub_1403dd960(((struct class_14650fd50 *)(sub_14157b710(v1))), 1, 1);
+        sub_1403dd960(sub_14157b710(v1), 1, 1);
     }
     return 0;
 }

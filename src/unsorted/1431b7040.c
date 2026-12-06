@@ -11,8 +11,8 @@ int32_t sub_1431b7040(void *a1, uint64_t a2, struct s_1431b7040_2 *a3)
     struct s_1404dea80_0 *v1;
 
     v1 = *(ptr_u *)a1;
-    if ((uint32_t)VCALL(a3, 2)(a3)   != 6) {
-        if ((uint32_t)VCALL(a3, 2)(a3)   != 7) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a3, 2))(a3)   != 6) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(a3, 2))(a3)   != 7) {
             return 0;
         }
     }

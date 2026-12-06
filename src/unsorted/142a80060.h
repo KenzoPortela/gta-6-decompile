@@ -19,7 +19,7 @@ _Static_assert(sizeof(struct s_142a80090_0) == 1736, "");
 struct s_142a80060_0;
 struct s_142a80090_0;
 
-void sub_142a80060(struct s_142a80060_0 *a1, void *a2);
+int8_t sub_142a80060(struct s_142a80060_0 *a1, void *a2);
 int8_t sub_142a80090(struct s_142a80090_0 *a1, uint32_t a2, void *a3);
 
 #ifdef __cplusplus

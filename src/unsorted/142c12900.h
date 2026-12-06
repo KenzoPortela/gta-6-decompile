@@ -123,7 +123,7 @@ struct s_142c12c20_1;
 void sub_142c12900(struct s_142c12900_0 *a1);
 void sub_142c12af0(struct s_142c12b30_1 *a1, uint64_t a2);
 void sub_142c12b30(struct s_142c12b30_0 *a1, struct s_142c12b30_1 *a2, uint64_t a3);
-uint64_t sub_142c12c20(struct s_142c12c20_0 *a1, struct s_142c12c20_1 *a2);
+void sub_142c12c20(struct s_142c12c20_0 *a1, struct s_142c12c20_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -14,7 +14,7 @@
 #include "unsorted/144e2c5b0.h"
 #include "unsorted/144f9fd70.h"
 
-void class_1466d7820::vf31()
+uint64_t class_1466d7820::vf31()
 {
     struct s_141279160_32 *v1;
     uint32_t v2, v4, v7;
@@ -27,7 +27,7 @@ void class_1466d7820::vf31()
     v1 = (struct s_141279160_32 *)this->f0x10_64;
     if (v1 == NULL) {
         this->f0x258_8 = 0;
-        ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31(); return;
+        return ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31();
     }
     v2 = v1->f0x9c_32;
     v3 = (struct s_141279160_33 *)sub_144dd79f0(v2);
@@ -40,7 +40,7 @@ void class_1466d7820::vf31()
             v7 = v2;
         } else {
             sub_1412792b0(v5);
-            sub_1412792e0(((struct s_1405b0910_0 *)(((char *)((void *)v5)) + 384)), v1, v3);
+            sub_1412792e0((void *)v5 + 384, v1, v3);
             v7 = v1->f0x9c_32;
         }
         v8 = (struct s_141279160_35 *)sub_144d9f7c0(v7);
@@ -52,7 +52,7 @@ void class_1466d7820::vf31()
                     sub_14004f4b0(v8);
                 }
             }
-            sub_144e2ccb0(((struct s_1402f34d0_38 *)(v8)), 0);
+            sub_144e2ccb0(v8, 0);
             sub_14059f5e0(this);
             if (this->f0x25a_8 == 1) {
                 v8->f0x62c1_8 = v8->f0x62c1_8 & 0xbf;
@@ -66,5 +66,5 @@ void class_1466d7820::vf31()
     v9 = sub_144fa1860(v4) + 3672;
     *(uint8_t *)v9 = *(uint8_t *)v9 & 0xcf;
     this->f0x258_8 = 0;
-    ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31(); return;
+    return ((struct class_1465f5630 *)((struct class_1465f5630 *)this))->vf31();
 }

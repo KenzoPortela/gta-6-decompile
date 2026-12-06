@@ -35,7 +35,7 @@ _Static_assert(sizeof(struct class_1462f1610_vtbl) == 200, "");
 #define FD_FIELDS_class_1462f1610 FD_FIELDS_class_146209118
 struct class_1462f1610 { union { struct class_1462f1610_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462f1610 
 #ifdef __cplusplus
-struct class_1462f1610 * ctor(); void vf1(void *a2); void vf17(); void vf18(); void vf8(); void vf9();
+int8_t vf1(void *a2); int8_t vf18(); int8_t vf9(); struct class_1462f1610 * ctor(); void vf17(); void vf8();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462f1610) == 408, "");
@@ -44,7 +44,7 @@ struct class_1462f1610;
 
 extern const uint8_t g_1462f1610[];
 
-void sub_1427daa20(void);
+struct class_1462f1610 *sub_1427daa20(void);
 void sub_1427daa50(uint64_t a1, struct class_1462f1610 *a2);
 
 #ifdef __cplusplus

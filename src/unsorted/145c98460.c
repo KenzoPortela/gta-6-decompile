@@ -11,7 +11,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void sub_145c98460(struct class_14619bac0 *a1, uint64_t a2)
+void sub_145c98460(struct class_14619bac0 *a1, void *a2)
 {
     uint64_t v1, v3;
     struct s_145c98460_33 *v2, *v4;
@@ -31,7 +31,7 @@ void sub_145c98460(struct class_14619bac0 *a1, uint64_t a2)
         if (v3 != 0) {
             ((fn_t)v3)(((uint64_t)v2 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 104);
     }
     v4 = (struct s_145c98460_33 *)sub_144f97130(104);
     if (v4 != NULL) {

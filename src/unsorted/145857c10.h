@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_145857c10_2 s_140096f50_134
+#define s_145857c10_2 s_140096f50_129
 #define s_145857de0_0 s_140003c30_33
 #define s_145857de0_2 s_14003aff0_32
 #define s_145857e00_0 s_140395ba0_33
@@ -88,7 +88,7 @@ struct s_145857f10_1 {
 _Static_assert(sizeof(struct s_145857f10_1) == 128, "");
 
 struct s_145857c10_1;
-struct s_140096f50_134;
+struct s_140096f50_129;
 struct s_145857c70_0;
 struct s_140003c30_33;
 struct s_14003aff0_32;
@@ -109,11 +109,11 @@ void sub_145857c70(struct s_145857c70_0 *a1, uint128_t a2, uint8_t a3);
 int32_t sub_145857db0(uint64_t a1);
 int32_t sub_145857dc0(uint32_t a1);
 void sub_145857de0(struct s_145857de0_0 *a1, uint32_t a2, struct s_145857de0_2 *a3);
-uint128_t sub_145857e00(struct s_145857e00_0 *a1, uint32_t a2, struct s_145857e00_2 *a3, uint128_t a4);
+void sub_145857e00(struct s_145857e00_0 *a1, uint32_t a2, struct s_145857e00_2 *a3, float a4);
 void sub_145857e20(struct s_145857e20_0 *a1, uint32_t a2, struct s_145857e20_2 *a3);
 int32_t sub_145857e50(uint32_t a1);
 void sub_145857e70(uint32_t a1, uint32_t a2, void *a3);
-int8_t sub_145857eb0(struct s_145857eb0_0 *a1, struct s_145857eb0_1 *a2, float a3);
+void sub_145857eb0(struct s_145857eb0_0 *a1, struct s_145857eb0_1 *a2, float a3);
 int32_t sub_145857f10(struct s_145857f10_0 *a1, struct s_145857f10_1 *a2);
 
 #ifdef __cplusplus

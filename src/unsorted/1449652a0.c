@@ -5,7 +5,7 @@
 #include "unsorted/140b98130.h"
 #include "unsorted/1443669e0.h"
 
-void sub_1449652a0(struct s_140b98130_0 *a1, void *a2)
+uint64_t sub_1449652a0(struct s_140b98130_0 *a1, void *a2)
 {
     uint128_t v1, v2, v3;
     uint64_t v4;
@@ -16,11 +16,10 @@ void sub_1449652a0(struct s_140b98130_0 *a1, void *a2)
     v3 = v_fround_rtz32x4(v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fneg32x4(v2), u128(0x4200000042000000, 0x4200000042000000), u128(0x3f8000003f800000, 0x3f8000003f800000)), v2, v2), v1));
     v4 = v_truncsats32to16x4(v_ftosi_rtz32x4(v3));
     local_18 = v_shuffle32x4(v_shuffle32x4(v1, v_fmuladd32x4(v_fneg32x4(v3), u128(0x4200000042000000, 0x4200000042000000), v1), 4, 5, 2, 3), ((uint128_t)v4 << 64) | v4, 0, 1, 2, 4);
-    sub_1443669e0(a1, &local_18);
-    return;
+    return sub_1443669e0(a1, &local_18);
 }
 
-void sub_144965300(void *a1)
+uint64_t sub_144965300(void *a1)
 {
     void *v1;
     uint64_t v2, v4, v5;
@@ -44,6 +43,5 @@ void sub_144965300(void *a1)
     }
     v6 = (struct s_140b98130_0 *)v3->f0x10_64;
     local_18 = *(uint128_u *)(v1 + 8);
-    sub_1449652a0(v6, &local_18);
-    return;
+    return sub_1449652a0(v6, &local_18);
 }

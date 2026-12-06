@@ -122,7 +122,10 @@ L_b18:
     v29 = *(ptr_u *)&g_14abb6918;
     v30 = v28 & 0x1ffff;
     v31 = *(uint32_u *)(v29->f0x28_64 + ((uint64_t)v30 << 2));
-    if ((~v31 & v29->f0x30_32) != 0 || (v31 & 0x7fe0000) != (v28 & 0xfffe0000)) {
+    if ((~v31 & v29->f0x30_32) != 0) {
+        return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
+    }
+    if ((v31 & 0x7fe0000) != (v28 & 0xfffe0000)) {
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     v32 = (void *)v29->f0x0_64;

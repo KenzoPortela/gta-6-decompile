@@ -135,7 +135,7 @@ struct s_14002cd70_0;
 void sub_1451d5a50(struct s_1451d5a50_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4, uint8_t a5, uint64_t a6);
 float sub_1451d5dd0(void *a1, void *a2, void *a3, float a4, uint64_t a5);
 void sub_1451d5e40(struct s_1451d5e40_0 *a1, struct s_1451d5e40_1 *a2, uint128_t a3, uint8_t a4, uint8_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint64_t a9, uint32_t a10);
-uint128_t sub_1451d6360(struct s_1451d6360_0 *a1, uint8_t a2, uint64_t a3, struct s_1451d6360_3 *a4, uint64_t a5);
+void sub_1451d6360(struct s_1451d6360_0 *a1, uint8_t a2, uint64_t a3, struct s_1451d6360_3 *a4, uint64_t a5);
 uint128_t sub_1451d64b0(struct s_1451d64b0_0 *a1, uint128_t a2, struct s_1451d64b0_2 *a3);
 uint128_t sub_1451d67c0(struct s_1451d67c0_0 *a1, uint8_t a2, float a3, uint128_t a4);
 

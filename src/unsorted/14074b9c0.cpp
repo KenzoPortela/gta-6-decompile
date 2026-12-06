@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/14074b9c0.h"
 
-void class_1465bd790::vf2()
+int8_t class_1465bd790::vf2()
 {
-    uint8_t v1;
+    uint8_t v1, v3;
     void *v2;
 
     this->f0x25_8 = this->f0x24_8;
@@ -17,13 +17,14 @@ void class_1465bd790::vf2()
     }
     this->f0x24_8 = v1;
     this->sub_14074ba10();
-    this->f0x29_8 = this->f0x29_8 | (uint8_t)(this->f0x24_8 != 0 ? (uint32_t)(this->f0x25_8 ^ 1) : 0);
-    return;
+    v3 = this->f0x25_8 ^ 1;
+    this->f0x29_8 = this->f0x29_8 | (uint8_t)(this->f0x24_8 != 0 ? (uint32_t)v3 : 0);
+    return v3;
 }
 
 void class_1465bd790::sub_14074ba10()
 {
-    if (__builtin_expect(!!(this->f0x24_8 == 0), 1)) {
+    if (this->f0x24_8 == 0) {
         this->f0x30_8 = 1;
     }
     return;

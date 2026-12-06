@@ -29,8 +29,6 @@ struct s_14041fc70_0 {
             uint8_t f0x88_8;
             uint8_t _pad_0x89[7];
             uint32_t f0x90_32;
-            uint8_t _pad_0x94[620];
-            uint64_t f0x300_64;
         };
         struct __attribute__((packed)) {
             uint16_t f0x0_16;
@@ -44,7 +42,7 @@ struct s_14041fc70_0 {
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14041fc70_0) == 776, "");
+_Static_assert(sizeof(struct s_14041fc70_0) == 148, "");
 
 struct s_14041fc70_0;
 

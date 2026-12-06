@@ -27,7 +27,7 @@ void *sub_141972c90(void *a1, uint64_t a2)
     if (v1 == NULL) {
         return NULL;
     }
-    if ((uint32_t)VCALL(v1, 48)(v1, a1)   != 4) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v1, 48))(v1, a1)   != 4) {
         return sub_141972dc0(sub_141972d70(a1, (__clobbered_rdx & 0xffffffffffffff00) | 1));
     }
     v2 = a2 != 0 ? (uint32_t)a2 : 0x80000;
@@ -116,7 +116,7 @@ uint64_t sub_141972e90(struct s_141972e90_0 *a1, void *a2)
         v2 = NULL;
         v3 = 0;
     } else {
-        v2 = (void *)sub_140104070(a2, v1);
+        v2 = (void *)sub_140104070(a2, v1, 16);
         if (v2 == NULL) {
             return (uint64_t)a1;
         }

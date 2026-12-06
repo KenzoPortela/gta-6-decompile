@@ -19,14 +19,14 @@ int8_t class_14671dd10::vf1(struct s_140242850_1 *a2, struct s_140066da0_32 *a3)
     if (v1 != NULL) {
         v2 = (struct s_143150e40_32 *)sub_143149450(v1, this->f0x10_32);
         if (v2 != NULL) {
-            v3 = *(uint128_t *)(((char *)((void *)v2)) + 112);
+            v3 = *(uint128_t *)((void *)v2 + 112);
             v4 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v3, v3, 4, 12, 5, 13, 6, 14, 7, 15), 16));
-            v5 = *(v256_u *)(((char *)((void *)v2)) + 64);
+            v5 = *(v256_u *)((void *)v2 + 64);
             a3->f0x20_64 = v2->f0x60_64;
             v6 = v2->f0x68_64;
             a3->f0x28_64 = v6;
             *(v256_u *)a3 = v5;
-            *(uint128_t *)(((char *)((void *)a3)) + 48) = v_fmuladd32x4(v_shuffle64x2(v4, v4, 1, 3), 0x4200000042000000, v3);
+            *(uint128_t *)((void *)a3 + 48) = v_fmuladd32x4(v_shuffle64x2(v4, v4, 1, 3), 0x4200000042000000, v3);
             return 1;
         }
     }

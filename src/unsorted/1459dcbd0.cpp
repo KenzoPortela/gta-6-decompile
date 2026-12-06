@@ -9,7 +9,7 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/140677700.h"
 
-void sub_1459dcbd0(void *a1, struct s_1459dcbd0_1 *a2)
+uint64_t sub_1459dcbd0(void *a1, struct s_1459dcbd0_1 *a2)
 {
     uint32_t v1;
     void *v2;
@@ -23,11 +23,10 @@ void sub_1459dcbd0(void *a1, struct s_1459dcbd0_1 *a2)
             ((struct class_146188928 *)(local_28))->sub_142217b80();
         }
     }
-    v2 = ((char *)(a1)) + 640;
-    sub_140004b40(((struct s_140004b40_0 *)(v2)));
-    sub_1459dcc50(((struct s_1459dcc50_0 *)(((char *)(a1)) + 608)), a2);
-    sub_144d9dab0(((struct s_140004b40_0 *)(v2)));
-    return;
+    v2 = a1 + 640;
+    sub_140004b40(v2);
+    sub_1459dcc50(a1 + 608, a2);
+    return sub_144d9dab0(v2);
 }
 
 void sub_1459dcc50(struct s_1459dcc50_0 *a1, void *a2)
@@ -62,9 +61,9 @@ void sub_1459dcc50(struct s_1459dcc50_0 *a1, void *a2)
         v5 = *(uint8_t *)&local_40[40];
         if ((v5 & 1) == 0) {
             *(uint8_t *)&local_40[40] = v5 | 1;
-            v1 = ((struct s_140007b80_0 *)(*(ptr_u *)&local_40[8]));
+            v1 = *(ptr_u *)&local_40[8];
         } else {
-            v6 = ((struct s_1459dcc50_33 *)(*(ptr_u *)&local_40[8]));
+            v6 = *(ptr_u *)&local_40[8];
             if (v6 == NULL) {
                 v7 = *(uint64_u *)&local_40[16];
                 if (((((uint8_t)v7 & 1) == 0) | (v7 < 2)) != 0) {
@@ -72,7 +71,7 @@ void sub_1459dcc50(struct s_1459dcc50_0 *a1, void *a2)
                 } else {
                     v8 = v7 & 0xfffffffffffffffe;
                     *(uint64_u *)&local_40[16] = v8;
-                    v1 = ((struct s_140007b80_0 *)(*(ptr_u *)v8));
+                    v1 = *(ptr_u *)v8;
                     *(ptr_u *)&local_40[8] = v1;
                 }
             } else {

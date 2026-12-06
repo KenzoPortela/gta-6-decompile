@@ -35,11 +35,11 @@ int32_t sub_143a7cdd0(struct s_143a7cdd0_0 *a1, struct s_143a7cdd0_1 *a2, void *
             v6 = (uint32_t)(v4 + v5) / 1365;
             v7 = *(uint64_u *)(*(uint64_u *)(a2->f0x88_64 + 16) + (v6 << 4)) + (uint64_t)(v5 - v6 * 1365 + (uint32_t)v4) * 12;
             v8 = *(uint32_u *)v7;
-            if (v8 == -1) goto continue_143a7cef2;
+            if (v8 == -1) goto continue_b11;
             v9 = (void *)(v7 + 4);
-            if (*(uint16_u *)v9 == 0xffff) goto continue_143a7cef2;
+            if (*(uint16_u *)v9 == 0xffff) goto continue_b11;
             v10 = (struct s_143a7cdd0_33 *)sub_144f0eb80(v8, 0);
-            if (v10 == NULL) goto continue_143a7cef2;
+            if (v10 == NULL) goto continue_b11;
             v11 = *(uint16_u *)v9;
             v12 = ((v11 >> 2) * 0x5817) >> 21;
             v13 = *(uint64_u *)(*(uint64_u *)(v10->f0x98_64 + 16) + (v12 << 4)) + (uint64_t)(v12 * 0xfffffe8c + v11) * 44;
@@ -48,7 +48,7 @@ int32_t sub_143a7cdd0(struct s_143a7cdd0_0 *a1, struct s_143a7cdd0_1 *a2, void *
                 v15 = a1->f0x4_32 & 0xf;
                 break;
             }
-        continue_143a7cef2:
+        continue_b11:
             v16 = a1->f0x4_32;
             v17 = (uint32_t)v4 + 1;
             v18 = v16 & 0xf;

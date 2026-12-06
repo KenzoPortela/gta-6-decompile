@@ -12,6 +12,8 @@ extern "C" {
 #define s_1416e2230_32 s_140240890_32
 #define s_1416e23c0_32 s_140240890_32
 #define s_1416e29e0_34 s_140240890_32
+#define s_1416e1080_32 s_14036b000_0
+#define s_1416e29e0_33 s_14036b000_0
 #define s_1416e13c0_32 s_140a16ed0_0
 #define s_1416e1f00_0 s_140a16ed0_0
 #define s_1416e2410_0 s_140a16ed0_0
@@ -19,7 +21,6 @@ extern "C" {
 #define s_1416e23c0_33 s_1412dcb50_33
 #define s_1416e24d0_2 s_1412dcb50_33
 #define s_1416e29e0_35 s_1412dcb50_33
-#define s_1416e29e0_33 s_1416e1080_32
 #define s_1416e1240_32 s_14004cb50_0
 #define s_1416e1240_33 s_1400fd5e0_32
 #define s_1416e1240_34 s_1403ac9f0_33
@@ -51,14 +52,6 @@ extern "C" {
 #define s_14169c3e0_1 s_1400016d0_33
 #define s_1418415a0_1 s_140003fc0_0
 
-struct s_1416e1080_32 {
-    uint64_t f0x0_64;
-    uint8_t _pad_0x8[744];
-    uint32_t f0x2f0_32;
-    uint8_t _pad_0x2f4[860];
-    uint64_t f0x650_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_1416e1080_32) == 1624, "");
 struct s_1416e13c0_34 {
     union {
         struct __attribute__((packed)) {
@@ -274,7 +267,7 @@ void sub_1416e1eb0(uint32_t a1, struct s_1418415a0_1 *a2);
 int32_t sub_1416e1ec0(uint32_t a1);
 void sub_1416e1ed0(uint32_t a1);
 void sub_1416e1ee0(uint32_t a1);
-void sub_1416e1f00(struct s_1416e1f00_0 *a1);
+int32_t sub_1416e1f00(struct s_1416e1f00_0 *a1);
 void sub_1416e1f30(void *a1);
 void *sub_1416e1f50(void *a1, void *a2);
 void *sub_1416e1fa0(void);
@@ -286,7 +279,7 @@ void sub_1416e2180(struct s_1416e2180_0 *a1, void *a2, uint32_t a3);
 void sub_1416e2230(struct s_1416e2230_0 *a1, void *a2);
 int32_t sub_1416e2330(struct class_146707560 *a1, struct s_140240750_0 *a2);
 void sub_1416e23c0(struct class_146707560 *a1, void *a2);
-void sub_1416e2410(struct s_1416e2410_0 *a1, struct s_140a11da0_0 *a2, uint16_t a3, uint32_t a4, uint32_t a5, uint64_t a6, uint32_t a7);
+int32_t sub_1416e2410(struct s_1416e2410_0 *a1, struct s_140a11da0_0 *a2, uint16_t a3, uint32_t a4, uint32_t a5, uint64_t a6, uint32_t a7);
 void sub_1416e25e0(struct s_1416e25e0_0 *a1);
 int32_t sub_1416e2820(struct s_1416e2820_0 *a1, uint32_t a2, uint32_t a3, uint8_t a4);
 

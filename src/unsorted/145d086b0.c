@@ -9,7 +9,7 @@
 #include "unsorted/141169ae0.h"
 #include "unsorted/144f200a0.h"
 
-void class_14635eab0__vf19(uint64_t a1, struct s_145d086b0_1 *a2)
+uint64_t class_14635eab0__vf19(uint64_t a1, struct s_145d086b0_1 *a2)
 {
     struct s_145d086b0_32 *v1;
     uint32_t v2, v5, v6;
@@ -37,11 +37,14 @@ void class_14635eab0__vf19(uint64_t a1, struct s_145d086b0_1 *a2)
     v7 = (void *)sub_144f200a0(v1->f0x68_32);
     if (v3 != NULL && v7 != NULL) {
         v8 = (struct s_145d086b0_35 *)sub_141169b70(v3->f0x9c_32);
-        if (v8 != NULL) {
-            if ((uint8_t)sub_1401b1330((uint8_t)v8->f0x18_32, v8->f0x40_64, v7) != 0) {
-                sub_140c9e160(v8, (__clobbered_rdx & 0xffffffffffffff00) | 1, 0); return;
+        if (v8 == NULL) {
+            v7 = (void *)v8;
+        } else {
+            v7 = (void *)sub_1401b1330((uint8_t)v8->f0x18_32, v8->f0x40_64, v7);
+            if ((uint8_t)(uint64_t)v7 != 0) {
+                return sub_140c9e160(v8, (__clobbered_rdx & 0xffffffffffffff00) | 1, 0);
             }
         }
     }
-    return;
+    return (uint64_t)v7;
 }

@@ -32,7 +32,7 @@ struct s_140214180_0;
 extern const uint8_t g_1466cb1d0[];
 extern const uint8_t g_1466cb1d4[];
 
-void class_1466cb1e0__vf0_off256(struct s_140a6ddf0_0 *a1, struct s_140a6ddf0_1 *a2);
+uint64_t class_1466cb1e0__vf0_off256(struct s_140a6ddf0_0 *a1, struct s_140a6ddf0_1 *a2);
 int32_t sub_140a6de90(void);
 int8_t sub_140a6deb0(void);
 uint64_t sub_140a6ded0(struct s_140a6ded0_0 *a1);

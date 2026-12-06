@@ -7,16 +7,16 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/145c36440.h"
 
-int8_t sub_1455530a0(struct s_1455530a0_0 *a1, float a2, uint8_t a3, uint64_t a4, uint8_t a5, uint8_t a6)
+void sub_1455530a0(struct s_1455530a0_0 *a1, float a2, uint8_t a3, uint64_t a4, uint8_t a5, uint8_t a6)
 {
     uint64_t r10;
-    uint8_t v1, v2, v7, v8, v23;
+    uint8_t v1, v2, v7, v8;
     uint32_t v3, v5, v9, v10, v11, v14, v15;
-    uint64_t v4, v12, v13, v20, v21;
+    uint64_t v4, v12, v13, v20, v21, v22;
     int32_t v6;
     int64_t v16, v19;
     float v17;
-    uint128_t v18, v22;
+    uint128_t v18, v23;
 
     v1 = a5;
     v2 = a6;
@@ -55,6 +55,7 @@ int8_t sub_1455530a0(struct s_1455530a0_0 *a1, float a2, uint8_t a3, uint64_t a4
         v8 = 1;
     } else {
         v9 = *(uint32_u *)&g_1476597f0;
+        v8 = v1;
         a1->f0x258_f32 = (float)(int64_t)(uint64_t)v9;
         if (v1 != 0) {
             v10 = *(uint32_u *)&g_1476597f8;
@@ -78,22 +79,21 @@ int8_t sub_1455530a0(struct s_1455530a0_0 *a1, float a2, uint8_t a3, uint64_t a4
             v18 = 0;
         } else {
             v19 = *(uint64_u *)&g_1476597e0;
-            v20 = 0;
+            v20 = (v16 << 2) + (v16 << 3);
+            v21 = 0;
             v18 = 0;
             do {
-                v21 = v19 + v20;
-                v20 = v20 + 12;
-                v18 = v_fadd32x4(v_shuffle32x4((uint128_t)*(uint32_u *)v21, (uint128_t)*(uint32_u *)(v21 + 8), 0, 4, 2, 3), v18);
-            } while ((uint64_t)((v16 << 2) + (v16 << 3)) != v20);
+                v22 = v19 + v21;
+                v21 = v21 + 12;
+                v18 = v_fadd32x4(v_shuffle32x4((uint128_t)*(uint32_u *)v22, (uint128_t)*(uint32_u *)(v22 + 8), 0, 4, 2, 3), v18);
+            } while (v20 != v21);
         }
-        v22 = (uint128_t)as_u32(1.0f / f32_max_x86(v17, 1.0f));
-        a1->f0x248_64 = v_fmul32x4(v18, v_shuffle32x4(v22, v22, 0, 0, 0, 0));
-        v8 = v1;
+        v23 = (uint128_t)as_u32(1.0f / f32_max_x86(v17, 1.0f));
+        a1->f0x248_64 = v_fmul32x4(v18, v_shuffle32x4(v23, v23, 0, 0, 0, 0));
     }
     a1->f0x244_8 = v8;
-    v23 = v7 | (uint8_t)a4;
-    if (v23 == 0) {
+    if ((v7 | (uint8_t)a4) == 0) {
         *(uint32_u *)&g_147659800 = v6 - 1;
     }
-    return v23;
+    return;
 }

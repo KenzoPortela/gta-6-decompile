@@ -12,8 +12,8 @@ void sub_1416cfe50(struct s_1416cfe50_0 *a1, uint64_t a2)
     struct s_1416cfe50_33 *v1;
     struct s_1416cfe50_34 *v2;
     struct s_1416cfe50_35 *v3;
-    uint32_t v4;
-    uint64_t v5, v7, v8, v9;
+    uint32_t v4, v9, v11;
+    uint64_t v5, v7, v8, v10;
     uint8_t v6;
 
     if ((int32_t)a1->f0x4_32 < 197) {
@@ -43,9 +43,9 @@ void sub_1416cfe50(struct s_1416cfe50_0 *a1, uint64_t a2)
     v6 = (uint8_t)v4 & 0x1f;
     v7 = (v4 >> 3) & 0x1ffc;
     v8 = v2->f0x10_64 + v7;
-    *(uint32_u *)v8 = *(uint32_u *)v8 | shl32(1, v6);
+    v9 = atomic_or32(v8, shl32(1, v6));
     sub_144e98dd0(v2, v4, 2);
-    v9 = v2->f0x10_64 + v7;
-    *(uint32_u *)v9 = *(uint32_u *)v9 & rol32(0xfffffffe, v6);
+    v10 = v2->f0x10_64 + v7;
+    v11 = atomic_and32(v10, rol32(0xfffffffe, v6));
     return;
 }

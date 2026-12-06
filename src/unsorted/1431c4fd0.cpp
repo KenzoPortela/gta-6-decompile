@@ -5,15 +5,15 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1452be290.h"
 
-void sub_1431c4fd0(void)
+struct class_1463d54d0 *sub_1431c4fd0(void)
 {
     struct class_1463d54d0 *v1;
 
-    v1 = (struct class_1463d54d0 *)sub_144d9c160(48);
+    v1 = (struct class_1463d54d0 *)sub_144d9c160(48, 8);
     if (v1 != NULL) {
         ((struct class_1463d54d0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_1431c5000(uint64_t a1, struct class_1463d54d0 *a2)
@@ -27,8 +27,8 @@ void sub_1431c5000(uint64_t a1, struct class_1463d54d0 *a2)
 struct class_1463d54d0 *class_1463d54d0::ctor()
 {
     ((struct class_1463d52f0 *)((struct class_1463d52f0 *)this))->ctor();
-    this->vt = ((struct class_1463d54d0_vtbl *)((void *)&g_1463d54d0));
-    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
+    this->vt = (void *)&g_1463d54d0;
+    *(uint128_u *)((void *)this + 24) = 0;
     this->f0x28_32 = 2;
     return this;
 }
@@ -37,7 +37,7 @@ struct class_1463d54d0 *class_1463d54d0::deleting_dtor(uint32_t a2)
 {
     uint64_t v1;
 
-    this->vt = ((struct class_1463d54d0_vtbl *)((void *)&g_1463d54d0));
+    this->vt = (void *)&g_1463d54d0;
     this->f0x1c_32 = 0;
     v1 = this->f0x20_64;
     if (v1 != 0) {
@@ -46,7 +46,7 @@ struct class_1463d54d0 *class_1463d54d0::deleting_dtor(uint32_t a2)
     this->f0x18_32 = 0;
     this->f0x20_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 48);
     }
     return this;
 }

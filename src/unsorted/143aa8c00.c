@@ -8,7 +8,7 @@
 #include "unsorted/1456df530.h"
 #include "unsorted/14582ac50.h"
 
-int32_t sub_143aa8c00(struct s_143aa8c00_0 *a1, void *a2, uint32_t a3, uint64_t a4, uint32_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9)
+void sub_143aa8c00(struct s_143aa8c00_0 *a1, void *a2, uint32_t a3, uint64_t a4, uint32_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9)
 {
     uint64_t v1, v2, v4, v5, v8, v9, v13;
     uint32_t v3;
@@ -29,7 +29,7 @@ int32_t sub_143aa8c00(struct s_143aa8c00_0 *a1, void *a2, uint32_t a3, uint64_t 
         do {
             v10 = *(ptr_u *)(v7 + v9);
             if (v10 != NULL && *(uint32_u *)v10 == a3) {
-                return v8;
+                return;
             }
             v9 = v9 + 8;
         } while (v8 != v9);
@@ -51,8 +51,7 @@ int32_t sub_143aa8c00(struct s_143aa8c00_0 *a1, void *a2, uint32_t a3, uint64_t 
         v13 = v12;
     }
     v14 = (void *)a1->f0x15318_64;
-    v8 = (uint16_t)v13;
     a1->f0x15320_16 = v13 + 1;
-    *(ptr_u *)(v14 + (v8 << 3)) = v11;
-    return v8;
+    *(ptr_u *)(v14 + ((uint64_t)(uint16_t)v13 << 3)) = v11;
+    return;
 }

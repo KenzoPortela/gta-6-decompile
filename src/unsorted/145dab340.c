@@ -80,13 +80,13 @@ void sub_145dab340(struct s_145dab340_0 *a1, struct s_145dab340_1 *a2)
         v27 = u128(0x3f80000000000000, 0x0);
     }
     if (a2->f0x50_32 != -1) {
-        if ((uint8_t)VCALL(v3, 81)(v3, v8, v9)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 81))(v3, v8, v9)   == 0) {
             sub_140ae0b10(v3, 0);
         }
     }
     v28 = v6 == NULL;
     if (!v28 && a2->f0x48_32 != -1) {
-        if ((uint8_t)VCALL(v6, 81)(v6)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 81))(v6)   == 0) {
             sub_140ae0b10(v6, 0);
         }
     }

@@ -7,36 +7,38 @@
 #include "unsorted/1417c7e10.h"
 #include "unsorted/1417c7e60.h"
 
-void class_1465096a0::vf3(struct s_1405e0540_0 *a2)
+uint64_t class_1465096a0::vf3(struct s_1405e0540_0 *a2)
 {
-    uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    struct s_1405e0460_1 *v1;
+    uint16_t v2;
+    void *v3, *v6;
+    uint64_t v4, v5;
 
-    ((struct class_146509660 *)((struct class_146509660 *)this))->vf3(a2);
-    v1 = this->f0x28_16;
-    if (v1 == 0) {
-        return;
+    v1 = (struct s_1405e0460_1 *)((struct class_146509660 *)((struct class_146509660 *)this))->vf3(a2);
+    v2 = this->f0x28_16;
+    if (v2 == 0) {
+        return (uint64_t)v1;
     }
-    v2 = (void *)this->f0x20_64;
-    v3 = 0;
+    v3 = (void *)this->f0x20_64;
+    v4 = (uint32_t)v2 << 3;
+    v5 = 0;
     do {
-        v4 = *(ptr_u *)(((char *)(v2)) + v3);
-        if (v4 != NULL) {
-            VCALL(v4, 3)(v4, a2);
+        v6 = *(ptr_u *)(v3 + v5);
+        if (v6 != NULL) {
+            v1 = (struct s_1405e0460_1 *)VCALL(v6, 3)(v6, a2);
         }
-        v3 = v3 + 8;
-    } while ((uint32_t)v1 << 3 != v3);
-    return;
+        v5 = v5 + 8;
+    } while (v4 != v5);
+    return (uint64_t)v1;
 }
 
-void class_146509660::vf3(struct s_1405e0540_0 *a2)
+struct s_1400535c0_34 *class_146509660::vf3(struct s_1405e0540_0 *a2)
 {
     struct s_1405e0460_1 *v1;
 
     v1 = (struct s_1405e0460_1 *)this->f0x10_64;
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_1405e0460(a2, v1); return;
+    return sub_1405e0460(a2, v1);
 }

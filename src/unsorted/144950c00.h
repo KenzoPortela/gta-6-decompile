@@ -8,7 +8,9 @@ extern "C" {
 #define s_144950c00_34 s_140003fc0_33
 
 
-void sub_144950c00(void);
+struct class_1466a1450;
+
+struct class_1466a1450 *sub_144950c00(void);
 
 #ifdef __cplusplus
 }

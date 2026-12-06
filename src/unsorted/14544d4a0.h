@@ -30,7 +30,7 @@ extern uint32_t g_14ab4a208;
 void sub_14544d4a0(void);
 void *sub_14544d820(void);
 int32_t sub_14544d850(struct class_1463de130 *a1, struct s_14544d850_1 *a2, uint64_t a3);
-uint64_t sub_14544dff0(int32_t a1, struct s_14544dff0_1 *a2);
+void sub_14544dff0(int32_t a1, struct s_14544dff0_1 *a2);
 
 #ifdef __cplusplus
 }

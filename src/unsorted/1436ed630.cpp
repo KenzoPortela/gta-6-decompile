@@ -16,7 +16,7 @@ void class_1464aac10::vf63(struct s_1400016d0_33 *a2)
     struct s_1436ed630_33 *v2;
     struct s_142c11080_0 *v3;
 
-    v1 = (struct s_1436ed630_32 *)sub_144fa45a0(((struct class_1464de9c0 *)(this)));
+    v1 = (struct s_1436ed630_32 *)sub_144fa45a0(this);
     if (v1 != NULL) {
         v2 = (struct s_1436ed630_33 *)sub_1455b60a0(v1->f0x9c_32);
         if (v2 != NULL) {

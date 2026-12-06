@@ -30,7 +30,7 @@ void sub_1400ff2c0(uint64_t a1, struct s_1400ff2c0_1 *a2, uint64_t a3, struct s_
         *(uint32_u *)*(uint64_u *)&local_c0[16] = v1;
         return;
     }
-    if ((uint8_t)VCALL(a4, 81)(a4)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a4, 81))(a4)   == 0) {
         v1 = 0;
         *(uint32_u *)*(uint64_u *)&local_c0[16] = v1;
         return;

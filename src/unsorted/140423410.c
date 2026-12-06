@@ -44,13 +44,17 @@ void sub_140423410(uint32_t a1, uint32_t a2)
             if (v7 != 0x1ffff) {
                 v8 = *(ptr_u *)&g_14abb6918;
                 v9 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)(v7 & 0x1ffff) << 2));
-                if ((~v9 & v8->f0x30_32) == 0 && (v9 & 0x7fe0000) == (v7 & 0xfffe0000) && v8->f0x0_64 != 0) {
-                    return;
+                if ((~v9 & v8->f0x30_32) == 0) {
+                    if ((v9 & 0x7fe0000) == (v7 & 0xfffe0000) && v8->f0x0_64 != 0) {
+                        return;
+                    }
                 }
             }
         }
-        if (v6 != NULL && (v6->f0x11_8 & 8) != 0 && v6->f0x8e8_64 != 0) {
-            return;
+        if (v6 != NULL && (v6->f0x11_8 & 8) != 0) {
+            if (v6->f0x8e8_64 != 0) {
+                return;
+            }
         }
     }
     v10 = (struct s_140423410_36 *)sub_1401e7700(a1, v4);

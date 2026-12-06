@@ -28,7 +28,7 @@ int32_t sub_143324e70(struct s_141ab0690_0 *a1, struct s_145059fe0_1 *a2, void *
         }
     } else {
         local_2c = (uint32_t)sub_144fc21d0(a3, 0);
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a3,   &v4);
+        sub_144fc2180(0, a3,   &v4);
         if ((uint8_t)sub_141cd5270((uint32_t)v4) != 0) {
             v3 = sub_145389480(a1, a2, &local_2c, 4, a4);
             return v3;

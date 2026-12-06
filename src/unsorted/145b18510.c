@@ -32,6 +32,7 @@ void sub_145b18510(void)
 {
     struct s_1415e6800_0 *v1;
     uint16_t v2, v3;
+    uint32_t v4;
     uint8_t local_16[6];
     uint64_t local_10;
 
@@ -54,9 +55,10 @@ void sub_145b18510(void)
     *(uint16_u *)&g_1476b4fa4 = v2;
     sub_145b18620(local_16, 1);
     v3 = *(uint16_u *)&local_16[4];
-    *(uint32_u *)&g_1476b4fa6 = *(uint32_u *)local_16;
+    v4 = *(uint32_u *)local_16;
+    *(uint32_u *)&g_1476b4fa6 = v4;
     *(uint16_u *)&g_1476b4faa = v3;
-    sub_145b18660(); return;
+    sub_145b18660((uint8_t)v4); return;
 }
 
 void sub_145b18610(void *a1)
@@ -65,7 +67,7 @@ void sub_145b18610(void *a1)
     return;
 }
 
-int8_t sub_145b18620(struct s_145b18620_0 *a1, uint32_t a2)
+void sub_145b18620(struct s_145b18620_0 *a1, uint32_t a2)
 {
     uint16_t v1;
     uint8_t v2;
@@ -76,7 +78,7 @@ int8_t sub_145b18620(struct s_145b18620_0 *a1, uint32_t a2)
     a1->f0x2_16 = v1;
     a1->f0x4_8 = v2;
     a1->f0x5_8 = 0;
-    return v2;
+    return;
 }
 
 void sub_145b18660(void)

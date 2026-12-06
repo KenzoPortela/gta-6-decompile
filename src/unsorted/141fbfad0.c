@@ -12,7 +12,7 @@ uint64_t sub_141fbfad0(struct s_141fbfad0_0 *a1)
 {
     uint16_t v1;
     struct s_1403c9020_0 *v2, *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     sub_1408ddec0(a1);
     v1 = a1->f0xa_16;
@@ -23,9 +23,10 @@ uint64_t sub_141fbfad0(struct s_141fbfad0_0 *a1)
         for (;;) {
             sub_14116f0a0(v3, 0);
             sub_1403c9020(v3);
-            if (v4 == 32) break;
             v3 = (void *)v3 + 32;
-            v4 = v4 - 32;
+            v5 = v4 - 32;
+            if (v4 == 32) break;
+            v4 = v5;
         }
     }
     if (v2 != NULL) {

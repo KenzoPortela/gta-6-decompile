@@ -220,13 +220,13 @@ void sub_14275dcf0(void);
 void sub_14275dd00(void);
 void sub_14275dd10(void);
 void sub_14275dd20(void);
-void sub_14275de00(void);
+uint64_t sub_14275de00(void);
 void sub_14275dee0(void);
 void sub_14275df00(void);
 void sub_14275df20(void);
 void sub_14275e040(void);
 void sub_14275e160(void);
-void sub_14275e170(void);
+uint64_t sub_14275e170(void);
 void sub_14275e180(void);
 void sub_14275e190(void);
 void sub_14275ebc0(void);
@@ -240,8 +240,8 @@ void sub_14275f7a0(void);
 void sub_14275f870(void *a1);
 void sub_14275fd50(void);
 void sub_14275fe40(void);
-void sub_14275fe50(void);
-void sub_14275fe70(void);
+uint64_t sub_14275fe50(void);
+uint64_t sub_14275fe70(void);
 
 #ifdef __cplusplus
 }

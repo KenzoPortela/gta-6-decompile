@@ -35,7 +35,7 @@ extern const uint8_t g_146554a10[];
 extern const uint8_t g_146554a60[];
 extern uint64_t g_1498cb7c8;
 
-void sub_141bf7250(struct s_141bf7250_0 *a1);
+uint64_t sub_141bf7250(struct s_141bf7250_0 *a1);
 uint64_t sub_141bf72d0(struct s_141bf72e0_0 *a1);
 uint64_t sub_141bf72e0(struct s_141bf72e0_0 *a1, uint32_t a2);
 

@@ -169,7 +169,9 @@ void sub_144ed82b0(struct s_144ed82b0_0 *a1)
                 v36 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v34 >> 17) & 0x1f) << 3));
                 if (v36 == NULL) continue;
                 v37 = *(uint32_u *)(v36->f0x28_64 + ((uint64_t)v35 << 2));
-                if (((v37 >> 17) & 0x3ff) != v34 >> 22 || (v38 = v36->f0x30_32, (v37 & v38) != v38)) continue;
+                if (((v37 >> 17) & 0x3ff) != v34 >> 22) continue;
+                v38 = v36->f0x30_32;
+                if ((v37 & v38) != v38) continue;
                 v39 = (void *)v36->f0x0_64;
                 if (v39 != NULL) break;
             }

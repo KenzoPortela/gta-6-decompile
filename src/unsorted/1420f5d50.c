@@ -14,8 +14,8 @@ void sub_1420f5d50(struct class_146627a50 *a1, struct s_1420f5d50_1 *a2)
     uint64_t v1, v5, v6;
     void *v2;
     struct s_144dd33e0_1 *v3;
-    int32_t v4;
-    struct s_144dd3390_0 *v7;
+    int32_t v4, v7;
+    struct s_144dd3390_0 *v8;
 
     *(uint128_u *)a2 = 0;
     v1 = sub_144ddb100(2);
@@ -33,8 +33,9 @@ void sub_1420f5d50(struct class_146627a50 *a1, struct s_1420f5d50_1 *a2)
             v5 = *(uint64_u *)&g_146df5b88;
             v6 = (uint64_t)(uint32_t)v5 * 0x5cdcfaa7 + (v5 >> 32);
             *(uint64_u *)&g_146df5b88 = v6;
-            v7 = (struct s_144dd3390_0 *)sub_144ddb100(2);
-            sub_144ffdf80(v7, *(uint32_u *)(v2 + ((int64_t)(int32_t)f32_to_i32_trunc((float)v4 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v6 & 0x7fff)) << 2) + 12), a2); return;
+            v7 = f32_to_i32_trunc((float)v4 * 3.0517578e-5f * (float)(int32_t)((uint32_t)v6 & 0x7fff));
+            v8 = (struct s_144dd3390_0 *)sub_144ddb100(2, (uint8_t)v6);
+            sub_144ffdf80(v8, *(uint32_u *)(v2 + ((int64_t)v7 << 2) + 12), a2); return;
         }
     }
     return;

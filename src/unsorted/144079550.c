@@ -12,7 +12,7 @@ int8_t sub_144079550(struct s_144079550_0 *a1, void *a2, struct s_144079550_2 *a
 {
     uint8_t v1;
     void *v2;
-    struct s_144079550_33 *v3;
+    struct s_144079550_33 *v3, *v4;
 
     v1 = a5;
     if (a2 == NULL) {
@@ -24,7 +24,8 @@ int8_t sub_144079550(struct s_144079550_0 *a1, void *a2, struct s_144079550_2 *a
         return 1;
     }
     v3 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4696);
-    if (v2 != NULL || ((uint32_t)*(uint64_u *)((v3 != NULL ? (uint64_t)v3 : (uint64_t)a1 + 104) + 16) & 0x40000) == 0) {
+    v4 = (struct s_144079550_33 *)(v3 != NULL ? (uint64_t)v3 : (uint64_t)a1 + 104);
+    if (v2 != NULL || ((uint32_t)v4->f0x10_64 & 0x40000) == 0) {
         if (v2 == NULL) {
             return 0;
         }

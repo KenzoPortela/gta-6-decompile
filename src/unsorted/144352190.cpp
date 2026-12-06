@@ -4,7 +4,7 @@
 #include "unsorted/1400546c0.h"
 #include "unsorted/140898b40.h"
 
-void class_1465e5a50::vf4()
+void *class_1465e5a50::vf4()
 {
     void *v1;
     uint128_t v2, v3, v4;
@@ -14,12 +14,12 @@ void class_1465e5a50::vf4()
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = *(uint128_t *)(((char *)(v1)) + 16);
+        v3 = *(uint128_t *)(v1 + 16);
         v4 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v3, v3, 4, 12, 5, 13, 6, 14, 7, 15), 16));
         local_18 = v_fmuladd32x4(v_shuffle64x2(v4, v4, 1, 3), 0x4200000042000000, v3);
-        v2 = sub_140899340(this->f0x8_32, ((struct s_140005a50_0 *)(&local_18)));
+        v2 = sub_140899340(this->f0x8_32, &local_18);
     }
     this->f0x28_f32 = as_f32((uint32_t)v2) + this->f0x28_f32;
     this->f0x20_f32 = as_f32((uint32_t)v2) + this->f0x20_f32;
-    return;
+    return v1;
 }

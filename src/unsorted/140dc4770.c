@@ -26,11 +26,14 @@ void sub_140dc4770(struct s_140dc4770_0 *a1, uint8_t a2)
         return;
     }
     v1 = (struct s_140dc4770_32 *)sub_1450fc9c0(a1);
-    if (v1 == NULL || (a1->f0x81_8 & 4) != 0 || !(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+    if (v1 == NULL || (a1->f0x81_8 & 4) != 0) {
         return;
     }
-    if ((uint8_t)sub_144ef4040(v1) == 0) {
-        sub_140004b40(&g_1480028a8);
+    if (!(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+        return;
+    }
+    if ((uint8_t)sub_144ef4040(v1, 28)   == 0) {
+        sub_140004b40(&g_1480028a8, 28);
         v2 = (struct s_140dc4770_33 *)sub_1450bb780(v1->f0x9c_32);
         if (v2 == NULL) {
             sub_144d9dab0(&g_1480028a8); return;

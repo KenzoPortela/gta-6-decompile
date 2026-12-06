@@ -3,7 +3,7 @@
 #include "unsorted/143a929a0.h"
 #include "unsorted/143a94d20.h"
 
-void sub_143a929a0(void)
+int32_t sub_143a929a0(void)
 {
     sub_143a94d20(&g_14924d360);
     sub_143a94d20(&g_14924d180);
@@ -20,5 +20,5 @@ void sub_143a929a0(void)
     sub_143a94d20(&g_14924bce0);
     sub_143a94d20(&g_14924bb00);
     sub_143a94d20(&g_14924b920);
-    sub_143a94d20(&g_14924b740); return;
+    return sub_143a94d20(&g_14924b740);
 }

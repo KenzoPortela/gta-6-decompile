@@ -8,5 +8,5 @@ void sub_142e5afb0(uint64_t a1)
     if (a1 == 0) {
         return;
     }
-    sub_144d9c130(a1); return;
+    sub_144d9c130(a1, 8); return;
 }

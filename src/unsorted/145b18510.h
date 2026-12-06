@@ -31,7 +31,7 @@ extern uint8_t g_1476b4fa4[];
 
 void sub_145b18510(void);
 void sub_145b18610(void *a1);
-int8_t sub_145b18620(struct s_145b18620_0 *a1, uint32_t a2);
+void sub_145b18620(struct s_145b18620_0 *a1, uint32_t a2);
 void sub_145b18660(void);
 void sub_145b18810(uint8_t a1, struct s_145b18810_1 *a2, struct s_145b18810_2 *a3, void *a4, uint64_t a5, uint64_t a6);
 

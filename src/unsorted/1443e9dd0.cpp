@@ -19,25 +19,25 @@ int8_t class_14661f390::vf4()
     }
     switch ((uint64_t)v1) {
     case 0:
-        v2 = ((struct s_1402a36a0_32 *)(*(ptr_u *)&g_14a94b7a8));
+        v2 = *(ptr_u *)&g_14a94b7a8;
         if (v2 != NULL) {
             return (int32_t)v2->f0x194_32 > 1;
         }
         break;
     case 1:
-        v3 = ((struct s_1402a36a0_32 *)(*(ptr_u *)&g_14a94b7a8));
+        v3 = *(ptr_u *)&g_14a94b7a8;
         if (v3 != NULL) {
             return (int32_t)v3->f0x194_32 > 0;
         }
         break;
     case 2:
-        v4 = ((struct s_1402a36a0_32 *)(*(ptr_u *)&g_14a94b7a8));
+        v4 = *(ptr_u *)&g_14a94b7a8;
         if (v4 != NULL) {
             return v4->f0x194_32 == 1;
         }
         break;
     case 3:
-        v5 = ((struct s_1402a36a0_32 *)(*(ptr_u *)&g_14a94b7a8));
+        v5 = *(ptr_u *)&g_14a94b7a8;
         if (v5 != NULL) {
             return (int32_t)v5->f0x194_32 < 2;
         }

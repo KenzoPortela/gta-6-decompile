@@ -304,7 +304,7 @@ int8_t sub_141763890(uint32_t a1);
 int8_t sub_141763920(struct s_141763920_0 *a1, uint32_t a2);
 void sub_141763980(struct s_141763980_0 *a1, struct s_141763980_1 *a2);
 void sub_1417639e0(struct s_1417639e0_0 *a1);
-uint64_t sub_1417642e0(struct s_1417642e0_0 *a1);
+void sub_1417642e0(struct s_1417642e0_0 *a1);
 void sub_1417655f0(struct s_1417655f0_0 *a1);
 
 #ifdef __cplusplus

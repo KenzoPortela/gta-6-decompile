@@ -6,13 +6,13 @@
 #include "unsorted/14159d9e0.h"
 #include "unsorted/144f97130.h"
 
-void class_14639b610::vf1()
+struct class_14639b670 *class_14639b610::vf1()
 {
     struct class_14639b670 *v1;
 
     v1 = (struct class_14639b670 *)sub_144f97130(16);
     if (v1 != NULL) {
-        ((struct class_14639b670 *)(v1))->ctor(((struct class_14639af80 *)(this)));
+        ((struct class_14639b670 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }

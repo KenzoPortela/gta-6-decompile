@@ -3,17 +3,17 @@
 #include "unsorted/1455c1490.h"
 #include "unsorted/1432e3ba0.h"
 
-uint128_t sub_1455c1490(struct s_1455c1490_0 *a1, struct s_1455c1490_1 *a2, void *a3)
+void sub_1455c1490(struct s_1455c1490_0 *a1, struct s_1455c1490_1 *a2, void *a3)
 {
     uint64_t v1, v2, v6, v7, v8;
     struct s_1455c1490_33 *v3;
-    float v4, v5, v10, v11, v12, v13;
+    float v4, v5, v10, v11, v12;
     struct s_1455c1490_35 *v9;
 
     if (a2 == NULL) {
         *(uint64_u *)&a1->f0xa4_32 = 0x3f8000003f800000;
         *(uint64_u *)((void *)a1 + 172) = 0x3f8000003f800000;
-        return u128(0x3f8000003f800000, 0x3f8000003f800000);
+        return;
     }
     v1 = *(uint64_u *)a3;
     v2 = (uint64_t)(uint32_t)v1 * 0x5cdcfaa7 + (v1 >> 32);
@@ -31,7 +31,6 @@ uint128_t sub_1455c1490(struct s_1455c1490_0 *a1, struct s_1455c1490_1 *a2, void
     v11 = v9->f0x34_f32;
     v12 = v9->f0x3c_f32;
     *(uint64_u *)a3 = v8;
-    v13 = f32_fma((float)(int32_t)((uint32_t)v8 & 0x7fffff), (v12 - v11) * 1.1920929e-7f, v11) * 15.0f;
-    a1->f0xb0_f32 = v13;
-    return (uint128_t)as_u32(v13);
+    a1->f0xb0_f32 = f32_fma((float)(int32_t)((uint32_t)v8 & 0x7fffff), (v12 - v11) * 1.1920929e-7f, v11) * 15.0f;
+    return;
 }

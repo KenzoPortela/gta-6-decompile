@@ -23,7 +23,8 @@ int32_t sub_145374ff0(uint8_t a1)
     }
     v3 = sub_145154160();
     if ((uint8_t)sub_144fd8550((uint32_t)v3) != 0) {
-        return sub_144fd8550(0);
+        v2 = 0;
+        return sub_144fd8550(v2);
     }
     return 0;
 }

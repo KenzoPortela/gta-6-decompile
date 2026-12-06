@@ -7,38 +7,40 @@
 #include "unsorted/1450ea610.h"
 #include "unsorted/14528ee90.h"
 
-void sub_140334170(uint64_t a1, int32_t a2)
+uint64_t sub_140334170(uint64_t a1, int32_t a2)
 {
-    sub_140334180((uint32_t)*(uint8_t *)&g_1493f35e0 << 3, (uint32_t)a2); return;
+    return sub_140334180((uint32_t)*(uint8_t *)&g_1493f35e0 << 3, (uint32_t)a2);
 }
 
-void sub_140334180(int32_t a1, int32_t a2)
+uint64_t sub_140334180(int32_t a1, int32_t a2)
 {
-    int32_t v1, v2, v3, v5;
-    uint32_t v4;
-    uint64_t v6, v7, v8, v9;
-    struct s_140334180_33 *v10;
+    int32_t v1, v2, v3, v4, v7;
+    uint32_t v5;
+    uint64_t v6, v8, v9, v10, v11;
+    struct s_140334180_33 *v12;
 
     v1 = *(uint32_u *)&g_1499f704c;
     v2 = v1 / a1;
     v3 = v1 % a1;
-    v4 = (v3 > a2) + (uint32_t)v2;
-    if (v4 == 0) {
-        return;
+    v4 = v3 >= a2 ? a2 : v3;
+    v5 = (v3 > a2) + (uint32_t)v2;
+    if (v5 == 0) {
+        return (uint32_t)v2;
     }
-    v5 = (v3 >= a2 ? a2 : v3) + v2 * a2;
-    v6 = ((int64_t)v5 << 3) + *(uint64_u *)&g_1499f7050;
-    v7 = 0;
-    v8 = (uint32_t)v5;
-    v9 = (uint32_t)a2;
+    v6 = (uint64_t)v5 << 3;
+    v7 = v4 + v2 * a2;
+    v8 = ((int64_t)v7 << 3) + *(uint64_u *)&g_1499f7050;
+    v9 = 0;
+    v10 = (uint32_t)v7;
+    v11 = (uint32_t)a2;
     do {
-        v10 = (struct s_140334180_33 *)sub_14528ee90(*(uint32_u *)(*(uint64_u *)(v6 + v7) + 156));
-        if (v10 != NULL) {
-            sub_1450ea610(v10->f0x8_64, v8, v9);
-            v8 = __clobbered_rdx;
-            v9 = __clobbered_r8;
+        v12 = (struct s_140334180_33 *)sub_14528ee90(*(uint32_u *)(*(uint64_u *)(v8 + v9) + 156));
+        if (v12 != NULL) {
+            v12 = (struct s_140334180_33 *)sub_1450ea610(v12->f0x8_64, v10, v11);
+            v10 = __clobbered_rdx;
+            v11 = __clobbered_r8;
         }
-        v7 = v7 + 8;
-    } while ((uint64_t)v4 << 3 != v7);
-    return;
+        v9 = v9 + 8;
+    } while (v6 != v9);
+    return (uint64_t)v12;
 }

@@ -9,7 +9,9 @@ extern "C" {
 #define s_1455e26e8_33 s_140001830_35
 
 
-int32_t sub_1455e2658(uint64_t a1, uint64_t a2, uint64_t a3);
+extern const uint8_t g_145f411b0[];
+
+int32_t sub_1455e2658(uint64_t a1, uint64_t a2);
 int32_t sub_1455e26e8(void);
 
 #ifdef __cplusplus

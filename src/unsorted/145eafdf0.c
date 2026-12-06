@@ -2,8 +2,11 @@
 #include "imports.h"
 #include "unsorted/145eafdf0.h"
 
-void sub_145eafdf0(void)
+struct s_145eafdf0_16 *sub_145eafdf0(void)
 {
-    *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 1560) = 20;
-    return;
+    struct s_145eafdf0_16 *v1;
+
+    v1 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+    v1->f0x618_64 = 20;
+    return v1;
 }

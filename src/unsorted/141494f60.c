@@ -5,9 +5,9 @@
 #include "unsorted/1400f0e10.h"
 #include "unsorted/142f62e00.h"
 
-uint64_t sub_141494f60(uint32_t a1, uint32_t a2)
+uint64_t sub_141494f60(uint32_t a1)
 {
-    return sub_141494f90(sub_141494f80(a1), a2);
+    return sub_141494f90(sub_141494f80(a1), __noarg);
 }
 
 uint64_t sub_141494f80(uint32_t a1)
@@ -15,12 +15,12 @@ uint64_t sub_141494f80(uint32_t a1)
     return sub_141494fb0(a1);
 }
 
-uint64_t sub_141494f90(void *a1, uint64_t a2)
+uint64_t sub_141494f90(void *a1)
 {
     if (a1 == NULL) {
         return 0;
     }
-    return VCALL(a1, 24)(a1, a2);
+    return VCALL(a1, 24)(a1);
 }
 
 uint64_t sub_141494fb0(uint32_t a1)

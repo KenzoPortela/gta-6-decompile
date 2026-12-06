@@ -7,19 +7,17 @@
 #include "unsorted/144f7b6a0.h"
 #include "unsorted/14523c810.h"
 
-int8_t sub_14087a2d0(void)
+void sub_14087a2d0(void)
 {
     bool v1;
-    uint8_t v2;
 
     v1 = (*(uint32_u *)&g_148002ef0 >> 8) & 1;
     *(uint8_t *)&g_148002ee9 = *(uint8_t *)&g_14aa552d0;
     *(uint8_t *)&g_148002eea = !v1;
     *(uint32_u *)&g_14ab5cde0 = 0;
     *(uint32_u *)&g_148002ef0 = 0;
-    v2 = (uint8_t)sub_14087a310() ^ 1;
-    *(uint8_t *)&g_14ab5cdb1 = v2;
-    return v2;
+    *(uint8_t *)&g_14ab5cdb1 = (uint8_t)sub_14087a310() ^ 1;
+    return;
 }
 
 int32_t sub_14087a310(void)

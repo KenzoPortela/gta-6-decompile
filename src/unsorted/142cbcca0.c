@@ -12,16 +12,17 @@ void sub_142cbcca0(uint64_t a1, struct s_142cbcca0_1 *a2)
 
 void sub_142cbccb0(void *a1, uint16_t a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)a2 * 56;
+    v2 = 0;
     do {
-        sub_14055dec0(*(uint64_u *)(a1 + v1 + 40));
-        v1 = v1 + 56;
-    } while ((uint64_t)a2 * 56 != v1);
+        sub_14055dec0(*(uint64_u *)(a1 + v2 + 40));
+        v2 = v2 + 56;
+    } while (v1 != v2);
     if (a1 != NULL) {
         sub_144d9c130(a1); return;
     }

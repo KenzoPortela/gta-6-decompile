@@ -6,13 +6,13 @@
 #include "unsorted/142680800.h"
 #include "unsorted/144e24ee0.h"
 
-int8_t sub_140a8b920(struct s_140a8b920_0 *a1, struct s_140a8b920_1 *a2, uint32_t a3)
+int8_t sub_140a8b920(struct s_140a8b920_0 *a1, struct s_140a8b920_1 *a2, uint64_t a3)
 {
     uint64_t v1;
     uint8_t v2;
     uint32_t v3;
 
-    v1 = sub_140a8b990(sub_144e258f0(a1->f0x320_64), a3);
+    v1 = sub_140a8b990(sub_144e258f0(a1->f0x320_64), (uint32_t)a3);
     v2 = 1;
     if (a1->f0x328_32 == (uint32_t)v1) {
         return v2;
@@ -26,10 +26,10 @@ int8_t sub_140a8b920(struct s_140a8b920_0 *a1, struct s_140a8b920_1 *a2, uint32_
     return 0;
 }
 
-int32_t sub_140a8b990(struct s_140a8b990_0 *a1, uint64_t a2)
+int32_t sub_140a8b990(struct s_140a8b990_0 *a1)
 {
     uint64_t v1;
 
-    v1 = VCALL(a1, 130)(a1, a2);
+    v1 = VCALL(a1, 130)(a1);
     return sub_142695740(a1, (uint16_t)v1);
 }

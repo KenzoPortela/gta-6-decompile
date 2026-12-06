@@ -145,7 +145,7 @@ int32_t sub_141e27fa0(void *a1)
             if (v33 == NULL) goto continue_b11;
             do {
                 v34 = (struct s_141e27fa0_33 *)v33->f0x20_64;
-                sub_144d9c130(v33);
+                sub_144d9c130(v33, 40);
                 v33 = v34;
             } while (v33 != NULL);
             v32 = *(uint32_u *)&local_88[8];

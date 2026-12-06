@@ -116,7 +116,7 @@ extern uint64_t g_146c30c80;
 extern uint32_t g_146c30c88;
 extern uint8_t g_146c30c8c;
 
-void sub_144ec8bd0(void);
+int32_t sub_144ec8bd0(void);
 void *sub_144ec8c40(uint32_t a1);
 void sub_144ec8c90(struct s_144ec8c90_0 *a1);
 void sub_144ec8f40(struct s_144ec8fa0_0 *a1, int32_t a2, uint8_t a3);

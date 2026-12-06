@@ -9,14 +9,15 @@
 int32_t sub_143127080(uint32_t a1, uint32_t a2, uint128_t a3)
 {
     uint64_t rdi;
-    uint64_t v1, v9, v11, v16, v17;
+    uint64_t v1, v9, v11, v17, v18;
     uint32_t v2, v6, v10, v14;
     void *v3, *v7, *v8;
     struct s_143127080_32 *v4;
     uint16_t v5, v13;
     struct s_143127080_34 *v12;
     bool v15;
-    float v18;
+    uint8_t v16;
+    float v19;
     uint64_t local_70;
     uint64_t local_68;
     uint64_t local_60;
@@ -63,30 +64,27 @@ int32_t sub_143127080(uint32_t a1, uint32_t a2, uint128_t a3)
     }
     v13 = v12->f0x8_16;
     v14 = v10 >> 16;
-    v15 = v12->f0x48_16 != 0;
+    v15 = v13 != 0;
+    v16 = v12->f0x48_16 != 0;
     if (v14 >= v13) {
         return 0;
     }
-    if (((v13 != 0) | v15) == 0) {
+    if ((v15 | v16) == 0) {
         return 0;
     }
-    v16 = v12->f0x0_64;
-    local_70 = (uint64_t)v14 * 52 + v16;
-    if (v16 == 0) {
+    v17 = v12->f0x0_64;
+    local_70 = (uint64_t)v14 * 52 + v17;
+    if (v17 == 0) {
         return 0;
     }
     v1 = 0;
-    for (;;) {
-        v17 = sub_1405d7f00(*(uint32_u *)(local_70 + 20));
+    do {
+        v18 = sub_1405d7f00(*(uint32_u *)(local_70 + 20));
         v1 = (v1 & 0xffffffffffffff00) | 1;
-        if (v17 != 0) goto L_b18;
-        v18 = as_f32((uint32_t)a3) - (float)(int32_t)(uint32_t)*(uint8_t *)(local_68 + 28);
-        if (0.0f > v18) goto L_b17;
-        if ((uint8_t)sub_1454432a0(v3, &local_70, &local_60, &local_68, v8) != 0) {
-            a3 = insert128(a3, as_u32(v18), 0, 32);
-        } else {
-            break;
-        }
-    }
+        if (v18 != 0) goto L_b18;
+        v19 = as_f32((uint32_t)a3) - (float)(int32_t)(uint32_t)*(uint8_t *)(local_68 + 28);
+        a3 = insert128(a3, as_u32(v19), 0, 32);
+        if (0.0f > v19) goto L_b17;
+    } while ((uint8_t)sub_1454432a0(v3, &local_70, &local_60, &local_68, v8) != 0);
     goto L_b18;
 }

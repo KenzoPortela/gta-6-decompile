@@ -5,7 +5,7 @@
 #include "unsorted/1405d0940.h"
 #include "unsorted/144db5e10.h"
 
-int8_t sub_1409ea7e0(struct s_1409ea7e0_0 *a1)
+int8_t sub_1409ea7e0(struct s_1409ea7e0_0 *a1, uint64_t a2)
 {
     struct s_1409ea7e0_32 *v1;
     uint32_t v2, v3, v5, v6, v11, v12, v14;
@@ -27,9 +27,8 @@ int8_t sub_1409ea7e0(struct s_1409ea7e0_0 *a1)
     v4 = *(uint32_u *)&g_14a4a0418;
     for (;;) {
         v5 = (uint32_t)(v4 + 1) % v3;
-        v6 = *(uint32_u *)&g_14a4a0418;
+        v6 = atomic_cas32((uint64_t)&g_14a4a0418, (uint32_t)v4, v5);
         v7 = (uint32_t)v4 == v6;
-        *(uint32_u *)&g_14a4a0418 = v7 ? v5 : v6;
         v8 = v7 ? (uint64_t)(uint32_t)v4 : (uint64_t)v6;
         if ((uint32_t)v4 != (uint32_t)v8) {
             v4 = v8;

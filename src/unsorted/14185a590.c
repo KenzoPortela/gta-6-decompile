@@ -17,7 +17,7 @@ void sub_14185a590(struct s_14185a590_0 *a1, uint32_t a2)
         v1 = (struct s_145897670_0 *)sub_141b17fd0(a1->f0x38_64, a1->f0x40_32, a2);
         if (v1 != NULL) {
             sub_145897670(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 192);
             sub_145a09470((void *)a1 + 56, a2); return;
         }
     } else {

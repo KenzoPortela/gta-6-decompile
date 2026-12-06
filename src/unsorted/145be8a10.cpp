@@ -9,14 +9,14 @@
 #include "unsorted/144ee2e80.h"
 #include "unsorted/1452f95c0.h"
 
-void class_146722510::vf13(struct class_146699e40 *a2)
+uint64_t class_146722510::vf13(struct class_146699e40 *a2)
 {
-    this->f0xb58_64 = ((uint64_t)(sub_1452f95c0(((struct s_1400cb560_0 *)(this->f0x40_64)))));
-    sub_140b21fa0(((struct class_146720e30 *)(this)), a2);
-    sub_145be8a50(this); return;
+    this->f0xb58_64 = sub_1452f95c0(this->f0x40_64);
+    sub_140b21fa0(this, a2);
+    return sub_145be8a50(this);
 }
 
-void sub_145be8a50(struct class_146722510 *a1)
+struct s_145be8a50_16 *sub_145be8a50(struct class_146722510 *a1)
 {
     void *v1;
     struct s_144ee2e80_0 *v2;
@@ -27,7 +27,7 @@ void sub_145be8a50(struct class_146722510 *a1)
     struct s_145be8a50_36 *v7;
     struct s_145be8a50_37 *v8;
     struct s_145be8a50_38 *v9;
-    struct s_145be8a50_39 *v10;
+    struct s_145be8a50_16 *v10;
 
     v1 = (void *)a1->f0x18_64;
     v2 = (struct s_144ee2e80_0 *)a1->f0x10_64;
@@ -80,11 +80,11 @@ void sub_145be8a50(struct class_146722510 *a1)
         v9->f0x68_32 = 0;
         v1 = (void *)a1->f0x18_64;
     }
-    v10 = (struct s_145be8a50_39 *)sub_144ee2e80(v2, v1, 7);
+    v10 = (struct s_145be8a50_16 *)sub_144ee2e80(v2, v1, 7);
     if (v10 != NULL) {
         v10->f0x78_8 = 8;
         v10->f0x58_64 = 0;
         v10->f0x68_32 = 0;
     }
-    return;
+    return v10;
 }

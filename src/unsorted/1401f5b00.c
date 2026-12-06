@@ -15,12 +15,14 @@
 
 void sub_1401f5b00(struct s_1401f5b50_0 *a1, struct s_1401f5b50_1 *a2, void *a3, uint32_t a4)
 {
+    uint8_t v1;
     uint128_t local_48;
     uint8_t local_38[24];
 
+    v1 = (a4 & 2) >> 1;
     local_48 = *(uint128_t *)a3;
     sub_144dc3790(&local_48, local_38);
-    sub_1401f5b50(a1, a2, local_38, (uint8_t)((a4 & 2) >> 1));
+    sub_1401f5b50(a1, a2, local_38, v1);
     return;
 }
 

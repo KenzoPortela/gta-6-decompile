@@ -6,12 +6,12 @@
 #include "unsorted/144fbbe70.h"
 #include "unsorted/1450712c0.h"
 
-void sub_145071210(struct s_145071240_0 *a1)
+int32_t sub_145071210(struct s_145071240_0 *a1)
 {
     uint32_t v1;
 
     v1 = (uint8_t)sub_145071260(a1) == 0 ? (uint32_t)0 : 20;
-    sub_145071240(a1, v1); return;
+    return sub_145071240(a1, v1);
 }
 
 int32_t sub_145071240(struct s_145071240_0 *a1, uint32_t a2)

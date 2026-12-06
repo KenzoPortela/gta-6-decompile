@@ -7,10 +7,10 @@
 void class_14647ae90::dtor()
 {
     uint16_t v1;
-    uint64_t v2, v3;
-    void *v4;
+    uint64_t v2, v3, v4;
+    void *v5;
 
-    this->vt = ((struct class_14647ae90_vtbl *)((void *)&g_14647ae90));
+    this->vt = (void *)&g_14647ae90;
     v1 = this->f0x18_16;
     if (v1 == 0) {
         if (this->f0x1a_16 != 0) {
@@ -21,14 +21,15 @@ void class_14647ae90::dtor()
         }
         return;
     }
-    v3 = 0;
+    v3 = (uint32_t)v1 << 4;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(this->f0x10_64 + v3 + 8);
-        if (v4 != NULL) {
-            VCALL(v4, 0)(v4, 1);
+        v5 = *(ptr_u *)(this->f0x10_64 + v4 + 8);
+        if (v5 != NULL) {
+            VCALL(v5, 0)(v5, 1);
         }
-        v3 = v3 + 16;
-    } while ((uint32_t)v1 << 4 != v3);
+        v4 = v4 + 16;
+    } while (v3 != v4);
     if (this->f0x1a_16 != 0) {
         v2 = this->f0x10_64;
         if (v2 != 0) {

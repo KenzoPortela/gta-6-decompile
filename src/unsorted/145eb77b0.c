@@ -3,8 +3,8 @@
 #include "unsorted/145eb77b0.h"
 #include "unsorted/141b507a0.h"
 
-void sub_145eb77b0(void)
+uint64_t sub_145eb77b0(void)
 {
     *(ptr_u *)&g_14a210cc0 = (void *)&g_1468ba6a0;
-    return;
+    return (uint64_t)&g_1468ba6a0;
 }

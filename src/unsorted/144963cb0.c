@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/14032c3a0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/141bef8f0.h"
 #include "unsorted/1453c7f30.h"
@@ -15,7 +15,7 @@ void sub_144963cb0(uint64_t a1, struct s_144963cb0_1 *a2, uint32_t a3, void *a4,
     uint64_t v4, v10;
     struct s_144963cb0_32 *v6;
     uint128_t v7, v8, v9, v12, v13;
-    struct s_1453c7f30_0 *v11;
+    struct s_140aeb590_16 *v11;
     uint8_t local_40[12];
 
     if (a2 == NULL) {

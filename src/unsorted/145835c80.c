@@ -37,7 +37,7 @@ void sub_145835c80(uint32_t a1, uint32_t a2)
     if (v3 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v3, 3)(v3)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 3))(v3)   == 0) {
         return;
     }
     v4 = (struct s_145835c80_35 *)sub_140d34590(v2);
@@ -52,7 +52,7 @@ void sub_145835c80(uint32_t a1, uint32_t a2)
     v7 = (void *)sub_145009180(v1->f0x9c_32);
     if (v7 != NULL) {
         local_2c = 0x4a2bd7c6;
-        if ((uint8_t)VCALL(v7, 13)(v7, &local_2c, 0)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 13))(v7, &local_2c, 0)   != 0) {
             if ((((uint8_t)v6 ^ 1) | ((v5 & 0x60) != 0)) != 0) {
                 sub_14195f600(v2->f0x14_32, a2, 0);
                 return;

@@ -22,8 +22,8 @@ void sub_140f12600(void)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_140f12650_0 *v4;
+    uint64_t v3, v4;
+    struct s_140f12650_0 *v5;
 
     v1 = *(uint32_u *)&g_14928d7d4;
     if (v1 == 0) {
@@ -31,14 +31,15 @@ void sub_140f12600(void)
         return;
     }
     v2 = *(ptr_u *)&g_14928d7d8;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 2;
+    v4 = 0;
     do {
-        v4 = (struct s_140f12650_0 *)sub_144f1f810(*(uint32_u *)(v2 + v3));
-        if (v4 != NULL) {
-            sub_140f12650(v4);
+        v5 = (struct s_140f12650_0 *)sub_144f1f810(*(uint32_u *)(v2 + v4));
+        if (v5 != NULL) {
+            sub_140f12650(v5);
         }
-        v3 = v3 + 4;
-    } while ((uint64_t)v1 << 2 != v3);
+        v4 = v4 + 4;
+    } while (v3 != v4);
     *(uint32_u *)&g_14928d7d4 = 0;
     return;
 }

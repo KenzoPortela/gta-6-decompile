@@ -3,9 +3,9 @@
 #include "unsorted/144d9d800.h"
 #include "unsorted/14001ae10.h"
 
-uint128_t sub_144d9d800(void *a1, struct s_144d9d800_1 *a2)
+void sub_144d9d800(void *a1, struct s_144d9d800_1 *a2)
 {
-    uint128_t v1, v2, v3, v4, v5, v6, v7;
+    uint128_t v1, v2, v3, v4, v5, v6;
 
     v1 = (uint128_t)a2->f0x0_64 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
     v2 = (uint128_t)as_u32(as_f32((uint32_t)v_shuffle32x4(v1, v1, 1, 1, 7, 7)) + as_f32((uint32_t)v1) + as_f32(a2->f0x8_32 & 0x7fffffff));
@@ -16,7 +16,6 @@ uint128_t sub_144d9d800(void *a1, struct s_144d9d800_1 *a2)
         v6 = v_fsub32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v_shuffle32x4(v5, v5, 1, 0, 6, 7) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff));
         v5 = v_select32x4(v_fcmp_ole32x4(0, v5), v6, v6 ^ u128(0x8000000080000000, 0x8000000080000000));
     }
-    v7 = v_fmuladd32x4(v5, u128(0x3f0000003f000000, 0x3f0000003f000000), u128(0x3f0000003f000000, 0x3f0000003f000000));
-    *(uint64_u *)a1 = v7;
-    return v7;
+    *(uint64_u *)a1 = v_fmuladd32x4(v5, u128(0x3f0000003f000000, 0x3f0000003f000000), u128(0x3f0000003f000000, 0x3f0000003f000000));
+    return;
 }

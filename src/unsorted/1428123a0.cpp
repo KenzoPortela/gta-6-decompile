@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1428123a0.h"
+#include "unsorted/140003340.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/14006c4f0.h"
 #include "unsorted/1400708d0.h"
@@ -30,11 +31,11 @@ float class_1462f8ca0::vf23()
                 return as_f32((uint32_t)0x3f800000);
             }
         }
-        v3 = *(float_u *)(((char *)(sub_140388c40(((struct s_14026efb0_33 *)(this))))) + 64);
+        v3 = *(float_u *)(sub_140388c40(this) + 64);
         v4 = this->vt->vf72(this);
         v5 = sub_144dc06d0(this->f0xe0_32, *(uint32_u *)&g_14a943768);
         v2 = ((struct class_1462f76c0 *)((struct class_1462f76c0 *)this))->vf23();
-        if ((uint8_t)sub_14129d230(((struct s_14026efb0_33 *)(this))) != 0) {
+        if ((uint8_t)sub_14129d230(this) != 0) {
             v6 = (float)(int64_t)(uint64_t)(uint32_t)v5 * 0.001f;
             if (v6 > 1.0f) {
                 v7 = v3 / as_f32((uint32_t)v4);
@@ -67,10 +68,9 @@ int8_t class_1462f8ca0::vf24()
     return v2;
 }
 
-void class_1462f8ca0::vf25()
+struct s_140003340_34 *class_1462f8ca0::vf25()
 {
-    sub_1404ed390(this);
-    return;
+    return (struct s_142812510_16 *)sub_1404ed390(this);
 }
 
 int8_t class_1462f8ca0::vf26()
@@ -81,10 +81,10 @@ int8_t class_1462f8ca0::vf26()
     return ((uint8_t)v1 ^ 1) & this->f0x5d9_8;
 }
 
-void class_1462f8ca0::vf27()
+struct s_14006c4f0_35 *class_1462f8ca0::vf27()
 {
-    struct s_142812550_32 *v1;
+    struct s_142812550_16 *v1;
 
-    v1 = (struct s_142812550_32 *)sub_142813740(this);
-    return;
+    v1 = (struct s_142812550_16 *)sub_142813740(this);
+    return v1;
 }

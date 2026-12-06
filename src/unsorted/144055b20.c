@@ -4,8 +4,8 @@
 #include "unsorted/144fefc30.h"
 #include "unsorted/14501e9e0.h"
 
-void sub_144055b20(uint64_t a1, void *a2)
+int32_t sub_144055b20(uint64_t a1, void *a2)
 {
     sub_14501e9e0(a2 + 48);
-    sub_144fefc30(a2 + 40); return;
+    return sub_144fefc30(a2 + 40);
 }

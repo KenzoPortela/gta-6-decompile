@@ -36,7 +36,7 @@ __regs_t sub_1456ac360(struct s_1456ac360_0 *a1)
                         v3 = (void *)a1 + 2848;
                         for (;;) {
                             v4 = *(ptr_u *)v3;
-                            if ((uint32_t)VCALL(v4, 1)(v4)   != 2) {
+                            if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4)   != 2) {
                                 v3 = (void *)v4 + 8;
                             } else {
                                 break;
@@ -55,7 +55,7 @@ __regs_t sub_1456ac360(struct s_1456ac360_0 *a1)
             v6 = sub_144f89f80(a1);
             v7 = (uint8_t)v6 | a1->f0x495_8;
             sub_1450faa20(a1, &local_2c);
-            ((uint64_t (*)(FD_ANYARGS))sub_1450fafd0)(a1, local_30, local_2c, local_34, v7 & 1, (a1->f0x494_8 & 0x20) >> 5, 0, 1, 1,   &v8,   &v9);
+            sub_1450fafd0(a1, local_30, local_2c, local_34, v7 & 1, (a1->f0x494_8 & 0x20) >> 5, 0, 1, 1,   &v8,   &v9);
             return __regs(  v9,   v8);
         }
         v2 = 6;

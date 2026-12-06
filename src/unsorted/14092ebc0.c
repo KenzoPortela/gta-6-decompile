@@ -40,7 +40,7 @@ uint64_t sub_14092ebc0(void *a1, uint64_t a2, uint64_t a3)
             VCALL(v6, 15)(v6, v5, v3, 0);
             for (;;) {
                 v7 = (void *)v1->f0x28_64;
-                v8 = (uint32_t)VCALL(v7, 10)(v7, v1->f0x10_64, a2, (uint32_t)v2);
+                v8 = ((uint32_t (*)(FD_ANYARGS))VCALL(v7, 10))(v7, v1->f0x10_64, a2, (uint32_t)v2);
                 if (v8 != 0) break;
                 Sleep(5);
             }

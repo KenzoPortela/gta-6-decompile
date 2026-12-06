@@ -21,19 +21,20 @@ int8_t sub_140529ce0(struct s_140529ce0_0 *a1)
 {
     uint32_t v1, v2;
     void *v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     v1 = a1->f0xc_32;
     if (v1 == 0) {
         v2 = 0;
     } else {
         v3 = (void *)a1->f0x10_64;
-        v4 = 0;
+        v4 = (uint64_t)v1 << 4;
+        v5 = 0;
         v2 = 0;
         do {
-            v2 = v2 + ((*(uint8_t *)(v3 + v4 + 8) & 2) == 0);
-            v4 = v4 + 16;
-        } while ((uint64_t)v1 << 4 != v4);
+            v2 = v2 + ((*(uint8_t *)(v3 + v5 + 8) & 2) == 0);
+            v5 = v5 + 16;
+        } while (v4 != v5);
     }
     return v2 >= a1->f0x18_32;
 }

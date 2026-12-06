@@ -11,10 +11,10 @@ _Static_assert(sizeof(struct class_146264390_vtbl) == 1384, "");
 #define FD_FIELDS_class_146264390 FD_FIELDS_class_1467149b0
 struct class_146264390 { union { struct class_146264390_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146264390 
 #ifdef __cplusplus
-int32_t vf86(struct s_1400016d0_33 *a2); struct class_146264390 * ctor(); struct class_146264390 * ctor_2(struct s_1400016d0_33 *a2); void vf140();
+int32_t vf86(struct s_1400016d0_33 *a2); struct class_146264390 * ctor(); struct class_146264390 * ctor_2(struct s_1400016d0_33 *a2); struct class_146264390 * vf140();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146264390) == 1040, "");
+_Static_assert(sizeof(struct class_146264390) == 1640, "");
 
 struct class_146264390;
 

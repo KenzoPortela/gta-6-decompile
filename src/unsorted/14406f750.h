@@ -19,8 +19,8 @@ extern "C" {
 #define s_144071e30_32 s_140006410_0
 #define s_1440724b0_32 s_140006410_0
 #define s_1440725b0_32 s_140006410_0
+#define s_1440727c0_0 s_14044f900_0
 #define s_1440726b0_0 s_1404e0fb0_0
-#define s_1440727c0_0 s_143210fb0_37
 #define s_14406f960_0 s_1401ea970_33
 #define s_14406fa70_0 s_14406f9b0_0
 #define s_14406faf0_0 s_14406f9b0_0
@@ -101,7 +101,7 @@ struct class_1465a03d0;
 struct s_1401ea970_33;
 struct s_14027aab0_32;
 struct s_1404e0fb0_0;
-struct s_143210fb0_37;
+struct s_14044f900_0;
 
 int8_t sub_14406f960(struct s_14406f960_0 *a1);
 void sub_14406f9b0(struct class_1465a03d0 *a1, void *a2);

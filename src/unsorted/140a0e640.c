@@ -36,9 +36,9 @@ int8_t sub_140a0e640(struct s_140a0e640_0 *a1, uint32_t a2, void *a3, uint8_t a4
         }
     }
     if (a4 != 0) {
+        v1 = 1;
         v5 = sub_140a0e730(a1->f0x10_64, a1->f0xd0_32, 1);
         if ((uint8_t)v5 != 0) {
-            v1 = 1;
             *(uint8_t *)a3 = v1;
             return 1;
         }

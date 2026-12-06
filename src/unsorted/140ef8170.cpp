@@ -5,7 +5,7 @@
 #include "unsorted/1447dae30.h"
 #include "unsorted/1454d11b0.h"
 
-void class_14667d270::vf13(uint64_t a2, struct s_1447dbe40_3 *a3, uint64_t a4, uint64_t a5)
+uint64_t class_14667d270::vf13(uint64_t a2, struct s_1447dbe40_3 *a3, uint64_t a4, uint64_t a5)
 {
     uint64_t v1, v2, v3, v5;
     void *v4;
@@ -15,6 +15,5 @@ void class_14667d270::vf13(uint64_t a2, struct s_1447dbe40_3 *a3, uint64_t a4, u
     v3 = this->f0x40_64;
     v4 = (void *)this->vt->vf17(this);
     v5 = this->vt->vf2(this);
-    sub_1454d11b0((uint32_t)v5, v4, a3, a4, v1, a4, v1, v3, v2);
-    return;
+    return sub_1454d11b0((uint32_t)v5, v4, a3, a4, v1, a4, v1, v3, v2);
 }

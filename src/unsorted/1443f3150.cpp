@@ -19,9 +19,9 @@ int8_t class_14661b550::vf4(struct s_14004dc20_0 *a2)
     v1 = (struct s_1443f3150_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 != NULL) {
         sub_140c29de0(&local_c, v1->f0x9c_32);
-        v2 = ((uint64_t)(sub_140c29e20(local_c)));
+        v2 = sub_140c29e20(local_c);
         if (v2 != 0) {
-            v3 = ((struct s_140b26740_32 *)(*(ptr_u *)v2));
+            v3 = *(ptr_u *)v2;
             if (v3 != NULL) {
                 return v3->f0x16a_8;
             }

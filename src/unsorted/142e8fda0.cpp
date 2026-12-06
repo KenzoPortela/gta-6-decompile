@@ -32,12 +32,12 @@ void class_1462ea3f0::vf1()
     if (v2 == NULL) {
         return;
     }
-    sub_14196bb80(((struct s_14196bb80_0 *)(local_120)), 0);
+    sub_14196bb80(local_120, 0);
     local_128 = (uint64_t)v2;
-    ((struct class_1465ba800 *)((struct class_1465ba800 *)local_120))->vf6(((uint64_t)(&local_128)));
+    ((struct class_1465ba800 *)((struct class_1465ba800 *)local_120))->vf6(&local_128);
     v3 = (struct class_146600350 *)this->f0x8_64;
     if (v3 != NULL) {
-        if ((uint8_t)sub_14519fae0(v3, ((struct s_1400704c0_1 *)(local_120))) == 0) {
+        if ((uint8_t)sub_14519fae0(v3, local_120) == 0) {
             return;
         }
     }
@@ -48,7 +48,7 @@ void class_1462ea3f0::vf1()
     do {
         v5 = v4->f0x0_64;
         if (v5 != 0) {
-            sub_144ed0120(local_120, 0, ((void *)(v5)));
+            sub_144ed0120(local_120, 0, v5);
             v6 = (void *)this->f0x10_64;
             VCALL(v6, 1)(v6, local_120, v5);
         }

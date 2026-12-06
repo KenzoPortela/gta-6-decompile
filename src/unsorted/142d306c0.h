@@ -58,9 +58,11 @@ int32_t vf38(struct s_140001440_32 *a2, struct s_140004ce0_1 *a3, uint64_t a4, u
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463758f0) == 56, "");
 
+struct class_1463758f0;
+
 extern const uint8_t g_1463758f0[];
 
-void sub_142d306c0(void);
+struct class_1463758f0 *sub_142d306c0(void);
 
 #ifdef __cplusplus
 }

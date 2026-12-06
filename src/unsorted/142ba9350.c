@@ -5,15 +5,16 @@
 #include "unsorted/1401bd1f0.h"
 #include "unsorted/144f97130.h"
 
-void sub_142ba9350(struct s_142ba9350_0 *a1)
+struct class_14633b870 *sub_142ba9350(struct s_142ba9350_0 *a1)
 {
     struct class_14633b870 *v1;
-    void *v2;
+    void *v2, *v4;
     uint32_t v3;
+    uint64_t v5;
 
     v1 = (struct class_14633b870 *)sub_144f97130(856);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = (void *)v1 + 24;
     *(uint128_u *)((void *)v1 + 8) = *(uint128_u *)((void *)a1 + 8);
@@ -27,13 +28,15 @@ void sub_142ba9350(struct s_142ba9350_0 *a1)
     v1->f0x38_64 = 48;
     v3 = a1->f0x3c_32;
     if (v3 != 0) {
+        v4 = (void *)a1 + 64;
+        v5 = (uint64_t)v3 << 4;
         if (v3 >= 49) {
             v1->f0x38_32 = v3;
         }
-        memcpy((void *)v1 + 64, (void *)a1 + 64, (uint64_t)v3 << 4);
+        memcpy((void *)v1 + 64, v4, v5);
         v1->f0x3c_32 = v3;
     }
     v1->f0x350_64 = a1->f0x350_64;
     *(uint128_u *)((void *)v1 + 832) = *(uint128_u *)((void *)a1 + 832);
-    return;
+    return v1;
 }

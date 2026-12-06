@@ -58,7 +58,7 @@ void sub_14175f4f0(struct class_1463c6360 *a1)
     v5 = (struct s_14175f4f0_36 *)sub_145033e90(v3);
     v6 = v5->f0x10_32;
     local_f8 = *(uint128_t *)v5;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_f8, v6, 1,   &v7);
+    sub_144edcc50(&local_f8, v6, 1,   &v7);
     v8 = (struct s_140066b50_0 *)sub_144e6e9f0(sub_144e6ea40(v2->f0x9c_32));
     v9 = (uint8_t)sub_140066b50(v8, 0x1aede49f8);
     if (v9 == 0) {
@@ -195,7 +195,7 @@ L_b8:
     v85 = (struct s_14175f4f0_37 *)sub_144ecfea0(v3);
     v86 = v85->f0x10_32;
     local_108 = *(uint128_t *)v85;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_108, v86, 1,   &v87);
+    sub_144edcc50(&local_108, v86, 1,   &v87);
     v88 = v10 - as_f32((uint32_t)v87);
     v89 = v3->f0x2bb8_32;
     v90 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v88), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
@@ -248,7 +248,7 @@ void sub_14175fd70(struct class_1463c6360 *a1)
                 v6 = (struct s_14175fd70_37 *)sub_145033e90(v2);
                 v7 = v6->f0x10_32;
                 local_68 = *(uint128_t *)v6;
-                ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_68, v7, 1,   &v8);
+                sub_144edcc50(&local_68, v7, 1,   &v8);
                 v5 = as_f32((uint32_t)v8);
             } else {
                 v5 = as_f32((uint32_t)as_u128(atan2f((uint128_t)*(uint32_u *)local_88 ^ u128(0x8000000080000000, 0x8000000080000000), *(uint32_u *)&local_88[4])));
@@ -257,7 +257,7 @@ void sub_14175fd70(struct class_1463c6360 *a1)
         v9 = (struct s_14175fd70_36 *)sub_144ecfea0(v2);
         v10 = v9->f0x10_32;
         local_78 = *(uint128_t *)v9;
-        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_78, v10, 1,   &v11);
+        sub_144edcc50(&local_78, v10, 1,   &v11);
         v12 = v5 - as_f32((uint32_t)v11);
         v13 = v2->f0x2bb8_32;
         v14 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v12), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));

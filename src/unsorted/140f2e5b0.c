@@ -6,39 +6,41 @@
 
 void sub_140f2e5b0(struct s_140f2e5b0_0 *a1, int32_t a2, uint32_t a3)
 {
-    void *v1, *v6, *v9;
-    uint64_t v2, v3, v4, v5, v7, v8, v10;
+    void *v1, *v5, *v8, *v9, *v11;
+    uint64_t v2, v3, v4, v6, v7, v10, v12;
 
     v1 = (void *)a1->f0x0_64;
     v2 = (int64_t)a2 << 5;
     v3 = sub_144d9c140(16, v2);
     v4 = a3;
     if (a3 != 0) {
-        v5 = 0;
+        v5 = v1 + 16;
+        v6 = v4 << 5;
+        v7 = 0;
         do {
-            v6 = (void *)(v3 + v5);
-            if (v6 != NULL) {
-                v7 = (uint64_t)v1 + 16 + v5;
-                *(uint128_t *)v6 = *(uint128_t *)(v7 - 16);
-                *(uint128_t *)(v6 + 16) = *(uint128_t *)v7;
+            v8 = (void *)(v3 + v7);
+            if (v8 != NULL) {
+                v9 = v5 + v7;
+                *(uint128_t *)v8 = *(uint128_t *)(v9 - 16);
+                *(uint128_t *)(v8 + 16) = *(uint128_t *)v9;
             }
-            v5 = v5 + 32;
-        } while (v4 << 5 != v5);
+            v7 = v7 + 32;
+        } while (v6 != v7);
     }
     if (a3 != (uint32_t)a2) {
-        v8 = v4 << 5;
-        v9 = (void *)(v3 + v8);
-        v10 = v2 - v8;
+        v10 = v4 << 5;
+        v11 = (void *)(v3 + v10);
+        v12 = v2 - v10;
         do {
-            if (v9 != NULL) {
-                *(uint64_u *)v9 = 0x7f7fffff7f7fffff;
-                *(uint64_u *)(v9 + 8) = 0x7f7fffff7f7fffff;
-                *(uint64_u *)(v9 + 16) = 0xff7fffffff7fffff;
-                *(uint64_u *)(v9 + 24) = 0xff7fffffff7fffff;
+            if (v11 != NULL) {
+                *(uint64_u *)v11 = 0x7f7fffff7f7fffff;
+                *(uint64_u *)(v11 + 8) = 0x7f7fffff7f7fffff;
+                *(uint64_u *)(v11 + 16) = 0xff7fffffff7fffff;
+                *(uint64_u *)(v11 + 24) = 0xff7fffffff7fffff;
             }
-            v9 = v9 + 32;
-            v10 = v10 - 32;
-        } while (v10 != 0);
+            v11 = v11 + 32;
+            v12 = v12 - 32;
+        } while (v12 != 0);
     }
     if (v1 != NULL) {
         sub_144d9c130(v1);

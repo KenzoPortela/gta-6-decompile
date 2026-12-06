@@ -4,7 +4,7 @@
 #include "unsorted/141917170.h"
 #include "unsorted/145352350.h"
 
-void class_146558a20::vf1(void *a2)
+uint64_t class_146558a20::vf1(void *a2)
 {
-    sub_145352510(a2, ((char *)((void *)this)) + 8, 1024); return;
+    return sub_145352510(a2, (void *)this + 8, 1024);
 }

@@ -51,7 +51,7 @@ int32_t sub_1401171f0(struct s_1401171f0_0 *a1)
                 }
             }
             sub_144f8c5c0(&local_58);
-            ((int32_t (*)(FD_ANYARGS))sub_141c72100)(1,   &v12);
+            ((void (*)(FD_ANYARGS))sub_141c72100)(1,   &v12);
             v13 = a1->f0x8_64 & 0xfffffffffffffff0;
             local_48 = *(uint128_t *)(v13 + 112);
             sub_144dc3790(&local_48, &local_38);

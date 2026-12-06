@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/142ad7c70.h"
 
-void sub_142ad7c70(void *a1)
+uint64_t sub_142ad7c70(void *a1)
 {
     void *v1;
 
     v1 = *(ptr_u *)a1;
-    VCALL(v1, 2)(v1); return;
+    return VCALL(v1, 2)(v1);
 }

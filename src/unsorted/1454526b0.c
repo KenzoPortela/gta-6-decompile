@@ -73,7 +73,7 @@ struct s_1454526b0_0 *sub_1454526b0(struct s_1454526b0_0 *a1, struct s_1454526b0
                         sub_1455db994();
                         v11 = v5->f0x12ea_16;
                         v12 = *(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8);
-                        v5->f0x12ea_16 = v11 + 1;
+                        v5->f0x12ea_16 = (uint64_t)v11 + 1;
                         a1->f0xc_32 = v11;
                         if (v12 != 0) {
                             v13 = v11;

@@ -17,8 +17,8 @@ void sub_145365950(struct s_145365950_0 *a1, struct s_145365950_1 *a2, struct s_
     uint32_t v3, v22, v25;
     struct s_145365950_0 *v4;
     struct s_145365950_33 *v6;
-    uint16_t v7, v9, v10, v11;
-    struct s_145365950_34 *v8;
+    uint16_t v7, v8, v10, v11;
+    struct s_145365950_34 *v9;
     void *v12, *v15;
     struct s_145365950_35 *v16;
     bool v20;
@@ -50,25 +50,24 @@ void sub_145365950(struct s_145365950_0 *a1, struct s_145365950_1 *a2, struct s_
             v5 = (struct s_145365950_32 *)v1->f0x20_64;
         } else {
             v6 = (struct s_145365950_33 *)a3->f0x40_64;
+            v7 = 1;
             if (v6->f0x10_8 != 6) {
-                v7 = 1;
+                v8 = 1;
             } else {
-                v7 = v6->f0x9a_16;
+                v8 = v6->f0x9a_16;
             }
-            v8 = (struct s_145365950_34 *)a4->f0x40_64;
-            if (v8->f0x10_8 != 6) {
-                v9 = 1;
-            } else {
-                v9 = v8->f0x9a_16;
+            v9 = (struct s_145365950_34 *)a4->f0x40_64;
+            if (v9->f0x10_8 == 6) {
+                v7 = v9->f0x9a_16;
             }
             v10 = v1->f0x28_16;
             v11 = v1->f0x2a_16;
-            if ((v10 == 0xfffe || v10 < v7) && (v11 == 0xfffe || v11 < v9)) {
+            if ((v10 == 0xfffe || v10 < v8) && (v11 == 0xfffe || v11 < v7)) {
                 sub_145365b70(a3, v10, local_88);
                 sub_145365b70(a4, v11, local_c8);
-                ((void (*)(FD_ANYARGS))sub_1406894d0)(v1, local_88, local_c8, a3->f0x88_64, a4->f0x88_64,   &v2);
+                sub_1406894d0(v1, local_88, local_c8, a3->f0x88_64, a4->f0x88_64,   &v2);
             } else {
-                ((uint64_t (*)(FD_ANYARGS))sub_1453c71d0)(v1,   &v2);
+                sub_1453c71d0(v1,   &v2);
             }
             v5 = (struct s_145365950_32 *)v1->f0x20_64;
             if (v1->f0x8b_8 != 0) {
@@ -92,9 +91,8 @@ void sub_145365950(struct s_145365950_0 *a1, struct s_145365950_1 *a2, struct s_
         v18 = v16->f0x0_64;
         for (;;) {
             v1->f0x0_16 = (uint16_t)(v18 >> 32);
-            v19 = v16->f0x0_64;
+            v19 = atomic_cas64((uint64_t)v16, v18, (uint32_t)(v18 + 1) | (((v18 & 0xffff000000000000) | v17) + 0x1000000000000));
             v20 = v18 == v19;
-            v16->f0x0_64 = v20 ? (uint32_t)(v18 + 1) | (((v18 & 0xffff000000000000) | v17) + 0x1000000000000) : v19;
             v21 = v20 ? v18 : v19;
             if (v18 != v19) {
                 v18 = v21;

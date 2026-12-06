@@ -18,7 +18,7 @@ void sub_1459c1d10(void)
     sub_1459c1d70(2, *(uint32_u *)(*(uint64_u *)&g_1499aad98 + 12)); return;
 }
 
-int32_t sub_1459c1d70(uint32_t a1, uint32_t a2)
+void sub_1459c1d70(uint32_t a1, uint32_t a2)
 {
     struct s_1459c1db0_0 *v1;
 
@@ -27,7 +27,7 @@ int32_t sub_1459c1d70(uint32_t a1, uint32_t a2)
         sub_1459c1db0(v1, a2);
     }
     *(ptr_u *)(g_14a951468 + ((uint64_t)a1 << 3)) = v1;
-    return a1;
+    return;
 }
 
 struct s_1459c1db0_0 *sub_1459c1db0(struct s_1459c1db0_0 *a1, uint32_t a2)

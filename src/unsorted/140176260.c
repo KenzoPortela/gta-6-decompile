@@ -46,12 +46,12 @@ int8_t sub_140176260(struct s_140176260_0 *a1, struct s_140176260_1 *a2)
                 v3 = (uint64_t)&g_148528290;
                 return 1;
             }
-            if (v1 == 84) goto L_1401762e9;
+            if (v1 == 84) goto L_b12;
         }
         if (v1 != 21) {
             return 0;
         }
-    L_1401762e9:
+    L_b12:
         a2->f0x0_64 = (uint64_t)&g_1484a3466;
         a2->f0x14_8 = a2->f0x14_8 | 0x44;
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

@@ -12,9 +12,9 @@
 
 void sub_144d95000(void *a1, struct s_144d95000_1 *a2)
 {
-    void *v1, *v3, *v4, *v7, *v13, *v15;
+    void *v1, *v3, *v4, *v7, *v13, *v16;
     uint16_t v2, v9, v12;
-    uint64_t v5, v6, v8, v10, v14, v16, v17, v18;
+    uint64_t v5, v6, v8, v10, v14, v15, v17, v18, v19, v20;
     struct s_144d95000_32 *v11;
 
     v1 = (void *)sub_144fb5bf0(a1, 0xffffffff);
@@ -62,17 +62,18 @@ void sub_144d95000(void *a1, struct s_144d95000_1 *a2)
     v12 = v11->f0xa_16;
     v13 = (void *)v11->f0x0_64;
     if (v12 != 0) {
-        v14 = 0;
+        v14 = (uint64_t)((uint32_t)v12 << 3) * 3;
+        v15 = 0;
         do {
-            v15 = v13 + v14;
-            if (*(uint16_u *)(v15 + 18) == 0) goto continue_b18;
-            v16 = *(uint64_u *)(v15 + 8);
-            if (v16 != 0) {
-                sub_144d9c130(v16);
+            v16 = v13 + v15;
+            if (*(uint16_u *)(v16 + 18) == 0) goto continue_b18;
+            v17 = *(uint64_u *)(v16 + 8);
+            if (v17 != 0) {
+                sub_144d9c130(v17);
             }
         continue_b18:
-            v14 = v14 + 24;
-        } while ((uint64_t)((uint32_t)v12 << 3) * 3 != v14);
+            v15 = v15 + 24;
+        } while (v14 != v15);
     }
     if (v13 != NULL) {
         sub_144d9c130(v13);
@@ -80,20 +81,21 @@ void sub_144d95000(void *a1, struct s_144d95000_1 *a2)
     v11->f0x0_64 = 0;
     v11->f0x8_32 = 0;
     if (v2 != 1) {
-        v17 = 0;
+        v18 = 0;
         do {
-            sub_141dfca40(*(uint64_u *)(v3 + (v17 << 3)));
-            v17 = v17 + 1;
-        } while (v10 != v17);
+            sub_141dfca40(*(uint64_u *)(v3 + (v18 << 3)));
+            v18 = v18 + 1;
+        } while (v10 != v18);
     }
     if (v9 == 0) {
         sub_144fb0750(v1); return;
     }
-    v18 = 0;
+    v19 = (uint32_t)v9 << 3;
+    v20 = 0;
     do {
-        sub_144fb0750(*(uint64_u *)(v3 + v18));
-        v18 = v18 + 8;
-    } while ((uint32_t)v9 << 3 != v18);
+        sub_144fb0750(*(uint64_u *)(v3 + v20));
+        v20 = v20 + 8;
+    } while (v19 != v20);
     if (v3 != NULL) {
         sub_144d9c130(v3);
     }

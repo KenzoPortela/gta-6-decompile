@@ -3,13 +3,13 @@
 #include "unsorted/145eef280.h"
 #include "unsorted/140006c10.h"
 
-void sub_145eef280(struct s_145eef280_0 *a1)
+int32_t sub_145eef280(struct s_145eef280_0 *a1)
 {
-    uint32_t v1, v2, v3;
+    uint32_t v1, v2, v3, v4;
 
     v1 = a1->f0xc_32;
     if (v1 == 3) {
-        return;
+        return v1;
     }
     if ((int32_t)v1 < 1) {
         a1->f0xc_32 = 3;
@@ -19,13 +19,18 @@ void sub_145eef280(struct s_145eef280_0 *a1)
         v3 = *(uint32_u *)((void *)a1 + ((uint64_t)(v1 - 1) << 2));
         a1->f0xc_32 = 3;
         if (v1 >= 3) {
-            return;
+            return v1;
         }
         v2 = v1;
     }
-    do {
+    for (;;) {
+        v4 = v2 + 1;
         *(uint32_u *)((void *)a1 + ((uint64_t)v2 << 2)) = v3;
-        v2 = v2 + 1;
-    } while (v2 != 3);
-    return;
+        if (v2 != 2) {
+            v2 = v4;
+        } else {
+            break;
+        }
+    }
+    return v4;
 }

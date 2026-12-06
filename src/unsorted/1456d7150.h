@@ -92,7 +92,7 @@ extern uint32_t g_14a17de44;
 extern uint32_t g_14a1efc6c;
 
 void sub_1456d7150(uint32_t a1);
-uint128_t sub_1456d71f0(void);
+void sub_1456d71f0(void);
 void sub_1456d7200(uint32_t a1);
 void sub_1456d7210(uint32_t a1);
 void sub_1456d7220(uint32_t a1);
@@ -106,7 +106,7 @@ void sub_1456d7290(uint32_t a1);
 void sub_1456d72a0(uint32_t a1);
 void sub_1456d72b0(uint32_t a1);
 void sub_1456d72d0(uint32_t a1);
-uint128_t sub_1456d72f0(void);
+void sub_1456d72f0(void);
 void sub_1456d7320(uint32_t a1);
 void sub_1456d7350(void);
 void sub_1456d7370(void);

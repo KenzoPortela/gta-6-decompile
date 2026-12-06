@@ -3,11 +3,11 @@
 #include "unsorted/145eb8030.h"
 #include "unsorted/1406bcb70.h"
 
-void sub_145eb8030(void)
+uint64_t sub_145eb8030(void)
 {
     *(uint64_u *)&g_1476d5b98 = 127;
     *(uint64_u *)&g_1476d5b90 = 0xffffffff00000000;
     *(uint32_u *)&g_1476d5ba0 = 0;
     *(uint32_u *)&g_1476d5bac = 1000;
-    return;
+    return 0xffffffff00000000;
 }

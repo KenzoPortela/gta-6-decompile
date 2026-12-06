@@ -49,7 +49,7 @@ uint64_t sub_1410e9940(struct s_1410e9940_0 *a1);
 void sub_1410e9970(struct class_1463c5260 *a1);
 float sub_1410e9a30(struct s_1410e9a30_0 *a1);
 void sub_1410e9a60(struct s_1410e9a60_0 *a1);
-float sub_1410e9ab0(struct class_1463c5260 *a1);
+void sub_1410e9ab0(struct class_1463c5260 *a1);
 
 #ifdef __cplusplus
 }

@@ -73,8 +73,8 @@ struct s_140d7a280_2;
 struct s_140081150_36;
 struct s_14047bc20_34;
 
-uint64_t sub_1450a3c90(struct class_1466d22f0 *a1, struct s_1450a3c90_1 *a2, struct s_1450a3c90_2 *a3);
-void sub_1450a3e60(struct class_1466d22f0 *a1, struct s_1450a3e60_1 *a2, struct s_1450a3e60_2 *a3, struct s_1450a3e60_3 *a4);
+void sub_1450a3c90(struct class_1466d22f0 *a1, struct s_1450a3c90_1 *a2, struct s_1450a3c90_2 *a3);
+int16_t sub_1450a3e60(struct class_1466d22f0 *a1, struct s_1450a3e60_1 *a2, struct s_1450a3e60_2 *a3, struct s_1450a3e60_3 *a4);
 void *sub_1450a4d60(void *a1, struct s_1450a4d60_1 *a2);
 
 #ifdef __cplusplus

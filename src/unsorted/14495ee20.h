@@ -17,8 +17,6 @@ _Static_assert(sizeof(struct s_14495ee20_0) == 33, "");
 
 struct s_14495ee20_0;
 
-extern uint64_t g_146db7418;
-
 void sub_14495ee20(struct s_14495ee20_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 void sub_14495ef00(void *a1);
 

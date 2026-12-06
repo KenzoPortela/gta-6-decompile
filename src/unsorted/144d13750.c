@@ -8,11 +8,11 @@
 #include "unsorted/145282af0.h"
 #include "unsorted/145f3b810.h"
 
-void sub_144d13750(struct s_144d13750_0 *a1, struct s_144d13750_1 *a2, uint32_t a3, void *a4)
+int32_t sub_144d13750(struct s_144d13750_0 *a1, struct s_144d13750_1 *a2, uint32_t a3, void *a4)
 {
-    void *v1, *v5, *v6, *v7;
-    uint64_t v2, v3, v4, v8;
-    uint32_t v9, v10;
+    void *v1, *v6, *v7, *v8;
+    uint64_t v2, v3, v4, v5, v9;
+    uint32_t v10, v11, v12;
     uint8_t local_3a;
     uint8_t local_39;
 
@@ -25,35 +25,37 @@ void sub_144d13750(struct s_144d13750_0 *a1, struct s_144d13750_1 *a2, uint32_t 
         if (local_3a == 1) {
             sub_145f3b810((void *)a1 + 88, a1->f0x70_64, a1->f0x60_64 + v3);
             v4 = a1->f0x60_64;
+            v5 = v4 - v3;
             if (v4 != v3) {
-                v5 = (void *)a1->f0x58_64;
-                memmove(v5 + (v3 << 2), v5, (v4 - v3) << 2);
+                v6 = (void *)a1->f0x58_64;
+                memmove(v6 + (v3 << 2), v6, v5 << 2);
             }
             if (a3 != 0) {
-                v6 = (void *)a1->f0x58_64;
-                if (v6 != NULL) {
-                    memset(v6, 0, v3 << 2);
+                v7 = (void *)a1->f0x58_64;
+                if (v7 != NULL) {
+                    memset(v7, 0, v3 << 2);
                 }
-                v7 = a4 + 16;
-                v8 = 0;
+                v8 = a4 + 16;
+                v9 = 0;
                 do {
-                    *(uint32_u *)(v6 + (v8 << 2)) = *(uint32_u *)v7;
-                    v8 = v8 + 1;
-                    v7 = v7 + 32;
-                } while (v3 != v8);
+                    *(uint32_u *)(v7 + (v9 << 2)) = *(uint32_u *)v8;
+                    v9 = v9 + 1;
+                    v8 = v8 + 32;
+                } while (v3 != v9);
             }
         }
     }
-    v9 = a2->f0x0_32;
-    v10 = a1->f0x60_64;
-    if ((v9 & 0x1e) >= 10) {
-        if ((v9 >> 9) & 1) {
+    v10 = a2->f0x0_32;
+    v11 = a1->f0x60_64;
+    if ((v10 & 0x1e) >= 10) {
+        if ((v10 >> 9) & 1) {
             sub_141a1bbd0(a2);
         } else {
             sub_145282af0(a2);
         }
     }
-    a2->f0x0_32 = (a2->f0x0_32 & 0xffffffe0) | 3;
-    a2->f0x10_32 = v10;
-    return;
+    v12 = (a2->f0x0_32 & 0xffffffe0) | 3;
+    a2->f0x0_32 = v12;
+    a2->f0x10_32 = v11;
+    return v12;
 }

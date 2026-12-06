@@ -5,15 +5,13 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_14464ea20_1 s_1400016d0_33
 #define s_14464ea20_52 s_14002eb40_35
-#define s_14464ea20_54 s_1408d5e80_76
-#define s_14464ea20_58 s_1408d5e80_76
 #define s_14464ea20_35 s_1409a15b0_0
 #define s_14464ea20_34 s_14197f9d0_33
 #define s_14464ea20_32 s_140001550_32
 #define s_14464ea20_33 s_140003340_34
 #define s_14464ea20_37 s_140052c00_37
 #define s_14464ea20_38 s_14000bb80_34
-#define s_14464ea20_39 s_14006bd80_33
+#define s_14464ea20_39 s_140036d30_32
 #define s_14464ea20_40 s_140f770d0_45
 #define s_14464ea20_57 s_140082570_33
 #define s_14464ea20_59 s_140003a10_33
@@ -146,6 +144,8 @@ struct s_14464ea20_56 {
     uint32_t f0x9c_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14464ea20_56) == 160, "");
+#define s_14464ea20_54 class_146660100
+#define s_14464ea20_58 class_146660100
 #define s_14464ea20_0 class_1466605f0
 
 struct class_1466605f0;

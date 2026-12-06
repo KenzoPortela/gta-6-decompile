@@ -12,7 +12,7 @@
 int8_t sub_145b13d30(void *a1)
 {
     uint32_t v1, v3, v5, v6, v7;
-    void *v2, *v4;
+    void *v2, *v4, *v8;
     uint32_t local_14;
 
     if ((uint8_t)sub_145b13e00() == 0) {
@@ -39,8 +39,9 @@ int8_t sub_145b13d30(void *a1)
     if (v6 != -1) {
         v7 = v6 & 0x3fffff;
         if (v7 != 0x3fffff) {
+            v8 = a1 + 52;
             sub_144d9edb0(*(uint32_u *)&g_14abcc4c0, &local_14, ((*(uint32_u *)&g_14abcc4c4 & 0x3f) << 22) | v7);
-            sub_144fefc40(a1 + 52, local_14, 0);
+            sub_144fefc40(v8, local_14, 0);
             return 1;
         }
     }

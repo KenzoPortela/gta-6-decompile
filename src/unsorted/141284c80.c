@@ -20,10 +20,10 @@ int32_t sub_141284c80(struct s_141284c80_0 *a1)
     uint64_t rbx;
     struct s_141284c80_32 *v1;
     struct s_141284f30_0 *v2, *v3, *v5, *v7, *v9;
-    uint32_t v4, v6, v8, v10, v16;
+    uint32_t v4, v6, v8, v10, v17, v19;
     uint128_t v11, v12;
     float v13, v14;
-    uint8_t v15, v17;
+    uint8_t v15, v16;
     struct s_141284c80_33 *v18;
     uint8_t local_48[16];
 
@@ -68,35 +68,34 @@ int32_t sub_141284c80(struct s_141284c80_0 *a1)
         sub_1403dd6f0(sub_144da0df0(v1->f0x9c_32));
     L_b4:
         v15 = a1->f0x258_8;
+        v16 = v15;
         if ((v15 & 1) != 0) {
             if ((uint8_t)sub_144dc1de0(v1->f0x9c_32) == 0) {
-                v16 = 1;
+                v17 = 1;
                 sub_144ecf9b0();
-                return v16;
+                return v17;
             }
         }
         if ((v15 & 2) != 0) {
             if ((uint8_t)sub_144dc1fb0(v1->f0x9c_32) != 0) {
-                v16 = 1;
+                v17 = 1;
                 sub_144ecf9b0();
-                return v16;
+                return v17;
             }
         }
         if ((v15 & 8) != 0) {
             sub_1456b8b70(sub_144fe39f0(v1->f0x9c_32), 1);
-            v17 = a1->f0x258_8;
-        } else {
-            v17 = v15;
+            v16 = a1->f0x258_8;
         }
-        if ((v17 & 0x40) != 0) {
+        if ((v16 & 0x40) != 0) {
             v18 = (struct s_141284c80_33 *)sub_144da0df0(v1->f0x9c_32);
             if (v18 != NULL) {
-                v18->f0x14_32 = v18->f0x14_32 | 2;
+                v19 = atomic_or32((uint64_t)&v18->f0x14_32, 2);
             }
         }
     }
     VCALL(a1, 136)(a1);
-    v16 = 0;
+    v17 = 0;
     sub_144ecf9b0();
-    return v16;
+    return v17;
 }

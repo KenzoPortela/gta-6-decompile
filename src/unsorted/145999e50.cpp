@@ -24,23 +24,23 @@ int8_t class_1461b2d20::vf18()
     ((struct class_1461a9480 *)((struct class_1461a9480 *)self))->vf18();
     self->f0x4a4_8 = 0;
     self->f0x49c_32 = 0;
-    VCALL(&self->f0x1f0_64, 18)(((char *)((void *)self)) + 496);
-    VCALL(&self->f0x320_64, 18)(((char *)((void *)self)) + 800);
+    VCALL(&self->f0x1f0_64, 18)((void *)self + 496);
+    VCALL(&self->f0x320_64, 18)((void *)self + 800);
     v1 = self->f0x8c_32;
     if (v1 != 0) {
         v2 = 0;
         v3 = v1;
         do {
-            v4 = ((struct s_141993520_0 *)(*(ptr_u *)(self->f0x90_64 + (v2 << 3))));
+            v4 = *(ptr_u *)(self->f0x90_64 + (v2 << 3));
             if (v4 != NULL) {
                 sub_141a415c0(v4);
-                sub_144d9c130(((uint64_t)(v4)));
+                sub_144d9c130(v4, 24);
                 v3 = self->f0x8c_32;
             }
             v2 = v2 + 1;
         } while (v2 < v3);
         self->f0x8c_32 = 0;
-        sub_145507240(((void *)(self->f0x90_64)));
+        sub_145507240(self->f0x90_64);
         self->f0x90_64 = 0;
         self->f0x88_32 = 0;
     }
@@ -53,21 +53,21 @@ int8_t class_1461b2d20::vf18()
     }
     v7 = v6 + 1;
     self->f0x1e8_32 = v7;
-    *(uint32_u *)(((char *)((void *)self)) + ((uint64_t)(uint32_t)v6 << 2) + 296) = 0x916d8516;
+    *(uint32_u *)((void *)self + ((uint64_t)(uint32_t)v6 << 2) + 296) = 0x916d8516;
     self->f0x118_64 = (uint64_t)&self->f0x128_32;
     self->f0x120_64 = v7;
     if (self->f0x468_64 == 0) {
         self->f0x468_64 = 0;
-        sub_145999fb0(self, ((char *)((void *)self)) + 1128);
+        sub_145999fb0(self, (void *)self + 1128);
         self->f0x460_64 = (uint64_t)self;
-        sub_1458a6510(((void *)(*(uint64_u *)&g_147f00518)), 21, ((struct s_1458a6510_2 *)(((char *)((void *)self)) + 1120)));
+        sub_1458a6510(*(uint64_u *)&g_147f00518, 21, (void *)self + 1120);
     }
     return 1;
 }
 
-void sub_145999fa0(struct s_145999fc0_0 *a1)
+uint64_t sub_145999fa0(struct s_145999fc0_0 *a1)
 {
-    sub_145999fc0(a1); return;
+    return sub_145999fc0(a1);
 }
 
 struct class_1461b2d20 *sub_145999fb0(struct class_1461b2d20 *a1, void *a2)

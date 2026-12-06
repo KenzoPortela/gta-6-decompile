@@ -25,7 +25,7 @@ int32_t class_1465c67e0::vf4(struct s_14004dc20_0 *a2)
     } else {
         v4 = v2->f0x4dc_32;
         v5 = this->f0x10_8;
-        if ((*(uint32_u *)(((char *)((void *)this)) + ((uint64_t)(v4 >> 5) << 2) + 20) >> (v4 & 0x1f)) & 1) {
+        if ((*(uint32_u *)((void *)this + ((uint64_t)(v4 >> 5) << 2) + 20) >> (v4 & 0x1f)) & 1) {
             v3 = v5 == 0;
         } else {
             v3 = v5;

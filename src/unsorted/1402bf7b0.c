@@ -14,7 +14,7 @@ int8_t sub_1402bf7b0(void *a1, struct s_1402bf7b0_1 *a2, uint8_t a3)
     struct s_1402bf7b0_35 *v9;
     struct s_1402bf7b0_34 *v10;
 
-    if (__builtin_expect(!!(a1 == NULL), 0)) {
+    if (a1 == NULL) {
         return 0;
     }
     v1 = *(ptr_u *)(a1 + ((uint64_t)(a3 ^ 1) << 3));

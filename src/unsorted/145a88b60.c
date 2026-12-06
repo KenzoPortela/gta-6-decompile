@@ -5,7 +5,7 @@
 #include "unsorted/1425cc460.h"
 #include "unsorted/145a88b10.h"
 
-int8_t sub_145a88b60(struct s_145a88b60_0 *a1)
+void sub_145a88b60(struct s_145a88b60_0 *a1)
 {
     uint8_t v1;
 
@@ -15,7 +15,7 @@ int8_t sub_145a88b60(struct s_145a88b60_0 *a1)
     a1->f0x18_32 = 0;
     a1->f0x1b_32 = 0;
     a1->f0x1f_8 = v1;
-    return v1;
+    return;
 }
 
 void sub_145a88b90(struct s_145a88b90_0 *a1)

@@ -103,7 +103,7 @@ struct s_14160a7b0_32;
 void sub_143318220(struct s_143318220_0 *a1, struct s_143318220_1 *a2);
 void sub_143318ae0(uint32_t a1, uint32_t a2);
 int8_t sub_143318b50(struct s_143318b50_0 *a1, uint16_t a2);
-void sub_143318bc0(struct s_143318bc0_0 *a1, void *a2);
+int32_t sub_143318bc0(struct s_143318bc0_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

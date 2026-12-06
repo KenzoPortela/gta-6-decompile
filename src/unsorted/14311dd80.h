@@ -107,12 +107,12 @@ extern uint64_t g_14a922bc0;
 extern uint8_t g_14a922bc8[];
 
 int32_t sub_14311dd80(uint32_t a1, void *a2, void *a3);
-int32_t sub_14311ddd0(struct s_14311ddd0_0 *a1);
+void sub_14311ddd0(struct s_14311ddd0_0 *a1);
 void sub_14311de00(void);
 void sub_14311df10(struct s_14311df10_0 *a1);
 void sub_14311df90(struct s_14311df90_0 *a1);
-uint64_t sub_14311e350(struct s_14311e350_0 *a1);
-uint64_t sub_14311e4b0(struct s_14311e4b0_0 *a1);
+void sub_14311e350(struct s_14311e350_0 *a1);
+void sub_14311e4b0(struct s_14311e4b0_0 *a1);
 void sub_14311e510(struct s_14311e510_0 *a1);
 int8_t sub_14311e900(struct s_14311e900_0 *a1, struct s_14311e900_1 *a2);
 void sub_14311e940(struct s_14311e940_0 *a1);

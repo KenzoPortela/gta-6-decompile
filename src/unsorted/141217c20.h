@@ -26,7 +26,9 @@ struct class_146401d60 * ctor(uint16_t a2, uint16_t a3, uint16_t a4, uint16_t a5
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146401d60) == 24, "");
 
-void sub_141217c20(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4);
+struct class_146401d60;
+
+struct class_146401d60 *sub_141217c20(uint16_t a1, uint16_t a2, uint16_t a3, uint16_t a4);
 
 #ifdef __cplusplus
 }

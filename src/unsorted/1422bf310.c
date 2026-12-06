@@ -10,17 +10,18 @@
 
 void sub_1422bf310(uint32_t a1, void *a2)
 {
-    uint64_t v1;
-    void *v2;
+    uint64_t v1, v2;
+    void *v3;
 
     if (a1 != 0) {
-        v1 = 0;
-        v2 = a2;
+        v1 = (uint64_t)a1 << 3;
+        v2 = 0;
+        v3 = a2;
         do {
-            sub_1422bf340(*(uint64_u *)(a2 + v1), v2);
-            v1 = v1 + 8;
-            v2 = (void *)__clobbered_rdx;
-        } while ((uint64_t)a1 << 3 != v1);
+            sub_1422bf340(*(uint64_u *)(a2 + v2), v3);
+            v2 = v2 + 8;
+            v3 = (void *)__clobbered_rdx;
+        } while (v1 != v2);
     }
     return;
 }

@@ -81,8 +81,7 @@ uint64_t sub_145378d50(struct s_145378d50_0 *a1, struct s_145378d50_1 *a2, uint3
         v17 = v16->f0x50_32;
         if (v17 < 0 && (((*(uint32_u *)&g_14a9437ac << 4) ^ v17) & 0x7ffffff0) != 0) {
             v18 = (uint32_t)sub_144f244b0((uint8_t)v16->f0x54_32, (uint32_t)(v17 + 1) & 0xf);
-            v19 = v16->f0x50_32;
-            v16->f0x50_32 = (uint32_t)v17 == v19 ? v18 : v19;
+            v19 = atomic_cas32((uint64_t)&v16->f0x50_32, (uint32_t)v17, v18);
             v20 = v18;
         } else {
             v20 = v17;

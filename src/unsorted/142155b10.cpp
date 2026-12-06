@@ -11,5 +11,5 @@ void class_1467292f0::vf0(uint64_t a2, uint64_t a3)
     if (this->f0x78_64 == 0) {
         return;
     }
-    ((fn_t)a3)(a2, ((char *)((void *)this)) + 120); return;
+    ((fn_t)a3)(a2, (void *)this + 120); return;
 }

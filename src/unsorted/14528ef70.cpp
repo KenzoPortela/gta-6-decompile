@@ -17,7 +17,7 @@ uint128_t class_1463cbeb0::vf38(float a2, uint128_t a3)
     if (v1 != (uint64_t)class_1466dfd90__vf15) {
         v2 = ((fn_t)v1)(this);
     } else {
-        ((void (*)(FD_ANYARGS))class_1466dfd90__vf15)((struct class_1466dfd90 *)this,   &v2);
+        class_1466dfd90__vf15((struct class_1466dfd90 *)this,   &v2);
     }
     v3 = (uint64_t)this->vt->vf33__purecall;
     if (v3 != (uint64_t)class_1466dfd90__vf33) {
@@ -30,13 +30,13 @@ uint128_t class_1463cbeb0::vf38(float a2, uint128_t a3)
     return ~insert128(v5, (uint32_t)-(int32_t)(v6 < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v6)), 0, 32);
 }
 
-void class_1466dfd90__vf15(struct class_1466dfd90 *self)
+uint64_t class_1466dfd90__vf15(struct class_1466dfd90 *self)
 {
     uint64_t v1;
 
     v1 = (uint64_t)self->vt->vf11__purecall;
     if (v1 != (uint64_t)class_1466dfd90__vf11) {
-        ((fn_t)v1)(self, class_1466dfd90__vf11); return;
+        return ((fn_t)v1)(self, class_1466dfd90__vf11);
     }
-    sub_14528f050(((struct s_140463520_32 *)(self))); return;
+    return sub_14528f050(self, 192);
 }

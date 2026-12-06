@@ -295,9 +295,15 @@ _Static_assert(sizeof(struct class_1465fb480_vtbl) == 352, "");
             uint32_t f0x530_32; \
             uint8_t _pad_0x534[56]; \
             union { uint32_t f0x56c_32; float f0x56c_f32; }; \
-            uint8_t _pad_0x570[64]; \
+            uint8_t _pad_0x570[48]; \
+            union { uint32_t f0x5a0_32; float f0x5a0_f32; }; \
+            uint8_t _pad_0x5a4[2]; \
+            uint8_t f0x5a6_8; \
+            uint8_t _pad_0x5a7[9]; \
             uint32_t f0x5b0_32; \
-            uint8_t _pad_0x5b4[20]; \
+            uint8_t _pad_0x5b4[12]; \
+            uint32_t f0x5c0_32; \
+            uint8_t _pad_0x5c4[4]; \
             uint64_t f0x5c8_64;  \
             uint32_t f0x5d0_32; \
             union { uint32_t f0x5d4_32; float f0x5d4_f32; }; \
@@ -335,7 +341,9 @@ _Static_assert(sizeof(struct class_1465fb480_vtbl) == 352, "");
             uint32_t f0x650_32; \
             uint32_t f0x654_32; \
             uint32_t f0x658_32; \
-            uint8_t _pad_0x65c[36]; \
+            uint8_t _pad_0x65c[20]; \
+            uint32_t f0x670_32; \
+            uint8_t _pad_0x674[12]; \
             uint8_t f0x680_8; \
             uint8_t f0x681_8; \
             uint8_t _pad_0x682[14]; \
@@ -701,7 +709,7 @@ _Static_assert(sizeof(struct class_1465fb480_vtbl) == 352, "");
             union { uint32_t f0x3140_32; float f0x3140_f32; }; \
             union { uint32_t f0x3144_32; float f0x3144_f32; }; \
             uint8_t _pad_0x3148[16]; \
-            uint32_t f0x3158_32; \
+            union { uint32_t f0x3158_32; float f0x3158_f32; }; \
             uint8_t _pad_0x315c[4]; \
             uint32_t f0x3160_32; \
             uint32_t f0x3164_32; \
@@ -1182,7 +1190,7 @@ _Static_assert(sizeof(struct class_1465fb480_vtbl) == 352, "");
     };
 struct class_1465fb480 { union { struct class_1465fb480_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465fb480 
 #ifdef __cplusplus
-struct class_1465fb480 * class_1461dc0d0__deleting_dtor(uint32_t a2); struct class_1465fb480 * ctor(); struct class_1465fb480 * deleting_dtor(uint32_t a2); void class_1461dc0d0__vf2_off1(); void class_1461dc0d0__vf3_off1(); void dtor(); void vf2();
+int32_t class_1461dc0d0__vf3_off1(); int32_t vf2(); int32_t vf2(uint64_t x1); struct class_1465fb480 * class_1461dc0d0__deleting_dtor(uint32_t a2); struct class_1465fb480 * ctor(); struct class_1465fb480 * deleting_dtor(uint32_t a2); uint64_t class_1461dc0d0__vf2_off1(); void dtor();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465fb480) == 21494, "");

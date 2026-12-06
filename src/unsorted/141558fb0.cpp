@@ -6,7 +6,7 @@
 
 void class_146319e90::vf7(struct s_140450eb0_36 *a2)
 {
-    sub_141558fc0(a2, ((struct s_1401d6340_0 *)(((char *)((void *)this)) + 8))); return;
+    sub_141558fc0(a2, (void *)this + 8); return;
 }
 
 void sub_141558fc0(struct s_141558fc0_0 *a1, struct s_1401d6340_0 *a2)

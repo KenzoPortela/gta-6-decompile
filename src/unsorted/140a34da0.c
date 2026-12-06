@@ -38,7 +38,7 @@ int8_t sub_140a34da0(struct s_140a34da0_0 *a1, uint8_t a2)
                     if (((uint32_t)28 >> (v3->f0x30_32 & 0x1f)) & 1) {
                         v3 = (struct s_140a34da0_32 *)sub_1450bb780(v4);
                         if (v3 == NULL) break;
-                        ((void (*)(FD_ANYARGS))sub_144e40a00)(sub_1450bb780(v4), &local_38,   &v3);
+                        sub_144e40a00(sub_1450bb780(v4), &local_38,   &v3);
                         v5 = local_38;
                         goto L_b4;
                     }

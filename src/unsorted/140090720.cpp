@@ -3,7 +3,7 @@
 #include "unsorted/140090720.h"
 #include "unsorted/14000ae60.h"
 #include "unsorted/140014c60.h"
-#include "unsorted/140034db0.h"
+#include "unsorted/140019db0.h"
 #include "unsorted/14005c400.h"
 #include "unsorted/144e29e80.h"
 #include "unsorted/144e2a0d0.h"
@@ -44,7 +44,7 @@ void class_1467256f0::vf11(struct s_140014c60_34 *a2)
     } else {
         v8 = (struct s_144ecc3e0_3 *)v3->f0x8_64;
         v9 = ((struct s_14005c400_32 *)(*(ptr_u *)&local_58[8]));
-        v10 = ((struct s_140034e90_1 *)(*(ptr_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x60_64 + 56) + 152) + 168)));
+        v10 = ((struct s_14001a000_35 *)(*(ptr_u *)(*(uint64_u *)(*(uint64_u *)(this->f0x60_64 + 56) + 152) + 168)));
         *(uint128_u *)local_68 = 0;
         sub_144ecc3e0(v10, ((char *)((void *)this)) + 80, v9, v8, *(uint64_u *)local_68, *(uint64_u *)&local_68[8]);
         v11 = this->f0x50_64;

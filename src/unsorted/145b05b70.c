@@ -8,19 +8,19 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1450cc300.h"
 
-void sub_145b05b70(void)
+void *sub_145b05b70(void)
 {
     struct s_145b05b70_32 *v1;
-    uint64_t v2;
+    void *v2;
 
     v1 = *(ptr_u *)&g_14abbeef0;
     sub_145b05bc0((int64_t)(int32_t)sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x816d4c52, 1));
-    v2 = sub_144f97130(16);
-    if (v2 != 0) {
+    v2 = (void *)sub_144f97130(16);
+    if (v2 != NULL) {
         *(uint128_u *)v2 = 0;
     }
-    *(uint64_u *)&g_147c17ea0 = v2;
-    return;
+    *(ptr_u *)&g_147c17ea0 = v2;
+    return v2;
 }
 
 void sub_145b05bc0(uint64_t a1)

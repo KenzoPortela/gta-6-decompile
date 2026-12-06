@@ -21,7 +21,7 @@
 #include "unsorted/145ddac90.h"
 #include "unsorted/145ddacf0.h"
 
-void sub_145c4caa0(void)
+int32_t sub_145c4caa0(void)
 {
     uint64_t v1, v2;
 
@@ -71,5 +71,5 @@ void sub_145c4caa0(void)
     sub_141e69e90();
     atexit(sub_143efda20);
     *(uint64_u *)&g_14a951460 = 0xf0000000f;
-    atexit(sub_143efda60); return;
+    return atexit(sub_143efda60);
 }

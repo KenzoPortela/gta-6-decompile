@@ -23,8 +23,8 @@ struct class_1466781c0;
 struct s_140b21a10_0;
 struct s_140b21a10_1;
 
-void sub_140b21a00(struct s_140b21a10_0 *a1, struct s_140b21a10_1 *a2);
-void sub_140b21a10(struct s_140b21a10_0 *a1, struct s_140b21a10_1 *a2);
+uint64_t sub_140b21a00(struct s_140b21a10_0 *a1, struct s_140b21a10_1 *a2);
+struct class_1466781c0 *sub_140b21a10(struct s_140b21a10_0 *a1, struct s_140b21a10_1 *a2);
 uint64_t sub_140b21b30(void *a1);
 
 #ifdef __cplusplus

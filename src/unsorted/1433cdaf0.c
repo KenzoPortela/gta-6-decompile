@@ -61,7 +61,11 @@ void sub_1433cdaf0(struct s_1433cdaf0_0 *a1, struct s_1433cdaf0_1 *a2)
     }
     v12 = *(ptr_u *)&g_14ab7f648;
     v13 = *(uint32_u *)(v12->f0x28_64 + ((uint64_t)(v11 & 0x1ffff) << 2));
-    if ((v11 ^ v13) > 0x1ffff || (v14 = v12->f0x30_32, (v13 & v14) != v14)) {
+    if ((v11 ^ v13) > 0x1ffff) {
+        return;
+    }
+    v14 = v12->f0x30_32;
+    if ((v13 & v14) != v14) {
         return;
     }
     if (v7 != NULL && v2 != NULL && v12->f0x0_64 != 0) {

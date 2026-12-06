@@ -31,7 +31,7 @@ int8_t class_1464fd430::vf4(struct s_14004dc20_0 *a2)
             v4 = local_1c;
         }
         v5 = *(uint32_u *)sub_140081740(v2, v4);
-        v6 = ((uint64_t)(sub_1452fb8a0(v5, this->f0x18_8)));
+        v6 = sub_1452fb8a0(v5, this->f0x18_8);
         return v6 != 0;
     }
     return 0;

@@ -18,7 +18,7 @@ int32_t class_146616a70::vf4(struct s_14004dc20_0 *a2)
     float v5;
 
     v1 = (struct s_141457b00_32 *)sub_144e6ea00(a2, this->f0x10_32);
-    v2 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
+    v2 = sub_144e6ea00(a2, this->f0x14_32);
     if (v1 == NULL || v2 == 0) {
         return 0;
     }
@@ -26,11 +26,11 @@ int32_t class_146616a70::vf4(struct s_14004dc20_0 *a2)
     if (v3 == NULL) {
         return 0;
     }
-    v4 = (struct s_141457b00_34 *)sub_1452e3580(((struct s_14019bd30_0 *)(v3->f0x650_64)));
+    v4 = (struct s_141457b00_34 *)sub_1452e3580(v3->f0x650_64);
     if (v4 != NULL) {
         v5 = this->f0x18_f32;
         if (!(v5 > 0.0f) || !(v5 > v4->f0xd8_f32)) {
-            return sub_141457ba0(v4->f0x39c_32, ((void *)(v4->f0x3a0_64)), ((void *)(v2)));
+            return sub_141457ba0(v4->f0x39c_32, v4->f0x3a0_64, v2);
         }
     }
     return 0;

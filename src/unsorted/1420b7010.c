@@ -3,7 +3,7 @@
 #include "unsorted/1420b7010.h"
 #include "unsorted/145206a00.h"
 
-void sub_1420b7010(void *a1)
+int64_t sub_1420b7010(void *a1)
 {
     int64_t v1;
     uint64_t local_18;
@@ -17,5 +17,5 @@ void sub_1420b7010(void *a1)
     if (a1 != NULL) {
         *(uint64_u *)a1 = v1;
     }
-    return;
+    return v1;
 }

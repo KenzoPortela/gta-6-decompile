@@ -3,7 +3,7 @@
 #include "unsorted/141f8eba0.h"
 #include "unsorted/144e332b0.h"
 
-uint64_t sub_141f8eba0(void)
+void sub_141f8eba0(void)
 {
     struct s_141f8eba0_32 *v1;
 
@@ -41,5 +41,5 @@ uint64_t sub_141f8eba0(void)
     *(v256_u *)((void *)v1 + 936) = v256(0, 0, 0, 0);
     v1->f0x3c8_32 = 0x3f800000;
     v1->f0x114_32 = 0x80000000;
-    return 0x3f800000;
+    return;
 }

@@ -100,7 +100,7 @@ extern uint32_t g_14a210d90;
 
 void sub_1423ced50(struct s_1423ced60_0 *a1);
 void sub_1423ced60(struct s_1423ced60_0 *a1);
-void sub_1423cee10(struct s_1423cee10_0 *a1);
+uint64_t sub_1423cee10(struct s_1423cee10_0 *a1);
 void sub_1423cee40(struct class_1461ce260 *a1);
 void sub_1423cee50(void);
 int8_t sub_1423ceea0(void *a1);
@@ -110,7 +110,7 @@ void sub_1423cefb0(struct s_1423cefe0_0 *a1);
 void sub_1423cefe0(struct s_1423cefe0_0 *a1);
 void sub_1423cf210(struct s_1423cf210_0 *a1);
 void sub_1423cf3e0(struct s_1423cf3e0_0 *a1);
-uint64_t sub_1423cf3f0(struct s_1423cf3f0_0 *a1);
+void sub_1423cf3f0(struct s_1423cf3f0_0 *a1);
 void sub_1423cf4c0(struct s_1423cf4c0_0 *a1);
 int32_t sub_1423cf5a0(struct s_1423cf5a0_0 *a1);
 void sub_1423cf5d0(void);

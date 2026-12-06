@@ -56,7 +56,7 @@ int32_t class_146616170::vf4(struct s_14004dc20_0 *a2)
         if (v13 == -1) {
             return 0;
         }
-        v14 = *(uint32_u *)(((char *)((void *)v12)) + 4);
+        v14 = *(uint32_u *)((void *)v12 + 4);
         if (v14 == 0xffff) {
             return 0;
         }
@@ -71,7 +71,7 @@ int32_t class_146616170::vf4(struct s_14004dc20_0 *a2)
             if (v17 == -1) {
                 return 0;
             }
-            v18 = *(uint32_u *)(((char *)((void *)v12)) + 4);
+            v18 = *(uint32_u *)((void *)v12 + 4);
             v15 = v17;
             v16 = v18;
         } while (v16 != 0xffff);

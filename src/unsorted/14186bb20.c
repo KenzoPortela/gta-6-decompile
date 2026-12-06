@@ -35,7 +35,7 @@ int8_t sub_14186bb20(uint32_t a1, uint32_t a2, void *a3)
     if ((uint64_t)v5 != (uint64_t)v3 + ((uint32_t)v2 << 4) && v5->f0x0_32 == a2) {
         v9 = (struct s_14186bb20_34 *)v5->f0x8_64;
         if (v9 != NULL) {
-            if ((uint8_t)VCALL(v9, 1)(v9, 3, v4, v6)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 1))(v9, 3, v4, v6)   != 0) {
                 v10 = v9->f0x8_32;
                 *(uint32_u *)a3 = v10;
                 return 1;

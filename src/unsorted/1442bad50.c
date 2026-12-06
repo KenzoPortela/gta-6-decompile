@@ -41,7 +41,7 @@ int32_t class_1465ced00__vf4_off1(struct s_1442bad50_0 *a1, struct s_14004dc20_0
     if (v5 == NULL) {
         return ((uint64_t)v3 & 0xffffffffffffff00) | (a1->f0x10_8 & 1);
     }
-    if ((uint8_t)VCALL(v5, 1)(v5, 0x5e5ff934)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5, 0x5e5ff934)   == 0) {
         v3 = v5;
         return ((uint64_t)v3 & 0xffffffffffffff00) | (a1->f0x10_8 & 1);
     }

@@ -18,8 +18,8 @@ void sub_14017bfa0(struct s_14017bfa0_0 *a1, void *a2)
     v2 = (struct s_14017bfa0_32 *)a1->f0x8_64;
     v3 = v_fmul32x4(v_fsub32x4(*(uint128_t *)(a2 + 80), *(uint128_u *)((void *)a1 + 96)), v1);
     v4 = v_fmul32x4(v_fsub32x4(*(uint128_t *)(a2 + 64), *(uint128_u *)((void *)a1 + 80)), v1);
-    if (__builtin_expect(!!((v2->f0x26e_8 & 2) != 0), 0)) {
-        if (__builtin_expect(!!(v2->f0x30c_8 == 0), 0)) {
+    if ((v2->f0x26e_8 & 2) != 0) {
+        if (v2->f0x30c_8 == 0) {
             return;
         }
         v5 = v_shuffle32x4(v3, v3, 1, 2, 4, 7);

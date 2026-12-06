@@ -60,7 +60,7 @@
 #include "unsorted/145ecd3b0.h"
 #include "unsorted/145ecd590.h"
 
-void sub_142e62230(void)
+int32_t sub_142e62230(void)
 {
     uint64_t v1, v2, v4, v5, v6, v7, v8, v9, v10;
     uint32_t v3;
@@ -76,7 +76,7 @@ void sub_142e62230(void)
     *(ptr_u *)&g_147c820d8 = (void *)&g_147c820c0;
     *(uint64_u *)&g_147c820c8 = v1;
     *(ptr_u *)&g_147c820e8 = (void *)&g_147c820d0;
-    sub_145ecd350(((struct s_142e66100_0 *)(&g_14a4bc010)));
+    sub_145ecd350(&g_14a4bc010);
     atexit(sub_142e63320);
     v2 = *(uint64_u *)&g_14abce390;
     *(uint64_u *)&g_147c820f8 = 0;
@@ -505,5 +505,5 @@ void sub_142e62230(void)
     *(ptr_u *)&g_147ed07b0 = (void *)sub_145a07300;
     *(ptr_u *)&g_147ed07b8 = (void *)&g_147ed07a0;
     *(ptr_u *)&g_14abce390 = (void *)&g_147ed07b0;
-    atexit(sub_142e63f00); return;
+    return atexit(sub_142e63f00);
 }

@@ -180,18 +180,18 @@ extern uint64_t g_14a17fab8;
 extern uint16_t g_14a17fac2;
 
 void sub_144a5b3d0(void);
-void sub_144a5b3e0(void);
+int32_t sub_144a5b3e0(void);
 void sub_144a5b3f0(void);
 void sub_144a5b470(void);
 void sub_144a5b630(void);
-void sub_144a5bab0(void);
+struct class_1466cdaa0 *sub_144a5bab0(void);
 void sub_144a5bae0(uint64_t a1, struct class_1466cdaa0 *a2);
 struct class_14659e650 *sub_144a5baf0(void);
 void sub_144a5bb00(uint64_t a1, struct s_144a5bb00_1 *a2);
 struct class_14659e650 *sub_144a5bb60(void);
 struct class_14659e650 *sub_144a5bb70(void);
 void sub_144a5bb80(struct s_144a5bb80_0 *a1);
-void sub_144a5bdc0(void);
+int32_t sub_144a5bdc0(void);
 void sub_144a5bfe0(void);
 void sub_144a5bff0(void);
 

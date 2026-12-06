@@ -5,7 +5,7 @@
 #include "unsorted/140df7db0.h"
 #include "unsorted/144260f70.h"
 
-uint128_t sub_144a24fa0(struct s_144a24fa0_0 *a1, void *a2)
+void sub_144a24fa0(struct s_144a24fa0_0 *a1, void *a2)
 {
     v256_t v1;
 
@@ -13,7 +13,7 @@ uint128_t sub_144a24fa0(struct s_144a24fa0_0 *a1, void *a2)
         v1 = *(v256_u *)((void *)a1 + 64);
         *(v256_u *)(a2 + 32) = *(v256_u *)((void *)a1 + 96);
         *(v256_u *)a2 = v1;
-        return trunc128_256(v1);
+        return;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_140df9190)(a1->f0x9c_32, a2);
+    sub_140df9190(a1->f0x9c_32, a2); return;
 }

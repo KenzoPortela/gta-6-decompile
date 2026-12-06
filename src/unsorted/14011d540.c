@@ -20,7 +20,7 @@ uint64_t sub_14011d570(void *a1)
     uint32_t v1;
 
     if (*(uint64_u *)a1 != 0) {
-        if (__builtin_expect(!!((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff), *(uint128_u *)(a1 + 16))) & 7) != 0), 1)) {
+        if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff), *(uint128_u *)(a1 + 16))) & 7) != 0) {
             v1 = movemask32x4(v_fcmp_oeq32x4(u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff), *(uint128_u *)(a1 + 32)));
             return ((uint64_t)v1 & 0xffffffffffffff00) | (uint8_t)((~(uint8_t)v1 & 7) != 0);
         }

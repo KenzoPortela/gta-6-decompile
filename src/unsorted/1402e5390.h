@@ -8,7 +8,7 @@ extern "C" {
 #define s_1402e61b0_0 s_1400016d0_33
 #define s_1402e5390_39 s_14002cd70_0
 #define s_1402e5390_36 s_14006bfa0_0
-#define s_1402e5390_35 s_14006bd80_33
+#define s_1402e5390_35 s_140036d30_32
 #define s_1402e5390_37 s_140003c30_33
 #define s_1402e5390_38 s_14029c7e0_0
 #define s_1402e5390_40 s_140052c00_37
@@ -19,7 +19,7 @@ extern "C" {
 #define s_1402e5b80_1 s_140007b80_0
 #define s_1402e5b80_32 s_140001550_32
 #define s_1402e5b80_33 s_140003a10_33
-#define s_1402e5b80_34 s_14011f7a0_34
+#define s_1402e5b80_34 s_14011f7a0_16
 #define s_1402e5b80_35 s_140003a10_33
 #define s_1402e5b80_36 s_140003a10_33
 #define s_1402e5b80_37 s_140003a10_33
@@ -39,8 +39,7 @@ extern "C" {
 #define s_1402e61b0_36 s_140001830_35
 #define s_1402e61b0_37 s_140051d40_34
 #define s_1402e61b0_38 s_1400dd220_37
-#define s_1402e66e0_33 s_1400bdef0_34
-#define s_144ebf7f0_0 s_14019bd30_0
+#define s_1402e66e0_33 s_1400bdef0_16
 
 #define FD_SLOTS_class_146512660 FD_SLOTS_class_1461f7650 \
     fn_t vf145; \
@@ -159,7 +158,8 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_140005030_32;
 struct s_1402e66e0_0;
-struct s_14019bd30_0;
+#define s_144ebf7f0_0 class_146628a10
+struct class_146628a10;
 
 extern const uint8_t g_146168478[];
 extern v128_t g_14a210c80;

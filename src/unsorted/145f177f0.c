@@ -7,12 +7,12 @@
 
 uint64_t sub_145f177f0(struct s_145f177f0_0 *a1)
 {
-    uint64_t v1, v7, v8, v11;
+    uint64_t v1, v7, v8, v9;
     struct s_145f177f0_32 *v2;
     struct s_145f177f0_33 *v3;
     uint32_t v4, v5, v6;
-    void *v9;
-    uint128_t v10;
+    void *v10;
+    uint128_t v11;
 
     v1 = a1->f0x0_64;
     v2 = (struct s_145f177f0_32 *)a1->f0x10_64;
@@ -35,17 +35,17 @@ uint64_t sub_145f177f0(struct s_145f177f0_0 *a1)
             if (v6 != v4) {
                 v7 = v6;
                 v8 = (v7 << 5) + (v7 << 6);
-                v9 = (void *)(v3->f0x8_64 + v8);
-                __unknown("unlifted vcvtps2ph",   -1.0f,   &v10);
-                v11 = ((uint64_t)v4 << 5) + ((uint64_t)v4 << 6) - v8;
+                v9 = ((uint64_t)v4 << 5) + ((uint64_t)v4 << 6) - v8;
+                v10 = (void *)(v3->f0x8_64 + v8);
+                __unknown("unlifted vcvtps2ph",   -1.0f,   &v11);
                 do {
-                    if (v9 != NULL) {
-                        *(uint16_u *)(v9 + 84) = v10;
-                        *(uint16_u *)(v9 + 86) = 0;
+                    if (v10 != NULL) {
+                        *(uint16_u *)(v10 + 84) = v11;
+                        *(uint16_u *)(v10 + 86) = 0;
                     }
-                    v9 = v9 + 96;
-                    v11 = v11 - 96;
-                } while (v11 != 0);
+                    v10 = v10 + 96;
+                    v9 = v9 - 96;
+                } while (v9 != 0);
             }
         }
         v3->f0x4_32 = v4;

@@ -9,13 +9,13 @@ void sub_140b60430(uint64_t a1, struct s_140b60430_1 *a2, struct s_140b60430_2 *
     struct s_140b60430_33 *v1;
 
     v1 = (struct s_140b60430_33 *)a6;
-    if (__builtin_expect(!!(a2->f0xb8_8 != 0), 0)) {
+    if (a2->f0xb8_8 != 0) {
         return;
     }
     sub_140b60460(*(uint64_u *)(a3->f0x10_64 + 136), ((uint64_t)a2 & 0xffffffffffffff00) | v1->f0x10_8); return;
 }
 
-void sub_140b60460(void *a1, uint64_t a2)
+uint64_t sub_140b60460(void *a1)
 {
-    VCALL(a1, 59)(a1, a2); return;
+    return VCALL(a1, 59)(a1);
 }

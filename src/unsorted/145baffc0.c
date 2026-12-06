@@ -13,9 +13,9 @@ void sub_145baffc0(struct s_145baffd0_0 *a1, uint32_t a2)
 
 void sub_145baffd0(struct s_145baffd0_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v8;
-    uint64_t v2, v3, v4, v5, v7, v9, v10, v11, v13;
-    void *v6, *v12;
+    uint32_t v1, v9;
+    uint64_t v2, v3, v4, v5, v6, v8, v10, v11, v12, v14;
+    void *v7, *v13;
 
     v1 = a1->f0x4_32;
     if (v1 >= a2) {
@@ -25,43 +25,44 @@ void sub_145baffd0(struct s_145baffd0_0 *a1, uint32_t a2)
         }
         v2 = a1->f0x8_64;
         v3 = a2;
-        v4 = (v3 << 3) + (v3 << 4);
+        v4 = ((uint64_t)v1 << 3) + ((uint64_t)v1 << 4);
+        v5 = (v3 << 3) + (v3 << 4);
         do {
-            v5 = v2 + v4;
-            *(uint32_u *)(v5 + 4) = 0;
-            v6 = (void *)(v5 + 8);
-            v7 = *(uint64_u *)v6;
-            if (v7 != 0) {
-                sub_144d9c130(v7);
+            v6 = v2 + v5;
+            *(uint32_u *)(v6 + 4) = 0;
+            v7 = (void *)(v6 + 8);
+            v8 = *(uint64_u *)v7;
+            if (v8 != 0) {
+                sub_144d9c130(v8);
             }
-            *(uint32_u *)v5 = 0;
-            *(uint64_u *)v6 = 0;
-            v4 = v4 + 24;
-        } while (((uint64_t)v1 << 3) + ((uint64_t)v1 << 4) != v4);
+            *(uint32_u *)v6 = 0;
+            *(uint64_u *)v7 = 0;
+            v5 = v5 + 24;
+        } while (v4 != v5);
     } else {
         if (a1->f0x0_32 >= a2) {
-            v8 = v1;
+            v9 = v1;
         } else {
             sub_145bb00a0(a1, a2);
-            v8 = a1->f0x4_32;
+            v9 = a1->f0x4_32;
         }
-        if (v8 == a2) {
+        if (v9 == a2) {
             a1->f0x4_32 = a2;
             return;
         }
-        v9 = v8;
-        v10 = a2;
-        v11 = (v9 << 3) + (v9 << 4);
-        v12 = (void *)(a1->f0x8_64 + v11);
-        v13 = (v10 << 3) + (v10 << 4) - v11;
+        v10 = v9;
+        v11 = a2;
+        v12 = (v10 << 3) + (v10 << 4);
+        v13 = (void *)(a1->f0x8_64 + v12);
+        v14 = (v11 << 3) + (v11 << 4) - v12;
         do {
-            if (v12 != NULL) {
-                *(uint128_u *)v12 = 0;
-                *(uint32_u *)(v12 + 16) = 0;
+            if (v13 != NULL) {
+                *(uint128_u *)v13 = 0;
+                *(uint32_u *)(v13 + 16) = 0;
             }
-            v12 = v12 + 24;
-            v13 = v13 - 24;
-        } while (v13 != 0);
+            v13 = v13 + 24;
+            v14 = v14 - 24;
+        } while (v14 != 0);
     }
     a1->f0x4_32 = a2;
     return;

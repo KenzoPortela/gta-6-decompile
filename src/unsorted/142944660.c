@@ -11,8 +11,8 @@ void *class_1461a4b20__vf1(uint64_t a1, void *a2)
     uint64_t v3;
     struct s_142944660_32 *v4;
     uint16_t v5;
-    bool v7;
-    void *v8;
+    bool v7, v8;
+    void *v9;
 
     if (*(uint16_u *)&g_14a15e2a0 == 0xffff) {
         v1 = u128(0x477a0000477a0000, 0x477a0000477a0000);
@@ -34,15 +34,16 @@ void *class_1461a4b20__vf1(uint64_t a1, void *a2)
     }
     v5 = v4->f0x8_16;
     v6 = v2 >> 16;
-    v7 = v4->f0x48_16 != 0;
-    if (v6 >= v5 || ((v5 != 0) | v7) == 0) {
+    v7 = v5 != 0;
+    v8 = v4->f0x48_16 != 0;
+    if (v6 >= v5 || (v7 | v8) == 0) {
         v1 = u128(0x477a0000477a0000, 0x477a0000477a0000);
     } else {
-        v8 = (void *)v4->f0x0_64;
-        if (v8 == NULL) {
+        v9 = (void *)v4->f0x0_64;
+        if (v9 == NULL) {
             v1 = u128(0x477a0000477a0000, 0x477a0000477a0000);
         } else {
-            v1 = *(uint128_u *)(v8 + (uint64_t)v6 * 52);
+            v1 = *(uint128_u *)(v9 + (uint64_t)v6 * 52);
         }
     }
     *(uint128_t *)a2 = v1;

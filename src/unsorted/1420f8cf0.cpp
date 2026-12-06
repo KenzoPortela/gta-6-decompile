@@ -9,8 +9,8 @@ int32_t class_14662f0b0::vf24()
 {
     uint64_t rsi;
     uint32_t v1, v2;
-    void *v3, *v5;
-    uint64_t v4;
+    void *v3, *v6;
+    uint64_t v4, v5;
     uint128_t local_38;
 
     v1 = this->f0x74_32;
@@ -19,14 +19,15 @@ int32_t class_14662f0b0::vf24()
         return v2;
     }
     v3 = (void *)this->f0x80_64;
-    v4 = 0;
+    v4 = (uint64_t)v1 << 6;
+    v5 = 0;
     for (;;) {
-        v5 = ((char *)(v3)) + v4;
-        local_38 = *(uint128_t *)(((char *)(v5)) + 32);
+        v6 = v3 + v5;
+        local_38 = *(uint128_t *)(v6 + 32);
         if ((uint8_t)sub_140c3d2d0(&local_38) != 0) break;
-        if (*(uint32_u *)&g_14abbef40 - *(uint32_u *)(((char *)(v5)) + 48) < 150) break;
-        v4 = v4 + 64;
-        if ((uint64_t)v1 << 6 == v4) {
+        if (*(uint32_u *)&g_14abbef40 - *(uint32_u *)(v6 + 48) < 150) break;
+        v5 = v5 + 64;
+        if (v4 == v5) {
             return v2;
         }
     }

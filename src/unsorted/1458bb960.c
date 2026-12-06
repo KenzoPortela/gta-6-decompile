@@ -19,8 +19,9 @@ void sub_1458bb960(struct s_1458bb960_0 *a1)
     if (v1 != 0) {
         v3 = v2;
         v4 = 0;
-        for (; *(uint32_u *)v3 == 0; v3 = (uint64_t)v3 + 16) {
+        while (*(uint32_u *)v3 == 0) {
             v4 = v4 + 1;
+            v3 = v3 + 16;
             if (v1 == v4) {
                 sub_141bd1d30((void *)a1 + 8); return;
             }
@@ -38,7 +39,7 @@ void sub_1458bb960(struct s_1458bb960_0 *a1)
             if (v6 != 0) {
                 sub_1431c70e0(v5->f0x8_64, v6);
             }
-            sub_144d9c130(v5);
+            sub_144d9c130(v5, 24);
         }
         for (;;) {
             v7 = (uint32_t)v4 + 1;

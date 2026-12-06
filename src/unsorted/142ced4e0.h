@@ -49,9 +49,11 @@ int32_t vf4(struct s_14004dc20_0 *a2); struct class_146355de0 * deleting_dtor(ui
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146355de0) == 64, "");
 
+struct class_146355de0;
+
 extern const uint8_t g_146355de0[];
 
-void sub_142ced4e0(void);
+struct class_146355de0 *sub_142ced4e0(void);
 
 #ifdef __cplusplus
 }

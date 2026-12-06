@@ -8,12 +8,12 @@
 #include "unsorted/144e7c540.h"
 #include "unsorted/145307e30.h"
 
-void sub_1416361b0(uint64_t a1)
+int32_t sub_1416361b0(uint64_t a1)
 {
-    sub_1416361c0(*(uint64_u *)&g_1499a9f80, a1); return;
+    return sub_1416361c0(*(uint64_u *)&g_1499a9f80, a1);
 }
 
-void sub_1416361c0(struct class_14651c9a0 *a1, uint64_t a2)
+int32_t sub_1416361c0(struct class_14651c9a0 *a1, uint64_t a2)
 {
     struct s_1416361c0_32 *v1;
     uint32_t v2, v5;
@@ -27,5 +27,5 @@ void sub_1416361c0(struct class_14651c9a0 *a1, uint64_t a2)
     v4 = *(ptr_u *)&g_1499aaee0;
     v5 = v4->f0x8_32;
     v6 = (a2 - v4->f0x0_64) / v5;
-    sub_145308500(*(uint64_u *)(a1->f0x440_64 + 24), v6, v5); return;
+    return sub_145308500(*(uint64_u *)(a1->f0x440_64 + 24), v6, v5);
 }

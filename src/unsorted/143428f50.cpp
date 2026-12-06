@@ -5,6 +5,6 @@
 
 int8_t class_146402ad0::sub_143428f50()
 {
-    *(uint128_t *)(((char *)((void *)this)) + 16) = 0;
+    *(uint128_t *)((void *)this + 16) = 0;
     return 1;
 }

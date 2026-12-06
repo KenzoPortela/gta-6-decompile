@@ -4,47 +4,46 @@
 #include "unsorted/140038300.h"
 #include "unsorted/140064f50.h"
 
-uint128_t sub_14087aec0(struct s_14087aec0_0 *a1, uint32_t a2, struct s_14087af70_1 *a3, void *a4)
+void sub_14087aec0(struct s_14087aec0_0 *a1, uint32_t a2, struct s_14087af70_1 *a3, void *a4)
 {
-    uint128_t v1;
-    uint32_t v2;
-    uint64_t v3;
-    struct s_14087aec0_32 *v4;
+    uint32_t v1;
+    uint64_t v2;
+    struct s_14087aec0_32 *v3;
 
     if (a3 == NULL) {
         a1->f0x0_32 = 2;
-        return sub_14087af50(a1);
+        sub_14087af50(a1); return;
     }
     a1->f0x0_32 = a2;
-    ((void (*)(FD_ANYARGS))sub_14087af70)(a1, a3,   &v1);
-    v2 = a1->f0x0_32;
-    if (v2 == 2) {
-        return sub_14087af40(a1);
+    sub_14087af70(a1, a3);
+    v1 = a1->f0x0_32;
+    if (v1 == 2) {
+        sub_14087af40(a1); return;
     }
-    if (v2 != 0) {
-        if (v2 != 1) {
-            return v1;
+    if (v1 != 0) {
+        if (v1 != 1) {
+            return;
         }
-        v3 = *(uint16_u *)(a1->f0x8_64 + 34);
+        v2 = *(uint16_u *)(a1->f0x8_64 + 34);
     } else {
-        v4 = (struct s_14087aec0_32 *)a1->f0x8_64;
-        v3 = v4->f0x22_16;
-        a4 = (void *)v4 + v4->f0x8_32;
+        v3 = (struct s_14087aec0_32 *)a1->f0x8_64;
+        v2 = v3->f0x22_16;
+        a4 = (void *)v3 + v3->f0x8_32;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_14087b0b0)(a1, v3, a4);
+    sub_14087b0b0(a1, v2, a4); return;
 }
 
-uint128_t sub_14087af40(void *a1)
+void sub_14087af40(void *a1)
 {
     *(uint128_u *)(a1 + 56) = 0;
-    return 0;
+    return;
 }
 
-uint128_t sub_14087af50(void *a1)
+void sub_14087af50(void *a1)
 {
     *(v256_u *)(a1 + 24) = v256(0, 0, 0, 0);
     *(v256_u *)(a1 + 8) = v256(0, 0, 0, 0);
-    return sub_14087af40(a1);
+    sub_14087af40(a1); return;
 }
 
 void sub_14087af70(struct s_14087af70_0 *a1, struct s_14087af70_1 *a2)

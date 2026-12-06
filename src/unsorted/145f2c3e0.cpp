@@ -13,7 +13,7 @@ struct class_1466899a0 *class_1466899a0::ctor(uint64_t a2)
     this->f0x8_64 = a2;
     this->f0x10_8 = this->f0x10_8 & 0xfc;
     this->f0x18_64 = 0;
-    this->vt = ((struct class_1466899a0_vtbl *)((void *)&g_1466899a0));
+    this->vt = (void *)&g_1466899a0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -25,7 +25,7 @@ struct class_1466899a0 *class_1466899a0::ctor(uint64_t a2)
     this->f0x48_8 = this->f0x48_8 & 0xfc;
     this->f0x50_64 = 0;
     this->f0x38_64 = (uint64_t)&g_14670be20;
-    *(uint128_u *)(((char *)((void *)this)) + 88) = 0;
+    *(uint128_u *)((void *)this + 88) = 0;
     this->f0x68_32 = 0;
     return this;
 }

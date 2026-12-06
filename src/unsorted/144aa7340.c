@@ -74,7 +74,8 @@ int32_t sub_144aa7340(struct s_144aa7340_0 *a1)
             if (v15 == 0x1ffff) goto continue_b15;
             v16 = v15 & 0x1ffff;
             v17 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v16 << 2));
-            if ((~v17 & v10->f0x30_32) != 0 || (v17 & 0x7fe0000) != (v15 & 0xfffe0000)) goto continue_b15;
+            if ((~v17 & v10->f0x30_32) != 0) goto continue_b15;
+            if ((v17 & 0x7fe0000) != (v15 & 0xfffe0000)) goto continue_b15;
             v18 = (void *)v10->f0x0_64;
             if (v18 == NULL) goto continue_b15;
             v19 = *(uint32_u *)(v18 + v16 * v10->f0x8_32 + 156);

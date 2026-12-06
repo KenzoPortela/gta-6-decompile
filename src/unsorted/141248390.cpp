@@ -53,12 +53,12 @@ void sub_141248390(struct s_141248390_0 *a1, struct s_141248390_1 *a2, int32_t a
     uint8_t local_a8[56];
     uint8_t local_70[56];
 
-    sub_141a2a7c0(((struct s_14055a920_0 *)(local_4b8)), a1);
-    v1 = ((struct class_1462b03e0 *)(*(ptr_u *)&g_14ab7f658));
+    sub_141a2a7c0(local_4b8, a1);
+    v1 = *(ptr_u *)&g_14ab7f658;
     v2 = (uint32_t)a3;
-    ((struct class_14623db00 *)((struct class_14623db00 *)local_608))->ctor(((struct s_1400f8e20_33 *)(local_4b8)), a2, (uint32_t)a3, a1->f0x6c_8 & 1);
+    ((struct class_14623db00 *)((struct class_14623db00 *)local_608))->ctor(local_4b8, a2, (uint32_t)a3, a1->f0x6c_8 & 1);
     v1->vt->vf1(v1, local_608, 0, v2);
-    class_146209880__dtor((struct class_146209880 *)local_608);
+    ((struct class_146209880 *)((struct class_146209880 *)local_608))->dtor();
     if (a2 == NULL) {
         return;
     }
@@ -98,7 +98,7 @@ void sub_141248390(struct s_141248390_0 *a1, struct s_141248390_1 *a2, int32_t a
                 if (a3 == -854983443) {
                     ((struct class_14628e070 *)((struct class_14628e070 *)local_608))->ctor_2(a2, a1);
                     v4 = (uint64_t)local_2d8;
-                    sub_140dbdf50(((struct s_140185da0_0 *)(v4)));
+                    sub_140dbdf50(v4);
                     goto L_b101;
                 }
                 if (a3 == -797949485) {
@@ -128,7 +128,7 @@ void sub_141248390(struct s_141248390_0 *a1, struct s_141248390_1 *a2, int32_t a
                 if (a3 == -1478821790) {
                     ((struct class_14628db00 *)((struct class_14628db00 *)local_608))->ctor_2(a2, a1, 0xa7daf862);
                     v4 = (uint64_t)local_1f8;
-                    sub_140dbdf50(((struct s_140185da0_0 *)(v4)));
+                    sub_140dbdf50(v4);
                     goto L_b101;
                 }
                 if (a3 == -1409681652) {
@@ -154,11 +154,11 @@ void sub_141248390(struct s_141248390_0 *a1, struct s_141248390_1 *a2, int32_t a
             }
             if (a3 == -1548583204) {
                 ((struct class_14628d590 *)((struct class_14628d590 *)local_608))->ctor_2(a2, a1, 0xa3b27edc);
-                sub_140dbdf50(((struct s_140185da0_0 *)(local_150)));
-                sub_140dbe000(((struct class_14625c0a0 *)(local_608)), ((struct s_140057960_0 *)(local_150)));
+                sub_140dbdf50(local_150);
+                sub_140dbe000(local_608, local_150);
                 ((struct class_14628c540 *)((struct class_14628c540 *)&local_488))->ctor_2(a1, a2);
-                sub_140dbdf50(((struct s_140185da0_0 *)(local_188)));
-                sub_140dbe000(((struct class_14625c0a0 *)(&local_488)), ((struct s_140057960_0 *)(local_188)));
+                sub_140dbdf50(local_188);
+                sub_140dbe000(&local_488, local_188);
                 local_488 = (uint64_t)&g_1467149b0;
                 v5 = (struct s_1450cb0e0_0 *)local_388;
                 v6 = (uint64_t)&g_1467149b0;
@@ -205,7 +205,7 @@ void sub_141248390(struct s_141248390_0 *a1, struct s_141248390_1 *a2, int32_t a
         if (a3 == 495321214) {
             ((struct class_1462952a0 *)((struct class_1462952a0 *)local_608))->ctor_2(a2, a1);
             v4 = (uint64_t)local_230;
-            sub_140dbdf50(((struct s_140185da0_0 *)(v4)));
+            sub_140dbdf50(v4);
             goto L_b101;
         }
         if (a3 == 795550082) goto L_1412486cc;
@@ -266,14 +266,14 @@ void sub_141248390(struct s_141248390_0 *a1, struct s_141248390_1 *a2, int32_t a
         ((struct class_14628d020 *)((struct class_14628d020 *)local_608))->ctor_2(a2, a1, 0x53d142f1);
         if ((uint8_t)v8 != 0) goto L_141248a19;
     }
-    ((void (*)(FD_ANYARGS))sub_14060d3b0)(local_608,   &v9);
+    sub_14060d3b0(local_608,   &v9);
     *(float_u *)&local_608[80] = as_f32((uint32_t)v9) * 0.2f;
 L_141248a19:
-    sub_140dbdf50(((struct s_140185da0_0 *)(local_a8)));
-    sub_140dbe000(((struct class_14625c0a0 *)(local_608)), ((struct s_140057960_0 *)(local_a8)));
+    sub_140dbdf50(local_a8);
+    sub_140dbe000(local_608, local_a8);
     ((struct class_14628c540 *)((struct class_14628c540 *)&local_488))->ctor_2(a1, a2);
-    sub_140dbdf50(((struct s_140185da0_0 *)(local_e0)));
-    sub_140dbe000(((struct class_14625c0a0 *)(&local_488)), ((struct s_140057960_0 *)(local_e0)));
+    sub_140dbdf50(local_e0);
+    sub_140dbe000(&local_488, local_e0);
     local_488 = (uint64_t)&g_1467149b0;
     v5 = (struct s_1450cb0e0_0 *)local_388;
     v6 = (uint64_t)&g_1467149b0;
@@ -282,7 +282,7 @@ L_b105:
         sub_1450cb0e0(v5, &local_388);
     }
     local_388 = 0;
-    class_146209880__dtor((struct class_146209880 *)&local_488);
+    ((struct class_146209880 *)((struct class_146209880 *)&local_488))->dtor();
     *(uint64_u *)local_608 = v6;
     v10 = (struct s_1450cb0e0_0 *)local_508;
     goto L_b90;
@@ -294,26 +294,26 @@ L_141248777:
     ((struct class_146295810 *)((struct class_146295810 *)local_608))->ctor_2(a2, a1, v2);
     v3 = (uint64_t)local_268;
 L_b89:
-    sub_140dbdf50(((struct s_140185da0_0 *)(v3)));
-    sub_140dbe000(((struct class_14625c0a0 *)(local_608)), ((struct s_140057960_0 *)(v3)));
+    sub_140dbdf50(v3);
+    sub_140dbe000(local_608, v3);
     *(ptr_u *)local_608 = (void *)&g_1467149b0;
     v10 = (struct s_1450cb0e0_0 *)local_508;
     goto L_b90;
 L_1412486cc:
     ((struct class_14628db00 *)((struct class_14628db00 *)local_608))->ctor_2(a2, a1, v2);
-    *(uint128_t *)local_4a8 = *(uint128_u *)(((char *)((void *)a1)) + 64);
+    *(uint128_t *)local_4a8 = *(uint128_u *)((void *)a1 + 64);
     *(uint64_u *)&local_4a8[16] = a1->f0x50_64;
     if ((uint8_t)sub_140dbe130(a2->f0x9c_32, local_4a8) == 0) {
-        sub_140dbdf50(((struct s_140185da0_0 *)(local_1c0)));
+        sub_140dbdf50(local_1c0);
         v4 = (uint64_t)local_1c0;
     } else {
-        sub_1427107d0(((struct s_140e06560_0 *)(local_608)));
+        sub_1427107d0(local_608);
         *(uint32_u *)&local_608[80] = 0;
-        sub_140dbdf50(((struct s_140185da0_0 *)(local_1c0)));
+        sub_140dbdf50(local_1c0);
         v4 = (uint64_t)local_1c0;
     }
 L_b101:
-    sub_140dbe000(((struct class_14625c0a0 *)(local_608)), ((struct s_140057960_0 *)(v4)));
+    sub_140dbe000(local_608, v4);
     *(ptr_u *)local_608 = (void *)&g_1467149b0;
     v10 = (struct s_1450cb0e0_0 *)local_508;
 L_b90:
@@ -321,6 +321,6 @@ L_b90:
         sub_1450cb0e0(v10, &local_508);
     }
     local_508 = 0;
-    class_146209880__dtor((struct class_146209880 *)local_608);
+    ((struct class_146209880 *)((struct class_146209880 *)local_608))->dtor();
     return;
 }

@@ -18,7 +18,7 @@ void sub_1442af840(struct s_1442af840_0 *a1)
         return;
     }
     sub_1442af890(v2);
-    sub_144d9c130(v2); return;
+    sub_144d9c130(v2, 72); return;
 }
 
 void sub_1442af890(struct s_1442af890_0 *a1)
@@ -55,15 +55,15 @@ struct class_14659e650 *sub_1442af910(void)
     return *(ptr_u *)&g_146cd7940;
 }
 
-void sub_1442af920(void)
+struct s_1442af970_0 *sub_1442af920(void)
 {
     struct s_1442af970_0 *v1;
 
-    v1 = (struct s_1442af970_0 *)sub_144d9c160(72);
+    v1 = (struct s_1442af970_0 *)sub_144d9c160(72, 8);
     if (v1 != NULL) {
         sub_1442af970(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1442af950(uint64_t a1, struct s_1442af970_0 *a2)

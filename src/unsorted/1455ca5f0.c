@@ -8,7 +8,7 @@ void sub_1455ca5f0(struct s_1455ca5f0_0 *a1)
 {
     uint32_t v1, v4, v9;
     int32_t v2;
-    int64_t v3;
+    int64_t v3, v10;
     void *v5, *v6;
     uint64_t v7;
     struct s_1455ca5f0_32 *v8;
@@ -39,8 +39,9 @@ void sub_1455ca5f0(struct s_1455ca5f0_0 *a1)
             a1->f0x24_32 = v9;
             v4 = v9;
         }
+        v10 = v3 - 1;
         if (v3 < 1) break;
-        v3 = v3 - 1;
+        v3 = v10;
     }
     return;
 }

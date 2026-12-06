@@ -5,8 +5,9 @@
 uint128_t sub_140427cb0(uint128_t a1, uint32_t a2)
 {
     uint32_t v1;
-    uint128_t v2, v5, v7, v14, v23, v24, v25, v26, v27, v30, v31;
-    float v3, v4, v6, v8, v9, v10, v11, v12, v13, v15, v16, v17, v18, v19, v20, v21, v22, v28, v29;
+    uint128_t v2, v5, v7, v14, v24, v25, v26, v27, v28, v31, v32;
+    float v3, v4, v6, v8, v9, v10, v11, v12, v13, v15, v16, v17, v18, v19, v20, v21, v23, v29, v30, v33;
+    bool v22;
 
     v1 = a2 + 1;
     if (v1 > 25) {
@@ -123,7 +124,8 @@ uint128_t sub_140427cb0(uint128_t a1, uint32_t a2)
         a1 = insert128(0x3f000000, as_u32(f32_fma(-v15, 0.5f, 0.5f)), 0, 32);
         return a1;
     case 20:
-        if (f32_lessgreater(as_f32((uint32_t)a1), 0.0f) || f32_unordered(as_f32((uint32_t)a1), 0.0f)) {
+        v22 = f32_unordered(as_f32((uint32_t)a1), 0.0f);
+        if (f32_lessgreater(as_f32((uint32_t)a1), 0.0f) || v22) {
             return exp2f(f32_fma(as_f32((uint32_t)a1), 10.0f, -10.0f));
         }
         return a1;
@@ -143,36 +145,37 @@ uint128_t sub_140427cb0(uint128_t a1, uint32_t a2)
         if (!f32_lessgreater(as_f32((uint32_t)a1), 1.0f) && !f32_unordered(as_f32((uint32_t)a1), 1.0f)) {
             return a1;
         }
-        v22 = as_f32((uint32_t)a1) * 20.0f;
+        v23 = as_f32((uint32_t)a1) * 20.0f;
         if (0.5f > as_f32((uint32_t)a1)) {
-            v23 = exp2f(v22 + -10.0f);
-            a1 = insert128(v23, as_u32(as_f32((uint32_t)v23) * 0.5f), 0, 32);
+            v24 = exp2f(v23 + -10.0f);
+            a1 = insert128(v24, as_u32(as_f32((uint32_t)v24) * 0.5f), 0, 32);
             return a1;
         }
-        v4 = as_f32((uint32_t)as_u128(exp2f(10.0f - v22)));
+        v4 = as_f32((uint32_t)as_u128(exp2f(10.0f - v23)));
         v5 = 0xbf000000;
         a1 = insert128(v5, as_u32(f32_fma(v4, as_f32((uint32_t)v5), 1.0f)), 0, 32);
         return a1;
     case 23:
-        v24 = sinf(as_f32((uint32_t)a1) * 20.420353f);
-        v25 = exp2f(f32_fma(as_f32((uint32_t)a1), 12.5f, -12.5f));
-        a1 = insert128(v25, as_u32(as_f32((uint32_t)v25) * as_f32((uint32_t)v24)), 0, 32);
+        v25 = sinf(as_f32((uint32_t)a1) * 20.420353f);
+        v26 = exp2f(f32_fma(as_f32((uint32_t)a1), 12.5f, -12.5f));
+        a1 = insert128(v26, as_u32(as_f32((uint32_t)v26) * as_f32((uint32_t)v25)), 0, 32);
         return a1;
     case 24:
-        v26 = sinf(f32_fma(as_f32((uint32_t)a1), -20.420353f, -20.420353f));
-        v27 = exp2f(as_f32((uint32_t)a1) * -12.5f);
-        a1 = insert128(v27, as_u32(f32_fma(as_f32((uint32_t)v26), as_f32((uint32_t)v27), 1.0f)), 0, 32);
+        v27 = sinf(f32_fma(as_f32((uint32_t)a1), -20.420353f, -20.420353f));
+        v28 = exp2f(as_f32((uint32_t)a1) * -12.5f);
+        a1 = insert128(v28, as_u32(f32_fma(as_f32((uint32_t)v27), as_f32((uint32_t)v28), 1.0f)), 0, 32);
         return a1;
     case 25:
-        v28 = as_f32((uint32_t)a1) * 25.0f;
+        v29 = as_f32((uint32_t)a1) * 25.0f;
         if (!(0.5f > as_f32((uint32_t)a1))) {
-            v29 = as_f32((uint32_t)as_u128(sinf(as_f32((uint32_t)a1) * -40.840706f))) * 0.5f;
-            v30 = exp2f(12.5f - v28);
-            a1 = insert128(v30, as_u32(f32_fma(v29, as_f32((uint32_t)v30), 1.0f)), 0, 32);
+            v30 = as_f32((uint32_t)as_u128(sinf(as_f32((uint32_t)a1) * -40.840706f))) * 0.5f;
+            v31 = exp2f(12.5f - v29);
+            a1 = insert128(v31, as_u32(f32_fma(v30, as_f32((uint32_t)v31), 1.0f)), 0, 32);
             return a1;
         }
-        v31 = sinf(as_f32((uint32_t)a1) * 40.840706f);
-        a1 = insert128(v31, as_u32(as_f32((uint32_t)v31) * 0.5f * as_f32((uint32_t)as_u128(exp2f(v28 + -12.5f)))), 0, 32);
+        v32 = sinf(as_f32((uint32_t)a1) * 40.840706f);
+        v33 = as_f32((uint32_t)v32) * 0.5f;
+        a1 = insert128(v32, as_u32(v33 * as_f32((uint32_t)as_u128(exp2f(v29 + -12.5f)))), 0, 32);
         return a1;
     default:
         __unreachable();

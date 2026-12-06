@@ -8,7 +8,7 @@ struct class_1466d2430;
 
 extern const v256_t g_146183d00;
 
-void sub_144ad1740(void);
+struct class_1466d2430 *sub_144ad1740(void);
 void sub_144ad1770(uint64_t a1, struct class_1466d2430 *a2);
 
 #ifdef __cplusplus

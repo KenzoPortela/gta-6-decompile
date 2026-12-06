@@ -4,7 +4,7 @@
 #include "unsorted/14003c8e0.h"
 #include "unsorted/1419002c0.h"
 
-uint128_t sub_141900350(struct s_141900350_0 *a1)
+void sub_141900350(struct s_141900350_0 *a1)
 {
     a1->f0x0_8 = 0;
     a1->f0x2_16 = 0;
@@ -18,7 +18,7 @@ uint128_t sub_141900350(struct s_141900350_0 *a1)
     *(uint64_u *)((void *)a1 + 488) = 0x3f800000;
     a1->f0x210_32 = 0;
     *(v256_u *)((void *)a1 + 496) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }
 
 void sub_1419003c0(struct s_1419003c0_0 *a1)
@@ -33,8 +33,8 @@ void sub_1419003c0(struct s_1419003c0_0 *a1)
         for (;;) {
             sub_1419002c0(v1);
             v2 = v2 + 1;
-            if (v2 >= (int32_t)a1->f0x198_32) break;
             v1 = (void *)v1 + 48;
+            if (v2 >= (int32_t)a1->f0x198_32) break;
         }
     }
     a1->f0x198_32 = 0;

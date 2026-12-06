@@ -73,7 +73,10 @@ int32_t sub_1436bc8a0(struct s_1436bc8a0_0 *a1, struct s_1436bc8a0_1 *a2)
     if (v3 != NULL) {
         v4 = (struct s_1436bc8a0_34 *)v3->f0x10_64;
         v5 = v4->f0x360_32;
-        if (v5 < 0 || (((uint32_t)v5 & 0x200000) | (v4->f0x34c_32 & 0x20001000)) != 0) {
+        if (v5 < 0) {
+            return 229;
+        }
+        if ((((uint32_t)v5 & 0x200000) | (v4->f0x34c_32 & 0x20001000)) != 0) {
             return 229;
         }
     }

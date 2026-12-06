@@ -19,7 +19,7 @@ int32_t class_1463ae6a0::vf2()
         if (v2 == 0) {
             v3 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
         } else {
-            v3 = sub_140187c20(((void *)(v2)), v1);
+            v3 = sub_140187c20(v2, v1);
             v2 = __clobbered_rcx;
         }
     }

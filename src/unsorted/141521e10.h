@@ -30,7 +30,7 @@ struct s_141521e10_0;
 struct s_141521e70_0;
 
 void sub_141521e10(struct s_141521e10_0 *a1);
-int32_t sub_141521e70(struct s_141521e70_0 *a1);
+void sub_141521e70(struct s_141521e70_0 *a1);
 
 #ifdef __cplusplus
 }

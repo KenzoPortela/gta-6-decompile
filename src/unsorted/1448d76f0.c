@@ -325,7 +325,7 @@
 #include "unsorted/145e81390.h"
 #include "unsorted/145e813f0.h"
 
-void sub_1448d76f0(void)
+int32_t sub_1448d76f0(void)
 {
     uint64_t v1, v2, v3;
 
@@ -1315,5 +1315,5 @@ void sub_1448d76f0(void)
     sub_141c45c40(&g_149fee3b0);
     atexit(sub_1448dd430);
     sub_141c45c40(&g_149fee3c8);
-    atexit(sub_1448dd440); return;
+    return atexit(sub_1448dd440);
 }

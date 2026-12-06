@@ -3,13 +3,13 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1414a1d50_35 s_14079a8e0_32
-#define s_1414a2290_32 s_14079a8e0_32
+#define s_1414a1d50_35 s_1406b19e0_16
+#define s_1414a1d50_37 s_1406b19e0_16
+#define s_1414a2290_32 s_1406b19e0_16
 #define s_1414a2400_0 s_140b84d70_1
 #define s_1414a1d50_32 s_14020a340_34
-#define s_1414a1d50_34 s_140003ab0_36
+#define s_1414a1d50_34 s_140001140_32
 #define s_1414a1d50_36 s_1407de290_33
-#define s_1414a1d50_37 s_1403c72a0_45
 #define s_1414a21d0_32 s_1402da0c0_55
 #define s_1414a21d0_33 s_140007210_32
 #define s_1414a23b0_32 s_140003340_34

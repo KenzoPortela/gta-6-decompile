@@ -11,12 +11,12 @@
 #include "unsorted/144db7a10.h"
 #include "unsorted/14515d910.h"
 
-void class_1461f7650::vf48(uint128_t a2)
+struct s_140ac0b10_32 *class_1461f7650::vf48(uint128_t a2)
 {
     uint32_t v1, v3;
     struct s_145cae750_32 *v2;
     struct s_141a57520_0 *v4;
-    struct s_145cae750_33 *v5;
+    struct s_145cae750_16 *v5;
 
     ((struct class_1462e6510 *)((struct class_1462e6510 *)this))->vf48(a2);
     v1 = this->f0x9c_32;
@@ -32,9 +32,9 @@ void class_1461f7650::vf48(uint128_t a2)
         sub_141a57510(v4);
         v3 = this->f0x9c_32;
     }
-    v5 = (struct s_145cae750_33 *)sub_14515d910(v3);
+    v5 = (struct s_145cae750_16 *)sub_14515d910(v3);
     if (v5 != NULL) {
         v5->f0x180_8 = 0;
     }
-    return;
+    return v5;
 }

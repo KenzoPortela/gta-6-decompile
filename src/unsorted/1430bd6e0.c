@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140003730.h"
 #include "unsorted/14003a110.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1409ac9f0.h"
 #include "unsorted/141354a50.h"
 #include "unsorted/141667c00.h"
@@ -12,22 +12,22 @@
 #include "unsorted/1430af060.h"
 #include "unsorted/1452dfc40.h"
 
-int32_t sub_1430bd6e0(struct s_1430bd6e0_0 *a1, uint64_t a2, uint64_t a3, uint32_t a4)
+int32_t sub_1430bd6e0(struct s_1430bd6e0_0 *a1, uint64_t a2, uint8_t a3, uint32_t a4)
 {
     if ((a1->f0x4f8_8 & 4) == 0) {
-        return sub_1430bd6f0(a1, a2, __noarg, a4);
+        return sub_1430bd6f0(a1, a2, a3, a4);
     }
     return 0;
 }
 
-int32_t sub_1430bd6f0(struct s_1430bd6f0_0 *a1, uint64_t a2, uint64_t a3, uint32_t a4)
+int32_t sub_1430bd6f0(struct s_1430bd6f0_0 *a1, uint64_t a2, uint8_t a3, uint32_t a4)
 {
     uint64_t rsi;
     uint32_t v1;
     struct s_1430bd6f0_32 *v2;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if ((uint8_t)sub_1430af4f0(a1, 1, __noarg, a4) != 0) {
+    if ((uint8_t)sub_1430af4f0(a1, 1, a3, a4) != 0) {
         return v1;
     }
     if ((uint8_t)sub_1430bd740(a1, a2) != 0) {
@@ -87,22 +87,22 @@ int32_t sub_1430bd780(struct s_1430bd780_0 *a1)
     return (rbx & 0xffffffffffffff00) | (uint8_t)(v5 == 0xc0000);
 }
 
-int32_t sub_1430bd830(struct s_1430bd830_0 *a1, void *a2, uint64_t a3, uint32_t a4)
+int32_t sub_1430bd830(struct s_1430bd830_0 *a1, void *a2, uint8_t a3, uint32_t a4)
 {
     if ((a1->f0x4f8_8 & 4) == 0) {
-        return sub_1430bd840(a1, a2, __noarg, a4);
+        return sub_1430bd840(a1, a2, a3, a4);
     }
     return 0;
 }
 
-int32_t sub_1430bd840(struct s_1430bd840_0 *a1, uint64_t a2, uint64_t a3, uint32_t a4)
+int32_t sub_1430bd840(struct s_1430bd840_0 *a1, uint64_t a2, uint8_t a3, uint32_t a4)
 {
     uint64_t rsi;
     uint32_t v1;
     struct s_1430bd840_32 *v2;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if ((uint8_t)sub_1430af4f0(a1, 1, __noarg, a4) != 0) {
+    if ((uint8_t)sub_1430af4f0(a1, 1, a3, a4) != 0) {
         return v1;
     }
     if ((uint8_t)sub_1430bd890(a1, a2) != 0) {

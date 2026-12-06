@@ -9,7 +9,7 @@ int8_t sub_144961ab0(struct s_144961ab0_0 *a1)
     return *(uint8_t *)(a1->f0x18_64 + 80);
 }
 
-void sub_144961ac0(struct s_144961ac0_0 *a1)
+int8_t sub_144961ac0(struct s_144961ac0_0 *a1)
 {
     uint64_t v1, v3, v4, v5;
     struct s_144961ac0_32 *v2;
@@ -28,5 +28,5 @@ void sub_144961ac0(struct s_144961ac0_0 *a1)
     }
     v5 = sub_144961ab0(v2->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v5;
-    return;
+    return v5;
 }

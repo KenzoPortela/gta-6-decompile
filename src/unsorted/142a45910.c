@@ -7,7 +7,7 @@
 #include "unsorted/144dac8f0.h"
 #include "unsorted/1454f9210.h"
 
-void sub_142a45910(struct s_142a45910_0 *a1, void *a2)
+uint64_t sub_142a45910(struct s_142a45910_0 *a1, void *a2)
 {
     uint32_t v1, v2;
     uint64_t v3;
@@ -23,8 +23,8 @@ void sub_142a45910(struct s_142a45910_0 *a1, void *a2)
     local_10 = v3;
     if (v3 == 0) {
         *(uint8_t *)a2 = 0;
-        return;
+        return v3;
     }
     sub_144dac8f0(a2, &local_10, 1024);
-    sub_1454f9210(a2); return;
+    return sub_1454f9210(a2);
 }

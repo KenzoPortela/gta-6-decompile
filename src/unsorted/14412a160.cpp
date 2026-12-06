@@ -10,7 +10,7 @@ int8_t class_1465aa3d0::vf24()
     uint32_t v1;
     uint8_t v2;
 
-    v1 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
+    v1 = *(uint32_u *)(sub_140007d70(this->f0x40_64) + 156);
     v2 = (uint8_t)sub_144da28f0(v1) ^ 1;
     return v2;
 }

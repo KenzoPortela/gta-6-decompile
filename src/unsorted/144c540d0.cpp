@@ -12,5 +12,5 @@ void class_146712b10::vf55(uint128_t a2)
     if (v1 == 0) {
         return;
     }
-    sub_1417f1c40(((struct class_14633ab50 *)(*(uint64_u *)v1)), a2); return;
+    sub_1417f1c40(*(uint64_u *)v1, a2); return;
 }

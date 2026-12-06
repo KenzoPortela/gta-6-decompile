@@ -8,10 +8,10 @@
 
 void sub_143cddd30(uint32_t a1)
 {
-    void *v1, *v4, *v6, *v7;
-    uint64_t v2, v5;
+    void *v1, *v4, *v7, *v8;
+    uint64_t v2, v5, v6;
     uint32_t v3;
-    v256_t v8;
+    v256_t v9;
 
     if (a1 < 5) {
         v1 = (void *)&g_1492df870;
@@ -22,17 +22,18 @@ void sub_143cddd30(uint32_t a1)
     v3 = *(uint32_u *)&g_1492df854;
     v4 = *(ptr_u *)&g_1492df860;
     if (v3 != 0) {
-        v5 = 0;
+        v5 = ((uint64_t)v3 << 4) + ((uint64_t)v3 << 5);
+        v6 = 0;
         do {
-            v6 = v1 + v5;
-            if (v6 != NULL) {
-                v7 = v4 + v5;
-                v8 = *(v256_u *)v7;
-                *(v256_u *)(v6 + 16) = *(v256_u *)(v7 + 16);
-                *(v256_u *)v6 = v8;
+            v7 = v1 + v6;
+            if (v7 != NULL) {
+                v8 = v4 + v6;
+                v9 = *(v256_u *)v8;
+                *(v256_u *)(v7 + 16) = *(v256_u *)(v8 + 16);
+                *(v256_u *)v7 = v9;
             }
-            v5 = v5 + 48;
-        } while (((uint64_t)v3 << 4) + ((uint64_t)v3 << 5) != v5);
+            v6 = v6 + 48;
+        } while (v5 != v6);
         v4 = *(ptr_u *)&g_1492df860;
     }
     if (((v4 == NULL) | ((void *)v4 == &g_1492df870)) == 0) {

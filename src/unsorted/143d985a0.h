@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_143d985a0_3 s_1420ab780_32
+#define s_143d985a0_3 s_1420ab780_16
 
 struct s_143d985a0_0 {
     union {
@@ -53,7 +53,7 @@ _Static_assert(sizeof(struct s_143d985a0_2) == 28, "");
 
 struct s_143d985a0_0;
 struct s_143d985a0_2;
-struct s_1420ab780_32;
+struct s_1420ab780_16;
 
 void sub_143d985a0(struct s_143d985a0_0 *a1, void *a2, struct s_143d985a0_2 *a3, struct s_143d985a0_3 *a4);
 

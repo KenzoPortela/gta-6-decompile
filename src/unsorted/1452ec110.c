@@ -36,11 +36,11 @@ void *sub_1452ec110(void *a1, uint16_t a2, uint64_t a3)
                 break;
             }
             v3 = v3 + 1;
+            v2 = v2 + 144;
             if (a2 == v3) {
                 v1 = NULL;
                 break;
             }
-            v2 = v2 + 144;
         }
     }
     return v1;

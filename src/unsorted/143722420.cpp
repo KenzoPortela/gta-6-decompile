@@ -42,7 +42,7 @@ int8_t class_1464f4310::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v6 = this->f0x14_8;
-    v5 = (struct s_143722420_34 *)sub_142dfd340(((void *)(v3->f0x120_64)), v3->f0x128_16, v1, v6, v6, 0, 1, 1, 1);
+    v5 = (struct s_143722420_34 *)sub_142dfd340(v3->f0x120_64, v3->f0x128_16, v1, v6, v6, 0, 1, 1, 1);
     if (v5 == NULL) {
         return 0;
     }

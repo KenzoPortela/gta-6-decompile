@@ -16,7 +16,7 @@ struct s_14007f130_32;
 struct s_140095400_0;
 
 int8_t sub_144961eb0(struct s_144961eb0_0 *a1);
-void sub_144961ec0(struct s_144961ec0_0 *a1);
+int8_t sub_144961ec0(struct s_144961ec0_0 *a1);
 
 #ifdef __cplusplus
 }

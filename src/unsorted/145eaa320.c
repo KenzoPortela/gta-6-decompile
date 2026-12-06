@@ -23,8 +23,7 @@ void sub_145eaa320(struct s_145eaa320_0 *a1, struct s_145eaa320_1 *a2)
     a1->f0x28_16 = v2;
     VCALL(a1, 3)(a1);
     a2->f0x18_64 = 0;
-    v5 = a2->f0x8_32;
-    a2->f0x8_32 = v5 - 1;
+    v5 = atomic_add32((uint64_t)&a2->f0x8_32, 0xffffffff);
     if (v5 != 1) {
         return;
     }

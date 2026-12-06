@@ -20,7 +20,7 @@ extern "C" {
 #define s_1456f61d0_35 s_14013ffb0_0
 #define s_1456f6270_32 s_14026c2d0_33
 #define s_1456f63e0_0 s_14452f280_0
-#define s_1456f63e0_32 s_1401f7500_74
+#define s_1456f63e0_32 s_1401f7500_71
 #define s_1456f6500_32 s_1401af780_32
 #define s_1456f6580_32 s_1400df830_33
 #define s_1456f65f0_32 s_140068c00_35

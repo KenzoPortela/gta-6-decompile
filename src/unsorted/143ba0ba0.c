@@ -6,11 +6,11 @@
 #include "unsorted/143ba08b0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143ba0ba0(void)
+struct class_1465317f0 *sub_143ba0ba0(void)
 {
     struct class_1465317f0 *v1;
 
-    v1 = (struct class_1465317f0 *)sub_144d9c160(160);
+    v1 = (struct class_1465317f0 *)sub_144d9c160(160, 16);
     if (v1 != NULL) {
         v1->vt = (void *)&g_1465317f0;
         v1->f0x64_8 = 0;
@@ -20,5 +20,5 @@ void sub_143ba0ba0(void)
         v1->f0x88_64 = 0;
         v1->f0x90_32 = 0;
     }
-    return;
+    return v1;
 }

@@ -12,9 +12,9 @@ struct class_1463b0070 *class_1463b0070::deleting_dtor(uint32_t a2)
 {
     struct s_1458f2810_32 *v1;
 
-    sub_1458f2860(((struct s_1404f4ef0_43 *)(this)));
+    sub_1458f2860(this);
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
+        v1 = *(ptr_u *)&g_14ab56668;
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);

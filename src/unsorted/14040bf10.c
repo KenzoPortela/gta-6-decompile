@@ -5,7 +5,7 @@
 #include "unsorted/14087ac80.h"
 #include "unsorted/1411e3e80.h"
 
-int32_t sub_14040bf10(struct s_14040bf10_0 *a1, uint128_t a2)
+void sub_14040bf10(struct s_14040bf10_0 *a1, uint128_t a2)
 {
     void *v1;
 
@@ -20,5 +20,5 @@ int32_t sub_14040bf10(struct s_14040bf10_0 *a1, uint128_t a2)
     a1->f0x2c0_8 = 0;
     a1->f0x2d0_8 = 0;
     sub_14087ac80(v1, 1);
-    return sub_1411f2b40(v1, a2);
+    sub_1411f2b40(v1, a2); return;
 }

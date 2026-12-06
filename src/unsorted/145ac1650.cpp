@@ -15,13 +15,13 @@ void sub_145ac1650(uint64_t a1, struct class_1463df960 *a2)
 
 struct class_1463df960 *class_1463df960::ctor()
 {
-    this->vt = ((struct class_1463df960_vtbl *)((void *)&g_1463df960));
+    this->vt = (void *)&g_1463df960;
     this->f0x8_32 = 0;
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 32) = 0;
-    sub_14573bc70(((char *)((void *)this)) + 48);
-    sub_14573bc70(((char *)((void *)this)) + 56);
-    sub_14573bc70(((char *)((void *)this)) + 64);
+    *(uint128_u *)((void *)this + 32) = 0;
+    sub_14573bc70((void *)this + 48);
+    sub_14573bc70((void *)this + 56);
+    sub_14573bc70((void *)this + 64);
     return this;
 }

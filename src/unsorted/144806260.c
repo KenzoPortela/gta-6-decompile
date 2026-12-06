@@ -15,11 +15,11 @@
 
 uint64_t sub_144806260(struct s_144806260_0 *a1, uint32_t a2, uint64_t a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7)
 {
-    void *v1, *v2, *v3, *v4, *v12, *v14, *v16, *v20, *v23, *v25;
+    void *v1, *v2, *v3, *v4, *v12, *v14, *v16, *v20, *v24, *v26;
     struct s_144806260_33 *v5;
     struct s_1455a0230_0 *v6;
-    uint64_t v7, v8, v13, v15, v18, v22, v24;
-    uint32_t v9, v21;
+    uint64_t v7, v8, v13, v15, v18, v23, v25;
+    uint32_t v9, v21, v22;
     uint16_t v10, v11;
     struct s_144806260_34 *v17;
     struct s_144806260_35 *v19;
@@ -78,16 +78,17 @@ uint64_t sub_144806260(struct s_144806260_0 *a1, uint32_t a2, uint64_t a3, void 
     VCALL(v5, 2)(v5, v17);
     v21 = v5->f0x24_32;
     if (v21 == v5->f0x20_32) {
-        sub_1456ea900((void *)v5 + 32, (v21 > 1 ? v21 >> 1 : 1) + v21);
-        v22 = v5->f0x24_32;
+        v22 = v21 >> 1;
+        sub_1456ea900((void *)v5 + 32, (v21 > 1 ? v22 : 1) + v21, (uint8_t)v22);
+        v23 = v5->f0x24_32;
     } else {
-        v22 = v21;
+        v23 = v21;
     }
-    v23 = (void *)v5->f0x28_64;
-    v5->f0x24_32 = v22 + 1;
-    v24 = (uint64_t)(uint32_t)v22 * 48;
-    v25 = v23 + v24;
-    *(v256_u *)(v25 + 16) = v256(0, 0, 0, 0);
-    *(v256_u *)v25 = v256(0, 0, 0, 0);
-    return v24;
+    v24 = (void *)v5->f0x28_64;
+    v5->f0x24_32 = v23 + 1;
+    v25 = (uint64_t)(uint32_t)v23 * 48;
+    v26 = v24 + v25;
+    *(v256_u *)(v26 + 16) = v256(0, 0, 0, 0);
+    *(v256_u *)v26 = v256(0, 0, 0, 0);
+    return v25;
 }

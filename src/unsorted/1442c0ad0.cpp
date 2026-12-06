@@ -6,10 +6,10 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/1458fff20.h"
 
-void class_1465cd7d0::vf1(struct s_14004dc20_0 *a2)
+uint64_t class_1465cd7d0::vf1(struct s_14004dc20_0 *a2)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)(((char *)(sub_144e6ea00(a2, 0))) + 156);
-    sub_1458fff20(v1, this->f0x10_32, 0xffffffff, 0); return;
+    v1 = *(uint32_u *)(sub_144e6ea00(a2, 0) + 156);
+    return sub_1458fff20(v1, this->f0x10_32, 0xffffffff, 0);
 }

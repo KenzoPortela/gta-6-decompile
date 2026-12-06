@@ -7,7 +7,7 @@
 #include "unsorted/144e74ba0.h"
 #include "unsorted/144e8b4f0.h"
 
-uint128_t sub_140958c90(struct s_140958c90_0 *a1, uint64_t a2)
+void sub_140958c90(struct s_140958c90_0 *a1, uint64_t a2)
 {
     float v1, v2;
     int64_t v3;
@@ -19,7 +19,7 @@ uint128_t sub_140958c90(struct s_140958c90_0 *a1, uint64_t a2)
     v1 = a1->f0x15c_f32;
     v2 = *(float_u *)&g_149e497e0;
     if (v1 > v2) {
-        return (uint128_t)as_u32(v1);
+        return;
     }
     v3 = a1->f0x158_32;
     v4 = (void *)a1->f0x150_64;
@@ -37,5 +37,5 @@ uint128_t sub_140958c90(struct s_140958c90_0 *a1, uint64_t a2)
     a1->f0x178_32 = v6;
     a1->f0x17c_8 = 0;
     a1->f0x180_32 = (uint32_t)v_shuffle32x4(v12, v12, 2, 3, 4, 5) ^ 0x80000000;
-    return ((uint64_t (*)(FD_ANYARGS))sub_140958e70)(a1, a2);
+    sub_140958e70(a1, a2); return;
 }

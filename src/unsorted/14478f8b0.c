@@ -19,7 +19,7 @@ int8_t sub_14478f8b0(struct s_14478f8b0_0 *a1)
     struct s_14478f8b0_32 *v1;
     struct s_14516d840_1 *v2;
     void *v3, *v13, *v20, *v22, *v27, *v29, *v30, *v32;
-    uint64_t v4, v8, v16, v17, v23, v34, v35, v36, v37;
+    uint64_t v4, v8, v16, v17, v23, v34, v35, v36, v37, v38, v39;
     struct s_14478f8b0_33 *v5;
     uint8_t v6, v14, v15;
     uint32_t v7, v9, v10, v12, v18, v19, v21, v31, v33;
@@ -140,7 +140,7 @@ int8_t sub_14478f8b0(struct s_14478f8b0_0 *a1)
         }
         if ((v26->f0x12_8 & 0x20) == 0) {
             v25->f0x8_16 = 0xffff;
-        } else if ((uint8_t)VCALL(v25, 4)(v25, *(uint64_u *)&local_3df8[56])   == 0) {
+        } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v25, 4))(v25, *(uint64_u *)&local_3df8[56])   == 0) {
             v25->f0x8_16 = 0xffff;
         } else {
             v27 = *(ptr_u *)&local_3df8[56];
@@ -176,8 +176,9 @@ L_b6:
     v36 = *(uint64_u *)&local_3df8[72];
     if (*(uint8_t *)&local_3df8[55] != 0) {
         QueryPerformanceCounter(&local_3b68);
-        v37 = *(uint64_u *)&local_3df8[80] + 176;
-        *(uint64_u *)v37 = *(uint64_u *)v37 + (local_3b68 - v36);
+        v37 = local_3b68 - v36;
+        v38 = *(uint64_u *)&local_3df8[80] + 176;
+        v39 = atomic_add64(v38, v37);
     }
     return 1;
 }

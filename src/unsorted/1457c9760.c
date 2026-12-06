@@ -120,7 +120,7 @@ void sub_1457c9760(struct class_14640ee90 *a1, struct s_1457c9760_1 *a2)
         v26 = (struct s_1457c9760_40 *)v25->f0x20_64;
         if (v26 != NULL) {
             if ((v26->f0xd0_32 & 0x7ff) == 269) {
-                v27 = f32_max_x86(0.15f, as_f32((uint32_t)VCALL(v26, 146)(v26, 0)));
+                v27 = f32_max_x86(0.15f, as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v26, 146))(v26, 0)));
                 goto L_b26;
             }
         }
@@ -129,7 +129,7 @@ void sub_1457c9760(struct class_14640ee90 *a1, struct s_1457c9760_1 *a2)
     if (v28 == NULL) {
         v27 = 1.0f;
     } else {
-        v27 = f32_max_x86(0.15f, as_f32((uint32_t)VCALL(v28, 146)(v28, 0)));
+        v27 = f32_max_x86(0.15f, as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v28, 146))(v28, 0)));
     }
 L_b26:
     if ((uint8_t)sub_144ed25d0(a2->f0x9c_32) != 0) {
@@ -157,7 +157,7 @@ L_b26:
     v21 = (uint8_t)sub_1457d1070(a1, &local_a8, &local_98, insert128(v31, as_u32(v32), 0, 32), &local_88, v39, v30, &local_108);
 L_b15:
     local_b8 = local_108;
-    ((uint64_t (*)(FD_ANYARGS))sub_14188e470)(a1, &local_b8,   &v40);
+    sub_14188e470(a1, &local_b8,   &v40);
     if (v5->f0x526_8 == 1) {
         v41 = ((uint64_t)v22 & 0xffffffffffffff00) | v5->f0x5ce_8;
     } else {

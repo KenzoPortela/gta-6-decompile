@@ -45,7 +45,7 @@ void *sub_1438a7750(struct s_1438a7750_0 *a1);
 void sub_1438a7830(struct s_1438a7830_0 *a1);
 uint64_t sub_1438a78d0(void *a1, uint8_t a2);
 void sub_1438a7920(struct s_1438a7920_0 *a1);
-void sub_1438a7a70(void);
+uint64_t sub_1438a7a70(void);
 void sub_1438a7a80(struct s_1438a7a80_0 *a1);
 void sub_1438a7c00(struct s_1438a7c00_0 *a1);
 

@@ -184,7 +184,7 @@ uint64_t sub_1406915c0(uint32_t a1);
 int8_t sub_140691630(struct s_140691630_0 *a1);
 int8_t sub_1406916a0(float a1);
 int8_t sub_1406916b0(uint64_t a1, uint32_t a2);
-uint128_t sub_140691710(void *a1, void *a2, void *a3);
+void sub_140691710(void *a1, void *a2, void *a3);
 void sub_140691770(uint64_t a1, void *a2, uint32_t a3);
 void sub_140691870(struct s_140691870_0 *a1);
 uint128_t sub_140691930(uint64_t a1, struct s_140691930_1 *a2);

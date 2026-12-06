@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1451a3820.h"
 
-void sub_1451a3810(struct s_1451a3810_0 *a1)
+int8_t sub_1451a3810(struct s_1451a3810_0 *a1)
 {
-    sub_1451a3820(a1->f0x9c_32); return;
+    return sub_1451a3820(a1->f0x9c_32);
 }

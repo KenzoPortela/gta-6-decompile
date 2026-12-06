@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14129d500.h"
 
-uint64_t sub_14129d500(struct s_14129d500_0 *a1, uint32_t a2, void *a3, uint32_t a4, uint8_t a5, uint8_t a6, uint64_t a7, uint32_t a8)
+void sub_14129d500(struct s_14129d500_0 *a1, uint32_t a2, void *a3, uint32_t a4, uint8_t a5, uint8_t a6, uint64_t a7, uint32_t a8)
 {
     uint8_t v1, v2;
     uint64_t v3;
@@ -21,5 +21,5 @@ uint64_t sub_14129d500(struct s_14129d500_0 *a1, uint32_t a2, void *a3, uint32_t
     a1->f0x18_32 = a4;
     a1->f0x4_32 = v3;
     a1->f0x1c_32 = (uint32_t)(v3 >> 32);
-    return v3 >> 32;
+    return;
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140a77b30.h"
 
-int32_t sub_140a77b30(struct s_140a77b30_0 *a1)
+void sub_140a77b30(struct s_140a77b30_0 *a1)
 {
     *(v256_u *)((void *)a1 + 16) = v256(0, 0, 0, 0);
     *(v256_u *)a1 = v256(0, 0, 0, 0);
@@ -21,5 +21,5 @@ int32_t sub_140a77b30(struct s_140a77b30_0 *a1)
     a1->f0xc0_64 = 0x3f80000000000001;
     *(v256_u *)((void *)a1 + 200) = v256(0, 0, 0, 0);
     a1->f0xe8_32 = 0;
-    return 0;
+    return;
 }

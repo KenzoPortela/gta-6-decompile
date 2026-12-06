@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/14186d900.h"
 
-void class_14619a4c0__vf27(uint64_t a1, struct s_141a790f0_1 *a2, struct s_141a790f0_2 *a3)
+uint64_t class_14619a4c0__vf27(uint64_t a1, struct s_141a790f0_1 *a2, struct s_141a790f0_2 *a3)
 {
     uint32_t v1;
     uint64_t v2;
@@ -15,5 +15,5 @@ void class_14619a4c0__vf27(uint64_t a1, struct s_141a790f0_1 *a2, struct s_141a7
     v2 = a2->f0x68_64;
     a3->f0x4_32 = v1 + 3;
     *(uint64_u *)((void *)a3 + ((uint64_t)(v1 + 2) << 3) + 8) = v2;
-    return;
+    return v2;
 }

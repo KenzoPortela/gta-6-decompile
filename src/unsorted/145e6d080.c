@@ -92,9 +92,11 @@ int32_t sub_145e6d080(struct class_146669180 *a1, void *a2, uint8_t a3, uint8_t 
     }
     if ((v12 & (uint8_t)((v1 >> 8) & 1)) == 0 && ((uint8_t)v1 & 4) == 0) {
         v14 = sub_1406ca240(v8->f0x240_32, (uint8_t)v8->f0x29c_32);
-        if (!((v1 >> 18) & 1) && (uint8_t)v14 == 0) {
-            *(uint8_t *)a2 = 1;
-            return v9;
+        if (!((v1 >> 18) & 1)) {
+            if ((uint8_t)v14 == 0) {
+                *(uint8_t *)a2 = 1;
+                return v9;
+            }
         }
     }
     if ((uint8_t)sub_144e23920(v10) != 0) {

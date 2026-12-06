@@ -11,7 +11,7 @@ void class_146515830::vf7(uint64_t a2, uint128_t a3)
     uint64_t v5;
     uint32_t local_2c;
 
-    if ((uint8_t)this->vt->vf15__purecall(this, a2, &local_2c)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf15__purecall)(this, a2, &local_2c)   != 0) {
         v1 = as_f32(local_2c);
         v2 = this->f0xfc_f32;
         if (v1 == v2) {
@@ -21,12 +21,12 @@ void class_146515830::vf7(uint64_t a2, uint128_t a3)
         this->f0xf0_f32 = v1;
         this->f0xf8_f32 = v1;
         this->f0x8_16 = 257;
-        if ((uint32_t)this->vt->vf18__purecall(this)   != 0) {
+        if (((uint32_t (*)(FD_ANYARGS))this->vt->vf18__purecall)(this)   != 0) {
             v3 = 0;
             for (;;) {
                 this->vt->vf4__purecall(this, v3, a3);
                 v4 = v3 + 1;
-                if (v4 < (uint32_t)this->vt->vf18__purecall(this)) {
+                if (v4 < ((uint32_t (*)(FD_ANYARGS))this->vt->vf18__purecall)(this)) {
                     v3 = v4;
                 } else {
                     break;
@@ -40,9 +40,9 @@ void class_146515830::vf7(uint64_t a2, uint128_t a3)
     } else {
         this->f0x8_8 = 1;
     }
-    if ((uint8_t)sub_1409014c0(((struct class_146514390 *)(this)), 0) == 0) {
+    if ((uint8_t)sub_1409014c0(this, 0) == 0) {
         return;
     }
-    sub_140901480(((struct class_146514390 *)(this)));
+    sub_140901480(this);
     return;
 }

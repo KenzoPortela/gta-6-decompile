@@ -21,7 +21,7 @@ void sub_145a61140(void)
     if (v1 == 0) {
         sub_144daa2b0(local_1a0);
         sub_141cf8f00();
-        if ((uint32_t)((fn_t)*(uint64_u *)&g_146793ca8)(2, local_198)   != 0) {
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_146793ca8))(2, local_198)   != 0) {
             __trap("bp");
         }
     }

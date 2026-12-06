@@ -157,7 +157,7 @@ int32_t sub_140c98580(struct class_146369b70 *a1, uint32_t a2);
 __regs_t sub_140c986f0(struct class_146369b70 *a1, struct s_140c986f0_1 *a2, uint8_t a3, uint8_t a4);
 void sub_140c988c0(struct s_140c988c0_0 *a1);
 void sub_140c988d0(struct s_140c988d0_0 *a1);
-int32_t sub_140c988e0(struct class_146369b70 *a1, void *a2, void *a3, void *a4, uint8_t a5);
+void sub_140c988e0(struct class_146369b70 *a1, void *a2, void *a3, void *a4, uint8_t a5);
 int8_t sub_140c98a60(struct class_146369b70 *a1, struct s_140c98a60_1 *a2);
 void sub_140c98d00(struct class_146369b70 *a1, struct s_140c990a0_1 *a2, uint8_t a3);
 int8_t sub_140c990a0(uint32_t a1, struct s_140c990a0_1 *a2, struct s_140c990a0_2 *a3);

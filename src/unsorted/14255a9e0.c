@@ -14,7 +14,7 @@
 
 int32_t sub_14255a9e0(struct s_14255a9e0_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v4, v6;
+    uint32_t v1, v4, v6, v11;
     uint64_t v2, v5, v8, v9;
     struct s_14255a9e0_32 *v3;
     bool v7;
@@ -58,8 +58,9 @@ int32_t sub_14255a9e0(struct s_14255a9e0_0 *a1, uint32_t a2)
             sub_141b32e60(v10);
             return (v2 & 0xffffffffffffff00) | 1;
         }
+        v11 = (v2 & 0xffffffffffffff00) | 1;
         sub_140749bc0(v10, v6, (__clobbered_r8 & 0xffffffffffffff00) | 1);
-        return (v2 & 0xffffffffffffff00) | 1;
+        return v11;
     }
     return 0;
 }

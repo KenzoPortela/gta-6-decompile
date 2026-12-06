@@ -30,7 +30,7 @@ void class_1461dc670::vf2()
     if (sub_144dd9c70(((struct class_146629d10 *)(VCALL(v1, 44)(v1))), 0x461e92af) == 0) {
         return;
     }
-    if (__builtin_expect(!!(this->f0x118_8 == 0), 0)) {
+    if (this->f0x118_8 == 0) {
         sub_1406f9010(((struct s_1404ce510_0 *)(((char *)((void *)this)) + 104)));
         this->f0x118_8 = 1;
     }
@@ -118,7 +118,7 @@ int8_t sub_1406c1130(struct s_1406c1130_0 *a1)
     v4 = (void *)(v3 + 5136);
     v5 = (void *)sub_145097680(((struct s_140407090_0 *)(v4)), 0);
     if (v5 != NULL) {
-        v6 = sub_1406c11e0(v5);
+        v6 = ((uint64_t (*)(FD_ANYARGS))sub_1406c11e0)(v5, 0);
         if (v6 != 0) {
             if (v6 == a1->f0x290_64) {
                 return 1;
@@ -127,7 +127,7 @@ int8_t sub_1406c1130(struct s_1406c1130_0 *a1)
     }
     v7 = (void *)sub_145097680(((struct s_140407090_0 *)(v4)), 1);
     if (v7 != NULL) {
-        v8 = sub_1406c11e0(v7);
+        v8 = ((uint64_t (*)(FD_ANYARGS))sub_1406c11e0)(v7, 1);
         if (v8 != 0) {
             if (v8 == a1->f0x290_64) {
                 return 1;
@@ -166,7 +166,7 @@ void sub_1406c1210(struct class_1461dc670 *a1)
     uint8_t local_3b8[890];
     uint8_t local_3e[38];
 
-    if (__builtin_expect(!!(a1->f0xf0_64 == 0), 1)) {
+    if (a1->f0xf0_64 == 0) {
         return;
     }
     v1 = a1->f0x110_32;
@@ -192,7 +192,7 @@ void sub_1406c1210(struct class_1461dc670 *a1)
                     }
                     v7 = a1->f0x110_32;
                     local_3c0 = 0xffffffffffffffff;
-                    if (__builtin_expect(!!((uint8_t)sub_1424291c0(((struct s_1407e85d0_32 *)(a1->f0xf0_64)), a1->f0xfc_32, v7 == 2 ? (uint32_t)0xdf0cf2d9 : 0xcc8cf88b, ((struct s_140196350_32 *)(&local_3c0))) == 0), 1)) {
+                    if ((uint8_t)sub_1424291c0(((struct s_1407e85d0_32 *)(a1->f0xf0_64)), a1->f0xfc_32, v7 == 2 ? (uint32_t)0xdf0cf2d9 : 0xcc8cf88b, ((struct s_140196350_32 *)(&local_3c0))) == 0) {
                         return;
                     }
                     sub_1452b3070(((struct s_1402232b0_2 *)(local_3b8)));

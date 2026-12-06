@@ -55,9 +55,9 @@ void class_1461dd590::vf19()
         }
         this->f0x30_16 = v5;
     L_b16:
+        v4 = (uint32_t)v4 - 1;
         if (v3 < 2) break;
         v3 = v6;
-        v4 = (uint32_t)v4 - 1;
     }
     return;
 }

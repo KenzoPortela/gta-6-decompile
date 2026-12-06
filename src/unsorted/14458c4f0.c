@@ -11,7 +11,9 @@ void *sub_14458c4f0(struct s_14458c4f0_0 *a1)
     int32_t v1;
     struct s_14458c4f0_32 *v2, *v6, *v7;
     uint32_t v3, v8;
-    void *v4, *v5, *v9;
+    struct class_14663bde0 *v4;
+    void *v5;
+    struct class_14663bde0 *v9;
 
     v1 = a1->f0x24_32;
     if (v1 < 0) {
@@ -24,7 +26,7 @@ void *sub_14458c4f0(struct s_14458c4f0_0 *a1)
             if (v3 == 1) {
                 sub_140eaf320(v2);
                 v4 = *(ptr_u *)&g_14abcc310;
-                VCALL(v4, 12)(v4, v2);
+                v4->vt->vf12__purecall(v4, v2);
             }
         }
         a1->f0x30_64 = 0;
@@ -43,7 +45,7 @@ void *sub_14458c4f0(struct s_14458c4f0_0 *a1)
             if (v8 == 1) {
                 sub_140eaf320(v7);
                 v9 = *(ptr_u *)&g_14abcc310;
-                VCALL(v9, 12)(v9, v7);
+                v9->vt->vf12__purecall(v9, v7);
             }
         }
         a1->f0x30_64 = (uint64_t)v6;

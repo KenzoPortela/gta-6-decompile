@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/144c556a0.h"
 
-void sub_144c556a0(void *a1)
+struct s_144c556a0_16 *sub_144c556a0(void *a1)
 {
-    struct s_144c556a0_32 *v1;
+    struct s_144c556a0_16 *v1;
 
     v1 = *(ptr_u *)a1;
     v1->f0x98_32 = v1->f0x98_32 | 4;
     v1->f0xa4_32 = 0x1ffff;
-    return;
+    return v1;
 }

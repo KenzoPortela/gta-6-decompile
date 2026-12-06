@@ -27,8 +27,8 @@ struct s_140f26590_1;
 struct s_140f26590_2;
 struct s_1400554e0_0;
 
-float sub_140f26590(struct s_140f26590_0 *a1, struct s_140f26590_1 *a2, struct s_140f26590_2 *a3);
-uint128_t sub_140f26610(struct s_140f26610_0 *a1, void *a2, uint8_t a3, void *a4);
+void sub_140f26590(struct s_140f26590_0 *a1, struct s_140f26590_1 *a2, struct s_140f26590_2 *a3);
+void sub_140f26610(struct s_140f26610_0 *a1, void *a2, uint8_t a3, void *a4);
 
 #ifdef __cplusplus
 }

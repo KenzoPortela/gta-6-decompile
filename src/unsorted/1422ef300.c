@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1422ef300.h"
 
-void sub_1422ef300(void)
+int8_t sub_1422ef300(void)
 {
-    return;
+    return 32;
 }

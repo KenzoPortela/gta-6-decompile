@@ -11,7 +11,7 @@ struct s_1410d8630_1;
 
 extern const uint8_t g_14668b010[];
 
-uint128_t sub_14573ba60(void *a1, void *a2, void *a3, void *a4);
+void sub_14573ba60(void *a1, void *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

@@ -90,7 +90,7 @@ int32_t sub_1457e5870(uint32_t a1, void *a2, uint32_t a3);
 void sub_1457e59b0(void *a1);
 uint64_t sub_1457e5a20(void *a1);
 void sub_1457e5ab0(struct class_1462f2250 *a1, void *a2, uint8_t a3);
-void sub_1457e5b90(struct s_140591110_0 *a1, uint64_t a2);
+void sub_1457e5b90(struct s_140591110_0 *a1);
 void sub_1457e5bb0(void *a1, uint64_t a2);
 void sub_1457e5c70(void *a1);
 void sub_1457e5cf0(struct class_1462f2250 *a1, void *a2, uint64_t a3);

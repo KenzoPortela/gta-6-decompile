@@ -52,7 +52,7 @@ struct class_14651f080;
 void sub_1439a9e80(struct s_1439a9e80_0 *a1);
 void sub_1439aa500(struct s_1439aa500_0 *a1, uint8_t a2);
 void sub_1439aa670(struct s_1439aa670_0 *a1);
-void sub_1439aa710(struct s_1439aa710_0 *a1);
+uint64_t sub_1439aa710(struct s_1439aa710_0 *a1);
 void sub_1439aa760(void *a1);
 void sub_1439aa770(struct s_1439aa770_0 *a1);
 void sub_1439aa780(struct s_1439aa7d0_0 *a1);

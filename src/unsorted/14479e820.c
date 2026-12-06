@@ -43,5 +43,6 @@ void sub_14479e820(struct s_14479e820_0 *a1)
             }
         }
     }
-    sub_14205ea00(0, v3, v7, 1); return;
+    v12 = NULL;
+    sub_14205ea00(v12, v3, v7, 1); return;
 }

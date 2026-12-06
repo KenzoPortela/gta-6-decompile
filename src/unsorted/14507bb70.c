@@ -89,9 +89,9 @@ int32_t sub_14507bb70(struct s_14507c050_0 *a1, uint128_t a2, uint128_t a3, uint
         v29 = *(uint128_t *)local_e8;
     } else {
         v30 = as_f32((uint32_t)a4) - v5;
+        v31 = insert128(a4, as_u32(v30), 0, 32);
         if (v30 > 0.0f) {
             if (!(v30 > v3)) {
-                v31 = insert128(a4, as_u32(v30), 0, 32);
                 rdi = 0;
             } else {
                 v32 = f32_round_floor(v30 / v3);
@@ -228,11 +228,11 @@ L_b5:
 
 int8_t sub_14507c200(struct s_14507c200_0 *a1, uint128_t a2, void *a3, uint64_t a4)
 {
-    void *v1, *v8;
-    uint32_t v2, v3, v7, v9;
+    void *v1, *v9;
+    uint32_t v2, v3, v8, v10;
     int64_t v4;
     float v5;
-    uint8_t v6;
+    uint8_t v6, v7, v11;
 
     v1 = a3 + 16;
     *(uint64_u *)a3 = 0;
@@ -243,10 +243,12 @@ int8_t sub_14507c200(struct s_14507c200_0 *a1, uint128_t a2, void *a3, uint64_t 
     v4 = v3 < v2 ? v3 : v2;
     v5 = as_f32((uint32_t)a2) - (float)v4;
     v6 = a1->f0x1f_8;
-    v7 = (uint32_t)v6 >> 4;
-    v8 = (void *)a1 + a1->f0x10_32;
-    sub_14507c300(a1, v1, v4, a4, v7, v8);
-    v9 = (uint32_t)v6 & 0xf;
-    sub_14507c300(a1, a3, v4, __noarg, v9, v8 + (uint64_t)v7 * 6);
-    return (v9 != 0) | (v6 > 15);
+    v7 = v6 > 15;
+    v8 = (uint32_t)v6 >> 4;
+    v9 = (void *)a1 + a1->f0x10_32;
+    sub_14507c300(a1, v1, v4, a4, v8, v9);
+    v10 = (uint32_t)v6 & 0xf;
+    v11 = v10 != 0;
+    sub_14507c300(a1, a3, v4, __noarg, v10, v9 + (uint64_t)v8 * 6);
+    return v11 | v7;
 }

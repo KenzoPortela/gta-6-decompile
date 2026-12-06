@@ -24,7 +24,8 @@ uint64_t sub_1434e3c50(struct s_1434e3c50_0 *a1)
         return 0;
     }
     v3 = 0;
-    while ((uint32_t)*(uint16_u *)((void *)v1 + (v3 << 2) + 850) << 16 != 0x1a0000) {
+    for (;;) {
+        if ((uint32_t)*(uint16_u *)((void *)v1 + (v3 << 2) + 850) << 16 == 0x1a0000) break;
         v3 = v3 + 1;
         if ((uint64_t)v2 == v3) {
             return 0;

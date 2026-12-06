@@ -14,7 +14,7 @@ struct class_1463c04f0;
 int32_t sub_141303b00(struct class_1463c04f0 *a1, uint8_t a2);
 int32_t sub_141303b50(uint32_t a1, uint32_t a2, uint8_t a3);
 void sub_141303ba0(struct class_1463c04f0 *a1, uint8_t a2, uint128_t a3);
-uint128_t sub_141303c10(void *a1);
+void sub_141303c10(void *a1);
 
 #ifdef __cplusplus
 }

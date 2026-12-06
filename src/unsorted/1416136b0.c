@@ -19,13 +19,10 @@ struct s_1416136e0_0 *sub_1416136b0(void)
     return v1;
 }
 
-int8_t sub_1416136e0(struct s_1416136e0_0 *a1)
+void sub_1416136e0(struct s_1416136e0_0 *a1)
 {
-    uint8_t v1;
-
-    v1 = a1->f0x1c4_8;
-    a1->f0x1c4_8 = 1;
-    return v1;
+    (void)(atomic_xchg8((uint64_t)&a1->f0x1c4_8, 1));
+    return;
 }
 
 struct s_1416136f0_0 *sub_1416136f0(struct s_1416136f0_0 *a1)

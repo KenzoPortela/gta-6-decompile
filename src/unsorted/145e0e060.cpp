@@ -10,31 +10,30 @@ void sub_145e0e060(void)
 {
     struct class_1465e96e0 *v1;
     struct class_1465e96e0 *v2;
-    uint32_t v3;
+    uint32_t v3, v4;
 
     v1 = (struct class_1465e96e0 *)sub_144f97130(48);
     if (v1 == NULL) {
-        v2 = ((struct class_1465e96e0 *)(*(ptr_u *)&g_149aafbe0));
+        v2 = *(ptr_u *)&g_149aafbe0;
         if (v2 == NULL) {
             return;
         }
     } else {
         ((struct class_1465e6e10 *)((struct class_1465e6e10 *)v1))->ctor(0xffffffff);
-        v2 = ((struct class_1465e96e0 *)(*(ptr_u *)&g_149aafbe0));
-        v1->vt = ((struct class_1465e96e0_vtbl *)((void *)&g_1465e96e0));
+        v2 = *(ptr_u *)&g_149aafbe0;
+        v1->vt = (void *)&g_1465e96e0;
         v1->f0x28_32 = 0;
         if ((void *)v2 == v1) {
             return;
         }
-        v1->f0x10_32 = v1->f0x10_32 + 1;
+        v3 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
         if (v2 == NULL) {
             *(ptr_u *)&g_149aafbe0 = v1;
             return;
         }
     }
-    v3 = v2->f0x10_32;
-    v2->f0x10_32 = v3 - 1;
-    if (v3 != 1) {
+    v4 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
+    if (v4 != 1) {
         *(ptr_u *)&g_149aafbe0 = v1;
         return;
     }

@@ -32,8 +32,9 @@ void sub_141abff60(struct s_141abff60_0 *a1)
 {
     struct s_1457d1ec0_0 *v1;
     int64_t v2;
-    uint64_t v3, v4, v5, v6;
+    uint64_t v3, v4, v5, v6, v9;
     uint32_t v7;
+    void *v8;
     uint8_t local_121[257];
 
     sub_140004b40(&g_1471349f0);
@@ -60,10 +61,12 @@ void sub_141abff60(struct s_141abff60_0 *a1)
             *(uint32_u *)&g_147134a58 = 0;
             v7 = a1->f0x10_32;
             if (v7 != 0) {
+                v8 = (void *)a1 + 20;
+                v9 = (uint64_t)v7 << 3;
                 if (*(uint32_u *)&g_147134a54 < v7) {
                     *(uint32_u *)&g_147134a54 = v7;
                 }
-                memcpy(&g_147134a5c, (void *)a1 + 20, (uint64_t)v7 << 3);
+                memcpy(&g_147134a5c, v8, v9);
                 *(uint32_u *)&g_147134a58 = v7;
             }
         }

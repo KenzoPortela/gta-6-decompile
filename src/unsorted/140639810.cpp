@@ -10,13 +10,13 @@
 #include "unsorted/1453511d0.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1462ea990::vf6(struct s_140639840_1 *a2)
+uint64_t class_1462ea990::vf6(struct s_140639840_1 *a2)
 {
     sub_144fd53d0(this);
-    ((struct class_1462ea920 *)((struct class_1462ea920 *)this))->vf6(a2); return;
+    return ((struct class_1462ea920 *)((struct class_1462ea920 *)this))->vf6(a2);
 }
 
-void class_1462ea920::vf6(struct s_140639840_1 *a2)
+uint64_t class_1462ea920::vf6(struct s_140639840_1 *a2)
 {
     uint64_t v1, v2, v4, v6, v8, v11, v14, v16, v17, v18, v19;
     uint32_t v3, v5, v7, v10, v13;
@@ -28,7 +28,7 @@ void class_1462ea920::vf6(struct s_140639840_1 *a2)
     v1 = this->vt->vf2(this);
     v2 = VCALL(a2, 2)(a2);
     if (v1 == 0 || v1 != v2) {
-        return;
+        return v2;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
@@ -74,6 +74,6 @@ void class_1462ea920::vf6(struct s_140639840_1 *a2)
         v18 = sub_144e3f250((uint32_t)v19, (uint32_t)v16);
     }
     this->vt->vf12(this, a2, &local_44, v5, v9, v12, v15, (uint8_t)v18);
-    this->vt->vf8(this, a2);
-    return;
+    v2 = this->vt->vf8(this, a2);
+    return v2;
 }

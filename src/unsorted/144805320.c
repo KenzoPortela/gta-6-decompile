@@ -1,9 +1,10 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/144805320.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001ae10.h"
 #include "unsorted/1400eb8f0.h"
+#include "unsorted/140e0f020.h"
 #include "unsorted/141037130.h"
 #include "unsorted/14428ba90.h"
 #include "unsorted/144d9a260.h"
@@ -13,14 +14,14 @@
 void sub_144805320(struct s_144805320_0 *a1, void *a2, uint32_t a3, struct s_144805320_3 *a4, uint64_t a5)
 {
     struct s_144805320_33 *v1;
-    struct s_144805320_34 *v2;
+    struct class_14667da50 *v2;
     uint32_t v3, v5, v6, v9, v14, v15, v18, v24, v25, v28, v43;
     uint64_t v4, v7, v10, v11, v13, v16, v19, v20, v22, v26, v30, v31, v33, v34, v37, v38, v44;
     void *v8, *v17, *v27, *v29, *v39, *v41;
-    struct s_144805320_35 *v12;
-    struct s_144805320_36 *v21;
-    struct s_144805320_37 *v23;
-    struct s_144805320_38 *v32;
+    struct s_144805320_34 *v12;
+    struct s_144805320_35 *v21;
+    struct s_144805320_36 *v23;
+    struct s_144805320_37 *v32;
     struct s_144805320_32 *v35;
     uint16_t v36, v40, v42;
     uint64_t local_50;
@@ -29,12 +30,12 @@ void sub_144805320(struct s_144805320_0 *a1, void *a2, uint32_t a3, struct s_144
     a1->f0x300_32 = a1->f0x300_32 + 1;
     v1 = (struct s_144805320_33 *)sub_144f70230(a1->f0x108_64, *(uint64_u *)(a1->f0x2f8_64 + 8), a3);
     *(uint32_u *)local_44 = 0;
-    v2 = (struct s_144805320_34 *)sub_141037130(local_44, (void *)a1 + 552, (void *)a1 + 568);
+    v2 = (struct class_14667da50 *)sub_141037130(local_44, (void *)a1 + 552, (void *)a1 + 568);
     v3 = v1->f0x38_32;
     v2->f0x68_64 = (uint64_t)a4;
     v2->f0x78_32 = a4->f0x8_32;
     v2->f0x70_64 = a4->f0x0_64;
-    v4 = VCALL(v2, 2)(v2);
+    v4 = v2->vt->vf2(v2);
     v2->f0x7c_32 = v3;
     v5 = v2->f0x24_32;
     if (v5 < (uint32_t)v4) {
@@ -114,7 +115,7 @@ void sub_144805320(struct s_144805320_0 *a1, void *a2, uint32_t a3, struct s_144
         }
     }
     v2->f0x34_32 = v4;
-    v23 = (struct s_144805320_37 *)a5;
+    v23 = (struct s_144805320_36 *)a5;
     v24 = v2->f0x44_32;
     if (v24 < (uint32_t)v4) {
         if (v2->f0x40_32 >= (uint32_t)v4) {

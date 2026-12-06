@@ -20,8 +20,7 @@ void sub_140447880(struct class_1461ac310 *a1, struct s_140447880_1 *a2)
 
     v1 = (struct s_140447880_32 *)a2->f0x18_64;
     v2 = (void *)a1->f0x70_64;
-    v3 = a2->f0x8_32;
-    a2->f0x8_32 = v3 - 1;
+    v3 = atomic_add32((uint64_t)&a2->f0x8_32, 0xffffffff);
     if (v3 != 1) {
         if (((v3 != 2) | (v2 == a2)) != 0) {
             return;
@@ -56,8 +55,7 @@ void sub_140447880(struct class_1461ac310 *a1, struct s_140447880_1 *a2)
         v1->f0x28_16 = v8;
         VCALL(v1, 3)(v1, v7, v5);
         v7->f0x18_64 = 0;
-        v10 = v7->f0x8_32;
-        v7->f0x8_32 = v10 - 1;
+        v10 = atomic_add32((uint64_t)&v7->f0x8_32, 0xffffffff);
         if (v10 == 1) {
             a2 = v7;
             VCALL(a2, 0)(a2, 1); return;

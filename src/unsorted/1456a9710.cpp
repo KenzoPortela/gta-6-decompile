@@ -14,29 +14,31 @@
 #include "unsorted/14501dbf0.h"
 #include "unsorted/1455060a0.h"
 
-void sub_1456a9710(struct s_1456a9710_0 *a1, uint64_t a2, struct s_1456a97e0_0 *a3)
+uint64_t sub_1456a9710(struct s_1456a9710_0 *a1, uint64_t a2, struct s_1456a97e0_0 *a3)
 {
     uint32_t v1;
-    void *v2, *v3;
+    void *v2;
+    uint64_t v3, v4;
 
     v1 = a1->f0x12c_32;
     if (v1 == 0) {
-        sub_1456a9780(a1, a2, a3); return;
+        return sub_1456a9780(a1, a2, a3);
     }
     v2 = (void *)a1->f0x130_64;
-    v3 = v2;
+    v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
     for (;;) {
-        if ((uint8_t)((fn_t)*(uint64_u *)(((char *)(v3)) + 8))(*(uint64_u *)v3)   != 0) break;
-        v3 = ((char *)(v3)) + 16;
+        v4 = ((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2);
+        if ((uint8_t)v4 != 0) break;
+        v2 = v2 + 16;
         a2 = (uint32_t)a2;
-        if ((uint64_t)v3 == ((uint64_t)v1 << 4) + (uint64_t)v2) {
-            sub_1456a9780(a1, a2, a3); return;
+        if ((uint64_t)v2 == v3) {
+            return sub_1456a9780(a1, a2, a3);
         }
     }
-    return;
+    return v4;
 }
 
-void sub_1456a9780(void *a1, uint32_t a2, struct s_1456a97e0_0 *a3)
+uint64_t sub_1456a9780(void *a1, uint32_t a2, struct s_1456a97e0_0 *a3)
 {
     uint64_t v1;
     uint8_t v2;
@@ -47,10 +49,10 @@ void sub_1456a9780(void *a1, uint32_t a2, struct s_1456a97e0_0 *a3)
     if (v2 != 255) {
         *(uint16_u *)(*(uint64_u *)(g_14abbf3d0 + v1) + ((uint64_t)((a2 & 0x1ffff) * *(uint32_u *)(g_14abbf3c4 + v1) + v2) << 1)) = 0xffff;
     }
-    sub_1456a97e0(a3); return;
+    return sub_1456a97e0(a3);
 }
 
-void sub_1456a97e0(struct s_1456a97e0_0 *a1)
+uint64_t sub_1456a97e0(struct s_1456a97e0_0 *a1)
 {
     uint64_t v1;
     struct s_1456a97e0_32 *v2;
@@ -59,11 +61,11 @@ void sub_1456a97e0(struct s_1456a97e0_0 *a1)
     if (a1 != NULL && (uint8_t)v1 == 0) {
         a1->f0x10_64 = (uint64_t)&g_146561aa0;
         ((struct class_14634d450 *)((struct class_14634d450 *)((uint64_t)a1 + 32)))->ctor();
-        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499aafe8));
-        sub_1455060a0(v2, a1);
+        v2 = *(ptr_u *)&g_1499aafe8;
+        v1 = sub_1455060a0(v2, a1);
         if (v2->f0x18_64 != 0) {
-            sub_140189080(v2, a1); return;
+            return sub_140189080(v2, a1);
         }
     }
-    return;
+    return v1;
 }

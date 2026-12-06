@@ -17,17 +17,17 @@ void sub_140fac220(struct s_140fac220_0 *a1)
     uint64_t local_148;
     uint64_t local_48;
 
-    if ((uint8_t)sub_1454de210(((struct class_1463e5de0 *)(a1->f0x20_64))) != 0) {
+    if ((uint8_t)sub_1454de210(a1->f0x20_64) != 0) {
         ((struct class_1462a00a0 *)((struct class_1462a00a0 *)&local_148))->ctor(a1);
-        sub_140dbdf50(((struct s_140185da0_0 *)(local_180)));
-        sub_140dbe000(((struct class_14625c0a0 *)(&local_148)), ((struct s_140057960_0 *)(local_180)));
+        sub_140dbdf50(local_180);
+        sub_140dbe000(&local_148, local_180);
         local_148 = (uint64_t)&g_1467149b0;
         v1 = (struct s_1450cb0e0_0 *)local_48;
         if (v1 != NULL) {
             sub_1450cb0e0(v1, &local_48);
         }
         local_48 = 0;
-        class_146209880__dtor((struct class_146209880 *)&local_148);
+        ((struct class_146209880 *)((struct class_146209880 *)&local_148))->dtor();
     }
     return;
 }

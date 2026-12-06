@@ -9,8 +9,8 @@ void sub_141d97b50(struct s_141d97b50_0 *a1, struct s_141d97b50_1 *a2)
 {
     uint16_t v1, v2, v3, v7, v8, v9, v10;
     struct s_141d97b50_32 *v4;
-    struct s_141d97b50_33 *v5, *v6;
-    uint64_t v11, v12, v14;
+    struct s_141d97b50_33 *v5;
+    uint64_t v6, v11, v12, v14, v15;
     void *v13;
 
     v1 = a1->f0x8_16;
@@ -33,12 +33,12 @@ void sub_141d97b50(struct s_141d97b50_0 *a1, struct s_141d97b50_1 *a2)
         return;
     }
     v5 = (struct s_141d97b50_33 *)a2->f0x0_64;
-    v6 = v5;
+    v6 = ((uint32_t)((uint64_t)v3 * 3) << 4) + (uint64_t)v5;
     do {
-        *(v256_u *)v4 = *(v256_u *)v6;
-        if ((void *)v4 == v6) goto continue_b13;
+        *(v256_u *)v4 = *(v256_u *)v5;
+        if ((void *)v4 == v5) goto continue_b13;
         v7 = v4->f0x28_16;
-        v8 = v6->f0x28_16;
+        v8 = v5->f0x28_16;
         if (v7 == v8 || v4->f0x2a_16 == 0) {
             v9 = v7;
             v10 = v8;
@@ -50,7 +50,7 @@ void sub_141d97b50(struct s_141d97b50_0 *a1, struct s_141d97b50_1 *a2)
             } else {
                 sub_144d9c130(v11);
                 v9 = v4->f0x28_16;
-                v10 = v6->f0x28_16;
+                v10 = v5->f0x28_16;
             }
         }
         if (v9 != v10) {
@@ -67,16 +67,17 @@ void sub_141d97b50(struct s_141d97b50_0 *a1, struct s_141d97b50_1 *a2)
             v12 = v4->f0x20_64;
         }
         if (v10 == 0) goto continue_b13;
-        v13 = (void *)v6->f0x20_64;
-        v14 = 0;
+        v13 = (void *)v5->f0x20_64;
+        v14 = (uint32_t)v10 << 4;
+        v15 = 0;
         do {
-            *(uint128_t *)(v12 + v14) = *(uint128_t *)(v13 + v14);
-            v14 = v14 + 16;
-        } while ((uint32_t)v10 << 4 != v14);
+            *(uint128_t *)(v12 + v15) = *(uint128_t *)(v13 + v15);
+            v15 = v15 + 16;
+        } while (v14 != v15);
     continue_b13:
-        v6 = (void *)v6 + 48;
+        v5 = (void *)v5 + 48;
         v4 = (void *)v4 + 48;
-    } while ((uint64_t)v6 != ((uint32_t)((uint64_t)v3 * 3) << 4) + (uint64_t)v5);
+    } while ((uint64_t)v5 != v6);
     return;
 }
 

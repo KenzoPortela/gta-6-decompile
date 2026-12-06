@@ -28,7 +28,7 @@ int32_t sub_145cb19f0(void)
     if (v2 != NULL) {
         ((struct class_1465f6fc0 *)(v2))->ctor();
     }
-    sub_14196b920(((struct s_14007ee40_0 *)(v1)), 0, ((struct class_1465fa390 *)(v2)), 15);
+    sub_14196b920(v1, 0, v2, 15);
     sub_1452715f0(v1->f0x7d4_32, 0, 106, 5);
     sub_145271620(v1->f0x7d4_32, 0, 100, 60.0f);
     sub_145271620(v1->f0x7d4_32, 0, 104, 100.0f);
@@ -39,7 +39,7 @@ void sub_145cb1ab0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     struct s_145cb1ab0_32 *v1;
 
-    v1 = (struct s_145cb1ab0_32 *)((struct class_1465f4800 *)(*(uint64_u *)&g_14a924088))->sub_14180e380(((void *)("SFX Mix")), 16, (a4 & 0xffffffffffffff00) | 1, 0, 0xffffffff);
+    v1 = (struct s_145cb1ab0_32 *)((struct class_1465f4800 *)(*(uint64_u *)&g_14a924088))->sub_14180e380("SFX Mix", 16, (a4 & 0xffffffffffffff00) | 1, 0, 0xffffffff);
     *(uint16_u *)&g_14aa36932 = (uint16_t)sub_144eef150(*(uint64_u *)(*(uint64_u *)&g_14a924088 + 24), v1);
     sub_14083fcd0(v1->f0x7d4_32, 2, 1);
     sub_14083fcd0(v1->f0x7d4_32, 4, 1);
@@ -52,7 +52,7 @@ void sub_145cb1b50(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     struct s_145cb1b50_32 *v1;
 
-    v1 = (struct s_145cb1b50_32 *)((struct class_1465f4800 *)(*(uint64_u *)&g_14a924088))->sub_14180e380(((void *)("Speech")), 16, (a4 & 0xffffffffffffff00) | 1, 0, 0xffffffff);
+    v1 = (struct s_145cb1b50_32 *)((struct class_1465f4800 *)(*(uint64_u *)&g_14a924088))->sub_14180e380("Speech", 16, (a4 & 0xffffffffffffff00) | 1, 0, 0xffffffff);
     *(uint16_u *)&g_14aa36934 = (uint16_t)sub_144eef150(*(uint64_u *)(*(uint64_u *)&g_14a924088 + 24), v1);
     sub_14083fcd0(v1->f0x7d4_32, 4, 1);
     v1->f0x7b8_32 = 0x3f000000;
@@ -64,7 +64,7 @@ void sub_145cb1be0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     struct s_145cb1be0_32 *v1;
 
-    v1 = (struct s_145cb1be0_32 *)((struct class_1465f4800 *)(*(uint64_u *)&g_14a924088))->sub_14180e380(((void *)("Filtered Bandpass")), 4, (a4 & 0xffffffffffffff00) | 1, 0, 0xffffffff);
+    v1 = (struct s_145cb1be0_32 *)((struct class_1465f4800 *)(*(uint64_u *)&g_14a924088))->sub_14180e380("Filtered Bandpass", 4, (a4 & 0xffffffffffffff00) | 1, 0, 0xffffffff);
     *(uint16_u *)&g_14aa3693c = (uint16_t)sub_144eef150(*(uint64_u *)(*(uint64_u *)&g_14a924088 + 24), v1);
     sub_14083fcd0(v1->f0x7d4_32, 2, 1);
     sub_14083fcd0(v1->f0x7d4_32, 4, 1);

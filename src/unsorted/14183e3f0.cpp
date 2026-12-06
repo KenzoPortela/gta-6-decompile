@@ -33,16 +33,16 @@ void class_146560830::sub_14183e3f0()
         *(ptr_u *)&local_60[8] = (void *)sub_143f2eb60;
         *(ptr_u *)&local_60[16] = (void *)sub_1408d04c0;
         *(ptr_u *)&local_60[24] = (void *)sub_140004380;
-        v6 = ((char *)(v5)) + v3;
-        sub_14183e4d0(v4, (uint32_t)*(int16_u *)v6, ((struct s_1400548c0_2 *)(local_60)));
+        v6 = v5 + v3;
+        sub_14183e4d0(v4, (uint32_t)*(int16_u *)v6, local_60);
         v4 = (void *)this->f0x40_64;
-        v7 = *(ptr_u *)(((char *)(v4)) + ((uint64_t)(uint32_t)*(int16_u *)v6 << 3));
-        if ((*(uint8_t *)(((char *)(v6)) + 6) & 4) != 0) {
-            v8 = ((char *)(v7)) + 216;
+        v7 = *(ptr_u *)(v4 + ((uint64_t)(uint32_t)*(int16_u *)v6 << 3));
+        if ((*(uint8_t *)(v6 + 6) & 4) != 0) {
+            v8 = v7 + 216;
             *(uint8_t *)v8 = *(uint8_t *)v8 | 1;
         }
-        if (*(uint8_t *)(((char *)(v6)) + 2) >= 2) {
-            v9 = ((char *)(v7)) + 218;
+        if (*(uint8_t *)(v6 + 2) >= 2) {
+            v9 = v7 + 218;
             *(uint8_t *)v9 = *(uint8_t *)v9 | 2;
         }
         v2 = v2 + 1;
@@ -56,7 +56,7 @@ void sub_14183e4d0(void *a1, uint32_t a2, struct s_14183e4d0_2 *a3)
     struct s_14183e4d0_32 *v1;
     uint64_t v2, v3, v4;
 
-    v1 = ((struct s_1414b5280_32 *)(*(ptr_u *)(((char *)(a1)) + ((uint64_t)a2 << 3))));
+    v1 = *(ptr_u *)(a1 + ((uint64_t)a2 << 3));
     v2 = v1->f0x60_64;
     if (v2 != 0) {
         ((fn_t)v2)(((uint64_t)v1 + 15) & 0xfffffffffffffff0);

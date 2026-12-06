@@ -17,7 +17,7 @@ struct class_14659d360;
 struct class_1462e68f0;
 
 int32_t class_14659d360__vf1(void);
-void sub_14404a520(struct s_14404a520_0 *a1);
+uint64_t sub_14404a520(struct s_14404a520_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -4,12 +4,12 @@
 #include "unsorted/1401e5870.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142e0f500(void)
+struct s_142e0f500_16 *sub_142e0f500(void)
 {
-    struct s_142e0f500_32 *v1;
+    struct s_142e0f500_16 *v1;
     v256_t v2;
 
-    v1 = (struct s_142e0f500_32 *)sub_144d9c160(76);
+    v1 = (struct s_142e0f500_16 *)sub_144d9c160(76, 4);
     if (v1 != NULL) {
         v2 = *(v256_t *)&g_146168220;
         *(v256_u *)v1 = *(v256_t *)&g_146168200;
@@ -17,7 +17,7 @@ void sub_142e0f500(void)
         v1->f0x40_64 = 0x3f00000040400000;
         v1->f0x48_16 = 1;
     }
-    return;
+    return v1;
 }
 
 uint128_t sub_142e0f550(uint128_t a1, struct s_142e0f550_1 *a2)

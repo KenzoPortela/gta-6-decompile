@@ -19,7 +19,7 @@ void sub_141f87a60(struct s_141f87a60_0 *a1)
     if ((uint8_t)sub_1450e1330(a1->f0x28_64, 156) == 0) {
         return;
     }
-    v1 = (struct s_141f87a60_32 *)sub_1453bc3d0(a1->f0x340_64);
+    v1 = (struct s_141f87a60_32 *)sub_1453bc3d0(a1->f0x340_64, 156);
     local_1c = 0xbf800000;
     if (v1 == NULL) {
         return;

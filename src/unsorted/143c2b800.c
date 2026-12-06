@@ -69,7 +69,7 @@ int32_t sub_143c2b800(uint32_t a1, void *a2, float a3)
     for (;;) {
         v12 = *(ptr_u *)(v8 + ((uint32_t)*(uint16_u *)((void *)v5 + (v11 << 1) + 588) << 4) + 8);
         if (v12 == NULL || (v12->f0x28_8 & 2) == 0 || v12->f0x10_32 != a1) goto continue_b13;
-        v13 = (uint32_t)VCALL(v12, 137)(v12);
+        v13 = ((uint32_t (*)(FD_ANYARGS))VCALL(v12, 137))(v12);
         if (v13 == 4) {
             VCALL(v12, 72)(v12, &local_78);
             v14 = v_fsub32x4(*(uint128_t *)a2, local_78);

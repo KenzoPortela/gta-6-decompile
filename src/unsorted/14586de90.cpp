@@ -7,12 +7,12 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/14584bb30.h"
 
-void class_146311fe0::vf47()
+uint64_t class_146311fe0::vf47()
 {
-    this->sub_14586dea0(); return;
+    return this->sub_14586dea0();
 }
 
-void class_146311fe0::sub_14586dea0()
+uint64_t class_146311fe0::sub_14586dea0()
 {
     struct class_14630fdb0 *v1;
 
@@ -24,5 +24,5 @@ void class_146311fe0::sub_14586dea0()
         }
         this->f0xf0_64 = (uint64_t)v1;
     }
-    sub_1419db280(v1); return;
+    return sub_1419db280(v1);
 }

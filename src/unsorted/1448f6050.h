@@ -6,7 +6,7 @@ extern "C" {
 #define s_1448f6050_32 s_1400095e0_35
 #define s_1448f6050_33 s_1400095e0_35
 #define s_1448f6050_35 s_140090b80_32
-#define s_1448f6050_36 s_140096f50_41
+#define s_1448f6050_36 s_140096f50_37
 #define s_1448f6050_38 s_140168500_37
 #define s_1448f6050_39 s_140003340_34
 #define s_1448f6050_40 s_1400955c0_34
@@ -55,6 +55,8 @@ _Static_assert(sizeof(struct s_1448f6050_37) == 144, "");
 
 struct class_146698670;
 struct s_1448f6050_1;
+
+extern const uint8_t g_14676e87c[];
 
 
 #ifdef __cplusplus

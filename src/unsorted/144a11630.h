@@ -37,8 +37,8 @@ int32_t sub_144a11640(uint8_t a1, struct s_144a11640_1 *a2, uint128_t a3, void *
 void sub_144a11890(uint8_t a1, uint8_t a2, uint32_t a3, struct s_144a11890_3 *a4, uint64_t a5, uint64_t a6);
 int8_t sub_144a11ab0(uint32_t a1, void *a2, void *a3);
 int32_t sub_144a11af0(uint32_t a1, uint8_t a2);
-uint128_t sub_144a11b40(struct s_144a11b40_0 *a1, void *a2);
-uint128_t sub_144a11b70(void *a1, void *a2);
+void sub_144a11b40(struct s_144a11b40_0 *a1, void *a2);
+void sub_144a11b70(void *a1, void *a2);
 void sub_144a11b90(void *a1);
 uint64_t sub_144a11ba0(uint32_t a1, uint64_t a2, struct s_144a11ba0_2 *a3);
 void sub_144a11bf0(struct s_144a11bf0_0 *a1);

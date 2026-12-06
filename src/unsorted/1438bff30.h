@@ -14,9 +14,6 @@ extern "C" {
 #define s_1438c0b90_0 s_1400016d0_33
 #define s_1438c0f80_32 s_1400016d0_33
 #define s_1438c1030_32 s_1400016d0_33
-#define s_1438c0f10_0 s_1401774e0_36
-#define s_1438c0f40_0 s_1401774e0_36
-#define s_1438c1030_33 s_1401774e0_36
 #define s_1438c0930_0 s_1436b4490_34
 #define s_1438bff30_32 s_140001440_34
 #define s_1438c01b0_32 s_140001550_32
@@ -92,6 +89,9 @@ struct s_1438c0850_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1438c0850_0) == 482, "");
 #define s_1438c01b0_33 class_1462e6510
+#define s_1438c0f10_0 class_1463ca1c0
+#define s_1438c0f40_0 class_1463ca1c0
+#define s_1438c1030_33 class_1463ca1c0
 #define s_1438c03b0_33 class_1463e5de0
 #define s_1438c0680_32 class_1463e5de0
 #define s_1438c0f80_0 class_146517270
@@ -143,7 +143,7 @@ void sub_1438c0b90(struct s_1438c0b90_0 *a1);
 void sub_1438c0f10(struct class_146517270 *a1);
 void sub_1438c0f40(struct class_1463fa7c0 *a1);
 void sub_1438c0f70(uint64_t a1, struct s_1419cb210_1 *a2);
-uint64_t sub_1438c0f80(struct class_146517270 *a1);
+void sub_1438c0f80(struct class_146517270 *a1);
 void sub_1438c1030(struct class_146517270 *a1);
 void sub_1438c1270(struct class_146517270 *a1);
 void sub_1438c12a0(struct class_146517270 *a1, struct s_1437a3260_2 *a2);

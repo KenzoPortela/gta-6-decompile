@@ -6,7 +6,6 @@ extern "C" {
 #define s_145bee080_32 s_1400016d0_33
 #define s_145bee410_0 s_1400ff690_0
 #define s_145bee080_33 s_140d0dc50_0
-#define s_145bee080_34 s_1415b49d0_1
 #define s_145bee080_35 s_14059fc70_1
 #define s_145bee080_36 s_14003d350_38
 #define s_145bee080_37 s_1400019e0_34
@@ -91,6 +90,7 @@ struct s_145bee630_1 {
     uint32_t f0x5c_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_145bee630_1) == 96, "");
+#define s_145bee080_34 class_1464de9c0
 
 struct s_145bee080_1;
 struct s_1400ff690_0;
@@ -99,7 +99,7 @@ struct s_145bee630_0;
 struct s_145bee630_1;
 
 int32_t sub_145bee080(struct s_145bee410_1 *a1, struct s_145bee080_1 *a2);
-int8_t sub_145bee410(struct s_145bee410_0 *a1, struct s_145bee410_1 *a2, uint8_t a3);
+void sub_145bee410(struct s_145bee410_0 *a1, struct s_145bee410_1 *a2, uint8_t a3);
 int8_t sub_145bee610(void *a1, uint32_t a2);
 struct s_145bee630_0 *sub_145bee630(struct s_145bee630_0 *a1, struct s_145bee630_1 *a2);
 

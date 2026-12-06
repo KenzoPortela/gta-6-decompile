@@ -9,18 +9,19 @@ void sub_14249e560(void)
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = *(uint16_u *)&g_1476139ca;
     if (v1 == 0) {
         return;
     }
     v2 = *(ptr_u *)&g_1476139c0;
-    v3 = 0;
+    v3 = (uint32_t)v1 << 4;
+    v4 = 0;
     do {
-        sub_140164010(*(uint64_u *)(v2 + v3 + 8));
-        v3 = v3 + 16;
-    } while ((uint32_t)v1 << 4 != v3);
+        sub_140164010(*(uint64_u *)(v2 + v4 + 8));
+        v4 = v4 + 16;
+    } while (v3 != v4);
     if (v2 != NULL) {
         sub_144d9c130(v2); return;
     }

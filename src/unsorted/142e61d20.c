@@ -49,20 +49,21 @@ void sub_142e61dc0(struct s_142e61dc0_0 *a1)
 
 void sub_142e61dd0(struct s_142e61dd0_0 *a1)
 {
-    uint64_t v1;
-    uint32_t v2;
-    void *v3;
+    void *v1, *v4;
+    uint64_t v2;
+    uint32_t v3;
 
     if (a1->f0x4_32 != 0) {
-        v1 = 0;
+        v1 = (void *)a1 + 88;
+        v2 = 0;
         do {
-            v2 = a1->f0x54_32;
-            v3 = (void *)a1 + 88 + ((uint64_t)v2 << 4);
-            a1->f0x54_32 = v2 + 1;
-            sub_1452f06f0(v3);
-            sub_1402d9100(v3, *(uint32_u *)((void *)a1 + (v1 << 2) + 8), a1->f0x178_32, 0, 0xffff);
-            v1 = v1 + 1;
-        } while (v1 < a1->f0x4_32);
+            v3 = a1->f0x54_32;
+            v4 = v1 + ((uint64_t)v3 << 4);
+            a1->f0x54_32 = v3 + 1;
+            sub_1452f06f0(v4);
+            sub_1402d9100(v4, *(uint32_u *)((void *)a1 + (v2 << 2) + 8), a1->f0x178_32, 0, 0xffff);
+            v2 = v2 + 1;
+        } while (v2 < a1->f0x4_32);
     }
     return;
 }
@@ -257,24 +258,25 @@ uint64_t sub_142e62140(uint32_t a1)
     return 0xffffffff;
 }
 
-void sub_142e62190(uint32_t a1)
+uint64_t sub_142e62190(uint32_t a1)
 {
-    uint32_t v1, v4;
-    void *v2;
+    uint64_t v1, v2;
     struct s_142e61ef0_0 *v3;
+    uint32_t v4;
 
-    v1 = (uint32_t)sub_142e62140(a1);
-    if (v1 != -1) {
-        v2 = *(ptr_u *)&g_147c81ff0;
-        v3 = *(ptr_u *)(v2 + ((uint64_t)v1 << 3));
+    v1 = sub_142e62140(a1);
+    if ((uint32_t)v1 != -1) {
+        v2 = *(uint64_u *)&g_147c81ff0;
+        v3 = *(ptr_u *)(v2 + ((uint64_t)(uint32_t)v1 << 3));
         if (v3 != NULL) {
             sub_142e61ef0(v3);
-            sub_144d9c130(v3);
-            v2 = *(ptr_u *)&g_147c81ff0;
+            sub_144d9c130(v3, 144);
+            v2 = *(uint64_u *)&g_147c81ff0;
         }
         v4 = *(uint32_u *)&g_147c81ff8 - 1;
         *(uint16_u *)&g_147c81ff8 = v4;
-        *(uint64_u *)(v2 + ((uint64_t)(v1 & 0xffff) << 3)) = *(uint64_u *)(v2 + ((uint64_t)(v4 & 0xffff) << 3));
+        *(uint64_u *)(v2 + ((uint64_t)((uint32_t)v1 & 0xffff) << 3)) = *(uint64_u *)(v2 + ((uint64_t)(v4 & 0xffff) << 3));
+        v1 = v2;
     }
-    return;
+    return v1;
 }

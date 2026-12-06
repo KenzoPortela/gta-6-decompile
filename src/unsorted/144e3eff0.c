@@ -13,9 +13,12 @@ uint64_t sub_144e3eff0(struct s_144e3eff0_0 *a1, void *a2)
     v1 = (struct s_144e3eff0_32 *)a1->f0x28_64;
     if (v1 != NULL) {
         v2 = v1->f0x138_8;
-        if (v2 > 23 || !(((uint32_t)0x800003 >> ((uint32_t)v2 & 0x1f)) & 1)) {
-            return sub_140037b90(a1->f0x20_64, a2);
+        if (v2 <= 23) {
+            if (((uint32_t)0x800003 >> ((uint32_t)v2 & 0x1f)) & 1) {
+                return 0;
+            }
         }
+        return sub_140037b90(a1->f0x20_64, a2);
     }
     return 0;
 }

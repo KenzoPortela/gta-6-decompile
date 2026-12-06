@@ -8,9 +8,9 @@
 
 int32_t sub_14451e4e0(struct class_146627820 *a1, void *a2, struct s_14451e4e0_2 *a3, uint128_t a4, uint64_t a5, uint64_t a6)
 {
-    double v1, v3, v4, v10, v12;
+    double v1, v3, v4, v10, v13;
     uint64_t v2, v7, v9;
-    uint128_t v5, v6, v8, v11;
+    uint128_t v5, v6, v8, v11, v12;
     uint64_t local_a8;
     uint8_t local_a0[36];
 
@@ -37,11 +37,12 @@ int32_t sub_14451e4e0(struct class_146627820 *a1, void *a2, struct s_14451e4e0_2
     }
     v10 = a3->f0x418_f64;
     v11 = v_select64x2((uint128_t)(uint64_t)-(int32_t)(0.0 < v10), as_u128(fmod(a4, v10)), a4);
+    v12 = v_select64x2(insert128(v8, (uint64_t)-(int32_t)(as_f64((uint64_t)v8) < as_f64((uint64_t)v11)), 0, 64), insert128(v11, as_u64(as_f64((uint64_t)v11) - v10), 0, 64), v11);
     if (!(v10 > 0.0)) {
-        v12 = 0.0;
+        v13 = 0.0;
     } else {
-        v12 = v10 * f64_round_trunc(v1 / v10);
+        v13 = v10 * f64_round_trunc(v1 / v10);
     }
-    *(double_u *)a2 = v12 + (as_f64((uint64_t)v8) + as_f64((uint64_t)a4) - as_f64((uint64_t)v_select64x2(insert128(v8, (uint64_t)-(int32_t)(as_f64((uint64_t)v8) < as_f64((uint64_t)v11)), 0, 64), insert128(v11, as_u64(as_f64((uint64_t)v11) - v10), 0, 64), v11)));
+    *(double_u *)a2 = v13 + (as_f64((uint64_t)v8) + as_f64((uint64_t)a4) - as_f64((uint64_t)v12));
     return (uint64_t)(uint32_t)v7;
 }

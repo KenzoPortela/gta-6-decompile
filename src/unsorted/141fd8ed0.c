@@ -7,7 +7,7 @@
 #include "unsorted/142d92f10.h"
 #include "unsorted/144e52860.h"
 
-void sub_141fd8ed0(struct s_142d95a70_0 *a1, struct s_141fd8ed0_1 *a2, struct s_142d95a70_2 *a3, uint64_t a4)
+void sub_141fd8ed0(struct s_142d95a70_0 *a1, struct s_141fd8ed0_1 *a2, struct s_142d95a70_2 *a3)
 {
     if (a2 != NULL) {
         if ((uint8_t)sub_144e52860(a2->f0x9c_32) == 0) {

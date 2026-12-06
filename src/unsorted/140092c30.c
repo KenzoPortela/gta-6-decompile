@@ -16,7 +16,7 @@ void *sub_140092c30(struct s_144da64b0_0 *a1, void *a2)
     uint32_t local_1c;
     uint64_t local_18;
 
-    sub_140092750(&local_18, sub_140092790(a1, 0x9b8a8460, 0x8fd9cabf));
+    ((void * (*)(FD_ANYARGS))sub_140092750)(&local_18, sub_140092790(a1, 0x9b8a8460, 0x8fd9cabf), 191);
     if ((uint8_t)sub_144f21430(a1) == 0) {
         v1 = 0x275822c4;
     } else {

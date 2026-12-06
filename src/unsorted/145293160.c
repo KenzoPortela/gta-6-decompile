@@ -1,12 +1,12 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145293160.h"
+#include "unsorted/140007210.h"
 #include "unsorted/140391380.h"
 #include "unsorted/1404696c0.h"
 #include "unsorted/1404696d0.h"
 #include "unsorted/1404699e0.h"
 #include "unsorted/1407cca10.h"
-#include "unsorted/14120e120.h"
 #include "unsorted/1420619e0.h"
 #include "unsorted/1435a1af0.h"
 #include "unsorted/1452933e0.h"
@@ -86,9 +86,9 @@ void sub_145293160(struct s_145293160_0 *a1)
                 v19 = (struct s_1435adb40_1 *)v17->f0x8_64;
                 *(uint32_u *)&local_79[1] = v18;
                 *(ptr_u *)&local_74[4] = v19;
-                ((uint64_t (*)(FD_ANYARGS))sub_1404696c0)(v18, v19, 0xafe8596a,   &v20);
-                ((uint64_t (*)(FD_ANYARGS))sub_1404696c0)(*(uint32_u *)&local_79[1], *(uint64_u *)&local_74[4], 0xc0f51a84,   &v21);
-                ((uint64_t (*)(FD_ANYARGS))sub_1404696c0)(*(uint32_u *)&local_79[1], *(uint64_u *)&local_74[4], 0x8b443c2a,   &v22);
+                sub_1404696c0(v18, v19, 0xafe8596a,   &v20);
+                sub_1404696c0(*(uint32_u *)&local_79[1], *(uint64_u *)&local_74[4], 0xc0f51a84,   &v21);
+                sub_1404696c0(*(uint32_u *)&local_79[1], *(uint64_u *)&local_74[4], 0x8b443c2a,   &v22);
                 v12 = (uint8_t)sub_1404696f0(v20, v22, 0.0, v21) == 0 ? (uint32_t)v12 : (uint32_t)(v12 | 7);
                 v23 = sub_1404696e0(v17->f0x24_32, v17->f0x28_64);
                 sub_1404699e0(local_74, (uint32_t)v23);

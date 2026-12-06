@@ -3,12 +3,9 @@
 #include "unsorted/144a5d310.h"
 #include "unsorted/1402f0b40.h"
 
-float sub_144a5d310(uint8_t a1, uint32_t a2, void *a3, void *a4)
+void sub_144a5d310(uint8_t a1, uint32_t a2, void *a3, void *a4)
 {
-    float v1;
-
     sub_1402f4940(a1, a2, 0, a3, a4);
-    v1 = *(float_u *)a4 + -3.5000002f;
-    *(float_u *)a4 = v1;
-    return v1;
+    *(float_u *)a4 = *(float_u *)a4 + -3.5000002f;
+    return;
 }

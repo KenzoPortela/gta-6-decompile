@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/140e4ac30.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/140051d40.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1403766b0.h"
 #include "unsorted/140bccd00.h"
 #include "unsorted/144de6230.h"
@@ -20,10 +20,10 @@ int32_t sub_140e4ac30(struct s_140e4ac30_0 *a1)
     struct s_140e4ac30_32 *v2;
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
-    if (__builtin_expect(!!(sub_140e4acd0(a1->f0x9c_32, 1) == 0), 1)) {
+    if (sub_140e4acd0(a1->f0x9c_32, 1) == 0) {
         v2 = (struct s_140e4ac30_32 *)sub_144de6230(a1->f0x9c_32);
         if (v2 != NULL) {
-            if (__builtin_expect(!!(sub_140e4ac90(v2->f0x30_8, v2->f0x9c_32, 1) != 0), 1)) {
+            if (sub_140e4ac90(v2->f0x30_8, v2->f0x9c_32, 1) != 0) {
                 return v1;
             }
         }
@@ -34,7 +34,7 @@ int32_t sub_140e4ac30(struct s_140e4ac30_0 *a1)
 
 uint64_t sub_140e4ac90(uint8_t a1, uint32_t a2, uint8_t a3)
 {
-    if (__builtin_expect(!!(a1 == 2), 1)) {
+    if (a1 == 2) {
         return sub_140e4ad80(a2, a3);
     }
     if (a1 == 3) {
@@ -54,10 +54,10 @@ uint64_t sub_140e4acd0(uint32_t a1, uint8_t a2)
     uint32_t local_20;
 
     v1 = (struct s_140e4acd0_32 *)sub_144f031d0(a1);
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
+    if (v1 != NULL) {
         v2 = (void *)v1->f0x70_64;
         v3 = sub_144f3ea60(v2, 1, 0);
-        if (__builtin_expect(!!(v3 == 0), 0)) {
+        if (v3 == 0) {
             v4 = (void *)v1->f0x78_64;
             v3 = sub_144f3ea60(v4, 1, 0);
             if (v3 == 0) {
@@ -85,10 +85,10 @@ uint64_t sub_140e4ad80(uint32_t a1, uint8_t a2)
     uint32_t local_20;
 
     v1 = (struct s_140e4ad80_32 *)sub_144fe39f0(a1);
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
+    if (v1 != NULL) {
         v2 = (struct s_144f3ea40_0 *)v1->f0x80_64;
         v3 = sub_144eb7510(v2, 1);
-        if (__builtin_expect(!!(v3 == 0), 1)) {
+        if (v3 == 0) {
             v3 = sub_144eb7510(v2, 141);
         }
         if (((a2 ^ 1) | (v3 == 0)) == 0) {

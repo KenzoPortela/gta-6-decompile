@@ -12,5 +12,5 @@ void class_146625e30::vf4()
     if (v1 == NULL) {
         return;
     }
-    sub_1401272f0(((struct class_146627d10 *)(((char *)(v1)) + 16)), 0); return;
+    sub_1401272f0(v1 + 16, 0); return;
 }

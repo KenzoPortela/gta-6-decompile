@@ -22,6 +22,6 @@ void sub_140db5dc0(struct s_144e36e50_0 *a1, uint128_t a2)
     v7 = zext256_128(v_shuffle32x4(v6, v6, 0, 0, 4, 5));
     v8 = v_shuffle64x4(v7, v7, 0, 1, 0, 1);
     *(v256_u *)local_48 = v_shuffle32x8(v_fmul32x8(v_shuffle32x8(v_shuffle32x8(zext256_128(v_shuffle32x4(v_shuffle64x2(*(uint128_t *)local_48, v1, 0, 2), v1, 0, 2, 5, 7)), *(v256_u *)local_48, 0, 1, 2, 3, 12, 13, 14, 15), concat256_128(v_shuffle32x4(v2, v2, 0, 0, 1, 3), v5), 0, 1, 2, 3, 4, 13, 14, 7), v8), v_fadd32x8(v_shuffle32x8(zext256_128(v5), v_shuffle32x8(v3, v3, 0, 0, 0, 0, 0, 0, 0, 0), 0, 1, 2, 3, 12, 13, 14, 15), v8), 0, 1, 2, 11, 4, 5, 6, 15);
-    sub_140594980(a1, local_48);
+    sub_140594980(a1);
     return;
 }

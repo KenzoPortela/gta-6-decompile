@@ -7,15 +7,20 @@
 
 struct s_1458fd8b0_0 *sub_1458fd810(struct s_1458fd8b0_0 *a1)
 {
+    void *v1, *v2, *v3;
+
+    v1 = (void *)a1 + 68;
     sub_140668cc0((void *)a1 + 112);
     sub_140668cc0((void *)a1 + 128);
-    sub_140668c70((void *)a1 + 68);
+    sub_140668c70(v1);
+    v2 = (void *)a1 + 144;
     sub_140668cc0((void *)a1 + 188);
     sub_140668cc0((void *)a1 + 204);
-    sub_140668c70((void *)a1 + 144);
+    sub_140668c70(v2);
+    v3 = (void *)a1 + 220;
     sub_140668cc0((void *)a1 + 264);
     sub_140668cc0((void *)a1 + 280);
-    sub_140668c70((void *)a1 + 220);
+    sub_140668c70(v3);
     sub_1458fd920((void *)a1 + 296);
     sub_1458fd8b0(a1);
     return a1;

@@ -43,9 +43,9 @@ struct s_141a3d7c0_0;
 extern const uint8_t g_146535880[];
 
 uint64_t sub_141a3d3e0(void *a1, uint64_t a2, uint32_t a3, struct class_146535880 *a4);
-void sub_141a3d550(struct s_141a3d550_0 *a1, uint64_t a2, struct s_141a3d550_2 *a3);
+uint64_t sub_141a3d550(struct s_141a3d550_0 *a1, uint64_t a2, struct s_141a3d550_2 *a3);
 void sub_141a3d5a0(struct s_141a3d5a0_0 *a1, uint64_t a2);
-void sub_141a3d7c0(struct s_141a3d7c0_0 *a1, float a2, float a3);
+uint64_t sub_141a3d7c0(struct s_141a3d7c0_0 *a1, float a2, float a3);
 
 #ifdef __cplusplus
 }

@@ -227,11 +227,10 @@ void sub_1455dab90(struct s_1455dab90_0 *a1, struct s_1455dab90_1 *a2)
             v90 = a2->f0x0_64;
             for (;;) {
                 *(uint16_u *)v7 = (uint16_t)(v90 >> 32);
-                v91 = a2->f0x0_64;
+                v91 = atomic_cas64((uint64_t)a2, v90, (uint32_t)(v90 + 1) | (((v90 & 0xffff000000000000) | v89) + 0x1000000000000));
                 v92 = v90 == v91;
-                a2->f0x0_64 = v92 ? (uint32_t)(v90 + 1) | (((v90 & 0xffff000000000000) | v89) + 0x1000000000000) : v91;
-                if (v92) break;
                 v90 = v92 ? v90 : v91;
+                if (v92) break;
             }
         } else {
             *(uint8_t *)v8 = v9 & 0xfe;

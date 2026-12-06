@@ -5,9 +5,9 @@
 
 struct class_14638bea0 *class_14638bea0::ctor()
 {
-    this->vt = ((struct class_14638bea0_vtbl *)((void *)&g_14638bea0));
-    *(uint64_u *)(((char *)((void *)this)) + 8) = 0xdb000000da;
-    *(uint64_u *)(((char *)((void *)this)) + 16) = 220;
+    this->vt = (void *)&g_14638bea0;
+    *(uint64_u *)((void *)this + 8) = 0xdb000000da;
+    *(uint64_u *)((void *)this + 16) = 220;
     this->f0x18_8 = 0;
     this->f0x1c_64 = 0x408000003f000000;
     return this;

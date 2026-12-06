@@ -24,7 +24,7 @@ int32_t class_14661a6b0::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)sub_1452fec40(v2->f0xd0_32, ((struct class_1463c0040 *)(v2->f0x1e0_64)), 0) == 0) {
+    if ((uint8_t)sub_1452fec40(v2->f0xd0_32, v2->f0x1e0_64, 0) == 0) {
         return 0;
     }
     if ((v2->f0x536_8 & 0x40) == 0) {

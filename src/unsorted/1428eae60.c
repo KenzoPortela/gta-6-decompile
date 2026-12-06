@@ -4,7 +4,6 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140004430.h"
 #include "unsorted/140006170.h"
-#include "unsorted/140006660.h"
 #include "unsorted/140006b10.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/140019db0.h"
@@ -13,7 +12,6 @@
 #include "unsorted/14004b990.h"
 #include "unsorted/140056cb0.h"
 #include "unsorted/1400c4de0.h"
-#include "unsorted/1402aa5c0.h"
 #include "unsorted/1408738e0.h"
 #include "unsorted/140983660.h"
 #include "unsorted/1411a2940.h"
@@ -177,12 +175,12 @@ void sub_1428eaea0(struct s_1428eaea0_0 *a1, uint64_t a2, void *a3)
 
 void sub_1428eb2a0(struct s_1428eb2a0_0 *a1, struct s_140006b10_0 *a2, void *a3)
 {
-    uint64_t v1, v3, v5, v10;
+    uint64_t v1, v3, v5, v10, v15, v17;
     uint32_t v2, v12;
     uint8_t v4;
     float v6, v7, v8, v11, v13;
     uint128_t v9;
-    uint16_t v14, v15;
+    uint16_t v14, v16;
     uint8_t local_128[152];
 
     *(uint64_u *)&local_128[144] = 0;
@@ -230,13 +228,15 @@ void sub_1428eb2a0(struct s_1428eb2a0_0 *a1, struct s_140006b10_0 *a2, void *a3)
     *(uint32_u *)&local_128[12] = v12;
     v14 = a1->f0xe4_16;
     if (v14 != 0) {
+        v15 = (uint32_t)v14 >> 2;
         sub_144da8e20(a2, v14, sub_144e3d460(a2, v14, local_128, 256));
-        *(uint16_u *)((void *)a2 + ((uint64_t)((uint32_t)v14 >> 2) << 1) + 0x70c0) = 0;
+        *(uint16_u *)((void *)a2 + (v15 << 1) + 0x70c0) = 0;
     }
-    v15 = a1->f0xe8_16;
-    if (v15 != 0) {
-        sub_144da8e20(a2, v15, sub_144e3d460(a2, v15, a3, 64));
-        *(uint16_u *)((void *)a2 + ((uint64_t)((uint32_t)v15 >> 2) << 1) + 0x70c0) = 0;
+    v16 = a1->f0xe8_16;
+    if (v16 != 0) {
+        v17 = (uint32_t)v16 >> 2;
+        sub_144da8e20(a2, v16, sub_144e3d460(a2, v16, a3, 64));
+        *(uint16_u *)((void *)a2 + (v17 << 1) + 0x70c0) = 0;
     }
     return;
 }

@@ -27,11 +27,11 @@ void *sub_1454190d0(struct s_1454190d0_0 *a1, struct s_1454190d0_1 *a2)
     } else {
         v3 = (struct s_14091c510_0 *)sub_145418fa0(a1->f0x9c_32, 1);
         if (v3 != NULL) {
-            return ((void * (*)(FD_ANYARGS))sub_14091c510)(v3, a2->f0x0_32);
+            return sub_14091c510(v3, a2->f0x0_32);
         }
         local_28 = 0;
         v2 = (uint64_t)local_14;
     }
-    ((uint128_t (*)(FD_ANYARGS))sub_144e2d5a0)(a2, a1, v2, 0, local_28,   &v4);
+    sub_144e2d5a0(a2, a1, v2, 0, local_28,   &v4);
     return v4;
 }

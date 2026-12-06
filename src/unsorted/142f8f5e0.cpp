@@ -33,7 +33,7 @@ void class_1463b4f30::vf27(void *a2)
     v4 = (v3->f0x258_32 == 3) | v3->f0x25e_8;
     if ((v2 >> 33) & 1) {
         if (v4 != 0) {
-            *(uint64_u *)(((char *)(sub_144e74840())) + 688) = v1;
+            *(uint64_u *)(sub_144e74840() + 688) = v1;
             v5 = (void *)sub_144e74840();
             VCALL(v5, 4)(v5, 0, 0);
             this->f0x1f_8 = this->f0x1f_8 | 1;
@@ -51,7 +51,7 @@ void class_1463b4f30::vf27(void *a2)
                 this->f0x1c_8 = this->f0x1c_8 | 4;
             }
         }
-        v8 = ((struct s_140001440_32 *)(*(ptr_u *)&g_14ab56e38));
+        v8 = *(ptr_u *)&g_14ab56e38;
         if (v8 != NULL) {
             v9 = (struct s_142f8f5e0_36 *)sub_144fa1860(v8->f0x9c_32);
             if (v9 != NULL) {

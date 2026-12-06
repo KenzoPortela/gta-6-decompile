@@ -3,10 +3,10 @@
 #include "unsorted/141717190.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140003c30.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/14003ef50.h"
 #include "unsorted/14005b270.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1401d5fa0.h"
 #include "unsorted/140643ac0.h"
 #include "unsorted/14076aa10.h"
@@ -188,7 +188,7 @@ int32_t sub_141717210(struct s_141717210_0 *a1)
     if ((uint8_t)sub_144f14c70(v2->f0x14_32, 2) != 0) {
         return 0;
     }
-    v19 = (struct s_141717210_37 *)sub_144dd79f0(v4);
+    v19 = (struct s_141717210_37 *)sub_144dd79f0(v4, 2);
     if (v19 != NULL && v19->f0x14b4_8 == 1) {
         if ((v8 >> 60) & 1) {
             v20 = v7->f0x3b8_32;

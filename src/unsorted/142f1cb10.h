@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_142f1cee0_0 s_140003fc0_0
-#define s_142f1d2b0_1 s_142f1d260_32
+#define s_142f1d2b0_1 s_142f1d260_16
 
 #define FD_SLOTS_class_146399dd0 \
     fn_t vf0_deleting_dtor; \
@@ -63,21 +63,22 @@ struct s_142f1cb10_0 {
     uint64_t f0x60_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_142f1cb10_0) == 104, "");
-struct s_142f1d260_32 {
+struct s_142f1d260_16 {
     uint8_t _pad_0x0[64];
     uint64_t f0x40_64;
     uint32_t f0x48_32;
     uint8_t _pad_0x4c[4];
     uint64_t f0x50_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_142f1d260_32) == 88, "");
+_Static_assert(sizeof(struct s_142f1d260_16) == 88, "");
 
 struct class_146399dd0;
 struct class_1463a6970;
 struct class_14659e650;
 struct s_142f1cb10_0;
 struct s_140003fc0_0;
-struct s_142f1d260_32;
+struct s_142f1d260_16;
+struct s_142f1d260_16;
 
 extern const uint8_t g_146399dd0[];
 extern uint64_t g_146a5df08;
@@ -87,7 +88,7 @@ void sub_142f1cb10(struct s_142f1cb10_0 *a1);
 void sub_142f1cee0(struct s_142f1cee0_0 *a1);
 struct class_14659e650 *class_146399dd0__vf1(void);
 struct class_14659e650 *class_1463a6970__vf1(void);
-void sub_142f1d260(void);
+struct s_142f1d260_16 *sub_142f1d260(void);
 void sub_142f1d2b0(uint64_t a1, struct s_142f1d2b0_1 *a2);
 void sub_142f1d2f0(uint64_t a1, struct s_142f1cb10_0 *a2);
 

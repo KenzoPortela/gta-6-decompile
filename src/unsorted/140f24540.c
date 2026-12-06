@@ -78,12 +78,11 @@ void sub_140f24540(struct class_1465cf120 *a1, struct s_140f24540_1 *a2, struct 
         return;
     }
     v6 = a1->f0x30_32;
+    v7 = v6 != v2;
     if (v6 != v2) {
         a1->f0x30_32 = v2;
     }
-    if (a1->f0x34_32 == v3) {
-        v7 = v6 != v2;
-    } else {
+    if (a1->f0x34_32 != v3) {
         a1->f0x34_32 = v3;
         v7 = 1;
     }

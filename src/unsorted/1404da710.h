@@ -32,7 +32,7 @@ void sub_1404da810(struct s_1404da810_0 *a1, struct s_1404da860_0 *a2);
 int32_t sub_1404da860(struct s_1404da860_0 *a1);
 int8_t sub_1404da920(uint8_t a1, uint8_t a2);
 int8_t sub_1404da930(uint8_t a1);
-uint64_t sub_1404da950(void *a1, struct s_144fcb220_0 *a2);
+void sub_1404da950(void *a1, struct s_144fcb220_0 *a2);
 int8_t sub_1404daa30(uint64_t a1);
 void sub_1404daac0(struct s_1404daac0_0 *a1, uint8_t a2);
 

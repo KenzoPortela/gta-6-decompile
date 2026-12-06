@@ -10,7 +10,7 @@ int32_t class_1465a2930::vf4(struct s_1400e0280_47 *a2)
 {
     uint32_t v1;
 
-    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(((struct s_1402fe490_32 *)(a2))) == 0) {
+    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(a2) == 0) {
         v1 = 0;
     } else {
         v1 = a2->f0x18_f32 == this->f0x18_f32;

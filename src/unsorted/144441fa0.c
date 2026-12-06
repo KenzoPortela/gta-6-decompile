@@ -5,6 +5,8 @@
 
 void sub_144441fa0(void)
 {
-    *(uint32_u *)&g_149dd7ad0 = *(uint32_u *)&g_149dd7ad0 + 1;
+    uint32_t v1;
+
+    v1 = atomic_add32((uint64_t)&g_149dd7ad0, 1);
     return;
 }

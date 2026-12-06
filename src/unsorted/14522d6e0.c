@@ -4,7 +4,7 @@
 #include "unsorted/1400c2400.h"
 #include "unsorted/144fda6f0.h"
 
-uint128_t sub_14522d6e0(struct class_14667b090 *a1, void *a2, void *a3)
+void sub_14522d6e0(struct class_14667b090 *a1, void *a2, void *a3)
 {
     void *v1, *v4;
     uint128_t v2, v3, v5;
@@ -21,7 +21,7 @@ uint128_t sub_14522d6e0(struct class_14667b090 *a1, void *a2, void *a3)
     *(uint128_t *)v4 = v5;
     v6 = (uint64_t)a1->vt->vf24;
     if (v6 != (uint64_t)class_14667b090__vf24) {
-        return ((fn_t)v6)(a1, v5, class_14667b090__vf24);
+        ((fn_t)v6)(a1, v5, class_14667b090__vf24); return;
     }
-    return class_14667b090__vf24(a1);
+    class_14667b090__vf24(a1, 240); return;
 }

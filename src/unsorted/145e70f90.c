@@ -9,8 +9,9 @@
 #include "unsorted/141bcf780.h"
 #include "unsorted/1447a75d0.h"
 
-void sub_145e70f90(struct s_141b5cb70_0 *a1)
+uint64_t sub_145e70f90(struct s_141b5cb70_0 *a1)
 {
+    uint64_t v1;
     uint64_t local_28;
 
     sub_141bcf780(a1, &local_28, 0x17827fc2, 0, 0, 0);
@@ -46,6 +47,7 @@ void sub_145e70f90(struct s_141b5cb70_0 *a1)
     sub_141bcf780(a1, &local_28, 0xbd1e248a, 1, 0, 0);
     *(uint64_u *)&g_149e497b8 = local_28;
     sub_141bcf780(a1, &local_28, 0x3afa23ef, 1, 0, 0);
-    *(uint64_u *)&g_149e497c0 = local_28;
-    return;
+    v1 = local_28;
+    *(uint64_u *)&g_149e497c0 = v1;
+    return v1;
 }

@@ -23,7 +23,7 @@ void sub_140d51c60(struct s_140d51c60_0 *a1, struct s_140d51c60_1 *a2, uint8_t a
     }
     *(uint32_u *)a4 = 0xffffffff;
     *(uint32_u *)v2 = 0xffffffff;
-    ((void (*)(FD_ANYARGS))sub_1454bc970)(a1->f0x9c_32,   &v3);
+    sub_1454bc970(a1->f0x9c_32,   &v3);
     if (v1->f0x8_32 == 0) {
         return;
     }

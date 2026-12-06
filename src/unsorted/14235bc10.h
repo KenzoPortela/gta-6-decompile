@@ -56,7 +56,7 @@ struct s_140cac5a0_0;
 
 struct s_14235be00_0 *sub_14235bc10(struct s_14235be00_0 *a1, uint32_t a2);
 uint64_t sub_14235bc40(struct s_14235bc40_0 *a1);
-void sub_14235bcb0(struct s_14235bcb0_0 *a1);
+uint64_t sub_14235bcb0(struct s_14235bcb0_0 *a1);
 int8_t sub_14235bd10(struct s_14235bd10_0 *a1);
 int8_t sub_14235bd60(struct s_14235bd60_0 *a1);
 uint64_t sub_14235bdb0(struct s_14235bdb0_0 *a1);

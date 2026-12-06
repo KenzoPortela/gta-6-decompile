@@ -66,7 +66,7 @@ int8_t sub_1409ac430(struct s_1409ac430_0 *a1, uint16_t a2, uint8_t a3)
         return 0;
     }
     if ((a1->f0x13_8 & 2) != 0) {
-        if ((uint8_t)VCALL(v1, 144)(v1, 1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 144))(v1, 1)   != 0) {
             return 0;
         }
     }

@@ -5,12 +5,12 @@
 #include "unsorted/14129ffd0.h"
 #include "unsorted/1458dce90.h"
 
-void class_14667dd30__vf8(struct class_14667dd30 *self)
+uint64_t class_14667dd30__vf8(struct class_14667dd30 *self)
 {
     uint32_t v1, v2, v3, v4, v7, v9;
-    uint64_t v5, v6, v11, v12, v13, v15, v16;
+    uint64_t v5, v6, v11, v12, v13, v14, v16, v17;
     struct s_1447f12a0_32 *v8, *v10;
-    v256_t v14;
+    v256_t v15;
 
     v1 = self->f0x1c_32;
     v2 = self->f0x18_32;
@@ -25,7 +25,7 @@ void class_14667dd30__vf8(struct class_14667dd30 *self)
             v5 = self->f0x20_64;
             self->f0x20_64 = self->f0x40_64;
             self->f0x40_64 = v5;
-            return;
+            return v5;
         }
     }
     if (v1 <= v3) {
@@ -59,18 +59,20 @@ void class_14667dd30__vf8(struct class_14667dd30 *self)
     memcpy(v8->f0x8_64 + v11, v11 + v10->f0x8_64, (v7 - v6) << 5);
 L_b13:
     if ((uint32_t)v6 != 0) {
-        v12 = 0;
+        v12 = (uint64_t)(uint32_t)v6 << 5;
+        v13 = 0;
         do {
-            v13 = self->f0x20_64 + v12;
-            v14 = *(v256_u *)v13;
-            v15 = self->f0x40_64 + v12;
-            *(v256_u *)v13 = *(v256_u *)v15;
-            *(v256_u *)v15 = v14;
-            v12 = v12 + 32;
-        } while ((uint64_t)(uint32_t)v6 << 5 != v12);
+            v14 = self->f0x20_64 + v13;
+            v15 = *(v256_u *)v14;
+            v16 = self->f0x40_64 + v13;
+            *(v256_u *)v14 = *(v256_u *)v16;
+            *(v256_u *)v16 = v15;
+            v13 = v13 + 32;
+        } while (v12 != v13);
     }
-    v16 = self->f0x18_64;
-    self->f0x18_64 = self->f0x38_64;
-    self->f0x38_64 = v16;
-    return;
+    v5 = self->f0x38_64;
+    v17 = self->f0x18_64;
+    self->f0x18_64 = v5;
+    self->f0x38_64 = v17;
+    return v5;
 }

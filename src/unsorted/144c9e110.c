@@ -111,7 +111,7 @@ int32_t sub_144c9e130(struct s_144c9e130_0 *a1)
         if (v9 == NULL) {
             return 2;
         }
-        if ((uint8_t)VCALL(&v9->f0x1d0_64, 2)((void *)v9 + 464, local_20c)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(&v9->f0x1d0_64, 2))((void *)v9 + 464, local_20c)   == 0) {
             return 0;
         }
         sub_1407d1e30(local_1f8);

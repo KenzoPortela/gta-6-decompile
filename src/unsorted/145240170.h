@@ -124,7 +124,7 @@ extern uint8_t g_147532c7c[];
 
 void sub_145240170(struct s_145240170_0 *a1, int32_t a2, uint64_t a3, struct s_145240170_3 *a4, uint8_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10);
 int8_t sub_145241cc0(void *a1, void *a2);
-uint128_t sub_145241d20(void *a1, void *a2);
+void sub_145241d20(void *a1, void *a2);
 int8_t sub_145241d60(void *a1, void *a2, void *a3);
 void sub_145242020(struct s_145242020_0 *a1, struct s_145242020_1 *a2, struct s_145242020_2 *a3, void *a4, uint32_t a5, uint32_t a6, uint32_t a7, uint8_t a8, uint32_t a9);
 void sub_1452421c0(uint32_t a1, uint32_t a2, uint8_t a3);

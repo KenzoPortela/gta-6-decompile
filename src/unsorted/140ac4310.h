@@ -13,7 +13,7 @@ extern uint32_t g_147c844ac;
 extern uint32_t g_147c844b0;
 extern uint32_t g_147c844b4;
 
-float sub_140ac4310(void);
+void sub_140ac4310(void);
 float sub_140ac4480(float a1, uint128_t a2);
 
 #ifdef __cplusplus

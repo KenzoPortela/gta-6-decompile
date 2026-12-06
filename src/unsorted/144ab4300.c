@@ -35,10 +35,10 @@ void sub_144ab4300(struct s_141323950_0 *a1, struct s_141079700_0 *a2, uint8_t a
         *(uint8_t *)&local_3c[4] = 0;
         *(uint8_t *)&local_3c[12] = 1;
         *(uint8_t *)&local_3c[5] = a3;
+        v1 = 2 - (uint32_t)a4;
         if (v2->f0x8_8 == 0) {
             sub_1455db994();
         }
-        v1 = 2 - (uint32_t)a4;
     }
     *(uint32_u *)&local_3c[24] = v1;
     v3 = (struct s_144ab4300_35 *)sub_1457b7fc0(a1, local_3c);

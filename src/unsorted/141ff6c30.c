@@ -4,13 +4,13 @@
 #include "unsorted/1413a7780.h"
 #include "unsorted/144d9a260.h"
 
-void sub_141ff6c30(void)
+void *sub_141ff6c30(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(16);
+    v1 = (void *)sub_144d9c160(16, 4);
     if (v1 != NULL) {
         sub_1413a7780(v1);
     }
-    return;
+    return v1;
 }

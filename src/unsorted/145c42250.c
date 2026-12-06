@@ -9,10 +9,12 @@ int32_t sub_145c42250(struct class_14654ca10 *a1)
 {
     uint64_t rbx;
     struct class_14654e580 *v1;
+    uint32_t v2;
     uint64_t local_18;
 
     sub_141e3a950(&local_18, (void *)a1 + 2360, (void *)a1 + 2356, (void *)a1 + 2336, (void *)a1 + 2344, (void *)a1 + 288);
     v1 = (struct class_14654e580 *)local_18;
+    v2 = (rbx & 0xffffffffffffff00) | (uint8_t)(v1 != NULL);
     sub_141897a40(v1);
-    return (rbx & 0xffffffffffffff00) | (uint8_t)(v1 != NULL);
+    return v2;
 }

@@ -18,11 +18,11 @@ void *sub_1457c18d0(uint32_t a1)
     if (v2 == NULL) {
         return NULL;
     }
-    if ((uint32_t)VCALL(v2, 8)(v2)   == 1) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2)   == 1) {
         return (void *)v2;
     }
-    if ((uint32_t)VCALL(v2, 8)(v2)   == 9) {
-        if ((uint32_t)VCALL(v2, 28)(v2)   == 1 && v2->f0x78_32 != 0) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2)   == 9) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 28))(v2)   == 1 && v2->f0x78_32 != 0) {
             return (void *)v2->f0x40_64;
         }
     }

@@ -44,13 +44,13 @@ void sub_141da4a10(void)
     v2 = (struct class_1463a4340 *)sub_144f97130(248);
     if (v2 != NULL) {
         ((struct class_1463985b0 *)((struct class_1463985b0 *)v2))->ctor(2);
-        v2->vt = ((struct class_1463a4340_vtbl *)((void *)&g_1463a4340));
+        v2->vt = (void *)&g_1463a4340;
     }
     ((struct class_1463985b0 *)(v2))->sub_145ed0320();
     v3 = (struct class_146398990 *)sub_144f97130(248);
     if (v3 != NULL) {
         ((struct class_1463985b0 *)((struct class_1463985b0 *)v3))->ctor(3);
-        v3->vt = ((struct class_146398990_vtbl *)((void *)&g_146398990));
+        v3->vt = (void *)&g_146398990;
     }
     ((struct class_1463985b0 *)(v3))->sub_145ed0320();
     v4 = (struct class_146398730 *)sub_144f97130(248);
@@ -61,7 +61,7 @@ void sub_141da4a10(void)
     v5 = (struct class_146398990 *)sub_144f97130(248);
     if (v5 != NULL) {
         ((struct class_1463985b0 *)((struct class_1463985b0 *)v5))->ctor(5);
-        v5->vt = ((struct class_146398990_vtbl *)((void *)&g_146398990));
+        v5->vt = (void *)&g_146398990;
     }
     ((struct class_1463985b0 *)(v5))->sub_145ed0320();
     v6 = (struct class_146398810 *)sub_144f97130(248);
@@ -77,7 +77,7 @@ void sub_141da4a10(void)
     v8 = (struct class_1463a4400 *)sub_144f97130(256);
     if (v8 != NULL) {
         ((struct class_1463985b0 *)((struct class_1463985b0 *)v8))->ctor(8);
-        v8->vt = ((struct class_1463a4400_vtbl *)((void *)&g_1463a4400));
+        v8->vt = (void *)&g_1463a4400;
         v8->f0xf8_32 = 0x3f000000;
     }
     ((struct class_1463985b0 *)(v8))->sub_145ed0320();

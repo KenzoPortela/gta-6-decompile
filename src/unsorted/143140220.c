@@ -4,6 +4,7 @@
 #include "unsorted/1400053d0.h"
 #include "unsorted/1400095e0.h"
 #include "unsorted/1400189b0.h"
+#include "unsorted/14001cc30.h"
 #include "unsorted/1400f0e10.h"
 #include "unsorted/1400ff260.h"
 #include "unsorted/14023cba0.h"
@@ -26,13 +27,13 @@ void sub_143140220(void *a1, struct s_1400ff260_0 *a2, uint16_t a3, struct s_140
     v3 = (void *)v1->f0x8_64;
     v4 = (struct s_143140220_33 *)sub_140c39df0(v1->f0x4_32, v3, 0xc11e46ff);
     if (v4 != NULL) {
-        if ((uint32_t)VCALL(v4, 1)(v4, v3, 0xc11e46ff)   == 4) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, v3, 0xc11e46ff)   == 4) {
             v5 = v4->f0x10_32;
             if (v5 != 0) {
                 sub_140240750(a4, &local_30, v5, 1, 0);
                 v6 = (void *)local_30;
                 if (v6 != NULL) {
-                    if ((uint32_t)VCALL(v6, 6)(v6)   == 15) {
+                    if (((uint32_t (*)(FD_ANYARGS))VCALL(v6, 6))(v6)   == 15) {
                         v7 = (void *)a5;
                         if (v7 != NULL) {
                             *(ptr_u *)v7 = v6;
@@ -50,7 +51,7 @@ void sub_143140220(void *a1, struct s_1400ff260_0 *a2, uint16_t a3, struct s_140
     v10 = (void *)sub_140c39df0(v1->f0x4_32, v9, 0xa880d718);
     if (v10 == NULL) {
         v2 = 0;
-    } else if ((uint32_t)VCALL(v10, 1)(v10, v9, 0xa880d718)   != 4) {
+    } else if (((uint32_t (*)(FD_ANYARGS))VCALL(v10, 1))(v10, v9, 0xa880d718)   != 4) {
         v2 = 0;
     } else {
         v8 = v10 + 16;

@@ -4,40 +4,41 @@
 
 void *sub_140450610(uint32_t a1)
 {
-    uint32_t v1, v4, v5, v8, v9, v10, v11, v12;
-    void *v2, *v6;
-    uint128_t v3, v7;
+    uint32_t v1, v3, v5, v6, v9, v10, v11, v12, v13;
+    void *v2, *v7;
+    uint128_t v4, v8;
 
     v1 = *(uint32_u *)&g_148fe66c8;
     if (v1 == 0) {
         return NULL;
     }
     v2 = *(ptr_u *)&g_148fe66d0;
-    v3 = (uint8_t)a1 & 0x7f;
-    v4 = a1 >> 7;
+    v3 = v1 - 1;
+    v4 = (uint8_t)a1 & 0x7f;
+    v5 = a1 >> 7;
     for (;;) {
-        v5 = v4 & (v1 - 1);
-        v6 = v2 + (uint64_t)v5 * 144;
-        v7 = *(uint128_t *)v6;
-        v8 = movemask8x16(v_eq8x16(v7, v_shuffle8x16(v3, v3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v8 != 0) {
-            v9 = (uint16_t)v8;
+        v6 = v5 & v3;
+        v7 = v2 + (uint64_t)v6 * 144;
+        v8 = *(uint128_t *)v7;
+        v9 = movemask8x16(v_eq8x16(v8, v_shuffle8x16(v4, v4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+        if (v9 != 0) {
+            v10 = (uint16_t)v9;
             do {
-                v10 = ctz32(v9);
-                if (*(uint32_u *)(v6 + ((uint64_t)v10 << 3) + 16) != a1) goto continue_140450672;
-                v11 = (v5 << 4) | v10;
-                if (v11 == -1) {
+                v11 = ctz32(v10);
+                if (*(uint32_u *)(v7 + ((uint64_t)v11 << 3) + 16) != a1) goto continue_140450672;
+                v12 = (v6 << 4) | v11;
+                if (v12 == -1) {
                     return NULL;
                 }
-                return *(ptr_u *)(*(uint64_u *)&g_148fe66b8 + ((uint64_t)*(uint32_u *)(v2 + (uint64_t)(v11 >> 4) * 144 + ((uint64_t)(v10 & 0xf) << 3) + 20) << 3));
+                return *(ptr_u *)(*(uint64_u *)&g_148fe66b8 + ((uint64_t)*(uint32_u *)(v2 + (uint64_t)(v12 >> 4) * 144 + ((uint64_t)(v11 & 0xf) << 3) + 20) << 3));
             continue_140450672:
-                v12 = (v9 - 1) & v9;
-                v9 = v12;
-            } while (v9 != 0);
+                v13 = (v10 - 1) & v10;
+                v10 = v13;
+            } while (v10 != 0);
         }
-        if (movemask8x16(v_select8x16(v7, v_neg8x16(v7), v7) & v_ne8x16(v7, 0)) != 0) {
+        if (movemask8x16(v_select8x16(v8, v_neg8x16(v8), v8) & v_ne8x16(v8, 0)) != 0) {
             return NULL;
         }
-        v4 = v5 + 1;
+        v5 = v6 + 1;
     }
 }

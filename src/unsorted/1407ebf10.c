@@ -124,23 +124,25 @@ int32_t sub_1407ebf10(struct s_1407ebf10_0 *a1, uint8_t a2)
             if (v27 != 0x1ffff) {
                 v28 = v27 & 0x1ffff;
                 v29 = *(uint32_u *)(v25->f0x28_64 + ((uint64_t)v28 << 2));
-                if ((~v29 & v25->f0x30_32) == 0 && (v29 & 0x7fe0000) == (v27 & 0xfffe0000)) {
-                    v30 = (void *)v25->f0x0_64;
-                    if (v30 != NULL) {
-                        v31 = v30 + v28 * v25->f0x8_32;
-                        if ((uint64_t)v31 != v1 && *(uint8_t *)(v31 + 48) == 3) {
-                            if ((uint8_t)sub_144e238f0(*(uint32_u *)(v31 + 156)) != 0) {
-                                v6 = (uint32_t)(uint8_t)v9 ^ 7;
-                                return v6;
+                if ((~v29 & v25->f0x30_32) == 0) {
+                    if ((v29 & 0x7fe0000) == (v27 & 0xfffe0000)) {
+                        v30 = (void *)v25->f0x0_64;
+                        if (v30 != NULL) {
+                            v31 = v30 + v28 * v25->f0x8_32;
+                            if ((uint64_t)v31 != v1 && *(uint8_t *)(v31 + 48) == 3) {
+                                if ((uint8_t)sub_144e238f0(*(uint32_u *)(v31 + 156)) != 0) {
+                                    v6 = (uint32_t)(uint8_t)v9 ^ 7;
+                                    return v6;
+                                }
+                                v32 = *(uint32_u *)(v31 + 232);
+                                local_78 = *(uint128_t *)(v31 + 112);
+                                v33 = (uint32_t)sub_1407ec230(&local_78, v32);
+                                if (v33 > 5) {
+                                    v6 = 6;
+                                    return v6;
+                                }
+                                v7 = (int32_t)v33 > v7 ? v33 : (uint32_t)v7;
                             }
-                            v32 = *(uint32_u *)(v31 + 232);
-                            local_78 = *(uint128_t *)(v31 + 112);
-                            v33 = (uint32_t)sub_1407ec230(&local_78, v32);
-                            if (v33 > 5) {
-                                v6 = 6;
-                                return v6;
-                            }
-                            v7 = (int32_t)v33 > v7 ? v33 : (uint32_t)v7;
                         }
                     }
                 }

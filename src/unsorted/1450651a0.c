@@ -23,12 +23,12 @@ void *sub_1450651a0(struct class_146484ce0 *a1)
     if (v1 != (uint64_t)class_146484ce0__vf14) {
         v2 = ((fn_t)v1)(a1, local_28, sub_1422b2820);
     } else {
-        v2 = class_146484ce0__vf14(a1, local_28);
+        v2 = class_146484ce0__vf14(a1, local_28, sub_1422b2820);
     }
     if (v2 == 0) {
         v3 = NULL;
     } else {
-        v3 = (void *)((uint8_t)VCALL(v2, 3)(v2, 0xffda9d3f)   != 0 ? v2 : 0);
+        v3 = (void *)(((uint8_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2, 0xffda9d3f)   != 0 ? v2 : 0);
     }
     return v3;
 }

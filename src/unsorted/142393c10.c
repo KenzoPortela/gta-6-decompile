@@ -28,12 +28,12 @@
 #include "unsorted/1423928e0.h"
 #include "unsorted/142392aa0.h"
 
-void sub_142393c10(struct s_142392aa0_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+uint64_t sub_142393c10(struct s_142392aa0_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     struct class_146195790 *v1;
     struct s_142393c10_32 *v2;
     v256_t v3, v4, v5, v6, v7, v9, v10, v11, v13, v15, v16, v17, v18;
-    uint64_t v8, v14;
+    uint64_t v8, v14, v19;
     uint128_t v12;
     uint8_t local_738[1260];
     uint8_t local_248[376];
@@ -198,6 +198,6 @@ void sub_142393c10(struct s_142392aa0_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
     sub_1423928e0(a1);
     *(ptr_u *)local_738 = (void *)&g_14655b9a0;
     *(ptr_u *)&local_738[1104] = (void *)&g_14655b9b0;
-    sub_1403c9020(local_d0);
-    return;
+    sub_1403c9020(local_d0,   &v19);
+    return v19;
 }

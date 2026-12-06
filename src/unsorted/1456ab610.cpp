@@ -25,19 +25,19 @@ int8_t class_1465a4880::vf155(void *a2)
         return 0;
     }
     v3 = this->f0x4e4_f32;
-    local_38 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+    local_38 = *(uint128_t *)((void *)v1 + 112);
     sub_144dc3790(&local_38, local_48);
     if ((this->f0x4c0_8 & 0x20) != 0) {
         if (v3 - *(float_u *)&local_48[8] > 0.6f) {
-            v4 = ((char *)(a2)) + 80;
+            v4 = a2 + 80;
             *(uint8_t *)v4 = *(uint8_t *)v4 | 1;
             return 1;
         }
     }
-    if ((*(uint8_t *)(((char *)(a2)) + 82) & 2) != 0) {
+    if ((*(uint8_t *)(a2 + 82) & 2) != 0) {
         v2 = this->vf154();
         if ((uint8_t)v2 != 0) {
-            *(uint8_t *)(((char *)(a2)) + 80) = 6;
+            *(uint8_t *)(a2 + 80) = 6;
             return 1;
         }
     }

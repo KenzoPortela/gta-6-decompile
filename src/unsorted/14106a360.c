@@ -9,7 +9,7 @@ struct s_14106a360_0 *sub_14106a360(struct s_14106a360_0 *a1, struct s_14106a360
     void *v6;
 
     v1 = a2->f0x0_8;
-    if (__builtin_expect(!!(a1->f0x0_8 == 1), 0)) {
+    if (a1->f0x0_8 == 1) {
         if (v1 == 0) {
             v2 = a1->f0x1b8_64;
             if (v2 != 0) {
@@ -33,7 +33,7 @@ struct s_14106a360_0 *sub_14106a360(struct s_14106a360_0 *a1, struct s_14106a360
         }
     } else if (v1 != 0) {
         v5 = a2->f0x1b0_64;
-        if (__builtin_expect(!!(v5 != 0), 0)) {
+        if (v5 != 0) {
             v6 = (void *)(((uint64_t)a2 + 23) & 0xfffffffffffffff0);
             ((fn_t)v5)(((uint64_t)a1 + 23) & 0xfffffffffffffff0, v6);
         }

@@ -11,12 +11,12 @@
 
 int8_t sub_1453bc000(struct s_1453bc000_0 *a1)
 {
-    void *v1, *v10, *v14;
+    void *v1, *v11, *v15, *v18;
     struct s_1453bc160_0 *v2;
-    uint32_t v3, v6, v7, v8, v9, v12, v13, v16, v17, v18, v19, v21;
+    uint32_t v3, v6, v7, v8, v9, v10, v13, v14, v17, v19, v20, v21, v23;
     uint8_t v4, v5;
-    uint128_t v11, v15;
-    uint64_t v20;
+    uint128_t v12, v16;
+    uint64_t v22;
 
     a1->f0x68_8 = 0;
     if (a1->f0x0_16 != 0xffff) {
@@ -30,49 +30,51 @@ int8_t sub_1453bc000(struct s_1453bc000_0 *a1)
                 return v5 & v4;
             }
             v6 = a1->f0x0_32;
-            v7 = ((v6 >> 16) ^ v6) * 0x85ebca6b;
-            v8 = ((v7 >> 13) ^ v7) * 0xc2b2ae35;
-            v9 = (v8 >> 16) ^ v8;
-            v10 = *(ptr_u *)&g_14a1e78d8;
-            v11 = (uint8_t)v9 & 0x7f;
-            v12 = v9 >> 7;
+            v7 = v3 - 1;
+            v8 = ((v6 >> 16) ^ v6) * 0x85ebca6b;
+            v9 = ((v8 >> 13) ^ v8) * 0xc2b2ae35;
+            v10 = (v9 >> 16) ^ v9;
+            v11 = *(ptr_u *)&g_14a1e78d8;
+            v12 = (uint8_t)v10 & 0x7f;
+            v13 = v10 >> 7;
             for (;;) {
-                v13 = v12 & (v3 - 1);
-                v14 = v10 + (uint64_t)v13 * 1552;
-                v15 = *(uint128_t *)v14;
-                v16 = movemask8x16(v_eq8x16(v15, v_shuffle8x16(v11, v11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-                if (v16 != 0) {
-                    v17 = (uint16_t)v16;
+                v14 = v13 & v7;
+                v15 = v11 + (uint64_t)v14 * 1552;
+                v16 = *(uint128_t *)v15;
+                v17 = movemask8x16(v_eq8x16(v16, v_shuffle8x16(v12, v12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+                if (v17 != 0) {
+                    v18 = v15 + 16;
+                    v19 = (uint16_t)v17;
                     do {
-                        v18 = ctz32(v17);
-                        if (*(uint32_u *)(v14 + 16 + v18 * 96) != v6) goto continue_1453bc0b6;
-                        v19 = (v13 << 4) | v18;
-                        if (v19 == -1) {
-                            v4 = v19;
+                        v20 = ctz32(v19);
+                        if (*(uint32_u *)(v18 + v20 * 96) != v6) goto continue_1453bc0b6;
+                        v21 = (v14 << 4) | v20;
+                        if (v21 == -1) {
+                            v4 = v21;
                             v5 = 0;
                             return v5 & v4;
                         }
-                        v20 = sub_14076f010(v10 + (uint64_t)(v19 >> 4) * 1552 + (v18 & 0xf) * 96 + 24, a1->f0x4_32, (uint32_t)(int8_t)a1->f0x8_8, a1->f0xc_32, (int32_t)(int8_t)a1->f0x10_8, v1);
+                        v22 = sub_14076f010(v11 + (uint64_t)(v21 >> 4) * 1552 + (v20 & 0xf) * 96 + 24, a1->f0x4_32, (uint32_t)(int8_t)a1->f0x8_8, a1->f0xc_32, (int32_t)(int8_t)a1->f0x10_8, v1);
                         v5 = 1;
-                        v4 = v20;
+                        v4 = v22;
                         return v5 & v4;
                     continue_1453bc0b6:
-                        v21 = (v17 - 1) & v17;
-                        v17 = v21;
-                    } while (v17 != 0);
+                        v23 = (v19 - 1) & v19;
+                        v19 = v23;
+                    } while (v19 != 0);
                 }
-                if (movemask8x16(v_select8x16(v15, v_neg8x16(v15), v15) & v_ne8x16(v15, 0)) != 0) {
-                    v4 = v13;
+                if (movemask8x16(v_select8x16(v16, v_neg8x16(v16), v16) & v_ne8x16(v16, 0)) != 0) {
+                    v4 = v14;
                     break;
                 }
-                v12 = v13 + 1;
+                v13 = v14 + 1;
             }
             v5 = 0;
             return v5 & v4;
         }
-        v20 = sub_1453bc160(v2, a1->f0x4_32, (uint32_t)(int8_t)a1->f0x8_8, a1->f0xc_32, (int32_t)(int8_t)a1->f0x10_8, v1);
+        v22 = sub_1453bc160(v2, a1->f0x4_32, (uint32_t)(int8_t)a1->f0x8_8, a1->f0xc_32, (int32_t)(int8_t)a1->f0x10_8, v1);
         v5 = 1;
-        v4 = v20;
+        v4 = v22;
         return v5 & v4;
     }
     return 0;

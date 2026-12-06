@@ -19,7 +19,7 @@ int32_t class_14647cd10::vf4()
         sub_144ecf9a0(v2, ((void *)(this->f0x18_64)));
         sub_144ecfad0(((struct s_144ecfa30_0 *)(local_7708)), ((struct s_14020ed90_0 *)(((char *)((void *)this)) + 16)));
         v3 = (void *)this->f0x48_64;
-        v1 = (uint32_t)VCALL(v3, 40)(v3);
+        v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(v3, 40))(v3);
         sub_144ecfa30(((struct s_144ecfa30_0 *)(local_7708)));
         this->f0x3c_8 = 0;
     }

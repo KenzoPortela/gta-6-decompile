@@ -227,23 +227,23 @@ extern uint64_t g_146885120;
 extern uint64_t g_146885220;
 extern uint64_t g_146885300;
 
-void sub_14237b3d0(void);
+struct class_1461cd950 *sub_14237b3d0(void);
 void sub_14237b430(uint64_t a1, struct class_1461cd950 *a2);
 struct class_14659e650 *class_1461cd940__vf1(void);
 struct class_14659e650 *class_1461c9f20__vf1(void);
 struct class_14659e650 *class_1461cd800__vf1(void);
 struct class_14659e650 *class_1461cd950__vf1(void);
-void sub_14237b7a0(void);
+struct class_1461cd940 *sub_14237b7a0(void);
 void sub_14237b7e0(uint64_t a1, struct class_1461cd940 *a2);
-void sub_14237b810(void);
+struct class_1461c9f20 *sub_14237b810(void);
 void sub_14237b870(uint64_t a1, struct class_1461c9f20 *a2);
-void sub_14237b8c0(void);
+struct class_1461cd820 *sub_14237b8c0(void);
 void sub_14237b900(uint64_t a1, struct class_1461cd820 *a2);
 struct class_14659e650 *class_1461cd820__vf1(void);
-void sub_14237b9b0(void);
+struct class_1461cd810 *sub_14237b9b0(void);
 void sub_14237b9e0(uint64_t a1, struct class_1461cd810 *a2);
 struct class_14659e650 *class_1461cd810__vf1(void);
-void sub_14237ba50(void);
+struct class_1461cd800 *sub_14237ba50(void);
 void sub_14237ba90(uint64_t a1, struct class_1461cd800 *a2);
 
 #ifdef __cplusplus

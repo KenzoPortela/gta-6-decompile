@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1453c7030_32 s_14193c5d0_37
+#define s_1453c7030_32 s_140115100_35
 
 struct s_1453c7030_0 {
     uint64_t f0x0_64;

@@ -4,8 +4,8 @@
 #include "unsorted/141c398a0.h"
 #include "unsorted/141c39ab0.h"
 
-void sub_142f20590(struct class_146397b60 *a1)
+int8_t sub_142f20590(struct class_146397b60 *a1)
 {
     a1->f0x61_8 = 0;
-    sub_141c39ab0(a1); return;
+    return sub_141c39ab0(a1);
 }

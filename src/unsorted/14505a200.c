@@ -55,6 +55,7 @@ uint128_t sub_14505a210(struct s_14505a210_0 *a1, struct s_14505a210_1 *a2)
 int8_t sub_14505a2b0(struct s_145305070_0 *a1, uint32_t a2)
 {
     struct s_14505a2b0_32 *v1;
+    uint8_t v2;
 
     if (!(*(float_u *)&g_14ab46204 > 0.5f)) {
         if (!(*(float_u *)&g_14ab46208 > 0.5f)) {
@@ -65,10 +66,11 @@ int8_t sub_14505a2b0(struct s_145305070_0 *a1, uint32_t a2)
     if (v1 == NULL) {
         return 0;
     }
+    v2 = 1;
     if ((v1->f0x30_8 & 0x20) == 0) {
         return 0;
     }
-    return 1;
+    return v2;
 }
 
 uint64_t sub_14505a300(uint64_t a1)

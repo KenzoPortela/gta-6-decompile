@@ -18,6 +18,6 @@ void sub_141ac2640(struct s_141ac2640_0 *a1)
     if (v2 < 0) {
         return;
     }
-    v3 = ((void * (*)(FD_ANYARGS))sub_140846520)(a1->f0x20_64, a1->f0x9c_32,   &v4);
+    v3 = sub_140846520(a1->f0x20_64, a1->f0x9c_32,   &v4);
     sub_141ffaab0(*(uint64_u *)v3, (uint32_t)v2, insert128(v4, as_u32((float)v1), 0, 32)); return;
 }

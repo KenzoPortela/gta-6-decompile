@@ -14,11 +14,11 @@ void *class_146400f10::sub_1433f69a0(void *a2)
     uint64_t v5, v8;
     int64_t v7;
 
-    sub_140004b40(((struct s_140004b40_0 *)(&g_14875eb30)));
+    sub_140004b40(&g_14875eb30);
     v1 = this->f0x18_16;
     if (v1 == 0) {
         v2 = NULL;
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14875eb30)));
+        sub_144d9dab0(&g_14875eb30);
         return v2;
     }
     v3 = (void *)this->f0x10_64;
@@ -29,18 +29,18 @@ void *class_146400f10::sub_1433f69a0(void *a2)
     do {
         v5 = v5 >> 1;
         v8 = v5 * 1116;
-        if (*(uint32_u *)(((char *)(v6)) + v8) < v4) {
+        if (*(uint32_u *)(v6 + v8) < v4) {
             v5 = ~v5 + v7;
-            v6 = ((char *)(v6)) + 1116 + v8;
+            v6 = v6 + 1116 + v8;
         }
         v7 = v5;
     } while (v7 > 0);
     if ((uint64_t)v6 != (uint64_t)v3 + (uint64_t)v1 * 1116 && *(uint32_u *)v6 == v4) {
-        v2 = ((char *)(v6)) + 4;
-        sub_144d9dab0(((struct s_140004b40_0 *)(&g_14875eb30)));
+        v2 = v6 + 4;
+        sub_144d9dab0(&g_14875eb30);
         return v2;
     }
     v2 = NULL;
-    sub_144d9dab0(((struct s_140004b40_0 *)(&g_14875eb30)));
+    sub_144d9dab0(&g_14875eb30);
     return v2;
 }

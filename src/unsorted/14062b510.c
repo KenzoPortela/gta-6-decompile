@@ -17,7 +17,7 @@ struct s_14062b510_0 *sub_14062b510(struct s_14062b510_0 *a1, struct s_14062b510
     a1->f0x18_64 = 1;
     a1->f0x68_64 = a4;
     a1->f0x70_32 = 0x1ffff;
-    if (__builtin_expect(!!(a2 == NULL), 0)) {
+    if (a2 == NULL) {
         a1->f0x74_16 = a3;
         a1->f0x76_64 = 0x9000000;
         a1->f0x7e_8 = 1;

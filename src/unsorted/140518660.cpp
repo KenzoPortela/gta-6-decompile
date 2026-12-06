@@ -82,7 +82,7 @@ void sub_140518790(struct s_140518790_0 *a1, uint32_t a2)
         return;
     }
     v1 = a1->f0x43c_32;
-    if (__builtin_expect(!!(v1 < 3 || v1 == 10), 0)) {
+    if (v1 < 3 || v1 == 10) {
         return;
     }
     v2 = (struct s_140518790_33 *)local_30;
@@ -118,11 +118,11 @@ void sub_1405188b0(struct s_1405188b0_0 *a1, float a2, uint8_t a3, uint8_t a4)
 
     local_1c = as_u32(a2);
     v1 = a1->f0x43c_32;
-    if (__builtin_expect(!!(v1 == 10 || v1 < 3 || a1->f0x8_64 == 0), 0)) {
+    if (v1 == 10 || v1 < 3 || a1->f0x8_64 == 0) {
         return;
     }
     if ((((uint32_t)(v1 - 6) < 4) | a4) == 0) {
-        if (__builtin_expect(!!(v1 == 5), 0)) {
+        if (v1 == 5) {
             if (a3 == 0) {
                 a1->f0x494_8 = a1->f0x494_8 | 0x40;
             } else {
@@ -138,7 +138,7 @@ void sub_1405188b0(struct s_1405188b0_0 *a1, float a2, uint8_t a3, uint8_t a4)
         a1->f0x4b_8 = a1->f0x4b_8 | 1;
     } else {
         sub_1452e8ed0(a1, &local_1c, 1.0f);
-        if (__builtin_expect(!!(v1 == 8), 0)) {
+        if (v1 == 8) {
             v3 = a1->f0xaf8_32;
             if (v3 != 0) {
                 if (v3 == 4 || (a1->f0x497_8 & 0x10) != 0) {

@@ -72,7 +72,11 @@ int32_t sub_141303e60(struct s_141303fe0_0 *a1, struct s_141303e60_1 *a2)
         return 0;
     }
     v11 = *(uint32_u *)(v10->f0x28_64 + (v9 << 2));
-    if (((v11 >> 17) & 0x3ff) != v8 >> 22 || (v12 = v10->f0x30_32, (v11 & v12) != v12)) {
+    if (((v11 >> 17) & 0x3ff) != v8 >> 22) {
+        return 0;
+    }
+    v12 = v10->f0x30_32;
+    if ((v11 & v12) != v12) {
         return 0;
     }
     v13 = (void *)v10->f0x0_64;
@@ -146,12 +150,12 @@ void sub_141303fe0(struct s_141303fe0_0 *a1, struct s_141303fe0_1 *a2, void *a3)
         return;
     }
     v2 = a2->f0x9c_32;
-    if (sub_144dd7510(v2) != 0) {
+    if (sub_144dd7510(v2, 112)   != 0) {
         return;
     }
-    v3 = sub_144edb7b0(v2);
+    v3 = sub_144edb7b0(v2, 112);
     if (v3 != 0) {
-        v4 = (struct s_141303fe0_32 *)sub_145451d80(v3);
+        v4 = (struct s_141303fe0_32 *)sub_145451d80(v3, 112);
         if (v4 != NULL && (v4->f0x39_8 & 0x10) != 0) {
             return;
         }

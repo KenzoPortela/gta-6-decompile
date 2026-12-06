@@ -52,14 +52,14 @@ _Static_assert(sizeof(struct class_1462f2340) == 408, "");
 #define FD_FIELDS_class_1462f2250 FD_FIELDS_class_1462f2340
 struct class_1462f2250 { union { struct class_1462f2250_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462f2250 
 #ifdef __cplusplus
-int8_t vf1(void *a2); struct class_1462f2250 * ctor(); void vf10(); void vf11(void *a2); void vf12(void *a2); void vf13(void *a2); void vf15(); void vf16(); void vf17(void *a2); void vf18(); void vf19(); void vf23(); void vf3(void *a2); void vf8(void *a2); void vf9();
+int32_t vf17(void *a2); int32_t vf9(); int8_t vf1(void *a2); int8_t vf18(); struct class_1462f2250 * ctor(); struct s_1427d3110_16 * vf23(); void * vf3(void *a2); void vf10(); void vf11(void *a2); void vf12(void *a2); void vf13(void *a2); void vf15(); void vf16(); void vf19(); void vf8(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462f2250) == 408, "");
 #define FD_FIELDS_class_1462f6d60 FD_FIELDS_class_1462f2250
 struct class_1462f6d60 { union { struct class_1462f6d60_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462f6d60 
 #ifdef __cplusplus
-struct class_1462f6d60 * deleting_dtor(uint32_t a2); void vf1(void *a2); void vf25(uint8_t a2); void vf26(); void vf27(struct s_140593400_0 *a2); void vf28(struct s_140593400_0 *a2); void vf3(void *a2);
+int32_t vf26(); int8_t vf1(void *a2); struct class_1462f6d60 * deleting_dtor(uint32_t a2); struct s_140593400_0 * vf27(struct s_140593400_0 *a2); struct s_140593400_0 * vf28(struct s_140593400_0 *a2); void * vf3(void *a2); void vf25(uint8_t a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462f6d60) == 408, "");
@@ -103,13 +103,14 @@ _Static_assert(sizeof(struct s_14150e570_0) == 295, "");
 
 struct class_1462f2250;
 struct class_1462f2340;
+struct class_1462f6d60;
 struct s_14150e570_0;
 
 extern const uint8_t g_1462f2250[];
 extern const uint8_t g_1462f2340[];
 extern const uint8_t g_1462f6d60[];
 
-void sub_14150e4b0(void);
+struct class_1462f6d60 *sub_14150e4b0(void);
 struct s_14150e570_0 *sub_14150e570(struct s_14150e570_0 *a1);
 
 #ifdef __cplusplus

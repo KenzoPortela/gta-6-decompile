@@ -114,7 +114,7 @@ struct class_146528800;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
-void sub_14153d8a0(uint64_t a1, struct s_14153de70_0 *a2, struct s_14153d8a0_2 *a3);
+int8_t sub_14153d8a0(uint64_t a1, struct s_14153de70_0 *a2, struct s_14153d8a0_2 *a3);
 void sub_14153d8b0(struct s_14153d8b0_0 *a1, uint8_t a2, uint8_t a3);
 void sub_14153d910(struct s_14153d910_0 *a1);
 void sub_14153d970(uint64_t a1, struct s_140faa740_0 *a2, struct s_14153d970_2 *a3);

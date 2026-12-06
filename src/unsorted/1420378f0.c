@@ -33,7 +33,7 @@ int8_t class_146479c20__vf2(uint64_t a1, struct s_1420378f0_1 *a2)
         *(ptr_u *)&local_30[24] = (void *)sub_140004380;
         v4 = (struct s_1420378f0_34 *)VCALL(v3, 22)(v3, local_30, sub_140004380, sub_140004380);
         if (v4 != NULL) {
-            if ((uint8_t)VCALL(v4, 1)(v4, 0xc7d3cbaa)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0xc7d3cbaa)   != 0) {
                 v5 = (uint32_t)sub_140ce4730(v2, v2->f0x54_32) + 1;
                 return v5 < v4->f0x10_16;
             }

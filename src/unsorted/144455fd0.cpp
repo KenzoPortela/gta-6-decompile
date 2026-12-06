@@ -14,7 +14,7 @@ int32_t class_14651ccc0::sub_144455fd0()
     if (v1 != 0) {
         *(uint8_t *)local_14 = 1;
         *(uint64_u *)&local_14[4] = 0;
-        sub_1454357e0(this, 0, ((struct s_1454357e0_2 *)(local_14)));
+        sub_1454357e0(this, 0, local_14);
     }
     return (rbx & 0xffffffffffffff00) | (v1 >> 5);
 }

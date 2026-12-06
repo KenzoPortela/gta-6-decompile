@@ -3,20 +3,20 @@
 #include "unsorted/14497dce0.h"
 #include "unsorted/14000aa70.h"
 
-void sub_14497dce0(struct s_14497dce0_0 *a1, void *a2, void *a3, uint64_t a4, uint32_t a5)
+int32_t sub_14497dce0(struct s_14497dce0_0 *a1, void *a2, void *a3, uint64_t a4, uint32_t a5)
 {
     int32_t v1;
     uint32_t v2;
-    uint64_t v3, v4, v7;
+    uint64_t v3, v4, v7, v8;
     void *v5, *v6;
 
     v1 = a5;
     if (v1 < 1) {
-        return;
+        return (uint64_t)(uint32_t)v1;
     }
     v2 = a1->f0x30_32;
     if (v2 == 0) {
-        return;
+        return (uint64_t)(uint32_t)v1;
     }
     v3 = (int32_t)a1->f0x38_32;
     v4 = (uint32_t)v1;
@@ -29,13 +29,14 @@ void sub_14497dce0(struct s_14497dce0_0 *a1, void *a2, void *a3, uint64_t a4, ui
             v7 = v7 + 1;
             v6 = v6 + v3;
         } while (v2 != v7);
+        v8 = (uint32_t)(v4 - 1);
         if ((int32_t)v4 > 1) {
             a4 = (uint32_t)a4 + 1;
             a2 = a2 + 8;
-            v4 = (uint32_t)(v4 - 1);
+            v4 = v8;
         } else {
             break;
         }
     }
-    return;
+    return v8;
 }

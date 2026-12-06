@@ -9,12 +9,12 @@
 #include "unsorted/1414386e0.h"
 #include "unsorted/14380c800.h"
 
-void sub_1446b7f60(struct s_1446b7f60_0 *a1)
+struct s_1446b7f60_16 *sub_1446b7f60(struct s_1446b7f60_0 *a1)
 {
     uint32_t v1, v4;
     struct s_14096f9f0_0 *v2;
     struct s_1446b7f60_32 *v3;
-    struct s_1446b7f60_34 *v5;
+    struct s_1446b7f60_16 *v5;
 
     v1 = a1->f0x8_32;
     v2 = (struct s_14096f9f0_0 *)a1->f0x0_64;
@@ -29,12 +29,12 @@ void sub_1446b7f60(struct s_1446b7f60_0 *a1)
         v2 = (struct s_14096f9f0_0 *)a1->f0x0_64;
         v4 = a1->f0x8_32;
     }
-    v5 = (struct s_1446b7f60_34 *)sub_141438e80(v2, v4);
+    v5 = (struct s_1446b7f60_16 *)sub_141438e80(v2, v4);
     if (v5 == NULL) {
-        return;
+        return v5;
     }
     if ((*(uint8_t *)(v5->f0x8_64 + 24) & 3) == 0 && (v5->f0x58_32 & 0x40080) == 0) {
         sub_1405d2e60(v5);
     }
-    sub_14380c800(v5, 0, 0); return;
+    return sub_14380c800(v5, 0, 0);
 }

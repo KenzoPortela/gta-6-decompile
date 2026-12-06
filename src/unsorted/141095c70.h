@@ -18,8 +18,8 @@ struct s_14005d3e0_0;
 
 void sub_141095c70(struct s_141095c70_0 *a1, struct s_141095c70_1 *a2);
 float sub_141095dc0(void *a1, float a2, uint8_t a3);
-int8_t sub_141095de0(void *a1, struct s_141095de0_1 *a2, void *a3, uint8_t a4);
-int8_t sub_141095ec0(void *a1, struct s_141095ec0_1 *a2, void *a3, uint8_t a4);
+void sub_141095de0(void *a1, struct s_141095de0_1 *a2, void *a3, uint8_t a4);
+void sub_141095ec0(void *a1, struct s_141095ec0_1 *a2, void *a3, uint8_t a4);
 
 #ifdef __cplusplus
 }

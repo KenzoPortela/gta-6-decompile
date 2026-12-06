@@ -13,7 +13,7 @@
 #include "unsorted/145024890.h"
 #include "unsorted/145247960.h"
 
-void sub_140608040(uint64_t a1, struct s_140608040_1 *a2)
+uint64_t sub_140608040(uint64_t a1, struct s_140608040_1 *a2)
 {
     uint8_t v1, v2, v3;
     void *v4;
@@ -33,11 +33,11 @@ void sub_140608040(uint64_t a1, struct s_140608040_1 *a2)
         if (v3 != 1) {
             if (v3 == 4) {
                 v4 = (void *)sub_144e3bfa0(a2);
-                sub_145248740(v4, *(uint32_u *)&g_14999ae44); return;
+                return sub_145248740(v4, *(uint32_u *)&g_14999ae44);
             }
             VCALL(a2, 14)(a2, 0);
             v4 = (void *)sub_144e3bfa0(a2);
-            sub_145248740(v4, *(uint32_u *)&g_14999ae44); return;
+            return sub_145248740(v4, *(uint32_u *)&g_14999ae44);
         }
         v5 = 224;
         ((fn_t)*(uint64_u *)(a2->f0x0_64 + v5))(a2, v5);
@@ -47,7 +47,7 @@ void sub_140608040(uint64_t a1, struct s_140608040_1 *a2)
     }
     VCALL(a2, 14)(a2, 0);
     v4 = (void *)sub_144e3bfa0(a2);
-    sub_145248740(v4, *(uint32_u *)&g_14999ae44); return;
+    return sub_145248740(v4, *(uint32_u *)&g_14999ae44);
 }
 
 void sub_1406080d0(uint32_t a1)

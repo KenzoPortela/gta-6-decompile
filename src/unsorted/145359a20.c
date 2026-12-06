@@ -11,40 +11,41 @@
 
 void sub_145359a20(void)
 {
-    void *v1, *v8;
-    uint32_t v2, v4;
-    struct s_145359a20_33 *v3;
-    uint64_t v5, v6, v7;
+    uint32_t v1, v3, v5;
+    void *v2, *v10;
+    struct s_145359a20_33 *v4;
+    uint64_t v6, v7, v8, v9;
 
     if ((uint8_t)sub_140669740() == 0) {
-        *(uint32_u *)&g_14ab562e0 = *(uint32_u *)&g_14ab562e0 + 1;
+        v1 = atomic_add32((uint64_t)&g_14ab562e0, 1);
         sub_1450f6bb0(&g_14ab56270); return;
     }
-    v1 = *(ptr_u *)&g_14ab56258;
+    v2 = *(ptr_u *)&g_14ab56258;
     *(uint8_t *)&g_1491653f4 = 1;
-    v2 = *(uint32_u *)(sub_145171180() + 88);
-    v3 = (struct s_145359a20_33 *)sub_145171180();
-    if (v2 == 0) {
-        *(uint32_u *)&g_14ab562e0 = *(uint32_u *)&g_14ab562e0 + 1;
+    v3 = *(uint32_u *)(sub_145171180() + 88);
+    v4 = (struct s_145359a20_33 *)sub_145171180();
+    if (v3 == 0) {
+        v1 = atomic_add32((uint64_t)&g_14ab562e0, 1);
         sub_1450f6bb0(&g_14ab56270); return;
     }
-    v4 = v3->f0x60_32;
-    if (v4 == 0) {
-        *(uint32_u *)&g_14ab562e0 = *(uint32_u *)&g_14ab562e0 + 1;
+    v5 = v4->f0x60_32;
+    if (v5 == 0) {
+        v1 = atomic_add32((uint64_t)&g_14ab562e0, 1);
         sub_1450f6bb0(&g_14ab56270); return;
     }
-    v5 = 0;
+    v6 = ((uint64_t)v5 << 2) + ((uint64_t)v5 << 3);
+    v7 = 0;
     do {
-        v6 = 0;
+        v8 = 0;
         do {
-            v7 = *(uint64_u *)(v1 + (v5 << 3)) + v6;
-            *(uint32_u *)v7 = 0xffff7fff;
-            v8 = (void *)(v7 + 4);
-            *(uint8_t *)v8 = *(uint8_t *)v8 & 0xfe;
-            v6 = v6 + 12;
-        } while (((uint64_t)v4 << 2) + ((uint64_t)v4 << 3) != v6);
-        v5 = v5 + 1;
-    } while (v5 != v2);
-    *(uint32_u *)&g_14ab562e0 = *(uint32_u *)&g_14ab562e0 + 1;
+            v9 = *(uint64_u *)(v2 + (v7 << 3)) + v8;
+            *(uint32_u *)v9 = 0xffff7fff;
+            v10 = (void *)(v9 + 4);
+            *(uint8_t *)v10 = *(uint8_t *)v10 & 0xfe;
+            v8 = v8 + 12;
+        } while (v6 != v8);
+        v7 = v7 + 1;
+    } while (v7 != v3);
+    v1 = atomic_add32((uint64_t)&g_14ab562e0, 1);
     sub_1450f6bb0(&g_14ab56270); return;
 }

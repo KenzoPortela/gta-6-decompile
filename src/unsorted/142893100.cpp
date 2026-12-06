@@ -6,9 +6,9 @@
 #include "unsorted/142892fd0.h"
 #include "unsorted/1448683e0.h"
 
-void class_1462fbba0::vf1()
+uint64_t class_1462fbba0::vf1()
 {
-    sub_14243d300(((struct s_140123730_33 *)(((char *)((void *)this)) + 8)));
-    sub_14486c770(((struct s_14486c770_0 *)(((char *)((void *)this)) + 24)));
-    sub_14243fcf0(((struct s_140123730_33 *)(((char *)((void *)this)) + 40))); return;
+    sub_14243d300((void *)this + 8);
+    sub_14486c770((void *)this + 24);
+    return sub_14243fcf0((void *)this + 40);
 }

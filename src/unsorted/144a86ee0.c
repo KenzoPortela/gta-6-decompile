@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/144a86ee0.h"
 #include "unsorted/140004b40.h"
-#include "unsorted/140bec8d0.h"
+#include "unsorted/140c91500.h"
 #include "unsorted/1422d3120.h"
 #include "unsorted/144d9dab0.h"
 #include "unsorted/145b94df0.h"
 
-void sub_144a86ee0(struct s_144a86ee0_0 *a1)
+uint64_t sub_144a86ee0(struct s_144a86ee0_0 *a1)
 {
     struct s_144a86ee0_32 *v1;
     bool v2;
@@ -21,8 +21,8 @@ void sub_144a86ee0(struct s_144a86ee0_0 *a1)
     v1 = (struct s_144a86ee0_32 *)a1->f0x0_64;
     v2 = v1->f0x10_32 != 0;
     local_28 = *(uint128_u *)v1;
-    ((void (*)(FD_ANYARGS))sub_145b94df0)(&local_28, v2,   &v3);
+    sub_145b94df0(&local_28, v2,   &v3);
     *(uint64_u *)a1->f0x8_64 = 0;
     *(uint32_u *)a1->f0x8_64 = v3;
-    sub_144d9dab0(&g_14aad44e0); return;
+    return sub_144d9dab0(&g_14aad44e0);
 }

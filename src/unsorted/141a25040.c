@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141a25040.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140005420.h"
 #include "unsorted/140057650.h"
 #include "unsorted/1400f0e10.h"
@@ -93,7 +93,7 @@ void sub_141a25140(struct s_141a25140_0 *a1, void *a2)
                                 if ((int32_t)v10->f0x1c_32 >= 1) {
                                     *(uint64_u *)v9 = 0;
                                     v11 = *(float_u *)(a1->f0x20_64 + v5 + 20);
-                                    ((uint64_t (*)(FD_ANYARGS))sub_145100b00)(v8,   &v12);
+                                    sub_145100b00(v8,   &v12);
                                     v13 = a1->f0x10_32;
                                     v14 = a1->f0x1c_32;
                                     v15 = v8->f0x38_64;

@@ -25,7 +25,7 @@ int32_t sub_145b6a000(void)
                         sub_144d9c130(v6);
                     }
                 continue_b8:
-                    sub_144d9c130(v4);
+                    sub_144d9c130(v4, 32);
                     v4 = v5;
                 } while (v4 != NULL);
                 v3 = *(uint32_u *)&g_1476d5100;

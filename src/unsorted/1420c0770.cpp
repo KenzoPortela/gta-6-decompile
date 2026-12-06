@@ -9,7 +9,7 @@ void class_1465cee40::vf4()
 {
     struct s_140f400a0_0 *v1;
 
-    v1 = (struct s_140f400a0_0 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
+    v1 = (struct s_140f400a0_0 *)sub_144db7a60(this->f0x10_64);
     if (v1 == NULL) {
         return;
     }

@@ -17,15 +17,15 @@ void sub_1453357c0(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4)
 {
     uint128_t ymm3h;
     struct s_1453357c0_32 *v1;
-    uint64_t v2, v10, v15, v16;
+    uint64_t v2, v9, v11, v15, v18, v19;
     struct s_1453357c0_33 *v3;
     struct s_1453357c0_34 *v4;
     int32_t v5, v6, v8;
-    uint32_t v7, v12;
-    void *v9;
-    struct s_1453357c0_37 *v11;
-    v256_t v13, v14, v17;
-    uint128_t v18, v19;
+    uint32_t v7, v13;
+    void *v10;
+    struct s_1453357c0_37 *v12;
+    v256_t v14, v16, v17, v20;
+    uint128_t v21, v22;
 
     v1 = *(ptr_u *)&g_14ab5cdf8;
     *(uint32_u *)&g_14a9ece70 = 0;
@@ -63,35 +63,38 @@ void sub_1453357c0(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4)
     }
     v7 = *(uint32_u *)&g_14a9ecee4;
     v8 = v6 - 1;
-    v9 = (void *)&g_14a9ece58;
-    v10 = 0;
+    v9 = (uint64_t)(uint32_t)v8 + 3;
+    v10 = (void *)&g_14a9ece58;
+    v11 = 0;
     do {
-        v11 = *(ptr_u *)(*(uint64_u *)(v9 - 8) + 864);
-        if (v11 == NULL) {
-            v12 = 0;
+        v12 = *(ptr_u *)(*(uint64_u *)(v10 - 8) + 864);
+        if (v12 == NULL) {
+            v13 = 0;
         } else {
-            v12 = v11->f0x8_32;
+            v13 = v12->f0x8_32;
         }
-        if (v12 != v7) goto continue_1453358c4;
-        if (v8 > (int32_t)v10) {
-            v13 = concat256_128(ymm3h, a4);
-            v14 = zext256_64(~v10 + (uint32_t)v8);
-            v15 = 0;
+        if (v13 != v7) goto continue_1453358c4;
+        if (v8 > (int32_t)v11) {
+            v14 = concat256_128(ymm3h, a4);
+            v15 = (v9 - v11) & 0xfffffffffffffffc;
+            v16 = zext256_64(~v11 + (uint32_t)v8);
+            v17 = xor256(v_shuffle64x4(v16, v16, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
+            v18 = 0;
             do {
-                v16 = v15 + 4;
-                v17 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v15), zext256_64(v15), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), xor256(v_shuffle64x4(v14, v14, 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000))), v_eq32x8(v13, v13));
-                __unknown("unlifted vpmaskmovq mem=read",   v9,   trunc128_256(v17),   extract128_256(v17, 128),   &v18,   &v19);
-                __unknown("unlifted vpmaskmovq mem=rw",   v9,   trunc128_256(v17),   v19,   extract128_256(v17, 128),   v18);
-                v15 = v16;
-                v9 = v9 + 32;
-            } while ((((uint64_t)(uint32_t)v8 + 3 - v10) & 0xfffffffffffffffc) != v15);
+                v19 = v18 + 4;
+                v20 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v18), zext256_64(v18), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v17), v_eq32x8(v14, v14));
+                __unknown("unlifted vpmaskmovq mem=read",   v10,   trunc128_256(v20),   extract128_256(v20, 128),   &v21,   &v22);
+                __unknown("unlifted vpmaskmovq mem=rw",   v10,   trunc128_256(v20),   v22,   extract128_256(v20, 128),   v21);
+                v18 = v19;
+                v10 = v10 + 32;
+            } while (v15 != v18);
         }
         *(uint32_u *)&g_14a9ece70 = v8;
         return;
     continue_1453358c4:
-        v10 = v10 + 1;
-        v9 = v9 + 8;
-    } while ((uint32_t)v6 != v10);
+        v11 = v11 + 1;
+        v10 = v10 + 8;
+    } while ((uint32_t)v6 != v11);
     return;
 }
 

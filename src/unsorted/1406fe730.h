@@ -35,11 +35,11 @@ struct class_1466315c0;
 struct s_1406fe800_0;
 struct s_1406fe930_0;
 
-void sub_1406fe730(struct s_1406fe730_0 *a1, uint64_t a2, void *a3);
-void sub_1406fe750(struct s_1406fe750_0 *a1, uint64_t a2, void *a3);
+uint64_t sub_1406fe730(struct s_1406fe730_0 *a1, uint64_t a2, void *a3);
+uint64_t sub_1406fe750(struct s_1406fe750_0 *a1, uint64_t a2, void *a3);
 uint64_t sub_1406fe770(struct s_1406fe770_0 *a1, uint32_t a2, uint64_t a3, uint64_t a4);
-void sub_1406fe800(struct s_1406fe800_0 *a1, void *a2);
-void sub_1406fe930(struct s_1406fe930_0 *a1, void *a2);
+void *sub_1406fe800(struct s_1406fe800_0 *a1, void *a2);
+void *sub_1406fe930(struct s_1406fe930_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

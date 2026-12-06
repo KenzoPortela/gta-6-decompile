@@ -3,8 +3,11 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_144fd9d80_16 s_1401ebae0_34
 
-void sub_1427d1130(void);
+struct s_1401ebae0_34;
+
+struct s_144fd9d80_16 *sub_1427d1130(void);
 
 #ifdef __cplusplus
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14001b230.h"
 
-void sub_14001b230(void *a1, uint64_t a2, uint32_t a3)
+uint64_t sub_14001b230(void *a1, uint64_t a2, uint32_t a3)
 {
     uint8_t local_38[20];
 
@@ -11,5 +11,5 @@ void sub_14001b230(void *a1, uint64_t a2, uint32_t a3)
     *(uint32_u *)&local_38[16] = a3;
     VCALL(a1, 37)(a1);
     VCALL(a1, 31)(a1, local_38, a2);
-    return;
+    return a2;
 }

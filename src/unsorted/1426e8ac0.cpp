@@ -13,7 +13,7 @@ struct class_146211d70 *class_146211d70::vf1()
     v1 = (struct class_146211d70 *)sub_140871a00();
     if (v1 != NULL) {
         local_c = this->f0xa0_32;
-        ((struct class_146211d70 *)(v1))->ctor(&local_c, ((struct s_145cc72f0_2 *)(((char *)((void *)this)) + 168)));
+        ((struct class_146211d70 *)(v1))->ctor(&local_c, (void *)this + 168);
     }
     return v1;
 }

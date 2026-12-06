@@ -33,7 +33,7 @@ int8_t sub_145e89250(struct s_145e89250_0 *a1, uint8_t a2, uint8_t a3)
         return !(0.0f >= a1->f0x68_f32);
     }
     if (a2 == 0) {
-        ((void (*)(FD_ANYARGS))sub_144e40a00)(sub_1450bb780(v1), &local_38,   &v2);
+        sub_144e40a00(sub_1450bb780(v1), &local_38,   &v2);
     } else {
         v3 = a1->f0x30_8;
         v2 = (struct s_145e89250_32 *)sub_144dd12a0(v3, v1, &local_3c);

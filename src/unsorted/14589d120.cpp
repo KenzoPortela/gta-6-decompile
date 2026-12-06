@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14589d120.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1411cf130.h"
 #include "unsorted/141baef90.h"
 #include "unsorted/141fbd330.h"
@@ -19,28 +19,28 @@ void class_146313df0::vf26()
     ((struct class_1463127c0 *)((struct class_1463127c0 *)this))->vf26();
     v1 = this->f0x228_64;
     if (v1 != 0) {
-        v2 = sub_1411cf2c0(((struct s_14050c330_0 *)(this)), ((void *)(this->f0x220_64)), v1);
-        sub_141baef90(((struct s_141baef90_0 *)(((char *)((void *)this)) + 512)), ((void *)(v2 == 0 ? v2 : v2 + 216)));
+        v2 = sub_1411cf2c0(this, this->f0x220_64, v1);
+        sub_141baef90((void *)this + 512, v2 == 0 ? v2 : v2 + 216);
         v3 = (struct s_14589d120_32 *)this->f0x208_64;
         if (v3 != NULL) {
-            v4 = ((uint64_t)(sub_14589d220(((void *)(v3->f0x8_64)))));
+            v4 = sub_14589d220(v3->f0x8_64);
             v5 = (void *)(v4 + ((uint64_t)((uint32_t)this->f0x1d0_8 ^ 1) << 2));
-            *(uint32_u *)(((char *)(v5)) + 88) = 0;
-            *(uint32_u *)(((char *)(v5)) + 96) = 0;
-            *(uint32_u *)(((char *)(v5)) + 80) = this->f0x1d8_32;
+            *(uint32_u *)(v5 + 88) = 0;
+            *(uint32_u *)(v5 + 96) = 0;
+            *(uint32_u *)(v5 + 80) = this->f0x1d8_32;
         }
     }
     v6 = this->f0x300_64;
     if (v6 != 0) {
-        v7 = sub_1411cf2c0(((struct s_14050c330_0 *)(this)), ((void *)(this->f0x2f8_64)), v6);
-        sub_141baef90(((struct s_141baef90_0 *)(((char *)((void *)this)) + 528)), ((void *)(v7 == 0 ? v7 : v7 + 216)));
+        v7 = sub_1411cf2c0(this, this->f0x2f8_64, v6);
+        sub_141baef90((void *)this + 528, v7 == 0 ? v7 : v7 + 216);
         v8 = (struct s_14589d120_33 *)this->f0x218_64;
         if (v8 != NULL) {
-            v9 = ((uint64_t)(sub_14589d220(((void *)(v8->f0x8_64)))));
+            v9 = sub_14589d220(v8->f0x8_64);
             v10 = (void *)(v9 + ((uint64_t)this->f0x1d0_8 << 2));
-            *(uint32_u *)(((char *)(v10)) + 88) = 0;
-            *(uint32_u *)(((char *)(v10)) + 96) = 1;
-            *(uint32_u *)(((char *)(v10)) + 72) = this->f0x1dc_32;
+            *(uint32_u *)(v10 + 88) = 0;
+            *(uint32_u *)(v10 + 96) = 1;
+            *(uint32_u *)(v10 + 72) = this->f0x1dc_32;
         }
     }
     return;

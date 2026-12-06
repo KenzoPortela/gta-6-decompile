@@ -19,7 +19,7 @@ _Static_assert(sizeof(struct class_14663e440_vtbl) == 8, "");
     uint8_t _pad_0x28[8]; \
     uint8_t f0x30_8; \
     uint8_t _pad_0x31[7]; \
-    uint64_t f0x38_64;  \
+    union { uint64_t f0x38_64; struct class_146635ac0 *f0x38_p; }; \
     uint64_t f0x40_64;  \
     uint64_t f0x48_64; \
     uint64_t f0x50_64;
@@ -59,6 +59,7 @@ _Static_assert(sizeof(struct s_1419938f0_35) == 104, "");
 struct class_146635ac0;
 struct class_146635af0;
 struct class_146636ac0;
+struct class_14663e440;
 #define s_1419938e0_0 class_14663d2d0
 struct class_14663d2d0;
 #define s_1419938f0_0 class_14663d2d0
@@ -71,7 +72,7 @@ extern const uint8_t g_14663e440[];
 
 void sub_1419938e0(struct s_1419938e0_0 *a1);
 void sub_1419938f0(struct s_1419938f0_0 *a1, uint32_t a2);
-void class_14663e450__vf6(uint64_t a1, void *a2, uint64_t a3, uint8_t a4);
+struct class_14663e440 *class_14663e450__vf6(uint64_t a1, void *a2, uint64_t a3, uint8_t a4);
 void sub_141993b30(struct class_146635ac0 *a1);
 
 #ifdef __cplusplus

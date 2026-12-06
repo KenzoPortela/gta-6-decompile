@@ -36,7 +36,7 @@ int32_t sub_141339c20(struct s_141339c20_0 *a1, uint32_t a2, uint32_t a3)
     sub_140240750(v1, &local_30, a2, 1, 0);
     v3 = (void *)local_30;
     if (v3 != NULL) {
-        v2 = ((uint64_t)&local_30 & 0xffffffffffffff00) | (uint8_t)((uint32_t)VCALL(v3, 6)(v3)   == a3);
+        v2 = ((uint64_t)&local_30 & 0xffffffffffffff00) | (uint8_t)(((uint32_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3)   == a3);
         sub_144eda530(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);
         return v2;
     }

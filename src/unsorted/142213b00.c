@@ -7,13 +7,10 @@
 #include "unsorted/142213a50.h"
 #include "unsorted/1455db8cc.h"
 
-uint64_t sub_142213b00(struct s_142213b00_0 *a1)
+void sub_142213b00(struct s_142213b00_0 *a1)
 {
-    uint64_t v1;
-
-    v1 = a1->f0x18_64;
-    a1->f0x18_64 = 0;
-    return v1;
+    (void)(atomic_xchg64((uint64_t)&a1->f0x18_64, 0));
+    return;
 }
 
 uint64_t sub_142213b10(struct s_142213b10_0 *a1, uint64_t a2)

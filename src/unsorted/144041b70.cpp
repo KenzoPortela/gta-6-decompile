@@ -5,8 +5,10 @@
 #include "unsorted/14011f640.h"
 #include "unsorted/140151c40.h"
 #include "unsorted/140180fe0.h"
+#include "unsorted/14047c8a0.h"
 #include "unsorted/140d7c210.h"
 #include "unsorted/1413a7e30.h"
+#include "unsorted/1414a6630.h"
 #include "unsorted/144041a40.h"
 #include "unsorted/14501f4a0.h"
 #include "unsorted/14503d800.h"
@@ -16,12 +18,12 @@
 
 struct class_14658db40 *class_14658db40::vf0(uint32_t a2)
 {
-    void *v1;
+    struct class_14663bde0 *v1;
 
     ((struct class_146597c00 *)((struct class_146597c00 *)this))->ctor();
     if (a2 != 0) {
         v1 = *(ptr_u *)&g_14abcc310;
-        VCALL(v1, 12)(v1, this);
+        v1->vt->vf12__purecall(v1, this);
     }
     return this;
 }
@@ -45,22 +47,22 @@ void *sub_144041bc0(struct s_144041bc0_0 *a1, void *a2)
 
 int8_t class_14658db40::vf3()
 {
-    uint64_t v1;
+    struct s_1414a6630_2 *v1;
     uint32_t v2;
     uint8_t local_46[14];
     uint128_t local_38;
 
-    sub_14501f4a0(((struct s_1403441f0_0 *)(local_46)), 20, (uint16_t)this->f0x34_32, (uint16_t)this->f0x38_32, 1, 0, 255, 1, 1);
+    sub_14501f4a0(local_46, 20, (uint16_t)this->f0x34_32, (uint16_t)this->f0x38_32, 1, 0, 255, 1, 1);
     local_38 = 0;
-    v1 = ((uint64_t)(sub_145707ad0(0, ((struct s_14047c8a0_0 *)(this->f0x48_64)), ((struct s_140164db0_1 *)(local_46)), ((uint64_t)(&local_38)), 1, 0, 0, 0)));
-    this->f0x48_64 = v1;
-    if (v1 == 0) {
+    v1 = (struct s_1414a6630_2 *)sub_145707ad0(0, this->f0x48_64, local_46, &local_38, 1, 0, 0, 0);
+    this->f0x48_64 = (uint64_t)v1;
+    if (v1 == NULL) {
         v2 = 1;
     } else {
         v2 = 2;
     }
     this->f0x30_32 = v2;
-    return v1 != 0;
+    return v1 != NULL;
 }
 
 void class_146597c00::ctor()
@@ -72,14 +74,14 @@ void class_146597c00::ctor()
     struct s_14503e5c0_0 *v5;
     uint64_t local_a0;
 
-    this->vt = ((struct class_146597c00_vtbl *)((void *)&g_14658db40));
+    this->vt = (void *)&g_14658db40;
     v1 = (struct s_144041c80_32 *)this->f0x28_64;
     if (v1 == NULL) {
         v2 = NULL;
     } else {
         v2 = (struct s_1413a80d0_0 *)v1->f0x10_64;
     }
-    sub_144041d40(((struct s_144041d40_0 *)(&local_a0)), this);
+    sub_144041d40(&local_a0, this);
     sub_1413a80d0(v2, &local_a0);
     v3 = (struct class_146197d60 *)this->f0x48_64;
     if (v3 != NULL) {
@@ -90,7 +92,7 @@ void class_146597c00::ctor()
     if (v4 != NULL) {
         VCALL(v4, 2)(v4);
     }
-    this->vt = ((struct class_146597c00_vtbl *)((void *)&g_146597c00));
+    this->vt = (void *)&g_146597c00;
     v5 = (struct s_14503e5c0_0 *)this->f0x40_64;
     if (v5 != NULL) {
         sub_14503e5c0(v5);

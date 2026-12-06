@@ -21,7 +21,7 @@ struct s_1425f6240_0;
 
 extern const uint8_t g_14674fc30[];
 
-uint64_t sub_1425f6240(struct s_1425f6240_0 *a1);
+void sub_1425f6240(struct s_1425f6240_0 *a1);
 
 #ifdef __cplusplus
 }

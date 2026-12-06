@@ -28,7 +28,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145ef7d50.h"
 
-void sub_14333edb0(struct s_14333edb0_0 *a1, void *a2)
+uint64_t sub_14333edb0(struct s_14333edb0_0 *a1, void *a2)
 {
     uint64_t v1;
     uint32_t v2, v5, v6;
@@ -51,11 +51,10 @@ void sub_14333edb0(struct s_14333edb0_0 *a1, void *a2)
             v3 = (struct s_14333ee30_3 *)(v5 * v4->f0x8_32 + v4->f0x0_64);
         }
     }
-    sub_14333ee30(*(uint64_u *)a2, a1->f0x0_32, a1->f0x4_32, v3, v1);
-    return;
+    return sub_14333ee30(*(uint64_u *)a2, a1->f0x0_32, a1->f0x4_32, v3, v1);
 }
 
-void sub_14333ee30(struct s_14333ee30_0 *a1, uint32_t a2, int32_t a3, struct s_14333ee30_3 *a4, uint64_t a5)
+uint64_t sub_14333ee30(struct s_14333ee30_0 *a1, uint32_t a2, int32_t a3, struct s_14333ee30_3 *a4, uint64_t a5)
 {
     struct s_14333ee30_33 *v1;
     uint64_t v2, v5, v14, v22, v23, v24, v25, v27;
@@ -114,13 +113,14 @@ void sub_14333ee30(struct s_14333ee30_0 *a1, uint32_t a2, int32_t a3, struct s_1
     }
     v12 = (struct s_14333ee30_36 *)a1->f0x130_64;
     if (v12 == NULL) {
-        return;
+        return (uint64_t)v12;
     }
     if (v12->f0x30_8 != 3) {
-        return;
+        return (uint64_t)v12;
     }
-    if ((uint8_t)sub_144da28f0(v12->f0x9c_32) == 0) {
-        return;
+    v12 = (struct s_14333ee30_36 *)sub_144da28f0(v12->f0x9c_32);
+    if ((uint8_t)(uint64_t)v12 == 0) {
+        return (uint64_t)v12;
     }
     *(uint32_u *)local_230 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
@@ -189,6 +189,6 @@ void sub_14333ee30(struct s_14333ee30_0 *a1, uint32_t a2, int32_t a3, struct s_1
         }
     }
     v27 = VCALL(v1, 13)(v1);
-    sub_143332500((uint32_t)v27, v15, v25, a4);
-    return;
+    v12 = (struct s_14333ee30_36 *)sub_143332500((uint32_t)v27, v15, v25, a4);
+    return (uint64_t)v12;
 }

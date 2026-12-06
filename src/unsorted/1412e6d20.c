@@ -139,7 +139,7 @@ void sub_1412e7160(struct s_1412e7160_0 *a1, void *a2, void *a3)
     v3 = *(uint128_t *)(v1 + 80);
     v4 = *(uint128_t *)(v1 + 96);
     *(uint128_t *)a2 = 0;
-    if ((uint8_t)VCALL(v1, 81)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 81))(v1)   == 0) {
         return;
     }
     if (a1->f0x34_32 == 0) {
@@ -218,7 +218,7 @@ void sub_1412e7380(struct s_1412e7380_0 *a1, struct s_1412e7380_1 *a2, uint8_t a
     v6 = as_f32(rsqrtss(as_u32(v5)));
     v7 = f32_fma(f32_fma(v6 * v6 * v5, -0.5f, 0.5f), v6, v6);
     v8 = ((fn_t)v1)(a2->f0x8_32, insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v5), 0, 32) & insert128(0xbf000000, as_u32(v7 * v5), 0, 32), 1.1754944e-38f, insert128(0xbf000000, as_u32(v7), 0, 32));
-    if ((uint32_t)VCALL(a1, 8)(a1)   == 11) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 8))(a1)   == 11) {
         v8 = v8 ^ u128(0x8000000080000000, 0x8000000080000000);
     }
     v9 = (void *)a1 + 112;

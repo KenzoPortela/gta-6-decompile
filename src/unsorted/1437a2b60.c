@@ -6,22 +6,25 @@
 int8_t sub_1437a2b60(struct s_1437a2b60_0 *a1, uint32_t a2)
 {
     int32_t v1;
-    uint64_t v2;
-    uint32_t v3;
+    uint64_t v2, v3;
+    uint32_t v4;
+    bool v5;
 
     v1 = a1->f0x190_32;
     if (v1 == 0) {
         return 1;
     }
-    v2 = 0;
+    v2 = ((int64_t)v1 << 2) - 4;
+    v3 = 0;
     for (;;) {
-        v3 = *(uint32_u *)((void *)a1 + v2 + 388);
-        if (v3 == a2) break;
-        if ((uint64_t)(((int64_t)v1 << 2) - 4) != v2) {
-            v2 = v2 + 4;
+        v4 = *(uint32_u *)((void *)a1 + v3 + 388);
+        v5 = v4 != a2;
+        if (v4 == a2) break;
+        if (v2 != v3) {
+            v3 = v3 + 4;
         } else {
             break;
         }
     }
-    return v3 != a2;
+    return v5;
 }

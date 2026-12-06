@@ -102,7 +102,7 @@ void sub_1450f6d40(struct s_1450f6d40_0 *a1, struct s_1450f6d40_1 *a2, uint32_t 
                             sub_1455db994();
                             v15 = v8->f0x12ea_16;
                             v16 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                            v8->f0x12ea_16 = v15 + 1;
+                            v8->f0x12ea_16 = (uint32_t)v15 + 1;
                             if (v16->f0x8_8 != 0) {
                                 v17 = v15;
                             } else {

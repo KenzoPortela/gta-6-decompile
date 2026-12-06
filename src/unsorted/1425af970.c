@@ -17,7 +17,7 @@ void sub_1425af970(uint8_t a1)
         if (v1 == NULL) {
             return;
         }
-        if ((uint8_t)VCALL(v1, 4)(v1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 4))(v1)   == 0) {
             return;
         }
         v2 = 12;
@@ -27,7 +27,7 @@ void sub_1425af970(uint8_t a1)
         if (v3 == NULL) {
             return;
         }
-        if ((uint8_t)VCALL(v3, 4)(v3)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 4))(v3)   == 0) {
             return;
         }
         v2 = 0;

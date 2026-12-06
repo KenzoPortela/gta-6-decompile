@@ -8,11 +8,11 @@
 #include "unsorted/1450e52e0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1407d3200(struct s_1407d3200_0 *a1, struct s_1407d3280_2 *a2)
+void *sub_1407d3200(struct s_1407d3200_0 *a1, struct s_1407d3280_2 *a2)
 {
     struct s_1407d3200_33 *v1;
     uint8_t v2, v5;
-    void *v3, *v4;
+    void *v3, *v4, *v6;
 
     v1 = (struct s_1407d3200_33 *)a1->f0x8_64;
     sub_1407d3280(67, 0, a2);
@@ -26,8 +26,9 @@ void sub_1407d3200(struct s_1407d3200_0 *a1, struct s_1407d3280_2 *a2)
     v4 = v3 + 0x12742;
     v5 = *(uint8_t *)v4;
     *(uint8_t *)v4 = v2;
-    *(uint8_t *)a1->f0x0_64 = v5;
-    return;
+    v6 = (void *)a1->f0x0_64;
+    *(uint8_t *)v6 = v5;
+    return v6;
 }
 
 void sub_1407d3280(uint32_t a1, uint32_t a2, struct s_1407d3280_2 *a3)

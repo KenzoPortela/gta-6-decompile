@@ -50,9 +50,9 @@ int32_t sub_14517d920(struct s_14517d920_0 *a1)
 {
     uint64_t rsi;
     uint32_t v1, v2, v3;
-    void *v4;
-    uint64_t v5;
-    struct s_14517d920_33 *v6;
+    void *v4, *v5;
+    uint64_t v6, v7;
+    struct s_14517d920_33 *v8;
 
     if (a1->f0x161_8 != 1) {
         return 0;
@@ -71,11 +71,13 @@ int32_t sub_14517d920(struct s_14517d920_0 *a1)
         return v2;
     }
     v4 = (void *)a1->f0x50_64;
-    v5 = 0;
+    v5 = (void *)a1 + 64;
+    v6 = (uint64_t)v3 << 4;
+    v7 = 0;
     do {
-        v6 = *(ptr_u *)(v4 + v5 + 8);
-        sub_1402ad290(v6->f0x24_32, v6->f0x28_64, (void *)a1 + 64);
-        v5 = v5 + 16;
-    } while ((uint64_t)v3 << 4 != v5);
+        v8 = *(ptr_u *)(v4 + v7 + 8);
+        sub_1402ad290(v8->f0x24_32, v8->f0x28_64, v5);
+        v7 = v7 + 16;
+    } while (v6 != v7);
     return v2;
 }

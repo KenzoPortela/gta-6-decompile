@@ -83,7 +83,7 @@ struct s_140005030_32;
 struct s_140001550_33;
 
 void sub_142a1dfc0(uint32_t a1, uint64_t a2, uint64_t a3);
-uint64_t sub_142a1e8c0(struct s_142a1e8c0_0 *a1, void *a2);
+void sub_142a1e8c0(struct s_142a1e8c0_0 *a1, void *a2);
 void sub_142a1ef10(struct s_142a1ef10_0 *a1, uint8_t a2, struct s_142a1ef10_2 *a3);
 void sub_142a1f2a0(uint32_t a1);
 void sub_142a1f2f0(uint64_t a1, uint64_t a2);

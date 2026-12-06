@@ -21,7 +21,7 @@ struct class_146245740 *class_146245740::ctor(uint32_t a2, uint32_t a3)
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
     this->f0xa4_32 = 0;
     this->f0x10_32 = 635;
-    this->vt = ((struct class_146245740_vtbl *)((void *)&g_146245740));
+    this->vt = (void *)&g_146245740;
     this->f0xa8_32 = a2;
     this->f0xac_32 = a3;
     return this;

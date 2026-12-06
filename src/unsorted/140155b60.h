@@ -11,7 +11,7 @@ struct s_140151590_0;
 
 extern uint64_t g_1499aaf60;
 
-void sub_140155b60(struct s_140155b60_0 *a1, uint32_t a2, void *a3);
+uint64_t sub_140155b60(struct s_140155b60_0 *a1, uint32_t a2, void *a3);
 void sub_140155cc0(void *a1);
 
 #ifdef __cplusplus

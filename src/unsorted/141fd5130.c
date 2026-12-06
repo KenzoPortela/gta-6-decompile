@@ -21,7 +21,7 @@ int32_t sub_141fd5130(struct s_141fd5130_0 *a1)
     v3 = (uint64_t)((uint32_t)*(uint8_t *)&g_149099b10 << 1) * 3;
     v4 = 0;
     for (;;) {
-        if (*(uint8_t *)((void *)a1 + v4 + 864) != 1) goto continue_141fd518f;
+        if (*(uint8_t *)((void *)a1 + v4 + 864) != 1) goto continue_b5;
         v5 = sub_144d9fa40(*(uint32_u *)(*(uint64_u *)((void *)a1 + (v4 << 3) + 56) + 156));
         v6 = (void *)(v5 + v3);
         v7 = *(uint8_t *)(v6 + 24);
@@ -53,7 +53,7 @@ int32_t sub_141fd5130(struct s_141fd5130_0 *a1)
             v9 = v7;
         }
         if (*(uint64_u *)(v5 + ((uint64_t)v9 << 3) + 160) == 0) break;
-    continue_141fd518f:
+    continue_b5:
         v4 = v4 + 1;
         if (v4 >= v1) {
             return v2;

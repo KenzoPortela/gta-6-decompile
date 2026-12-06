@@ -7,8 +7,7 @@ void sub_1406c01b0(uint64_t a1, struct s_1406c01b0_1 *a2)
 {
     uint32_t v1;
 
-    v1 = a2->f0x10_32;
-    a2->f0x10_32 = v1 - 1;
+    v1 = atomic_add32((uint64_t)&a2->f0x10_32, 0xffffffff);
     if (v1 != 1) {
         return;
     }

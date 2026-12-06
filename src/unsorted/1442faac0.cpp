@@ -15,14 +15,14 @@ uint64_t class_1465c9f20::vf1(struct s_14004dc20_0 *a2)
     uint64_t v2, v3;
     struct s_1401d89d0_1 *v4;
 
-    v1 = *(uint32_u *)(((char *)(sub_144e6ea00(a2, 0))) + 156);
-    v2 = ((uint64_t)(sub_1451cada0(v1)));
+    v1 = *(uint32_u *)(sub_144e6ea00(a2, 0) + 156);
+    v2 = sub_1451cada0(v1);
     if (v2 != 0) {
-        v3 = sub_140087ad0(((struct s_140407090_0 *)(v2 + 5136)), this->f0x8_32);
+        v3 = sub_140087ad0(v2 + 5136, this->f0x8_32);
         if (v3 != 0) {
-            v4 = ((struct s_1400016d0_33 *)(*(ptr_u *)v3));
+            v4 = *(ptr_u *)v3;
             if (v4 != NULL) {
-                return ((uint64_t)(sub_1401d89d0(((struct s_1401eb240_34 *)(v3 + 128)), v4)));
+                return sub_1401d89d0(v3 + 128, v4);
             }
         }
     }

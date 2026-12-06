@@ -53,7 +53,7 @@ void sub_142099c20(uint64_t a1, uint64_t a2)
                 *(uint64_u *)(g_1498ca61c + v1) = 0xffffffff;
                 v1 = v1 + 32;
             } while (v1 != 1884);
-            sub_1455db934(&g_1498cad60);
+            sub_1455db934(&g_1498cad60, 0, 255);
         }
     }
     *(uint64_u *)local_58 = 54;

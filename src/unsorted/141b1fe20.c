@@ -21,11 +21,11 @@ void sub_141b1fe20(struct s_141b1fe20_0 *a1)
     struct s_141b1fe20_34 *v5;
     struct s_141b1fe20_36 *v8;
     struct s_141b1fe20_37 *v9;
-    void *v11, *v12, *v15, *v17;
+    void *v11, *v12, *v15, *v18;
     struct s_141b1fe20_38 *v13;
-    uint64_t v16;
-    struct s_141b1fe20_39 *v18;
-    struct s_14049c360_0 *v19;
+    uint64_t v16, v17;
+    struct s_141b1fe20_39 *v19;
+    struct s_14049c360_0 *v20;
     uint64_t local_60;
 
     if ((a1->f0x40a_8 & 8) == 0) {
@@ -36,12 +36,10 @@ void sub_141b1fe20(struct s_141b1fe20_0 *a1)
         v1->f0x0_64 = 0;
         v2 = (struct s_141b1fe20_33 *)v1->f0x10_64;
         if (v2 != NULL) {
-            v3 = v2->f0x8_32;
-            v2->f0x8_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v2->f0x8_32, 0xffffffff);
             if (v3 == 1) {
                 VCALL(v2, 1)(v2);
-                v4 = v2->f0xc_32;
-                v2->f0xc_32 = v4 - 1;
+                v4 = atomic_add32((uint64_t)&v2->f0xc_32, 0xffffffff);
                 if (v4 == 1) {
                     VCALL(v2, 2)(v2);
                 }
@@ -50,12 +48,10 @@ void sub_141b1fe20(struct s_141b1fe20_0 *a1)
         *(uint128_u *)((void *)v1 + 8) = 0;
         v5 = (struct s_141b1fe20_34 *)a1->f0x170_64;
         if (v5 != NULL) {
-            v6 = v5->f0x8_32;
-            v5->f0x8_32 = v6 - 1;
+            v6 = atomic_add32((uint64_t)&v5->f0x8_32, 0xffffffff);
             if (v6 == 1) {
                 VCALL(v5, 1)(v5);
-                v7 = v5->f0xc_32;
-                v5->f0xc_32 = v7 - 1;
+                v7 = atomic_add32((uint64_t)&v5->f0xc_32, 0xffffffff);
                 if (v7 == 1) {
                     VCALL(v5, 2)(v5);
                 }
@@ -80,20 +76,21 @@ void sub_141b1fe20(struct s_141b1fe20_0 *a1)
                     v14 = v13->f0xc_32;
                     if (v14 == 0) goto continue_b21;
                     v15 = (void *)v13->f0x10_64;
-                    v16 = 0;
+                    v16 = (uint64_t)v14 << 3;
+                    v17 = 0;
                     do {
-                        v17 = *(ptr_u *)(v15 + v16);
-                        if (v17 == NULL) goto continue_b20;
-                        if ((uint8_t)VCALL(v17, 0)(v17, 0x74593e97)   != 0) {
-                            v18 = (struct s_141b1fe20_39 *)sub_144f97130(48);
-                            sub_140805b00(v18);
-                            v18->f0x0_32 = a1->f0x3d8_32;
-                            sub_1403c7d20(v17, v18, 0, 0);
+                        v18 = *(ptr_u *)(v15 + v17);
+                        if (v18 == NULL) goto continue_b20;
+                        if (((uint8_t (*)(FD_ANYARGS))VCALL(v18, 0))(v18, 0x74593e97)   != 0) {
+                            v19 = (struct s_141b1fe20_39 *)sub_144f97130(48);
+                            sub_140805b00(v19);
+                            v19->f0x0_32 = a1->f0x3d8_32;
+                            sub_1403c7d20(v18, v19, 0, 0);
                             goto L_b25;
                         }
                     continue_b20:
-                        v16 = v16 + 8;
-                    } while ((uint64_t)v14 << 3 != v16);
+                        v17 = v17 + 8;
+                    } while (v16 != v17);
                 continue_b21:
                     v13 = (struct s_141b1fe20_38 *)v13->f0x28_64;
                 } while (v13 != NULL);
@@ -102,9 +99,9 @@ void sub_141b1fe20(struct s_141b1fe20_0 *a1)
         }
     }
 L_b25:
-    v19 = (struct s_14049c360_0 *)v8->f0x6e68_64;
-    if (v19 != NULL) {
-        sub_14049c360(v19, 0xbaaf8734);
+    v20 = (struct s_14049c360_0 *)v8->f0x6e68_64;
+    if (v20 != NULL) {
+        sub_14049c360(v20, 0xbaaf8734);
         a1->f0x40a_8 = a1->f0x40a_8 & 0xf7;
     }
     return;

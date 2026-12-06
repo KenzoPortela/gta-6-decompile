@@ -78,7 +78,7 @@ int8_t sub_144a1e420(struct s_144a1e420_0 *a1, uint32_t a2, void *a3)
     if (v1 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(a1, 81)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 81))(a1)   == 0) {
         return 0;
     }
     sub_14006e840(VCALL(a1, 21)(a1), local_50, a2);

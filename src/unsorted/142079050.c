@@ -16,7 +16,7 @@ int32_t sub_142079050(void *a1)
 
     v1 = *(ptr_u *)&g_149e576c8;
     v2 = (uint32_t)(((uint64_t)a1 - v1->f0x0_64) / v1->f0x8_32) + 1;
-    if (sub_144f1f810(v2) == 0) {
+    if (sub_144f1f810(v2, __noarg)   == 0) {
         return v2;
     }
     sub_144e523e0(&local_30, v2);

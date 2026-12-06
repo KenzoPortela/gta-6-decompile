@@ -91,7 +91,7 @@ void sub_14193cc90(void)
     return;
 }
 
-uint64_t sub_14193cf00(uint64_t a1, uint16_t a2)
+void sub_14193cf00(uint64_t a1, uint16_t a2)
 {
     uint64_t v1, v2;
 
@@ -100,5 +100,5 @@ uint64_t sub_14193cf00(uint64_t a1, uint16_t a2)
     *(uint64_u *)(g_147bbc050 + (v1 << 3)) = 0;
     *(uint32_u *)(g_147bbbc48 + v2) = 0;
     *(uint32_u *)(g_147bbc858 + v2) = 0;
-    return (uint64_t)&g_147bbc850;
+    return;
 }

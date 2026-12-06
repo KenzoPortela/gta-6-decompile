@@ -23,7 +23,7 @@ struct s_1427eaa50_1;
 
 extern uint32_t g_146916fc0;
 
-void class_1462ecb40__vf2(uint64_t a1, void *a2);
+void *class_1462ecb40__vf2(uint64_t a1, void *a2);
 void sub_1427eaae0(struct class_1462ecb40 *a1);
 void sub_1427eab20(struct class_1462ecb40 *a1);
 void sub_1427eab60(struct class_1462ecb40 *a1);

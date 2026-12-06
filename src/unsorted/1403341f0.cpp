@@ -18,7 +18,7 @@
 #include "unsorted/1451f0a90.h"
 #include "unsorted/145336410.h"
 
-void class_14667ad00::vf9(void *a2, void *a3, uint32_t a4)
+void *class_14667ad00::vf9(void *a2, void *a3, uint32_t a4)
 {
     uint128_t xmm3;
     v256_t v1, v2;
@@ -97,8 +97,7 @@ void class_14667ad00::vf9(void *a2, void *a3, uint32_t a4)
             sub_145336810(((struct s_140233fd0_0 *)(v12)));
         }
     }
-    sub_1451ee910(this);
-    return;
+    return (void *)sub_1451ee910(this);
 }
 
 void sub_1403344a0(struct s_1403344a0_0 *a1, void *a2, uint64_t a3)

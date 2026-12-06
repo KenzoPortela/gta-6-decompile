@@ -33,7 +33,7 @@ void sub_142107af0(struct class_146657060 *a1)
         if ((v3 & 0x1e) == 8) {
             v4 = (struct s_142107af0_33 *)sub_1450f21c0(v1->f0x9c_32);
             if (v4 == NULL) goto continue_b3;
-            if ((uint8_t)sub_144ead4e0(v4->f0x8_64, ((void *)(v4->f0x28_64))) != 0) {
+            if ((uint8_t)sub_144ead4e0(v4->f0x8_64, v4->f0x28_64) != 0) {
                 sub_145b7e4e0(a1, v1);
             }
         } else {

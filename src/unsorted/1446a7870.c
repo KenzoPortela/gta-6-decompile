@@ -6,7 +6,7 @@
 #include "unsorted/142e81eb0.h"
 #include "unsorted/144fd51c0.h"
 
-void sub_1446a7870(uint64_t a1, struct s_1446a7870_1 *a2)
+int32_t sub_1446a7870(uint64_t a1, struct s_1446a7870_1 *a2)
 {
     uint32_t v1, v3, v4;
     struct s_1446a7870_32 *v2;
@@ -15,8 +15,10 @@ void sub_1446a7870(uint64_t a1, struct s_1446a7870_1 *a2)
     if (v1 != 0x1ffff) {
         v2 = *(ptr_u *)&g_14abb6918;
         v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
-        if ((~v3 & v2->f0x30_32) == 0 && (v3 & 0x7fe0000) == (v1 & 0xfffe0000) && v2->f0x0_64 != 0) {
-            sub_142e84370(a2);
+        if ((~v3 & v2->f0x30_32) == 0) {
+            if ((v3 & 0x7fe0000) == (v1 & 0xfffe0000) && v2->f0x0_64 != 0) {
+                sub_142e84370(a2);
+            }
         }
     }
     v4 = (uint32_t)sub_144fd53c0() + 5000;
@@ -25,5 +27,5 @@ void sub_1446a7870(uint64_t a1, struct s_1446a7870_1 *a2)
     *(uint64_u *)((void *)a2 + 0x2a0c) = 0xbb8000003e8;
     *(uint64_u *)((void *)a2 + 0x2a14) = 0xbb8000000fa;
     a2->f0x2a1c_32 = v4;
-    return;
+    return v4;
 }

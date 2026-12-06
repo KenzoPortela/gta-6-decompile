@@ -19,8 +19,8 @@ float sub_1453ede80(float a1, uint128_t a2, uint128_t a3)
     if (-3.1415927f > v2) {
         for (;;) {
             v4 = v2 + 6.2831855f;
-            if (!(-3.1415927f > v4)) break;
             v2 = v4;
+            if (!(-3.1415927f > v4)) break;
         }
     } else {
         v4 = v2;

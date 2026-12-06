@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/14593f7b0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/14004ca20.h"
 #include "unsorted/1401774e0.h"
 #include "unsorted/1405e56a0.h"
 #include "unsorted/140844220.h"
@@ -14,65 +13,68 @@
 #include "unsorted/143b90d60.h"
 #include "unsorted/14593f940.h"
 
-void class_14652eac0::vf15(struct s_14593f7b0_1 *a2, struct s_140001440_32 *a3, uint8_t a4)
+uint64_t class_14652eac0::vf15(struct s_14593f7b0_1 *a2, struct s_140001440_32 *a3, uint8_t a4)
 {
-    struct s_14593f7b0_32 *v1;
-    struct s_14593f940_0 *v2;
-    uint64_t v3;
-    struct s_14593f7b0_33 *v4;
+    struct s_14593f940_0 *v1;
+    struct s_14593f7b0_32 *v2;
+    uint64_t v3, v4;
 
-    ((struct class_14652e780 *)((struct class_14652e780 *)this))->vf15(((struct s_14593f860_1 *)(a2)), a3, a4);
+    v1 = (struct s_14593f940_0 *)((struct class_14652e780 *)((struct class_14652e780 *)this))->vf15(a2, a3, a4);
     if (a2 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    v1 = (struct s_14593f7b0_32 *)a2->f0x6140_64;
-    if (v1 == NULL || v1->f0x2b58_32 != 1) {
-        return;
+    v2 = (struct s_14593f7b0_32 *)a2->f0x6140_64;
+    if (v2 == NULL || v2->f0x2b58_32 != 1) {
+        return (uint64_t)v1;
     }
-    v2 = (struct s_14593f940_0 *)VCALL(v1, 40)(v1);
-    if (v2 == NULL) {
-        return;
+    v1 = (struct s_14593f940_0 *)VCALL(v2, 40)(v2);
+    if (v1 == NULL) {
+        return (uint64_t)v1;
     }
-    v3 = sub_14593f940(v2, 1, 0);
-    v4 = (struct s_14593f7b0_33 *)sub_141460980(a3->f0x9c_32);
+    v3 = sub_14593f940(v1, 1, 0);
+    v1 = (struct s_14593f940_0 *)sub_141460980(a3->f0x9c_32);
     if ((uint8_t)v3 != 0) {
-        if (v4 == NULL) {
-            return;
+        if (v1 == NULL) {
+            return (uint64_t)v1;
         }
     } else {
-        if (v4 == NULL) {
-            return;
+        if (v1 == NULL) {
+            return (uint64_t)v1;
         }
-        if ((v1->f0xb242_8 & 0x20) == 0) {
-            if ((v1->f0xb274_8 & 4) != 0) {
-                sub_14195f600(v4->f0x14_32, 103, 0); return;
+        if ((v2->f0xb242_8 & 0x20) == 0) {
+            if ((v2->f0xb274_8 & 4) != 0) {
+                v4 = 103;
+                return sub_14195f600(*(uint32_u *)((void *)v1 + 20), v4, 0);
             }
         }
     }
-    if ((v1->f0xb274_8 & 2) != 0) {
-        sub_14195f600(v4->f0x14_32, 104, 0); return;
+    if ((v2->f0xb274_8 & 2) != 0) {
+        v4 = 104;
+        return sub_14195f600(*(uint32_u *)((void *)v1 + 20), v4, 0);
     }
-    return;
+    return (uint64_t)v1;
 }
 
-void class_14652e780::vf15(struct s_14593f860_1 *a2, struct s_140001440_32 *a3, uint8_t a4)
+uint64_t class_14652e780::vf15(struct s_14593f860_1 *a2, struct s_140001440_32 *a3, uint8_t a4)
 {
     struct s_14593f860_32 *v1;
 
-    ((struct class_14652e5e0 *)((struct class_14652e5e0 *)this))->vf15(((struct s_143b91190_1 *)(a2)), a3, a4);
+    ((struct class_14652e5e0 *)((struct class_14652e5e0 *)this))->vf15(a2, a3, a4);
     if (a2 != NULL) {
         v1 = (struct s_14593f860_32 *)a2->f0x6120_64;
         if (v1 != NULL && (v1->f0x60_8 & 4) != 0) {
-            return;
+            return (uint64_t)v1;
         }
     }
-    if ((uint8_t)this->vt->vf21(this)   == 0) {
-        return;
+    v1 = (struct s_14593f860_32 *)this->vt->vf21(this);
+    if ((uint8_t)(uint64_t)v1 == 0) {
+        return (uint64_t)v1;
     }
-    if ((*(uint8_t *)sub_14168ba10(this->f0xd0_32) & 1) == 0) {
-        return;
+    v1 = (struct s_14593f860_32 *)sub_14168ba10(this->f0xd0_32);
+    if ((*(uint8_t *)v1 & 1) == 0) {
+        return (uint64_t)v1;
     }
-    this->vt->vf25(this, a2); return;
+    return this->vt->vf25(this, a2);
 }
 
 void class_14652e5e0::vf15(struct s_143b91190_1 *a2, struct s_140001440_32 *a3, uint8_t a4)

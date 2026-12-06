@@ -5,33 +5,32 @@
 #include "unsorted/140b69400.h"
 #include "unsorted/14516db00.h"
 
-uint128_t sub_140b69280(void *a1, struct s_140b69400_0 *a2)
+void sub_140b69280(void *a1, struct s_140b69400_0 *a2)
 {
-    uint128_t v1;
-    uint64_t v2;
-    void *v3;
-    uint8_t v4;
-    uint32_t v5;
+    uint64_t v1;
+    void *v2;
+    uint8_t v3;
+    uint32_t v4;
 
-    v1 = sub_140b69400(a2);
-    v2 = 0;
+    sub_140b69400(a2);
+    v1 = 0;
     do {
-        v3 = a1 + v2;
-        v4 = *(uint8_t *)(v3 + 260);
-        if (v4 == 0) goto continue_b2;
-        if (__builtin_expect(!!((uint32_t)sub_14516db00(v4) > 17), 0)) {
-            v5 = 0;
+        v2 = a1 + v1;
+        v3 = *(uint8_t *)(v2 + 260);
+        if (v3 == 0) goto continue_b2;
+        if ((uint32_t)sub_14516db00(v3) > 17) {
+            v4 = 0;
         } else {
-            v5 = *(uint8_t *)(v3 + 208);
+            v4 = *(uint8_t *)(v2 + 208);
         }
-        sub_140b692f0(a2, (uint8_t)v2, v4, *(uint32_u *)(a1 + (v2 << 2)), v5);
+        sub_140b692f0(a2, (uint8_t)v1, v3, *(uint32_u *)(a1 + (v1 << 2)), v4);
     continue_b2:
-        v2 = v2 + 1;
-    } while (v2 != 52);
-    return v1;
+        v1 = v1 + 1;
+    } while (v1 != 52);
+    return;
 }
 
-int32_t sub_140b692f0(void *a1, uint8_t a2, uint8_t a3, uint32_t a4, uint32_t a5)
+void sub_140b692f0(void *a1, uint8_t a2, uint8_t a3, uint32_t a4, uint32_t a5)
 {
     uint32_t v1;
     uint64_t v2;
@@ -39,28 +38,27 @@ int32_t sub_140b692f0(void *a1, uint8_t a2, uint8_t a3, uint32_t a4, uint32_t a5
     v1 = a5;
     v2 = a2;
     if (((uint64_t)0xffffc08cce0ee >> (v2 & 0x3f)) & 1) {
-        return a4;
+        return;
     }
-    return sub_140b69330(a1 + ((int64_t)*(int8_t *)(g_1461e04d0 + v2) << 2), a3, a4, v1);
+    sub_140b69330(a1 + ((int64_t)*(int8_t *)(g_1461e04d0 + v2) << 2), a3, a4, v1); return;
 }
 
-int8_t sub_140b69330(void *a1, uint8_t a2, uint32_t a3, uint32_t a4)
+void sub_140b69330(void *a1, uint8_t a2, uint32_t a3, uint32_t a4)
 {
-    uint8_t v1, v2;
+    uint8_t v1;
 
     v1 = (uint8_t)sub_140b69380(a2);
-    v2 = (((uint8_t)(a4 | a3) & 3) == 0) & ((a4 == 0) | (v1 != 0));
-    if (v2 == 1) {
+    if (((((uint8_t)(a4 | a3) & 3) == 0) & ((a4 == 0) | (v1 != 0))) == 1) {
         *(uint32_u *)a1 = (uint32_t)((a3 << 7) + ((uint64_t)(a4 & 0x3c) << 3)) | v1;
     }
-    return v2;
+    return;
 }
 
 int32_t sub_140b69380(uint8_t a1)
 {
-    int32_t v1, v2;
+    uint32_t v1, v2;
 
-    if (__builtin_expect(!!(a1 < 28), 1)) {
+    if (a1 < 28) {
         v1 = (uint64_t)a1 - 2;
         if (v1 > 15) {
             if (a1 != 24) {

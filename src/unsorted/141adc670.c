@@ -12,16 +12,15 @@
 #include "unsorted/14213c220.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_141adc670(void *a1, struct s_141adc670_1 *a2)
+uint64_t sub_141adc670(void *a1, struct s_141adc670_1 *a2)
 {
     uint32_t local_4;
 
     local_4 = a2->f0x8_32;
-    sub_141adc690(*(uint32_u *)a1, &local_4);
-    return;
+    return sub_141adc690(*(uint32_u *)a1, &local_4);
 }
 
-void sub_141adc690(uint32_t a1, void *a2)
+uint64_t sub_141adc690(uint32_t a1, void *a2)
 {
     struct s_141adc690_32 *v1;
     void *v2, *v3, *v7;
@@ -37,8 +36,7 @@ void sub_141adc690(uint32_t a1, void *a2)
     sub_14213c220(local_28, a1, &local_2c);
     v1 = *(ptr_u *)&local_28[8];
     if (v1 == NULL) {
-        sub_144d9dab0(&g_14a4a0280);
-        return;
+        return sub_144d9dab0(&g_14a4a0280);
     }
     if (v1->f0x18_8 == 0) {
         v2 = (void *)v1 + 16;
@@ -67,6 +65,5 @@ void sub_141adc690(uint32_t a1, void *a2)
     v8 = (uint32_t)v4 - 1;
     *(uint32_u *)&g_14a4a0274 = v8;
     sub_140d95680(v3 + (uint64_t)v8 * 48 + 16);
-    sub_144d9dab0(&g_14a4a0280);
-    return;
+    return sub_144d9dab0(&g_14a4a0280);
 }

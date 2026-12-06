@@ -3,12 +3,12 @@
 #include "unsorted/145cb0920.h"
 #include "unsorted/1406d14d0.h"
 
-void sub_145cb0920(void)
+uint64_t sub_145cb0920(void)
 {
-    sub_1406d14d0(&g_1468b02f8); return;
+    return sub_1406d14d0(&g_1468b02f8);
 }
 
-void sub_145cb0930(void)
+uint64_t sub_145cb0930(void)
 {
-    sub_1406d14d0(&g_1468b0318); return;
+    return sub_1406d14d0(&g_1468b0318);
 }

@@ -18,7 +18,7 @@ void sub_14241d2e0(struct s_14241d2e0_0 *a1, struct s_14241d2e0_1 *a2, struct s_
 
     sub_1452b3070(local_3c8);
     v1 = a4 == 0 ? (uint64_t)local_3c8 : a4;
-    *(uint32_u *)(v1 + 676) = (uint32_t)VCALL(a1, 6)(a1);
+    *(uint32_u *)(v1 + 676) = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1);
     v2 = (void *)a1->f0x40_64;
     *(uint128_t *)local_3e8 = *(uint128_u *)a2;
     *(uint64_u *)&local_3e8[16] = a2->f0x10_64;

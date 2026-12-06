@@ -6,15 +6,14 @@
 #include "unsorted/1401ea5c0.h"
 #include "unsorted/144ed1440.h"
 
-uint64_t sub_1450a73a0(struct s_1450a73a0_0 *a1, uint8_t a2)
+void sub_1450a73a0(struct s_1450a73a0_0 *a1, uint8_t a2)
 {
     v256_t v1, v2, v25, v26;
     uint128_t v3, v4, v5, v6, v7, v8, v9, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v27,
-        v31, v32, v34;
-    void *v10, *v23, *v24, *v30;
-    uint8_t v22, v29;
-    uint32_t v28;
-    float v33;
+        v29, v30, v32;
+    void *v10, *v23, *v24, *v28;
+    uint8_t v22;
+    float v31;
 
     v1 = *(v256_u *)&a1->f0x210_32;
     v2 = *(v256_u *)&a1->f0x230_32;
@@ -68,25 +67,22 @@ uint64_t sub_1450a73a0(struct s_1450a73a0_0 *a1, uint8_t a2)
         *(v256_u *)((void *)a1 + 624) = *(v256_u *)&a1->f0x230_32;
         *(v256_u *)((void *)a1 + 592) = v26;
         v27 = *(uint128_t *)((void *)a1 + 656);
-        v28 = movemask32x4(v_fcmp_oeq32x4(v27, 0));
-        v29 = ~(uint8_t)v28;
-        v30 = (void *)(((uint64_t)v28 & 0xffffffffffffff00) | v29);
-        if ((v29 & 7) != 0) {
+        if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v27, 0)) & 7) != 0) {
             *(uint128_t *)((void *)a1 + 640) = v27;
         }
     } else {
-        v30 = (void *)a1 + 592;
-        v31 = v_fsub32x4(*(uint128_t *)v10, *(uint128_u *)((void *)a1 + 640));
-        v32 = v_shuffle32x4(v_fmul32x4(v31, v31), 0, 0, 1, 2, 7);
-        v33 = a1->f0x370_f32;
-        v34 = v_fadd32x4(v_shuffle32x4(v32, v32, 0, 2, 4, 6), v_shuffle32x4(v32, v32, 1, 3, 5, 7));
-        if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v34, v34, 0, 2, 4, 6), v_shuffle32x4(v34, v34, 1, 3, 5, 7))) > v33 * v33) {
+        v28 = (void *)a1 + 592;
+        v29 = v_fsub32x4(*(uint128_t *)v10, *(uint128_u *)((void *)a1 + 640));
+        v30 = v_shuffle32x4(v_fmul32x4(v29, v29), 0, 0, 1, 2, 7);
+        v31 = a1->f0x370_f32;
+        v32 = v_fadd32x4(v_shuffle32x4(v30, v30, 0, 2, 4, 6), v_shuffle32x4(v30, v30, 1, 3, 5, 7));
+        if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v32, v32, 0, 2, 4, 6), v_shuffle32x4(v32, v32, 1, 3, 5, 7))) > v31 * v31) {
             a1->f0x3c0_8 = a1->f0x3c0_8 | 2;
         }
         *(v256_u *)((void *)a1 + 624) = v2;
-        *(v256_u *)v30 = v1;
+        *(v256_u *)v28 = v1;
     }
-    return (uint64_t)v30;
+    return;
 }
 
 void sub_1450a7650(struct s_1450a7650_0 *a1)

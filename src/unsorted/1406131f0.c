@@ -3,9 +3,9 @@
 #include "unsorted/1406131f0.h"
 #include "unsorted/144dc06c0.h"
 
-void sub_1406131f0(void)
+int8_t sub_1406131f0(void)
 {
-    sub_140613200(); return;
+    return sub_140613200();
 }
 
 int8_t sub_140613200(void)

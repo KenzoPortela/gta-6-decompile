@@ -52,7 +52,7 @@ int32_t sub_1420837d0(struct s_1420837d0_0 *a1)
     if (v4 == NULL) {
         return sub_14509ce30(v3, 1, 1, 0);
     }
-    if ((uint8_t)VCALL(v4, 16)(v4, &g_1492ab500)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 16))(v4, &g_1492ab500)   != 0) {
         v5 = v3->f0x9c_32;
         if ((uint8_t)sub_1451a3890(v5) == 0) {
             v6 = (struct s_1420837d0_38 *)sub_140651480(*(uint64_u *)&g_14ab56e30, v3, 33, 0, 1, 5);

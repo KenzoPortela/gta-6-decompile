@@ -10,18 +10,18 @@
 
 void sub_1458742c0(struct s_1458742c0_0 *a1)
 {
-    struct class_14636fee0 *v1;
+    struct s_1458742c0_32 *v1;
     void *v2;
     uint64_t v3, v4;
     uint8_t local_30[16];
 
     *(uint128_u *)a1 = 0;
-    v1 = (struct class_14636fee0 *)sub_141b76cb0();
+    v1 = (struct s_1458742c0_32 *)sub_141b76cb0();
     if (v1 != NULL) {
-        ((struct class_14636fee0 *)(v1))->ctor();
+        ((struct class_14636fee0 *)((struct class_14636fee0 *)v1))->ctor();
         v2 = (void *)sub_140a54d90();
-        VCALL(v2, 16)(v2, ((char *)((void *)v1)) + 352, 0, 1, 0);
-        sub_140cb5fd0(((struct s_1404b3460_1 *)(local_30)), ((struct s_1404b3460_1 *)(VCALL(&v1->f0x160_64, 5)(((char *)((void *)v1)) + 352)   + 8)));
+        VCALL(v2, 16)(v2, (void *)v1 + 352, 0, 1, 0);
+        sub_140cb5fd0(local_30, VCALL(&v1->f0x160_64, 5)((void *)v1 + 352)   + 8);
         v3 = *(uint64_u *)local_30;
         v4 = *(uint64_u *)&local_30[8];
         a1->f0x0_32 = v3;

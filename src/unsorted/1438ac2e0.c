@@ -60,7 +60,7 @@ int32_t sub_1438ac2e0(struct s_1438ac2e0_0 *a1, struct s_14004dc20_0 *a2, uint64
     if ((uint8_t)sub_144e66c00(v2) != 0) {
         return 0;
     }
-    if ((uint8_t)VCALL(v2, 1)(v2, 0xaf4cfc98)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, 0xaf4cfc98)   != 0) {
         return 0;
     }
     v3 = (struct s_1438ac2e0_35 *)sub_144e6ea00(a2, 0);

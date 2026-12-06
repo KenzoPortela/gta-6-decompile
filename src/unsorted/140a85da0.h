@@ -39,10 +39,10 @@ _Static_assert(sizeof(struct class_14662dfd0_vtbl) == 288, "");
 #define FD_FIELDS_class_14662dfd0 FD_FIELDS_class_1461d2110
 struct class_14662dfd0 { union { struct class_14662dfd0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14662dfd0 
 #ifdef __cplusplus
-int8_t vf24(); struct class_14662dfd0 * ctor(uint64_t a2); struct class_14662dfd0 * deleting_dtor(uint32_t a2); uint64_t vf15(int32_t a2); void vf1(); void vf2(); void vf29(); void vf34(struct s_140318010_0 *a2, struct s_14501fd90_1 *a3);
+int8_t vf1(); int8_t vf2(); int8_t vf24(); int8_t vf34(struct s_140318010_0 *a2, struct s_14501fd90_1 *a3); struct class_14662dfd0 * ctor(uint64_t a2); struct class_14662dfd0 * deleting_dtor(uint32_t a2); uint64_t vf15(int32_t a2); uint64_t vf29();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14662dfd0) == 1040, "");
+_Static_assert(sizeof(struct class_14662dfd0) == 1640, "");
 struct s_140a85e10_34 {
     uint32_t f0x0_32;
     uint8_t _pad_0x4[4];
@@ -112,7 +112,7 @@ struct s_1400016d0_33;
 struct s_140051d40_34;
 
 uint64_t sub_140a85e10(struct class_14662dfd0 *a1, uint8_t a2);
-void sub_140a85e80(struct class_14662dfd0 *a1);
+int8_t sub_140a85e80(struct class_14662dfd0 *a1);
 void sub_140a86170(struct s_140a86170_0 *a1, uint32_t a2, uint128_t a3);
 int32_t sub_140a861c0(void *a1, uint32_t a2, float a3);
 int8_t sub_140a861d0(struct s_140a861d0_0 *a1);

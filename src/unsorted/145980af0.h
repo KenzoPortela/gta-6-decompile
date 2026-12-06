@@ -35,7 +35,7 @@ struct s_145981010_0;
 
 void sub_145980d80(struct s_145980dd0_0 *a1);
 void sub_145980d90(struct s_145980d90_0 *a1);
-uint128_t sub_145980dd0(struct s_145980dd0_0 *a1);
+void sub_145980dd0(struct s_145980dd0_0 *a1);
 void sub_145980e10(struct s_145980e10_0 *a1, struct s_144598b90_0 *a2);
 void sub_145980e70(void *a1);
 void sub_145980ee0(void *a1);

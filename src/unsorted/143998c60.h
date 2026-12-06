@@ -135,10 +135,10 @@ struct s_143999740_0;
 struct s_143999740_2;
 
 int32_t sub_143998c60(uint64_t a1, struct s_143998c60_1 *a2);
-void sub_1439990e0(struct s_1439990e0_0 *a1);
+uint64_t sub_1439990e0(struct s_1439990e0_0 *a1);
 void sub_143999220(struct s_143999220_0 *a1, struct s_143999220_1 *a2);
 void sub_143999280(struct s_143999280_0 *a1);
-void sub_143999290(struct s_143999290_0 *a1, uint32_t a2, void *a3);
+uint64_t sub_143999290(struct s_143999290_0 *a1, uint32_t a2, void *a3);
 void sub_1439993f0(struct s_1439993f0_0 *a1, struct s_1439993f0_1 *a2);
 void sub_143999460(struct s_143999460_0 *a1);
 void sub_143999470(void *a1);

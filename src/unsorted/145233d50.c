@@ -9,8 +9,8 @@
 uint64_t sub_145233d50(struct s_145233d50_0 *a1, int32_t a2, void *a3)
 {
     int64_t v1, v37;
-    uint64_t v2, v5, v16, v19, v26, v27, v29, v31, v32, v34, v44;
-    uint32_t v3, v4, v12, v14, v15, v17, v18, v24, v25, v41, v42, v43;
+    uint64_t v2, v5, v16, v19, v26, v27, v29, v31, v32, v34, v45;
+    uint32_t v3, v4, v12, v14, v15, v17, v18, v24, v25, v41, v42, v43, v44, v46;
     uint16_t v6, v40;
     void *v7, *v20, *v21, *v22, *v35;
     struct s_145233d50_32 *v8;
@@ -119,11 +119,13 @@ L_b12:
         v42 = v38;
         v43 = v40 - v41;
         for (;;) {
-            v44 = (uint64_t)a1 + ((uint64_t)v42 << 1) + 33;
-            *(uint8_t *)v44 = *(uint8_t *)v44 & 0xbf;
+            v44 = v42 + 1;
+            v45 = (uint64_t)a1 + ((uint64_t)v42 << 1) + 33;
+            *(uint8_t *)v45 = *(uint8_t *)v45 & 0xbf;
+            v46 = v43 - 1;
             if (v43 == 1) break;
-            v42 = v42 + 1;
-            v43 = v43 - 1;
+            v42 = v44;
+            v43 = v46;
         }
     }
     return v1;

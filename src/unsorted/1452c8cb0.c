@@ -18,10 +18,10 @@ void sub_1452c8cb0(uint64_t a1, struct s_1452c8cb0_1 *a2, void *a3, void *a4, ui
         v49, v50;
     uint64_t v5, v7, v10;
     struct s_1452c8cb0_36 *v6;
-    uint16_t v8, v9, v11;
-    void *v12, *v51, *v53;
+    uint16_t v8, v9, v11, v51;
+    void *v12, *v52, *v54;
     struct s_1452c8cb0_39 *v13;
-    struct s_14053f700_0 *v52;
+    struct s_14053f700_0 *v53;
     uint64_t local_138;
     uint64_t local_130;
     uint8_t local_128[64];
@@ -91,23 +91,24 @@ void sub_1452c8cb0(uint64_t a1, struct s_1452c8cb0_1 *a2, void *a3, void *a4, ui
                     v3 = v_fmin_x86_32x4(v3, v_fmuladd32x4(v50, v_shuffle32x4(v39, v39, 2, 2, 6, 6), v_fmuladd32x4(v45, v_shuffle32x4(v39, v39, 1, 1, 5, 5), v_fmul32x4(v44, v_shuffle32x4(v47, v47, 0, 0, 0, 0)))));
                     v4 = v_fmax_x86_32x4(v4, v_fmuladd32x4(v50, v_shuffle32x4(v48, v48, 2, 2, 6, 6), v_fmuladd32x4(v45, v_shuffle32x4(v48, v48, 1, 1, 5, 5), v_fmul32x4(v_shuffle32x4(v49, v49, 0, 0, 0, 0), v44))));
                 }
-                if (v11 == 1) break;
                 v10 = v10 + 80;
-                v11 = v11 - 1;
+                v51 = v11 - 1;
+                if (v11 == 1) break;
+                v11 = v51;
             }
         continue_b3:
             v5 = v5 + 1;
         } while (v5 != (uint64_t)v2);
     }
-    v51 = (void *)local_130;
-    v52 = (struct s_14053f700_0 *)a5;
-    *(uint128_t *)v51 = v3;
-    v53 = v51 + 16;
-    *(uint128_t *)v53 = v4;
-    if (v52 != NULL) {
-        sub_14053f700(v52, local_128);
-        *(uint128_t *)v51 = v_fmin_x86_32x4(*(uint128_t *)local_128, v3);
-        *(uint128_t *)v53 = v_fmax_x86_32x4(*(uint128_t *)&local_128[16], v4);
+    v52 = (void *)local_130;
+    v53 = (struct s_14053f700_0 *)a5;
+    *(uint128_t *)v52 = v3;
+    v54 = v52 + 16;
+    *(uint128_t *)v54 = v4;
+    if (v53 != NULL) {
+        sub_14053f700(v53, local_128);
+        *(uint128_t *)v52 = v_fmin_x86_32x4(*(uint128_t *)local_128, v3);
+        *(uint128_t *)v54 = v_fmax_x86_32x4(*(uint128_t *)&local_128[16], v4);
     }
     return;
 }

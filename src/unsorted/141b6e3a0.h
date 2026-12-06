@@ -7,8 +7,6 @@ extern "C" {
 #define s_141b6e470_1 s_1400016d0_33
 #define s_141b6e4f0_1 s_1400016d0_33
 #define s_141b6eb70_1 s_1400016d0_33
-#define s_141b6e470_0 s_1401774e0_36
-#define s_141b6eb70_0 s_1401774e0_36
 #define s_141b6eb70_36 s_140280e60_34
 #define s_141b6eb70_35 s_1403e5eb0_0
 #define s_141b6e4f0_0 s_140aa1750_0
@@ -21,6 +19,8 @@ extern "C" {
 #define s_141b6eb70_32 s_140387d20_34
 #define s_141b6eb70_33 s_140002b30_32
 
+#define s_141b6e470_0 class_1463ca1c0
+#define s_141b6eb70_0 class_1463ca1c0
 #define s_141b6e470_32 class_146415300
 #define s_141b6eb70_34 class_146415300
 

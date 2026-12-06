@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/140467d30.h"
 
-void sub_140467d30(struct s_140467d40_0 *a1, uint8_t a2)
+int8_t sub_140467d30(struct s_140467d40_0 *a1, uint8_t a2)
 {
-    sub_140467d40(a1, a2); return;
+    return sub_140467d40(a1, a2);
 }
 
 int8_t sub_140467d40(struct s_140467d40_0 *a1, uint8_t a2)

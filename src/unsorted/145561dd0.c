@@ -10,9 +10,9 @@
 
 void sub_145561dd0(struct s_145561dd0_0 *a1)
 {
-    int32_t v1, v4;
-    uint64_t v2;
-    uint16_t v3;
+    int32_t v1, v5;
+    uint64_t v2, v3;
+    uint16_t v4;
 
     if ((int32_t)a1->f0x1000_32 <= 0) {
         return;
@@ -22,16 +22,17 @@ void sub_145561dd0(struct s_145561dd0_0 *a1)
     if (v1 == 0) {
         sub_140522430(&g_14764b500); return;
     }
-    v2 = 0;
-    v3 = *(uint32_u *)&g_149e68a14;
+    v2 = (int64_t)v1 << 2;
+    v3 = 0;
+    v4 = *(uint32_u *)&g_149e68a14;
     do {
-        v4 = *(uint32_u *)((void *)a1 + v2);
-        if (v4 != 65535) {
-            *(uint16_u *)(g_149e585d4 + (int64_t)v4 * 6) = v3;
-            *(uint32_u *)&g_149e68a14 = v4;
-            v3 = v4;
+        v5 = *(uint32_u *)((void *)a1 + v3);
+        if (v5 != 65535) {
+            *(uint16_u *)(g_149e585d4 + (int64_t)v5 * 6) = v4;
+            *(uint32_u *)&g_149e68a14 = v5;
+            v4 = v5;
         }
-        v2 = v2 + 4;
-    } while ((uint64_t)((int64_t)v1 << 2) != v2);
+        v3 = v3 + 4;
+    } while (v2 != v3);
     sub_140522430(&g_14764b500); return;
 }

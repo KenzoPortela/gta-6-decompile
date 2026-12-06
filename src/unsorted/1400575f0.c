@@ -5,7 +5,7 @@
 #include "unsorted/1400095e0.h"
 #include "unsorted/144e4ca80.h"
 
-uint64_t sub_1400575f0(struct s_1400575f0_0 *a1)
+void sub_1400575f0(struct s_1400575f0_0 *a1)
 {
     void *v1;
     struct s_1400575f0_32 *v2;
@@ -19,5 +19,5 @@ uint64_t sub_1400575f0(struct s_1400575f0_0 *a1)
         }
     }
     a1->f0x47a88_8 = 255;
-    return sub_144e4ca80((void *)a1 + 0x12780);
+    sub_144e4ca80((void *)a1 + 0x12780); return;
 }

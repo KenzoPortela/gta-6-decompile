@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1445dcf10.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/1402bc1e0.h"
 #include "unsorted/14041fc70.h"
@@ -27,7 +27,7 @@ void sub_1445dcf10(struct s_1445dcf10_0 *a1)
         v4 = NULL;
     } else {
         if (v2 != 10) {
-            if (v2 != 0) goto L_1445dcf48;
+            if (v2 != 0) goto L_b5;
             v5 = 1010;
             goto L_b8;
         }
@@ -38,7 +38,7 @@ void sub_1445dcf10(struct s_1445dcf10_0 *a1)
         v5 = 1009;
         goto L_b8;
     }
-L_1445dcf48:
+L_b5:
     v6 = (struct s_1445dcf10_34 *)a1->f0x98_64;
     a1->f0x98_64 = (uint64_t)&v6->f0x20_64;
     v6->f0x20_64 = 0;

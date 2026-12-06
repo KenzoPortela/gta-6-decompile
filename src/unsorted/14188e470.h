@@ -33,7 +33,7 @@ _Static_assert(sizeof(struct s_14188e950_33) == 4592, "");
 struct class_14640ee90;
 struct s_1400016d0_33;
 
-uint64_t sub_14188e470(struct class_14640ee90 *a1, void *a2);
+void sub_14188e470(struct class_14640ee90 *a1, void *a2);
 int8_t sub_14188e950(struct s_14188e950_0 *a1);
 void *sub_14188e9c0(struct class_14640ee90 *a1, void *a2);
 

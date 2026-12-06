@@ -19,7 +19,7 @@ struct class_146243830 { union { struct class_146243830_vtbl *vt; uint64_t f0x0_
 struct class_146243830 * ctor(uint8_t a2, uint8_t a3); struct class_146243830 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146243830) == 1040, "");
+_Static_assert(sizeof(struct class_146243830) == 1640, "");
 struct s_141d79350_1 {
     uint64_t f0x0_64;
     uint8_t _pad_0x8[2];

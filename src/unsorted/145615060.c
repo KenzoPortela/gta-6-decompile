@@ -12,5 +12,5 @@ uint64_t sub_145615060(struct s_145615060_0 *a1)
         sub_1455dcbb0();
     }
     sub_1456172b0((void *)a1 + 24, (void *)a1 + 24, *(uint64_u *)(a1->f0x18_64 + 8));
-    return sub_145613720();
+    return sub_145613720(a1->f0x18_64, 0);
 }

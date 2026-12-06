@@ -30,7 +30,7 @@ void sub_1406a7720(struct s_1406a7720_0 *a1, struct s_1406a7720_1 *a2)
     return;
 }
 
-float sub_1406a7800(void *a1, uint128_t a2, uint128_t a3)
+void sub_1406a7800(void *a1, uint128_t a2, uint128_t a3)
 {
-    return sub_14536b2a0(a1 + 4, a1 + 8, a2, a3);
+    sub_14536b2a0(a1 + 4, a1 + 8, a2, a3); return;
 }

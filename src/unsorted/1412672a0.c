@@ -18,7 +18,7 @@ void *sub_1412672a0(uint16_t a1, uint32_t a2)
         return NULL;
     }
     if (v3->f0x78_16 <= a2) {
-        if ((uint8_t)VCALL(v3, 1)(v3, 0xa8d9022d)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0xa8d9022d)   != 0) {
             v2 = v3->f0x122_8;
         }
     }

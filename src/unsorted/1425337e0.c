@@ -11,7 +11,7 @@ void sub_1425337e0(struct s_1425337e0_0 *a1)
 {
     uint32_t v1, v3, v4, v5;
     struct s_1425337e0_33 *v2;
-    void *v6, *v7;
+    void *v6, *v7, *v8;
     uint32_t local_14;
 
     v1 = a1->f0x0_32;
@@ -34,11 +34,12 @@ void sub_1425337e0(struct s_1425337e0_0 *a1)
     }
     v7 = *(ptr_u *)(v6 + v3 * v2->f0x8_32 + 840);
     if (v7 != NULL) {
+        v8 = v7 - 16;
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
         local_14 = a1->f0x18_32;
-        sub_142ee5830(v7 - 16, (void *)a1 + 8, &local_14);
+        sub_142ee5830(v8, (void *)a1 + 8, &local_14);
     }
     return;
 }

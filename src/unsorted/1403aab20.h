@@ -50,12 +50,12 @@ struct s_140003340_34;
 struct s_140004220_32;
 
 void sub_1403aab20(struct s_1403aab20_0 *a1, struct s_1403aab20_1 *a2, struct s_1403aab20_2 *a3, uint128_t a4, uint64_t a5, uint64_t a6);
-float sub_1403aaf10(struct s_1403aaf10_0 *a1, struct s_1403aaf10_1 *a2, struct s_1403aaf10_2 *a3, uint128_t a4);
+void sub_1403aaf10(struct s_1403aaf10_0 *a1, struct s_1403aaf10_1 *a2, struct s_1403aaf10_2 *a3, uint128_t a4);
 float sub_1403ab000(float a1, float a2);
-uint128_t sub_1403ab070(struct s_1403ab070_0 *a1, struct s_1403ab070_1 *a2, uint8_t a3);
-float sub_1403ab280(struct s_1403ab280_0 *a1, struct s_1403ab280_1 *a2, void *a3, uint128_t a4);
+void sub_1403ab070(struct s_1403ab070_0 *a1, struct s_1403ab070_1 *a2, uint8_t a3);
+void sub_1403ab280(struct s_1403ab280_0 *a1, struct s_1403ab280_1 *a2, void *a3, uint128_t a4);
 float sub_1403ab420(float a1, float a2);
-uint128_t sub_1403ab490(struct s_1403ab490_0 *a1, void *a2);
+void sub_1403ab490(struct s_1403ab490_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

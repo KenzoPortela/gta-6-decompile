@@ -14,7 +14,7 @@ uint128_t class_1466dfd90__vf33(struct class_1466dfd90 *self, uint128_t a2)
 
     v1 = (uint64_t)self->vt->vf30__purecall;
     if (v1 != (uint64_t)class_1466dfd90__vf30) {
-        if ((uint8_t)((fn_t)v1)(self)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v1))(self)   == 0) {
             return 0;
         }
     } else {
@@ -43,6 +43,6 @@ L_1453eeb20:
         v5 = 0;
     }
     v6 = (void *)sub_14528f110(self, v5);
-    v7 = as_f32((uint32_t)VCALL(v6, 4)(v6));
+    v7 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v6, 4))(v6));
     return (uint128_t)(uint32_t)-(int32_t)(0.0f < v7) & insert128(a2, as_u32(as_f32((uint32_t)a2) / v7), 0, 32);
 }

@@ -8,10 +8,10 @@
 
 uint64_t sub_14557b220(struct s_14557b220_0 *a1)
 {
-    uint32_t v1, v2, v4, v8;
-    void *v3, *v5, *v7;
-    uint64_t v6;
-    uint128_t v9, v10, v11;
+    uint32_t v1, v2, v4, v9;
+    void *v3, *v5, *v8;
+    uint64_t v6, v7;
+    uint128_t v10, v11, v12;
     uint32_t local_58;
     uint8_t local_54[4];
     uint32_t local_50;
@@ -30,21 +30,22 @@ uint64_t sub_14557b220(struct s_14557b220_0 *a1)
     v4 = a1->f0x4_32;
     if (v4 != 0) {
         v5 = (void *)a1->f0x8_64;
+        v6 = (uint64_t)v4 << 2;
         *(ptr_u *)&local_4c[4] = v3;
-        v6 = 0;
-        v7 = v3 + 16;
+        v7 = 0;
+        v8 = v3 + 16;
         do {
-            v8 = *(uint32_u *)(v5 + v6);
-            *(uint32_u *)(v7 - 12) = v8 + v1;
-            sub_144da33f0(v8, local_4c, &local_50, local_54, &local_58, v7 - 4, v7);
-            v9 = *(uint32_u *)local_4c;
-            v6 = v6 + 4;
-            __unknown("unlifted vcvtps2ph",   local_50,   &v10);
-            __unknown("unlifted vcvtps2ph",   v9,   &v11);
-            *(uint32_u *)(v7 - 16) = ((uint32_t)v10 << 16) | (uint16_t)v11;
-            *(uint32_u *)(v7 - 8) = (local_58 << 16) | *(uint16_u *)local_54;
-            v7 = v7 + 20;
-        } while ((uint64_t)v4 << 2 != v6);
+            v9 = *(uint32_u *)(v5 + v7);
+            *(uint32_u *)(v8 - 12) = v9 + v1;
+            sub_144da33f0(v9, local_4c, &local_50, local_54, &local_58, v8 - 4, v8);
+            v10 = *(uint32_u *)local_4c;
+            v7 = v7 + 4;
+            __unknown("unlifted vcvtps2ph",   local_50,   &v11);
+            __unknown("unlifted vcvtps2ph",   v10,   &v12);
+            *(uint32_u *)(v8 - 16) = ((uint32_t)v11 << 16) | (uint16_t)v12;
+            *(uint32_u *)(v8 - 8) = (local_58 << 16) | *(uint16_u *)local_54;
+            v8 = v8 + 20;
+        } while (v6 != v7);
         v3 = *(ptr_u *)&local_4c[4];
     }
     return (uint64_t)v3;

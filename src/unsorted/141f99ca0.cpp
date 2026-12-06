@@ -17,8 +17,8 @@ int8_t class_14627bad0::vf2(struct s_140003340_34 *a2)
         if (v1 == v2) {
             v3 = 1;
         } else {
-            v4 = ((uint64_t)(sub_145245810(((struct class_14626b050 *)(a2)))));
-            v5 = ((uint64_t)(sub_145245810(((struct class_14626b050 *)(this)))));
+            v4 = sub_145245810(a2);
+            v5 = sub_145245810(this);
             v3 = v4 == v5;
         }
     } else {

@@ -82,19 +82,19 @@ L_b14:
     sub_140522430(&g_1480129f8); return;
 }
 
-int32_t sub_143238d40(void)
+void sub_143238d40(void)
 {
     uint32_t v1;
 
     if (*(float_u *)&g_1498c1410 >= 0.0f || *(float_u *)&g_1498c1414 >= 0.0f) {
         v1 = 3;
         *(uint32_u *)&g_1498c1420 = v1;
-        return v1;
+        return;
     }
     if (*(float_u *)&g_1498c13fc >= 0.0f || *(float_u *)&g_1498c1400 >= 0.0f) {
         v1 = 2;
         *(uint32_u *)&g_1498c1420 = v1;
-        return v1;
+        return;
     }
     if (*(float_u *)&g_1498c13e8 >= 0.0f || *(float_u *)&g_1498c13ec >= 0.0f) {
         v1 = 1;
@@ -103,11 +103,11 @@ int32_t sub_143238d40(void)
             if (!(*(float_u *)&g_1498c13d8 >= 0.0f)) {
                 v1 = 0xffffffff;
                 *(uint32_u *)&g_1498c1420 = v1;
-                return v1;
+                return;
             }
         }
         v1 = 0;
     }
     *(uint32_u *)&g_1498c1420 = v1;
-    return v1;
+    return;
 }

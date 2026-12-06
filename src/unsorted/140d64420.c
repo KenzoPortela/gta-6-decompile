@@ -17,17 +17,18 @@
 #include "unsorted/145282af0.h"
 #include "unsorted/145490100.h"
 
-void sub_140d64420(uint64_t a1, struct s_140d64420_1 *a2, struct s_1411feaf0_1 *a3, uint64_t a4, uint32_t a5, uint64_t a6)
+uint64_t sub_140d64420(uint64_t a1, struct s_140d64420_1 *a2, struct s_1411feaf0_1 *a3, uint64_t a4, uint32_t a5, uint64_t a6)
 {
     uint32_t v1, v3, v11, v13, v30, v35, v38, v39;
     uint128_t v2;
-    void *v4, *v7, *v16, *v21, *v22, *v27, *v28, *v34, *v36, *v37;
-    uint64_t v5, v6, v8, v14, v15, v17, v20, v23, v24, v25, v33;
+    void *v4, *v7, *v16, *v21, *v27, *v28, *v36;
+    uint64_t v5, v6, v8, v14, v15, v17, v20, v23, v24, v25, v33, v40;
     uint8_t v9;
     struct s_140d64420_36 *v10;
     struct s_140d64420_32 *v12;
     struct s_1411feaf0_0 *v18;
     struct s_1411feaf0_1 *v19;
+    struct class_14663bde0 *v22, *v34, *v37;
     struct s_140d64420_33 *v26;
     struct s_140d64420_34 *v29;
     struct s_1411feaf0_0 *v31;
@@ -105,7 +106,7 @@ void sub_140d64420(uint64_t a1, struct s_140d64420_1 *a2, struct s_1411feaf0_1 *
                     sub_1411feaf0(v18, v19, v20, local_a8, local_bc, 0, 0, 1);
                     v21 = NULL;
                     v22 = *(ptr_u *)&g_14abcc310;
-                    VCALL(v22, 12)(v22, v21);
+                    v22->vt->vf12__purecall(v22, v21);
                 } else {
                     local_bd = v8;
                     *(uint32_u *)local_bc = 2;
@@ -142,7 +143,7 @@ void sub_140d64420(uint64_t a1, struct s_140d64420_1 *a2, struct s_1411feaf0_1 *
                     if (v25 == 0) {
                         v9 = local_bd;
                         v34 = *(ptr_u *)&g_14abcc310;
-                        VCALL(v34, 12)(v34, v27);
+                        v34->vt->vf12__purecall(v34, v27);
                     } else {
                         v9 = local_bd;
                         do {
@@ -159,7 +160,7 @@ void sub_140d64420(uint64_t a1, struct s_140d64420_1 *a2, struct s_1411feaf0_1 *
                         } while (v25 != 0);
                         v36 = *(ptr_u *)local_88;
                         v37 = *(ptr_u *)&g_14abcc310;
-                        VCALL(v37, 12)(v37, v36);
+                        v37->vt->vf12__purecall(v37, v36);
                     }
                 }
             }
@@ -187,10 +188,12 @@ L_b25:
     v39 = *(uint32_u *)local_a8;
     if ((v39 & 0x1e) > 9) {
         if ((v39 >> 9) & 1) {
-            sub_141a1bbd0(local_a8);
+            sub_141a1bbd0(local_a8,   &v40);
         } else {
-            sub_145282af0(local_a8);
+            v40 = sub_145282af0(local_a8);
         }
+    } else {
+        v40 = v39;
     }
-    return;
+    return v40;
 }

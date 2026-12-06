@@ -71,7 +71,7 @@ int32_t sub_1409f5800(struct s_14506ce90_0 *a1)
     v1 = (struct s_1409f5800_32 *)sub_14506ce90(a1, 1);
     if (v1 == NULL) {
         v2 = 0xffffffff;
-    } else if ((uint8_t)VCALL(v1, 0)(v1, 0xdc4c43fa)   == 0) {
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0xdc4c43fa)   == 0) {
         v2 = 0xffffffff;
     } else {
         v2 = v1->f0x1c_32;

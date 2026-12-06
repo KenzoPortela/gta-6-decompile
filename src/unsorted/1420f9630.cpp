@@ -4,7 +4,7 @@
 #include "unsorted/140c034e0.h"
 #include "unsorted/141947c10.h"
 
-void class_14662dc70::vf33()
+uint64_t class_14662dc70::vf33()
 {
-    sub_141947c10(((char *)((void *)this)) + 104); return;
+    return sub_141947c10((void *)this + 104);
 }

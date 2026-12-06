@@ -25,8 +25,9 @@ int32_t class_14661db90::vf4(struct s_14004dc20_0 *a2)
     }
     v3 = sub_1404c2d80(v2, this->f0x14_32);
     if (this->f0x20_8 != 0) {
+        v4 = ((uint64_t)v2 & 0xffffffffffffff00) | 1;
         if ((uint32_t)v3 >= *(uint32_u *)&g_14abbef40) {
-            return ((uint64_t)v2 & 0xffffffffffffff00) | 1;
+            return v4;
         }
     } else {
         if ((uint32_t)v3 == 0) {

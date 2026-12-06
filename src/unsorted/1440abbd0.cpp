@@ -17,7 +17,7 @@ int8_t class_1465a2830::vf1(struct s_14409c0c0_0 *a2)
     if (v1 != v2) {
         return v1 == v2;
     }
-    *(uint128_u *)(((char *)((void *)this)) + 8) = *(uint128_u *)(((char *)((void *)a2)) + 8);
+    *(uint128_u *)((void *)this + 8) = *(uint128_u *)((void *)a2 + 8);
     if ((void *)a2 == this) {
         return v1 == v2;
     }
@@ -28,7 +28,7 @@ int8_t class_1465a2830::vf1(struct s_14409c0c0_0 *a2)
     }
     v4 = a2->f0x20_64;
     v5 = (void *)(v4 == 1 ? 0 : v4 + (uint64_t)a2 + 32);
-    sub_140825f00(((struct s_140194bd0_0 *)(((char *)((void *)this)) + 24)), v3);
+    sub_140825f00((void *)this + 24, v3);
     v6 = this->f0x20_64;
     v7 = (void *)(v6 == 1 ? 0 : v6 + (uint64_t)this + 32);
     if (v3 != 16) {

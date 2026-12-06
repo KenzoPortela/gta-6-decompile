@@ -17,7 +17,7 @@ int32_t sub_14032a4b0(struct s_14032a4b0_0 *a1)
     if (v2 == NULL) {
         v3 = 0;
     } else {
-        if (__builtin_expect(!!(a1->f0x41_8 == 1), 0)) {
+        if (a1->f0x41_8 == 1) {
             return a1->f0x44_32;
         }
         v3 = (int32_t)(a1->f0x10_32 + 1) % (int32_t)v2->f0x74_32;

@@ -16,7 +16,7 @@ void class_146477120::vf6()
     uint32_t v2;
     struct s_14178ee90_0 *v3;
 
-    v1 = (struct s_145d65cc0_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
+    v1 = (struct s_145d65cc0_32 *)sub_144db7a60(this->f0x10_64);
     if (v1 == NULL) {
         return;
     }
@@ -25,7 +25,7 @@ void class_146477120::vf6()
     if (v3 == NULL) {
         if (this->f0x18_32 != 0x1ffff) {
             if ((uint8_t)sub_145449c70(v2) == 0) {
-                sub_141307ff0(((char *)((void *)this)) + 24);
+                sub_141307ff0((void *)this + 24);
             }
         }
     } else {

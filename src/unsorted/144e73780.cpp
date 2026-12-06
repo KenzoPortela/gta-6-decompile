@@ -12,9 +12,9 @@ int32_t class_14661def0::vf4(struct s_14004dc20_0 *a2)
 {
     struct s_144e73780_32 *v1;
 
-    v1 = (struct s_144e73780_32 *)sub_14504fd40(((struct s_1400016d0_33 *)(sub_144e6ea00(a2, this->f0x10_32))));
+    v1 = (struct s_144e73780_32 *)sub_14504fd40(sub_144e6ea00(a2, this->f0x10_32));
     if (v1 == NULL) {
         return 0;
     }
-    return sub_144e737c0(((struct s_14004a9e0_33 *)(v1->f0x70_64)), ((struct s_14004a9e0_33 *)(v1->f0x78_64)), 9);
+    return sub_144e737c0(v1->f0x70_64, v1->f0x78_64, 9);
 }

@@ -35,9 +35,9 @@ struct s_14004a9e0_33;
 struct s_1415f50b0_0;
 struct s_14003d350_38;
 
-void class_14635aea0__vf19(uint64_t a1, struct s_1415f5030_1 *a2);
-void sub_1415f5040(struct s_1415f5040_0 *a1);
-void sub_1415f50b0(struct s_1415f50b0_0 *a1, struct s_1415f50b0_1 *a2);
+uint64_t class_14635aea0__vf19(uint64_t a1, struct s_1415f5030_1 *a2);
+uint64_t sub_1415f5040(struct s_1415f5040_0 *a1);
+int32_t sub_1415f50b0(struct s_1415f50b0_0 *a1, struct s_1415f50b0_1 *a2);
 
 #ifdef __cplusplus
 }

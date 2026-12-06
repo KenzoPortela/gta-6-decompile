@@ -13,11 +13,12 @@
 int32_t sub_1419aaea0(uint64_t a1, struct s_1419aaea0_1 *a2, uint64_t a3, float a4)
 {
     uint64_t rbx;
-    void *v1, *v8;
+    void *v1, *v9;
     uint32_t v2;
     struct s_1419aaea0_33 *v3;
     uint128_t v4, v5, v6;
     float v7;
+    bool v8;
     uint32_t local_8c;
     uint8_t local_88[16];
 
@@ -41,10 +42,11 @@ int32_t sub_1419aaea0(uint64_t a1, struct s_1419aaea0_1 *a2, uint64_t a3, float 
         } else {
             v2 = (rbx & 0xffffffffffffff00) | 1;
         }
-        v8 = v1 + 168;
-        sub_144f82240(v8, 0x2deefadd68bad4b2, v6, 2);
-        sub_144f82240(v8, 0x2deefadd012714ae, v5, 2);
-        sub_144f7bd40(v8, 0x2deefadd267d2908, 1e-6f > a4, 2);
+        v8 = 1e-6f > a4;
+        v9 = v1 + 168;
+        sub_144f82240(v9, 0x2deefadd68bad4b2, v6, 2);
+        sub_144f82240(v9, 0x2deefadd012714ae, v5, 2);
+        sub_144f7bd40(v9, 0x2deefadd267d2908, v8, 2);
     }
     return v2;
 }

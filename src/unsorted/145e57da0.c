@@ -12,7 +12,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/1459d2870.h"
 
-void sub_145e57da0(void)
+uint64_t sub_145e57da0(void)
 {
     uint8_t v1, v3;
     uint64_t v2;
@@ -116,5 +116,5 @@ void sub_145e57da0(void)
     *(ptr_u *)&g_149e31218 = "http://adobe.com/AS3/2006/builtin";
     *(uint32_u *)&g_149e31220 = 576;
     *(uint64_u *)&g_149e31228 = 0;
-    return;
+    return (uint64_t)&g_149e30f6a;
 }

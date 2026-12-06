@@ -11,7 +11,7 @@
 #include "unsorted/144fe1540.h"
 #include "unsorted/1454e2590.h"
 
-void sub_1424cc090(void)
+uint64_t sub_1424cc090(void)
 {
     void *v1;
     struct s_1424cc120_0 *v2;
@@ -22,12 +22,12 @@ void sub_1424cc090(void)
         if (v2 != NULL) {
             sub_1424cc0e0((void *)v2 + 16);
             sub_1424cc120(v2);
-            sub_144d9c130(v2);
+            sub_144d9c130(v2, 80);
             v1 = *(ptr_u *)&g_1492defb8;
         }
         *(uint64_u *)v1 = 0;
     }
-    return;
+    return (uint64_t)v1;
 }
 
 void sub_1424cc0e0(struct s_1424cc0e0_0 *a1)
@@ -49,8 +49,9 @@ void sub_1424cc120(struct s_1424cc120_0 *a1)
 {
     uint32_t v1, v3, v4, v5, v6, v7, v10;
     void *v2;
-    uint64_t v8, v11, v12;
+    uint64_t v8, v12, v13;
     struct s_1424cc120_32 *v9;
+    bool v11;
 
     v1 = a1->f0x0_32;
     v2 = (void *)a1->f0x8_64;
@@ -94,23 +95,24 @@ L_b12:
             }
             v10 = v6 + 1;
             for (;;) {
+                v11 = v10 == v3;
                 if (v10 >= v3) {
-                    if (v10 == v3) break;
+                    if (v11) break;
                 } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v10 >> 4) * 720 + (v10 & 0xf)))) goto continue_b22;
                 v10 = v10 + 1;
             }
             v10 = v3;
         continue_b22:
-            v11 = (uint64_t)(v10 & 0xf) * 44 + ((uint64_t)(v10 >> 4) * 720 + (uint64_t)v2);
-            v9 = (struct s_1424cc120_32 *)(v11 + 16);
+            v12 = (uint64_t)(v10 & 0xf) * 44 + ((uint64_t)(v10 >> 4) * 720 + (uint64_t)v2);
+            v9 = (struct s_1424cc120_32 *)(v12 + 16);
             v6 = v10;
-        } while (v11 != (uint64_t)(a1->f0x0_32 & 0xfffffff) * 720 + a1->f0x8_64);
+        } while (v12 != (uint64_t)(a1->f0x0_32 & 0xfffffff) * 720 + a1->f0x8_64);
     }
     sub_1416abb80(a1);
     sub_1416abb80(a1);
-    v12 = a1->f0x8_64;
-    if (v12 != 0) {
-        sub_144d9c130(v12);
+    v13 = a1->f0x8_64;
+    if (v13 != 0) {
+        sub_144d9c130(v13);
     }
     a1->f0x8_64 = 0;
     return;

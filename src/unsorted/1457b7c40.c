@@ -36,7 +36,7 @@ int32_t sub_1457b7c40(struct s_1457b7c40_0 *a1)
     if (v4 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v4, 8)(v4, local_48)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 8))(v4, local_48)   != 0) {
         local_38 = *(uint128_t *)(a1->f0x10_64 + 112);
         sub_144dc3790(&local_38, local_58);
         v5 = (void *)v3->f0x18_64;
@@ -44,7 +44,7 @@ int32_t sub_1457b7c40(struct s_1457b7c40_0 *a1)
         if (v5 == NULL) {
             return v6;
         }
-        if ((uint8_t)VCALL(v5, 8)(v5, local_58)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 8))(v5, local_58)   == 0) {
             return v6;
         }
     }

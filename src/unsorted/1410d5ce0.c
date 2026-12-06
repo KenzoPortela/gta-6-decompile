@@ -19,10 +19,10 @@ int8_t sub_1410d5d00(int32_t a1)
 {
     uint64_t rax;
 
-    if (__builtin_expect(!!(a1 == 496295564), 1)) {
+    if (a1 == 496295564) {
         return 1;
     }
-    if (__builtin_expect(!!(a1 > 309180551), 0)) {
+    if (a1 > 309180551) {
         if (a1 != 309180552 && a1 != 1466921748 && a1 != 353001570) {
             return 0;
         }

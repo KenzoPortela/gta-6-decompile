@@ -9,7 +9,7 @@ int8_t sub_144197ca0(struct s_144197ca0_0 *a1, uint64_t a2)
     int32_t v2;
     uint64_t v3;
 
-    if ((uint8_t)VCALL(a1, 4)(a1, 1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 4))(a1, 1)   == 0) {
         v1 = 0;
     } else {
         v2 = a1->f0x4c_32;

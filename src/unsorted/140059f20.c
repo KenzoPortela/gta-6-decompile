@@ -8,9 +8,9 @@
 #include "unsorted/144e95360.h"
 #include "unsorted/144f97130.h"
 
-void sub_140059f20(struct s_140059fe0_0 *a1)
+uint64_t sub_140059f20(struct s_140059fe0_0 *a1)
 {
-    sub_140059fe0(a1); return;
+    return sub_140059fe0(a1);
 }
 
 void sub_140059f30(struct s_140059f30_0 *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint64_t a5)
@@ -43,17 +43,18 @@ void sub_140059fd0(void *a1)
     sub_144e3af40(a1 + 28); return;
 }
 
-void sub_140059fe0(struct s_140059fe0_0 *a1)
+uint64_t sub_140059fe0(struct s_140059fe0_0 *a1)
 {
     uint64_t v1;
 
     v1 = *(uint64_u *)&g_1475287d0;
     if (v1 != 0) {
         if (a1->f0x198_64 == 0) {
-            a1->f0x198_64 = ((fn_t)v1)();
+            v1 = ((fn_t)v1)();
+            a1->f0x198_64 = v1;
         }
     }
-    return;
+    return v1;
 }
 
 uint64_t sub_14005a010(struct s_14005a010_0 *a1)
@@ -62,7 +63,7 @@ uint64_t sub_14005a010(struct s_14005a010_0 *a1)
     struct s_140059f30_0 *v2;
 
     v1 = a1->f0x180_16;
-    if (__builtin_expect(!!(v1 == 0), 0)) {
+    if (v1 == 0) {
         v2 = NULL;
     } else {
         v2 = (struct s_140059f30_0 *)sub_144f97130(24);

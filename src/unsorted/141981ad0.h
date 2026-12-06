@@ -110,7 +110,7 @@ struct s_140004ce0_1;
 struct s_141981ba0_0;
 struct s_141981ba0_0;
 
-void sub_141981ba0(struct s_141981ba0_0 *a1, uint64_t a2, uint32_t a3, struct s_141981ba0_3 *a4, uint64_t a5, uint32_t a6, uint32_t a7, uint64_t a8, uint32_t a9);
+uint64_t sub_141981ba0(struct s_141981ba0_0 *a1, uint64_t a2, uint32_t a3, struct s_141981ba0_3 *a4, uint64_t a5, uint32_t a6, uint32_t a7, uint64_t a8, uint32_t a9);
 void sub_141982090(struct s_141982090_0 *a1, struct s_141982090_1 *a2, struct s_141982090_2 *a3, uint64_t a4, uint32_t a5, uint32_t a6, uint64_t a7);
 void sub_1419825a0(struct s_1419825a0_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint64_t a9);
 void sub_1419829d0(struct s_1419829d0_0 *a1, uint64_t a2, uint64_t a3, void *a4, uint32_t a5, uint32_t a6, uint64_t a7);

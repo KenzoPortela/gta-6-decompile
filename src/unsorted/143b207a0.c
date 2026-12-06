@@ -28,7 +28,9 @@ int8_t sub_143b207a0(void *a1)
         v7 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v5 >> 17) & 0x1f) << 3));
         if (v7 == NULL) goto continue_b8;
         v8 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));
-        if (((v8 >> 17) & 0x3ff) != v5 >> 22 || (v9 = v7->f0x30_32, (v8 & v9) != v9)) goto continue_b8;
+        if (((v8 >> 17) & 0x3ff) != v5 >> 22) goto continue_b8;
+        v9 = v7->f0x30_32;
+        if ((v8 & v9) != v9) goto continue_b8;
         v10 = (void *)v7->f0x0_64;
         if (v10 != NULL) {
             sub_14079e3a0(v10 + (uint32_t)v6 * v7->f0x8_32, v2);

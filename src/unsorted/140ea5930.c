@@ -13,13 +13,12 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/144fd51c0.h"
 
-float sub_140ea5930(struct s_140ea5930_0 *a1, struct s_140ea5930_1 *a2)
+void sub_140ea5930(struct s_140ea5930_0 *a1, struct s_140ea5930_1 *a2)
 {
     struct s_140ea5a50_0 *v1;
     uint64_t v2, v3;
-    uint128_t v4, v6;
-    float v5, v7, v9;
-    uint32_t v8;
+    uint128_t v4, v7;
+    float v5, v6, v8;
 
     v1 = *(ptr_u *)&g_149dc5c30;
     v2 = sub_144fd53c0();
@@ -34,20 +33,18 @@ float sub_140ea5930(struct s_140ea5930_0 *a1, struct s_140ea5930_1 *a2)
     } else {
         v5 = as_f32((uint32_t)sub_1407e5250(a2->f0x9c_32));
     }
-    ((void (*)(FD_ANYARGS))sub_140ea5a00)(  &v6);
-    v7 = f32_min_x86(as_f32((uint32_t)v4), v5) * as_f32((uint32_t)v6);
-    v8 = as_u32(v7);
-    if (v7 > 0.0f) {
+    v6 = f32_min_x86(as_f32((uint32_t)v4), v5);
+    sub_140ea5a00(  &v7);
+    v8 = v6 * as_f32((uint32_t)v7);
+    if (v8 > 0.0f) {
         if ((uint32_t)v3 != 0) {
-            v9 = (float)(int32_t)(uint32_t)*(uint16_u *)&g_14a9519d4 / v7 + (float)(int64_t)(uint64_t)(uint32_t)v3;
-            v8 = as_u32(v9);
-            if (v9 > (float)(int64_t)(uint64_t)(uint32_t)v2) {
-                return as_f32(v8);
+            if ((float)(int32_t)(uint32_t)*(uint16_u *)&g_14a9519d4 / v8 + (float)(int64_t)(uint64_t)(uint32_t)v3 > (float)(int64_t)(uint64_t)(uint32_t)v2) {
+                return;
             }
         }
-        return as_f32(v8);
+        return;
     }
-    return as_f32(v8);
+    return;
 }
 
 void sub_140ea5a00(void)

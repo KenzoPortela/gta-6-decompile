@@ -16,9 +16,9 @@ int32_t sub_1457dab30(struct s_1457dab30_0 *a1)
     return v1;
 }
 
-int8_t sub_1457dab60(struct s_1457dab60_0 *a1)
+void sub_1457dab60(struct s_1457dab60_0 *a1)
 {
-    uint8_t v1, v4, v5;
+    uint8_t v1, v4;
     uint64_t v2;
     uint32_t v3;
 
@@ -31,7 +31,6 @@ int8_t sub_1457dab60(struct s_1457dab60_0 *a1)
     } else {
         v4 = v1;
     }
-    v5 = v4 & 0xfe;
-    a1->f0x8_8 = v5;
-    return v5;
+    a1->f0x8_8 = v4 & 0xfe;
+    return;
 }

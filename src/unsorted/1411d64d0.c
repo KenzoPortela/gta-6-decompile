@@ -38,7 +38,7 @@ uint64_t sub_1411d64f0(struct s_1411d64f0_0 *a1, uint16_t a2)
     if ((v1->f0x10_8 & 0xfe) != 4) {
         v2 = 0xffffffffffffffff;
     } else {
-        v3 = (uint16_t)VCALL(v1, 10)(v1, 0);
+        v3 = ((uint16_t (*)(FD_ANYARGS))VCALL(v1, 10))(v1, 0);
         v4 = *(ptr_u *)&g_14a9b33c0;
         v5 = v4->f0x10_32 & v3;
         if (v5 >= v4->f0x18_32) {

@@ -67,7 +67,7 @@ int32_t sub_144be8a10(struct s_144be8a10_0 *a1, uint32_t a2)
     if (v1 != NULL) {
         v1 = (struct s_144be5450_2 *)sub_14526e340(local_28);
         if (v1 != NULL) {
-            ((void (*)(FD_ANYARGS))sub_144be5450)(local_28, a2, v1,   &v3);
+            sub_144be5450(local_28, a2, v1,   &v3);
             v4 = *(uint32_u *)local_28;
             v5 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
             if (v4 == 0) {

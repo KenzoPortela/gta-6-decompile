@@ -3,9 +3,9 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1427f07f0_1 s_1427f07c0_32
+#define s_1427f07f0_1 s_1427f07c0_16
 
-struct s_1427f07c0_32 {
+struct s_1427f07c0_16 {
     union {
         struct __attribute__((packed)) {
             uint32_t f0x0_32;
@@ -18,10 +18,11 @@ struct s_1427f07c0_32 {
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1427f07c0_32) == 12, "");
+_Static_assert(sizeof(struct s_1427f07c0_16) == 12, "");
 
 struct class_14659e650;
-struct s_1427f07c0_32;
+struct s_1427f07c0_16;
+struct s_1427f07c0_16;
 
 extern uint64_t g_1469161d8;
 extern uint64_t g_1469162e8;
@@ -62,7 +63,7 @@ uint64_t sub_1427f0750(uint64_t a1, uint32_t a2);
 uint64_t sub_1427f0770(uint64_t a1, uint32_t a2);
 uint64_t sub_1427f0790(uint64_t a1, uint32_t a2);
 struct class_14659e650 *sub_1427f07b0(void);
-void sub_1427f07c0(void);
+struct s_1427f07c0_16 *sub_1427f07c0(void);
 void sub_1427f07f0(uint64_t a1, struct s_1427f07f0_1 *a2);
 uint64_t sub_1427f0810(uint64_t a1, uint32_t a2);
 uint64_t sub_1427f0830(uint64_t a1, uint32_t a2);
@@ -73,7 +74,7 @@ uint64_t sub_1427f08a0(uint64_t a1, uint32_t a2);
 uint64_t sub_1427f08c0(uint64_t a1, uint32_t a2);
 uint64_t sub_1427f08e0(uint64_t a1, uint32_t a2);
 struct class_14659e650 *sub_1427f0900(void);
-void sub_1427f0910(void);
+void *sub_1427f0910(void);
 uint64_t sub_1427f0940(uint64_t a1, uint32_t a2);
 uint64_t sub_1427f0960(uint64_t a1, uint32_t a2);
 uint64_t sub_1427f0980(uint64_t a1, uint32_t a2);

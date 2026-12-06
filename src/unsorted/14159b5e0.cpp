@@ -23,7 +23,7 @@ int32_t class_1461a91f0::vf8()
     v6 = (void *)this->f0x10_64;
     v7 = ((uint8_t)v3 == (uint8_t)v5) & v2;
     v8 = (rsi & 0xffffffffffffff00) | v7;
-    v9 = (uint8_t)VCALL(v6, 3)(v6);
+    v9 = ((uint8_t (*)(FD_ANYARGS))VCALL(v6, 3))(v6);
     if ((uint32_t)((uint64_t)v9 - 5) <= 2) {
         return v8;
     }
@@ -39,9 +39,9 @@ int32_t class_1461a91f0::vf8()
     return 0;
 }
 
-void sub_14159b690(void)
+int8_t sub_14159b690(void)
 {
-    return;
+    return 35;
 }
 
 int8_t sub_14159b6a0(struct class_1461a91f0 *a1)

@@ -39,12 +39,14 @@ void sub_142065370(void)
         do {
             v6 = *(uint32_u *)(v3->f0x18_64 + ((uint64_t)(uint16_t)v4 << 2));
             v7 = v5->f0x28_64 + ((uint32_t)(uint16_t)v6 << 4);
-            if (*(uint16_u *)(v7 + 8) != (uint16_t)(v6 >> 16) || *(uint64_u *)v7 == 0) {
-                sub_143923900(v3, (uint16_t)v4);
-                v3 = *(ptr_u *)&g_149095b00;
-                v4 = v4 - 1;
-                v5 = *(ptr_u *)&g_14abbf348;
+            if (*(uint16_u *)(v7 + 8) == (uint16_t)(v6 >> 16)) {
+                if (*(uint64_u *)v7 != 0) goto continue_b7;
             }
+            sub_143923900(v3, (uint16_t)v4);
+            v3 = *(ptr_u *)&g_149095b00;
+            v4 = v4 - 1;
+            v5 = *(ptr_u *)&g_14abbf348;
+        continue_b7:
             v8 = v4 + 1;
             v4 = v8;
         } while ((uint16_t)v4 < (uint16_t)v3->f0x14_32);

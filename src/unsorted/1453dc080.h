@@ -49,11 +49,11 @@ extern v256_t g_14a1519b0;
 extern v256_t g_14a1519d0;
 extern uint32_t g_14a15e2e0;
 
-uint64_t sub_1453dc080(void);
-uint64_t sub_1453dc340(struct s_1453dc340_0 *a1, void *a2);
+void sub_1453dc080(void);
+void sub_1453dc340(struct s_1453dc340_0 *a1, void *a2);
 void sub_1453dc600(void);
 void sub_1453dd100(float a1, struct s_1453dd100_1 *a2);
-uint128_t sub_1453dd430(void *a1, uint32_t a2);
+void sub_1453dd430(void *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

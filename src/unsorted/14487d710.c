@@ -16,6 +16,7 @@ void sub_14487d710(struct class_146688fa0 *a1)
     struct s_14487d710_32 *v6;
     uint8_t v7;
     int32_t v8;
+    bool v12;
     uint8_t local_70[16];
     uint8_t local_60[32];
 
@@ -69,8 +70,9 @@ void sub_14487d710(struct class_146688fa0 *a1)
         }
         v11 = (uint32_t)v3 + 1;
         for (;;) {
+            v12 = v11 == v1;
             if (v11 >= v1) {
-                if (v11 == v1) break;
+                if (v12) break;
             } else {
                 v10 = v11;
                 if (*(uint64_u *)(v2 + v10 * 48) != 0) goto continue_b21;

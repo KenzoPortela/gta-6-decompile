@@ -11,7 +11,7 @@ struct s_14001bdc0_1 *sub_14001bdc0(struct s_14001bdc0_0 *a1, struct s_14001bdc0
     uint64_t v3;
 
     v1 = *(ptr_u *)(a1->f0x8_64 + 0x3b30);
-    v2 = *(uint32_u *)(g_14669bc50 + ((int64_t)(int32_t)VCALL(a1, 1)(a1)   << 2));
+    v2 = *(uint32_u *)(g_14669bc50 + ((int64_t)((int32_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1)   << 2));
     v3 = sub_14001bd40(*(uint64_u *)(v1->f0x10_64 + 128), v2);
     a2->f0x0_64 = a1->f0x8_64;
     a2->f0x8_32 = v3;

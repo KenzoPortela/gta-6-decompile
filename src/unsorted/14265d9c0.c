@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14265d9c0.h"
 
-void sub_14265d9c0(void *a1, float a2)
+uint64_t sub_14265d9c0(void *a1, float a2)
 {
     uint128_t v1, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v20;
     void *v2, *v19;
@@ -30,5 +30,5 @@ void sub_14265d9c0(void *a1, float a2)
     v20 = v_shuffle32x4(v_shuffle32x4(v16 ^ u128(0x8000000080000000, 0x8000000080000000), v17, 0, 4, -1, -1), *(uint128_u *)v19, 0, 1, 2, 7);
     *(uint128_t *)v19 = v20;
     *(uint128_t *)v2 = v3;
-    VCALL(a1, 52)(a1, v20, v18, v17); return;
+    return VCALL(a1, 52)(a1, v20, v18, v17);
 }

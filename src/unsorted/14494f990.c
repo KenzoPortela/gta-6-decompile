@@ -10,8 +10,7 @@ void sub_14494f990(uint64_t a1, struct s_14494f990_1 *a2)
 
     v1 = (struct s_14494f990_32 *)a2->f0x30_64;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1); return;
         }

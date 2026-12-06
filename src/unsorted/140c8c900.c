@@ -204,7 +204,7 @@ int8_t sub_140c8cd20(void *a1, uint32_t a2, struct s_144dd2e20_1 *a3, uint32_t a
     local_48 = *(uint128_u *)a1;
     v2 = (struct s_145414e80_1 *)sub_144dd2e20(&local_48, a3, v1);
     if (v2 != NULL) {
-        ((void (*)(FD_ANYARGS))sub_145414e80)(a2, v2, v1,   &v3,   &v4,   &v5,   &v2);
+        sub_145414e80(a2, v2, v1,   &v3,   &v4,   &v5,   &v2);
         if (v2 != v5) {
             v6 = (void *)a5;
             local_58 = *(uint128_u *)v4;
@@ -244,9 +244,10 @@ int32_t sub_140c8ce30(struct s_144dd2e20_1 *a1, uint32_t a2, struct s_140c8ce30_
 {
     uint64_t rbp;
     int32_t v1;
-    uint32_t v2, v5;
+    uint32_t v2, v6;
     struct s_140c8ce30_32 *v3;
     uint64_t v4;
+    void *v5;
     uint32_t local_30;
     uint32_t local_2c;
 
@@ -261,9 +262,10 @@ int32_t sub_140c8ce30(struct s_144dd2e20_1 *a1, uint32_t a2, struct s_140c8ce30_
         sub_144dd3330(v3->f0xc_32, &local_2c);
         v4 = sub_140326540(local_2c);
         a3->f0xa_8 = a3->f0xa_8 | (uint8_t)v4;
-        v5 = (rbp & 0xffffffffffffff00) | a3->f0x9_8;
+        v5 = (void *)a3 + 8;
+        v6 = (rbp & 0xffffffffffffff00) | a3->f0x9_8;
         sub_144dd3330(v3->f0xc_32, &local_30);
-        if ((uint8_t)sub_140c8cca0(local_30, a1, v5, (void *)a3 + 8) == 0) {
+        if ((uint8_t)sub_140c8cca0(local_30, a1, v6, v5) == 0) {
             return a3->f0x4_32;
         }
     }
@@ -373,13 +375,16 @@ int32_t sub_140c8d0a0(uint32_t a1, struct s_140c8d0a0_1 *a2, uint32_t a3)
         v2 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((a1 >> 17) & 0x1f) << 3));
         if (v2 != NULL) {
             v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v1 << 2));
-            if (((v3 >> 17) & 0x3ff) == a1 >> 22 && (v4 = v2->f0x30_32, (v3 & v4) == v4)) {
-                v5 = (void *)v2->f0x0_64;
-                if (v5 != NULL) {
-                    v6 = v5 + v1 * v2->f0x8_32;
-                    local_48 = *(uint128_u *)a2;
-                    v7 = ((uint32_t)(uint8_t)sub_144e59440(v6, &local_48) - 1) | 7;
-                    return v7;
+            if (((v3 >> 17) & 0x3ff) == a1 >> 22) {
+                v4 = v2->f0x30_32;
+                if ((v3 & v4) == v4) {
+                    v5 = (void *)v2->f0x0_64;
+                    if (v5 != NULL) {
+                        v6 = v5 + v1 * v2->f0x8_32;
+                        local_48 = *(uint128_u *)a2;
+                        v7 = ((uint32_t)(uint8_t)sub_144e59440(v6, &local_48) - 1) | 7;
+                        return v7;
+                    }
                 }
             }
         }

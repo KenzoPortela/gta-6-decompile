@@ -36,10 +36,10 @@ void sub_144f9a2e0(struct s_144f9a2e0_0 *a1, uint32_t a2, uint32_t a3)
     return;
 }
 
-int32_t sub_144f9a3a0(void *a1, uint32_t a2, uint32_t a3)
+void sub_144f9a3a0(void *a1, uint32_t a2, uint32_t a3)
 {
     *(uint32_u *)(a1 + ((uint64_t)a2 << 2)) = a3;
-    return a2;
+    return;
 }
 
 int32_t sub_144f9a3b0(void *a1, uint32_t a2)

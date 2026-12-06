@@ -6,6 +6,7 @@
 #include "unsorted/1400f2130.h"
 #include "unsorted/1402f0770.h"
 #include "unsorted/1402f08d0.h"
+#include "unsorted/14041fe20.h"
 #include "unsorted/140432f60.h"
 #include "unsorted/1409e4c70.h"
 #include "unsorted/140abbe50.h"
@@ -63,11 +64,10 @@ uint64_t sub_141213460(struct s_141213460_0 *a1)
         v3 = (struct s_141213460_32 *)a1->f0x370_64;
         a1->f0x370_64 = local_20;
         if (v3 != NULL) {
-            v4 = v3->f0x30_32;
-            v3->f0x30_32 = v4 - 1;
+            v4 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
             if (v4 == 1) {
                 sub_144e3f350(v3);
-                sub_144d9c130(v3);
+                sub_144d9c130(v3, 64);
             }
         }
     }
@@ -100,11 +100,10 @@ uint64_t sub_141213520(struct s_141213520_0 *a1)
         v3 = (struct s_141213520_32 *)a1->f0x540_64;
         a1->f0x540_64 = local_20;
         if (v3 != NULL) {
-            v4 = v3->f0x30_32;
-            v3->f0x30_32 = v4 - 1;
+            v4 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
             if (v4 == 1) {
                 sub_144e3f350(v3);
-                sub_144d9c130(v3);
+                sub_144d9c130(v3, 64);
             }
         }
     }

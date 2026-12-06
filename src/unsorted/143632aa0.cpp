@@ -8,20 +8,21 @@ int8_t class_146480500::vf11()
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_143632aa0_32 *v4;
+    uint64_t v3, v4;
+    struct s_143632aa0_32 *v5;
 
     v1 = this->f0x2c_32;
     if (v1 == 0) {
         return 0;
     }
     v2 = (void *)this->f0x30_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     for (;;) {
-        v4 = ((struct s_140001830_35 *)(*(ptr_u *)(((char *)(v2)) + v3)));
-        if (v4 != NULL && v4->f0x10_64 != 0) break;
-        v3 = v3 + 8;
-        if ((uint64_t)v1 << 3 == v3) {
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 != NULL && v5->f0x10_64 != 0) break;
+        v4 = v4 + 8;
+        if (v3 == v4) {
             return 0;
         }
     }

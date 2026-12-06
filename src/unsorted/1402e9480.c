@@ -11,10 +11,10 @@ int32_t sub_1402e9480(void)
     uint32_t v1;
 
     if ((uint8_t)sub_144f46280() == 0) {
+        v1 = (rsi & 0xffffffffffffff00) | 1;
         if ((uint8_t)sub_145564830() != 0) {
             return sub_1455b0340();
         }
-        v1 = (rsi & 0xffffffffffffff00) | 1;
     } else {
         v1 = 0;
     }

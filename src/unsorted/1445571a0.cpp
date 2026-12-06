@@ -4,7 +4,7 @@
 #include "unsorted/140180fe0.h"
 #include "unsorted/14582ef60.h"
 
-void sub_1445571a0(void *a1, uint32_t a2)
+uint64_t sub_1445571a0(void *a1, uint32_t a2)
 {
-    ((struct class_146632570 *)((struct class_146632570 *)((uint64_t)a1 - 56)))->vf0(a2); return;
+    return ((struct class_146632570 *)((struct class_146632570 *)((uint64_t)a1 - 56)))->vf0(a2);
 }

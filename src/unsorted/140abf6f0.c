@@ -32,7 +32,7 @@ struct s_140abf6f0_0 *sub_140abf6f0(struct s_140abf6f0_0 *a1, struct s_140abf6f0
     a1->f0x48_16 = a2->f0x48_16;
     a1->f0x40_64 = a2->f0x40_64;
     a1->f0x50_32 = a3;
-    if (__builtin_expect(!!(*(uint32_u *)&g_14ab56f70 != 0), 0)) {
+    if (*(uint32_u *)&g_14ab56f70 != 0) {
         local_58 = *(uint128_t *)&g_14ab56f50;
     } else {
         sub_144f8c5c0(&local_58);
@@ -71,11 +71,11 @@ struct s_140abf6f0_0 *sub_140abf6f0(struct s_140abf6f0_0 *a1, struct s_140abf6f0
                 v8 = 159;
             } else if (v11 == 0) {
                 v13 = v12 == 0;
+                v7 = v13 ? v10 : v12;
                 if ((v12 | v10) == 0) {
                     v14 = 0xffffffff;
                     goto L_b6;
                 }
-                v7 = v13 ? v10 : v12;
                 v8 = ((uint32_t)v13 << 5) | 0xdf;
             } else {
                 v7 = v11;
@@ -119,27 +119,29 @@ int8_t sub_140abf950(void *a1)
     struct s_140abf950_32 *v1;
     uint32_t v2;
     void *v3;
-    uint64_t v4;
-    struct s_140abf950_33 *v5;
-    bool v6;
-    uint8_t v7;
+    uint64_t v4, v5, v9;
+    struct s_140abf950_33 *v6;
+    bool v7;
+    uint8_t v8;
 
     v1 = (struct s_140abf950_32 *)sub_1405c79a0(a1);
     v2 = v1->f0x4_32;
     if (v2 != 0) {
         v3 = (void *)v1->f0x8_64;
-        v4 = 0;
+        v4 = ((uint64_t)v2 << 3) - 8;
+        v5 = 0;
         for (;;) {
-            v5 = *(ptr_u *)(v3 + v4);
-            v6 = (v5->f0x3e8_8 & 0xf) == 3;
-            v7 = v6;
-            if (__builtin_expect(!!(v6), 1)) {
-                return v7;
+            v6 = *(ptr_u *)(v3 + v5);
+            v7 = (v6->f0x3e8_8 & 0xf) == 3;
+            v8 = v7;
+            if (v7) {
+                return v8;
             }
-            if (((uint64_t)v2 << 3) - 8 == v4) {
-                return v7;
+            v9 = v5 + 8;
+            if (v4 == v5) {
+                return v8;
             }
-            v4 = v4 + 8;
+            v5 = v9;
         }
     }
     return 0;
@@ -151,7 +153,7 @@ int8_t sub_140abf9a0(struct s_140abf9a0_0 *a1)
     uint8_t v1;
     void *v2;
 
-    if (__builtin_expect(!!(a1 == NULL || a1->f0x30_8 != 3), 0)) {
+    if (a1 == NULL || a1->f0x30_8 != 3) {
         v1 = 0;
     } else {
         v2 = (void *)a1->f0x28_64;

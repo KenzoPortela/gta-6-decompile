@@ -61,7 +61,7 @@ void sub_1403716a0(uint64_t a1, uint32_t a2, void *a3)
                 v13 = v5->f0x18_32;
                 *(uint64_u *)&g_149c3e0d0 = *(uint64_u *)&g_149c3e0d0 - v13;
                 sub_14041dbe0(v5->f0x8_64, v13);
-                sub_144d9c130(v5);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 40);
                 *(uint32_u *)a3 = *(uint32_u *)a3 - v8;
                 if (v8 != 0) {
                     v3->f0x28_32 = v3->f0x28_32 + (uint64_t)-(uint32_t)v6 + 1;

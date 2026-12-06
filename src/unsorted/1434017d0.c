@@ -5,7 +5,7 @@
 uint64_t sub_1434017d0(struct s_1434017d0_0 *a1)
 {
     if (a1 != NULL) {
-        if ((uint8_t)VCALL(a1, 10)(a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 10))(a1)   != 0) {
             return a1->f0x130_64;
         }
     }

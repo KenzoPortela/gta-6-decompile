@@ -9,7 +9,7 @@
 #include "unsorted/142efaa90.h"
 #include "unsorted/142efabd0.h"
 
-void class_1463a27d0::vf18(uint64_t a2, struct s_142efab10_2 *a3)
+uint64_t class_1463a27d0::vf18(uint64_t a2, struct s_142efab10_2 *a3)
 {
     uint32_t v1, v4;
     struct s_140047dc0_0 *v2;
@@ -20,17 +20,18 @@ void class_1463a27d0::vf18(uint64_t a2, struct s_142efab10_2 *a3)
 
     v1 = a3->f0x30_32;
     if (!(((uint32_t)28 >> (v1 & 0x1f)) & 1)) {
-        return;
+        return v1;
     }
     if ((uint8_t)v1 == 4) {
         if (a3->f0xc0_16 == 12 || a3->f0xc2_16 == 12) {
-            return;
+            return v1;
         }
     }
     v2 = (struct s_140047dc0_0 *)VCALL(a3, 82)(a3);
     if (v2 != NULL) {
         local_4c = 0;
-        if ((uint8_t)sub_140047dc0(v2, this->f0x28_32, &local_4c) != 0) {
+        v2 = (struct s_140047dc0_0 *)sub_140047dc0(v2, this->f0x28_32, &local_4c);
+        if ((uint8_t)(uint64_t)v2 != 0) {
             v3 = this->f0x2c_8;
             v4 = local_4c;
             *(ptr_u *)local_30 = local_48;
@@ -40,8 +41,8 @@ void class_1463a27d0::vf18(uint64_t a2, struct s_142efab10_2 *a3)
             *(uint8_t *)local_48 = v3 ^ 1;
             *(ptr_u *)&local_48[8] = a3;
             *(uint32_u *)&local_48[16] = v4;
-            sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_30)));
+            v2 = (struct s_140047dc0_0 *)sub_1402e5b80(4, local_30);
         }
     }
-    return;
+    return (uint64_t)v2;
 }

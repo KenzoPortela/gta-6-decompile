@@ -5,11 +5,10 @@
 #include "unsorted/140ad5100.h"
 #include "unsorted/141db25b0.h"
 
-uint64_t sub_145ba9270(uint32_t a1, uint32_t a2)
+void sub_145ba9270(uint32_t a1, uint32_t a2)
 {
     uint32_t v1, v2, v3, v4;
-    void *v5, *v6, *v7, *v9;
-    uint64_t v8;
+    void *v5, *v6, *v7, *v8;
 
     sub_141db25b0(((uint64_t)(uint16_t)a1 << 2) + 3);
     v1 = a1 << 1;
@@ -28,13 +27,12 @@ uint64_t sub_145ba9270(uint32_t a1, uint32_t a2)
     v7 = v5 + (uint64_t)(v4 & 0xffff) * 20;
     *(uint16_u *)(v7 + 6) = v1;
     *(uint16_u *)(v7 + 2) = v1;
-    v8 = v1 & 0xffff;
-    v9 = v5 + v8 * 20;
-    *(uint16_u *)(v9 + 4) = v4;
-    *(uint16_u *)v9 = v4;
-    *(uint16_u *)(v9 + 6) = v3;
-    *(uint16_u *)(v9 + 2) = v3;
-    *(uint32_u *)(v9 + 12) = a2;
-    *(uint32_u *)(v9 + 8) = 0;
-    return v8 * 5;
+    v8 = v5 + (uint64_t)(v1 & 0xffff) * 20;
+    *(uint16_u *)(v8 + 4) = v4;
+    *(uint16_u *)v8 = v4;
+    *(uint16_u *)(v8 + 6) = v3;
+    *(uint16_u *)(v8 + 2) = v3;
+    *(uint32_u *)(v8 + 12) = a2;
+    *(uint32_u *)(v8 + 8) = 0;
+    return;
 }

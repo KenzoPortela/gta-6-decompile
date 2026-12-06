@@ -56,7 +56,7 @@ struct s_14571bf70_0;
 
 extern const uint8_t g_1466d3390[];
 
-void sub_14571bc60(uint32_t a1);
+uint64_t sub_14571bc60(uint32_t a1);
 void sub_14571bc90(struct s_14571bc90_0 *a1);
 int32_t sub_14571bcf0(uint32_t a1);
 int32_t sub_14571bd20(uint32_t a1);
@@ -65,8 +65,8 @@ void sub_14571be00(struct s_14571be00_0 *a1);
 int8_t sub_14571be70(struct s_14571be90_0 *a1);
 int8_t sub_14571be90(struct s_14571be90_0 *a1, int32_t a2);
 void *sub_14571bee0(struct s_14571bee0_0 *a1, uint8_t a2);
-uint128_t sub_14571bf70(struct s_14571bf70_0 *a1);
-void sub_14571bf90(uint16_t a1);
+void sub_14571bf70(struct s_14571bf70_0 *a1);
+uint64_t sub_14571bf90(uint16_t a1);
 
 #ifdef __cplusplus
 }

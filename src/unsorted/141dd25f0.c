@@ -8,9 +8,10 @@ void sub_141dd25f0(struct s_141dd25f0_0 *a1)
 {
     uint32_t v1, v3, v4, v5, v9;
     void *v2;
-    uint64_t v6, v10;
+    uint64_t v6, v11;
     struct s_141dd25f0_32 *v7;
     struct s_141dd25f0_33 *v8;
+    bool v10;
 
     v1 = a1->f0x0_32;
     v2 = (void *)a1->f0x8_64;
@@ -46,16 +47,17 @@ void sub_141dd25f0(struct s_141dd25f0_0 *a1)
         }
         v9 = v4 + 1;
         for (;;) {
+            v10 = v9 == v3;
             if (v9 >= v3) {
-                if (v9 == v3) break;
+                if (v10) break;
             } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v9 >> 4) * 272 + (v9 & 0xf)))) goto continue_b18;
             v9 = v9 + 1;
         }
         v9 = v3;
     continue_b18:
-        v10 = ((v9 & 0xf) << 4) + ((uint64_t)(v9 >> 4) * 272 + (uint64_t)v2);
-        v7 = (struct s_141dd25f0_32 *)(v10 + 16);
+        v11 = ((v9 & 0xf) << 4) + ((uint64_t)(v9 >> 4) * 272 + (uint64_t)v2);
+        v7 = (struct s_141dd25f0_32 *)(v11 + 16);
         v4 = v9;
-    } while (v10 != (uint64_t)(a1->f0x0_32 & 0xfffffff) * 272 + a1->f0x8_64);
+    } while (v11 != (uint64_t)(a1->f0x0_32 & 0xfffffff) * 272 + a1->f0x8_64);
     return;
 }

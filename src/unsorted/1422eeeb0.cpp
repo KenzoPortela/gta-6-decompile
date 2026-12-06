@@ -41,7 +41,7 @@ void class_1466255f0::vf12(void *a2)
         *(uint16_u *)&local_38[4] = 0xff01;
         *(uint32_u *)local_40 = v7;
         *(uint16_u *)&local_40[4] = v6;
-        sub_140592930(v3, v4, (uint32_t)v5, ((struct s_140063cc0_0 *)(local_40)), ((uint64_t)(a2)), v2, 11, ((uint64_t)(local_38)));
+        sub_140592930(v3, v4, (uint32_t)v5, local_40, a2, v2, 11, local_38);
     }
     return;
 }

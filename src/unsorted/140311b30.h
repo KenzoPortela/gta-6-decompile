@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_140311b30_36 s_140004430_0
-#define s_140311b30_52 s_140006660_38
+#define s_140311b30_52 s_140004430_0
 #define s_140311b30_39 s_140031a00_35
 #define s_140311b30_32 s_140001550_32
 #define s_140311b30_34 s_140003a10_33
@@ -89,7 +89,7 @@ extern uint8_t g_14855d054;
 extern uint64_t g_148562680;
 extern uint64_t g_148562690;
 
-uint64_t sub_140311b30(uint32_t a1, uint32_t a2, uint32_t a3, uint8_t a4, uint8_t a5, uint64_t a6);
+void sub_140311b30(uint32_t a1, uint32_t a2, uint32_t a3, uint8_t a4, uint8_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

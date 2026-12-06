@@ -6,7 +6,7 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/1453a8520.h"
 
-void class_1462eb240::vf3()
+uint64_t class_1462eb240::vf3()
 {
     void *v1;
     int64_t v2;
@@ -17,5 +17,5 @@ void class_1462eb240::vf3()
     v2 = this->f0x34_32;
     v3 = (struct s_1453a8520_0 *)this->f0x38_64;
     sub_1453a8520(v3, ((struct s_140001830_35 *)(((char *)((void *)v3)) + v2 * 24)), v2);
-    sub_144d9dab0(((struct s_140004b40_0 *)(v1))); return;
+    return ((uint64_t)(sub_144d9dab0(((struct s_140004b40_0 *)(v1)))));
 }

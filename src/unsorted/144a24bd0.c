@@ -43,7 +43,7 @@ int32_t sub_144a24bd0(struct s_144a24bd0_0 *a1, float a2)
     if (v3 == NULL) {
         v4 = 0;
     } else {
-        if ((uint8_t)VCALL(v3, 22)(v3)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 22))(v3)   == 0) {
             v4 = 0;
         } else {
             if (v3->f0x1a8_64 != 0) {

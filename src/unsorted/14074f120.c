@@ -51,7 +51,7 @@ void sub_14074f120(void)
                 v11 = 0;
                 v12 = 0;
             } else {
-                v15 = sub_14074f330((void *)v14 + 3288, 0);
+                v15 = ((uint64_t (*)(FD_ANYARGS))sub_14074f330)((void *)v14 + 3288, 0, 0);
                 v16 = sub_14074f2b0(v14->f0xde8_64);
                 v17 = sub_14074f2d0(v14->f0xde8_64);
                 v11 = -(uint32_t)(uint8_t)sub_14074f300(v14->f0xde8_64);

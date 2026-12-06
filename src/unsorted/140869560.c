@@ -34,9 +34,9 @@ void sub_1408695a0(struct s_1408695a0_0 *a1, uint8_t a2, struct s_140ed3180_1 *a
     }
     v2 = a1->f0x128_64;
     v3 = a1->f0x8c_32;
-    if (__builtin_expect(!!((uint32_t)v3 == a1->f0x88_32), 0)) {
+    if ((uint32_t)v3 == a1->f0x88_32) {
         v4 = v3 / 2;
-        sub_140987450((void *)a1 + 136, (uint32_t)(((uint32_t)(v3 + 1) > 2 ? v4 : 1) + v3));
+        ((void (*)(FD_ANYARGS))sub_140987450)((void *)a1 + 136, (uint32_t)(((uint32_t)(v3 + 1) > 2 ? v4 : 1) + v3), __noarg);
         v5 = a1->f0x8c_32;
     } else {
         v5 = (uint32_t)v3;
@@ -47,7 +47,7 @@ void sub_1408695a0(struct s_1408695a0_0 *a1, uint8_t a2, struct s_140ed3180_1 *a
     if (v6 != NULL) {
         sub_140869770(v7, a2, a3, a4, v2, v1);
     }
-    if (__builtin_expect(!!((uint8_t)sub_140869680(*(uint64_u *)(v7 + 128)) != 0), 0)) {
+    if ((uint8_t)sub_140869680(*(uint64_u *)(v7 + 128)) != 0) {
         a1->f0x205_8 = a1->f0x205_8 | 1;
     }
     return;
@@ -55,7 +55,7 @@ void sub_1408695a0(struct s_1408695a0_0 *a1, uint8_t a2, struct s_140ed3180_1 *a
 
 int8_t sub_140869680(struct s_140869680_0 *a1)
 {
-    if (__builtin_expect(!!(a1->f0x20_32 != 0), 0)) {
+    if (a1->f0x20_32 != 0) {
         return (a1->f0x24_8 & 4) >> 2;
     }
     return 0;
@@ -83,25 +83,18 @@ void sub_1408696a0(struct s_1408696a0_0 *a1)
     return;
 }
 
-float sub_140869730(struct s_140869730_0 *a1, float a2)
+void sub_140869730(struct s_140869730_0 *a1, float a2)
 {
-    uint32_t v1;
-    float v2, v3;
+    float v1;
 
-    if (0.0f >= a2) {
-        v1 = 0;
-    } else {
+    if (!(0.0f >= a2)) {
         a1->f0x340_f32 = a2;
-        v2 = a1->f0x34c_f32;
-        if (__builtin_expect(!!(v2 >= 0.0f), 0)) {
-            v3 = f32_max_x86(v2, a2 * 1.1f);
-            a1->f0x34c_f32 = v3;
-            v1 = as_u32(v3);
-        } else {
-            v1 = 0;
+        v1 = a1->f0x34c_f32;
+        if (v1 >= 0.0f) {
+            a1->f0x34c_f32 = f32_max_x86(v1, a2 * 1.1f);
         }
     }
-    return as_f32(v1);
+    return;
 }
 
 struct s_140869770_0 *sub_140869770(struct s_140869770_0 *a1, uint8_t a2, struct s_140ed3180_1 *a3, struct s_140869770_3 *a4, uint64_t a5, uint64_t a6)
@@ -134,8 +127,8 @@ struct s_140869770_0 *sub_140869770(struct s_140869770_0 *a1, uint8_t a2, struct
     a1->f0x134_8 = v5;
     a1->f0x134_8 = ((a4->f0x30_16 == 0) << 1) | v5;
     a1->f0xc8_64 = v_fmul32x4(v_sitof32x4(v_zext8to32x4((uint32_t)insert128((uint128_t)v3, a4->f0x238_8, 8, 8))), u128(0x3b8080813b808081, 0x3b8080813b808081));
-    sub_1453fbe20(a1);
-    if (__builtin_expect(!!(a2 != 0), 0)) {
+    ((uint64_t (*)(FD_ANYARGS))sub_1453fbe20)(a1, v5);
+    if (a2 != 0) {
         sub_140869af0(a1);
         sub_140ed3180(a1, a3);
     }
@@ -143,7 +136,7 @@ struct s_140869770_0 *sub_140869770(struct s_140869770_0 *a1, uint8_t a2, struct
     return a1;
 }
 
-uint128_t sub_1408698d0(struct s_1408698d0_0 *a1, void *a2)
+void sub_1408698d0(struct s_1408698d0_0 *a1, void *a2)
 {
     void *v1;
     v256_t v2, v3;
@@ -157,7 +150,7 @@ uint128_t sub_1408698d0(struct s_1408698d0_0 *a1, void *a2)
     v3 = *(v256_u *)a2;
     *(v256_u *)((void *)a1 + 144) = *(v256_u *)v1;
     *(v256_u *)((void *)a1 + 112) = v3;
-    return trunc128_256(v3);
+    return;
 }
 
 struct s_140869920_0 *sub_140869920(struct s_140869920_0 *a1)
@@ -224,40 +217,42 @@ struct s_140869920_0 *sub_140869920(struct s_140869920_0 *a1)
 
 int8_t sub_140869af0(struct s_140869af0_0 *a1)
 {
-    uint16_t v1, v6, v10, v12;
-    uint8_t v2, v11;
-    uint128_t v3, v5, v7, v8, v9, v13;
+    uint16_t v1, v6, v11, v13;
+    uint8_t v2, v12;
+    uint128_t v3, v5, v7, v9, v10, v14;
     struct s_140869af0_32 *v4;
+    float v8;
 
     v1 = a1->f0x132_16;
     v2 = a1->f0x134_8;
-    if (__builtin_expect(!!((v2 & 0x40) != 0), 0)) {
+    if ((v2 & 0x40) != 0) {
         __unknown("unlifted vcvtph2ps",   v1,   &v3);
         if (as_f32((uint32_t)v3) > 0.0f) {
             v4 = (struct s_140869af0_32 *)a1->f0x80_64;
             __unknown("unlifted vcvtph2ps",   v1,   &v5);
             v6 = v4->f0x234_16;
             __unknown("unlifted vcvtph2ps",   v4->f0x236_16,   &v7);
-            __unknown("unlifted vcvtph2ps",   v6,   &v8);
-            __unknown("unlifted vcvtps2ph",   insert128(0x3f800000, as_u32((1.0f - as_f32((uint32_t)v5) / as_f32((uint32_t)v7)) * as_f32((uint32_t)v8)), 0, 32),   &v9);
-            v10 = (uint32_t)v9;
-            a1->f0x132_16 = v10;
-            v11 = v2 & 0xbf;
-            a1->f0x134_8 = v11;
-            return v11;
+            v8 = 1.0f - as_f32((uint32_t)v5) / as_f32((uint32_t)v7);
+            __unknown("unlifted vcvtph2ps",   v6,   &v9);
+            __unknown("unlifted vcvtps2ph",   insert128(0x3f800000, as_u32(v8 * as_f32((uint32_t)v9)), 0, 32),   &v10);
+            v11 = (uint32_t)v10;
+            a1->f0x132_16 = v11;
+            v12 = v2 & 0xbf;
+            a1->f0x134_8 = v12;
+            return v12;
         }
-        v12 = *(uint16_u *)(a1->f0x80_64 + 564);
+        v13 = *(uint16_u *)(a1->f0x80_64 + 564);
     } else {
-        __unknown("unlifted vcvtph2ps",   v1,   &v13);
-        if (!(0.0f >= as_f32((uint32_t)v13))) {
-            v11 = v2 & 0xbf;
-            a1->f0x134_8 = v11;
-            return v11;
+        __unknown("unlifted vcvtph2ps",   v1,   &v14);
+        if (!(0.0f >= as_f32((uint32_t)v14))) {
+            v12 = v2 & 0xbf;
+            a1->f0x134_8 = v12;
+            return v12;
         }
-        v12 = *(uint16_u *)(a1->f0x80_64 + 564);
+        v13 = *(uint16_u *)(a1->f0x80_64 + 564);
     }
-    a1->f0x132_16 = v12;
-    v11 = v2 & 0xbf;
-    a1->f0x134_8 = v11;
-    return v11;
+    a1->f0x132_16 = v13;
+    v12 = v2 & 0xbf;
+    a1->f0x134_8 = v12;
+    return v12;
 }

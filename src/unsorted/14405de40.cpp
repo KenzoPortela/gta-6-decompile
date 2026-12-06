@@ -6,24 +6,24 @@
 #include "unsorted/1411a1c30.h"
 #include "unsorted/14405de90.h"
 
-void class_1465a1930::vf2()
+int8_t class_1465a1930::vf2()
 {
-    struct s_14405de40_32 *v1;
-    uint32_t v2, v3;
+    uint64_t v1;
+    struct s_14405de40_32 *v2;
+    uint32_t v3, v4;
 
-    if ((uint8_t)this->vf4() == 0) {
-        v1 = (struct s_14405de40_32 *)this->f0x30_64;
-        v2 = this->f0x38_32;
-        v3 = this->f0x48_32 + 1;
-        for (;;) {
-            this->f0x48_32 = v3;
-            if ((uint8_t)this->vf4() != 0) break;
-            if ((uint8_t)sub_14405de90(v1->f0x8_64, v2, v3) != 0) {
-                v3 = v3 + 1;
-            } else {
-                break;
-            }
-        }
+    v1 = this->vf4();
+    if ((uint8_t)v1 == 0) {
+        v2 = (struct s_14405de40_32 *)this->f0x30_64;
+        v3 = this->f0x38_32;
+        v4 = this->f0x48_32 + 1;
+        do {
+            this->f0x48_32 = v4;
+            v1 = this->vf4();
+            if ((uint8_t)v1 != 0) break;
+            v1 = sub_14405de90(v2->f0x8_64, v3, v4);
+            v4 = v4 + 1;
+        } while ((uint8_t)v1 != 0);
     }
-    return;
+    return v1;
 }

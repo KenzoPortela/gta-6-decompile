@@ -75,7 +75,7 @@ void sub_14040d870(struct s_14040d870_0 *a1)
     return;
 }
 
-void class_146385480::vf1(void *a2, struct s_140050480_35 *a3, uint16_t a4, uint16_t a5)
+struct class_146385ef0 *class_146385480::vf1(void *a2, struct s_140050480_35 *a3, uint16_t a4, uint16_t a5)
 {
     uint16_t v1;
     struct class_146385ef0 *v2;
@@ -86,7 +86,7 @@ void class_146385480::vf1(void *a2, struct s_140050480_35 *a3, uint16_t a4, uint
         ((struct class_1463854c0 *)((struct class_1463854c0 *)v2))->ctor(*(uint32_u *)a2, a3, ((struct class_146385460 *)(this)), a4, v1);
         v2->vt = ((struct class_146385ef0_vtbl *)((void *)&g_146385ef0));
     }
-    return;
+    return v2;
 }
 
 void sub_14040da20(struct s_14040da20_0 *a1)

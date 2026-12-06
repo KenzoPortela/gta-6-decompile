@@ -318,7 +318,7 @@ int32_t sub_1406fa040(struct s_1406fa040_0 *a1);
 uint64_t sub_1406fa050(struct s_1406fa050_0 *a1, struct s_1406fa050_1 *a2, uint32_t a3);
 uint64_t sub_1406fa110(struct s_1406fa110_0 *a1, uint8_t a2);
 int32_t sub_1406fa320(struct s_1406fa320_0 *a1, struct s_1406fa320_1 *a2, void *a3, void *a4, uint8_t a5);
-uint64_t sub_1406fa6f0(struct s_1406fa6f0_0 *a1, struct s_1406fa6f0_1 *a2, struct s_142238620_1 *a3, uint32_t a4, uint64_t a5);
+void sub_1406fa6f0(struct s_1406fa6f0_0 *a1, struct s_1406fa6f0_1 *a2, struct s_142238620_1 *a3, uint32_t a4, uint64_t a5);
 void *sub_1406faeb0(void);
 void sub_1406faec0(void *a1);
 void sub_1406faed0(void *a1, uint32_t a2);

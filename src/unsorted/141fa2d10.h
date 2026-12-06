@@ -25,7 +25,7 @@ struct class_14623b780 { union { struct class_14623b780_vtbl *vt; uint64_t f0x0_
 struct class_14623b780 * ctor(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3, uint32_t a4); struct class_14623b780 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14623b780) == 1040, "");
+_Static_assert(sizeof(struct class_14623b780) == 1640, "");
 
 struct class_14623b780;
 struct s_1400016d0_33;

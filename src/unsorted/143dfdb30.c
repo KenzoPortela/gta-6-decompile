@@ -11,7 +11,7 @@ int8_t sub_143dfdb30(struct s_141406f30_0 *a1, void *a2)
     return v1;
 }
 
-void sub_143dfdb50(struct s_143dfdb50_0 *a1)
+int8_t sub_143dfdb50(struct s_143dfdb50_0 *a1)
 {
     struct s_143dfdb50_32 *v1;
     uint64_t v2;
@@ -19,5 +19,5 @@ void sub_143dfdb50(struct s_143dfdb50_0 *a1)
     v1 = (struct s_143dfdb50_32 *)a1->f0x0_64;
     v2 = sub_143dfdb30(v1->f0x0_64, v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v2;
-    return;
+    return v2;
 }

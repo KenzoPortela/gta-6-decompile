@@ -7,7 +7,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void sub_144306290(struct s_144306290_0 *a1, struct s_141305900_0 *a2)
+int32_t sub_144306290(struct s_144306290_0 *a1, struct s_141305900_0 *a2)
 {
     struct s_144306290_32 *v1;
     void *v2, *v3, *v6;
@@ -45,5 +45,5 @@ void sub_144306290(struct s_144306290_0 *a1, struct s_141305900_0 *a2)
     }
     v1->f0x3c_32 = v5 + 1;
     *(ptr_u *)(v6 + ((uint64_t)(uint32_t)v5 << 3)) = a2;
-    return;
+    return v5;
 }

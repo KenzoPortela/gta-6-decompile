@@ -8,9 +8,9 @@
 
 struct s_141fd4010_0 *sub_141fd4010(struct s_141fd4010_0 *a1, struct s_141fd4010_1 *a2)
 {
-    uint64_t v1, v8;
+    uint64_t v1, v8, v9;
     uint32_t v2, v3, v4, v6;
-    void *v5, *v7, *v9;
+    void *v5, *v7, *v10;
 
     if ((void *)a2 == a1) {
         return a1;
@@ -32,14 +32,15 @@ struct s_141fd4010_0 *sub_141fd4010(struct s_141fd4010_0 *a1, struct s_141fd4010
             v6 = 0;
         } else {
             v7 = (void *)a2->f0x8_64;
-            v8 = 0;
+            v8 = (uint64_t)v4 << 2;
+            v9 = 0;
             do {
-                v9 = v5 + v8;
-                if (v9 != NULL) {
-                    *(uint32_u *)v9 = *(uint32_u *)(v7 + v8);
+                v10 = v5 + v9;
+                if (v10 != NULL) {
+                    *(uint32_u *)v10 = *(uint32_u *)(v7 + v9);
                 }
-                v8 = v8 + 4;
-            } while ((uint64_t)v4 << 2 != v8);
+                v9 = v9 + 4;
+            } while (v8 != v9);
             v6 = a2->f0x4_32;
             v5 = (void *)a1->f0x8_64;
         }

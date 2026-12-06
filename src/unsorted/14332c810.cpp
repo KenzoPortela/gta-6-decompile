@@ -9,7 +9,7 @@ int32_t class_1463ebea0__vf0(void)
 
 struct class_1463ebf00 *class_1463ebf00::ctor()
 {
-    this->vt = ((struct class_1463ebf00_vtbl *)((void *)&g_1463ebf00));
+    this->vt = (void *)&g_1463ebf00;
     this->f0x8_8 = 1;
     return this;
 }
@@ -21,7 +21,7 @@ int32_t class_1463ebf00__vf0(void)
 
 struct class_1463ebf60 *class_1463ebf60::ctor(uint32_t a2, uint8_t a3, uint32_t a4)
 {
-    this->vt = ((struct class_1463ebf60_vtbl *)((void *)&g_1463ebf60));
+    this->vt = (void *)&g_1463ebf60;
     this->f0x10_32 = a2;
     this->f0x14_8 = a3;
     this->f0x18_32 = a4;
@@ -42,7 +42,7 @@ struct class_1463ebfc0 *class_1463ebfc0::ctor(uint32_t a2, uint32_t a3, uint32_t
     v1 = a7;
     v2 = a5;
     v3 = a6;
-    this->vt = ((struct class_1463ebfc0_vtbl *)((void *)&g_1463ebfc0));
+    this->vt = (void *)&g_1463ebfc0;
     this->f0x10_32 = a2;
     this->f0x14_32 = a3;
     this->f0x18_32 = a4;
@@ -64,7 +64,7 @@ struct class_1463ec020 *class_1463ec020::ctor(uint32_t a2, uint8_t a3, uint32_t 
 
     v1 = a5;
     v2 = a6;
-    this->vt = ((struct class_1463ec020_vtbl *)((void *)&g_1463ec020));
+    this->vt = (void *)&g_1463ec020;
     this->f0x10_32 = a2;
     this->f0x14_8 = a3;
     this->f0x18_32 = a4;

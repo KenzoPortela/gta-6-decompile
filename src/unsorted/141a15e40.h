@@ -67,15 +67,15 @@ struct s_141a15f80_0;
 
 extern const uint8_t g_1465fa518[];
 
-void sub_141a15e90(struct class_1465f7200 *a1, uint32_t a2, struct s_141a15f40_1 *a3);
+int8_t sub_141a15e90(struct class_1465f7200 *a1, uint32_t a2, struct s_141a15f40_1 *a3);
 void sub_141a15f40(struct s_141a16030_0 *a1, struct s_141a15f40_1 *a2);
 struct s_141a15f80_0 *sub_141a15f80(struct s_141a15f80_0 *a1);
-uint128_t sub_141a15fc0(struct s_141a16030_0 *a1, struct s_141a15fc0_1 *a2);
+void sub_141a15fc0(struct s_141a16030_0 *a1, struct s_141a15fc0_1 *a2);
 int32_t sub_141a16000(uint32_t a1);
 int32_t sub_141a16010(uint32_t a1);
 void sub_141a16030(struct s_141a16030_0 *a1, int32_t a2);
-uint128_t sub_141a16060(struct s_141a16060_0 *a1, uint128_t a2);
-uint128_t sub_141a16090(struct s_141a16090_0 *a1, uint128_t a2);
+void sub_141a16060(struct s_141a16060_0 *a1, uint128_t a2);
+void sub_141a16090(struct s_141a16090_0 *a1, uint128_t a2);
 
 #ifdef __cplusplus
 }

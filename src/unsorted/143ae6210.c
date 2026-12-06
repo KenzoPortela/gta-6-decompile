@@ -28,11 +28,13 @@ void sub_143ae6210(struct s_143ae6210_0 *a1)
         v2 = *(ptr_u *)&g_14abbe2e8;
         v3 = v1 & 0x1ffff;
         v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-        if ((~v4 & v2->f0x30_32) == 0 && (v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
-            v5 = (void *)v2->f0x0_64;
-            if (v5 != NULL) {
-                local_58 = *(uint128_t *)(v5 + v3 * v2->f0x8_32 + 112);
-                sub_144dc3790(&local_58, &local_68);
+        if ((~v4 & v2->f0x30_32) == 0) {
+            if ((v4 & 0x7fe0000) == (v1 & 0xfffe0000)) {
+                v5 = (void *)v2->f0x0_64;
+                if (v5 != NULL) {
+                    local_58 = *(uint128_t *)(v5 + v3 * v2->f0x8_32 + 112);
+                    sub_144dc3790(&local_58, &local_68);
+                }
             }
         }
     }

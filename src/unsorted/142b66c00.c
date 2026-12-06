@@ -12,8 +12,8 @@
 #include "unsorted/140de9ed0.h"
 #include "unsorted/141288380.h"
 #include "unsorted/1413124e0.h"
-#include "unsorted/141643590.h"
 #include "unsorted/141c0a730.h"
+#include "unsorted/142b4db90.h"
 #include "unsorted/143032d40.h"
 #include "unsorted/1450ed6c0.h"
 #include "unsorted/1455db8cc.h"
@@ -102,7 +102,9 @@ void sub_142b66c30(struct s_142b66c30_0 *a1, struct s_140de9ed0_0 *a2, uint8_t a
         v11 = *(ptr_u *)&g_14ab7f988;
         v12 = (struct s_140a0ae50_0 *)a1->f0x310_64;
         v13 = (struct s_142b66c30_37 *)a1->f0x18_64;
-        if (v13 == NULL || (v13->f0xd0_32 & 0x7ff) != 322) {
+        if (v13 == NULL) {
+            v14 = NULL;
+        } else if ((v13->f0xd0_32 & 0x7ff) != 322) {
             v14 = NULL;
         } else {
             v15 = (struct s_142b66c30_38 *)sub_1408fea70(v13->f0x238_64);
@@ -120,7 +122,9 @@ void sub_142b66c30(struct s_142b66c30_0 *a1, struct s_140de9ed0_0 *a2, uint8_t a
         *(uint64_u *)local_c8 = 0;
         *(uint64_u *)&local_c8[8] = 0x3f80000000000000;
         v17 = (struct s_142b66c30_37 *)a1->f0x18_64;
-        if (v17 == NULL || (v17->f0xd0_32 & 0x7ff) != 322) {
+        if (v17 == NULL) {
+            v18 = 0;
+        } else if ((v17->f0xd0_32 & 0x7ff) != 322) {
             v18 = 0;
         } else {
             v19 = (struct s_142b66c30_40 *)sub_1408fea70(v17->f0x238_64);

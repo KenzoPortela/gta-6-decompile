@@ -32,10 +32,13 @@ uint64_t sub_1400b1dd0(uint32_t a1, uint32_t a2)
         return 0;
     }
     v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-    if (((v5 >> 17) & 0x3ff) == v2 >> 22 && (v6 = v4->f0x30_32, (v5 & v6) == v6)) {
-        v7 = (void *)v4->f0x0_64;
-        if (v7 != NULL) {
-            return sub_144eaa5a0(*(uint32_u *)(v7 + (uint32_t)v3 * v4->f0x8_32 + 156));
+    if (((v5 >> 17) & 0x3ff) == v2 >> 22) {
+        v6 = v4->f0x30_32;
+        if ((v5 & v6) == v6) {
+            v7 = (void *)v4->f0x0_64;
+            if (v7 != NULL) {
+                return sub_144eaa5a0(*(uint32_u *)(v7 + (uint32_t)v3 * v4->f0x8_32 + 156));
+            }
         }
     }
     return 0;

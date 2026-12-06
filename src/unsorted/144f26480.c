@@ -20,7 +20,7 @@ uint64_t class_14639b670__vf7(struct class_14639b670 *self)
         }
     } while (v1 == (uint64_t)class_14639b670__vf7);
     if (v1 == (uint64_t)class_14639c610__vf7) {
-        return class_14639c610__vf7((struct class_14639c610 *)self);
+        return class_14639c610__vf7((struct class_14639c610 *)self, class_14639b670__vf7);
     }
     return ((fn_t)v1)(self, class_14639b670__vf7);
 }

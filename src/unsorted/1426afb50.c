@@ -34,7 +34,7 @@ void sub_1426afb50(struct s_1426afb50_0 *a1, uint64_t a2)
             if ((v6->f0x20_8 & 2) != 0) {
                 v4 = v4 + 1;
             } else {
-                if ((uint8_t)VCALL(v6, 18)(v6, a2)   == 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 18))(v6, a2)   == 0) {
                     if ((uint8_t)sub_1426afcb0(v6->f0x6e_16) != 0) {
                         v4 = v4 + 1;
                         goto continue_b13;

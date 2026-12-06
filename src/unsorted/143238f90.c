@@ -17,10 +17,10 @@
 #include "unsorted/1456fdce0.h"
 #include "unsorted/145b22a60.h"
 
-void sub_143238f90(void)
+uint64_t sub_143238f90(void)
 {
     sub_143238fb0();
-    sub_145b22e20(); return;
+    return sub_145b22e20();
 }
 
 void sub_143238fb0(void)

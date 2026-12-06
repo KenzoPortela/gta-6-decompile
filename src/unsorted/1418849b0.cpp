@@ -18,7 +18,7 @@ void class_146208640::vf18(struct s_1401ec2b0_35 *a2)
     return;
 }
 
-void sub_1418849d0(struct s_1418849d0_0 *a1, struct s_1418849d0_1 *a2)
+uint64_t sub_1418849d0(struct s_1418849d0_0 *a1, struct s_1418849d0_1 *a2)
 {
     struct s_1418849d0_32 *v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
@@ -30,12 +30,12 @@ void sub_1418849d0(struct s_1418849d0_0 *a1, struct s_1418849d0_1 *a2)
     v1 = (struct s_1418849d0_32 *)a1->f0x108_64;
     if (a2 == NULL) {
         sub_141884c70(v1);
-        sub_1450354d0(((struct s_14002eb40_35 *)(a1->f0x108_64))); return;
+        return sub_1450354d0(a1->f0x108_64);
     }
     if (v1->f0x9a_16 != 0) {
         v2 = *(uint128_t *)a2;
-        v3 = *(uint128_t *)(((char *)((void *)a2)) + 16);
-        v4 = *(uint128_t *)(((char *)((void *)a2)) + 32);
+        v3 = *(uint128_t *)((void *)a2 + 16);
+        v4 = *(uint128_t *)((void *)a2 + 32);
         v5 = a2->f0x38_32;
         v6 = v_shuffle32x4(v3, v3, 1, 2, 4, 7);
         v7 = v_shuffle32x4(v2, v2, 2, 0, 5, 7);
@@ -95,5 +95,5 @@ void sub_1418849d0(struct s_1418849d0_0 *a1, struct s_1418849d0_1 *a2)
         } while (v33 < v1->f0x9a_16);
     }
     sub_141884c70(v1);
-    sub_1450354d0(((struct s_14002eb40_35 *)(a1->f0x108_64))); return;
+    return sub_1450354d0(a1->f0x108_64);
 }

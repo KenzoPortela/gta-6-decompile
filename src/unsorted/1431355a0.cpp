@@ -16,7 +16,7 @@
 #include "unsorted/144fc2180.h"
 #include "unsorted/14550f720.h"
 
-void sub_1431355a0(struct class_1463cdb30 *a1, uint64_t a2)
+void sub_1431355a0(struct class_1463cdb30 *a1)
 {
     sub_1431355b0(a1); return;
 }
@@ -46,7 +46,7 @@ struct class_1463cdc30 *sub_143135600(struct s_1405e5d30_1 *a1)
 
     v1 = (struct class_1463cdc30 *)sub_144f97130(576);
     ((struct class_1463cdc30 *)(v1))->ctor(a1);
-    sub_1431355a0(((struct class_1463cdb30 *)(v1)), ((uint64_t)(a1)));
+    sub_1431355a0(v1);
     return v1;
 }
 
@@ -55,7 +55,7 @@ void class_1463cdc30::vf5()
     uint64_t v1;
 
     if (this->f0x8_64 == 0) {
-        v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dec588)))));
+        v1 = sub_140264850(*(uint64_u *)&g_146dec588);
         this->vt->vf1(this, v1, 1); return;
     }
     return;
@@ -68,8 +68,8 @@ void *class_1463cdc30::vf7(void *a2)
     uint8_t local_98[136];
 
     v1 = (struct s_143135680_32 *)this->f0x8_64;
-    sub_14550f720(local_98, ((void *)("%d_%d")), v1->f0x40_32, v1->f0x44_32);
-    ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, local_98,   &v2);
+    sub_14550f720(local_98, "%d_%d", v1->f0x40_32, v1->f0x44_32);
+    sub_144fc2180(0, local_98,   &v2);
     *(uint32_u *)a2 = v2;
     return a2;
 }
@@ -79,7 +79,7 @@ void *class_1463cdc30::vf12(void *a2)
     void *v1;
 
     if ((*(uint8_t *)(this->f0x8_64 + 72) & 1) != 0) {
-        v1 = ((char *)((void *)this)) + 464;
+        v1 = (void *)this + 464;
     } else {
         v1 = (void *)this->f0x40_64;
     }
@@ -92,7 +92,7 @@ void *class_1463cdc30::vf13(void *a2)
     void *v1;
 
     if ((*(uint8_t *)(this->f0x8_64 + 72) & 1) != 0) {
-        v1 = ((char *)((void *)this)) + 464;
+        v1 = (void *)this + 464;
     } else {
         v1 = (void *)this->f0x40_64;
     }
@@ -106,7 +106,7 @@ struct class_1463cdbb0 *sub_143135710(struct s_1405e5d30_1 *a1)
 
     v1 = (struct class_1463cdbb0 *)sub_144f97130(464);
     ((struct class_1463cdbb0 *)(v1))->ctor(a1);
-    sub_1431355a0(((struct class_1463cdb30 *)(v1)), ((uint64_t)(a1)));
+    sub_1431355a0(v1);
     return v1;
 }
 
@@ -115,7 +115,7 @@ void class_1463cdbb0::vf5()
     uint64_t v1;
 
     if (this->f0x8_64 == 0) {
-        v1 = ((uint64_t)(sub_140264850(((struct s_14005bce0_43 *)(*(uint64_u *)&g_146dec4a8)))));
+        v1 = sub_140264850(*(uint64_u *)&g_146dec4a8);
         this->vt->vf1(this, v1, 1); return;
     }
     return;

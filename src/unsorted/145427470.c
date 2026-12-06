@@ -24,9 +24,8 @@ float sub_145427470(void *a1, int32_t a2, uint128_t a3)
         v6 = v5;
     } else {
         v7 = v3 * 1.1f;
-        if (v5 > v7) {
-            v6 = v7;
-        } else {
+        v6 = v7;
+        if (!(v5 > v7)) {
             v6 = v5;
         }
     }

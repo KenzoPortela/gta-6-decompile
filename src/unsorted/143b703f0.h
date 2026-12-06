@@ -17,7 +17,7 @@ void sub_143b703f0(struct class_14652c990 *a1);
 void sub_143b70450(struct s_143b70450_0 *a1);
 void sub_143b70460(struct class_14652c990 *a1);
 void sub_143b70480(struct class_14652c990 *a1);
-uint128_t sub_143b70490(void *a1, void *a2);
+void sub_143b70490(void *a1, void *a2);
 
 #ifdef __cplusplus
 }

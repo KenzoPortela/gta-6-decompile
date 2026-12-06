@@ -15,16 +15,16 @@
 #include "unsorted/1453f8770.h"
 #include "unsorted/1454355a0.h"
 
-void sub_1418fae30(uint64_t a1, struct s_1418fae30_1 *a2, struct s_1418fae30_2 *a3)
+uint64_t sub_1418fae30(uint64_t a1, struct s_1418fae30_1 *a2, struct s_1418fae30_2 *a3)
 {
     struct s_1454355c0_1 *v1;
     uint8_t v2, v8;
     uint32_t v3, v9;
     struct s_1418fae30_32 *v4;
     void *v5;
-    uint64_t v6;
+    uint64_t v6, v10;
     struct s_1418fae30_33 *v7;
-    float v10;
+    float v11;
     uint8_t local_54[4];
     uint64_t local_50;
     uint8_t local_48[10];
@@ -61,12 +61,13 @@ void sub_1418fae30(uint64_t a1, struct s_1418fae30_1 *a2, struct s_1418fae30_2 *
         sub_14102e100(a2, v9, v6);
         sub_145218a50(a2, v9, 0xc18ba058);
         sub_145218b70(a2, v9, 1.0f);
-        sub_1405d3f90(a2, v9, 1.0f);
-        v10 = v7->f0x88_f32;
-        v7->f0x80_32 = as_u32(v10) ^ 0x80000000;
-        v7->f0x84_f32 = 1.5707964f - v10;
+        v10 = sub_1405d3f90(a2, v9, 1.0f);
+        v11 = v7->f0x88_f32;
+        v7->f0x80_32 = as_u32(v11) ^ 0x80000000;
+        v7->f0x84_f32 = 1.5707964f - v11;
+        v7 = (struct s_1418fae30_33 *)v10;
     }
-    return;
+    return (uint64_t)v7;
 }
 
 uint64_t sub_1418fb010(uint64_t a1, uint8_t a2)

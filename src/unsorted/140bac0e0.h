@@ -522,7 +522,6 @@ extern uint32_t g_14928dc2c;
 extern uint64_t g_1499ff448;
 extern uint64_t g_14ab7f708;
 
-void sub_140bac120(struct class_146400d50 *self, struct s_1453b7790_0 *a2);
 struct class_146400d50 *sub_140bac150(struct s_140bac210_1 *a1);
 void sub_140bac2b0(struct s_140bac2b0_0 *a1);
 void sub_140bac2e0(struct s_140bac2e0_0 *a1);

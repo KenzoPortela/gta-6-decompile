@@ -32,7 +32,7 @@ int32_t class_1464bec10::vf48(void *a2, int32_t a3)
     if (a3 < 395) {
         if (a3 > 126) {
             if (a3 == 127) {
-                v1 = (uint8_t)sub_140cdca80(((struct s_1400016d0_33 *)(*(uint64_u *)a2)));
+                v1 = (uint8_t)sub_140cdca80(*(uint64_u *)a2);
                 v2 = 127;
             } else {
                 if (a3 == 230) {
@@ -55,11 +55,11 @@ int32_t class_1464bec10::vf48(void *a2, int32_t a3)
                 return v2;
             }
         } else if (a3 == 56) {
-            v4 = sub_144edd090(((struct s_1400016d0_33 *)(*(uint64_u *)a2)), ((uint64_t)a2 & 0xffffffffffffff00) | 1, 1);
-            if (sub_1450718b0(((struct s_1400016d0_33 *)(*(uint64_u *)a2)), 1) != 0) {
-                v5 = (struct s_142040a70_35 *)sub_1450718b0(((struct s_1400016d0_33 *)(*(uint64_u *)a2)), 1);
+            v4 = sub_144edd090(*(uint64_u *)a2, ((uint64_t)a2 & 0xffffffffffffff00) | 1, 1);
+            if (sub_1450718b0(*(uint64_u *)a2, 1) != 0) {
+                v5 = (struct s_142040a70_35 *)sub_1450718b0(*(uint64_u *)a2, 1);
                 sub_14501bda0(v5->f0x308_64, v5->f0x2a45_8, &local_20, v5->f0x2b20_16, v5->f0x2b22_8);
-                if (((uint8_t)v4 & (uint8_t)sub_1407ccb90(((struct s_140384900_34 *)(local_20)))) != 0) {
+                if (((uint8_t)v4 & (uint8_t)sub_1407ccb90(local_20)) != 0) {
                     return 56;
                 }
             }
@@ -69,11 +69,11 @@ int32_t class_1464bec10::vf48(void *a2, int32_t a3)
             }
         }
     } else if (a3 == 395) {
-        if ((uint8_t)sub_140cdcab0(((struct s_1400016d0_33 *)(*(uint64_u *)a2))) == 0) {
+        if ((uint8_t)sub_140cdcab0(*(uint64_u *)a2) == 0) {
             return 395;
         }
     } else if (a3 == 397) {
-        v6 = (struct s_142040a70_34 *)sub_140a8a5a0(((struct s_1400016d0_33 *)(*(uint64_u *)a2)));
+        v6 = (struct s_142040a70_34 *)sub_140a8a5a0(*(uint64_u *)a2);
         if (v6 == NULL || (v6->f0xa9_8 & 2) == 0) {
             return 1;
         }
@@ -81,7 +81,7 @@ int32_t class_1464bec10::vf48(void *a2, int32_t a3)
         if (v7 == 0) {
             return 397;
         }
-        if ((uint32_t)sub_144e92640(((struct s_1404e0980_0 *)(v7 + 288)), 26) == -1) {
+        if ((uint32_t)sub_144e92640(v7 + 288, 26) == -1) {
             return 397;
         }
     } else {

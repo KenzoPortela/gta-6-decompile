@@ -31,7 +31,7 @@ int32_t sub_141fda960(uint32_t a1)
     if ((uint8_t)sub_145264770(a1, 3) == 0) {
         return 1;
     }
-    v2 = sub_144da10f0(a1);
+    v2 = sub_144da10f0(a1, 3);
     if (v2 == 0) {
         return 1;
     }

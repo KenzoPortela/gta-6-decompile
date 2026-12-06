@@ -55,13 +55,13 @@ struct s_1403f92e0_32;
 struct s_1456a76e0_0;
 
 float sub_1456a6f30(uint128_t a1, uint128_t a2, uint128_t a3);
-float sub_1456a6f80(struct s_1456a7040_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4);
-float sub_1456a7040(struct s_1456a7040_0 *a1, float a2, uint128_t a3, uint128_t a4);
+void sub_1456a6f80(struct s_1456a7040_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4);
+void sub_1456a7040(struct s_1456a7040_0 *a1, float a2, uint128_t a3, uint128_t a4);
 float sub_1456a7150(uint128_t a1, float a2);
 float sub_1456a7180(uint128_t a1);
 float sub_1456a71f0(uint128_t a1);
-float sub_1456a7260(struct s_1456a7260_0 *a1, struct s_1456a7260_1 *a2, struct s_1456a7260_2 *a3);
-float sub_1456a73d0(struct s_1456a73d0_0 *a1, struct s_1456a73d0_1 *a2, struct s_1456a73d0_2 *a3);
+void sub_1456a7260(struct s_1456a7260_0 *a1, struct s_1456a7260_1 *a2, struct s_1456a7260_2 *a3);
+void sub_1456a73d0(struct s_1456a73d0_0 *a1, struct s_1456a73d0_1 *a2, struct s_1456a73d0_2 *a3);
 float sub_1456a7540(void *a1);
 float sub_1456a76e0(struct s_1456a76e0_0 *a1, float a2);
 

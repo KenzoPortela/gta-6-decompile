@@ -12,19 +12,19 @@
 void class_1461c02a8::sub_141da48c0()
 {
     struct s_141da48c0_32 *v1;
-    uint32_t v2;
-    uint64_t v3, v6;
-    struct s_141da48c0_33 *v4;
-    void *v5;
-    int32_t v7, v8;
+    uint32_t v2, v4;
+    uint64_t v3, v7;
+    struct s_141da48c0_33 *v5;
+    void *v6;
+    int32_t v8, v9;
     uint8_t local_e8[32];
     uint8_t local_c8[32];
     uint8_t local_a8[32];
     uint8_t local_88[32];
     uint8_t local_68[64];
 
-    v1 = ((struct s_1400095e0_32 *)(*(ptr_u *)&g_14abcd238));
-    sub_1401bd1f0(((struct s_140008d40_0 *)(local_68)), 0, 0);
+    v1 = *(ptr_u *)&g_14abcd238;
+    sub_1401bd1f0(local_68, 0, 0);
     *(uint64_u *)&local_68[29] = 0;
     *(uint64_u *)&local_68[24] = 0;
     *(uint32_u *)&local_68[37] = 1;
@@ -39,27 +39,28 @@ void class_1461c02a8::sub_141da48c0()
     v2 = v1->f0x4_32 + 1;
     v3 = 0xffffffffffffff40;
     for (;;) {
+        v4 = v2 - 1;
         if (v2 == 1) {
-            v4 = ((struct s_140061300_0 *)(((char *)((void *)v1)) + 96));
+            v5 = (void *)v1 + 96;
             break;
         }
-        v5 = (void *)v1->f0x8_64;
-        v6 = v3 + 192;
-        if (*(uint32_u *)(((char *)(v5)) + v3 + 336) == 628) {
-            v4 = ((struct s_140061300_0 *)(((char *)(v5)) + v6));
+        v6 = (void *)v1->f0x8_64;
+        v7 = v3 + 192;
+        if (*(uint32_u *)(v6 + v3 + 336) == 628) {
+            v5 = v6 + v7;
             break;
         }
-        v2 = v2 - 1;
-        v3 = v6;
+        v2 = v4;
+        v3 = v7;
     }
-    sub_1403c9020(((struct s_140008d40_0 *)(local_68)));
-    if (v4->f0x94_32 != -1) {
-        sub_145b23e90(v4, ((char *)((void *)this)) + 24);
+    sub_1403c9020(local_68);
+    if (v5->f0x94_32 != -1) {
+        sub_145b23e90(v5, (void *)this + 24);
     }
     this->f0x80_32 = this->f0x68_32;
-    v7 = this->f0x60_32;
-    v8 = this->f0x64_32;
-    this->f0x84_32 = v8;
-    this->f0x88_32 = v8 < v7 ? v8 : v7;
+    v8 = this->f0x60_32;
+    v9 = this->f0x64_32;
+    this->f0x84_32 = v9;
+    this->f0x88_32 = v9 < v8 ? v9 : v8;
     return;
 }

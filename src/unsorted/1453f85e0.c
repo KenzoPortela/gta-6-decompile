@@ -8,11 +8,11 @@
 void sub_1453f85e0(struct s_1453f85e0_0 *a1, struct s_1453f85e0_1 *a2)
 {
     uint8_t v1;
-    float v2, v3, v7, v8, v9;
+    float v2, v3, v8, v9, v10;
     uint32_t v4;
     void *v5;
-    uint64_t v6;
-    uint128_t v10;
+    uint64_t v6, v7;
+    uint128_t v11;
 
     if (a1 == NULL) {
         return;
@@ -41,25 +41,26 @@ void sub_1453f85e0(struct s_1453f85e0_0 *a1, struct s_1453f85e0_1 *a2)
             return;
         }
         v5 = (void *)a1->f0x190_64;
-        v6 = 0;
-        v7 = -1.0f;
+        v6 = (uint64_t)v4 << 4;
+        v7 = 0;
+        v8 = -1.0f;
         do {
-            v8 = *(float_u *)(v5 + v6 + 12);
-            if (v8 == -100000000.0f) goto continue_b9;
-            if (v8 != -3.4028235e38f) {
-                v9 = v8 - v2;
-                v7 = f32_max_x86(v7, f32_max_x86(as_f32(as_u32(v9) ^ 0x80000000), v9));
+            v9 = *(float_u *)(v5 + v7 + 12);
+            if (v9 == -100000000.0f) goto continue_b9;
+            if (v9 != -3.4028235e38f) {
+                v10 = v9 - v2;
+                v8 = f32_max_x86(v8, f32_max_x86(as_f32(as_u32(v10) ^ 0x80000000), v10));
             }
         continue_b9:
-            v6 = v6 + 16;
-        } while ((uint64_t)v4 << 4 != v6);
-        if (!(0.0f > v7)) {
+            v7 = v7 + 16;
+        } while (v6 != v7);
+        if (!(0.0f > v8)) {
             if ((v1 & 4) == 0) {
-                a1->f0xc_f32 = v7;
+                a1->f0xc_f32 = v8;
                 return;
             }
-            v10 = exp2f(v3 * -0.2f);
-            a1->f0xc_f32 = f32_max_x86(v7, as_f32((uint32_t)v10) * a1->f0xc_f32);
+            v11 = exp2f(v3 * -0.2f);
+            a1->f0xc_f32 = f32_max_x86(v8, as_f32((uint32_t)v11) * a1->f0xc_f32);
             return;
         }
         a1->f0xc_f32 = f32_min_x86(f32_fma(v3, 0.1f, a1->f0xc_f32), 2.0f);

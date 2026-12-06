@@ -2,9 +2,8 @@
 #include "imports.h"
 #include "unsorted/1455cadd0.h"
 
-uint128_t sub_1455cadd0(void *a1, uint8_t a2, void *a3)
+void sub_1455cadd0(void *a1, uint8_t a2, void *a3)
 {
-    uint128_t xmm0;
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
         v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52;
@@ -65,8 +64,7 @@ uint128_t sub_1455cadd0(void *a1, uint8_t a2, void *a3)
         v50 = v_fadd32x4(v_shuffle32x4(v49, v49, 0, 2, 4, 6), v_shuffle32x4(v49, v49, 1, 3, 5, 7));
         v51 = v_fadd32x4(v_shuffle32x4(v50, v50, 0, 2, 4, 6), v_shuffle32x4(v50, v50, 1, 3, 5, 7));
         v52 = rsqrtps(v51);
-        xmm0 = v_fmul32x4(v48, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v52, v52), v51), u128(0x3f0000003f000000, 0x3f0000003f000000)), v52, v52));
-        *(uint128_t *)a1 = xmm0;
+        *(uint128_t *)a1 = v_fmul32x4(v48, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v52, v52), v51), u128(0x3f0000003f000000, 0x3f0000003f000000)), v52, v52));
     }
-    return xmm0;
+    return;
 }

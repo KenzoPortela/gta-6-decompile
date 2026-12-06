@@ -18,9 +18,8 @@ void sub_1427fa660(void)
     if (v1 == NULL) {
         return;
     }
-    v2 = *(ptr_u *)&g_1478b1b98;
+    v2 = (struct s_1427fa660_32 *)atomic_cas64((uint64_t)&g_1478b1b98, (uint64_t)v1, 0);
     v3 = v1 == v2;
-    *(uint64_u *)&g_1478b1b98 = v3 ? 0 : (uint64_t)v2;
     if ((uint64_t)v1 != (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
         return;
     }

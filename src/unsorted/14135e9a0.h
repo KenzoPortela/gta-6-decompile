@@ -139,8 +139,6 @@ extern "C" {
 #define s_141362390_0 s_141362320_0
 #define s_141362410_0 s_141362320_0
 #define s_141362490_0 s_141362320_0
-#define s_1413623f0_16 s_140340570_37
-#define s_1413623f0_32 s_140340570_37
 #define s_141362490_32 s_140001550_32
 #define s_141362490_33 s_140003a10_33
 #define s_141362490_34 s_140003a10_33
@@ -182,7 +180,7 @@ _Static_assert(sizeof(struct class_1463255e0_vtbl) == 24, "");
     uint8_t _pad_0x4d[3];
 struct class_1463255e0 { union { struct class_1463255e0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463255e0 
 #ifdef __cplusplus
-struct class_1463255e0 * ctor(); struct class_1463255e0 * deleting_dtor(uint64_t a2); void vf1(void *a2);
+struct class_1463255e0 * ctor(); struct class_1463255e0 * deleting_dtor(uint64_t a2); uint64_t vf1(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463255e0) == 80, "");
@@ -304,6 +302,7 @@ _Static_assert(sizeof(struct s_1413626c0_0) == 200, "");
 #define s_14135feb0_0 class_146303640
 #define s_141360120_34 class_146303640
 #define s_141360690_0 class_146303640
+#define s_1413623f0_16 class_146303640
 #define s_14135ee40_32 class_146628a10
 
 struct class_1463255e0;
@@ -329,7 +328,8 @@ struct s_14025b9a0_34;
 struct s_141361e80_1;
 struct s_141362320_0;
 struct s_141362320_0;
-struct s_140340570_37;
+#define s_1413623f0_16 class_146303640
+struct class_146303640;
 struct s_141362320_0;
 struct s_141362320_0;
 struct s_1413626c0_0;
@@ -353,7 +353,7 @@ int32_t sub_14135feb0(struct s_14135feb0_0 *a1, uint8_t a2, struct s_14135feb0_2
 uint64_t sub_141360120(struct s_1412191d0_1 *a1, uint16_t a2, struct s_141360120_2 *a3, uint8_t a4);
 void sub_141360630(struct s_141360630_0 *a1);
 int32_t sub_141360690(struct s_141360690_0 *a1);
-int8_t sub_141360c60(struct s_141360c60_0 *a1, uint16_t a2, struct s_141360c60_2 *a3);
+void sub_141360c60(struct s_141360c60_0 *a1, uint16_t a2, struct s_141360c60_2 *a3);
 void sub_141361c60(struct s_1405e8200_0 *a1, uint128_t a2, uint32_t a3, void *a4);
 void *sub_141361cf0(struct s_141361e30_1 *a1);
 void *sub_141361e00(void *a1);

@@ -42,30 +42,35 @@ float sub_1421377b0(struct class_1466ca950 *a1)
                 }
                 v4 = v4 - 1;
             } while (v4 > 1);
-            while (v5 != 0) {
-                v7 = *(ptr_u *)(local_158 + ((int64_t)v5 << 3) + 32);
-                if ((v7->f0xd0_32 & 0x7ff) == 205) {
-                    if (v7->f0x183_8 != 0) {
-                        return 0.0f;
-                    }
-                    if ((v7->f0x184_8 & 1) == 0) break;
+            if (v5 != 0) {
+                for (;;) {
+                    v7 = *(ptr_u *)(local_158 + ((int64_t)v5 << 3) + 32);
+                    if ((v7->f0xd0_32 & 0x7ff) == 205) break;
+                    v8 = v7->f0x68_32;
+                    v5 = v5 - 1;
+                    if (v8 < 1) goto continue_b19;
+                    v9 = (int64_t)v8 + 1;
+                    do {
+                        v10 = *(uint64_u *)((void *)v7 + (v9 << 3) + 16);
+                        if (v10 != 0) {
+                            *(uint64_u *)(local_158 + ((int64_t)v5 << 3) + 40) = v10;
+                            v5 = v5 + 1;
+                        }
+                        v9 = v9 - 1;
+                    } while (v9 > 1);
+                continue_b19:
+                    if (v5 == 0) goto L_b3;
+                }
+                if (v7->f0x183_8 != 0) {
                     return 0.0f;
                 }
-                v8 = v7->f0x68_32;
-                v5 = v5 - 1;
-                if (v8 < 1) continue;
-                v9 = (int64_t)v8 + 1;
-                do {
-                    v10 = *(uint64_u *)((void *)v7 + (v9 << 3) + 16);
-                    if (v10 != 0) {
-                        *(uint64_u *)(local_158 + ((int64_t)v5 << 3) + 40) = v10;
-                        v5 = v5 + 1;
-                    }
-                    v9 = v9 - 1;
-                } while (v9 > 1);
+                if ((v7->f0x184_8 & 1) != 0) {
+                    return 0.0f;
+                }
             }
         }
     }
+L_b3:
     v11 = (struct s_1421377b0_34 *)sub_144f03110(v1->f0x9c_32);
     if (v11 == NULL) {
         return as_f32(v2->f0xc0_32);

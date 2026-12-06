@@ -18,8 +18,10 @@ void sub_14586be90(void *a1, uint32_t a2)
     uint32_t v2, v3, v4, v5, v6, v8, v29, v31, v36, v40, v41, v48;
     struct s_14586be90_32 *v7, *v14, *v15, *v45, *v49;
     struct s_14586be90_33 *v9;
-    void *v10, *v19, *v26, *v27, *v30, *v32, *v35, *v37, *v46, *v50;
+    struct class_14663bde0 *v10;
+    struct class_14663bde0 *v19, *v46, *v50;
     struct s_14586be90_34 *v23;
+    void *v26, *v27, *v30, *v32, *v35, *v37;
     uint64_t local_90;
     uint8_t local_88[32];
     uint8_t local_68[40];
@@ -43,7 +45,7 @@ void sub_14586be90(void *a1, uint32_t a2)
         v9 = (struct s_14586be90_33 *)v7->f0x0_64;
     } else {
         v10 = *(ptr_u *)&g_14abcc310;
-        v9 = (struct s_14586be90_33 *)VCALL(v10, 15)(v10, a1);
+        v9 = (struct s_14586be90_33 *)v10->vt->vf15__purecall(v10, a1);
     }
     if (v9 == NULL) {
         v9 = *(ptr_u *)&g_14abcc310;
@@ -74,7 +76,7 @@ void sub_14586be90(void *a1, uint32_t a2)
     v18 = *(uint64_u *)&local_68[16];
     if (v18 >= v17) {
         v19 = *(ptr_u *)&g_14abcc310;
-        VCALL(v19, 12)(v19, v15);
+        v19->vt->vf12__purecall(v19, v15);
     } else {
         v20 = *(uint64_u *)local_68;
         v21 = *(uint64_u *)&local_68[24];
@@ -156,7 +158,7 @@ void sub_14586be90(void *a1, uint32_t a2)
                 if (v44 < v42) continue;
                 v45 = *(ptr_u *)a1;
                 v46 = *(ptr_u *)&g_14abcc310;
-                VCALL(v46, 12)(v46, v45);
+                v46->vt->vf12__purecall(v46, v45);
                 *(ptr_u *)a1 = v14;
                 return;
             }
@@ -166,7 +168,7 @@ void sub_14586be90(void *a1, uint32_t a2)
         } while (v18 < v42);
         v49 = *(ptr_u *)a1;
         v50 = *(ptr_u *)&g_14abcc310;
-        VCALL(v50, 12)(v50, v49);
+        v50->vt->vf12__purecall(v50, v49);
     }
     *(ptr_u *)a1 = v14;
     return;

@@ -60,7 +60,7 @@ extern uint32_t g_14abce2d8;
 int64_t sub_142226040(struct s_142226040_0 *a1, uint128_t a2, float a3, uint8_t a4);
 void sub_142226130(float a1);
 void sub_142226360(uint8_t a1);
-void sub_142226370(void);
+uint64_t sub_142226370(void);
 void sub_142226430(void);
 int32_t sub_1422264d0(void);
 void sub_142226990(uint8_t a1);

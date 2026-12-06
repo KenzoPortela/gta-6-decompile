@@ -16,7 +16,7 @@ struct class_146648750 { union { struct class_146648750_vtbl *vt; uint64_t f0x0_
 void vf14();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146648750) == 1040, "");
+_Static_assert(sizeof(struct class_146648750) == 1640, "");
 struct s_145df4020_32 {
     uint8_t _pad_0x0[12];
     uint32_t f0xc_32;

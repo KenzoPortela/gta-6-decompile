@@ -17,10 +17,10 @@
 
 uint64_t sub_1453eccc0(struct s_1453eccc0_0 *a1, uint128_t a2, struct s_140813cb0_1 *a3)
 {
-    uint128_t v1;
-    uint64_t v2;
-    void *v3;
-    v256_t v4;
+    void *v1, *v4;
+    uint128_t v2;
+    uint64_t v3;
+    v256_t v5;
     uint8_t local_88[48];
     uint8_t local_58[48];
 
@@ -29,12 +29,13 @@ uint64_t sub_1453eccc0(struct s_1453eccc0_0 *a1, uint128_t a2, struct s_140813cb
     } else if (!(1.0f >= as_f32((uint32_t)a2))) {
         a2 = ~insert128(a2, (uint32_t)-(int32_t)(as_f32((uint32_t)a2) < 0.0f), 0, 32) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, as_f32((uint32_t)a2))), 0, 32);
     }
+    v1 = (void *)a1 + 976;
     a1->f0x430_32 = *(uint32_u *)&g_14abbef44;
     if (a1->f0x434_8 == 0) {
         if ((v_fcmp_une32x4(u128(0x3f80000000000000, 0x0), *(uint128_u *)((void *)a1 + 384)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
-            v1 = *(uint128_t *)((void *)a1 + 400);
-            if ((uint32_t)(v1 >> 96) == 0) {
-                if (((uint8_t)movemask32x4(v_fcmp_oeq32x4(v1, 0)) & 7) == 7) {
+            v2 = *(uint128_t *)((void *)a1 + 400);
+            if ((uint32_t)(v2 >> 96) == 0) {
+                if (((uint8_t)movemask32x4(v_fcmp_oeq32x4(v2, 0)) & 7) == 7) {
                     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), *(uint128_u *)((void *)a1 + 416))) & 7) == 0) {
                         if ((a1->f0x484_8 & 2) == 0) {
                             sub_1408131b0(a1, a3);
@@ -46,18 +47,18 @@ uint64_t sub_1453eccc0(struct s_1453eccc0_0 *a1, uint128_t a2, struct s_140813cb
         }
         sub_140821200(a1);
     }
-    sub_1453ece40((void *)a1 + 976, local_58, a2);
-    v2 = sub_1453eceb0(a1, local_88, local_58);
+    sub_1453ece40(v1, local_58, a2);
+    v3 = sub_1453eceb0(a1, local_88, local_58);
     sub_1408211e0(a1, local_88);
-    v3 = (void *)a1->f0x3a8_64;
-    if (v3 != NULL) {
-        sub_1453ed050(local_88, v3, a1);
-        v2 = sub_144edcb00(v3);
-        v4 = *(v256_u *)&local_88[16];
-        *(v256_u *)v2 = *(v256_u *)local_88;
-        *(v256_u *)(v2 + 16) = v4;
+    v4 = (void *)a1->f0x3a8_64;
+    if (v4 != NULL) {
+        sub_1453ed050(local_88, v4, a1);
+        v3 = sub_144edcb00(v4);
+        v5 = *(v256_u *)&local_88[16];
+        *(v256_u *)v3 = *(v256_u *)local_88;
+        *(v256_u *)(v3 + 16) = v5;
     }
-    return v2;
+    return v3;
 }
 
 int8_t sub_1453ece40(struct s_1453ed600_1 *a1, void *a2, float a3)

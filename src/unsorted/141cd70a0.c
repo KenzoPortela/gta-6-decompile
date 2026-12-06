@@ -10,13 +10,15 @@ __regs_t sub_141cd70a0(void)
     uint64_t rax;
     uint128_t xmm0;
     uint8_t v1;
+    uint64_t v2;
 
     v1 = *(uint8_t *)&g_147453f08;
+    v2 = (rax & 0xffffffffffffff00) | v1;
     if ((v1 & 1) == 0) {
         *(uint8_t *)&g_147453f08 = 1;
         *(uint8_t *)&g_147453f09 = 1;
         sub_144ec8b40();
         return __tailcall(sub_145ea9570(sub_14011f820()));
     }
-    return __regs(  (rax & 0xffffffffffffff00) | v1,   xmm0);
+    return __regs(  v2,   xmm0);
 }

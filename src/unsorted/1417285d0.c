@@ -36,10 +36,10 @@ void sub_141728610(struct class_14665cbc0 *a1)
     struct s_14588b9c0_1 *v1;
     struct s_141728610_32 *v2;
     struct s_141728610_33 *v3;
-    uint32_t v4, v7, v9;
-    uint64_t v5, v6, v11, v12, v13;
-    uint8_t v8;
-    struct s_141728610_34 *v10;
+    uint32_t v4, v7, v8, v9, v11;
+    uint64_t v5, v6, v13, v14, v15;
+    uint8_t v10;
+    struct s_141728610_34 *v12;
     uint32_t local_54;
     uint8_t local_50[8];
 
@@ -66,39 +66,41 @@ void sub_141728610(struct class_14665cbc0 *a1)
         }
     }
     v7 = v2->f0x9c_32;
-    v8 = (uint8_t)sub_144e71090(v7);
-    if ((v8 != 0 ? (v4 >> 30) & 1 : (v4 >> 29) & 1) != 0) {
+    v8 = (v4 >> 30) & 1;
+    v9 = (v4 >> 29) & 1;
+    v10 = (uint8_t)sub_144e71090(v7);
+    if ((v10 != 0 ? v8 : v9) != 0) {
         return;
     }
-    if (v8 == 0) {
+    if (v10 == 0) {
         if ((uint8_t)sub_141b975d0(v7) == 0 || (v3->f0x15_8 & 8) == 0) {
-            v9 = v7;
+            v11 = v7;
         } else {
-            v10 = (struct s_141728610_34 *)sub_144ef6280(v7);
-            if (v10 == NULL) {
-                v9 = v7;
+            v12 = (struct s_141728610_34 *)sub_144ef6280(v7);
+            if (v12 == NULL) {
+                v11 = v7;
             } else {
-                v10->f0x35_8 = v10->f0x35_8 & 0xf7;
-                v9 = v2->f0x9c_32;
+                v12->f0x35_8 = v12->f0x35_8 & 0xf7;
+                v11 = v2->f0x9c_32;
             }
         }
-        sub_1417e0260(v9, local_50);
+        sub_1417e0260(v11, local_50);
         sub_140019da0(*(uint32_u *)&local_50[4], &local_54);
         sub_14588b9c0(v2, v1, local_54);
         sub_144667a90(a1->f0x10_64, a1->f0x130_64);
-        v11 = a1->f0x130_64;
-        if (((uint8_t)v11 & 0x10) != 0) {
+        v13 = a1->f0x130_64;
+        if (((uint8_t)v13 & 0x10) != 0) {
             return;
         }
-        v12 = v11 | 0x10;
+        v14 = v13 | 0x10;
     } else {
         sub_145aab8f0(v2, v1, 1, 0);
-        v13 = a1->f0x130_64;
-        if (((uint8_t)v13 & 8) != 0) {
+        v15 = a1->f0x130_64;
+        if (((uint8_t)v15 & 8) != 0) {
             return;
         }
-        v12 = v13 | 8;
+        v14 = v15 | 8;
     }
-    a1->f0x130_64 = v12;
+    a1->f0x130_64 = v14;
     return;
 }

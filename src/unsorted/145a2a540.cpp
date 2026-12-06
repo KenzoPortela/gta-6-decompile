@@ -24,7 +24,7 @@ struct class_1465bb6b0 *class_1465bb6b0::ctor(struct class_146648140 *a2)
 {
     struct class_1465bb6b0 *self = this;
     ((struct class_1465c0330 *)((struct class_1465c0330 *)self))->ctor(a2);
-    self->vt = ((struct class_1465bb6b0_vtbl *)((void *)&g_1465bb6b0));
+    self->vt = (void *)&g_1465bb6b0;
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)self + 96)))->ctor();
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)self + 144)))->ctor();
     ((struct class_146641260 *)((struct class_146641260 *)&self->f0xc0_64))->ctor();

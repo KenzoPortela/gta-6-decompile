@@ -5,7 +5,7 @@
 #include "unsorted/144da6540.h"
 #include "unsorted/14575c610.h"
 
-__regs_t class_14651f500::vf2()
+__regs_t class_14651f500::vf2(uint64_t x1)
 {
     uint128_t xmm0;
     void *v1;
@@ -14,5 +14,5 @@ __regs_t class_14651f500::vf2()
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
-    return __tailcall(sub_14575c610(((struct s_14141ac10_35 *)(((char *)(v1)) + 160))));
+    return __tailcall(sub_14575c610(v1 + 160));
 }

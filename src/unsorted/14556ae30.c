@@ -34,7 +34,7 @@ int32_t sub_14556ae30(struct s_14556ae30_0 *a1, void *a2, struct s_1401d6340_0 *
     }
     if ((((uint8_t)v1 ^ 1) | (uint8_t)v5) == 0) {
         v6 = (void *)a1->f0xb0_64;
-        if ((uint8_t)VCALL(v6, 21)(v6)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 21))(v6)   != 0) {
             v7 = (void *)a1->f0xb0_64;
             local_28 = *(uint128_t *)sub_1401ec990(a2);
             v8 = VCALL(v7, 20)(v7, &local_28);

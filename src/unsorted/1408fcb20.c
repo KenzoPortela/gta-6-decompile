@@ -17,7 +17,7 @@
 #include "unsorted/1450422a0.h"
 #include "unsorted/1454166a0.h"
 
-int32_t sub_1408fcb20(struct class_146519000 *a1, uint64_t a2, uint64_t a3, uint32_t a4)
+int32_t sub_1408fcb20(struct class_146519000 *a1, uint8_t a2, uint8_t a3, uint32_t a4)
 {
     struct s_1408fcb20_32 *v1;
     uint32_t v2, v4, v7, v9, v11, v13, v15, v17, v20, v22;
@@ -45,7 +45,7 @@ int32_t sub_1408fcb20(struct class_146519000 *a1, uint64_t a2, uint64_t a3, uint
     v2 = v1->f0x9c_32;
     v3 = (struct s_1408fcb20_33 *)sub_144fa1860(v2);
     if (v3 == NULL || (v3->f0xe4f_8 & 0x20) == 0) {
-        if (sub_1416d20b0(a1, __noarg, __noarg, a4) != 0) {
+        if (sub_1416d20b0(a1, a2, a3, a4) != 0) {
             return 0;
         }
         v4 = v1->f0x9c_32;

@@ -9,8 +9,9 @@ void sub_14388d960(uint32_t a1, float a2, float a3, uint8_t a4, uint32_t a5)
     int32_t v1, v4;
     struct s_14388d960_32 *v2;
     struct s_14388d960_33 *v3;
-    void *v5, *v9;
-    uint64_t v6, v7, v8, v10, v11, v12;
+    uint8_t v5;
+    void *v6, *v10;
+    uint64_t v7, v8, v9, v11, v12, v13;
 
     v1 = a5;
     v2 = (struct s_14388d960_32 *)sub_144e4f2e0(a1);
@@ -27,29 +28,30 @@ void sub_14388d960(uint32_t a1, float a2, float a3, uint8_t a4, uint32_t a5)
     }
     if (v1 < 0) {
         if (v4 != 0) {
-            v5 = (void *)v3->f0x1c8_64;
-            v6 = 0;
+            v5 = (a4 << 5) & 0x40;
+            v6 = (void *)v3->f0x1c8_64;
             v7 = 0;
+            v8 = 0;
             do {
-                v8 = (uint64_t)v5 + v6 + 304;
-                v7 = v7 + 1;
-                *(uint8_t *)v8 = (*(uint8_t *)v8 & 0xbf) | ((a4 << 5) & 0x40);
-                v5 = (void *)v3->f0x1c8_64;
-                v9 = v5 + v6;
-                *(float_u *)(v9 + 340) = a3;
-                *(float_u *)(v9 + 336) = a3;
-                *(float_u *)(v9 + 332) = a2;
-                v6 = v6 + 656;
-            } while (v7 < v3->f0x1c4_32);
+                v9 = (uint64_t)v6 + v7 + 304;
+                v8 = v8 + 1;
+                *(uint8_t *)v9 = (*(uint8_t *)v9 & 0xbf) | v5;
+                v6 = (void *)v3->f0x1c8_64;
+                v10 = v6 + v7;
+                *(float_u *)(v10 + 340) = a3;
+                *(float_u *)(v10 + 336) = a3;
+                *(float_u *)(v10 + 332) = a2;
+                v7 = v7 + 656;
+            } while (v8 < v3->f0x1c4_32);
         }
     } else {
-        v10 = (uint64_t)(uint32_t)v1 * 656;
-        v11 = v3->f0x1c8_64 + v10 + 304;
-        *(uint8_t *)v11 = (*(uint8_t *)v11 & 0xbf) | ((a4 << 5) & 0x40);
-        v12 = v3->f0x1c8_64 + v10;
-        *(float_u *)(v12 + 340) = a3;
-        *(float_u *)(v12 + 336) = a3;
-        *(float_u *)(v12 + 332) = a2;
+        v11 = (uint64_t)(uint32_t)v1 * 656;
+        v12 = v3->f0x1c8_64 + v11 + 304;
+        *(uint8_t *)v12 = (*(uint8_t *)v12 & 0xbf) | ((a4 << 5) & 0x40);
+        v13 = v3->f0x1c8_64 + v11;
+        *(float_u *)(v13 + 340) = a3;
+        *(float_u *)(v13 + 336) = a3;
+        *(float_u *)(v13 + 332) = a2;
     }
     return;
 }

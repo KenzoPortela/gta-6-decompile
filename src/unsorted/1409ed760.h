@@ -20,7 +20,7 @@ extern uint32_t g_148d7a9c0;
 extern uint32_t g_148fdc4f0;
 
 void sub_1409ed760(uint64_t a1);
-uint128_t sub_1409ed800(void *a1);
+void sub_1409ed800(void *a1);
 
 #ifdef __cplusplus
 }

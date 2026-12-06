@@ -19,7 +19,7 @@ int32_t class_14619a4c0::vf12(void *a2, void *a3)
         v3 = *(uint32_u *)(*(uint64_u *)a3 + 56);
         if (v3 != 0) {
             if ((int32_t)(*(uint32_u *)&g_14a943768 - v3) >= v2) {
-                sub_1418ff730(((struct s_1401f1400_1 *)(*(uint64_u *)a2)));
+                sub_1418ff730(*(uint64_u *)a2);
                 v1 = (uint32_t)v1;
             }
         }

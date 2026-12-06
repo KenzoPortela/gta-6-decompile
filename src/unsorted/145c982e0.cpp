@@ -18,7 +18,7 @@ void class_146196d80::sub_145c982e0()
 
     v1 = *(uint16_u *)&g_149dd6f42;
     v2 = this->f0x54_16;
-    sub_14140f340(((struct s_14140f340_0 *)(local_40)));
+    sub_14140f340(local_40);
     v3 = *(uint8_t *)&g_14a9583d8;
     *(uint16_u *)&local_40[18] = this->f0x56_16;
     *(uint8_t *)&local_40[20] = v3;
@@ -29,8 +29,8 @@ void class_146196d80::sub_145c982e0()
     *(uint32_u *)&local_40[24] = 0;
     *(uint8_t *)&local_40[31] = 20;
     *(uint16_u *)&local_40[16] = v1;
-    sub_140b5a490(((struct s_140b5a5d0_0 *)(local_40)));
+    sub_140b5a490(local_40);
     *(uint16_u *)&local_40[16] = v2;
-    sub_140b5a490(((struct s_140b5a5d0_0 *)(local_40)));
+    sub_140b5a490(local_40);
     return;
 }

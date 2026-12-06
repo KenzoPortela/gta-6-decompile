@@ -30,7 +30,7 @@ void sub_1435c34e0(void);
 void sub_1435c3d30(struct s_1435c3d30_0 *a1, void *a2);
 void sub_1435c4010(struct s_1435c4010_0 *a1, void *a2);
 void sub_1435c42f0(uint8_t a1);
-void sub_1435c4300(void);
+uint64_t sub_1435c4300(void);
 
 #ifdef __cplusplus
 }

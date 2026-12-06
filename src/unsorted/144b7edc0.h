@@ -21,8 +21,8 @@ extern "C" {
 #define s_144b7f560_33 s_140280e60_34
 #define s_144b7efe0_35 s_14034a970_35
 #define s_144b7f560_32 s_1403e5eb0_0
+#define s_144b7ef20_16 s_14047a810_16
 #define s_144b7ef20_32 s_140001440_32
-#define s_144b7ef20_33 s_14047a810_33
 #define s_144b7efe0_34 s_140007210_32
 #define s_144b7f1f0_33 s_140001440_33
 #define s_144b7f1f0_34 s_140001440_34
@@ -34,7 +34,7 @@ extern "C" {
 #define s_144b80420_36 s_14000b0e0_35
 #define s_144b80680_0 s_14005feb0_0
 #define s_144b807f0_33 s_14467d7f0_49
-#define s_144b808f0_33 s_14047a810_33
+#define s_144b808f0_33 s_14047a810_16
 #define s_145224ba0_1 s_1400016d0_33
 #define s_1459d6e40_0 s_1400016d0_33
 
@@ -80,6 +80,7 @@ _Static_assert(sizeof(struct s_144b7fe00_32) == 4592, "");
 
 struct class_1465397c0;
 struct class_1466de550;
+struct s_14047a810_16;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
@@ -106,7 +107,7 @@ int32_t sub_144b7f2f0(struct class_1466de550 *a1, struct s_144b7f2f0_1 *a2);
 int32_t sub_144b7f560(struct class_1466de550 *a1, struct s_144b7f560_1 *a2);
 void sub_144b7f7a0(struct class_1466de550 *a1);
 int32_t sub_144b7f7b0(struct class_1466de550 *a1, uint32_t a2);
-uint64_t sub_144b7f940(struct class_1466de550 *a1, struct s_1459d6e40_0 *a2);
+void sub_144b7f940(struct class_1466de550 *a1, struct s_1459d6e40_0 *a2);
 int32_t sub_144b7fa30(struct class_1466de550 *a1, uint32_t a2);
 void sub_144b7fdb0(struct class_1466de550 *a1, struct s_144b7fe00_1 *a2);
 int8_t sub_144b7fe00(struct class_1466de550 *a1, struct s_144b7fe00_1 *a2);

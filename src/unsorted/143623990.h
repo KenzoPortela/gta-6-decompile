@@ -182,7 +182,7 @@ extern uint32_t g_1492deb74;
 extern uint32_t g_1492deb7c;
 
 int8_t sub_143623990(uint32_t a1);
-uint128_t sub_143623a00(struct s_143623a00_0 *a1, struct s_143623ac0_1 *a2, struct s_143623ac0_2 *a3, struct s_143623a00_3 *a4);
+void sub_143623a00(struct s_143623a00_0 *a1, struct s_143623ac0_1 *a2, struct s_143623ac0_2 *a3, struct s_143623a00_3 *a4);
 int8_t sub_143623ac0(struct s_143623ac0_0 *a1, struct s_143623ac0_1 *a2, struct s_143623ac0_2 *a3, float a4);
 void sub_143623f80(struct s_143623f80_0 *a1, uint8_t a2, uint64_t a3);
 int8_t sub_143623fe0(uint32_t a1);

@@ -24,7 +24,7 @@ int32_t class_146601a90::vf4(struct s_14004dc20_0 *a2)
         if (v2 != NULL) {
             v3 = (struct s_14442a760_34 *)VCALL(v2, 8)(v2);
             if (v3 != NULL) {
-                return sub_14194e120(((void *)(v3->f0x20_64)));
+                return sub_14194e120(v3->f0x20_64);
             }
         }
     }

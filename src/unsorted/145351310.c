@@ -9,18 +9,18 @@
 #include "unsorted/1402c16c0.h"
 #include "unsorted/145351650.h"
 
-void sub_145351310(struct class_146535930 *a1)
+int32_t sub_145351310(struct class_146535930 *a1)
 {
     int16_t v1, v2, v25;
-    uint32_t v3, v11, v13, v15, v17, v19, v21, v22, v24, v29, v31, v33, v35, v37, v39;
+    uint32_t v3, v11, v13, v15, v17, v19, v21, v22, v24, v29, v31, v33, v35, v37, v39, v41;
     struct s_145351310_33 *v4;
     struct s_145351310_34 *v5;
-    void *v6, *v7, *v9, *v26, *v41;
-    uint64_t v8, v23, v27, v43, v45;
+    void *v6, *v7, *v9, *v26, *v42;
+    uint64_t v8, v23, v27, v44, v46;
     uint128_t v10, v12, v14, v16, v18, v20, v28, v30, v32, v34, v36, v38;
     struct s_145351310_36 *v40;
-    uint16_t v42;
-    struct s_145351310_37 *v44;
+    uint16_t v43;
+    struct s_145351310_37 *v45;
     uint8_t local_48[32];
 
     a1->f0x1dc_32 = 0;
@@ -141,30 +141,33 @@ void sub_145351310(struct class_146535930 *a1)
 L_b17:
     v40 = *(ptr_u *)&local_48[16];
     if (v40 == NULL) {
-        a1->f0x1dc_32 = v3 | 0x120;
-        return;
+        v41 = v3 | 0x120;
+        a1->f0x1dc_32 = v41;
+        return v41;
     }
-    v41 = *(ptr_u *)&local_48[24];
-    v42 = *(uint16_u *)v41;
-    *(uint16_u *)v41 = v42 - 1;
-    if (v42 != 1) {
+    v42 = *(ptr_u *)&local_48[24];
+    v43 = *(uint16_u *)v42;
+    *(uint16_u *)v42 = v43 - 1;
+    if (v43 != 1) {
         v3 = a1->f0x1dc_32;
-        a1->f0x1dc_32 = v3 | 0x120;
-        return;
+        v41 = v3 | 0x120;
+        a1->f0x1dc_32 = v41;
+        return v41;
     }
-    v43 = v40->f0x18_64;
+    v44 = v40->f0x18_64;
     if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) != 1) {
-        v44 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
-        v44->f0x1440_8 = 1;
-        v45 = sub_1400063f0();
-        v44->f0x1438_64 = v45;
+        v45 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
+        v45->f0x1440_8 = 1;
+        v46 = sub_1400063f0();
+        v45->f0x1438_64 = v46;
     } else {
-        v45 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5176);
+        v46 = *(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5176);
     }
-    if (v45 != v43) {
+    if (v46 != v44) {
         sub_1402c59f0(v40);
     }
     v3 = a1->f0x1dc_32;
-    a1->f0x1dc_32 = v3 | 0x120;
-    return;
+    v41 = v3 | 0x120;
+    a1->f0x1dc_32 = v41;
+    return v41;
 }

@@ -76,7 +76,7 @@ struct s_1459740f0_0 *sub_1459740f0(struct s_1459740f0_0 *a1);
 struct s_145974170_0 *sub_145974170(struct s_145974170_0 *a1);
 uint64_t sub_145974190(struct s_141c86e50_0 *a1, void *a2);
 uint64_t sub_1459741b0(struct s_1459741b0_0 *a1);
-void *sub_145974210(struct s_145974210_0 *a1, uint32_t a2);
+void sub_145974210(struct s_145974210_0 *a1, uint32_t a2);
 struct s_1459742e0_0 *sub_1459742e0(struct s_1459742e0_0 *a1);
 
 #ifdef __cplusplus

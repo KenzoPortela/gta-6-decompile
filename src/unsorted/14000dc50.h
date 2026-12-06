@@ -10,9 +10,9 @@ struct s_14000dc50_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14000dc50_0) == 5657, "");
 
-struct class_1463cd510;
+struct s_14000dc50_0;
 
-void sub_14000dc50(struct class_1463cd510 *a1, float a2);
+void sub_14000dc50(struct s_14000dc50_0 *a1, float a2);
 
 #ifdef __cplusplus
 }

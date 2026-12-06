@@ -5,25 +5,26 @@
 #include "unsorted/140a6e7d0.h"
 #include "unsorted/140a6e800.h"
 
-void sub_140a6e780(struct s_140a6e780_0 *a1, void *a2)
+uint64_t sub_140a6e780(struct s_140a6e780_0 *a1, void *a2)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = a1->f0x2c_32;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = (void *)a1->f0x30_64;
     v3 = (uint64_t)v1 << 3;
     while (*(uint64_u *)v2 != (uint64_t)a2) {
+        v4 = v3 - 8;
         if (v3 == 8) {
-            return;
+            return v4;
         }
         v2 = v2 + 8;
-        v3 = v3 - 8;
+        v3 = v4;
     }
     sub_140a6e7d0(a1, v2);
-    sub_140a6e800(a1, a2); return;
+    return sub_140a6e800(a1, a2);
 }

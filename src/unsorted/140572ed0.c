@@ -14,7 +14,8 @@ void sub_140572ed0(struct s_140572ed0_0 *a1)
     uint64_t v1, v2;
     uint32_t v3;
     struct s_140572ed0_32 *v4;
-    float v5, v6;
+    float v5, v7;
+    bool v6, v8;
 
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
     if (v1 != 0) {
@@ -26,12 +27,14 @@ void sub_140572ed0(struct s_140572ed0_0 *a1)
                     v4 = (struct s_140572ed0_32 *)sub_1408a0bb0(a1, v3);
                     if (v4 == NULL) goto continue_b12;
                     v5 = v4->f0x4_f32;
-                    if (v5 != 0.0f) {
+                    v6 = f32_unordered(v5, 0.0f);
+                    if (f32_lessgreater(v5, 0.0f) || v6) {
                         sub_1456c93a0(a1, v3, v5);
                     }
-                    v6 = v4->f0x18_f32;
-                    if (v6 != 0.0f) {
-                        sub_1456c9340(a1, v3, v6);
+                    v7 = v4->f0x18_f32;
+                    v8 = f32_unordered(v7, 0.0f);
+                    if (f32_lessgreater(v7, 0.0f) || v8) {
+                        sub_1456c9340(a1, v3, v7);
                     }
                 continue_b12:
                     v3 = v3 + 1;

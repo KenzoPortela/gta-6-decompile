@@ -2,46 +2,50 @@
 #include "imports.h"
 #include "unsorted/1427d1510.h"
 #include "unsorted/140008d70.h"
+#include "unsorted/140057650.h"
 #include "unsorted/14085e800.h"
 #include "unsorted/140863ea0.h"
 #include "unsorted/1427d1480.h"
 #include "unsorted/14402c550.h"
 
-void class_1462f2870__vf1(uint64_t a1, void *a2)
+int8_t class_1462f2870__vf1(uint64_t a1, void *a2)
 {
-    uint32_t v1;
+    uint64_t v1, v3;
+    uint32_t v2;
     uint32_t local_18;
     uint32_t local_14;
 
-    sub_1427d15c0(&local_14);
-    v1 = *(uint32_u *)a2;
-    if (local_14 != v1) {
-        local_18 = v1;
-        sub_14402c660(((uint64_t)((struct class_146209118 *)__noarg)), &local_18);
+    sub_1427d15c0(&local_14,   &v1);
+    v2 = *(uint32_u *)a2;
+    if (local_14 == v2) {
+        v3 = (v1 & 0xffffffffffffff00) | 1;
+    } else {
+        local_18 = v2;
+        v3 = sub_14402c660((struct class_146209118 *)__noarg, &local_18);
     }
-    return;
+    return v3;
 }
 
-void class_1462f2870__vf2(uint64_t a1, void *a2)
+void *class_1462f2870__vf2(uint64_t a1, void *a2)
 {
     sub_1427d15c0(a2);
-    return;
+    return a2;
 }
 
-void sub_1427d1570(uint64_t a1, void *a2)
+void *sub_1427d1570(uint64_t a1, void *a2)
 {
-    sub_14402c620(((uint64_t)((struct class_146209118 *)__noarg)), a2);
-    return;
+    sub_14402c620((struct class_146209118 *)__noarg, a2);
+    return a2;
 }
 
 uint64_t class_1462f2870::vf10()
 {
-    return ((uint64_t)(((uint64_t (*)(FD_ANYARGS))sub_140864100)(((struct class_1462f1ef0 *)(this)), *(uint32_u *)&g_1478aeef8 == 0 ? (uint32_t)0xff420245 : 0xebd19c80)));
+    return sub_140864100(this, *(uint32_u *)&g_1478aeef8 == 0 ? (uint32_t)0xff420245 : 0xebd19c80);
 }
 
-void class_1462f2870__vf24(void)
+struct class_14659e650 *class_1462f2870__vf24(void)
 {
-    return;
+    return *(ptr_u *)&g_14691b400;
 }
 
 void sub_1427d15c0(void *a1)

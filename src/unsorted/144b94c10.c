@@ -3,7 +3,7 @@
 #include "unsorted/144b94c10.h"
 #include "unsorted/140d0bac0.h"
 
-void sub_144b94c10(void)
+int32_t sub_144b94c10(void)
 {
-    CloseHandle(*(uint64_u *)&g_14a9586c0); return;
+    return CloseHandle(*(uint64_u *)&g_14a9586c0);
 }

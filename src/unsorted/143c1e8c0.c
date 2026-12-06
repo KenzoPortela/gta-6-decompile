@@ -3,12 +3,11 @@
 #include "unsorted/143c1e8c0.h"
 #include "unsorted/140005030.h"
 
-int8_t sub_143c1e8c0(struct s_143c1e8c0_0 *a1, struct s_143c1e8c0_1 *a2, uint32_t a3)
+void sub_143c1e8c0(struct s_143c1e8c0_0 *a1, struct s_143c1e8c0_1 *a2, uint32_t a3)
 {
     uint32_t v1, v3, v7;
     uint128_t v2, v4, v5;
     uint64_t v6;
-    uint8_t v8;
 
     v1 = a2->f0x0_32;
     v2 = *(uint128_t *)a2;
@@ -53,9 +52,8 @@ int8_t sub_143c1e8c0(struct s_143c1e8c0_0 *a1, struct s_143c1e8c0_1 *a2, uint32_
     a1->f0x141_32 = v7;
     a1->f0x139_8 = (uint8_t)a3 >> 7;
     a1->f0x15e_32 = (uint32_t)insert128(insert128(insert128((uint128_t)(a3 >> 8), (uint8_t)a3 >> 6, 8, 8), (uint8_t)(v3 >> 11), 16, 8), (uint8_t)v3 >> 2, 24, 8) & 0x1010101;
-    v8 = (uint8_t)(a3 >> 10) & 1;
     a1->f0x1bc_32 = insert128(insert128(insert128((uint128_t)(v3 >> 14), (uint8_t)(v3 >> 24), 8, 8), (uint8_t)v1 >> 4, 16, 8), (uint8_t)(a3 >> 9), 24, 8) & u128(0x101010101010101, 0x101010101010101);
-    a1->f0x1c2_8 = v8;
+    a1->f0x1c2_8 = (uint8_t)(a3 >> 10) & 1;
     a1->f0x1cf_8 = (uint8_t)(a3 >> 12) & 1;
-    return v8;
+    return;
 }

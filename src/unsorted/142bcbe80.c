@@ -1,12 +1,11 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142bcbe80.h"
-#include "unsorted/140003340.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14003bd80.h"
 #include "unsorted/1418c32c0.h"
-#include "unsorted/142bcbe50.h"
 
-void sub_142bcbe80(struct s_142bcbe80_0 *a1, struct s_1418c32e0_3 *a2)
+void sub_142bcbe80(struct class_14633aab0 *a1, struct s_1418c32e0_3 *a2)
 {
     if (a1 == NULL) {
         return;

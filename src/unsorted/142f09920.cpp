@@ -19,7 +19,7 @@ int8_t class_1463a1a00::vf4(struct s_140151410_33 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = ((struct s_142f09920_32 *)(*(ptr_u *)v1));
+    v2 = *(ptr_u *)v1;
     if (v2 == NULL) {
         return 0;
     }
@@ -33,5 +33,5 @@ int8_t class_1463a1a00::vf4(struct s_140151410_33 *a2)
         }
     }
     v5 = this->f0x10_32;
-    return (*(uint32_u *)(((char *)((void *)v2)) + ((uint64_t)(v5 >> 5) << 2) + 352) >> (v5 & 0x1f)) & 1;
+    return (*(uint32_u *)((void *)v2 + ((uint64_t)(v5 >> 5) << 2) + 352) >> (v5 & 0x1f)) & 1;
 }

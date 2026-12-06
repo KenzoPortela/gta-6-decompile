@@ -6,9 +6,9 @@
 
 struct xbox__services__Function_T3d9b6d77__Callable_Tdbcb3527 *xbox__services__Function_T3d9b6d77__Callable_Tdbcb3527::vf0(uint8_t a2)
 {
-    sub_1455ee4a0(((struct s_1455edff0_0 *)(((char *)((void *)this)) + 8)));
+    sub_1455ee4a0((void *)this + 8);
     if ((a2 & 1) != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 120);
     }
     return this;
 }

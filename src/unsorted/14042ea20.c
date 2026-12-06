@@ -7,10 +7,11 @@
 #include "unsorted/14042eae0.h"
 #include "unsorted/144fbd980.h"
 
-void sub_14042ea20(struct s_14042ea20_0 *a1)
+void *sub_14042ea20(struct s_14042ea20_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_14042ea20_32 *v2;
+    void *v5;
     uint64_t local_30;
     uint128_t local_28;
 
@@ -26,18 +27,19 @@ void sub_14042ea20(struct s_14042ea20_0 *a1)
         }
     }
     sub_14042eab0(v2->f0x10_32, &local_28);
-    *(uint128_u *)a1->f0x8_64 = local_28;
-    return;
+    v5 = (void *)a1->f0x8_64;
+    *(uint128_u *)v5 = local_28;
+    return v5;
 }
 
-uint128_t sub_14042eab0(uint32_t a1, void *a2)
+void sub_14042eab0(uint32_t a1, void *a2)
 {
     void *v1;
 
     v1 = (void *)sub_14042eae0(a1);
     if (v1 == NULL) {
         *(uint128_t *)a2 = 0;
-        return 0;
+        return;
     }
-    return sub_144fbe900(v1, a2);
+    sub_144fbe900(v1, a2); return;
 }

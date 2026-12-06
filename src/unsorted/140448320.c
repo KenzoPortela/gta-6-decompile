@@ -4,6 +4,8 @@
 
 void sub_140448320(uint64_t a1)
 {
-    *(uint64_u *)&g_149fe5f08 = *(uint64_u *)&g_149fe5f08 | ((uint64_t)1 << ((uint8_t)(((uint32_t)a1 + 0xb601a300) >> 5) & 0x3f));
+    uint64_t v1;
+
+    v1 = atomic_or64((uint64_t)&g_149fe5f08, (uint64_t)1 << ((uint8_t)(((uint32_t)a1 + 0xb601a300) >> 5) & 0x3f));
     return;
 }

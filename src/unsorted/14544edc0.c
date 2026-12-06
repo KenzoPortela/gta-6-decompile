@@ -9,6 +9,7 @@ void sub_14544edc0(uint64_t a1, struct class_14667af70 *a2)
 {
     uint64_t v1;
     struct class_14667af70 *v2;
+    uint32_t v3;
 
     v1 = sub_144febb80(a1) + 320;
     v2 = *(ptr_u *)v1;
@@ -16,7 +17,7 @@ void sub_14544edc0(uint64_t a1, struct class_14667af70 *a2)
         return;
     }
     if (a2 != NULL) {
-        a2->f0x3c_32 = a2->f0x3c_32 + 1;
+        v3 = atomic_add32((uint64_t)&a2->f0x3c_32, 1);
         v2 = *(ptr_u *)v1;
     }
     if (v2 != NULL) {

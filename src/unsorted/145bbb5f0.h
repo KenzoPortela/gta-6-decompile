@@ -137,7 +137,7 @@ _Static_assert(sizeof(struct s_145bbb740_0) == 1887, "");
 struct s_141bf2af0_1;
 struct s_145bbb740_0;
 
-void sub_145bbb5f0(void);
+uint64_t sub_145bbb5f0(void);
 struct s_145bbb620_0 *sub_145bbb620(struct s_145bbb620_0 *a1);
 void *sub_145bbb710(void *a1, void *a2);
 void *sub_145bbb720(void *a1, void *a2);

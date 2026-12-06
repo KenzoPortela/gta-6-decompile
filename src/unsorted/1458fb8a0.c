@@ -45,7 +45,7 @@ int32_t sub_1458fb8a0(struct s_1458fb8a0_0 *a1, uint32_t a2)
         v8 = 0xffffffff;
     } else {
         v9 = sub_1401e8110(v6->f0x2d0_32, v6->f0x2d8_64, 0x69336d67);
-        v8 = ((uint32_t)((uint8_t)sub_1402255d0(v6, 0x8f5a68ff) | (uint8_t)v9) - 1) | 0x15;
+        v8 = ((uint32_t)((uint8_t)sub_1402255d0(v6, 0x8f5a68ff, 103)   | (uint8_t)v9) - 1) | 0x15;
         v7 = a1->f0x9c_32;
     }
     v10 = sub_1458fb9d0(v7);

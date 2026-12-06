@@ -82,7 +82,7 @@ extern uint8_t g_149a9d618[];
 extern uint8_t g_149a9d61c[];
 extern uint32_t g_149a9d630;
 
-uint128_t sub_1401cdb30(struct s_1401cdb30_0 *a1, uint64_t a2, void *a3, uint64_t a4);
+void sub_1401cdb30(struct s_1401cdb30_0 *a1, uint64_t a2, void *a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

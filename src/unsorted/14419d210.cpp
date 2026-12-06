@@ -4,7 +4,7 @@
 #include "unsorted/140692440.h"
 #include "unsorted/14419d090.h"
 
-void class_1465b0b70::vf15()
+uint64_t class_1465b0b70::vf15()
 {
-    ((struct class_1465b0ac0 *)((struct class_1465b0ac0 *)this))->vf15(); return;
+    return ((struct class_1465b0ac0 *)((struct class_1465b0ac0 *)this))->vf15();
 }

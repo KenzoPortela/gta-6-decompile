@@ -134,7 +134,7 @@ void sub_141a9de00(struct s_141a9de00_0 *a1, struct s_141a9de00_1 *a2, uint8_t a
                         v19 = local_21d8;
                         if ((uint8_t)sub_140039400(v19) != 0) {
                             sub_144e43930(v1, &local_21d0);
-                            if ((v19 & 0xffffffffffff) != (local_21d0 & 0xffffffffffff)) goto L_141a9e0ec;
+                            if ((v19 & 0xffffffffffff) != (local_21d0 & 0xffffffffffff)) goto L_b13;
                         }
                         v20 = *(uint128_t *)((void *)v16 + 128);
                         v21 = *(ptr_u *)(v16->f0x8_64 + 32);
@@ -147,7 +147,7 @@ void sub_141a9de00(struct s_141a9de00_0 *a1, struct s_141a9de00_1 *a2, uint8_t a
                             ((fn_t)a2->f0x50_64)(v17, v16);
                         }
                     }
-                L_141a9e0ec:
+                L_b13:
                     v16 = (struct s_141a9de00_33 *)sub_140740520(v15);
                     if (v16 == NULL) break;
                 }
@@ -221,7 +221,7 @@ int8_t sub_141a9e1b0(struct s_141a9e1b0_0 *a1, void *a2, float a3)
     } else {
         v11 = v9;
         for (;;) {
-            if ((uint16_t)VCALL(v5, 129)(v5, (uint32_t)v11)   != 0xffff) break;
+            if (((uint16_t (*)(FD_ANYARGS))VCALL(v5, 129))(v5, (uint32_t)v11)   != 0xffff) break;
             v12 = (uint32_t)v11 + 1;
             if (v10 == (uint16_t)v12) {
                 return 0;
@@ -379,7 +379,7 @@ int8_t sub_141a9e1b0(struct s_141a9e1b0_0 *a1, void *a2, float a3)
                                         *(uint64_u *)&local_148[40] = 0x3f800000;
                                         *(uint128_t *)&local_148[48] = 0;
                                         local_158 = v77;
-                                        ((void (*)(FD_ANYARGS))sub_141478990)(&local_158, v20, local_148, local_f8, local_108,   &v80);
+                                        sub_141478990(&local_158, v20, local_148, local_f8, local_108,   &v80);
                                         if (a3 >= as_f32((uint32_t)v80)) {
                                             return 1;
                                         }

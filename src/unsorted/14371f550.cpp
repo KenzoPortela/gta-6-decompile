@@ -10,7 +10,7 @@ int8_t class_1464f5090::vf4(struct s_14371f550_1 *a2)
 
     v1 = (struct s_14371f550_32 *)a2->f0x50_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 28)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 28))(v1)   != 0) {
             v2 = v1->f0x140_32;
             return v2 == this->f0x10_32;
         }

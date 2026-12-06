@@ -82,19 +82,19 @@ __regs_t sub_144cd9720(struct s_144781ee0_0 *a1, struct s_144cd9720_1 *a2, uint3
 uint64_t sub_144cd9770(void *a1, struct s_144cd9770_1 *a2);
 void sub_144cd9780(struct s_144cd9780_0 *a1, struct s_144cd9780_1 *a2, uint32_t a3);
 void sub_144cd97d0(struct s_144f1f360_0 *a1, struct s_144cd97d0_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5);
-void sub_144cd9820(void *a1, struct s_144cd9820_1 *a2);
+struct s_144cd9a10_0 *sub_144cd9820(void *a1, struct s_144cd9820_1 *a2);
 void sub_144cd9850(struct s_144cd9850_0 *a1, struct s_144cd9850_1 *a2, uint32_t a3);
 void sub_144cd9890(struct s_144f1f360_0 *a1, struct s_144cd9890_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5);
-void sub_144cd98e0(void *a1, struct s_144cd98e0_1 *a2);
+struct s_144cd99e0_0 *sub_144cd98e0(void *a1, struct s_144cd98e0_1 *a2);
 void sub_144cd9910(struct s_144cd9910_0 *a1, struct s_144cd9910_1 *a2, uint32_t a3);
 __regs_t sub_144cd9950(struct s_144dc9cb0_0 *a1, struct s_144cd9950_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5);
 uint64_t sub_144cd9990(void *a1, struct s_144cd9990_1 *a2);
 void sub_144cd99a0(struct s_144cd99a0_0 *a1, struct s_144cd99a0_1 *a2, uint32_t a3);
 void sub_144cd99c0(struct s_144cd99c0_0 *a1, float a2);
-uint128_t sub_144cd99d0(void *a1, void *a2);
-uint128_t sub_144cd99e0(struct s_144cd99e0_0 *a1, void *a2);
-uint128_t sub_144cd9a00(void *a1, void *a2);
-uint128_t sub_144cd9a10(struct s_144cd9a10_0 *a1, void *a2);
+void sub_144cd99d0(void *a1, void *a2);
+void sub_144cd99e0(struct s_144cd99e0_0 *a1, void *a2);
+void sub_144cd9a00(void *a1, void *a2);
+void sub_144cd9a10(struct s_144cd9a10_0 *a1, void *a2);
 void sub_144cd9a30(struct s_144cd9a30_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

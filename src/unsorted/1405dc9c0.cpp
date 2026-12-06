@@ -13,7 +13,7 @@ uint64_t class_14631ebf0::vf9(uint32_t a2)
     struct s_1405dc9c0_32 *v8, *v9;
 
     v1 = (void *)((struct class_14631eb30 *)((struct class_14631eb30 *)this))->vf9(a2);
-    if (__builtin_expect(!!(a2 != 0), 1)) {
+    if (a2 != 0) {
         return (uint64_t)v1;
     }
     v2 = this->f0x40_32;
@@ -33,7 +33,7 @@ uint64_t class_14631ebf0::vf9(uint32_t a2)
         if (v8 == NULL) goto continue_b7;
         do {
             v9 = (struct s_1405dc9c0_32 *)v8->f0x8_64;
-            sub_144d9c130(((uint64_t)(v8)));
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v8, 16);
             v6 = v6 - 1;
             v8 = v9;
         } while (v8 != NULL);
@@ -55,7 +55,7 @@ int32_t class_14631fbe0::vf9(uint32_t a2)
 {
     uint32_t v1;
 
-    if (__builtin_expect(!!(a2 == 0), 0)) {
+    if (a2 == 0) {
         v1 = 3;
         this->f0x20_32 = v1;
         return v1;

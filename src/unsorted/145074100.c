@@ -8,8 +8,8 @@ void sub_145074100(void)
 {
     uint32_t v1, v3;
     uint8_t v2;
-    void *v4, *v6;
-    uint64_t v5;
+    void *v4, *v8;
+    uint64_t v5, v6, v7, v9;
 
     v1 = *(uint32_u *)&g_14abbef44;
     if (v1 == *(uint32_u *)&g_1498cc2b4) {
@@ -22,11 +22,13 @@ void sub_145074100(void)
         sub_1401b2ba0(); return;
     }
     v4 = *(ptr_u *)&g_1498cc230;
-    v5 = 0;
+    v5 = v2 == 0 ? (uint64_t)0xffffffffffffff : 0xff00ffffffffffff;
+    v6 = (uint64_t)v3 << 3;
+    v7 = 0;
     do {
-        v6 = *(ptr_u *)(v4 + v5);
-        v5 = v5 + 8;
-        *(uint64_u *)v6 = *(uint64_u *)v6 & (v2 == 0 ? (uint64_t)0xffffffffffffff : 0xff00ffffffffffff);
-    } while ((uint64_t)v3 << 3 != v5);
+        v8 = *(ptr_u *)(v4 + v7);
+        v7 = v7 + 8;
+        v9 = atomic_and64((uint64_t)v8, v5);
+    } while (v6 != v7);
     sub_1401b2ba0(); return;
 }

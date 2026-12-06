@@ -40,7 +40,7 @@ int32_t sub_142df06d0(struct s_142df06d0_0 *a1, uint8_t a2)
         do {
             v8 = *(ptr_u *)(a1->f0x40_64 + (v6 << 3));
             if (v8 != NULL && v8->f0x228_32 != 2) {
-                v2 = v2 + (uint8_t)VCALL(v8, 10)(v8);
+                v2 = v2 + ((uint8_t (*)(FD_ANYARGS))VCALL(v8, 10))(v8);
                 v7 = a1->f0x48_16;
             }
             v6 = v6 + 1;

@@ -4,8 +4,8 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/1402c15c0.h"
-#define s_14026abe0_1 s_140003ab0_36
-#define s_14026abe0_2 s_140003ab0_36
+#define s_14026abe0_1 s_140001140_32
+#define s_14026abe0_2 s_140001140_32
 
 #define FD_SLOTS_class_14667f380 FD_SLOTS_class_14667f1c0
 struct class_14667f380_vtbl { FD_SLOTS_class_14667f380 } __attribute__((packed));
@@ -43,14 +43,14 @@ _Static_assert(sizeof(struct class_14667f380_vtbl) == 104, "");
     };
 struct class_14667f380 { union { struct class_14667f380_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14667f380 
 #ifdef __cplusplus
-int32_t vf7(); struct class_14667f380 * ctor(void *a2); struct class_14667f380 * ctor_2(struct class_14667f380 *a2); struct class_14667f380 * ctor_3(); struct class_14667f380 * deleting_dtor(uint32_t a2); uint128_t vf6(struct s_140003ab0_36 *a2, struct s_140003ab0_36 *a3); void dtor(); void vf1(); void vf10(uint32_t a2, void *a3, void *a4); void vf11();
+int32_t vf1(); int32_t vf7(); struct class_14667f380 * ctor(void *a2); struct class_14667f380 * ctor_2(struct class_14667f380 *a2); struct class_14667f380 * ctor_3(); struct class_14667f380 * deleting_dtor(uint32_t a2); struct class_14667f380 * vf11(); uint128_t vf6(struct s_140001140_32 *a2, struct s_140001140_32 *a3); void dtor(); void vf10(uint32_t a2, void *a3, void *a4);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14667f380) == 184, "");
 
 struct class_14667f380;
-struct s_140003ab0_36;
-struct s_140003ab0_36;
+struct s_140001140_32;
+struct s_140001140_32;
 
 
 #ifdef __cplusplus

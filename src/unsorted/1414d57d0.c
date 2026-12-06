@@ -177,7 +177,7 @@ void sub_1414d57d0(struct s_1414d57d0_0 *a1, uint32_t a2)
     } while ((int64_t)v27 > 0);
     if ((uint64_t)v28 != (uint64_t)v26 + ((uint32_t)v25 << 4) && v28->f0x0_32 == 0x1a10b2a1) {
         v32 = (void *)v28->f0x8_64;
-        if ((uint8_t)VCALL(v32, 5)(v32, 0xb80c9200, v27, v29)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v32, 5))(v32, 0xb80c9200, v27, v29)   != 0) {
             *(ptr_u *)local_168 = local_178;
             *(ptr_u *)&local_168[8] = (void *)sub_14498e4d0;
             *(ptr_u *)&local_168[16] = (void *)sub_1408d04c0;

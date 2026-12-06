@@ -22,7 +22,7 @@ int32_t class_1465ff450__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
     if (v2 != NULL) {
         v3 = (struct s_1443e91f0_34 *)v2->f0x1dc0_64;
         if (v3 != NULL) {
-            if ((uint8_t)VCALL(v3, 0)(v3, 0x62c05182)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 0))(v3, 0x62c05182)   != 0) {
                 return sub_142fd9730(v3, v1->f0x9c_32);
             }
         }

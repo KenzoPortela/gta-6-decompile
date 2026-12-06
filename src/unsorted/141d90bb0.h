@@ -12,7 +12,7 @@ extern uint32_t g_147c17d78;
 extern uint32_t g_147c17d7c;
 extern uint64_t g_147c17d80;
 
-void sub_141d90bb0(struct s_141d90bb0_0 *a1, void *a2);
+void *sub_141d90bb0(struct s_141d90bb0_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

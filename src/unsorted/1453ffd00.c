@@ -15,7 +15,6 @@
 #include "unsorted/140874660.h"
 #include "unsorted/1408746b0.h"
 #include "unsorted/140874720.h"
-#include "unsorted/1412d1940.h"
 #include "unsorted/142789f80.h"
 #include "unsorted/143aea690.h"
 #include "unsorted/1450a1260.h"
@@ -163,19 +162,19 @@ L_b24:
             v29 = (struct s_1453ffd00_33 *)sub_140874510(v30->f0x1c_16, 0x86a7e2f6);
             if (v29 == NULL) {
                 v33 = (struct s_1453ffd00_38 *)a5;
-                v32 = 0;
                 v4 = __clobbered_r8;
+                v32 = 0;
             } else {
                 v33 = (struct s_1453ffd00_38 *)a5;
                 if (v29->f0x4_32 == 0) {
-                    v32 = 0;
                     v4 = __clobbered_r8;
+                    v32 = 0;
                 } else {
                     v29 = (struct s_1453ffd00_33 *)v29->f0x8_64;
                     v35 = v29->f0x0_32;
                     v33->f0x4_32 = v35;
-                    v32 = v35;
                     v4 = __clobbered_r8;
+                    v32 = v35;
                 }
             }
         }
@@ -183,14 +182,14 @@ L_b24:
         if (v36 == 0) {
             v29 = (struct s_1453ffd00_33 *)sub_140874510(v30->f0x1c_16, 0x3938f375);
             if (v29 == NULL || v29->f0x4_32 == 0) {
-                v31 = 0;
                 v4 = __clobbered_r8;
+                v31 = 0;
             } else {
                 v29 = (struct s_1453ffd00_33 *)v29->f0x8_64;
                 v37 = v29->f0x0_32;
                 *(uint32_u *)a5 = v37;
-                v31 = v37;
                 v4 = __clobbered_r8;
+                v31 = v37;
             }
         } else {
             v31 = v36;

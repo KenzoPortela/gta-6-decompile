@@ -106,14 +106,14 @@ uint64_t sub_141c97b40(struct s_141c97b40_0 *a1, uint32_t a2, uint8_t a3, uint32
         v16 = v14;
     } else {
         ((struct class_14641c458 *)((struct class_14641c458 *)local_390))->ctor_4(6, *(uint32_u *)&g_14a9504ec, 0);
-        sub_140f20540(v15, ((struct class_1461bf888 *)(local_420)), ((struct class_14641c458 *)(local_390)));
-        class_14641c458__dtor((struct class_14641c458 *)local_390);
+        sub_140f20540(v15, local_420, local_390);
+        ((struct class_14641c458 *)((struct class_14641c458 *)local_390))->dtor();
         v16 = a1->f0x9c_32;
     }
     v2 = (struct s_141c97b40_32 *)sub_144dd7540(v16);
     if (v2 != NULL) {
         sub_141627d10(v2);
-        v2 = (struct s_141c97b40_32 *)sub_14167c420(((struct s_1403c4850_0 *)(((char *)((void *)v2)) + 1232)));
+        v2 = (struct s_141c97b40_32 *)sub_14167c420((void *)v2 + 1232);
     }
     return (uint64_t)v2;
 }

@@ -3,16 +3,25 @@
 #include "unsorted/1446366e0.h"
 #include "unsorted/140438fa0.h"
 
-void class_14665a4f0::vf126()
+uint64_t class_14665a4f0::vf126()
 {
-    void *v1;
+    uint32_t v1;
+    uint64_t v2;
+    void *v3;
+    uint8_t v4;
     uint8_t local_4[4];
 
-    if ((this->f0xd0_32 & 0x1fc0000) == 0x3c0000) {
-        v1 = (void *)this->f0x20_64;
-        if (((v1 == NULL) | (this->f0x68_32 == 0)) == 0) {
-            VCALL(v1, 6)(v1, 1, 0, local_4);
+    v1 = this->f0xd0_32 & 0x1fc0000;
+    if (v1 != 0x3c0000) {
+        v2 = v1;
+    } else {
+        v3 = (void *)this->f0x20_64;
+        v4 = this->f0x68_32 == 0;
+        if (((v3 == NULL) | v4) != 0) {
+            v2 = ((uint64_t)v1 & 0xffffffffffffff00) | v4;
+        } else {
+            v2 = VCALL(v3, 6)(v3, 1, 0, local_4);
         }
     }
-    return;
+    return v2;
 }

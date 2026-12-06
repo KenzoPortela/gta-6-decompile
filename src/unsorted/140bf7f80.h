@@ -45,9 +45,9 @@ extern uint32_t g_147bb951c;
 extern uint32_t g_147bb9520;
 
 uint64_t sub_140bf7f80(void *a1, uint64_t a2, uint32_t a3, struct class_1463032f0 *a4);
-void sub_140bf80b0(struct s_140bf80b0_0 *a1, uint64_t a2, struct s_140bf80b0_2 *a3);
+uint64_t sub_140bf80b0(struct s_140bf80b0_0 *a1, uint64_t a2, struct s_140bf80b0_2 *a3);
 void sub_140bf8100(struct s_140bf8100_0 *a1, uint64_t a2);
-int32_t sub_140bf8360(struct s_140bf8360_0 *a1, uint64_t a2);
+void sub_140bf8360(struct s_140bf8360_0 *a1, uint64_t a2);
 struct s_140bf8380_0 *sub_140bf8380(struct s_140bf8380_0 *a1);
 
 #ifdef __cplusplus

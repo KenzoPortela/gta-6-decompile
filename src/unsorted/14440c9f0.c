@@ -26,7 +26,7 @@ int32_t class_14660fdd0__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
     if ((uint32_t)sub_1450e52e0(v3, 50) == 0) {
         return 0;
     }
-    v4 = sub_144ef6280(v1->f0x9c_32);
+    v4 = sub_144ef6280(v1->f0x9c_32, 50);
     if (v4 != 0) {
         if (*(int8_t *)(v4 + 97) < 0 || *(int8_t *)(v4 + 237) < 0) {
             return 0;

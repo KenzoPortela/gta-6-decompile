@@ -7,6 +7,7 @@ int32_t sub_1455deb88(void)
     struct HKEY__ *v1;
     uint64_t v2;
     uint32_t v3;
+    bool v4;
     uint32_t shadow_0;
     uint32_t shadow_1;
     uint64_t shadow_2;
@@ -24,6 +25,7 @@ int32_t sub_1455deb88(void)
         return 1;
     }
     v3 = shadow_0;
+    v4 = v3 == 64;
     if (v3 > 64) {
         if (v3 == 80) {
             return 4;
@@ -39,7 +41,7 @@ int32_t sub_1455deb88(void)
         }
         return v3 != 104 ? (uint32_t)0 : 8;
     }
-    if (v3 == 64) {
+    if (v4) {
         return 3;
     }
     if (v3 == 16 || v3 == 32 || v3 == 33 || v3 == 48 || v3 == 49) {

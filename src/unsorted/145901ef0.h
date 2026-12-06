@@ -34,7 +34,6 @@ extern uint64_t g_146dae8d5;
 extern uint64_t g_146dae931;
 extern uint64_t g_146daebce;
 extern uint64_t g_146daec2a;
-extern uint64_t g_146daef50;
 
 uint64_t sub_145901ef0(void);
 uint64_t sub_145902010(void);

@@ -71,7 +71,7 @@ void sub_143f3c540(void);
 void sub_143f3c570(void);
 void sub_143f3c5a0(void);
 void sub_143f3c5d0(void);
-void sub_143f3c600(uint64_t a1, uint32_t a2);
+void sub_143f3c600(uint8_t a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

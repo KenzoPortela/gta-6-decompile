@@ -19,7 +19,7 @@
 #include "unsorted/144f7b6a0.h"
 #include "unsorted/145122bd0.h"
 
-void sub_143d16d00(struct s_143d16d00_0 *a1, uint64_t a2, uint64_t a3)
+void sub_143d16d00(struct s_143d16d00_0 *a1, void *a2, uint64_t a3)
 {
     struct s_143d16d00_32 *v1, *v14;
     uint32_t v2, v8, v10, v13, v15;

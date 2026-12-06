@@ -10,7 +10,7 @@ int8_t sub_1450c08e0(struct s_1450c08e0_0 *a1)
 {
     uint32_t v1, v5, v6;
     void *v2;
-    uint64_t v3, v4, v7, v8;
+    uint64_t v3, v4, v7, v8, v9;
     uint8_t local_30[16];
 
     v1 = a1->f0x18_32;
@@ -28,8 +28,8 @@ int8_t sub_1450c08e0(struct s_1450c08e0_0 *a1)
                 v3 = a1->f0x18_32;
             }
             v4 = v4 + 1;
-            if (v4 >= (uint32_t)v3) goto L_b1;
             v2 = v2 + 16;
+            if (v4 >= (uint32_t)v3) goto L_b1;
         }
         return 0;
     }
@@ -39,15 +39,16 @@ L_b1:
     if (v6 == 0) {
         return (v3 & 0xffffffffffffff00) | 1;
     }
-    v7 = 0;
+    v7 = ((uint64_t)v6 << 4) - 16;
+    v8 = 0;
     for (;;) {
-        v8 = sub_144d9db40(*(uint64_u *)((void *)a1 + v7 + 552));
-        if ((uint8_t)v8 == 0) {
-            return v8;
+        v9 = sub_144d9db40(*(uint64_u *)((void *)a1 + v8 + 552));
+        if ((uint8_t)v9 == 0) {
+            return v9;
         }
-        if (((uint64_t)v6 << 4) - 16 == v7) {
-            return v8;
+        if (v7 == v8) {
+            return v9;
         }
-        v7 = v7 + 16;
+        v8 = v8 + 16;
     }
 }

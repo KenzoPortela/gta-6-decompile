@@ -15,7 +15,7 @@ extern const uint8_t g_1462ecb10[];
 extern const uint8_t g_146788fb4[];
 extern uint32_t g_146916fa0;
 
-void class_1462eca20__vf2(uint64_t a1, void *a2);
+void *class_1462eca20__vf2(uint64_t a1, void *a2);
 void sub_1427eaf70(uint8_t a1);
 void sub_1427eaf80(void *a1);
 

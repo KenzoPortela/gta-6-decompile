@@ -94,7 +94,7 @@ void sub_145db5f00(void)
     return;
 }
 
-int32_t sub_145db6360(void *a1, void *a2, void *a3)
+void sub_145db6360(void *a1, void *a2, void *a3)
 {
     if (*(int32_u *)&g_1498c7370 > *(int32_u *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 4)) {
         sub_1455db8cc(&g_1498c7370);
@@ -111,5 +111,5 @@ int32_t sub_145db6360(void *a1, void *a2, void *a3)
     *(uint32_u *)a3 = *(uint32_u *)a3 + 16;
     *(uint64_u *)a1 = 1;
     *(uint64_u *)a2 = 1;
-    return 1;
+    return;
 }

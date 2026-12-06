@@ -30,7 +30,7 @@ void sub_145869bb0(struct class_1463c30a0 *a1)
         v4 = (void *)v3 + 440;
         sub_1402bbf80(v4, v2, 0);
         v3->f0x1b9_8 = v3->f0x1b9_8 & 0xef;
-        ((void (*)(FD_ANYARGS))sub_141b652d0)(v4, v1, 1,   &v5);
+        sub_141b652d0(v4, v1, 1,   &v5);
         sub_141b65320(a1, v5, 1);
     }
     a1->f0x840_32 = 0;

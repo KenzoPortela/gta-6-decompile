@@ -8,20 +8,22 @@
 
 int32_t sub_145869b10(struct class_1463c30a0 *a1)
 {
-    uint32_t v1, v2;
+    uint32_t v1, v3;
+    bool v2;
 
     sub_144ecf9d0(a1);
     v1 = (uint32_t)sub_1411af4f0(a1);
+    v2 = v1 == 2;
     if (v1 > 1) {
-        if (v1 == 2) {
-            v2 = 0;
+        if (v2) {
+            v3 = 0;
         } else {
-            v2 = 1;
+            v3 = 1;
         }
     } else {
         sub_14546c910(a1, 1);
-        v2 = 0;
+        v3 = 0;
     }
     sub_144ecf9b0();
-    return v2;
+    return v3;
 }

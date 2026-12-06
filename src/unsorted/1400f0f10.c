@@ -17,8 +17,8 @@ float sub_1400f0f10(struct s_1400f0f10_0 *a1, uint8_t a2)
 {
     struct s_1400f0f10_32 *v1;
     uint128_t v2, v3, v4, v12;
-    float v5, v6, v7, v19, v20;
-    uint64_t v8, v18;
+    float v5, v6, v7, v20, v21;
+    uint64_t v8, v18, v19;
     void *v9, *v11, *v17;
     struct s_1400f0f10_33 *v10;
     struct s_1400f0f10_34 *v13;
@@ -84,20 +84,21 @@ float sub_1400f0f10(struct s_1400f0f10_0 *a1, uint8_t a2)
                 v16 = *(uint32_u *)&g_147c1efcc;
                 if (v16 != 0) {
                     v17 = *(ptr_u *)&g_147c1efd0;
-                    v18 = 0;
+                    v18 = (uint64_t)v16 << 3;
+                    v19 = 0;
                     do {
-                        if (v15 == *(uint32_u *)(v17 + v18 + 4)) goto L_b30;
-                        v18 = v18 + 8;
-                    } while ((uint64_t)v16 << 3 != v18);
+                        if (v15 == *(uint32_u *)(v17 + v19 + 4)) goto L_b30;
+                        v19 = v19 + 8;
+                    } while (v18 != v19);
                 }
             }
             if (v14 > 20) {
-                v19 = 20.0f;
-                return v19 + v7;
+                v20 = 20.0f;
+                return v20 + v7;
             }
-            v20 = 20.0f;
-            v19 = f32_min_x86(v20, (float)(int32_t)(uint32_t)(uint16_t)(v14 + 5));
-            return v19 + v7;
+            v21 = 20.0f;
+            v20 = f32_min_x86(v21, (float)(int32_t)(uint32_t)(uint16_t)(v14 + 5));
+            return v20 + v7;
         }
     }
 L_b30:
@@ -105,10 +106,10 @@ L_b30:
         return 120.0f;
     }
     if (v14 > 20) {
-        v19 = 60.0f;
-        return v19 + v7;
+        v20 = 60.0f;
+        return v20 + v7;
     }
-    v20 = 60.0f;
-    v19 = f32_min_x86(v20, (float)(int32_t)(uint32_t)(uint16_t)(v14 + 5));
-    return v19 + v7;
+    v21 = 60.0f;
+    v20 = f32_min_x86(v21, (float)(int32_t)(uint32_t)(uint16_t)(v14 + 5));
+    return v20 + v7;
 }

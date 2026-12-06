@@ -31,7 +31,7 @@ void class_14651fdb0::vf5(struct s_140ddc690_0 *a2)
     v2 = a2->f0x0_32;
     v3 = a2->f0x8_64;
     v4 = a2->f0x10_32;
-    sub_145304830(v1, ((struct s_140ba3960_32 *)(local_b0)), sub_14055ff80(v1->f0x4_32, ((void *)(v1->f0x8_64)), this->f0x3c_32));
+    sub_145304830(v1, local_b0, sub_14055ff80(v1->f0x4_32, v1->f0x8_64, this->f0x3c_32));
     sub_140644ef0();
     v5 = sub_140976fc0(this->f0x38_32);
     if (v5 != 0) {
@@ -64,9 +64,9 @@ void class_14651fdb0::vf5(struct s_140ddc690_0 *a2)
         *(uint32_u *)&local_d8[24] = v2;
         *(uint32_u *)&local_d8[28] = 0;
         *(ptr_u *)&local_f0[8] = local_f8;
-        sub_140b7b6b0(((struct s_1400634d0_0 *)(local_f0)));
+        sub_140b7b6b0(local_f0);
     }
     sub_140645130();
-    sub_144eac600(((struct s_144eac600_0 *)(local_b0)));
+    sub_144eac600(local_b0);
     return;
 }

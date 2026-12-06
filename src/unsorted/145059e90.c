@@ -8,9 +8,9 @@
 int32_t sub_145059e90(struct s_145059e90_0 *a1)
 {
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3;
-    uint32_t v5;
+    void *v2, *v5;
+    uint64_t v3, v4;
+    uint32_t v6;
     uint32_t local_24;
 
     local_24 = 0x11788af9;
@@ -20,16 +20,17 @@ int32_t sub_145059e90(struct s_145059e90_0 *a1)
     sub_145059e60(a1->f0x12_8, &local_24);
     if (v1 != 0) {
         v2 = (void *)a1->f0x8_64;
-        v3 = 0;
+        v3 = (uint32_t)v1 << 4;
+        v4 = 0;
         do {
-            v4 = v2 + v3;
-            sub_145059f20(*(uint32_u *)(v4 + 8), &local_24);
-            sub_145059f50(*(uint64_u *)v4, &local_24);
-            v3 = v3 + 16;
-        } while ((uint32_t)v1 << 4 != v3);
+            v5 = v2 + v4;
+            sub_145059f20(*(uint32_u *)(v5 + 8), &local_24);
+            sub_145059f50(*(uint64_u *)v5, &local_24);
+            v4 = v4 + 16;
+        } while (v3 != v4);
     }
-    v5 = local_24 * 9;
-    return ((v5 >> 11) ^ v5) * 0x8001;
+    v6 = local_24 * 9;
+    return ((v6 >> 11) ^ v6) * 0x8001;
 }
 
 void sub_145059f20(uint32_t a1, void *a2)

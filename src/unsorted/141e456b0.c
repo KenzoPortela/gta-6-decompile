@@ -28,8 +28,8 @@ struct s_141e456b0_1 *sub_141e456b0(struct s_141e456b0_0 *a1, struct s_141e456b0
         v11 = ((v9 >> 16) ^ v9) & v3;
         v12 = (void *)(v10 + (v11 << 2));
         v13 = *(uint32_u *)v12 & 0x3fffff;
+        v14 = v13 == 0x3fffff;
         if ((uint8_t)(v13 != 0x3fffff ? (uint32_t)((v4 == v13) & v7) : (uint32_t)v5) == 0) {
-            v14 = v13 == 0x3fffff;
             for (;;) {
                 if ((v14 & 1) != 0) break;
                 v11 = (uint32_t)(((uint64_t)v12 - v10 + 4) >> 2) & v3;

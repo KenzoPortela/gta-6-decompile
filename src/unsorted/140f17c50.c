@@ -10,12 +10,12 @@ void sub_140f17c50(struct s_140f17c50_0 *a1)
     struct s_140f17ca0_0 *v2;
 
     v1 = a1->f0x174c8_8;
-    if (__builtin_expect(!!((v1 & 1) != 0), 1)) {
+    if ((v1 & 1) != 0) {
         v2 = (struct s_140f17ca0_0 *)a1->f0x174b0_64;
         if (v2 == NULL) {
             return;
         }
-        if (__builtin_expect(!!((uint8_t)sub_140f17ca0(v2, v1) == 0), 1)) {
+        if ((uint8_t)sub_140f17ca0(v2, v1) == 0) {
             return;
         }
         sub_140f17cc0((void *)a1 + 0x174b0);
@@ -26,7 +26,7 @@ void sub_140f17c50(struct s_140f17c50_0 *a1)
 
 int8_t sub_140f17ca0(struct s_140f17ca0_0 *a1, uint8_t a2)
 {
-    if (__builtin_expect(!!((a2 & 1) == 0), 0)) {
+    if ((a2 & 1) == 0) {
         return 0;
     }
     return a1->f0xa9f0_8 == 2;

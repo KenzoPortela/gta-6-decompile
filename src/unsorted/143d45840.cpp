@@ -27,7 +27,7 @@ void sub_143d45840(struct s_143d45840_0 *a1)
     uint64_t v4;
     uint8_t local_58[32];
 
-    v1 = *(uint32_u *)(((char *)(sub_144ece580(a1->f0x8_64))) + 156);
+    v1 = *(uint32_u *)(sub_144ece580(a1->f0x8_64) + 156);
     v2 = (struct s_143d45840_33 *)sub_144ec8c40(v1);
     if (v2 == NULL) {
         return;
@@ -36,12 +36,12 @@ void sub_143d45840(struct s_143d45840_0 *a1)
     if (v3 == NULL) {
         return;
     }
-    sub_1401bd1f0(((struct s_140008d40_0 *)(local_58)), ((void *)(&g_14678d1bb)), 0);
-    sub_1438a34b0(v3, ((struct class_1463e2020 *)(local_58)));
-    sub_1403c9020(((struct s_140008d40_0 *)(local_58)));
+    sub_1401bd1f0(local_58, &g_14678d1bb, 0);
+    sub_1438a34b0(v3, local_58);
+    sub_1403c9020(local_58);
     QueryPerformanceCounter(local_58);
     sub_1414f3860(v3, *(uint32_u *)local_58);
-    sub_143d3b2b0(v2->f0x8_64, ((struct s_140745600_32 *)(v3)));
+    sub_143d3b2b0(v2->f0x8_64, v3);
     v4 = sub_1412941f0(v3);
     if (v4 == 0) {
         a1->f0x508_64 = 0;
@@ -51,7 +51,7 @@ void sub_143d45840(struct s_143d45840_0 *a1)
         a1->f0x508_64 = *(uint64_u *)v4;
     }
     ((struct class_1463e2020 *)((struct class_1463e2020 *)local_58))->ctor_110();
-    if ((uint8_t)sub_144e68240(a1, ((struct s_144e68240_1 *)(local_58))) == 0) {
+    if ((uint8_t)sub_144e68240(a1, local_58) == 0) {
         a1->f0x510_8 = a1->f0x510_8 | 1;
     } else {
         sub_143d1e200(a1, *(uint32_u *)(*(uint64_u *)&local_58[24] + 32), 0);

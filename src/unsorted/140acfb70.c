@@ -17,7 +17,7 @@ uint64_t sub_140acfb70(struct s_140acfb80_0 *a1)
 struct s_140acfb80_16 *sub_140acfb80(struct s_140acfb80_0 *a1)
 {
     uint32_t v1, v9, v10;
-    uint64_t v2, v3, v4, v5, v6, v7, v12, v13, v15, v16, v17, v18, v19, v22, v23, v24;
+    uint64_t v2, v3, v4, v5, v6, v7, v12, v13, v15, v16, v17, v18, v19, v22, v23, v24, v25, v26;
     struct s_140acfb80_16 *v8;
     struct s_140acfb80_32 *v11;
     struct s_1455ace30_0 *v14;
@@ -80,15 +80,19 @@ struct s_140acfb80_16 *sub_140acfb80(struct s_140acfb80_0 *a1)
             v11->f0x18_64 = v_shuffle32x4(v21, v21, 1, 0, 6, 7);
             v22 = *(uint64_u *)(v19 + 16);
             v23 = *(uint64_u *)&g_149e1dac0;
-            if (v22 >= v23 && *(uint64_u *)&g_149e1dac8 + v23 > v22) {
-                v22 = v22 - v23 + *(uint64_u *)&g_149e1dad0;
+            v24 = v22 - v23;
+            if (v22 >= v23) {
+                if (*(uint64_u *)&g_149e1dac8 + v23 > v22) {
+                    v22 = v24 + *(uint64_u *)&g_149e1dad0;
+                }
             }
             v11->f0x20_64 = v22;
-            v24 = *(uint32_u *)(v19 + 36) + *(uint64_u *)(v19 + 8);
-            if (v24 >= v23 && v23 + *(uint64_u *)&g_149e1dac8 > v24) {
-                v24 = v24 - v23 + *(uint64_u *)&g_149e1dad0;
+            v25 = *(uint32_u *)(v19 + 36) + *(uint64_u *)(v19 + 8);
+            v26 = v25 - v23;
+            if (v25 >= v23 && v23 + *(uint64_u *)&g_149e1dac8 > v25) {
+                v25 = v26 + *(uint64_u *)&g_149e1dad0;
             }
-            v11->f0x28_64 = v24;
+            v11->f0x28_64 = v25;
             v17 = (uint16_t)((uint32_t)*(uint8_t *)(a1->f0x0_64 + v13) >> 2 << 15) | (uint64_t)((uint32_t)*(uint16_u *)(v19 + 26) & 0x7fff);
             v18 = 48;
         }

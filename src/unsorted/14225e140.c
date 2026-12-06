@@ -3,14 +3,14 @@
 #include "unsorted/14225e140.h"
 #include "unsorted/140007b80.h"
 
-void sub_14225e140(struct s_14225e140_0 *a1, uint64_t a2)
+uint64_t sub_14225e140(struct s_14225e140_0 *a1, uint64_t a2)
 {
     uint64_t v1, v2;
 
     v1 = a1->f0x0_64;
     v2 = a1->f0x8_64;
     if (v1 == 0) {
-        ((fn_t)v2)(a2, a2); return;
+        return ((fn_t)v2)(a2, a2);
     }
-    ((fn_t)v2)(v1, a2); return;
+    return ((fn_t)v2)(v1, a2);
 }

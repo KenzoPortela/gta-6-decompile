@@ -28,7 +28,7 @@ struct s_142b44690_0;
 
 extern const v256_t g_146165d00;
 
-void sub_142b44650(void);
+struct s_142b44690_0 *sub_142b44650(void);
 void sub_142b44680(uint64_t a1, struct s_142b44690_0 *a2);
 struct s_142b44690_0 *sub_142b44690(struct s_142b44690_0 *a1);
 

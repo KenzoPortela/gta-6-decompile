@@ -12,8 +12,8 @@ void class_14654fca0::sub_141626510()
     if (this->f0x2d8_8 == 1) {
         v1 = this->f0x2c0_64;
         if (v1 != 0) {
-            sub_141626580(((void *)(v1)));
-            memset(((void *)(this->f0x2c0_64)), 0, *(uint32_u *)(this->f0x270_64 + 280));
+            sub_141626580(v1);
+            memset(this->f0x2c0_64, 0, *(uint32_u *)(this->f0x270_64 + 280));
         }
         sub_1416265a0(this->f0x2c8_64);
         this->f0x2c8_64 = 0;
@@ -24,7 +24,7 @@ void class_14654fca0::sub_141626510()
 
 void sub_141626580(void *a1)
 {
-    sub_143e20150(((struct s_140644b10_37 *)(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5232))), ((uint64_t)(a1))); return;
+    sub_143e20150(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5232), a1); return;
 }
 
 void sub_1416265a0(uint64_t a1)

@@ -3,6 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_145e9c6a0_16 s_1408a9ba0_16
 #define s_145e9c6a0_33 s_1418f8420_37
 #define s_145e9c6a0_34 s_1418f8420_37
 #define s_145e9c6a0_35 s_140057c80_38
@@ -23,10 +24,9 @@ extern "C" {
 #define s_145e9c6a0_50 s_140057c80_38
 #define s_145e9c6a0_51 s_140057c80_38
 #define s_145e9c6a0_52 s_140057c80_38
-#define s_145e9c6a0_53 s_1408a9ba0_35
-#define s_145e9c6a0_54 s_1408a9ba0_35
-#define s_145e9c6a0_55 s_1408a9ba0_35
-#define s_145e9c6a0_56 s_1408a9ba0_35
+#define s_145e9c6a0_53 s_1408a9ba0_16
+#define s_145e9c6a0_54 s_1408a9ba0_16
+#define s_145e9c6a0_55 s_1408a9ba0_16
 #define s_1408a9d80_0 s_140003fc0_0
 
 struct s_145e9c6a0_32 {
@@ -55,6 +55,7 @@ _Static_assert(sizeof(struct s_145e9c6a0_32) == 96, "");
 
 struct class_146721db0;
 struct s_140003fc0_0;
+struct s_1408a9ba0_16;
 
 
 #ifdef __cplusplus

@@ -34,13 +34,13 @@ void sub_145a926c0(struct s_145a926c0_0 *a1, uint8_t a2)
     sub_144d9dab0(a1); return;
 }
 
-void sub_145a92740(void *a1)
+uint64_t sub_145a92740(void *a1)
 {
     struct s_145a92740_32 *v1;
 
     v1 = *(ptr_u *)a1;
     v1->f0x12bc_8 = 1;
-    sub_145a832d0(v1); return;
+    return sub_145a832d0(v1);
 }
 
 void sub_145a92750(struct s_145a92750_0 *a1, struct s_145a92750_1 *a2)

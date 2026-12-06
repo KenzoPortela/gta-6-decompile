@@ -15,7 +15,7 @@ void sub_143180e00(struct s_143180e00_0 *a1)
 {
     struct s_143180ec0_0 *v1;
     uint32_t v2;
-    uint64_t v3, v5, v6;
+    uint64_t v3, v5, v6, v7;
     uint16_t v4;
 
     if (*(uint64_u *)&g_148007a98 == (uint64_t)a1) {
@@ -43,11 +43,12 @@ void sub_143180e00(struct s_143180e00_0 *a1)
         return;
     }
     v5 = a1->f0x8_64;
-    v6 = 8;
+    v6 = (uint32_t)v4 << 5;
+    v7 = 8;
     for (;;) {
-        sub_140f23000(v5 + v6);
-        if (v6 - ((uint32_t)v4 << 5) != -24) {
-            v6 = v6 + 32;
+        sub_140f23000(v5 + v7);
+        if (v7 - v6 != -24) {
+            v7 = v7 + 32;
         } else {
             break;
         }

@@ -27,14 +27,11 @@ void sub_144c1da20(void *a1, float a2, uint128_t a3)
     return;
 }
 
-uint128_t sub_144c1da90(void *a1)
+void sub_144c1da90(void *a1)
 {
-    uint128_t v1;
-
-    v1 = (uint128_t)*(uint32_u *)a1 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff);
-    if (!(9.424778f > as_f32((uint32_t)v1))) {
+    if (!(9.424778f > as_f32((uint32_t)((uint128_t)*(uint32_u *)a1 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))))) {
         *(uint32_u *)a1 = 0;
-        return v1;
+        return;
     }
-    return v1;
+    return;
 }

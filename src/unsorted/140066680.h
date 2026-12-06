@@ -29,7 +29,7 @@ struct class_14646e7e0;
 struct s_140066680_0;
 struct s_140066290_1;
 
-void sub_140066680(struct s_140066680_0 *a1, struct class_14646e7e0 *a2, struct s_140066680_2 *a3);
+uint64_t sub_140066680(struct s_140066680_0 *a1, struct class_14646e7e0 *a2, struct s_140066680_2 *a3);
 
 #ifdef __cplusplus
 }

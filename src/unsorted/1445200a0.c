@@ -24,7 +24,7 @@ uint64_t sub_1445200a0(struct s_1445200a0_0 *a1)
     if (v2 == NULL) {
         v3 = 0xc2c80000;
     } else {
-        ((void (*)(FD_ANYARGS))sub_14245c0a0)(v2,   &v4);
+        sub_14245c0a0(v2,   &v4);
         v5 = as_f32(((uint32_t)v4 & 0x7fffff) | 0x3f800000);
         v3 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v4) + -1e-5f), insert128(__clobbered_xmm1, as_u32(f32_fma(v5, f32_fma(v5, -0.34484765f, 2.024681f), (float)(int32_t)(((uint32_t)v4 >> 23) - 127) + -1.6749035f) * 6.0206003f), 0, 32), u128(0xc2c80000c2c80000, 0xc2c80000c2c80000));
     }

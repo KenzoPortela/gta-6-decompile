@@ -5,7 +5,7 @@
 #include "unsorted/142bb2770.h"
 #include "unsorted/14483a660.h"
 
-void class_14633d410::vf2(struct s_1400716e0_0 *a2)
+int32_t class_14633d410::vf2(struct s_1400716e0_0 *a2)
 {
-    sub_14483a660(a2, ((uint64_t)this->f0x8_32 << 32) | this->f0xc_32, 2); return;
+    return sub_14483a660(a2, ((uint64_t)this->f0x8_32 << 32) | this->f0xc_32, 2);
 }

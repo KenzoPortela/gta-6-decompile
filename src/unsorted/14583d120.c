@@ -13,6 +13,7 @@ void sub_14583d120(struct s_14583d120_0 *a1)
 {
     struct s_14583d120_32 *v1;
     uint32_t v2;
+    uint8_t v3;
 
     v1 = (struct s_14583d120_32 *)a1->f0x30_64;
     if (v1 == NULL) {
@@ -25,9 +26,10 @@ void sub_14583d120(struct s_14583d120_0 *a1)
     if (a1->f0x27_8 == 1) {
         v1->f0xe_8 = 1;
     }
-    v1->f0x10_8 = v1->f0xf_8;
+    v3 = v1->f0xf_8;
+    v1->f0x10_8 = v3;
     v1->f0xf_8 = 0;
-    sub_14583d160(a1); return;
+    sub_14583d160(a1, v3); return;
 }
 
 void sub_14583d160(struct s_14583d180_1 *a1)
@@ -40,11 +42,11 @@ void sub_14583d160(struct s_14583d180_1 *a1)
 
 void sub_14583d180(struct s_14583d180_0 *a1, struct s_14583d180_1 *a2)
 {
-    uint32_t v1, v2, v3, v5, v8;
+    uint32_t v1, v2, v3, v5, v8, v10;
     int32_t v4;
     struct s_14583d180_32 *v6;
     uint64_t v7, v9;
-    void *v10;
+    void *v11;
     uint32_t local_2c;
 
     v1 = a2->f0x10_32;
@@ -81,11 +83,12 @@ L_b10:
     if (v8 != a1->f0x68_32) {
         v9 = v8;
     } else {
-        sub_140fdaec0((void *)a1 + 104, (v8 > 1 ? v8 >> 1 : 1) + v8);
+        v10 = v8 >> 1;
+        sub_140fdaec0((void *)a1 + 104, (v8 > 1 ? v10 : 1) + v8, (uint8_t)v10);
         v9 = a1->f0x6c_32;
     }
-    v10 = (void *)a1->f0x70_64;
+    v11 = (void *)a1->f0x70_64;
     a1->f0x6c_32 = v9 + 1;
-    *(ptr_u *)(v10 + ((uint64_t)(uint32_t)v9 << 3)) = a2;
+    *(ptr_u *)(v11 + ((uint64_t)(uint32_t)v9 << 3)) = a2;
     return;
 }

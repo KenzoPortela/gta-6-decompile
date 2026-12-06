@@ -33,7 +33,7 @@ struct s_143a20520_1;
 
 extern uint32_t g_14abb3348;
 
-int8_t sub_143a20520(struct s_143a20520_0 *a1, struct s_143a20520_1 *a2);
+void sub_143a20520(struct s_143a20520_0 *a1, struct s_143a20520_1 *a2);
 
 #ifdef __cplusplus
 }

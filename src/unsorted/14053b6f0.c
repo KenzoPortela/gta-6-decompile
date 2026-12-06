@@ -14,7 +14,7 @@ int32_t sub_14053b6f0(struct s_14053b6f0_0 *a1)
         VCALL(v1, 11)(v1);
     }
     v2 = a1->f0x11ca_8;
-    if (__builtin_expect(!!((v2 & 1) == 0), 0)) {
+    if ((v2 & 1) == 0) {
         v3 = 0;
     } else {
         if ((v2 & 8) == 0) {

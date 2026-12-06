@@ -9,7 +9,7 @@ extern "C" {
 #define s_14425f5d0_0 s_140007f80_0
 #define s_14425fb90_0 s_140007f80_0
 #define s_14425ee80_32 s_140309be0_32
-#define s_14425f5d0_32 s_140309be0_32
+#define s_14425f5d0_16 s_140309be0_32
 #define s_14425fcf0_33 s_140309be0_32
 #define s_14425ee80_33 s_1407fe150_1
 #define s_14425ef60_32 s_14089ba40_33
@@ -31,7 +31,7 @@ struct class_1465ba750 { union { struct class_1465ba750_vtbl *vt; uint64_t f0x0_
 struct class_1465ba750 * ctor(struct class_1466476d0 *a2); struct class_1465ba750 * deleting_dtor(uint32_t a2); void vf6(uint64_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465ba750) == 1040, "");
+_Static_assert(sizeof(struct class_1465ba750) == 1640, "");
 struct s_14425ef60_34 {
     union {
         struct __attribute__((packed)) {
@@ -121,7 +121,7 @@ void sub_14425ee80(struct class_1465bf290 *a1);
 void sub_14425ef60(struct class_1465bf290 *a1);
 void sub_14425f5d0(struct class_1465bf290 *a1, float a2);
 int8_t sub_14425f640(struct class_1466476d0 *a1, uint8_t a2, float a3, uint8_t a4);
-uint128_t sub_14425f670(struct class_1466476d0 *a1, void *a2, void *a3);
+void sub_14425f670(struct class_1466476d0 *a1, void *a2, void *a3);
 int32_t sub_14425f700(struct class_1465bf290 *a1, struct s_14425f700_1 *a2, void *a3, void *a4);
 float sub_14425fb00(uint128_t a1, uint128_t a2, float a3, struct s_14425fb00_3 *a4, uint8_t a5);
 float sub_14425fb90(struct class_1465bf290 *a1);

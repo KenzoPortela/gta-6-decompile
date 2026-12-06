@@ -63,7 +63,7 @@ void sub_141479730(struct s_141479730_0 *a1, struct s_141479730_1 *a2, struct s_
         local_98 = *(uint64_u *)&local_88[4];
         v11 = sub_144e3bf50(v10, &local_98, v9);
     } else {
-        v11 = sub_144ebbed0(a2);
+        v11 = sub_144ebbed0(a2, 0);
     }
     if ((uint8_t)v11 != 0) {
         v12 = a3->f0x24_8;
@@ -103,7 +103,7 @@ void sub_141479960(void *a1, void *a2)
     if (a1 != NULL) {
         v1 = (struct s_141479960_32 *)sub_1411a3b20(a1);
         if (v1 != NULL) {
-            ((float (*)(FD_ANYARGS))sub_1401a8ac0)(v1->f0x24_32,   &v2);
+            sub_1401a8ac0(v1->f0x24_32,   &v2);
             *(uint32_u *)a2 = v2;
         }
     }

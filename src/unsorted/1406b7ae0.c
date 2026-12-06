@@ -10,12 +10,12 @@ void sub_1406b7ae0(struct s_1406b7ae0_0 *a1, struct s_1406b7ae0_1 *a2)
     uint64_t v2, v8;
     struct s_1406b7ae0_32 *v3;
     void *v6, *v9;
-    int16_t v7;
+    uint16_t v7;
     uint8_t local_20[16];
 
     v1 = a1->f0x98_32;
     v2 = (uint64_t)v1 & 0x1ffff;
-    if (__builtin_expect(!!(v2 == 0x1ffff), 1)) {
+    if (v2 == 0x1ffff) {
         a2->f0x0_64 = a1->f0xd8_64;
         return;
     }

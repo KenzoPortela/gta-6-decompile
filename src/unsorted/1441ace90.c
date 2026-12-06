@@ -7,6 +7,7 @@ uint64_t class_1465b26a0__vf15(uint64_t a1, uint32_t a2)
 {
     uint32_t v1, v3, v4, v5, v8;
     uint64_t v2, v6, v7;
+    void *v9;
 
     v1 = *(uint32_u *)&g_1499feea0;
     if (v1 == 0) {
@@ -24,8 +25,9 @@ uint64_t class_1465b26a0__vf15(uint64_t a1, uint32_t a2)
     v7 = ((v5 >> 16) ^ v5) & v3;
     v8 = *(uint32_u *)(v6 + (v7 << 3));
     if (((v8 == a2) | (v8 == 0)) == 0) {
+        v9 = (void *)(v6 + 8);
         do {
-            v7 = (uint32_t)((v6 + 8 + (v7 << 3) - v6) >> 3) & v3;
+            v7 = (uint32_t)(((uint64_t)v9 + (v7 << 3) - v6) >> 3) & v3;
             v8 = *(uint32_u *)(v6 + (v7 << 3));
         } while (((v8 != 0) & (v8 != a2)) != 0);
     }

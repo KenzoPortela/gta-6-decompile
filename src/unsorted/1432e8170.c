@@ -15,8 +15,7 @@ int8_t sub_1432e8170(uint32_t a1)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = v1->f0x8_32;
-        v1->f0x8_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         v2 = v3 == 1;
     }
     return v2;

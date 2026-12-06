@@ -68,9 +68,9 @@ void sub_1454530e0(struct s_1454530e0_0 *a1, void *a2, uint32_t a3, void *a4, ui
             v13 = (void *)a1->f0x0_64;
             v14 = a3;
             if ((uint8_t)v12 != 0) {
-                v15 = as_f32((uint32_t)VTCALL(v13, 160)(a1, v14));
+                v15 = as_f32(((uint32_t (*)(FD_ANYARGS))VTCALL(v13, 160))(a1, v14));
             } else {
-                v15 = as_f32((uint32_t)VTCALL(v13, 158)(a1, v14));
+                v15 = as_f32(((uint32_t (*)(FD_ANYARGS))VTCALL(v13, 158))(a1, v14));
             }
             v16 = v15 * v10;
         } else if (v5 == 13) {
@@ -79,7 +79,7 @@ void sub_1454530e0(struct s_1454530e0_0 *a1, void *a2, uint32_t a3, void *a4, ui
                 v3 = 0;
                 goto L_b7;
             }
-            v16 = as_f32((uint32_t)VCALL(a1, 162)(a1, a3)) * 250.1f;
+            v16 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(a1, 162))(a1, a3)) * 250.1f;
         } else {
             if (v4 == NULL || v4->f0x30_8 != 4) {
                 v3 = 0;
@@ -97,7 +97,7 @@ void sub_1454530e0(struct s_1454530e0_0 *a1, void *a2, uint32_t a3, void *a4, ui
             }
             v20 = (void *)a1->f0x0_64;
             __unknown("unlifted vcvtph2ps",   v18,   &v21);
-            v16 = as_f32((uint32_t)VTCALL(v20, 166)(a1, a3, 0.0)) * (as_f32((uint32_t)v21) + 0.1f);
+            v16 = as_f32(((uint32_t (*)(FD_ANYARGS))VTCALL(v20, 166))(a1, a3, 0.0)) * (as_f32((uint32_t)v21) + 0.1f);
         }
         v22 = v_fmul32x4(v_shuffle32x4((uint128_t)as_u32(v16), (uint128_t)as_u32(v16), 0, 0, 0, 0), *(uint128_u *)a4);
         *(uint128_t *)a2 = v22;

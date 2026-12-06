@@ -23,8 +23,9 @@ int8_t sub_144f941b0(void *a1, struct s_1400f9ca0_0 *a2)
 {
     uint128_t v1, v2, v3;
     float v4;
-    uint8_t v5;
-    uint64_t v6;
+    bool v5;
+    uint8_t v6;
+    uint64_t v7;
     uint32_t local_4;
 
     v1 = *(uint128_t *)a1;
@@ -32,13 +33,14 @@ int8_t sub_144f941b0(void *a1, struct s_1400f9ca0_0 *a2)
     v2 = v_shuffle32x4(v_fmul32x4(v1, v1), 0, 0, 1, 2, 7);
     v3 = v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7));
     v4 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7)));
-    if (v4 != 0.0f) {
-        v5 = 1;
+    v5 = f32_unordered(v4, 0.0f);
+    if (f32_lessgreater(v4, 0.0f) || v5) {
+        v6 = 1;
     } else if (a2 != NULL) {
-        v6 = sub_1400f9ca0(a2, &local_4);
-        v5 = v6 != 0;
+        v7 = sub_1400f9ca0(a2, &local_4);
+        v6 = v7 != 0;
     } else {
-        v5 = 0;
+        v6 = 0;
     }
-    return v5;
+    return v6;
 }

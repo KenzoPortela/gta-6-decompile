@@ -57,13 +57,13 @@ struct s_1407f6940_40;
 
 extern const uint8_t g_14616c700[];
 
-void sub_141b80de0(struct s_141b80de0_0 *a1, struct s_141b80e20_1 *a2);
-void sub_141b80e20(uint64_t a1, struct s_141b80e20_1 *a2);
-uint64_t sub_141b80ed0(struct s_141b80ed0_0 *a1, struct s_141b80ed0_1 *a2, struct s_141b80ed0_2 *a3);
+uint64_t sub_141b80de0(struct s_141b80de0_0 *a1, struct s_141b80e20_1 *a2);
+uint64_t sub_141b80e20(uint64_t a1, struct s_141b80e20_1 *a2);
+void sub_141b80ed0(struct s_141b80ed0_0 *a1, struct s_141b80ed0_1 *a2, struct s_141b80ed0_2 *a3);
 int8_t sub_141b81140(struct s_141b81140_0 *a1);
 int8_t sub_141b811a0(struct s_141b811a0_0 *a1, uint32_t a2);
 int8_t sub_141b811b0(void *a1, uint32_t a2);
-uint64_t sub_141b81270(struct s_141b81270_0 *a1, struct s_141b81270_1 *a2, struct s_141b81270_2 *a3, uint32_t a4);
+void sub_141b81270(struct s_141b81270_0 *a1, struct s_141b81270_1 *a2, struct s_141b81270_2 *a3, uint32_t a4);
 
 #ifdef __cplusplus
 }

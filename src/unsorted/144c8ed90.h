@@ -106,7 +106,7 @@ void sub_144c8eee0(struct class_1466fed00 *a1);
 void sub_144c8efc0(struct class_1466fed00 *a1);
 void sub_144c8f0a0(void *a1);
 void sub_144c8f150(struct class_1466fed00 *a1, struct s_144c8f150_1 *a2);
-uint128_t sub_144c8f320(struct s_144c8f320_0 *a1, uint128_t a2, struct s_144c8f320_2 *a3, struct s_144c8f320_3 *a4);
+void sub_144c8f320(struct s_144c8f320_0 *a1, float a2, struct s_144c8f320_2 *a3, struct s_144c8f320_3 *a4);
 void sub_144c8f440(struct s_144c8f440_0 *a1, struct s_145100c20_0 *a2, void *a3, uint64_t a4);
 void sub_144c8f9a0(struct class_1466fed00 *a1);
 void sub_144c8fa80(struct class_1466fed00 *a1);

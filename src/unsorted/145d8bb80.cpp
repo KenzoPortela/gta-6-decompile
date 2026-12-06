@@ -14,7 +14,7 @@
 #include "unsorted/144faa920.h"
 #include "unsorted/145334cc0.h"
 
-int8_t class_1464efc70::vf4(struct s_140096f50_48 *a2)
+int8_t class_1464efc70::vf4(struct s_140096f50_44 *a2)
 {
     struct s_145d8bb80_32 *v1;
     uint32_t v2;
@@ -28,7 +28,7 @@ int8_t class_1464efc70::vf4(struct s_140096f50_48 *a2)
     uint8_t local_78[8];
     uint8_t local_68[8];
 
-    v1 = (struct s_145d8bb80_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
+    v1 = (struct s_145d8bb80_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 == NULL) {
         return 0;
     }
@@ -44,16 +44,16 @@ int8_t class_1464efc70::vf4(struct s_140096f50_48 *a2)
     if ((v4->f0x10_8 & 1) == 0) {
         return 0;
     }
-    v5 = (struct s_145d8bb80_35 *)sub_144f3ea40(((struct s_14019bd30_0 *)(*(uint64_u *)(sub_144da10f0(v2) + 1616))), 114);
+    v5 = (struct s_145d8bb80_35 *)sub_144f3ea40(*(uint64_u *)(sub_144da10f0(v2) + 1616), 114);
     if (v5 != NULL && v5->f0x748_64 != 0) {
         v6 = (void *)a2->f0x50_64;
         if (v6 != NULL) {
             VCALL(v6, 72)(v6, local_68);
-            local_88 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+            local_88 = *(uint128_t *)((void *)v1 + 112);
             sub_144dc3790(&local_88, local_78);
             v7 = sub_145334cc0(*(uint32_u *)local_68, *(uint32_u *)&local_68[4], *(uint32_u *)local_78, *(uint32_u *)&local_78[4]);
             v8 = atan2f(v1->f0x44_32, v1->f0x54_32);
-            v9 = *(float_u *)(((char *)(sub_1406b8d70(v3))) + 416) * 0.017453292f;
+            v9 = *(float_u *)(sub_1406b8d70(v3) + 416) * 0.017453292f;
             v10 = as_f32((uint32_t)v8) - as_f32((uint32_t)v7);
             v11 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v10), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
             v12 = fmodf(v11 + v10, 6.2831855f);

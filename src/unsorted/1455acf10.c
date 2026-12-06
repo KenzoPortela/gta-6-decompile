@@ -7,8 +7,7 @@ void sub_1455acf10(void *a1)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)a1;
-    *(uint32_u *)a1 = v1 + 0x2000000;
+    v1 = atomic_add32((uint64_t)a1, 0x2000000);
     if (v1 > 0xfffffff) {
         sub_140019ce0(a1); return;
     }

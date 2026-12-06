@@ -5,19 +5,21 @@
 #include "unsorted/144dc06e0.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_14650f090::vf5(struct s_14004dc20_0 *a2, void *a3)
+uint64_t class_14650f090::vf5(struct s_14004dc20_0 *a2, void *a3)
 {
-    uint64_t v1, v2;
+    void *v1, *v2;
     uint128_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19;
     uint128_t local_88;
     uint128_t local_78;
     uint128_t local_68;
     uint128_t local_58;
 
-    v1 = ((uint64_t)(sub_144e6ea20(a2, 0)));
-    if (v1 != 0) {
-        v2 = ((uint64_t)(sub_144e6ea20(a2, 1)));
-        if (v2 != 0) {
+    v1 = (void *)sub_144e6ea20(a2, 0);
+    if (v1 != NULL) {
+        v2 = (void *)sub_144e6ea20(a2, 1);
+        if (v2 == NULL) {
+            v1 = v2;
+        } else {
             local_78 = *(uint128_t *)(v1 + 112);
             sub_144dc3790(&local_78, &local_58);
             local_88 = *(uint128_t *)(v2 + 112);
@@ -40,7 +42,8 @@ void class_14650f090::vf5(struct s_14004dc20_0 *a2, void *a3)
             v18 = v_shuffle32x4(v_fmul32x4(v_select32x4(v_fcmp_olt32x4(u128(0x3727c5ac3727c5ac, 0x3727c5ac3727c5ac), v11), v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v12, v12), v11), u128(0x3f0000003f000000, 0x3f0000003f000000)), v12, v12), v4), v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v8, v8), v7), u128(0x3f0000003f000000, 0x3f0000003f000000)), v8, v8), v3)), v_fmul32x4(v13, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v17, v17), v16), u128(0x3f0000003f000000, 0x3f0000003f000000)), v17, v17))), 0, 0, 1, 2, 7);
             v19 = v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7));
             *(float_u *)a3 = f32_fma(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v19, v19, 0, 2, 4, 6), v_shuffle32x4(v19, v19, 1, 3, 5, 7))), this->f0x8_f32, *(float_u *)a3);
+            v1 = v2;
         }
     }
-    return;
+    return (uint64_t)v1;
 }

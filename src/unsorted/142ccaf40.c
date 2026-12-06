@@ -30,7 +30,10 @@ void class_146350330__vf19(uint64_t a1, struct s_142ccaf40_1 *a2)
     v3 = *(ptr_u *)&g_14abb6918;
     v4 = v2 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((~v5 & v3->f0x30_32) != 0 || (v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
+    if ((~v5 & v3->f0x30_32) != 0) {
+        return;
+    }
+    if ((v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
         return;
     }
     v6 = (void *)v3->f0x0_64;
@@ -45,7 +48,7 @@ void class_146350330__vf19(uint64_t a1, struct s_142ccaf40_1 *a2)
             v10 = 0;
             do {
                 if ((uint32_t)*(uint16_u *)((void *)v7 + (v10 << 2) + 850) << 16 == 0x16e0000) {
-                    if (((((uint8_t)v8 & 0x20) == 0) | (sub_144f3ea40(v7->f0x650_64, 366) != 0)) == 0) goto L_142ccb017;
+                    if (((((uint8_t)v8 & 0x20) == 0) | (sub_144f3ea40(v7->f0x650_64, 366) != 0)) == 0) goto L_b12;
                     return;
                 }
                 v10 = v10 + 1;
@@ -55,13 +58,14 @@ void class_146350330__vf19(uint64_t a1, struct s_142ccaf40_1 *a2)
     if (((uint8_t)v8 & 0x20) == 0) {
         return;
     }
-L_142ccb017:
+L_b12:
     v11 = v7->f0x3b8_32;
     if (v11 < 1) {
         return;
     }
     v12 = 0;
-    while ((uint32_t)*(uint16_u *)((void *)v7 + (v12 << 2) + 850) << 16 != 0x850000) {
+    for (;;) {
+        if ((uint32_t)*(uint16_u *)((void *)v7 + (v12 << 2) + 850) << 16 == 0x850000) break;
         v12 = v12 + 1;
         if ((uint64_t)v11 == v12) {
             return;

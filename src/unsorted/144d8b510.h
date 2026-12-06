@@ -109,7 +109,7 @@ struct s_144d8b510_1;
 struct s_144d8b510_2;
 struct s_140095400_0;
 
-void sub_144d8b510(struct s_144d8b510_0 *a1, struct s_144d8b510_1 *a2, struct s_144d8b510_2 *a3, struct s_144d8b510_3 *a4, uint32_t a5);
+int8_t sub_144d8b510(struct s_144d8b510_0 *a1, struct s_144d8b510_1 *a2, struct s_144d8b510_2 *a3, struct s_144d8b510_3 *a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

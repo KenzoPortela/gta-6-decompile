@@ -51,9 +51,9 @@ struct s_14523b0a0_0;
 struct s_14523b0a0_1;
 
 void sub_14523af50(struct s_14523af50_0 *a1, struct s_14523af50_1 *a2, uint64_t a3, uint8_t a4, uint8_t a5, uint64_t a6);
-uint128_t sub_14523b000(struct s_14523b000_0 *a1, uint8_t a2, uint8_t a3);
-float sub_14523b080(struct s_14523b080_0 *a1);
-int8_t sub_14523b0a0(struct s_14523b0a0_0 *a1, struct s_14523b0a0_1 *a2);
+void sub_14523b000(struct s_14523b000_0 *a1, uint8_t a2, uint8_t a3);
+void sub_14523b080(struct s_14523b080_0 *a1);
+void sub_14523b0a0(struct s_14523b0a0_0 *a1, struct s_14523b0a0_1 *a2);
 
 #ifdef __cplusplus
 }

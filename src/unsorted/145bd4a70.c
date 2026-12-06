@@ -10,9 +10,9 @@
 
 void sub_145bd4a70(void)
 {
-    uint64_t v1, v6, v7;
-    uint32_t v2, v3, v4, v5;
-    uint128_t v8;
+    uint64_t v1, v9, v10;
+    uint32_t v2, v3, v4, v5, v6, v7, v8;
+    uint128_t v11;
 
     v1 = *(uint64_u *)&g_1492dd2e8;
     v2 = *(uint32_u *)&g_1492dd2f0;
@@ -20,25 +20,28 @@ void sub_145bd4a70(void)
     v4 = *(uint32_u *)&g_1492dd320;
     v5 = *(uint32_u *)&g_1492dd2fc;
     *(uint32_u *)&g_1492dd2f8 = ~*(uint32_u *)&g_1492dd2f8;
-    *(uint32_u *)&g_1492dd2fc = ~v5 & 0xdfffffff;
+    v6 = ~v5;
+    v7 = ~v3;
+    v8 = ~v4 & 0xddffcc03;
+    *(uint32_u *)&g_1492dd2fc = v6 & 0xdfffffff;
     *(uint32_u *)&g_1492dd300 = ~*(uint32_u *)&g_1492dd300;
     *(uint64_u *)&g_1492dd2e8 = ~v1 & 0xf08d7056a3b1fff2;
-    v6 = *(uint64_u *)&g_1492dd308;
+    v9 = *(uint64_u *)&g_1492dd308;
     *(uint32_u *)&g_1492dd2f0 = ~v2 & 0xa21ff3fc;
-    *(uint64_u *)&g_1492dd308 = ~v6 & 0x3f7effffffffcfff;
-    v7 = *(uint64_u *)&g_1492dd318;
-    *(uint32_u *)&g_1492dd310 = ~v3 & 0x7ffc3fff;
-    *(uint64_u *)&g_1492dd318 = ~v7 & 0xfffbfffffe7f3def;
-    v8 = *(uint64_u *)&g_1492dd328;
-    *(uint32_u *)&g_1492dd320 = ~v4 & 0xddffcc03;
-    *(uint64_u *)&g_1492dd328 = ~v8 & 0xffffffadddcef21f;
+    *(uint64_u *)&g_1492dd308 = ~v9 & 0x3f7effffffffcfff;
+    v10 = *(uint64_u *)&g_1492dd318;
+    *(uint32_u *)&g_1492dd310 = v7 & 0x7ffc3fff;
+    *(uint64_u *)&g_1492dd318 = ~v10 & 0xfffbfffffe7f3def;
+    v11 = *(uint64_u *)&g_1492dd328;
+    *(uint32_u *)&g_1492dd320 = v8;
+    *(uint64_u *)&g_1492dd328 = ~v11 & 0xffffffadddcef21f;
     *(uint32_u *)&g_1492dd330 = ~*(uint32_u *)&g_1492dd330;
-    sub_145bd4b50();
+    sub_145bd4b50((uint8_t)v6, (uint8_t)v8, (uint8_t)v7);
     *(uint32_u *)&g_1492dd338 = *(uint32_u *)&g_1492dd338 | 0x302;
     return;
 }
 
-int8_t sub_145bd4b50(void)
+void sub_145bd4b50(void)
 {
     *(uint8_t *)&g_148011f70 = 1;
     *(uint8_t *)&g_148011f78 = 1;
@@ -51,5 +54,5 @@ int8_t sub_145bd4b50(void)
     *(uint8_t *)&g_148011f80 = 1;
     *(uint8_t *)&g_148011f8c = 1;
     *(uint8_t *)&g_148011f98 = 1;
-    return 1;
+    return;
 }

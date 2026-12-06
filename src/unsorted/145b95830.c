@@ -7,10 +7,10 @@
 
 void sub_145b95830(struct s_145b95830_0 *a1, uint32_t a2)
 {
-    uint32_t v1, v6;
-    void *v2, *v4;
-    uint64_t v3, v5, v7, v9;
-    struct s_145b95830_32 *v8;
+    uint32_t v1, v7;
+    void *v2, *v5;
+    uint64_t v3, v4, v6, v8, v10;
+    struct s_145b95830_32 *v9;
 
     v1 = a1->f0x4_32;
     if (v1 >= a2) {
@@ -19,39 +19,40 @@ void sub_145b95830(struct s_145b95830_0 *a1, uint32_t a2)
             return;
         }
         v2 = (void *)a1->f0x8_64;
-        v3 = (uint64_t)a2 << 4;
+        v3 = (uint64_t)v1 << 4;
+        v4 = (uint64_t)a2 << 4;
         do {
-            v4 = v2 + v3;
-            if (*(uint16_u *)(v4 + 10) == 0) goto continue_b14;
-            v5 = *(uint64_u *)v4;
-            if (v5 != 0) {
-                sub_144d9c130(v5);
+            v5 = v2 + v4;
+            if (*(uint16_u *)(v5 + 10) == 0) goto continue_b14;
+            v6 = *(uint64_u *)v5;
+            if (v6 != 0) {
+                sub_144d9c130(v6);
             }
         continue_b14:
-            v3 = v3 + 16;
-        } while ((uint64_t)v1 << 4 != v3);
+            v4 = v4 + 16;
+        } while (v3 != v4);
     } else {
         if (a1->f0x0_32 >= a2) {
-            v6 = v1;
+            v7 = v1;
         } else {
             sub_145b958e0(a1, a2);
-            v6 = a1->f0x4_32;
+            v7 = a1->f0x4_32;
         }
-        if (v6 == a2) {
+        if (v7 == a2) {
             a1->f0x4_32 = a2;
             return;
         }
-        v7 = (uint64_t)v6 << 4;
-        v8 = (struct s_145b95830_32 *)(a1->f0x8_64 + v7);
-        v9 = ((uint64_t)a2 << 4) - v7;
+        v8 = (uint64_t)v7 << 4;
+        v9 = (struct s_145b95830_32 *)(a1->f0x8_64 + v8);
+        v10 = ((uint64_t)a2 << 4) - v8;
         do {
-            if (v8 != NULL) {
-                v8->f0x0_64 = 0;
-                v8->f0x8_32 = 0;
+            if (v9 != NULL) {
+                v9->f0x0_64 = 0;
+                v9->f0x8_32 = 0;
             }
-            v8 = (void *)v8 + 16;
-            v9 = v9 - 16;
-        } while (v9 != 0);
+            v9 = (void *)v9 + 16;
+            v10 = v10 - 16;
+        } while (v10 != 0);
     }
     a1->f0x4_32 = a2;
     return;

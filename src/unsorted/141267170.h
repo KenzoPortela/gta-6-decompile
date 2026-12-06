@@ -20,7 +20,7 @@ struct s_141267200_0;
 #define s_1413060a0_1 class_1463e5de0
 struct class_1463e5de0;
 
-float sub_141267170(struct s_1413060a0_1 *a1, struct s_141267200_0 *a2, int32_t a3, struct s_141267170_3 *a4, uint8_t a5);
+void sub_141267170(struct s_1413060a0_1 *a1, struct s_141267200_0 *a2, int32_t a3, struct s_141267170_3 *a4, uint8_t a5);
 void sub_141267200(struct s_141267200_0 *a1, struct s_1413060a0_1 *a2, int32_t a3, uint32_t a4, uint64_t a5);
 
 #ifdef __cplusplus

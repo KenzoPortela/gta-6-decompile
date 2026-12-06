@@ -14,11 +14,12 @@
 
 void sub_1412753b0(struct s_1412753b0_0 *a1, struct s_1412753b0_1 *a2, struct s_1412753b0_2 *a3)
 {
-    float v1, v2, v9;
+    float v1, v2, v10;
     struct s_1412753b0_32 *v3, *v6;
-    uint64_t v4, v8;
+    uint64_t v4, v9;
     uint32_t v5;
-    uint128_t v7, v10;
+    void *v7;
+    uint128_t v8, v11;
     uint8_t local_e0[4];
     uint32_t local_dc;
     uint8_t local_d8[16];
@@ -48,13 +49,14 @@ void sub_1412753b0(struct s_1412753b0_0 *a1, struct s_1412753b0_1 *a2, struct s_
         }
         sub_144fe3300(v3, &local_dc, local_e0);
         v6 = (struct s_1412753b0_32 *)a1->f0x408_64;
-        v7 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(a3->f0x8_f32 < a2->f0x8_f32), u128(0x3e860a923e860a92, 0x3e860a923e860a92), u128(0x3f060a923f060a92, 0x3f060a923f060a92));
-        v8 = sub_141275620(v6->f0x9c_32, v6->f0xfa_8);
-        v9 = as_f32(local_dc);
-        ((__regs_t (*)(FD_ANYARGS))sub_1412755e0)(v6, a1->f0xb34_8,   &v10);
+        v7 = (void *)a1 + 2480;
+        v8 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(a3->f0x8_f32 < a2->f0x8_f32), u128(0x3e860a923e860a92, 0x3e860a923e860a92), u128(0x3f060a923f060a92, 0x3f060a923f060a92));
+        v9 = sub_141275620(v6->f0x9c_32, v6->f0xfa_8);
+        v10 = as_f32(local_dc);
+        sub_1412755e0(v6, a1->f0xb34_8,   &v11);
         local_a8 = *(uint128_t *)a2;
         local_b8 = *(uint128_t *)a3;
-        sub_140548f10((void *)a1 + 2480, &local_b8, &local_a8, v9 + as_f32((uint32_t)v10), 1, v8, 0, v5, local_d8, (uint32_t)v7, 0, 0, v2, v2, 1, 0x3f800000);
+        sub_140548f10(v7, &local_b8, &local_a8, v10 + as_f32((uint32_t)v11), 1, v9, 0, v5, local_d8, (uint32_t)v8, 0, 0, v2, v2, 1, 0x3f800000);
         sub_140579a20(*(uint32_u *)(a1->f0x408_64 + 156));
     }
     return;
@@ -68,7 +70,7 @@ __regs_t sub_1412755e0(struct s_14198e650_0 *a1, uint8_t a2)
     if (a2 == 2) {
         v1 = 0xbdcccccd;
     } else {
-        rax = ((uint64_t)(((__regs_t (*)(FD_ANYARGS))sub_14198e650)(a1,   &v2)).reg[0]);
+        rax = sub_14198e650(a1,   &v2);
         v1 = v_select32x4(insert128(v2, (uint32_t)-(int32_t)(as_f32((uint32_t)v2) < 0.5f), 0, 32), u128(0x3e4ccccd3e4ccccd, 0x3e4ccccd3e4ccccd), u128(0xbdcccccdbdcccccd, 0xbdcccccdbdcccccd));
     }
     return __regs(  rax,   v1);

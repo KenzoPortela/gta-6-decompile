@@ -3,13 +3,14 @@
 #include "unsorted/1452b8f90.h"
 #include "unsorted/140014650.h"
 
-float sub_1452b8f90(struct s_1452b8f90_0 *a1)
+void sub_1452b8f90(struct s_1452b8f90_0 *a1)
 {
     struct s_1452b8f90_32 *v1;
-    float v2, v16, v18, v19;
-    uint32_t v3, v6, v7, v10, v11, v14, v20;
+    float v2, v16, v19, v20;
+    uint32_t v3, v6, v7, v10, v11, v14, v21;
     uint64_t v4, v5, v8, v12, v13, v15;
     void *v9, *v17;
+    bool v18;
 
     v1 = (struct s_1452b8f90_32 *)a1->f0x0_64;
     v2 = a1->f0x20_f32;
@@ -68,83 +69,84 @@ float sub_1452b8f90(struct s_1452b8f90_0 *a1)
                 break;
             }
             v17 = (void *)(v13 + v15);
-            v18 = *(float_u *)(v17 + 72);
-            v19 = *(float_u *)(v17 + 76);
-            if (v2 == 0.0f) {
+            v18 = f32_unordered(v2, 0.0f);
+            v19 = *(float_u *)(v17 + 72);
+            v20 = *(float_u *)(v17 + 76);
+            if (!f32_lessgreater(v2, 0.0f) && !v18) {
                 if (v16 == 1.0f) {
                     v7 = v10;
                     break;
                 }
             }
-            if (!(v19 >= v18)) {
+            if (!(v20 >= v19)) {
                 if (!(v16 >= v2)) {
                     if (v2 != 1.0f) {
-                        if (!(v18 > v16)) {
+                        if (!(v19 > v16)) {
                             v7 = v10;
                             break;
                         }
-                        if (((uint8_t)(v_fcmp_ugt32x4(0x3f800000, (uint128_t)as_u32(v2)) & v_fcmp_uge32x4(0x3f800000, (uint128_t)as_u32(v18))) & 1) != 0) {
+                        if (((uint8_t)(v_fcmp_ugt32x4(0x3f800000, (uint128_t)as_u32(v2)) & v_fcmp_uge32x4(0x3f800000, (uint128_t)as_u32(v19))) & 1) != 0) {
                             v7 = v10;
                             break;
                         }
-                        if (!(v2 >= v19)) {
+                        if (!(v2 >= v20)) {
                             v7 = v10;
                             break;
                         }
-                    } else if (!(v18 > v16)) {
+                    } else if (!(v19 > v16)) {
                         v7 = v10;
                         break;
                     }
-                    if (!(0.0f > v19)) {
+                    if (!(0.0f > v20)) {
                         v7 = v10;
                         break;
                     }
                     goto continue_b9;
                 }
                 if (v2 != v16) {
-                    if (((uint8_t)((uint32_t)v_fcmp_ugt32x4(0x3f800000, (uint128_t)as_u32(v2)) & (uint32_t)v_fcmp_uge32x4((uint128_t)as_u32(v16), (uint128_t)as_u32(v18))) & 1) == 0) goto L_b25;
+                    if (((uint8_t)((uint32_t)v_fcmp_ugt32x4(0x3f800000, (uint128_t)as_u32(v2)) & (uint32_t)v_fcmp_uge32x4((uint128_t)as_u32(v16), (uint128_t)as_u32(v19))) & 1) == 0) goto L_b25;
                     v7 = v10;
                     break;
                 }
-                if (((uint8_t)((uint32_t)v_fcmp_uge32x4(0x3f800000, (uint128_t)as_u32(v2)) & (uint32_t)v_fcmp_uge32x4((uint128_t)as_u32(v16), (uint128_t)as_u32(v18))) & 1) != 0) {
+                if (((uint8_t)((uint32_t)v_fcmp_uge32x4(0x3f800000, (uint128_t)as_u32(v2)) & (uint32_t)v_fcmp_uge32x4((uint128_t)as_u32(v16), (uint128_t)as_u32(v19))) & 1) != 0) {
                     v7 = v10;
                     break;
                 }
             } else {
                 if (!(v16 >= v2)) {
-                    if (v2 != 1.0f && !(v18 > 1.0f) && !(v2 >= v19)) {
+                    if (v2 != 1.0f && !(v19 > 1.0f) && !(v2 >= v20)) {
                         v7 = v10;
                         break;
                     }
-                    if (v18 > v16) goto continue_b9;
-                    if (!(0.0f > v19)) {
+                    if (v19 > v16) goto continue_b9;
+                    if (!(0.0f > v20)) {
                         v7 = v10;
                         break;
                     }
                     goto continue_b9;
                 }
                 if (v2 != v16) {
-                    if (v18 > v16) goto continue_b9;
+                    if (v19 > v16) goto continue_b9;
                     goto L_b25;
                 }
-                if (v18 > v16) goto continue_b9;
+                if (v19 > v16) goto continue_b9;
             }
-            if (v2 > v19) goto continue_b9;
+            if (v2 > v20) goto continue_b9;
             v7 = v10;
             break;
         L_b25:
-            if (!(v2 >= v19)) {
+            if (!(v2 >= v20)) {
                 v7 = v10;
                 break;
             }
         continue_b9:
-            v20 = (uint32_t)v5 + 1;
-            if (v3 == v20) {
+            v21 = (uint32_t)v5 + 1;
+            if (v3 == v21) {
                 v5 = v3;
                 v7 = 0;
                 break;
             }
-            v5 = v20;
+            v5 = v21;
         }
     }
 L_b29:
@@ -152,5 +154,5 @@ L_b29:
     a1->f0x18_32 = v6;
     a1->f0x1c_32 = v7;
     a1->f0x10_32 = v5;
-    return v2;
+    return;
 }

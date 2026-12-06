@@ -3,13 +3,13 @@
 #include "unsorted/142ee0b90.h"
 #include "unsorted/14005bce0.h"
 
-void sub_142ee0b90(struct s_142ee0b90_0 *a1)
+uint64_t sub_142ee0b90(struct s_142ee0b90_0 *a1)
 {
     uint64_t v1;
 
     v1 = a1->f0x30_64;
     if (v1 == 0) {
-        return;
+        return v1;
     }
-    ((fn_t)v1)(((uint64_t)a1 + 15) & 0xfffffffffffffff0); return;
+    return ((fn_t)v1)(((uint64_t)a1 + 15) & 0xfffffffffffffff0);
 }

@@ -55,25 +55,25 @@ uint64_t sub_145271000(struct s_145271000_0 *a1, uint64_t a2, uint8_t a3, void *
     a2 = a2 + v3->f0x10_64;
     switch ((uint64_t)v4) {
     case 0:
-        return ((uint64_t (*)(FD_ANYARGS))sub_145105cf0)(a2, v2 != 0);
+        return sub_145105cf0(a2, v2 != 0);
     case 1:
-        return ((uint64_t (*)(FD_ANYARGS))sub_14043b750)(a2, v2);
+        return sub_14043b750(a2, v2);
     case 2:
-        return ((uint64_t (*)(FD_ANYARGS))sub_145105cf0)(a2, v2);
+        return sub_145105cf0(a2, v2);
     case 3:
-        return ((uint64_t (*)(FD_ANYARGS))sub_14043b760)(a2, v2);
+        return sub_14043b760(a2, v2);
     case 4:
-        return ((uint64_t (*)(FD_ANYARGS))sub_14043b760)(a2, v2);
+        return sub_14043b760(a2, v2);
     case 5:
-        return ((uint64_t (*)(FD_ANYARGS))sub_144deca10)(a2, v2);
+        return sub_144deca10(a2, v2);
     case 6:
-        return ((uint64_t (*)(FD_ANYARGS))sub_144deca10)(a2, v2);
+        return sub_144deca10(a2, v2);
     case 7: case 8: case 9: case 10: case 11: case 12: case 13: case 14: case 15: case 16: case 17: case 18: case 19: case 20: case 21: case 22: case 23: case 24: case 25: case 26: case 27: case 30:
         break;
     case 28: case 31:
-        return ((uint64_t (*)(FD_ANYARGS))sub_1400f2130)(a2, v2);
+        return sub_1400f2130(a2, v2);
     case 29: case 32:
-        return ((uint64_t (*)(FD_ANYARGS))sub_1400f2130)(a2, v2);
+        return sub_1400f2130(a2, v2);
     default:
         __unreachable();
     }

@@ -19,7 +19,7 @@ struct s_1400ff240_0;
 
 void sub_141911cb0(struct s_141911cb0_0 *a1);
 void sub_141912020(struct s_141912030_0 *a1, void *a2);
-void *sub_141912030(struct s_141912030_0 *a1, void *a2, void *a3);
+void sub_141912030(struct s_141912030_0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

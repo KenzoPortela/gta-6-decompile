@@ -11,19 +11,20 @@ void sub_141aaef80(struct s_141aaef80_0 *a1)
 {
     void *v1;
     struct s_141aaef80_32 *v2;
-    struct s_1450cb0e0_0 *v3;
+    uint8_t v3;
+    struct s_1450cb0e0_0 *v4;
 
     if (a1->f0x10_32 != 0) {
         sub_144ec8b40();
         v1 = (void *)sub_140c1a840();
         v2 = (struct s_141aaef80_32 *)sub_140c1a850(v1, a1->f0x10_32);
         if (v2 != NULL) {
-            v2->f0x149_8 = v2->f0x149_8 - 1;
+            v3 = atomic_add8((uint64_t)&v2->f0x149_8, 255);
         }
     }
-    v3 = (struct s_1450cb0e0_0 *)a1->f0x38_64;
-    if (v3 != NULL) {
-        sub_1450cb0e0(v3, (void *)a1 + 56);
+    v4 = (struct s_1450cb0e0_0 *)a1->f0x38_64;
+    if (v4 != NULL) {
+        sub_1450cb0e0(v4, (void *)a1 + 56);
     }
     a1->f0x38_64 = 0;
     return;

@@ -22,7 +22,7 @@ struct class_1465c0890 { union { struct class_1465c0890_vtbl *vt; uint64_t f0x0_
 struct class_1465c0890 * ctor(struct class_146650150 *a2); struct class_1465c0890 * deleting_dtor(uint32_t a2); void dtor();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465c0890) == 1040, "");
+_Static_assert(sizeof(struct class_1465c0890) == 1640, "");
 #define s_144283860_0 class_1465bfbc0
 #define s_144283f20_0 class_1465c0890
 #define s_144284070_0 class_1465c0900
@@ -47,9 +47,9 @@ struct class_146650170;
 extern const uint8_t g_1465c0890[];
 
 void sub_144283540(struct class_1465bfb50 *a1);
-void sub_1442835e0(struct class_1465bfb50 *a1);
+uint64_t sub_1442835e0(struct class_1465bfb50 *a1);
 float sub_144283800(struct class_146650170 *a1, uint128_t a2);
-float sub_144283860(struct class_1465bfbc0 *a1, void *a2);
+void sub_144283860(struct class_1465bfbc0 *a1, void *a2);
 void sub_144283f20(struct class_1465c0890 *a1);
 void sub_144284070(struct class_1465c0900 *a1);
 

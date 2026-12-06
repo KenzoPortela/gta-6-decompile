@@ -6,17 +6,17 @@
 #include "unsorted/1419181c0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1448cbd90(void)
+struct class_146693ad0 *sub_1448cbd90(void)
 {
     struct class_146693ad0 *v1;
 
-    v1 = (struct class_146693ad0 *)sub_144d9c160(88);
+    v1 = (struct class_146693ad0 *)sub_144d9c160(88, 8);
     if (v1 != NULL) {
         ((struct class_14671b360 *)((struct class_14671b360 *)v1))->ctor();
-        v1->vt = ((struct class_146693ad0_vtbl *)((void *)&g_146693ad0));
-        sub_14055c560(((struct s_14055c560_0 *)(((char *)((void *)v1)) + 56)));
+        v1->vt = (void *)&g_146693ad0;
+        sub_14055c560((void *)v1 + 56);
     }
-    return;
+    return v1;
 }
 
 void sub_1448cbde0(uint64_t a1, struct class_146693ad0 *a2)
@@ -25,6 +25,6 @@ void sub_1448cbde0(uint64_t a1, struct class_146693ad0 *a2)
         return;
     }
     ((struct class_14671b360 *)((struct class_14671b360 *)a2))->ctor();
-    a2->vt = ((struct class_146693ad0_vtbl *)((void *)&g_146693ad0));
-    sub_14055c560(((struct s_14055c560_0 *)(((char *)((void *)a2)) + 56))); return;
+    a2->vt = (void *)&g_146693ad0;
+    sub_14055c560((void *)a2 + 56); return;
 }

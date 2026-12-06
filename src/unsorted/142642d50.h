@@ -74,7 +74,7 @@ void sub_142643060(void);
 void *sub_142643070(uint64_t a1, void *a2);
 void *sub_142643080(uint64_t a1, void *a2);
 uint64_t sub_142643090(void);
-void sub_1426430a0(struct s_1426430a0_0 *a1, struct s_1426430a0_1 *a2);
+uint64_t sub_1426430a0(struct s_1426430a0_0 *a1, struct s_1426430a0_1 *a2);
 
 #ifdef __cplusplus
 }

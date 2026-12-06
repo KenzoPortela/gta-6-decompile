@@ -3,7 +3,7 @@
 #include "unsorted/144d01b60.h"
 #include "unsorted/14003bd40.h"
 
-void *sub_144d01b60(void *a1, uint64_t a2, void *a3, ...)
+void *sub_144d01b60(void *a1, void *a2, void *a3, ...)
 {
     uint64_t r9;
     uint64_t v1;

@@ -8,8 +8,8 @@ extern "C" {
 
 #define s_144be45a0_32 class_146308290
 
-uint64_t sub_144be4540(int32_t a1);
-uint64_t sub_144be45a0(uint32_t a1);
+void sub_144be4540(int32_t a1);
+void sub_144be45a0(uint32_t a1);
 
 #ifdef __cplusplus
 }

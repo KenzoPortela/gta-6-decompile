@@ -22,7 +22,7 @@ void sub_1401a7390(struct s_1401a7390_0 *a1, uint8_t a2)
         if ((uint32_t)((uint64_t)v3 - 5) > 1 && v3 != 1) {
             v1 = 0;
         } else {
-            v1 = (uint8_t)VCALL(v2, 144)(v2, 1);
+            v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(v2, 144))(v2, 1);
         }
     }
     if ((int32_t)a1->f0x94_32 >= 1) {

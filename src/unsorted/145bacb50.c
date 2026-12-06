@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145bacb50.h"
+#include "unsorted/14042cb00.h"
 #include "unsorted/14059d3b0.h"
 #include "unsorted/140609df0.h"
 #include "unsorted/144fc1290.h"
@@ -28,7 +29,7 @@ void sub_145bacb50(struct s_145bacb50_0 *a1, void *a2, uint128_t a3, uint128_t a
     return;
 }
 
-int8_t sub_145bacc30(uint64_t a1)
+int8_t sub_145bacc30(struct class_146568900 *a1)
 {
     return sub_14571d300(a1);
 }

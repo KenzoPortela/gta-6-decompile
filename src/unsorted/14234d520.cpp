@@ -11,10 +11,11 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144fb0750.h"
 
-void sub_14234d520(struct s_14234d520_0 *a1, uint32_t a2)
+struct class_1461a9ca0 *sub_14234d520(struct s_14234d520_0 *a1, uint32_t a2)
 {
-    void *v1, *v3;
+    struct class_1461a9ca0 *v1;
     struct s_14234d520_32 *v2, *v4;
+    void *v3;
     bool v5;
     struct s_1456c99f0_0 *v6;
     struct s_14234d520_33 *v7, *v11;
@@ -22,18 +23,17 @@ void sub_14234d520(struct s_14234d520_0 *a1, uint32_t a2)
     struct s_14234d520_35 *v10;
     uint64_t local_30;
 
-    v1 = ((char *)((void *)a1)) - 16;
+    v1 = (void *)a1 - 16;
     a1->f0x98_64 = (uint64_t)&g_146316cb0;
     a1->f0x188_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(((void *)(a1->f0x198_64)));
+    sub_144fb0750(a1->f0x198_64);
     v2 = (struct s_14234d520_32 *)a1->f0x90_64;
     if (v2 != NULL) {
-        v3 = ((char *)((void *)a1)) + 112;
+        v3 = (void *)a1 + 112;
         local_30 = (uint64_t)v3;
         if ((uint64_t)a1 != 0xffffffffffffff90) {
-            v4 = (struct s_14234d520_32 *)a1->f0x90_64;
+            v4 = (struct s_14234d520_32 *)atomic_cas64((uint64_t)&a1->f0x90_64, (uint64_t)v2, 0);
             v5 = v2 == v4;
-            a1->f0x90_64 = v5 ? 0 : (uint64_t)v4;
             if ((uint64_t)v2 == (v5 ? (uint64_t)v2 : (uint64_t)v4)) {
                 v6 = (struct s_1456c99f0_0 *)v2->f0x18_64;
                 if (v6 != NULL) {
@@ -69,9 +69,9 @@ void sub_14234d520(struct s_14234d520_0 *a1, uint32_t a2)
             }
         }
     }
-    ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)v1))->dtor();
+    ((struct class_1461a9ca0 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 184);
     }
-    return;
+    return v1;
 }

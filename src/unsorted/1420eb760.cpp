@@ -24,10 +24,11 @@ int32_t class_146605510::vf4(struct s_14004dc20_0 *a2)
     if (v2 == 0) {
         return 0;
     }
-    v3 = sub_1450e52e0(((void *)(v2 + 16)), this->f0x14_32);
+    v3 = sub_1450e52e0(v2 + 16, this->f0x14_32);
     if (this->f0x21_8 != 0) {
+        v4 = (rdi & 0xffffffffffffff00) | 1;
         if ((uint32_t)v3 >= *(uint32_u *)&g_14abbef40) {
-            return (rdi & 0xffffffffffffff00) | 1;
+            return v4;
         }
     } else {
         if ((uint32_t)v3 == 0) {

@@ -15,7 +15,7 @@ uint64_t class_1461884e0::vf0(uint64_t a2, void *a3)
     } else {
         v2 = 0;
         do {
-            v3 = ((struct class_1462fc060 *)(*(ptr_u *)(((char *)((void *)this)) + (v2 << 3) + 40)));
+            v3 = *(ptr_u *)((void *)this + (v2 << 3) + 40);
             v4 = (uint64_t)v3->vt->vf0__purecall;
             if (v4 != (uint64_t)class_1462fc060__vf0) {
                 v1 = ((fn_t)v4)(v3, a2, a3);

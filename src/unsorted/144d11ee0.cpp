@@ -7,13 +7,13 @@
 
 struct class_146730fe0 *class_146730fe0::deleting_dtor(uint32_t a2)
 {
-    void *v1;
+    struct class_14663bde0 *v1;
 
-    this->vt = ((struct class_146730fe0_vtbl *)((void *)&g_146730fe0));
+    this->vt = (void *)&g_146730fe0;
     v1 = *(ptr_u *)&g_14abcc310;
-    VCALL(v1, 12)(v1, this->f0x18_64);
+    v1->vt->vf12__purecall(v1, this->f0x18_64);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 56);
     }
     return this;
 }

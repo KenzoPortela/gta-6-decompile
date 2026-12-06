@@ -18,5 +18,5 @@ int32_t class_1464f1110__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_142eacca0)(v2);
+    return sub_142eacca0(v2);
 }

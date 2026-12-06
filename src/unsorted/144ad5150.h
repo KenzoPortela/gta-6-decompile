@@ -30,7 +30,7 @@ struct s_144ad5190_0;
 extern uint8_t g_146dcb2ea[];
 extern uint8_t g_146dcb2f2[];
 
-void sub_144ad5150(void);
+struct s_144ad5190_0 *sub_144ad5150(void);
 void sub_144ad5180(uint64_t a1, struct s_144ad5190_0 *a2);
 struct s_144ad5190_0 *sub_144ad5190(struct s_144ad5190_0 *a1);
 void sub_144ad5270(void *a1);

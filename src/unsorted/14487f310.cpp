@@ -21,7 +21,7 @@ void class_146688ba0::vf53(struct s_14023f840_40 *a2, uint32_t a3)
     }
     v1 = sub_145228e90(a2->f0x497_8);
     if ((uint32_t)v1 > this->f0x124_32) {
-        v2 = ((char *)((void *)this)) + 264;
+        v2 = (void *)this + 264;
         this->f0x12a_8 = 0;
         sub_144f16940(v2, &local_1c);
         if ((~local_1c & 0xfffffff) != 0) {

@@ -36,7 +36,8 @@ void sub_1452710c0(void)
         v5 = *(uint16_u *)(v3 + (v4 << 1));
         if (v5 < 0) goto continue_b9;
         v6 = *(ptr_u *)&g_149f148e0;
-        if ((int32_t)v6->f0x18_32 <= v5 || !((*(uint32_u *)(v6->f0x40_64 + ((uint64_t)((uint32_t)(uint16_t)v5 >> 5) << 2)) >> ((uint32_t)(uint16_t)v5 & 0x1f)) & 1)) goto continue_b9;
+        if ((int32_t)v6->f0x18_32 <= v5) goto continue_b9;
+        if (!((*(uint32_u *)(v6->f0x40_64 + ((uint64_t)((uint32_t)(uint16_t)v5 >> 5) << 2)) >> ((uint32_t)(uint16_t)v5 & 0x1f)) & 1)) goto continue_b9;
         v7 = (void *)v6->f0x10_64;
         if (v7 != NULL) {
             sub_14043c040(v7 + v5 * v6->f0x28_64, 0);

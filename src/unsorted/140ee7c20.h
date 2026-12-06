@@ -61,9 +61,9 @@ struct s_140040120_33;
 
 extern uint64_t g_147c2f4f0;
 
-void sub_140ee7c20(struct s_140ee7c20_0 *a1);
+uint64_t sub_140ee7c20(struct s_140ee7c20_0 *a1);
 void sub_140ee7da0(void *a1, uint16_t a2);
-void sub_140ee7db0(void *a1);
+uint64_t sub_140ee7db0(void *a1);
 void sub_140ee7df0(struct s_140ee7df0_0 *a1);
 void sub_140ee7ea0(void *a1, void *a2, uint64_t a3);
 

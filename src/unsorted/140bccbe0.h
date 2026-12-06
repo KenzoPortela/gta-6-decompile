@@ -7,10 +7,10 @@ extern "C" {
 #define s_140bccbe0_33 s_140003a10_33
 #define s_140bccbe0_34 s_140004390_34
 #define s_140bccbe0_35 s_1401d69d0_0
-#define s_140ec2a50_0 s_140ec28f0_36
+#define s_140ec2a50_0 s_140671f60_36
 
 
-struct s_140ec28f0_36;
+struct s_140671f60_36;
 
 extern uint32_t g_14aae3900;
 extern uint8_t g_14aae3904[];

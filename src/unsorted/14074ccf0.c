@@ -27,7 +27,7 @@ int8_t sub_14074ccf0(struct s_14074ccf0_0 *a1, struct s_14074ccf0_1 *a2, struct 
     }
 L_b1:
     if (a3 != NULL) {
-        if ((v1 | ((uint8_t)VCALL(a3, 1)(a3, 0x9b3abb7d)   ^ 1)) == 0) {
+        if ((v1 | (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 1))(a3, 0x9b3abb7d)   ^ 1)) == 0) {
             v4 = a3->f0x180_32;
             v5 = v4 == *(uint32_u *)a1->f0x8_64;
         } else {

@@ -40,9 +40,8 @@ int8_t sub_145318300(void)
             v10 = *(uint32_u *)v9;
             for (;;) {
                 if ((uint32_t)v10 == -1) break;
-                v11 = *(uint32_u *)v9;
+                v11 = atomic_cas32((uint64_t)v9, (uint32_t)v10, (uint32_t)(v10 + 1));
                 v12 = (uint32_t)v10 == v11;
-                *(uint32_u *)v9 = v12 ? (uint32_t)(v10 + 1) : v11;
                 if ((uint32_t)v10 == v11) {
                     v13 = *(ptr_u *)(*(uint64_u *)&g_149e4ebb8 + v7);
                     for (; v13 != NULL; v6 = v6 + v13->f0xc_32, v13 = v13->f0x30_64) {
@@ -53,9 +52,8 @@ int8_t sub_145318300(void)
                     }
                     v14 = *(uint32_u *)v9;
                     for (;;) {
-                        v15 = *(uint32_u *)v9;
+                        v15 = atomic_cas32((uint64_t)v9, (uint32_t)v14, (uint32_t)(v14 - 1));
                         v16 = (uint32_t)v14 == v15;
-                        *(uint32_u *)v9 = v16 ? (uint32_t)(v14 - 1) : v15;
                         if ((uint32_t)v14 != v15) {
                             v14 = v16 ? v14 : (uint64_t)v15;
                         } else {

@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/14032aa20.h"
 
-void sub_14032aa20(struct s_14032aa20_0 *a1)
+uint64_t sub_14032aa20(struct s_14032aa20_0 *a1)
 {
-    ((struct class_146393750 *)((struct class_146393750 *)a1->f0x0_64))->ctor(((void *)(a1->f0x8_64))); return;
+    return ((uint64_t)(((struct class_146393750 *)((struct class_146393750 *)a1->f0x0_64))->ctor(((void *)(a1->f0x8_64)))));
 }
 
 struct class_146393750 *class_146393750::ctor(void *a2)

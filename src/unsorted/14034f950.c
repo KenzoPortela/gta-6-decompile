@@ -24,7 +24,7 @@ void sub_14034f950(struct s_14034f950_0 *a1, struct class_1463998b0 *a2)
         a1->f0x14_32 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
         a1->f0x24_32 = 0;
         a1->f0x28_32 = a2->f0x84_32;
-        v3 = (struct s_14034f950_33 *)sub_145207f50(a2);
+        v3 = (struct s_14034f950_33 *)((uint64_t (*)(FD_ANYARGS))sub_145207f50)(a2, __noarg);
         if (v3 != NULL) {
             sub_14034fa30(v3->f0x20_64, &local_1c);
             v4 = *(ptr_u *)&g_149e40a68;

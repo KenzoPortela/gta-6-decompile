@@ -9,7 +9,7 @@
 #include "unsorted/144eda0b0.h"
 #include "unsorted/145440dc0.h"
 
-int8_t sub_142108930(struct class_146660100 *a1, struct s_142108930_1 *a2)
+void sub_142108930(struct class_146660100 *a1, struct s_142108930_1 *a2)
 {
     uint32_t v1, v4;
     uint64_t v2, v10;
@@ -17,7 +17,7 @@ int8_t sub_142108930(struct class_146660100 *a1, struct s_142108930_1 *a2)
     void *v5, *v8;
     struct s_142108930_32 *v6;
     struct s_142108930_33 *v7;
-    uint8_t v9, v11;
+    uint8_t v9;
     uint32_t local_24;
 
     a1->f0x90c_64 = 0;
@@ -57,9 +57,7 @@ int8_t sub_142108930(struct class_146660100 *a1, struct s_142108930_1 *a2)
     v9 = a1->f0xa89_8;
     v10 = ((uint64_t)v6 & 0xffffffffffffff00) | v9;
     if ((v9 & 8) != 0) {
-        v11 = (v9 & 0xcf) | ((uint8_t)(v10 << 2) & 0x10) | 0x20;
-        a1->f0xa89_8 = v11;
-        v10 = ((uint64_t)v6 & 0xffffffffffffff00) | v11;
+        a1->f0xa89_8 = (v9 & 0xcf) | ((uint8_t)(v10 << 2) & 0x10) | 0x20;
     }
-    return v10;
+    return;
 }

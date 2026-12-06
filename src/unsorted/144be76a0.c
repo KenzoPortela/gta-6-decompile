@@ -13,8 +13,8 @@ int8_t sub_144be76a0(struct s_140cad790_1 *a1, void *a2, uint128_t a3, uint8_t a
 {
     struct s_1400f70b0_0 *v1;
     int32_t v2;
-    uint64_t v3, v5;
-    void *v4;
+    uint64_t v3, v4, v6;
+    void *v5;
     uint8_t local_4098[80];
     uint128_t local_4048;
     uint8_t local_4038[16384];
@@ -29,17 +29,18 @@ int8_t sub_144be76a0(struct s_140cad790_1 *a1, void *a2, uint128_t a3, uint8_t a
     if (v2 < 1) {
         return 0;
     }
-    v3 = 0;
+    v3 = (uint64_t)(uint32_t)v2 << 4;
+    v4 = 0;
     do {
-        v4 = (void *)(*(uint64_u *)(*(uint64_u *)(local_4098 + v3 + 96) - 32) & 0xfffffffffffffff0);
-        if (v4 == a1) goto continue_b6;
-        if ((uint8_t)sub_144e23920(*(uint32_u *)(v4 + 156)) != 0) goto continue_b6;
-        v5 = sub_140cad6d0(v4, a1, a4, 0, 0, 0, 1, 1, 1, 1);
-        if ((uint8_t)v5 != 0) {
+        v5 = (void *)(*(uint64_u *)(*(uint64_u *)(local_4098 + v4 + 96) - 32) & 0xfffffffffffffff0);
+        if (v5 == a1) goto continue_b6;
+        if ((uint8_t)sub_144e23920(*(uint32_u *)(v5 + 156)) != 0) goto continue_b6;
+        v6 = sub_140cad6d0(v5, a1, a4, 0, 0, 0, 1, 1, 1, 1);
+        if ((uint8_t)v6 != 0) {
             return 1;
         }
     continue_b6:
-        v3 = v3 + 16;
-    } while ((uint64_t)(uint32_t)v2 << 4 != v3);
+        v4 = v4 + 16;
+    } while (v3 != v4);
     return 0;
 }

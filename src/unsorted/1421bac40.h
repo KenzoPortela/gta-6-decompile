@@ -22,7 +22,7 @@ extern "C" {
 #define s_1421bd430_32 s_140001550_32
 #define s_1421bd430_33 s_140001550_33
 #define s_1421bd920_1 s_1400f9670_36
-#define s_1421bdb10_32 s_1400df830_33
+#define s_1421bdb10_16 s_1400df830_33
 #define s_1421bdb50_1 s_1400df830_33
 #define s_1421bdc40_1 s_140dc6fb0_0
 #define s_1421bdc70_1 s_14001b020_1
@@ -64,6 +64,7 @@ extern "C" {
 #define s_1421c0550_0 s_14003aff0_32
 #define s_1421c0560_32 s_140014c60_34
 #define s_1421c0560_33 s_140014c60_34
+#define s_1421c0590_16 s_140014c60_34
 #define s_1421c0590_34 s_140014c60_34
 #define s_1421c0590_35 s_140014c60_34
 #define s_1421c1400_32 s_140014c20_0
@@ -325,6 +326,7 @@ struct s_140003fc0_0;
 struct s_1421bd4d0_1;
 struct s_1400f9670_36;
 struct s_1400df830_33;
+struct s_1400df830_33;
 struct s_1421bdb70_1;
 struct s_140dc6fb0_0;
 struct s_14001b020_1;
@@ -404,22 +406,22 @@ extern uint32_t g_14abbe038;
 extern uint32_t g_14abbe03c;
 
 void sub_1421bac40(void);
-void sub_1421bac50(void);
-void sub_1421bace0(void);
+uint64_t sub_1421bac50(void);
+uint64_t sub_1421bace0(void);
 void sub_1421bad70(void);
 void sub_1421bada0(void);
 int32_t sub_1421badd0(void);
 void sub_1421bae50(void);
-void sub_1421baef0(void);
-void sub_1421baf80(void);
+uint64_t sub_1421baef0(void);
+uint64_t sub_1421baf80(void);
 void sub_1421bb010(void);
 void sub_1421bb050(void);
 void sub_1421bb090(void);
 void sub_1421bb0d0(void);
-void sub_1421bb110(void);
+int32_t sub_1421bb110(void);
 void sub_1421bb120(void);
 int32_t sub_1421bb180(void);
-void sub_1421bb200(void);
+uint64_t sub_1421bb200(void);
 void sub_1421bb210(void);
 void sub_1421bb350(void);
 void sub_1421bb380(void);
@@ -441,7 +443,7 @@ void sub_1421bd0b0(struct s_1421bd0b0_0 *a1);
 void sub_1421bd2b0(void);
 int8_t sub_1421bd4d0(uint64_t a1, struct s_1421bd4d0_1 *a2);
 void sub_1421bd920(uint64_t a1, struct s_1421bd920_1 *a2);
-void sub_1421bdb10(void);
+struct s_1421bdb10_16 *sub_1421bdb10(void);
 uint128_t sub_1421bdb50(uint128_t a1, struct s_1421bdb50_1 *a2);
 void sub_1421bdb70(uint64_t a1, struct s_1421bdb70_1 *a2);
 struct class_14659e650 *sub_1421bdc30(void);
@@ -449,13 +451,13 @@ void sub_1421bdc40(uint64_t a1, struct s_1421bdc40_1 *a2);
 void sub_1421bdc70(uint64_t a1, struct s_1421bdc70_1 *a2);
 void sub_1421bdc80(uint64_t a1, struct s_1421bdc80_1 *a2);
 struct class_14659e650 *sub_1421bdce0(void);
-void sub_1421bdcf0(void);
+struct s_14172d510_0 *sub_1421bdcf0(void);
 void sub_1421bdd20(uint64_t a1, struct s_14172d510_0 *a2);
 void sub_1421bdd30(void);
-void sub_1421bdec0(void);
+struct class_1461868a0 *sub_1421bdec0(void);
 void sub_1421bdef0(uint64_t a1, struct class_1461868a0 *a2);
 struct class_14659e650 *sub_1421bdf10(void);
-void sub_1421bdf20(void);
+void *sub_1421bdf20(void);
 void sub_1421bdf50(uint64_t a1, void *a2);
 void sub_1421bdf60(void);
 void sub_1421bdff0(void);
@@ -469,20 +471,20 @@ void *sub_1421be5a0(uint64_t a1);
 void sub_1421be5e0(uint64_t a1, void *a2);
 void sub_1421be620(void);
 uint64_t sub_1421be650(void);
-uint64_t sub_1421be660(uint32_t a1, uint32_t a2, uint32_t a3);
-uint64_t sub_1421be6d0(uint32_t a1, uint32_t a2, uint32_t a3);
+void sub_1421be660(uint32_t a1, uint32_t a2, uint32_t a3);
+void sub_1421be6d0(uint32_t a1, uint32_t a2, uint32_t a3);
 int32_t sub_1421be780(struct s_1421be780_0 *a1, void *a2, uint32_t a3);
 int32_t sub_1421be7b0(uint64_t a1, void *a2);
 int8_t sub_1421be7c0(struct s_1421be7c0_0 *a1);
 void sub_1421be7d0(void);
 uint64_t sub_1421bea20(uint32_t a1);
-int8_t sub_1421beb60(void);
+void sub_1421beb60(void);
 void sub_1421beb80(void);
 void sub_1421befb0(void);
 struct s_1421bf5e0_0 *sub_1421bf5e0(struct s_1421bf5e0_0 *a1);
 void sub_1421bf9a0(uint64_t a1, uint64_t a2);
-void class_146186968__vf1(uint64_t a1, uint8_t a2, uint32_t a3);
-void sub_1421bf9e0(uint8_t a1, uint32_t a2);
+uint64_t class_146186968__vf1(uint64_t a1, uint8_t a2, uint32_t a3);
+uint64_t sub_1421bf9e0(uint8_t a1, uint32_t a2);
 void sub_1421bfb80(struct s_1421bfb80_0 *a1, uint8_t a2);
 void sub_1421bfbd0(struct s_1421bfbd0_0 *a1, uint8_t a2);
 void sub_1421bfc10(struct s_1421bfc10_0 *a1);

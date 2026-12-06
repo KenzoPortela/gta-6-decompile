@@ -35,9 +35,9 @@ struct s_1459c99f0_0 *sub_1459c99f0(struct s_1459c99f0_0 *a1, struct s_1459c99f0
     struct s_1459c99f0_32 *v3;
     struct s_1459c99f0_33 *v5, *v6;
     void *v8;
-    uint64_t v9;
-    struct s_1459c99f0_34 *v10;
-    struct s_1459c99f0_35 *v11;
+    uint64_t v9, v10;
+    struct s_1459c99f0_34 *v11;
+    struct s_1459c99f0_35 *v12;
 
     a1->f0x0_8 = a1->f0x0_8 & 0x80;
     a1->f0x2_16 = 0xffff;
@@ -73,16 +73,17 @@ struct s_1459c99f0_0 *sub_1459c99f0(struct s_1459c99f0_0 *a1, struct s_1459c99f0
         return a1;
     }
     v8 = (void *)v6->f0x48_64;
-    v9 = 0;
+    v9 = (uint64_t)v7 << 3;
+    v10 = 0;
     for (;;) {
-        v10 = *(ptr_u *)(v8 + v9);
-        if ((uint8_t)VCALL(v10, 0)(v10, 0x52b81f07)   != 0) break;
-        v9 = v9 + 8;
-        if ((uint64_t)v7 << 3 == v9) {
+        v11 = *(ptr_u *)(v8 + v10);
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 0))(v11, 0x52b81f07)   != 0) break;
+        v10 = v10 + 8;
+        if (v9 == v10) {
             return a1;
         }
     }
-    v11 = *(ptr_u *)&g_14ab5d000;
-    a1->f0x2_16 = (uint16_t)sub_1407ba7e0(v11->f0x2920_64, v11->f0x2928_16, v10->f0x8_32);
+    v12 = *(ptr_u *)&g_14ab5d000;
+    a1->f0x2_16 = (uint16_t)sub_1407ba7e0(v12->f0x2920_64, v12->f0x2928_16, v11->f0x8_32);
     return a1;
 }

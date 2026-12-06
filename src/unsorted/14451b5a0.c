@@ -25,7 +25,7 @@ void sub_14451b5a0(uint32_t a1, uint32_t a2)
         v2 = *(ptr_u *)(v1->f0x0_64 + ((uint64_t)a2 << 3));
         if (v2 != NULL) {
             sub_140572990(v2);
-            sub_1417e2bb0(v2); return;
+            sub_1417e2bb0(v2, 1); return;
         }
     }
     return;

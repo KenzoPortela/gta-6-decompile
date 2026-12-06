@@ -28,9 +28,9 @@ void sub_140a55830(struct s_140a55830_0 *a1)
     struct s_140a55830_32 *v1;
     struct s_140a55830_33 *v2;
     struct s_140a55830_35 *v3;
-    uint32_t v4, v6, v7;
-    uint64_t v5, v8, v9;
-    bool v10;
+    uint32_t v4, v6, v7, v8, v10;
+    uint64_t v5, v9, v11;
+    bool v12;
 
     v1 = (struct s_140a55830_32 *)a1->f0xe8_64;
     if (v1 != NULL) {
@@ -42,22 +42,22 @@ void sub_140a55830(struct s_140a55830_0 *a1)
             }
         }
     }
-    sub_140337310(((struct class_1462e6510 *)(a1)), 1, 0, 0, 0, 0);
+    sub_140337310(a1, 1, 0, 0, 0, 0);
     sub_140a55980(a1);
-    v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14a9ec958));
+    v3 = *(ptr_u *)&g_14a9ec958;
     v4 = ((uint64_t)a1 - v3->f0x0_64) / v3->f0x8_32;
     v5 = v3->f0x20_64;
     v6 = ((*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0x7fe0000) | v4) + 0x20000;
     v7 = (v6 & 0x7fe0000) != 0 ? v6 : (v4 & 0x1ffff) | 0x20000;
-    v3->f0x10_32 = v3->f0x10_32 - 1;
-    v8 = v7 & 0x1ffff;
+    v8 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
+    v9 = v7 & 0x1ffff;
+    v10 = v7 & 0x7fe0000;
     for (;;) {
-        *(uint32_u *)(v3->f0x28_64 + (v8 << 2)) = ((uint32_t)v5 & 0x1ffff) | (v7 & 0x7fe0000);
-        v9 = v3->f0x20_64;
-        v10 = v5 == v9;
-        v3->f0x20_64 = v10 ? ((v5 & 0xffffffff00000000) | v8) + 0x100000000 : v9;
-        if (v5 != v9) {
-            v5 = v10 ? v5 : v9;
+        *(uint32_u *)(v3->f0x28_64 + (v9 << 2)) = ((uint32_t)v5 & 0x1ffff) | v10;
+        v11 = atomic_cas64((uint64_t)&v3->f0x20_64, v5, ((v5 & 0xffffffff00000000) | v9) + 0x100000000);
+        v12 = v5 == v11;
+        if (v5 != v11) {
+            v5 = v12 ? v5 : v11;
         } else {
             break;
         }
@@ -103,7 +103,7 @@ void sub_140a55980(struct s_140a55980_0 *a1)
         v6 = (struct s_140a55980_33 *)a1->f0xe0_64;
         if (v6 != NULL) {
             sub_14537bff0(v6);
-            v7 = ((struct class_146628a10 *)(*(ptr_u *)&g_149fd66a8));
+            v7 = *(ptr_u *)&g_149fd66a8;
             sub_1455060a0(v7, v6);
             if (v7->f0x18_64 != 0) {
                 sub_140189080(v7, v6);
@@ -119,7 +119,7 @@ void sub_140a55980(struct s_140a55980_0 *a1)
         v8 = a1->f0xf8_32;
     }
     if ((v8 >> 11) & 1) {
-        sub_1416786f0(((uint64_t)(a1)));
+        sub_1416786f0(a1);
     }
     ((struct class_1462e68f0 *)((struct class_1462e68f0 *)a1))->dtor(); return;
 }

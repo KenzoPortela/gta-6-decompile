@@ -52,7 +52,7 @@ int8_t sub_140b8d4a0(struct s_140b8d4a0_0 *a1, uint64_t a2, uint128_t a3, struct
         if (v1 || (uint8_t)v3 != 0) {
             return 1;
         }
-        v3 = sub_1404d8470((void *)a4 + 1368, 0);
+        v3 = sub_1404d8470((void *)a4 + 1368, 0, 0);
         if (!(as_f32((uint32_t)a3) >= *(float_u *)&g_14a02e13c)) {
             if ((uint8_t)sub_1407caee0(a4->f0x580_32, a4->f0x584_32) != 0) {
                 return 0;

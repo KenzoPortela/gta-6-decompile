@@ -11,7 +11,7 @@ int8_t sub_144e683c0(struct s_144e683c0_0 *a1, struct s_144e683c0_1 *a2)
     uint64_t v3;
 
     v1 = (void *)a2->f0x10_64;
-    if ((uint8_t)VCALL(v1, 0)(v1, a1->f0x30_32)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, a1->f0x30_32)   == 0) {
         *(uint128_u *)&a1->f0x20_64 = 0;
         v2 = 0;
     } else {

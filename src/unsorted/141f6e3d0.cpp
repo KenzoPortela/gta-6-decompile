@@ -6,7 +6,7 @@
 #include "unsorted/1403e35c0.h"
 #include "unsorted/144da2360.h"
 
-void class_1461ced80::vf8(uint32_t a2)
+uint64_t class_1461ced80::vf8(uint32_t a2)
 {
     struct s_141f6e3d0_32 *v1;
     uint64_t v2;
@@ -17,5 +17,5 @@ void class_1461ced80::vf8(uint32_t a2)
     if (v2 != 0) {
         ((fn_t)v2)(v1);
     }
-    sub_1403e35c0(this, a2); return;
+    return sub_1403e35c0(this, a2);
 }

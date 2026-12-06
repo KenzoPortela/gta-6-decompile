@@ -5,14 +5,14 @@
 #include "unsorted/1401291e0.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_1404fff80(void)
+int32_t sub_1404fff80(void)
 {
-    sub_1404fff90(); return;
+    return sub_1404fff90();
 }
 
-void sub_1404fff90(void)
+int32_t sub_1404fff90(void)
 {
-    sub_1404fffa0(&g_14abb6920); return;
+    return sub_1404fffa0(&g_14abb6920);
 }
 
 int32_t sub_1404fffa0(struct s_140500000_0 *a1)

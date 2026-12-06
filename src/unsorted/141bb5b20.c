@@ -7,12 +7,14 @@
 
 struct s_141bb5b20_0 *sub_141bb5b20(struct s_141bb5b20_0 *a1, struct s_141bb5b20_1 *a2)
 {
-    uint32_t v1, v4, v5, v6, v8, v9, v10, v11, v12, v14, v16, v18;
-    uint64_t v2, v13;
+    uint32_t v1, v4, v5, v6, v8, v9, v10, v11, v12, v16, v18, v20;
+    uint64_t v2, v15;
     struct s_141bb5b20_32 *v3;
     struct s_141bb5b20_34 *v7;
-    struct s_141bb5b20_33 *v15;
-    uint128_t v17;
+    uint8_t v13;
+    bool v14;
+    struct s_141bb5b20_33 *v17;
+    uint128_t v19;
     uint128_t local_38;
     uint128_t local_28;
 
@@ -39,30 +41,32 @@ struct s_141bb5b20_0 *sub_141bb5b20(struct s_141bb5b20_0 *a1, struct s_141bb5b20
         v10 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v9 << 2));
         v11 = ~v10 & v7->f0x30_32;
         v12 = v10 & 0x7fe0000;
-        if ((v11 != 0 || v12 != v8) && ((v11 == 0) & (v12 == v8)) != 1) {
-            v13 = 0;
+        v13 = v12 == v8;
+        v14 = v11 == 0;
+        if ((v11 != 0 || v12 != v8) && (v14 & v13) != 1) {
+            v15 = 0;
         } else {
-            v13 = v9 * v7->f0x8_32 + v7->f0x0_64;
+            v15 = v9 * v7->f0x8_32 + v7->f0x0_64;
         }
     } else {
-        v13 = 0;
+        v15 = 0;
     }
-    if (v13 != v2) {
+    if (v15 != v2) {
         if (v2 == 0) {
-            v14 = 0x1ffff;
+            v16 = 0x1ffff;
         } else {
-            v15 = *(ptr_u *)&g_14abb6918;
-            v16 = (uint32_t)((v2 - v15->f0x0_64) / v15->f0x8_32) & 0x1ffff;
-            v14 = (*(uint32_u *)(v15->f0x28_64 + ((uint64_t)v16 << 2)) & 0xfffe0000) | v16;
+            v17 = *(ptr_u *)&g_14abb6918;
+            v18 = (uint32_t)((v2 - v17->f0x0_64) / v17->f0x8_32) & 0x1ffff;
+            v16 = (*(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2)) & 0xfffe0000) | v18;
         }
-        a1->f0x10_32 = v14;
+        a1->f0x10_32 = v16;
     }
-    v17 = a1->f0x14_32;
-    v18 = a2->f0x14_32;
-    local_38 = v18;
-    local_28 = v17;
+    v19 = a1->f0x14_32;
+    v20 = a2->f0x14_32;
+    local_38 = v20;
+    local_28 = v19;
     if ((uint8_t)sub_144fdb170(&local_28, &local_38) != 0) {
-        a1->f0x14_32 = v18;
+        a1->f0x14_32 = v20;
     }
     return a1;
 }

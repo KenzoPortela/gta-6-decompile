@@ -23,10 +23,13 @@ void *class_146315fb0__vf1(uint64_t a1, void *a2)
     return a2;
 }
 
-void class_146315fb0::vf8(struct s_1400ff5d0_33 *a2)
+int32_t class_146315fb0::vf8(struct s_1400ff5d0_33 *a2)
 {
-    a2->f0x2a8_32 = this->f0x8_32;
-    return;
+    uint32_t v1;
+
+    v1 = this->f0x8_32;
+    a2->f0x2a8_32 = v1;
+    return v1;
 }
 
 void sub_142a5e970(void *a1)

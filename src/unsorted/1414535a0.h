@@ -5,8 +5,8 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1414535a0_32 s_1400016d0_33
 #define s_141453bd0_32 s_1400016d0_33
-#define s_1414535a0_0 s_1401774e0_36
 #define s_1414535a0_33 s_140001440_34
+#define s_1414539d0_32 s_1414539d0_16
 #define s_141453a60_32 s_140051d40_34
 #define s_141453a60_33 s_140081150_36
 #define s_141453ac0_32 s_140002320_36
@@ -17,13 +17,13 @@ extern "C" {
 #define s_145091c60_0 s_140922140_0
 #define s_14529f360_0 s_1403e5eb0_0
 
-struct s_1414539d0_32 {
+struct s_1414539d0_16 {
     uint8_t _pad_0x0[776];
     uint8_t f0x308_8;
     uint8_t _pad_0x309[71];
     uint32_t f0x350_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1414539d0_32) == 852, "");
+_Static_assert(sizeof(struct s_1414539d0_16) == 852, "");
 struct s_141453ac0_0 {
     uint32_t f0x0_32;
     uint8_t _pad_0x4[300];
@@ -38,6 +38,7 @@ struct s_141453bd0_33 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141453bd0_33) == 5048, "");
 #define s_1414539a0_1 class_1461bf888
+#define s_1414535a0_0 class_1463ca1c0
 #define s_141453bd0_0 class_146404bd0
 
 struct class_146404bd0;

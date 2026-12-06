@@ -11,7 +11,7 @@
 #include "unsorted/144fbbe70.h"
 #include "unsorted/145072460.h"
 
-void class_1464a4f80::vf71(struct s_1401af510_1 *a2, void *a3)
+uint64_t class_1464a4f80::vf71(struct s_1401af510_1 *a2, void *a3)
 {
     void *v1;
     struct s_141207bc0_0 *v2;
@@ -27,21 +27,23 @@ void class_1464a4f80::vf71(struct s_1401af510_1 *a2, void *a3)
             if ((uint8_t)sub_141207bc0(v2, 1, 0) != 0) {
                 v3 = a2->f0x78_32;
                 a2->f0x78_32 = 0;
-                sub_14059ed00(((struct s_140026270_2 *)(local_28)), v3);
-                sub_14059ed00(((struct s_140026270_2 *)(local_38)), 0xbf81da9d);
-                a2->f0xb8_64 = sub_140fea6e0(((void *)("~1~~2~")), 2, local_38, local_28);
+                sub_14059ed00(local_28, v3);
+                sub_14059ed00(local_38, 0xbf81da9d);
+                a2->f0xb8_64 = sub_140fea6e0("~1~~2~", 2, local_38, local_28);
             }
         }
     }
-    sub_141207b90(((struct s_141207b90_0 *)(a2)));
-    return;
+    return sub_141207b90(a2);
 }
 
-void sub_141207b90(struct s_141207b90_0 *a1)
+uint64_t sub_141207b90(struct s_141207b90_0 *a1)
 {
+    uint64_t v1;
+
     a1->f0x1b7_8 = a1->f0x1b7_8 | 2;
-    a1->f0x1b8_64 = (a1->f0x1b8_64 & 0xfffffffffffebdff) | 0x4200;
-    return;
+    v1 = (a1->f0x1b8_64 & 0xfffffffffffebdff) | 0x4200;
+    a1->f0x1b8_64 = v1;
+    return v1;
 }
 
 int32_t sub_141207bc0(struct s_141207bc0_0 *a1, uint8_t a2, uint8_t a3)

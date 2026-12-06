@@ -8,10 +8,10 @@
 
 void sub_1413cab70(struct s_1413cace0_0 *a1, struct s_1413cab70_1 *a2, struct s_1413cab70_2 *a3)
 {
-    uint32_t v1, v4, v6, v11;
-    uint64_t v2, v5, v9;
+    uint32_t v1, v4, v6, v12;
+    uint64_t v2, v5, v9, v10;
     float v3, v7;
-    void *v8, *v10;
+    void *v8, *v11;
     uint8_t local_60[8];
 
     v1 = a3->f0x0_32;
@@ -37,17 +37,18 @@ void sub_1413cab70(struct s_1413cace0_0 *a1, struct s_1413cab70_1 *a2, struct s_
         v4 = v4;
     } else {
         v8 = (void *)a3->f0x10_64;
-        v9 = 0;
+        v9 = (uint64_t)v6 << 3;
+        v10 = 0;
         do {
-            v10 = *(ptr_u *)(v8 + v9);
-            sub_1413cace0(a1, v10, 0);
-            VCALL(v10, 21)(v10, local_60);
+            v11 = *(ptr_u *)(v8 + v10);
+            sub_1413cace0(a1, v11, 0);
+            VCALL(v11, 21)(v11, local_60);
             v7 = f32_max_x86(v3, *(float_u *)local_60);
-            v11 = *(uint32_u *)&local_60[4];
-            v4 = (int8_t)v4 < (int8_t)v11 ? (uint32_t)(uint8_t)v4 : v11;
-            v9 = v9 + 8;
+            v12 = *(uint32_u *)&local_60[4];
+            v4 = (int8_t)v4 < (int8_t)v12 ? (uint32_t)(uint8_t)v4 : v12;
+            v10 = v10 + 8;
             v3 = v7;
-        } while ((uint64_t)v6 << 3 != v9);
+        } while (v9 != v10);
     }
     a2->f0x0_f32 = v7;
     a2->f0x4_8 = v4;

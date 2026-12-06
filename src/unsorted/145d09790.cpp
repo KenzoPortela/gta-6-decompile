@@ -10,17 +10,17 @@
 #include "unsorted/144f3aef0.h"
 #include "unsorted/1453a9440.h"
 
-void class_14635a2f0::vf19(struct s_145d09790_1 *a2)
+struct s_140333d30_34 *class_14635a2f0::vf19(struct s_145d09790_1 *a2)
 {
     struct s_145d09790_32 *v1;
     struct s_145d09790_33 *v2;
     void *v3;
     uint32_t v4;
-    struct s_145d09790_34 *v5;
+    struct s_145d09790_16 *v5;
     uint8_t local_21;
 
-    v1 = (struct s_145d09790_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x8_32);
-    v2 = (struct s_145d09790_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0xc_32);
+    v1 = (struct s_145d09790_32 *)sub_144e6ea00(a2, this->f0x8_32);
+    v2 = (struct s_145d09790_33 *)sub_144e6ea00(a2, this->f0xc_32);
     if (v1 != NULL && v2 != NULL) {
         v3 = (void *)sub_144f3aef0(v1->f0x9c_32);
         if (v3 != NULL) {
@@ -31,9 +31,9 @@ void class_14635a2f0::vf19(struct s_145d09790_1 *a2)
             }
         }
     }
-    v5 = (struct s_145d09790_34 *)a2->f0x108_64;
+    v5 = (struct s_145d09790_16 *)a2->f0x108_64;
     if (v5 != NULL) {
         v5->f0x12d9_8 = v5->f0x12d9_8 & 0x7f;
     }
-    return;
+    return v5;
 }

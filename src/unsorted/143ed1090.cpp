@@ -6,16 +6,16 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void sub_143ed1090(void)
+struct class_1465607b0 *sub_143ed1090(void)
 {
     struct class_1465607b0 *v1;
 
-    v1 = (struct class_1465607b0 *)sub_144d9c160(24);
+    v1 = (struct class_1465607b0 *)sub_144d9c160(24, 8);
     if (v1 != NULL) {
-        v1->vt = ((struct class_1465607b0_vtbl *)((void *)&g_1465607b0));
-        sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)v1)) + 8)), 0, 0);
+        v1->vt = (void *)&g_1465607b0;
+        sub_1401bd1f0((void *)v1 + 8, 0, 0);
     }
-    return;
+    return v1;
 }
 
 void sub_143ed10d0(uint64_t a1, struct class_1465607b0 *a2)
@@ -23,21 +23,21 @@ void sub_143ed10d0(uint64_t a1, struct class_1465607b0 *a2)
     if (a2 == NULL) {
         return;
     }
-    a2->vt = ((struct class_1465607b0_vtbl *)((void *)&g_1465607b0));
-    sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)a2)) + 8)), 0, 0); return;
+    a2->vt = (void *)&g_1465607b0;
+    sub_1401bd1f0((void *)a2 + 8, 0, 0); return;
 }
 
 struct class_1465607b0 *class_1465607b0::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_1465607b0_vtbl *)((void *)&g_1465607b0));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 8)));
+    this->vt = (void *)&g_1465607b0;
+    sub_1403c9020((void *)this + 8);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }
 
-void class_1465607b0::vf1()
+struct class_1465607b0 *class_1465607b0::vf1()
 {
     struct class_1465607b0 *self = this;
     struct class_1465607b0 *v1;
@@ -45,13 +45,13 @@ void class_1465607b0::vf1()
 
     v1 = (struct class_1465607b0 *)sub_144f97130(24);
     if (v1 != NULL) {
-        v2 = ((char *)((void *)v1)) + 8;
-        v1->vt = ((struct class_1465607b0_vtbl *)((void *)&g_1465607b0));
+        v2 = (void *)v1 + 8;
+        v1->vt = (void *)&g_1465607b0;
         if ((int8_t)self->f0x17_8 < 0) {
             *(uint128_u *)v2 = *(uint128_u *)&self->f0x8_64;
         } else {
-            sub_1401bd1f0(((struct s_140008d40_0 *)(v2)), ((void *)(self->f0x8_64)), self->f0x10_16);
+            sub_1401bd1f0(v2, self->f0x8_64, self->f0x10_16);
         }
     }
-    return;
+    return v1;
 }

@@ -22,7 +22,7 @@ extern const uint8_t g_14619e0a8[];
 extern const uint8_t g_14619e0b8[];
 extern const uint8_t g_14619e0d0[];
 
-void sub_14132b5d0(void);
+struct class_14619dba0 *sub_14132b5d0(void);
 
 #ifdef __cplusplus
 }

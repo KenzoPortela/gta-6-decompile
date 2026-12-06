@@ -4,6 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/140180fe0.h"
+#define s_14189e390_32 s_140003730_35
 #define s_14189e390_33 s_1407199e0_32
 #define s_14189e980_32 s_140745f30_0
 #define s_14189e980_33 s_140014c20_0
@@ -101,20 +102,6 @@ struct class_146638560 * ctor(struct s_1445b9650_1 *a2); struct class_146638560 
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146638560) == 64, "");
-struct s_14189e390_32 {
-    union {
-        struct __attribute__((packed)) {
-            uint8_t _pad_0x0[24];
-            uint32_t f0x18_32;
-            uint8_t _pad_0x1c[4];
-        };
-        struct __attribute__((packed)) {
-            uint8_t _pad1_0x0[24];
-            uint64_t f0x18_64;
-        };
-    };
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_14189e390_32) == 32, "");
 struct s_14189e980_35 {
     uint64_t f0x0_64;
     uint8_t f0x8_8;

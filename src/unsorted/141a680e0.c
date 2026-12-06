@@ -19,7 +19,7 @@ struct s_141a680e0_0 *sub_141a680e0(struct s_141a680e0_0 *a1)
     return a1;
 }
 
-int32_t sub_141a68150(struct s_141a68150_0 *a1)
+void sub_141a68150(struct s_141a68150_0 *a1)
 {
     *(v256_u *)((void *)a1 + 144) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 112) = v256(0, 0, 0, 0);
@@ -31,5 +31,5 @@ int32_t sub_141a68150(struct s_141a68150_0 *a1)
     a1->f0x2f_8 = 0;
     a1->f0x2c_8 = 0;
     a1->f0x2d_16 = 0;
-    return 0;
+    return;
 }

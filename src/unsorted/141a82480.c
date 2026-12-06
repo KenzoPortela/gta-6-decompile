@@ -3,7 +3,7 @@
 #include "unsorted/141a82480.h"
 #include "unsorted/14014ede0.h"
 
-uint64_t sub_141a82480(struct class_1465a8b10 *a1, void *a2)
+void sub_141a82480(struct class_1465a8b10 *a1, void *a2)
 {
     uint32_t v1, v4;
     uint64_t v2, v3;
@@ -17,9 +17,8 @@ uint64_t sub_141a82480(struct class_1465a8b10 *a1, void *a2)
             v3 = v1;
             break;
         }
-        v4 = a1->f0x1124_32;
+        v4 = atomic_cas32((uint64_t)&a1->f0x1124_32, (uint32_t)v2, (uint32_t)(v2 + 1));
         v5 = (uint32_t)v2 == v4;
-        a1->f0x1124_32 = v5 ? (uint32_t)(v2 + 1) : v4;
         v3 = v5 ? v2 : (uint64_t)v4;
         if ((uint32_t)v2 == v4) {
             v6 = (void *)a1->f0x1130_64;
@@ -33,8 +32,7 @@ uint64_t sub_141a82480(struct class_1465a8b10 *a1, void *a2)
     }
     v8 = (void *)a1->f0x1130_64;
     if ((uint32_t)v3 != a1->f0x1124_32) {
-        v3 = (uint64_t)(uint32_t)v3 << 5;
-        *(v256_u *)(v8 + v3) = *(v256_u *)a2;
+        *(v256_u *)(v8 + ((uint64_t)(uint32_t)v3 << 5)) = *(v256_u *)a2;
     }
-    return v3;
+    return;
 }

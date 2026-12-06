@@ -24,7 +24,7 @@ extern uint8_t g_14ab5d6a4[];
 extern uint8_t g_14ab5d6a8[];
 extern uint8_t g_14ab5d6bc[];
 
-int32_t sub_141dfeaa0(void);
+void sub_141dfeaa0(void);
 
 #ifdef __cplusplus
 }

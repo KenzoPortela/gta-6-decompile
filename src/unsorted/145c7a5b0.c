@@ -129,7 +129,7 @@
 #include "unsorted/145dc2320.h"
 #include "unsorted/145dc2330.h"
 
-void sub_145c7a5b0(void)
+uint64_t sub_145c7a5b0(void)
 {
     uint64_t v1, v2, v3, v4;
 
@@ -891,5 +891,5 @@ void sub_145c7a5b0(void)
     *(ptr_u *)&g_1498e63d8 = (void *)&g_1498e63c0;
     *(ptr_u *)&g_1498e63e8 = (void *)&g_1498e63d0;
     *(ptr_u *)&g_1498e63f8 = (void *)&g_1498e63e0;
-    return;
+    return (uint64_t)&g_1498e63e0;
 }

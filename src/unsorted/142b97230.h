@@ -20,7 +20,7 @@ extern uint8_t g_149251bd4[];
 extern uint8_t g_149251c20[];
 
 void sub_142b97230(struct s_142b97230_0 *a1, void *a2, struct s_142b97230_2 *a3);
-float sub_142b97520(uint8_t a1, uint8_t a2, struct s_142b97520_2 *a3);
+void sub_142b97520(uint8_t a1, uint8_t a2, struct s_142b97520_2 *a3);
 
 #ifdef __cplusplus
 }

@@ -7,15 +7,15 @@
 #include "unsorted/1407dddc0.h"
 #include "unsorted/140bfbdb0.h"
 
-void sub_144e53080(struct s_144e53080_0 *a1)
+void *sub_144e53080(struct s_144e53080_0 *a1)
 {
-    uint64_t v1;
+    void *v1;
 
-    v1 = sub_144e530b0(a1->f0x28_32);
-    if (v1 == 0) {
-        return;
+    v1 = (void *)sub_144e530b0(a1->f0x28_32);
+    if (v1 == NULL) {
+        return v1;
     }
-    sub_144e53170(*(uint64_u *)v1, a1); return;
+    return sub_144e53170(*(uint64_u *)v1, a1);
 }
 
 uint64_t sub_144e530b0(uint32_t a1)
@@ -58,9 +58,9 @@ void *sub_144e53110(uint32_t a1)
     return (void *)g_14a04ec30 + (int64_t)(int16_t)a1 * 672 + ((int64_t)(int16_t)(uint16_t)(a1 >> 16) << 5) + 7040;
 }
 
-void sub_144e53170(struct s_144e53170_0 *a1, struct s_144e53170_1 *a2)
+int32_t sub_144e53170(struct s_144e53170_0 *a1, struct s_144e53170_1 *a2)
 {
-    uint32_t v1, v12, v13;
+    uint32_t v1, v12, v13, v16;
     uint16_t v2;
     uint64_t v3, v14, v15;
     uint128_t v4, v5, v6, v7;
@@ -104,14 +104,15 @@ void sub_144e53170(struct s_144e53170_0 *a1, struct s_144e53170_1 *a2)
         v15 = 0;
         do {
             if (*(uint32_u *)((void *)a1 + v15 + 2152) == v13) {
-                return;
+                return v12;
             }
             v15 = v15 + 4;
         } while (v14 != v15);
     }
-    a1->f0x864_32 = v12 + 1;
+    v16 = v12 + 1;
+    a1->f0x864_32 = v16;
     *(uint32_u *)((void *)a1 + v14 + 2152) = v13;
-    return;
+    return v16;
 }
 
 void sub_144e532a0(void *a1, void *a2)

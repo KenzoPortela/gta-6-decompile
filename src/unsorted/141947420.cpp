@@ -5,7 +5,6 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/1400189b0.h"
 #include "unsorted/1400f2130.h"
-#include "unsorted/1401ea720.h"
 #include "unsorted/1401ef860.h"
 #include "unsorted/140283b70.h"
 #include "unsorted/14037ffb0.h"
@@ -36,13 +35,12 @@ void *sub_141947420(struct s_141947420_0 *a1)
         sub_140433170(&local_20);
         a1->f0x68_64 = local_20;
     } else {
-        ((struct class_1463cc268 *)(v3))->ctor(((struct class_1462e6510 *)(v2 & 0xfffffffffffffff0)));
+        ((struct class_1463cc268 *)(v3))->ctor(v2 & 0xfffffffffffffff0);
         sub_1400f2130(&local_20, v3);
         v4 = (struct s_141947420_32 *)a1->f0x68_64;
         a1->f0x68_64 = local_20;
         if (v4 != NULL) {
-            v5 = v4->f0x10_32;
-            v4->f0x10_32 = v5 - 1;
+            v5 = atomic_add32((uint64_t)&v4->f0x10_32, 0xffffffff);
             if (v5 == 1) {
                 VCALL(v4, 0)(v4, 1);
             }
@@ -60,23 +58,23 @@ struct class_1463cc268 *class_1463cc268::ctor(struct class_1462e6510 *a2)
 
     ((struct class_146209118 *)((struct class_146209118 *)this))->ctor_14();
     this->f0x10_32 = 1;
-    this->vt = ((struct class_1463cc268_vtbl *)((void *)&g_1463cc268));
+    this->vt = (void *)&g_1463cc268;
     this->f0x18_16 = 0;
     this->f0x20_64 = 4;
     this->f0xd0_64 = 4;
-    *(uint64_u *)(((char *)((void *)this)) + 8960) = 0x7f7fffff7f7fffff;
-    *(uint64_u *)(((char *)((void *)this)) + 8968) = 0x7f7fffff7f7fffff;
-    *(uint64_u *)(((char *)((void *)this)) + 8976) = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 8984) = 0x3f800000;
+    *(uint64_u *)((void *)this + 8960) = 0x7f7fffff7f7fffff;
+    *(uint64_u *)((void *)this + 8968) = 0x7f7fffff7f7fffff;
+    *(uint64_u *)((void *)this + 8976) = 0;
+    *(uint64_u *)((void *)this + 8984) = 0x3f800000;
     this->f0x2320_8 = 0;
-    sub_142be45f0(((struct s_1400fbd40_0 *)(((char *)((void *)this)) + 9008)), ((struct s_1400535c0_34 *)(a2)), 0);
+    sub_142be45f0((void *)this + 9008, a2, 0);
     v1 = a2->f0x30_8;
     if (v1 == 1) {
-        v2 = (struct s_1401ef860_0 *)sub_140283b70(this->f0x2cc8_64, ((void *)(this->f0x2cd0_64)));
+        v2 = (struct s_1401ef860_0 *)sub_140283b70(this->f0x2cc8_64, this->f0x2cd0_64);
         *(uint128_u *)local_38 = 0;
         sub_143ae4890(a2, v2, 0, 0, __unset(stack_28), __unset(stack_30));
     } else if (v1 == 2) {
-        v3 = (struct s_1401ef860_0 *)sub_140283b70(this->f0x2cc8_64, ((void *)(this->f0x2cd0_64)));
+        v3 = (struct s_1401ef860_0 *)sub_140283b70(this->f0x2cc8_64, this->f0x2cd0_64);
         *(v256_u *)local_38 = v256(0, 0, 0, 0);
         sub_143d19350(a2, v3, 0, 0, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), 0);
     }

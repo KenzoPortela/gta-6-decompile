@@ -21,8 +21,7 @@ void sub_144cbe160(void)
     sub_140004b40(&g_14abbcf28);
     v1 = *(ptr_u *)&g_14abbcf00;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
             *(uint64_u *)&g_14abbcf00 = 0;
@@ -30,8 +29,7 @@ void sub_144cbe160(void)
     }
     v3 = *(ptr_u *)&g_14abbcef8;
     if (v3 != NULL) {
-        v4 = v3->f0x10_32;
-        v3->f0x10_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1);
             *(uint64_u *)&g_14abbcef8 = 0;

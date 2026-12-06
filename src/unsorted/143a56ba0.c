@@ -27,8 +27,10 @@ int8_t sub_143a56ba0(struct s_143a56ba0_0 *a1)
     }
     if (v2 != NULL) {
         v5 = v2->f0x40_32;
-        if (v5 <= 5 && ((uint32_t)42 >> (v5 & 0x1f)) & 1) {
-            return v4;
+        if (v5 <= 5) {
+            if (((uint32_t)42 >> (v5 & 0x1f)) & 1) {
+                return v4;
+            }
         }
     }
     return sub_144e2c670(0x175989f7);

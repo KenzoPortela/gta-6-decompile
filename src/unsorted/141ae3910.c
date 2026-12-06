@@ -23,8 +23,8 @@ uint64_t sub_141ae3910(struct s_141ae3910_0 *a1)
         for (;;) {
             sub_141ae3a30(v1);
             v2 = v2 + 1;
-            if (v2 >= a1->f0x4_32) break;
             v1 = (void *)v1 + 16;
+            if (v2 >= a1->f0x4_32) break;
         }
     }
     a1->f0x4_32 = 0;
@@ -34,8 +34,8 @@ uint64_t sub_141ae3910(struct s_141ae3910_0 *a1)
         for (;;) {
             sub_141ae3a00(v3);
             v4 = v4 + 1;
-            if (v4 >= a1->f0x18c_32) break;
             v3 = (void *)v3 + 40;
+            if (v4 >= a1->f0x18c_32) break;
         }
     }
     a1->f0x18c_32 = 0;
@@ -45,11 +45,11 @@ uint64_t sub_141ae3910(struct s_141ae3910_0 *a1)
         for (;;) {
             sub_142f2c6b0(v5);
             v6 = v6 + 1;
-            if (v6 >= a1->f0x554_32) break;
             v5 = (void *)v5 + 8;
+            if (v6 >= a1->f0x554_32) break;
         }
     }
     a1->f0x554_32 = 0;
     sub_1409b31f0((void *)a1 + 1376);
-    return ((uint64_t (*)(FD_ANYARGS))sub_140b21980)((void *)a1 + 1384);
+    return sub_140b21980((void *)a1 + 1384);
 }

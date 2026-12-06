@@ -3,7 +3,7 @@
 #include "unsorted/144da3280.h"
 #include "unsorted/14004bd60.h"
 
-uint64_t sub_144da3280(uint32_t a1, uint32_t a2, uint32_t a3, void *a4, uint64_t a5)
+void sub_144da3280(uint32_t a1, uint32_t a2, uint32_t a3, void *a4, uint64_t a5)
 {
     void *v1;
     uint64_t v2;
@@ -23,7 +23,7 @@ uint64_t sub_144da3280(uint32_t a1, uint32_t a2, uint32_t a3, void *a4, uint64_t
     v2 = sub_144da3340(local_30, local_34, local_24, local_28, *(uint32_u *)v1, local_2c, a2, a3);
     *(uint32_u *)a4 = v2;
     *(uint32_u *)v1 = (uint32_t)(v2 >> 32);
-    return v2 >> 32;
+    return;
 }
 
 uint64_t sub_144da3340(uint32_t a1, uint32_t a2, float a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8)

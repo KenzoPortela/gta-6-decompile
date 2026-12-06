@@ -1,10 +1,10 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145523e70.h"
-#include "unsorted/140008b80.h"
+#include "unsorted/14005feb0.h"
 #include "unsorted/144e50e20.h"
 
-float sub_145523e70(struct s_145523e70_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6, uint32_t a7)
+void sub_145523e70(struct s_145523e70_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6, uint32_t a7)
 {
     uint32_t v1;
     float v2, v3, v4, v5, v6, v7;
@@ -33,5 +33,5 @@ float sub_145523e70(struct s_145523e70_0 *a1, uint128_t a2, uint128_t a3, uint12
         v9 = 0;
     }
     a1->f0x3c2_8 = (v8 & 0xbf) | v9;
-    return v7;
+    return;
 }

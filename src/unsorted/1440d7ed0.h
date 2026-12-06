@@ -31,7 +31,7 @@ _Static_assert(sizeof(struct class_1465a5220) == 2936, "");
 #define FD_FIELDS_class_1465a4880 FD_FIELDS_class_1465a5220
 struct class_1465a4880 { union { struct class_1465a4880_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465a4880 
 #ifdef __cplusplus
-float vf151(); float vf152(); int32_t vf153(); int32_t vf154(); int32_t vf27(int32_t a2, uint32_t a3); int32_t vf29(); int8_t vf155(void *a2); int8_t vf156(); int8_t vf21(); struct class_1465a4880 * ctor(); struct class_1465a4880 * ctor_2(void *a2); struct class_1465a4880 * deleting_dtor(uint32_t a2); void * vf149(); void * vf150(); void vf157(); void vf31();
+float vf151(); float vf152(); int32_t vf153(); int32_t vf154(); int32_t vf27(int32_t a2, uint32_t a3); int32_t vf29(); int8_t vf155(void *a2); int8_t vf156(); int8_t vf21(); struct class_1465a4880 * ctor(); struct class_1465a4880 * ctor_2(void *a2); struct class_1465a4880 * deleting_dtor(uint32_t a2); uint64_t vf31(); void * vf149(); void * vf150(); void vf157();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465a4880) == 2936, "");

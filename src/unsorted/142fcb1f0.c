@@ -12,7 +12,7 @@
 #include "unsorted/1417773b0.h"
 #include "unsorted/142fcba10.h"
 
-void sub_142fcb1f0(struct s_142fcb1f0_0 *a1)
+uint64_t sub_142fcb1f0(struct s_142fcb1f0_0 *a1)
 {
     uint32_t v1, v7;
     uint64_t v2, v4;
@@ -37,8 +37,10 @@ void sub_142fcb1f0(struct s_142fcb1f0_0 *a1)
             *(ptr_u *)&local_40[8] = (void *)sub_142fcba10;
             *(ptr_u *)&local_40[16] = (void *)sub_1413b41f0;
             *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-            sub_1402e5b80(4, local_40);
+            v3 = (void *)sub_1402e5b80(4, local_40);
+        } else {
+            v3 = (void *)v5;
         }
     }
-    return;
+    return (uint64_t)v3;
 }

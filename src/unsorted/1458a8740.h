@@ -40,10 +40,10 @@ struct s_1458a8770_0;
 struct s_1458a8920_0;
 struct s_1400c0460_34;
 
-void sub_1458a8740(uint64_t a1, struct s_1458a8740_1 *a2, struct s_1458a8740_2 *a3, uint32_t a4);
-void sub_1458a8770(struct s_1458a8770_0 *a1, uint128_t a2, void *a3, void *a4);
+uint64_t sub_1458a8740(uint64_t a1, struct s_1458a8740_1 *a2, struct s_1458a8740_2 *a3, uint32_t a4);
+uint64_t sub_1458a8770(struct s_1458a8770_0 *a1, uint128_t a2, void *a3, void *a4);
 void sub_1458a8920(struct s_1458a8920_0 *a1, uint32_t a2, void *a3);
-uint128_t sub_1458a8950(struct s_1458a8950_0 *a1, uint128_t a2);
+void sub_1458a8950(struct s_1458a8950_0 *a1, uint128_t a2);
 
 #ifdef __cplusplus
 }

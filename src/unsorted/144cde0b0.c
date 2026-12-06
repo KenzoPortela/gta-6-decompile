@@ -2,10 +2,11 @@
 #include "imports.h"
 #include "unsorted/144cde0b0.h"
 
-void class_146723fc0__vf7(uint64_t a1, void *a2)
+int32_t class_146723fc0__vf7(uint64_t a1, void *a2)
 {
-    void *v1, *v3, *v4, *v5, *v6, *v7, *v8, *v9, *v10, *v12, *v13, *v14, *v15, *v16;
+    void *v1, *v3, *v4, *v5, *v6, *v7, *v8, *v9, *v10, *v12, *v13, *v14, *v16, *v17;
     uint8_t v2, v11;
+    uint32_t v15;
 
     v1 = a2 + 512;
     v2 = *(uint8_t *)v1;
@@ -41,13 +42,14 @@ void class_146723fc0__vf7(uint64_t a1, void *a2)
     *(uint8_t *)(v12 + 5) = *(uint8_t *)v5;
     v14 = a2 + 514;
     *(uint8_t *)v14 = *(uint8_t *)v14 + 1;
-    v15 = a2 + ((uint64_t)(uint8_t)(v2 + 4) << 3);
-    *(uint32_u *)v15 = 0;
-    *(uint8_t *)(v15 + 4) = 0;
-    v16 = v15 + 6;
-    *(uint8_t *)v16 = (*(uint8_t *)v16 & 0xfc) + 1;
-    *(uint8_t *)(v15 + 5) = *(uint8_t *)v5;
-    *(uint8_t *)v1 = (uint32_t)v2 + 5;
+    v15 = (uint32_t)v2 + 5;
+    v16 = a2 + ((uint64_t)(uint8_t)(v2 + 4) << 3);
+    *(uint32_u *)v16 = 0;
+    *(uint8_t *)(v16 + 4) = 0;
+    v17 = v16 + 6;
+    *(uint8_t *)v17 = (*(uint8_t *)v17 & 0xfc) + 1;
+    *(uint8_t *)(v16 + 5) = *(uint8_t *)v5;
+    *(uint8_t *)v1 = v15;
     *(uint8_t *)v14 = *(uint8_t *)v14 + 1;
-    return;
+    return v15;
 }

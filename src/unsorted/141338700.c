@@ -13,10 +13,12 @@ void sub_141338700(uint32_t a1, uint8_t a2)
     v1 = *(ptr_u *)&g_14a922ec8;
     v2 = a1 >> 8;
     v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
-    if ((~v3 & v1->f0x30_32) == 0 && ((v3 ^ (a1 << 24)) & 0x7f000000) == 0) {
-        v4 = (void *)v1->f0x0_64;
-        if (v4 != NULL) {
-            sub_141338750(v4 + v2 * v1->f0x8_32, a2); return;
+    if ((~v3 & v1->f0x30_32) == 0) {
+        if (((v3 ^ (a1 << 24)) & 0x7f000000) == 0) {
+            v4 = (void *)v1->f0x0_64;
+            if (v4 != NULL) {
+                sub_141338750(v4 + v2 * v1->f0x8_32, a2); return;
+            }
         }
     }
     return;

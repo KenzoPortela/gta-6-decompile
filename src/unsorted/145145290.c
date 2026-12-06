@@ -4,11 +4,11 @@
 #include "unsorted/1402150f0.h"
 #include "unsorted/1410e7090.h"
 
-void sub_145145290(struct s_145145290_0 *a1, void *a2)
+uint64_t sub_145145290(struct s_145145290_0 *a1, void *a2)
 {
     uint16_t v1, v2, v3, v9, v22, v33;
-    uint64_t v4, v11, v14, v24, v28, v57, v58;
-    void *v5, *v7, *v10, *v16, *v18, *v20, *v23, *v30, *v32, *v34, *v37, *v40, *v55, *v56;
+    uint64_t v4, v11, v14, v24, v28, v57, v58, v59;
+    void *v5, *v7, *v10, *v16, *v18, *v20, *v23, *v30, *v32, *v34, *v37, *v40, *v55, *v56, *v60;
     struct s_145145290_32 *v6, *v8;
     uint128_t v12, v13, v15, v17, v25, v26, v27, v29, v31, v36, v39, v41, v42, v43, v44, v45, v46, v47,
         v48, v49, v50, v51, v52, v53, v54;
@@ -111,13 +111,20 @@ void sub_145145290(struct s_145145290_0 *a1, void *a2)
     }
     if (v33 != 0) {
         v56 = *(ptr_u *)a2;
-        v57 = 0;
-        do {
-            v58 = v57 + 1;
-            *(float_u *)(v56 + ((uint64_t)*(uint16_u *)(v5 + 4) << 2)) = f32_fma(*(float_u *)((void *)a1 + ((uint64_t)v3 * 22 + (v2 + (uint64_t)v1) * 18 + v4 * 6) + 8 + (v57 << 2)), *(float_u *)(v56 + ((uint64_t)*(uint16_u *)(v5 + 2) << 2)), *(float_u *)(v56 + ((uint64_t)*(uint16_u *)v5 << 2)));
-            v5 = v5 + 6;
-            v57 = v58;
-        } while (v33 != (uint16_t)v57);
+        v57 = (uint64_t)a1 + ((uint64_t)v3 * 22 + (v2 + (uint64_t)v1) * 18 + v4 * 6) + 8;
+        v58 = 0;
+        for (;;) {
+            v59 = v58 + 1;
+            v60 = v5 + 6;
+            *(float_u *)(v56 + ((uint64_t)*(uint16_u *)(v5 + 4) << 2)) = f32_fma(*(float_u *)(v57 + (v58 << 2)), *(float_u *)(v56 + ((uint64_t)*(uint16_u *)(v5 + 2) << 2)), *(float_u *)(v56 + ((uint64_t)*(uint16_u *)v5 << 2)));
+            if (v33 != (uint16_t)v59) {
+                v5 = v60;
+                v58 = v59;
+            } else {
+                v5 = v60;
+                break;
+            }
+        }
     }
-    return;
+    return (uint64_t)v5;
 }

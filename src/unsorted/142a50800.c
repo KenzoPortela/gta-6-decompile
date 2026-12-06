@@ -36,15 +36,15 @@ void sub_142a50860(void *a1)
     return;
 }
 
-void sub_142a50870(void)
+struct class_146318020 *sub_142a50870(void)
 {
     struct class_146318020 *v1;
 
-    v1 = (struct class_146318020 *)sub_144d9c160(8);
+    v1 = (struct class_146318020 *)sub_144d9c160(8, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_146318020;
     }
-    return;
+    return v1;
 }
 
 void sub_142a508a0(uint64_t a1, struct class_146318020 *a2)
@@ -55,15 +55,15 @@ void sub_142a508a0(uint64_t a1, struct class_146318020 *a2)
     return;
 }
 
-void sub_142a508b0(void)
+struct class_146317fd0 *sub_142a508b0(void)
 {
     struct class_146317fd0 *v1;
 
-    v1 = (struct class_146317fd0 *)sub_144d9c160(8);
+    v1 = (struct class_146317fd0 *)sub_144d9c160(8, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_146317fd0;
     }
-    return;
+    return v1;
 }
 
 void sub_142a508e0(uint64_t a1, struct class_146317fd0 *a2)

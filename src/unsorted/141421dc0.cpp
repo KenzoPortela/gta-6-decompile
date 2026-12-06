@@ -48,7 +48,7 @@ void class_1467068d0::sub_141421dc0(uint128_t a2)
             if (((uint8_t)sub_14206a900(v2->f0x8_64, __noarg, this->f0x138_32, (__clobbered_r9 & 0xffffffffffffff00) | ((this->f0x13d_8 >> 1) & 1)) & v3) != 1) {
                 this->f0x138_32 = 0;
             } else {
-                v6 = (struct s_144c61380_1 *)sub_145229410(((struct s_140188290_32 *)(this->f0xa0_64)), __noarg, __noarg, ((void *)(__noarg)));
+                v6 = (struct s_144c61380_1 *)sub_145229410(this->f0xa0_64, __noarg, __noarg, __noarg);
                 if (v6 == NULL) {
                     this->f0x138_32 = 0;
                 } else {
@@ -63,7 +63,7 @@ void class_1467068d0::sub_141421dc0(uint128_t a2)
                     this->f0x13d_8 = this->f0x13d_8 | 1;
                     return;
                 }
-                if (sub_145229410(((struct s_140188290_32 *)(this->f0xa0_64)), __noarg, __noarg, ((void *)(__noarg))) == 0) {
+                if (sub_145229410(this->f0xa0_64, __noarg, __noarg, __noarg) == 0) {
                     this->f0x138_32 = 0;
                     this->f0x13d_8 = this->f0x13d_8 | 1;
                     return;

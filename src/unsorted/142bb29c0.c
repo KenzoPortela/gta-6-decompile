@@ -5,7 +5,7 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/14081b9a0.h"
 
-void sub_142bb29c0(struct s_142bb29c0_0 *a1)
+uint64_t sub_142bb29c0(struct s_142bb29c0_0 *a1)
 {
     struct s_142bb29c0_32 *v1;
     struct s_14081b9b0_1 *v2;
@@ -31,5 +31,5 @@ void sub_142bb29c0(struct s_142bb29c0_0 *a1)
     }
     v7 = sub_14081b9a0(v3, v2);
     *(uint64_u *)a1->f0x8_64 = v7;
-    return;
+    return v7;
 }

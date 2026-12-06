@@ -4,12 +4,11 @@
 #include "unsorted/140cfb250.h"
 #include "unsorted/1451e87f0.h"
 
-int32_t sub_141fa8fe0(void)
+void sub_141fa8fe0(void)
 {
     uint64_t v1, v4;
     uint128_t v2, v3;
     v256_t v5, v6;
-    uint32_t v7;
 
     *(uint64_u *)&g_147895adc = 0;
     memset(g_147895af8, 0, 1024);
@@ -36,7 +35,6 @@ int32_t sub_141fa8fe0(void)
         v4 = v4 + 8;
     } while (v4 != 256);
     *(uint32_u *)&g_147895adc = 0;
-    v7 = *(uint32_u *)&g_147895ae0;
-    *(uint32_u *)&g_147895ae0 = 0;
-    return v7;
+    (void)(atomic_xchg32((uint64_t)&g_147895ae0, 0));
+    return;
 }

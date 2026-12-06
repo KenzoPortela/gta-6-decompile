@@ -40,7 +40,7 @@ void sub_144a9f0b0(struct s_144a9f0b0_0 *a1, uint8_t a2)
     do {
         v6 = (struct s_144a9f0b0_34 *)sub_144f2e340(v4->f0x28_64, v5);
         if (v6 == NULL) goto continue_b8;
-        if ((uint32_t)VCALL(v6, 8)(v6, v5)   == 3) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v6, 8))(v6, v5)   == 3) {
             v6->f0x6f_8 = a2;
         }
     continue_b8:

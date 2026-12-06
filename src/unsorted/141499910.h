@@ -34,8 +34,8 @@ struct s_1404e0f50_0;
 struct s_140073f60_0;
 
 void sub_141499910(struct s_141499910_0 *a1, uint64_t a2);
-uint128_t sub_141499b50(void *a1);
-int32_t sub_141499b60(struct s_141499b60_0 *a1);
+void sub_141499b50(void *a1);
+void sub_141499b60(struct s_141499b60_0 *a1);
 void sub_141499b90(struct s_141499b90_0 *a1);
 void sub_141499bc0(struct s_141499bc0_0 *a1);
 uint64_t sub_141499c00(struct s_141499c00_0 *a1);

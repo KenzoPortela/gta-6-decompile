@@ -43,7 +43,7 @@ struct s_14004dc20_0;
 struct s_1402112f0_0;
 struct s_1402112f0_0;
 
-void sub_1419f1c30(struct s_1419f1c30_0 *a1, uint128_t a2, uint128_t a3);
+int32_t sub_1419f1c30(struct s_1419f1c30_0 *a1, uint128_t a2, uint128_t a3);
 int32_t sub_1419f1c60(struct s_144f01450_0 *a1, float a2);
 
 #ifdef __cplusplus

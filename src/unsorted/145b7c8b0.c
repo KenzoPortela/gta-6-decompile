@@ -47,7 +47,7 @@ void sub_145b7c8b0(void)
     sub_140e12db0(&g_1475a0d78, 0xa65d4b7, 5.0f);
     sub_140e12db0(&g_1475a0d88, 0xd845917a, 2.0f);
     *(uint64_u *)&g_1475a0d98 = sub_14006e7c0(0xafc52b44);
-    sub_145b7ca80(); return;
+    sub_145b7ca80(68); return;
 }
 
 void sub_145b7ca80(void)

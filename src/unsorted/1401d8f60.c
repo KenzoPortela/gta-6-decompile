@@ -3,12 +3,12 @@
 #include "unsorted/1401d8f60.h"
 #include "unsorted/14001cc30.h"
 
-void class_1465eab90__vf14(struct class_1465eab90 *self, uint64_t a2, uint64_t a3)
+uint64_t class_1465eab90__vf14(struct class_1465eab90 *self, uint64_t a2, uint64_t a3)
 {
     void *v1, *v2;
 
     v1 = (void *)self->f0x20_64;
     VCALL(v1, 17)(v1);
     v2 = (void *)self->f0x18_64;
-    VCALL(v2, 27)(v2, a2, a3); return;
+    return VCALL(v2, 27)(v2, a2, a3);
 }

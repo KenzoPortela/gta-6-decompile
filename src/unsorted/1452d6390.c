@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1452d6390.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1402e4850.h"
 
 void sub_1452d6390(struct s_1452d6390_0 *a1)
@@ -36,7 +36,7 @@ void sub_1452d6390(struct s_1452d6390_0 *a1)
     v8 = v2 + (v7 + 16);
     do {
         v9 = (void *)v8->f0x8_64;
-        if ((uint8_t)VCALL(v9, 5)(v9, v6, v7)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v9, 5))(v9, v6, v7)   == 0) {
             VCALL(v9, 2)(v9, a1->f0x288_32, 0);
         }
         if (v4 == v3) {

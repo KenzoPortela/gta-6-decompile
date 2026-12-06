@@ -31,7 +31,7 @@ extern uint8_t g_14765fa58[];
 
 void sub_145087a20(void *a1);
 int8_t sub_145088750(void);
-uint64_t sub_145088760(void *a1);
+void sub_145088760(void *a1);
 
 #ifdef __cplusplus
 }

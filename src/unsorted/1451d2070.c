@@ -11,12 +11,12 @@
 
 void sub_1451d2070(struct class_1465a0740 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint8_t a6)
 {
-    uint16_t v1, v5, v10;
+    uint16_t v1, v5, v10, v12;
     uint32_t v2, v3, v4;
-    void *v6, *v11, *v12, *v15, *v16;
-    uint64_t v7, v13, v14;
+    void *v6, *v11, *v13, *v16, *v17;
+    uint64_t v7, v14, v15;
     struct s_1451d2070_32 *v8, *v9;
-    uint8_t v17;
+    uint8_t v18;
     uint16_t local_46;
     uint32_t local_44;
 
@@ -49,29 +49,30 @@ void sub_1451d2070(struct class_1465a0740 *a1, void *a2, void *a3, void *a4, uin
         }
         v11 = (void *)v9->f0x0_64;
         if (v10 == v9->f0xa_16) {
-            v12 = (void *)sub_144d9c140(8, (uint32_t)(((uint64_t)v4 << 3) + 128));
-            memcpy(v12, v11, (uint32_t)v10 << 3);
+            v12 = v4 + 16;
+            v13 = (void *)sub_144d9c140(8, (uint32_t)(((uint64_t)v4 << 3) + 128));
+            memcpy(v13, v11, (uint32_t)v10 << 3);
             if (v11 != NULL) {
                 sub_144d9c130(v11);
             }
-            v9->f0xa_16 = v4 + 16;
-            v9->f0x0_64 = (uint64_t)v12;
-            v13 = v9->f0x8_16;
-            v11 = v12;
+            v9->f0xa_16 = v12;
+            v9->f0x0_64 = (uint64_t)v13;
+            v14 = v9->f0x8_16;
+            v11 = v13;
         } else {
-            v13 = v10;
+            v14 = v10;
         }
-        v9->f0x8_16 = v13 + 1;
+        v9->f0x8_16 = v14 + 1;
         sub_1451d2260(a1->f0x8_64, &local_46, 2);
-        v14 = local_46;
-        v15 = (void *)sub_144f97130(v14 + 1);
-        v16 = v11 + ((uint64_t)(uint16_t)v13 << 3);
-        *(ptr_u *)v16 = v15;
-        sub_1451d2260(a1->f0x8_64, v15, v14);
-        v17 = a6;
-        *(uint8_t *)(*(uint64_u *)v16 + local_46) = 0;
-        if (v17 == 0) {
-            if ((uint32_t)sub_144fc21d0(*(uint64_u *)v16, 0) == 0x671ed6fb) {
+        v15 = local_46;
+        v16 = (void *)sub_144f97130(v15 + 1);
+        v17 = v11 + ((uint64_t)(uint16_t)v14 << 3);
+        *(ptr_u *)v17 = v16;
+        sub_1451d2260(a1->f0x8_64, v16, v15);
+        v18 = a6;
+        *(uint8_t *)(*(uint64_u *)v17 + local_46) = 0;
+        if (v18 == 0) {
+            if ((uint32_t)sub_144fc21d0(*(uint64_u *)v17, 0) == 0x671ed6fb) {
                 a1->f0x88_8 = 1;
             }
         }

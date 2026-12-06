@@ -59,7 +59,7 @@ void sub_145d2d520(struct s_145d2d520_0 *a1, uint32_t a2)
             *(uint8_t *)(v19 + v18) = *(uint8_t *)(v7 + v14);
             v20 = v18 * 48 + (uint64_t)v19;
             *(uint32_u *)(v20 + 16) = v13->f0x0_32;
-            sub_143105440(v20 + 24, (void *)v13 + 8, v13);
+            sub_143105440(v20 + 24, (void *)v13 + 8);
             sub_143105590(v20 + 40, (void *)v13 + 24);
             *(uint8_t *)(v20 + 56) = v13->f0x28_8;
             v7 = (void *)(a1->f0x8_64 + v6);

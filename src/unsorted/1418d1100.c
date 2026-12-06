@@ -93,8 +93,8 @@ void sub_1418d1100(struct s_1418d1100_0 *a1, struct s_1418d1100_1 *a2, struct s_
     a2->f0x38_f32 = f32_max_x86(v22, v23) + v24;
     v25 = a1->f0x0_32;
     v26 = v_fmul32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), v_fsub32x4(*(uint128_t *)v16, *(uint128_u *)v17));
-    ((struct s_14094fda0_16 * (*)(FD_ANYARGS))sub_14094fda0)(v25,   &v27);
-    ((void (*)(FD_ANYARGS))sub_14094fdc0)(v25,   &v28);
+    sub_14094fda0(v25,   &v27);
+    sub_14094fdc0(v25,   &v28);
     v29 = v_fmul32x4(u128(0x3f0000003f000000, 0x3f0000003f000000), v_shuffle32x4(v28, v27, 0, 4, 2, 3));
     v30 = (struct s_1418d1100_34 *)sub_14094fd20(v25);
     v31 = v_shuffle32x4(v29, v29, 1, 1, 3, 3);

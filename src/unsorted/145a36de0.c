@@ -19,7 +19,7 @@
 #include "unsorted/145953540.h"
 #include "unsorted/145a37060.h"
 
-void sub_145a36de0(void)
+int32_t sub_145a36de0(void)
 {
     v256_t v1;
     uint8_t local_28[32];
@@ -74,6 +74,5 @@ void sub_145a36de0(void)
     *(uint64_u *)&g_149fe5bb0 = 127;
     *(uint64_u *)&g_149fe5bb8 = 127;
     sub_141cd7940();
-    atexit(sub_144896130);
-    return;
+    return atexit(sub_144896130);
 }

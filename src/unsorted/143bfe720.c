@@ -5,11 +5,11 @@
 
 int8_t sub_143bfe720(struct s_143bfe720_0 *a1)
 {
-    uint8_t v1;
+    uint8_t v1, v2;
 
     v1 = a1->f0x63_8;
     if (v1 != 255) {
-        a1->f0x63_8 = a1->f0x63_8 + 1;
+        v2 = atomic_add8((uint64_t)&a1->f0x63_8, 1);
     }
     return v1 != 255;
 }

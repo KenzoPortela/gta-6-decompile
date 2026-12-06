@@ -27,7 +27,7 @@ int32_t sub_140117f00(struct s_142c064c0_0 *a1, uint32_t a2, uint16_t a3, uint8_
     v6 = *(uint32_u *)(v4 + 4);
     if (v6 != -1) {
         v7 = v6 & 0x3fffff;
-        if (__builtin_expect(!!(v7 != 0x3fffff), 1)) {
+        if (v7 != 0x3fffff) {
             return sub_142c064c0(a1, ((*(uint32_u *)&g_14abcc4c4 & 0x3f) << 22) | v7, a3, a4, a5);
         }
     }

@@ -6,20 +6,20 @@
 
 void sub_1424dddf0(uint64_t a1, struct s_1424dddf0_1 *a2)
 {
-    void *v1, *v3, *v4, *v6, *v7, *v9;
+    void *v1, *v4, *v6, *v7, *v9;
     uint32_t v2;
-    uint64_t v5, v8, v10;
+    uint64_t v3, v5, v8, v10;
 
     v1 = (void *)a2->f0x8_64;
     v2 = a2->f0x0_32;
     if (v2 != 0) {
-        v3 = v1 + 56;
-        v4 = v1;
+        v3 = (uint64_t)v2 * 784 + (uint64_t)v1;
+        v4 = v1 + 56;
         do {
             v5 = 0;
-            v6 = v3;
+            v6 = v4;
             do {
-                v7 = v4 + v5;
+                v7 = v1 + v5;
                 if (sub_overflow_s8(0, *(uint8_t *)v7)) goto continue_b9;
                 *(uint8_t *)v7 = 128;
                 *(uint32_u *)(v6 - 4) = 0;
@@ -41,9 +41,9 @@ void sub_1424dddf0(uint64_t a1, struct s_1424dddf0_1 *a2)
                 v5 = v5 + 1;
                 v6 = v6 + 48;
             } while (v5 != 16);
+            v1 = v1 + 784;
             v4 = v4 + 784;
-            v3 = v3 + 784;
-        } while ((uint64_t)v4 != (uint64_t)v2 * 784 + (uint64_t)v1);
+        } while ((uint64_t)v1 != v3);
         v1 = (void *)a2->f0x8_64;
     }
     a2->f0x4_32 = 0;

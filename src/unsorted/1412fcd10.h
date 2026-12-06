@@ -10,7 +10,7 @@ struct s_1441adc40_0;
 
 extern const uint8_t g_1463cf220[];
 
-void class_14670d500__vf1(uint64_t a1, uint64_t a2, uint32_t a3);
+struct class_1463cf220 *class_14670d500__vf1(uint64_t a1, uint64_t a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

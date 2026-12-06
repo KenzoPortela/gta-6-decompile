@@ -8,51 +8,52 @@
 #include "unsorted/140379cb0.h"
 #include "unsorted/1419087c0.h"
 
-void class_1466c4bc0::vf4()
+struct class_1466c1e70 *class_1466c4bc0::vf4()
 {
     struct s_1449a3c40_32 *v1;
-    uint64_t v2, v3, v4, v6;
-    bool v5;
-    void *v7, *v8, *v11, *v12;
-    uint32_t v9, v10;
+    uint64_t v2, v3, v4, v5, v8, v14, v15;
+    bool v6;
+    uint32_t v7, v11, v12;
+    void *v9, *v13, *v16;
+    struct class_1466c1e70 *v10;
 
-    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
+    v1 = *(ptr_u *)&g_14ab56668;
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == 0x1fffe) break;
         v3 = (uint64_t)(uint32_t)v2 << 2;
-        v4 = v1->f0x20_64;
-        v5 = v2 == v4;
-        v1->f0x20_64 = v5 ? (*(uint32_u *)(v1->f0x28_64 + v3) & 0x1ffff) | (v2 & 0xffffffff00000000) : v4;
-        if (v2 == v4) {
-            v1->f0x10_32 = v1->f0x10_32 + 1;
-            v6 = v1->f0x28_64 + v3;
-            *(uint32_u *)v6 = *(uint32_u *)v6 | v1->f0x30_32;
-            v7 = (void *)v1->f0x0_64;
-            if (v7 == NULL) break;
-            v8 = ((char *)(v7)) + v1->f0x8_32 * (uint32_t)v2;
+        v4 = (*(uint32_u *)(v1->f0x28_64 + v3) & 0x1ffff) | (v2 & 0xffffffff00000000);
+        v5 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v4);
+        v6 = v2 == v5;
+        if (v2 == v5) {
+            v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
+            v8 = v1->f0x28_64 + v3;
+            *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
+            v9 = (void *)v1->f0x0_64;
+            if (v9 == NULL) break;
+            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
-                sub_14004c030(v1, v8);
+                sub_14004c030(v1, v10);
             }
-            v9 = this->f0x284_32;
-            v10 = this->f0x280_32;
-            ((struct class_1466c1e70 *)((struct class_1466c1e70 *)v8))->ctor(((struct s_1419087c0_1 *)(((char *)((void *)this)) + 616)));
-            *(ptr_u *)v8 = (void *)&g_1466c4bc0;
-            *(uint32_u *)(((char *)(v8)) + 640) = v10;
-            *(uint32_u *)(((char *)(v8)) + 644) = v9;
-            v11 = ((char *)(v8)) + 208;
-            *(uint32_u *)v11 = (*(uint32_u *)v11 & 0xfffff800) | 0x234;
+            v11 = this->f0x284_32;
+            v12 = this->f0x280_32;
+            ((struct class_1466c1e70 *)(v10))->ctor((void *)this + 616);
+            v10->vt = (void *)&g_1466c4bc0;
+            *(uint32_u *)((void *)v10 + 640) = v12;
+            *(uint32_u *)((void *)v10 + 644) = v11;
+            v13 = (void *)v10 + 208;
+            *(uint32_u *)v13 = (*(uint32_u *)v13 & 0xfffff800) | 0x234;
             if ((*(uint8_t *)&g_14a955056 & 0x10) == 0) {
-                *(uint64_u *)&g_14a955050 = *(uint64_u *)&g_14a955050 | 0x10000000000000;
+                v14 = atomic_or64((uint64_t)&g_14a955050, 0x10000000000000);
             }
             if ((*(uint64_u *)&g_14a9550d0 & 0x10000000000000) == 0) {
-                *(uint64_u *)&g_14a9550d0 = *(uint64_u *)&g_14a9550d0 | 0x10000000000000;
+                v15 = atomic_or64((uint64_t)&g_14a9550d0, 0x10000000000000);
             }
-            v12 = ((char *)(v8)) + 197;
-            *(uint8_t *)v12 = *(uint8_t *)v12 | 1;
-            return;
+            v16 = (void *)v10 + 197;
+            *(uint8_t *)v16 = *(uint8_t *)v16 | 1;
+            return v10;
         }
-        v2 = v5 ? v2 : v4;
+        v2 = v6 ? v2 : v5;
     }
     __trap("bp");
 }

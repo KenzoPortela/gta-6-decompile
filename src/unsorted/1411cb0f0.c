@@ -66,7 +66,7 @@ void sub_1411cb0f0(struct s_1411cb0f0_0 *a1, struct s_14096b6e0_0 *a2)
             v3 = (struct s_1411cb0f0_32 *)sub_144f1b9b0(v2);
             if (v3 == NULL) {
                 v4 = 0;
-            } else if ((uint8_t)VCALL(v3, 1)(v3, 0x9b3abb7d)   == 0) {
+            } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0x9b3abb7d)   == 0) {
                 v4 = 0;
             } else {
                 v4 = v3->f0x190_32;

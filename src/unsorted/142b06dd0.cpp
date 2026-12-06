@@ -4,7 +4,7 @@
 #include "unsorted/140014c60.h"
 #include "unsorted/14012c410.h"
 #include "unsorted/14014ede0.h"
-#include "unsorted/1405deea0.h"
+#include "unsorted/1405d0f30.h"
 #include "unsorted/1408661b0.h"
 #include "unsorted/14445ae70.h"
 #include "unsorted/144d9a260.h"
@@ -13,7 +13,7 @@ struct class_146324ba8 *class_146324ba8::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 96);
     }
     return this;
 }
@@ -22,10 +22,11 @@ void class_146324ba8::dtor()
 {
     struct s_142b06e00_32 *v1;
     struct s_142b06ea0_1 *v2;
-    uint64_t v3, v4;
-    struct s_142b06e00_33 *v5;
+    uint64_t v3, v5;
+    void *v4;
+    struct s_142b06e00_33 *v6;
 
-    this->vt = ((struct class_146324ba8_vtbl *)((void *)&g_146324ba8));
+    this->vt = (void *)&g_146324ba8;
     v1 = (struct s_142b06e00_32 *)this->f0x38_64;
     v2 = (struct s_142b06ea0_1 *)v1->f0x0_64;
     if (v2 != NULL) {
@@ -34,17 +35,18 @@ void class_146324ba8::dtor()
         if (v1 == NULL) goto L_b3;
     }
     sub_14445ae70(v1);
-    sub_144d9c130(((uint64_t)(v1)));
+    sub_144d9c130(v1, 40);
 L_b3:
     this->f0x38_64 = 0;
     v3 = this->f0x50_64;
     if (v3 != 0) {
+        v4 = (void *)this + 72;
         do {
-            v4 = this->f0x40_64 + 16;
-            this->f0x40_64 = *(uint64_u *)v4;
-            *(uint64_u *)v4 = 0;
-            v5 = (struct s_142b06e00_33 *)this->f0x40_64;
-            *(uint64_u *)(v5 == NULL ? (uint64_t)this + 72 : (uint64_t)v5 + 24) = 0;
+            v5 = this->f0x40_64 + 16;
+            this->f0x40_64 = *(uint64_u *)v5;
+            *(uint64_u *)v5 = 0;
+            v6 = (struct s_142b06e00_33 *)this->f0x40_64;
+            *(uint64_u *)(v6 == NULL ? (uint64_t)v4 : (uint64_t)v6 + 24) = 0;
             v3 = v3 - 1;
         } while (v3 != 0);
         this->f0x50_64 = 0;
@@ -61,7 +63,7 @@ void class_146324ba8::sub_142b06ea0(struct s_1408661b0_1 *a2)
     struct s_142b06ea0_36 *v7;
 
     while (a2->f0x38_64 != 0) {
-        this->sub_142b06ea0(((struct s_1408661b0_1 *)(a2->f0x30_64)));
+        this->sub_142b06ea0(a2->f0x30_64);
         a2 = (struct s_142b06ea0_1 *)a2->f0x38_64;
     }
     v1 = (struct s_142b06ea0_32 *)a2->f0x30_64;
@@ -97,7 +99,7 @@ void class_146324ba8::sub_142b06ea0(struct s_1408661b0_1 *a2)
     }
     this->f0x50_64 = this->f0x50_64 - 1;
 L_b8:
-    sub_144d9c130(((uint64_t)(v1)));
+    sub_144d9c130(v1, 32);
     a2->f0x30_64 = 0;
     return;
 }

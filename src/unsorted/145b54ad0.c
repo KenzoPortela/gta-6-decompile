@@ -102,7 +102,7 @@ void sub_145b54c30(struct s_145b54c30_0 *a1, struct s_145b54c30_1 *a2, uint32_t 
     *(uint32_u *)&local_48[20] = 0;
     *(uint32_u *)&local_48[32] = v1 == 39;
     *(uint64_u *)&local_48[24] = 0;
-    sub_14006de60(&local_50);
+    sub_14006de60(&local_50, __noarg);
     v6 = local_50;
     a1->f0x18_64 = v6;
     sub_1416475f0(a2->f0x20_64, local_48, v6);

@@ -8,6 +8,7 @@
 int8_t sub_140c166c0(struct s_140c166c0_0 *a1)
 {
     uint64_t v1;
+    uint8_t v2;
 
     if (*(uint8_t *)&g_149d171e1 != 1) {
         return 0;
@@ -17,8 +18,9 @@ int8_t sub_140c166c0(struct s_140c166c0_0 *a1)
     }
     v1 = sub_140c16720(a1->f0x128_64, a1->f0x130_64);
     if ((uint8_t)v1 != 0 && (int8_t)a1->f0x5c_8 >= 0) {
+        v2 = 1;
         if ((int8_t)a1->f0x15c_8 >= 0) {
-            return 1;
+            return v2;
         }
     }
     return 0;

@@ -58,12 +58,12 @@ struct s_14006be10_32;
 void sub_142b3fe10(uint32_t a1, void *a2);
 void sub_142b404d0(uint32_t a1);
 void sub_142b40870(uint32_t a1, struct s_142b40870_1 *a2);
-void sub_142b40f10(void);
+int32_t sub_142b40f10(void);
 void sub_142b41000(uint32_t a1, void *a2);
 void sub_142b41250(struct s_142b41250_0 *a1, uint32_t a2, struct s_142b41250_2 *a3, uint32_t a4, uint64_t a5);
 void sub_142b41420(uint32_t a1);
 void sub_142b41780(uint32_t a1, uint64_t a2);
-void sub_142b417b0(void);
+int32_t sub_142b417b0(void);
 
 #ifdef __cplusplus
 }

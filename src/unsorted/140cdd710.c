@@ -15,9 +15,9 @@ void sub_140cdd720(float a1)
 {
     uint128_t v1, v2;
     uint64_t v3, v4, v7, v8, v10, v14, v15;
-    void *v5, *v9, *v13, *v18, *v19;
-    uint32_t v6, v11, v12, v16, v17;
-    v256_t v20;
+    void *v5, *v9, *v13, *v19, *v20;
+    uint32_t v6, v11, v12, v16, v17, v18;
+    v256_t v21;
     uint128_t local_68;
     uint8_t local_58[16];
 
@@ -28,7 +28,7 @@ void sub_140cdd720(float a1)
         v4 = 0;
         do {
             v5 = (void *)(*(uint64_u *)&g_1490959c0 + v3);
-            if (__builtin_expect(!!((uint8_t)sub_14390e260(*(uint32_u *)(v5 + 40)) == 0), 1)) {
+            if ((uint8_t)sub_14390e260(*(uint32_u *)(v5 + 40)) == 0) {
                 if ((uint8_t)sub_142064eb0(*(uint64_u *)(v5 + 8)) != 0) goto continue_b5;
             }
             local_68 = v2;
@@ -73,23 +73,22 @@ void sub_140cdd720(float a1)
     v15 = 0;
     v16 = v11;
     do {
-        v17 = *(uint32_u *)&g_1490959d8;
-        *(uint32_u *)&g_1490959d8 = v17 + 1;
+        v17 = atomic_add32((uint64_t)&g_1490959d8, 1);
         if (v17 >= v12) {
-            *(uint32_u *)&g_1490959d8 = *(uint32_u *)&g_1490959d8 - 1;
+            v18 = atomic_add32((uint64_t)&g_1490959d8, 0xffffffff);
         } else {
-            v18 = v13 + v14;
-            v19 = (void *)((uint64_t)v17 * 88 + *(uint64_u *)&g_1490959d0);
-            if (v18 != v19) {
-                sub_1450bc1b0(v19, *(uint64_u *)(v18 + 8));
+            v19 = v13 + v14;
+            v20 = (void *)((uint64_t)v17 * 88 + *(uint64_u *)&g_1490959d0);
+            if (v19 != v20) {
+                sub_1450bc1b0(v20, *(uint64_u *)(v19 + 8));
                 v13 = *(ptr_u *)&g_1490959c0;
                 v16 = *(uint32_u *)&g_1490959c8;
                 v12 = *(uint32_u *)&g_1490959dc;
             }
-            *(uint16_u *)(v19 + 80) = *(uint16_u *)(v18 + 80);
-            v20 = *(v256_u *)(v18 + 16);
-            *(v256_u *)(v19 + 48) = *(v256_u *)(v18 + 48);
-            *(v256_u *)(v19 + 16) = v20;
+            *(uint16_u *)(v20 + 80) = *(uint16_u *)(v19 + 80);
+            v21 = *(v256_u *)(v19 + 16);
+            *(v256_u *)(v20 + 48) = *(v256_u *)(v19 + 48);
+            *(v256_u *)(v20 + 16) = v21;
         }
         v15 = v15 + 1;
         v14 = v14 + 88;

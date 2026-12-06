@@ -43,7 +43,7 @@ int8_t class_1466109d0::vf4(struct s_14004dc20_0 *a2)
     if (v4 == 0x1ffff) {
         return 0;
     }
-    v5 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
+    v5 = *(ptr_u *)&g_14abb6918;
     v6 = v4 & 0x1ffff;
     v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
     if ((~v7 & v5->f0x30_32) != 0) {
@@ -54,9 +54,9 @@ int8_t class_1466109d0::vf4(struct s_14004dc20_0 *a2)
     }
     v8 = (void *)v5->f0x0_64;
     if (v8 != NULL) {
-        v9 = ((char *)(v8)) + v6 * v5->f0x8_32;
+        v9 = v8 + v6 * v5->f0x8_32;
         v10 = (struct s_1405cd7e0_0 *)sub_145234a80(v1, 1, 1);
-        v11 = (struct s_1405cd7e0_0 *)sub_145234a80(((struct s_1400016d0_33 *)(v9)), 1, 1);
+        v11 = (struct s_1405cd7e0_0 *)sub_145234a80(v9, 1, 1);
         if (v10 != NULL && v11 != NULL) {
             sub_1405cd7e0(v10, local_24, &local_28);
             sub_1405cd7e0(v11, local_2c, &local_30);

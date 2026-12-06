@@ -7,7 +7,7 @@
 #include "unsorted/1409934b0.h"
 #include "unsorted/144d9a260.h"
 
-uint64_t sub_140f18530(struct s_140f18530_0 *a1)
+void sub_140f18530(struct s_140f18530_0 *a1)
 {
     struct s_140f18530_32 *v1;
     struct s_140f18530_33 *v2;
@@ -17,19 +17,17 @@ uint64_t sub_140f18530(struct s_140f18530_0 *a1)
 
     v1 = (struct s_140f18530_32 *)a1->f0x8_64;
     if ((a1->f0x0_64 | (uint64_t)v1) == 0) {
-        return (uint64_t)v1;
+        return;
     }
     a1->f0x0_64 = 0;
     if (v1 != NULL) {
         v2 = (struct s_140f18530_33 *)v1->f0x18_64;
-        v3 = v1->f0x10_32;
-        v1->f0x10_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
         if (v2 != NULL) {
-            v4 = v2->f0x10_32;
-            v2->f0x10_32 = v4 - 1;
+            v4 = atomic_add32((uint64_t)&v2->f0x10_32, 0xffffffff);
             if (v4 == 1) {
                 VCALL(v2, 0)(v2, 1);
             }
@@ -55,7 +53,7 @@ uint64_t sub_140f18530(struct s_140f18530_0 *a1)
     }
     a1->f0xc8_64 = (uint64_t)v6;
     a1->f0xc0_32 = 4;
-    return (uint64_t)a1;
+    return;
 }
 
 void sub_140f18640(void *a1)

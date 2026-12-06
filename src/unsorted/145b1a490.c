@@ -25,8 +25,7 @@ void sub_145b1a490(void *a1)
         v4 = v2;
         for (;;) {
             if (v4 != 0) goto continue_145b1a4da;
-            v5 = *(uint32_u *)&g_14a9246f0;
-            *(uint32_u *)&g_14a9246f0 = v5 == 0 ? v3 : v5;
+            v5 = atomic_cas32((uint64_t)&g_14a9246f0, 0, v3);
             if (-v5 == 0) {
                 sub_145b1a500(a1);
                 *(uint8_t *)&g_14a924820 = 1;

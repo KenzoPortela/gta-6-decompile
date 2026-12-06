@@ -51,7 +51,7 @@ extern "C" {
 #define s_1436eec30_33 s_140002320_36
 #define s_1436eec30_36 s_1436b3be0_35
 #define s_1436eec30_37 s_14000b5b0_33
-#define s_1436eec30_38 s_14006bd80_33
+#define s_1436eec30_38 s_140036d30_32
 #define s_1436eee40_33 s_140001440_32
 #define s_1436eee40_34 s_1400f9c40_32
 #define s_1436eee40_35 s_1400f9c40_32
@@ -189,7 +189,7 @@ struct s_1400016d0_33;
 extern const uint8_t g_146172ea8[];
 
 int8_t class_1464b1d60__vf158(uint64_t a1, uint32_t a2);
-uint64_t sub_1436ef6d0(void *a1, struct s_1436ef6d0_1 *a2);
+void sub_1436ef6d0(void *a1, struct s_1436ef6d0_1 *a2);
 int32_t sub_1436ef710(struct class_1464b1d60 *a1, void *a2);
 uint64_t sub_1436ef9b0(struct s_1436efa10_1 *a1, void *a2);
 uint64_t sub_1436efa10(void *a1, struct s_1436efa10_1 *a2);

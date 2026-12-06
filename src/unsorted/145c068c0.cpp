@@ -14,16 +14,16 @@ void class_1463def08::sub_145c068c0()
     struct s_145c068c0_32 *v1;
     uint16_t v2;
 
-    v1 = (struct s_145c068c0_32 *)sub_141adcc20(((void *)("rtdirectionalshadows")), 0);
+    v1 = (struct s_145c068c0_32 *)sub_141adcc20("rtdirectionalshadows", 0);
     this->f0x240_64 = (uint64_t)v1;
     v2 = v1->f0xcf8_16;
-    this->f0x308_8 = (uint8_t)sub_144f28cd0(((void *)(v1->f0xc80_64)), v2, 0x565e4934);
-    this->f0x309_8 = (uint8_t)sub_144f28cd0(((void *)(v1->f0xc80_64)), v2, 0x290dcf0d);
-    this->f0x30a_8 = (uint8_t)sub_144f28cd0(((void *)(v1->f0xc80_64)), v2, 0xc76acf8);
-    this->f0x30b_8 = (uint8_t)sub_144f28cd0(((void *)(v1->f0xc80_64)), v2, 0xd11b69b5);
-    this->f0x30d_8 = (uint8_t)sub_144f28cd0(((void *)(v1->f0xc80_64)), v2, 0xe26cf3e4);
-    this->f0x30c_8 = (uint8_t)sub_144f28cd0(((void *)(v1->f0xc80_64)), v2, 0xb459c324);
-    this->f0x32e_16 = (uint16_t)sub_1408e8930(0xde3642c6, 1);
+    this->f0x308_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0x565e4934);
+    this->f0x309_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0x290dcf0d);
+    this->f0x30a_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0xc76acf8);
+    this->f0x30b_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0xd11b69b5);
+    this->f0x30d_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0xe26cf3e4);
+    this->f0x30c_8 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0xb459c324);
+    this->f0x32e_16 = (uint16_t)sub_1408e8930(0xde3642c6, 1, 36);
     this->f0x330_16 = (uint16_t)sub_1408e8930(0xa113e4f1, 1);
     this->f0x332_16 = (uint16_t)sub_1408e8930(0x523e96c4, 1);
     this->f0x334_16 = (uint16_t)sub_1408e8930(0xdb9e9a6f, 1);
@@ -49,10 +49,10 @@ void class_1463def08::sub_145c068c0()
     this->f0x316_16 = (uint16_t)sub_1408e8930(0x84dc94b9, 0);
     this->f0x322_16 = (uint16_t)sub_1408e8930(0x5414ef43, 0);
     if (this->f0x3b0_32 <= 4095) {
-        sub_145c06bb0(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 944)), 4096);
+        sub_145c06bb0((void *)this + 944, 4096);
     }
     if (this->f0x3c0_32 > 8191) {
         return;
     }
-    sub_145b28450(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 960)), 8192); return;
+    sub_145b28450((void *)this + 960, 8192); return;
 }

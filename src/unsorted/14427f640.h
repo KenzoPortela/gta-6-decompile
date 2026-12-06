@@ -68,8 +68,8 @@ void sub_144280780(struct class_1465be8f0 *a1, struct class_1462e6510 *a2, void 
 void sub_144280fe0(struct class_1465be8f0 *a1, struct class_1462e6510 *a2, void *a3, void *a4);
 void sub_1442810f0(struct class_1465be8f0 *a1);
 void sub_144281140(struct class_1465be8f0 *a1, struct class_1462e6510 *a2, void *a3, void *a4);
-uint128_t sub_144281510(void *a1, int32_t a2);
-uint128_t sub_1442815a0(void *a1, int32_t a2);
+void sub_144281510(void *a1, int32_t a2);
+void sub_1442815a0(void *a1, int32_t a2);
 void sub_144281720(struct class_1465be8f0 *a1);
 
 #ifdef __cplusplus

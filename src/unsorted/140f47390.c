@@ -12,7 +12,7 @@ struct s_140f47390_0 *sub_140f47390(struct s_140f47390_0 *a1, void *a2)
     if (v1 != v2) {
         *(uint64_u *)a2 = 0;
         a1->f0xe0_64 = (uint64_t)v2;
-        if (__builtin_expect(!!(v1 != NULL), 0)) {
+        if (v1 != NULL) {
             return v1->vt->vf0(v1, 1, v2);
         }
     }

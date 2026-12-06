@@ -39,7 +39,8 @@ void sub_143ad6280(struct s_140be28f0_1 *a1, uint128_t a2, uint64_t a3)
 float sub_143ad6390(float a1, void *a2, uint128_t a3, uint8_t a4)
 {
     uint128_t v1, v2, v3;
-    float v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14;
+    float v4, v5, v6, v8, v9, v10, v11, v12, v13, v14, v15, v16;
+    bool v7;
 
     if (1.1920929e-7f > as_f32((uint32_t)a3)) {
         return 0.0f;
@@ -49,32 +50,34 @@ float sub_143ad6390(float a1, void *a2, uint128_t a3, uint8_t a4)
     v3 = v_fadd32x4(v_shuffle32x4(v2, v2, 0, 2, 4, 6), v_shuffle32x4(v2, v2, 1, 3, 5, 7));
     v4 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7)));
     v5 = as_f32(rsqrtss(as_u32(v4)));
+    v6 = f32_fma(f32_fma(v5 * v5 * v4, -0.5f, 0.5f), v5, v5) * v4;
+    v7 = 1.1754944e-38f <= v4;
     if (a4 != 0) {
-        v6 = 3.2f;
+        v8 = 3.2f;
     } else {
-        v6 = 1.5f;
+        v8 = 1.5f;
     }
-    v7 = f32_max_x86(as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v4) & as_u32(f32_fma(f32_fma(v5 * v5 * v4, -0.5f, 0.5f), v5, v5) * v4)), v6);
-    v8 = f32_max_x86(4.0f, v7 + 1.0f);
-    v9 = v8;
+    v9 = f32_max_x86(as_f32((uint32_t)-(int32_t)v7 & as_u32(v6)), v8);
+    v10 = f32_max_x86(4.0f, v9 + 1.0f);
+    v11 = v10;
     if (-0.2f > a1) {
-        v10 = a1 + 0.6f;
-        if (v10 != 0.0f) {
-            v11 = v10 * 2.4999998f;
-            v12 = as_f32((uint32_t)~(int32_t)-(int32_t)(v11 < 0.0f) & as_u32(f32_min_x86(1.0f, v11)));
+        v12 = a1 + 0.6f;
+        if (v12 != 0.0f) {
+            v13 = v12 * 2.4999998f;
+            v14 = as_f32((uint32_t)~(int32_t)-(int32_t)(v13 < 0.0f) & as_u32(f32_min_x86(1.0f, v13)));
         } else {
-            v12 = 0.0f;
+            v14 = 0.0f;
         }
-        v13 = f32_max_x86(0.0f, v12);
+        v15 = f32_max_x86(0.0f, v14);
     } else {
         if (!(0.2f > a1)) {
-            v14 = f32_fma(a1, 2.0f, -0.6f);
-            v9 = as_f32((uint32_t)a3);
-            v13 = as_f32((uint32_t)~(int32_t)-(int32_t)(v14 < 0.0f) & as_u32(f32_min_x86(1.0f, v14)));
+            v16 = f32_fma(a1, 2.0f, -0.6f);
+            v11 = as_f32((uint32_t)a3);
+            v15 = as_f32((uint32_t)~(int32_t)-(int32_t)(v16 < 0.0f) & as_u32(f32_min_x86(1.0f, v16)));
         } else {
-            v13 = 1.0f;
+            v15 = 1.0f;
         }
-        v7 = v8;
+        v9 = v10;
     }
-    return f32_fma(v13, v9 - v7, v7);
+    return f32_fma(v15, v11 - v9, v9);
 }

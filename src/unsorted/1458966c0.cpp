@@ -32,7 +32,7 @@ void sub_1458966c0(struct class_1463d6530 *a1, uint8_t a2, uint8_t a3)
     v2 = v1->f0x9c_32;
     v3 = (struct s_1458966c0_33 *)sub_1450f21c0(v2);
     if (v3 != NULL) {
-        if ((uint8_t)sub_144ead4e0(v3->f0x8_64, ((void *)(v3->f0x28_64))) != 0) {
+        if ((uint8_t)sub_144ead4e0(v3->f0x8_64, v3->f0x28_64) != 0) {
             return;
         }
     }
@@ -46,7 +46,7 @@ void sub_1458966c0(struct class_1463d6530 *a1, uint8_t a2, uint8_t a3)
             v4->vt->vf0(v4, 1); return;
         }
         ((struct class_146209880 *)((struct class_146209880 *)v5))->ctor();
-        v5->vt = ((struct class_146714550_vtbl *)((void *)&g_146714550));
+        v5->vt = (void *)&g_146714550;
         v5->f0x10_32 = 344;
         v5->f0xa0_16 = 0;
         v5->f0xa8_64 = (uint64_t)v4;

@@ -17,7 +17,7 @@ int8_t class_146613310::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = sub_144e6ea40(v1->f0x9c_32);
         if (v2 != 0) {
-            v3 = sub_1401ff510(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v2))))), 0x4b2c17ec);
+            v3 = sub_1401ff510(sub_144e6e9f0(v2), 0x4b2c17ec);
             if (as_f32((uint32_t)v3) >= 1.0f) {
                 return 1;
             }

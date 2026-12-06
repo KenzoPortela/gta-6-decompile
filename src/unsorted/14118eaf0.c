@@ -42,25 +42,24 @@ int8_t sub_14118eba0(uint32_t a1, void *a2, void *a3)
 {
     uint128_t xmm1;
     uint128_t v1;
-    uint64_t v2, v3;
-    uint8_t v4;
+    uint64_t v2, v3, v4;
     bool v5;
 
     if (a1 != 0) {
         v1 = *(uint128_t *)a3;
         v2 = a1;
-        v3 = 0;
-        v4 = v2;
+        v3 = (v2 << 3) - 8;
+        v4 = 0;
         for (;;) {
-            v5 = (~v_sext32to64x2((uint64_t)v_eq32x4((uint128_t)*(uint64_u *)(a2 + v3), v1)) & v_eq32x4(xmm1, xmm1) & u128(0x8000000000000000, 0x8000000000000000)) == 0;
-            v4 = v5;
+            v5 = (~v_sext32to64x2((uint64_t)v_eq32x4((uint128_t)*(uint64_u *)(a2 + v4), v1)) & v_eq32x4(xmm1, xmm1) & u128(0x8000000000000000, 0x8000000000000000)) == 0;
+            v2 = (v2 & 0xffffffffffffff00) | (uint8_t)v5;
             if (v5) {
-                return v4;
+                return v2;
             }
-            if ((v2 << 3) - 8 == v3) {
-                return v4;
+            if (v3 == v4) {
+                return v2;
             }
-            v3 = v3 + 8;
+            v4 = v4 + 8;
         }
     }
     return 0;

@@ -7,30 +7,31 @@
 
 int8_t sub_1455b1100(struct s_1455b1100_0 *a1)
 {
-    uint32_t v1, v3;
-    uint64_t v2, v4;
-    uint8_t v5;
+    uint32_t v1, v4;
+    uint64_t v2, v3, v5;
+    uint8_t v6;
 
     v1 = a1->f0x4b4_32;
     if (v1 != 0) {
-        v2 = 0;
+        v2 = (uint64_t)v1 << 2;
+        v3 = 0;
         for (;;) {
-            v3 = *(uint32_u *)((void *)a1 + v2 + 1208);
-            if (v3 >= 0x10000) {
-                v4 = sub_14517ef70(*(uint64_u *)(*(uint64_u *)&g_14a95dee0 + 0x20bb0), v3);
-                if (v4 != 0) {
-                    v5 = 1;
+            v4 = *(uint32_u *)((void *)a1 + v3 + 1208);
+            if (v4 >= 0x10000) {
+                v5 = sub_14517ef70(*(uint64_u *)(*(uint64_u *)&g_14a95dee0 + 0x20bb0), v4);
+                if (v5 != 0) {
+                    v6 = 1;
                     break;
                 }
             }
-            v2 = v2 + 4;
-            if ((uint64_t)v1 << 2 == v2) {
-                v5 = 0;
+            v3 = v3 + 4;
+            if (v2 == v3) {
+                v6 = 0;
                 break;
             }
         }
     } else {
-        v5 = 0;
+        v6 = 0;
     }
-    return v5;
+    return v6;
 }

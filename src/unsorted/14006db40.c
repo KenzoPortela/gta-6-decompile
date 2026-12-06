@@ -4,7 +4,7 @@
 #include "unsorted/140003fc0.h"
 #include "unsorted/14006d810.h"
 
-struct s_14006db40_1 *sub_14006db40(struct s_14006db40_0 *a1, struct s_14006db40_1 *a2)
+void sub_14006db40(struct s_14006db40_0 *a1, struct s_14006db40_1 *a2)
 {
     void *v1, *v6;
     uint64_t v2, v3, v4, v5, v7;
@@ -12,7 +12,7 @@ struct s_14006db40_1 *sub_14006db40(struct s_14006db40_0 *a1, struct s_14006db40
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32 - 1;
     v3 = v2 * 120 + (uint64_t)v1;
-    if (__builtin_expect(!!(v3 != (uint64_t)a2), 0)) {
+    if (v3 != (uint64_t)a2) {
         a2->f0x0_8 = *(uint8_t *)v3;
         v4 = a2->f0x68_64;
         if (v4 != 0) {
@@ -35,5 +35,5 @@ struct s_14006db40_1 *sub_14006db40(struct s_14006db40_0 *a1, struct s_14006db40
     if (v7 != 0) {
         ((fn_t)v7)(((uint64_t)v6 + 23) & 0xfffffffffffffff0);
     }
-    return a2;
+    return;
 }

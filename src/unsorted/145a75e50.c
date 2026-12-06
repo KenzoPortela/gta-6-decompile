@@ -21,8 +21,9 @@ int8_t sub_145a75e50(void)
 void sub_145a75e60(void)
 {
     uint64_t v1;
-    struct class_146195790 *v2;
-    struct class_146194cc0 *v3;
+    uint8_t v2;
+    struct class_146195790 *v3;
+    struct class_146194cc0 *v4;
     uint32_t local_18;
     uint32_t local_14;
 
@@ -32,13 +33,14 @@ void sub_145a75e60(void)
         sub_14195fac0(&local_18);
         sub_1403df4b0(&local_14, local_18);
         v1 = sub_145a75f30(local_14);
-        *(uint8_t *)&g_1498cc17c = (*(uint8_t *)&g_1498cc17c & 0xf7) | ((uint8_t)v1 << 3);
+        v2 = (*(uint8_t *)&g_1498cc17c & 0xf7) | ((uint8_t)v1 << 3);
+        *(uint8_t *)&g_1498cc17c = v2;
         *(uint64_u *)&g_1498cc100 = 0;
-        sub_145a75f00();
-        v2 = *(ptr_u *)&g_14aad3ce0;
+        sub_145a75f00(v2);
+        v3 = *(ptr_u *)&g_14aad3ce0;
         *(ptr_u *)&g_1498cc0f8 = (void *)&g_1498cc0f0;
-        v3 = (struct class_146194cc0 *)v2->f0x8_64;
-        v3->vt->vf27(v3, &g_1498cc0f8);
+        v4 = (struct class_146194cc0 *)v3->f0x8_64;
+        v4->vt->vf27(v4, &g_1498cc0f8);
     }
     return;
 }

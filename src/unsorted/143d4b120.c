@@ -16,13 +16,13 @@
 int8_t sub_143d4b120(struct s_143d4b120_0 *a1, struct s_144eb6c10_0 *a2)
 {
     struct s_143d4b120_32 *v1, *v5;
-    uint8_t v2, v6;
+    uint8_t v2, v6, v18;
     uint64_t v3, v12;
     void *v4, *v11;
     uint128_t v7;
     int32_t v8;
     struct s_143d4b120_33 *v9;
-    uint32_t v10, v16, v18;
+    uint32_t v10, v16, v19;
     struct s_143d4b120_35 *v13;
     struct s_143d4b120_34 *v14;
     uint16_t v15;
@@ -79,8 +79,9 @@ int8_t sub_143d4b120(struct s_143d4b120_0 *a1, struct s_144eb6c10_0 *a2)
                             } else {
                                 v15 = v14->f0x8_16;
                                 v16 = v10 >> 16;
-                                v17 = v14->f0x48_16 != 0;
-                                if (v16 >= v15 || ((v15 != 0) | v17) == 0) {
+                                v17 = v15 != 0;
+                                v18 = v14->f0x48_16 != 0;
+                                if (v16 >= v15 || (v17 | v18) == 0) {
                                     v13 = NULL;
                                 } else {
                                     v13 = (struct s_143d4b120_35 *)((uint64_t)v16 * 52 + v14->f0x0_64);
@@ -89,11 +90,11 @@ int8_t sub_143d4b120(struct s_143d4b120_0 *a1, struct s_144eb6c10_0 *a2)
                         }
                         if (sub_144eb5520(v11, v13, v9) == 0) {
                             if (v13 == NULL) {
-                                v18 = 0xffffffff;
+                                v19 = 0xffffffff;
                             } else {
-                                v18 = *(uint32_u *)(*(uint64_u *)(*(uint64_u *)(v11 + ((uint64_t)v13->f0x14_16 << 3) + 3120) + 16) + ((uint64_t)(uint32_t)(int16_t)v13->f0x26_16 << 5) + 4);
+                                v19 = *(uint32_u *)(*(uint64_u *)(*(uint64_u *)(v11 + ((uint64_t)v13->f0x14_16 << 3) + 3120) + 16) + ((uint64_t)(uint32_t)(int16_t)v13->f0x26_16 << 5) + 4);
                             }
-                            v1->f0x2c_32 = v18;
+                            v1->f0x2c_32 = v19;
                         }
                         v1->f0x20_32 = 2;
                         sub_14126cf30(v1);

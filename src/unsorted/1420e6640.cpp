@@ -37,9 +37,9 @@ int32_t class_14660da90::vf4(struct s_14004dc20_0 *a2)
             if (0.0f > v4) {
                 return v5;
             }
-            local_58 = *(uint128_t *)(((char *)(v3)) + 112);
+            local_58 = *(uint128_t *)(v3 + 112);
             sub_144dc3790(&local_58, &local_38);
-            local_68 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+            local_68 = *(uint128_t *)((void *)v1 + 112);
             sub_144dc3790(&local_68, &local_48);
             v6 = v_fsub32x4(local_48, local_38);
             v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);

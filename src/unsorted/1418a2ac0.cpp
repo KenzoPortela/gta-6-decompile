@@ -11,6 +11,6 @@
 struct class_146699020 *class_146699020::ctor_2(struct class_146696f80 *a2, struct s_140034e90_1 *a3)
 {
     ((struct class_146699e40 *)((struct class_146699e40 *)this))->ctor(a2, a3);
-    this->vt = ((struct class_146699020_vtbl *)((void *)&g_146699020));
+    this->vt = (void *)&g_146699020;
     return this;
 }

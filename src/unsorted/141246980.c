@@ -182,7 +182,7 @@ int32_t sub_141246c00(struct s_141246c00_0 *a1)
     }
     switch ((uint64_t)v2) {
     case 0: case 2: case 3: case 7: case 8:
-        v3 = sub_144dd09f0(v1->f0x9c_32);
+        v3 = sub_144dd09f0(v1->f0x9c_32, 156);
         v4 = a1->f0x8_32;
         if ((uint8_t)v3 == 0) {
             return sub_1449e46e0(v4);
@@ -193,11 +193,11 @@ int32_t sub_141246c00(struct s_141246c00_0 *a1)
     case 4:
         break;
     case 5: case 6:
-        return sub_1449e47e0(a1->f0x8_32);
+        return sub_1449e47e0(a1->f0x8_32, 156);
     case 9: case 10: case 11:
-        return sub_1449e4700(a1->f0x8_32);
+        return sub_1449e4700(a1->f0x8_32, 156);
     case 12: case 13: case 14:
-        return sub_1449e4800(a1->f0x8_32);
+        return sub_1449e4800(a1->f0x8_32, 156);
     default:
         __unreachable();
     }

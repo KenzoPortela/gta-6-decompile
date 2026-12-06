@@ -21,8 +21,11 @@ void sub_14036a5a0(struct s_144ede720_0 *a1, struct s_14036a5a0_1 *a2, uint32_t 
     return;
 }
 
-void sub_14036a5e0(struct s_14036a5e0_0 *a1, uint32_t a2)
+int32_t sub_14036a5e0(struct s_14036a5e0_0 *a1, uint32_t a2)
 {
-    a1->f0xc5_8 = (uint8_t)sub_145122740(a2);
-    return;
+    uint64_t v1;
+
+    v1 = sub_145122740(a2);
+    a1->f0xc5_8 = v1;
+    return v1;
 }

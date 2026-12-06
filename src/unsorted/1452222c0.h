@@ -40,13 +40,13 @@ struct s_145222670_1;
 struct s_140003c30_33;
 
 void sub_1452222c0(void *a1, struct s_1452222c0_1 *a2);
-uint128_t sub_145222620(void *a1, uint32_t a2, uint32_t a3);
+void sub_145222620(void *a1, uint32_t a2, uint32_t a3);
 void sub_145222670(void *a1, struct s_145222670_1 *a2);
 int32_t sub_145222a70(uint32_t a1, uint32_t a2);
 int8_t sub_145222a80(uint32_t a1, uint32_t a2);
 int8_t sub_145222a90(void *a1, struct s_145222a90_1 *a2);
 int8_t sub_145222ae0(void *a1, void *a2, void *a3);
-uint64_t sub_145222b10(void *a1, uint32_t a2, float a3, float a4, uint64_t a5, uint64_t a6);
+void sub_145222b10(void *a1, uint32_t a2, float a3, float a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

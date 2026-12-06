@@ -13,28 +13,28 @@
 struct class_1465cab00 *class_1465cab00::vf3(uint32_t a2)
 {
     struct s_141979b40_32 *v1;
-    uint32_t v2, v3, v4;
-    uint64_t v5, v6, v7;
-    bool v8;
+    uint32_t v2, v3, v4, v6, v8;
+    uint64_t v5, v7, v9;
+    bool v10;
 
     this->ctor();
     if (a2 == 0) {
         return this;
     }
-    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_149feefc0));
+    v1 = *(ptr_u *)&g_149feefc0;
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
     v4 = v3 < 0xfffe0000 ? v3 + 0x20000 : (v2 & 0x1ffff) | 0x20000;
     v5 = v1->f0x20_64;
-    v1->f0x10_32 = v1->f0x10_32 - 1;
-    v6 = v4 & 0x1ffff;
+    v6 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+    v7 = v4 & 0x1ffff;
+    v8 = v4 & 0xfffe0000;
     for (;;) {
-        *(uint32_u *)(v1->f0x28_64 + (v6 << 2)) = ((uint32_t)v5 & 0x1ffff) | (v4 & 0xfffe0000);
-        v7 = v1->f0x20_64;
-        v8 = v5 == v7;
-        v1->f0x20_64 = v8 ? ((v5 & 0xffffffff00000000) | v6) + 0x100000000 : v7;
-        if (v5 != v7) {
-            v5 = v8 ? v5 : v7;
+        *(uint32_u *)(v1->f0x28_64 + (v7 << 2)) = ((uint32_t)v5 & 0x1ffff) | v8;
+        v9 = atomic_cas64((uint64_t)&v1->f0x20_64, v5, ((v5 & 0xffffffff00000000) | v7) + 0x100000000);
+        v10 = v5 == v9;
+        if (v5 != v9) {
+            v5 = v10 ? v5 : v9;
         } else {
             break;
         }
@@ -50,13 +50,13 @@ void class_1465cab00::ctor()
     struct s_141979c20_32 *v1;
     uint64_t v2;
 
-    this->vt = ((struct class_1465cab00_vtbl *)((void *)&g_1465cab00));
-    v1 = (struct s_141979c20_32 *)sub_144ecff10(((struct s_140051d40_34 *)(this->f0x8_64)));
+    this->vt = (void *)&g_1465cab00;
+    v1 = (struct s_141979c20_32 *)sub_144ecff10(this->f0x8_64);
     if (v1 != NULL) {
-        v2 = ((uint64_t)(sub_14074f4f0(v1->f0x9c_32)));
+        v2 = sub_14074f4f0(v1->f0x9c_32);
         if (v2 != 0) {
-            sub_1409c72e0(((void *)(v2)));
+            sub_1409c72e0(v2);
         }
     }
-    sub_141979c70(((char *)((void *)this)) + 32); return;
+    sub_141979c70((void *)this + 32); return;
 }

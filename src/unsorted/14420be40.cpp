@@ -38,13 +38,13 @@
 
 struct class_1465b5f10 *class_1465b5f10::deleting_dtor(uint32_t a2)
 {
-    uint64_t v1, v2, v3, v6, v7, v8, v11, v14, v15;
+    uint64_t v1, v2, v3, v6, v7, v8, v11, v15, v17;
     struct s_14420be40_32 *v4;
-    uint32_t v5, v10, v12, v13;
+    uint32_t v5, v10, v12, v13, v14, v16;
     struct s_14420be40_33 *v9;
-    bool v16;
+    bool v18;
 
-    this->vt = ((struct class_1465b5f10_vtbl *)((void *)&g_1465b5f10));
+    this->vt = (void *)&g_1465b5f10;
     ((struct class_1465bd530 *)((struct class_1465bd530 *)((uint64_t)this + 0x4820)))->dtor();
     this->f0x47d0_64 = (uint64_t)&g_1465bc2c0;
     this->f0x47dc_32 = 0;
@@ -76,8 +76,7 @@ struct class_1465b5f10 *class_1465b5f10::deleting_dtor(uint32_t a2)
     this->f0x4670_64 = (uint64_t)&g_1465c0eb0;
     v4 = (struct s_14420be40_32 *)this->f0x4678_64;
     if (v4 != NULL) {
-        v5 = v4->f0x10_32;
-        v4->f0x10_32 = v5 - 1;
+        v5 = atomic_add32((uint64_t)&v4->f0x10_32, 0xffffffff);
         if (v5 == 1) {
             VCALL(v4, 0)(v4, 1);
         }
@@ -128,20 +127,20 @@ struct class_1465b5f10 *class_1465b5f10::deleting_dtor(uint32_t a2)
     if (a2 == 0) {
         return this;
     }
-    v9 = ((struct class_146628a10 *)(*(ptr_u *)&g_149a631f0));
+    v9 = *(ptr_u *)&g_149a631f0;
     v10 = ((uint64_t)this - v9->f0x0_64) / v9->f0x8_32;
     v11 = v9->f0x20_64;
     v12 = ((*(uint32_u *)(v9->f0x28_64 + ((uint64_t)v10 << 2)) & 0x7f000000) | v10) + 0x1000000;
     v13 = (v12 & 0x7f000000) != 0 ? v12 : (v10 & 0xffffff) | 0x1000000;
-    v9->f0x10_32 = v9->f0x10_32 - 1;
-    v14 = v13 & 0xffffff;
+    v14 = atomic_add32((uint64_t)&v9->f0x10_32, 0xffffffff);
+    v15 = v13 & 0xffffff;
+    v16 = v13 & 0x7f000000;
     for (;;) {
-        *(uint32_u *)(v9->f0x28_64 + (v14 << 2)) = ((uint32_t)v11 & 0xffffff) | (v13 & 0x7f000000);
-        v15 = v9->f0x20_64;
-        v16 = v11 == v15;
-        v9->f0x20_64 = v16 ? ((v11 & 0xffffffff00000000) | v14) + 0x100000000 : v15;
-        if (v11 != v15) {
-            v11 = v16 ? v11 : v15;
+        *(uint32_u *)(v9->f0x28_64 + (v15 << 2)) = ((uint32_t)v11 & 0xffffff) | v16;
+        v17 = atomic_cas64((uint64_t)&v9->f0x20_64, v11, ((v11 & 0xffffffff00000000) | v15) + 0x100000000);
+        v18 = v11 == v17;
+        if (v11 != v17) {
+            v11 = v18 ? v11 : v17;
         } else {
             break;
         }

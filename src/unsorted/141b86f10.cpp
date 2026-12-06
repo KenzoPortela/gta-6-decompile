@@ -23,22 +23,22 @@ int32_t class_146483080::vf4(struct s_14002dec0_36 *a2)
         v3 = 0;
         return (v3 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v3 == this->f0x10_32);
     }
-    if ((uint8_t)VCALL(v2, 0)(v2, 0x64156488)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 0))(v2, 0x64156488)   == 0) {
         v4 = (struct s_141b86f10_33 *)v1->f0x10_64;
         if (v4 == NULL) {
             v3 = 0;
             return (v3 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v3 == this->f0x10_32);
         }
-        if ((uint8_t)VCALL(v4, 0)(v4, 0x299c2d7b)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 0))(v4, 0x299c2d7b)   == 0) {
             v3 = 0;
             return (v3 & 0xffffffffffffff00) | (uint8_t)((uint32_t)v3 == this->f0x10_32);
         }
-        v5 = ((uint64_t)(sub_145881fc0(v4)));
+        v5 = sub_145881fc0(v4);
         v6 = *(ptr_u *)v5;
         if (v6 == NULL) {
             v7 = (void *)(v5 + 8);
         } else {
-            v7 = ((char *)(v6)) + 72;
+            v7 = v6 + 72;
         }
     } else {
         v8 = sub_1405b6560(v2->f0xd4_32, v2->f0xd8_64);

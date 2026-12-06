@@ -30,7 +30,7 @@ struct class_14626b050;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
-int32_t sub_141287e10(void);
+void sub_141287e10(void);
 
 #ifdef __cplusplus
 }

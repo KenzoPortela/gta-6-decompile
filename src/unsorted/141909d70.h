@@ -60,7 +60,7 @@ extern uint8_t g_1476499a0[];
 extern uint16_t g_1476499a2;
 extern uint64_t g_1476499a8;
 
-uint64_t sub_141909d70(struct class_1461fd2b0 *a1, uint32_t a2);
+void sub_141909d70(struct class_1461fd2b0 *a1, uint32_t a2);
 void sub_141909ec0(struct s_141909ec0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

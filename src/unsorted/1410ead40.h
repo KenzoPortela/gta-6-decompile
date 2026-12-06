@@ -32,7 +32,7 @@ extern uint16_t g_147bdd3a0;
 struct s_1410eae20_0 *sub_1410ead40(struct s_1410ead40_0 *a1, uint64_t a2, struct s_14089b8f0_1 *a3);
 struct s_1410eae20_0 *sub_1410eae20(struct s_1410eae20_0 *a1);
 void sub_1410eae90(struct s_1410eae90_0 *a1);
-int32_t sub_1410eaf80(struct s_1410eaf80_0 *a1);
+void sub_1410eaf80(struct s_1410eaf80_0 *a1);
 void sub_1410eaf90(struct s_1410eaf90_0 *a1, uint64_t a2, struct s_1410eaf90_2 *a3, struct s_14089b8f0_1 *a4);
 int32_t sub_1410eaff0(uint32_t a1);
 

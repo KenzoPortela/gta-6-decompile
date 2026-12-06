@@ -18,11 +18,11 @@ int8_t sub_143df7050(struct s_14098a570_0 *a1)
     return v1;
 }
 
-void sub_143df7070(struct s_143df7070_0 *a1)
+int8_t sub_143df7070(struct s_143df7070_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_143df7050(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v1;
-    return;
+    return v1;
 }

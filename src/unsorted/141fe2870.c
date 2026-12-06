@@ -35,7 +35,7 @@ int8_t sub_141fe2870(void *a1, struct s_141fe2870_1 *a2)
     v4 = v3->f0x8_32;
     VCALL(v1, 4)(v1, &local_d8);
     v5 = local_d8;
-    if ((uint8_t)VCALL(v1, 0)(v1, 0x55c9b570)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0x55c9b570)   != 0) {
         v6 = v1->f0x30_32;
         v7 = v_shuffle32x4(v6, v6, 0, 0, 0, 0);
         v8 = v_shuffle64x2(*(uint128_t *)((void *)v1 + 16), *(uint128_u *)&v1->f0x20_32, 0, 2);
@@ -46,13 +46,13 @@ int8_t sub_141fe2870(void *a1, struct s_141fe2870_1 *a2)
         v9 = 0.0f;
         v10 = 0;
     }
-    if ((uint8_t)VCALL(v1, 0)(v1, 0x38da06a2)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0x38da06a2)   != 0) {
         v9 = v1->f0x20_f32;
     }
-    if ((uint8_t)VCALL(v1, 0)(v1, 0x34a2a028)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0x34a2a028)   != 0) {
         v9 = v1->f0x30_f32;
     }
-    if ((uint8_t)VCALL(v1, 0)(v1, 0xc31e8875)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0xc31e8875)   != 0) {
         v11 = *(uint128_t *)&v1->f0x20_32;
         v12 = v1->f0x30_f32;
         v13 = v1->f0x34_f32;

@@ -7,12 +7,12 @@
 #include "unsorted/14404a430.h"
 #include "unsorted/144f3fde0.h"
 
-void class_146504820::vf3(uint64_t a2, struct s_1400016d0_33 *a3)
+uint64_t class_146504820::vf3(uint64_t a2, struct s_1400016d0_33 *a3)
 {
-    sub_140f21960(a2, ((struct s_14404a430_0 *)(((char *)((void *)this)) + 16)), a3); return;
+    return sub_140f21960(a2, (void *)this + 16, a3);
 }
 
-void sub_140f21960(uint64_t a1, struct s_14404a430_0 *a2, struct s_140f21960_2 *a3)
+uint64_t sub_140f21960(uint64_t a1, struct s_14404a430_0 *a2, struct s_140f21960_2 *a3)
 {
     struct s_140f21960_32 *v1;
     uint64_t v2;
@@ -29,6 +29,5 @@ void sub_140f21960(uint64_t a1, struct s_14404a430_0 *a2, struct s_140f21960_2 *
     } else {
         v2 = v1->f0x60_64;
     }
-    sub_14082e150(a1, a2, local_38, v2);
-    return;
+    return sub_14082e150(a1, a2, local_38, v2);
 }

@@ -16,7 +16,7 @@ struct class_14625cbb0 *class_14625cbb0::ctor_2(struct s_1400016d0_33 *a2, uint3
 
     v1 = a5;
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    this->vt = ((struct class_14625cbb0_vtbl *)((void *)&g_14625cbb0));
+    this->vt = (void *)&g_14625cbb0;
     this->f0x130_32 = v1;
     this->f0x134_32 = a3;
     this->f0x138_32 = 0xffffffff;
@@ -28,8 +28,8 @@ struct class_14625cbb0 *class_14625cbb0::ctor_2(struct s_1400016d0_33 *a2, uint3
         this->f0x144_32 = 0;
     }
     this->f0x10_32 = 130;
-    local_58 = *(uint128_t *)(((char *)((void *)a2)) + 112);
+    local_58 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_58, local_48);
-    sub_140872830(((struct class_14625c0a0 *)(this)), local_48, a2, a4);
+    sub_140872830(this, local_48, a2, a4);
     return this;
 }

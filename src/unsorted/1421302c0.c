@@ -20,7 +20,7 @@ void sub_1421302c0(struct s_1421302c0_0 *a1)
         v1 = 0;
         do {
             v2 = *(ptr_u *)(a1->f0x68_64 + (v1 << 3));
-            *(uint8_t *)((void *)a1 + (int32_t)VCALL(v2, 1)(v2)   + 120) = v1;
+            *(uint8_t *)((void *)a1 + ((int32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2)   + 120) = v1;
             v1 = v1 + 1;
         } while (v1 < a1->f0x70_16);
     }

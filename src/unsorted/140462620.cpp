@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140462620.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/1400fb700.h"
 #include "unsorted/1404386e0.h"
 #include "unsorted/14528eee0.h"
@@ -9,26 +9,29 @@
 
 struct class_14650f240 *class_14650f240::ctor()
 {
-    ((struct class_1465a6f70 *)((struct class_1465a6f70 *)this))->ctor();
-    this->vt = ((struct class_14650f240_vtbl *)((void *)&g_14650f240));
-    sub_140438820(((char *)((void *)this)) + 80);
-    sub_140438820(((char *)((void *)this)) + 96);
-    this->f0x70_64 = 0;
-    ((struct class_14633ab30 *)((struct class_14633ab30 *)((uint64_t)this + 120)))->ctor();
-    sub_14528eee0(((struct s_1401bd0b0_0 *)(((char *)((void *)this)) + 248)));
-    this->f0x150_32 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 272) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 304) = v256(0, 0, 0, 0);
-    *(uint128_u *)(((char *)((void *)this)) + 343) = 0;
-    this->f0x164_64 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 367) = 0;
-    this->f0x17c_64 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 391) = 0;
-    this->f0x197_16 = 0;
-    *(uint128_t *)(((char *)((void *)this)) + 416) = 0;
-    this->f0x1b0_64 = 0;
-    this->f0x80_32 = this->f0x80_32 + 1;
-    return this;
+    struct class_14650f240 *self = this;
+    uint32_t v1;
+
+    ((struct class_1465a6f70 *)((struct class_1465a6f70 *)self))->ctor();
+    self->vt = ((struct class_14650f240_vtbl *)((void *)&g_14650f240));
+    sub_140438820(((char *)((void *)self)) + 80);
+    sub_140438820(((char *)((void *)self)) + 96);
+    self->f0x70_64 = 0;
+    ((struct class_14633ab30 *)((struct class_14633ab30 *)((uint64_t)self + 120)))->ctor();
+    sub_14528eee0(((struct s_1401bd0b0_0 *)(((char *)((void *)self)) + 248)));
+    self->f0x150_32 = 0;
+    *(v256_u *)(((char *)((void *)self)) + 272) = v256(0, 0, 0, 0);
+    *(v256_u *)(((char *)((void *)self)) + 304) = v256(0, 0, 0, 0);
+    *(uint128_u *)(((char *)((void *)self)) + 343) = 0;
+    self->f0x164_64 = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 367) = 0;
+    self->f0x17c_64 = 0;
+    *(uint128_u *)(((char *)((void *)self)) + 391) = 0;
+    self->f0x197_16 = 0;
+    *(uint128_t *)(((char *)((void *)self)) + 416) = 0;
+    self->f0x1b0_64 = 0;
+    v1 = atomic_add32((uint64_t)&self->f0x80_32, 1);
+    return self;
 }
 
 struct class_14633ab30 *class_14633ab30::ctor()

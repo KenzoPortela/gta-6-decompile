@@ -19,29 +19,30 @@ void sub_141091050(struct class_14667b360 *a1, uint16_t a2)
     sub_1410910b0(v1, a2, a2, 1); return;
 }
 
-uint64_t sub_1410910b0(struct s_1410910b0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4)
+void sub_1410910b0(struct s_1410910b0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4)
 {
-    uint64_t v1, v2, v3;
-    void *v4;
+    int32_t v1;
+    uint64_t v2, v3, v4;
+    void *v5;
 
     a1->f0x50_64 = 0;
     a1->f0x58_32 = 0;
-    v1 = sub_140a828f0(a2, a3, a4);
+    v1 = (uint32_t)sub_140a828f0(a2, a3, a4);
     a1->f0x5c_32 = v1;
-    if ((uint32_t)v1 == 0) {
-        return v1;
+    if (v1 == 0) {
+        return;
     }
-    v2 = (int64_t)(int32_t)v1 << 4;
-    v1 = sub_144f97130((int32_t)v1 > -1 ? v2 : 0xffffffffffffffff);
-    if (v1 != 0) {
-        v3 = 0;
+    v2 = (int64_t)v1 << 4;
+    v3 = sub_144f97130(v1 > -1 ? v2 : 0xffffffffffffffff);
+    if (v3 != 0) {
+        v4 = 0;
         do {
-            v4 = (void *)(v1 + v3);
-            *(uint8_t *)(v4 + 14) = 0;
-            *(uint16_u *)(v4 + 12) = 1;
-            v3 = v3 + 16;
-        } while (v2 != v3);
+            v5 = (void *)(v3 + v4);
+            *(uint8_t *)(v5 + 14) = 0;
+            *(uint16_u *)(v5 + 12) = 1;
+            v4 = v4 + 16;
+        } while (v2 != v4);
     }
-    a1->f0x50_64 = v1;
-    return v1;
+    a1->f0x50_64 = v3;
+    return;
 }

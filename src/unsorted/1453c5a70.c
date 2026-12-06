@@ -7,19 +7,19 @@
 #include "unsorted/141fdef90.h"
 #include "unsorted/144dee9d0.h"
 
-int32_t sub_1453c5a70(void)
+void sub_1453c5a70(void)
 {
     uint32_t v1, v2, v6;
     void *v3, *v7;
-    uint64_t v4, v5, v8;
+    uint64_t v4, v5;
 
     v1 = *(uint32_u *)&g_14abbef44;
     if (*(uint32_u *)&g_14a024220 != v1 || *(uint32_u *)&g_14a024224 != v1) {
-        return (uint64_t)v1;
+        return;
     }
     v2 = *(uint32_u *)&g_14a020ec4;
     if (v2 == 0) {
-        return (uint64_t)v1;
+        return;
     }
     v3 = *(ptr_u *)&g_14a020ec8;
     v4 = 0;
@@ -33,10 +33,9 @@ int32_t sub_1453c5a70(void)
             v3 = *(ptr_u *)&g_14a020ec8;
         }
         v5 = v5 + 1;
-        v8 = v6;
         v4 = v4 + 48;
-    } while (v5 < v8);
-    return v8;
+    } while (v5 < v6);
+    return;
 }
 
 int8_t sub_1453c5af0(uint64_t a1, uint32_t a2)
@@ -44,11 +43,11 @@ int8_t sub_1453c5af0(uint64_t a1, uint32_t a2)
     return (a2 != 0) & (a1 != 0);
 }
 
-int32_t sub_1453c5b00(struct s_1453c5b00_0 *a1)
+void sub_1453c5b00(struct s_1453c5b00_0 *a1)
 {
-    uint32_t v1, v4, v6, v8, v12;
+    uint32_t v1, v4, v6, v8;
     void *v2;
-    uint64_t v3, v5, v7, v9, v10, v11;
+    uint64_t v3, v5, v7, v9, v10;
     uint8_t local_98[40];
     uint8_t local_70[64];
 
@@ -64,7 +63,7 @@ int32_t sub_1453c5b00(struct s_1453c5b00_0 *a1)
             v4 = v6;
         } while (v1 != v3);
         if (v6 >= *(uint8_t *)(a1->f0x10_64 + 32)) {
-            return 0;
+            return;
         }
         *(uint32_u *)&local_98[32] = 16;
         v7 = 0;
@@ -78,27 +77,25 @@ int32_t sub_1453c5b00(struct s_1453c5b00_0 *a1)
         } while (v1 != v7);
         *(uint32_u *)&local_98[36] = v8;
         if (v8 == 0) {
-            return 0;
+            return;
         }
         v9 = v8;
         sub_140790350(local_70, local_70 + (v9 << 2), v9, a1);
         if (*(uint32_u *)&local_98[36] == 0) {
-            return 0;
+            return;
         }
         v10 = 0;
         for (;;) {
-            v11 = sub_14078f660(*(uint64_u *)(a1->f0x20_64 + ((uint64_t)*(uint32_u *)(local_98 + (v10 << 2) + 40) << 3)));
-            v12 = v11;
-            if ((uint8_t)v11 != 0) {
-                return v12;
+            if ((uint8_t)sub_14078f660(*(uint64_u *)(a1->f0x20_64 + ((uint64_t)*(uint32_u *)(local_98 + (v10 << 2) + 40) << 3))) != 0) {
+                return;
             }
             v10 = v10 + 1;
             if (v10 >= *(uint32_u *)&local_98[36]) {
-                return v12;
+                return;
             }
         }
     }
-    return 0;
+    return;
 }
 
 int8_t sub_1453c5bf0(struct s_1453c5bf0_0 *a1)

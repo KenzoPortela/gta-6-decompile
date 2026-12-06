@@ -112,7 +112,8 @@ int32_t sub_142839130(struct s_142839130_0 *a1, struct s_142839130_1 *a2)
         return (uint32_t)((uint32_t)v13 + 1000 <= *(uint32_u *)&g_14abbef40);
     }
     v15 = 0;
-    while ((uint32_t)*(uint16_u *)((void *)v12 + (v15 << 2) + 850) << 16 != 0x720000) {
+    for (;;) {
+        if ((uint32_t)*(uint16_u *)((void *)v12 + (v15 << 2) + 850) << 16 == 0x720000) break;
         v15 = v15 + 1;
         if ((uint64_t)v14 == v15) {
             v13 = sub_1404c2d80(v10, 19);

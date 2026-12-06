@@ -57,7 +57,7 @@ void sub_142396ec0(struct s_142396ec0_0 *a1)
             v2 = a1->f0x530_32;
             a1->f0x530_32 = v2 - v1;
             if (v2 <= v1) {
-                sub_142396e80(a1); return;
+                sub_142396e80(a1, 42); return;
             }
         }
     }

@@ -39,7 +39,7 @@ void sub_145765870(struct s_145765870_0 *a1, uint32_t a2)
     *(uint64_u *)v2 = v3->f0x18_64;
     v3->f0x8_64 = (uint64_t)&g_146529318;
     sub_14065fe80((void *)v3 + 16);
-    sub_144d9c130(v3);
+    sub_144d9c130(v3, 32);
     a1->f0x10_32 = a1->f0x10_32 - 1;
     return;
 }

@@ -69,7 +69,7 @@ void sub_1434e2d60(void *a1, struct s_140e1ab80_0 *a2, struct s_1434e2d60_2 *a3,
                     v25 = v_fmul32x4(v24, v24);
                     v26 = v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v25, v23), u128(0x3f0000003f000000, 0x3f0000003f000000))), v24, v_fneg32x4(v24));
                     v27 = v_fmul32x4(v6, v26);
-                    v28 = as_f32((uint32_t)((fn_t)v11)(v_fmuladd32x4(v8, v26, u128(0x8000000080000000, 0x8000000080000000)), v_shuffle32x4(v27, v27, 1, 1, 3, 3), v25)) - as_f32((uint32_t)v20);
+                    v28 = as_f32(((uint32_t (*)(FD_ANYARGS))((fn_t)v11))(v_fmuladd32x4(v8, v26, u128(0x8000000080000000, 0x8000000080000000)), v_shuffle32x4(v27, v27, 1, 1, 3, 3), v25)) - as_f32((uint32_t)v20);
                     v29 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v28), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
                     v30 = fmodf(v29 + v28, 6.2831855f);
                     v31 = as_f32((uint32_t)v30) - v29;

@@ -153,10 +153,10 @@ void sub_140a7e8a0(struct s_140a7e900_0 *a1, uint64_t a2, struct s_14032b6a0_0 *
 void sub_140a7e900(struct s_140a7e900_0 *a1, struct s_140a7e9c0_0 *a2);
 void *sub_140a7e9c0(struct s_140a7e9c0_0 *a1, void *a2);
 void sub_140a7ea10(struct s_140a7ea10_0 *a1, struct s_1406a2d80_0 *a2);
-uint64_t sub_140a7eb50(struct s_140a7eb50_0 *a1, struct s_14032b6a0_0 *a2);
+void sub_140a7eb50(struct s_140a7eb50_0 *a1, struct s_14032b6a0_0 *a2);
 void sub_140a7ecd0(void *a1, struct s_140a7ef40_0 *a2);
 void *sub_140a7ef40(struct s_140a7ef40_0 *a1, void *a2);
-void sub_140a7ef90(void);
+int32_t sub_140a7ef90(void);
 void sub_140a7efa0(void *a1, struct s_140a7f340_0 *a2);
 float sub_140a7f300(float a1);
 float sub_140a7f310(uint128_t a1, float a2);

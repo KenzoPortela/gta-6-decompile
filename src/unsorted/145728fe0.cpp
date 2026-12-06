@@ -6,6 +6,7 @@
 #include "unsorted/1405c6480.h"
 #include "unsorted/1406cd1a0.h"
 #include "unsorted/14086fec0.h"
+#include "unsorted/140be8e70.h"
 #include "unsorted/140c97620.h"
 #include "unsorted/141010140.h"
 #include "unsorted/1416fb7d0.h"
@@ -43,8 +44,8 @@ void sub_145728fe0(void *a1, struct s_145728fe0_1 *a2)
     *(uint64_u *)&local_68[48] = *(uint64_u *)&g_14ab767b0;
     *(uint128_u *)&local_68[32] = v4;
     *(uint32_u *)&local_68[56] = 0;
-    sub_1451eda70(((struct s_1403315c0_1 *)(local_68)));
-    ((struct class_146216120 *)(v3))->ctor(3, v1, 0, 384, ((uint64_t)(local_68)), 0, 0, 0);
+    sub_1451eda70(local_68);
+    ((struct class_146216120 *)(v3))->ctor(3, v1, 0, 384, local_68, 0, 0, 0);
     sub_141010140(a2->f0x9c_32, v3, 1, 0);
     return;
 }

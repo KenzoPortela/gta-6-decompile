@@ -7,13 +7,14 @@
 void sub_14297e860(uint32_t a1, uint8_t a2)
 {
     struct s_14297e860_32 *v1;
+    uint8_t v2, v3;
 
     v1 = (struct s_14297e860_32 *)sub_144fa1860(a1);
     if (v1 != NULL) {
         if (a2 == 0) {
-            v1->f0x25_8 = v1->f0x25_8 | 2;
+            v2 = atomic_or8((uint64_t)&v1->f0x25_8, 2);
         } else {
-            v1->f0x25_8 = v1->f0x25_8 & 0xfd;
+            v3 = atomic_and8((uint64_t)&v1->f0x25_8, 253);
         }
     }
     return;

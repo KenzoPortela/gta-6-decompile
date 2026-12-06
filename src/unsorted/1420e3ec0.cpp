@@ -16,7 +16,7 @@ int8_t class_146613370::vf4()
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v3 = ((struct s_1400df830_33 *)(*(ptr_u *)&g_14aae3b70));
+        v3 = *(ptr_u *)&g_14aae3b70;
         sub_140019da0(v3->f0x40_32, &local_14);
         v2 = local_14 == v1;
     }

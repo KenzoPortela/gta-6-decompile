@@ -15,7 +15,7 @@ int8_t sub_1452b2e40(struct s_1452b2e40_0 *a1, uint64_t a2)
     if (v1 != (uint64_t)class_1465f4550__vf1) {
         v2 = ((fn_t)v1)(a1, a2, class_1465f4550__vf1);
     } else {
-        v2 = class_1465f4550__vf1((struct class_1465f4550 *)a1, (uint32_t)a2);
+        v2 = class_1465f4550__vf1((struct class_1465f4550 *)a1, (uint32_t)a2, 160);
     }
     if ((uint32_t)v2 == 0) {
         return 1;

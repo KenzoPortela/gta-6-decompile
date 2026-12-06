@@ -1,7 +1,6 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140e0ec70.h"
-#include "unsorted/1400aea90.h"
 #include "unsorted/1400eb8f0.h"
 #include "unsorted/1404610e0.h"
 
@@ -23,7 +22,7 @@ void sub_140e0ec70(struct s_140e0ec70_0 *a1, uint32_t a2)
     v3 = *(uint16_u *)(v2 + 2);
     v4 = (uint64_t)*(uint16_u *)(v2 + 4) << 3;
     v5 = *(ptr_u *)(a1->f0x230_64 + v4);
-    if ((uint32_t)VCALL(v5, 1)(v5)   == 9) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5)   == 9) {
         *(uint64_u *)(a1->f0x230_64 + v4) = 0;
         sub_1404610e0(local_2c, v5->f0x5c_32);
         v6 = *(ptr_u *)(a1->f0x108_64 + ((uint64_t)*(uint16_u *)(*(uint64_u *)(a1->f0x2f8_64 + 8) + ((uint64_t)*(uint16_u *)&local_2c[2] << 3) + 2) << 3));
@@ -37,7 +36,7 @@ void sub_140e0ec70(struct s_140e0ec70_0 *a1, uint32_t a2)
         } else {
             VCALL(v5, 0)(v5, 1);
         }
-    } else if ((uint32_t)VCALL(v5, 1)(v5)   == 10) {
+    } else if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5)   == 10) {
         *(uint64_u *)(a1->f0x230_64 + v4) = 0;
         sub_1404610e0(local_30, v5->f0x5c_32);
         v7 = *(ptr_u *)(a1->f0x108_64 + ((uint64_t)*(uint16_u *)(*(uint64_u *)(a1->f0x2f8_64 + 8) + ((uint64_t)*(uint16_u *)&local_30[2] << 3) + 2) << 3));
@@ -51,8 +50,8 @@ void sub_140e0ec70(struct s_140e0ec70_0 *a1, uint32_t a2)
         }
     } else {
         VCALL(v5, 12)(v5, v3);
-        if ((int32_t)VCALL(v5, 2)(v5)   > v3) {
-            v8 = (uint32_t)VCALL(v5, 1)(v5);
+        if (((int32_t (*)(FD_ANYARGS))VCALL(v5, 2))(v5)   > v3) {
+            v8 = ((uint32_t (*)(FD_ANYARGS))VCALL(v5, 1))(v5);
             if (v8 != 0) {
                 v9 = v8 - 1;
                 if (v9 > 7) goto L_b5;

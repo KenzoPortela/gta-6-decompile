@@ -17,8 +17,8 @@
 
 struct class_1466c8510 *class_1466c8510::ctor(struct s_1400aee10_36 *a2)
 {
-    ((struct class_1465adf70 *)((struct class_1465adf70 *)this))->ctor(((struct s_140f31930_1 *)(a2)));
-    this->vt = ((struct class_1466c8510_vtbl *)((void *)&g_1466c8510));
+    ((struct class_1465adf70 *)((struct class_1465adf70 *)this))->ctor(a2);
+    this->vt = (void *)&g_1466c8510;
     this->f0x18_64 = (uint64_t)a2;
     this->f0x20_32 = a2->f0x24_32;
     this->f0x28_64 = 0;
@@ -31,11 +31,11 @@ struct class_1465adf70 *class_1465adf70::ctor(struct s_140f31930_1 *a2)
     uint32_t v1;
 
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
-    this->vt = ((struct class_1465adf70_vtbl *)((void *)&g_1465adf70));
+    this->vt = (void *)&g_1465adf70;
     this->f0x10_64 = (uint64_t)a2;
     v1 = a2->f0xc_32;
     if (v1 != 0) {
-        sub_140f31970(((struct s_1401f45a0_32 *)(*(uint64_u *)&g_14ab5d090)), v1);
+        sub_140f31970(*(uint64_u *)&g_14ab5d090, v1);
     }
     return this;
 }
@@ -49,19 +49,19 @@ void *sub_140f31970(struct s_140f31970_0 *a1, uint32_t a2)
     struct s_141633d80_1 *v5;
 
     v1 = a1->f0x4_32;
-    if (__builtin_expect(!!(v1 >= 1), 1)) {
+    if (v1 >= 1) {
         v2 = (void *)a1->f0x8_64;
         v3 = 0;
         do {
-            v4 = ((struct s_140739230_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
-            if (__builtin_expect(!!(v4 != NULL && v4->f0x40_32 == a2), 1)) {
+            v4 = *(ptr_u *)(v2 + (v3 << 3));
+            if (v4 != NULL && v4->f0x40_32 == a2) {
                 v4->f0x60_32 = v4->f0x60_32 + 1;
                 return (void *)v4;
             }
             v3 = v3 + 1;
         } while ((uint64_t)v1 != v3);
     }
-    v5 = (struct s_141633d80_1 *)sub_140504440(((void *)(a1->f0x10_64)), a1->f0x18_32, a2);
+    v5 = (struct s_141633d80_1 *)sub_140504440(a1->f0x10_64, a1->f0x18_32, a2);
     if (v5 == NULL) {
         return NULL;
     }
@@ -75,7 +75,7 @@ void sub_140f319d0(struct class_1466c8510 *a1, uint64_t a2, uint128_t a3)
     uint128_t v5;
 
     v1 = a1->f0x20_f32;
-    if (__builtin_expect(!!(0.0f > v1), 0)) {
+    if (0.0f > v1) {
         v2 = *(float_u *)(a1->f0x18_64 + 36);
         if (v2 > -0.125f) {
             v3 = *(uint64_u *)&g_146df5b88;

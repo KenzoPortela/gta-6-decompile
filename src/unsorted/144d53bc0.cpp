@@ -15,18 +15,18 @@ void class_1467485d0::vf11(uint32_t a2, struct s_140aa0d40_1 *a3)
     if (a2 == 0) {
         return;
     }
-    sub_140d3f3e0(a3, &local_1a, ((char *)((void *)this)) + 80);
+    sub_140d3f3e0(a3, &local_1a, (void *)this + 80);
     if (a2 == 1) {
         return;
     }
     if (local_1a == 0) {
         return;
     }
-    sub_140d3f3e0(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 32)), &local_1b, ((char *)((void *)this)) + 88);
+    sub_140d3f3e0((void *)a3 + 32, &local_1b, (void *)this + 88);
     if (a2 >= 3 && local_1b != 0) {
-        sub_140d3f3e0(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 64)), &local_1c, ((char *)((void *)this)) + 72);
+        sub_140d3f3e0((void *)a3 + 64, &local_1c, (void *)this + 72);
         if (a2 >= 4 && local_1c != 0) {
-            sub_140d3f3e0(((struct s_140aa0d40_1 *)(((char *)((void *)a3)) + 96)), local_19, ((char *)((void *)this)) + 64);
+            sub_140d3f3e0((void *)a3 + 96, local_19, (void *)this + 64);
         }
     }
     return;

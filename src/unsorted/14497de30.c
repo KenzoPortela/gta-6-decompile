@@ -3,20 +3,20 @@
 #include "unsorted/14497de30.h"
 #include "unsorted/140088fc0.h"
 
-void sub_14497de30(struct s_14497de30_0 *a1, void *a2, struct s_14497de30_2 *a3, uint64_t a4, uint32_t a5)
+int32_t sub_14497de30(struct s_14497de30_0 *a1, void *a2, struct s_14497de30_2 *a3, uint64_t a4, uint32_t a5)
 {
     int32_t v1;
     uint32_t v2, v13;
     void *v3, *v5, *v7, *v8, *v9, *v10, *v12, *v16, *v17, *v18;
-    uint64_t v4, v6, v11, v14, v15;
+    uint64_t v4, v6, v11, v14, v15, v19;
 
     v1 = a5;
     if (v1 < 1) {
-        return;
+        return (uint64_t)(uint32_t)v1;
     }
     v2 = a1->f0x30_32;
     if (v2 == 0) {
-        return;
+        return (uint64_t)(uint32_t)v1;
     }
     v3 = *(ptr_u *)(a1->f0x1c8_64 + 16);
     v4 = (uint32_t)v1;
@@ -42,13 +42,14 @@ void sub_14497de30(struct s_14497de30_0 *a1, void *a2, struct s_14497de30_2 *a3,
             *(uint8_t *)(v9 + v11) = (uint8_t)((*(uint32_u *)(v16 + 6144) + *(uint32_u *)(v17 + 5120) + *(uint32_u *)(v18 + 7168)) >> 16);
             v11 = v11 + 1;
         } while (v2 != v11);
+        v19 = (uint32_t)(v4 - 1);
         if ((int32_t)v4 > 1) {
             a4 = (uint32_t)a4 + 1;
             a2 = a2 + 8;
-            v4 = (uint32_t)(v4 - 1);
+            v4 = v19;
         } else {
             break;
         }
     }
-    return;
+    return v19;
 }

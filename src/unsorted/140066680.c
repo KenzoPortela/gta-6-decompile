@@ -6,12 +6,12 @@
 #include "unsorted/14011c570.h"
 #include "unsorted/144d9a260.h"
 
-void sub_140066680(struct s_140066680_0 *a1, struct class_14646e7e0 *a2, struct s_140066680_2 *a3)
+uint64_t sub_140066680(struct s_140066680_0 *a1, struct class_14646e7e0 *a2, struct s_140066680_2 *a3)
 {
     uint32_t v1, v2, v4, v6, v9, v10, v12;
-    void *v3, *v8, *v13, *v16, *v17;
-    uint64_t v5, v7, v11, v15;
-    v256_t v14;
+    void *v3, *v8, *v13, *v18, *v19;
+    uint64_t v5, v7, v11, v14, v16, v17;
+    v256_t v15;
     uint8_t local_68[48];
 
     if (a1->f0x498_8 == 0) {
@@ -63,23 +63,26 @@ void sub_140066680(struct s_140066680_0 *a1, struct class_14646e7e0 *a2, struct 
     v13 = v8 + ((uint64_t)(uint32_t)v7 << 4);
     *(ptr_u *)v13 = a2;
     *(uint8_t *)(v13 + 12) = ctz32((uint32_t)a3->f0x9_8 & 0x1f);
-    if (v12 >= 64) {
-        v14 = *(v256_u *)((void *)a1 + 1180);
+    if (v12 < 64) {
+        v14 = v12;
+    } else {
+        v15 = *(v256_u *)((void *)a1 + 1180);
+        v16 = (uint64_t)v12 << 4;
         *(v256_u *)&local_68[16] = *(v256_u *)((void *)a1 + 1196);
-        *(v256_u *)local_68 = v14;
+        *(v256_u *)local_68 = v15;
         a1->f0x4dc_8 = 0;
         a1->f0x4de_8 = 1;
-        v15 = 0;
+        v17 = 0;
         do {
-            v16 = v8 + v15;
-            *(uint8_t *)&local_68[9] = (*(uint8_t *)&local_68[9] & 0xe0) | ((uint8_t)((uint32_t)1 << (*(uint8_t *)(v16 + 12) & 0x1f)) & 0x1f);
-            v17 = *(ptr_u *)v16;
-            VCALL(v17, 6)(v17, local_68);
-            v15 = v15 + 16;
-        } while ((uint64_t)v12 << 4 != v15);
+            v18 = v8 + v17;
+            *(uint8_t *)&local_68[9] = (*(uint8_t *)&local_68[9] & 0xe0) | ((uint8_t)((uint32_t)1 << (*(uint8_t *)(v18 + 12) & 0x1f)) & 0x1f);
+            v19 = *(ptr_u *)v18;
+            v14 = VCALL(v19, 6)(v19, local_68);
+            v17 = v17 + 16;
+        } while (v16 != v17);
         a1->f0x4de_8 = 0;
         a1->f0x4dc_8 = 1;
         a1->f0x48c_32 = 0;
     }
-    return;
+    return v14;
 }

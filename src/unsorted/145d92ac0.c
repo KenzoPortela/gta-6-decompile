@@ -3,77 +3,77 @@
 #include "unsorted/145d92ac0.h"
 #include "unsorted/1406d14d0.h"
 
-void sub_145d92ac0(void)
+uint64_t sub_145d92ac0(void)
 {
-    sub_1406d14d0(&g_146bc33e0); return;
+    return sub_1406d14d0(&g_146bc33e0);
 }
 
-void sub_145d92ad0(void)
+uint64_t sub_145d92ad0(void)
 {
-    sub_1406d14d0(&g_146bc3400); return;
+    return sub_1406d14d0(&g_146bc3400);
 }
 
-void sub_145d92ae0(void)
+uint64_t sub_145d92ae0(void)
 {
-    sub_1406d14d0(&g_146bc3420); return;
+    return sub_1406d14d0(&g_146bc3420);
 }
 
-void sub_145d92af0(void)
+uint64_t sub_145d92af0(void)
 {
-    sub_1406d14d0(&g_146bc3440); return;
+    return sub_1406d14d0(&g_146bc3440);
 }
 
-void sub_145d92b00(void)
+uint64_t sub_145d92b00(void)
 {
-    sub_1406d14d0(&g_146bc3460); return;
+    return sub_1406d14d0(&g_146bc3460);
 }
 
-void sub_145d92b10(void)
+uint64_t sub_145d92b10(void)
 {
-    sub_1406d14d0(&g_146bc3480); return;
+    return sub_1406d14d0(&g_146bc3480);
 }
 
-void sub_145d92b20(void)
+uint64_t sub_145d92b20(void)
 {
-    sub_1406d14d0(&g_146bc34a0); return;
+    return sub_1406d14d0(&g_146bc34a0);
 }
 
-void sub_145d92b30(void)
+uint64_t sub_145d92b30(void)
 {
-    sub_1406d14d0(&g_146bc34c0); return;
+    return sub_1406d14d0(&g_146bc34c0);
 }
 
-void sub_145d92b40(void)
+uint64_t sub_145d92b40(void)
 {
-    sub_1406d14d0(&g_146bc34e0); return;
+    return sub_1406d14d0(&g_146bc34e0);
 }
 
-void sub_145d92b50(void)
+uint64_t sub_145d92b50(void)
 {
-    sub_1406d14d0(&g_146bc3500); return;
+    return sub_1406d14d0(&g_146bc3500);
 }
 
-void sub_145d92b60(void)
+uint64_t sub_145d92b60(void)
 {
-    sub_1406d14d0(&g_146bc3520); return;
+    return sub_1406d14d0(&g_146bc3520);
 }
 
-void sub_145d92b70(void)
+uint64_t sub_145d92b70(void)
 {
-    sub_1406d14d0(&g_146bc3540); return;
+    return sub_1406d14d0(&g_146bc3540);
 }
 
-void sub_145d92b80(void)
+uint64_t sub_145d92b80(void)
 {
-    sub_1406d14d0(&g_146bc3560); return;
+    return sub_1406d14d0(&g_146bc3560);
 }
 
-void sub_145d92b90(void)
+uint64_t sub_145d92b90(void)
 {
-    sub_1406d14d0(&g_146bc3580); return;
+    return sub_1406d14d0(&g_146bc3580);
 }
 
-void sub_145d92ba0(void)
+uint64_t sub_145d92ba0(void)
 {
-    sub_1406d14d0(&g_146bc35a0); return;
+    return sub_1406d14d0(&g_146bc35a0);
 }

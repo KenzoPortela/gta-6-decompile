@@ -11,9 +11,12 @@ void sub_1445e9d40(struct s_1445e9d40_0 *a1)
 {
     uint64_t rdx;
     uint64_t v1, v4, v7, v11;
-    void *v2, *v3, *v5, *v6, *v8, *v12;
+    void *v2, *v5, *v8;
+    struct class_14663bde0 *v3;
+    struct class_14663bde0 *v6;
     struct s_1445e9d40_32 *v9;
     uint32_t v10;
+    struct class_14663bde0 *v12;
 
     v1 = a1->f0x80_64;
     if (v1 != 0) {
@@ -29,7 +32,7 @@ void sub_1445e9d40(struct s_1445e9d40_0 *a1)
             rdx = a1->f0x78_64;
             if (rdx != 0) {
                 v3 = *(ptr_u *)&g_14abcc310;
-                VCALL(v3, 12)(v3, rdx);
+                v3->vt->vf12__purecall(v3, rdx);
                 a1->f0x78_64 = 0;
                 rdx = __clobbered_rdx;
             }
@@ -51,7 +54,7 @@ void sub_1445e9d40(struct s_1445e9d40_0 *a1)
             rdx = a1->f0x58_64;
             if (rdx != 0) {
                 v6 = *(ptr_u *)&g_14abcc310;
-                VCALL(v6, 12)(v6, rdx);
+                v6->vt->vf12__purecall(v6, rdx);
                 a1->f0x58_64 = 0;
                 rdx = __clobbered_rdx;
             }
@@ -79,7 +82,7 @@ void sub_1445e9d40(struct s_1445e9d40_0 *a1)
         v11 = a1->f0x30_64;
         if (v11 != 0) {
             v12 = *(ptr_u *)&g_14abcc310;
-            VCALL(v12, 12)(v12, v11);
+            v12->vt->vf12__purecall(v12, v11);
             a1->f0x30_64 = 0;
         }
         a1->f0x40_64 = 0;

@@ -101,8 +101,8 @@ uint128_t sub_1450c0a50(struct s_1450c0a50_0 *a1, float a2)
     v18 = *(float_u *)v9;
     v19 = *(float_u *)v8;
     v20 = f32_fma(v19 - v18, v17, v18);
+    v12 = insert128(0x3f800000, as_u32(v20), 0, 32);
     if (!(v20 > v19) && !(v18 > v20) && !(v20 > v18) && !(v19 > v20)) {
-        v12 = insert128(0x3f800000, as_u32(v20), 0, 32);
         v13 = a1->f0x1c_f32;
         v14 = (uint128_t)as_u32(v13) ^ u128(0x8000000080000000, 0x8000000080000000);
         return sub_1450c0bc0(v12, a1->f0x14_32, a1->f0x18_32, insert128(v14, as_u32(f32_max_x86(as_f32((uint32_t)v14), v13)), 0, 32));

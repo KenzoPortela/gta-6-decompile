@@ -20,10 +20,10 @@ struct s_140395980_0;
 struct s_1403959e0_0;
 struct s_1403959e0_0;
 
-void sub_140395980(struct s_140395980_0 *a1);
-void sub_140395990(struct s_1403959e0_0 *a1);
+uint64_t sub_140395980(struct s_140395980_0 *a1);
+uint64_t sub_140395990(struct s_1403959e0_0 *a1);
 void sub_1403959e0(struct s_1403959e0_0 *a1);
-void sub_140395a00(struct s_140395a00_0 *a1);
+uint64_t sub_140395a00(struct s_140395a00_0 *a1);
 int32_t sub_140395a30(int32_t a1);
 
 #ifdef __cplusplus

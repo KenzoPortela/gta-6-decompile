@@ -80,61 +80,59 @@ void sub_144aa61c0(void *a1, struct s_144aa61c0_1 *a2, uint32_t a3, uint32_t a4,
 void sub_144aa6320(struct s_1402a6520_1 *a1, void *a2, struct s_1454164a0_2 *a3, uint32_t a4, uint8_t a5)
 {
     uint8_t v1;
-    struct s_144aa6320_34 *v2;
-    struct s_145353380_0 *v3;
+    void *v2;
+    struct s_144aa6320_34 *v3;
+    struct s_145353380_0 *v4;
     uint8_t local_49;
     uint128_t local_48;
 
     v1 = a5;
     *(uint128_u *)a1 = 0;
+    v2 = a2 + 5136;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
     local_48 = 0;
     local_49 = ((uint8_t)a4 << 4) | 8;
-    v2 = (struct s_144aa6320_34 *)sub_145bb2730(a2 + 5136, a3, &local_49, &local_48, 0, 1, 0);
-    if (v2 == NULL) {
+    v3 = (struct s_144aa6320_34 *)sub_145bb2730(v2, a3, &local_49, &local_48, 0, 1, 0);
+    if (v3 == NULL) {
         return;
     }
     if (v1 != 0) {
-        sub_140cb5900(v2, 0, 0, 0, 0, 0);
-        sub_141215fe0(v2, 5);
+        sub_140cb5900(v3, 0, 0, 0, 0, 0);
+        sub_141215fe0(v3, 5);
     }
-    v3 = (struct s_145353380_0 *)sub_140adfb80(v2->f0x9c_32);
-    if (v3 != NULL) {
-        sub_145353380(v3, 1);
+    v4 = (struct s_145353380_0 *)sub_140adfb80(v3->f0x9c_32);
+    if (v4 != NULL) {
+        sub_145353380(v4, 1);
     }
-    sub_1402a6520(v2, a1, 2); return;
+    sub_1402a6520(v3, a1, 2); return;
 }
 
-uint128_t sub_144aa6440(void *a1, struct s_144aa6440_1 *a2, struct s_1410ff7b0_0 *a3, uint32_t a4, uint8_t a5)
+void sub_144aa6440(void *a1, struct s_144aa6440_1 *a2, struct s_1410ff7b0_0 *a3, uint32_t a4, uint8_t a5)
 {
     uint32_t v1;
     void *v2;
     uint64_t v3;
-    uint128_t v4;
-    uint8_t v5;
+    uint8_t v4;
     uint128_t local_68;
     uint128_t local_58;
     uint128_t local_40;
 
     *(uint128_u *)a1 = 0;
     if (a2 == NULL) {
-        return 0;
+        return;
     }
     v1 = a2->f0x9c_32;
     v2 = (void *)sub_1451cada0(v1);
     v3 = sub_1450e1520(v1);
-    if (a3 == NULL || v2 == NULL || v3 == 0) {
-        v4 = 0;
-    } else {
-        v5 = a5;
+    if (a3 != NULL && v2 != NULL && v3 != 0) {
+        v4 = a5;
         sub_1450e1440(&local_40, 0);
         sub_1410ff7b0(a3, &local_40);
         local_68 = local_40;
-        sub_144aa6320(&local_58, v2, &local_68, a4, v5);
-        v4 = local_58;
-        *(uint128_u *)a1 = v4;
+        sub_144aa6320(&local_58, v2, &local_68, a4, v4);
+        *(uint128_u *)a1 = local_58;
     }
-    return v4;
+    return;
 }

@@ -8,23 +8,24 @@
 
 void sub_1458f2630(struct s_1458f26a0_1 *a1)
 {
-    uint32_t v1;
+    uint32_t v1, v3;
     uint64_t v2;
-    void *v3;
+    void *v4;
 
     v1 = *(uint32_u *)&g_147ed1574;
     if (v1 != *(uint32_u *)&g_147ed1570) {
         v2 = v1;
     } else {
-        sub_1458f26c0((v1 > 1 ? v1 >> 1 : 1) + v1);
+        v3 = v1 >> 1;
+        sub_1458f26c0((v1 > 1 ? v3 : 1) + v1, (uint8_t)v3);
         v2 = *(uint32_u *)&g_147ed1574;
     }
-    v3 = *(ptr_u *)&g_147ed1578;
+    v4 = *(ptr_u *)&g_147ed1578;
     *(uint32_u *)&g_147ed1574 = v2 + 1;
-    if (v3 == NULL) {
+    if (v4 == NULL) {
         return;
     }
-    sub_1458f26a0(v3 + ((uint64_t)(uint32_t)v2 << 4), a1); return;
+    sub_1458f26a0(v4 + ((uint64_t)(uint32_t)v2 << 4), a1); return;
 }
 
 struct s_1458f26a0_0 *sub_1458f26a0(struct s_1458f26a0_0 *a1, struct s_1458f26a0_1 *a2)

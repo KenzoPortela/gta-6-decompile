@@ -13,13 +13,13 @@
 void sub_14074c180(struct s_14074c180_0 *a1)
 {
     struct s_14074c180_33 *v1;
-    uint64_t v2, v7, v11, v14, v16, v18, v20;
+    uint64_t v2, v7, v12, v14, v16, v18, v20;
     uint16_t v3, v8;
     uint32_t v4;
     struct s_14074c180_35 *v5, *v21, *v26;
     void *v6, *v13, *v17, *v19;
     struct s_14074c180_36 *v9;
-    uint8_t v10, v12;
+    uint8_t v10, v11;
     struct s_14074c180_37 *v15;
     uint128_t v22, v23, v24, v25, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37;
     float v38, v39;
@@ -45,19 +45,20 @@ void sub_14074c180(struct s_14074c180_0 *a1)
             v8 = *(uint16_u *)v7;
             v9 = *(ptr_u *)(v6 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
             v10 = v9->f0x8_8;
+            v11 = v10;
             if (v8 != 0) {
-                v11 = v5->f0xa8_64;
+                v12 = v5->f0xa8_64;
                 if (v10 == 0) {
-                    v12 = 0;
+                    v11 = 0;
                     v13 = (void *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4848);
                     v14 = 0;
                     for (;;) {
-                        if (v12 == 0) {
+                        if (v11 == 0) {
                             sub_1455db994();
                             v15 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                            v12 = v15->f0x8_8;
+                            v11 = v15->f0x8_8;
                         }
-                        if (*(uint64_u *)v13 == v11) break;
+                        if (*(uint64_u *)v13 == v12) break;
                         v16 = *(uint16_u *)v7;
                         v14 = v14 + 1;
                         if (v14 >= v16) goto L_b16;
@@ -66,7 +67,7 @@ void sub_14074c180(struct s_14074c180_0 *a1)
                 } else {
                     v17 = (void *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4848);
                     v14 = 0;
-                    while (*(uint64_u *)v17 != v11) {
+                    while (*(uint64_u *)v17 != v12) {
                         v14 = v14 + 1;
                         if (v8 == v14) {
                             *(uint32_u *)local_80 = v8;
@@ -83,11 +84,10 @@ void sub_14074c180(struct s_14074c180_0 *a1)
                 goto L_b20;
             }
             v16 = 0;
-            v12 = v10;
         L_b16:
             *(uint16_u *)v7 = v16 + 1;
             *(uint32_u *)local_80 = (uint16_t)v16;
-            if (v12 == 0) {
+            if (v11 == 0) {
                 sub_1455db994();
             }
         L_b18:

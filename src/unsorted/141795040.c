@@ -25,7 +25,7 @@ int32_t sub_141795040(struct s_141795040_0 *a1, struct s_141795040_1 *a2, uint32
             v6 = v2->f0x28_64;
             if (v6 != VCALL(a1, 61)(a1)) goto continue_b5;
             v7 = v2->f0x68_f32;
-            v8 = as_f32((uint32_t)VCALL(a1, 114)(a1));
+            v8 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(a1, 114))(a1));
             if (f32_lessgreater(v7, v8)) goto continue_b5;
             if (!f32_unordered(v7, v8)) {
                 return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);

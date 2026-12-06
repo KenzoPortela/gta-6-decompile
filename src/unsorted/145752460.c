@@ -93,12 +93,14 @@ void sub_145752460(struct s_145752460_0 *a1, struct s_145752460_1 *a2, struct s_
                 v17 = *(ptr_u *)&g_14abbe2e8;
                 v18 = v16 & 0x1ffff;
                 v19 = *(uint32_u *)(v17->f0x28_64 + ((uint64_t)v18 << 2));
-                if ((~v19 & v17->f0x30_32) == 0 && (v19 & 0x7fe0000) == (v16 & 0xfffe0000)) {
-                    v20 = (void *)v17->f0x0_64;
-                    if (v20 != NULL) {
-                        v21 = (struct s_141345a80_0 *)sub_144f39fd0(*(uint32_u *)(v20 + v18 * v17->f0x8_32 + 156));
-                        if ((((void *)v21 == v12) | (v21 == NULL)) == 0) {
-                            sub_141345a80(v21, a1, local_48);
+                if ((~v19 & v17->f0x30_32) == 0) {
+                    if ((v19 & 0x7fe0000) == (v16 & 0xfffe0000)) {
+                        v20 = (void *)v17->f0x0_64;
+                        if (v20 != NULL) {
+                            v21 = (struct s_141345a80_0 *)sub_144f39fd0(*(uint32_u *)(v20 + v18 * v17->f0x8_32 + 156));
+                            if ((((void *)v21 == v12) | (v21 == NULL)) == 0) {
+                                sub_141345a80(v21, a1, local_48);
+                            }
                         }
                     }
                 }

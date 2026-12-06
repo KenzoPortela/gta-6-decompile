@@ -10,7 +10,7 @@
 void sub_142912d20(struct s_140004430_0 *a1)
 {
     uint32_t v1, v6;
-    uint64_t v2;
+    uint64_t v2, v8;
     int64_t v3;
     float v4, v5;
     uint16_t v7;
@@ -54,8 +54,9 @@ void sub_142912d20(struct s_140004430_0 *a1)
         sub_140c384a0(local_190, 2, local_1e0);
         v7 = *(uint16_u *)&g_147659a7c;
         if (v7 != 0) {
+            v8 = (uint32_t)v7 >> 2;
             sub_144d9dcb0(a1, v7, sub_144e51990(a1, v7, local_190, 376, 376, 0));
-            *(uint16_u *)((void *)a1 + ((uint64_t)((uint32_t)v7 >> 2) << 1) + 0x6200) = 0;
+            *(uint16_u *)((void *)a1 + (v8 << 1) + 0x6200) = 0;
         }
     }
     return;

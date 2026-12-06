@@ -24,23 +24,23 @@ uint64_t class_1461884e0::vf9(void *a2)
     v3 = v1;
     for (;;) {
         v4 = (uint64_t)this + (v2 << 3) + 40;
-        v5 = ((struct class_146187fe0 *)(*(ptr_u *)v4));
+        v5 = *(ptr_u *)v4;
         v6 = (void *)(uint64_t)v5->vt;
-        v7 = *(uint64_u *)(((char *)(v6)) + 192);
+        v7 = *(uint64_u *)(v6 + 192);
         if (v7 != (uint64_t)class_146187fe0__vf24) {
-            if ((uint8_t)((fn_t)v7)(v5, a2)   != 0) {
-                v5 = ((struct class_146187fe0 *)(*(ptr_u *)v4));
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v7))(v5, a2)   != 0) {
+                v5 = *(ptr_u *)v4;
                 v6 = (void *)(uint64_t)v5->vt;
                 break;
             }
             v3 = this->f0x24_32;
-        } else if ((uint8_t)class_146187fe0__vf24(v5, ((uint64_t)(a2))) != 0) break;
+        } else if ((uint8_t)class_146187fe0__vf24(v5, a2) != 0) break;
         v2 = v2 + 1;
         if (v2 >= v3) {
             return 0;
         }
     }
-    v8 = *(uint64_u *)(((char *)(v6)) + 72);
+    v8 = *(uint64_u *)(v6 + 72);
     if (v8 != (uint64_t)class_1462fc060__vf9) {
         return ((fn_t)v8)(v5, a2);
     }
@@ -51,10 +51,10 @@ uint64_t class_1462fc060__vf9(struct class_1462fc060 *self, void *a2)
 {
     uint64_t v1;
 
-    if ((uint8_t)class_146187fe0__vf24((struct class_146187fe0 *)self, ((uint64_t)(a2))) == 0) {
+    if ((uint8_t)class_146187fe0__vf24((struct class_146187fe0 *)self, a2) == 0) {
         v1 = 0;
     } else {
-        v1 = sub_144f01090(self->f0x1290_64, ((void *)(self->f0x1298_64)), a2);
+        v1 = sub_144f01090(self->f0x1290_64, self->f0x1298_64, a2);
         if (v1 == 0) {
             return ((struct class_146187fe0 *)((struct class_146187fe0 *)self))->vf9(a2);
         }

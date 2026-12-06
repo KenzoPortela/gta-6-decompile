@@ -28,7 +28,7 @@ struct s_1411d61d0_0 *sub_1411d61d0(struct s_1411d61d0_0 *a1, struct s_1411d61d0
             v2 = (struct s_14148e130_0 *)a2->f0x0_64;
         } else if (v3 == 2) {
             sub_14148e130(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 16);
             a1->f0x0_64 = 0;
             v2 = (struct s_14148e130_0 *)a2->f0x0_64;
         }

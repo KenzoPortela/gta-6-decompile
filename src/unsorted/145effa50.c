@@ -3,9 +3,9 @@
 #include "unsorted/145effa50.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145effa50(void)
+struct s_145effa50_16 *sub_145effa50(void)
 {
-    struct s_145effa50_33 *v1, *v3;
+    struct s_145effa50_16 *v1, *v3;
     uint64_t v2;
 
     v1 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
@@ -17,5 +17,5 @@ void sub_145effa50(void)
     v3 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
     v3->f0xfb8_32 = 0;
     v3->f0xfc0_64 = 0;
-    return;
+    return v3;
 }

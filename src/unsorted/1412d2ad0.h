@@ -11,13 +11,13 @@ extern "C" {
 #define s_1412d2ad0_46 s_14002eb40_35
 #define s_1412d2ad0_32 s_140049ac0_32
 #define s_1412d2ad0_33 s_14004a9e0_33
-#define s_1412d2ad0_35 s_14007cb10_32
+#define s_1412d2ad0_35 s_14007cb10_16
 #define s_1412d2ad0_38 s_140003c30_33
 #define s_1412d2ad0_39 s_14006ba10_33
 #define s_1412d2ad0_40 s_14002e3c0_35
 #define s_1412d2ad0_41 s_14002e160_33
 #define s_1412d2ad0_42 s_14000bb80_34
-#define s_1412d2ad0_43 s_14006bd80_33
+#define s_1412d2ad0_43 s_140036d30_32
 
 struct s_1412d2ad0_34 {
     union {

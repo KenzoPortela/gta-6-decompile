@@ -11,14 +11,13 @@
 uint64_t sub_144bea070(void *a1, uint64_t a2)
 {
     struct s_144bea070_32 *v1;
-    uint32_t v2, v5, v6, v9, v13;
+    uint32_t v2, v5, v6, v9, v12;
     uint64_t v3;
     struct s_144bea070_33 *v4;
     void *v7;
     struct s_144bea070_34 *v8;
-    int32_t v10;
-    struct s_144bea070_35 *v11;
-    uint8_t v12;
+    struct s_144bea070_35 *v10;
+    uint8_t v11;
     uint128_t local_38;
 
     if (a2 == 0) {
@@ -47,32 +46,32 @@ uint64_t sub_144bea070(void *a1, uint64_t a2)
             v8 = (struct s_144bea070_34 *)v1->f0x1250_64;
             if (v8 == NULL) {
                 v9 = 18;
-                v10 = (uint32_t)sub_1453c3690(v7, v9);
-                return sub_14415a740(*(uint64_u *)(v1->f0x28_64 + 4688), v10 > -1 ? (uint32_t)v10 : v9);
+                sub_1453c3690(v7, v9);
+                return sub_14415a740(*(uint64_u *)(v1->f0x28_64 + 4688), __noarg);
             }
-            if ((uint8_t)VCALL(v8, 26)(v8, a2)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 26))(v8, a2)   == 0) {
                 v9 = 18;
             } else {
-                v11 = (struct s_144bea070_35 *)v8->f0x478_64;
-                if (v11 == NULL) {
+                v10 = (struct s_144bea070_35 *)v8->f0x478_64;
+                if (v10 == NULL) {
                     v9 = 18;
                 } else {
-                    v12 = v11->f0xd01_8;
-                    if ((v12 & 2) != 0 || (v12 & 1) != 0) {
+                    v11 = v10->f0xd01_8;
+                    if ((v11 & 2) != 0 || (v11 & 1) != 0) {
                         return 0xfffffffe;
                     }
                     v9 = 18;
                 }
             }
         } else {
-            v13 = (uint32_t)sub_145264da0(v7, a2);
-            if (v13 > 19) {
+            v12 = (uint32_t)sub_145264da0(v7, a2);
+            if (v12 > 19) {
                 return 0xffffffff;
             }
-            v9 = v13;
+            v9 = v12;
         }
-        v10 = (uint32_t)sub_1453c3690(v7, v9);
-        return sub_14415a740(*(uint64_u *)(v1->f0x28_64 + 4688), v10 > -1 ? (uint32_t)v10 : v9);
+        sub_1453c3690(v7, v9);
+        return sub_14415a740(*(uint64_u *)(v1->f0x28_64 + 4688), __noarg);
     }
     return 0xffffffff;
 }

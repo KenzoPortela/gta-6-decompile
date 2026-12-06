@@ -23,7 +23,7 @@ int32_t sub_144c1c990(struct s_144c1c990_0 *a1, uint128_t a2, float a3)
     if (v1 == 0) {
         return 0;
     }
-    v3 = (struct s_144c1c990_32 *)sub_14133bbd0(((struct s_1404372d0_0 *)(local_58)));
+    v3 = (struct s_144c1c990_32 *)sub_14133bbd0(local_58);
     if (v3 == NULL) {
         return 0;
     }

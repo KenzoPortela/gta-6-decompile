@@ -44,7 +44,7 @@ int8_t sub_1440e4250(struct s_1440e4250_0 *a1)
     if ((v5 & 0xfffffffe) != 2) {
         v7 = sub_14433ecf0(v1);
     } else {
-        ((void (*)(FD_ANYARGS))sub_1415c5b80)(v1,   &v7);
+        sub_1415c5b80(v1,   &v7);
     }
     return v6 >= as_f32((uint32_t)v7);
 }

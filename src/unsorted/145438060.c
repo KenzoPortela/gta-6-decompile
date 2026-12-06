@@ -86,7 +86,9 @@ void sub_145438060(uint32_t a1, void *a2, void *a3, uint32_t a4, uint8_t a5)
         v24 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v22 >> 17) & 0x1f) << 3));
         if (v24 == NULL) goto continue_b18;
         v25 = *(uint32_u *)(v24->f0x28_64 + (v23 << 2));
-        if (((v25 >> 17) & 0x3ff) != v22 >> 22 || (v26 = v24->f0x30_32, (v25 & v26) != v26)) goto continue_b18;
+        if (((v25 >> 17) & 0x3ff) != v22 >> 22) goto continue_b18;
+        v26 = v24->f0x30_32;
+        if ((v25 & v26) != v26) goto continue_b18;
         v27 = (void *)v24->f0x0_64;
         if (v27 == NULL) goto continue_b18;
         local_b8 = *(uint128_t *)(v27 + (uint32_t)v23 * v24->f0x8_32 + 112);

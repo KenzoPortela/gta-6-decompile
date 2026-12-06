@@ -76,7 +76,10 @@ void sub_143cdeaa0(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t 
         return;
     }
     v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-    if (v8 >> 24 != (a1 & 0x7f) || (~v8 & v6->f0x30_32) != 0 || ((v8 ^ (a1 << 24)) & 0x7f000000) != 0 || a1 == a2) {
+    if (v8 >> 24 != (a1 & 0x7f) || (~v8 & v6->f0x30_32) != 0) {
+        return;
+    }
+    if (((v8 ^ (a1 << 24)) & 0x7f000000) != 0 || a1 == a2) {
         return;
     }
     if (v2 == NULL) {

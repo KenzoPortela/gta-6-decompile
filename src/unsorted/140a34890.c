@@ -42,7 +42,7 @@ uint64_t sub_140a348a0(struct s_140a348a0_0 *a1)
             if (v7 != 1) {
                 return ((uint64_t)v7 & 0xffffffffffffff00) | 1;
             }
-            sub_1428ceb20(local_38, a1);
+            sub_1428ceb20(local_38, a1, 0);
             *(ptr_u *)local_48 = local_38;
             *(uint32_u *)&local_48[8] = 1;
             v8 = (uint64_t)local_48;

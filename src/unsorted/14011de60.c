@@ -13,17 +13,17 @@ void sub_14011de60(uint32_t a1, void *a2)
     struct s_14011de60_32 *v2;
     struct s_14011de60_33 *v3, *v5;
     uint8_t v4;
-    uint64_t v6, v7, v11, v13, v14;
+    uint64_t v6, v7, v11, v14, v16;
     struct s_14011de60_34 *v8;
-    int32_t v9, v10, v12;
-    bool v15;
+    uint32_t v9, v10, v12, v13, v15;
+    bool v17;
 
     if (a1 == 0) {
         return;
     }
-    v1 = a2;
+    v1 = a2 + ((uint64_t)a1 << 3);
     do {
-        v2 = *(ptr_u *)v1;
+        v2 = *(ptr_u *)a2;
         v3 = (struct s_14011de60_33 *)v2->f0x40_64;
         if (v3 == NULL) goto continue_b13;
         v4 = v3->f0x22_8;
@@ -52,15 +52,15 @@ void sub_14011de60(uint32_t a1, void *a2)
         v10 = (*(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2)) & 0xfffe0000) | v9;
         v11 = v8->f0x20_64;
         v12 = v10 < 0xfffe0000 ? v10 + 0x20000 : (v9 & 0x1ffff) | 0x20000;
-        v8->f0x10_32 = v8->f0x10_32 - 1;
-        v13 = v12 & 0x1ffff;
+        v13 = atomic_add32((uint64_t)&v8->f0x10_32, 0xffffffff);
+        v14 = v12 & 0x1ffff;
+        v15 = v12 & 0xfffe0000;
         for (;;) {
-            *(uint32_u *)(v8->f0x28_64 + (v13 << 2)) = ((uint32_t)v11 & 0x1ffff) | (v12 & 0xfffe0000);
-            v14 = v8->f0x20_64;
-            v15 = v11 == v14;
-            v8->f0x20_64 = v15 ? ((v11 & 0xffffffff00000000) | v13) + 0x100000000 : v14;
-            if (v11 != v14) {
-                v11 = v15 ? v11 : v14;
+            *(uint32_u *)(v8->f0x28_64 + (v14 << 2)) = ((uint32_t)v11 & 0x1ffff) | v15;
+            v16 = atomic_cas64((uint64_t)&v8->f0x20_64, v11, ((v11 & 0xffffffff00000000) | v14) + 0x100000000);
+            v17 = v11 == v16;
+            if (v11 != v16) {
+                v11 = v17 ? v11 : v16;
             } else {
                 break;
             }
@@ -70,8 +70,8 @@ void sub_14011de60(uint32_t a1, void *a2)
         }
         v2->f0x40_64 = 0;
     continue_b13:
-        v1 = v1 + 8;
-    } while ((uint64_t)v1 != (uint64_t)a2 + ((uint64_t)a1 << 3));
+        a2 = a2 + 8;
+    } while (a2 != v1);
     return;
 }
 

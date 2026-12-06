@@ -7,7 +7,7 @@
 #include "unsorted/145026bd0.h"
 #include "unsorted/145310cd0.h"
 
-void sub_144ecf7c0(struct s_144ecf7c0_0 *a1)
+uint64_t sub_144ecf7c0(struct s_144ecf7c0_0 *a1)
 {
     uint64_t v1;
     uint8_t v2;
@@ -18,10 +18,11 @@ void sub_144ecf7c0(struct s_144ecf7c0_0 *a1)
     if (v2 != 255) {
         v3 = *(ptr_u *)(v1 + ((uint64_t)v2 << 3) + 16);
         if (v3 != NULL) {
-            if ((uint8_t)sub_140070240((void *)a1 + 944, v3 + 168, 0xdcf7b441, (void *)a1 + 964) == 0) {
+            v1 = sub_140070240((void *)a1 + 944, v3 + 168, 0xdcf7b441, (void *)a1 + 964);
+            if ((uint8_t)v1 == 0) {
                 a1->f0x3c4_32 = 0xbf800000;
             }
         }
     }
-    return;
+    return v1;
 }

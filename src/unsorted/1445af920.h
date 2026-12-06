@@ -47,7 +47,7 @@ struct s_1445af920_1;
 struct s_1402bc5b0_0;
 struct s_1445af9e0_1;
 
-uint128_t sub_1445af9e0(struct s_1445af9e0_0 *a1, struct s_1445af9e0_1 *a2);
+void sub_1445af9e0(struct s_1445af9e0_0 *a1, struct s_1445af9e0_1 *a2);
 
 #ifdef __cplusplus
 }

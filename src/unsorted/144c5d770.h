@@ -55,7 +55,7 @@ struct s_144c5da10_0;
 struct s_144c5da60_0;
 struct s_144c5da60_1;
 
-void sub_144c5d770(void *a1, struct s_144c5d770_1 *a2, uint64_t a3, uint64_t a4);
+uint64_t sub_144c5d770(void *a1, struct s_144c5d770_1 *a2, uint64_t a3, uint64_t a4);
 void sub_144c5da10(struct s_144c5da10_0 *a1, void *a2);
 void sub_144c5da60(struct s_144c5da60_0 *a1, struct s_144c5da60_1 *a2);
 

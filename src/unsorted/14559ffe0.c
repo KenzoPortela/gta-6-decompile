@@ -23,7 +23,7 @@ void *sub_14559ffe0(void *a1, struct s_14559ffe0_1 *a2, struct s_142119c40_2 *a3
         if (v4 == NULL) goto continue_b7;
         v5 = *(uint64_u *)(*(uint64_u *)v4 + 8);
         if (v5 == (uint64_t)sub_140a7ac60) break;
-        if ((uint32_t)((fn_t)v5)(v4, a2, a3)   == 12) {
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)v5))(v4, a2, a3)   == 12) {
             v4 = *(ptr_u *)(a2->f0x8_64 + v3);
             break;
         }

@@ -21,7 +21,7 @@ void sub_145b526a0(void);
 void sub_145b526b0(void);
 void sub_145b526c0(void);
 void sub_145b526d0(void);
-int32_t sub_145b526e0(void);
+void sub_145b526e0(void);
 uint64_t sub_145b526f0(void);
 void sub_145b52710(void);
 void sub_145b52730(struct s_145b52790_0 *a1);

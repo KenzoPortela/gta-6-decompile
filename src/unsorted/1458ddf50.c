@@ -36,10 +36,10 @@
 #include "unsorted/145478af0.h"
 #include "unsorted/1458de520.h"
 
-void sub_1458ddf50(struct s_1458de1b0_0 *a1, struct s_1458ddf50_1 *a2)
+uint64_t sub_1458ddf50(struct s_1458de1b0_0 *a1, struct s_1458ddf50_1 *a2)
 {
     sub_1458de1b0(a1, a2->f0x0_32, a2->f0x8_64);
-    sub_145402560((void *)a1 + 1504); return;
+    return sub_145402560((void *)a1 + 1504);
 }
 
 void sub_1458ddf80(struct s_1458ddf80_0 *a1)
@@ -103,7 +103,7 @@ void sub_1458ddf80(struct s_1458ddf80_0 *a1)
     } else {
         if ((v4->f0x10_8 & 8) == 0) {
             a1->f0x34_32 = *(uint32_u *)&g_14abbef40;
-            ((uint64_t (*)(FD_ANYARGS))sub_141bf6820)(a1, v1, v3, a1->f0x46_8,   &v12);
+            sub_141bf6820(a1, v1, v3, a1->f0x46_8,   &v12);
             v13 = a1->f0x30_32;
             if (v13 > -1) {
                 v14 = insert128(v12, as_u32((float)v13 * 0.001f), 0, 32);
@@ -119,14 +119,14 @@ void sub_1458ddf80(struct s_1458ddf80_0 *a1)
         local_48 = sub_140bdcb00(a1, sub_140560450, 0, &local_40);
         v11 = (uint64_t)&local_48;
     }
-    sub_140bdcb40(a1, v11);
+    sub_140bdcb40(a1, v11, 0);
     return;
 }
 
-void sub_1458de160(struct s_1458de160_0 *a1)
+uint64_t sub_1458de160(struct s_1458de160_0 *a1)
 {
     sub_1458de190(a1->f0x10_64);
-    sub_1401bd0b0((void *)a1 + 1552); return;
+    return sub_1401bd0b0((void *)a1 + 1552);
 }
 
 void sub_1458de190(struct s_141667d80_0 *a1)

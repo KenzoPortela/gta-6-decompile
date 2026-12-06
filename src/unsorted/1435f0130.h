@@ -107,12 +107,12 @@ struct s_14018a690_0;
 
 int8_t sub_1435f0130(int8_t a1, int8_t a2, struct s_1435f0130_2 *a3);
 int32_t sub_1435f0270(struct s_1435f0270_0 *a1, struct s_1435f0270_1 *a2);
-void sub_1435f0330(void *a1);
+int8_t sub_1435f0330(void *a1);
 void sub_1435f0340(struct s_1435f0340_0 *a1);
 void sub_1435f0460(struct s_1435f0460_0 *a1);
 void sub_1435f04f0(struct s_1435f04f0_0 *a1, int32_t a2);
 void sub_1435f0570(struct s_1435f0570_0 *a1);
-int32_t sub_1435f0f20(struct s_1435f0f20_0 *a1);
+void sub_1435f0f20(struct s_1435f0f20_0 *a1);
 void sub_1435f1090(uint32_t a1, struct s_1435f1090_1 *a2, void *a3);
 
 #ifdef __cplusplus

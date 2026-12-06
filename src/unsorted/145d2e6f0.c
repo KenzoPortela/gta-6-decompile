@@ -8,9 +8,9 @@
 #include "unsorted/143132390.h"
 #include "unsorted/143132440.h"
 
-void sub_145d2e6f0(void)
+uint64_t sub_145d2e6f0(void)
 {
     sub_1417fbe50(*(uint32_u *)(*(uint64_u *)&g_146dec890 + 104), sub_143132390);
     sub_1417fbf90(*(uint32_u *)(*(uint64_u *)&g_146dec890 + 104), sub_1431323e0);
-    sub_1417fc0d0(*(uint32_u *)(*(uint64_u *)&g_146dec890 + 104), sub_14224d620); return;
+    return sub_1417fc0d0(*(uint32_u *)(*(uint64_u *)&g_146dec890 + 104), sub_14224d620);
 }

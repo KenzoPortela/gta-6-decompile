@@ -12,7 +12,7 @@ void class_1463f1100::vf3()
     if (this->f0x38_8 == 1) {
         v1 = (uint32_t)sub_140203d00();
         if (v1 != 0) {
-            sub_140203d60(((struct s_1401807d0_0 *)(((char *)((void *)this)) + 92)), v1); return;
+            sub_140203d60((void *)this + 92, v1); return;
         }
     }
     return;

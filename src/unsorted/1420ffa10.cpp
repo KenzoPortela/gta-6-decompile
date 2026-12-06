@@ -12,7 +12,7 @@ void sub_1420ffa10(struct class_146637080 *a1)
     if (v1 == -1) {
         a1->f0xba_8 = a1->f0xba_8 | 0x40;
     } else if (v1 == 1) {
-        sub_14518ab40(((struct class_14663d2d0 *)(a1))); return;
+        sub_14518ab40(a1); return;
     }
     return;
 }

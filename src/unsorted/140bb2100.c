@@ -60,15 +60,15 @@ void sub_140bb2100(struct s_140bb2100_0 *a1)
                 while (v5 != v6) {
                     v7 = *(uint32_u *)v5;
                     v8 = (uint64_t)v7 & 0x1ffff;
-                    if (v8 == 0x1ffff) goto continue_140bb21ca;
+                    if (v8 == 0x1ffff) goto continue_b8;
                     v9 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v7 >> 17) & 0x1f) << 3));
-                    if (v9 == NULL) goto continue_140bb21ca;
+                    if (v9 == NULL) goto continue_b8;
                     v10 = *(uint32_u *)(v9->f0x28_64 + (v8 << 2));
-                    if (((v10 >> 17) & 0x3ff) != v7 >> 22) goto continue_140bb21ca;
+                    if (((v10 >> 17) & 0x3ff) != v7 >> 22) goto continue_b8;
                     v11 = v9->f0x30_32;
-                    if ((v10 & v11) != v11) goto continue_140bb21ca;
+                    if ((v10 & v11) != v11) goto continue_b8;
                     v12 = (void *)v9->f0x0_64;
-                    if (v12 == NULL) goto continue_140bb21ca;
+                    if (v12 == NULL) goto continue_b8;
                     *(ptr_u *)local_2118 = v5;
                     v13 = v12 + (uint32_t)v8 * v9->f0x8_32;
                     v14 = 0;
@@ -119,7 +119,7 @@ void sub_140bb2100(struct s_140bb2100_0 *a1)
                         v13 = v24 + v23->f0x8_32 * (uint32_t)v18;
                         v14 = 1;
                     }
-                continue_140bb21ca:
+                continue_b8:
                     v5 = v5 + 4;
                 }
             }

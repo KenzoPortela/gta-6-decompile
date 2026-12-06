@@ -38,7 +38,9 @@ __regs_t vf19(struct s_14055b390_1 *a2); struct class_14634fb10 * ctor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14634fb10) == 16, "");
 
-void sub_142ccd4d0(void);
+struct class_14634fb10;
+
+struct class_14634fb10 *sub_142ccd4d0(void);
 
 #ifdef __cplusplus
 }

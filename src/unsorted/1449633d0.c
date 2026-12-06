@@ -29,7 +29,7 @@ void *sub_1449633d0(void *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_
     return v1;
 }
 
-void sub_1449634a0(void *a1)
+void *sub_1449634a0(void *a1)
 {
     struct s_1449634a0_32 *v1;
     uint64_t v2, v4, v5;
@@ -60,6 +60,5 @@ void sub_1449634a0(void *a1)
     v10 = (void *)v3->f0x10_64;
     local_18 = *(uint128_u *)((void *)v1 + 64);
     *(v256_u *)local_38 = v6;
-    sub_1449633d0(v10, v8, v9, v7, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), __unset(stack_48), __unset(stack_50));
-    return;
+    return (void *)sub_1449633d0(v10, v8, v9, v7, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), __unset(stack_48), __unset(stack_50));
 }

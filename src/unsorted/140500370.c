@@ -94,7 +94,7 @@ int32_t sub_140500370(struct s_140500370_0 *a1, struct s_140500370_1 *a2)
             return rbp;
         }
         if ((uint32_t)sub_144e92640(v11, 366) != -1) {
-            v13 = (struct s_140079270_0 *)sub_144d9f7c0(v9);
+            v13 = (struct s_140079270_0 *)((void * (*)(FD_ANYARGS))sub_144d9f7c0)(v9, 110);
             if (v13 != NULL) {
                 if ((uint8_t)sub_144eea730(v13, 1, 0) != 0) {
                     return rbp;

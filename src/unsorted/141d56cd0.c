@@ -12,9 +12,9 @@
 void sub_141d56cd0(void *a1)
 {
     uint32_t v1;
-    void *v2, *v4, *v7;
-    struct s_141d56cd0_33 *v3, *v6;
-    uint64_t v5, v8;
+    void *v2, *v7;
+    uint64_t v3, v5, v8;
+    struct s_141d56cd0_33 *v4, *v6;
     uint64_t local_50;
     uint64_t local_48;
 
@@ -25,13 +25,13 @@ void sub_141d56cd0(void *a1)
         return;
     }
     v2 = *(ptr_u *)(local_50 + 8);
-    v3 = v2 + 24;
-    v4 = v2;
+    v3 = (uint64_t)v1 * 400 + (uint64_t)v2;
+    v4 = v2 + 24;
     do {
         v5 = 0;
-        v6 = v3;
+        v6 = v4;
         do {
-            v7 = v4 + v5;
+            v7 = v2 + v5;
             if (sub_overflow_s8(0, *(uint8_t *)v7)) goto continue_b7;
             *(uint8_t *)v7 = 128;
             sub_141d56ee0(v6);
@@ -46,9 +46,9 @@ void sub_141d56cd0(void *a1)
             v5 = v5 + 1;
             v6 = (void *)v6 + 24;
         } while (v5 != 16);
-        v4 = v4 + 400;
-        v3 = (void *)v3 + 400;
-    } while ((uint64_t)v4 != (uint64_t)v1 * 400 + (uint64_t)v2);
+        v2 = v2 + 400;
+        v4 = (void *)v4 + 400;
+    } while ((uint64_t)v2 != v3);
     *(uint32_u *)(local_50 + 4) = 0;
     return;
 }

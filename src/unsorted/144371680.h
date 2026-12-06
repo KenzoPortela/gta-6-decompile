@@ -224,7 +224,7 @@ void *sub_144371fa0(struct s_144371fa0_0 *a1, uint32_t a2, struct s_1407ffe80_1 
 void *sub_144372090(struct s_144372090_0 *a1, uint32_t a2, struct s_1407ffe80_1 *a3, struct s_144f62a80_2 *a4);
 void *sub_144372180(struct s_144372180_0 *a1, uint32_t a2, struct s_1407ffe80_1 *a3, struct s_144f62a80_2 *a4);
 void *sub_144372270(struct s_144372270_0 *a1, uint32_t a2, struct s_1407ffe80_1 *a3, struct s_144f62a80_2 *a4);
-void *sub_144372360(struct s_144372360_0 *a1, void *a2);
+void sub_144372360(struct s_144372360_0 *a1, void *a2);
 int8_t sub_1443723e0(struct s_1443723e0_0 *a1);
 
 #ifdef __cplusplus

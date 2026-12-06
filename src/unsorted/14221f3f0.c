@@ -46,12 +46,14 @@ void sub_14221f440(void *a1, void *a2)
     *(v256_u *)a1 = v256(0, 0, 0, 0);
     v1 = *(uint8_t *)a2;
     v2 = v1;
-    v3 = a2 + 1;
-    while (v2 != 0) {
-        *(uint8_t *)(a1 + v2) = 1;
-        v4 = *(uint8_t *)v3;
-        v2 = v4;
-        v3 = v3 + 1;
+    if (v1 != 0) {
+        v3 = a2 + 1;
+        do {
+            *(uint8_t *)(a1 + v2) = 1;
+            v4 = *(uint8_t *)v3;
+            v2 = v4;
+            v3 = v3 + 1;
+        } while (v2 != 0);
     }
     return;
 }

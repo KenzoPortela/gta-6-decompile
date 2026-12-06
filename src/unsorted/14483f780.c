@@ -3,24 +3,25 @@
 #include "unsorted/14483f780.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14483f780(void)
+void *sub_14483f780(void)
 {
-    void *v1;
-    uint64_t v2, v3;
+    void *v1, *v2;
+    uint64_t v3, v4;
 
-    v1 = (void *)sub_144d9c160(576);
+    v1 = (void *)sub_144d9c160(576, 8);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    v2 = 0;
+    v2 = v1;
+    v3 = 0;
     do {
-        v3 = 0;
+        v4 = 0;
         do {
-            *(uint128_u *)(v1 + v3) = 0;
-            v3 = v3 + 16;
-        } while (v3 != 144);
-        v1 = v1 + 144;
+            *(uint128_u *)(v2 + v4) = 0;
+            v4 = v4 + 16;
+        } while (v4 != 144);
         v2 = v2 + 144;
-    } while (v2 != 576);
-    return;
+        v3 = v3 + 144;
+    } while (v3 != 576);
+    return v1;
 }

@@ -3,6 +3,9 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_145a09b50_0 s_14000c2f0_34
+
+struct s_14000c2f0_34;
 
 extern uint64_t g_149e4fca8;
 extern uint64_t g_149e4fcb0;
@@ -37,7 +40,7 @@ extern uint64_t g_149e4fe58;
 extern uint64_t g_149e4fe60;
 extern uint64_t g_149e4fe68;
 
-void sub_145a09750(void);
+struct s_145a09b50_0 *sub_145a09750(void);
 
 #ifdef __cplusplus
 }

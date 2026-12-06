@@ -22,7 +22,10 @@ int32_t sub_1435f41e0(struct s_1435f41e0_0 *a1, void *a2)
     uint8_t local_6c8[1696];
 
     v1 = a1->f0xfa_8;
-    if (v1 > 14 || !(((uint32_t)0x718d >> ((uint32_t)v1 & 0x1f)) & 1)) {
+    if (v1 > 14) {
+        return 0;
+    }
+    if (!(((uint32_t)0x718d >> ((uint32_t)v1 & 0x1f)) & 1)) {
         return 0;
     }
     if (v1 > 11) {

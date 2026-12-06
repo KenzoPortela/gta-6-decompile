@@ -19,7 +19,7 @@ void class_1461b4a60::vf8(struct class_1463178b0 *a2)
     if (v1 != 2) {
         if (v1 == 3) {
             sub_1405916c0(local_1c);
-            if ((uint8_t)a2->vt->vf0(a2, local_1c)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf0)(a2, local_1c)   == 0) {
                 return;
             }
             if (a2->f0x28_8 != 1) {
@@ -33,7 +33,7 @@ void class_1461b4a60::vf8(struct class_1463178b0 *a2)
             return;
         }
         sub_140f2c1b0(local_1c);
-        if ((uint8_t)a2->vt->vf0(a2, local_1c)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf0)(a2, local_1c)   != 0) {
             sub_142347060(this);
             return;
         }
@@ -41,14 +41,14 @@ void class_1461b4a60::vf8(struct class_1463178b0 *a2)
         v2 = (uint64_t)local_1c;
     } else {
         sub_141619090(local_1c);
-        if ((uint8_t)a2->vt->vf0(a2, local_1c)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf0)(a2, local_1c)   != 0) {
             sub_142347060(this);
             return;
         }
         sub_1416190a0(local_1c);
         v2 = (uint64_t)local_1c;
     }
-    if ((uint8_t)a2->vt->vf0(a2, v2)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf0)(a2, v2)   != 0) {
         sub_142347000(this);
     }
     return;

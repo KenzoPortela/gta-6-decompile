@@ -29,14 +29,14 @@ _Static_assert(sizeof(struct class_1461bb740_vtbl) == 176, "");
     uint64_t f0x10_64;
 struct class_146317150 { union { struct class_146317150_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146317150 
 #ifdef __cplusplus
-int8_t vf2(); struct class_146317150 * vf0(uint32_t a2); struct s_1403873b0_32 * vf3(struct s_1403873b0_32 *a2); void vf1(); void vf4();
+int8_t vf2(); struct class_146317150 * vf0(uint32_t a2); struct class_146317150 * vf1(); struct s_1403873b0_32 * vf3(struct s_1403873b0_32 *a2); uint64_t vf4();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146317150) == 24, "");
 #define FD_FIELDS_class_1461bb740 FD_FIELDS_class_1461bb650
 struct class_1461bb740 { union { struct class_1461bb740_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461bb740 
 #ifdef __cplusplus
-struct class_1461bb740 * ctor(); uint64_t vf21(); void * vf5(void *a2); void vf20();
+struct class_1461bb740 * ctor(); uint64_t vf20(); uint64_t vf21(); void * vf5(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461bb740) == 136, "");

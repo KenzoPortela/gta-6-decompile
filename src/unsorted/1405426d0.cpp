@@ -3,7 +3,7 @@
 #include "unsorted/1405426d0.h"
 #include "unsorted/1402f0b40.h"
 
-struct class_1465c1168 *class_1465c1168::ctor()
+struct class_1465c1168 *class_1465c1168::ctor(uint64_t x1)
 {
     *(v256_u *)(((char *)((void *)this)) + 8) = v256(0, 0, 0, 0);
     this->vt = ((struct class_1465c1168_vtbl *)((void *)&g_1465c1168));

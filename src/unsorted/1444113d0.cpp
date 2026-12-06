@@ -16,9 +16,9 @@ int8_t class_14660de50::vf4(struct s_1444113d0_1 *a2)
 
     v1 = (struct s_1444113d0_32 *)a2->f0x98_64;
     if (v1 != NULL) {
-        v2 = (struct s_1444113d0_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
+        v2 = (struct s_1444113d0_33 *)sub_144e6ea00(a2, this->f0x10_32);
         if (v2 != NULL) {
-            v3 = ((uint64_t)(sub_140de5ee0(v2->f0x9c_32)));
+            v3 = sub_140de5ee0(v2->f0x9c_32);
             if (v3 != 0) {
                 v4 = *(uint32_u *)(v3 + (uint64_t)v1->f0x18_32 * 1392 + 176);
                 return v4 == this->f0x14_32;

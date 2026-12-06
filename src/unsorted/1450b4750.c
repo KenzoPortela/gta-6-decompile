@@ -12,11 +12,11 @@
 
 void sub_1450b4750(struct s_1450b4750_0 *a1, struct class_14646f650 *a2, struct s_1401f1940_2 *a3, uint32_t a4, uint8_t a5, uint8_t a6, uint64_t a7, uint32_t a8, uint32_t a9, uint8_t a10)
 {
-    uint8_t v1, v2, v4, v11, v12;
+    uint8_t v1, v2, v4, v12, v13;
     uint32_t v3, v5, v7;
     struct s_1401f1840_2 *v6;
-    uint64_t v8, v10, v13;
-    struct class_146514960 *v9;
+    uint64_t v8, v9, v11, v14;
+    struct class_146514960 *v10;
 
     v1 = a5;
     v2 = a6;
@@ -28,29 +28,30 @@ void sub_1450b4750(struct s_1450b4750_0 *a1, struct class_14646f650 *a2, struct 
     if (v7 == 0) {
         return;
     }
-    v8 = 0;
+    v8 = (uint64_t)v7 << 3;
+    v9 = 0;
     for (;;) {
-        v9 = *(ptr_u *)((void *)a1 + v8 + 24);
-        v10 = (uint64_t)v9->vt->vf26__purecall;
-        if (v10 == (uint64_t)class_146514a70__vf12 || v10 == (uint64_t)class_146514960__vf12) {
-            if (v9->f0x18_64 == 0) {
-                v11 = 0;
+        v10 = *(ptr_u *)((void *)a1 + v9 + 24);
+        v11 = (uint64_t)v10->vt->vf26__purecall;
+        if (v11 == (uint64_t)class_146514a70__vf12 || v11 == (uint64_t)class_146514960__vf12) {
+            if (v10->f0x18_64 == 0) {
+                v12 = 0;
             } else {
-                v11 = v9->f0x3c_8 != 2;
+                v12 = v10->f0x3c_8 != 2;
             }
-            if (v11 == 0) goto L_b8;
-        } else if ((uint8_t)((fn_t)v10)(v9)   == 0) goto L_b8;
-        sub_1401f1840(v9, a2, v6, v5);
-        v12 = a1->f0x99_8;
-        v13 = (uint64_t)v9->vt->vf6__purecall;
-        if (v13 == (uint64_t)class_146514960__vf6) {
-            class_146514960__vf6(v9, a2, a3, __noarg, v1, 0, v6, __noarg, 0, v12);
+            if (v12 == 0) goto L_b8;
+        } else if (((uint8_t (*)(FD_ANYARGS))((fn_t)v11))(v10)   == 0) goto L_b8;
+        sub_1401f1840(v10, a2, v6, v5);
+        v13 = a1->f0x99_8;
+        v14 = (uint64_t)v10->vt->vf6__purecall;
+        if (v14 == (uint64_t)class_146514960__vf6) {
+            class_146514960__vf6(v10, a2, a3, __noarg, v1, 0, v6, __noarg, 0, v13);
         } else {
-            ((fn_t)v13)(v9, a2, a3, a4, v1, v2, v6, v3, v4, v12);
+            ((fn_t)v14)(v10, a2, a3, a4, v1, v2, v6, v3, v4, v13);
         }
     L_b8:
-        v8 = v8 + 8;
-        if ((uint64_t)v7 << 3 == v8) break;
+        v9 = v9 + 8;
+        if (v8 == v9) break;
     }
     return;
 }

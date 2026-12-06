@@ -86,7 +86,7 @@ void sub_140867390(uint64_t a1, uint64_t a2, uint32_t a3, uint8_t a4);
 int8_t sub_1408673c0(uint8_t a1, int32_t a2);
 int8_t sub_140867440(struct s_140867440_0 *a1, struct s_140867440_1 *a2, struct s_140867440_2 *a3);
 void sub_140867550(struct s_140867550_0 *a1, uint8_t a2);
-int8_t sub_140867a20(struct s_140867a20_0 *a1);
+void sub_140867a20(struct s_140867a20_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -6,7 +6,7 @@ extern "C" {
 
 struct _RTL_CRITICAL_SECTION;
 
-int32_t sub_1421a4163(struct _RTL_CRITICAL_SECTION *a1);
+void sub_1421a4163(struct _RTL_CRITICAL_SECTION *a1);
 
 #ifdef __cplusplus
 }

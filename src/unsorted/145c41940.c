@@ -35,7 +35,7 @@ void sub_145c41940(void)
     *(uint8_t *)&g_149fd6222 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0x566dad8c);
     *(uint8_t *)&g_149fd6223 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0xe39cedfb);
     *(uint8_t *)&g_149fd6224 = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v2, 0xc642492);
-    v3 = sub_1408e8930(0x40eeecb4, 0);
+    v3 = sub_1408e8930(0x40eeecb4, 0, 146);
     v4 = *(v256_t *)&g_146176120;
     *(uint16_u *)&g_149fd6230 = v3;
     *(uint32_u *)local_54 = 0;

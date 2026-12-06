@@ -137,7 +137,7 @@ extern uint8_t g_149edd99f;
 extern uint8_t g_149edda58[];
 
 void sub_1458e6040(void);
-uint128_t sub_1458e67a0(void);
+void sub_1458e67a0(void);
 void *sub_1458e67d0(void *a1);
 
 #ifdef __cplusplus

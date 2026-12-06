@@ -6,11 +6,11 @@
 #include "unsorted/144d9fbe0.h"
 #include "unsorted/145109ec0.h"
 
-float sub_1448521b0(void *a1, void *a2, float a3)
+void sub_1448521b0(void *a1, void *a2, float a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v10, v12, v13, v14, v16, v17, v18, v19, v21, v22, v23, v24,
         v26, v27;
-    float v9, v11, v15, v20, v25, v28;
+    float v9, v11, v15, v20, v25;
     uint128_t local_98;
 
     v1 = v_shuffle32x4(v_fsub32x4(*(uint128_t *)a1, *(uint128_u *)a2), 0, 0, 1, 6, 3);
@@ -47,7 +47,6 @@ float sub_1448521b0(void *a1, void *a2, float a3)
     v25 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7)));
     v26 = insert128(0x3f2aaaab, as_u32(f32_fma(v25, 0.6666667f, 0.33333334f)), 0, 32) & insert128(0xbf000000, (uint32_t)-(int32_t)(-0.5f < v25), 0, 32);
     v27 = sub_144d9ff70(&g_149eddba8, insert128(v26, as_u32(f32_fma(v11, as_f32((uint32_t)v26), 1.0f)), 0, 32));
-    v28 = as_f32((uint32_t)v27) * *(float_u *)&g_149edcd08;
-    *(float_u *)&g_149edcd08 = v28;
-    return v28;
+    *(float_u *)&g_149edcd08 = as_f32((uint32_t)v27) * *(float_u *)&g_149edcd08;
+    return;
 }

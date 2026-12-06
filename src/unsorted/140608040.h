@@ -23,7 +23,7 @@ extern uint64_t g_14928dc58;
 extern uint32_t g_149f13f6c;
 extern uint64_t g_149f13f70;
 
-void sub_140608040(uint64_t a1, struct s_140608040_1 *a2);
+uint64_t sub_140608040(uint64_t a1, struct s_140608040_1 *a2);
 void sub_1406080d0(uint32_t a1);
 
 #ifdef __cplusplus

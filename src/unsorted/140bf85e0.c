@@ -18,9 +18,9 @@ void sub_140bf85e0(uint32_t a1, void *a2)
     if (a1 == 0) {
         return;
     }
-    v1 = a2;
+    v1 = a2 + ((uint64_t)a1 << 3);
     do {
-        v2 = *(ptr_u *)v1;
+        v2 = *(ptr_u *)a2;
         v3 = v2->f0x14_32;
         if (v3 == 0) goto continue_b8;
         v4 = 0;
@@ -32,7 +32,7 @@ void sub_140bf85e0(uint32_t a1, void *a2)
             v8 = (uint32_t)v7;
             VCALL(v6, 21)(v6, v8);
             v9 = v2->f0xac_32;
-            if (__builtin_expect(!!(v9 != 0), 0)) {
+            if (v9 != 0) {
                 v10 = (void *)v2->f0xb0_64;
                 v11 = v10 + ((uint64_t)v9 << 3);
                 local_48 = (uint64_t)v11;
@@ -57,7 +57,7 @@ void sub_140bf85e0(uint32_t a1, void *a2)
             v4 = v4 + 1;
         } while (v4 < v5);
     continue_b8:
-        v1 = v1 + 8;
-    } while ((uint64_t)v1 != (uint64_t)a2 + ((uint64_t)a1 << 3));
+        a2 = a2 + 8;
+    } while (a2 != v1);
     return;
 }

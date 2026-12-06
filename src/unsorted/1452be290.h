@@ -223,7 +223,6 @@ extern const uint8_t g_1463c9af0[];
 extern const uint8_t g_1463cba58[];
 extern const uint8_t g_1463d52f0[];
 extern const uint8_t g_1463d5530[];
-extern const uint8_t g_146754e94[];
 extern uint64_t g_147f0a438;
 
 void sub_1452be290(struct s_1452be290_0 *a1, struct s_1452be290_1 *a2);
@@ -238,12 +237,12 @@ uint64_t sub_1452bfb50(struct s_1452bfb50_0 *a1, uint64_t a2);
 void sub_1452bfbc0(struct s_1452bfbc0_0 *a1, struct s_1452bfbc0_1 *a2, struct s_1402191e0_0 *a3, uint8_t a4);
 void sub_1452bfdb0(struct s_1452bfdb0_0 *a1, struct s_1452bfdb0_1 *a2, struct s_1452bfdb0_2 *a3);
 int32_t sub_1452c0370(struct s_1452c0370_0 *a1, uint32_t a2, uint64_t a3);
-uint64_t sub_1452c0480(void *a1, struct s_1452c0480_1 *a2, struct s_1452c0480_2 *a3);
+void sub_1452c0480(void *a1, struct s_1452c0480_1 *a2, struct s_1452c0480_2 *a3);
 int32_t sub_1452c2450(struct s_1452c2450_0 *a1, uint32_t a2, uint64_t a3);
-uint64_t sub_1452c2560(struct s_1452c2560_0 *a1, struct s_1452c2560_1 *a2);
+void sub_1452c2560(struct s_1452c2560_0 *a1, struct s_1452c2560_1 *a2);
 int32_t sub_1452c43b0(struct s_1452c43b0_0 *a1, uint32_t a2, uint64_t a3);
 uint64_t sub_1452c44c0(struct s_1452c44c0_0 *a1);
-uint64_t sub_1452c44f0(void *a1, struct s_1452c44f0_1 *a2, struct s_1452c44f0_2 *a3);
+void sub_1452c44f0(void *a1, struct s_1452c44f0_1 *a2, struct s_1452c44f0_2 *a3);
 
 #ifdef __cplusplus
 }

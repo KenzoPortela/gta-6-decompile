@@ -5,7 +5,6 @@ extern "C" {
 #include "fd_prelude.h"
 #include "unsorted/1440d7ed0.h"
 #define s_141a24da0_32 s_1400016d0_33
-#define s_141a24da0_0 s_1401774e0_36
 #define s_141a24df0_33 s_140c2faa0_35
 
 #define FD_SLOTS_class_1465a5750 FD_SLOTS_class_1465a5220 \
@@ -20,7 +19,7 @@ _Static_assert(sizeof(struct class_1465a5750_vtbl) == 1240, "");
 #define FD_FIELDS_class_1465a5750 FD_FIELDS_class_1465a5220
 struct class_1465a5750 { union { struct class_1465a5750_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465a5750 
 #ifdef __cplusplus
-int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf29(); int8_t vf139(); int8_t vf149(); int8_t vf150(); struct class_1465a5750 * ctor(struct s_140001830_35 *a2); struct class_1465a5750 * deleting_dtor(uint32_t a2); struct class_1465a5750 * vf4(); void * vf154(void *a2); void vf31();
+int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf29(); int8_t vf139(); int8_t vf149(); int8_t vf150(); struct class_1465a5750 * ctor(struct s_140001830_35 *a2); struct class_1465a5750 * deleting_dtor(uint32_t a2); struct class_1465a5750 * vf4(); uint64_t vf31(); void * vf154(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465a5750) == 2936, "");
@@ -29,6 +28,7 @@ struct s_141a24df0_32 {
     uint64_t f0x6e68_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141a24df0_32) == 28272, "");
+#define s_141a24da0_0 class_1463ca1c0
 
 struct class_1465a5750;
 

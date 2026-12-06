@@ -1,13 +1,14 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143b0bea0.h"
+#include "unsorted/140126df0.h"
 #include "unsorted/143b0bd60.h"
 
-void class_146528df0::vf2()
+struct s_140126df0_0 *class_146528df0::vf2()
 {
-    uint64_t v1;
+    struct s_143b0bea0_16 *v1;
 
-    v1 = (this->f0x8_64 & 0xfffffffffffffff0) + 257;
-    *(uint8_t *)v1 = *(uint8_t *)v1 | 0x20;
-    return;
+    v1 = (struct s_143b0bea0_16 *)(this->f0x8_64 & 0xfffffffffffffff0);
+    v1->f0x101_8 = v1->f0x101_8 | 0x20;
+    return v1;
 }

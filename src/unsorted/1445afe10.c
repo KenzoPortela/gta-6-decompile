@@ -3,8 +3,9 @@
 #include "unsorted/1445afe10.h"
 #include "unsorted/140e758e0.h"
 #include "unsorted/144596410.h"
+#include "unsorted/1445af610.h"
 
-void class_146634c20__vf9(uint64_t a1, struct s_1445afe10_1 *a2)
+struct class_146638ef0 *class_146634c20__vf9(uint64_t a1, struct s_1445afe10_1 *a2)
 {
     struct s_1445afe10_32 *v1;
     uint64_t v2;
@@ -22,5 +23,5 @@ void class_146634c20__vf9(uint64_t a1, struct s_1445afe10_1 *a2)
     if (v3 != NULL) {
         v3->vt = (void *)&g_146638ef0;
     }
-    return;
+    return v3;
 }

@@ -5,7 +5,7 @@
 int32_t sub_1425aef40(uint32_t a1, uint32_t a2, void *a3)
 {
     uint32_t v1, v3;
-    int32_t v2;
+    int32_t v2, v4;
 
     if ((int32_t)a1 < 65) {
         v1 = *(uint32_u *)a3;
@@ -13,7 +13,8 @@ int32_t sub_1425aef40(uint32_t a1, uint32_t a2, void *a3)
         if (v2 != 0) {
             v3 = v2;
         } else {
-            *(uint32_u *)a3 = (int32_t)(v1 + 1) % (int32_t)sub_1425aeff0(a1);
+            v4 = v1 + 1;
+            *(uint32_u *)a3 = v4 % (int32_t)sub_1425aeff0(a1);
             v3 = 0;
         }
     } else {

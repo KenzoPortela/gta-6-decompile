@@ -16,7 +16,6 @@ struct s_140604fb0_0 *sub_140604fb0(struct s_140604fb0_0 *a1, struct s_140604fb0
 {
     uint8_t v1;
     uint32_t v2;
-    void *v3, *v4, *v5;
 
     sub_144f28890(a1);
     v1 = a2->f0x48_8;
@@ -28,21 +27,19 @@ struct s_140604fb0_0 *sub_140604fb0(struct s_140604fb0_0 *a1, struct s_140604fb0
         }
         switch ((uint64_t)v2) {
         case 0:
-            v3 = (void *)a1 + 32;
             a1->f0x8_8 = a2->f0x8_8;
             a1->f0x0_64 = a2->f0x0_64;
-            a1->f0x18_64 = (uint64_t)v3;
+            a1->f0x18_64 = (uint64_t)a1 + 32;
             a1->f0x10_64 = 4;
-            sub_140605080((void *)a1 + 16, (void *)a2 + 16, v3);
+            sub_140605080((void *)a1 + 16, (void *)a2 + 16);
             a1->f0x44_8 = a2->f0x44_8;
             break;
         case 1: case 2:
-            v4 = (void *)a1 + 32;
             a1->f0x8_8 = a2->f0x8_8;
             a1->f0x0_64 = a2->f0x0_64;
-            a1->f0x18_64 = (uint64_t)v4;
+            a1->f0x18_64 = (uint64_t)a1 + 32;
             a1->f0x10_64 = 4;
-            sub_140605080((void *)a1 + 16, (void *)a2 + 16, v4);
+            sub_140605080((void *)a1 + 16, (void *)a2 + 16);
             break;
         case 3:
             goto L_140604fca;
@@ -54,17 +51,16 @@ struct s_140604fb0_0 *sub_140604fb0(struct s_140604fb0_0 *a1, struct s_140604fb0
         return a1;
     }
 L_140604fca:
-    v5 = (void *)a1 + 32;
     a1->f0x8_8 = a2->f0x8_8;
     a1->f0x0_64 = a2->f0x0_64;
-    a1->f0x18_64 = (uint64_t)v5;
+    a1->f0x18_64 = (uint64_t)a1 + 32;
     a1->f0x10_64 = 4;
-    sub_140605080((void *)a1 + 16, (void *)a2 + 16, v5);
+    sub_140605080((void *)a1 + 16, (void *)a2 + 16);
     a1->f0x48_8 = a2->f0x48_8;
     return a1;
 }
 
-void sub_140605080(struct s_140605080_0 *a1, struct s_140605080_1 *a2, uint64_t a3)
+void sub_140605080(struct s_140605080_0 *a1, struct s_140605080_1 *a2)
 {
     uint32_t v1, v4;
     void *v2, *v3, *v5, *v6, *v7, *v8, *v9, *v10;

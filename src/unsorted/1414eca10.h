@@ -10,7 +10,7 @@ extern "C" {
 #define s_1414eca10_33 s_140001440_34
 #define s_1414eca10_34 s_140003a10_33
 #define s_1414ece70_0 s_140606b60_34
-#define s_1414ecf60_0 s_14006bd80_33
+#define s_1414ecf60_0 s_140036d30_32
 
 struct s_1414eca10_0 {
     uint8_t _pad_0x0[4820];
@@ -82,14 +82,14 @@ struct s_1414ecd20_0;
 struct s_1414ecd40_0;
 struct s_140606b60_34;
 struct s_140826660_1;
-struct s_14006bd80_33;
+struct s_140036d30_32;
 struct s_1414ecfd0_0;
 
-int8_t sub_1414eca10(struct s_1414eca10_0 *a1, uint8_t a2);
+void sub_1414eca10(struct s_1414eca10_0 *a1, uint8_t a2);
 void sub_1414ecd20(struct s_1414ecd20_0 *a1, uint8_t a2);
 void sub_1414ecd40(struct s_1414ecd40_0 *a1, uint8_t a2);
 void sub_1414ece70(struct s_1414ece70_0 *a1);
-uint128_t sub_1414ece80(struct s_1414ece80_0 *a1, uint8_t a2);
+void sub_1414ece80(struct s_1414ece80_0 *a1, uint8_t a2);
 void sub_1414ecf60(struct s_1414ecf60_0 *a1, void *a2);
 void sub_1414ecfd0(struct s_1414ecfd0_0 *a1, void *a2);
 

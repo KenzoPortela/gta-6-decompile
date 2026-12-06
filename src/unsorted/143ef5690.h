@@ -31,7 +31,7 @@ struct s_143ef5690_0;
 struct s_143ef57b0_0;
 
 void *sub_143ef5690(struct s_143ef5690_0 *a1, void *a2);
-void sub_143ef57b0(struct s_143ef57b0_0 *a1);
+void *sub_143ef57b0(struct s_143ef57b0_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -9,16 +9,18 @@ int8_t sub_141a57130(struct s_141a57130_0 *a1)
 {
     void *v1;
     uint64_t v2;
+    uint8_t v3;
 
     if (a1 == NULL) {
         return 0;
     }
     v1 = (void *)sub_144f3ea40(*(uint64_u *)(sub_144da10f0(a1->f0x9c_32) + 1632), 68);
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 149)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 149))(v1)   != 0) {
             v2 = VCALL(v1, 150)(v1);
+            v3 = 1;
             if ((uint8_t)v2 == 0) {
-                return 1;
+                return v3;
             }
         }
     }

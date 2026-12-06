@@ -23,7 +23,7 @@ void class_1466ccf90::vf12()
     v2 = (struct s_1421396a0_32 *)this->f0x10_64;
     v3 = (struct s_1421396a0_33 *)sub_1451af120((uint16_t)v2->f0x0_32, v2->f0x50_64);
     v4 = sub_140883a50(v3, v1);
-    v5 = (struct s_1402f1ec0_0 *)sub_144dc2c90(this->f0x18_32, ((struct s_1414e0810_1 *)(this->f0x20_64)));
+    v5 = (struct s_1402f1ec0_0 *)sub_144dc2c90(this->f0x18_32, this->f0x20_64);
     if (v5 != NULL) {
         if ((uint8_t)v4 != 0) {
             if (v3->f0x30_32 != 4) {

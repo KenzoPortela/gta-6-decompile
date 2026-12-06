@@ -62,13 +62,13 @@ extern "C" {
 #define s_142b166c0_1 s_1400095e0_32
 #define s_142b166c0_32 s_140245e50_0
 #define s_142b166c0_33 s_140001550_33
-#define s_142b166c0_34 s_140003ab0_36
+#define s_142b166c0_34 s_140001140_32
 #define s_142b166c0_36 s_140088f00_0
 #define s_142b166c0_38 s_140070be0_0
 #define s_142b166c0_40 s_140070be0_0
 #define s_142b166c0_41 s_1400095e0_32
-#define s_142b16d00_0 s_140096f50_45
-#define s_142b16d00_1 s_140096f50_45
+#define s_142b16d00_0 s_140096f50_41
+#define s_142b16d00_1 s_140096f50_41
 #define s_142b16e40_3 s_140004ce0_1
 #define s_142b16e40_32 s_140005030_32
 #define s_142b16e40_33 s_140005030_32
@@ -135,9 +135,9 @@ extern "C" {
 #define s_142b19020_32 s_141bfb660_2
 #define s_142b19020_33 s_14004cb50_0
 #define s_142b19020_34 s_140384c90_32
-#define s_142b19020_35 s_140003ab0_36
+#define s_142b19020_35 s_140001140_32
 #define s_142b19020_36 s_140003fc0_0
-#define s_142b19020_37 s_140003ab0_36
+#define s_142b19020_37 s_140001140_32
 #define s_142b19ab0_32 s_140106fd0_42
 #define s_142b19b80_1 s_140003fc0_0
 #define s_142b19b80_32 s_142b15b80_32
@@ -187,7 +187,7 @@ _Static_assert(sizeof(struct class_14632e090_vtbl) == 48, "");
     uint64_t f0x8_64;
 struct class_14632e030 { union { struct class_14632e030_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14632e030 
 #ifdef __cplusplus
-struct class_14632e030 * sub_142b17f60(struct class_14632e030 *a2); void vf2(void *a2);
+struct class_14632e030 * sub_142b17f60(struct class_14632e030 *a2); uint64_t vf2(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14632e030) == 16, "");
@@ -203,7 +203,7 @@ _Static_assert(sizeof(struct class_14632e060) == 16, "");
     uint8_t _pad_0x8[24];
 struct class_14632e090 { union { struct class_14632e090_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14632e090 
 #ifdef __cplusplus
-int64_t vf2(void *a2); void vf0(); void vf4(uint8_t a2);
+int64_t vf2(void *a2); uint64_t vf0(); void vf4(uint8_t a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14632e090) == 32, "");
@@ -423,8 +423,8 @@ struct s_140003fc0_0;
 struct s_140054850_0;
 struct s_142b162e0_0;
 struct s_1400095e0_32;
-struct s_140096f50_45;
-struct s_140096f50_45;
+struct s_140096f50_41;
+struct s_140096f50_41;
 struct s_140004ce0_1;
 struct s_1400f1680_0;
 struct s_140123730_33;

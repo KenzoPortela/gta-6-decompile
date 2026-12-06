@@ -5,19 +5,20 @@
 
 void sub_1417c5130(void *a1, uint16_t a2, struct class_1463d3880 *a3)
 {
-    uint64_t v1;
-    void *v2;
+    uint64_t v1, v2;
+    void *v3;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint32_t)a2 << 3;
+    v2 = 0;
     do {
-        v2 = *(ptr_u *)(a1 + v1);
-        if (v2 != NULL) {
-            VCALL(v2, 1)(v2, a3);
+        v3 = *(ptr_u *)(a1 + v2);
+        if (v3 != NULL) {
+            VCALL(v3, 1)(v3, a3);
         }
-        v1 = v1 + 8;
-    } while ((uint32_t)a2 << 3 != v1);
+        v2 = v2 + 8;
+    } while (v1 != v2);
     return;
 }

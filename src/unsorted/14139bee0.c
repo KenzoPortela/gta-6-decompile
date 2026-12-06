@@ -17,11 +17,11 @@ void sub_14139bef0(struct s_14139bef0_0 *a1, uint32_t a2)
 {
     struct s_14139bef0_32 *v1;
     uint8_t v2, v17;
-    bool v3;
+    bool v3, v20;
     float v4, v5, v15, v18;
     struct s_14139bef0_33 *v6;
-    uint128_t v7, v8, v10, v11, v12, v13, v14, v20, v21;
-    void *v9, *v19, *v22;
+    uint128_t v7, v8, v10, v11, v12, v13, v14, v21, v22;
+    void *v9, *v19, *v23;
     uint64_t v16;
     uint8_t local_60[18];
 
@@ -70,7 +70,7 @@ void sub_14139bef0(struct s_14139bef0_0 *a1, uint32_t a2)
         if (v17 != 3) {
             if ((v1->f0x18_8 & 0x20) == 0) {
                 if (v17 != 1) {
-                    if ((uint8_t)VCALL(v1, 97)(v1, local_60)   == 0) goto L_b17;
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 97))(v1, local_60)   == 0) goto L_b17;
                 }
                 if ((uint8_t)sub_141f85db0(v1->f0x10_32) != 0) {
                     sub_1402b4400(v1, local_60);
@@ -81,17 +81,18 @@ void sub_14139bef0(struct s_14139bef0_0 *a1, uint32_t a2)
         }
     L_b17:
         VCALL(v1, 106)(v1);
-        v18 = as_f32((uint32_t)VCALL(v1, 7)(v1, a1->f0x60_64, 1, 0, 0));
+        v18 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v1, 7))(v1, a1->f0x60_64, 1, 0, 0));
     } else {
         v19 = (void *)v1->f0x8_64;
-        v18 = as_f32((uint32_t)VCALL(v19, 6)(v19));
+        v18 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v19, 6))(v19));
     }
-    v20 = (uint128_t)as_u32(v18 * v5);
-    v21 = v_shuffle32x4(v20, v20, 0, 0, 0, 0);
-    if (v18 == 3.4028235e38f) {
-        v21 = u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
+    v20 = f32_unordered(v18, 3.4028235e38f);
+    v21 = (uint128_t)as_u32(v18 * v5);
+    v22 = v_shuffle32x4(v21, v21, 0, 0, 0, 0);
+    if (!f32_lessgreater(v18, 3.4028235e38f) && !v20) {
+        v22 = u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff);
     }
-    v22 = (void *)a1 + 64;
-    *(uint128_t *)v22 = v_fmin_x86_32x4(v_fmul32x4(v_shuffle32x4((uint128_t)as_u32(v4), (uint128_t)as_u32(v4), 0, 0, 0, 0), *(uint128_u *)v22), v21);
+    v23 = (void *)a1 + 64;
+    *(uint128_t *)v23 = v_fmin_x86_32x4(v_fmul32x4(v_shuffle32x4((uint128_t)as_u32(v4), (uint128_t)as_u32(v4), 0, 0, 0, 0), *(uint128_u *)v23), v22);
     return;
 }

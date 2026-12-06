@@ -47,9 +47,9 @@ struct s_140221a80_32;
 struct class_14647e510;
 struct s_14080aa90_33;
 
-void sub_14080aa90(struct s_14080aa90_0 *a1, uint32_t a2);
+uint64_t sub_14080aa90(struct s_14080aa90_0 *a1, uint32_t a2);
 uint64_t sub_14080abd0(struct s_14080abd0_0 *a1);
-void sub_14080abe0(struct s_14080abe0_0 *a1, uint32_t a2, struct s_14080abe0_2 *a3, uint64_t a4);
+uint64_t sub_14080abe0(struct s_14080abe0_0 *a1, uint32_t a2, struct s_14080abe0_2 *a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

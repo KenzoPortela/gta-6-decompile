@@ -46,7 +46,7 @@ int8_t sub_14523fe50(uint64_t a1);
 int8_t sub_14523fe70(void);
 void sub_14523fea0(struct s_14523fea0_0 *a1, uint64_t a2);
 void sub_14523ff10(struct s_14523ff10_0 *a1);
-uint64_t sub_14523ff80(struct s_14523ff80_0 *a1);
+void sub_14523ff80(struct s_14523ff80_0 *a1);
 int8_t sub_145240110(struct s_145240110_0 *a1);
 
 #ifdef __cplusplus

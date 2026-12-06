@@ -34,7 +34,7 @@ struct class_146699ce0;
 struct s_140c40b50_0;
 struct s_140c40bc0_0;
 
-void sub_140c40b50(struct s_140c40b50_0 *a1);
+int32_t sub_140c40b50(struct s_140c40b50_0 *a1);
 void sub_140c40bc0(struct s_140c40bc0_0 *a1);
 
 #ifdef __cplusplus

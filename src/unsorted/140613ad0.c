@@ -22,7 +22,7 @@ void sub_140613ae0(struct s_140613ae0_0 *a1)
         v2 = (uint64_t)a1 + (v1 << 3) + 64;
         v3 = *(ptr_u *)v2;
         if (v3 == NULL) goto continue_b5;
-        if ((uint8_t)VCALL(v3, 18)(v3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 18))(v3)   != 0) {
             v4 = *(ptr_u *)v2;
             VCALL(v4, 22)(v4);
         }

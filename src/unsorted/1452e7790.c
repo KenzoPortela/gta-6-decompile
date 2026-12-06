@@ -3,7 +3,7 @@
 #include "unsorted/1452e7790.h"
 #include "unsorted/14059f4a0.h"
 
-void *sub_1452e7790(void *a1, uint32_t a2, void *a3, void *a4, uint32_t a5)
+void sub_1452e7790(void *a1, uint32_t a2, void *a3, void *a4, uint32_t a5)
 {
     void *v1, *v3, *v13;
     uint64_t v2;
@@ -36,5 +36,5 @@ void *sub_1452e7790(void *a1, uint32_t a2, void *a3, void *a4, uint32_t a5)
     v14 = *(uint128_t *)(g_1466dea90 + ((uint32_t)*(uint8_t *)(v13 + 50) << 4));
     *(uint128_t *)a3 = v_fmuladd32x4(v_fneg32x4(v14), v5, *(uint128_u *)v13);
     *(uint128_t *)a4 = v_fmuladd32x4(v14, v9, *(uint128_u *)v13);
-    return v1;
+    return;
 }

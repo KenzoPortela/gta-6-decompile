@@ -65,7 +65,10 @@ void sub_1439c0ad0(uint64_t a1, struct s_1439c0ad0_1 *a2)
             v10 = *(ptr_u *)&g_14abb6918;
             v11 = v9 & 0x1ffff;
             v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
-            if ((~v12 & v10->f0x30_32) != 0 || (v12 & 0x7fe0000) != (v9 & 0xfffe0000)) {
+            if ((~v12 & v10->f0x30_32) != 0) {
+                return;
+            }
+            if ((v12 & 0x7fe0000) != (v9 & 0xfffe0000)) {
                 return;
             }
             v13 = (void *)v10->f0x0_64;

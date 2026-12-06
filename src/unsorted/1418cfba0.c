@@ -62,7 +62,12 @@ int32_t sub_1418cfba0(void *a1)
             return v2;
         }
         v14 = v13->f0x44_32;
-        if (v14 == 0 || ((v6 != 0) & (v14 != v6)) != 0) {
+        if (v14 == 0) {
+            v2 = 0;
+            sub_1450422a0(local_70);
+            return v2;
+        }
+        if (((v6 != 0) & (v14 != v6)) != 0) {
             v2 = 0;
             sub_1450422a0(local_70);
             return v2;

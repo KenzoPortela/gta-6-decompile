@@ -25,7 +25,9 @@ struct class_14647b1f0 * ctor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14647b1f0) == 240, "");
 
-void sub_1416cfa10(void);
+struct class_14647b1f0;
+
+struct class_14647b1f0 *sub_1416cfa10(void);
 
 #ifdef __cplusplus
 }

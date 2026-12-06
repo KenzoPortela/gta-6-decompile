@@ -51,7 +51,7 @@ int32_t sub_143c2c460(struct s_143c2c460_0 *a1, uint32_t a2, uint32_t a3)
         local_58 = v7;
         local_68 = v7;
         if ((uint8_t)sub_144ea88c0(&local_38, &local_48, &local_58, &local_68) != 0) {
-            v8 = (uint32_t)VCALL(v5, 8)(v5, &local_88, &local_58, &local_68);
+            v8 = ((uint32_t (*)(FD_ANYARGS))VCALL(v5, 8))(v5, &local_88, &local_58, &local_68);
             return v8;
         }
     }

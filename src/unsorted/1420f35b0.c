@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1420f35b0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1408f6da0.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/140e5eee0.h"
@@ -16,7 +16,7 @@ uint64_t sub_1420f35b0(void)
 {
     struct s_1420f35b0_32 *v1;
     struct s_1451a42f0_0 *v2;
-    struct s_140e5eee0_0 *v3;
+    struct s_140aeb590_16 *v3;
     uint64_t v4, v5;
     uint32_t local_1c;
 
@@ -30,7 +30,7 @@ uint64_t sub_1420f35b0(void)
             return 0;
         }
     }
-    v3 = (struct s_140e5eee0_0 *)sub_140aeb590(0, *(uint16_u *)&g_147bd5bf0, v2);
+    v3 = (struct s_140aeb590_16 *)sub_140aeb590(0, *(uint16_u *)&g_147bd5bf0, v2);
     if (*(uint16_u *)&g_147bd5bf0 == 0) {
         return (uint64_t)v3;
     }

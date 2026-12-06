@@ -27,10 +27,10 @@ int32_t class_1463bf710::vf32(uint32_t a2, struct s_1400189b0_35 *a3)
     if ((uint8_t)sub_141a8b710(this, 0) != 0) {
         return v1;
     }
-    if ((uint8_t)VCALL(a3, 34)(a3, this->f0x10_64, 0)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 34))(a3, this->f0x10_64, 0)   != 0) {
         return v1;
     }
-    if ((int32_t)VCALL(a3, 3)(a3)   > 456) {
+    if (((int32_t (*)(FD_ANYARGS))VCALL(a3, 3))(a3)   > 456) {
         return v1;
     }
     v3 = a3->f0x10_32;

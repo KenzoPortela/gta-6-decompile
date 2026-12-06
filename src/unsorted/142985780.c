@@ -20,5 +20,5 @@ void sub_142985780(void)
         return;
     }
     sub_1401086f0(v2->f0x50_64);
-    sub_144d9c130(v2); return;
+    sub_144d9c130(v2, 112); return;
 }

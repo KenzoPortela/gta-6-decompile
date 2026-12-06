@@ -16,7 +16,7 @@ int32_t sub_1420af890(struct s_140cad790_0 *a1, struct s_1420af890_1 *a2)
     uint32_t v1, v5, v8;
     struct s_1420af890_32 *v2;
     int16_t v3;
-    uint64_t v4, v7, v9, v10;
+    uint64_t v4, v7, v9, v10, v11, v12;
     struct s_1420af890_33 *v6;
     uint8_t local_c8[160];
 
@@ -61,13 +61,15 @@ int32_t sub_1420af890(struct s_140cad790_0 *a1, struct s_1420af890_1 *a2)
         v4 = v8;
     } while ((uint32_t)v3 != v8);
     if ((int32_t)v5 >= 1) {
-        v9 = 0;
+        v9 = (uint64_t)v5 - 1;
+        v10 = 0;
         for (;;) {
-            v10 = sub_144fe0120(a1, *(uint64_u *)(local_c8 + (v9 << 3) + 88), 1, (__clobbered_r9 & 0xffffffffffffff00) | 1, 1, 1);
-            if ((((uint64_t)v5 - 1 == v9) | (uint8_t)v10) == 1) {
-                return v10;
+            v11 = sub_144fe0120(a1, *(uint64_u *)(local_c8 + (v10 << 3) + 88), 1, (__clobbered_r9 & 0xffffffffffffff00) | 1, 1, 1);
+            v12 = v10 + 1;
+            if (((v9 == v10) | (uint8_t)v11) == 1) {
+                return v11;
             }
-            v9 = v9 + 1;
+            v10 = v12;
         }
     }
     return 0;

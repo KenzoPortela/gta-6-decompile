@@ -5,8 +5,8 @@
 #include "unsorted/1452151f0.h"
 #include "unsorted/1453c8610.h"
 
-void class_1463ddd70__vf8(void)
+uint64_t class_1463ddd70__vf8(void)
 {
     sub_1453c8f20();
-    sub_1452155c0(*(uint64_u *)&g_14a02cf00, 1, 0); return;
+    return sub_1452155c0(*(uint64_u *)&g_14a02cf00, 1, 0);
 }

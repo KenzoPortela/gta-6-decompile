@@ -46,7 +46,7 @@ void sub_144a9e230(struct s_144a9e230_0 *a1, uint128_t a2)
     v5 = 0;
     do {
         v6 = (struct s_144a9e230_34 *)sub_144f2e340(v4->f0x28_64, v5);
-        if ((uint32_t)VCALL(v6, 8)(v6, v5)   != 3) goto continue_b10;
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v6, 8))(v6, v5)   != 3) goto continue_b10;
         if (*(uint8_t *)(sub_144e258f0(v3) + 342) != 1) {
             sub_142500120(v6, a2);
         } else {

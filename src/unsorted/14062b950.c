@@ -9,7 +9,7 @@
 
 void sub_14062b950(void *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v4;
+    uint32_t v1, v2, v3, v4, v5;
     uint8_t local_218[12];
 
     *(uint64_u *)local_218 = 128;
@@ -19,7 +19,8 @@ void sub_14062b950(void *a1, uint32_t a2)
         v2 = v1 & 0xfffffff;
         v3 = v2 != 0xfffffff ? v2 : 0xffffffff;
         v4 = *(uint32_u *)&g_14ab42e90;
-        if (v3 >= v4 && v3 - v4 < *(uint32_u *)&g_14ab42e98) {
+        v5 = v3 - v4;
+        if (v3 >= v4 && v5 < *(uint32_u *)&g_14ab42e98) {
             sub_144da2470(v4, *(uint32_u *)&g_14ab42e94, a1, v1); return;
         }
     }

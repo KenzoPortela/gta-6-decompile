@@ -84,8 +84,11 @@ void sub_14530b540(struct s_14530b540_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
                             v25 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v23 >> 17) & 0x1f) << 3));
                             if (v25 != NULL) {
                                 v26 = *(uint32_u *)(v25->f0x28_64 + (v24 << 2));
-                                if (((v26 >> 17) & 0x3ff) == v23 >> 22 && (v27 = v25->f0x30_32, (v26 & v27) == v27)) {
-                                    if (v25->f0x0_64 != 0) goto L_b11;
+                                if (((v26 >> 17) & 0x3ff) == v23 >> 22) {
+                                    v27 = v25->f0x30_32;
+                                    if ((v26 & v27) == v27) {
+                                        if (v25->f0x0_64 != 0) goto L_b11;
+                                    }
                                 }
                             }
                         }

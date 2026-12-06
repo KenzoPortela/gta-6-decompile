@@ -11,24 +11,26 @@
 #include "unsorted/145431420.h"
 #include "unsorted/1454a7930.h"
 
-void sub_140977620(struct s_140977620_0 *a1)
+int32_t sub_140977620(struct s_140977620_0 *a1)
 {
     struct s_14073c5a0_0 *v1;
 
     v1 = (struct s_14073c5a0_0 *)sub_1454a7930();
     sub_140977650(v1, a1->f0x8_64);
-    sub_144e6a4b0(a1->f0x8_64, 0xffffffff); return;
+    return sub_144e6a4b0(a1->f0x8_64, 0xffffffff);
 }
 
 uint64_t sub_140977650(struct s_14073c5a0_0 *a1, struct s_14073c5a0_2 *a2)
 {
     struct s_140977650_32 *v1;
     uint8_t v2;
+    uint64_t v3;
 
     v1 = (struct s_140977650_32 *)sub_145073c10();
     v2 = v1->f0xc26_8;
+    v3 = ((uint64_t)v1 & 0xffffffffffffff00) | v2;
     if (v2 != 0) {
-        return ((uint64_t)v1 & 0xffffffffffffff00) | v2;
+        return v3;
     }
     sub_145431420(a1);
     return sub_14073c5a0(a1, 6, a2);

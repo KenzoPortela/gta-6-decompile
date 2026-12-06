@@ -11,11 +11,11 @@
 
 void *sub_141de8eb0(struct s_141de8eb0_0 *a1)
 {
-    uint64_t v1, v6, v7, v9, v12;
-    uint32_t v2, v10;
+    uint64_t v1, v5, v7, v8, v10, v13;
+    uint32_t v2, v11;
     uint16_t v3;
     bool v4;
-    void *v5, *v8, *v11;
+    void *v6, *v9, *v12;
     uint8_t local_88[64];
 
     v1 = a1->f0x1d68_64;
@@ -27,22 +27,23 @@ void *sub_141de8eb0(struct s_141de8eb0_0 *a1)
     *(v256_u *)local_88 = v256(0, 0, 0, 0);
     v3 = a1->f0x1964_16;
     v4 = v2 == 1;
+    v5 = v4 ? (uint64_t)"https" : (uint64_t)"http";
     if (v3 != 0) {
         sub_145534890(local_88, ":%d", v3);
     }
-    v5 = (void *)a1 + 6372;
-    v6 = strlen(v5);
-    v7 = strlen(local_88);
-    v8 = (void *)a1 + 6502;
-    v9 = strlen(v8);
-    v10 = sub_144db6ef0(a1->f0x1d8c_32) + ((uint32_t)v7 + (uint32_t)v6 + (uint32_t)v9 + v4) + 9;
-    v11 = (void *)sub_141191590(a1->f0x1e10_64, v10);
-    a1->f0x1d68_64 = (uint64_t)v11;
-    if (v11 == NULL) {
+    v6 = (void *)a1 + 6372;
+    v7 = strlen(v6);
+    v8 = strlen(local_88);
+    v9 = (void *)a1 + 6502;
+    v10 = strlen(v9);
+    v11 = sub_144db6ef0(a1->f0x1d8c_32) + ((uint32_t)v8 + (uint32_t)v7 + (uint32_t)v10 + v4) + 9;
+    v12 = (void *)sub_141191590(a1->f0x1e10_64, v11);
+    a1->f0x1d68_64 = (uint64_t)v12;
+    if (v12 == NULL) {
         v1 = 0;
     } else {
-        v12 = sub_1452d5b70(a1->f0x1d70_64, a1->f0x1d8c_32);
-        sub_144fcb2d0(v11, v10, "%s://%s%s%s%s", v4 ? (uint64_t)"https" : (uint64_t)"http", v5, local_88, v8, v12);
+        v13 = sub_1452d5b70(a1->f0x1d70_64, a1->f0x1d8c_32);
+        sub_144fcb2d0(v12, v11, "%s://%s%s%s%s", v5, v6, local_88, v9, v13);
         v1 = a1->f0x1d68_64;
     }
     return (void *)(v1 != 0 ? v1 : (uint64_t)&g_14678d1bb);

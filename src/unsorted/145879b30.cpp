@@ -4,19 +4,19 @@
 #include "unsorted/1422d1c60.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145879b30(void)
+struct class_14619c7d0 *sub_145879b30(void)
 {
     struct class_14619c7d0 *v1;
 
-    v1 = (struct class_14619c7d0 *)sub_144d9c160(8);
+    v1 = (struct class_14619c7d0 *)sub_144d9c160(8, 8);
     if (v1 != NULL) {
         ((struct class_14619c7d0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_14619c7d0 *class_14619c7d0::ctor()
 {
-    this->vt = ((struct class_14619c7d0_vtbl *)((void *)&g_14619c7d0));
+    this->vt = (void *)&g_14619c7d0;
     return this;
 }

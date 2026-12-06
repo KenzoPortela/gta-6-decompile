@@ -72,6 +72,7 @@ void sub_144993d30(struct s_144993d30_0 *a1, struct s_144993d30_1 *a2, struct s_
 {
     uint32_t v1, v2;
     float v3, v4;
+    bool v5, v6;
 
     a1->f0x8_8 = 0;
     if (a2->f0x0_64 == 0) {
@@ -90,8 +91,10 @@ void sub_144993d30(struct s_144993d30_0 *a1, struct s_144993d30_1 *a2, struct s_
     if (v3 == v4) {
         return;
     }
-    if (v3 == 1.0f) {
-        if (v4 == 0.0f) {
+    v5 = f32_unordered(v3, 1.0f);
+    if (!f32_lessgreater(v3, 1.0f) && !v5) {
+        v6 = f32_unordered(v4, 0.0f);
+        if (!f32_lessgreater(v4, 0.0f) && !v6) {
             a1->f0x8_8 = 1;
         }
     }

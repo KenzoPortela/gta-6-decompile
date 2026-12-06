@@ -42,7 +42,7 @@ struct s_142b45180_0;
 
 extern const uint8_t g_146333710[];
 
-void sub_142b450e0(void);
+struct class_146333710 *sub_142b450e0(void);
 void sub_142b45110(uint64_t a1, struct class_146333710 *a2);
 struct s_142b45180_0 *sub_142b45180(struct s_142b45180_0 *a1);
 

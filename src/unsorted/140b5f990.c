@@ -44,20 +44,23 @@ void sub_140b5f9a0(struct s_140b5f9a0_0 *a1, uint64_t a2)
 
 int8_t sub_140b5fa50(uint32_t a1, void *a2, uint64_t a3)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
+    bool v4;
 
     if (a1 == 0) {
         return 1;
     }
-    v1 = 0;
+    v1 = ((uint64_t)a1 << 3) - 8;
+    v2 = 0;
     for (;;) {
-        v2 = *(uint64_u *)(a2 + v1);
-        if (v2 == a3) break;
-        if (((uint64_t)a1 << 3) - 8 != v1) {
-            v1 = v1 + 8;
+        v3 = *(uint64_u *)(a2 + v2);
+        v4 = v3 != a3;
+        if (v3 == a3) break;
+        if (v1 != v2) {
+            v2 = v2 + 8;
         } else {
             break;
         }
     }
-    return v2 != a3;
+    return v4;
 }

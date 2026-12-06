@@ -16,7 +16,7 @@ extern "C" {
 struct class_14646f650;
 
 uint128_t sub_144ea5700(struct s_144ea5700_0 *a1);
-uint64_t sub_144ea5840(void *a1, uint128_t a2, uint64_t a3);
+void sub_144ea5840(void *a1, uint128_t a2, uint64_t a3);
 float sub_144ea58f0(void *a1, uint128_t a2, uint8_t a3, void *a4);
 
 #ifdef __cplusplus

@@ -17,10 +17,12 @@ struct class_14631a880 * deleting_dtor(uint32_t a2); uint64_t vf1(void *a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14631a880) == 56, "");
 
+struct class_14631a880;
+
 extern const uint8_t g_14631a880[];
 extern const uint8_t g_14631a8a0[];
 
-void sub_141fbd8b0(void);
+struct class_14631a880 *sub_141fbd8b0(void);
 
 #ifdef __cplusplus
 }

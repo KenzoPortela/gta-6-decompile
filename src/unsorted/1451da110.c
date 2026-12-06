@@ -5,7 +5,7 @@
 #include "unsorted/140118050.h"
 #include "unsorted/144d9d730.h"
 
-uint128_t sub_1451da110(struct s_1451da110_0 *a1, struct s_1451da110_1 *a2, uint32_t a3)
+void sub_1451da110(struct s_1451da110_0 *a1, struct s_1451da110_1 *a2, uint32_t a3)
 {
     *(v256_u *)a2 = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a2 + 32) = v256(0, 0, 0, 0);
@@ -14,8 +14,8 @@ uint128_t sub_1451da110(struct s_1451da110_0 *a1, struct s_1451da110_1 *a2, uint
     a2->f0x28_32 = 0x3f800000;
     if (a1 != NULL) {
         if (a1->f0x98_16 > a3) {
-            return sub_144d9d730(((uint64_t)a3 << 6) + a1->f0x90_64, a2);
+            sub_144d9d730(((uint64_t)a3 << 6) + a1->f0x90_64, a2); return;
         }
     }
-    return 0;
+    return;
 }

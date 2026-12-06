@@ -29,7 +29,7 @@ uint64_t class_146614e10::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_1420e3310_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v2->f0x650_64)), 114);
+    v3 = (struct s_1420e3310_34 *)sub_144f3ea40(v2->f0x650_64, 114);
     if (v3 == NULL) {
         return 0;
     }
@@ -37,7 +37,7 @@ uint64_t class_146614e10::vf4(struct s_14004dc20_0 *a2)
     if (v4 != NULL) {
         v5 = v3->f0x5b0_32;
         if (v5 < v4->f0x10_16) {
-            v6 = ((struct s_140003340_34 *)(*(ptr_u *)(v4->f0x8_64 + ((uint64_t)v5 << 3))));
+            v6 = *(ptr_u *)(v4->f0x8_64 + ((uint64_t)v5 << 3));
             if (v6 != NULL) {
                 v7 = this->f0x14_8;
                 v8 = this->f0x15_8 == 0 ? (uint32_t)v7 : (uint32_t)((uint64_t)v7 + 2);

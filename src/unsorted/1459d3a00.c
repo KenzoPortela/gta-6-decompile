@@ -47,7 +47,7 @@ void sub_1459d3aa0(void)
         for (;;) {
             v5 = *(uint64_u *)(v2 + (v3 << 3));
             if (v5 != 0) {
-                sub_144d9c130(v5);
+                sub_144d9c130(v5, 16);
                 v4 = *(uint16_u *)&g_1499ff430;
                 v2 = *(ptr_u *)&g_1499ff428;
             }

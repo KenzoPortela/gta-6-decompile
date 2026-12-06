@@ -11,7 +11,7 @@ int8_t class_146348300::vf2(struct s_142c22c10_1 *a2, void *a3, void *a4)
 
     *(uint8_t *)a4 = 0;
     v1 = a2->f0x30_f32;
-    if ((uint8_t)sub_142c22d00(((struct s_1401648f0_34 *)(a2->f0x10_64))) != 0) {
+    if ((uint8_t)sub_142c22d00(a2->f0x10_64) != 0) {
         v1 = a2->f0x2c_f32;
     }
     if (!(v1 >= 0.0f)) {

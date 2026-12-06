@@ -29,7 +29,7 @@ struct class_1465f1c40 {
         struct __attribute__((packed)) { uint8_t _at_class_1465f1cc0_base[1]; struct class_1465f1cc0 class_1465f1cc0_base; };
     };
 #ifdef __cplusplus
-float sub_1457d4120(); struct class_1465f1c40 * ctor();
+struct class_1465f1c40 * ctor(); void sub_1457d4120();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465f1c40) == 1197, "");

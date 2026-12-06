@@ -9,15 +9,16 @@
 #include "unsorted/1453d8fd0.h"
 #include "unsorted/1453d8fe0.h"
 
-void sub_1413eb7a0(struct s_1413eb7a0_0 *a1)
+int16_t sub_1413eb7a0(struct s_1413eb7a0_0 *a1)
 {
     struct s_1400746e0_0 *v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     v1 = (struct s_1400746e0_0 *)sub_144e29fc0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(a1->f0x6c8_64 + 56) + 152) + 128));
     v2 = sub_1413eb800(*(uint64_u *)(a1->f0x8_64 + 8));
-    *(uint16_u *)((void *)a1 + ((uint64_t)(uint16_t)v2 << 1) + 2192) = (uint16_t)sub_14165f050(a1, v1);
-    return;
+    v3 = sub_14165f050(a1, v1);
+    *(uint16_u *)((void *)a1 + ((uint64_t)(uint16_t)v2 << 1) + 2192) = v3;
+    return v3;
 }
 
 int32_t sub_1413eb800(void *a1)
@@ -27,7 +28,7 @@ int32_t sub_1413eb800(void *a1)
     uint32_t v3, v4;
 
     v1 = (struct s_1413eb800_32 *)sub_1453d8fe0(a1, 0);
-    v2 = (struct s_1413eb800_33 *)sub_1453d8fd0(a1);
+    v2 = (struct s_1413eb800_33 *)sub_1453d8fd0(a1, 0);
     if (v1 == NULL) {
         v3 = 3;
     } else {

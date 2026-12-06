@@ -83,8 +83,8 @@ struct s_140fec760_1;
 
 extern const uint8_t g_1465005f0[];
 
-void sub_140fec6b0(struct s_140fec760_1 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
-void sub_140fec6f0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4);
+struct class_1465005f0 *sub_140fec6b0(struct s_140fec760_1 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
+struct class_146500a10 *sub_140fec6f0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

@@ -58,8 +58,8 @@ void sub_1454c0280(void)
             }
         }
         v11 = ((v10 & 0xf) << 4) + ((uint64_t)(v10 >> 4) * 272 + (uint64_t)v2);
-        if (v11 == (uint64_t)(*(uint32_u *)&g_1477ae3e8 & 0xfffffff) * 272 + *(uint64_u *)&g_1477ae3f0) break;
         v7 = (struct s_1454c0280_32 *)(v11 + 16);
+        if (v11 == (uint64_t)(*(uint32_u *)&g_1477ae3e8 & 0xfffffff) * 272 + *(uint64_u *)&g_1477ae3f0) break;
         v4 = v10;
     }
     return;

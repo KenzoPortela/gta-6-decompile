@@ -80,7 +80,7 @@ void sub_14095ca50(struct s_14095ca50_0 *a1, struct s_14095ca50_1 *a2);
 int32_t sub_14095ca90(struct s_14095ca90_0 *a1, struct s_14095ca90_1 *a2, struct s_14004d4a0_0 *a3);
 int8_t sub_14095cdc0(struct s_14095cdc0_0 *a1, struct s_14004d4a0_0 *a2, uint32_t a3, uint32_t a4);
 void sub_14095ce30(void *a1, uint32_t a2);
-uint64_t sub_14095ce50(struct s_1401ff510_0 *a1);
+void sub_14095ce50(struct s_1401ff510_0 *a1);
 void sub_14095ce60(struct s_14095ce60_0 *a1);
 void sub_14095ce70(struct s_14095ce70_0 *a1, uint64_t a2, uint32_t a3);
 

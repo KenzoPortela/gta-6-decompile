@@ -9,7 +9,7 @@ struct s_141c17100_0 *sub_141c17100(struct s_141c17100_0 *a1, uint32_t a2, struc
 {
     v256_t v1;
     struct s_141c17100_32 *v2, *v3;
-    uint32_t v4;
+    uint32_t v4, v5;
     uint32_t local_1c;
 
     *(v256_u *)a1 = v256(0, 0, 0, 0);
@@ -22,13 +22,12 @@ struct s_141c17100_0 *sub_141c17100(struct s_141c17100_0 *a1, uint32_t a2, struc
     v3 = (struct s_141c17100_32 *)a1->f0x18_64;
     if (v3 != v2) {
         if (v2 != NULL) {
-            v2->f0x10_32 = v2->f0x10_32 + 1;
+            v4 = atomic_add32((uint64_t)&v2->f0x10_32, 1);
             v3 = (struct s_141c17100_32 *)a1->f0x18_64;
         }
         if (v3 != NULL) {
-            v4 = v3->f0x10_32;
-            v3->f0x10_32 = v4 - 1;
-            if (v4 == 1) {
+            v5 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
+            if (v5 == 1) {
                 VCALL(v3, 0)(v3, 1);
             }
         }

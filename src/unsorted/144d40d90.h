@@ -15,7 +15,7 @@ struct class_14663e220;
 struct class_14663e220;
 struct s_14041fc70_0;
 
-void class_146745af0__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d40d90_2 *a3);
+uint64_t class_146745af0__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d40d90_2 *a3);
 
 #ifdef __cplusplus
 }

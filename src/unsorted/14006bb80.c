@@ -5,20 +5,22 @@
 int32_t sub_14006bb80(void *a1, int16_t a2, uint32_t a3)
 {
     uint64_t rax;
-    void *v1;
-    uint64_t v2;
+    uint32_t v1;
+    void *v2;
+    uint64_t v3;
 
+    v1 = (rax & 0xffffffffffff0000) | 0xffff;
     if (a2 < 1) {
-        return (rax & 0xffffffffffff0000) | 0xffff;
+        return v1;
     }
-    v1 = a1 + 8;
-    v2 = 0;
-    while (*(uint32_u *)v1 != a3) {
-        v2 = v2 + 1;
-        if ((uint16_t)a2 == v2) {
-            return (rax & 0xffffffffffff0000) | 0xffff;
+    v2 = a1 + 8;
+    v3 = 0;
+    while (*(uint32_u *)v2 != a3) {
+        v3 = v3 + 1;
+        if ((uint16_t)a2 == v3) {
+            return v1;
         }
-        v1 = v1 + 112;
+        v2 = v2 + 112;
     }
-    return v2;
+    return v3;
 }

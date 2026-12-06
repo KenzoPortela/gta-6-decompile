@@ -103,13 +103,13 @@ void sub_1438253b0(void);
 void sub_1438253f0(void);
 void sub_143825430(void);
 void sub_143825440(void);
-void sub_143825490(void);
+uint64_t sub_143825490(void);
 void sub_1438254f0(void);
 void sub_143825510(void);
 void sub_143825560(void);
-void sub_1438255c0(void);
+int32_t sub_1438255c0(void);
 struct class_14659e650 *sub_143825600(void);
-void sub_143825610(struct s_143825610_0 *a1);
+uint64_t sub_143825610(struct s_143825610_0 *a1);
 void sub_143825630(struct s_143825630_0 *a1, struct s_143825630_1 *a2);
 void sub_143825b40(struct s_143825b40_0 *a1);
 

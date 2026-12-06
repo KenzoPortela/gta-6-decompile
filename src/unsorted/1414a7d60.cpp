@@ -6,19 +6,22 @@
 
 void class_146472740::vf2()
 {
-    uint32_t v1;
-    int32_t v2, v3;
-    uint64_t v4;
+    void *v1;
+    uint32_t v2, v6;
+    int32_t v3, v4;
+    uint64_t v5;
 
     if ((int32_t)this->f0xb8_32 > 0) {
-        v1 = 0;
+        v1 = (void *)this + 16;
+        v2 = 0;
         for (;;) {
-            v2 = v1 + 1;
-            v3 = this->f0xb4_32 + v2;
-            v4 = (int64_t)v3 * 1717986919;
-            sub_1414a7de0(this->f0x8_32, *(uint32_u *)(((char *)((void *)this)) + 16 + ((int64_t)(int32_t)(v3 - ((uint32_t)((int64_t)v4 >> 34) + (uint32_t)(v4 >> 63)) * 10) << 4)));
-            if (v2 >= (int32_t)this->f0xb8_32) break;
-            v1 = v2;
+            v3 = v2 + 1;
+            v4 = this->f0xb4_32 + v3;
+            v5 = (int64_t)v4 * 1717986919;
+            v6 = this->f0x8_32;
+            sub_1414a7de0(v6, *(uint32_u *)(v1 + ((int64_t)(int32_t)(v4 - ((uint32_t)((int64_t)v5 >> 34) + (uint32_t)(v5 >> 63)) * 10) << 4)));
+            if (v3 >= (int32_t)this->f0xb8_32) break;
+            v2 = v3;
         }
     }
     this->f0xb8_32 = 0;

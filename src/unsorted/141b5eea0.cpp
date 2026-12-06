@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/141b5eea0.h"
 #include "unsorted/14000aa70.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/1400be6b0.h"
@@ -34,11 +34,11 @@ int32_t class_1465cc450::vf5()
     uint128_t local_78;
     uint8_t local_68[12];
 
-    v1 = (struct s_141b5eea0_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
+    v1 = (struct s_141b5eea0_32 *)sub_144db7a60(this->f0x10_64);
     if (v1 == NULL) {
         return 0;
     }
-    v2 = (struct s_141b5f050_1 *)sub_140567cc0(((struct class_1465cc290 *)(this)));
+    v2 = (struct s_141b5f050_1 *)sub_140567cc0(this);
     if (v2 == NULL) {
         return 0;
     }
@@ -49,7 +49,7 @@ int32_t class_1465cc450::vf5()
             return (rbx & 0xffffffffffffff00) | 1;
         }
     }
-    local_78 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+    local_78 = *(uint128_t *)((void *)v1 + 112);
     sub_144dc3790(&local_78, local_68);
     v5 = *(float_u *)&local_68[8];
     v6 = (struct s_141b5eea0_34 *)sub_1454f3a40(v1->f0x9c_32);
@@ -76,13 +76,13 @@ int32_t class_1465cc450::vf5()
         return 0;
     }
     if (v3->f0x18_f32 >= as_f32((uint32_t)v9) / as_f32(as_u32(v11) & 0x7fffffff)) {
-        v12 = sub_145918ff0(((struct class_1463e5de0 *)(v1->f0x20_64)), v1->f0x9c_32);
+        v12 = sub_145918ff0(v1->f0x20_64, v1->f0x9c_32, 0);
         if (!(as_f32((uint32_t)sub_140faa580(v1)) >= as_f32((uint32_t)v12))) {
             return 0;
         }
         v13 = v3->f0x20_16;
         *(uint8_t *)local_88 = 1;
-        sub_1408819c0(((struct s_1400016d0_33 *)(v1)), v3->f0x1c_32, local_88, v13);
+        sub_1408819c0(v1, v3->f0x1c_32, local_88, v13);
         if (v3->f0x22_8 == 1) {
             sub_1442e3d20(v1, v7, v9);
         }

@@ -40,8 +40,8 @@ struct s_1417019c0_2;
 struct s_1402bc1e0_32;
 struct s_1400b5480_35;
 
-void sub_1417019c0(uint64_t a1, uint64_t a2, struct s_1417019c0_2 *a3, struct s_14041fc70_0 *a4, uint32_t a5, uint64_t a6);
-void sub_141701a00(struct s_141701a00_0 *a1, struct s_141701a00_1 *a2, struct s_14041fc70_0 *a3, uint32_t a4, uint64_t a5);
+uint64_t sub_1417019c0(uint64_t a1, uint64_t a2, struct s_1417019c0_2 *a3, struct s_14041fc70_0 *a4, uint32_t a5, uint64_t a6);
+uint64_t sub_141701a00(struct s_141701a00_0 *a1, struct s_141701a00_1 *a2, struct s_14041fc70_0 *a3, uint32_t a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

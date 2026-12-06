@@ -12,7 +12,7 @@
 #include "unsorted/144eb7710.h"
 #include "unsorted/144f27ff0.h"
 
-void sub_144db77b0(struct class_14633bc60 *a1, int8_t a2)
+int32_t sub_144db77b0(struct class_14633bc60 *a1, int8_t a2)
 {
     struct s_144db77b0_32 *v1;
     uint64_t local_40;
@@ -26,8 +26,7 @@ void sub_144db77b0(struct class_14633bc60 *a1, int8_t a2)
     *(ptr_u *)&local_38[16] = (void *)sub_1401167b0;
     *(ptr_u *)&local_38[24] = (void *)sub_140004380;
     sub_144f28190(v1->f0x78_64, (uint8_t)a2, local_38);
-    sub_144db78b0(*(uint64_u *)(sub_144db7840(a1->f0x8_64) + 120), (uint8_t)a2);
-    return;
+    return sub_144db78b0(*(uint64_u *)(sub_144db7840(a1->f0x8_64) + 120), (uint8_t)a2);
 }
 
 void *sub_144db7840(void *a1)
@@ -53,7 +52,7 @@ uint64_t sub_144db7870(void *a1)
     return *(uint64_u *)(*(uint64_u *)(a1 + ((uint64_t)v3 << 3) + 160) + 24);
 }
 
-void sub_144db78b0(void *a1, uint8_t a2)
+int32_t sub_144db78b0(void *a1, uint8_t a2)
 {
     uint8_t local_21[1];
     uint8_t local_20[32];
@@ -62,6 +61,5 @@ void sub_144db78b0(void *a1, uint8_t a2)
     *(ptr_u *)&local_20[8] = (void *)sub_142ba7990;
     *(ptr_u *)&local_20[16] = (void *)sub_140004380;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
-    sub_144f28190(a1, a2, local_20);
-    return;
+    return sub_144f28190(a1, a2, local_20);
 }

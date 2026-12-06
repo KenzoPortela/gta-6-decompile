@@ -9,29 +9,29 @@
 #include "unsorted/1451cabb0.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1465d7dd0__vf1(uint64_t a1, struct s_14004dc20_0 *a2)
+uint64_t class_1465d7dd0__vf1(uint64_t a1, struct s_14004dc20_0 *a2)
 {
     struct s_1442c0780_33 *v1;
-    uint64_t v2, v3;
+    void *v2;
     uint8_t local_29;
     uint128_t local_28;
 
     v1 = (struct s_1442c0780_33 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    v2 = sub_140a31b90(v1);
-    if (v2 == 0) {
-        return;
+    v2 = (void *)sub_140a31b90(v1);
+    if (v2 == NULL) {
+        return (uint64_t)v2;
     }
-    v3 = sub_1451cada0(v1->f0x9c_32);
-    if (v3 != 0) {
+    v1 = (struct s_1442c0780_33 *)sub_1451cada0(v1->f0x9c_32);
+    if (v1 != NULL) {
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
         local_29 = 24;
         local_28 = 0;
-        sub_1425258d0(v3 + 5136, v2 + 8, &local_29, &local_28, 1);
+        v1 = (struct s_1442c0780_33 *)sub_1425258d0((void *)v1 + 5136, v2 + 8, &local_29, &local_28, 1);
     }
-    return;
+    return (uint64_t)v1;
 }

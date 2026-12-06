@@ -32,10 +32,10 @@ extern uint64_t g_14ab4afc4;
 extern uint64_t g_14ab4afcc;
 extern uint8_t g_14ab4be2d;
 
-uint128_t sub_140ca8720(void);
-uint128_t sub_140ca8830(void);
+void sub_140ca8720(void);
+void sub_140ca8830(void);
 void sub_140ca88d0(void);
-float sub_140ca89c0(void);
+void sub_140ca89c0(void);
 uint64_t sub_140ca8b50(int32_t a1, uint32_t a2, float a3, float a4, uint32_t a5, uint64_t a6, uint64_t a7);
 float sub_140ca8d80(void *a1);
 

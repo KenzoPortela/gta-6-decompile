@@ -5,13 +5,15 @@
 
 void sub_144d981f0(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, uint64_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10)
 {
-    void *v1, *v29, *v32, *v52, *v75;
+    struct class_14663bde0 *v1;
     uint32_t v2, v3, v9, v10, v12, v16, v17, v22, v23, v25, v26, v27, v30, v35, v39, v43, v44, v45, v53,
         v56, v63, v65, v72, v74;
     uint64_t v4, v5, v11, v13, v24, v34, v36, v37, v38, v46, v47, v54;
     int32_t v6, v7, v14, v18, v19, v20, v28, v31, v33, v40, v41, v42, v55, v71;
     bool v8, v15, v21, v73;
+    void *v29, *v32, *v52;
     uint128_t v48, v49, v50, v51, v57, v58, v59, v60, v61, v62, v64, v66, v67, v68, v69, v70;
+    struct class_14663bde0 *v75;
     uint32_t local_90;
     uint32_t local_8c;
     uint64_t local_88;
@@ -33,7 +35,7 @@ void sub_144d981f0(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
     v3 = a5;
     v4 = a2;
     local_44 = 2;
-    v5 = VCALL(v1, 10)(v1, v4 << 2, &local_44);
+    v5 = v1->vt->vf10__purecall(v1, v4 << 2, &local_44);
     v6 = v2 << 8;
     v7 = v6 % (int32_t)a2;
     v8 = v7 < 1;
@@ -159,6 +161,6 @@ void sub_144d981f0(void *a1, uint32_t a2, uint32_t a3, int32_t a4, uint32_t a5, 
         a1 = (void *)(local_58 + local_68);
     } while (v25 != v72);
     v75 = *(ptr_u *)&g_14abcc310;
-    VCALL(v75, 12)(v75, local_88, v72, v3);
+    v75->vt->vf12__purecall(v75, local_88, v72, v3);
     return;
 }

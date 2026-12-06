@@ -8,28 +8,29 @@
 #include "unsorted/144adb000.h"
 #include "unsorted/144f87be0.h"
 
-void sub_145125940(struct s_145125940_0 *a1, struct s_145125940_1 *a2, uint64_t a3, uint128_t a4)
+uint64_t sub_145125940(struct s_145125940_0 *a1, struct s_145125940_1 *a2, uint64_t a3, uint128_t a4)
 {
     uint64_t v1, v2;
 
-    *(uint32_u *)((void *)a1 + ((uint64_t)*(uint8_t *)*(uint64_u *)&g_14a943ab0 << 2) + 0x60ac) = 0;
+    v1 = *(uint8_t *)*(uint64_u *)&g_14a943ab0;
+    *(uint32_u *)((void *)a1 + (v1 << 2) + 0x60ac) = 0;
     if (a1->f0x70_32 == 3) {
-        return;
+        return v1;
     }
     sub_140264220(a1, a2, a3, a4);
     sub_145125a50(a1);
     sub_1451259d0(a1);
-    v1 = *(uint64_u *)(a1->f0x0_64 + 48);
-    if (v1 != (uint64_t)class_1466d0d20__vf6) {
-        v2 = ((fn_t)v1)(a1);
+    v2 = *(uint64_u *)(a1->f0x0_64 + 48);
+    if (v2 != (uint64_t)class_1466d0d20__vf6) {
+        v1 = ((fn_t)v2)(a1);
     } else {
-        v2 = *(uint32_u *)((void *)a1 + ((uint64_t)*(uint8_t *)*(uint64_u *)&g_14a943ab0 << 2) + 0x60ac);
+        v1 = *(uint32_u *)((void *)a1 + ((uint64_t)*(uint8_t *)*(uint64_u *)&g_14a943ab0 << 2) + 0x60ac);
     }
-    if ((uint32_t)v2 == 0 && a2->f0x2c3_8 != 1) {
+    if ((uint32_t)v1 == 0 && a2->f0x2c3_8 != 1) {
         a1->f0x70_32 = 3;
     }
     a1->f0x74_8 = a1->f0x74_8 & 0x81;
-    return;
+    return v1;
 }
 
 int32_t sub_1451259d0(struct s_1451259d0_0 *a1)

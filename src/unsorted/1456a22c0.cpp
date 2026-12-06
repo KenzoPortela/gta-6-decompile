@@ -17,7 +17,7 @@ uint128_t class_14647ab10::vf12(void *a2, void *a3)
         v3 = *(uint128_t *)a2;
         v4 = v_fsub32x4(v3, v2);
         v5 = atan2f(as_f32((uint32_t)v2) - as_f32((uint32_t)v3), v_shuffle32x4(v4, v4, 1, 1, 3, 3));
-        ((void (*)(FD_ANYARGS))sub_14361b2a0)(this->f0x38_32,   &v6);
+        sub_14361b2a0(this->f0x38_32,   &v6);
         v7 = as_f32((uint32_t)v5) - as_f32((uint32_t)v6);
         v8 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v7), u128(0x40490fdb40490fdb, 0x40490fdb40490fdb), u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
         v9 = fmodf(v8 + v7, 6.2831855f);

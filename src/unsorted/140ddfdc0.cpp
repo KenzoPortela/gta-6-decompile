@@ -15,7 +15,7 @@ uint64_t class_146398d60::sub_140ddfdc0()
     uint128_t local_38;
 
     this->f0x2c23_8 = this->f0x2c23_8 & 0xfb;
-    v1 = ((uint64_t)(sub_1451ad2b0(this->f0x2a78_32)));
+    v1 = sub_1451ad2b0(this->f0x2a78_32);
     if (v1 != 0) {
         local_58 = *(uint128_t *)(v1 + 112);
         sub_144dc3790(&local_58, &local_38);

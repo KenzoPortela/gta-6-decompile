@@ -25,7 +25,9 @@ void sub_1454538e0(struct s_1454538e0_0 *a1, struct s_140a5d040_1 *a2, uint8_t a
         v4 = v1 & 0x1ffff;
         v5 = *(uint32_u *)(v3 + ((uint64_t)v4 << 2));
         if ((~v5 & v2->f0x30_32) == 0) {
-            if ((v5 & 0x7fe0000) == (v1 & 0xfffe0000) && v4 * v2->f0x8_32 + v2->f0x0_64 == (uint64_t)a2) goto L_b4;
+            if ((v5 & 0x7fe0000) == (v1 & 0xfffe0000)) {
+                if (v4 * v2->f0x8_32 + v2->f0x0_64 == (uint64_t)a2) goto L_b4;
+            }
         }
     }
     v6 = (uint32_t)(((uint64_t)a2 - v2->f0x0_64) / v2->f0x8_32) & 0x1ffff;

@@ -10,13 +10,13 @@
 
 int8_t sub_14129d230(struct s_14129d230_0 *a1)
 {
-    uint32_t v1;
+    uint32_t v1, v7;
     uint64_t v2, v4;
     struct s_14129d230_32 *v3;
     struct s_14129d230_33 *v5;
     float v6;
 
-    if ((uint8_t)VCALL(a1, 4)(a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 4))(a1)   != 0) {
         return 0;
     }
     if (as_f32((uint32_t)sub_1407649c0(a1)) > 0.0f) {
@@ -42,8 +42,9 @@ int8_t sub_14129d230(struct s_14129d230_0 *a1)
         v5 = (struct s_14129d230_33 *)a1->f0x60_64;
         v6 = v5->f0xcc_f32;
         if (v6 > 0.0f) {
+            v7 = f32_to_i64_trunc(v6 * 1000.0f);
             v5 = (struct s_14129d230_33 *)sub_144dc06d0(a1->f0xe0_32, *(uint32_u *)&g_14a943768);
-            if ((uint32_t)(uint64_t)v5 < (uint32_t)f32_to_i64_trunc(v6 * 1000.0f)) {
+            if ((uint32_t)(uint64_t)v5 < v7) {
                 return 0;
             }
         }

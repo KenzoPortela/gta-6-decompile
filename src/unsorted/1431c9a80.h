@@ -68,11 +68,11 @@ struct s_1431cb910_0;
 struct s_1431cb950_0;
 struct s_1431cb990_0;
 
-void sub_1431c9a80(struct s_1431c9a80_0 *a1, uint32_t a2, uint128_t a3);
+int32_t sub_1431c9a80(struct s_1431c9a80_0 *a1, uint32_t a2, uint128_t a3);
 int32_t sub_1431cb8e0(struct s_1431cb8e0_0 *a1, struct s_1431cb8e0_1 *a2);
 int8_t sub_1431cb910(struct s_1431cb910_0 *a1);
 int8_t sub_1431cb950(struct s_1431cb950_0 *a1);
-void sub_1431cb990(struct s_1431cb990_0 *a1);
+int32_t sub_1431cb990(struct s_1431cb990_0 *a1);
 
 #ifdef __cplusplus
 }

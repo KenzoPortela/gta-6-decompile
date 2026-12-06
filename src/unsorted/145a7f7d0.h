@@ -31,7 +31,7 @@ struct s_1400016d0_33;
 
 extern const v256_t g_1461623e0;
 
-uint128_t sub_145a7f9d0(struct s_145a7f9d0_0 *a1);
+void sub_145a7f9d0(struct s_145a7f9d0_0 *a1);
 uint64_t sub_145a7f9f0(struct s_145a7f9f0_0 *a1, struct s_145a7fa20_0 *a2);
 void *sub_145a7fa20(struct s_145a7fa20_0 *a1);
 

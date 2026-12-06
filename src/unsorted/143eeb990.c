@@ -5,13 +5,14 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/143ee4060.h"
 
-void sub_143eeb990(struct s_143eeb990_0 *a1)
+void *sub_143eeb990(struct s_143eeb990_0 *a1)
 {
     struct s_143eeb990_32 *v1;
     uint64_t v2, v4, v5;
     struct s_143eeb990_33 *v3;
     struct s_143eeb990_34 *v6;
     struct s_143eeb990_35 *v7;
+    void *v8;
     uint64_t local_30;
     uint128_t local_28;
 
@@ -31,6 +32,7 @@ void sub_143eeb990(struct s_143eeb990_0 *a1)
     v6 = (struct s_143eeb990_34 *)v3->f0x50_64;
     v7 = (struct s_143eeb990_35 *)v6->f0x8_64;
     sub_143ee4220(v6->f0x0_64, v7->f0x0_64, v7->f0x30_32, &local_28, v1->f0x8_64);
-    *(uint128_u *)a1->f0x8_64 = local_28;
-    return;
+    v8 = (void *)a1->f0x8_64;
+    *(uint128_u *)v8 = local_28;
+    return v8;
 }

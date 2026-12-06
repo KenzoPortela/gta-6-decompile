@@ -19,20 +19,20 @@ void sub_145890850(void)
     sub_141b9d730(&g_14983bdf8, sub_14038de30);
     sub_141b9d730(&g_14983bdf8, sub_144eebde0);
     sub_141b9d730(&g_14983bdf8, sub_144eebf10);
-    sub_145890980(&g_14983bdf8);
+    sub_145890980(&g_14983bdf8, 16);
     sub_141b9d730(&g_14983bee0, sub_144eec500);
     sub_141b9d730(&g_14983bee0, sub_14522c280);
     sub_141b9d730(&g_14983bee0, sub_144f16cd0);
     sub_141b9d730(&g_14983bee0, sub_14038de30);
     sub_141b9d730(&g_14983bee0, sub_144eebde0);
     sub_141b9d730(&g_14983bee0, sub_144eebf10);
-    sub_145890980(&g_14983bee0);
+    sub_145890980(&g_14983bee0, 16);
     sub_141b9d730(&g_14983bfc8, sub_144eec500);
     sub_141b9d730(&g_14983bfc8, sub_14522c280);
     sub_141b9d730(&g_14983bfc8, sub_14038de30);
     sub_141b9d730(&g_14983bfc8, sub_144eebde0);
     sub_141b9d730(&g_14983bfc8, sub_144eebf10);
-    sub_145890980(&g_14983bfc8); return;
+    sub_145890980(&g_14983bfc8, 16); return;
 }
 
 void sub_145890980(struct s_145890980_0 *a1)

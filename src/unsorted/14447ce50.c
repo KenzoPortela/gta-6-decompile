@@ -42,7 +42,7 @@ void sub_14447ce50(void *a1, uint32_t a2)
         v4 = 0;
         v5 = 0;
     } else {
-        ((void * (*)(FD_ANYARGS))sub_14062de50)(v2,   &v6);
+        sub_14062de50(v2,   &v6);
         v7 = v2->f0x9c_32;
         if ((uint8_t)sub_1451e64e0(v7) != 0) {
             v4 = v6;

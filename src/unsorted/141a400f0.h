@@ -30,7 +30,7 @@ extern uint64_t g_149dd7098;
 extern uint64_t g_149dd70d8;
 extern uint64_t g_149dd7118;
 
-void sub_141a400f0(void *a1);
+uint64_t sub_141a400f0(void *a1);
 int8_t sub_141a401c0(uint32_t a1);
 void sub_141a40250(uint32_t a1, uint8_t a2);
 void sub_141a402e0(uint32_t a1, uint64_t a2);

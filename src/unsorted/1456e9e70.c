@@ -5,8 +5,8 @@
 
 uint64_t sub_1456e9e70(struct s_1456e9e70_0 *a1, int32_t a2)
 {
-    uint64_t v1, v4, v5;
-    void *v2;
+    uint64_t v1, v5, v6;
+    void *v2, *v4;
     struct s_1456e9e70_32 *v3;
 
     if (a1 == NULL) {
@@ -18,16 +18,17 @@ uint64_t sub_1456e9e70(struct s_1456e9e70_0 *a1, int32_t a2)
     if (v3->f0x0_64 == -2 || *(uint64_u *)(v2 + 24) != v1) {
         return 0xffffffffffffffff;
     }
-    v4 = v1;
+    v4 = (void *)a1 + 16;
     v5 = v1;
+    v6 = v1;
     for (;;) {
-        if (v4 == v1 && *(uint32_u *)(v3->f0x10_64 + 16) == (uint32_t)a2) {
-            return v5;
+        if (v5 == v1 && *(uint32_u *)(v3->f0x10_64 + 16) == (uint32_t)a2) {
+            return v6;
         }
-        v5 = v3->f0x0_64;
-        if (v5 == -1) break;
-        v3 = (void *)a1 + 16 + v5 * 24;
-        v4 = *(uint64_u *)((void *)v3 + 8);
+        v6 = v3->f0x0_64;
+        if (v6 == -1) break;
+        v3 = v4 + v6 * 24;
+        v5 = *(uint64_u *)((void *)v3 + 8);
     }
     return 0xffffffffffffffff;
 }

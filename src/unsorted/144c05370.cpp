@@ -37,38 +37,38 @@ int32_t sub_144c05370(uint64_t a1, void *a2, uint32_t a3, uint32_t a4)
     v1 = a4 - 1;
     if (v1 > 5) {
         v2 = 0;
-        class_1466e56b8__dtor((struct class_1466e56b8 *)local_538);
+        ((struct class_1466e56b8 *)((struct class_1466e56b8 *)local_538))->dtor();
         return v2;
     }
     switch ((uint64_t)v1) {
     case 0:
         local_48 = *(uint128_t *)a2;
-        sub_142469470(((struct class_1466e56c0 *)(local_2e8)), 0, &local_48, a3, a1);
+        sub_142469470(local_2e8, 0, &local_48, a3, a1);
         v3 = (uint64_t)local_2e8;
         break;
     case 1:
         local_58 = *(uint128_t *)a2;
-        sub_142469530(((struct class_1466e56c0 *)(local_2e8)), 0, &local_58, a3, a1);
+        sub_142469530(local_2e8, 0, &local_58, a3, a1);
         v3 = (uint64_t)local_2e8;
         break;
     case 2:
         local_68 = *(uint128_t *)a2;
-        sub_1424695f0(((struct class_1466e56c0 *)(local_2e8)), 0, &local_68, a3, a1);
+        sub_1424695f0(local_2e8, 0, &local_68, a3, a1);
         v3 = (uint64_t)local_2e8;
         break;
     case 3:
         local_78 = *(uint128_t *)a2;
-        sub_1424696b0(((struct class_1466e56c0 *)(local_2e8)), 0, &local_78, a3, a1);
+        sub_1424696b0(local_2e8, 0, &local_78, a3, a1);
         v3 = (uint64_t)local_2e8;
         break;
     case 4:
         local_88 = *(uint128_t *)a2;
-        sub_142469770(((struct class_1466e56c0 *)(local_2e8)), 0, &local_88, a3, a1);
+        sub_142469770(local_2e8, 0, &local_88, a3, a1);
         v3 = (uint64_t)local_2e8;
         break;
     case 5:
         local_98 = *(uint128_t *)a2;
-        sub_142469830(((struct class_1466e56c0 *)(local_2e8)), 0, &local_98, a3, a1);
+        sub_142469830(local_2e8, 0, &local_98, a3, a1);
         v3 = (uint64_t)local_2e8;
         break;
     default:
@@ -81,7 +81,7 @@ int32_t sub_144c05370(uint64_t a1, void *a2, uint32_t a3, uint32_t a4)
     *(uint32_u *)&local_538[24] = v6;
     *(v256_u *)&local_538[28] = v4;
     *(v256_u *)&local_538[56] = v5;
-    sub_14106a4a0(((struct s_140003fc0_0 *)(local_4e0)), ((struct s_1400095e0_32 *)(local_290)));
+    sub_14106a4a0(local_4e0, local_290);
     v7 = *(uint8_t *)&local_290[16];
     if (*(uint8_t *)&local_4e0[16] == 1) {
         if (v7 == 0) {
@@ -116,17 +116,17 @@ int32_t sub_144c05370(uint64_t a1, void *a2, uint32_t a3, uint32_t a4)
     *(uint32_u *)&local_4b9[425] = v13;
 L_b11:
     *(uint8_t *)&local_4e0[16] = *(uint8_t *)&local_290[16];
-    sub_14106a6b0(((struct s_140003fc0_0 *)(local_308)), ((struct s_1400095e0_32 *)(v3 + 560)));
+    sub_14106a6b0(local_308, v3 + 560);
     v14 = *(uint32_u *)&local_269[457];
     *(uint64_u *)&local_308[16] = *(uint64_u *)&local_269[449];
     *(uint32_u *)&local_308[24] = v14;
-    class_1466e56b8__dtor((struct class_1466e56b8 *)v3);
-    if ((uint32_t)sub_1410a9ae0(((struct class_1466e56c0 *)(local_538))) == 0) {
-        class_1466e56b8__dtor((struct class_1466e56b8 *)local_538);
+    ((struct class_1466e56b8 *)((struct class_1466e56b8 *)v3))->dtor();
+    if ((uint32_t)sub_1410a9ae0(local_538) == 0) {
+        ((struct class_1466e56b8 *)((struct class_1466e56b8 *)local_538))->dtor();
         return 0;
     }
-    sub_144c04f20(((struct s_1400feec0_32 *)(&local_538[68])), 0);
-    v2 = (uint32_t)sub_140365c60(((struct s_14019a870_32 *)(local_538)));
-    class_1466e56b8__dtor((struct class_1466e56b8 *)local_538);
+    sub_144c04f20(&local_538[68], 0);
+    v2 = (uint32_t)sub_140365c60(local_538, 0);
+    ((struct class_1466e56b8 *)((struct class_1466e56b8 *)local_538))->dtor();
     return v2;
 }

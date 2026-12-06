@@ -7,25 +7,26 @@
 
 void *sub_1453d2e90(uint32_t a1, void *a2, struct s_1453d2e90_2 *a3, void *a4)
 {
-    uint32_t v1;
-    uint64_t v2;
-    struct s_1453d2e90_33 *v3;
-    int32_t v4;
+    uint64_t v1, v3;
+    uint32_t v2;
+    struct s_1453d2e90_33 *v4;
+    int32_t v5;
 
     if (a1 == 0) {
         return NULL;
     }
-    v1 = *(uint32_u *)(a3->f0xe0_64 + 160);
-    v2 = 0;
+    v1 = (uint64_t)a1 << 3;
+    v2 = *(uint32_u *)(a3->f0xe0_64 + 160);
+    v3 = 0;
     for (;;) {
-        v3 = *(ptr_u *)(a2 + v2);
-        v4 = (uint32_t)sub_1453d2f00(v3->f0xe4_32, v3->f0xe8_64, v1);
-        if (v4 >= 0) break;
-        v2 = v2 + 8;
-        if ((uint64_t)a1 << 3 == v2) {
+        v4 = *(ptr_u *)(a2 + v3);
+        v5 = (uint32_t)sub_1453d2f00(v4->f0xe4_32, v4->f0xe8_64, v2);
+        if (v5 >= 0) break;
+        v3 = v3 + 8;
+        if (v1 == v3) {
             return NULL;
         }
     }
-    *(uint32_u *)a4 = v4;
-    return (void *)v3;
+    *(uint32_u *)a4 = v5;
+    return (void *)v4;
 }

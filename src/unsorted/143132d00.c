@@ -7,7 +7,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_143132d00(uint64_t a1)
+struct class_1463cdf10 *sub_143132d00(uint64_t a1)
 {
     struct class_1463cdf10 *v1;
 
@@ -22,5 +22,5 @@ void sub_143132d00(uint64_t a1)
     if (*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192) == 0) {
         v1->f0x20_32 = 0;
     }
-    return;
+    return v1;
 }

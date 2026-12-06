@@ -47,9 +47,8 @@ void class_14655cec0::sub_140b18e10()
                 for (;;) {
                     v8 = v7;
                     v4 = (v8 + 1) % v5;
-                    v9 = *(uint16_u *)&g_1499759e8;
+                    v9 = atomic_cas16((uint64_t)&g_1499759e8, v7, (uint16_t)v4);
                     v10 = v7 == v9;
-                    *(uint16_u *)&g_1499759e8 = v10 ? (uint16_t)v4 : v9;
                     v11 = v10 ? v8 : (uint64_t)v9;
                     if (v7 != v11) {
                         v7 = v11;
@@ -62,6 +61,6 @@ void class_14655cec0::sub_140b18e10()
     }
     this->f0x7cc_8 = 0;
     sub_145098920();
-    v12 = ((struct class_146546bd0 *)(*(ptr_u *)&g_1498f6a00));
-    sub_1402b5780(((struct class_146186550 *)(v12)), v12->f0x828_32, 0); return;
+    v12 = *(ptr_u *)&g_1498f6a00;
+    sub_1402b5780(v12, v12->f0x828_32, 0); return;
 }

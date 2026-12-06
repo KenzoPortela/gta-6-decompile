@@ -7,11 +7,12 @@
 #include "unsorted/140ce4750.h"
 #include "unsorted/144f96a30.h"
 
-void sub_140ce4640(void *a1, struct s_140ce4640_1 *a2, void *a3)
+uint64_t sub_140ce4640(void *a1, struct s_140ce4640_1 *a2, void *a3)
 {
     void *v1;
     struct s_140ce4640_32 *v2;
     uint32_t v3, v4;
+    uint64_t v5;
     uint32_t local_3c;
 
     v1 = a3 + (uint64_t)*(uint32_u *)a3 * 2520 + 16;
@@ -20,11 +21,12 @@ void sub_140ce4640(void *a1, struct s_140ce4640_1 *a2, void *a3)
     for (;;) {
         VCALL(a1, 1)(a1, &local_3c, a2);
         v4 = local_3c;
-        if ((uint8_t)VCALL(a1, 3)(a1, a2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 3))(a1, a2)   != 0) {
             sub_1402b5680(v1, v4);
         }
-        if ((uint8_t)VCALL(a1, 2)(a1, a2)   == 0) {
-            return;
+        v5 = VCALL(a1, 2)(a1, a2);
+        if ((uint8_t)v5 == 0) {
+            return v5;
         }
         sub_140ce4750(v2, v3);
     }

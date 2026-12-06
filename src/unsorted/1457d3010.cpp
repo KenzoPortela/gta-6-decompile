@@ -13,7 +13,7 @@ struct class_146661fa0 *class_146661fa0::ctor(uint32_t a2)
     uint64_t v1, v2, v3;
     struct s_1457d3010_32 *v4;
 
-    this->vt = ((struct class_146661fa0_vtbl *)((void *)&g_146661fa0));
+    this->vt = (void *)&g_146661fa0;
     this->f0xb8_64 = (uint64_t)&g_146662050;
     this->f0xdc_32 = 0;
     v1 = this->f0xe0_64;
@@ -38,7 +38,7 @@ struct class_146661fa0 *class_146661fa0::ctor(uint32_t a2)
         }
     }
     if (a2 != 0) {
-        v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_149e40588));
+        v4 = *(ptr_u *)&g_149e40588;
         sub_14551cc70(v4, this);
         if (v4->f0x18_64 != 0) {
             sub_140189080(v4, this);

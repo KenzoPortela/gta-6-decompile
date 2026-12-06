@@ -5,8 +5,8 @@
 #include "unsorted/142228200.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1456cdfa0(void)
+int32_t sub_1456cdfa0(void)
 {
     sub_140614030();
-    atexit(sub_142228200); return;
+    return atexit(sub_142228200);
 }

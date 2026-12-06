@@ -22,7 +22,7 @@ extern uint32_t g_14a1e8474;
 
 int32_t sub_1457cf410(struct class_1466c0cb0 *a1, struct s_1457cf410_1 *a2, uint32_t a3);
 int8_t sub_1457cf4c0(struct class_1466c0cb0 *a1, void *a2);
-uint64_t sub_1457cf520(struct class_1466c0cb0 *a1);
+void sub_1457cf520(struct class_1466c0cb0 *a1);
 int8_t sub_1457cf610(struct s_140885620_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

@@ -39,8 +39,8 @@ struct class_1461a9480;
 struct class_1461a9480;
 struct s_141b16dd0_0;
 
-void sub_141b16bd0(void *a1, struct s_141b16bd0_1 *a2);
-void sub_141b16c00(void *a1);
+int32_t sub_141b16bd0(void *a1, struct s_141b16bd0_1 *a2);
+int32_t sub_141b16c00(void *a1);
 int32_t sub_141b16c30(struct s_141b16c30_0 *a1);
 void sub_141b16c80(void *a1, uint8_t a2);
 void sub_141b16ca0(struct s_141b16ca0_0 *a1);

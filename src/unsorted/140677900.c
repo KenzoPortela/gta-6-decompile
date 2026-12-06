@@ -56,7 +56,7 @@ void sub_140677920(struct s_140677920_0 *a1, struct s_140677920_1 *a2, void *a3,
         *(v256_u *)&local_108[32] = *(v256_u *)(v22 + 336);
         *(v256_u *)local_108 = v23;
     } else {
-        sub_14037fea0(v20 + 288, local_c8);
+        ((void (*)(FD_ANYARGS))sub_14037fea0)(v20 + 288, local_c8);
         sub_14535e340(a1->f0x20_64, local_108);
     }
     sub_14535e3b0(local_c8, a3);

@@ -5,7 +5,7 @@
 float sub_143014350(struct s_143014350_0 *a1, struct s_143014350_1 *a2)
 {
     uint32_t v1, v2, v3, v4;
-    bool v5;
+    bool v5, v6;
 
     v1 = a1->f0x10_32;
     if (a1->f0x8_32 == a2->f0x8_32) {
@@ -24,7 +24,8 @@ float sub_143014350(struct s_143014350_0 *a1, struct s_143014350_1 *a2)
     }
     v3 = a1->f0x20_32;
     v4 = a1->f0x24_32;
-    v5 = v4 != 0;
+    v5 = v3 != 0;
+    v6 = v4 != 0;
     if ((v3 | v4) == 0) {
         if (a2->f0x20_32 != 0) {
             return as_f32(v2);
@@ -33,8 +34,8 @@ float sub_143014350(struct s_143014350_0 *a1, struct s_143014350_1 *a2)
             return as_f32(v2);
         }
     } else {
-        if (v3 == 0 || v5) {
-            if (((v3 != 0) & v5) == 0) {
+        if (v3 == 0 || v6) {
+            if ((v5 & v6) == 0) {
                 return as_f32(v2);
             }
             if (v3 == a2->f0x20_32) {

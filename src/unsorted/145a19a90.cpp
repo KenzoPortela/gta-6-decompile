@@ -17,10 +17,10 @@ int32_t sub_145a19a90(struct s_145a19a90_0 *a1, uint8_t a2)
 {
     uint64_t rsi;
     uint8_t v1;
-    void *v2;
-    uint32_t v3, v6;
-    struct s_145a19a90_32 *v4;
-    struct class_146535450 *v5;
+    uint32_t v2, v4;
+    void *v3;
+    struct s_145a19a90_32 *v5;
+    struct class_146535450 *v6;
 
     if (a1 == NULL) {
         return 0;
@@ -31,28 +31,28 @@ int32_t sub_145a19a90(struct s_145a19a90_0 *a1, uint8_t a2)
     }
     if (v1 != 3) {
         if (v1 == 4) {
+            v2 = (rsi & 0xffffffffffffff00) | 1;
             if ((uint8_t)((struct class_1462e6510 *)((struct class_1462e6510 *)a1))->class_14633e180__vf124_off1(10.0f, 1, 0.0, 0, 0, 0, a2, 0, 0) != 0) {
-                return (rsi & 0xffffffffffffff00) | 1;
+                return v2;
             }
-            v2 = (void *)sub_1450bb780(a1->f0x9c_32);
-            if (v2 != NULL) {
-                VCALL(v2, 59)(v2, 1, 2, 0);
+            v3 = (void *)sub_1450bb780(a1->f0x9c_32);
+            if (v3 != NULL) {
+                VCALL(v3, 59)(v3, 1, 2, 0);
                 return 0;
             }
         }
     } else {
-        v3 = a1->f0x9c_32;
-        v4 = (struct s_145a19a90_32 *)sub_144e23bb0(v3);
-        if (v4 == NULL || (v4->f0x10_8 & 3) == 0) {
-            v5 = (struct class_146535450 *)sub_144e63d10(v3);
-            if (v5 != NULL) {
-                if ((uint8_t)sub_141cc8640(((struct s_141cc8640_0 *)(v5)), 10.0f, 1, 0, 1) == 0) {
-                    ((struct class_146535450 *)(v5))->vf59(1, 2, 0);
-                    v6 = 0;
-                } else {
-                    v6 = ((uint64_t)v3 & 0xffffffffffffff00) | 1;
+        v4 = a1->f0x9c_32;
+        v5 = (struct s_145a19a90_32 *)sub_144e23bb0(v4);
+        if (v5 == NULL || (v5->f0x10_8 & 3) == 0) {
+            v6 = (struct class_146535450 *)sub_144e63d10(v4);
+            if (v6 != NULL) {
+                v2 = ((uint64_t)v4 & 0xffffffffffffff00) | 1;
+                if ((uint8_t)sub_141cc8640(v6, 10.0f, 1, 0, 1) == 0) {
+                    ((struct class_146535450 *)(v6))->vf59(1, 2, 0);
+                    v2 = 0;
                 }
-                return v6;
+                return v2;
             }
         }
     }

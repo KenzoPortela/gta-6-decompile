@@ -2,10 +2,9 @@
 #include "imports.h"
 #include "unsorted/141472f50.h"
 
-float sub_141472f50(struct s_141472f50_0 *a1)
+void sub_141472f50(struct s_141472f50_0 *a1)
 {
     float v1, v2, v3, v4, v5, v6;
-    uint128_t v7;
 
     a1->f0x9f4_32 = 0xffffffff;
     v1 = as_f32((uint32_t)sub_141473070(a1));
@@ -39,11 +38,10 @@ float sub_141472f50(struct s_141472f50_0 *a1)
         a1->f0x9f4_32 = 5;
         v1 = v6;
     }
-    v7 = sub_141473070((void *)a1 + 2064);
-    if (as_f32((uint32_t)v7) > v1) {
+    if (as_f32((uint32_t)sub_141473070((void *)a1 + 2064)) > v1) {
         a1->f0x9f4_32 = 6;
     }
-    return as_f32((uint32_t)v7);
+    return;
 }
 
 float sub_141473070(struct s_141473070_0 *a1)

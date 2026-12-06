@@ -19,7 +19,7 @@ uint64_t sub_14333a4a0(int32_t a1)
                 return 0;
             }
             *(ptr_u *)v1 = (void *)&g_14655d070;
-            sub_1408fa010(v1, ((void *)("UNNAMED_CHARACTER")));
+            sub_1408fa010(v1, "UNNAMED_CHARACTER");
         } else {
             if (a1 != -427144552) {
                 return 0;
@@ -39,10 +39,10 @@ uint64_t sub_14333a4a0(int32_t a1)
             if (v1 == NULL) {
                 return 0;
             }
-            *(uint128_t *)(((char *)(v1)) + 48) = 0;
+            *(uint128_t *)(v1 + 48) = 0;
             *(ptr_u *)v1 = (void *)&g_14655d0b0;
-            *(v256_u *)(((char *)(v1)) + 8) = v256(0, 0, 0, 0);
-            *(v256_u *)(((char *)(v1)) + 25) = v256(0, 0, 0, 0);
+            *(v256_u *)(v1 + 8) = v256(0, 0, 0, 0);
+            *(v256_u *)(v1 + 25) = v256(0, 0, 0, 0);
             return (uint64_t)v1;
         }
         v1 = (void *)sub_144f97130(16);

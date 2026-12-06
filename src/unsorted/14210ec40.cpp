@@ -20,7 +20,7 @@ int32_t class_14666e750::vf29()
     uint32_t v7;
     uint64_t v8, v9;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = (struct s_14210ec40_32 *)this->f0x10_64;
     v2 = this->f0x185_8;
     v3 = v2;
@@ -33,7 +33,7 @@ int32_t class_14666e750::vf29()
             } else {
                 v6 = NULL;
             }
-            v3 = (uint8_t)sub_144720760(((struct s_1400016d0_33 *)(v6 == NULL ? (uint64_t)v1 : (uint64_t)v6)));
+            v3 = (uint8_t)sub_144720760(v6 == NULL ? (uint64_t)v1 : (uint64_t)v6);
         }
     }
     if (v3 != 0) {

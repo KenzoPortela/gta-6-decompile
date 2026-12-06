@@ -50,10 +50,10 @@ struct s_1406e0060_0;
 struct s_1401c3760_0;
 struct s_1406e0080_32;
 
-uint64_t sub_145381de0(struct s_145381de0_0 *a1, struct s_145382170_1 *a2);
+void sub_145381de0(struct s_145381de0_0 *a1, struct s_145382170_1 *a2);
 void sub_145381f40(struct s_145381f40_0 *a1, uint32_t a2, struct s_145381f40_2 *a3);
 void sub_145382170(void *a1, struct s_145382170_1 *a2);
-void sub_1453824f0(struct s_1453824f0_0 *a1, void *a2, struct s_145086050_2 *a3, struct s_1453824f0_3 *a4);
+uint64_t sub_1453824f0(struct s_1453824f0_0 *a1, void *a2, struct s_145086050_2 *a3, struct s_1453824f0_3 *a4);
 
 #ifdef __cplusplus
 }

@@ -28,7 +28,7 @@ int8_t sub_1417b7110(struct s_1417b7110_0 *a1, uint32_t a2, int8_t a3, uint8_t a
     v5 = a1->f0x230_64;
     v6 = ((uint32_t)v3 << 20) | ((uint32_t)a4 << 7) | (v5 & 0xffffffffffefff7f);
     a1->f0x230_64 = ((v5 >> 32) & 1 ? v6 : (v2 == 0 ? v6 : v6 | 0x100000000)) & 0xfffffffffffffeff;
-    ((void (*)(FD_ANYARGS))sub_1414c1350)(a1,   &v7);
+    sub_1414c1350(a1,   &v7);
     if (a3 < 0) {
         a1->f0x8f0_8 = 255;
     } else {

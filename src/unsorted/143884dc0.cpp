@@ -7,7 +7,7 @@ int8_t class_1465163d0::vf4(void *a2, uint32_t a3)
 {
     uint8_t v1;
 
-    v1 = (a3 == 0) & (uint8_t)this->vt->vf1__purecall(this);
+    v1 = (a3 == 0) & ((uint8_t (*)(FD_ANYARGS))this->vt->vf1__purecall)(this);
     if (v1 == 1) {
         *(uint32_u *)a2 = this->f0x98_32;
     }

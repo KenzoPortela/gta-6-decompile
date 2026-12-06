@@ -19,10 +19,10 @@ struct class_146634c98;
 struct s_140242ce0_33;
 struct s_144d3ea10_2;
 
-void sub_144d3e8e0(uint64_t a1, struct s_144d32c80_3 *a2);
+int32_t sub_144d3e8e0(uint64_t a1, struct s_144d32c80_3 *a2);
 void sub_144d3e910(struct s_140d3da50_0 *a1, void *a2, uint64_t a3);
 void sub_144d3e990(struct s_140d3da50_0 *a1, void *a2, uint32_t a3);
-void sub_144d3ea10(uint64_t a1, uint64_t a2, struct s_144d3ea10_2 *a3, struct s_144d32c80_3 *a4);
+int32_t sub_144d3ea10(uint64_t a1, uint64_t a2, struct s_144d3ea10_2 *a3, struct s_144d32c80_3 *a4);
 
 #ifdef __cplusplus
 }

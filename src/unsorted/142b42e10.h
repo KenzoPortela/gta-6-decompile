@@ -83,7 +83,7 @@ extern const v256_t g_146165c00;
 extern const v256_t g_146165c40;
 extern const v256_t g_146165c60;
 
-void sub_142b42e10(void);
+struct s_142b42ee0_0 *sub_142b42e10(void);
 void sub_142b42e40(uint64_t a1, struct s_142b42ee0_0 *a2);
 void sub_142b42e50(uint64_t a1, struct s_142b42e60_0 *a2);
 void sub_142b42e60(struct s_142b42e60_0 *a1);

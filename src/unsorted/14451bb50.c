@@ -15,7 +15,7 @@ void sub_14451bb50(void *a1)
     sub_145206a40(&local_1c, &local_18, 0);
     v1 = local_1c;
     if (v1 != 0xffff) {
-        sub_1430f70c0(*(uint64_u *)(*(uint64_u *)&g_14a951d08 + ((uint64_t)v1 << 3))); return;
+        sub_1430f70c0(*(uint64_u *)(*(uint64_u *)&g_14a951d08 + ((uint64_t)v1 << 3)), 1); return;
     }
     return;
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1443a42e0.h"
 
-uint64_t sub_1443a42e0(void)
+void sub_1443a42e0(void)
 {
     uint64_t rax;
     uint32_t mxcsr;
@@ -11,5 +11,5 @@ uint64_t sub_1443a42e0(void)
     *(uint64_u *)local_8 = rax;
     *(uint32_u *)&local_8[4] = (mxcsr & 0xffffffc0) | (__undef32() & 0x3f);
     *(uint32_u *)local_8 = *(uint32_u *)&local_8[4] | 0x8900;
-    return *(uint64_u *)local_8;
+    return;
 }

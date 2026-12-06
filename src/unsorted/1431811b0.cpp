@@ -4,14 +4,14 @@
 #include "unsorted/14019a000.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1431811b0(void *a1, uint32_t a2)
+struct class_14668c330 *sub_1431811b0(void *a1, uint32_t a2)
 {
-    void *v1;
+    struct class_14668c330 *v1;
 
-    v1 = ((char *)(a1)) - 80;
-    ((struct class_14668c330 *)((struct class_14668c330 *)v1))->dtor();
+    v1 = a1 - 80;
+    ((struct class_14668c330 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 88);
     }
-    return;
+    return v1;
 }

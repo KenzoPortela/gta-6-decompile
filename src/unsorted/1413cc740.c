@@ -3,11 +3,11 @@
 #include "unsorted/1413cc740.h"
 #include "unsorted/1400c3d00.h"
 
-float sub_1413cc740(struct class_146636ac0 *a1)
+void sub_1413cc740(struct class_146636ac0 *a1)
 {
     uint64_t v1;
     uint128_t v2, v4;
-    float v3, v5, v6;
+    float v3, v5;
 
     v1 = a1->f0x100_64;
     v2 = v_fdiv32x4(v_sitof32x4((uint128_t)a1->f0xb8_64), v_fsub32x4((uint128_t)a1->f0x108_64, (uint128_t)v1));
@@ -20,7 +20,6 @@ float sub_1413cc740(struct class_146636ac0 *a1)
     v5 = as_f32((uint32_t)v_shuffle32x4(v2, v2, 1, 1, 3, 3));
     a1->f0x124_f32 = v5;
     a1->f0x128_32 = (uint32_t)(v4 >> 32);
-    v6 = v5 * as_f32((uint32_t)(v1 >> 32) ^ 0x80000000);
-    a1->f0x12c_f32 = v6;
-    return v6;
+    a1->f0x12c_f32 = v5 * as_f32((uint32_t)(v1 >> 32) ^ 0x80000000);
+    return;
 }

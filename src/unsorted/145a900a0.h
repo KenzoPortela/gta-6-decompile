@@ -11,7 +11,6 @@ extern uint64_t g_146db32a3;
 extern uint64_t g_146db32ff;
 extern uint64_t g_146db335b;
 extern uint8_t g_146db3403[];
-extern uint64_t g_146db3a58;
 extern uint64_t g_146db3b79;
 extern uint8_t g_146db3bed[];
 extern uint8_t g_146db3c3d[];

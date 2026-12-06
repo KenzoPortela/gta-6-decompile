@@ -15,9 +15,9 @@ uint64_t sub_140e4e900(void)
     uint64_t local_28;
     uint64_t local_20;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146cee328));
+    v1 = *(ptr_u *)&g_146cee328;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146cee328)), ((uint64_t)(sub_144fddd40)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146cee328, sub_144fddd40);
         ((struct class_14659e650 *)(v1))->sub_1410424f0(1);
         local_20 = 0;
         sub_14571b500(&local_20);

@@ -15,7 +15,8 @@ int32_t sub_145e8bb50(struct s_145e8bb50_0 *a1, uint32_t a2)
     uint64_t v1, v2;
     struct s_145e8bb50_32 *v3;
     struct s_145e8bb50_33 *v4;
-    uint32_t v5, v6, v7, v8;
+    uint32_t v5, v6, v8, v9, v10;
+    void *v7;
     uint8_t local_30[16];
 
     v1 = a1->f0x0_64;
@@ -36,14 +37,16 @@ int32_t sub_145e8bb50(struct s_145e8bb50_0 *a1, uint32_t a2)
     }
     v6 = a2 + 1;
     if (a2 == -2) {
-        v7 = (uint32_t)sub_144db6280(v4->f0x8_64);
-        v8 = 1;
+        v7 = (void *)v4 + 64;
+        v8 = (uint32_t)sub_144db6280(v4->f0x8_64);
+        v9 = v8 + (v8 == 0);
+        v10 = 1;
         for (;;) {
-            if (v7 + (v7 == 0) == v8) {
+            if (v9 == v10) {
                 return 0;
             }
-            if (sub_144db6390((void *)v4 + 64, v8) != 0) {
-                v8 = v8 + 1;
+            if (sub_144db6390(v7, v10) != 0) {
+                v10 = v10 + 1;
             } else {
                 break;
             }

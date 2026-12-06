@@ -8,7 +8,7 @@ int32_t sub_140b440c0(void)
 {
     uint32_t v1;
 
-    if (__builtin_expect(!!(((*(uint32_u *)&g_14ab44018 == 0x1daf0b3c) | *(uint8_t *)&g_149e40e38) != 1 || (*(uint8_t *)&g_14ab44098 & 1) == 0), 1)) {
+    if (((*(uint32_u *)&g_14ab44018 == 0x1daf0b3c) | *(uint8_t *)&g_149e40e38) != 1 || (*(uint8_t *)&g_14ab44098 & 1) == 0) {
         v1 = 0;
     } else {
         v1 = *(uint64_u *)&g_14ab44028 != 0;

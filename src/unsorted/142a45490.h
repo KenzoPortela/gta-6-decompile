@@ -59,13 +59,13 @@ extern const uint8_t g_14631a8c0[];
 extern uint64_t g_146972ef8;
 extern uint64_t g_146972f78;
 
-void sub_142a45490(void *a1, uint32_t a2);
+void *sub_142a45490(void *a1, uint32_t a2);
 struct class_14659e650 *class_14631a8c0__vf2(void);
 struct class_14659e650 *class_14631a840__vf2(void);
-void sub_142a45690(void);
+struct class_14631a840 *sub_142a45690(void);
 void sub_142a456f0(uint64_t a1, struct class_14631a840 *a2);
 void sub_142a45730(uint64_t a1, struct class_14631a8c0 *a2);
-void sub_142a45750(void *a1, uint32_t a2);
+void *sub_142a45750(void *a1, uint32_t a2);
 uint64_t sub_142a45850(struct s_142a45850_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

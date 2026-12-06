@@ -28,7 +28,7 @@ int32_t class_1464f0b70::vf4(struct s_14004dc20_0 *a2)
         if ((uint8_t)v3 != 0) {
             return v4;
         }
-        if ((uint8_t)sub_144eada80(v2, 4) != 0) {
+        if ((uint8_t)sub_144eada80(v2, 4, 4)   != 0) {
             return v4;
         }
         return (rdi & 0xffffffffffffff00) | (uint8_t)(v2->f0x16f0_32 == 0xb283e4e4);

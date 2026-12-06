@@ -31,7 +31,7 @@ int8_t class_146609890::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v3 = sub_142c88c90(v2, local_68, 5);
-    local_78 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+    local_78 = *(uint128_t *)((void *)v1 + 112);
     sub_144dc3790(&local_78, &local_88);
     if ((uint32_t)v3 == 0) {
         v4 = 0.0f;
@@ -47,8 +47,8 @@ int8_t class_146609890::vf4(struct s_14004dc20_0 *a2)
             v10 = v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7));
             v11 = v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7));
             v7 = f32_max_x86(as_f32((uint32_t)v11), v7);
+            v4 = v7;
         } while (v3 != v6);
-        v4 = v7;
     }
     v12 = this->f0x14_f32;
     if (v4 >= v12 * v12 && (v13 = this->f0x18_f32, v13 * v13 >= v4)) {

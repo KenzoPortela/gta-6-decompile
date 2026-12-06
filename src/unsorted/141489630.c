@@ -22,26 +22,27 @@ void sub_141489630(struct s_141489630_0 *a1)
 
 void sub_141489680(void *a1)
 {
-    uint64_t v1, v2, v4;
-    void *v3;
-    struct s_141489680_32 *v5;
+    void *v1, *v3, *v4;
+    uint64_t v2, v5;
+    struct s_141489680_32 *v6;
 
-    v1 = 0;
+    v1 = a1 + 32;
+    v2 = 0;
     do {
-        v2 = (uint64_t)a1 + 32 + (v1 << 4);
-        v3 = (void *)(v2 + 8);
-        if (*(uint16_u *)v3 == 0) goto continue_b2;
-        v4 = 0;
+        v3 = v1 + (v2 << 4);
+        v4 = v3 + 8;
+        if (*(uint16_u *)v4 == 0) goto continue_b2;
+        v5 = 0;
         for (;;) {
-            v5 = *(ptr_u *)(*(uint64_u *)v2 + (v4 << 3));
-            sub_1412dd4e0(v5);
-            VCALL(v5, 0)(v5, 0);
-            v4 = v4 + 1;
-            if (v4 >= *(uint16_u *)v3) break;
+            v6 = *(ptr_u *)(*(uint64_u *)v3 + (v5 << 3));
+            sub_1412dd4e0(v6);
+            VCALL(v6, 0)(v6, 0);
+            v5 = v5 + 1;
+            if (v5 >= *(uint16_u *)v4) break;
         }
     continue_b2:
-        *(uint16_u *)v3 = 0;
-        v1 = v1 + 1;
-    } while (v1 != 18);
+        *(uint16_u *)v4 = 0;
+        v2 = v2 + 1;
+    } while (v2 != 18);
     return;
 }

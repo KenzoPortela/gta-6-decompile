@@ -13,11 +13,11 @@ struct s_1451f5450_0 *sub_144446180(struct s_1451f5450_0 *a1)
     return a1;
 }
 
-uint128_t sub_1444461a0(void *a1)
+void sub_1444461a0(void *a1)
 {
     *(v256_u *)(a1 + 288) = v256(0, 0, 0, 0);
     *(v256_u *)(a1 + 256) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }
 
 struct s_14517cb20_0 *sub_1444461c0(struct s_14517cb20_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint16_t a6, uint16_t a7)

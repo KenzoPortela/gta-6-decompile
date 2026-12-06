@@ -12,7 +12,7 @@ _Static_assert(sizeof(struct s_141f95420_32) == 1784, "");
 
 extern v128_t g_1476d5430;
 
-float sub_141f95420(void);
+void sub_141f95420(void);
 
 #ifdef __cplusplus
 }

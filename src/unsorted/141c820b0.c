@@ -12,14 +12,12 @@ void sub_141c820b0(struct s_141c820b0_0 *a1)
         return;
     }
     v1 = (struct s_141c820b0_32 *)a1->f0x18_64;
-    v2 = a1->f0x10_32;
-    a1->f0x10_32 = v2 - 1;
+    v2 = atomic_add32((uint64_t)&a1->f0x10_32, 0xffffffff);
     if (v2 == 1) {
         VCALL(a1, 0)(a1, 1);
     }
     if (v1 != NULL) {
-        v3 = v1->f0x10_32;
-        v1->f0x10_32 = v3 - 1;
+        v3 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v3 == 1) {
             VCALL(v1, 0)(v1, 1); return;
         }

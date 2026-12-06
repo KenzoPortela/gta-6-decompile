@@ -4,29 +4,33 @@
 #include "unsorted/1406768f0.h"
 #include "unsorted/140be7770.h"
 
-void class_14651fbb0::vf2()
+int32_t class_14651fbb0::vf2()
 {
-    int32_t v1, v3;
-    int64_t v2;
-    void *v4;
-    v256_t v5;
+    int32_t v1;
+    uint32_t v2;
+    void *v3, *v5;
+    int64_t v4;
+    v256_t v6;
 
     v1 = this->f0x14c_32;
-    if (v1 >= 1) {
-        v2 = 0;
-        v3 = v1;
+    if (v1 < 1) {
+        v2 = v1;
+    } else {
+        v3 = (void *)this + 8;
+        v4 = 0;
+        v2 = v1;
         do {
-            v4 = *(ptr_u *)(((char *)((void *)this)) + 8 + ((uint32_t)*(uint16_u *)(((char *)((void *)this)) + (v2 << 1) + 300) << 4) + 8);
-            if (v4 != NULL) {
-                VCALL(v4, 0)(v4, 1);
-                v3 = this->f0x14c_32;
+            v5 = *(ptr_u *)(v3 + ((uint32_t)*(uint16_u *)((void *)this + (v4 << 1) + 300) << 4) + 8);
+            if (v5 != NULL) {
+                VCALL(v5, 0)(v5, 1);
+                v2 = this->f0x14c_32;
             }
-            v2 = v2 + 1;
-        } while (v2 < v3);
+            v4 = v4 + 1;
+        } while (v4 < (int32_t)v2);
     }
-    v5 = *(v256_t *)&g_14615c000;
+    v6 = *(v256_t *)&g_14615c000;
     this->f0x14c_32 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 264) = v5;
+    *(v256_u *)((void *)this + 264) = v6;
     this->f0x128_16 = 16;
-    return;
+    return v2;
 }

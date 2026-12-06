@@ -19,7 +19,7 @@ struct s_140462760_32;
 struct class_1463cda20;
 
 void sub_144c37cc0(struct class_14670a060 *a1, uint64_t a2);
-void sub_144c37d20(void *a1);
+uint64_t sub_144c37d20(void *a1);
 void sub_144c37d50(struct class_14670a060 *a1, uint64_t a2);
 void sub_144c37e70(struct s_144c37e70_0 *a1, struct s_145100c20_0 *a2, void *a3, uint64_t a4);
 

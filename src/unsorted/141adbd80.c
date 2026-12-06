@@ -60,15 +60,18 @@ void sub_141adbd80(struct class_1466652d0 *a1)
     L_b13:
         sub_141801ff0(a1, 183, 0);
         v9 = (uint32_t)sub_140c8dcd0(v2, v8, 0x3ba7046f);
-        sub_141801ff0(a1, 184, v9); return;
+        v10 = 184;
+        sub_141801ff0(a1, v10, v9); return;
     }
     v10 = 182;
-    sub_141801ff0(a1, v10, (uint32_t)v1); return;
+    v9 = (uint32_t)v1;
+    sub_141801ff0(a1, v10, v9); return;
 L_b15:
     v11 = sub_140c8dcd0(v2, v8, 0x3e826dbd);
     sub_141801ff0(a1, 183, (uint8_t)v11);
     v9 = 0;
-    sub_141801ff0(a1, 184, v9); return;
+    v10 = 184;
+    sub_141801ff0(a1, v10, v9); return;
 }
 
 int32_t sub_141adbec0(struct class_1466652d0 *a1)

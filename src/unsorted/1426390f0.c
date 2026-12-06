@@ -31,19 +31,19 @@ void sub_1426390f0(struct s_1426390f0_0 *a1)
         v3 = 0;
         v4 = 0;
     } else {
-        v5 = (uint32_t)VCALL(v2, 16)(v2, 0);
-        v3 = v5 >= (int32_t)VCALL(v2, 17)(v2, 0);
+        v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v2, 16))(v2, 0);
+        v3 = v5 >= ((int32_t (*)(FD_ANYARGS))VCALL(v2, 17))(v2, 0);
         VCALL(v2, 1)(v2, local_68);
         v4 = v5;
     }
-    if ((uint32_t)VCALL(a1, 7)(a1)   == 0) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 7))(a1)   == 0) {
         v6 = 1;
     } else {
-        *(uint32_u *)&local_68[4] = (uint32_t)VCALL(a1, 5)(a1)   == 0 ? (uint32_t)0x66593d26 : 0x4d0a6333;
+        *(uint32_u *)&local_68[4] = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1)   == 0 ? (uint32_t)0x66593d26 : 0x4d0a6333;
         v6 = 2;
     }
     local_48 = 0;
-    v7 = (uint32_t)VCALL(a1, 4)(a1)   - 1;
+    v7 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 4))(a1)   - 1;
     VCALL(a1, 2)(a1, &local_5c);
     sub_141ab0880(0xa6d43a68, &local_58, local_5c, local_68, v6, v4, v3, &local_48, v7, 0);
     return;

@@ -17,7 +17,7 @@
 #include "unsorted/145007090.h"
 #include "unsorted/1450efd40.h"
 
-float sub_140c1df80(struct s_140c1df80_0 *a1, uint32_t a2)
+void sub_140c1df80(struct s_140c1df80_0 *a1, uint32_t a2)
 {
     uint32_t v1, v3, v4, v6, v7, v10, v11, v15, v16, v19;
     struct s_140c1df80_33 *v2;
@@ -26,7 +26,7 @@ float sub_140c1df80(struct s_140c1df80_0 *a1, uint32_t a2)
     uint8_t v9;
     struct s_140c1df80_40 *v12;
     uint128_t v13;
-    float v14, v21;
+    float v14;
     void *v17;
     uint64_t v18;
     struct s_1403e2d30_0 *v20;
@@ -95,14 +95,13 @@ float sub_140c1df80(struct s_140c1df80_0 *a1, uint32_t a2)
         v19 = *(uint32_u *)(sub_144da3240(a1->f0x40_64) + 156);
         v20 = (struct s_1403e2d30_0 *)sub_144fa1020(v19);
         sub_1403e2d30(v20, *(uint32_u *)v17, local_78);
-        v21 = *(float_u *)&local_78[8] - a1->f0xdc_f32;
-        if (v21 >= *(float_u *)(g_1499fa358 + ((uint64_t)*(uint8_t *)&g_1499fa364 << 2))) {
+        if (*(float_u *)&local_78[8] - a1->f0xdc_f32 >= *(float_u *)(g_1499fa358 + ((uint64_t)*(uint8_t *)&g_1499fa364 << 2))) {
             sub_140c1e1b0((void *)a1 + 104, (uint32_t)v18, 0);
         }
         v17 = v17 + 4;
         v18 = v18 + 1;
     } while (v18 != 13);
-    return v21;
+    return;
 }
 
 void sub_140c1e1b0(struct s_140c1e1b0_0 *a1, uint32_t a2, uint8_t a3)
@@ -146,7 +145,7 @@ void sub_140c1e1d0(struct s_140c1e1d0_0 *a1, uint32_t a2)
         v12 = v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7));
         v13 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)));
         if (!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7))) - v13 > 0.0f)) {
-            sub_144da3240(a1->f0x40_64);
+            sub_144da3240(a1->f0x40_64, 119);
             sub_1403e2d30(v8, 0x8133de19, &local_78);
             v14 = v_shuffle32x4(v_fmul32x4(v6, local_78), 0, 0, 1, 2, 7);
             v15 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));

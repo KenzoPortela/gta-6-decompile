@@ -12,6 +12,6 @@ void class_1464cdd50::vf62()
     if (v1 == NULL) {
         return;
     }
-    sub_1422dc2b0(((struct s_14042d0f0_0 *)(v1->f0xc40_64)), this->f0x7a0_32);
-    sub_1422dc2f0(((struct s_14042d0f0_0 *)(*(uint64_u *)(this->f0x1f0_64 + 3136))), this->f0x7a4_32); return;
+    sub_1422dc2b0(v1->f0xc40_64, this->f0x7a0_32);
+    sub_1422dc2f0(*(uint64_u *)(this->f0x1f0_64 + 3136), this->f0x7a4_32); return;
 }

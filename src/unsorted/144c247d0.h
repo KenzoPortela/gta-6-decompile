@@ -34,7 +34,7 @@ struct s_140004850_16;
 #define s_1453588a0_0 class_1463cda20
 struct class_1463cda20;
 
-void sub_144c24ed0(struct s_1453588a0_0 *a1, uint32_t a2);
+uint64_t sub_144c24ed0(struct s_1453588a0_0 *a1, uint32_t a2);
 void sub_144c25100(struct class_14670b970 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus

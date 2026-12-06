@@ -88,7 +88,7 @@ int32_t sub_140f57ac0(struct s_140f57ac0_0 *a1, void *a2, void *a3)
                         if ((uint8_t)sub_144f47310(a1->f0x9c_32, 1) != 0) {
                             v8 = 0;
                             v5 = 0;
-                        } else if ((uint8_t)sub_144fc0700(a1) != 0) {
+                        } else if ((uint8_t)sub_144fc0700(a1, 1)   != 0) {
                             v8 = 0;
                             v5 = 0;
                         } else {
@@ -179,16 +179,19 @@ int32_t sub_140f57ac0(struct s_140f57ac0_0 *a1, void *a2, void *a3)
             if ((uint8_t)sub_140f57f10(v4) == 0) {
                 v27 = (void *)v9->f0x10_64;
                 if (*(int8_t *)(v27 + 849) >= 0 && (*(uint8_t *)(v27 + 847) & 0x20) == 0) {
-                    if (v9->f0x118_16 == 0) goto L_140f57d98;
+                    if (v9->f0x118_16 == 0) goto L_b43;
                     v28 = *(ptr_u *)v9->f0x110_64;
-                    if (v28 == NULL || ((uint8_t)v14 & ((v24 & 0x40) == 0)) != 0 || (*(uint32_u *)(v28->f0x10_64 + 28) & 0xfffffffe) != 2) goto L_140f57d98;
+                    if (v28 == NULL) goto L_b43;
+                    if (((uint8_t)v14 & ((v24 & 0x40) == 0)) != 0 || (*(uint32_u *)(v28->f0x10_64 + 28) & 0xfffffffe) != 2) goto L_b43;
                 }
-                if ((*(uint8_t *)(v27 + 840) & 0x10) == 0 && (*(uint8_t *)(v27 + 862) & 0x20) == 0) {
-                    v3 = 0;
-                    goto L_b16;
+                if ((*(uint8_t *)(v27 + 840) & 0x10) == 0) {
+                    if ((*(uint8_t *)(v27 + 862) & 0x20) == 0) {
+                        v3 = 0;
+                        goto L_b16;
+                    }
                 }
             }
-        L_140f57d98:
+        L_b43:
             v3 = ((uint64_t)v17 & 0xffffffffffffff00) | 1;
             if (*(uint8_t *)a3 == 1) {
                 if (*(uint8_t *)a2 == 0) {
@@ -213,7 +216,7 @@ L_b16:
     if (v30 != 0) {
         v31 = sub_1450e52e0(v30 + 16, 138);
         if ((uint32_t)v31 != 0) {
-            if ((uint32_t)sub_144dc06c0((uint32_t)v31) <= 499) {
+            if ((uint32_t)sub_144dc06c0((uint32_t)v31, 138)   <= 499) {
                 *(uint8_t *)a2 = 0;
             }
         }

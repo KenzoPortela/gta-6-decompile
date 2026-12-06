@@ -38,7 +38,7 @@ int32_t sub_141aa3d70(uint32_t a1, struct s_141aa3d70_1 *a2, struct s_141aa3d70_
                 return 0;
             }
         L_141aa3e83:
-            if ((uint32_t)VCALL(a2, 3)(a2, v4)   == 449) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2, v4)   == 449) {
                 return 0;
             }
             v7 = a2->f0x10_32;
@@ -57,7 +57,7 @@ int32_t sub_141aa3d70(uint32_t a1, struct s_141aa3d70_1 *a2, struct s_141aa3d70_
     }
 L_b12:
     if ((uint8_t)sub_144e3fa30(a3->f0x9c_32) == 0) {
-        return sub_145821460(a2, a3);
+        return sub_145821460(a2);
     }
     return 0;
 }

@@ -73,7 +73,7 @@ void sub_141d5bbf0(struct s_141d5bbf0_0 *a1)
         v24 = (void *)a1->f0x10_64;
         if (v24 != NULL) {
             local_c8 = *(uint128_t *)v1;
-            if ((uint8_t)VCALL(v24, 22)(v24, &local_c8, v19, v15)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v24, 22))(v24, &local_c8, v19, v15)   == 0) {
                 sub_145b27b30(a1);
                 return;
             }
@@ -114,15 +114,15 @@ void sub_141d5bbf0(struct s_141d5bbf0_0 *a1)
                 while (v31 != v32) {
                     v33 = *(uint32_u *)v31;
                     v34 = (uint64_t)v33 & 0x1ffff;
-                    if (v34 == 0x1ffff) goto continue_141d5c1bd;
+                    if (v34 == 0x1ffff) goto continue_b43;
                     v35 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v33 >> 17) & 0x1f) << 3));
-                    if (v35 == NULL) goto continue_141d5c1bd;
+                    if (v35 == NULL) goto continue_b43;
                     v36 = *(uint32_u *)(v35->f0x28_64 + (v34 << 2));
-                    if (((v36 >> 17) & 0x3ff) != v33 >> 22) goto continue_141d5c1bd;
+                    if (((v36 >> 17) & 0x3ff) != v33 >> 22) goto continue_b43;
                     v37 = v35->f0x30_32;
-                    if ((v36 & v37) != v37) goto continue_141d5c1bd;
+                    if ((v36 & v37) != v37) goto continue_b43;
                     v38 = (void *)v35->f0x0_64;
-                    if (v38 == NULL) goto continue_141d5c1bd;
+                    if (v38 == NULL) goto continue_b43;
                     *(ptr_u *)local_120 = v31;
                     v39 = v38 + (uint32_t)v34 * v35->f0x8_32;
                     for (;;) {
@@ -150,7 +150,7 @@ void sub_141d5bbf0(struct s_141d5bbf0_0 *a1)
                         }
                         v31 = v31 + 4;
                         for (;;) {
-                            if (v31 == v32) goto break_141d5c1ca;
+                            if (v31 == v32) goto break_b44;
                             v54 = *(uint32_u *)v31;
                             v55 = (uint64_t)v54 & 0x1ffff;
                             if (v55 != 0x1ffff) {
@@ -171,31 +171,33 @@ void sub_141d5bbf0(struct s_141d5bbf0_0 *a1)
                             v59 = 0;
                         continue_b31:
                             if (v59 != 0) {
-                                if ((uint32_t)v55 == 0x1ffff) goto break_141d5c1ca;
+                                if ((uint32_t)v55 == 0x1ffff) goto break_b44;
                                 v60 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v54 >> 17) & 0x1f) << 3));
-                                if (v60 == NULL) goto break_141d5c1ca;
+                                if (v60 == NULL) goto break_b44;
                                 v61 = *(uint32_u *)(v60->f0x28_64 + (v55 << 2));
-                                if (((v61 >> 17) & 0x3ff) != v54 >> 22 || (v62 = v60->f0x30_32, (v61 & v62) != v62)) goto break_141d5c1ca;
+                                if (((v61 >> 17) & 0x3ff) != v54 >> 22) goto break_b44;
+                                v62 = v60->f0x30_32;
+                                if ((v61 & v62) != v62) goto break_b44;
                                 break;
                             }
                             v31 = v31 + 4;
                         }
                         v63 = (void *)v60->f0x0_64;
-                        if (v63 == NULL) goto break_141d5c1ca;
+                        if (v63 == NULL) goto break_b44;
                         v39 = v63 + v60->f0x8_32 * (uint32_t)v55;
                     }
-                continue_141d5c1bd:
+                continue_b43:
                     v31 = v31 + 4;
                 }
             }
         }
-    break_141d5c1ca:
+    break_b44:
         v64 = v26->f0x9c_32;
         v65 = sub_1458cf1c0(v64);
         v66 = a1->f0x54_f32;
         v67 = v65 | a1->f0x58_64;
         if (!(v66 >= 0.0f)) {
-            ((struct s_144f2b490_16 * (*)(FD_ANYARGS))class_1462e68f0__vf66)((struct class_1462e68f0 *)v26,   &v68);
+            class_1462e68f0__vf66((struct class_1462e68f0 *)v26,   &v68);
         } else {
             v68 = (uint128_t)as_u32(v66);
         }

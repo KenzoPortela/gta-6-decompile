@@ -81,8 +81,8 @@ void sub_1407ce2f0(uint32_t a1);
 int8_t sub_1407ce3d0(void);
 int8_t sub_1407ce3f0(void);
 void sub_1407ce410(void *a1, uint32_t a2);
-uint128_t sub_1407ce5c0(void *a1);
-uint128_t sub_1407ce5d0(void *a1);
+void sub_1407ce5c0(void *a1);
+void sub_1407ce5d0(void *a1);
 uint64_t sub_1407ce5e0(void);
 
 #ifdef __cplusplus

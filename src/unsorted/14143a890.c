@@ -78,36 +78,40 @@ int32_t sub_14143a890(void *a1, uint32_t a2)
         v6 = NULL;
         v10 = NULL;
     }
-    if (v11 == v1->f0x10_32 && v6 != NULL && (v1->f0x24_8 & 2) == 0) {
-        v12 = sub_144de6230(v6->f0x9c_32);
-        if (v12 == sub_140830a50(*(uint64_u *)(*(uint64_u *)a1 + 8))) {
-            return 0;
+    if (v11 == v1->f0x10_32 && v6 != NULL) {
+        if ((v1->f0x24_8 & 2) == 0) {
+            v12 = sub_144de6230(v6->f0x9c_32);
+            if (v12 == sub_140830a50(*(uint64_u *)(*(uint64_u *)a1 + 8))) {
+                return 0;
+            }
+            v10 = v2;
         }
-        v10 = v2;
     }
 L_b29:
-    if (v10 != NULL) {
-    L_b6:
-        v13 = v10->f0x18_32;
-        if (v13 != 0x1ffff) {
-            v14 = *(ptr_u *)&g_14abbe2e8;
-            v15 = v13 & 0x1ffff;
-            v16 = *(uint32_u *)(v14->f0x28_64 + ((uint64_t)v15 << 2));
-            if ((~v16 & v14->f0x30_32) == 0 && (v16 & 0x7fe0000) == (v13 & 0xfffe0000)) {
+    if (v10 == NULL) goto L_b7;
+L_b6:
+    v13 = v10->f0x18_32;
+    if (v13 != 0x1ffff) {
+        v14 = *(ptr_u *)&g_14abbe2e8;
+        v15 = v13 & 0x1ffff;
+        v16 = *(uint32_u *)(v14->f0x28_64 + ((uint64_t)v15 << 2));
+        if ((~v16 & v14->f0x30_32) == 0) {
+            if ((v16 & 0x7fe0000) == (v13 & 0xfffe0000)) {
                 v17 = (void *)v14->f0x0_64;
                 if (v17 != NULL) {
                     v18 = (struct s_14143a890_38 *)sub_144eaa5c0(*(uint32_u *)(v17 + v15 * v14->f0x8_32 + 156));
-                    if (v18 == NULL || (v18->f0x205a_8 & 0xa) == 0) goto L_14143a99d;
+                    if (v18 == NULL || (v18->f0x205a_8 & 0xa) == 0) goto L_b16;
                     return 1;
                 }
             }
         }
     }
+L_b7:
     if ((uint8_t)sub_145315c50(v2) != 0) {
         sub_14143aaf0(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 960), *(uint64_u *)a1);
         return 1;
     }
-L_14143a99d:
+L_b16:
     v19 = (struct s_14143a890_40 *)sub_140830a50(*(uint64_u *)(*(uint64_u *)a1 + 8));
     v20 = v19->f0x9c_32;
     if (sub_144f3a1d0(v20) != 0) {

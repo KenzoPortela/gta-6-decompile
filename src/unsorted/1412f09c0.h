@@ -32,7 +32,7 @@ struct s_140d3b020_0;
 struct s_140d3b020_0;
 struct s_1412f0ba0_0;
 
-void sub_1412f09c0(struct s_1412f09c0_0 *a1, uint32_t a2, struct s_1412f0ba0_0 *a3);
+uint64_t sub_1412f09c0(struct s_1412f09c0_0 *a1, uint32_t a2, struct s_1412f0ba0_0 *a3);
 void sub_1412f0b20(struct s_1412f0b20_0 *a1, struct s_1412f0b20_1 *a2);
 void class_146544aa0__vf2_off1(struct s_1412f0b70_0 *a1);
 void sub_1412f0ba0(struct s_1412f0ba0_0 *a1);

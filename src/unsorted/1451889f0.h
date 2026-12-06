@@ -5,6 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1451893f0_32 s_1402bc1e0_32
 #define s_145189f10_0 s_1402bcf00_0
+#define s_14518a7b0_32 s_1402bf270_16
 #define s_14518a6f0_0 s_140eb1110_0
 #define s_145189550_32 s_1445be440_0
 #define s_14518a130_0 s_1445f9070_0
@@ -15,7 +16,6 @@ extern "C" {
 #define s_1451889f0_40 s_140003730_35
 #define s_1451889f0_44 s_14026c2d0_32
 #define s_1451889f0_46 s_14018d010_32
-#define s_1451895b0_32 s_140eba5c0_40
 #define s_145189cd0_32 s_1400535c0_34
 #define s_145189d80_0 s_140007340_32
 #define s_145189f10_32 s_14014a8e0_46
@@ -26,7 +26,7 @@ extern "C" {
 #define s_14518a130_36 s_1402bf040_32
 #define s_14518a440_32 s_142283100_0
 #define s_14518a910_32 s_14518a440_32
-#define s_14518a670_33 s_140003ab0_36
+#define s_14518a670_33 s_140001140_32
 #define s_14518a7b0_0 s_1403dfed0_0
 #define s_14518a7b0_33 s_1402bd940_33
 #define s_14518a7b0_35 s_140014c20_0
@@ -94,6 +94,11 @@ struct s_145189500_0 {
     uint64_t f0x5308_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_145189500_0) == 21264, "");
+struct s_1451895b0_32 {
+    uint8_t _pad_0x0[8];
+    uint64_t f0x8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1451895b0_32) == 16, "");
 struct s_145189fb0_32 {
     uint8_t _pad_0x0[16];
     uint64_t f0x10_64;
@@ -160,25 +165,6 @@ struct s_14518a670_32 {
     uint64_t f0x10_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14518a670_32) == 24, "");
-struct s_14518a7b0_32 {
-    uint8_t _pad_0x0[8];
-    uint32_t f0x8_32;
-    uint8_t _pad_0xc[4];
-    uint64_t f0x10_64;
-    uint64_t f0x18_64;
-    uint64_t f0x20_64;
-    uint32_t f0x28_32;
-    uint8_t f0x2c_8;
-    uint8_t _pad_0x2d[3];
-    uint8_t f0x30_8;
-    uint8_t f0x31_8;
-    uint8_t f0x32_8;
-    uint8_t f0x33_8;
-    uint8_t _pad_0x34[36];
-    uint64_t f0x58_64;
-    uint64_t f0x60_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_14518a7b0_32) == 104, "");
 #define s_1451889f0_41 class_146568df0
 #define s_145189500_32 class_146635a98
 #define s_145189430_0 class_146636ac0
@@ -255,7 +241,7 @@ void sub_145189950(struct class_146636ac0 *a1, uint32_t a2);
 void class_146637080__vf73(struct class_146637080 *self, uint64_t a2);
 void sub_145189d80(struct s_145189d80_0 *a1, uint8_t a2);
 void sub_145189ef0(struct s_145189ef0_0 *a1);
-void sub_145189f10(struct s_145189f10_0 *a1, struct s_1402be610_1 *a2);
+uint64_t sub_145189f10(struct s_145189f10_0 *a1, struct s_1402be610_1 *a2);
 void class_14663e450__vf28(struct class_14663e450 *self);
 void class_14663f010__vf73(struct class_14663f010 *self, uint8_t a2);
 void sub_14518a010(struct s_14518a010_0 *a1);

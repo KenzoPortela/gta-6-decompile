@@ -91,7 +91,7 @@ int32_t sub_1459080f0(struct s_1459080f0_0 *a1, struct s_1459080f0_1 *a2, struct
         v14 = 0;
     }
     v18 = (struct s_1459080f0_32 *)a1->f0x1d30_64;
-    ((void (*)(FD_ANYARGS))sub_145908390)(v18, a3, v14, v10,   &v19);
+    sub_145908390(v18, a3, v14, v10,   &v19);
     if (as_f32((uint32_t)v19) > v7) {
         return 0;
     }

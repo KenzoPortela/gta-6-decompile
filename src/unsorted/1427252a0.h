@@ -5453,7 +5453,7 @@ int8_t sub_142734950(void);
 int8_t sub_142734960(void);
 void sub_142734970(uint64_t a1, uint32_t a2);
 int8_t sub_142734980(void);
-void sub_142734990(uint64_t a1, uint32_t a2);
+int32_t sub_142734990(uint64_t a1, uint32_t a2);
 void sub_1427349a0(struct s_142740eb0_0 *a1);
 void sub_1427349b0(struct s_142740660_0 *a1);
 void sub_1427349c0(struct s_14273fd70_0 *a1);

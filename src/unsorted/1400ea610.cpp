@@ -4,7 +4,7 @@
 #include "unsorted/144f68c40.h"
 #include "unsorted/145647140.h"
 
-void class_1463008d0::vf8(uint64_t a2, uint64_t a3)
+struct s_144f68c40_16 *class_1463008d0::vf8(uint64_t a2, uint64_t a3)
 {
     uint8_t local_81c0[8];
     uint8_t local_81b8[324];
@@ -42,8 +42,7 @@ void class_1463008d0::vf8(uint64_t a2, uint64_t a3)
     *(uint64_u *)&local_81b8[316] = 0x7f7fffff;
     *(uint64_u *)&local_81b8[296] = 0xffffffff7fffffff;
     sub_1400ea790(local_81c0);
-    this->sub_144f68c40(((struct s_144f68c40_1 *)(local_81b8)), a2, a3, 1, 1);
-    return;
+    return (struct s_144f68c40_16 *)this->sub_144f68c40(((struct s_144f68c40_1 *)(local_81b8)), a2, a3, 1, 1);
 }
 
 void sub_1400ea780(struct s_1400ea780_0 *a1)

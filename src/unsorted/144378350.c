@@ -6,7 +6,7 @@
 #include "unsorted/144df1540.h"
 #include "unsorted/144df2420.h"
 
-void sub_144378350(struct s_144378350_0 *a1, void *a2)
+void *sub_144378350(struct s_144378350_0 *a1, void *a2)
 {
     struct s_144378350_32 *v1;
     uint32_t v2;
@@ -25,5 +25,5 @@ void sub_144378350(struct s_144378350_0 *a1, void *a2)
     sub_144df1540(&local_18, a1->f0x0_64, a1->f0x8_32, v3, 1);
     v4 = (void *)a1->f0x18_64;
     *(uint32_u *)v4 = *(uint32_u *)v4 + 1;
-    return;
+    return v4;
 }

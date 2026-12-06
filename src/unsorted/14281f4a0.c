@@ -23,9 +23,8 @@ void sub_14281f4a0(struct s_14281f4a0_0 *a1)
     for (;;) {
         v1 = (struct s_14281f4a0_32 *)a1->f0x0_64;
         if (v1 == NULL) continue;
-        v2 = (struct s_14281f4a0_0 *)v1->f0x20_64;
+        v2 = (struct s_14281f4a0_0 *)atomic_cas64((uint64_t)&v1->f0x20_64, (uint64_t)a1, 0);
         v3 = a1 == v2;
-        v1->f0x20_64 = v3 ? 0 : (uint64_t)v2;
         if ((v3 ? (uint64_t)a1 : (uint64_t)v2) != (uint64_t)a1) {
             v4 = a1->f0x10_64;
         } else {

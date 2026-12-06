@@ -2,14 +2,17 @@
 #include "imports.h"
 #include "unsorted/1456c0e80.h"
 #include "unsorted/14000ae60.h"
+#include "unsorted/1400c8190.h"
 
-void class_146544f20::vf26()
+struct s_1400e0280_47 *class_146544f20::vf26()
 {
-    float v1;
+    struct s_1456c0e80_16 *v1;
+    float v2;
 
-    v1 = *(float_u *)(this->f0x38_64 + 24);
-    if (!(v1 >= 0.0f)) {
-        this->vt->vf25__purecall(this, v1); return;
+    v1 = (struct s_1456c0e80_16 *)this->f0x38_64;
+    v2 = v1->f0x18_f32;
+    if (!(v2 >= 0.0f)) {
+        return this->vt->vf25__purecall(this, v2);
     }
-    return;
+    return v1;
 }

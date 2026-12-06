@@ -122,15 +122,15 @@ void sub_144902ae0(struct s_144e62380_0 *a1, struct s_144902ae0_1 *a2, uint32_t 
     return;
 }
 
-void sub_144902b30(void *a1, struct s_144902b30_1 *a2)
+struct s_144902b30_16 *sub_144902b30(void *a1, struct s_144902b30_1 *a2)
 {
-    struct s_144902b30_32 *v1;
+    struct s_144902b30_16 *v1;
 
-    v1 = (struct s_144902b30_32 *)a2->f0x50_64;
+    v1 = (struct s_144902b30_16 *)a2->f0x50_64;
     if (v1 != NULL) {
         v1->f0x150_8 = (v1->f0x150_8 & 0xf7) | (*(uint8_t *)a1 << 3);
     }
-    return;
+    return v1;
 }
 
 void sub_144902b50(struct s_144902b50_0 *a1, struct s_144902b50_1 *a2, uint32_t a3)
@@ -158,15 +158,15 @@ void sub_144902b80(struct s_144dc9cb0_0 *a1, struct s_144902b80_1 *a2, uint32_t 
     return;
 }
 
-void sub_144902bc0(void *a1, struct s_144902bc0_1 *a2)
+struct s_144902bc0_16 *sub_144902bc0(void *a1, struct s_144902bc0_1 *a2)
 {
-    struct s_144902bc0_32 *v1;
+    struct s_144902bc0_16 *v1;
 
-    v1 = (struct s_144902bc0_32 *)a2->f0x50_64;
+    v1 = (struct s_144902bc0_16 *)a2->f0x50_64;
     if (v1 != NULL) {
         v1->f0x128_32 = *(uint32_u *)a1;
     }
-    return;
+    return v1;
 }
 
 void sub_144902be0(struct s_144902be0_0 *a1, struct s_144902be0_1 *a2, uint32_t a3)
@@ -201,15 +201,15 @@ void sub_144902c30(struct s_144902c30_0 *a1, struct s_144902c30_1 *a2, uint32_t 
     sub_1451cf650(a1->f0x10_64, a3, (v1->f0x150_8 & 0x10) >> 4); return;
 }
 
-void sub_144902c60(void *a1, struct s_144902c60_1 *a2)
+struct s_144902c60_16 *sub_144902c60(void *a1, struct s_144902c60_1 *a2)
 {
-    struct s_144902c60_32 *v1;
+    struct s_144902c60_16 *v1;
 
-    v1 = (struct s_144902c60_32 *)a2->f0x50_64;
+    v1 = (struct s_144902c60_16 *)a2->f0x50_64;
     if (v1 != NULL) {
         v1->f0x120_32 = *(uint32_u *)a1;
     }
-    return;
+    return v1;
 }
 
 void sub_144902c80(struct s_144902c80_0 *a1, struct s_144902c80_1 *a2, uint32_t a3)

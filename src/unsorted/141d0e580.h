@@ -25,36 +25,13 @@ _Static_assert(sizeof(struct class_1465bfe60_vtbl) == 112, "");
 #define FD_SLOTS_class_146648020 FD_SLOTS_class_146647b40
 struct class_146648020_vtbl { FD_SLOTS_class_146648020 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146648020_vtbl) == 32, "");
-#define FD_FIELDS_class_1465bfe60 FD_FIELDS_class_1466c7160 \
-    union { \
-        struct __attribute__((packed)) { \
-            uint32_t f0x410_32; \
-            uint64_t f0x414_64; \
-            uint32_t f0x41c_32; \
-            uint8_t _pad_0x420[48]; \
-            uint64_t f0x450_64; \
-            uint8_t _pad_0x458[24]; \
-            union { uint32_t f0x470_32; float f0x470_f32; }; \
-            union { uint32_t f0x474_32; float f0x474_f32; }; \
-            union { uint32_t f0x478_32; float f0x478_f32; }; \
-            union { uint32_t f0x47c_32; float f0x47c_f32; }; \
-            union { uint32_t f0x480_32; float f0x480_f32; }; \
-            union { uint32_t f0x484_32; float f0x484_f32; }; \
-            uint32_t f0x488_32; \
-            uint32_t f0x48c_32; \
-            uint8_t f0x490_8; \
-        }; \
-        struct __attribute__((packed)) { \
-            uint8_t _pad1_0x410[116]; \
-            uint64_t f0x484_64; \
-        }; \
-    };
+#define FD_FIELDS_class_1465bfe60 FD_FIELDS_class_1466c7160
 struct class_1465bfe60 { union { struct class_1465bfe60_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465bfe60 
 #ifdef __cplusplus
-struct class_1465bfe60 * ctor(struct class_146648020 *a2); struct class_1465bfe60 * deleting_dtor_2(uint32_t a2); void deleting_dtor(); void sub_144273770(); void vf5(); void vf8(); void vf9();
+struct class_1465bfe60 * ctor(struct class_146648020 *a2); struct class_1465bfe60 * deleting_dtor_2(uint32_t a2); uint64_t vf5(); uint64_t vf8(); void deleting_dtor(); void sub_144273770(); void vf9();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465bfe60) == 1169, "");
+_Static_assert(sizeof(struct class_1465bfe60) == 1640, "");
 #define FD_FIELDS_class_146648020 FD_FIELDS_class_146647b40 \
     union { \
         struct __attribute__((packed)) { \

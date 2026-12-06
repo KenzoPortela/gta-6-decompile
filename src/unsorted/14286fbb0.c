@@ -11,10 +11,10 @@ void sub_14286fbb0(struct s_14286fbb0_0 *a1)
 {
     uint16_t v1, v8;
     uint32_t v2, v7, v9, v14, v18;
-    uint64_t v3, v4, v5, v10, v11, v12, v19;
+    uint64_t v3, v4, v5, v10, v11, v12, v19, v20, v22;
     void *v6, *v13;
     int32_t v15, v16;
-    v256_t v17, v20;
+    v256_t v17, v21, v23;
 
     if ((a1->f0x5e_8 & 2) == 0) {
         return;
@@ -66,12 +66,15 @@ void sub_14286fbb0(struct s_14286fbb0_0 *a1)
         if (v15 > v16) {
             v17 = concat256_128(__clobbered_ymm3h, __clobbered_xmm3);
             v18 = v8 - (uint32_t)v16 - 2;
-            v19 = 0;
+            v19 = (uint32_t)(v16 << 3);
+            v20 = ((uint64_t)v18 + 4) & 0xfffffffffffffffc;
+            v21 = or256(v_shuffle64x4(zext256_32(v18), zext256_32(v18), 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000));
+            v22 = 0;
             do {
-                v20 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v19), zext256_64(v19), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), or256(v_shuffle64x4(zext256_32(v18), zext256_32(v18), 0, 0, 0, 0), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000))), v_eq32x8(v17, v17));
-                __unknown("unlifted vpmaskmovq mem=rw",   v19,   (uint32_t)(v16 << 3),   u128(0x1, 0x0),   trunc128_256(v20),   u128(0x3, 0x2),   extract128_256(v20, 128));
-                v19 = v19 + 4;
-            } while ((((uint64_t)v18 + 4) & 0xfffffffffffffffc) != v19);
+                v23 = xor256(v_sgt64x4(xor256(or256(v_shuffle64x4(zext256_64(v22), zext256_64(v22), 0, 0, 0, 0), v256(0x3, 0x2, 0x1, 0x0)), v256(0x8000000000000000, 0x8000000000000000, 0x8000000000000000, 0x8000000000000000)), v21), v_eq32x8(v17, v17));
+                __unknown("unlifted vpmaskmovq mem=rw",   v22,   v19,   u128(0x1, 0x0),   trunc128_256(v23),   u128(0x3, 0x2),   extract128_256(v23, 128));
+                v22 = v22 + 4;
+            } while (v20 != v22);
         }
         *(uint16_u *)&g_1478b2228 = v15;
     }

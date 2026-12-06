@@ -13,45 +13,47 @@
 
 void class_1463cbe40::ctor_2()
 {
-    uint32_t v1, v4;
+    uint32_t v1, v5;
     struct s_1457c28e0_0 *v2;
-    uint64_t v3, v6;
-    struct s_1457c28e0_0 *v5;
-    struct s_1450cb0e0_0 *v7;
+    uint64_t v3, v4, v7, v8;
+    struct s_1457c28e0_0 *v6;
+    struct s_1450cb0e0_0 *v9;
 
-    this->vt = ((struct class_1463cbe40_vtbl *)((void *)&g_1463cbe40));
+    this->vt = (void *)&g_1463cbe40;
     sub_1417af450(this);
-    sub_144e510e0(((struct class_1463708a0 *)(((char *)((void *)this)) + 5648)));
+    sub_144e510e0((void *)this + 5648);
     v1 = this->f0xf2c_32;
     if (v1 != 0) {
-        v2 = ((struct class_1463708a0 *)(((char *)((void *)this)) + 3888));
+        v2 = (void *)this + 3888;
         v3 = (uint64_t)v1 * 440;
         for (;;) {
             sub_1457c28e0(v2);
+            v2 = (void *)v2 + 440;
+            v4 = v3 - 440;
             if (v3 == 440) break;
-            v2 = ((struct class_1463708a0 *)(((char *)((void *)v2)) + 440));
-            v3 = v3 - 440;
+            v3 = v4;
         }
     }
     this->f0xf28_64 = 4;
-    v4 = this->f0x164_32;
-    if (v4 != 0) {
-        v5 = ((struct class_1463708a0 *)(((char *)((void *)this)) + 360));
-        v6 = (uint64_t)v4 * 440;
+    v5 = this->f0x164_32;
+    if (v5 != 0) {
+        v6 = (void *)this + 360;
+        v7 = (uint64_t)v5 * 440;
         for (;;) {
-            sub_1457c28e0(v5);
-            if (v6 == 440) break;
-            v5 = ((struct class_1463708a0 *)(((char *)((void *)v5)) + 440));
-            v6 = v6 - 440;
+            sub_1457c28e0(v6);
+            v6 = (void *)v6 + 440;
+            v8 = v7 - 440;
+            if (v7 == 440) break;
+            v7 = v8;
         }
     }
     this->f0x160_64 = 8;
-    sub_140dc6ee0(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 296)));
-    sub_140dc6ee0(((struct s_1401013c0_1 *)(((char *)((void *)this)) + 288)));
-    sub_140c47c70(((struct s_1403fb050_0 *)(((char *)((void *)this)) + 256)));
-    v7 = (struct s_1450cb0e0_0 *)this->f0x28_64;
-    if (v7 != NULL) {
-        sub_1450cb0e0(v7, ((char *)((void *)this)) + 40);
+    sub_140dc6ee0((void *)this + 296);
+    sub_140dc6ee0((void *)this + 288);
+    sub_140c47c70((void *)this + 256);
+    v9 = (struct s_1450cb0e0_0 *)this->f0x28_64;
+    if (v9 != NULL) {
+        sub_1450cb0e0(v9, (void *)this + 40);
     }
     this->f0x28_64 = 0;
     return;

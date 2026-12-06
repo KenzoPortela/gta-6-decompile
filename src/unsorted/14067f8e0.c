@@ -93,8 +93,8 @@ void sub_14067f8e0(struct class_14634d550 *a1)
                         memcpy(local_250, (void *)a1 + 296, 264);
                     } else {
                         sub_144ed0120(local_250, 0, v1);
-                        sub_144ed0120(local_250, 1, sub_144dd0bd0(v9->f0x68_32));
-                        sub_144ed0120(local_250, 2, sub_144dd0bd0(v9->f0xf18_32));
+                        sub_144ed0120(local_250, 1, ((uint64_t (*)(FD_ANYARGS))sub_144dd0bd0)(v9->f0x68_32, 0));
+                        sub_144ed0120(local_250, 2, ((uint64_t (*)(FD_ANYARGS))sub_144dd0bd0)(v9->f0xf18_32, 1));
                     }
                     memcpy(local_148, local_250, 264);
                     sub_14020d670(a1, VCALL(v8, 20)(v8, local_148), 0);

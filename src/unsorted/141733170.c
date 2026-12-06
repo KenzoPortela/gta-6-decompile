@@ -178,7 +178,7 @@ uint64_t sub_141733480(void)
 void sub_1417334c0(struct s_140cddf50_0 *a1, uint8_t a2)
 {
     if (a2 == 0) {
-        if ((uint8_t)sub_140cde330(a1) == 0) {
+        if ((uint8_t)sub_140cde330(a1, 0)   == 0) {
             return;
         }
     } else {

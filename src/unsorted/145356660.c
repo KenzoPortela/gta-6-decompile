@@ -46,7 +46,7 @@ int32_t sub_145356660(struct s_145356660_0 *a1)
     v6 = (uint32_t)v4;
     for (;;) {
         v7 = *(ptr_u *)(v3 + (v6 << 4) + 8);
-        if ((uint32_t)VCALL(v7, 6)(v7)   == 133 && (v7->f0xa4_8 & 1) != 0 && (v7->f0x88_8 & 1) != 0) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v7, 6))(v7)   == 133 && (v7->f0xa4_8 & 1) != 0 && (v7->f0x88_8 & 1) != 0) {
             if ((uint8_t)sub_144c9ea00(v7) != 0) break;
         }
         if ((uint32_t)v4 == v2) {
@@ -79,35 +79,36 @@ int32_t sub_145356660(struct s_145356660_0 *a1)
 int8_t sub_145356780(uint32_t a1, void *a2)
 {
     uint8_t v1;
-    uint64_t v2, v5, v6, v7;
-    struct s_145356780_32 *v3;
-    void *v4;
+    uint64_t v2, v3, v6, v7, v8;
+    struct s_145356780_32 *v4;
+    void *v5;
 
     if (a1 == 0) {
         v1 = 0;
     } else {
-        v2 = 0;
+        v2 = (uint64_t)a1 << 3;
+        v3 = 0;
         for (;;) {
-            v3 = *(ptr_u *)(a2 + v2);
-            v4 = (void *)v3->f0x0_64;
-            v5 = *(uint64_u *)(v4 + 16);
-            if (v5 != (uint64_t)class_146712db0__vf2) {
-                if ((uint8_t)((fn_t)v5)(v3)   == 0) goto continue_b7;
-                v4 = (void *)v3->f0x0_64;
-            } else if ((uint8_t)sub_144d9db40(v3->f0x18_64) == 0) goto continue_b7;
-            v6 = *(uint64_u *)(v4 + 24);
-            if (v6 != (uint64_t)sub_140488d40) {
-                v7 = ((fn_t)v6)(v3);
+            v4 = *(ptr_u *)(a2 + v3);
+            v5 = (void *)v4->f0x0_64;
+            v6 = *(uint64_u *)(v5 + 16);
+            if (v6 != (uint64_t)class_146712db0__vf2) {
+                if (((uint8_t (*)(FD_ANYARGS))((fn_t)v6))(v4)   == 0) goto continue_b7;
+                v5 = (void *)v4->f0x0_64;
+            } else if ((uint8_t)sub_144d9db40(v4->f0x18_64) == 0) goto continue_b7;
+            v7 = *(uint64_u *)(v5 + 24);
+            if (v7 != (uint64_t)sub_140488d40) {
+                v8 = ((fn_t)v7)(v4);
             } else {
-                v7 = sub_14526ac00(v3->f0x18_64);
+                v8 = sub_14526ac00(v4->f0x18_64);
             }
-            if ((uint8_t)v7 == 0) {
+            if ((uint8_t)v8 == 0) {
                 v1 = 1;
                 break;
             }
         continue_b7:
-            v2 = v2 + 8;
-            if ((uint64_t)a1 << 3 == v2) {
+            v3 = v3 + 8;
+            if (v2 == v3) {
                 v1 = 0;
                 break;
             }

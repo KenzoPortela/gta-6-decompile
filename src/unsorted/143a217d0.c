@@ -15,7 +15,7 @@ int8_t sub_143a217d0(void *a1, struct s_143a217d0_1 *a2, uint32_t a3)
     v2 = *(uint128_t *)v1;
     v3 = *(ptr_u *)*(uint64_u *)a1;
     local_38 = v2;
-    if ((uint8_t)VCALL(v3, 27)(v3, &local_38, &local_48)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 27))(v3, &local_38, &local_48)   != 0) {
         v4 = v_fsub32x4(v2, local_48);
         v5 = *(uint128_t *)v1;
         v6 = v_fmul32x4(v5, v5);

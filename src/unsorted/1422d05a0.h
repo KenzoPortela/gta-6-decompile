@@ -71,13 +71,13 @@ int8_t class_1461a68d0__vf1(uint64_t a1, void *a2);
 void *class_1461a68d0__vf2(uint64_t a1, void *a2);
 void sub_1422d0600(void *a1);
 struct class_14659e650 *class_1461a6880__vf8(void);
-void sub_1422d0620(void);
+struct class_1461a6880 *sub_1422d0620(void);
 void sub_1422d0650(uint64_t a1, struct class_1461a6880 *a2);
 int8_t class_1461a6880__vf1(uint64_t a1, void *a2);
 void *class_1461a6880__vf2(uint64_t a1, void *a2);
 void sub_1422d06c0(void *a1);
 struct class_14659e650 *class_1461a6830__vf8(void);
-void sub_1422d06e0(void);
+struct class_1461a6830 *sub_1422d06e0(void);
 void sub_1422d0710(uint64_t a1, struct class_1461a6830 *a2);
 int8_t class_1461a6830__vf1(uint64_t a1, void *a2);
 void *class_1461a6830__vf2(uint64_t a1, void *a2);
@@ -86,7 +86,7 @@ struct class_14659e650 *sub_1422d0790(void);
 void sub_1422d07a0(uint64_t a1, struct class_1461a67e0 *a2);
 int8_t class_1461a67e0__vf1(uint64_t a1, void *a2);
 void *class_1461a67e0__vf2(uint64_t a1, void *a2);
-void class_1461a67e0__vf7(void);
+int8_t class_1461a67e0__vf7(void);
 void sub_1422d0830(void *a1);
 
 #ifdef __cplusplus

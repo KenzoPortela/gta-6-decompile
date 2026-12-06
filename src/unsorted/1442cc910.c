@@ -34,7 +34,7 @@ void *class_1465d7480__vf1(uint64_t a1, void *a2, struct s_1442cc910_2 *a3)
     *(uint32_u *)a2 = v3;
     v4 = (struct s_1442cc910_34 *)VCALL(v2, 22)(v2, local_60);
     if (v4 != NULL) {
-        if ((uint8_t)VCALL(v4, 1)(v4, 0x16cae414)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0x16cae414)   != 0) {
             *(uint32_u *)a2 = v4->f0x8_32;
             return a2;
         }
@@ -50,7 +50,7 @@ void *class_1465d7480__vf1(uint64_t a1, void *a2, struct s_1442cc910_2 *a3)
         *(ptr_u *)&local_60[24] = (void *)sub_140004380;
         v4 = (struct s_1442cc910_34 *)VCALL(v5, 22)(v5, local_60);
         if (v4 != NULL) {
-            if ((uint8_t)VCALL(v4, 1)(v4, 0x16cae414)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0x16cae414)   != 0) {
                 *(uint32_u *)a2 = v4->f0x8_32;
                 return a2;
             }

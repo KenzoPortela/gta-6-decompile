@@ -9,6 +9,6 @@ int32_t sub_1403142e0(uint64_t a1, uint64_t a2, uint64_t a3, uint32_t a4)
 
     v1 = *(uint64_u *)ReadFile;
     do {
-    } while ((uint32_t)((fn_t)v1)(a2, a3, a4, &local_2c, 0)   == 0);
+    } while (((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(a2, a3, a4, &local_2c, 0)   == 0);
     return local_2c;
 }

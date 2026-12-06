@@ -30,7 +30,11 @@ void *sub_1440f6820(struct s_1440f6820_0 *a1)
         return (void *)a1->f0x4e0_64;
     }
     v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-    if (((v5 >> 17) & 0x3ff) == v2 >> 22 && (v6 = v4->f0x30_32, (v5 & v6) == v6)) {
+    if (((v5 >> 17) & 0x3ff) != v2 >> 22) {
+        return (void *)a1->f0x4e0_64;
+    }
+    v6 = v4->f0x30_32;
+    if ((v5 & v6) == v6) {
         v7 = v4->f0x0_64;
         if (v7 != 0) {
             v8 = (uint32_t)v3 * v4->f0x8_32;

@@ -41,7 +41,8 @@ int32_t class_14650d760__vf5(uint64_t a1, struct s_143792e60_1 *a2)
         return v2;
     }
     v6 = 0;
-    while ((uint32_t)*(uint16_u *)((void *)v4 + (v6 << 2) + 850) << 16 != 0x16e0000) {
+    for (;;) {
+        if ((uint32_t)*(uint16_u *)((void *)v4 + (v6 << 2) + 850) << 16 == 0x16e0000) break;
         v6 = v6 + 1;
         if ((uint64_t)v5 == v6) {
             v2 = (rbx & 0xffffffffffffff00) | (uint8_t)(2 - (uint8_t)sub_140d3bdc0(v1));

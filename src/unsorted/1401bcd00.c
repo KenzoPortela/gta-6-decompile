@@ -6,23 +6,24 @@
 void *sub_1401bcd00(uint32_t a1, void *a2, uint32_t a3, uint32_t a4)
 {
     void *v1;
-    uint64_t v2, v4;
-    struct s_1401bcd00_32 *v3;
+    uint64_t v2, v3, v5;
+    struct s_1401bcd00_32 *v4;
 
-    if (__builtin_expect(!!(a1 == 0), 0)) {
+    if (a1 == 0) {
         v1 = NULL;
     } else {
-        v2 = 0;
+        v2 = (uint64_t)a1 << 3;
+        v3 = 0;
         for (;;) {
-            v3 = *(ptr_u *)(a2 + v2);
-            if ((uint8_t)VCALL(v3, 15)(v3, a3, a4)   != 0) break;
-            v2 = v2 + 8;
-            if ((uint64_t)a1 << 3 == v2) {
+            v4 = *(ptr_u *)(a2 + v3);
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 15))(v4, a3, a4)   != 0) break;
+            v3 = v3 + 8;
+            if (v2 == v3) {
                 return NULL;
             }
         }
-        v4 = v3->f0x20_64;
-        v1 = (void *)(v4 == 0 ? v4 : (uint64_t)v3);
+        v5 = v4->f0x20_64;
+        v1 = (void *)(v5 == 0 ? v5 : (uint64_t)v4);
     }
     return v1;
 }

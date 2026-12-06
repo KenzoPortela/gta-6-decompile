@@ -69,14 +69,14 @@ extern uint64_t g_149099678;
 void sub_14069bb80(struct s_14069bb80_0 *a1);
 int32_t sub_14069bc40(struct s_14069bc40_0 *a1, uint8_t a2);
 void sub_14069bc80(struct s_14069bc80_0 *a1, struct s_14069bc80_1 *a2);
-uint64_t sub_14069bcd0(void *a1, int16_t a2);
+void sub_14069bcd0(void *a1, int16_t a2);
 void sub_14069bcf0(struct s_14069bcf0_0 *a1, struct s_14069bcf0_1 *a2);
 int32_t sub_14069bd70(void *a1, uint16_t a2, int16_t a3, float a4);
 void sub_14069be40(struct s_14069be40_0 *a1);
 int8_t sub_14069bfe0(struct s_14069bfe0_0 *a1);
 float sub_14069c050(struct s_14069c050_0 *a1, struct s_14069c050_1 *a2);
 void sub_14069c220(struct s_14069c220_0 *a1, struct s_14069bcf0_1 *a2);
-int8_t sub_14069c270(void *a1, struct s_14069c270_1 *a2);
+void sub_14069c270(void *a1, struct s_14069c270_1 *a2);
 void sub_14069c2b0(struct s_14069c2b0_0 *a1);
 uint64_t sub_14069c320(void *a1);
 

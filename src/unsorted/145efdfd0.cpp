@@ -11,10 +11,10 @@ struct class_146551260 *class_146551260::ctor(struct s_140001830_35 *a2, uint8_t
     struct class_146551260 *self = this;
     uint64_t v1, v2, v3, v4;
 
-    self->vt = ((struct class_146551260_vtbl *)((void *)&g_146551260));
-    *(uint128_u *)(((char *)((void *)self)) + 8) = 0;
+    self->vt = (void *)&g_146551260;
+    *(uint128_u *)((void *)self + 8) = 0;
     self->f0x18_64 = 0;
-    *(uint128_u *)(((char *)((void *)self)) + 16) = *(uint128_u *)a2;
+    *(uint128_u *)((void *)self + 16) = *(uint128_u *)a2;
     v1 = a2->f0x10_64;
     self->f0x20_64 = v1;
     v2 = *(uint64_u *)&g_14abce178;

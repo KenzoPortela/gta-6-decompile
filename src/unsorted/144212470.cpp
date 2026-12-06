@@ -9,8 +9,8 @@ int32_t class_1465b62c0::vf1()
 {
     uint128_t local_18;
 
-    if ((uint8_t)sub_14123ece0(((char *)((void *)this)) + 32) != 0) {
-        local_18 = *(uint128_t *)(((char *)((void *)this)) + 48);
+    if ((uint8_t)sub_14123ece0((void *)this + 32) != 0) {
+        local_18 = *(uint128_t *)((void *)this + 48);
         if ((uint8_t)sub_140ea71e0(&local_18) != 0) {
             return sub_144f834c0(this->f0x40_32);
         }

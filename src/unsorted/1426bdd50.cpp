@@ -39,13 +39,13 @@ int32_t class_14628f0c0::vf86(struct s_1400016d0_33 *a2)
 
     v1 = (struct s_1426bdd50_32 *)sub_144f1f810(this->f0x130_32);
     if (v1 != NULL) {
-        local_38 = *(uint128_t *)(((char *)((void *)a2)) + 112);
+        local_38 = *(uint128_t *)((void *)a2 + 112);
         sub_144dc3790(&local_38, local_48);
         v2 = (void *)v1->f0x18_64;
         if (v2 == NULL) {
             return 419;
         }
-        if ((uint8_t)VCALL(v2, 8)(v2, local_48)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2, local_48)   == 0) {
             return 419;
         }
     }
@@ -56,11 +56,11 @@ int32_t class_14628f0c0::vf86(struct s_1400016d0_33 *a2)
             if (v4 >= 1) {
                 v5 = 0;
                 for (;;) {
-                    if ((uint32_t)*(uint16_u *)(((char *)((void *)v3)) + (v5 << 2) + 850) << 16 == 0x720000) break;
+                    if ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 850) << 16 == 0x720000) break;
                     v5 = v5 + 1;
                     if ((uint64_t)v4 == v5) goto L_b13;
                 }
-                v6 = (struct class_1463fbe50 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v3->f0x650_64)), 114);
+                v6 = (struct class_1463fbe50 *)sub_144f3ea40(v3->f0x650_64, 114);
                 if (v6 != NULL) {
                     v7 = (struct s_1426bdd50_34 *)((struct class_1463fbe50 *)(v6))->vf67(0);
                     if (v7 != NULL) {
@@ -73,7 +73,7 @@ int32_t class_14628f0c0::vf86(struct s_1400016d0_33 *a2)
         }
     }
 L_b13:
-    v8 = (struct s_1426bdd50_35 *)sub_145245780(((struct class_14626b050 *)(this)));
+    v8 = (struct s_1426bdd50_35 *)sub_145245780(this);
     if (v8 == NULL) {
         v9 = (uint32_t)((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);
         return v9 > 7 ? v9 : 1;
@@ -95,8 +95,8 @@ L_b13:
     if (v10 == NULL) {
         return 163;
     }
-    if (((uint64_t)(sub_1451ae730(a2, __noarg, __noarg, __noarg))) != (uint64_t)v10) {
-        if (((uint64_t)(sub_144fc0fb0(v10->f0x30_8, v10->f0x9c_32))) != (uint64_t)a2) {
+    if (sub_1451ae730(a2, __noarg, __noarg, __noarg) != (uint64_t)v10) {
+        if (sub_144fc0fb0(v10->f0x30_8, v10->f0x9c_32) != (uint64_t)a2) {
             if ((uint8_t)sub_144fc0ba0(a2, v10) == 0) {
                 return 508;
             }

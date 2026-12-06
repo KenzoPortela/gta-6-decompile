@@ -94,7 +94,7 @@ struct s_145b5c250_0;
 extern const uint8_t g_1466286a8[];
 
 void sub_145b5bbc0(void);
-void sub_145b5be70(void);
+int8_t sub_145b5be70(void);
 struct s_145b5be80_0 *sub_145b5be80(struct s_145b5be80_0 *a1);
 struct s_145b5bea0_0 *sub_145b5bea0(struct s_145b5bea0_0 *a1);
 struct s_145b5bf20_0 *sub_145b5bf20(struct s_145b5bf20_0 *a1);

@@ -44,7 +44,7 @@ int32_t sub_140d2ee90(struct s_140d2ee90_0 *a1, struct s_140d2f470_0 *a2, void *
         return 0;
     }
     v2 = (void *)sub_144e76200();
-    if ((uint8_t)VCALL(v2, 30)(v2)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 30))(v2)   != 0) {
         if (*(uint8_t *)(sub_14049e1a0() + 1888) != 1) {
             return 0;
         }
@@ -90,7 +90,7 @@ int32_t sub_140d2ee90(struct s_140d2ee90_0 *a1, struct s_140d2f470_0 *a2, void *
             v10 = (void *)sub_144e737f0(v9->f0x70_64, v9->f0x78_64, 2);
             if (v10 != NULL) {
                 v11 = *(ptr_u *)v10;
-                if ((uint8_t)VTCALL(v11, 10)(v10, v11, 2)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VTCALL(v11, 10))(v10, v11, 2)   != 0) {
                     return 0;
                 }
             }

@@ -16,7 +16,8 @@ void sub_1406c8910(void)
     if ((uint8_t)sub_144dbcd50() != 0) {
         if ((uint32_t)sub_1406c8980() == 0) {
             if ((uint32_t)sub_1406c8960() == 0) {
-                sub_144e2f6f0(*(uint16_u *)&g_147665d44, *(uint64_u *)&g_14a958670); return;
+                v1 = (void *)&g_14a958670;
+                sub_144e2f6f0(*(uint16_u *)&g_147665d44, *(uint64_u *)v1); return;
             }
         }
         v1 = (void *)(sub_1406c89a0() + 8);

@@ -27,6 +27,7 @@ int32_t sub_143a3bad0(struct s_143a3bad0_0 *a1)
     struct s_142232dd0_0 *v9;
     void *v10;
     float v11;
+    bool v14;
     uint8_t local_50[8];
 
     v1 = (struct s_143a3bad0_32 *)a1->f0x10_64;
@@ -65,10 +66,11 @@ int32_t sub_143a3bad0(struct s_143a3bad0_0 *a1)
         v11 = *(float_u *)&local_50[4];
         v12 = sub_1420c6660(a1->f0x10_64);
         v13 = sub_142232dd0(v9, 2000);
+        v14 = v11 >= 1.501f;
         if ((uint8_t)v12 != 0 || v11 > 2.5f) {
             return (v8 & 0xffffffffffffff00) | ((uint8_t)v8 & 1);
         }
-        if (((uint8_t)v13 & (v11 >= 1.501f)) != 0 || v3->f0x3ba_8 != 0) {
+        if (((uint8_t)v13 & v14) != 0 || v3->f0x3ba_8 != 0) {
             return (v8 & 0xffffffffffffff00) | ((uint8_t)v8 & 1);
         }
     }

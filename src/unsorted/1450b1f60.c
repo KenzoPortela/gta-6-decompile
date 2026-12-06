@@ -7,21 +7,22 @@ int32_t sub_1450b1f60(void)
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v5;
 
     v1 = *(uint16_u *)&g_149df7860;
     if (v1 != 0) {
         v2 = *(ptr_u *)&g_149df7858;
-        v3 = 0;
+        v3 = (uint64_t)v1 - 1;
+        v4 = 0;
         for (;;) {
-            v4 = sub_1450b1fb0(*(uint64_u *)(v2 + (v3 << 3)));
-            if ((uint8_t)v4 != 0) {
-                return v4;
+            v5 = sub_1450b1fb0(*(uint64_u *)(v2 + (v4 << 3)));
+            if ((uint8_t)v5 != 0) {
+                return v5;
             }
-            if ((uint64_t)v1 - 1 == v3) {
-                return v4;
+            if (v3 == v4) {
+                return v5;
             }
-            v3 = v3 + 1;
+            v4 = v4 + 1;
         }
     }
     return 0;

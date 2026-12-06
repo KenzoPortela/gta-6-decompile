@@ -76,13 +76,16 @@ void sub_1412665e0(struct s_1412665e0_0 *a1, struct s_1412665e0_1 *a2)
         v12 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v10 >> 17) & 0x1f) << 3));
         if (v12 != NULL) {
             v13 = *(uint32_u *)(v12->f0x28_64 + (v11 << 2));
-            if (((v13 >> 17) & 0x3ff) == v10 >> 22 && (v14 = v12->f0x30_32, (v13 & v14) == v14)) {
-                v15 = (void *)v12->f0x0_64;
-                if (v15 != NULL) {
-                    v16 = (uint32_t)v11 * v12->f0x8_32;
-                    *(uint32_u *)local_48 = 0;
-                    if ((uint8_t)sub_1410381a0(v15 + v16, v6, local_48) == 0) {
-                        return;
+            if (((v13 >> 17) & 0x3ff) == v10 >> 22) {
+                v14 = v12->f0x30_32;
+                if ((v13 & v14) == v14) {
+                    v15 = (void *)v12->f0x0_64;
+                    if (v15 != NULL) {
+                        v16 = (uint32_t)v11 * v12->f0x8_32;
+                        *(uint32_u *)local_48 = 0;
+                        if ((uint8_t)sub_1410381a0(v15 + v16, v6, local_48) == 0) {
+                            return;
+                        }
                     }
                 }
             }

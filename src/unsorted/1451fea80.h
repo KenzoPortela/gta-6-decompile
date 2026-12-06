@@ -5,14 +5,14 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1451ff160_33 s_1403a4fc0_32
 #define s_1451ffec0_34 s_1403a4fc0_32
-#define s_1451fea80_32 s_140014c20_0
-#define s_1451fea80_33 s_1400247d0_1
+#define s_1451fea80_16 s_140014c20_0
+#define s_1451fea80_32 s_1400247d0_1
 #define s_1451fece0_33 s_1407c2e40_1
 #define s_1451fece0_34 s_14437c930_35
 #define s_1451feed0_32 s_1400095e0_35
 #define s_1451feed0_33 s_140005a50_0
 #define s_1451feed0_34 s_140005a50_0
-#define s_1451ff4b0_32 s_140096f50_234
+#define s_1451ff4b0_32 s_140096f50_229
 #define s_1451ff4b0_38 s_14005c700_37
 #define s_1451ff4b0_39 s_140057c80_38
 #define s_1451ff4b0_40 s_140005030_32
@@ -183,6 +183,7 @@ struct class_146696f80;
 struct class_14669ab70;
 #define s_145065a00_0 class_14669ab70
 struct class_14669ab70;
+struct s_140014c20_0;
 struct s_1451fece0_0;
 #define s_1451feed0_0 class_14669ab70
 struct class_14669ab70;
@@ -197,8 +198,8 @@ struct s_140001550_33;
 struct class_14669edf0;
 
 void *sub_1451fece0(struct s_1451fece0_0 *a1, uint64_t a2);
-void sub_1451feed0(struct s_1451feed0_0 *a1, uint64_t a2, void *a3);
-int16_t sub_1451ff4b0(struct s_1451ff4b0_0 *a1, struct s_1451ff4b0_1 *a2, uint64_t a3, uint64_t a4);
+uint64_t sub_1451feed0(struct s_1451feed0_0 *a1, uint64_t a2, void *a3);
+void sub_1451ff4b0(struct s_1451ff4b0_0 *a1, struct s_1451ff4b0_1 *a2, uint64_t a3, uint64_t a4);
 int16_t class_146696f80__vf50(struct class_146696f80 *self, uint64_t a2);
 void sub_1451ffec0(struct s_145065a00_0 *a1, struct s_1451ffec0_1 *a2, struct s_1451ffec0_2 *a3, uint32_t a4, uint64_t a5);
 

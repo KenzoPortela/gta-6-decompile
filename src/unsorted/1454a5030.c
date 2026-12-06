@@ -486,13 +486,13 @@ __regs_t sub_1454a5430(struct s_1454a5430_0 *a1, uint64_t a2, struct s_1454a5430
         v48 = (uint64_t)local_1a8;
         v49 = (uint64_t)local_198;
     L_b12:
-        ((__regs_t (*)(FD_ANYARGS))sub_140c5f390)(v46, v47, v48, v49, local_248, local_240, local_238,   &xmm0,   &v76);
+        sub_140c5f390(v46, v47, v48, v49, local_248, local_240, local_238,   &xmm0,   &v76);
         v77 = local_228;
         v78 = *(uint32_u *)local_224;
         v79 = a3->f0x8_16;
         v80 = a1->f0xc8_32;
         if (v79 == a3->f0xa_16) {
-            ((void (*)(FD_ANYARGS))sub_1456f8050)(a3, (uint64_t)v79 + 16, v79,   &xmm0);
+            sub_1456f8050(a3, (uint64_t)v79 + 16, v79,   &xmm0);
             v81 = a3->f0x8_16;
         } else {
             v81 = v79;

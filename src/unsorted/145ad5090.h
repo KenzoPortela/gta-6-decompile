@@ -23,8 +23,8 @@ struct class_14651eb20;
 struct s_140040120_33;
 struct s_1409a1c30_32;
 
-void sub_145ad5090(struct s_145ad5090_0 *a1, uint32_t a2, struct s_145ad5180_0 *a3);
-void sub_145ad5120(struct s_145ad5180_0 *a1);
+uint64_t sub_145ad5090(struct s_145ad5090_0 *a1, uint32_t a2, struct s_145ad5180_0 *a3);
+uint64_t sub_145ad5120(struct s_145ad5180_0 *a1);
 void sub_145ad5180(struct s_145ad5180_0 *a1);
 void sub_145ad5220(uint64_t a1, struct s_145ad5220_1 *a2);
 uint64_t sub_145ad5280(struct s_145ad5280_0 *a1);

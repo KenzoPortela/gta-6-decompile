@@ -8,7 +8,7 @@
 #include "unsorted/14081b150.h"
 #include "unsorted/144fdafd0.h"
 
-int8_t sub_1456dac00(struct s_1456dac00_0 *a1, struct s_1456dac00_1 *a2, void *a3)
+void sub_1456dac00(struct s_1456dac00_0 *a1, struct s_1456dac00_1 *a2, void *a3)
 {
     void *v1, *v2;
     uint64_t v3, v4, v9, v15;
@@ -18,7 +18,6 @@ int8_t sub_1456dac00(struct s_1456dac00_0 *a1, struct s_1456dac00_1 *a2, void *a
     struct s_1456dac00_33 *v10;
     bool v13;
     struct s_14081b050_1 *v14;
-    uint8_t v16;
     uint128_t local_48;
     uint128_t local_38;
 
@@ -73,10 +72,9 @@ L_b8:
     a2->f0xf4_8 = ((uint8_t)(v15 >> 32) & 0x40) == 0;
     a2->f0xf5_8 = (uint8_t)(v15 >> 21) & 1;
     a2->f0xf8_8 = (uint8_t)(v15 >> 62) & 1;
-    v16 = (uint8_t)(a1->f0x7d4_32 >> 9) & 1;
-    a2->f0xf9_8 = v16;
+    a2->f0xf9_8 = (uint8_t)(a1->f0x7d4_32 >> 9) & 1;
     a2->f0xf0_32 = a1->f0x7f4_32;
-    return v16;
+    return;
 }
 
 int8_t sub_1456dae30(void *a1)

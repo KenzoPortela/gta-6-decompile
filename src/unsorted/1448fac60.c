@@ -3,7 +3,7 @@
 #include "unsorted/1448fac60.h"
 #include "unsorted/140901c60.h"
 
-float sub_1448fac60(struct s_1448fac60_0 *a1, struct s_1448fac60_1 *a2, struct s_1448fac60_2 *a3, float a4)
+void sub_1448fac60(struct s_1448fac60_0 *a1, struct s_1448fac60_1 *a2, struct s_1448fac60_2 *a3, float a4)
 {
     uint128_t v1, v2;
     float v3, v4;
@@ -21,5 +21,5 @@ float sub_1448fac60(struct s_1448fac60_0 *a1, struct s_1448fac60_1 *a2, struct s
         }
     }
     a1->f0x0_f32 = f32_fma(v4, a4, v3);
-    return v3;
+    return;
 }

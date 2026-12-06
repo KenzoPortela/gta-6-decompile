@@ -11,7 +11,7 @@ extern "C" {
 #define s_142565660_37 s_140003340_34
 
 
-int32_t sub_142565660(void *a1, void *a2, void *a3, void *a4);
+void sub_142565660(void *a1, void *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

@@ -27,9 +27,11 @@ struct class_146488a90 * deleting_dtor(uint32_t a2); void * vf1(void *a2, struct
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146488a90) == 24, "");
 
+struct class_146488a90;
+
 extern const uint8_t g_146488a90[];
 
-void sub_14203efa0(void);
+struct class_146488a90 *sub_14203efa0(void);
 
 #ifdef __cplusplus
 }

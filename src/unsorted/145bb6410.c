@@ -36,10 +36,10 @@ void sub_145bb6410(struct class_1465f48b0 *a1)
 
 void sub_145bb64a0(struct s_145bb64a0_0 *a1)
 {
-    void *v1, *v6, *v7, *v8, *v9, *v10, *v11, *v12, *v13, *v14, *v15, *v18, *v20, *v21, *v23, *v25, *v26;
-    uint64_t v2, v3, v4, v16, v19, v24;
+    void *v1, *v6, *v7, *v8, *v9, *v10, *v11, *v12, *v13, *v14, *v15, *v18, *v20, *v21, *v24, *v26, *v27;
+    uint64_t v2, v3, v4, v16, v19, v22, v25, v28;
     struct s_141903260_0 *v5;
-    uint32_t v17, v22;
+    uint32_t v17, v23;
 
     v1 = (void *)a1->f0x4f0_64;
     if (v1 != NULL) {
@@ -93,9 +93,9 @@ void sub_145bb64a0(struct s_145bb64a0_0 *a1)
             }
             sub_144d9dab0(a1);
             v3 = v3 + 1;
-            if (v3 >= a1->f0x4fc_32) break;
-            v4 = v4 + 592;
             v5 = (void *)v5 + 88;
+            v4 = v4 + 592;
+            if (v3 >= a1->f0x4fc_32) break;
         }
     }
     a1->f0x4fc_32 = 0;
@@ -112,31 +112,33 @@ void sub_145bb64a0(struct s_145bb64a0_0 *a1)
             }
             *(uint32_u *)(v18 - 16) = 36;
             *(uint64_u *)v20 = 0;
-            if (v19 == 592) break;
             v18 = v18 + 592;
-            v19 = v19 - 592;
+            v22 = v19 - 592;
+            if (v19 == 592) break;
+            v19 = v22;
         }
     }
     a1->f0x4c_32 = 0;
     a1->f0x514_32 = 0;
     sub_140004b40(a1);
     a1->f0x5e4_32 = 0;
-    v22 = a1->f0x52c_32;
-    if (v22 != 0) {
-        v23 = (void *)a1 + 1392;
-        v24 = (uint64_t)v22 * 88;
+    v23 = a1->f0x52c_32;
+    if (v23 != 0) {
+        v24 = (void *)a1 + 1392;
+        v25 = (uint64_t)v23 * 88;
         for (;;) {
-            *(uint32_u *)(v23 - 12) = 0;
-            v25 = v23 - 8;
-            v26 = *(ptr_u *)v25;
-            if (v23 != v26 && v26 != NULL) {
-                sub_144d9c130(v26);
+            *(uint32_u *)(v24 - 12) = 0;
+            v26 = v24 - 8;
+            v27 = *(ptr_u *)v26;
+            if (v24 != v27 && v27 != NULL) {
+                sub_144d9c130(v27);
             }
-            *(uint32_u *)(v23 - 16) = 1;
-            *(uint64_u *)v25 = 0;
-            if (v24 == 88) break;
-            v23 = v23 + 88;
-            v24 = v24 - 88;
+            *(uint32_u *)(v24 - 16) = 1;
+            *(uint64_u *)v26 = 0;
+            v24 = v24 + 88;
+            v28 = v25 - 88;
+            if (v25 == 88) break;
+            v25 = v28;
         }
     }
     a1->f0x52c_32 = 0;

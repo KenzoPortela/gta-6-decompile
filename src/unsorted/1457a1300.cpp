@@ -6,12 +6,12 @@
 #include "unsorted/1431c2b90.h"
 #include "unsorted/1457a1380.h"
 
-void class_1463d3790::dtor()
+uint64_t class_1463d3790::dtor()
 {
     void *v1, *v3;
     struct class_1463d3560 *v2;
 
-    this->vt = ((struct class_1463d3790_vtbl *)((void *)&g_1463d3790));
+    this->vt = (void *)&g_1463d3790;
     v1 = (void *)this->f0x18_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);
@@ -24,5 +24,5 @@ void class_1463d3790::dtor()
     if (v3 != NULL) {
         VCALL(v3, 0)(v3, 1);
     }
-    ((struct class_1463d3710 *)((struct class_1463d3710 *)this))->dtor(); return;
+    return ((struct class_1463d3710 *)((struct class_1463d3710 *)this))->dtor();
 }

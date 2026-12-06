@@ -14,7 +14,7 @@ extern v128_t g_14983c3f0;
 extern uint64_t g_14983c430;
 
 void sub_145af72f0(void);
-uint128_t sub_145af7360(void);
+void sub_145af7360(void);
 
 #ifdef __cplusplus
 }

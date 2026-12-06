@@ -23,7 +23,7 @@ void sub_141a335f0(struct class_14652df90 *a1)
     return;
 }
 
-uint64_t sub_141a33630(struct s_141a33630_0 *a1, struct s_141a33630_1 *a2)
+void sub_141a33630(struct s_141a33630_0 *a1, struct s_141a33630_1 *a2)
 {
     uint32_t v1, v3, v4, v6;
     struct s_141a33630_32 *v2;
@@ -59,5 +59,5 @@ uint64_t sub_141a33630(struct s_141a33630_0 *a1, struct s_141a33630_1 *a2)
     a2->f0x154_32 = 0xbf800000;
     a2->f0x1c4_32 = 0xbf800000;
     *(uint128_t *)((void *)a2 + 64) = 0;
-    return 0xbf800000;
+    return;
 }

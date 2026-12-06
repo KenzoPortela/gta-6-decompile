@@ -36,16 +36,13 @@ void sub_1413f5ed0(void)
     v5 = *(uint128_t *)&g_1497df640;
     local_78 = *(uint128_t *)&g_1497df650;
     local_88 = v5;
-    ((float (*)(FD_ANYARGS))sub_1404dc790)(0, &local_88, &local_78, local_38, &g_1497df678, &g_1497df67c, &g_1497df680, &g_1497df684,   &v6);
+    sub_1404dc790(0, &local_88, &local_78, local_38, &g_1497df678, &g_1497df67c, &g_1497df680, &g_1497df684,   &v6);
     *(uint8_t *)&g_1497df630 = v6;
     return;
 }
 
-uint128_t sub_1413f5ff0(void *a1)
+void sub_1413f5ff0(void *a1)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_t *)&g_1497df2b0;
-    *(uint128_t *)a1 = v1;
-    return v1;
+    *(uint128_t *)a1 = *(uint128_t *)&g_1497df2b0;
+    return;
 }

@@ -30,8 +30,9 @@ void sub_140003ce0(void *a1, uint32_t a2, uint32_t a3, int32_t a4)
     struct s_140003ce0_32 *v2;
     struct s_140003ce0_33 *v3;
     void *v4;
+    uint16_t v5;
 
-    if (__builtin_expect(!!(a3 == 0), 1)) {
+    if (a3 == 0) {
         return;
     }
     if (a2 == 0) {
@@ -46,7 +47,7 @@ void sub_140003ce0(void *a1, uint32_t a2, uint32_t a3, int32_t a4)
         if (v3 == NULL) break;
         v3->f0x10_8 = v3->f0x10_8 | 0x20;
         v4 = (void *)v3 + ((int64_t)a4 << 1);
-        *(uint16_u *)v4 = *(uint16_u *)v4 - 1;
+        v5 = atomic_add16((uint64_t)v4, 0xffff);
         break;
     continue_140003d0a:
         v2 = (struct s_140003ce0_32 *)v2->f0x10_64;

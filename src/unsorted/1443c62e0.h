@@ -4,14 +4,14 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1443c62e0_41 s_140004430_0
+#define s_1443c62e0_46 s_140004430_0
 #define s_1443c62e0_34 s_140006660_0
-#define s_1443c62e0_46 s_140006660_38
 #define s_1443c62e0_32 s_140001550_32
 #define s_1443c62e0_35 s_1400065c0_32
-#define s_1443c62e0_37 s_14006bd80_33
+#define s_1443c62e0_37 s_140036d30_32
 #define s_1443c62e0_39 s_140007210_32
 #define s_1443c62e0_40 s_140003a10_33
-#define s_1443c62e0_43 s_140003ab0_36
+#define s_1443c62e0_43 s_140001140_32
 #define s_1443c62e0_44 s_140003a10_33
 #define s_1443c62e0_45 s_140003a10_33
 
@@ -60,7 +60,7 @@ _Static_assert(sizeof(struct s_1443c62e0_42) == 16, "");
 
 struct s_1443c62e0_0;
 
-uint64_t sub_1443c62e0(struct s_1443c62e0_0 *a1, int32_t a2);
+void sub_1443c62e0(struct s_1443c62e0_0 *a1, int32_t a2);
 
 #ifdef __cplusplus
 }

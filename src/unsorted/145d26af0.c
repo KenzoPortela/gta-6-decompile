@@ -11,9 +11,9 @@
 #include "unsorted/144f998c0.h"
 #include "unsorted/1450ed6c0.h"
 
-void sub_145d26af0(void)
+uint64_t sub_145d26af0(void)
 {
-    sub_1406d14d0(&g_146a93210); return;
+    return sub_1406d14d0(&g_146a93210);
 }
 
 void sub_145d26b00(void)
@@ -55,7 +55,7 @@ void sub_145d26b30(struct s_145d26b30_0 *a1)
     return;
 }
 
-void sub_145d26bc0(void)
+uint64_t sub_145d26bc0(void)
 {
-    sub_1406d14d0(&g_146a93250); return;
+    return sub_1406d14d0(&g_146a93250);
 }

@@ -28,7 +28,9 @@ int8_t vf1(struct s_14002dec0_36 *a2, struct s_144326ad0_2 *a3); struct class_14
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465c52f0) == 16, "");
 
-void sub_144326aa0(void);
+struct class_1465c52f0;
+
+struct class_1465c52f0 *sub_144326aa0(void);
 
 #ifdef __cplusplus
 }

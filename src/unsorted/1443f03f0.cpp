@@ -37,8 +37,9 @@ int8_t class_14661bf10::vf4(struct s_14004dc20_0 *a2)
         }
     } else if (v5 == v4) {
         v7 = ~v3->f0x14_32 & this->f0x18_32;
+        v6 = 1;
         if (v7 == 0) {
-            return 1;
+            return v6;
         }
     }
     return 0;

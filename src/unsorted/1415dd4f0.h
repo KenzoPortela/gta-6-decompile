@@ -31,7 +31,7 @@ struct s_1415dd4f0_0;
 struct s_1415dd530_0;
 
 int32_t sub_1415dd4f0(struct s_1415dd4f0_0 *a1);
-uint128_t sub_1415dd530(struct s_1415dd530_0 *a1);
+void sub_1415dd530(struct s_1415dd530_0 *a1);
 
 #ifdef __cplusplus
 }

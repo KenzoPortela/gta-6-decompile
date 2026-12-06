@@ -268,15 +268,15 @@ float sub_14525e7d0(void);
 float sub_14525e7e0(void);
 float sub_14525e7f0(void);
 float sub_14525e800(void);
-uint128_t sub_14525e810(void *a1, void *a2);
+void sub_14525e810(void *a1, void *a2);
 void sub_14525e830(struct s_14525e830_0 *a1);
 void *sub_14525e850(void);
-uint128_t sub_14525e880(void *a1);
+void sub_14525e880(void *a1);
 int32_t sub_14525e8c0(void);
-uint128_t sub_14525e910(void *a1);
+void sub_14525e910(void *a1);
 void sub_14525e960(void *a1);
-uint128_t sub_14525e9b0(void *a1);
-uint128_t sub_14525ea10(void *a1);
+void sub_14525e9b0(void *a1);
+void sub_14525ea10(void *a1);
 void sub_14525ea70(struct s_14525ea70_0 *a1, void *a2, uint64_t a3, uint128_t a4);
 
 #ifdef __cplusplus

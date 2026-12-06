@@ -6,7 +6,7 @@
 #include "unsorted/1400715f0.h"
 #include "unsorted/145097b50.h"
 
-void class_1465e67d0::vf27(struct s_1400715f0_34 *a2, struct s_145097b50_2 *a3)
+void class_1465e67d0::vf27(struct s_1400715f0_33 *a2, struct s_145097b50_2 *a3)
 {
     struct s_145040370_32 *v1;
 

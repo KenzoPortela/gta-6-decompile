@@ -14,19 +14,19 @@ int32_t sub_14087a370(struct s_14087a370_0 *a1)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v2 = (uint32_t)VCALL(v1, 4)(v1);
+        v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 4))(v1);
     }
     v3 = (void *)a1->f0xc8_64;
     if (v3 != NULL) {
-        v2 = v2 + (uint32_t)VCALL(v3, 4)(v3);
+        v2 = v2 + ((uint32_t (*)(FD_ANYARGS))VCALL(v3, 4))(v3);
     }
     v4 = (void *)a1->f0xb8_64;
     if (v4 != NULL) {
-        v2 = v2 + (uint32_t)VCALL(v4, 4)(v4);
+        v2 = v2 + ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 4))(v4);
     }
     v5 = (void *)a1->f0xd0_64;
     if (v5 != NULL) {
-        v2 = v2 + (uint32_t)VCALL(v5, 4)(v5);
+        v2 = v2 + ((uint32_t (*)(FD_ANYARGS))VCALL(v5, 4))(v5);
     }
     if (a1->f0xf8_32 == 0 || a1->f0xfc_32 == 0) {
         return v2;

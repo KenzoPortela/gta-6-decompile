@@ -14,5 +14,5 @@ int8_t class_14619c420::vf7()
     } else {
         v1 = sub_144e747b0();
     }
-    return ((uint32_t)*(uint16_u *)(((char *)((void *)this)) + ((uint64_t)((uint32_t)v1 >> 4) << 1) + 8) >> ((uint32_t)v1 & 0xf)) & 1;
+    return ((uint32_t)*(uint16_u *)((void *)this + ((uint64_t)((uint32_t)v1 >> 4) << 1) + 8) >> ((uint32_t)v1 & 0xf)) & 1;
 }

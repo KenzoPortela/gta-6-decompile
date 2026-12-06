@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/145ebe050.h"
 
-uint128_t sub_145ebe050(struct s_145ebe050_0 *a1)
+void sub_145ebe050(struct s_145ebe050_0 *a1)
 {
     v256_t v1;
 
@@ -14,5 +14,5 @@ uint128_t sub_145ebe050(struct s_145ebe050_0 *a1)
     a1->f0x84_64 = 0x3f80000000000000;
     a1->f0x8c_32 = 0x3e99999a;
     a1->f0x92_8 = 0;
-    return trunc128_256(v1);
+    return;
 }

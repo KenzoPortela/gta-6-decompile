@@ -5,15 +5,16 @@
 #include "unsorted/140180fe0.h"
 #include "unsorted/144d34f80.h"
 
-void sub_145f3bc40(void *a1)
+uint64_t sub_145f3bc40(void *a1)
 {
     struct s_145f3bc40_32 *v1;
     uint64_t v2, v3, v4;
-    void *v5, *v6;
+    void *v5;
+    struct class_14663bde0 *v6;
 
     v1 = *(ptr_u *)a1;
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = v1->f0x8_64;
     v3 = 16;
@@ -27,7 +28,7 @@ void sub_145f3bc40(void *a1)
         v3 = v3 + 56;
     } while (v4 <= v2);
     v6 = *(ptr_u *)&g_14abcc310;
-    VCALL(v6, 12)(v6, *(uint64_u *)a1);
+    v1 = (struct s_145f3bc40_32 *)v6->vt->vf12__purecall(v6, *(uint64_u *)a1);
     *(uint64_u *)a1 = 0;
-    return;
+    return (uint64_t)v1;
 }

@@ -12,11 +12,11 @@ int8_t sub_140cdd060(void)
     struct s_140cdd060_32 *v1;
     uint8_t local_10[8];
 
-    v1 = ((struct s_140cdd060_32 *)(*(ptr_u *)&g_14ab760a0));
-    ((struct class_146567010 *)(v1))->sub_140cdd0a0(((struct class_146186550 *)(v1)), (uint32_t)(int16_t)v1->f0x744_16);
-    sub_140644b10(((struct s_140005030_32 *)(local_10)), 0);
+    v1 = *(ptr_u *)&g_14ab760a0;
+    ((struct class_146567010 *)(v1))->sub_140cdd0a0(v1, (uint32_t)(int16_t)v1->f0x744_16);
+    sub_140644b10(local_10, 0);
     sub_140cdd0f0();
-    sub_140644920(((struct s_140005030_32 *)(local_10)));
+    sub_140644920(local_10);
     return 1;
 }
 

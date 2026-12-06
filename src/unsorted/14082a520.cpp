@@ -11,7 +11,7 @@ void class_14647fdc0::ctor_2()
 
     this->vt = ((struct class_14647fdc0_vtbl *)((void *)&g_14647fdc0));
     v1 = (void *)this->f0x108_64;
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
+    if (v1 != NULL) {
         VCALL(v1, 3)(v1, 1);
     }
     this->f0x108_64 = 0;

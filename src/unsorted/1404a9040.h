@@ -16,9 +16,9 @@ struct class_14650f4e0;
 #define s_140c52380_0 class_14650f4e0
 struct class_14650f4e0;
 
-void sub_1404a9040(struct s_1404a9040_0 *a1);
+uint64_t sub_1404a9040(struct s_1404a9040_0 *a1);
 void *sub_1404a90c0(uint32_t a1);
-void sub_1404a90e0(struct s_140c52380_0 *a1);
+uint64_t sub_1404a90e0(struct s_140c52380_0 *a1);
 
 #ifdef __cplusplus
 }

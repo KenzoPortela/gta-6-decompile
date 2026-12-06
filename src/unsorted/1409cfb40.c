@@ -6,12 +6,12 @@
 #include "unsorted/14154bb60.h"
 #include "unsorted/1451d2260.h"
 
-void sub_1409cfb40(struct s_14154bb60_0 *a1, struct s_1451d2260_0 *a2)
+int32_t sub_1409cfb40(struct s_14154bb60_0 *a1, struct s_1451d2260_0 *a2)
 {
-    sub_1409cfb50(a1, a2); return;
+    return sub_1409cfb50(a1, a2);
 }
 
-void sub_1409cfb50(struct s_14154bb60_0 *a1, struct s_1451d2260_0 *a2)
+int32_t sub_1409cfb50(struct s_14154bb60_0 *a1, struct s_1451d2260_0 *a2)
 {
-    sub_14154bb60(a1, a2); return;
+    return sub_14154bb60(a1, a2);
 }

@@ -11,7 +11,7 @@ extern "C" {
 
 struct class_146634ce0;
 
-void sub_1445b72d0(void *a1, uint32_t a2);
+uint64_t sub_1445b72d0(void *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

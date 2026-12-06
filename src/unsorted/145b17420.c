@@ -8,15 +8,15 @@
 
 void sub_145b17420(struct s_145b17420_0 *a1, uint32_t a2, void *a3)
 {
-    uint16_t v1, v8, v16, v21;
+    uint16_t v1, v8, v17, v22;
     int64_t v2, v4;
-    uint64_t v3, v7, v9, v10, v13, v14, v20;
-    void *v5, *v15, *v17;
+    uint64_t v3, v7, v9, v10, v13, v14, v15, v21;
+    void *v5, *v16, *v18;
     uint32_t v6;
     struct s_145b175c0_1 *v11;
     struct s_145b175c0_0 *v12;
-    struct s_145b175c0_1 *v18;
-    struct s_145b175c0_0 *v19;
+    struct s_145b175c0_1 *v19;
+    struct s_145b175c0_0 *v20;
 
     v1 = a1->f0x8_16;
     if (v1 != a1->f0xa_16) {
@@ -51,35 +51,36 @@ void sub_145b17420(struct s_145b17420_0 *a1, uint32_t a2, void *a3)
         for (;;) {
             *(uint128_u *)((void *)v12 - 16) = *(uint128_u *)((void *)v11 - 16);
             sub_145b175c0(v12, v11);
-            if (v13 == 32) break;
-            v11 = (void *)v11 + 32;
             v12 = (void *)v12 + 32;
-            v13 = v13 - 32;
+            v11 = (void *)v11 + 32;
+            v14 = v13 - 32;
+            if (v13 == 32) break;
+            v13 = v14;
         }
     }
-    v14 = v10 << 5;
-    v15 = (void *)(v9 + v14);
-    *(uint128_u *)v15 = *(uint128_u *)a3;
-    sub_145b175c0(v15 + 16, a3 + 16);
-    v16 = a1->f0x8_16;
-    v17 = (void *)a1->f0x0_64;
-    if (v10 != v16) {
-        v18 = v17 + v14 + 16;
-        v19 = v15 + 48;
-        v20 = ((uint32_t)v16 << 5) - v14;
+    v15 = v10 << 5;
+    v16 = (void *)(v9 + v15);
+    *(uint128_u *)v16 = *(uint128_u *)a3;
+    sub_145b175c0(v16 + 16, a3 + 16);
+    v17 = a1->f0x8_16;
+    v18 = (void *)a1->f0x0_64;
+    if (v10 != v17) {
+        v19 = v18 + v15 + 16;
+        v20 = v16 + 48;
+        v21 = ((uint32_t)v17 << 5) - v15;
         do {
-            *(uint128_u *)((void *)v19 - 16) = *(uint128_u *)((void *)v18 - 16);
-            sub_145b175c0(v19, v18);
-            v18 = (void *)v18 + 32;
+            *(uint128_u *)((void *)v20 - 16) = *(uint128_u *)((void *)v19 - 16);
+            sub_145b175c0(v20, v19);
             v19 = (void *)v19 + 32;
-            v20 = v20 - 32;
-        } while (v20 != 0);
-        v21 = a1->f0x8_16;
-        v17 = (void *)a1->f0x0_64;
+            v20 = (void *)v20 + 32;
+            v21 = v21 - 32;
+        } while (v21 != 0);
+        v22 = a1->f0x8_16;
+        v18 = (void *)a1->f0x0_64;
     } else {
-        v21 = v16;
+        v22 = v17;
     }
-    sub_145b17610(v17, v21);
+    sub_145b17610(v18, v22);
     a1->f0x0_64 = v9;
     a1->f0x8_16 = a1->f0x8_16 + 1;
     return;
@@ -104,8 +105,8 @@ struct s_145b175c0_0 *sub_145b175c0(struct s_145b175c0_0 *a1, struct s_145b175c0
 
 void sub_145b17610(void *a1, uint32_t a2)
 {
-    uint64_t v1, v3;
-    void *v2;
+    uint64_t v1, v2, v4;
+    void *v3;
 
     if (a2 == 0) {
         if (a1 != NULL) {
@@ -113,17 +114,18 @@ void sub_145b17610(void *a1, uint32_t a2)
         }
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)a2 << 5;
+    v2 = 0;
     for (;;) {
-        v2 = a1 + v1;
-        if (*(uint16_u *)(v2 + 26) != 0) {
-            v3 = *(uint64_u *)(v2 + 16);
-            if (v3 != 0) {
-                sub_144d9c130(v3);
+        v3 = a1 + v2;
+        if (*(uint16_u *)(v3 + 26) != 0) {
+            v4 = *(uint64_u *)(v3 + 16);
+            if (v4 != 0) {
+                sub_144d9c130(v4);
             }
         }
-        v1 = v1 + 32;
-        if ((uint64_t)a2 << 5 == v1) break;
+        v2 = v2 + 32;
+        if (v1 == v2) break;
     }
     if (a1 != NULL) {
         sub_144d9c130(a1); return;
@@ -134,7 +136,7 @@ void sub_145b17610(void *a1, uint32_t a2)
 void sub_145b17670(struct s_145b17670_0 *a1, struct s_145b17670_1 *a2)
 {
     uint16_t v1, v2, v3;
-    uint64_t v4, v6;
+    uint64_t v4, v6, v7;
     void *v5;
 
     v1 = a1->f0x8_16;
@@ -157,11 +159,12 @@ void sub_145b17670(struct s_145b17670_0 *a1, struct s_145b17670_1 *a2)
         return;
     }
     v5 = (void *)a2->f0x0_64;
-    v6 = 0;
+    v6 = (uint32_t)v3 << 5;
+    v7 = 0;
     for (;;) {
-        *(v256_u *)(v4 + v6) = *(v256_u *)(v5 + v6);
-        v6 = v6 + 32;
-        if ((uint32_t)v3 << 5 == v6) {
+        *(v256_u *)(v4 + v7) = *(v256_u *)(v5 + v7);
+        v7 = v7 + 32;
+        if (v6 == v7) {
             return;
         }
     }

@@ -28,8 +28,7 @@ int32_t sub_1437edc60(struct s_1437edc60_0 *a1)
     struct s_1437edc60_34 *v4;
     uint64_t v5, v9;
     struct s_1437edc60_35 *v6;
-    uint8_t v7;
-    bool v8;
+    uint8_t v7, v8;
     uint128_t v10;
     float v11;
     uint32_t local_ac;

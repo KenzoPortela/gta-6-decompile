@@ -29,7 +29,7 @@ void sub_145daa840(struct s_145daa840_0 *a1, int32_t a2)
     if (v1 == 0) {
         return;
     }
-    v3 = (struct s_145daa840_32 *)((void * (*)(FD_ANYARGS))sub_1407ba630)(local_18,   &v4);
+    v3 = (struct s_145daa840_32 *)sub_1407ba630(local_18,   &v4);
     if (v3 == NULL) {
         return;
     }

@@ -3,14 +3,13 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_143298770_35 s_140004430_0
 #define s_143298770_36 s_140032520_39
 #define s_143298770_83 s_140032520_39
 #define s_143298770_1 s_140032520_50
 #define s_143298770_0 s_140369a80_0
 #define s_143298770_32 s_140001550_32
 #define s_143298770_33 s_140003a10_33
-#define s_143298770_34 s_1400313f0_36
+#define s_143298770_35 s_1417bd7f0_207
 #define s_143298770_37 s_140003a10_33
 #define s_143298770_38 s_140003a10_33
 #define s_143298770_39 s_140003a10_33
@@ -65,8 +64,14 @@ extern "C" {
 #define s_143299fa0_32 s_140001550_32
 #define s_143299fa0_33 s_140003a10_33
 #define s_143299fa0_34 s_1400313f0_36
-#define s_140d6e1d0_1 s_140096f50_146
+#define s_140d6e1d0_1 s_140096f50_141
+#define s_144ff03c0_16 s_14032b530_0
 
+struct s_143298770_34 {
+    uint8_t _pad_0x0[4776];
+    uint64_t f0x12a8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_143298770_34) == 4784, "");
 struct s_143298770_71 {
     uint8_t _pad_0x0[3917];
     uint8_t f0xf4d_8;
@@ -83,18 +88,19 @@ _Static_assert(sizeof(struct s_143299f40_0) == 1892, "");
 
 struct class_1463ddd70;
 struct s_140369a80_0;
-struct s_140096f50_146;
+struct s_140096f50_141;
 struct s_140369a80_0;
 struct s_140032520_50;
 struct s_143299f40_0;
+struct s_14032b530_0;
 
 void sub_143298770(struct s_143298770_0 *a1, struct s_143298770_1 *a2);
 uint64_t class_1463ddd70__vf9(void);
-void sub_143299e30(void);
-void sub_143299eb0(void);
-void sub_143299f40(struct s_143299f40_0 *a1);
-void sub_143299f90(struct s_140369a80_0 *a1);
-void sub_143299fa0(struct s_140369a80_0 *a1);
+uint64_t sub_143299e30(void);
+uint64_t sub_143299eb0(void);
+uint64_t sub_143299f40(struct s_143299f40_0 *a1);
+int8_t sub_143299f90(struct s_140369a80_0 *a1);
+int8_t sub_143299fa0(struct s_140369a80_0 *a1);
 float sub_14329a010(float a1, float a2);
 void sub_14329a020(struct class_1463ddd70 *a1);
 

@@ -163,10 +163,10 @@ extern uint32_t g_149247e00;
 
 void sub_1403ab770(struct s_1403ab770_0 *a1, void *a2, uint128_t a3, uint128_t a4);
 int32_t sub_1403aba90(struct s_1403aba90_0 *a1, void *a2, struct s_1403aba90_2 *a3, struct s_1403aba90_3 *a4);
-uint64_t sub_1403ac1a0(struct s_1403ac1a0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5);
+void sub_1403ac1a0(struct s_1403ac1a0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5);
 void sub_1403ac4f0(struct s_1403ac4f0_0 *a1);
 int8_t sub_1403ac530(struct s_1403ac530_0 *a1);
-uint64_t sub_1403ac590(struct s_1403ac590_0 *a1, void *a2, uint128_t a3, uint128_t a4);
+void sub_1403ac590(struct s_1403ac590_0 *a1, void *a2, uint128_t a3, uint128_t a4);
 
 #ifdef __cplusplus
 }

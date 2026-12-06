@@ -4,9 +4,10 @@
 #include "unsorted/1405dcc20.h"
 #include "unsorted/144d9a260.h"
 
-uint64_t sub_141aa4250(void)
+struct s_141aa42d0_16 *sub_141aa4250(void)
 {
-    uint64_t v1, v2;
+    uint64_t v1;
+    struct s_141aa42d0_16 *v2;
 
     *(uint64_u *)&g_14ab76750 = sub_144d9c140(4, 5120);
     *(ptr_u *)&g_14ab766d0 = (void *)&g_14ab766d8;
@@ -15,7 +16,7 @@ uint64_t sub_141aa4250(void)
     *(ptr_u *)&g_14ab76740 = (void *)&g_14ab76700;
     v1 = 5080;
     do {
-        v2 = sub_141aa42d0(*(uint64_u *)&g_14ab76750 + v1);
+        v2 = (struct s_141aa42d0_16 *)sub_141aa42d0(*(uint64_u *)&g_14ab76750 + v1);
         v1 = v1 - 40;
     } while (v1 != -40);
     return v2;

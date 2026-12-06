@@ -5,7 +5,7 @@
 
 int8_t sub_14203b160(uint64_t a1, struct s_14203b160_1 *a2)
 {
-    if ((uint8_t)VCALL(a2, 0)(a2, 0x64156488)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, 0x64156488)   == 0) {
         VCALL(a2, 7)(a2);
     } else {
         sub_1450dfb70(a2);

@@ -7,7 +7,7 @@ extern "C" {
 #define s_143301a00_33 s_140001550_33
 
 
-void sub_143301a00(void);
+uint64_t sub_143301a00(void);
 
 #ifdef __cplusplus
 }

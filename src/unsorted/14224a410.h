@@ -64,7 +64,7 @@ extern uint32_t g_14684cb20;
 
 int8_t class_14619b170__vf1(uint64_t a1, void *a2);
 void *class_14619b170__vf2(uint64_t a1, void *a2);
-void class_14619b170__vf7(uint64_t a1, struct s_1422f29d0_0 *a2);
+int8_t class_14619b170__vf7(uint64_t a1, struct s_1422f29d0_0 *a2);
 void sub_14224a4c0(void *a1);
 struct class_14659e650 *sub_14224a4d0(void);
 void sub_14224a4e0(uint64_t a1, struct class_14619b120 *a2);

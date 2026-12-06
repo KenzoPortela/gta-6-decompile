@@ -36,7 +36,7 @@ void sub_1411a10e0(void *a1, int64_t a2, uint64_t a3, uint64_t a4)
             v7 = a1 + v5 * 112;
             v8 = *(uint8_t *)(v7 + 104);
             if ((*(uint8_t *)(v6 + 104) & 1) != 0) {
-                if ((v8 & 1) == 0) goto L_1411a1168;
+                if ((v8 & 1) == 0) goto L_b7;
             } else if ((v8 & 1) != 0) goto continue_b8;
             v9 = *(float_u *)(v6 + 92);
             v10 = *(float_u *)(v7 + 92);
@@ -56,7 +56,7 @@ void sub_1411a10e0(void *a1, int64_t a2, uint64_t a3, uint64_t a4)
                 }
                 if (v15 || !v14) goto continue_b8;
             }
-        L_1411a1168:
+        L_b7:
             a2 = v5;
         continue_b8:
             *(ptr_u *)local_88 = (void *)&g_1466c8688;
@@ -139,12 +139,12 @@ void sub_1411a10e0(void *a1, int64_t a2, uint64_t a3, uint64_t a4)
             *(uint64_u *)(v35 + 97) = v36;
             if (v25 <= (int64_t)local_a8) {
                 a2 = v25;
-                goto L_b31;
+                goto L_b33;
             }
             a2 = v25;
         }
     }
-L_b31:
+L_b33:
     *(ptr_u *)local_88 = (void *)&g_1466c8688;
     *(uint32_u *)&local_88[8] = 0;
     *(uint8_t *)&local_88[12] = 0;

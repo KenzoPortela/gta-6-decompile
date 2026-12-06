@@ -22,8 +22,11 @@ void sub_1411c8e00(struct s_144ede720_0 *a1, struct s_1411c8e00_1 *a2, uint32_t 
     return;
 }
 
-void sub_1411c8e40(struct s_1411c8e40_0 *a1, uint32_t a2)
+int8_t sub_1411c8e40(struct s_1411c8e40_0 *a1, uint32_t a2)
 {
-    a1->f0x117_8 = (uint8_t)sub_145109ca0(a2);
-    return;
+    uint64_t v1;
+
+    v1 = sub_145109ca0(a2);
+    a1->f0x117_8 = v1;
+    return v1;
 }

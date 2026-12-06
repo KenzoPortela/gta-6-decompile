@@ -37,7 +37,7 @@ void sub_14316f8a0(uint64_t a1, struct s_14316f8a0_1 *a2);
 struct class_14659e650 *sub_14316f8d0(void);
 void sub_14316f8e0(uint64_t a1, struct s_14316f630_0 *a2);
 struct class_14659e650 *sub_14316f8f0(void);
-void sub_14316f900(void);
+void *sub_14316f900(void);
 void sub_14316f940(uint64_t a1, struct s_14316f720_0 *a2);
 
 #ifdef __cplusplus

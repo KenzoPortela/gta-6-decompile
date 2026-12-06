@@ -46,7 +46,7 @@ extern uint32_t g_148fe0f94;
 
 uint64_t sub_140431c20(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4);
 int8_t sub_140431c80(void *a1, uint16_t a2, uint32_t a3);
-void sub_140431ce0(struct s_140431d90_1 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
+struct class_1465009c0 *sub_140431ce0(struct s_140431d90_1 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

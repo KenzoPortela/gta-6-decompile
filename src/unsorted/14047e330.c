@@ -12,7 +12,7 @@
 #include "unsorted/1452d22e0.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1463dd9c0__vf18(void)
+uint64_t class_1463dd9c0__vf18(void)
 {
     uint64_t v1;
     uint8_t v2;
@@ -24,12 +24,12 @@ void class_1463dd9c0__vf18(void)
         if (v2 == 0) {
             sub_1455db994();
         }
-        sub_1452d22e0(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776), 0); return;
+        return sub_1452d22e0(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776), 0);
     }
     if (v2 == 0) {
         sub_1455db994();
     }
-    sub_14047e1a0(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4360), 0); return;
+    return sub_14047e1a0(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4360), 0);
 }
 
 void sub_14047e3b0(void)

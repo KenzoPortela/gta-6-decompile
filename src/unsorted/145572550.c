@@ -6,16 +6,15 @@
 #include "unsorted/144fd3af0.h"
 #include "unsorted/14513f300.h"
 
-int32_t sub_145572550(void)
+void sub_145572550(void)
 {
-    uint64_t rax;
     uint128_t xmm4;
-    float v1, v2, v4, v9, v44, v45, v46;
+    float v1, v2, v4, v9, v42, v44, v45, v46;
     uint128_t v3, v7, v8, v15, v16, v17, v18, v19, v23, v28, v29, v30, v31;
     bool v5;
     v256_t v6, v10, v11, v12, v13, v14, v20, v21, v22, v24, v25, v26, v27, v32, v33, v34, v35, v36, v37,
         v38, v39, v40;
-    uint32_t v41, v42;
+    uint32_t v41;
     uint64_t v43, v47;
 
     v1 = *(float_u *)&g_147f562f4;
@@ -77,12 +76,12 @@ int32_t sub_145572550(void)
         __unknown("unlifted vmaskmovps mem=rw",   trunc128_256(v39),   trunc128_256(v38),   extract128_256(v39, 128),   extract128_256(v38, 128));
         v40 = v_select32x8(v34, v256(0x3f8000003f800000, 0x3f8000003f800000, 0x3f8000003f800000, 0x3f8000003f800000), v_fdiv32x8(v256(0x3f8000003f800000, 0x3f8000003f800000, 0x3f8000003f800000, 0x3f8000003f800000), v36));
         __unknown("unlifted vmaskmovps mem=rw",   trunc128_256(v38),   trunc128_256(v40),   extract128_256(v38, 128),   extract128_256(v40, 128));
-        v41 = (rax & 0xffffffffffffff00) | (uint8_t)v5;
     } else {
-        v42 = *(uint32_u *)&g_14a4a7d44;
+        v41 = *(uint32_u *)&g_14a4a7d44;
+        v42 = 1.0f / as_f32((uint32_t)v3);
         v43 = 1;
         do {
-            v44 = 1.0f / as_f32((uint32_t)v3) * *(float_u *)(g_147f562f0 + ((uint64_t)(v42 < (uint32_t)v43 ? v42 : (uint32_t)v43) << 2));
+            v44 = v42 * *(float_u *)(g_147f562f0 + ((uint64_t)(v41 < (uint32_t)v43 ? v41 : (uint32_t)v43) << 2));
             if (v44 > v1) {
                 v45 = f32_fma(v44 - v1, 0.125f, v1);
                 v46 = as_f32((uint32_t)v_select32x4(insert128(0x3f800000, (uint32_t)-(int32_t)(v45 < v2), 0, 32), (uint128_t)as_u32(v2), (uint128_t)as_u32(f32_min_x86(v4, v45))));
@@ -95,7 +94,6 @@ int32_t sub_145572550(void)
             *(uint32_u *)(g_147f562b0 + v47) = v_select32x4(insert128(0x358637bd, (uint32_t)-(int32_t)(1e-6f < v46), 0, 32), insert128(0x3f800000, as_u32(1.0f / v46), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000));
             v43 = v43 + 1;
         } while (v43 != 16);
-        v41 = v42;
     }
-    return v41;
+    return;
 }

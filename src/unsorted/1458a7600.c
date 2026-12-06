@@ -29,10 +29,10 @@ void sub_1458a7600(struct s_1458a7600_0 *a1, uint32_t a2, uint8_t a3)
     if (((v3 == 0) | (v1 != NULL)) == 0) {
         v4 = sub_14503f360(v3 + 64);
         v1 = *(ptr_u *)&g_14ab56e38;
-        if (v4 != (uint64_t)v1) goto L_1458a7675;
+        if (v4 != (uint64_t)v1) goto L_b8;
     }
     if (v1 == NULL) {
-    L_1458a7675:
+    L_b8:
         v5 = (struct s_1458a7600_32 *)sub_1451e6790(v2);
         if (v5 != NULL) {
             v1 = (struct s_1458a76a0_1 *)sub_1437ff1d0(v5->f0x10_64);

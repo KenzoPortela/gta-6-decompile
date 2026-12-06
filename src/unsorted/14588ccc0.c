@@ -12,7 +12,7 @@ void sub_14588ccc0(struct s_14588ccc0_0 *a1)
 {
     uint64_t v1, v2;
     uint32_t v3, v5, v7, v8, v9, v10;
-    void *v4, *v6;
+    void *v4, *v6, *v11;
     uint32_t local_14;
 
     v1 = a1->f0x8_64;
@@ -42,8 +42,9 @@ void sub_14588ccc0(struct s_14588ccc0_0 *a1)
             v9 = v8 & 0x3fffff;
             if (v9 != 0x3fffff) {
                 v10 = *(uint32_u *)&g_14ab42e94;
+                v11 = (void *)a1 + 48;
                 sub_1451d0a60(&local_14, ((v10 & 0x3f) << 22) | v9, v10);
-                sub_144fefc40((void *)a1 + 48, local_14, (__clobbered_r8 & 0xffffffffffff0000) | 44);
+                sub_144fefc40(v11, local_14, (__clobbered_r8 & 0xffffffffffff0000) | 44);
             }
         }
     }

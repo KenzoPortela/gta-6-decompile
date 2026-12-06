@@ -9,8 +9,9 @@ void sub_145ed6a10(struct s_145ed6a10_0 *a1)
 {
     uint64_t rax;
     uint32_t v1, v3, v4, v5;
-    float v2, v10;
+    float v2, v11;
     uint8_t v6, v7, v8, v9;
+    bool v10;
 
     if (a1->f0x2_8 == 1) {
         v1 = a1->f0xc_32;
@@ -31,14 +32,15 @@ void sub_145ed6a10(struct s_145ed6a10_0 *a1)
         v8 = (v7 & 0xfd) | (a1->f0x1_8 << 1);
         *(uint8_t *)&g_1498c1444 = v8;
         v9 = a1->f0x0_8;
+        v10 = v9 == 0;
         if (v9 != 0) {
             v3 = 0;
         } else {
             v3 = 0x3f800000;
         }
-        v10 = a1->f0x4_f32;
-        v4 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v10 == 0.0f), u128(0x4270000042700000, 0x4270000042700000), insert128(0x447a0000, as_u32(1000.0f / v10), 0, 32));
-        if (v9 != 0) {
+        v11 = a1->f0x4_f32;
+        v4 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v11 == 0.0f), u128(0x4270000042700000, 0x4270000042700000), insert128(0x447a0000, as_u32(1000.0f / v11), 0, 32));
+        if (!v10) {
             v4 = v4 ^ 0x80000000;
         }
         v5 = a1->f0x10_32;

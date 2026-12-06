@@ -8,7 +8,7 @@
 #include "unsorted/140204cb0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_14557cd60(void *a1)
+uint64_t sub_14557cd60(void *a1)
 {
     uint64_t rsi;
     void *rdi;
@@ -318,10 +318,11 @@ void sub_14557cd60(void *a1)
             } else {
                 rsi = v1->f0x1294_8;
             }
-            *(uint32_u *)(g_148fcaec0 + (v1->f0x1110_8 + (uint64_t)(uint8_t)rsi) * 2044 + v57 + 32) = v77;
+            v15 = (v1->f0x1110_8 + (uint64_t)(uint8_t)rsi) * 2044 + (uint64_t)g_148fcaec0;
+            *(uint32_u *)(v57 + v15 + 32) = v77;
         }
         v2 = v2 + 1;
         v3 = v3 + 16;
     } while (v2 != 8);
-    return;
+    return v15;
 }

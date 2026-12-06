@@ -16,13 +16,12 @@ void sub_141622b20(void *a1, uint16_t a2)
     return;
 }
 
-int8_t sub_141622b40(struct s_141622b40_0 *a1)
+void sub_141622b40(struct s_141622b40_0 *a1)
 {
-    uint8_t v1, v2;
+    uint8_t v1;
 
     v1 = a1->f0x131e_8;
     a1->f0x131e_8 = v1 & 0xfb;
-    v2 = ((uint8_t)sub_1410455f0(a1) ^ 1) << 5;
-    a1->f0x131e_8 = (v1 & 0xdb) | v2;
-    return v2;
+    a1->f0x131e_8 = (v1 & 0xdb) | (((uint8_t)sub_1410455f0(a1) ^ 1) << 5);
+    return;
 }

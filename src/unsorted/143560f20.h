@@ -28,7 +28,7 @@ extern uint8_t g_14ab4a820[];
 extern uint8_t g_14ab4a824[];
 extern uint8_t g_14ab4a828[];
 
-float sub_143560f20(struct s_1455bee20_0 *a1, struct s_143560f20_1 *a2, uint128_t a3);
+void sub_143560f20(struct s_1455bee20_0 *a1, struct s_143560f20_1 *a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

@@ -10,11 +10,10 @@ void sub_140f9db30(struct s_140f9db30_0 *a1)
     uint32_t v1;
 
     if (a1 != NULL) {
-        v1 = a1->f0x30_32;
-        a1->f0x30_32 = v1 - 1;
+        v1 = atomic_add32((uint64_t)&a1->f0x30_32, 0xffffffff);
         if (v1 == 1) {
             sub_144e3f350(a1);
-            sub_144d9c130(a1); return;
+            sub_144d9c130(a1, 64); return;
         }
     }
     return;

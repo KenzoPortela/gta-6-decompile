@@ -3,8 +3,8 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1408f6da0_0 s_14079a8e0_33
-#define s_1408f6da0_2 s_14079a8e0_33
+#define s_1408f6da0_0 s_1406b19e0_16
+#define s_1408f6da0_2 s_1406b19e0_16
 
 struct s_1408f6da0_32 {
     union {
@@ -61,12 +61,12 @@ struct s_1408f6da0_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1408f6da0_32) == 576, "");
 
-struct s_14079a8e0_33;
-struct s_14079a8e0_33;
+struct s_1406b19e0_16;
+struct s_1406b19e0_16;
 
 void sub_1408f6da0(struct s_1408f6da0_0 *a1, int32_t a2, struct s_1408f6da0_2 *a3, int32_t a4, uint32_t a5);
-uint64_t sub_1408f6e60(void *a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5);
-uint64_t sub_1408f6ea0(void *a1, void *a2, int64_t a3);
+void sub_1408f6e60(void *a1, void *a2, uint64_t a3, uint64_t a4, uint64_t a5);
+void sub_1408f6ea0(void *a1, void *a2, int64_t a3);
 
 #ifdef __cplusplus
 }

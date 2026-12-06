@@ -18,7 +18,7 @@ void sub_141515620(struct s_141515620_0 *a1, uint64_t a2, struct s_1450bc1b0_1 *
     v1 = a5;
     sub_1452b3070(local_3d8);
     v2 = a4 == 0 ? (uint64_t)local_3d8 : a4;
-    *(uint32_u *)(v2 + 676) = (uint32_t)VCALL(a1, 6)(a1);
+    *(uint32_u *)(v2 + 676) = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1);
     sub_1415156b0(a1->f0x40_64, a2, a3, v2, 1, v1, 0);
     sub_144de1380(local_5e);
     return;

@@ -63,9 +63,9 @@ extern uint64_t g_14abbed28;
 extern uint64_t g_14abbed68;
 
 uint64_t sub_141acf410(struct s_140b21df0_0 *a1, struct s_141acf410_1 *a2, uint64_t a3, uint64_t a4);
-void sub_141acf590(struct class_146726d30 *a1);
+void *sub_141acf590(struct class_146726d30 *a1);
 void *sub_141acf5d0(struct s_141acf5d0_0 *a1);
-int32_t sub_141acf730(struct class_146726d30 *a1, struct s_141acf730_1 *a2);
+void sub_141acf730(struct class_146726d30 *a1, struct s_141acf730_1 *a2);
 
 #ifdef __cplusplus
 }

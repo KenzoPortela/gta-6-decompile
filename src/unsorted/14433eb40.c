@@ -35,7 +35,7 @@ int8_t sub_14433eb80(struct s_14433eb80_0 *a1, void *a2, void *a3, void *a4, uin
     if (a1->f0x30_8 != 4) {
         return 0;
     }
-    if ((uint8_t)VCALL(a1, 81)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 81))(a1)   == 0) {
         v3 = 0;
     } else {
         *(uint8_t *)a2 = 1;

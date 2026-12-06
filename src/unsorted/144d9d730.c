@@ -3,7 +3,7 @@
 #include "unsorted/144d9d730.h"
 #include "unsorted/1438df7a0.h"
 
-uint128_t sub_144d9d730(struct s_144d9d730_0 *a1, void *a2)
+void sub_144d9d730(struct s_144d9d730_0 *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4, v5;
 
@@ -16,5 +16,5 @@ uint128_t sub_144d9d730(struct s_144d9d730_0 *a1, void *a2)
     *(uint128_t *)(a2 + 16) = v4;
     *(uint128_t *)(a2 + 32) = v2;
     *(uint128_t *)(a2 + 48) = v_shuffle32x4(v_shuffle32x4(v5, v5, 2, 0, 6, 7), v_shuffle32x4(v3, v3, 0, 0, 0, 0), 0, 4, 1, 5);
-    return v1;
+    return;
 }

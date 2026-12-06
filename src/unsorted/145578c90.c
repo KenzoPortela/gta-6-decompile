@@ -9,12 +9,12 @@
 #include "unsorted/142493550.h"
 #include "unsorted/144fe7080.h"
 
-uint64_t sub_145578c90(struct s_145578c90_0 *a1, struct s_145578c90_1 *a2, void *a3, uint8_t a4)
+void sub_145578c90(struct s_145578c90_0 *a1, struct s_145578c90_1 *a2, void *a3, uint8_t a4)
 {
     uint128_t v1, v2, v3, v4, v8;
     struct s_145578c90_32 *v5;
     struct s_145578c90_33 *v6;
-    uint64_t v7, v33, v40, v42;
+    uint64_t v7, v33, v40;
     struct s_145578c90_34 *v9;
     struct s_145578c90_35 *v10;
     uint8_t v11, v13, v15, v20, v22, v27, v29, v35, v37;
@@ -149,11 +149,9 @@ uint64_t sub_145578c90(struct s_145578c90_0 *a1, struct s_145578c90_1 *a2, void 
         if (v41 == NULL) {
             v41 = *(ptr_u *)&g_14a92da38;
         }
-        v42 = *(uint64_u *)(v41->f0x28_64 + 24) - *(uint64_u *)&g_14a943aa8;
-        a1->f0xe0_32 = (uint32_t)(v42 >> 5);
-        v33 = v42 >> 5;
+        a1->f0xe0_32 = (uint32_t)((*(uint64_u *)(v41->f0x28_64 + 24) - *(uint64_u *)&g_14a943aa8) >> 5);
     }
     a1->f0x74_64 = v5->f0x44_64;
     a1->f0xe4_64 = v5->f0x8_64;
-    return v33;
+    return;
 }

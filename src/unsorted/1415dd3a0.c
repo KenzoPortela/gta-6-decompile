@@ -12,7 +12,7 @@ void sub_1415dd3a0(uint32_t a1)
     uint8_t v1;
 
     if (a1 == 8) {
-        *(uint32_u *)&g_149f361f4 = 0;
+        (void)(atomic_xchg32((uint64_t)&g_149f361f4, 0));
     } else if (a1 == 2) {
         sub_145d9b5d0(*(uint32_u *)&g_146be9700);
         sub_145c41940();

@@ -59,7 +59,7 @@ int32_t class_146355ea0::vf4(struct s_14004dc20_0 *a2)
         if (v7 == NULL) {
             return 0;
         }
-        v8 = (struct s_14204a8f0_39 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v7->f0x650_64)), 157);
+        v8 = (struct s_14204a8f0_39 *)sub_144f3ea40(v7->f0x650_64, 157);
         if (v8 == NULL) {
             return 0;
         }
@@ -76,7 +76,7 @@ L_b11:
     }
     v11 = (struct s_14204a8f0_36 *)sub_144fc0920(v5->f0x9c_32);
     if (v11 != NULL) {
-        if ((uint8_t)sub_1403d1eb0(v11->f0x14_32, ((void *)(v11->f0x18_64)), v1) != 0) {
+        if ((uint8_t)sub_1403d1eb0(v11->f0x14_32, v11->f0x18_64, v1) != 0) {
             return v10;
         }
     }

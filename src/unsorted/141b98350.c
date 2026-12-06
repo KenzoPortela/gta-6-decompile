@@ -20,7 +20,7 @@ int32_t sub_141b98350(void *a1)
         v2 = 0;
         v3 = 0;
         do {
-            v4 = (uint32_t)((fn_t)v1)(a1, *(uint64_u *)(*(uint64_u *)&g_1478f5ec8 + v2))   == 0;
+            v4 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(a1, *(uint64_u *)(*(uint64_u *)&g_1478f5ec8 + v2))   == 0;
             rdi = (rdi & 0xffffffffffffff00) | (uint8_t)v4;
             if (v4) {
                 sub_144d9dab0(&g_1478f5ed0);

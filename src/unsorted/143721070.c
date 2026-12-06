@@ -20,7 +20,7 @@ int32_t sub_143721070(struct s_143721070_0 *a1, struct s_143721070_1 *a2)
         v1 = a1;
     } else {
         v2 = (struct s_143721070_32 *)a2->f0x18_64;
-        if ((uint8_t)VCALL(v2, 1)(v2, 3)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, 3)   == 0) {
             v1 = (struct s_143721070_0 *)__clobbered_rcx;
         } else {
             v3 = v2->f0xc8_32;

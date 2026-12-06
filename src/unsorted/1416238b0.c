@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1416238b0.h"
 
-float sub_1416238b0(struct s_1416238b0_0 *a1, void *a2, uint64_t a3, uint32_t a4, uint32_t a5, uint64_t a6, uint64_t a7)
+void sub_1416238b0(struct s_1416238b0_0 *a1, void *a2, uint64_t a3, uint32_t a4, uint32_t a5, uint64_t a6, uint64_t a7)
 {
     uint128_t v1;
     uint32_t v2;
@@ -14,5 +14,5 @@ float sub_1416238b0(struct s_1416238b0_0 *a1, void *a2, uint64_t a3, uint32_t a4
     *(uint128_u *)((void *)a1 + 16) = v1;
     a1->f0x20_32 = a4;
     a1->f0x24_32 = v2;
-    return as_f32(v2);
+    return;
 }

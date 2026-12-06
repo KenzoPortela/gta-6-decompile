@@ -33,7 +33,13 @@ uint64_t sub_14338c680(struct s_14338c680_0 *a1, uint32_t a2, uint32_t a3, uint3
         return (uint64_t)v6;
     }
     v8 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v5 << 2));
-    if (((v8 >> 17) & 0x3ff) != a2 >> 22 || (v9 = v7->f0x30_32, (v8 & v9) != v9) || v7->f0x0_64 == 0) {
+    if (((v8 >> 17) & 0x3ff) != a2 >> 22) {
+        v6 = NULL;
+        sub_144d9dab0(v4);
+        return (uint64_t)v6;
+    }
+    v9 = v7->f0x30_32;
+    if ((v8 & v9) != v9 || v7->f0x0_64 == 0) {
         v6 = NULL;
         sub_144d9dab0(v4);
         return (uint64_t)v6;

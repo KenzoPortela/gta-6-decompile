@@ -21,7 +21,7 @@ struct s_142018470_0 *sub_142018470(struct s_142018470_0 *a1, struct s_142018470
 {
     struct s_142018470_32 *v1;
     uint32_t v2, v5, v6, v17, v18, v25, v26;
-    uint64_t v3, v24, v27, v29;
+    uint64_t v3, v24, v27, v28, v30;
     struct s_142018470_33 *v4;
     void *v7;
     struct s_142018470_34 *v8;
@@ -33,7 +33,7 @@ struct s_142018470_0 *sub_142018470(struct s_142018470_0 *a1, struct s_142018470
     struct s_142018470_38 *v21;
     struct s_142018470_39 *v22;
     struct s_144e51960_0 *v23;
-    int32_t v28;
+    int32_t v29;
     uint32_t local_3c;
 
     a1->f0x0_64 = 0;
@@ -133,14 +133,15 @@ L_b7:
 L_b8:
     v26 = a2->f0xc_32;
     if (v26 != 0) {
-        v27 = 0;
+        v27 = (uint64_t)v26 << 2;
+        v28 = 0;
         do {
-            v28 = a1->f0xb0_32;
-            a1->f0xb0_32 = v28 + 1;
-            v29 = v27 + 4;
-            *(uint32_u *)((void *)a1 + ((int64_t)v28 << 2) + 48) = *(uint32_u *)((void *)a2 + v27 + 16);
-            v27 = v29;
-        } while ((uint64_t)v26 << 2 != v27);
+            v29 = a1->f0xb0_32;
+            a1->f0xb0_32 = v29 + 1;
+            v30 = v28 + 4;
+            *(uint32_u *)((void *)a1 + ((int64_t)v29 << 2) + 48) = *(uint32_u *)((void *)a2 + v28 + 16);
+            v28 = v30;
+        } while (v27 != v28);
     }
     return a1;
 }

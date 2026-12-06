@@ -11,8 +11,8 @@ struct class_146716dc0 *sub_144c3ab90(uint64_t a1)
     struct class_146716dc0 *v1;
 
     v1 = (struct class_146716dc0 *)sub_144f97130(168);
-    ((struct class_1463cd890 *)((struct class_1463cd890 *)v1))->ctor(((void *)(a1)));
-    v1->vt = ((struct class_146716dc0_vtbl *)((void *)&g_146716dc0));
+    ((struct class_1463cd890 *)((struct class_1463cd890 *)v1))->ctor(a1);
+    v1->vt = (void *)&g_146716dc0;
     v1->f0x98_64 = 0;
     v1->f0xa0_8 = v1->f0xa0_8 & 0xfc;
     return v1;

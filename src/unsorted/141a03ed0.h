@@ -31,13 +31,14 @@ _Static_assert(sizeof(struct class_1461b0250) == 224, "");
 struct class_1461a9390;
 struct class_1461a9480;
 struct class_1461a9af0;
+struct class_1461b0250;
 
 extern const uint8_t g_1461a9390[];
 extern const uint8_t g_1461a9480[];
 extern const uint8_t g_1461a9af0[];
 extern const uint8_t g_1461b0250[];
 
-void sub_141a03ed0(void);
+struct class_1461b0250 *sub_141a03ed0(void);
 
 #ifdef __cplusplus
 }

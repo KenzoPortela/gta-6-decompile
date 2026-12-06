@@ -57,7 +57,7 @@ extern const uint8_t g_14650f750[];
 extern uint32_t g_14999b00c;
 
 uint64_t sub_1417ea420(void *a1, uint64_t a2, uint32_t a3, struct class_14650f750 *a4);
-void sub_1417ea590(struct s_1417ea590_0 *a1, uint64_t a2, struct s_1417ea590_2 *a3);
+uint64_t sub_1417ea590(struct s_1417ea590_0 *a1, uint64_t a2, struct s_1417ea590_2 *a3);
 void sub_1417ea5e0(struct s_1417ea5e0_0 *a1, uint64_t a2);
 __regs_t sub_1417ea6a0(struct s_1417ea6a0_0 *a1, struct s_1417ea6a0_1 *a2);
 struct s_1417ea840_0 *sub_1417ea840(struct s_1417ea840_0 *a1);

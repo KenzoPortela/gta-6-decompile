@@ -10,12 +10,12 @@ void sub_145efc6c0(struct s_145efc6c0_0 *a1)
 
     v1 = a1->f0x0_64;
     if (v1 != 0) {
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 200);
         a1->f0x0_64 = 0;
     }
     v2 = a1->f0x8_64;
     if (v2 != 0) {
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 72);
         a1->f0x8_64 = 0;
     }
     return;

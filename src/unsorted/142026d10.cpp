@@ -21,11 +21,11 @@ int32_t class_146413570::vf28()
     struct s_142026d10_37 *v6;
     uint128_t v7, v11, v12, v13;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = this->f0x10_64 + 156;
     v2 = (struct s_142026d10_33 *)sub_144dd79f0(*(uint32_u *)v1);
     if (v2 != NULL) {
-        if (sub_140e766f0(((struct class_1465f5630 *)(this))) == 0) {
+        if (sub_140e766f0(this) == 0) {
             v3 = 1;
             sub_144ecf9b0();
             return v3;
@@ -37,7 +37,7 @@ int32_t class_146413570::vf28()
     }
     if ((this->f0xc0_8 & 4) != 0) {
         v5 = *(uint32_u *)v1;
-        v6 = (struct s_142026d10_37 *)sub_144f3ea40(((struct s_14019bd30_0 *)(*(uint64_u *)(sub_144da10f0(v5) + 1616))), 12);
+        v6 = (struct s_142026d10_37 *)sub_144f3ea40(*(uint64_u *)(sub_144da10f0(v5) + 1616), 12);
         if (v6 != NULL && v6->f0x220_64 != 0) {
             v7 = sub_140a00000(v5);
             this->f0x414_32 = v_select32x4(insert128(v7, (uint32_t)-(int32_t)(as_f32((uint32_t)v7) <= 3.1415927f), 0, 32), v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v7) + 3.1415927f), v7, insert128(v7, as_u32(as_f32((uint32_t)v7) + 6.2831855f), 0, 32)), insert128(v7, as_u32(as_f32((uint32_t)v7) + -6.2831855f), 0, 32));

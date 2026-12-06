@@ -28,7 +28,7 @@ void sub_142cb95d0(struct s_142cb95d0_0 *a1)
             v4 = *(ptr_u *)(a1->f0x0_64 + (v2 << 3));
             if (v4 != NULL) {
                 sub_142cb9640(v4);
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 40);
                 v3 = a1->f0x8_16;
             }
             v2 = v2 + 1;
@@ -57,7 +57,7 @@ void sub_142cb9640(struct s_142cb9640_0 *a1)
             v4 = *(ptr_u *)(a1->f0x10_64 + (v2 << 3));
             if (v4 != NULL) {
                 sub_14183c160(v4);
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 16);
                 v3 = a1->f0x18_16;
             }
             v2 = v2 + 1;

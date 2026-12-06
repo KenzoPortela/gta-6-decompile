@@ -25,11 +25,11 @@ void sub_143bfbd30(uint32_t a1, void *a2, struct s_143bfbd30_2 *a3)
             v4 = a3->f0x8_64;
             a2 = a2 + 8;
             if (v3 == 0) {
+                rbp = (rbp & 0xffffffffffffff00) | (uint8_t)(a2 != v1);
                 v5 = ((fn_t)v4)(v2);
-                rbp = (rbp & 0xffffffffffffff00) | (uint8_t)(a2 != v1);
             } else {
-                v5 = ((fn_t)v4)(v3, v2);
                 rbp = (rbp & 0xffffffffffffff00) | (uint8_t)(a2 != v1);
+                v5 = ((fn_t)v4)(v3, v2);
             }
             if (((uint8_t)v5 & (uint8_t)rbp) == 0) break;
         }

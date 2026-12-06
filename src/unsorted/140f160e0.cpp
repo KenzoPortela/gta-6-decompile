@@ -15,10 +15,10 @@
 
 void *sub_140f160e0(struct s_140f160e0_0 *a1)
 {
-    int32_t v1;
+    uint32_t v1;
     void *v2;
 
-    v1 = (uint32_t)sub_144dd3460(((void *)(a1->f0x0_64)), ((struct s_144dd3390_0 *)(a1->f0x8_64))) - 59;
+    v1 = (uint32_t)sub_144dd3460(a1->f0x0_64, a1->f0x8_64) - 59;
     if (v1 > 18) {
         return NULL;
     }
@@ -47,7 +47,7 @@ void *sub_140f160e0(struct s_140f160e0_0 *a1)
     case 3:
         v2 = (void *)sub_144f97130(16);
         if (v2 != NULL) {
-            *(uint32_u *)(((char *)(v2)) + 8) = 0xffffffff;
+            *(uint32_u *)(v2 + 8) = 0xffffffff;
             *(ptr_u *)v2 = (void *)&g_1461ff460;
             return v2;
         }
@@ -105,8 +105,8 @@ void *sub_140f160e0(struct s_140f160e0_0 *a1)
 struct class_1461fed38 *class_1461fed38::ctor()
 {
     this->f0x8_32 = 0xffffffff;
-    this->vt = ((struct class_1461fed38_vtbl *)((void *)&g_1461fed38));
-    *(uint128_t *)(((char *)((void *)this)) + 16) = 0;
+    this->vt = (void *)&g_1461fed38;
+    *(uint128_t *)((void *)this + 16) = 0;
     this->f0x20_32 = 0x406a233d;
     this->f0x24_64 = 0x3f80000000000000;
     this->f0x30_64 = 0;
@@ -123,9 +123,9 @@ struct class_1461fed98 *class_1461fed98::ctor(struct s_140f160e0_0 *a2)
     uint64_t v5;
 
     self->f0x8_32 = 0xffffffff;
-    self->vt = ((struct class_1461fed98_vtbl *)((void *)&g_1461fed98));
+    self->vt = (void *)&g_1461fed98;
     *(uint128_u *)&self->f0x10_32 = 0;
-    if ((uint8_t)sub_144dd33e0(((void *)(a2->f0x0_64)), ((struct s_144dd3390_0 *)(a2->f0x8_64)), 76, 1) == 0) {
+    if ((uint8_t)sub_144dd33e0(a2->f0x0_64, a2->f0x8_64, 76, 1) == 0) {
         return self;
     }
     v1 = (struct s_140f162b0_32 *)a2->f0x0_64;
@@ -139,7 +139,7 @@ struct class_1461fed98 *class_1461fed98::ctor(struct s_140f160e0_0 *a2)
     v3 = (void *)sub_144d9c140(4, (uint64_t)v2 << 3);
     v4 = self->f0x14_32;
     if (v4 != 0) {
-        memcpy(v3, ((void *)(self->f0x18_64)), (uint64_t)v4 << 3);
+        memcpy(v3, self->f0x18_64, (uint64_t)v4 << 3);
     }
     v5 = self->f0x18_64;
     if (v5 != 0) {
@@ -153,14 +153,14 @@ struct class_1461fed98 *class_1461fed98::ctor(struct s_140f160e0_0 *a2)
 struct class_1461fed78 *class_1461fed78::ctor()
 {
     this->f0x8_32 = 0xffffffff;
-    this->vt = ((struct class_1461fed78_vtbl *)((void *)&g_1461fed78));
+    this->vt = (void *)&g_1461fed78;
     return this;
 }
 
 struct class_1461fed28 *class_1461fed28::ctor()
 {
     this->f0x8_32 = 0xffffffff;
-    this->vt = ((struct class_1461fed28_vtbl *)((void *)&g_1461fed28));
+    this->vt = (void *)&g_1461fed28;
     this->f0x10_64 = 0;
     this->f0x18_64 = 0xffffffff;
     return this;
@@ -169,8 +169,8 @@ struct class_1461fed28 *class_1461fed28::ctor()
 struct class_1461fed18 *class_1461fed18::ctor()
 {
     this->f0x8_32 = 0xffffffff;
-    this->vt = ((struct class_1461fed18_vtbl *)((void *)&g_1461fed18));
+    this->vt = (void *)&g_1461fed18;
     this->f0x20_64 = 0x3f8000003f800000;
-    *(uint128_t *)(((char *)((void *)this)) + 16) = 0;
+    *(uint128_t *)((void *)this + 16) = 0;
     return this;
 }

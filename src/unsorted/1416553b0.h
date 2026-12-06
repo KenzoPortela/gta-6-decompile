@@ -52,6 +52,7 @@ struct s_1400016d0_33;
 extern const v256_t g_14615fc60;
 extern uint8_t g_147661228[];
 extern uint64_t g_147661230;
+extern uint8_t g_147662778[];
 
 int32_t sub_1416553b0(struct s_1416553b0_0 *a1, uint64_t a2, uint32_t a3);
 

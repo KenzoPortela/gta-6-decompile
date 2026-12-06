@@ -52,7 +52,7 @@ struct s_145170020_2;
 struct s_140076200_36;
 struct s_145170580_0;
 
-uint64_t sub_145170020(struct s_145170020_0 *a1, uint128_t a2, struct s_145170020_2 *a3, struct s_145170020_3 *a4, uint64_t a5);
+void sub_145170020(struct s_145170020_0 *a1, uint128_t a2, struct s_145170020_2 *a3, struct s_145170020_3 *a4, uint64_t a5);
 void class_14651c380__vf15(uint64_t a1, void *a2, void *a3);
 void class_146535930__vf15(struct class_146535930 *self, void *a2, void *a3, uint128_t a4);
 void sub_145170580(struct s_145170580_0 *a1, void *a2, void *a3, uint128_t a4);

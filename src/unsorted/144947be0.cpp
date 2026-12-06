@@ -20,11 +20,11 @@ void class_1466a2230::vf2(void *a2)
     if (v1 >= 0.0f) {
         v3 = (void *)this->f0x30_64;
         if (v3 != NULL) {
-            v1 = as_f32((uint32_t)VCALL(v3, 1)(v3, &local_d8));
+            v1 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, &local_d8));
         }
-        v4 = ((char *)((void *)this)) + 16;
+        v4 = (void *)this + 16;
         v5 = *(uint128_t *)v4;
-        v6 = *(uint128_t *)(((char *)((void *)this)) + 32);
+        v6 = *(uint128_t *)((void *)this + 32);
         v7 = v_fmul32x4(v5, v6);
         v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
         v9 = v_select32x4(v_fcmp_olt32x4(v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7)), 0), v6 ^ u128(0x8000000080000000, 0x8000000080000000), v6);
@@ -60,9 +60,9 @@ void class_1466a2230::vf2(void *a2)
         v39 = rsqrtps(v38);
         *(uint128_t *)v4 = v_select32x4(v_fcmp_oeq32x4(v20, v17), v5, v_fmul32x4(v35, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v39, v39), v38), u128(0x3f0000003f000000, 0x3f0000003f000000)), v39, v39)));
     } else {
-        *(uint128_t *)(((char *)((void *)this)) + 16) = v2;
+        *(uint128_t *)((void *)this + 16) = v2;
     }
-    *(uint128_t *)(((char *)((void *)this)) + 32) = v2;
+    *(uint128_t *)((void *)this + 32) = v2;
     this->f0x38_32 = 0;
     return;
 }

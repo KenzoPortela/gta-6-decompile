@@ -67,7 +67,7 @@ int32_t class_146607850::vf4(struct s_14004dc20_0 *a2)
         }
         v4 = 0x4ae0;
     }
-    v5 = ((struct s_140014c20_0 *)(*(ptr_u *)(((char *)((void *)v2)) + v4)));
+    v5 = *(ptr_u *)((void *)v2 + v4);
     if (v5 != NULL) {
         return (uint32_t)(v5->f0x8_32 == this->f0x14_32);
     }

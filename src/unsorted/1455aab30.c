@@ -5,10 +5,10 @@
 void *sub_1455aab30(void *a1)
 {
     uint64_t r9;
-    uint64_t v1, v4, v6;
+    uint64_t v1, v4, v5, v7;
     void *v2;
     int32_t v3;
-    uint8_t v5;
+    uint8_t v6;
 
     if (a1 == NULL) {
         v1 = 0;
@@ -23,20 +23,21 @@ void *sub_1455aab30(void *a1)
         r9 = __clobbered_r9;
         v1 = v3;
     }
-    v4 = 0;
-    v5 = 95;
+    v4 = 254 - v1;
+    v5 = 0;
+    v6 = 95;
     for (;;) {
-        v6 = v4 + 1;
-        *(uint8_t *)(v2 + v4) = v5;
-        if (v4 == 9) break;
-        if (254 - v1 != v4) {
-            v5 = *(uint8_t *)("init.fxdb" + v4);
-            v4 = v6;
+        v7 = v5 + 1;
+        *(uint8_t *)(v2 + v5) = v6;
+        if (v5 == 9) break;
+        if (v4 != v5) {
+            v6 = *(uint8_t *)("init.fxdb" + v5);
+            v5 = v7;
         } else {
             break;
         }
     }
-    v2 = v2 + v6;
+    v2 = v2 + v7;
     *(uint8_t *)v2 = 0;
     return a1;
 }

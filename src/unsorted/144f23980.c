@@ -33,8 +33,7 @@ void sub_144f23980(struct s_144f23980_0 *a1)
     }
     a1->f0xa_8 = 0;
     sub_144f23a90(&g_149c37880, a1);
-    v4 = *(uint32_u *)&g_149c3a900;
-    *(uint32_u *)&g_149c3a900 = v4 + 1;
+    v4 = atomic_add32((uint64_t)&g_149c3a900, 1);
     if (v4 != 0) {
         return;
     }
@@ -45,7 +44,7 @@ void sub_144f23980(struct s_144f23980_0 *a1)
         sub_144f23ad0(); return;
     }
     sub_144fab4b0(1);
-    sub_144f23ad0();
+    sub_144f23ad0(1);
     sub_144da28d0(1); return;
 }
 
@@ -73,9 +72,8 @@ void sub_144f23a90(void *a1, void *a2)
             v3 = (uint64_t)a1 + (v2 << 2) + 8;
             if (*(uint32_u *)v3 != (uint32_t)v1) break;
             v4 = v1 + 1;
-            v5 = *(uint32_u *)a1;
+            v5 = atomic_cas32((uint64_t)a1, (uint32_t)v1, v4);
             v6 = (uint32_t)v1 == v5;
-            *(uint32_u *)a1 = v6 ? v4 : v5;
             v7 = v6 ? (uint64_t)(uint32_t)v1 : (uint64_t)v5;
             if ((uint32_t)v1 == (uint32_t)v7) {
                 *(ptr_u *)(a1 + (v2 << 3) + 4104) = a2;

@@ -9,7 +9,7 @@ struct class_1463d6590 *class_1463d6590::ctor(uint32_t a2, uint64_t a3, void *a4
 {
     uint64_t v1, v2;
 
-    this->vt = ((struct class_1463d6590_vtbl *)((void *)&g_1463d6590));
+    this->vt = (void *)&g_1463d6590;
     this->f0x8_32 = a2;
     this->f0x10_64 = a3;
     this->f0x24_32 = 0;

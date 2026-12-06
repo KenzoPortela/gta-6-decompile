@@ -4,13 +4,14 @@
 #include "unsorted/14002cd70.h"
 #include "unsorted/1413c6b20.h"
 
-void sub_14214afc0(void *a1, struct s_14214afc0_1 *a2)
+uint64_t sub_14214afc0(void *a1, struct s_14214afc0_1 *a2)
 {
     void *v1;
+    uint64_t v2;
     uint128_t local_18;
 
     v1 = (void *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
-    sub_1413c6b70(v1, &local_18);
-    return;
+    sub_1413c6b70(v1, &local_18,   &v2);
+    return v2;
 }

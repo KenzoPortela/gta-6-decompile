@@ -32,7 +32,7 @@ extern const uint8_t g_14667eea8[];
 
 void sub_145227510(struct s_145227510_0 *a1, void *a2, void *a3);
 uint64_t class_14667ed10__vf4(struct class_14667ed10 *self, struct s_1452275e0_1 *a2);
-void sub_145227660(struct class_14667eea8 *a1, void *a2, uint64_t a3, uint64_t a4);
+void sub_145227660(struct class_14667eea8 *a1, void *a2);
 
 #ifdef __cplusplus
 }

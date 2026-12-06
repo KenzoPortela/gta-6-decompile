@@ -15,15 +15,12 @@ void sub_14060b440(struct s_14060b440_0 *a1, struct s_14060b440_1 *a2, uint8_t a
     sub_14060b470(a1->f0x10_64, a3); return;
 }
 
-uint64_t sub_14060b470(struct s_14060b470_0 *a1, uint8_t a2)
+void sub_14060b470(struct s_14060b470_0 *a1, uint8_t a2)
 {
-    uint64_t v1;
-
-    v1 = a2;
-    if (__builtin_expect(!!(a1->f0x3c_32 <= a2), 1)) {
-        return v1;
+    if (a1->f0x3c_32 <= a2) {
+        return;
     }
-    return v1 * 3;
+    return;
 }
 
 void sub_14060b490(uint32_t a1, void *a2, uint8_t a3)

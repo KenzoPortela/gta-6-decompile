@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/1455af1e0.h"
 
-uint128_t sub_1455af1e0(void *a1, void *a2)
+void sub_1455af1e0(void *a1, void *a2)
 {
     void *v1, *v3, *v5, *v7, *v8, *v9, *v10, *v11;
-    uint128_t v2, v4, v6, v12;
+    uint128_t v2, v4, v6;
 
     v1 = a1 + 16;
     v2 = *(uint128_t *)v1;
@@ -26,7 +26,6 @@ uint128_t sub_1455af1e0(void *a1, void *a2)
     v10 = a1 + 112;
     *(uint128_t *)v10 = v_fmul32x4(*(uint128_t *)v10, *(uint128_u *)(a2 + 112));
     v11 = a1 + 128;
-    v12 = v_fmul32x4(*(uint128_t *)v11, *(uint128_u *)(a2 + 128));
-    *(uint128_t *)v11 = v12;
-    return v12;
+    *(uint128_t *)v11 = v_fmul32x4(*(uint128_t *)v11, *(uint128_u *)(a2 + 128));
+    return;
 }

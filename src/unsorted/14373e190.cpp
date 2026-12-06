@@ -19,9 +19,9 @@ int8_t class_146359200::vf4(struct s_14004dc20_0 *a2)
     v1 = (struct s_142cf94b0_0 *)sub_144e6ea00(a2, this->f0x10_32);
     v2 = (struct s_14373e190_32 *)sub_144e6ea00(a2, this->f0x14_32);
     if (((v2 == NULL) | (v1 == NULL)) == 0) {
-        v3 = ((uint64_t)(sub_144f01400(v2->f0x9c_32)));
+        v3 = sub_144f01400(v2->f0x9c_32);
         if (v3 != 0) {
-            v4 = sub_142cf93a0(((struct s_142cf93a0_0 *)(v3 + 16)), v1);
+            v4 = sub_142cf93a0(v3 + 16, v1);
             v5 = sub_14503ff50(0.0, 1.0f);
             if (as_f32((uint32_t)v4) > as_f32((uint32_t)v5)) {
                 return 1;

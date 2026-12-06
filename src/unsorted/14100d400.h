@@ -42,7 +42,7 @@ struct s_14100d400_0;
 struct s_14100d730_0;
 
 void sub_14100d400(struct s_14100d400_0 *a1);
-void sub_14100d710(struct s_1403c9020_0 *a1);
+uint64_t sub_14100d710(struct s_1403c9020_0 *a1);
 uint128_t sub_14100d730(struct s_14100d730_0 *a1);
 
 #ifdef __cplusplus

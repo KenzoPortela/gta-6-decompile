@@ -210,7 +210,7 @@ void sub_145b3e600(void)
     v31 = *(uint16_u *)&g_149dd6f42;
     v32 = *(uint16_u *)&g_149188c68;
     v33 = *(uint8_t *)&g_14a9583d8;
-    sub_141d186a0(local_108, 4);
+    sub_141d186a0(local_108, 4, (__clobbered_r8 & 0xffffffffffffff00) | 87);
     v34 = *(ptr_u *)&local_108[8];
     v34->f0x0_16 = v29;
     v34->f0x2_16 = v28;

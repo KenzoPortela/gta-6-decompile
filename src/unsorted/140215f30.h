@@ -36,7 +36,7 @@ _Static_assert(sizeof(struct s_140215f30_32) == 1008, "");
 struct s_140215f30_0;
 struct s_140215f30_1;
 
-void class_1466cad90__vf1_off256(struct s_140215f30_0 *a1, struct s_140215f30_1 *a2);
+int32_t class_1466cad90__vf1_off256(struct s_140215f30_0 *a1, struct s_140215f30_1 *a2);
 
 #ifdef __cplusplus
 }

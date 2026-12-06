@@ -101,12 +101,16 @@ void sub_142dfaf10(struct s_142dfaf10_0 *a1, uint32_t a2, void *a3)
         *(uint128_u *)local_138 = v19;
         *(uint64_u *)&local_138[24] = v20;
         v21 = *(uint16_u *)a3;
-        if (v21 == 0 || (v22 = (int64_t)(int32_t)(a2 - 1) * 1717986919, (uint32_t)((int64_t)v22 >> 33) + (uint32_t)(v22 >> 63) != (uint32_t)((local_140 * 0xcccccccd) >> 34))) {
-            v23 = sub_1440c78c0();
-            *(uint16_u *)a3 = v23;
-        } else {
-            v23 = v21;
+        if (v21 != 0) {
+            v22 = (int64_t)(int32_t)(a2 - 1) * 1717986919;
+            if ((uint32_t)((int64_t)v22 >> 33) + (uint32_t)(v22 >> 63) == (uint32_t)((local_140 * 0xcccccccd) >> 34)) {
+                v23 = v21;
+                goto L_b13;
+            }
         }
+        v23 = sub_1440c78c0();
+        *(uint16_u *)a3 = v23;
+    L_b13:
         if ((*(uint8_t *)(v3 + 265) & 1) == 0) {
             v24 = 0xffffffff;
         } else {

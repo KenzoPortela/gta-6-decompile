@@ -4,24 +4,25 @@
 #include "unsorted/14001cc30.h"
 #include "unsorted/140623dc0.h"
 
-void class_146635100::vf13(uint64_t a2, uint64_t a3, uint128_t a4)
+uint64_t class_146635100::vf13(uint64_t a2, uint64_t a3, uint128_t a4)
 {
-    uint64_t v1, v2;
-    void *v3;
+    void *v1, *v4;
+    uint64_t v2, v3;
 
-    ((struct class_146635500 *)((struct class_146635500 *)this))->vf13(__noarg, __noarg, a4);
-    v1 = this->f0xe0_64;
-    if (v1 == 0) {
-        return;
+    v1 = (void *)((struct class_146635500 *)((struct class_146635500 *)this))->vf13(__noarg, __noarg, a4);
+    v2 = this->f0xe0_64;
+    if (v2 == 0) {
+        return (uint64_t)v1;
     }
-    v2 = 0;
+    v3 = 0;
     do {
-        v3 = *(ptr_u *)(this->f0xd8_64 + v2);
-        if (v3 != NULL) {
-            VCALL(v3, 13)(v3);
+        v1 = (void *)this->f0xd8_64;
+        v4 = *(ptr_u *)(v1 + v3);
+        if (v4 != NULL) {
+            v1 = (void *)VCALL(v4, 13)(v4);
         }
-        v2 = v2 + 16;
-        v1 = v1 - 1;
-    } while (v1 != 0);
-    return;
+        v3 = v3 + 16;
+        v2 = v2 - 1;
+    } while (v2 != 0);
+    return (uint64_t)v1;
 }

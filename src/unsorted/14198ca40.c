@@ -12,7 +12,7 @@ void sub_14198ca40(struct s_14198ca40_0 *a1, uint32_t a2)
 {
     struct s_14198ca40_32 *v1;
     struct s_14198ca40_35 *v2;
-    void *v3;
+    struct class_14663bde0 *v3;
     uint8_t local_99[1];
     uint8_t local_98[136];
 
@@ -21,18 +21,19 @@ void sub_14198ca40(struct s_14198ca40_0 *a1, uint32_t a2)
     v2 = *(ptr_u *)&local_98[128];
     sub_14198cab0(a1, local_99, *(uint64_u *)(v2->f0x8_64 + 8), local_98, v2);
     v3 = *(ptr_u *)&g_14abcc310;
-    VCALL(v3, 12)(v3, *(uint64_u *)&local_98[32]);
+    v3->vt->vf12__purecall(v3, *(uint64_u *)&local_98[32]);
     return;
 }
 
 void sub_14198cab0(struct s_14198cab0_0 *a1, void *a2, struct s_14198cab0_2 *a3, struct s_14198cab0_3 *a4, uint64_t a5)
 {
     uint64_t v1, v3, v11, v12;
-    void *v2, *v10;
+    void *v2;
     struct s_14198cab0_33 *v4;
     struct s_14198cab0_37 *v5;
     uint32_t v6, v8, v9;
     struct s_14198cab0_39 *v7;
+    struct class_14663bde0 *v10;
     uint64_t local_f8;
     uint64_t local_f0;
     uint32_t local_e8;
@@ -66,7 +67,7 @@ void sub_14198cab0(struct s_14198cab0_0 *a1, void *a2, struct s_14198cab0_2 *a3,
             sub_140d3f980(local_c0, a4, v9);
             sub_140d3d2f0(a1, 3, local_c0, v1, 0, local_d0, 0, 0);
             v10 = *(ptr_u *)&g_14abcc310;
-            VCALL(v10, 12)(v10, *(uint64_u *)&local_c0[32]);
+            v10->vt->vf12__purecall(v10, *(uint64_u *)&local_c0[32]);
             *(uint8_t *)a2 = 1;
             return;
         }

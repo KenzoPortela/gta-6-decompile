@@ -20,7 +20,7 @@ struct class_14670b650;
 
 extern const uint8_t g_14670b650[];
 
-void sub_144c25540(uint64_t a1);
+uint64_t sub_144c25540(uint64_t a1);
 struct class_14670b650 *sub_144c25570(uint64_t a1, void *a2);
 
 #ifdef __cplusplus

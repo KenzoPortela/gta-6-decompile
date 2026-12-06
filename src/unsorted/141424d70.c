@@ -7,9 +7,9 @@
 #include "unsorted/140159420.h"
 #include "unsorted/144e7c540.h"
 
-void sub_141424d70(uint64_t a1)
+int32_t sub_141424d70(uint64_t a1)
 {
-    sub_141424d90(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 2384), a1); return;
+    return sub_141424d90(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 2384), a1);
 }
 
 int32_t sub_141424d90(struct s_140054d50_0 *a1, void *a2)

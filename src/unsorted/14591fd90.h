@@ -123,16 +123,16 @@ struct s_140003fc0_0;
 
 void sub_14591fd90(uint32_t a1);
 void sub_14591fdd0(void);
-uint128_t sub_14591fe00(void);
-uint128_t sub_14591fe70(void);
+void sub_14591fe00(void);
+void sub_14591fe70(void);
 void sub_14591fe90(void);
-void sub_14591ff10(void);
+uint64_t sub_14591ff10(void);
 void sub_14591ffc0(void);
 struct s_1459201c0_0 *sub_1459201c0(struct s_1459201c0_0 *a1);
 void sub_145920250(void);
 void sub_1459202d0(void);
 void sub_145920350(struct s_145920350_0 *a1, uint32_t a2);
-int32_t sub_145920530(void);
+void sub_145920530(void);
 
 #ifdef __cplusplus
 }

@@ -44,7 +44,7 @@ struct s_1400016d0_33;
 
 extern const uint8_t g_14674bf78[];
 
-void sub_1443be5a0(struct s_1443be5a0_0 *a1, struct s_1443be5a0_1 *a2);
+uint64_t sub_1443be5a0(struct s_1443be5a0_0 *a1, struct s_1443be5a0_1 *a2);
 struct s_1443be730_0 *sub_1443be730(struct s_1443be730_0 *a1, uint32_t a2);
 void sub_1443be780(struct s_1443be780_0 *a1, struct s_1443be780_1 *a2);
 

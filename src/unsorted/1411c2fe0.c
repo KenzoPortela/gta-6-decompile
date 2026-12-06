@@ -3,16 +3,16 @@
 #include "unsorted/1411c2fe0.h"
 #include "unsorted/1401a7520.h"
 #include "unsorted/1401f16c0.h"
-#include "unsorted/140551300.h"
+#include "unsorted/1409cc560.h"
 #include "unsorted/1411c3040.h"
 
 int32_t sub_1411c2fe0(struct class_1463c0050 *a1, void *a2, struct s_1411c3040_2 *a3, uint64_t a4)
 {
-    struct s_1411c3040_0 *v1;
+    struct class_1463c0040 *v1;
     uint64_t v2, v3;
     uint8_t local_1c[20];
 
-    v1 = (struct s_1411c3040_0 *)a1->f0x1e0_64;
+    v1 = (struct class_1463c0040 *)a1->f0x1e0_64;
     if (v1 == NULL) {
         v2 = 0xffffffff;
     } else {

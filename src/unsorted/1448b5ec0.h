@@ -23,6 +23,7 @@ _Static_assert(sizeof(struct s_1448b5f10_32) == 160, "");
 
 struct class_1466783e0;
 struct s_14005c400_0;
+struct s_1448afe00_1;
 #define s_1448b5fb0_0 class_1466783e0
 struct class_1466783e0;
 struct s_140202200_35;
@@ -30,8 +31,8 @@ struct s_140202200_35;
 struct class_1466783e0;
 struct s_140004ce0_1;
 
-void sub_1448b5fb0(struct s_1448b5fb0_0 *a1, struct s_1448b5fb0_1 *a2);
-void sub_1448b6010(struct s_1448b6010_0 *a1, struct s_1448b6010_1 *a2);
+struct s_1448b5fb0_1 *sub_1448b5fb0(struct s_1448b5fb0_0 *a1, struct s_1448b5fb0_1 *a2);
+struct s_1448b6010_1 *sub_1448b6010(struct s_1448b6010_0 *a1, struct s_1448b6010_1 *a2);
 
 #ifdef __cplusplus
 }

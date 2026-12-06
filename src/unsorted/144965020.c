@@ -9,7 +9,7 @@ int8_t sub_144965020(struct s_144965020_0 *a1, uint8_t a2)
     return a2;
 }
 
-void sub_144965040(void *a1)
+int8_t sub_144965040(void *a1)
 {
     struct s_144965040_32 *v1;
     uint64_t v2, v4, v5;
@@ -29,6 +29,5 @@ void sub_144965040(void *a1)
             v3 = (struct s_144965040_33 *)local_8;
         }
     }
-    sub_144965020(v3->f0x10_64, v1->f0x8_32 != 0);
-    return;
+    return sub_144965020(v3->f0x10_64, v1->f0x8_32 != 0);
 }

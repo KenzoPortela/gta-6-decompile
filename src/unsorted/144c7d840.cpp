@@ -29,12 +29,12 @@ void class_146701cc0::vf40(uint64_t a2, uint32_t a3)
     uint64_t local_28;
 
     if (a3 == 6) {
-        sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_28);
+        sub_145227d00((void *)this + 80, &local_28);
         v1 = (struct s_144c7d840_32 *)local_28;
         if (v1 == NULL) {
             return;
         }
-        if ((uint8_t)VCALL(v1, 17)(v1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   == 0) {
             return;
         }
         v2 = (struct s_144c7d930_0 *)sub_144dd0bd0(v1->f0x110_32);
@@ -47,7 +47,7 @@ void class_146701cc0::vf40(uint64_t a2, uint32_t a3)
                     this->vt->vf49(this, v4, v3);
                     v4->f0xb2b_8 = v4->f0xb2b_8 | 0x10;
                     VCALL(v3, 6)(v3, 1, 0, local_2c);
-                    sub_14065dcf0(((struct s_14065dcf0_0 *)(v1)), 1);
+                    sub_14065dcf0(v1, 1);
                     this->f0x9c_8 = 1;
                 }
             }
@@ -74,12 +74,12 @@ void *sub_144c7d930(struct s_144c7d930_0 *a1, void *a2)
             if (v2 == NULL) {
                 return NULL;
             }
-            v3 = (struct s_144c7d930_33 *)sub_144f3ea60(((void *)(v2->f0x70_64)), 1, 0);
+            v3 = (struct s_144c7d930_33 *)sub_144f3ea60(v2->f0x70_64, 1, 0);
             if (v3 != NULL) {
                 *(ptr_u *)a2 = v3;
                 return (void *)v3->f0x18_64;
             }
-            v3 = (struct s_144c7d930_33 *)sub_144f3ea60(((void *)(v2->f0x78_64)), 1, 0);
+            v3 = (struct s_144c7d930_33 *)sub_144f3ea60(v2->f0x78_64, 1, 0);
         } else {
             if (v1 != 3) {
                 return NULL;
@@ -88,7 +88,7 @@ void *sub_144c7d930(struct s_144c7d930_0 *a1, void *a2)
             if (v4 == NULL) {
                 return NULL;
             }
-            v3 = (struct s_144c7d930_33 *)sub_144eb7510(((struct s_14019bd30_0 *)(v4->f0x650_64)), 1);
+            v3 = (struct s_144c7d930_33 *)sub_144eb7510(v4->f0x650_64, 1);
         }
         *(ptr_u *)a2 = v3;
         if (v3 != NULL) {
@@ -100,7 +100,7 @@ void *sub_144c7d930(struct s_144c7d930_0 *a1, void *a2)
     if (v5 == NULL) {
         return NULL;
     }
-    v3 = (struct s_144c7d930_33 *)sub_14019bd30(((struct s_14019bd30_0 *)(v5->f0x80_64)));
+    v3 = (struct s_144c7d930_33 *)sub_14019bd30(v5->f0x80_64);
     if (v3 == NULL || (v3->f0xd0_32 & 0x7ff) != 1) {
         return NULL;
     }

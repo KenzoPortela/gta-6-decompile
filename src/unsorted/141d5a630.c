@@ -4,7 +4,7 @@
 #include "unsorted/14046ac80.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_141d5a630(struct s_141d5a630_0 *a1)
+void sub_141d5a630(struct s_141d5a630_0 *a1)
 {
     uint32_t v1, v3;
     uint64_t v2, v6;
@@ -19,7 +19,7 @@ int32_t sub_141d5a630(struct s_141d5a630_0 *a1)
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_141d5a630_32 *)v4->f0x20_64;
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 40);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a1->f0x8_32;
@@ -34,5 +34,5 @@ int32_t sub_141d5a630(struct s_141d5a630_0 *a1)
     a1->f0x0_64 = 0;
     a1->f0x10_32 = 0;
     a1->f0x8_32 = 0;
-    return 0;
+    return;
 }

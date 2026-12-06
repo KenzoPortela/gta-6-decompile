@@ -9,10 +9,10 @@ void sub_1411c2720(struct s_1411c2720_0 *a1, uint64_t a2)
 {
     uint64_t v1, v3, v6, v7, v12;
     struct s_1411c2720_32 *v2;
-    uint32_t v4, v10, v13, v15, v18;
+    uint32_t v4, v10, v13, v15, v17, v19;
     uint8_t v5, v8, v9;
     bool v11;
-    int32_t v14, v16, v17;
+    int32_t v14, v16, v18;
     uint64_t local_48;
 
     v1 = a1->f0x40_64;
@@ -55,10 +55,11 @@ void sub_1411c2720(struct s_1411c2720_0 *a1, uint64_t a2)
             }
             if ((v9 & 4) != 0) {
                 v16 = shl32((uint32_t)sub_1411c2960(v3, &local_48), (uint8_t)(v5 == 85));
+                v17 = v14 - v16;
                 if (v14 <= v16) {
                     return;
                 }
-                v4 = v14 - v16 + ((uint32_t)v9 & 3);
+                v4 = v17 + ((uint32_t)v9 & 3);
                 a2 = local_48;
             } else {
                 if (v14 < 1) {
@@ -81,16 +82,16 @@ void sub_1411c2720(struct s_1411c2720_0 *a1, uint64_t a2)
                         }
                         if (v5 == 27) {
                             sub_141632450(v3, &local_48);
-                            v17 = (uint32_t)sub_1411c2960(v3, &local_48);
-                            if (v17 < 0) {
+                            v18 = (uint32_t)sub_1411c2960(v3, &local_48);
+                            if (v18 < 0) {
                                 a2 = local_48;
                                 continue;
                             }
-                            v18 = v17 + 1;
+                            v19 = v18 + 1;
                             do {
                                 sub_141632450(v3, &local_48);
-                                v18 = v18 - 1;
-                            } while (v18 != 0);
+                                v19 = v19 - 1;
+                            } while (v19 != 0);
                             a2 = local_48;
                             continue;
                         }
@@ -100,14 +101,14 @@ void sub_1411c2720(struct s_1411c2720_0 *a1, uint64_t a2)
                         sub_1411c2960(v3, &local_48);
                         local_48 = local_48 + 1;
                         sub_1411c2960(v3, &local_48);
-                    } else if ((v8 & 0xf) == 1) {
-                        sub_1411c2960(v3, &local_48);
                     } else {
-                        if ((int8_t)(v8 << 4) >> 4 != 2) {
-                            a2 = local_48;
-                            continue;
+                        if ((v8 & 0xf) != 1) {
+                            if ((int8_t)(v8 << 4) >> 4 != 2) {
+                                a2 = local_48;
+                                continue;
+                            }
+                            sub_1411c2960(v3, &local_48);
                         }
-                        sub_1411c2960(v3, &local_48);
                         sub_1411c2960(v3, &local_48);
                     }
                     a2 = local_48;

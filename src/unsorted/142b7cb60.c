@@ -2,30 +2,26 @@
 #include "imports.h"
 #include "unsorted/142b7cb60.h"
 
-float sub_142b7cb60(struct s_142b7cb60_0 *a1, void *a2, void *a3)
+void sub_142b7cb60(struct s_142b7cb60_0 *a1, void *a2, void *a3)
 {
     float v1;
-    uint128_t v2;
 
     *(uint32_u *)a2 = a1->f0x84_32;
     v1 = a1->f0x88_f32;
     *(float_u *)a3 = v1;
-    v2 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v1), (uint128_t)as_u32(v1), (uint128_t)*(uint32_u *)a2);
-    *(uint32_u *)a3 = v2;
-    return as_f64(v2);
+    *(uint32_u *)a3 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v1), (uint128_t)as_u32(v1), (uint128_t)*(uint32_u *)a2);
+    return;
 }
 
-float sub_142b7cba0(struct s_142b7cba0_0 *a1, void *a2, void *a3)
+void sub_142b7cba0(struct s_142b7cba0_0 *a1, void *a2, void *a3)
 {
     float v1;
-    uint128_t v2;
 
     *(uint32_u *)a2 = a1->f0x8c_32;
     v1 = a1->f0x90_f32;
     *(float_u *)a3 = v1;
-    v2 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v1), (uint128_t)as_u32(v1), (uint128_t)*(uint32_u *)a2);
-    *(uint32_u *)a3 = v2;
-    return as_f64(v2);
+    *(uint32_u *)a3 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v1), (uint128_t)as_u32(v1), (uint128_t)*(uint32_u *)a2);
+    return;
 }
 
 float sub_142b7cbe0(struct s_142b7cbe0_0 *a1, uint128_t a2, float a3)

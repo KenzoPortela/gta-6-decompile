@@ -3,23 +3,28 @@
 #include "unsorted/144358d60.h"
 #include "unsorted/140218100.h"
 
-void class_1465e3740::vf9()
+int32_t class_1465e3740::vf9()
 {
     uint32_t v1;
-    uint64_t v2;
+    uint64_t v2, v3, v4;
 
     v1 = this->f0xb8_32;
     if (v1 == 0) {
-        return;
+        return 1;
     }
     if (*(uint8_t *)(this->f0x78_64 + 62) != 0) {
-        return;
+        return 0;
     }
-    v2 = 0;
+    v2 = (uint64_t)v1 - 1;
+    v3 = 0;
     for (;;) {
-        if ((uint64_t)v1 - 1 == v2) break;
-        if (*(uint8_t *)(*(uint64_u *)(((char *)((void *)this)) + (v2 << 3) + 128) + 62) == 1) break;
-        v2 = v2 + 1;
+        if (v2 == v3) {
+            v4 = v1;
+            break;
+        }
+        v4 = v3 + 1;
+        if (*(uint8_t *)(*(uint64_u *)((void *)this + (v3 << 3) + 128) + 62) == 1) break;
+        v3 = v4;
     }
-    return;
+    return v4 >= v1;
 }

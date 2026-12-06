@@ -29,5 +29,5 @@ void sub_145ebdb90(struct s_145ebdb90_0 *a1)
     if (v3 != NULL) {
         VCALL(v3, 0)(v3, 1);
     }
-    sub_144d9c130(v2); return;
+    sub_144d9c130(v2, 104); return;
 }

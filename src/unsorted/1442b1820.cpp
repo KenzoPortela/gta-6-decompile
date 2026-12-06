@@ -23,7 +23,7 @@ void *class_1465d05a0::vf11(void *a2, struct s_14004dc20_0 *a3)
         if (v3 == NULL) {
             v2 = 0;
         } else {
-            v2 = *(uint32_u *)(((char *)(sub_144ef6450(v3->f0x15c_16))) + 4);
+            v2 = *(uint32_u *)(sub_144ef6450(v3->f0x15c_16) + 4);
         }
     }
     *(uint32_u *)a2 = v2;

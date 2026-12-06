@@ -10,7 +10,7 @@ uint128_t class_1466416c0::vf1()
     float v2, v3, v4, v6, v7, v8;
     uint32_t local_c;
 
-    if ((uint8_t)sub_14074eb80(((void *)(sub_144fce550())), &local_c) == 0) {
+    if ((uint8_t)sub_14074eb80(sub_144fce550(), &local_c) == 0) {
         v1 = 0;
     } else {
         v2 = as_f32(local_c);

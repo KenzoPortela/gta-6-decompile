@@ -8,10 +8,12 @@
 
 uint64_t sub_140ac2030(struct s_140ac2030_0 *a1)
 {
-    uint64_t v1;
+    void *v1;
+    uint64_t v2;
     uint32_t local_14;
 
-    v1 = sub_144de7c70(a1->f0x6e0_32);
-    sub_1406d36d0((void *)a1 + 1952, &local_14, a1->f0x890_64, v1);
+    v1 = (void *)a1 + 1952;
+    v2 = sub_144de7c70(a1->f0x6e0_32);
+    sub_1406d36d0(v1, &local_14, a1->f0x890_64, v2);
     return sub_140ac2080(local_14);
 }

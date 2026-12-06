@@ -12,9 +12,10 @@ struct s_1444ee4b0_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1444ee4b0_0) == 16, "");
 
+struct s_141bffd90_0;
 struct s_1444ee4b0_0;
 
-void sub_1444ee4b0(struct s_1444ee4b0_0 *a1);
+struct s_141bffd90_0 *sub_1444ee4b0(struct s_1444ee4b0_0 *a1);
 
 #ifdef __cplusplus
 }

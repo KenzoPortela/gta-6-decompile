@@ -113,7 +113,7 @@ extern v256_t g_147c821e0;
 extern uint8_t g_147c82216[];
 
 void sub_142e651f0(struct s_142e651f0_0 *a1);
-uint128_t sub_142e65270(void);
+void sub_142e65270(void);
 void sub_142e652a0(struct s_142e652a0_0 *a1);
 void sub_142e65630(struct s_142e65630_0 *a1);
 void sub_142e658b0(struct s_142e658b0_0 *a1);

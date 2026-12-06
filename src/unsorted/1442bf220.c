@@ -18,7 +18,7 @@
 void sub_1442bf220(struct s_1442bf220_0 *a1)
 {
     struct s_1442bf220_33 *v1;
-    uint64_t v2, v6, v12, v18, v29, v33, v36, v37;
+    uint64_t v2, v6, v12, v18, v29, v33, v36, v37, v40;
     uint32_t v3, v5, v7, v8, v11, v13, v15, v16, v17, v20, v21, v24, v25, v26, v27, v28, v30, v31, v32,
         v34, v35, v38, v39;
     void *v4, *v22, *v23;
@@ -197,10 +197,11 @@ void sub_1442bf220(struct s_1442bf220_0 *a1)
         *(uint64_u *)local_2e8 = 2;
         *(uint64_u *)&local_2e8[40] = 18;
         if (v15 != 0) {
+            v40 = (uint64_t)v15 << 4;
             if (v15 >= 19) {
                 *(uint32_u *)&local_2e8[40] = v15;
             }
-            memcpy(local_2b8, local_160, (uint64_t)v15 << 4);
+            memcpy(local_2b8, local_160, v40);
             *(uint32_u *)&local_2e8[44] = v15;
         }
     }

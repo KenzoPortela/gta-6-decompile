@@ -21,17 +21,17 @@
 void class_146336d60__vf6(uint64_t a1, struct s_1421154c0_1 *a2, struct s_1421154c0_2 *a3)
 {
     struct s_1421154c0_32 *v1;
-    uint64_t v2, v3, v4, v11, v14, v19;
+    uint64_t v2, v3, v4, v11, v14, v19, v20;
     struct s_1452f6e20_2 *v5;
     float v6;
     struct s_1421154c0_33 *v7;
-    uint32_t v8, v10, v15, v17, v22;
+    uint32_t v8, v10, v15, v17, v23;
     uint8_t v9;
     struct s_1421154c0_35 *v12;
     struct s_1421154c0_36 *v13;
     struct s_1421154c0_37 *v16;
     void *v18;
-    int32_t v20, v21;
+    int32_t v21, v22;
     uint32_t local_8c;
     uint8_t local_88[48];
 
@@ -85,36 +85,37 @@ void class_146336d60__vf6(uint64_t a1, struct s_1421154c0_1 *a2, struct s_142115
             v17 = v16->f0x1c_32;
             if (v17 == 0) goto L_b23;
             v18 = (void *)v16->f0x20_64;
-            v19 = 0;
+            v19 = (uint64_t)v17 << 3;
+            v20 = 0;
             for (;;) {
-                v13 = *(ptr_u *)*(uint64_u *)(v18 + v19);
+                v13 = *(ptr_u *)*(uint64_u *)(v18 + v20);
                 if (v13 == NULL) goto continue_b22;
-                if ((uint8_t)VCALL(v13, 22)(v13)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 22))(v13)   != 0) {
                     v14 = sub_140879e70(v13, v12->f0x4_32);
                     if ((uint16_t)v14 != 0xffff) break;
                 }
             continue_b22:
-                v19 = v19 + 8;
-                if ((uint64_t)v17 << 3 == v19) goto L_b23;
+                v20 = v20 + 8;
+                if (v19 == v20) goto L_b23;
             }
         L_b14:
             sub_142690870(v13, (uint32_t)v14, -1.0f, 0xffffffff00000000, 0, 0);
         }
     L_b23:
-        v20 = (uint32_t)v11 + 1;
-        v21 = *(uint32_u *)(v7->f0x10_64 + 28);
-        if (v20 >= v21) {
-            v11 = (uint32_t)v20;
+        v21 = (uint32_t)v11 + 1;
+        v22 = *(uint32_u *)(v7->f0x10_64 + 28);
+        if (v21 >= v22) {
+            v11 = (uint32_t)v21;
             continue;
         }
-        v11 = (uint32_t)v20;
+        v11 = (uint32_t)v21;
         while ((int32_t)(v11 - 1) > 30 || !((*(uint32_u *)((void *)v7 + ((uint64_t)((uint32_t)v11 >> 5) << 2) + 24) >> ((uint32_t)v11 & 0x1f)) & 1)) {
-            v22 = (uint32_t)v11 + 1;
-            if ((uint32_t)v21 == v22) {
-                v11 = (uint32_t)v21;
+            v23 = (uint32_t)v11 + 1;
+            if ((uint32_t)v22 == v23) {
+                v11 = (uint32_t)v22;
                 break;
             }
-            v11 = v22;
+            v11 = v23;
         }
     } while ((uint32_t)v11 != local_8c);
     return;

@@ -23,7 +23,7 @@ extern uint8_t g_149276e50;
 void sub_140c8f170(void);
 void sub_140c8f1a0(void);
 void sub_140c8f210(void);
-uint64_t sub_140c8f290(void);
+void sub_140c8f290(void);
 float sub_140c8f500(struct s_140c8f500_0 *a1);
 
 #ifdef __cplusplus

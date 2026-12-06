@@ -4,9 +4,9 @@
 #include "unsorted/140051d40.h"
 #include "unsorted/14501c6b0.h"
 
-void sub_1402a8130(struct s_1402a8130_0 *a1)
+int8_t sub_1402a8130(struct s_1402a8130_0 *a1)
 {
-    sub_1402a8140(a1->f0x30_8, a1->f0x9c_32); return;
+    return sub_1402a8140(a1->f0x30_8, a1->f0x9c_32);
 }
 
 int8_t sub_1402a8140(uint8_t a1, uint32_t a2)
@@ -14,11 +14,11 @@ int8_t sub_1402a8140(uint8_t a1, uint32_t a2)
     struct s_1402a8140_32 *v1;
     uint8_t v2;
 
-    if (__builtin_expect(!!(a1 != 3), 1)) {
+    if (a1 != 3) {
         return 1;
     }
     v1 = (struct s_1402a8140_32 *)sub_14501d0a0(a2);
-    if (__builtin_expect(!!(v1 == NULL || v1->f0x15c_32 == 0x1ffff), 0)) {
+    if (v1 == NULL || v1->f0x15c_32 == 0x1ffff) {
         v2 = 1;
     } else {
         v2 = 3;

@@ -30,12 +30,12 @@ int8_t class_14651ccc0::vf17(void *a2)
         *(uint8_t *)&local_28[8] = v3 == 0;
         if (v3 != 0) {
             v4 = *(ptr_u *)a2;
-            sub_1451f3770(((struct s_14002cd70_0 *)(this)), ((struct class_146622850 *)(VCALL(v4, 5)(v4))), (__clobbered_r8 & 0xffffffffffffff00) | 1);
+            sub_1451f3770(this, VCALL(v4, 5)(v4), (__clobbered_r8 & 0xffffffffffffff00) | 1);
         } else {
             *(ptr_u *)local_28 = (void *)&g_14a95de00;
-            sub_1400fd6e0(((struct s_1400716e0_0 *)(&g_14a95de00)));
+            sub_1400fd6e0(&g_14a95de00);
             v5 = *(ptr_u *)a2;
-            sub_1451f3770(((struct s_14002cd70_0 *)(this)), ((struct class_146622850 *)(VCALL(v5, 5)(v5))), (__clobbered_r8 & 0xffffffffffffff00) | 1);
+            sub_1451f3770(this, VCALL(v5, 5)(v5), (__clobbered_r8 & 0xffffffffffffff00) | 1);
             sub_14098cf70(local_28);
         }
         v2 = (struct s_141789ce0_33 *)this->f0x8_64;

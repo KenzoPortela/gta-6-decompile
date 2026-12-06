@@ -7,13 +7,16 @@
 int8_t sub_145eff210(struct s_145eff210_0 *a1, struct s_145eff210_1 *a2)
 {
     bool v1;
+    void *v2, *v3;
 
     v1 = *(uint64_u *)(a2->f0x0_64 + 16) == 0x7c0780b4e39d0f;
     if (v1) {
+        v2 = (void *)a1 + 24;
+        v3 = (void *)a2 + 20;
         a1->f0x10_32 = a2->f0x8_32;
         a1->f0x14_8 = 1;
         a1->f0x8_64 = a2->f0xc_64;
-        sub_1410ff7b0((void *)a2 + 20, (void *)a1 + 24);
+        sub_1410ff7b0(v3, v2);
         sub_1410ff7b0((void *)a2 + 36, (void *)a1 + 40);
     }
     return v1;

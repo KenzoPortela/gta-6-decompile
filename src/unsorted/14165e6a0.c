@@ -13,26 +13,28 @@ int32_t sub_14165e6a0(void *a1, uint8_t a2)
         v1 = a1 + 9;
         v2 = *(uint8_t *)v1;
         *(uint8_t *)v1 = v2 == 255 ? 1 : (v2 >= *(uint8_t *)(a1 + 8) ? 1 : (uint32_t)(uint8_t)(((rax & 0xffffffffffffff00) | v2) + 1));
-        return sub_14165e6d0(a1);
+        return sub_14165e6d0(a1, __noarg);
     }
     return 0;
 }
 
 int8_t sub_14165e6d0(void *a1)
 {
-    uint8_t v1, v2, v3, v4;
+    uint8_t v1, v2, v3, v5;
+    bool v4;
 
     if (*(uint8_t *)(a1 + 11) == 1) {
         v1 = *(uint8_t *)(a1 + 8);
         v2 = *(uint8_t *)(a1 + 9);
         v3 = v1 < 2;
+        v4 = v2 != 0;
         if (((v2 == 0) | v3) == 0) {
-            v4 = v2 % v1 == 0;
+            v5 = v2 % v1 == 0;
         } else {
-            v4 = v3 & (v2 != 0);
+            v5 = v3 & v4;
         }
     } else {
-        v4 = 0;
+        v5 = 0;
     }
-    return v4;
+    return v5;
 }

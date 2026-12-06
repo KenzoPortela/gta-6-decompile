@@ -30,9 +30,9 @@ int32_t class_146705a30::vf36(struct class_1462e6510 *a2)
         if (v1 != 2) {
             return 0;
         }
-        sub_1453588a0(((struct class_1463cda20 *)(this->f0x48_64)), &local_18);
+        sub_1453588a0(this->f0x48_64, &local_18);
         v2 = (struct s_1421472b0_33 *)local_18;
-        if ((uint8_t)sub_145228e20(((struct s_14023d040_32 *)(v2->f0x8_64)), v2->f0x48_32) != 0) {
+        if ((uint8_t)sub_145228e20(v2->f0x8_64, v2->f0x48_32) != 0) {
             v3 = (struct s_1421472b0_34 *)sub_144e68150(a2->f0x9c_32);
             if (v3 != NULL) {
                 if ((int32_t)v3->f0x4ac_32 > 1) {

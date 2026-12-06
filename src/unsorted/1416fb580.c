@@ -13,10 +13,10 @@ void sub_1416fb580(uint32_t a1)
 
 void sub_1416fb590(uint32_t a1)
 {
-    uint32_t v1, v2, v4, v6, v8, v10, v12, v13, v15, v16, v17, v19, v20, v23, v24, v25, v26, v27;
+    uint32_t v1, v2, v4, v6, v8, v10, v12, v13, v15, v16, v17, v18, v20, v21, v24, v26, v27, v28, v29;
     uint64_t v3, v7, v9;
-    void *v5, *v11, *v14, *v21;
-    uint128_t v18, v22;
+    void *v5, *v11, *v14, *v22, *v25;
+    uint128_t v19, v23;
     uint32_t local_44;
     uint8_t local_40[17];
     uint32_t local_24;
@@ -81,34 +81,36 @@ void sub_1416fb590(uint32_t a1)
         sub_142617e90(a1); return;
     }
     v14 = *(ptr_u *)&g_149165ab8;
-    v15 = ((a1 >> 16) ^ a1) * 0x85ebca6b;
-    v16 = ((v15 >> 13) ^ v15) * 0xc2b2ae35;
-    v17 = (v16 >> 16) ^ v16;
-    v18 = (uint8_t)v17 & 0x7f;
-    v19 = v17 >> 7;
+    v15 = v13 - 1;
+    v16 = ((a1 >> 16) ^ a1) * 0x85ebca6b;
+    v17 = ((v16 >> 13) ^ v16) * 0xc2b2ae35;
+    v18 = (v17 >> 16) ^ v17;
+    v19 = (uint8_t)v18 & 0x7f;
+    v20 = v18 >> 7;
     for (;;) {
-        v20 = v19 & (v13 - 1);
-        v21 = v14 + (uint64_t)v20 * 272;
-        v22 = *(uint128_t *)v21;
-        v23 = movemask8x16(v_eq8x16(v22, v_shuffle8x16(v18, v18, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v23 != 0) {
-            v24 = (uint16_t)v23;
+        v21 = v20 & v15;
+        v22 = v14 + (uint64_t)v21 * 272;
+        v23 = *(uint128_t *)v22;
+        v24 = movemask8x16(v_eq8x16(v23, v_shuffle8x16(v19, v19, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+        if (v24 != 0) {
+            v25 = v22 + 16;
+            v26 = (uint16_t)v24;
             do {
-                v25 = ctz32(v24);
-                if (*(uint32_u *)(v21 + 16 + (v25 << 4)) != a1) goto continue_1416fb782;
-                v26 = v25 | (v20 << 4);
-                if (v26 == -1) {
+                v27 = ctz32(v26);
+                if (*(uint32_u *)(v25 + (v27 << 4)) != a1) goto continue_1416fb782;
+                v28 = v27 | (v21 << 4);
+                if (v28 == -1) {
                     sub_142617e90(a1); return;
                 }
-                sub_140794e90(&g_149165ab0, v26);
+                sub_140794e90(&g_149165ab0, v28);
                 sub_142617e90(a1); return;
             continue_1416fb782:
-                v27 = (v24 - 1) & v24;
-                v24 = v27;
-            } while (v24 != 0);
+                v29 = (v26 - 1) & v26;
+                v26 = v29;
+            } while (v26 != 0);
         }
-        if (movemask8x16(v_select8x16(v22, v_neg8x16(v22), v22) & v_ne8x16(v22, 0)) != 0) break;
-        v19 = v20 + 1;
+        if (movemask8x16(v_select8x16(v23, v_neg8x16(v23), v23) & v_ne8x16(v23, 0)) != 0) break;
+        v20 = v21 + 1;
     }
     sub_142617e90(a1); return;
 }

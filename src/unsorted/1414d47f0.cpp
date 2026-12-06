@@ -8,7 +8,7 @@
 struct class_1461a0f90 *class_1461a0f90::ctor()
 {
     ((struct class_1461a2120 *)((struct class_1461a2120 *)this))->deleting_dtor();
-    this->vt = ((struct class_1461a0f90_vtbl *)((void *)&g_1461a0f90));
+    this->vt = (void *)&g_1461a0f90;
     this->f0x8_64 = (uint64_t)&g_1461a1190;
     this->f0x10_64 = (uint64_t)&g_1461a11a0;
     this->f0x18_64 = (uint64_t)&g_1461a11b0;

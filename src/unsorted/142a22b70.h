@@ -32,7 +32,7 @@ extern uint32_t g_146976fc8;
 int8_t class_14631cb10__vf3(uint64_t a1, void *a2);
 void *class_14631cb10__vf4(uint64_t a1, void *a2);
 void *sub_142a22c90(void);
-void sub_142a22ca0(struct s_142a22ca0_0 *a1, uint32_t a2);
+int32_t sub_142a22ca0(struct s_142a22ca0_0 *a1, uint32_t a2);
 void sub_142a22ed0(struct s_142a22ed0_0 *a1, uint32_t a2, void *a3);
 void sub_142a233e0(void *a1);
 

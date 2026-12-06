@@ -9,11 +9,13 @@
 void sub_142092da0(struct s_144ec2da0_0 *a1)
 {
     float v1;
+    bool v2;
     uint8_t local_30[8];
     uint128_t local_28;
 
     v1 = as_f32((uint32_t)sub_145048740(a1));
-    if (v1 != 0.0f) {
+    v2 = f32_unordered(v1, 0.0f);
+    if (f32_lessgreater(v1, 0.0f) || v2) {
         *(uint32_u *)local_30 = 0;
         sub_144ec2e30(local_30, 0.0f);
         local_28 = *(uint64_u *)local_30;

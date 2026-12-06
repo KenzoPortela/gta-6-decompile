@@ -4,17 +4,17 @@
 #include "unsorted/140095400.h"
 #include "unsorted/144dd1900.h"
 
-void sub_1451a29f0(struct s_1451a29f0_0 *a1)
+int32_t sub_1451a29f0(struct s_1451a29f0_0 *a1)
 {
     void *v1;
     struct s_1451a29f0_32 *v2;
-    uint64_t v3;
+    int64_t v3;
 
     v1 = *(ptr_u *)a1->f0x0_64;
     v2 = *(ptr_u *)v1;
     v3 = sub_1451a2a20(v2->f0x70_16, v2->f0x73_8, v1 + 8);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v3;
-    return;
+    return v3;
 }
 
 int32_t sub_1451a2a20(uint64_t a1, uint8_t a2, struct s_1451a2a20_2 *a3)

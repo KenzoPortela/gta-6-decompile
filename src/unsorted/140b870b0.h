@@ -20,7 +20,7 @@ struct class_1462e68f0;
 
 extern uint64_t g_14ab4e900;
 
-uint64_t sub_140b870b0(uint32_t a1);
+void sub_140b870b0(uint32_t a1);
 void sub_140b87220(struct s_140b87220_0 *a1);
 uint64_t sub_140b87230(struct s_140b87230_0 *a1, uint32_t a2);
 void sub_140b87250(uint64_t a1);

@@ -13,9 +13,9 @@
 
 void sub_1423be660(void *a1, struct s_1423be660_1 *a2)
 {
-    uint32_t v1, v4, v7, v8;
+    uint32_t v1, v4, v7, v9;
     struct s_1423be660_32 *v2;
-    uint64_t v3, v5, v9;
+    uint64_t v3, v5, v8, v10;
     void *v6;
     uint8_t local_50[32];
     uint64_t local_30;
@@ -36,17 +36,18 @@ void sub_1423be660(void *a1, struct s_1423be660_1 *a2)
             v6 = (void *)v2->f0x70_64;
         } else {
             v7 = (v4 > 1 ? v4 >> 1 : 1) + v4;
+            v8 = (uint64_t)v7 << 3;
             sub_144fc9930(local_50, 0);
-            v6 = (void *)sub_144d9c140(8, (uint64_t)v7 << 3);
+            v6 = (void *)sub_144d9c140(8, v8);
             sub_144fd9d80(*(uint64_u *)local_50);
-            v8 = v2->f0x6c_32;
-            if (v8 != 0) {
-                memcpy(v6, v2->f0x70_64, (uint64_t)v8 << 3);
-            }
-            v9 = v2->f0x70_64;
-            sub_144fc9930(local_50, 0);
+            v9 = v2->f0x6c_32;
             if (v9 != 0) {
-                sub_144d9c130(v9);
+                memcpy(v6, v2->f0x70_64, (uint64_t)v9 << 3);
+            }
+            v10 = v2->f0x70_64;
+            sub_144fc9930(local_50, 0);
+            if (v10 != 0) {
+                sub_144d9c130(v10);
             }
             sub_144fd9d80(*(uint64_u *)local_50);
             v2->f0x70_64 = (uint64_t)v6;

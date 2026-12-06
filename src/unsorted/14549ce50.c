@@ -5,9 +5,9 @@
 void *sub_14549ce50(uint32_t a1, void *a2, uint32_t a3, void *a4)
 {
     bool v1;
-    uint64_t v2, v3, v4, v9, v11, v15;
+    uint64_t v2, v3, v4, v9, v11, v16;
     uint32_t v5, v6, v7, v8;
-    void *v10, *v12, *v13, *v14;
+    void *v10, *v12, *v13, *v14, *v15;
 
     v1 = a4 == NULL;
     if (!v1) {
@@ -64,9 +64,10 @@ void *sub_14549ce50(uint32_t a1, void *a2, uint32_t a3, void *a4)
     if (v1) {
         return v13;
     }
-    v14 = v13 + 20;
-    for (v15 = 1; (uint64_t)v14 != (uint64_t)a2 + v2 * 20 && *(uint32_u *)v14 >> 6 == a1; v15 = (uint32_t)v15 + 1, v14 = (uint64_t)v13 + v15 * 20) {
+    v14 = a2 + v2 * 20;
+    v15 = v13 + 20;
+    for (v16 = 1; v15 != v14 && *(uint32_u *)v15 >> 6 == a1; v16 = (uint32_t)v16 + 1, v15 = (uint64_t)v13 + v16 * 20) {
     }
-    *(uint32_u *)a4 = v15;
+    *(uint32_u *)a4 = v16;
     return v13;
 }

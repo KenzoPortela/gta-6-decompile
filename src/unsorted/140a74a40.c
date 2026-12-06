@@ -11,6 +11,7 @@
 void sub_140a74a40(void)
 {
     uint64_t v1;
+    uint32_t v2;
 
     sub_1435bb0f0(&g_1497df330, 0, 1);
     sub_1435bb0f0(&g_1497df3b0, 1, 0);
@@ -25,6 +26,6 @@ void sub_140a74a40(void)
     *(ptr_u *)&g_14877e4a0 = (void *)sub_1435bb450;
     *(uint32_u *)&g_14877e4a8 = 0;
     *(uint16_u *)&g_14877e4ac = 4098;
-    *(uint32_u *)&g_14877e510 = *(uint32_u *)&g_14877e510 + 1;
+    v2 = atomic_add32((uint64_t)&g_14877e510, 1);
     sub_1450f6bb0(&g_14877e4a0); return;
 }

@@ -5,8 +5,8 @@
 struct s_141b67a00_0 *sub_141b67a00(struct s_141b67a00_0 *a1, uint32_t a2, uint64_t a3)
 {
     uint128_t xmm0;
-    uint64_t v1, v3, v4, v6;
-    void *v2, *v5, *v7;
+    uint64_t v1, v3, v4, v6, v7;
+    void *v2, *v5, *v8;
 
     v1 = (uint32_t)a3;
     v2 = (void *)a1 + ((uint64_t)((uint32_t)(a3 + 64) >> 6) << 3);
@@ -27,14 +27,15 @@ struct s_141b67a00_0 *sub_141b67a00(struct s_141b67a00_0 *a1, uint32_t a2, uint6
         a1->f0x30_64 = 0;
         return a1;
     }
-    v6 = 0;
+    v6 = (uint64_t)a2 << 4;
+    v7 = 0;
     do {
-        v7 = (void *)a1->f0x28_64;
-        if (v7 != NULL) {
-            *(uint128_u *)(v7 + v6) = v_eq32x4(xmm0, xmm0);
+        v8 = (void *)a1->f0x28_64;
+        if (v8 != NULL) {
+            *(uint128_u *)(v8 + v7) = v_eq32x4(xmm0, xmm0);
         }
-        v6 = v6 + 16;
-    } while ((uint64_t)a2 << 4 != v6);
+        v7 = v7 + 16;
+    } while (v6 != v7);
     a1->f0x30_64 = 0;
     return a1;
 }

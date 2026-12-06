@@ -41,5 +41,5 @@ int32_t sub_140e16620(void *a1, int32_t a2)
         return 0;
     }
     v1 = sub_144fd53c0();
-    return sub_144dc06d0(*(uint32_u *)(((char *)(a1)) + ((uint64_t)(uint32_t)a2 << 4) + 8), (uint32_t)v1);
+    return sub_144dc06d0(*(uint32_u *)(a1 + ((uint64_t)(uint32_t)a2 << 4) + 8), (uint32_t)v1);
 }

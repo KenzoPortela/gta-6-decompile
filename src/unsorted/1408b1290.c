@@ -56,7 +56,7 @@ void sub_1408b1290(struct s_1408b1290_0 *a1)
             a1->f0xc8_64 = v7;
             *(uint32_u *)&local_758[204] = 0;
             if (v6 != 0) {
-                sub_144d9c130(v6);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v6, 0);
             }
         } else {
             a1->f0xc8_32 = v4;

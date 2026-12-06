@@ -48,7 +48,7 @@ void sub_14124f280(void *a1, void *a2, int32_t a3, void *a4, uint64_t a5)
             v10 = v8->f0x8_8;
         }
         sub_1409438a0(v10);
-        v9 = (uint8_t)VCALL(a2, 3)(a2, 0x80f3c3e);
+        v9 = ((uint8_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2, 0x80f3c3e);
         v11 = sub_14077d830(v10);
         VCALL(a2, 3)(a2, 0xe6257238, (uint32_t)v11);
     }
@@ -61,7 +61,7 @@ void sub_14124f280(void *a1, void *a2, int32_t a3, void *a4, uint64_t a5)
             v14 = v13->f0x8_8;
         }
         sub_1409438a0(v14);
-        v9 = v9 | (uint8_t)VCALL(a2, 3)(a2, 0xdc68b735);
+        v9 = v9 | ((uint8_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2, 0xdc68b735);
         v15 = sub_14077d830(v14);
         VCALL(a2, 3)(a2, 0xa7f15f5d, (uint32_t)v15);
     }

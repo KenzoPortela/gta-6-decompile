@@ -14,8 +14,8 @@ int8_t class_1463248d0::vf15(struct s_140005a50_0 *a2, struct s_140005a50_0 *a3,
     uint8_t v56;
     uint8_t local_a8[64];
 
-    if ((uint8_t)this->vt->vf8(this, a2)   != 0) {
-        if ((uint8_t)this->vt->vf8(this, a3)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf8)(this, a2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf8)(this, a3)   != 0) {
             return 0;
         }
     }

@@ -23,8 +23,8 @@ _Static_assert(sizeof(struct s_143ef47f0_34) == 48, "");
 
 struct s_1447921c0_0;
 
-void sub_143ef47e0(struct s_1447921c0_0 *a1, uint32_t a2);
-void sub_143ef47f0(void *a1);
+int32_t sub_143ef47e0(struct s_1447921c0_0 *a1, uint32_t a2);
+int32_t sub_143ef47f0(void *a1);
 
 #ifdef __cplusplus
 }

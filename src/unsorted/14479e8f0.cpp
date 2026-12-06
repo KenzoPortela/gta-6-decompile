@@ -29,10 +29,10 @@ void class_146336eb0::vf9(struct s_1402529b0_3 *a2)
     struct s_14479e8f0_37 *v14;
     struct s_14479e8f0_38 *v15;
 
-    sub_1412cc0e0(((struct s_140003c30_33 *)(*(uint64_u *)&g_149e488a8)), a2);
-    sub_1412cc0e0(((struct s_140003c30_33 *)(*(uint64_u *)&g_149e48900)), a2);
-    sub_1412cc0e0(((struct s_140003c30_33 *)(*(uint64_u *)&g_149e48938)), a2);
-    sub_1412cc0e0(((struct s_140003c30_33 *)(*(uint64_u *)&g_149e48988)), a2);
+    sub_1412cc0e0(*(uint64_u *)&g_149e488a8, a2);
+    sub_1412cc0e0(*(uint64_u *)&g_149e48900, a2);
+    sub_1412cc0e0(*(uint64_u *)&g_149e48938, a2);
+    sub_1412cc0e0(*(uint64_u *)&g_149e48988, a2);
     v1 = (void *)a2->f0x28_64;
     v2 = v1 == NULL;
     if (v2) {
@@ -43,8 +43,8 @@ void class_146336eb0::vf9(struct s_1402529b0_3 *a2)
     v4 = this->f0x30_32;
     if (v4 != 0) {
         v5 = (void *)this->f0x28_64;
-        v6 = ((struct s_14479e8f0_32 *)(*(ptr_u *)(((char *)(v5)) + ((uint64_t)(v3 % v4) << 3))));
-        for (; v6 != NULL; v6 = ((struct s_14479e8f0_32 *)(v6->f0x18_64))) {
+        v6 = *(ptr_u *)(v5 + ((uint64_t)(v3 % v4) << 3));
+        for (; v6 != NULL; v6 = v6->f0x18_64) {
             if (v3 != v6->f0x0_32) continue;
             if (v2) {
                 v7 = 0;
@@ -52,16 +52,16 @@ void class_146336eb0::vf9(struct s_1402529b0_3 *a2)
                 v7 = *(uint32_u *)*(uint64_u *)v1;
             }
             v8 = (struct s_14479e8f0_33 *)a2->f0x20_64;
-            v9 = ((char *)(v5)) + ((uint64_t)(v7 % v4) << 3);
+            v9 = v5 + ((uint64_t)(v7 % v4) << 3);
             do {
-                v10 = ((struct s_140242ce0_33 *)(*(ptr_u *)v9));
-                v9 = ((char *)((void *)v10)) + 24;
+                v10 = *(ptr_u *)v9;
+                v9 = (void *)v10 + 24;
             } while (v7 != v10->f0x0_32);
-            sub_145ef43a0(v8->f0x13c_32, ((struct s_14053f6a0_1 *)(v8->f0x140_64)), v10->f0x10_32);
+            sub_145ef43a0(v8->f0x13c_32, v8->f0x140_64, v10->f0x10_32);
             break;
         }
     }
-    v11 = ((uint64_t)(sub_145105480(a2)));
+    v11 = sub_145105480(a2);
     if (this->f0x40_32 == *(uint32_u *)*(uint64_u *)v11) {
         this->f0x40_32 = 0;
     }

@@ -32,6 +32,6 @@ int8_t sub_143dd5860(void *a1, struct s_145292d40_0 *a2)
         v3 = 1;
         v4 = 209;
     }
-    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(v2, v3, __noarg, v4, local_28, local_20, v1);
+    sub_1402675a0(v2, v3, __noarg, v4, local_28, local_20, v1);
     return 0;
 }

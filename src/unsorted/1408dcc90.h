@@ -46,7 +46,7 @@ struct class_1466e2430;
 
 extern uint8_t g_14a9b1204;
 
-void sub_1408dcc90(struct s_1408dcc90_0 *a1, uint128_t a2, uint32_t a3);
+uint64_t sub_1408dcc90(struct s_1408dcc90_0 *a1, uint128_t a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

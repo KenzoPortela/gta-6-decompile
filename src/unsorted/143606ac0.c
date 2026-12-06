@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/143606ac0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140031d50.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/1400b28f0.h"
@@ -79,7 +78,7 @@ int32_t sub_143606ac0(struct s_14004dc20_0 *a1, struct s_143606ac0_1 *a2, void *
             v7 = v11 < 0x62ed4771 ? v10 : v7;
         } while ((int64_t)v6 > 0);
         v12 = (void *)v7->f0x8_64;
-        sub_14365e920(((uint8_t)VCALL(v12, 5)(v12, 0xf95606c1, v10, v6)   == 0 ? 0 : (uint64_t)v12) + 80, local_140, a2, 0);
+        sub_14365e920((((uint8_t (*)(FD_ANYARGS))VCALL(v12, 5))(v12, 0xf95606c1, v10, v6)   == 0 ? 0 : (uint64_t)v12) + 80, local_140, a2, 0);
         a2->f0x8_32 = (uint32_t)sub_1450e18b0(v1);
         sub_140323f10(&local_144, v1, v4, 0);
         a2->f0xc_32 = local_144;

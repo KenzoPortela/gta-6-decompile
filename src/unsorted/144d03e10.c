@@ -10,22 +10,23 @@
 #include "unsorted/1417f52e0.h"
 #include "unsorted/1445df7b0.h"
 
-void sub_144d03e10(uint64_t a1, struct s_144d03e10_1 *a2, struct s_144d03e10_2 *a3, struct s_1412c7770_0 *a4)
+uint64_t sub_144d03e10(uint64_t a1, struct s_144d03e10_1 *a2, struct s_144d03e10_2 *a3, struct s_1412c7770_0 *a4)
 {
-    struct s_144d03e10_33 *v1;
-    uint32_t v2;
+    uint64_t v1;
+    struct s_144d03e10_33 *v2;
+    uint32_t v3;
     uint8_t local_20[16];
 
     if ((a3->f0x0_32 & 0x1f) == 11) {
-        sub_1412c7770(a4, a3->f0x10_64 + 56); return;
+        return sub_1412c7770(a4, a3->f0x10_64 + 56);
     }
     sub_1417f52e0(local_20, 1004, *(uint64_u *)(a2->f0x10_64 + 536));
-    sub_1445df7b0(a2, local_20);
-    v1 = *(ptr_u *)&local_20[8];
-    v2 = v1->f0x18_32;
-    v1->f0x18_32 = v2 - 1;
-    if (v2 == 1) {
-        sub_140d0a190(v1, __noarg);
+    v1 = sub_1445df7b0(a2, local_20);
+    v2 = *(ptr_u *)&local_20[8];
+    v3 = v2->f0x18_32;
+    v2->f0x18_32 = v3 - 1;
+    if (v3 == 1) {
+        v1 = sub_140d0a190(v2, __noarg);
     }
-    return;
+    return v1;
 }

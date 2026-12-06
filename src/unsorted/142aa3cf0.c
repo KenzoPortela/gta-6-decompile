@@ -13,9 +13,9 @@ void sub_142aa3cf0(struct s_142aa3cf0_0 *a1, struct s_142aa3cf0_1 *a2, uint32_t 
 {
     uint16_t v1, v19, v22, v25;
     void *v2, *v8, *v11, *v14, *v15, *v24;
-    uint64_t v3, v4, v6, v9, v12, v13, v20, v21, v23, v26;
+    uint64_t v3, v4, v6, v9, v12, v13, v20, v21, v23, v26, v27;
     struct s_142aa3cf0_32 *v5, *v7;
-    uint32_t v10, v27, v28;
+    uint32_t v10, v28, v29;
     struct s_142aa3cf0_33 *v16;
     int32_t v17;
     uint8_t v18;
@@ -73,7 +73,8 @@ void sub_142aa3cf0(struct s_142aa3cf0_0 *a1, struct s_142aa3cf0_1 *a2, uint32_t 
                 v17 = v16->f0x8_32;
                 if (v17 < 0) goto continue_b30;
                 v18 = movemask64x2(v_eq64x2(v_zext32to64x2(v16->f0x0_64), v_zext32to64x2(a2->f0x0_64)));
-                if ((v18 & 1) == 0 || v18 >> 1 == 0 || (uint32_t)v17 != a2->f0x8_32) goto continue_b30;
+                if ((v18 & 1) == 0) goto continue_b30;
+                if (v18 >> 1 == 0 || (uint32_t)v17 != a2->f0x8_32) goto continue_b30;
                 v19 = v13 - 1;
                 a1->f0xa20_16 = v19;
                 *(uint64_u *)v15 = *(uint64_u *)(v14 + ((uint64_t)v19 << 3));
@@ -96,23 +97,24 @@ void sub_142aa3cf0(struct s_142aa3cf0_0 *a1, struct s_142aa3cf0_1 *a2, uint32_t 
                     v24 = (void *)a1->f0xa18_64;
                     v25 = a1->f0xa20_16;
                     if (v25 != 0) {
-                        v26 = 0;
+                        v26 = (uint64_t)v25 << 3;
+                        v27 = 0;
                         do {
-                            *(uint64_u *)(v23 + v26 + 8) = *(uint64_u *)(v24 + v26);
-                            v26 = v26 + 8;
-                        } while ((uint64_t)v25 << 3 != v26);
+                            *(uint64_u *)(v23 + v27 + 8) = *(uint64_u *)(v24 + v27);
+                            v27 = v27 + 8;
+                        } while (v26 != v27);
                         v24 = (void *)a1->f0xa18_64;
                     }
                     if (v24 == NULL) {
-                        v27 = v25;
+                        v28 = v25;
                     } else {
                         sub_144d9c130(v24);
-                        v27 = a1->f0xa20_16;
+                        v28 = a1->f0xa20_16;
                     }
-                    v28 = v27 + 1;
+                    v29 = v28 + 1;
                     a1->f0xa18_64 = v23;
-                    a1->f0xa20_16 = v28;
-                    v13 = v28;
+                    a1->f0xa20_16 = v29;
+                    v13 = v29;
                 }
             continue_b30:
                 v12 = v12 + 1;

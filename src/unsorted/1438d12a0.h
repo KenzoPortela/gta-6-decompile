@@ -36,10 +36,10 @@ extern uint64_t g_14908ff68;
 extern uint64_t g_14908ff70;
 
 void sub_1438d12a0(struct s_1438d12a0_0 *a1);
-uint64_t sub_1438d16b0(uint32_t a1);
-void sub_1438d18c0(void);
+void sub_1438d16b0(uint32_t a1);
+uint64_t sub_1438d18c0(void);
 void sub_1438d1920(void);
-void sub_1438d19c0(void);
+uint64_t sub_1438d19c0(void);
 
 #ifdef __cplusplus
 }

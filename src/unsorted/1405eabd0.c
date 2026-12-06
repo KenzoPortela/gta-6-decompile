@@ -8,7 +8,7 @@ uint64_t sub_1405eabd0(uint8_t a1)
     uint64_t v1;
 
     v1 = sub_140808b80();
-    if (__builtin_expect(!!((uint32_t)v1 != 0), 0)) {
+    if ((uint32_t)v1 != 0) {
         return   v1;
     }
     return ((uint64_t (*)(FD_ANYARGS))sub_1405eac00)(a1);

@@ -21,8 +21,7 @@ void sub_140005940(void)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)&g_14a95dde8;
-    *(uint32_u *)&g_14a95dde8 = v1 + 0x80000000;
+    v1 = atomic_add32((uint64_t)&g_14a95dde8, 0x80000000);
     if (v1 == 0) {
         return;
     }

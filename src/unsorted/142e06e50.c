@@ -21,7 +21,7 @@ void sub_142e06e50(struct s_142e06e50_0 *a1, struct s_142e06e50_1 *a2, void *a3,
     if (v1 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(v1, 1)(v1, 2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 2)   == 0) {
         return;
     }
     if (a4 == 0) {

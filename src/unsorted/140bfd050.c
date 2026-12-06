@@ -5,22 +5,24 @@
 #include "unsorted/140014c60.h"
 #include "unsorted/1431419e0.h"
 
-void sub_140bfd050(void *a1, float a2)
+uint64_t sub_140bfd050(void *a1, float a2)
 {
-    uint32_t v1;
+    uint64_t v1;
+    uint32_t v2;
     uint32_t local_34;
     uint8_t local_30[17];
 
     local_34 = as_u32(a2);
-    sub_140bfd0b0(a1 + 576, local_30, &local_34);
+    v1 = sub_140bfd0b0(a1 + 576, local_30, &local_34);
     if (*(uint8_t *)&local_30[16] == 1) {
-        v1 = *(uint32_u *)&local_30[12];
-        *(float_u *)((uint64_t)(v1 >> 4) * 80 + *(uint64_u *)local_30 + ((uint64_t)(v1 & 0xf) << 2) + 16) = a2;
+        v2 = *(uint32_u *)&local_30[12];
+        v1 = v2 & 0xf;
+        *(float_u *)((uint64_t)(v2 >> 4) * 80 + *(uint64_u *)local_30 + (v1 << 2) + 16) = a2;
     }
-    return;
+    return v1;
 }
 
-void sub_140bfd0b0(struct s_140bfd0b0_0 *a1, struct s_140bfd0b0_1 *a2, void *a3)
+uint64_t sub_140bfd0b0(struct s_140bfd0b0_0 *a1, struct s_140bfd0b0_1 *a2, void *a3)
 {
     uint32_t v1, v3, v4, v5, v6, v9, v12, v13, v14, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25,
         v26, v28, v29, v30;
@@ -71,7 +73,7 @@ void sub_140bfd0b0(struct s_140bfd0b0_0 *a1, struct s_140bfd0b0_1 *a2, void *a3)
                             a2->f0xc_32 = v18;
                             a2->f0x10_8 = 0;
                             a2->f0x0_64 = (uint64_t)v7;
-                            return;
+                            return (uint64_t)v7;
                         }
                         v21 = (v13 - 1) & v13;
                         if (v21 == 0) break;
@@ -111,11 +113,12 @@ void sub_140bfd0b0(struct s_140bfd0b0_0 *a1, struct s_140bfd0b0_1 *a2, void *a3)
             a2->f0x8_32 = v28;
             a2->f0xc_32 = v29;
             a2->f0x10_8 = 1;
+            v7 = (void *)(uint64_t)v28;
             break;
         }
         v24 = 0;
     continue_b21:
         sub_1431428e0(a1, v24 << 1);
     }
-    return;
+    return (uint64_t)v7;
 }

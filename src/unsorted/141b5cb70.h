@@ -23,7 +23,7 @@ struct s_1413b7a60_0;
 extern const uint8_t g_14667a138[];
 extern uint64_t g_149e49818;
 
-void *sub_141b5cb70(struct s_141b5cb70_0 *a1, void *a2, uint32_t a3, uint32_t a4, uint8_t a5, uint32_t a6);
+void sub_141b5cb70(struct s_141b5cb70_0 *a1, void *a2, uint32_t a3, uint32_t a4, uint8_t a5, uint32_t a6);
 
 #ifdef __cplusplus
 }

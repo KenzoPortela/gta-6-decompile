@@ -66,7 +66,7 @@
 #include "unsorted/145de0670.h"
 #include "unsorted/145de0720.h"
 
-void sub_145c6b740(void)
+uint64_t sub_145c6b740(void)
 {
     uint64_t v1, v2, v3;
 
@@ -327,5 +327,5 @@ void sub_145c6b740(void)
     *(uint64_u *)&g_14999a908 = 0xffffffff00000000;
     *(uint32_u *)&g_14999a918 = 0;
     *(uint32_u *)&g_14999a924 = 1000;
-    return;
+    return 0xffffffff00000000;
 }

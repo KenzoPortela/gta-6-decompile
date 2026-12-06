@@ -6,10 +6,10 @@ extern "C" {
 #define s_144ecc3e0_2 s_14005c400_32
 #define s_144ecc3e0_3 s_14005c400_32
 #define s_144ecc480_2 s_140006c10_32
-#define s_144e2ac90_0 s_140034e90_1
+#define s_144e2ac90_0 s_14001a000_35
 
 
-struct s_140034e90_1;
+struct s_14001a000_35;
 struct s_14005c400_32;
 struct s_14005c400_32;
 struct s_140006c10_32;

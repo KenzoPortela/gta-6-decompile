@@ -6,10 +6,10 @@
 #include "unsorted/144d9e2f0.h"
 #include "unsorted/145402560.h"
 
-void sub_1458f6080(struct s_1458f60b0_0 *a1, struct s_1458f6080_1 *a2)
+uint64_t sub_1458f6080(struct s_1458f60b0_0 *a1, struct s_1458f6080_1 *a2)
 {
     sub_1458f60b0(a1, a2->f0x8_64);
-    sub_145402560((void *)a1 + 1488); return;
+    return sub_145402560((void *)a1 + 1488);
 }
 
 void sub_1458f60b0(struct s_1458f60b0_0 *a1, struct s_144d9e2f0_0 *a2)

@@ -29,8 +29,7 @@ void sub_140035c50(void *a1, uint16_t a2, uint32_t a3, uint32_t a4)
     if (a2 <= 767) {
         v1 = a2;
         v2 = (uint64_t)a1 + (v1 << 1) + 7688;
-        v3 = *(uint16_u *)v2;
-        *(uint16_u *)v2 = v3 - 1;
+        v3 = atomic_add16(v2, 0xffff);
         if (v3 == 1) {
             sub_140035c80(a1 + (v1 << 3) + 1544, a3, a4); return;
         }
@@ -40,10 +39,10 @@ void sub_140035c50(void *a1, uint16_t a2, uint32_t a3, uint32_t a4)
 
 void sub_140035c80(struct s_140035c80_0 *a1, uint32_t a2, uint32_t a3)
 {
-    if (__builtin_expect(!!(!(a2 > 256)), 1)) {
-        a1->f0x4_16 = (a1->f0x4_32 & 0xffff8000) | a2;
-    } else {
+    if (a2 > 256) {
         a1->f0x4_16 = a1->f0x4_16 & 0x8000;
+    } else {
+        a1->f0x4_16 = (a1->f0x4_32 & 0xffff8000) | a2;
     }
     if (a3 != 0) {
         if (*(uint32_u *)(*(uint64_u *)&g_14a924088 + 5448) <= a3) {

@@ -20,7 +20,7 @@ extern uint64_t g_149e24bd8;
 int8_t sub_1444f9760(void);
 int32_t sub_1444f9770(struct s_1444f9770_0 *a1);
 void sub_1444fa290(void *a1, void *a2, uint64_t a3);
-void sub_1444fa790(uint32_t a1);
+uint64_t sub_1444fa790(uint32_t a1);
 
 #ifdef __cplusplus
 }

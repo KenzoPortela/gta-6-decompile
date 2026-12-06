@@ -114,7 +114,7 @@ void sub_1404a0060(struct s_1404a0060_0 *a1)
                                             *(uint32_u *)(v2 + ((uint64_t)v23 << 3)) = 0;
                                         }
                                     } else {
-                                        sub_143101dc0(&local_fc, *(uint64_u *)&local_e8[24]);
+                                        ((void (*)(FD_ANYARGS))sub_143101dc0)(&local_fc, *(uint64_u *)&local_e8[24], (uint8_t)a1->f0x40_32);
                                         a1->f0x150_32 = local_fc;
                                     }
                                 continue_b32:

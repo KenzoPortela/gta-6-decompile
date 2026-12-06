@@ -30,7 +30,10 @@ int32_t sub_143014d70(struct s_143014d70_0 *a1)
     v3 = *(ptr_u *)&g_14abb6918;
     v4 = v2 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((~v5 & v3->f0x30_32) != 0 || (v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
+    if ((~v5 & v3->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
         return 0;
     }
     v6 = (void *)v3->f0x0_64;

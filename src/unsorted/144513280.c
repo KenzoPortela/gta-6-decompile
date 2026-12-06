@@ -113,7 +113,7 @@ void sub_144513280(uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t 
             if (v11 != NULL) {
                 local_b8 = *(uint128_t *)(v20 + 112);
                 sub_144dc3790(&local_b8, local_a8);
-                if ((uint8_t)VCALL(v11, 22)(v11, local_a8, v19)   == 0) goto continue_b22;
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v11, 22))(v11, local_a8, v19)   == 0) goto continue_b22;
             }
             v21 = *(uint32_u *)(v20 + 156);
             if ((uint8_t)sub_144e238f0(v21) != 0) goto continue_b22;

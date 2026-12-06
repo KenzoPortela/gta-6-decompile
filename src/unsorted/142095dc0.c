@@ -9,11 +9,11 @@
 int32_t sub_142095dc0(struct s_142095dc0_0 *a1, void *a2, uint32_t a3, void *a4)
 {
     uint64_t rsi;
-    uint32_t v1, v11;
+    uint32_t v1, v12;
     uint128_t v2, v3, v4, v5, v6, v7, v8;
-    float v9;
-    struct s_142095dc0_32 *v10;
-    bool v12;
+    float v9, v10;
+    struct s_142095dc0_32 *v11;
+    bool v13;
     uint128_t local_78;
     uint128_t local_68;
     uint128_t local_58;
@@ -41,19 +41,20 @@ int32_t sub_142095dc0(struct s_142095dc0_0 *a1, void *a2, uint32_t a3, void *a4)
         return v1;
     }
     v8 = v_fsub32x4(v4, v3);
+    v9 = as_f32((uint32_t)(v_shuffle64x2(v8, v8, 1, 2) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff)));
     if (a1->f0x2c4_8 != 0) {
-        v9 = 4.0f;
+        v10 = 4.0f;
     } else {
-        v9 = 2.0f;
+        v10 = 2.0f;
     }
-    if (as_f32((uint32_t)(v_shuffle64x2(v8, v8, 1, 2) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff))) > v9) {
+    if (v9 > v10) {
         return v1;
     }
-    v10 = (struct s_142095dc0_32 *)sub_144dd7540(a3);
-    if (v10 != NULL) {
-        v11 = v10->f0x10_32;
-        v12 = v10->f0x898_64 != 0;
-        if ((v11 >> 21) & 1 || (((uint8_t)v11 >> 5) & v12) != 0) {
+    v11 = (struct s_142095dc0_32 *)sub_144dd7540(a3);
+    if (v11 != NULL) {
+        v12 = v11->f0x10_32;
+        v13 = v11->f0x898_64 != 0;
+        if ((v12 >> 21) & 1 || (((uint8_t)v12 >> 5) & v13) != 0) {
             return v1;
         }
     }

@@ -21,9 +21,8 @@ int32_t sub_145edb810(uint32_t a1)
             break;
         }
         v4 = ~((uint32_t)0xffffffff << ((uint8_t)a1 & 0x1f)) << (-(uint8_t)v3 & 0x1f);
-        v5 = *(uint32_u *)&g_149188be4;
+        v5 = atomic_cas32((uint64_t)&g_149188be4, (uint32_t)v1, v4 | (uint32_t)v1);
         v6 = (uint32_t)v1 == v5;
-        *(uint32_u *)&g_149188be4 = v6 ? v4 | (uint32_t)v1 : v5;
         if ((uint32_t)v1 == v5) {
             v2 = v4;
             break;

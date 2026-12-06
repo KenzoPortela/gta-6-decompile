@@ -1,11 +1,11 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140c300b0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 
 void *sub_140c300b0(uint32_t a1, struct s_140c300b0_1 *a2)
 {
-    int32_t v1;
+    uint32_t v1;
 
     v1 = a1 - 1;
     if (v1 >= 5) {

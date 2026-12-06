@@ -9,6 +9,6 @@ int8_t class_1465ea210::vf22()
     bool v2;
 
     v1 = *(ptr_u *)(this->f0x20_64 + 48);
-    v2 = (uint32_t)VCALL(v1, 4)(v1, this->f0x50_32)   != -1;
+    v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 4))(v1, this->f0x50_32)   != -1;
     return v2;
 }

@@ -48,6 +48,7 @@ struct s_1447b4a60_32 {
 _Static_assert(sizeof(struct s_1447b4a60_32) == 32, "");
 
 struct class_14659e650;
+struct class_14667e6e0;
 struct class_14667e750;
 struct s_14046d820_33;
 
@@ -59,7 +60,7 @@ extern uint8_t g_149e4f5a8[];
 extern uint32_t g_149e4f5b0;
 extern uint32_t g_149e4f5b8;
 
-void sub_1447b4980(uint64_t a1, uint64_t a2);
+struct class_14667e6e0 *sub_1447b4980(uint64_t a1, uint64_t a2);
 int32_t sub_1447b49c0(void);
 struct class_14659e650 *sub_1447b4a50(void);
 void sub_1447b4a60(uint64_t a1, struct s_1447b4a60_1 *a2);

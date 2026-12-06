@@ -17,7 +17,7 @@
 #include "unsorted/144fab520.h"
 #include "unsorted/144fc99c0.h"
 
-void sub_141c33ad0(void)
+uint64_t sub_141c33ad0(void)
 {
     uint32_t v1, v2, v3, v4, v7, v10;
     void *v5, *v9, *v13;
@@ -68,9 +68,8 @@ void sub_141c33ad0(void)
     *(uint64_u *)&local_48[8] = v12;
     *(uint128_u *)&local_48[16] = 0;
     *(uint64_u *)&local_48[29] = 0;
-    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1415e6800)(v14, 3, v12, (uint32_t)sub_144d9f3c0(62) >> 3, 1, local_48, 8, 255, 62)   != 0) {
-        sub_144d9dab0(&g_1478a99e0);
-        return;
+    if ((uint8_t)sub_1415e6800(v14, 3, v12, (uint32_t)sub_144d9f3c0(62) >> 3, 1, local_48, 8, 255, 62)   != 0) {
+        return sub_144d9dab0(&g_1478a99e0);
     }
     if (*(uint8_t *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5184) != 1) {
         v15 = *(ptr_u *)*(uint64_t __seg_gs *)0x58;
@@ -83,6 +82,5 @@ void sub_141c33ad0(void)
     if (v16 != -1) {
         __trap("bp");
     }
-    sub_144d9dab0(&g_1478a99e0);
-    return;
+    return sub_144d9dab0(&g_1478a99e0);
 }

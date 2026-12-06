@@ -45,7 +45,7 @@ void sub_143163040(struct class_1463cdd30 *a1, uint64_t a2, uint32_t a3, uint32_
     v3 = (void *)v2 + 2848;
     for (;;) {
         v4 = *(ptr_u *)v3;
-        if ((uint32_t)VCALL(v4, 1)(v4)   != 0) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4)   != 0) {
             v3 = (void *)v4 + 8;
         } else {
             break;

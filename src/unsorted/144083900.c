@@ -10,9 +10,9 @@
 void sub_144083900(struct s_144083900_0 *a1, void *a2, uint64_t a3)
 {
     uint8_t v1;
-    uint64_t v2, v6, v9, v11, v12;
-    void *v3, *v4, *v8;
-    struct s_144083900_33 *v5, *v7, *v10;
+    uint64_t v2, v6, v8, v10, v12, v14;
+    void *v3, *v4, *v9, *v13;
+    struct s_144083900_33 *v5, *v7, *v11;
     uint64_t local_48;
     uint64_t local_40;
 
@@ -35,12 +35,14 @@ void sub_144083900(struct s_144083900_0 *a1, void *a2, uint64_t a3)
     v5 = (struct s_144083900_33 *)a1->f0x10_64;
     v6 = VCALL(v5, 4)(v5);
     v7 = (struct s_144083900_33 *)a1->f0x10_64;
-    v8 = v3 + v6 * a3;
-    v9 = VCALL(v7, 4)(v7);
-    v10 = (struct s_144083900_33 *)a1->f0x10_64;
-    v11 = v9 * (a3 + 1);
-    memmove(v8, v3 + v11, VCALL(v10, 4)(v10)   * v2 - v11);
-    v12 = v2 - 1;
-    sub_1402945d0(a1, a2, v12, 0);
+    v8 = a3 + 1;
+    v9 = v3 + v6 * a3;
+    v10 = VCALL(v7, 4)(v7);
+    v11 = (struct s_144083900_33 *)a1->f0x10_64;
+    v12 = v10 * v8;
+    v13 = v3 + v12;
+    memmove(v9, v13, VCALL(v11, 4)(v11)   * v2 - v12);
+    v14 = v2 - 1;
+    sub_1402945d0(a1, a2, v14, 0);
     return;
 }

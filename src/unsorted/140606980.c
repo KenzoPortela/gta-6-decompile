@@ -14,7 +14,7 @@ void sub_140606980(struct s_140606980_0 *a1, struct s_140606980_1 *a2, uint128_t
     sub_140606a60((a1->f0xc0_32 >> 19) & 0x1f, &local_3c, &local_40, &local_44, &local_48);
     v1 = as_f32(local_3c);
     v2 = as_f32(local_40) - v1;
-    if (__builtin_expect(!!(!(v2 > 0.0f)), 0)) {
+    if (!(v2 > 0.0f)) {
         v3 = 1.0f;
     } else {
         v4 = (as_f32((uint32_t)a3) - v1) / v2;

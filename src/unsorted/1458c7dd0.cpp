@@ -11,8 +11,8 @@ struct class_146688fa0 *class_146688fa0::ctor(uint64_t a2)
     self->f0x8_64 = a2;
     self->f0x10_8 = self->f0x10_8 & 0xfc;
     self->f0x18_64 = 0;
-    self->vt = ((struct class_146688fa0_vtbl *)((void *)&g_146688fa0));
-    sub_140e4d650(((struct s_1404f8150_0 *)(((char *)((void *)self)) + 32)));
+    self->vt = (void *)&g_146688fa0;
+    sub_140e4d650((void *)self + 32);
     self->f0x60_32 = 0x1ffff;
     self->f0x70_64 = (uint64_t)&self->f0x78_64;
     self->f0x68_64 = 4;

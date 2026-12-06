@@ -7,5 +7,5 @@
 
 uint64_t class_1464ec1c0::vf4(struct class_1463cf220 *a2)
 {
-    return (__tailcall_value(uint64_t, (((struct class_1463cf220 *)(a2))->vf10(this->f0x8_32))));
+    return ((struct class_1463cf220 *)(a2))->vf10(this->f0x8_32);
 }

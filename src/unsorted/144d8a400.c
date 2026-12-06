@@ -3,7 +3,7 @@
 #include "unsorted/144d8a400.h"
 #include "unsorted/1400fded0.h"
 
-void sub_144d8a400(struct s_144d8a400_0 *a1, uint64_t a2, uint32_t a3)
+uint64_t sub_144d8a400(struct s_144d8a400_0 *a1, uint64_t a2, uint32_t a3)
 {
     void *v1;
 
@@ -14,5 +14,5 @@ void sub_144d8a400(struct s_144d8a400_0 *a1, uint64_t a2, uint32_t a3)
         a2 = (uint32_t)a2;
     }
     sub_1400fe170(a1, a2);
-    sub_1400fe1a0(a1, a3 + 2); return;
+    return sub_1400fe1a0(a1, a3 + 2);
 }

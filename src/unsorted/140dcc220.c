@@ -92,7 +92,7 @@ void sub_140dcc2d0(struct s_140dcc2d0_0 *a1, void *a2, void *a3, struct s_140dcc
     if ((int32_t)a1->f0x70_32 <= -1) {
         v3 = (void *)a1->f0x28_64;
         if (v3 == NULL) goto L_140dcc326;
-        if ((uint8_t)VCALL(v3, 8)(v3)   == 0) goto L_140dcc326;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 8))(v3)   == 0) goto L_140dcc326;
     }
     if (*(uint32_u *)(a5 + 8) != 0) {
         v4 = a1->f0x7a_16;

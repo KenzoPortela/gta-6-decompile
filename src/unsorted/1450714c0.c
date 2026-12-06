@@ -68,7 +68,7 @@ int32_t sub_1450714c0(struct s_1450714c0_0 *a1, void *a2, void *a3)
     *(uint64_u *)&local_1f8[396] = 0;
     *(uint128_t *)&local_1f8[416] = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
-        sub_1455db994();
+        sub_1455db994(0);
         v2 = *(uint64_u *)v1;
     }
     if (v2 == 0) {
@@ -130,12 +130,10 @@ int32_t sub_1450714c0(struct s_1450714c0_0 *a1, void *a2, void *a3)
 L_b19:
     v10 = *(ptr_u *)&local_1f8[72];
     if (v10 != NULL) {
-        v11 = v10->f0x8_32;
-        v10->f0x8_32 = v11 - 1;
+        v11 = atomic_add32((uint64_t)&v10->f0x8_32, 0xffffffff);
         if (v11 == 1) {
             VCALL(v10, 1)(v10);
-            v12 = v10->f0xc_32;
-            v10->f0xc_32 = v12 - 1;
+            v12 = atomic_add32((uint64_t)&v10->f0xc_32, 0xffffffff);
             if (v12 == 1) {
                 VCALL(v10, 2)(v10);
             }

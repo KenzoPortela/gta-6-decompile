@@ -12,7 +12,6 @@
 #include "unsorted/1400f9050.h"
 #include "unsorted/14016cf40.h"
 #include "unsorted/140180fe0.h"
-#include "unsorted/1404b2e80.h"
 #include "unsorted/1404e32c0.h"
 #include "unsorted/1404ecec0.h"
 #include "unsorted/14072e590.h"
@@ -82,7 +81,7 @@ void sub_144cd87c0(struct s_144f1f360_0 *a1, struct s_144cd87c0_1 *a2, uint32_t 
     return;
 }
 
-void sub_144cd8810(void *a1, struct s_144cd8810_1 *a2)
+void *sub_144cd8810(void *a1, struct s_144cd8810_1 *a2)
 {
     void *v1;
     uint128_t local_18;
@@ -90,7 +89,7 @@ void sub_144cd8810(void *a1, struct s_144cd8810_1 *a2)
     v1 = (void *)a2->f0x40_64;
     local_18 = *(uint128_t *)a1;
     sub_144cd8cd0(v1, &local_18);
-    return;
+    return v1;
 }
 
 void sub_144cd8840(struct s_145153cc0_0 *a1, struct s_144cd8840_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5)
@@ -120,7 +119,7 @@ __regs_t sub_144cd8890(struct s_144dc9cb0_0 *a1, struct s_144cd8890_1 *a2, uint3
 
     v1 = (struct s_1442824e0_0 *)a2->f0x40_64;
     if (v1 != NULL) {
-        rax = ((int8_t (*)(FD_ANYARGS))sub_144dc9ca0)(a1, a3, a5, &local_c,   &xmm0);
+        rax = sub_144dc9ca0(a1, a3, a5, &local_c,   &xmm0);
         if ((uint8_t)rax != 0) {
             return __tailcall(sub_1442824e0(v1, local_c));
         }
@@ -130,7 +129,7 @@ __regs_t sub_144cd8890(struct s_144dc9cb0_0 *a1, struct s_144cd8890_1 *a2, uint3
 
 uint64_t sub_144cd88d0(void *a1, struct s_144cd88d0_1 *a2)
 {
-    return ((uint64_t (*)(FD_ANYARGS))sub_1442824e0)(a2->f0x40_64, *(uint32_u *)a1);
+    return sub_1442824e0(a2->f0x40_64, *(uint32_u *)a1);
 }
 
 void sub_144cd88e0(struct s_144cd88e0_0 *a1, struct s_144cd88e0_1 *a2, uint32_t a3)
@@ -193,12 +192,12 @@ void sub_144cd89b0(struct s_144e62380_0 *a1, struct s_144cd89b0_1 *a2, uint32_t 
     return;
 }
 
-void sub_144cd89f0(void *a1, struct s_144cd89f0_1 *a2)
+int8_t sub_144cd89f0(void *a1, struct s_144cd89f0_1 *a2)
 {
     struct s_144cd8c60_0 *v1;
 
     v1 = (struct s_144cd8c60_0 *)a2->f0x40_64;
-    sub_144cd8c60(v1, *(uint8_t *)a1); return;
+    return sub_144cd8c60(v1, *(uint8_t *)a1);
 }
 
 void sub_144cd8a00(struct s_144cd8a00_0 *a1, struct s_144cd8a00_1 *a2, uint32_t a3)
@@ -228,12 +227,12 @@ void sub_144cd8a40(struct s_144e62380_0 *a1, struct s_144cd8a40_1 *a2, uint32_t 
     return;
 }
 
-void sub_144cd8a80(void *a1, struct s_144cd8a80_1 *a2)
+int8_t sub_144cd8a80(void *a1, struct s_144cd8a80_1 *a2)
 {
     struct s_144cd8c40_0 *v1;
 
     v1 = (struct s_144cd8c40_0 *)a2->f0x40_64;
-    sub_144cd8c40(v1, *(uint8_t *)a1); return;
+    return sub_144cd8c40(v1, *(uint8_t *)a1);
 }
 
 void sub_144cd8a90(struct s_144cd8a90_0 *a1, struct s_144cd8a90_1 *a2, uint32_t a3)
@@ -263,7 +262,7 @@ __regs_t sub_144cd8ad0(struct s_144781ee0_0 *a1, struct s_144cd8ad0_1 *a2, uint3
     if (v2 == NULL) {
         v3 = v1;
     } else {
-        v3 = ((int8_t (*)(FD_ANYARGS))sub_1408b8a30)(a1, a3, v1, &local_c,   &xmm0);
+        v3 = sub_1408b8a30(a1, a3, v1, &local_c,   &xmm0);
         if ((uint8_t)v3 != 0) {
             return __tailcall(sub_144cd8c30(v2, local_c));
         }
@@ -273,7 +272,7 @@ __regs_t sub_144cd8ad0(struct s_144781ee0_0 *a1, struct s_144cd8ad0_1 *a2, uint3
 
 uint64_t sub_144cd8b20(void *a1, struct s_144cd8b20_1 *a2)
 {
-    return ((uint64_t (*)(FD_ANYARGS))sub_144cd8c30)(a2->f0x40_64, *(uint32_u *)a1);
+    return sub_144cd8c30(a2->f0x40_64, *(uint32_u *)a1);
 }
 
 void sub_144cd8b30(struct s_144cd8b30_0 *a1, struct s_144cd8b30_1 *a2, uint32_t a3)
@@ -303,12 +302,12 @@ void sub_144cd8b80(struct s_144e62380_0 *a1, struct s_144cd8b80_1 *a2, uint32_t 
     return;
 }
 
-void sub_144cd8bc0(void *a1, struct s_144cd8bc0_1 *a2)
+int8_t sub_144cd8bc0(void *a1, struct s_144cd8bc0_1 *a2)
 {
     struct s_144cd8c10_0 *v1;
 
     v1 = (struct s_144cd8c10_0 *)a2->f0x40_64;
-    sub_144cd8c10(v1, *(uint8_t *)a1); return;
+    return sub_144cd8c10(v1, *(uint8_t *)a1);
 }
 
 void sub_144cd8bd0(struct s_144cd8bd0_0 *a1, struct s_144cd8bd0_1 *a2, uint32_t a3)
@@ -376,13 +375,10 @@ void sub_144cd8c80(struct s_144cd8c80_0 *a1, uint32_t a2)
     return;
 }
 
-uint128_t sub_144cd8cd0(void *a1, void *a2)
+void sub_144cd8cd0(void *a1, void *a2)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_t *)a2;
-    *(uint128_t *)(a1 + 112) = v1;
-    return v1;
+    *(uint128_t *)(a1 + 112) = *(uint128_t *)a2;
+    return;
 }
 
 void sub_144cd8ce0(struct s_144cd8ce0_0 *a1, uint32_t a2)

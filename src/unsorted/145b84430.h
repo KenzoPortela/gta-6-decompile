@@ -8,7 +8,7 @@ extern "C" {
 
 
 void sub_145b84430(void *a1, uint128_t a2, uint8_t a3, uint8_t a4, uint8_t a5);
-void sub_145b84460(void *a1, uint128_t a2, uint8_t a3, uint8_t a4, uint8_t a5, uint8_t a6);
+uint64_t sub_145b84460(void *a1, uint128_t a2, uint8_t a3, uint8_t a4, uint8_t a5, uint8_t a6);
 
 #ifdef __cplusplus
 }

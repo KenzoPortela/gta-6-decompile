@@ -7,11 +7,11 @@
 
 int8_t sub_145466170(struct s_145466170_0 *a1, void *a2)
 {
-    uint64_t v1, v14;
+    uint64_t v1, v11, v15;
     uint8_t v2;
-    uint128_t v3, v4, v5, v6, v7, v9, v11, v12, v13, v16, v17, v18, v19;
+    uint128_t v3, v4, v5, v6, v7, v9, v12, v13, v14, v17, v18, v19, v20;
     uint16_t v8;
-    void *v10, *v15;
+    void *v10, *v16;
     uint128_t local_28;
 
     sub_1454662d0(a1, &local_28);
@@ -35,22 +35,23 @@ int8_t sub_145466170(struct s_145466170_0 *a1, void *a2)
         }
         v9 = local_28;
         v10 = (void *)a1->f0x70_64;
-        v11 = v_fsub32x4(*(uint128_t *)a2, v9);
-        v12 = v_fmul32x4(v11, v11);
-        v13 = v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7));
-        v14 = 0;
+        v11 = (uint64_t)((uint32_t)((uint64_t)v8 * 9) << 4) - 144;
+        v12 = v_fsub32x4(*(uint128_t *)a2, v9);
+        v13 = v_fmul32x4(v12, v12);
+        v14 = v_fadd32x4(v_shuffle32x4(v13, v13, 0, 2, 4, 6), v_shuffle32x4(v13, v13, 1, 3, 5, 7));
+        v15 = 0;
         for (;;) {
-            v15 = v10 + v14;
-            if (*(uint8_t *)(v15 + 128) == 0 && (v16 = v_fsub32x4(*(uint128_t *)(v15 + 48), v9), v17 = v_fmul32x4(v16, v16), as_f32((uint32_t)v13) > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v17, v17, 0, 2, 4, 6), v_shuffle32x4(v17, v17, 1, 3, 5, 7))))) {
+            v16 = v10 + v15;
+            if (*(uint8_t *)(v16 + 128) == 0 && (v17 = v_fsub32x4(*(uint128_t *)(v16 + 48), v9), v18 = v_fmul32x4(v17, v17), as_f32((uint32_t)v14) > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v18, v18, 0, 2, 4, 6), v_shuffle32x4(v18, v18, 1, 3, 5, 7))))) {
                 return 0;
             }
-            v18 = v_fsub32x4(*(uint128_t *)(v15 + 32), v9);
-            v19 = v_fmul32x4(v18, v18);
-            if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v19, v19, 0, 2, 4, 6), v_shuffle32x4(v19, v19, 1, 3, 5, 7))) > as_f32((uint32_t)v13)) {
+            v19 = v_fsub32x4(*(uint128_t *)(v16 + 32), v9);
+            v20 = v_fmul32x4(v19, v19);
+            if (as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v20, v20, 0, 2, 4, 6), v_shuffle32x4(v20, v20, 1, 3, 5, 7))) > as_f32((uint32_t)v14)) {
                 return v2;
             }
-            if ((uint64_t)((uint32_t)((uint64_t)v8 * 9) << 4) - 144 != v14) {
-                v14 = v14 + 144;
+            if (v11 != v15) {
+                v15 = v15 + 144;
             } else {
                 break;
             }

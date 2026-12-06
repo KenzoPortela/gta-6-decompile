@@ -16,7 +16,7 @@ struct class_14666fd50 {
         struct __attribute__((packed)) { uint8_t _at_class_1465304f0_base[256]; struct class_1465304f0 class_1465304f0_base; };
     };
 #ifdef __cplusplus
-int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf28(); struct class_14666fd50 * ctor(struct s_1400016d0_33 *a2, uint8_t a3); struct class_14666fd50 * ctor_2(struct class_14666fd50 *a2); struct class_14666fd50 * deleting_dtor(uint32_t a2); struct class_14666fd50 * vf4(); void vf31(); void vf87();
+int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf28(); struct class_14666fd50 * ctor(struct s_1400016d0_33 *a2, uint8_t a3); struct class_14666fd50 * ctor_2(struct class_14666fd50 *a2); struct class_14666fd50 * deleting_dtor(uint32_t a2); struct class_14666fd50 * vf4(); uint64_t vf87(); void vf31();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14666fd50) == 2936, "");

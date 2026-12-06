@@ -40,9 +40,11 @@ int8_t sub_142f0dc20(); int8_t vf3();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463ab6c0) == 24, "");
 
+struct class_1463ab6c0;
+
 extern const uint8_t g_1463ab6c0[];
 
-void sub_141fe8de0(void);
+struct class_1463ab6c0 *sub_141fe8de0(void);
 
 #ifdef __cplusplus
 }

@@ -8,11 +8,11 @@
 
 void sub_1411fcdb0(struct s_1411fcdb0_0 *a1, struct s_1411fcdb0_1 *a2)
 {
-    void *v1, *v9;
+    void *v1, *v10;
     int32_t v2;
-    uint64_t v3, v8;
-    uint32_t v4, v6, v10;
-    struct s_1411fcdb0_32 *v5, *v7;
+    uint64_t v3, v4, v9;
+    uint32_t v5, v8, v11;
+    struct s_1411fcdb0_32 *v6, *v7;
 
     v1 = (void *)a1 + 80;
     v2 = a2->f0x40_32;
@@ -31,40 +31,41 @@ void sub_1411fcdb0(struct s_1411fcdb0_0 *a1, struct s_1411fcdb0_1 *a2)
     if (v1 != a2) {
         a1->f0x90_32 = v2;
         if (v2 != 0) {
-            v3 = 0;
+            v3 = (int64_t)v2 << 4;
+            v4 = 0;
             do {
-                *(uint128_t *)(v1 + v3) = *(uint128_t *)((void *)a2 + v3);
-                v3 = v3 + 16;
-            } while ((uint64_t)((int64_t)v2 << 4) != v3);
+                *(uint128_t *)(v1 + v4) = *(uint128_t *)((void *)a2 + v4);
+                v4 = v4 + 16;
+            } while (v3 != v4);
         }
     }
-    v4 = a1->f0x198c4_32;
-    if (v4 == 0) {
+    v5 = a1->f0x198c4_32;
+    if (v5 == 0) {
         return;
     }
-    v5 = (struct s_1411fcdb0_32 *)a1->f0x198c8_64;
-    v6 = v4;
-    v7 = v5;
+    v6 = (struct s_1411fcdb0_32 *)a1->f0x198c8_64;
+    v7 = v6;
+    v8 = v5;
     for (;;) {
-        if (v5->f0xc_32 == 0) {
-            v5 = (void *)v5 + 32;
+        if (v6->f0xc_32 == 0) {
+            v6 = (void *)v6 + 32;
         } else {
-            v8 = v5->f0x10_64;
-            if (v8 != 0) {
-                sub_140bfb010(v8);
-                v5->f0x10_64 = 0;
-                v6 = a1->f0x198c4_32;
+            v9 = v6->f0x10_64;
+            if (v9 != 0) {
+                sub_140bfb010(v9);
+                v6->f0x10_64 = 0;
+                v8 = a1->f0x198c4_32;
                 v7 = (struct s_1411fcdb0_32 *)a1->f0x198c8_64;
             }
-            v5->f0x0_32 = 0;
-            v9 = (void *)v5 + 32;
-            memmove(v5, v9, (void *)v7 + ((uint64_t)v6 << 5) - (uint64_t)v9);
-            v10 = a1->f0x198c4_32 - 1;
-            a1->f0x198c4_32 = v10;
-            v6 = v10;
+            v6->f0x0_32 = 0;
+            v10 = (void *)v6 + 32;
+            memmove(v6, v10, (void *)v7 + ((uint64_t)v8 << 5) - (uint64_t)v10);
+            v11 = a1->f0x198c4_32 - 1;
+            a1->f0x198c4_32 = v11;
+            v8 = v11;
             v7 = (struct s_1411fcdb0_32 *)a1->f0x198c8_64;
         }
-        if ((uint64_t)v5 == ((uint64_t)v6 << 5) + (uint64_t)v7) {
+        if ((uint64_t)v6 == ((uint64_t)v8 << 5) + (uint64_t)v7) {
             return;
         }
     }

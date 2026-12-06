@@ -5,7 +5,7 @@
 
 int8_t class_146629d10::vf11(uint32_t a2)
 {
-    uint64_t v1, v4, v5;
+    uint64_t v1, v4, v5, v6;
     uint32_t v2;
     void *v3;
 
@@ -18,15 +18,16 @@ int8_t class_146629d10::vf11(uint32_t a2)
         return 0;
     }
     v3 = *(ptr_u *)(g_149e2cc58 + v1);
-    v4 = 0;
+    v4 = (uint64_t)v2 << 2;
+    v5 = 0;
     do {
-        v5 = ((uint64_t)(sub_144dd9c90(this, *(uint32_u *)(((char *)(v3)) + v4))));
-        if (v5 != 0) {
-            if (*(uint64_u *)v5 != 0) {
+        v6 = ((uint64_t)(sub_144dd9c90(this, *(uint32_u *)(((char *)(v3)) + v5))));
+        if (v6 != 0) {
+            if (*(uint64_u *)v6 != 0) {
                 return 1;
             }
         }
-        v4 = v4 + 4;
-    } while ((uint64_t)v2 << 2 != v4);
+        v5 = v5 + 4;
+    } while (v4 != v5);
     return 0;
 }

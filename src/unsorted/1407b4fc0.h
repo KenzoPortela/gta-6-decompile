@@ -166,7 +166,7 @@ int32_t sub_1407b5790(void);
 int8_t sub_1407b57c0(void);
 int8_t sub_1407b57e0(void);
 float sub_1407b5800(int32_t a1);
-uint64_t sub_1407b5830(struct s_1407b5830_0 *a1, uint32_t a2, uint8_t a3);
+void sub_1407b5830(struct s_1407b5830_0 *a1, uint32_t a2, uint8_t a3);
 int32_t sub_1407b59e0(uint64_t a1);
 
 #ifdef __cplusplus

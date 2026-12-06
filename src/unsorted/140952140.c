@@ -22,8 +22,8 @@ void sub_140952140(struct s_140952140_0 *a1)
 
 void sub_140952170(struct s_140952170_0 *a1, void *a2)
 {
-    uint32_t v1, v2, v4, v8;
-    void *v3, *v5, *v6, *v9;
+    uint32_t v1, v2, v4, v8, v9;
+    void *v3, *v5, *v6, *v10;
     uint64_t v7;
 
     v1 = a1->f0x2d0_32;
@@ -52,11 +52,12 @@ void sub_140952170(struct s_140952170_0 *a1, void *a2)
         v8 = v1;
     }
     if ((uint32_t)v7 == v8) {
-        sub_145ed4c50((void *)a1 + 720, (v8 > 1 ? v8 >> 1 : 1) + v8);
+        v9 = (v8 > 1 ? v8 >> 1 : 1) + v8;
+        sub_145ed4c50((void *)a1 + 720, v9);
         v7 = a1->f0x2d4_32;
     }
-    v9 = (void *)a1->f0x2d8_64;
+    v10 = (void *)a1->f0x2d8_64;
     a1->f0x2d4_32 = v7 + 1;
-    *(ptr_u *)(v9 + ((uint64_t)(uint32_t)v7 << 3)) = a2;
+    *(ptr_u *)(v10 + ((uint64_t)(uint32_t)v7 << 3)) = a2;
     return;
 }

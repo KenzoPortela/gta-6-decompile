@@ -31,7 +31,7 @@ int32_t class_1466e2430__vf19(uint64_t a1, struct s_140ee24b0_1 *a2);
 int8_t sub_140ee24e0(struct s_140ee24e0_0 *a1);
 int8_t sub_140ee2530(struct s_140ee2530_0 *a1);
 int32_t sub_140ee25a0(struct s_140ee25a0_0 *a1);
-void sub_140ee2690(struct s_140ee2690_0 *a1);
+uint64_t sub_140ee2690(struct s_140ee2690_0 *a1);
 
 #ifdef __cplusplus
 }

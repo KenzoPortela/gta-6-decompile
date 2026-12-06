@@ -19,7 +19,7 @@ void sub_1408f4670(struct s_1408f4670_0 *a1, struct s_1408f4670_1 *a2, uint8_t a
     uint8_t local_c8[64];
 
     v1 = (void *)a1->f0x30_64;
-    if (__builtin_expect(!!(a3 != 0), 0)) {
+    if (a3 != 0) {
         v2 = *(v256_u *)(v1 + 160);
         *(v256_u *)&local_c8[32] = *(v256_u *)(v1 + 192);
         *(v256_u *)local_c8 = v2;
@@ -28,7 +28,7 @@ void sub_1408f4670(struct s_1408f4670_0 *a1, struct s_1408f4670_1 *a2, uint8_t a
         *(v256_u *)&local_108[32] = *(v256_u *)(v3 + 336);
         *(v256_u *)local_108 = v4;
     } else {
-        sub_14037fea0(v1 + 288, local_c8);
+        ((void (*)(FD_ANYARGS))sub_14037fea0)(v1 + 288, local_c8);
         sub_14535e340(a1->f0x20_64, local_108);
     }
     v5 = insert128((uint128_t)a2->f0x4_32, a2->f0x0_64, 64, 64);
@@ -77,10 +77,10 @@ void sub_1408f4670(struct s_1408f4670_0 *a1, struct s_1408f4670_1 *a2, uint8_t a
     return;
 }
 
-uint128_t sub_1408f4b20(struct s_1408f4b20_0 *a1, void *a2)
+void sub_1408f4b20(struct s_1408f4b20_0 *a1, void *a2)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
-        v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36;
+        v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35;
 
     v1 = *(uint128_t *)a1;
     v2 = *(uint128_t *)((void *)a1 + 16);
@@ -117,7 +117,6 @@ uint128_t sub_1408f4b20(struct s_1408f4b20_0 *a1, void *a2)
     v33 = v_fadd32x4(v_shuffle32x4(v32, v32, 0, 2, 4, 6), v_shuffle32x4(v32, v32, 1, 3, 5, 7));
     v34 = v_fadd32x4(v_shuffle32x4(v33, v33, 0, 2, 4, 6), v_shuffle32x4(v33, v33, 1, 3, 5, 7));
     v35 = rsqrtps(v34);
-    v36 = v_fmul32x4(v31, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v35, v35), v34), u128(0x3f0000003f000000, 0x3f0000003f000000)), v35, v35));
-    *(uint128_t *)a2 = v36;
-    return v36;
+    *(uint128_t *)a2 = v_fmul32x4(v31, v_fmuladd32x4(v_fmuladd32x4(u128(0xbf000000bf000000, 0xbf000000bf000000), v_fmul32x4(v_fmul32x4(v35, v35), v34), u128(0x3f0000003f000000, 0x3f0000003f000000)), v35, v35));
+    return;
 }

@@ -4,7 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/140260530.h"
-#define s_140ed5040_32 s_140ed5040_16
 #define s_140ed50d0_0 s_140005a50_0
 
 #define FD_SLOTS_class_1465b8bc0 FD_SLOTS_class_1465c0eb0
@@ -39,7 +38,7 @@ struct class_1465b8bc0;
 struct s_140ed5040_16;
 struct s_140005a50_0;
 
-uint128_t sub_140ed50d0(struct s_140ed50d0_0 *a1, void *a2, void *a3);
+void sub_140ed50d0(struct s_140ed50d0_0 *a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

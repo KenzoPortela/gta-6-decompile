@@ -89,12 +89,12 @@ extern uint64_t g_149eddd50;
 
 void sub_142becf40(struct s_142becf40_0 *a1, struct s_142becf40_1 *a2);
 void *sub_142bed0c0(uint64_t a1);
-void sub_142bed1b0(void *a1);
+uint64_t sub_142bed1b0(void *a1);
 void sub_142bed270(void *a1, uint32_t a2);
 void sub_142bed280(void *a1, uint32_t a2, struct s_1415315b0_1 *a3);
 void sub_142bed290(struct s_142bed290_0 *a1, uint32_t a2, struct s_1415315b0_1 *a3);
 void sub_142bed2b0(struct s_142bed2b0_0 *a1);
-void sub_142bed300(struct s_142bed300_0 *a1);
+uint64_t sub_142bed300(struct s_142bed300_0 *a1);
 int32_t sub_142bed360(struct s_142bed360_0 *a1);
 int8_t sub_142bed3b0(void *a1, uint16_t a2, uint32_t a3);
 void sub_142bed3e0(void *a1);

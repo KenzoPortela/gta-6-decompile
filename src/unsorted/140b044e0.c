@@ -531,15 +531,14 @@ void sub_140b044e0(struct class_146721410 *a1, struct s_140b044e0_1 *a2, struct 
                             v1 = (struct s_140b044e0_32 *)v1->f0x80_64;
                             if (v1 != NULL) {
                                 v353 = v1->f0x28_64;
+                                v355 = v355 + 1;
                                 if (v353 != 0) break;
-                                goto continue_140b06039;
+                                continue;
                             }
                         }
                         v356 = v315->f0x28_64;
                         v353 = v356 != 0 ? v356 : (uint64_t)&g_14abbe230;
                         break;
-                    continue_140b06039:
-                        v355 = v355 + 1;
                     }
                 }
             } else {

@@ -16,16 +16,17 @@ int32_t sub_144c00c30(uint64_t a1, uint32_t a2)
     if ((uint8_t)sub_144da3550(*(uint64_u *)&local_28[8]) == 0) {
         v1 = 0;
     } else {
-        v1 = sub_14315e460(((struct s_140014c20_0 *)(local_28)), a2);
+        v1 = sub_14315e460(local_28, a2);
     }
     return v1;
 }
 
-void sub_144c00c70(struct s_144c00c70_0 *a1)
+int32_t sub_144c00c70(struct s_144c00c70_0 *a1)
 {
     struct s_144c00c70_32 *v1;
-    uint64_t v2, v4, v5, v6;
+    uint64_t v2, v4, v5;
     struct s_144c00c70_33 *v3;
+    int64_t v6;
     uint64_t local_10;
 
     v1 = (struct s_144c00c70_32 *)a1->f0x0_64;
@@ -43,5 +44,5 @@ void sub_144c00c70(struct s_144c00c70_0 *a1)
     }
     v6 = sub_144c00c30(v3->f0x10_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v6;
-    return;
+    return v6;
 }

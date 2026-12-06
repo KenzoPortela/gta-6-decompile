@@ -8,9 +8,9 @@ int8_t class_14662d250::vf25()
 {
     uint64_t v1;
 
-    if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 5364))) == 0) {
-        if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 136))) == 0) {
-            v1 = sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 144)));
+    if (sub_144da31b0((void *)this + 5364) == 0) {
+        if (sub_144da31b0((void *)this + 136) == 0) {
+            v1 = sub_144da31b0((void *)this + 144);
             return v1 == 0;
         }
     }

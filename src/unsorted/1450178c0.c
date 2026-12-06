@@ -8,7 +8,7 @@
 #include "unsorted/140204cb0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1450178c0(void)
+void *sub_1450178c0(void)
 {
     struct s_1450178c0_33 *v1;
     uint32_t v2, v12;
@@ -20,7 +20,8 @@ void sub_1450178c0(void)
     struct s_1450178c0_36 *v9;
     struct s_1450178c0_43 *v10;
     v256_t v13;
-    uint64_t v14, v15, v16, v17, v21, v22, v28;
+    void *v14;
+    uint64_t v15, v16, v17, v21, v22, v28;
     struct s_1450178c0_44 *v24;
     struct s_1450178c0_45 *v27;
 
@@ -70,14 +71,14 @@ void sub_1450178c0(void)
             *(v256_t *)g_148fcf880 = or256(v13, *(v256_u *)g_148fcf880);
             *(v256_t *)&g_148fcf8a0 = or256(v13, *(v256_u *)&g_148fcf8a0);
             *(uint32_u *)&g_148fcf8c0 = *(uint32_u *)&g_148fcf8c0 | v12;
-            v14 = (uint64_t)&g_148fcf8c4;
+            v14 = (void *)&g_148fcf8c4;
         } else if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) != 0) {
             v15 = (uint64_t)(v11 + (uint32_t)v1->f0x1294_8) << 2;
             v16 = v15 + (uint64_t)g_148fcf880;
             *(uint32_u *)v16 = *(uint32_u *)v16 | v12;
             v17 = v15 + (uint64_t)g_148fcf898;
             *(uint32_u *)v17 = *(uint32_u *)v17 | v12;
-            v14 = v15 + (uint64_t)&g_148fcf8b0;
+            v14 = (void *)&g_148fcf8b0 + v15;
         } else {
             sub_1455db994();
             v18 = v1->f0x1294_8;
@@ -118,10 +119,10 @@ void sub_1450178c0(void)
             } else {
                 v29 = v1->f0x1294_8;
             }
-            v14 = ((uint64_t)(v29 + (uint32_t)v1->f0x1110_8) << 2) + (uint64_t)&g_148fcf8b0;
+            v14 = (void *)&g_148fcf8b0 + ((uint64_t)(v29 + (uint32_t)v1->f0x1110_8) << 2);
         }
         *(uint32_u *)v14 = *(uint32_u *)v14 | v12;
         v2 = v2 + 1;
     } while (v2 != 13);
-    return;
+    return v14;
 }

@@ -6,7 +6,7 @@
 #include "unsorted/141a763a0.h"
 #include "unsorted/141af5b20.h"
 
-void sub_144355080(void)
+struct class_14669b8d0 *sub_144355080(void)
 {
     struct class_14669b8d0 *v1;
 
@@ -15,5 +15,5 @@ void sub_144355080(void)
         v1->vt = (void *)&g_14669b8d0;
         sub_141623d50((void *)v1 + 16, 0);
     }
-    return;
+    return v1;
 }

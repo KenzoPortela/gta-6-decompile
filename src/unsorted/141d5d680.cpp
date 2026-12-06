@@ -6,12 +6,12 @@
 #include "unsorted/1408dd4d0.h"
 #include "unsorted/145aadf30.h"
 
-float class_146377900::sub_141d5d680()
+float class_146377900::sub_141d5d680(uint64_t x1)
 {
     float v1, v2, v3, v4, v5, v6;
     uint32_t v7;
 
-    sub_145aadf30(((struct s_142d9f110_0 *)(this)));
+    sub_145aadf30(this);
     *(uint32_u *)&g_146dd88fc = 0x3f800000;
     v1 = *(float_u *)&g_146dd88f0;
     v2 = *(float_u *)&g_146dd88f4;

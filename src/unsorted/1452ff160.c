@@ -76,11 +76,8 @@ uint64_t sub_1452ff160(struct class_1465e2ae0 *a1, int32_t a2, uint32_t a3, void
     return v2 * 5;
 }
 
-uint64_t sub_1452ff2b0(void *a1, void *a2, int32_t a3)
+void sub_1452ff2b0(void *a1, void *a2, int32_t a3)
 {
-    uint64_t v1;
-
-    v1 = a3;
-    *(uint128_t *)a2 = *(uint128_u *)(a1 + v1 * 20 + 56);
-    return v1 * 5;
+    *(uint128_t *)a2 = *(uint128_u *)(a1 + (int64_t)a3 * 20 + 56);
+    return;
 }

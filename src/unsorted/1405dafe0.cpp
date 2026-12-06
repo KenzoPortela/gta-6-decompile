@@ -40,22 +40,22 @@ void class_1461dd1f0::vf19()
                     v13 = v11 + 1;
                     v14 = this->f0x28_64 + v12;
                     *(uint128_u *)(v14 - 16) = *(uint128_u *)v14;
+                    v12 = v12 + 16;
                     v15 = (uint32_t)this->f0x30_16 - 1;
                     if (v15 <= v13) {
                         v5 = v15;
                         break;
                     }
                     v11 = v13;
-                    v12 = v12 + 16;
                 }
             } else {
                 v5 = v10;
             }
             this->f0x30_16 = v5;
         }
+        v4 = (uint32_t)v4 - 1;
         if (v3 < 2) break;
         v3 = v6;
-        v4 = (uint32_t)v4 - 1;
     }
     return;
 }

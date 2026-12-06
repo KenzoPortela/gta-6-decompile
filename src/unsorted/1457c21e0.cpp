@@ -6,5 +6,5 @@
 
 uint64_t class_14666a240::vf132(uint32_t a2)
 {
-    return sub_14546c910(((struct s_1401774e0_36 *)(this)), a2);
+    return sub_14546c910(this, a2);
 }

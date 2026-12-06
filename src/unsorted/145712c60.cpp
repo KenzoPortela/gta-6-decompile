@@ -22,8 +22,8 @@ void class_1461dd290::sub_145712c60(float a2)
         v2 = *(uint32_u *)(g_1461e0148 + ((uint64_t)v1 << 2));
     }
     *(uint128_t *)local_38 = 0;
-    sub_1405dc890(v2, ((char *)((void *)this)) + 24, ((struct s_1400095e0_32 *)(local_38)), 1);
-    sub_1407b0760(((struct s_1404cd4d0_32 *)(local_38)));
+    sub_1405dc890(v2, (void *)this + 24, local_38, 1);
+    sub_1407b0760(local_38);
     v3 = *(uint64_u *)&local_38[8];
     if (v3 != 0) {
         sub_144d9c130(v3);

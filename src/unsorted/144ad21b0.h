@@ -43,8 +43,8 @@ struct s_14013e810_0;
 
 void sub_144ad2310(uint128_t a1, void *a2, struct s_144eb9160_0 *a3, struct s_144ad2330_0 *a4);
 void sub_144ad2330(struct s_144ad2330_0 *a1, void *a2, struct s_144eb9160_0 *a3, float a4);
-uint128_t sub_144ad2460(struct s_144ad2460_0 *a1, void *a2, void *a3, void *a4);
-void sub_144ad24e0(struct class_1466d2110 *a1, void *a2, struct s_144eb9160_0 *a3);
+void sub_144ad2460(struct s_144ad2460_0 *a1, void *a2, void *a3, void *a4);
+uint64_t sub_144ad24e0(struct class_1466d2110 *a1, void *a2, struct s_144eb9160_0 *a3);
 
 #ifdef __cplusplus
 }

@@ -5,12 +5,13 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_145973e60_0 s_140bdbaf0_0
 #define s_145973e60_32 s_140bdbaf0_32
-#define s_145973e60_34 s_140bdbaf0_34
+#define s_145973e60_16 s_140bdbaf0_34
 #define s_145973e60_33 s_140bdbaf0_35
 #define s_145973f70_2 s_140bdbfb0_2
 #define s_145973f70_3 s_140bdbfb0_2
 #define s_145973f10_0 s_1411d0b20_0
 #define s_145973f10_32 s_1411d0b20_32
+#define s_145973e60_34 s_140d3d2f0_34
 
 struct s_145973f70_0 {
     uint8_t _pad_0x0[16];

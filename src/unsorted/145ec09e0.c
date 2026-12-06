@@ -7,15 +7,16 @@
 
 void sub_145ec09e0(void *a1, uint64_t a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
     uint64_t local_20;
 
     if (*(uint64_u *)a1 == 0) {
+        v1 = (a2 << 3) + (a2 << 5);
         sub_144fc9930(&local_20, 0);
-        v1 = sub_144d9c140(8, (a2 << 3) + (a2 << 5));
+        v2 = sub_144d9c140(8, v1);
         sub_144fd9d80(local_20);
-        *(uint64_u *)a1 = v1;
-        if (v1 == 0) {
+        *(uint64_u *)a1 = v2;
+        if (v2 == 0) {
             __trap("bp");
         }
     }

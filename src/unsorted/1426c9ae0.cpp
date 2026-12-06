@@ -20,7 +20,7 @@ int32_t class_14627cb20::vf86(struct s_1400016d0_33 *a2)
     if ((this->f0x20_8 & 4) != 0) {
         return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);
     }
-    v1 = ((uint64_t)(sub_145245810(((struct class_14626b050 *)(this)))));
+    v1 = sub_145245810(this);
     if (v1 == 0) {
         return ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);
     }

@@ -18,7 +18,7 @@ int32_t sub_141ddac00(void *a1, void *a2, struct s_141ddac00_2 *a3)
     uint64_t v3, v4, v6, v7, v8;
     int32_t v5;
     uint16_t v9;
-    uint32_t v10;
+    uint32_t v10, v12;
     bool v11;
     uint32_t local_38;
     uint32_t local_30;
@@ -66,11 +66,11 @@ int32_t sub_141ddac00(void *a1, void *a2, struct s_141ddac00_2 *a3)
     }
 L_b13:
     a3->f0x4_32 = 0xffffffff;
-    v10 = a3->f0x0_32;
+    v10 = atomic_cas32((uint64_t)a3, 1, 2);
     v11 = v10 == 1;
-    a3->f0x0_32 = v11 ? 2 : v10;
+    v12 = v11 ? 1 : (uint64_t)v10;
     if (v10 != 1) {
-        local_28 = v11 ? 1 : (uint64_t)v10;
+        local_28 = v12;
         local_30 = 3;
         local_38 = 0x2ac1ef23;
         v6 = (uint64_t)&g_146dd5b58;

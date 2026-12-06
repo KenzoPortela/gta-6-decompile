@@ -79,7 +79,7 @@ int32_t sub_1401154a0(struct s_140115800_0 *a1, struct s_140115720_0 *a2, void *
     }
     if (!v10) {
         sub_140115780(v9);
-        sub_144d9c130(v9);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v9, 40);
     }
     if (v14) {
         sub_144ec6670();
@@ -159,7 +159,7 @@ void sub_140115780(struct s_140115780_0 *a1)
         do {
             v4 = *(uint64_u *)(a1->f0x8_64 + (v2 << 3));
             if (v4 != 0) {
-                sub_144d9c130(v4);
+                ((void (*)(FD_ANYARGS))sub_144d9c130)(v4, 1);
                 v3 = a1->f0x10_16;
             }
             v2 = v2 + 1;
@@ -168,7 +168,7 @@ void sub_140115780(struct s_140115780_0 *a1)
     v5 = (struct s_144ed3780_0 *)a1->f0x0_64;
     if (v5 != NULL) {
         sub_144ed3780(v5);
-        sub_144d9c130(v5);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 104);
     }
     if (a1->f0x12_16 != 0) {
         v6 = a1->f0x8_64;

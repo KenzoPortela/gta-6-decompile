@@ -13,7 +13,7 @@ int32_t sub_142fcbb70(struct s_142fcbb70_0 *a1)
         if ((int32_t)v1 < 0) break;
         v2 = *(ptr_u *)((void *)a1 + ((uint64_t)((uint32_t)v1 & 0x7fffffff) << 3) + 8904);
         if (v2 == NULL) break;
-        if ((uint8_t)VCALL(v2, 9)(v2, a1->f0x10_8 & 1, 0)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 9))(v2, a1->f0x10_8 & 1, 0)   != 0) {
             v1 = v1 - 1;
         } else {
             break;

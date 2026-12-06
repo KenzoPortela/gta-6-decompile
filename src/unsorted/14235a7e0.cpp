@@ -4,17 +4,21 @@
 #include "unsorted/1416f6fa0.h"
 #include "unsorted/14235a5d0.h"
 
-void class_146687940::vf0(void *a2)
+int8_t class_146687940::vf0(void *a2)
 {
+    uint64_t rax;
     uint32_t v1;
+    uint64_t v2;
     uint32_t local_20;
     uint32_t local_1c;
 
     sub_1416f6fa0(&local_1c);
     v1 = *(uint32_u *)a2;
-    if (local_1c != v1) {
+    if (local_1c == v1) {
+        v2 = (rax & 0xffffffffffffff00) | 1;
+    } else {
         local_20 = v1;
-        ((struct class_146687850 *)((struct class_146687850 *)__noarg))->vf0(&local_20);
+        v2 = ((struct class_146687850 *)((struct class_146687850 *)__noarg))->vf0(&local_20);
     }
-    return;
+    return v2;
 }

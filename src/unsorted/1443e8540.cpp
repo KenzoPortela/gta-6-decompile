@@ -20,7 +20,7 @@ uint64_t class_14661f990::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = (struct s_1443e8540_33 *)sub_144ef65c0(((struct class_1463e5de0 *)(v1->f0x20_64)), v1->f0x9c_32, this->f0x38_32, 1, 0);
+    v2 = (struct s_1443e8540_33 *)sub_144ef65c0(v1->f0x20_64, v1->f0x9c_32, this->f0x38_32, 1, 0);
     if (v2 == NULL) {
         return 0;
     }

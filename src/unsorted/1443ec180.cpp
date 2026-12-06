@@ -49,7 +49,7 @@ int8_t class_14661e190::vf4(struct s_14004dc20_0 *a2)
     if ((uint8_t)sub_14073e970(v6) == 0) {
         return 0;
     }
-    v7 = ((uint64_t)(sub_143622e20(v6)));
+    v7 = sub_143622e20(v6);
     if (v7 == 0) {
         return 0;
     }

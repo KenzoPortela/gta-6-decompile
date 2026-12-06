@@ -40,7 +40,7 @@ extern uint8_t g_14a01b070[];
 extern uint8_t g_14a01b088[];
 extern uint8_t g_14a01b09c[];
 
-uint64_t sub_140fc4c00(struct class_1466abff0 *a1);
+void sub_140fc4c00(struct class_1466abff0 *a1);
 int32_t sub_140fc4d30(struct s_140fc4d30_0 *a1, uint32_t a2);
 int32_t sub_140fc4d70(uint32_t a1, void *a2);
 int8_t sub_140fc4df0(struct s_1451d0260_0 *a1, void *a2);

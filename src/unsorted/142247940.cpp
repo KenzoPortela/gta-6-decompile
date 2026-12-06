@@ -155,7 +155,7 @@
 #include "unsorted/145c96540.h"
 #include "unsorted/145c965a0.h"
 
-void sub_142247940(void)
+uint64_t sub_142247940(void)
 {
     uint64_t v1, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22,
         v23;
@@ -445,7 +445,7 @@ void sub_142247940(void)
     if ((*(uint64_u *)&g_147455058 | *(uint64_u *)&g_147455048) == 0) {
         v3 = *(uint32_u *)&g_147455040;
     } else {
-        v3 = (uint32_t)((fn_t)*(uint64_u *)&g_147455060)(&g_147455048);
+        v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_147455060))(&g_147455048);
     }
     *(uint8_t *)&g_147455068 = (uint8_t)sub_1409d3e70(v3 + v2, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     atexit(sub_1422492d0);
@@ -660,5 +660,5 @@ void sub_142247940(void)
     *(ptr_u *)&g_14abce390 = (void *)&g_147455620;
     *(ptr_u *)&g_147455618 = (void *)&g_147455600;
     sub_1414f55e0(&g_147455630);
-    return;
+    return (uint64_t)&g_147455610;
 }

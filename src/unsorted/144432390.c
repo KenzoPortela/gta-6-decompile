@@ -3,8 +3,8 @@
 #include "unsorted/144432390.h"
 #include "unsorted/1402ac110.h"
 #include "unsorted/140989c90.h"
-#include "unsorted/141db3190.h"
 #include "unsorted/142680800.h"
+#include "unsorted/1439ebae0.h"
 #include "unsorted/144d9a260.h"
 
 void sub_144432390(struct s_144432390_0 *a1)
@@ -24,7 +24,7 @@ void sub_144432390(struct s_144432390_0 *a1)
     v4 = *(ptr_u *)&g_149dd71b0;
     if (v4 != NULL) {
         sub_1426991a0(v4);
-        sub_144d9c130(v4);
+        sub_144d9c130(v4, 32);
     }
     *(uint64_u *)&g_149dd71b0 = 0;
     a1->f0x64_32 = 0;

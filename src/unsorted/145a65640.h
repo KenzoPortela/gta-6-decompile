@@ -32,7 +32,7 @@ extern const v256_t g_146181c20;
 extern const uint8_t g_1466788e0[];
 extern uint64_t g_149e461c8;
 
-void sub_145a65640(struct s_145a65650_0 *a1, struct s_145a65650_1 *a2);
+uint64_t sub_145a65640(struct s_145a65650_0 *a1, struct s_145a65650_1 *a2);
 struct class_1466788e0 *sub_145a65650(struct s_145a65650_0 *a1, struct s_145a65650_1 *a2);
 void sub_145a65820(void *a1, struct s_1459617f0_1 *a2);
 uint64_t sub_145a65830(struct s_144edefa0_0 *a1);

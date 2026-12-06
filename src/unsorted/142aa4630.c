@@ -23,7 +23,7 @@ int32_t sub_142aa4630(struct s_142aa4630_0 *a1, uint32_t a2)
         if (((v4 == NULL) | (a1->f0x30_16 <= a2)) != 0) {
             v3 = 0;
         } else {
-            v5 = (uint32_t)sub_140add8c0(v4 + (uint64_t)a2 * 224, a1->f0x1bc_32);
+            v5 = (uint32_t)sub_140add8c0(v4 + (uint64_t)a2 * 224, a1->f0x1bc_32, 0);
             if (v5 == 0) {
                 v3 = 0;
             } else {

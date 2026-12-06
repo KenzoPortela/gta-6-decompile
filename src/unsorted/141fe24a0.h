@@ -32,7 +32,7 @@ struct class_146387500 { union { struct class_146387500_vtbl *vt; uint64_t f0x0_
 struct class_146387500 * ctor(struct class_14638ace0 *a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146387500) == 1040, "");
+_Static_assert(sizeof(struct class_146387500) == 1640, "");
 #define FD_FIELDS_class_14638ace0 \
     uint32_t f0x8_32; \
     uint8_t _pad_0xc[4]; \

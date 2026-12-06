@@ -33,7 +33,7 @@ int32_t sub_14207d3b0(struct s_14207d3b0_0 *a1, void *a2, float a3)
     if ((v1->f0xfa_8 & 8) == 0) {
         return 0;
     }
-    if (1.0f > as_f32((uint32_t)VCALL(a1, 66)(a1, a2, 1))) {
+    if (1.0f > as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(a1, 66))(a1, a2, 1))) {
         return 0;
     }
     v2 = *(uint128_t *)a2;

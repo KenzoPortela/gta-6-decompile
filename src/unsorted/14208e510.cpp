@@ -7,28 +7,29 @@
 void class_146542840::vf4(uint64_t a2, uint64_t a3)
 {
     uint16_t v1;
-    void *v2, *v6;
-    uint64_t v3;
-    struct s_14208e510_32 *v4;
-    struct s_14208e510_33 *v5;
+    void *v2, *v7;
+    uint64_t v3, v4;
+    struct s_14208e510_32 *v5;
+    struct s_14208e510_33 *v6;
 
     v1 = this->f0x18_16;
     if (v1 == 0) {
         return;
     }
     v2 = (void *)this->f0x10_64;
-    v3 = 0;
+    v3 = (uint32_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = ((struct s_14208e510_32 *)(*(ptr_u *)(((char *)(v2)) + v3)));
-        if (v4 == NULL) goto continue_b6;
-        v5 = (struct s_14208e510_33 *)v4->f0x8_64;
-        if ((uint8_t)VCALL(v5, 2)(v5, 0xa872f7b8)   == 0) goto continue_b6;
-        v6 = (void *)v5->f0x10_64;
-        if (v6 != NULL) {
-            VCALL(v6, 5)(v6, a3);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 == NULL) goto continue_b6;
+        v6 = (struct s_14208e510_33 *)v5->f0x8_64;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 2))(v6, 0xa872f7b8)   == 0) goto continue_b6;
+        v7 = (void *)v6->f0x10_64;
+        if (v7 != NULL) {
+            VCALL(v7, 5)(v7, a3);
         }
     continue_b6:
-        v3 = v3 + 8;
-    } while ((uint32_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return;
 }

@@ -33,12 +33,12 @@ int32_t class_1466464e0::vf4()
     }
     v4 = v1->f0xb8_32;
     if (((v4 > -1) & ((uint32_t)v4 == v2)) == 0) {
-        v5 = *(uint32_u *)(((char *)(sub_14520d610())) + 156);
+        v5 = *(uint32_u *)(sub_14520d610() + 156);
         v6 = sub_144e6ea40(v5);
         if (v6 == 0) {
             return 1;
         }
-        v7 = (struct s_14004d4a0_0 *)sub_144e6e9f0(((void *)(v6)));
+        v7 = (struct s_14004d4a0_0 *)sub_144e6e9f0(v6);
         local_9 = 0;
         if ((uint8_t)sub_14004d4a0(v7, 0x57a93d1e, &local_9) == 0) {
             return 1;

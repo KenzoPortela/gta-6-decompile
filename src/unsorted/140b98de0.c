@@ -17,29 +17,26 @@ void sub_140b98de0(struct s_140b98de0_0 *a1)
 
     v1 = (struct s_140b98de0_32 *)a1->f0xc8_64;
     if (v1 != NULL) {
-        v2 = v1->f0x30_32;
-        v1->f0x30_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
         if (v2 == 1) {
             sub_144e3f350(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         }
     }
     v3 = (struct s_140b98de0_33 *)a1->f0xd0_64;
     if (v3 != NULL) {
-        v4 = v3->f0x30_32;
-        v3->f0x30_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
         if (v4 == 1) {
             sub_144e3f350(v3);
-            sub_144d9c130(v3);
+            sub_144d9c130(v3, 64);
         }
     }
     v5 = (struct s_140b98de0_34 *)a1->f0xd8_64;
     if (v5 != NULL) {
-        v6 = v5->f0x30_32;
-        v5->f0x30_32 = v6 - 1;
+        v6 = atomic_add32((uint64_t)&v5->f0x30_32, 0xffffffff);
         if (v6 == 1) {
             sub_144e3f350(v5);
-            sub_144d9c130(v5);
+            sub_144d9c130(v5, 64);
         }
     }
     v7 = (void *)a1 + 64;

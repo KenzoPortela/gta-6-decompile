@@ -43,10 +43,10 @@
 #include "unsorted/145d989d0.h"
 #include "unsorted/145d98a30.h"
 
-void sub_1438d19d0(void)
+int32_t sub_1438d19d0(void)
 {
     v256_t v1, v2, v3;
-    uint64_t v4, v5, v6, v7, v8;
+    uint64_t v4, v5, v6, v7, v8, v9;
 
     v1 = *(v256_t *)&g_146174620;
     v2 = *(v256_t *)&g_146174640;
@@ -270,7 +270,7 @@ void sub_1438d19d0(void)
     *(uint64_u *)&g_149095ab8 = v8;
     *(uint64_u *)&g_149095ad0 = 0x200000002;
     *(v256_u *)&g_149095ad8 = v256(0, 0, 0, 0);
-    atexit(sub_1438d2a00);
+    v9 = atexit(sub_1438d2a00);
     *(uint32_u *)&g_149095af8 = 0;
-    return;
+    return v9;
 }

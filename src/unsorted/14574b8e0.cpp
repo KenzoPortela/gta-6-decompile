@@ -23,7 +23,7 @@ void sub_14574b8f0(struct s_1450caf90_0 *a1, uint32_t a2)
     if (a1 != NULL) {
         if ((uint8_t)sub_14574b940() != 0) {
             v1 = (struct s_14574b8f0_32 *)sub_145315440();
-            sub_14574b960(((struct class_1465b8340 *)(v1->f0x98_64)), ((struct class_1465b8340 *)(v1->f0xb0_64)), a1, a2); return;
+            sub_14574b960(v1->f0x98_64, v1->f0xb0_64, a1, a2); return;
         }
     }
     return;
@@ -56,9 +56,9 @@ void sub_14574b960(struct s_140757140_0 *a1, struct s_140757140_0 *a2, struct s_
 
 void class_1465b7af0::sub_14574b9c0()
 {
-    *(v256_u *)(((char *)((void *)this)) + 704) = v256(0x47c3500047c35000, 0x47c3500047c35000, 0x47c3500047c35000, 0x47c3500047c35000);
-    *(uint64_u *)(((char *)((void *)this)) + 736) = 0x47c3500047c35000;
-    *(uint64_u *)(((char *)((void *)this)) + 744) = 0x47c3500047c35000;
+    *(v256_u *)((void *)this + 704) = v256(0x47c3500047c35000, 0x47c3500047c35000, 0x47c3500047c35000, 0x47c3500047c35000);
+    *(uint64_u *)((void *)this + 736) = 0x47c3500047c35000;
+    *(uint64_u *)((void *)this + 744) = 0x47c3500047c35000;
     this->f0x33d_8 = this->f0x33d_8 & 0xbf;
     sub_14574b9f0(1); return;
 }
@@ -76,7 +76,7 @@ void sub_14574ba00(uint32_t a1)
         return;
     }
     v1 = (struct s_14574ba00_32 *)sub_145315440();
-    sub_14574ba40(((struct s_140755c60_0 *)(v1->f0x98_64)), ((struct s_140755c60_0 *)(v1->f0xb0_64)), a1); return;
+    sub_14574ba40(v1->f0x98_64, v1->f0xb0_64, a1); return;
 }
 
 void sub_14574ba40(struct s_140755c60_0 *a1, struct s_140755c60_0 *a2, uint32_t a3)

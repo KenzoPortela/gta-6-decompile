@@ -34,7 +34,7 @@ void sub_1409b1ba0(struct s_1409b1ba0_0 *a1, uint8_t a2)
         *(uint128_u *)&local_d8[160] = v1;
         *(uint32_u *)&local_d8[16] = 571;
         v2->vt->vf1(v2, local_d8, 0);
-        class_146209880__dtor((struct class_146209880 *)local_d8);
+        ((struct class_146209880 *)((struct class_146209880 *)local_d8))->dtor();
     }
     a1->f0x5f84_64 = 0x800000000;
     a1->f0x5f8c_32 = 0;

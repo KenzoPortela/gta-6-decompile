@@ -11,7 +11,7 @@ float sub_14544abd0(struct s_14544abd0_0 *a1)
     uint32_t v3, v4;
     uint16_t v5;
     void *v6;
-    uint64_t v7;
+    uint64_t v7, v8;
 
     v1 = sub_140a047f0(a1);
     v2 = (struct s_14544abd0_32 *)a1->f0x80_64;
@@ -20,11 +20,12 @@ float sub_14544abd0(struct s_14544abd0_0 *a1)
     v5 = (uint16_t)v3 < (uint16_t)v4 ? v3 : v4;
     if (v5 != 0) {
         v6 = (void *)v2->f0x50_64;
-        v7 = 0;
+        v7 = (uint64_t)v5 * 240;
+        v8 = 0;
         do {
-            v1 = insert128(v1, as_u32(as_f32((uint32_t)v1) + *(float_u *)(v6 + v7 + 100)), 0, 32);
-            v7 = v7 + 240;
-        } while ((uint64_t)v5 * 240 != v7);
+            v1 = insert128(v1, as_u32(as_f32((uint32_t)v1) + *(float_u *)(v6 + v8 + 100)), 0, 32);
+            v8 = v8 + 240;
+        } while (v7 != v8);
     }
     return as_f32((uint32_t)v1);
 }

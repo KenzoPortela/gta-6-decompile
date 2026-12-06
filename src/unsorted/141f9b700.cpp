@@ -14,11 +14,11 @@ int32_t class_146281cb0::vf54(struct s_141f9b700_1 *a2)
     struct s_141f9b700_34 *v2;
 
     if ((uint8_t)sub_144ead9e0(*(uint32_u *)(a2->f0x20_64 + 612)) == 0) {
-        return sub_140c96fa0(__noarg, ((struct s_1400016d0_33 *)(a2)));
+        return sub_140c96fa0(__noarg, a2);
     }
     v1 = (struct s_141f9b700_33 *)sub_1408866d0(this);
     if (v1 == NULL) {
-        return sub_140c96fa0(__noarg, ((struct s_1400016d0_33 *)(a2)));
+        return sub_140c96fa0(__noarg, a2);
     }
     v2 = (struct s_141f9b700_34 *)v1->f0x20_64;
     if (v2 != NULL) {
@@ -26,5 +26,5 @@ int32_t class_146281cb0::vf54(struct s_141f9b700_1 *a2)
             return 0;
         }
     }
-    return sub_140c96fa0(__noarg, ((struct s_1400016d0_33 *)(a2)));
+    return sub_140c96fa0(__noarg, a2);
 }

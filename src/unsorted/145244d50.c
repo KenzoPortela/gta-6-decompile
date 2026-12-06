@@ -48,9 +48,8 @@ void sub_145244d50(void)
             for (;;) {
                 *(uint32_u *)v13 = (uint32_t)v15 & 0x1ffff;
                 v7 = (v15 & 0xfffffffc00000000) + 0x3fffe0000 + (((v15 + 0x3fffe0000) & 0x3fffe0000) | v6) + 0x20000;
-                v16 = v11->f0x18_64;
+                v16 = atomic_cas64((uint64_t)&v11->f0x18_64, v15, v7);
                 v17 = v15 == v16;
-                v11->f0x18_64 = v17 ? v7 : v16;
                 if (v15 != v16) {
                     v15 = v17 ? v15 : v16;
                 } else {
@@ -80,9 +79,8 @@ void sub_145244d50(void)
             for (;;) {
                 *(uint32_u *)v23 = (uint32_t)v25 & 0x1ffff;
                 v7 = (v25 & 0xfffffffc00000000) + 0x3fffe0000 + (((v25 + 0x3fffe0000) & 0x3fffe0000) | v6) + 0x20000;
-                v26 = v20->f0x18_64;
+                v26 = atomic_cas64((uint64_t)&v20->f0x18_64, v25, v7);
                 v27 = v25 == v26;
-                v20->f0x18_64 = v27 ? v7 : v26;
                 if (v25 != v26) {
                     v25 = v27 ? v25 : v26;
                 } else {

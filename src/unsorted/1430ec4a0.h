@@ -98,7 +98,7 @@ struct s_1430ec4a0_0;
 struct s_1430ec4a0_0;
 
 void sub_1430ec4a0(struct s_1430ec4a0_0 *a1);
-void sub_1430ecbd0(void);
+struct s_145ed3530_0 *sub_1430ecbd0(void);
 void sub_1430ecc00(uint64_t a1, struct s_145ed3530_0 *a2);
 void sub_1430ecc10(uint64_t a1, struct s_1430ec4a0_0 *a2);
 

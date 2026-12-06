@@ -5,7 +5,7 @@
 #include "unsorted/1404c2e10.h"
 #include "unsorted/14501d700.h"
 
-void sub_143fb55c0(void)
+uint64_t sub_143fb55c0(void)
 {
-    sub_1404c2e10(sub_14501d700(*(uint64_u *)*(uint64_u *)&g_149975a58)); return;
+    return sub_1404c2e10(sub_14501d700(*(uint64_u *)*(uint64_u *)&g_149975a58));
 }

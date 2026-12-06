@@ -15,13 +15,13 @@
 #include "unsorted/142252320.h"
 #include "unsorted/1430ecc70.h"
 
-void sub_14120abc0(struct s_14120abc0_0 *a1, struct s_14120abc0_1 *a2, uint32_t a3, uint32_t a4, uint8_t a5)
+uint64_t sub_14120abc0(struct s_14120abc0_0 *a1, struct s_14120abc0_1 *a2, uint32_t a3, uint32_t a4, uint8_t a5)
 {
     uint8_t v1;
     uint32_t v2, v4;
     struct s_14120abc0_32 *v3;
-    uint64_t v5;
-    v256_t v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16;
+    uint64_t v5, v13;
+    v256_t v6, v7, v8, v9, v10, v11, v12, v14, v15, v16, v17;
     uint8_t local_138[108];
     uint8_t local_c8[8];
     uint8_t local_c0[108];
@@ -74,25 +74,25 @@ void sub_14120abc0(struct s_14120abc0_0 *a1, struct s_14120abc0_1 *a2, uint32_t 
             *(v256_u *)local_c0 = v9;
             *(v256_u *)&local_c0[32] = v10;
             *(v256_u *)&local_c0[76] = v12;
-            sub_14094fd80(a1, local_c0);
+            v13 = sub_14094fd80(a1, local_c0);
         } else {
-            v13 = *(v256_u *)local_138;
-            v14 = *(v256_u *)&local_138[32];
-            v15 = *(v256_u *)&local_138[64];
-            v16 = *(v256_u *)&local_138[76];
+            v14 = *(v256_u *)local_138;
+            v15 = *(v256_u *)&local_138[32];
+            v16 = *(v256_u *)&local_138[64];
+            v17 = *(v256_u *)&local_138[76];
             *(ptr_u *)local_c8 = a1;
             *(ptr_u *)local_50 = local_c8;
             *(ptr_u *)&local_50[8] = (void *)sub_1430ee950;
             *(ptr_u *)&local_50[16] = (void *)sub_1430ee960;
             *(ptr_u *)&local_50[24] = (void *)sub_140004380;
-            *(v256_u *)&local_c0[64] = v15;
-            *(v256_u *)local_c0 = v13;
-            *(v256_u *)&local_c0[32] = v14;
-            *(v256_u *)&local_c0[76] = v16;
-            sub_1402e5b80(4, local_50);
+            *(v256_u *)&local_c0[64] = v16;
+            *(v256_u *)local_c0 = v14;
+            *(v256_u *)&local_c0[32] = v15;
+            *(v256_u *)&local_c0[76] = v17;
+            v13 = sub_1402e5b80(4, local_50);
         }
     } else {
-        sub_14094fe30(a1);
+        v13 = sub_14094fe30(a1);
     }
-    return;
+    return v13;
 }

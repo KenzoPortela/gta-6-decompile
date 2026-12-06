@@ -42,7 +42,7 @@ void sub_1458cf270(struct s_1458cf630_0 *a1);
 void sub_1458cf2a0(struct s_1458cf320_1 *a1);
 void sub_1458cf320(struct s_1458cf320_0 *a1, struct s_1458cf320_1 *a2);
 struct s_1458cf3a0_0 *sub_1458cf3a0(struct s_1458cf3a0_0 *a1, struct s_1458cf450_1 *a2);
-int32_t sub_1458cf450(struct s_1458cf450_0 *a1, struct s_1458cf450_1 *a2);
+void sub_1458cf450(struct s_1458cf450_0 *a1, struct s_1458cf450_1 *a2);
 void sub_1458cf570(uint32_t a1);
 struct s_1458cf630_0 *sub_1458cf630(struct s_1458cf630_0 *a1);
 

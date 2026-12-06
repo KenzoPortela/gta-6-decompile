@@ -16,11 +16,10 @@ void sub_144432310(uint64_t a1, void *a2)
         v3 = v1->f0x0_64;
         for (;;) {
             *(uint16_u *)a2 = (uint16_t)(v3 >> 32);
-            v4 = v1->f0x0_64;
+            v4 = atomic_cas64((uint64_t)v1, v3, (uint32_t)(v3 + 1) | (((v3 & 0xffff000000000000) | v2) + 0x1000000000000));
             v5 = v3 == v4;
-            v1->f0x0_64 = v5 ? (uint32_t)(v3 + 1) | (((v3 & 0xffff000000000000) | v2) + 0x1000000000000) : v4;
-            if (v5) break;
             v3 = v5 ? v3 : v4;
+            if (v5) break;
         }
     }
     return;

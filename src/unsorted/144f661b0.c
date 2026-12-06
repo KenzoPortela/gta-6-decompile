@@ -47,7 +47,8 @@ void *sub_144f661b0(struct s_144f661b0_0 *a1, uint8_t a2)
             return sub_144f3ea40(v2->f0x658_64, 13);
         }
         v5 = 0;
-        while ((uint32_t)*(uint16_u *)((void *)v2 + (v5 << 2) + 850) << 16 != 0xd0000) {
+        for (;;) {
+            if ((uint32_t)*(uint16_u *)((void *)v2 + (v5 << 2) + 850) << 16 == 0xd0000) break;
             v5 = v5 + 1;
             if ((uint64_t)v4 == v5) {
                 v3 = NULL;

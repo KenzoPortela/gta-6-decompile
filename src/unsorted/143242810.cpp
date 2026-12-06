@@ -6,6 +6,6 @@
 
 void class_1463dbfa8::dtor()
 {
-    this->vt = ((struct class_1463dbfa8_vtbl *)((void *)&g_1463dbfa8));
+    this->vt = (void *)&g_1463dbfa8;
     this->vf1(); return;
 }

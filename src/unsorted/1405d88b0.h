@@ -28,8 +28,7 @@ _Static_assert(sizeof(struct class_146630ff0_vtbl) == 216, "");
             uint8_t _pad_0x6c[4]; \
             uint64_t f0x70_64;  \
             uint64_t f0x78_64;  \
-            uint8_t _pad_0x80[24]; \
-            uint64_t f0x98_64;  \
+            uint8_t _pad_0x80[32]; \
             uint64_t f0xa0_64;  \
             uint64_t f0xa8_64;  \
             uint64_t f0xb0_64;  \

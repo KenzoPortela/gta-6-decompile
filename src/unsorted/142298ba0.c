@@ -67,14 +67,14 @@ int32_t sub_142298ba0(uint32_t a1)
 
 int32_t sub_142298c60(uint32_t a1, uint32_t a2)
 {
-    uint64_t v1, v2, v8;
+    uint64_t v1, v2, v7, v9;
     struct s_142298c60_32 *v3;
     struct s_142298c60_33 *v4;
     uint16_t v5;
     void *v6;
-    struct s_142298c60_34 *v7;
-    uint8_t v9;
-    uint32_t v10;
+    struct s_142298c60_34 *v8;
+    uint8_t v10;
+    uint32_t v11;
 
     sub_140004b40(&g_14ab44300);
     v1 = sub_14227d010(a1);
@@ -102,28 +102,29 @@ int32_t sub_142298c60(uint32_t a1, uint32_t a2)
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     v6 = (void *)v4->f0x10_64;
-    v7 = (struct s_142298c60_34 *)v3->f0x38_64;
+    v7 = (uint32_t)v5 << 5;
+    v8 = (struct s_142298c60_34 *)v3->f0x38_64;
     v2 = 0;
-    v8 = 0;
+    v9 = 0;
     do {
-        if (v7->f0x4_32 != a2) goto continue_b10;
+        if (v8->f0x4_32 != a2) goto continue_b10;
         v2 = (v2 & 0xffffffffffffff00) | 1;
-        if ((v7->f0x70_8 & 2) != 0 || *(uint8_t *)(v6 + v8 + 24) != 1) goto continue_b10;
-        v9 = v7->f0xc_8;
-        if (v9 == 3) goto continue_b10;
-        if (v9 == 1) {
-            v10 = v3->f0xc_32;
-            if (v10 != 0 && v7->f0x7e_8 == 1) {
-                v2 = (uint32_t)sub_142298ba0(v10);
+        if ((v8->f0x70_8 & 2) != 0 || *(uint8_t *)(v6 + v9 + 24) != 1) goto continue_b10;
+        v10 = v8->f0xc_8;
+        if (v10 == 3) goto continue_b10;
+        if (v10 == 1) {
+            v11 = v3->f0xc_32;
+            if (v11 != 0 && v8->f0x7e_8 == 1) {
+                v2 = (uint32_t)sub_142298ba0(v11);
             }
         }
-        v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & v7->f0x7d_8);
+        v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & v8->f0x7d_8);
         sub_144d9dab0(&g_14ab44300);
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     continue_b10:
-        v8 = v8 + 32;
-        v7 = (void *)v7 + 132;
-    } while ((uint32_t)v5 << 5 != v8);
+        v9 = v9 + 32;
+        v8 = (void *)v8 + 132;
+    } while (v7 != v9);
     sub_144d9dab0(&g_14ab44300);
     return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
 }

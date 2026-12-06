@@ -11,7 +11,7 @@ struct class_1461dde10;
 struct class_1461dde10;
 
 void sub_145211e10(struct s_145211e10_0 *a1);
-void class_1461dde10__vf8(struct class_1461dde10 *self);
+uint64_t class_1461dde10__vf8(struct class_1461dde10 *self);
 
 #ifdef __cplusplus
 }

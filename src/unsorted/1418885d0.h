@@ -45,7 +45,7 @@ extern "C" {
 #define s_1418885d0_42 s_140315c00_34
 #define s_1418885d0_44 s_1411e8160_47
 #define s_1418885d0_45 s_140001440_32
-#define s_1418885d0_46 s_1401f7500_49
+#define s_1418885d0_46 s_1401f7500_47
 #define s_1418885d0_47 s_140003340_34
 #define s_1418885d0_48 s_140003340_34
 #define s_141888c10_32 s_140001550_32
@@ -77,7 +77,7 @@ extern "C" {
 #define s_141889ab0_38 s_140003340_34
 #define s_141889d40_32 s_14186b030_43
 #define s_141889d40_33 s_140001440_32
-#define s_141889d40_34 s_1401f7500_156
+#define s_141889d40_34 s_1401f7500_153
 #define s_141889d40_38 s_140001440_34
 #define s_141889d40_39 s_1400b3550_49
 #define s_14188a180_32 s_140001550_32
@@ -314,26 +314,26 @@ struct s_1400016d0_33;
 extern const uint8_t g_146171160[];
 
 int8_t sub_141888b60(uint32_t a1);
-uint128_t sub_141888b70(struct class_14640ee90 *a1);
-uint128_t sub_141888bc0(void *a1, void *a2);
+void sub_141888b70(struct class_14640ee90 *a1);
+void sub_141888bc0(void *a1, void *a2);
 int32_t sub_141888bd0(struct class_14640ee90 *a1);
 void sub_141888c10(struct class_14640ee90 *a1);
 void sub_141888cb0(struct class_14640ee90 *a1);
-uint128_t sub_141888d80(struct class_14640ee90 *a1);
+void sub_141888d80(struct class_14640ee90 *a1);
 void sub_141888e80(struct class_14640ee90 *a1, struct s_143479340_1 *a2);
 void sub_141888fc0(struct class_14640ee90 *a1);
 void sub_141889130(void *a1);
 void sub_141889140(struct s_141889140_0 *a1);
-uint128_t sub_141889190(struct class_14640ee90 *a1, void *a2);
+void sub_141889190(struct class_14640ee90 *a1, void *a2);
 void sub_141889330(struct class_14640ee90 *a1);
 void sub_1418896d0(struct class_14640ee90 *a1);
 int32_t sub_141889ab0(struct class_14640ee90 *a1);
 void sub_141889d40(struct class_14640ee90 *a1);
 void sub_14188a180(struct s_14188a180_0 *a1);
-uint64_t sub_14188a330(struct class_14640ee90 *a1, uint32_t a2);
+void sub_14188a330(struct class_14640ee90 *a1, uint32_t a2);
 int32_t sub_14188ada0(struct class_14640ee90 *a1);
-uint64_t sub_14188ae60(struct class_14640ee90 *a1, struct s_14188ae60_1 *a2);
-uint128_t sub_14188b9f0(struct class_14640ee90 *a1, void *a2);
+void sub_14188ae60(struct class_14640ee90 *a1, struct s_14188ae60_1 *a2);
+void sub_14188b9f0(struct class_14640ee90 *a1, void *a2);
 int8_t sub_14188ba30(struct class_14640ee90 *a1);
 int32_t sub_14188bce0(struct class_14640ee90 *a1);
 

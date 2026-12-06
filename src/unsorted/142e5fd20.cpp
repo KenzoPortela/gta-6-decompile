@@ -52,7 +52,7 @@ void class_146205a70::vf1(void *a2, struct s_1402018a0_1 *a3)
         } else {
             v11 = this->f0x8_32;
         }
-        sub_14042fa70(((struct s_1400199d0_0 *)(a3->f0x50_64)), v11, v9);
+        sub_14042fa70(a3->f0x50_64, v11, v9);
     }
     return;
 }

@@ -5,7 +5,7 @@
 #include "unsorted/1419a4e80.h"
 #include "unsorted/143ccd720.h"
 
-void sub_143dfd030(void *a1)
+uint64_t sub_143dfd030(void *a1)
 {
     struct s_143dfd030_32 *v1;
     void *v2;
@@ -19,7 +19,8 @@ void sub_143dfd030(void *a1)
         v4 = v1->f0x28_32;
         v5 = v1->f0x30_32;
         v6 = sub_1419a4e80(v1->f0x8_32, v1->f0x10_32, v1->f0x18_32);
-        *(uint64_u *)v2 = sub_1419a4e50(v3, v4, v5) + v6;
+        v1 = (struct s_143dfd030_32 *)(sub_1419a4e50(v3, v4, v5) + v6);
+        *(ptr_u *)v2 = v1;
     }
-    return;
+    return (uint64_t)v1;
 }

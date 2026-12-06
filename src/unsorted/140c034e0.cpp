@@ -6,7 +6,7 @@
 #include "unsorted/144eb14c0.h"
 #include "unsorted/145069f10.h"
 
-void class_14662dc70::vf2()
+uint64_t class_14662dc70::vf2()
 {
     uint32_t v1;
     void *v2;
@@ -14,7 +14,7 @@ void class_14662dc70::vf2()
     struct s_140c034e0_32 *v4;
     bool v5;
 
-    v1 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
+    v1 = *(uint32_u *)(sub_140007d70(this->f0x40_64) + 156);
     v2 = (void *)sub_144eb3780(v1);
     if (v2 == NULL) {
         v3 = 0;
@@ -22,6 +22,6 @@ void class_14662dc70::vf2()
         v3 = (uint8_t)sub_14506c6b0(v2);
     }
     v4 = (struct s_140c034e0_32 *)this->f0x40_64;
-    v5 = (uint32_t)VCALL(v4, 24)(v4)   > 1;
-    sub_140b99f80(((struct s_140b99f80_0 *)(((char *)((void *)this)) + 104)), ((struct class_1465fb480 *)(this->f0x40_64)), v3, v5); return;
+    v5 = ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 24))(v4)   > 1;
+    return sub_140b99f80((void *)this + 104, this->f0x40_64, v3, v5);
 }

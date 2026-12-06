@@ -5,9 +5,5 @@
 
 int32_t sub_144a78000(void)
 {
-    uint32_t v1;
-
-    v1 = *(uint32_u *)&g_14a15b56c;
-    *(uint32_u *)&g_14a15b56c = 0;
-    return v1;
+    return atomic_xchg32((uint64_t)&g_14a15b56c, 0);
 }

@@ -6,6 +6,7 @@ extern "C" {
 #define s_14100c770_0 s_14050c330_0
 #define s_14100c770_32 s_14050c330_0
 #define s_14100c6e0_1 s_140007b80_0
+#define s_14100c6e0_16 s_140592fb0_34
 #define s_14100c6e0_32 s_140592fb0_34
 
 #define FD_SLOTS_class_1461b1c30 \
@@ -66,8 +67,8 @@ struct s_14050c330_0;
 
 extern const uint8_t g_14630dc00[];
 
-void sub_14100c600(void *a1);
-void class_1461b1c30__vf6(uint64_t a1, struct s_14100c770_0 *a2);
+uint64_t sub_14100c600(void *a1);
+uint64_t class_1461b1c30__vf6(uint64_t a1, struct s_14100c770_0 *a2);
 void sub_14100c6a0(void *a1, uint64_t a2);
 void sub_14100c6e0(void *a1, struct s_14100c6e0_1 *a2);
 uint64_t sub_14100c770(struct s_14100c770_0 *a1, uint8_t a2);

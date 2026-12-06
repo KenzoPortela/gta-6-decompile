@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140685930.h"
 #include "unsorted/140321750.h"
-#include "unsorted/14036afc0.h"
+#include "unsorted/140521ee0.h"
 #include "unsorted/140685a10.h"
 #include "unsorted/140685c90.h"
 #include "unsorted/1406863b0.h"
@@ -33,9 +33,10 @@ void sub_140685930(struct class_1463fc300 *a1)
             sub_140685c90(a1, __noarg, r8, r9);
             sub_140685a10(a1, __noarg, __noarg, __noarg); return;
         }
+        r8 = __clobbered_r8;
         r9 = __clobbered_r9;
     }
-    sub_1406859b0(a1, __noarg, __noarg, r9);
+    sub_1406859b0(a1, __noarg, r8, r9);
     r8 = __clobbered_r8;
     r9 = __clobbered_r9;
     sub_140685c90(a1, __noarg, r8, r9);

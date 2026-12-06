@@ -5,7 +5,7 @@
 #include "unsorted/144da10f0.h"
 #include "unsorted/14501ee50.h"
 
-float sub_1456cac60(struct s_1456cac60_0 *a1, uint32_t a2, uint8_t a3)
+void sub_1456cac60(struct s_1456cac60_0 *a1, uint32_t a2, uint8_t a3)
 {
     uint32_t v1, v2, v4;
     void *v3;
@@ -66,5 +66,5 @@ float sub_1456cac60(struct s_1456cac60_0 *a1, uint32_t a2, uint8_t a3)
     }
     a1->f0x0_32 = v1;
     a1->f0x4_32 = v2;
-    return as_f32(v2);
+    return;
 }

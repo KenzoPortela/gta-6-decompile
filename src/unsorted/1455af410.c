@@ -3,7 +3,7 @@
 #include "unsorted/1455af410.h"
 #include "unsorted/1400095e0.h"
 
-uint128_t sub_1455af410(struct s_1455af410_0 *a1, void *a2)
+void sub_1455af410(struct s_1455af410_0 *a1, void *a2)
 {
     void *v1, *v3, *v5, *v7;
     v256_t v2, v4, v6, v8;
@@ -25,7 +25,7 @@ uint128_t sub_1455af410(struct s_1455af410_0 *a1, void *a2)
         v8 = *(v256_u *)(v7 + 192);
         *(v256_u *)(a2 + 224) = *(v256_u *)(v7 + 224);
         *(v256_u *)(a2 + 192) = v8;
-        return trunc128_256(v8);
+        return;
     }
     *(v256_u *)(a2 + 224) = v256(0, 0, 0, 0);
     *(v256_u *)(a2 + 192) = v256(0, 0, 0, 0);
@@ -35,5 +35,5 @@ uint128_t sub_1455af410(struct s_1455af410_0 *a1, void *a2)
     *(v256_u *)(a2 + 64) = v256(0, 0, 0, 0);
     *(v256_u *)(a2 + 32) = v256(0, 0, 0, 0);
     *(v256_u *)a2 = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

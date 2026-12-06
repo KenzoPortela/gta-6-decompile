@@ -12,7 +12,7 @@ void sub_1430d8ba0(struct s_1430d8ba0_0 *a1, struct s_1430d8ba0_1 *a2)
     struct s_1430d8ba0_32 *v1, *v5;
     uint64_t v2, v3, v4;
 
-    v1 = (struct s_1430d8ba0_32 *)sub_144d9c160(104);
+    v1 = (struct s_1430d8ba0_32 *)sub_144d9c160(104, 8);
     if (v1 == NULL) {
         v1 = (struct s_1430d8ba0_32 *)a1->f0x130_64;
         if (v1 == NULL) {
@@ -53,5 +53,5 @@ void sub_1430d8ba0(struct s_1430d8ba0_0 *a1, struct s_1430d8ba0_1 *a2)
     if (v2 != 0) {
         ((fn_t)v2)(((uint64_t)v1 + 15) & 0xfffffffffffffff0);
     }
-    sub_144d9c130(v1); return;
+    sub_144d9c130(v1, 104); return;
 }

@@ -11,7 +11,7 @@ void sub_141c92f80(void)
 {
     int32_t v1, v6;
     uint64_t v2, v4;
-    int64_t v3;
+    int64_t v3, v7;
     void *v5;
     uint32_t local_34;
 
@@ -36,9 +36,10 @@ void sub_141c92f80(void)
             }
         }
     L_b7:
-        if (v3 < 2) break;
         v2 = v2 - 12;
-        v3 = v3 - 1;
+        v7 = v3 - 1;
+        if (v3 < 2) break;
+        v3 = v7;
     }
     return;
 }

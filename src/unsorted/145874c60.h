@@ -14,7 +14,7 @@ _Static_assert(sizeof(struct class_146319c40) == 16, "");
 
 extern const uint8_t g_146319c40[];
 
-void class_146319b90__vf6(uint64_t a1, uint64_t a2, void *a3);
+uint64_t class_146319b90__vf6(uint64_t a1, uint64_t a2, void *a3);
 
 #ifdef __cplusplus
 }

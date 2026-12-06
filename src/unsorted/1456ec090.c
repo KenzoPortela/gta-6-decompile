@@ -5,7 +5,7 @@
 #include "unsorted/1403d81d0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1456ec090(struct s_1456ec090_0 *a1, uint32_t a2)
+void sub_1456ec090(struct s_1456ec090_0 *a1, uint32_t a2, uint64_t a3)
 {
     uint64_t v1, v2, v5, v6, v9;
     uint32_t v3;

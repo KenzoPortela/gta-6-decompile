@@ -3,6 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_1413c1730_16 s_14018e5b0_0
 #define s_1413c1730_32 s_14018e5b0_0
 #define s_1413c10b0_32 s_140368160_32
 #define s_1413c1840_1 s_140368160_32
@@ -123,9 +124,9 @@ void sub_1413c1730(void *a1, uint64_t a2, uint64_t a3);
 int32_t sub_1413c17a0(struct s_1413c17a0_0 *a1, uint8_t a2, void *a3, uint32_t a4, uint32_t a5, uint64_t a6);
 void sub_1413c1840(struct s_1413c1840_0 *a1, struct s_1413c1840_1 *a2, uint128_t a3, uint128_t a4, uint32_t a5);
 int32_t sub_1413c1900(uint8_t a1, struct s_1413c1900_1 *a2, uint64_t a3, uint128_t a4, uint32_t a5, uint32_t a6, uint32_t a7);
-uint64_t sub_1413c1a70(void);
+void sub_1413c1a70(void);
 uint128_t sub_1413c1a90(uint128_t a1, float a2, uint128_t a3, float a4);
-void sub_1413c1af0(void *a1, uint32_t a2, void *a3, void *a4);
+void sub_1413c1af0(void *a1, uint64_t a2, void *a3, void *a4);
 int32_t sub_1413c1d40(void *a1, uint32_t a2, uint32_t a3);
 int32_t sub_1413c1d80(uint32_t a1);
 int8_t sub_1413c2030(struct s_1413c2030_0 *a1, struct s_1413c2030_1 *a2, uint32_t a3);

@@ -31,15 +31,14 @@ void sub_14031ec90(void)
     sub_1451d8b90(); return;
 }
 
-int8_t sub_14031ece0(struct s_14031ece0_0 *a1)
+void sub_14031ece0(struct s_14031ece0_0 *a1)
 {
     uint64_t rax;
-    uint8_t v1, v2;
+    uint8_t v1;
 
     v1 = a1->f0x48_8;
-    v2 = (v1 & 0xfc) | ((uint8_t)(((rax & 0xffffffffffffff00) | v1) << 1) & 2);
-    a1->f0x48_8 = v2;
-    return v2;
+    a1->f0x48_8 = (v1 & 0xfc) | ((uint8_t)(((rax & 0xffffffffffffff00) | v1) << 1) & 2);
+    return;
 }
 
 void sub_14031ed00(struct s_14031ed00_0 *a1)

@@ -18,23 +18,23 @@ void class_14650ee08::dtor()
     uint64_t v2, v3, v6, v7;
     struct class_14650a460 *v5;
 
-    this->vt = ((struct class_14650ee08_vtbl *)((void *)&g_14650ee08));
+    this->vt = (void *)&g_14650ee08;
     v1 = this->f0xa8_16;
     if (v1 != 0) {
         v2 = 8;
         v3 = 0;
         v4 = v1;
         for (;;) {
-            v5 = ((struct class_14650a460 *)(*(ptr_u *)(this->f0xa0_64 + v2)));
+            v5 = *(ptr_u *)(this->f0xa0_64 + v2);
             if (v5 != NULL) {
                 ((struct class_1466c7160 *)((struct class_1466c7160 *)((uint64_t)v5 + 176)))->dtor();
                 ((struct class_14650a460 *)(v5))->ctor();
-                sub_144d9c130(((uint64_t)(v5)));
+                sub_144d9c130(v5, 208);
                 v4 = this->f0xa8_16;
             }
             v3 = v3 + 1;
-            if (v3 >= v4) break;
             v2 = v2 + 16;
+            if (v3 >= v4) break;
         }
     }
     if (this->f0xaa_16 != 0) {

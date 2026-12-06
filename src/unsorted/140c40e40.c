@@ -34,7 +34,7 @@ int32_t sub_140c40e40(struct s_140c40e40_0 *a1, void *a2)
             sub_140127320(a1, 3);
             return 2;
         }
-        v4 = (uint32_t)VCALL(a1, 8)(a1, (void *)a1 + 80);
+        v4 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 8))(a1, (void *)a1 + 80);
         if (v4 == 1) {
             if (a1->f0x54_32 != 6) {
                 sub_1411b0bc0(a1, 4);

@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142fd6250.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/140064010.h"
 #include "unsorted/14025cea0.h"
@@ -9,7 +9,7 @@
 #include "unsorted/144ed25d0.h"
 #include "unsorted/14527f5c0.h"
 
-void sub_142fd6250(struct s_142fd6250_0 *a1, struct s_14025cea0_0 *a2)
+void sub_142fd6250(struct s_142fd6250_0 *a1, struct class_14633aab0 *a2)
 {
     uint32_t v1;
     uint64_t v2, v3;

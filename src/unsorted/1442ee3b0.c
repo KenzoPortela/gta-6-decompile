@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1442ee3b0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140003fc0.h"
 #include "unsorted/1400535c0.h"
 #include "unsorted/140217050.h"
@@ -8,7 +9,6 @@
 #include "unsorted/14364af70.h"
 #include "unsorted/143654ba0.h"
 #include "unsorted/143685220.h"
-#include "unsorted/143a4e7e0.h"
 #include "unsorted/1442ee510.h"
 
 uint64_t class_1465d5890__vf9(uint64_t a1, struct s_1442ee3b0_1 *a2, uint32_t a3)
@@ -18,11 +18,11 @@ uint64_t class_1465d5890__vf9(uint64_t a1, struct s_1442ee3b0_1 *a2, uint32_t a3
     struct s_1442ee3b0_33 *v3;
     uint16_t v4;
     struct s_1442ee3b0_34 *v5, *v7;
-    void *v9, *v11;
-    uint32_t v10, v15, v16;
+    void *v9, *v11, *v13;
+    uint32_t v10, v16, v17, v18;
     struct s_1442ee3b0_35 *v12;
-    struct s_1442ee510_0 *v13;
-    struct s_1442ee3b0_36 *v14;
+    struct s_1442ee510_0 *v14;
+    struct s_1442ee3b0_36 *v15;
     uint8_t local_6c[68];
 
     v1 = (struct s_1442ee3b0_32 *)sub_1404f17e0(a2->f0x20_64);
@@ -50,31 +50,30 @@ uint64_t class_1465d5890__vf9(uint64_t a1, struct s_1442ee3b0_1 *a2, uint32_t a3
         return 0;
     }
     v12 = (struct s_1442ee3b0_35 *)v7->f0x8_64;
-    if ((uint8_t)VCALL(v12, 5)(v12, 0x714972b9, v11, v6)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v12, 5))(v12, 0x714972b9, v11, v6)   == 0) {
         return 0;
     }
+    v13 = (void *)v12 + 80;
     *(uint64_u *)local_6c = 0xf0000000f;
     *(v256_u *)&local_6c[8] = v256(0, 0, 0, 0);
     *(v256_u *)&local_6c[36] = v256(0, 0, 0, 0);
-    v13 = (struct s_1442ee510_0 *)v1->f0x28_64;
-    v14 = (struct s_1442ee3b0_36 *)v1->f0x30_64;
-    if (v14 == NULL) {
-        sub_1442ee510(v13, local_6c);
+    v14 = (struct s_1442ee510_0 *)v1->f0x28_64;
+    v15 = (struct s_1442ee3b0_36 *)v1->f0x30_64;
+    if (v15 == NULL) {
+        sub_1442ee510(v14, local_6c);
     } else {
-        v14->f0x8_32 = v14->f0x8_32 + 1;
-        sub_1442ee510(v13, local_6c);
-        v15 = v14->f0x8_32;
-        v14->f0x8_32 = v15 - 1;
-        if (v15 == 1) {
-            VCALL(v14, 1)(v14);
-            v16 = v14->f0xc_32;
-            v14->f0xc_32 = v16 - 1;
-            if (v16 == 1) {
-                VCALL(v14, 2)(v14);
+        v16 = atomic_add32((uint64_t)&v15->f0x8_32, 1);
+        sub_1442ee510(v14, local_6c);
+        v17 = atomic_add32((uint64_t)&v15->f0x8_32, 0xffffffff);
+        if (v17 == 1) {
+            VCALL(v15, 1)(v15);
+            v18 = atomic_add32((uint64_t)&v15->f0xc_32, 0xffffffff);
+            if (v18 == 1) {
+                VCALL(v15, 2)(v15);
             }
         }
     }
-    sub_143659ea0((void *)v12 + 80, a2->f0x20_64, local_6c, 1);
+    sub_143659ea0(v13, a2->f0x20_64, local_6c, 1);
     v2 = sub_143685c50(v12, a2->f0x20_64, local_6c);
     if (v2 != 0) {
         return v2;

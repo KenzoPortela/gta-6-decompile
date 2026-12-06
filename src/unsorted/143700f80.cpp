@@ -15,7 +15,7 @@ int32_t class_1464d7750::vf50(void *a2)
 
     v1 = (struct s_141166980_1 *)sub_144fa4640(this->f0x58_32);
     if (v1 != NULL) {
-        v2 = ((struct s_1400016d0_33 *)(*(ptr_u *)a2));
+        v2 = *(ptr_u *)a2;
         v3 = sub_144ef6280(v2->f0x9c_32);
         if (v3 != 0) {
             if ((*(uint8_t *)(v3 + 125) & 1) != 0 || (*(uint8_t *)(v3 + 265) & 1) != 0) {

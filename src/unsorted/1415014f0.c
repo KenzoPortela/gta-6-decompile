@@ -27,7 +27,7 @@ void sub_141501520(struct s_141501520_0 *a1)
     sub_14141c660(a1, 8); return;
 }
 
-int32_t sub_141501550(struct s_141501550_0 *a1)
+void sub_141501550(struct s_141501550_0 *a1)
 {
     struct s_141501550_33 *v1;
     uint64_t v2;
@@ -70,5 +70,5 @@ int32_t sub_141501550(struct s_141501550_0 *a1)
     a1->f0x28_32 = 0;
     a1->f0x110_32 = 0;
     a1->f0x118_32 = 0;
-    return 0;
+    return;
 }

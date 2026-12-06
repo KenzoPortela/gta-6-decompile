@@ -7,9 +7,9 @@
 
 int8_t sub_1429dc130(uint32_t a1)
 {
-    uint64_t v1, v4;
+    uint64_t v1, v4, v5;
     uint32_t v2;
-    void *v3, *v5;
+    void *v3, *v6;
 
     v1 = sub_14068b2e0(a1);
     if ((uint8_t)v1 != 0) {
@@ -20,14 +20,15 @@ int8_t sub_1429dc130(uint32_t a1)
         return v1;
     }
     v3 = *(ptr_u *)&g_147bc4780;
-    v4 = 0;
+    v4 = (uint64_t)v2 << 3;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)(v3 + v4);
-        if (v5 != NULL) {
-            v1 = sub_1429dc1a0(v5, (uint8_t)a1);
+        v6 = *(ptr_u *)(v3 + v5);
+        if (v6 != NULL) {
+            v1 = sub_1429dc1a0(v6, (uint8_t)a1);
         }
-        v4 = v4 + 8;
-    } while ((uint64_t)v2 << 3 != v4);
+        v5 = v5 + 8;
+    } while (v4 != v5);
     return v1;
 }
 

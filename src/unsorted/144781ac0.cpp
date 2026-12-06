@@ -10,6 +10,6 @@ void sub_144781ac0(struct s_144781ac0_0 *a1, struct class_1462061c0 *a2, uint32_
     uint8_t local_28[16];
 
     ((struct class_1462061c0 *)(a2))->vf68(local_28);
-    sub_141190330(((struct s_140034d40_0 *)(a1->f0x10_64)), a3, local_28);
+    sub_141190330(a1->f0x10_64, a3, local_28);
     return;
 }

@@ -8,8 +8,8 @@
 void *sub_141fcdab0(void)
 {
     uint32_t v1, v2, v3;
-    void *v4, *v5, *v7, *v10;
-    uint64_t v6, v8, v9;
+    void *v4, *v5, *v6, *v9, *v10, *v12;
+    uint64_t v7, v8, v11;
 
     v1 = *(uint32_u *)&g_147c1cf9c;
     if (v1 == *(uint32_u *)&g_147c1cf98) {
@@ -23,17 +23,19 @@ void *sub_141fcdab0(void)
         }
         v5 = *(ptr_u *)&g_147c1cfa0;
         if (v3 != 0) {
-            v6 = 0;
+            v6 = v5 + 4;
+            v7 = (uint64_t)v3 << 5;
+            v8 = 0;
             do {
-                v7 = v4 + v6;
-                if (v7 != NULL) {
-                    v8 = (uint64_t)v5 + 4 + v6;
-                    *(uint32_u *)v7 = *(uint32_u *)(v8 - 4);
-                    *(uint128_u *)(v7 + 4) = *(uint128_u *)v8;
-                    *(uint64_u *)(v7 + 18) = *(uint64_u *)(v8 + 14);
+                v9 = v4 + v8;
+                if (v9 != NULL) {
+                    v10 = v6 + v8;
+                    *(uint32_u *)v9 = *(uint32_u *)(v10 - 4);
+                    *(uint128_u *)(v9 + 4) = *(uint128_u *)v10;
+                    *(uint64_u *)(v9 + 18) = *(uint64_u *)(v10 + 14);
                 }
-                v6 = v6 + 32;
-            } while ((uint64_t)v3 << 5 != v6);
+                v8 = v8 + 32;
+            } while (v7 != v8);
             v5 = *(ptr_u *)&g_147c1cfa0;
         }
         if (((v5 == NULL) | ((void *)v5 == &g_147c1cfa8)) == 0) {
@@ -41,18 +43,18 @@ void *sub_141fcdab0(void)
         }
         *(ptr_u *)&g_147c1cfa0 = v4;
         *(uint32_u *)&g_147c1cf98 = v2;
-        v9 = *(uint32_u *)&g_147c1cf9c;
+        v11 = *(uint32_u *)&g_147c1cf9c;
     } else {
-        v9 = v1;
+        v11 = v1;
         v4 = *(ptr_u *)&g_147c1cfa0;
     }
-    *(uint32_u *)&g_147c1cf9c = v9 + 1;
-    v10 = v4 + ((uint64_t)(uint32_t)v9 << 5);
+    *(uint32_u *)&g_147c1cf9c = v11 + 1;
+    v12 = v4 + ((uint64_t)(uint32_t)v11 << 5);
     if (v4 != NULL) {
-        *(uint32_u *)v10 = 0x1ffff;
-        *(uint32_u *)(v10 + 8) = 0xfffcffff;
-        *(uint64_u *)(v10 + 16) = 0;
-        *(uint16_u *)(v10 + 24) = 0;
+        *(uint32_u *)v12 = 0x1ffff;
+        *(uint32_u *)(v12 + 8) = 0xfffcffff;
+        *(uint64_u *)(v12 + 16) = 0;
+        *(uint16_u *)(v12 + 24) = 0;
     }
-    return v10;
+    return v12;
 }

@@ -5,7 +5,7 @@
 #include "unsorted/1413a8250.h"
 #include "unsorted/145c11e40.h"
 
-void class_1465304f0::class_1466605f0__deleting_dtor_thunk(uint32_t a2)
+uint64_t class_1465304f0::class_1466605f0__deleting_dtor_thunk(uint32_t a2)
 {
-    ((struct class_1466605f0 *)((struct class_1466605f0 *)((uint64_t)this - 256)))->deleting_dtor(a2); return;
+    return ((struct class_1466605f0 *)((struct class_1466605f0 *)((uint64_t)this - 256)))->deleting_dtor(a2);
 }

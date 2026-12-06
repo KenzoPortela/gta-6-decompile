@@ -20,7 +20,7 @@ void sub_145d546c0(struct s_145d546c0_0 *a1, void *a2)
             *(uint128_t *)local_38 = *(uint128_t *)a2;
             *(uint64_u *)&local_38[20] = 0x3f80000041000000;
             *(uint32_u *)&local_38[28] = 0;
-            sub_1413db420(local_38);
+            sub_1413db420(local_38, __noarg, __noarg);
         }
     }
     return;

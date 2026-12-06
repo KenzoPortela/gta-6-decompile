@@ -9,7 +9,7 @@ extern "C" {
 #define s_1406e0250_2 s_1401c3760_3
 #define s_1406e0250_32 s_140001550_32
 #define s_1406e0250_35 s_1401c2cd0_33
-#define s_1406e0250_36 s_1401c3760_36
+#define s_1406e0250_36 s_1401c3760_39
 
 
 struct s_1401c3760_2;

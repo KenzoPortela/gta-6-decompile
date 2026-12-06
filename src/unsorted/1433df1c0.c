@@ -8,9 +8,9 @@
 void sub_1433df1c0(uint64_t a1)
 {
     struct s_1433df1c0_32 *v1;
-    uint32_t v2, v3, v5;
-    uint64_t v4, v6, v7;
-    bool v8;
+    uint32_t v2, v3, v5, v6, v8;
+    uint64_t v4, v7, v9;
+    bool v10;
 
     if (a1 == 0) {
         return;
@@ -20,15 +20,15 @@ void sub_1433df1c0(uint64_t a1)
     v3 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x1ff8000) | v2) + 0x8000;
     v4 = v1->f0x20_64;
     v5 = (v3 & 0x1ff8000) != 0 ? v3 : (uint32_t)(uint16_t)(v2 | 0x8000);
-    v1->f0x10_32 = v1->f0x10_32 - 1;
-    v6 = v5 & 0x7fff;
+    v6 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+    v7 = v5 & 0x7fff;
+    v8 = v5 & 0x1ff8000;
     for (;;) {
-        *(uint32_u *)(v1->f0x28_64 + (v6 << 2)) = ((uint32_t)v4 & 0x7fff) | (v5 & 0x1ff8000);
-        v7 = v1->f0x20_64;
-        v8 = v4 == v7;
-        v1->f0x20_64 = v8 ? ((v4 & 0xffffffff00000000) | v6) + 0x100000000 : v7;
-        if (v4 != v7) {
-            v4 = v8 ? v4 : v7;
+        *(uint32_u *)(v1->f0x28_64 + (v7 << 2)) = ((uint32_t)v4 & 0x7fff) | v8;
+        v9 = atomic_cas64((uint64_t)&v1->f0x20_64, v4, ((v4 & 0xffffffff00000000) | v7) + 0x100000000);
+        v10 = v4 == v9;
+        if (v4 != v9) {
+            v4 = v10 ? v4 : v9;
         } else {
             break;
         }

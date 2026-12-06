@@ -16,7 +16,7 @@ uint64_t sub_141b45e70(struct s_141b45e70_0 *a1)
         sub_145227d10((void *)a1 + 80, &local_18);
         v2 = (struct s_141b45ed0_0 *)local_18;
         if (v2 != NULL) {
-            v3 = ((float (*)(FD_ANYARGS))sub_141b45ed0)(v2,   &v1);
+            v3 = sub_141b45ed0(v2,   &v1);
             if (as_f32((uint32_t)v3) >= 0.0f) {
                 return v1;
             }
@@ -29,12 +29,14 @@ uint64_t sub_141b45e70(struct s_141b45e70_0 *a1)
 float sub_141b45ed0(struct s_141b45ed0_0 *a1)
 {
     float v1;
-    uint64_t v2;
+    bool v2;
+    uint64_t v3;
 
     v1 = a1->f0x148_f32;
-    if (v1 != -1.0f) {
-        v2 = sub_145228e90(*(uint8_t *)(a1->f0x48_64 + 1175));
-        if ((uint32_t)v2 <= a1->f0x14c_32) {
+    v2 = f32_unordered(v1, -1.0f);
+    if (f32_lessgreater(v1, -1.0f) || v2) {
+        v3 = sub_145228e90(*(uint8_t *)(a1->f0x48_64 + 1175));
+        if ((uint32_t)v3 <= a1->f0x14c_32) {
             return v1;
         }
     }

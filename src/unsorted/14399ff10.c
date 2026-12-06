@@ -34,7 +34,7 @@ void sub_14399ff10(struct s_14399ff10_0 *a1)
         return;
     }
     v5 = *(ptr_u *)&g_14aab7e28;
-    if ((int32_t)v5->vt->vf2(v5)   < 1) {
+    if (((int32_t (*)(FD_ANYARGS))v5->vt->vf2)(v5)   < 1) {
         return;
     }
     v6 = a1->f0x40_16;

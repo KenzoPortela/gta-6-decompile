@@ -33,7 +33,10 @@ int32_t class_1462184c0__vf86(uint64_t a1, struct s_1426edbd0_1 *a2)
     v2 = (struct s_1426edbd0_32 *)sub_1452f71a0(v1);
     if (v2 != NULL) {
         v3 = v2->f0x10_32;
-        if (((uint8_t)v3 & 2) != 0 || ((v2->f0x14_32 & 0x12) | (v3 & 0x10)) != 0) {
+        if (((uint8_t)v3 & 2) != 0) {
+            return 235;
+        }
+        if (((v2->f0x14_32 & 0x12) | (v3 & 0x10)) != 0) {
             return 235;
         }
     }
@@ -61,7 +64,7 @@ int32_t class_1462184c0__vf86(uint64_t a1, struct s_1426edbd0_1 *a2)
         if (v8 != 0) {
             v9 = sub_1450e52e0(v8 + 16, 117);
             if ((uint32_t)v9 != 0) {
-                if ((uint32_t)sub_144dc06c0((uint32_t)v9) < 1000) {
+                if ((uint32_t)sub_144dc06c0((uint32_t)v9, 117)   < 1000) {
                     return 238;
                 }
             }

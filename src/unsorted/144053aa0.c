@@ -28,7 +28,7 @@ void sub_144053aa0(struct s_144053aa0_0 *a1)
                     sub_144d9c130(v6);
                 }
             }
-            sub_144d9c130(v5);
+            sub_144d9c130(v5, 24);
             v4 = a1->f0x10_16;
         continue_b7:
             v3 = v3 + 1;
@@ -49,7 +49,7 @@ void sub_144053aa0(struct s_144053aa0_0 *a1)
                     sub_144d9c130(v12);
                 }
             }
-            sub_144d9c130(v11);
+            sub_144d9c130(v11, 16);
             v10 = a1->f0x28_16;
         continue_b15:
             v9 = v9 + 1;
@@ -70,7 +70,7 @@ void sub_144053aa0(struct s_144053aa0_0 *a1)
                     sub_144d9c130(v18);
                 }
             }
-            sub_144d9c130(v17);
+            sub_144d9c130(v17, 16);
             v16 = a1->f0x40_16;
         continue_b23:
             v15 = v15 + 1;

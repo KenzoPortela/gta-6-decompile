@@ -38,7 +38,7 @@ int8_t sub_144aa6b90(struct s_144aa6b90_0 *a1, uint8_t a2, uint8_t a3)
     if (v5 == NULL) {
         return 0;
     }
-    ((void (*)(FD_ANYARGS))sub_140959860)(v5->f0x12e8_64,   &v6);
+    sub_140959860(v5->f0x12e8_64,   &v6);
     if (a3 != 0) {
         return as_f32((uint32_t)v6) == 0.0f;
     }

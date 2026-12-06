@@ -36,12 +36,12 @@
 #include "unsorted/14545bfa0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140d3ac60(struct s_140369a80_0 *a1)
+int8_t sub_140d3ac60(struct s_140369a80_0 *a1)
 {
-    sub_140d3ac70(a1); return;
+    return sub_140d3ac70(a1);
 }
 
-void sub_140d3ac70(struct s_140369a80_0 *a1)
+int8_t sub_140d3ac70(struct s_140369a80_0 *a1)
 {
     void *v1;
     uint64_t v2, v7;
@@ -102,5 +102,5 @@ void sub_140d3ac70(struct s_140369a80_0 *a1)
     sub_14011f840();
     sub_140b5c790();
     sub_1432af080();
-    sub_145004160(); return;
+    return sub_145004160();
 }

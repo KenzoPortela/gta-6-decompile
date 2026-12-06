@@ -7,6 +7,7 @@ void sub_140003c30(void *a1, uint32_t a2, uint32_t a3, int32_t a4)
     struct s_140003c30_32 *v1;
     struct s_140003c30_33 *v2;
     void *v3;
+    uint16_t v4;
 
     if (a3 == 0) {
         return;
@@ -28,7 +29,7 @@ void sub_140003c30(void *a1, uint32_t a2, uint32_t a3, int32_t a4)
     if (v2 != NULL) {
         v2->f0x10_8 = v2->f0x10_8 | 0x20;
         v3 = (void *)v2 + ((int64_t)a4 << 1);
-        *(uint16_u *)v3 = *(uint16_u *)v3 - 1;
+        v4 = atomic_add16((uint64_t)v3, 0xffff);
         return;
     }
     return;

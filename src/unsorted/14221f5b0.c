@@ -12,10 +12,10 @@ int32_t sub_14221f5b0(void *a1)
         return 0;
     }
     v1 = *(uint8_t *)a1;
+    v2 = v1;
     if (v1 == 0) {
         return 0;
     }
-    v2 = v1;
     v3 = 0;
     do {
         if ((int8_t)v2 >= 0) {

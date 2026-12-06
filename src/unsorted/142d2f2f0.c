@@ -9,8 +9,8 @@ void *sub_142d2f2f0(void *a1, uint32_t a2)
 
     v1 = (void *)sub_140504440(a1, a2, 0xb470c8b0);
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 50)(v1, __noarg, 0xb470c8b0)   != 0) {
-            v2 = (uint8_t)VCALL(v1, 1)(v1, 0x62a60362)   != 0 ? v1 : NULL;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 50))(v1, __noarg, 0xb470c8b0)   != 0) {
+            v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x62a60362)   != 0 ? v1 : NULL;
             return v2;
         }
     }

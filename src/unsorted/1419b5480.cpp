@@ -33,11 +33,11 @@ void class_1466b6db0::vf138()
     }
     if (this->f0x39c_8 == 0) {
         if ((uint8_t)sub_144ee7100(v2) != 0) {
-            sub_14038b5b0(((void *)(v3->f0x700_64)));
+            sub_14038b5b0(v3->f0x700_64);
         }
     }
     if (v2->f0xfa_8 <= 6) {
-        sub_1419b5530(((struct s_1408a3b40_0 *)(sub_144e24670(v2->f0x9c_32) + 3272))); return;
+        sub_1419b5530(sub_144e24670(v2->f0x9c_32) + 3272); return;
     }
     return;
 }

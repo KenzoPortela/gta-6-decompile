@@ -163,22 +163,25 @@ int8_t sub_14079c2f0(struct s_14079c2f0_0 *a1)
         v4 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
         if (v4 != NULL) {
             v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-            if (((v5 >> 17) & 0x3ff) == v1 >> 22 && (v6 = v4->f0x30_32, (v5 & v6) == v6)) {
-                v7 = v4->f0x0_64;
-                if (v7 != 0) {
-                    v8 = sub_1453c80d0(a1->f0x28_64, v7 + (uint32_t)v3 * v4->f0x8_32);
-                    if ((uint8_t)sub_145311e60(v2) == 0) {
-                        return 0;
+            if (((v5 >> 17) & 0x3ff) == v1 >> 22) {
+                v6 = v4->f0x30_32;
+                if ((v5 & v6) == v6) {
+                    v7 = v4->f0x0_64;
+                    if (v7 != 0) {
+                        v8 = sub_1453c80d0(a1->f0x28_64, v7 + (uint32_t)v3 * v4->f0x8_32);
+                        if ((uint8_t)sub_145311e60(v2) == 0) {
+                            return 0;
+                        }
+                        if ((uint8_t)v8 == 0) {
+                            v9 = a1->f0x78_32;
+                            goto L_b8;
+                        }
+                        v10 = movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)((void *)a1 + 160)));
+                        if ((~(uint8_t)v10 & 7) == 0) {
+                            return 0;
+                        }
+                        return a1->f0xc5_8;
                     }
-                    if ((uint8_t)v8 == 0) {
-                        v9 = a1->f0x78_32;
-                        goto L_b8;
-                    }
-                    v10 = movemask32x4(v_fcmp_oeq32x4(0, *(uint128_u *)((void *)a1 + 160)));
-                    if ((~(uint8_t)v10 & 7) == 0) {
-                        return 0;
-                    }
-                    return a1->f0xc5_8;
                 }
             }
         }
@@ -236,7 +239,11 @@ int8_t sub_14079c3e0(uint32_t a1, uint32_t a2)
         return v1;
     }
     v8 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v6 << 2));
-    if (((v8 >> 17) & 0x3ff) != a2 >> 22 || (v9 = v7->f0x30_32, (v8 & v9) != v9)) {
+    if (((v8 >> 17) & 0x3ff) != a2 >> 22) {
+        return v1;
+    }
+    v9 = v7->f0x30_32;
+    if ((v8 & v9) != v9) {
         return v1;
     }
     v10 = v7->f0x0_64;
@@ -288,7 +295,11 @@ int32_t sub_14079c4f0(uint32_t a1, uint32_t a2)
         return v1;
     }
     v8 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v6 << 2));
-    if (((v8 >> 17) & 0x3ff) != a2 >> 22 || (v9 = v7->f0x30_32, (v8 & v9) != v9)) {
+    if (((v8 >> 17) & 0x3ff) != a2 >> 22) {
+        return v1;
+    }
+    v9 = v7->f0x30_32;
+    if ((v8 & v9) != v9) {
         return v1;
     }
     v10 = v7->f0x0_64;
@@ -466,7 +477,11 @@ int8_t sub_14079c980(uint32_t a1, uint32_t a2)
         return 0;
     }
     v7 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v5 << 2));
-    if (((v7 >> 17) & 0x3ff) != a2 >> 22 || (v8 = v6->f0x30_32, (v7 & v8) != v8)) {
+    if (((v7 >> 17) & 0x3ff) != a2 >> 22) {
+        return 0;
+    }
+    v8 = v6->f0x30_32;
+    if ((v7 & v8) != v8) {
         return 0;
     }
     v9 = v6->f0x0_64;
@@ -524,7 +539,7 @@ int8_t sub_14079ca80(struct s_14079ca80_0 *a1, void *a2)
     return 0;
 }
 
-uint128_t sub_14079cb80(void *a1, void *a2, struct s_14079cb80_2 *a3, void *a4)
+void sub_14079cb80(void *a1, void *a2, struct s_14079cb80_2 *a3, void *a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15;
     float v16, v17, v18;
@@ -555,10 +570,9 @@ uint128_t sub_14079cb80(void *a1, void *a2, struct s_14079cb80_2 *a3, void *a4)
         v16 = *(float_u *)&g_1492dceb0;
         v17 = *(float_u *)&g_1492dceb4;
         local_78 = v1;
+        v18 = (v17 - v16) * (1.0f - as_f32((uint32_t)v15)) / (1.0f - as_f32((uint32_t)v12)) + v16;
         sub_144dc3790(&local_78, local_58);
-        v18 = (v17 - v16) * (1.0f - as_f32((uint32_t)v15)) / (1.0f - as_f32((uint32_t)v12)) + v16 + *(float_u *)&local_58[8];
-        a3->f0x8_f32 = v18;
-        v12 = (uint128_t)as_u32(v18);
+        a3->f0x8_f32 = v18 + *(float_u *)&local_58[8];
     }
-    return v12;
+    return;
 }

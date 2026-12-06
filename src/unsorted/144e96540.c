@@ -1,10 +1,10 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/144e96540.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/144e96580.h"
 
-void sub_144e96540(struct s_144e96540_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5)
+uint64_t sub_144e96540(struct s_144e96540_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5)
 {
     void *v1;
     uint32_t v2;
@@ -16,6 +16,5 @@ void sub_144e96540(struct s_144e96540_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
     *(uint32_u *)&local_18[4] = a3;
     *(uint32_u *)&local_18[8] = a4;
     *(uint32_u *)&local_18[12] = v2;
-    sub_144e96580(v1, local_18, 4, 0);
-    return;
+    return sub_144e96580(v1, local_18, 4, 0);
 }

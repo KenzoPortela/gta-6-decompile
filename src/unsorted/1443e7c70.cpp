@@ -13,7 +13,7 @@
 #include "unsorted/144f39a00.h"
 #include "unsorted/1452f7180.h"
 
-int8_t class_146620050::vf4(struct s_140096f50_48 *a2)
+int8_t class_146620050::vf4(struct s_140096f50_44 *a2)
 {
     struct s_1443e7c70_32 *v1, *v2, *v3;
     void *v4;
@@ -22,7 +22,7 @@ int8_t class_146620050::vf4(struct s_140096f50_48 *a2)
     uint64_t v8, v9, v13, v14, v15;
     struct s_1443e7c70_34 *v10;
 
-    v1 = (struct s_1443e7c70_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x10_32);
+    v1 = (struct s_1443e7c70_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 == NULL) {
         return 0;
     }
@@ -44,14 +44,14 @@ int8_t class_146620050::vf4(struct s_140096f50_48 *a2)
     if (v6 != 0) {
         v7 = v6;
     } else {
-        v8 = sub_1415b9ab0(((struct class_1463e5de0 *)(v1->f0x20_64)), v1->f0x9c_32, this->f0x18_32, this->f0x14_32, 0, 0, 0, ((uint64_t)(v3)));
+        v8 = sub_1415b9ab0(v1->f0x20_64, v1->f0x9c_32, this->f0x18_32, this->f0x14_32, 0, 0, 0, v3);
         if ((uint8_t)v8 != 0) {
             return (v8 & 0xffffffffffffff00) | 1;
         }
         v7 = this->f0x1c_8;
     }
     if ((v7 & 1) != 0 || this->f0x1d_8 == 1) {
-        v9 = sub_1415b9ab0(((struct class_1463e5de0 *)(v1->f0x20_64)), v1->f0x9c_32, this->f0x18_32, this->f0x14_32, 0, 0, 1, ((uint64_t)(v3)));
+        v9 = sub_1415b9ab0(v1->f0x20_64, v1->f0x9c_32, this->f0x18_32, this->f0x14_32, 0, 0, 1, v3);
         if ((uint8_t)v9 != 0) {
             return (v9 & 0xffffffffffffff00) | 1;
         }
@@ -68,8 +68,8 @@ int8_t class_146620050::vf4(struct s_140096f50_48 *a2)
         v12 = this->f0x18_32;
         if (v12 != -1 && v10->f0x18cc_32 == v12) {
             v13 = sub_143af9a70(v11);
-            v14 = ((uint64_t)(sub_1411ffe60((uint32_t)v13)));
-            v15 = sub_1415b9ab0(((struct class_1463e5de0 *)(v1->f0x20_64)), v1->f0x9c_32, this->f0x18_32, this->f0x14_32, 0, 0, 1, v14);
+            v14 = sub_1411ffe60((uint32_t)v13);
+            v15 = sub_1415b9ab0(v1->f0x20_64, v1->f0x9c_32, this->f0x18_32, this->f0x14_32, 0, 0, 1, v14);
             return v15;
         }
     }

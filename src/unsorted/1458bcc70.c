@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1458bcc70.h"
+#include "unsorted/140057650.h"
 #include "unsorted/1408cefd0.h"
 #include "unsorted/140c884b0.h"
 #include "unsorted/14378cf50.h"
@@ -10,12 +11,12 @@ uint64_t sub_1458bcc70(void)
     return sub_1458bcc80();
 }
 
-uint64_t sub_1458bcc80(void)
+struct class_14659e650 *sub_1458bcc80(void)
 {
-    uint64_t v1;
+    struct class_14659e650 *v1;
 
-    v1 = *(uint64_u *)&g_146bc2d28;
-    if (v1 == 0) {
+    v1 = *(ptr_u *)&g_146bc2d28;
+    if (v1 == NULL) {
         return sub_140c884b0(&g_146bc2d28, sub_1408cefd0);
     }
     return v1;

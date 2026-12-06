@@ -32,9 +32,8 @@ void sub_140a614b0(struct s_140a614b0_0 *a1, struct s_140a614b0_1 *a2)
         v3 = a1->f0x0_64;
         for (;;) {
             *(uint16_u *)v1 = (uint16_t)(v3 >> 32);
-            v4 = a1->f0x0_64;
+            v4 = atomic_cas64((uint64_t)a1, v3, (uint32_t)(v3 + 1) | (((v3 & 0xffff000000000000) | v2) + 0x1000000000000));
             v5 = v3 == v4;
-            a1->f0x0_64 = v5 ? (uint32_t)(v3 + 1) | (((v3 & 0xffff000000000000) | v2) + 0x1000000000000) : v4;
             if (v3 != v4) {
                 v3 = v5 ? v3 : v4;
             } else {

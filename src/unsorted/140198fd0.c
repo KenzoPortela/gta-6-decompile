@@ -109,7 +109,7 @@ void sub_140199190(struct s_140199190_0 *a1, struct s_140199190_1 *a2)
         }
         v6 = a2->f0x540_64;
         if (v6 != 0) {
-            if ((uint8_t)((fn_t)v6)(a1, v3, a2->f0x550_64)   == 0) goto continue_b25;
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v6))(a1, v3, a2->f0x550_64)   == 0) goto continue_b25;
         }
         if (a2->f0x548_64 == 0) goto continue_b25;
         v7 = v3 + 4;
@@ -131,11 +131,11 @@ void sub_140199190(struct s_140199190_0 *a1, struct s_140199190_1 *a2)
                         v18 = v_fmul32x4(v17, *(uint128_u *)((void *)a1 + 96));
                         *(uint128_t *)v11 = v18;
                         *(uint128_t *)v11 = v_fadd32x4(v18, *(uint128_u *)a1->f0xe0_64);
-                        goto continue_1401993ad;
+                        goto continue_b19;
                     }
                 }
                 *(uint128_t *)v11 = *(uint128_t *)(a1->f0x78_64 + ((uint32_t)v13 << 4));
-            continue_1401993ad:
+            continue_b19:
                 v19 = *(uint32_u *)v7;
                 v10 = v10 + 1;
                 v9 = v19;

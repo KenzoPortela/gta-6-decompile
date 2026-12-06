@@ -22,9 +22,11 @@ int8_t vf5(struct s_140086830_43 *a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14650c800) == 24, "");
 
+struct class_14650c800;
+
 extern const uint8_t g_14650c800[];
 
-void sub_143796900(void);
+struct class_14650c800 *sub_143796900(void);
 
 #ifdef __cplusplus
 }

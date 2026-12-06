@@ -9,7 +9,7 @@ int8_t class_146208640::vf27()
     struct s_141f96df0_32 *v1;
     uint8_t v2;
 
-    if ((uint8_t)this->vt->vf143(this)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf143)(this)   != 0) {
         return 0;
     }
     v1 = (struct s_141f96df0_32 *)this->f0x1a8_64;

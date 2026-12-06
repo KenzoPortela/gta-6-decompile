@@ -4,7 +4,7 @@
 
 void sub_1413da720(uint64_t a1, void *a2)
 {
-    uint64_t v1, v9;
+    uint64_t v1, v9, v11;
     uint32_t v2, v8;
     void *v3;
     v256_t v4, v5, v6, v7, v10;
@@ -34,9 +34,10 @@ void sub_1413da720(uint64_t a1, void *a2)
     for (;;) {
         v10 = *(v256_u *)(a2 + (v9 << 2));
         __unknown("unlifted vcvtps2ph mem=rw",   v9,   a1,   trunc128_256(v10),   extract128_256(v10, 128));
+        v11 = v9 + 8;
         if ((uint32_t)v9 > 1399) {
             return;
         }
-        v9 = v9 + 8;
+        v9 = v11;
     }
 }

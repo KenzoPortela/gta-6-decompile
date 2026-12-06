@@ -39,7 +39,7 @@ extern uint32_t g_1474556f8;
 int8_t class_146196bd0__vf0(uint64_t a1, void *a2);
 void *class_146196bd0__vf1(uint64_t a1, void *a2);
 int32_t class_146196bd0__vf4(void);
-void class_146196bd0__vf6(uint64_t a1, uint64_t a2, void *a3);
+uint64_t class_146196bd0__vf6(uint64_t a1, uint64_t a2, void *a3);
 struct class_14659e650 *class_146196bd0__vf16(void);
 struct s_14224b450_1 *sub_14224b450(uint64_t a1, struct s_14224b450_1 *a2);
 int8_t sub_14224b460(struct s_14224b460_0 *a1, uint16_t a2);

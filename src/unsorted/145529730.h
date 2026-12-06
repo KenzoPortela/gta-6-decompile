@@ -56,7 +56,7 @@ extern uint8_t g_149e2faa4;
 extern uint8_t g_149e2fab4;
 extern uint8_t g_149e2fb14;
 
-float sub_145529730(struct class_14662f2f0 *a1);
+void sub_145529730(struct class_14662f2f0 *a1);
 
 #ifdef __cplusplus
 }

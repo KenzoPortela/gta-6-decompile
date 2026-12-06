@@ -12,10 +12,11 @@ uint64_t sub_14495be80(void *a1)
     return VCALL(a1, 10)(a1);
 }
 
-void sub_14495bea0(struct s_14495bea0_0 *a1)
+int32_t sub_14495bea0(struct s_14495bea0_0 *a1)
 {
     struct s_14495bea0_32 *v1;
-    uint64_t v2, v3, v4, v5, v6;
+    uint64_t v2, v3, v4, v5;
+    int64_t v6;
     uint64_t local_10;
 
     v1 = (struct s_14495bea0_32 *)a1->f0x0_64;
@@ -32,5 +33,5 @@ void sub_14495bea0(struct s_14495bea0_0 *a1)
     }
     v6 = sub_14495be80(v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v6;
-    return;
+    return v6;
 }

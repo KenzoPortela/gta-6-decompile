@@ -18,7 +18,7 @@ int32_t sub_14495c080(void *a1)
     return (v1 & 0xffffffffffffff00) | ((a1 != NULL) & (uint8_t)rax);
 }
 
-void sub_14495c0b0(struct s_14495c0b0_0 *a1)
+int8_t sub_14495c0b0(struct s_14495c0b0_0 *a1)
 {
     struct s_14495c0b0_32 *v1;
     uint64_t v2, v3, v4, v5, v6;
@@ -38,5 +38,5 @@ void sub_14495c0b0(struct s_14495c0b0_0 *a1)
     }
     v6 = sub_14495c080(v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v6;
-    return;
+    return v6;
 }

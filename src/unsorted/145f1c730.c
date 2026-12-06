@@ -6,8 +6,8 @@
 
 uint64_t sub_145f1c730(struct s_145f1c730_0 *a1, void *a2)
 {
-    uint64_t v1, v2, v5, v6, v7;
-    void *v3, *v4;
+    uint64_t v1, v2, v5, v7, v8;
+    void *v3, *v4, *v6;
 
     if (a1 == NULL) {
         return 0xffffffffffffffff;
@@ -26,13 +26,14 @@ uint64_t sub_145f1c730(struct s_145f1c730_0 *a1, void *a2)
     if (v5 == (uint64_t)a2) {
         return v2;
     }
+    v6 = (void *)a1 + 16;
     do {
-        v6 = *(uint64_u *)v4;
-        if (v6 == -1) {
+        v7 = *(uint64_u *)v4;
+        if (v7 == -1) {
             return 0xffffffffffffffff;
         }
-        v4 = (void *)a1 + 16 + v6 * 24;
-        v7 = *(uint64_u *)(v4 + 8);
-    } while (((v7 ^ (uint64_t)a2) | ((v1 & v7) ^ v2)) != 0);
-    return v6;
+        v4 = v6 + v7 * 24;
+        v8 = *(uint64_u *)(v4 + 8);
+    } while (((v8 ^ (uint64_t)a2) | ((v1 & v8) ^ v2)) != 0);
+    return v7;
 }

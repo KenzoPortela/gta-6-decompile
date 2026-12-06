@@ -50,7 +50,7 @@ int32_t sub_144aa71c0(struct s_144aa71c0_0 *a1)
     if ((uint8_t)sub_145430270(v5, 1) != 0) {
         return 3;
     }
-    v6 = (struct s_144aa71c0_33 *)sub_144db6340(v4);
+    v6 = (struct s_144aa71c0_33 *)sub_144db6340(v4, 1);
     if (v6 == NULL) {
         return 6;
     }

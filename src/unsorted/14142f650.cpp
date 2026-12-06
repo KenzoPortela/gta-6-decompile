@@ -10,28 +10,28 @@
 struct class_14659d3e0 *class_14659d3e0::vf0(uint32_t a2)
 {
     struct s_14142f650_32 *v1;
-    uint32_t v2, v4, v5;
-    uint64_t v3, v6, v7;
-    bool v8;
+    uint32_t v2, v4, v5, v6, v8;
+    uint64_t v3, v7, v9;
+    bool v10;
 
     this->ctor_2();
     if (a2 == 0) {
         return this;
     }
-    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999b200));
+    v1 = *(ptr_u *)&g_14999b200;
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = v1->f0x20_64;
     v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x7f000000) | v2) + 0x1000000;
     v5 = (v4 & 0x7f000000) != 0 ? v4 : (v2 & 0xffffff) | 0x1000000;
-    v1->f0x10_32 = v1->f0x10_32 - 1;
-    v6 = v5 & 0xffffff;
+    v6 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+    v7 = v5 & 0xffffff;
+    v8 = v5 & 0x7f000000;
     for (;;) {
-        *(uint32_u *)(v1->f0x28_64 + (v6 << 2)) = ((uint32_t)v3 & 0xffffff) | (v5 & 0x7f000000);
-        v7 = v1->f0x20_64;
-        v8 = v3 == v7;
-        v1->f0x20_64 = v8 ? ((v3 & 0xffffffff00000000) | v6) + 0x100000000 : v7;
-        if (v3 != v7) {
-            v3 = v8 ? v3 : v7;
+        *(uint32_u *)(v1->f0x28_64 + (v7 << 2)) = ((uint32_t)v3 & 0xffffff) | v8;
+        v9 = atomic_cas64((uint64_t)&v1->f0x20_64, v3, ((v3 & 0xffffffff00000000) | v7) + 0x100000000);
+        v10 = v3 == v9;
+        if (v3 != v9) {
+            v3 = v10 ? v3 : v9;
         } else {
             break;
         }
@@ -47,31 +47,31 @@ void class_14659d3e0::ctor_2()
     int64_t v1;
     struct s_14142f860_0 *v2;
     struct s_14142f730_32 *v3;
-    uint32_t v4, v5, v7;
-    uint64_t v6, v8, v9, v11;
-    bool v10;
+    uint32_t v4, v5, v7, v8, v10;
+    uint64_t v6, v9, v11, v13;
+    bool v12;
 
-    this->vt = ((struct class_14659d3e0_vtbl *)((void *)&g_14659d3e0));
+    this->vt = (void *)&g_14659d3e0;
     if ((int32_t)this->f0x14_32 >= 1) {
         v1 = 0;
         do {
-            v2 = ((struct s_1412d3cd0_0 *)(*(ptr_u *)(this->f0x18_64 + (v1 << 3))));
+            v2 = *(ptr_u *)(this->f0x18_64 + (v1 << 3));
             if (v2 == NULL) goto continue_b6;
             sub_14142f860(v2);
-            v3 = ((struct class_146628a10 *)(*(ptr_u *)&g_14999b1f8));
+            v3 = *(ptr_u *)&g_14999b1f8;
             v4 = ((uint64_t)v2 - v3->f0x0_64) / v3->f0x8_32;
             v5 = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2)) & 0xfffe0000) | v4;
             v6 = v3->f0x20_64;
             v7 = v5 < 0xfffe0000 ? v5 + 0x20000 : (v4 & 0x1ffff) | 0x20000;
-            v3->f0x10_32 = v3->f0x10_32 - 1;
-            v8 = v7 & 0x1ffff;
+            v8 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
+            v9 = v7 & 0x1ffff;
+            v10 = v7 & 0xfffe0000;
             for (;;) {
-                *(uint32_u *)(v3->f0x28_64 + (v8 << 2)) = ((uint32_t)v6 & 0x1ffff) | (v7 & 0xfffe0000);
-                v9 = v3->f0x20_64;
-                v10 = v6 == v9;
-                v3->f0x20_64 = v10 ? ((v6 & 0xffffffff00000000) | v8) + 0x100000000 : v9;
-                if (v6 != v9) {
-                    v6 = v10 ? v6 : v9;
+                *(uint32_u *)(v3->f0x28_64 + (v9 << 2)) = ((uint32_t)v6 & 0x1ffff) | v10;
+                v11 = atomic_cas64((uint64_t)&v3->f0x20_64, v6, ((v6 & 0xffffffff00000000) | v9) + 0x100000000);
+                v12 = v6 == v11;
+                if (v6 != v11) {
+                    v6 = v12 ? v6 : v11;
                 } else {
                     break;
                 }
@@ -84,9 +84,9 @@ void class_14659d3e0::ctor_2()
         } while (v1 < (int32_t)this->f0x14_32);
     }
     this->f0x14_32 = 0;
-    v11 = this->f0x18_64;
-    if (v11 != 0) {
-        sub_144d9c130(v11);
+    v13 = this->f0x18_64;
+    if (v13 != 0) {
+        sub_144d9c130(v13);
     }
     this->f0x10_32 = 0;
     this->f0x18_64 = 0;

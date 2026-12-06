@@ -6,9 +6,9 @@
 #include "unsorted/14355a3b0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_145d5ca20(void)
+int32_t sub_145d5ca20(void)
 {
     *(ptr_u *)&g_148d58bd0 = (void *)&g_148d58bd8;
     *(uint64_u *)&g_148d58bc8 = 512;
-    atexit(sub_14355a3b0); return;
+    return atexit(sub_14355a3b0);
 }

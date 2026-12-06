@@ -3,14 +3,14 @@
 #include "unsorted/142d31770.h"
 #include "unsorted/144d9a260.h"
 
-void sub_142d31770(void)
+struct class_1463752b0 *sub_142d31770(void)
 {
     struct class_1463752b0 *v1;
 
-    v1 = (struct class_1463752b0 *)sub_144d9c160(48);
+    v1 = (struct class_1463752b0 *)sub_144d9c160(48, 8);
     if (v1 != NULL) {
         v1->f0xc_64 = 0;
         v1->vt = (void *)&g_1463752b0;
     }
-    return;
+    return v1;
 }

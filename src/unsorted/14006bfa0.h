@@ -67,7 +67,9 @@ struct s_14006bfa0_0 {
             uint8_t f0x41c_8;
         };
         struct __attribute__((packed)) {
-            uint8_t _pad1_0x0[44];
+            uint8_t _pad1_0x0[36];
+            uint32_t f0x24_32;
+            uint8_t _pad1_0x28[4];
             uint32_t f0x2c_32;
             uint64_t f0x30_64;
             uint8_t _pad1_0x38[40];

@@ -20,6 +20,6 @@ void sub_145b43780(void)
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     sub_141c86590(local_20, 0x25d0e3c9, 0);
     v1 = *(ptr_u *)&g_149844898;
-    sub_1413ec8b0(sub_141549b40(v1->f0x628_32, v1->f0x630_64, 0xc0fdf1ee), 1);
+    sub_1413ec8b0(sub_141549b40(v1->f0x628_32, v1->f0x630_64, 0xc0fdf1ee), 1, 238);
     return;
 }

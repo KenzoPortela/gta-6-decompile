@@ -40,7 +40,7 @@ int8_t sub_141857270(struct s_141857270_0 *a1, struct s_141857270_1 *a2, uint64_
             if (v3 == NULL) {
                 v4 = 0;
             } else {
-                v4 = (uint8_t)VCALL(v3, 16)(v3, &g_149e40500);
+                v4 = ((uint8_t (*)(FD_ANYARGS))VCALL(v3, 16))(v3, &g_149e40500);
             }
             v5 = (struct s_141857270_36 *)sub_1401b01d0(a2->f0x9c_32);
             if (v5 != NULL) {

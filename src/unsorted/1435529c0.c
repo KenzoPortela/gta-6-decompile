@@ -6,7 +6,7 @@
 #include "unsorted/142493550.h"
 #include "unsorted/144faf600.h"
 
-void sub_1435529c0(void)
+uint64_t sub_1435529c0(void)
 {
     struct s_144faf600_0 *v1;
     struct s_144faf600_0 *v2;
@@ -27,5 +27,5 @@ void sub_1435529c0(void)
         sub_144faf600(v3);
         *(uint64_u *)&g_148d3b948 = 0;
     }
-    sub_142495980(&g_148d3b938); return;
+    return sub_142495980(&g_148d3b938);
 }

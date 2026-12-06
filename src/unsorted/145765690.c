@@ -9,7 +9,7 @@ void *sub_145765690(void *a1)
     if (a1 == NULL) {
         v1 = NULL;
     } else {
-        v1 = (uint8_t)VCALL(a1, 1)(a1, 0xc261b563)   != 0 ? a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0xc261b563)   != 0 ? a1 : NULL;
     }
     return v1;
 }

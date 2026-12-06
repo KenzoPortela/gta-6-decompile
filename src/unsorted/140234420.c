@@ -7,7 +7,7 @@
 
 uint64_t sub_140234420(struct s_140234420_0 *a1)
 {
-    if (__builtin_expect(!!((uint8_t)sub_140234450() != 0), 0)) {
+    if ((uint8_t)sub_140234450() != 0) {
         return 0xffffffff;
     }
     return sub_140234490(a1->f0x40_32);
@@ -31,13 +31,15 @@ int8_t sub_140234480(void)
 int64_t sub_140234490(uint32_t a1)
 {
     int32_t v1;
-    float v2;
+    bool v2;
+    float v3;
 
     v1 = (uint32_t)sub_143eaf5d0();
+    v2 = v1 == 40;
     if (v1 > 59) {
-        v2 = 0.5f;
+        v3 = 0.5f;
     } else {
-        v2 = *(float_u *)(g_146164c70 + ((uint64_t)(v1 == 40) << 2));
+        v3 = *(float_u *)(g_146164c70 + ((uint64_t)v2 << 2));
     }
-    return f32_to_i64_trunc(f32_round_ceil(v2 * (float)(int64_t)(uint64_t)a1));
+    return f32_to_i64_trunc(f32_round_ceil(v3 * (float)(int64_t)(uint64_t)a1));
 }

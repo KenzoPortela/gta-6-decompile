@@ -4,6 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_143b665e0_0 s_1409f56d0_0
+#define s_143b66090_32 s_143b66090_16
 #define s_143b66180_32 s_140001550_32
 #define s_143b66180_33 s_140003a10_33
 #define s_143b66210_32 s_1401338a0_32
@@ -14,14 +15,14 @@ extern "C" {
 #define s_143b665e0_35 s_140003a10_33
 #define s_1409f56d0_0 s_140073030_34
 
-struct s_143b66090_32 {
+struct s_143b66090_16 {
     uint8_t _pad_0x0[156];
     uint32_t f0x9c_32;
     uint8_t _pad_0xa0[1];
     uint32_t f0xa1_32;
     uint8_t f0xa5_8;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_143b66090_32) == 166, "");
+_Static_assert(sizeof(struct s_143b66090_16) == 166, "");
 struct s_143b66210_0 {
     uint8_t _pad_0x0[16];
     union { uint32_t f0x10_32; float f0x10_f32; };
@@ -62,7 +63,7 @@ void sub_143b65ec0(void);
 void sub_143b65f80(void);
 uint64_t sub_143b66070(float a1);
 void sub_143b66090(uint64_t a1, void *a2, float a3, uint32_t a4, uint32_t a5);
-float sub_143b66160(float a1);
+void sub_143b66160(float a1);
 void sub_143b66180(uint8_t a1);
 int8_t sub_143b66210(struct s_143b66210_0 *a1);
 uint64_t sub_143b665a0(float a1);

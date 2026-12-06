@@ -6,12 +6,12 @@
 
 int8_t sub_140039400(uint64_t a1)
 {
-    uint64_t v1;
+    uint64_t v1, v5;
     struct s_140039400_33 *v2;
     struct s_140039400_34 *v3;
     struct s_140039400_35 *v4;
-    uint8_t v5;
-    uint16_t v6;
+    uint8_t v6;
+    uint16_t v7;
 
     v1 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)a1 << 4);
     if (*(uint16_u *)(v1 + 8) != (uint16_t)(a1 >> 16)) {
@@ -26,13 +26,14 @@ int8_t sub_140039400(uint64_t a1)
     if (v4 == NULL) {
         return 0;
     }
-    v5 = 1;
+    v5 = a1 >> 32;
+    v6 = 1;
     if ((uint16_t)(a1 >> 32) == 0xfffe || v4->f0x10_8 != 6) {
-        return v5;
+        return v6;
     }
-    v6 = (uint16_t)sub_1403dc2f0(v2, a1 >> 32);
-    if (v6 != 0xffff && v6 < v4->f0x9a_16) {
-        return *(uint64_u *)(v4->f0x70_64 + ((uint64_t)v6 << 3)) != 0;
+    v7 = (uint16_t)sub_1403dc2f0(v2, v5);
+    if (v7 != 0xffff && v7 < v4->f0x9a_16) {
+        return *(uint64_u *)(v4->f0x70_64 + ((uint64_t)v7 << 3)) != 0;
     }
     return 0;
 }

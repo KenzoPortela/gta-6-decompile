@@ -12,7 +12,7 @@ void class_1463f7ba0::vf44(void *a2)
     if (a2 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(a2, 30)(a2, 2)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 30))(a2, 2)   != 0) {
         return;
     }
     v1 = this->f0x1c_32;
@@ -24,7 +24,7 @@ void class_1463f7ba0::vf44(void *a2)
         v3 = (void *)sub_144d9c140(8, (uint64_t)v4 << 3);
         v5 = this->f0x1c_32;
         if (v5 != 0) {
-            memcpy(v3, ((void *)(this->f0x20_64)), (uint64_t)v5 << 3);
+            memcpy(v3, this->f0x20_64, (uint64_t)v5 << 3);
         }
         v6 = this->f0x20_64;
         if (v6 != 0) {
@@ -35,6 +35,6 @@ void class_1463f7ba0::vf44(void *a2)
         v2 = this->f0x1c_32;
     }
     this->f0x1c_32 = v2 + 1;
-    *(ptr_u *)(((char *)(v3)) + ((uint64_t)(uint32_t)v2 << 3)) = a2;
+    *(ptr_u *)(v3 + ((uint64_t)(uint32_t)v2 << 3)) = a2;
     return;
 }

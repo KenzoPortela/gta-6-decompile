@@ -19,7 +19,7 @@ struct s_140040ec0_56;
 struct s_140040ec0_56;
 struct s_140040ec0_56;
 
-uint64_t sub_141adf090(struct s_141adf090_0 *a1, struct s_141adf090_1 *a2, void *a3, uint128_t a4, uint64_t a5);
+void sub_141adf090(struct s_141adf090_0 *a1, struct s_141adf090_1 *a2, void *a3, uint128_t a4, uint64_t a5);
 int8_t sub_141adfaa0(struct s_141adfce0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5);
 int8_t sub_141adfce0(struct s_141adfce0_0 *a1, void *a2, void *a3, void *a4);
 void sub_141ae0070(struct s_141ae0070_0 *a1, struct s_141ae0070_1 *a2, void *a3, void *a4);

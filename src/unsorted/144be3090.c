@@ -5,7 +5,7 @@
 #include "unsorted/140adf130.h"
 #include "unsorted/1424cec10.h"
 
-void sub_144be3090(uint32_t a1, uint8_t a2)
+void sub_144be3090(uint32_t a1, uint64_t a2)
 {
     struct s_144be3090_32 *v1;
     uint32_t v2;
@@ -21,7 +21,7 @@ void sub_144be3090(uint32_t a1, uint8_t a2)
     for (; v3 != NULL; v3 = v3->f0x199e0_64) {
         if (v3->f0x0_32 == a1) {
             v4 = (void *)v3 + 16;
-            sub_1424d0e50(v4, a2); return;
+            sub_1424d0e50(v4, (uint8_t)a2); return;
         }
     }
     return;

@@ -3,7 +3,6 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_14420d760_39 s_1400016d0_33
 #define s_14420d760_45 s_1400016d0_33
 #define s_14420dc10_1 s_1400016d0_33
 #define s_14420de10_32 s_1400016d0_33
@@ -28,7 +27,7 @@ extern "C" {
 #define s_14420d760_48 s_143529ad0_59
 #define s_14420d760_49 s_140013a90_34
 #define s_14420d760_52 s_140014c20_0
-#define s_14420d760_53 s_1401f7500_130
+#define s_14420d760_53 s_1401f7500_127
 #define s_14420dd30_32 s_140057c80_38
 #define s_14420dd30_33 s_14419d700_33
 #define s_14420de10_34 s_140221a80_32
@@ -76,6 +75,14 @@ struct s_14420d760_38 {
     uint64_t f0x10_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14420d760_38) == 24, "");
+struct s_14420d760_39 {
+    uint64_t f0x0_64;
+    uint8_t _pad_0x8[392];
+    uint64_t f0x190_64;
+    uint8_t _pad_0x198[296];
+    uint64_t f0x2c0_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14420d760_39) == 712, "");
 struct s_14420d760_41 {
     uint8_t _pad_0x0[16];
     uint64_t f0x10_64;
@@ -241,11 +248,11 @@ void *class_1465b6020__vf2(uint64_t a1, void *a2);
 void sub_14420d670(struct class_1465b6020 *a1);
 void sub_14420d760(struct class_1465b6020 *a1);
 void sub_14420db90(struct class_1465b6020 *a1);
-int32_t sub_14420dbf0(struct class_1465b6020 *a1);
-int8_t sub_14420dc10(struct class_1465b6020 *a1, struct s_14420dc10_1 *a2);
+void sub_14420dbf0(struct class_1465b6020 *a1);
+void sub_14420dc10(struct class_1465b6020 *a1, struct s_14420dc10_1 *a2);
 void sub_14420dd30(struct s_14420dd30_0 *a1, struct s_14050e960_0 *a2);
-int32_t sub_14420de10(struct class_1465b6020 *a1);
-uint128_t sub_14420df60(struct class_1465b6020 *a1, void *a2);
+void sub_14420de10(struct class_1465b6020 *a1);
+void sub_14420df60(struct class_1465b6020 *a1, void *a2);
 void sub_14420dff0(struct class_1465b6020 *a1, uint128_t a2);
 struct s_14420e120_0 *sub_14420e120(struct s_14420e120_0 *a1, struct s_144d9e2f0_0 *a2, uint64_t a3);
 void sub_14420e190(struct class_1465b6020 *a1, void *a2);

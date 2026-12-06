@@ -26,7 +26,9 @@ int8_t sub_143b236a0(void)
         v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
         if (v6 == NULL) goto continue_b8;
         v7 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));
-        if (((v7 >> 17) & 0x3ff) != v4 >> 22 || (v8 = v6->f0x30_32, (v7 & v8) != v8)) goto continue_b8;
+        if (((v7 >> 17) & 0x3ff) != v4 >> 22) goto continue_b8;
+        v8 = v6->f0x30_32;
+        if ((v7 & v8) != v8) goto continue_b8;
         v9 = (void *)v6->f0x0_64;
         if (v9 != NULL) {
             sub_141122670(*(uint32_u *)(v9 + (uint32_t)v5 * v6->f0x8_32 + 156));

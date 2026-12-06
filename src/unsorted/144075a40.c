@@ -58,7 +58,7 @@ int32_t sub_144075a40(struct class_1465a06b0 *a1, void *a2, int32_t a3, void *a4
             }
             if ((uint32_t)sub_144076b20(a1, local_c8) != 0) {
                 local_c9 = 0;
-                ((uint64_t (*)(FD_ANYARGS))sub_145270e30)(local_c8, &local_c9,   &v10);
+                sub_145270e30(local_c8, &local_c9,   &v10);
                 v11 = a2 + (v2 << 3);
                 *(float_u *)v11 = (float)as_f64((uint64_t)v10);
                 v12 = a4 == NULL;
@@ -96,7 +96,7 @@ int32_t sub_144075a40(struct class_1465a06b0 *a1, void *a2, int32_t a3, void *a4
                 }
                 if ((uint32_t)sub_144076b20(a1, local_c8) != 0) {
                     local_c9 = 0;
-                    ((uint64_t (*)(FD_ANYARGS))sub_145270e30)(local_c8, &local_c9,   &v20);
+                    sub_145270e30(local_c8, &local_c9,   &v20);
                     *(float_u *)(v11 + 4) = (float)as_f64((uint64_t)v20);
                     if (v12) goto continue_b28;
                     *(uint8_t *)a4 = *(uint8_t *)a4 | local_c9;

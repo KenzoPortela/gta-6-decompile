@@ -7,12 +7,13 @@
 
 int8_t sub_1431c9690(struct s_1431c9690_0 *a1, struct s_1431c9690_1 *a2)
 {
-    uint32_t v1, v4, v5, v17, v18, v20, v25;
+    uint32_t v1, v4, v5, v17, v18, v20, v26;
     uint8_t v2, v3, v7, v11, v19;
-    void *v6, *v22, *v24;
+    void *v6, *v23, *v25;
     uint128_t v8, v9, v10, v12, v13, v14, v15, v16;
-    int32_t v21;
-    v256_t v23;
+    bool v21;
+    int32_t v22;
+    v256_t v24;
     uint128_t local_d8;
     uint128_t local_c8;
     uint128_t local_b8;
@@ -55,20 +56,21 @@ int8_t sub_1431c9690(struct s_1431c9690_0 *a1, struct s_1431c9690_1 *a2)
                         goto L_b8;
                     }
                 }
+                v21 = (v11 & 1) == 0;
                 if ((uint8_t)v17 == 0) {
                     v19 = 0;
                     v20 = 1;
-                } else if ((uint8_t)movemask32x4(v_fcmp_olt32x4(0, local_98)) == 0 || ((v7 | ((v11 & 1) == 0)) & 1) == 0) {
+                } else if ((uint8_t)movemask32x4(v_fcmp_olt32x4(0, local_98)) == 0 || ((v7 | v21) & 1) == 0) {
                     v19 = 0;
                     v20 = 1;
                 } else {
-                    v21 = v5 - 1;
-                    a1->f0x540_32 = v21;
-                    v22 = (void *)a1 + (int64_t)v21 * 48;
-                    v23 = *(v256_u *)v22;
-                    v24 = (void *)a1 + (int64_t)(int32_t)v4 * 48;
-                    *(v256_u *)(v24 + 16) = *(v256_u *)(v22 + 16);
-                    *(v256_u *)v24 = v23;
+                    v22 = v5 - 1;
+                    a1->f0x540_32 = v22;
+                    v23 = (void *)a1 + (int64_t)v22 * 48;
+                    v24 = *(v256_u *)v23;
+                    v25 = (void *)a1 + (int64_t)(int32_t)v4 * 48;
+                    *(v256_u *)(v25 + 16) = *(v256_u *)(v23 + 16);
+                    *(v256_u *)v25 = v24;
                     v20 = 0;
                     v5 = a1->f0x540_32;
                     v19 = 0;
@@ -79,8 +81,8 @@ int8_t sub_1431c9690(struct s_1431c9690_0 *a1, struct s_1431c9690_1 *a2)
             }
         L_b8:
             if ((v19 & 1) != 0) break;
-            v25 = v4 + v20;
-            v4 = v25;
+            v26 = v4 + v20;
+            v4 = v26;
         } while (v4 < v5);
         v2 = v19 ^ 1;
     }

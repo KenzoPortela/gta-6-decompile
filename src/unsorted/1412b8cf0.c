@@ -103,7 +103,7 @@ void sub_1412b8cf0(struct s_1412b8cf0_0 *a1)
     v13 = v12->f0xcf8_16;
     a1->f0x23_8 = (uint8_t)sub_144f28cd0(v12->f0xc80_64, v13, 0xf4d391c1);
     a1->f0x24_8 = (uint8_t)sub_144f28cd0(v12->f0xc80_64, v13, 0x4531c81a);
-    a1->f0x28_16 = (uint16_t)sub_1408e8930(0x9321d753, 3);
+    a1->f0x28_16 = (uint16_t)sub_1408e8930(0x9321d753, 3, 26);
     a1->f0x2a_16 = (uint16_t)sub_1408e8930(0x26a488cb, 0);
     a1->f0x2c_16 = (uint16_t)sub_1408e8930(0xc4e24509, 0);
     a1->f0x2e_16 = (uint16_t)sub_1408e8930(0x364e0248, 0);

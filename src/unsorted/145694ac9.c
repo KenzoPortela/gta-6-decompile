@@ -3,7 +3,7 @@
 #include "unsorted/145694ac9.h"
 #include "unsorted/14218ff2c.h"
 
-int8_t sub_145694ac9(struct s_145694ac9_0 *a1, struct s_145694ac9_1 *a2, struct s_145694ac9_2 *a3)
+void sub_145694ac9(struct s_145694ac9_0 *a1, struct s_145694ac9_1 *a2, struct s_145694ac9_2 *a3)
 {
     uint64_t v1, v2, v4, v5, v7, v8, v10, v11, v13, v14, v16, v17, v19, v20, v22, v23, v25, v26, v28,
         v29, v31, v32, v34, v35, v37, v38, v40, v41, v43, v44, v46, v47, v49, v50, v52, v53, v55, v56,
@@ -12,11 +12,11 @@ int8_t sub_145694ac9(struct s_145694ac9_0 *a1, struct s_145694ac9_1 *a2, struct 
         v113, v115, v116, v118, v119, v121, v122, v124, v125, v127, v128, v130, v131, v133, v134, v136,
         v137, v139, v140, v142, v143, v145, v146, v148, v149, v151, v152, v154, v155, v157, v158, v160,
         v161, v163, v164, v166, v167, v169, v170, v172, v173, v175, v176, v178, v179, v181, v182, v184,
-        v185, v187, v188, v190, v191;
+        v185, v187, v188, v189;
     bool v3, v6, v9, v12, v15, v18, v21, v24, v27, v30, v33, v36, v39, v42, v45, v48, v51, v54, v57, v60,
         v63, v66, v69, v72, v75, v78, v81, v84, v87, v90, v93, v96, v99, v102, v105, v108, v111, v114,
         v117, v120, v123, v126, v129, v132, v135, v138, v141, v144, v147, v150, v153, v156, v159, v162,
-        v165, v168, v171, v174, v177, v180, v183, v186, v189;
+        v165, v168, v171, v174, v177, v180, v183, v186;
 
     v1 = a2->f0x0_64;
     v2 = a3->f0x0_64;
@@ -268,10 +268,8 @@ int8_t sub_145694ac9(struct s_145694ac9_0 *a1, struct s_145694ac9_1 *a2, struct 
     v187 = a2->f0x1f0_64;
     a1->f0x1e8_64 = v184 - v185 - v183;
     v188 = a3->f0x1f0_64;
-    v189 = sbb_borrow_u64(v187, v188, v186);
-    v190 = a2->f0x1f8_64;
+    v189 = a2->f0x1f8_64;
     a1->f0x1f0_64 = v187 - v188 - v186;
-    v191 = a3->f0x1f8_64;
-    a1->f0x1f8_64 = v190 - v191 - v189;
-    return (int64_t)-(int32_t)sbb_borrow_u64(v190, v191, v189);
+    a1->f0x1f8_64 = v189 - a3->f0x1f8_64 - sbb_borrow_u64(v187, v188, v186);
+    return;
 }

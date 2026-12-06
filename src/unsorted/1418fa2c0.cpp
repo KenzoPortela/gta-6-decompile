@@ -4,16 +4,18 @@
 #include "unsorted/140067880.h"
 #include "unsorted/1400678d0.h"
 
-void class_1463763a0::vf27()
+int8_t class_1463763a0::vf27()
 {
-    ((struct class_1463720d0 *)((struct class_1463720d0 *)this))->vf27();
+    uint64_t v1;
+
+    v1 = ((struct class_1463720d0 *)((struct class_1463720d0 *)this))->vf27();
     if (this->f0x5d_8 == 1) {
         this->f0x32_8 = this->f0x32_8 & 0xfe;
     }
-    return;
+    return v1;
 }
 
-void class_1463720d0::vf27()
+int8_t class_1463720d0::vf27()
 {
     uint32_t v1, v2, v11;
     uint8_t v3, v4, v5, v6, v7, v8, v9, v12, v13, v14, v15, v16, v17, v18, v19, v20;
@@ -24,8 +26,8 @@ void class_1463720d0::vf27()
     this->f0x14_32 = v1;
     this->f0x17_32 = v2;
     v3 = this->f0x15_8;
+    v4 = v3;
     if (((uint8_t)v1 | v3) != 0) {
-        v4 = v3;
         v5 = this->f0x16_8;
         v6 = this->f0x17_8;
         v7 = this->f0x18_8;
@@ -64,5 +66,5 @@ void class_1463720d0::vf27()
     this->f0x18_8 = ~this->f0x34_8 & v7;
     this->f0x19_8 = ~this->f0x35_8 & v8;
     this->f0x1a_8 = ~this->f0x36_8 & v9;
-    return;
+    return v9;
 }

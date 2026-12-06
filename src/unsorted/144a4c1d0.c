@@ -14,7 +14,8 @@ int8_t sub_144a4c1d0(struct class_1466ca950 *a1)
     struct s_144a4c1d0_32 *v2;
     struct s_144a4c1d0_33 *v3;
     int32_t v4;
-    uint64_t v5, v6;
+    void *v5;
+    uint64_t v6, v7;
     uint8_t local_14[4];
 
     v1 = (struct s_1404230e0_0 *)a1->f0x10_64;
@@ -30,13 +31,14 @@ int8_t sub_144a4c1d0(struct class_1466ca950 *a1)
     if (v4 < 1) {
         return 0;
     }
-    v5 = 0;
-    while ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 290) << 16 != 0xcf0000) {
-        v5 = v5 + 1;
-        if ((uint64_t)v4 == v5) {
+    v5 = (void *)a1 + 1376;
+    v6 = 0;
+    while ((uint32_t)*(uint16_u *)((void *)v3 + (v6 << 2) + 290) << 16 != 0xcf0000) {
+        v6 = v6 + 1;
+        if ((uint64_t)v4 == v6) {
             return 0;
         }
     }
-    v6 = sub_1404230e0(v1, (void *)a1 + 1376, local_14);
-    return (uint32_t)v6 == 3;
+    v7 = sub_1404230e0(v1, v5, local_14);
+    return (uint32_t)v7 == 3;
 }

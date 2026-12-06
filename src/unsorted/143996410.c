@@ -2,13 +2,12 @@
 #include "imports.h"
 #include "unsorted/143996410.h"
 
-int8_t sub_143996410(void *a1, uint64_t a2, void *a3, void *a4)
+void sub_143996410(void *a1, uint64_t a2, void *a3, void *a4)
 {
     uint64_t v1, v2;
     int8_t v3;
     uint32_t v4;
     void *v5;
-    uint8_t v6;
 
     if ((uint8_t)a2 == 0) {
         v1 = 0;
@@ -32,7 +31,6 @@ int8_t sub_143996410(void *a1, uint64_t a2, void *a3, void *a4)
     }
     v5 = a1 + v1;
     *(uint8_t *)a3 = *(uint8_t *)(v5 + 1788);
-    v6 = *(uint8_t *)(v5 + 1881);
-    *(uint8_t *)a4 = v6;
-    return v6;
+    *(uint8_t *)a4 = *(uint8_t *)(v5 + 1881);
+    return;
 }

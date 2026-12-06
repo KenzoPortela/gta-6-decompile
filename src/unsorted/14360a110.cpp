@@ -22,7 +22,7 @@ void *class_146478180::vf1(void *a2, struct s_14004dc20_0 *a3)
         v3 = this->f0x8_32;
         v4 = (struct s_14360a110_33 *)sub_1450e1b40(v1, v2, v3);
         if (v4 != NULL) {
-            sub_141844080(((struct s_1404ae1e0_32 *)(v4->f0x10_64)), a2, v3);
+            sub_141844080(v4->f0x10_64, a2, v3);
             return a2;
         }
     }

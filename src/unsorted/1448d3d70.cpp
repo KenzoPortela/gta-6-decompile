@@ -24,18 +24,18 @@ uint64_t class_14668cbd0__vf1(void)
 
 struct class_14659e650 *class_14668cbd0__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd95c0));
+    return *(ptr_u *)&g_146dd95c0;
 }
 
-void sub_1448d3dd0(void)
+struct class_14668cba0 *sub_1448d3dd0(void)
 {
     struct class_14668cba0 *v1;
 
-    v1 = (struct class_14668cba0 *)sub_144d9c160(144);
+    v1 = (struct class_14668cba0 *)sub_144d9c160(144, 16);
     if (v1 != NULL) {
         ((struct class_14668cba0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 uint64_t class_14668cba0__vf1(void)

@@ -55,7 +55,7 @@ struct s_140c7a5f0_0;
 extern uint32_t g_14993395c;
 extern uint64_t g_149933960;
 
-void sub_140c7a360(struct s_140c7a360_0 *a1, uint32_t a2, struct class_1465a8df0 *a3);
+uint64_t sub_140c7a360(struct s_140c7a360_0 *a1, uint32_t a2, struct class_1465a8df0 *a3);
 void sub_140c7a500(struct s_140c7a500_0 *a1, struct s_140c7a500_1 *a2);
 void sub_140c7a5b0(struct s_140c7a5b0_0 *a1, uint64_t a2);
 void sub_140c7a5f0(struct s_140c7a5f0_0 *a1, uint64_t a2);

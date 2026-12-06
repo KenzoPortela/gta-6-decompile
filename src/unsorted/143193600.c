@@ -93,7 +93,7 @@ float sub_143193750(uint32_t a1, uint32_t a2, uint32_t a3)
     struct s_143193750_32 *v1;
     uint32_t v2, v3;
     void *v4;
-    uint64_t v5, v7, v8;
+    uint64_t v5, v7, v8, v9;
     struct s_1401ff510_0 *v6;
 
     if (a1 == 0x1ffff) {
@@ -119,33 +119,37 @@ float sub_143193750(uint32_t a1, uint32_t a2, uint32_t a3)
     }
     switch ((uint64_t)a2) {
     case 0:
-        return sub_1401ff510(v6, a3);
+        v7 = a3;
+        return sub_1401ff510(v6, v7, 32);
     case 1:
-        return sub_1401ff510(v6, (uint64_t)a3 | 0x100000000);
+        v7 = (uint64_t)a3 | 0x100000000;
+        return sub_1401ff510(v6, v7, 32);
     case 2:
-        return sub_1401ff510(v6, (uint64_t)a3 | 0x200000000);
+        v7 = (uint64_t)a3 | 0x200000000;
+        return sub_1401ff510(v6, v7, 32);
     case 3:
-        v7 = 0x300000000;
-        v8 = a3;
+        v8 = 0x300000000;
+        v9 = a3;
         break;
     case 4:
         return sub_1431d4190(a3);
     case 5:
-        v7 = 0x500000000;
-        v8 = a3;
+        v8 = 0x500000000;
+        v9 = a3;
         break;
     case 6:
-        v7 = 0x600000000;
-        v8 = a3;
+        v8 = 0x600000000;
+        v9 = a3;
         break;
     case 7:
-        v7 = 0x700000000;
-        v8 = a3;
+        v8 = 0x700000000;
+        v9 = a3;
         break;
     default:
         __unreachable();
     }
-    return sub_1401ff510(v6, v7 | v8);
+    v7 = v8 | v9;
+    return sub_1401ff510(v6, v7, 32);
 }
 
 int8_t sub_143193850(uint32_t a1, uint32_t a2, uint32_t a3, void *a4)

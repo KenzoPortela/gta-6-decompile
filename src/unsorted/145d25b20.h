@@ -8,8 +8,8 @@ extern "C" {
 #define s_145d25b20_0 s_1404f4ef0_43
 #define s_145d25b20_34 s_1403e6e60_35
 
-#define s_145d25b20_35 class_1463b5c60
 #define s_145d25b20_36 class_1463b5c60
+#define s_145d25b20_35 class_1463ca1c0
 
 struct class_1463b0070;
 

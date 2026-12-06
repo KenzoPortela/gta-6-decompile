@@ -20,7 +20,7 @@ struct class_1465ba870 { union { struct class_1465ba870_vtbl *vt; uint64_t f0x0_
 struct class_1465ba870 * ctor(struct class_146647710 *a2); struct class_1465ba870 * deleting_dtor(uint32_t a2); void dtor();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465ba870) == 1040, "");
+_Static_assert(sizeof(struct class_1465ba870) == 1640, "");
 #define s_144260c10_0 class_1465bf300
 #define s_144260c50_0 class_1465bf300
 #define s_1442609b0_32 class_146628a10

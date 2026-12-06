@@ -11,15 +11,14 @@ void class_14655e320::dtor()
     struct s_1411e2660_32 *v1;
     uint32_t v2;
 
-    this->vt = ((struct class_14655e320_vtbl *)((void *)&g_14655e320));
+    this->vt = (void *)&g_14655e320;
     if (this->f0x10_8 == 1) {
         v1 = (struct s_1411e2660_32 *)this->f0x8_64;
         if (v1 != NULL) {
-            v2 = v1->f0x30_32;
-            v1->f0x30_32 = v2 - 1;
+            v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
             if (v2 == 1) {
                 sub_144e3f350(v1);
-                sub_144d9c130(((uint64_t)(v1))); return;
+                sub_144d9c130(v1, 64); return;
             }
         }
     }

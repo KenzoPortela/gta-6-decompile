@@ -19,7 +19,7 @@ int32_t class_14632eca0::vf6(struct s_14000a5e0_0 *a2)
         return 0;
     }
     local_1c = this->f0x18_32;
-    if ((uint8_t)sub_141758f10(((struct s_1400016d0_33 *)(a2)), v1, &local_1c) == 0) {
+    if ((uint8_t)sub_141758f10(a2, v1, &local_1c) == 0) {
         return 0;
     }
     v2 = (struct s_145ceb6f0_33 *)v1->f0x20_64;

@@ -3,11 +3,11 @@
 #include "unsorted/1408ea310.h"
 #include "unsorted/1403568b0.h"
 
-void class_1465bc470::vf9(uint128_t a2)
+uint64_t class_1465bc470::vf9(uint128_t a2)
 {
     this->f0x3c_32 = a2;
     if (0.999999f >= as_f32((uint32_t)a2)) {
         this->f0x50_8 = this->f0x50_8 & 0xbf;
     }
-    sub_140357920(((struct class_1466c83b0 *)(((char *)((void *)this)) + 88)), a2); return;
+    return sub_140357920(((struct class_1466c83b0 *)(((char *)((void *)this)) + 88)), a2);
 }

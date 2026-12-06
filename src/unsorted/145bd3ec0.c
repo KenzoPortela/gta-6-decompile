@@ -8,7 +8,7 @@
 #include "unsorted/142b39c30.h"
 #include "unsorted/142b3ba90.h"
 
-int32_t sub_145bd3ec0(void)
+void sub_145bd3ec0(void)
 {
     *(uint64_u *)&g_147bd8800 = 0;
     *(v256_u *)&g_147bd87e0 = v256(0, 0, 0, 0);
@@ -52,14 +52,14 @@ int32_t sub_145bd3ec0(void)
     *(uint32_u *)&g_147bdb948 = 0;
     *(uint32_u *)&g_147bdb954 = 1000;
     *(uint8_t *)&g_147bdb958 = 0;
-    return 0;
+    return;
 }
 
-int32_t sub_145bd3fc0(void)
+void sub_145bd3fc0(void)
 {
     *(uint64_u *)&g_147bdb918 = 0;
     *(uint32_u *)&g_147bdb920 = 0;
     *(uint32_u *)&g_147bdb928 = 0;
     *(ptr_u *)&g_147bdb910 = (void *)&g_1463278c0;
-    return 0;
+    return;
 }

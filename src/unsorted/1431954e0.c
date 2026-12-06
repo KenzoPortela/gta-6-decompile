@@ -9,10 +9,11 @@
 #include "unsorted/144e404f0.h"
 #include "unsorted/144fe4920.h"
 
-void sub_1431954e0(struct s_1431954e0_0 *a1)
+void *sub_1431954e0(struct s_1431954e0_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_1431954e0_32 *v2;
+    void *v5;
     uint64_t local_30;
     uint128_t local_28;
 
@@ -28,14 +29,16 @@ void sub_1431954e0(struct s_1431954e0_0 *a1)
         }
     }
     sub_143195630(v2->f0x10_32, &local_28);
-    *(uint128_u *)a1->f0x8_64 = local_28;
-    return;
+    v5 = (void *)a1->f0x8_64;
+    *(uint128_u *)v5 = local_28;
+    return v5;
 }
 
-void sub_143195570(struct s_143195570_0 *a1)
+void *sub_143195570(struct s_143195570_0 *a1)
 {
     uint64_t v1, v3, v4;
     struct s_143195570_32 *v2;
+    void *v5;
     uint64_t local_30;
     uint128_t local_28;
 
@@ -51,8 +54,9 @@ void sub_143195570(struct s_143195570_0 *a1)
         }
     }
     sub_143195600(v2->f0x10_32, &local_28);
-    *(uint128_u *)a1->f0x8_64 = local_28;
-    return;
+    v5 = (void *)a1->f0x8_64;
+    *(uint128_u *)v5 = local_28;
+    return v5;
 }
 
 void sub_143195600(uint32_t a1, void *a2)

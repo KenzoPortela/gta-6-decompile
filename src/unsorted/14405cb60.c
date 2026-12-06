@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/14405cb60.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003a10.h"
 #include "unsorted/1400b28f0.h"
 #include "unsorted/1455db8cc.h"
 
@@ -240,12 +239,11 @@ struct s_14405cb60_0 *sub_14405cb60(struct s_14405cb60_0 *a1, struct s_14405cb60
     }
 }
 
-int32_t sub_14405d110(struct s_14405d110_0 *a1, struct s_14405d110_1 *a2, struct s_14405d110_2 *a3)
+void sub_14405d110(struct s_14405d110_0 *a1, struct s_14405d110_1 *a2, struct s_14405d110_2 *a3)
 {
-    uint64_t v1, v2, v6, v7, v11, v12;
-    uint8_t v3, v5, v8, v10, v13, v16;
-    uint128_t v4, v9, v14;
-    struct s_14405d110_35 *v15;
+    uint64_t v1, v2, v6, v11, v12;
+    uint8_t v3, v5, v7, v9, v10, v13;
+    uint128_t v4, v8, v14;
     uint128_t local_48;
     uint8_t local_38;
 
@@ -269,44 +267,39 @@ int32_t sub_14405d110(struct s_14405d110_0 *a1, struct s_14405d110_1 *a2, struct
         v2 = a2->f0x0_64;
     }
     v6 = a3->f0x0_64;
-    v7 = strcmp(v6 == 0 ? (uint64_t)"value" : v6, v2 == 0 ? (uint64_t)"value" : v2);
-    if ((int32_t)v7 > -1) {
-        return v7;
+    if ((int32_t)strcmp(v6 == 0 ? (uint64_t)"value" : v6, v2 == 0 ? (uint64_t)"value" : v2) > -1) {
+        return;
     }
-    v8 = a3->f0x10_8;
-    local_38 = v8;
-    v9 = *(uint128_u *)a3;
-    local_48 = v9;
+    v7 = a3->f0x10_8;
+    local_38 = v7;
+    v8 = *(uint128_u *)a3;
+    local_48 = v8;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v10 = a3->f0x11_8;
+    v9 = a3->f0x11_8;
+    v10 = v9;
     *(uint128_u *)a3 = *(uint128_u *)a2;
     a3->f0x10_8 = a2->f0x10_8;
     a3->f0x11_8 = a2->f0x11_8;
-    a2->f0x10_8 = v8;
-    *(uint128_u *)a2 = v9;
-    a2->f0x11_8 = v10;
+    a2->f0x10_8 = v7;
+    *(uint128_u *)a2 = v8;
+    a2->f0x11_8 = v9;
     v11 = a1->f0x0_64;
     v12 = a2->f0x0_64;
-    v7 = strcmp(v12 == 0 ? (uint64_t)"value" : v12, v11 == 0 ? (uint64_t)"value" : v11);
-    if ((int32_t)v7 <= -1) {
+    if ((int32_t)strcmp(v12 == 0 ? (uint64_t)"value" : v12, v11 == 0 ? (uint64_t)"value" : v11) <= -1) {
         v13 = a2->f0x10_8;
         v14 = *(uint128_u *)a2;
-        v15 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-        if (v15->f0x8_8 != 0) {
-            v16 = v10;
-        } else {
-            ((void (*)(FD_ANYARGS))sub_1455db994)(  &v15);
-            v16 = a2->f0x11_8;
+        if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
+            sub_1455db994();
+            v10 = a2->f0x11_8;
         }
         a2->f0x10_8 = a1->f0x10_8;
         *(uint128_u *)a2 = *(uint128_u *)a1;
         a2->f0x11_8 = a1->f0x11_8;
         a1->f0x10_8 = v13;
         *(uint128_u *)a1 = v14;
-        a1->f0x11_8 = v16;
-        v7 = ((uint64_t)v15 & 0xffffffffffffff00) | v13;
+        a1->f0x11_8 = v10;
     }
-    return v7;
+    return;
 }

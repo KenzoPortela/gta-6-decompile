@@ -25,7 +25,7 @@ uint64_t class_1466928a0__vf1(void)
 
 struct class_14659e650 *class_1466928a0__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd8c68));
+    return *(ptr_u *)&g_146dd8c68;
 }
 
 uint64_t class_1466928a0__vf3(void)
@@ -58,15 +58,15 @@ uint64_t class_1466928a0__vf4(void)
     return ((fn_t)v1)();
 }
 
-void sub_1448bc470(void)
+struct class_146692870 *sub_1448bc470(void)
 {
     struct class_146692870 *v1;
 
-    v1 = (struct class_146692870 *)sub_144d9c160(208);
+    v1 = (struct class_146692870 *)sub_144d9c160(208, 8);
     if (v1 != NULL) {
         ((struct class_146692870 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 uint64_t class_146692870__vf1(void)

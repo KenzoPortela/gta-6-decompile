@@ -31,11 +31,11 @@ void sub_141029210(void)
 {
     uint32_t v1, v3, v7, v10;
     struct s_145504390_0 *v2;
-    void *v4, *v53;
+    void *v4, *v54;
     struct s_141029210_32 *v5;
     struct s_141029210_33 *v6;
     struct s_141029210_34 *v8;
-    uint64_t v9, v11, v14, v16, v18, v23, v25, v30, v32, v37, v39, v44, v46, v52, v54;
+    uint64_t v9, v11, v14, v16, v18, v23, v25, v30, v32, v37, v39, v44, v46, v52, v53, v55;
     v256_t v12, v13;
     struct s_141029210_35 *v15;
     struct s_141029210_36 *v17;
@@ -208,17 +208,18 @@ L_b11:
         if ((v15->f0x644_8 & 4) == 0) goto continue_b62;
         v51 = v15->f0x1b8_32;
         if (v51 == 0) goto continue_b62;
-        v52 = 0;
+        v52 = (int64_t)v51 << 3;
+        v53 = 0;
         do {
-            v53 = *(ptr_u *)((void *)v15 + v52 + 304);
-            v54 = ((int64_t)(int32_t)VCALL(v53, 13)(v53)   << 1) + (uint64_t)g_14875f030;
-            if (*(uint16_u *)v54 == 0) goto continue_b61;
-            if ((uint8_t)VCALL(v53, 9)(v53)   != 0) {
-                *(uint16_u *)v54 = *(uint16_u *)v54 - 1;
+            v54 = *(ptr_u *)((void *)v15 + v53 + 304);
+            v55 = ((int64_t)((int32_t (*)(FD_ANYARGS))VCALL(v54, 13))(v54)   << 1) + (uint64_t)g_14875f030;
+            if (*(uint16_u *)v55 == 0) goto continue_b61;
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v54, 9))(v54)   != 0) {
+                *(uint16_u *)v55 = *(uint16_u *)v55 - 1;
             }
         continue_b61:
-            v52 = v52 + 8;
-        } while ((uint64_t)((int64_t)v51 << 3) != v52);
+            v53 = v53 + 8;
+        } while (v52 != v53);
     continue_b62:
         v14 = v14 + 1;
         if (v14 >= *(uint16_u *)&g_1492defa0) {

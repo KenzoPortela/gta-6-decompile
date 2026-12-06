@@ -10,7 +10,7 @@ void sub_142449c80(void *a1, void *a2, uint64_t a3, uint32_t a4, uint32_t a5)
     uint8_t local_58[72];
 
     sub_145534890(local_58, "%.*s_%u", a3, a2, (a4 ^ a5) & 0x3fff);
-    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(9, local_58,   &v1);
+    sub_144f66800(9, local_58,   &v1);
     *(uint64_u *)a1 = v1;
     return;
 }

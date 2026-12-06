@@ -3,22 +3,20 @@
 #include "unsorted/1442aced0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/14004ca20.h"
-#include "unsorted/1415b8a60.h"
 #include "unsorted/1442acea0.h"
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144eda0b0.h"
 
-void class_1465d13d0::vf1(struct s_14004dc20_0 *a2)
+uint64_t class_1465d13d0::vf1(struct s_14004dc20_0 *a2)
 {
     struct s_1442aced0_32 *v1;
-    struct s_1442aced0_33 *v2;
 
     v1 = (struct s_1442aced0_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 != NULL) {
-        v2 = (struct s_1442aced0_33 *)sub_144eda700(v1->f0x9c_32);
-        if (v2 != NULL) {
-            v2->f0x10da9_8 = (v2->f0x10da9_8 & 0xfd) | (this->f0x18_8 << 1);
+        v1 = (struct s_1442aced0_32 *)sub_144eda700(v1->f0x9c_32);
+        if (v1 != NULL) {
+            *(uint8_t *)((void *)v1 + 0x10da9) = (*(uint8_t *)((void *)v1 + 0x10da9) & 0xfd) | (this->f0x18_8 << 1);
         }
     }
-    return;
+    return (uint64_t)v1;
 }

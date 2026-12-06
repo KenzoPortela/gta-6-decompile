@@ -41,7 +41,7 @@ int32_t sub_1406d83a0(struct s_1406d83f0_0 *a1, struct s_1406d83a0_1 *a2, void *
 int32_t sub_1406d83f0(struct s_1406d83f0_0 *a1, struct s_1406d83f0_1 *a2, void *a3);
 int32_t sub_1406d87b0(int16_t a1);
 int32_t sub_1406d87c0(struct s_1406d87c0_0 *a1, void *a2);
-uint128_t sub_1406d8a30(void *a1, uint32_t a2);
+void sub_1406d8a30(void *a1, uint32_t a2);
 uint128_t sub_1406d8a90(uint32_t a1);
 uint64_t sub_1406d8b40(void *a1, void *a2, void *a3);
 

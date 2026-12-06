@@ -6,8 +6,8 @@
 #include "unsorted/1401ad270.h"
 #include "unsorted/1401f6780.h"
 #include "unsorted/140613060.h"
-#include "unsorted/1408d06b0.h"
 #include "unsorted/1408ec6a0.h"
+#include "unsorted/140a516f0.h"
 #include "unsorted/140c29de0.h"
 #include "unsorted/140c29e20.h"
 #include "unsorted/140e1ff90.h"
@@ -20,17 +20,18 @@
 #include "unsorted/144eda0b0.h"
 #include "unsorted/145440dc0.h"
 
-void sub_1458b2b70(struct s_1458b2b70_0 *a1, struct s_1458b2b70_1 *a2)
+int32_t sub_1458b2b70(struct s_1458b2b70_0 *a1, struct s_1458b2b70_1 *a2)
 {
     uint64_t v1;
 
-    if ((uint8_t)sub_145440dc0(a2->f0x9c_32) == 0) {
+    v1 = sub_145440dc0(a2->f0x9c_32);
+    if ((uint8_t)v1 == 0) {
         v1 = sub_1458b2bc0(a2);
         a1->f0x368_32 = *(uint32_u *)&g_14abbef40;
         a1->f0x36c_32 = v1;
         a1->f0x370_8 = 1;
     }
-    return;
+    return v1;
 }
 
 int32_t sub_1458b2bc0(struct s_1458b2bc0_0 *a1)
@@ -95,7 +96,7 @@ uint64_t sub_1458b2d00(void *a1, uint32_t a2)
     return ((uint64_t)v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
 }
 
-uint128_t sub_1458b2d40(void *a1, void *a2, uint32_t a3)
+void sub_1458b2d40(void *a1, void *a2, uint32_t a3)
 {
     uint128_t v1;
 
@@ -103,7 +104,7 @@ uint128_t sub_1458b2d40(void *a1, void *a2, uint32_t a3)
         if (a3 != 0x1e120bf9) {
             if (a3 != 0x5891fda9) {
                 *(uint128_t *)a2 = 0;
-                return 0;
+                return;
             }
             v1 = *(uint128_t *)(a1 + 1488);
         } else {
@@ -113,7 +114,7 @@ uint128_t sub_1458b2d40(void *a1, void *a2, uint32_t a3)
         v1 = *(uint128_t *)(a1 + 1472);
     }
     *(uint128_t *)a2 = v1;
-    return v1;
+    return;
 }
 
 int32_t sub_1458b2d90(struct s_1458b2d90_0 *a1, void *a2)

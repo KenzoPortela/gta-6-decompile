@@ -7,11 +7,11 @@
 
 int8_t sub_1429dc0d0(uint32_t a1)
 {
-    uint64_t v1, v5;
+    uint64_t v1, v5, v6;
     uint32_t v2;
     uint8_t v3;
     void *v4;
-    struct s_1429dc0d0_32 *v6;
+    struct s_1429dc0d0_32 *v7;
 
     v1 = sub_14068b2e0(a1);
     if ((uint8_t)v1 == 0) {
@@ -21,14 +21,15 @@ int8_t sub_1429dc0d0(uint32_t a1)
             return v3;
         }
         v4 = *(ptr_u *)&g_147bc4780;
-        v5 = 0;
+        v5 = (uint64_t)v2 << 3;
+        v6 = 0;
         do {
-            v6 = *(ptr_u *)(v4 + v5);
-            if (v6 != NULL && v6->f0x39_8 != 4) {
+            v7 = *(ptr_u *)(v4 + v6);
+            if (v7 != NULL && v7->f0x39_8 != 4) {
                 return 0;
             }
-            v5 = v5 + 8;
-        } while ((uint64_t)v2 << 3 != v5);
+            v6 = v6 + 8;
+        } while (v5 != v6);
     } else {
         v3 = *(uint8_t *)&g_147bc4759 == 4;
     }

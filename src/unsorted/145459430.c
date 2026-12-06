@@ -33,11 +33,11 @@
 
 void sub_145459430(void)
 {
-    uint32_t v1, v3, v5, v11, v15, v19, v22, v23, v25, v27, v28, v29, v31, v32;
-    void *v2, *v21, *v24, *v30;
+    uint32_t v1, v3, v5, v11, v15, v19, v21, v22, v25, v27, v28, v29, v31, v32;
+    void *v2, *v20, *v24, *v30;
     uint64_t v4, v6, v7, v9, v13;
     struct s_145459430_32 *v8;
-    uint8_t v10, v20, v33;
+    uint8_t v10, v23, v33;
     struct s_145459430_36 *v12;
     int64_t v14;
     struct s_145459430_37 *v16, *v17;
@@ -46,7 +46,7 @@ void sub_145459430(void)
     uint128_t v34;
 
     sub_144fab4b0(1);
-    sub_145459750();
+    sub_145459750(1);
     *(uint32_u *)&g_14957f19c = 0;
     v1 = *(uint32_u *)&g_14957f18c;
     if (v1 != 0) {
@@ -121,28 +121,21 @@ void sub_145459430(void)
     v18 = *(ptr_u *)&g_1499aae28;
     if (v18->f0xc_32 != 0) {
         v19 = 0;
-        v20 = __clobbered_rdx;
         do {
-            v21 = (void *)v18->f0x0_64;
-            v22 = v19 & 0x1ffff;
-            v23 = *(uint32_u *)(v18->f0x28_64 + ((uint64_t)v22 << 2));
-            if ((~v23 & v18->f0x30_32) == 0) {
-                v20 = v21 == NULL;
-            } else {
-                v20 = 1;
+            v20 = (void *)v18->f0x0_64;
+            v21 = v19 & 0x1ffff;
+            v22 = *(uint32_u *)(v18->f0x28_64 + ((uint64_t)v21 << 2));
+            v23 = v20 == NULL;
+            if ((~v22 & v18->f0x30_32) != 0) {
+                v23 = 1;
             }
-            if (v20 != 0) goto continue_b13;
-            v24 = v21 + v22 * v18->f0x8_32;
+            if (v23 != 0) goto continue_b13;
+            v24 = v20 + v21 * v18->f0x8_32;
             sub_1437d1640(v24);
-            if ((*(uint8_t *)(v24 + 35) & 1) != 0 || *(uint32_u *)(v24 + 20) != 0) {
-                v20 = __clobbered_rdx;
-                goto continue_b13;
-            }
+            if ((*(uint8_t *)(v24 + 35) & 1) != 0 || *(uint32_u *)(v24 + 20) != 0) goto continue_b13;
             if ((uint8_t)sub_1437d22b0(v24) != 0) {
-                v20 = __clobbered_rdx;
             } else {
                 sub_140156920(*(uint32_u *)((*(uint64_u *)(v24 + 8) & 0xfffffffffffffff0) + 156));
-                v20 = __clobbered_rdx;
             }
         continue_b13:
             v25 = v19 + 1;

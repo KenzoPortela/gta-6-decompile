@@ -71,12 +71,12 @@ int8_t sub_141e6c110(uint64_t a1, uint64_t a2)
                 __trap("bp");
             }
             v13 = *(ptr_u *)&g_148759d00;
-            if ((int32_t)VCALL(v13, 74)(v13, *(uint64_u *)&g_1471bfaa8, (uint32_t)(a2 >> 16), &g_1471bfcc8)   <= -1) {
+            if (((int32_t (*)(FD_ANYARGS))VCALL(v13, 74))(v13, *(uint64_u *)&g_1471bfaa8, (uint32_t)(a2 >> 16), &g_1471bfcc8)   <= -1) {
                 __trap("bp");
             }
             v14 = *(ptr_u *)&g_148759d00;
             local_48 = u128(0x100000000, 0x3);
-            if ((int32_t)VCALL(v14, 8)(v14, &local_48, &g_1461e0648, &g_1471bfce8)   <= -1) {
+            if (((int32_t (*)(FD_ANYARGS))VCALL(v14, 8))(v14, &local_48, &g_1461e0648, &g_1471bfce8)   <= -1) {
                 __trap("bp");
             }
         }

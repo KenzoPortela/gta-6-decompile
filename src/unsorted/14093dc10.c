@@ -4,7 +4,7 @@
 #include "unsorted/14017eb10.h"
 #include "unsorted/142afc550.h"
 
-void sub_14093dc10(uint64_t a1, uint64_t a2, uint64_t a3)
+uint64_t sub_14093dc10(uint64_t a1, uint64_t a2, uint64_t a3)
 {
-    sub_142afe490(*(uint64_u *)&g_14aae3b70, __noarg, a3); return;
+    return ((uint64_t (*)(FD_ANYARGS))sub_142afe490)(*(uint64_u *)&g_14aae3b70, __noarg, a3);
 }

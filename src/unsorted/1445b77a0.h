@@ -109,7 +109,7 @@ void sub_1445b8ea0(struct class_146634ce0 *a1, void *a2, void *a3, uint32_t a4);
 void sub_1445b8fb0(void *a1, void *a2, void *a3);
 void sub_1445b9020(struct class_146634ce0 *a1, uint32_t a2);
 void sub_1445b9130(struct class_146634ce0 *a1, uint32_t a2);
-void sub_1445b91d0(struct s_1445b91d0_0 *a1);
+uint64_t sub_1445b91d0(struct s_1445b91d0_0 *a1);
 int32_t sub_1445b9200(struct class_1466357b0 *a1, struct s_1445b9200_1 *a2, struct s_14538ddc0_2 *a3);
 void sub_1445b92b0(void *a1, void *a2, void *a3);
 

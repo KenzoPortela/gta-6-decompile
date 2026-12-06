@@ -36,7 +36,7 @@ int32_t class_1464e1d90::vf50(void *a2)
     if (v2 == 0x1ffff) {
         return 33;
     }
-    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
+    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
         return 33;
     }
@@ -52,11 +52,11 @@ int32_t class_1464e1d90::vf50(void *a2)
     if (v6 == NULL) {
         return 33;
     }
-    v7 = ((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32;
+    v7 = v6 + (uint32_t)v2 * v3->f0x8_32;
     v8 = (struct s_142845e80_0 *)sub_14161fd90();
     local_24 = 4;
     local_28 = 0;
-    if ((uint8_t)sub_141238070(((uint64_t)(v7)), ((uint64_t)(&local_28)), ((uint64_t)(&local_24)))   == 0) {
+    if ((uint8_t)sub_141238070(v7, &local_28, &local_24)   == 0) {
         return 239;
     }
     v9 = v8 == NULL;
@@ -65,16 +65,16 @@ int32_t class_1464e1d90::vf50(void *a2)
             return 223;
         }
     }
-    if (*(uint8_t *)(((char *)(v7)) + 48) != 3) {
+    if (*(uint8_t *)(v7 + 48) != 3) {
         return 1;
     }
-    v10 = ((char *)(v7)) + 156;
+    v10 = v7 + 156;
     v11 = *(uint32_u *)v10;
     if ((uint8_t)sub_144e72530(v11) == 0) {
         return 94;
     }
     if (!v9) {
-        if ((uint8_t)sub_142845e80(v8, ((struct class_1463e5de0 *)(*(uint64_u *)(((char *)(v7)) + 32))), v11) == 0) {
+        if ((uint8_t)sub_142845e80(v8, *(uint64_u *)(v7 + 32), v11) == 0) {
             return 899;
         }
     }
@@ -87,16 +87,18 @@ int32_t class_1464e1d90::vf50(void *a2)
     }
     v14 = (struct s_1436a2840_34 *)sub_144f03110(*(uint32_u *)v10);
     if (v14 != NULL) {
-        if ((uint8_t)sub_14223b5a0(v12, ((struct s_140001440_32 *)(v7))) != 0) {
+        if ((uint8_t)sub_14223b5a0(v12, v7) != 0) {
             return 227;
         }
         v15 = v14->f0x50_32;
         if (v15 != 0x1ffff) {
-            v16 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abb6918));
+            v16 = *(ptr_u *)&g_14abb6918;
             v17 = *(uint32_u *)(v16->f0x28_64 + ((uint64_t)(v15 & 0x1ffff) << 2));
-            if ((~v17 & v16->f0x30_32) == 0 && (v17 & 0x7fe0000) == (v15 & 0xfffe0000)) {
-                if (v16->f0x0_64 != 0) {
-                    return 226;
+            if ((~v17 & v16->f0x30_32) == 0) {
+                if ((v17 & 0x7fe0000) == (v15 & 0xfffe0000)) {
+                    if (v16->f0x0_64 != 0) {
+                        return 226;
+                    }
                 }
             }
         }

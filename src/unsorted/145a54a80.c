@@ -13,7 +13,7 @@ void sub_145a54a80(struct s_145a54a80_0 *a1, struct s_145a54a80_1 *a2, void *a3,
     v1 = (struct s_145a54a80_3 *)a1->f0x0_64;
     if (v1 == NULL) {
         a1->f0x0_64 = (uint64_t)a4;
-        if (a4 != NULL) goto L_145a54ad8;
+        if (a4 != NULL) goto L_b10;
     } else {
         v2 = *(uint32_u *)a3;
         do {
@@ -36,14 +36,14 @@ void sub_145a54a80(struct s_145a54a80_0 *a1, struct s_145a54a80_1 *a2, void *a3,
                 v1->f0x0_64 = v5 | (uint64_t)a4;
             }
             a4->f0x10_64 = (uint64_t)v1;
-            goto L_145a54ad8;
+            goto L_b10;
         } while (v1 != NULL);
     }
     v7 = 0;
     a4 = NULL;
     v8 = 0;
     goto L_b11;
-L_145a54ad8:
+L_b10:
     a4->f0x0_8 = a4->f0x0_8 | 1;
     sub_145a54b20(a1, a4);
     v9 = *(uint32_u *)a3;

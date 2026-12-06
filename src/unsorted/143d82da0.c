@@ -18,8 +18,7 @@ int8_t sub_143d82da0(void)
     v1->f0x6bc_16 = 4101;
     v1->f0x6b8_16 = 1;
     sub_140b7a860();
-    v2 = v1->f0x6b8_16;
-    v1->f0x6b8_16 = v2 - 1;
+    v2 = atomic_add16((uint64_t)&v1->f0x6b8_16, 0xffff);
     if (v2 == 1) {
         v3 = *(ptr_u *)&g_1498f6a00;
         sub_1402b5780(v3, v3->f0x81c_32, 0);

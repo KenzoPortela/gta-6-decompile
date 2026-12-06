@@ -14,10 +14,10 @@ struct class_1465a8690 *class_1465a8690::vf1()
     v1 = (struct class_1465a8690 *)sub_140871a00();
     if (v1 != NULL) {
         ((struct class_146209880 *)((struct class_146209880 *)v1))->ctor();
-        v1->vt = ((struct class_1465a8690_vtbl *)((void *)&g_1465a8690));
-        v2 = *(v256_u *)(((char *)((void *)this)) + 192);
-        *(v256_u *)(((char *)((void *)v1)) + 160) = *(v256_u *)(((char *)((void *)this)) + 160);
-        *(v256_u *)(((char *)((void *)v1)) + 192) = v2;
+        v1->vt = (void *)&g_1465a8690;
+        v2 = *(v256_u *)((void *)this + 192);
+        *(v256_u *)((void *)v1 + 160) = *(v256_u *)((void *)this + 160);
+        *(v256_u *)((void *)v1 + 192) = v2;
         v1->f0x10_32 = 410;
     }
     return v1;

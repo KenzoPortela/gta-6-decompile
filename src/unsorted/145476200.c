@@ -33,8 +33,8 @@
 void sub_145476200(void *a1, void *a2, struct s_145476200_2 *a3, void *a4, uint64_t a5, uint32_t a6)
 {
     void *v1, *v6, *v61, *v65, *v76, *v80, *v96, *v99, *v103, *v107, *v117, *v122, *v126, *v131;
-    uint8_t v2, v4, v134;
-    uint32_t v3, v7, v8, v11, v14, v18, v20, v23, v26, v29, v32, v35, v40, v43, v46, v49, v52, v55, v68,
+    uint8_t v2, v3, v134;
+    uint32_t v4, v7, v8, v11, v14, v18, v20, v23, v26, v29, v32, v35, v40, v43, v46, v49, v52, v55, v68,
         v72, v83, v86, v95, v98, v110, v113, v120, v130;
     uint64_t v5, v12, v15, v37, v53, v56, v57, v58, v59, v60, v63, v64, v69, v74, v75, v78, v79, v88,
         v90, v92, v93, v94, v97, v100, v102, v105, v106, v115, v116, v121, v123, v124, v125, v127, v128,
@@ -71,19 +71,19 @@ void sub_145476200(void *a1, void *a2, struct s_145476200_2 *a3, void *a4, uint6
 
     v1 = *(ptr_u *)a1;
     v2 = *(uint8_t *)v1;
+    v3 = v2;
     if (v2 == 0) {
         return;
     }
-    v3 = a6 << 1;
+    v4 = a6 << 1;
     local_78 = a3->f0x88_64;
-    v4 = v2;
     v5 = 0;
     v6 = v1;
     do {
         if (*(uint8_t *)(v1 + 32) != 0) goto continue_b9;
-        v7 = (uint32_t)v4 - 1;
+        v7 = (uint32_t)v3 - 1;
         if (v7 > 29) goto continue_b9;
-        v8 = (*(uint32_u *)(a5 + ((uint64_t)((a6 + (uint32_t)v5) >> 4) << 2)) >> ((uint8_t)v3 & 0x1e)) & 3;
+        v8 = (*(uint32_u *)(a5 + ((uint64_t)((a6 + (uint32_t)v5) >> 4) << 2)) >> ((uint8_t)v4 & 0x1e)) & 3;
         switch ((uint64_t)v7) {
         case 0:
             if (v8 == 1) goto L_145476336;
@@ -341,14 +341,12 @@ void sub_145476200(void *a1, void *a2, struct s_145476200_2 *a3, void *a4, uint6
                     *(uint64_u *)&local_68[16] = v93;
                     if (v93 != 0) {
                         v94 = *(uint64_u *)&local_68[16] + 8;
-                        v95 = *(uint32_u *)v94;
-                        *(uint32_u *)v94 = v95 - 1;
+                        v95 = atomic_add32(v94, 0xffffffff);
                         if (v95 == 1) {
                             v96 = *(ptr_u *)&local_68[16];
                             VCALL(v96, 1)(v96);
                             v97 = *(uint64_u *)&local_68[16] + 12;
-                            v98 = *(uint32_u *)v97;
-                            *(uint32_u *)v97 = v98 - 1;
+                            v98 = atomic_add32(v97, 0xffffffff);
                             if (v98 == 1) {
                                 v99 = *(ptr_u *)&local_68[16];
                                 VCALL(v99, 2)(v99);
@@ -470,8 +468,8 @@ void sub_145476200(void *a1, void *a2, struct s_145476200_2 *a3, void *a4, uint6
         v5 = (uint32_t)v5 + 1;
         v1 = v6 + v5 * 40;
         v134 = *(uint8_t *)v1;
-        v4 = v134;
-        v3 = v3 + 2;
-    } while (v4 != 0);
+        v3 = v134;
+        v4 = v4 + 2;
+    } while (v3 != 0);
     return;
 }

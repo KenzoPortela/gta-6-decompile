@@ -4,11 +4,11 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_14011b3c0_2 s_14002eb40_36
-#define s_144e2ac90_0 s_140034e90_1
+#define s_144e2ac90_0 s_14001a000_35
 
 
 struct s_14002eb40_36;
-struct s_140034e90_1;
+struct s_14001a000_35;
 
 void sub_14011b3c0(struct s_144e2ac90_0 *a1, void *a2, struct s_14011b3c0_2 *a3, uint64_t a4, uint64_t a5, uint32_t a6, uint16_t a7, uint32_t a8);
 

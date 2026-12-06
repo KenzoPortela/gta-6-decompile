@@ -10,6 +10,7 @@ int8_t sub_1405d6540(void)
 {
     uint64_t v1, v2, v4;
     uint128_t v3;
+    uint8_t v5;
     uint128_t local_38;
     uint128_t local_28;
     uint128_t local_18;
@@ -27,8 +28,9 @@ int8_t sub_1405d6540(void)
         local_28 = v3;
         local_38 = u128(0x44fa000044fa0000, 0x44fa000044fa0000);
         v4 = sub_140d29130(&local_28, &local_38, &local_18, 0, 1);
+        v5 = 1;
         if ((uint32_t)v4 != 5) {
-            return 1;
+            return v5;
         }
     }
     return 0;

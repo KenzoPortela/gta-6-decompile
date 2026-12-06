@@ -34,7 +34,10 @@ int8_t sub_141f72af0(struct s_1454275b0_0 *a1, struct s_1454275b0_0 *a2)
     if (v4 == NULL) {
         return 0;
     }
-    if ((v4->f0x36_8 & 2) != 0 || (v4->f0x31_8 & 0x40) != 0) {
+    if ((v4->f0x36_8 & 2) != 0) {
+        return 0;
+    }
+    if ((v4->f0x31_8 & 0x40) != 0) {
         return 0;
     }
     v5 = (struct s_141f72af0_35 *)sub_144fbbe70(v4->f0x9c_32);

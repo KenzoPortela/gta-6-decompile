@@ -10,7 +10,7 @@
 #include "unsorted/144f200a0.h"
 #include "unsorted/144ff9ee0.h"
 
-uint128_t sub_143479240(struct class_14640ee90 *a1, struct s_143479340_1 *a2)
+void sub_143479240(struct class_14640ee90 *a1, struct s_143479340_1 *a2)
 {
     v256_t v1;
     uint8_t local_58[64];
@@ -19,7 +19,7 @@ uint128_t sub_143479240(struct class_14640ee90 *a1, struct s_143479340_1 *a2)
     v1 = *(v256_u *)local_58;
     *(v256_u *)((void *)a1 + 560) = *(v256_u *)&local_58[32];
     *(v256_u *)((void *)a1 + 528) = v1;
-    return trunc128_256(v1);
+    return;
 }
 
 void sub_1434792a0(struct class_14640ee90 *a1, void *a2)
@@ -59,15 +59,18 @@ float sub_143479340(struct class_14640ee90 *a1, struct s_143479340_1 *a2)
     uint128_t local_38;
 
     v1 = (int32_t)(a1->f0xd0_32 << 7) >> 25;
-    if (v1 > 6 || !(((uint32_t)81 >> (v1 & 0x1f)) & 1)) {
-        v2 = *(ptr_u *)(sub_144dd79f0(a2->f0x9c_32) + 4584);
-        if (v2 != NULL) {
-            xmm6 = *(uint128_t *)(v2 + 0x27a0);
+    if (v1 <= 6) {
+        if (((uint32_t)81 >> (v1 & 0x1f)) & 1) {
+            sub_144ff9ee0((void *)a1 + 800, &local_48, 0);
+            xmm6 = local_48;
+            goto L_b3;
         }
-    } else {
-        sub_144ff9ee0((void *)a1 + 800, &local_48, 0);
-        xmm6 = local_48;
     }
+    v2 = *(ptr_u *)(sub_144dd79f0(a2->f0x9c_32) + 4584);
+    if (v2 != NULL) {
+        xmm6 = *(uint128_t *)(v2 + 0x27a0);
+    }
+L_b3:
     local_38 = *(uint128_t *)((void *)a2 + 112);
     sub_144dc3790(&local_38, &local_48);
     v3 = local_48;

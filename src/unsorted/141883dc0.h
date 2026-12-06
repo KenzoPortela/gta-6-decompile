@@ -23,7 +23,7 @@ struct class_1466895a0;
 struct s_14023cbc0_0;
 
 void sub_141883dc0(struct s_141883dc0_0 *a1);
-uint64_t sub_141883df0(struct s_141883df0_0 *a1, void *a2);
+void sub_141883df0(struct s_141883df0_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

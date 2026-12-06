@@ -6,15 +6,16 @@ uint64_t sub_1407e0ca0(uint32_t a1, uint8_t a2, uint32_t a3)
 {
     uint8_t v1;
     void *v2;
-    uint32_t v3, v4, v5;
+    uint32_t v3, v4, v5, v7, v8, v10;
+    int32_t v6, v9, v11;
 
     v1 = ((uint8_t)a3 ^ 1) | a2;
     v2 = (void *)(((uint64_t)a3 & 0xffffffffffffff00) | v1);
     if (v1 == 0) {
-        *(uint32_u *)&g_148568494 = *(uint32_u *)&g_148568494 + 1;
+        v3 = atomic_add32((uint64_t)&g_148568494, 1);
         if ((a1 >> 28) & 1) {
             v2 = (void *)&g_14856848c;
-            *(uint32_u *)v2 = *(uint32_u *)v2 + 1;
+            v4 = atomic_add32((uint64_t)v2, 1);
             return (uint64_t)v2;
         }
         if ((a1 >> 27) & 1) {
@@ -24,31 +25,31 @@ uint64_t sub_1407e0ca0(uint32_t a1, uint8_t a2, uint32_t a3)
         if (((a2 ^ 1) | (uint8_t)a3) != 0) {
             return (uint64_t)v2;
         }
-        v3 = *(uint32_u *)&g_148568494 - 1;
-        *(uint32_u *)&g_148568494 = v3;
-        if (v3 < 0) {
-            *(uint32_u *)&g_148568494 = *(uint32_u *)&g_148568494 + 1;
+        v5 = atomic_add32((uint64_t)&g_148568494, 0xffffffff);
+        v6 = v5 - 1;
+        if (v6 < 0) {
+            v7 = atomic_add32((uint64_t)&g_148568494, 1);
         }
         if ((a1 >> 28) & 1) {
-            v4 = *(uint32_u *)&g_14856848c - 1;
-            *(uint32_u *)&g_14856848c = v4;
-            if (v4 > -1) {
-                return (uint32_t)v4;
+            v8 = atomic_add32((uint64_t)&g_14856848c, 0xffffffff);
+            v9 = v8 - 1;
+            if (v9 > -1) {
+                return (uint32_t)v9;
             }
             v2 = (void *)&g_14856848c;
-            *(uint32_u *)v2 = *(uint32_u *)v2 + 1;
+            v4 = atomic_add32((uint64_t)v2, 1);
             return (uint64_t)v2;
         }
         if ((a1 >> 27) & 1) {
-            return (uint32_t)v3;
+            return (uint32_t)v6;
         }
-        v5 = *(uint32_u *)&g_148568490 - 1;
-        *(uint32_u *)&g_148568490 = v5;
-        if (v5 > -1) {
-            return (uint32_t)v5;
+        v10 = atomic_add32((uint64_t)&g_148568490, 0xffffffff);
+        v11 = v10 - 1;
+        if (v11 > -1) {
+            return (uint32_t)v11;
         }
     }
     v2 = (void *)&g_148568490;
-    *(uint32_u *)v2 = *(uint32_u *)v2 + 1;
+    v4 = atomic_add32((uint64_t)v2, 1);
     return (uint64_t)v2;
 }

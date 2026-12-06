@@ -37,7 +37,7 @@ struct s_14094e050_1;
 
 void sub_14094df90(struct s_14094df90_0 *a1, struct s_14094df90_1 *a2);
 int8_t sub_14094dff0(struct s_14094dff0_0 *a1);
-int8_t sub_14094e050(struct s_14094e050_0 *a1, struct s_14094e050_1 *a2);
+void sub_14094e050(struct s_14094e050_0 *a1, struct s_14094e050_1 *a2);
 
 #ifdef __cplusplus
 }

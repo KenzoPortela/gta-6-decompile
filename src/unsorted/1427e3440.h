@@ -80,7 +80,7 @@ _Static_assert(sizeof(struct class_1462eedf0_vtbl) == 200, "");
 #define FD_FIELDS_class_1462eecf0 FD_FIELDS_class_1462f2660
 struct class_1462eecf0 { union { struct class_1462eecf0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462eecf0 
 #ifdef __cplusplus
-struct class_1462eecf0 * ctor(); uint64_t vf8(); void vf1(void *a2); void vf14();
+int8_t vf1(void *a2); struct class_1462eecf0 * ctor(); uint64_t vf14(); uint64_t vf8();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1462eecf0) == 408, "");
@@ -95,11 +95,13 @@ _Static_assert(sizeof(struct class_1462eedf0) == 408, "");
 
 struct class_1462eecf0;
 struct class_1462eedf0;
+struct class_14659e650;
 
 extern const uint8_t g_1462eecf0[];
 extern const uint8_t g_1462eedf0[];
 extern const v256_t g_1462f6f5c;
 extern const uint8_t g_1462f703c[];
+extern uint64_t g_146918370;
 extern uint32_t g_146918380;
 extern uint32_t g_1469183e0;
 extern uint8_t g_1478af328[];
@@ -111,20 +113,20 @@ extern uint32_t g_1478af344;
 extern uint64_t g_1478af348;
 extern uint32_t g_1478af350;
 
-void sub_1427e3440(void);
+struct class_1462eedf0 *sub_1427e3440(void);
 void sub_1427e3470(uint64_t a1, struct class_1462eedf0 *a2);
 uint64_t sub_1427e3480(uint64_t a1, uint64_t a2);
 void sub_1427e3560(void);
-void class_1462eedf0__vf1(uint64_t a1, void *a2);
-void class_1462eedf0__vf2(uint64_t a1, void *a2);
+int8_t class_1462eedf0__vf1(uint64_t a1, void *a2);
+void *class_1462eedf0__vf2(uint64_t a1, void *a2);
 void sub_1427e3660(void *a1, void *a2);
 void sub_1427e36b0(void *a1);
-void class_1462eecf0__vf24(void);
-void sub_1427e36d0(void);
+struct class_14659e650 *class_1462eecf0__vf24(void);
+struct class_1462eecf0 *sub_1427e36d0(void);
 void sub_1427e3700(uint64_t a1, struct class_1462eecf0 *a2);
 uint64_t sub_1427e3710(uint64_t a1, uint64_t a2);
 void sub_1427e37f0(void);
-void class_1462eecf0__vf2(uint64_t a1, void *a2);
+void *class_1462eecf0__vf2(uint64_t a1, void *a2);
 __regs_t sub_1427e3930(struct class_1462eecf0 *a1);
 void sub_1427e3a70(void *a1);
 

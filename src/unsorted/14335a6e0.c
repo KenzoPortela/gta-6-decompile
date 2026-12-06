@@ -5,14 +5,14 @@
 #include "unsorted/1439df950.h"
 #include "unsorted/1457780a0.h"
 
-void sub_14335a6e0(void)
+uint64_t sub_14335a6e0(void)
 {
     sub_143355610();
     sub_1439e22f0();
-    sub_14335a700(); return;
+    return sub_14335a700();
 }
 
-void sub_14335a700(void)
+uint64_t sub_14335a700(void)
 {
-    sub_14577d3c0(); return;
+    return sub_14577d3c0();
 }

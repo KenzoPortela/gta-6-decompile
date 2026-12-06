@@ -17,7 +17,7 @@ void sub_143c46930(void)
         if (((v2 == NULL) | ((uint64_t)v1 + 48 == (uint64_t)v2)) == 0) {
             sub_144d9c130(v2);
         }
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 72);
     }
     *(uint64_u *)&g_14ab6cc10 = 0;
     return;

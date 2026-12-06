@@ -4,15 +4,16 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_141184770_35 s_140004430_0
+#define s_141184a70_16 s_140004430_0
 #define s_141184a70_36 s_140004430_0
 #define s_141184dd0_35 s_140004430_0
-#define s_141184dd0_61 s_140006660_38
+#define s_141184dd0_56 s_140004430_0
+#define s_141184dd0_61 s_140004430_0
 #define s_141184dd0_37 s_140031a00_35
 #define s_141184dd0_63 s_140031a00_35
 #define s_141184770_37 s_140032520_39
 #define s_141184770_40 s_140032520_39
 #define s_141184770_45 s_140032520_39
-#define s_141184dd0_56 s_140032520_39
 #define s_141184770_32 s_140001550_32
 #define s_141184770_33 s_140003a10_33
 #define s_141184770_34 s_1400313f0_36
@@ -21,14 +22,14 @@ extern "C" {
 #define s_141184770_39 s_14005a470_37
 #define s_141184770_41 s_140003a10_33
 #define s_141184770_44 s_1401218b0_32
+#define s_141184a20_16 s_140fe48b0_45
 #define s_141184a20_32 s_140001550_32
 #define s_141184a20_33 s_140003a10_33
-#define s_141184a20_35 s_140fe48b0_45
 #define s_141184a70_32 s_140001550_32
 #define s_141184a70_33 s_1400763f0_34
 #define s_141184a70_34 s_140003a10_33
 #define s_141184a70_35 s_1400313f0_36
-#define s_141184a70_37 s_140001550_33
+#define s_141184a70_37 s_140213100_33
 #define s_141184a70_38 s_140003a10_33
 #define s_141184a70_39 s_140003a10_33
 #define s_141184a70_40 s_140003a10_33
@@ -52,7 +53,7 @@ extern "C" {
 #define s_141184dd0_54 s_14002eb40_36
 #define s_141184dd0_55 s_14005a760_32
 #define s_141184dd0_57 s_1401ce1e0_32
-#define s_141184dd0_58 s_140003ab0_36
+#define s_141184dd0_58 s_140001140_32
 #define s_141184dd0_59 s_14000b810_32
 #define s_141184dd0_60 s_1402aa5c0_1
 #define s_141184dd0_62 s_140003a10_33
@@ -119,6 +120,7 @@ struct s_141184dd0_70 {
 _Static_assert(sizeof(struct s_141184dd0_70) == 19, "");
 
 struct s_141184770_0;
+struct s_140fe48b0_45;
 
 extern uint32_t g_146b163d0;
 extern uint32_t g_146b163f0;
@@ -175,7 +177,7 @@ extern uint32_t g_148618300;
 void sub_141184770(struct s_141184770_0 *a1);
 void sub_1411849e0(uint8_t a1);
 void sub_1411849f0(uint32_t a1, uint32_t a2);
-void sub_141184a20(void);
+struct s_141184a20_16 *sub_141184a20(void);
 void sub_141184a70(void *a1, uint128_t a2, uint128_t a3);
 void sub_141184dd0(uint32_t a1, uint32_t a2, uint64_t a3, uint32_t a4);
 

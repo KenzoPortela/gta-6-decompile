@@ -14,9 +14,8 @@ void sub_1455afff0(struct s_1455afff0_0 *a1, uint8_t a2, uint64_t a3)
     for (;;) {
         if ((uint8_t)v1 >= a2) break;
         v2 = v1;
-        v3 = a1->f0xce_8;
+        v3 = atomic_cas8((uint64_t)&a1->f0xce_8, (uint8_t)v1, a2);
         v4 = (uint8_t)v1 == v3;
-        a1->f0xce_8 = v4 ? a2 : v3;
         v5 = v4 ? v2 : (v2 & 0xffffffffffffff00) | v3;
         if ((uint8_t)v1 == (uint8_t)v5) break;
         v1 = v5;

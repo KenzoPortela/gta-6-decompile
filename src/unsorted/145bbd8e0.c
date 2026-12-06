@@ -7,14 +7,14 @@
 #include "unsorted/142475aa0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145bbd8e0(uint32_t a1)
+uint64_t sub_145bbd8e0(uint32_t a1)
 {
-    sub_145bbd8f0(a1); return;
+    return sub_145bbd8f0(a1);
 }
 
-void sub_145bbd8f0(uint32_t a1)
+uint64_t sub_145bbd8f0(uint32_t a1)
 {
-    uint64_t v1, v2, v3;
+    uint64_t v1, v2, v3, v4;
 
     *(uint64_u *)&g_1475e7630 = sub_1406ebaa0(1, 8, 1, 0, 256, 0, 45, 0, 0);
     v1 = sub_1406ebaa0(a1, 8, 1, 0, 256, 0, 45, 0, 0);
@@ -30,8 +30,9 @@ void sub_145bbd8f0(uint32_t a1)
     if (v3 != 0) {
         sub_144d9c130(v3);
     }
-    *(uint64_u *)&g_1475a4808 = sub_144d9c140(16, 0x1a8000);
+    v4 = sub_144d9c140(16, 0x1a8000);
+    *(uint64_u *)&g_1475a4808 = v4;
     *(uint64_u *)&g_1475a4818 = 0;
     *(uint32_u *)&g_1475a4824 = 0;
-    return;
+    return v4;
 }

@@ -7,13 +7,13 @@
 #include "unsorted/145171ec0.h"
 #include "unsorted/145171ef0.h"
 
-void sub_141043990(struct s_141043990_0 *a1)
+struct s_1410439b0_16 *sub_141043990(struct s_141043990_0 *a1)
 {
     struct s_1410439b0_16 *v1;
 
     v1 = (struct s_1410439b0_16 *)sub_1410439b0(*(uint64_u *)a1->f0x0_64);
     *(ptr_u *)a1->f0x8_64 = v1;
-    return;
+    return v1;
 }
 
 struct s_1410439b0_16 *sub_1410439b0(uint64_t a1)

@@ -21,7 +21,7 @@ struct class_1463bd850 *class_1463bd850::deleting_dtor(uint32_t a2)
 
     sub_145b12310(this);
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab56668));
+        v1 = *(ptr_u *)&g_14ab56668;
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -38,7 +38,7 @@ void sub_145b12310(struct class_1463bd850 *a1)
     v1 = (struct class_1463bcbe0 *)a1->f0x168_64;
     if (v1 != NULL) {
         sub_1430490c0(v1);
-        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14ab6c9b0));
+        v2 = *(ptr_u *)&g_14ab6c9b0;
         sub_14551cc70(v2, v1);
         if (v2->f0x18_64 != 0) {
             sub_140189080(v2, v1);
@@ -54,5 +54,5 @@ void sub_145b12390(int32_t a1)
     if (a1 == -1) {
         return;
     }
-    sub_1457bc9b0(((struct s_14006a130_0 *)(g_149e1db60 + (int64_t)a1 * 216))); return;
+    sub_1457bc9b0(g_149e1db60 + (int64_t)a1 * 216); return;
 }

@@ -10,10 +10,10 @@ void sub_145ba5a80(uint64_t a1, struct class_1463d5e70 *a2)
 {
     if (a2 != NULL) {
         ((struct class_1463d5e20 *)((struct class_1463d5e20 *)a2))->ctor();
-        a2->vt = ((struct class_1463d5e70_vtbl *)((void *)&g_1463d5e70));
+        a2->vt = (void *)&g_1463d5e70;
         a2->f0x190_64 = 0;
         a2->f0x198_32 = 0;
-        *(uint128_u *)(((char *)((void *)a2)) + 352) = 0;
+        *(uint128_u *)((void *)a2 + 352) = 0;
     }
     return;
 }

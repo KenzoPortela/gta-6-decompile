@@ -8,9 +8,10 @@
 void *sub_1408820a0(uint32_t a1, void *a2, uint64_t a3)
 {
     struct s_140882080_0 *v1;
-    uint32_t v2, v3, v4, v10;
-    uint64_t v5, v6, v7;
-    struct s_1408820a0_32 *v8, *v9;
+    uint32_t v2, v3, v4, v12;
+    uint64_t v5, v6, v7, v9;
+    void *v8;
+    struct s_1408820a0_32 *v10, *v11;
 
     if (a3 != 0) {
         v1 = (struct s_140882080_0 *)sub_140081d50(a1, a2, a3);
@@ -38,38 +39,40 @@ void *sub_1408820a0(uint32_t a1, void *a2, uint64_t a3)
         if (v6 == v5) {
             return NULL;
         }
-        v7 = v6 + 16;
-        v8 = NULL;
+        v7 = v5 + 16;
+        v8 = a2 + 32;
+        v9 = v6 + 16;
+        v10 = NULL;
         for (;;) {
-            v9 = (struct s_1408820a0_32 *)sub_140882080(a2 + 32 + v7);
-            if (v9 != NULL) {
-                if (v8 != NULL) {
-                    if ((uint8_t)sub_145794210(v9->f0x150_64, v9->f0x158_16, v8->f0x150_64, v8->f0x158_16, 0) != 0) {
-                        v8 = v9;
+            v11 = (struct s_1408820a0_32 *)sub_140882080(v8 + v9);
+            if (v11 != NULL) {
+                if (v10 != NULL) {
+                    if ((uint8_t)sub_145794210(v11->f0x150_64, v11->f0x158_16, v10->f0x150_64, v10->f0x158_16, 0) != 0) {
+                        v10 = v11;
                     }
                 } else {
-                    v8 = v9;
+                    v10 = v11;
                 }
             }
             if (v3 == v2) {
-                v10 = v2;
+                v12 = v2;
             } else {
-                v10 = v3 + 1;
+                v12 = v3 + 1;
                 for (;;) {
-                    if (v10 >= v2) {
-                        if (v10 == v2) {
-                            v10 = v2;
+                    if (v12 >= v2) {
+                        if (v12 == v2) {
+                            v12 = v2;
                             break;
                         }
-                    } else if (!sub_overflow_s8(0, *(uint8_t *)(a2 + (uint64_t)(v10 >> 4) * 7184 + (v10 & 0xf)))) break;
-                    v10 = v10 + 1;
+                    } else if (!sub_overflow_s8(0, *(uint8_t *)(a2 + (uint64_t)(v12 >> 4) * 7184 + (v12 & 0xf)))) break;
+                    v12 = v12 + 1;
                 }
             }
-            v7 = (uint64_t)(v10 >> 4) * 7184 + (v10 & 0xf) * 448 + 16;
-            if (v7 == v5 + 16) {
-                return (void *)v8;
+            v9 = (uint64_t)(v12 >> 4) * 7184 + (v12 & 0xf) * 448 + 16;
+            if (v9 == v7) {
+                return (void *)v10;
             }
-            v3 = v10;
+            v3 = v12;
         }
     }
     return NULL;

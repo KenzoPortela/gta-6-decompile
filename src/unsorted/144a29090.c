@@ -9,13 +9,13 @@
 #include "unsorted/140283720.h"
 #include "unsorted/1450bb4a0.h"
 
-uint128_t sub_144a29090(struct s_144a29090_0 *a1, void *a2, struct s_144a29090_2 *a3)
+void sub_144a29090(struct s_144a29090_0 *a1, void *a2, struct s_144a29090_2 *a3)
 {
     struct s_144a29090_32 *v1;
     uint128_t v2, v4, v6, v7, v8, v9, v10, v11, v12, v13, v15, v17, v18, v19, v21, v22, v23, v24, v26,
         v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46,
         v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65,
-        v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84;
+        v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83;
     void *v3, *v14, *v16, *v25, *v27;
     struct s_144a29090_33 *v5;
     uint32_t v20;
@@ -112,9 +112,8 @@ uint128_t sub_144a29090(struct s_144a29090_0 *a1, void *a2, struct s_144a29090_2
     v81 = v_shuffle32x4(v78, v77, 2, 6, 3, 7);
     v82 = v_shuffle32x4(v81, 0x3f800000, 1, 0, 4, 4);
     v83 = v_fmul32x4(v_shuffle32x4(v77, v78, 0, 0, 4, 4), v82);
-    v84 = v_fmuladd32x4(v_fneg32x4(v83), v_fmul32x4(v80, u128(0x3f800000bf800000, 0x3f800000bf800000)), (uint128_t)(uint64_t)v_fmul32x4(v79, v81));
     *(uint128_t *)a2 = v_fmuladd32x4(v83, v_fmul32x4(v79, u128(0x3f800000bf800000, 0x3f800000bf800000)), (uint128_t)(uint64_t)v_fmul32x4(v81, v80));
     *(uint128_t *)v27 = v_fmul32x4(v_fmul32x4(v_shuffle32x4(v78, v77, 0, 0, 4, 4), u128(0x3f8000003f800000, 0x3f800000bf800000)), v82);
-    *(uint128_t *)v25 = v84;
-    return v84;
+    *(uint128_t *)v25 = v_fmuladd32x4(v_fneg32x4(v83), v_fmul32x4(v80, u128(0x3f800000bf800000, 0x3f800000bf800000)), (uint128_t)(uint64_t)v_fmul32x4(v79, v81));
+    return;
 }

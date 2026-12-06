@@ -30,7 +30,7 @@ void sub_144fc3ae0(struct s_144fc3ae0_0 *a1)
         v9 = as_f32((uint32_t)v8) / *(float_u *)&g_14abbef4c;
         v10 = insert128(0x41700000, as_u32(f32_min_x86(15.0f, v9)), 0, 32);
         v11 = ~insert128(v8, (uint32_t)-(int32_t)(v9 < 0.0f), 0, 32) & v10;
-        v12 = insert128(v11, as_u32(as_f32((uint32_t)v11) + as_f32((uint32_t)VCALL(v2, 66)(v2, v10, 0.0, insert128(0xbf000000, as_u32(v7), 0, 32)))), 0, 32);
+        v12 = insert128(v11, as_u32(as_f32((uint32_t)v11) + as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v2, 66))(v2, v10, 0.0, insert128(0xbf000000, as_u32(v7), 0, 32)))), 0, 32);
         local_48 = *(uint128_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 112);
         sub_144dc3790(&local_48, &local_58);
         local_38 = v_shuffle32x4(local_58, v12, 0, 1, 2, 4);

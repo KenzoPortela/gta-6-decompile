@@ -5,7 +5,7 @@
 #include "unsorted/144e62550.h"
 #include "unsorted/1450a9ce0.h"
 
-void sub_1450a9c90(struct s_1450a9c90_0 *a1, uint32_t a2)
+uint64_t sub_1450a9c90(struct s_1450a9c90_0 *a1, uint32_t a2)
 {
     uint64_t r8;
     struct s_1450a9c90_32 *v1;
@@ -22,6 +22,6 @@ void sub_1450a9c90(struct s_1450a9c90_0 *a1, uint32_t a2)
     } else {
         v2 = (r8 & 0xffffffffffffff00) | a1->f0x5d_8;
     }
-    ((void (*)(FD_ANYARGS))sub_1450a9ce0)((void *)a1 + 40, a2, v2,   &v3);
-    sub_144e62550(a1, v3, 1); return;
+    sub_1450a9ce0((void *)a1 + 40, a2, v2,   &v3);
+    return sub_144e62550(a1, v3, 1);
 }

@@ -3,8 +3,9 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_14578f1f0_32 s_14578f1f0_16
 
-struct s_14578f1f0_32 {
+struct s_14578f1f0_16 {
     uint8_t _pad_0x0[64];
     union { uint32_t f0x40_32; float f0x40_f32; };
     union { uint32_t f0x44_32; float f0x44_f32; };
@@ -114,7 +115,7 @@ struct s_14578f1f0_32 {
     union { uint32_t f0x2e4_32; float f0x2e4_f32; };
     union { uint32_t f0x2e8_32; float f0x2e8_f32; };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14578f1f0_32) == 748, "");
+_Static_assert(sizeof(struct s_14578f1f0_16) == 748, "");
 
 void sub_14578f1f0(void);
 

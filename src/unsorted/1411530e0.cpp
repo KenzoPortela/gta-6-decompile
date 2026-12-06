@@ -22,7 +22,7 @@ void sub_1411530e0(void)
         v3 = 0;
         v4 = v1;
         for (;;) {
-            v5 = ((struct s_1409f5800_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
+            v5 = *(ptr_u *)(v2 + (v3 << 3));
             if (v5->f0x1c_32 == 1) {
                 VCALL(v5, 4)(v5, (uint32_t)v3);
                 v4 = *(uint16_u *)&g_14ab5ce90;
@@ -38,7 +38,7 @@ void sub_1411530e0(void)
         v8 = 0;
         v9 = v6;
         for (;;) {
-            v10 = ((struct s_1409f5800_32 *)(*(ptr_u *)(((char *)(v7)) + (v8 << 3))));
+            v10 = *(ptr_u *)(v7 + (v8 << 3));
             if (v10->f0x1c_32 == 1) {
                 VCALL(v10, 4)(v10, (uint32_t)v8);
                 v9 = *(uint16_u *)&g_14ab5cea0;
@@ -54,7 +54,7 @@ void sub_1411530e0(void)
         v13 = 0;
         v14 = v11;
         for (;;) {
-            v15 = ((struct s_1409f5800_32 *)(*(ptr_u *)(((char *)(v12)) + (v13 << 3))));
+            v15 = *(ptr_u *)(v12 + (v13 << 3));
             if (v15->f0x1c_32 == 1) {
                 VCALL(v15, 4)(v15, (uint32_t)v13);
                 v14 = *(uint16_u *)&g_14ab5ceb0;
@@ -70,7 +70,7 @@ void sub_1411530e0(void)
         v18 = 0;
         v19 = v16;
         do {
-            v20 = ((struct s_1409f5800_32 *)(*(ptr_u *)(((char *)(v17)) + (v18 << 3))));
+            v20 = *(ptr_u *)(v17 + (v18 << 3));
             if (v20->f0x1c_32 == 1) {
                 VCALL(v20, 4)(v20, (uint32_t)v18);
                 v19 = *(uint16_u *)&g_14ab5cec0;
@@ -87,7 +87,7 @@ void sub_1411530e0(void)
     v23 = 0;
     v24 = v21;
     for (;;) {
-        v25 = ((struct class_146472550 *)(*(ptr_u *)(((char *)(v22)) + (v23 << 3))));
+        v25 = *(ptr_u *)(v22 + (v23 << 3));
         if (v25->f0x1c_32 == 1) {
             ((struct class_146472550 *)(v25))->vf4();
             v24 = *(uint16_u *)&g_14ab5ced0;

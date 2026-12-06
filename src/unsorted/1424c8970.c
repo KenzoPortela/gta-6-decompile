@@ -9,9 +9,9 @@ struct s_1424c8970_0 *sub_1424c8970(struct s_1424c8970_0 *a1, struct s_1424c8970
 {
     uint128_t xmm6;
     uint16_t v1, v2, v3, v4;
-    uint64_t v5, v6, v8, v11, v14, v27;
-    void *v7, *v15, *v26, *v28, *v30;
-    v256_t v9, v10, v12, v13, v16, v17, v18, v19, v20, v21, v22, v23, v29;
+    uint64_t v5, v6, v8, v11, v14, v27, v28;
+    void *v7, *v15, *v26, *v29, *v31;
+    v256_t v9, v10, v12, v13, v16, v17, v18, v19, v20, v21, v22, v23, v30;
     uint128_t v24, v25;
 
     if ((void *)a1 == a2) {
@@ -95,15 +95,16 @@ struct s_1424c8970_0 *sub_1424c8970(struct s_1424c8970_0 *a1, struct s_1424c8970
     }
     if (v4 != 0) {
         v26 = (void *)a2->f0x0_64;
-        v27 = 0;
+        v27 = (uint64_t)((uint32_t)v4 << 4) * 3;
+        v28 = 0;
         do {
-            v28 = v26 + v27;
-            v29 = *(v256_u *)v28;
-            v30 = v7 + v27;
-            *(v256_u *)(v30 + 16) = *(v256_u *)(v28 + 16);
-            *(v256_u *)v30 = v29;
-            v27 = v27 + 48;
-        } while ((uint64_t)((uint32_t)v4 << 4) * 3 != v27);
+            v29 = v26 + v28;
+            v30 = *(v256_u *)v29;
+            v31 = v7 + v28;
+            *(v256_u *)(v31 + 16) = *(v256_u *)(v29 + 16);
+            *(v256_u *)v31 = v30;
+            v28 = v28 + 48;
+        } while (v27 != v28);
     }
     return a1;
 }

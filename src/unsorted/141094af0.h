@@ -5,8 +5,6 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_141094af0_32 s_1400016d0_33
 #define s_141095770_32 s_1400016d0_33
-#define s_141094af0_0 s_1401774e0_36
-#define s_141095770_0 s_1401774e0_36
 #define s_141095310_0 s_140280e60_34
 #define s_141094af0_33 s_1403e5eb0_0
 #define s_141094af0_36 s_140005030_32
@@ -60,6 +58,8 @@ struct s_141095310_1 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141095310_1) == 378, "");
+#define s_141094af0_0 class_1463ca1c0
+#define s_141095770_0 class_1463ca1c0
 #define s_1410954c0_0 class_146404bd0
 
 struct class_146404bd0;
@@ -68,7 +68,7 @@ struct s_141095310_1;
 
 int32_t sub_141094af0(struct class_146404bd0 *a1);
 void sub_141095310(struct s_141095310_0 *a1, struct s_141095310_1 *a2);
-uint64_t sub_1410954c0(struct class_146404bd0 *a1, void *a2, void *a3, void *a4, uint64_t a5);
+void sub_1410954c0(struct class_146404bd0 *a1, void *a2, void *a3, void *a4, uint64_t a5);
 void sub_141095770(struct class_146404bd0 *a1, uint8_t a2, void *a3);
 
 #ifdef __cplusplus

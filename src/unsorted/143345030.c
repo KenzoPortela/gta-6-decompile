@@ -5,23 +5,24 @@
 #include "unsorted/14333ab00.h"
 #include "unsorted/14333ac50.h"
 
-void sub_143345030(uint32_t a1)
+uint64_t sub_143345030(uint32_t a1)
 {
-    uint16_t v1;
-    void *v2;
-    uint64_t v3;
+    uint64_t v1, v4, v5;
+    uint16_t v2;
+    void *v3;
 
-    sub_14333ab70(&g_14856e208, a1 == 1);
+    v1 = sub_14333ab70(&g_14856e208, a1 == 1);
     if (a1 == 8) {
-        v1 = *(uint16_u *)&g_14856e240;
-        if (v1 != 0) {
-            v2 = *(ptr_u *)&g_14856e238;
-            v3 = 0;
+        v2 = *(uint16_u *)&g_14856e240;
+        if (v2 != 0) {
+            v3 = *(ptr_u *)&g_14856e238;
+            v4 = (uint32_t)v2 << 3;
+            v5 = 0;
             do {
-                sub_14333ad70(*(uint64_u *)(v2 + v3));
-                v3 = v3 + 8;
-            } while ((uint32_t)v1 << 3 != v3);
+                v1 = sub_14333ad70(*(uint64_u *)(v3 + v5));
+                v5 = v5 + 8;
+            } while (v4 != v5);
         }
     }
-    return;
+    return v1;
 }

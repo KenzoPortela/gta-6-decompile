@@ -76,7 +76,7 @@ void sub_14000c2b0(void *a1, uint32_t a2, struct s_14000c980_2 *a3);
 void sub_14000c2f0(uint64_t a1, void *a2, int32_t a3);
 void sub_14000c580(void *a1, int32_t a2, struct s_14000c580_2 *a3);
 int8_t sub_14000c710(void *a1, uint32_t a2, struct s_14000c710_2 *a3, struct s_14000c710_3 *a4, uint64_t a5);
-uint128_t sub_14000c980(struct s_14000c980_0 *a1, void *a2, struct s_14000c980_2 *a3);
+void sub_14000c980(struct s_14000c980_0 *a1, void *a2, struct s_14000c980_2 *a3);
 
 #ifdef __cplusplus
 }

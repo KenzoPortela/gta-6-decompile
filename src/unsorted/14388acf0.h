@@ -138,7 +138,7 @@ void sub_14388b920(struct s_14388b920_0 *a1, void *a2, uint64_t a3);
 int8_t sub_14388c300(uint8_t a1, int32_t a2);
 void sub_14388c320(struct s_14388c320_0 *a1, void *a2, uint64_t a3);
 void sub_14388cd70(uint32_t a1);
-uint128_t sub_14388cd90(uint128_t a1);
+void sub_14388cd90(uint128_t a1);
 int8_t sub_14388cdc0(struct s_144e98ae0_0 *a1, uint32_t a2, void *a3, struct s_14388cdc0_3 *a4, uint8_t a5);
 
 #ifdef __cplusplus

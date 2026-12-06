@@ -9,6 +9,7 @@
 void sub_1454453c0(struct s_1454453c0_0 *a1)
 {
     struct s_1454453c0_32 *v1;
+    void *v2;
 
     v1 = (struct s_1454453c0_32 *)a1->f0x728_64;
     if (v1 != NULL) {
@@ -16,11 +17,12 @@ void sub_1454453c0(struct s_1454453c0_0 *a1)
             return;
         }
     }
+    v2 = (void *)a1 + 328;
     if ((~a1->f0x29c_32 & 0x3fffff) != 0) {
         if (a1->f0x2a8_64 != 0) {
             sub_1410f65f0((void *)a1 + 680, (void *)a1 + 668);
         }
         a1->f0x29c_32 = 0x3fffff;
     }
-    sub_145155b80((void *)a1 + 328); return;
+    sub_145155b80(v2); return;
 }

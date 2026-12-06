@@ -21,9 +21,8 @@ uint64_t sub_14053f670(struct s_14053f670_0 *a1, struct s_145105fd0_1 *a2)
         if ((uint32_t)v3 == v2) {
             return v3;
         }
-        v4 = a1->f0x4_32;
+        v4 = atomic_cas32((uint64_t)&a1->f0x4_32, (uint32_t)v3, (uint32_t)(v3 + 1));
         v5 = (uint32_t)v3 == v4;
-        a1->f0x4_32 = v5 ? (uint32_t)(v3 + 1) : v4;
         v6 = v5 ? v3 : (uint64_t)v4;
         if ((uint32_t)v3 != v4) {
             v3 = v6;

@@ -12,13 +12,13 @@
 #include "unsorted/144e23700.h"
 #include "unsorted/144e74840.h"
 
-uint64_t sub_140369840(struct s_140369840_0 *a1, struct s_140369840_1 *a2, uint8_t a3, uint64_t a4)
+void sub_140369840(struct s_140369840_0 *a1, struct s_140369840_1 *a2, uint8_t a3, uint64_t a4)
 {
     uint32_t v1, v2, v3;
     struct s_140369840_32 *v4;
     struct s_140369840_33 *v5;
     uint64_t v6;
-    uint8_t v7, v8;
+    uint8_t v7;
     uint8_t local_3a;
     uint8_t local_39;
 
@@ -26,16 +26,15 @@ uint64_t sub_140369840(struct s_140369840_0 *a1, struct s_140369840_1 *a2, uint8
     v2 = a1->f0x9c_32;
     v3 = (v1 >> 1) & 0x1f;
     if ((uint8_t)sub_141f7d570(v2, v3) == 0) {
-        v4 = (struct s_140369840_32 *)sub_144e238f0(v2);
-        if ((uint8_t)(uint64_t)v4 == 0) {
-            return sub_1416552a0(a1, a2);
+        if ((uint8_t)sub_144e238f0(v2) == 0) {
+            sub_1416552a0(a1, a2); return;
         }
     } else {
         if ((v1 & 0x3e) == 14) {
             if ((a2->f0xe8_32 & 0x380000) == 0x180000 && (a1->f0xe8_32 & 0x380000) == 0x180000) {
                 v4 = (struct s_140369840_32 *)sub_144e74840();
                 if (v4->f0x25e_8 == 0 && v4->f0x258_32 != 3) {
-                    return (uint64_t)v4;
+                    return;
                 }
             }
         }
@@ -51,12 +50,9 @@ uint64_t sub_140369840(struct s_140369840_0 *a1, struct s_140369840_1 *a2, uint8
             v6 = v5->f0x40_64;
         }
         v7 = local_39;
-        v8 = v6 == a4;
-        if ((v8 & ((v7 & 1) == 0)) != 0) {
-            v4 = (struct s_140369840_32 *)((v6 & 0xffffffffffffff00) | v8);
-        } else {
-            v4 = (struct s_140369840_32 *)sub_1416552e0(a1, a2, a4, v7, local_3a);
+        if (((v6 == a4) & ((v7 & 1) == 0)) == 0) {
+            sub_1416552e0(a1, a2, a4, v7, local_3a);
         }
     }
-    return (uint64_t)v4;
+    return;
 }

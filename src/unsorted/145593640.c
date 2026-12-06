@@ -4,7 +4,7 @@
 #include "unsorted/14021d1d0.h"
 #include "unsorted/145210360.h"
 
-void sub_145593640(void *a1, struct s_145593640_1 *a2)
+void *sub_145593640(void *a1, struct s_145593640_1 *a2)
 {
     void *v1, *v4;
     uint64_t v2;
@@ -20,5 +20,5 @@ void sub_145593640(void *a1, struct s_145593640_1 *a2)
         v4 = v1;
     }
     *(float_u *)v4 = f32_max_x86(as_f32((uint32_t)v3), *(float_u *)v1);
-    return;
+    return v4;
 }

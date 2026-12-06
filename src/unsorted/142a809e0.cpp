@@ -7,6 +7,6 @@
 
 void *class_146310bd0::vf5(void *a2)
 {
-    class_1463100a0__vf4(((uint64_t)((struct class_1463100a0 *)__noarg)), a2);
+    class_1463100a0__vf4((struct class_1463100a0 *)__noarg, a2);
     return a2;
 }

@@ -31,7 +31,7 @@ void sub_140118050(struct s_140118050_0 *a1, struct s_140118050_1 *a2)
     sub_144d9dab0(&g_147f56698); return;
 }
 
-uint128_t sub_1401180c0(int16_t a1, int16_t a2, void *a3)
+void sub_1401180c0(int16_t a1, int16_t a2, void *a3)
 {
-    return sub_144d9d730(sub_144d9d700(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(sub_14535b5c0((uint16_t)a1) + 56) + 272) + 144), (uint32_t)a2), a3);
+    sub_144d9d730(sub_144d9d700(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(sub_14535b5c0((uint16_t)a1) + 56) + 272) + 144), (uint32_t)a2), a3); return;
 }

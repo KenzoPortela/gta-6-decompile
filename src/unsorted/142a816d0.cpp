@@ -12,6 +12,6 @@ void sub_142a816d0(uint64_t a1, struct s_140591110_0 *a2)
 
     ((struct class_146315380 *)((struct class_146315380 *)&local_20))->ctor(a2);
     local_20 = (uint64_t)&g_14631a920;
-    sub_140591110(a2, ((uint64_t)(&local_20)));
+    sub_140591110(a2, &local_20);
     return;
 }

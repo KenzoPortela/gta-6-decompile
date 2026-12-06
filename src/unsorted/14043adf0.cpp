@@ -7,7 +7,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1463ff360::vf6()
+struct class_1463ff360 *class_1463ff360::vf6()
 {
     struct class_1463ff360 *v1;
 
@@ -15,14 +15,14 @@ void class_1463ff360::vf6()
     if (v1 != NULL) {
         ((struct class_1463ff360 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 struct class_1463fe870 *class_1463fe870::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 32);
     }
     return this;
 }
@@ -46,7 +46,7 @@ struct class_1463fe780 *class_1463fe780::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 16);
     }
     return this;
 }
@@ -71,12 +71,12 @@ struct class_1463ff360 *class_1463ff360::ctor(struct class_1463ff360 *a2)
     self->vt = ((struct class_1463ff360_vtbl *)((void *)&g_1463ff360));
     *(uint128_u *)&self->f0x8_32 = 0;
     self->f0x18_32 = 0;
-    if (__builtin_expect(!!(*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0), 0)) {
+    if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
     v1 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5192;
     v2 = *(uint64_u *)v1;
-    if (__builtin_expect(!!(v2 == 0), 0)) {
+    if (v2 == 0) {
         self->f0x24_32 = 0;
     }
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

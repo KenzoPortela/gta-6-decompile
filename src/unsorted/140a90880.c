@@ -182,7 +182,7 @@ void sub_140a90e20(struct s_140a90e20_0 *a1)
     uint128_t local_38;
     uint128_t local_28;
 
-    if ((uint8_t)VCALL(a1, 7)(a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 7))(a1)   != 0) {
         v1 = a1->f0x68_32;
         if (v1 < 1) {
             return;
@@ -206,7 +206,7 @@ void sub_140a90e20(struct s_140a90e20_0 *a1)
         v7 = 0;
         for (;;) {
             if (*(uint64_u *)(*(uint64_u *)&g_149096d10 + v6) == (uint64_t)a1) {
-                if ((uint8_t)VCALL(a1, 31)(a1, &local_48, &local_58, &local_68)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 31))(a1, &local_48, &local_58, &local_68)   != 0) {
                     v8 = local_48;
                     v9 = local_68;
                     v10 = *(uint64_u *)&g_149096d10 + v6;
@@ -217,8 +217,8 @@ void sub_140a90e20(struct s_140a90e20_0 *a1)
                 }
             }
             v7 = v7 + 1;
-            if (v7 >= *(uint16_u *)&g_149096d18) break;
             v6 = v6 + 16;
+            if (v7 >= *(uint16_u *)&g_149096d18) break;
         }
     }
     return;

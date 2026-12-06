@@ -46,7 +46,11 @@ void sub_144c0b6c0(void *a1)
         return;
     }
     v9 = *(uint32_u *)(v8->f0x28_64 + (v7 << 2));
-    if (((v9 >> 17) & 0x3ff) != v6 >> 22 || (v10 = v8->f0x30_32, (v9 & v10) != v10)) {
+    if (((v9 >> 17) & 0x3ff) != v6 >> 22) {
+        return;
+    }
+    v10 = v8->f0x30_32;
+    if ((v9 & v10) != v10) {
         return;
     }
     v11 = (void *)v8->f0x0_64;

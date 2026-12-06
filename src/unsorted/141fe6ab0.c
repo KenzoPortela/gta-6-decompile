@@ -6,9 +6,9 @@
 
 void sub_141fe6ab0(struct s_141fe6ab0_0 *a1, uint32_t a2)
 {
-    uint64_t v1, v2, v5, v6, v12, v14, v15, v16, v17;
+    uint64_t v1, v2, v5, v6, v12, v15, v17, v18;
     uint32_t v3, v10;
-    void *v4, *v7, *v8, *v9, *v11, *v13;
+    void *v4, *v7, *v8, *v9, *v11, *v13, *v14, *v16;
     uint32_t local_64;
     uint64_t local_60;
 
@@ -43,21 +43,22 @@ void sub_141fe6ab0(struct s_141fe6ab0_0 *a1, uint32_t a2)
         continue_b6:
             v6 = v6 + 24;
         } while (v5 != v6);
-        v14 = 0;
+        v14 = v4 + 16;
+        v15 = 0;
         do {
-            v15 = (uint64_t)v4 + 16 + v14;
-            *(uint32_u *)(v15 - 4) = 0;
-            v16 = *(uint64_u *)v15;
-            if (v16 != 0) {
-                sub_144d9c130(v16);
+            v16 = v14 + v15;
+            *(uint32_u *)(v16 - 4) = 0;
+            v17 = *(uint64_u *)v16;
+            if (v17 != 0) {
+                sub_144d9c130(v17);
             }
-            *(uint128_u *)(v15 - 8) = 0;
-            v14 = v14 + 24;
-        } while (v5 != v14);
+            *(uint128_u *)(v16 - 8) = 0;
+            v15 = v15 + 24;
+        } while (v5 != v15);
     }
-    v17 = a1->f0x8_64;
-    if (v17 != 0) {
-        sub_144d9c130(v17);
+    v18 = a1->f0x8_64;
+    if (v18 != 0) {
+        sub_144d9c130(v18);
     }
     a1->f0x8_64 = v2;
     a1->f0x0_32 = a2;

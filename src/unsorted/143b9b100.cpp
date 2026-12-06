@@ -23,7 +23,7 @@ struct s_143b9b100_16 *class_1465349b0::vf5(struct s_1404d4da0_38 *a2, struct s_
         v5 = v4;
         v3->f0xc_8 = v5 & 0xbf;
     } else {
-        sub_142b83170(&local_14, ((struct s_1400016d0_33 *)(a2->f0x18_64)), v3->f0x58_32);
+        sub_142b83170(&local_14, a2->f0x18_64, v3->f0x58_32);
         if (local_14 == 0xa7c6fe59) {
             v6 = (struct s_143b9b100_16 *)a3->f0x8_64;
             v7 = v6->f0xc_8;

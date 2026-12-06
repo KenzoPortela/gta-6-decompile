@@ -3,28 +3,22 @@
 #include "unsorted/1400f50c0.h"
 #include "unsorted/1400f3720.h"
 
-uint64_t sub_1400f50c0(struct s_1400f5150_0 *a1, void *a2)
+void sub_1400f50c0(struct s_1400f5150_0 *a1, void *a2)
 {
-    uint128_t v1, v3, v6, v7, v8;
-    uint64_t v2;
-    uint32_t v4;
-    uint8_t v5;
+    float v1;
+    uint128_t v2, v3, v4;
 
     *(uint128_t *)a2 = *(uint128_t *)((void *)a1 + 128);
-    v1 = ((float (*)(FD_ANYARGS))sub_1400f5150)(a1,   &v2);
-    if (as_f32((uint32_t)v1) > 0.0f) {
-        v3 = *(uint128_t *)&g_14926e840;
-        v4 = movemask32x4(v_fcmp_olt32x4(v3 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000)));
-        v5 = ~(uint8_t)v4;
-        v2 = ((uint64_t)v4 & 0xffffffffffffff00) | v5;
-        if ((v5 & 7) == 0) {
-            v6 = (uint32_t)v1;
-            v7 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
-            v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
-            *(uint128_t *)a2 = v_fmuladd32x4(rsqrtps(v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7))), v_fmul32x4(v3, v_shuffle32x4(v6, v6, 0, 0, 0, 0)), *(uint128_u *)a2);
+    v1 = as_f32((uint32_t)sub_1400f5150(a1));
+    if (v1 > 0.0f) {
+        v2 = *(uint128_t *)&g_14926e840;
+        if ((~(uint8_t)movemask32x4(v_fcmp_olt32x4(v2 & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f8000007f800000, 0x7f8000007f800000))) & 7) == 0) {
+            v3 = v_shuffle32x4(v_fmul32x4(v2, v2), 0, 0, 1, 2, 7);
+            v4 = v_fadd32x4(v_shuffle32x4(v3, v3, 0, 2, 4, 6), v_shuffle32x4(v3, v3, 1, 3, 5, 7));
+            *(uint128_t *)a2 = v_fmuladd32x4(rsqrtps(v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7))), v_fmul32x4(v2, v_shuffle32x4((uint128_t)as_u32(v1), (uint128_t)as_u32(v1), 0, 0, 0, 0)), *(uint128_u *)a2);
         }
     }
-    return v2;
+    return;
 }
 
 float sub_1400f5150(struct s_1400f5150_0 *a1)

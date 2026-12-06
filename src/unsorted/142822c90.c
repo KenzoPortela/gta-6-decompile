@@ -39,7 +39,7 @@ void sub_142822c90(struct s_142822c90_0 *a1, void *a2)
         if (v6 != NULL) {
             *(uint128_t *)a2 = 0;
             v7 = (void *)v6->f0xb0_64;
-            if ((uint8_t)VCALL(v7, 5)(v7, a2)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 5))(v7, a2)   != 0) {
                 return;
             }
         }

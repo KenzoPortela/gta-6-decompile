@@ -44,15 +44,15 @@ struct class_14659e650 *sub_1443a2c90(void)
     return *(ptr_u *)&g_146cedd10;
 }
 
-void sub_1443a2ca0(void)
+struct s_140dfdc50_0 *sub_1443a2ca0(void)
 {
     struct s_140dfdc50_0 *v1;
 
-    v1 = (struct s_140dfdc50_0 *)sub_144d9c160(16);
+    v1 = (struct s_140dfdc50_0 *)sub_144d9c160(16, 8);
     if (v1 != NULL) {
         sub_140dfdc50(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1443a2cd0(uint64_t a1, void *a2)

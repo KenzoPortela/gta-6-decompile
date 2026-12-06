@@ -6,17 +6,14 @@
 #include "unsorted/1402a6520.h"
 #include "unsorted/144ef36c0.h"
 
-int8_t sub_143014410(struct s_143014410_0 *a1, struct s_143014410_1 *a2)
+void sub_143014410(struct s_143014410_0 *a1, struct s_143014410_1 *a2)
 {
-    uint8_t v1;
-
     sub_143014460(a1, a2);
     a1->f0x0_64 = a2->f0x160_64;
     a1->f0x7c_32 = (int8_t)a2->f0x15d_8;
     a1->f0x78_32 = a2->f0x174_32;
-    v1 = (a2->f0xe0_8 >> 2) & 1;
-    a1->f0x8f_8 = v1;
-    return v1;
+    a1->f0x8f_8 = (a2->f0xe0_8 >> 2) & 1;
+    return;
 }
 
 void sub_143014460(struct s_143014460_0 *a1, struct s_143014460_1 *a2)
@@ -49,7 +46,7 @@ void sub_143014460(struct s_143014460_0 *a1, struct s_143014460_1 *a2)
     a1->f0x90_8 = a2->f0xb0_8 & 1;
     a1->f0x92_8 = ((uint8_t)v1 >> 6) & 1;
     a1->f0x80_32 = (int8_t)a2->f0x15c_8;
-    a1->f0x84_32 = (uint32_t)VCALL(a2, 3)(a2, v2);
+    a1->f0x84_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 3))(a2, v2);
     v3 = a2->f0x100_32;
     if (v3 == 0x1ffff) {
         v4 = NULL;
@@ -101,10 +98,12 @@ void sub_143014460(struct s_143014460_0 *a1, struct s_143014460_1 *a2)
         v21 = *(ptr_u *)&g_14abbe8c8;
         v22 = v20 & 0x1ffff;
         v23 = *(uint32_u *)(v21->f0x28_64 + ((uint64_t)v22 << 2));
-        if ((~v23 & v21->f0x30_32) == 0 && (v23 & 0x7fe0000) == (v20 & 0xfffe0000)) {
-            v24 = (struct s_144ef3fe0_0 *)(v22 * v21->f0x8_32 + v21->f0x0_64);
-            sub_143014760(a1, v24);
-            return;
+        if ((~v23 & v21->f0x30_32) == 0) {
+            if ((v23 & 0x7fe0000) == (v20 & 0xfffe0000)) {
+                v24 = (struct s_144ef3fe0_0 *)(v22 * v21->f0x8_32 + v21->f0x0_64);
+                sub_143014760(a1, v24);
+                return;
+            }
         }
     }
     v24 = NULL;
@@ -112,52 +111,52 @@ void sub_143014460(struct s_143014460_0 *a1, struct s_143014460_1 *a2)
     return;
 }
 
-uint128_t sub_1430146d0(void *a1, struct s_144ef3fe0_0 *a2)
+void sub_1430146d0(void *a1, struct s_144ef3fe0_0 *a2)
 {
     void *v1;
 
     v1 = a1 + 36;
     *(uint128_u *)v1 = 0;
     if (a2 == NULL) {
-        return 0;
+        return;
     }
-    return sub_1402a6520(a2, v1, 2);
+    sub_1402a6520(a2, v1, 2); return;
 }
 
-uint128_t sub_143014700(void *a1, struct s_144ef3fe0_0 *a2)
+void sub_143014700(void *a1, struct s_144ef3fe0_0 *a2)
 {
     void *v1;
 
     v1 = a1 + 52;
     *(uint128_u *)v1 = 0;
     if (a2 == NULL) {
-        return 0;
+        return;
     }
-    return sub_1402a6520(a2, v1, 2);
+    sub_1402a6520(a2, v1, 2); return;
 }
 
-uint128_t sub_143014730(void *a1, struct s_144ef3fe0_0 *a2)
+void sub_143014730(void *a1, struct s_144ef3fe0_0 *a2)
 {
     void *v1;
 
     v1 = a1 + 68;
     *(uint128_u *)v1 = 0;
     if (a2 == NULL) {
-        return 0;
+        return;
     }
-    return sub_1402a6520(a2, v1, 2);
+    sub_1402a6520(a2, v1, 2); return;
 }
 
-uint128_t sub_143014760(void *a1, struct s_144ef3fe0_0 *a2)
+void sub_143014760(void *a1, struct s_144ef3fe0_0 *a2)
 {
     void *v1;
 
     v1 = a1 + 84;
     *(uint128_u *)v1 = 0;
     if (a2 == NULL) {
-        return 0;
+        return;
     }
-    return sub_1402a6520(a2, v1, 2);
+    sub_1402a6520(a2, v1, 2); return;
 }
 
 void sub_143014790(struct s_143014460_0 *a1, struct s_143014460_1 *a2)

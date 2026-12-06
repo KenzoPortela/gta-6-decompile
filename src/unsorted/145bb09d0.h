@@ -12,7 +12,7 @@ struct s_140196dd0_0;
 
 extern uint32_t g_147c21aa8;
 
-void sub_145bb09d0(void);
+struct s_145bb0a00_0 *sub_145bb09d0(void);
 struct s_145bb0a00_0 *sub_145bb0a00(struct s_145bb0a00_0 *a1);
 
 #ifdef __cplusplus

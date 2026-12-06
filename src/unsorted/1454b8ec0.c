@@ -10,13 +10,14 @@
 #include "unsorted/1451889f0.h"
 #include "unsorted/145f3bcb0.h"
 
-uint64_t sub_1454b8ec0(struct s_1454b8ec0_0 *a1, struct s_1454b8ec0_1 *a2, struct s_1454b8ec0_2 *a3)
+void sub_1454b8ec0(struct s_1454b8ec0_0 *a1, struct s_1454b8ec0_1 *a2, struct s_1454b8ec0_2 *a3)
 {
     uint8_t v1;
-    void *v2, *v4, *v10, *v13;
-    uint64_t v3, v5, v6, v14;
+    void *v2, *v10, *v13;
+    uint64_t v3, v5, v6;
+    struct class_14663bde0 *v4;
     struct s_1454b8ec0_33 *v7;
-    uint32_t v8, v11;
+    uint32_t v8, v11, v14;
     int32_t v9, v12;
     uint8_t local_168[32];
     uint8_t local_148[24];
@@ -24,7 +25,7 @@ uint64_t sub_1454b8ec0(struct s_1454b8ec0_0 *a1, struct s_1454b8ec0_1 *a2, struc
 
     a2->f0x5c_8 = a2->f0x5c_8 | 0x20;
     if (a3 == NULL) {
-        return sub_140d05cf0(a1, a2, 0);
+        sub_140d05cf0(a1, a2, 0); return;
     }
     a1->f0x8_32 = (a1->f0x8_32 + 1) & 0x8fffffff;
     a3->f0x8_32 = a3->f0x8_32 + 1;
@@ -64,7 +65,7 @@ uint64_t sub_1454b8ec0(struct s_1454b8ec0_0 *a1, struct s_1454b8ec0_1 *a2, struc
             v2 = *(ptr_u *)&local_130[256];
         }
         v4 = *(ptr_u *)&g_14abcc310;
-        VCALL(v4, 12)(v4, v2);
+        v4->vt->vf12__purecall(v4, v2);
     }
     *(ptr_u *)&local_130[256] = local_130;
     *(uint64_u *)&local_148[8] = 0;
@@ -106,7 +107,7 @@ uint64_t sub_1454b8ec0(struct s_1454b8ec0_0 *a1, struct s_1454b8ec0_1 *a2, struc
     sub_145189ef0(a3);
     v11 = a1->f0x8_32;
     if ((v11 & 0x3fffff) == 0) {
-        return v11;
+        return;
     }
     v12 = v11 - 1;
     a1->f0x8_32 = v12;
@@ -117,20 +118,20 @@ uint64_t sub_1454b8ec0(struct s_1454b8ec0_0 *a1, struct s_1454b8ec0_1 *a2, struc
             if (v12 <= -1) {
                 sub_140d05660(v13, a1);
             }
-            v14 = VCALL(a1, 2)(a1, 1);
-            return v14;
+            VCALL(a1, 2)(a1, 1);
+            return;
         }
         v14 = (uint32_t)v12 | 0x800000;
     } else {
         if (((uint32_t)v12 & 0x70000000) == 0x30000000) {
-            return (uint32_t)v12;
+            return;
         }
         if (((uint32_t)v12 & 0x81000000) == 0) {
-            v14 = sub_14044e720(v13, a1, 0);
-            return v14;
+            sub_14044e720(v13, a1, 0);
+            return;
         }
         v14 = ((uint32_t)v12 & 0x8fffffff) | 0x30000000;
     }
     a1->f0x8_32 = v14;
-    return v14;
+    return;
 }

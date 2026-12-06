@@ -32,8 +32,8 @@ void class_1465b1630::vf11(uint64_t a2, uint64_t a3)
         VTCALL(v5, 11)(v3, v1, v4);
         VCALL(v3, 10)(v3, this->f0x30_64);
         VCALL(v3, 35)(v3, this->f0x44_32);
-        if ((uint8_t)VCALL(v3, 1)(v3, 0x2679ee2f)   == 0) {
-            if ((uint8_t)VCALL(v3, 1)(v3, 0xfb71b763)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0x2679ee2f)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0xfb71b763)   != 0) {
                 v3->f0x3bf_8 = 1;
             }
         } else {

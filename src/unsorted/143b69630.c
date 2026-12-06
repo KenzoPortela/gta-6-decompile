@@ -6,7 +6,7 @@
 int8_t sub_143b69630(struct s_143b69630_0 *a1)
 {
     uint64_t rax;
-    uint64_t v1, v5;
+    uint64_t v1, v5, v6;
     uint32_t v2, v3;
     void *v4;
 
@@ -30,14 +30,15 @@ int8_t sub_143b69630(struct s_143b69630_0 *a1)
         v1 = 0;
     } else {
         v4 = (void *)a1->f0x108_64;
-        v5 = 0;
+        v5 = ((uint64_t)v2 << 3) - 8;
+        v6 = 0;
         for (;;) {
-            v1 = sub_143b696d0(*(uint32_u *)(*(uint64_u *)(v4 + v5) + 8));
+            v1 = sub_143b696d0(*(uint32_u *)(*(uint64_u *)(v4 + v6) + 8));
             if ((uint8_t)v1 != 0) {
                 return v1;
             }
-            if (((uint64_t)v2 << 3) - 8 != v5) {
-                v5 = v5 + 8;
+            if (v5 != v6) {
+                v6 = v6 + 8;
             } else {
                 break;
             }

@@ -22,7 +22,7 @@ float sub_143c44bf0(struct s_140240750_0 *a1, struct s_143c44bf0_1 *a2)
     sub_140240750(a1, &local_18, v1, 1, 0);
     v2 = (void *)local_18;
     if (v2 != NULL) {
-        if ((uint32_t)VCALL(v2, 6)(v2)   == 9) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 9) {
             return *(float_u *)(v2 + 264);
         }
     }

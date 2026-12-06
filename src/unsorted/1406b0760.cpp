@@ -18,7 +18,7 @@
 #include "unsorted/1454bfbe0.h"
 #include "unsorted/1455b9ed0.h"
 
-void class_146706a60::vf41()
+struct s_140200cf0_0 *class_146706a60::vf41()
 {
     struct s_1406b0800_0 *v1;
     struct s_1406b0760_32 *v2;
@@ -26,11 +26,11 @@ void class_146706a60::vf41()
 
     v1 = (struct s_1406b0800_0 *)sub_1406b08d0(this);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v2 = (struct s_1406b0760_32 *)this->f0x8_64;
     v3 = sub_1406b07b0(v2->f0x3c_32, ((struct class_1463cda20 *)(this->f0x48_64)));
-    sub_1406b0800(v1, v2->f0x38_32, (uint32_t)v3); return;
+    return ((struct s_140200cf0_0 *)(sub_1406b0800(v1, v2->f0x38_32, (uint32_t)v3)));
 }
 
 int32_t sub_1406b07b0(uint32_t a1, struct s_1453588a0_0 *a2)
@@ -123,10 +123,13 @@ uint64_t sub_1406b08d0(struct class_146706a60 *a1)
         return 0;
     }
     v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
-    if (((v6 >> 17) & 0x3ff) == v3 >> 22 && (v7 = v5->f0x30_32, (v6 & v7) == v7)) {
-        v8 = (void *)v5->f0x0_64;
-        if (v8 != NULL) {
-            return ((uint64_t)(sub_1450bcca0(*(uint32_u *)(((char *)(v8)) + (uint32_t)v4 * v5->f0x8_32 + 156))));
+    if (((v6 >> 17) & 0x3ff) == v3 >> 22) {
+        v7 = v5->f0x30_32;
+        if ((v6 & v7) == v7) {
+            v8 = (void *)v5->f0x0_64;
+            if (v8 != NULL) {
+                return ((uint64_t)(sub_1450bcca0(*(uint32_u *)(((char *)(v8)) + (uint32_t)v4 * v5->f0x8_32 + 156))));
+            }
         }
     }
     return 0;

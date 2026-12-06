@@ -65,8 +65,8 @@ void sub_140a9d0f0(void);
 void *sub_140a9d480(void);
 float sub_140a9d490(void);
 float sub_140a9d4a0(void);
-float sub_140a9d4b0(struct s_140a9d4b0_0 *a1);
-float sub_140a9d520(struct s_140a9d520_0 *a1);
+void sub_140a9d4b0(struct s_140a9d4b0_0 *a1);
+void sub_140a9d520(struct s_140a9d520_0 *a1);
 
 #ifdef __cplusplus
 }

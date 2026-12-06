@@ -45,7 +45,7 @@ void sub_145b7f780(void *a1)
         if (v5 != 0) {
             ((fn_t)v5)(((uint64_t)v4 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v4);
+        sub_144d9c130(v4, 104);
     }
     v6 = (struct s_145b7f780_34 *)sub_144f97130(104);
     if (v6 != NULL) {

@@ -7,17 +7,18 @@
 
 void sub_1457c3fc0(struct s_1457c4010_0 *a1, struct s_1457c3fc0_1 *a2, void *a3)
 {
-    uint32_t v1;
-    uint64_t v2;
+    uint32_t v1, v2;
+    uint64_t v3;
 
     sub_1457c4010(a1, a2, a3);
     if (a2->f0x10_8 != 1) {
         return;
     }
     v1 = a2->f0xc_32;
-    v2 = (uint64_t)(v1 & 0xf) * 56 + ((uint64_t)(v1 >> 4) * 912 + a2->f0x0_64);
-    *(uint32_u *)(v2 + 16) = *(uint32_u *)a3;
-    sub_1417dd230(v2 + 20); return;
+    v2 = *(uint32_u *)a3;
+    v3 = (uint64_t)(v1 & 0xf) * 56 + ((uint64_t)(v1 >> 4) * 912 + a2->f0x0_64);
+    *(uint32_u *)(v3 + 16) = v2;
+    sub_1417dd230(v3 + 20, (uint8_t)v2); return;
 }
 
 void sub_1457c4010(struct s_1457c4010_0 *a1, struct s_1457c4010_1 *a2, void *a3)

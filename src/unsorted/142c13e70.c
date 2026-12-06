@@ -48,7 +48,7 @@ void sub_142c13e70(uint32_t a1)
     if ((uint64_t)v3 + 24 != (uint64_t)v6 && v6 != NULL) {
         sub_144d9c130(v6);
     }
-    sub_144d9c130(v3);
+    sub_144d9c130(v3, 40);
     *(uint32_u *)&g_147c228b8 = *(uint32_u *)&g_147c228b8 - 1;
     return;
 }

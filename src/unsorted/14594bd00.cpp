@@ -9,7 +9,7 @@ void class_146187af0::dtor()
 {
     uint64_t v1;
 
-    this->vt = ((struct class_146187af0_vtbl *)((void *)&g_146187af0));
+    this->vt = (void *)&g_146187af0;
     v1 = ((uint64_t)this & 0xffffffffffffff00) | this->f0x1c_8;
     for (;;) {
         if ((uint8_t)sub_14196b820(v1) == 0) break;

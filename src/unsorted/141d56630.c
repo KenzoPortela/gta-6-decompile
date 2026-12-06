@@ -36,7 +36,8 @@ uint64_t sub_141d56630(struct s_141d56630_0 *a1, void *a2, void *a3, uint8_t a4)
             v7 = *(ptr_u *)&g_14abb6918;
             v8 = v6 & 0x1ffff;
             v9 = *(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2));
-            if ((~v9 & v7->f0x30_32) != 0 || (v9 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b12;
+            if ((~v9 & v7->f0x30_32) != 0) goto continue_b12;
+            if ((v9 & 0x7fe0000) != (v6 & 0xfffe0000)) goto continue_b12;
             v10 = (void *)v7->f0x0_64;
             if (v10 == NULL) goto continue_b12;
             v11 = v10 + v8 * v7->f0x8_32;

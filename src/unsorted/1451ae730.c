@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/1451ae730.h"
 #include "unsorted/140001000.h"
-#include "unsorted/14003c8e0.h"
+#include "unsorted/14000aa70.h"
 #include "unsorted/14026a8d0.h"
 #include "unsorted/144e58980.h"
 
-struct s_1451ae730_16 *sub_1451ae730(struct s_1451ae730_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+struct s_1451ae730_16 *sub_1451ae730(struct s_1451ae730_0 *a1, void *a2, void *a3, uint64_t a4)
 {
     struct s_1451ae730_16 *v1;
 

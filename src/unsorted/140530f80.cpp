@@ -17,7 +17,7 @@ void class_146396d00::vf2(struct s_140530f80_1 *a2)
     uint8_t local_68[49];
 
     v1 = (struct s_140530f80_32 *)a2->f0x8_64;
-    if ((uint8_t)VCALL(v1, 0)(v1, 0x4dd307d3)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0x4dd307d3)   == 0) {
         return;
     }
     sub_1405310e0(this, ((struct class_146396a60 *)(a2->f0x8_64)));
@@ -61,9 +61,9 @@ void class_146396d00::vf2(struct s_140530f80_1 *a2)
 
 void sub_1405310e0(struct class_146396d00 *a1, struct s_1405311d0_1 *a2)
 {
-    void *v1, *v4, *v6, *v8, *v11;
+    void *v1, *v4, *v6, *v8, *v12;
     uint32_t v2;
-    uint64_t v3, v7, v9, v10;
+    uint64_t v3, v7, v9, v10, v11;
     bool v5;
 
     v1 = (void *)a1->f0x228_64;
@@ -96,28 +96,29 @@ void sub_1405310e0(struct class_146396d00 *a1, struct s_1405311d0_1 *a2)
     if (v5) {
         v8 = v1;
     } else {
-        v9 = 0;
+        v9 = v3 - 8;
+        v10 = 0;
         for (;;) {
-            v8 = ((char *)(v1)) + v9;
+            v8 = ((char *)(v1)) + v10;
             if (*(uint64_u *)v8 == (uint64_t)a2) break;
-            v9 = v9 + 8;
-            if (v3 == v9) {
+            v10 = v10 + 8;
+            if (v3 == v10) {
                 if (a2 == NULL) {
                     return;
                 }
                 sub_1405311d0(((void *)(a1->f0x8_64)), a2); return;
             }
         }
-        if (v3 - 8 != v9) {
-            v10 = v9 + 8;
+        if (v9 != v10) {
+            v11 = v10 + 8;
             do {
-                v11 = *(ptr_u *)(((char *)(v1)) + v10);
-                if (v11 != a2) {
-                    *(ptr_u *)v8 = v11;
+                v12 = *(ptr_u *)(((char *)(v1)) + v11);
+                if (v12 != a2) {
+                    *(ptr_u *)v8 = v12;
                     v8 = ((char *)(v8)) + 8;
                 }
-                v10 = v10 + 8;
-            } while (v3 != v10);
+                v11 = v11 + 8;
+            } while (v3 != v11);
         }
     }
     if (v8 != v4) {

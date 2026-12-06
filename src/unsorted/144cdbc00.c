@@ -15,7 +15,7 @@ __regs_t sub_144cdbc00(struct s_144dc9cb0_0 *a1, struct s_144cdbc00_1 *a2, uint3
 
     v1 = (struct s_1403def30_0 *)a2->f0x40_64;
     if (v1 != NULL) {
-        rax = ((int8_t (*)(FD_ANYARGS))sub_144dc9ca0)(a1, a3, a5, &local_c,   &xmm0);
+        rax = sub_144dc9ca0(a1, a3, a5, &local_c,   &xmm0);
         if ((uint8_t)rax != 0) {
             return __tailcall(sub_1403def30(v1, local_c));
         }

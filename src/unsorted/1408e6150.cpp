@@ -9,6 +9,8 @@
 
 struct class_1463c79e0 *class_1463c79e0::ctor(uint64_t a2, uint64_t a3)
 {
+    uint64_t v1, v2;
+
     ((struct class_1463c2af0 *)((struct class_1463c2af0 *)this))->ctor(a2, a3, 0);
     this->vt = ((struct class_1463c79e0_vtbl *)((void *)&g_1463c79e0));
     this->f0x738_8 = (this->f0x738_8 & 0xfc) | 2;
@@ -30,10 +32,10 @@ struct class_1463c79e0 *class_1463c79e0::ctor(uint64_t a2, uint64_t a3)
     this->f0x828_16 = 0;
     this->f0xd0_32 = (this->f0xd0_32 & 0xfffff800) | 0x11a;
     if ((*(uint8_t *)&g_14a955033 & 4) == 0) {
-        *(uint64_u *)&g_14a955030 = *(uint64_u *)&g_14a955030 | 0x4000000;
+        v1 = atomic_or64((uint64_t)&g_14a955030, 0x4000000);
     }
     if ((*(uint8_t *)&g_14a9550b3 & 4) == 0) {
-        *(uint64_u *)&g_14a9550b0 = *(uint64_u *)&g_14a9550b0 | 0x4000000;
+        v2 = atomic_or64((uint64_t)&g_14a9550b0, 0x4000000);
     }
     this->f0xc4_32 = this->f0xc4_32 | 0x340;
     return this;

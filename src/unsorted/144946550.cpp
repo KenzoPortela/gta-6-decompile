@@ -4,11 +4,13 @@
 #include "unsorted/1449464f0.h"
 #include "unsorted/1449465b0.h"
 
-void class_1466982c0::vf2(void *a2)
+uint64_t class_1466982c0::vf2(void *a2)
 {
+    uint64_t v1;
     uint128_t local_18;
 
     local_18 = *(uint128_t *)a2;
-    this->f0x8_32 = (uint32_t)sub_1449465b0(&local_18);
-    return;
+    v1 = sub_1449465b0(&local_18);
+    this->f0x8_32 = v1;
+    return v1;
 }

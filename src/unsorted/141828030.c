@@ -39,8 +39,8 @@ int8_t sub_141828030(struct class_146655fc0 *a1)
     if (v3 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v3, 162)(v3)   != 0) {
-        if ((uint8_t)VCALL(v3, 172)(v3)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 162))(v3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 172))(v3)   != 0) {
             v4 = sub_141828120(a1->f0x10_64);
             return (uint8_t)v4 ^ 1;
         }

@@ -14,7 +14,7 @@ struct class_1465ba440 { union { struct class_1465ba440_vtbl *vt; uint64_t f0x0_
 struct class_1465ba440 * ctor(struct class_1466474c0 *a2); struct class_1465ba440 * deleting_dtor(uint32_t a2); void vf13(); void vf6(uint64_t a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465ba440) == 1040, "");
+_Static_assert(sizeof(struct class_1465ba440) == 1640, "");
 #define s_144259060_32 class_146628a10
 #define s_144259540_32 class_146628a10
 

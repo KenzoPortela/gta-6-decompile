@@ -8,7 +8,6 @@ extern "C" {
 #define s_141e97940_34 s_140001550_33
 #define s_141e97940_35 s_14005bce0_47
 #define s_141e97a10_16 s_1404bf940_1
-#define s_141e97a10_33 s_1404bf940_1
 
 struct s_141e97760_32 {
     uint8_t _pad_0x0[24];
@@ -57,7 +56,7 @@ void sub_141e97940(struct s_141e97940_0 *a1, uint32_t a2, void *a3, uint64_t a4)
 struct s_141e97a10_16 *sub_141e97a10(void *a1);
 void *sub_141e97be0(void);
 void sub_141e97c20(void *a1);
-uint64_t sub_141e97c70(void);
+void sub_141e97c70(void);
 
 #ifdef __cplusplus
 }

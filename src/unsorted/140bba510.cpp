@@ -7,7 +7,7 @@
 
 void class_146376fd0::dtor()
 {
-    this->vt = ((struct class_146376fd0_vtbl *)((void *)&g_146376fd0));
+    this->vt = (void *)&g_146376fd0;
     this->f0xe8_64 = (uint64_t)&g_1461f6a70;
     this->f0x118_64 = 4;
     return;

@@ -16,28 +16,28 @@ void class_1465053a0::vf11()
     class_146501de0__vf11((struct class_146501de0 *)this);
     v1 = (struct s_143768a10_32 *)this->f0x1b8_64;
     if (v1 != NULL) {
-        sub_14087d240(((struct s_1400598b0_0 *)(((char *)((void *)v1)) + 2128)));
+        sub_14087d240((void *)v1 + 2128);
         v2 = v1->f0x858_64;
         if (v2 != 0) {
             sub_144d9c130(v2);
         }
         v1->f0x858_64 = 0;
-        sub_14087d240(((struct s_1400598b0_0 *)(((char *)((void *)v1)) + 2112)));
+        sub_14087d240((void *)v1 + 2112);
         v3 = v1->f0x848_64;
         if (v3 != 0) {
             sub_144d9c130(v3);
         }
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 96);
         this->f0x1b8_64 = 0;
     }
     v4 = this->f0x280_64;
     if (v4 != 0) {
-        sub_144d9c130(v4);
+        sub_144d9c130(v4, 12);
         this->f0x280_64 = 0;
     }
     v5 = this->f0x210_64;
     if (v5 != 0) {
-        sub_144d9c130(v5);
+        sub_144d9c130(v5, 16);
         this->f0x210_64 = 0;
     }
     return;

@@ -7,7 +7,7 @@
 #include "unsorted/14133b5e0.h"
 #include "unsorted/144da31b0.h"
 
-void class_1463a2e10::vf22(void *a2)
+uint64_t class_1463a2e10::vf22(void *a2)
 {
     struct class_1463a2e10 *self = this;
     uint32_t v1;
@@ -22,7 +22,7 @@ void class_1463a2e10::vf22(void *a2)
     sub_14133b5e0(((struct s_140163360_0 *)(*(uint64_u *)a2)), ((struct s_140696c40_1 *)(local_20)), (uint32_t)v2, 1);
     v3 = (struct s_1409519a0_0 *)sub_144da31b0(((struct s_140837590_37 *)(local_20)));
     if (v3 != NULL) {
-        sub_1409519a0(v3, 1, 0x7585d45d);
+        v3 = (struct s_1409519a0_0 *)sub_1409519a0(v3, 1, 0x7585d45d);
     }
-    return;
+    return (uint64_t)v3;
 }

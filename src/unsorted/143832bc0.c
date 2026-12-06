@@ -4,6 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140003340.h"
 #include "unsorted/140005970.h"
+#include "unsorted/14002eb40.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/140077680.h"
 #include "unsorted/1405ec360.h"
@@ -21,32 +22,34 @@
 #include "unsorted/144e2a0d0.h"
 #include "unsorted/1454c0f00.h"
 
-void sub_143832bc0(struct s_140830a10_0 *a1)
+struct s_143832bc0_16 *sub_143832bc0(struct s_140830a10_0 *a1)
 {
-    struct s_143832bc0_32 *v1, *v2;
-    struct s_143127ff0_0 *v3;
-    struct s_143832bc0_34 *v4;
+    struct s_143832bc0_32 *v1, *v3;
+    struct s_143832bc0_16 *v2;
+    struct s_143127ff0_0 *v4;
+    struct s_143832bc0_33 *v5;
 
     v1 = (struct s_143832bc0_32 *)sub_140830a10(a1);
     if ((uint8_t)(v1->f0xfa_8 - 13) <= 1) {
-        if (*(uint64_u *)(sub_144e2a320(v1->f0x9c_32) + 40) != 0) {
-            return;
+        v2 = (struct s_143832bc0_16 *)sub_144e2a320(v1->f0x9c_32);
+        if (v2->f0x28_64 != 0) {
+            return v2;
         }
     }
     sub_143832c60(v1);
-    v2 = v1;
+    v3 = v1;
     do {
-        v3 = (struct s_143127ff0_0 *)sub_140c45dd0(v2);
-        if (v3 != NULL) {
-            sub_143127ff0(v3);
+        v4 = (struct s_143127ff0_0 *)sub_140c45dd0(v3);
+        if (v4 != NULL) {
+            sub_143127ff0(v4);
         }
-        v4 = (struct s_143832bc0_34 *)sub_1405ef460(v2->f0x9c_32);
-        sub_143d0ff40(v4);
-        v2 = (struct s_143832bc0_32 *)v4->f0x28_64;
-        sub_141a012f0(v4, v4->f0x20_64);
-        sub_141a01300(v4, v2);
-    } while (v2 != NULL);
-    sub_143d13430(v1); return;
+        v5 = (struct s_143832bc0_33 *)sub_1405ef460(v3->f0x9c_32);
+        sub_143d0ff40(v5);
+        v3 = (struct s_143832bc0_32 *)v5->f0x28_64;
+        sub_141a012f0(v5, v5->f0x20_64);
+        sub_141a01300(v5, v3);
+    } while (v3 != NULL);
+    return sub_143d13430(v1);
 }
 
 void sub_143832c60(struct s_14105dc80_0 *a1)

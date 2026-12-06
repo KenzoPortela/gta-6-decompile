@@ -16,7 +16,7 @@ void sub_141f6baa0(struct s_141f6baa0_0 *a1, void *a2)
         v1 = *(uint32_u *)(a1->f0x8_64 + 20);
         local_68 = *(uint64_u *)a2;
         sub_141517d30(local_50, v1, &local_68);
-        sub_1406c5270(a1, local_50, 0);
+        sub_1406c5270(a1);
     }
     return;
 }

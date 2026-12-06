@@ -156,18 +156,17 @@ void sub_144dd5ae0(void *a1)
         v2 = 0;
         do {
             v3 = v2 * 72;
-            if (*(uint8_t *)(g_149e479b8 + v3) != 1) goto continue_144dd5b46;
+            if (*(uint8_t *)(g_149e479b8 + v3) != 1) goto continue_b10;
             v4 = *(uint32_u *)(g_149e479a8 + v3) & 0x7fffffff;
-            if (v4 == 0) goto continue_144dd5b46;
+            if (v4 == 0) goto continue_b10;
             v5 = *(ptr_u *)(g_149e479b0 + v3);
             v6 = v4;
             do {
                 if (v5->f0x0_64 > (uint64_t)a1 || v5->f0x8_64 <= (uint64_t)a1) goto continue_144dd5b3d;
                 v7 = 100;
                 for (;;) {
-                    v8 = v5->f0x30_8;
+                    v8 = atomic_cas8((uint64_t)&v5->f0x30_8, 0, 1);
                     v9 = v8 == 0;
-                    v5->f0x30_8 = v9 ? 1 : v8;
                     if (((uint8_t)(v9 ? 0 : (uint64_t)v8) & 1) == 0) goto L_b19;
                     if (v7 == 1) {
                         return;
@@ -178,7 +177,7 @@ void sub_144dd5ae0(void *a1)
                 v5 = (void *)v5 + 64;
                 v6 = v6 - 1;
             } while (v6 != 0);
-        continue_144dd5b46:
+        continue_b10:
             v2 = v2 + 1;
         } while (v2 != (uint64_t)v1);
     }
@@ -188,9 +187,8 @@ void sub_144dd5ae0(void *a1)
     }
     v10 = 300;
     for (;;) {
-        v11 = v5->f0x30_8;
+        v11 = atomic_cas8((uint64_t)&v5->f0x30_8, 0, 1);
         v12 = v11 == 0;
-        v5->f0x30_8 = v12 ? 1 : v11;
         if (((uint8_t)(v12 ? 0 : (uint64_t)v11) & 1) == 0) break;
         if (v10 == 1) {
             return;

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140b83390.h"
 
-void class_146634050::vf2(uint64_t a2, void *a3)
+uint64_t class_146634050::vf2(uint64_t a2, void *a3)
 {
     uint64_t v1;
     void *v2, *v3;
@@ -11,7 +11,7 @@ void class_146634050::vf2(uint64_t a2, void *a3)
     v2 = *(ptr_u *)a3;
     v3 = *(ptr_u *)v2;
     if (v1 != 0) {
-        VTCALL(v3, 60)(v2, v1, a3); return;
+        return VTCALL(v3, 60)(v2, v1, a3);
     }
-    VTCALL(v3, 61)(v2, v1, a3); return;
+    return VTCALL(v3, 61)(v2, v1, a3);
 }

@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14556e690.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14523e460.h"
 
 void class_14633ab10::vf2(void *a2)
@@ -19,7 +19,7 @@ void class_14633ab10::vf2(void *a2)
         if (v1 == NULL) {
             return;
         }
-        v2 = sub_14523e460(((struct s_14003bdc0_0 *)(((char *)((void *)v1)) + (uint64_t)v1->f0x78_32 * 48 + 128)), this->f0x20_32, local_9);
+        v2 = sub_14523e460((void *)v1 + (uint64_t)v1->f0x78_32 * 48 + 128, this->f0x20_32, local_9);
         if ((uint8_t)v2 == 0) {
             return;
         }

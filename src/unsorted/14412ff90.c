@@ -326,7 +326,7 @@ void sub_144130850(uint32_t a1, uint64_t a2, uint64_t a3, struct s_144130850_3 *
     if (a1 <= 19) {
         v1 = (struct s_1451fcd90_0 *)a4->f0x0_64;
         v2 = *(uint32_u *)(g_1499f79f8 + ((uint64_t)a1 << 2));
-        v3 = (uint32_t)sub_1451fcdb0(v1);
+        v3 = (uint32_t)sub_1451fcdb0(v1, 240);
         if (v3 != 0) {
             if (v1 != NULL) {
                 v4 = 0;

@@ -8,7 +8,7 @@
 #include "unsorted/14109a270.h"
 #include "unsorted/144ffa950.h"
 
-void sub_1418691a0(void *a1)
+void *sub_1418691a0(void *a1)
 {
     struct s_1418691a0_32 *v1;
     uint64_t v2, v4, v5;
@@ -28,11 +28,10 @@ void sub_1418691a0(void *a1)
             v1 = *(ptr_u *)a1;
         }
     }
-    sub_141869230(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(v3->f0x10_64 + 40) + 56) + 152), v1->f0x8_32, v1->f0x10_64);
-    return;
+    return (void *)sub_141869230(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(v3->f0x10_64 + 40) + 56) + 152), v1->f0x8_32, v1->f0x10_64);
 }
 
-void sub_141869230(void *a1, uint32_t a2, struct s_141869230_2 *a3)
+void *sub_141869230(void *a1, uint32_t a2, struct s_141869230_2 *a3)
 {
     void *v1;
     uint8_t v2;
@@ -44,9 +43,9 @@ void sub_141869230(void *a1, uint32_t a2, struct s_141869230_2 *a3)
         if (a3 != NULL) {
             v3 = *(ptr_u *)(v1 + ((uint64_t)v2 << 3) + 16);
             if (v3 != NULL) {
-                sub_144ffb8f0(v3, a2, a3->f0x10_64); return;
+                return sub_144ffb8f0(v3, a2, a3->f0x10_64);
             }
         }
     }
-    return;
+    return v1;
 }

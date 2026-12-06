@@ -75,7 +75,7 @@ int32_t sub_140fb85f0(struct s_140fb85f0_0 *a1, struct s_140fb85f0_1 *a2, uint64
     *(uint64_u *)&local_100[100] = 0;
     *(uint8_t *)&local_100[108] = 2;
     *(uint32_u *)&local_100[112] = 0x3f800000;
-    sub_145224f50(local_198);
+    sub_145224f50(local_198, 0);
     sub_145253c90(local_88, a1);
     v13 = *(v256_u *)local_88;
     *(v256_u *)&local_198[32] = *(v256_u *)&local_88[32];

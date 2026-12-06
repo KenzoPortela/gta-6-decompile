@@ -4,7 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
-extern uint32_t g_149ce21f0;
 extern uint16_t g_149ce21f4;
 extern uint8_t g_149ce21f6;
 extern uint32_t g_149ce21f8;
@@ -40,7 +39,7 @@ extern uint16_t g_149ce225c;
 extern uint8_t g_149ce225e;
 extern uint64_t g_149ce2260;
 
-int32_t sub_145c517e0(void);
+void sub_145c517e0(void);
 
 #ifdef __cplusplus
 }

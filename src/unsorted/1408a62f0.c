@@ -25,7 +25,7 @@ uint64_t sub_1408a6320(uint32_t a1)
 
 uint64_t sub_1408a6330(uint32_t a1)
 {
-    int16_t v1;
+    uint16_t v1;
     struct s_1408a6330_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -56,7 +56,7 @@ uint64_t sub_1408a6330(uint32_t a1)
 
 uint64_t sub_1408a63a0(uint32_t a1)
 {
-    int16_t v1;
+    uint16_t v1;
     struct s_1408a63a0_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -87,7 +87,7 @@ uint64_t sub_1408a63a0(uint32_t a1)
 
 uint64_t sub_1408a6410(uint32_t a1)
 {
-    int16_t v1;
+    uint16_t v1;
     struct s_1408a6410_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;
@@ -118,7 +118,7 @@ uint64_t sub_1408a6410(uint32_t a1)
 
 uint64_t sub_1408a6480(uint32_t a1)
 {
-    int16_t v1;
+    uint16_t v1;
     struct s_1408a6480_32 *v2, *v4;
     uint64_t v3, v5;
     void *v6;

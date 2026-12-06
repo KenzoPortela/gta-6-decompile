@@ -3,9 +3,9 @@
 #include "unsorted/14536a3e0.h"
 #include "unsorted/141276fa0.h"
 
-void sub_14536a3e0(struct s_14536a3e0_0 *a1, uint64_t a2)
+uint64_t sub_14536a3e0(struct s_14536a3e0_0 *a1, uint64_t a2)
 {
     a1->f0x5c_32 = (uint32_t)(a2 >> 32);
     a1->f0x4c_32 = a2;
-    return;
+    return a2 >> 32;
 }

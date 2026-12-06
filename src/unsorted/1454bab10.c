@@ -41,8 +41,7 @@ void sub_1454bab10(struct s_1454bab10_0 *a1)
         v9 = (struct s_1454bab10_33 *)v7->f0x8_64;
         sub_14031f700(v9);
         if (v9->f0x10_32 == 0) {
-            v10 = v9->f0x18_32;
-            v9->f0x18_32 = v10 - 1;
+            v10 = atomic_add32((uint64_t)&v9->f0x18_32, 0xffffffff);
             if (v10 == 1) {
                 VCALL(v9, 0)(v9, 1);
             }

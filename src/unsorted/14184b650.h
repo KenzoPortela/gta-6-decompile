@@ -25,7 +25,7 @@ struct s_14184b660_1;
 extern v256_t g_149e460d0;
 extern uint64_t g_149e460e8;
 
-void sub_14184b650(struct s_14184b660_0 *a1, struct s_14184b660_1 *a2);
+uint64_t sub_14184b650(struct s_14184b660_0 *a1, struct s_14184b660_1 *a2);
 struct class_146677f00 *sub_14184b660(struct s_14184b660_0 *a1, struct s_14184b660_1 *a2);
 void sub_14184b940(struct class_146677f00 *a1, uint128_t a2, struct s_1414fa830_1 *a3, struct s_1414fa7d0_1 *a4);
 

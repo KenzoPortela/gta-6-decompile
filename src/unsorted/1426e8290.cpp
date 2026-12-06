@@ -24,7 +24,7 @@ uint64_t class_1462102f0::vf86(struct s_140001440_32 *a2)
     if (v2 == 0x1ffff) {
         v3 = 159;
     } else {
-        v4 = ((struct s_14000b5b0_33 *)(*(ptr_u *)&g_14abb6918));
+        v4 = *(ptr_u *)&g_14abb6918;
         v5 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)(v2 & 0x1ffff) << 2));
         if ((~v5 & v4->f0x30_32) != 0 || (v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
             v3 = 159;

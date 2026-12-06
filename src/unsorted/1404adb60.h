@@ -34,8 +34,8 @@ struct s_140014c20_0;
 
 extern uint8_t g_149fd62ed;
 
-void sub_1404adb60(struct s_1404adb70_0 *a1);
-void sub_1404adb70(struct s_1404adb70_0 *a1);
+int8_t sub_1404adb60(struct s_1404adb70_0 *a1);
+int8_t sub_1404adb70(struct s_1404adb70_0 *a1);
 
 #ifdef __cplusplus
 }

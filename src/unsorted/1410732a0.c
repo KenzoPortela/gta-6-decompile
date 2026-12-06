@@ -10,10 +10,12 @@
 void sub_1410732a0(struct s_1410732a0_0 *a1, struct s_1410732a0_1 *a2)
 {
     struct s_1410732a0_1 *v1;
-    void *v2, *v6, *v7;
+    void *v2;
     uint64_t v3;
     struct s_1410732a0_32 *v4;
     uint32_t v5;
+    struct class_14663bde0 *v6;
+    struct class_14663bde0 *v7;
 
     v1 = (struct s_1410732a0_1 *)a1->f0x0_64;
     if (v1 == a2) {
@@ -42,9 +44,9 @@ void sub_1410732a0(struct s_1410732a0_0 *a1, struct s_1410732a0_1 *a2)
                 v2 = (void *)v1->f0x8_64;
             }
             v6 = *(ptr_u *)&g_14abcc310;
-            VCALL(v6, 12)(v6, v2);
+            v6->vt->vf12__purecall(v6, v2);
             v7 = *(ptr_u *)&g_14abcc310;
-            VCALL(v7, 12)(v7, v1);
+            v7->vt->vf12__purecall(v7, v1);
         }
     }
     a1->f0x0_64 = (uint64_t)a2;

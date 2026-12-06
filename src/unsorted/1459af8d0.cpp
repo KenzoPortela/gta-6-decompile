@@ -4,12 +4,12 @@
 #include "unsorted/1417f8560.h"
 #include "unsorted/1457e5640.h"
 
-void class_14658f190::vf8()
+int8_t class_14658f190::vf8()
 {
-    sub_1459af8e0(this); return;
+    return sub_1459af8e0(this);
 }
 
-void sub_1459af8e0(struct class_14658f190 *a1)
+int8_t sub_1459af8e0(struct class_14658f190 *a1)
 {
-    sub_1457e5640(a1); return;
+    return sub_1457e5640(a1);
 }

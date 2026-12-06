@@ -18,7 +18,7 @@ uint64_t sub_143b92060(struct s_143b92060_0 *a1, struct s_143b92060_1 *a2, void 
     uint128_t local_88;
     uint128_t local_78;
 
-    if ((uint8_t)VCALL(a1, 18)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 18))(a1)   == 0) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }

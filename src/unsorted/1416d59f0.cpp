@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1416d59f0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140008a30.h"
 #include "unsorted/140040120.h"
 #include "unsorted/140088aa0.h"
@@ -19,9 +19,10 @@
 uint64_t class_1461a2120::vf31(struct s_14052fd40_0 *a2)
 {
     struct s_1416d59f0_32 *v1;
-    float v2, v3;
+    float v2, v4;
+    bool v3;
 
-    v1 = (struct s_1416d59f0_32 *)sub_140591980(((struct class_14619d520 *)(this)), a2);
+    v1 = (struct s_1416d59f0_32 *)sub_140591980(this, a2);
     if (this->f0x155_8 != 1) {
         return (uint64_t)v1;
     }
@@ -35,9 +36,10 @@ uint64_t class_1461a2120::vf31(struct s_14052fd40_0 *a2)
     }
     v1 = (struct s_1416d59f0_32 *)((struct class_146528770 *)((struct class_146528770 *)this))->sub_140593e30();
     v2 = v1->f0x0_f32;
-    if (v2 == 0.0f) {
-        v3 = v1->f0x4_f32;
-        if (v3 == 0.0f) {
+    v3 = f32_unordered(v2, 0.0f);
+    if (!f32_lessgreater(v2, 0.0f) && !v3) {
+        v4 = v1->f0x4_f32;
+        if (v4 == 0.0f) {
             return (uint64_t)v1;
         }
     }
@@ -49,7 +51,7 @@ uint64_t class_1461a2120::sub_1416d5a70()
     uint64_t v1, v4, v5;
     uint128_t v2, v3;
 
-    v1 = ((int32_t (*)(FD_ANYARGS))sub_140591b00)(this,   &v2);
+    v1 = sub_140591b00(this,   &v2);
     v3 = insert128(v2, as_u32((float)(int32_t)(int8_t)v1), 0, 32);
     if ((int8_t)v1 <= -1) {
         v3 = v3 ^ u128(0x8000000080000000, 0x8000000080000000);
@@ -57,9 +59,9 @@ uint64_t class_1461a2120::sub_1416d5a70()
     if (1e-6f > as_f32((uint32_t)v3)) {
         v4 = 0;
     } else {
-        v5 = sub_1416d5ae0(((struct s_140040120_33 *)(this->f0x88_64)), ((struct s_140003ab0_36 *)(this->f0x170_64)));
+        v5 = sub_1416d5ae0(this->f0x88_64, this->f0x170_64);
         if ((uint8_t)v5 == 0) {
-            return sub_1416d5b90(((struct s_140040120_33 *)(this->f0x88_64)), ((struct s_1416d5b90_1 *)(this->f0x168_64)));
+            return sub_1416d5b90(this->f0x88_64, this->f0x168_64);
         }
         v4 = (v5 & 0xffffffffffffff00) | 1;
     }
@@ -76,12 +78,12 @@ uint64_t sub_1416d5ae0(struct s_14066b190_0 *a1, struct s_1416d5ae0_1 *a2)
             sub_140bf5ef0(local_14);
             a2 = (struct s_1416d5ae0_1 *)sub_14066b190(a1, local_14);
             if (a2 != NULL) {
-                return sub_1416d5b30(((void *)(a2->f0x8_64)));
+                return sub_1416d5b30(a2->f0x8_64);
             }
         }
         return ((uint64_t)a2 & 0xffffffffffffff00) | 1;
     }
-    return sub_1416d5b30(((void *)(a2->f0x8_64)));
+    return sub_1416d5b30(a2->f0x8_64);
 }
 
 uint64_t sub_1416d5b30(void *a1)
@@ -94,7 +96,7 @@ uint64_t sub_1416d5b30(void *a1)
     if (a1 == NULL) {
         v1 = (rax & 0xffffffffffffff00) | 1;
     } else {
-        v2 = (uint8_t)VCALL(a1, 5)(a1);
+        v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1);
         if (v2 != 1) {
             if (v2 == 2) {
                 return sub_1457b7330(a1);
@@ -122,12 +124,12 @@ uint64_t sub_1416d5b90(struct s_14066b190_0 *a1, struct s_1416d5b90_1 *a2)
             sub_1416d60e0(local_14);
             a2 = (struct s_1416d5b90_1 *)sub_14066b190(a1, local_14);
             if (a2 != NULL) {
-                return sub_1416d5bf0(((void *)(a2->f0x8_64)), a2->f0x10_32);
+                return sub_1416d5bf0(a2->f0x8_64, a2->f0x10_32);
             }
         }
         return 0;
     }
-    return sub_1416d5bf0(((void *)(a2->f0x8_64)), a2->f0x10_32);
+    return sub_1416d5bf0(a2->f0x8_64, a2->f0x10_32);
 }
 
 uint64_t sub_1416d5bf0(void *a1, float a2)

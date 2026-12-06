@@ -9,9 +9,9 @@ extern "C" {
 #define s_144a11020_2 s_1400016d0_33
 #define s_144a113e0_1 s_1400016d0_33
 #define s_144a105f0_32 s_14025f410_34
-#define s_144a105f0_33 s_14000af30_35
+#define s_144a105f0_33 s_14000af30_16
 #define s_144a10740_32 s_14025f410_34
-#define s_144a10740_33 s_14000af30_35
+#define s_144a10740_33 s_14000af30_16
 #define s_144a10b10_32 s_1446d7830_33
 #define s_144a10b10_33 s_141b971a0_32
 #define s_144a11020_32 s_140536990_0
@@ -59,8 +59,8 @@ int8_t sub_144a105f0(struct class_1466b34f0 *a1, struct s_144a105f0_1 *a2);
 int32_t sub_144a10740(struct class_1466b34f0 *a1, struct s_144a10740_1 *a2);
 int8_t sub_144a10b10(struct class_1466b34f0 *a1, struct s_144a10b10_1 *a2);
 void sub_144a11020(struct class_1465a8b10 *a1, void *a2, struct s_144a11020_2 *a3, uint32_t a4, uint64_t a5);
-void sub_144a11220(struct s_144a11220_0 *a1);
-void sub_144a11340(struct s_144a11340_0 *a1);
+uint64_t sub_144a11220(struct s_144a11220_0 *a1);
+uint64_t sub_144a11340(struct s_144a11340_0 *a1);
 int32_t sub_144a113e0(struct class_1466b34f0 *a1, struct s_144a113e0_1 *a2);
 int8_t sub_144a11510(uint32_t a1);
 

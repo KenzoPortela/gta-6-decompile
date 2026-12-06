@@ -152,6 +152,7 @@ void sub_140d7ba70(struct s_140d7ba70_0 *a1, uint8_t a2)
                     v10 = 1;
                     goto continue_b40;
                 }
+                v10 = (uint32_t)v10 + 1;
                 for (;;) {
                     v35 = (v32 - 1) >> 1;
                     v36 = *(uint64_u *)(v1 + (v35 << 3));
@@ -164,7 +165,6 @@ void sub_140d7ba70(struct s_140d7ba70_0 *a1, uint8_t a2)
                     v32 = v35;
                 }
                 v30 = v8;
-                v10 = (uint32_t)v10 + 1;
             }
             *(ptr_u *)(v1 + (v32 << 3)) = v30;
         continue_b40:
@@ -173,17 +173,17 @@ void sub_140d7ba70(struct s_140d7ba70_0 *a1, uint8_t a2)
     }
     v37 = a1->f0x1308_64;
     v38 = a1->f0x1310_64;
+    v39 = v37 - v38;
     if (((v37 != v38) & (v37 != 0)) == 1) {
-        v39 = 0;
-        v40 = v37 - v38;
+        v40 = 0;
         v41 = a1->f0x1318_64;
         v42 = a1->f0x5e58_32;
         do {
-            if ((int32_t)v37 <= (int32_t)v39 || !((*(uint32_u *)(a1->f0x1330_64 + ((uint64_t)((uint32_t)v39 >> 5) << 2)) >> ((uint32_t)v39 & 0x1f)) & 1)) goto continue_b78;
+            if ((int32_t)v37 <= (int32_t)v40 || !((*(uint32_u *)(a1->f0x1330_64 + ((uint64_t)((uint32_t)v40 >> 5) << 2)) >> ((uint32_t)v40 & 0x1f)) & 1)) goto continue_b78;
             v43 = (void *)a1->f0x1300_64;
             if (v43 == NULL) goto continue_b78;
-            v40 = v40 - 1;
-            v44 = (uint64_t)v43 + (int32_t)v39 * v41;
+            v39 = v39 - 1;
+            v44 = (uint64_t)v43 + (int32_t)v40 * v41;
             if (*(uint16_u *)(v44 + 8) != 0) goto continue_b78;
             v45 = *(uint32_u *)v44;
             if (v9 - v45 < v42) goto continue_b78;
@@ -275,8 +275,8 @@ void sub_140d7ba70(struct s_140d7ba70_0 *a1, uint8_t a2)
         L_b77:
             *(uint64_u *)(v1 + (v64 << 3)) = v44;
         continue_b78:
-            v39 = v39 + 1;
-        } while (v39 < v37 && v40 != 0);
+            v40 = v40 + 1;
+        } while (v40 < v37 && v39 != 0);
     }
     v68 = local_ad;
     *(ptr_u *)local_50 = v2;

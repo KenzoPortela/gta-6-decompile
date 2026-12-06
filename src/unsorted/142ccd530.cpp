@@ -20,7 +20,7 @@ __regs_t class_14634fb10::vf19(struct s_14055b390_1 *a2)
     uint64_t v3;
     struct s_142ccd530_34 *v4;
 
-    v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
+    v1 = *(ptr_u *)&g_14abb6918;
     v2 = (struct s_142ccd530_33 *)sub_144dd7540(*(uint32_u *)(v1->f0x0_64 + (*(uint32_u *)a2->f0x108_64 & 0x1ffff) * v1->f0x8_32 + 156));
     if (v2 == NULL) {
         return __regs(  (uint64_t)v2,   xmm0);
@@ -35,7 +35,7 @@ __regs_t class_14634fb10::vf19(struct s_14055b390_1 *a2)
     } else {
         v2 = (struct s_142ccd530_33 *)sub_144fe39f0(v4->f0x9c_32);
         if (v2 != NULL) {
-            v2 = (struct s_142ccd530_33 *)sub_1451a56d0(((struct s_14019bd30_0 *)(*(uint64_u *)(((char *)((void *)v2)) + 120))));
+            v2 = (struct s_142ccd530_33 *)sub_1451a56d0(*(uint64_u *)((void *)v2 + 120));
             if (v2 != NULL) {
                 return __tailcall(sub_1453e5ef0(v2, this->f0x8_32));
             }

@@ -10,7 +10,7 @@ void sub_140dd72d0(struct s_140dd72d0_0 *a1, struct s_140dd72d0_1 *a2)
     uint8_t v2;
     struct s_140dd72d0_32 *v3;
 
-    if (__builtin_expect(!!(a2 == NULL), 0)) {
+    if (a2 == NULL) {
         v1 = 0x1ffff;
     } else {
         v2 = a2->f0x30_8;

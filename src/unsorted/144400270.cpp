@@ -33,14 +33,14 @@ int8_t class_1466160b0::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = (struct s_144400270_34 *)sub_145203960(((void *)(v2->f0x650_64)), ((void *)(v2->f0x660_64)), 398, 1);
+    v3 = (struct s_144400270_34 *)sub_145203960(v2->f0x650_64, v2->f0x660_64, 398, 1);
     if (v3 == NULL) {
         return 0;
     }
-    v4 = ((uint64_t)(sub_144e6ea20(a2, this->f0x14_32)));
+    v4 = sub_144e6ea20(a2, this->f0x14_32);
     v5 = (struct s_144400270_35 *)sub_1451e6790(v1->f0x9c_32);
     if (v4 != 0 && v5 != NULL) {
-        v6 = (struct s_144400270_36 *)sub_145245750(((struct s_140327dc0_0 *)(v5->f0x10_64)), v4);
+        v6 = (struct s_144400270_36 *)sub_145245750(v5->f0x10_64, v4);
         if (v6 != NULL) {
             v7 = f32_to_i64_trunc(v3->f0xd8_f32 * 1000.0f);
             v8 = sub_144dc06c0(v6->f0x30_32);

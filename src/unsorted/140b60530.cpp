@@ -18,7 +18,7 @@ void class_146635100::vf106()
     v2 = this->f0xb8_32;
     v3 = 0;
     do {
-        v4 = ((struct class_14663d2d0 *)(*(ptr_u *)(this->f0xd8_64 + v3)));
+        v4 = *(ptr_u *)(this->f0xd8_64 + v3);
         if (v4 == NULL) goto continue_b8;
         if (((uint32_t)v4->f0x6a_16 & 0x80) == 0) goto continue_b8;
         v5 = v4->f0xb8_32;
@@ -29,7 +29,7 @@ void class_146635100::vf106()
         }
         v4->f0xb8_32 = v6;
         VCALL(v4, 106)(v4);
-        v7 = (uint32_t)VCALL(v4, 105)(v4, (v4->f0xb8_32 & 0x600000) == 0x200000);
+        v7 = ((uint32_t (*)(FD_ANYARGS))VCALL(v4, 105))(v4, (v4->f0xb8_32 & 0x600000) == 0x200000);
         if (v7 == 1) {
             sub_14518ab40(v4);
         } else if (v7 == -1) {

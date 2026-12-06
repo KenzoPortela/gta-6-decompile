@@ -2,13 +2,13 @@
 #include "imports.h"
 #include "unsorted/142f711a0.h"
 
-void sub_142f711a0(void *a1)
+uint64_t sub_142f711a0(void *a1)
 {
     uint64_t v1;
 
     v1 = *(uint64_u *)(*(uint64_u *)a1 + 8);
     if (v1 == 0) {
-        return;
+        return v1;
     }
-    ((fn_t)v1)(a1); return;
+    return ((fn_t)v1)(a1);
 }

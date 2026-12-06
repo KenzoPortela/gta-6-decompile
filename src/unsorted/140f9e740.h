@@ -6,7 +6,7 @@ extern "C" {
 #define s_140f9e920_1 s_140034e90_1
 #define s_140f9e780_1 s_140b25230_1
 #define s_140f9e7c0_1 s_140b25220_1
-#define s_140f9e880_1 s_140096f50_48
+#define s_140f9e880_1 s_140096f50_44
 #define s_140f9e980_32 s_1400189b0_35
 #define s_1402a36e0_0 s_140015390_0
 #define s_144dd6910_0 s_140015390_0
@@ -66,7 +66,7 @@ struct s_140b25230_1;
 struct s_140b25220_1;
 struct s_140f9e800_1;
 struct s_140f9e840_1;
-struct s_140096f50_48;
+struct s_140096f50_44;
 struct s_140f9e900_0;
 struct s_140f9e920_0;
 struct s_140034e90_1;
@@ -86,7 +86,7 @@ void sub_140f9e840(struct s_1402a36e0_0 *a1, struct s_140f9e840_1 *a2, uint32_t 
 void sub_140f9e880(struct s_144f1f360_0 *a1, struct s_140f9e880_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5);
 int8_t sub_140f9e900(struct s_140f9e900_0 *a1, uint8_t a2);
 void sub_140f9e920(struct s_140f9e920_0 *a1, struct s_140f9e920_1 *a2);
-void sub_140f9e980(struct s_140f9e980_0 *a1, struct s_140f9e980_1 *a2);
+uint64_t sub_140f9e980(struct s_140f9e980_0 *a1, struct s_140f9e980_1 *a2);
 
 #ifdef __cplusplus
 }

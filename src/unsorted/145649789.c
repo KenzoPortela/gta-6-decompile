@@ -113,6 +113,7 @@ void sub_145649789(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint3
     }
     do {
         v49 = *(uint128_u *)a1;
+        a1 = a1 + 16;
         v50 = v2 + 160;
         v51 = aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(aesdec(v49 ^ *(uint128_t *)v2, *(uint128_t *)(v2 + 16)), *(uint128_t *)(v2 + 32)), *(uint128_t *)(v2 + 48)), *(uint128_t *)(v2 + 64)), *(uint128_t *)(v2 + 80)), *(uint128_t *)(v2 + 96)), *(uint128_t *)(v2 + 112)), *(uint128_t *)(v2 + 128)), *(uint128_t *)(v2 + 144));
         if (v1 < 12) {
@@ -129,7 +130,6 @@ void sub_145649789(void *a1, void *a2, void *a3, uint64_t a4, uint64_t a5, uint3
         }
     continue_b13:
         *(uint128_u *)a2 = aesdeclast(v51, v52) ^ v6;
-        a1 = a1 + 16;
         v6 = v49;
         a2 = a2 + 16;
         v4 = v4 - 1;

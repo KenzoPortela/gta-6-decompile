@@ -31,9 +31,9 @@ _Static_assert(sizeof(struct class_1463255c0) == 24, "");
 
 struct class_1463255c0;
 
-void sub_141616960(uint32_t a1, uint32_t a2, uint32_t a3);
+uint64_t sub_141616960(uint32_t a1, uint32_t a2, uint32_t a3);
 int32_t sub_1416169a0(uint32_t a1);
-void sub_1416169e0(uint32_t a1, uint32_t a2, uint32_t a3);
+uint64_t sub_1416169e0(uint32_t a1, uint32_t a2, uint32_t a3);
 int32_t sub_141616ac0(uint32_t a1, void *a2, uint32_t a3);
 
 #ifdef __cplusplus

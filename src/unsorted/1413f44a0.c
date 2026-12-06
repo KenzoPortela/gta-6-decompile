@@ -33,6 +33,7 @@ void sub_1413f44a0(struct s_1413f44a0_0 *a1, uint32_t a2, uint32_t a3)
 void sub_1413f4500(float a1, uint8_t a2)
 {
     float v1;
+    bool v2;
 
     v1 = *(float_u *)&g_1475b3120;
     if (*(uint8_t *)&g_1475b311c != a2) {
@@ -44,7 +45,8 @@ void sub_1413f4500(float a1, uint8_t a2)
             sub_142475f80(); return;
         }
     }
-    if (v1 != a1) {
+    v2 = f32_unordered(v1, a1);
+    if (f32_lessgreater(v1, a1) || v2) {
         *(float_u *)&g_1475b3120 = a1;
         sub_142475f80(); return;
     }

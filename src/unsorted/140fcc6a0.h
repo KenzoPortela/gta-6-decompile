@@ -6,7 +6,7 @@ extern "C" {
 #define s_140fcc6a0_1 s_1400016d0_33
 #define s_140fcc710_1 s_1400016d0_33
 #define s_140fcc860_1 s_1400016d0_33
-#define s_140fcc860_32 s_1404d8000_33
+#define s_140fcc860_32 s_1404d8000_16
 #define s_140fcc860_0 s_140fcc710_0
 #define s_140fcc710_32 s_14005c700_42
 #define s_140fcc710_35 s_140003a10_33
@@ -75,7 +75,7 @@ struct s_140fcc860_2;
 
 void sub_140fcc6a0(struct s_140fcc710_0 *a1, struct s_140fcc6a0_1 *a2, uint32_t a3);
 uint64_t sub_140fcc710(struct s_140fcc710_0 *a1, struct s_140fcc710_1 *a2, struct s_140fcc710_2 *a3, uint32_t a4);
-uint64_t sub_140fcc860(struct s_140fcc860_0 *a1, struct s_140fcc860_1 *a2, struct s_140fcc860_2 *a3, uint32_t a4);
+void sub_140fcc860(struct s_140fcc860_0 *a1, struct s_140fcc860_1 *a2, struct s_140fcc860_2 *a3, uint32_t a4);
 
 #ifdef __cplusplus
 }

@@ -9,21 +9,22 @@
 
 void sub_141bf7100(struct class_1466adb10 *a1)
 {
-    void *v1, *v2;
-    uint64_t v3, v4;
+    void *v1, *v2, *v4;
+    uint64_t v3, v5;
 
     v1 = (void *)a1->f0x8b0_64;
     if (v1 == NULL) {
         ((struct class_1466aadb0 *)((struct class_1466aadb0 *)a1))->dtor(); return;
     }
-    v2 = ((char *)(v1)) - 8;
+    v2 = v1 - 8;
     v3 = *(uint64_u *)v2;
     if (v3 != 0) {
-        v4 = (v3 << 3) + (v3 << 5);
+        v4 = v1 - 40;
+        v5 = (v3 << 3) + (v3 << 5);
         do {
-            sub_144e510e0(((struct class_1463708a0 *)(((char *)(v1)) - 40 + v4)));
-            v4 = v4 - 40;
-        } while (v4 != 0);
+            sub_144e510e0(v4 + v5);
+            v5 = v5 - 40;
+        } while (v5 != 0);
     }
     sub_140108890(v2);
     ((struct class_1466aadb0 *)((struct class_1466aadb0 *)a1))->dtor(); return;

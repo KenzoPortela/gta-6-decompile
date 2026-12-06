@@ -18,9 +18,9 @@ int8_t sub_14049f3f0(void)
     return 1;
 }
 
-uint128_t sub_14049f410(void)
+void sub_14049f410(void)
 {
-    return sub_14049f440();
+    sub_14049f440(); return;
 }
 
 void sub_14049f420(void)
@@ -33,7 +33,7 @@ void sub_14049f430(void)
     sub_14541e870(); return;
 }
 
-uint128_t sub_14049f440(void)
+void sub_14049f440(void)
 {
     uint128_t v1, v2;
 
@@ -42,7 +42,7 @@ uint128_t sub_14049f440(void)
     *(uint8_t *)&g_1498c16ca = 0;
     *(uint128_u *)&g_148d7aaa0 = v1;
     *(uint128_u *)&g_148d7aa94 = v2;
-    return v1;
+    return;
 }
 
 void sub_14049f470(void)

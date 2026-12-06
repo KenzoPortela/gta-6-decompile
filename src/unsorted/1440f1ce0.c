@@ -21,7 +21,7 @@ void sub_1440f1ce0(struct s_1440f1ce0_0 *a1, struct s_1440f1ce0_1 *a2)
         v2 = (uint32_t)(((uint64_t)a2 - v1->f0x0_64) / v1->f0x8_32) & 0x1ffff;
         a1->f0x160_32 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
         a1->f0x164_32 = 0xbf800000;
-        v3 = (struct s_1440f1ce0_33 *)sub_1450572a0(a2->f0x9c_32);
+        v3 = (struct s_1440f1ce0_33 *)sub_1450572a0(a2->f0x9c_32, __noarg);
         if (v3 != NULL) {
             v4 = v3->f0xc4_32;
             if (v4 != 0) {

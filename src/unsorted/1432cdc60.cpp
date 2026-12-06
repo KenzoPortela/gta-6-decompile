@@ -5,7 +5,7 @@
 #include "unsorted/14179b460.h"
 #include "unsorted/143ebf590.h"
 
-void sub_1432cdc60(void)
+uint64_t sub_1432cdc60(void)
 {
     uint64_t v1;
 
@@ -14,5 +14,5 @@ void sub_1432cdc60(void)
     if (v1 != 0) {
         ((fn_t)v1)(&g_148566dc0);
     }
-    ((struct class_14630bae0 *)((struct class_14630bae0 *)&g_148566d88))->dtor(); return;
+    return ((struct class_14630bae0 *)((struct class_14630bae0 *)&g_148566d88))->dtor();
 }

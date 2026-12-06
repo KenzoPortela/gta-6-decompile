@@ -11,7 +11,7 @@ void sub_141a16c70(struct s_141a16c70_0 *a1, void *a2, float a3)
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8;
     uint64_t v9, v12;
     uint8_t v10;
-    uint32_t v11;
+    uint32_t v11, v13;
     uint32_t local_8c;
     uint128_t local_88;
     uint128_t local_78;
@@ -47,7 +47,7 @@ void sub_141a16c70(struct s_141a16c70_0 *a1, void *a2, float a3)
             if ((uint8_t)sub_144dd12a0(v10, *(uint32_u *)(v9 + 156), &local_8c) != 0) {
                 v11 = local_8c;
                 v12 = *(uint64_u *)(*(uint64_u *)(g_14a951468 + ((uint64_t)v10 << 3)) + 16) + ((uint64_t)(v11 >> 5) << 2);
-                *(uint32_u *)v12 = *(uint32_u *)v12 | ((uint32_t)1 << ((uint8_t)v11 & 0x1f));
+                v13 = atomic_or32(v12, (uint32_t)1 << ((uint8_t)v11 & 0x1f));
             }
         }
     }

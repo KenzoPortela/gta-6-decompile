@@ -12,9 +12,9 @@ int8_t class_14659fa50::vf56(uint64_t a2, struct s_14100aec0_32 *a3)
     uint64_t v3;
 
     v1 = this->f0x430_32;
-    v2 = ((char *)((void *)this)) + ((int64_t)v1 << 3);
-    v3 = sub_144f836d0(((struct s_14004bc60_32 *)(a3->f0x8_64)), ((void *)(*(uint64_u *)(((char *)(v2)) + 40))));
+    v2 = (void *)this + ((int64_t)v1 << 3);
+    v3 = sub_144f836d0(a3->f0x8_64, *(uint64_u *)(v2 + 40));
     this->f0x430_32 = v1 + 1;
-    *(uint64_u *)(((char *)(v2)) + 48) = v3;
+    *(uint64_u *)(v2 + 48) = v3;
     return 1;
 }

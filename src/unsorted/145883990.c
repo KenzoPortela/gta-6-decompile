@@ -55,7 +55,7 @@ void sub_145883990(struct class_1463b0070 *a1, struct s_145883990_1 *a2)
             }
         }
     }
-    ((void (*)(FD_ANYARGS))sub_142fc9bd0)(a1,   &v7);
+    sub_142fc9bd0(a1,   &v7);
     if (as_f32((uint32_t)v7) > 0.0f) {
         v8 = *(uint128_t *)((void *)a2 + 112);
         v9 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v8, v8, 4, 12, 5, 13, 6, 14, 7, 15), 16));

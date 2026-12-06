@@ -46,8 +46,8 @@ struct s_140f23eb0_0;
 
 extern uint16_t g_148527c00;
 
-void sub_140f23ea0(struct s_140f23eb0_0 *a1);
-void sub_140f23eb0(struct s_140f23eb0_0 *a1);
+int8_t sub_140f23ea0(struct s_140f23eb0_0 *a1);
+int8_t sub_140f23eb0(struct s_140f23eb0_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -41,7 +41,7 @@ extern "C" {
 #define s_144e6b940_42 s_140003a10_33
 #define s_144e6b940_43 s_140003a10_33
 #define s_144e6b940_44 s_140003a10_33
-#define s_144e6bdc0_32 s_1408a01b0_33
+#define s_144e6bdc0_32 s_1408a01b0_16
 #define s_144e6be20_1 s_1401294b0_1
 #define s_144e6be20_32 s_1400f9c40_32
 #define s_144e6be20_33 s_14016e410_2
@@ -203,14 +203,14 @@ extern uint32_t g_14a924828;
 
 void sub_144e6abc0(uint64_t a1, struct s_144e6b160_1 *a2, struct s_144e6abc0_2 *a3);
 void sub_144e6abe0(struct class_1463fa420 *a1, struct s_144e6b160_1 *a2, struct s_144e6aca0_2 *a3, uint64_t a4);
-void sub_144e6abf0(struct class_1463fa420 *a1, struct s_144e6b160_1 *a2, struct s_144e6aca0_2 *a3, uint64_t a4);
-void class_1463fa420__vf4(struct class_1463fa420 *self, struct s_144e6b160_1 *a2, struct s_144e6aca0_2 *a3, uint64_t a4);
+uint64_t sub_144e6abf0(struct class_1463fa420 *a1, struct s_144e6b160_1 *a2, struct s_144e6aca0_2 *a3, uint64_t a4);
+uint64_t class_1463fa420__vf4(struct class_1463fa420 *self, struct s_144e6b160_1 *a2, struct s_144e6aca0_2 *a3, uint64_t a4);
 void *sub_144e6b070(void);
 int8_t sub_144e6b080(void);
 void *sub_144e6b090(struct s_144e6b090_0 *a1);
 void *sub_144e6b140(void);
 uint64_t sub_144e6b150(void);
-void sub_144e6b160(struct s_144e6b160_0 *a1, struct s_144e6b160_1 *a2, struct s_144e6b160_2 *a3, uint64_t a4, uint64_t a5, uint16_t a6, uint32_t a7);
+uint64_t sub_144e6b160(struct s_144e6b160_0 *a1, struct s_144e6b160_1 *a2, struct s_144e6b160_2 *a3, uint64_t a4, uint64_t a5, uint16_t a6, uint32_t a7);
 int8_t sub_144e6b6e0(uint32_t a1);
 void sub_144e6b740(struct s_144e6b740_0 *a1, uint32_t a2, struct s_144e6b940_1 *a3, struct s_14004c170_2 *a4, uint64_t a5);
 uint64_t sub_144e6b930(void *a1, uint16_t a2, void *a3, uint64_t a4);
@@ -221,7 +221,7 @@ int8_t sub_144e6be10(void *a1);
 void sub_144e6be20(struct s_144e6bf80_0 *a1, struct s_144e6be20_1 *a2);
 void sub_144e6be90(void *a1);
 int8_t sub_144e6bf20(void);
-void sub_144e6bf40(void);
+int32_t sub_144e6bf40(void);
 void sub_144e6bf60(void);
 void sub_144e6bf80(struct s_144e6bf80_0 *a1, uint8_t a2);
 

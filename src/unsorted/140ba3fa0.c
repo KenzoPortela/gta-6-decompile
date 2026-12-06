@@ -138,9 +138,9 @@ int8_t sub_140ba41f0(struct s_140ba41f0_0 *a1)
 
     v1 = (void *)a1->f0x910_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 1)(v1, 0x1f13c983)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x1f13c983)   == 0) {
             v2 = (void *)a1->f0x910_64;
-            if ((uint8_t)VCALL(v2, 1)(v2, 0xa2e92989)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2, 0xa2e92989)   == 0) {
                 return sub_144f92d40(a1, 0, 0);
             }
         }
@@ -190,8 +190,8 @@ int32_t sub_140ba4260(struct class_1465b6020 *a1, struct s_140ba4260_1 *a2, stru
     if ((uint8_t)(((__clobbered_rcx & 0xffffffffffffff00) | v4) - 5) < 2) {
         v5 = (struct s_140ba4260_44 *)sub_145299740(a2->f0x9c_32);
         if (v5 != NULL) {
+            v2 = ((uint64_t)v3 & 0xffffffffffffff00) | 1;
             if ((v5->f0x10_8 & 4) != 0) {
-                v2 = ((uint64_t)v3 & 0xffffffffffffff00) | 1;
                 return (uint64_t)v2;
             }
         }

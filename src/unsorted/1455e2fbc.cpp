@@ -5,9 +5,9 @@
 
 struct type_info *type_info::deleting_dtor(uint8_t a2)
 {
-    this->vt = ((struct type_info_vtbl *)((void *)&vtable_type_info));
+    this->vt = (void *)&vtable_type_info;
     if ((a2 & 1) != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }

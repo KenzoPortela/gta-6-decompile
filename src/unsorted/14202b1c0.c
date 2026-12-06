@@ -38,7 +38,9 @@ void sub_14202b1c0(struct s_14202b1c0_0 *a1)
             v6 = *(ptr_u *)&g_14abb6918;
             v7 = v4 & 0x1ffff;
             v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-            if ((~v8 & v6->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v4 & 0xfffe0000)) {
+            if ((~v8 & v6->f0x30_32) != 0) {
+                v5 = v2;
+            } else if ((v8 & 0x7fe0000) != (v4 & 0xfffe0000)) {
                 v5 = v2;
             } else {
                 v9 = (void *)v6->f0x0_64;

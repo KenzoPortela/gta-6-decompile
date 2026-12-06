@@ -28,7 +28,7 @@ extern const v256_t g_146176ae0;
 extern const v256_t g_146176b00;
 extern const v256_t g_146176b40;
 
-uint128_t sub_143a89cd0(struct s_143a89cd0_0 *a1);
+void sub_143a89cd0(struct s_143a89cd0_0 *a1);
 
 #ifdef __cplusplus
 }

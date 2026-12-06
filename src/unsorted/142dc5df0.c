@@ -22,9 +22,8 @@ void sub_142dc5df0(struct s_142dc5df0_0 *a1, struct s_142dc5df0_1 *a2)
     if (a2 == NULL) {
         return;
     }
-    v1 = (struct s_142dc5df0_0 *)a2->f0x20_64;
+    v1 = (struct s_142dc5df0_0 *)atomic_cas64((uint64_t)&a2->f0x20_64, (uint64_t)a1, 0);
     v2 = a1 == v1;
-    a2->f0x20_64 = v2 ? 0 : (uint64_t)v1;
     if ((v2 ? (uint64_t)a1 : (uint64_t)v1) != (uint64_t)a1) {
         return;
     }

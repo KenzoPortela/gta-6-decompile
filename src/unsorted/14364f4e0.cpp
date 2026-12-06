@@ -8,15 +8,18 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/1452617d0.h"
 
-void class_14647c090::vf1(struct s_14004dc20_0 *a2)
+uint64_t class_14647c090::vf1(struct s_14004dc20_0 *a2)
 {
     struct s_14364f4e0_32 *v1;
+    uint64_t v2;
 
     v1 = (struct s_14364f4e0_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 != NULL) {
-        if ((uint8_t)sub_145264770(v1->f0x9c_32, 3) != 0) {
-            sub_142b82c80(v1, 3); return;
+        v2 = sub_145264770(v1->f0x9c_32, 3);
+        if ((uint8_t)v2 != 0) {
+            return sub_142b82c80(v1, 3);
         }
+        v1 = (struct s_14364f4e0_32 *)v2;
     }
-    return;
+    return (uint64_t)v1;
 }

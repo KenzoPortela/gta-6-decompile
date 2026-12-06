@@ -83,13 +83,13 @@ int32_t sub_140110ed0(struct s_140110ed0_0 *a1, struct s_140110ed0_1 *a2, void *
         v19 = (void *)((v14 < 0 ? v18 : v17) + v15);
         if (*(uint8_t *)(v19 + 16) == v7) {
             v20 = local_89;
+            v8 = v20;
             for (;;) {
                 v21 = *(uint32_u *)(v19 + 28);
                 v22 = (uint64_t)(uint32_t)v21 & 0x7fffffff;
                 if (v22 == 0) break;
                 v19 = (void *)((v21 < 0 ? v18 : v17) + v22);
                 if (*(uint8_t *)(v19 + 16) != v20) {
-                    v8 = v20;
                     prefetch_nta((uint64_t)v19);
                     v13 = v4;
                     v4 = v19;
@@ -148,7 +148,7 @@ L_b16:
     }
 L_b26:
     if ((v11 & 1) != 0) {
-        if ((uint8_t)VCALL(v13, 3)(v13, a1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 3))(v13, a1)   == 0) {
             v30 = v13 + 10;
             v31 = *(uint16_u *)v30;
             *(uint16_u *)v30 = v31 - 1;
@@ -252,7 +252,7 @@ L_b59:
     v51 = v13 + 8;
     *(uint8_t *)v51 = *(uint8_t *)v51 & 0xc7;
     if ((v11 & 2) != 0) {
-        if ((uint8_t)VCALL(v13, 2)(v13, a1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v13, 2))(v13, a1)   == 0) {
             v52 = v13 + 10;
             v53 = *(uint16_u *)v52;
             *(uint16_u *)v52 = v53 - 1;

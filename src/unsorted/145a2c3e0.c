@@ -26,7 +26,7 @@ void sub_145a2c400(struct s_145a2c400_0 *a1)
     uint16_t v6, v15;
     void *v7, *v10, *v12;
 
-    if ((uint8_t)VCALL(a1, 7)(a1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 7))(a1)   != 0) {
         v1 = a1->f0x68_32;
         if (v1 < 1) {
             return;
@@ -54,10 +54,10 @@ void sub_145a2c400(struct s_145a2c400_0 *a1)
             v10 = v7 + (v8 << 4);
             if (*(uint64_u *)v10 == (uint64_t)a1) break;
             v8 = v8 + 1;
+            v9 = v9 + 16;
             if (v8 == v6) {
                 return;
             }
-            v9 = v9 + 16;
         }
         sub_141cd59f0(0, *(uint32_u *)(v10 + 8));
         v11 = (uint32_t)*(uint16_u *)&g_149096d18 - 1;
@@ -67,12 +67,12 @@ void sub_145a2c400(struct s_145a2c400_0 *a1)
                 sub_140872980(v12, *(uint64_u *)(v12 + 16));
                 v13 = (uint32_t)v8 + 1;
                 *(uint64_u *)(v12 + 8) = *(uint64_u *)(v12 + 24);
+                v9 = v9 + 16;
                 v14 = (uint32_t)*(uint16_u *)&g_149096d18 - 1;
                 if (v14 <= v13) {
                     v15 = v14;
                     break;
                 }
-                v9 = v9 + 16;
                 v8 = (uint32_t)v13;
             }
         } else {

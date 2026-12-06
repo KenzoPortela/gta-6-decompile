@@ -18,7 +18,7 @@ extern uint32_t g_14a922d68;
 extern uint32_t g_14a922d6c;
 extern uint32_t g_14a922d70;
 
-void sub_1413e1ed0(void *a1, uint8_t a2);
+void sub_1413e1ed0(void *a1, uint64_t a2);
 void sub_1413e1f10(uint32_t a1, uint8_t a2);
 uint64_t sub_1413e1f80(struct s_1413e1f80_0 *a1, uint32_t a2, struct s_1413e1f80_2 *a3, uint64_t a4);
 

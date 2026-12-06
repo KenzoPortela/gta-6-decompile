@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/143c098b0.h"
 #include "unsorted/140004b40.h"
-#include "unsorted/140bec8d0.h"
+#include "unsorted/140c91500.h"
 #include "unsorted/1422d3120.h"
 #include "unsorted/143c30f40.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_143c098b0(struct s_143c098b0_0 *a1)
+uint64_t sub_143c098b0(struct s_143c098b0_0 *a1)
 {
     struct s_143c098b0_32 *v1;
     uint32_t v2;
@@ -23,5 +23,5 @@ void sub_143c098b0(struct s_143c098b0_0 *a1)
     local_38 = *(uint128_u *)v1;
     sub_143c30f40(&local_28, &local_38, v2);
     *(uint128_u *)a1->f0x8_64 = local_28;
-    sub_144d9dab0(&g_14aad44e0); return;
+    return sub_144d9dab0(&g_14aad44e0);
 }

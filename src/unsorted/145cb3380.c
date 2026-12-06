@@ -5,7 +5,7 @@
 #include "unsorted/14259c850.h"
 #include "unsorted/144e63390.h"
 
-uint128_t sub_145cb3380(void)
+void sub_145cb3380(void)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
@@ -84,5 +84,5 @@ uint128_t sub_145cb3380(void)
     v43 = *(uint128_t *)&g_14764fdb0;
     *(uint128_t *)&g_147650260 = insert128(v_shuffle32x4(v42, v43, 0, 4, 1, 5), (uint64_t)v_shuffle32x4(v15, v43, 0, 4, 1, 5), 64, 64);
     *(uint128_t *)&g_147650270 = insert128(v_shuffle32x4(v42, v41, 0, 4, 1, 5), (uint64_t)v_shuffle32x4(v40, v39, 0, 4, 1, 5), 64, 64);
-    return sub_144e634b0(&g_147650290);
+    sub_144e634b0(&g_147650290); return;
 }

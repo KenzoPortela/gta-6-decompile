@@ -33,7 +33,7 @@ extern v128_t g_1476d4770;
 extern uint8_t g_1476d47c8[];
 extern uint64_t g_1476d47d0;
 
-void sub_1404b2270(struct s_1404b2280_0 *a1);
+int8_t sub_1404b2270(struct s_1404b2280_0 *a1);
 int8_t sub_1404b2280(struct s_1404b2280_0 *a1);
 int8_t sub_1404b2380(struct s_1404b2380_0 *a1, void *a2);
 int8_t sub_1404b23c0(struct s_1404b23c0_0 *a1);

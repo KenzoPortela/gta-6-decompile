@@ -12,5 +12,5 @@ void class_146306bb0::vf11(struct s_141fb8e70_1 *a2, struct s_144f9dd80_2 *a3)
     if (*(uint8_t *)v1 == 2) {
         return;
     }
-    sub_144f9dd80(this, ((struct s_144f9dd80_1 *)(a2)), a3, v1); return;
+    sub_144f9dd80(this, a2, a3, v1); return;
 }

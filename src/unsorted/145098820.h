@@ -18,7 +18,7 @@ struct s_144f37e40_1;
 struct s_145098860_1;
 struct s_145131240_3;
 
-void sub_145098860(struct class_1466d1df0 *a1, struct s_145098860_1 *a2, struct s_145131240_3 *a3);
+uint64_t sub_145098860(struct class_1466d1df0 *a1, struct s_145098860_1 *a2, struct s_145131240_3 *a3);
 
 #ifdef __cplusplus
 }

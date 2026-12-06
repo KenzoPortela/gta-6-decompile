@@ -25,14 +25,16 @@ void sub_145a35980(uint32_t a1)
     return;
 }
 
-void sub_145a359e0(void)
+uint64_t sub_145a359e0(void)
 {
-    sub_145a359f0(); return;
+    return sub_145a359f0();
 }
 
-void sub_145a359f0(void)
+uint64_t sub_145a359f0(void)
 {
-    sub_1403c9020(&g_1478ccac8);
+    uint64_t v1;
+
+    sub_1403c9020(&g_1478ccac8,   &v1);
     *(uint32_u *)&g_1478ccad8 = 3;
-    return;
+    return v1;
 }

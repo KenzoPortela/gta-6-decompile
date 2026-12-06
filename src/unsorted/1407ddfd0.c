@@ -17,15 +17,16 @@ uint64_t sub_1407ddfd0(uint32_t a1)
 
 uint64_t sub_1407de000(uint32_t a1)
 {
-    uint16_t v1, v2;
-    uint64_t v3;
+    int16_t v1, v2, v3;
+    uint64_t v4;
 
     v1 = -(uint16_t)a1;
     v2 = -(uint16_t)(a1 >> 16);
-    if ((int16_t)(v1 < 0 ? (uint16_t)a1 : (uint16_t)v1) > 10 || (int16_t)(v2 < 0 ? (uint16_t)(a1 >> 16) : (uint16_t)v2) > 10) {
-        v3 = 0;
+    v3 = v2 < 0 ? (uint16_t)(a1 >> 16) : (uint16_t)v2;
+    if ((int16_t)(v1 < 0 ? (uint16_t)a1 : (uint16_t)v1) > 10 || v3 > 10) {
+        v4 = 0;
     } else {
-        v3 = ((int64_t)(int16_t)(uint16_t)(a1 >> 16) << 5) + ((int64_t)(int16_t)a1 * 672 + (uint64_t)g_14a04ec30) + 7040;
+        v4 = ((int64_t)(int16_t)(uint16_t)(a1 >> 16) << 5) + ((int64_t)(int16_t)a1 * 672 + (uint64_t)g_14a04ec30) + 7040;
     }
-    return v3;
+    return v4;
 }

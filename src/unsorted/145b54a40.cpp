@@ -21,10 +21,10 @@ void sub_145b54a40(uint64_t a1, struct class_1466912a0 *a2)
 struct class_1466912a0 *class_1466912a0::ctor()
 {
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
-    this->vt = ((struct class_1466912a0_vtbl *)((void *)&g_1466912a0));
+    this->vt = (void *)&g_1466912a0;
     ((struct class_14671ca00 *)((struct class_14671ca00 *)((uint64_t)this + 56)))->ctor();
-    *(uint64_u *)(((char *)((void *)this)) + 80) = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 88) = 0x3f80000000000000;
+    *(uint64_u *)((void *)this + 80) = 0;
+    *(uint64_u *)((void *)this + 88) = 0x3f80000000000000;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }

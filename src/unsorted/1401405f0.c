@@ -43,9 +43,8 @@ void sub_1401405f0(void)
             v5 = (void *)v4->f0x12198_64;
             v6 = *(uint32_u *)v5;
             for (;;) {
-                v7 = *(uint32_u *)v5;
+                v7 = atomic_cas32((uint64_t)v5, (uint32_t)v6, (uint32_t)(v6 + 0xfffffffffc000000));
                 v8 = (uint32_t)v6 == v7;
-                *(uint32_u *)v5 = v8 ? (uint32_t)(v6 + 0xfffffffffc000000) : v7;
                 v9 = v8 ? (uint64_t)(uint32_t)v6 : (uint64_t)v7;
                 if ((uint32_t)v6 != (uint32_t)v9) {
                     v6 = v9;

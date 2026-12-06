@@ -24,7 +24,7 @@ int32_t class_146635100::vf15()
     do {
         v5 = *(ptr_u *)(this->f0xd8_64 + v4);
         if (v5 != NULL) {
-            if ((uint8_t)VCALL(v5, 15)(v5)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 15))(v5)   != 0) {
                 return v2;
             }
         }

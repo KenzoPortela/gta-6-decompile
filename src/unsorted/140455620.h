@@ -169,7 +169,7 @@ extern uint64_t g_14a4a14a0;
 
 int32_t sub_140455620(struct s_140455620_0 *a1, struct s_140455620_1 *a2, uint64_t a3, struct s_140455620_3 *a4);
 void sub_140455ee0(struct s_140455ee0_0 *a1, struct s_1412ba0f0_1 *a2, struct s_140455ee0_2 *a3, struct s_140455ee0_3 *a4);
-int32_t sub_140456040(struct s_140456040_0 *a1, struct s_140456040_1 *a2);
+void sub_140456040(struct s_140456040_0 *a1, struct s_140456040_1 *a2);
 void sub_1404560b0(uint32_t a1);
 
 #ifdef __cplusplus

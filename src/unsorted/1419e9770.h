@@ -106,7 +106,7 @@ void sub_1419e9a50(struct s_1419e9a50_0 *a1);
 void sub_1419e9a90(struct s_1419e9a90_0 *a1);
 void sub_1419e9b70(struct s_1419e9b70_0 *a1);
 void sub_1419e9bc0(struct s_1419e9bc0_0 *a1);
-uint64_t sub_1419e9c00(struct s_1419e9c00_0 *a1, struct s_1419e9c00_1 *a2);
+void sub_1419e9c00(struct s_1419e9c00_0 *a1, struct s_1419e9c00_1 *a2);
 void sub_1419e9dd0(struct s_1419e9dd0_0 *a1, uint32_t a2);
 void sub_1419e9f70(uint64_t a1);
 

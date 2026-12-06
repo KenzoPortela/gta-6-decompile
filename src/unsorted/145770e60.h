@@ -237,7 +237,7 @@ extern const uint8_t g_1466e1910[];
 
 void sub_145771830(struct s_145771830_0 *a1);
 void sub_1457718e0(struct s_1457718e0_0 *a1);
-uint128_t sub_1457719b0(struct s_1457719b0_0 *a1);
+void sub_1457719b0(struct s_1457719b0_0 *a1);
 void sub_145772380(struct s_145772380_0 *a1);
 void sub_145772a30(void *a1);
 void sub_145772a80(struct s_145772a80_0 *a1);

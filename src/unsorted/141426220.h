@@ -78,7 +78,7 @@ struct s_141426220_0;
 struct s_1414262f0_0;
 struct s_141426220_0;
 
-void sub_141426220(struct s_141426220_0 *a1);
+uint32_t sub_141426220(struct s_141426220_0 *a1);
 void sub_1414262f0(struct s_1414262f0_0 *a1);
 void sub_141426330(struct s_141426330_0 *a1);
 

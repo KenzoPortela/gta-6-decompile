@@ -22,10 +22,8 @@ void *sub_1455d52d0(struct s_1455d52d0_0 *a1, uint64_t a2)
         }
         v4 = v3->f0x5c_32;
         v5 = (uint32_t)sub_1448dd570(v3->f0x28_16, v4);
-        if ((uint32_t)a2 >= v5) {
-            v2 = (uint32_t)a2 - v5;
-            break;
-        }
+        v2 = (uint32_t)a2 - v5;
+        if ((uint32_t)a2 >= v5) break;
         a1 = v3;
         v1 = v4;
         a2 = (uint32_t)a2;

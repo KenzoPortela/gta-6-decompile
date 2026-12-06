@@ -33,7 +33,7 @@ int32_t sub_1413394a0(struct s_1413394a0_0 *a1, struct s_1413394a0_1 *a2)
     if ((uint8_t)v2 != 0) {
         return v3;
     }
-    v4 = (struct s_1413394a0_32 *)sub_144eda700(v1);
+    v4 = (struct s_1413394a0_32 *)sub_144eda700(v1, 0);
     if (v4 != NULL) {
         v5 = v4->f0x10c90_32;
         if ((uint8_t)sub_141339580(v5, 0) != 0) {

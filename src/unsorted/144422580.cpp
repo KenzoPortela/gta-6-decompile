@@ -19,7 +19,7 @@ int8_t class_146605e10::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL && v1->f0x90_8 <= this->f0x1c_8) {
         v2 = (struct s_144422580_33 *)sub_144eda820(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = sub_142964bd0(((struct s_140005030_32 *)(v2->f0x140_64)), v2->f0x148_16, this->f0x14_32);
+            v3 = sub_142964bd0(v2->f0x140_64, v2->f0x148_16, this->f0x14_32);
             if ((uint32_t)v3 + this->f0x18_32 >= *(uint32_u *)&g_14abbef40) {
                 return 1;
             }

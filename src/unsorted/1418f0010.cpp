@@ -6,13 +6,13 @@
 #include "unsorted/1418f0040.h"
 #include "unsorted/144db7a60.h"
 
-void class_1465c7f20::vf6()
+struct s_140001440_32 *class_1465c7f20::vf6()
 {
-    struct s_1418f0010_32 *v1;
+    struct s_1418f0010_16 *v1;
 
-    v1 = (struct s_1418f0010_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
+    v1 = (struct s_1418f0010_16 *)sub_144db7a60(this->f0x10_64);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_1418f0040(v1->f0x9c_32); return;
+    return sub_1418f0040(v1->f0x9c_32);
 }

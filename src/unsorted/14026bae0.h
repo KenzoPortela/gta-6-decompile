@@ -10,7 +10,7 @@ struct s_14026bae0_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14026bae0_32) == 305, "");
 
-void class_1461a5fc0__vf7(void);
+int8_t class_1461a5fc0__vf7(void);
 
 #ifdef __cplusplus
 }

@@ -27,9 +27,9 @@ void sub_145b18be0(void)
 
 struct class_1463cf6a0 *class_1463cf6a0::ctor()
 {
-    this->vt = ((struct class_1463cf6a0_vtbl *)((void *)&g_1463cf6a0));
+    this->vt = (void *)&g_1463cf6a0;
     this->f0x1f_8 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    *(uint128_u *)((void *)this + 8) = 0;
     this->f0x18_32 = 0;
     return this;
 }
@@ -41,9 +41,9 @@ void sub_145b18c50(void)
     struct s_145b18c50_33 *v3;
     uint64_t local_18;
 
-    v1 = ((struct s_14003afa0_32 *)(*(ptr_u *)&g_14abbeef0));
-    v2 = sub_1450cef40(((void *)(v1->f0x8_64)), v1->f0x10_32, 0x1d3bdac5, 1);
-    sub_144fd9dd0(&local_18, ((uint64_t)(sub_144fc99c0(0, 5))));
+    v1 = *(ptr_u *)&g_14abbeef0;
+    v2 = sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0x1d3bdac5, 1);
+    sub_144fd9dd0(&local_18, sub_144fc99c0(0, 5, 197), 197);
     v3 = (struct s_145b18c50_33 *)sub_144f97130(56);
     if (v3 != NULL) {
         v3->f0x20_64 = 0;

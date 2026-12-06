@@ -19,7 +19,7 @@ struct s_140af30a0_32 {
 _Static_assert(sizeof(struct s_140af30a0_32) == 220182, "");
 
 int8_t sub_140af3090(void);
-uint64_t sub_140af30a0(void);
+void sub_140af30a0(void);
 
 #ifdef __cplusplus
 }

@@ -8,7 +8,7 @@ void sub_140a0e7e0(void)
     void *v1, *v3;
     uint64_t v2;
 
-    if (__builtin_expect(!!(*(uint8_t *)&g_149a62ee8 == 0 && *(uint8_t *)&g_149a62ee9 != 1), 1)) {
+    if (*(uint8_t *)&g_149a62ee8 == 0 && *(uint8_t *)&g_149a62ee9 != 1) {
         return;
     }
     if (*(uint32_u *)&g_147bde6b0 != 0) {
@@ -18,8 +18,8 @@ void sub_140a0e7e0(void)
             v3 = *(ptr_u *)v1;
             VCALL(v3, 4)(v3, *(uint32_u *)&g_149251cd4, *(uint32_u *)&g_149251cd8, *(uint32_u *)&g_149251cd0);
             v2 = v2 + 1;
-            if (v2 >= *(uint32_u *)&g_147bde6b0) break;
             v1 = v1 + 8;
+            if (v2 >= *(uint32_u *)&g_147bde6b0) break;
         }
     }
     return;

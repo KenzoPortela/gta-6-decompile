@@ -52,13 +52,13 @@ int32_t class_1461da120::vf8(void *a2)
 
 int32_t class_1461da120::vf7()
 {
-    uint32_t v1, v2, v5, v6, v7, v11, v16;
+    uint32_t v1, v2, v5, v6, v7, v11, v14, v17;
     struct s_14245ba80_3 *v3;
     struct s_14080ebb0_33 *v4;
     bool v8;
-    double v9, v10, v13, v14;
+    double v9, v10, v13, v15;
     struct s_14245ba80_3 *v12;
-    uint64_t v15, v17;
+    uint64_t v16, v18;
 
     v1 = *(uint32_u *)(*(uint64_u *)this->f0x78_64 + 1564);
     if (v1 == -1) {
@@ -93,17 +93,18 @@ int32_t class_1461da120::vf7()
         v12 = (struct s_14245ba80_3 *)this->f0x330_64;
         if (v12 != NULL) {
             v13 = this->f0x80_f64;
-            v14 = as_f64((uint64_t)sub_145eb1b30(v13, ((struct s_140b18890_32 *)(this->f0x328_64)))) - v13;
-            v15 = sub_14245ba80(this, *(uint32_u *)(this->f0x320_64 + 12), ((struct s_140837590_37 *)(((char *)((void *)this)) + 840)), v12, v14, v1 + 91, 0xffffffff, 0);
-            if ((uint32_t)v15 == 0) {
+            v14 = v1 + 91;
+            v15 = as_f64((uint64_t)sub_145eb1b30(v13, ((struct s_140b18890_32 *)(this->f0x328_64)))) - v13;
+            v16 = sub_14245ba80(this, *(uint32_u *)(this->f0x320_64 + 12), ((struct s_140837590_37 *)(((char *)((void *)this)) + 840)), v12, v15, v14, 0xffffffff, 0);
+            if ((uint32_t)v16 == 0) {
                 if (sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 832))) != 0) {
                     return 0;
                 }
-                v16 = 0;
+                v17 = 0;
                 goto L_b14;
             }
-            if ((uint32_t)v15 == 2) {
-                return v15;
+            if ((uint32_t)v16 == 2) {
+                return v16;
             }
         }
     }
@@ -114,12 +115,12 @@ int32_t class_1461da120::vf7()
         }
         return 0;
     }
-    v16 = v2;
+    v17 = v2;
 L_b14:
-    v17 = sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 840)));
-    v15 = v16;
-    if (v16 != 1 || v17 == 0) {
-        return v15;
+    v18 = sub_144da31b0(((struct s_140837590_37 *)(((char *)((void *)this)) + 840)));
+    v16 = v17;
+    if (v17 != 1 || v18 == 0) {
+        return v16;
     }
     this->f0x94_32 = 2;
     return 1;

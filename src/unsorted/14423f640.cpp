@@ -10,29 +10,31 @@
 #include "unsorted/144d9f7c0.h"
 #include "unsorted/14520b510.h"
 
-void class_1466483d0::vf14()
+uint64_t class_1466483d0::vf14()
 {
     struct s_14423f640_32 *v1;
     struct s_14423f640_33 *v2;
-    uint128_t v3;
-    float v4;
+    uint64_t v3;
+    uint128_t v4;
+    float v5;
 
     v1 = (struct s_14423f640_32 *)this->f0x48_64;
-    v2 = (struct s_14423f640_33 *)sub_140309e30(((struct s_140007f80_0 *)(this)));
+    v2 = (struct s_14423f640_33 *)sub_140309e30(this);
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
-    if ((uint8_t)VCALL(v2, 1)(v2, 0xb5c4028c)   == 0) {
-        return;
+    v3 = VCALL(v2, 1)(v2, 0xb5c4028c);
+    if ((uint8_t)v3 == 0) {
+        return v3;
     }
-    v3 = sub_14423f6d0(((struct s_1409c7ce0_32 *)(v1)));
+    v4 = sub_14423f6d0(v1);
     if (v1->f0x24_8 != 1) {
-        v4 = 1.0f;
+        v5 = 1.0f;
     } else {
-        v4 = as_f32((uint32_t)sub_144a203d0(v1->f0xc_32));
+        v5 = as_f32((uint32_t)sub_144a203d0(v1->f0xc_32));
     }
-    this->f0x60_f32 = v4 * v1->f0x14_f32;
-    sub_144a24b90(((struct s_144a24b90_0 *)(v2)), v3); return;
+    this->f0x60_f32 = v5 * v1->f0x14_f32;
+    return sub_144a24b90(v2, v4);
 }
 
 float sub_14423f6d0(struct s_14423f6d0_0 *a1)
@@ -41,7 +43,7 @@ float sub_14423f6d0(struct s_14423f6d0_0 *a1)
     uint32_t v2;
     float v3, v4, v5, v6, v7, v8;
 
-    ((void (*)(FD_ANYARGS))sub_14423f750)(  &v1);
+    sub_14423f750(  &v1);
     if (!(as_f32((uint32_t)v1) > 1e-6f)) {
         v2 = 0x3f800000;
     } else {

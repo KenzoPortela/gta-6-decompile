@@ -9,7 +9,7 @@
 #include "unsorted/14264cb00.h"
 #include "unsorted/14266a820.h"
 
-int32_t sub_145b64be0(void)
+void sub_145b64be0(void)
 {
     *(v256_u *)&g_149f160a0 = v256(0, 0, 0, 0);
     *(v256_u *)&g_149f16090 = v256(0, 0, 0, 0);
@@ -26,11 +26,11 @@ int32_t sub_145b64be0(void)
     *(v256_u *)&g_149f36130 = v256(0, 0, 0, 0);
     *(uint64_u *)&g_149f3614e = 0;
     *(uint32_u *)&g_149f360f8 = 8192;
-    return 0;
+    return;
 }
 
-uint128_t sub_145b64c70(void)
+void sub_145b64c70(void)
 {
     *(uint128_t *)&g_149f160c0 = 0;
-    return 0;
+    return;
 }

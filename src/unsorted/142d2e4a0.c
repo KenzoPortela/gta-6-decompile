@@ -13,13 +13,14 @@
 #include "unsorted/145049640.h"
 #include "unsorted/145767bd0.h"
 
-void sub_142d2e4a0(void *a1, struct s_142d2e4a0_1 *a2, uint64_t a3, struct s_142d2e4a0_3 *a4, uint64_t a5)
+uint64_t sub_142d2e4a0(void *a1, struct s_142d2e4a0_1 *a2, uint64_t a3, struct s_142d2e4a0_3 *a4, uint64_t a5)
 {
     float v1;
     uint128_t v2;
-    void *v3;
-    uint32_t v4;
-    struct s_142d2e4a0_32 *v5;
+    bool v3;
+    void *v4;
+    uint32_t v5;
+    struct s_142d2e4a0_32 *v6;
     uint32_t local_80;
     uint32_t local_7c;
     uint128_t local_78;
@@ -28,10 +29,11 @@ void sub_142d2e4a0(void *a1, struct s_142d2e4a0_1 *a2, uint64_t a3, struct s_142
 
     v1 = a4->f0x8_f32;
     v2 = *(uint128_t *)a4;
-    if (v1 == 0.0f) {
+    v3 = f32_unordered(v1, 0.0f);
+    if (!f32_lessgreater(v1, 0.0f) && !v3) {
         v2 = v_shuffle32x4(v2, sub_140fdba70(v2, v_shuffle32x4(v2, v2, 1, 1, 3, 3)), 0, 1, 4, 3);
     }
-    v3 = (void *)a5;
+    v4 = (void *)a5;
     *(ptr_u *)local_48 = local_68;
     *(ptr_u *)&local_48[8] = (void *)sub_142d2f570;
     *(ptr_u *)local_68 = a2;
@@ -42,16 +44,16 @@ void sub_142d2e4a0(void *a1, struct s_142d2e4a0_1 *a2, uint64_t a3, struct s_142
     if ((uint8_t)sub_141cc8640(sub_144e63d10(a2->f0x9c_32), 10.0f, 1, 0, 0) == 0) {
         a2->f0xec_8 = a2->f0xec_8 | 0x40;
     }
-    local_7c = *(uint32_u *)v3;
-    if ((uint8_t)VCALL(a1, 33)(a1, &local_7c)   != 0) {
-        v4 = *(uint32_u *)v3;
+    local_7c = *(uint32_u *)v4;
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 33))(a1, &local_7c)   != 0) {
+        v5 = *(uint32_u *)v4;
         local_78 = v2;
-        local_80 = v4;
+        local_80 = v5;
         VCALL(a1, 31)(a1, a2, &local_78, &local_80);
     }
-    v5 = (struct s_142d2e4a0_32 *)sub_145049640(a2->f0x9c_32);
-    if (v5 != NULL) {
-        sub_145767bd0(v5->f0x8_64, (__clobbered_rdx & 0xffffffffffffff00) | 1);
+    v6 = (struct s_142d2e4a0_32 *)sub_145049640(a2->f0x9c_32);
+    if (v6 != NULL) {
+        v6 = (struct s_142d2e4a0_32 *)sub_145767bd0(v6->f0x8_64, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     }
-    return;
+    return (uint64_t)v6;
 }

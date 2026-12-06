@@ -97,7 +97,7 @@ struct s_140034e90_1;
 
 int8_t sub_14157d4f0(struct s_14157d4f0_0 *a1);
 void sub_14157d5a0(struct s_14157d5a0_0 *a1, struct s_14157d5a0_1 *a2, struct s_14157d5a0_2 *a3, struct s_1412f59d0_2 *a4);
-uint64_t sub_14157d8a0(struct s_14157d8a0_0 *a1, uint32_t a2, struct s_144e2ab30_2 *a3, struct s_14157d8a0_3 *a4, uint32_t a5, uint32_t a6, uint32_t a7);
+void sub_14157d8a0(struct s_14157d8a0_0 *a1, uint32_t a2, struct s_144e2ab30_2 *a3, struct s_14157d8a0_3 *a4, uint32_t a5, uint32_t a6, uint32_t a7);
 
 #ifdef __cplusplus
 }

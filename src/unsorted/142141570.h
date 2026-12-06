@@ -11,7 +11,7 @@ struct s_140ed6310_0;
 
 extern uint8_t g_14a958394[];
 
-int8_t sub_142141570(struct s_142141570_0 *a1, void *a2, uint8_t a3, uint128_t a4);
+void sub_142141570(struct s_142141570_0 *a1, void *a2, uint8_t a3, uint128_t a4);
 
 #ifdef __cplusplus
 }

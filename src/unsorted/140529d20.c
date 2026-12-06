@@ -12,7 +12,7 @@ uint64_t sub_140529d20(struct s_140529d20_0 *a1)
     uint128_t local_18;
 
     v1 = (struct s_140529d20_32 *)sub_140529da0(a1->f0x9c_32);
-    if (__builtin_expect(!!(v1 == NULL), 0)) {
+    if (v1 == NULL) {
         v2 = 0;
     } else {
         v3 = v1->f0x19d_8;
@@ -27,7 +27,7 @@ uint64_t sub_140529d60(uint8_t a1, void *a2)
     uint128_t v1, v2;
     uint32_t v3;
 
-    if (__builtin_expect(!!(a1 != 0), 0)) {
+    if (a1 != 0) {
         return 0;
     }
     v1 = *(uint128_t *)a2;

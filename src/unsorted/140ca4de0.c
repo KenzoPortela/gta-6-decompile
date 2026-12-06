@@ -13,7 +13,7 @@
 
 void sub_140ca4de0(struct s_144eb41a0_0 *a1)
 {
-    uint32_t v1, v2, v6;
+    uint32_t v1, v2, v6, v7;
     struct s_140ca4de0_32 *v3;
     float v4, v5;
     uint32_t local_24;
@@ -37,9 +37,10 @@ void sub_140ca4de0(struct s_144eb41a0_0 *a1)
         v5 = as_f32((uint32_t)v_select32x4(insert128(0x3cb60b61, (uint32_t)-(int32_t)(v4 < 0.0f), 0, 32), u128(0x4416000044160000, 0x4416000044160000), insert128(0x43c80000, as_u32(f32_fma(f32_min_x86(1.0f, v4), 400.0f, 600.0f)), 0, 32)));
         v6 = (uint32_t)(((uint64_t)a1 - v3->f0x0_64) / v3->f0x8_32) & 0x1ffff;
         *(uint32_u *)local_1c = (*(uint32_u *)(v3->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
-        *(uint32_u *)&local_1c[4] = *(uint32_u *)&g_14abbef40;
+        v7 = *(uint32_u *)&g_14abbef40;
+        *(uint32_u *)&local_1c[4] = v7;
         *(float_u *)&local_1c[8] = v5 * v5;
-        sub_1456fb030(local_1c);
+        sub_1456fb030(local_1c, (uint8_t)v7);
     }
     return;
 }

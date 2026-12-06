@@ -15,22 +15,22 @@ void class_1461bed90::vf8(struct class_1463178b0 *a2)
     uint8_t local_1c[4];
 
     sub_140f2c1c0(local_20);
-    if ((uint8_t)a2->vt->vf0(a2, local_20)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf0)(a2, local_20)   != 0) {
         sub_14232cc60(this);
     } else {
         sub_140f2c1b0(local_1c);
-        if ((uint8_t)a2->vt->vf0(a2, local_1c)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf0)(a2, local_1c)   != 0) {
             sub_14232cb20(this);
         } else {
             v1 = this->f0xa8_32;
             if (v1 != 0) {
                 local_24 = v1;
-                if ((uint8_t)a2->vt->vf0(a2, &local_24)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))a2->vt->vf0)(a2, &local_24)   != 0) {
                     sub_14232cca0(this);
                 }
             }
         }
     }
-    sub_140f2c1d0(((struct class_1461b9c20 *)(this)), a2);
+    sub_140f2c1d0(this, a2);
     return;
 }

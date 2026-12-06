@@ -26,7 +26,7 @@ void *sub_1453e4d70(void *a1, int32_t a2)
         do {
             v6 = *(ptr_u *)(v4 + (v5 << 3));
             v7 = v6->f0x36_16;
-            if (v7 == 0) goto continue_1453e4e05;
+            if (v7 == 0) goto continue_b9;
             v8 = (void *)v6->f0x20_64;
             v9 = *(ptr_u *)(*(uint64_u *)(a1 + 16) + 16);
             v10 = 0;
@@ -39,7 +39,7 @@ void *sub_1453e4d70(void *a1, int32_t a2)
                 }
                 v10 = v10 + 1;
             } while (v7 != v10);
-        continue_1453e4e05:
+        continue_b9:
             v5 = v5 + 1;
         } while (v5 != v2);
         v3 = NULL;

@@ -15,10 +15,10 @@ int8_t class_146316cb0::vf11()
     uint8_t local_f8[16];
     uint8_t local_e8[196];
 
-    VCALL(&self->f0xf0_64, 3)(((char *)((void *)self)) + 240, local_f8);
+    VCALL(&self->f0xf0_64, 3)((void *)self + 240, local_f8);
     if ((void *)local_f8 != &self->f0x18_64) {
         v1 = *(uint32_u *)&local_e8[192];
-        v2 = ((char *)((void *)self)) + 40;
+        v2 = (void *)self + 40;
         self->f0xe8_32 = v1;
         if (v1 == 0) {
             v3 = 0;
@@ -31,7 +31,7 @@ int8_t class_146316cb0::vf11()
     }
     self->f0x10_32 = self->f0xf8_32;
     self->f0xf8_32 = 1;
-    VCALL(&self->f0xf0_64, 4)(((char *)((void *)self)) + 240);
+    VCALL(&self->f0xf0_64, 4)((void *)self + 240);
     v4 = self->f0x20_64;
     if (v4 == 0) {
         v5 = 0;
@@ -40,7 +40,7 @@ int8_t class_146316cb0::vf11()
         v7 = 0;
         v8 = 0;
         do {
-            v9 = *(uint32_u *)(((char *)(v6)) + (v7 << 2));
+            v9 = *(uint32_u *)(v6 + (v7 << 2));
             v10 = v9 == 0x93bfa76d;
             v11 = v9 == 0xb51a6a1a;
             v12 = v9 == 0x6d2aefa5;

@@ -4,54 +4,55 @@
 #include "unsorted/140180fe0.h"
 #include "unsorted/1453896f0.h"
 
-void class_1466315c0::vf53()
+uint64_t class_1466315c0::vf53()
 {
-    void *v1, *v7;
-    uint64_t v2, v3, v4, v6, v8, v9;
-    uint8_t v5;
+    uint64_t v1, v3, v4, v5, v7, v9, v10;
+    void *v2, *v8;
+    uint8_t v6;
 
-    if ((uint8_t)sub_14538a1f0(this, 72) == 0) {
-        return;
+    v1 = sub_14538a1f0(this, 72);
+    if ((uint8_t)v1 == 0) {
+        return v1;
     }
-    v1 = (void *)this->vt->vf35(this, 72);
-    v2 = this->f0x1b0_64;
-    if (v2 < 2) {
+    v2 = (void *)this->vt->vf35(this, 72);
+    v3 = this->f0x1b0_64;
+    if (v3 < 2) {
         this->f0x5c_32 = this->f0x5c_32 & 0xffffffbf;
     } else {
-        v3 = this->f0x1a8_64 + v2 * 832;
-        if (*(uint64_u *)(v3 - 32) == 0) {
-            v4 = *(uint64_u *)(v3 - 864);
-            if (v4 == 0) {
+        v4 = this->f0x1a8_64 + v3 * 832;
+        if (*(uint64_u *)(v4 - 32) == 0) {
+            v5 = *(uint64_u *)(v4 - 864);
+            if (v5 == 0) {
                 this->f0x5c_32 = this->f0x5c_32 & 0xffffffbf;
             } else {
-                v5 = *(uint8_t *)(*(uint64_u *)(*(uint64_u *)(v3 - 872) + v4 * 40 - 40) + 48);
+                v6 = *(uint8_t *)(*(uint64_u *)(*(uint64_u *)(v4 - 872) + v5 * 40 - 40) + 48);
                 this->f0x5c_32 = this->f0x5c_32 & 0xffffffbf;
-                if (v5 == 1) {
+                if (v6 == 1) {
                     this->vt->vf5(this, 32);
                     this->f0x214_8 = this->f0x214_8 | 0x80;
                     this->sub_14538c380(this->f0x204_32);
-                    VCALL(v1, 2)(v1, 6); return;
+                    return VCALL(v2, 2)(v2, 6);
                 }
             }
         } else {
             this->f0x5c_32 = this->f0x5c_32 & 0xffffffbf;
         }
     }
-    v6 = this->f0x1a8_64 + this->f0x1b0_64 * 832;
-    if (*(uint8_t *)(v6 - 15) != 1) {
-        if (*(uint8_t *)(v6 - 13) != 1) {
+    v7 = this->f0x1a8_64 + this->f0x1b0_64 * 832;
+    if (*(uint8_t *)(v7 - 15) != 1) {
+        if (*(uint8_t *)(v7 - 13) != 1) {
             this->sub_14538c380(this->f0x204_32);
-            VCALL(v1, 2)(v1, 6); return;
+            return VCALL(v2, 2)(v2, 6);
         }
-        v7 = (void *)(uint64_t)this->vt;
-        v8 = 8;
-        v9 = 0;
+        v8 = (void *)(uint64_t)this->vt;
+        v9 = 8;
+        v10 = 0;
     } else {
-        v7 = (void *)(uint64_t)this->vt;
-        v8 = 6;
-        v9 = *(uint32_u *)(v6 - 44);
+        v8 = (void *)(uint64_t)this->vt;
+        v9 = 6;
+        v10 = *(uint32_u *)(v7 - 44);
     }
-    ((fn_t)*(uint64_u *)(((char *)(v7)) + 704))(this, v8, v9);
+    ((fn_t)*(uint64_u *)(v8 + 704))(this, v9, v10);
     this->sub_14538c380(this->f0x204_32);
-    VCALL(v1, 2)(v1, 6); return;
+    return VCALL(v2, 2)(v2, 6);
 }

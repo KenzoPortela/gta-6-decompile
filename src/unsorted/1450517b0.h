@@ -151,7 +151,7 @@ void sub_1450519c0(uint128_t a1);
 void sub_1450519d0(struct s_1450519d0_0 *a1, struct s_140198620_1 *a2);
 void sub_145051b60(struct s_145051b60_0 *a1, struct s_145051b60_1 *a2, uint32_t a3);
 void sub_145051b80(struct s_145051b80_0 *a1, void *a2, uint32_t a3);
-int32_t sub_145051bc0(struct s_145051bc0_0 *a1, uint64_t a2);
+void sub_145051bc0(struct s_145051bc0_0 *a1, uint64_t a2);
 void sub_145051bd0(struct s_145051bd0_0 *a1);
 void sub_145051dd0(struct s_145051dd0_0 *a1);
 void sub_145052000(struct s_145052000_0 *a1);

@@ -28,6 +28,6 @@ int8_t class_1464770c0::vf5()
     if (v3 == NULL) {
         return 1;
     }
-    sub_14054b130(((struct class_1461fd800 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 600))), v3);
+    sub_14054b130(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 600), v3);
     return 1;
 }

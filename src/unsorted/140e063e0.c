@@ -20,12 +20,12 @@ int8_t sub_140e063e0(struct s_140e063e0_0 *a1)
 {
     struct s_140e063e0_32 *v1;
 
-    if (__builtin_expect(!!(a1->f0x140_8 == 1), 1)) {
+    if (a1->f0x140_8 == 1) {
         if ((uint8_t)sub_140674c70(a1) != 0) {
             v1 = (struct s_140e063e0_32 *)a1->f0x40_64;
             if (v1 != NULL) {
                 sub_140e06590(v1);
-                if (__builtin_expect(!!(v1->f0x7e0_8 != 0), 0)) {
+                if (v1->f0x7e0_8 != 0) {
                     sub_140e06450(a1);
                 } else {
                     sub_140e06460(a1);
@@ -68,7 +68,7 @@ void sub_140e064a0(struct s_140e064a0_0 *a1)
 
 void sub_140e064d0(struct s_140e064d0_0 *a1)
 {
-    if (__builtin_expect(!!(a1->f0x141_8 != 0), 0)) {
+    if (a1->f0x141_8 != 0) {
         return;
     }
     a1->f0x141_8 = 1;

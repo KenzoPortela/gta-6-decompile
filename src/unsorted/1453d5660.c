@@ -67,7 +67,7 @@ void *sub_1453d5660(struct s_1453d5660_0 *a1, struct s_1453d5660_1 *a2, uint64_t
                             *(uint32_u *)(v13 + 8) = 0xffffffff;
                             v12 = v15 + 134;
                         } else {
-                            if (v16 >= v4) goto L_1453d5895;
+                            if (v16 >= v4) goto L_b25;
                             *(uint32_u *)(v13 + 8) = 1;
                             v12 = v15 + 136;
                         }
@@ -192,7 +192,7 @@ void *sub_1453d5660(struct s_1453d5660_0 *a1, struct s_1453d5660_1 *a2, uint64_t
                     if (v50 == 0) break;
                     v13 = v19;
                 }
-            L_1453d5895:
+            L_b25:
                 *(uint64_u *)(v6 + 32) = a1->f0x0_64;
                 a1->f0x0_64 = (uint64_t)v6;
                 a1->f0x22_8 = a1->f0x22_8 + 1;

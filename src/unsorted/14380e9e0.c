@@ -3,10 +3,10 @@
 #include "unsorted/14380e9e0.h"
 #include "unsorted/14000aa70.h"
 
-float sub_14380e9e0(struct s_14380e9e0_0 *a1, struct s_14380e9e0_1 *a2)
+void sub_14380e9e0(struct s_14380e9e0_0 *a1, struct s_14380e9e0_1 *a2)
 {
     struct s_14380e9e0_32 *v1;
-    float v2, v4, v5, v8, v11, v12, v14, v15, v16, v18, v19, v20;
+    float v2, v4, v5, v8, v11, v12, v14, v15, v16, v18, v19;
     uint128_t v3, v9, v10, v13, v17;
     uint8_t v6;
     bool v7;
@@ -57,7 +57,6 @@ float sub_14380e9e0(struct s_14380e9e0_0 *a1, struct s_14380e9e0_1 *a2)
             v17 = v_select32x4(insert128(v13, (uint32_t)-(int32_t)(v19 < as_f32((uint32_t)v17)), 0, 32), v17, insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v19)), 0, 32));
         }
     }
-    v20 = f32_max_x86(as_f32((uint32_t)v17) + -0.3f, 0.0f) * 1.4285715f;
-    a1->f0x3a4_f32 = v20;
-    return v20;
+    a1->f0x3a4_f32 = f32_max_x86(as_f32((uint32_t)v17) + -0.3f, 0.0f) * 1.4285715f;
+    return;
 }

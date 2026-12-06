@@ -66,7 +66,10 @@ int8_t sub_140073d50(struct s_140073d50_0 *a1)
         v7 = (struct s_140073d50_32 *)sub_144dd11e0(v3);
         if (v7 != NULL) {
             v8 = v7->f0x308_32;
-            if (((uint8_t)v8 & 1) != 0 || ((v8 & 2) | (v7->f0x304_32 & 0x1080)) != 0) {
+            if (((uint8_t)v8 & 1) != 0) {
+                return 1;
+            }
+            if (((v8 & 2) | (v7->f0x304_32 & 0x1080)) != 0) {
                 return 1;
             }
         }

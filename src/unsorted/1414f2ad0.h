@@ -69,7 +69,7 @@ struct s_1414f2dd0_0;
 extern const uint8_t g_1465d0340[];
 extern const uint8_t g_1465d22b0[];
 
-void sub_1414f2d20(struct s_1414f2d20_0 *a1, void *a2);
+int32_t sub_1414f2d20(struct s_1414f2d20_0 *a1, void *a2);
 uint64_t sub_1414f2dd0(struct s_1414f2dd0_0 *a1, uint32_t a2, uint32_t a3);
 
 #ifdef __cplusplus

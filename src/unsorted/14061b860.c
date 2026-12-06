@@ -8,7 +8,7 @@ uint64_t sub_14061b860(uint32_t a1, uint32_t a2)
     void *v1;
     uint64_t v2;
 
-    if (__builtin_expect(!!(a1 > 3), 1)) {
+    if (a1 > 3) {
         return (uint64_t)sub_14093cd00;
     }
     switch ((uint64_t)a1) {

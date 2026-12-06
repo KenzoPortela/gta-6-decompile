@@ -70,5 +70,5 @@ void sub_1458ef940(struct s_1458ef940_0 *a1, struct s_141c08d90_0 *a2)
     v3 = (void *)a1->f0x0_64;
     a1->f0x8_16 = v2 + 1;
     *(ptr_u *)(v3 + ((uint64_t)(uint16_t)v2 << 3)) = a2;
-    sub_141c08d90(a2, *(uint32_u *)a1->f0x20_64); return;
+    sub_141c08d90(a2, *(uint32_u *)a1->f0x20_64, __noarg); return;
 }

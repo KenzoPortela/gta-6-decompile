@@ -23,7 +23,7 @@ void sub_144c05ce0(void *a1, uint32_t a2)
     if (v2 != NULL) {
         v3 = (void *)VCALL(v2, 45)(v2, 0);
         if (v3 != NULL) {
-            if ((uint8_t)VCALL(v3, 9)(v3)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 9))(v3)   != 0) {
                 sub_14246f9e0(VCALL(v3, 45)(v3), a2, 0, 0); return;
             }
         }

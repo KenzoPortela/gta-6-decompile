@@ -20,17 +20,17 @@ int32_t sub_144e7d8d0(struct s_144e7d8d0_0 *a1)
 {
     uint64_t rbx;
     struct s_144e7d8d0_32 *v1;
-    bool v2;
+    bool v2, v12, v17;
     struct s_144e7d8d0_33 *v3;
     uint32_t v4, v7;
     struct s_144e7d8d0_36 *v5;
     void *v6, *v8;
     struct s_144e7d8d0_34 *v9;
     struct s_144e7d8d0_38 *v10;
-    float v11, v13, v15;
-    struct s_144e7d8d0_37 *v12;
-    struct s_144e7d8d0_35 *v14;
-    struct s_140055980_0 *v16;
+    float v11, v14, v16;
+    struct s_144e7d8d0_37 *v13;
+    struct s_144e7d8d0_35 *v15;
+    struct s_140055980_0 *v18;
 
     if (a1 == NULL) {
         rbx = 0;
@@ -73,22 +73,23 @@ int32_t sub_144e7d8d0(struct s_144e7d8d0_0 *a1)
                 return rbx;
             }
             v11 = v10->f0x3bc_f32;
-            if (v11 != 0.0f) {
+            v12 = f32_unordered(v11, 0.0f);
+            if (f32_lessgreater(v11, 0.0f) || v12) {
                 rbx = 0;
                 return rbx;
             }
             return rbx;
         }
-        v12 = (struct s_144e7d8d0_37 *)v9->f0x10_64;
-        v13 = v12->f0x38_f32;
-        if (v1->f0x30_f32 >= as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v13), (uint128_t)as_u32(v12->f0x40_f32 / v13), u128(0x3f8000003f800000, 0x3f8000003f800000)))) {
+        v13 = (struct s_144e7d8d0_37 *)v9->f0x10_64;
+        v14 = v13->f0x38_f32;
+        if (v1->f0x30_f32 >= as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f < v14), (uint128_t)as_u32(v13->f0x40_f32 / v14), u128(0x3f8000003f800000, 0x3f8000003f800000)))) {
             return rbx;
         }
-        v14 = (struct s_144e7d8d0_35 *)sub_144e7dec0(a1);
-        if (v14 == NULL) goto L_b10;
+        v15 = (struct s_144e7d8d0_35 *)sub_144e7dec0(a1);
+        if (v15 == NULL) goto L_b10;
     } else {
-        v14 = (struct s_144e7d8d0_35 *)sub_144e7dec0(a1);
-        if (v14 == NULL) {
+        v15 = (struct s_144e7d8d0_35 *)sub_144e7dec0(a1);
+        if (v15 == NULL) {
             if (v2) {
                 rbx = 0;
                 return rbx;
@@ -96,17 +97,19 @@ int32_t sub_144e7d8d0(struct s_144e7d8d0_0 *a1)
             goto L_b10;
         }
     }
-    v15 = v14->f0x3bc_f32;
+    v16 = v15->f0x3bc_f32;
     if (v2) {
-        if (v15 != 0.0f) {
+        v17 = f32_unordered(v16, 0.0f);
+        if (f32_lessgreater(v16, 0.0f) || v17) {
             rbx = 0;
             return rbx;
         }
         rbx = (rbx & 0xffffffffffffff00) | 1;
         return rbx;
     }
-    if (v15 == 0.0f) {
-        if (v15 != 0.0f) {
+    if (v16 == 0.0f) {
+        v17 = f32_unordered(v16, 0.0f);
+        if (f32_lessgreater(v16, 0.0f) || v17) {
             rbx = 0;
             return rbx;
         }
@@ -115,9 +118,9 @@ int32_t sub_144e7d8d0(struct s_144e7d8d0_0 *a1)
     }
 L_b10:
     if ((v1->f0x4_32 & 0xc) == 4) {
-        v16 = (struct s_140055980_0 *)sub_145162130(a1->f0x9c_32);
-        if (v16 != NULL) {
-            if ((uint8_t)sub_140055980(v16) != 0) {
+        v18 = (struct s_140055980_0 *)sub_145162130(a1->f0x9c_32);
+        if (v18 != NULL) {
+            if ((uint8_t)sub_140055980(v18) != 0) {
                 rbx = (rbx & 0xffffffffffffff00) | 1;
                 return rbx;
             }

@@ -12,7 +12,7 @@
 #include "unsorted/144e8b4f0.h"
 #include "unsorted/145230160.h"
 
-void sub_140fd8f30(struct s_140fd8f30_0 *a1)
+uint64_t sub_140fd8f30(struct s_140fd8f30_0 *a1)
 {
     uint128_t v1, v4, v5;
     struct s_140fd8f30_32 *v2;
@@ -27,9 +27,10 @@ void sub_140fd8f30(struct s_140fd8f30_0 *a1)
     v3 = a1->f0x88_32;
     if (v2 == NULL || (v2->f0x98_8 & 2) != 0) {
         local_28 = v1;
-        ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(&local_28, 0,   &v4);
-        if ((uint8_t)sub_140fd90f0(v3, v4) == 0) {
-            return;
+        sub_144e75ec0(&local_28, 0,   &v4);
+        v2 = (struct s_140fd8f30_32 *)sub_140fd90f0(v3, v4);
+        if ((uint8_t)(uint64_t)v2 == 0) {
+            return (uint64_t)v2;
         }
         *(uint128_u *)&local_118[132] = 0;
         *(uint128_u *)&local_118[152] = 0;
@@ -71,9 +72,9 @@ void sub_140fd8f30(struct s_140fd8f30_0 *a1)
         *(uint32_u *)&local_118[228] = v10;
         *(uint8_t *)&local_118[232] = (uint8_t)sub_144d9d7a0((uint16_t)v7, v7 >> 16);
         *(uint8_t *)&local_118[233] = 0;
-        sub_140fd9150(local_118);
+        v2 = (struct s_140fd8f30_32 *)sub_140fd9150(local_118);
     }
-    return;
+    return (uint64_t)v2;
 }
 
 int8_t sub_140fd90f0(uint32_t a1, float a2)
@@ -95,10 +96,10 @@ int8_t sub_140fd90f0(uint32_t a1, float a2)
     return v2;
 }
 
-void sub_140fd9150(struct s_140fd9150_0 *a1)
+uint64_t sub_140fd9150(struct s_140fd9150_0 *a1)
 {
     uint8_t v1, v2;
-    uint64_t v3;
+    uint64_t v3, v9;
     struct s_140fd9150_32 *v4;
     struct s_144e90590_1 *v5;
     float v6;
@@ -115,7 +116,7 @@ void sub_140fd9150(struct s_140fd9150_0 *a1)
     *(uint128_t *)local_38 = *(uint128_u *)a1;
     v4 = (struct s_140fd9150_32 *)sub_140058310(local_38, v3, &local_49, v2, v1, 0);
     if (v4 == NULL) {
-        return;
+        return (uint64_t)v4;
     }
     v5 = (struct s_144e90590_1 *)a1->f0x20_64;
     if (v5 != NULL) {
@@ -137,10 +138,10 @@ void sub_140fd9150(struct s_140fd9150_0 *a1)
         v4->f0x424_32 = v8;
     }
     sub_144e90390(v4, 0xefcd993d, a1->f0xe0_32);
-    sub_144e90390(v4, 0x957e2539, a1->f0xe4_32);
+    v9 = sub_144e90390(v4, 0x957e2539, a1->f0xe4_32);
     if (local_49 == 1) {
         v4->f0x370_32 = a1->f0xdc_32;
-        sub_140b6c9d0(v4); return;
+        return sub_140b6c9d0(v4);
     }
-    return;
+    return v9;
 }

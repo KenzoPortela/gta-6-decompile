@@ -56,7 +56,7 @@ struct class_14619c960;
 
 extern const uint8_t g_14619c960[];
 
-void sub_1422cfb00(void);
+struct class_14619c960 *sub_1422cfb00(void);
 void sub_1422cfb30(uint64_t a1, struct class_14619c960 *a2);
 void sub_1422cfb40(uint64_t a1, struct s_1422cfb50_0 *a2);
 void sub_1422cfb50(struct s_1422cfb50_0 *a1);

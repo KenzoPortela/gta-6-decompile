@@ -101,8 +101,8 @@ struct s_1400095e0_32;
 
 struct s_145b650f0_0 *sub_145b650f0(struct s_145b650f0_0 *a1, struct s_145b65190_1 *a2);
 struct s_145b65140_0 *sub_145b65140(struct s_145b65140_0 *a1, struct s_145b65240_1 *a2);
-int32_t sub_145b65190(struct s_145b65190_0 *a1, struct s_145b65190_1 *a2);
-int32_t sub_145b65240(struct s_145b65240_0 *a1, struct s_145b65240_1 *a2);
+void sub_145b65190(struct s_145b65190_0 *a1, struct s_145b65190_1 *a2);
+void sub_145b65240(struct s_145b65240_0 *a1, struct s_145b65240_1 *a2);
 struct s_145b65710_0 *sub_145b65710(struct s_145b65710_0 *a1, struct s_145b65710_1 *a2);
 
 #ifdef __cplusplus

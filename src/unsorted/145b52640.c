@@ -70,19 +70,16 @@ void sub_145b526d0(void)
     sub_145b52760(); return;
 }
 
-int32_t sub_145b526e0(void)
+void sub_145b526e0(void)
 {
-    uint32_t v1;
-
-    v1 = *(uint32_u *)&g_1477bbdb0;
-    *(uint32_u *)&g_1477bbdb0 = 0;
-    return v1;
+    (void)(atomic_xchg32((uint64_t)&g_1477bbdb0, 0));
+    return;
 }
 
 uint64_t sub_145b526f0(void)
 {
     sub_141d6c280();
-    return ((uint64_t (*)(FD_ANYARGS))sub_141d6c080)();
+    return sub_141d6c080();
 }
 
 void sub_145b52710(void)

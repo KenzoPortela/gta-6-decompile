@@ -13,7 +13,7 @@ void sub_143c1ef60(void *a1, uint32_t a2, uint64_t a3)
     if (v1 != NULL) {
         v2 = (void *)v1->f0x18_64;
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 13)(v2, a3, a1)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 13))(v2, a3, a1)   != 0) {
                 return;
             }
         }

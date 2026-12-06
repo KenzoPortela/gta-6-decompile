@@ -12,6 +12,7 @@ void sub_14213b910(struct s_14213b910_0 *a1, uint8_t a2)
     uint64_t v1, v2;
     struct s_14213b910_32 *v3;
     struct s_14213b910_33 *v4;
+    uint32_t v5, v6;
     uint8_t local_18[16];
 
     v1 = a1->f0x0_64;
@@ -25,9 +26,9 @@ void sub_14213b910(struct s_14213b910_0 *a1, uint8_t a2)
     if (v3 != NULL) {
         v4 = (struct s_14213b910_33 *)sub_144da0df0(v3->f0x9c_32);
         if (a2 == 0) {
-            v4->f0x10_32 = v4->f0x10_32 & 0xfffffeff;
+            v5 = atomic_and32((uint64_t)&v4->f0x10_32, 0xfffffeff);
         } else {
-            v4->f0x10_32 = v4->f0x10_32 | 0x100;
+            v6 = atomic_or32((uint64_t)&v4->f0x10_32, 256);
         }
     }
     return;

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14149e950.h"
 
-uint128_t sub_14149e950(void *a1, void *a2, void *a3)
+void sub_14149e950(void *a1, void *a2, void *a3)
 {
     uint128_t v1;
     uint128_t local_28;
@@ -11,10 +11,11 @@ uint128_t sub_14149e950(void *a1, void *a2, void *a3)
     v1 = *(uint128_t *)a2;
     local_28 = *(uint128_t *)a3;
     local_18 = v1;
-    return sub_14149e980(a1, &local_18, &local_28);
+    sub_14149e980(a1, &local_18, &local_28);
+    return;
 }
 
-uint128_t sub_14149e980(void *a1, void *a2, void *a3)
+void sub_14149e980(void *a1, void *a2, void *a3)
 {
     uint128_t v1, v3, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
         v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40,
@@ -22,7 +23,7 @@ uint128_t sub_14149e980(void *a1, void *a2, void *a3)
         v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78,
         v79, v80, v81, v82, v83, v84, v85, v87, v88, v89, v90, v91, v92, v94, v95, v96, v97, v98, v99,
         v100, v101, v102, v103, v104, v105, v106, v107, v108, v109, v110, v111, v112, v113, v114, v115,
-        v116, v117, v118, v119, v120, v121;
+        v116, v117, v118, v119, v120;
     void *v2, *v4, *v86;
     uint64_t v93;
 
@@ -155,9 +156,8 @@ uint128_t sub_14149e980(void *a1, void *a2, void *a3)
     v119 = v_fround_rtz32x4(v_fmul32x4(v91, v117));
     *(uint128_t *)(a1 + 16) = v_shuffle32x4(v114, v_shuffle32x4(v115, v112, 0, 5, 2, 3), 4, 5, 2, 3);
     v120 = (uint32_t)v_truncsats32to16x4(v_ftosi_rtz32x4(v119));
-    v121 = v_shuffle32x4(v_shuffle32x4(v115, v_shuffle32x4(v112, v114, 0, 5, 2, 3), 4, 5, 2, 3), v118, 0, 1, 2, 6);
     *(uint128_t *)v4 = v_shuffle32x4(v_shuffle32x4(v112, v_shuffle32x4(v114, v115, 0, 5, 2, 3), 4, 5, 2, 3), v118, 0, 1, 2, 4);
-    *(uint128_t *)v2 = v121;
+    *(uint128_t *)v2 = v_shuffle32x4(v_shuffle32x4(v115, v_shuffle32x4(v112, v114, 0, 5, 2, 3), 4, 5, 2, 3), v118, 0, 1, 2, 6);
     *(uint128_t *)v86 = v_shuffle32x4(v_shuffle32x4(v117, v_fmuladd32x4(v_fneg32x4(v119), u128(0x4200000042000000, 0x4200000042000000), v117), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v120, v120, 0, 0, 0, 0), v117), 0, 1, 2, 7);
-    return v121;
+    return;
 }

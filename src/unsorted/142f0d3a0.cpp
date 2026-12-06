@@ -15,7 +15,7 @@ struct s_14114d230_0 *class_1463ac0c0::vf18(struct s_14114d230_0 *a2, uint32_t a
     } else {
         v1 = this->f0x10_64 + ((uint64_t)a3 << 4);
         v2 = *(uint64_u *)v1;
-        sub_14114d220(a2, ((void *)(*(int8_t *)(v1 + 15) < 0 ? v1 : (v2 != 0 ? v2 : (uint64_t)&g_14678d1bb))));
+        sub_14114d220(a2, *(int8_t *)(v1 + 15) < 0 ? v1 : (v2 != 0 ? v2 : (uint64_t)&g_14678d1bb));
     }
     return a2;
 }

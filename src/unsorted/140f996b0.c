@@ -29,9 +29,9 @@ void sub_140f99700(struct s_140f99700_0 *a1, struct s_140f99700_1 *a2)
 {
     struct s_140f99700_32 *v1;
     uint16_t v2;
-    void *v3, *v8, *v12;
-    uint32_t v4, v10;
-    uint64_t v5, v7, v11;
+    void *v3, *v8, *v13;
+    uint32_t v4, v10, v11;
+    uint64_t v5, v7, v12;
     struct s_140f99700_33 *v6;
     struct s_14040da20_0 *v9;
 
@@ -66,14 +66,15 @@ void sub_140f99700(struct s_140f99700_0 *a1, struct s_140f99700_1 *a2)
         if (v9 != NULL) {
             v10 = a1->f0x1c_32;
             if (v10 == a1->f0x18_32) {
-                sub_145761eb0((void *)a1 + 24, (v10 > 1 ? v10 >> 1 : 1) + v10);
-                v11 = a1->f0x1c_32;
+                v11 = v10 >> 1;
+                sub_145761eb0((void *)a1 + 24, (v10 > 1 ? v11 : 1) + v10, (uint8_t)v11);
+                v12 = a1->f0x1c_32;
             } else {
-                v11 = v10;
+                v12 = v10;
             }
-            v12 = (void *)a1->f0x20_64;
-            a1->f0x1c_32 = v11 + 1;
-            *(ptr_u *)(v12 + ((uint64_t)(uint32_t)v11 << 3)) = v9;
+            v13 = (void *)a1->f0x20_64;
+            a1->f0x1c_32 = v12 + 1;
+            *(ptr_u *)(v13 + ((uint64_t)(uint32_t)v12 << 3)) = v9;
             sub_14040da20(v9);
         }
         v7 = v7 + 1;

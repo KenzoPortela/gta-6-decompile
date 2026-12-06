@@ -3,7 +3,7 @@
 #include "unsorted/140ee3890.h"
 #include "unsorted/140876f40.h"
 
-uint128_t sub_140ee3890(struct s_140ee3890_0 *a1, void *a2)
+void sub_140ee3890(struct s_140ee3890_0 *a1, void *a2)
 {
     uint32_t v1, v3, v5, v7, v9, v11, v13, v15, v17, v19, v21, v23, v25, v27, v29, v31;
     void *v2, *v4, *v6, *v8, *v10, *v12, *v14, *v16, *v18, *v20, *v22, *v24, *v26, *v28, *v30, *v32;
@@ -89,5 +89,5 @@ uint128_t sub_140ee3890(struct s_140ee3890_0 *a1, void *a2)
         v32 = a2 + ((uint64_t)(v31 >> 5) << 2);
         *(uint32_u *)v32 = *(uint32_u *)v32 | ((uint32_t)1 << ((uint8_t)v31 & 0x1f));
     }
-    return 0;
+    return;
 }

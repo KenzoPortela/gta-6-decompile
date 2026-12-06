@@ -15,7 +15,7 @@ int8_t class_146643c70::vf4()
     v1 = (struct s_144ed2720_0 *)sub_144ed2680();
     if (sub_144ed2720(v1) != 0) {
         v2 = (int32_t)this->f0x10_32;
-        v3 = *(float_u *)(((char *)((void *)v1)) + (v2 << 2) + 460);
+        v3 = *(float_u *)((void *)v1 + (v2 << 2) + 460);
         if (v3 >= this->f0x20_f32) {
             return this->f0x24_f32 >= v3;
         }

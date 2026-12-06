@@ -65,7 +65,7 @@ struct s_140bb9090_0;
 extern const uint8_t g_146544090[];
 
 uint64_t sub_140bb8f10(void *a1, uint64_t a2, uint32_t a3, struct class_146544090 *a4);
-void sub_140bb9040(struct s_140bb9040_0 *a1, uint64_t a2, struct s_140bb9040_2 *a3);
+uint64_t sub_140bb9040(struct s_140bb9040_0 *a1, uint64_t a2, struct s_140bb9040_2 *a3);
 void sub_140bb9090(struct s_140bb9090_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus

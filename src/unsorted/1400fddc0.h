@@ -30,7 +30,7 @@ struct s_1400fddc0_0 {
     uint64_t f0x1e0_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1400fddc0_0) == 488, "");
-struct s_1400fddc0_32 {
+struct s_1400fddc0_16 {
     union {
         struct __attribute__((packed)) {
             uint8_t _pad_0x0[8];
@@ -48,7 +48,17 @@ struct s_1400fddc0_32 {
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1400fddc0_32) == 120, "");
+_Static_assert(sizeof(struct s_1400fddc0_16) == 120, "");
+struct s_1400fddc0_32 {
+    uint8_t _pad_0x0[12];
+    uint32_t f0xc_32;
+    uint32_t f0x10_32;
+    uint64_t f0x14_64;
+    uint32_t f0x1c_32;
+    uint8_t _pad_0x20[40];
+    uint32_t f0x48_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1400fddc0_32) == 76, "");
 struct s_1400fddc0_33 {
     uint8_t _pad_0x0[12];
     uint32_t f0xc_32;

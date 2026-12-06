@@ -10,11 +10,11 @@ int8_t class_1462b4ca0::vf21(void *a2)
     local_28 = 0;
     this->vt->vf14(this, &local_28);
     *(uint64_u *)a2 = 0x3f800000;
-    *(uint64_u *)(((char *)(a2)) + 8) = 0;
-    *(uint64_u *)(((char *)(a2)) + 16) = 0x3f80000000000000;
-    *(uint64_u *)(((char *)(a2)) + 24) = 0;
-    *(uint64_u *)(((char *)(a2)) + 32) = 0;
-    *(uint64_u *)(((char *)(a2)) + 40) = 0x3f800000;
-    *(uint128_t *)(((char *)(a2)) + 48) = local_28;
+    *(uint64_u *)(a2 + 8) = 0;
+    *(uint64_u *)(a2 + 16) = 0x3f80000000000000;
+    *(uint64_u *)(a2 + 24) = 0;
+    *(uint64_u *)(a2 + 32) = 0;
+    *(uint64_u *)(a2 + 40) = 0x3f800000;
+    *(uint128_t *)(a2 + 48) = local_28;
     return 1;
 }

@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142654f00.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1406e3d60.h"
 
 void sub_142654f00(struct s_142654f10_0 *a1)
@@ -12,9 +12,10 @@ void sub_142654f00(struct s_142654f10_0 *a1)
 void sub_142654f10(struct s_142654f10_0 *a1)
 {
     uint32_t v1, v3, v4, v5, v10;
-    void *v2, *v9, *v11;
+    void *v2, *v9, *v12;
     uint64_t v6, v7;
     struct s_142654f10_32 *v8;
+    bool v11;
 
     v1 = a1->f0x20_32;
     v2 = (void *)a1->f0x30_64;
@@ -48,8 +49,9 @@ void sub_142654f10(struct s_142654f10_0 *a1)
         }
         v10 = v4 + 1;
         for (;;) {
+            v11 = v10 == v3;
             if (v10 >= v3) {
-                if (v10 == v3) break;
+                if (v11) break;
             } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v10 >> 4) * 272 + (v10 & 0xf)))) goto continue_b16;
             v10 = v10 + 1;
         }
@@ -57,9 +59,9 @@ void sub_142654f10(struct s_142654f10_0 *a1)
     continue_b16:
         v7 = (v10 & 0xf) << 4;
         v6 = (uint64_t)(a1->f0x20_32 & 0xfffffff) * 272 + a1->f0x30_64;
-        v11 = v2 + (uint64_t)(v10 >> 4) * 272 + v7;
-        v8 = v11 + 16;
+        v12 = v2 + (uint64_t)(v10 >> 4) * 272 + v7;
+        v8 = v12 + 16;
         v4 = v10;
-    } while ((uint64_t)v11 != v6);
+    } while ((uint64_t)v12 != v6);
     return;
 }

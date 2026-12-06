@@ -90,7 +90,7 @@ _Static_assert(sizeof(struct class_14641a600) == 64, "");
     };
 struct class_14641a618 { union { struct class_14641a618_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14641a618 
 #ifdef __cplusplus
-struct class_14641a618 * ctor(); struct class_14641a618 * deleting_dtor(uint32_t a2);
+struct class_14641a618 * ctor(); struct class_14641a618 * ctor(uint64_t x1); struct class_14641a618 * deleting_dtor(uint32_t a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14641a618) == 48, "");
@@ -212,7 +212,7 @@ int8_t sub_140421e30(struct s_140421e30_0 *a1);
 int8_t class_14641a8d0__vf1(uint64_t a1, struct s_140421e50_1 *a2);
 struct s_140421ef0_0 *sub_140421ef0(struct s_140421ef0_0 *a1, uint64_t a2, void *a3, struct s_140421ef0_3 *a4, uint64_t a5, uint64_t a6, uint64_t a7);
 void sub_140421f80(struct s_140421f80_0 *a1, void *a2);
-void *sub_140422040(void *a1, void *a2);
+void sub_140422040(void *a1, void *a2);
 void sub_140422080(struct s_140422080_0 *a1);
 float sub_140422190(void);
 float sub_1404221a0(uint32_t a1, uint8_t a2);

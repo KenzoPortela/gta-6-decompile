@@ -12,12 +12,12 @@ void *class_1461d96f0::vf8(void *a2)
     void *v2;
     uint128_t local_18;
 
-    *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 1008);
+    *(uint128_t *)a2 = *(uint128_t *)((void *)this + 1008);
     v1 = (struct s_144ea60a0_0 *)this->f0x410_64;
     if (v1 == NULL) {
         v2 = (void *)this->f0x3e8_64;
         if (v2 != NULL) {
-            local_18 = *(uint128_t *)(((char *)(v2)) + 112);
+            local_18 = *(uint128_t *)(v2 + 112);
             sub_144dc3790(&local_18, a2);
         }
     } else {

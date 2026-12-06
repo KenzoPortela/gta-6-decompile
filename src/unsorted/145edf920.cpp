@@ -12,7 +12,7 @@ void class_146474e80::ctor_4()
     void *v2;
     uint64_t v3;
 
-    this->vt = ((struct class_146474e80_vtbl *)((void *)&g_146474e80));
+    this->vt = (void *)&g_146474e80;
     v1 = this->f0x6a_16;
     if (v1 != 0) {
         v2 = (void *)this->f0x60_64;

@@ -6,7 +6,7 @@
 #include "unsorted/140b874b0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_143132b20(uint64_t a1, void *a2)
+struct class_1463cdd50 *sub_143132b20(uint64_t a1, void *a2)
 {
     struct class_1463cdd50 *v1;
 
@@ -25,5 +25,5 @@ void sub_143132b20(uint64_t a1, void *a2)
     v1->f0x28_64 = 0;
     v1->f0x10_8 = v1->f0x10_8 | 2;
     *(uint64_u *)a2 = *(uint64_u *)a2 + 48;
-    return;
+    return v1;
 }

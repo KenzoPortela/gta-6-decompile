@@ -87,10 +87,9 @@ struct class_14667b510 *class_14667b510::ctor_2(void *a2)
     }
     sub_144da62a0(((void *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 280);
     v3 = this->f0x11_8;
+    v4 = v3;
     if ((v3 & 1) == 0) {
-        if (this->f0x120_8 == 0) {
-            v4 = v3;
-        } else {
+        if (this->f0x120_8 != 0) {
             v5 = (void *)this->f0xf0_64;
             v6 = 0;
             do {
@@ -110,7 +109,7 @@ struct class_14667b510 *class_14667b510::ctor_2(void *a2)
             v10 = 0;
             do {
                 v11 = *(uint8_t *)(this->f0x118_64 + v10);
-                if ((int32_t)this->vt->vf11(this)   <= v11) {
+                if (((int32_t (*)(FD_ANYARGS))this->vt->vf11)(this)   <= v11) {
                     *(uint8_t *)(this->f0x118_64 + v10) = 0;
                 }
                 v10 = v10 + 1;

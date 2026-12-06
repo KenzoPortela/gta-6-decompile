@@ -21,7 +21,7 @@ int8_t class_14641a930__vf0(struct class_14641a930 *self, void *a2, struct s_145
 
     v1 = (void *)self->f0x50_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 1)(v1, a3)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, a3)   == 0) {
             *(uint32_u *)a2 = 0x3f800000;
             return 1;
         }
@@ -75,7 +75,7 @@ int8_t class_14641a930__vf0(struct class_14641a930 *self, void *a2, struct s_145
                 } else {
                     v16 = (void *)v12->f0x30_64;
                     if (v16 != NULL) {
-                        if ((uint8_t)VCALL(v16, 1)(v16, a3)   == 0) {
+                        if (((uint8_t (*)(FD_ANYARGS))VCALL(v16, 1))(v16, a3)   == 0) {
                             v17 = 40;
                             v2 = (struct s_1452613d0_2 *)__clobbered_r8;
                             a4 = __clobbered_r9;
@@ -135,7 +135,7 @@ int8_t class_14641a930__vf0(struct class_14641a930 *self, void *a2, struct s_145
             } else {
                 v29 = (void *)v12->f0x20_64;
                 if (v29 != NULL) {
-                    if ((uint8_t)VCALL(v29, 1)(v29, a3)   == 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v29, 1))(v29, a3)   == 0) {
                         v30 = 24;
                         v2 = (struct s_1452613d0_2 *)__clobbered_r8;
                         a4 = __clobbered_r9;

@@ -4,10 +4,12 @@
 #include "unsorted/14050c330.h"
 #include "unsorted/140591110.h"
 
-void sub_1405910e0(struct s_140591110_0 *a1, uint64_t a2)
+void sub_1405910e0(struct s_140591110_0 *a1)
 {
+    uint64_t rdx;
+
     if (a1 != NULL) {
-        sub_140591110(a1, a2); return;
+        sub_140591110(a1, rdx); return;
     }
     return;
 }

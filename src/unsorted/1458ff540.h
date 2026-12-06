@@ -16,11 +16,12 @@ struct s_1458ff540_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1458ff540_0) == 568, "");
 
+struct class_1465a1960;
 struct s_1458ff540_0;
 struct s_1442bc0c0_42;
 
 uint64_t sub_1458ff540(struct s_1458ff540_0 *a1, struct s_1458ff540_1 *a2);
-void class_1466950a0__vf1(void);
+struct class_1465a1960 *class_1466950a0__vf1(void);
 void sub_1458ff600(uint64_t a1, uint64_t a2);
 uint64_t sub_1458ff640(uint64_t a1);
 uint64_t sub_1458ff650(uint64_t a1);

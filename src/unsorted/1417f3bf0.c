@@ -20,7 +20,7 @@
 #include "unsorted/145490100.h"
 #include "unsorted/145f3bb50.h"
 
-void sub_1417f3bf0(uint64_t a1, uint64_t a2, struct s_1417f3bf0_2 *a3, uint64_t a4)
+uint64_t sub_1417f3bf0(uint64_t a1, uint64_t a2, struct s_1417f3bf0_2 *a3, uint64_t a4)
 {
     struct s_1417f3c70_0 *v1;
     struct s_1417f3bf0_33 *v2;
@@ -34,8 +34,7 @@ void sub_1417f3bf0(uint64_t a1, uint64_t a2, struct s_1417f3bf0_2 *a3, uint64_t 
     local_10 = 0;
     sub_1417f3c70(v1, &local_10);
     if (*(uint8_t *)(*(uint64_u *)&local_28[8] + 184) != 0) {
-        sub_1417f3cb0(&local_10);
-        return;
+        return sub_1417f3cb0(&local_10);
     }
     v2 = (struct s_1417f3bf0_33 *)local_10;
     v3 = *(ptr_u *)&local_28[16];
@@ -45,8 +44,7 @@ void sub_1417f3bf0(uint64_t a1, uint64_t a2, struct s_1417f3bf0_2 *a3, uint64_t 
     }
     sub_140ea9f40(v3, v2);
     sub_1417f3cb0(local_28);
-    sub_1417f3cb0(&local_10);
-    return;
+    return sub_1417f3cb0(&local_10);
 }
 
 void sub_1417f3c70(struct s_1417f3c70_0 *a1, void *a2)
@@ -197,7 +195,7 @@ void sub_1417f3d80(struct s_1417f3d80_0 *a1)
                 *(ptr_u *)local_a0 = &local_90;
                 *(ptr_u *)&local_a0[8] = local_80;
             }
-            ((void (*)(FD_ANYARGS))sub_144d35bd0)((void *)a1 + 88, a1->f0x60_64, local_a0,   &v16);
+            sub_144d35bd0((void *)a1 + 88, a1->f0x60_64, local_a0,   &v16);
             *(uint32_u *)local_a4 = (v16 & 0xffffffffffffff00) | 1;
         continue_b22:
             v9 = v10;
@@ -234,7 +232,7 @@ void sub_1417f3d80(struct s_1417f3d80_0 *a1)
 void sub_1417f4090(struct s_1417f4090_0 *a1)
 {
     uint64_t v1, v3, v4, v6;
-    int64_t v2, v5;
+    int64_t v2, v5, v7;
 
     v1 = a1->f0x8_64;
     v2 = v1 - 1;
@@ -246,10 +244,11 @@ void sub_1417f4090(struct s_1417f4090_0 *a1)
             v6 = a1->f0x0_64;
             sub_140596110(v6 + v4, v6 + v3);
             v2 = v2 - 1;
-            if (v5 >= v2) break;
+            v7 = v5 + 1;
             v3 = v3 - 32;
             v4 = v4 + 32;
-            v5 = v5 + 1;
+            if (v5 >= v2) break;
+            v5 = v7;
         }
     }
     return;

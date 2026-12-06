@@ -50,7 +50,7 @@ int32_t sub_145917730(uint32_t a1, struct s_145917730_1 *a2)
 {
     uint64_t rax;
     uint32_t v1;
-    uint64_t v2;
+    uint64_t v2, v3, v4;
 
     if (a1 != 15) {
         v1 = (rax & 0xffffffffffffff00) | 1;
@@ -81,33 +81,39 @@ int32_t sub_145917730(uint32_t a1, struct s_145917730_1 *a2)
         case 10:
             return sub_142438420(a2);
         case 11:
-            return sub_142438480(0x4ed6b9f1);
+            v2 = 0x4ed6b9f1;
+            return sub_142438480(v2);
         case 12:
-            return sub_142438480(0x3f10d353);
+            v2 = 0x3f10d353;
+            return sub_142438480(v2);
         case 13:
-            return sub_142438480(0x24cdad97);
+            v2 = 0x24cdad97;
+            return sub_142438480(v2);
         case 14:
-            return sub_141c2ab60(0x5fe45924);
+            v3 = 0x5fe45924;
+            return sub_141c2ab60(v3);
         case 15:
             return v1;
         case 16:
-            return sub_141c2ab60(0xd1384be7);
+            v3 = 0xd1384be7;
+            return sub_141c2ab60(v3);
         case 17:
             return sub_1424384c0(a2);
         case 18:
-            v2 = sub_1424384c0(a2);
+            v4 = sub_1424384c0(a2);
             break;
         case 19:
-            v2 = sub_145917860(a2);
+            v4 = sub_145917860(a2);
             break;
         case 20:
             return sub_145917860(a2);
         default:
             __unreachable();
         }
-        return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 ^ 1);
+        return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 ^ 1);
     }
-    return sub_141c2ab60(0x98f1b832);
+    v3 = 0x98f1b832;
+    return sub_141c2ab60(v3);
 }
 
 int32_t sub_145917860(struct s_1402eb370_0 *a1)

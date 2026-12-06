@@ -12,7 +12,7 @@ void sub_145827180(struct class_146306630 *a1, void *a2)
     return;
 }
 
-void sub_145827190(struct class_146306630 *a1, void *a2)
+uint64_t sub_145827190(struct class_146306630 *a1, void *a2)
 {
-    ((struct class_146306630 *)(a1))->ctor(a2); return;
+    return ((struct class_146306630 *)(a1))->ctor(a2);
 }

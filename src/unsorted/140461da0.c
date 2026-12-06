@@ -16,6 +16,7 @@ void sub_140461da0(struct s_140461da0_0 *a1, uint128_t a2, uint128_t a3)
     uint128_t v3;
     float v4, v5, v6, v7, v8;
     struct s_140461da0_32 *v9;
+    uint32_t v10;
 
     v1 = (a1->f0x8_64 & 0xfffffffffffffff0) + 156;
     v2 = (struct s_144fe3410_0 *)sub_144ec2d10(*(uint32_u *)v1);
@@ -50,7 +51,7 @@ L_b5:
     sub_145415720(v2, a2);
     v9 = (struct s_140461da0_32 *)sub_144da0df0(*(uint32_u *)v1);
     if (v9 != NULL) {
-        v9->f0x14_32 = v9->f0x14_32 | 0x20;
+        v10 = atomic_or32((uint64_t)&v9->f0x14_32, 32);
     }
     a1->f0x10_8 = a1->f0x10_8 | 0x10;
     return;

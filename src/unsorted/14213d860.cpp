@@ -6,8 +6,8 @@
 
 void class_1466d2390::vf18()
 {
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 16)), ((uint64_t)(&g_14a943660)));
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 80)), ((uint64_t)(&g_14a943680)));
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 144)), ((uint64_t)(&g_14a9436a0)));
-    sub_145098bb0(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 208)), ((uint64_t)(&g_14a9436c0))); return;
+    sub_145098bb0((void *)this + 16, &g_14a943660);
+    sub_145098bb0((void *)this + 80, &g_14a943680);
+    sub_145098bb0((void *)this + 144, &g_14a9436a0);
+    sub_145098bb0((void *)this + 208, &g_14a9436c0); return;
 }

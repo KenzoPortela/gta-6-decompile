@@ -7,20 +7,19 @@
 #include "unsorted/141c2b9a0.h"
 #include "unsorted/141c2ba20.h"
 
-uint128_t sub_141c2b830(struct s_141c2b830_0 *a1, struct s_141c2b830_1 *a2, struct s_14062de50_0 *a3, uint128_t a4, uint8_t a5, uint64_t a6, uint64_t a7)
+void sub_141c2b830(struct s_141c2b830_0 *a1, struct s_141c2b830_1 *a2, struct s_14062de50_0 *a3, uint128_t a4, uint8_t a5, uint64_t a6, uint64_t a7)
 {
     uint64_t v1, v2, v5, v7, v9;
     uint8_t v3;
     uint128_t v4, v12;
     uint32_t v6, v10, v11;
     struct s_141c2b830_32 *v8;
-    float v13;
     uint8_t local_78[24];
 
     v1 = a7;
     v2 = a6;
     v3 = a5;
-    ((void * (*)(FD_ANYARGS))sub_14062de50)(a3,   &v4);
+    sub_14062de50(a3,   &v4);
     v5 = a2->f0x48_64;
     *(uint64_u *)&local_78[16] = a1->f0x88_64;
     *(uint128_t *)local_78 = *(uint128_u *)((void *)a1 + 120);
@@ -40,12 +39,11 @@ uint128_t sub_141c2b830(struct s_141c2b830_0 *a1, struct s_141c2b830_1 *a2, stru
     }
     sub_141c2ba20(a3, v9, local_78, a4, v5, v3, v2, v1);
     a2->f0x8_8 = (a2->f0x8_8 & 0xcb) | 0x20;
-    ((void * (*)(FD_ANYARGS))sub_14062de50)(a3,   &v12);
-    v13 = as_f32((uint32_t)v4) - as_f32((uint32_t)v12);
-    a2->f0x10_f32 = v13;
+    sub_14062de50(a3,   &v12);
+    a2->f0x10_f32 = as_f32((uint32_t)v4) - as_f32((uint32_t)v12);
     a2->f0x14_32 = 0;
     if ((a2->f0x9_8 & 2) == 0) {
-        return insert128(v4, as_u32(v13), 0, 32);
+        return;
     }
-    return sub_141c2b9a0(a3, 0);
+    sub_141c2b9a0(a3, 0); return;
 }

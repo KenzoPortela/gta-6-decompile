@@ -6,21 +6,23 @@
 #include "unsorted/1408b76c0.h"
 #include "unsorted/14503b300.h"
 
-int8_t sub_14503b220(struct s_14503b220_0 *a1)
+void sub_14503b220(struct s_14503b220_0 *a1)
 {
-    struct s_14503b220_32 *v1;
-    uint8_t v2;
+    void *v1;
+    struct s_14503b220_32 *v2;
 
-    while (a1->f0x128_64 != 0) {
-        v1 = (struct s_14503b220_32 *)sub_14503b290((void *)a1 + 288);
-        *(uint128_u *)v1->f0x48_64 = 0;
-        v1->f0x48_64 = 0;
-        sub_14503b300(v1);
+    if (a1->f0x128_64 != 0) {
+        v1 = (void *)a1 + 288;
+        do {
+            v2 = (struct s_14503b220_32 *)sub_14503b290(v1);
+            *(uint128_u *)v2->f0x48_64 = 0;
+            v2->f0x48_64 = 0;
+            sub_14503b300(v2);
+        } while (a1->f0x128_64 != 0);
     }
     a1->f0x130_32 = 0;
-    v2 = a1->f0x134_8;
-    a1->f0x134_8 = 0;
-    return v2;
+    (void)(atomic_xchg8((uint64_t)&a1->f0x134_8, 0));
+    return;
 }
 
 struct s_14503b290_16 *sub_14503b290(struct s_14503b290_0 *a1)

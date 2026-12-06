@@ -12,7 +12,7 @@ void sub_144c8ea00(struct s_144c8ea00_0 *a1, struct s_144c8ea00_1 *a2)
 
     if (a1->f0x0_8 == 1) {
         ((struct class_14670d520 *)((struct class_14670d520 *)local_28))->ctor(a1->f0x4_32, 0);
-        sub_144c8ea60(((struct s_1400016d0_33 *)(a2->f0x48_64)), a2->f0x154_8, ((struct s_140007210_32 *)(local_28)), a1->f0x8_32);
+        sub_144c8ea60(a2->f0x48_64, a2->f0x154_8, local_28, a1->f0x8_32);
     }
     return;
 }

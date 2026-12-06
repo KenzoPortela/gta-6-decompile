@@ -54,10 +54,10 @@ void sub_1418b4470(struct s_1418b4470_0 *a1, struct s_1418b4680_0 *a2);
 void sub_1418b44b0(struct s_1418b44b0_0 *a1, struct s_1418b4680_0 *a2);
 void sub_1418b4610(struct s_1418b4680_0 *a1, uint64_t a2);
 void sub_1418b4620(struct s_140d64da0_0 *a1, uint64_t a2);
-void sub_1418b4640(struct s_1418b4760_0 *a1, struct s_1418b4760_1 *a2, struct s_144efaf60_0 *a3);
-int32_t sub_1418b4680(struct s_1418b4680_0 *a1, uint64_t a2);
-void sub_1418b4760(struct s_1418b4760_0 *a1, struct s_1418b4760_1 *a2, void *a3, uint64_t a4);
-void sub_1418b4840(uint32_t a1, uint32_t a2);
+uint64_t sub_1418b4640(struct s_1418b4760_0 *a1, struct s_1418b4760_1 *a2, struct s_144efaf60_0 *a3);
+void sub_1418b4680(struct s_1418b4680_0 *a1, uint64_t a2);
+uint64_t sub_1418b4760(struct s_1418b4760_0 *a1, struct s_1418b4760_1 *a2, void *a3, uint64_t a4);
+uint64_t sub_1418b4840(uint32_t a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

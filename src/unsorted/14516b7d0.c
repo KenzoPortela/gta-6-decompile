@@ -30,8 +30,7 @@ void *sub_14516b7d0(void)
         if (v1->f0xcd_8 != 1) break;
         Sleep(1);
     }
-    v2 = v1->f0xcd_8;
-    v1->f0xcd_8 = v2 == 2 ? 3 : v2;
+    v2 = atomic_cas8((uint64_t)&v1->f0xcd_8, 2, 3);
     if (v2 == 2) {
         return (void *)v1;
     }

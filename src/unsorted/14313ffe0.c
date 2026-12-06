@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14313ffe0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/1400f0e10.h"
 #include "unsorted/1400f9e50.h"
 #include "unsorted/140abe2f0.h"
@@ -28,7 +28,7 @@ void sub_14313ffe0(void)
         v2 = *(ptr_u *)&g_1480028e8;
         if (v2 != NULL) {
             sub_145376d50(v2);
-            sub_144d9c130(v2);
+            sub_144d9c130(v2, 8);
         }
         *(uint64_u *)&g_1480028e8 = 0;
     }
@@ -38,7 +38,7 @@ void sub_14313ffe0(void)
         v4 = *(ptr_u *)&g_1480028d0;
         if (v4 != NULL) {
             sub_14194b0a0(v4);
-            sub_144d9c130(v4);
+            sub_144d9c130(v4, 16);
         }
         *(uint64_u *)&g_1480028d0 = 0;
     }
@@ -48,7 +48,7 @@ void sub_14313ffe0(void)
         v6 = *(ptr_u *)&g_1480028c8;
         if (v6 != NULL) {
             sub_142bcd830(v6);
-            sub_144d9c130(v6);
+            sub_144d9c130(v6, 24);
         }
         *(uint64_u *)&g_1480028c8 = 0;
     }

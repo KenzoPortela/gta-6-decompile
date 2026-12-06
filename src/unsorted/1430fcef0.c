@@ -8,10 +8,11 @@
 
 void sub_1430fcef0(struct s_140470b80_0 *a1)
 {
-    float v1;
+    float v1, v2;
 
     v1 = as_f32((uint32_t)sub_140513ea0()) + 25.0f;
+    v2 = v1 * v1;
     sub_141214b40(a1);
-    sub_140470b80(a1, 0, *(uint32_u *)&g_14a951c98, *(uint32_u *)&g_14a951c9c, v1 * v1, 1);
+    sub_140470b80(a1, 0, *(uint32_u *)&g_14a951c98, *(uint32_u *)&g_14a951c9c, v2, 1);
     return;
 }

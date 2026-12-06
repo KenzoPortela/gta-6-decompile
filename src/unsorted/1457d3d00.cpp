@@ -3,14 +3,15 @@
 #include "unsorted/1457d3d00.h"
 #include "unsorted/14080bae0.h"
 
-void class_14639f400::vf5()
+uint64_t class_14639f400::vf5()
 {
-    void *v1;
+    uint64_t v1;
+    void *v2;
 
-    this->vt->vf8(this);
-    v1 = (void *)this->f0x18_64;
-    if (v1 == NULL) {
-        return;
+    v1 = this->vt->vf8(this);
+    v2 = (void *)this->f0x18_64;
+    if (v2 == NULL) {
+        return v1;
     }
-    VCALL(v1, 3)(v1); return;
+    return VCALL(v2, 3)(v2);
 }

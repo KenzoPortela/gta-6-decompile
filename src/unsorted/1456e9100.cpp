@@ -4,14 +4,13 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1400637d0.h"
 #include "unsorted/140439a60.h"
-#include "unsorted/1408d06b0.h"
 #include "unsorted/140a516f0.h"
 #include "unsorted/140a52430.h"
 #include "unsorted/14130ca10.h"
 #include "unsorted/144678480.h"
 #include "unsorted/1456e9360.h"
 
-struct s_1408d5e80_76 *class_146660100::vf4()
+struct s_140a516f0_0 *class_146660100::vf4()
 {
     struct s_1456e9100_16 *v1;
     uint32_t v2, v4, v5, v7;
@@ -22,12 +21,12 @@ struct s_1408d5e80_76 *class_146660100::vf4()
     v1 = (struct s_1456e9100_16 *)sub_14130ca10();
     if (v1 == NULL) {
     } else {
-        ((struct class_146660100 *)((struct class_146660100 *)v1))->ctor(((struct s_1400028d0_0 *)(((char *)((void *)this)) + 320)));
+        ((struct class_146660100 *)((struct class_146660100 *)v1))->ctor((void *)this + 320);
     }
     if (this->f0x5c0_64 != 0) {
         v2 = this->f0x51c_32;
         if (v2 != 0x1ffff) {
-            v3 = ((struct s_1408d5e80_76 *)(*(ptr_u *)&g_14ab7f648));
+            v3 = *(ptr_u *)&g_14ab7f648;
             v4 = v2 & 0x1ffff;
             v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
             if ((v2 ^ v5) > 0x1ffff) {
@@ -43,7 +42,7 @@ struct s_1408d5e80_76 *class_146660100::vf4()
         } else {
             v6 = 0;
         }
-        sub_140a516f0(v1, ((struct s_140a516f0_1 *)(((char *)((void *)this)) + 1472)), ((struct s_1400028d0_0 *)(((char *)((void *)this)) + 320)), (this->f0xa86_8 & 0x40) >> 6, v6);
+        sub_140a516f0(v1, (void *)this + 1472, (void *)this + 320, (this->f0xa86_8 & 0x40) >> 6, v6);
         v8 = (v1->f0xa86_8 & 0x7f) | (this->f0xa86_8 & 0x80);
         v1->f0xa86_8 = v8;
         v9 = v8;
@@ -74,7 +73,7 @@ struct s_1408d5e80_76 *class_146660100::vf4()
     v1->f0x424_64 = this->f0x424_64;
     v1->f0x420_32 = v1->f0x420_32 | this->f0x420_32;
     v1->f0x900_64 = this->f0x900_64;
-    *(uint128_t *)(((char *)((void *)v1)) + 2240) = *(uint128_t *)(((char *)((void *)this)) + 2240);
+    *(uint128_t *)((void *)v1 + 2240) = *(uint128_t *)((void *)this + 2240);
     if (this->f0x3c4_8 == 1) {
         sub_144678480(v1, this->f0x3c0_32 + this->f0x3bc_32 - *(uint32_u *)&g_14abbef40);
     }

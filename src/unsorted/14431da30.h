@@ -16,7 +16,6 @@ extern "C" {
 #define s_14431ec90_36 s_142714120_34
 #define s_14431f1c0_0 s_14002cd70_41
 #define s_14431f200_32 s_140007210_32
-#define s_1401ef860_0 s_1401ea720_1
 #define s_140a319b0_0 s_1400016d0_33
 
 #define FD_SLOTS_class_1465c5790 FD_SLOTS_class_14647da00 \
@@ -118,7 +117,7 @@ struct class_1465c5790;
 struct class_1465c5820;
 struct class_1465d34e0;
 struct class_1465d3530;
-struct s_1401ea720_1;
+struct s_1401ef860_0;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_140003fc0_0;
@@ -157,7 +156,7 @@ void *sub_14431f1c0(struct s_14431f1c0_0 *a1);
 void sub_14431f200(struct s_1401ef860_0 *a1, uint32_t a2, void *a3);
 int32_t sub_14431f7b0(struct s_14431f7b0_0 *a1);
 int8_t class_1465c5790__vf0(uint64_t a1, uint32_t a2);
-void sub_14431faf0(void);
+struct class_1465d34e0 *sub_14431faf0(void);
 
 #ifdef __cplusplus
 }

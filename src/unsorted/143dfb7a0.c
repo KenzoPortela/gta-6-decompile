@@ -39,11 +39,11 @@ int32_t sub_143dfb7a0(void *a1)
     return v2;
 }
 
-void sub_143dfb880(struct s_143dfb880_0 *a1)
+int32_t sub_143dfb880(struct s_143dfb880_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_143dfb7a0(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = (uint32_t)v1;
-    return;
+    return v1;
 }

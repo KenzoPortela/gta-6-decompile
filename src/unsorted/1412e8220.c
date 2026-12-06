@@ -23,6 +23,7 @@ void sub_1412e8220(struct s_1412e8220_0 *a1)
 void sub_1412e8250(struct s_1412e8250_0 *a1)
 {
     uint64_t v1, v2;
+    uint8_t v3;
 
     if (a1->f0x158_32 != 0) {
         v1 = a1->f0x8_64;
@@ -30,7 +31,7 @@ void sub_1412e8250(struct s_1412e8250_0 *a1)
         if (sub_144f81f90(a1->f0x128_32) != 0) {
             if ((uint8_t)sub_14121c760(a1->f0x8_64) != 0) {
                 v2 = sub_144f20050(*(uint32_u *)((v1 & 0xfffffffffffffff0) + 156)) + 4248;
-                *(uint8_t *)v2 = *(uint8_t *)v2 | 2;
+                v3 = atomic_or8(v2, 2);
             }
         }
     }

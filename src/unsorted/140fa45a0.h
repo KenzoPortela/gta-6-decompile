@@ -118,7 +118,6 @@ struct s_140fa5050_1;
 
 extern uint64_t g_14908f858;
 
-int32_t class_146514a70__vf1(struct class_146514a70 *self, struct s_140fa4800_1 *a2);
 void sub_140fa51f0(struct class_1463e2020 *a1, void *a2);
 
 #ifdef __cplusplus

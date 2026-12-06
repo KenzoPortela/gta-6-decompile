@@ -10,7 +10,7 @@ struct s_14554dbb0_0 *sub_14554dbb0(struct s_14554dbb0_0 *a1, struct s_14554dbb0
     uint16_t v1, v2, v6, v7;
     uint32_t v3;
     uint8_t v4;
-    uint64_t v5, v8, v10;
+    uint64_t v5, v8, v10, v11;
     void *v9;
 
     if ((void *)a1 == a2) {
@@ -53,11 +53,12 @@ struct s_14554dbb0_0 *sub_14554dbb0(struct s_14554dbb0_0 *a1, struct s_14554dbb0
     }
     if (v7 != 0) {
         v9 = (void *)a2->f0x0_64;
-        v10 = 0;
+        v10 = (uint32_t)v7 << 2;
+        v11 = 0;
         do {
-            *(uint32_u *)(v8 + v10) = *(uint32_u *)(v9 + v10);
-            v10 = v10 + 4;
-        } while ((uint32_t)v7 << 2 != v10);
+            *(uint32_u *)(v8 + v11) = *(uint32_u *)(v9 + v11);
+            v11 = v11 + 4;
+        } while (v10 != v11);
     }
     return a1;
 }

@@ -36,9 +36,9 @@ int8_t class_1464fb150::vf4(struct s_14004dc20_0 *a2)
     }
     v4 = sub_144f3aef0(v2);
     if (v4 != 0) {
-        v5 = sub_1450e52e0(((void *)(v4 + 16)), 125);
+        v5 = sub_1450e52e0(v4 + 16, 125);
         if ((uint32_t)v5 != 0) {
-            v6 = sub_144dc06c0((uint32_t)v5);
+            v6 = sub_144dc06c0((uint32_t)v5, 125);
             v7 = 1;
             return ((uint32_t)v6 >= this->f0x14_32) & v7;
         }

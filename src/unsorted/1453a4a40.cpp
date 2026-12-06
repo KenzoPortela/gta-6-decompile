@@ -19,8 +19,8 @@ int32_t class_146632400::vf14(struct s_14034c5a0_0 *a2, void *a3, uint32_t a4)
             }
             v3 = *(uint64_u *)(this->f0x338_64 + ((uint64_t)(v1 >> 4) << 3)) + (uint64_t)(v1 & 0xf) * 20;
             if (a2->f0x0_32 == *(uint16_u *)(v3 + 18)) {
-                v4 = ((char *)(a3)) + (uint64_t)v2 * 20;
-                *(uint32_u *)(((char *)(v4)) + 16) = *(uint32_u *)(v3 + 16);
+                v4 = a3 + (uint64_t)v2 * 20;
+                *(uint32_u *)(v4 + 16) = *(uint32_u *)(v3 + 16);
                 *(uint128_u *)v4 = *(uint128_u *)v3;
                 v1 = a2->f0x14_32;
                 v2 = v2 + 1;

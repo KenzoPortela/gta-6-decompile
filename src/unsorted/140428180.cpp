@@ -58,17 +58,15 @@ int8_t class_146300bf0::vf16()
     return v1;
 }
 
-int8_t sub_140428230(void)
+void sub_140428230(void)
 {
     uint32_t v1;
-    uint8_t v2;
 
     if ((uint8_t)sub_140428270() == 0) {
         v1 = *(uint32_u *)&g_14ab46610;
         *(uint32_u *)&g_14ab46610 = 1 - v1;
         *(uint32_u *)&g_14ab46614 = v1;
     }
-    v2 = *(uint8_t *)&g_14ab467fd;
-    *(uint8_t *)&g_14ab467fe = v2;
-    return v2;
+    *(uint8_t *)&g_14ab467fe = *(uint8_t *)&g_14ab467fd;
+    return;
 }

@@ -29,10 +29,10 @@ extern "C" {
 #define s_140a06bb0_33 s_1400b87a0_0
 #define s_140a06bf0_32 s_140007340_32
 #define s_140a06c30_32 s_1400095a0_32
-#define s_140a06c30_33 s_14055f9e0_32
+#define s_140a06c30_33 s_14055f9e0_16
 #define s_140a06cd0_32 s_14002e3c0_35
 #define s_140a06d00_32 s_1400095a0_32
-#define s_140a06d00_33 s_14055f9e0_32
+#define s_140a06d00_33 s_14055f9e0_16
 #define s_140a06da0_32 s_14002e3c0_35
 #define s_140830a10_0 s_1400016d0_33
 
@@ -144,7 +144,7 @@ void sub_140a06c30(uint64_t a1, uint8_t a2, void *a3);
 int32_t sub_140a06cd0(uint64_t a1, uint8_t a2);
 uint64_t sub_140a06d00(uint64_t a1, uint8_t a2, void *a3);
 int32_t sub_140a06da0(uint64_t a1, uint8_t a2);
-uint128_t sub_140a06de0(void *a1, void *a2, void *a3, void *a4);
+void sub_140a06de0(void *a1, void *a2, void *a3, void *a4);
 float sub_140a06e50(void *a1, uint32_t a2, float a3, float a4, uint8_t a5);
 
 #ifdef __cplusplus

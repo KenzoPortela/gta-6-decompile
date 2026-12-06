@@ -25,7 +25,7 @@ uint64_t class_1465fcc90::vf7(struct s_1405e0540_0 *a2)
         if (v3 == 0) {
             v2 = 0;
         } else {
-            sub_1405e0540(a2, ((struct s_1401811e0_34 *)(this->f0x10_64)), v3);
+            sub_1405e0540(a2, this->f0x10_64, v3);
             *(uint64_u *)local_40 = v3;
             v2 = 1;
         }
@@ -34,7 +34,7 @@ uint64_t class_1465fcc90::vf7(struct s_1405e0540_0 *a2)
     if (v4 != NULL) {
         v5 = VCALL(v4, 7)(v4);
         if (v5 != 0) {
-            sub_1405e0540(a2, ((struct s_1401811e0_34 *)(this->f0x18_64)), v5);
+            sub_1405e0540(a2, this->f0x18_64, v5);
             *(uint64_u *)(local_68 + ((uint64_t)(uint32_t)v2 << 3) + 40) = v5;
             v2 = (uint32_t)v2 + 1;
         }
@@ -43,12 +43,12 @@ uint64_t class_1465fcc90::vf7(struct s_1405e0540_0 *a2)
     if (v6 != NULL) {
         v7 = VCALL(v6, 7)(v6);
         if (v7 != 0) {
-            sub_1405e0540(a2, ((struct s_1401811e0_34 *)(this->f0x20_64)), v7);
+            sub_1405e0540(a2, this->f0x20_64, v7);
             v8 = v2 + 1;
             *(uint32_u *)&local_40[24] = v8;
             *(uint64_u *)(local_68 + ((uint64_t)(uint32_t)v2 << 3) + 40) = v7;
             if (v8 == 3) {
-                v9 = sub_144db9180(((struct s_140008d40_0 *)(local_40)), 24, sub_1453224c0(this));
+                v9 = sub_144db9180(local_40, 24, sub_1453224c0(this));
                 return v9;
             }
         }

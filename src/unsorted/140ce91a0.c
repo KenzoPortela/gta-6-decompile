@@ -9,35 +9,37 @@ void sub_140ce91a0(void)
 {
     void *v1;
     uint32_t v2;
-    float v3, v4, v5, v6, v7, v8, v9;
+    float v3, v4, v5, v6, v7, v8, v10;
+    bool v9;
 
     v1 = *(ptr_u *)&g_14ab45eb8;
     sub_140ce92f0(*(uint64_u *)(v1 + (uint64_t)*(uint32_u *)&g_14ab46190 * 56 + 40) + 160, *(uint64_u *)(v1 + (uint64_t)*(uint32_u *)&g_14ab46194 * 56 + 40) + 160, *(uint32_u *)&g_14ab46198);
     v2 = *(uint32_u *)&g_14ab461b0;
-    if (__builtin_expect(!!(v2 != -1), 0)) {
+    if (v2 != -1) {
         sub_140ce92f0(&g_14ab46360, *(uint64_u *)(*(uint64_u *)&g_14ab45eb8 + (uint64_t)v2 * 56 + 40) + 160, *(uint32_u *)&g_14ab461bc);
     }
     v3 = *(float_u *)&g_14ab46420;
-    if (__builtin_expect(!!(v3 > 0.0f), 0)) {
+    if (v3 > 0.0f) {
         sub_140ce92f0(&g_14ab46360, &g_14ab46424, v3);
     }
     v4 = *(float_u *)&g_14ab46498;
-    if (__builtin_expect(!!(v4 > 0.0f), 0)) {
+    if (v4 > 0.0f) {
         v5 = *(float_u *)&g_14ab4649c - (float)(int64_t)(uint64_t)*(uint32_u *)&g_14abbef50;
         v6 = v5 / v4;
         *(float_u *)&g_14ab4649c = v5;
         v7 = *(float_u *)&g_14ab464a0;
         v8 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(v6 < 0.0f), u128(0x3f8000003f800000, 0x3f8000003f800000), insert128(0x3f800000, as_u32(1.0f - f32_min_x86(1.0f, v6)), 0, 32)));
-        v9 = 1.0f - v7;
-        *(float_u *)&g_14ab46420 = f32_fma(v8, v7 - v9, v9);
-        if (v8 == 1.0f) {
+        v9 = f32_unordered(v8, 1.0f);
+        v10 = 1.0f - v7;
+        *(float_u *)&g_14ab46420 = f32_fma(v8, v7 - v10, v10);
+        if (!f32_lessgreater(v8, 1.0f) && !v9) {
             *(uint32_u *)&g_14ab46498 = 0;
         }
     }
     return;
 }
 
-float sub_140ce92f0(struct s_140ce92f0_0 *a1, struct s_140ce92f0_1 *a2, float a3)
+void sub_140ce92f0(struct s_140ce92f0_0 *a1, struct s_140ce92f0_1 *a2, float a3)
 {
     v256_t v1, v2, v3, v4, v5;
     uint128_t v6;
@@ -55,5 +57,5 @@ float sub_140ce92f0(struct s_140ce92f0_0 *a1, struct s_140ce92f0_1 *a2, float a3
     *(uint128_u *)&g_14ab463c0 = v_fmuladd32x4(v_fsub32x4(*(uint128_u *)((void *)a2 + 96), v6), trunc128_256(v3), v6);
     v7 = a1->f0x70_f32;
     *(float_u *)&g_14ab463d0 = f32_fma(a3, a2->f0x70_f32 - v7, v7);
-    return v7;
+    return;
 }

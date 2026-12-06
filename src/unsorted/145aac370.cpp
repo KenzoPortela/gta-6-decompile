@@ -3,41 +3,41 @@
 #include "unsorted/145aac370.h"
 #include "unsorted/14002dec0.h"
 #include "unsorted/1400535c0.h"
-#include "unsorted/1400856c0.h"
 #include "unsorted/141d1f420.h"
 #include "unsorted/14360f8a0.h"
 #include "unsorted/144f96a30.h"
 
-void class_1464777e0::vf1(struct s_14002dec0_36 *a2)
+uint64_t class_1464777e0::vf1(struct s_14002dec0_36 *a2)
 {
     struct s_145aac370_32 *v1;
-    struct s_145aac370_33 *v2;
-    uint32_t v3;
-    void *v4;
-    uint64_t v5;
+    uint32_t v2;
+    void *v3;
+    uint64_t v4, v5;
     struct s_145aac370_34 *v6;
 
     v1 = (struct s_145aac370_32 *)sub_144f96a30(a2->f0x80_64);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    v2 = (struct s_145aac370_33 *)v1->f0x18_64;
-    if (v2 == NULL) {
-        return;
+    v1 = (struct s_145aac370_32 *)v1->f0x18_64;
+    if (v1 == NULL) {
+        return (uint64_t)v1;
     }
-    v3 = v2->f0x2c_32;
-    if (v3 == 0) {
-        return;
+    v2 = *(uint32_u *)((void *)v1 + 44);
+    if (v2 == 0) {
+        return (uint64_t)v1;
     }
-    v4 = (void *)v2->f0x30_64;
+    v3 = *(ptr_u *)((void *)v1 + 48);
+    v4 = (uint64_t)v2 << 3;
     v5 = 0;
     for (;;) {
-        v6 = ((struct s_1400535c0_34 *)(*(ptr_u *)(((char *)(v4)) + v5)));
-        if ((uint8_t)VCALL(v6, 0)(v6, 0x974d2537)   != 0) break;
+        v6 = *(ptr_u *)(v3 + v5);
+        v1 = (struct s_145aac370_32 *)VCALL(v6, 0)(v6, 0x974d2537);
+        if ((uint8_t)(uint64_t)v1 != 0) break;
         v5 = v5 + 8;
-        if ((uint64_t)v3 << 3 == v5) {
-            return;
+        if (v4 == v5) {
+            return (uint64_t)v1;
         }
     }
-    sub_141d1f420(((struct s_14360f8e0_0 *)(v6)), this->f0x10_32, f32_to_i64_trunc(this->f0x14_f32 * 1000.0f)); return;
+    return sub_141d1f420(v6, this->f0x10_32, f32_to_i64_trunc(this->f0x14_f32 * 1000.0f));
 }

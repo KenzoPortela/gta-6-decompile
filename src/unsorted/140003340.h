@@ -118,7 +118,7 @@ struct s_140003340_0;
 struct s_140003340_1;
 struct s_1400028d0_0;
 
-void sub_140003340(struct s_140003340_0 *a1, struct s_140003340_1 *a2, struct s_141159b80_0 *a3);
+uint64_t sub_140003340(struct s_140003340_0 *a1, struct s_140003340_1 *a2, struct s_141159b80_0 *a3);
 
 #ifdef __cplusplus
 }

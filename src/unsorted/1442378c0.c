@@ -28,7 +28,7 @@ void sub_1442378c0(struct class_1465be1f0 *a1)
 
     a1->f0xc0_64 = 0x3f8000003f800000;
     a1->f0xd0_32 = 0;
-    sub_14037fea0(sub_1405cb220(a1->f0x58_64 + 408) + 624, &local_58);
+    sub_14037fea0(sub_1405cb220(a1->f0x58_64 + 408) + 624);
     *(uint128_t *)&a1->f0xc0_32 = local_58;
     v1 = a1->f0xc0_f32;
     if (v1 > 1e-6f) {

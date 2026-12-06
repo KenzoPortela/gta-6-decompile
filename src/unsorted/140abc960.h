@@ -48,7 +48,6 @@ struct s_140abcc60_0;
 struct s_140abcc60_0;
 struct s_140abcc60_0;
 
-extern uint8_t g_1475a4270[];
 extern uint8_t g_1475a4310[];
 extern uint8_t g_1475a431c;
 extern uint32_t g_1475a4390;
@@ -60,7 +59,7 @@ extern uint32_t g_147890b4c;
 extern uint8_t g_147890b50[];
 
 int8_t sub_140abc960(void);
-uint64_t sub_140abc970(void);
+void sub_140abc970(void);
 void sub_140abca00(void);
 int32_t sub_140abca90(void);
 void sub_140abcaa0(void);

@@ -7,7 +7,7 @@ extern "C" {
 
 
 uint128_t sub_14154f4c0(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4);
-uint64_t sub_14154f510(uint128_t a1, uint128_t a2, uint128_t a3, float a4);
+void sub_14154f510(uint128_t a1, uint128_t a2, uint128_t a3, float a4);
 
 #ifdef __cplusplus
 }

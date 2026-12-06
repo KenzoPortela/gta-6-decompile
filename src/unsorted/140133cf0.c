@@ -17,6 +17,7 @@ int8_t sub_140133cf0(struct s_140133cf0_0 *a1, float a2, uint8_t a3, void *a4)
         v23, v24, v25, v26, v27, v28, v29, v30, v31, v32;
     float v8, v33, v34;
     struct s_1401e4c00_0 *v9;
+    bool v35;
     uint8_t local_f8[16];
     uint128_t local_e8;
     uint128_t local_d8;
@@ -83,6 +84,7 @@ int8_t sub_140133cf0(struct s_140133cf0_0 *a1, float a2, uint8_t a3, void *a4)
     v32 = v_fadd32x4(v_shuffle32x4(v31, v31, 0, 2, 4, 6), v_shuffle32x4(v31, v31, 1, 3, 5, 7));
     v33 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v30, v30, 0, 2, 4, 6), v_shuffle32x4(v30, v30, 1, 3, 5, 7)));
     v34 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v32, v32, 0, 2, 4, 6), v_shuffle32x4(v32, v32, 1, 3, 5, 7)));
+    v35 = v33 > v34;
     if (v33 > v34) {
         *(ptr_u *)local_98 = local_b8;
         *(ptr_u *)&local_98[8] = (void *)sub_142e16150;
@@ -93,5 +95,5 @@ int8_t sub_140133cf0(struct s_140133cf0_0 *a1, float a2, uint8_t a3, void *a4)
         sub_1402e5b80(4, local_98);
         *(uint128_t *)a4 = v28;
     }
-    return v33 > v34;
+    return v35;
 }

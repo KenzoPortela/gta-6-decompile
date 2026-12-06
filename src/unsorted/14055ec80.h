@@ -29,7 +29,7 @@ struct s_140062d40_0;
 
 extern const uint8_t g_146678120[];
 
-void sub_14055ec80(uint64_t a1, struct s_14055ec90_0 *a2);
+uint64_t sub_14055ec80(uint64_t a1, struct s_14055ec90_0 *a2);
 struct class_146678120 *sub_14055ec90(struct s_14055ec90_0 *a1);
 uint64_t sub_14055ece0(struct s_144edefa0_0 *a1);
 

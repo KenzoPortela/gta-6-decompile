@@ -10,16 +10,18 @@
 void class_1467143c0::vf40(uint64_t a2, uint32_t a3)
 {
     if (a3 == 0) {
-        sub_144c47d40(((struct s_144c31770_35 *)(this->f0x8_64))); return;
+        sub_144c47d40(this->f0x8_64); return;
     }
     return;
 }
 
-void class_1467143c0::vf44()
+uint64_t class_1467143c0::vf44()
 {
-    sub_140c92be0(((struct class_146707380 *)(this)), 0);
+    uint64_t v1;
+
+    v1 = sub_140c92be0(this, 0);
     this->f0x80_8 = this->f0x80_8 | 8;
-    return;
+    return v1;
 }
 
 void sub_144c47d40(struct s_144c47d40_0 *a1)

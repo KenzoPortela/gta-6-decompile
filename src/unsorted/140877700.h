@@ -99,8 +99,8 @@ struct s_1407800a0_0;
 
 void sub_140877700(uint64_t a1, uint64_t a2, uint64_t a3);
 int8_t sub_1408778d0(struct s_1408778d0_0 *a1, struct s_1408778d0_1 *a2);
-uint128_t sub_140877970(void *a1, struct s_140877970_1 *a2);
-uint64_t sub_140877f60(struct s_140877f60_0 *a1, struct s_1453c1f60_0 *a2, struct s_140877f60_2 *a3);
+void sub_140877970(void *a1, struct s_140877970_1 *a2);
+void sub_140877f60(struct s_140877f60_0 *a1, struct s_1453c1f60_0 *a2, struct s_140877f60_2 *a3);
 
 #ifdef __cplusplus
 }

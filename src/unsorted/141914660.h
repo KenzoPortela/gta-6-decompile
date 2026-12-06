@@ -20,8 +20,8 @@ extern uint8_t g_1498c16d5;
 extern uint64_t g_1498c16d8;
 extern uint8_t g_1498c16e1;
 
-int8_t sub_141914660(uint64_t a1, uint64_t a2, uint128_t a3);
-uint64_t sub_141914670(uint64_t a1, uint64_t a2, uint128_t a3);
+int8_t sub_141914660(uint64_t a1, uint8_t a2, uint128_t a3);
+void sub_141914670(uint64_t a1, uint64_t a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

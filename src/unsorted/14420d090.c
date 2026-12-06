@@ -3,7 +3,7 @@
 #include "unsorted/14420d090.h"
 #include "unsorted/140080df0.h"
 
-void sub_14420d090(struct s_14420d090_0 *a1)
+uint64_t sub_14420d090(struct s_14420d090_0 *a1)
 {
     uint64_t v1, v2;
 
@@ -19,5 +19,5 @@ void sub_14420d090(struct s_14420d090_0 *a1)
     } else {
         a1->f0x938_64 = v2;
     }
-    return;
+    return v2;
 }

@@ -18,7 +18,7 @@
 #include "unsorted/145cf8090.h"
 #include "unsorted/145cf80f0.h"
 
-void sub_145b73780(void)
+int32_t sub_145b73780(void)
 {
     uint64_t v1, v2;
 
@@ -60,5 +60,5 @@ void sub_145b73780(void)
     *(ptr_u *)&g_147c26578 = (void *)&g_147c26560;
     *(ptr_u *)&g_147c26590 = (void *)&g_14634d290;
     ((struct class_14634d210 *)((struct class_14634d210 *)&g_149e41ed0))->ctor();
-    atexit(sub_142c8ccf0); return;
+    return atexit(sub_142c8ccf0);
 }

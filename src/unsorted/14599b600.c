@@ -125,7 +125,7 @@ int8_t sub_14599b800(struct s_14599b800_0 *a1, uint64_t a2)
     return v2;
 }
 
-void sub_14599b830(struct s_14599b830_0 *a1, uint64_t a2)
+int16_t sub_14599b830(struct s_14599b830_0 *a1, uint64_t a2)
 {
     uint16_t v1;
     uint64_t v2;
@@ -141,7 +141,7 @@ void sub_14599b830(struct s_14599b830_0 *a1, uint64_t a2)
     v3 = (void *)a1->f0xc8_64;
     a1->f0xd0_16 = v2 + 1;
     *(uint64_u *)(v3 + ((uint64_t)(uint16_t)v2 << 3)) = a2;
-    return;
+    return v2;
 }
 
 int8_t sub_14599b890(uint32_t a1, void *a2)

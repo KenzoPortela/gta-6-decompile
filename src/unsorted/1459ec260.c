@@ -3,9 +3,9 @@
 #include "unsorted/1459ec260.h"
 #include "unsorted/140003340.h"
 
-void sub_1459ec260(struct s_1459ec260_0 *a1)
+int32_t sub_1459ec260(struct s_1459ec260_0 *a1)
 {
-    sub_1459ec270((uint8_t)a1->f0x10_32); return;
+    return sub_1459ec270((uint8_t)a1->f0x10_32);
 }
 
 int32_t sub_1459ec270(uint8_t a1)

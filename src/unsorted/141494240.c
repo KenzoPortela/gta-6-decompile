@@ -26,7 +26,8 @@ int32_t sub_141494240(uint64_t a1)
         return 0;
     }
     v4 = 0;
-    while ((uint32_t)*(uint16_u *)((void *)v2 + (v4 << 2) + 850) << 16 != 0x20000) {
+    for (;;) {
+        if ((uint32_t)*(uint16_u *)((void *)v2 + (v4 << 2) + 850) << 16 == 0x20000) break;
         v4 = v4 + 1;
         if ((uint64_t)v3 == v4) {
             return 0;

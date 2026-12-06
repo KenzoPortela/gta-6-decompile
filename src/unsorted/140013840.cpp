@@ -11,7 +11,7 @@ struct class_14669d5a8 *class_14669d5a8::deleting_dtor(uint32_t a2)
 {
     void *v1;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     this->vt = ((struct class_14669d5a8_vtbl *)((void *)&g_14669d5a8));
     v1 = (void *)this->f0xf0_64;
@@ -25,11 +25,12 @@ struct class_14669d5a8 *class_14669d5a8::deleting_dtor(uint32_t a2)
     this->f0x60_64 = 2;
     v2 = this->f0x24_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 4;
+        v4 = 0;
         do {
-            sub_1414d36a0(((struct s_140034e90_1 *)(*(uint64_u *)(((char *)((void *)this)) + v3 + 40))));
-            v3 = v3 + 16;
-        } while ((uint64_t)v2 << 4 != v3);
+            sub_1414d36a0(((struct s_140034e90_1 *)(*(uint64_u *)(((char *)((void *)this)) + v4 + 40))));
+            v4 = v4 + 16;
+        } while (v3 != v4);
     }
     this->f0x20_64 = 2;
     this->vt = ((struct class_14669d5a8_vtbl *)((void *)&g_146209118));

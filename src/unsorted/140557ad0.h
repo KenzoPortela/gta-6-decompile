@@ -14,7 +14,7 @@ struct s_140557ae0_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140557ae0_32) == 3056, "");
 
-void class_1461a61a0__vf7(void);
+int8_t class_1461a61a0__vf7(void);
 int8_t sub_140557ae0(void);
 int8_t sub_140557b20(uint32_t a1);
 

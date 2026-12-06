@@ -88,8 +88,8 @@ void sub_140004550(struct s_140004550_0 *a1, struct s_140004550_1 *a2, void *a3,
         sub_1455af1e0(a3, &local_1b8);
     }
     sub_1455af1e0(a3, &g_1476500b0);
-    if ((uint8_t)sub_1455af270(a3) == 0) {
-        sub_144d9e610(a3);
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_1455af270)(a3, 176)   == 0) {
+        ((void (*)(FD_ANYARGS))sub_144d9e610)(a3, 176);
     }
     return;
 }

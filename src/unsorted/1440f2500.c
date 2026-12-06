@@ -4,13 +4,13 @@
 #include "unsorted/140438fa0.h"
 #include "unsorted/144eda820.h"
 
-void sub_1440f2500(struct s_1440f2500_0 *a1)
+uint64_t sub_1440f2500(struct s_1440f2500_0 *a1)
 {
     struct s_140439150_0 *v1;
 
     v1 = (struct s_140439150_0 *)sub_144eda820(*(uint32_u *)(a1->f0x0_64 + 156));
     if (v1 != NULL) {
-        sub_140439150(v1, 1, 8, a1->f0x8_32, 0);
+        v1 = (struct s_140439150_0 *)sub_140439150(v1, 1, 8, a1->f0x8_32, 0);
     }
-    return;
+    return (uint64_t)v1;
 }

@@ -19,7 +19,7 @@ extern uint64_t g_146a3a3c8;
 
 void sub_142e5e920(struct s_142e5e920_0 *a1);
 struct class_14659e650 *sub_142e5e9a0(void);
-void sub_142e5e9b0(void);
+void *sub_142e5e9b0(void);
 void sub_142e5e9e0(uint64_t a1, void *a2);
 void sub_142e5e9f0(uint64_t a1, struct s_142e5e920_0 *a2);
 void *sub_142e5ea00(void *a1);

@@ -6,11 +6,12 @@
 #include "unsorted/1406feaa0.h"
 #include "unsorted/141adc9b0.h"
 
-void sub_14041bb90(void)
+struct s_140704900_0 *sub_14041bb90(void)
 {
     struct s_140715f40_0 *v1;
     uint64_t v2, v4, v5;
     uint8_t v3;
+    struct s_140704900_0 *v6;
     uint8_t local_58[54];
     uint8_t local_22[34];
 
@@ -38,6 +39,7 @@ void sub_14041bb90(void)
     *(uint64_u *)&g_14aaf6bb8 = sub_141adcc20("vfx_proj_decal_hit_detection", 0);
     *(uint64_u *)&g_14aaf6bc0 = sub_141adcc20("vfx_proj_decal_trail", 0);
     *(uint64_u *)&g_14aaf6bc8 = sub_141adcc20("vfx_proj_decal_vbuffer", 0);
-    sub_140704900(sub_140643cd0());
-    return;
+    v6 = (struct s_140704900_0 *)sub_140643cd0();
+    sub_140704900(v6);
+    return v6;
 }

@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/145108fa0.h"
 #include "unsorted/140001000.h"
+#include "unsorted/1402297e0.h"
 #include "unsorted/140253860.h"
 #include "unsorted/140810f10.h"
 #include "unsorted/1448087f0.h"
@@ -32,15 +33,15 @@ void sub_145108fa0(void *a1)
         sub_1455db994();
         v2 = *(ptr_u *)v1;
     }
-    v3 = ((struct s_144db8d90_0 *)(*(ptr_u *)v2));
-    if ((uint8_t)sub_144db8d90(v3, ((uint64_t)(a1))) == 0) {
+    v3 = *(ptr_u *)v2;
+    if ((uint8_t)sub_144db8d90(v3, a1) == 0) {
         *(uint64_u *)a1 = 0;
         return;
     }
     v4 = *(uint64_u *)a1;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
-        v3 = ((struct s_144db8d90_0 *)(*(ptr_u *)*(uint64_u *)v1));
+        v3 = *(ptr_u *)*(uint64_u *)v1;
         v5 = *(uint64_u *)a1;
     } else {
         v5 = v4;
@@ -49,18 +50,18 @@ void sub_145108fa0(void *a1)
     *(ptr_u *)a1 = v6;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
-        v6 = ((struct class_14667f0c0 *)(*(ptr_u *)a1));
+        v6 = *(ptr_u *)a1;
     }
-    sub_1451090d0(v6, ((void *)(*(uint64_u *)v1))); return;
+    sub_1451090d0(v6, *(uint64_u *)v1); return;
 }
 
 void sub_1451090d0(struct class_14667f0c0 *a1, void *a2)
 {
     uint64_t v1;
 
-    v1 = *(uint64_u *)(((char *)(sub_145109140(a1->f0x8_32))) + 24);
+    v1 = *(uint64_u *)(sub_145109140(a1->f0x8_32) + 24);
     if (v1 == (uint64_t)sub_145109160) {
-        sub_145109160(a2, ((struct class_14667f140 *)(a1))); return;
+        sub_145109160(a2, a1); return;
     }
     if (v1 != (uint64_t)sub_1402541e0) {
         ((fn_t)v1)(a2, a1); return;
@@ -89,13 +90,13 @@ struct class_14667f140 *class_14667f140::ctor_3(void *a2)
     uint64_t v1, v2;
 
     ((struct class_14667f040 *)((struct class_14667f040 *)this))->ctor();
-    this->vt = ((struct class_14667f140_vtbl *)((void *)&g_14667f140));
-    sub_144da62a0(((void *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 16);
+    this->vt = (void *)&g_14667f140;
+    sub_144da62a0(*(uint64_u *)a2, (void *)this + 16);
     if (this->f0x18_16 != 0) {
         v1 = 0;
         v2 = 0;
         do {
-            sub_144e774d0(((void *)(this->f0x10_64 + v1)), ((void *)(*(uint64_u *)a2)));
+            sub_144e774d0(this->f0x10_64 + v1, *(uint64_u *)a2);
             v2 = v2 + 1;
             v1 = v1 + 32;
         } while (v2 < this->f0x18_16);

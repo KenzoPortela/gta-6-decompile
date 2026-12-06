@@ -50,7 +50,7 @@ struct class_14619ae50;
 
 extern const uint8_t g_14619ae50[];
 
-void sub_14224ade0(void);
+struct class_14619ae50 *sub_14224ade0(void);
 void sub_14224ae40(uint64_t a1, struct class_14619ae50 *a2);
 
 #ifdef __cplusplus

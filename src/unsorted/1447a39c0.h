@@ -70,12 +70,12 @@ struct s_1447a39c0_60 {
 _Static_assert(sizeof(struct s_1447a39c0_60) == 40, "");
 #define s_1447a39c0_35 class_1463e5de0
 
+struct class_146337070;
 struct s_1402529b0_3;
 struct s_1447a39c0_2;
 
 extern uint32_t g_14aaec110;
 
-void class_146337070__vf6(uint64_t a1, struct s_1447a39c0_1 *a2, struct s_1447a39c0_2 *a3);
 
 #ifdef __cplusplus
 }

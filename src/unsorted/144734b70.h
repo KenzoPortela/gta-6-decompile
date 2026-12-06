@@ -5,9 +5,9 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_144734b70_32 s_1400016d0_33
 #define s_144734b70_34 s_1400016d0_33
-#define s_144734b70_0 s_1401774e0_36
 #define s_144734b70_33 s_1402ee3f0_37
 
+#define s_144734b70_0 class_1463ca1c0
 
 struct class_14666eb90;
 

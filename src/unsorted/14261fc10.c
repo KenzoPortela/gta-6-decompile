@@ -3,7 +3,7 @@
 #include "unsorted/14261fc10.h"
 #include "unsorted/14179bd80.h"
 
-float sub_14261fc10(struct s_14261fc10_0 *a1)
+void sub_14261fc10(struct s_14261fc10_0 *a1)
 {
     uint32_t v1, v2;
 
@@ -19,5 +19,5 @@ float sub_14261fc10(struct s_14261fc10_0 *a1)
     }
     a1->f0xf4_32 = v1;
     a1->f0xf0_32 = v2;
-    return as_f32(v2);
+    return;
 }

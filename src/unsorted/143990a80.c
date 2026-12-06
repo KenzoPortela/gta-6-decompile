@@ -48,13 +48,13 @@ void sub_143990a80(struct s_143990a80_0 *a1, struct s_1431ad3c0_1 *a2, void *a3)
     } else {
         v4 = *(uint8_t *)a3;
         v5 = v4 & 1;
+        v3 = v5;
         *(uint8_t *)&local_98[113] = (v4 >> 1) & 1;
         a1->f0xeb0_8 = (a1->f0xeb0_8 & 0xfe) | v5;
         if ((*(uint8_t *)a3 & 4) != 0) {
             a1->f0x339_8 = a1->f0x339_8 | ((uint8_t)((uint32_t)1 << (*(uint8_t *)(a3 + 1) & 0x1f)) & 0xf);
         }
         v2 = ((uint64_t)a3 & 0xffffffffffffff00) | *(uint8_t *)(a3 + 1);
-        v3 = v5;
     }
     if ((uint8_t)sub_1431ad3c0(local_98, a2) != 0) {
         sub_140bb2ba0(a1, local_98, v2, 0);
@@ -66,15 +66,15 @@ void sub_143990a80(struct s_143990a80_0 *a1, struct s_1431ad3c0_1 *a2, void *a3)
             if ((uint8_t)v2 == 1) goto L_b18;
         }
         v7 = sub_1450bea70(0, (__clobbered_rdx & 0xffffffffffffff00) | 1);
-        sub_140d85c60(a1, __noarg, (uint32_t)v7, 0);
+        sub_140d85c60(a1, 1, (uint32_t)v7, 0);
         if ((uint8_t)v2 != 2) {
         L_b18:
             v8 = sub_1450bea70(0, (__clobbered_rdx & 0xffffffffffffff00) | 2);
-            sub_140d85c60(a1, __noarg, (uint32_t)v8, 0);
+            sub_140d85c60(a1, 2, (uint32_t)v8, 0);
             if ((uint8_t)v2 == 3) goto L_b20;
         }
         v9 = sub_1450bea70(0, (__clobbered_rdx & 0xffffffffffffff00) | 3);
-        sub_140d85c60(a1, __noarg, (uint32_t)v9, 0);
+        sub_140d85c60(a1, 3, (uint32_t)v9, 0);
     L_b20:
         a1->f0x338_8 = a1->f0x338_8 | 1;
     }
@@ -83,14 +83,12 @@ void sub_143990a80(struct s_143990a80_0 *a1, struct s_1431ad3c0_1 *a2, void *a3)
         return;
     }
     v11 = (struct s_143990a80_37 *)v10->f0x18_64;
-    v12 = v10->f0x10_32;
-    v10->f0x10_32 = v12 - 1;
+    v12 = atomic_add32((uint64_t)&v10->f0x10_32, 0xffffffff);
     if (v12 == 1) {
         VCALL(v10, 0)(v10, 1);
     }
     if (v11 != NULL) {
-        v13 = v11->f0x10_32;
-        v11->f0x10_32 = v13 - 1;
+        v13 = atomic_add32((uint64_t)&v11->f0x10_32, 0xffffffff);
         if (v13 == 1) {
             VCALL(v11, 0)(v11, 1);
         }

@@ -9,8 +9,8 @@ void sub_1457d8580(struct s_1457d8580_0 *a1)
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_1457d8580_33 *v4;
+    uint64_t v3, v4;
+    struct s_1457d8580_33 *v5;
 
     if (a1->f0x168_64 == 0) {
         return;
@@ -22,14 +22,15 @@ void sub_1457d8580(struct s_1457d8580_0 *a1)
         return;
     }
     v2 = (void *)a1->f0xa0_64;
-    v3 = 0;
+    v3 = (uint32_t)v1 << 3;
+    v4 = 0;
     for (;;) {
-        v4 = *(ptr_u *)(v2 + v3);
-        if (v4->f0xd0_32 == 1) {
-            sub_145d102c0(v4, 0);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5->f0xd0_32 == 1) {
+            sub_145d102c0(v5, 0);
         }
-        v3 = v3 + 8;
-        if ((uint32_t)v1 << 3 == v3) break;
+        v4 = v4 + 8;
+        if (v3 == v4) break;
     }
     *(uint32_u *)(a1->f0x168_64 + 24) = 0;
     return;

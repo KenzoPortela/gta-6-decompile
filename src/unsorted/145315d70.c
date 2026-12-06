@@ -65,9 +65,9 @@ void sub_145315d70(struct s_145315d70_0 *a1, void *a2, uint64_t a3)
             }
         }
         v4 = v4 + 1;
-        if (v4 >= a1->f0x1c_32) break;
         v2 = v2 + 8;
         v3 = v3 + 12;
+        if (v4 >= a1->f0x1c_32) break;
     }
     return;
 }

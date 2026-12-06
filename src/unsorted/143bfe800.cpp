@@ -20,7 +20,7 @@ void *class_146383b70::vf1(void *a2)
         v5 = 0.0f;
         v6 = 0;
         for (;;) {
-            v7 = v5 + *(float_u *)(((char *)(v3)) + v6 + 4);
+            v7 = v5 + *(float_u *)(v3 + v6 + 4);
             v6 = v6 + 8;
             if (v4 != v6) {
                 v5 = v7;
@@ -38,15 +38,15 @@ void *class_146383b70::vf1(void *a2)
         *(uint64_u *)&g_146df5b88 = v9;
         v10 = v7 * 3.051851e-5f * (float)(int32_t)((uint32_t)v9 & 0x7fff);
         for (;;) {
-            v11 = v10 - *(float_u *)(((char *)(v3)) + 4);
+            v11 = v10 - *(float_u *)(v3 + 4);
+            v10 = v11;
             if (0.0f >= v11) break;
             if (v4 == 8) {
                 v2 = 0;
                 *(uint32_u *)a2 = v2;
                 return a2;
             }
-            v10 = v11;
-            v3 = ((char *)(v3)) + 8;
+            v3 = v3 + 8;
             v4 = v4 - 8;
         }
         v2 = *(uint32_u *)v3;

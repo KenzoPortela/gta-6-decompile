@@ -128,7 +128,7 @@ _Static_assert(sizeof(struct class_1466826f0_vtbl) == 128, "");
     };
 struct class_146682670 { union { struct class_146682670_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146682670 
 #ifdef __cplusplus
-struct class_146682670 * ctor(); void ctor_2(); void ctor_3(); void vf2(struct s_1417b5360_1 *a2, void *a3, uint32_t a4, uint32_t a5, uint32_t a6);
+struct class_146682670 * ctor(); void ctor_2(); void ctor_3(); void vf10(); void vf10(uint64_t x1); void vf10(uint64_t x1, uint64_t x2); void vf2(struct s_1417b5360_1 *a2, void *a3, uint32_t a4, uint32_t a5, uint32_t a6);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146682670) == 205, "");
@@ -153,7 +153,7 @@ _Static_assert(sizeof(struct class_146682670) == 205, "");
     };
 struct class_1461de490 { union { struct class_1461de490_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1461de490 
 #ifdef __cplusplus
-int8_t vf14(void *a2); struct class_1461de490 * vf0(uint32_t a2); uint64_t vf13(); void vf11(uint32_t a2); void vf12(uint32_t a2, int32_t a3); void vf2(struct s_1417b5120_1 *a2, uint64_t a3, uint64_t a4, uint32_t a5, uint32_t a6); void vf4();
+int32_t vf12(uint32_t a2, int32_t a3); int8_t vf14(void *a2); struct class_1461de490 * vf0(uint32_t a2); uint64_t vf11(uint32_t a2); uint64_t vf13(); uint64_t vf4(); void vf2(struct s_1417b5120_1 *a2, uint64_t a3, uint64_t a4, uint32_t a5, uint32_t a6);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1461de490) == 386, "");
@@ -641,10 +641,10 @@ void sub_1407ab000(void);
 void sub_1407ab050(struct class_146682670 *a1);
 void class_1461de510__vf10(struct class_1461de510 *self);
 void sub_1407ab0b0(void);
-void class_1461de490__vf15(struct class_1461de490 *self);
+int32_t class_1461de490__vf15(struct class_1461de490 *self);
 void sub_1407ab1e0(struct s_1407ab1e0_0 *a1, uint64_t a2);
 int8_t sub_1407ab350(struct s_1407ab350_0 *a1, uint32_t a2);
-int8_t sub_1407ab380(void);
+void sub_1407ab380(void);
 uint64_t sub_1407ab4b0(void);
 uint128_t sub_1407ab640(struct s_1407ab640_0 *a1);
 uint32_t sub_1407ab660(uint64_t a1, uint64_t a2);

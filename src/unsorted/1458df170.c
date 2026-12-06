@@ -3,7 +3,7 @@
 #include "unsorted/1458df170.h"
 #include "unsorted/1458df180.h"
 
-void sub_1458df170(void)
+int32_t sub_1458df170(void)
 {
-    sub_1458df180(0xffffffff); return;
+    return sub_1458df180(0xffffffff);
 }

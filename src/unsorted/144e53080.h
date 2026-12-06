@@ -35,11 +35,11 @@ struct s_14006eb50_1;
 struct s_144e53170_0;
 struct s_144e53170_1;
 
-void sub_144e53080(struct s_144e53080_0 *a1);
+void *sub_144e53080(struct s_144e53080_0 *a1);
 uint64_t sub_144e530b0(uint32_t a1);
 void sub_144e530e0(struct s_144e530e0_0 *a1, uint32_t a2);
 void *sub_144e53110(uint32_t a1);
-void sub_144e53170(struct s_144e53170_0 *a1, struct s_144e53170_1 *a2);
+int32_t sub_144e53170(struct s_144e53170_0 *a1, struct s_144e53170_1 *a2);
 void sub_144e532a0(void *a1, void *a2);
 
 #ifdef __cplusplus

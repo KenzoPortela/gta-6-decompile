@@ -13,12 +13,12 @@ int32_t class_1466107f0::vf4(struct s_14004dc20_0 *a2)
     struct s_145e4c170_32 *v1;
     struct s_145e4c170_33 *v2;
     struct s_145e4c170_34 *v3;
-    uint32_t v4, v5, v6, v7, v8;
+    uint32_t v4, v5, v6, v7, v8, v9;
 
     if (sub_144e6ea00(a2, this->f0x10_32) == 0) {
         return 0;
     }
-    v1 = (struct s_145e4c170_32 *)sub_1404f17e0(((struct s_14002dec0_36 *)(a2)));
+    v1 = (struct s_145e4c170_32 *)sub_1404f17e0(a2);
     if (v1 == NULL) {
         return 0;
     }
@@ -31,20 +31,18 @@ int32_t class_1466107f0::vf4(struct s_14004dc20_0 *a2)
         v4 = v2->f0x40_32;
         return ((uint64_t)a2 & 0xffffffffffffff00) | ((v4 == 4) | ((v4 & 0xfffffffb) == 2));
     }
-    v3->f0x8_32 = v3->f0x8_32 + 1;
-    v5 = v2->f0x40_32;
-    v6 = ((uint64_t)a2 & 0xffffffffffffff00) | ((v5 == 4) | ((v5 & 0xfffffffb) == 2));
-    v7 = v3->f0x8_32;
-    v3->f0x8_32 = v7 - 1;
-    if (v7 != 1) {
-        return v6;
+    v5 = atomic_add32((uint64_t)&v3->f0x8_32, 1);
+    v6 = v2->f0x40_32;
+    v7 = ((uint64_t)a2 & 0xffffffffffffff00) | ((v6 == 4) | ((v6 & 0xfffffffb) == 2));
+    v8 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
+    if (v8 != 1) {
+        return v7;
     }
     VCALL(v3, 1)(v3);
-    v8 = v3->f0xc_32;
-    v3->f0xc_32 = v8 - 1;
-    if (v8 != 1) {
-        return v6;
+    v9 = atomic_add32((uint64_t)&v3->f0xc_32, 0xffffffff);
+    if (v9 != 1) {
+        return v7;
     }
     VCALL(v3, 2)(v3);
-    return v6;
+    return v7;
 }

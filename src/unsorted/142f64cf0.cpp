@@ -3,32 +3,36 @@
 #include "unsorted/142f64cf0.h"
 #include "unsorted/1405618f0.h"
 
-void class_1463a02f0::vf24()
+uint64_t class_1463a02f0::vf24()
 {
-    uint16_t v1, v6;
-    void *v2, *v7, *v9;
-    uint64_t v3, v4, v5, v8;
+    uint16_t v1, v7;
+    uint64_t v2, v4, v5, v6, v9, v10;
+    void *v3, *v8, *v11;
 
     v1 = this->f0x28_16;
-    if (v1 != 0) {
-        v2 = (void *)this->f0x20_64;
-        v3 = 0;
+    if (v1 == 0) {
+        v2 = v1;
+    } else {
+        v3 = (void *)this->f0x20_64;
+        v2 = (uint32_t)v1 << 3;
+        v4 = 0;
         do {
-            v4 = v3 + 8;
-            v5 = *(uint64_u *)(((char *)(v2)) + v3) + 32;
-            *(uint8_t *)v5 = *(uint8_t *)v5 & 0xfb;
-            v3 = v4;
-        } while ((uint32_t)v1 << 3 != v3);
+            v5 = v4 + 8;
+            v6 = *(uint64_u *)(v3 + v4) + 32;
+            *(uint8_t *)v6 = *(uint8_t *)v6 & 0xfb;
+            v4 = v5;
+        } while (v2 != v4);
     }
-    v6 = this->f0x18_16;
-    if (v6 != 0) {
-        v7 = (void *)this->f0x10_64;
-        v8 = 0;
+    v7 = this->f0x18_16;
+    if (v7 != 0) {
+        v8 = (void *)this->f0x10_64;
+        v9 = (uint32_t)v7 << 3;
+        v10 = 0;
         do {
-            v9 = *(ptr_u *)(((char *)(v7)) + v8);
-            VCALL(v9, 24)(v9);
-            v8 = v8 + 8;
-        } while ((uint32_t)v6 << 3 != v8);
+            v11 = *(ptr_u *)(v8 + v10);
+            v2 = VCALL(v11, 24)(v11);
+            v10 = v10 + 8;
+        } while (v9 != v10);
     }
-    return;
+    return v2;
 }

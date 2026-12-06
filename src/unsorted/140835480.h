@@ -64,7 +64,7 @@ extern uint8_t g_14759e84c[];
 
 void sub_140835480(struct s_140835480_0 *a1);
 void sub_1408354e0(struct s_1408354e0_0 *a1);
-int32_t sub_140835540(struct s_140835540_0 *a1);
+void sub_140835540(struct s_140835540_0 *a1);
 uint64_t sub_140835630(struct s_140835630_0 *a1);
 uint64_t sub_140835680(struct s_140835680_0 *a1);
 void sub_1408356d0(uint32_t a1);

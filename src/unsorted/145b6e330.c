@@ -4,9 +4,9 @@
 #include "unsorted/14046ac80.h"
 #include "unsorted/144d9a260.h"
 
-void sub_145b6e330(struct s_145b6e340_0 *a1)
+int8_t sub_145b6e330(struct s_145b6e340_0 *a1)
 {
-    sub_145b6e340(a1); return;
+    return sub_145b6e340(a1);
 }
 
 int8_t sub_145b6e340(struct s_145b6e340_0 *a1)
@@ -40,7 +40,7 @@ int8_t sub_145b6e340(struct s_145b6e340_0 *a1)
                     sub_144d9c130(v11);
                 }
             continue_b7:
-                sub_144d9c130(v9);
+                sub_144d9c130(v9, 32);
                 v6 = v6 - 1;
                 v9 = v10;
             } while (v9 != NULL);

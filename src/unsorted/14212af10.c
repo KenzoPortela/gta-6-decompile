@@ -5,7 +5,7 @@
 #include "unsorted/140086830.h"
 #include "unsorted/1401938d0.h"
 #include "unsorted/1404c2f00.h"
-#include "unsorted/140b97d60.h"
+#include "unsorted/140938400.h"
 #include "unsorted/140b980e0.h"
 #include "unsorted/140b98160.h"
 #include "unsorted/1415f5b40.h"
@@ -13,15 +13,15 @@
 #include "unsorted/144f62e80.h"
 #include "unsorted/14505b0d0.h"
 
-float sub_14212af10(struct class_146698980 *a1, struct class_146699460 *a2)
+void sub_14212af10(struct class_146698980 *a1, struct class_146699460 *a2)
 {
     float v1;
     uint8_t v2;
     struct s_14212af10_34 *v3;
-    uint32_t v4, v29;
+    uint32_t v4;
     uint128_t v5, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24;
     uint64_t v6, v28;
-    struct s_14212af10_35 *v25;
+    struct class_1465e2ef0 *v25;
     struct class_1463ce850 *v26;
     struct class_1463ce850 *v27;
     uint128_t local_168;
@@ -37,7 +37,7 @@ float sub_14212af10(struct class_146698980 *a1, struct class_146699460 *a2)
         a1->f0xcc_32 = 0;
     }
     if (a1->f0xac_f32 >= v1) {
-        return v1;
+        return;
     }
     v2 = *(uint8_t *)(sub_144f62e80(*(uint64_u *)(a2->f0x3b30_64 + 8)) + 141);
     *(ptr_u *)&local_e0[8] = a2;
@@ -76,7 +76,7 @@ float sub_14212af10(struct class_146698980 *a1, struct class_146699460 *a2)
     v22 = v_shuffle32x4(v21, local_168, 0, 1, 2, 7);
     v23 = v_fround_rtz32x4(v_fmul32x4(v22, v13));
     v24 = (uint32_t)v_truncsats32to16x4(v_ftosi_rtz32x4(v23));
-    v25 = (struct s_14212af10_35 *)sub_140b98160(a1, 7, 0);
+    v25 = (struct class_1465e2ef0 *)sub_140b98160(a1, 7, 0);
     local_148 = v_shuffle32x4(v_shuffle32x4(v22, v_fmuladd32x4(v_fneg32x4(v23), u128(0x4200000042000000, 0x4200000042000000), v22), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v24, v24, 0, 0, 0, 0), v22), 0, 1, 2, 7);
     local_158 = v17;
     sub_140b980e0(v25, &local_158, &local_148, 0.4f);
@@ -86,7 +86,6 @@ float sub_14212af10(struct class_146698980 *a1, struct class_146699460 *a2)
     v28 = v27->vt->vf39(v27, 1);
     v25->f0x58_64 = v25->f0x58_64 | v28;
     v25->f0x90_8 = v25->f0x90_8 | 5;
-    v29 = a1->f0x48_32;
-    a1->f0xac_32 = v29;
-    return as_f32(v29);
+    a1->f0xac_32 = a1->f0x48_32;
+    return;
 }

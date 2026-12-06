@@ -128,8 +128,8 @@ void sub_1406fdc30(struct s_1406fdc30_0 *a1, void *a2, void *a3, struct s_1406fd
     v19 = *(ptr_u *)&g_14765a670;
     v20 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
     v21 = v20->f0x8_8;
+    v22 = v21;
     if (v19 == NULL) {
-        v22 = v21;
         v23 = NULL;
     } else {
         if (v21 == 0) {

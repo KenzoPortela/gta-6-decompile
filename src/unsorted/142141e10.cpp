@@ -19,11 +19,11 @@ int8_t class_1466e19b0::vf2(struct s_142141e10_1 *a2)
     if (!(v1 >= 0.0f)) {
         v1 = 0.0f;
     }
-    v2 = *(uint128_t *)(((char *)((void *)a2)) + 96);
-    v3 = *(uint128_t *)(((char *)((void *)a2)) + 112);
+    v2 = *(uint128_t *)((void *)a2 + 96);
+    v3 = *(uint128_t *)((void *)a2 + 112);
     v4 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v3, v3, 4, 12, 5, 13, 6, 14, 7, 15), 16));
     v5 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v2, v2, 4, 12, 5, 13, 6, 14, 7, 15), 16));
-    v6 = (struct s_142141e10_32 *)sub_144febb80(((char *)((void *)this)) + 32);
+    v6 = (struct s_142141e10_32 *)sub_144febb80((void *)this + 32);
     *(uint128_t *)local_68 = v_fmuladd32x4(0x4200000042000000, v_shuffle64x2(v5, v5, 1, 3), v2);
     local_78 = v_shuffle32x4((uint128_t)as_u32(v1), (uint128_t)as_u32(v1), 0, 0, 0, 0);
     *(uint128_t *)&local_68[16] = v_fmuladd32x4(0x4200000042000000, v_shuffle64x2(v4, v4, 1, 3), v3);

@@ -28,7 +28,7 @@ void *sub_140e4f370(uint32_t a1, uint64_t a2)
             if ((uint8_t)a2 != 0) {
                 return v7;
             }
-            if ((uint8_t)VCALL(v7, 16)(v7, a2, v1, v5)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 16))(v7, a2, v1, v5)   == 0) {
                 return v7;
             }
         }

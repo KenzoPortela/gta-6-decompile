@@ -24,7 +24,7 @@ void sub_1453b5ee0(struct s_1453b5ee0_0 *a1)
         if (v3 != (uint64_t)sub_1453b5f50) {
             ((fn_t)v3)(v1, v2, a1); return;
         }
-        sub_1453b5f50(__noarg, v2, a1); return;
+        sub_1453b5f50(80, v2, a1); return;
     }
     return;
 }

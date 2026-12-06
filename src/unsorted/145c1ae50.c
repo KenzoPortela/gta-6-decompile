@@ -107,7 +107,7 @@ uint64_t sub_145c1af50(struct s_144e25a70_0 *a1, int32_t a2)
     return v1;
 }
 
-struct s_145c1afd0_1 *sub_145c1afd0(struct s_145c1afd0_0 *a1, struct s_145c1afd0_1 *a2)
+void sub_145c1afd0(struct s_145c1afd0_0 *a1, struct s_145c1afd0_1 *a2)
 {
     uint128_t xmm12;
     struct s_145c1afd0_0 *v1;
@@ -256,7 +256,7 @@ L_b5:
         sub_144e43930(a2, &local_f0);
         sub_1417081a0(a2, local_f0, &local_108);
     }
-    return a2;
+    return;
 }
 
 void sub_145c1b5a0(struct s_145c1b5a0_0 *a1, struct s_145c1b5a0_1 *a2, void *a3)

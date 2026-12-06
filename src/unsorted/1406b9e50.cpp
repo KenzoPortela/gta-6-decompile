@@ -3,7 +3,7 @@
 #include "unsorted/1406b9e50.h"
 #include "unsorted/144f97130.h"
 
-void sub_1406b9e50(void)
+struct class_1463fa420 *sub_1406b9e50(void)
 {
     struct class_1463fa420 *v1;
 
@@ -12,7 +12,7 @@ void sub_1406b9e50(void)
         ((struct class_1466d1120 *)((struct class_1466d1120 *)v1))->ctor();
         v1->vt = ((struct class_1463fa420_vtbl *)((void *)&g_1463fa420));
     }
-    return;
+    return v1;
 }
 
 struct class_1466d1120 *class_1466d1120::ctor()

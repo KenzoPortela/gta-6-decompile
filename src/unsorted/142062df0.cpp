@@ -25,33 +25,38 @@ int32_t class_146517ad0::vf35()
             v4 = (int64_t)v3 + 1;
             v5 = 0;
             do {
-                v6 = *(uint64_u *)(((char *)((void *)this)) + (v4 << 3) + 16);
+                v6 = *(uint64_u *)((void *)this + (v4 << 3) + 16);
                 if (v6 != 0) {
                     *(uint64_u *)(local_138 + ((int64_t)v5 << 3) + 32) = v6;
                     v5 = v5 + 1;
                 }
                 v4 = v4 - 1;
             } while (v4 > 1);
-            while (v5 != 0) {
-                v7 = ((struct s_140f2a460_35 *)(*(ptr_u *)(local_138 + ((int64_t)v5 << 3) + 24)));
-                if ((v7->f0xd0_32 & 0x7ff) == 114) {
-                    if ((v7->f0x59c_8 & 0x20) == 0) break;
+            if (v5 != 0) {
+                for (;;) {
+                    v7 = *(ptr_u *)(local_138 + ((int64_t)v5 << 3) + 24);
+                    if ((v7->f0xd0_32 & 0x7ff) == 114) break;
+                    v8 = v7->f0x68_32;
+                    v5 = v5 - 1;
+                    if (v8 < 1) goto continue_b14;
+                    v9 = (int64_t)v8 + 1;
+                    do {
+                        v10 = *(uint64_u *)((void *)v7 + (v9 << 3) + 16);
+                        if (v10 != 0) {
+                            *(uint64_u *)(local_138 + ((int64_t)v5 << 3) + 32) = v10;
+                            v5 = v5 + 1;
+                        }
+                        v9 = v9 - 1;
+                    } while (v9 > 1);
+                continue_b14:
+                    if (v5 == 0) goto L_b17;
+                }
+                if ((v7->f0x59c_8 & 0x20) != 0) {
                     return 2;
                 }
-                v8 = v7->f0x68_32;
-                v5 = v5 - 1;
-                if (v8 < 1) continue;
-                v9 = (int64_t)v8 + 1;
-                do {
-                    v10 = *(uint64_u *)(((char *)((void *)v7)) + (v9 << 3) + 16);
-                    if (v10 != 0) {
-                        *(uint64_u *)(local_138 + ((int64_t)v5 << 3) + 32) = v10;
-                        v5 = v5 + 1;
-                    }
-                    v9 = v9 - 1;
-                } while (v9 > 1);
             }
         }
+    L_b17:
         v11 = v1->f0x9c_32;
         v12 = sub_144da28f0(v11);
         v13 = (uint64_t)(uint8_t)sub_144e725b0(v11) * 5;

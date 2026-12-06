@@ -78,14 +78,13 @@ void sub_1442b6f90(struct s_1442b6f90_0 *a1, struct s_145392fe0_0 *a2, uint32_t 
                             v12 = sub_1401ebf30(*(uint32_u *)v10, *(uint32_u *)(v10 + 4));
                             if (v12 == 0) goto continue_1442b7080;
                             if ((uint8_t)sub_145272f60(v12 + 24, 2, 3) == 0) goto continue_1442b7080;
-                            v13 = (struct s_1442b6f90_39 *)sub_144f3a1d0(v3);
+                            v13 = (struct s_1442b6f90_39 *)sub_144f3a1d0(v3, 2);
                             if (v13 == NULL) break;
                             v14 = v13->f0x644_32;
                             v15 = (struct s_1442b6f90_40 *)v13->f0x648_64;
+                            v16 = 1;
                             if ((uint8_t)sub_14109d530(v14, v15, 0, 1) != 0) {
-                                if (v14 == 0) {
-                                    v16 = 1;
-                                } else {
+                                if (v14 != 0) {
                                     v16 = v15->f0x34_32 != 3;
                                 }
                                 local_b9 = local_b9 | v16;

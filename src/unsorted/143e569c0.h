@@ -41,10 +41,10 @@ struct s_143e56a40_0;
 struct s_14003eee0_32;
 struct s_14055fa30_33;
 
-void sub_143e569c0(int32_t a1);
+int32_t sub_143e569c0(int32_t a1);
 void sub_143e56a40(struct s_143e56a40_0 *a1);
 void sub_143e56ad0(struct s_143e56b30_1 *a1, struct s_143e56ad0_1 *a2, uint8_t a3);
-uint64_t sub_143e56b30(void *a1, struct s_143e56b30_1 *a2, uint8_t a3);
+void sub_143e56b30(void *a1, struct s_143e56b30_1 *a2, uint8_t a3);
 
 #ifdef __cplusplus
 }

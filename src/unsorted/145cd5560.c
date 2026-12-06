@@ -9,9 +9,9 @@
 #include "unsorted/141b8fa10.h"
 #include "unsorted/145a69660.h"
 
-void sub_145cd5560(struct s_145cd5560_0 *a1)
+uint64_t sub_145cd5560(struct s_145cd5560_0 *a1)
 {
-    uint64_t v1, v2, v5, v8, v10, v12;
+    uint64_t v1, v2, v5, v8, v10, v12, v15;
     struct s_145cd5560_32 *v3, *v7, *v9, *v11, *v13;
     uint16_t v4, v14;
     uint128_t v6;
@@ -57,6 +57,7 @@ void sub_145cd5560(struct s_145cd5560_0 *a1)
     *(uint16_u *)&local_78[16] = v14;
     *(uint8_t *)&local_78[23] = v12;
     *(uint64_u *)&local_78[24] = 0;
-    a1->f0x2b0_64 = sub_141ae32a0(local_78);
-    return;
+    v15 = sub_141ae32a0(local_78);
+    a1->f0x2b0_64 = v15;
+    return v15;
 }

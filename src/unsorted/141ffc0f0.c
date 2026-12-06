@@ -11,14 +11,14 @@
 
 int8_t sub_141ffc0f0(struct s_141ffc0f0_0 *a1, struct s_144eb5520_1 *a2, struct s_144eb5520_2 *a3)
 {
-    struct s_141ffc0f0_32 *v1, *v26;
+    struct s_141ffc0f0_32 *v1, *v27;
     struct s_141ffc0f0_33 *v2;
     uint32_t v3, v5;
     void *v4;
     struct s_141ffc0f0_34 *v6;
-    uint128_t v7, v8, v9, v11, v12, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v27;
+    uint128_t v7, v8, v9, v11, v12, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v28;
     float v10, v13, v14, v15;
-    uint8_t v28;
+    uint8_t v26, v29;
     uint128_t local_88;
     uint64_t local_78;
 
@@ -74,15 +74,16 @@ int8_t sub_141ffc0f0(struct s_141ffc0f0_0 *a1, struct s_144eb5520_1 *a2, struct 
     v23 = v_fmul32x4(v_fmuladd32x4(u128(0x8000000080000000, 0xbf80000080000000), v_shuffle32x4(v18, v18, 2, 0, 5, 7), v_fmul32x4(v_shuffle32x4(v18, v18, 1, 2, 4, 7), 0x3f800000)), v11);
     v24 = v_fadd32x4(v_shuffle32x4(v23, v23, 0, 2, 4, 6), v_shuffle32x4(v23, v23, 1, 3, 5, 7));
     v25 = v24 ^ u128(0x8000000080000000, 0x8000000080000000);
+    v26 = v_fcmp_uge32x4(0x3e9e353f, v22) | v_fcmp_uge32x4(insert128(v25, as_u32(f32_max_x86(as_f32((uint32_t)v25), as_f32((uint32_t)v24))), 0, 32), 0x41700000);
     if ((uint8_t)(((v5 & 2) >> 1) & (v3 >> 3)) != 0) {
-        v26 = (struct s_141ffc0f0_32 *)a1->f0x408_64;
-        VCALL(v26, 142)(v26, &local_78, 0, u128(0x8000000080000000, 0x8000000080000000));
-        v27 = v_fmul32x4((uint128_t)local_78, v18);
-        v28 = !(0.71f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v27, v27, 0, 2, 4, 6), v_shuffle32x4(v27, v27, 1, 3, 5, 7))));
+        v27 = (struct s_141ffc0f0_32 *)a1->f0x408_64;
+        VCALL(v27, 142)(v27, &local_78, 0, u128(0x8000000080000000, 0x8000000080000000));
+        v28 = v_fmul32x4((uint128_t)local_78, v18);
+        v29 = !(0.71f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v28, v28, 0, 2, 4, 6), v_shuffle32x4(v28, v28, 1, 3, 5, 7))));
     } else {
-        v28 = 0;
+        v29 = 0;
     }
-    if ((!(as_f32((uint32_t)v22) > 0.7071f) & (uint8_t)(v_fcmp_uge32x4(0x3e9e353f, v22) | v_fcmp_uge32x4(insert128(v25, as_u32(f32_max_x86(as_f32((uint32_t)v25), as_f32((uint32_t)v24))), 0, 32), 0x41700000))) == 0 && v28 == 0) {
+    if ((!(as_f32((uint32_t)v22) > 0.7071f) & v26) == 0 && v29 == 0) {
         return 1;
     }
     return 0;

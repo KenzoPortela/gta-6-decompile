@@ -9,7 +9,7 @@
 #include "unsorted/1450563d0.h"
 #include "unsorted/145a21db0.h"
 
-void class_1461f7d50::vf7()
+uint64_t class_1461f7d50::vf7()
 {
     struct s_141ccdb10_32 *v1;
     struct s_141ccdb10_33 *v2;
@@ -24,11 +24,11 @@ void class_1461f7d50::vf7()
     }
     v3 = (struct s_141ccdb10_34 *)sub_1450572a0(v1->f0x9c_32);
     if (v3 == NULL || (v3->f0x10_8 & 4) != 0) {
-        sub_145a21db0(this);
+        v3 = (struct s_141ccdb10_34 *)sub_145a21db0(this);
     }
     v4 = (struct s_1438843a0_0 *)this->f0x88_64;
     if (v4 != NULL) {
-        sub_1438843a0(v4); return;
+        return sub_1438843a0(v4);
     }
-    return;
+    return (uint64_t)v3;
 }

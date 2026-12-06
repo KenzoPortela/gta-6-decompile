@@ -30,11 +30,8 @@ struct s_140804ea0_0 *sub_140804ea0(struct s_140804ea0_0 *a1)
     return a1;
 }
 
-uint128_t sub_140804ee0(struct s_140804ee0_0 *a1)
+void sub_140804ee0(struct s_140804ee0_0 *a1)
 {
-    uint128_t v1;
-
-    v1 = v_add32x4((uint128_t)a1->f0x34_64, 0xffffffff00000001);
-    a1->f0x34_64 = v1;
-    return v1;
+    a1->f0x34_64 = v_add32x4((uint128_t)a1->f0x34_64, 0xffffffff00000001);
+    return;
 }

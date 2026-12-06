@@ -11,27 +11,27 @@
 
 void sub_143b4bbb0(struct s_143b4bbb0_0 *a1, uint32_t a2, int32_t a3)
 {
-    uint32_t v1;
-    struct s_143b4bbb0_32 *v2;
-    struct s_140c3c8c0_2 *v3;
-    int32_t v4;
-    uint8_t v5;
+    int32_t v1, v5;
+    uint32_t v2;
+    struct s_143b4bbb0_32 *v3;
+    struct s_140c3c8c0_2 *v4;
+    uint8_t v6;
 
     if (a3 >= 1) {
-        v1 = a2;
+        v1 = a3 + a2;
+        v2 = a2;
         do {
-            v2 = *(ptr_u *)(a1->f0x48_64 + ((uint64_t)v1 << 3));
-            v3 = (struct s_140c3c8c0_2 *)sub_144dd0bd0(v2->f0xb74_32);
-            if (v3 != NULL) {
-                sub_140eca780(a1, v2, v3);
+            v3 = *(ptr_u *)(a1->f0x48_64 + ((uint64_t)v2 << 3));
+            v4 = (struct s_140c3c8c0_2 *)sub_144dd0bd0(v3->f0xb74_32);
+            if (v4 != NULL) {
+                sub_140eca780(a1, v3, v4);
             }
-            v4 = v1 + 1;
-            v1 = v4;
-        } while ((int32_t)v1 < (int32_t)(a3 + a2));
+            v5 = v2 + 1;
+            v2 = v5;
+        } while ((int32_t)v2 < v1);
     }
-    v5 = a1->f0xa8_8;
-    a1->f0xa8_8 = v5 - 1;
-    if (v5 == 1) {
+    v6 = atomic_add8((uint64_t)&a1->f0xa8_8, 255);
+    if (v6 == 1) {
         a1->f0x44_32 = 0;
     }
     return;

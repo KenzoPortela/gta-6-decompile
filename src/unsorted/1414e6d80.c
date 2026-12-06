@@ -39,7 +39,7 @@ void sub_1414e6d80(void *a1)
     v3 = v2 + 1;
     *(uint32_u *)&local_b0[20] = v3;
     *(uint32_u *)&local_b0[24] = v1;
-    *(uint32_u *)a1 = v1;
+    (void)(atomic_xchg32((uint64_t)a1, (uint32_t)v1));
     if (v3 < 2) {
         v4 = 1;
     } else {
@@ -57,8 +57,7 @@ void sub_1414e6d80(void *a1)
         a1 = *(ptr_u *)local_b0;
         v4 = *(uint32_u *)&local_b0[16];
     }
-    v8 = *(uint32_u *)a1;
-    *(uint32_u *)a1 = v8 + v4;
+    v8 = atomic_add32((uint64_t)a1, v4);
     v9 = *(uint32_u *)&local_b0[20];
     if (v8 >= v9) {
         return;
@@ -97,8 +96,7 @@ void sub_1414e6d80(void *a1)
         v12 = *(uint32_u *)&local_b0[16];
     continue_b15:
         v27 = *(ptr_u *)local_b0;
-        v28 = *(uint32_u *)v27;
-        *(uint32_u *)v27 = v28 + (uint32_t)v12;
+        v28 = atomic_add32((uint64_t)v27, (uint32_t)v12);
         v29 = *(uint32_u *)&local_b0[20];
         v10 = v29;
         v11 = v28;

@@ -4,7 +4,7 @@
 #include "unsorted/1403b4de0.h"
 #include "unsorted/140b57090.h"
 
-void class_14668a2f0::vf2(void *a2)
+uint64_t class_14668a2f0::vf2(void *a2)
 {
     VCALL(a2, 36)(a2, "\telasticity: ");
     VCALL(a2, 31)(a2, this->f0x28_32, 0);
@@ -20,5 +20,5 @@ void class_14668a2f0::vf2(void *a2)
     VCALL(a2, 36)(a2, &g_14678d164);
     VCALL(a2, 36)(a2, "\trollingfriction: ");
     VCALL(a2, 31)(a2, this->f0x38_32, 0);
-    VCALL(a2, 36)(a2, &g_14678d164); return;
+    return VCALL(a2, 36)(a2, &g_14678d164);
 }

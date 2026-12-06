@@ -9,7 +9,7 @@
 #include "unsorted/1450f85a0.h"
 #include "unsorted/145bdf1a0.h"
 
-void sub_144895a00(struct s_144895a00_0 *a1, void *a2, uint64_t a3, uint128_t a4)
+void sub_144895a00(struct s_144895a00_0 *a1, void *a2, uint8_t a3, uint128_t a4)
 {
     struct s_144895a00_32 *v1;
     void *v2, *v21, *v22, *v27, *v28, *v46, *v48;
@@ -24,7 +24,7 @@ void sub_144895a00(struct s_144895a00_0 *a1, void *a2, uint64_t a3, uint128_t a4
     uint8_t local_88[64];
 
     if ((uint8_t)sub_14487b020(a2, __noarg, __noarg, a4) == 0) {
-        sub_144895e00(a1, __noarg, __noarg, __noarg); return;
+        sub_144895e00(a1, a2, a3, __noarg); return;
     }
     v1 = (struct s_144895a00_32 *)sub_1413975d0(a1->f0x128_32);
     if (v1 != NULL) {
@@ -134,7 +134,7 @@ void sub_144895a00(struct s_144895a00_0 *a1, void *a2, uint64_t a3, uint128_t a4
     return;
 }
 
-void sub_144895e00(struct s_144895e00_0 *a1, uint64_t a2, uint64_t a3, uint128_t a4)
+void sub_144895e00(struct s_144895e00_0 *a1, void *a2, uint64_t a3, uint128_t a4)
 {
     void *v1, *v3, *v4;
     struct s_144895e00_32 *v2;
@@ -158,7 +158,7 @@ void sub_144895e00(struct s_144895e00_0 *a1, uint64_t a2, uint64_t a3, uint128_t
         v4 = *(ptr_u *)(a1->f0x8_64 + 104);
         if (v4 != NULL) {
             sub_140d858d0(v4, v3);
-            if ((uint8_t)VCALL(a1, 66)(a1)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 66))(a1)   == 0) {
                 sub_145bdf1a0(a1, (void *)v2 + 24); return;
             }
         }

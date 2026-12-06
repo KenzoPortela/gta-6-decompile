@@ -5,10 +5,10 @@
 #include "unsorted/14523ced0.h"
 #include "unsorted/1453e8d30.h"
 
-void class_146622660::vf40(void *a2)
+uint64_t class_146622660::vf40(void *a2)
 {
     v256_t v1, v3;
-    void *v2;
+    void *v2, *v4;
     uint128_t local_68;
     uint128_t local_58;
     uint8_t local_48[48];
@@ -22,9 +22,9 @@ void class_146622660::vf40(void *a2)
     local_68 = *(uint128_t *)(((char *)(a2)) + 80);
     this->vt->vf8(this, &local_68);
     v3 = *(v256_u *)(((char *)((void *)this)) + 48);
+    v4 = ((char *)((void *)this)) + 96;
     *(v256_u *)&local_48[16] = *(v256_u *)(((char *)((void *)this)) + 64);
     *(v256_u *)local_48 = v3;
-    sub_14523ced0(((struct s_140103c40_33 *)(v2)), ((struct s_140103c40_33 *)(local_48)), ((char *)((void *)this)) + 96);
-    this->sub_1453e8d30(1, __noarg, __noarg);
-    return;
+    sub_14523ced0(((struct s_140103c40_33 *)(v2)), ((struct s_140103c40_33 *)(local_48)), v4);
+    return this->sub_1453e8d30(1, v4, __noarg);
 }

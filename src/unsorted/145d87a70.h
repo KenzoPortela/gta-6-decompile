@@ -34,9 +34,11 @@ int8_t vf11(uint64_t a2, struct s_1420e13b0_33 *a3);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1464fe330) == 40, "");
 
+struct class_1464fe330;
+
 extern const uint8_t g_1464fe330[];
 
-void sub_145d87a70(void);
+struct class_1464fe330 *sub_145d87a70(void);
 
 #ifdef __cplusplus
 }

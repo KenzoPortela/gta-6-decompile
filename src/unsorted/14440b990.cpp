@@ -14,13 +14,13 @@ int32_t class_146610430::vf4(struct s_14004dc20_0 *a2)
     uint128_t local_38;
     uint128_t local_28;
 
-    v1 = ((uint64_t)(sub_144e6ea00(a2, 0)));
+    v1 = sub_144e6ea00(a2, 0);
     if (v1 == 0) {
         v2 = 0;
     } else {
         local_38 = *(uint128_t *)(v1 + 112);
         sub_144dc3790(&local_38, &local_28);
-        v3 = *(uint128_t *)(((char *)((void *)this)) + 16);
+        v3 = *(uint128_t *)((void *)this + 16);
         v4 = v_fsub32x4(v3, local_28);
         v5 = v_fmul32x4(v3, v3);
         v6 = v_shuffle32x4(v_fmul32x4(v4, v4), 0, 0, 1, 2, 7);

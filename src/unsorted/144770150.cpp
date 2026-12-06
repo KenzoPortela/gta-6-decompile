@@ -5,7 +5,7 @@
 #include "unsorted/14026ba40.h"
 #include "unsorted/14039da60.h"
 
-void sub_144770150(void)
+uint64_t sub_144770150(void)
 {
-    ((struct class_1465a28c8 *)((struct class_1465a28c8 *)&g_149e468f8))->dtor(); return;
+    return ((struct class_1465a28c8 *)((struct class_1465a28c8 *)&g_149e468f8))->dtor();
 }

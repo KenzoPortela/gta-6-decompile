@@ -149,7 +149,7 @@ float sub_14399fa90(uint32_t a1)
     }
 }
 
-float sub_14399fad0(struct s_14399fad0_0 *a1, float a2)
+void sub_14399fad0(struct s_14399fad0_0 *a1, float a2)
 {
     uint64_t v1, v2, v7, v8;
     struct s_14399fad0_32 *v3;
@@ -157,7 +157,7 @@ float sub_14399fad0(struct s_14399fad0_0 *a1, float a2)
     struct s_14399fad0_34 *v5;
     uint128_t v6, v12, v13, v14;
     uint32_t v9, v10, v11;
-    float v15, v16, v17, v19, v20, v21, v22, v23, v24, v25, v26, v27;
+    float v15, v16, v17, v19, v20, v21, v22, v23, v24, v25, v26;
     bool v18;
     uint8_t local_b4[4];
     uint8_t local_b0[4];
@@ -215,7 +215,6 @@ float sub_14399fad0(struct s_14399fad0_0 *a1, float a2)
             a1->f0x50_f32 = v15;
         }
     }
-    v27 = as_f32((uint32_t)(insert128(v6, (uint32_t)-(int32_t)(as_f32((uint32_t)v6) < 0.7f), 0, 32) & insert128(0x3f333333, as_u32(0.7f * a1->f0x78_f32), 0, 32))) + as_f32((uint32_t)v6);
-    a1->f0x68_f32 = v27;
-    return v27;
+    a1->f0x68_f32 = as_f32((uint32_t)(insert128(v6, (uint32_t)-(int32_t)(as_f32((uint32_t)v6) < 0.7f), 0, 32) & insert128(0x3f333333, as_u32(0.7f * a1->f0x78_f32), 0, 32))) + as_f32((uint32_t)v6);
+    return;
 }

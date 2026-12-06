@@ -28,7 +28,8 @@ int32_t sub_142d9d900(uint32_t a1, void *a2, uint32_t a3)
                 if (v5 == 0x1ffff) goto continue_b18;
                 v6 = *(ptr_u *)&g_14abbe2e8;
                 v7 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)(v5 & 0x1ffff) << 2));
-                if ((~v7 & v6->f0x30_32) == 0 && (v7 & 0x7fe0000) == (v5 & 0xfffe0000) && v6->f0x0_64 != 0) {
+                if ((~v7 & v6->f0x30_32) != 0) goto continue_b18;
+                if ((v7 & 0x7fe0000) == (v5 & 0xfffe0000) && v6->f0x0_64 != 0) {
                     v1 = (v1 & 0xffffffffffffff00) | ((uint8_t)v1 | (uint8_t)sub_14197adf0(v4));
                 }
             continue_b18:
@@ -46,7 +47,8 @@ int32_t sub_142d9d900(uint32_t a1, void *a2, uint32_t a3)
             if (v10 == 0x1ffff) goto continue_b9;
             v11 = *(ptr_u *)&g_14abbe2e8;
             v12 = *(uint32_u *)(v11->f0x28_64 + ((uint64_t)(v10 & 0x1ffff) << 2));
-            if ((~v12 & v11->f0x30_32) == 0 && (v12 & 0x7fe0000) == (v10 & 0xfffe0000) && v11->f0x0_64 != 0 && *(uint32_u *)v9->f0x10_64 == a3) {
+            if ((~v12 & v11->f0x30_32) != 0) goto continue_b9;
+            if ((v12 & 0x7fe0000) == (v10 & 0xfffe0000) && v11->f0x0_64 != 0 && *(uint32_u *)v9->f0x10_64 == a3) {
                 v1 = (v1 & 0xffffffffffffff00) | ((uint8_t)v1 | (uint8_t)sub_14197adf0(v9));
             }
         continue_b9:

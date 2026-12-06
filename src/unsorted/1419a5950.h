@@ -13,9 +13,6 @@ extern "C" {
 #define s_1419a7020_32 s_1400016d0_33
 #define s_1419a70e0_32 s_1400016d0_33
 #define s_1419a6420_34 s_14002fc40_0
-#define s_1419a5ee0_0 s_1401774e0_36
-#define s_1419a6420_0 s_1401774e0_36
-#define s_1419a6d20_0 s_1401774e0_36
 #define s_1419a6320_0 s_1401a0a40_32
 #define s_1419a6550_33 s_1401a0a40_32
 #define s_1419a70a0_0 s_14167be00_0
@@ -109,6 +106,9 @@ struct s_1419a70e0_33 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1419a70e0_33) == 212, "");
 #define s_1419a6d20_32 class_1462e6510
+#define s_1419a5ee0_0 class_1463ca1c0
+#define s_1419a6420_0 class_1463ca1c0
+#define s_1419a6d20_0 class_1463ca1c0
 #define s_1419a5f50_0 class_146519440
 #define s_1419a60a0_0 class_146519440
 #define s_1419a61e0_0 class_146519440
@@ -126,7 +126,8 @@ struct s_1419155c0_0;
 #define s_1419a61e0_0 class_146519440
 struct class_146519440;
 struct s_1401a0a40_32;
-struct s_1401774e0_36;
+#define s_1419a6420_0 class_1463ca1c0
+struct class_1463ca1c0;
 #define s_1419a6550_0 class_146519440
 struct class_146519440;
 struct s_1419a6820_0;
@@ -135,6 +136,7 @@ struct s_14006a130_0;
 struct s_1400016d0_33;
 
 extern const uint8_t g_1465379f0[];
+extern const uint8_t g_146759270[];
 extern uint32_t g_147bb9714;
 extern uint32_t g_149c3785c;
 extern uint32_t g_149c37860;

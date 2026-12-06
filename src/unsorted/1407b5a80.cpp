@@ -16,7 +16,7 @@ void class_146546bd0::sub_1407b5a90()
 {
     sub_145098940(((struct class_146186300 *)(this)));
     sub_144fab4b0(1);
-    sub_145098920();
+    ((void (*)(FD_ANYARGS))sub_145098920)(1);
     this->f0x640_64 = (uint64_t)sub_142097630;
     this->f0x64c_16 = 4096;
     this->f0x648_32 = 0;

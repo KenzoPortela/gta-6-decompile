@@ -29,9 +29,9 @@ uint64_t sub_144edefd0(struct s_140074fa0_0 *a1)
 
 uint64_t sub_144edf000(struct s_144edf000_0 *a1)
 {
-    uint64_t v1, v3;
+    uint64_t v1, v3, v4;
     void *v2;
-    bool v4;
+    bool v5;
 
     v1 = a1->f0x8_64;
     for (;;) {
@@ -40,11 +40,11 @@ uint64_t sub_144edf000(struct s_144edf000_0 *a1)
             break;
         }
         v2 = (void *)(*(uint64_u *)(a1->f0x0_64 + 8) + (uint32_t)v1);
-        v3 = a1->f0x8_64;
-        v4 = v1 == v3;
-        a1->f0x8_64 = v4 ? ((v1 & 0xffffffff00000000) | *(uint32_u *)v2) + 0x100000000 : v3;
-        if (v1 == v3) break;
-        v1 = v4 ? v1 : v3;
+        v3 = ((v1 & 0xffffffff00000000) | *(uint32_u *)v2) + 0x100000000;
+        v4 = atomic_cas64((uint64_t)&a1->f0x8_64, v1, v3);
+        v5 = v1 == v4;
+        if (v1 == v4) break;
+        v1 = v5 ? v1 : v4;
     }
     return (uint64_t)v2;
 }

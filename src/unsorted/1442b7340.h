@@ -95,7 +95,7 @@ void sub_1442b7860(uint32_t a1, struct s_1442b7860_1 *a2, struct s_145392fe0_0 *
 void sub_1442b7950(struct class_1465cef20 *a1, struct s_1442b7950_1 *a2);
 void sub_1442b7a30(struct class_1465cef20 *a1, struct s_1442b7a30_1 *a2, struct s_1442b7fe0_3 *a3, struct s_1442b7a30_3 *a4, uint8_t a5);
 int8_t sub_1442b7e80(struct class_1465cef20 *a1, struct s_1450e1ce0_1 *a2, struct s_1442b7fe0_3 *a3, struct s_1442b7e80_3 *a4, uint64_t a5);
-void sub_1442b7fc0(struct s_1442b7fc0_0 *a1);
+uint64_t sub_1442b7fc0(struct s_1442b7fc0_0 *a1);
 void sub_1442b7fe0(struct class_1465cef20 *a1, void *a2, struct s_1450e1ce0_1 *a3, struct s_1442b7fe0_3 *a4, uint64_t a5);
 int32_t sub_1442b81a0(struct class_1465cef20 *a1, struct s_1442b81a0_1 *a2);
 

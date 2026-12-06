@@ -4,11 +4,12 @@
 #include "unsorted/1400906e0.h"
 #include "unsorted/143eb8440.h"
 
-void sub_143e83570(struct s_143e83570_0 *a1)
+void *sub_143e83570(struct s_143e83570_0 *a1)
 {
     struct s_143e83570_32 *v1;
     uint128_t v2, v4;
     bool v3;
+    void *v5;
     uint128_t local_38;
     uint128_t local_28;
     uint128_t local_18;
@@ -24,6 +25,7 @@ void sub_143e83570(struct s_143e83570_0 *a1)
     local_38 = v2;
     v4 = sub_143eb8440(&local_28, &local_18, &local_38, v3);
     *(uint64_u *)a1->f0x8_64 = 0;
-    *(uint32_u *)a1->f0x8_64 = v4;
-    return;
+    v5 = (void *)a1->f0x8_64;
+    *(uint32_u *)v5 = v4;
+    return v5;
 }

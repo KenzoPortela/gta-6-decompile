@@ -17,7 +17,7 @@ uint64_t sub_14536b190(struct class_146696f80 *a1, uint64_t a2)
     if (v1 != (uint64_t)class_146696f80__vf42) {
         return ((fn_t)v1)(a1, a2, class_146696f80__vf42);
     }
-    return class_146696f80__vf42(a1, (uint32_t)a2);
+    return class_146696f80__vf42(a1, (uint32_t)a2, class_146696f80__vf42);
 }
 
 uint64_t class_146696f80__vf42(struct class_146696f80 *self, uint32_t a2)
@@ -36,7 +36,7 @@ uint64_t class_146696f80__vf42(struct class_146696f80 *self, uint32_t a2)
     if (v2 == NULL) {
         v3 = 0;
     } else {
-        v3 = (uint16_t)VCALL(v2, 126)(v2);
+        v3 = ((uint16_t (*)(FD_ANYARGS))VCALL(v2, 126))(v2);
     }
     return v3;
 }

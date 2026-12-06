@@ -12,7 +12,7 @@ extern const uint8_t g_1466ce518[];
 
 int8_t sub_144a618a0(uint64_t a1, uint32_t a2);
 int32_t sub_144a618c0(uint32_t a1);
-void sub_144a618e0(struct s_144a618e0_0 *a1, uint32_t a2);
+uint64_t sub_144a618e0(struct s_144a618e0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

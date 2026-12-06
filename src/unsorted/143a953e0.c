@@ -5,13 +5,13 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/145a5f370.h"
 
-void sub_143a953e0(void)
+struct s_145a5f370_0 *sub_143a953e0(void)
 {
     struct s_145a5f370_0 *v1;
 
-    v1 = (struct s_145a5f370_0 *)sub_144d9c160(56);
+    v1 = (struct s_145a5f370_0 *)sub_144d9c160(56, 4);
     if (v1 != NULL) {
         sub_145a5f370(v1);
     }
-    return;
+    return v1;
 }

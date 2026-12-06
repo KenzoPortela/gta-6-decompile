@@ -7,14 +7,14 @@
 #include "unsorted/1405f2c80.h"
 #include "unsorted/145255c10.h"
 
-void sub_142cfd3b0(struct s_142cfd3b0_0 *a1, uint128_t a2, uint128_t a3)
+int8_t sub_142cfd3b0(struct s_142cfd3b0_0 *a1, uint128_t a2, uint128_t a3)
 {
     struct s_142cfd3b0_32 *v1;
     uint128_t v2;
 
     v1 = *(ptr_u *)&g_14abb6918;
     v2 = sub_145255c10(*(uint16_u *)(v1->f0x0_64 + (a1->f0x0_32 & 0x1ffff) * v1->f0x8_32 + 248), a2, a3);
-    sub_142cfd3f0(a1, v2); return;
+    return sub_142cfd3f0(a1, v2);
 }
 
 int8_t sub_142cfd3f0(struct s_142cfd3f0_0 *a1, float a2)

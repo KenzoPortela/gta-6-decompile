@@ -29,7 +29,7 @@ extern const uint8_t g_1466cda00[];
 void sub_1456d1de0(struct s_1456d1de0_0 *a1);
 void sub_1456d1e30(struct s_1456d1e30_0 *a1);
 struct class_1466cda00 *sub_1456d1e90(struct s_1406e4b60_1 *a1);
-void sub_1456d1ef0(struct s_1456d1ef0_0 *a1);
+int32_t sub_1456d1ef0(struct s_1456d1ef0_0 *a1);
 int32_t sub_1456d1f30(struct s_1456d1f30_0 *a1, uint8_t a2);
 int8_t sub_1456d1f60(uint8_t a1);
 

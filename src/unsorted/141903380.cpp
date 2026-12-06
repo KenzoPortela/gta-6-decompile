@@ -11,7 +11,7 @@ void class_1463093a0::vf16(struct s_1406710f0_33 *a2)
 
     v1 = (void *)a2->f0x378_64;
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 15)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 15))(v1)   != 0) {
             v2 = (void *)VCALL(v1, 5)(v1);
             VCALL(v2, 4)(v2, &local_1c);
             this->vt->vf26(this, local_1c);

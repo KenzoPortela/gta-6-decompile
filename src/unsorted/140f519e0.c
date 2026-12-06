@@ -10,7 +10,7 @@
 #include "unsorted/1453f8770.h"
 #include "unsorted/1454d8220.h"
 
-int8_t sub_140f519e0(struct s_140f519e0_0 *a1, struct s_140f519e0_1 *a2, uint32_t a3, uint8_t a4, uint8_t a5, uint8_t a6)
+void sub_140f519e0(struct s_140f519e0_0 *a1, struct s_140f519e0_1 *a2, uint32_t a3, uint8_t a4, uint8_t a5, uint8_t a6)
 {
     uint8_t v1, v3, v6;
     struct s_140f519e0_33 *v2;
@@ -53,5 +53,6 @@ int8_t sub_140f519e0(struct s_140f519e0_0 *a1, struct s_140f519e0_1 *a2, uint32_
             sub_1402b4400(a1->f0x100_64, local_50);
         }
     }
-    return sub_1454d8220(a1);
+    sub_1454d8220(a1);
+    return;
 }

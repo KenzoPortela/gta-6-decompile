@@ -71,12 +71,15 @@ void sub_141bd3180(struct s_144f3ef00_1 *a1)
                 v10 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v8 >> 17) & 0x1f) << 3));
                 if (v10 != NULL) {
                     v11 = *(uint32_u *)(v10->f0x28_64 + (v9 << 2));
-                    if (((v11 >> 17) & 0x3ff) == v8 >> 22 && (v12 = v10->f0x30_32, (v11 & v12) == v12)) {
-                        v13 = (void *)v10->f0x0_64;
-                        if (v13 != NULL) {
-                            v14 = (struct s_141bd34a0_0 *)sub_1450da490(*(uint32_u *)(v13 + (uint32_t)v9 * v10->f0x8_32 + 156));
-                            if (v14 != NULL) {
-                                sub_141bd34a0(v14, 0, 6);
+                    if (((v11 >> 17) & 0x3ff) == v8 >> 22) {
+                        v12 = v10->f0x30_32;
+                        if ((v11 & v12) == v12) {
+                            v13 = (void *)v10->f0x0_64;
+                            if (v13 != NULL) {
+                                v14 = (struct s_141bd34a0_0 *)sub_1450da490(*(uint32_u *)(v13 + (uint32_t)v9 * v10->f0x8_32 + 156));
+                                if (v14 != NULL) {
+                                    sub_141bd34a0(v14, 0, 6);
+                                }
                             }
                         }
                     }

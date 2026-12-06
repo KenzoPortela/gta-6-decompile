@@ -105,7 +105,7 @@ uint64_t sub_140396890(uint32_t a1);
 int32_t sub_140396900(struct s_140396900_0 *a1, uint32_t a2, struct s_140396900_2 *a3, uint128_t a4);
 uint64_t sub_140396c80(uint32_t a1);
 uint64_t sub_140396c90(uint32_t a1);
-uint128_t sub_140396d00(struct s_140396d00_0 *a1);
+void sub_140396d00(struct s_140396d00_0 *a1);
 
 #ifdef __cplusplus
 }

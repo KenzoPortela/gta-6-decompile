@@ -10,7 +10,7 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144efb210.h"
 
-void class_146366090::vf19(struct s_14004dc20_0 *a2)
+uint64_t class_146366090::vf19(struct s_14004dc20_0 *a2)
 {
     struct s_142cc50c0_32 *v1;
     struct s_142dfd9d0_0 *v2;
@@ -19,8 +19,9 @@ void class_146366090::vf19(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_142dfd9d0_0 *)sub_144efb210(v1->f0x9c_32);
         if (v2 != NULL) {
-            sub_142dfd9d0(v2, v1, this->f0xc_8); return;
+            return sub_142dfd9d0(v2, v1, this->f0xc_8);
         }
+        v1 = (struct s_142cc50c0_32 *)v2;
     }
-    return;
+    return (uint64_t)v1;
 }

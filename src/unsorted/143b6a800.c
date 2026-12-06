@@ -56,7 +56,7 @@ int32_t sub_143b6a800(struct s_143b6a800_0 *a1, struct s_143b6a800_1 *a2)
     v8 = *(ptr_u *)&g_14ab7f648;
     v9 = (uint32_t)(((uint64_t)v1 - v8->f0x0_64) / v8->f0x8_32) & 0x1ffff;
     a1->f0x128_32 = (*(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2)) & 0xfffe0000) | v9;
-    v10 = sub_142079ad0(a1);
+    v10 = sub_142079ad0(a1, __noarg);
     a1->f0x48_f32 = as_f32((uint32_t)v10) + a1->f0x48_f32;
     a2->f0x1c_8 = a2->f0x1c_8 | 1;
     v11 = sub_1404f7c50(a1);

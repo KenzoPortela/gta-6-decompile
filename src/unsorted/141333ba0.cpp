@@ -32,17 +32,18 @@ uint64_t class_1467212b0::vf10(uint64_t a2, uint16_t a3)
         if ((uint8_t)v2 != 0) {
             return (v2 & 0xffffffffffffff00) | 1;
         }
-    case 2:
-        v3 = 1;
         break;
     case 1:
         v3 = 0;
+        return sub_141333c40(this, v3);
+    case 2:
         break;
     case 3:
-        return sub_144cbf000(this);
+        return sub_144cbf000(this, 2);
     default:
         __unreachable();
     }
+    v3 = 1;
     return sub_141333c40(this, v3);
 }
 
@@ -52,18 +53,20 @@ int8_t sub_141333c40(struct class_1467212b0 *a1, uint32_t a2)
     struct s_141333c40_32 *v2;
     float v3;
     uint8_t v4;
+    bool v5;
 
     v1 = a2;
-    v2 = (struct s_141333c40_32 *)sub_141333c90(((struct s_14062ec80_32 *)(a1->f0x10_64)), ((void *)(a1->f0x18_64)), a2);
+    v2 = (struct s_141333c40_32 *)sub_141333c90(a1->f0x10_64, a1->f0x18_64, a2);
     v3 = v2->f0x1c_f32;
     v4 = 1;
-    if (v3 == 0.0f) {
-        v4 = *(float_u *)(((char *)((void *)a1)) + (v1 << 2) + 448) > 0.0f;
+    v5 = f32_unordered(v3, 0.0f);
+    if (!f32_lessgreater(v3, 0.0f) && !v5) {
+        v4 = *(float_u *)((void *)a1 + (v1 << 2) + 448) > 0.0f;
     }
     return v4;
 }
 
 void *sub_141333c90(struct s_1453222b0_0 *a1, void *a2, uint32_t a3)
 {
-    return (void *)(((char *)(sub_1453222b0(a1, a2, ((uint64_t)(a3 != 0) << 1) + 3))) + 64);
+    return (void *)(sub_1453222b0(a1, a2, ((uint64_t)(a3 != 0) << 1) + 3) + 64);
 }

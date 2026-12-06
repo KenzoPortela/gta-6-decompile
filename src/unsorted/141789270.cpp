@@ -37,7 +37,7 @@ struct class_1465e84e0 *class_1465e84e0::vf1()
         v5 = NULL;
     }
     v1->f0x18_64 = (uint64_t)v5;
-    *(uint128_t *)(((char *)((void *)v1)) + 32) = *(uint128_t *)(((char *)((void *)this)) + 32);
+    *(uint128_t *)((void *)v1 + 32) = *(uint128_t *)((void *)this + 32);
     v6 = (void *)this->f0x30_64;
     v1->f0x30_64 = VCALL(v6, 1)(v6);
     v7 = (void *)this->f0x38_64;

@@ -5,7 +5,7 @@
 #include "unsorted/140004b40.h"
 #include "unsorted/140018d40.h"
 #include "unsorted/14002fb50.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/140180fe0.h"
 #include "unsorted/144d9dab0.h"
 #include "unsorted/1452dfc40.h"
@@ -13,14 +13,14 @@
 
 void sub_14110e520(struct class_1463c1d50 *a1)
 {
-    uint32_t v1, v3, v6;
+    int32_t v1, v3, v6;
     uint32_t v2;
     void *v4;
     struct s_1452dfd90_0 *v5;
     struct s_1452dfc40_1 *v7;
 
     v1 = a1->f0x68_32;
-    if (__builtin_expect(!!(v1 < 2), 0)) {
+    if (v1 < 2) {
         a1->f0x68_32 = 2;
         v2 = v1;
         v3 = 2;
@@ -50,12 +50,12 @@ void sub_14110e520(struct class_1463c1d50 *a1)
 void sub_14110e5e0(struct s_14110e5e0_0 *a1)
 {
     uint16_t v1;
-    uint8_t v2, v5, v6, v7, v8, v9, v10;
+    uint8_t v2, v5, v6, v7, v8, v9, v10, v11, v12, v13;
     uint32_t v3, v4;
 
     v1 = a1->f0xa_16;
     v2 = (uint8_t)v1 & 1;
-    if (__builtin_expect(!!((uint8_t)(((uint32_t)v1 & 8) >> 3) != v2), 0)) {
+    if ((uint8_t)(((uint32_t)v1 & 8) >> 3) != v2) {
         v3 = ((v2 == 0) | ((uint32_t)v1 & 0xfffffffe)) ^ 8;
         a1->f0xa_16 = v3;
         v4 = v3;
@@ -67,17 +67,20 @@ void sub_14110e5e0(struct s_14110e5e0_0 *a1)
     if (v5 != v6) {
         v4 = v4 ^ 0x12;
     }
-    v7 = (uint8_t)((v4 & 0x20) >> 5);
-    v8 = (uint8_t)((v4 & 4) >> 2);
-    if (v7 != v8) {
+    v7 = v5 ^ v6;
+    v8 = (uint8_t)((v4 & 0x20) >> 5);
+    v9 = (uint8_t)((v4 & 4) >> 2);
+    v10 = v8 ^ v9;
+    if (v8 != v9) {
         v4 = v4 ^ 0x24;
     }
-    v9 = (uint8_t)((v4 & 0x40) >> 6);
-    v10 = (uint8_t)((v4 & 8) >> 3);
-    if (__builtin_expect(!!(v9 != v10), 0)) {
+    v11 = v7 | v10;
+    v12 = (uint8_t)((v4 & 0x40) >> 6);
+    v13 = (uint8_t)((v4 & 8) >> 3);
+    if (v12 != v13) {
         v4 = v4 ^ 0x48;
     }
-    if (((v5 ^ v6) | (v7 ^ v8)) != 0 || (v9 ^ v10) == 1) {
+    if (v11 != 0 || (v12 ^ v13) == 1) {
         a1->f0xa_16 = v4;
     }
     return;

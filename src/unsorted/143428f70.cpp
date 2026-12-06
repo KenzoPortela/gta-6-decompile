@@ -5,6 +5,6 @@
 
 int8_t class_146402ad0::vf6(void *a2)
 {
-    *(uint128_t *)(((char *)((void *)this)) + 16) = *(uint128_t *)(((char *)(a2)) + 32);
+    *(uint128_t *)((void *)this + 16) = *(uint128_t *)(a2 + 32);
     return 1;
 }

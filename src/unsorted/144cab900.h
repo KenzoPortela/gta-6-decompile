@@ -24,7 +24,7 @@ struct class_14671a708;
 
 extern const uint8_t g_14671a708[];
 
-void sub_144cab900(void);
+struct class_14671a708 *sub_144cab900(void);
 void sub_144cab930(uint64_t a1, struct class_14671a708 *a2);
 struct class_14659e650 *class_14671a708__vf1(void);
 

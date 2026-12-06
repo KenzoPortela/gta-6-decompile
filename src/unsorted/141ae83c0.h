@@ -45,7 +45,7 @@ _Static_assert(sizeof(struct class_1464ea810) == 172232, "");
     uint8_t _pad_0xc[4]; \
     uint32_t f0x10_32; \
     uint32_t f0x14_32; \
-    union { uint64_t f0x18_64; struct class_146636410 *f0x18_p; };
+    uint64_t f0x18_64;
 struct class_146636500 { union { struct class_146636500_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146636500 
 #ifdef __cplusplus
 struct class_146636500 * ctor(struct class_146636410 *a2, uint32_t a3); void dtor();
@@ -121,11 +121,6 @@ struct s_141ae94a0_33 {
     uint64_t f0x928_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141ae94a0_33) == 2352, "");
-struct s_141ae9540_32 {
-    uint8_t _pad_0x0[96];
-    uint64_t f0x60_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_141ae9540_32) == 104, "");
 struct s_141ae9580_0 {
     uint8_t _pad_0x0[56];
     uint64_t f0x38_64;
@@ -144,6 +139,7 @@ struct s_141ae9580_33 {
 _Static_assert(sizeof(struct s_141ae9580_33) == 16, "");
 #define s_141ae8e60_0 class_14630bae0
 #define s_141ae8410_0 class_146568df0
+#define s_141ae9540_32 class_146568df0
 #define s_141ae88a0_34 class_1465abf80
 #define s_141ae85f0_32 class_1465ad820
 #define s_141ae88a0_32 class_1465ad820
@@ -157,11 +153,12 @@ struct class_1461fb740;
 struct class_1463544d0;
 struct class_1464ea810;
 struct class_1465f72c0;
-struct class_146636410;
 struct class_146636500;
 struct class_146669180;
 struct class_146697c50;
 struct s_1400beae0_2;
+#define s_141ae83c0_1 class_146636410
+struct class_146636410;
 #define s_141ae8410_0 class_146568df0
 struct class_146568df0;
 struct s_1400016d0_33;
@@ -188,7 +185,7 @@ struct class_1464ea810 *sub_141ae8500(uint64_t a1, struct s_141a289f0_2 *a2, str
 void sub_141ae8850(struct s_141ae8850_0 *a1, float a2);
 int32_t sub_141ae8860(uint32_t a1);
 void *sub_141ae88a0(uint32_t a1, uint8_t a2);
-void sub_141ae8a10(struct s_141ae8a10_0 *a1);
+uint64_t sub_141ae8a10(struct s_141ae8a10_0 *a1);
 uint64_t sub_141ae8aa0(struct s_141ae8ab0_0 *a1, uint32_t a2, uint32_t a3);
 uint64_t sub_141ae8ab0(struct s_141ae8ab0_0 *a1, uint32_t a2, uint32_t a3);
 void *sub_141ae8de0(void *a1, uint64_t a2);

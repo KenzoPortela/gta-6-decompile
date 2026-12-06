@@ -53,6 +53,6 @@ void sub_14495d250(void *a1)
     v8 = v1->f0x10_32;
     v9 = (struct s_14495d1d0_0 *)v1->f0x8_64;
     *(v256_u *)local_28 = *(v256_u *)((void *)v1 + 40);
-    ((void (*)(FD_ANYARGS))sub_14495d1d0)(v9, v8, v7, v6, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), v3);
+    sub_14495d1d0(v9, v8, v7, v6, __unset(stack_28), __unset(stack_30), __unset(stack_38), __unset(stack_40), v3);
     return;
 }

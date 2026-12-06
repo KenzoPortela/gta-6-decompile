@@ -103,11 +103,11 @@
 #include "unsorted/145ebd930.h"
 #include "unsorted/145ebd950.h"
 
-void sub_1428c2010(void)
+int32_t sub_1428c2010(void)
 {
     uint64_t v1, v2, v3, v4, v5;
 
-    sub_1428c3200(((struct s_1400b24c0_32 *)(&g_149a437a8)), 0, 0x45835226);
+    sub_1428c3200(&g_149a437a8, 0, 0x45835226);
     *(uint64_u *)&g_1478d5470 = 127;
     *(uint64_u *)&g_1478d5468 = 0xffffffff00000000;
     *(uint64_u *)&g_1478d5798 = 0;
@@ -222,7 +222,7 @@ void sub_1428c2010(void)
     *(uint64_u *)&g_1478f6a40 = 0;
     *(uint8_t *)&g_1478f6a48 = 0;
     *(ptr_u *)&g_1478f6a10 = (void *)&g_1461d17f0;
-    sub_1458f4f30(((struct class_14618dfd0 *)(&g_1478f6a10)), ((uint64_t)(&g_1478f6a50)), 0x100300);
+    sub_1458f4f30(&g_1478f6a10, &g_1478f6a50, 0x100300);
     atexit(sub_1428c34a0);
     *(uint64_u *)&g_1479f6d58 = 127;
     *(uint64_u *)&g_1479f6d50 = 0xffffffff00000000;
@@ -465,9 +465,9 @@ void sub_1428c2010(void)
     *(ptr_u *)&g_1479f7528 = (void *)&g_1479f7510;
     *(ptr_u *)&g_14abce390 = (void *)&g_1479f7520;
     atexit(sub_1428c3560);
-    sub_1401bd1f0(((struct s_140008d40_0 *)(&g_1479f7538)), ((void *)(&g_14678d1bb)), 0);
+    sub_1401bd1f0(&g_1479f7538, &g_14678d1bb, 0);
     atexit(sub_1428c3580);
-    sub_1401bd1f0(((struct s_140008d40_0 *)(&g_1479f7548)), ((void *)(&g_14678d1bb)), 0);
+    sub_1401bd1f0(&g_1479f7548, &g_14678d1bb, 0);
     atexit(sub_1428c3590);
     *(uint128_u *)&g_1479f75a8 = 0;
     *(uint64_u *)&g_1479f75b8 = 0;
@@ -485,16 +485,16 @@ void sub_1428c2010(void)
     *(uint64_u *)&g_1479f76f8 = 0xffffffff00000000;
     *(uint32_u *)&g_1479f7708 = 0;
     *(uint32_u *)&g_1479f7714 = 1000;
-    sub_1458136e0(((struct s_141b764c0_0 *)(&g_1479f7858)));
-    sub_1458136e0(((struct s_141b764c0_0 *)(&g_1479f8048)));
-    sub_1458136e0(((struct s_141b764c0_0 *)(&g_1479f8838)));
-    sub_1458136e0(((struct s_141b764c0_0 *)(&g_1479f9028)));
-    sub_1458136e0(((struct s_141b764c0_0 *)(&g_1479f9818)));
+    sub_1458136e0(&g_1479f7858);
+    sub_1458136e0(&g_1479f8048);
+    sub_1458136e0(&g_1479f8838);
+    sub_1458136e0(&g_1479f9028);
+    sub_1458136e0(&g_1479f9818);
     atexit(sub_1428c3620);
     *(uint64_u *)&g_1479fa028 = 0;
     *(v256_u *)&g_1479fa008 = v256(0, 0, 0, 0);
     atexit(sub_1428c3670);
     *(uint64_u *)&g_1479fa050 = 0;
     *(v256_u *)&g_1479fa030 = v256(0, 0, 0, 0);
-    atexit(sub_1428c3760); return;
+    return atexit(sub_1428c3760);
 }

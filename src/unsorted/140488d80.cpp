@@ -6,7 +6,7 @@
 #include "unsorted/140488dc0.h"
 #include "unsorted/144e24ee0.h"
 
-void class_146544f20::vf15(uint8_t a2, uint32_t a3)
+int8_t class_146544f20::vf15(uint8_t a2, uint32_t a3)
 {
     uint32_t v1;
     struct s_144e25680_0 *v2;
@@ -22,5 +22,5 @@ void class_146544f20::vf15(uint8_t a2, uint32_t a3)
         v3 = 0;
     }
     this->f0x18_8 = (this->f0x18_8 & 0xfd) | v3;
-    return;
+    return v3;
 }

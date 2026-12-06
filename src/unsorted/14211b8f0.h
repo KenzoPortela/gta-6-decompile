@@ -17,9 +17,11 @@ struct class_14667fa20 * vf0(uint32_t a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14667fa20) == 12, "");
 
+struct class_14667fa20;
+
 extern const uint8_t g_14667fa20[];
 
-void class_14667ed10__vf23(void);
+struct class_14667fa20 *class_14667ed10__vf23(void);
 
 #ifdef __cplusplus
 }

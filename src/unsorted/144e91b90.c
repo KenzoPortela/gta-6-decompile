@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/144e91b90.h"
 
-float sub_144e91b90(void *a1, float a2, float a3, float a4)
+void sub_144e91b90(void *a1, float a2, float a3, float a4)
 {
-    float v1, v8;
-    uint64_t v2, v3, v4, v5, v6, v7, v9, v10, v12, v14, v15, v16, v17;
-    uint32_t v11;
+    float v1;
+    uint64_t v2, v3, v4, v5, v6, v7, v8, v9, v12, v14, v15, v16, v17;
+    uint32_t v10, v11;
     void *v13;
     uint8_t local_a0[8];
 
@@ -18,25 +18,25 @@ float sub_144e91b90(void *a1, float a2, float a3, float a4)
     *(uint32_u *)local_a0 = (uint32_t)sub_144e91d50(a2 - a4);
     v6 = sub_144e91d50(a2 + a4);
     v7 = sub_144e91d80(a3 - a4);
-    v8 = a3 + a4;
-    v9 = sub_144e91d80(v8);
+    v8 = sub_144e91d80(a3 + a4);
     if ((uint32_t)v2 > (uint32_t)v3) {
-        return v8;
+        return;
     }
     if ((uint32_t)v4 > (uint32_t)v5) {
-        return v8;
+        return;
     }
-    v10 = (uint32_t)v4;
+    v9 = (uint32_t)v4;
+    v10 = (uint32_t)v3 + 1;
     v11 = (uint64_t)(uint32_t)v5 + 1;
     *(uint64_u *)local_a0 = *(uint32_u *)local_a0;
     v12 = (uint32_t)v2;
     v13 = (void *)((uint32_t)v2 * 80 + (uint64_t)a1 + 0x130068);
     do {
         if (((v12 > (uint32_t)v6) | (v12 < *(uint64_u *)local_a0)) == 0) {
-            v14 = v10;
+            v14 = v9;
             do {
                 if (v14 >= (uint32_t)v7) {
-                    if (v14 <= (uint32_t)v9) {
+                    if (v14 <= (uint32_t)v8) {
                         v15 = 2;
                         sub_144e91db0(a1, (uint32_t)v12, (uint32_t)v14, v15);
                         goto continue_b13;
@@ -49,7 +49,7 @@ float sub_144e91b90(void *a1, float a2, float a3, float a4)
                 v14 = v14 + 1;
             } while (v11 != (uint32_t)v14);
         } else {
-            v17 = v10;
+            v17 = v9;
             do {
                 if (*(uint8_t *)(v13 + v17) == 0) {
                     sub_144e91db0(a1, (uint32_t)v12, (uint32_t)v17, 1);
@@ -59,8 +59,8 @@ float sub_144e91b90(void *a1, float a2, float a3, float a4)
         }
         v12 = v12 + 1;
         v13 = v13 + 80;
-    } while ((uint32_t)v3 + 1 != (uint32_t)v12);
-    return v8;
+    } while (v10 != (uint32_t)v12);
+    return;
 }
 
 int32_t sub_144e91d50(float a1)

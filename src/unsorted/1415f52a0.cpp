@@ -6,22 +6,22 @@
 #include "unsorted/140b44bd0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1415f52a0(void)
+struct class_1463ccc10 *sub_1415f52a0(void)
 {
     struct class_1463ccc10 *v1;
 
-    v1 = (struct class_1463ccc10 *)sub_144d9c160(136);
+    v1 = (struct class_1463ccc10 *)sub_144d9c160(136, 8);
     if (v1 != NULL) {
         ((struct class_1463ccc10 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_1463ccc10 *class_1463ccc10::ctor()
 {
     ((struct class_1463ccb30 *)((struct class_1463ccb30 *)this))->ctor();
-    this->vt = ((struct class_1463ccc10_vtbl *)((void *)&g_1463ccc10));
+    this->vt = (void *)&g_1463ccc10;
     this->f0x84_8 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 96) = v256(0, 0, 0, 0);
     return this;
 }

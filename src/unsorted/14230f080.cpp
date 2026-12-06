@@ -13,7 +13,7 @@ void sub_14230f080(struct s_14230f080_0 *a1)
     v1 = a1->f0x110_64;
     *(uint64_u *)&local_10[8] = v1;
     *(ptr_u *)local_10 = (void *)&g_1461afb30;
-    sub_145a0ed00(v1, v1 >> 32, ((struct s_141b19f00_1 *)(local_10)));
+    sub_145a0ed00(v1, v1 >> 32, local_10);
     return;
 }
 

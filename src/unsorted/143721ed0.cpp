@@ -34,10 +34,10 @@ int32_t class_1464f44f0::vf4(struct s_14004dc20_0 *a2)
     if (v3 != NULL) {
         v4 = (struct s_143721ed0_34 *)sub_140083360(v3->f0x178_32);
         if (v4 != NULL) {
-            local_48 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+            local_48 = *(uint128_t *)((void *)v1 + 112);
             sub_144dc3790(&local_48, &local_58);
             local_68 = 0;
-            if ((uint8_t)sub_141408820(((void *)(v4->f0x1d8_64)), ((uint64_t)(&local_58)), ((uint64_t)(&local_68)))   != 0) {
+            if ((uint8_t)sub_141408820(v4->f0x1d8_64) != 0) {
                 v5 = this->f0x14_f32;
                 v6 = v_fsub32x4(local_58, local_68);
                 v7 = (uint128_t)as_u32(v5 * v5);

@@ -9,18 +9,17 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144eda0b0.h"
 
-void class_1465d1310::vf1(struct s_14004dc20_0 *a2)
+uint64_t class_1465d1310::vf1(struct s_14004dc20_0 *a2)
 {
     struct s_1442ad150_32 *v1;
-    void *v2;
 
     v1 = (struct s_1442ad150_32 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 != NULL) {
-        v2 = (void *)sub_144eda700(v1->f0x9c_32);
-        if (v2 != NULL) {
-            sub_1414eda50(v2, this->f0x18_32, this->f0x1c_32);
-            sub_143c8bd60(v2, this->f0x20_32 + *(uint32_u *)&g_14abbef40, this->f0x1c_32); return;
+        v1 = (struct s_1442ad150_32 *)sub_144eda700(v1->f0x9c_32);
+        if (v1 != NULL) {
+            sub_1414eda50(v1, this->f0x18_32, this->f0x1c_32);
+            return sub_143c8bd60(v1, this->f0x20_32 + *(uint32_u *)&g_14abbef40, this->f0x1c_32);
         }
     }
-    return;
+    return (uint64_t)v1;
 }

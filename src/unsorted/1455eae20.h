@@ -65,15 +65,15 @@ struct s_1455eb100_0;
 struct s_1455eb160_0;
 struct s_1455eb1c0_0;
 
-void sub_1455eae20(void *a1, uint8_t a2);
-void sub_1455eaec0(void *a1);
-void sub_1455eaf20(struct s_1455eaf20_0 *a1);
+void *sub_1455eae20(void *a1, uint8_t a2);
+uint64_t sub_1455eaec0(void *a1);
+uint64_t sub_1455eaf20(struct s_1455eaf20_0 *a1);
 struct s_1455eafc0_0 *sub_1455eafc0(struct s_1455eafc0_0 *a1);
 void sub_1455eb0a0(struct s_1455eb0a0_0 *a1);
 void sub_1455eb100(struct s_1455eb100_0 *a1);
 void sub_1455eb160(struct s_1455eb160_0 *a1);
 void sub_1455eb1c0(struct s_1455eb1c0_0 *a1);
-void std__basic_stringstream_Tb77902bc__vf0_off152(void *a1, uint8_t a2);
+uint64_t std__basic_stringstream_Tb77902bc__vf0_off152(void *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

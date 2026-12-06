@@ -67,7 +67,7 @@
 #include "unsorted/145d2ea10.h"
 #include "unsorted/145d2ea60.h"
 
-void sub_14312b240(void)
+int32_t sub_14312b240(void)
 {
     uint64_t v1, v2, v4, v5, v6, v7, v8;
     uint32_t v3;
@@ -288,5 +288,5 @@ void sub_14312b240(void)
     *(ptr_u *)&g_148004690 = (void *)&g_148004678;
     *(ptr_u *)&g_1480046b0 = (void *)&g_148004698;
     *(ptr_u *)&g_1480046d0 = (void *)&g_1480046b8;
-    atexit(sub_14312c7f0); return;
+    return atexit(sub_14312c7f0);
 }

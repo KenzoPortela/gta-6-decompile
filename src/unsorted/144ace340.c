@@ -3,7 +3,7 @@
 #include "unsorted/144ace340.h"
 #include "unsorted/14021ae50.h"
 
-void sub_144ace340(void)
+int32_t sub_144ace340(void)
 {
     *(uint64_u *)&g_14a923f88 = 19;
     *(uint64_u *)&g_14a923ee8 = 19;
@@ -30,5 +30,5 @@ void sub_144ace340(void)
     *(uint64_u *)&g_14a923268 = 19;
     *(uint64_u *)&g_14a9231c8 = 19;
     *(uint64_u *)&g_14a923128 = 19;
-    return;
+    return 19;
 }

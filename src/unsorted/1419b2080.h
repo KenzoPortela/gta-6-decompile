@@ -6,8 +6,6 @@ extern "C" {
 #include "unsorted/1426f5a20.h"
 #define s_1419b2080_32 s_1400016d0_33
 #define s_1419b2210_33 s_1400016d0_33
-#define s_1419b2080_0 s_1401774e0_36
-#define s_1419b2210_0 s_1401774e0_36
 #define s_1419b2080_33 s_1407d4710_34
 #define s_1419b2080_34 s_1400ce820_33
 #define s_1419b2210_32 s_140001440_34
@@ -21,7 +19,9 @@ struct class_146228990 { union { struct class_146228990_vtbl *vt; uint64_t f0x0_
 struct class_146228990 * ctor(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3, uint32_t a4); struct class_146228990 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146228990) == 1040, "");
+_Static_assert(sizeof(struct class_146228990) == 1640, "");
+#define s_1419b2080_0 class_1463ca1c0
+#define s_1419b2210_0 class_1463ca1c0
 
 struct class_146663950;
 

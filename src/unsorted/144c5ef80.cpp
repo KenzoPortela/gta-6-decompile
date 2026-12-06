@@ -14,7 +14,7 @@
 #include "unsorted/1450f85a0.h"
 #include "unsorted/145227760.h"
 
-void class_146713610::vf16()
+uint64_t class_146713610::vf16()
 {
     struct s_144c5ef80_32 *v1;
     struct s_142966ee0_0 *v2;
@@ -22,10 +22,10 @@ void class_146713610::vf16()
     struct s_14062a410_0 *v4;
     uint64_t local_20;
 
-    sub_144d9c190(((struct s_140003c80_0 *)(((char *)((void *)this)) + 160)));
+    sub_144d9c190((void *)this + 160);
     this->f0x98_32 = 0;
     if (this->f0xb0_8 == 1) {
-        v1 = (struct s_144c5ef80_32 *)sub_144c549e0(((struct class_1463cd890 *)(this)));
+        v1 = (struct s_144c5ef80_32 *)sub_144c549e0(this);
         if (v1 != NULL) {
             v2 = (struct s_142966ee0_0 *)sub_144f664d0(v1->f0x9c_32);
             if (v2 != NULL) {
@@ -33,15 +33,15 @@ void class_146713610::vf16()
             }
         }
         this->f0xb0_8 = 0;
-        sub_145227d00(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)), &local_20);
-        sub_141191450(((struct s_141191450_0 *)(local_20)), this);
+        sub_145227d00((void *)this + 80, &local_20);
+        sub_141191450(local_20, this);
     }
-    v3 = ((char *)((void *)this)) + 80;
-    if ((uint8_t)sub_14503fa60(((struct s_1403805c0_0 *)(v3)), 2) == 0) {
+    v3 = (void *)this + 80;
+    if ((uint8_t)sub_14503fa60(v3, 2) == 0) {
         v4 = NULL;
     } else {
-        sub_145100600(((struct s_1403805c0_0 *)(v3)), &local_20);
+        sub_145100600(v3, &local_20);
         v4 = (struct s_14062a410_0 *)local_20;
     }
-    sub_14062a3f0(this, v4); return;
+    return sub_14062a3f0(this, v4);
 }

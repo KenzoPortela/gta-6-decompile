@@ -81,7 +81,7 @@ void sub_144ed5170(uint32_t a1, void *a2);
 void sub_144ed51e0(uint32_t a1, void *a2);
 void sub_144ed5210(struct s_144ed5210_0 *a1);
 void class_14652b870__vf8(struct class_14652b870 *self, uint32_t a2);
-void class_14652ba50__vf8(struct class_14652ba50 *self, uint32_t a2);
+int32_t class_14652ba50__vf8(struct class_14652ba50 *self, uint32_t a2);
 void sub_144ed5300(struct s_144ed5300_0 *a1);
 int8_t class_14652c420__vf1(struct class_14652c420 *self);
 void sub_144ed54f0(struct s_144ed54f0_0 *a1);

@@ -9,66 +9,69 @@
 #include "unsorted/1455311d0.h"
 #include "unsorted/1456e9e70.h"
 
-void class_146638320__vf4(struct class_146638320 *self, void *a2, void *a3, uint64_t a4)
+uint64_t class_146638320__vf4(struct class_146638320 *self, void *a2, void *a3, uint64_t a4)
 {
-    struct s_14180dfc0_32 *v1;
-    uint64_t v2, v4, v9;
-    void *v3, *v6;
-    uint8_t v5;
-    struct s_1456e9e70_0 *v7;
-    int64_t v8;
+    uint32_t v1;
+    uint64_t v2, v4, v6, v11;
+    struct s_14180dfc0_32 *v3;
+    void *v5, *v8;
+    uint8_t v7;
+    struct s_1456e9e70_0 *v9;
+    int64_t v10;
 
-    if (self->f0x40_32 == 0) {
-        v1 = (struct s_14180dfc0_32 *)self->f0x10_64;
-        if (v1 == NULL) {
-            return;
+    v1 = self->f0x40_32;
+    if (v1 == 0) {
+        v2 = v1;
+        v3 = (struct s_14180dfc0_32 *)self->f0x10_64;
+        if (v3 == NULL) {
+            return v2;
         }
-        v2 = *(uint64_u *)(v1->f0x10_64 + 32);
-        if (v2 != (uint64_t)sub_1455311d0) {
-            ((fn_t)v2)((void *)v1 + 16, a2, a3); return;
+        v4 = *(uint64_u *)(v3->f0x10_64 + 32);
+        if (v4 != (uint64_t)sub_1455311d0) {
+            return ((fn_t)v4)((void *)v3 + 16, a2, a3);
         }
-        sub_1455311d0((void *)v1 + 16, a2, a3, a4); return;
+        return sub_1455311d0((void *)v3 + 16, a2, a3, a4);
     }
-    v3 = (void *)self + 32;
-    sub_14515adb0(v3);
+    v5 = (void *)self + 32;
+    sub_14515adb0(v5);
     if ((uint32_t)a4 == 0) {
-        sub_14515ada0(v3); return;
+        return sub_14515ada0(v5);
     }
     a4 = (uint32_t)a4;
-    v4 = 0;
-    v5 = 0;
+    v6 = 0;
+    v7 = 0;
     for (;;) {
-        v6 = a2 + (v4 << 3);
-        if (*(uint64_u *)v6 == 0) {
-            v7 = (struct s_1456e9e70_0 *)self->f0x18_64;
-            v8 = sub_1456e9e70(v7, *(uint32_u *)(a3 + (v4 << 2)));
-            if (v8 < 0) {
-                v4 = v4 + 1;
-                if (v4 != a4) {
-                    v5 = 1;
+        v8 = a2 + (v6 << 3);
+        if (*(uint64_u *)v8 == 0) {
+            v9 = (struct s_1456e9e70_0 *)self->f0x18_64;
+            v10 = sub_1456e9e70(v9, *(uint32_u *)(a3 + (v6 << 2)));
+            if (v10 < 0) {
+                v6 = v6 + 1;
+                if (v6 != a4) {
+                    v7 = 1;
                     continue;
                 }
-                sub_14515ada0(v3);
+                v2 = sub_14515ada0(v5);
                 break;
             }
-            v9 = (uint64_t)v7 + v8 * 24 + 32;
-            sub_14503e5b0(*(uint64_u *)v9);
-            *(uint64_u *)v6 = *(uint64_u *)v9;
+            v11 = (uint64_t)v9 + v10 * 24 + 32;
+            sub_14503e5b0(*(uint64_u *)v11);
+            *(uint64_u *)v8 = *(uint64_u *)v11;
         }
-        v4 = v4 + 1;
-        if (a4 == v4) {
-            sub_14515ada0(v3);
-            if ((v5 & 1) != 0) break;
-            return;
+        v6 = v6 + 1;
+        if (a4 == v6) {
+            v2 = sub_14515ada0(v5);
+            if ((v7 & 1) != 0) break;
+            return v2;
         }
     }
-    v1 = (struct s_14180dfc0_32 *)self->f0x10_64;
-    if (v1 == NULL) {
-        return;
+    v3 = (struct s_14180dfc0_32 *)self->f0x10_64;
+    if (v3 == NULL) {
+        return v2;
     }
-    v2 = *(uint64_u *)(v1->f0x10_64 + 32);
-    if (v2 != (uint64_t)sub_1455311d0) {
-        ((fn_t)v2)((void *)v1 + 16, a2, a3); return;
+    v4 = *(uint64_u *)(v3->f0x10_64 + 32);
+    if (v4 != (uint64_t)sub_1455311d0) {
+        return ((fn_t)v4)((void *)v3 + 16, a2, a3);
     }
-    sub_1455311d0((void *)v1 + 16, a2, a3, a4); return;
+    return sub_1455311d0((void *)v3 + 16, a2, a3, a4);
 }

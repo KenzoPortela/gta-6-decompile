@@ -4,15 +4,15 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void sub_143ed0f50(void)
+struct class_14655f420 *sub_143ed0f50(void)
 {
     struct class_14655f420 *v1;
 
-    v1 = (struct class_14655f420 *)sub_144d9c160(16);
+    v1 = (struct class_14655f420 *)sub_144d9c160(16, 8);
     if (v1 != NULL) {
         ((struct class_14655f420 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_143ed0f80(uint64_t a1, struct class_14655f420 *a2)
@@ -25,19 +25,19 @@ void sub_143ed0f80(uint64_t a1, struct class_14655f420 *a2)
 
 struct class_14655f420 *class_14655f420::ctor()
 {
-    this->vt = ((struct class_14655f420_vtbl *)((void *)&g_14655f420));
+    this->vt = (void *)&g_14655f420;
     this->f0x8_32 = 0;
     return this;
 }
 
-void class_14655f420::vf1()
+struct class_14655f420 *class_14655f420::vf1()
 {
     struct class_14655f420 *v1;
 
     v1 = (struct class_14655f420 *)sub_144f97130(16);
     if (v1 != NULL) {
-        v1->vt = ((struct class_14655f420_vtbl *)((void *)&g_14655f420));
+        v1->vt = (void *)&g_14655f420;
         v1->f0x8_32 = this->f0x8_32;
     }
-    return;
+    return v1;
 }

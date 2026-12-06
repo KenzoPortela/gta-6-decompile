@@ -22,7 +22,11 @@ int8_t sub_14550d870(uint32_t a1)
         return v1;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v2 << 2));
-    if (((v4 >> 17) & 0x3ff) != a1 >> 22 || (v5 = v3->f0x30_32, (v4 & v5) != v5)) {
+    if (((v4 >> 17) & 0x3ff) != a1 >> 22) {
+        return v1;
+    }
+    v5 = v3->f0x30_32;
+    if ((v4 & v5) != v5) {
         return v1;
     }
     v6 = (void *)v3->f0x0_64;

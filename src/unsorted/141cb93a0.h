@@ -37,7 +37,7 @@ extern uint32_t g_149e48298;
 
 void sub_141cb93a0(uint32_t a1, uint32_t a2, uint32_t a3);
 void sub_141cb96c0(uint64_t a1, fn_t a2);
-int32_t sub_141cb9710(struct s_141cb9710_0 *a1);
+void sub_141cb9710(struct s_141cb9710_0 *a1);
 void sub_141cb9870(struct s_141cb9870_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4);
 void sub_141cb9c70(void *a1, void *a2, uint64_t a3);
 

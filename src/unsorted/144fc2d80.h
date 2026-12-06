@@ -35,10 +35,10 @@ struct s_1403ca990_0;
 #define s_144fc3220_0 class_1465e87d0
 struct class_1465e87d0;
 
-void sub_144fc2d90(struct s_144fc2d90_0 *a1, struct s_144fc2d90_1 *a2);
+uint64_t sub_144fc2d90(struct s_144fc2d90_0 *a1, struct s_144fc2d90_1 *a2);
 int8_t sub_144fc30b0(uint8_t a1);
 int8_t class_1465e8640__vf6(struct class_1465e8640 *self);
-int32_t sub_144fc30d0(struct s_144fc30d0_0 *a1, float a2, uint8_t a3);
+void sub_144fc30d0(struct s_144fc30d0_0 *a1, float a2, uint8_t a3);
 int8_t sub_144fc3130(uint32_t a1, void *a2, void *a3, uint32_t a4);
 int8_t sub_144fc3220(struct s_144fc3220_0 *a1, uint8_t a2);
 

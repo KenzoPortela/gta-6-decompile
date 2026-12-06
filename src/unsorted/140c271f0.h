@@ -146,9 +146,9 @@ struct s_140c27c80_1;
 
 extern const uint8_t g_14675ace4[];
 
-void sub_140c271f0(struct s_140c271f0_0 *a1, struct s_140c27200_2 *a2);
+uint64_t sub_140c271f0(struct s_140c271f0_0 *a1, struct s_140c27200_2 *a2);
 uint64_t sub_140c27200(struct s_140c27200_0 *a1, uint64_t a2, struct s_140c27200_2 *a3);
-void sub_140c27280(void *a1, struct s_140c27280_1 *a2, uint64_t a3);
+int32_t sub_140c27280(void *a1, struct s_140c27280_1 *a2, uint64_t a3);
 int32_t sub_140c272e0(struct s_140c272f0_0 *a1, void *a2, uint64_t a3);
 int32_t sub_140c272f0(struct s_140c272f0_0 *a1, uint64_t a2, void *a3);
 void *sub_140c275f0(struct s_140c275f0_0 *a1, uint64_t a2);

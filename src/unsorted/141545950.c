@@ -6,10 +6,11 @@
 #include "unsorted/141545b30.h"
 #include "unsorted/141545c40.h"
 
-void sub_141545950(struct s_141545950_0 *a1, struct s_141545b30_1 *a2)
+int32_t sub_141545950(struct s_141545950_0 *a1, struct s_141545b30_1 *a2)
 {
     void *v1, *v2, *v3, *v4, *v5, *v7, *v9;
     v256_t v6, v8;
+    uint64_t v10;
 
     sub_141545ae0(a1, a2);
     v1 = (void *)a1 + 208;
@@ -47,9 +48,9 @@ void sub_141545950(struct s_141545950_0 *a1, struct s_141545b30_1 *a2)
     *(v256_u *)v9 = *(v256_u *)((void *)a1 + 584);
     *(v256_u *)v7 = *(v256_u *)((void *)a1 + 552);
     *(v256_u *)v5 = *(v256_u *)((void *)a1 + 520);
-    sub_14080b790(v2);
+    v10 = sub_14080b790(v2);
     a1->f0x270_32 = 0;
-    return;
+    return v10;
 }
 
 void sub_141545ae0(struct s_141545ae0_0 *a1, struct s_141545b30_1 *a2)

@@ -4,13 +4,16 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/144965020.h"
 
-void sub_144965160(struct s_144965160_0 *a1, uint8_t a2)
+int32_t sub_144965160(struct s_144965160_0 *a1, uint8_t a2)
 {
-    a1->f0x90_16 = (a1->f0x90_32 & 0xfffffffd) + ((uint64_t)a2 << 1);
-    return;
+    uint32_t v1;
+
+    v1 = (a1->f0x90_32 & 0xfffffffd) + ((uint64_t)a2 << 1);
+    a1->f0x90_16 = v1;
+    return v1;
 }
 
-void sub_144965180(void *a1)
+int32_t sub_144965180(void *a1)
 {
     struct s_144965180_32 *v1;
     uint64_t v2, v4, v5;
@@ -30,6 +33,5 @@ void sub_144965180(void *a1)
             v3 = (struct s_144965180_33 *)local_8;
         }
     }
-    sub_144965160(v3->f0x10_64, v1->f0x8_32 != 0);
-    return;
+    return sub_144965160(v3->f0x10_64, v1->f0x8_32 != 0);
 }

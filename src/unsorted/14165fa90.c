@@ -12,8 +12,8 @@
 
 void sub_14165fa90(struct s_14165fa90_0 *a1, uint64_t a2)
 {
-    float v1;
-    uint64_t v2, v3, v4, v5;
+    float v1, v3;
+    uint64_t v2, v4, v5, v6;
     uint8_t local_128[158];
     uint8_t local_88[16];
 
@@ -32,9 +32,10 @@ void sub_14165fa90(struct s_14165fa90_0 *a1, uint64_t a2)
     *(uint64_u *)&local_128[136] = 0;
     sub_144f03b10(local_128, 1, 0, 26, 0);
     if (*(uint8_t *)&local_128[157] == 0) {
+        v3 = 1.0f - v1;
         do {
-            v3 = sub_144f048d0(*(uint64_u *)*(uint64_u *)&local_128[96], *(uint32_u *)&local_128[104]) + 16;
-            *(float_u *)v3 = (1.0f - v1) * *(float_u *)v3;
+            v4 = sub_144f048d0(*(uint64_u *)*(uint64_u *)&local_128[96], *(uint32_u *)&local_128[104]) + 16;
+            *(float_u *)v4 = v3 * *(float_u *)v4;
             sub_144f034f0(local_128);
         } while (*(uint8_t *)&local_128[157] != 1);
     }
@@ -50,8 +51,8 @@ void sub_14165fa90(struct s_14165fa90_0 *a1, uint64_t a2)
     sub_144f03b10(local_128, 1, 1, 26, 0);
     if (*(uint8_t *)&local_128[157] == 0) {
         do {
-            v4 = sub_144f048d0(*(uint64_u *)*(uint64_u *)&local_128[96], *(uint32_u *)&local_128[104]) + 16;
-            *(float_u *)v4 = v1 * *(float_u *)v4;
+            v5 = sub_144f048d0(*(uint64_u *)*(uint64_u *)&local_128[96], *(uint32_u *)&local_128[104]) + 16;
+            *(float_u *)v5 = v1 * *(float_u *)v5;
             sub_144f034f0(local_128);
         } while (*(uint8_t *)&local_128[157] != 1);
     }
@@ -67,8 +68,8 @@ void sub_14165fa90(struct s_14165fa90_0 *a1, uint64_t a2)
     sub_144f03b10(local_128, 1, 2, 26, 0);
     if (*(uint8_t *)&local_128[157] == 0) {
         do {
-            v5 = sub_144f048d0(*(uint64_u *)*(uint64_u *)&local_128[96], *(uint32_u *)&local_128[104]) + 16;
-            *(float_u *)v5 = 0.0f * *(float_u *)v5;
+            v6 = sub_144f048d0(*(uint64_u *)*(uint64_u *)&local_128[96], *(uint32_u *)&local_128[104]) + 16;
+            *(float_u *)v6 = 0.0f * *(float_u *)v6;
             sub_144f034f0(local_128);
         } while (*(uint8_t *)&local_128[157] != 1);
     }

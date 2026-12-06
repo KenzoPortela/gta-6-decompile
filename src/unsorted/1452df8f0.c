@@ -125,18 +125,18 @@ void sub_1452df8f0(void)
             }
         }
         v25 = ((v24 & 0xf) << 4) + ((uint64_t)(v24 >> 4) * 272 + (uint64_t)v16);
-        if (v25 == (uint64_t)(*(uint32_u *)&g_1477ae3e8 & 0xfffffff) * 272 + *(uint64_u *)&g_1477ae3f0) break;
         v21 = (void *)(v25 + 16);
+        if (v25 == (uint64_t)(*(uint32_u *)&g_1477ae3e8 & 0xfffffff) * 272 + *(uint64_u *)&g_1477ae3f0) break;
         v18 = v24;
     }
     sfence();
     return;
 }
 
-void class_146471050__vf2(struct class_146471050 *self, struct s_1452dfb90_1 *a2, uint32_t a3, uint64_t a4)
+uint64_t class_146471050__vf2(struct class_146471050 *self, struct s_1452dfb90_1 *a2, uint32_t a3, uint64_t a4)
 {
     struct s_1452dfb90_32 *v1;
-    uint32_t v2;
+    uint32_t v2, v3;
     uint32_t local_2c;
 
     v1 = (struct s_1452dfb90_32 *)sub_144e40400(a2->f0xe0_32);
@@ -147,7 +147,9 @@ void class_146471050__vf2(struct class_146471050 *self, struct s_1452dfb90_1 *a2
         v2 = v1->f0x3fc_32;
         sub_144ff5d30(&local_2c, v2);
         self->f0xe0_32 = local_2c;
-        self->f0x128_8 = (self->f0x128_8 & 0xf7) | (((v2 < 0xfffc0000) & (uint8_t)((v2 >> 16) & 1)) << 3);
+        v3 = (v2 >> 16) & 1;
+        self->f0x128_8 = (self->f0x128_8 & 0xf7) | (((v2 < 0xfffc0000) & (uint8_t)v3) << 3);
+        v1 = (struct s_1452dfb90_32 *)(uint64_t)v3;
     }
-    return;
+    return (uint64_t)v1;
 }

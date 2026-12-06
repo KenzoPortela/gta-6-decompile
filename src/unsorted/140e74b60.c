@@ -407,19 +407,21 @@ void sub_140e74f90(uint64_t a1, struct s_140e74f90_1 *a2, void *a3, uint64_t a4,
 
 void sub_140e756b0(struct class_1465ad8e0 *a1, uint8_t a2, void *a3)
 {
-    uint32_t v1;
-    int32_t v2;
+    uint8_t v1;
+    uint32_t v2;
+    int32_t v3;
 
-    v1 = 0;
+    v1 = (a2 & 8) >> 3;
+    v2 = 0;
     do {
-        if (sub_1406104c0(a1, v1, (a2 & 8) >> 3) == 0) goto continue_b2;
-        if ((uint8_t)sub_140e74f70(a1, v1) == 0) goto continue_b2;
-        v2 = (uint32_t)sub_1441453b0(a1, v1, 0);
-        if (v2 != -1) {
-            *(uint8_t *)(a3 + v2) = 1;
+        if (sub_1406104c0(a1, v2, v1) == 0) goto continue_b2;
+        if ((uint8_t)sub_140e74f70(a1, v2) == 0) goto continue_b2;
+        v3 = (uint32_t)sub_1441453b0(a1, v2, 0);
+        if (v3 != -1) {
+            *(uint8_t *)(a3 + v3) = 1;
         }
     continue_b2:
-        v1 = v1 + 1;
-    } while (v1 != 19);
+        v2 = v2 + 1;
+    } while (v2 != 19);
     return;
 }

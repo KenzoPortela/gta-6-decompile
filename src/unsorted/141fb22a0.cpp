@@ -5,8 +5,8 @@
 
 uint64_t class_1462fd480::sub_141fb22a0()
 {
-    if ((uint8_t)this->vt->vf58(this)   != 0) {
-        if ((uint32_t)this->vt->vf59(this)   == 9 && this->f0x28_32 <= 1) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf58)(this)   != 0) {
+        if (((uint32_t (*)(FD_ANYARGS))this->vt->vf59)(this)   == 9 && this->f0x28_32 <= 1) {
             return this->vt->vf128(this, 0xc26722d233648ae7);
         }
     }

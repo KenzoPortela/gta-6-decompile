@@ -43,10 +43,10 @@ void *sub_144eca520(struct s_144eca520_0 *a1, int32_t a2, void *a3)
             v13 = *(int16_u *)v12;
         } while (v13 < a2 || v3 <= v13);
         v14 = (uint64_t)v12 - (uint64_t)v9;
+        v8 = v14 >> 2;
         if ((uint32_t)((uint64_t)v14 >> 2) == -1) {
             return v9;
         }
         sub_144eca520(a1, (uint32_t)*(int16_u *)(v9 + ((uint64_t)(uint32_t)((uint64_t)v14 >> 2) << 2) + 2), a3);
-        v8 = v14 >> 2;
     }
 }

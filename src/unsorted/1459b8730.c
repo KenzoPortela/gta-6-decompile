@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1459b8730.h"
 #include "unsorted/140001000.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1402f0b40.h"
 #include "unsorted/14040bde0.h"
 #include "unsorted/1449a9630.h"
@@ -24,7 +24,7 @@ void sub_1459b8730(struct class_1466c1120 *a1, struct s_1459b8730_1 *a2)
     uint128_t local_38;
 
     local_5c = 0;
-    ((uint64_t (*)(FD_ANYARGS))sub_1459b8970)(a1, a2, &local_58, &local_5c,   &v1);
+    sub_1459b8970(a1, a2, &local_58, &local_5c,   &v1);
     sub_1453e5ef0(a1, f32_min_x86(a1->f0x1d4_f32, 10.0f));
     if (2.0f > as_f32((uint32_t)v1)) {
         sub_1453e5ef0(a1, f32_min_x86(a1->f0x1d4_f32, 5.0f));

@@ -1,12 +1,13 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14200fc80.h"
+#include "unsorted/14032b490.h"
 #include "unsorted/1409ad240.h"
 #include "unsorted/141d87ef0.h"
 #include "unsorted/144ff02e0.h"
+#include "unsorted/144ff03c0.h"
 
-void class_1463deb50::vf13()
+struct s_14032b530_0 *class_1463deb50::vf13()
 {
-    sub_144ff02e0(((struct class_1463dd760 *)(this)), 33, ((uint64_t)(sub_1409ad240)), 0, 0);
-    return;
+    return (struct s_144ff03c0_16 *)sub_144ff02e0(this, 33, sub_1409ad240, 0, 0);
 }

@@ -173,7 +173,9 @@ void *sub_144a5fd60(struct s_144a5fd60_0 *a1, struct s_144dc7dd0_0 *a2, uint64_t
             v11 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v9 >> 17) & 0x1f) << 3));
             if (v11 == NULL) goto continue_b30;
             v12 = *(uint32_u *)(v11->f0x28_64 + (v10 << 2));
-            if (((v12 >> 17) & 0x3ff) != v9 >> 22 || (v13 = v11->f0x30_32, (v12 & v13) != v13)) goto continue_b30;
+            if (((v12 >> 17) & 0x3ff) != v9 >> 22) goto continue_b30;
+            v13 = v11->f0x30_32;
+            if ((v12 & v13) != v13) goto continue_b30;
             v14 = (void *)v11->f0x0_64;
             if (v14 == NULL) goto continue_b30;
             v15 = v14 + (uint32_t)v10 * v11->f0x8_32;

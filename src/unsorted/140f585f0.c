@@ -7,11 +7,11 @@
 int8_t sub_140f585f0(struct s_140f585f0_0 *a1)
 {
     uint8_t v1;
-    int32_t v2;
+    uint32_t v2;
     bool v3, v4;
 
     v1 = a1->f0x2b_8;
-    if (__builtin_expect(!!(v1 >= 5), 1)) {
+    if (v1 >= 5) {
         return 0;
     }
     v2 = *(uint32_u *)&g_146d82748 - 24;

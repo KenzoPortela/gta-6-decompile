@@ -20,7 +20,7 @@ int32_t sub_1422a3550(void)
             if (v4 == NULL) goto continue_b5;
             do {
                 v5 = (struct s_1422a3550_32 *)v4->f0x18_64;
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 32);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = *(uint32_u *)&g_1474f7448;

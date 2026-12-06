@@ -3,7 +3,7 @@
 #include "unsorted/14572dcd0.h"
 #include "unsorted/1410a1f60.h"
 
-void sub_14572dcd0(uint64_t a1, struct s_1410a1f70_0 *a2)
+int8_t sub_14572dcd0(uint64_t a1, struct s_1410a1f70_0 *a2)
 {
-    sub_1410a1f60(__noarg, a2); return;
+    return sub_1410a1f60(__noarg, a2);
 }

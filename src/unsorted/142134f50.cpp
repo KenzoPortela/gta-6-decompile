@@ -9,7 +9,7 @@ int32_t class_1466a9750::vf28()
 {
     uint32_t v1;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     if (sub_140dffb70(this->f0x268_32) == 0) {
         v1 = 1;
     } else {

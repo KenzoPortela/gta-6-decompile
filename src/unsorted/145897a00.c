@@ -17,7 +17,7 @@ void *sub_145897a00(void *a1)
         local_18 = *(uint128_u *)a1;
         v2 = (struct s_145897a00_33 *)sub_141a0d9a0(v1->f0x20_64, &local_18);
         if (v2 != NULL) {
-            if ((uint16_t)VCALL(v2, 1)(v2)   == 6) {
+            if (((uint16_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2)   == 6) {
                 return (void *)v2->f0x60_64;
             }
         }

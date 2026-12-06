@@ -9,8 +9,8 @@ void *sub_14498e400(uint32_t a1)
     struct s_14498e400_32 *v1;
     int32_t v2;
     void *v3, *v4, *v12, *v13;
-    uint64_t v5, v6, v14;
-    uint32_t v7, v8, v10, v11, v15;
+    uint64_t v5, v6, v14, v15;
+    uint32_t v7, v8, v10, v11, v16;
     struct s_14498e400_33 *v9;
 
     if (a1 == 0) {
@@ -54,17 +54,18 @@ void *sub_14498e400(uint32_t a1)
     }
     v12 = (void *)v1->f0x18_64;
     v13 = *(ptr_u *)&g_14ab83ec0;
-    v14 = 0;
+    v14 = (uint64_t)v11 << 2;
+    v15 = 0;
     do {
-        v15 = *(uint32_u *)(v12 + v14);
-        v9 = v13 + v15;
-        if (*(uint32_u *)((v15 != 0 ? (uint64_t)v9 : (uint64_t)v15) + 32) != a1) goto continue_14498e45d;
+        v16 = *(uint32_u *)(v12 + v15);
+        v9 = v13 + v16;
+        if (*(uint32_u *)((v16 != 0 ? (uint64_t)v9 : (uint64_t)v16) + 32) != a1) goto continue_14498e45d;
         if (v9 == NULL) {
             return NULL;
         }
         return v9->f0x19_8 != 0 ? (void *)v9 : NULL;
     continue_14498e45d:
-        v14 = v14 + 4;
-    } while ((uint64_t)v11 << 2 != v14);
+        v15 = v15 + 4;
+    } while (v14 != v15);
     return NULL;
 }

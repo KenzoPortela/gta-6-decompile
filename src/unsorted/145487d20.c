@@ -21,6 +21,7 @@ int8_t sub_145487d20(struct s_145487d20_0 *a1, void *a2, void *a3)
         v7 = v_fmul32x4(v6, *(uint128_u *)a1);
         v8 = movemask32x4(v_fcmp_olt32x4(u128(0x358637bd358637bd, 0x358637bd358637bd), v7));
         v9 = ~(uint8_t)v8;
+        rax = ((uint64_t)v8 & 0xffffffffffffff00) | v9;
         if ((v9 & 7) != 0) {
             return 0;
         }
@@ -33,7 +34,6 @@ int8_t sub_145487d20(struct s_145487d20_0 *a1, void *a2, void *a3)
         v16 = v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7));
         if ((v_fcmp_ugt32x4(v16, u128(0x3f8000003f800000, 0x3f8000003f800000)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
             *(uint128_t *)a3 = *(uint128_t *)a2;
-            rax = ((uint64_t)v8 & 0xffffffffffffff00) | v9;
             return 1;
         }
         v17 = rsqrtps(v16);

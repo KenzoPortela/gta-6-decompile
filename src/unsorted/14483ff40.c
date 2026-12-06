@@ -5,7 +5,7 @@
 #include "unsorted/140358c00.h"
 #include "unsorted/140a2a120.h"
 
-int8_t sub_14483ff40(void)
+void sub_14483ff40(void)
 {
     uint8_t v1;
     uint64_t v2;
@@ -23,5 +23,5 @@ int8_t sub_14483ff40(void)
         *(uint8_t *)&g_149ed8878 = v1;
         *(uint8_t *)&g_149ed8879 = 255;
     }
-    return v1;
+    return;
 }

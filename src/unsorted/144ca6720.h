@@ -52,7 +52,7 @@ extern uint64_t g_146de9460;
 void *class_14671cec0__vf4(uint64_t a1, void *a2);
 struct class_14659e650 *class_14671cec0__vf5(void);
 struct class_14659e650 *class_14671d700__vf5(void);
-void sub_144ca6870(void);
+struct class_14671ce90 *sub_144ca6870(void);
 void sub_144ca68a0(uint64_t a1, struct class_14671ce90 *a2);
 void *class_14671ce90__vf4(uint64_t a1, void *a2);
 struct class_14659e650 *class_14671ce90__vf5(void);

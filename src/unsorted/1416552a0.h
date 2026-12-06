@@ -19,9 +19,9 @@ struct s_1400016d0_33;
 struct s_141655360_0;
 struct s_1400016d0_33;
 
-uint64_t sub_1416552a0(struct s_141655380_0 *a1, struct s_1416552e0_1 *a2);
-uint64_t sub_1416552e0(struct s_141655380_0 *a1, struct s_1416552e0_1 *a2, uint64_t a3, uint8_t a4, uint8_t a5);
-int32_t sub_141655360(struct s_141655360_0 *a1, uint64_t a2, uint8_t a3, uint8_t a4);
+void sub_1416552a0(struct s_141655380_0 *a1, struct s_1416552e0_1 *a2);
+void sub_1416552e0(struct s_141655380_0 *a1, struct s_1416552e0_1 *a2, uint64_t a3, uint8_t a4, uint8_t a5);
+void sub_141655360(struct s_141655360_0 *a1, uint64_t a2, uint8_t a3, uint8_t a4);
 
 #ifdef __cplusplus
 }

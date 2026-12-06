@@ -26,7 +26,7 @@ struct s_1447900a0_0;
 #define s_144f64640_0 class_146696f80
 struct class_146696f80;
 
-uint128_t sub_14478ff20(struct s_14478ff20_0 *a1, void *a2);
+void sub_14478ff20(struct s_14478ff20_0 *a1, void *a2);
 float sub_14478ffc0(struct s_14478ffc0_0 *a1, struct s_14478ffc0_1 *a2);
 float sub_1447900a0(struct s_1447900a0_0 *a1, void *a2, void *a3, void *a4);
 float sub_144790450(struct s_144f64640_0 *a1, uint32_t a2, struct s_144790450_2 *a3, struct s_144790450_3 *a4, uint32_t a5);

@@ -74,7 +74,7 @@ int8_t sub_1443a6420(struct class_1465f48b0 *a1, uint64_t a2)
     sub_144ee9ae0(v4, v3, 0x4000, 1, 1);
     sub_1425af4c0();
     if (*(uint8_t *)&g_14aa31c54 == 1) {
-        if ((uint8_t)a1->vt->vf17(a1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf17)(a1)   == 0) {
             __trap("bp");
         }
     }

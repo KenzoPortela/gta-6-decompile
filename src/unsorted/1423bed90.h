@@ -69,7 +69,7 @@ struct s_1423bf300_1;
 
 void sub_1423bed90(struct s_1423bed90_0 *a1, void *a2, uint32_t a3);
 void sub_1423bef80(struct s_1423bef80_0 *a1);
-int32_t sub_1423bf060(struct s_1423bf060_0 *a1);
+void sub_1423bf060(struct s_1423bf060_0 *a1);
 void sub_1423bf080(void *a1);
 int8_t sub_1423bf2e0(uint32_t a1, uint64_t a2);
 void sub_1423bf2f0(struct s_1423bf2f0_0 *a1);

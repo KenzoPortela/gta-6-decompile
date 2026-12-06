@@ -20,7 +20,7 @@
 #include "unsorted/1454bc570.h"
 #include "unsorted/1455db8cc.h"
 
-float sub_145af7060(void)
+void sub_145af7060(void)
 {
     *(uint64_u *)&g_1492e1a44 = 0x3f800000;
     *(uint32_u *)&g_1492e1a4c = 0;
@@ -29,10 +29,10 @@ float sub_145af7060(void)
     *(uint64_u *)((void *)&g_1492e1a54 + 8) = 0x3e4ccccd3a83126f;
     *(uint64_u *)&g_1492e1a64 = 0x3f80000000000000;
     *(uint32_u *)&g_1492e1a6c = 0x41f00000;
-    return 1.0f;
+    return;
 }
 
-double sub_145af70b0(void)
+void sub_145af70b0(void)
 {
     v256_t v1;
 
@@ -44,7 +44,7 @@ double sub_145af70b0(void)
     *(v256_u *)&g_149e494c4 = v1;
     *(uint64_u *)&g_149e494e4 = 0x53f000000;
     *(uint64_u *)((void *)&g_149e494e4 + 8) = 0x30000000a;
-    return 34359746496.0;
+    return;
 }
 
 struct s_145af7110_0 *sub_145af7110(struct s_145af7110_0 *a1)
@@ -79,7 +79,7 @@ struct s_145af7170_0 *sub_145af7170(struct s_145af7170_0 *a1)
     return a1;
 }
 
-uint128_t sub_145af7230(void)
+void sub_145af7230(void)
 {
     *(uint64_u *)&g_149e497c8 = 0x3f8000003f800000;
     *(uint32_u *)&g_149e497d0 = 0;
@@ -89,10 +89,10 @@ uint128_t sub_145af7230(void)
     *(uint64_u *)&g_149e497e8 = 0x4348000043470000;
     *(uint32_u *)&g_149e497f0 = 0x3dcccccd;
     *(uint8_t *)&g_149e497f4 = 1;
-    return u128(0x3f8000003f800000, 0x3f8000003f800000);
+    return;
 }
 
-int8_t sub_145af7290(void)
+void sub_145af7290(void)
 {
     *(uint32_u *)&g_1492e1a7c = 0x42c80000;
     *(uint8_t *)&g_1492e1a80 = 0;
@@ -104,5 +104,5 @@ int8_t sub_145af7290(void)
     *(uint8_t *)&g_1492e1aa4 = 1;
     *(uint64_u *)&g_1492e1aa8 = 0x42c8000040000000;
     *(uint64_u *)((void *)&g_1492e1aa8 + 8) = 0x3e4ccccd3a83126f;
-    return 1;
+    return;
 }

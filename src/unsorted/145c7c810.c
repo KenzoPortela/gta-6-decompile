@@ -19,12 +19,12 @@ void sub_145c7c810(void)
     return;
 }
 
-uint128_t sub_145c7c840(void)
+void sub_145c7c840(void)
 {
     *(v256_u *)&g_14a15e20c = v256(0, 0, 0, 0);
     *(v256_u *)&g_14a15e200 = v256(0, 0, 0, 0);
     *(uint64_u *)&g_14a15e22c = 0x4040000040400000;
     *(uint32_u *)&g_14a15e234 = 0;
     *(uint8_t *)&g_14a15e238 = *(uint8_t *)&g_14a15e238 & 0x80;
-    return 0;
+    return;
 }

@@ -7,6 +7,6 @@ int8_t class_1464ce790::vf54()
 {
     uint8_t v1;
 
-    v1 = (uint8_t)this->vt->vf149(this)   ^ 1;
+    v1 = ((uint8_t (*)(FD_ANYARGS))this->vt->vf149)(this)   ^ 1;
     return v1;
 }

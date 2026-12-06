@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145aeb550.h"
+#include "unsorted/140003fc0.h"
 #include "unsorted/140008d30.h"
 #include "unsorted/1406c0420.h"
 #include "unsorted/141d3e5d0.h"
@@ -9,26 +10,24 @@
 #include "unsorted/1450f75c0.h"
 #include "unsorted/1450f7620.h"
 
-void sub_145aeb550(uint64_t a1, uint64_t a2, struct s_145aeb570_1 *a3)
+struct s_1450f7570_16 *sub_145aeb550(uint64_t a1, uint64_t a2, struct s_145aeb570_1 *a3)
 {
     uint64_t local_8;
 
     local_8 = 0;
-    sub_145aeb570(&local_8, a3);
-    return;
+    return (struct s_1450f7570_16 *)sub_145aeb570(&local_8, a3);
 }
 
-void sub_145aeb570(void *a1, struct s_145aeb570_1 *a2)
+struct s_1450f7570_16 *sub_145aeb570(void *a1, struct s_145aeb570_1 *a2)
 {
     uint8_t local_38[24];
 
     *(uint64_u *)a1 = *(uint64_u *)(a2->f0x0_64 + 8);
-    sub_1450f7620(((struct s_1401cbc20_1 *)(local_38)), ((void *)(a2->f0x0_64)), a2->f0x10_64, a2->f0x8_32);
-    sub_145aeb5d0(((struct class_1465603a8 *)(*(uint64_u *)a1)), local_38);
-    sub_1450f75c0(((void *)(a2->f0x0_64)));
+    sub_1450f7620(local_38, a2->f0x0_64, a2->f0x10_64, a2->f0x8_32);
+    sub_145aeb5d0(*(uint64_u *)a1, local_38);
+    sub_1450f75c0(a2->f0x0_64);
     *(uint64_u *)a2->f0x0_64 = 0;
-    sub_1450f7570(*(uint64_u *)&local_38[16]);
-    return;
+    return (struct s_1450f7570_16 *)sub_1450f7570(*(uint64_u *)&local_38[16]);
 }
 
 void sub_145aeb5d0(struct class_1465603a8 *a1, void *a2)
@@ -42,6 +41,6 @@ void sub_145aeb5d0(struct class_1465603a8 *a1, void *a2)
 struct class_1465603a8 *class_1465603a8::ctor_2(void *a2)
 {
     ((struct class_146560770 *)((struct class_146560770 *)this))->ctor_2(a2);
-    this->vt = ((struct class_1465603a8_vtbl *)((void *)&g_1465603a8));
+    this->vt = (void *)&g_1465603a8;
     return this;
 }

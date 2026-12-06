@@ -17,7 +17,7 @@ void *sub_14548f2d0(struct s_14548f2d0_0 *a1, uint16_t a2, uint32_t a3)
     for (;;) {
         if (v2 == NULL) break;
         if (v2->f0x8_16 != a2) goto continue_b3;
-        if ((uint8_t)VCALL(v2, 6)(v2)   == 0 && v2->f0x10_32 == a3) break;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 0 && v2->f0x10_32 == a3) break;
     continue_b3:
         v2 = (struct s_14548f2d0_32 *)v2->f0x28_64;
     }

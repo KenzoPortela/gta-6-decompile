@@ -10,8 +10,8 @@ void sub_140032130(void *a1, uint64_t a2)
     struct s_140032130_32 *rax;
     void *v1, *v2, *v4, *v10, *v11, *v17, *v22, *v32, *v45;
     struct s_140032130_33 *v3;
-    uint64_t v5, v6, v8, v12, v18, v24, v25, v27, v31, v34, v36, v38, v43, v47, v48, v49, v51;
-    uint8_t v7, v23, v33, v35, v42;
+    uint64_t v5, v6, v8, v12, v18, v24, v25, v27, v31, v35, v36, v38, v43, v47, v48, v49, v51;
+    uint8_t v7, v23, v33, v34, v42;
     struct s_140032130_34 *v9;
     struct s_140032130_32 *v13, *v19, *v26, *v37, *v44, *v50;
     uint32_t v14, v15, v20, v21, v28, v29, v30, v39, v40, v41, v46;
@@ -23,7 +23,7 @@ void sub_140032130(void *a1, uint64_t a2)
     v3 = *(ptr_u *)v2;
     v4 = a1 + 0x12780;
     if (v3 == NULL) {
-        ((uint64_t (*)(FD_ANYARGS))sub_140188430)(v4,   &rax);
+        ((void (*)(FD_ANYARGS))sub_140188430)(v4,   &rax);
         v3 = *(ptr_u *)v2;
     }
     v5 = 0x6430;
@@ -119,16 +119,16 @@ void sub_140032130(void *a1, uint64_t a2)
     if ((a2 >> 37) & 1) {
         v32 = v1 + 91;
         v33 = *(uint8_t *)v32;
+        v34 = v33;
         if (v33 != 0) {
-            v34 = 0;
-            v35 = v33;
+            v35 = 0;
             do {
-                v36 = *(uint64_u *)(a1 + (v34 << 3) + 0xda80);
+                v36 = *(uint64_u *)(a1 + (v35 << 3) + 0xda80);
                 v37 = (struct s_140032130_32 *)v3->f0x18_64;
-                v38 = *(uint8_t *)(v1 + 90) + v34;
+                v38 = *(uint8_t *)(v1 + 90) + v35;
                 if ((uint64_t)v37 >= v3->f0x30_64) {
                     VCALL(v3, 46)(v3, v38, v36);
-                    v35 = *(uint8_t *)v32;
+                    v34 = *(uint8_t *)v32;
                 } else {
                     v39 = *(uint32_u *)((void *)v3 + ((uint64_t)(uint32_t)v38 << 2) + 324);
                     if (v39 > 0x3fffffff) {
@@ -142,8 +142,8 @@ void sub_140032130(void *a1, uint64_t a2)
                     v37->f0x4_64 = v36;
                     v3->f0x18_64 = (uint64_t)v37 + 12;
                 }
-                v34 = v34 + 1;
-            } while (v34 < v35);
+                v35 = v35 + 1;
+            } while (v35 < v34);
         }
     }
     if (!((a2 >> 38) & 1)) {

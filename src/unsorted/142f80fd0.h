@@ -3,7 +3,6 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_142f80fd0_33 s_1400199d0_0
 #define s_142f80fd0_0 s_1403c5660_0
 #define s_142f80fd0_32 s_1417eac60_1
 #define s_142f80fd0_34 s_140001440_34
@@ -18,10 +17,11 @@ struct s_142f80fd0_36 {
     union { uint32_t f0x54_32; float f0x54_f32; };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_142f80fd0_36) == 88, "");
+#define s_142f80fd0_33 class_14633aab0
 
 struct s_1403c5660_0;
 
-void sub_142f80fd0(struct s_142f80fd0_0 *a1);
+uint64_t sub_142f80fd0(struct s_142f80fd0_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -61,7 +61,7 @@ struct class_14667b360 *sub_1400c2400(struct s_1400c2400_0 *a1)
     VCALL(a1, 2)(a1, local_188);
     v3 = (struct class_14667b090 *)sub_144f97130(112);
     local_e8 = u128(0x3f8000003f800000, 0x3f8000003f800000);
-    class_14667b090__ctor(v3, &local_e8);
+    ((struct class_14667b090 *)(v3))->ctor(&local_e8);
     v3->f0x18_32 = 0xc21c1aec;
     VCALL(a1, 16)(a1, &local_f8);
     local_148 = local_f8;
@@ -215,7 +215,7 @@ struct class_14667b360 *sub_1400c2400(struct s_1400c2400_0 *a1)
     if (a1->f0x13_8 == 1) {
         v52 = (struct class_14667b090 *)sub_144f97130(112);
         local_128 = u128(0x3c23d70a3c23d70a, 0x3c23d70a3c23d70a);
-        class_14667b090__ctor(v52, &local_128);
+        ((struct class_14667b090 *)(v52))->ctor(&local_128);
         v52->f0x11_8 = v52->f0x11_8 | 0x80;
         v52->f0x18_32 = 0x329617b0;
         sub_1450349c0(((struct s_14002eb40_35 *)(v2)), a1->f0x1a_16, ((struct s_14002eb40_35 *)(v52)), 1, 0);

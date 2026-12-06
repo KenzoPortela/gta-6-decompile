@@ -24,7 +24,7 @@ extern uint64_t g_14aaf4128;
 extern uint16_t g_14aaf4130;
 extern uint16_t g_14aaf4132;
 
-uint64_t sub_141da68b0(struct s_141da68b0_0 *a1);
+void sub_141da68b0(struct s_141da68b0_0 *a1);
 void sub_141da6c40(struct s_141da6c40_0 *a1);
 void sub_141da7030(struct s_141da7030_0 *a1);
 

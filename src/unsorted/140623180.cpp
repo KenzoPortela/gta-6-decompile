@@ -43,11 +43,11 @@ int32_t class_1463193d0::vf14(struct s_14052fe70_1 *a2)
             sub_141b467b0(v3, a2, v5, ((uint64_t)("directionArrow")), 9, 0, 0);
             sub_14052fbe0(v3->f0x0_32, ((void *)(v3->f0x8_64)), ((struct class_14658ff50 *)(local_30)), 9);
             sub_14052fcd0(((struct s_14052fd40_0 *)(local_40)), ((struct s_14052fd10_1 *)(local_30)));
-            class_1461ac380__dtor((struct class_1461ac380 *)local_30);
+            ((struct class_1461ac380 *)((struct class_1461ac380 *)local_30))->dtor();
         L_b6:
             v6 = (struct s_140623180_32 *)a2->f0x18_64;
             sub_141914b60(local_30);
-            v7 = (uint8_t)VCALL(v6, 0)(v6, local_30)   != 0 ? v6 : NULL;
+            v7 = ((uint8_t (*)(FD_ANYARGS))VCALL(v6, 0))(v6, local_30)   != 0 ? v6 : NULL;
             v8 = atan2f(v7->f0x10_32, (uint128_t)v7->f0x14_32 ^ u128(0x8000000080000000, 0x8000000080000000));
             v9 = as_f32((uint32_t)v8) * 57.295776f;
             v10 = v3->f0x20_32;
@@ -56,7 +56,7 @@ int32_t class_1463193d0::vf14(struct s_14052fe70_1 *a2)
             if (v10 != v11) {
                 sub_142a4bbb0(((struct s_142a4bbb0_0 *)(local_40)), v5, v8);
             }
-            class_1461ac380__dtor((struct class_1461ac380 *)local_40);
+            ((struct class_1461ac380 *)((struct class_1461ac380 *)local_40))->dtor();
             return 2;
         }
     }

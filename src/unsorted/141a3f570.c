@@ -24,7 +24,7 @@ void sub_141a3f570(void *a1, void *a2)
         v1 = 256;
         v2 = (void *)"%s";
     } else {
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2,   &v3);
+        sub_144fc2180(0, a2,   &v3);
         v4 = *(uint16_u *)&g_14ab42e80;
         if (v4 != 0) {
             v5 = *(ptr_u *)&g_14ab42e78;
@@ -66,7 +66,7 @@ void sub_141a3f570(void *a1, void *a2)
                 }
             }
         }
-        ((__regs_t (*)(FD_ANYARGS))sub_144fc2180)(0, a2,   &v24);
+        sub_144fc2180(0, a2,   &v24);
         a2 = (void *)sub_141a3f700((uint32_t)v24, local_30);
         if (a2 == NULL) {
             return;

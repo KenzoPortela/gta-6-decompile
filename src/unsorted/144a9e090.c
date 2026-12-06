@@ -31,10 +31,13 @@ void sub_144a9e090(struct s_144a9e090_0 *a1, uint32_t a2, uint32_t a3)
         return;
     }
     v4 = v3->f0xfa_8;
-    if (v4 > 14 || !(((uint32_t)0x707f >> ((uint32_t)v4 & 0x1f)) & 1)) {
+    if (v4 > 14) {
         return;
     }
-    v5 = (struct s_144a9e090_33 *)sub_144f1bf10(v3->f0x9c_32);
+    if (!(((uint32_t)0x707f >> ((uint32_t)v4 & 0x1f)) & 1)) {
+        return;
+    }
+    v5 = (struct s_144a9e090_33 *)sub_144f1bf10(v3->f0x9c_32, 127);
     if (v5 == NULL) {
         return;
     }

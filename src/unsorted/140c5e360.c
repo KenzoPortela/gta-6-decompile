@@ -44,7 +44,10 @@ int8_t sub_140c5e360(struct s_140c5e360_0 *a1)
         }
         v6 = *(ptr_u *)&g_14abb6918;
         v7 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)(v4 & 0x1ffff) << 2));
-        if ((~v7 & v6->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v4 & 0xfffe0000)) {
+        if ((~v7 & v6->f0x30_32) != 0) {
+            return v5;
+        }
+        if ((v7 & 0x7fe0000) != (v4 & 0xfffe0000)) {
             return v5;
         }
         if (v6->f0x0_64 == 0) {

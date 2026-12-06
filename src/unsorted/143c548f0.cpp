@@ -29,6 +29,6 @@ uint64_t class_146537530::sub_143c548f0()
         v2 = v_fmul32x4(v_fmuladd32x4(v_fneg32x4(v_fmuladd32x4(v9, v8, u128(0xbf800000bf800000, 0xbf800000bf800000))), v9, v9), v4);
         v1 = v5;
     }
-    *(uint128_t *)(((char *)((void *)this)) + 64) = v2;
+    *(uint128_t *)((void *)this + 64) = v2;
     return (uint64_t)v1;
 }

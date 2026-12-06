@@ -5,7 +5,7 @@
 #include "unsorted/1403930b0.h"
 #include "unsorted/14060a940.h"
 
-void sub_14160b030(struct s_14060a940_0 *a1, struct s_14160b030_1 *a2)
+uint64_t sub_14160b030(struct s_14060a940_0 *a1, struct s_14160b030_1 *a2)
 {
-    sub_14060a940(a1, atan2f(*(uint128_u *)a2 ^ u128(0x8000000080000000, 0x8000000080000000), a2->f0x4_32)); return;
+    return sub_14060a940(a1, atan2f(*(uint128_u *)a2 ^ u128(0x8000000080000000, 0x8000000080000000), a2->f0x4_32));
 }

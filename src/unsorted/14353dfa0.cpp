@@ -11,11 +11,12 @@
 #include "unsorted/14541a640.h"
 #include "unsorted/14541e760.h"
 
-void class_14641c220::vf23()
+uint64_t class_14641c220::vf23()
 {
     struct s_14353dfa0_32 *v1;
     uint32_t v2;
     struct s_14353dfa0_33 *v3;
+    uint64_t v4;
     uint128_t local_38;
 
     v1 = (struct s_14353dfa0_32 *)this->f0x28_64;
@@ -24,21 +25,22 @@ void class_14641c220::vf23()
     v3 = (struct s_14353dfa0_33 *)sub_144d9f7c0(v2);
     if (v3 != NULL) {
         if ((uint8_t)sub_144ed25d0(v2) != 0) {
-            sub_14541e760(v3->f0x14a0_32, 1.5f, 2.0f, 0.25f, 0x3f59999a, 0);
-            return;
+            sub_14541e760(v3->f0x14a0_32, 1.5f, 2.0f, 0.25f, 0x3f59999a, 0,   &v4);
+            return v4;
         }
     }
-    local_38 = v_fsub32x4(*(uint128_t *)(((char *)((void *)this)) + 64), *(uint128_u *)(((char *)((void *)this)) + 48));
-    sub_14353e050(v2, &local_38);
-    return;
+    local_38 = v_fsub32x4(*(uint128_t *)((void *)this + 64), *(uint128_u *)((void *)this + 48));
+    v4 = sub_14353e050(v2, &local_38);
+    return v4;
 }
 
-void sub_14353e050(uint32_t a1, void *a2)
+uint64_t sub_14353e050(uint32_t a1, void *a2)
 {
     uint128_t v1, v2, v8, v10, v11;
     struct s_14353e050_32 *v3;
     uint32_t v4;
     float v5, v6, v7, v9;
+    uint64_t v12;
 
     v1 = *(uint128_t *)a2;
     v2 = sub_1406d8a90(a1);
@@ -61,6 +63,6 @@ void sub_14353e050(uint32_t a1, void *a2)
     v9 = as_f32((uint32_t)v8) - v7;
     v10 = v_select32x4(insert128(v8, (uint32_t)-(int32_t)(v9 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v8, as_u32(v9), 0, 32));
     v11 = v10 ^ u128(0x8000000080000000, 0x8000000080000000);
-    sub_14541e760(insert128(v11, as_u32(f32_max_x86(as_f32((uint32_t)v11), as_f32((uint32_t)v10))), 0, 32), 0.1f, 0.785f, 0.25f, v4, 1);
-    return;
+    sub_14541e760(insert128(v11, as_u32(f32_max_x86(as_f32((uint32_t)v11), as_f32((uint32_t)v10))), 0, 32), 0.1f, 0.785f, 0.25f, v4, 1,   &v12);
+    return v12;
 }

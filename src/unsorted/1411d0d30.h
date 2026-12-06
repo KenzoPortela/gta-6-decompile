@@ -18,19 +18,6 @@ extern "C" {
 #define s_1411d2d10_32 s_1400016d0_33
 #define s_1411d2930_33 s_14002fc40_0
 #define s_1411d2930_36 s_14014bcc0_33
-#define s_1411d1340_0 s_1401774e0_36
-#define s_1411d1550_0 s_1401774e0_36
-#define s_1411d1700_0 s_1401774e0_36
-#define s_1411d17a0_0 s_1401774e0_36
-#define s_1411d1b00_0 s_1401774e0_36
-#define s_1411d2090_0 s_1401774e0_36
-#define s_1411d20e0_0 s_1401774e0_36
-#define s_1411d22a0_0 s_1401774e0_36
-#define s_1411d23f0_0 s_1401774e0_36
-#define s_1411d2580_0 s_1401774e0_36
-#define s_1411d25d0_0 s_1401774e0_36
-#define s_1411d2660_0 s_1401774e0_36
-#define s_1411d2930_0 s_1401774e0_36
 #define s_1411d2d10_33 s_1403e5eb0_0
 #define s_1411d0d30_36 s_14096a6c0_0
 #define s_1411d0d30_32 s_140001440_34
@@ -348,6 +335,19 @@ struct s_1411d2660_34 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1411d2660_34) == 5460, "");
 #define s_1411d2930_32 class_1462e6510
+#define s_1411d1340_0 class_1463ca1c0
+#define s_1411d1550_0 class_1463ca1c0
+#define s_1411d1700_0 class_1463ca1c0
+#define s_1411d17a0_0 class_1463ca1c0
+#define s_1411d1b00_0 class_1463ca1c0
+#define s_1411d2090_0 class_1463ca1c0
+#define s_1411d20e0_0 class_1463ca1c0
+#define s_1411d22a0_0 class_1463ca1c0
+#define s_1411d23f0_0 class_1463ca1c0
+#define s_1411d2580_0 class_1463ca1c0
+#define s_1411d25d0_0 class_1463ca1c0
+#define s_1411d2660_0 class_1463ca1c0
+#define s_1411d2930_0 class_1463ca1c0
 #define s_1411d1b00_35 class_1465a8e60
 
 struct class_146663950;
@@ -376,7 +376,7 @@ int32_t sub_1411d1550(struct class_146663950 *a1, struct s_1411d1550_1 *a2);
 uint128_t sub_1411d1700(struct class_146663950 *a1, uint8_t a2);
 uint128_t sub_1411d17a0(struct class_146663950 *a1, void *a2, uint8_t a3);
 int8_t sub_1411d1950(uint8_t a1, uint32_t a2);
-uint64_t sub_1411d1990(struct s_1411d1990_0 *a1, uint32_t a2);
+void sub_1411d1990(struct s_1411d1990_0 *a1, uint32_t a2);
 int32_t sub_1411d19f0(int32_t a1);
 void sub_1411d1b00(struct class_146663950 *a1);
 int32_t sub_1411d2090(struct class_146663950 *a1);

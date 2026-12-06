@@ -64,7 +64,7 @@ struct s_140958c90_0;
 
 extern uint32_t g_149e497e0;
 
-uint128_t sub_140958c90(struct s_140958c90_0 *a1, uint64_t a2);
+void sub_140958c90(struct s_140958c90_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

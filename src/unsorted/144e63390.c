@@ -52,7 +52,7 @@ void sub_144e63390(void *a1, uint128_t a2)
     return;
 }
 
-uint128_t sub_144e634b0(void *a1)
+void sub_144e634b0(void *a1)
 {
     *(uint64_u *)a1 = 0x3f8000003f800000;
     *(uint64_u *)(a1 + 8) = 0x3f8000003f800000;
@@ -72,5 +72,5 @@ uint128_t sub_144e634b0(void *a1)
     *(uint64_u *)(a1 + 120) = 0x3f8000003f800000;
     *(uint64_u *)(a1 + 128) = 0x3f8000003f800000;
     *(uint64_u *)(a1 + 136) = 0x3f8000003f800000;
-    return u128(0x3f8000003f800000, 0x3f8000003f800000);
+    return;
 }

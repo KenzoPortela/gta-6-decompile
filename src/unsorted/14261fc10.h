@@ -19,7 +19,7 @@ struct s_14261fc10_0;
 extern uint8_t g_14ab83e70[];
 extern uint32_t g_14ab83e74;
 
-float sub_14261fc10(struct s_14261fc10_0 *a1);
+void sub_14261fc10(struct s_14261fc10_0 *a1);
 
 #ifdef __cplusplus
 }

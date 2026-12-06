@@ -5,6 +5,7 @@
 #include "unsorted/14002cc50.h"
 #include "unsorted/1400c8190.h"
 #include "unsorted/14089ffb0.h"
+#include "unsorted/143e41c00.h"
 #include "unsorted/144fc99c0.h"
 #include "unsorted/1451c4240.h"
 #include "unsorted/1455db8cc.h"
@@ -47,8 +48,8 @@ int8_t sub_145a76030(struct s_145a76030_0 *a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    bool v4;
+    uint64_t v3, v4;
+    bool v5;
 
     v1 = a1->f0x94_32;
     if (v1 != 0) {
@@ -56,12 +57,13 @@ int8_t sub_145a76030(struct s_145a76030_0 *a1)
         v3 = (uint64_t)v1 * 656;
         for (;;) {
             VCALL(v2, 0)(v2, 0);
-            if (v3 == 656) break;
             v2 = v2 + 656;
-            v3 = v3 - 656;
+            v4 = v3 - 656;
+            if (v3 == 656) break;
+            v3 = v4;
         }
     }
     a1->f0x94_32 = 0;
-    v4 = (int32_t)sub_1455dcef0((void *)a1 + 144)   > -1;
-    return v4;
+    v5 = (int32_t)sub_1455dcef0((void *)a1 + 144, sub_143e41c00)   > -1;
+    return v5;
 }

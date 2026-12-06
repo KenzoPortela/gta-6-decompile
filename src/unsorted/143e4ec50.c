@@ -3,7 +3,7 @@
 #include "unsorted/143e4ec50.h"
 #include "unsorted/140844220.h"
 
-void sub_143e4ec50(void)
+int32_t sub_143e4ec50(void)
 {
     uint32_t v1, v3;
     uint64_t v2;
@@ -16,5 +16,5 @@ void sub_143e4ec50(void)
         v2 = v2 - 32;
     } while (v2 != 0);
     *(uint32_u *)&g_146dd59cc = v3;
-    return;
+    return v3;
 }

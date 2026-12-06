@@ -28,8 +28,8 @@ int8_t class_1466452c0::vf4()
         v3 = (struct s_144a25480_0 *)sub_144dd7540(v2->f0x9c_32);
         if (v3 != NULL) {
             if ((uint8_t)sub_144a25480(v3, v2, &local_58) != 0) {
-                sub_14096fdb0(((struct s_1400016d0_33 *)(v1->f0xc8_64)), &local_38, local_48, v1->f0x98_32);
-                v4 = *(uint128_t *)(((char *)((void *)v2)) + 112);
+                sub_14096fdb0(v1->f0xc8_64, &local_38, local_48, v1->f0x98_32);
+                v4 = *(uint128_t *)((void *)v2 + 112);
                 v5 = local_38;
                 v6 = local_58;
                 v7 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v4, v4, 4, 12, 5, 13, 6, 14, 7, 15), 16));

@@ -33,7 +33,7 @@ extern uint8_t g_14856433e[];
 extern uint8_t g_14856433f;
 
 void sub_1407a05e0(struct s_1407a0610_0 *a1);
-uint128_t sub_1407a0610(struct s_1407a0610_0 *a1);
+void sub_1407a0610(struct s_1407a0610_0 *a1);
 int8_t sub_1407a0680(void);
 
 #ifdef __cplusplus

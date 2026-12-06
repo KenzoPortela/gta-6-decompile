@@ -115,7 +115,7 @@ extern uint8_t g_147453dc0[];
 extern uint64_t g_147453e58;
 extern uint8_t g_1478d5690;
 
-void sub_142236690(struct s_142236690_0 *a1);
+uint64_t sub_142236690(struct s_142236690_0 *a1);
 void sub_142236720(void);
 void sub_1422367a0(void);
 void sub_142236a40(void);
@@ -139,7 +139,7 @@ void sub_1422378e0(void);
 void sub_142237910(void);
 void sub_142237a60(struct s_142237a60_0 *a1);
 void sub_142237b10(struct s_142237b10_0 *a1);
-uint64_t sub_142237ba0(struct s_142237ba0_0 *a1);
+void sub_142237ba0(struct s_142237ba0_0 *a1);
 
 #ifdef __cplusplus
 }

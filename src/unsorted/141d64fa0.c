@@ -7,10 +7,10 @@
 void sub_141d64fa0(void)
 {
     v256_t v1;
-    uint64_t v2, v4, v5, v6, v9;
+    uint64_t v2, v4, v5, v6, v8, v10;
     uint8_t v3;
     uint16_t v7;
-    void *v8, *v10, *v11, *v12;
+    void *v9, *v11, *v12, *v13;
     uint8_t local_68[67];
     uint8_t local_25[37];
 
@@ -41,19 +41,20 @@ void sub_141d64fa0(void)
     if (v7 == 0) {
         return;
     }
-    v8 = *(ptr_u *)&g_147b95508;
-    v9 = 0;
+    v8 = (uint64_t)v7 * 1896;
+    v9 = *(ptr_u *)&g_147b95508;
+    v10 = 0;
     do {
-        v10 = v8 + v9;
-        v11 = v10 + 8;
-        if (!(*(float_u *)v11 >= 0.95f)) {
-            *(uint32_u *)v11 = 0x3f733333;
+        v11 = v9 + v10;
+        v12 = v11 + 8;
+        if (!(*(float_u *)v12 >= 0.95f)) {
+            *(uint32_u *)v12 = 0x3f733333;
         }
-        v12 = v10 + 12;
-        if (!(*(float_u *)v12 >= 1.0f)) {
-            *(uint32_u *)v12 = 0x3f800000;
+        v13 = v11 + 12;
+        if (!(*(float_u *)v13 >= 1.0f)) {
+            *(uint32_u *)v13 = 0x3f800000;
         }
-        v9 = v9 + 1896;
-    } while ((uint64_t)v7 * 1896 != v9);
+        v10 = v10 + 1896;
+    } while (v8 != v10);
     return;
 }

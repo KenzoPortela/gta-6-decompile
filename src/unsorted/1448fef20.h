@@ -18,18 +18,17 @@ extern "C" {
 #define s_144901b80_32 s_1400e24b0_32
 #define s_144901560_1 s_140193ed0_1
 #define s_1448fff10_0 s_14036ec40_0
-#define s_144900f80_33 s_1407f4f10_0
 #define s_1448ff620_32 s_1448ff030_32
 #define s_1448ffd60_32 s_1448ff030_32
 #define s_144901e90_35 s_1448ff030_32
-#define s_1448ff030_33 s_140096f50_41
+#define s_1448ff030_33 s_140096f50_37
 #define s_1448ff620_33 s_1448ff030_33
 #define s_1448ffd60_33 s_1448ff030_33
 #define s_144901e90_36 s_1448ff030_33
 #define s_1448ff030_34 s_140014250_35
 #define s_1448ff030_35 s_140051bc0_1
 #define s_1448ff0d0_32 s_1400189b0_35
-#define s_1448ff110_33 s_140096f50_41
+#define s_1448ff110_33 s_140096f50_37
 #define s_1448ff110_34 s_1400095e0_35
 #define s_1448ff110_35 s_1400095e0_35
 #define s_1448ff110_37 s_140086830_45
@@ -62,15 +61,12 @@ extern "C" {
 #define s_144900780_36 s_1400f3720_54
 #define s_144900780_38 s_1400f3720_54
 #define s_144900780_40 s_1400364b0_33
-#define s_144900780_42 s_1401cc4a0_32
-#define s_144900780_43 s_140060340_1
-#define s_144900780_44 s_1400f3720_54
+#define s_144900780_42 s_140060340_1
+#define s_144900780_43 s_1400f3720_54
 #define s_144901560_32 s_1411b26d0_32
-#define s_144901560_33 s_14069d370_33
-#define s_144901560_34 s_14001de10_33
-#define s_144901560_35 s_140060340_1
-#define s_144901560_36 s_14069d370_33
-#define s_144901560_37 s_14001bfc0_32
+#define s_144901560_33 s_14001de10_33
+#define s_144901560_34 s_140060340_1
+#define s_144901560_35 s_14001bfc0_32
 #define s_144901970_32 s_140001550_32
 #define s_144901970_33 s_140003a10_33
 #define s_1449019f0_34 s_14053e3d0_0
@@ -243,6 +239,7 @@ struct s_14003bdc0_0;
 
 extern const uint8_t g_146181e40[];
 extern const uint8_t g_14669c4a8[];
+extern const uint8_t g_14676e9d8[];
 
 uint64_t class_146698050__vf16(void);
 void sub_1448ff620(struct class_146698050 *a1, uint32_t a2);
@@ -263,7 +260,7 @@ void sub_1449019f0(struct class_146698050 *a1, void *a2, struct s_1449019f0_2 *a
 void sub_144901b40(struct s_14036ec00_0 *a1);
 void sub_144901b80(struct class_146698050 *a1, void *a2);
 void sub_144901e90(struct class_146698050 *a1, void *a2);
-uint128_t sub_144902570(struct class_146698050 *a1);
+void sub_144902570(struct class_146698050 *a1);
 
 #ifdef __cplusplus
 }

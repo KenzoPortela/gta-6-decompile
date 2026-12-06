@@ -44,7 +44,7 @@ struct s_140969a30_0;
 struct s_140969b10_0;
 
 uint64_t sub_1409699c0(struct s_1409699c0_0 *a1, struct s_14004dc20_0 *a2);
-void sub_140969a00(uint64_t a1, uint64_t a2, struct s_140969b10_0 *a3);
+int8_t sub_140969a00(uint64_t a1, uint64_t a2, struct s_140969b10_0 *a3);
 int8_t class_1464fe930__vf11(uint64_t a1, uint64_t a2, struct s_140969a10_2 *a3);
 uint64_t sub_140969a30(struct s_140969a30_0 *a1, struct s_14004dc20_0 *a2);
 int8_t sub_140969b10(struct s_140969b10_0 *a1);

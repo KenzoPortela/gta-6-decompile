@@ -10,13 +10,13 @@ void sub_1402a3610(struct s_1402a36e0_0 *a1, struct s_1402a3610_1 *a2, uint32_t 
 {
     void *v1;
     uint32_t v2;
-    uint8_t local_10[8];
+    uint64_t local_10;
 
     v1 = (void *)a2->f0x50_64;
     if (v1 != NULL) {
         v2 = a5;
-        if ((uint8_t)sub_1402a3650(a1, a3, v2, local_10) != 0) {
-            sub_140c5fce0(v1);
+        if ((uint8_t)sub_1402a3650(a1, a3, v2, &local_10) != 0) {
+            ((uint64_t (*)(FD_ANYARGS))sub_140c5fce0)(v1, local_10);
         }
     }
     return;

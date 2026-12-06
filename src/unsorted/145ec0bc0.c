@@ -5,7 +5,7 @@
 #include "unsorted/142a89670.h"
 #include "unsorted/142a89780.h"
 
-void sub_145ec0bc0(void)
+uint64_t sub_145ec0bc0(void)
 {
     *(uint64_u *)&g_147bc7f08 = 127;
     *(uint64_u *)&g_147bc7f00 = 0xffffffff00000000;
@@ -24,5 +24,5 @@ void sub_145ec0bc0(void)
     *(uint64_u *)&g_147bc7fa0 = 0xffffffff00000000;
     *(uint32_u *)&g_147bc7fb0 = 0;
     *(uint32_u *)&g_147bc7fbc = 1000;
-    return;
+    return 0xffffffff00000000;
 }

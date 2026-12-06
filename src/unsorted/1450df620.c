@@ -42,13 +42,13 @@ void sub_1450df620(struct class_14655ce30 *a1)
     sub_14020c380(a1); return;
 }
 
-void class_14655ce30__vf17(uint64_t a1, struct s_1450df690_1 *a2)
+uint64_t class_14655ce30__vf17(uint64_t a1, struct s_1450df690_1 *a2)
 {
     uint8_t v1;
 
     v1 = a2->f0x30_8;
     if (v1 > 13 || !(((uint32_t)0x3032 >> ((uint32_t)v1 & 0x1f)) & 1)) {
-        VCALL(a2, 0)(a2, 1); return;
+        return VCALL(a2, 0)(a2, 1);
     }
-    sub_1450df6c0(a2, 36); return;
+    return sub_1450df6c0(a2, 36);
 }

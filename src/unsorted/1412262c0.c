@@ -17,9 +17,11 @@
 struct s_1412262c0_0 *sub_1412262c0(struct s_1412262c0_0 *a1, uint64_t a2, uint16_t a3)
 {
     struct s_1412262c0_32 *v1;
-    uint64_t v2, v3, v5;
-    bool v4;
-    void *v6, *v7;
+    uint64_t v2, v3, v4, v7;
+    bool v5;
+    uint32_t v6;
+    uint8_t v8;
+    void *v9, *v10;
 
     sub_1412264b0(a1, 2);
     a1->f0x40_64 = 0;
@@ -31,28 +33,28 @@ struct s_1412262c0_0 *sub_1412262c0(struct s_1412262c0_0 *a1, uint64_t a2, uint1
     v2 = v1->f0x20_64;
     for (;;) {
         if ((uint32_t)v2 == -2) break;
-        v3 = v1->f0x20_64;
-        v4 = v2 == v3;
-        v1->f0x20_64 = v4 ? *(uint32_u *)(v1->f0x0_64 + v1->f0x8_32 * (uint32_t)v2) | (v2 & 0xffffffff00000000) : v3;
-        if (v2 == v3) {
-            v1->f0x10_32 = v1->f0x10_32 + 1;
-            v5 = v1->f0x28_64 + ((uint32_t)v2 >> 3);
-            *(uint8_t *)v5 = *(uint8_t *)v5 | (uint8_t)((uint32_t)1 << ((uint8_t)v2 & 7));
-            v6 = (void *)v1->f0x0_64;
-            if (v6 == NULL) break;
-            v7 = v6 + v1->f0x8_32 * (uint32_t)v2;
+        v3 = *(uint32_u *)(v1->f0x0_64 + v1->f0x8_32 * (uint32_t)v2) | (v2 & 0xffffffff00000000);
+        v4 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v3);
+        v5 = v2 == v4;
+        if (v2 == v4) {
+            v6 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
+            v7 = v1->f0x28_64 + ((uint32_t)v2 >> 3);
+            v8 = atomic_or8(v7, (uint8_t)((uint32_t)1 << ((uint8_t)v2 & 7)));
+            v9 = (void *)v1->f0x0_64;
+            if (v9 == NULL) break;
+            v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
             if (v1->f0x18_64 != 0) {
-                sub_14004c030(v1, v7);
+                sub_14004c030(v1, v10, 1);
             }
-            sub_1412263c0(v7, a1);
-            a1->f0x40_64 = (uint64_t)v7;
+            sub_1412263c0(v10, a1);
+            a1->f0x40_64 = (uint64_t)v10;
             if (a3 != 0) {
-                sub_1412263f0(v7, a3);
+                sub_1412263f0(v10, a3);
             }
             sub_144e3af40((void *)a1 + 80);
             return a1;
         }
-        v2 = v4 ? v2 : v3;
+        v2 = v5 ? v2 : v4;
     }
     __trap("bp");
 }

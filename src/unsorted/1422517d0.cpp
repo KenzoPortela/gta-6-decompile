@@ -4,7 +4,7 @@
 #include "unsorted/141442010.h"
 #include "unsorted/1422517e0.h"
 
-void sub_1422517d0(uint64_t a1, struct class_146196140 *a2)
+uint64_t sub_1422517d0(uint64_t a1, struct class_146196140 *a2)
 {
-    ((struct class_146196140 *)(a2))->dtor(); return;
+    return ((struct class_146196140 *)(a2))->dtor();
 }

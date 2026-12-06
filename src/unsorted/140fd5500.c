@@ -12,14 +12,13 @@ int8_t sub_140fd5500(void)
 void sub_140fd5510(void)
 {
     uint8_t v1;
-    uint32_t v2, v6, v7;
+    uint32_t v2, v6, v7, v8;
     uint64_t v3;
     struct s_140fd5510_32 *v4;
     void *v5;
 
-    v1 = *(uint8_t *)&g_1476d57c9;
-    *(uint8_t *)&g_1476d57c9 = 0;
-    if (__builtin_expect(!!(v1 == 0), 1)) {
+    v1 = atomic_xchg8((uint64_t)&g_1476d57c9, 0);
+    if (v1 == 0) {
         return;
     }
     if (*(uint32_u *)&g_1476d57d4 == 0) {
@@ -39,12 +38,12 @@ void sub_140fd5510(void)
             if (v6 != v2) {
                 *(uint64_u *)v3 = *(uint64_u *)(g_1476d57d8 + ((uint64_t)v6 << 3));
             }
-            *(uint32_u *)&g_1476d57d4 = *(uint32_u *)&g_1476d57d4 - 1;
+            v7 = atomic_add32((uint64_t)&g_1476d57d4, 0xffffffff);
             v2 = v2 - 1;
         }
-        v7 = v2 + 1;
-        if (v7 >= *(uint32_u *)&g_1476d57d4) break;
-        v2 = v7;
+        v8 = v2 + 1;
+        if (v8 >= *(uint32_u *)&g_1476d57d4) break;
+        v2 = v8;
     }
     return;
 }

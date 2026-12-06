@@ -3,9 +3,9 @@
 #include "unsorted/14457ed80.h"
 #include "unsorted/14457ebd0.h"
 
-void class_146633850::vf7(void *a2, uint64_t a3)
+uint64_t class_146633850::vf7(void *a2, uint64_t a3)
 {
-    void *v1, *v2, *v3, *v7, *v9, *v10, *v11, *v13, *v15;
+    void *v1, *v2, *v3, *v7, *v9, *v10, *v11, *v13;
     int32_t v4, v14;
     uint32_t v5, v6, v8;
     uint64_t v12;
@@ -33,10 +33,10 @@ void class_146633850::vf7(void *a2, uint64_t a3)
             if (VCALL(v9, 1)(v9)   > v6) goto continue_14457ee13;
             v10 = (void *)this->f0x28_64;
             if (v10 == NULL) {
-                return;
+                return (uint64_t)v10;
             }
             *(uint8_t *)v10 = 0;
-            return;
+            return (uint64_t)v10;
         continue_14457ee13:
             v11 = (void *)this->f0x20_64;
             v12 = VCALL(v11, 2)(v11);
@@ -48,10 +48,10 @@ void class_146633850::vf7(void *a2, uint64_t a3)
         v14 = v5 + 1;
         v5 = v14;
     }
-    v15 = (void *)this->f0x28_64;
-    if (v15 == NULL) {
-        return;
+    v10 = (void *)this->f0x28_64;
+    if (v10 == NULL) {
+        return (uint64_t)v10;
     }
-    *(uint8_t *)v15 = 1;
-    return;
+    *(uint8_t *)v10 = 1;
+    return (uint64_t)v10;
 }

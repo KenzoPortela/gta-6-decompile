@@ -6,8 +6,8 @@
 
 int32_t class_1465ab550__vf1(struct class_1465ab550 *self, uint32_t a2, struct s_144f23810_0 *a3)
 {
-    uint32_t v1, v3, v5, v10, v11;
-    void *v2, *v4, *v6, *v8, *v9;
+    uint32_t v1, v3, v6, v10, v11;
+    void *v2, *v4, *v5, *v8, *v9;
     uint64_t v7;
     uint8_t local_88[28];
 
@@ -24,15 +24,15 @@ int32_t class_1465ab550__vf1(struct class_1465ab550 *self, uint32_t a2, struct s
     v2 = *(ptr_u *)&local_88[16];
     v3 = self->f0x8_32;
     v4 = (void *)self + 16;
-    v5 = self->f0xc_32;
-    v6 = v2;
+    v5 = v2 + ((uint64_t)v1 << 2);
+    v6 = self->f0xc_32;
     do {
-        v7 = (uint64_t)v5 << 2;
+        v7 = (uint64_t)v6 << 2;
         v8 = v4 + v7;
-        if (v5 == 0) {
+        if (v6 == 0) {
             v9 = v4;
         } else {
-            v10 = *(uint32_u *)v6;
+            v10 = *(uint32_u *)v2;
             v9 = v4;
             while (*(uint32_u *)v9 != v10) {
                 if (v7 == 4) {
@@ -43,13 +43,13 @@ int32_t class_1465ab550__vf1(struct class_1465ab550 *self, uint32_t a2, struct s
                 v7 = v7 - 4;
             }
         }
-        if (v9 == v8 && v5 != v3) {
-            v11 = v5 + 1;
+        if (v9 == v8 && v6 != v3) {
+            v11 = v6 + 1;
             self->f0xc_32 = v11;
-            *(uint32_u *)v8 = *(uint32_u *)v6;
-            v5 = v11;
+            *(uint32_u *)v8 = *(uint32_u *)v2;
+            v6 = v11;
         }
-        v6 = v6 + 4;
-    } while ((uint64_t)v6 != (uint64_t)v2 + ((uint64_t)v1 << 2));
+        v2 = v2 + 4;
+    } while (v2 != v5);
     return 0;
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140bdc940.h"
 
-void sub_140bdc940(void *a1)
+uint64_t sub_140bdc940(void *a1)
 {
-    VCALL(a1, 12)(a1); return;
+    return VCALL(a1, 12)(a1);
 }

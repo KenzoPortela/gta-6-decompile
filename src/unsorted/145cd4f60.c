@@ -13,11 +13,12 @@
 #include "unsorted/145887e90.h"
 #include "unsorted/145ab5ea0.h"
 
-void sub_145cd4f60(void)
+uint64_t sub_145cd4f60(void)
 {
     struct s_145cd4f60_32 *v1;
-    uint64_t v2, v3;
-    uint16_t v4, v5, v6, v7;
+    uint64_t v2, v3, v10;
+    uint16_t v4, v5, v6, v8;
+    uint8_t v7, v9;
     uint16_t local_7a;
     uint8_t local_78[23];
     uint8_t local_58[40];
@@ -36,19 +37,22 @@ void sub_145cd4f60(void)
     *(uint8_t *)&local_78[20] = *(uint8_t *)&g_14a9583d8;
     sub_145887e90(&local_7a, 0);
     v6 = local_7a;
+    v7 = ((uint8_t)v6 != (uint8_t)(v6 >> 8)) << 7;
     sub_145ab5ea0(local_58, local_78);
     *(uint16_u *)&local_58[23] = v6;
     *(uint64_u *)&local_58[25] = 0;
     *(uint64_u *)&local_58[31] = 0;
-    *(uint8_t *)&local_58[39] = ((uint8_t)v6 != (uint8_t)(v6 >> 8)) << 7;
+    *(uint8_t *)&local_58[39] = v7;
     *(uint64_u *)&g_147b94470 = sub_141506d90(local_58);
     sub_145887e90(&local_7a, 1);
-    v7 = local_7a;
+    v8 = local_7a;
+    v9 = ((uint8_t)v8 != (uint8_t)(v8 >> 8)) << 7;
     sub_145ab5ea0(local_58, local_78);
-    *(uint16_u *)&local_58[23] = v7;
+    *(uint16_u *)&local_58[23] = v8;
     *(uint64_u *)&local_58[25] = 0;
     *(uint64_u *)&local_58[31] = 0;
-    *(uint8_t *)&local_58[39] = ((uint8_t)v7 != (uint8_t)(v7 >> 8)) << 7;
-    *(uint64_u *)&g_147b94478 = sub_141506d90(local_58);
-    return;
+    *(uint8_t *)&local_58[39] = v9;
+    v10 = sub_141506d90(local_58);
+    *(uint64_u *)&g_147b94478 = v10;
+    return v10;
 }

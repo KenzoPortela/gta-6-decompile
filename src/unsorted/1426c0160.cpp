@@ -22,7 +22,7 @@ int32_t class_14628ba60::vf55(struct s_140001440_32 *a2)
             return ((uint32_t)this->f0xb3_8 >> 1) & 1;
         }
     }
-    v2 = (struct s_1426c0160_33 *)sub_140886620(((struct class_1467149b0 *)(this)));
+    v2 = (struct s_1426c0160_33 *)sub_140886620(this);
     if (v2 == NULL) {
         return ((uint32_t)this->f0xb3_8 >> 1) & 1;
     }

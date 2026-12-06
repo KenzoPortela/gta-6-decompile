@@ -16,17 +16,16 @@ struct s_141a5e1c0_0 *sub_1428d0270(struct s_141a5e1c0_0 *a1, uint32_t a2, void 
     return a1;
 }
 
-uint128_t sub_1428d02c0(void *a1, uint64_t a2)
+void sub_1428d02c0(void *a1, uint64_t a2)
 {
-    uint128_t v1;
     uint64_t local_18;
 
     local_18 = a2;
-    v1 = sub_1428d0380(a1);
+    sub_1428d0380(a1);
     if (a2 != 0) {
         sub_144dac8f0(a1 + 296, &local_18, 42);
     }
-    return v1;
+    return;
 }
 
 __regs_t sub_1428d0300(void *a1, void *a2)
@@ -34,14 +33,14 @@ __regs_t sub_1428d0300(void *a1, void *a2)
     uint64_t rax;
     uint128_t v1;
 
-    ((uint128_t (*)(FD_ANYARGS))sub_1428d0340)(a1,   &v1);
+    sub_1428d0340(a1,   &v1);
     if (a2 == NULL) {
         return __regs(  rax,   v1);
     }
     return __tailcall(sub_1428bd160(a1 + 40, a2, 128));
 }
 
-uint128_t sub_1428d0340(void *a1)
+void sub_1428d0340(void *a1)
 {
     *(v256_u *)(a1 + 264) = v256(0, 0, 0, 0);
     *(v256_u *)(a1 + 232) = v256(0, 0, 0, 0);
@@ -51,12 +50,12 @@ uint128_t sub_1428d0340(void *a1)
     *(v256_u *)(a1 + 104) = v256(0, 0, 0, 0);
     *(v256_u *)(a1 + 72) = v256(0, 0, 0, 0);
     *(v256_u *)(a1 + 40) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }
 
-uint128_t sub_1428d0380(void *a1)
+void sub_1428d0380(void *a1)
 {
     *(v256_u *)(a1 + 306) = v256(0, 0, 0, 0);
     *(v256_u *)(a1 + 296) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

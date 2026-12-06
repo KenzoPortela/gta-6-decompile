@@ -12,5 +12,5 @@ uint64_t sub_142742750(struct s_142742750_0 *a1, uint32_t a2)
         return   v1;
     }
     *(uint32_u *)(a1->f0x120_64 + ((uint64_t)a2 << 2)) = 0x1ffff;
-    return ((uint64_t (*)(FD_ANYARGS))sub_140b87220)(a1);
+    return sub_140b87220(a1);
 }

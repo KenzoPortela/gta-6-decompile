@@ -93,7 +93,7 @@ void sub_142ca8550(struct s_142ca8550_0 *a1, struct s_142ca8550_1 *a2, void *a3)
     v14 = (struct s_142ca8550_34 *)sub_144ecfea0(sub_144d9f7c0(v13->f0x9c_32));
     v15 = v14->f0x10_32;
     local_88 = *(uint128_t *)v14;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v15, 1,   &v16);
+    sub_144edcc50(&local_88, v15, 1,   &v16);
     v17 = as_f32((uint32_t)v12) - as_f32((uint32_t)v16);
     v18 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v17), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v19 = fmodf(v18 + v17, 6.2831855f);
@@ -202,12 +202,12 @@ void sub_142ca8830(struct s_142ca8830_0 *a1, struct s_142ca8830_1 *a2, void *a3,
         v19 = v13->f0x198_64;
         v20 = v14 != v19;
         if (((a4 != NULL) & v20) != 0) {
-            if (a4->f0x30_8 != 4) goto L_142ca8b79;
+            if (a4->f0x30_8 != 4) goto L_b33;
             v21 = 1;
             v22 = 0;
             goto L_b26;
         }
-        if (v20) goto L_142ca8b79;
+        if (v20) goto L_b33;
     }
     v22 = 1;
     if (a4 != NULL) {
@@ -236,7 +236,7 @@ void sub_142ca8830(struct s_142ca8830_0 *a1, struct s_142ca8830_1 *a2, void *a3,
             return;
         }
     }
-L_142ca8b79:
+L_b33:
     v31 = v_shuffle32x4(v18, 0, 0, 1, 6, 3);
     v32 = v_shuffle32x4(v_fmul32x4(v31, v31), 0, 0, 1, 2, 7);
     v33 = v_fadd32x4(v_shuffle32x4(v32, v32, 0, 2, 4, 6), v_shuffle32x4(v32, v32, 1, 3, 5, 7));

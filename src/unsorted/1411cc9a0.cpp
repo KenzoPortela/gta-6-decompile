@@ -8,13 +8,13 @@
 #include "unsorted/1451cd980.h"
 #include "unsorted/1457f8a50.h"
 
-void class_1465b9cd0::vf8()
+uint64_t class_1465b9cd0::vf8()
 {
     uint64_t v1, v2, v3;
 
     if (this->f0x45_8 != 0) {
         this->f0x45_8 = 0;
-    } else if ((uint32_t)this->vt->vf2(this)   == 0) {
+    } else if (((uint32_t (*)(FD_ANYARGS))this->vt->vf2)(this)   == 0) {
         if ((uint8_t)sub_1451cd980() != 0) {
             this->vt->vf9(this);
             this->vt->vf5(this);
@@ -26,14 +26,15 @@ void class_1465b9cd0::vf8()
     if ((uint8_t)v1 == 0 || v2 != 0) {
         if ((uint32_t)v3 != 2) {
             sub_1411cca50(this);
-            if ((uint32_t)this->vt->vf2(this)   == 2) {
-                sub_141484dd0(((struct s_140007f80_0 *)(this))); return;
+            v3 = this->vt->vf2(this);
+            if ((uint32_t)v3 == 2) {
+                return sub_141484dd0(this);
             }
         }
     } else if ((uint32_t)v3 != 2) {
-        this->vt->vf9(this); return;
+        return this->vt->vf9(this);
     }
-    return;
+    return v3;
 }
 
 void sub_1411cca50(struct class_1465b9cd0 *a1)
@@ -50,7 +51,7 @@ void sub_1411cca50(struct class_1465b9cd0 *a1)
         local_41 = 0;
         *(ptr_u *)&local_40[8] = a1;
         *(ptr_u *)&local_30[24] = (void *)sub_140004380;
-        sub_1419c0dc0(((struct class_146647b60 *)(a1->f0x48_64)), ((struct s_140007b80_0 *)(local_30)));
+        sub_1419c0dc0(a1->f0x48_64, local_30);
         if (local_41 == 0) {
             a1->f0x30_32 = 2;
         }

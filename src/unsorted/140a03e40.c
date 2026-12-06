@@ -7,11 +7,11 @@ void *sub_140a03e40(void *a1)
     void *v1;
     uint64_t v2;
 
-    if (__builtin_expect(!!(a1 == NULL), 0)) {
+    if (a1 == NULL) {
         v1 = NULL;
     } else {
         v2 = VCALL(a1, 1)(a1);
-        if (__builtin_expect(!!(((v2 == (uint64_t)&g_146c57570) | (v2 == 0)) == 0), 0)) {
+        if (((v2 == (uint64_t)&g_146c57570) | (v2 == 0)) == 0) {
             for (;;) {
                 v2 = *(uint64_u *)v2;
                 if (((v2 != 0) & (v2 != (uint64_t)&g_146c57570)) == 0) break;

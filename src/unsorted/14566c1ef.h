@@ -13,7 +13,7 @@ struct s_145664719_1;
 struct s_145664719_1;
 struct s_1411bf390_3;
 
-int8_t sub_14566c1ef(struct s_14566c1ef_0 *a1, struct s_14566c1ef_1 *a2, struct s_14566c1ef_2 *a3, uint64_t a4);
+void sub_14566c1ef(struct s_14566c1ef_0 *a1, struct s_14566c1ef_1 *a2, struct s_14566c1ef_2 *a3, uint64_t a4);
 
 #ifdef __cplusplus
 }

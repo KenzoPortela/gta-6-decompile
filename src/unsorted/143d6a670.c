@@ -7,8 +7,10 @@
 uint64_t sub_143d6a670(struct s_143d6a670_0 *a1)
 {
     uint32_t v1;
+    void *v2;
 
     v1 = *(uint32_u *)&g_14abbef40;
+    v2 = (void *)a1 + 1952;
     a1->f0x67c_32 = v1;
     a1->f0x680_32 = v1;
     a1->f0x684_32 = 0xfff0bdc1;
@@ -17,5 +19,5 @@ uint64_t sub_143d6a670(struct s_143d6a670_0 *a1)
     *(v256_u *)((void *)a1 + 1840) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 1872) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 1904) = v256(0, 0, 0, 0);
-    return ((uint64_t (*)(FD_ANYARGS))sub_143809470)((void *)a1 + 1952);
+    return sub_143809470(v2);
 }

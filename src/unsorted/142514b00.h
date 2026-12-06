@@ -29,7 +29,7 @@ struct s_1404e9260_1;
 extern uint64_t g_1468aadc0;
 
 struct class_14659e650 *class_1461fa450__vf28(void);
-uint64_t sub_142514c40(struct class_1461fa450 *a1, uint32_t a2, uint32_t a3, uint8_t a4);
+void sub_142514c40(struct class_1461fa450 *a1, uint32_t a2, uint32_t a3, uint8_t a4);
 int8_t class_1461fc7a0__vf0(uint64_t a1, uint32_t a2);
 void *class_1461fc7a0__vf1(uint64_t a1, void *a2);
 

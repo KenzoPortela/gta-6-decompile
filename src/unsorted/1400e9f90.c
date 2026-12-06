@@ -3,12 +3,13 @@
 #include "unsorted/1400e9f90.h"
 #include "unsorted/144f67cd0.h"
 
-void sub_1400e9f90(struct s_1400e9f90_0 *a1)
+uint64_t sub_1400e9f90(struct s_1400e9f90_0 *a1)
 {
     struct s_1400e9f90_32 *v1;
     int32_t v2;
 
-    if ((uint8_t)sub_144f67cd0(a1) != 0) {
+    v1 = (struct s_1400e9f90_32 *)sub_144f67cd0(a1);
+    if ((uint8_t)(uint64_t)v1 != 0) {
         v1 = (struct s_1400e9f90_32 *)a1->f0xe8_64;
         v2 = v1->f0x818_32;
         if (v2 != 256) {
@@ -16,5 +17,5 @@ void sub_1400e9f90(struct s_1400e9f90_0 *a1)
             *(ptr_u *)((void *)v1 + ((int64_t)v2 << 3) + 24) = a1;
         }
     }
-    return;
+    return (uint64_t)v1;
 }

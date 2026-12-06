@@ -91,7 +91,7 @@ void sub_143a27120(uint64_t a1)
                 do {
                     v14 = *(ptr_u *)(*(uint64_u *)&g_149aa3240 + ((uint64_t)v13 << 3));
                     if (*(uint32_u *)*(uint64_u *)(*(uint64_u *)&local_610[272] + (v11 << 3)) != *(uint32_u *)v14 || (uint64_t)v14 == *(uint64_u *)&g_149aa3250) goto continue_b20;
-                    sub_144d9c130(v14);
+                    sub_144d9c130(v14, 112);
                     v15 = (uint32_t)*(uint16_u *)&g_149aa3248 - 1;
                     if (v15 > (int32_t)v13) {
                         v16 = (uint16_t)v13;
@@ -130,7 +130,7 @@ void sub_143a27120(uint64_t a1)
                 do {
                     v25 = *(ptr_u *)(*(uint64_u *)&g_149aa3258 + ((uint64_t)v24 << 3));
                     if (*(uint32_u *)*(uint64_u *)(*(uint64_u *)&local_610[296] + (v22 << 3)) != *(uint32_u *)v25 || (uint64_t)v25 == *(uint64_u *)&g_149aa3268) goto continue_b35;
-                    sub_144d9c130(v25);
+                    sub_144d9c130(v25, 64);
                     v26 = (uint32_t)*(uint16_u *)&g_149aa3260 - 1;
                     if (v26 > (int32_t)v24) {
                         v27 = (uint16_t)v24;

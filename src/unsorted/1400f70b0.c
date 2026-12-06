@@ -25,16 +25,14 @@ int32_t sub_1400f70b0(struct s_1400f70b0_0 *a1, uint64_t a2, uint64_t a3, void *
         v2 = a1->f0x0_32;
         for (;;) {
             if ((v2 & 0x1ff0000) == 0) {
-                v3 = a1->f0x0_32;
+                v3 = atomic_cas32((uint64_t)a1, v2, v2 + 1);
                 v4 = v2 == v3;
-                a1->f0x0_32 = v4 ? v2 + 1 : v3;
                 if (v2 == v3) break;
                 v2 = v4 ? (uint64_t)v2 : (uint64_t)v3;
             } else {
                 v5 = v2;
-                v6 = a1->f0x0_32;
+                v6 = atomic_cas32((uint64_t)a1, v2, v2 + 256);
                 v7 = v2 == v6;
-                a1->f0x0_32 = v7 ? v2 + 256 : v6;
                 if (v2 != v6) {
                     v2 = v7 ? v5 : (uint64_t)v6;
                     continue;
@@ -48,9 +46,8 @@ int32_t sub_1400f70b0(struct s_1400f70b0_0 *a1, uint64_t a2, uint64_t a3, void *
                             pause();
                             v9 = a1->f0x8_64;
                         } else {
-                            v11 = a1->f0x8_64;
+                            v11 = atomic_cas64((uint64_t)&a1->f0x8_64, (uint64_t)v9, (uint64_t)(v9 + -4294967296));
                             v12 = v9 == v11;
-                            a1->f0x8_64 = v12 ? v9 + -4294967296 : v11;
                             v13 = v12 ? v9 : v11;
                             if (v9 == v13) goto L_b26;
                             v9 = v13;
@@ -65,9 +62,8 @@ int32_t sub_1400f70b0(struct s_1400f70b0_0 *a1, uint64_t a2, uint64_t a3, void *
                     for (; v14 <= 4294967295; v14 = local_4b58) {
                         if ((uint8_t)sub_140006180((void *)a1 + 8, 1, &local_4b58) != 0) goto L_b26;
                     }
-                    v15 = a1->f0x8_64;
+                    v15 = atomic_cas64((uint64_t)&a1->f0x8_64, (uint64_t)v14, (uint64_t)(v14 + -4294967296));
                     v16 = v14 == v15;
-                    a1->f0x8_64 = v16 ? v14 + -4294967296 : v15;
                     v14 = v16 ? v14 : v15;
                 } while (local_4b58 != (uint64_t)v14);
             L_b26:

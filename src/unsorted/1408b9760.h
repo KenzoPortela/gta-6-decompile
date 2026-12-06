@@ -58,7 +58,7 @@ struct s_1408b98a0_0;
 
 void sub_1408b9760(struct s_1408b9760_0 *a1, struct s_1408b9760_1 *a2, int8_t a3);
 void sub_1408b9790(struct s_1408b9790_0 *a1, struct s_1408b9790_1 *a2, int8_t a3);
-void sub_1408b97e0(struct s_1408b97e0_0 *a1, uint32_t a2, uint32_t a3, uint8_t a4);
+int32_t sub_1408b97e0(struct s_1408b97e0_0 *a1, uint32_t a2, uint32_t a3, uint8_t a4);
 void sub_1408b9850(struct s_1408b98a0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5);
 void sub_1408b98a0(struct s_1408b98a0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 

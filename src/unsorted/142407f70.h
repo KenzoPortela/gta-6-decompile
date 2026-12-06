@@ -70,8 +70,8 @@ void sub_1424087b0(struct s_1424087b0_0 *a1, uint32_t a2);
 void sub_142408810(struct class_1461d7020 *a1);
 void sub_142408a30(struct class_1461dcdf0 *a1);
 void sub_142408a40(struct class_1461d7020 *a1);
-uint64_t sub_142408ab0(struct class_1461d7020 *a1);
-void sub_142408d00(struct s_142408d00_0 *a1);
+void sub_142408ab0(struct class_1461d7020 *a1);
+uint64_t sub_142408d00(struct s_142408d00_0 *a1);
 void sub_1424093b0(struct class_1461dcdf0 *a1);
 
 #ifdef __cplusplus

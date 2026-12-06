@@ -3,17 +3,17 @@
 #include "unsorted/1442b04f0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1442b04f0(void)
+struct class_1465d9210 *sub_1442b04f0(void)
 {
     struct class_1465d9210 *v1;
 
-    v1 = (struct class_1465d9210 *)sub_144d9c160(16);
+    v1 = (struct class_1465d9210 *)sub_144d9c160(16, 8);
     if (v1 != NULL) {
         v1->f0x8_32 = 0xffff0000;
         v1->f0xc_8 = 1;
         v1->vt = (void *)&g_1465d9210;
     }
-    return;
+    return v1;
 }
 
 void sub_1442b0530(uint64_t a1, struct class_1465d9210 *a2)

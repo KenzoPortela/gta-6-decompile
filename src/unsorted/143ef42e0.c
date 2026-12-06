@@ -4,12 +4,12 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/1447921c0.h"
 
-void sub_143ef42e0(struct s_1447921c0_0 *a1, uint32_t a2)
+int32_t sub_143ef42e0(struct s_1447921c0_0 *a1, uint32_t a2)
 {
-    sub_144793ac0(a1, a2, 6); return;
+    return sub_144793ac0(a1, a2, 6);
 }
 
-void sub_143ef42f0(void *a1)
+int32_t sub_143ef42f0(void *a1)
 {
     struct s_143ef42f0_32 *v1;
     uint64_t v2, v4, v5;
@@ -29,6 +29,5 @@ void sub_143ef42f0(void *a1)
             v1 = *(ptr_u *)a1;
         }
     }
-    sub_143ef42e0(*(uint64_u *)(*(uint64_u *)(v3->f0x10_64 + 40) + 16), v1->f0x8_32);
-    return;
+    return sub_143ef42e0(*(uint64_u *)(*(uint64_u *)(v3->f0x10_64 + 40) + 16), v1->f0x8_32);
 }

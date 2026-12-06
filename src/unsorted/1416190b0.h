@@ -143,7 +143,7 @@ struct s_1416192c0_0;
 
 int8_t sub_1416190b0(void);
 void sub_1416190c0(void);
-void sub_1416191b0(uint128_t a1);
+int32_t sub_1416191b0(uint128_t a1);
 void sub_141619230(struct s_141619230_0 *a1);
 int8_t sub_1416192c0(struct s_1416192c0_0 *a1, float a2);
 

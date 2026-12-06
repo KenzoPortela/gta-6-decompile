@@ -9,6 +9,6 @@ void *class_1461fe0d0::vf4(void *a2)
 
     v1 = (void *)this->f0x28_64;
     VCALL(v1, 21)(v1);
-    *(uint128_t *)(((char *)(a2)) + 48) = 0;
+    *(uint128_t *)(a2 + 48) = 0;
     return a2;
 }

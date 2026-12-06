@@ -6,11 +6,11 @@
 #include "unsorted/141fe9070.h"
 #include "unsorted/142f14870.h"
 
-uint64_t sub_1456a4a10(struct class_14639dce0 *a1, struct s_1456a4a10_1 *a2)
+void sub_1456a4a10(struct class_14639dce0 *a1, struct s_1456a4a10_1 *a2)
 {
     uint32_t v1, v2, v3, v4;
-    uint64_t v5, v7;
-    void *v6, *v8;
+    uint64_t v5;
+    void *v6, *v7;
 
     v1 = a1->f0x18_32;
     if (v1 == 0) {
@@ -34,11 +34,9 @@ uint64_t sub_1456a4a10(struct class_14639dce0 *a1, struct s_1456a4a10_1 *a2)
     v6 = (void *)a1->f0x20_64;
     a1->f0x1c_32 = v5 + 1;
     if (v6 != NULL) {
-        v7 = (uint32_t)v5;
-        v8 = v6 + v7 * 20;
-        *(uint32_u *)(v8 + 16) = a2->f0x10_32;
-        *(uint128_u *)v8 = *(uint128_u *)a2;
-        v5 = v7 * 5;
+        v7 = v6 + (uint64_t)(uint32_t)v5 * 20;
+        *(uint32_u *)(v7 + 16) = a2->f0x10_32;
+        *(uint128_u *)v7 = *(uint128_u *)a2;
     }
-    return v5;
+    return;
 }

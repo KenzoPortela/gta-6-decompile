@@ -13,11 +13,11 @@ int32_t class_146637080::vf105(uint8_t a2)
     if (((uint32_t)this->f0x6a_16 & 0x40) != 0) {
         return -(uint32_t)a2;
     }
-    if ((uint32_t)this->vt->vf117(this)   == 0) {
+    if (((uint32_t (*)(FD_ANYARGS))this->vt->vf117)(this)   == 0) {
         return (uint32_t)(a2 ^ 1);
     }
     v1 = (uint8_t)sub_1402bc4d0(this);
-    if (__builtin_expect(!!(a2 != 0), 0)) {
+    if (a2 != 0) {
         v2 = (uint32_t)v1 - 1;
     } else {
         v2 = v1;

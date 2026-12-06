@@ -6,10 +6,10 @@
 #include "unsorted/140155240.h"
 #include "unsorted/140948610.h"
 
-void class_1465652e0__vf3(uint64_t a1, uint32_t a2, uint64_t a3, uint64_t a4)
+int32_t class_1465652e0__vf3(uint64_t a1, uint32_t a2, uint64_t a3, uint64_t a4)
 {
     struct s_145ae68f0_32 *v1;
-    uint64_t v2, v4;
+    uint64_t v2, v4, v5;
     uint8_t v3;
 
     v1 = *(ptr_u *)&g_14abbe000;
@@ -17,10 +17,13 @@ void class_1465652e0__vf3(uint64_t a1, uint32_t a2, uint64_t a3, uint64_t a4)
     v1->f0x2c0_64 = a3;
     v1->f0x2c8_64 = a4;
     v3 = *(uint8_t *)(g_14abbf424 + v2);
-    if (v3 != 255) {
-        v4 = *(uint64_u *)(g_14abbf3e0 + v2) + ((uint32_t)v3 << 4);
-        *(uint64_u *)v4 = a3;
-        *(uint64_u *)(v4 + 8) = a4;
+    if (v3 == 255) {
+        v4 = v3;
+    } else {
+        v4 = (uint32_t)v3 << 4;
+        v5 = *(uint64_u *)(g_14abbf3e0 + v2) + v4;
+        *(uint64_u *)v5 = a3;
+        *(uint64_u *)(v5 + 8) = a4;
     }
-    return;
+    return v4;
 }

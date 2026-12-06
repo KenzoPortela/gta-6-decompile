@@ -8,7 +8,7 @@ int32_t sub_1425ab760(struct class_1465fa1b0 *a1)
 {
     int32_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = *(uint32_u *)&g_14aa311d8;
     if (v1 == 0) {
@@ -16,7 +16,9 @@ int32_t sub_1425ab760(struct class_1465fa1b0 *a1)
     }
     v2 = (void *)&g_14aa30dd8;
     v3 = (int64_t)v1 << 3;
-    for (; *(uint64_u *)v2 != (uint64_t)a1; v2 = (uint64_t)v2 + 8, v3 = v3 - 8) {
+    for (; *(uint64_u *)v2 != (uint64_t)a1; v3 = v4) {
+        v2 = v2 + 8;
+        v4 = v3 - 8;
         if (v3 == 8) {
             return 0xffffffff;
         }

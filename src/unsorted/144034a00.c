@@ -12,6 +12,7 @@ uint64_t sub_144034a00(struct s_144034a00_0 *a1, struct s_144034a00_1 *a2)
     uint32_t v1, v3, v4, v5, v8, v13;
     void *v2, *v6, *v11;
     uint64_t v7, v9, v10, v12;
+    bool v14;
     uint8_t local_48[4];
     uint32_t local_44;
 
@@ -53,8 +54,9 @@ uint64_t sub_144034a00(struct s_144034a00_0 *a1, struct s_144034a00_1 *a2)
         } else {
             v13 = v4 + 1;
             for (;;) {
+                v14 = v13 == v3;
                 if (v13 >= v3) {
-                    if (v13 == v3) break;
+                    if (v14) break;
                 } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v13 >> 4) * 528 + (v13 & 0xf)))) goto L_b18;
                 v13 = v13 + 1;
             }

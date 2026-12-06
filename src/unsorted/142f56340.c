@@ -5,5 +5,5 @@
 
 void sub_142f56340(void)
 {
-    sub_142f56350(); return;
+    sub_142f56350(0); return;
 }

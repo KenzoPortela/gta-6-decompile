@@ -6,7 +6,7 @@
 #include "unsorted/142134fa0.h"
 #include "unsorted/144fdb1a0.h"
 
-void sub_143b424d0(void *a1)
+int8_t sub_143b424d0(void *a1)
 {
     uint64_t local_180;
     uint8_t local_178[305];
@@ -45,6 +45,5 @@ void sub_143b424d0(void *a1)
     *(uint128_t *)&local_178[128] = 0;
     *(uint32_u *)&local_178[212] = 0x42700000;
     local_180 = sub_142134fa0(*(uint8_t *)(*(uint64_u *)a1 + 250), local_178);
-    sub_1412129f0(*(uint64_u *)a1, &local_180);
-    return;
+    return sub_1412129f0(*(uint64_u *)a1, &local_180);
 }

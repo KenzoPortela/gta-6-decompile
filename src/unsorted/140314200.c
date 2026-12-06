@@ -22,7 +22,7 @@ int32_t sub_140314200(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4, uint32
         v2 = 0;
         do {
             local_6c = 0;
-            if ((uint32_t)((fn_t)v3)(a2, a4, v4, &local_6c, local_68)   == 0) {
+            if (((uint32_t (*)(FD_ANYARGS))((fn_t)v3))(a2, a4, v4, &local_6c, local_68)   == 0) {
                 v5 = (uint32_t)GetLastError();
                 if (v5 == 6) {
                     return 0xffffffff;

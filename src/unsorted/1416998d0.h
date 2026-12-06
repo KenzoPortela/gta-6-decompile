@@ -73,10 +73,10 @@ void sub_141699b00(struct class_14650a110 *a1);
 int32_t sub_141699bc0(uint32_t a1, struct s_141699ee0_1 *a2);
 int32_t sub_141699bd0(struct s_141699bd0_0 *a1);
 int32_t sub_141699ee0(uint32_t a1, struct s_141699ee0_1 *a2);
-uint64_t sub_14169a210(struct s_14169a210_0 *a1, void *a2, void *a3);
+void sub_14169a210(struct s_14169a210_0 *a1, void *a2, void *a3);
 int8_t sub_14169a630(struct s_14169a630_0 *a1, void *a2, uint128_t a3, void *a4);
-uint128_t sub_14169a800(struct s_14169a800_0 *a1, void *a2, float a3);
-int32_t sub_14169a820(struct s_14169a820_0 *a1, void *a2, uint32_t a3, void *a4);
+void sub_14169a800(struct s_14169a800_0 *a1, void *a2, float a3);
+void sub_14169a820(struct s_14169a820_0 *a1, void *a2, uint32_t a3, void *a4);
 void sub_14169a940(struct s_14169a940_0 *a1, void *a2, uint64_t a3, struct s_14169a940_3 *a4);
 
 #ifdef __cplusplus

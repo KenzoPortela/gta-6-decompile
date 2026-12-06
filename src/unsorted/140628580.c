@@ -17,7 +17,7 @@ int32_t sub_140628580(struct s_140628580_0 *a1)
     if (v1 == NULL) {
         v2 = 0xffffffff;
     } else {
-        v2 = (uint32_t)VCALL(v1, 10)(v1);
+        v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 10))(v1);
     }
     sub_1402c59f0(local_10);
     return v2;

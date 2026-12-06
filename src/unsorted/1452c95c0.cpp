@@ -12,15 +12,14 @@ void class_1465e67d0::dtor()
     struct s_1452c95c0_32 *v1;
     uint32_t v2;
 
-    this->vt = ((struct class_1465e67d0_vtbl *)((void *)&g_1465e67d0));
+    this->vt = (void *)&g_1465e67d0;
     v1 = (struct s_1452c95c0_32 *)this->f0x28_64;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
     }
-    this->vt = ((struct class_1465e67d0_vtbl *)((void *)&g_146209118));
-    sub_144faf870(((struct class_146209118 *)(this))); return;
+    this->vt = (void *)&g_146209118;
+    sub_144faf870(this); return;
 }

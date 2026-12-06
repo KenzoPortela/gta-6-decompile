@@ -3,15 +3,15 @@
 #include "unsorted/1402a3ee0.h"
 #include "unsorted/140014c20.h"
 
-void class_14667ed10::vf17(struct s_140014c20_0 *a2)
+uint64_t class_14667ed10::vf17(struct s_140014c20_0 *a2)
 {
     uint32_t v1;
 
     v1 = a2->f0x8_32;
     if (v1 == -1) {
-        return;
+        return 1;
     }
-    sub_1402a3f10(((void *)(*(uint64_u *)(this->f0x120_64 + (uint64_t)v1 * 56 + 16)))); return;
+    return ((uint64_t (*)(FD_ANYARGS))sub_1402a3f10)(*(uint64_u *)(this->f0x120_64 + (uint64_t)v1 * 56 + 16), 0xffffffff);
 }
 
 uint64_t sub_1402a3f10(void *a1)

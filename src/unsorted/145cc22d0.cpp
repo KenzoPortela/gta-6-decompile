@@ -32,7 +32,7 @@ int32_t class_1462ae360::vf86(struct s_1400016d0_33 *a2)
     if (v2 == NULL) {
         return 469;
     }
-    v3 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
+    v3 = *(ptr_u *)&g_14abb6918;
     v4 = (struct s_1401141c0_0 *)sub_144fc0590(*(uint32_u *)(v3->f0x0_64 + (this->f0xc0_32 & 0x1ffff) * v3->f0x8_32 + 156));
     if (v4 == NULL) {
         return 468;
@@ -40,7 +40,7 @@ int32_t class_1462ae360::vf86(struct s_1400016d0_33 *a2)
     local_38 = 0;
     v5 = sub_140113ea0(v2);
     sub_1400f1800(v2->f0x128_32, &local_3c);
-    if ((uint32_t)sub_1401141c0(v4, local_3c, (uint32_t)v5, 0, ((uint64_t)(&local_38))) == 2) {
+    if ((uint32_t)sub_1401141c0(v4, local_3c, (uint32_t)v5, 0, &local_38) == 2) {
         return 467;
     }
     return 1;

@@ -3,15 +3,14 @@
 #include "unsorted/1400eb890.h"
 #include "unsorted/144f6ad10.h"
 
-uint128_t sub_1400eb890(void *a1)
+void sub_1400eb890(void *a1)
 {
     void *v1;
-    uint128_t v2, v3;
+    uint128_t v2;
 
     sub_144f6f710(a1);
     v1 = a1 + 280;
     v2 = *(uint128_u *)v1;
-    v3 = v_shuffle32x4(v2, v2, 2, 3, 0, 1);
-    *(uint128_u *)v1 = v3;
-    return v3;
+    *(uint128_u *)v1 = v_shuffle32x4(v2, v2, 2, 3, 0, 1);
+    return;
 }

@@ -21,7 +21,7 @@ struct s_1422a38b0_0 *sub_1422a38b0(struct s_1422a38b0_0 *a1, uint32_t a2)
     sub_144fd9d80(local_20);
     a1->f0x10_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 24);
     }
     return a1;
 }

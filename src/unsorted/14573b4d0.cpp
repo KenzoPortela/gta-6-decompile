@@ -8,19 +8,19 @@
 
 struct class_14668aef0 *class_14668aef0::ctor(struct s_1401ffbc0_0 *a2, void *a3)
 {
-    ((struct class_14668a800 *)((struct class_14668a800 *)this))->ctor(((struct s_14005bce0_47 *)(a2)), a3);
-    this->vt = ((struct class_14668aef0_vtbl *)((void *)&g_14668aef0));
-    *(v256_u *)(((char *)((void *)this)) + 176) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 196) = v256(0, 0, 0, 0);
+    ((struct class_14668a800 *)((struct class_14668a800 *)this))->ctor(a2, a3);
+    this->vt = (void *)&g_14668aef0;
+    *(v256_u *)((void *)this + 176) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 196) = v256(0, 0, 0, 0);
     this->f0xe4_64 = 0xffffffff;
     this->f0xec_8 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 240) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 260) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 240) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 260) = v256(0, 0, 0, 0);
     this->f0x124_64 = 0xffffffff;
     this->f0x12c_8 = 0;
-    *(uint128_t *)(((char *)((void *)this)) + 304) = *(uint128_u *)(((char *)((void *)a2)) + 116);
+    *(uint128_t *)((void *)this + 304) = *(uint128_u *)((void *)a2 + 116);
     this->f0x140_32 = a2->f0x84_32;
-    *(uint128_t *)(((char *)((void *)this)) + 336) = *(uint128_t *)(((char *)((void *)a2)) + 96);
-    *(uint128_t *)(((char *)((void *)this)) + 352) = v_shuffle64x2(v_shuffle32x4(*(uint128_t *)(((char *)((void *)a2)) + 112), (uint128_t)a2->f0x88_32, 0, 4, 2, 3), *(uint128_u *)(((char *)((void *)a2)) + 140), 0, 2);
+    *(uint128_t *)((void *)this + 336) = *(uint128_t *)((void *)a2 + 96);
+    *(uint128_t *)((void *)this + 352) = v_shuffle64x2(v_shuffle32x4(*(uint128_t *)((void *)a2 + 112), (uint128_t)a2->f0x88_32, 0, 4, 2, 3), *(uint128_u *)((void *)a2 + 140), 0, 2);
     return this;
 }

@@ -78,10 +78,10 @@ struct s_144533500_1;
 struct s_144533ba0_33;
 
 void *class_146629a40__vf58(uint64_t a1, void *a2);
-struct s_144533450_1 *sub_144533450(struct s_144533450_0 *a1, struct s_144533450_1 *a2);
+void sub_144533450(struct s_144533450_0 *a1, struct s_144533450_1 *a2);
 void sub_144533500(struct s_144533500_0 *a1, struct s_144533500_1 *a2);
 void sub_144533ba0(struct class_146629a40 *a1);
-uint128_t sub_144533f60(void *a1, void *a2, void *a3, uint8_t a4);
+void sub_144533f60(void *a1, void *a2, void *a3, uint8_t a4);
 void sub_144534010(struct class_146629a40 *a1, struct s_144534010_1 *a2, uint128_t a3);
 
 #ifdef __cplusplus

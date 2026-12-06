@@ -6,7 +6,7 @@
 #include "unsorted/144212980.h"
 #include "unsorted/145df3fa0.h"
 
-void class_1466c7160::sub_140e076d0(uint64_t a2)
+void class_1466c7160::sub_140e076d0(uint64_t x1)
 {
     void *v1;
     struct s_140e076d0_32 *v2;
@@ -21,7 +21,7 @@ void class_1466c7160::sub_140e076d0(uint64_t a2)
         if (v2 != NULL) {
             VCALL(v1, 23)(v1, &local_20, 0);
             v3 = local_20;
-            sub_144215b80(v2->f0x208_32, ((void *)(v2->f0x210_64)), &local_1c, v3);
+            sub_144215b80(v2->f0x208_32, v2->f0x210_64, &local_1c, v3);
             VCALL(v1, 24)(v1, local_1c, &local_1c, v3);
         }
     }

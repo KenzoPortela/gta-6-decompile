@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/140c2faa0.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000aa70.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/14006a130.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1401a5f20.h"
 #include "unsorted/1401e8410.h"
 #include "unsorted/1401e87d0.h"
@@ -56,7 +56,7 @@ int32_t sub_140c2faa0(struct s_140c2faa0_0 *a1)
     struct s_140c2faa0_35 *v5;
     struct s_140c2faa0_36 *v6;
     int32_t v9;
-    uint64_t v10, v30;
+    uint64_t v10, v30, v31;
     struct s_140c2faa0_44 *v11;
     struct s_140c2faa0_42 *v14;
     struct s_140c2faa0_37 *v16;
@@ -65,8 +65,8 @@ int32_t sub_140c2faa0(struct s_140c2faa0_0 *a1)
     struct s_140c2faa0_38 *v22;
     struct s_144fbd2b0_0 *v23;
     struct s_140c2faa0_40 *v26;
-    void *v29, *v32;
-    struct s_140c2faa0_41 *v31;
+    void *v29, *v33;
+    struct s_140c2faa0_41 *v32;
 
     v1 = (struct s_140c2faa0_32 *)a1->f0x450_64;
     v2 = v1->f0x9c_32;
@@ -125,7 +125,8 @@ int32_t sub_140c2faa0(struct s_140c2faa0_0 *a1)
         v9 = v6->f0x3b8_32;
         if (v9 >= 1) {
             v10 = 0;
-            while ((uint32_t)*(uint16_u *)((void *)v6 + (v10 << 2) + 850) << 16 != 0x1b0000) {
+            for (;;) {
+                if ((uint32_t)*(uint16_u *)((void *)v6 + (v10 << 2) + 850) << 16 == 0x1b0000) break;
                 v10 = v10 + 1;
                 if ((uint64_t)v9 == v10) goto L_b19;
             }
@@ -210,17 +211,18 @@ L_b23:
         return v27;
     }
     v29 = (void *)v26->f0x20_64;
-    v30 = 0;
+    v30 = (uint64_t)v28 << 3;
+    v31 = 0;
     for (;;) {
-        v31 = *(ptr_u *)(v29 + v30);
-        if ((v31->f0xfc_8 & 1) != 0) {
-            v32 = (void *)v31->f0xe8_64;
-            if (v32 != NULL && (*(uint8_t *)v32 & 0x10) != 0) {
+        v32 = *(ptr_u *)(v29 + v31);
+        if ((v32->f0xfc_8 & 1) != 0) {
+            v33 = (void *)v32->f0xe8_64;
+            if (v33 != NULL && (*(uint8_t *)v33 & 0x10) != 0) {
                 return 0;
             }
         }
-        v30 = v30 + 8;
-        if ((uint64_t)v28 << 3 == v30) {
+        v31 = v31 + 8;
+        if (v30 == v31) {
             return v27;
         }
     }

@@ -148,7 +148,7 @@ void sub_140a8e2d0(void);
 void sub_140a8e300(void);
 void sub_140a8e390(void);
 uint64_t sub_140a8e450(void);
-uint64_t sub_140a8e520(struct s_140a8e520_0 *a1);
+void sub_140a8e520(struct s_140a8e520_0 *a1);
 void sub_140a8e660(void);
 void sub_140a8e7d0(void);
 void sub_140a8e880(void);

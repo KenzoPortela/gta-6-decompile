@@ -3,12 +3,12 @@
 #include "unsorted/1406538b0.h"
 #include "unsorted/144ed2680.h"
 
-void class_14664bf10__vf4(void)
+int8_t class_14664bf10__vf4(void)
 {
     uint32_t v1;
 
     v1 = *(uint32_u *)(sub_144ed2680() + 56);
-    sub_1406538d0(v1); return;
+    return sub_1406538d0(v1);
 }
 
 int8_t sub_1406538d0(float a1)

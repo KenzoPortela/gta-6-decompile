@@ -26,9 +26,9 @@ void sub_1437557d0(void)
     return;
 }
 
-void sub_143755830(void)
+int32_t sub_143755830(void)
 {
-    sub_144fefc30(&g_148fdc728); return;
+    return sub_144fefc30(&g_148fdc728);
 }
 
 uint64_t sub_143755840(void)

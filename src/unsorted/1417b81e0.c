@@ -35,13 +35,13 @@ void sub_1417b81f0(struct s_1417b81f0_0 *a1, uint64_t a2)
                 }
                 v3 = (struct s_1417b81f0_32 *)v3->f0x10_64;
             } while (v3 != NULL);
-            if (v2) goto L_1417b8249;
+            if (v2) goto L_b6;
         }
         v4 = v1;
         v5 = a1->f0x7bf7_8 == 0;
         goto L_b10;
     }
-L_1417b8249:
+L_b6:
     v6 = (uint32_t)sub_1400f6200(10);
     a1->f0x7be8_32 = v6;
     a1->f0x7be0_64 = sub_144f97130(v6 > -1 ? (uint64_t)(uint32_t)v6 << 3 : 0xffffffffffffffff);

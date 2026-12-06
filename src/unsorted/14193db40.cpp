@@ -38,15 +38,18 @@ void class_1463b57f0::vf59()
     if (v1 == 0x1ffff) {
         return;
     }
-    v2 = ((struct s_140001440_34 *)(*(ptr_u *)&g_147f0aa30));
+    v2 = *(ptr_u *)&g_147f0aa30;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((v1 ^ v4) <= 0x1ffff && (v5 = v2->f0x30_32, (v4 & v5) == v5)) {
-        v6 = (void *)v2->f0x0_64;
-        if (v6 != NULL) {
-            v7 = ((char *)(v6)) + v3 * v2->f0x8_32;
-            ((void (*)(FD_ANYARGS))sub_142faf860)(this->f0x80_64,   &v8);
-            sub_141ff7bb0(((struct s_14151d2b0_0 *)(v7)), v8); return;
+    if ((v1 ^ v4) <= 0x1ffff) {
+        v5 = v2->f0x30_32;
+        if ((v4 & v5) == v5) {
+            v6 = (void *)v2->f0x0_64;
+            if (v6 != NULL) {
+                v7 = v6 + v3 * v2->f0x8_32;
+                sub_142faf860(this->f0x80_64,   &v8);
+                sub_141ff7bb0(v7, v8); return;
+            }
         }
     }
     return;

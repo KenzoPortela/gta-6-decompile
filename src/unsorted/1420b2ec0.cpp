@@ -4,8 +4,8 @@
 #include "unsorted/14006b940.h"
 #include "unsorted/140c1de80.h"
 
-void class_1465a9830::vf33()
+uint64_t class_1465a9830::vf33()
 {
-    sub_140c1deb0(((struct s_14018e5b0_0 *)(this)));
-    this->vt->vf1(this); return;
+    sub_140c1deb0(this);
+    return this->vt->vf1(this);
 }

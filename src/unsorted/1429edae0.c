@@ -3,7 +3,7 @@
 #include "unsorted/1429edae0.h"
 #include "unsorted/1416eafc0.h"
 
-struct s_1429edae0_1 *sub_1429edae0(struct s_1429edae0_0 *a1, struct s_1429edae0_1 *a2)
+void sub_1429edae0(struct s_1429edae0_0 *a1, struct s_1429edae0_1 *a2)
 {
     void *v1, *v9;
     uint64_t v2, v3, v4, v5, v6, v7, v8, v10, v11;
@@ -51,5 +51,5 @@ struct s_1429edae0_1 *sub_1429edae0(struct s_1429edae0_0 *a1, struct s_1429edae0
     if (v11 != 0) {
         ((fn_t)v11)(((uint64_t)v9 + 23) & 0xfffffffffffffff0);
     }
-    return a2;
+    return;
 }

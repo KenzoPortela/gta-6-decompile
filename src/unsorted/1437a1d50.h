@@ -46,12 +46,14 @@ struct class_1465059e0 {
         struct __attribute__((packed)) { uint8_t _at_class_1466c7160_base[1]; struct class_1466c7160 class_1466c7160_base; };
     };
 #ifdef __cplusplus
-struct class_1465059e0 * ctor_2(); uint128_t sub_145bbdd30(); void ctor();
+struct class_1465059e0 * ctor_2(); void ctor(); void sub_145bbdd30();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465059e0) == 1041, "");
+_Static_assert(sizeof(struct class_1465059e0) == 1641, "");
 
-void sub_1437a1d50(void);
+struct class_1465059e0;
+
+struct class_1465059e0 *sub_1437a1d50(void);
 
 #ifdef __cplusplus
 }

@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/14373d970.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/1400525e0.h"
 #include "unsorted/140080df0.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/142ce9c70.h"
 #include "unsorted/144da10f0.h"
 #include "unsorted/144e6d7e0.h"
@@ -46,7 +46,7 @@ int8_t class_1463589c0::vf4(struct s_14004dc20_0 *a2)
     if (v5 == 0x1ffff) {
         v7 = 0;
     } else {
-        v4 = ((struct s_14373d970_34 *)(*(ptr_u *)&g_14abb6918));
+        v4 = *(ptr_u *)&g_14abb6918;
         v8 = (uint32_t)v5 & 0x1ffff;
         v9 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v8 << 2));
         if ((~v9 & v4->f0x30_32) != 0) {
@@ -70,6 +70,6 @@ int8_t class_1463589c0::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x18_8 != 0) {
         return 1;
     }
-    v11 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
+    v11 = sub_144e6ea00(a2, this->f0x14_32);
     return (v11 == v7) & (v11 != 0);
 }

@@ -6,7 +6,7 @@
 #include "unsorted/141e44c50.h"
 #include "unsorted/144f97130.h"
 
-void class_1466458d0::vf2()
+struct class_1465b7930 *class_1466458d0::vf2()
 {
     struct class_1465b7930 *v1;
 
@@ -14,5 +14,5 @@ void class_1466458d0::vf2()
     if (v1 != NULL) {
         ((struct class_1465b7930 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }

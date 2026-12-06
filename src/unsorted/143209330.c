@@ -36,7 +36,7 @@ int8_t sub_143209330(uint32_t a1)
         v4 = sub_144e6ea40(a1);
         if (v4 != 0) {
             v5 = (struct s_140066b50_0 *)sub_144e6e9f0(v4);
-            if ((uint8_t)sub_140066b50(v5, 0xc9d23088) == 0) {
+            if ((uint8_t)sub_140066b50(v5, 0xc9d23088, 235)   == 0) {
                 v6 = sub_140066b50(v5, 0x2acb6a00d);
                 return (uint8_t)v6 ^ 1;
             }

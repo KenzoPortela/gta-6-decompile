@@ -166,7 +166,7 @@ struct s_140831c50_44;
 void sub_144bb2d60(struct s_144bb2d60_0 *a1, struct s_144bb2d60_1 *a2, void *a3, uint64_t a4, uint8_t a5, uint8_t a6);
 void sub_144bb2ec0(void *a1, struct s_144bb2ec0_1 *a2, void *a3, uint64_t a4, uint8_t a5, uint8_t a6);
 void sub_144bb4150(struct s_144bb4150_0 *a1, struct s_144bb4150_1 *a2, void *a3);
-uint64_t sub_144bb42b0(struct s_144bb42b0_0 *a1, struct s_144bb42b0_1 *a2);
+void sub_144bb42b0(struct s_144bb42b0_0 *a1, struct s_144bb42b0_1 *a2);
 uint64_t sub_144bb45e0(struct s_144bb45e0_0 *a1, uint32_t a2);
 void sub_144bb4650(struct s_144bb4650_0 *a1, struct s_144bb4650_1 *a2);
 

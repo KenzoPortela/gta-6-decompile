@@ -202,7 +202,7 @@ void sub_14066ca40(struct s_14066ca40_0 *a1, struct s_14066ca40_1 *a2, struct s_
 int32_t sub_14066cd50(struct s_14066cd50_0 *a1, struct s_14066cd50_1 *a2);
 int8_t sub_14066cf40(uint32_t a1);
 int8_t sub_14066cf60(uint32_t a1);
-uint128_t sub_14066cf80(struct s_14066cf80_0 *a1, void *a2);
+void sub_14066cf80(struct s_14066cf80_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

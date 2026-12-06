@@ -1454,9 +1454,9 @@ uint64_t sub_142381f80(uint64_t a1, uint32_t a2)
     return *(uint32_u *)&g_14999ac0c == a2 ? (uint64_t)&g_146886cec : 0;
 }
 
-void class_1461c5eb0__vf6(void)
+struct class_14659e650 *class_1461c5eb0__vf6(void)
 {
-    return;
+    return *(ptr_u *)&g_14687dc08;
 }
 
 uint64_t sub_142381fb0(uint64_t a1, uint32_t a2)

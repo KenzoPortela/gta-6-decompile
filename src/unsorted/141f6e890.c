@@ -5,7 +5,7 @@
 #include "unsorted/145eafdf0.h"
 #include "unsorted/145eafe10.h"
 
-void sub_141f6e890(void)
+int32_t sub_141f6e890(void)
 {
     struct s_141f6e890_33 *v1;
 
@@ -13,5 +13,5 @@ void sub_141f6e890(void)
     v1->f0x618_64 = 20;
     sub_1455dc7f4(sub_145eafdf0);
     v1->f0x6c0_64 = 20;
-    sub_1455dc7f4(sub_145eafe10); return;
+    return sub_1455dc7f4(sub_145eafe10);
 }

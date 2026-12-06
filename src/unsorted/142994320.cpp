@@ -8,73 +8,79 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144da2360.h"
 
-void class_14630aae0::vf29(uint32_t a2)
+uint64_t class_14630aae0::vf29(uint32_t a2)
 {
+    struct class_14630aae0 *self = this;
     struct s_142994320_32 *v1;
-    void *v2, *v6, *v8;
-    uint32_t v3, v4, v7, v9, v12;
-    uint64_t v5, v10, v11, v13, v14, v15;
-    bool v16;
+    uint64_t v2, v6, v7, v12, v14, v15, v17, v19, v21;
+    uint32_t v3, v4, v5, v9, v11, v16, v20;
+    void *v8, *v10, *v13;
+    uint8_t v18;
+    bool v22;
 
-    v1 = (struct s_142994320_32 *)sub_144da24a0(((struct class_1461ced80 *)(this)), a2);
-    v2 = (void *)this->f0x80_64;
-    if (((v2 != NULL) & (this->f0x90_64 != 0)) == 1) {
-        v3 = this->f0x88_32;
+    v1 = (struct s_142994320_32 *)sub_144da24a0(self, a2);
+    v2 = self->f0x80_64;
+    if (((v2 != 0) & (self->f0x90_64 != 0)) == 1) {
+        v3 = self->f0x88_32;
         if (v3 != 0) {
             v4 = a2 & 0x3fffff;
-            v5 = 0;
+            v5 = v4 != 0x3fffff ? v4 : 0xffffffff;
+            v6 = ((uint64_t)v3 << 2) + ((uint64_t)v3 << 3);
+            v7 = 0;
             do {
-                v6 = ((char *)(v2)) + v5;
-                v7 = *(uint32_u *)v6;
-                if (v7 != 0 && *(uint32_u *)(((char *)(v6)) + 4) == (v4 != 0x3fffff ? v4 : 0xffffffff)) {
-                    sub_142221380(((struct s_1417c8b30_0 *)(((char *)((void *)this)) + 128)), v7);
+                v8 = (void *)(v2 + v7);
+                v9 = *(uint32_u *)v8;
+                if (v9 != 0 && *(uint32_u *)(v8 + 4) == v5) {
+                    v2 = sub_142221380((void *)self + 128, v9);
                     goto L_b8;
                 }
-                v5 = v5 + 12;
-            } while (((uint64_t)v3 << 2) + ((uint64_t)v3 << 3) != v5);
+                v7 = v7 + 12;
+            } while (v6 != v7);
         }
     }
 L_b8:
     if (v1 == NULL) {
-        return;
+        return v2;
     }
-    v8 = (void *)v1->f0x30_64;
-    v9 = v1->f0x2c_32;
-    if (v9 != 0) {
-        v10 = 0;
+    v10 = (void *)v1->f0x30_64;
+    v11 = v1->f0x2c_32;
+    if (v11 != 0) {
+        v12 = (uint64_t)v11 * 104;
+        v13 = v10 + 15;
+        v14 = 0;
         do {
-            v11 = *(uint64_u *)(((char *)(v8)) + v10 + 96);
-            if (v11 != 0) {
-                ((fn_t)v11)(((uint64_t)v8 + 15 + v10) & 0xfffffffffffffff0);
+            v15 = *(uint64_u *)(v10 + v14 + 96);
+            if (v15 != 0) {
+                ((fn_t)v15)(((uint64_t)v13 + v14) & 0xfffffffffffffff0);
             }
-            v10 = v10 + 104;
-        } while ((uint64_t)v9 * 104 != v10);
-        v8 = (void *)v1->f0x30_64;
+            v14 = v14 + 104;
+        } while (v12 != v14);
+        v10 = (void *)v1->f0x30_64;
     }
     v1->f0x2c_32 = 0;
-    if (v8 != NULL) {
-        sub_144d9c130(((uint64_t)(v8)));
+    if (v10 != NULL) {
+        sub_144d9c130(v10);
     }
     v1->f0x28_32 = 0;
     v1->f0x30_64 = 0;
-    v12 = ((uint64_t)v1 - this->f0x38_64) / this->f0x40_32;
-    v13 = this->f0x60_64 + (v12 >> 3);
-    *(uint8_t *)v13 = *(uint8_t *)v13 & ~(uint8_t)((uint32_t)1 << ((uint8_t)v12 & 7));
-    v14 = this->f0x58_64;
-    this->f0x48_32 = this->f0x48_32 - 1;
+    v16 = ((uint64_t)v1 - self->f0x38_64) / self->f0x40_32;
+    v17 = self->f0x60_64 + (v16 >> 3);
+    v18 = atomic_and8(v17, (uint8_t)~(uint8_t)((uint32_t)1 << ((uint8_t)v16 & 7)));
+    v19 = self->f0x58_64;
+    v20 = atomic_add32((uint64_t)&self->f0x48_32, 0xffffffff);
     for (;;) {
-        *(uint32_u *)(this->f0x38_64 + this->f0x40_32 * v12) = v14;
-        v15 = this->f0x58_64;
-        v16 = v14 == v15;
-        this->f0x58_64 = v16 ? ((v14 & 0xffffffff00000000) | v12) + 0x100000000 : v15;
-        if (v14 != v15) {
-            v14 = v16 ? v14 : v15;
+        *(uint32_u *)(self->f0x38_64 + self->f0x40_32 * v16) = v19;
+        v21 = atomic_cas64((uint64_t)&self->f0x58_64, v19, ((v19 & 0xffffffff00000000) | v16) + 0x100000000);
+        v22 = v19 == v21;
+        v2 = v22 ? v19 : v21;
+        if (v19 != v21) {
+            v19 = v2;
         } else {
             break;
         }
     }
-    if (this->f0x50_64 != 0) {
-        sub_140189080(((struct class_146628a10 *)(((char *)((void *)this)) + 56)), v1); return;
+    if (self->f0x50_64 != 0) {
+        return sub_140189080((void *)self + 56, v1);
     }
-    return;
+    return v2;
 }

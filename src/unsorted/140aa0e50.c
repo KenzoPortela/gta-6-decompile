@@ -46,7 +46,7 @@ void sub_140aa0e80(void)
                     if (v11 == NULL) goto continue_b5;
                     do {
                         v12 = (struct s_140aa0e80_32 *)v11->f0x10_64;
-                        sub_144d9c130(v11);
+                        sub_144d9c130(v11, 24);
                         v8 = v8 - 1;
                         v11 = v12;
                     } while (v11 != NULL);

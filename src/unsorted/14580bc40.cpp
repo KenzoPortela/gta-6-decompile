@@ -15,22 +15,22 @@
 #include "unsorted/14379b080.h"
 #include "unsorted/1455db8cc.h"
 
-void class_14650b780::vf10()
+int8_t class_14650b780::vf10()
 {
-    sub_14580bc70(this); return;
+    return sub_14580bc70(this);
 }
 
-void class_14650b720::vf10()
+int8_t class_14650b720::vf10()
 {
-    sub_14580bd80(this); return;
+    return sub_14580bd80(this);
 }
 
-void class_14650b660::vf10()
+int8_t class_14650b660::vf10()
 {
-    sub_14580be30(this); return;
+    return sub_14580be30(this);
 }
 
-void sub_14580bc70(struct class_14650b780 *a1)
+int8_t sub_14580bc70(struct class_14650b780 *a1)
 {
     uint8_t local_30[17];
 
@@ -40,28 +40,27 @@ void sub_14580bc70(struct class_14650b780 *a1)
     *(uint32_u *)&local_30[8] = 1;
     *(uint8_t *)&local_30[16] = 0;
     *(ptr_u *)local_30 = (void *)&g_14650b780;
-    sub_14580bd40(((struct class_14650b780 *)(local_30)));
-    ((struct class_14650a740 *)(local_30))->sub_14580bce0(((struct class_14650a740 *)(a1)));
-    return;
+    sub_14580bd40(local_30);
+    return ((struct class_14650a740 *)(local_30))->sub_14580bce0(a1);
 }
 
-void class_14650a740::sub_14580bce0(struct class_14650a740 *a2)
+int8_t class_14650a740::sub_14580bce0(struct class_14650a740 *a2)
 {
     uint64_t v1, v2;
 
     v1 = a2->vt->vf9(a2);
     v2 = this->vt->vf9(this);
-    sub_141a34160(this, v2, a2, v1); return;
+    return sub_141a34160(this, v2, a2, v1);
 }
 
 struct class_14659e650 *class_14650b290__vf9(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146bbe038));
+    return *(ptr_u *)&g_146bbe038;
 }
 
 struct class_14659e650 *class_14650c940__vf9(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146bbf6d0));
+    return *(ptr_u *)&g_146bbf6d0;
 }
 
 void sub_14580bd40(struct class_14650b780 *a1)
@@ -72,12 +71,12 @@ void sub_14580bd40(struct class_14650b780 *a1)
 struct class_14659e650 *sub_14580bd60(struct class_14650b780 *a1)
 {
     if (a1 == NULL) {
-        return ((struct class_14659e650 *)(*(ptr_u *)&g_146bbe538));
+        return *(ptr_u *)&g_146bbe538;
     }
-    return ((struct class_14659e650 *)(a1->vt->vf9(a1)));
+    return a1->vt->vf9(a1);
 }
 
-void sub_14580bd80(struct class_14650b720 *a1)
+int8_t sub_14580bd80(struct class_14650b720 *a1)
 {
     uint8_t local_30[17];
 
@@ -87,9 +86,8 @@ void sub_14580bd80(struct class_14650b720 *a1)
     *(uint32_u *)&local_30[8] = 1;
     *(uint8_t *)&local_30[16] = 0;
     *(ptr_u *)local_30 = (void *)&g_14650b720;
-    sub_14580bdf0(((struct class_14650b720 *)(local_30)));
-    ((struct class_14650a740 *)(local_30))->sub_14580bce0(((struct class_14650a740 *)(a1)));
-    return;
+    sub_14580bdf0(local_30);
+    return ((struct class_14650a740 *)(local_30))->sub_14580bce0(a1);
 }
 
 void sub_14580bdf0(struct class_14650b720 *a1)
@@ -100,12 +98,12 @@ void sub_14580bdf0(struct class_14650b720 *a1)
 struct class_14659e650 *sub_14580be10(struct class_14650b720 *a1)
 {
     if (a1 == NULL) {
-        return ((struct class_14659e650 *)(*(ptr_u *)&g_146bbe4b8));
+        return *(ptr_u *)&g_146bbe4b8;
     }
-    return ((struct class_14659e650 *)(a1->vt->vf9(a1)));
+    return a1->vt->vf9(a1);
 }
 
-void sub_14580be30(struct class_14650b660 *a1)
+int8_t sub_14580be30(struct class_14650b660 *a1)
 {
     uint8_t local_28[17];
 
@@ -115,9 +113,8 @@ void sub_14580be30(struct class_14650b660 *a1)
     *(uint32_u *)&local_28[8] = 1;
     *(uint8_t *)&local_28[16] = 0;
     *(ptr_u *)local_28 = (void *)&g_14650b660;
-    sub_14580bea0(((struct class_14650b660 *)(local_28)));
-    ((struct class_14650a740 *)(local_28))->sub_14580bce0(((struct class_14650a740 *)(a1)));
-    return;
+    sub_14580bea0(local_28);
+    return ((struct class_14650a740 *)(local_28))->sub_14580bce0(a1);
 }
 
 void sub_14580bea0(struct class_14650b660 *a1)
@@ -128,7 +125,7 @@ void sub_14580bea0(struct class_14650b660 *a1)
 struct class_14659e650 *sub_14580bec0(struct class_14650b660 *a1)
 {
     if (a1 == NULL) {
-        return ((struct class_14659e650 *)(*(ptr_u *)&g_146bbe448));
+        return *(ptr_u *)&g_146bbe448;
     }
-    return ((struct class_14659e650 *)(a1->vt->vf9(a1)));
+    return a1->vt->vf9(a1);
 }

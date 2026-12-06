@@ -82,8 +82,7 @@ void sub_144ff7ae0(void)
         v7 = (void *)local_78;
     L_b12:
         if (v12 != NULL) {
-            v14 = v12->f0x580_16;
-            v12->f0x580_16 = 0;
+            v14 = atomic_xchg16((uint64_t)&v12->f0x580_16, 0);
             if (v14 != 0) {
                 v15 = *(uint32_u *)(sub_144f62f30(v7) + 156);
                 v16 = (struct s_144ff7ae0_38 *)sub_144f12500(v15);

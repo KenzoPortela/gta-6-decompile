@@ -9,12 +9,12 @@ struct class_14667a400 *class_14667a400::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 64);
     }
     return this;
 }
 
-void class_14667a400::dtor()
+uint64_t class_14667a400::dtor()
 {
     struct class_14667a918 *v1;
 
@@ -23,5 +23,5 @@ void class_14667a400::dtor()
     if (v1 != NULL) {
         v1->vt->vf0_deleting_dtor(v1, 1);
     }
-    ((struct class_14667a2e0 *)((struct class_14667a2e0 *)this))->dtor(); return;
+    return ((struct class_14667a2e0 *)((struct class_14667a2e0 *)this))->dtor();
 }

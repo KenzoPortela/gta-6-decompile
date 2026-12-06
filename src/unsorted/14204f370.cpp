@@ -5,18 +5,20 @@
 #include "unsorted/1450b59f0.h"
 #include "unsorted/1453c0060.h"
 
-void class_146500a50::vf2(struct s_14204f370_1 *a2, uint64_t a3, uint128_t a4)
+uint64_t class_146500a50::vf2(struct s_14204f370_1 *a2, uint64_t a3, uint128_t a4)
 {
     struct class_146500a50 *self = this;
     struct s_14204f370_32 *v1;
     struct s_14204f370_33 *v2;
     uint128_t v3, v4, v5, v6, v7, v8;
-    float v9, v11, v12, v13, v14, v15, v16;
+    float v9, v11, v12, v14, v15, v18, v19;
     struct s_14204f370_34 *v10;
+    bool v13, v16, v20;
+    uint16_t v17;
 
     v1 = (struct s_14204f370_32 *)sub_1453c0100(a2->f0x9c_32);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (struct s_14204f370_33 *)v1->f0x18_64;
     v3 = v_fmul32x4(v_sitof32x4(v_zext8to32x4(v2->f0x258_32)), u128(0x3b8080813b808081, 0x3b8080813b808081));
@@ -58,27 +60,31 @@ void class_146500a50::vf2(struct s_14204f370_1 *a2, uint64_t a3, uint128_t a4)
         self->f0x24_32 = v7;
         self->f0x28_32 = v5;
         self->f0x2c_f32 = v9;
-        sub_1450b6bd0(((struct class_1465006b0 *)(self)));
+        sub_1450b6bd0(self);
     }
     v10 = (struct s_14204f370_34 *)v2->f0x250_64;
     v11 = self->f0x30_f32;
     v12 = v10->f0x54_f32;
-    if (v11 != v12) {
+    v13 = f32_unordered(v11, v12);
+    if (f32_lessgreater(v11, v12) || v13) {
         self->f0x30_f32 = v12;
-        sub_1450b6bd0(((struct class_1465006b0 *)(self)));
+        sub_1450b6bd0(self);
         v10 = (struct s_14204f370_34 *)v2->f0x250_64;
     }
-    v13 = v10->f0x60_f32;
-    v14 = self->f0x34_f32;
-    if (v14 != v13) {
-        self->f0x34_f32 = v13;
-        sub_1450b6bd0(((struct class_1465006b0 *)(self)));
+    v14 = v10->f0x60_f32;
+    v15 = self->f0x34_f32;
+    v16 = f32_unordered(v15, v14);
+    if (f32_lessgreater(v15, v14) || v16) {
+        self->f0x34_f32 = v14;
+        sub_1450b6bd0(self);
     }
-    v15 = self->f0x38_f32;
-    v16 = (float)(int32_t)(uint32_t)a2->f0x88_16;
-    if (v15 != v16) {
-        self->f0x38_f32 = v16;
-        sub_1450b6bd0(((struct class_1465006b0 *)(self))); return;
+    v17 = a2->f0x88_16;
+    v18 = self->f0x38_f32;
+    v19 = (float)(int32_t)(uint32_t)v17;
+    v20 = f32_unordered(v18, v19);
+    if (f32_lessgreater(v18, v19) || v20) {
+        self->f0x38_f32 = v19;
+        return sub_1450b6bd0(self);
     }
-    return;
+    return v17;
 }

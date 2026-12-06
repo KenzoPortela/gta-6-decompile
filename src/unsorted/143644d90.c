@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143644d90.h"
-#include "unsorted/1401ff730.h"
+#include "unsorted/140066af0.h"
 #include "unsorted/1402f0750.h"
 #include "unsorted/1403b4de0.h"
 #include "unsorted/14080aa90.h"
@@ -32,14 +32,14 @@ int32_t sub_143644d90(struct s_143644d90_0 *a1)
     if (v3 == NULL) {
         return v2;
     }
-    if ((uint8_t)VCALL(v3, 0)(v3, 0x46c0fa09)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 0))(v3, 0x46c0fa09)   == 0) {
         return v2;
     }
-    if ((uint8_t)VCALL(v3, 0)(v3, 0x46c0fa09)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 0))(v3, 0x46c0fa09)   != 0) {
         v4 = sub_14523f8e0(a1->f0x10_64);
         v5 = (struct s_143644d90_33 *)VCALL(v3, 58)(v3, v4);
         if (v5 != NULL) {
-            if ((uint8_t)VCALL(v5, 0)(v5, 0x16c9a1cb)   != 0 && (v5->f0x6d_8 != 1 || *(uint32_u *)(a1->f0x8_64 + 16) != 4)) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 0))(v5, 0x16c9a1cb)   != 0 && (v5->f0x6d_8 != 1 || *(uint32_u *)(a1->f0x8_64 + 16) != 4)) {
                 if (v5->f0x6c_8 != 1) {
                     return v2;
                 }

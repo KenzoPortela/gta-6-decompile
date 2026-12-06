@@ -24,10 +24,10 @@ _Static_assert(sizeof(struct s_142ef36e0_34) == 16, "");
 extern uint32_t g_147eff24c;
 extern uint32_t g_147eff26c;
 
-void sub_142ef36e0(uint32_t a1, uint32_t a2);
-void sub_142ef3e40(uint32_t a1, uint32_t a2);
+uint64_t sub_142ef36e0(uint32_t a1, uint32_t a2);
+uint64_t sub_142ef3e40(uint32_t a1, uint32_t a2);
 uint64_t sub_142ef4420(uint32_t a1);
-void sub_142ef46f0(uint32_t a1);
+uint64_t sub_142ef46f0(uint32_t a1);
 void sub_142ef4b00(void);
 
 #ifdef __cplusplus

@@ -40,7 +40,7 @@ struct s_141003a30_0;
 extern const uint8_t g_146528dd0[];
 
 uint64_t sub_1410038b0(void *a1, uint64_t a2, uint32_t a3, struct class_146528dd0 *a4);
-void sub_1410039e0(struct s_1410039e0_0 *a1, uint64_t a2, struct s_1410039e0_2 *a3);
+uint64_t sub_1410039e0(struct s_1410039e0_0 *a1, uint64_t a2, struct s_1410039e0_2 *a3);
 void sub_141003a30(struct s_141003a30_0 *a1, uint64_t a2);
 
 #ifdef __cplusplus

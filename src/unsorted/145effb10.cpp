@@ -9,7 +9,7 @@ struct class_1465603f0 *class_1465603f0__vf0(struct class_1465603f0 *self, uint3
 {
     ((struct class_14655e4e0 *)((struct class_14655e4e0 *)self))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(self)));
+        sub_144d9c130(self, 56);
     }
     return self;
 }

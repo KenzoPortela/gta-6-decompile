@@ -50,7 +50,7 @@ uint64_t sub_140100a40(void *a1, uint32_t a2, struct s_140100a40_2 *a3, void *a4
         } while ((int64_t)v11 > 0);
         if ((uint64_t)v12 != (uint64_t)v9 + ((uint32_t)v8 << 4) && v12->f0x0_32 == v10) goto L_b17;
     }
-    if ((uint8_t)VCALL(a3, 1)(a3, 0xed54a967)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 1))(a3, 0xed54a967)   == 0) {
         return 0;
     }
     v16 = (struct s_140100a40_34 *)sub_140100030(a3);

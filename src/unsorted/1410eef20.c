@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/1410eef20.h"
 
-void sub_1410eef20(uint64_t a1, void *a2)
+void *sub_1410eef20(uint64_t a1, void *a2)
 {
     *(uint128_t *)a2 = 0;
-    return;
+    return a2;
 }

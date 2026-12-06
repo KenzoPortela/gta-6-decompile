@@ -28,7 +28,7 @@ struct class_1463de920;
 struct s_14022d310_0;
 
 void sub_140a29370(struct s_140a29370_0 *a1, uint64_t a2);
-void sub_140a293f0(uint64_t a1);
+uint64_t sub_140a293f0(uint64_t a1);
 
 #ifdef __cplusplus
 }

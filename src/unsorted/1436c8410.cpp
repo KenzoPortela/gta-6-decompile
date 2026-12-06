@@ -20,7 +20,7 @@ int32_t class_146496d00::vf74(struct s_1412f5b50_0 *a2)
         return v1;
     }
     local_9 = 0;
-    if ((uint8_t)sub_140bc9470(((struct s_1400016d0_33 *)(a2->f0x0_64)), ((struct s_1400016d0_33 *)(a2->f0x38_64)), &local_9) != 0) {
+    if ((uint8_t)sub_140bc9470(a2->f0x0_64, a2->f0x38_64, &local_9) != 0) {
         if (local_9 != 1) {
             return 162;
         }

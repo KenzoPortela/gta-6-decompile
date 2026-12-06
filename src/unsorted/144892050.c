@@ -2,45 +2,44 @@
 #include "imports.h"
 #include "unsorted/144892050.h"
 
-int8_t sub_144892050(uint32_t a1, void *a2, uint64_t a3)
+void sub_144892050(uint32_t a1, void *a2, uint64_t a3)
 {
-    uint128_t v1, v5;
-    uint32_t v2, v3, v6, v7, v8, v9, v13;
-    void *v4;
-    uint64_t v10, v11;
-    uint8_t v12;
+    uint32_t v1, v3, v4, v7, v9, v10, v11, v13;
+    uint128_t v2, v6;
+    void *v5, *v8;
+    uint64_t v12;
 
     if (a1 == 0) {
-        return 0;
+        return;
     }
-    v1 = (uint8_t)a3 & 0x7f;
-    v2 = (uint32_t)a3 >> 7;
+    v1 = a1 - 1;
+    v2 = (uint8_t)a3 & 0x7f;
+    v3 = (uint32_t)a3 >> 7;
     for (;;) {
-        v3 = v2 & (a1 - 1);
-        v4 = a2 + (uint64_t)v3 * 528;
-        v5 = *(uint128_t *)v4;
-        v6 = movemask8x16(v_eq8x16(v5, v_shuffle8x16(v1, v1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
-        if (v6 != 0) {
-            v7 = (uint16_t)v6;
+        v4 = v3 & v1;
+        v5 = a2 + (uint64_t)v4 * 528;
+        v6 = *(uint128_t *)v5;
+        v7 = movemask8x16(v_eq8x16(v6, v_shuffle8x16(v2, v2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
+        if (v7 != 0) {
+            v8 = v5 + 16;
+            v9 = (uint16_t)v7;
             do {
-                v8 = ctz32(v7);
-                if (*(uint64_u *)(v4 + 16 + (v8 << 5)) != a3) goto continue_1448920d8;
-                v9 = (v3 << 4) | v8;
-                if (v9 == -1) {
-                    return 0;
+                v10 = ctz32(v9);
+                if (*(uint64_u *)(v8 + (v10 << 5)) != a3) goto continue_1448920d8;
+                v11 = (v4 << 4) | v10;
+                if (v11 == -1) {
+                    return;
                 }
-                v10 = (uint64_t)(v9 >> 4) * 528;
-                v11 = ((v8 & 0xf) << 5) + ((uint64_t)a2 + v10) + 41;
-                v12 = *(uint8_t *)v11 + 1;
-                *(uint8_t *)v11 = v12;
-                return v12;
+                v12 = ((v10 & 0xf) << 5) + ((uint64_t)a2 + (uint64_t)(v11 >> 4) * 528) + 41;
+                *(uint8_t *)v12 = *(uint8_t *)v12 + 1;
+                return;
             continue_1448920d8:
-                v13 = (v7 - 1) & v7;
-                v7 = v13;
-            } while (v7 != 0);
+                v13 = (v9 - 1) & v9;
+                v9 = v13;
+            } while (v9 != 0);
         }
-        if (movemask8x16(v_select8x16(v5, v_neg8x16(v5), v5) & v_ne8x16(v5, 0)) != 0) break;
-        v2 = v3 + 1;
+        if (movemask8x16(v_select8x16(v6, v_neg8x16(v6), v6) & v_ne8x16(v6, 0)) != 0) break;
+        v3 = v4 + 1;
     }
-    return 0;
+    return;
 }

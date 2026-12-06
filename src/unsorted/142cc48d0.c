@@ -33,7 +33,10 @@ void class_1463664b0__vf19(uint64_t a1, struct s_142cc48d0_1 *a2)
     v2 = *(ptr_u *)&g_14abb6918;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((~v4 & v2->f0x30_32) != 0 || (v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+    if ((~v4 & v2->f0x30_32) != 0) {
+        return;
+    }
+    if ((v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
         return;
     }
     v5 = (void *)v2->f0x0_64;
@@ -105,7 +108,11 @@ void class_1463664b0__vf19(uint64_t a1, struct s_142cc48d0_1 *a2)
                 return;
             }
             v25 = *(uint32_u *)(v24->f0x28_64 + (v19 << 2));
-            if (((v25 >> 17) & 0x3ff) != v18 >> 22 || (v26 = v24->f0x30_32, (v25 & v26) != v26)) {
+            if (((v25 >> 17) & 0x3ff) != v18 >> 22) {
+                return;
+            }
+            v26 = v24->f0x30_32;
+            if ((v25 & v26) != v26) {
                 return;
             }
             v27 = (void *)v24->f0x0_64;

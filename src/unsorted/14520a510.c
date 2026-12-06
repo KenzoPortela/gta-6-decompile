@@ -6,29 +6,30 @@
 int8_t sub_14520a510(void *a1)
 {
     int32_t v1;
-    uint64_t v2;
-    void *v3;
+    uint64_t v2, v3;
+    void *v4;
 
     v1 = *(uint32_u *)&g_1498c14f4;
     if (v1 >= 1) {
         if (*(uint64_u *)&g_1498c14f8 == (uint64_t)a1) {
             return 1;
         }
-        v2 = 0;
-        v3 = (void *)&g_1498c1508;
+        v2 = (int64_t)v1 - 1;
+        v3 = 0;
+        v4 = (void *)&g_1498c1508;
         for (;;) {
-            if ((uint64_t)((int64_t)v1 - 1) == v2) {
-                v2 = v1;
+            if (v2 == v3) {
+                v3 = v1;
                 break;
             }
-            v2 = v2 + 1;
-            if (*(uint64_u *)v3 != (uint64_t)a1) {
-                v3 = v3 + 16;
+            v3 = v3 + 1;
+            if (*(uint64_u *)v4 != (uint64_t)a1) {
+                v4 = v4 + 16;
             } else {
                 break;
             }
         }
-        return v2 < (uint64_t)v1;
+        return v3 < (uint64_t)v1;
     }
     return 0;
 }

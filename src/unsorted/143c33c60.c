@@ -44,13 +44,17 @@ int32_t sub_143c33c60(uint32_t a1, void *a2, struct s_143c33c60_2 *a3)
         return 0;
     }
     v11 = *(uint32_u *)(v10->f0x28_64 + (v9 << 2));
-    if (((v11 >> 17) & 0x3ff) == v8 >> 22 && (v12 = v10->f0x30_32, (v11 & v12) == v12)) {
+    if (((v11 >> 17) & 0x3ff) != v8 >> 22) {
+        return 0;
+    }
+    v12 = v10->f0x30_32;
+    if ((v11 & v12) == v12) {
         v13 = (void *)v10->f0x0_64;
         if (v13 != NULL) {
             v14 = (uint64_t)v13 + (uint32_t)v9 * v10->f0x8_32;
             if (*(uint8_t *)(v14 + 48) == 2) {
-                v15 = ((uint64_t)(sub_144e58940(a1))) ^ v14;
-                v7 = (r15 & 0xffffffffffffff00) | (uint8_t)(((((uint64_t)(sub_144e58940(a3->f0x9c_32))) ^ v14) | v15) == 0);
+                v15 = sub_144e58940(a1) ^ v14;
+                v7 = (r15 & 0xffffffffffffff00) | (uint8_t)(((sub_144e58940(a3->f0x9c_32) ^ v14) | v15) == 0);
                 return v7;
             }
         }

@@ -33,13 +33,13 @@ struct class_1463e5910 { union { struct class_1463e5910_vtbl *vt; uint64_t f0x0_
 struct class_1463e5910 * ctor(struct class_1463ea340 *a2);
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1463e5910) == 1040, "");
+_Static_assert(sizeof(struct class_1463e5910) == 1640, "");
 #define FD_FIELDS_class_1463ea340 \
     uint32_t f0x8_32; \
     uint8_t _pad_0xc[4];
 struct class_1463ea340 { union { struct class_1463ea340_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463ea340 
 #ifdef __cplusplus
-int32_t vf4(); int8_t sub_1418f2e00(); void vf6();
+int32_t vf4(); uint64_t vf6(); void sub_1418f2e00();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463ea340) == 16, "");

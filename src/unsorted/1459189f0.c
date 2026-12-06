@@ -19,7 +19,7 @@ __regs_t sub_1459189f0(struct s_1459189f0_0 *a1, struct s_1459189f0_1 *a2)
     uint8_t v4, v5, v6, v9;
     struct s_140203db0_0 *v8;
 
-    v1 = ((uint64_t (*)(FD_ANYARGS))sub_14074bdc0)(a1->f0x8_8, a2,   &v2);
+    v1 = sub_14074bdc0(a1->f0x8_8, a2,   &v2);
     v3 = v1 - 100;
     if (v3 <= 7) {
         switch ((uint64_t)v3) {
@@ -53,7 +53,7 @@ __regs_t sub_1459189f0(struct s_1459189f0_0 *a1, struct s_1459189f0_1 *a2)
             }
             return __regs(  v7,   v2);
         case 7:
-            v7 = ((int32_t (*)(FD_ANYARGS))sub_145918b30)((void *)a1 + 80, a2,   &v2);
+            v7 = sub_145918b30((void *)a1 + 80, a2,   &v2);
             if ((uint32_t)v7 != 2) {
                 return __regs(  v7,   v2);
             }

@@ -20,7 +20,7 @@ int8_t sub_14416a250(struct s_14416a250_0 *a1)
             return 1;
         }
     }
-    if ((uint8_t)VCALL(v3, 1)(v3, 0x4f1daeb)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0x4f1daeb)   != 0) {
         return sub_140005970((__clobbered_rcx & 0xffffffffffffff00) | *(uint8_t *)(*(uint64_u *)(a1->f0x230_64 + 720) + 181));
     }
     return 0;

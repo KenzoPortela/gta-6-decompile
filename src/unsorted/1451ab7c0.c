@@ -9,7 +9,7 @@
 #include "unsorted/144eaac60.h"
 #include "unsorted/1450169c0.h"
 
-void sub_1451ab7c0(void *a1)
+uint64_t sub_1451ab7c0(void *a1)
 {
     struct s_1451ab7c0_32 *v1;
     uint64_t v2, v3, v4, v5;
@@ -30,25 +30,26 @@ void sub_1451ab7c0(void *a1)
         }
     }
     local_18 = *(uint128_u *)((void *)v1 + 16);
-    sub_1451ab860(v3 + 8, v1->f0x8_32, &local_18);
-    return;
+    return sub_1451ab860(v3 + 8, v1->f0x8_32, &local_18);
 }
 
-void sub_1451ab860(struct s_1451ab860_0 *a1, uint32_t a2, void *a3)
+uint64_t sub_1451ab860(struct s_1451ab860_0 *a1, uint32_t a2, void *a3)
 {
-    uint32_t v1;
+    uint64_t v1;
+    uint32_t v2;
     uint32_t local_2c;
     uint128_t local_28;
 
-    if ((uint8_t)sub_14006feb0(a1->f0x28_64, a2, &local_2c) != 0) {
-        v1 = local_2c;
+    v1 = sub_14006feb0(a1->f0x28_64, a2, &local_2c);
+    if ((uint8_t)v1 != 0) {
+        v2 = local_2c;
         local_28 = *(uint128_t *)a3;
-        sub_1451ab8b0((void *)a1 + 32, v1, &local_28);
+        v1 = sub_1451ab8b0((void *)a1 + 32, v2, &local_28);
     }
-    return;
+    return v1;
 }
 
-void sub_1451ab8b0(struct s_1451ab8b0_0 *a1, uint32_t a2, void *a3)
+uint64_t sub_1451ab8b0(struct s_1451ab8b0_0 *a1, uint32_t a2, void *a3)
 {
     void *v1;
     uint128_t v2, v4, v5, v6, v7, v8, v9, v10;
@@ -71,6 +72,5 @@ void sub_1451ab8b0(struct s_1451ab8b0_0 *a1, uint32_t a2, void *a3)
         v2 = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v7, v7, 0, 0, 0, 0)), v_shuffle32x4(v10, v10, 1, 0, 7, 6), v_fneg32x4(v_fmuladd32x4(v_shuffle32x4(v6, v6, 0, 0, 0, 0), v_shuffle64x2(v2, v8, 1, 2), v_fmuladd32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0), v_shuffle32x4(v9, v9, 3, 2, 5, 4), v_fneg32x4(v_fmul32x4(v_shuffle32x4(v4, v4, 0, 0, 0, 0), v2))))));
     }
     local_58 = v2;
-    sub_1450169c0(v1, a1->f0x18_64, a2, &local_58);
-    return;
+    return sub_1450169c0(v1, a1->f0x18_64, a2, &local_58);
 }

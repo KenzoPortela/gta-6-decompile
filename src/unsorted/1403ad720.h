@@ -15,8 +15,8 @@ extern uint64_t g_14856df00;
 extern uint8_t g_14856df20[];
 extern uint64_t g_14856df28;
 
-void sub_1403ad720(struct s_144ecb080_0 *a1);
-void sub_1403ad730(struct s_144ecb080_0 *a1);
+int8_t sub_1403ad720(struct s_144ecb080_0 *a1);
+int8_t sub_1403ad730(struct s_144ecb080_0 *a1);
 int8_t sub_1403ad750(struct s_1403ad750_0 *a1);
 int32_t sub_1403ad7a0(uint32_t a1);
 

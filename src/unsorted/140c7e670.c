@@ -5,11 +5,11 @@
 #include "unsorted/14175cdf0.h"
 #include "unsorted/141da8700.h"
 
-uint64_t sub_140c7e670(struct class_146523ca0 *a1, void *a2)
+void sub_140c7e670(struct class_146523ca0 *a1, void *a2)
 {
-    uint32_t v1;
-    uint64_t v2, v4;
+    uint32_t v1, v2;
     struct s_140c7e670_32 *v3;
+    uint64_t v4;
     uint16_t v5;
     uint32_t local_1c;
 
@@ -18,7 +18,7 @@ uint64_t sub_140c7e670(struct class_146523ca0 *a1, void *a2)
     if (v1 != 0) {
         v2 = v1;
         *(uint32_u *)a2 = v2;
-        return v2;
+        return;
     }
     v3 = (struct s_140c7e670_32 *)a1->f0x498_64;
     if (v3 == NULL || v3->f0x40_32 - 3 >= 2) {
@@ -28,7 +28,7 @@ uint64_t sub_140c7e670(struct class_146523ca0 *a1, void *a2)
             if (*(float_u *)&g_149aa31e8 > *(float_u *)((void *)v3 + ((uint32_t)!(v3->f0x104_f32 > v3->f0xe4_f32) << 5) + 228)) {
                 v2 = 0x1386aba6;
                 *(uint32_u *)a2 = v2;
-                return v2;
+                return;
             }
         }
     }
@@ -41,5 +41,5 @@ uint64_t sub_140c7e670(struct class_146523ca0 *a1, void *a2)
         v2 = (v5 >> 14) & 1 ? (uint32_t)0xc609ffa2 : 0xe4df46d5;
     }
     *(uint32_u *)a2 = v2;
-    return v2;
+    return;
 }

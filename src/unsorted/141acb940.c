@@ -84,7 +84,8 @@ L_b8:
         v16 = v17;
     }
     if ((int32_t)v16 >= 1) {
-        return sub_14082c250(v6, v7, a3, v16);
+        v15 = v16;
+        return sub_14082c250(v6, v7, a3, v15);
     }
     return v6->f0x4_32;
 }

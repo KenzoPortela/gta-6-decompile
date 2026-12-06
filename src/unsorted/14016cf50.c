@@ -38,7 +38,8 @@ uint64_t sub_14016cf50(struct s_1440ab850_0 *a1, uint32_t a2, uint64_t a3, uint6
             a3 = v1->f0x0_64;
             a4 = v1->f0x8_64;
             if (a3 != 0) {
-                return ((fn_t)a4)(a3, v8);
+                v6 = v8;
+                return ((fn_t)a4)(a3, v6);
             }
             v6 = v8;
         } else if (a3 != 0) {

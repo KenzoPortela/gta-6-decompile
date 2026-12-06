@@ -17,10 +17,10 @@ void sub_145b02500(uint64_t a1, struct class_14668cba0 *a2)
 struct class_14668cba0 *class_14668cba0::ctor()
 {
     ((struct class_14671b360 *)((struct class_14671b360 *)this))->ctor();
-    this->vt = ((struct class_14668cba0_vtbl *)((void *)&g_14668cba0));
-    (*(uint32_u *)((char *)(this) + 0x38)) = 0;
+    this->vt = (void *)&g_14668cba0;
+    this->f0x38_32 = 0;
     this->f0x54_64 = 0x100010000000000;
-    *(uint128_t *)(((char *)((void *)this)) + 64) = 0;
+    *(uint128_t *)((void *)this + 64) = 0;
     this->f0x50_8 = 0;
     this->f0x5c_8 = 1;
     this->f0x70_64 = 0;

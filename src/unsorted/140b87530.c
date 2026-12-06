@@ -45,7 +45,7 @@ void sub_140b87530(struct class_1464765b0 *a1, struct s_140b87530_1 *a2, struct 
         v1 = local_288;
         v2 = local_298;
     }
-    ((void (*)(FD_ANYARGS))sub_140b87700)(a2->f0x9c_32,   &v4);
+    sub_140b87700(a2->f0x9c_32,   &v4);
     *(uint128_t *)local_278 = v1;
     *(uint128_t *)&local_278[16] = v2;
     *(uint32_u *)&local_278[32] = v4;
@@ -83,19 +83,21 @@ void sub_140b87700(uint32_t a1)
 void sub_140b87750(struct s_140b87800_0 *a1, struct s_144db7a60_0 *a2, uint128_t a3)
 {
     struct s_140b87750_32 *v1;
-    uint64_t v2, v5;
+    uint64_t v2, v6;
     float v3;
-    void *v4;
+    uint128_t v4;
+    void *v5;
 
     v1 = (struct s_140b87750_32 *)sub_144db7a60(a2);
     if (v1 != NULL) {
         v2 = sub_1450bd950(v1->f0x9c_32);
         if (v2 != 0) {
             v3 = f32_max_x86(as_f32((uint32_t)a3), 0.0f);
-            v4 = (void *)(v2 + 672);
-            v5 = sub_140b87800(a1, v3);
-            sub_140b877d0(v4, (uint8_t)v5);
-            sub_140b87830(v4, insert128(a3, as_u32(v3), 0, 32)); return;
+            v4 = insert128(a3, as_u32(v3), 0, 32);
+            v5 = (void *)(v2 + 672);
+            v6 = sub_140b87800(a1, v3);
+            sub_140b877d0(v5, (uint8_t)v6);
+            sub_140b87830(v5, v4); return;
         }
     }
     return;
@@ -106,7 +108,7 @@ void sub_140b877d0(void *a1, uint8_t a2)
     void *v1, *v2;
 
     v1 = a1 + 19;
-    if (__builtin_expect(!!(*(uint8_t *)v1 == a2), 1)) {
+    if (*(uint8_t *)v1 == a2) {
         return;
     }
     *(uint8_t *)v1 = a2;
@@ -160,7 +162,7 @@ void sub_140b87880(struct class_1464765b0 *a1, void *a2, void *a3, struct s_140b
     v1 = (void *)sub_144d9f7c0(a4->f0x9c_32);
     if (v1 != NULL) {
         v2 = as_f32((uint32_t)sub_144e2d5a0(v1 + 5264, a4, &local_48, 2, 0));
-        if (__builtin_expect(!!(v2 > 1e-6f), 0)) {
+        if (v2 > 1e-6f) {
             sub_144fb81a0(sub_144edcb10(v1), &local_48, 1);
             v3 = (uint128_t)as_u32(v2 * *(float_u *)(a1->f0x8_64 + 24));
             *(uint128_t *)a2 = v_fmuladd32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), local_48, *(uint128_u *)a3);

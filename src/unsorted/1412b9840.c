@@ -3,10 +3,8 @@
 #include "unsorted/1412b9840.h"
 #include "unsorted/1450df5f0.h"
 
-uint128_t sub_1412b9840(struct s_1412b9840_0 *a1)
+void sub_1412b9840(struct s_1412b9840_0 *a1)
 {
-    uint128_t v1;
-
     a1->f0x0_16 = 0;
     a1->f0x2_8 = 0;
     a1->f0x4_32 = 0;
@@ -23,7 +21,7 @@ uint128_t sub_1412b9840(struct s_1412b9840_0 *a1)
     *(uint128_t *)((void *)a1 + 128) = 0;
     a1->f0x90_32 = 0;
     a1->f0x94_16 = 1;
-    v1 = sub_1450df5f0((void *)a1 + 160);
+    sub_1450df5f0((void *)a1 + 160);
     a1->f0x100_16 = 0;
-    return v1;
+    return;
 }

@@ -41,12 +41,12 @@ L_b7:
     return;
 }
 
-struct s_140974ac0_16 *sub_140974ac0(struct s_140974ac0_0 *a1, void *a2)
+void sub_140974ac0(struct s_140974ac0_0 *a1, void *a2)
 {
-    struct s_140974ac0_16 *r15;
+    struct s_140974ac0_32 *r15;
     uint64_t v1, v6, v10, v11, v13, v16, v19, v21;
     void *v2, *v4, *v20, *v25, *v26, *v27;
-    struct s_140974ac0_16 *v3, *v5, *v9, *v22, *v23, *v24;
+    struct s_140974ac0_32 *v3, *v5, *v9, *v22, *v23, *v24;
     uint32_t v7, v12;
     uint8_t v8;
     float v14, v15, v17, v18;
@@ -71,7 +71,7 @@ struct s_140974ac0_16 *sub_140974ac0(struct s_140974ac0_0 *a1, void *a2)
                 v3 = v5;
                 break;
             }
-            v5 = (struct s_140974ac0_16 *)v5->f0x8_64;
+            v5 = (struct s_140974ac0_32 *)v5->f0x8_64;
             if (v7 == v5->f0x10_32) {
                 v8 = 0;
                 goto L_b20;
@@ -79,11 +79,11 @@ struct s_140974ac0_16 *sub_140974ac0(struct s_140974ac0_0 *a1, void *a2)
         }
     }
     if (*(uint64_u *)&g_148d479c0 == 0xaaaaaaaaaaaaaaa) {
-        v9 = (struct s_140974ac0_16 *)std__Xlength_error("unordered_map/set too long", v6, v2);
+        v9 = (struct s_140974ac0_32 *)std__Xlength_error("unordered_map/set too long", v6, v2);
         v10 = __clobbered_rcx;
         v11 = __clobbered_rdx;
     } else {
-        r15 = (struct s_140974ac0_16 *)sub_144f97130(24);
+        r15 = (struct s_140974ac0_32 *)sub_144f97130(24);
         v12 = *(uint32_u *)a2;
         v13 = *(uint64_u *)&g_148d479c0 + 1;
         r15->f0x10_32 = v12;
@@ -124,21 +124,21 @@ struct s_140974ac0_16 *sub_140974ac0(struct s_140974ac0_0 *a1, void *a2)
             if (v9 != v20) goto continue_140974c8d;
             v21 = (uint64_t)v9;
             v9 = v3;
-            v3 = (struct s_140974ac0_16 *)v21;
+            v3 = (struct s_140974ac0_32 *)v21;
             goto L_b17;
         continue_140974c8d:
-            v9 = (struct s_140974ac0_16 *)v9->f0x8_64;
+            v9 = (struct s_140974ac0_32 *)v9->f0x8_64;
         } while ((uint32_t)(uint64_t)a2 != v9->f0x10_32);
-        v22 = (struct s_140974ac0_16 *)v9->f0x0_64;
+        v22 = (struct s_140974ac0_32 *)v9->f0x0_64;
         v9 = v3;
         v3 = v22;
     } else {
-        v23 = (struct s_140974ac0_16 *)v9->f0x0_64;
+        v23 = (struct s_140974ac0_32 *)v9->f0x0_64;
         v9 = v3;
         v3 = v23;
     }
 L_b17:
-    v24 = (struct s_140974ac0_16 *)v3->f0x8_64;
+    v24 = (struct s_140974ac0_32 *)v3->f0x8_64;
     r15->f0x0_64 = (uint64_t)v3;
     *(uint64_u *)&g_148d479c0 = *(uint64_u *)&g_148d479c0 + 1;
     v25 = (void *)(v10 + (v1 << 3));
@@ -171,5 +171,5 @@ L_b17:
 L_b20:
     a1->f0x0_64 = (uint64_t)v5;
     a1->f0x8_8 = v8;
-    return v5;
+    return;
 }

@@ -28,12 +28,15 @@ void sub_141f954a0(struct s_141f954a0_0 *a1, struct s_1453c60b0_1 *a2)
         return;
     }
     v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
-    if (((v4 >> 17) & 0x3ff) == v1 >> 22 && (v5 = v3->f0x30_32, (v4 & v5) == v5)) {
-        v6 = (void *)v3->f0x0_64;
-        if (v6 != NULL) {
-            local_38 = *(uint128_t *)(v6 + (uint32_t)v2 * v3->f0x8_32 + 112);
-            sub_144dc3790(&local_38, &local_28);
-            *(uint128_t *)a1 = local_28;
+    if (((v4 >> 17) & 0x3ff) == v1 >> 22) {
+        v5 = v3->f0x30_32;
+        if ((v4 & v5) == v5) {
+            v6 = (void *)v3->f0x0_64;
+            if (v6 != NULL) {
+                local_38 = *(uint128_t *)(v6 + (uint32_t)v2 * v3->f0x8_32 + 112);
+                sub_144dc3790(&local_38, &local_28);
+                *(uint128_t *)a1 = local_28;
+            }
         }
     }
     return;

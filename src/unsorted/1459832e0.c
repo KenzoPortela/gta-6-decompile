@@ -10,16 +10,19 @@
 #include "unsorted/144079490.h"
 #include "unsorted/144f97130.h"
 
-void sub_1459832e0(void)
+uint64_t sub_1459832e0(void)
 {
     struct s_145983310_0 *v1;
+    struct s_145983310_0 *v2;
 
     v1 = (struct s_145983310_0 *)sub_144f97130(24);
-    if (v1 != NULL) {
-        sub_145983310(v1);
+    if (v1 == NULL) {
+        v2 = (struct s_145983310_0 *)v1;
+    } else {
+        v2 = (struct s_145983310_0 *)sub_145983310(v1);
     }
     *(ptr_u *)&g_148f00280 = v1;
-    return;
+    return (uint64_t)v2;
 }
 
 struct s_145983310_0 *sub_145983310(struct s_145983310_0 *a1)

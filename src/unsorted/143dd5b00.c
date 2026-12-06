@@ -24,9 +24,8 @@ void sub_143dd5b00(struct s_143dd5b00_0 *a1)
     if (a1 == NULL) {
         sub_144d9dab0(&g_1498911e0); return;
     }
-    v1 = a1->f0x20_64;
+    v1 = atomic_cas64((uint64_t)&a1->f0x20_64, (uint64_t)&g_1498911c0, 0);
     v2 = v1 == (uint64_t)&g_1498911c0;
-    a1->f0x20_64 = v2 ? 0 : v1;
     if ((v2 ? (uint64_t)&g_1498911c0 : v1) != (uint64_t)&g_1498911c0) {
         sub_144d9dab0(&g_1498911e0); return;
     }

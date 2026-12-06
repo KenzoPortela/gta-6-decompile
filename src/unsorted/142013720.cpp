@@ -14,12 +14,12 @@ struct class_1463eb800 *class_1463eb800::ctor(struct s_140005030_32 *a2, uint8_t
     uint64_t v2, v3;
 
     this->f0x8_8 = 0;
-    this->vt = ((struct class_1463eb800_vtbl *)((void *)&g_1463eb800));
+    this->vt = (void *)&g_1463eb800;
     v1 = (struct s_142013720_32 *)sub_1452f7180(a2->f0x4_32);
     this->f0x10_64 = (uint64_t)v1;
     v2 = sub_140b7d930(a2->f0x4_32);
     this->f0x18_64 = v2;
-    v3 = ((uint64_t)(sub_1452f7100(a2->f0x0_32, a2->f0x4_32)));
+    v3 = sub_1452f7100(a2->f0x0_32, a2->f0x4_32);
     this->f0x20_64 = v3;
     this->f0x28_32 = ((uint32_t)a3 - 1) | 1;
     this->f0x2c_8 = (uint8_t)(*(uint32_u *)(v1->f0x10_64 + 840) >> 23) & 1;

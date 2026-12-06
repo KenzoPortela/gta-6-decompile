@@ -4,7 +4,7 @@
 #include "unsorted/140103c40.h"
 #include "unsorted/140804c50.h"
 
-uint128_t sub_140804b20(struct s_140804b20_0 *a1, uint128_t a2)
+void sub_140804b20(struct s_140804b20_0 *a1, uint128_t a2)
 {
     uint128_t v1, v2, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19;
     float v3, v4;
@@ -36,5 +36,6 @@ uint128_t sub_140804b20(struct s_140804b20_0 *a1, uint128_t a2)
     *(uint128_t *)&a1->f0x10_32 = v_fmuladd32x4(v14, v_shuffle32x4(v10, v10, 0, 0, 0, 0), v_fmuladd32x4(v11, v_shuffle32x4(v17, v17, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v16, v16, 0, 0, 0, 0), v12)));
     *(uint128_t *)&a1->f0x20_32 = v_fmuladd32x4(v14, v_shuffle32x4(v6, v6, 0, 0, 0, 0), v_fmuladd32x4(v11, v_shuffle32x4(v19, v19, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v18, v18, 0, 0, 0, 0), v12)));
     local_48 = u128(0x3f0000003f000000, 0x3f0000003f000000);
-    return sub_140804c50(a1, &local_48);
+    sub_140804c50(a1, &local_48);
+    return;
 }

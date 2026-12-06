@@ -13,7 +13,7 @@ void *sub_145006cc0(void *a1)
         return a1;
     }
     if (v1 != (uint64_t)sub_140426320) {
-        if ((uint32_t)((fn_t)v1)(a1)   == 2) {
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(a1)   == 2) {
             return a1;
         }
     }

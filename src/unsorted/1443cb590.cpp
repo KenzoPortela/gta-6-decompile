@@ -5,9 +5,9 @@
 
 uint64_t class_1465f7400::vf3()
 {
-    void *v1;
+    void *v1, *v4;
     uint8_t v2;
-    uint64_t v3, v4;
+    uint64_t v3, v5;
 
     v1 = (void *)this->f0x730_64;
     if (v1 != NULL) {
@@ -17,12 +17,13 @@ uint64_t class_1465f7400::vf3()
     if (v2 == 0) {
         v3 = v2;
     } else {
+        v4 = (void *)this + 592;
         v3 = (uint64_t)((uint32_t)v2 << 4) * 5;
-        v4 = 0;
+        v5 = 0;
         do {
-            *(v256_u *)(((char *)((void *)this)) + 592 + v4) = v256(0, 0, 0, 0);
-            v4 = v4 + 80;
-        } while (v3 != v4);
+            *(v256_u *)(v4 + v5) = v256(0, 0, 0, 0);
+            v5 = v5 + 80;
+        } while (v3 != v5);
     }
     return v3;
 }

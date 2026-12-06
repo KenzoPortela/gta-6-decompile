@@ -25,11 +25,11 @@ struct class_1465b9150 *class_1466471a0::vf1()
 struct class_1465b9150 *class_1465b9150::ctor(struct class_1466471a0 *a2)
 {
     this->ctor_2(a2);
-    this->vt = ((struct class_1465b9150_vtbl *)((void *)&g_1465b9150));
+    this->vt = (void *)&g_1465b9150;
     this->f0x180_64 = (uint64_t)a2;
-    *(uint128_u *)(((char *)((void *)this)) + 392) = 0;
+    *(uint128_u *)((void *)this + 392) = 0;
     this->f0x197_64 = 0;
-    sub_145071840(((struct s_1400ff690_0 *)(((char *)((void *)this)) + 416)));
+    sub_145071840((void *)this + 416);
     this->f0x1e0_32 = 0;
     return this;
 }
@@ -45,7 +45,7 @@ struct class_1465b9150 *class_1465b9150::ctor_2(struct class_1466471a0 *a2)
     uint128_t local_28;
 
     ((struct class_1465bdee0 *)((struct class_1465bdee0 *)self))->ctor(a2);
-    self->vt = ((struct class_1465b9150_vtbl *)((void *)&g_1465b9150));
+    self->vt = (void *)&g_1465b9150;
     ((struct class_1466415a0 *)((struct class_1466415a0 *)&self->f0x60_64))->ctor();
     self->f0x60_64 = (uint64_t)&g_146648c90;
     ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)self + 176)))->ctor();
@@ -55,8 +55,8 @@ struct class_1465b9150 *class_1465b9150::ctor_2(struct class_1466471a0 *a2)
     local_28 = 0;
     local_38 = 0;
     local_48 = 0;
-    sub_1408e4e50(((struct s_14000b810_32 *)(((char *)((void *)self)) + 304)), &local_48, &local_38, &local_28);
-    sub_1419c9c20(((struct class_1466c7160 *)(self)), &local_4c);
+    sub_1408e4e50((void *)self + 304, &local_48, &local_38, &local_28);
+    sub_1419c9c20(self, &local_4c);
     self->f0x68_32 = local_4c;
     self->f0xa0_64 = 0;
     v1 = self->f0x48_64 + 24;

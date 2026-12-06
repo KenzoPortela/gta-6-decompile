@@ -73,14 +73,14 @@ int8_t sub_142722f00(void *a1);
 int8_t sub_142722f40(void *a1);
 int8_t sub_142723060(void *a1);
 void sub_1427231e0(void);
-void sub_142723340(void);
-void sub_142723470(void);
+uint64_t sub_142723340(void);
+uint64_t sub_142723470(void);
 int32_t sub_1427234e0(void);
-void sub_142723550(void);
-void sub_1427236c0(void);
+uint64_t sub_142723550(void);
+uint64_t sub_1427236c0(void);
 struct class_14659e650 *class_1466d09d0__vf5(void);
 void sub_1427238c0(struct s_1427238c0_0 *a1);
-void sub_142723ae0(void);
+uint64_t sub_142723ae0(void);
 
 #ifdef __cplusplus
 }

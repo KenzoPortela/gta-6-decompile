@@ -26,7 +26,7 @@ void sub_145b8cfa0(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_147bde288))->ctor(((void *)("ComputeGraphStore")), 95, 1, 0, 26);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_147bde288))->ctor("ComputeGraphStore", 95, 1, 0, 26);
     *(ptr_u *)&g_147bde288 = (void *)&g_14633ca30;
     *(uint64_u *)&g_147bde2e0 = 0;
     sub_141a625a0();
@@ -40,7 +40,7 @@ void sub_145b8cfa0(void)
         v2 = (struct s_1401bd1f0_0 *)&g_147bde2f8;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_1417c8b30(((struct s_1417c8b30_0 *)(&g_147bde308)));
+    sub_1417c8b30(&g_147bde308);
     *(uint8_t *)&g_147bde330 = 0;
     return;
 }
@@ -51,7 +51,7 @@ void sub_145b8d050(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_147bde338))->ctor(((void *)("ComputeGraphConstantsStore")), 114, 1, 0, 26);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_147bde338))->ctor("ComputeGraphConstantsStore", 114, 1, 0, 26);
     *(ptr_u *)&g_147bde338 = (void *)&g_14633ca30;
     *(uint64_u *)&g_147bde390 = 0;
     sub_141a625a0();
@@ -65,7 +65,7 @@ void sub_145b8d050(void)
         v2 = (struct s_1401bd1f0_0 *)&g_147bde3a8;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_1417c8b30(((struct s_1417c8b30_0 *)(&g_147bde3b8)));
+    sub_1417c8b30(&g_147bde3b8);
     *(uint8_t *)&g_147bde3e0 = 0;
     return;
 }

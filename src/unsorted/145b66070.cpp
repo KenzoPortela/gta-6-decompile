@@ -13,7 +13,7 @@ void class_146568d30::sub_145b66070()
     v1 = *(v256_t *)&g_14617e440;
     *(uint32_u *)local_28 = 0;
     *(v256_u *)&local_28[8] = v1;
-    sub_145b660a0(((uint64_t)(local_28)), this);
+    sub_145b660a0(local_28, this);
     return;
 }
 

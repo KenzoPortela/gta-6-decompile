@@ -2,16 +2,17 @@
 #include "imports.h"
 #include "unsorted/14031ffa0.h"
 #include "unsorted/1401083f0.h"
-#include "unsorted/14031fe80.h"
+#include "unsorted/14011f640.h"
+#include "unsorted/14031fea0.h"
 #include "unsorted/144e332b0.h"
 #include "unsorted/14501f480.h"
 
-struct class_1461ce260 *sub_14031ffa0(void)
+struct s_14031ffa0_16 *sub_14031ffa0(void)
 {
-    struct class_1461ce260 *v1;
+    struct s_14031ffa0_16 *v1;
 
-    v1 = (struct class_1461ce260 *)sub_144e333d0(96, 0, 1, 0);
-    ((struct class_1461ce260 *)(v1))->ctor();
+    v1 = (struct s_14031ffa0_16 *)sub_144e333d0(96, 0, 1, 0);
+    ((struct class_1461ce260 *)((struct class_1461ce260 *)v1))->ctor();
     v1->f0x58_64 = 0;
     return v1;
 }

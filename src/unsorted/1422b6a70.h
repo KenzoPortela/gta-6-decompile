@@ -20,7 +20,7 @@ extern "C" {
 #define s_1422b7310_0 s_140db05a0_0
 #define s_1422b7340_0 s_140db05a0_0
 
-#define s_1422b6a70_32 class_1461a3e80
+#define s_1422b6a70_16 class_1461a3e80
 #define s_1422b6d20_32 class_1461a3e80
 #define s_1422b6db0_32 class_1461a3e80
 #define s_1422b6e40_32 class_1461a3e80
@@ -58,7 +58,7 @@ void sub_1422b6a70(struct s_1422b6a70_0 *a1);
 void sub_1422b6d20(struct s_1422b6d20_0 *a1);
 void sub_1422b6db0(struct s_1422b6db0_0 *a1, uint32_t a2);
 void sub_1422b6e40(struct s_1422b6e40_0 *a1);
-uint128_t sub_1422b6e80(struct s_1422b6e80_0 *a1);
+void sub_1422b6e80(struct s_1422b6e80_0 *a1);
 void sub_1422b6fc0(struct s_1422b6fc0_0 *a1);
 void sub_1422b7010(struct s_1422b7010_0 *a1);
 void sub_1422b7040(struct s_1422b7040_0 *a1);

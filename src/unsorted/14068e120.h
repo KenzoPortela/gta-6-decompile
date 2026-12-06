@@ -22,7 +22,7 @@ struct s_14068e1f0_0;
 struct s_14042cf90_0;
 
 void sub_14068e120(struct s_14068e120_0 *a1);
-void sub_14068e1d0(void *a1, uint64_t a2);
+void sub_14068e1d0(void *a1);
 void sub_14068e1e0(struct s_14068e210_0 *a1);
 void sub_14068e1f0(struct s_14068e1f0_0 *a1);
 

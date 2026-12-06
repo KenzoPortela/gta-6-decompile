@@ -42,17 +42,17 @@ struct class_14659e650 *class_146318960__vf8(void)
     return *(ptr_u *)&g_146969b20;
 }
 
-void sub_142a4f880(void)
+struct class_146318960 *sub_142a4f880(void)
 {
     struct class_146318960 *v1;
 
-    v1 = (struct class_146318960 *)sub_144d9c160(16);
+    v1 = (struct class_146318960 *)sub_144d9c160(16, 8);
     if (v1 != NULL) {
         v1->f0x8_32 = 0xffffffff;
         v1->f0xc_8 = 1;
         v1->vt = (void *)&g_146318960;
     }
-    return;
+    return v1;
 }
 
 void sub_142a4f8b0(uint64_t a1, struct class_146318960 *a2)

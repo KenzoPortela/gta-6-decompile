@@ -46,7 +46,7 @@ void sub_143164770(uint32_t a1, void *a2)
     v3 = (void *)v1 + 2848;
     for (;;) {
         v4 = *(ptr_u *)v3;
-        if ((uint32_t)VCALL(v4, 1)(v4)   != 0) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4)   != 0) {
             v3 = (void *)v4 + 8;
         } else {
             break;

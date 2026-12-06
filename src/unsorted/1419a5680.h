@@ -31,7 +31,7 @@ struct s_140003fc0_0;
 
 extern uint8_t g_14a020ec0[];
 
-void sub_1419a5680(struct s_1419a5730_1 *a1, void *a2);
+uint64_t sub_1419a5680(struct s_1419a5730_1 *a1, void *a2);
 int8_t class_146323560__vf3(uint64_t a1, uint32_t a2);
 struct s_1419a5730_0 *sub_1419a5730(struct s_1419a5730_0 *a1, struct s_1419a5730_1 *a2, void *a3);
 void sub_1419a5780(struct s_1419a5780_0 *a1, uint32_t a2);

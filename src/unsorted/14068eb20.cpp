@@ -19,7 +19,7 @@ struct class_1467071a0 *class_1467071a0::ctor(uint64_t a2)
     struct class_1467071a0 *self = this;
     ((struct class_1463cd890 *)((struct class_1463cd890 *)self))->ctor(((void *)(a2)));
     self->vt = ((struct class_1467071a0_vtbl *)((void *)&g_1467071a0));
-    class_1463b6720__ctor((struct class_1463b6720 *)((uint64_t)self + 152));
+    ((struct class_1463b6720 *)((struct class_1463b6720 *)((uint64_t)self + 152)))->ctor();
     self->f0xd8_32 = 0x501502f9;
     ((struct class_146691578 *)((struct class_146691578 *)((uint64_t)self + 224)))->ctor();
     ((struct class_146691578 *)((struct class_146691578 *)((uint64_t)self + 256)))->ctor();

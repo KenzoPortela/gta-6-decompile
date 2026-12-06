@@ -9,7 +9,7 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/145972bb0.h"
 
-void sub_141d0a6c0(struct s_141d0a6c0_0 *a1, uint8_t a2)
+uint64_t sub_141d0a6c0(struct s_141d0a6c0_0 *a1, uint8_t a2)
 {
     uint32_t v1, v3, v4, v5, v6, v8;
     uint64_t v2, v7;
@@ -17,10 +17,10 @@ void sub_141d0a6c0(struct s_141d0a6c0_0 *a1, uint8_t a2)
 
     sub_140004b40(&g_1498f8968);
     if ((uint32_t)sub_145972bb0() == -1) {
-        sub_144d9dab0(&g_1498f8968); return;
+        return sub_144d9dab0(&g_1498f8968);
     }
     if ((a1->f0x30_32 | 2) == 3) {
-        sub_144d9dab0(&g_1498f8968); return;
+        return sub_144d9dab0(&g_1498f8968);
     }
     v1 = a1->f0x1c_32;
     if (((a2 ^ 1) | (v1 == 0)) != 0) {
@@ -44,7 +44,7 @@ void sub_141d0a6c0(struct s_141d0a6c0_0 *a1, uint8_t a2)
             v7 = *(uint32_u *)((void *)a1 + ((uint64_t)v6 << 2) + 8);
         }
         if ((uint8_t)sub_1441f52b0(v2, v7) == 0) {
-            sub_144d9dab0(&g_1498f8968); return;
+            return sub_144d9dab0(&g_1498f8968);
         }
     }
     local_28 = 0;
@@ -59,5 +59,5 @@ void sub_141d0a6c0(struct s_141d0a6c0_0 *a1, uint8_t a2)
         a1->f0x34_32 = 0;
         a1->f0x30_32 = 1;
     }
-    sub_144d9dab0(&g_1498f8968); return;
+    return sub_144d9dab0(&g_1498f8968);
 }

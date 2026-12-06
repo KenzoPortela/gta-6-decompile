@@ -18,7 +18,7 @@ int8_t class_1461ece20__vf2(struct class_1461ece20 *self, uint32_t a2, void *a3,
     }
     v2 = (void *)(v1 * a2 + self->f0x50_64);
     if (a4 != 8) {
-        ((uint64_t (*)(FD_ANYARGS))memcpy)(a3, v2, a4,   &v3);
+        memcpy(a3, v2, a4,   &v3);
     } else {
         v3 = *(uint64_u *)v2;
         *(uint64_u *)a3 = v3;

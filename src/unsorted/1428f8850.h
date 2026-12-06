@@ -22,7 +22,7 @@ struct s_1428f8850_0;
 extern uint32_t g_147659954;
 extern uint8_t g_14765995c[];
 
-float sub_1428f8850(struct s_1428f8850_0 *a1);
+void sub_1428f8850(struct s_1428f8850_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -5,9 +5,9 @@
 #include "unsorted/144ed0ab0.h"
 #include "unsorted/145210360.h"
 
-float sub_1442702e0(struct class_1465bfc30 *a1, void *a2)
+void sub_1442702e0(struct class_1465bfc30 *a1, void *a2)
 {
-    float v1, v2, v4, v6, v11;
+    float v1, v2, v4, v6;
     uint8_t v3;
     uint128_t v5, v7;
     uint32_t v8;
@@ -26,9 +26,8 @@ float sub_1442702e0(struct class_1465bfc30 *a1, void *a2)
     } else {
         v8 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v7)), insert128(v7, as_u32(as_f32((uint32_t)v7) + -6.2831855f), 0, 32), v7);
     }
-    ((__regs_t (*)(FD_ANYARGS))sub_144ed0ab0)(1,   &v9);
+    sub_144ed0ab0(1,   &v9);
     v10 = *(ptr_u *)(a1->f0x48_64 + 56);
-    v11 = as_f32((uint32_t)sub_145210d50(v10->f0xc_32, insert128(__clobbered_xmm3, as_u32((float)(int64_t)(uint64_t)((uint32_t)v9 - a1->f0xa4_32)), 0, 32), 0.0, insert128(__clobbered_xmm3, as_u32((float)(int64_t)(uint64_t)v10->f0x8_32), 0, 32), 0, v8)) + v1;
-    *(float_u *)a2 = v11;
-    return v11;
+    *(float_u *)a2 = as_f32((uint32_t)sub_145210d50(v10->f0xc_32, insert128(__clobbered_xmm3, as_u32((float)(int64_t)(uint64_t)((uint32_t)v9 - a1->f0xa4_32)), 0, 32), 0.0, insert128(__clobbered_xmm3, as_u32((float)(int64_t)(uint64_t)v10->f0x8_32), 0, 32), 0, v8)) + v1;
+    return;
 }

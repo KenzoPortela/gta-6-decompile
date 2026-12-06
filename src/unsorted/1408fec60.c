@@ -23,15 +23,17 @@ void sub_1408fec60(struct s_1408fec60_0 *a1, uint32_t a2, uint8_t a3, struct s_1
     uint32_t v5, v6, v8, v10, v15, v18, v19, v22, v24, v27, v28, v31, v46, v49, v60, v62, v64, v67, v68,
         v70;
     uint64_t v9, v11, v16, v32, v37, v44, v51, v58;
-    void *v12, *v39, *v41, *v47, *v53, *v55, *v61, *v69, *v75;
+    void *v12, *v39, *v41, *v53, *v55, *v69, *v75;
     int32_t v14, v23, v30;
     struct s_1408fec60_0 *v34;
     struct s_1408fec60_32 *v36, *v50;
     int64_t v38, v42, v43, v52, v56, v57;
     struct s_1408fec60_33 *v40;
     struct s_1408fec60_34 *v45;
+    struct class_14663bde0 *v47;
     struct s_1408fec60_35 *v54;
     struct s_1408fec60_36 *v59;
+    struct class_14663bde0 *v61;
     struct s_1408fec60_37 *v66;
     struct s_1408fec60_38 *v71, *v72, *v73, *v74;
     uint8_t local_80[4];
@@ -154,10 +156,10 @@ void sub_1408fec60(struct s_1408fec60_0 *a1, uint32_t a2, uint8_t a3, struct s_1
                 v9 = v9 + 1;
             } while (v9 != *(uint64_u *)&local_70[16]);
             v25 = a1->f0x94_8 & 0xf7;
+            v7 = v25;
             a1->f0x94_8 = v25;
             if (v10 == 0) {
                 v8 = local_74;
-                v7 = v25;
                 break;
             }
             v26 = (struct s_1408fec60_2 *)a1->f0x68_64;
@@ -247,7 +249,7 @@ void sub_1408fec60(struct s_1408fec60_0 *a1, uint32_t a2, uint8_t a3, struct s_1
                                                 v45->f0x0_32 = v46 - 1;
                                                 if (v46 == 1) {
                                                     v47 = *(ptr_u *)&g_14abcc310;
-                                                    VCALL(v47, 12)(v47, v45, v44, v40);
+                                                    v47->vt->vf12__purecall(v47, v45, v44, v40);
                                                     v36 = (struct s_1408fec60_32 *)a1->f0x88_64;
                                                 }
                                                 *(ptr_u *)local_70 = v26;
@@ -299,7 +301,7 @@ void sub_1408fec60(struct s_1408fec60_0 *a1, uint32_t a2, uint8_t a3, struct s_1
                         v59->f0x0_32 = v60 - 1;
                         if (v60 == 1) {
                             v61 = *(ptr_u *)&g_14abcc310;
-                            VCALL(v61, 12)(v61, v59, v58, v54);
+                            v61->vt->vf12__purecall(v61, v59, v58, v54);
                             v50 = (struct s_1408fec60_32 *)a1->f0x88_64;
                         }
                         *(ptr_u *)local_70 = v26;

@@ -26,7 +26,12 @@ void *sub_141125650(struct s_141125650_0 *a1, void *a2)
     v3 = *(ptr_u *)&g_14abbe2e8;
     v4 = v1 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((~v5 & v3->f0x30_32) != 0 || (v5 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+    if ((~v5 & v3->f0x30_32) != 0) {
+        v2 = 0;
+        *(uint64_u *)a2 = v2;
+        return a2;
+    }
+    if ((v5 & 0x7fe0000) != (v1 & 0xfffe0000)) {
         v2 = 0;
         *(uint64_u *)a2 = v2;
         return a2;

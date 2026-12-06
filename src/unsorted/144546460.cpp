@@ -6,16 +6,17 @@
 #include "unsorted/141391620.h"
 #include "unsorted/1456db2e0.h"
 
-void class_14662c150::vf17()
+uint64_t class_14662c150::vf17()
 {
     struct s_1456db2e0_0 *v1;
 
     v1 = (struct s_1456db2e0_0 *)this->f0x190_64;
     if (v1 != NULL && this->f0x198_64 != 0) {
         if ((*(uint8_t *)(this->f0x40_64 + 288) & 1) == 0) {
-            sub_141391670(((char *)((void *)this)) + 416); return;
+            return sub_141391670((void *)this + 416);
         }
-        this->f0x1a0_64 = ((uint64_t)(sub_1456db2e0(v1, 0)));
+        v1 = (struct s_1456db2e0_0 *)sub_1456db2e0(v1, 0);
+        this->f0x1a0_64 = (uint64_t)v1;
     }
-    return;
+    return (uint64_t)v1;
 }

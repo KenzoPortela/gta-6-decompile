@@ -11,35 +11,36 @@
 
 void sub_1418189b0(struct s_1418189b0_0 *a1)
 {
-    void *v1, *v4, *v5, *v7;
+    void *v1, *v5, *v6, *v8;
     uint32_t v2;
-    uint64_t v3, v6, v8;
-    struct s_1452dfd90_0 *v9;
+    uint64_t v3, v4, v7, v9;
+    struct s_1452dfd90_0 *v10;
 
     v1 = (void *)a1->f0x8_64;
     v2 = a1->f0x4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = ((uint64_t)v2 << 5) + ((uint64_t)v2 << 8);
+        v4 = 0;
         do {
-            v4 = v1 + v3;
-            v5 = v4 + 272;
-            v6 = *(uint64_u *)v5;
-            *(uint32_u *)(v4 + 268) = 0;
-            if (v6 != 0) {
-                sub_144d9c130(v6);
+            v5 = v1 + v4;
+            v6 = v5 + 272;
+            v7 = *(uint64_u *)v6;
+            *(uint32_u *)(v5 + 268) = 0;
+            if (v7 != 0) {
+                sub_144d9c130(v7);
             }
-            *(uint32_u *)(v4 + 264) = 0;
-            *(uint64_u *)v5 = 0;
-            *(uint32_u *)(v4 + 236) = 0;
-            v7 = v4 + 240;
-            v8 = *(uint64_u *)v7;
-            if (v8 != 0) {
-                sub_144d9c130(v8);
+            *(uint32_u *)(v5 + 264) = 0;
+            *(uint64_u *)v6 = 0;
+            *(uint32_u *)(v5 + 236) = 0;
+            v8 = v5 + 240;
+            v9 = *(uint64_u *)v8;
+            if (v9 != 0) {
+                sub_144d9c130(v9);
             }
-            *(uint32_u *)(v4 + 232) = 0;
-            *(uint64_u *)v7 = 0;
-            v3 = v3 + 288;
-        } while (((uint64_t)v2 << 5) + ((uint64_t)v2 << 8) != v3);
+            *(uint32_u *)(v5 + 232) = 0;
+            *(uint64_u *)v8 = 0;
+            v4 = v4 + 288;
+        } while (v3 != v4);
         v1 = (void *)a1->f0x8_64;
     }
     a1->f0x4_32 = 0;
@@ -53,9 +54,9 @@ void sub_1418189b0(struct s_1418189b0_0 *a1)
     a1->f0x38_32 = 0xffffffff;
     if (a1->f0x40_64 != 0) {
         sub_140004b40(&g_14abbf350);
-        v9 = (struct s_1452dfd90_0 *)a1->f0x40_64;
-        if (v9 != NULL) {
-            sub_1452dfd90(v9, (void *)a1 + 64);
+        v10 = (struct s_1452dfd90_0 *)a1->f0x40_64;
+        if (v10 != NULL) {
+            sub_1452dfd90(v10, (void *)a1 + 64);
         }
         a1->f0x40_64 = 0;
         sub_144d9dab0(&g_14abbf350);

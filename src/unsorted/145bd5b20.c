@@ -10,7 +10,7 @@
 #include "unsorted/141dd15e0.h"
 #include "unsorted/145936b10.h"
 
-void sub_145bd5b20(void *a1)
+int16_t sub_145bd5b20(void *a1)
 {
     struct s_141dd15e0_0 *v1;
     uint8_t local_28[24];
@@ -20,8 +20,7 @@ void sub_145bd5b20(void *a1)
     sub_145bd5b90(a1);
     v1 = *(ptr_u *)&g_14a1e8958;
     *(ptr_u *)&g_14a1e89d8 = v1;
-    sub_141dd15e0(v1);
-    return;
+    return sub_141dd15e0(v1);
 }
 
 void sub_145bd5b70(struct s_145bd5b70_0 *a1)

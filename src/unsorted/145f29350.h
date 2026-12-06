@@ -28,7 +28,7 @@ _Static_assert(sizeof(struct class_146676fe0) == 80, "");
 
 struct class_146676fe0;
 
-void class_146676fe0__vf3(struct class_146676fe0 *self, void *a2, void *a3);
+int32_t class_146676fe0__vf3(struct class_146676fe0 *self, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

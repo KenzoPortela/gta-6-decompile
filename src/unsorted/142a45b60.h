@@ -23,11 +23,11 @@ struct s_142a45be0_0;
 
 void sub_142a45b60(uint64_t a1, struct s_142a45b70_0 *a2);
 void sub_142a45b70(struct s_142a45b70_0 *a1);
-void sub_142a45bd0(void *a1, uint32_t a2);
+uint64_t sub_142a45bd0(void *a1, uint32_t a2);
 void sub_142a45be0(struct s_142a45be0_0 *a1, uint64_t a2);
 void sub_142a45c30(struct s_142a45c30_0 *a1);
 void sub_142a45c80(void *a1);
-void sub_142a45cb0(void *a1, uint64_t a2);
+uint64_t sub_142a45cb0(void *a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

@@ -23,7 +23,7 @@ void sub_141dfcf10(struct s_141dfcf10_0 *a1)
     if ((*(uint64_u *)&g_147599f00 | *(uint64_u *)&g_147599ef0) == 0) {
         v2 = *(uint32_u *)&g_147599ee8;
     } else {
-        v2 = (uint32_t)((fn_t)*(uint64_u *)&g_147599f08)(&g_147599ef0);
+        v2 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_147599f08))(&g_147599ef0);
     }
     v3 = sub_141849450(v2 + v1, 0);
     *(uint32_u *)&g_147599f10 = v3;

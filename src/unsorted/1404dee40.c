@@ -20,8 +20,9 @@ int8_t sub_1404dee40(uint32_t a1)
         if (v2 != NULL) {
             v3 = (struct s_1404dee40_34 *)sub_143bdebc0(v2->f0x28_64);
             if (v3 != NULL) {
+                v4 = 1;
                 if ((v3->f0x44_8 & 1) != 0) {
-                    return 1;
+                    return v4;
                 }
             }
         }

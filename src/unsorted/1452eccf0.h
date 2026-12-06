@@ -64,12 +64,12 @@ struct class_1463e5de0;
 #define s_1452ed040_2 class_1465f6d88
 struct class_1465f6d88;
 
-uint64_t sub_1452eccf0(struct class_146501de0 *a1);
+void sub_1452eccf0(struct class_146501de0 *a1);
 int32_t sub_1452ecf70(struct s_1452ecf70_0 *a1);
-void sub_1452ed040(void *a1, uint32_t a2, struct s_1452ed040_2 *a3, void *a4, uint8_t a5, uint64_t a6, uint32_t a7);
+uint64_t sub_1452ed040(void *a1, uint32_t a2, struct s_1452ed040_2 *a3, void *a4, uint8_t a5, uint64_t a6, uint32_t a7);
 int32_t sub_1452ed310(void);
 int32_t sub_1452ed320(uint16_t a1);
-uint64_t sub_1452ed350(struct class_146501de0 *a1);
+void sub_1452ed350(struct class_146501de0 *a1);
 
 #ifdef __cplusplus
 }

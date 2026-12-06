@@ -4,10 +4,11 @@
 #include "unsorted/140117f00.h"
 #include "unsorted/140a54d90.h"
 
-void sub_1419b3f20(uint32_t a1)
+uint64_t sub_1419b3f20(uint32_t a1)
 {
     uint32_t v1, v2, v4, v6;
-    void *v3, *v5, *v7;
+    void *v3, *v5, *v8;
+    uint64_t v7;
 
     v1 = *(uint32_u *)(*(uint64_u *)&g_14abcc548 + ((uint64_t)(a1 % *(uint32_u *)&g_14abcc550) << 2));
     if (v1 == -1) {
@@ -28,9 +29,10 @@ void sub_1419b3f20(uint32_t a1)
         v2 = *(uint32_u *)(v5 + 4) & 0x3fffff;
     }
 L_b6:
-    if (sub_140a54d90() != 0) {
-        v7 = (void *)sub_140a54d90();
-        VCALL(v7, 21)(v7, 55, v2 != 0x3fffff ? v2 : 0xffffffff, 0, 1);
+    v7 = sub_140a54d90();
+    if (v7 != 0) {
+        v8 = (void *)sub_140a54d90();
+        v7 = VCALL(v8, 21)(v8, 55, v2 != 0x3fffff ? v2 : 0xffffffff, 0, 1);
     }
-    return;
+    return v7;
 }

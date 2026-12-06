@@ -4,10 +4,10 @@
 
 uint64_t sub_145efaa20(void *a1, uint32_t a2)
 {
-    uint32_t v1, v2, v3, v4, v7, v10;
+    uint32_t v1, v2, v3, v4, v7, v11;
     uint64_t v5;
-    void *v6, *v9;
-    uint8_t v8, v11;
+    void *v6, *v9, *v10;
+    uint8_t v8, v12;
 
     v1 = *(uint32_u *)a1;
     if (v1 == 0) {
@@ -25,13 +25,14 @@ uint64_t sub_145efaa20(void *a1, uint32_t a2)
     v8 = v7 != -1;
     if (((v7 == a2) | (v7 == -1)) == 0) {
         v9 = a1 + 8;
+        v10 = a1 + 32;
         for (;;) {
-            v5 = ((uint32_t)(((uint64_t)a1 + 32 + v5 * 24 - (uint64_t)v9) >> 3) * 0xaaaaaaab) & v2;
+            v5 = ((uint32_t)(((uint64_t)v10 + v5 * 24 - (uint64_t)v9) >> 3) * 0xaaaaaaab) & v2;
             v6 = v9 + v5 * 24;
-            v10 = *(uint32_u *)v6;
-            v11 = v10 != -1;
-            v8 = v11;
-            if ((v11 & (v10 != a2)) == 0) {
+            v11 = *(uint32_u *)v6;
+            v12 = v11 != -1;
+            v8 = v12;
+            if ((v12 & (v11 != a2)) == 0) {
                 if (v8 != 0) {
                     return (uint64_t)v6;
                 }

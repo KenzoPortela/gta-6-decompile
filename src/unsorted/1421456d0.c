@@ -11,6 +11,7 @@ int8_t sub_1421456d0(struct s_1421456d0_0 *a1)
 {
     uint32_t v1;
     struct s_1421456d0_33 *v2;
+    uint8_t v3;
 
     if (a1 == NULL) {
         return 0;
@@ -19,8 +20,9 @@ int8_t sub_1421456d0(struct s_1421456d0_0 *a1)
     if ((uint8_t)sub_144f47530(v1) != 0) {
         v2 = (struct s_1421456d0_33 *)sub_1407f0910(*(uint64_u *)(sub_144da10f0(v1) + 1616));
         if (v2 != NULL) {
+            v3 = 1;
             if ((uint32_t)(((int32_t)(v2->f0xd0_32 << 7) >> 25) - 1) <= 5) {
-                return 1;
+                return v3;
             }
         }
     }

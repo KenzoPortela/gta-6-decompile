@@ -58,12 +58,9 @@ void sub_141045330(struct s_144f1f360_0 *a1, struct s_141045330_1 *a2, uint32_t 
     return;
 }
 
-float sub_141045380(struct s_141045380_0 *a1, struct s_141045380_1 *a2)
+void sub_141045380(struct s_141045380_0 *a1, struct s_141045380_1 *a2)
 {
-    uint32_t v1;
-
     a1->f0x164_32 = a2->f0x0_32;
-    v1 = a2->f0x4_32;
-    a1->f0x168_32 = v1;
-    return as_f32(v1);
+    a1->f0x168_32 = a2->f0x4_32;
+    return;
 }

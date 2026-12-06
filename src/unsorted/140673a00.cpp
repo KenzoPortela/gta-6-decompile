@@ -37,8 +37,8 @@ struct class_1462090c0 *class_1462090c0::ctor(void *a2)
         for (;;) {
             sub_14269bd10(((void *)(this->f0xf0_64 + v1)));
             v2 = v2 + 1;
-            if (v2 >= this->f0xf8_16) break;
             v1 = v1 + 8;
+            if (v2 >= this->f0xf8_16) break;
         }
     }
     if ((this->f0xc9_8 & 1) != 0) {

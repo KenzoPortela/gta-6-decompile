@@ -19,7 +19,7 @@ struct class_1463b5390 *class_1463b5390::vf3(uint32_t a2)
 
     this->ctor_2();
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_1499a9fe0));
+        v1 = *(ptr_u *)&g_1499a9fe0;
         sub_1455060a0(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -30,9 +30,9 @@ struct class_1463b5390 *class_1463b5390::vf3(uint32_t a2)
 
 void class_1463b5390::ctor_2()
 {
-    this->vt = ((struct class_1463b5390_vtbl *)((void *)&g_1463b5390));
+    this->vt = (void *)&g_1463b5390;
     ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf40();
-    sub_1401bd0a0(((struct s_1401bd0b0_0 *)(((char *)((void *)this)) + 0x2958)));
-    sub_145402550(((struct s_1401bd0b0_0 *)(((char *)((void *)this)) + 0x2940)));
+    sub_1401bd0a0((void *)this + 0x2958);
+    sub_145402550((void *)this + 0x2940);
     ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->ctor_2(); return;
 }

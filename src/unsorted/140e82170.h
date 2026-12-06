@@ -126,7 +126,7 @@ extern uint8_t g_14ab49acc[];
 extern uint32_t g_14ab49aec;
 
 void sub_140e82170(struct s_140e82170_0 *a1, struct s_140e82550_0 *a2);
-uint64_t sub_140e82550(struct s_140e82550_0 *a1, uint32_t a2, void *a3, uint32_t a4);
+void sub_140e82550(struct s_140e82550_0 *a1, uint32_t a2, void *a3, uint32_t a4);
 
 #ifdef __cplusplus
 }

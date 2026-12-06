@@ -34,12 +34,12 @@ extern "C" {
 #define s_141752040_35 s_140003a10_33
 #define s_141752040_36 s_140003340_34
 #define s_141752040_38 s_14000c2f0_34
-#define s_141752040_39 s_14007cb10_32
+#define s_141752040_39 s_14007cb10_16
 #define s_141752040_41 s_140001440_34
 #define s_141752040_42 s_140001440_32
-#define s_141752040_43 s_14007cb10_32
+#define s_141752040_43 s_14007cb10_16
 #define s_141752040_44 s_140648500_32
-#define s_141752040_46 s_14000af30_35
+#define s_141752040_46 s_14000af30_16
 #define s_141752040_47 s_1400019e0_34
 
 struct s_141751370_33 {
@@ -197,7 +197,7 @@ extern uint64_t g_14a4bbfc8;
 void sub_141750c90(void);
 void sub_141750ca0(void);
 void sub_141750ce0(void);
-int32_t sub_141750d90(void);
+void sub_141750d90(void);
 void sub_141750e50(struct s_1417524b0_0 *a1);
 void sub_141750e60(void);
 void sub_141750f90(void);

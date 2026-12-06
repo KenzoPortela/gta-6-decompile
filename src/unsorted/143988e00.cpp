@@ -30,7 +30,7 @@ void *class_14651e490::vf18(void *a2, uint8_t a3)
             break;
         case 3:
             v2 = (struct s_143988e00_32 *)sub_145247300(this);
-            v3 = ((struct s_143988e00_33 *)(*(ptr_u *)&g_14abbef18));
+            v3 = *(ptr_u *)&g_14abbef18;
             if ((void *)v3 == v2) {
                 v4 = (struct s_143988e00_34 *)v2->f0x18_64;
                 if (v4 == NULL) {
@@ -49,8 +49,9 @@ void *class_14651e490::vf18(void *a2, uint8_t a3)
                             v2 = (struct s_143988e00_32 *)v2->f0x80_64;
                             if (v2 != NULL) {
                                 v4 = (struct s_143988e00_34 *)v2->f0x18_64;
+                                v7 = v7 + 1;
                                 if (v4 != NULL) break;
-                                goto continue_143988ecb;
+                                continue;
                             }
                         }
                         v4 = (struct s_143988e00_34 *)v3->f0x18_64;
@@ -59,8 +60,6 @@ void *class_14651e490::vf18(void *a2, uint8_t a3)
                         v1 = *(uint32_u *)v5;
                         *(uint32_u *)a2 = v1;
                         return a2;
-                    continue_143988ecb:
-                        v7 = v7 + 1;
                     }
                 }
             }

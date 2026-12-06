@@ -8,8 +8,9 @@ extern "C" {
 #define s_140323c90_34 s_14004d0b0_0
 #define s_140323c90_38 s_1402169a0_33
 #define s_140323c90_39 s_1400b7600_35
+#define s_140323c90_41 s_1401d85a0_34
 #define s_140323c90_42 s_140253c20_33
-#define s_140323c90_44 s_140323c90_41
+#define s_140323c90_44 s_1401d85a0_34
 #define s_144e6e530_1 s_1400704c0_1
 
 #define FD_SLOTS_class_1465c7700 FD_SLOTS_class_14647da00
@@ -64,11 +65,6 @@ struct s_140323c90_40 {
     uint64_t f0x20_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140323c90_40) == 40, "");
-struct s_140323c90_41 {
-    uint8_t _pad_0x0[40];
-    uint64_t f0x28_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_140323c90_41) == 48, "");
 struct s_140323c90_43 {
     uint8_t _pad_0x0[32];
     uint64_t f0x20_64;

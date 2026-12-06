@@ -1,55 +1,57 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/143e4ea00.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/1423981d0.h"
 #include "unsorted/14239abd0.h"
 #include "unsorted/143e4e560.h"
 
-void sub_143e4ea00(uint64_t a1, void *a2, struct s_143e4ea10_1 *a3)
+uint64_t sub_143e4ea00(uint64_t a1, void *a2, struct s_143e4ea10_1 *a3)
 {
-    sub_143e4ea10(a2, a3); return;
+    return sub_143e4ea10(a2, a3);
 }
 
-void sub_143e4ea10(void *a1, struct s_143e4ea10_1 *a2)
+uint64_t sub_143e4ea10(void *a1, struct s_143e4ea10_1 *a2)
 {
-    void *v1, *v4, *v6;
-    float v2;
-    uint64_t v3, v5, v7;
+    void *v1, *v2, *v4, *v5;
+    float v3;
 
-    v1 = *(ptr_u *)a2->f0x8_64;
-    if (v1 == NULL) {
-        v2 = 3.4028235e38f;
-        *(uint128_t *)a1 = v_shuffle32x4((uint128_t)as_u32(v2), (uint128_t)as_u32(v2), 0, 0, 0, 0);
-        return;
+    v1 = (void *)a2->f0x8_64;
+    v2 = *(ptr_u *)v1;
+    if (v2 == NULL) {
+        v3 = 3.4028235e38f;
+        *(uint128_t *)a1 = v_shuffle32x4((uint128_t)as_u32(v3), (uint128_t)as_u32(v3), 0, 0, 0, 0);
+        return (uint64_t)v1;
     }
-    v3 = VCALL(v1, 1)(v1, *(uint32_u *)&g_1498d4acc);
-    if (v3 == 0) {
-        v4 = *(ptr_u *)a2->f0x8_64;
+    v1 = (void *)VCALL(v2, 1)(v2, *(uint32_u *)&g_1498d4acc);
+    if (v1 == NULL) {
+        v1 = (void *)a2->f0x8_64;
+        v4 = *(ptr_u *)v1;
         if (v4 == NULL) {
-            v2 = 3.4028235e38f;
-            *(uint128_t *)a1 = v_shuffle32x4((uint128_t)as_u32(v2), (uint128_t)as_u32(v2), 0, 0, 0, 0);
-            return;
+            v3 = 3.4028235e38f;
+            *(uint128_t *)a1 = v_shuffle32x4((uint128_t)as_u32(v3), (uint128_t)as_u32(v3), 0, 0, 0, 0);
+            return (uint64_t)v1;
         }
-        v5 = VCALL(v4, 1)(v4, *(uint32_u *)&g_1498d4b28);
-        if (v5 == 0) {
-            v6 = *(ptr_u *)a2->f0x8_64;
-            if (v6 == NULL) {
-                v2 = 3.4028235e38f;
+        v1 = (void *)VCALL(v4, 1)(v4, *(uint32_u *)&g_1498d4b28);
+        if (v1 == NULL) {
+            v1 = (void *)a2->f0x8_64;
+            v5 = *(ptr_u *)v1;
+            if (v5 == NULL) {
+                v3 = 3.4028235e38f;
             } else {
-                v7 = VCALL(v6, 1)(v6, *(uint32_u *)&g_1498d4abc);
-                if (v7 == 0) {
-                    v2 = 3.4028235e38f;
+                v1 = (void *)VCALL(v5, 1)(v5, *(uint32_u *)&g_1498d4abc);
+                if (v1 == NULL) {
+                    v3 = 3.4028235e38f;
                 } else {
-                    v2 = (float)*(int32_u *)v7;
+                    v3 = (float)*(int32_u *)v1;
                 }
             }
         } else {
-            v2 = (float)*(double_u *)v5;
+            v3 = (float)*(double_u *)v1;
         }
     } else {
-        v2 = *(float_u *)v3;
+        v3 = *(float_u *)v1;
     }
-    *(uint128_t *)a1 = v_shuffle32x4((uint128_t)as_u32(v2), (uint128_t)as_u32(v2), 0, 0, 0, 0);
-    return;
+    *(uint128_t *)a1 = v_shuffle32x4((uint128_t)as_u32(v3), (uint128_t)as_u32(v3), 0, 0, 0, 0);
+    return (uint64_t)v1;
 }

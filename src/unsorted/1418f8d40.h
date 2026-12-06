@@ -17,9 +17,9 @@ extern uint32_t g_14a1e89f4;
 extern uint32_t g_14a1e8a00;
 extern uint32_t g_14a1e8a04;
 
-void sub_1418f8d40(void);
+int32_t sub_1418f8d40(void);
 void sub_1418f8e50(uint32_t a1);
-int32_t sub_1418f8eb0(void);
+void sub_1418f8eb0(void);
 void sub_1418f8f40(uint64_t a1, void *a2);
 
 #ifdef __cplusplus

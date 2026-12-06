@@ -8,7 +8,7 @@
 #include "unsorted/144dc06e0.h"
 #include "unsorted/144e6d7e0.h"
 
-int32_t class_1465cf4f0::vf4(struct s_140096f50_41 *a2)
+int32_t class_1465cf4f0::vf4(struct s_140096f50_37 *a2)
 {
     void *v1, *v6, *v7, *v9;
     uint64_t v2, v3;
@@ -23,12 +23,12 @@ int32_t class_1465cf4f0::vf4(struct s_140096f50_41 *a2)
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v3 = ((uint64_t)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0)));
+    v3 = sub_144e6ea00(a2, 0);
     if (v3 == 0) {
         v2 = 0;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
-    v4 = ((struct s_140004ce0_1 *)(*(ptr_u *)v1));
+    v4 = *(ptr_u *)v1;
     v5 = v4->f0x8_32;
     v6 = (void *)v4->f0x0_64;
     v7 = (void *)sub_140504440(v6, v5, this->f0x10_32);

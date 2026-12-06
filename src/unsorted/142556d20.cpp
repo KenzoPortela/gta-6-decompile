@@ -5,7 +5,7 @@
 #include "unsorted/142556890.h"
 #include "unsorted/1455db8cc.h"
 
-void class_1461fc9a0::vf2(void *a2)
+uint64_t class_1461fc9a0::vf2(void *a2)
 {
     uint64_t v1;
     uint32_t v2;
@@ -17,6 +17,5 @@ void class_1461fc9a0::vf2(void *a2)
         sub_1455db994();
     }
     local_21 = this->f0x14_8;
-    ((fn_t)v1)(*(uint64_u *)a2, ((char *)((void *)this)) + 24, &local_21, v2);
-    return;
+    return ((fn_t)v1)(*(uint64_u *)a2, (void *)this + 24, &local_21, v2);
 }

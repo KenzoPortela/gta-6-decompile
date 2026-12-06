@@ -8,27 +8,27 @@
 #include "unsorted/1453cf7f0.h"
 #include "unsorted/145647140.h"
 
-void class_1465e29a0::vf15(struct s_14118e8d0_1 *a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6)
+uint64_t class_1465e29a0::vf15(struct s_14118e8d0_1 *a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6)
 {
-    uint64_t v1, v2;
-    int16_t v3;
-    uint32_t v4, v5;
+    uint64_t v1, v2, v3;
+    uint32_t v4, v5, v6;
 
     v1 = a5;
     v2 = a6;
-    v3 = (uint16_t)sub_14536c1f0(((void *)(*(uint64_u *)(a2->f0x3b30_64 + 16))));
-    if (v3 != 1) {
-        v4 = 0;
+    v3 = sub_14536c1f0(*(uint64_u *)(a2->f0x3b30_64 + 16));
+    v4 = (int32_t)(int16_t)v3 - 1;
+    if ((uint16_t)v3 != 1) {
+        v5 = 0;
         do {
-            sub_14118e950(((uint64_t)(this)), v4, a3, a4, v1, v2);
-            v5 = v4 + 1;
-            v4 = v5;
-        } while ((uint32_t)((int32_t)v3 - 1) != v4);
+            v3 = sub_14118e950(this, v5, a3, a4, v1, v2);
+            v6 = v5 + 1;
+            v5 = v6;
+        } while (v4 != v5);
     }
-    return;
+    return v3;
 }
 
-void sub_14118e950(uint64_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6)
+uint64_t sub_14118e950(uint64_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t a5, uint64_t a6)
 {
     uint64_t rbp;
     uint64_t r15;
@@ -71,7 +71,7 @@ void sub_14118e950(uint64_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t 
     if (a4 == 0) {
         v6 = v5 - 16;
         *(uint8_t *)v6 = a3;
-        sub_140553e00(((void *)(v4)), ((void *)(v5)), &local_44, 0, __unset(stack_28));
+        sub_140553e00(v4, v5, &local_44, 0, __unset(stack_28));
         v7 = local_44;
         *(uint64_u *)(v5 - 8) = v5;
         *(uint32_u *)v6 = v7;
@@ -83,19 +83,18 @@ void sub_14118e950(uint64_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint64_t 
             v9 = v8 << 2;
             v10 = *(uint64_u *)(a6 + (v8 << 3));
             *(uint32_u *)(v5 + v9) = *(uint32_u *)(a5 + v9);
-            __unknown("unlifted vcvtph2ps",   *(uint16_u *)sub_1407b2ae0(((void *)(v10)), a2),   &v11);
+            __unknown("unlifted vcvtph2ps",   *(uint16_u *)sub_1407b2ae0(v10, a2),   &v11);
             *(uint32_u *)(v4 + v9) = v11;
             v8 = v8 + 1;
         } while (v1 != v8);
         v12 = v5 - 16;
         *(uint8_t *)v12 = a3;
-        sub_140553e00(((void *)(v4)), ((void *)(v5)), &local_44, a4, __unset(stack_28));
+        sub_140553e00(v4, v5, &local_44, a4, __unset(stack_28));
         v13 = local_44;
         a1 = *(uint64_u *)&local_58[8];
         v2 = (void *)a6;
         *(uint64_u *)(v5 - 8) = v5;
         *(uint32_u *)v12 = v13;
     }
-    sub_1453cf7f0(a1, a2, v1, v2, __unset(stack_28), __unset(stack_30));
-    return;
+    return sub_1453cf7f0(a1, a2, v1, v2, __unset(stack_28), __unset(stack_30));
 }

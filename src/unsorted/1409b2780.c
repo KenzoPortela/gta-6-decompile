@@ -31,7 +31,7 @@ int32_t sub_1409b2780(struct s_1409b2780_0 *a1, void *a2, void *a3, struct s_140
             return 0;
         }
         v5 = (void *)sub_144e76200();
-        if ((uint8_t)VCALL(v5, 30)(v5)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 30))(v5)   != 0) {
             if ((uint8_t)sub_141b46d10(a4, v3) != 0) {
                 return 0;
             }

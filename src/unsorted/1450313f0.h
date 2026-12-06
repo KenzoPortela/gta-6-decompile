@@ -175,7 +175,7 @@ void sub_145032890(struct s_145032890_0 *a1, uint8_t a2);
 void *sub_145032b30(struct s_145032b30_0 *a1);
 float sub_145032b50(struct s_145032b50_0 *a1, uint8_t a2);
 float sub_145033080(struct s_145033080_0 *a1, uint64_t a2);
-float sub_145033590(struct s_145033590_0 *a1);
+void sub_145033590(struct s_145033590_0 *a1);
 void sub_145033890(struct s_145033890_0 *a1);
 
 #ifdef __cplusplus

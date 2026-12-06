@@ -77,7 +77,7 @@
 #include "unsorted/145eaf370.h"
 #include "unsorted/145eaf390.h"
 
-void sub_1423c2d20(void)
+int32_t sub_1423c2d20(void)
 {
     uint64_t v1, v2, v3, v4;
     uint128_t v5, v6, v7, v8, v9, v10, v11, v12;
@@ -493,5 +493,5 @@ void sub_1423c2d20(void)
     *(uint128_u *)&g_14758a018 = 0;
     atexit(sub_1423c4e70);
     sub_141e32360(&g_14758f9c0, 0);
-    atexit(sub_1423c4eb0); return;
+    return atexit(sub_1423c4eb0);
 }

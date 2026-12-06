@@ -40,7 +40,7 @@ struct class_14641ab90;
 
 extern const uint8_t g_14641ab90[];
 
-void sub_141a90c80(void);
+struct class_14641ab90 *sub_141a90c80(void);
 
 #ifdef __cplusplus
 }

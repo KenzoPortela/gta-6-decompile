@@ -21,15 +21,15 @@ int8_t sub_14193de10(struct s_14193de10_0 *a1, struct s_14193de10_1 *a2)
     uint64_t r15;
     uint16_t v1, v4, v16;
     bool v2;
-    uint64_t v3, v5, v6, v9, v10, v11, v12, v13, v15, v19, v22, v26, v27, v29, v31, v32, v33, v36;
-    void *v7, *v14, *v24, *v30;
+    uint64_t v3, v5, v6, v9, v10, v11, v12, v13, v15, v19, v22, v26, v27, v29, v31, v33, v34, v37;
+    void *v7, *v14, *v24, *v30, *v32;
     struct s_14193de10_35 *v8;
-    uint8_t v17, v20, v28, v35;
+    uint8_t v17, v20, v28, v36;
     struct s_14193de10_32 *v18;
     struct s_14193de10_33 *v21;
     struct s_14193de10_34 *v23;
     uint32_t v25;
-    int64_t v34;
+    int64_t v35;
     uint32_t local_f8;
     uint8_t local_f0[16];
     uint32_t local_e0;
@@ -197,21 +197,22 @@ L_b31:
     L_b55:
         v30 = *(ptr_u *)&g_1475df048;
         v31 = *(uint64_u *)&g_149e1dac0;
+        v32 = (void *)a1 + 32;
         if (v31 > v26 || *(uint64_u *)&g_149e1dac8 + v31 <= v26) {
-            v32 = v26;
+            v33 = v26;
         } else {
-            v32 = v26 - v31 + *(uint64_u *)&g_149e1dad0;
+            v33 = v26 - v31 + *(uint64_u *)&g_149e1dad0;
         }
-        v33 = VCALL(v30, 133)(v30, v32, local_88, v25, v22, &g_1463fa690, (void *)a1 + 32);
-        v34 = sub_144e9b660((uint32_t)v33);
-        if ((int32_t)v33 >= 0) {
+        v34 = VCALL(v30, 133)(v30, v33, local_88, v25, v22, &g_1463fa690, v32);
+        v35 = sub_144e9b660((uint32_t)v34);
+        if ((int32_t)v34 >= 0) {
             return 1;
         }
-        v35 = a1->f0x10_16;
-        if ((v35 & 4) == 0) {
+        v36 = a1->f0x10_16;
+        if ((v36 & 4) == 0) {
             return 0;
         }
-        sub_1401086b0(v35 & 3, v26);
+        sub_1401086b0(v36 & 3, v26);
         return 0;
     }
     v7 = *(ptr_u *)&g_1475df040;
@@ -230,7 +231,7 @@ L_b31:
     v10 = 8;
     v11 = (uint64_t)local_88;
 L_b43:
-    v36 = ((fn_t)v8->f0x3f8_64)(v7, v9, v10, v11);
-    sub_144e9b660((uint32_t)v36);
-    return (int32_t)v36 > -1;
+    v37 = ((fn_t)v8->f0x3f8_64)(v7, v9, v10, v11);
+    sub_144e9b660((uint32_t)v37);
+    return (int32_t)v37 > -1;
 }

@@ -19,13 +19,14 @@ struct class_14669dd20 { union { struct class_14669dd20_vtbl *vt; uint64_t f0x0_
 _Static_assert(sizeof(struct class_14669dd20) == 32, "");
 
 struct class_14659e650;
+struct class_14669dd20;
 struct class_1466a2250;
 
 extern const uint8_t g_14669dd20[];
 extern uint64_t g_146db62f8;
 
 struct class_14659e650 *class_1466a2250__vf2(void);
-uint128_t sub_144947730(void *a1, uint32_t a2);
+void sub_144947730(void *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

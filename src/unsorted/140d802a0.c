@@ -8,15 +8,14 @@
 #include "unsorted/144daa2b0.h"
 #include "unsorted/144f6ad10.h"
 
-float sub_140d802a0(struct s_140d802a0_0 *a1, int32_t a2, void *a3, void *a4)
+void sub_140d802a0(struct s_140d802a0_0 *a1, int32_t a2, void *a3, void *a4)
 {
-    uint64_t v1, v3, v4, v6, v9, v10, v49;
+    uint64_t v1, v3, v4, v6, v9, v10, v48;
     uint16_t v2;
     struct s_140d805f0_0 *v5;
     uint128_t v7, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v26, v27, v29,
         v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46, v47;
     void *v8, *v25, *v28, *v30;
-    float v48;
     uint64_t local_80;
     uint8_t local_78[16];
 
@@ -95,15 +94,14 @@ float sub_140d802a0(struct s_140d802a0_0 *a1, int32_t a2, void *a3, void *a4)
         }
         *(uint128_t *)a4 = v44;
         QueryPerformanceCounter(local_78);
-        v48 = (float)(int64_t)(*(uint64_u *)local_78 - local_80);
-        v49 = a1->f0x0_64 + 28;
-        *(float_u *)v49 = f32_fma(v48, *(float_u *)&g_149e4f5c4, *(float_u *)v49);
-        return v48;
+        v48 = a1->f0x0_64 + 28;
+        *(float_u *)v48 = f32_fma((float)(int64_t)(*(uint64_u *)local_78 - local_80), *(float_u *)&g_149e4f5c4, *(float_u *)v48);
+        return;
     }
 L_b13:
     *(uint128_t *)a3 = 0;
     *(uint128_t *)a4 = 0;
-    return 0.0f;
+    return;
 }
 
 void sub_140d805f0(struct s_140d805f0_0 *a1, void *a2, uint32_t a3, struct s_140d805f0_3 *a4)

@@ -19,7 +19,7 @@ void sub_1451f1860(void *a1, struct s_1451f1860_1 *a2, uint32_t a3, uint32_t a4)
 {
     uint64_t v1, v3, v4, v5, v6, v7, v8, v9, v11, v12, v13, v14, v15, v16, v17, v18, v20, v21, v22, v23,
         v24, v25, v26, v27, v28, v29, v31, v32, v33, v34, v35, v36, v37, v38, v40, v41, v42, v43, v44,
-        v45, v47, v48, v49, v50, v51, v52, v53, v54, v58, v60, v63, v66, v67, v68, v69, v72, v73;
+        v45, v47, v48, v49, v50, v51, v52, v53, v54, v58, v60, v63, v66, v67, v68, v69, v72, v73, v74;
     bool v2;
     uint32_t v10, v19, v30, v39, v46, v56, v70, v71;
     struct s_1451f1860_32 *v55;
@@ -315,13 +315,14 @@ void sub_1451f1860(void *a1, struct s_1451f1860_1 *a2, uint32_t a3, uint32_t a4)
     if (v71 == 0) {
         return;
     }
-    v72 = 0;
+    v72 = (uint64_t)v71 * 104;
+    v73 = 0;
     do {
-        v73 = *(uint64_u *)(local_458 + v72 + 312);
-        if (v73 != 0) {
-            ((fn_t)v73)(((uint64_t)local_371 + v72) & 0xfffffffffffffff0);
+        v74 = *(uint64_u *)(local_458 + v73 + 312);
+        if (v74 != 0) {
+            ((fn_t)v74)(((uint64_t)local_371 + v73) & 0xfffffffffffffff0);
         }
-        v72 = v72 + 104;
-    } while ((uint64_t)v71 * 104 != v72);
+        v73 = v73 + 104;
+    } while (v72 != v73);
     return;
 }

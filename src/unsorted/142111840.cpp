@@ -7,12 +7,13 @@
 #include "unsorted/1406feaa0.h"
 #include "unsorted/144df2420.h"
 
-void class_146675520::vf3(struct class_146696f80 *a2, struct s_14070ba40_32 *a3)
+int8_t class_146675520::vf3(struct class_146696f80 *a2, struct s_14070ba40_32 *a3)
 {
     float v1, v24;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v14, v15, v16, v17, v18, v19, v20, v21, v22,
         v23;
     uint32_t v13;
+    uint8_t v25;
 
     this->f0x20_32 = a3->f0x18_32;
     this->f0x24_32 = a3->f0x1c_32;
@@ -57,6 +58,7 @@ void class_146675520::vf3(struct class_146696f80 *a2, struct s_14070ba40_32 *a3)
         }
         this->f0x15c_f32 = v24;
     }
-    this->f0x8_16 = (uint8_t)sub_144e0b820(a2, ((struct s_14478e820_2 *)(((char *)((void *)this)) + 32))) ^ 1;
-    return;
+    v25 = (uint8_t)sub_144e0b820(a2, (void *)this + 32) ^ 1;
+    this->f0x8_16 = v25;
+    return v25;
 }

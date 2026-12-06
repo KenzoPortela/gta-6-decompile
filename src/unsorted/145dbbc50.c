@@ -99,7 +99,7 @@ void sub_145dbbfa0(void *a1)
             *(uint64_u *)&g_1498c9ef8 = 0x200000002;
             *(v256_u *)&g_1498c9f00 = v1;
             *(v256_u *)&g_1498c9f20 = v2;
-            atexit(sub_143df4b00);
+            atexit(sub_143df4b00, 50, 59, 1);
             sub_1455db934(&g_1498c9f40);
         }
     }
@@ -202,7 +202,7 @@ void sub_145dbc4d0(void *a1)
             *(uint64_u *)&g_1498ca078 = 0x200000002;
             *(v256_u *)&g_1498ca080 = v1;
             *(v256_u *)&g_1498ca0a0 = v2;
-            atexit(sub_143df4410);
+            atexit(sub_143df4410, 146, 59, 3);
             sub_1455db934(&g_1498ca0c0);
         }
     }

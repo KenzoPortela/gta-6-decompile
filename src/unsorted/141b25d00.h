@@ -28,7 +28,7 @@ extern uint64_t g_1498c1928;
 void sub_141b25d00(uint32_t a1);
 void sub_141b25e00(uint32_t a1);
 struct s_141b25ea0_0 *sub_141b25ea0(struct s_141b25ea0_0 *a1);
-int32_t sub_141b25ed0(uint32_t a1);
+void sub_141b25ed0(uint32_t a1);
 
 #ifdef __cplusplus
 }

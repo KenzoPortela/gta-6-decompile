@@ -65,7 +65,7 @@ struct s_1400fb5b0_0;
 struct s_1400fb5b0_0;
 struct s_141b27f20_0;
 
-void sub_141b27f20(struct s_141b27f20_0 *a1);
+uint64_t sub_141b27f20(struct s_141b27f20_0 *a1);
 void *sub_141b281a0(uint64_t a1, uint16_t a2, uint32_t a3);
 void *sub_141b281c0(struct s_141b281c0_0 *a1, void *a2);
 void sub_141b282b0(struct s_141b282b0_0 *a1, uint32_t a2);

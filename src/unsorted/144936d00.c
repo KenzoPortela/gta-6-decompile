@@ -4,7 +4,7 @@
 #include "unsorted/140086830.h"
 #include "unsorted/1403718a0.h"
 #include "unsorted/14039dc10.h"
-#include "unsorted/140b97d60.h"
+#include "unsorted/140938400.h"
 #include "unsorted/140b980e0.h"
 #include "unsorted/140b98160.h"
 #include "unsorted/14156f0b0.h"
@@ -18,7 +18,7 @@ void sub_144936d00(struct class_146697800 *a1, struct class_1466998a0 *a2)
         v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37;
     uint32_t v15;
     uint64_t v17, v41, v43;
-    struct s_144936d00_35 *v38;
+    struct class_1465e2ef0 *v38;
     struct class_1463ce850 *v39;
     struct class_1463ce850 *v40;
     struct class_1463ce850 *v42;
@@ -86,7 +86,7 @@ void sub_144936d00(struct class_146697800 *a1, struct class_1466998a0 *a2)
     v35 = v_shuffle32x4(v_fmuladd32x4(v_fmin_x86_32x4(v_fmax_x86_32x4(v_fmul32x4(v34, v12), u128(0x3f0000003f000000, 0x3f0000003f000000)), u128(0x40a0000040a00000, 0x40a0000040a00000)), v14, v32), local_118, 0, 1, 2, 7);
     v36 = v_fround_rtz32x4(v_fmul32x4(v35, v25));
     v37 = (uint32_t)v_truncsats32to16x4(v_ftosi_rtz32x4(v36));
-    v38 = (struct s_144936d00_35 *)sub_140b98160(a1, 18, 0);
+    v38 = (struct class_1465e2ef0 *)sub_140b98160(a1, 18, 0);
     *(uint128_t *)local_e8 = v_shuffle32x4(v_shuffle32x4(v35, v_fmuladd32x4(v36, u128(0xc2000000c2000000, 0xc2000000c2000000), v35), 4, 5, 2, 3), v_add16x8(v_shuffle32x4(v37, v37, 0, 0, 0, 0), v35), 0, 1, 2, 7);
     *(uint128_t *)local_a8 = v32;
     sub_140b980e0(v38, local_a8, local_e8, 0.4f);

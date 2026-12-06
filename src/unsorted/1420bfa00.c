@@ -26,7 +26,7 @@
 int32_t sub_1420bfa00(struct s_1420bfa00_0 *a1, struct s_1420bfa00_1 *a2, uint8_t a3, uint8_t a4)
 {
     uint64_t rbx;
-    uint64_t v1, v5, v9, v15;
+    uint64_t v1, v5, v9, v15, v19;
     struct s_1420bfa00_32 *v2;
     uint32_t v3, v4, v6, v13, v16;
     struct s_1420bfa00_33 *v7;
@@ -118,8 +118,10 @@ int32_t sub_1420bfa00(struct s_1420bfa00_0 *a1, struct s_1420bfa00_1 *a2, uint8_
             }
         }
         if ((uint8_t)sub_1402a19a0(v6) != 0) {
-            if ((uint8_t)sub_145269790(v6) != 0) {
-                return (v1 & 0xffffffffffffff00) | 1;
+            v19 = sub_145269790(v6);
+            v1 = (v1 & 0xffffffffffffff00) | 1;
+            if ((uint8_t)v19 != 0) {
+                return v1;
             }
         }
         v1 = 0;

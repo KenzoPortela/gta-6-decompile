@@ -15,7 +15,7 @@ int32_t sub_141331700(void *a1, uint128_t a2, uint32_t a3, uint32_t a4)
     struct s_141331700_32 *v1;
     uint32_t v2, v7;
     uint64_t v3;
-    int32_t v4, v8, v9;
+    int32_t v4, v8, v9, v10;
     uint128_t v5;
     struct s_140792ee0_1 *v6;
     uint128_t local_8078;
@@ -49,14 +49,15 @@ int32_t sub_141331700(void *a1, uint128_t a2, uint32_t a3, uint32_t a4)
     if (v6 == NULL || v4 > 255) {
         v7 = 0;
     } else {
-        v8 = 0;
+        v8 = 256 - v4;
+        v9 = 0;
         do {
             sub_140445690(v6, 0);
-            v9 = (uint8_t)sub_141331840(v1, v6) + (uint32_t)v8;
+            v10 = (uint8_t)sub_141331840(v1, v6) + (uint32_t)v9;
             v6 = (struct s_140792ee0_1 *)sub_140d78800(local_8060);
-            v8 = v9;
-        } while (v6 != NULL && v8 < 256 - v4);
-        v7 = v9;
+            v9 = v10;
+        } while (v6 != NULL && v9 < v8);
+        v7 = v10;
     }
     *(uint8_t *)&g_149e257f8 = 0;
     return v7;

@@ -64,21 +64,22 @@ int32_t sub_145171a20(struct s_145171a20_0 *a1)
 
 int32_t sub_145171ae0(void *a1, uint16_t a2)
 {
-    uint64_t v1;
-    uint32_t v2;
-    void *v3;
+    uint64_t v1, v2;
+    uint32_t v3;
+    void *v4;
 
     if (a2 != 0) {
-        v1 = 0;
+        v1 = (uint64_t)a2 * 248;
         v2 = 0;
+        v3 = 0;
         for (;;) {
-            v3 = a1 + v1;
-            if (*(uint8_t *)(v3 + 241) == 1) {
-                v2 = v2 + *(uint32_u *)(v3 + 28);
+            v4 = a1 + v2;
+            if (*(uint8_t *)(v4 + 241) == 1) {
+                v3 = v3 + *(uint32_u *)(v4 + 28);
             }
-            v1 = v1 + 248;
-            if ((uint64_t)a2 * 248 == v1) {
-                return v2;
+            v2 = v2 + 248;
+            if (v1 == v2) {
+                return v3;
             }
         }
     }
@@ -88,7 +89,7 @@ int32_t sub_145171ae0(void *a1, uint16_t a2)
 void *sub_145171b20(struct s_145171b20_0 *a1, uint16_t a2, uint64_t a3)
 {
     uint64_t v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     if (a2 == 0) {
         return NULL;
@@ -97,10 +98,11 @@ void *sub_145171b20(struct s_145171b20_0 *a1, uint16_t a2, uint64_t a3)
     do {
         if (a1->f0xf1_8 != 1) goto continue_b6;
         v2 = a1->f0x1c_32;
+        v3 = (uint32_t)a3 - v2;
         if ((uint32_t)a3 < v2) {
             return (void *)(*(uint32_u *)(a1->f0x28_64 + ((uint64_t)(uint32_t)a3 << 3) + 4) + a1->f0x10_64);
         }
-        a3 = (uint32_t)a3 - v2;
+        a3 = v3;
     continue_b6:
         a1 = (void *)a1 + 248;
         v1 = v1 - 1;

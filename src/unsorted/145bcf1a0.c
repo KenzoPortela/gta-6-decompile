@@ -42,7 +42,7 @@ void sub_145bcf1c0(struct s_145bcf1c0_0 *a1, void *a2, struct s_145bcf1c0_2 *a3)
                 v1->f0x50_64 = (uint64_t)a3;
             }
             a3->f0x58_64 = (uint64_t)v1;
-            goto L_145bcf1e8;
+            goto L_b2;
         } while (v1 != NULL);
         v6 = 0;
         a3 = NULL;
@@ -56,7 +56,7 @@ void sub_145bcf1c0(struct s_145bcf1c0_0 *a1, void *a2, struct s_145bcf1c0_2 *a3)
         v7 = 0;
         goto L_b3;
     }
-L_145bcf1e8:
+L_b2:
     a3->f0x48_8 = a3->f0x48_8 | 1;
     sub_145bcf290(a3);
     a3->f0x60_64 = *(uint64_u *)a2;

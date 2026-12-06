@@ -34,15 +34,15 @@ struct s_140008d40_0 *class_1464d0b70::vf109(struct s_140008d40_0 *a2, void *a3)
         local_34 = v1;
         if (v1 == 0) goto L_1436fd11c;
     }
-    v2 = ((uint64_t)(sub_140a31b90(((struct s_1400016d0_33 *)(*(uint64_u *)a3)))));
+    v2 = sub_140a31b90(*(uint64_u *)a3);
     if (v2 != 0) {
-        v3 = ((struct s_1400016d0_33 *)(*(ptr_u *)v2));
+        v3 = *(ptr_u *)v2;
         if (v3 != NULL) {
-            v4 = (struct s_143061c00_0 *)sub_1401d89d0(((struct s_1401eb240_34 *)(v2 + 128)), v3);
+            v4 = (struct s_143061c00_0 *)sub_1401d89d0(v2 + 128, v3);
             if (v4 != NULL) {
                 local_38 = 0;
                 if ((uint8_t)sub_143061c00(v4, &local_38) != 0) {
-                    sub_14059ed00(((struct s_140026270_2 *)(local_30)), local_38);
+                    sub_14059ed00(local_30, local_38);
                     v5 = (void *)sub_14059ee90(local_34, 1, local_30);
                     v6 = (uint32_t)strlen(v5);
                     sub_1401bd1f0(a2, v5, v6);
@@ -52,7 +52,7 @@ struct s_140008d40_0 *class_1464d0b70::vf109(struct s_140008d40_0 *a2, void *a3)
         }
     }
 L_1436fd11c:
-    v7 = (struct s_1436fd060_32 *)sub_1450735b0(this->f0xf0_64, ((struct s_140100bd0_0 *)(this->f0x1e0_64)));
+    v7 = (struct s_1436fd060_32 *)sub_1450735b0(this->f0xf0_64, this->f0x1e0_64);
     if (v7 == NULL) {
         v5 = NULL;
         v6 = 0;

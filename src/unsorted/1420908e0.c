@@ -15,16 +15,16 @@
 void sub_1420908e0(struct s_1420908e0_0 *a1, struct s_1420908e0_1 *a2, void *a3, float a4)
 {
     uint128_t v1, v5, v8, v12, v15, v16, v18, v20, v21;
-    uint32_t v2, v22, v26;
+    uint32_t v2, v23, v27;
     struct s_1420908e0_32 *v3;
     int32_t v4, v19;
     void *v6;
     uint64_t v7, v9;
-    float v10, v14, v24, v25;
+    float v10, v14, v22, v25, v26;
     struct s_1420908e0_38 *v11;
     struct s_1420908e0_39 *v13;
     struct s_1420908e0_36 *v17;
-    struct s_1420908e0_37 *v23;
+    struct s_1420908e0_37 *v24;
 
     v1 = *(uint128_t *)a3;
     v2 = a1->f0x9c_32;
@@ -81,18 +81,19 @@ void sub_1420908e0(struct s_1420908e0_0 *a1, struct s_1420908e0_1 *a2, void *a3,
     }
     v20 = v_shuffle32x4(v16, 0, 0, 1, 2, 7);
     v21 = v_fadd32x4(v_shuffle32x4(v20, v20, 0, 2, 4, 6), v_shuffle32x4(v20, v20, 1, 3, 5, 7));
-    v22 = 0;
+    v22 = f32_max_x86(as_f32((uint32_t)v5), as_f32((uint32_t)(~insert128(0x3f800000, (uint32_t)-(int32_t)(1.0f < as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v21, v21, 0, 2, 4, 6), v_shuffle32x4(v21, v21, 1, 3, 5, 7)))), 0, 32) & v12)));
+    v23 = 0;
     do {
-        v23 = (struct s_1420908e0_37 *)sub_144f2e340(v3->f0x68_64, v22);
-        if (v23 == NULL) goto continue_b12;
-        v24 = v23->f0x48_f32;
-        v25 = f32_max_x86(as_f32((uint32_t)v5), as_f32((uint32_t)(~insert128(0x3f800000, (uint32_t)-(int32_t)(1.0f < as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v21, v21, 0, 2, 4, 6), v_shuffle32x4(v21, v21, 1, 3, 5, 7)))), 0, 32) & v12))) - v24;
-        if (as_f32(as_u32(v25) & 0x7fffffff) >= 0.01f) {
-            sub_1424f1dd0(v23, f32_fma(a4, as_f32((uint32_t)v_select32x4(insert128(v5, (uint32_t)-(int32_t)(v25 < 0.0f), 0, 32), v18 ^ u128(0x8000000080000000, 0x8000000080000000), v18)), v24));
+        v24 = (struct s_1420908e0_37 *)sub_144f2e340(v3->f0x68_64, v23);
+        if (v24 == NULL) goto continue_b12;
+        v25 = v24->f0x48_f32;
+        v26 = v22 - v25;
+        if (as_f32(as_u32(v26) & 0x7fffffff) >= 0.01f) {
+            sub_1424f1dd0(v24, f32_fma(a4, as_f32((uint32_t)v_select32x4(insert128(v5, (uint32_t)-(int32_t)(v26 < 0.0f), 0, 32), v18 ^ u128(0x8000000080000000, 0x8000000080000000), v18)), v25));
         }
     continue_b12:
-        v26 = v22 + 1;
-        v22 = v26;
-    } while ((uint32_t)v19 != v22);
+        v27 = v23 + 1;
+        v23 = v27;
+    } while ((uint32_t)v19 != v23);
     return;
 }

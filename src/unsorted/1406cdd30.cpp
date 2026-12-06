@@ -11,11 +11,11 @@
 #include "unsorted/14537b700.h"
 #include "unsorted/145432060.h"
 
-void class_1463ddef0::vf11()
+uint64_t class_1463ddef0::vf11()
 {
     uint128_t v1, v2, v3, v4, v5, v8, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23,
         v24, v25, v26, v27;
-    int64_t v6;
+    uint64_t v6;
     void *v7;
     float v9, v10;
     uint64_t local_c8;
@@ -41,7 +41,7 @@ void class_1463ddef0::vf11()
     v10 = f32_max_x86(as_f32((uint32_t)v6), as_f32((uint32_t)(v6 >> 32)));
     v11 = insert128((uint128_t)v6, as_u32(v10), 0, 32);
     v12 = v11 ^ u128(0x8000000080000000, 0x8000000080000000);
-    ((void (*)(FD_ANYARGS))sub_145432060)(v7, v12, v11, v12, v10, (uint32_t)v12, v10 + v10,   &v13);
+    ((int32_t (*)(FD_ANYARGS))sub_145432060)(v7, v12, v11, v12, v10, (uint32_t)v12, v10 + v10,   &v13);
     v14 = v_shuffle32x4(v13, v11, -1, -1, 4, -1);
     *(uint128_t *)&local_78[48] = *(uint128_t *)&g_148527df0;
     v15 = v_shuffle32x4(v_fmul32x4(v14, v14), 0, 0, 1, 2, 7);
@@ -61,7 +61,7 @@ void class_1463ddef0::vf11()
     *(uint128_t *)local_78 = v27;
     *(uint128_t *)&local_78[16] = v_fmuladd32x4(v_fneg32x4(v20), v_shuffle32x4(v27, v27, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v27, v27, 2, 0, 5, 7), v21));
     sub_144fa32f0(((struct s_140031a00_35 *)(v7)), ((struct s_1401ec2b0_35 *)(local_78)), 0);
-    if (__builtin_expect(!!(this->f0x735_8 == 0), 0)) {
+    if (this->f0x735_8 == 0) {
         *(uint64_u *)local_b8 = 0x3f800000;
         *(uint64_u *)&local_b8[8] = 0;
         *(uint64_u *)&local_b8[16] = 0x3f80000000000000;
@@ -75,7 +75,7 @@ void class_1463ddef0::vf11()
     this->f0x750_8 = 191;
     this->f0x752_8 = 1;
     *(float_u *)&g_146ade5b4 = f32_max_x86(500.0f, as_f32((uint32_t)sub_1406cdfc0()));
-    sub_1406ce020(this); return;
+    return sub_1406ce020(this);
 }
 
 float sub_1406cdfc0(void)
@@ -83,11 +83,11 @@ float sub_1406cdfc0(void)
     return *(float_u *)&g_14a02cf98;
 }
 
-uint128_t sub_1406cdfd0(void *a1)
+void sub_1406cdfd0(void *a1)
 {
     *(uint64_u *)a1 = 0x4380000043800000;
     *(uint64_u *)(((char *)(a1)) + 8) = 0x4380000043800000;
-    return u128(0x4380000043800000, 0x4380000043800000);
+    return;
 }
 
 uint64_t sub_1406cdfe0(void)
@@ -98,12 +98,12 @@ uint64_t sub_1406cdfe0(void)
     return ((uint32_t)(v1->f0x74_f32 > 0.0f) << 4) + ((uint64_t)(v1->f0x6c_f32 > 0.0f) << 1) + 0x57ec;
 }
 
-void sub_1406ce020(struct class_1463ddef0 *a1)
+uint64_t sub_1406ce020(struct class_1463ddef0 *a1)
 {
     uint128_t v1, v2, v3;
-    uint64_t v4;
+    uint64_t v4, v7;
     void *v5;
-    v256_t v6, v7;
+    v256_t v6, v8;
     uint128_t local_8b8;
     uint128_t local_8a8;
     uint128_t local_898;
@@ -127,7 +127,7 @@ void sub_1406ce020(struct class_1463ddef0 *a1)
         *(v256_u *)v5 = v6;
         sub_1451d17a0(((struct s_140031a00_35 *)(local_808)));
         sub_1451d15d0(((struct s_140031a00_35 *)(local_808)), 90.0f, 1.0f, 0.01f, *(uint32_u *)&g_146ade5b4, 0);
-        sub_144fa32f0(((struct s_140031a00_35 *)(local_808)), ((struct s_1401ec2b0_35 *)(local_848)), 0);
+        v7 = sub_144fa32f0(((struct s_140031a00_35 *)(local_808)), ((struct s_1401ec2b0_35 *)(local_848)), 0);
         if (*(uint8_t *)&local_808[1813] == 0) {
             *(uint64_u *)local_888 = 0x3f800000;
             *(uint64_u *)&local_888[8] = 0;
@@ -136,17 +136,17 @@ void sub_1406ce020(struct class_1463ddef0 *a1)
             *(uint64_u *)&local_888[32] = 0;
             *(uint64_u *)&local_888[40] = 0x3f800000;
             *(uint128_t *)&local_888[48] = 0;
-            sub_144e3d5c0(((struct s_140031a00_35 *)(local_808)), local_888, 0);
+            v7 = sub_144e3d5c0(((struct s_140031a00_35 *)(local_808)), local_888, 0);
         }
         *(uint8_t *)&local_808[1813] = 1;
         sub_144fa78a0(((struct s_14095ed30_1 *)(local_808)), local_888);
-        v7 = *(v256_u *)local_888;
+        v8 = *(v256_u *)local_888;
         *(v256_u *)(((char *)(v5)) + 416) = *(v256_u *)&local_888[32];
-        *(v256_u *)(((char *)(v5)) + 384) = v7;
+        *(v256_u *)(((char *)(v5)) + 384) = v8;
         v4 = v4 + 1;
         v5 = ((char *)(v5)) + 64;
     } while (v4 != 6);
-    return;
+    return v7;
 }
 
 void sub_1406ce280(void *a1, uint32_t a2, void *a3)

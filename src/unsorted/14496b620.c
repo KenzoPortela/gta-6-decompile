@@ -31,12 +31,13 @@ void sub_14496b620(struct s_14496b620_0 *a1, void *a2, uint32_t a3, void *a4)
     return;
 }
 
-void sub_14496b700(struct s_14496b700_0 *a1)
+void *sub_14496b700(struct s_14496b700_0 *a1)
 {
     struct s_14496b700_32 *v1;
     uint64_t v2, v4, v5, v6;
     struct s_14496b700_33 *v3;
     struct s_14496b620_0 *v7;
+    void *v8;
     uint64_t local_40;
     uint128_t local_38;
     uint128_t local_28;
@@ -58,6 +59,7 @@ void sub_14496b700(struct s_14496b700_0 *a1)
     v7 = (struct s_14496b620_0 *)v3->f0x10_64;
     local_38 = *(uint128_u *)((void *)v1 + 16);
     sub_14496b620(v7, &local_28, v6, &local_38);
-    *(uint128_u *)a1->f0x8_64 = local_28;
-    return;
+    v8 = (void *)a1->f0x8_64;
+    *(uint128_u *)v8 = local_28;
+    return v8;
 }

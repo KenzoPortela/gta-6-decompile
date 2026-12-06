@@ -9,8 +9,9 @@ int8_t sub_1442cbce0(uint32_t a1, void *a2, uint8_t a3)
     uint16_t v1;
     uint8_t v2;
     void *v3;
-    uint64_t v4, v5;
-    bool v6;
+    uint32_t v4;
+    uint64_t v5, v6;
+    bool v7;
 
     *(uint8_t *)a2 = 0;
     v1 = *(uint16_u *)&g_146cc68ac;
@@ -18,16 +19,17 @@ int8_t sub_1442cbce0(uint32_t a1, void *a2, uint8_t a3)
         v2 = 0;
     } else {
         v3 = *(ptr_u *)&g_146cc6890;
-        v4 = 0;
+        v4 = (uint64_t)v1 - 1;
+        v5 = 0;
         for (;;) {
-            v5 = sub_1407e4e80(v3, v1, (uint32_t)v4);
-            v6 = v5 == a1;
-            v2 = v6;
-            if (v6) {
+            v6 = sub_1407e4e80(v3, v1, (uint32_t)v5);
+            v7 = v6 == a1;
+            v2 = v7;
+            if (v7) {
                 return v2 | a3;
             }
-            if ((uint32_t)((uint64_t)v1 - 1) != (uint32_t)v4) {
-                v4 = (uint32_t)(v4 + 1);
+            if (v4 != (uint32_t)v5) {
+                v5 = (uint32_t)(v5 + 1);
             } else {
                 break;
             }

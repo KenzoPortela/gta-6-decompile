@@ -33,7 +33,7 @@ void sub_140d27d10(struct s_140d27d10_0 *a1, struct s_140d27d10_1 *a2)
     }
     *(uint128_t *)local_48 = 0;
     *(uint8_t *)&local_48[16] = 8;
-    if ((uint8_t)VCALL(a1, 112)(a1, a2, local_48)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 112))(a1, a2, local_48)   == 0) {
         return;
     }
     v2 = (struct s_141289ca0_1 *)VCALL(a1, 57)(a1);

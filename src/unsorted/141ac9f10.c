@@ -13,8 +13,8 @@ void sub_141ac9f10(struct s_141ac9f10_0 *a1)
 void sub_141ac9f30(struct s_141ac9f30_0 *a1)
 {
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    void *v2, *v5;
+    uint64_t v3, v4;
 
     a1->f0x48d_8 = a1->f0x48d_8 | 2;
     v1 = a1->f0x18_16;
@@ -22,13 +22,14 @@ void sub_141ac9f30(struct s_141ac9f30_0 *a1)
         return;
     }
     v2 = (void *)a1->f0x10_64;
-    v3 = 0;
+    v3 = (uint32_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(v2 + v3);
-        if (v4 != NULL) {
-            VCALL(v4, 55)(v4);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 != NULL) {
+            VCALL(v5, 55)(v5);
         }
-        v3 = v3 + 8;
-    } while ((uint32_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return;
 }

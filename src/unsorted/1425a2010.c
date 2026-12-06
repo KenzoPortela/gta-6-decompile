@@ -15,9 +15,10 @@
 void *sub_1425a2010(void)
 {
     struct s_1425a2010_32 *v1;
-    uint64_t v2, v3, v4, v6;
-    bool v5;
-    void *v7, *v8;
+    uint64_t v2, v3, v4, v5, v8;
+    bool v6;
+    uint32_t v7;
+    void *v9, *v10;
 
     v1 = *(ptr_u *)&g_149ce1da0;
     if (v1->f0xc_32 != v1->f0x10_32) {
@@ -25,23 +26,23 @@ void *sub_1425a2010(void)
         for (;;) {
             if ((uint32_t)v2 == 0xfffffe) break;
             v3 = (uint64_t)(uint32_t)v2 << 2;
-            v4 = v1->f0x20_64;
-            v5 = v2 == v4;
-            v1->f0x20_64 = v5 ? (*(uint32_u *)(v1->f0x28_64 + v3) & 0xffffff) | (v2 & 0xffffffff00000000) : v4;
-            if (v2 == v4) {
-                v1->f0x10_32 = v1->f0x10_32 + 1;
-                v6 = v1->f0x28_64 + v3;
-                *(uint32_u *)v6 = *(uint32_u *)v6 | v1->f0x30_32;
-                v7 = (void *)v1->f0x0_64;
-                if (v7 == NULL) break;
-                v8 = v7 + v1->f0x8_32 * (uint32_t)v2;
+            v4 = (*(uint32_u *)(v1->f0x28_64 + v3) & 0xffffff) | (v2 & 0xffffffff00000000);
+            v5 = atomic_cas64((uint64_t)&v1->f0x20_64, v2, v4);
+            v6 = v2 == v5;
+            if (v2 == v5) {
+                v7 = atomic_add32((uint64_t)&v1->f0x10_32, 1);
+                v8 = v1->f0x28_64 + v3;
+                *(uint32_u *)v8 = *(uint32_u *)v8 | v1->f0x30_32;
+                v9 = (void *)v1->f0x0_64;
+                if (v9 == NULL) break;
+                v10 = v9 + v1->f0x8_32 * (uint32_t)v2;
                 if (v1->f0x18_64 != 0) {
-                    sub_14004c030(v1, v8);
+                    sub_14004c030(v1, v10);
                 }
-                sub_1425a2260(v8);
-                return v8;
+                sub_1425a2260(v10);
+                return v10;
             }
-            v2 = v5 ? v2 : v4;
+            v2 = v6 ? v2 : v5;
         }
         __trap("bp");
     }
@@ -127,7 +128,7 @@ struct s_1425a21f0_0 *sub_1425a21f0(struct s_1425a21f0_0 *a1, struct s_1425a21f0
 {
     uint16_t v1;
     void *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     if ((void *)a1 != a2) {
         a1->f0x10_32 = (a1->f0x10_32 & 0xffffff80) | (a2->f0x10_32 & 0x7f);
@@ -135,11 +136,12 @@ struct s_1425a21f0_0 *sub_1425a21f0(struct s_1425a21f0_0 *a1, struct s_1425a21f0
         v1 = a2->f0x8_16;
         if (v1 != 0) {
             v2 = (void *)a2->f0x0_64;
-            v3 = 0;
+            v3 = (uint32_t)v1 << 2;
+            v4 = 0;
             do {
-                sub_140e4aaf0(a1, *(uint32_u *)(v2 + v3));
-                v3 = v3 + 4;
-            } while ((uint32_t)v1 << 2 != v3);
+                sub_140e4aaf0(a1, *(uint32_u *)(v2 + v4));
+                v4 = v4 + 4;
+            } while (v3 != v4);
         }
     }
     return a1;

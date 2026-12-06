@@ -61,5 +61,6 @@ void sub_14156dcf0(struct s_14156dcf0_0 *a1, uint32_t a2, uint8_t a3, void *a4, 
         sub_142dc4fa0(a1, a4, v7, a3); return;
     }
     v11 = (uint8_t)sub_140f4c660(v10->f0x2ab8_64) != 0 ? v7 : (v8 != 0 ? v7 : (a3 != 0 ? v7 : 2));
-    sub_142dc4fa0(a1, a4, (int32_t)v7 > 2 ? (uint32_t)v11 : v7, a3); return;
+    v7 = (int32_t)v7 > 2 ? (uint32_t)v11 : v7;
+    sub_142dc4fa0(a1, a4, v7, a3); return;
 }

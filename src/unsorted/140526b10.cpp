@@ -48,11 +48,11 @@ uint64_t sub_140526b10(struct s_140526b10_0 *a1)
     return v1;
 }
 
-int32_t sub_140526c40(struct s_140526c40_0 *a1)
+void sub_140526c40(struct s_140526c40_0 *a1)
 {
     a1->f0x1319_32 = 0;
     a1->f0x1316_32 = 0;
-    return 0;
+    return;
 }
 
 uint64_t sub_140526c50(struct s_140526c50_0 *a1)
@@ -61,7 +61,7 @@ uint64_t sub_140526c50(struct s_140526c50_0 *a1)
     uint64_t v2;
 
     v1 = a1->f0x150_32;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         v2 = sub_140255b70();
         a1->f0x150_32 = 0;
     } else {
@@ -115,8 +115,8 @@ void sub_140526cd0(struct s_140526cd0_0 *a1)
 struct class_1461f5e00 *sub_140526d20(struct class_1461f5e00 *a1, uint32_t a2)
 {
     ((struct class_1461f5e00 *)(a1))->dtor();
-    if (__builtin_expect(!!(a2 != 0), 0)) {
-        sub_144d9c130(((uint64_t)(a1)));
+    if (a2 != 0) {
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(a1, 144);
     }
     return a1;
 }
@@ -138,7 +138,7 @@ void sub_140526d50(struct s_140ab2520_0 *a1)
     v3 = v1->f0x8_32;
     if (v1->f0xc_32 * v3 + v2 > (uint64_t)a1) {
         v4 = ((uint64_t)a1 - v2) / v3;
-        if (__builtin_expect(!!((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v4 & 0x1ffff) << 2)) & v1->f0x30_32) == 0), 1)) {
+        if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v4 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
             if ((uint8_t)sub_1424a1810(v4) != 0) {
                 sub_140ab2520(a1); return;
             }
@@ -151,17 +151,18 @@ void sub_140526dd0(struct s_140526dd0_0 *a1)
 {
     uint32_t v1;
     struct class_1461f6980 *v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = a1->f0x254_32;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         v2 = (struct class_1461f6980 *)a1->f0x258_64;
         v3 = ((uint64_t)v1 << 4) + ((uint64_t)v1 << 7);
         for (;;) {
             v2->vt->vf0_deleting_dtor(v2, 0);
-            if (v3 == 144) break;
             v2 = ((struct class_1461f6980 *)(((char *)((void *)v2)) + 144));
-            v3 = v3 - 144;
+            v4 = v3 - 144;
+            if (v3 == 144) break;
+            v3 = v4;
         }
     }
     a1->f0x254_32 = 0;

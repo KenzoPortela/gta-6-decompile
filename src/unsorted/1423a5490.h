@@ -4,10 +4,10 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/140008d70.h"
-#define s_1423a5490_32 s_140003ab0_36
-#define s_1423a5490_33 s_140003ab0_36
+#define s_1423a5490_32 s_140001140_32
+#define s_1423a5490_33 s_140001140_32
 #define s_1423a5720_32 s_14012ac20_32
-#define s_1423a59a0_32 s_140003ab0_36
+#define s_1423a59a0_32 s_140001140_32
 #define s_1423a5ad0_0 s_1409a12c0_32
 #define s_1423a5b00_0 s_14015e250_0
 #define s_1423a5b40_2 s_1423a5b40_1
@@ -145,20 +145,20 @@ void sub_1423a5590(struct s_1423a5790_0 *a1);
 void sub_1423a5710(void);
 void sub_1423a5720(struct s_1423a5720_0 *a1);
 struct class_1461c5eb0 *sub_1423a5790(struct s_1423a5790_0 *a1, void *a2, uint32_t a3, uint32_t a4, uint32_t a5);
-void class_1461c5eb0__vf7(uint64_t a1, void *a2);
-void class_1461c5eb0__vf8(uint64_t a1, void *a2);
+int8_t class_1461c5eb0__vf7(uint64_t a1, void *a2);
+void *class_1461c5eb0__vf8(uint64_t a1, void *a2);
 void sub_1423a5920(void *a1);
 int32_t sub_1423a5930(void *a1);
 void sub_1423a5980(void *a1, uint8_t a2);
 void sub_1423a59a0(struct s_1423a59a0_0 *a1);
 void sub_1423a5a50(void *a1);
 void sub_1423a5a90(struct s_1423a5a90_0 *a1);
-void sub_1423a5ad0(struct s_1423a5ad0_0 *a1);
+void *sub_1423a5ad0(struct s_1423a5ad0_0 *a1);
 void sub_1423a5b00(struct s_1423a5b00_0 *a1);
 void sub_1423a5bb0(struct s_1423a5ad0_0 *a1, uint8_t a2);
 void sub_1423a5bc0(void *a1);
 void sub_1423a5bd0(struct s_1423a5bd0_0 *a1);
-void sub_1423a5bf0(struct s_1423a5bf0_0 *a1);
+uint64_t sub_1423a5bf0(struct s_1423a5bf0_0 *a1);
 int8_t sub_1423a5c40(struct s_1423a5c40_0 *a1);
 __regs_t sub_1423a5cb0(struct s_1423a5cb0_0 *a1);
 void sub_1423a5d10(struct s_1423a5d10_0 *a1);

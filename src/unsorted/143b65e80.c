@@ -152,13 +152,10 @@ void sub_143b66090(uint64_t a1, void *a2, float a3, uint32_t a4, uint32_t a5)
     sub_143b66160(f32_fma((float)(int32_t)((uint32_t)v6 & 0x7fff), (v4 - v5) * 3.051851e-5f, v5)); return;
 }
 
-float sub_143b66160(float a1)
+void sub_143b66160(float a1)
 {
-    float v1;
-
-    v1 = a1 * 1000.0f;
-    *(uint32_u *)&g_149e25690 = (uint32_t)f32_to_i64_trunc(v1) + *(uint32_u *)&g_14abbef40;
-    return v1;
+    *(uint32_u *)&g_149e25690 = (uint32_t)f32_to_i64_trunc(a1 * 1000.0f) + *(uint32_u *)&g_14abbef40;
+    return;
 }
 
 void sub_143b66180(uint8_t a1)
@@ -190,7 +187,7 @@ int8_t sub_143b66210(struct s_143b66210_0 *a1)
 {
     struct s_143b66210_32 *v1;
     float v2, v3, v31;
-    uint32_t v4, v7, v8, v34, v35, v36, v37;
+    uint32_t v4, v7, v8, v34, v35, v36, v37, v38;
     uint64_t v5, v33;
     void *v6, *v12;
     uint128_t v9, v10, v11, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28,
@@ -283,17 +280,18 @@ int8_t sub_143b66210(struct s_143b66210_0 *a1)
         v34 = v1->f0xc_32;
         v35 = v5 + 1;
         v36 = v34 > v35 ? v34 : v35;
+        v37 = v36 - 1;
         for (;;) {
-            if (v36 - 1 == (uint32_t)v5) {
+            if (v37 == (uint32_t)v5) {
                 v5 = v36;
                 break;
             }
-            v37 = (uint32_t)v5 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v37 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                v5 = v37;
+            v38 = (uint32_t)v5 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v38 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                v5 = v38;
                 break;
             }
-            v5 = v37;
+            v5 = v38;
         }
         if ((uint32_t)v5 == v4) {
             return 0;

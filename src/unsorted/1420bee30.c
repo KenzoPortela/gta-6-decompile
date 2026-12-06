@@ -26,7 +26,8 @@ void sub_1420bee30(uint32_t a1, struct s_1420bee30_1 *a2)
     }
     v2 = a2->f0x18_32;
     if ((v2 & 0x40) != 0) {
-        sub_1411b35b0(v1, 1, 0.1f, 0); return;
+        v3 = 1;
+        sub_1411b35b0(v1, v3, 0.1f, 0); return;
     }
     if (v2 < 0) {
         v3 = 0;

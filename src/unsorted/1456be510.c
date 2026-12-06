@@ -13,7 +13,7 @@ void sub_1456be510(void *a1)
     uint64_t v2, v3, v4, v5;
     struct s_1456be510_33 *v6;
     uint32_t v7;
-    void *v8;
+    struct class_14663bde0 *v8;
 
     v1 = *(ptr_u *)a1;
     if (v1 == NULL) {
@@ -38,7 +38,7 @@ void sub_1456be510(void *a1)
         v3 = v3 + 24;
     } while (v4 <= v2);
     v8 = *(ptr_u *)&g_14abcc310;
-    VCALL(v8, 12)(v8, *(uint64_u *)a1);
+    v8->vt->vf12__purecall(v8, *(uint64_u *)a1);
     *(uint64_u *)a1 = 0;
     return;
 }

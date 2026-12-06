@@ -12,38 +12,41 @@
 int16_t sub_1410a7830(int32_t a1, struct s_144ea8110_1 *a2, struct s_1410a78e0_2 *a3)
 {
     int32_t v1;
-    uint64_t v2, v3, v5, v8;
-    void *v4;
-    uint8_t v6;
-    uint128_t v7;
-    uint16_t v9;
+    uint64_t v2, v3, v4, v5, v6, v8, v11;
+    void *v7;
+    uint8_t v9;
+    uint128_t v10;
+    uint16_t v12;
     uint8_t local_3338[32];
     uint8_t local_3318[12288];
     uint8_t local_318[770];
 
     __chkstk();
     v1 = *(uint16_u *)&g_149271d00;
+    v2 = (uint32_t)(v1 - a1);
     if (v1 > a1) {
-        v2 = (uint32_t)a1;
+        v3 = (uint32_t)a1;
+        v4 = v2 << 4;
         *(uint16_u *)&local_318[768] = 0;
-        v3 = 0;
-        v4 = (void *)&g_149271a00 + v2;
-        v5 = (uint64_t)local_318;
+        v5 = (v3 << 4) + (uint64_t)g_14926ea00;
+        v6 = 0;
+        v7 = (void *)&g_149271a00 + v3;
+        v8 = (uint64_t)local_318;
         do {
-            v6 = *(uint8_t *)v4;
-            *(uint128_t *)(local_3338 + v3 + 32) = *(uint128_t *)(g_14926ea00 + (v2 << 4) + v3);
-            *(uint8_t *)v5 = v6;
+            v9 = *(uint8_t *)v7;
+            *(uint128_t *)(local_3338 + v6 + 32) = *(uint128_t *)(v5 + v6);
+            *(uint8_t *)v8 = v9;
             *(uint16_u *)&local_318[768] = *(uint16_u *)&local_318[768] + 1;
-            v3 = v3 + 16;
-            v4 = v4 + 1;
-            v5 = v5 + 1;
-        } while ((uint64_t)(uint32_t)(v1 - a1) << 4 != v3);
-        v7 = ((float (*)(FD_ANYARGS))sub_1410a78e0)(a2, local_3318, a3,   &v8);
-        v9 = (v8 & 0xffffffffffffff00) | (uint8_t)!(0.0f >= as_f32((uint32_t)v7));
+            v6 = v6 + 16;
+            v7 = v7 + 1;
+            v8 = v8 + 1;
+        } while (v4 != v6);
+        v10 = sub_1410a78e0(a2, local_3318, a3,   &v11);
+        v12 = (v11 & 0xffffffffffffff00) | (uint8_t)!(0.0f >= as_f32((uint32_t)v10));
     } else {
-        v9 = 0x3301;
+        v12 = 0x3301;
     }
-    return v9;
+    return v12;
 }
 
 float sub_1410a78e0(struct s_144ea8110_1 *a1, struct s_144ea8080_2 *a2, struct s_1410a78e0_2 *a3)
@@ -77,7 +80,7 @@ float sub_1410a78e0(struct s_144ea8110_1 *a1, struct s_144ea8080_2 *a2, struct s
                 *(uint32_u *)&local_68[64] = 0x40000000;
                 sub_144ea8110(local_68, a1, v5 + (uint64_t)v4 * 24);
                 local_78 = *(uint128_t *)a3;
-                ((void (*)(FD_ANYARGS))sub_144ea8080)(&local_78, local_68, a2,   &v6);
+                sub_144ea8080(&local_78, local_68, a2,   &v6);
                 v3 = as_u32(*(float_u *)&local_68[60] - (as_f32((uint32_t)v6) + a3->f0x18_f32));
             }
         }

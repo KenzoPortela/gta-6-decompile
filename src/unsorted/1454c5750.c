@@ -15,7 +15,7 @@ uint64_t sub_1454c5750(struct s_1454c5750_0 *a1)
     v1 = *(ptr_u *)&g_14ab83d78;
     v2 = *(uint64_u *)(a1->f0x0_64 + 552);
     if (v2 != (uint64_t)sub_14050c840) {
-        v3 = (uint32_t)((fn_t)v2)(a1, sub_14050c840);
+        v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v2))(a1, sub_14050c840);
     } else {
         v3 = a1->f0x110_16;
     }

@@ -7,31 +7,32 @@
 void sub_1442cabf0(uint64_t a1, struct s_1442cabf0_1 *a2)
 {
     uint16_t v1;
-    void *v2, *v4;
-    uint64_t v3, v5, v6;
+    void *v2, *v5;
+    uint64_t v3, v4, v6, v7;
 
     v1 = a2->f0xa_16;
     if (v1 == 0) {
         return;
     }
     v2 = (void *)a2->f0x0_64;
-    v3 = 0;
+    v3 = (uint64_t)v1 * 40;
+    v4 = 0;
     do {
-        v4 = v2 + v3;
-        if (*(uint16_u *)(v4 + 34) != 0) {
-            v5 = *(uint64_u *)(v4 + 24);
-            if (v5 != 0) {
-                sub_144d9c130(v5);
+        v5 = v2 + v4;
+        if (*(uint16_u *)(v5 + 34) != 0) {
+            v6 = *(uint64_u *)(v5 + 24);
+            if (v6 != 0) {
+                sub_144d9c130(v6);
             }
         }
-        if (*(uint16_u *)(v4 + 10) == 0) goto continue_b8;
-        v6 = *(uint64_u *)v4;
-        if (v6 != 0) {
-            sub_144d9c130(v6);
+        if (*(uint16_u *)(v5 + 10) == 0) goto continue_b8;
+        v7 = *(uint64_u *)v5;
+        if (v7 != 0) {
+            sub_144d9c130(v7);
         }
     continue_b8:
-        v3 = v3 + 40;
-    } while ((uint64_t)v1 * 40 != v3);
+        v4 = v4 + 40;
+    } while (v3 != v4);
     if (v2 != NULL) {
         sub_144d9c130(v2); return;
     }

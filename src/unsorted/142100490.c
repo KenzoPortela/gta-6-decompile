@@ -11,9 +11,10 @@ void sub_142100490(void *a1)
 {
     struct s_142100490_32 *v1;
     uint64_t v2, v3, v4;
-    void *v5, *v6, *v9;
+    void *v5, *v6;
     struct s_142100490_33 *v7;
     uint32_t v8;
+    struct class_14663bde0 *v9;
 
     v1 = *(ptr_u *)a1;
     if (v1 == NULL) {
@@ -39,7 +40,7 @@ void sub_142100490(void *a1)
         v3 = v3 + 40;
     } while (v4 <= v2);
     v9 = *(ptr_u *)&g_14abcc310;
-    VCALL(v9, 12)(v9, *(uint64_u *)a1);
+    v9->vt->vf12__purecall(v9, *(uint64_u *)a1);
     *(uint64_u *)a1 = 0;
     return;
 }

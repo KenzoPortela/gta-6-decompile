@@ -67,7 +67,7 @@ __regs_t sub_1414a2770(struct s_1414a2770_0 *a1)
 {
     uint128_t xmm0;
     struct s_1414a2770_32 *rax;
-    uint64_t v1, v13, v18;
+    uint64_t v1, v13, v19;
     uint32_t v2, v4, v6, v7, v9, v11, v15;
     struct s_1414a2770_34 *v3;
     struct s_1414a2770_35 *v5;
@@ -77,6 +77,7 @@ __regs_t sub_1414a2770(struct s_1414a2770_0 *a1)
     struct s_1416fe190_0 *v14;
     struct s_1414a2770_39 *v16;
     struct s_1414a2770_40 *v17;
+    uint16_t v18, v20;
     uint32_t local_2c;
 
     if (a1->f0xc98_32 != 0) {
@@ -143,14 +144,14 @@ __regs_t sub_1414a2770(struct s_1414a2770_0 *a1)
     if ((rax->f0xa4_32 & 0xfffe) == 0x7ffe) {
         sub_1413acdc0(rax, 0xfffcffff);
     }
-    sub_140d29910(a1);
+    sub_140d29910(a1, 2);
     v16 = (struct s_1414a2770_39 *)rax->f0x20_64;
     if (v16 != NULL) {
         v17 = (struct s_1414a2770_40 *)v16->f0xf8_64;
         if (v17 != NULL) {
-            v17->f0x8d8_16 = v17->f0x8d8_16 - 1;
-            v18 = v16->f0xf8_64 + 2266;
-            *(uint16_u *)v18 = *(uint16_u *)v18 - 1;
+            v18 = atomic_add16((uint64_t)&v17->f0x8d8_16, 0xffff);
+            v19 = v16->f0xf8_64 + 2266;
+            v20 = atomic_add16(v19, 0xffff);
             sub_143774b40(v16, a1);
         }
     }

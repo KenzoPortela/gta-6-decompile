@@ -43,7 +43,7 @@ extern "C" {
 #define s_1417cbb00_79 s_140040480_32
 #define s_1417cbb00_80 s_1400668b0_32
 #define s_1417cbb00_81 s_140032520_53
-#define s_1417cbb00_82 s_14007cb10_32
+#define s_1417cbb00_82 s_14007cb10_16
 #define s_1417cbb00_83 s_140188910_0
 #define s_1417cbb00_84 s_14013ffb0_0
 #define s_1417cbb00_85 s_1400cacd0_33
@@ -74,7 +74,7 @@ extern "C" {
 #define s_1417cbb00_118 s_1400ca9a0_35
 #define s_1417cbb00_119 s_140060340_1
 #define s_1417cbb00_120 s_14001cf20_0
-#define s_1417cbb00_121 s_1400bf940_32
+#define s_1417cbb00_121 s_1400bf940_16
 #define s_1417cbb00_122 s_14004a9e0_33
 #define s_1417cbb00_123 s_1400525e0_33
 #define s_1417cbb00_124 s_140069d60_32
@@ -109,36 +109,35 @@ extern "C" {
 #define s_1417cbb00_163 s_140253c20_33
 #define s_1417cbb00_164 s_1401004e0_33
 #define s_1417cbb00_165 s_140e7f1a0_32
-#define s_1417cbb00_166 s_1407a03d0_1
-#define s_1417cbb00_167 s_1401f5d90_0
-#define s_1417cbb00_168 s_1406625f0_38
-#define s_1417cbb00_169 s_140194570_32
-#define s_1417cbb00_170 s_140073f60_0
-#define s_1417cbb00_171 s_1401339a0_0
-#define s_1417cbb00_172 s_1403454d0_1
-#define s_1417cbb00_173 s_14020b540_0
-#define s_1417cbb00_174 s_1400f3720_54
-#define s_1417cbb00_175 s_140061300_0
-#define s_1417cbb00_176 s_140047cc0_0
-#define s_1417cbb00_177 s_140231120_104
-#define s_1417cbb00_178 s_14006d0b0_0
-#define s_1417cbb00_179 s_1401139d0_34
-#define s_1417cbb00_180 s_1401a2420_33
-#define s_1417cbb00_181 s_140006bb0_0
-#define s_1417cbb00_182 s_1402cd330_0
-#define s_1417cbb00_183 s_1407a03d0_1
-#define s_1417cbb00_186 s_1417cbb00_64
+#define s_1417cbb00_166 s_1401f5d90_0
+#define s_1417cbb00_167 s_1406625f0_38
+#define s_1417cbb00_168 s_140194570_16
+#define s_1417cbb00_169 s_140073f60_0
+#define s_1417cbb00_170 s_1401339a0_0
+#define s_1417cbb00_171 s_1403454d0_1
+#define s_1417cbb00_172 s_14020b540_0
+#define s_1417cbb00_173 s_1400f3720_54
+#define s_1417cbb00_174 s_140061300_0
+#define s_1417cbb00_175 s_140047cc0_0
+#define s_1417cbb00_176 s_140231120_104
+#define s_1417cbb00_177 s_14006d0b0_0
+#define s_1417cbb00_178 s_1401139d0_34
+#define s_1417cbb00_179 s_1401a2420_33
+#define s_1417cbb00_180 s_140006bb0_0
+#define s_1417cbb00_181 s_1402cd330_0
+#define s_1417cbb00_182 s_1407a03d0_1
+#define s_1417cbb00_185 s_1417cbb00_64
+#define s_1417cbb00_186 s_1407a03d0_1
 #define s_1417cbb00_187 s_1407a03d0_1
-#define s_1417cbb00_188 s_1407a03d0_1
+#define s_1417cbb00_188 s_140003a10_33
 #define s_1417cbb00_189 s_140003a10_33
 #define s_1417cbb00_190 s_140003a10_33
 #define s_1417cbb00_191 s_140003a10_33
 #define s_1417cbb00_192 s_140003a10_33
 #define s_1417cbb00_193 s_140003a10_33
-#define s_1417cbb00_194 s_140003a10_33
-#define s_1417cbb00_195 s_140006c10_32
+#define s_1417cbb00_194 s_140006c10_32
+#define s_1417cbb00_195 s_140003a10_33
 #define s_1417cbb00_196 s_140003a10_33
-#define s_1417cbb00_197 s_140003a10_33
 
 struct s_1417cbb00_33 {
     uint8_t _pad_0x0[400];
@@ -356,16 +355,16 @@ struct s_1417cbb00_153 {
     uint64_t f0x90_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1417cbb00_153) == 152, "");
-struct s_1417cbb00_184 {
+struct s_1417cbb00_183 {
     uint8_t _pad_0x0[3636];
     uint32_t f0xe34_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1417cbb00_184) == 3640, "");
-struct s_1417cbb00_185 {
+_Static_assert(sizeof(struct s_1417cbb00_183) == 3640, "");
+struct s_1417cbb00_184 {
     uint8_t _pad_0x0[3640];
     uint32_t f0xe38_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1417cbb00_185) == 3644, "");
+_Static_assert(sizeof(struct s_1417cbb00_184) == 3644, "");
 
 struct s_1404d36f0_2;
 struct s_1435aef90_0;
@@ -373,7 +372,7 @@ struct s_1435aef90_0;
 extern uint8_t g_148d455c8[];
 extern uint32_t g_148d7ab78;
 
-void sub_1417cba80(void *a1, struct s_1417cbb00_0 *a2, struct s_1435aef90_0 *a3, uint64_t a4, uint64_t a5, uint32_t a6, uint32_t a7);
+void sub_1417cba80(void *a1, struct s_1417cbb00_0 *a2, struct s_1435aef90_0 *a3, uint8_t a4, uint64_t a5, uint32_t a6, uint32_t a7);
 void sub_1417cbb00(struct s_1417cbb00_0 *a1, struct s_1435aef90_0 *a2, uint64_t a3, uint64_t a4, uint32_t a5, uint32_t a6, uint64_t a7, uint64_t a8);
 
 #ifdef __cplusplus

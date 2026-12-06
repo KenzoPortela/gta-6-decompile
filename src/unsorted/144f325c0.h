@@ -8,7 +8,7 @@ extern "C" {
 #define s_144f32980_0 s_14003ba20_0
 #define s_144f329b0_0 s_140a1c600_0
 #define s_144f32b50_0 s_144f329b0_0
-#define s_144f329b0_1 s_140096f50_198
+#define s_144f329b0_1 s_140096f50_193
 #define s_144f32c80_1 s_144f32b50_1
 #define s_144f32d20_0 s_144efe190_0
 #define s_144f32d20_1 s_140a1c600_0
@@ -59,7 +59,7 @@ _Static_assert(sizeof(struct s_144f33d50_0) == 168, "");
 struct s_144f325c0_0;
 struct s_14003ba20_0;
 struct s_140a1c600_0;
-struct s_140096f50_198;
+struct s_140096f50_193;
 struct s_140a1c600_0;
 struct s_144f32b50_1;
 struct s_144f32b50_1;

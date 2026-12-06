@@ -22,9 +22,8 @@
 #include "unsorted/145deddc0.h"
 #include "unsorted/145deddf0.h"
 #include "unsorted/145dede40.h"
-uint64_t std__Random_device(FD_ANYARGS);
 
-void sub_14415dc00(void)
+uint64_t sub_14415dc00(void)
 {
     struct s_14415dc00_32 *v1;
     uint64_t v2, v3, v4, v5, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22,
@@ -35,9 +34,9 @@ void sub_14415dc00(void)
     void *v44, *v45;
     uint8_t local_38[32];
 
-    sub_140809010(((struct class_1465ad8c0 *)(&g_1499fd3b0)));
+    sub_140809010(&g_1499fd3b0);
     *(uint8_t *)&g_1499fd464 = 0;
-    sub_1401bd1f0(((struct s_140008d40_0 *)(&g_1499fd468)), 0, 0);
+    sub_1401bd1f0(&g_1499fd468, 0, 0);
     atexit(sub_14415ec40);
     *(uint128_t *)&g_1499fd490 = 0;
     v1 = (struct s_14415dc00_32 *)sub_144d9c140(4, 12);
@@ -414,7 +413,7 @@ void sub_14415dc00(void)
     if ((*(uint64_u *)&g_1499fd7e0 | *(uint64_u *)&g_1499fd7d0) == 0) {
         v42 = *(uint32_u *)&g_1499fd7c8;
     } else {
-        v42 = (uint32_t)((fn_t)*(uint64_u *)&g_1499fd7e8)(&g_1499fd7d0);
+        v42 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_1499fd7e8))(&g_1499fd7d0);
     }
     *(uint32_u *)&g_1499fd7f0 = (uint32_t)sub_1451cce80(v42 + v41, 0xffffffff);
     atexit(sub_14415eca0);
@@ -422,18 +421,18 @@ void sub_14415dc00(void)
     *(uint64_u *)&local_38[16] = 0;
     *(uint64_u *)&local_38[24] = 15;
     *(uint8_t *)local_38 = 0;
-    sub_1420098f0(((struct s_1420098f0_0 *)(local_38)), ((void *)("RandomSequencerDevice")));
+    sub_1420098f0(local_38, "RandomSequencerDevice");
     v43 = *(uint64_u *)&local_38[24];
     if (v43 >= 16) {
         v44 = *(ptr_u *)local_38;
         if (v43 + 1 >= 4096) {
-            v45 = ((char *)(v44)) - 8;
+            v45 = v44 - 8;
             v44 = *(ptr_u *)v45;
             if ((uint64_t)v45 - (uint64_t)v44 > 31) {
                 _invalid_parameter_noinfo_noreturn();
             }
         }
-        sub_144d9c130(((uint64_t)(v44)));
+        sub_144d9c130(v44);
     }
     v46 = std__Random_device();
     *(uint32_u *)&g_1499feb8c = 0xffffffff;
@@ -488,5 +487,5 @@ void sub_14415dc00(void)
     *(ptr_u *)&g_1499fecc0 = (void *)&g_1499feca8;
     *(ptr_u *)&g_1499fecb0 = (void *)&g_1499fec98;
     *(ptr_u *)&g_1499fecd0 = (void *)&g_1499fecb8;
-    return;
+    return (uint64_t)&g_1499feca8;
 }

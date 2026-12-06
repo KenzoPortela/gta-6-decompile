@@ -11,7 +11,7 @@
 
 void sub_14008e810(struct class_1463cbb20 *a1, uint32_t a2)
 {
-    uint32_t v1, v3, v4, v5, v6, v7, v9, v10, v11, v13, v15, v16, v17;
+    uint32_t v1, v3, v4, v5, v6, v7, v9, v10, v11, v13, v15, v16, v17, v18;
     struct s_14008e810_32 *v2;
     struct s_14008e810_33 *v8;
     struct s_14008e810_34 *v12;
@@ -66,5 +66,6 @@ void sub_14008e810(struct class_1463cbb20 *a1, uint32_t a2)
     v15 = v13 & 0x1ffff;
     v16 = v14->f0x30_32;
     v17 = *(uint32_u *)(v14->f0x28_64 + ((uint64_t)v15 << 2));
-    sub_1430c8b80(((struct s_140380920_0 *)(((char *)((void *)a1)) + 320)), ((struct class_1462e6510 *)((((v13 >> 22) ^ ((v17 >> 17) & 0x3ff)) | ((v17 & v16) ^ v16)) == 0 ? v15 * v14->f0x8_32 + v14->f0x0_64 : 0)), a2); return;
+    v18 = v17 >> 17;
+    ((void (*)(FD_ANYARGS))sub_1430c8b80)(((char *)((void *)a1)) + 320, (((v13 >> 22) ^ (v18 & 0x3ff)) | ((v17 & v16) ^ v16)) == 0 ? v15 * v14->f0x8_32 + v14->f0x0_64 : 0, a2, (uint8_t)v18); return;
 }

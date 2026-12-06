@@ -4,7 +4,7 @@
 #include "unsorted/143296140.h"
 #include "unsorted/1432bc2c0.h"
 
-int32_t sub_1455bcc00(uint8_t a1)
+void sub_1455bcc00(uint8_t a1)
 {
     uint64_t v1;
     void *v2;
@@ -13,7 +13,7 @@ int32_t sub_1455bcc00(uint8_t a1)
         if (a1 != 205) {
             if (a1 != 197) {
                 if (a1 != 77) {
-                    return (uint64_t)a1;
+                    return;
                 }
                 v1 = 1;
             } else {
@@ -30,5 +30,5 @@ int32_t sub_1455bcc00(uint8_t a1)
         *(uint8_t *)&g_1485644a8 = *(uint8_t *)&g_1485644a8 + 1;
         *(uint8_t *)v2 = *(uint8_t *)(g_1463deedc + v1);
     }
-    return v1;
+    return;
 }

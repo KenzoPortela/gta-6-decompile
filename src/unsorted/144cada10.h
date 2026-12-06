@@ -17,7 +17,7 @@ struct class_146720458;
 
 extern const uint8_t g_146720458[];
 
-void sub_144cada10(void);
+struct class_146720458 *sub_144cada10(void);
 void sub_144cada40(uint64_t a1, struct class_146720458 *a2);
 
 #ifdef __cplusplus

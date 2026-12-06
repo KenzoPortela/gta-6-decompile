@@ -74,14 +74,14 @@ void sub_144c1e0d0(struct s_144c1e0d0_0 *a1)
         v15 = *(uint32_u *)(v13 + 8);
     }
     local_2bc = v6;
-    v16 = *(uint128_t *)(((char *)((void *)a1)) + 80);
+    v16 = *(uint128_t *)((void *)a1 + 80);
     v17 = a1->f0x68_32;
     local_2e4 = a1->f0xa0_32;
     local_2e0 = a1->f0x90_32;
     local_2cc = a1->f0x64_32;
     v18 = a1->f0x60_32;
     local_2a8 = v16;
-    v19 = *(uint128_t *)(((char *)((void *)a1)) + 64);
+    v19 = *(uint128_t *)((void *)a1 + 64);
     local_2d0 = v18;
     local_2b8 = v19;
     v20 = a1->f0x34_32;
@@ -120,7 +120,7 @@ void sub_144c1e0d0(struct s_144c1e0d0_0 *a1)
     v38 = local_2dc;
     v39 = local_2d8;
     local_310 = local_2e0;
-    ((struct class_1462036f0 *)((struct class_1462036f0 *)local_298))->ctor(v28, v27, v26, v29, v25, v23 ? v22 : v22 + 40, v24, ((uint64_t)(((char *)((void *)a1)) + 32)), v38, v39, v36, ((uint64_t)(&local_2b8)), ((uint64_t)(&local_2a8)), v37, v33, v17, v14 ? v13 : v13 + 40, v15, v11 ? v10 : v10 + 40, __unset(stack_a8), __unset(stack_b0), __unset(stack_b8), __unset(stack_c0), __unset(stack_c8), __unset(stack_d0), __unset(stack_d8), __unset(stack_e0), __unset(stack_e8));
+    ((struct class_1462036f0 *)((struct class_1462036f0 *)local_298))->ctor(v28, v27, v26, v29, v25, v23 ? v22 : v22 + 40, v24, (void *)a1 + 32, v38, v39, v36, &local_2b8, &local_2a8, v37, v33, v17, v14 ? v13 : v13 + 40, v15, v11 ? v10 : v10 + 40, __unset(stack_a8), __unset(stack_b0), __unset(stack_b8), __unset(stack_c0), __unset(stack_c8), __unset(stack_d0), __unset(stack_d8), __unset(stack_e0), __unset(stack_e8));
     sub_141894c10(local_298);
     return;
 }

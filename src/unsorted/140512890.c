@@ -4,23 +4,24 @@
 #include "unsorted/144e6a3a0.h"
 #include "unsorted/1452e6d40.h"
 
-void sub_140512890(void *a1)
+int32_t sub_140512890(void *a1)
 {
-    void *v1;
-    uint64_t v2;
+    void *v1, *v2;
+    uint64_t v3;
 
     v1 = *(ptr_u *)a1;
     if (*(uint8_t *)&g_1498f14f4 == 1) {
-        v2 = 0;
+        v2 = v1 + 2128;
+        v3 = 0;
         for (;;) {
-            sub_1452e6d40(v1 + 2128, (uint32_t)v2, 5);
+            sub_1452e6d40(v2, (uint32_t)v3, 5);
             if (*(uint8_t *)&g_1498f14f4 != 1) break;
-            if ((uint32_t)v2 < 7) {
-                v2 = (uint32_t)(v2 + 1);
+            if ((uint32_t)v3 < 7) {
+                v3 = (uint32_t)(v3 + 1);
             } else {
                 break;
             }
         }
     }
-    sub_144e6a4b0(v1 + 2128, 0xffffffff); return;
+    return sub_144e6a4b0(v1 + 2128, 0xffffffff);
 }

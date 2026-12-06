@@ -19,7 +19,7 @@ int8_t class_1461ca620__vf0(uint64_t a1, void *a2)
         v2 = (rax & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v1;
-        v2 = class_1461ca380__vf0(((uint64_t)((struct class_1461ca380 *)__noarg)), &local_18);
+        v2 = class_1461ca380__vf0((struct class_1461ca380 *)__noarg, &local_18);
     }
     return v2;
 }
@@ -39,7 +39,7 @@ void *class_1461ca620__vf1(uint64_t a1, void *a2)
 struct class_1461ca620 *class_1461ca620::ctor()
 {
     ((struct class_1461ca380 *)((struct class_1461ca380 *)this))->ctor(4);
-    this->vt = ((struct class_1461ca620_vtbl *)((void *)&g_1461ca620));
+    this->vt = (void *)&g_1461ca620;
     return this;
 }
 
@@ -57,7 +57,7 @@ int8_t class_1461ca660__vf0(uint64_t a1, void *a2)
         v2 = (rax & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v1;
-        v2 = class_1461ca620__vf0(((uint64_t)((struct class_1461ca620 *)__noarg)), &local_18);
+        v2 = class_1461ca620__vf0((struct class_1461ca620 *)__noarg, &local_18);
     }
     return v2;
 }
@@ -70,6 +70,6 @@ void *class_1461ca660__vf1(uint64_t a1, void *a2)
 
 void *sub_1423c22f0(uint64_t a1, void *a2)
 {
-    class_1461ca620__vf1(((uint64_t)((struct class_1461ca620 *)__noarg)), a2);
+    class_1461ca620__vf1((struct class_1461ca620 *)__noarg, a2);
     return a2;
 }

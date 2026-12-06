@@ -10,15 +10,15 @@
 #include "unsorted/144ad11d0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_144ad3c10(void)
+struct class_1466d1a20 *sub_144ad3c10(void)
 {
     struct class_1466d1a20 *v1;
 
-    v1 = (struct class_1466d1a20 *)sub_144d9c160(72);
+    v1 = (struct class_1466d1a20 *)sub_144d9c160(72, 8);
     if (v1 != NULL) {
         ((struct class_1466d1a20 *)(v1))->ctor_2();
     }
-    return;
+    return v1;
 }
 
 void sub_144ad3c40(uint64_t a1, struct class_1466d1a20 *a2)
@@ -35,11 +35,11 @@ struct class_1466d1a20 *class_1466d1a20::ctor_2()
     uint128_t local_18;
 
     ((struct class_1466d1700 *)((struct class_1466d1700 *)this))->ctor();
-    this->vt = ((struct class_1466d1a20_vtbl *)((void *)&g_1466d1a20));
+    this->vt = (void *)&g_1466d1a20;
     ((struct class_1466d0fd0 *)((struct class_1466d0fd0 *)((uint64_t)this + 8)))->ctor_2();
     local_18 = 0;
     local_28 = 0;
-    sub_141249e50(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 16)), &local_28, &local_18);
+    sub_141249e50((void *)this + 16, &local_28, &local_18);
     this->f0x30_64 = 0x53708fa653708fa6;
     this->f0x39_8 = 0;
     this->vt->vf18(this);
@@ -54,6 +54,6 @@ void class_1466d1a20::vf8()
 
     local_18 = 0;
     local_28 = 0;
-    sub_141249e50(((struct s_140e067c0_0 *)(((char *)((void *)this)) + 16)), &local_28, &local_18);
+    sub_141249e50((void *)this + 16, &local_28, &local_18);
     return;
 }

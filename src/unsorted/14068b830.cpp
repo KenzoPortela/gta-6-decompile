@@ -19,7 +19,7 @@ void class_146514d80::vf19(struct s_140001550_33 *a2, void *a3, uint8_t a4)
     struct class_146514d80 *self = this;
     bool v1;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     if (a2->f0x4_32 == 0) {
         return;
@@ -38,11 +38,12 @@ void class_146514d80::vf19(struct s_140001550_33 *a2, void *a3, uint8_t a4)
             if (self->f0x368_32 < v2) {
                 self->f0x368_32 = v2;
             }
-            v3 = 0;
+            v3 = (uint64_t)v2 << 2;
+            v4 = 0;
             do {
-                *(uint32_u *)(((char *)((void *)self)) + v3 + 880) = *(uint32_u *)(((char *)((void *)a2)) + v3 + 8);
-                v3 = v3 + 4;
-            } while ((uint64_t)v2 << 2 != v3);
+                *(uint32_u *)(((char *)((void *)self)) + v4 + 880) = *(uint32_u *)(((char *)((void *)a2)) + v4 + 8);
+                v4 = v4 + 4;
+            } while (v3 != v4);
             self->f0x36c_32 = v2;
         }
     }

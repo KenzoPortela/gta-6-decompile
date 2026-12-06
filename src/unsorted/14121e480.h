@@ -57,7 +57,7 @@ struct s_14121e480_0;
 struct s_14121e4b0_38;
 struct s_140007210_32;
 
-void sub_14121e480(struct s_14121e480_0 *a1);
+uint64_t sub_14121e480(struct s_14121e480_0 *a1);
 uint64_t sub_14121e4b0(uint64_t a1, uint32_t a2, uint32_t a3);
 uint64_t sub_14121e6a0(struct s_1412d1d40_0 *a1, struct s_14121e6a0_1 *a2, uint64_t a3);
 

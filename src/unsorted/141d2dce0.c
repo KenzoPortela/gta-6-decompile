@@ -35,7 +35,7 @@ uint64_t sub_141d2dce0(void)
     struct s_141d2dce0_34 *v4;
     struct s_141d2dce0_35 *v5;
 
-    ((void (*)(FD_ANYARGS))sub_1455945b0)(  &v1);
+    sub_1455945b0(  &v1);
     sub_1458b77a0(v1, __noarg);
     v2 = *(ptr_u *)&g_14a924088;
     if (v2->f0x14_32 == 0) {

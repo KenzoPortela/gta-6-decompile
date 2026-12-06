@@ -52,7 +52,7 @@ struct s_141a12520_47 {
 _Static_assert(sizeof(struct s_141a12520_47) == 32, "");
 
 int8_t sub_141a12510(void);
-uint64_t sub_141a12520(void);
+void sub_141a12520(void);
 
 #ifdef __cplusplus
 }

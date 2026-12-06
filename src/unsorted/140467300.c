@@ -21,9 +21,8 @@ void sub_140467300(struct class_1462e6bf0 *a1)
             v4 = v1;
             break;
         }
-        v5 = *(uint32_u *)&g_1477bea2c;
+        v5 = atomic_cas32((uint64_t)&g_1477bea2c, (uint32_t)v2, (uint32_t)(v2 + 1));
         v6 = (uint32_t)v2 == v5;
-        *(uint32_u *)&g_1477bea2c = v6 ? (uint32_t)(v2 + 1) : v5;
         v7 = v6 ? v2 : (uint64_t)v5;
         if ((uint32_t)v2 == v5) {
             v8 = *(ptr_u *)&g_1477bea30;
@@ -34,7 +33,7 @@ void sub_140467300(struct class_1462e6bf0 *a1)
             }
             v9 = v8 + (v3 << 2);
             *(uint32_u *)v9 = 0x1ffff;
-            if (__builtin_expect(!!(a1 == NULL), 0)) {
+            if (a1 == NULL) {
                 v10 = 0x1ffff;
             } else {
                 v11 = *(ptr_u *)&g_14a9ec948;
@@ -47,7 +46,7 @@ void sub_140467300(struct class_1462e6bf0 *a1)
         }
         v2 = v7;
     }
-    if (__builtin_expect(!!((uint32_t)v3 == v4), 0)) {
+    if ((uint32_t)v3 == v4) {
         *(uint32_u *)&g_1477d8a38 = 0;
     }
     return;

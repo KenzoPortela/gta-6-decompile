@@ -41,14 +41,14 @@ void sub_141b653c0(struct s_141b653c0_0 *a1, uint32_t a2, void *a3, uint64_t a4,
         v9 = (struct s_141b653c0_32 *)VCALL(v3, 37)(v3, v8);
         if (v9 == NULL) goto continue_b10;
         *(v256_u *)local_88 = *(v256_u *)v2;
-        ((void (*)(FD_ANYARGS))sub_143625ec0)(v9->f0x40_64, v5, (uint8_t)v6, local_88,   &v10);
+        sub_143625ec0(v9->f0x40_64, v5, (uint8_t)v6, local_88,   &v10);
         if (1.1920929e-7f >= as_f32((uint32_t)v10)) goto continue_b10;
         v11 = (struct s_141b653c0_33 *)local_90;
         v12 = v11->f0x1a4_32;
         v13 = (void *)v11 + (int64_t)v12 * 20;
         v11->f0x1a4_32 = v12 + 1;
         *(uint32_u *)v13 = v10;
-        v14 = as_f32((uint32_t)VCALL(v9, 4)(v9, v11));
+        v14 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v9, 4))(v9, v11));
         *(float_u *)(v13 + 8) = v14;
         if (a1->f0x7c_32 <= (uint32_t)v4) {
             *(uint64_u *)(v13 + 12) = 0x3f80000000000000;

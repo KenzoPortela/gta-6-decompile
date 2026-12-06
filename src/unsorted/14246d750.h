@@ -57,7 +57,7 @@ extern uint8_t g_149dbe574[];
 extern uint32_t g_14a9b33d4;
 
 int32_t sub_14246d750(void);
-uint64_t sub_14246d770(uint64_t a1, uint8_t a2);
+void sub_14246d770(uint64_t a1, uint8_t a2);
 int8_t sub_14246d910(struct s_14246d910_0 *a1, void *a2);
 void sub_14246d950(struct s_14246d950_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 void sub_14246da40(struct s_14246da40_0 *a1);
@@ -65,7 +65,7 @@ int32_t sub_14246dce0(struct s_14246dce0_0 *a1, uint32_t a2, uint32_t a3, uint12
 void sub_14246dd90(uint64_t a1, struct s_14246ddf0_1 *a2, void *a3, uint16_t a4, uint64_t a5);
 void sub_14246ddf0(uint64_t a1, struct s_14246ddf0_1 *a2, void *a3, uint32_t a4, uint8_t a5);
 void sub_14246ded0(uint64_t a1, struct s_14246ddf0_1 *a2, void *a3);
-uint64_t sub_14246df00(uint64_t a1, struct s_14246df00_1 *a2);
+void sub_14246df00(uint64_t a1, struct s_14246df00_1 *a2);
 int8_t sub_14246df60(uint32_t a1);
 int8_t sub_14246dfb0(uint32_t a1);
 uint64_t sub_14246dfc0(void *a1, uint32_t a2);

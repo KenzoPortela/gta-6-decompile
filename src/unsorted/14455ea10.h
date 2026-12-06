@@ -5,6 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 
 struct class_146634050;
+struct class_146639ac0;
 
 
 #ifdef __cplusplus

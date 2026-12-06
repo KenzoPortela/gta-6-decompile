@@ -108,7 +108,7 @@ struct s_140dabaa0_1;
 struct s_140dabff0_0;
 struct s_140dabff0_1;
 
-void sub_140dab790(struct class_1465e5e40 *a1, struct s_140dab9c0_1 *a2);
+int8_t sub_140dab790(struct class_1465e5e40 *a1, struct s_140dab9c0_1 *a2);
 void *sub_140dab810(struct class_1465e5e40 *a1);
 int8_t sub_140dab850(struct s_140dab850_0 *a1, struct s_140dab850_1 *a2, void *a3, struct s_140dab9c0_1 *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9);
 void sub_140dab9b0(struct s_140dab9b0_0 *a1);

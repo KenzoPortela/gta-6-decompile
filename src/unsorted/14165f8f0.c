@@ -7,10 +7,11 @@
 #include "unsorted/1401175d0.h"
 #include "unsorted/141213ab0.h"
 
-void sub_14165f8f0(struct s_14165f8f0_0 *a1)
+void *sub_14165f8f0(struct s_14165f8f0_0 *a1)
 {
-    uint64_t v1, v3, v4, v5;
+    uint64_t v1, v3, v4;
     struct s_14165f8f0_32 *v2;
+    void *v5;
     uint64_t local_10;
 
     v1 = *(uint64_u *)&g_14abce178;
@@ -24,17 +25,17 @@ void sub_14165f8f0(struct s_14165f8f0_0 *a1)
             v2 = (struct s_14165f8f0_32 *)local_10;
         }
     }
-    v5 = sub_14165f980(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(v2->f0x10_64 + 40) + 56) + 152));
-    *(uint64_u *)a1->f0x8_64 = v5;
-    return;
+    v5 = (void *)sub_14165f980(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(v2->f0x10_64 + 40) + 56) + 152));
+    *(ptr_u *)a1->f0x8_64 = v5;
+    return v5;
 }
 
-uint64_t sub_14165f980(void *a1)
+void *sub_14165f980(void *a1)
 {
     uint64_t local_8;
 
     local_8 = sub_14165f9a0(a1);
-    return sub_141213ab0(&local_8);
+    return (void *)sub_141213ab0(&local_8);
 }
 
 uint64_t sub_14165f9a0(void *a1)

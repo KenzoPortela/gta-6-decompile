@@ -9,7 +9,7 @@
 void sub_143e57d80(void)
 {
     struct s_143e57d80_32 *v1;
-    uint32_t v2, v5, v6, v7, v8, v9, v10;
+    uint32_t v2, v5, v6, v7, v8, v9, v10, v11;
     uint64_t v3;
     void *v4;
 
@@ -42,14 +42,15 @@ void sub_143e57d80(void)
         v7 = v1->f0xc_32;
         v8 = v3 + 1;
         v9 = v7 > v8 ? v7 : v8;
+        v10 = v9 - 1;
         for (;;) {
-            if (v9 - 1 == (uint32_t)v3) break;
-            v10 = (uint32_t)v3 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v10 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                v3 = v10;
+            if (v10 == (uint32_t)v3) break;
+            v11 = (uint32_t)v3 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v11 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                v3 = v11;
                 goto continue_b12;
             }
-            v3 = v10;
+            v3 = v11;
         }
         v3 = v9;
     }

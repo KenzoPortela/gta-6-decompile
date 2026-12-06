@@ -12,7 +12,7 @@ extern "C" {
 #define s_143e585d0_37 s_14003bf10_33
 
 
-void sub_143e58470(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4);
+void sub_143e58470(void *a1, uint64_t a2, uint64_t a3, uint64_t a4);
 void sub_143e58540(void);
 uint32_t sub_143e585d0(void);
 

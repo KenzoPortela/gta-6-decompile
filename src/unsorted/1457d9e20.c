@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1457d9e20.h"
 
-void sub_1457d9e20(void)
+int32_t sub_1457d9e20(void)
 {
-    return;
+    return 0x2710;
 }

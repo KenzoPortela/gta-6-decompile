@@ -5,16 +5,15 @@
 #include "unsorted/1407e0ba0.h"
 #include "unsorted/144f94970.h"
 
-void class_1466d1e90::vf11(struct s_1405e5710_1 *a2, struct s_144f94ad0_2 *a3)
+int32_t class_1466d1e90::vf11(struct s_1405e5710_1 *a2, struct s_144f94ad0_2 *a3)
 {
-    sub_145037e80(this, a2, a3); return;
+    return sub_145037e80(this, a2, a3);
 }
 
-void sub_145037e80(struct class_1466d1e90 *a1, struct s_144f949e0_1 *a2, struct s_144f94ad0_2 *a3)
+int32_t sub_145037e80(struct class_1466d1e90 *a1, struct s_144f949e0_1 *a2, struct s_144f94ad0_2 *a3)
 {
     uint8_t local_78[88];
 
     sub_144f949e0(a1, a2, local_78);
-    sub_144f94ad0(a1, a2, a3, local_78);
-    return;
+    return sub_144f94ad0(a1, a2, a3, local_78);
 }

@@ -7,8 +7,7 @@ void sub_145098920(void)
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)&g_1471277d8;
-    *(uint32_u *)&g_1471277d8 = v1 - 1;
+    v1 = atomic_add32((uint64_t)&g_1471277d8, 0xffffffff);
     if (v1 == 1) {
         sub_1451ee620(1); return;
     }

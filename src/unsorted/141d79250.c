@@ -33,7 +33,7 @@ void *sub_141d79250(struct s_141d79250_0 *a1, uint32_t a2, uint64_t a3)
     v5 = *(ptr_u *)((void *)v3 + ((int64_t)v4 << 3) + 32);
     sub_1454f86a0(&local_18, a1->f0x60_32, 0);
     for (; v5 != NULL; v5 = v5->f0x20_64) {
-        if ((uint8_t)VCALL(v5, 81)(v5, local_18, a3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 81))(v5, local_18, a3)   != 0) {
             return (void *)v5;
         }
         if (v5->f0x68_32 == 0) break;

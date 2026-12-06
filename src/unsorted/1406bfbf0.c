@@ -12,7 +12,7 @@
 #include "unsorted/14518c6d0.h"
 #include "unsorted/145218c40.h"
 
-void sub_1406bfbf0(uint64_t a1, struct s_144e25680_0 *a2, struct s_1406bfbf0_2 *a3)
+uint64_t sub_1406bfbf0(uint64_t a1, struct s_144e25680_0 *a2, struct s_1406bfbf0_2 *a3)
 {
     struct s_1406bfbf0_32 *v1, *v10;
     float v2, v8, v9, v13, v15, v17, v18;
@@ -44,10 +44,10 @@ void sub_1406bfbf0(uint64_t a1, struct s_144e25680_0 *a2, struct s_1406bfbf0_2 *
     v10 = (struct s_1406bfbf0_32 *)a3->f0x40_64;
     v11 = v10->f0x3c_8;
     if (v11 == 255) {
-        sub_145218d70(a3, v4); return;
+        return sub_145218d70(a3, v4);
     }
     if (a3->f0x80_8 == 1) {
-        sub_145218d70(a3, v4); return;
+        return sub_145218d70(a3, v4);
     }
     local_60 = 0;
     ((void (*)(FD_ANYARGS))sub_145219530)(a2, v11,   &v12);
@@ -67,14 +67,14 @@ void sub_1406bfbf0(uint64_t a1, struct s_144e25680_0 *a2, struct s_1406bfbf0_2 *
             v19 = insert128(0x3f800000, as_u32(1.0f - v18), 0, 32);
         }
         sub_140b38ca0(a2, v11, v19, *(float_u *)(a3->f0x50_64 + 68) * 0.017453292f, 1);
-        sub_145218d70(a3, v4); return;
+        return sub_145218d70(a3, v4);
     }
 L_b9:
     v20 = (struct s_1406bfbf0_34 *)sub_145218f00(a3->f0x8_64, *(uint8_t *)(a3->f0x40_64 + 60));
     if (v20 != NULL) {
         v20->f0x1ac_8 = 0;
     }
-    sub_145218d70(a3, v4); return;
+    return sub_145218d70(a3, v4);
 }
 
 int8_t sub_1406bfe10(uint8_t a1, uint128_t a2, void *a3)

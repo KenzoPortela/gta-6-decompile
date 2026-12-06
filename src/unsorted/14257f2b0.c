@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14257f2b0.h"
 
-void sub_14257f2b0(uint64_t a1, void *a2, uint32_t a3)
+uint64_t sub_14257f2b0(uint64_t a1, void *a2, uint32_t a3)
 {
-    realloc(a2, a3); return;
+    return realloc(a2, a3);
 }

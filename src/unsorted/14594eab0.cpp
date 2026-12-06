@@ -6,7 +6,7 @@
 
 struct class_1463ff130 *class_1463ff130::ctor_2()
 {
-    this->vt = ((struct class_1463ff130_vtbl *)((void *)&g_1463ff130));
-    *(uint128_t *)(((char *)((void *)this)) + 16) = 0;
+    this->vt = (void *)&g_1463ff130;
+    *(uint128_t *)((void *)this + 16) = 0;
     return this;
 }

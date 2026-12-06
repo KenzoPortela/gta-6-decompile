@@ -40,7 +40,7 @@ void sub_141a0e1e0(struct s_141a0e1e0_0 *a1, uint8_t a2, uint8_t a3)
         sub_1410a4350(v1, 2);
     }
     if (a2 == 0) {
-        if ((uint8_t)VCALL(v1, 17)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1)   != 0) {
             sub_141191450(v1, a1); return;
         }
     }

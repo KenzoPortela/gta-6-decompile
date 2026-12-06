@@ -44,7 +44,11 @@ void sub_144fd51c0(struct s_144fd51c0_0 *a1, uint32_t a2, uint32_t a3, uint8_t a
             return;
         }
         v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
-        if (((v6 >> 17) & 0x3ff) != v3 >> 22 || (v7 = v5->f0x30_32, (v6 & v7) != v7)) {
+        if (((v6 >> 17) & 0x3ff) != v3 >> 22) {
+            return;
+        }
+        v7 = v5->f0x30_32;
+        if ((v6 & v7) != v7) {
             return;
         }
         v2 = (struct s_1401288e0_1 *)((uint32_t)v4 * v5->f0x8_32 + v5->f0x0_64);
@@ -95,16 +99,12 @@ int32_t sub_144fd53c0(void)
     return *(uint32_u *)&g_14a955174;
 }
 
-int32_t sub_144fd53d0(struct s_144fd53d0_0 *a1)
+void sub_144fd53d0(struct s_144fd53d0_0 *a1)
 {
-    uint64_t rax;
-    uint8_t v1;
-
-    v1 = a1->f0x23f_8;
-    if (v1 != 0) {
-        return sub_140128ea0(a1);
+    if (a1->f0x23f_8 != 0) {
+        sub_140128ea0(a1); return;
     }
-    return (rax & 0xffffffffffffff00) | v1;
+    return;
 }
 
 void sub_144fd53e0(struct s_144fd53e0_0 *a1, struct s_144fd53e0_1 *a2, void *a3, uint64_t a4, uint64_t a5)

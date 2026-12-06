@@ -7,39 +7,41 @@
 
 uint64_t sub_140537400(struct s_140537400_0 *a1, uint64_t a2)
 {
-    uint32_t v1;
-    uint64_t v2, v6, v7;
-    uint16_t v3, v8;
-    struct s_140537400_35 *v4;
-    uint8_t v5;
+    uint32_t v1, v2;
+    uint64_t v3, v4, v8, v9;
+    uint16_t v5, v10;
+    struct s_140537400_35 *v6;
+    uint8_t v7;
 
     v1 = (uint32_t)(a2 << 2) & 0xc;
+    v2 = v1 + 2;
     sub_140537520(v1 | 0x12);
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
-    v2 = (uint64_t)(v1 + 2) * 6;
-    v3 = *(uint16_u *)(g_1484dcb4a + v2);
-    v4 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
-    if (v4->f0x1236e_16 != v3) {
-        v4->f0x1236e_16 = v3;
-        v4->f0x12520_64 = ((uint32_t)(v4->f0x123ee_16 != v3) << 20) | (v4->f0x12520_64 & 0xffffffffffefffff);
+    v3 = (uint64_t)v2 * 6;
+    v4 = v3 + (uint64_t)g_1484dcb48;
+    v5 = *(uint16_u *)(g_1484dcb4a + v3);
+    v6 = *(ptr_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4776);
+    if (v6->f0x1236e_16 != v5) {
+        v6->f0x1236e_16 = v5;
+        v6->f0x12520_64 = ((uint32_t)(v6->f0x123ee_16 != v5) << 20) | (v6->f0x12520_64 & 0xffffffffffefffff);
     }
-    v5 = *(uint8_t *)(g_1484dcb4c + v2);
-    if (v4->f0x1236c_8 != v5) {
-        v4->f0x1236c_8 = v5;
-        v6 = v4->f0x12520_64;
-        if (v4->f0x123ec_8 == v5) {
-            v7 = v6 & 0xfffffffffff7ffff;
+    v7 = *(uint8_t *)(g_1484dcb4c + v3);
+    if (v6->f0x1236c_8 != v7) {
+        v6->f0x1236c_8 = v7;
+        v8 = v6->f0x12520_64;
+        if (v6->f0x123ec_8 == v7) {
+            v9 = v8 & 0xfffffffffff7ffff;
         } else {
-            v7 = v6 | 0x80000;
+            v9 = v8 | 0x80000;
         }
-        v4->f0x12520_64 = v7;
+        v6->f0x12520_64 = v9;
     }
-    v8 = *(uint16_u *)(g_1484dcb48 + v2);
-    if (v4->f0x12378_16 != v8) {
-        v4->f0x12378_16 = v8;
-        v4->f0x12522_8 = v4->f0x12522_8 | 0x20;
+    v10 = *(uint16_u *)v4;
+    if (v6->f0x12378_16 != v10) {
+        v6->f0x12378_16 = v10;
+        v6->f0x12522_8 = v6->f0x12522_8 | 0x20;
     }
     return sub_144e585e0(a1->f0x49e0_64);
 }

@@ -92,7 +92,7 @@ struct s_140015390_0;
 struct s_1400668b0_32;
 struct s_1400525e0_35;
 
-void class_146675890__vf3(uint64_t a1, void *a2);
+uint64_t class_146675890__vf3(uint64_t a1, void *a2);
 int8_t sub_144787e70(struct s_1447888e0_0 *a1, uint32_t a2, void *a3);
 void sub_144787e80(struct s_144d9e2f0_0 *a1, struct s_1400746e0_0 *a2, struct s_1447acb10_2 *a3, struct s_144787e80_3 *a4);
 void *sub_144787f30(struct s_144d9e2f0_0 *a1);

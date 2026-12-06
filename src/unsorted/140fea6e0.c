@@ -3,7 +3,7 @@
 #include "unsorted/140fea6e0.h"
 #include "unsorted/140fea710.h"
 
-uint64_t sub_140fea6e0(void *a1, uint32_t a2, ...)
+void *sub_140fea6e0(void *a1, uint32_t a2, ...)
 {
     uint64_t r8;
     uint64_t r9;
@@ -13,5 +13,5 @@ uint64_t sub_140fea6e0(void *a1, uint32_t a2, ...)
     *(uint64_u *)shadow_2 = r8;
     *(uint64_u *)&shadow_2[8] = r9;
     local_8 = (uint64_t)shadow_2;
-    return sub_140fea710(0, a1, a2, shadow_2);
+    return (void *)sub_140fea710(0, a1, a2, shadow_2);
 }

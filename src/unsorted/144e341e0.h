@@ -40,7 +40,7 @@ struct s_140007c20_0;
 struct s_144e342b0_0;
 struct s_140007c20_0;
 
-void sub_144e341e0(void);
+int32_t sub_144e341e0(void);
 void *sub_144e34260(uint32_t a1);
 void sub_144e342b0(struct s_144e342b0_0 *a1);
 int8_t sub_144e34620(struct s_144e34620_0 *a1);

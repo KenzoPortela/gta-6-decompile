@@ -49,7 +49,7 @@ struct s_14002dec0_36;
 extern const uint8_t g_146542a40[];
 extern uint64_t g_146c30300;
 
-void sub_143ced2e0(void);
+struct class_146542a40 *sub_143ced2e0(void);
 void sub_143ced310(uint64_t a1, struct class_146542a40 *a2);
 struct class_14659e650 *class_146542a40__vf6(void);
 

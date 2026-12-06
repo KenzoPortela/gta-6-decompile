@@ -14,8 +14,8 @@ int8_t class_1461a4b20::vf13(struct s_14294dc40_1 *a2, uint64_t a3)
     uint32_t v3, v4, v6, v7;
     struct s_14294dc40_32 *v5;
     uint64_t v8, v9;
-    float v10, v11;
-    uint8_t v12;
+    float v10, v12;
+    uint8_t v11;
     uint32_t local_64;
     uint64_t local_60;
     uint8_t local_58[24];
@@ -42,14 +42,13 @@ int8_t class_1461a4b20::vf13(struct s_14294dc40_1 *a2, uint64_t a3)
     }
     v8 = this->vt->vf5(this);
     this->vt->vf2(this, local_58, v8);
-    v9 = sub_140ec6200(v2, v6, local_64, v4, v7, ((uint64_t)(local_58)), 1, 0);
+    v9 = sub_140ec6200(v2, v6, local_64, v4, v7, local_58, 1, 0);
     v10 = a2->f0xc8a4_f32;
+    v11 = 1;
     if (v10 != -1.0f) {
-        v11 = v10 - (float)(int32_t)(int8_t)v9;
-        v12 = f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v11) ^ u128(0x8000000080000000, 0x8000000080000000))), v11) >= 1.0f;
-    } else {
-        v12 = 1;
+        v12 = v10 - (float)(int32_t)(int8_t)v9;
+        v11 = f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v12) ^ u128(0x8000000080000000, 0x8000000080000000))), v12) >= 1.0f;
     }
-    *(uint8_t *)local_60 = v12;
+    *(uint8_t *)local_60 = v11;
     return v1 > 1;
 }

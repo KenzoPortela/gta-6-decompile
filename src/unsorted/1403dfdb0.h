@@ -13,7 +13,7 @@ struct s_1401ff740_32;
 
 extern uint64_t g_149e482d8;
 
-void sub_1403dfdb0(struct s_140468ae0_0 *a1, struct s_1403dfdb0_1 *a2);
+void *sub_1403dfdb0(struct s_140468ae0_0 *a1, struct s_1403dfdb0_1 *a2);
 
 #ifdef __cplusplus
 }

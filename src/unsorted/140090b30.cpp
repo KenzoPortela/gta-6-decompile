@@ -5,7 +5,7 @@
 #include "unsorted/14001cc30.h"
 #include "unsorted/144f1aa50.h"
 
-void class_1465e7580::vf2(struct s_140007b80_0 *a2)
+uint64_t class_1465e7580::vf2(struct s_140007b80_0 *a2)
 {
     uint64_t v1, v2, v3;
     uint8_t local_38[32];
@@ -16,7 +16,7 @@ void class_1465e7580::vf2(struct s_140007b80_0 *a2)
     v2 = a2->f0x0_64;
     v3 = a2->f0x8_64;
     if (v2 == 0) {
-        ((fn_t)v3)(7, v1); return;
+        return ((fn_t)v3)(7, v1);
     }
-    ((fn_t)v3)(v2, 7, v1); return;
+    return ((fn_t)v3)(v2, 7, v1);
 }

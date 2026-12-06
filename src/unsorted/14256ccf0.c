@@ -4,14 +4,14 @@
 #include "unsorted/14003aff0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_14256ccf0(void)
+struct s_14256ccf0_16 *sub_14256ccf0(void)
 {
-    struct s_14256ccf0_32 *v1;
+    struct s_14256ccf0_16 *v1;
 
-    v1 = (struct s_14256ccf0_32 *)sub_144d9c160(40);
+    v1 = (struct s_14256ccf0_16 *)sub_144d9c160(40, 8);
     if (v1 != NULL) {
         v1->f0x20_32 = 0;
         *(v256_u *)v1 = v256(0, 0, 0, 0);
     }
-    return;
+    return v1;
 }

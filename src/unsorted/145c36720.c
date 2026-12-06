@@ -81,7 +81,7 @@
 #include "unsorted/145cd8db0.h"
 #include "unsorted/145cd8dc0.h"
 
-void sub_145c36720(void)
+int32_t sub_145c36720(void)
 {
     uint64_t v1, v2, v3, v4;
     uint32_t v5, v6;
@@ -412,5 +412,5 @@ void sub_145c36720(void)
     *(uint64_u *)&g_147bc1488 = 0xffffffff00000000;
     *(uint32_u *)&g_147bc1498 = 0;
     *(uint32_u *)&g_147bc14a4 = 1000;
-    return;
+    return 127;
 }

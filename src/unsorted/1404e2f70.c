@@ -18,7 +18,7 @@ int8_t sub_1404e2f70(void *a1, uint64_t a2)
     sub_1404e3000(local_50);
     sub_1404e33d0(local_50, 0, 0);
     v1 = *(uint32_u *)&local_50[24];
-    if ((uint8_t)VCALL(a1, 6)(a1, local_50, a2)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1, local_50, a2)   != 0) {
         v2 = sub_140005970((__clobbered_rcx & 0xffffffffffffff00) | *(uint8_t *)&local_50[40]);
         if ((uint8_t)v2 == 0) {
             return *(uint32_u *)&local_50[24] > v1;

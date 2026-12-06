@@ -6,9 +6,6 @@ extern "C" {
 #include "unsorted/140216050.h"
 #define s_143c709f0_33 s_1400016d0_33
 #define s_143c710b0_32 s_1400016d0_33
-#define s_143c70960_0 s_1401774e0_36
-#define s_143c709f0_0 s_1401774e0_36
-#define s_143c710b0_0 s_1401774e0_36
 #define s_143c708f0_32 s_140001440_32
 #define s_143c70930_32 s_140080cb0_32
 #define s_143c70960_32 s_140002320_36
@@ -24,6 +21,9 @@ int32_t vf27(uint32_t a2, uint32_t a3); int32_t vf28(); struct class_1466ae430 *
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466ae430) == 2936, "");
+#define s_143c70960_0 class_1463ca1c0
+#define s_143c709f0_0 class_1463ca1c0
+#define s_143c710b0_0 class_1463ca1c0
 #define s_143c709f0_32 class_146628a10
 #define s_143c709f0_34 class_146628a10
 #define s_143c709f0_35 class_146628a10

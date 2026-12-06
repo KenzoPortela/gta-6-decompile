@@ -35,7 +35,7 @@ void sub_141ad0d60(struct s_141ad0d60_0 *a1, uint32_t a2, struct s_141ad0d60_2 *
         } while (v3 != 0);
     }
     a1->f0x8_64 = (uint64_t)v4;
-    a1->f0x0_64 = sub_144d9c160((uint64_t)v2 << 6);
+    a1->f0x0_64 = sub_144d9c160((uint64_t)v2 << 6, 64);
     a1->f0x30_64 = 0;
     a1->f0x28_64 = a1->f0x30_64;
     if (a1->f0x14_32 == 0) {

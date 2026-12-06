@@ -40,7 +40,7 @@ void sub_14376cd60(void *a1, uint64_t a2);
 void sub_14376cda0(uint32_t a1, void *a2, uint64_t a3);
 void sub_14376cfb0(uint32_t a1);
 void sub_14376e560(uint32_t a1);
-void sub_14376e570(void);
+uint64_t sub_14376e570(void);
 void *sub_14376e620(uint64_t a1, void *a2, struct s_14376e620_2 *a3);
 
 #ifdef __cplusplus

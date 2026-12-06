@@ -6,15 +6,18 @@
 #include "unsorted/1403e36d0.h"
 #include "unsorted/1454357e0.h"
 
-void sub_145253eb0(struct s_145253eb0_0 *a1)
+uint64_t sub_145253eb0(struct s_145253eb0_0 *a1)
 {
-    if (((uint32_t)28 >> (a1->f0x30_32 & 0x1f)) & 1) {
-        sub_145253ed0(a1); return;
+    uint32_t v1;
+
+    v1 = a1->f0x30_32;
+    if (((uint32_t)28 >> (v1 & 0x1f)) & 1) {
+        return sub_145253ed0(a1, 28);
     }
-    return;
+    return v1;
 }
 
-void sub_145253ed0(struct s_145253ed0_0 *a1)
+uint64_t sub_145253ed0(struct s_145253ed0_0 *a1)
 {
     uint64_t v1;
     uint8_t local_14[12];
@@ -26,5 +29,5 @@ void sub_145253ed0(struct s_145253ed0_0 *a1)
         sub_1454357e0(v1, 1, local_14);
     }
     sub_1403e36d0(a1->f0x9c_32);
-    sub_1403e3660(a1, 132); return;
+    return sub_1403e3660(a1, 132);
 }

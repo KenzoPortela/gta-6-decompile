@@ -30,9 +30,9 @@ uint64_t sub_143394850(struct s_143394850_0 *a1, uint32_t a2)
     struct s_143394850_35 *v5;
     void *v6;
     uint64_t v7;
-    uint128_t v8, v10, v11, v12, v13, v14, v16, v18, v19, v21, v23, v24;
+    uint128_t v8, v10, v11, v12, v13, v14, v16, v18, v19, v21, v23, v24, v27;
     float v9, v15, v25, v26;
-    v256_t v17, v27;
+    v256_t v17, v28;
     struct s_143394850_36 *v20;
     uint128_t local_1b8;
     uint8_t local_1a8[64];
@@ -59,7 +59,7 @@ uint64_t sub_143394850(struct s_143394850_0 *a1, uint32_t a2)
     v6 = (void *)a1 + 112;
     local_158 = *(uint128_t *)v6;
     sub_144dc3790(&local_158, local_118);
-    v7 = ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_118, 0,   &v8);
+    v7 = sub_144e75ec0(local_118, 0,   &v8);
     v9 = v4->f0xc_f32;
     if (as_f32((uint32_t)v8) > v9 * v9 || (v2->f0x224_8 & 4) == 0 || v2->f0x3b4_32 != 2) {
         return v7;
@@ -98,11 +98,12 @@ uint64_t sub_143394850(struct s_143394850_0 *a1, uint32_t a2)
         v24 = v_fadd32x4(v_shuffle32x4(v23, v23, 0, 2, 4, 6), v_shuffle32x4(v23, v23, 1, 3, 5, 7));
         v25 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7)));
         v26 = as_f32(rsqrtss(as_u32(v25)));
-        v27 = *(v256_u *)&local_1a8[32];
+        v27 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v25), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v26 * v26 * v25, -0.5f, 0.5f), v26, v26) * v25), 0, 32);
+        v28 = *(v256_u *)&local_1a8[32];
         *(v256_u *)&local_108[16] = *(v256_u *)local_1a8;
-        *(v256_u *)&local_108[48] = v27;
+        *(v256_u *)&local_108[48] = v28;
         *(uint32_u *)&local_108[80] = (uint32_t)sub_144e8f130(v16, v4->f0x10_32, v4->f0x14_32);
-        *(uint32_u *)&local_108[84] = (uint32_t)sub_144e8f130(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v25), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v26 * v26 * v25, -0.5f, 0.5f), v26, v26) * v25), 0, 32), v4->f0x18_32, v4->f0x1c_32);
+        *(uint32_u *)&local_108[84] = (uint32_t)sub_144e8f130(v27, v4->f0x18_32, v4->f0x1c_32);
         v5 = (struct s_143394850_35 *)sub_143394b70(local_108);
     }
     return (uint64_t)v5;

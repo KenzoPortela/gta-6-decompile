@@ -7,20 +7,20 @@
 #include "unsorted/141621a70.h"
 #include "unsorted/1433ebb00.h"
 
-void sub_145a11fc0(void *a1)
+int8_t sub_145a11fc0(void *a1)
 {
-    sub_145a11fd0(a1); return;
+    return sub_145a11fd0(a1);
 }
 
-void sub_145a11fd0(void *a1)
+int8_t sub_145a11fd0(void *a1)
 {
     if (*(uint32_u *)&g_14875e654 != 0) {
         sub_1433ebb00();
     }
-    sub_145a12000(a1); return;
+    return sub_145a12000(a1);
 }
 
-void sub_145a12000(void *a1)
+int8_t sub_145a12000(void *a1)
 {
     uint8_t local_a8[9];
     uint8_t local_90[127];
@@ -31,8 +31,7 @@ void sub_145a12000(void *a1)
     *(uint64_u *)&local_90[8] = 0;
     *(uint32_u *)&local_90[120] = 0;
     *(uint32_u *)&local_90[123] = 0;
-    sub_141621a70(local_a8, a1, "zmt", local_90);
-    return;
+    return sub_141621a70(local_a8, a1, "zmt", local_90);
 }
 
 void sub_145a12060(struct s_145a12060_0 *a1)

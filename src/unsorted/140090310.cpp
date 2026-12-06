@@ -52,7 +52,7 @@ void class_14651faf0::vf2(void *a2)
         v5 = local_8c;
         if (v5 == 0) goto continue_b10;
         v6 = sub_142d75220(v5);
-        sub_14123a7a0(v3, (uint32_t)v6, 0.0, 0);
+        ((uint64_t (*)(FD_ANYARGS))sub_14123a7a0)(v3, (uint32_t)v6, 0.0, 0);
         if ((uint32_t)v6 == 0) {
             local_88 = *(uint128_t *)(((char *)((void *)v2)) + 112);
             sub_144dc3790(&local_88, local_48);

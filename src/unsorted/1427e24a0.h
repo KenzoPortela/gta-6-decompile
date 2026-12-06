@@ -6,8 +6,8 @@ extern "C" {
 
 extern uint32_t g_146918630;
 
-void class_1462f4810__vf1(uint64_t a1, void *a2);
-void class_1462f4810__vf2(uint64_t a1, void *a2);
+int8_t class_1462f4810__vf1(uint64_t a1, void *a2);
+void *class_1462f4810__vf2(uint64_t a1, void *a2);
 void sub_1427e2500(void *a1);
 
 #ifdef __cplusplus

@@ -6,7 +6,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/1459f1c50.h"
 
-uint128_t sub_1459f8940(void)
+void sub_1459f8940(void)
 {
     uint64_t v1, v2;
 
@@ -119,5 +119,5 @@ uint128_t sub_1459f8940(void)
         memset(&g_1474e10f8, 0, 416);
     }
     *(uint128_u *)&g_1474e1298 = 0;
-    return 0;
+    return;
 }

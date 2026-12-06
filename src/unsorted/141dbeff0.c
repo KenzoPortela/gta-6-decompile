@@ -12,6 +12,7 @@ int32_t sub_141dbeff0(struct s_141dbeff0_0 *a1, struct class_146706290 *a2)
     uint32_t v2;
 
     v1 = (struct class_146706290 *)a1->f0xf8_64;
+    v2 = (rsi & 0xffffffffffffff00) | (uint8_t)(v1 != NULL);
     if (v1 != NULL) {
         if (v1->f0xa0_64 != a2->f0xa0_64) {
             v2 = 0;
@@ -25,7 +26,6 @@ int32_t sub_141dbeff0(struct s_141dbeff0_0 *a1, struct class_146706290 *a2)
         }
     }
     a1->f0xf8_64 = (uint64_t)a2;
-    v2 = (rsi & 0xffffffffffffff00) | (uint8_t)(v1 != NULL);
     sub_142a966d0(a1);
     return v2;
 }

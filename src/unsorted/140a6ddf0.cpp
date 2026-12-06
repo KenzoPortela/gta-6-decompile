@@ -11,11 +11,12 @@
 #include "unsorted/144f857b0.h"
 #include "unsorted/144f97130.h"
 
-void class_1466cb1e0__vf0_off256(struct s_140a6ddf0_0 *a1, struct s_140a6ddf0_1 *a2)
+uint64_t class_1466cb1e0__vf0_off256(struct s_140a6ddf0_0 *a1, struct s_140a6ddf0_1 *a2)
 {
     void *v1, *v2;
+    uint64_t v3;
 
-    if (__builtin_expect(!!((a1->f0x400_8 & 0x20) != 0), 0)) {
+    if ((a1->f0x400_8 & 0x20) != 0) {
         v1 = (void *)&g_1466cb1d0;
     } else {
         v1 = (a1->f0x405_8 & 1) == 0 ? (void *)&g_146725690 : (void *)&g_1466cb1d4;
@@ -24,18 +25,21 @@ void class_1466cb1e0__vf0_off256(struct s_140a6ddf0_0 *a1, struct s_140a6ddf0_1 
     a2->f0xc_8 = 1;
     a2->f0x0_32 = a1->f0x994_32;
     v2 = (void *)a2->f0x28_64;
-    if (__builtin_expect(!!(v2 != NULL), 0)) {
+    if (v2 != NULL) {
         VCALL(v2, 0)(v2, 1);
         a2->f0x28_64 = 0;
     }
-    if (__builtin_expect(!!((uint8_t)sub_140a6de90() == 0), 1)) {
-        if (__builtin_expect(!!((uint8_t)sub_144f862f0() == 0), 1)) {
-            a2->f0x28_64 = sub_140a6ded0(((struct s_140214180_0 *)(((char *)((void *)a1)) - 256)));
-            return;
+    v3 = sub_140a6de90();
+    if ((uint8_t)v3 == 0) {
+        v3 = sub_144f862f0();
+        if ((uint8_t)v3 == 0) {
+            v3 = sub_140a6ded0((void *)a1 - 256);
+            a2->f0x28_64 = v3;
+            return v3;
         }
     }
     a2->f0x0_32 = 0;
-    return;
+    return v3;
 }
 
 int32_t sub_140a6de90(void)
@@ -68,7 +72,7 @@ uint64_t sub_140a6ded0(struct s_140a6ded0_0 *a1)
             ((struct class_14647d5e0 *)(v1))->ctor();
         }
         v2 = a1->f0xafc_32;
-        if (__builtin_expect(!!(v2 != 0), 0)) {
+        if (v2 != 0) {
             v3 = v2;
             v1->f0xc_32 = v3;
         } else if ((a1->f0x50a_8 & 1) != 0) {
@@ -76,7 +80,7 @@ uint64_t sub_140a6ded0(struct s_140a6ded0_0 *a1)
             v1->f0xc_32 = v4;
         } else {
             v1->f0xc_32 = 0xbee46552;
-            sub_141114d80(((struct class_1466cc990 *)(a1->f0x588_64)), &local_1c);
+            sub_141114d80(a1->f0x588_64, &local_1c);
             v1->f0x10_32 = local_1c;
         }
         sub_144a371e0(a1, &local_20);

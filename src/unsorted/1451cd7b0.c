@@ -8,25 +8,25 @@
 #include "unsorted/1451cd980.h"
 #include "unsorted/1456e7ce0.h"
 
-uint64_t sub_1451cd7b0(struct s_1451cd7b0_0 *a1, uint8_t a2)
+void sub_1451cd7b0(struct s_1451cd7b0_0 *a1, uint8_t a2)
 {
     uint64_t v1, v2, v3, v4;
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 16);
     if (a2 != 0) {
-        if ((uint32_t)((fn_t)v1)(a1)   == 0) {
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(a1)   == 0) {
             v2 = *(uint64_u *)(a1->f0x0_64 + 64);
             if (v2 == (uint64_t)class_1465be110__vf8) {
-                return class_1465be110__vf8((struct class_1465be110 *)a1);
+                class_1465be110__vf8((struct class_1465be110 *)a1); return;
             }
-            return ((fn_t)v2)(a1);
+            ((fn_t)v2)(a1); return;
         }
-        if ((uint8_t)VCALL(a1, 10)(a1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 10))(a1)   == 0) {
             v2 = *(uint64_u *)(a1->f0x0_64 + 64);
             if (v2 == (uint64_t)class_1465be110__vf8) {
-                return class_1465be110__vf8((struct class_1465be110 *)a1);
+                class_1465be110__vf8((struct class_1465be110 *)a1); return;
             }
-            return ((fn_t)v2)(a1);
+            ((fn_t)v2)(a1); return;
         }
         v3 = 40;
     } else {
@@ -38,18 +38,18 @@ uint64_t sub_1451cd7b0(struct s_1451cd7b0_0 *a1, uint8_t a2)
         if ((uint32_t)v4 != 0) {
             v2 = *(uint64_u *)(a1->f0x0_64 + 64);
             if (v2 == (uint64_t)class_1465be110__vf8) {
-                return class_1465be110__vf8((struct class_1465be110 *)a1);
+                class_1465be110__vf8((struct class_1465be110 *)a1); return;
             }
-            return ((fn_t)v2)(a1);
+            ((fn_t)v2)(a1); return;
         }
         v3 = 72;
     }
     ((fn_t)*(uint64_u *)(a1->f0x0_64 + v3))(a1, v3);
     v2 = *(uint64_u *)(a1->f0x0_64 + 64);
     if (v2 == (uint64_t)class_1465be110__vf8) {
-        return class_1465be110__vf8((struct class_1465be110 *)a1);
+        class_1465be110__vf8((struct class_1465be110 *)a1); return;
     }
-    return ((fn_t)v2)(a1);
+    ((fn_t)v2)(a1); return;
 }
 
 uint64_t class_1465be110__vf8(struct class_1465be110 *self)

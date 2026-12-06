@@ -14,8 +14,9 @@ int8_t sub_141d83870(struct s_141d83870_0 *a1, struct s_140dcee40_0 *a2, struct 
 {
     void *v1;
     uint32_t v2, v4;
-    uint64_t v3, v6;
+    uint64_t v3, v7;
     struct s_141d83870_32 *v5;
+    uint8_t v6;
 
     v1 = (void *)a5;
     *(uint8_t *)v1 = 1;
@@ -34,17 +35,18 @@ int8_t sub_141d83870(struct s_141d83870_0 *a1, struct s_140dcee40_0 *a2, struct 
             if (v5 == NULL) {
                 return 0;
             }
+            v6 = 1;
             if ((v5->f0x6_8 & 0x20) == 0) {
                 return 0;
             }
-            return 1;
+            return v6;
         }
     }
     if ((a3->f0x3a_8 & 0x18) != 0) {
         *(uint8_t *)v1 = 0;
-    } else if ((uint8_t)VCALL(a3, 1)(a3, 0x77b14c55)   != 0 && (a3->f0x278_8 & 8) == 0) {
-        v6 = sub_140d8aa30(a1, 0);
-        return (uint8_t)v6 ^ 1;
+    } else if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 1))(a3, 0x77b14c55)   != 0 && (a3->f0x278_8 & 8) == 0) {
+        v7 = sub_140d8aa30(a1, 0);
+        return (uint8_t)v7 ^ 1;
     }
     return 0;
 }

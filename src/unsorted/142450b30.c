@@ -65,15 +65,12 @@ void *sub_142450c00(uint32_t a1)
     return NULL;
 }
 
-uint128_t sub_142450c50(struct s_142450c50_0 *a1, void *a2, void *a3)
+void sub_142450c50(struct s_142450c50_0 *a1, void *a2, void *a3)
 {
-    uint128_t v1;
-
     *(uint128_t *)((void *)a1 + 192) = *(uint128_t *)a3;
-    v1 = *(uint128_t *)a2;
-    *(uint128_t *)((void *)a1 + 176) = v1;
+    *(uint128_t *)((void *)a1 + 176) = *(uint128_t *)a2;
     a1->f0xfc_8 = 1;
-    return v1;
+    return;
 }
 
 void sub_142450c80(struct class_14633e6b0 *a1, uint32_t a2)
@@ -152,12 +149,12 @@ void sub_142450df0(struct class_14633e6b0 *a1, uint128_t a2)
     return;
 }
 
-float sub_142450e60(struct s_142450e60_0 *a1, float a2)
+void sub_142450e60(struct s_142450e60_0 *a1, float a2)
 {
     if (2.0f > a2) {
         a1->f0xf9_8 = 1;
     }
-    return 2.0f;
+    return;
 }
 
 void sub_142450e80(struct class_14633e6b0 *a1)

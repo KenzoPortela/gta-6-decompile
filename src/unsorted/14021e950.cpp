@@ -19,7 +19,7 @@ struct class_146677730 *class_146677730::vf0(uint32_t a2)
 
 void sub_14021e980(struct class_14668b560 *a1)
 {
-    sub_144ea30b0(248, ((struct class_146675620 *)(a1))); return;
+    sub_144ea30b0(248, ((struct class_1466768c0 *)(a1))); return;
 }
 
 void class_146677730::ctor()

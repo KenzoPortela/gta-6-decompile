@@ -10,7 +10,7 @@ float sub_142553e00(struct s_142553e00_0 *a1)
     uint128_t v1, v3;
     uint32_t v2;
 
-    ((void (*)(FD_ANYARGS))sub_142535450)(a1, 0, 0,   &v1);
+    sub_142535450(a1, 0, 0,   &v1);
     if (!(as_f32((uint32_t)v1) >= 0.0f)) {
         v2 = 0;
     } else {

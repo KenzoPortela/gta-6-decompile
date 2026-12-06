@@ -8,26 +8,25 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144edb0d0.h"
 
-void class_146477ff0__vf1_off1(struct s_14360d340_0 *a1, struct s_14004dc20_0 *a2)
+uint64_t class_146477ff0__vf1_off1(struct s_14360d340_0 *a1, struct s_14004dc20_0 *a2)
 {
     struct s_14360d340_32 *v1;
-    struct s_14360d340_33 *v2;
-    struct s_14360d340_34 *v3;
-    void *v4;
+    struct s_14360d340_34 *v2;
+    void *v3;
 
     v1 = (struct s_14360d340_32 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    v2 = (struct s_14360d340_33 *)sub_144edb7b0(v1->f0x9c_32);
-    if (v2 != NULL) {
-        v3 = (struct s_14360d340_34 *)v2->f0x1888_64;
-        if (v3 != NULL) {
-            v4 = (void *)v3->f0x2ab0_64;
-            if (v4 != NULL) {
-                VCALL(v4, 11)(v4, v3, a1->f0x10_32, 0); return;
+    v1 = (struct s_14360d340_32 *)sub_144edb7b0(v1->f0x9c_32);
+    if (v1 != NULL) {
+        v2 = *(ptr_u *)((void *)v1 + 6280);
+        if (v2 != NULL) {
+            v3 = (void *)v2->f0x2ab0_64;
+            if (v3 != NULL) {
+                return VCALL(v3, 11)(v3, v2, a1->f0x10_32, 0);
             }
         }
     }
-    return;
+    return (uint64_t)v1;
 }

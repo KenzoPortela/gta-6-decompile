@@ -84,10 +84,9 @@ void sub_14458aa30(struct s_14458aa30_0 *a1, float a2)
             v20->f0x2_16 = (int32_t)v23 > -1 ? v23 : -v23;
             v24 = v20->f0x4_16;
             v25 = (float)(int32_t)(v24 & 0xfff);
+            v26 = 0.0625f * v25;
             if (((uint8_t)v22 & 0x10) == 0) {
                 v26 = v25;
-            } else {
-                v26 = 0.0625f * v25;
             }
             v27 = v26 * a2;
             v28 = ((v23 >> 25) & 0xffffffc0) | ((uint32_t)v22 & 0xffffffbf);

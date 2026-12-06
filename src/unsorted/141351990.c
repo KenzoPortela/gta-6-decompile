@@ -27,10 +27,10 @@ int8_t sub_141351990(uint32_t a1, uint8_t a2, uint8_t a3, uint8_t a4, uint8_t a5
         v4 = *(uint8_t *)(v3 + 48);
         if (v4 != 2) {
             v5 = v4 == 3;
+            v3 = (v3 & 0xffffffffffffff00) | v5;
             if ((v1 & v5) != 0) {
                 return 0;
             }
-            v3 = (v3 & 0xffffffffffffff00) | v5;
         } else if (a4 != 0 && *(uint8_t *)(v3 + 250) == 4) {
             return 0;
         }

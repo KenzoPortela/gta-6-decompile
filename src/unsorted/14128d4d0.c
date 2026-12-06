@@ -12,7 +12,7 @@
 uint64_t sub_14128d4d0(struct s_1413d84d0_0 *a1, struct s_14128d4d0_1 *a2)
 {
     struct s_14128d4d0_32 *v1, *v3;
-    uint64_t v2, v7, v8;
+    uint64_t v2, v7, v8, v9;
     bool v4;
     uint32_t v5;
     void *v6;
@@ -37,14 +37,15 @@ uint64_t sub_14128d4d0(struct s_1413d84d0_0 *a1, struct s_14128d4d0_1 *a2)
     v5 = a2->f0x4_32;
     if (v5 != 0) {
         v6 = (void *)a2->f0x8_64;
-        v7 = 0;
+        v7 = (uint64_t)v5 << 5;
+        v8 = 0;
         do {
-            v8 = *(uint64_u *)(v6 + v7 + 16);
-            if (v8 != 0) {
-                v2 = VCALL(v1, 9)(v1, v8);
+            v9 = *(uint64_u *)(v6 + v8 + 16);
+            if (v9 != 0) {
+                v2 = VCALL(v1, 9)(v1, v9);
             }
-            v7 = v7 + 32;
-        } while ((uint64_t)v5 << 5 != v7);
+            v8 = v8 + 32;
+        } while (v7 != v8);
     }
     if (v4) {
         v1 = (struct s_14128d4d0_32 *)v2;

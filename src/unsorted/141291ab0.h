@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_141292b50_0 s_1402bb1b0_0
 #define s_141292c50_0 s_1402bb1b0_0
-#define s_141292b10_32 s_1407f3730_32
+#define s_141292b10_32 s_1407f3730_16
 #define s_1412929d0_0 s_141291ab0_0
 #define s_141291ab0_1 s_14000cce0_39
 #define s_141291ab0_32 s_140001550_33
@@ -150,13 +150,13 @@ struct s_141292940_0 {
     uint64_t f0xb8_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141292940_0) == 192, "");
-struct s_141292970_32 {
+struct s_141292970_16 {
     uint8_t _pad_0x0[8];
     uint64_t f0x8_64;
     uint64_t f0x10_64;
     union { uint32_t f0x18_32; float f0x18_f32; };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_141292970_32) == 28, "");
+_Static_assert(sizeof(struct s_141292970_16) == 28, "");
 struct s_141292b30_32 {
     uint8_t _pad_0x0[433];
     uint8_t f0x1b1_8;
@@ -170,6 +170,7 @@ struct class_146683be0;
 struct s_141291ab0_0;
 struct s_14000cce0_39;
 struct s_141292940_0;
+struct s_141292970_16;
 struct s_141291ab0_0;
 struct s_1402bb1b0_0;
 struct s_1402bb1b0_0;

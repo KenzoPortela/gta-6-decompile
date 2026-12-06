@@ -229,7 +229,7 @@ void sub_142395490(struct s_142395490_0 *a1)
     *(uint32_u *)&local_c0[136] = v3->f0x6f0_32;
     v20 = a1->f0x0_32;
     if (v20 == 2) {
-        v21 = sub_14375d6b0();
+        v21 = sub_14375d6b0(232);
         v22 = a1->f0x2c_32;
         if (v22 <= 3) {
             switch ((uint64_t)v22) {

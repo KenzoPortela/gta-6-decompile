@@ -14,11 +14,11 @@ int32_t sub_145614a40(struct s_145614a40_0 *a1, struct s_145614a40_1 *a2)
 
     local_28 = (uint64_t)a2;
     sub_1455dd264((void *)a1 + 16);
-    v1 = (void *)sub_1456136d0(16, 0);
+    v1 = (void *)sub_1456136d0();
     if (v1 != NULL) {
         *(uint128_u *)v1 = 0;
     }
-    v2 = sub_1455deaf4(16, v1, 0);
+    v2 = sub_1455deaf4(16);
     if ((int32_t)v2 >= 0) {
         v3 = 0xffffffffffffffff;
         do {
@@ -31,7 +31,7 @@ int32_t sub_145614a40(struct s_145614a40_0 *a1, struct s_145614a40_1 *a2)
         v4 = a2->f0x18_64;
     } else {
         if (a1->f0x50_64 >= 16) {
-            sub_145613720();
+            sub_145613720(a1->f0x38_64, 0);
         }
         a1->f0x48_64 = 0;
         a1->f0x50_64 = 15;
@@ -44,7 +44,7 @@ int32_t sub_145614a40(struct s_145614a40_0 *a1, struct s_145614a40_1 *a2)
         v4 = 15;
     }
     if (v4 >= 16) {
-        sub_145613720();
+        sub_145613720(a2->f0x0_64, 0);
     }
     a2->f0x10_64 = 0;
     a2->f0x18_64 = 15;

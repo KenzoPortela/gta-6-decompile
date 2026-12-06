@@ -9,7 +9,7 @@
 #include "unsorted/1411b29b0.h"
 #include "unsorted/144dc06e0.h"
 
-void class_1463c4720::vf31()
+void *class_1463c4720::vf31()
 {
     struct s_141ff5440_32 *v1;
     void *v2;
@@ -19,8 +19,8 @@ void class_1463c4720::vf31()
     ((struct class_1463c2af0 *)((struct class_1463c2af0 *)this))->vf31();
     v1 = (struct s_141ff5440_32 *)this->f0x10_64;
     v2 = (void *)sub_1411b34c0(v1->f0x9c_32);
-    local_38 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+    local_38 = *(uint128_t *)((void *)v1 + 112);
     sub_144dc3790(&local_38, local_28);
     sub_1408d0610(v2, local_28);
-    return;
+    return v2;
 }

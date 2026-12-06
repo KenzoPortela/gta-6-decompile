@@ -14,16 +14,16 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145912c60.h"
 
-void sub_14344d930(struct s_14344d930_0 *a1)
+uint64_t sub_14344d930(struct s_14344d930_0 *a1)
 {
-    uint64_t v1, v2, v4, v8, v11, v13, v15;
+    uint64_t v1, v2, v4, v8, v11, v13, v15, v18;
     struct s_14344d930_33 *v3;
-    uint16_t v5, v18;
+    uint16_t v5, v19;
     uint8_t v6, v12;
-    uint32_t v7, v20, v21;
+    uint32_t v7, v21, v22;
     void *v9, *v10, *v14;
     struct s_14344d930_35 *v16;
-    struct s_14344d930_37 *v17, *v19;
+    struct s_14344d930_37 *v17, *v20;
     uint8_t local_118[60];
     uint64_t local_d0;
     uint8_t local_c8[160];
@@ -77,24 +77,25 @@ void sub_14344d930(struct s_14344d930_0 *a1)
         } else {
             v17 = *(ptr_u *)(v16->f0x8_64 + 32);
             if (v17 != NULL) {
+                v18 = v4 >> 32;
                 if ((((uint16_t)(v4 >> 32) == 0xfffe) | (v17->f0x10_8 != 6)) == 0) {
-                    v18 = (uint16_t)sub_1403dc2f0(v16, v4 >> 32);
-                    if (v18 == 0xffff) {
+                    v19 = (uint16_t)sub_1403dc2f0(v16, v18);
+                    if (v19 == 0xffff) {
                         v15 = 0;
-                    } else if (v18 >= v17->f0x9a_16) {
+                    } else if (v19 >= v17->f0x9a_16) {
                         v15 = 0;
                     } else {
-                        v19 = *(ptr_u *)(v17->f0x70_64 + ((uint64_t)v18 << 3));
-                        if (v19 == NULL) {
+                        v20 = *(ptr_u *)(v17->f0x70_64 + ((uint64_t)v19 << 3));
+                        if (v20 == NULL) {
                             v15 = 0;
                         } else {
-                            v20 = v4 >> 48;
-                            v15 = VCALL(v19, 9)(v19, v20 != 0xffff ? v20 : 0);
+                            v21 = v4 >> 48;
+                            v15 = VCALL(v20, 9)(v20, v21 != 0xffff ? v21 : 0);
                         }
                     }
                 } else {
-                    v21 = v4 >> 48;
-                    v15 = VCALL(v17, 9)(v17, v21 != 0xffff ? v21 : 0);
+                    v22 = v4 >> 48;
+                    v15 = VCALL(v17, 9)(v17, v22 != 0xffff ? v22 : 0);
                 }
             } else {
                 v15 = 0;
@@ -129,6 +130,5 @@ void sub_14344d930(struct s_14344d930_0 *a1)
     *(uint128_u *)&local_c8[96] = 0;
     sub_145912c60(a1, local_118, local_c8, 0);
     sub_142b82b10(a1, v4, 0x4c9ef866, 0xc004);
-    sub_141c2b9a0(a1, 0);
-    return;
+    return sub_141c2b9a0(a1, 0);
 }

@@ -6,21 +6,23 @@
 
 void sub_1416d7e00(struct class_1466314a8 *a1, uint32_t a2, uint8_t a3)
 {
-    void *v1, *v3, *v11, *v12;
+    struct class_14663bde0 *v1;
     uint64_t v2, v4, v5, v8, v9, v10;
+    void *v3, *v11;
     uint32_t v6;
     uint16_t v7;
+    struct class_14663bde0 *v12;
 
     if (a1->f0x1c_16 == (uint16_t)a2) {
         return;
     }
     v1 = *(ptr_u *)&g_14abcc310;
     v2 = (uint32_t)(uint16_t)a2 << 3;
-    v3 = *(ptr_u *)v1;
+    v3 = (void *)(uint64_t)v1->vt;
     if (a3 != 0) {
-        v4 = VTCALL(v3, 10)(v1, v2, 0);
+        v4 = ((struct class_14663bde0_vtbl *)v3)->vf10__purecall(v1, v2, 0);
     } else {
-        v4 = VTCALL(v3, 14)(v1, a1, v2, 0);
+        v4 = ((struct class_14663bde0_vtbl *)v3)->vf14__purecall(v1, a1, v2, 0);
     }
     if (v4 == 0) {
         return;
@@ -42,7 +44,7 @@ void sub_1416d7e00(struct class_1466314a8 *a1, uint32_t a2, uint8_t a3)
             v5 = a1->f0x20_64;
         }
         v12 = *(ptr_u *)&g_14abcc310;
-        VCALL(v12, 12)(v12, v5);
+        v12->vt->vf12__purecall(v12, v5);
     }
     a1->f0x20_64 = v4;
     a1->f0x1c_16 = a2;

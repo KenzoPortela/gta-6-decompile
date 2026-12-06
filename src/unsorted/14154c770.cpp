@@ -15,7 +15,7 @@ int8_t class_146613d90::vf4(struct s_14004dc20_0 *a2)
 
     v1 = (struct s_14154c7c0_0 *)sub_144e6ea00(a2, this->f0x10_32);
     if (v1 != NULL) {
-        v2 = ((uint64_t)(sub_14154c7c0(v1)));
+        v2 = sub_14154c7c0(v1);
         if (v2 != 0) {
             v3 = this->f0x14_32;
             v4 = *(uint32_u *)(v2 + ((uint64_t)(v3 >> 5) << 2));

@@ -7,7 +7,7 @@ extern "C" {
 
 
 struct class_1466dfd60;
-struct class_1466dfd90;
+struct s_140463520_32;
 
 
 #ifdef __cplusplus

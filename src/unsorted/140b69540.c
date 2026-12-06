@@ -17,7 +17,7 @@ uint128_t sub_140b69540(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, 
         return insert128(xmm4, as_u32((float)*(int32_u *)&g_1499aa7c8), 0, 32);
     }
     if ((v_sgt32x4(v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(a1, a2, 0, 4, 2, 3), a3, 0, 1, 4, 3), a4, 0, 1, 2, 4) & u128(0x7fffffff7fffffff, 0x7fffffff7fffffff), u128(0x7f7fffff7f7fffff, 0x7f7fffff7f7fffff)) & u128(0x8000000080000000, 0x8000000080000000)) == 0) {
-        return ((uint64_t (*)(FD_ANYARGS))sub_140b69590)(a1, a2, a3, a4, a5, a6);
+        return sub_140b69590(a1, a2, a3, a4, a5, a6);
     }
     return 0;
 }
@@ -33,6 +33,7 @@ void sub_140b69590(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint6
     float v36;
     struct s_140b69590_32 *v42;
     struct s_1426741a0_0 *v43;
+    bool v46;
     uint32_t local_c8;
     uint32_t local_c4;
     uint32_t local_c0;
@@ -70,7 +71,7 @@ void sub_140b69590(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint6
     v30 = v29 != 0 ? (uint32_t)(v22 >> 32) : v24;
     v31 = v29 == 0 ? (uint32_t)(v22 >> 32) : v24;
     local_c4 = v30;
-    if (__builtin_expect(!!(v31 <= v30 && v28 <= v27), 1)) {
+    if (v31 <= v30 && v28 <= v27) {
         local_c8 = v28;
         v32 = v28;
         v33 = v2 >> 32;
@@ -100,7 +101,7 @@ void sub_140b69590(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint6
                                 if (v43 == NULL) {
                                     v39 = 0x800000;
                                 } else {
-                                    ((void (*)(FD_ANYARGS))sub_1426741a0)(v43, a1, a2, a3, (uint32_t)a4, &local_bc, &local_c0,   &v39);
+                                    sub_1426741a0(v43, a1, a2, a3, (uint32_t)a4, &local_bc, &local_c0,   &v39);
                                 }
                             }
                         }
@@ -120,7 +121,8 @@ void sub_140b69590(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint6
             v34 = v45;
             v35 = (uint32_t)v35 + (uint32_t)v2;
         } while (v34 <= local_c4);
-        if (v36 != 3.4028235e38f) {
+        v46 = f32_unordered(v36, 3.4028235e38f);
+        if (f32_lessgreater(v36, 3.4028235e38f) || v46) {
             return;
         }
     }

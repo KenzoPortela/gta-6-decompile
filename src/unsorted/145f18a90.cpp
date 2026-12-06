@@ -4,14 +4,17 @@
 #include "unsorted/1410d9b40.h"
 #include "unsorted/141777040.h"
 
-void class_14662e9f0::vf33()
+uint64_t class_14662e9f0::vf33()
 {
     uint32_t v1;
+    uint64_t v2;
 
     v1 = this->f0x1b4_32;
     if (v1 != -1) {
-        sub_1410e06e0(v1);
+        v2 = sub_1410e06e0(v1);
         this->f0x1b4_32 = 0xffffffff;
+    } else {
+        v2 = v1;
     }
-    return;
+    return v2;
 }

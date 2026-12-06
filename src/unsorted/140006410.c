@@ -11,7 +11,7 @@ uint64_t sub_140006410(struct s_140006410_0 *a1)
 
     v1 = a1->f0x24_32;
     v2 = a1->f0x20_32;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         if (v1 == (uint32_t)v2) {
             v3 = 0;
         } else {
@@ -27,7 +27,7 @@ uint64_t sub_140006410(struct s_140006410_0 *a1)
         v3 = 0;
     } else {
         v6 = (void *)a1->f0x0_64;
-        v3 = (uint32_t)(uint8_t)VCALL(v6, 51)(v6, a1->f0x8_64, a1->f0x10_64, (int64_t)v2)   - 1;
+        v3 = (uint32_t)((uint8_t (*)(FD_ANYARGS))VCALL(v6, 51))(v6, a1->f0x8_64, a1->f0x10_64, (int64_t)v2)   - 1;
     }
     a1->f0x18_64 = a1->f0x18_64 + (int32_t)a1->f0x20_32;
     a1->f0x20_64 = 0;

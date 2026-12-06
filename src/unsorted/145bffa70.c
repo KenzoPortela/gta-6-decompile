@@ -226,7 +226,7 @@
 #include "unsorted/145cdd4f0.h"
 #include "unsorted/145cdd500.h"
 
-void sub_145bffa70(void)
+uint64_t sub_145bffa70(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39,
@@ -1203,5 +1203,5 @@ void sub_145bffa70(void)
     *(ptr_u *)&g_147bc7cd8 = (void *)&g_147bc7ca0;
     *(ptr_u *)&g_147bc7ce8 = (void *)&g_147bc7cd0;
     *(ptr_u *)&g_14abce390 = (void *)&g_147bc7ce0;
-    return;
+    return (uint64_t)&g_147bc7cd0;
 }

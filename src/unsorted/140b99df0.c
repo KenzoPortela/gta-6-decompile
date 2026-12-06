@@ -27,14 +27,14 @@ int8_t sub_140b99e20(struct s_140b99e20_0 *a1)
     int32_t v4;
 
     v1 = sub_140b99e80(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 64), *(uint16_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 194));
-    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
+    if ((uint8_t)v1 == 0) {
         v2 = 1;
     } else {
         v3 = (void *)a1 + 24;
         sub_140004b40(v3);
         v4 = a1->f0x48_32;
         sub_144d9dab0(v3);
-        if (__builtin_expect(!!(v4 < 1), 0)) {
+        if (v4 < 1) {
             v2 = a1->f0x50_32 == 0;
         } else {
             v2 = 0;

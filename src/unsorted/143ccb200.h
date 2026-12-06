@@ -71,7 +71,7 @@ struct s_140005030_32;
 #define s_143ccb520_0 class_14653f2c0
 struct class_14653f2c0;
 
-void sub_143ccb300(struct s_143ccb300_0 *a1);
+uint64_t sub_143ccb300(struct s_143ccb300_0 *a1);
 void sub_143ccb340(struct s_143ccb340_0 *a1, uint32_t a2);
 void sub_143ccb3f0(struct s_143ccb3f0_0 *a1);
 int8_t sub_143ccb450(uint32_t a1);

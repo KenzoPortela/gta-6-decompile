@@ -9,10 +9,11 @@
 int8_t class_1465a3260::vf4(struct s_140014650_34 *a2)
 {
     uint32_t v1, v2;
-    uint64_t v3, v4, v5, v6, v7, v10, v11, v12;
-    float v8, v9, v13, v14;
+    uint64_t v3, v4, v5, v6, v7, v11, v12, v13;
+    float v8, v9, v14, v15;
+    bool v10;
 
-    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(((struct s_1402fe490_32 *)(a2))) == 0) {
+    if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(a2) == 0) {
         return 0;
     }
     v1 = this->f0x1c_32;
@@ -30,22 +31,23 @@ int8_t class_1465a3260::vf4(struct s_140014650_34 *a2)
     v7 = v5 == 1 ? 0 : v5 + (uint64_t)a2 + 32;
     v8 = *(float_u *)v6;
     v9 = *(float_u *)v7;
-    if (v8 != v9) {
+    v10 = f32_unordered(v8, v9);
+    if (f32_lessgreater(v8, v9) || v10) {
         return 0;
     }
-    v10 = v3 - 1;
-    v11 = 0;
+    v11 = v3 - 1;
+    v12 = 0;
     for (;;) {
-        if (v10 == v11) {
-            v11 = v3;
+        if (v11 == v12) {
+            v12 = v3;
             break;
         }
-        v12 = v11 << 2;
-        v13 = *(float_u *)(v6 + v12 + 4);
-        v11 = v11 + 1;
-        v14 = *(float_u *)(v7 + v12 + 4);
-        if (f32_lessgreater(v13, v14)) break;
-        if (f32_unordered(v13, v14)) break;
+        v13 = v12 << 2;
+        v14 = *(float_u *)(v6 + v13 + 4);
+        v12 = v12 + 1;
+        v15 = *(float_u *)(v7 + v13 + 4);
+        if (f32_lessgreater(v14, v15)) break;
+        if (f32_unordered(v14, v15)) break;
     }
-    return v11 >= v3;
+    return v12 >= v3;
 }

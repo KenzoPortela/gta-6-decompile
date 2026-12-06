@@ -21,7 +21,7 @@ int32_t class_14660b630::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_145e4d440_33 *)sub_144ef6110(v1->f0x9c_32);
         if (v2 != NULL) {
-            v3 = ((uint64_t)(sub_144f81f90(v2->f0x128_32)));
+            v3 = sub_144f81f90(v2->f0x128_32);
             if (v3 != 0) {
                 local_18 = *(uint128_t *)(v3 + 0x19950);
                 v4 = sub_14167f080(&local_18);

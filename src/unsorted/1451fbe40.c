@@ -25,6 +25,7 @@ uint64_t sub_1451fbe40(struct s_1451fbe40_0 *a1)
     uint8_t v8, v10, v11, v17, v18;
     struct s_1451fbe40_35 *v19;
     struct s_1451fbe40_34 *v23;
+    bool v29, v30;
     uint128_t local_88;
     uint128_t local_78;
     uint128_t local_68;
@@ -59,7 +60,7 @@ uint64_t sub_1451fbe40(struct s_1451fbe40_0 *a1)
     v12 = (v9 & 0xffffffffffffff00) | 1;
     if ((v8 & v10) == 0 && v11 == 0 && (uint8_t)v9 == 1) {
         local_88 = *(uint128_t *)((void *)a1 + 112);
-        sub_144dc3790(&local_88, &local_68);
+        sub_144dc3790(&local_88, &local_68, 0);
         v13 = sub_144f8c5c0(&local_78);
         v14 = v_fsub32x4(local_68, local_78);
         v15 = v_shuffle32x4(v_fmul32x4(v14, v14), 0, 0, 1, 2, 7);
@@ -85,7 +86,9 @@ uint64_t sub_1451fbe40(struct s_1451fbe40_0 *a1)
     v26 = *(uint32_u *)(v23->f0x28_64 + ((uint64_t)v25 << 2));
     v27 = ~v26 & v23->f0x30_32;
     v28 = v26 & 0x7fe0000;
-    if ((v27 == 0 && v28 == v24) || ((v27 == 0) & (v28 == v24)) == 1) {
+    v29 = v28 == v24;
+    v30 = v27 == 0;
+    if ((v27 == 0 && v28 == v24) || (v30 & v29) == 1) {
         v22 = v25 * v23->f0x8_32 + v23->f0x0_64;
         return (v12 & 0xffffffffffffff00) | ((uint8_t)v12 | (v22 != (uint64_t)a1));
     }

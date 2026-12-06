@@ -114,7 +114,7 @@ void sub_142455ff0(struct s_142455ff0_0 *a1, struct s_142455ff0_1 *a2)
                     sub_1455db994();
                     v21 = v14->f0x12ea_16;
                     v22 = *(ptr_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3));
-                    v14->f0x12ea_16 = v21 + 1;
+                    v14->f0x12ea_16 = (uint32_t)v21 + 1;
                     if (v22->f0x8_8 != 0) {
                         v23 = v21;
                     } else {

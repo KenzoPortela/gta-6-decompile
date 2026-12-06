@@ -214,10 +214,11 @@
 #include "unsorted/145a107f0.h"
 #include "unsorted/145bd2770.h"
 
-void sub_145bd09a0(void)
+int32_t sub_145bd09a0(void)
 {
     uint128_t xmm6;
     v256_t v1, v2, v3, v4, v5, v6, v7;
+    uint64_t v8;
     uint8_t local_d8[16];
     uint8_t local_c8[64];
     uint8_t local_88[64];
@@ -1071,8 +1072,8 @@ void sub_145bd09a0(void)
     sub_141ac4360(&g_1499fc6a0);
     sub_141ac4360(&g_1499fc6b0);
     sub_141ac4360(&g_1499fc6c0);
-    atexit(sub_14411fd60);
+    v8 = atexit(sub_14411fd60);
     *(uint64_u *)&g_1499fc700 = 0x5ffffffff;
     *(uint64_u *)((void *)&g_1499fc700 + 8) = 0x21230149;
-    return;
+    return v8;
 }

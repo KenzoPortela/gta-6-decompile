@@ -20,14 +20,14 @@ struct class_14628cab0 *class_14628cab0::ctor_2(struct s_1400016d0_33 *a2, struc
     uint128_t local_38;
 
     ((struct class_1467149b0 *)((struct class_1467149b0 *)this))->ctor();
-    v1 = ((char *)((void *)this)) + 304;
-    this->vt = ((struct class_14628cab0_vtbl *)((void *)&g_14628cab0));
-    sub_14055a920(((struct s_14055a920_0 *)(v1)));
+    v1 = (void *)this + 304;
+    this->vt = (void *)&g_14628cab0;
+    sub_14055a920(v1);
     this->f0x140_32 = a4;
     this->f0x144_8 = 0;
     this->f0x10_32 = 364;
     if (a3 == NULL) {
-        local_48 = *(uint128_t *)(((char *)((void *)a2)) + 112);
+        local_48 = *(uint128_t *)((void *)a2 + 112);
         sub_144dc3790(&local_48, &local_58);
         v2 = NULL;
     } else {
@@ -35,7 +35,7 @@ struct class_14628cab0 *class_14628cab0::ctor_2(struct s_1400016d0_33 *a2, struc
         v2 = (struct s_140872830_3 *)VCALL(a3, 71)(a3);
     }
     local_38 = local_58;
-    sub_140872830(((struct class_14625c0a0 *)(this)), &local_38, a2, v2);
-    sub_142de9000(((struct s_14055a920_0 *)(v1)), a3);
+    sub_140872830(this, &local_38, a2, v2);
+    sub_142de9000(v1, a3);
     return this;
 }

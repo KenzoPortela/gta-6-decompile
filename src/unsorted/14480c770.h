@@ -6,19 +6,19 @@ extern "C" {
 #define s_14480c7b0_0 s_14002aae0_0
 #define s_14480ce40_0 s_14002aae0_0
 #define s_14480d6d0_0 s_140a31310_0
-#define s_14480c8c0_1 s_140003ab0_36
-#define s_14480ca00_1 s_140003ab0_36
-#define s_14480ca00_2 s_140003ab0_36
+#define s_14480c8c0_1 s_140001140_32
+#define s_14480ca00_1 s_140001140_32
+#define s_14480ca00_2 s_140001140_32
 #define s_14480cc50_33 s_14480cc50_32
 #define s_14480ced0_0 s_140038110_0
-#define s_14480cf60_1 s_140003ab0_36
+#define s_14480cf60_1 s_140001140_32
 #define s_14480cf60_2 s_140004ce0_1
 #define s_14480d6d0_32 s_140001550_32
 #define s_14480d6d0_33 s_140003a10_33
 #define s_14480d6d0_34 s_140003fc0_33
 #define s_14480d740_0 s_140040120_33
-#define s_14480d740_1 s_140003ab0_36
-#define s_14480d740_2 s_140003ab0_36
+#define s_14480d740_1 s_140001140_32
+#define s_14480d740_2 s_140001140_32
 #define s_14480d7d0_0 s_1400947e0_0
 #define s_14480d870_0 s_141cc0aa0_0
 #define s_140a31310_0 s_1400f9e50_32
@@ -35,17 +35,17 @@ _Static_assert(sizeof(struct s_14480cc50_32) == 24, "");
 
 struct class_14667f2a0;
 struct s_14002aae0_0;
-struct s_140003ab0_36;
-struct s_140003ab0_36;
-struct s_140003ab0_36;
+struct s_140001140_32;
+struct s_140001140_32;
+struct s_140001140_32;
 struct s_14002aae0_0;
 struct s_140038110_0;
-struct s_140003ab0_36;
+struct s_140001140_32;
 struct s_140004ce0_1;
 struct s_1400f9e50_32;
 struct s_140040120_33;
-struct s_140003ab0_36;
-struct s_140003ab0_36;
+struct s_140001140_32;
+struct s_140001140_32;
 struct s_1400947e0_0;
 struct s_141cc0aa0_0;
 

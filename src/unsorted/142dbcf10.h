@@ -180,7 +180,7 @@ void sub_142dbd550(struct s_142dbd550_0 *a1);
 void sub_142dbd5b0(struct s_142dbd5b0_0 *a1);
 void sub_142dbd660(uint64_t a1);
 void sub_142dbd6b0(struct s_142dbd6b0_0 *a1, uint32_t a2);
-uint128_t sub_142dbd700(struct s_142dbd700_0 *a1);
+void sub_142dbd700(struct s_142dbd700_0 *a1);
 void sub_142dbd750(struct s_142dbd750_0 *a1);
 void sub_142dbd7c0(struct s_142dbd7c0_0 *a1, void *a2);
 void sub_142dbd8e0(struct s_142dbd8e0_0 *a1, uint32_t a2, uint32_t a3);

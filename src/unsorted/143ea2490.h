@@ -222,8 +222,7 @@ _Static_assert(sizeof(struct s_143ea48e0_0) == 32, "");
 #define s_143ea4480_1 class_14671a1e0
 
 struct class_14671a1e0;
-#define s_1410c5de0_1 class_14655d110
-struct class_14655d110;
+struct s_1410c5de0_1;
 struct s_143ea2490_0;
 struct s_143ea2490_1;
 struct s_143ea2930_0;

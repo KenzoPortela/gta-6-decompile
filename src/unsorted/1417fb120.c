@@ -13,9 +13,9 @@
 #include "unsorted/145404590.h"
 #include "unsorted/145418d20.h"
 
-void class_1463547a0__vf12(uint64_t a1, struct s_1417fb120_1 *a2)
+uint64_t class_1463547a0__vf12(uint64_t a1, struct s_1417fb120_1 *a2)
 {
-    uint32_t v1, v15;
+    uint32_t v1, v15, v18;
     struct s_1417fb120_32 *v2;
     struct s_1417fb120_33 *v3;
     uint8_t v4;
@@ -28,7 +28,7 @@ void class_1463547a0__vf12(uint64_t a1, struct s_1417fb120_1 *a2)
     v1 = a2->f0x9c_32;
     v2 = (struct s_1417fb120_32 *)sub_144dd79f0(v1);
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
     v3 = (struct s_1417fb120_33 *)sub_144e59150(v1);
     if (v3 == NULL) {
@@ -43,7 +43,7 @@ void class_1463547a0__vf12(uint64_t a1, struct s_1417fb120_1 *a2)
     v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
     if (!(as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7))) > 0.010000001f)) {
         if (v6 != NULL) {
-            if ((uint8_t)sub_14047f810(v6->f0x2748_32, v6->f0x2760_8, 1000) != 0) goto L_1417fb1ec;
+            if ((uint8_t)sub_14047f810(v6->f0x2748_32, v6->f0x2760_8, 1000) != 0) goto L_b6;
         }
         v9 = *(uint128_t *)((void *)a2 + 80);
         v10 = v_shuffle32x4(v_fmul32x4(v9, v9), 0, 0, 1, 2, 7);
@@ -53,7 +53,7 @@ void class_1463547a0__vf12(uint64_t a1, struct s_1417fb120_1 *a2)
         v14 = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v13, v13), v12), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v13, v13), v9);
         goto L_b11;
     }
-L_1417fb1ec:
+L_b6:
     if (((v4 ^ 1) | (v6 == NULL)) == 0) {
         v15 = v6->f0x28ac_32;
         if (v15 == 5) {
@@ -71,12 +71,13 @@ L_b11:
             sub_1417fb2f0(v17, v14, v_shuffle32x4(v14, v14, 1, 1, 3, 3));
         }
     }
-    v2->f0x1614_32 = *(uint32_u *)&g_14abbef40;
+    v18 = *(uint32_u *)&g_14abbef40;
+    v2->f0x1614_32 = v18;
     v2->f0x98_8 = 0;
-    return;
+    return v18;
 }
 
-float sub_1417fb2f0(struct s_1417fb2f0_0 *a1, uint128_t a2, uint128_t a3)
+void sub_1417fb2f0(struct s_1417fb2f0_0 *a1, uint128_t a2, uint128_t a3)
 {
     struct s_1417fb2f0_32 *v1;
     struct s_1417fb2f0_33 *v2;
@@ -91,12 +92,12 @@ float sub_1417fb2f0(struct s_1417fb2f0_0 *a1, uint128_t a2, uint128_t a3)
                 if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v3, 0)) & 7) != 0) {
                     v4 = atan2f(v3 ^ u128(0x8000000080000000, 0x8000000080000000), v_shuffle32x4(v3, v3, 1, 1, 3, 3));
                     a1->f0x15a4_32 = v4;
-                    return as_f32((uint32_t)v4);
+                    return;
                 }
             }
         }
     }
     v4 = sub_144f7b090(a2, a3);
     a1->f0x15a4_32 = v4;
-    return as_f32((uint32_t)v4);
+    return;
 }

@@ -6,7 +6,7 @@ float sub_1455c66f0(int32_t a1, void *a2)
 {
     bool v1;
     uint64_t v2;
-    float v3;
+    float v3, v4;
 
     v1 = a1 == 0;
     if (v1) {
@@ -16,8 +16,9 @@ float sub_1455c66f0(int32_t a1, void *a2)
         v2 = 0;
         v3 = 0.0f;
         for (;;) {
+            v4 = v3 + 1.0f;
             if ((*(uint8_t *)(*(uint64_u *)(a2 + (v2 << 3)) + 4497) & 2) != 0) {
-                v3 = v3 + 1.0f;
+                v3 = v4;
             }
             v2 = v2 + 1;
             if ((uint32_t)a1 == v2) {

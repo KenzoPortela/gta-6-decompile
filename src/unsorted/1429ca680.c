@@ -6,6 +6,8 @@
 
 void sub_1429ca680(uint64_t a1, struct s_1429ca680_1 *a2)
 {
+    void *v1;
+
     if (a2 == NULL) {
         return;
     }
@@ -15,5 +17,6 @@ void sub_1429ca680(uint64_t a1, struct s_1429ca680_1 *a2)
     a2->f0x18_32 = 0;
     a2->f0x20_64 = 0;
     a2->f0x28_32 = 0;
-    sub_140cf22c0((void *)a2 + 48); return;
+    v1 = (void *)a2 + 48;
+    sub_140cf22c0(v1); return;
 }

@@ -20,7 +20,7 @@ void class_146705380::vf40(struct s_140b37f20_1 *a2, uint32_t a3)
     }
     v1 = *(uint32_u *)(this->f0x8_64 + 56);
     if (v1 != 0) {
-        v2 = (struct s_1408bd070_0 *)sub_14503fa30(((struct s_1403805c0_0 *)(((char *)((void *)this)) + 80)));
+        v2 = (struct s_1408bd070_0 *)sub_14503fa30((void *)this + 80);
         if (v2 != NULL) {
             if (a2->f0x474_f32 * a2->f0x470_f32 >= 0.0f) {
                 v3 = (struct s_144c68290_32 *)this->f0x8_64;

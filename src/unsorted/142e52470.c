@@ -41,7 +41,7 @@ __regs_t sub_142e52470(uint32_t a1, uint8_t a2, uint128_t a3)
             v10 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7)));
             v11 = as_f32(rsqrtss(as_u32(v10)));
             v12 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v10), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v11 * v11 * v10, -0.5f, 0.5f), v11, v11) * v10), 0, 32);
-            sinf(v6);
+            sinf(v6,   &v13);
             v2 = (uint128_t)(uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)v6)) & insert128(v12, as_u32(as_f32((uint32_t)v12) / as_f32((uint32_t)v13)), 0, 32);
             v1 = (struct s_1452eb880_0 *)__clobbered_rax;
         }

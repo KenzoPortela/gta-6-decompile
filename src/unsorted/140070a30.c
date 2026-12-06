@@ -60,8 +60,7 @@ void sub_140070a30(void *a1, void *a2, uint64_t a3, uint8_t a4)
     v11 = v10;
     v12 = 0;
     for (;;) {
-        v13 = *(uint64_u *)v11;
-        *(uint64_u *)v11 = v13 == 0 ? (uint64_t)a2 : v13;
+        v13 = atomic_cas64((uint64_t)v11, 0, (uint64_t)a2);
         if (-v13 == 0) break;
         v12 = v12 + 1;
         if (v9 == v12) {

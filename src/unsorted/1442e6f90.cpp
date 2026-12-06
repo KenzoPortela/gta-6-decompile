@@ -18,9 +18,9 @@ int32_t class_1465cbe40::vf4(struct s_140a7ba40_1 *a2)
     uint128_t v7, v8, v10, v11;
     void *v9;
 
-    v1 = ((uint64_t)(sub_1415b8f20(((struct s_140a7bac0_0 *)(a2->f0x90_64)))));
+    v1 = sub_1415b8f20(a2->f0x90_64);
     if (v1 == 0) {
-        v2 = *(uint32_u *)(((char *)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0))) + 156);
+        v2 = *(uint32_u *)(sub_144e6ea00(a2, 0) + 156);
         v3 = (struct s_1442e6f90_33 *)sub_144d9f7c0(v2);
         if (v3 == NULL) {
             v4 = 0;
@@ -31,7 +31,7 @@ int32_t class_1465cbe40::vf4(struct s_140a7ba40_1 *a2)
             v4 = 0;
             return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);
         }
-        v6 = ((uint64_t)(sub_140c63fd0(((void *)(v5->f0x20_64)))));
+        v6 = sub_140c63fd0(v5->f0x20_64);
         if (v6 == 0) {
             v4 = 0;
             return (v4 & 0xffffffffffffff00) | ((uint8_t)v4 & 1);

@@ -16,7 +16,7 @@ void *sub_143d38a70(struct s_143d38a70_0 *a1)
     v1 = 0;
     for (;;) {
         v2 = (void *)sub_144f2e340(a1->f0x28_64, v1);
-        if ((uint32_t)VCALL(v2, 8)(v2, v1)   == 3) break;
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2, v1)   == 3) break;
         v3 = v1 + 1;
         if (v3 >= (int32_t)a1->f0x24_32) {
             return NULL;

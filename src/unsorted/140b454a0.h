@@ -84,16 +84,16 @@ struct s_140196350_32;
 extern uint32_t g_1469747d8;
 
 int8_t sub_140b454a0(struct s_140b454a0_0 *a1, struct s_140b454a0_1 *a2);
-double sub_140b455b0(struct s_140b455b0_0 *a1, uint128_t a2, uint128_t a3);
+void sub_140b455b0(struct s_140b455b0_0 *a1, uint128_t a2, uint128_t a3);
 void sub_140b45620(struct s_140b45620_0 *a1, uint128_t a2, uint128_t a3);
-void sub_140b456a0(void *a1, void *a2);
-double sub_140b45710(void *a1, void *a2);
-void sub_140b45720(struct class_146312440 *a1, struct s_140b45720_1 *a2, struct s_140b45720_2 *a3, struct s_140b45720_3 *a4);
-void sub_140b45ae0(struct class_146310470 *a1, void *a2, void *a3);
+uint64_t sub_140b456a0(void *a1, void *a2);
+void sub_140b45710(void *a1, void *a2);
+int8_t sub_140b45720(struct class_146312440 *a1, struct s_140b45720_1 *a2, struct s_140b45720_2 *a3, struct s_140b45720_3 *a4);
+int8_t sub_140b45ae0(struct class_146310470 *a1, void *a2, void *a3);
 int32_t sub_140b45d00(void *a1);
 void *sub_140b45d20(void *a1);
 void sub_140b45d60(void *a1);
-uint128_t sub_140b45e30(struct s_140b45e30_0 *a1, struct s_140b45e30_1 *a2, struct s_140b45e30_2 *a3, uint32_t a4);
+void sub_140b45e30(struct s_140b45e30_0 *a1, struct s_140b45e30_1 *a2, struct s_140b45e30_2 *a3, uint32_t a4);
 void sub_140b45eb0(struct class_1463100a0 *a1, void *a2, void *a3);
 int8_t sub_140b46080(void *a1, uint64_t a2, uint64_t a3);
 int32_t sub_140b46170(uint32_t a1, void *a2, uint64_t a3);
@@ -101,8 +101,8 @@ int32_t sub_140b46190(void *a1);
 int32_t sub_140b46260(void *a1);
 int32_t sub_140b463b0(struct s_140b463b0_0 *a1, struct class_14631ad00 *a2, uint128_t a3, uint128_t a4, uint32_t a5, uint64_t a6);
 void sub_140b46740(struct s_140b46740_0 *a1, struct s_140b454a0_1 *a2);
-uint128_t sub_140b46840(struct s_140b46840_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5);
-uint128_t sub_140b46920(struct s_140b46920_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5);
+void sub_140b46840(struct s_140b46840_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5);
+void sub_140b46920(struct s_140b46920_0 *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5);
 float sub_140b46a00(float a1, float a2);
 
 #ifdef __cplusplus

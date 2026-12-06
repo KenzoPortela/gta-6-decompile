@@ -14,8 +14,9 @@ void sub_14121e050(struct s_14121e050_0 *a1, uint32_t a2, void *a3, int32_t a4)
     struct s_14121e050_32 *v1, *v8;
     void *v2;
     uint32_t v3, v5;
-    uint64_t v4, v7, v9, v11;
+    uint64_t v4, v9, v11;
     struct s_140bdbfb0_2 *v6;
+    struct s_14121e1d0_16 *v7;
     struct s_14121e050_33 *v10, *v12;
 
     v1 = (struct s_14121e050_32 *)a1->f0x50_64;
@@ -28,7 +29,7 @@ void sub_14121e050(struct s_14121e050_0 *a1, uint32_t a2, void *a3, int32_t a4)
         v6 = *(ptr_u *)(v1->f0xb0_64 + ((uint64_t)v3 << 3));
     } else {
         if (a2 == 5) {
-            v7 = sub_14121e1d0((void *)v1 + 328, *(uint64_u *)(v1->f0xd0_64 + ((int64_t)a4 << 3)));
+            v7 = (struct s_14121e1d0_16 *)sub_14121e1d0((void *)v1 + 328, *(uint64_u *)(v1->f0xd0_64 + ((int64_t)a4 << 3)));
             v8 = (struct s_14121e050_32 *)a1->f0x50_64;
             if ((*(uint8_t *)(g_14663eaf0 + ((uint64_t)(uint32_t)sub_140dc8390(5) << 1)) & 0x10) != 0) {
                 v9 = sub_140bdbe70(a1);
@@ -75,7 +76,7 @@ struct s_14121e1d0_16 *sub_14121e1d0(struct s_1445e5d50_0 *a1, struct s_14121e1d
     return v1;
 }
 
-struct s_14121e2b0_0 *sub_14121e1f0(struct s_14121e1f0_0 *a1, uint32_t a2, struct s_14121e1f0_2 *a3, uint64_t a4, uint32_t a5, uint64_t a6)
+struct s_14121e2b0_0 *sub_14121e1f0(struct s_14121e1f0_0 *a1, uint32_t a2, struct s_14121e1f0_2 *a3, void *a4, uint32_t a5, uint64_t a6)
 {
     uint64_t v1, v7;
     uint32_t v2, v3;

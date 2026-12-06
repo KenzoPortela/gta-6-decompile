@@ -49,14 +49,14 @@ void sub_14185a9e0(struct s_14185a9e0_0 *a1, struct s_14185a9e0_1 *a2, void *a3)
     return;
 }
 
-float sub_14185aac0(struct s_14185aac0_0 *a1, uint64_t a2, struct s_14185aac0_2 *a3)
+void sub_14185aac0(struct s_14185aac0_0 *a1, uint64_t a2, struct s_14185aac0_2 *a3)
 {
     uint32_t v1, v2;
     void *v3;
     int32_t v4;
 
     if (a1 == NULL) {
-        return 0.0f;
+        return;
     }
     v1 = a1->f0x370_32;
     v2 = v1 + 1;
@@ -64,7 +64,7 @@ float sub_14185aac0(struct s_14185aac0_0 *a1, uint64_t a2, struct s_14185aac0_2 
     for (;;) {
         v4 = v2 - 1;
         if (v4 < 1) {
-            return 0.0f;
+            return;
         }
         if (*(uint64_u *)(v3 - 80) != a2) {
             v2 = v4;
@@ -75,5 +75,5 @@ float sub_14185aac0(struct s_14185aac0_0 *a1, uint64_t a2, struct s_14185aac0_2 
     }
     a3->f0x10_64 = *(uint64_u *)(v3 - 48);
     *(uint128_u *)a3 = *(uint128_u *)(v3 - 64);
-    return *(float_u *)(v3 - 36);
+    return;
 }

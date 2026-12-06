@@ -27,6 +27,7 @@ int32_t sub_141b249c0(struct s_141b249c0_0 *a1, struct s_141b249c0_1 *a2, uint8_
     uint8_t v9, v17, v18, v19;
     struct s_141b249c0_35 *v16;
     uint16_t v20;
+    bool v21;
     uint8_t local_41;
     uint32_t local_40;
     uint32_t local_3c;
@@ -113,15 +114,14 @@ int32_t sub_141b249c0(struct s_141b249c0_0 *a1, struct s_141b249c0_1 *a2, uint8_
         v18 = 0;
         v19 = 1;
     } else {
+        v18 = 1;
         if ((int8_t)v16->f0x26_8 < 0) {
             v17 = 1;
         } else {
             v17 = v16->f0xb2_8 >> 7;
         }
         v20 = v16->f0x2c_32;
-        if ((v20 >> 8) & 1) {
-            v18 = 1;
-        } else {
+        if (!((v20 >> 8) & 1)) {
             v18 = v16->f0xb9_8 & 1;
         }
         if ((v20 >> 9) & 1) {
@@ -130,7 +130,8 @@ int32_t sub_141b249c0(struct s_141b249c0_0 *a1, struct s_141b249c0_1 *a2, uint8_
             v19 = (v16->f0xb9_8 & 2) == 0;
         }
     }
-    if (v15 == 5 || v17 != 0 || ((v15 == 4) & v18) != 0 || ((v15 > 2) & (v19 ^ 1)) != 0) {
+    v21 = v15 == 4;
+    if (v15 == 5 || v17 != 0 || (v21 & v18) != 0 || ((v15 > 2) & (v19 ^ 1)) != 0) {
         return v11;
     }
     return 0;

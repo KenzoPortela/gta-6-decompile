@@ -29,11 +29,12 @@ struct s_141787eb0_0;
 #define s_141787f30_0 class_146519000
 struct class_146519000;
 struct s_1405c7010_34;
+struct s_1457c0ee0_0;
 
-void sub_141787dd0(struct s_141787dd0_0 *a1, uint32_t a2, uint8_t a3);
+struct s_141787e30_0 *sub_141787dd0(struct s_141787dd0_0 *a1, uint32_t a2, uint8_t a3);
 uint64_t sub_141787e20(struct s_141787f30_0 *a1);
-void sub_141787e30(struct s_141787e30_0 *a1, uint32_t a2, uint8_t a3);
-void sub_141787eb0(struct s_141787eb0_0 *a1, uint32_t a2);
+struct s_1457c0ee0_0 *sub_141787e30(struct s_141787e30_0 *a1, uint32_t a2, uint8_t a3);
+uint64_t sub_141787eb0(struct s_141787eb0_0 *a1, uint32_t a2);
 uint64_t sub_141787f30(struct s_141787f30_0 *a1);
 void *sub_141787fd0(struct s_141787fd0_0 *a1);
 

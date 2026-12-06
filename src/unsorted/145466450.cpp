@@ -5,7 +5,7 @@
 #include "unsorted/144e71130.h"
 #include "unsorted/1453fea70.h"
 
-void class_1461f5e00::vf1()
+uint64_t class_1461f5e00::vf1()
 {
     void *v1;
     uint64_t v2, v3, v4;
@@ -30,7 +30,7 @@ void class_1461f5e00::vf1()
         }
     }
     this->f0x80_32 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 96) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 64) = v256(0, 0, 0, 0);
-    sub_1453feba0(this); return;
+    *(v256_u *)((void *)this + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 64) = v256(0, 0, 0, 0);
+    return sub_1453feba0(this);
 }

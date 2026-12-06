@@ -129,9 +129,9 @@ struct s_140395ba0_33;
 extern uint64_t g_14aa4bb88;
 
 void sub_1417f7970(struct s_1417f7970_0 *a1, struct s_1417f7970_1 *a2);
-uint128_t sub_1417f7ad0(struct s_1417f7ad0_0 *a1, uint128_t a2);
-uint128_t sub_1417f8210(void *a1, uint128_t a2);
-uint128_t sub_1417f8220(struct s_1417f8220_0 *a1, uint128_t a2);
+void sub_1417f7ad0(struct s_1417f7ad0_0 *a1, uint128_t a2);
+void sub_1417f8210(void *a1, uint128_t a2);
+void sub_1417f8220(struct s_1417f8220_0 *a1, uint128_t a2);
 
 #ifdef __cplusplus
 }

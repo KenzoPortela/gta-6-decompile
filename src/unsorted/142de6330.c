@@ -11,10 +11,10 @@
 #include "unsorted/144dd57c0.h"
 #include "unsorted/145227760.h"
 
-void sub_142de6330(struct s_142de6330_0 *a1)
+uint64_t sub_142de6330(struct s_142de6330_0 *a1)
 {
     struct s_142de6330_33 *v1;
-    uint64_t v2, v3, v8;
+    uint64_t v2, v3, v8, v9;
     uint8_t v4;
     struct s_142de6330_34 *v5;
     uint32_t v6;
@@ -24,7 +24,7 @@ void sub_142de6330(struct s_142de6330_0 *a1)
 
     v1 = (struct s_142de6330_33 *)sub_140a0aa60(*(uint32_u *)(a1->f0x8_64 + 156));
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = v1->f0x8_64 & 0xfffffffffffffff0;
     if (v2 == 0) {
@@ -46,8 +46,12 @@ void sub_142de6330(struct s_142de6330_0 *a1)
     *(uint64_u *)&local_78[40] = v3;
     *(uint8_t *)&local_78[48] = 0;
     sub_144dd57c0(local_40, 0, sub_140004380, 0, 0);
-    if ((uint8_t)sub_145227dc0(*(uint64_u *)local_78, *(uint64_u *)&local_78[16], *(uint64_u *)local_40, *(uint64_u *)&local_40[16]) == 0) {
+    v9 = sub_145227dc0(*(uint64_u *)local_78, *(uint64_u *)&local_78[16], *(uint64_u *)local_40, *(uint64_u *)&local_40[16]);
+    if ((uint8_t)v9 != 0) {
+        v1 = (struct s_142de6330_33 *)v9;
+    } else {
         sub_141ab5690(v1, local_78);
+        v1 = (struct s_142de6330_33 *)v9;
     }
-    return;
+    return (uint64_t)v1;
 }

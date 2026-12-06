@@ -3,17 +3,17 @@
 #include "unsorted/143ccbb20.h"
 #include "unsorted/1402e3f20.h"
 
-void class_14653f470::vf3()
+int32_t class_14653f470::vf3()
 {
-    ((struct class_14653f3f0 *)((struct class_14653f3f0 *)((uint64_t)this + 32)))->vf3(); return;
+    return ((struct class_14653f3f0 *)((struct class_14653f3f0 *)((uint64_t)this + 32)))->vf3();
 }
 
-void class_14653f470::vf4()
+int8_t class_14653f470::vf4()
 {
-    return;
+    return this->f0x4c_32 == 2;
 }
 
-void class_14653f3f0::vf3()
+int32_t class_14653f3f0::vf3()
 {
     uint32_t v1;
     uint64_t v2;
@@ -23,10 +23,10 @@ void class_14653f3f0::vf3()
         v2 = 32;
     } else {
         if (v1 != 2) {
-            return;
+            return (uint64_t)v1;
         }
         v2 = 36;
     }
-    this->f0x28_f32 = *(float_u *)(((char *)((void *)this)) + v2) + 1e-6f;
-    return;
+    this->f0x28_f32 = *(float_u *)((void *)this + v2) + 1e-6f;
+    return v2;
 }

@@ -13,10 +13,9 @@ extern uint64_t g_147bbbc18;
 extern uint64_t g_147bbbc28;
 extern uint64_t g_147bbbc30;
 extern uint64_t g_147bbbc38;
-extern uint64_t g_147bbc850;
 
 void sub_14193cc90(void);
-uint64_t sub_14193cf00(uint64_t a1, uint16_t a2);
+void sub_14193cf00(uint64_t a1, uint16_t a2);
 
 #ifdef __cplusplus
 }

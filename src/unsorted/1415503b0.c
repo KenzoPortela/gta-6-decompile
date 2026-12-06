@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1415503b0.h"
 #include "unsorted/140039840.h"
-#include "unsorted/14139f5f0.h"
+#include "unsorted/14139edb0.h"
 #include "unsorted/144dc06e0.h"
 
 uint64_t sub_1415503b0(struct s_1415503b0_0 *a1, void *a2, void *a3, struct s_1415503b0_3 *a4)
@@ -32,7 +32,7 @@ uint64_t sub_1415503b0(struct s_1415503b0_0 *a1, void *a2, void *a3, struct s_14
     local_e9 = 0;
     v4 = *(uint128_t *)v1;
     local_b8 = v_shuffle32x4(v_shuffle32x4(v4, (uint128_t)as_u32(a1->f0x508_f32 + 1.0f), 0, 1, 4, 3), v4, 0, 1, 2, 4);
-    v5 = ((float (*)(FD_ANYARGS))sub_140039840)(&local_b8, &local_e9, 0, 0.0, 4,   &v6);
+    v5 = sub_140039840(&local_b8, &local_e9, 0, 0.0, 4,   &v6);
     v7 = a3 == NULL;
     v8 = (v6 & 0xffffffffffffff00) | v7;
     if (((a4 == NULL) | v7) != 0) {
@@ -73,7 +73,7 @@ uint64_t sub_1415503b0(struct s_1415503b0_0 *a1, void *a2, void *a3, struct s_14
                     if (0.0f > as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v24, v24, 0, 2, 4, 6), v_shuffle32x4(v24, v24, 1, 3, 5, 7)))) break;
                     local_ea = 0;
                     local_e8 = v22;
-                    v25 = ((float (*)(FD_ANYARGS))sub_140039840)(&local_e8, &local_ea, 0, 0.0, 4,   &v8);
+                    v25 = sub_140039840(&local_e8, &local_ea, 0, 0.0, 4,   &v8);
                     v10 = (struct s_1415503b0_32 *)a4->f0x8_64;
                     if (local_ea == 1) {
                         v26 = as_f32((uint32_t)v25) - v11;

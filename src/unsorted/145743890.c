@@ -9,7 +9,7 @@ void sub_145743890(void *a1)
 {
     struct s_1457438d0_0 *v1;
 
-    v1 = (struct s_1457438d0_0 *)sub_144d9c160(168);
+    v1 = (struct s_1457438d0_0 *)sub_144d9c160(168, 8);
     if (v1 != NULL) {
         sub_1457438d0(v1);
     }

@@ -31,7 +31,7 @@ __regs_t sub_1444ee0f0(struct s_1444ee0f0_0 *a1, uint32_t a2)
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
-    v1 = (struct s_1444ee0f0_32 *)((void * (*)(FD_ANYARGS))sub_14133bbd0)(local_30,   &xmm0);
+    v1 = (struct s_1444ee0f0_32 *)sub_14133bbd0(local_30,   &xmm0);
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
@@ -44,7 +44,7 @@ __regs_t sub_1444ee0f0(struct s_1444ee0f0_0 *a1, uint32_t a2)
         v4 = 0;
     } else {
         if ((uint8_t)sub_1451a3890(v3) == 0) {
-            v5 = (struct s_1444ee0f0_33 *)((uint64_t (*)(FD_ANYARGS))sub_140651480)(*(uint64_u *)&g_14ab56e30, v1, 33, 0, 1, 5,   &xmm0);
+            v5 = (struct s_1444ee0f0_33 *)sub_140651480(*(uint64_u *)&g_14ab56e30, v1, 33, 0, 1, 5,   &xmm0);
             if (v5 == NULL) {
                 return __regs(  (uint64_t)v5,   xmm0);
             }

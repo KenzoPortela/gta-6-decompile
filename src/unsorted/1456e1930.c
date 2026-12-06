@@ -13,7 +13,7 @@ void sub_1456e1930(struct s_1456e1930_0 *a1)
     uint64_t v3;
 
     v1 = (void *)a1->f0x38_64;
-    v2 = (uint32_t)VCALL(v1, 7)(v1);
+    v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 7))(v1);
     a1->f0x24_32 = v2;
     v3 = sub_144f97130(v2);
     if ((uint8_t)sub_140979d80(a1, v3, v2) == 0) {

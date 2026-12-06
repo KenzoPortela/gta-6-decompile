@@ -15,11 +15,8 @@ int32_t sub_1418aa500(struct s_1418aa530_0 *a1, struct s_14199ef20_1 *a2)
     return v1;
 }
 
-int8_t sub_1418aa530(struct s_1418aa530_0 *a1)
+void sub_1418aa530(struct s_1418aa530_0 *a1)
 {
-    uint8_t v1;
-
-    v1 = a1->f0x1c5_8;
-    a1->f0x1c5_8 = 1;
-    return v1;
+    (void)(atomic_xchg8((uint64_t)&a1->f0x1c5_8, 1));
+    return;
 }

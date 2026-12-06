@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/1405e5f50.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/14532af60.h"
 
 void sub_1405e5f50(struct s_1405e5f50_0 *a1, uint64_t a2, uint32_t a3)
@@ -27,7 +26,9 @@ void sub_1405e5f50(struct s_1405e5f50_0 *a1, uint64_t a2, uint32_t a3)
         v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
         if (v6 == NULL) goto continue_b10;
         v7 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));
-        if (((v7 >> 17) & 0x3ff) != v4 >> 22 || (v8 = v6->f0x30_32, (v7 & v8) != v8)) goto continue_b10;
+        if (((v7 >> 17) & 0x3ff) != v4 >> 22) goto continue_b10;
+        v8 = v6->f0x30_32;
+        if ((v7 & v8) != v8) goto continue_b10;
         v9 = (void *)v6->f0x0_64;
         if (v9 != NULL) {
             sub_14532af60(v9 + (uint32_t)v5 * v6->f0x8_32, v3);

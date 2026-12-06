@@ -5,14 +5,14 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_144d1f3e0_32 s_1402bd670_32
 #define s_144d1f250_0 s_14018d010_32
-#define s_144d1f2c0_34 s_140096f50_45
+#define s_144d1f2c0_34 s_140096f50_41
 #define s_144d1f2e0_32 s_140adf960_34
 #define s_144d1f2e0_33 s_140242ce0_33
 #define s_144d1f350_1 s_140adf960_34
-#define s_144d1f3a0_34 s_140096f50_45
-#define s_144d1f3c0_34 s_140096f50_45
+#define s_144d1f3a0_34 s_140096f50_41
+#define s_144d1f3c0_34 s_140096f50_41
 #define s_144d1f3e0_33 s_1412dc7a0_34
-#define s_144d1f3e0_36 s_140096f50_45
+#define s_144d1f3e0_36 s_140096f50_41
 #define s_144d1f3e0_37 s_140b570b0_1
 #define s_144d1f4a0_1 s_1400720b0_37
 
@@ -151,19 +151,19 @@ struct s_1400720b0_37;
 
 extern const uint8_t g_146733f88[];
 
-void sub_144d1f200(void *a1);
+uint64_t sub_144d1f200(void *a1);
 void sub_144d1f220(void *a1);
 void sub_144d1f250(struct s_144d1f250_0 *a1);
-void sub_144d1f260(void *a1);
-void sub_144d1f280(void *a1);
-void sub_144d1f2a0(void *a1);
-void sub_144d1f2c0(uint64_t a1, uint64_t a2, struct s_144d1f2c0_2 *a3);
-void sub_144d1f2e0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4);
+uint64_t sub_144d1f260(void *a1);
+uint64_t sub_144d1f280(void *a1);
+uint64_t sub_144d1f2a0(void *a1);
+uint64_t sub_144d1f2c0(uint64_t a1, uint64_t a2, struct s_144d1f2c0_2 *a3);
+uint64_t sub_144d1f2e0(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4);
 void sub_144d1f350(uint64_t a1, struct s_144d1f350_1 *a2, struct s_144d1f350_2 *a3);
 uint64_t sub_144d1f380(uint64_t a1, uint64_t a2, struct s_144d1f380_2 *a3);
-void sub_144d1f3a0(uint64_t a1, uint64_t a2, struct s_144d1f3a0_2 *a3);
-void sub_144d1f3c0(uint64_t a1, uint64_t a2, struct s_144d1f3c0_2 *a3);
-void sub_144d1f3e0(uint64_t a1, struct s_144d1f3e0_1 *a2, struct s_144d1f3e0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
+uint64_t sub_144d1f3a0(uint64_t a1, uint64_t a2, struct s_144d1f3a0_2 *a3);
+uint64_t sub_144d1f3c0(uint64_t a1, uint64_t a2, struct s_144d1f3c0_2 *a3);
+uint64_t sub_144d1f3e0(uint64_t a1, struct s_144d1f3e0_1 *a2, struct s_144d1f3e0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void *sub_144d1f4a0(void *a1, struct s_144d1f4a0_1 *a2);
 
 #ifdef __cplusplus

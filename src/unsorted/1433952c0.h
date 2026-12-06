@@ -43,8 +43,8 @@ struct s_143395870_0;
 
 extern uint8_t g_1492e1a64[];
 
-void *sub_1433952c0(struct s_1433952c0_0 *a1, struct s_1433952c0_1 *a2, uint32_t a3);
-uint64_t sub_143395870(struct s_143395870_0 *a1);
+void sub_1433952c0(struct s_1433952c0_0 *a1, struct s_1433952c0_1 *a2, uint32_t a3);
+void sub_143395870(struct s_143395870_0 *a1);
 
 #ifdef __cplusplus
 }

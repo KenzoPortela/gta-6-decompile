@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142100e60.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140057970.h"
 #include "unsorted/140180fe0.h"
@@ -21,7 +21,8 @@ void sub_142100e60(struct s_142100e60_0 *a1, uint32_t a2)
     struct s_142100e60_34 *v4;
     struct s_142100e60_36 *v6;
     struct s_142100e60_33 *v8;
-    void *v12, *v15;
+    void *v12;
+    struct class_14663bde0 *v15;
     uint8_t local_168[32];
     uint64_t local_148;
     uint32_t local_140;
@@ -82,7 +83,7 @@ L_b2:
     v14 = *(uint64_u *)&local_138[256];
     if (v13 == 0) {
         v15 = *(ptr_u *)&g_14abcc310;
-        VCALL(v15, 12)(v15, v14);
+        v15->vt->vf12__purecall(v15, v14);
         return;
     }
     v16 = v13 < 9 ? (uint64_t)local_138 : v14;
@@ -97,15 +98,15 @@ L_b2:
             }
         }
         *(uint8_t *)v16 = *(uint8_t *)v16 & 0xe0;
+        v16 = v16 + 32;
         v19 = v17 + 1;
         if (v19 >= local_140) {
             v14 = *(uint64_u *)&local_138[256];
             break;
         }
-        v16 = v16 + 32;
         v17 = v19;
     }
     v15 = *(ptr_u *)&g_14abcc310;
-    VCALL(v15, 12)(v15, v14);
+    v15->vt->vf12__purecall(v15, v14);
     return;
 }

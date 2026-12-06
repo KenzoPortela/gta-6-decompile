@@ -8,14 +8,14 @@
 #include "unsorted/142ba9ca0.h"
 #include "unsorted/1450cc300.h"
 
-void sub_145a9e9f0(void)
+uint64_t sub_145a9e9f0(void)
 {
     struct s_145a9e9f0_32 *v1;
 
     sub_141d4a990();
     v1 = *(ptr_u *)&g_14abbeef0;
     sub_145a9ea30((int64_t)(int32_t)sub_1450cef40(v1->f0x8_64, v1->f0x10_32, 0xea8eb39b, 5100));
-    sub_14107fff0(); return;
+    return sub_14107fff0();
 }
 
 void sub_145a9ea30(uint64_t a1)

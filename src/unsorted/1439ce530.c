@@ -16,7 +16,7 @@ void sub_1439ce530(struct s_1439ce530_0 *a1)
         do {
             v5 = *(uint64_u *)(a1->f0x90_64 + v2);
             if (v5 != 0) {
-                sub_144d9c130(v5);
+                sub_144d9c130(v5, 16);
                 v4 = a1->f0x98_16;
             }
             v3 = v3 + 1;
@@ -31,7 +31,7 @@ void sub_1439ce530(struct s_1439ce530_0 *a1)
         do {
             v10 = *(uint64_u *)(a1->f0xa8_64 + v7);
             if (v10 != 0) {
-                sub_144d9c130(v10);
+                sub_144d9c130(v10, 4);
                 v9 = a1->f0xb0_16;
             }
             v8 = v8 + 1;
@@ -46,7 +46,7 @@ void sub_1439ce530(struct s_1439ce530_0 *a1)
         do {
             v15 = *(uint64_u *)(a1->f0xc0_64 + v12);
             if (v15 != 0) {
-                sub_144d9c130(v15);
+                sub_144d9c130(v15, 16);
                 v14 = a1->f0xc8_16;
             }
             v13 = v13 + 1;
@@ -61,7 +61,7 @@ void sub_1439ce530(struct s_1439ce530_0 *a1)
         do {
             v20 = *(uint64_u *)(a1->f0xd8_64 + v17);
             if (v20 != 0) {
-                sub_144d9c130(v20);
+                sub_144d9c130(v20, 120);
                 v19 = a1->f0xe0_16;
             }
             v18 = v18 + 1;
@@ -95,11 +95,11 @@ void sub_1439ce530(struct s_1439ce530_0 *a1)
     return;
 }
 
-void sub_1439ce6d0(void)
+struct s_1439ce6d0_16 *sub_1439ce6d0(void)
 {
-    struct s_1439ce6d0_32 *v1;
+    struct s_1439ce6d0_16 *v1;
 
-    v1 = (struct s_1439ce6d0_32 *)sub_144d9c160(232);
+    v1 = (struct s_1439ce6d0_16 *)sub_144d9c160(232, 8);
     if (v1 != NULL) {
         v1->f0x0_64 = 0;
         v1->f0x28_32 = 0;
@@ -116,7 +116,7 @@ void sub_1439ce6d0(void)
         v1->f0xe0_32 = 0;
         v1->f0xd0_8 = 1;
     }
-    return;
+    return v1;
 }
 
 void sub_1439ce750(uint64_t a1, struct s_1439ce750_1 *a2)

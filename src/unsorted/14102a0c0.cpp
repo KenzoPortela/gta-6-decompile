@@ -30,7 +30,7 @@ uint64_t class_1463fc300::vf35()
     v2 = this->f0x598_64;
     v3 = ((uint32_t)v2 >> 8) & 1;
     if ((((int32_t)(v1 << 7) > 201326591) | (uint8_t)v3) == 0) {
-        v4 = (uint8_t)sub_140e23980(((struct s_1400016d0_33 *)(this->f0x10_64)), v1);
+        v4 = (uint8_t)sub_140e23980(this->f0x10_64, v1);
     } else {
         v4 = 1;
     }

@@ -26,9 +26,9 @@ int8_t class_14661da10::vf4(struct s_14002fbc0_0 *a2)
     if (v1 != NULL) {
         v2 = *(ptr_u *)&g_14ab56e38;
         if (v2 != NULL) {
-            v3 = *(uint128_t *)(((char *)((void *)v1)) + 32);
+            v3 = *(uint128_t *)((void *)v1 + 32);
             if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v3, 0)) & 7) != 0) {
-                local_48 = *(uint128_t *)(((char *)(v2)) + 112);
+                local_48 = *(uint128_t *)(v2 + 112);
                 sub_144dc3790(&local_48, &local_38);
                 v4 = v1->f0x38_32;
                 v5 = this->f0x10_64;

@@ -17,7 +17,7 @@ struct s_143d55610_0;
 
 extern uint64_t g_1492e1cd0;
 
-uint64_t sub_143d55610(struct s_143d55610_0 *a1, uint128_t a2, uint128_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
+void sub_143d55610(struct s_143d55610_0 *a1, uint128_t a2, uint128_t a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
 
 #ifdef __cplusplus
 }

@@ -12,11 +12,11 @@ int32_t sub_1415dd4f0(struct s_1415dd4f0_0 *a1)
     return 0;
 }
 
-uint128_t sub_1415dd530(struct s_1415dd530_0 *a1)
+void sub_1415dd530(struct s_1415dd530_0 *a1)
 {
     a1->f0x10_8 = 0;
     *(uint128_u *)a1 = 0;
     *(uint128_u *)((void *)a1 + 20) = 0;
     a1->f0x24_64 = 0;
-    return 0;
+    return;
 }

@@ -14,9 +14,9 @@
 
 int32_t sub_141952820(struct s_141952820_0 *a1, void *a2, uint32_t a3)
 {
-    struct s_141952820_32 *v1, *v18, *v19, *v24;
-    uint64_t v2, v3, v4, v5, v6, v9, v23, v25;
-    uint32_t v7, v11, v13, v14, v15, v16, v17, v20, v21, v22;
+    struct s_141952820_32 *v1, *v19, *v20, *v26;
+    uint64_t v2, v3, v4, v5, v6, v9, v25, v27;
+    uint32_t v7, v11, v13, v14, v15, v16, v17, v18, v21, v22, v23, v24;
     void *v8, *v10;
     uint8_t v12;
     uint32_t local_58;
@@ -53,7 +53,7 @@ int32_t sub_141952820(struct s_141952820_0 *a1, void *a2, uint32_t a3)
             v1 = (struct s_141952820_32 *)a1->f0x0_64;
             if ((uint8_t)v9 != 0) {
                 v10 = (void *)a1->f0xa8_64;
-                if ((uint8_t)VCALL(v10, 7)(v10, a2, v6, 0, v1)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 7))(v10, a2, v6, 0, v1)   != 0) {
                     v11 = v7;
                     v12 = 1;
                     goto L_b23;
@@ -79,6 +79,7 @@ int32_t sub_141952820(struct s_141952820_0 *a1, void *a2, uint32_t a3)
             v16 = v7 + 64;
             v17 = v13 < v16 ? 0 : v13 - v16;
             if (v13 > v16) {
+                v18 = a3 - v17;
                 if (a3 <= v17) {
                     *(uint32_u *)local_50 = a3;
                     local_58 = v17;
@@ -98,16 +99,16 @@ int32_t sub_141952820(struct s_141952820_0 *a1, void *a2, uint32_t a3)
                     }
                     v1 = (struct s_141952820_32 *)a1->f0x0_64;
                     a1->f0x1dcc_32 = a1->f0x1dcc_32 + (v1->f0x1c_32 - v7);
-                    v6 = a3 - v17;
+                    v6 = v18;
                     a2 = a2 + v17;
                 }
             }
-            v18 = (struct s_141952820_32 *)a1->f0x10_64;
-            if (v18 == NULL) {
+            v19 = (struct s_141952820_32 *)a1->f0x10_64;
+            if (v19 == NULL) {
                 a1->f0x10_64 = (uint64_t)v1;
                 a1->f0x8_64 = (uint64_t)v1;
             } else {
-                v18->f0x98_64 = (uint64_t)v1;
+                v19->f0x98_64 = (uint64_t)v1;
                 v1->f0xa0_64 = a1->f0x10_64;
                 a1->f0x10_64 = (uint64_t)v1;
                 if (a1->f0x8_64 == 0) {
@@ -154,35 +155,36 @@ int32_t sub_141952820(struct s_141952820_0 *a1, void *a2, uint32_t a3)
         }
         v12 = 0;
     L_b23:
-        v19 = (struct s_141952820_32 *)a1->f0x0_64;
-        v20 = (v6 & 0xffffffffffffff00) | 1;
-        v21 = v19->f0x1c_32;
-        a1->f0x1dcc_32 = a1->f0x1dcc_32 + (v21 - v11);
-        if (((v12 ^ 1) | (v21 == 0)) != 0) {
-            return v20;
+        v20 = (struct s_141952820_32 *)a1->f0x0_64;
+        v21 = (v6 & 0xffffffffffffff00) | 1;
+        v22 = v20->f0x1c_32;
+        a1->f0x1dcc_32 = a1->f0x1dcc_32 + (v22 - v11);
+        if (((v12 ^ 1) | (v22 == 0)) != 0) {
+            return v21;
         }
-        v22 = v19->f0x20_32;
-        v23 = sub_140327df0(v19->f0x25_8);
-        if ((v22 < v21 ? 0 : v22 - v21) + 102 <= v22 || (uint8_t)v23 == 0) {
-            return v20;
+        v23 = v20->f0x20_32;
+        v24 = v23 < v22 ? 0 : v23 - v22;
+        v25 = sub_140327df0(v20->f0x25_8);
+        if (v24 + 102 <= v23 || (uint8_t)v25 == 0) {
+            return v21;
         }
-        v24 = (struct s_141952820_32 *)a1->f0x10_64;
-        if (v24 == NULL) {
-            a1->f0x10_64 = (uint64_t)v19;
-            a1->f0x8_64 = (uint64_t)v19;
+        v26 = (struct s_141952820_32 *)a1->f0x10_64;
+        if (v26 == NULL) {
+            a1->f0x10_64 = (uint64_t)v20;
+            a1->f0x8_64 = (uint64_t)v20;
         } else {
-            v24->f0x98_64 = (uint64_t)v19;
-            v19->f0xa0_64 = a1->f0x10_64;
-            a1->f0x10_64 = (uint64_t)v19;
+            v26->f0x98_64 = (uint64_t)v20;
+            v20->f0xa0_64 = a1->f0x10_64;
+            a1->f0x10_64 = (uint64_t)v20;
             if (a1->f0x8_64 == 0) {
-                a1->f0x8_64 = (uint64_t)v19;
+                a1->f0x8_64 = (uint64_t)v20;
             }
         }
         a1->f0x18_64 = a1->f0x18_64 + 1;
-        v25 = sub_141191500(a1);
-        a1->f0x0_64 = v25;
-        if (v25 != 0) {
-            return v20;
+        v27 = sub_141191500(a1);
+        a1->f0x0_64 = v27;
+        if (v27 != 0) {
+            return v21;
         }
         sub_1402675a0(&g_146cb4798, 4, __noarg, 3786, 0x8a80e281, 0);
         v2 = (uint64_t)&g_146cb4798;

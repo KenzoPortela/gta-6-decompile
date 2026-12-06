@@ -59,7 +59,12 @@ void sub_1404fecb0(struct s_1404fecb0_0 *a1, struct s_1404fecb0_1 *a2, struct s_
     v10 = *(ptr_u *)&g_14abbe2e8;
     v11 = v9 & 0x1ffff;
     v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
-    if ((~v12 & v10->f0x30_32) == 0 && (v12 & 0x7fe0000) == (v9 & 0xfffe0000)) {
+    if ((~v12 & v10->f0x30_32) != 0) {
+        v6 = (struct s_1404fecb0_35 *)a1->f0x7498_64;
+        *(uint128_t *)v5 = v_fadd32x4(v3, v_shuffle32x4(trunc128_256(v4), (uint128_t)*(uint32_u *)((void *)v6 + ((uint64_t)v6->f0xb7f4_8 << 2) + 0xb7e8), -1, -1, 4, -1));
+        return;
+    }
+    if ((v12 & 0x7fe0000) == (v9 & 0xfffe0000)) {
         v13 = (void *)v10->f0x0_64;
         if (v13 != NULL) {
             v14 = v13 + v11 * v10->f0x8_32;

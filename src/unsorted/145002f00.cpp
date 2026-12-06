@@ -15,11 +15,11 @@ int8_t class_14661e6d0::vf4(struct s_14004dc20_0 *a2)
     uint32_t v3;
     uint32_t local_14;
 
-    v1 = ((uint64_t)(sub_144e6ea00(a2, this->f0x10_32)));
+    v1 = sub_144e6ea00(a2, this->f0x10_32);
     if (v1 == 0 || v1 != *(uint64_u *)&g_14ab56e38) {
         v2 = 0;
     } else {
-        sub_14013ffd0(((void *)(*(uint64_u *)&g_14a9b3e18)), &local_14, this->f0x14_32);
+        sub_14013ffd0(*(uint64_u *)&g_14a9b3e18, &local_14, this->f0x14_32);
         v3 = local_14;
         v2 = v3 == this->f0x18_32;
     }

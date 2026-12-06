@@ -4,9 +4,11 @@
 #include "unsorted/140095400.h"
 #include "unsorted/1401175d0.h"
 #include "unsorted/1401a32b0.h"
-#include "unsorted/140b8b500.h"
+#include "unsorted/140670e00.h"
+#include "unsorted/140b5db40.h"
 #include "unsorted/140bccb00.h"
 #include "unsorted/140d95330.h"
+#include "unsorted/140ec2a50.h"
 #include "unsorted/14192ce10.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/145171ef0.h"
@@ -19,7 +21,8 @@ uint64_t sub_143df3500(struct s_143df3500_0 *a1, uint32_t a2)
     uint64_t v3, v7, v11, v12, v16;
     struct s_143df3500_35 *v8, *v14, *v17;
     struct s_140d95680_0 *v13, *v15;
-    void *v18, *v19, *v20;
+    void *v18, *v19;
+    struct s_140ec2a50_0 *v20;
     uint8_t local_c0[24];
     uint8_t local_a8[32];
     uint8_t local_88[12];
@@ -28,9 +31,8 @@ uint64_t sub_143df3500(struct s_143df3500_0 *a1, uint32_t a2)
     if ((uint8_t)sub_143df3800(a1, a2) != 0) {
         return sub_140bccb20();
     }
-    v1 = a1->f0x98_32;
+    v1 = atomic_cas32((uint64_t)&a1->f0x98_32, 0, 1);
     v2 = v1 == 0;
-    a1->f0x98_32 = v2 ? 1 : v1;
     if ((uint32_t)(v2 ? 0 : (uint64_t)v1) != 1) {
         v3 = __clobbered_rdx;
     } else {
@@ -41,9 +43,8 @@ uint64_t sub_143df3500(struct s_143df3500_0 *a1, uint32_t a2)
                 if (*(uint32_u *)local_c0 >= (uint32_t)v3) break;
                 *(uint32_u *)local_c0 = *(uint32_u *)local_c0 + 1;
             }
-            v4 = a1->f0x98_32;
+            v4 = atomic_cas32((uint64_t)&a1->f0x98_32, 0, 1);
             v5 = v4 == 0;
-            a1->f0x98_32 = v5 ? 1 : v4;
             v3 = shl32((uint32_t)v3, (uint8_t)((uint32_t)v3 < 1024));
         } while ((uint32_t)(v5 ? 0 : (uint64_t)v4) == 1);
     }
@@ -118,13 +119,13 @@ uint64_t sub_143df3500(struct s_143df3500_0 *a1, uint32_t a2)
             sub_145171ef0(*(uint32_u *)&local_c0[8]);
         }
     } else {
-        v20 = (void *)sub_140bccb20();
+        v20 = (struct s_140ec2a50_0 *)sub_140bccb20();
     }
     a1->f0x98_32 = 0;
     return (uint64_t)v20;
 }
 
-void sub_143df3780(struct s_143df3780_0 *a1)
+uint64_t sub_143df3780(struct s_143df3780_0 *a1)
 {
     uint64_t v1, v2, v3, v5, v6, v7, v9;
     uint8_t v4, v8;
@@ -149,7 +150,7 @@ void sub_143df3780(struct s_143df3780_0 *a1)
     }
     v9 = sub_143df3500(v1 + 8, v5);
     *(uint64_u *)a1->f0x8_64 = v9;
-    return;
+    return v9;
 }
 
 int32_t sub_143df3800(struct s_143df3800_0 *a1, uint64_t a2)
@@ -158,8 +159,7 @@ int32_t sub_143df3800(struct s_143df3800_0 *a1, uint64_t a2)
 
     v1 = *(uint32_u *)(*(uint64_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5240) + 20);
     if (a1->f0x8_32 != v1) {
-        v2 = a1->f0x8_32;
-        a1->f0x8_32 = v2 == 0 ? v1 : v2;
+        v2 = atomic_cas32((uint64_t)&a1->f0x8_32, 0, v1);
         if (-v2 != 0) {
             return 0;
         }
@@ -169,7 +169,7 @@ int32_t sub_143df3800(struct s_143df3800_0 *a1, uint64_t a2)
     return (a2 & 0xffffffffffffff00) | 1;
 }
 
-void sub_143df3840(struct s_143df3840_0 *a1)
+int8_t sub_143df3840(struct s_143df3840_0 *a1)
 {
     uint64_t v1, v2, v3, v5, v6, v7, v9;
     uint8_t v4, v8;
@@ -194,5 +194,5 @@ void sub_143df3840(struct s_143df3840_0 *a1)
     }
     v9 = sub_143df3800(v1 + 8, v5);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v9;
-    return;
+    return v9;
 }

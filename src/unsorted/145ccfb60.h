@@ -42,7 +42,7 @@ struct s_1407c7bb0_34;
 void sub_145ccfb60(struct s_145ccfb60_0 *a1, uint32_t a2);
 int8_t sub_145ccfc40(struct s_145ccfc40_0 *a1, struct s_145ccfc40_1 *a2);
 int8_t sub_145ccfce0(struct s_145ccfce0_0 *a1, struct s_145ccfce0_1 *a2);
-void *sub_145ccfd80(struct s_145ccfd80_0 *a1, void *a2, void *a3);
+void sub_145ccfd80(struct s_145ccfd80_0 *a1, void *a2, void *a3);
 void sub_145ccfe50(struct s_145ccfe50_0 *a1, struct s_145ccfe50_1 *a2);
 
 #ifdef __cplusplus

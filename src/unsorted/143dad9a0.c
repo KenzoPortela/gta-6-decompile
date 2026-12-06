@@ -91,12 +91,10 @@ int8_t sub_143dad9a0(struct s_143dadbc0_0 *a1, uint64_t a2)
     return 0;
 }
 
-uint128_t sub_143dadbc0(struct s_143dadbc0_0 *a1, uint64_t a2)
+void sub_143dadbc0(struct s_143dadbc0_0 *a1, uint64_t a2)
 {
-    uint128_t v1;
-
-    v1 = sub_144f1fb10(a1);
+    sub_144f1fb10(a1);
     a1->f0x8_8 = 3;
     a1->f0x0_64 = a2;
-    return v1;
+    return;
 }

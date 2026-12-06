@@ -9,19 +9,12 @@ extern "C" {
 #define s_144653270_32 s_1400016d0_33
 #define s_144652310_2 s_1400028d0_0
 #define s_144652900_2 s_1400028d0_0
-#define s_1446522e0_0 s_1408d5e80_76
-#define s_144652310_0 s_1408d5e80_76
-#define s_144652900_0 s_1408d5e80_76
-#define s_1446531e0_0 s_1408d5e80_76
-#define s_144653270_0 s_1408d5e80_76
-#define s_144652310_32 s_140a516f0_36
-#define s_144652900_32 s_140a516f0_36
-#define s_144653270_33 s_140a516f0_36
-#define s_144652310_33 s_140a516f0_37
-#define s_144652900_33 s_140a516f0_37
+#define s_144653270_33 s_140439b40_32
+#define s_144652310_33 s_140935df0_32
 #define s_144652310_36 s_140052c00_37
 #define s_144652310_37 s_140002320_36
 #define s_144652310_39 s_141a70400_42
+#define s_144652900_33 s_140935df0_32
 #define s_144652900_34 s_140001440_34
 #define s_144653060_34 s_1405bcab0_39
 #define s_144653060_36 s_140057c80_38
@@ -32,6 +25,16 @@ extern "C" {
 #define s_1417107e0_1 s_1400016d0_33
 #define s_144ee9d60_1 s_1400016d0_33
 
+struct s_144652310_32 {
+    uint8_t f0x0_8;
+    uint8_t _pad_0x1[15];
+    uint64_t f0x10_64;
+    uint8_t _pad_0x18[136];
+    uint32_t f0xa0_32;
+    uint8_t _pad_0xa4[4];
+    uint64_t f0xa8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_144652310_32) == 176, "");
 struct s_144652310_34 {
     uint8_t _pad_0x0[776];
     uint64_t f0x308_64;
@@ -58,6 +61,15 @@ struct s_144652310_38 {
     uint32_t f0x1e0_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144652310_38) == 484, "");
+struct s_144652900_32 {
+    uint8_t f0x0_8;
+    uint8_t _pad_0x1[15];
+    uint64_t f0x10_64;
+    uint64_t f0x18_64;
+    uint8_t _pad_0x20[132];
+    uint32_t f0xa4_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_144652900_32) == 168, "");
 struct s_144653060_32 {
     uint8_t _pad_0x0[40];
     uint64_t f0x28_64;
@@ -96,6 +108,11 @@ struct s_1446530f0_34 {
     uint64_t f0x10_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1446530f0_34) == 24, "");
+#define s_1446522e0_0 class_146660100
+#define s_144652310_0 class_146660100
+#define s_144652900_0 class_146660100
+#define s_1446531e0_0 class_146660100
+#define s_144653270_0 class_146660100
 
 struct class_146660100;
 struct s_1400016d0_33;

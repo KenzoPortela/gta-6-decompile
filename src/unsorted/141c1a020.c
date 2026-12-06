@@ -9,7 +9,7 @@
 int32_t sub_141c1a020(struct s_141c1a020_0 *a1)
 {
     float v1, v2;
-    uint64_t v3, v5, v6, v7, v8, v11, v12, v13, v14;
+    uint64_t v3, v5, v6, v7, v8, v11, v12, v13, v14, v15;
     struct class_14651c7e0 *v4;
     void *v9;
     uint16_t v10;
@@ -30,27 +30,28 @@ int32_t sub_141c1a020(struct s_141c1a020_0 *a1)
         v9 = (void *)a1->f0x18_64;
         v10 = a1->f0x20_16;
         if (v10 != 0) {
-            v11 = 0;
+            v11 = (uint64_t)v10 << 3;
+            v12 = 0;
             do {
-                if (*(uint64_u *)(v9 + v11) == v8) goto L_b9;
-                v11 = v11 + 8;
-            } while ((uint64_t)v10 << 3 != v11);
+                if (*(uint64_u *)(v9 + v12) == v8) goto L_b9;
+                v12 = v12 + 8;
+            } while (v11 != v12);
         }
         if (v10 == a1->f0x22_16) {
             sub_141c1a120((void *)a1 + 24, (uint64_t)v10 + 16, v10);
-            v12 = a1->f0x20_16;
+            v13 = a1->f0x20_16;
             v9 = (void *)a1->f0x18_64;
-            v13 = v12;
+            v14 = v13;
         } else {
-            v12 = v10;
             v13 = v10;
+            v14 = v10;
         }
-        a1->f0x20_16 = (uint32_t)v12 + 1;
-        *(uint64_u *)(v9 + (v13 << 3)) = v8;
+        a1->f0x20_16 = (uint32_t)v13 + 1;
+        *(uint64_u *)(v9 + (v14 << 3)) = v8;
     L_b9:
-        v14 = a1->f0x10_16;
+        v15 = a1->f0x10_16;
         v3 = v3 + 1;
-        if (v3 >= v14) break;
+        if (v3 >= v15) break;
     }
-    return v14;
+    return v15;
 }

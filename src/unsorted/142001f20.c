@@ -5,7 +5,7 @@
 #include "unsorted/140b08e50.h"
 #include "unsorted/144f7bd40.h"
 
-void sub_142001f20(struct s_142001f20_0 *a1)
+uint64_t sub_142001f20(struct s_142001f20_0 *a1)
 {
     void *v1, *v3, *v11, *v12;
     uint64_t v2;
@@ -35,7 +35,7 @@ void sub_142001f20(struct s_142001f20_0 *a1)
                         v10 = *(uint8_t *)(v3 + 29);
                         if (v10 == 30) {
                             a1->f0x318_64 = 0xbf800000;
-                            return;
+                            return 0xbf800000;
                         }
                         v6 = v10;
                     }
@@ -48,11 +48,11 @@ void sub_142001f20(struct s_142001f20_0 *a1)
     v11 = *(ptr_u *)(v1 + ((uint64_t)v6 << 3) + 160);
     if (v11 == NULL) {
         a1->f0x318_64 = 0xbf800000;
-        return;
+        return 0xbf800000;
     }
     v12 = v11 + 168;
     sub_144f7bd40(v12, 0x314b33edc124c2e0, 0, 2);
     sub_144f7bd40(v12, 0x314b33ed2155c458, 0, 2);
     a1->f0x318_64 = 0xbf800000;
-    return;
+    return 0xbf800000;
 }

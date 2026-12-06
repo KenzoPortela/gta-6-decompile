@@ -7,7 +7,7 @@ extern "C" {
 
 
 void sub_145821ae0(void *a1, void *a2);
-int8_t sub_145821ba0(uint32_t a1, void *a2);
+void sub_145821ba0(uint32_t a1, void *a2);
 
 #ifdef __cplusplus
 }

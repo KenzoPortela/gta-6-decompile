@@ -9,11 +9,11 @@ extern "C" {
 #define s_14037c650_35 s_140003a10_33
 #define s_14037c650_36 s_140003a10_33
 #define s_14037c650_37 s_140003a10_33
-#define s_14037c780_0 s_1400bf940_32
+#define s_14037c780_0 s_1400bf940_16
 #define s_14037c780_32 s_140014c60_34
 
 
-struct s_1400bf940_32;
+struct s_1400bf940_16;
 
 extern uint64_t g_149e4f5c8;
 

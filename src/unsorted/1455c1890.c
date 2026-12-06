@@ -16,9 +16,9 @@ int8_t sub_1455c1890(uint32_t a1, void *a2, uint32_t a3)
     if (a1 == 0) {
         return 0;
     }
-    v1 = a2;
+    v1 = a2 + ((uint64_t)a1 << 3);
     do {
-        v2 = *(ptr_u *)v1;
+        v2 = *(ptr_u *)a2;
         if ((v2->f0x9e_8 & 2) != 0) goto continue_1455c190c;
         v3 = (struct s_1455c1890_33 *)v2->f0x30_64;
         v4 = v2->f0x2c_32;
@@ -46,7 +46,7 @@ int8_t sub_1455c1890(uint32_t a1, void *a2, uint32_t a3)
             }
         }
     continue_1455c190c:
-        v1 = v1 + 8;
-    } while ((uint64_t)v1 != (uint64_t)a2 + ((uint64_t)a1 << 3));
+        a2 = a2 + 8;
+    } while (a2 != v1);
     return 0;
 }

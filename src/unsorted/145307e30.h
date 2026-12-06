@@ -189,7 +189,7 @@ void sub_145308530(struct s_145308530_0 *a1);
 int32_t sub_1453085a0(struct s_1453085b0_0 *a1);
 int32_t sub_1453085b0(struct s_1453085b0_0 *a1, float a2);
 int32_t class_1462f89e0__vf1(struct class_1462f89e0 *self);
-uint128_t sub_145308840(void *a1);
+void sub_145308840(void *a1);
 int32_t class_14652c990__vf1(struct class_14652c990 *self);
 void sub_1453088d0(struct s_1453088d0_0 *a1);
 int32_t class_14652c990__vf3(struct class_14652c990 *self, uint32_t a2, uint32_t a3);

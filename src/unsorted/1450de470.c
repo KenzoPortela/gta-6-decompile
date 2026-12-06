@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1450de470.h"
 
-float sub_1450de470(uint8_t a1, float a2, void *a3, void *a4)
+void sub_1450de470(uint8_t a1, float a2, void *a3, void *a4)
 {
     float v1, v3;
     uint128_t v2, v4;
@@ -18,5 +18,5 @@ float sub_1450de470(uint8_t a1, float a2, void *a3, void *a4)
     }
     *(float_u *)a3 = v1;
     *(uint32_u *)a4 = v2;
-    return as_f32((uint32_t)v2);
+    return;
 }

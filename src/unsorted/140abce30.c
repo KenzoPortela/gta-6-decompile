@@ -38,7 +38,10 @@ uint64_t sub_140abce50(struct s_140abce50_0 *a1, uint32_t a2)
     v1 = *(ptr_u *)&g_14abbe2e8;
     v3 = v2 & 0x1ffff;
     v4 = *(uint32_u *)(*(uint64_u *)((void *)v1 + 40) + ((uint64_t)v3 << 2));
-    if ((~v4 & *(uint32_u *)((void *)v1 + 48)) != 0 || (v4 & 0x7fe0000) != (v2 & 0xfffe0000)) {
+    if ((~v4 & *(uint32_u *)((void *)v1 + 48)) != 0) {
+        return (uint64_t)v1;
+    }
+    if ((v4 & 0x7fe0000) != (v2 & 0xfffe0000)) {
         return (uint64_t)v1;
     }
     v5 = *(ptr_u *)v1;

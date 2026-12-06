@@ -51,11 +51,14 @@ int32_t sub_14534ad60(struct s_14534ad60_0 *a1, void *a2)
     return rbp;
 }
 
-void sub_14534ae00(struct s_14534ae00_0 *a1, struct s_14534ae00_1 *a2)
+uint64_t sub_14534ae00(struct s_14534ae00_0 *a1, struct s_14534ae00_1 *a2)
 {
+    uint64_t v1;
+
     a2->f0x0_64 = sub_14534ae40(a1->f0x9c_32, 0, 0);
-    a2->f0x8_64 = sub_14534ae40(a1->f0x9c_32, 1, 0);
-    return;
+    v1 = sub_14534ae40(a1->f0x9c_32, 1, 0);
+    a2->f0x8_64 = v1;
+    return v1;
 }
 
 void *sub_14534ae40(uint32_t a1, uint32_t a2, uint8_t a3)
@@ -96,9 +99,9 @@ int8_t sub_14534aec0(uint32_t a1)
 {
     struct s_14534aec0_32 *v1;
     struct s_14534aec0_33 *v2;
-    void *v3, *v7;
-    uint32_t v4, v5, v6, v8, v9, v10, v12;
-    struct s_14534aec0_34 *v11;
+    void *v3, *v7, *v9;
+    uint32_t v4, v5, v6, v8, v10, v11, v13;
+    struct s_14534aec0_34 *v12;
 
     v1 = (struct s_14534aec0_32 *)sub_144d9f7c0(a1);
     if (v1 == NULL) {
@@ -116,19 +119,20 @@ int8_t sub_14534aec0(uint32_t a1)
         v7 = v3 + (uint64_t)v6 * 400;
         v8 = movemask8x16(v_eq8x16(*(uint128_u *)v7, u128(0x1818181818181818, 0x1818181818181818)));
         if (v8 == 0) goto continue_14534af70;
-        v9 = (uint16_t)v8;
+        v9 = v7 + 16;
+        v10 = (uint16_t)v8;
         do {
-            v10 = ctz32(v9);
-            if (*(uint32_u *)(v7 + 16 + (uint64_t)v10 * 24) != 0x12110fe4) goto continue_14534af69;
-            v11 = *(ptr_u *)(v3 + (uint64_t)(((v6 << 4) | v10) >> 4) * 400 + (uint64_t)(v10 & 0xf) * 24 + 24);
-            if (v11 == NULL) {
+            v11 = ctz32(v10);
+            if (*(uint32_u *)(v9 + (uint64_t)v11 * 24) != 0x12110fe4) goto continue_14534af69;
+            v12 = *(ptr_u *)(v3 + (uint64_t)(((v6 << 4) | v11) >> 4) * 400 + (uint64_t)(v11 & 0xf) * 24 + 24);
+            if (v12 == NULL) {
                 return 0;
             }
-            return v11->f0x293_8;
+            return v12->f0x293_8;
         continue_14534af69:
-            v12 = (v9 - 1) & v9;
-            v9 = v12;
-        } while (v9 != 0);
+            v13 = (v10 - 1) & v10;
+            v10 = v13;
+        } while (v10 != 0);
     continue_14534af70:
         v5 = v6 + 1;
     }

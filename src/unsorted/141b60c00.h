@@ -21,7 +21,7 @@ struct class_1463985b0;
 struct s_141b60c00_1;
 struct s_141b60c00_1;
 
-uint64_t sub_141b60c80(struct s_141b60c80_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
+void sub_141b60c80(struct s_141b60c80_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 void sub_141b60cb0(void *a1, int32_t a2, uint32_t a3, uint8_t a4);
 
 #ifdef __cplusplus

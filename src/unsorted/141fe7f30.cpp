@@ -8,42 +8,46 @@
 #include "unsorted/140fdc2a0.h"
 #include "unsorted/1417ab090.h"
 
-void class_1463a2490::vf5(void *a2)
+uint64_t class_1463a2490::vf5(void *a2)
 {
-    void *v1, *v6;
-    uint32_t v2, v4;
-    uint64_t v3;
-    struct s_140fdbf60_0 *v5;
+    void *v1, *v7;
+    uint64_t v2, v3;
+    uint32_t v4, v5;
+    struct s_140fdbf60_0 *v6;
     uint32_t local_48;
     uint8_t local_44[4];
 
-    v1 = ((char *)((void *)this)) + 32;
-    v2 = (uint32_t)sub_140fdc2a0(((struct s_140163360_0 *)(*(uint64_u *)a2)), v1);
-    if (v2 == 0) {
-        return;
+    v1 = (void *)this + 32;
+    v2 = sub_140fdc2a0(*(uint64_u *)a2, v1);
+    if ((uint32_t)v2 == 0) {
+        return v2;
     }
     v3 = this->f0x30_64;
     if (v3 == 0) {
-        return;
+        return v3;
     }
-    v4 = 0;
+    v4 = (uint32_t)v2 - 1;
+    v5 = 0;
     for (;;) {
         if (v3 != 0) {
-            v5 = ((struct s_140163360_0 *)(*(ptr_u *)a2));
+            v6 = *(ptr_u *)a2;
             local_48 = 0;
-            sub_140fdc0c0(v5, local_44, v1, v4, ((uint64_t)(&local_48)));
+            sub_140fdc0c0(v6, local_44, v1, v5, &local_48);
             if (this->f0x24_32 != 0) {
-                sub_140fdbf60(((struct s_140163360_0 *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 36, ((uint64_t)(local_44)));
+                sub_140fdbf60(*(uint64_u *)a2, (void *)this + 36, local_44);
             }
             if (this->f0x28_32 != 0) {
-                sub_1417ab090(((struct s_140163360_0 *)(*(uint64_u *)a2)), ((char *)((void *)this)) + 40, v4);
+                sub_1417ab090(*(uint64_u *)a2, (void *)this + 40, v5);
             }
-            v6 = (void *)this->f0x30_64;
-            VCALL(v6, 5)(v6, a2);
+            v7 = (void *)this->f0x30_64;
+            v3 = VCALL(v7, 5)(v7, a2);
         }
-        if (v2 - 1 == v4) break;
+        if (v4 == v5) {
+            v2 = v3;
+            break;
+        }
         v3 = this->f0x30_64;
-        v4 = v4 + 1;
+        v5 = v5 + 1;
     }
-    return;
+    return v2;
 }

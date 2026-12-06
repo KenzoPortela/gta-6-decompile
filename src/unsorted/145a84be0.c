@@ -14,7 +14,7 @@ void sub_145a84be0(struct class_146396e20 *a1, void *a2)
     if (a2 == NULL) {
         return;
     }
-    if ((uint8_t)VCALL(a2, 0)(a2, 0xc5cafb2c)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, 0xc5cafb2c)   == 0) {
         return;
     }
     v1 = a1->f0x14_32;

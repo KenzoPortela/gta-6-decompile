@@ -62,7 +62,7 @@ uint64_t class_146480a10__vf9(struct class_146480a10 *self);
 void class_14647c600__vf9(struct class_14647c600 *self);
 __regs_t sub_145301f30(struct s_145301f30_0 *a1);
 void sub_145301fc0(struct s_145301fc0_0 *a1, struct s_145301fc0_1 *a2);
-void class_14647bd90__vf1(struct class_14647bd90 *self, struct s_144e6e530_1 *a2);
+uint64_t class_14647bd90__vf1(struct class_14647bd90 *self, struct s_144e6e530_1 *a2);
 int32_t sub_145302100(struct class_146600350 *a1, uint64_t a2, struct s_144e6e530_1 *a3);
 int32_t sub_145302110(struct class_146600350 *a1, uint64_t a2, struct s_144e6e530_1 *a3);
 int8_t class_14647da00__vf5(struct class_14647da00 *self);

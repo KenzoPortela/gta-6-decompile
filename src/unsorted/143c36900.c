@@ -62,7 +62,7 @@ void sub_143c36900(struct s_143c36900_0 *a1, struct s_143c36900_1 *a2, uint32_t 
         }
     }
     if (a3 != -1) {
-        if ((uint8_t)VCALL(v10, 81)(v10)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 81))(v10)   == 0) {
             sub_140ae0b10(v10, 0);
         }
     }

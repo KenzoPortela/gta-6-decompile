@@ -33,42 +33,41 @@
 #include "unsorted/144e58ce0.h"
 #include "unsorted/144f97130.h"
 
-uint64_t sub_1456d6520(struct s_1456d6520_0 *a1, struct s_1456d6520_1 *a2)
+void sub_1456d6520(struct s_1456d6520_0 *a1, struct s_1456d6520_1 *a2)
 {
-    struct s_14077b430_0 *v1;
+    struct s_14077b430_0 *v1, *v4;
     struct s_1456d6520_32 *v2;
     uint8_t v3;
 
     v1 = (struct s_14077b430_0 *)a1->f0x2148_64;
     if (v1 != NULL) {
         sub_143aa5b00(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 32);
         a1->f0x2148_64 = 0;
     }
     v2 = (struct s_1456d6520_32 *)sub_144e59150(a2->f0x9c_32);
     if (v2 == NULL) {
-        return (uint64_t)v2;
+        return;
     }
     v3 = v2->f0x2b_8;
-    v2 = (struct s_1456d6520_32 *)(((uint64_t)v2 & 0xffffffffffffff00) | v3);
     if ((v3 & 2) != 0 && (v3 & 1) == 0) {
-        v2 = (struct s_1456d6520_32 *)sub_144f97130(0x35c20);
-        if (v2 != NULL) {
-            sub_14077b430(v2);
-            a1->f0x2148_64 = (uint64_t)v2;
-            return sub_1456d65c0(v2, a2);
+        v4 = (struct s_14077b430_0 *)sub_144f97130(0x35c20);
+        if (v4 != NULL) {
+            sub_14077b430(v4);
+            a1->f0x2148_64 = (uint64_t)v4;
+            sub_1456d65c0(v4, a2); return;
         }
         a1->f0x2148_64 = 0;
     }
-    return (uint64_t)v2;
+    return;
 }
 
-uint64_t sub_1456d65c0(struct s_1456d65c0_0 *a1, struct s_14077b9c0_1 *a2)
+void sub_1456d65c0(struct s_1456d65c0_0 *a1, struct s_14077b9c0_1 *a2)
 {
     struct class_146194cc0 *v1;
     struct s_1456d65c0_32 *v2;
     v256_t v3, v4, v5, v6, v7, v9, v10, v11, v13, v15, v16, v17, v18;
-    uint64_t v8, v14, v19;
+    uint64_t v8, v14;
     uint128_t v12;
     uint64_t local_720;
     uint32_t local_718;
@@ -322,6 +321,6 @@ uint64_t sub_1456d65c0(struct s_1456d65c0_0 *a1, struct s_14077b9c0_1 *a2)
     a1->f0x35ae0_32 = *(uint32_u *)&local_498[20];
     local_720 = (uint64_t)&g_14655b9a0;
     local_2d0 = (uint64_t)&g_14655b9b0;
-    ((uint128_t (*)(FD_ANYARGS))sub_1403c9020)(local_b8,   &v19);
-    return v19;
+    sub_1403c9020(local_b8);
+    return;
 }

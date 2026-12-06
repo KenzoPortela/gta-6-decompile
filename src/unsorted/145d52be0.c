@@ -4,7 +4,7 @@
 #include "unsorted/140004b40.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_145d52be0(struct s_145d52be0_0 *a1)
+uint64_t sub_145d52be0(struct s_145d52be0_0 *a1)
 {
     void *v1, *v2;
 
@@ -15,5 +15,5 @@ void sub_145d52be0(struct s_145d52be0_0 *a1)
         VCALL(v2, 0)(v2, a1->f0xc48_64 == 0);
         *(uint128_u *)&a1->f0xc48_64 = 0;
     }
-    sub_144d9dab0(v1); return;
+    return sub_144d9dab0(v1);
 }

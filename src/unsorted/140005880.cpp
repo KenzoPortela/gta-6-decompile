@@ -13,7 +13,7 @@ struct class_1463cdc30 *class_1463cdc30::deleting_dtor(uint32_t a2)
     sub_140487090(((struct class_14671af50 *)(((char *)((void *)this)) + 464)));
     ((struct class_1463cdb30 *)((struct class_1463cdb30 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(this, 64);
     }
     return this;
 }

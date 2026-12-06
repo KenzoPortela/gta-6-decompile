@@ -4,7 +4,6 @@
 #include "unsorted/1400042c0.h"
 #include "unsorted/140004380.h"
 #include "unsorted/140148d00.h"
-#include "unsorted/140148d10.h"
 #include "unsorted/141c86590.h"
 #include "unsorted/1421c3a50.h"
 #include "unsorted/1422a2380.h"
@@ -20,7 +19,7 @@
 #include "unsorted/144f2aa50.h"
 #include "unsorted/144f97130.h"
 
-struct s_141c86590_16 *sub_14229d970(struct class_14619bac0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+struct s_141c86590_16 *sub_14229d970(struct class_14619bac0 *a1, void *a2, uint64_t a3, void *a4)
 {
     uint64_t v1, v3, v5, v10, v12, v17, v21, v26, v32, v34, v39, v41, v46, v48, v51, v55, v60, v62, v63,
         v65, v68, v73, v75, v76, v78, v82, v87, v89, v91, v94, v99, v101, v102, v104;
@@ -68,7 +67,7 @@ struct s_141c86590_16 *sub_14229d970(struct class_14619bac0 *a1, uint64_t a2, ui
     uint8_t local_80[32];
     uint8_t local_60[32];
 
-    *(uint64_u *)&local_121[1] = a4;
+    *(ptr_u *)&local_121[1] = a4;
     *(uint64_u *)&local_121[9] = a3;
     *(ptr_u *)local_60 = local_121;
     *(ptr_u *)&local_60[8] = (void *)sub_1422a2380;
@@ -82,7 +81,7 @@ struct s_141c86590_16 *sub_14229d970(struct class_14619bac0 *a1, uint64_t a2, ui
         if (v3 != 0) {
             ((fn_t)v3)(((uint64_t)v2 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 104);
     }
     v4 = (struct s_14229d970_33 *)sub_144f97130(104);
     if (v4 != NULL) {
@@ -136,7 +135,7 @@ struct s_141c86590_16 *sub_14229d970(struct class_14619bac0 *a1, uint64_t a2, ui
         v17 = v14->f0xf08_16;
     }
     v14->f0xf08_16 = v17 + 1;
-    *(uint64_u *)(v18 + ((uint64_t)(uint16_t)v17 << 3)) = a2;
+    *(ptr_u *)(v18 + ((uint64_t)(uint16_t)v17 << 3)) = a2;
     v13->f0xf6_8 = 1;
     *(ptr_u *)local_80 = local_121;
     *(ptr_u *)&local_80[8] = (void *)sub_1422a23a0;
@@ -167,7 +166,7 @@ struct s_141c86590_16 *sub_14229d970(struct class_14619bac0 *a1, uint64_t a2, ui
         v21 = a1->f0x3c_32 - 1;
     }
     v23->f0xf08_16 = v26 + 1;
-    *(uint64_u *)(v27 + ((uint64_t)(uint16_t)v26 << 3)) = a2;
+    *(ptr_u *)(v27 + ((uint64_t)(uint16_t)v26 << 3)) = a2;
     v22->f0xf6_8 = 1;
     v28 = *(ptr_u *)(a1->f0x40_64 + (v21 << 3));
     v29 = (struct s_14229d970_45 *)sub_144f2e340(*(uint64_u *)(v28->f0x80_64 + 32), v28->f0x88_32);
@@ -249,7 +248,7 @@ struct s_141c86590_16 *sub_14229d970(struct class_14619bac0 *a1, uint64_t a2, ui
         if (v51 != 0) {
             ((fn_t)v51)(((uint64_t)v50 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v50);
+        sub_144d9c130(v50, 104);
     }
     v52 = (struct s_14229d970_53 *)sub_144f97130(104);
     if (v52 != NULL) {
@@ -297,7 +296,7 @@ struct s_141c86590_16 *sub_14229d970(struct class_14619bac0 *a1, uint64_t a2, ui
         if (v65 != 0) {
             ((fn_t)v65)(((uint64_t)v64 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v64);
+        sub_144d9c130(v64, 104);
     }
     v66 = (struct s_14229d970_58 *)sub_144f97130(104);
     if (v66 != NULL) {
@@ -343,7 +342,7 @@ struct s_141c86590_16 *sub_14229d970(struct class_14619bac0 *a1, uint64_t a2, ui
         if (v78 != 0) {
             ((fn_t)v78)(((uint64_t)v77 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v77);
+        sub_144d9c130(v77, 104);
     }
     v79 = (struct s_14229d970_63 *)sub_144f97130(104);
     if (v79 != NULL) {
@@ -390,7 +389,7 @@ struct s_141c86590_16 *sub_14229d970(struct class_14619bac0 *a1, uint64_t a2, ui
         if (v91 != 0) {
             ((fn_t)v91)(((uint64_t)v90 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v90);
+        sub_144d9c130(v90, 104);
     }
     v92 = (struct s_14229d970_68 *)sub_144f97130(104);
     if (v92 != NULL) {
@@ -436,7 +435,7 @@ struct s_141c86590_16 *sub_14229d970(struct class_14619bac0 *a1, uint64_t a2, ui
         if (v104 != 0) {
             ((fn_t)v104)(((uint64_t)v103 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v103);
+        sub_144d9c130(v103, 104);
     }
     v105 = (struct s_14229d970_73 *)sub_144f97130(104);
     if (v105 != NULL) {

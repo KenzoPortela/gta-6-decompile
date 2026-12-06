@@ -9,7 +9,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145a2faf0.h"
 
-int8_t sub_1424e5d10(struct s_1424e5d10_0 *a1)
+void sub_1424e5d10(struct s_1424e5d10_0 *a1)
 {
     int32_t v1, v3;
     uint32_t v2, v4, v7, v8, v11;
@@ -109,5 +109,5 @@ int8_t sub_1424e5d10(struct s_1424e5d10_0 *a1)
         v19 = (a1->f0x34_f32 - v18) / (a1->f0x70_f32 - v18);
         a1->f0x84_f32 = f32_fma(as_f32((uint32_t)(~(uint128_t)(uint32_t)-(int32_t)(v19 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v19)), 0, 32))), v10 - v6, v6);
     }
-    return v17;
+    return;
 }

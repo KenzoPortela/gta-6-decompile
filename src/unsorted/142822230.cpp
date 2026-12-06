@@ -8,23 +8,29 @@
 #include "unsorted/142822220.h"
 #include "unsorted/144f47310.h"
 
-void class_1462f9ae0::vf3(struct s_1400016d0_33 *a2, uint32_t a3)
+uint64_t class_1462f9ae0::vf3(struct s_1400016d0_33 *a2, uint32_t a3)
 {
-    int32_t v1;
+    uint64_t v1;
+    int32_t v2;
+    uint32_t v3;
 
-    if ((uint8_t)sub_144f47310(a2->f0x9c_32, 1) != 0) {
-        sub_140763300(((struct class_1462f9a60 *)(this)), a2, a3); return;
+    v1 = sub_144f47310(a2->f0x9c_32, 1);
+    if ((uint8_t)v1 != 0) {
+        return sub_140763300(this, a2, a3);
     }
     if (this->f0x28_8 != 1) {
-        return;
+        return v1;
     }
-    v1 = this->f0x34_32;
-    if ((uint8_t)sub_1407caee0(this->f0x30_32, (uint32_t)v1) != 0) {
-        this->vt->vf2(this, a3); return;
+    v2 = this->f0x34_32;
+    v1 = sub_1407caee0(this->f0x30_32, (uint32_t)v2);
+    if ((uint8_t)v1 != 0) {
+        return this->vt->vf2(this, a3);
     }
-    if (v1 <= -1) {
+    if (v2 <= -1) {
         this->f0x30_32 = *(uint32_u *)&g_14a02e1b4;
-        this->f0x34_32 = *(uint32_u *)&g_14abbef40;
+        v3 = *(uint32_u *)&g_14abbef40;
+        this->f0x34_32 = v3;
+        v1 = v3;
     }
-    return;
+    return v1;
 }

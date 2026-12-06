@@ -27,8 +27,8 @@ struct s_1401cc0d0_0;
 struct s_1418fb1b0_1;
 struct s_1418fb220_0;
 
-void sub_1418fb1a0(struct s_1418fb1a0_0 *a1);
-void sub_1418fb1b0(struct s_1418fb1b0_0 *a1, struct s_1418fb1b0_1 *a2);
+uint64_t sub_1418fb1a0(struct s_1418fb1a0_0 *a1);
+uint64_t sub_1418fb1b0(struct s_1418fb1b0_0 *a1, struct s_1418fb1b0_1 *a2);
 int32_t sub_1418fb220(struct s_1418fb220_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

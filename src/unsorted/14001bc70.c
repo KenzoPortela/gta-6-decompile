@@ -5,7 +5,7 @@
 #include "unsorted/144daa460.h"
 #include "unsorted/144df2420.h"
 
-void sub_14001bc70(struct s_14001bc70_0 *a1)
+uint64_t sub_14001bc70(struct s_14001bc70_0 *a1)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8;
     uint128_t local_48;
@@ -21,6 +21,5 @@ void sub_14001bc70(struct s_14001bc70_0 *a1)
     v7 = v_shuffle32x4(v6, v1, 0, 5, 2, 7);
     v8 = v_shuffle32x4(v6, v1, 4, 1, 2, 7);
     local_48 = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v5, v5, 0, 0, 0, 0)), v_shuffle32x4(v8, v8, 1, 0, 7, 6), v_fneg32x4(v_fmuladd32x4(v_shuffle32x4(v4, v4, 0, 0, 0, 0), v_shuffle64x2(v1, v6, 1, 2), v_fmuladd32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), v_shuffle32x4(v7, v7, 3, 2, 5, 4), v_fneg32x4(v_fmul32x4(v_shuffle32x4(v2, v2, 0, 0, 0, 0), v1))))));
-    sub_144e1a270(a1->f0x20_64 + 16, (void *)a1 + 0x5f70, &local_48);
-    return;
+    return sub_144e1a270(a1->f0x20_64 + 16, (void *)a1 + 0x5f70, &local_48);
 }

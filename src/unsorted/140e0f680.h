@@ -120,14 +120,14 @@ double sub_140e0f910(uint16_t a1, double a2);
 int32_t sub_140e0f9d0(struct class_1461da2d0 *a1);
 int8_t sub_140e0fa70(struct class_1461da2d0 *a1);
 double sub_140e0fad0(struct class_1461da2d0 *a1);
-uint128_t sub_140e0fb60(struct class_1461da2d0 *a1, struct s_140e0fb60_1 *a2, uint128_t a3);
+void sub_140e0fb60(struct class_1461da2d0 *a1, struct s_140e0fb60_1 *a2, uint128_t a3);
 void sub_140e0fcc0(struct class_1461da2d0 *a1);
 double sub_140e0fe70(struct class_1461da2d0 *a1);
 void *sub_140e10050(uint64_t a1);
 void *sub_140e10120(uint64_t a1);
-uint128_t sub_140e101f0(struct class_1461da2d0 *a1, struct s_140e101f0_1 *a2, uint128_t a3);
+void sub_140e101f0(struct class_1461da2d0 *a1, struct s_140e101f0_1 *a2, uint128_t a3);
 uint128_t sub_140e10310(struct s_140e10310_0 *a1, uint128_t a2);
-float sub_140e10360(struct s_140e10360_0 *a1, struct s_140e10360_1 *a2, uint128_t a3);
+void sub_140e10360(struct s_140e10360_0 *a1, struct s_140e10360_1 *a2, uint128_t a3);
 float sub_140e104d0(float a1, uint128_t a2, uint128_t a3);
 __regs_t sub_140e105a0(float a1, uint128_t a2, uint128_t a3);
 

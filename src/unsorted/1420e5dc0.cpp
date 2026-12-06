@@ -19,7 +19,7 @@ int8_t class_14660f470::vf4(struct s_14004dc20_0 *a2)
         v2 = 0;
     } else {
         v3 = *(uint16_u *)(sub_144e59150(v1->f0x9c_32) + 348);
-        v4 = *(uint32_u *)(((char *)(sub_144ef6450(v3))) + 156);
+        v4 = *(uint32_u *)(sub_144ef6450(v3) + 156);
         v2 = v4 == this->f0x14_32;
     }
     return v2;

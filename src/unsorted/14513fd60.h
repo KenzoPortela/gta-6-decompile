@@ -11,7 +11,7 @@ extern "C" {
 
 struct s_1401500c0_0;
 
-void sub_14513fd60(struct s_14513fd70_0 *a1, void *a2);
+int32_t sub_14513fd60(struct s_14513fd70_0 *a1, void *a2);
 int32_t sub_14513fd70(struct s_14513fd70_0 *a1, void *a2);
 
 #ifdef __cplusplus

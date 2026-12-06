@@ -12,13 +12,14 @@
 
 void sub_141fd4f30(void)
 {
-    uint64_t v1, v7, v12, v18, v20, v21, v22;
+    uint64_t v1, v7, v12, v18, v20, v21, v23;
     void *v2, *v3, *v8, *v9, *v10, *v13;
     uint32_t v4, v5, v11, v15, v17;
     struct s_144fc59d0_0 *v6;
     struct s_141fd4f30_32 *v14;
     int32_t v16;
     struct s_140d95680_0 *v19;
+    bool v22;
     uint64_t local_50;
     uint64_t local_48;
 
@@ -102,8 +103,9 @@ void sub_141fd4f30(void)
                 }
                 v12 = (uint32_t)v12 + 1;
                 for (;;) {
+                    v22 = (uint32_t)v12 == v11;
                     if ((uint32_t)v12 >= v11) {
-                        if ((uint32_t)v12 == v11) break;
+                        if (v22) break;
                     } else {
                         v21 = (uint32_t)v12;
                         if (*(uint64_u *)(v9 + v21 * 24) != 0) goto continue_b31;
@@ -113,10 +115,10 @@ void sub_141fd4f30(void)
                 v21 = v11;
                 v12 = v11;
             continue_b31:
-                v22 = *(uint32_u *)v10;
+                v23 = *(uint32_u *)v10;
                 local_50 = v12;
                 v14 = v9 + v21 * 24;
-            } while ((uint64_t)v14 != v22 * 24 + *(uint64_u *)v8);
+            } while ((uint64_t)v14 != v23 * 24 + *(uint64_u *)v8);
         }
     L_b18:
         sub_142d0ff50(v10);

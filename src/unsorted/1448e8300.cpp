@@ -7,7 +7,7 @@
 
 struct class_14669f9b0 *class_14669f9b0::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_14669f9b0_vtbl *)((void *)&g_14669fae0));
+    this->vt = (void *)&g_14669fae0;
     if (a2 != 0) {
         sub_1404c30c0(this, 64);
     }

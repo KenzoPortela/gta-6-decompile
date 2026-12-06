@@ -5,5 +5,5 @@
 
 void *class_1465a9410::vf1(int32_t a2)
 {
-    return ((char *)((void *)this)) + ((int64_t)a2 << 6) + 24;
+    return (void *)this + ((int64_t)a2 << 6) + 24;
 }

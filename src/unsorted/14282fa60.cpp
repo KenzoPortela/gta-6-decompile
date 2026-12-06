@@ -14,10 +14,11 @@
 void *sub_14282fa60(struct s_1450caf90_0 *a1, uint32_t a2, uint32_t a3)
 {
     struct s_14282fa60_32 *v1;
-    uint64_t v2, v3, v5, v6, v7, v9;
+    uint64_t v2, v3, v5, v6, v7, v8, v11;
     struct s_14282fa60_33 *v4;
-    bool v8;
-    void *v10, *v11;
+    bool v9;
+    uint32_t v10;
+    void *v12, *v13;
 
     if (a2 >= 10) {
         return NULL;
@@ -29,30 +30,30 @@ void *sub_14282fa60(struct s_1450caf90_0 *a1, uint32_t a2, uint32_t a3)
     v2 = (uint64_t)a2 * 104;
     v3 = *(uint64_u *)(g_1478afc88 + v2);
     if (v3 != 0) {
-        return ((void *)(((fn_t)v3)((v2 + 0x1478afc47) & 0xfffffffffffffff0, a1, v1, a3)));
+        return ((fn_t)v3)((v2 + 0x1478afc47) & 0xfffffffffffffff0, a1, v1, a3);
     }
-    v4 = ((struct class_146628a10 *)(*(ptr_u *)&g_1478b0078));
+    v4 = *(ptr_u *)&g_1478b0078;
     v5 = v4->f0x20_64;
     for (;;) {
         if ((uint32_t)v5 == 0xfffffe) break;
         v6 = (uint64_t)(uint32_t)v5 << 2;
-        v7 = v4->f0x20_64;
-        v8 = v5 == v7;
-        v4->f0x20_64 = v8 ? (*(uint32_u *)(v4->f0x28_64 + v6) & 0xffffff) | (v5 & 0xffffffff00000000) : v7;
-        if (v5 == v7) {
-            v4->f0x10_32 = v4->f0x10_32 + 1;
-            v9 = v4->f0x28_64 + v6;
-            *(uint32_u *)v9 = *(uint32_u *)v9 | v4->f0x30_32;
-            v10 = (void *)v4->f0x0_64;
-            if (v10 == NULL) break;
-            v11 = ((char *)(v10)) + v4->f0x8_32 * (uint32_t)v5;
+        v7 = (*(uint32_u *)(v4->f0x28_64 + v6) & 0xffffff) | (v5 & 0xffffffff00000000);
+        v8 = atomic_cas64((uint64_t)&v4->f0x20_64, v5, v7);
+        v9 = v5 == v8;
+        if (v5 == v8) {
+            v10 = atomic_add32((uint64_t)&v4->f0x10_32, 1);
+            v11 = v4->f0x28_64 + v6;
+            *(uint32_u *)v11 = *(uint32_u *)v11 | v4->f0x30_32;
+            v12 = (void *)v4->f0x0_64;
+            if (v12 == NULL) break;
+            v13 = v12 + v4->f0x8_32 * (uint32_t)v5;
             if (v4->f0x18_64 != 0) {
-                sub_14004c030(v4, v11);
+                sub_14004c030(v4, v13);
             }
-            ((struct class_1462f76c0 *)((struct class_1462f76c0 *)v11))->ctor_2(a1, a2, ((struct s_140141810_42 *)(v1)), (uint8_t)a3);
-            return v11;
+            ((struct class_1462f76c0 *)((struct class_1462f76c0 *)v13))->ctor_2(a1, a2, v1, (uint8_t)a3);
+            return v13;
         }
-        v5 = v8 ? v5 : v7;
+        v5 = v9 ? v5 : v8;
     }
     __trap("bp");
 }

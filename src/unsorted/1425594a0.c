@@ -24,7 +24,9 @@ uint128_t sub_1425594a0(struct s_1425594a0_0 *a1, uint32_t a2, uint128_t a3)
         return a3;
     }
     v3 = a1->f0x14_32;
-    if (v3 == -1 || v3 >= v2->f0x118_16) {
+    if (v3 == -1) {
+        v4 = NULL;
+    } else if (v3 >= v2->f0x118_16) {
         v4 = NULL;
     } else {
         v5 = *(ptr_u *)(v2->f0x110_64 + ((uint64_t)v3 << 3));

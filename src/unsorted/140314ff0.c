@@ -108,7 +108,7 @@ void sub_140314ff0(struct s_140314ff0_0 *a1, uint128_t a2)
     v78 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v77, v77, 4, 12, 5, 13, 6, 14, 7, 15), 16));
     v79 = v_fmul32x4(v_fmuladd32x4(v_shuffle64x2(v78, v78, 1, 3), 0x4200000042000000, v77), v65);
     sub_1453c6aa0(&local_c8, &local_e8, &local_d8, &local_f8);
-    v80 = (uint32_t)VCALL(v10, 16)(v10, __noarg, __noarg, &local_f8);
+    v80 = ((uint32_t (*)(FD_ANYARGS))VCALL(v10, 16))(v10, __noarg, __noarg, &local_f8);
     v81 = v_shuffle32x4(v80, v80, 0, 0, 0, 0);
     v82 = v_shuffle32x4(v_fmul32x4(v79, v79), 0, 0, 1, 2, 7);
     v83 = v_fadd32x4(v_shuffle32x4(v82, v82, 0, 2, 4, 6), v_shuffle32x4(v82, v82, 1, 3, 5, 7));

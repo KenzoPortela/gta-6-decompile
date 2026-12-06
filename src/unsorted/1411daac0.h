@@ -9,6 +9,7 @@ extern "C" {
 #define s_1411daac0_33 s_14001cf20_0
 #define s_1411daac0_34 s_140001440_34
 #define s_1411daac0_35 s_140003a10_33
+#define s_1411dabc0_16 s_140544730_49
 #define s_1411dabc0_32 s_140544730_49
 #define s_1411dabf0_32 s_140031d50_32
 #define s_1411dabf0_33 s_1401774e0_33

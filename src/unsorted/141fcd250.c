@@ -9,8 +9,8 @@ int8_t sub_141fcd250(void)
 {
     uint32_t v1;
     struct s_141fcd250_32 *v2;
-    uint64_t v3, v4, v5, v6;
-    void *v7;
+    uint64_t v3, v4, v5, v6, v7;
+    void *v8, *v9;
 
     v1 = *(uint32_u *)&g_1498f6ae4;
     if (v1 != 0) {
@@ -21,20 +21,22 @@ int8_t sub_141fcd250(void)
         if (v4 == 0 || (int32_t)v2->f0x74_32 < 0) {
             return v5;
         }
-        v6 = 0;
-        v7 = (void *)v2 + 404;
+        v6 = v3 - 1;
+        v7 = 0;
+        v8 = (void *)v2 + 404;
         for (;;) {
-            if (v3 - 1 == v6) {
-                v6 = v3;
+            if (v6 == v7) {
+                v7 = v3;
                 break;
             }
-            v5 = sub_140b961d0(*(uint32_u *)(v7 - 4));
-            v6 = v6 + 1;
+            v5 = sub_140b961d0(*(uint32_u *)(v8 - 4));
+            v7 = v7 + 1;
             if (v5 == 0) break;
-            if (*(int32_u *)v7 < 0) break;
-            v7 = v7 + 288;
+            v9 = v8 + 288;
+            if (*(int32_u *)v8 < 0) break;
+            v8 = v9;
         }
-        v5 = (v5 & 0xffffffffffffff00) | (uint8_t)(v6 < v3);
+        v5 = (v5 & 0xffffffffffffff00) | (uint8_t)(v7 < v3);
     } else {
         v5 = 0;
     }

@@ -3,9 +3,9 @@
 #include "unsorted/140f491d0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/14000aa70.h"
+#include "unsorted/140035fd0.h"
 #include "unsorted/14004bd60.h"
 #include "unsorted/14006aa70.h"
-#include "unsorted/14006bd80.h"
 #include "unsorted/1400856c0.h"
 #include "unsorted/1400f0e10.h"
 #include "unsorted/14011d5f0.h"
@@ -31,20 +31,21 @@ void sub_140f491d0(struct s_140f491d0_0 *a1, struct s_140f491d0_1 *a2)
     uint64_t v2, v10, v20;
     uint32_t v3, v18, v19, v25;
     v256_t v4;
-    uint128_t v5, v9, v29;
+    uint128_t v5, v9, v30;
     float v6, v11, v15, v17;
     struct s_140f491d0_39 *v7;
     struct s_140f491d0_40 *v8;
     struct s_140f491d0_34 *v12;
     struct s_140f491d0_51 *v13;
-    uint8_t v14, v21, v30;
+    uint8_t v14, v21, v31;
     struct s_140f491d0_1 *v16;
     struct s_140f491d0_44 *v22;
     struct s_140f491d0_45 *v23;
     struct s_140f491d0_46 *v24;
-    struct s_140f491d0_48 *v26;
-    struct s_140f491d0_49 *v27;
-    struct s_140f491d0_50 *v28;
+    bool v26;
+    struct s_140f491d0_48 *v27;
+    struct s_140f491d0_49 *v28;
+    struct s_140f491d0_50 *v29;
     uint64_t local_a0;
     uint64_t local_98;
     uint32_t local_8c;
@@ -162,30 +163,31 @@ void sub_140f491d0(struct s_140f491d0_0 *a1, struct s_140f491d0_1 *a2)
     a2->f0x68_64 = v23->f0x68_64;
     v24 = (struct s_140f491d0_46 *)sub_140f49760(a1);
     v25 = a1->f0x31c_32;
+    v26 = ((uint8_t)v25 & 7) == 0;
     if (v24 == NULL) {
         return;
     }
-    if (((((uint8_t)v25 & 7) == 0) | ((a1->f0x318_8 & 4) >> 2)) == 0) {
+    if ((v26 | ((a1->f0x318_8 & 4) >> 2)) == 0) {
         return;
     }
     if (v24->f0xe8_64 == 0) {
         return;
     }
     a1->f0x31c_32 = (v25 & 0xfffffff8) + 1;
-    v26 = (struct s_140f491d0_48 *)sub_14509f480(*(uint32_u *)(v24->f0xe8_64 + 156));
-    v27 = (struct s_140f491d0_49 *)local_a0;
-    if (v26 == NULL) {
+    v27 = (struct s_140f491d0_48 *)sub_14509f480(*(uint32_u *)(v24->f0xe8_64 + 156));
+    v28 = (struct s_140f491d0_49 *)local_a0;
+    if (v27 == NULL) {
         return;
     }
-    v28 = (struct s_140f491d0_50 *)sub_144e9db80(v26->f0x14_32, v26->f0x18_64, v27->f0xa0_32);
-    if (v28 != NULL) {
-        a2->f0x68_64 = *(uint64_u *)v28->f0x0_64;
-        __unknown("unlifted vcvtps2ph",   v28->f0x10_32,   &v29);
-        a2->f0x6c_16 = v29;
-        v30 = v28->f0x27_8 & 8;
-        a1->f0x318_8 = (a1->f0x318_8 & 0xfb) | (v30 >> 1);
-        if (v30 != 0) {
-            a1->f0x380_32 = v28->f0xc_32;
+    v29 = (struct s_140f491d0_50 *)sub_144e9db80(v27->f0x14_32, v27->f0x18_64, v28->f0xa0_32);
+    if (v29 != NULL) {
+        a2->f0x68_64 = *(uint64_u *)v29->f0x0_64;
+        __unknown("unlifted vcvtps2ph",   v29->f0x10_32,   &v30);
+        a2->f0x6c_16 = v30;
+        v31 = v29->f0x27_8 & 8;
+        a1->f0x318_8 = (a1->f0x318_8 & 0xfb) | (v31 >> 1);
+        if (v31 != 0) {
+            a1->f0x380_32 = v29->f0xc_32;
         }
         a1->f0x31c_32 = (a1->f0x31c_32 & 0xfffffff8) | 2;
     }

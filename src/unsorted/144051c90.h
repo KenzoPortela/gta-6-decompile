@@ -31,7 +31,7 @@ void sub_144051c90(uint64_t a1, struct s_144051c90_1 *a2);
 void sub_144051cd0(void *a1, uint32_t a2);
 struct class_14659e650 *sub_144051d40(void);
 struct class_14659e650 *sub_144051d50(void);
-void sub_144051d60(void);
+struct s_145af7500_0 *sub_144051d60(void);
 void sub_144051d90(uint64_t a1, struct s_145af7500_0 *a2);
 void sub_144051da0(uint64_t a1, struct s_144051da0_1 *a2);
 

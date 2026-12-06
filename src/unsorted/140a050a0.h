@@ -3,7 +3,9 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140a05220_32 s_140008a30_3
+#define s_140a05220_16 s_140008a30_3
+#define s_140a05220_32 s_140a05220_16
+#define s_140a055f0_32 s_140a055f0_16
 
 #define FD_SLOTS_class_1465c0c80 \
     fn_t vf0; \
@@ -45,7 +47,7 @@ _Static_assert(sizeof(struct class_1465c0c80_vtbl) == 112, "");
     union { uint32_t f0x8c_32; float f0x8c_f32; };
 struct class_1465c0c80 { union { struct class_1465c0c80_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465c0c80 
 #ifdef __cplusplus
-float sub_140a05310(uint128_t a2, uint128_t a3); float sub_140a05380(uint8_t a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7); float sub_144212860(float a2); struct class_1465c0c80 * ctor(); struct class_1465c0c80 * deleting_dtor(uint32_t a2); void sub_140a050a0(); void sub_140a05140(); void sub_140a05220(void *a2, void *a3, uint128_t a4); void vf1(void *a2); void vf10(); void vf2(void *a2); void vf3(void *a2); void vf4(void *a2);
+struct class_1465c0c80 * ctor(); struct class_1465c0c80 * deleting_dtor(uint32_t a2); uint64_t vf1(void *a2); uint64_t vf2(void *a2); uint64_t vf3(void *a2); uint64_t vf4(void *a2); void sub_140a050a0(); void sub_140a05140(); void sub_140a05220(void *a2, void *a3, uint128_t a4); void sub_140a05310(uint128_t a2, uint128_t a3); void sub_140a05380(uint8_t a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint32_t a7); void sub_144212860(float a2); void vf10(); void vf10(uint64_t x1);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465c0c80) == 144, "");
@@ -56,13 +58,13 @@ struct s_140a05140_32 {
     uint8_t f0x1c_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140a05140_32) == 29, "");
-struct s_140a055f0_32 {
+struct s_140a055f0_16 {
     uint8_t _pad_0x0[24];
     union { uint32_t f0x18_32; float f0x18_f32; };
     uint8_t _pad_0x1c[1];
     uint8_t f0x1d_8;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140a055f0_32) == 30, "");
+_Static_assert(sizeof(struct s_140a055f0_16) == 30, "");
 #define s_140a050a0_0 class_1465c0c80
 #define s_140a05140_0 class_1465c0c80
 #define s_140a05220_0 class_1465c0c80

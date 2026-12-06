@@ -4,7 +4,7 @@
 #include "unsorted/142d0f2a0.h"
 #include "unsorted/1439f4620.h"
 
-void class_1463541a0::vf6()
+uint64_t class_1463541a0::vf6()
 {
-    sub_1439fb6d0(this->f0x80_32); return;
+    return sub_1439fb6d0(this->f0x80_32);
 }

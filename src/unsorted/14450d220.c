@@ -38,7 +38,7 @@ uint64_t sub_14450d220(struct s_14450d220_0 *a1)
     if (v5->f0xf8_32 != 0) {
         v7 = (void *)((fn_t)*(uint64_u *)(*(uint64_u *)&g_14aad5eb0 + 104))(&g_14aad5eb0, (void *)v5 + 240, 0);
         if (v7 != NULL) {
-            if ((uint8_t)VCALL(v7, 21)(v7, 60, v5->f0x6c_32, 0, 0)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 21))(v7, 60, v5->f0x6c_32, 0, 0)   != 0) {
                 return v6;
             }
         }

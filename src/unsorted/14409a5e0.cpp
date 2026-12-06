@@ -1,12 +1,12 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14409a5e0.h"
+#include "unsorted/1400f5270.h"
 #include "unsorted/1402a7ce0.h"
-#include "unsorted/1402f0b40.h"
 #include "unsorted/144088ab0.h"
 #include "unsorted/144089bd0.h"
 
-uint64_t class_1465a2ac0::vf4(struct s_1402fe490_32 *a2)
+uint64_t class_1465a2ac0::vf4(struct s_1400f5270_32 *a2)
 {
     uint64_t v1;
     uint32_t v2;
@@ -14,7 +14,7 @@ uint64_t class_1465a2ac0::vf4(struct s_1402fe490_32 *a2)
     if ((uint8_t)((struct class_1465a28e0 *)((struct class_1465a28e0 *)this))->vf4(a2) == 0) {
         v1 = 0;
     } else {
-        v2 = movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)(((char *)((void *)a2)) + 32), *(uint128_u *)(((char *)((void *)this)) + 32)));
+        v2 = movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)((void *)a2 + 32), *(uint128_u *)((void *)this + 32)));
         v1 = ((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)((~(uint8_t)v2 & 7) == 0);
     }
     return v1;

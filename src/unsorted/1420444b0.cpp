@@ -12,9 +12,9 @@ int8_t class_1464fd0d0::vf4(struct s_14004dc20_0 *a2)
     uint64_t v2, v3;
 
     v1 = (struct s_140263e20_0 *)sub_144e6ea00(a2, this->f0x10_32);
-    v2 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
+    v2 = sub_144e6ea00(a2, this->f0x14_32);
     if (v1 != NULL && v2 != 0) {
-        v3 = sub_140263e20(v1, ((void *)(v2)));
+        v3 = sub_140263e20(v1, v2);
         if ((uint8_t)v3 != 0) {
             return 1;
         }

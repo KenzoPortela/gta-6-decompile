@@ -70,7 +70,7 @@ struct s_144ebb7c0_0 *sub_144ebb7c0(struct s_144ebb7c0_0 *a1, uint32_t a2, uint3
 int8_t sub_144ebb810(struct s_144ebb890_0 *a1, struct s_144ebb890_0 *a2, struct s_144ebb890_0 *a3, uint8_t a4);
 int32_t sub_144ebb890(struct s_144ebb890_0 *a1);
 uint64_t sub_144ebb8a0(struct s_144ebb720_0 *a1, struct s_144ebb8a0_1 *a2);
-float sub_144ebb950(float a1, void *a2, void *a3, void *a4);
+void sub_144ebb950(float a1, void *a2, void *a3, void *a4);
 float sub_144ebb9a0(uint128_t a1, uint8_t a2);
 uint128_t sub_144ebba60(uint128_t a1);
 void sub_144ebbba0(struct class_14652bd10 *a1);

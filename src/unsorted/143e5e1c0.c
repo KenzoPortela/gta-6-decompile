@@ -3,7 +3,7 @@
 #include "unsorted/143e5e1c0.h"
 #include "unsorted/143cec850.h"
 
-void sub_143e5e1c0(void)
+int8_t sub_143e5e1c0(void)
 {
-    sub_143cec850(); return;
+    return sub_143cec850();
 }

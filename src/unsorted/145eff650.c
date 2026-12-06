@@ -6,10 +6,10 @@
 
 void *sub_145eff650(uint32_t a1)
 {
-    uint32_t v1, v2, v3, v4, v8, v10;
+    uint32_t v1, v2, v3, v4, v8, v11;
     uint64_t v5, v6;
-    void *v7;
-    uint8_t v9, v11;
+    void *v7, *v10;
+    uint8_t v9, v12;
 
     v1 = *(uint32_u *)&g_1498f7830;
     if (v1 == 0) {
@@ -27,13 +27,14 @@ void *sub_145eff650(uint32_t a1)
     v8 = *(uint32_u *)v7;
     v9 = v8 != 0;
     if (((v8 == a1) | (v8 == 0)) == 0) {
+        v10 = (void *)(v5 + 40);
         for (;;) {
-            v6 = ((uint32_t)((v5 + 40 + v6 * 40 - v5) >> 3) * 0xcccccccd) & v2;
+            v6 = ((uint32_t)(((uint64_t)v10 + v6 * 40 - v5) >> 3) * 0xcccccccd) & v2;
             v7 = (void *)(v5 + v6 * 40);
-            v10 = *(uint32_u *)v7;
-            v11 = v10 != 0;
-            v9 = v11;
-            if ((v11 & (v10 != a1)) == 0) {
+            v11 = *(uint32_u *)v7;
+            v12 = v11 != 0;
+            v9 = v12;
+            if ((v12 & (v11 != a1)) == 0) {
                 if (v9 == 0) {
                     v7 = NULL;
                 }

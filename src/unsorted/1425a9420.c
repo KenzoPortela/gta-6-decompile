@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/1425a9420.h"
 
-uint128_t sub_1425a9420(void *a1, float a2)
+void sub_1425a9420(void *a1, float a2)
 {
-    uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16;
+    uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15;
 
     v1 = rcpps(u128(0x43b4000043b40000, 0x43b4000043b40000));
     v2 = (uint128_t)as_u32(450.0f - a2);
@@ -21,7 +21,6 @@ uint128_t sub_1425a9420(void *a1, float a2)
     v13 = v_fmuladd32x4(v_fmul32x4(v10, v9), v_fmuladd32x4(v10, v_fmuladd32x4(v10, u128(0xb94c8c6eb94c8c6e, 0xb94c8c6eb94c8c6e), u128(0x3c0883423c088342, 0x3c0883423c088342)), u128(0xbe2aaaa1be2aaaa1, 0xbe2aaaa1be2aaaa1)), v9);
     v14 = v_select32x4(v_eq32x4(v12, 0), v13, v11);
     v15 = v_select32x4(v_sub32x4(0, v12), v13, v11);
-    v16 = v_shuffle32x4(v_select32x4(v_eq32x4(v_sub32x4(v7, v_eq32x4(v6, v6)) & u128(0x200000002, 0x200000002), 0), v15, v15 ^ u128(0x8000000080000000, 0x8000000080000000)), v_select32x4(v_eq32x4(v7 & u128(0x200000002, 0x200000002), 0), v14, v14 ^ u128(0x8000000080000000, 0x8000000080000000)), 0, 4, -1, -1);
-    *(uint128_t *)a1 = v16;
-    return v16;
+    *(uint128_t *)a1 = v_shuffle32x4(v_select32x4(v_eq32x4(v_sub32x4(v7, v_eq32x4(v6, v6)) & u128(0x200000002, 0x200000002), 0), v15, v15 ^ u128(0x8000000080000000, 0x8000000080000000)), v_select32x4(v_eq32x4(v7 & u128(0x200000002, 0x200000002), 0), v14, v14 ^ u128(0x8000000080000000, 0x8000000080000000)), 0, 4, -1, -1);
+    return;
 }

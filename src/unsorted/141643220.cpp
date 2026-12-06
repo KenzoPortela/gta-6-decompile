@@ -11,7 +11,7 @@ struct class_1461a2c90 *class_1461a2c90::ctor()
 {
     struct class_1461a2c90 *self = this;
     ((struct class_14630f060 *)((struct class_14630f060 *)self))->ctor();
-    self->vt = ((struct class_1461a2c90_vtbl *)((void *)&g_1461a2c90));
+    self->vt = (void *)&g_1461a2c90;
     self->f0x8_64 = (uint64_t)&g_1461a2e80;
     self->f0x10_64 = (uint64_t)&g_1461a2e90;
     self->f0x18_64 = (uint64_t)&g_1461a2ea0;
@@ -25,9 +25,9 @@ struct class_1461a2c90 *class_1461a2c90::ctor()
     ((struct class_1461ac380 *)((struct class_1461ac380 *)&self->f0x180_64))->ctor();
     self->f0x180_64 = (uint64_t)&g_14658ff50;
     self->f0x1a0_32 = 0;
-    *(uint128_u *)(((char *)((void *)self)) + 400) = 0;
+    *(uint128_u *)((void *)self + 400) = 0;
     self->f0x1a4_64 = 0xffffffff;
-    *(uint128_u *)(((char *)((void *)self)) + 432) = 0;
+    *(uint128_u *)((void *)self + 432) = 0;
     self->f0x1c0_64 = 0;
     self->f0x1c8_64 = 0xffff03047f7fffff;
     self->f0x1d0_16 = 0xfffe;

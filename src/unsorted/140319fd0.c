@@ -58,11 +58,11 @@ int8_t sub_140319fd0(struct s_140319fd0_0 *a1)
             }
         }
     }
-    v12 = sub_144ebbed0(a1);
+    v12 = ((int8_t (*)(FD_ANYARGS))sub_144ebbed0)(a1, __noarg);
     if ((uint8_t)v12 == 0) {
         if (!v7) {
             v13 = sub_1450e52e0(v6 + 16, 64);
-            v12 = sub_144dc06c0((uint32_t)v13);
+            v12 = ((int32_t (*)(FD_ANYARGS))sub_144dc06c0)((uint32_t)v13, 64);
             if ((uint32_t)v12 < *(uint32_u *)&g_14a94b4c0) {
                 return 0;
             }

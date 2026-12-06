@@ -77,7 +77,7 @@ void sub_14027bb00(struct s_14027bb00_0 *a1, void *a2)
         v47 = *(uint32_u *)&local_a8[48];
         v48 = *(uint32_u *)&local_a8[52];
         *(uint32_u *)&local_a8[28] = v41;
-        if (__builtin_expect(!!(v24 == 2), 1)) {
+        if (v24 == 2) {
             v49 = *(ptr_u *)&local_a8[56];
             v50 = insert128(insert128(insert128((uint128_t)v37, *(uint32_u *)&local_a8[32], 32, 32), *(uint32_u *)&local_a8[28], 64, 32), v44, 96, 32);
             v51 = *(v256_t *)&g_14615c780;

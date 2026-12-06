@@ -26,7 +26,7 @@ void sub_145cc0550(struct s_145cc0550_0 *a1, struct s_145cc0550_1 *a2)
     if (a1->f0x0_64 == 0) {
         return;
     }
-    if ((uint8_t)VCALL(a2, 22)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 22))(a2)   == 0) {
         return;
     }
     v1 = a1->f0x1c_32;

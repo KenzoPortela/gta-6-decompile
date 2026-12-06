@@ -12,7 +12,7 @@
 
 int32_t sub_141fabb00(void *a1, uint32_t a2, uint8_t a3)
 {
-    uint64_t v1, v13, v14;
+    uint64_t v1, v13, v15;
     struct s_141fabb00_32 *v2;
     struct s_141fabb00_34 *v3;
     struct s_141fabb00_36 *v4;
@@ -21,7 +21,7 @@ int32_t sub_141fabb00(void *a1, uint32_t a2, uint8_t a3)
     struct s_141fabb00_37 *v7;
     void *v11;
     struct s_141fabb00_35 *v12;
-    uint8_t v15;
+    uint8_t v14;
     uint8_t local_11;
 
     local_11 = 0;
@@ -79,17 +79,16 @@ int32_t sub_141fabb00(void *a1, uint32_t a2, uint8_t a3)
         if (v13 == 0) {
             return 0;
         }
+        v14 = 1;
         if (v3 == NULL) {
-            v14 = (v13 & 0xffffffffffffff00) | 1;
+            v15 = (v13 & 0xffffffffffffff00) | 1;
         } else {
-            v14 = (v13 & 0xffffffffffffff00) | (uint8_t)(v3->f0x1058_8 == 5);
+            v15 = (v13 & 0xffffffffffffff00) | (uint8_t)(v3->f0x1058_8 == 5);
         }
         if (v4 != NULL) {
-            v15 = v4->f0x1058_8 == 5;
-        } else {
-            v15 = 1;
+            v14 = v4->f0x1058_8 == 5;
         }
-        return (v14 & 0xffffffffffffff00) | ((uint8_t)v14 & v15);
+        return (v15 & 0xffffffffffffff00) | ((uint8_t)v15 & v14);
     }
     return (__clobbered_rcx & 0xffffffffffffff00) | local_11;
 }

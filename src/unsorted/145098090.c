@@ -9,8 +9,8 @@ int8_t sub_145098090(struct s_145098110_0 *a1, struct s_145098090_1 *a2)
     uint32_t v1;
     uint8_t v2;
     struct s_145098110_1 *v3;
-    uint64_t v4, v5;
-    struct s_145098110_1 *v6;
+    uint64_t v4, v5, v6;
+    struct s_145098110_1 *v7;
 
     v1 = a2->f0x4_32;
     if (v1 == 0) {
@@ -21,19 +21,20 @@ int8_t sub_145098090(struct s_145098110_0 *a1, struct s_145098090_1 *a2)
         if ((uint8_t)v4 != 0) {
             v2 = 1;
         } else {
-            v5 = 0;
-            v6 = (void *)v3 + 224;
+            v5 = (uint64_t)v1 - 1;
+            v6 = 0;
+            v7 = (void *)v3 + 224;
             for (;;) {
-                if ((uint64_t)v1 - 1 == v5) {
-                    v5 = v1;
+                if (v5 == v6) {
+                    v6 = v1;
                     break;
                 }
-                v4 = sub_145098110(a1, v6);
-                v5 = v5 + 1;
+                v4 = sub_145098110(a1, v7);
+                v6 = v6 + 1;
                 if ((uint8_t)v4 != 0) break;
-                v6 = (void *)v6 + 224;
+                v7 = (void *)v7 + 224;
             }
-            v2 = v5 < v1;
+            v2 = v6 < v1;
         }
     }
     return v2;

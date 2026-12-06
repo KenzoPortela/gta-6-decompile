@@ -16,19 +16,19 @@ void class_1461a1ac0::vf26()
 
     ((struct class_146310470 *)((struct class_146310470 *)this))->vf26();
     this->f0x208_64 = (uint64_t)this;
-    sub_141c71b80(((struct class_146351d60 *)(((char *)((void *)this)) + 504)), this->f0x1d0_32);
+    sub_141c71b80((void *)this + 504, this->f0x1d0_32);
     this->f0x300_32 = *(uint32_u *)&g_14a943788;
     v1 = (struct s_145949be0_0 *)this->f0x1e8_64;
     if (v1 != NULL) {
-        sub_145949be0(v1, ((struct class_146310f80 *)(this)));
+        sub_145949be0(v1, this);
     }
     v2 = (struct s_145949be0_0 *)this->f0x1f0_64;
     if (v2 != NULL) {
-        sub_145949be0(v2, ((struct class_146310f80 *)(this)));
+        sub_145949be0(v2, this);
     }
     this->f0x2d8_64 = 0;
-    this->f0x2d0_64 = ((uint64_t)(sub_1457daf00(this, ((uint64_t)(sub_1422bc5a0)), 0, ((char *)((void *)this)) + 728)));
-    sub_145949bf0(((struct s_142a82f80_0 *)(((char *)((void *)this)) + 672)), ((struct s_142a82f80_32 *)(((char *)((void *)this)) + 720))); return;
+    this->f0x2d0_64 = sub_1457daf00(this, sub_1422bc5a0, 0, (void *)this + 728);
+    sub_145949bf0((void *)this + 672, (void *)this + 720); return;
 }
 
 void sub_145949be0(struct s_145949be0_0 *a1, struct class_146310f80 *a2)
@@ -45,8 +45,7 @@ void sub_145949bf0(struct s_145949bf0_0 *a1, struct s_145949bf0_1 *a2)
     if (a2 == NULL) {
         return;
     }
-    v1 = a2->f0x20_64;
-    a2->f0x20_64 = v1 == 0 ? (uint64_t)&a1->f0x10_64 : v1;
+    v1 = atomic_cas64((uint64_t)&a2->f0x20_64, 0, (uint64_t)&a1->f0x10_64);
     if (-v1 != 0) {
         return;
     }

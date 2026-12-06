@@ -4,7 +4,7 @@
 #include "unsorted/140e49db0.h"
 #include "unsorted/1423dd4f0.h"
 
-uint128_t sub_14213c340(void *a1, uint32_t a2)
+void sub_14213c340(void *a1, uint32_t a2)
 {
     struct s_14213c340_32 *v1;
     uint128_t v2;
@@ -13,18 +13,18 @@ uint128_t sub_14213c340(void *a1, uint32_t a2)
     v1 = (struct s_14213c340_32 *)sub_140e49db0(a2);
     if (v1 == NULL) {
         *(uint128_t *)a1 = 0;
-        return 0;
+        return;
     }
-    if ((uint8_t)VCALL(v1, 7)(v1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 7))(v1)   != 0) {
         sub_1423dd4f0(v1->f0x60_64, &local_28);
         v2 = local_28;
     } else {
-        if ((uint8_t)VCALL(v1, 17)(v1, &local_28)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 17))(v1, &local_28)   == 0) {
             *(uint128_t *)a1 = 0;
-            return 0;
+            return;
         }
         v2 = local_28;
     }
     *(uint128_t *)a1 = v2;
-    return v2;
+    return;
 }

@@ -33,9 +33,9 @@ void class_1461a3e80::sub_1422b6340()
     }
     if (this->f0x22d_8 == 0 && this->f0x214_32 == 0) {
         this->sub_14597f1c0();
-        sub_1406c5220(((struct s_14052fd40_0 *)(((char *)((void *)this)) + 664)), this->f0x1a4_32);
+        sub_1406c5220((void *)this + 664, this->f0x1a4_32);
     }
-    sub_14538eaf0(((struct s_140185980_3 *)(local_38)));
-    sub_140594980(((struct s_14052fd70_32 *)(this->f0x2a0_64)), ((uint64_t)(local_38)));
+    sub_14538eaf0(local_38);
+    sub_140594980(this->f0x2a0_64);
     return;
 }

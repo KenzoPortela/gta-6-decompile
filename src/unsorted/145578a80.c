@@ -44,14 +44,14 @@ void sub_145578a80(struct s_145578a80_0 *a1, uint128_t a2)
     }
     local_78 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_78, local_68);
-    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_68, 0,   &v3);
+    sub_144e75ec0(local_68, 0,   &v3);
     v4 = v2->f0xf8_f32;
     v5 = v4 * v4;
     if (as_f32((uint32_t)v3) > v5) {
         return;
     }
     v6 = v2->f0x100_32;
-    if ((uint8_t)VCALL(a1, 81)(a1, v5)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 81))(a1, v5)   == 0) {
         return;
     }
     sub_14006e840(VCALL(a1, 21)(a1), local_80, v6);

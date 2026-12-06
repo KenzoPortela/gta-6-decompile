@@ -4,7 +4,7 @@
 #include "unsorted/140005970.h"
 #include "unsorted/14001ae10.h"
 
-void class_146614a50__vf4(uint64_t a1)
+int8_t class_146614a50__vf4(uint64_t a1)
 {
-    sub_140005970((a1 & 0xffffffffffffff00) | *(uint8_t *)(*(uint64_u *)&g_14ab7ef10 + 610)); return;
+    return sub_140005970((a1 & 0xffffffffffffff00) | *(uint8_t *)(*(uint64_u *)&g_14ab7ef10 + 610));
 }

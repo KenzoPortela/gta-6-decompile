@@ -29,15 +29,16 @@ void sub_1418e9060(struct s_1418e90a0_0 *a1)
 void sub_1418e9070(struct s_1418e9070_0 *a1)
 {
     int32_t v1;
-    uint32_t v2;
+    uint32_t v2, v3;
 
     v1 = a1->f0x24_32 - 1;
     if (v1 > -1) {
         v2 = v1;
         for (;;) {
             sub_1457d9520(a1, v2);
+            v3 = v2 - 1;
             if (v2 == 0) break;
-            v2 = v2 - 1;
+            v2 = v3;
         }
     }
     return;
@@ -103,10 +104,10 @@ void sub_1418e91b0(struct s_1418e91b0_0 *a1)
     sub_1418e91f0(v1); return;
 }
 
-void sub_1418e91f0(struct s_1418e91f0_0 *a1)
+uint64_t sub_1418e91f0(struct s_1418e91f0_0 *a1)
 {
     a1->f0xd8_64 = 0;
-    sub_1408743a0(a1); return;
+    return sub_1408743a0(a1);
 }
 
 void sub_1418e9200(void *a1, struct s_1418e9200_1 *a2)
@@ -123,7 +124,7 @@ void sub_1418e9200(void *a1, struct s_1418e9200_1 *a2)
 
 void sub_1418e9250(struct s_1418e9250_0 *a1, uint64_t a2)
 {
-    a1->f0xd8_64 = a2;
+    (void)(atomic_xchg64((uint64_t)&a1->f0xd8_64, a2));
     if (a2 == 0) {
         sub_1408743a0(a1); return;
     }

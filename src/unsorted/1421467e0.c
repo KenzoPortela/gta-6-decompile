@@ -13,7 +13,7 @@ int32_t sub_1421467e0(uint8_t a1)
 
     v1 = *(ptr_u *)&g_14ab739c0;
     if (a1 != 0) {
-        sub_144f61e80(&local_14);
+        sub_144f61e80(&local_14, 0);
         v2 = local_14;
     } else {
         v2 = 0;

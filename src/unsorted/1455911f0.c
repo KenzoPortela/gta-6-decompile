@@ -3,7 +3,7 @@
 #include "unsorted/1455911f0.h"
 #include "unsorted/140087040.h"
 
-void sub_1455911f0(struct s_1455911f0_0 *a1, uint64_t a2, void *a3, void *a4, uint64_t a5)
+uint64_t sub_1455911f0(struct s_1455911f0_0 *a1, uint64_t a2, void *a3, void *a4, uint64_t a5)
 {
     struct s_1455911f0_32 *v1;
     struct s_140087040_2 *v2;
@@ -21,7 +21,7 @@ void sub_1455911f0(struct s_1455911f0_0 *a1, uint64_t a2, void *a3, void *a4, ui
     v4 = (struct s_140087040_2 *)v1->f0x18_64;
     v5 = *(uint64_u *)(a1->f0x0_64 + 568);
     if (v5 != (uint64_t)sub_140087040) {
-        ((fn_t)v5)(a1, a4, v4); return;
+        return ((fn_t)v5)(a1, a4, v4);
     }
-    sub_140087040(a1, a4, v4); return;
+    return sub_140087040(a1, a4, v4);
 }

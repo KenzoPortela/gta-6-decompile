@@ -34,11 +34,11 @@ void *class_1464781d0::vf1(void *a2, struct s_14002dec0_36 *a3)
         *(ptr_u *)&local_40[16] = (void *)sub_1401167b0;
         *(ptr_u *)&local_99[81] = (void *)sub_140004380;
         *(ptr_u *)&local_40[24] = (void *)sub_140004380;
-        v3 = (struct s_143609060_33 *)sub_14203ea20(((struct s_14203ea20_0 *)(v1->f0x18_64)), local_40);
+        v3 = (struct s_143609060_33 *)sub_14203ea20(v1->f0x18_64, local_40);
         if (v3 == NULL) {
-            sub_140fd1380(((struct s_140fd1380_0 *)(v1->f0x18_64)), a2);
-        } else if ((uint8_t)VCALL(v3, 1)(v3, 0xa97e88aa)   == 0) {
-            sub_140fd1380(((struct s_140fd1380_0 *)(v1->f0x18_64)), a2);
+            sub_140fd1380(v1->f0x18_64, a2);
+        } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0xa97e88aa)   == 0) {
+            sub_140fd1380(v1->f0x18_64, a2);
         } else {
             *(uint32_u *)a2 = v3->f0xc_32;
         }

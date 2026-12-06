@@ -41,9 +41,10 @@ int8_t sub_141b112f0(struct s_141b112f0_0 *a1, struct s_141b112f0_1 *a2, uint128
     struct s_14583d7a0_2 *v1;
     uint32_t v2;
     struct s_141b112f0_33 *v3;
-    uint64_t v4, v5, v6, v7, v8, v9;
-    void *v10, *v11;
-    uint8_t v12;
+    uint64_t v4, v5, v6, v8, v9, v10;
+    uint16_t v7, v15;
+    void *v11, *v12;
+    uint8_t v13, v14;
 
     v1 = (struct s_14583d7a0_2 *)a5;
     v2 = f32_to_i64_trunc(f32_round_ceil(a4 / f32_max_x86(0.04f, *(float_u *)(a1->f0x0_64 + 72))));
@@ -61,29 +62,29 @@ int8_t sub_141b112f0(struct s_141b112f0_0 *a1, struct s_141b112f0_1 *a2, uint128
         do {
             v5 = v4 + 1;
             v6 = *(uint64_u *)((void *)a2 + (v4 << 3) + 16) + 8;
-            *(uint16_u *)v6 = *(uint16_u *)v6 + 1;
+            v7 = atomic_add16(v6, 1);
             v4 = v5;
         } while (v4 < a2->f0xa_8);
     }
-    v7 = 0;
     v8 = 0;
+    v9 = 0;
     do {
-        v9 = *(uint64_u *)(a1->f0x8_64 + 8) + v7;
-        *(ptr_u *)v9 = (void *)sub_144367510;
-        *(uint32_u *)(v9 + 8) = 0;
-        v10 = (void *)(v9 + 12);
-        *(uint16_u *)v10 = 4096;
-        *(ptr_u *)(v9 + 24) = a1;
-        *(uint32_u *)(v9 + 32) = v8;
-        v8 = v8 + 1;
-        *(uint8_t *)v10 = a2->f0xc_8;
-        v11 = (void *)(v9 + 10);
-        v12 = *(uint8_t *)v11 + 1;
-        *(uint8_t *)v11 = v12;
-        *(ptr_u *)(v9 + ((uint64_t)v12 << 3) + 8) = a2;
-        a2->f0x8_16 = a2->f0x8_16 + 1;
-        v7 = v7 + 40;
-    } while (v2 != v8);
+        v10 = *(uint64_u *)(a1->f0x8_64 + 8) + v8;
+        *(ptr_u *)v10 = (void *)sub_144367510;
+        *(uint32_u *)(v10 + 8) = 0;
+        v11 = (void *)(v10 + 12);
+        *(uint16_u *)v11 = 4096;
+        *(ptr_u *)(v10 + 24) = a1;
+        *(uint32_u *)(v10 + 32) = v9;
+        v9 = v9 + 1;
+        *(uint8_t *)v11 = a2->f0xc_8;
+        v12 = (void *)(v10 + 10);
+        v13 = atomic_add8((uint64_t)v12, 1);
+        v14 = v13 + 1;
+        *(ptr_u *)(v10 + ((uint64_t)v14 << 3) + 8) = a2;
+        v15 = atomic_add16((uint64_t)&a2->f0x8_16, 1);
+        v8 = v8 + 40;
+    } while (v2 != v9);
     return v2 > 1;
 }
 

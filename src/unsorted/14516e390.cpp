@@ -28,7 +28,7 @@ void class_146678e00::vf2(struct s_140014c20_0 *a2)
             }
             switch ((uint64_t)v4) {
             case 0: case 4:
-                sub_144ea36a0(((struct class_146675d60 *)(this))); return;
+                sub_144ea36a0(this, 52); return;
             case 1:
                 this->f0x28_8 = this->f0x28_8 | 4;
                 return;
@@ -42,10 +42,10 @@ void class_146678e00::vf2(struct s_140014c20_0 *a2)
             }
         }
         v5 = this->f0x28_8;
+        v3 = v5;
         if ((v5 & 1) == 0) {
             return;
         }
-        v3 = v5;
     }
     v6 = (struct s_14516e390_32 *)this->f0x8_64;
     v7 = (struct s_14516e390_33 *)v6->f0x28_64;

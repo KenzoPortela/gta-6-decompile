@@ -19,13 +19,10 @@ void sub_145a1dbf0(void)
     return;
 }
 
-uint128_t sub_145a1dc30(void *a1)
+void sub_145a1dc30(void *a1)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_u *)a1;
-    *(uint128_u *)&g_14a95c780 = v1;
-    return v1;
+    *(uint128_u *)&g_14a95c780 = *(uint128_u *)a1;
+    return;
 }
 
 void sub_145a1dc40(void *a1)

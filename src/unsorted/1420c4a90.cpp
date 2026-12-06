@@ -11,7 +11,7 @@ int32_t class_1465c6d80::vf4(struct s_14004dc20_0 *a2)
     struct s_1420c4a90_33 *v2;
     bool v4;
 
-    v1 = *(uint32_u *)(((char *)(sub_144e6ea00(a2, 0))) + 156);
+    v1 = *(uint32_u *)(sub_144e6ea00(a2, 0) + 156);
     v2 = (struct s_1420c4a90_33 *)sub_144dd7540(v1);
     if (v2 == NULL) {
         return 0;

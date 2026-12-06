@@ -97,12 +97,12 @@ void sub_145ad0ea0(void);
 void sub_145ad0f00(void);
 void sub_145ad0fc0(void);
 void sub_145ad0fe0(void);
-uint128_t sub_145ad10e0(void);
+void sub_145ad10e0(void);
 int32_t sub_145ad11e0(uint32_t a1);
-uint64_t sub_145ad11f0(uint32_t a1);
+void sub_145ad11f0(uint32_t a1);
 void sub_145ad1270(uint128_t a1, uint128_t a2, uint128_t a3);
 void sub_145ad1390(void);
-uint128_t sub_145ad1500(void);
+void sub_145ad1500(void);
 void sub_145ad1780(void);
 void sub_145ad1a60(void);
 

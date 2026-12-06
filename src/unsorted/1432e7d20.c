@@ -7,15 +7,15 @@
 #include "unsorted/1432cdca0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1432e7d20(void)
+struct s_1401bd1f0_0 *sub_1432e7d20(void)
 {
     struct s_1401bd1f0_0 *v1;
 
-    v1 = (struct s_1401bd1f0_0 *)sub_144d9c160(144);
+    v1 = (struct s_1401bd1f0_0 *)sub_144d9c160(144, 8);
     if (v1 != NULL) {
         sub_1432e7f10(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_1432e7d50(uint64_t a1, struct s_1401bd1f0_0 *a2)
@@ -26,15 +26,15 @@ void sub_1432e7d50(uint64_t a1, struct s_1401bd1f0_0 *a2)
     sub_1432e7f10(a2); return;
 }
 
-void sub_1432e7d60(uint64_t a1, struct s_1432e7d60_1 *a2)
+uint64_t sub_1432e7d60(uint64_t a1, struct s_1432e7d60_1 *a2)
 {
     struct s_1403c9020_0 *v1;
-    uint32_t v2, v5, v8, v14, v17;
-    uint64_t v3, v6, v9, v12, v15, v18;
+    uint32_t v2, v5, v8, v15, v18;
+    uint64_t v3, v6, v9, v10, v13, v16, v19;
     struct s_1403c9020_0 *v4;
-    void *v7, *v10, *v11;
-    struct s_1403c9020_0 *v13;
-    struct s_1403c9020_0 *v16;
+    void *v7, *v11, *v12;
+    struct s_1403c9020_0 *v14;
+    struct s_1403c9020_0 *v17;
 
     v1 = (struct s_1403c9020_0 *)a2->f0x88_64;
     v2 = a2->f0x84_32;
@@ -73,19 +73,20 @@ void sub_1432e7d60(uint64_t a1, struct s_1432e7d60_1 *a2)
     v7 = (void *)a2->f0x68_64;
     v8 = a2->f0x64_32;
     if (v8 != 0) {
-        v9 = 0;
+        v9 = (uint64_t)v8 * 24;
+        v10 = 0;
         do {
-            v10 = v7 + v9;
-            *(uint32_u *)(v10 + 12) = 0;
-            v11 = v10 + 16;
-            v12 = *(uint64_u *)v11;
-            if (v12 != 0) {
-                sub_144d9c130(v12);
+            v11 = v7 + v10;
+            *(uint32_u *)(v11 + 12) = 0;
+            v12 = v11 + 16;
+            v13 = *(uint64_u *)v12;
+            if (v13 != 0) {
+                sub_144d9c130(v13);
             }
-            *(uint32_u *)(v10 + 8) = 0;
-            *(uint64_u *)v11 = 0;
-            v9 = v9 + 24;
-        } while ((uint64_t)v8 * 24 != v9);
+            *(uint32_u *)(v11 + 8) = 0;
+            *(uint64_u *)v12 = 0;
+            v10 = v10 + 24;
+        } while (v9 != v10);
         v7 = (void *)a2->f0x68_64;
     }
     a2->f0x64_32 = 0;
@@ -95,43 +96,43 @@ void sub_1432e7d60(uint64_t a1, struct s_1432e7d60_1 *a2)
     a2->f0x60_32 = 0;
     a2->f0x68_64 = 0;
     sub_1432cdfb0((void *)a2 + 80);
-    v13 = (struct s_1403c9020_0 *)a2->f0x48_64;
-    v14 = a2->f0x44_32;
-    if (v14 != 0) {
-        v15 = (uint64_t)v14 << 4;
+    v14 = (struct s_1403c9020_0 *)a2->f0x48_64;
+    v15 = a2->f0x44_32;
+    if (v15 != 0) {
+        v16 = (uint64_t)v15 << 4;
         do {
-            sub_1403c9020(v13);
-            v13 = (void *)v13 + 16;
-            v15 = v15 - 16;
-        } while (v15 != 0);
-        v13 = (struct s_1403c9020_0 *)a2->f0x48_64;
+            sub_1403c9020(v14);
+            v14 = (void *)v14 + 16;
+            v16 = v16 - 16;
+        } while (v16 != 0);
+        v14 = (struct s_1403c9020_0 *)a2->f0x48_64;
     }
     a2->f0x44_32 = 0;
-    if (v13 != NULL) {
-        sub_144d9c130(v13);
+    if (v14 != NULL) {
+        sub_144d9c130(v14);
     }
     a2->f0x40_32 = 0;
     a2->f0x48_64 = 0;
-    v16 = (struct s_1403c9020_0 *)a2->f0x38_64;
-    v17 = a2->f0x34_32;
-    if (v17 != 0) {
-        v18 = (uint64_t)v17 << 4;
+    v17 = (struct s_1403c9020_0 *)a2->f0x38_64;
+    v18 = a2->f0x34_32;
+    if (v18 != 0) {
+        v19 = (uint64_t)v18 << 4;
         do {
-            sub_1403c9020(v16);
-            v16 = (void *)v16 + 16;
-            v18 = v18 - 16;
-        } while (v18 != 0);
-        v16 = (struct s_1403c9020_0 *)a2->f0x38_64;
+            sub_1403c9020(v17);
+            v17 = (void *)v17 + 16;
+            v19 = v19 - 16;
+        } while (v19 != 0);
+        v17 = (struct s_1403c9020_0 *)a2->f0x38_64;
     }
     a2->f0x34_32 = 0;
-    if (v16 != NULL) {
-        sub_144d9c130(v16);
+    if (v17 != NULL) {
+        sub_144d9c130(v17);
     }
     a2->f0x30_32 = 0;
     a2->f0x38_64 = 0;
     sub_1403c9020((void *)a2 + 32);
     sub_1403c9020((void *)a2 + 16);
-    sub_1403c9020(a2); return;
+    return sub_1403c9020(a2);
 }
 
 struct s_1401bd1f0_0 *sub_1432e7f10(struct s_1401bd1f0_0 *a1)

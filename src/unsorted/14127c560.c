@@ -3,11 +3,11 @@
 #include "unsorted/14127c560.h"
 #include "unsorted/140049600.h"
 
-int32_t sub_14127c560(void *a1, int32_t a2)
+void sub_14127c560(void *a1, int32_t a2)
 {
     uint32_t v1;
     uint64_t v2, v3;
-    int32_t v4, v5;
+    int32_t v4;
 
     v1 = *(uint32_u *)a1;
     if (v1 == -1) {
@@ -18,7 +18,6 @@ int32_t sub_14127c560(void *a1, int32_t a2)
     } else {
         v4 = v1 + 5;
     }
-    v5 = v4 / a2;
     *(uint32_u *)a1 = v4 % a2;
-    return v5;
+    return;
 }

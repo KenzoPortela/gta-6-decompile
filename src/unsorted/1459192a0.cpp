@@ -6,5 +6,5 @@
 
 int32_t class_146674170::vf144()
 {
-    return sub_141146c30(((struct s_1400016d0_33 *)(this->f0x10_64)), 1);
+    return sub_141146c30(this->f0x10_64, 1);
 }

@@ -46,10 +46,10 @@ _Static_assert(sizeof(struct class_1465ab260_vtbl) == 288, "");
 #define FD_FIELDS_class_1465ab260 FD_FIELDS_class_1465a9f20
 struct class_1465ab260 { union { struct class_1465ab260_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1465ab260 
 #ifdef __cplusplus
-struct class_1465ab260 * ctor(uint64_t a2); struct class_1465ab260 * deleting_dtor(uint32_t a2); void vf2(); void vf29(); void vf30(); void vf31(); void vf33();
+struct class_1465ab260 * ctor(uint64_t a2); struct class_1465ab260 * deleting_dtor(uint32_t a2); uint64_t vf2(); uint64_t vf29(); uint64_t vf31(); uint64_t vf33(); void vf30();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465ab260) == 1040, "");
+_Static_assert(sizeof(struct class_1465ab260) == 1640, "");
 struct s_1414c1780_33 {
     uint8_t _pad_0x0[12];
     uint64_t f0xc_64;

@@ -5,7 +5,7 @@
 #include "unsorted/14026ae90.h"
 #include "unsorted/144fdeec0.h"
 
-void class_1463ce850__vf4(uint64_t a1, struct s_140605220_1 *a2, void *a3, uint8_t a4)
+uint64_t class_1463ce850__vf4(uint64_t a1, struct s_140605220_1 *a2, void *a3, uint8_t a4)
 {
     uint64_t v1;
     uint8_t local_38[32];
@@ -15,6 +15,5 @@ void class_1463ce850__vf4(uint64_t a1, struct s_140605220_1 *a2, void *a3, uint8
     *(uint8_t *)&local_38[16] = a4;
     *(ptr_u *)local_38 = (void *)&g_146300e48;
     *(uint64_u *)&local_38[24] = v1;
-    VCALL(a3, 1)(a3, local_38);
-    return;
+    return VCALL(a3, 1)(a3, local_38);
 }

@@ -20,24 +20,21 @@ struct class_1465ea650 *class_1465ea650::deleting_dtor(uint32_t a2)
     this->vt = ((struct class_1465ea650_vtbl *)((void *)&g_1465ea650));
     v1 = (struct s_1400f2850_32 *)this->f0x40_64;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
     }
     v3 = (struct s_1400f2850_33 *)this->f0x38_64;
     if (v3 != NULL) {
-        v4 = v3->f0x10_32;
-        v3->f0x10_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1);
         }
     }
     v5 = (struct s_1400f2850_34 *)this->f0x30_64;
     if (v5 != NULL) {
-        v6 = v5->f0x10_32;
-        v5->f0x10_32 = v6 - 1;
+        v6 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
         if (v6 == 1) {
             VCALL(v5, 0)(v5, 1);
         }

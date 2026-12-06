@@ -3,12 +3,12 @@
 #include "unsorted/140d29d90.h"
 #include "unsorted/1406b1d50.h"
 
-void sub_140d29d90(struct s_140d29da0_0 *a1, uint32_t a2)
+int32_t sub_140d29d90(struct s_140d29da0_0 *a1, uint32_t a2)
 {
-    sub_140d29da0(a1, a2); return;
+    return sub_140d29da0(a1, a2);
 }
 
-void sub_140d29da0(struct s_140d29da0_0 *a1, uint32_t a2)
+int32_t sub_140d29da0(struct s_140d29da0_0 *a1, uint32_t a2)
 {
     uint64_t rax;
     uint64_t v1;
@@ -19,5 +19,5 @@ void sub_140d29da0(struct s_140d29da0_0 *a1, uint32_t a2)
         v1 = sub_1406b28f0(a2);
     }
     a1->f0x5dd_8 = v1;
-    return;
+    return v1;
 }

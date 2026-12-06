@@ -70,7 +70,7 @@ void sub_141a58b20(void *a1, uint32_t a2)
     v8 = v6;
     do {
         v9 = v7 >> 1;
-        v10 = ((char *)((void *)v8)) + ((v9 + (v7 & 0xfffffffffffffffe)) << 3);
+        v10 = (void *)v8 + ((v9 + (v7 & 0xfffffffffffffffe)) << 3);
         v11 = *(uint32_u *)v10;
         v7 = v11 > 0xff1c4626 ? v9 : ~v9 + v7;
         v8 = (struct s_141a58b20_33 *)(v11 < 0xff1c4627 ? (uint64_t)v10 + 24 : (uint64_t)v8);

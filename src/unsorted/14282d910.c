@@ -91,15 +91,18 @@ L_b18:
             v20 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v18 >> 17) & 0x1f) << 3));
             if (v20 != NULL) {
                 v21 = *(uint32_u *)(v20->f0x28_64 + (v19 << 2));
-                if (((v21 >> 17) & 0x3ff) == v18 >> 22 && (v22 = v20->f0x30_32, (v21 & v22) == v22)) {
-                    v23 = (void *)v20->f0x0_64;
-                    if (v23 != NULL) {
-                        v24 = (uint32_t)v19 * v20->f0x8_32;
-                        v4->f0xb0_32 = 1;
-                        v25 = v23 + v24;
-                        sub_145302dc0((void *)v4 + 152, v25);
-                        sub_141d05e80(v8, v25);
-                        sub_144d9dab0(&g_1478afb28); return;
+                if (((v21 >> 17) & 0x3ff) == v18 >> 22) {
+                    v22 = v20->f0x30_32;
+                    if ((v21 & v22) == v22) {
+                        v23 = (void *)v20->f0x0_64;
+                        if (v23 != NULL) {
+                            v24 = (uint32_t)v19 * v20->f0x8_32;
+                            v4->f0xb0_32 = 1;
+                            v25 = v23 + v24;
+                            sub_145302dc0((void *)v4 + 152, v25);
+                            sub_141d05e80(v8, v25);
+                            sub_144d9dab0(&g_1478afb28); return;
+                        }
                     }
                 }
             }

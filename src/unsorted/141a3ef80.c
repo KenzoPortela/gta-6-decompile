@@ -19,7 +19,7 @@
 #include "unsorted/144f21b90.h"
 #include "unsorted/14530d380.h"
 
-void class_1461b9ae0__vf19(uint64_t a1, struct s_142a22640_0 *a2)
+struct s_141a3eff0_0 *class_1461b9ae0__vf19(uint64_t a1, struct s_142a22640_0 *a2)
 {
     struct s_141a3eff0_0 *v1;
     uint32_t local_14;
@@ -27,9 +27,9 @@ void class_1461b9ae0__vf19(uint64_t a1, struct s_142a22640_0 *a2)
     sub_141a3efc0(&local_14);
     v1 = (struct s_141a3eff0_0 *)sub_141a3efd0(a2, local_14);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_141a3eff0(v1); return;
+    return sub_141a3eff0(v1);
 }
 
 void sub_141a3efc0(void *a1)
@@ -46,27 +46,36 @@ void *sub_141a3efd0(struct s_142a22640_0 *a1, uint32_t a2)
     return (void *)sub_142a22640(a1, &local_4);
 }
 
-void sub_141a3eff0(struct s_141a3eff0_0 *a1)
+uint64_t sub_141a3eff0(struct s_141a3eff0_0 *a1)
 {
     struct s_144f21d00_0 *v1;
-    struct s_1405934a0_0 *v2;
-    struct s_141a3eff0_32 *v3;
+    struct s_141a3eff0_32 *v2;
+    struct s_1405934a0_0 *v3;
+    uint64_t v4;
 
     for (;;) {
         if (a1->f0x68_16 != 0) goto continue_141a3f02f;
         v1 = (struct s_144f21d00_0 *)sub_141a3f080(a1->f0x30_64);
         sub_141a3f090(a1, v1);
-        if ((uint8_t)sub_141a3f120(a1, 0) == 0) break;
-        v2 = (struct s_1405934a0_0 *)sub_14076bf80(v1);
-        v3 = (struct s_141a3eff0_32 *)sub_141a3f1e0(a1->f0x78_64, a1->f0x80_64, v2);
-        if (v3 == NULL) break;
-        if ((uint8_t)sub_140c80b90(v3) != 0) break;
-        sub_142331360(a1, v3->f0x70_64); return;
+        v2 = (struct s_141a3eff0_32 *)sub_141a3f120(a1, 0);
+        if ((uint8_t)(uint64_t)v2 == 0) break;
+        v3 = (struct s_1405934a0_0 *)sub_14076bf80(v1);
+        v2 = (struct s_141a3eff0_32 *)sub_141a3f1e0(a1->f0x78_64, a1->f0x80_64, v3);
+        if (v2 == NULL) break;
+        v4 = sub_140c80b90(v2);
+        if ((uint8_t)v4 != 0) {
+            v2 = (struct s_141a3eff0_32 *)v4;
+            break;
+        }
+        return sub_142331360(a1, v2->f0x70_64);
     continue_141a3f02f:
         a1 = (struct s_141a3eff0_0 *)sub_141a3f180(a1);
-        if (a1 == NULL) break;
+        if (a1 == NULL) {
+            v2 = (struct s_141a3eff0_32 *)a1;
+            break;
+        }
     }
-    return;
+    return (uint64_t)v2;
 }
 
 uint64_t sub_141a3f080(struct s_14530dc70_0 *a1)

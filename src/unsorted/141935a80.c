@@ -4,11 +4,13 @@
 #include "unsorted/1405618f0.h"
 #include "unsorted/144e58ce0.h"
 
-void sub_141935a80(struct s_141935a80_0 *a1)
+int32_t sub_141935a80(struct s_141935a80_0 *a1)
 {
-    sub_141935aa0(a1);
+    uint64_t v1;
+
+    v1 = sub_141935aa0(a1);
     a1->f0x19d7_8 = a1->f0x19d7_8 & 0xfc;
-    return;
+    return v1;
 }
 
 int32_t sub_141935aa0(struct s_141935aa0_0 *a1)

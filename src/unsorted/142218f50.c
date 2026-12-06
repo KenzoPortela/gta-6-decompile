@@ -120,7 +120,7 @@ int8_t sub_142218f50(void *a1, struct s_142218f50_1 *a2, uint8_t a3, uint8_t a4)
         *(uint8_t *)local_248 = 0;
     }
     if (a4 == 0) {
-        ((void * (*)(FD_ANYARGS))sub_141a4f610)((void *)a2 + 134, local_248, 512,   &v9);
+        sub_141a4f610((void *)a2 + 134, local_248, 512,   &v9);
     } else {
         local_24c = 512;
         sub_141148f70((void *)a2 + 134, &local_24c, local_248, (uint32_t)v11, &local_250, &g_146789896, a3);

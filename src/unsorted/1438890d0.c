@@ -2,32 +2,33 @@
 #include "imports.h"
 #include "unsorted/1438890d0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/1403c84d0.h"
+#include "unsorted/14000ae60.h"
 #include "unsorted/144e24ee0.h"
 #include "unsorted/144efd450.h"
 
-void sub_1438890d0(void *a1)
+uint64_t sub_1438890d0(void *a1)
 {
     struct s_1438890d0_32 *v1;
-    struct s_1438890d0_34 *v2;
+    struct s_1438890d0_33 *v2;
     uint128_t v3, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22,
         v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41,
         v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60;
     void *v4, *v61;
 
     v1 = *(ptr_u *)a1;
-    if ((*(uint8_t *)(sub_144e258f0(v1) + 26) & 0x20) == 0) {
-        return;
+    v2 = (struct s_1438890d0_33 *)sub_144e258f0(v1);
+    if ((v2->f0x1a_8 & 0x20) == 0) {
+        return (uint64_t)v2;
     }
-    v2 = (struct s_1438890d0_34 *)sub_144efd450(v1->f0x9c_32);
+    v2 = (struct s_1438890d0_33 *)sub_144efd450(v1->f0x9c_32);
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
     v3 = *(uint128_t *)(a1 + 64);
     v4 = (void *)v2 + 80;
     if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v3, *(uint128_u *)v4)) & 7) != 0) {
         *(uint128_t *)v4 = v3;
-        v2->f0x154_8 = v2->f0x154_8 | 2;
+        *(uint8_t *)((void *)v2 + 340) = *(uint8_t *)((void *)v2 + 340) | 2;
     }
     v5 = *(uint128_t *)(a1 + 48);
     v6 = *(uint128_t *)(a1 + 32);
@@ -88,7 +89,7 @@ void sub_1438890d0(void *a1)
     v61 = (void *)v2 + 96;
     if ((v_fcmp_une32x4(v60, *(uint128_u *)v61) & u128(0x8000000080000000, 0x8000000080000000)) != 0) {
         *(uint128_t *)v61 = v60;
-        v2->f0x154_8 = v2->f0x154_8 | 2;
+        *(uint8_t *)((void *)v2 + 340) = *(uint8_t *)((void *)v2 + 340) | 2;
     }
-    return;
+    return (uint64_t)v2;
 }

@@ -12,7 +12,6 @@
 #include "unsorted/144f25d00.h"
 #include "unsorted/145647140.h"
 #include "unsorted/1456a4940.h"
-uint64_t XboxBvhBuilder__BuildRaytracingAccelerationStructureBatched2X(FD_ANYARGS);
 
 void sub_140fe4e50(struct s_140fe4e50_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4, uint32_t a5, uint64_t a6, uint64_t a7, uint8_t a8)
 {
@@ -24,22 +23,22 @@ void sub_140fe4e50(struct s_140fe4e50_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
     uint64_t rsi;
     uint64_t rdi;
     uint64_t rbx;
-    uint32_t v1, v4, v13, v31, v50, v54, v62;
-    uint8_t v2, v38, v47;
+    uint32_t v1, v4, v13, v32, v51, v55, v63, v69;
+    uint8_t v2, v39, v48;
     bool v3;
-    void *v5, *v14, *v15, *v16, *v20, *v21, *v22, *v35, *v37, *v39, *v41, *v46, *v51, *v53, *v55, *v56,
-        *v57, *v68;
-    uint64_t v6, v7, v8, v9, v10, v11, v12, v17, v19, v23, v24, v25, v26, v27, v28, v29, v32, v33, v34,
-        v40, v42, v43, v44, v45, v48, v49, v59, v61, v63, v64, v65, v69, v70;
+    void *v5, *v14, *v15, *v16, *v20, *v21, *v22, *v36, *v38, *v40, *v42, *v47, *v52, *v54, *v56, *v57,
+        *v58, *v70;
+    uint64_t v6, v7, v8, v9, v10, v11, v12, v17, v19, v23, v24, v25, v26, v27, v28, v29, v30, v33, v34,
+        v35, v41, v43, v44, v45, v46, v49, v50, v60, v62, v64, v65, v66, v71, v72;
     struct s_140fe4e50_35 *v18;
-    struct s_140fe4e50_32 *v30;
-    struct s_140fe4e50_33 *v36;
-    struct s_140fe4e50_34 *v52;
-    struct s_144dc0070_1 *v58;
-    struct s_140fe4e50_36 *v60;
-    struct s_140fe4e50_37 *v66;
-    struct s_140fe4e50_38 *v67;
-    struct s_144dc0070_1 *v71;
+    struct s_140fe4e50_32 *v31;
+    struct s_140fe4e50_33 *v37;
+    struct s_140fe4e50_34 *v53;
+    struct s_144dc0070_1 *v59;
+    struct s_140fe4e50_36 *v61;
+    struct s_140fe4e50_37 *v67;
+    struct s_140fe4e50_38 *v68;
+    struct s_144dc0070_1 *v73;
     uint8_t local_5d8[1292];
     uint8_t local_cc[6];
     uint8_t local_c6[6];
@@ -167,160 +166,162 @@ void sub_140fe4e50(struct s_140fe4e50_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
         VCALL(v22, 26)(v22, 1, local_c0);
         XboxBvhBuilder__Set64BitMortonCodes(*(uint64_u *)&g_1475df0a8, 0);
     } else {
+        v23 = (uint64_t)v1 << 4;
         __chkstk();
-        v23 = (uint64_t)local_5d8 - ((uint64_t)v1 << 4);
-        *(uint64_u *)&local_c0[48] = v23;
+        v24 = (uint64_t)local_5d8 - v23;
+        *(uint64_u *)&local_c0[48] = v24;
         *(uint32_u *)&local_c0[84] = 0;
-        v24 = 0;
         v25 = 0;
         v26 = 0;
         v27 = 0;
-        v28 = __clobbered_r11;
+        v28 = 0;
+        v29 = __clobbered_r11;
         do {
-            v29 = v24 << 3;
-            v30 = *(ptr_u *)(*(uint64_u *)&local_c0[64] + v29);
-            v31 = v30->f0x2c_32;
-            v32 = (*(uint64_u *)((void *)v30 + ((uint64_t)*(uint8_t *)(*(uint64_u *)&local_c0[72] + v24) << 3) + 8) + 255) & 0xffffffffffffff00;
-            v33 = v32 + v25;
-            *(uint64_u *)&local_c0[32] = v32;
-            if ((uint32_t)v26 > 15 || v33 > a7) {
-                v34 = *(uint64_u *)&g_1475df0a8;
-                *(uint32_u *)&local_c0[116] = v31;
-                *(uint64_u *)&local_c0[40] = v27;
-                v35 = *(ptr_u *)&local_c0[88];
-                XboxBvhBuilder__BuildRaytracingAccelerationStructureBatched2X(v34, v35, (uint32_t)v26, local_5d8);
-                if (v33 > a7) {
-                    VCALL(v35, 26)(v35, 1, local_c0);
-                    v25 = 0;
+            v30 = v25 << 3;
+            v31 = *(ptr_u *)(*(uint64_u *)&local_c0[64] + v30);
+            v32 = v31->f0x2c_32;
+            v33 = (*(uint64_u *)((void *)v31 + ((uint64_t)*(uint8_t *)(*(uint64_u *)&local_c0[72] + v25) << 3) + 8) + 255) & 0xffffffffffffff00;
+            v34 = v33 + v26;
+            *(uint64_u *)&local_c0[32] = v33;
+            if ((uint32_t)v27 > 15 || v34 > a7) {
+                v35 = *(uint64_u *)&g_1475df0a8;
+                *(uint32_u *)&local_c0[116] = v32;
+                *(uint64_u *)&local_c0[40] = v28;
+                v36 = *(ptr_u *)&local_c0[88];
+                XboxBvhBuilder__BuildRaytracingAccelerationStructureBatched2X(v35, v36, (uint32_t)v27, local_5d8);
+                if (v34 > a7) {
+                    VCALL(v36, 26)(v36, 1, local_c0);
+                    v26 = 0;
                 }
-                v36 = *(ptr_u *)&local_c0[96];
-                v37 = (void *)v36 - 360;
-                v27 = *(uint64_u *)&local_c0[40];
-                if ((*(uint32_u *)*(uint64_u *)v37 & 0xc000000) != 0) {
-                    v38 = *(uint32_u *)&local_c0[116];
-                    v28 = *(uint64_u *)&local_c0[120];
+                v37 = *(ptr_u *)&local_c0[96];
+                v38 = (void *)v37 - 360;
+                v28 = *(uint64_u *)&local_c0[40];
+                if ((*(uint32_u *)*(uint64_u *)v38 & 0xc000000) != 0) {
+                    v39 = *(uint32_u *)&local_c0[116];
+                    v29 = *(uint64_u *)&local_c0[120];
                 } else if ((uint8_t)sub_144f25d00(*(uint64_u *)&local_c0[104]) != 0) {
-                    v39 = *(ptr_u *)v37;
-                    while ((*(uint32_u *)v39 & 0xe000000) != 0x2000000) {
-                        sub_140037a50(v39, 0, 1);
+                    v40 = *(ptr_u *)v38;
+                    while ((*(uint32_u *)v40 & 0xe000000) != 0x2000000) {
+                        sub_140037a50(v40, 0, 1);
                     }
                     sub_1456a4940(*(uint64_u *)&local_c0[104], __noarg, __noarg);
-                    v38 = *(uint32_u *)&local_c0[116];
-                    v28 = *(uint64_u *)&local_c0[120];
+                    v39 = *(uint32_u *)&local_c0[116];
+                    v29 = *(uint64_u *)&local_c0[120];
                 } else {
-                    v38 = *(uint32_u *)&local_c0[116];
-                    v28 = *(uint64_u *)&local_c0[120];
+                    v39 = *(uint32_u *)&local_c0[116];
+                    v29 = *(uint64_u *)&local_c0[120];
                 }
-                v40 = v36->f0x48_64;
-                *(uint64_u *)&local_c0[88] = v40;
-                if (v40 != 0) {
-                    v26 = 0;
+                v41 = v37->f0x48_64;
+                *(uint64_u *)&local_c0[88] = v41;
+                if (v41 != 0) {
+                    v27 = 0;
                 } else {
-                    sub_142474a90(v36);
-                    v38 = *(uint32_u *)&local_c0[116];
-                    v28 = *(uint64_u *)&local_c0[120];
-                    *(uint64_u *)&local_c0[88] = v36->f0x48_64;
-                    v26 = 0;
+                    sub_142474a90(v37);
+                    v39 = *(uint32_u *)&local_c0[116];
+                    v29 = *(uint64_u *)&local_c0[120];
+                    *(uint64_u *)&local_c0[88] = v37->f0x48_64;
+                    v27 = 0;
                 }
             } else {
-                v38 = v31;
-                v36 = *(ptr_u *)&local_c0[96];
+                v39 = v32;
+                v37 = *(ptr_u *)&local_c0[96];
             }
-            v41 = *(ptr_u *)&local_c0[56];
-            v42 = (uint64_t)local_5d8 + (uint64_t)(uint32_t)v26 * 80;
-            v43 = v42 + 48;
-            *(v256_u *)v43 = v256(0, 0, 0, 0);
-            v44 = v42 + 32;
+            v42 = *(ptr_u *)&local_c0[56];
+            v43 = (uint64_t)local_5d8 + (uint64_t)(uint32_t)v27 * 80;
+            v44 = v43 + 48;
             *(v256_u *)v44 = v256(0, 0, 0, 0);
-            *(v256_u *)v42 = v256(0, 0, 0, 0);
-            v45 = *(uint64_u *)(v41 + v29);
-            *(uint64_u *)v42 = v45;
-            *(uint64_u *)(v42 + 24) = v30->f0x38_64;
-            v46 = *(ptr_u *)&local_c0[72];
-            *(uint128_u *)(v42 + 8) = *(uint128_u *)((void *)v30 + 40);
-            v47 = *(uint8_t *)(v46 + v24);
-            *(uint64_u *)v44 = v47 == 0 ? 0 : v45;
-            v48 = a6;
-            v49 = v42 + 12;
-            *(uint32_u *)v49 = *(uint32_u *)v49 | ((uint32_t)v47 << 5);
-            *(uint64_u *)(v42 + 40) = v25 + v48;
-            if ((v47 | ((v38 & 2) == 0)) == 0) {
-                v50 = *(uint32_u *)&local_c0[84];
-                v51 = *(ptr_u *)&local_c0[48];
-                v52 = *(ptr_u *)&g_1475e7628;
-                *(uint32_u *)&local_c0[84] = v50 + 1;
-                v53 = v51 + ((uint64_t)v50 << 4);
-                *(uint64_u *)v53 = 0;
-                *(uint32_u *)(v53 + 8) = 0;
-                *(uint64_u *)v53 = ((uint32_t)v52->f0xc_16 & 0xfff) * (uint32_t)v27 + v52->f0x18_64;
-                v54 = 1;
-                v27 = (uint32_t)(v27 + 1);
+            v45 = v43 + 32;
+            *(v256_u *)v45 = v256(0, 0, 0, 0);
+            *(v256_u *)v43 = v256(0, 0, 0, 0);
+            v46 = *(uint64_u *)(v42 + v30);
+            *(uint64_u *)v43 = v46;
+            *(uint64_u *)(v43 + 24) = v31->f0x38_64;
+            v47 = *(ptr_u *)&local_c0[72];
+            *(uint128_u *)(v43 + 8) = *(uint128_u *)((void *)v31 + 40);
+            v48 = *(uint8_t *)(v47 + v25);
+            *(uint64_u *)v45 = v48 == 0 ? 0 : v46;
+            v49 = a6;
+            v50 = v43 + 12;
+            *(uint32_u *)v50 = *(uint32_u *)v50 | ((uint32_t)v48 << 5);
+            *(uint64_u *)(v43 + 40) = v26 + v49;
+            if ((v48 | ((v39 & 2) == 0)) == 0) {
+                v51 = *(uint32_u *)&local_c0[84];
+                v52 = *(ptr_u *)&local_c0[48];
+                v53 = *(ptr_u *)&g_1475e7628;
+                *(uint32_u *)&local_c0[84] = v51 + 1;
+                v54 = v52 + ((uint64_t)v51 << 4);
+                *(uint64_u *)v54 = 0;
+                *(uint32_u *)(v54 + 8) = 0;
+                *(uint64_u *)v54 = ((uint32_t)v53->f0xc_16 & 0xfff) * (uint32_t)v28 + v53->f0x18_64;
+                v55 = 1;
+                v28 = (uint32_t)(v28 + 1);
             } else {
-                v54 = 0;
-                v53 = NULL;
+                v55 = 0;
+                v54 = NULL;
             }
-            v25 = v25 + *(uint64_u *)&local_c0[32];
-            v24 = v24 + 1;
-            v26 = (uint32_t)v26 + 1;
-            *(uint32_u *)v43 = v54;
-            *(ptr_u *)(v42 + 56) = v53;
-        } while (v24 != v28);
-        XboxBvhBuilder__BuildRaytracingAccelerationStructureBatched2X(*(uint64_u *)&g_1475df0a8, *(uint64_u *)&local_c0[88], v26, local_5d8);
-        v55 = (void *)v36 - 360;
-        if ((*(uint32_u *)*(uint64_u *)v55 & 0xc000000) == 0) {
+            v26 = v26 + *(uint64_u *)&local_c0[32];
+            v25 = v25 + 1;
+            v27 = (uint32_t)v27 + 1;
+            *(uint32_u *)v44 = v55;
+            *(ptr_u *)(v43 + 56) = v54;
+        } while (v25 != v29);
+        XboxBvhBuilder__BuildRaytracingAccelerationStructureBatched2X(*(uint64_u *)&g_1475df0a8, *(uint64_u *)&local_c0[88], v27, local_5d8);
+        v56 = (void *)v37 - 360;
+        if ((*(uint32_u *)*(uint64_u *)v56 & 0xc000000) == 0) {
             if ((uint8_t)sub_144f25d00(*(uint64_u *)&local_c0[104]) != 0) {
-                v56 = *(ptr_u *)v55;
-                while ((*(uint32_u *)v56 & 0xe000000) != 0x2000000) {
-                    sub_140037a50(v56, 0, 1);
+                v57 = *(ptr_u *)v56;
+                while ((*(uint32_u *)v57 & 0xe000000) != 0x2000000) {
+                    sub_140037a50(v57, 0, 1);
                 }
                 sub_1456a4940(*(uint64_u *)&local_c0[104], __noarg, __noarg);
-                v36 = *(ptr_u *)&local_c0[96];
+                v37 = *(ptr_u *)&local_c0[96];
             }
         }
-        v57 = (void *)v36->f0x48_64;
-        if (v57 == NULL) {
-            sub_142474a90(v36);
-            v57 = (void *)v36->f0x48_64;
+        v58 = (void *)v37->f0x48_64;
+        if (v58 == NULL) {
+            sub_142474a90(v37);
+            v58 = (void *)v37->f0x48_64;
         }
-        if ((uint32_t)v27 == 0) {
-            VCALL(v57, 26)(v57, 1, local_c0);
+        if ((uint32_t)v28 == 0) {
+            VCALL(v58, 26)(v58, 1, local_c0);
             return;
         }
-        v58 = *(ptr_u *)&g_1475e7628;
+        v59 = *(ptr_u *)&g_1475e7628;
         *(uint32_u *)local_cc = 0xffffffff;
         *(uint16_u *)&local_cc[4] = 0xffff;
-        v59 = v23 - 16;
-        *(ptr_u *)v59 = local_cc;
-        sub_144dc0070(v36, v58, 5, 24, __unset(stack_28));
-        sub_144da6190(v36);
-        VCALL(v57, 26)(v57, 1, local_c0);
-        v60 = *(ptr_u *)&g_1475e7628;
-        v61 = v60->f0x20_64;
-        v62 = (uint32_t)v60->f0xc_16 & 0xfff;
-        v63 = 0;
+        v60 = v24 - 16;
+        *(ptr_u *)v60 = local_cc;
+        sub_144dc0070(v37, v59, 5, 24, __unset(stack_28));
+        sub_144da6190(v37);
+        VCALL(v58, 26)(v58, 1, local_c0);
+        v61 = *(ptr_u *)&g_1475e7628;
+        v62 = v61->f0x20_64;
+        v63 = (uint32_t)v61->f0xc_16 & 0xfff;
         v64 = 0;
-        v65 = *(uint64_u *)&local_c0[120];
+        v65 = 0;
+        v66 = *(uint64_u *)&local_c0[120];
         do {
-            v66 = *(ptr_u *)(*(uint64_u *)&local_c0[64] + (v63 << 3));
-            if ((v66->f0x2c_8 & 2) != 0 && *(uint8_t *)(*(uint64_u *)&local_c0[72] + v63) == 0) {
-                v67 = (struct s_140fe4e50_38 *)v66->f0x20_64;
-                v68 = *(ptr_u *)v57;
-                v69 = v67->f0x20_64;
-                v70 = ((uint32_t)v67->f0x10_16 & 0x2040) != 0 ? (uint64_t)v67->f0x14_32 : 0;
-                *(uint64_u *)(v23 - 8) = v62;
-                *(uint64_u *)v59 = (uint32_t)v64 * v62;
-                VTCALL(v68, 15)(v57, v69, v70, v61);
-                v65 = *(uint64_u *)&local_c0[120];
-                v64 = (uint32_t)(v64 + 1);
+            v67 = *(ptr_u *)(*(uint64_u *)&local_c0[64] + (v64 << 3));
+            if ((v67->f0x2c_8 & 2) != 0 && *(uint8_t *)(*(uint64_u *)&local_c0[72] + v64) == 0) {
+                v68 = (struct s_140fe4e50_38 *)v67->f0x20_64;
+                v69 = v65 + 1;
+                v70 = *(ptr_u *)v58;
+                v71 = v68->f0x20_64;
+                v72 = ((uint32_t)v68->f0x10_16 & 0x2040) != 0 ? (uint64_t)v68->f0x14_32 : 0;
+                *(uint64_u *)(v24 - 8) = v63;
+                *(uint64_u *)v60 = (uint32_t)v65 * v63;
+                VTCALL(v70, 15)(v58, v71, v72, v62);
+                v66 = *(uint64_u *)&local_c0[120];
+                v65 = v69;
             }
-            v63 = v63 + 1;
-        } while (v65 != v63);
-        v71 = *(ptr_u *)&g_1475e7628;
+            v64 = v64 + 1;
+        } while (v66 != v64);
+        v73 = *(ptr_u *)&g_1475e7628;
         *(uint32_u *)local_c6 = 0xffffffff;
         *(uint16_u *)&local_c6[4] = 0xffff;
-        *(ptr_u *)v59 = local_c6;
-        sub_144dc0070(v36, v71, 24, 5, __unset(stack_28));
-        VCALL(v57, 26)(v57, 1, local_c0);
+        *(ptr_u *)v60 = local_c6;
+        sub_144dc0070(v37, v73, 24, 5, __unset(stack_28));
+        VCALL(v58, 26)(v58, 1, local_c0);
     }
     return;
 }

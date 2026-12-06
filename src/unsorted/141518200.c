@@ -25,7 +25,7 @@ void sub_141518210(struct s_141518210_0 *a1)
     if (v2 != NULL) {
         v3 = (void *)v2->f0x30_64;
         if (v3 != NULL) {
-            if ((uint8_t)VCALL(v3, 5)(v3, 0xc6d2b81e)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 5))(v3, 0xc6d2b81e)   != 0) {
                 a1->f0x10_64 = v2->f0x30_64;
             }
         }

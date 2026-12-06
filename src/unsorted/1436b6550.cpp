@@ -2,12 +2,12 @@
 #include "imports.h"
 #include "unsorted/1436b6550.h"
 #include "unsorted/140080df0.h"
-#include "unsorted/1408d06b0.h"
 #include "unsorted/1409c7b80.h"
 #include "unsorted/140efbab0.h"
 #include "unsorted/1413c4300.h"
 #include "unsorted/1430c5850.h"
 #include "unsorted/143695520.h"
+#include "unsorted/1436b4d20.h"
 #include "unsorted/1436b5d00.h"
 #include "unsorted/144695570.h"
 #include "unsorted/1446956c0.h"
@@ -34,7 +34,7 @@ int32_t class_1464adac0::vf50(void *a2)
     if (v1 == NULL) {
         v2 = 77;
     } else {
-        v3 = (struct s_1436b6550_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v1->f0x650_64)), 132);
+        v3 = (struct s_1436b6550_34 *)sub_144f3ea40(v1->f0x650_64, 132);
         if (v3 == NULL) {
             v2 = 65;
         } else {
@@ -87,7 +87,7 @@ int32_t class_1464adac0::vf50(void *a2)
                     if ((uint8_t)sub_1409c7c50(v8, (uint32_t)v9) == 0) {
                         return 1;
                     }
-                    v6 = (uint8_t)sub_1430c5850(((char *)((void *)v8)) + (int64_t)v9 * 1744 + 0xfac0, this->f0x24_32);
+                    v6 = (uint8_t)sub_1430c5850((void *)v8 + (int64_t)v9 * 1744 + 0xfac0, this->f0x24_32);
                     v2 = 502;
                 }
                 if (v6 != 0) {

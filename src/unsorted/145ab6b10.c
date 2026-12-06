@@ -31,10 +31,10 @@ void sub_145ab6b30(uint32_t a1)
     return;
 }
 
-void sub_145ab6be0(void)
+int32_t sub_145ab6be0(void)
 {
     sub_141b37510(461, &g_1478a96c8, 1);
-    sub_141b37510(460, &g_1478a96c8, 1); return;
+    return sub_141b37510(460, &g_1478a96c8, 1);
 }
 
 void sub_145ab6c20(void)

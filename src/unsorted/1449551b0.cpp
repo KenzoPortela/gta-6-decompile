@@ -15,17 +15,17 @@ struct s_1449551b0_0 *sub_1449551b0(struct s_1449551b0_0 *a1, struct s_14019f9a0
         a1->f0x20_8 = 2;
         ((struct class_14669deb0 *)((struct class_14669deb0 *)a1))->ctor(a2);
     } else {
-        sub_14019f9a0(((struct s_14019f9a0_0 *)(a1)), a2);
+        sub_14019f9a0(a1, a2);
     }
     return a1;
 }
 
 struct class_14669deb0 *class_14669deb0::ctor(struct s_14019f9a0_0 *a2)
 {
-    this->vt = ((struct class_14669deb0_vtbl *)((void *)&g_1462feb60));
+    this->vt = (void *)&g_1462feb60;
     this->f0x8_64 = a2->f0x8_64;
     this->f0x10_8 = a2->f0x10_8;
     this->f0x18_16 = a2->f0x18_16;
-    this->vt = ((struct class_14669deb0_vtbl *)((void *)&g_14669deb0));
+    this->vt = (void *)&g_14669deb0;
     return this;
 }

@@ -28,7 +28,7 @@ void sub_141499910(struct s_141499910_0 *a1, uint64_t a2)
     struct s_141499910_32 *v3;
     void *v4;
     struct s_141499910_33 *v5;
-    uint32_t v6;
+    uint32_t v6, v8;
     bool v7;
     uint32_t local_38;
 
@@ -87,11 +87,11 @@ void sub_141499910(struct s_141499910_0 *a1, uint64_t a2)
     v5 = (struct s_141499910_33 *)a1->f0x1ed8_64;
     if (v5 != NULL) {
         v5->f0x4_32 = 0xffffffff;
-        v6 = v5->f0x0_32;
+        v6 = atomic_cas32((uint64_t)v5, 1, 2);
         v7 = v6 == 1;
-        v5->f0x0_32 = v7 ? 2 : v6;
+        v8 = v7 ? 1 : (uint64_t)v6;
         if (v6 != 1) {
-            local_38 = v7 ? 1 : (uint64_t)v6;
+            local_38 = v8;
             sub_1402675a0(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3);
         }
         a1->f0x1ed8_64 = 0;
@@ -99,20 +99,20 @@ void sub_141499910(struct s_141499910_0 *a1, uint64_t a2)
     return;
 }
 
-uint128_t sub_141499b50(void *a1)
+void sub_141499b50(void *a1)
 {
     *(uint128_u *)(a1 + 7712) = 0;
-    return 0;
+    return;
 }
 
-int32_t sub_141499b60(struct s_141499b60_0 *a1)
+void sub_141499b60(struct s_141499b60_0 *a1)
 {
     a1->f0x0_32 = 0xffffffff;
     a1->f0x84_16 = 0;
     a1->f0x4_8 = 0;
     a1->f0x86_8 = 0;
     a1->f0x286_8 = 0;
-    return 0;
+    return;
 }
 
 void sub_141499b90(struct s_141499b90_0 *a1)

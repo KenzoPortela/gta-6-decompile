@@ -13,11 +13,11 @@ int32_t sub_1435f38b0(struct s_1435f38b0_0 *a1, void *a2, void *a3, void *a4, ui
     uint64_t rsi;
     int32_t v1;
     uint32_t v2, v5, v9;
-    void *v3, *v11;
+    void *v3, *v12;
     uint64_t v4, v6;
     struct s_1435f38b0_32 *v7;
     uint16_t v8;
-    uint8_t v10;
+    uint8_t v10, v11;
     uint128_t local_48;
 
     v1 = a5;
@@ -35,11 +35,12 @@ int32_t sub_1435f38b0(struct s_1435f38b0_0 *a1, void *a2, void *a3, void *a4, ui
         if (v7 == NULL) goto continue_1435f393c;
         v8 = v7->f0x8_16;
         v9 = v5 >> 16;
-        v10 = v7->f0x48_16 != 0;
+        v10 = v8 != 0;
+        v11 = v7->f0x48_16 != 0;
         if (v9 >= v8) goto continue_1435f393c;
-        if (((v8 != 0) | v10) == 0) goto continue_1435f393c;
-        v11 = (void *)v7->f0x0_64;
-        if (v11 == NULL || (*(uint8_t *)(v11 + (uint64_t)v9 * 52 + 12) & 0x20) == 0) goto continue_1435f393c;
+        if ((v10 | v11) == 0) goto continue_1435f393c;
+        v12 = (void *)v7->f0x0_64;
+        if (v12 == NULL || (*(uint8_t *)(v12 + (uint64_t)v9 * 52 + 12) & 0x20) == 0) goto continue_1435f393c;
         local_48 = *(uint128_t *)(a2 + 48);
         if ((uint8_t)sub_145254e00(&g_14aad3e50, &local_48, ((uint64_t)a3 & 0xffffffffffff0000) | 1, 0) != 0) {
             v2 = 0;

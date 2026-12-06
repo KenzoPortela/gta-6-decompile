@@ -106,7 +106,8 @@ void sub_145501b00(void)
                                     v23 = (v14->f0x10d_8 & 8) == 0;
                                     if ((v20 & (uint8_t)v22) == 0) {
                                         v3 = *(uint64_u *)&local_708c[4];
-                                        if ((uint8_t)v21 == 0 || (v23 | (uint8_t)(((uint32_t)v22 & 2) >> 1)) == 0) goto continue_b16;
+                                        if ((uint8_t)v21 == 0) goto continue_b16;
+                                        if ((v23 | (uint8_t)(((uint32_t)v22 & 2) >> 1)) == 0) goto continue_b16;
                                         v24 = (uint64_t)(uint16_t)v3 << 2;
                                         *(uint16_u *)(g_148968124 + v24) = v12;
                                         *(uint16_u *)(g_148968126 + v24) = v13;

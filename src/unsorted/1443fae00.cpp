@@ -31,7 +31,7 @@ int8_t class_1465fd390::vf11(struct s_14004dc20_0 *a2, void *a3)
     v1 = (struct s_1443fae00_32 *)sub_144e6ea20(a2, this->f0x28_32);
     if (v1 == NULL || v1->f0x30_8 != 3) {
         v2 = 0;
-        v3 = sub_1405d1710(((void *)(this->f0x10_64)), v2 & 1);
+        v3 = sub_1405d1710(this->f0x10_64, v2 & 1);
         return (uint8_t)v3 & 1;
     }
     local_18b = 0;
@@ -39,14 +39,14 @@ int8_t class_1465fd390::vf11(struct s_14004dc20_0 *a2, void *a3)
     if (v4 == NULL) {
         if (this->f0x2c_8 != 1) {
             v2 = 0;
-            v3 = sub_1405d1710(((void *)(this->f0x10_64)), v2 & 1);
+            v3 = sub_1405d1710(this->f0x10_64, v2 & 1);
             return (uint8_t)v3 & 1;
         }
         local_18a = 1;
-        v5 = sub_1405d1730(((struct s_14003aff0_32 *)(this)), v1, a2, a3, ((uint64_t)(&local_18b)));
+        v5 = sub_1405d1730(this, v1, a2, a3, &local_18b);
         if ((uint8_t)v5 == 0) {
             v2 = 1;
-            v3 = sub_1405d1710(((void *)(this->f0x10_64)), v2 & 1);
+            v3 = sub_1405d1710(this->f0x10_64, v2 & 1);
             return (uint8_t)v3 & 1;
         }
     } else {
@@ -62,10 +62,10 @@ int8_t class_1465fd390::vf11(struct s_14004dc20_0 *a2, void *a3)
         *(ptr_u *)&local_188[8] = (void *)sub_1443faf40;
         *(ptr_u *)&local_188[16] = (void *)sub_1443faf90;
         *(ptr_u *)&local_188[24] = (void *)sub_140004380;
-        ((int32_t (*)(FD_ANYARGS))sub_1439a75a0)(v4, local_188, v6,   &v5);
+        sub_1439a75a0(v4, local_188, v6,   &v5);
         if (local_189 == 0) {
             v2 = local_18a;
-            v3 = sub_1405d1710(((void *)(this->f0x10_64)), v2 & 1);
+            v3 = sub_1405d1710(this->f0x10_64, v2 & 1);
             return (uint8_t)v3 & 1;
         }
     }

@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/1455e0684.h"
 #include "unsorted/1455db8cc.h"
+#include "unsorted/1455dffc8.h"
 #include "unsorted/1456a2070.h"
 
 int32_t sub_1455e0684(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
@@ -15,7 +16,7 @@ int32_t sub_1455e0684(uint64_t a1, uint64_t a2, uint64_t a3, uint64_t a4)
     local_10 = 0xfffffffffffffffe;
     local_18 = 0;
     sub_1455ddff0();
-    v1 = (uint32_t)sub_1455de048();
+    v1 = (uint32_t)sub_1455de048(&g_145f41150, &g_145f41160);
     if (v1 < 0) {
         v2 = v1;
     } else {

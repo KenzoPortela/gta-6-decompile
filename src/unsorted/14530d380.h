@@ -4,7 +4,6 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_14530d4d0_0 s_140004b40_0
-#define s_14530d870_0 s_14042cb00_32
 #define s_14530d650_0 s_14050c330_0
 #define s_14530d7a0_0 s_14050c330_0
 #define s_14530e230_0 s_14050c330_0
@@ -25,7 +24,6 @@ extern "C" {
 #define s_14530dbb0_0 s_14530da50_32
 #define s_14530db60_32 s_140080e00_33
 #define s_14530df70_32 s_140003fc0_36
-#define s_14530e1e0_0 s_14006a130_0
 #define s_14530e260_32 s_1400010f0_32
 #define s_14530e260_33 s_140150f90_33
 #define s_14530e260_35 s_1400010f0_32
@@ -107,10 +105,13 @@ struct s_14530e260_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14530e260_0) == 4896, "");
 #define s_14530df70_0 class_1461b4fa0
+#define s_14530d870_0 class_146568900
+#define s_14530e1e0_0 class_146568900
 
 struct class_14619f340;
 struct class_1461a16d0;
 struct class_1461b4fa0;
+struct class_146568900;
 struct s_14050c330_0;
 struct s_1427ef6c0_1;
 struct s_14530d480_0;
@@ -120,13 +121,13 @@ struct s_14050c330_0;
 struct s_14052fd40_0;
 struct s_14530d770_0;
 struct s_14050c330_0;
-struct s_14042cb00_32;
+#define s_14530d870_0 class_146568900
+struct class_146568900;
 struct s_142a81870_1;
 struct s_14530d5e0_0;
 struct s_14530da50_32;
 struct s_140669d40_32;
 struct s_14530dc80_0;
-struct s_14006a130_0;
 struct s_140669d40_32;
 struct s_14050c330_0;
 struct s_14530e260_0;
@@ -147,7 +148,7 @@ void sub_14530d5e0(struct s_14530d5e0_0 *a1);
 int8_t sub_14530d650(struct s_14530d650_0 *a1);
 int32_t sub_14530d6e0(uint32_t a1);
 int32_t sub_14530d6f0(struct s_14530d6f0_0 *a1);
-uint128_t sub_14530d770(struct s_14530d770_0 *a1, void *a2);
+void sub_14530d770(struct s_14530d770_0 *a1, void *a2);
 void sub_14530d7a0(struct s_14530d7a0_0 *a1);
 void sub_14530d870(struct s_14530d870_0 *a1, uint128_t a2);
 int8_t sub_14530d8d0(struct s_14530d8d0_0 *a1);
@@ -159,10 +160,10 @@ void class_1461b4fa0__vf7(struct class_1461b4fa0 *self);
 void *sub_14530dc70(struct s_14530dc70_0 *a1);
 void sub_14530dc80(struct s_14530dc80_0 *a1, uint128_t a2);
 int8_t sub_14530e1d0(void *a1);
-int8_t sub_14530e1e0(struct s_14530e1e0_0 *a1);
+int8_t sub_14530e1e0(struct class_146568900 *a1);
 int8_t sub_14530e200(uint16_t a1);
 void sub_14530e210(struct s_14530e210_0 *a1, void *a2);
-uint128_t sub_14530e230(struct s_14530e230_0 *a1, void *a2, void *a3);
+void sub_14530e230(struct s_14530e230_0 *a1, void *a2, void *a3);
 void sub_14530e260(struct s_14530e260_0 *a1);
 
 #ifdef __cplusplus

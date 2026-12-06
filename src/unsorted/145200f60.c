@@ -238,7 +238,7 @@ void sub_145201580(struct s_145201580_0 *a1, struct s_145201580_1 *a2, uint64_t 
                                                 }
                                                 v11 = v9->f0x148_64;
                                                 if (v11 != 0) {
-                                                    if ((uint8_t)((fn_t)v11)(v7, v9, a4->f0x0_64, a3)   != 0) {
+                                                    if (((uint8_t (*)(FD_ANYARGS))((fn_t)v11))(v7, v9, a4->f0x0_64, a3)   != 0) {
                                                         a4->f0x70_8 = 0;
                                                         goto continue_b22;
                                                     }

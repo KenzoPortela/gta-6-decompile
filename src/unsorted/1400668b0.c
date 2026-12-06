@@ -10,9 +10,9 @@ void sub_1400668b0(struct s_1400668b0_0 *a1, uint128_t a2, void *a3)
     struct s_1400668b0_32 *v2;
     struct s_1400668b0_33 *v3, *v6;
     uint32_t v5, v7, v8, v10, v12, v16, v17, v18, v19;
-    uint8_t v9, v14, v20;
-    uint64_t v11;
+    uint64_t v9, v11;
     struct s_1400668b0_34 *v13, *v15;
+    uint8_t v14, v20;
 
     if (1e-6f > f32_max_x86(as_f32((uint32_t)a2 ^ 0x80000000), as_f32((uint32_t)a2))) {
         return;
@@ -32,7 +32,7 @@ void sub_1400668b0(struct s_1400668b0_0 *a1, uint128_t a2, void *a3)
         v6->f0x8_32 = 0;
         v9 = v3->f0xa_8;
         v3->f0xa_8 = v9 + 1;
-        *(ptr_u *)((void *)v3 + ((uint64_t)v9 << 3) + 16) = v6;
+        *(ptr_u *)((void *)v3 + (v9 << 3) + 16) = v6;
         v6->f0x8_16 = 1;
         v6->f0x28_32 = v7;
         v6->f0x30_32 = v8;

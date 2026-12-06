@@ -8,8 +8,8 @@
 
 int32_t class_146412310::vf27(uint32_t a2, uint32_t a3)
 {
-    *(uint128_t *)(((char *)((void *)this)) + 1328) = *(uint128_u *)(((char *)((void *)this)) + 264);
-    *(uint32_u *)(((char *)((void *)this)) + ((int64_t)((int32_t)(this->f0xd0_32 << 7) >> 25) << 2) + 1552) = *(uint32_u *)&g_14abbef40;
+    *(uint128_t *)((void *)this + 1328) = *(uint128_u *)((void *)this + 264);
+    *(uint32_u *)((void *)this + ((int64_t)((int32_t)(this->f0xd0_32 << 7) >> 25) << 2) + 1552) = *(uint32_u *)&g_14abbef40;
     if ((uint8_t)sub_1434bc740(this, a3) != 0) {
         return 0;
     }
@@ -27,7 +27,7 @@ int32_t class_146412310::vf27(uint32_t a2, uint32_t a3)
         switch ((uint64_t)a2) {
         case 0:
             if (a3 == 2) {
-                sub_1408d0550(((struct s_1401774e0_36 *)(this)));
+                sub_1408d0550(this);
                 return 0;
             }
             if (a3 == 1) {
@@ -41,7 +41,7 @@ int32_t class_146412310::vf27(uint32_t a2, uint32_t a3)
             return 0;
         case 1:
             if (a3 == 2) {
-                sub_1434bdcf0(((struct s_1400016d0_33 *)(this->f0x10_64)));
+                sub_1434bdcf0(this->f0x10_64);
                 return 0;
             }
             if (a3 == 1) {
@@ -193,7 +193,7 @@ int32_t class_146412310::vf27(uint32_t a2, uint32_t a3)
             return 0;
         case 12:
             if (a3 == 2) {
-                sub_1408d0550(((struct s_1401774e0_36 *)(this)));
+                sub_1408d0550(this);
                 return 0;
             }
             if (a3 == 1) {
@@ -203,7 +203,7 @@ int32_t class_146412310::vf27(uint32_t a2, uint32_t a3)
             if (a3 != 0) {
                 return 0;
             }
-            sub_1408d0550(((struct s_1401774e0_36 *)(this)));
+            sub_1408d0550(this);
             return 0;
         case 13:
             if (a3 == 2) {

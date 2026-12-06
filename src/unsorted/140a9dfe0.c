@@ -9,9 +9,9 @@
 #include "unsorted/145230160.h"
 #include "unsorted/14540ca30.h"
 
-void sub_140a9dfe0(uint64_t a1, struct s_140a9dff0_0 *a2)
+uint64_t sub_140a9dfe0(uint64_t a1, struct s_140a9dff0_0 *a2)
 {
-    sub_140a9dff0(a2); return;
+    return sub_140a9dff0(a2);
 }
 
 uint64_t sub_140a9dff0(struct s_140a9dff0_0 *a1)
@@ -22,6 +22,7 @@ uint64_t sub_140a9dff0(struct s_140a9dff0_0 *a1)
     uint128_t v7, v8, v9, v10, v11, v12, v14, v15, v16;
     void *v13, *v21;
     bool v20;
+    uint16_t v24;
 
     v1 = *(ptr_u *)&g_14a9b33c0;
     v2 = a1->f0xb0_64;
@@ -57,16 +58,15 @@ uint64_t sub_140a9dff0(struct s_140a9dff0_0 *a1)
         *(uint128_t *)v13 = v_fmuladd32x4(v_shuffle32x4(v_shuffle32x4(v7, v10, 2, 6, 3, 7), v_shuffle32x4(v9, 0, 2, 6, 3, 7), 0, 4, 1, 5), v_shuffle32x4(v14, v14, 2, 2, 6, 6), v_fmuladd32x4(v_shuffle32x4(v15, v11, 2, 6, 3, 7), v_shuffle32x4(v14, v14, 1, 1, 5, 5), v_fmul32x4(v_shuffle32x4(v16, v16, 0, 0, 0, 0), v_shuffle32x4(v15, v11, 0, 4, 1, 5))));
     }
 L_b9:
-    v3 = ((uint64_t (*)(FD_ANYARGS))sub_141b81620)(a1);
+    v3 = sub_141b81620(a1);
     v17 = *(uint32_u *)&g_149de8790;
     v18 = *(uint32_u *)&g_149de8794;
     for (;;) {
         if ((uint32_t)v18 == v17) {
             return v3;
         }
-        v19 = *(uint32_u *)&g_149de8794;
+        v19 = atomic_cas32((uint64_t)&g_149de8794, (uint32_t)v18, (uint32_t)(v18 + 1));
         v20 = (uint32_t)v18 == v19;
-        *(uint32_u *)&g_149de8794 = v20 ? (uint32_t)(v18 + 1) : v19;
         v3 = v20 ? (uint64_t)(uint32_t)v18 : (uint64_t)v19;
         if ((uint32_t)v18 != v19) {
             v18 = v3;
@@ -84,7 +84,7 @@ L_b9:
         } else {
             v3 = v22 & 0x3fff;
             v23 = (v3 << 1) + (uint64_t)g_149e4a210;
-            *(uint16_u *)v23 = *(uint16_u *)v23 + 1;
+            v24 = atomic_add16(v23, 1);
         }
     }
     return v3;

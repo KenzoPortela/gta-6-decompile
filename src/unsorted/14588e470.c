@@ -19,7 +19,7 @@ int32_t sub_14588e490(struct s_14588e490_0 *a1, struct s_14588e490_1 *a2)
 {
     uint32_t v1, v7;
     void *v2, *v3;
-    uint64_t v4;
+    uint64_t v4, v8;
     uint8_t v5;
     struct s_14588e490_32 *v6;
 
@@ -37,12 +37,13 @@ int32_t sub_14588e490(struct s_14588e490_0 *a1, struct s_14588e490_1 *a2)
         v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)v5 << 3));
         v7 = (uint32_t)(((uint64_t)a2 - v6->f0x0_64) / v6->f0x8_32) & 0x1ffff;
         if (*(uint32_u *)(v3 + 16) == ((((uint32_t)v5 & 0x1f) << 17) | v7 | ((*(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2)) << 5) & 0xffc00000))) break;
+        v3 = v3 + 32;
+        v8 = v4 - 32;
         if (v4 == 32) {
             sub_144d9dab0(&g_14763b278);
             return 0xffffffff;
         }
-        v3 = v3 + 32;
-        v4 = v4 - 32;
+        v4 = v8;
     }
     sub_144d9dab0(&g_14763b278);
     return ((uint64_t)v3 - (uint64_t)v2) >> 5;

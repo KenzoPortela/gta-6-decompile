@@ -89,7 +89,7 @@ void sub_143345a30(struct s_143345a30_0 *a1, uint64_t a2)
                     *(ptr_u *)v12 = v14;
                     if (v13 != NULL) {
                         sub_14139b230(v13);
-                        sub_144d9c130(v13);
+                        sub_144d9c130(v13, 48);
                     }
                 continue_b11:
                     v10 = v10 + 8;
@@ -104,7 +104,7 @@ void sub_143345a30(struct s_143345a30_0 *a1, uint64_t a2)
                 v3 = v15;
             } else {
                 sub_14139b230(v16);
-                sub_144d9c130(v16);
+                sub_144d9c130(v16, 48);
                 v3 = a1->f0x4_32;
                 v4 = (void *)a1->f0x8_64;
             }

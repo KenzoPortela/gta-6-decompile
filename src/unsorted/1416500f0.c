@@ -41,43 +41,42 @@ int32_t sub_141650150(void *a1, int64_t a2)
 
 int32_t sub_141650160(void *a1, int32_t a2)
 {
-    uint32_t v1, v3;
+    uint32_t v1, v3, v4;
     struct class_146526900 *v2;
-    struct s_141650160_32 *v4;
-    int32_t v5;
-    uint8_t v6;
+    struct s_141650160_32 *v5;
+    int32_t v6;
+    uint8_t v7;
     uint64_t local_30;
 
     if (*(uint8_t *)&g_1491c1bc9 != 1) {
         v1 = 0;
     } else {
         v2 = *(ptr_u *)&g_1491f9070;
-        if ((uint8_t)v2->vt->vf5(v2)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))v2->vt->vf5)(v2)   == 0) {
             v1 = 0;
         } else {
-            v3 = *(uint32_u *)&g_1491ccf40 + 1;
-            *(uint32_u *)&g_1491ccf40 = v3;
-            v4 = (struct s_141650160_32 *)v2->vt->vf4(v2);
-            if (v4 == NULL) {
+            v3 = atomic_add32((uint64_t)&g_1491ccf40, 1);
+            v4 = v3 + 1;
+            v5 = (struct s_141650160_32 *)v2->vt->vf4(v2);
+            if (v5 == NULL) {
                 v1 = 0;
             } else {
-                v4->f0x8_32 = v3;
-                v4->f0x28_32 = 0;
-                v5 = a2 < 1024 ? a2 : 1024;
-                v4->f0x1c_32 = *(uint32_u *)&g_14abbef40;
-                memcpy((void *)v4 + 208, a1, (int64_t)v5 << 4);
-                v4->f0x40d0_32 = v5;
-                v4->f0x70e0_32 = 0;
-                v4->f0xc0_32 = *(uint32_u *)&g_14abbef44;
-                v4->f0xc8_32 = 0;
-                v4->f0x20_32 = 0;
-                v6 = v4->f0xcd_8;
-                v4->f0xcd_8 = v6 == 1 ? 2 : v6;
+                v5->f0x8_32 = v4;
+                v5->f0x28_32 = 0;
+                v6 = a2 < 1024 ? a2 : 1024;
+                v5->f0x1c_32 = *(uint32_u *)&g_14abbef40;
+                memcpy((void *)v5 + 208, a1, (int64_t)v6 << 4);
+                v5->f0x40d0_32 = v6;
+                v5->f0x70e0_32 = 0;
+                v5->f0xc0_32 = *(uint32_u *)&g_14abbef44;
+                v5->f0xc8_32 = 0;
+                v5->f0x20_32 = 0;
+                v7 = atomic_cas8((uint64_t)&v5->f0xcd_8, 1, 2);
                 sub_14516b880(&local_30);
-                sub_140256540(*(uint64_u *)local_30, v4);
+                sub_140256540(*(uint64_u *)local_30, v5);
                 sub_14516b870();
                 sub_1402564f0();
-                v1 = v3;
+                v1 = v4;
             }
         }
     }

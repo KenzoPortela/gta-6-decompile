@@ -13,12 +13,12 @@
 
 void sub_141dc8440(struct s_141dc8440_0 *a1, struct class_1462e6510 *a2)
 {
-    uint32_t v1, v2, v3, v14, v16;
+    uint32_t v1, v2, v3, v14, v16, v17;
     uint8_t v4, v5, v15;
-    float v6, v7, v8, v9, v10, v11, v12, v13, v21;
-    uint64_t v17, v18;
-    struct s_141dc8440_33 *v19;
-    struct s_141dc8440_34 *v20;
+    float v6, v7, v8, v9, v10, v11, v12, v13, v22;
+    uint64_t v18, v19;
+    struct s_141dc8440_33 *v20;
+    struct s_141dc8440_34 *v21;
 
     v1 = a1->f0x388_32 + 1;
     a1->f0x388_32 = v1;
@@ -51,33 +51,34 @@ void sub_141dc8440(struct s_141dc8440_0 *a1, struct class_1462e6510 *a2)
     v15 = a1->f0x394_8;
     if (v15 != 0) {
         v16 = a1->f0x390_32;
+        v17 = v16 - v14;
         if (v16 > v14) {
             a1->f0x396_8 = v4 & 0xfd;
             a1->f0x394_8 = v15 - 1;
-            a1->f0x390_32 = v16 - v14;
-            v17 = v1;
+            a1->f0x390_32 = v17;
+            v18 = v1;
             goto L_b10;
         }
     }
     a1->f0x396_8 = v4 | 2;
     sub_141987520(a1);
-    v17 = a1->f0x388_32;
+    v18 = a1->f0x388_32;
 L_b10:
-    if ((uint8_t)sub_141dc8640(v17) == 0) {
+    if ((uint8_t)sub_141dc8640(v18) == 0) {
         return;
     }
-    v18 = class_1462e6510__vf36(a2);
-    v19 = (struct s_141dc8440_33 *)sub_144f62380(*(uint64_u *)(*(uint64_u *)(v18 + ((uint64_t)*(uint8_t *)(v18 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 40));
-    v20 = (struct s_141dc8440_34 *)v19->f0x90_64;
-    if (v20 == NULL) {
+    v19 = class_1462e6510__vf36(a2);
+    v20 = (struct s_141dc8440_33 *)sub_144f62380(*(uint64_u *)(*(uint64_u *)(v19 + ((uint64_t)*(uint8_t *)(v19 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 40));
+    v21 = (struct s_141dc8440_34 *)v20->f0x90_64;
+    if (v21 == NULL) {
         return;
     }
-    v21 = v20->f0x2fc_f32;
-    if (v21 >= 0.0f) {
-        v20->f0x2fc_f32 = f32_max_x86(v21, 0.25f);
+    v22 = v21->f0x2fc_f32;
+    if (v22 >= 0.0f) {
+        v21->f0x2fc_f32 = f32_max_x86(v22, 0.25f);
     }
     if ((a1->f0x396_8 & 2) != 0) {
-        v20->f0x306_8 = 1;
+        v21->f0x306_8 = 1;
     }
     return;
 }

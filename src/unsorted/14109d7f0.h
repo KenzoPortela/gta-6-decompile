@@ -53,22 +53,6 @@ struct s_14109da80_16 {
     uint64_t f0x70_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14109da80_16) == 120, "");
-struct s_14109da80_32 {
-    uint8_t _pad_0x0[16];
-    uint32_t f0x10_32;
-    uint8_t _pad_0x14[4];
-    uint32_t f0x18_32;
-    uint8_t _pad_0x1c[4];
-    uint64_t f0x20_64;
-    uint64_t f0x28_64;
-    uint32_t f0x30_32;
-    uint8_t _pad_0x34[36];
-    uint64_t f0x58_64;
-    uint64_t f0x60_64;
-    uint64_t f0x68_64;
-    uint64_t f0x70_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_14109da80_32) == 120, "");
 
 struct s_140bdbfb0_2;
 struct s_140bdbaf0_0;

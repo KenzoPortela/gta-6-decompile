@@ -28,7 +28,7 @@ struct s_1400016d0_33;
 struct s_14308a0a0_0;
 struct s_14308a0a0_3;
 
-void sub_14308a0a0(struct s_14308a0a0_0 *a1, void *a2, struct s_1426fb0d0_2 *a3, struct s_14308a0a0_3 *a4);
+uint64_t sub_14308a0a0(struct s_14308a0a0_0 *a1, void *a2, struct s_1426fb0d0_2 *a3, struct s_14308a0a0_3 *a4);
 
 #ifdef __cplusplus
 }

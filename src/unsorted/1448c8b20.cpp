@@ -27,7 +27,7 @@ uint64_t class_146690260__vf1(void)
 
 struct class_14659e650 *class_146690260__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dd7698));
+    return *(ptr_u *)&g_146dd7698;
 }
 
 uint64_t class_146690260__vf3(void)
@@ -60,18 +60,18 @@ uint64_t class_146690260__vf4(void)
     return ((fn_t)v1)();
 }
 
-void sub_1448c8c20(void)
+struct class_1466901d0 *sub_1448c8c20(void)
 {
     struct class_1466901d0 *v1;
 
-    v1 = (struct class_1466901d0 *)sub_144d9c160(72);
+    v1 = (struct class_1466901d0 *)sub_144d9c160(72, 8);
     if (v1 != NULL) {
         ((struct class_14671b360 *)((struct class_14671b360 *)v1))->ctor();
-        v1->vt = ((struct class_1466901d0_vtbl *)((void *)&g_1466901d0));
-        (*(uint64_u *)((char *)(v1) + 0x38)) = 0;
+        v1->vt = (void *)&g_1466901d0;
+        v1->f0x38_64 = 0;
         v1->f0x40_32 = 0;
     }
-    return;
+    return v1;
 }
 
 uint64_t class_1466901d0__vf1(void)

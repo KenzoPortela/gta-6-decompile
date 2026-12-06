@@ -5,15 +5,15 @@
 #include "unsorted/140327520.h"
 #include "unsorted/140d47ec0.h"
 
-void sub_14178f240(struct s_14178f240_0 *a1, uint32_t a2, uint32_t a3)
+int32_t sub_14178f240(struct s_14178f240_0 *a1, uint32_t a2, uint32_t a3)
 {
     uint64_t v1;
 
     v1 = sub_140d4a050(a1, a1->f0x10_64, a3);
-    sub_14178f270(a1, a2, (uint8_t)v1, 0); return;
+    return sub_14178f270(a1, a2, (uint8_t)v1, 0);
 }
 
-void sub_14178f270(struct s_14178f270_0 *a1, int32_t a2, uint8_t a3, uint8_t a4)
+int32_t sub_14178f270(struct s_14178f270_0 *a1, int32_t a2, uint8_t a3, uint8_t a4)
 {
     uint32_t v1;
     int32_t v2, v3;
@@ -29,11 +29,11 @@ void sub_14178f270(struct s_14178f270_0 *a1, int32_t a2, uint8_t a3, uint8_t a4)
     v4 = a1->f0xa28_64;
     if (a4 != 0 && ((uint8_t)v4 & 0x10) == 0) {
         a1->f0x7d0_32 = a2;
-        return;
+        return v1;
     }
     a1->f0xa28_64 = v4 | 0x10;
     a1->f0x7c0_32 = v1;
     a1->f0x7c4_32 = v3;
     a1->f0x7c8_8 = 1;
-    return;
+    return v1;
 }

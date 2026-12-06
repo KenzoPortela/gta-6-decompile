@@ -32,7 +32,7 @@ int32_t class_14660c470::vf4(struct s_14004dc20_0 *a2)
     }
     *(uint64_u *)local_20 = 0;
     *(uint64_u *)&local_20[16] = 0;
-    if ((uint8_t)sub_1403092b0(((struct class_146401c40 *)(v3->f0xe0_64)), ((struct s_1403092b0_1 *)(local_20))) == 0) {
+    if ((uint8_t)sub_1403092b0(v3->f0xe0_64, local_20) == 0) {
         return 0;
     }
     v4 = this->f0x14_8 != 3;

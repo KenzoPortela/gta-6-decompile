@@ -22,7 +22,7 @@ extern uint64_t g_149a62df0;
 
 int8_t sub_14031ec80(void);
 void sub_14031ec90(void);
-int8_t sub_14031ece0(struct s_14031ece0_0 *a1);
+void sub_14031ece0(struct s_14031ece0_0 *a1);
 void sub_14031ed00(struct s_14031ed00_0 *a1);
 
 #ifdef __cplusplus

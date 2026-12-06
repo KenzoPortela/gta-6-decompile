@@ -3,7 +3,7 @@
 #include "unsorted/144355d30.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_144355d30(struct s_144355d30_0 *a1)
+void sub_144355d30(struct s_144355d30_0 *a1)
 {
     uint64_t v1, v2;
 
@@ -25,5 +25,5 @@ int32_t sub_144355d30(struct s_144355d30_0 *a1)
     a1->f0x10_16 = 0;
     a1->f0x18_64 = 0;
     a1->f0x1d_64 = 0;
-    return 0;
+    return;
 }

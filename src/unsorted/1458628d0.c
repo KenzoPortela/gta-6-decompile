@@ -7,7 +7,7 @@
 #include "unsorted/141330560.h"
 #include "unsorted/145862880.h"
 
-int32_t sub_1458628d0(struct s_1458628d0_0 *a1)
+void sub_1458628d0(struct s_1458628d0_0 *a1)
 {
     uint32_t v1;
 
@@ -28,5 +28,5 @@ int32_t sub_1458628d0(struct s_1458628d0_0 *a1)
     a1->f0x0_32 = 0;
     *(uint64_u *)&a1->f0x10_32 = 0xffffffff;
     *(uint64_u *)((void *)a1 + 24) = 0;
-    return 0;
+    return;
 }

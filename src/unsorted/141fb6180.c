@@ -45,7 +45,7 @@ void sub_141fb6180(void)
         v1 = *(ptr_u *)&g_147b9a3f8;
     }
     *(uint8_t *)&g_1469483be = (uint8_t)sub_144f28cd0(v1->f0xc80_64, v1->f0xcf8_16, 0x9d8e7b54);
-    *(uint16_u *)&g_147b9a400 = (uint16_t)sub_1408e8930(0x89a5e40d, 3);
+    *(uint16_u *)&g_147b9a400 = (uint16_t)sub_1408e8930(0x89a5e40d, 3, 84);
     *(uint16_u *)&g_147b9a402 = (uint16_t)sub_1408e8930(0x395406fe, 1);
     *(uint16_u *)&g_147b9a404 = (uint16_t)sub_1408e8930(0xa5ea9a64, 1);
     return;

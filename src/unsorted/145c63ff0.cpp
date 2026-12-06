@@ -63,7 +63,7 @@
 #include "unsorted/145d55590.h"
 #include "unsorted/145d555b0.h"
 
-void sub_145c63ff0(void)
+int32_t sub_145c63ff0(void)
 {
     uint64_t v1, v2;
 
@@ -150,21 +150,21 @@ void sub_145c63ff0(void)
     atexit(sub_1433b70e0);
     *(uint64_u *)&g_14875ba00 = 8;
     *(uint64_u *)&g_14875ba10 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_14875ba10)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_14875ba10 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_14875baa0 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_14875baa0)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_14875baa0 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_14875bb30 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_14875bb30)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_14875bb30 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_14875bbc0 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_14875bbc0)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_14875bbc0 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_14875bc50 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_14875bc50)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_14875bc50 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_14875bce0 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_14875bce0)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_14875bce0 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_14875bd70 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_14875bd70)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_14875bd70 + 8) = 0x8080808080808080;
     *(uint64_u *)&g_14875be00 = 0x8080808080808080;
-    *(uint64_u *)(((char *)((void *)&g_14875be00)) + 8) = 0x8080808080808080;
+    *(uint64_u *)((void *)&g_14875be00 + 8) = 0x8080808080808080;
     atexit(sub_1433b70f0);
     *(uint64_u *)&g_14875be98 = 127;
     *(uint64_u *)&g_14875be90 = 0xffffffff00000000;
@@ -193,5 +193,5 @@ void sub_145c63ff0(void)
     ((struct class_1463fd630 *)((struct class_1463fd630 *)&g_14875bf88))->ctor();
     atexit(sub_1433b7240);
     ((struct class_1463fda90 *)((struct class_1463fda90 *)&g_14875bfd0))->ctor();
-    atexit(sub_1433b7250); return;
+    return atexit(sub_1433b7250);
 }

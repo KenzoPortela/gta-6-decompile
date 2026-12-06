@@ -22,8 +22,8 @@ void sub_145ef7ff0(struct s_145ef7ff0_0 *a1)
             sub_143b18be0((void *)a1 + 216, v4 - 240, v4);
         }
         v3 = v3 - 1;
-        if (v3 < 2) break;
         v2 = v2 - 240;
+        if (v3 < 2) break;
     }
     return;
 }

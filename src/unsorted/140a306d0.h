@@ -81,8 +81,8 @@ extern const uint8_t g_146678840[];
 extern uint8_t g_149e46070[];
 extern uint64_t g_149e46088;
 
-void sub_140a306d0(struct s_140a306e0_0 *a1, struct s_140a306e0_1 *a2);
-void sub_140a306e0(struct s_140a306e0_0 *a1, struct s_140a306e0_1 *a2);
+uint64_t sub_140a306d0(struct s_140a306e0_0 *a1, struct s_140a306e0_1 *a2);
+struct class_146678840 *sub_140a306e0(struct s_140a306e0_0 *a1, struct s_140a306e0_1 *a2);
 void sub_140a30f80(struct s_140a30f80_0 *a1, float a2);
 uint64_t sub_140a30f90(struct s_144edefa0_0 *a1);
 void sub_140a30fa0(struct class_146678840 *a1, uint8_t a2);

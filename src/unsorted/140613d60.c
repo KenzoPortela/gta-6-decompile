@@ -19,8 +19,9 @@ int32_t sub_140613d60(struct s_14506c670_0 *a1, uint32_t a2)
     } else {
         v3 = (struct s_140613d60_32 *)sub_144eb3750(a2);
         if (v3 != NULL) {
+            v2 = (v1 & 0xffffffffffffff00) | 1;
             if ((uint8_t)sub_1404a60b0(v3->f0x9c_32, 0, 1) != 0) {
-                return (v1 & 0xffffffffffffff00) | 1;
+                return v2;
             }
         }
         v2 = 0;

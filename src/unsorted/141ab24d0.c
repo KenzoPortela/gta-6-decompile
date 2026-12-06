@@ -136,29 +136,30 @@ void sub_141ab2700(void *a1, void *a2, uint32_t a3)
 
 void sub_141ab2760(void *a1, void *a2, uint32_t a3)
 {
-    uint64_t v1, v2, v3, v4, v6;
-    uint32_t v5, v8;
-    void *v7;
+    uint64_t v1, v2, v3, v4, v5, v7;
+    uint32_t v6, v9;
+    void *v8;
 
     memset(a2, 0, 2048);
     if (a3 != 0) {
         v1 = a3;
-        v2 = 0;
+        v2 = (v1 << 2) + (v1 << 3);
+        v3 = 0;
         do {
-            v3 = v2 + 12;
-            v4 = (uint64_t)a2 + ((uint64_t)*(uint8_t *)(a1 + v2) << 3) + 4;
-            *(uint32_u *)v4 = *(uint32_u *)v4 + 1;
-            v2 = v3;
-        } while ((v1 << 2) + (v1 << 3) != v2);
+            v4 = v3 + 12;
+            v5 = (uint64_t)a2 + ((uint64_t)*(uint8_t *)(a1 + v3) << 3) + 4;
+            *(uint32_u *)v5 = *(uint32_u *)v5 + 1;
+            v3 = v4;
+        } while (v2 != v3);
     }
-    v5 = 0;
-    v6 = 1;
+    v6 = 0;
+    v7 = 1;
     do {
-        v7 = a2 + (v6 << 3);
-        v8 = v5 + *(uint32_u *)(v7 - 4);
-        *(uint32_u *)v7 = v8;
-        v5 = v8;
-        v6 = v6 + 1;
-    } while (v6 != 256);
+        v8 = a2 + (v7 << 3);
+        v9 = v6 + *(uint32_u *)(v8 - 4);
+        *(uint32_u *)v8 = v9;
+        v6 = v9;
+        v7 = v7 + 1;
+    } while (v7 != 256);
     return;
 }

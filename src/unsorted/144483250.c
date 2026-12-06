@@ -11,11 +11,11 @@
 
 uint64_t sub_144483250(struct s_144483250_0 *a1)
 {
-    uint64_t v1, v6;
+    uint64_t v1, v6, v7;
     struct s_144feb630_0 *v2;
     struct s_144483250_32 *v3;
     uint32_t v4, v5;
-    void *v7;
+    void *v8;
 
     if (a1 == NULL) {
         v1 = 0;
@@ -30,14 +30,15 @@ uint64_t sub_144483250(struct s_144483250_0 *a1)
     v3 = *(ptr_u *)&g_14ab83d78;
     v4 = (uint16_t)v1;
     v5 = v3->f0xc_32;
+    v6 = v4 - v5;
     if (v4 < v5 || v3->f0x9c_32 + v5 <= v4) {
-        v6 = sub_144f1ba00(v5, v3->f0x10_64, v1);
-        if (v6 == 0) {
+        v7 = sub_144f1ba00(v5, v3->f0x10_64, v1);
+        if (v7 == 0) {
             return 0x6c8555b7;
         }
-        v7 = (void *)(v6 + 8);
+        v8 = (void *)(v7 + 8);
     } else {
-        v7 = *(ptr_u *)(v3->f0xa0_64 + ((uint64_t)(v4 - v5) << 3));
+        v8 = *(ptr_u *)(v3->f0xa0_64 + (v6 << 3));
     }
-    return *(uint32_u *)v7;
+    return *(uint32_u *)v8;
 }

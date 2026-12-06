@@ -12,7 +12,7 @@ uint64_t sub_141905630(void *a1, uint32_t a2, uint32_t a3)
     if (v1 == NULL) {
         return   (uint64_t)v1;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_141905660)(v1);
+    return sub_141905660(v1);
 }
 
 void sub_141905660(struct s_141905660_0 *a1)

@@ -28,9 +28,9 @@ void sub_1417cb190(struct s_1417cb280_0 *a1)
     sub_1417cb280(a1); return;
 }
 
-uint128_t sub_1417cb1a0(struct s_1417cb2c0_0 *a1)
+void sub_1417cb1a0(struct s_1417cb2c0_0 *a1)
 {
-    return sub_1417cb2c0(a1);
+    sub_1417cb2c0(a1); return;
 }
 
 void sub_1417cb1b0(struct s_1417cb360_0 *a1)

@@ -23,10 +23,10 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400016d0_33;
 
-void sub_1416d5610(struct class_146537e10 *a1, struct s_141406880_1 *a2, uint64_t a3, uint64_t a4);
+void sub_1416d5610(struct class_146537e10 *a1, struct s_141406880_1 *a2, uint8_t a3, uint64_t a4);
 void sub_1416d5650(struct class_146537e10 *a1);
 void sub_1416d5680(struct class_146537e10 *a1, struct s_1416d5680_1 *a2, uint64_t a3, uint64_t a4);
-uint64_t sub_1416d5860(struct class_146537e10 *a1);
+void sub_1416d5860(struct class_146537e10 *a1);
 int8_t sub_1416d58c0(struct s_145238e00_0 *a1);
 
 #ifdef __cplusplus

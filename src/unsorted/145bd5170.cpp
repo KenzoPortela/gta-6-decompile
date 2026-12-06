@@ -89,7 +89,7 @@
 #include "unsorted/145d5c220.h"
 #include "unsorted/145d5c280.h"
 
-void sub_145bd5170(void)
+int32_t sub_145bd5170(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6;
 
@@ -306,5 +306,5 @@ void sub_145bd5170(void)
     *(ptr_u *)&g_148767478 = (void *)&g_148767460;
     *(ptr_u *)&g_148767488 = (void *)&g_148767470;
     *(ptr_u *)&g_148767498 = (void *)&g_148767480;
-    atexit(sub_143533fe0); return;
+    return atexit(sub_143533fe0);
 }

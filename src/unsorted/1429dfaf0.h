@@ -45,7 +45,7 @@ struct s_1429dfb90_48 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1429dfb90_48) == 16, "");
 
-void sub_1429dfaf0(uint32_t a1);
+uint64_t sub_1429dfaf0(uint32_t a1);
 void sub_1429dfb90(void);
 void sub_1429e0720(void);
 void sub_1429e0730(void);

@@ -31,11 +31,11 @@ int8_t class_1466021b0::vf4(struct s_14004dc20_0 *a2)
     if (this->f0x19_8 != 1) {
         return 1;
     }
-    v3 = ((uint64_t)(sub_144e6ea20(a2, this->f0x14_32)));
+    v3 = sub_144e6ea20(a2, this->f0x14_32);
     v4 = v2->f0x4c_32;
     v5 = (uint64_t)v4 & 0x1ffff;
     if (v5 != 0x1ffff) {
-        v6 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3))));
+        v6 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v4 >> 17) & 0x1f) << 3));
         if (v6 != NULL) {
             v7 = v6->f0x30_32;
             v8 = *(uint32_u *)(v6->f0x28_64 + (v5 << 2));

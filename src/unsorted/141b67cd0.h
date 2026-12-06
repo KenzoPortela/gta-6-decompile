@@ -31,7 +31,7 @@ struct s_141b67de0_0;
 
 extern const uint8_t g_1463b72b8[];
 
-void sub_141b67cd0(uint32_t a1, void *a2, void *a3);
+uint64_t sub_141b67cd0(uint32_t a1, void *a2, void *a3);
 int32_t sub_141b67d30(uint32_t a1, uint32_t a2);
 void *sub_141b67d40(uint32_t a1, void *a2, uint32_t a3);
 int32_t sub_141b67de0(struct s_141b67de0_0 *a1, uint32_t a2);

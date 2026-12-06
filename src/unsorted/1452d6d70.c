@@ -5,10 +5,10 @@
 #include "unsorted/1404e19d0.h"
 #include "unsorted/1421264b0.h"
 
-int8_t sub_1452d6d70(struct s_1452d6d70_0 *a1, uint64_t a2)
+void sub_1452d6d70(struct s_1452d6d70_0 *a1, uint64_t a2)
 {
-    uint8_t v1, v4, v5;
-    struct s_1452d6d70_32 *v2;
+    uint8_t v1, v4;
+    struct s_1452d6d70_32 *v2, *v5;
     struct s_1404e1970_0 *v3;
 
     v1 = a1->f0x54_8;
@@ -22,11 +22,11 @@ int8_t sub_1452d6d70(struct s_1452d6d70_0 *a1, uint64_t a2)
         v4 = v1;
     }
     if ((((uint8_t)a2 ^ 1) | ((v4 & 8) >> 3)) == 0 && (((v4 & 4) >> 2) & v4) == 0) {
-        sub_1404e19d0(a1->f0x40_64, a1->f0x38_64);
+        v5 = (struct s_1452d6d70_32 *)a1->f0x40_64;
+        sub_1404e19d0(v5, a1->f0x38_64);
         a2 = (uint32_t)a2;
         v4 = a1->f0x54_8;
     }
-    v5 = (v4 & 0xf7) | ((uint8_t)a2 << 3);
-    a1->f0x54_8 = v5;
-    return v5;
+    a1->f0x54_8 = (v4 & 0xf7) | ((uint8_t)a2 << 3);
+    return;
 }

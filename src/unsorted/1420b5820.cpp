@@ -8,9 +8,9 @@
 struct class_1465b2600 *class_1465b2600::ctor_2()
 {
     ((struct class_1465b24e0 *)((struct class_1465b24e0 *)this))->ctor();
-    this->vt = ((struct class_1465b2600_vtbl *)((void *)&g_1465b2600));
+    this->vt = (void *)&g_1465b2600;
     this->f0x290_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 664) = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 673) = 0;
+    *(uint128_u *)((void *)this + 664) = 0;
+    *(uint128_u *)((void *)this + 673) = 0;
     return this;
 }

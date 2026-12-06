@@ -84,7 +84,7 @@ void sub_1420fd0a0(struct s_1420fd0a0_0 *a1, struct s_1420fd0a0_1 *a2, void *a3,
     }
     local_b8 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_b8, local_a8);
-    ((uint64_t (*)(FD_ANYARGS))sub_144ea5f40)(local_a8,   &v19);
+    sub_144ea5f40(local_a8,   &v19);
     if (2500.0f > as_f32((uint32_t)v19)) {
         v20 = a1->f0x30_8;
         v21 = (struct s_1407e3090_0 *)sub_1453df200(v20);

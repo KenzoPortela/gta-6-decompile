@@ -15,14 +15,14 @@
 int32_t class_1463f9520::vf9(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3, uint8_t a4)
 {
     uint64_t rdi;
-    uint32_t v1, v2, v4, v10, v13;
+    uint32_t v1, v2, v4, v10, v14;
     struct s_1420148a0_32 *v3;
     struct s_1420148a0_33 *v5;
     struct s_1420148a0_34 *v6;
     uint16_t v7;
     float v8;
-    void *v9, *v12;
-    uint64_t v11;
+    void *v9, *v13;
+    uint64_t v11, v12;
     uint32_t local_30;
     uint32_t local_2c;
 
@@ -55,7 +55,7 @@ int32_t class_1463f9520::vf9(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a
                     v4 = 0;
                 } else {
                     sub_142ffa4a0(&local_30, a2);
-                    v6 = (struct s_1420148a0_34 *)sub_140312600(((struct s_140067900_33 *)(*(uint64_u *)&g_14abb81f8)), local_30);
+                    v6 = (struct s_1420148a0_34 *)sub_140312600(*(uint64_u *)&g_14abb81f8, local_30);
                     if (v6 == NULL) {
                         v4 = 0;
                     } else {
@@ -66,16 +66,17 @@ int32_t class_1463f9520::vf9(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a
                             v8 = *(float_u *)&g_1499f75f0;
                             v9 = (void *)v6->f0x18_64;
                             v10 = *(uint32_u *)&g_1499f75f4;
-                            v11 = 0;
+                            v11 = (uint64_t)((uint32_t)v7 << 4) * 3;
+                            v12 = 0;
                             v4 = 0;
                             do {
-                                v12 = ((char *)(v9)) + v11;
-                                if (*(uint32_u *)v12 == v2) {
-                                    v13 = f32_to_i64_trunc(f32_round_floor(v8 * (float)*(int32_u *)(((char *)(v12)) + 8)));
-                                    v4 = v13 <= v10 ? v10 : v13;
+                                v13 = v9 + v12;
+                                if (*(uint32_u *)v13 == v2) {
+                                    v14 = f32_to_i64_trunc(f32_round_floor(v8 * (float)*(int32_u *)(v13 + 8)));
+                                    v4 = v14 <= v10 ? v10 : v14;
                                 }
-                                v11 = v11 + 48;
-                            } while ((uint64_t)((uint32_t)v7 << 4) * 3 != v11);
+                                v12 = v12 + 48;
+                            } while (v11 != v12);
                         }
                     }
                 }

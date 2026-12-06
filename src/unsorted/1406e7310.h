@@ -63,11 +63,11 @@ extern uint32_t g_14ab49e80;
 void sub_1406e7310(void);
 void sub_1406e7810(float a1);
 float sub_1406e7820(uint32_t a1);
-uint128_t sub_1406e7850(void *a1);
-uint128_t sub_1406e7880(uint128_t a1, uint128_t a2);
+void sub_1406e7850(void *a1);
+void sub_1406e7880(uint128_t a1, uint128_t a2);
 void sub_1406e78f0(float a1, float a2);
-uint128_t sub_1406e7910(void *a1, uint128_t a2);
-float sub_1406e7980(void);
+void sub_1406e7910(void *a1, uint128_t a2);
+void sub_1406e7980(void);
 
 #ifdef __cplusplus
 }

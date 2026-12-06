@@ -5,7 +5,7 @@
 #include "unsorted/140a21470.h"
 #include "unsorted/144f97130.h"
 
-void sub_143c3d2f0(uint64_t a1)
+struct class_14670be20 *sub_143c3d2f0(uint64_t a1)
 {
     struct class_14670be20 *v1;
 
@@ -15,5 +15,5 @@ void sub_143c3d2f0(uint64_t a1)
     v1->f0x18_64 = 0;
     v1->vt = (void *)&g_14670be20;
     *(uint128_u *)((void *)v1 + 32) = 0;
-    return;
+    return v1;
 }

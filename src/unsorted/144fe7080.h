@@ -368,7 +368,7 @@ struct s_144fe7080_1;
 struct s_144fe7080_2;
 struct s_144fe7080_1;
 
-uint64_t sub_144fe7080(struct s_144fe7080_0 *a1, struct s_144fe7080_1 *a2, struct s_144fe7080_2 *a3);
+void sub_144fe7080(struct s_144fe7080_0 *a1, struct s_144fe7080_1 *a2, struct s_144fe7080_2 *a3);
 float sub_144fe86f0(struct s_144fe86f0_0 *a1);
 
 #ifdef __cplusplus

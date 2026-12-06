@@ -7,9 +7,11 @@
 
 uint64_t sub_14196f680(struct s_14019bbb0_0 *a1, struct s_14196f680_1 *a2)
 {
+    uint32_t v1;
     uint8_t local_10[12];
 
-    *(uint32_u *)&local_10[8] = a2->f0x8_32;
+    v1 = a2->f0x8_32;
+    *(uint32_u *)&local_10[8] = v1;
     *(uint64_u *)local_10 = a2->f0x0_64;
-    return sub_140ca3740(a1, local_10);
+    return sub_140ca3740(a1, local_10, (uint8_t)v1);
 }

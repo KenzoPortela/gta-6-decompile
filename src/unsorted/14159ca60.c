@@ -25,20 +25,21 @@ void sub_14159ca60(struct s_14159ca60_0 *a1)
 
 void sub_14159cac0(struct s_14159cac0_0 *a1)
 {
-    void *v1, *v4;
+    void *v1, *v5;
     uint32_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
 
     v1 = (void *)a1 + 208;
     sub_140004b40(v1);
     v2 = a1->f0xa4_32;
     if (v2 != 0) {
-        v3 = 0;
+        v3 = (uint64_t)v2 << 3;
+        v4 = 0;
         do {
-            v4 = *(ptr_u *)((void *)a1 + v3 + 168);
-            VCALL(v4, 10)(v4);
-            v3 = v3 + 8;
-        } while ((uint64_t)v2 << 3 != v3);
+            v5 = *(ptr_u *)((void *)a1 + v4 + 168);
+            VCALL(v5, 10)(v5);
+            v4 = v4 + 8;
+        } while (v3 != v4);
     }
     sub_144d9dab0(v1); return;
 }

@@ -14,6 +14,6 @@ uint64_t class_1462fd480::vf31(void *a2)
     if (v1 == 0xffff) {
         return 0;
     }
-    v2 = v1 | ((uint32_t)this->vt->vf122(this)   << 16);
+    v2 = v1 | (((uint32_t (*)(FD_ANYARGS))this->vt->vf122)(this)   << 16);
     return this->vf93(v2);
 }

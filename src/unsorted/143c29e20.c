@@ -50,7 +50,11 @@ void sub_143c29e20(struct s_143c29e20_0 *a1, uint32_t a2, uint8_t a3, uint32_t a
             return;
         }
         v8 = *(uint32_u *)(v7->f0x28_64 + (v6 << 2));
-        if (((v8 >> 17) & 0x3ff) == v5 >> 22 && (v9 = v7->f0x30_32, (v8 & v9) == v9)) {
+        if (((v8 >> 17) & 0x3ff) != v5 >> 22) {
+            return;
+        }
+        v9 = v7->f0x30_32;
+        if ((v8 & v9) == v9) {
             v10 = (void *)v7->f0x0_64;
             if (v10 != NULL) {
                 v11 = v10 + (uint32_t)v6 * v7->f0x8_32;

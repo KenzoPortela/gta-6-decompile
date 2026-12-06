@@ -39,16 +39,18 @@ void sub_140fd6a20(struct s_140fd6a20_0 *a1)
             v4 = v3->f0x3b8_32;
             if (v4 >= 1) {
                 v5 = 0;
-                do {
-                    if ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 850) << 16 != 0x720000) goto continue_140fd6b26;
-                    if (sub_144f3ea40(v3->f0x650_64, 114) == 0) break;
+                for (;;) {
+                    if ((uint32_t)*(uint16_u *)((void *)v3 + (v5 << 2) + 850) << 16 == 0x720000) break;
+                    v5 = v5 + 1;
+                    if ((uint64_t)v4 == v5) goto L_b5;
+                }
+                if (sub_144f3ea40(v3->f0x650_64, 114) != 0) {
                     v1 = 0;
                     goto L_b12;
-                continue_140fd6b26:
-                    v5 = v5 + 1;
-                } while ((uint64_t)v4 != v5);
+                }
             }
         }
+    L_b5:
         v6 = (struct s_140fd6a20_33 *)sub_144d9f7c0(v2);
         if (v6 != NULL) {
             if ((uint8_t)sub_144f14c70(v6->f0x14_32, 1) != 0) {

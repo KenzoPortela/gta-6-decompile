@@ -55,7 +55,7 @@ void sub_1417bb760(uint64_t a1, void *a2)
             *(ptr_u *)v8 = v10;
             if (v9 != NULL) {
                 sub_14139b230(v9);
-                sub_144d9c130(v9);
+                sub_144d9c130(v9, 48);
             }
         continue_b7:
             v6 = v6 + 8;
@@ -70,5 +70,5 @@ void sub_1417bb760(uint64_t a1, void *a2)
         return;
     }
     sub_14139b230(v12);
-    sub_144d9c130(v12); return;
+    sub_144d9c130(v12, 48); return;
 }

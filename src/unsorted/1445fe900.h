@@ -13,7 +13,7 @@ struct class_146648040;
 extern const uint8_t g_146648040[];
 extern uint64_t g_146d6f3e0;
 
-void sub_1445fe900(void);
+struct class_146648040 *sub_1445fe900(void);
 void sub_1445fe930(uint64_t a1, struct class_146648040 *a2);
 struct class_14659e650 *class_146648040__vf3(void);
 

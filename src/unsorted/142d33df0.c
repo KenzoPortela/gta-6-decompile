@@ -10,7 +10,7 @@
 #include "unsorted/144ae1980.h"
 #include "unsorted/144da6540.h"
 
-void sub_142d33df0(struct s_142d33df0_0 *a1, struct s_142d33df0_1 *a2)
+uint64_t sub_142d33df0(struct s_142d33df0_0 *a1, struct s_142d33df0_1 *a2)
 {
     struct s_142d33df0_32 *v1;
     struct s_142d33df0_33 *v2;
@@ -24,14 +24,14 @@ void sub_142d33df0(struct s_142d33df0_0 *a1, struct s_142d33df0_1 *a2)
 
     v1 = (struct s_142d33df0_32 *)sub_144da6540(a2->f0x9c_32);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (struct s_142d33df0_33 *)v1->f0x2788_64;
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     if (a1->f0x30_16 == 0) {
-        return;
+        return (uint64_t)v1;
     }
     v3 = 0;
     do {
@@ -60,6 +60,7 @@ void sub_142d33df0(struct s_142d33df0_0 *a1, struct s_142d33df0_1 *a2)
         *(v256_u *)(v11 + 48) = *(v256_u *)&local_88[48];
         *(v256_u *)(v11 + 32) = v10;
         *(v256_u *)v11 = v9;
-    } while (v3 < a1->f0x30_16);
-    return;
+        v1 = (struct s_142d33df0_32 *)(uint64_t)a1->f0x30_16;
+    } while (v3 < (uint64_t)v1);
+    return (uint64_t)v1;
 }

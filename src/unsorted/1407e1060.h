@@ -41,7 +41,7 @@ int8_t sub_1407e1060(void);
 void sub_1407e1070(void);
 void sub_1407e1100(struct s_1407e1100_0 *a1, uint8_t a2);
 void sub_1407e1120(uint32_t a1);
-int32_t sub_1407e1140(void);
+void sub_1407e1140(void);
 
 #ifdef __cplusplus
 }

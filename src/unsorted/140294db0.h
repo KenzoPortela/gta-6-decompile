@@ -51,7 +51,7 @@ extern uint16_t g_147c82144;
 extern uint16_t g_147c82146;
 extern uint16_t g_147c8214a;
 
-uint64_t sub_140294db0(struct s_140294db0_0 *a1, void *a2, uint64_t a3);
+void sub_140294db0(struct s_140294db0_0 *a1, void *a2, uint64_t a3);
 void sub_140294f80(struct s_140294f80_0 *a1, void *a2, struct s_140294f80_2 *a3, struct s_140294f80_3 *a4, uint64_t a5);
 
 #ifdef __cplusplus

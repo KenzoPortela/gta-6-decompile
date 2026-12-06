@@ -5,10 +5,10 @@
 #include "unsorted/1407a0c10.h"
 #include "unsorted/14454c250.h"
 
-void class_14662af30::vf33()
+uint64_t class_14662af30::vf33()
 {
     uint32_t v1;
 
-    v1 = *(uint32_u *)(sub_140007d70(((struct class_1465fb480 *)(this->f0x40_64))) + 156);
-    sub_1407a0c10(v1, 0.0); return;
+    v1 = *(uint32_u *)(sub_140007d70(this->f0x40_64) + 156);
+    return sub_1407a0c10(v1, 0.0);
 }

@@ -19,7 +19,7 @@ void sub_141761aa0(struct s_141761aa0_0 *a1)
     }
     v2 = (struct s_141761aa0_33 *)sub_144fce000(a1->f0x14_32);
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 3)(v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2)   != 0) {
             sub_141761b00(v2); return;
         }
     }

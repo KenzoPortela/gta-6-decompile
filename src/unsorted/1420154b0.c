@@ -7,7 +7,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1420154b0(void)
+struct class_1463fa358 *sub_1420154b0(void)
 {
     struct class_1463fa358 *v1;
     uint64_t v2;
@@ -15,7 +15,7 @@ void sub_1420154b0(void)
 
     v1 = (struct class_1463fa358 *)sub_144f97130(56);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
     v1->f0x8_16 = 0;
     v1->vt = (void *)&g_1463fa358;
@@ -44,5 +44,5 @@ void sub_1420154b0(void)
     *(uint64_u *)((void *)v1 + 32) = 0xfffffff0fffffff;
     *(uint64_u *)((void *)v1 + 40) = 0xfffffff0fffffff;
     v1->f0x30_32 = 0;
-    return;
+    return v1;
 }

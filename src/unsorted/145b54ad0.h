@@ -24,7 +24,6 @@ struct s_145b54b90_2 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_145b54b90_2) == 24, "");
 #define s_145b54ad0_16 class_1461e0350
-#define s_145b54ad0_32 class_1461e0350
 #define s_145b54c30_1 class_1461e0350
 
 #define s_14554e350_0 class_1461e0350

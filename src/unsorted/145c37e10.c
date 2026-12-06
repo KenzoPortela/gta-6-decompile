@@ -5,7 +5,7 @@
 #include "unsorted/141e21190.h"
 #include "unsorted/141eb9c20.h"
 
-void sub_145c37e10(struct s_145c37e10_0 *a1)
+void *sub_145c37e10(struct s_145c37e10_0 *a1)
 {
     struct s_145c37e10_32 *v1;
     uint64_t v2, v3, v4, v5, v7;
@@ -37,5 +37,5 @@ void sub_145c37e10(struct s_145c37e10_0 *a1)
     v9 = (void *)a1->f0x8_64;
     *(v256_u *)(v9 + 16) = *(v256_u *)&local_78[16];
     *(v256_u *)v9 = v8;
-    return;
+    return v9;
 }

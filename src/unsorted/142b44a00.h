@@ -110,14 +110,14 @@ extern uint64_t g_1469b1270;
 extern uint64_t g_1469b13c8;
 extern uint64_t g_1469b18e8;
 
-void sub_142b44a00(void);
+struct class_146333790 *sub_142b44a00(void);
 void sub_142b44a30(uint64_t a1, struct class_146333790 *a2);
 struct class_14659e650 *class_146333790__vf2(void);
 struct class_14659e650 *class_1463336d0__vf2(void);
 struct class_14659e650 *class_1463336f0__vf2(void);
 struct s_142b44d50_0 *sub_142b44d50(struct s_142b44d50_0 *a1);
 struct class_14659e650 *class_1463336b0__vf2(void);
-void sub_142b44d80(void);
+struct class_146334500 *sub_142b44d80(void);
 void sub_142b44dd0(uint64_t a1, struct class_146334500 *a2);
 
 #ifdef __cplusplus

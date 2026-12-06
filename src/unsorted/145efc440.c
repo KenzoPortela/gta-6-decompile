@@ -6,10 +6,10 @@
 
 void sub_145efc440(struct s_145efc440_0 *a1, struct s_145efc440_1 *a2, void *a3)
 {
-    void *v1;
-    uint32_t v2, v3, v4, v5, v6, v8, v9, v10, v12;
+    void *v1, *v11;
+    uint32_t v2, v3, v4, v5, v6, v8, v9, v10, v13;
     uint64_t v7;
-    uint8_t v11;
+    uint8_t v12;
 
     v1 = (void *)a1 + 8;
     v2 = a1->f0x0_32;
@@ -32,12 +32,13 @@ void sub_145efc440(struct s_145efc440_0 *a1, struct s_145efc440_1 *a2, void *a3)
             }
         }
         v10 = a1->f0x4_32;
+        v11 = v1 + (v7 << 3);
         if (v10 == v2 * 75 / 100) {
             __trap("bp");
         }
-        *(uint32_u *)(v1 + (v7 << 3)) = v3;
+        *(uint32_u *)v11 = v3;
         a1->f0x4_32 = v10 + 1;
-        v11 = 1;
+        v12 = 1;
         for (;;) {
             if (v2 == (uint32_t)v7) {
                 v7 = v2;
@@ -51,22 +52,22 @@ L_b14:
     if (v2 != (uint32_t)v7) {
         do {
             if (*(uint32_u *)(v1 + ((uint64_t)(uint32_t)v7 << 3)) != 0) {
-                v11 = 0;
+                v12 = 0;
                 goto L_b7;
             }
-            v12 = (uint32_t)v7 + 1;
-            v7 = v12;
-        } while (v2 != v12);
-        v11 = 0;
+            v13 = (uint32_t)v7 + 1;
+            v7 = v13;
+        } while (v2 != v13);
+        v12 = 0;
         v7 = v2;
     } else {
-        v11 = 0;
+        v12 = 0;
         v7 = v2;
     }
 L_b7:
     a2->f0x0_64 = (uint64_t)v1;
     a2->f0x8_32 = v2;
     a2->f0xc_32 = v7;
-    a2->f0x10_8 = v11;
+    a2->f0x10_8 = v12;
     return;
 }

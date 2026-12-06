@@ -4,7 +4,7 @@
 #include "unsorted/1407d81a0.h"
 #include "unsorted/144d9a260.h"
 
-int32_t sub_145eff990(struct s_145eff990_0 *a1)
+void sub_145eff990(struct s_145eff990_0 *a1)
 {
     uint32_t v1, v3;
     uint64_t v2, v7, v8;
@@ -47,5 +47,5 @@ int32_t sub_145eff990(struct s_145eff990_0 *a1)
     a1->f0x0_64 = 0;
     a1->f0x10_32 = 0;
     a1->f0x8_32 = 0;
-    return 0;
+    return;
 }

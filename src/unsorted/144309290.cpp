@@ -3,7 +3,6 @@
 #include "unsorted/144309290.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140066af0.h"
-#include "unsorted/1401ff730.h"
 #include "unsorted/1404732d0.h"
 #include "unsorted/140a53010.h"
 #include "unsorted/141b0ec40.h"
@@ -37,7 +36,7 @@ void class_1465c7ce0::vf4()
             if (!((v4 >> 23) & 1)) {
                 v3->f0x10_32 = v4 | 0x800000;
                 if ((v3->f0x28_64 | v3->f0x18_64) != 0) {
-                    ((fn_t)v3->f0x30_64)(((char *)((void *)v3)) + 24, 23);
+                    ((fn_t)v3->f0x30_64)((void *)v3 + 24, 23);
                     v1 = (struct s_144db7a60_0 *)this->f0x10_64;
                 }
             }
@@ -46,14 +45,14 @@ void class_1465c7ce0::vf4()
     v5 = (struct s_144309290_34 *)sub_14523f890(v1);
     *(ptr_u *)local_68 = (void *)sub_1458ddf80;
     *(uint32_u *)&local_68[8] = 0;
-    sub_144dd57c0(((struct s_1401850f0_32 *)(local_38)), this, 0, local_68, 16);
+    sub_144dd57c0(local_38, this, 0, local_68, 16);
     *(ptr_u *)&local_38[24] = (void *)sub_1458ddee0;
     v6 = *(uint128_u *)local_38;
     v7 = *(uint64_u *)&local_38[24];
     *(uint64_u *)&local_58[16] = *(uint64_u *)&local_38[16];
     *(uint64_u *)&local_58[24] = v7;
     *(uint128_u *)local_58 = v6;
-    sub_140a53010(((struct s_1400199d0_0 *)(v5->f0x50_64)), ((struct s_1401bd0b0_0 *)(((char *)((void *)this)) + 72)), 0x8eecd25d, local_58, 1);
+    sub_140a53010(v5->f0x50_64, (void *)this + 72, 0x8eecd25d, local_58, 1);
     sub_1420c4070(this);
     return;
 }

@@ -13,7 +13,7 @@ int8_t class_14661ced0::vf4(struct s_14004dc20_0 *a2)
     struct s_1443ee1f0_33 *v3;
 
     v1 = (struct s_1443ee1f0_32 *)sub_144e6ea00(a2, this->f0x10_32);
-    v2 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
+    v2 = sub_144e6ea00(a2, this->f0x14_32);
     if (((v2 == 0) | (v1 == NULL)) != 0) {
         return 0;
     }

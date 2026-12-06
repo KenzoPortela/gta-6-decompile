@@ -17,7 +17,7 @@ extern "C" {
 #define s_14551d6b0_44 s_1400b0050_34
 #define s_14551d6b0_45 s_140038110_0
 #define s_14551d6b0_46 s_140003a10_33
-#define s_14551d6b0_47 s_140096f50_165
+#define s_14551d6b0_47 s_140096f50_160
 
 struct s_14551d6b0_41 {
     uint8_t _pad_0x0[128];

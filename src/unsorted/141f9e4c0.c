@@ -41,7 +41,7 @@ uint64_t sub_141f9e4c0(struct s_141f9e4c0_0 *a1, struct s_141f9e4c0_1 *a2, uint1
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     v4 = *(uint32_u *)&g_14a95033c;
-    ((void * (*)(FD_ANYARGS))sub_14062de50)(a1,   &v5);
+    sub_14062de50(a1,   &v5);
     v6 = v_fcmp_olt32x4(v4, a3) & v_fcmp_ole32x4(v5, (uint128_t)*(uint32_u *)&g_14a95033c);
     if ((a4 & (uint8_t)v6) != 1) {
         v2 = v6;

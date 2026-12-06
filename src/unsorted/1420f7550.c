@@ -9,45 +9,50 @@
 
 void sub_1420f7550(void)
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v7, v8;
+    uint64_t v1, v3, v4, v6, v7, v9, v10, v12;
+    uint32_t v2, v5, v8, v11;
     uint8_t local_48[40];
 
     v1 = 1;
     for (;;) {
+        v2 = v1 + 1;
         sub_145373ee0(local_48, "STREAM_VEHICLE_%d", v1);
-        v2 = sub_144fc21d0(local_48, 0);
-        if ((uint8_t)sub_1454aaa40(&g_149e2ced0, (uint32_t)v2, 0xbcf03fc1, 0) != 0) {
-            v1 = (uint32_t)(v1 + 1);
+        v3 = sub_144fc21d0(local_48, 0);
+        if ((uint8_t)sub_1454aaa40(&g_149e2ced0, (uint32_t)v3, 0xbcf03fc1, 0) != 0) {
+            v1 = v2;
         } else {
             break;
         }
     }
-    v3 = 1;
+    v4 = 1;
     for (;;) {
-        sub_145373ee0(local_48, "STREAM_VEHICLE_AIRCRAFT_%d", v3);
-        v4 = sub_144fc21d0(local_48, 0);
-        if ((uint8_t)sub_1454aaa40(&g_149e2ced0, (uint32_t)v4, 0x4538c3b2, 0) != 0) {
-            v3 = (uint32_t)(v3 + 1);
-        } else {
-            break;
-        }
-    }
-    v5 = 1;
-    for (;;) {
-        sub_145373ee0(local_48, "STREAM_VEHICLE_HIGH_QUALITY_%d", v5);
+        v5 = v4 + 1;
+        sub_145373ee0(local_48, "STREAM_VEHICLE_AIRCRAFT_%d", v4);
         v6 = sub_144fc21d0(local_48, 0);
-        if ((uint8_t)sub_1454aaa40(&g_149e2ced0, (uint32_t)v6, 0x7d27b1e8, 0) != 0) {
-            v5 = (uint32_t)(v5 + 1);
+        if ((uint8_t)sub_1454aaa40(&g_149e2ced0, (uint32_t)v6, 0x4538c3b2, 0) != 0) {
+            v4 = v5;
         } else {
             break;
         }
     }
     v7 = 1;
     for (;;) {
-        sub_145373ee0(local_48, "STREAM_VEHICLE_CLATTER_%d", v7);
-        v8 = sub_144fc21d0(local_48, 0);
-        if ((uint8_t)sub_1454aaa40(&g_149e2ced0, (uint32_t)v8, 0x4866e845, 0) != 0) {
-            v7 = (uint32_t)(v7 + 1);
+        v8 = v7 + 1;
+        sub_145373ee0(local_48, "STREAM_VEHICLE_HIGH_QUALITY_%d", v7);
+        v9 = sub_144fc21d0(local_48, 0);
+        if ((uint8_t)sub_1454aaa40(&g_149e2ced0, (uint32_t)v9, 0x7d27b1e8, 0) != 0) {
+            v7 = v8;
+        } else {
+            break;
+        }
+    }
+    v10 = 1;
+    for (;;) {
+        v11 = v10 + 1;
+        sub_145373ee0(local_48, "STREAM_VEHICLE_CLATTER_%d", v10);
+        v12 = sub_144fc21d0(local_48, 0);
+        if ((uint8_t)sub_1454aaa40(&g_149e2ced0, (uint32_t)v12, 0x4866e845, 0) != 0) {
+            v10 = v11;
         } else {
             break;
         }

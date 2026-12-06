@@ -96,7 +96,7 @@ int32_t sub_141858e00(struct s_141858e00_0 *a1, struct s_141858f90_0 *a2, struct
 int32_t sub_141858e60(struct s_141858e60_0 *a1, void *a2, struct s_1432cbd10_2 *a3);
 void sub_141858ef0(uint32_t a1, uint64_t a2, struct s_1432cbd10_2 *a3, uint32_t a4, uint32_t a5);
 int32_t sub_141858f60(struct s_141858f60_0 *a1, void *a2, struct s_1432cbd10_2 *a3);
-uint64_t sub_141858f90(struct s_141858f90_0 *a1);
+void sub_141858f90(struct s_141858f90_0 *a1);
 
 #ifdef __cplusplus
 }

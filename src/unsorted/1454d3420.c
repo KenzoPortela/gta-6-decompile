@@ -6,7 +6,7 @@
 #include "unsorted/14087d730.h"
 #include "unsorted/1454d35e0.h"
 
-uint64_t sub_1454d3420(struct s_1454d3420_0 *a1, struct s_1454d3420_1 *a2, void *a3)
+void sub_1454d3420(struct s_1454d3420_0 *a1, struct s_1454d3420_1 *a2, void *a3)
 {
     uint32_t v1, v2, v3, v4, v5, v6, v9, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24,
         v25, v27, v28, v29;
@@ -55,7 +55,7 @@ uint64_t sub_1454d3420(struct s_1454d3420_0 *a1, struct s_1454d3420_1 *a2, void 
                         a2->f0xc_32 = v17;
                         a2->f0x10_8 = 0;
                         a2->f0x0_64 = (uint64_t)v7;
-                        return (uint64_t)v7;
+                        return;
                     continue_1454d3505:
                         v20 = (v13 - 1) & v13;
                         v13 = v20;
@@ -94,12 +94,11 @@ uint64_t sub_1454d3420(struct s_1454d3420_0 *a1, struct s_1454d3420_1 *a2, void 
             a2->f0x8_32 = v27;
             a2->f0xc_32 = v28;
             a2->f0x10_8 = 1;
-            v7 = (void *)(uint64_t)v27;
             break;
         }
         v23 = 0;
     continue_b20:
         sub_1454d35e0(a1, v23 << 1);
     }
-    return (uint64_t)v7;
+    return;
 }

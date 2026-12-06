@@ -5,8 +5,8 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1412a4a40_16 s_140004430_0
 #define s_1412a4a40_35 s_140004430_0
-#define s_1412a4a40_47 s_140006660_38
-#define s_1412a4a40_48 s_140006660_38
+#define s_1412a4a40_47 s_140004430_0
+#define s_1412a4a40_48 s_140004430_0
 #define s_1412a4a40_32 s_140001550_32
 #define s_1412a4a40_33 s_140003a10_33
 #define s_1412a4a40_34 s_1400313f0_36
@@ -31,12 +31,10 @@ struct s_1412a4a40_38 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1412a4a40_38) == 36, "");
 
-struct s_140004430_0;
-
 extern uint8_t g_1476667de;
 extern uint8_t g_1491ac980[];
 
-struct s_1412a4a40_16 *sub_1412a4a40(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint64_t a5);
+void sub_1412a4a40(uint128_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

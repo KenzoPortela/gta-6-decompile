@@ -7,9 +7,9 @@
 uint64_t class_1464ec9c0::vf7()
 {
     uint16_t v1;
-    void *v2, *v12;
-    uint64_t v3, v6, v7, v10, v13;
-    float v4, v5, v9, v11;
+    void *v2, *v13;
+    uint64_t v3, v6, v7, v11, v14;
+    float v4, v5, v9, v10, v12;
     int32_t v8;
     uint8_t local_48[72];
 
@@ -21,7 +21,7 @@ uint64_t class_1464ec9c0::vf7()
     v3 = 0;
     v4 = 0.0f;
     do {
-        v5 = *(float_u *)(*(uint64_u *)(((char *)(v2)) + (v3 << 3)) + 24);
+        v5 = *(float_u *)(*(uint64_u *)(v2 + (v3 << 3)) + 24);
         v4 = v5 + v4;
         *(float_u *)(local_48 + (v3 << 2) + 32) = v5;
         v3 = v3 + 1;
@@ -33,18 +33,19 @@ uint64_t class_1464ec9c0::vf7()
     v7 = (uint64_t)(uint32_t)v6 * 0x5cdcfaa7 + (v6 >> 32);
     *(uint64_u *)&g_146df5b88 = v7;
     v8 = (uint32_t)v7 & 0x7fff;
-    v9 = 0.0f;
-    v10 = 0;
+    v9 = v4 * 3.051851e-5f * (float)v8;
+    v10 = 0.0f;
+    v11 = 0;
     for (;;) {
-        v11 = v9 + *(float_u *)(local_48 + (v10 << 2) + 32);
-        if (v11 >= v4 * 3.051851e-5f * (float)v8) break;
-        v10 = v10 + 1;
-        if (v1 == v10) {
+        v12 = v10 + *(float_u *)(local_48 + (v11 << 2) + 32);
+        v10 = v12;
+        if (v12 >= v9) break;
+        v11 = v11 + 1;
+        if (v1 == v11) {
             return 0xffffffff;
         }
-        v9 = v11;
     }
-    v12 = *(ptr_u *)(((char *)(v2)) + (v10 << 3));
-    v13 = VCALL(v12, 7)(v12, v1, v10, (uint32_t)v8);
-    return v13;
+    v13 = *(ptr_u *)(v2 + (v11 << 3));
+    v14 = VCALL(v13, 7)(v13, v1, v11, (uint32_t)v8);
+    return v14;
 }

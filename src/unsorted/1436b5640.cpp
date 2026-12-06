@@ -3,11 +3,11 @@
 #include "unsorted/1436b5640.h"
 #include "unsorted/140080df0.h"
 #include "unsorted/140661620.h"
-#include "unsorted/1408d06b0.h"
 #include "unsorted/1409c7b80.h"
 #include "unsorted/1413c4300.h"
 #include "unsorted/1430c5850.h"
 #include "unsorted/143695700.h"
+#include "unsorted/1436b4d20.h"
 #include "unsorted/1436b5d00.h"
 #include "unsorted/144695570.h"
 #include "unsorted/1446956c0.h"
@@ -35,7 +35,7 @@ int32_t class_1464aea20::vf50(void *a2)
     if (v1 == NULL) {
         v2 = 77;
     } else {
-        v3 = (struct s_1436b5640_34 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v1->f0x650_64)), 132);
+        v3 = (struct s_1436b5640_34 *)sub_144f3ea40(v1->f0x650_64, 132);
         if (v3 == NULL) {
             v2 = 65;
         } else {
@@ -64,7 +64,7 @@ int32_t class_1464aea20::vf50(void *a2)
                 if ((v6 | v7) != 1) {
                     return 462;
                 }
-                v8 = sub_144f9fed0(((struct class_1464de9c0 *)(this)));
+                v8 = sub_144f9fed0(this);
                 v9 = (this->f0x70_32 - 2 < 5) | (uint8_t)v8;
                 if (v9 == 0) {
                     if (v3->f0x280_64 != 0) {
@@ -94,10 +94,10 @@ int32_t class_1464aea20::vf50(void *a2)
                     if (v3->f0x390_32 - 1 > 1) {
                         v14 = 0;
                     } else {
+                        v14 = 1;
                         if (this->f0x980_8 != 0) {
                             return 463;
                         }
-                        v14 = 1;
                     }
                     this->f0x980_8 = v14;
                     v15 = v3->f0xd0_32 & 0x1fc0000;
@@ -117,7 +117,7 @@ int32_t class_1464aea20::vf50(void *a2)
                 if (v10 != NULL) {
                     v16 = v10->f0xfaa0_32;
                     if ((uint8_t)sub_1409c7c50(v10, (uint32_t)v16) != 0) {
-                        if ((uint8_t)sub_1430c5850(((char *)((void *)v10)) + (int64_t)v16 * 1744 + 0xfac0, this->f0x24_32) == 0) {
+                        if ((uint8_t)sub_1430c5850((void *)v10 + (int64_t)v16 * 1744 + 0xfac0, this->f0x24_32) == 0) {
                             return 502;
                         }
                     }

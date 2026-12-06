@@ -11,7 +11,7 @@ void class_1461b2600::vf6(void *a2)
     uint128_t v1;
     int32_t v2;
 
-    v1 = sub_140591f20(((struct s_1401a3360_32 *)(this)));
+    v1 = sub_140591f20(this);
     v2 = f32_to_i32_trunc((as_f32((uint32_t)v1) - *(float_u *)a2) * 1000.0f);
     sub_1423570f0(this->f0x10_32, (uint32_t)(~(v2 >> 31) & v2)); return;
 }

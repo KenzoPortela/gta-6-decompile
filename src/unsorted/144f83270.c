@@ -7,7 +7,7 @@
 #include "unsorted/144f83300.h"
 #include "unsorted/144f83350.h"
 
-void sub_144f83270(struct s_144f83270_0 *a1, uint64_t a2)
+uint64_t sub_144f83270(struct s_144f83270_0 *a1, uint64_t a2)
 {
     struct s_144f83270_32 *v1;
     uint64_t v2, v3;
@@ -23,8 +23,8 @@ void sub_144f83270(struct s_144f83270_0 *a1, uint64_t a2)
     v4 = (void *)local_28;
     v5 = (uint32_t)v3 * (uint32_t)v2;
     if (v5 != 4) {
-        memset(v4, 0, v5); return;
+        return memset(v4, 0, v5);
     }
     *(uint32_u *)v4 = 0;
-    return;
+    return v5;
 }

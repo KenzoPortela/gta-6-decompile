@@ -17,7 +17,7 @@ void sub_145978780(void)
     struct s_1401bd1f0_0 *v2;
     int64_t v3;
 
-    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_1498d5718))->ctor(((void *)("StreamVertex")), 18, 1, 0, 23);
+    ((struct class_14658fe50 *)((struct class_14658fe50 *)&g_1498d5718))->ctor("StreamVertex", 18, 1, 0, 23);
     *(ptr_u *)&g_1498d5718 = (void *)&g_1461d1e20;
     *(uint64_u *)&g_1498d5770 = 0;
     sub_141a625a0();
@@ -31,7 +31,7 @@ void sub_145978780(void)
         v2 = (struct s_1401bd1f0_0 *)&g_1498d5788;
     }
     sub_1401bd1f0(v2, v1, v3);
-    sub_145978830(((struct s_1417c8b30_0 *)(&g_1498d5798)));
+    sub_145978830(&g_1498d5798);
     *(uint8_t *)&g_1498d57c0 = 0;
     return;
 }

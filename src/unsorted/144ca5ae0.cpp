@@ -7,23 +7,23 @@
 
 struct class_14671d730 *sub_144ca5ae0(struct class_14671d730 *a1, uint32_t a2)
 {
-    a1->vt = ((struct class_14671d730_vtbl *)((void *)&g_14671d730));
+    a1->vt = (void *)&g_14671d730;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 32);
     }
     return a1;
 }
 
 struct class_14659e650 *class_14671e120__vf1(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146dea8d8));
+    return *(ptr_u *)&g_146dea8d8;
 }
 
 struct class_14671d730 *class_14671d730::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_14671d730_vtbl *)((void *)&g_14671d730));
+    this->vt = (void *)&g_14671d730;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }

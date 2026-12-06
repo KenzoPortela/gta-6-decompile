@@ -18,7 +18,7 @@ void class_1465a1480::vf1(uint64_t a2, struct class_14659e650 *a3)
     if ((this->f0x18_16 & a3->f0x7a_16) == 0) {
         return;
     }
-    sub_140118360(((struct class_146307100 *)(this)), ((void *)(a2)), a3);
+    sub_140118360(this, a2, a3);
     v1 = this->f0x28_32;
     if (a2 == 0) {
         for (;;) {
@@ -29,13 +29,13 @@ void class_1465a1480::vf1(uint64_t a2, struct class_14659e650 *a3)
             v5 = v3;
             do {
                 v6 = v4 >> 1;
-                v7 = ((char *)((void *)v5)) + (v6 << 4);
+                v7 = (void *)v5 + (v6 << 4);
                 v8 = *(uint32_u *)v7;
                 v4 = v8 >= v1 ? v6 : ~v6 + v4;
                 v5 = (struct s_1440839f0_32 *)(v8 < v1 ? (uint64_t)v7 + 16 : (uint64_t)v5);
             } while ((int64_t)v4 > 0);
             v9 = (uint32_t)v2 << 4;
-            v10 = ((char *)((void *)v3)) + v9;
+            v10 = (void *)v3 + v9;
             if (v5 == v10 || v5->f0x0_32 != v1) goto continue_b18;
             v11 = (struct s_1440839f0_33 *)v5->f0x8_64;
             if (v11 != NULL) {
@@ -56,12 +56,12 @@ void class_1465a1480::vf1(uint64_t a2, struct class_14659e650 *a3)
         v15 = v13;
         do {
             v16 = v14 >> 1;
-            v17 = ((char *)((void *)v15)) + (v16 << 4);
+            v17 = (void *)v15 + (v16 << 4);
             v18 = *(uint32_u *)v17;
             v14 = v18 >= v1 ? v16 : ~v16 + v14;
             v15 = (struct s_1440839f0_32 *)(v18 < v1 ? (uint64_t)v17 + 16 : (uint64_t)v15);
         } while ((int64_t)v14 > 0);
-        v19 = ((char *)((void *)v13)) + ((uint32_t)v12 << 4);
+        v19 = (void *)v13 + ((uint32_t)v12 << 4);
         if (v15 == v19 || v15->f0x0_32 != v1) goto continue_b9;
         v20 = (struct s_1440839f0_33 *)v15->f0x8_64;
         if (v20 != NULL) {

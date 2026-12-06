@@ -70,7 +70,7 @@ extern uint64_t g_146bc3a10;
 
 struct class_14659e650 *class_14650edf8__vf1(void);
 struct class_14659e650 *class_1465094e8__vf1(void);
-void sub_14378c940(void);
+struct class_1465094e8 *sub_14378c940(void);
 void sub_14378c970(uint64_t a1, struct class_1465094e8 *a2);
 void sub_14378c980(uint64_t a1, struct class_14650a460 *a2);
 void sub_14378ca30(struct class_1465094e8 *a1);

@@ -36,30 +36,30 @@ struct class_146565aa0 *class_146565aa0::deleting_dtor(uint32_t a2)
 {
     void *v1, *v2, *v3;
 
-    this->vt = ((struct class_146565aa0_vtbl *)((void *)&g_146565aa0));
+    this->vt = (void *)&g_146565aa0;
     this->f0x12c_32 = 0;
     v1 = (void *)this->f0x130_64;
     if (((v1 == NULL) | ((uint64_t)this + 312 == (uint64_t)v1)) == 0) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1);
     }
     this->f0x128_32 = 32;
     this->f0x130_64 = 0;
     this->f0x9c_32 = 0;
     v2 = (void *)this->f0xa0_64;
     if (((v2 == NULL) | ((uint64_t)this + 168 == (uint64_t)v2)) == 0) {
-        sub_144d9c130(((uint64_t)(v2)));
+        sub_144d9c130(v2);
     }
     this->f0x98_32 = 8;
     this->f0xa0_64 = 0;
     this->f0xc_32 = 0;
     v3 = (void *)this->f0x10_64;
     if (((v3 == NULL) | ((uint64_t)this + 24 == (uint64_t)v3)) == 0) {
-        sub_144d9c130(((uint64_t)(v3)));
+        sub_144d9c130(v3);
     }
     this->f0x8_32 = 8;
     this->f0x10_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 72);
     }
     return this;
 }

@@ -38,11 +38,11 @@ int8_t sub_145ba7360(struct s_145ba7360_0 *a1, void *a2)
 void sub_145ba73d0(void *a1, void *a2, uint32_t a3, int32_t a4)
 {
     uint64_t r14;
-    void *v1, *v9, *v13, *v16;
-    uint32_t v2, v3, v4, v6, v7, v15, v17;
+    void *v1, *v9, *v10, *v16, *v17, *v19;
+    uint32_t v2, v3, v4, v6, v7, v12, v13, v18, v20;
     int32_t v5;
-    uint64_t v8, v11, v14;
-    uint8_t v10, v12;
+    uint64_t v8, v14;
+    uint8_t v11, v15;
 
     v1 = a2 + (a4 >> 3);
     v2 = (uint32_t)a4 & 7;
@@ -62,26 +62,29 @@ void sub_145ba73d0(void *a1, void *a2, uint32_t a3, int32_t a4)
     v8 = v5 >> 3;
     if (v7 != 0) {
         v9 = a1 + v8;
-        v10 = 8 - v7;
-        v11 = 0;
-        v12 = *(uint8_t *)v9;
+        v10 = v9 + 1;
+        v11 = 8 - v7;
+        v12 = shl32(255, v11);
+        v13 = lshr32(255, (uint8_t)v7);
+        v14 = 0;
+        v15 = *(uint8_t *)v9;
         do {
-            v13 = v1 + v11;
-            v14 = (uint64_t)v9 + 1 + v11;
-            *(uint8_t *)(v14 - 1) = lshr32((uint32_t)*(uint8_t *)v13, (uint8_t)v7) | (v12 & shl32(255, v10));
-            v15 = shl32((uint32_t)*(uint8_t *)v13, v10) | (*(uint8_t *)v14 & lshr32(255, (uint8_t)v7));
-            *(uint8_t *)v14 = v15;
-            v11 = v11 + 1;
-            v12 = v15;
-        } while (v6 != (uint32_t)v11);
-        v16 = v1 + v11;
+            v16 = v1 + v14;
+            v17 = v10 + v14;
+            *(uint8_t *)(v17 - 1) = lshr32((uint32_t)*(uint8_t *)v16, (uint8_t)v7) | (v15 & v12);
+            v18 = shl32((uint32_t)*(uint8_t *)v16, v11) | (*(uint8_t *)v17 & v13);
+            *(uint8_t *)v17 = v18;
+            v14 = v14 + 1;
+            v15 = v18;
+        } while (v6 != (uint32_t)v14);
+        v19 = v1 + v14;
     } else {
         memcpy(a1 + v8, v1, v6);
-        v16 = v1 + v6;
+        v19 = v1 + v6;
     }
-    v17 = v4 & 7;
-    if (v17 != 0) {
-        sub_141642050(a1, lshr32((uint32_t)*(uint8_t *)v16, (uint8_t)(8 - (uint8_t)v17)), v17, v5 + (v4 & 0xfffffff8)); return;
+    v20 = v4 & 7;
+    if (v20 != 0) {
+        sub_141642050(a1, lshr32((uint32_t)*(uint8_t *)v19, (uint8_t)(8 - (uint8_t)v20)), v20, v5 + (v4 & 0xfffffff8)); return;
     }
     return;
 }

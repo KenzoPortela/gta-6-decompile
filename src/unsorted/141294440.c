@@ -15,7 +15,7 @@ void sub_141294440(uint64_t a1, struct s_141294440_1 *a2, struct s_141294440_2 *
     sub_141294470(*(uint64_u *)(a3->f0x10_64 + 136), v1->f0x10_64); return;
 }
 
-void sub_141294470(void *a1, uint128_t a2)
+uint64_t sub_141294470(void *a1, uint128_t a2)
 {
-    VCALL(a1, 30)(a1, insert128(a2, as_u64(as_f64((uint64_t)a2) * 100.0), 0, 64)); return;
+    return VCALL(a1, 30)(a1, insert128(a2, as_u64(as_f64((uint64_t)a2) * 100.0), 0, 64));
 }

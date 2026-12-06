@@ -8,10 +8,10 @@
 int8_t sub_143a12490(struct s_143a12490_0 *a1, struct s_143a12490_1 *a2)
 {
     uint8_t v1;
-    uint32_t v2, v5, v8, v10, v11, v12, v14, v15;
+    uint32_t v2, v5, v9, v11, v12, v13, v14, v16, v17;
     struct s_143a12490_32 *v3;
-    uint64_t v4, v7, v9;
-    void *v6, *v13;
+    uint64_t v4, v6, v8, v10;
+    void *v7, *v15;
     uint64_t local_48;
 
     v1 = 1;
@@ -34,32 +34,34 @@ int8_t sub_143a12490(struct s_143a12490_0 *a1, struct s_143a12490_1 *a2)
         return 0;
     }
     v5 = a2->f0x5c_32;
-    v6 = (void *)v3->f0x8_64;
-    v7 = 0;
+    v6 = (v4 >> 5) & 0xffffffff;
+    v7 = (void *)v3->f0x8_64;
     v8 = 0;
+    v9 = 0;
     do {
-        v9 = v7 << 2;
-        v10 = ctz32(*(uint32_u *)(v6 + v9));
-        if (v10 > 31) goto continue_b10;
-        v11 = v10;
-        v12 = 0xffffffff;
+        v10 = v8 << 2;
+        v11 = ctz32(*(uint32_u *)(v7 + v10));
+        if (v11 > 31) goto continue_b10;
+        v12 = (uint32_t)v8 << 5;
+        v13 = v11;
+        v14 = 0xffffffff;
         do {
-            v13 = (void *)(v3->f0x0_64 + (uint64_t)(v11 | ((uint32_t)v7 << 5)) * 592);
-            if (v5 == *(uint32_u *)(v13 + 92)) {
+            v15 = (void *)(v3->f0x0_64 + (uint64_t)(v13 | v12) * 592);
+            if (v5 == *(uint32_u *)(v15 + 92)) {
                 local_48 = (uint64_t)v3;
-                v8 = v8 + (*(uint32_u *)(v13 + 196) == 6);
-                sub_1410ce880(v13);
-                v6 = (void *)v3->f0x8_64;
+                v9 = v9 + (*(uint32_u *)(v15 + 196) == 6);
+                sub_1410ce880(v15);
+                v7 = (void *)v3->f0x8_64;
             }
-            v14 = v12 & ~((uint32_t)1 << (v11 & 0x1f));
-            v15 = ctz32(*(uint32_u *)(v6 + v9) & v14);
-            v11 = v15;
-            v12 = v14;
-        } while (v11 < 32);
+            v16 = v14 & ~((uint32_t)1 << (v13 & 0x1f));
+            v17 = ctz32(*(uint32_u *)(v7 + v10) & v16);
+            v13 = v17;
+            v14 = v16;
+        } while (v13 < 32);
     continue_b10:
-        v7 = v7 + 1;
-    } while (v7 != ((v4 >> 5) & 0xffffffff));
-    if (v8 != 0) {
+        v8 = v8 + 1;
+    } while (v8 != v6);
+    if (v9 != 0) {
         return 0;
     }
     sub_145aa2b90(a2);

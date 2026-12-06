@@ -26,7 +26,7 @@ void *sub_1422f87b0(uint64_t a1, void *a2);
 void *sub_1422f87d0(uint64_t a1, void *a2);
 void sub_1422f87f0(void *a1, struct s_1422f87f0_1 *a2);
 uint64_t sub_1422f88b0(void *a1);
-void sub_1422f88f0(void *a1, void *a2);
+uint64_t sub_1422f88f0(void *a1, void *a2);
 void *sub_1422f8900(struct s_1422f8900_0 *a1);
 void sub_1422f8950(void *a1);
 void *sub_1422f8960(struct s_1422f8960_0 *a1, int32_t a2);

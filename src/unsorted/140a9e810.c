@@ -3,7 +3,6 @@
 #include "unsorted/140a9e810.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140004430.h"
-#include "unsorted/140006660.h"
 #include "unsorted/140006b10.h"
 #include "unsorted/140032520.h"
 #include "unsorted/140037a50.h"
@@ -12,7 +11,6 @@
 #include "unsorted/1400c4de0.h"
 #include "unsorted/1402aa5c0.h"
 #include "unsorted/1406fdbf0.h"
-#include "unsorted/140862790.h"
 #include "unsorted/1415063e0.h"
 #include "unsorted/1428df390.h"
 #include "unsorted/144da8bc0.h"
@@ -135,14 +133,15 @@ struct s_140a9e810_16 *sub_140a9e810(void *a1, struct s_140a9e810_1 *a2, struct 
 
 void sub_140a9eb60(struct s_1428e2660_0 *a1, struct s_140006b10_0 *a2, uint32_t a3, void *a4, uint64_t a5)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     v1 = a5;
     if (((a4 == NULL) | (a2 == NULL)) == 0) {
         v2 = sub_1428e2660(a1, a3);
         if ((uint16_t)v2 != 0) {
+            v3 = (uint32_t)(uint16_t)v2 >> 2;
             sub_144da8e20(a2, (uint16_t)v2, sub_144e3d460(a2, (uint16_t)v2, a4, v1));
-            *(uint16_u *)((void *)a2 + ((uint64_t)((uint32_t)(uint16_t)v2 >> 2) << 1) + 0x70c0) = 0;
+            *(uint16_u *)((void *)a2 + (v3 << 1) + 0x70c0) = 0;
         }
     }
     return;

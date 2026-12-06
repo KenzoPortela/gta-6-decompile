@@ -6,11 +6,11 @@
 
 int8_t sub_142d01130(struct s_142d01130_0 *a1, uint16_t a2, uint32_t a3)
 {
-    uint32_t v1, v3, v8;
-    uint64_t v2, v4;
-    struct s_142d01130_0 *v5;
-    int64_t v6;
-    void *v7;
+    uint32_t v1, v4, v9;
+    uint64_t v2, v3, v5;
+    struct s_142d01130_0 *v6;
+    int64_t v7;
+    void *v8;
     uint32_t local_1c;
 
     sub_1403acf50(&local_1c, a3);
@@ -22,27 +22,28 @@ int8_t sub_142d01130(struct s_142d01130_0 *a1, uint16_t a2, uint32_t a3)
         return 0;
     }
     v2 = a2;
-    v3 = v1;
+    v3 = v2 * 88 + (uint64_t)a1;
+    v4 = v1;
     do {
-        v4 = v2;
-        v5 = a1;
-        v6 = v2;
+        v5 = v2;
+        v6 = a1;
+        v7 = v2;
         do {
-            v4 = v4 >> 1;
-            v7 = (void *)v5 + v4 * 88;
-            if (*(uint32_u *)v7 < v3) {
-                v4 = ~v4 + v6;
-                v5 = v7 + 88;
+            v5 = v5 >> 1;
+            v8 = (void *)v6 + v5 * 88;
+            if (*(uint32_u *)v8 < v4) {
+                v5 = ~v5 + v7;
+                v6 = v8 + 88;
             }
-            v6 = v4;
-        } while (v6 > 0);
-        if ((uint64_t)v5 == v2 * 88 + (uint64_t)a1 || v5->f0x0_32 != v3) break;
-        if ((v5->f0xc_8 & 1) != 0) {
+            v7 = v5;
+        } while (v7 > 0);
+        if ((uint64_t)v6 == v3 || v6->f0x0_32 != v4) break;
+        if ((v6->f0xc_8 & 1) != 0) {
             return 1;
         }
-        v8 = v5->f0x8_32;
-        local_1c = v8;
-        v3 = v8;
-    } while (v3 != 0);
+        v9 = v6->f0x8_32;
+        local_1c = v9;
+        v4 = v9;
+    } while (v4 != 0);
     return 0;
 }

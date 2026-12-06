@@ -3,7 +3,6 @@
 #include "unsorted/1413042a0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140004430.h"
-#include "unsorted/140006660.h"
 #include "unsorted/140031a00.h"
 #include "unsorted/1401399d0.h"
 #include "unsorted/14013a6f0.h"
@@ -27,13 +26,13 @@ void sub_1413042a0(void)
 
 void sub_1413042c0(uint32_t a1, float a2, uint32_t a3)
 {
-    uint64_t v1, v2, v3, v7, v10, v13, v23, v49, v55, v59, v69, v75, v76, v78, v79, v81, v82, v86;
+    uint64_t v1, v2, v3, v7, v10, v13, v23, v27, v49, v55, v59, v69, v75, v76, v78, v79, v81, v82, v86;
     float v4, v16, v17, v18, v20, v22, v30, v47, v51, v64;
     uint128_t v5, v6, v8, v9, v11, v12, v25, v26, v29, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40,
         v41, v42, v43, v44, v45, v46, v62, v65;
     struct s_1413042c0_34 *v14;
     void *v15, *v21, *v24, *v28, *v52, *v68, *v70;
-    uint16_t v19, v27, v48, v56, v57, v61, v77, v83, v84, v87;
+    uint16_t v19, v48, v56, v57, v61, v77, v83, v84, v87;
     struct s_1413042c0_36 *v50, *v71, *v85;
     bool v53, v63;
     uint32_t v54, v80;
@@ -113,7 +112,7 @@ void sub_1413042c0(uint32_t a1, float a2, uint32_t a3)
                 v27 = *(uint16_u *)v2;
                 v28 = *(ptr_u *)v13;
                 *(uint16_u *)v2 = v27 + 1;
-                *(uint32_u *)(v28 + ((uint64_t)v27 << 2)) = v23;
+                *(uint32_u *)(v28 + (v27 << 2)) = v23;
                 v29 = *(uint128_t *)&local_f48[1440];
                 v30 = *(float_u *)&local_f48[1452];
                 v31 = v_shuffle32x4(v_fmul32x4(v25, v29), 0, 0, 1, 2, 7);

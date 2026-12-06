@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1419b16d0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14003bd80.h"
 #include "unsorted/14020c490.h"
 #include "unsorted/14025cea0.h"
@@ -99,9 +99,10 @@ int32_t sub_1419b1750(struct s_1419b1750_0 *a1, uint8_t a2, uint64_t a3, uint64_
         v7 = a1->f0xa0_64;
         local_c1 = a2;
         if ((uint8_t)sub_144d9db40(v7) == 0) {
+            v3 = (rbp & 0xffffffffffffff00) | 1;
             sub_1402d9100((void *)a1 + 160, v1->f0x0_32, 1, (a4 & 0xffffffffffffff00) | 1, 0xffff);
             if ((uint8_t)sub_144d9db40(a1->f0xa0_64) == 0) {
-                return (rbp & 0xffffffffffffff00) | 1;
+                return v3;
             }
         }
         v8 = v6 + 156;

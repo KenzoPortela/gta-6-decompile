@@ -8,11 +8,11 @@
 
 int32_t sub_144c05760(void *a1, uint64_t a2)
 {
-    struct s_1414e4fc0_0 *v1;
+    struct s_140643db0_16 *v1;
     uint64_t v2;
     uint8_t local_58[64];
 
-    v1 = (struct s_1414e4fc0_0 *)sub_140643db0(*(uint64_u *)&g_14ab5cdf8, (a2 & 0xffffffffffffff00) | 1);
+    v1 = (struct s_140643db0_16 *)sub_140643db0(*(uint64_u *)&g_14ab5cdf8, (a2 & 0xffffffffffffff00) | 1);
     if (v1 == NULL) {
         v2 = 0;
     } else {

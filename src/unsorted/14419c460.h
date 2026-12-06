@@ -20,7 +20,7 @@ struct class_1465b0840 { union { struct class_1465b0840_vtbl *vt; uint64_t f0x0_
 int64_t vf13(); struct class_1465b0840 * ctor(struct class_146648bb0 *a2); struct class_1465b0840 * deleting_dtor(uint32_t a2); void dtor(); void vf14(); void vf15();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465b0840) == 1040, "");
+_Static_assert(sizeof(struct class_1465b0840) == 1640, "");
 #define FD_FIELDS_class_146648bb0 FD_FIELDS_class_146640800 \
     uint8_t _pad_0x35[3];
 struct class_146648bb0 { union { struct class_146648bb0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146648bb0 

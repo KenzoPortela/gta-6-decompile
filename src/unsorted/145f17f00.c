@@ -15,9 +15,8 @@ uint64_t sub_145f17f00(struct s_145f17f00_0 *a1, void *a2, struct s_145f17f00_2 
     v2 = a1->f0x4_32;
     for (;;) {
         if ((uint32_t)v2 == v1) break;
-        v3 = a1->f0x4_32;
+        v3 = atomic_cas32((uint64_t)&a1->f0x4_32, (uint32_t)v2, (uint32_t)(v2 + 1));
         v4 = (uint32_t)v2 == v3;
-        a1->f0x4_32 = v4 ? (uint32_t)(v2 + 1) : v3;
         v5 = v4 ? v2 : (uint64_t)v3;
         if ((uint32_t)v2 == v3) {
             v6 = (void *)a1->f0x8_64;

@@ -10,7 +10,7 @@ void *sub_1407e9040(uint32_t a1)
     uint32_t v2, v3, v4;
     void *v5;
 
-    if (__builtin_expect(!!(a1 == 0x1ffff), 1)) {
+    if (a1 == 0x1ffff) {
         return NULL;
     }
     v1 = *(ptr_u *)&g_1499a9fe0;

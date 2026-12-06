@@ -171,7 +171,7 @@ void sub_1418a4070(struct class_146660ef0 *a1, struct s_1418a40d0_1 *a2);
 void sub_1418a4080(void *a1, uint16_t a2, uint64_t a3);
 void sub_1418a4180(void *a1, struct s_1418a4180_1 *a2);
 struct s_1418a46f0_0 *sub_1418a46f0(struct s_1418a46f0_0 *a1);
-int32_t sub_1418a4780(struct s_1418a4780_0 *a1);
+void sub_1418a4780(struct s_1418a4780_0 *a1);
 
 #ifdef __cplusplus
 }

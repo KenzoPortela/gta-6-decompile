@@ -5,14 +5,14 @@
 #include "unsorted/140899410.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1443522a0(void)
+void *sub_1443522a0(void)
 {
-    uint64_t v1;
+    void *v1;
 
-    v1 = sub_144d9c160(112);
-    if (v1 != 0) {
+    v1 = (void *)sub_144d9c160(112, 16);
+    if (v1 != NULL) {
         *(v256_u *)v1 = v256(0, 0, 0, 0);
-        ((struct class_1465e5ab0 *)((struct class_1465e5ab0 *)(v1 + 32)))->ctor();
+        ((struct class_1465e5ab0 *)((struct class_1465e5ab0 *)((uint64_t)v1 + 32)))->ctor();
     }
-    return;
+    return v1;
 }

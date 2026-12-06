@@ -54,7 +54,7 @@ struct s_140605270_1;
 struct s_14019c3e0_33;
 struct s_1406052b0_33;
 
-int32_t sub_1419363b0(struct class_14669fb60 *a1, struct s_1419363b0_1 *a2, struct s_1419363b0_2 *a3, int32_t a4, uint32_t a5);
+void sub_1419363b0(struct class_14669fb60 *a1, struct s_1419363b0_1 *a2, struct s_1419363b0_2 *a3, int32_t a4, uint32_t a5);
 
 #ifdef __cplusplus
 }

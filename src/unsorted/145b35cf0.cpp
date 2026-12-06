@@ -24,14 +24,14 @@ struct class_1465ba750 *class_1466476d0::vf1()
 struct class_1465ba750 *class_1465ba750::ctor(struct class_1466476d0 *a2)
 {
     ((struct class_1465bf290 *)((struct class_1465bf290 *)this))->ctor(a2);
-    this->vt = ((struct class_1465ba750_vtbl *)((void *)&g_1465ba750));
+    this->vt = (void *)&g_1465ba750;
     ((struct class_1466413e0 *)((struct class_1466413e0 *)((uint64_t)this + 96)))->ctor();
     ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)this + 144)))->ctor();
     ((struct class_146641410 *)((struct class_146641410 *)((uint64_t)this + 176)))->ctor();
-    sub_1417c82d0(((struct s_1408e4d10_0 *)(((char *)((void *)this)) + 208)));
-    sub_1417c82d0(((struct s_1408e4d10_0 *)(((char *)((void *)this)) + 236)));
-    sub_1417c82d0(((struct s_1408e4d10_0 *)(((char *)((void *)this)) + 264)));
+    sub_1417c82d0((void *)this + 208);
+    sub_1417c82d0((void *)this + 236);
+    sub_1417c82d0((void *)this + 264);
     this->f0x138_8 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 296) = 0;
+    *(uint128_u *)((void *)this + 296) = 0;
     return this;
 }

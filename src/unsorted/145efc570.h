@@ -53,7 +53,7 @@ struct s_140b842b0_33;
 struct s_145efc5b0_0;
 
 void sub_145efc570(struct s_141918970_0 *a1);
-uint64_t sub_145efc5b0(struct s_145efc5b0_0 *a1);
+void sub_145efc5b0(struct s_145efc5b0_0 *a1);
 
 #ifdef __cplusplus
 }

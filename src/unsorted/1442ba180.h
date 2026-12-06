@@ -76,9 +76,9 @@ struct s_140001440_32;
 struct s_14031ff90_0;
 struct s_14005b720_33;
 
-uint64_t sub_1442ba180(struct s_1442ba180_0 *a1, struct s_1442ba180_1 *a2, struct s_1442ba180_2 *a3);
+void sub_1442ba180(struct s_1442ba180_0 *a1, struct s_1442ba180_1 *a2, struct s_1442ba180_2 *a3);
 void sub_1442ba3c0(struct s_1442ba3c0_0 *a1, struct s_1442ba3c0_1 *a2, struct s_1442ba3c0_2 *a3);
-uint64_t sub_1442ba610(struct s_1442ba610_0 *a1, struct s_143674e10_1 *a2, void *a3, void *a4);
+void sub_1442ba610(struct s_1442ba610_0 *a1, struct s_143674e10_1 *a2, void *a3, void *a4);
 
 #ifdef __cplusplus
 }

@@ -3,7 +3,7 @@
 #include "unsorted/140d117e0.h"
 #include "unsorted/144f97130.h"
 
-void class_1463ff4f0::vf6()
+struct class_1463ff4f0 *class_1463ff4f0::vf6()
 {
     struct class_1463ff4f0 *v1;
 
@@ -11,12 +11,12 @@ void class_1463ff4f0::vf6()
     if (v1 != NULL) {
         ((struct class_1463ff4f0 *)(v1))->ctor(this);
     }
-    return;
+    return v1;
 }
 
 struct class_1463ff4f0 *class_1463ff4f0::ctor(struct class_1463ff4f0 *a2)
 {
-    this->vt = ((struct class_1463ff4f0_vtbl *)((void *)&g_1463ff4f0));
+    this->vt = (void *)&g_1463ff4f0;
     this->f0x10_32 = 0;
     this->f0x8_8 = a2->f0x8_8;
     this->f0xc_32 = a2->f0xc_32;

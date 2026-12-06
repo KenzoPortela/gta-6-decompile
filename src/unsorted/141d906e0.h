@@ -19,7 +19,7 @@ _Static_assert(sizeof(struct s_141d906e0_34) == 49, "");
 
 extern uint32_t g_14ab49f2c;
 
-float sub_141d906e0(uint64_t a1, uint8_t a2);
+void sub_141d906e0(uint64_t a1, uint8_t a2);
 void sub_141d908d0(void);
 
 #ifdef __cplusplus

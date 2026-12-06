@@ -34,7 +34,7 @@ int8_t class_14661bc70::vf4(struct s_14004dc20_0 *a2)
             v6 = v5->f0xfb0_32;
             v7 = (uint64_t)v6 & 0x1ffff;
             if (v7 != 0x1ffff) {
-                v8 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3))));
+                v8 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));
                 if (v8 == NULL) {
                     v2 = (uint64_t)g_14abbe7c0;
                     v3 = __clobbered_r9;

@@ -40,7 +40,7 @@ extern const uint8_t g_1465a7d20[];
 extern const uint8_t g_1465a7d30[];
 extern const uint8_t g_1465a7d40[];
 
-float sub_1440fb950(struct s_1440fb950_0 *a1, struct s_1440fb950_1 *a2, uint8_t a3);
+void sub_1440fb950(struct s_1440fb950_0 *a1, struct s_1440fb950_1 *a2, uint8_t a3);
 
 #ifdef __cplusplus
 }

@@ -12,41 +12,45 @@
 #include "unsorted/144dd79f0.h"
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144e92640.h"
-#include "unsorted/14529f340.h"
 
-void class_14647e8d0::vf1(struct s_14004dc20_0 *a2)
+uint64_t class_14647e8d0::vf1(struct s_14004dc20_0 *a2)
 {
     struct s_14363eb60_32 *v1;
     uint32_t v2;
-    struct s_14529f360_0 *v3;
-    uint64_t v4;
+    uint64_t v3, v4, v5;
     uint8_t local_408[144];
     uint8_t local_378[864];
 
     v1 = (struct s_14363eb60_32 *)sub_144e6ea00(a2, 0);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = v1->f0x9c_32;
-    v3 = (struct s_14529f360_0 *)sub_144dd79f0(v2);
-    if (v3 == NULL) {
-        return;
+    v1 = (struct s_14363eb60_32 *)sub_144dd79f0(v2);
+    if (v1 == NULL) {
+        return (uint64_t)v1;
     }
-    if (this->f0x10_8 == 1) {
-        if ((uint8_t)sub_144da28f0(v2) == 0) {
-            return;
+    if (this->f0x10_8 != 1) {
+        v3 = (uint64_t)v1;
+    } else {
+        v3 = sub_144da28f0(v2);
+        if ((uint8_t)v3 == 0) {
+            return v3;
         }
     }
-    if (this->f0x11_8 == 1) {
+    if (this->f0x11_8 != 1) {
+        v1 = (struct s_14363eb60_32 *)v3;
+    } else {
         v4 = sub_144da10f0(v2);
         if (v4 != 0) {
-            if ((uint32_t)sub_144e92640(((struct s_1404e0980_0 *)(v4 + 288)), 14) != -1) {
-                return;
+            v5 = sub_144e92640(v4 + 288, 14);
+            if ((uint32_t)v5 != -1) {
+                return v5;
             }
         }
         ((struct class_14641c458 *)((struct class_14641c458 *)local_378))->ctor_4(25, 0xffffffff, 0);
-        sub_140f20540(v3, ((struct class_1461bf888 *)(local_408)), ((struct class_14641c458 *)(local_378)));
-        class_14641c458__dtor((struct class_14641c458 *)local_378);
+        sub_140f20540(v1, local_408, local_378);
+        v1 = (struct s_14363eb60_32 *)((struct class_14641c458 *)((struct class_14641c458 *)local_378))->dtor();
     }
-    return;
+    return (uint64_t)v1;
 }

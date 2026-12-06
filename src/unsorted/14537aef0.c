@@ -61,8 +61,8 @@ void sub_14537af50(struct s_14537af50_0 *a1)
             }
         }
         v3 = v3 + 1;
-        if (v3 >= v4) break;
         v2 = v2 + 16;
+        if (v3 >= v4) break;
     }
     return;
 }
@@ -76,7 +76,7 @@ void sub_14537afc0(struct s_14537afc0_0 *a1)
     int32_t v7;
     uint128_t v8, v15, v16, v17;
     struct s_14537afc0_33 *v9;
-    int64_t v10;
+    int64_t v10, v20;
     struct s_14537afc0_34 *v12;
     uint64_t local_c0;
     uint128_t local_b8;
@@ -143,10 +143,11 @@ void sub_14537afc0(struct s_14537afc0_0 *a1)
             }
         }
     L_b13:
-        if (v10 < 1) break;
-        v9 = (void *)v9 - 16;
-        v10 = v10 - 1;
+        v20 = v10 - 1;
         v11 = v11 - 1;
+        v9 = (void *)v9 - 16;
+        if (v10 < 1) break;
+        v10 = v20;
     }
     return;
 }

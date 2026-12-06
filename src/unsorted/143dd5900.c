@@ -52,7 +52,7 @@ int8_t sub_143dd5900(void *a1, struct s_140468000_0 *a2)
         v3 = 1;
         v4 = 233;
     }
-    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(v2, v3, __noarg, v4, local_38, local_30, v1);
+    sub_1402675a0(v2, v3, __noarg, v4, local_38, local_30, v1);
     return 0;
 }
 
@@ -71,12 +71,10 @@ int32_t sub_143dd5a30(void *a1)
     }
     v3 = *(ptr_u *)&local_30[8];
     if (v3 != NULL) {
-        v4 = v3->f0x8_32;
-        v3->f0x8_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x8_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 1)(v3);
-            v5 = v3->f0xc_32;
-            v3->f0xc_32 = v5 - 1;
+            v5 = atomic_add32((uint64_t)&v3->f0xc_32, 0xffffffff);
             if (v5 == 1) {
                 VCALL(v3, 2)(v3);
             }

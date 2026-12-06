@@ -5,7 +5,7 @@
 
 int8_t sub_140d8aa30(struct s_140d8aa30_0 *a1, uint8_t a2)
 {
-    uint32_t v1, v3, v9;
+    int32_t v1, v3, v9;
     uint64_t v2, v4, v10, v11;
     struct s_140d8aa30_32 *v5;
     uint32_t v6;

@@ -22,11 +22,11 @@ int8_t class_146600f50::vf4(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return 0;
     }
-    v2 = ((uint64_t)(sub_144fc0880(v1)));
+    v2 = sub_144fc0880(v1);
     if (v2 == 0) {
         return 0;
     }
-    local_38 = *(uint128_t *)(((char *)((void *)v1)) + 112);
+    local_38 = *(uint128_t *)((void *)v1 + 112);
     sub_144dc3790(&local_38, &local_58);
     v3 = local_58;
     local_48 = *(uint128_t *)(v2 + 112);

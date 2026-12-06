@@ -54,7 +54,7 @@ void *sub_14139c7b0(uint32_t a1)
         v13 = NULL;
     } else {
         v14 = v12 + (uint32_t)v7 * v8->f0x8_32;
-        v13 = (uint8_t)VCALL(v14, 1)(v14, 0xb1389614, v12, v11)   != 0 ? v14 : NULL;
+        v13 = ((uint8_t (*)(FD_ANYARGS))VCALL(v14, 1))(v14, 0xb1389614, v12, v11)   != 0 ? v14 : NULL;
     }
     return v13;
 }

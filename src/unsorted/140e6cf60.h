@@ -68,7 +68,7 @@ extern uint64_t g_149e482b0;
 
 void class_1466e2430__vf8(uint64_t a1, struct s_140e6cf80_0 *a2);
 void sub_140e6cf80(struct s_140e6cf80_0 *a1);
-void sub_140e6cfc0(struct s_140e6cfc0_0 *a1);
+int8_t sub_140e6cfc0(struct s_140e6cfc0_0 *a1);
 float sub_140e6d010(uint32_t a1, struct s_144f7c6c0_0 *a2);
 void class_146679e20__vf8(uint64_t a1, struct s_140e6d0a0_1 *a2);
 

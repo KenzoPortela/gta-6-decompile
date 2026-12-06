@@ -57,12 +57,12 @@ struct class_1465b2120;
 struct s_1450696f0_33;
 struct s_145069c80_32;
 
-uint64_t sub_145069930(struct s_145069930_0 *a1, uint32_t a2, uint32_t a3);
+void sub_145069930(struct s_145069930_0 *a1, uint32_t a2, uint32_t a3);
 uint64_t class_1465b2120__vf16(struct class_1465b2120 *self);
 uint64_t class_1465b2120__vf15(struct class_1465b2120 *self);
 uint64_t sub_145069c70(uint32_t a1, void *a2, uint32_t a3);
 int32_t sub_145069c80(uint32_t a1, void *a2);
-int8_t sub_145069ce0(struct s_145069ce0_0 *a1);
+void sub_145069ce0(struct s_145069ce0_0 *a1);
 int32_t class_1465b0700__vf16(struct class_1465b0700 *self);
 
 #ifdef __cplusplus

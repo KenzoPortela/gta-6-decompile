@@ -21,7 +21,7 @@ void class_1464836f0::vf2(struct s_1400095e0_35 *a2)
         if (v5 == NULL) goto continue_b5;
         v6 = *(ptr_u *)v2;
         if (v6 == NULL) break;
-        if ((uint8_t)VCALL(v6, 4)(v6, a2->f0x20_64)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v6, 4))(v6, a2->f0x20_64)   != 0) {
             v5 = *(ptr_u *)v4;
             break;
         }

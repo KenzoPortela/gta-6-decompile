@@ -30,7 +30,7 @@
 #include "unsorted/1452247f0.h"
 #include "unsorted/1452340d0.h"
 
-void sub_140874810(struct s_140874810_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+void sub_140874810(struct s_140874810_0 *a1, void *a2, uint64_t a3, uint64_t a4)
 {
     if (sub_144db7a10(*(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156)) != 0) {
         sub_140874930(a1);
@@ -54,7 +54,7 @@ void sub_140874850(struct s_140874850_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
         return;
     }
     if (v1->f0xd00_32 == 0) {
-        sub_140874a00(a1->f0x8_64, v1, __noarg, a4);
+        sub_140874a00(a1->f0x8_64, v1, a3, a4);
         return;
     }
     v2 = (void *)v1 + 136;
@@ -64,23 +64,26 @@ void sub_140874850(struct s_140874850_0 *a1, uint64_t a2, uint64_t a3, uint64_t 
         if (v4 == NULL) goto continue_b7;
         v5 = (struct s_145224ba0_1 *)sub_145234970(v4, 0, 0);
         if (v5 == NULL || (uint64_t)v5 != *(uint64_u *)&g_14ab56e38) {
+            a3 = __clobbered_r8;
             a4 = __clobbered_r9;
             goto continue_b7;
         }
         if (v1->f0xa98_8 == 1) {
             if ((uint8_t)sub_1438488b0(a1->f0x8_64 & 0xfffffffffffffff0, v1) == 0) {
+                a3 = __clobbered_r8;
                 a4 = __clobbered_r9;
                 goto continue_b7;
             }
         }
         sub_145224aa0(local_68, v5);
         sub_140417e80(*(uint64_u *)&g_14a9b3e18, 0x17493a6f, local_68);
+        a3 = __clobbered_r8;
         a4 = __clobbered_r9;
     continue_b7:
         v3 = v3 + 1;
         v2 = v2 + 144;
     } while (v3 < v1->f0xd00_32);
-    sub_140874a00(a1->f0x8_64, v1, __noarg, a4);
+    sub_140874a00(a1->f0x8_64, v1, a3, a4);
     return;
 }
 
@@ -229,8 +232,8 @@ void sub_140874a00(uint64_t a1, struct s_140874a00_1 *a2, uint64_t a3, uint64_t 
             local_c8 = u128(0x3f80000041f00000, 0x3f8000003f800000);
             local_d8 = u128(0x4248000040000000, 0x4248000042480000);
             local_f8 = *(uint128_t *)((void *)v7 + 112);
-            sub_144dc3790(&local_f8, local_e8);
-            sub_1408bb230(&local_100, v16);
+            ((uint128_t (*)(FD_ANYARGS))sub_144dc3790)(&local_f8, local_e8, 9);
+            ((struct s_1408bb230_0 * (*)(FD_ANYARGS))sub_1408bb230)(&local_100, v16, 9);
             sub_14388a120(v7->f0x9c_32, v7->f0x38_64, local_100, local_e8, &local_d8, &local_c8);
         }
         sub_143885100(*(uint32_u *)v2, (uint32_t)v4);

@@ -37,7 +37,7 @@ float sub_1454d9d60(void *a1)
         v1 = v1 + 1;
         v2 = v2 + 32;
     } while (v1 != 128);
-    v8 = (struct s_1454d9d60_32 *)sub_140f6ea80(0);
+    v8 = (struct s_1454d9d60_32 *)sub_140f6ea80(0, 160);
     if (v8 != NULL && *(uint8_t *)(v8->f0x10_64 + 68) != 7) {
         v9 = v_fsub32x4(*(uint128_t *)v8, *(uint128_u *)a1);
         v10 = v_shuffle32x4(v_fmul32x4(v9, v9), 0, 0, 1, 2, 7);

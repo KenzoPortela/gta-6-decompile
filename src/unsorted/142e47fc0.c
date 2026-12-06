@@ -34,32 +34,31 @@ void sub_142e47fc0(struct s_142e47fc0_0 *a1, uint64_t a2, void *a3, void *a4, ui
     return;
 }
 
-int8_t sub_142e48060(void *a1, uint32_t a2, void *a3, void *a4)
+void sub_142e48060(void *a1, uint32_t a2, void *a3, void *a4)
 {
-    void *v1, *v4;
-    float v2, v9, v10;
-    uint128_t v3, v5, v6, v7, v8, v11;
+    void *v1;
+    float v2, v8, v9;
+    uint128_t v3, v4, v5, v6, v7, v10;
 
     v1 = a1 + ((uint64_t)a2 << 5);
     v2 = as_f32((uint32_t)*(uint128_t *)a3);
     if (!(0.0f > v2)) {
         v3 = *(uint128_t *)v1;
-        v4 = v1 + 16;
-        v5 = *(uint128_t *)v4;
-        v6 = v_fsub32x4(v3, v5);
-        v7 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
-        v8 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
-        v9 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7)));
-        if (!(v2 * v2 > v9)) {
-            v10 = as_f32(rsqrtss(as_u32(v9)));
-            v11 = (uint128_t)as_u32(v2 / as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v9) & as_u32(f32_fma(f32_fma(v10 * v10 * v9, -0.5f, 0.5f), v10, v10) * v9)));
-            *(uint128_t *)a4 = v_fmuladd32x4(v_shuffle32x4(v11, v11, 0, 0, 0, 0), v_fsub32x4(v5, v3), v3);
-            return 1;
+        v1 = v1 + 16;
+        v4 = *(uint128_t *)v1;
+        v5 = v_fsub32x4(v3, v4);
+        v6 = v_shuffle32x4(v_fmul32x4(v5, v5), 0, 0, 1, 2, 7);
+        v7 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
+        v8 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7)));
+        if (!(v2 * v2 > v8)) {
+            v9 = as_f32(rsqrtss(as_u32(v8)));
+            v10 = (uint128_t)as_u32(v2 / as_f32((uint32_t)-(int32_t)(1.1754944e-38f <= v8) & as_u32(f32_fma(f32_fma(v9 * v9 * v8, -0.5f, 0.5f), v9, v9) * v8)));
+            *(uint128_t *)a4 = v_fmuladd32x4(v_shuffle32x4(v10, v10, 0, 0, 0, 0), v_fsub32x4(v4, v3), v3);
+            return;
         }
-        v1 = v4;
     }
     *(uint128_t *)a4 = *(uint128_t *)v1;
-    return 0;
+    return;
 }
 
 void sub_142e48120(void *a1, void *a2, uint32_t a3, void *a4, uint64_t a5)

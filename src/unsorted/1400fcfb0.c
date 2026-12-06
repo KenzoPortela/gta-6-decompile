@@ -14,7 +14,7 @@ int32_t sub_1400fcfb0(struct s_1400fcfb0_0 *a1, struct s_1400fcfb0_1 *a2, uint8_
         v48, v58, v61, v62, v63, v68, v69;
     uint8_t v7, v19, v45;
     uint64_t v9, v11, v21, v24, v27, v29, v31, v33, v37, v39, v43, v47, v50, v51, v52, v65, v67;
-    bool v13, v70;
+    bool v13, v70, v71;
     uint16_t v18, v26, v34, v35, v40, v42, v49;
     int32_t v20, v54, v55, v59;
     struct s_1400fcfb0_32 *v60;
@@ -296,7 +296,8 @@ L_b61:
     }
     v69 = *(uint32_u *)&local_78[44];
     v70 = (uint8_t)v69 >= *(uint8_t *)&local_a8[46];
-    if (v69 == 0 || (v70 | (v68 < (uint32_t)v65)) == 0) {
+    v71 = v68 < (uint32_t)v65;
+    if (v69 == 0 || (v70 | v71) == 0) {
         a1->f0x90_32 = a1->f0x90_32 + 1;
     }
     a1->f0x70_32 = a1->f0x70_32 + 1;

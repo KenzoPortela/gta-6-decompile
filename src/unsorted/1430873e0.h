@@ -37,7 +37,7 @@ extern const uint8_t g_1463c04b0[];
 
 int32_t sub_1430873e0(struct class_1463c0050 *a1, struct s_1430873e0_1 *a2, struct s_140315fb0_0 *a3, uint8_t a4, uint8_t a5);
 void sub_143088800(struct s_143088800_0 *a1, struct s_143088800_1 *a2, uint8_t a3);
-uint64_t sub_143088b00(struct s_143088b00_0 *a1, void *a2, uint8_t a3);
+void sub_143088b00(struct s_143088b00_0 *a1, void *a2, uint8_t a3);
 
 #ifdef __cplusplus
 }

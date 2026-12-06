@@ -21,30 +21,30 @@ int8_t class_14667bba0::vf23(struct s_1402bc310_32 *a2)
     uint128_t local_38;
 
     sub_1428ca690(a2);
-    local_6c = (uint32_t)VCALL(a2, 8)(a2, 1);
+    local_6c = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 8))(a2, 1);
     sub_1447caa40(&local_6c, 0.0f);
-    if ((uint8_t)sub_1428ca730(a2, ((void *)("radiusA:")), 1) == 0) {
-        if ((uint8_t)sub_1428ca730(a2, ((void *)("radius0:")), 1) == 0) {
+    if ((uint8_t)sub_1428ca730(a2, "radiusA:", 1) == 0) {
+        if ((uint8_t)sub_1428ca730(a2, "radius0:", 1) == 0) {
             sub_1428ca690(a2);
         }
     }
-    v1 = (uint32_t)VCALL(a2, 8)(a2, 1);
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 8))(a2, 1);
     local_70 = v1;
     local_74 = v1;
-    if ((uint8_t)sub_1428ca730(a2, ((void *)("radiusB:")), 1) == 0) {
-        if ((uint8_t)sub_1428ca730(a2, ((void *)("radius2:")), 1) == 0) goto L_1447d3778;
+    if ((uint8_t)sub_1428ca730(a2, "radiusB:", 1) == 0) {
+        if ((uint8_t)sub_1428ca730(a2, "radius2:", 1) == 0) goto L_1447d3778;
     }
-    local_74 = (uint32_t)VCALL(a2, 8)(a2, 1);
+    local_74 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 8))(a2, 1);
 L_1447d3778:
     sub_1447caa40(&local_70, 0.0f);
     sub_1447caa40(&local_74, 0.0f);
     sub_144ee4910(this, local_70, local_74, local_6c);
-    if ((uint8_t)sub_1428ca730(a2, ((void *)("centroid:")), 1) != 0) {
+    if ((uint8_t)sub_1428ca730(a2, "centroid:", 1) != 0) {
         VCALL(a2, 10)(a2, &local_38, 1);
         local_48 = local_38;
         this->vt->vf4(this, &local_48);
     }
-    if ((uint8_t)sub_1428ca730(a2, ((void *)("cg:")), 1) == 0) {
+    if ((uint8_t)sub_1428ca730(a2, "cg:", 1) == 0) {
         v2 = (uint64_t)this + 64;
     } else {
         VCALL(a2, 10)(a2, local_58, 1);
@@ -52,8 +52,8 @@ L_1447d3778:
     }
     local_68 = *(uint128_t *)v2;
     sub_144ee47b0(this, &local_68);
-    if ((uint8_t)sub_1428ca730(a2, ((void *)("materials:")), 1) != 0) {
-        if ((uint32_t)VCALL(a2, 5)(a2, 1)   == 1) {
+    if ((uint8_t)sub_1428ca730(a2, "materials:", 1) != 0) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(a2, 5))(a2, 1)   == 1) {
             v3 = sub_1447c2870(a2);
             this->f0x5c_32 = (uint32_t)(v3 >> 32);
             this->f0x4c_32 = v3;

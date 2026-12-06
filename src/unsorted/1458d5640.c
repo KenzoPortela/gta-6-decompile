@@ -16,7 +16,7 @@ void sub_1458d5650(struct s_1458d5650_0 *a1, struct s_1458d5650_1 *a2)
 {
     uint64_t v1;
     struct s_1458d5650_32 *v2, *v3;
-    uint32_t v4;
+    uint32_t v4, v5;
 
     sub_145828380(a1);
     if ((void *)a1 != a2) {
@@ -27,8 +27,7 @@ void sub_1458d5650(struct s_1458d5650_0 *a1, struct s_1458d5650_1 *a2)
         v2 = (struct s_1458d5650_32 *)a2->f0x18_64;
         v3 = (struct s_1458d5650_32 *)a1->f0x18_64;
         if (v3 != NULL) {
-            v4 = v3->f0xc_32;
-            v3->f0xc_32 = v4 - 1;
+            v4 = atomic_add32((uint64_t)&v3->f0xc_32, 0xffffffff);
             if (v4 == 1) {
                 VCALL(v3, 2)(v3);
             }
@@ -36,7 +35,7 @@ void sub_1458d5650(struct s_1458d5650_0 *a1, struct s_1458d5650_1 *a2)
         a1->f0x10_64 = v1;
         a1->f0x18_64 = (uint64_t)v2;
         if (v2 != NULL) {
-            v2->f0xc_32 = v2->f0xc_32 + 1;
+            v5 = atomic_add32((uint64_t)&v2->f0xc_32, 1);
         }
     }
     a1->f0x34_32 = a2->f0x34_32;

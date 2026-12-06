@@ -4,23 +4,25 @@
 #include "unsorted/14001a900.h"
 #include "unsorted/140547bc0.h"
 
-void class_1466d1ac0::vf13(struct s_144ecc180_2 *a2, struct s_144ecc120_2 *a3)
+uint64_t class_1466d1ac0::vf13(struct s_144ecc180_2 *a2, struct s_144ecc120_2 *a3)
 {
     int32_t v1;
-    struct s_144ecc180_3 *v2;
-    uint64_t v3;
+    uint64_t v2, v4;
+    struct s_144ecc180_3 *v3;
 
     v1 = a3->f0x8_32;
-    if (v1 != 0) {
-        v2 = (struct s_144ecc180_3 *)a3->f0x0_64;
-        v3 = (int64_t)v1 * 176;
+    if (v1 == 0) {
+        v2 = v1;
+    } else {
+        v3 = (struct s_144ecc180_3 *)a3->f0x0_64;
+        v4 = (int64_t)v1 * 176;
         do {
-            sub_144ecc180(this->f0x8_8, this->f0x9_8, a2, v2);
-            v2 = ((struct s_144ecc180_3 *)(((char *)((void *)v2)) + 176));
-            v3 = v3 - 176;
-        } while (v3 != 0);
+            sub_144ecc180(this->f0x8_8, this->f0x9_8, a2, v3,   &v2);
+            v3 = (void *)v3 + 176;
+            v4 = v4 - 176;
+        } while (v4 != 0);
     }
-    return;
+    return v2;
 }
 
 float sub_144ecc180(uint64_t a1, uint8_t a2, struct s_144ecc180_2 *a3, struct s_144ecc180_3 *a4)
@@ -48,7 +50,7 @@ float sub_144ecc180(uint64_t a1, uint8_t a2, struct s_144ecc180_2 *a3, struct s_
     local_50 = as_u32(v5);
     if ((int8_t)a4->f0x8a_8 < 0) {
         local_4c = 0;
-        ((void (*)(FD_ANYARGS))sub_144ecc2d0)(a2, a4, &local_50, &local_4c,   &rax);
+        sub_144ecc2d0(a2, a4, &local_50, &local_4c,   &rax);
         v2 = as_f32(local_4c);
         a1 = __clobbered_rcx;
         v8 = local_50;

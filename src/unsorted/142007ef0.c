@@ -29,7 +29,7 @@ uint128_t sub_142007ef0(struct s_142007ef0_0 *a1, struct s_142007ef0_1 *a2, stru
         v2 = 0;
     } else {
         sub_1451280a0(a3 != NULL ? (uint64_t)a3 : (uint64_t)a2 + 5264, local_48, a1, 2, 0);
-        ((uint64_t (*)(FD_ANYARGS))sub_145128080)(a2, local_48, a2->f0x2a2c_32, 0,   &v2);
+        sub_145128080(a2, local_48, a2->f0x2a2c_32, 0,   &v2);
         v3 = *(uint32_u *)&local_48[12];
         if (v3 != 0) {
             if (v3 == 5) {

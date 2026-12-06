@@ -71,16 +71,16 @@ void sub_145b13510(void)
     return;
 }
 
-void class_14632f530__vf1(uint64_t a1, void *a2, void *a3, struct class_14632f520 *a4, uint32_t a5)
+uint64_t class_14632f530__vf1(uint64_t a1, void *a2, void *a3, struct class_14632f520 *a4, uint32_t a5)
 {
-    sub_141d4b6c0(a2, a3, a4, a5); return;
+    return sub_141d4b6c0(a2, a3, a4, a5);
 }
 
 void sub_145b13640(void *a1)
 {
     struct class_14632f520 *v1;
 
-    v1 = (struct class_14632f520 *)sub_144d9c160(8);
+    v1 = (struct class_14632f520 *)sub_144d9c160(8, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_14632f520;
     }
@@ -92,7 +92,7 @@ void sub_145b13670(void *a1)
 {
     struct class_14632f530 *v1;
 
-    v1 = (struct class_14632f530 *)sub_144d9c160(8);
+    v1 = (struct class_14632f530 *)sub_144d9c160(8, 8);
     if (v1 != NULL) {
         v1->vt = (void *)&g_14632f530;
     }

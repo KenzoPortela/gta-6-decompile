@@ -8,7 +8,7 @@ int32_t sub_1410876c0(float a1)
 {
     uint64_t v1, v2;
 
-    if (__builtin_expect(!!(!(a1 > 0.0f)), 0)) {
+    if (!(a1 > 0.0f)) {
         return 0;
     }
     v1 = *(uint64_u *)&g_146df5b88;

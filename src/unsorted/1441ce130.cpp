@@ -9,5 +9,5 @@
 void sub_1441ce130(struct class_1465b5210 *a1)
 {
     ((struct class_1466c7160 *)((struct class_1466c7160 *)a1))->dtor();
-    sub_143dd02a0(((struct s_143249170_34 *)(((char *)((void *)a1)) + 16))); return;
+    sub_143dd02a0((void *)a1 + 16); return;
 }

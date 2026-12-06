@@ -106,8 +106,8 @@ void sub_14079e400(struct s_14079e400_0 *a1)
                 }
             }
             v21 = (uint64_t)(v20 >> 4) * 400 + (v20 & 0xf) * 24;
-            if (v21 == (uint64_t)(a1->f0x500_32 & 0xfffffff) * 400) break;
             v18 = v21 + 16;
+            if (v21 == (uint64_t)(a1->f0x500_32 & 0xfffffff) * 400) break;
             v14 = v20;
         }
     }

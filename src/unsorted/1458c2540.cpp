@@ -16,7 +16,7 @@ void class_146310820::vf25()
     uint32_t v2;
     uint8_t local_28[17];
 
-    v1 = (struct s_1458c2540_32 *)sub_1458c25b0(((void *)(this->f0xe8_64)));
+    v1 = (struct s_1458c2540_32 *)sub_1458c25b0(this->f0xe8_64);
     v2 = this->f0x1c0_32;
     if (v2 != 0 && (int32_t)(*(uint32_u *)&g_14a943768 - v2) >= (int32_t)v1->f0x34_32) {
         this->f0x1c0_32 = 0;
@@ -24,7 +24,7 @@ void class_146310820::vf25()
         ((struct class_146315380 *)((struct class_146315380 *)local_28))->ctor(this);
         *(ptr_u *)local_28 = (void *)&g_146316de0;
         *(uint8_t *)&local_28[16] = 1;
-        sub_140591110(((struct s_14050c330_0 *)(this)), ((uint64_t)(local_28)));
+        sub_140591110(this, local_28);
     }
     return;
 }

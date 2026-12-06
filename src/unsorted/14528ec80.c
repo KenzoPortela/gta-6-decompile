@@ -64,7 +64,7 @@ void sub_14528ec80(struct s_14528ec80_0 *a1)
     }
     local_b8 = *(uint128_t *)(v2 + 112);
     sub_144dc3790(&local_b8, local_a8);
-    ((uint64_t (*)(FD_ANYARGS))sub_144e75ec0)(local_a8, 0,   &v11);
+    sub_144e75ec0(local_a8, 0,   &v11);
     if (v9) {
         *(uint128_t *)local_c8 = 0;
     } else {

@@ -45,13 +45,13 @@ struct s_140ed67e0_0;
 struct s_140005a50_0;
 
 int8_t sub_144b92d80(uint32_t a1, void *a2);
-uint128_t sub_144b92dc0(struct s_144b92dc0_0 *a1, void *a2, void *a3);
+void sub_144b92dc0(struct s_144b92dc0_0 *a1, void *a2, void *a3);
 void sub_144b92e60(struct s_144b92e60_0 *a1, struct s_144b92e60_1 *a2);
 void sub_144b93a50(struct s_144b93a50_0 *a1, struct s_144b93a50_1 *a2);
 void sub_144b93b60(struct s_144b93b60_0 *a1, struct s_144b93b60_1 *a2);
-float sub_144b94390(struct s_144b94390_0 *a1, uint8_t a2, void *a3);
+void sub_144b94390(struct s_144b94390_0 *a1, uint8_t a2, void *a3);
 uint64_t sub_144b94420(void *a1, void *a2, void *a3);
-uint128_t sub_144b94610(void *a1, struct s_144b94610_1 *a2, void *a3);
+void sub_144b94610(void *a1, struct s_144b94610_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

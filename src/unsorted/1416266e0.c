@@ -41,7 +41,7 @@ uint64_t class_146479c20__vf3(uint64_t a1, struct s_1416266e0_1 *a2)
     if (v4 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v4, 1)(v4, 0xc7d3cbaa)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0xc7d3cbaa)   == 0) {
         return 0;
     }
     v5 = sub_140ce4730(v2, v2->f0x54_32);

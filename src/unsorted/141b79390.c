@@ -48,10 +48,10 @@ void sub_141b79390(struct s_141b79390_0 *a1, uint32_t a2, uint32_t a3)
             }
             v6 = (void *)v6 + 3128;
             local_70 = (uint64_t)v6;
+            v5 = (void *)v5 + 3128;
             v12 = v7 - 3128;
             local_60 = v12;
             if (v7 == 3128) break;
-            v5 = (void *)v5 + 3128;
             v7 = v12;
         }
     }

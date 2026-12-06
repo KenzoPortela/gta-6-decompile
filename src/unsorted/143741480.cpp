@@ -24,11 +24,11 @@ int32_t class_1465eef60::vf4(struct s_14002fbc0_0 *a2)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = ((uint64_t)(sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), 0)));
+        v3 = sub_144e6ea00(a2, 0);
         if (v3 == 0) {
             v2 = 0;
         } else {
-            v4 = *(uint128_t *)(((char *)((void *)v1)) + 32);
+            v4 = *(uint128_t *)((void *)v1 + 32);
             if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(v4, 0)) & 7) != 0) {
                 local_58 = *(uint128_t *)(v3 + 112);
                 sub_144dc3790(&local_58, &local_48);

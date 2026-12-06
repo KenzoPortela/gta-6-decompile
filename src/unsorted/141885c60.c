@@ -4,7 +4,7 @@
 #include "unsorted/140003340.h"
 #include "unsorted/140c58fe0.h"
 
-void sub_141885c60(uint32_t a1, struct s_141885c60_1 *a2)
+int32_t sub_141885c60(uint32_t a1, struct s_141885c60_1 *a2)
 {
     uint32_t v1;
     uint32_t local_14;
@@ -15,5 +15,5 @@ void sub_141885c60(uint32_t a1, struct s_141885c60_1 *a2)
     if (a2->f0x10_32 != v1) {
         a2->f0x10_32 = v1;
     }
-    return;
+    return v1;
 }

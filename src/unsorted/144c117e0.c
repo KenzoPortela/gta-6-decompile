@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/144c117e0.h"
 
-int8_t sub_144c117e0(void *a1, uint64_t a2, void *a3)
+void sub_144c117e0(void *a1, uint64_t a2, void *a3)
 {
     uint8_t v1;
     uint64_t v2;
@@ -15,5 +15,5 @@ int8_t sub_144c117e0(void *a1, uint64_t a2, void *a3)
         v2 = v2 - 1;
     } while (v2 != 0);
     *(uint32_u *)a3 = v1;
-    return v1;
+    return;
 }

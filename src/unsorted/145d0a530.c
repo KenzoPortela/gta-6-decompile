@@ -10,7 +10,7 @@ void sub_145d0a530(void)
     struct s_145c3cdb0_0 *v1;
 
     if (*(uint64_u *)&g_1492dcfd0 == 0) {
-        v1 = (struct s_145c3cdb0_0 *)sub_144d9c160(1568);
+        v1 = (struct s_145c3cdb0_0 *)sub_144d9c160(1568, 16);
         if (v1 != NULL) {
             sub_145c3cdb0(v1);
         }

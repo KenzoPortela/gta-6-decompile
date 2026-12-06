@@ -25,7 +25,7 @@ void *sub_142135600(void *a1, struct s_142135600_1 *a2, uint8_t a3)
     }
     v4 = (void *)sub_144fca250(sub_145073c10());
     if (a3 == 0) {
-        if ((uint8_t)VCALL(a1, 1)(a1, 0x1f13c983)   != 0) goto L_b4;
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1, 0x1f13c983)   != 0) goto L_b4;
     }
     if (v4 == NULL) {
         return NULL;

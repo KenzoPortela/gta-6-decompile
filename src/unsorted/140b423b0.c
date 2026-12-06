@@ -7,10 +7,10 @@
 #include "unsorted/145265fd0.h"
 #include "unsorted/1455db8cc.h"
 
-int8_t sub_140b423b0(struct s_140b423b0_0 *a1, void *a2, struct s_140b423b0_2 *a3)
+void sub_140b423b0(struct s_140b423b0_0 *a1, void *a2, struct s_140b423b0_2 *a3)
 {
     uint16_t v1, v4;
-    uint8_t v2, v3, v5, v6;
+    uint8_t v2, v3, v5;
     uint8_t local_1c[9];
 
     sub_140b42470(local_1c, (void *)a3 + 7, a3->f0x8_8);
@@ -33,11 +33,10 @@ int8_t sub_140b423b0(struct s_140b423b0_0 *a1, void *a2, struct s_140b423b0_2 *a
         a1->f0x10_16 = v4;
         a1->f0x12_8 = *(uint8_t *)&local_1c[6];
     }
-    v5 = *(uint8_t *)&local_1c[7];
-    v6 = *(uint8_t *)&local_1c[8];
-    a1->f0x13_8 = v5;
-    a1->f0x14_8 = v6;
-    return v5;
+    v5 = *(uint8_t *)&local_1c[8];
+    a1->f0x13_8 = *(uint8_t *)&local_1c[7];
+    a1->f0x14_8 = v5;
+    return;
 }
 
 struct s_140b42470_0 *sub_140b42470(struct s_140b42470_0 *a1, void *a2, uint8_t a3)

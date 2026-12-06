@@ -19,7 +19,7 @@ struct class_1465a1bc0 *class_1465a1bc0::ctor_3(struct s_1400ebd90_0 *a2, uint32
     v1 = (void *)sub_144f59440(((void *)(a2->f0x230_64)), ((void *)(*(uint64_u *)(a2->f0x2f8_64 + 8))), a3);
     if (v1 != NULL) {
         v2 = VCALL(v1, 16)(v1);
-        this->f0x18_32 = (uint32_t)VCALL(v1, 2)(v1);
+        this->f0x18_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 2))(v1);
         this->f0x10_64 = v2;
     }
     return this;

@@ -5,10 +5,11 @@
 #include "unsorted/140051bc0.h"
 #include "unsorted/14008fe30.h"
 #include "unsorted/1401d94c0.h"
+#include "unsorted/14032b490.h"
 #include "unsorted/1425d7e50.h"
 #include "unsorted/144ff03c0.h"
 
-uint64_t sub_144ff02e0(struct class_1463dd760 *a1, uint32_t a2, uint64_t a3, uint32_t a4, uint8_t a5)
+struct s_144ff03c0_16 *sub_144ff02e0(struct class_1463dd760 *a1, uint32_t a2, uint64_t a3, uint32_t a4, uint8_t a5)
 {
     uint64_t v1;
 
@@ -17,7 +18,7 @@ uint64_t sub_144ff02e0(struct class_1463dd760 *a1, uint32_t a2, uint64_t a3, uin
     } else {
         v1 = sub_144ff0330(a1);
     }
-    return sub_144ff03c0(*(uint64_u *)&g_149c3b740, a2, a3, a1, v1, a4);
+    return (struct s_144ff03c0_16 *)sub_144ff03c0(*(uint64_u *)&g_149c3b740, a2, a3, a1, v1, a4);
 }
 
 uint64_t sub_144ff0330(struct class_1463dd760 *a1)
@@ -35,7 +36,7 @@ uint64_t sub_144ff0330(struct class_1463dd760 *a1)
         if (v1->f0x751_8 != 0 || v1->f0x753_8 != 1) {
             return 0;
         }
-        if ((uint8_t)v1->vt->vf12(v1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))v1->vt->vf12)(v1)   == 0) {
             return 0;
         }
         v2 = (void *)v1 + 1904;

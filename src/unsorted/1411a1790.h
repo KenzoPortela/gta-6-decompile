@@ -6,7 +6,7 @@ extern "C" {
 #include "unsorted/140a21470.h"
 #define s_1411a1790_1 s_140086830_43
 #define s_1411a1790_32 s_1401af390_1
-#define s_1411a1790_34 s_1400b3550_77
+#define s_1411a1790_34 s_1401d85a0_34
 
 #define FD_SLOTS_class_14650be00 FD_SLOTS_class_14650a740
 struct class_14650be00_vtbl { FD_SLOTS_class_14650be00 } __attribute__((packed));

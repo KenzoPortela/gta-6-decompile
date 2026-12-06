@@ -28,7 +28,7 @@ int8_t class_1464f65f0::vf4(struct s_14004dc20_0 *a2)
     if (v2 == 0) {
         return 0;
     }
-    v3 = sub_1411f9eb0(((struct s_1404e0980_0 *)(v2 + 64)), 1, 1, 0, 0);
+    v3 = sub_1411f9eb0(v2 + 64, 1, 1, 0, 0);
     v4 = this->f0x14_32;
     if (v4 == -1) {
         v5 = sub_1418d2c50(v1->f0x9c_32);
@@ -50,6 +50,6 @@ int8_t class_1464f65f0::vf4(struct s_14004dc20_0 *a2)
     if (v8 == v1) {
         return 1;
     }
-    v9 = sub_142dbc880(((struct s_1402ee3f0_37 *)(v7)), 0);
+    v9 = sub_142dbc880(v7, 0);
     return v9 == (uint64_t)v1;
 }

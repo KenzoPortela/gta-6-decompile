@@ -8,7 +8,7 @@ extern "C" {
 
 struct s_1400535c0_34;
 
-void sub_141011b00(struct s_141011b00_0 *a1, void *a2, uint64_t a3, void *a4);
+uint64_t sub_141011b00(struct s_141011b00_0 *a1, void *a2, uint64_t a3, void *a4);
 
 #ifdef __cplusplus
 }

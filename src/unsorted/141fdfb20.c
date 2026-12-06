@@ -36,7 +36,7 @@ void sub_141fdfb20(void)
     if (v1 != NULL) {
         v3 = (void *)sub_145234a80(v1, 0, 0);
         if (v3 != NULL) {
-            *(uint32_u *)&g_14a4a7694 = (uint32_t)VCALL(v3, 66)(v3);
+            *(uint32_u *)&g_14a4a7694 = ((uint32_t (*)(FD_ANYARGS))VCALL(v3, 66))(v3);
         }
     }
     *(ptr_u *)local_b8 = (void *)&g_14a4a2a00;

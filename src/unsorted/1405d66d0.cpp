@@ -1,9 +1,9 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1405d66d0.h"
-#include "unsorted/140013790.h"
 #include "unsorted/140018bd0.h"
 #include "unsorted/140018ce0.h"
+#include "unsorted/14002d460.h"
 #include "unsorted/1404b24e0.h"
 #include "unsorted/144de7f60.h"
 #include "unsorted/144de8000.h"
@@ -29,10 +29,10 @@ void sub_1405d6730(struct class_14633aab0 *a1)
 {
     struct class_14633ce90 *v1;
 
-    sub_144de7f60(((struct s_144de7f60_0 *)(a1)));
+    sub_144de7f60(a1);
     v1 = (struct class_14633ce90 *)a1->f0x8_64;
     if (v1 != NULL) {
-        sub_144ea36f0(v1);
+        sub_144ea36f0(((struct s_14074e080_0 *)(v1)));
         a1->f0x8_64 = 0;
     }
     return;

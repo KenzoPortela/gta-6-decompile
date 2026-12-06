@@ -156,10 +156,10 @@ struct s_142a1a830_2;
 struct s_140007210_32;
 struct s_142a1ba60_0;
 
-void sub_142a1a640(struct s_142a1a640_0 *a1, uint8_t a2);
+uint64_t sub_142a1a640(struct s_142a1a640_0 *a1, uint8_t a2);
 void sub_142a1a7b0(struct s_142a1a7b0_0 *a1, struct s_142a1a7b0_1 *a2);
-void sub_142a1a810(struct s_142a1a810_0 *a1);
-void sub_142a1a830(struct s_142a1a830_0 *a1, uint32_t a2, struct s_142a1a830_2 *a3, struct s_142a1a830_3 *a4);
+uint64_t sub_142a1a810(struct s_142a1a810_0 *a1);
+uint64_t sub_142a1a830(struct s_142a1a830_0 *a1, uint32_t a2, struct s_142a1a830_2 *a3, struct s_142a1a830_3 *a4);
 int32_t sub_142a1ba60(struct s_142a1ba60_0 *a1, uint32_t a2, uint32_t a3);
 
 #ifdef __cplusplus

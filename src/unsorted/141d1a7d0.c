@@ -7,9 +7,9 @@
 
 struct s_141d1a7d0_0 *sub_141d1a7d0(struct s_141d1a7d0_0 *a1, struct s_141d1a7d0_1 *a2)
 {
-    void *v1, *v3, *v5, *v6, *v7, *v8, *v9, *v11, *v13;
-    uint32_t v2, v10;
-    uint64_t v4, v12;
+    void *v1, *v3, *v5, *v7, *v8, *v9, *v10, *v12, *v14;
+    uint32_t v2, v11;
+    uint64_t v4, v6, v13;
 
     v1 = (void *)a1 + 16;
     a1->f0x8_64 = (uint64_t)v1;
@@ -29,34 +29,35 @@ struct s_141d1a7d0_0 *sub_141d1a7d0(struct s_141d1a7d0_0 *a1, struct s_141d1a7d0
         a1->f0x0_32 = v2;
         v1 = v5;
     }
-    v6 = v3 + 16;
-    v7 = v1 + 24;
+    v6 = v4 + (uint64_t)v3;
+    v7 = v3 + 16;
+    v8 = v1 + 24;
     for (;;) {
-        *(uint64_u *)(v7 - 24) = *(uint64_u *)(v6 - 16);
-        v8 = v7 - 8;
-        *(ptr_u *)v8 = v7;
-        v9 = v7 - 16;
-        *(uint64_u *)v9 = 3;
-        v10 = *(uint32_u *)(v6 - 4);
-        if (v10 == 0) goto continue_b6;
-        v11 = *(ptr_u *)v6;
-        v12 = ((uint64_t)v10 << 2) + ((uint64_t)v10 << 3);
-        if (v10 > 3) {
-            v13 = (void *)sub_144d9c140(4, v12);
-            if (v13 == NULL) {
-                v13 = v7;
+        *(uint64_u *)(v8 - 24) = *(uint64_u *)(v7 - 16);
+        v9 = v8 - 8;
+        *(ptr_u *)v9 = v8;
+        v10 = v8 - 16;
+        *(uint64_u *)v10 = 3;
+        v11 = *(uint32_u *)(v7 - 4);
+        if (v11 == 0) goto continue_b6;
+        v12 = *(ptr_u *)v7;
+        v13 = ((uint64_t)v11 << 2) + ((uint64_t)v11 << 3);
+        if (v11 > 3) {
+            v14 = (void *)sub_144d9c140(4, v13);
+            if (v14 == NULL) {
+                v14 = v8;
             }
-            *(ptr_u *)v8 = v13;
-            *(uint32_u *)v9 = v10;
+            *(ptr_u *)v9 = v14;
+            *(uint32_u *)v10 = v11;
         } else {
-            v13 = v7;
+            v14 = v8;
         }
-        memcpy(v13, v11, v12);
-        *(uint32_u *)(v7 - 12) = v10;
+        memcpy(v14, v12, v13);
+        *(uint32_u *)(v8 - 12) = v11;
     continue_b6:
-        if ((uint64_t)v6 + 48 != v4 + (uint64_t)v3) {
-            v6 = v6 + 64;
+        if ((uint64_t)v7 + 48 != v6) {
             v7 = v7 + 64;
+            v8 = v8 + 64;
         } else {
             break;
         }

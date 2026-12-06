@@ -12,7 +12,7 @@ void class_1465d0ae0::vf4()
     struct s_14183b3d0_32 *v1;
     struct s_14183b420_0 *v2;
 
-    v1 = (struct s_14183b3d0_32 *)sub_144db7a60(((struct s_140214df0_32 *)(this->f0x10_64)));
+    v1 = (struct s_14183b3d0_32 *)sub_144db7a60(this->f0x10_64);
     if (v1 != NULL) {
         v2 = (struct s_14183b420_0 *)sub_144eda700(v1->f0x9c_32);
         if (v2 != NULL) {

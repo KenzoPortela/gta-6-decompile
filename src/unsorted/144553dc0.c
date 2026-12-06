@@ -11,7 +11,7 @@
 #include "unsorted/1400b1f90.h"
 #include "unsorted/14018ab90.h"
 #include "unsorted/1404ed500.h"
-#include "unsorted/1405ec360.h"
+#include "unsorted/1406074d0.h"
 #include "unsorted/1407e3090.h"
 #include "unsorted/140974e70.h"
 #include "unsorted/141515620.h"
@@ -76,7 +76,7 @@ void sub_144553df0(void)
                     sub_14524bcd0(v5);
                     v6 = v5 + 72;
                     if ((*(uint8_t *)(*(uint64_u *)v6 + 30) & 8) == 0) goto continue_b18;
-                    if ((uint8_t)VCALL(v5, 22)(v5)   != 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 22))(v5)   != 0) {
                         v7 = *(uint64_u *)v6 + 30;
                         *(uint16_u *)v7 = *(uint16_u *)v7 | 0x800;
                         VCALL(v5, 2)(v5);

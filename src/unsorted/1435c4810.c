@@ -12,5 +12,5 @@ void sub_1435c4810(void)
     if (v1 == 0) {
         return;
     }
-    sub_144d9c130(v1); return;
+    sub_144d9c130(v1, 136); return;
 }

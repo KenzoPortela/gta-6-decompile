@@ -14,7 +14,7 @@ extern "C" {
 #define s_141ae9690_34 s_1402137d0_37
 #define s_141ae9710_1 s_1408064a0_1
 #define s_141ae9710_34 s_140014c20_0
-#define s_141ae9a80_2 s_1400044d0_32
+#define s_141ae9a80_2 s_1400044d0_16
 #define s_141ae9bb0_38 s_140019090_34
 #define s_141ae9bb0_43 s_140057c80_38
 #define s_141ae9bb0_44 s_1400095e0_35
@@ -130,11 +130,11 @@ struct s_141ae9690_1;
 struct s_1408064a0_1;
 struct s_141ae9710_2;
 struct s_1400016d0_33;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 struct s_1402116c0_1;
 struct s_1402138e0_2;
 
-void class_1465d3c30__vf18(uint64_t a1, struct s_141ae9690_1 *a2);
+uint64_t class_1465d3c30__vf18(uint64_t a1, struct s_141ae9690_1 *a2);
 uint64_t class_1465d3c30__vf17(uint64_t a1, struct s_141ae9710_1 *a2, struct s_141ae9710_2 *a3);
 int8_t sub_141ae9a80(struct s_141ae9a80_0 *a1, void *a2, struct s_141ae9a80_2 *a3);
 void sub_141ae9bb0(struct class_1465d3c30 *a1, struct s_141ae9bb0_1 *a2, struct s_141ae9bb0_2 *a3);

@@ -59,7 +59,7 @@ int32_t class_146479d10__vf2(uint64_t a1, struct s_1436094d0_1 *a2)
     if (v7 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v7, 1)(v7, 0xff9df153)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 1))(v7, 0xff9df153)   == 0) {
         return 0;
     }
     v8 = v7->f0x8_32;

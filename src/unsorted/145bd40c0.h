@@ -19,7 +19,7 @@ extern uint64_t g_149e48360;
 extern uint64_t g_149e48368;
 extern uint64_t g_149e483a0;
 
-void class_146337230__vf5(uint64_t a1, struct s_145bd40c0_1 *a2, struct s_145bd40c0_2 *a3, struct s_145bd40c0_3 *a4, uint64_t a5);
+int32_t class_146337230__vf5(uint64_t a1, struct s_145bd40c0_1 *a2, struct s_145bd40c0_2 *a3, struct s_145bd40c0_3 *a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

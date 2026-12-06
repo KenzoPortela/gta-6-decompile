@@ -15,7 +15,7 @@ uint64_t class_1465bb960::vf12()
     v1 = (struct s_143222040_32 *)this->f0x38_64;
     v2 = v1->f0x24_32;
     if (v2 != 0) {
-        v3 = ((struct s_14004cb50_0 *)(*(ptr_u *)(v1->f0x28_64 + ((uint64_t)(v2 - 1) << 3))));
+        v3 = *(ptr_u *)(v1->f0x28_64 + ((uint64_t)(v2 - 1) << 3));
         v4 = v3->f0xc_32;
         if (v4 != 0) {
             v5 = *(ptr_u *)(*(uint64_u *)(v3->f0x10_64 + ((uint64_t)(v4 - 1) << 3)) + 8);

@@ -103,7 +103,7 @@ void sub_1439c2550(void);
 void sub_1439c2790(struct s_1439c31a0_0 *a1);
 int8_t sub_1439c27a0(struct s_1439c27a0_0 *a1, uint16_t a2);
 void sub_1439c2820(struct s_1439c2840_0 *a1);
-void sub_1439c2830(void);
+int32_t sub_1439c2830(void);
 void sub_1439c2840(struct s_1439c2840_0 *a1);
 int8_t sub_1439c2910(struct s_1439c2910_0 *a1, uint16_t a2);
 int32_t sub_1439c2990(void *a1);

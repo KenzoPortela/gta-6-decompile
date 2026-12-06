@@ -10,12 +10,12 @@
 #include "unsorted/144db77b0.h"
 #include "unsorted/144f27ff0.h"
 
-void sub_144e746d0(struct class_14633bc60 *a1, int8_t a2)
+int32_t sub_144e746d0(struct class_14633bc60 *a1, int8_t a2)
 {
-    sub_144e746e0(a1, (uint32_t)a2); return;
+    return sub_144e746e0(a1, (uint32_t)a2);
 }
 
-void sub_144e746e0(struct class_14633bc60 *a1, int32_t a2)
+int32_t sub_144e746e0(struct class_14633bc60 *a1, int32_t a2)
 {
     struct s_144e746e0_32 *v1;
     uint64_t local_40;
@@ -28,8 +28,7 @@ void sub_144e746e0(struct class_14633bc60 *a1, int32_t a2)
     *(ptr_u *)&local_38[16] = (void *)sub_1401167b0;
     local_40 = (uint64_t)a1 + ((int64_t)a2 << 4) + 32;
     *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-    sub_144f28190(v1->f0x78_64, (uint8_t)a2, local_38);
-    return;
+    return sub_144f28190(v1->f0x78_64, (uint8_t)a2, local_38);
 }
 
 void sub_144e74760(struct s_144e74760_0 *a1, uint32_t a2)

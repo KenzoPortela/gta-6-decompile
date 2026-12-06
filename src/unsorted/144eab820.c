@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/144eab820.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140014c60.h"
 #include "unsorted/140019db0.h"
 #include "unsorted/140039c50.h"
@@ -18,7 +17,7 @@
 uint64_t sub_144eab820(struct s_144eab820_0 *a1)
 {
     uint64_t r9;
-    uint64_t v1, v4, v6, v11, v12, v14, v15, v17, v18, v19, v20, v21;
+    uint64_t v1, v4, v6, v11, v12, v14, v15, v17, v18, v19, v20, v21, v22;
     struct s_144eab820_33 *v2;
     uint8_t v3, v7, v10;
     uint32_t v5, v13;
@@ -86,15 +85,16 @@ uint64_t sub_144eab820(struct s_144eab820_0 *a1)
         return v17;
     }
     v18 = a1->f0x340_64;
-    v19 = (int64_t)*(int32_u *)(g_14a210cb8 + v6) << 2;
-    v20 = 0;
+    v19 = (uint64_t)(uint32_t)v16 << 3;
+    v20 = (int64_t)*(int32_u *)(g_14a210cb8 + v6) << 2;
+    v21 = 0;
     for (;;) {
-        v21 = v20 << 1;
-        if (v18 == *(uint64_u *)(g_1484ce878 + v21) && *(uint32_u *)(g_1484ce870 + (v19 + v21)) != 0) {
-            v17 = (*(uint64_u *)(*(uint64_u *)(v8 + v20 + 24) + 24) - v12) >> 5;
+        v22 = v21 << 1;
+        if (v18 == *(uint64_u *)(g_1484ce878 + v22) && *(uint32_u *)(g_1484ce870 + (v20 + v22)) != 0) {
+            v17 = (*(uint64_u *)(*(uint64_u *)(v8 + v21 + 24) + 24) - v12) >> 5;
         }
-        v20 = v20 + 8;
-        if ((uint64_t)(uint32_t)v16 << 3 == v20) break;
+        v21 = v21 + 8;
+        if (v19 == v21) break;
     }
     return v17;
 }

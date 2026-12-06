@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/142bc1100.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/1400b2080.h"
 #include "unsorted/14019a000.h"
 #include "unsorted/1401fc5c0.h"
@@ -120,8 +119,8 @@ void sub_142bc1180(void)
         v12 = *(ptr_u *)(v1 + ((uint64_t)v3 << 3) + 160);
         if (v12 != NULL) {
             sub_14435e930(*(uint64_u *)(sub_1452051f0(v12->f0x8_64) + 104));
-            v2 = *(uint8_t *)&g_149e39d98;
             v3 = __clobbered_rdx;
+            v2 = *(uint8_t *)&g_149e39d98;
         }
     continue_b10:
         sub_142bb6b50(&local_18);
@@ -187,8 +186,8 @@ void sub_142bc1230(void)
         v12 = *(ptr_u *)(v1 + ((uint64_t)v3 << 3) + 160);
         if (v12 != NULL) {
             sub_142bc1520(v12);
-            v2 = *(uint8_t *)&g_149e40e50;
             v3 = __clobbered_rdx;
+            v2 = *(uint8_t *)&g_149e40e50;
         }
     continue_b10:
         sub_142bb6b50(&local_20);
@@ -295,8 +294,8 @@ void sub_142bc1520(struct s_142bc1520_0 *a1)
 {
     struct s_142bc1520_32 *v1;
     uint32_t v2, v5, v7;
-    uint64_t v3, v4, v9;
-    void *v6, *v8, *v10, *v11;
+    uint64_t v3, v4, v9, v10;
+    void *v6, *v8, *v11, *v12;
 
     v1 = (struct s_142bc1520_32 *)sub_144db7870(a1->f0x8_64);
     v2 = a1->f0x1c_32;
@@ -317,18 +316,19 @@ void sub_142bc1520(struct s_142bc1520_0 *a1)
     v7 = a1->f0xbc_32;
     if (v7 != 0) {
         v8 = (void *)a1->f0xc0_64;
-        v9 = 0;
+        v9 = (uint64_t)v7 << 5;
+        v10 = 0;
         do {
-            v10 = *(ptr_u *)(v8 + v9 + 24);
-            if (v10 != NULL) {
-                VCALL(v10, 2)(v10);
+            v11 = *(ptr_u *)(v8 + v10 + 24);
+            if (v11 != NULL) {
+                VCALL(v11, 2)(v11);
             }
-            v9 = v9 + 32;
-        } while ((uint64_t)v7 << 5 != v9);
+            v10 = v10 + 32;
+        } while (v9 != v10);
     }
     a1->f0xbc_32 = 0;
-    v11 = (void *)sub_144d9fa60(*(uint32_u *)(*(uint64_u *)a1->f0x8_64 + 156));
-    VCALL(v11, 17)(v11);
+    v12 = (void *)sub_144d9fa60(*(uint32_u *)(*(uint64_u *)a1->f0x8_64 + 156));
+    VCALL(v12, 17)(v12);
     a1->f0x340_64 = 0;
     return;
 }

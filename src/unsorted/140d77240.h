@@ -48,7 +48,7 @@ struct class_1466a5770;
 struct s_140214df0_32;
 
 int8_t sub_140d77240(struct s_140d77240_0 *a1);
-void sub_140d772d0(struct s_140d772d0_0 *a1);
+uint64_t sub_140d772d0(struct s_140d772d0_0 *a1);
 void sub_140d77310(struct s_144db7a60_0 *a1);
 
 #ifdef __cplusplus

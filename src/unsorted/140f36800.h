@@ -17,7 +17,7 @@ _Static_assert(sizeof(struct class_14668c160_vtbl) == 32, "");
 #define FD_FIELDS_class_14668c160 FD_FIELDS_class_146209118
 struct class_14668c160 { union { struct class_14668c160_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14668c160 
 #ifdef __cplusplus
-struct class_14668c160 * deleting_dtor(uint32_t a2); void vf2(struct s_140f369f0_1 *a2, uint8_t a3, uint8_t a4); void vf3();
+struct class_14668c160 * deleting_dtor(uint32_t a2); uint64_t vf2(struct s_140f369f0_1 *a2, uint8_t a3, uint8_t a4); uint64_t vf3();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14668c160) == 408, "");
@@ -57,8 +57,8 @@ struct class_14669e990;
 struct s_140f36800_1;
 struct s_140f369f0_1;
 
-void sub_140f36930(void *a1, uint64_t a2);
-void sub_140f36940(void *a1, uint16_t a2, uint16_t a3);
+uint64_t sub_140f36930(void *a1, uint64_t a2);
+uint64_t sub_140f36940(void *a1, uint16_t a2, uint16_t a3);
 
 #ifdef __cplusplus
 }

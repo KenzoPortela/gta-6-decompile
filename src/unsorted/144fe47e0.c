@@ -3,10 +3,10 @@
 #include "unsorted/144fe47e0.h"
 #include "unsorted/1401f4640.h"
 
-uint128_t sub_144fe47e0(void *a1, float a2)
+void sub_144fe47e0(void *a1, float a2)
 {
     float v1, v4, v5;
-    uint128_t v2, v6, v7, v8;
+    uint128_t v2, v6, v7;
     uint32_t v3;
 
     v1 = *(float_u *)&g_149feffdc;
@@ -20,7 +20,6 @@ uint128_t sub_144fe47e0(void *a1, float a2)
     }
     v6 = v3;
     v7 = (uint128_t)as_u32(v4 - as_f32(v3));
-    v8 = v_fmul32x4(v_fmuladd32x4(v_fmin_x86_32x4(v_fmax_x86_32x4(v_shuffle32x4((uint128_t)as_u32(v5), (uint128_t)as_u32(v5), 0, 0, 0, 0), 0), u128(0x3f8000003f800000, 0x3f8000003f800000)), v_shuffle32x4(v7, v7, 0, 0, 0, 0), v_shuffle32x4(v6, v6, 0, 0, 0, 0)), v2);
-    *(uint128_t *)a1 = v8;
-    return v8;
+    *(uint128_t *)a1 = v_fmul32x4(v_fmuladd32x4(v_fmin_x86_32x4(v_fmax_x86_32x4(v_shuffle32x4((uint128_t)as_u32(v5), (uint128_t)as_u32(v5), 0, 0, 0, 0), 0), u128(0x3f8000003f800000, 0x3f8000003f800000)), v_shuffle32x4(v7, v7, 0, 0, 0, 0), v_shuffle32x4(v6, v6, 0, 0, 0, 0)), v2);
+    return;
 }

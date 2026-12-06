@@ -132,17 +132,17 @@ extern const uint8_t g_146674da0[];
 extern const uint8_t g_146674de0[];
 
 void sub_14476d930(void *a1, struct s_14476d930_1 *a2, void *a3, void *a4);
-void sub_14476dbf0(struct s_14476dbf0_0 *a1, int32_t a2);
+void *sub_14476dbf0(struct s_14476dbf0_0 *a1, int32_t a2);
 int32_t sub_14476dc10(struct s_14476dc10_0 *a1);
 uint64_t sub_14476dc40(struct s_14476dc40_0 *a1, int32_t a2);
-float sub_14476de20(struct s_14476de20_0 *a1, uint128_t a2);
+void sub_14476de20(struct s_14476de20_0 *a1, uint128_t a2);
 void sub_14476e850(void);
 void sub_14476f010(struct s_14476f010_0 *a1, void *a2, void *a3);
 void sub_14476f210(struct s_14476f210_0 *a1, void *a2, void *a3);
 void sub_14476f350(struct s_14476f350_0 *a1, void *a2, void *a3);
 void sub_14476f4a0(struct s_14476f4a0_0 *a1, void *a2, void *a3);
 void sub_14476f6b0(struct s_14476f6b0_0 *a1, void *a2, void *a3);
-uint128_t sub_14476f840(struct s_14476f840_0 *a1, struct s_14476f840_1 *a2, void *a3, struct s_14476f840_3 *a4);
+void sub_14476f840(struct s_14476f840_0 *a1, struct s_14476f840_1 *a2, void *a3, struct s_14476f840_3 *a4);
 
 #ifdef __cplusplus
 }

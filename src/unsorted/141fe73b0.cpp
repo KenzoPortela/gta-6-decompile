@@ -22,7 +22,7 @@ int32_t class_1463a3e30::vf2(struct s_14004dc20_0 *a2)
         v2 = __clobbered_rcx;
         v3 = (uint64_t)v1;
     } else {
-        local_28 = *(uint128_t *)(((char *)(v1)) + 112);
+        local_28 = *(uint128_t *)(v1 + 112);
         sub_144dc3790(&local_28, local_38);
         v4 = this->f0x8_32;
         v5 = (struct s_141fe73b0_32 *)sub_14019bad0(v4);

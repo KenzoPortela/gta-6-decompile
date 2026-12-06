@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1423a51b0.h"
 
-void sub_1423a51b0(struct s_1423a51b0_0 *a1, uint32_t a2)
+void *sub_1423a51b0(struct s_1423a51b0_0 *a1, uint32_t a2)
 {
     void *v1;
     uint32_t v2, v3;
@@ -17,5 +17,5 @@ void sub_1423a51b0(struct s_1423a51b0_0 *a1, uint32_t a2)
         v3 = *(uint32_u *)v1;
     }
     *(uint32_u *)v1 = v3 + 1;
-    return;
+    return v1;
 }

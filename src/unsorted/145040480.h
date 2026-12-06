@@ -82,7 +82,7 @@ struct s_14001cf40_32;
 struct s_14000b5b0_32;
 struct s_1450405e0_0;
 
-void sub_1450404b0(uint32_t a1, void *a2);
+uint64_t sub_1450404b0(uint32_t a1, void *a2);
 void sub_1450405a0(struct s_1450405a0_0 *a1);
 void sub_1450405e0(struct s_1450405e0_0 *a1);
 void sub_145040ac0(struct s_145040ae0_2 *a1, struct s_145040ae0_0 *a2, void *a3);
@@ -91,10 +91,10 @@ int32_t class_1465e7510__vf3(struct class_1465e7510 *self);
 void *sub_145040c40(struct class_1465e7510 *self);
 int32_t class_1465e7580__vf3(struct class_1465e7580 *self);
 struct s_145040c80_1 *class_146696f80__vf3(struct class_146696f80 *self, struct s_145040c80_1 *a2, uint32_t a3);
-void class_1465e7510__vf4(struct class_1465e7510 *self);
-void class_1465e7580__vf4(struct class_1465e7580 *self);
-void sub_145040d10(uint32_t a1, void *a2);
-void sub_145040e10(uint32_t a1, void *a2);
+uint64_t class_1465e7510__vf4(struct class_1465e7510 *self);
+uint64_t class_1465e7580__vf4(struct class_1465e7580 *self);
+uint64_t sub_145040d10(uint32_t a1, void *a2);
+uint64_t sub_145040e10(uint32_t a1, void *a2);
 void sub_145040f10(struct s_145040f10_0 *a1);
 void sub_145040f50(struct s_145040f50_0 *a1);
 

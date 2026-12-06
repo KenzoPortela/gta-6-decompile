@@ -13,7 +13,7 @@ struct s_1400262f0_0;
 
 extern uint32_t g_1478b0b48;
 
-void sub_141a33b30(void *a1, int32_t a2, uint32_t a3);
+uint64_t sub_141a33b30(void *a1, int32_t a2, uint32_t a3);
 void sub_141a33f10(int64_t a1, uint64_t a2, uint64_t a3);
 void sub_141a33fb0(struct s_141a33fb0_0 *a1, uint32_t a2);
 

@@ -41,7 +41,7 @@ int8_t sub_1404e0e20(void *a1, void *a2, void *a3, void *a4)
         if (v1 == NULL) break;
         v6 = (void *)strchr(v5, 58);
         if ((((uint64_t)v6 - (uint64_t)v5 == v4) & (v6 != NULL)) != 1) continue;
-        if ((uint32_t)((fn_t)v3)(a2, v5, v4)   != 0) continue;
+        if (((uint32_t (*)(FD_ANYARGS))((fn_t)v3))(a2, v5, v4)   != 0) continue;
         v7 = *(uint64_u *)isspace;
         v8 = v6 + 1;
         for (;;) {
@@ -50,7 +50,7 @@ int8_t sub_1404e0e20(void *a1, void *a2, void *a3, void *a4)
                 *(uint32_u *)a4 = 0;
                 return 0;
             }
-            if ((uint32_t)((fn_t)v7)((uint32_t)*(int8_t *)v8)   != 0) {
+            if (((uint32_t (*)(FD_ANYARGS))((fn_t)v7))((uint32_t)*(int8_t *)v8)   != 0) {
                 v8 = v8 + 1;
             } else {
                 break;

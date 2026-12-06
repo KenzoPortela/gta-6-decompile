@@ -14,7 +14,8 @@ void sub_145812240(struct class_1466a92e0 *a1, struct s_145812240_1 *a2)
     uint64_t v4;
     float v7, v8;
     struct s_145811e20_0 *v9;
-    uint8_t v10;
+    bool v10;
+    uint8_t v11;
     uint8_t local_6d;
     uint32_t local_6c;
     uint128_t local_68;
@@ -34,12 +35,13 @@ void sub_145812240(struct class_1466a92e0 *a1, struct s_145812240_1 *a2)
         local_6c = 0;
         local_6d = 0;
         v9 = (struct s_145811e20_0 *)a1->f0x308_64;
+        v10 = 0.0f > v7;
         local_68 = *(uint128_t *)((void *)a2 + 112);
         sub_145811e20(v9, &local_68, &local_6c, &local_6d);
-        v10 = local_6d == 0 ? (uint32_t)(0.0f > v7) : (uint32_t)(as_f32(local_6c) >= 0.0f);
+        v11 = local_6d == 0 ? (uint32_t)v10 : (uint32_t)(as_f32(local_6c) >= 0.0f);
     } else {
-        v10 = v8 > v7;
+        v11 = v8 > v7;
     }
-    a1->f0x300_32 = (uint32_t)v10 + 1;
+    a1->f0x300_32 = (uint32_t)v11 + 1;
     return;
 }

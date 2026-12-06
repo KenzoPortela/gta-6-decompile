@@ -9,7 +9,7 @@ void sub_14054ef30(uint32_t a1)
     struct s_1412bdf40_0 *v1;
 
     v1 = (struct s_1412bdf40_0 *)sub_14054ef50(a1);
-    if (__builtin_expect(!!(v1 != NULL), 0)) {
+    if (v1 != NULL) {
         sub_14054efa0(v1); return;
     }
     return;
@@ -21,7 +21,7 @@ void *sub_14054ef50(uint32_t a1)
     uint32_t v2, v3, v4;
     void *v5;
 
-    if (__builtin_expect(!!(a1 == 0x1ffff), 1)) {
+    if (a1 == 0x1ffff) {
         return NULL;
     }
     v1 = *(ptr_u *)&g_147f0df28;

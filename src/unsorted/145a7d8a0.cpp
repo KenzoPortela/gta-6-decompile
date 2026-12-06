@@ -6,7 +6,7 @@
 uint128_t class_1463f10c0::vf7()
 {
     this->f0x54_8 = 0;
-    *(uint128_t *)(((char *)((void *)this)) + 64) = 0;
+    *(uint128_t *)((void *)this + 64) = 0;
     this->f0x50_32 = 0x1ffff;
     return 0;
 }

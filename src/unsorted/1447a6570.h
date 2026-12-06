@@ -96,7 +96,7 @@ struct s_141a52150_2;
 
 extern uint64_t g_149e49738;
 
-void class_14667a060__vf6(uint64_t a1, struct s_1447a6570_1 *a2, struct s_1447a6570_2 *a3);
+uint64_t class_14667a060__vf6(uint64_t a1, struct s_1447a6570_1 *a2, struct s_1447a6570_2 *a3);
 void sub_1447a6de0(struct s_1447a6de0_0 *a1);
 void sub_1447a70e0(struct s_1447a70e0_0 *a1, struct s_1447a70e0_1 *a2);
 int8_t sub_1447a7520(uint32_t a1);

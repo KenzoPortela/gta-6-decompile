@@ -14,7 +14,7 @@ void class_14662d490::vf33()
     struct s_140835bc0_0 *v2;
 
     v1 = (void *)this->f0x40_64;
-    v2 = (struct s_140835bc0_0 *)sub_144dd9c90(((struct class_146629d10 *)(VCALL(v1, 45)(v1))), 0x172feb5a);
+    v2 = (struct s_140835bc0_0 *)sub_144dd9c90(VCALL(v1, 45)(v1), 0x172feb5a);
     if (v2 != NULL) {
         sub_140835bc0(v2);
     }

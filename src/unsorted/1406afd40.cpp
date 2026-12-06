@@ -19,8 +19,7 @@ struct class_14633bac0 *class_14633bac0::vf0(uint32_t a2)
 
     v1 = (struct s_1406afd40_32 *)this->f0x28_64;
     if (v1 != NULL) {
-        v2 = v1->f0x10_32;
-        v1->f0x10_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 0)(v1, 1);
         }
@@ -28,11 +27,10 @@ struct class_14633bac0 *class_14633bac0::vf0(uint32_t a2)
     sub_144e2aa90(((char *)((void *)this)) + 32);
     v3 = (struct s_1406afd40_33 *)this->f0x18_64;
     if (v3 != NULL) {
-        v4 = v3->f0x30_32;
-        v3->f0x30_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x30_32, 0xffffffff);
         if (v4 == 1) {
             sub_144e3f350(v3);
-            sub_144d9c130(((uint64_t)(v3)));
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v3, 64);
         }
     }
     if (a2 != 0) {

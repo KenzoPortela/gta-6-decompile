@@ -50,7 +50,7 @@ void *sub_14582f490(void *a1, void *a2);
 void sub_14582f4a0(void);
 void sub_14582f4d0(void);
 void sub_14582f500(void);
-void sub_14582f540(void *a1);
+uint64_t sub_14582f540(void *a1);
 uint64_t sub_14582f550(uint64_t a1);
 void sub_14582f590(uint64_t a1);
 void sub_14582f5f0(struct s_14582f5f0_0 *a1);

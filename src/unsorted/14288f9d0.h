@@ -43,7 +43,7 @@ extern uint64_t g_14692f300;
 
 struct class_14659e650 *class_1462fabd0__vf8(void);
 struct class_14659e650 *class_1462fc3d8__vf1(void);
-void sub_142890000(void);
+struct class_1462fc3d8 *sub_142890000(void);
 void sub_142890030(uint64_t a1, struct class_1462fc3d8 *a2);
 
 #ifdef __cplusplus

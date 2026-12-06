@@ -5,19 +5,20 @@
 
 int32_t sub_144e37090(uint32_t a1, void *a2)
 {
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a1 != 0) {
-        v1 = 0;
+        v1 = ((uint64_t)a1 << 3) - 8;
+        v2 = 0;
         for (;;) {
-            v2 = sub_144e370e0(*(uint64_u *)(*(uint64_u *)(a2 + v1) + 8));
-            if ((uint8_t)v2 != 0) {
-                return v2;
+            v3 = sub_144e370e0(*(uint64_u *)(*(uint64_u *)(a2 + v2) + 8));
+            if ((uint8_t)v3 != 0) {
+                return v3;
             }
-            if (((uint64_t)a1 << 3) - 8 == v1) {
-                return v2;
+            if (v1 == v2) {
+                return v3;
             }
-            v1 = v1 + 8;
+            v2 = v2 + 8;
         }
     }
     return 0;

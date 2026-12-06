@@ -13,10 +13,10 @@ int32_t class_1466854c0::vf47()
     struct s_140ddec30_32 *v1;
     uint8_t local_c[4];
 
-    if ((uint8_t)self->vt->vf66(self, 0)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))self->vt->vf66)(self, 0)   != 0) {
         self->sub_144889620();
     }
-    if ((uint8_t)self->vt->vf66(self, 0)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))self->vt->vf66)(self, 0)   == 0) {
         ((struct class_1466851e0 *)((struct class_1466851e0 *)self))->vf47();
         return 2;
     }

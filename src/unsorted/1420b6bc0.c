@@ -9,5 +9,5 @@ uint64_t sub_1420b6bc0(void *a1)
     if (a1 == NULL) {
         return sub_144f97130(472);
     }
-    return sub_140104070(a1, 472);
+    return sub_140104070(a1, 472, 8);
 }

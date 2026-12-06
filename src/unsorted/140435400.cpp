@@ -20,7 +20,7 @@ void sub_140435400(struct s_140435400_0 *a1, int32_t a2)
     v2 = a1->f0x198_64 + v1;
     v3 = v1 + a1->f0x1a8_64;
     v4 = *(ptr_u *)(*(uint64_u *)(((char *)(sub_144e3bfa0(((char *)((void *)a1)) + 344))) + 8) + ((uint64_t)(uint32_t)a2 << 3));
-    if ((uint8_t)VCALL(v4, 6)(v4)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4)   == 0) {
         VCALL(v4, 18)(v4, v2, v3); return;
     }
     v5 = (uint64_t)local_a1 & 0xfffffffffffffff0;

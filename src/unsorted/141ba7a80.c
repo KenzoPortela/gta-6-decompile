@@ -5,19 +5,20 @@
 
 void sub_141ba7a80(void *a1, uint16_t a2)
 {
-    uint64_t v1;
-    void *v2;
+    uint64_t v1, v2;
+    void *v3;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)((uint32_t)a2 << 3) * 3;
+    v2 = 0;
     do {
-        v2 = a1 + v1;
-        if (*(uint16_u *)(v2 + 18) != 0) {
-            sub_145507240(*(uint64_u *)(v2 + 8));
+        v3 = a1 + v2;
+        if (*(uint16_u *)(v3 + 18) != 0) {
+            sub_145507240(*(uint64_u *)(v3 + 8));
         }
-        v1 = v1 + 24;
-    } while ((uint64_t)((uint32_t)a2 << 3) * 3 != v1);
+        v2 = v2 + 24;
+    } while (v1 != v2);
     sub_145507240(a1); return;
 }

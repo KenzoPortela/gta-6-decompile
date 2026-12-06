@@ -10,7 +10,7 @@
 #include "unsorted/144fb58f0.h"
 #include "unsorted/145162950.h"
 
-float sub_141857620(struct s_141857620_0 *a1)
+void sub_141857620(struct s_141857620_0 *a1)
 {
     uint64_t v1, v3;
     struct s_141857620_32 *v2;
@@ -66,7 +66,7 @@ float sub_141857620(struct s_141857620_0 *a1)
     sub_1406544c0((void *)a1 + 44, (void *)a1 + 46);
     sub_144fb5ab0((void *)a1 + 130, (void *)a1 + 131);
     sub_144e9ec20((void *)a1 + 48, (void *)a1 + 52);
-    return sub_144e9ec20((void *)a1 + 68, (void *)a1 + 72);
+    sub_144e9ec20((void *)a1 + 68, (void *)a1 + 72); return;
 }
 
 int8_t sub_1418578a0(void *a1, void *a2)

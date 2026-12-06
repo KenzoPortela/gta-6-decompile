@@ -19,7 +19,7 @@ void sub_144e3cc50(struct s_144e3cc50_0 *a1)
         v1 = (void *)a1->f0x0_64;
         v2 = *(uint64_u *)(v1 + 576);
         if (v2 != (uint64_t)class_1461f7650__vf72) {
-            if ((uint8_t)((fn_t)v2)(a1)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v2))(a1)   != 0) {
                 a1->f0xe9_8 = a1->f0xe9_8 | 1;
                 return;
             }

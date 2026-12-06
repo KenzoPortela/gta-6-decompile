@@ -13,7 +13,7 @@ struct class_1463cdd50 *sub_143132ae0(uint64_t a1)
 
     v1 = (struct class_1463cdd50 *)sub_144f97130(48);
     ((struct class_1463cdf10 *)((struct class_1463cdf10 *)v1))->ctor(a1);
-    v1->vt = ((struct class_1463cdd50_vtbl *)((void *)&g_1463cdd50));
+    v1->vt = (void *)&g_1463cdd50;
     v1->f0x28_64 = 0;
     return v1;
 }

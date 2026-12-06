@@ -5,20 +5,21 @@
 int8_t sub_1408031a0(uint32_t a1, void *a2)
 {
     uint64_t rax;
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a1 != 0) {
-        v1 = 0;
+        v1 = ((uint64_t)a1 << 5) - 32;
+        v2 = 0;
         for (;;) {
-            v2 = *(uint64_u *)(a2 + v1);
-            rax = (rax & 0xffffffffffffff00) | (uint8_t)(v2 != 0);
-            if (v2 == 0) {
+            v3 = *(uint64_u *)(a2 + v2);
+            rax = (rax & 0xffffffffffffff00) | (uint8_t)(v3 != 0);
+            if (v3 == 0) {
                 return rax;
             }
-            if (((uint64_t)a1 << 5) - 32 == v1) {
+            if (v1 == v2) {
                 return rax;
             }
-            v1 = v1 + 32;
+            v2 = v2 + 32;
         }
     }
     rax = 0;

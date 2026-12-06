@@ -20,6 +20,7 @@ int8_t sub_14023ca60(uint32_t a1)
     struct s_14023ca60_35 *v6;
     void *v9;
     struct s_14023ca60_36 *v11;
+    uint8_t v13;
 
     v1 = (struct s_14023ca60_32 *)sub_144f03110(a1);
     if (v1 == NULL) {
@@ -40,12 +41,14 @@ int8_t sub_14023ca60(uint32_t a1)
         v6 = *(ptr_u *)&g_14abb6918;
         v7 = v5 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-        if ((~v8 & v6->f0x30_32) == 0 && (v8 & 0x7fe0000) == (v5 & 0xfffe0000)) {
-            v9 = (void *)v6->f0x0_64;
-            if (v9 != NULL) {
-                v10 = sub_144e238f0(*(uint32_u *)(v9 + v7 * v6->f0x8_32 + 156));
-                if ((uint8_t)v10 != 0) {
-                    return 1;
+        if ((~v8 & v6->f0x30_32) == 0) {
+            if ((v8 & 0x7fe0000) == (v5 & 0xfffe0000)) {
+                v9 = (void *)v6->f0x0_64;
+                if (v9 != NULL) {
+                    v10 = sub_144e238f0(*(uint32_u *)(v9 + v7 * v6->f0x8_32 + 156));
+                    if ((uint8_t)v10 != 0) {
+                        return 1;
+                    }
                 }
             }
         }
@@ -53,8 +56,9 @@ int8_t sub_14023ca60(uint32_t a1)
     v11 = (struct s_14023ca60_36 *)sub_14296bb30(v1->f0x8_64);
     if (v11 != NULL) {
         v12 = sub_144e238f0(v11->f0x9c_32);
+        v13 = 1;
         if ((uint8_t)v12 != 0) {
-            return 1;
+            return v13;
         }
     }
     return 0;

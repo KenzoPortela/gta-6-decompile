@@ -37,8 +37,8 @@ extern uint32_t g_1474556e8;
 int8_t class_14619a9f0__vf0(uint64_t a1, void *a2);
 void *class_14619a9f0__vf1(uint64_t a1, void *a2);
 int32_t class_14619a9f0__vf4(void);
-void class_14619a9f0__vf7(uint64_t a1, struct s_1415590e0_0 *a2);
-void class_14619a9f0__vf8(uint64_t a1, struct s_141831030_0 *a2);
+uint64_t class_14619a9f0__vf7(uint64_t a1, struct s_1415590e0_0 *a2);
+uint64_t class_14619a9f0__vf8(uint64_t a1, struct s_141831030_0 *a2);
 int32_t class_14619a9f0__vf12(uint64_t a1, void *a2);
 void sub_14224b970(void *a1);
 

@@ -17,5 +17,5 @@ uint64_t sub_141601e30(struct s_141601e30_0 *a1)
     if ((uint8_t)sub_140597ea0(v2, v1) != 0) {
         sub_14578f780(v1, v2);
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_141601e70)(a1);
+    return sub_141601e70(a1);
 }

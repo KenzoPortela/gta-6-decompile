@@ -12,12 +12,12 @@ void *class_14667ad00::vf16(void *a2, uint64_t a3)
 
     v1 = (uint8_t)sub_145022fb0(this, a3);
     if (v1 == 255) {
-        *(uint128_t *)a2 = *(uint128_t *)(((char *)((void *)this)) + 208);
+        *(uint128_t *)a2 = *(uint128_t *)((void *)this + 208);
     } else {
-        v2 = *(ptr_u *)(((char *)((void *)this)) + ((uint64_t)v1 << 3) + 784);
-        v3 = *(uint128_t *)(((char *)(v2)) + 48);
-        v4 = *(uint128_t *)(((char *)(v2)) + 224);
-        *(uint128_t *)a2 = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v4, v4, 2, 0, 5, 7)), v_shuffle32x4(v3, v3, 1, 2, 4, 7), v_fmuladd32x4(v_shuffle32x4(v4, v4, 1, 2, 4, 7), v_shuffle32x4(v3, v3, 2, 0, 5, 7), *(uint128_u *)(((char *)(v2)) + 208)));
+        v2 = *(ptr_u *)((void *)this + ((uint64_t)v1 << 3) + 784);
+        v3 = *(uint128_t *)(v2 + 48);
+        v4 = *(uint128_t *)(v2 + 224);
+        *(uint128_t *)a2 = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v4, v4, 2, 0, 5, 7)), v_shuffle32x4(v3, v3, 1, 2, 4, 7), v_fmuladd32x4(v_shuffle32x4(v4, v4, 1, 2, 4, 7), v_shuffle32x4(v3, v3, 2, 0, 5, 7), *(uint128_u *)(v2 + 208)));
     }
     return a2;
 }

@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140301880.h"
 
-uint64_t sub_140301880(struct s_140301880_0 *a1)
+void sub_140301880(struct s_140301880_0 *a1)
 {
     *(v256_u *)((void *)a1 + 20) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 4) = v256(0, 0, 0, 0);
@@ -100,5 +100,5 @@ uint64_t sub_140301880(struct s_140301880_0 *a1)
     *(v256_u *)((void *)a1 + 1756) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 1740) = v256(0, 0, 0, 0);
     a1->f0x6fc_32 = 0x3e4ccccd;
-    return 0x3e4ccccd;
+    return;
 }

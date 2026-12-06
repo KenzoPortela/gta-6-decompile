@@ -12,7 +12,7 @@ void sub_145efc570(struct s_141918970_0 *a1)
     sub_141918970(a1); return;
 }
 
-uint64_t sub_145efc5b0(struct s_145efc5b0_0 *a1)
+void sub_145efc5b0(struct s_145efc5b0_0 *a1)
 {
     v256_t v1;
 
@@ -57,5 +57,5 @@ uint64_t sub_145efc5b0(struct s_145efc5b0_0 *a1)
     *(uint64_u *)((void *)a1 + 448) = 0x7f8000007f800000;
     *(uint64_u *)((void *)a1 + 456) = 0x7f8000007f800000;
     a1->f0x1d0_32 = 0x7f7fffff;
-    return 0x7f7fffff;
+    return;
 }

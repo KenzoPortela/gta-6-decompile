@@ -26,21 +26,21 @@ void class_1465f86b0::dtor()
     void *v5, *v7, *v8;
     uint64_t v6, v9;
 
-    this->vt = ((struct class_1465f86b0_vtbl *)((void *)&g_1465f86b0));
+    this->vt = (void *)&g_1465f86b0;
     if ((this->f0xf8_8 & 0x40) == 0) {
         v1 = this->f0x10c_32;
         if (v1 != 0) {
             v2 = 0;
             v3 = v1;
             for (;;) {
-                v4 = *(uint16_u *)(((char *)((void *)this)) + ((int64_t)(int32_t)v2 << 1) + 180);
+                v4 = *(uint16_u *)((void *)this + ((int64_t)(int32_t)v2 << 1) + 180);
                 if (v4 != 0xffff) {
                     v5 = *(ptr_u *)&g_14ab73aa0;
                     if (v5 != NULL) {
                         v6 = (uint64_t)this->f0x7e_8 * 0x8ad0;
-                        v7 = *(ptr_u *)(((char *)(v5)) + v6 + 0x8ab8);
+                        v7 = *(ptr_u *)(v5 + v6 + 0x8ab8);
                         if (v7 != NULL) {
-                            v8 = ((char *)(v7)) + v4 * *(uint32_u *)&g_14ab73a88;
+                            v8 = v7 + v4 * *(uint32_u *)&g_14ab73a88;
                             v9 = *(uint64_u *)(*(uint64_u *)v8 + 80);
                             if (v9 == (uint64_t)class_1465f7e20__deleting_dtor) {
                                 class_1465f7e20__deleting_dtor((struct class_1465f7e20 *)v8, 1);
@@ -49,7 +49,7 @@ void class_1465f86b0::dtor()
                             } else {
                                 ((fn_t)v9)(v8, 1, v6);
                             }
-                            sub_144ed3190(((struct class_1465f9850 *)(this)), v2, 0);
+                            sub_144ed3190(this, v2, 0);
                             v3 = this->f0x10c_32;
                         }
                     }
@@ -70,6 +70,6 @@ void class_1465f86b0::dtor()
         sub_1406ed160(v12, this->f0x7e_8);
         this->f0x11c_16 = 0xffff;
     }
-    sub_144de1380(((char *)((void *)this)) + 280);
+    sub_144de1380((void *)this + 280);
     ((struct class_1465f9120 *)((struct class_1465f9120 *)this))->ctor(); return;
 }

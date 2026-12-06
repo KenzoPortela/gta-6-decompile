@@ -39,7 +39,7 @@ int32_t sub_143c37ec0(int32_t a1, void *a2, float a3, float a4, uint32_t a5, uin
         v1->f0x78_32 = v10;
         local_138 = *(uint128_t *)v3;
         ((struct class_14667b850 *)((struct class_14667b850 *)v1))->vf26(&local_138);
-        sub_140dbdf50(((struct s_140185da0_0 *)(local_e0)));
+        sub_140dbdf50(local_e0);
         *(uint8_t *)&local_e0[52] = *(uint8_t *)&local_e0[52] | 2;
         *(float_u *)local_e0 = a3;
         *(float_u *)&local_e0[4] = a4;
@@ -52,7 +52,7 @@ int32_t sub_143c37ec0(int32_t a1, void *a2, float a3, float a4, uint32_t a5, uin
         v12 = *(v256_u *)&local_e0[24];
         *(v256_u *)local_118 = *(v256_u *)local_e0;
         *(v256_u *)&local_118[24] = v12;
-        v13 = (struct s_143c37ec0_33 *)sub_140dbe000(v1, ((struct s_140057960_0 *)(local_118)));
+        v13 = (struct s_143c37ec0_33 *)sub_140dbe000(v1, local_118);
         if (v13 == NULL) {
             v2 = 0;
         } else {

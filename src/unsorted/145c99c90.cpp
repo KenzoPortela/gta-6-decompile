@@ -14,10 +14,10 @@ uint64_t sub_145c99c90(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_1468500c0));
+    v1 = *(ptr_u *)&g_1468500c0;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_1468500c0)), ((uint64_t)(sub_1422cf460)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_145c9bee0)), ((uint64_t)(sub_1422cf470)), ((uint64_t)(sub_140004380)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_1468500c0, sub_1422cf460);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_145c9bee0, sub_1422cf470, sub_140004380);
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_14130d300());
     }
     return (uint64_t)v1;

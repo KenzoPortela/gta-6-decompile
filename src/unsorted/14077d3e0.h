@@ -41,7 +41,7 @@ extern uint8_t g_1490982e0[];
 extern uint8_t g_1490982ec;
 extern uint8_t g_1490982f0[];
 
-void sub_14077d3e0(struct s_14077d3f0_0 *a1);
+int8_t sub_14077d3e0(struct s_14077d3f0_0 *a1);
 int8_t sub_14077d3f0(struct s_14077d3f0_0 *a1);
 
 #ifdef __cplusplus

@@ -56,7 +56,7 @@ void sub_14399f860(struct s_14399f860_0 *a1, float a2);
 __regs_t sub_14399f9b0(uint64_t a1, struct s_14399f9b0_1 *a2);
 __regs_t sub_14399fa10(uint64_t a1, void *a2);
 float sub_14399fa90(uint32_t a1);
-float sub_14399fad0(struct s_14399fad0_0 *a1, float a2);
+void sub_14399fad0(struct s_14399fad0_0 *a1, float a2);
 
 #ifdef __cplusplus
 }

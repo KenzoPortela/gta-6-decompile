@@ -26,7 +26,10 @@ int32_t class_146354b20__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
     v3 = *(ptr_u *)&g_14abb6918;
     v4 = v2 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((~v5 & v3->f0x30_32) == 0 && (v5 & 0x7fe0000) == (v2 & 0xfffe0000)) {
+    if ((~v5 & v3->f0x30_32) != 0) {
+        return 0;
+    }
+    if ((v5 & 0x7fe0000) == (v2 & 0xfffe0000)) {
         v6 = (void *)v3->f0x0_64;
         if (v6 != NULL) {
             v7 = (struct s_143739f40_33 *)sub_144f01400(*(uint32_u *)(v6 + v4 * v3->f0x8_32 + 156));

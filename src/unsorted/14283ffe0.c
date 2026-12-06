@@ -215,10 +215,10 @@ int32_t sub_14283ffe0(struct s_14283ffe0_0 *a1, struct s_14283ffe0_1 *a2)
         if (v24 == NULL) {
             v25 = __clobbered_r9;
         } else {
+            v25 = (__clobbered_r9 & 0xffffffffffffff00) | 1;
             if ((uint8_t)sub_1453d8250(v24, 1, 0, 1) != 0) {
                 return 0;
             }
-            v25 = (__clobbered_r9 & 0xffffffffffffff00) | 1;
         }
         if ((uint8_t)sub_144fe0120(a1, a2, 1, (v25 & 0xffffffffffffff00) | 1, 1, 1) != 0) {
             return 0;

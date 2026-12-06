@@ -6,21 +6,22 @@
 
 int8_t sub_1453348b0(uint32_t a1, void *a2, struct s_1453348b0_2 *a3, void *a4)
 {
-    uint64_t v1, v3;
-    struct s_1453348b0_32 *v2;
+    uint64_t v1, v2, v4;
+    struct s_1453348b0_32 *v3;
 
     if (a1 != 0) {
-        v1 = 0;
+        v1 = (uint64_t)a1 << 3;
+        v2 = 0;
         for (;;) {
-            v2 = *(ptr_u *)(a2 + v1);
-            if (v2 == NULL || v2->f0x8_32 != a3->f0x4_32) goto continue_b4;
-            v3 = VCALL(v2, 9)(v2, a4, a3, 1);
-            if ((uint8_t)v3 != 0) {
+            v3 = *(ptr_u *)(a2 + v2);
+            if (v3 == NULL || v3->f0x8_32 != a3->f0x4_32) goto continue_b4;
+            v4 = VCALL(v3, 9)(v3, a4, a3, 1);
+            if ((uint8_t)v4 != 0) {
                 return 1;
             }
         continue_b4:
-            v1 = v1 + 8;
-            if ((uint64_t)a1 << 3 == v1) {
+            v2 = v2 + 8;
+            if (v1 == v2) {
                 return 0;
             }
         }

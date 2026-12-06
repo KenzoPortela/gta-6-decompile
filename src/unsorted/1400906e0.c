@@ -4,7 +4,7 @@
 #include "unsorted/140006000.h"
 #include "unsorted/144f16e40.h"
 
-void sub_1400906e0(struct s_1400906e0_0 *a1, void *a2)
+int32_t sub_1400906e0(struct s_1400906e0_0 *a1, void *a2)
 {
     struct s_1400906e0_32 *v1;
     struct s_1400906e0_33 *v2;
@@ -20,6 +20,5 @@ void sub_1400906e0(struct s_1400906e0_0 *a1, void *a2)
     v5 = (void *)v1->f0x0_64;
     v6 = v1->f0x30_32;
     local_10 = *(uint128_u *)((void *)a1 + 16);
-    sub_144f16e40(a2, v5, v6, v3, v4, __unset(stack_30), __unset(stack_38));
-    return;
+    return sub_144f16e40(a2, v5, v6, v3, v4, __unset(stack_30), __unset(stack_38));
 }

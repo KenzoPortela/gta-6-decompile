@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_141015bb0_36 s_140096f50_41
+#define s_141015bb0_36 s_140096f50_37
 #define s_141015c60_32 s_140014250_35
 #define s_141015c60_33 s_140019090_34
 
@@ -57,7 +57,7 @@ struct s_141015bb0_0;
 
 extern uint8_t g_149fed2b8[];
 
-void sub_141015bb0(struct s_141015bb0_0 *a1);
+int8_t sub_141015bb0(struct s_141015bb0_0 *a1);
 int32_t sub_141015c60(void *a1, uint32_t a2, uint32_t a3, void *a4);
 
 #ifdef __cplusplus

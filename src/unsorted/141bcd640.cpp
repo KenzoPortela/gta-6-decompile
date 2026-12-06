@@ -6,22 +6,22 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_141bcd640(void)
+struct class_1463763a0 *sub_141bcd640(void)
 {
     struct class_1463763a0 *v1;
 
-    v1 = (struct class_1463763a0 *)sub_144d9c160(104);
+    v1 = (struct class_1463763a0 *)sub_144d9c160(104, 8);
     if (v1 != NULL) {
         ((struct class_1463763a0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 struct class_1463763a0 *class_1463763a0::ctor()
 {
     uint64_t v1, v2;
 
-    this->vt = ((struct class_1463763a0_vtbl *)((void *)&g_1463720d0));
+    this->vt = (void *)&g_1463720d0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
     }
@@ -55,7 +55,7 @@ struct class_1463763a0 *class_1463763a0::ctor()
         this->f0x33_32 = 0;
         this->f0x30_32 = 0;
     }
-    this->vt = ((struct class_1463763a0_vtbl *)((void *)&g_1463763a0));
+    this->vt = (void *)&g_1463763a0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
         sub_1455db994();
         v2 = *(uint64_u *)v1;

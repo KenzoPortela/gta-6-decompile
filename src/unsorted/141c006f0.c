@@ -51,7 +51,7 @@ void sub_141c006f0(struct s_141c006f0_0 *a1)
         sub_1414f5970(v4 + 5136, 0);
         v5 = a1->f0x18_64;
     } else {
-        if ((uint8_t)VCALL(a1, 86)(a1, v2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 86))(a1, v2)   != 0) {
             v6 = VCALL(a1, 87)(a1);
             *(uint64_u *)local_50 = v4;
             *(uint8_t *)&local_50[8] = 0;

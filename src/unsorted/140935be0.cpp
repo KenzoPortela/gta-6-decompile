@@ -9,9 +9,9 @@
 #include "unsorted/14501bb20.h"
 #include "unsorted/14501bbd0.h"
 
-void class_14619c870::vf7(uint64_t a2, uint32_t a3)
+int8_t class_14619c870::vf7(uint8_t a2, uint32_t a3)
 {
-    this->sub_140935bf0(__noarg, a3); return;
+    return this->sub_140935bf0(a2, a3);
 }
 
 int8_t class_14619c870::sub_140935bf0(uint64_t a2, uint64_t a3)

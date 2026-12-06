@@ -37,9 +37,9 @@ extern uint8_t g_14ab49324[];
 extern uint8_t g_14ab49330[];
 
 void sub_14509e250(struct s_14509e250_0 *a1, void *a2, struct s_14509e250_2 *a3, struct s_14509eb20_2 *a4, uint8_t a5, uint8_t a6);
-uint128_t sub_14509eac0(void *a1, void *a2);
-uint128_t sub_14509ead0(void *a1, void *a2);
-uint128_t sub_14509eaf0(void *a1, struct s_14509eaf0_1 *a2);
+void sub_14509eac0(void *a1, void *a2);
+void sub_14509ead0(void *a1, void *a2);
+void sub_14509eaf0(void *a1, struct s_14509eaf0_1 *a2);
 uint64_t sub_14509eb20(struct s_14509eb20_0 *a1, struct s_14509eb20_1 *a2, struct s_14509eb20_2 *a3, uint32_t a4, uint32_t a5);
 void sub_14509f440(struct s_14509f440_0 *a1, uint32_t a2);
 void sub_14509f450(struct s_14509f450_0 *a1, float a2);

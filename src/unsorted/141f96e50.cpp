@@ -10,7 +10,7 @@ int8_t class_146208640::vf28()
     float v2;
     uint8_t v3;
 
-    if ((uint8_t)this->vt->vf143(this)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf143)(this)   != 0) {
         return 0;
     }
     v1 = (struct s_141f96e50_32 *)this->f0x1a8_64;

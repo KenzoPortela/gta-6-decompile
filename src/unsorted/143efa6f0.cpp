@@ -4,12 +4,12 @@
 #include "unsorted/143efa500.h"
 #include "unsorted/144ffa950.h"
 
-void class_14655f650::vf9()
+uint64_t class_14655f650::vf9()
 {
-    sub_144ffb7c0(((struct s_140034e90_1 *)(this->f0x8_64)), 0); return;
+    return sub_144ffb7c0(this->f0x8_64, 0);
 }
 
-void class_14655f650::vf10()
+uint64_t class_14655f650::vf10()
 {
-    this->vf9(); return;
+    return this->vf9();
 }

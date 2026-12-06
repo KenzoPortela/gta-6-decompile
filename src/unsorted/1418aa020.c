@@ -252,7 +252,7 @@ float sub_1418aa430(struct class_14652e0f0 *a1)
     local_48 = v1;
     if ((uint8_t)sub_14151d8c0(&local_48, &local_58) != 0 || (a1->f0x821_8 & 0x20) == 0) {
         if ((a1->f0x839_8 & 2) != 0) {
-            ((void (*)(FD_ANYARGS))sub_1419e16e0)(a1,   &v2);
+            sub_1419e16e0(a1,   &v2);
             v3 = as_u32(as_f32((uint32_t)v2) + *(float_u *)(g_149298a04 + ((uint32_t)(sub_144dd7510(*(uint32_u *)(a1->f0x10_64 + 156)) != 0) << 5)));
         } else {
             v3 = *(uint32_u *)&g_149298a88;

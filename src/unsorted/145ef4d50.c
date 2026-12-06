@@ -6,7 +6,7 @@
 #include "unsorted/1438df7a0.h"
 #include "unsorted/1449c19a0.h"
 
-void sub_145ef4d50(uint64_t a1, struct s_145ef4d50_1 *a2)
+int32_t sub_145ef4d50(uint64_t a1, struct s_145ef4d50_1 *a2)
 {
     int32_t v1;
     uint8_t v2;
@@ -18,5 +18,5 @@ void sub_145ef4d50(uint64_t a1, struct s_145ef4d50_1 *a2)
     if (v1 == 0) {
         *(uint8_t *)&g_149095bb8 = 1;
     }
-    return;
+    return v1;
 }

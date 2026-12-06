@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/14322b940.h"
 
-uint128_t sub_14322b940(struct s_14322b940_0 *a1, void *a2)
+void sub_14322b940(struct s_14322b940_0 *a1, void *a2)
 {
-    uint128_t v1, v2, v3;
+    uint128_t v1, v2;
 
     if (a1->f0x338_32 != 3) {
         v1 = *(uint128_t *)((void *)a1 + 784);
@@ -13,7 +13,6 @@ uint128_t sub_14322b940(struct s_14322b940_0 *a1, void *a2)
             a1->f0xc4_8 = a1->f0xc4_8 | 8;
         }
     }
-    v3 = *(uint128_t *)a2;
-    *(uint128_t *)((void *)a1 + 784) = v3;
-    return v3;
+    *(uint128_t *)((void *)a1 + 784) = *(uint128_t *)a2;
+    return;
 }

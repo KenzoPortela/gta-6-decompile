@@ -32,7 +32,7 @@ extern uint64_t g_14999ab08;
 extern uint8_t g_14999ab10[];
 extern uint8_t g_14999ab70;
 
-void sub_145856ba0(struct s_145856ba0_0 *a1, struct s_145856ba0_1 *a2);
+uint64_t sub_145856ba0(struct s_145856ba0_0 *a1, struct s_145856ba0_1 *a2);
 void sub_145856bf0(struct s_145856bf0_0 *a1);
 void sub_145856c20(void *a1);
 void sub_145856c90(void);

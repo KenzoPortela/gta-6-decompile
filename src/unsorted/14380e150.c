@@ -4,7 +4,7 @@
 #include "unsorted/1410882f0.h"
 #include "unsorted/141088340.h"
 
-float sub_14380e150(struct s_14380e150_0 *a1, void *a2, void *a3)
+void sub_14380e150(struct s_14380e150_0 *a1, void *a2, void *a3)
 {
     struct s_14380e150_32 *v1;
     float v2;
@@ -20,5 +20,5 @@ float sub_14380e150(struct s_14380e150_0 *a1, void *a2, void *a3)
         v3 = 0;
     }
     *(uint32_u *)a3 = v3;
-    return as_f32((uint32_t)v3);
+    return;
 }

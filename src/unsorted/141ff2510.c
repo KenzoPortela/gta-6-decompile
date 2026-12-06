@@ -2,12 +2,11 @@
 #include "imports.h"
 #include "unsorted/141ff2510.h"
 #include "unsorted/1400b28f0.h"
-#include "unsorted/140551300.h"
+#include "unsorted/1409cc560.h"
 #include "unsorted/144f9fd70.h"
 #include "unsorted/1452fec40.h"
-#include "unsorted/1452feca0.h"
 
-int32_t sub_141ff2510(uint32_t a1, struct s_1452feca0_0 *a2, uint32_t a3)
+int32_t sub_141ff2510(uint32_t a1, struct class_1463c0040 *a2, uint32_t a3)
 {
     struct s_141ff2510_32 *v1;
     uint32_t v2;

@@ -16,7 +16,7 @@ uint64_t class_146197590::vf20(void *a2)
 
     v1 = *(uint128_t *)a2;
     local_28 = 0;
-    if ((uint8_t)this->vt->vf5(this, &local_28)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf5)(this, &local_28)   != 0) {
         v2 = (struct s_141f69390_32 *)sub_140655950(this->f0x20_32);
         if (v2 != NULL) {
             local_38 = v_shuffle32x4(v1, local_28, 0, 1, 6, 3);

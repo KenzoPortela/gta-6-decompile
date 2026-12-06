@@ -5,7 +5,7 @@
 #include "unsorted/1445636a0.h"
 #include "unsorted/145159970.h"
 
-void sub_144584410(struct s_144584410_0 *a1)
+uint64_t sub_144584410(struct s_144584410_0 *a1)
 {
     void *v1, *v3;
     struct s_144584410_32 *v2, *v4;
@@ -14,7 +14,7 @@ void sub_144584410(struct s_144584410_0 *a1)
     sub_14515adb0(v1);
     v2 = (struct s_144584410_32 *)a1->f0x30_64;
     if (v2 != NULL) {
-        if ((uint32_t)VCALL(v2, 3)(v2)   == 6) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2)   == 6) {
             sub_144564d40(a1->f0x30_64);
         }
     }
@@ -27,5 +27,5 @@ void sub_144584410(struct s_144584410_0 *a1)
     if (v4 != NULL) {
         VCALL(v4, 24)(v4, 1);
     }
-    sub_14515ada0(v3); return;
+    return sub_14515ada0(v3);
 }

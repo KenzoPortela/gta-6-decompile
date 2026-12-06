@@ -12,14 +12,15 @@ void class_1465b8df0::vf4()
 
 void sub_1407a3970(uint32_t a1, void *a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a1 != 0) {
-        v1 = 0;
+        v1 = (uint64_t)a1 << 3;
+        v2 = 0;
         for (;;) {
-            sub_144205320(((struct s_1411009e0_32 *)(*(uint64_u *)(((char *)(a2)) + v1))));
-            v1 = v1 + 8;
-            if ((uint64_t)a1 << 3 == v1) break;
+            sub_144205320(((struct s_1411009e0_32 *)(*(uint64_u *)(((char *)(a2)) + v2))));
+            v2 = v2 + 8;
+            if (v1 == v2) break;
         }
     }
     return;

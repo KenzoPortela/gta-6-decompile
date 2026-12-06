@@ -32,7 +32,9 @@ int8_t vf1(uint64_t a2, struct s_1442f0bd0_2 *a3, void *a4); struct class_1465ca
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465ca980) == 24, "");
 
-void sub_1442f0ba0(void);
+struct class_1465ca980;
+
+struct class_1465ca980 *sub_1442f0ba0(void);
 
 #ifdef __cplusplus
 }

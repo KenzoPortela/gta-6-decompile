@@ -47,7 +47,7 @@ int32_t class_146511430::vf124()
     if (v2 == NULL) {
         v5 = 0;
     } else {
-        ((uint64_t (*)(FD_ANYARGS))sub_145334d30)(v2,   &v6);
+        sub_145334d30(v2,   &v6);
         v7 = sub_1450487e0(v2);
         v8 = sub_145334cd0(v2);
         v9 = sub_145334d00(v2);
@@ -72,7 +72,7 @@ int32_t class_146511430::vf124()
             *(ptr_u *)&local_78[8] = (void *)sub_141f703c0;
             *(ptr_u *)&local_78[16] = (void *)sub_140004380;
             *(ptr_u *)&local_78[24] = (void *)sub_140004380;
-            if (as_f32((uint32_t)sub_14506ccf0(v3, ((struct s_140007b80_0 *)(local_78)))) > 0.0f) {
+            if (as_f32((uint32_t)sub_14506ccf0(v3, local_78)) > 0.0f) {
                 return (uint64_t)v4;
             }
         }

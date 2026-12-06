@@ -153,9 +153,9 @@ void sub_140869560(struct s_140869560_0 *a1, struct s_140869770_3 *a2, uint64_t 
 void sub_1408695a0(struct s_1408695a0_0 *a1, uint8_t a2, struct s_140ed3180_1 *a3, struct s_140869770_3 *a4, uint64_t a5);
 int8_t sub_140869680(struct s_140869680_0 *a1);
 void sub_1408696a0(struct s_1408696a0_0 *a1);
-float sub_140869730(struct s_140869730_0 *a1, float a2);
+void sub_140869730(struct s_140869730_0 *a1, float a2);
 struct s_140869770_0 *sub_140869770(struct s_140869770_0 *a1, uint8_t a2, struct s_140ed3180_1 *a3, struct s_140869770_3 *a4, uint64_t a5, uint64_t a6);
-uint128_t sub_1408698d0(struct s_1408698d0_0 *a1, void *a2);
+void sub_1408698d0(struct s_1408698d0_0 *a1, void *a2);
 struct s_140869920_0 *sub_140869920(struct s_140869920_0 *a1);
 int8_t sub_140869af0(struct s_140869af0_0 *a1);
 

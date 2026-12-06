@@ -5,7 +5,7 @@
 #include "unsorted/14546c910.h"
 #include "unsorted/145939870.h"
 
-uint64_t sub_14593a360(struct class_146670a50 *a1, uint32_t a2)
+void sub_14593a360(struct class_146670a50 *a1, uint32_t a2)
 {
     uint32_t v1;
 
@@ -15,5 +15,5 @@ uint64_t sub_14593a360(struct class_146670a50 *a1, uint32_t a2)
     } else {
         v1 = a2;
     }
-    return sub_14546c910(a1, v1);
+    sub_14546c910(a1, v1); return;
 }

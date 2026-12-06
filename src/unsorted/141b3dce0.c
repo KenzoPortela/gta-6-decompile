@@ -10,29 +10,25 @@
 #include "unsorted/141548900.h"
 #include "unsorted/144d9a260.h"
 
-void sub_141b3dce0(void)
+int32_t sub_141b3dce0(void)
 {
+    uint32_t v1;
+
     *(uint8_t *)&g_14a9f3c80 = 1;
     *(uint8_t *)&g_14a9f49d6 = 1;
     sub_141b3dd10();
     sub_141b3dd50();
-    *(uint32_u *)&g_149e2fe70 = *(uint32_u *)&g_14abbef40;
-    return;
+    v1 = *(uint32_u *)&g_14abbef40;
+    *(uint32_u *)&g_149e2fe70 = v1;
+    return v1;
 }
 
-float sub_141b3dd10(void)
+void sub_141b3dd10(void)
 {
-    uint32_t v1;
-    float v2;
-
-    if (!(0.1f >= *(float_u *)&g_14ab46204)) {
-        v1 = 0x3dcccccd;
-    } else {
-        v2 = *(float_u *)&g_14aa484bc;
-        *(float_u *)&g_14aa488f8 = f32_fma(v2, 1000.0f, *(float_u *)&g_14aa488f8);
-        v1 = as_u32(v2);
+    if (0.1f >= *(float_u *)&g_14ab46204) {
+        *(float_u *)&g_14aa488f8 = f32_fma(*(float_u *)&g_14aa484bc, 1000.0f, *(float_u *)&g_14aa488f8);
     }
-    return as_f32(v1);
+    return;
 }
 
 void sub_141b3dd50(void)

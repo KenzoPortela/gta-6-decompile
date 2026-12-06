@@ -23,7 +23,7 @@ extern v128_t g_149251620;
 extern uint64_t g_149251630;
 extern uint32_t g_149251640;
 
-void sub_140803420(struct s_140803430_0 *a1);
+int32_t sub_140803420(struct s_140803430_0 *a1);
 int32_t sub_140803430(struct s_140803430_0 *a1);
 int8_t sub_1408035a0(uint64_t a1, void *a2, void *a3);
 

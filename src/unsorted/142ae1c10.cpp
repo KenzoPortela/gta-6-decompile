@@ -8,7 +8,7 @@ uint128_t class_1463248d0::vf21(void *a2, void *a3, void *a4)
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19;
 
     v1 = *(uint128_t *)a2;
-    v2 = *(uint128_t *)(((char *)((void *)this)) + 32);
+    v2 = *(uint128_t *)((void *)this + 32);
     v3 = v_fmul32x4(v1, u128(0x3f22f9833f22f983, 0x3f22f9833f22f983));
     v4 = (v3 & u128(0x8000000080000000, 0x8000000080000000)) | u128(0x3f0000003f000000, 0x3f0000003f000000);
     v5 = v_ftosi_rtz32x4(v_fadd32x4(v3, v4));

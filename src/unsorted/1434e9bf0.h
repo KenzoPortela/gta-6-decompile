@@ -3,15 +3,15 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1434e9ef0_0 s_1401774e0_36
-#define s_1434e9fc0_0 s_1401774e0_36
-#define s_1434ea0d0_0 s_1401774e0_36
-#define s_1434ea110_0 s_1401774e0_36
-#define s_1434ea1a0_0 s_1401774e0_36
 #define s_1434ea1a0_2 s_140001440_32
 #define s_1434ea1a0_32 s_140003340_34
 
 #define s_1434ea0d0_32 class_14632f570
+#define s_1434e9ef0_0 class_1463ca1c0
+#define s_1434e9fc0_0 class_1463ca1c0
+#define s_1434ea0d0_0 class_1463ca1c0
+#define s_1434ea110_0 class_1463ca1c0
+#define s_1434ea1a0_0 class_1463ca1c0
 #define s_1434ea580_0 class_146413bc0
 #define s_1434e9c90_32 class_146628a10
 #define s_1434e9d60_32 class_146628a10

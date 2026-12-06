@@ -18,7 +18,7 @@ void sub_1419682a0(struct s_1419682a0_0 *a1)
 {
     void *v1;
 
-    a1->f0x710_32 = 0;
+    (void)(atomic_xchg32((uint64_t)&a1->f0x710_32, 0));
     v1 = (void *)a1->f0x2148_64;
     if (v1 == NULL) {
         return;
@@ -49,7 +49,10 @@ void sub_141968300(uint32_t a1)
     v1 = *(ptr_u *)&g_14abb6918;
     v2 = a1 & 0x1ffff;
     v3 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2));
-    if ((~v3 & v1->f0x30_32) != 0 || (v3 & 0x7fe0000) != (a1 & 0xfffe0000)) {
+    if ((~v3 & v1->f0x30_32) != 0) {
+        return;
+    }
+    if ((v3 & 0x7fe0000) != (a1 & 0xfffe0000)) {
         return;
     }
     v4 = (void *)v1->f0x0_64;

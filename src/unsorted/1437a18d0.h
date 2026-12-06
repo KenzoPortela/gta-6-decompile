@@ -36,9 +36,11 @@ struct class_1465061c0 {
 struct class_1465061c0 * ctor_2(); void ctor(); void sub_145a6ed20();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1465061c0) == 1041, "");
+_Static_assert(sizeof(struct class_1465061c0) == 1641, "");
 
-void sub_1437a18d0(void);
+struct class_1465061c0;
+
+struct class_1465061c0 *sub_1437a18d0(void);
 
 #ifdef __cplusplus
 }

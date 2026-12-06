@@ -9,10 +9,10 @@ void sub_1455a4e10(struct s_1455a4e10_0 *a1)
 {
     struct s_1455a4e10_32 *v1, *v2, *v5, *v6;
     struct s_1455a4e10_33 *v3, *v4, *v12;
-    uint64_t v7, v10, v11, v13, v15;
+    uint64_t v7, v10, v11, v13, v14, v16;
     void *v8;
     uint32_t v9;
-    bool v14;
+    bool v15;
 
     v1 = (struct s_1455a4e10_32 *)a1->f0x1020_64;
     if (v1 != NULL) {
@@ -29,12 +29,12 @@ void sub_1455a4e10(struct s_1455a4e10_0 *a1)
             v11 = *(uint64_u *)v10;
             while ((~v11 & 0xffff00000000) != 0) {
                 v12 = v8 + (uint16_t)(v11 >> 32) * v9;
-                v13 = *(uint64_u *)v10;
-                v14 = v11 == v13;
-                *(uint64_u *)v10 = v14 ? (uint32_t)(v11 + 1) | ((v11 & 0xffff000000000000) + 0xffff000000000000) | ((uint64_t)*(uint16_u *)v12 << 32) : v13;
-                v15 = v14 ? v11 : v13;
-                if (v11 == v13) goto L_b8;
-                v11 = v15;
+                v13 = (uint32_t)(v11 + 1) | ((v11 & 0xffff000000000000) + 0xffff000000000000) | ((uint64_t)*(uint16_u *)v12 << 32);
+                v14 = atomic_cas64(v10, v11, v13);
+                v15 = v11 == v14;
+                v16 = v15 ? v11 : v14;
+                if (v11 == v14) goto L_b8;
+                v11 = v16;
             }
             v12 = NULL;
         L_b8:

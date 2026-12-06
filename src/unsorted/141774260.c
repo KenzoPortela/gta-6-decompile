@@ -72,7 +72,7 @@ int8_t sub_141774260(struct s_141774260_0 *a1, uint8_t a2)
         v11 = (struct s_141774260_35 *)v10->f0x20_64;
         if (v11 != NULL) {
             v12 = (struct s_1454d6310_0 *)v11->f0x28_64;
-            if (v12 != NULL) goto L_b16;
+            if (v12 != NULL) goto L_b17;
         }
     }
     v13 = *(ptr_u *)sub_140216ca0(v9, 0x926b7841, 1);
@@ -87,7 +87,7 @@ int8_t sub_141774260(struct s_141774260_0 *a1, uint8_t a2)
     if (v12 == NULL) {
         return 0;
     }
-L_b16:
+L_b17:
     v15 = sub_1454d6310(v12);
     if ((uint8_t)v15 != 0) {
         return 1;

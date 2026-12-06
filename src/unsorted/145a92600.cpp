@@ -3,8 +3,8 @@
 #include "unsorted/145a92600.h"
 #include "unsorted/1407dd420.h"
 
-void class_1463013b0::vf5()
+int8_t class_1463013b0::vf5()
 {
-    this->f0x78_8 = 1;
-    return;
+    struct class_1463013b0 *self = this;
+    return atomic_xchg8((uint64_t)&self->f0x78_8, 1);
 }

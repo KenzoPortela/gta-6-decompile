@@ -123,9 +123,9 @@ extern uint8_t g_148fca268[];
 extern uint8_t g_148fca284[];
 extern uint8_t g_148fca288[];
 
-uint64_t sub_14557f9d0(uint32_t a1);
-uint64_t sub_145580080(uint32_t a1);
-uint64_t sub_145580730(uint32_t a1);
+void sub_14557f9d0(uint32_t a1);
+void sub_145580080(uint32_t a1);
+void sub_145580730(uint32_t a1);
 
 #ifdef __cplusplus
 }

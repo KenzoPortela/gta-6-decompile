@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1455db3b0.h"
 
-uint128_t sub_1455db3b0(void *a1, void *a2, void *a3)
+void sub_1455db3b0(void *a1, void *a2, void *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25, v26, v27;
@@ -39,5 +39,5 @@ uint128_t sub_1455db3b0(void *a1, void *a2, void *a3)
         v16 = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v27, v27), v26), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v27, v27), v23);
     }
     *(uint128_t *)a1 = v16;
-    return v16;
+    return;
 }

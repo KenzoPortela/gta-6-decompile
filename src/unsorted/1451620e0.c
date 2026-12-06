@@ -7,7 +7,7 @@ int32_t sub_1451620e0(uint32_t a1)
 {
     struct s_1451620e0_32 *v1;
     uint32_t v2;
-    uint64_t v3, v5;
+    uint64_t v3, v5, v6;
     void *v4;
 
     v1 = (struct s_1451620e0_32 *)sub_145162130(a1);
@@ -19,15 +19,16 @@ int32_t sub_1451620e0(uint32_t a1)
         v3 = __clobbered_rcx;
     } else {
         v4 = (void *)v1->f0x30_64;
-        v5 = 0;
+        v5 = (uint64_t)v2 << 3;
+        v6 = 0;
         v3 = __clobbered_rcx;
         do {
             v3 = (v3 & 0xffffffffffffff00) | 1;
-            if (*(int8_t *)(*(uint64_u *)(v4 + v5) + 249) >= 0) {
+            if (*(int8_t *)(*(uint64_u *)(v4 + v6) + 249) >= 0) {
                 return v3;
             }
-            v5 = v5 + 8;
-        } while ((uint64_t)v2 << 3 != v5);
+            v6 = v6 + 8;
+        } while (v5 != v6);
     }
     if (v1->f0x3c_32 != 0) {
         return (v3 & 0xffffffffffffff00) | 1;

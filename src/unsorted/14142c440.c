@@ -5,7 +5,7 @@
 #include "unsorted/14065fea0.h"
 #include "unsorted/14065fec0.h"
 
-void *sub_14142c440(void *a1, uint64_t a2)
+void *sub_14142c440(void *a1, void *a2)
 {
     uint8_t local_18[8];
 

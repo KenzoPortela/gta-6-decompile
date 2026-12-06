@@ -8,15 +8,17 @@
 void sub_145e58340(struct s_145e58340_0 *a1)
 {
     struct s_145e58340_32 *v1;
-    struct s_145e58340_33 *v2, *v3;
+    void *v2;
+    struct s_145e58340_33 *v3, *v4;
 
     v1 = (struct s_145e58340_32 *)a1->f0x50_64;
-    v2 = (struct s_145e58340_33 *)sub_140d41ac0(v1->f0x268_64, (void *)v1 + 384);
-    sub_140f6b790((void *)v1 + 112, (void *)v2 + 24);
-    v3 = (struct s_145e58340_33 *)(a1->f0x58_64 + 64);
-    v2->f0x0_64 = v3->f0x0_64;
-    v2->f0x8_64 = (uint64_t)v3;
-    *(ptr_u *)(v3->f0x0_64 + 8) = v2;
-    v3->f0x0_64 = (uint64_t)v2;
+    v2 = (void *)v1 + 112;
+    v3 = (struct s_145e58340_33 *)sub_140d41ac0(v1->f0x268_64, (void *)v1 + 384);
+    sub_140f6b790(v2, (void *)v3 + 24);
+    v4 = (struct s_145e58340_33 *)(a1->f0x58_64 + 64);
+    v3->f0x0_64 = v4->f0x0_64;
+    v3->f0x8_64 = (uint64_t)v4;
+    *(ptr_u *)(v4->f0x0_64 + 8) = v3;
+    v4->f0x0_64 = (uint64_t)v3;
     return;
 }

@@ -1,11 +1,11 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/145da8580.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140c300b0.h"
 #include "unsorted/14207e240.h"
 
-void *class_146534870::vf5(uint64_t a2, struct s_140003ab0_36 *a3)
+void *class_146534870::vf5(uint64_t a2, struct s_140001140_32 *a3)
 {
     void *v1;
     float v2, v3;

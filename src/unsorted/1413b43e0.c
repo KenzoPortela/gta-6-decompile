@@ -22,9 +22,8 @@ int32_t sub_1413b43f0(uint32_t a1, struct s_1413b4470_0 *a2)
     if (v1->f0x28_32 != a1) {
         v2 = 19;
     } else {
-        v3 = v1->f0xed_8;
+        v3 = atomic_cas8((uint64_t)&v1->f0xed_8, 5, 6);
         v4 = v3 == 5;
-        v1->f0xed_8 = v4 ? 6 : v3;
         if ((uint8_t)((uint8_t)(v4 ? (rax & 0xffffffffffffff00) | 5 : (rax & 0xffffffffffffff00) | v3) - 5) > 1) {
             v2 = 21;
         } else {

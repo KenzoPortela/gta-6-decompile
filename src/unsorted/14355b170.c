@@ -68,7 +68,7 @@ void sub_14355b170(struct s_14355b170_0 *a1, struct s_14355b170_1 *a2, uint32_t 
     } else {
         v7 = 0;
     }
-    v8 = (struct s_14355b170_32 *)class_1462e6510__vf21((struct class_1462e6510 *)a2);
+    v8 = (struct s_14355b170_32 *)class_1462e6510__vf21((struct class_1462e6510 *)a2, 0, 0);
     if (v8 == NULL) {
         return;
     }

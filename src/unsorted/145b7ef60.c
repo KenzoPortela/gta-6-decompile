@@ -23,17 +23,12 @@ void sub_145b7ef60(struct s_145b7ef60_0 *a1, uint128_t a2)
     return;
 }
 
-uint128_t sub_145b7efc0(struct s_141971180_0 *a1, uint128_t a2)
+void sub_145b7efc0(struct s_141971180_0 *a1, uint128_t a2)
 {
-    uint128_t v1;
-
-    if (!(as_f32((uint32_t)a2) >= 0.0f)) {
-        v1 = 0;
-    } else {
+    if (as_f32((uint32_t)a2) >= 0.0f) {
         if (100.0f >= as_f32((uint32_t)a2)) {
-            return sub_141971180(a1, insert128(a2, as_u32(as_f32((uint32_t)a2) * *(float_u *)(sub_144df8430(a1) + 56)), 0, 32), 0);
+            sub_141971180(a1, insert128(a2, as_u32(as_f32((uint32_t)a2) * *(float_u *)(sub_144df8430(a1) + 56)), 0, 32), 0); return;
         }
-        v1 = 0x42c80000;
     }
-    return v1;
+    return;
 }

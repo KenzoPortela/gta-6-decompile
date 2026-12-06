@@ -3,7 +3,7 @@
 #include "unsorted/145116f90.h"
 #include "unsorted/140006c10.h"
 
-uint128_t sub_145116f90(struct s_145116f90_0 *a1, void *a2, void *a3)
+void sub_145116f90(struct s_145116f90_0 *a1, void *a2, void *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
 
@@ -23,5 +23,5 @@ uint128_t sub_145116f90(struct s_145116f90_0 *a1, void *a2, void *a3)
     *(uint128_t *)(a3 + 16) = v_shuffle32x4(v10, v_shuffle32x4(v11, v12, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)(a3 + 32) = v_shuffle32x4(v12, v_shuffle32x4(v10, v11, 0, 5, 2, 3), 4, 5, 2, 3);
     *(uint128_t *)(a3 + 48) = v4;
-    return v4;
+    return;
 }

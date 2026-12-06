@@ -31,7 +31,7 @@ void sub_140c3df80(struct class_1465cf1b0 *a1)
         *(uint64_u *)&local_58[16] = v3->f0x10_64;
         *(uint8_t *)&local_58[24] = v3->f0x18_8;
         sub_144fb8210(local_58, local_38, 0);
-        sub_1404ddea0(v2, local_38);
+        sub_1404ddea0(v2, local_38, 0);
     }
     if (a1->f0x64_32 != 1) {
         v4 = (void *)a1 + 80;

@@ -75,7 +75,7 @@ _Static_assert(sizeof(struct class_1464edfb0_vtbl) == 104, "");
     uint8_t _pad_0x84[4];
 struct class_1464edfb0 { union { struct class_1464edfb0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1464edfb0 
 #ifdef __cplusplus
-int32_t vf9(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3); int8_t sub_14118ae80(struct class_14665f830 *a2, struct s_1400016d0_33 *a3, struct s_1411897c0_34 *a4, uint8_t a5); int8_t vf6(struct s_1411897c0_1 *a2, uint64_t a3); struct class_1464edfb0 * vf0(uint32_t a2); void sub_14118a140(void *a2, struct s_1400016d0_33 *a3, struct s_1400016d0_33 *a4, uint64_t a5);
+int32_t vf9(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3); int8_t vf6(struct s_1411897c0_1 *a2, uint64_t a3); struct class_1464edfb0 * vf0(uint32_t a2); void sub_14118a140(void *a2, struct s_1400016d0_33 *a3, struct s_1400016d0_33 *a4, uint64_t a5); void sub_14118ae80(struct class_14665f830 *a2, struct s_1400016d0_33 *a3, struct s_1411897c0_34 *a4, uint8_t a5);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1464edfb0) == 136, "");

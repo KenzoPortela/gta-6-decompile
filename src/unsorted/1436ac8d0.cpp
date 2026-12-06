@@ -12,7 +12,7 @@
 
 int32_t class_1464be1d0::vf55(void *a2)
 {
-    uint32_t v1;
+    uint32_t v1, v4;
     struct s_14034d770_0 *v2;
     uint8_t v3;
 
@@ -20,13 +20,14 @@ int32_t class_1464be1d0::vf55(void *a2)
     if (v1 != 0) {
         v2 = (struct s_14034d770_0 *)sub_144d9f7c0(*(uint32_u *)(*(uint64_u *)a2 + 156));
         v3 = (*(uint32_u *)&g_14abbef40 <= v1) & (v2 != NULL);
+        v4 = ((uint64_t)v1 & 0xffffffffffffff00) | v3;
         if (v3 == 1) {
             if ((uint8_t)sub_1436ac9d0(v2) != 0) {
                 return 0;
             }
         }
         this->f0x984_32 = 0;
-        return ((uint64_t)v1 & 0xffffffffffffff00) | v3;
+        return v4;
     }
     return 0;
 }

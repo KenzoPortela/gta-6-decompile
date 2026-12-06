@@ -7,7 +7,7 @@
 #include "unsorted/144c049e0.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_144bf7b40(struct s_144bf7b40_0 *a1)
+uint64_t sub_144bf7b40(struct s_144bf7b40_0 *a1)
 {
     struct s_144bf7b40_32 *v1;
     uint32_t v2;
@@ -21,5 +21,5 @@ void sub_144bf7b40(struct s_144bf7b40_0 *a1)
     v2 = v1->f0x8_32;
     local_18 = v1->f0x0_64;
     sub_144c049e0(&local_18, v2);
-    sub_144d9dab0(&g_14aad44e0); return;
+    return sub_144d9dab0(&g_14aad44e0);
 }

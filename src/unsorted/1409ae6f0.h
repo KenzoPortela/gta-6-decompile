@@ -28,7 +28,7 @@ void sub_1409ae830(void *a1, void *a2);
 void sub_1409ae850(struct s_1409ae850_0 *a1, struct s_1409ae870_0 *a2);
 int32_t sub_1409ae870(struct s_1409ae870_0 *a1);
 int32_t sub_1409ae9b0(void *a1, void *a2);
-int8_t sub_1409aea00(uint32_t a1, void *a2);
+void sub_1409aea00(uint32_t a1, void *a2);
 int32_t sub_1409aea70(void *a1);
 void *sub_1409aea90(void *a1);
 

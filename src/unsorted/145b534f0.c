@@ -9,8 +9,8 @@
 
 struct s_145b534f0_0 *sub_145b534f0(struct s_145b534f0_0 *a1, void *a2, uint32_t a3, uint8_t a4)
 {
-    uint64_t v1;
-    struct s_145b535e0_0 *v2;
+    uint64_t v1, v2;
+    struct s_145b535e0_0 *v3;
 
     a1->f0x8_64 = (uint64_t)a1 + 16;
     a1->f0x0_64 = 4;
@@ -18,13 +18,14 @@ struct s_145b534f0_0 *sub_145b534f0(struct s_145b534f0_0 *a1, void *a2, uint32_t
         v1 = 0;
     } else {
         v1 = a3;
+        v2 = v1 << 3;
         sub_145b53570(a1, a3);
-        memcpy(a1->f0x8_64, a2, v1 << 3);
+        memcpy(a1->f0x8_64, a2, v2);
         a1->f0x4_32 = a3;
     }
     if (a4 != 0) {
-        v2 = (struct s_145b535e0_0 *)a1->f0x8_64;
-        sub_145b535e0(v2, (void *)v2 + (v1 << 3), v1);
+        v3 = (struct s_145b535e0_0 *)a1->f0x8_64;
+        sub_145b535e0(v3, (void *)v3 + (v1 << 3), v1);
     }
     return a1;
 }

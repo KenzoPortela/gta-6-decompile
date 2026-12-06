@@ -5,9 +5,9 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_142a5ec10_0 s_140964080_52
 #define s_142a5ec10_32 s_140964080_53
-#define s_142a5ec10_35 s_140096f50_134
+#define s_142a5ec10_35 s_140096f50_129
 #define s_142a5ec10_36 s_1421775c9_0
-#define s_142a5ec10_37 s_140096f50_134
+#define s_142a5ec10_37 s_140096f50_129
 
 struct s_142a5ec10_33 {
     uint8_t _pad_0x0[32];

@@ -82,7 +82,6 @@ extern "C" {
 #define s_1445ad770_1 s_14010ff10_33
 #define s_1445ad910_2 s_1445ad770_1
 #define s_141725940_0 s_140343780_0
-#define s_140343780_0 s_140095400_0
 
 #define FD_SLOTS_class_146635aa0 FD_SLOTS_class_146639ac0
 struct class_146635aa0_vtbl { FD_SLOTS_class_146635aa0 } __attribute__((packed));
@@ -187,7 +186,7 @@ _Static_assert(sizeof(struct class_146635aa0) == 272, "");
     uint8_t _pad_0x24[4]; \
     uint64_t f0x28_64; \
     uint64_t f0x30_64; \
-    union { uint64_t f0x38_64; struct class_146635d30 *f0x38_p; }; \
+    uint64_t f0x38_64;  \
     union { uint64_t f0x40_64; struct class_146635ae8 *f0x40_p; }; \
     uint64_t f0x48_64; \
     uint64_t f0x50_64;  \
@@ -482,7 +481,7 @@ struct class_146638570;
 struct class_146638630;
 struct class_1466386c0;
 struct class_146639ab0;
-struct s_140095400_0;
+struct s_140343780_0;
 struct s_1419065c0_1;
 struct s_1445a0890_0;
 struct s_1419065c0_1;
@@ -541,16 +540,16 @@ void sub_1445a20b0(struct s_1445a20b0_0 *a1);
 void sub_1445a20c0(struct s_141725940_0 *a1, struct s_1445a20c0_1 *a2);
 void sub_1445a2400(void *a1, uint64_t a2);
 void *sub_1445a25d0(uint64_t a1, uint64_t a2, uint32_t a3);
-void sub_1445a2690(void);
-int32_t sub_1445a2750(struct class_146635aa0 *a1, void *a2, uint16_t a3, uint16_t a4);
-int32_t sub_1445a30d0(struct class_146635aa0 *a1);
+uint64_t sub_1445a2690(void);
+void sub_1445a2750(struct class_146635aa0 *a1, void *a2, uint16_t a3, uint16_t a4);
+void sub_1445a30d0(struct class_146635aa0 *a1);
 void sub_1445a30e0(struct class_146635aa0 *a1, uint32_t a2, uint32_t a3);
 void sub_1445a3270(struct class_146635aa0 *a1, uint64_t a2, uint32_t a3);
 void sub_1445a33b0(struct class_146635aa0 *a1, uint64_t a2, uint32_t a3, uint64_t a4, uint16_t a5);
 void sub_1445a35f0(struct s_1445a35f0_0 *a1, uint8_t a2);
-uint64_t sub_1445a4070(struct class_146635aa0 *a1, uint32_t a2, uint64_t a3);
-int32_t sub_1445a4240(struct class_146635aa0 *a1, uint16_t a2, uint16_t a3, uint32_t a4);
-int32_t sub_1445a4330(uint64_t a1, void *a2, uint32_t a3, uint16_t a4);
+void sub_1445a4070(struct class_146635aa0 *a1, uint32_t a2, uint64_t a3);
+void sub_1445a4240(struct class_146635aa0 *a1, uint16_t a2, uint16_t a3, uint16_t a4);
+void sub_1445a4330(uint64_t a1, void *a2, uint32_t a3, uint16_t a4);
 void sub_1445a4350(struct class_146635aa0 *a1, uint64_t a2, uint32_t a3, uint32_t a4);
 void sub_1445a4580(struct class_146635aa0 *a1);
 void sub_1445a4da0(struct s_1445a4da0_0 *a1);

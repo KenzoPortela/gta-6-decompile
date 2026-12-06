@@ -139,9 +139,9 @@ void sub_140a142e0(struct s_140a142e0_0 *a1, void *a2, void *a3, void *a4);
 void sub_140a14330(struct s_140a14330_0 *a1, void *a2);
 uint128_t sub_140a14430(struct s_140a14430_0 *a1, uint128_t a2, uint128_t a3);
 void sub_140a145d0(struct class_1466ab240 *a1, struct s_140a145d0_1 *a2, void *a3);
-uint64_t sub_140a147c0(struct s_144ec2da0_0 *a1, uint128_t a2, uint32_t a3);
+void sub_140a147c0(struct s_144ec2da0_0 *a1, uint128_t a2, uint32_t a3);
 void sub_140a14850(struct s_144ec2da0_0 *a1, uint128_t a2, uint32_t a3);
-uint128_t sub_140a148e0(struct class_1466ab240 *a1, void *a2, void *a3, void *a4);
+void sub_140a148e0(struct class_1466ab240 *a1, void *a2, void *a3, void *a4);
 void sub_140a14bf0(struct class_1466ab240 *a1, struct s_140a14bf0_1 *a2, uint128_t a3, void *a4);
 
 #ifdef __cplusplus

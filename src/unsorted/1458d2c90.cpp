@@ -8,14 +8,16 @@
 #include "unsorted/14548f140.h"
 #include "unsorted/1400773e0.h"
 
-void class_1465bf920::vf9()
+uint64_t class_1465bf920::vf9()
 {
-    sub_1458d2cc0(this);
+    uint64_t v1;
+
+    v1 = sub_1458d2cc0(this);
     if (this->f0x58_64 == 0) {
         this->f0x30_32 = 2;
-        sub_141484dd0(((struct s_140007f80_0 *)(this))); return;
+        return sub_141484dd0(this);
     }
-    return;
+    return v1;
 }
 
 int32_t sub_1458d2cc0(struct class_1465bf920 *a1)
@@ -33,10 +35,10 @@ int32_t sub_1458d2cc0(struct class_1465bf920 *a1)
             v3 = a1->f0x60_64;
         }
         if (v3 != 0) {
-            ((struct class_1466c7160 *)(a1))->sub_141a8e410(v3);
+            ((struct class_1466c7160 *)(a1))->sub_141a8e410();
             v1 = (struct s_1458d2cc0_32 *)a1->f0x58_64;
         }
-        sub_14548f140(v1->f0x1dc_32, ((void *)(v1->f0x1e0_64)), 83, ((char *)((void *)a1)) + 112);
+        sub_14548f140(v1->f0x1dc_32, v1->f0x1e0_64, 83, (void *)a1 + 112);
         v2 = 1;
     }
     a1->f0x30_32 = v2;

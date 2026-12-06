@@ -115,14 +115,14 @@ void sub_14012afe0(struct s_14012afe0_0 *a1, struct s_14012afe0_1 *a2)
         if ((uint8_t)sub_14501bbd0(a1->f0x14f0_32, a1->f0x1540_8) != 0) {
             if ((uint8_t)sub_14501bbd0(a1->f0xfc0_32, a1->f0x1010_8) == 0) {
                 if (v25 == 0 || ((v25 & 0xfffffffd) == 5 && v24 == 0)) {
-                    sub_141b3dfc0();
+                    ((void (*)(FD_ANYARGS))sub_141b3dfc0)();
                 }
             }
         }
     }
     v26 = (void *)a1 + 5264;
     if ((uint8_t)sub_14501bbd0(a1->f0x14f0_32, a1->f0x1540_8) != 0) {
-        sub_1422341a0();
+        ((void (*)(FD_ANYARGS))sub_1422341a0)();
         a1->f0x15b4_32 = *(uint32_u *)&g_14abbef40;
         sub_143519f00(v26, 0);
     }

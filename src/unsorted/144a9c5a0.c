@@ -38,7 +38,7 @@ void sub_144a9c5a0(struct s_144a9c5a0_0 *a1, void *a2, void *a3, uint8_t a4, uin
         if ((uint64_t)v3 == 0) {
             v5 = 0;
         } else {
-            ((uint64_t (*)(FD_ANYARGS))sub_140350170)(local_58,   &v5);
+            sub_140350170(local_58,   &v5);
         }
     }
     local_48 = *(uint128_t *)a3;

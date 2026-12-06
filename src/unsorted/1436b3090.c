@@ -6,13 +6,13 @@
 #include "unsorted/140d6b460.h"
 #include "unsorted/14308abd0.h"
 
-void class_1464b3700__vf63(uint64_t a1, struct s_1436b3090_1 *a2)
+struct s_14308b350_0 *class_1464b3700__vf63(uint64_t a1, struct s_1436b3090_1 *a2)
 {
     struct s_14308b350_0 *v1;
 
     v1 = (struct s_14308b350_0 *)sub_140d6b730(a2->f0x9c_32, 0, 0);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_14308b350(v1, 0, -1.0f); return;
+    return sub_14308b350(v1, 0, -1.0f);
 }

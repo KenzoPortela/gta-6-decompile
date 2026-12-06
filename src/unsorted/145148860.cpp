@@ -28,7 +28,7 @@ int8_t class_146646540::vf4(struct s_14004dc20_0 *a2)
         return 0;
     }
     v3 = (void *)v2->f0x0_64;
-    if ((uint8_t)VTCALL(v3, 132)(v2, v3)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VTCALL(v3, 132))(v2, v3)   == 0) {
         return 0;
     }
     v4 = (struct s_145148860_34 *)sub_1411d14d0(v2->f0x140_32);

@@ -88,7 +88,7 @@ struct s_1401eb240_34;
 int32_t sub_144c80ea0(void *a1);
 int32_t sub_144c80ee0(struct s_144c80ee0_0 *a1);
 void sub_144c81420(struct s_144c81420_0 *a1, struct s_144c81420_1 *a2);
-void sub_144c814f0(struct class_14670eb00 *a1, void *a2);
+uint64_t sub_144c814f0(struct class_14670eb00 *a1, void *a2);
 
 #ifdef __cplusplus
 }

@@ -28,7 +28,7 @@ extern uint32_t g_1491cce64;
 extern uint32_t g_1491cce70;
 
 void sub_1417f7550(uint128_t a1, uint128_t a2, uint128_t a3, uint32_t a4);
-uint64_t sub_1417f7560(float a1, float a2, float a3, uint32_t a4);
+void sub_1417f7560(float a1, float a2, float a3, uint32_t a4);
 
 #ifdef __cplusplus
 }

@@ -67,7 +67,7 @@ void sub_1423ae150(void *a1, void *a2)
     return;
 }
 
-int8_t sub_1423ae170(void *a1, void *a2, struct s_141517f60_0 *a3)
+void sub_1423ae170(void *a1, void *a2, struct s_141517f60_0 *a3)
 {
     void *v1;
 
@@ -75,13 +75,13 @@ int8_t sub_1423ae170(void *a1, void *a2, struct s_141517f60_0 *a3)
     if (v1 != a2) {
         if (((a2 == NULL) | (v1 == NULL)) == 0) {
             if ((uint32_t)strcmp(v1, a2) == 0) {
-                return 0;
+                return;
             }
         }
         sub_142357a20(a1, a2, a3);
-        return 1;
+        return;
     }
-    return 0;
+    return;
 }
 
 void sub_1423ae1d0(struct s_1423ae1d0_0 *a1, void *a2, uint32_t a3)

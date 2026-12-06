@@ -34,7 +34,7 @@ uint64_t class_14665f830::vf72(struct s_1400016d0_33 *a2, struct s_1400189b0_35 
             if (v5 >= this->f0x68_32) {
                 v3 = 0;
             } else {
-                v6 = *(ptr_u *)(((char *)((void *)this)) + (v5 << 3) + 32);
+                v6 = *(ptr_u *)((void *)this + (v5 << 3) + 32);
                 if (v6 == NULL) {
                     v3 = 0;
                 } else {

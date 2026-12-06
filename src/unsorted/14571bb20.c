@@ -6,7 +6,7 @@
 #include "unsorted/140e6a070.h"
 #include "unsorted/1452a3c20.h"
 
-struct s_14571bb20_1 *sub_14571bb20(struct s_14571bb20_0 *a1, struct s_14571bb20_1 *a2)
+void sub_14571bb20(struct s_14571bb20_0 *a1, struct s_14571bb20_1 *a2)
 {
     void *v1;
     uint64_t v2, v3;
@@ -23,5 +23,5 @@ struct s_14571bb20_1 *sub_14571bb20(struct s_14571bb20_0 *a1, struct s_14571bb20
     }
     a1->f0x4_32 = v2;
     sub_140e6c1c0(v1 + (v2 << 5));
-    return a2;
+    return;
 }

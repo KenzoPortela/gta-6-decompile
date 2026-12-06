@@ -68,6 +68,6 @@ void sub_1408031d0(struct class_1465f8980 *a1)
     v11 = v8 / v10;
     if ((int16_t)v11 != v11) __trap("de");
     a1->f0x226_8 = v8 % v10;
-    sub_144de1380(local_2c);
+    ((void (*)(FD_ANYARGS))sub_144de1380)(local_2c, __noarg);
     return;
 }

@@ -257,7 +257,7 @@ void sub_14136b860(struct s_14136b860_0 *a1, uint32_t a2, uint64_t a3, uint32_t 
 void sub_14136b950(struct s_14136b950_0 *a1)
 {
     int32_t v1;
-    uint64_t v2, v3, v8;
+    uint64_t v2, v3, v8, v9;
     struct s_14048ab40_0 *v4;
     struct s_14136b950_32 *v5;
     uint32_t v6;
@@ -289,9 +289,10 @@ void sub_14136b950(struct s_14136b950_0 *a1)
         v8 = (uint64_t)v6 << 3;
         for (;;) {
             sub_1452a2430(v7);
-            if (v8 == 8) break;
             v7 = v7 + 8;
-            v8 = v8 - 8;
+            v9 = v8 - 8;
+            if (v8 == 8) break;
+            v8 = v9;
         }
     }
     a1->f0x190_64 = 16;

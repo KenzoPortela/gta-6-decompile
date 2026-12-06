@@ -37,10 +37,10 @@ int32_t sub_141932690(struct s_141932690_0 *a1, void *a2, uint32_t a3)
 
 int8_t sub_141932720(struct s_141932720_0 *a1, uint64_t a2, uint32_t a3)
 {
-    struct s_141932720_32 *v1, *v6, *v7, *v8;
+    struct s_141932720_32 *v1, *v6, *v7, *v8, *v9;
     struct s_1457d1ec0_0 *v2;
     int64_t v3;
-    uint64_t v4, v5, v9;
+    uint64_t v4, v5;
 
     v1 = (struct s_141932720_32 *)a1->f0x0_64;
     if (v1 == NULL) {
@@ -105,9 +105,9 @@ int8_t sub_141932720(struct s_141932720_0 *a1, uint64_t a2, uint32_t a3)
             }
         }
         a1->f0x18_64 = a1->f0x18_64 + 1;
-        v9 = sub_141191500(a1);
-        a1->f0x0_64 = v9;
-        if (v9 != 0) {
+        v9 = (struct s_141932720_32 *)sub_141191500(a1);
+        a1->f0x0_64 = (uint64_t)v9;
+        if (v9 != NULL) {
             return 1;
         }
         sub_1402675a0(&g_146cb4798, 4, __noarg, 3829, 0xed830047, 0);

@@ -11,7 +11,7 @@ int32_t sub_14495d130(struct s_14495d130_0 *a1)
     return *(uint32_u *)(a1->f0x30_64 + 324);
 }
 
-void sub_14495d150(struct s_14495d150_0 *a1)
+int32_t sub_14495d150(struct s_14495d150_0 *a1)
 {
     struct s_14495d150_32 *v1;
     uint64_t v2, v3, v4, v5, v6;
@@ -31,5 +31,5 @@ void sub_14495d150(struct s_14495d150_0 *a1)
     }
     v6 = sub_14495d130(v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (uint32_t)v6;
-    return;
+    return v6;
 }

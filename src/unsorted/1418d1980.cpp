@@ -48,7 +48,7 @@ int8_t sub_1418d1980(struct s_1418d1980_0 *a1, struct s_1418d1980_1 *a2, uint8_t
     if (a2->f0x30_8 != 2) {
         return 0;
     }
-    v1 = sub_144efb5e0(((struct class_1463e5de0 *)(a2->f0x20_64)), a2->f0xfa_8);
+    v1 = sub_144efb5e0(a2->f0x20_64, a2->f0xfa_8);
     v2 = a1->f0x8_64 & 0xfffffffffffffff0;
     v3 = (void *)(v2 + 156);
     v4 = (struct s_1418d1980_32 *)sub_1450f21c0(*(uint32_u *)v3);
@@ -69,7 +69,7 @@ int8_t sub_1418d1980(struct s_1418d1980_0 *a1, struct s_1418d1980_1 *a2, uint8_t
                 return 0;
             }
             if (v6 != 1) {
-                if ((uint8_t)VCALL(v5, 97)(v5, local_50)   == 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 97))(v5, local_50)   == 0) {
                     return 0;
                 }
             }
@@ -89,7 +89,7 @@ int8_t sub_1418d1980(struct s_1418d1980_0 *a1, struct s_1418d1980_1 *a2, uint8_t
             if (v8 == v9) {
                 return 0;
             }
-            v10 = (struct s_1418d1980_38 *)sub_1406dd790(((struct s_140014c20_0 *)(local_50)));
+            v10 = (struct s_1418d1980_38 *)sub_1406dd790(local_50);
             if (v10 == NULL) {
             } else {
                 if ((void *)v10 == a2) {
@@ -109,7 +109,7 @@ int8_t sub_1418d1980(struct s_1418d1980_0 *a1, struct s_1418d1980_1 *a2, uint8_t
         }
     }
     if (v4 != NULL && v4->f0x4a4_32 == *(uint32_u *)&g_14abbef40) {
-        if (((uint64_t)(sub_140f72240(v4->f0x558_32))) == (uint64_t)a2) {
+        if (sub_140f72240(v4->f0x558_32) == (uint64_t)a2) {
             v12 = sub_140976140(v4->f0x564_32);
             if ((uint32_t)v12 < (uint32_t)sub_1418d1cc0(v4)) {
                 return 0;
@@ -157,7 +157,7 @@ int8_t sub_1418d1980(struct s_1418d1980_0 *a1, struct s_1418d1980_1 *a2, uint8_t
             if ((uint8_t)(v18 - 12) >= 3) {
                 return 1;
             }
-            v23 = ((uint64_t)(sub_1450021f0(a1->f0x234_32, a1->f0xb30_32)));
+            v23 = sub_1450021f0(a1->f0x234_32, a1->f0xb30_32);
             if (v23 != 0) {
                 v24 = (struct s_1418d1980_41 *)sub_144e2a320(v15);
                 if (v23 == (uint64_t)a2 || v24->f0x28_64 == v23 || v24->f0x20_64 == v23) {

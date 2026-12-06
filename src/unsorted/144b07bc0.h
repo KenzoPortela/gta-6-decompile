@@ -7,8 +7,6 @@ extern "C" {
 #define s_144b08ae0_1 s_1400016d0_33
 #define s_144b08ae0_2 s_1400016d0_33
 #define s_144b09380_32 s_1400016d0_33
-#define s_144b08a10_0 s_1401774e0_36
-#define s_144b09380_0 s_1401774e0_36
 #define s_144b081b0_2 s_14118cdc0_2
 #define s_144b08e20_2 s_14118cdc0_2
 #define s_144b08ae0_0 s_143733fa0_32
@@ -32,11 +30,12 @@ extern "C" {
 #define s_144b08eb0_35 s_140386cc0_37
 #define s_143733fa0_32 s_140001440_32
 #define s_1450caf90_0 s_1400016d0_33
-#define s_1451ba480_0 s_1401774e0_36
 #define s_145224ba0_1 s_1400016d0_33
 
 #define s_144b07da0_0 class_1462e6510
 #define s_144b08230_36 class_1462e6510
+#define s_144b08a10_0 class_1463ca1c0
+#define s_144b09380_0 class_1463ca1c0
 #define s_144b07ef0_32 class_146628a10
 #define s_144b07fc0_32 class_146628a10
 #define s_144b08230_35 class_146628a10
@@ -61,7 +60,8 @@ struct s_1400016d0_33;
 struct s_140001440_32;
 struct s_14118cdc0_2;
 struct s_1400016d0_33;
-struct s_1401774e0_36;
+#define s_1451ba480_0 class_1463ca1c0
+struct class_1463ca1c0;
 struct s_1400016d0_33;
 
 extern const uint8_t g_1466d4b80[];

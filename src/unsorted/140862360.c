@@ -1,8 +1,8 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140862360.h"
-#include "unsorted/140076200.h"
 #include "unsorted/140076c60.h"
+#include "unsorted/14011f640.h"
 #include "unsorted/14038fc90.h"
 #include "unsorted/14038fca0.h"
 #include "unsorted/144d9a260.h"
@@ -24,7 +24,7 @@ void sub_140862380(struct s_140862380_0 *a1)
     v1 = *(ptr_u *)(a1->f0x20ed8_64 + 8);
     if (v1 != NULL) {
         sub_14527df60(v1);
-        sub_144d9c130(v1);
+        ((void (*)(FD_ANYARGS))sub_144d9c130)(v1, 48);
     }
     sub_14038fc90();
     v2 = (struct s_140862380_32 *)a1->f0x20ed8_64;

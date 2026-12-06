@@ -4,17 +4,15 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/140654190.h"
 
-int32_t class_14668ad08::sub_145a92680()
+void class_14668ad08::sub_145a92680()
 {
-    uint32_t v1;
-
-    if (this->f0x1c_32 != 0) {
+    struct class_14668ad08 *self = this;
+    if (self->f0x1c_32 != 0) {
         for (;;) {
-            sub_140654190(this, *(uint16_u *)this->f0x20_64);
-            if (this->f0x1c_32 == 0) break;
+            sub_140654190(self, *(uint16_u *)self->f0x20_64);
+            if (self->f0x1c_32 == 0) break;
         }
     }
-    v1 = this->f0x3c_32;
-    this->f0x3c_32 = 0;
-    return v1;
+    (void)(atomic_xchg32((uint64_t)&self->f0x3c_32, 0));
+    return;
 }

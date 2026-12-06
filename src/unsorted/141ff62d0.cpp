@@ -6,9 +6,12 @@
 #include "unsorted/14042eb80.h"
 #include "unsorted/1410d4ed0.h"
 
-void class_1463c6ea0::vf169(struct s_1410d4f70_1 *a2)
+int8_t class_1463c6ea0::vf169(struct s_1410d4f70_1 *a2)
 {
+    uint64_t v1;
+
     ((struct class_1463c2af0 *)((struct class_1463c2af0 *)this))->vf169(a2);
-    this->f0x904_8 = (uint8_t)sub_140265320(((struct s_1400016d0_33 *)(this->f0x10_64)), 0);
-    return;
+    v1 = sub_140265320(this->f0x10_64, 0);
+    this->f0x904_8 = v1;
+    return v1;
 }

@@ -238,7 +238,7 @@ extern uint32_t g_14a9f4918;
 extern uint32_t g_14a9f49d0;
 
 struct s_141d03830_0 *sub_141d03830(struct s_141d03830_0 *a1);
-int32_t sub_141d03a60(void);
+void sub_141d03a60(void);
 struct s_141d045a0_0 *sub_141d045a0(struct s_141d045a0_0 *a1);
 
 #ifdef __cplusplus

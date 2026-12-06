@@ -23,7 +23,7 @@ int8_t class_14647c8f0::vf11(void *a2)
     v4 = *(uint64_u *)a2;
     v5 = 0;
     for (;;) {
-        if ((*(uint32_u *)(((char *)(v1)) + ((uint64_t)((uint32_t)v5 >> 5) << 2) + 8) >> ((uint32_t)v5 & 0x1f)) & 1 && *(uint64_u *)(*(uint64_u *)(v2->f0x8_64 + (v5 << 3)) + 8) == v4) break;
+        if ((*(uint32_u *)(v1 + ((uint64_t)((uint32_t)v5 >> 5) << 2) + 8) >> ((uint32_t)v5 & 0x1f)) & 1 && *(uint64_u *)(*(uint64_u *)(v2->f0x8_64 + (v5 << 3)) + 8) == v4) break;
         v5 = v5 + 1;
         if (v3 == v5) {
             return 0;

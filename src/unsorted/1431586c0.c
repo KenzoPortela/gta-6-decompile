@@ -6,9 +6,9 @@
 #include "unsorted/141ffec90.h"
 #include "unsorted/143153db0.h"
 
-void sub_1431586c0(void)
+int8_t sub_1431586c0(void)
 {
     *(uint8_t *)&g_148002ef0 = *(uint8_t *)&g_148002ef0 | 2;
     sub_143156930(1);
-    sub_141ffec90(*(uint64_u *)&g_148003108, 1); return;
+    return sub_141ffec90(*(uint64_u *)&g_148003108, 1);
 }

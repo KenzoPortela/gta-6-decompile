@@ -10,6 +10,7 @@ int8_t sub_14488fa00(struct s_14488fa00_0 *a1, void *a2)
     uint64_t v2, v3;
     void *v4;
     uint32_t v5, v7, v8, v9, v10;
+    bool v11;
 
     v1 = a1->f0x3c_32;
     if (v1 < 0) {
@@ -46,8 +47,9 @@ int8_t sub_14488fa00(struct s_14488fa00_0 *a1, void *a2)
             }
             v9 = v7 + 1;
             for (;;) {
+                v11 = v9 == v5;
                 if (v9 >= v5) {
-                    if (v9 == v5) break;
+                    if (v11) break;
                 } else if (!sub_overflow_s8(0, *(uint8_t *)(v4 + (uint64_t)(v9 >> 4) * 400 + (v9 & 0xf)))) goto continue_b17;
                 v9 = v9 + 1;
             }

@@ -7,10 +7,11 @@
 void sub_14587c9c0(struct s_14587c9c0_0 *a1)
 {
     void *v1;
+    uint32_t v2;
 
     v1 = (void *)a1->f0x0_64;
     if (v1 != NULL) {
-        *(uint32_u *)v1 = *(uint32_u *)v1 - 1;
+        v2 = atomic_add32((uint64_t)v1, 0xffffffff);
         a1->f0x0_64 = 0;
     } else {
         sub_141b82700(a1->f0x8_64);

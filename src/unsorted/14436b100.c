@@ -10,7 +10,7 @@ void sub_14436b100(struct s_14436b100_0 *a1, struct s_14436b100_1 *a2)
 {
     void *v1, *v3;
     uint32_t v2;
-    uint64_t v4, v5, v6, v7, v8;
+    uint64_t v4, v5, v6, v7, v8, v9;
 
     v1 = (void *)a1 + 88;
     sub_140004b40(v1);
@@ -19,18 +19,19 @@ void sub_14436b100(struct s_14436b100_0 *a1, struct s_14436b100_1 *a2)
         sub_144d9dab0(v1); return;
     }
     v3 = (void *)a1->f0x30_64;
-    v4 = 0;
+    v4 = ((uint64_t)v2 << 4) - 16;
+    v5 = 0;
     for (;;) {
-        v5 = *(uint64_u *)(v3 + v4);
-        v6 = a2->f0x0_64;
-        v7 = a2->f0x8_64;
-        if (v6 == 0) {
-            v8 = ((fn_t)v7)(v5);
+        v6 = *(uint64_u *)(v3 + v5);
+        v7 = a2->f0x0_64;
+        v8 = a2->f0x8_64;
+        if (v7 == 0) {
+            v9 = ((fn_t)v8)(v6);
         } else {
-            v8 = ((fn_t)v7)(v6, v5);
+            v9 = ((fn_t)v8)(v7, v6);
         }
-        if ((uint8_t)v8 != 0 || ((uint64_t)v2 << 4) - 16 == v4) break;
-        v4 = v4 + 16;
+        if ((uint8_t)v9 != 0 || v4 == v5) break;
+        v5 = v5 + 16;
     }
     sub_144d9dab0(v1); return;
 }

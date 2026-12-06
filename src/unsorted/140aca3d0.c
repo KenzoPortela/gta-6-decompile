@@ -15,14 +15,14 @@ uint64_t sub_140aca3e0(void *a1, uint8_t a2, uint128_t a3, uint128_t a4)
     return sub_140aca3f0(a1 + 0x1a4e0, a2, a3, a4);
 }
 
-uint128_t sub_140aca3f0(struct s_140aca3f0_0 *a1, uint8_t a2, uint128_t a3, uint128_t a4)
+void sub_140aca3f0(struct s_140aca3f0_0 *a1, uint8_t a2, uint128_t a3, uint128_t a4)
 {
     uint64_t v1;
 
     v1 = sub_140aca430(a1, a2, a3, a4);
     a1->f0x33c3_8 = a1->f0x33c3_8 | (uint8_t)v1;
     a1->f0x93e_8 = a2;
-    return sub_1409e8620((void *)a1 + 2064, a1);
+    sub_1409e8620((void *)a1 + 2064, a1); return;
 }
 
 int8_t sub_140aca430(struct s_140aca430_0 *a1, uint8_t a2, float a3, float a4)

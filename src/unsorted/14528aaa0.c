@@ -26,7 +26,7 @@ int8_t sub_14528aaa0(struct s_14528aaa0_0 *a1, int32_t a2, uint32_t a3, uint128_
             v2 = ((fn_t)v1)(a1, class_1462e6510__vf21);
             v3 = __clobbered_xmm3;
         } else {
-            v2 = class_1462e6510__vf21((struct class_1462e6510 *)a1);
+            v2 = class_1462e6510__vf21((struct class_1462e6510 *)a1, 160);
             v3 = a4;
         }
         v4 = (struct s_144f53410_0 *)sub_144e258f0(a1);

@@ -11,22 +11,22 @@ struct class_1463a9328 *class_1463a9328::deleting_dtor(uint32_t a2)
 {
     uint64_t v1, v2;
 
-    this->vt = ((struct class_1463a9328_vtbl *)((void *)&g_1463a9328));
-    sub_141089da0(((struct s_141089da0_0 *)(((char *)((void *)this)) + 24)));
+    this->vt = (void *)&g_1463a9328;
+    sub_141089da0((void *)this + 24);
     if (this->f0x22_16 != 0) {
         v1 = this->f0x18_64;
         if (v1 != 0) {
             sub_144d9c130(v1);
         }
     }
-    sub_1416aa610(((struct s_1416aa610_0 *)(((char *)((void *)this)) + 8)));
+    sub_1416aa610((void *)this + 8);
     v2 = this->f0x10_64;
     if (v2 != 0) {
         sub_144d9c130(v2);
     }
     this->f0x10_64 = 0;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 48);
     }
     return this;
 }

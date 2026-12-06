@@ -8,13 +8,10 @@
 #include "unsorted/144e24ee0.h"
 #include "unsorted/144f2aa50.h"
 
-uint64_t sub_14013fd50(struct s_14013fd50_0 *a1, void *a2, uint8_t a3)
+void sub_14013fd50(struct s_14013fd50_0 *a1, void *a2, uint8_t a3)
 {
     void *v1;
     struct s_14013fd50_33 *v2;
-    uint32_t v3;
-    uint8_t v4;
-    uint64_t v5;
     uint8_t local_48[32];
 
     *(uint64_u *)a2 = 0x7f7fffff7f7fffff;
@@ -27,16 +24,12 @@ uint64_t sub_14013fd50(struct s_14013fd50_0 *a1, void *a2, uint8_t a3)
     if ((int16_t)v2->f0xbe_16 >= 0) {
         sub_14013fe20(v2, a1->f0x9c_32, a2, 95, a3);
     }
-    v3 = movemask32x4(v_fcmp_ole32x4(*(uint128_t *)a2, *(uint128_u *)v1));
-    v4 = ~(uint8_t)v3;
-    if ((v4 & 7) != 0) {
-        v5 = class_1462e6510__vf70((struct class_1462e6510 *)a1, local_48);
+    if ((~(uint8_t)movemask32x4(v_fcmp_ole32x4(*(uint128_t *)a2, *(uint128_u *)v1)) & 7) != 0) {
+        class_1462e6510__vf70((struct class_1462e6510 *)a1, local_48);
         *(uint128_t *)a2 = *(uint128_t *)local_48;
         *(uint128_t *)v1 = *(uint128_t *)&local_48[16];
-    } else {
-        v5 = ((uint64_t)v3 & 0xffffffffffffff00) | v4;
     }
-    return v5;
+    return;
 }
 
 void sub_14013fe20(void *a1, uint32_t a2, void *a3, int32_t a4, uint8_t a5)

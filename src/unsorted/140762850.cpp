@@ -173,7 +173,7 @@ void sub_140762b50(struct s_140762b50_0 *a1, struct s_140762b50_1 *a2)
     if (v1 != NULL) {
         v2 = (void *)a2->f0x20_64;
         local_88 = v_fsub32x4(*(uint128_t *)(((char *)(v2)) + 64), *(uint128_u *)(((char *)(v2)) + 48));
-        class_14667b090__ctor(v1, &local_88);
+        ((struct class_14667b090 *)(v1))->ctor(&local_88);
     }
     v3 = (struct class_1466e1f70 *)sub_144f97130(64);
     ((struct class_1466e1f70 *)(v3))->ctor_2();

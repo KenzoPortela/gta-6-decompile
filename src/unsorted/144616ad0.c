@@ -6,15 +6,15 @@
 #include "unsorted/14096a6c0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_144616ad0(void)
+struct s_144616b40_0 *sub_144616ad0(void)
 {
     struct s_144616b40_0 *v1;
 
-    v1 = (struct s_144616b40_0 *)sub_144d9c160(64);
+    v1 = (struct s_144616b40_0 *)sub_144d9c160(64, 8);
     if (v1 != NULL) {
         sub_144616b40(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_144616b00(uint64_t a1, struct s_144616b40_0 *a2)
@@ -25,10 +25,10 @@ void sub_144616b00(uint64_t a1, struct s_144616b40_0 *a2)
     sub_144616b40(a2); return;
 }
 
-void sub_144616b10(uint64_t a1, void *a2)
+uint64_t sub_144616b10(uint64_t a1, void *a2)
 {
     sub_1403c9020(a2 + 48);
-    sub_1403c9020(a2 + 24); return;
+    return sub_1403c9020(a2 + 24);
 }
 
 struct s_144616b40_0 *sub_144616b40(struct s_144616b40_0 *a1)

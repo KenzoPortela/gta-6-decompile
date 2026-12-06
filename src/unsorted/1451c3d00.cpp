@@ -17,7 +17,7 @@ void class_1461867f0::sub_1451c3d00(uint8_t a2)
         v3 = (void *)(v1 + 12);
         if (*(uint8_t *)v3 == 0) {
             *(uint8_t *)v3 = 1;
-            sub_1402b5780(((struct class_146186550 *)(this)), v2, 0); return;
+            sub_1402b5780(this, v2, 0); return;
         }
     }
     return;
@@ -35,10 +35,9 @@ void class_1461867f0::sub_1451c3d50(uint8_t a2)
     if (v2 != -1) {
         v3 = (void *)(v1 + 12);
         if (*(uint8_t *)v3 == 0) {
-            v4 = *(uint8_t *)v3;
-            *(uint8_t *)v3 = 1;
+            v4 = atomic_xchg8((uint64_t)v3, 1);
             if ((v4 & 1) == 0) {
-                sub_1402b5780(((struct class_146186550 *)(this)), v2, 0); return;
+                sub_1402b5780(this, v2, 0); return;
             }
         }
     }

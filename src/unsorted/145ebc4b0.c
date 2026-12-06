@@ -3,9 +3,12 @@
 #include "unsorted/145ebc4b0.h"
 #include "unsorted/144bac770.h"
 
-void sub_145ebc4b0(struct s_145ebc4b0_0 *a1, uint64_t a2, struct s_145ebc4b0_2 *a3)
+int32_t sub_145ebc4b0(struct s_145ebc4b0_0 *a1, uint64_t a2, struct s_145ebc4b0_2 *a3)
 {
+    uint32_t v1;
+
     a1->f0x170_32 = a3->f0x388_32;
-    a1->f0x1a0_32 = a3->f0x38c_32;
-    return;
+    v1 = a3->f0x38c_32;
+    a1->f0x1a0_32 = v1;
+    return v1;
 }

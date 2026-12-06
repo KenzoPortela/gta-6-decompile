@@ -2,11 +2,8 @@
 #include "imports.h"
 #include "unsorted/143532910.h"
 
-uint128_t sub_143532910(void *a1, void *a2)
+void sub_143532910(void *a1, void *a2)
 {
-    uint128_t v1;
-
-    v1 = *(uint128_t *)(a1 + 128);
-    *(uint128_t *)a2 = v1;
-    return v1;
+    *(uint128_t *)a2 = *(uint128_t *)(a1 + 128);
+    return;
 }

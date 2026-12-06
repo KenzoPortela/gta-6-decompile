@@ -9,7 +9,7 @@ extern "C" {
 #define s_141cd6bd0_33 s_140002320_36
 #define s_141cd6bd0_34 s_1400019e0_34
 #define s_141cd6bd0_35 s_140003a10_33
-#define s_141cd6bd0_37 s_140065f80_32
+#define s_141cd6bd0_37 s_140065f80_16
 #define s_141cd6bd0_38 s_140003a10_33
 #define s_141cd6bd0_39 s_140003a10_33
 #define s_1418d1ff0_1 s_1400016d0_33
@@ -23,7 +23,7 @@ struct class_14622ba60 { union { struct class_14622ba60_vtbl *vt; uint64_t f0x0_
 struct class_14622ba60 * ctor(uint32_t a2, uint64_t a3, uint8_t a4, uint8_t a5, uint64_t a6); struct class_14622ba60 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14622ba60) == 1040, "");
+_Static_assert(sizeof(struct class_14622ba60) == 1640, "");
 struct s_141cd6bd0_36 {
     uint8_t _pad_0x0[5120];
     uint64_t f0x1400_64;

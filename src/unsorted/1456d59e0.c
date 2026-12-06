@@ -10,10 +10,10 @@
 
 void sub_1456d59e0(struct class_146673230 *a1)
 {
-    uint64_t v1, v7, v9, v10;
+    uint64_t v1, v7, v10, v11;
     uint32_t v2, v4, v5;
     uint8_t v3, v6;
-    void *v8;
+    void *v8, *v9;
     uint8_t local_1fa;
     uint8_t local_1f9;
     uint8_t local_1f8[228];
@@ -52,18 +52,19 @@ void sub_1456d59e0(struct class_146673230 *a1)
     }
     v7 = a1->f0x10_64;
     v8 = (void *)a1 + 1936;
+    v9 = (void *)a1 + 256;
     sub_1453b5f70(v8);
     a1->f0x7a0_16 = 0;
     a1->f0x7b0_64 = v7;
-    a1->f0x7a8_64 = (uint64_t)a1 + 256;
+    a1->f0x7a8_64 = (uint64_t)v9;
     if (a1->f0x7a2_16 <= 3) {
-        v9 = a1->f0x798_64;
-        v10 = sub_144d9c140(4, 16);
-        if (v9 != 0) {
-            sub_144d9c130(v9);
+        v10 = a1->f0x798_64;
+        v11 = sub_144d9c140(4, 16);
+        if (v10 != 0) {
+            sub_144d9c130(v10);
         }
         a1->f0x7a2_16 = 4;
-        a1->f0x798_64 = v10;
+        a1->f0x798_64 = v11;
     }
     sub_140763880(v8, 165);
     sub_140763880(v8, 259);

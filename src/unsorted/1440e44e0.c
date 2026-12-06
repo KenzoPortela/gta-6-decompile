@@ -24,7 +24,7 @@ uint64_t sub_1440e44e0(struct s_140d61400_0 *a1, void *a2, struct s_1440e44e0_2 
     v1 = *(uint128_t *)a2;
     local_a8 = *(uint128_t *)((void *)a1 + 112);
     sub_144dc3790(&local_a8, &local_c8);
-    ((struct s_140d613d0_16 * (*)(FD_ANYARGS))sub_140d613d0)(a1,   &v2);
+    sub_140d613d0(a1,   &v2);
     v3 = (uint32_t)v2;
     v4 = v_fmul32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), u128(0x3f800000, 0x0));
     if (a4 == 0) {

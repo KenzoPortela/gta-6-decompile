@@ -9,7 +9,7 @@ extern "C" {
 
 struct class_1465a06b0;
 
-int32_t sub_1455914e0(struct class_1465a06b0 *a1, void *a2);
+void sub_1455914e0(struct class_1465a06b0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

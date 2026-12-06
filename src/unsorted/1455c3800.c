@@ -6,7 +6,7 @@
 void sub_1455c3800(struct s_1455c3800_0 *a1)
 {
     if (a1 != NULL) {
-        a1->f0x1b7_8 = 1;
+        (void)(atomic_xchg8((uint64_t)&a1->f0x1b7_8, 1));
     }
     return;
 }

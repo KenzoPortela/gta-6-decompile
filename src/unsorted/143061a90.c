@@ -31,7 +31,7 @@ int8_t sub_143061a90(struct s_143061a90_0 *a1, void *a2)
             if ((uint8_t)v1 != 0) {
                 v2 = v3;
             } else {
-                ((int8_t (*)(FD_ANYARGS))sub_1428453e0)(a1, &local_24,   &v1);
+                sub_1428453e0(a1, &local_24,   &v1);
                 v2 = local_24;
             }
         }
@@ -40,7 +40,7 @@ int8_t sub_143061a90(struct s_143061a90_0 *a1, void *a2)
             return 1;
         }
     }
-    ((void (*)(FD_ANYARGS))sub_14332b840)(&local_1c, a1,   &v1);
+    sub_14332b840(&local_1c, a1,   &v1);
     v4 = local_1c;
     if (v4 != 0) {
         v2 = v4;

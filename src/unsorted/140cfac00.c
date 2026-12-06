@@ -4,7 +4,7 @@
 
 float sub_140cfac00(uint32_t a1, void *a2, float a3, int32_t a4)
 {
-    uint32_t v1;
+    int32_t v1;
     uint64_t v2, v5, v9;
     void *v3;
     float v4, v6, v7, v8, v10, v11, v12, v13;

@@ -4,8 +4,8 @@
 #include "unsorted/1400f0e10.h"
 #include "unsorted/140c92be0.h"
 
-void sub_142149430(struct s_142149430_0 *a1)
+uint64_t sub_142149430(struct s_142149430_0 *a1)
 {
     a1->f0x80_8 = a1->f0x80_8 | 8;
-    sub_140c92be0(a1, 1); return;
+    return sub_140c92be0(a1, 1);
 }

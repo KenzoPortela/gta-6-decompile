@@ -16,7 +16,7 @@ extern "C" {
 #define s_1450efe80_32 s_140001550_32
 #define s_1450efe80_33 s_140003a10_33
 #define s_1450efe80_34 s_140064630_40
-#define s_1450efe80_35 s_140096f50_165
+#define s_1450efe80_35 s_140096f50_160
 #define s_1450efe80_37 s_140003a10_33
 #define s_1450efe80_38 s_140003a10_33
 #define s_1450efe80_39 s_140003a10_33
@@ -53,7 +53,7 @@ extern "C" {
 #define s_1450f0cc0_33 s_14003d350_38
 #define s_1450f0cc0_34 s_140003a10_33
 #define s_1450f0cc0_35 s_140064630_40
-#define s_1450f0cc0_36 s_140096f50_165
+#define s_1450f0cc0_36 s_140096f50_160
 #define s_1450f0cc0_37 s_1450efe80_36
 #define s_1450f0cc0_38 s_140003a10_33
 #define s_1450f0cc0_39 s_140003a10_33
@@ -89,7 +89,7 @@ extern "C" {
 #define s_1450f2240_32 s_140001550_32
 #define s_1450f2240_33 s_140003a10_33
 #define s_1450f2240_34 s_140064630_40
-#define s_1450f2240_35 s_140096f50_165
+#define s_1450f2240_35 s_140096f50_160
 #define s_1450f2240_36 s_144433e60_38
 #define s_1450f2240_37 s_140003a10_33
 #define s_1450f2240_38 s_140003a10_33
@@ -174,7 +174,7 @@ int8_t sub_1450f0660(struct s_1450f0660_0 *a1, uint8_t a2);
 int8_t sub_1450f0680(uint64_t a1);
 struct s_1450f0720_0 *sub_1450f0720(struct s_1450f0720_0 *a1, struct s_1450f0720_1 *a2);
 uint64_t class_146535930__vf32(struct class_146535930 *self, uint32_t a2);
-uint64_t sub_1450f12d0(struct s_1450f12d0_0 *a1);
+void sub_1450f12d0(struct s_1450f12d0_0 *a1);
 void *class_14651c380__vf90(struct class_14651c380 *self);
 void *sub_1450f21c0(uint32_t a1);
 uint64_t class_14651c380__vf31(struct class_14651c380 *self);

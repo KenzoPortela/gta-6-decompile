@@ -7,7 +7,7 @@
 #include "unsorted/144da6540.h"
 #include "unsorted/145efc850.h"
 
-uint128_t sub_14447f600(void *a1)
+void sub_14447f600(void *a1)
 {
     struct s_14447f600_32 *v1;
     struct s_14447f600_33 *v2;
@@ -16,9 +16,9 @@ uint128_t sub_14447f600(void *a1)
     if (v1 != NULL) {
         v2 = (struct s_14447f600_33 *)sub_144da6540(v1->f0x9c_32);
         if (v2 != NULL) {
-            return sub_145efc850(v2->f0x2e40_64, a1);
+            sub_145efc850(v2->f0x2e40_64, a1); return;
         }
     }
     *(uint128_t *)a1 = 0;
-    return 0;
+    return;
 }

@@ -3,9 +3,9 @@
 #include "unsorted/1404b6880.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1404b6880(void *a1)
+int32_t sub_1404b6880(void *a1)
 {
-    sub_1404b6890(*(uint64_u *)a1); return;
+    return sub_1404b6890(*(uint64_u *)a1);
 }
 
 int32_t sub_1404b6890(struct s_1404b6890_0 *a1)
@@ -31,8 +31,7 @@ int32_t sub_1404b6890(struct s_1404b6890_0 *a1)
             v4 = v4 - 32;
         } while (v4 != 0);
     }
-    v5 = a1->f0x44_32;
-    a1->f0x44_32 = 0;
+    v5 = atomic_xchg32((uint64_t)&a1->f0x44_32, 0);
     a1->f0x40_32 = 150;
     return v5;
 }

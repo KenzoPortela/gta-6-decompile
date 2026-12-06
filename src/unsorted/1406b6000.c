@@ -21,7 +21,7 @@ void sub_1406b6000(struct s_1414ddc10_0 *a1, void *a2, struct s_1406b6000_2 *a3,
     if (a3->f0x0_64 != 0) {
         v1 = (void *)local_30;
         if (v1 != NULL) {
-            if ((uint8_t)VCALL(v1, 0)(v1, 0xdc4c43fa)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, 0xdc4c43fa)   != 0) {
                 *(uint64_u *)a3->f0x0_64 = local_30;
             }
         }

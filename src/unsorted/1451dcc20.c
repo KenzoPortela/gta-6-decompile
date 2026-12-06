@@ -92,18 +92,16 @@ void sub_1451dcc30(struct s_1451dcc30_0 *a1, uint32_t a2)
     }
     v16 = a1->f0x125c_32;
     if ((v9 | (uint8_t)a2) == 0 && v16 == a1->f0x1254_32 - a1->f0x2a94_32) {
-        v17 = a1->f0x20b43_8;
+        v17 = atomic_cas8((uint64_t)&a1->f0x20b43_8, 0, 1);
         v18 = v17 == 0;
-        a1->f0x20b43_8 = v18 ? 1 : v17;
         if (((uint8_t)(v18 ? 0 : (uint64_t)v17) & 1) == 0) {
             if ((uint8_t)sub_1451dcfd0(a1) == 0) {
                 sub_140323250((void *)a1 + 0x20bab, (void *)a1 + 0x20ba8);
             }
             sub_1406cc030();
             do {
-                v19 = a1->f0x20b44_8;
+                v19 = atomic_cas8((uint64_t)&a1->f0x20b44_8, 0, 1);
                 v20 = v19 == 0;
-                a1->f0x20b44_8 = v20 ? 1 : v19;
             } while (((uint8_t)(v20 ? 0 : (uint64_t)v19) & 1) != 0);
             if ((uint8_t)sub_1403228d0(a1, &local_50, &local_48, 0) != 0) {
                 for (;;) {

@@ -8,9 +8,9 @@ extern "C" {
 #define s_1412b2cb0_35 s_1402ec6e0_33
 #define s_1412b2cb0_36 s_1402ec6e0_34
 #define s_1412b2cb0_1 s_140081150_36
-#define s_1412b2cb0_33 s_1400715f0_34
-#define s_1412b2cb0_34 s_1400715f0_34
-#define s_1412b2cb0_38 s_1400715f0_34
+#define s_1412b2cb0_33 s_1400715f0_33
+#define s_1412b2cb0_34 s_1400715f0_33
+#define s_1412b2cb0_38 s_1400715f0_33
 
 struct s_1412b2cb0_32 {
     union {
@@ -67,7 +67,7 @@ struct class_146678c90;
 struct s_14005c400_0;
 struct s_140081150_36;
 
-void sub_1412b2cb0(struct s_1412b2cb0_0 *a1, struct s_1412b2cb0_1 *a2);
+int32_t sub_1412b2cb0(struct s_1412b2cb0_0 *a1, struct s_1412b2cb0_1 *a2);
 
 #ifdef __cplusplus
 }

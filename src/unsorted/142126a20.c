@@ -23,7 +23,7 @@ uint128_t sub_142126a20(struct s_142126a20_0 *a1)
                 v2 = 0;
             } else {
                 v4 = a1->f0x78_f32;
-                v5 = as_f32((uint32_t)VCALL(v3, 4)(v3));
+                v5 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v3, 4))(v3));
                 v2 = (uint128_t)(uint32_t)-(int32_t)(0.0f < v5) & (uint128_t)as_u32(v4 / v5);
             }
         }

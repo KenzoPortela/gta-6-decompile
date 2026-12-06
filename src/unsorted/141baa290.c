@@ -93,9 +93,9 @@ int8_t sub_141baa3c0(struct s_140fd6b60_0 *a1)
     return sub_140fd6b60(a1, 0, 0);
 }
 
-int32_t sub_141baa3d0(void *a1, struct s_141baa3d0_1 *a2, uint32_t a3)
+void sub_141baa3d0(void *a1, struct s_141baa3d0_1 *a2, uint32_t a3)
 {
-    uint32_t v1, v4;
+    uint32_t v1;
     uint64_t v2;
     void *v3;
 
@@ -106,9 +106,8 @@ int32_t sub_141baa3d0(void *a1, struct s_141baa3d0_1 *a2, uint32_t a3)
             v3 = a1 + 8;
             if (*(uint32_u *)v3 == a3) {
                 a2->f0x0_8 = 1;
-                v4 = *(uint32_u *)(a1 + 12);
-                a2->f0x4_32 = v4;
-                return v4;
+                a2->f0x4_32 = *(uint32_u *)(a1 + 12);
+                return;
             }
             a1 = v3;
             v2 = v2 - 8;
@@ -116,7 +115,7 @@ int32_t sub_141baa3d0(void *a1, struct s_141baa3d0_1 *a2, uint32_t a3)
     }
     a2->f0x0_8 = 0;
     a2->f0x4_8 = 0;
-    return 0;
+    return;
 }
 
 int8_t sub_141baa400(struct s_141baa400_0 *a1)

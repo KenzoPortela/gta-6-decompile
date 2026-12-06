@@ -28,10 +28,12 @@ void *sub_1456dd930(uint32_t a1)
     v3 = *(ptr_u *)&g_14abb6918;
     v4 = v2 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((~v5 & v3->f0x30_32) == 0 && (v5 & 0x7fe0000) == (v2 & 0xfffe0000)) {
-        v6 = v3->f0x0_64;
-        if (v6 != 0) {
-            return (void *)(v6 + v4 * v3->f0x8_32);
+    if ((~v5 & v3->f0x30_32) == 0) {
+        if ((v5 & 0x7fe0000) == (v2 & 0xfffe0000)) {
+            v6 = v3->f0x0_64;
+            if (v6 != 0) {
+                return (void *)(v6 + v4 * v3->f0x8_32);
+            }
         }
     }
     return sub_14296bb30(v1->f0x8_64);

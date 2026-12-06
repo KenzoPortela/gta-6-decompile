@@ -31,7 +31,7 @@ int32_t sub_145091cf0(struct s_145091cf0_0 *a1, void *a2, struct s_1401d6340_0 *
     v5 = (void *)a1->f0xb0_64;
     v6 = *(uint64_u *)(*(uint64_u *)v5 + 176);
     if (v6 != (uint64_t)sub_14503f490) {
-        v7 = (uint8_t)((fn_t)v6)(v5, v6, sub_14503f490);
+        v7 = ((uint8_t (*)(FD_ANYARGS))((fn_t)v6))(v5, v6, sub_14503f490);
         v1 = v1;
     } else {
         v7 = 0;
@@ -39,7 +39,7 @@ int32_t sub_145091cf0(struct s_145091cf0_0 *a1, void *a2, struct s_1401d6340_0 *
     if (v7 == 0) {
         if ((uint8_t)v1 == 1) {
             v8 = (void *)a1->f0xb0_64;
-            if ((uint8_t)VCALL(v8, 21)(v8)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v8, 21))(v8)   == 0) {
                 v1 = v1;
             } else {
                 v9 = (void *)a1->f0xb0_64;

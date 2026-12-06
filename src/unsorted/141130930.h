@@ -200,7 +200,7 @@ void sub_141131f20(struct s_141131f20_0 *a1);
 void sub_1411322c0(struct s_1411322c0_0 *a1, uint8_t a2, void *a3);
 uint128_t sub_1411327e0(struct s_1411327e0_0 *a1);
 void sub_141133100(struct s_141133100_0 *a1, struct s_140237bc0_2 *a2);
-int32_t sub_141133940(void *a1, struct s_140237bc0_2 *a2, struct s_140237bc0_1 *a3, void *a4, uint64_t a5, uint64_t a6);
+void sub_141133940(void *a1, struct s_140237bc0_2 *a2, struct s_140237bc0_1 *a3, void *a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

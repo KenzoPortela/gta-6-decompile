@@ -20,7 +20,7 @@ void sub_140baac90(struct s_140baac90_0 *a1)
             v2 = (uint64_t)a1 + (v1 << 3) + 64;
             v3 = *(ptr_u *)v2;
             if (v3 == NULL) goto continue_b5;
-            if ((uint8_t)VCALL(v3, 18)(v3)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 18))(v3)   != 0) {
                 v4 = *(ptr_u *)v2;
                 VCALL(v4, 3)(v4);
             }
@@ -36,7 +36,7 @@ void sub_140baac90(struct s_140baac90_0 *a1)
         v6 = (uint64_t)a1 + (v5 << 3) + 8;
         v7 = *(ptr_u *)v6;
         if (v7 == NULL) goto continue_b11;
-        if ((uint8_t)VCALL(v7, 18)(v7)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v7, 18))(v7)   != 0) {
             v8 = *(ptr_u *)v6;
             VCALL(v8, 3)(v8);
         }

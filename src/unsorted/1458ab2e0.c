@@ -42,7 +42,7 @@ struct s_1458ab2e0_0 *sub_1458ab2e0(struct s_1458ab2e0_0 *a1)
     sub_141bc1be0((void *)a1 + 8160);
     sub_141bc1be0((void *)a1 + 8432);
     sub_141bc1be0((void *)a1 + 8704);
-    ((struct s_141bc1be0_0 * (*)(FD_ANYARGS))sub_141bc1be0)((void *)a1 + 8976,   &v1,   &v2);
+    sub_141bc1be0((void *)a1 + 8976,   &v1,   &v2);
     v3 = concat256_128(v1, v2);
     *(v256_u *)((void *)a1 + 9248) = v_eq32x8(v3, v3);
     a1->f0x2450_64 = 0;

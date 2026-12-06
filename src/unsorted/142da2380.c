@@ -5,13 +5,12 @@
 #include "unsorted/14000ae60.h"
 #include "unsorted/145118560.h"
 
-int8_t sub_142da2380(struct s_142da2380_0 *a1)
+void sub_142da2380(struct s_142da2380_0 *a1)
 {
     uint32_t v1, v4, v5;
     uint64_t v2;
     struct s_142da2380_32 *v3;
     void *v6;
-    uint8_t v7;
 
     if (a1->f0x40_8 != 0) {
         a1->f0x40_8 = 0;
@@ -34,10 +33,9 @@ int8_t sub_142da2380(struct s_142da2380_0 *a1)
     a1->f0x12c_32 = 0xbf800000;
     a1->f0x14c_32 = 0xbf800000;
     v6 = (void *)a1 + 368;
-    v7 = ~(uint8_t)movemask32x4(v_fcmp_oeq32x4(u128(0xbf800000bf800000, 0xbf800000bf800000), *(uint128_u *)v6));
-    if ((v7 & 7) != 0) {
+    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(u128(0xbf800000bf800000, 0xbf800000bf800000), *(uint128_u *)v6)) & 7) != 0) {
         *(uint64_u *)v6 = 0xbf800000bf800000;
         *(uint64_u *)(v6 + 8) = 0xbf800000bf800000;
     }
-    return v7;
+    return;
 }

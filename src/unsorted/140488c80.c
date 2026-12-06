@@ -38,7 +38,7 @@ uint64_t sub_140488c90(struct s_140488c90_0 *a1, void *a2, uint8_t a3)
 
 uint64_t sub_140488cf0(struct s_140488cf0_0 *a1, void *a2, uint8_t a3)
 {
-    if ((uint8_t)VCALL(a1, 2)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 2))(a1)   == 0) {
         *(uint8_t *)a2 = 1;
         return 0;
     }

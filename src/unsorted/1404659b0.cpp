@@ -9,7 +9,7 @@
 #include "unsorted/1450f75c0.h"
 #include "unsorted/1450f7620.h"
 
-void class_1461ced80::vf3(uint32_t a2, struct s_1404659b0_2 *a3)
+uint64_t class_1461ced80::vf3(uint32_t a2, struct s_1404659b0_2 *a3)
 {
     struct s_1404659b0_32 *v1;
     struct s_140465a70_0 *v2;
@@ -32,6 +32,5 @@ void class_1461ced80::vf3(uint32_t a2, struct s_1404659b0_2 *a3)
     *(ptr_u *)&local_c0[8] = v2;
     sub_140465c20(((struct s_140107cf0_0 *)(((char *)((void *)this)) + 560)), local_c8, ((struct s_140788a60_1 *)(v2)), ((struct s_140465c20_3 *)(local_b0)));
     sub_144d9edb0(this->f0x8_32, &local_cc, a2);
-    sub_140465ad0(local_cc, local_c0);
-    return;
+    return sub_140465ad0(local_cc, local_c0);
 }

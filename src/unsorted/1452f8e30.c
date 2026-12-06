@@ -4,18 +4,19 @@
 
 int32_t sub_1452f8e30(uint64_t a1, uint64_t a2, uint8_t a3)
 {
-    uint8_t v1;
-    uint32_t v2;
+    uint32_t v1, v3;
+    uint8_t v2;
 
+    v1 = (a2 & 0xffffffffffffff00) | (uint8_t)((uint16_t)a2 == 16);
     if (a3 == 0) {
-        v1 = (uint16_t)a2 == 16;
+        v2 = v1;
     } else {
-        v1 = 1;
+        v2 = 1;
     }
-    if (v1 == 0) {
-        v2 = 0;
+    if (v2 == 0) {
+        v3 = 0;
     } else {
-        v2 = a1;
+        v3 = a1;
     }
-    return v2;
+    return v3;
 }

@@ -11,7 +11,7 @@ int32_t class_14628b4f0::vf86(struct s_1400016d0_33 *a2)
 {
     uint32_t v1, v2;
 
-    if (((uint64_t)(sub_145245810(((struct class_14626b050 *)(this))))) == (uint64_t)a2) {
+    if (sub_145245810(this) == (uint64_t)a2) {
         v1 = 197;
     } else {
         v2 = (uint32_t)((struct class_1467149b0 *)((struct class_1467149b0 *)this))->vf86(a2);

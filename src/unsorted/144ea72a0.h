@@ -30,7 +30,7 @@ extern "C" {
 #define s_144ea8b70_32 s_140001550_32
 #define s_144ea8b70_33 s_140001550_33
 #define s_144ea93a0_0 s_140f9a8d0_33
-#define s_1407f9c00_2 s_1400044d0_32
+#define s_1407f9c00_2 s_1400044d0_16
 
 struct s_144ea72a0_1 {
     uint8_t _pad_0x0[8];
@@ -169,7 +169,7 @@ struct s_144ea7a90_33;
 struct s_1435387a0_0;
 struct s_144ea8400_3;
 struct s_144ea8600_0;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 #define s_144ea88f0_0 class_146324a90
 struct class_146324a90;
 struct s_140025f40_2;
@@ -184,7 +184,7 @@ extern uint32_t g_149247f60;
 extern uint32_t g_149247f64;
 
 void sub_144ea72a0(void *a1, struct s_144ea72a0_1 *a2);
-float sub_144ea7840(uint32_t a1, uint32_t a2, void *a3, void *a4);
+void sub_144ea7840(uint32_t a1, uint32_t a2, void *a3, void *a4);
 int32_t class_1466dfc30__vf22(struct class_1466dfc30 *self, struct s_144ea7870_1 *a2);
 uint128_t class_1466dfc30__vf12(struct class_1466dfc30 *self, void *a2, void *a3);
 int8_t class_146719470__vf22(struct class_146719470 *self, struct s_144ea7990_1 *a2);

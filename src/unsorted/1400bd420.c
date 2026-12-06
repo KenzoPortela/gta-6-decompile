@@ -21,7 +21,7 @@ struct s_1400bd450_0 *sub_1400bd450(struct s_1400bd450_0 *a1, struct s_1400bd450
     struct s_1400bd450_33 *v3;
 
     a1->f0x0_32 = 0x1ffff;
-    if (__builtin_expect(!!(a2 != NULL), 0)) {
+    if (a2 != NULL) {
         v1 = *(uint32_u *)(a2->f0x60_64 + 112);
         if (v1 > 6) {
             v2 = 13;

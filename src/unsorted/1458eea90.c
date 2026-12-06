@@ -2,13 +2,13 @@
 #include "imports.h"
 #include "unsorted/1458eea90.h"
 
-void sub_1458eea90(void *a1, uint64_t a2, uint64_t a3, uint32_t a4)
+void *sub_1458eea90(void *a1, uint64_t a2, uint64_t a3, uint32_t a4)
 {
     void *v1;
 
     v1 = (void *)VCALL(a1, 0)(a1);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    VCALL(v1, 4)(v1, a2, a3, a4); return;
+    return VCALL(v1, 4)(v1, a2, a3, a4);
 }

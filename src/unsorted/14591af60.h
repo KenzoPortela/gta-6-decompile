@@ -38,9 +38,9 @@ void sub_14591af60(void);
 void sub_14591b000(void);
 struct s_14591b050_0 *sub_14591b050(struct s_14591b050_0 *a1);
 void sub_14591b0b0(void);
-int32_t sub_14591b160(struct s_14591b160_0 *a1);
-uint128_t sub_14591b180(void);
-uint128_t sub_14591b240(struct s_14591b240_0 *a1);
+void sub_14591b160(struct s_14591b160_0 *a1);
+void sub_14591b180(void);
+void sub_14591b240(struct s_14591b240_0 *a1);
 
 #ifdef __cplusplus
 }

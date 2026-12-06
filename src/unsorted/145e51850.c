@@ -12,7 +12,7 @@
 
 int32_t sub_145e51850(uint32_t a1, uint32_t a2, uint8_t a3)
 {
-    uint32_t v1;
+    uint32_t v1, v2;
     uint32_t local_7c;
     uint8_t local_78[62];
 
@@ -25,8 +25,9 @@ int32_t sub_145e51850(uint32_t a1, uint32_t a2, uint8_t a3)
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
+        v2 = (uint32_t)1 << ((uint8_t)a2 & 0x1f);
         sub_1411538f0(local_78);
-        *(uint32_u *)&local_78[56] = (uint32_t)1 << ((uint8_t)a2 & 0x1f);
+        *(uint32_u *)&local_78[56] = v2;
         sub_144f61e80(&local_7c);
         *(uint32_u *)local_78 = local_7c;
         *(uint32_u *)&local_78[48] = a1;

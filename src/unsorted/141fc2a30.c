@@ -12,12 +12,12 @@
 #include "unsorted/1455293a0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_141fc2a30(uint64_t a1, struct s_141fc2a30_1 *a2)
+uint64_t sub_141fc2a30(uint64_t a1, struct s_141fc2a30_1 *a2)
 {
     struct s_141fc2a30_33 *v1;
     uint32_t v2, v6, v8;
-    struct s_141fc2a30_35 *v3, *v5;
-    void *v4;
+    struct s_141fc2a30_35 *v3;
+    void *v4, *v5;
     struct s_141fc2a30_36 *v7;
     uint64_t v9, v10, v11, v13;
     struct s_141fc2a30_37 *v12;
@@ -38,13 +38,13 @@ void sub_141fc2a30(uint64_t a1, struct s_141fc2a30_1 *a2)
     local_80 = 0x43fff8203000;
     v2 = v1->f0x4c_32;
     if (v2 == 0) {
-        return;
+        return v2;
     }
     v3 = (struct s_141fc2a30_35 *)v1->f0x50_64;
     v4 = (void *)a2 + 16;
-    v5 = v3;
+    v5 = (void *)v3 + (uint64_t)v2 * 24;
     for (;;) {
-        v6 = v5->f0x0_32;
+        v6 = v3->f0x0_32;
         if (v6 != 0) {
             v7 = (struct s_141fc2a30_36 *)sub_14135f2a0(v6);
             if (v7 != NULL) {
@@ -73,21 +73,23 @@ void sub_141fc2a30(uint64_t a1, struct s_141fc2a30_1 *a2)
                 }
             }
         }
-        v13 = v5->f0x8_64;
+        v13 = v3->f0x8_64;
         local_78 = *(uint128_t *)v4;
         v14 = (struct s_141361e30_1 *)sub_1455293a0(v13, &local_78);
         if (v14 != NULL) {
             v15 = (struct s_141362320_0 *)sub_141361cf0(v14);
-            if (v15 != NULL) {
+            if (v15 == NULL) {
+                v14 = (struct s_141361e30_1 *)v15;
+            } else {
                 sub_14135f180(v15, &local_80, 0);
                 v16 = (struct s_14135f0c0_0 *)a2->f0x0_64;
                 local_68 = *(uint128_t *)v4;
                 sub_145051b80(local_a0, v14, 0);
-                sub_1413626c0(v16, *(uint32_u *)local_a0, &local_80, 0, &local_68);
+                v14 = (struct s_141361e30_1 *)sub_1413626c0(v16, *(uint32_u *)local_a0, &local_80, 0, &local_68);
             }
         }
-        v5 = (void *)v5 + 24;
-        if ((uint64_t)v5 == (uint64_t)v3 + (uint64_t)v2 * 24) break;
+        v3 = (void *)v3 + 24;
+        if (v3 == v5) break;
     }
-    return;
+    return (uint64_t)v14;
 }

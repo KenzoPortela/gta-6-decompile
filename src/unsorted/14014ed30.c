@@ -4,6 +4,8 @@
 
 void sub_14014ed30(struct s_14014ed30_0 *a1)
 {
-    a1->f0x3988_32 = a1->f0x3988_32 + 1;
+    uint32_t v1;
+
+    v1 = atomic_add32((uint64_t)&a1->f0x3988_32, 1);
     return;
 }

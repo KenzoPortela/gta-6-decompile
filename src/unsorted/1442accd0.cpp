@@ -11,7 +11,7 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/144eda0b0.h"
 
-void class_1465d1410::vf1(struct s_14004dc20_0 *a2)
+uint64_t class_1465d1410::vf1(struct s_14004dc20_0 *a2)
 {
     struct s_1442accd0_32 *v1;
     struct s_140d5d590_0 *v2;
@@ -20,13 +20,13 @@ void class_1465d1410::vf1(struct s_14004dc20_0 *a2)
     if (v1 != NULL) {
         v2 = (struct s_140d5d590_0 *)sub_144eda700(v1->f0x9c_32);
         if (v2 == NULL) {
-            sub_14052a0c0(((struct class_1465a8b10 *)(*(uint64_u *)&g_14ab56e30)), v1, v1->f0xc0_16, 0x2002a, 1, 1, 1, 1, 5);
+            sub_14052a0c0(*(uint64_u *)&g_14ab56e30, v1, v1->f0xc0_16, 0x2002a, 1, 1, 1, 1, 5);
             v2 = (struct s_140d5d590_0 *)sub_144eda700(v1->f0x9c_32);
             if (v2 == NULL) {
-                return;
+                return (uint64_t)v2;
             }
         }
-        sub_140d5d590(v2, this->f0x10_32); return;
+        return sub_140d5d590(v2, this->f0x10_32);
     }
-    return;
+    return (uint64_t)v1;
 }

@@ -126,8 +126,8 @@ void sub_1458881a0(struct s_1458881a0_0 *a1, uint8_t a2)
         local_c8 = *(uint128_t *)&local_98[48];
         v5 = (void *)a1->f0x18_64;
         if (((v4 == NULL) | (v5 == NULL)) == 0 && (v1->f0x2ea_8 & 2) == 0) {
-            if ((uint8_t)VCALL(v5, 13)(v5, &local_c8, local_98)   != 0) {
-                v6 = as_f32((uint32_t)VCALL(v4, 66)(v4));
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v5, 13))(v5, &local_c8, local_98)   != 0) {
+                v6 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v4, 66))(v4));
                 v7 = v_fsub32x4(local_c8, *(uint128_u *)local_98);
                 v8 = (uint128_t)as_u32(v6 * v6);
                 v9 = v_shuffle32x4(v_fmul32x4(v7, v7), 0, 0, 1, 2, 7);

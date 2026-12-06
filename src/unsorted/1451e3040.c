@@ -8,11 +8,11 @@
 
 uint64_t sub_1451e3040(struct s_1451e3040_0 *a1, struct s_1451e3040_1 *a2)
 {
-    uint32_t v1, v6, v11, v16, v21, v26, v32;
-    struct s_144da31b0_0 *v2, *v7, *v12, *v17, *v22, *v27, *v33;
-    uint64_t v3, v8, v13, v18, v23, v28, v34;
-    void *v4, *v5, *v9, *v10, *v14, *v15, *v19, *v20, *v24, *v25, *v29, *v30, *v35;
-    struct s_1451e3040_32 *v31;
+    uint32_t v1, v6, v11, v16, v21, v26, v33;
+    struct s_144da31b0_0 *v2, *v7, *v12, *v17, *v22, *v27, *v34;
+    uint64_t v3, v8, v13, v18, v23, v28, v31, v35, v37;
+    void *v4, *v5, *v9, *v10, *v14, *v15, *v19, *v20, *v24, *v25, *v29, *v30, *v36;
+    struct s_1451e3040_32 *v32;
 
     v1 = a2->f0x4_32;
     if (v1 != 0) {
@@ -89,9 +89,10 @@ uint64_t sub_1451e3040(struct s_1451e3040_0 *a1, struct s_1451e3040_1 *a2)
                                     v30 = *(ptr_u *)v29;
                                     VTCALL(v30, 3)(v29, 0x89a858e5, v30);
                                 }
-                                if (v28 == 24) break;
                                 v27 = (void *)v27 + 24;
-                                v28 = v28 - 24;
+                                v31 = v28 - 24;
+                                if (v28 == 24) break;
+                                v28 = v31;
                             }
                         }
                     }
@@ -99,25 +100,26 @@ uint64_t sub_1451e3040(struct s_1451e3040_0 *a1, struct s_1451e3040_1 *a2)
             }
         }
     }
-    v31 = (struct s_1451e3040_32 *)a1->f0xa30_64;
-    if (v31 == NULL) {
-        return (uint64_t)v31;
+    v32 = (struct s_1451e3040_32 *)a1->f0xa30_64;
+    if (v32 == NULL) {
+        return (uint64_t)v32;
     }
-    v32 = a2->f0x4_32;
-    if (v32 == 0) {
-        return (uint64_t)v31;
+    v33 = a2->f0x4_32;
+    if (v33 == 0) {
+        return (uint64_t)v32;
     }
-    v33 = (struct s_144da31b0_0 *)a2->f0x8_64;
-    v34 = ((uint64_t)v32 << 3) + ((uint64_t)v32 << 4);
+    v34 = (struct s_144da31b0_0 *)a2->f0x8_64;
+    v35 = ((uint64_t)v33 << 3) + ((uint64_t)v33 << 4);
     for (;;) {
-        v31 = (struct s_1451e3040_32 *)sub_144da31b0(v33);
-        if (v31 != NULL) {
-            v35 = *(ptr_u *)v31;
-            v31 = (struct s_1451e3040_32 *)VTCALL(v35, 3)(v31, 0x55d4d89c, v35);
+        v32 = (struct s_1451e3040_32 *)sub_144da31b0(v34);
+        if (v32 != NULL) {
+            v36 = *(ptr_u *)v32;
+            v32 = (struct s_1451e3040_32 *)VTCALL(v36, 3)(v32, 0x55d4d89c, v36);
         }
-        if (v34 == 24) break;
-        v33 = (void *)v33 + 24;
-        v34 = v34 - 24;
+        v34 = (void *)v34 + 24;
+        v37 = v35 - 24;
+        if (v35 == 24) break;
+        v35 = v37;
     }
-    return (uint64_t)v31;
+    return (uint64_t)v32;
 }

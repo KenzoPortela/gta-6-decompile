@@ -6,14 +6,14 @@
 #include "unsorted/14039d290.h"
 #include "unsorted/1403d2730.h"
 
-void sub_141196100(struct s_141196100_0 *a1)
+int32_t sub_141196100(struct s_141196100_0 *a1)
 {
-    sub_141196110(a1->f0x8_64); return;
+    return sub_141196110(a1->f0x8_64);
 }
 
-void sub_141196110(uint64_t a1)
+int32_t sub_141196110(uint64_t a1)
 {
-    sub_141196120(a1); return;
+    return sub_141196120(a1);
 }
 
 int32_t sub_141196120(uint64_t a1)

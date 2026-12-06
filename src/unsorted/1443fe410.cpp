@@ -24,7 +24,7 @@ int8_t class_1466170d0::vf4(struct s_14004dc20_0 *a2)
         if (v3 != NULL) {
             v4 = (void *)v3->f0x1888_64;
             if (v4 != NULL) {
-                v5 = sub_144ae13e0(((struct class_1466d26b0 *)(((char *)(v4)) + 7600)), v2, (__clobbered_r8 & 0xffffffffffffff00) | this->f0x18_8, this->f0x19_8);
+                v5 = sub_144ae13e0(v4 + 7600, v2, (__clobbered_r8 & 0xffffffffffffff00) | this->f0x18_8, this->f0x19_8);
                 if ((uint8_t)v5 != 0) {
                     return 1;
                 }

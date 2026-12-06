@@ -19,11 +19,11 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/144e523e0.h"
 
-int8_t sub_14206c360(struct s_14206c360_0 *a1, struct s_14206c360_1 *a2)
+void sub_14206c360(struct s_14206c360_0 *a1, struct s_14206c360_1 *a2)
 {
     struct s_14206c360_32 *v1, *v13;
     uint32_t v2, v5, v7, v10, v24, v27, v34, v42, v43, v46;
-    uint8_t v3, v8, v45, v47, v48, v49;
+    uint8_t v3, v8, v45, v47, v48;
     struct s_14206c360_33 *v4;
     struct s_14206c360_34 *v6;
     struct s_14206c360_35 *v9;
@@ -191,7 +191,6 @@ int8_t sub_14206c360(struct s_14206c360_0 *a1, struct s_14206c360_1 *a2)
     }
     v48 = (a1->f0x128_8 & 0xfe) | ((v47 >> 6) & 1);
     a1->f0x128_8 = v48;
-    v49 = (a2->f0x180_8 >> 5) & 2;
-    a1->f0x128_8 = (v48 & 0xf9) | v49;
-    return v49;
+    a1->f0x128_8 = (v48 & 0xf9) | ((a2->f0x180_8 >> 5) & 2);
+    return;
 }

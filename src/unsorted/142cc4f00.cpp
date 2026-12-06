@@ -8,13 +8,13 @@
 #include "unsorted/143450980.h"
 #include "unsorted/144e6d7e0.h"
 
-void class_1463661f0::vf19(struct s_14004dc20_0 *a2)
+struct s_140001440_32 *class_1463661f0::vf19(struct s_14004dc20_0 *a2)
 {
     struct s_143450a60_0 *v1;
 
     v1 = (struct s_143450a60_0 *)sub_144e6ea00(a2, this->f0x8_32);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_143450a60(v1, this->f0xc_32); return;
+    return sub_143450a60(v1, this->f0xc_32);
 }

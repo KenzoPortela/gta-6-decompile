@@ -228,20 +228,20 @@ extern const uint8_t g_14653f740[];
 extern const uint8_t g_146540a40[];
 
 uint64_t sub_145ae91d0(void *a1, uint64_t a2, uint32_t a3, struct class_14653e100 *a4);
-void sub_145ae9290(struct s_145ae9290_0 *a1, uint64_t a2, struct s_145ae9290_2 *a3);
+uint64_t sub_145ae9290(struct s_145ae9290_0 *a1, uint64_t a2, struct s_145ae9290_2 *a3);
 void sub_145ae92e0(struct s_145ae92e0_0 *a1, uint64_t a2);
 void sub_145ae9300(int32_t a1, struct s_145ae9300_1 *a2, uint64_t a3);
-void class_14653e100__vf1_off1(struct s_145ae9350_0 *a1);
+uint64_t class_14653e100__vf1_off1(struct s_145ae9350_0 *a1);
 int32_t sub_145ae9430(struct s_145ae9430_0 *a1);
 struct s_145ae94b0_0 *sub_145ae94b0(struct s_145ae94b0_0 *a1);
 struct s_145ae9510_0 *sub_145ae9510(struct s_145ae9510_0 *a1);
 void sub_145ae9570(struct s_145ae9570_0 *a1);
 struct s_145ae9600_0 *sub_145ae9600(struct s_145ae9600_0 *a1, struct class_14653f738 *a2);
 struct s_145ae9a50_0 *sub_145ae9a50(struct s_145ae9a50_0 *a1, struct s_145ae9b00_1 *a2);
-int32_t sub_145ae9b00(struct s_145ae9b00_0 *a1, struct s_145ae9b00_1 *a2);
+void sub_145ae9b00(struct s_145ae9b00_0 *a1, struct s_145ae9b00_1 *a2);
 struct s_145ae9c40_0 *sub_145ae9c40(struct s_145ae9c40_0 *a1, struct s_145ae9c40_1 *a2);
 struct s_145ae9ec0_0 *sub_145ae9ec0(struct s_145ae9ec0_0 *a1, struct s_145ae9ec0_1 *a2);
-void sub_145aea3b0(struct s_145aea3b0_0 *a1, uint32_t a2);
+uint64_t sub_145aea3b0(struct s_145aea3b0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

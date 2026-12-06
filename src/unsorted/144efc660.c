@@ -3,7 +3,7 @@
 #include "unsorted/144efc660.h"
 #include "unsorted/144efc6a0.h"
 
-void sub_144efc660(void *a1, void *a2, struct s_144efc660_2 *a3)
+uint64_t sub_144efc660(void *a1, void *a2, struct s_144efc660_2 *a3)
 {
     uint64_t v1;
     uint8_t v2;
@@ -14,9 +14,10 @@ void sub_144efc660(void *a1, void *a2, struct s_144efc660_2 *a3)
         if (v2 == 1 && *(uint64_u *)a2 != v1) {
             *(uint8_t *)(a1 + 41) = 1;
             *(uint8_t *)(a1 + 37) = 1;
+            v1 = (v1 & 0xffffffffffffff00) | 1;
         }
     } else {
         *(uint64_u *)a2 = v1;
     }
-    return;
+    return v1;
 }

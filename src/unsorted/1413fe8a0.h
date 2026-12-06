@@ -99,7 +99,7 @@ extern uint8_t g_14abc3ccc[];
 extern uint8_t g_14abc3d20[];
 
 void *sub_1413fe8a0(struct s_1413fe8a0_0 *a1, struct s_1413fe8a0_1 *a2);
-uint64_t sub_1413fec60(void *a1, struct s_1413fec60_1 *a2, void *a3, struct s_1413fec60_3 *a4, uint64_t a5);
+void sub_1413fec60(void *a1, struct s_1413fec60_1 *a2, void *a3, struct s_1413fec60_3 *a4, uint64_t a5);
 uint64_t sub_1413ff0e0(void *a1);
 void sub_1413ff130(struct s_1413ff130_0 *a1, void *a2);
 

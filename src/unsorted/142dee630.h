@@ -24,9 +24,9 @@ void sub_142dee730(uint32_t a1, void *a2, uint32_t a3, struct s_142dee730_3 *a4)
 void sub_142deebf0(uint32_t a1);
 void sub_142deed50(uint32_t a1, uint64_t a2);
 uint64_t sub_142deedb0(void *a1);
-void sub_142deeec0(void *a1, struct s_142deeec0_1 *a2);
+uint64_t sub_142deeec0(void *a1, struct s_142deeec0_1 *a2);
 void sub_142def0e0(struct s_142def0e0_0 *a1, void *a2);
-void sub_142def1a0(struct s_142dee730_3 *a1);
+uint64_t sub_142def1a0(struct s_142dee730_3 *a1);
 
 #ifdef __cplusplus
 }

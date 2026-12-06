@@ -25,7 +25,7 @@ void sub_1431aa380(struct s_144d9e2f0_0 *a1);
 void sub_1431aa3c0(struct s_144d9e2f0_0 *a1);
 void sub_1431aa400(struct s_144d9e2f0_0 *a1);
 int8_t sub_1431aa440(void);
-uint128_t sub_1431aa4d0(void);
+void sub_1431aa4d0(void);
 
 #ifdef __cplusplus
 }

@@ -22,13 +22,14 @@
 void sub_142969150(struct s_142969150_0 *a1, void *a2, uint64_t a3, uint128_t a4)
 {
     uint32_t v1, v9;
-    uint128_t v2, v3, v4, v15;
+    uint128_t v2, v3, v4, v17;
     uint64_t v5, v10;
     struct s_145302dc0_1 *v6;
     struct s_142969150_34 *v7;
     struct s_142969150_35 *v8;
-    void *v11, *v12;
-    float v13, v14, v16;
+    void *v11, *v12, *v14;
+    float v13, v16, v18;
+    bool v15, v19;
     uint32_t local_274;
     uint8_t local_270[17];
     uint8_t local_258[104];
@@ -97,17 +98,20 @@ void sub_142969150(struct s_142969150_0 *a1, void *a2, uint64_t a3, uint128_t a4
     a4 = __clobbered_xmm3;
 L_b18:
     v13 = a1->f0x1d4_f32;
-    if (v13 != 0.0f) {
-        v14 = *(float_u *)&g_14abbef4c * 1000.0f / v13;
-        v15 = ~(uint128_t)(uint32_t)-(int32_t)(v14 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v14)), 0, 32);
+    v14 = (void *)a1 + 296;
+    v15 = f32_unordered(v13, 0.0f);
+    if (f32_lessgreater(v13, 0.0f) || v15) {
+        v16 = *(float_u *)&g_14abbef4c * 1000.0f / v13;
+        v17 = ~(uint128_t)(uint32_t)-(int32_t)(v16 < 0.0f) & insert128(0x3f800000, as_u32(f32_min_x86(1.0f, v16)), 0, 32);
     } else {
-        v16 = *(float_u *)&g_14694b0b0;
-        if (v16 != 0.0f) {
-            v15 = (uint128_t)as_u32(*(float_u *)&g_14abbef4c * 1000.0f / v16);
+        v18 = *(float_u *)&g_14694b0b0;
+        v19 = f32_unordered(v18, 0.0f);
+        if (f32_lessgreater(v18, 0.0f) || v19) {
+            v17 = (uint128_t)as_u32(*(float_u *)&g_14abbef4c * 1000.0f / v18);
         } else {
-            v15 = 0x3f800000;
+            v17 = 0x3f800000;
         }
     }
-    sub_140864630((void *)a1 + 296, v15, 0, a4);
+    sub_140864630(v14, v17, 0, a4);
     return;
 }

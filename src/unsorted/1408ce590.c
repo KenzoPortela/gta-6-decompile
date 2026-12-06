@@ -6,22 +6,24 @@
 #include "unsorted/1400554e0.h"
 #include "unsorted/1400746e0.h"
 #include "unsorted/14018aa50.h"
+#include "unsorted/14018d860.h"
 #include "unsorted/14066c760.h"
 #include "unsorted/144da7400.h"
 #include "unsorted/144ebbf10.h"
 #include "unsorted/145046910.h"
 
-uint64_t sub_1408ce590(struct s_1408ce590_0 *a1, struct s_1408ce590_1 *a2, struct s_1408ce590_2 *a3)
+void sub_1408ce590(struct s_1408ce590_0 *a1, struct s_1408ce590_1 *a2, struct s_1408ce590_2 *a3)
 {
     struct s_1408ce590_32 *v1, *v13;
     uint32_t v2, v5, v9;
     uint8_t v3;
     struct s_1408ce590_33 *v4;
     v256_t v6, v7, v8;
-    uint64_t v10, v15;
+    uint64_t v10;
     float v11;
     struct s_1408ce590_34 *v12;
-    struct s_1400746e0_0 *v14;
+    struct s_1408ce590_35 *v14;
+    struct s_1400746e0_0 *v15;
     uint32_t local_24;
 
     v1 = (struct s_1408ce590_32 *)a3->f0x0_64;
@@ -58,27 +60,18 @@ uint64_t sub_1408ce590(struct s_1408ce590_0 *a1, struct s_1408ce590_1 *a2, struc
         v12->f0x0_32 = 0xffffffff;
         v12->f0x4_8 = 0;
         v13 = (struct s_1408ce590_32 *)a3->f0x0_64;
-        v10 = sub_144ebbf10(v13->f0x9c_32);
-        if (v10 != 0) {
-            v14 = (struct s_1400746e0_0 *)VCALL(v13, 21)(v13, trunc128_256(v7), trunc128_256(v8), a2);
-            if (v14 == NULL) {
-                v10 = (uint64_t)v14;
-            } else {
+        v14 = (struct s_1408ce590_35 *)sub_144ebbf10(v13->f0x9c_32);
+        if (v14 != NULL) {
+            v15 = (struct s_1400746e0_0 *)VCALL(v13, 21)(v13, trunc128_256(v7), trunc128_256(v8), a2);
+            if (v15 != NULL) {
                 local_24 = 0xffffffff;
-                v15 = sub_1400746e0(v14, a1->f0x4_32, &local_24);
-                if ((uint8_t)v15 == 0) {
-                    v10 = v15;
-                } else {
-                    v10 = sub_1450469c0(*(uint32_u *)(v10 + 708), *(uint64_u *)(v10 + 712), local_24);
-                    v12->f0x0_32 = v10;
+                if ((uint8_t)sub_1400746e0(v15, a1->f0x4_32, &local_24) != 0) {
+                    v12->f0x0_32 = (uint32_t)sub_1450469c0(v14->f0x2c4_32, v14->f0x2c8_64, local_24);
                 }
             }
         }
     } else if (v9 == 0) {
-        v10 = sub_14066c890(a1);
-        *(uint32_u *)v10 = 0x3f800000;
-    } else {
-        v10 = v9;
+        *(uint32_u *)sub_14066c890(a1) = 0x3f800000;
     }
-    return v10;
+    return;
 }

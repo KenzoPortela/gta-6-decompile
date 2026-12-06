@@ -34,7 +34,7 @@ void sub_1428ebce0(float a1, float a2, float a3, float a4, uint32_t a5)
     return;
 }
 
-int32_t sub_1428ebd10(void)
+void sub_1428ebd10(void)
 {
     uint32_t v1, v2;
 
@@ -45,7 +45,7 @@ int32_t sub_1428ebd10(void)
     *(uint32_u *)&g_147b94454 = 0;
     *(uint32_u *)&g_147b94444 = v1;
     *(uint32_u *)&g_147b94448 = v2;
-    return 0;
+    return;
 }
 
 void sub_1428ebd50(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
@@ -61,20 +61,19 @@ void sub_1428ebd50(void *a1, void *a2, void *a3, void *a4, uint64_t a5)
     return;
 }
 
-float sub_1428ebd80(void)
+void sub_1428ebd80(void)
 {
-    uint32_t v1, v2;
+    uint32_t v1;
 
-    v1 = *(uint32_u *)&g_147b94464;
-    v2 = *(uint32_u *)&g_147b94468;
-    *(uint32_u *)&g_147b94460 = v1;
-    *(uint32_u *)&g_14693dc00 = v2;
-    return as_f32(v1);
+    v1 = *(uint32_u *)&g_147b94468;
+    *(uint32_u *)&g_147b94460 = *(uint32_u *)&g_147b94464;
+    *(uint32_u *)&g_14693dc00 = v1;
+    return;
 }
 
-uint128_t sub_1428ebdb0(void)
+void sub_1428ebdb0(void)
 {
     *(uint32_u *)&g_147b94440 = 0;
     *(uint128_t *)&g_147b94430 = 0;
-    return 0;
+    return;
 }

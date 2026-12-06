@@ -4,31 +4,36 @@
 #include "unsorted/140007d30.h"
 #include "unsorted/140086830.h"
 #include "unsorted/1400c7b50.h"
+#include "unsorted/1404c2f00.h"
 #include "unsorted/14069ccb0.h"
 #include "unsorted/1407ffe80.h"
 #include "unsorted/1408c7210.h"
 #include "unsorted/144e2a0d0.h"
 #include "unsorted/145647140.h"
 
-void class_1466a1b00__vf4(uint64_t a1, struct s_142130b60_1 *a2)
+uint64_t class_1466a1b00::vf4(struct s_142130b60_1 *a2)
 {
-    struct s_142130b60_33 *v1;
-    void *v2;
+    struct s_142130b60_32 *v1;
+    struct s_142130b60_33 *v2;
+    void *v3;
     uint64_t local_3b68;
     uint8_t local_3b58[15176];
 
     __chkstk();
-    v1 = ((struct s_142130b60_33 *)(*(ptr_u *)(a2->f0x8_64 + 0x3b50)));
-    if (v1 != NULL) {
-        if ((uint8_t)sub_14069fd50(((void *)(*(uint64_u *)(v1->f0x3b30_64 + 16)))) != 0) {
-            if ((uint8_t)sub_14069fde0(((void *)(*(uint64_u *)(v1->f0x3b30_64 + 16)))) == 0) {
-                v2 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)(a2->f0x0_64 + 40) + 56) + 152);
-                ((struct class_146699e40 *)((struct class_146699e40 *)&local_3b68))->ctor(((struct class_146696f80 *)(*(uint64_u *)(((char *)(v2)) + ((uint64_t)*(uint8_t *)(((char *)(v2)) + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32)), ((struct s_140034e90_1 *)(a2->f0x18_64)));
-                sub_1408c8c30(((struct class_146696f80 *)(&local_3b68)), v1, 0);
+    v1 = (struct s_142130b60_32 *)a2->f0x8_64;
+    v2 = (struct s_142130b60_33 *)v1->f0x3b50_64;
+    if (v2 != NULL) {
+        v1 = (struct s_142130b60_32 *)sub_14069fd50(*(uint64_u *)(v2->f0x3b30_64 + 16));
+        if ((uint8_t)(uint64_t)v1 != 0) {
+            v1 = (struct s_142130b60_32 *)sub_14069fde0(*(uint64_u *)(v2->f0x3b30_64 + 16));
+            if ((uint8_t)(uint64_t)v1 == 0) {
+                v3 = *(ptr_u *)(*(uint64_u *)(*(uint64_u *)(a2->f0x0_64 + 40) + 56) + 152);
+                ((struct class_146699e40 *)((struct class_146699e40 *)&local_3b68))->ctor(*(uint64_u *)(v3 + ((uint64_t)*(uint8_t *)(v3 + *(uint8_t *)&g_14a952378 + 192) << 3) + 16) + 32, a2->f0x18_64);
+                sub_1408c8c30(&local_3b68, v2, 0);
                 local_3b68 = (uint64_t)&g_146696f80;
-                sub_144e2aa90(local_3b58);
+                v1 = (struct s_142130b60_32 *)sub_144e2aa90(local_3b58);
             }
         }
     }
-    return;
+    return (uint64_t)v1;
 }

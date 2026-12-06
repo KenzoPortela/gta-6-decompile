@@ -212,7 +212,7 @@ struct std__Ref_count_obj_alloc3_T949cc4aa {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_T8774d4cb_base[16]; struct std__Ebco_base_T8774d4cb std__Ebco_base_T8774d4cb_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_T949cc4aa * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_T949cc4aa * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_T949cc4aa) == 232, "");
@@ -231,7 +231,7 @@ struct std__Ref_count_obj_alloc3_T30d0646c {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_T1d3ba375_base[16]; struct std__Ebco_base_T1d3ba375 std__Ebco_base_T1d3ba375_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_T30d0646c * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_T30d0646c * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_T30d0646c) == 104, "");
@@ -248,7 +248,7 @@ struct std__Ref_count_obj_alloc3_Ta29862d2 {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_T0ce86fab_base[16]; struct std__Ebco_base_T0ce86fab std__Ebco_base_T0ce86fab_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_Ta29862d2 * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_Ta29862d2 * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_Ta29862d2) == 88, "");
@@ -264,7 +264,7 @@ struct std__Ref_count_obj_alloc3_Ta1fab43a {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_Ta9945783_base[16]; struct std__Ebco_base_Ta9945783 std__Ebco_base_Ta9945783_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_Ta1fab43a * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_Ta1fab43a * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_Ta1fab43a) == 200, "");
@@ -281,7 +281,7 @@ struct std__Ref_count_obj_alloc3_T3094252e {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_T065a0ad7_base[16]; struct std__Ebco_base_T065a0ad7 std__Ebco_base_T065a0ad7_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_T3094252e * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_T3094252e * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_T3094252e) == 88, "");
@@ -297,7 +297,7 @@ struct std__Ref_count_obj_alloc3_Tbdd90d76 {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_T63a10c9f_base[16]; struct std__Ebco_base_T63a10c9f std__Ebco_base_T63a10c9f_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_Tbdd90d76 * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_Tbdd90d76 * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_Tbdd90d76) == 280, "");
@@ -326,7 +326,7 @@ struct std__Ref_count_obj_alloc3_Tc549269a {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_Tf4963558_base[16]; struct std__Ebco_base_Tf4963558 std__Ebco_base_Tf4963558_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_Tc549269a * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_Tc549269a * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_Tc549269a) == 120, "");
@@ -342,7 +342,7 @@ struct std__Ref_count_obj_alloc3_Tb3e7d4b2 {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_T1052d080_base[16]; struct std__Ebco_base_T1052d080 std__Ebco_base_T1052d080_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_Tb3e7d4b2 * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_Tb3e7d4b2 * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_Tb3e7d4b2) == 256, "");
@@ -361,7 +361,7 @@ struct std__Ref_count_obj_alloc3_Tfbd2a1c2 {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_T73a77e1d_base[16]; struct std__Ebco_base_T73a77e1d std__Ebco_base_T73a77e1d_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_Tfbd2a1c2 * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_Tfbd2a1c2 * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_Tfbd2a1c2) == 104, "");
@@ -378,7 +378,7 @@ struct std__Ref_count_obj_alloc3_Te5e2267a {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_T1175ab4b_base[16]; struct std__Ebco_base_T1175ab4b std__Ebco_base_T1175ab4b_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_Te5e2267a * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_Te5e2267a * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_Te5e2267a) == 88, "");
@@ -395,7 +395,7 @@ struct std__Ref_count_obj_alloc3_T89f15d5a {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_T7b8b52e4_base[16]; struct std__Ebco_base_T7b8b52e4 std__Ebco_base_T7b8b52e4_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_T89f15d5a * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_T89f15d5a * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_T89f15d5a) == 88, "");
@@ -411,7 +411,7 @@ struct std__Ref_count_obj_alloc3_Tf3d774ce {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_T0cbf71e6_base[16]; struct std__Ebco_base_T0cbf71e6 std__Ebco_base_T0cbf71e6_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_Tf3d774ce * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_Tf3d774ce * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_Tf3d774ce) == 256, "");
@@ -426,7 +426,7 @@ struct std__Ref_count_obj_alloc3_T9e75f03a {
         struct __attribute__((packed)) { uint8_t _at_std__Ebco_base_T6687d737_base[16]; struct std__Ebco_base_T6687d737 std__Ebco_base_T6687d737_base; };
     };
 #ifdef __cplusplus
-struct std__Ref_count_obj_alloc3_T9e75f03a * deleting_dtor(uint8_t a2); void vf0();
+struct std__Ref_count_obj_alloc3_T9e75f03a * deleting_dtor(uint8_t a2); uint64_t vf0();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct std__Ref_count_obj_alloc3_T9e75f03a) == 48, "");
@@ -772,7 +772,7 @@ extern const uint8_t vtable_std__Ref_count_obj_alloc3_Tf3d774ce[];
 extern const uint8_t vtable_std__Ref_count_obj_alloc3_Tfbd2a1c2[];
 extern const uint8_t vtable_std__Ref_count_resource_alloc_T4f666289[];
 
-void sub_1455fa210(struct s_1455fa210_0 *a1);
+uint64_t sub_1455fa210(struct s_1455fa210_0 *a1);
 struct s_1455fa3a0_0 *sub_1455fa3a0(struct s_1455fa3a0_0 *a1, struct s_145614dd0_1 *a2);
 struct s_1455faaa0_1 *sub_1455faaa0(struct s_1455faaa0_0 *a1, struct s_1455faaa0_1 *a2);
 struct s_1455faad0_1 *sub_1455faad0(struct s_1455faad0_0 *a1, struct s_1455faad0_1 *a2);

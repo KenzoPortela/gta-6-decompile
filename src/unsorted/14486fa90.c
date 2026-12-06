@@ -17,7 +17,7 @@ void sub_14486fa90(struct s_14486fa90_0 *a1, uint64_t a2)
         v1 = *(ptr_u *)&g_14ab7f648;
         v2 = (uint32_t)((a2 - v1->f0x0_64) / v1->f0x8_32) & 0x1ffff;
         a1->f0xd8_32 = (*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0xfffe0000) | v2;
-        sub_144f92060(a2, local_28);
+        sub_144f92060(a2, local_28, __noarg);
         v3 = *(uint32_u *)&local_28[8];
         v4 = *(uint128_t *)local_28;
         a1->f0x44_64 = v4;

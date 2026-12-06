@@ -4,15 +4,15 @@
 #include "unsorted/140057650.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1430114a0(void)
+struct class_1463b70d0 *sub_1430114a0(void)
 {
     struct class_1463b70d0 *v1;
 
-    v1 = (struct class_1463b70d0 *)sub_144d9c160(24);
+    v1 = (struct class_1463b70d0 *)sub_144d9c160(24, 8);
     if (v1 != NULL) {
         ((struct class_1463b70d0 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_1430114d0(uint64_t a1, struct class_1463b70d0 *a2)
@@ -25,8 +25,8 @@ void sub_1430114d0(uint64_t a1, struct class_1463b70d0 *a2)
 
 struct class_1463b70d0 *class_1463b70d0::ctor()
 {
-    this->vt = ((struct class_1463b70d0_vtbl *)((void *)&g_1463b70d0));
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->vt = (void *)&g_1463b70d0;
+    *(uint128_u *)((void *)this + 8) = 0;
     return this;
 }
 
@@ -34,7 +34,7 @@ struct class_1463b70d0 *class_1463b70d0::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 24);
     }
     return this;
 }
@@ -60,14 +60,14 @@ uint64_t class_1463b70d0::vf1()
 
 struct class_14659e650 *class_1463b70d0__vf2(void)
 {
-    return ((struct class_14659e650 *)(*(ptr_u *)&g_146a934a8));
+    return *(ptr_u *)&g_146a934a8;
 }
 
 void class_1463b70d0::dtor()
 {
     void *v1, *v2;
 
-    this->vt = ((struct class_1463b70d0_vtbl *)((void *)&g_1463b70d0));
+    this->vt = (void *)&g_1463b70d0;
     v1 = (void *)this->f0x8_64;
     if (v1 != NULL) {
         VCALL(v1, 0)(v1, 1);

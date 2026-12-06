@@ -19,7 +19,7 @@ void sub_143b25a10(void)
     v2 = sub_140c28410();
     v3 = sub_140b72420();
     if ((*(uint32_u *)&g_14a94378c & ((uint8_t)v3 != 0 ? (uint32_t)0 : 63)) != 0) {
-        if (((((uint8_t)v1 | (uint8_t)v2) ^ 1) | ((uint32_t)sub_1406ed110() != 0)) != 0) {
+        if (((((uint8_t)v1 | (uint8_t)v2) ^ 1) | ((uint32_t)sub_1406ed110(0)   != 0)) != 0) {
             return;
         }
     }

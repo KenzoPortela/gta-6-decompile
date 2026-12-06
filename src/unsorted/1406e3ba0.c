@@ -5,10 +5,9 @@
 #include "unsorted/140358c00.h"
 #include "unsorted/140470a10.h"
 
-int32_t sub_1406e3ba0(void)
+void sub_1406e3ba0(void)
 {
     struct s_1406e3ba0_32 *v1;
-    uint32_t v2;
 
     v1 = *(ptr_u *)&g_149f13f20;
     if ((v1->f0x5a1_8 & 1) != 0) {
@@ -17,9 +16,8 @@ int32_t sub_1406e3ba0(void)
         v1->f0x1124_32 = 0;
         sub_1406e3bf0();
     }
-    v2 = v1->f0x1120_32;
-    v1->f0x1120_32 = 2;
-    return v2;
+    (void)(atomic_xchg32((uint64_t)&v1->f0x1120_32, 2));
+    return;
 }
 
 void sub_1406e3bf0(void)

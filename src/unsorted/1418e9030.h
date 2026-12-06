@@ -32,7 +32,7 @@ void sub_1418e9060(struct s_1418e90a0_0 *a1);
 void sub_1418e9070(struct s_1418e9070_0 *a1);
 void sub_1418e90a0(struct s_1418e90a0_0 *a1, struct s_1418e90a0_1 *a2);
 void sub_1418e91b0(struct s_1418e91b0_0 *a1);
-void sub_1418e91f0(struct s_1418e91f0_0 *a1);
+uint64_t sub_1418e91f0(struct s_1418e91f0_0 *a1);
 void sub_1418e9200(void *a1, struct s_1418e9200_1 *a2);
 void sub_1418e9250(struct s_1418e9250_0 *a1, uint64_t a2);
 void sub_1418e9270(struct s_140bf31f0_0 *a1);

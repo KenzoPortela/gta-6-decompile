@@ -161,7 +161,7 @@ void sub_143808730(struct s_143808730_0 *a1, uint8_t a2)
     *(uint128_t *)&local_2d8[144] = v26;
     *(uint128_t *)&local_2d8[160] = v16;
     *(uint128_t *)&local_2d8[176] = v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v26, v26, 2, 0, 5, 7)), v_shuffle32x4(v16, v16, 1, 2, 4, 7), v_fmul32x4(v_shuffle32x4(v26, v26, 1, 2, 4, 7), v_shuffle32x4(v16, v16, 2, 0, 5, 7)));
-    v54 = as_f32((uint32_t)VCALL(v2, 7)(v2, v28, 0, 1, 0));
+    v54 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v2, 7))(v2, v28, 0, 1, 0));
     v55 = (uint128_t)as_u32(v54 * as_f32((uint32_t)v_select32x4(insert128(v27, (uint32_t)-(int32_t)(as_f32((uint32_t)v27) == 0.0f), 0, 32), u128(0x4080000040800000, 0x4080000040800000), u128(0x3f8000003f800000, 0x3f8000003f800000))));
     *(uint128_t *)&local_2d8[192] = v_fmul32x4(v_shuffle32x4(v55, v55, 0, 0, 0, 0), u128(0x38d1b71800000000, 0x38d1b71838d1b718));
     if (as_f32((uint32_t)v27) >= 0.0f) {
@@ -325,7 +325,7 @@ void sub_143808ee0(struct s_143808ee0_0 *a1)
     return;
 }
 
-void sub_143809010(void *a1)
+uint64_t sub_143809010(void *a1)
 {
     uint128_t v1;
     uint128_t local_38;
@@ -337,8 +337,7 @@ void sub_143809010(void *a1)
     *(ptr_u *)&local_20[16] = (void *)sub_1408d04c0;
     *(ptr_u *)&local_20[24] = (void *)sub_140004380;
     local_38 = v1;
-    sub_1402e5b80(4, local_20);
-    return;
+    return sub_1402e5b80(4, local_20);
 }
 
 void sub_143809060(struct s_143809060_0 *a1)
@@ -357,19 +356,17 @@ void sub_143809060(struct s_143809060_0 *a1)
     return;
 }
 
-int8_t sub_1438090b0(void *a1, uint64_t a2)
+void sub_1438090b0(void *a1, uint64_t a2)
 {
-    void *v1, *v3;
-    uint8_t v2;
+    void *v1, *v2;
 
     v1 = a1 + 73;
-    v2 = (*(uint8_t *)v1 & 0xfd) | (uint8_t)(a2 << 1);
-    *(uint8_t *)v1 = v2;
+    *(uint8_t *)v1 = (*(uint8_t *)v1 & 0xfd) | (uint8_t)(a2 << 1);
     if ((uint8_t)a2 != 0) {
-        v3 = a1 + 72;
-        *(uint8_t *)v3 = *(uint8_t *)v3 & 0xf7;
+        v2 = a1 + 72;
+        *(uint8_t *)v2 = *(uint8_t *)v2 & 0xf7;
     }
-    return v2;
+    return;
 }
 
 int8_t sub_1438090d0(struct s_1438090d0_0 *a1)

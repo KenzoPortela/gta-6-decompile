@@ -7,7 +7,7 @@
 #include "unsorted/144efdc80.h"
 #include "unsorted/144f96ad0.h"
 
-void class_1466774f0::vf5(struct s_14005c400_0 *a2)
+struct s_140087e90_16 *class_1466774f0::vf5(struct s_14005c400_0 *a2)
 {
     uint128_t v1;
     uint32_t v2;
@@ -15,11 +15,10 @@ void class_1466774f0::vf5(struct s_14005c400_0 *a2)
     uint128_t local_60;
     uint8_t local_48[28];
 
-    v1 = sub_144f96ad0(((void *)(this->f0xd8_64)), this->f0xe0_32);
-    sub_144efdc80(((struct s_140311890_0 *)(((char *)((void *)this)) + 64)), ((struct s_1408661b0_32 *)(local_48)), v1);
+    v1 = sub_144f96ad0(this->f0xd8_64, this->f0xe0_32);
+    sub_144efdc80((void *)this + 64, local_48, v1);
     v2 = *(uint32_u *)&local_48[24];
     v3 = *(uint64_u *)&local_48[16];
     local_60 = *(uint128_u *)local_48;
-    sub_140087e90(a2, 2, v1, 0, v2, __unset(stack_30), __unset(stack_38), v3);
-    return;
+    return (struct s_140087e90_16 *)sub_140087e90(a2, 2, v1, 0, v2, __unset(stack_30), __unset(stack_38), v3);
 }

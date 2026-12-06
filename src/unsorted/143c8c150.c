@@ -8,23 +8,24 @@
 int8_t sub_143c8c150(void *a1, uint32_t a2)
 {
     int32_t v1;
-    uint64_t v2;
-    struct s_143c8c150_32 *v3;
+    uint64_t v2, v3;
+    struct s_143c8c150_32 *v4;
 
     v1 = *(uint32_u *)&g_1492dd000;
     if (v1 == 0) {
         return 0;
     }
-    v2 = 0;
-    while (*(uint32_u *)(g_1492dcfec + v2) != a2) {
-        v2 = v2 + 4;
-        if ((uint64_t)((int64_t)v1 << 2) == v2) {
+    v2 = (int64_t)v1 << 2;
+    v3 = 0;
+    while (*(uint32_u *)(g_1492dcfec + v3) != a2) {
+        v3 = v3 + 4;
+        if (v2 == v3) {
             return 0;
         }
     }
-    v3 = (struct s_143c8c150_32 *)sub_145efc3a0(a1 + 0x10cd4, a2);
-    if (v3 != NULL) {
-        return v3->f0x4_8;
+    v4 = (struct s_143c8c150_32 *)sub_145efc3a0(a1 + 0x10cd4, a2);
+    if (v4 != NULL) {
+        return v4->f0x4_8;
     }
     return 0;
 }

@@ -7,7 +7,7 @@
 int32_t sub_145ec0ec0(struct s_145ec0ec0_0 *a1, struct s_145ec0ec0_1 *a2)
 {
     uint32_t v1, v2, v3, v6, v9, v10;
-    bool v4, v5;
+    bool v4, v5, v11;
     uint8_t v7, v8;
 
     v1 = a1->f0x2c_32;
@@ -34,8 +34,9 @@ int32_t sub_145ec0ec0(struct s_145ec0ec0_0 *a1, struct s_145ec0ec0_1 *a2)
     }
     v9 = a2->f0x28_32;
     v10 = a1->f0x28_32;
+    v11 = v10 < v9;
     if (v10 > v9) {
         return 0xffffffff;
     }
-    return (uint32_t)(v10 < v9);
+    return (uint32_t)v11;
 }

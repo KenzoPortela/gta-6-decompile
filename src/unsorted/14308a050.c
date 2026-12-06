@@ -8,13 +8,15 @@
 
 void sub_14308a050(void *a1, struct s_14096b6e0_0 *a2, void *a3, uint8_t a4)
 {
+    void *v1;
     uint128_t local_38;
     uint8_t local_28[16];
 
     if (a1 != NULL) {
+        v1 = a1 + ((uint32_t)a4 << 7) + 1296;
         local_38 = *(uint128_t *)a3;
         sub_144dc3790(&local_38, local_28);
-        sub_142fafff0(a1 + ((uint32_t)a4 << 7) + 1296, a2, local_28);
+        sub_142fafff0(v1, a2, local_28);
     }
     return;
 }

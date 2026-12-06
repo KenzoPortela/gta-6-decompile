@@ -10,7 +10,7 @@ extern uint64_t g_14a9435b8;
 
 void sub_144ad1150(void);
 void sub_144ad1160(void);
-void sub_144ad1170(void);
+int32_t sub_144ad1170(void);
 void sub_144ad1180(void);
 void sub_144ad1190(void);
 

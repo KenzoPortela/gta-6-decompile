@@ -37,12 +37,11 @@ void sub_14249d300(struct s_14249d4d0_0 *a1, void *a2, void *a3, void *a4, uint6
     return;
 }
 
-uint64_t sub_14249d3f0(struct s_14249d4d0_0 *a1, struct s_14249d3f0_1 *a2, void *a3, void *a4, uint64_t a5)
+void sub_14249d3f0(struct s_14249d4d0_0 *a1, struct s_14249d3f0_1 *a2, void *a3, void *a4, uint64_t a5)
 {
     uint128_t v1, v3, v5, v7;
     void *v2, *v4;
     uint32_t v6, v8;
-    uint64_t v9;
     uint128_t local_88;
     uint128_t local_78;
     uint128_t local_68;
@@ -63,9 +62,9 @@ uint64_t sub_14249d3f0(struct s_14249d4d0_0 *a1, struct s_14249d3f0_1 *a2, void 
     local_58 = *(uint128_t *)v4;
     v8 = a2->f0x40_32;
     local_78 = v7;
-    v9 = sub_14249d560(a1, &local_88, v8, &local_78, &local_58);
+    sub_14249d560(a1, &local_88, v8, &local_78, &local_58);
     *(uint128_t *)v2 = local_88;
-    return v9;
+    return;
 }
 
 void sub_14249d4d0(struct s_14249d4d0_0 *a1, void *a2, uint64_t a3, void *a4, uint64_t a5)
@@ -90,7 +89,7 @@ void sub_14249d4d0(struct s_14249d4d0_0 *a1, void *a2, uint64_t a3, void *a4, ui
     return;
 }
 
-void *sub_14249d560(struct s_14249d560_0 *a1, void *a2, uint64_t a3, void *a4, uint64_t a5)
+void sub_14249d560(struct s_14249d560_0 *a1, void *a2, uint64_t a3, void *a4, uint64_t a5)
 {
     uint128_t v1, v3, v4, v5;
     void *v2;
@@ -109,5 +108,5 @@ void *sub_14249d560(struct s_14249d560_0 *a1, void *a2, uint64_t a3, void *a4, u
     v4 = a1->f0x14_32;
     v5 = v_shuffle32x4(v4, v4, 0, 0, 0, 0);
     *(uint128_t *)a2 = v_fmuladd32x4(v_fsub32x4(local_38, v5), *(uint128_u *)a4, v5);
-    return v2;
+    return;
 }

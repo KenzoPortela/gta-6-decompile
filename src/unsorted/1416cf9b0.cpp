@@ -11,12 +11,12 @@ int32_t class_146187fe0::vf16()
     uint32_t v2, v3, v5, v7;
     struct s_1416cf9b0_32 *v4, *v6;
 
-    v1 = ((char *)((void *)this)) + 4704;
-    sub_140004b40(((struct s_140004b40_0 *)(v1)));
+    v1 = (void *)this + 4704;
+    sub_140004b40(v1);
     v2 = 288;
     for (;;) {
         v3 = v2 - 1;
-        v4 = ((struct s_1416cf9b0_32 *)(*(ptr_u *)(((char *)((void *)this)) + ((uint64_t)v3 << 3) + 48)));
+        v4 = *(ptr_u *)((void *)this + ((uint64_t)v3 << 3) + 48);
         if (v4 == NULL) goto continue_1416cf9df;
         v5 = 0;
         do {
@@ -33,6 +33,6 @@ int32_t class_146187fe0::vf16()
         }
         v2 = v3;
     }
-    sub_144d9dab0(((struct s_140004b40_0 *)(v1)));
+    sub_144d9dab0(v1);
     return v5;
 }

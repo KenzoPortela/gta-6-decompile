@@ -9,9 +9,9 @@
 
 int32_t sub_1456dc310(struct s_1456dc310_0 *a1)
 {
-    void *v1, *v4;
-    uint64_t v2, v3;
-    uint32_t v5;
+    void *v1, *v5, *v7;
+    uint64_t v2, v4, v8;
+    uint32_t v3, v6;
 
     if (*(uint32_u *)&g_14a924028 != 0) {
         if (*(uint32_u *)&g_14a92402c != 0) {
@@ -133,21 +133,23 @@ int32_t sub_1456dc310(struct s_1456dc310_0 *a1)
         v1 = (void *)&g_14a924028;
         v2 = 0;
     }
-    *(uint32_u *)v1 = *(uint32_u *)v1 + 1;
-    v3 = (uint32_t)(v2 * 5) << 5;
-    v4 = (void *)g_14a923128 + v3;
-    *(uint64_u *)v4 = 19;
-    if (v4 == a1) {
+    v3 = atomic_add32((uint64_t)v1, 1);
+    v4 = (uint32_t)(v2 * 5) << 5;
+    v5 = (void *)g_14a923128 + v4;
+    *(uint64_u *)v5 = 19;
+    if (v5 == a1) {
         return v2;
     }
-    v5 = a1->f0x4_32;
-    if (v5 == 0) {
+    v6 = a1->f0x4_32;
+    if (v6 == 0) {
         return v2;
     }
-    if (v5 > 19) {
-        *(uint32_u *)v4 = v5;
+    v7 = (void *)a1 + 8;
+    v8 = (uint64_t)v6 << 3;
+    if (v6 > 19) {
+        *(uint32_u *)v5 = v6;
     }
-    memcpy((void *)&g_14a923130 + v3, (void *)a1 + 8, (uint64_t)v5 << 3);
-    *(uint32_u *)(g_14a92312c + v3) = v5;
+    memcpy((void *)&g_14a923130 + v4, v7, v8);
+    *(uint32_u *)(g_14a92312c + v4) = v6;
     return v2;
 }

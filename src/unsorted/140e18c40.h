@@ -243,6 +243,7 @@ extern uint32_t g_147647c7c;
 extern v128_t g_147647c80;
 extern uint32_t g_147647c84;
 extern uint32_t g_147647c98;
+extern uint8_t g_149a62840[];
 extern uint32_t g_149a62944;
 extern uint32_t g_149a62960;
 extern uint32_t g_149a62a08;
@@ -256,8 +257,8 @@ extern uint8_t g_149a62a3c[];
 extern uint8_t g_149a62a40[];
 
 int32_t sub_140e18c40(struct s_140e18c40_0 *a1);
-int32_t sub_140e18d30(struct s_1406e6040_0 *a1, uint32_t a2);
-uint128_t sub_140e18d60(void);
+void sub_140e18d30(struct s_1406e6040_0 *a1, uint64_t a2);
+void sub_140e18d60(void);
 float sub_140e18da0(struct s_140e18da0_0 *a1);
 int8_t sub_140e18df0(struct s_140e18df0_0 *a1, void *a2);
 int8_t sub_140e18f40(uint32_t a1);

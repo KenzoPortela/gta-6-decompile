@@ -48,7 +48,7 @@ void sub_142459660(struct class_1461da2d0 *a1, uint128_t a2)
                 v10 = *(ptr_u *)local_230;
                 v11 = v8;
                 do {
-                    ((__regs_t (*)(FD_ANYARGS))sub_142459840)(v10, v7,   &v12);
+                    sub_142459840(v10, v7,   &v12);
                     v13 = v2 + 1;
                     *(uint32_u *)&local_210[4] = v13;
                     v14 = (uint64_t)local_258 + ((uint64_t)(uint32_t)v2 << 3);
@@ -132,7 +132,7 @@ __regs_t sub_142459840(struct s_142459840_0 *a1, uint128_t a2)
         v17 = *(int32_u *)(g_14674e0ac + ((uint64_t)v16 << 2)) + (uint64_t)g_14674e0ac;
         switch ((uint64_t)v16) {
         case 0:
-            exp2f(as_f32((uint32_t)v8) * 0.1660964f);
+            exp2f(as_f32((uint32_t)v8) * 0.1660964f,   &v18);
             v17 = __clobbered_rax;
             v8 = (uint128_t)(uint32_t)-(int32_t)(0.0f <= as_f32((uint32_t)v8) + 99.0f) & v18;
             break;
@@ -151,7 +151,7 @@ __regs_t sub_142459840(struct s_142459840_0 *a1, uint128_t a2)
             if (!(as_f32((uint32_t)v8) > 0.0f)) {
                 v8 = 0;
             } else {
-                exp2f(f32_fma(as_f32((uint32_t)v8), 11.513367f, -11.513367f));
+                exp2f(f32_fma(as_f32((uint32_t)v8), 11.513367f, -11.513367f),   &v22);
                 v17 = __clobbered_rax;
                 v8 = insert128(v22, as_u32(as_f32((uint32_t)v22) * 20000.0f), 0, 32);
             }

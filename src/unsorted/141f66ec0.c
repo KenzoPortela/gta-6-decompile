@@ -24,14 +24,14 @@ int32_t sub_141f66ec0(uint32_t a1)
             v4 = v4 + 32;
             if (v2 == v4) {
                 if (v1 == 60) break;
-                goto L_141f66f48;
+                goto L_b5;
             }
         }
         v6 = 0;
         sub_144d9dab0(&g_1471288a0);
         return v6;
     }
-L_141f66f48:
+L_b5:
     v7 = *(uint128_u *)local_30;
     *(uint32_u *)&g_147129060 = v1 + 1;
     v8 = *(uint64_u *)&local_30[16];

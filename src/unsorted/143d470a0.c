@@ -3,7 +3,6 @@
 #include "unsorted/143d470a0.h"
 #include "unsorted/140001000.h"
 #include "unsorted/1400ff5d0.h"
-#include "unsorted/1411e3e80.h"
 
 void sub_143d470a0(struct s_143d470a0_0 *a1, void *a2)
 {
@@ -16,9 +15,8 @@ void sub_143d470a0(struct s_143d470a0_0 *a1, void *a2)
     void *v18;
     uint32_t local_1c;
 
-    v1 = a1->f0x130_32;
+    v1 = atomic_cas32((uint64_t)&a1->f0x130_32, 0, 1);
     v2 = v1 == 0;
-    a1->f0x130_32 = v2 ? 1 : v1;
     if ((uint32_t)(v2 ? 0 : (uint64_t)v1) == 1) {
         v3 = 8;
         do {
@@ -29,9 +27,8 @@ void sub_143d470a0(struct s_143d470a0_0 *a1, void *a2)
                 v4 = v4 + 1;
                 local_1c = v4;
             }
-            v5 = a1->f0x130_32;
+            v5 = atomic_cas32((uint64_t)&a1->f0x130_32, 0, 1);
             v6 = v5 == 0;
-            a1->f0x130_32 = v6 ? 1 : v5;
             v3 = shl32(v3, (uint8_t)(v3 < 1024));
         } while ((uint32_t)(v6 ? 0 : (uint64_t)v5) == 1);
     }
@@ -79,13 +76,13 @@ void sub_143d471b0(struct s_143d471c0_0 *a1, void *a2)
     sub_143d471c0(a1, a2, a2 + 32); return;
 }
 
-void *sub_143d471c0(struct s_143d471c0_0 *a1, void *a2, void *a3)
+void sub_143d471c0(struct s_143d471c0_0 *a1, void *a2, void *a3)
 {
     uint64_t v1, v2;
     void *v3, *v4, *v5;
 
     if (a2 == a3) {
-        return a2;
+        return;
     }
     v1 = (int32_t)a1->f0x100_32;
     v2 = (v1 << 5) + (uint64_t)a1;
@@ -101,5 +98,5 @@ void *sub_143d471c0(struct s_143d471c0_0 *a1, void *a2, void *a3)
         v1 = a1->f0x100_32;
     }
     a1->f0x100_32 = (uint32_t)v1 - (uint32_t)(((uint64_t)a3 - (uint64_t)a2) >> 5);
-    return a2;
+    return;
 }

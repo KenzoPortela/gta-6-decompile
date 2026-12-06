@@ -64,7 +64,8 @@ void sub_141045ee0(uint32_t a1)
 void sub_141045ef0(struct s_141045ef0_0 *a1, struct s_140842570_0 *a2)
 {
     uint32_t v1;
-    struct s_141045ef0_32 *v2, *v3;
+    struct s_141045ef0_32 *v2;
+    uint64_t v3;
 
     if (a1->f0xd5_8 != 1) {
         return;
@@ -72,11 +73,11 @@ void sub_141045ef0(struct s_141045ef0_0 *a1, struct s_140842570_0 *a2)
     v1 = a1->f0x4_32;
     if (v1 != 0) {
         v2 = (struct s_141045ef0_32 *)a1->f0x8_64;
-        v3 = v2;
+        v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            sub_1420ce050(a2, v3->f0x8_8, v3->f0x0_64, 0, 0);
-            v3 = (void *)v3 + 16;
-        } while ((uint64_t)v3 != ((uint64_t)v1 << 4) + (uint64_t)v2);
+            sub_1420ce050(a2, v2->f0x8_8, v2->f0x0_64, 0, 0);
+            v2 = (void *)v2 + 16;
+        } while ((uint64_t)v2 != v3);
     }
     a1->f0x4_32 = 0;
     a1->f0xd5_8 = 0;

@@ -20,6 +20,7 @@ int8_t sub_141b274b0(struct s_141b274b0_0 *a1)
     uint32_t v1, v2, v5, v6, v7;
     uint8_t v3;
     struct s_141b274b0_32 *v4;
+    bool v8;
 
     sub_140004b40(&g_1476cf938);
     v1 = *(uint32_u *)&g_1476cff94;
@@ -37,6 +38,7 @@ int8_t sub_141b274b0(struct s_141b274b0_0 *a1)
         *(uint32_u *)&g_1476cff9c = v7 - (v7 >= v2 ? v2 : 0);
         *(uint32_u *)&g_1476cff94 = v1 + 1;
     }
+    v8 = v1 != v2;
     sub_144d9dab0(&g_1476cf938);
-    return v1 != v2;
+    return v8;
 }

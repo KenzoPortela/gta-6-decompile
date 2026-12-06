@@ -22,14 +22,13 @@ int32_t sub_1411e1390(struct s_1411e1390_0 *a1, struct s_1411e1390_1 *a2, void *
     return (uint32_t)(*(uint8_t *)a3 == 0) << 1;
 }
 
-int8_t sub_1411e13f0(uint8_t a1, void *a2, void *a3)
+void sub_1411e13f0(uint8_t a1, void *a2, void *a3)
 {
-    uint8_t v1, v2, v3;
+    uint8_t v1, v2;
 
     v1 = *(uint8_t *)a3;
     v2 = (-(int32_t)(a1 == 0) | a1) & v1;
     *(uint8_t *)a2 = v2;
-    v3 = v2 ^ v1;
-    *(uint8_t *)a3 = v3;
-    return v3;
+    *(uint8_t *)a3 = v2 ^ v1;
+    return;
 }

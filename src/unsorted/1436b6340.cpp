@@ -54,17 +54,17 @@ int32_t class_1464adfe0::vf74(void *a2)
         if (v7 == NULL) {
             v2 = 77;
         } else {
-            v8 = (struct s_1436b6340_37 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v7->f0x650_64)), 132);
+            v8 = (struct s_1436b6340_37 *)sub_144f3ea40(v7->f0x650_64, 132);
             if (v8 == NULL) {
                 v2 = 65;
             } else {
-                v9 = (struct s_1436b6340_38 *)sub_1413c4a40(((struct s_1408d5e80_76 *)(v8)));
+                v9 = (struct s_1436b6340_38 *)sub_1413c4a40(v8);
                 if (v9 == NULL) {
                     if ((uint8_t)sub_140005970((__clobbered_rcx & 0xffffffffffffff00) | v8->f0x9d0_8) == 0) {
                         return 180;
                     }
                 } else if ((v9->f0xc0_32 & 3) == 1) goto L_1436b643c;
-                if ((uint8_t)sub_144695570(((struct s_1408d5e80_76 *)(v8))) == 0) {
+                if ((uint8_t)sub_144695570(v8) == 0) {
                     return 318;
                 }
             L_1436b643c:
@@ -74,7 +74,7 @@ int32_t class_1464adfe0::vf74(void *a2)
                 if (!v6) {
                     v10 = v4->f0xfaa0_32;
                     if ((uint8_t)sub_1409c7c50(v4, (uint32_t)v10) != 0) {
-                        if ((uint8_t)sub_1430c5850(((char *)((void *)v4)) + (int64_t)v10 * 1744 + 0xfac0, this->f0x24_32) == 0) {
+                        if ((uint8_t)sub_1430c5850((void *)v4 + (int64_t)v10 * 1744 + 0xfac0, this->f0x24_32) == 0) {
                             return 502;
                         }
                     }
@@ -94,6 +94,6 @@ int32_t class_1464adfe0::vf75()
 
     sub_14501bda0(*(uint64_u *)&g_14ab77bd8, *(uint8_t *)&g_14ab7a315, &local_18, this->f0x2e8_16, this->f0x2ea_8);
     v1 = *(uint32_u *)&g_14a9b3f50;
-    v2 = sub_1452d2970(((struct s_140a04c00_0 *)(sub_14501bc50(((struct s_140384900_34 *)(local_18))))), 0, 0.5f, v1);
+    v2 = sub_1452d2970(sub_14501bc50(local_18), 0, 0.5f, v1);
     return (uint8_t)v2 != 0 ? ((*(uint8_t *)&g_14a4a0131 & 1) != 0 ? (uint32_t)484 : 1) : 387;
 }

@@ -3,13 +3,12 @@
 #include "unsorted/141f8e960.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140004430.h"
-#include "unsorted/140006660.h"
 #include "unsorted/1401d94c0.h"
 #include "unsorted/140b39840.h"
 #include "unsorted/144d9dcb0.h"
 #include "unsorted/1455db8cc.h"
 
-uint128_t sub_141f8e960(struct s_141f8e960_0 *a1)
+void sub_141f8e960(struct s_141f8e960_0 *a1)
 {
     uint64_t v1, v6, v7, v9, v10, v12, v13, v16, v17, v18;
     struct s_141f8e960_35 *v2;
@@ -96,5 +95,5 @@ uint128_t sub_141f8e960(struct s_141f8e960_0 *a1)
     a1->f0x28_32 = 0x3f800000;
     a1->f0x3c_32 = 0;
     *(uint128_u *)((void *)a1 + 44) = 0;
-    return 0;
+    return;
 }

@@ -23,7 +23,7 @@ extern uint32_t g_14745566c;
 extern uint32_t g_147528440;
 
 void sub_145aa0fc0(void);
-int32_t sub_145aa1090(struct s_145aa1090_0 *a1, void *a2);
+void sub_145aa1090(struct s_145aa1090_0 *a1, void *a2);
 void sub_145aa1280(uint32_t a1);
 
 #ifdef __cplusplus

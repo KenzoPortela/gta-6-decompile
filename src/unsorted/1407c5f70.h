@@ -6,6 +6,7 @@ extern "C" {
 #define s_1407c5f70_33 s_140001830_35
 #define s_1407c6060_1 s_140001830_35
 #define s_1407c6060_33 s_1401d69d0_0
+#define s_1407c6060_37 s_14005bce0_43
 #define s_1407c6060_38 s_140064f50_34
 
 struct s_1407c5f70_0 {
@@ -60,11 +61,6 @@ struct s_1407c6060_36 {
     uint32_t f0x10_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1407c6060_36) == 20, "");
-struct s_1407c6060_37 {
-    uint8_t _pad_0x0[48];
-    uint64_t f0x30_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_1407c6060_37) == 56, "");
 struct s_1407c6060_39 {
     uint8_t _pad_0x0[8];
     uint64_t f0x8_64;
@@ -77,7 +73,7 @@ struct s_140001830_35;
 extern uint64_t g_14abc3cb0;
 extern uint8_t g_14abc4750[];
 
-void sub_1407c5f70(struct s_1407c5f70_0 *a1);
+int8_t sub_1407c5f70(struct s_1407c5f70_0 *a1);
 uint64_t sub_1407c6060(uint64_t a1, struct s_1407c6060_1 *a2);
 
 #ifdef __cplusplus

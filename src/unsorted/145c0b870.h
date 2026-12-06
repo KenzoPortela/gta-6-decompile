@@ -14,8 +14,8 @@ extern uint8_t g_147a0b200;
 void sub_145c0b870(void);
 void sub_145c0b880(void);
 void sub_145c0b8e0(void);
-uint128_t sub_145c0b900(void *a1);
-uint128_t sub_145c0b920(void *a1);
+void sub_145c0b900(void *a1);
+void sub_145c0b920(void *a1);
 
 #ifdef __cplusplus
 }

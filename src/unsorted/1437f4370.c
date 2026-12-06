@@ -4,19 +4,20 @@
 
 int32_t sub_1437f4370(uint32_t a1, void *a2)
 {
-    uint64_t v1, v3;
-    uint32_t v2, v4;
+    uint64_t v1, v2, v4;
+    uint32_t v3, v5;
 
     if (a1 == 0) {
         return 0;
     }
-    v1 = 0;
+    v1 = (uint64_t)a1 << 3;
     v2 = 0;
+    v3 = 0;
     do {
-        v3 = v1 + 8;
-        v4 = v2 + *(uint32_u *)(*(uint64_u *)(a2 + v1) + 44);
-        v1 = v3;
+        v4 = v2 + 8;
+        v5 = v3 + *(uint32_u *)(*(uint64_u *)(a2 + v2) + 44);
         v2 = v4;
-    } while ((uint64_t)a1 << 3 != v1);
-    return v4;
+        v3 = v5;
+    } while (v1 != v2);
+    return v5;
 }

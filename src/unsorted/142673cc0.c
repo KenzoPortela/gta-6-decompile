@@ -8,17 +8,19 @@
 #include "unsorted/1419a7950.h"
 #include "unsorted/145bba3e0.h"
 
-void sub_142673cc0(void)
+int8_t sub_142673cc0(void)
 {
-    sub_142673cd0(); return;
+    return sub_142673cd0();
 }
 
-void sub_142673cd0(void)
+int8_t sub_142673cd0(void)
 {
+    uint64_t v1;
+
     sub_140109540(&g_1476d58d0);
     sub_1414e8110(&g_1476d58d0);
-    sub_145bba8e0(&g_1476d5930);
+    v1 = sub_145bba8e0(&g_1476d5930);
     *(uint32_u *)&g_1476d5b44 = 0;
     *(uint8_t *)&g_1476d5b50 = 0;
-    return;
+    return v1;
 }

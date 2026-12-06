@@ -3,7 +3,7 @@
 #include "unsorted/144e23010.h"
 #include "unsorted/144feb6a0.h"
 
-uint64_t sub_144e23010(void *a1, void *a2, void *a3)
+void sub_144e23010(void *a1, void *a2, void *a3)
 {
     uint128_t v1;
     uint128_t local_38;
@@ -13,5 +13,6 @@ uint64_t sub_144e23010(void *a1, void *a2, void *a3)
     v1 = *(uint128_t *)a3;
     local_38 = *(uint128_t *)(a2 + 16);
     local_28 = v1;
-    return sub_144feda30(&local_28, &local_38, a1, a1 + 16, local_18);
+    sub_144feda30(&local_28, &local_38, a1, a1 + 16, local_18);
+    return;
 }

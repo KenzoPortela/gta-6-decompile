@@ -29,7 +29,7 @@ void sub_141bd1e10(struct s_141bd1eb0_0 *a1, void *a2, uint8_t a3, uint8_t a4)
             if (v4 != NULL) {
                 do {
                     v5 = (struct s_141bd1e10_32 *)v4->f0x10_64;
-                    sub_144d9c130(v4);
+                    sub_144d9c130(v4, 24);
                     v4 = v5;
                 } while (v4 != NULL);
                 v3 = *(uint32_u *)&local_28[8];

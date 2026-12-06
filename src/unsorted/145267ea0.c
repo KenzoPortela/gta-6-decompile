@@ -32,9 +32,9 @@ int8_t sub_145267ea0(struct s_145267ea0_0 *a1, void *a2, void *a3, void *a4)
     if (v2 != NULL) {
         v3 = (struct s_145267ea0_35 *)v2->f0x60_64;
         v4 = (void *)v3->f0x18_64;
-        ((void (*)(FD_ANYARGS))sub_145267fd0)(v4, v3->f0x74_32,   &v5);
+        sub_145267fd0(v4, v3->f0x74_32,   &v5);
         *(uint32_u *)a3 = v5;
-        ((void (*)(FD_ANYARGS))sub_145268010)(v4, v3->f0x74_32,   &v6);
+        sub_145268010(v4, v3->f0x74_32,   &v6);
         *(uint32_u *)a2 = v6;
     }
     *(uint32_u *)a4 = 0;
@@ -48,7 +48,7 @@ int8_t sub_145267ea0(struct s_145267ea0_0 *a1, void *a2, void *a3, void *a4)
         sub_1455db994();
     }
     if (*(uint32_u *)(*(uint64_u *)*(uint64_t __seg_gs *)0x58 + 4656) == 0) {
-        ((void * (*)(FD_ANYARGS))sub_1411c2c90)(a1,   &v8);
+        sub_1411c2c90(a1,   &v8);
     } else {
         if (*(uint8_t *)&g_1492def81 != 1) {
             return v1 != NULL;

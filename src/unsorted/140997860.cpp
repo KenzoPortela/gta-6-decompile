@@ -3,6 +3,7 @@
 #include "unsorted/140997860.h"
 #include "unsorted/140001000.h"
 #include "unsorted/14002dec0.h"
+#include "unsorted/140088aa0.h"
 #include "unsorted/140151a80.h"
 #include "unsorted/1402f0b40.h"
 #include "unsorted/14038b6c0.h"
@@ -20,14 +21,15 @@
 #include "unsorted/14532f100.h"
 #include "unsorted/1455db8cc.h"
 
-void class_146544240::vf4()
+struct s_140088aa0_34 *class_146544240::vf4()
 {
-    void *v1;
+    void *v1, *v5;
     struct s_140997860_35 *v2;
     struct s_1435f1e10_0 *v3;
     struct s_1435f1e10_0 *v4;
-    struct s_1435f1e10_0 *v5;
-    uint32_t v6;
+    struct s_1435f1e10_0 *v6;
+    uint32_t v7;
+    struct s_140997860_16 *v8;
     uint32_t local_1c;
 
     v1 = (void *)(this->f0x8_64 & 0xfffffffffffffff0);
@@ -66,15 +68,17 @@ L_b7:
         if (v4 != NULL) {
             sub_1435f1e10(v4, v1);
         }
-        v5 = (struct s_1435f1e10_0 *)sub_141545c40(this->f0x8cc_32);
-        if (v5 != NULL) {
-            sub_1435f1e10(v5, v1);
+        v5 = ((char *)((void *)this)) + 1808;
+        v6 = (struct s_1435f1e10_0 *)sub_141545c40(this->f0x8cc_32);
+        if (v6 != NULL) {
+            sub_1435f1e10(v6, v1);
         }
-        sub_14080b750(((struct s_1402f5410_3 *)(((char *)((void *)this)) + 1808)));
+        sub_14080b750(((struct s_1402f5410_3 *)(v5)));
     }
 L_b20:
-    v6 = this->f0x10_32;
-    *(uint8_t *)(((char *)(sub_141755d40(*(uint32_u *)(((char *)(v1)) + 156)))) + 12) = (uint8_t)(v6 >> 9) & 1;
+    v7 = this->f0x10_32;
+    v8 = (struct s_140997860_16 *)sub_141755d40(*(uint32_u *)(((char *)(v1)) + 156));
+    v8->f0xc_8 = (uint8_t)(v7 >> 9) & 1;
     this->f0x8_8 = this->f0x8_8 | 1;
-    return;
+    return v8;
 }

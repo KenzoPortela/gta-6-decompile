@@ -3,9 +3,10 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_1420ffea0_33 s_1402bd670_32
+#define s_1420ffea0_16 s_1402bd670_32
 #define s_1420ffea0_32 s_1402be3d0_32
 #define s_1420ffea0_0 s_140d047b0_32
+#define s_1420ffea0_33 s_140003730_35
 
 
 struct s_140d047b0_32;

@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/144d8f4b0.h"
 #include "unsorted/140004380.h"
+#include "unsorted/1400f9c40.h"
 #include "unsorted/1439c6120.h"
 #include "unsorted/14497b560.h"
 #include "unsorted/14497ebd0.h"
@@ -157,10 +158,13 @@ L_b11:
     return v4;
 }
 
-void sub_144d8f900(struct s_144d8f900_0 *a1)
+struct s_144d8f900_16 *sub_144d8f900(struct s_144d8f900_0 *a1)
 {
-    *(uint8_t *)(a1->f0x250_64 + 56) = 1;
-    return;
+    struct s_144d8f900_16 *v1;
+
+    v1 = (struct s_144d8f900_16 *)a1->f0x250_64;
+    v1->f0x38_8 = 1;
+    return v1;
 }
 
 void sub_144d8f910(struct s_144d8f910_0 *a1)

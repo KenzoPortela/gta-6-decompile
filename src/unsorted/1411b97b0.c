@@ -44,9 +44,9 @@ void sub_1411b97b0(struct s_1411b97b0_0 *a1, struct s_1411b9870_0 *a2, struct s_
         sub_1411b9870(v6, v2->f0x88_64 + v4, v2->f0x110_64 + v5, a1);
         v2 = (struct s_1411b97b0_32 *)a1->f0x48_64;
         v3 = v3 + 1;
-        if (v3 >= v2->f0x84_32) break;
         v4 = v4 + 8;
         v5 = v5 + 120;
+        if (v3 >= v2->f0x84_32) break;
     }
     return;
 }

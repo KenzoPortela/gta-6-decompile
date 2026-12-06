@@ -6,12 +6,12 @@
 #include "unsorted/143efa500.h"
 #include "unsorted/144da54f0.h"
 
-void class_14655f650::vf7(struct s_140034e90_1 *a2)
+uint64_t class_14655f650::vf7(struct s_140034e90_1 *a2)
 {
-    sub_144da54f0(((struct s_140034e90_1 *)(this->f0x8_64)), a2, 0, ((uint64_t)(&g_14abbebc8))); return;
+    return sub_144da54f0(this->f0x8_64, a2, 0, &g_14abbebc8);
 }
 
-void class_14655f650::vf8(struct s_140034e90_1 *a2)
+uint64_t class_14655f650::vf8(struct s_140034e90_1 *a2)
 {
-    this->vf7(a2); return;
+    return this->vf7(a2);
 }

@@ -9,8 +9,7 @@ void sub_1425f5730(void)
     uint32_t v1;
 
     if (*(uint32_u *)&g_14765b158 != 0) {
-        v1 = *(uint32_u *)&g_14765b158;
-        *(uint32_u *)&g_14765b158 = v1 + 0x80000000;
+        v1 = atomic_add32((uint64_t)&g_14765b158, 0x80000000);
         if (v1 != 0) {
             sub_1401784d0(*(uint64_u *)&g_14765b160);
         }

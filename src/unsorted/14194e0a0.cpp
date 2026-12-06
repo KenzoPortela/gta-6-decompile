@@ -27,9 +27,9 @@ uint64_t class_146601b50::vf4(struct s_14004dc20_0 *a2)
         if (v3 == NULL) {
             return 0;
         }
-        if ((uint8_t)sub_14194e120(((void *)(v3->f0x20_64))) == 0) {
+        if ((uint8_t)sub_14194e120(v3->f0x20_64) == 0) {
             return 0;
         }
     }
-    return VCALL(v2, 11)(v2, ((char *)((void *)this)) + 20, 0);
+    return VCALL(v2, 11)(v2, (void *)this + 20, 0);
 }

@@ -5,10 +5,12 @@
 
 struct s_145795b50_0 *sub_145795b50(struct s_145795b50_0 *a1)
 {
-    uint128_t v1;
+    void *v1;
+    uint128_t v2;
 
-    __unknown("unlifted vcvtps2ph",   -1.0f,   &v1);
-    a1->f0x190_16 = v1;
+    v1 = (void *)a1 + 16;
+    __unknown("unlifted vcvtps2ph",   -1.0f,   &v2);
+    a1->f0x190_16 = v2;
     a1->f0x192_16 = 1;
     sub_14518cca0((void *)a1 + 408);
     *(v256_u *)((void *)a1 + 480) = v256(0, 0, 0, 0);
@@ -49,7 +51,7 @@ struct s_145795b50_0 *sub_145795b50(struct s_145795b50_0 *a1)
     a1->f0x143e_8 = 0;
     a1->f0x0_64 = 0;
     a1->f0x8_32 = 0;
-    memset((void *)a1 + 16, 0, 384);
+    memset(v1, 0, 384);
     a1->f0x1070_64 = 0;
     a1->f0x10d8_64 = 0;
     *(uint128_u *)((void *)a1 + 4328) = 0;

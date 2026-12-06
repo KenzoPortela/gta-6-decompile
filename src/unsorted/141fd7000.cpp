@@ -7,5 +7,5 @@
 
 void class_146661690::vf13(struct s_1400016d0_33 *a2)
 {
-    sub_144fdb1c0(((struct s_140c8d450_0 *)(((char *)((void *)this)) + 208)), a2); return;
+    sub_144fdb1c0((void *)this + 208, a2); return;
 }

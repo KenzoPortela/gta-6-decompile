@@ -61,7 +61,7 @@ void sub_141e1c4c0(struct s_141e1c4c0_0 *a1, struct s_141e1c4c0_1 *a2)
             }
             if ((uint32_t)v11 != -1) {
                 v17 = (void *)v6 + ((uint64_t)(uint32_t)v11 << 4) + 8;
-                sub_143048080(v17);
+                sub_143048080(v17, 255);
                 goto continue_b52;
             }
         L_b15:

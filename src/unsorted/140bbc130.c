@@ -7,10 +7,11 @@
 #include "unsorted/140974f90.h"
 #include "unsorted/144e2a0d0.h"
 
-void sub_140bbc130(struct s_140bbc130_0 *a1)
+void *sub_140bbc130(struct s_140bbc130_0 *a1)
 {
     struct s_140bbc130_32 *v1;
     uint64_t v2, v3, v4, v5;
+    void *v6;
     uint64_t local_40;
     uint8_t local_38[32];
 
@@ -29,8 +30,9 @@ void sub_140bbc130(struct s_140bbc130_0 *a1)
     }
     sub_140bbc1e0(v3 + 8, local_38, v1->f0x8_32);
     *(uint128_u *)a1->f0x8_64 = *(uint128_t *)local_38;
-    *(uint128_u *)(a1->f0x8_64 + 16) = *(uint128_t *)&local_38[16];
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint128_u *)(v6 + 16) = *(uint128_t *)&local_38[16];
+    return v6;
 }
 
 void sub_140bbc1e0(struct s_140bbc1e0_0 *a1, void *a2, uint32_t a3)

@@ -5,7 +5,7 @@
 #include "unsorted/140047dc0.h"
 #include "unsorted/1408a9ba0.h"
 
-void class_146676d00::vf2(struct s_14002cb00_35 *a2)
+int8_t class_146676d00::vf2(struct s_14002cb00_35 *a2)
 {
     uint64_t v1;
     uint8_t v2, v3;
@@ -18,5 +18,5 @@ void class_146676d00::vf2(struct s_14002cb00_35 *a2)
         v3 = v2 | 0x20;
     }
     this->f0x12_8 = v3;
-    return;
+    return v1;
 }

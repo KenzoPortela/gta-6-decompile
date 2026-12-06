@@ -40,10 +40,10 @@ struct s_140687010_33;
 
 extern uint8_t g_147c74900[];
 
-uint64_t sub_140e4feb0(struct s_140e4feb0_0 *a1, struct s_140e4feb0_1 *a2, void *a3, float a4, uint64_t a5, uint32_t a6, uint32_t a7, uint8_t a8);
+void sub_140e4feb0(struct s_140e4feb0_0 *a1, struct s_140e4feb0_1 *a2, void *a3, float a4, uint64_t a5, uint32_t a6, uint32_t a7, uint8_t a8);
 int32_t sub_140e50690(struct s_140e50690_0 *a1, uint32_t a2, void *a3, void *a4);
 void sub_140e507b0(void *a1, uint64_t a2, int32_t a3, struct s_140e507b0_3 *a4);
-uint128_t sub_140e50900(void *a1);
+void sub_140e50900(void *a1);
 void sub_140e50a00(void *a1, int32_t a2, uint32_t a3, uint64_t a4, uint64_t a5);
 
 #ifdef __cplusplus

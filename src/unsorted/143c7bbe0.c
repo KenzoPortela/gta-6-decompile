@@ -2,8 +2,8 @@
 #include "imports.h"
 #include "unsorted/143c7bbe0.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/14000ae60.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/14025d7f0.h"
 #include "unsorted/1403766b0.h"
 #include "unsorted/14038cef0.h"
@@ -57,7 +57,11 @@ int32_t sub_143c7bbe0(struct s_143c7bbe0_0 *a1, struct s_143c7bbe0_1 *a2, uint64
         return v2;
     }
     v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-    if (((v5 >> 17) & 0x3ff) != v1 >> 22 || (v6 = v4->f0x30_32, (v5 & v6) != v6) || v4->f0x0_64 == 0) {
+    if (((v5 >> 17) & 0x3ff) != v1 >> 22) {
+        return v2;
+    }
+    v6 = v4->f0x30_32;
+    if ((v5 & v6) != v6 || v4->f0x0_64 == 0) {
         return v2;
     }
     if (a1->f0x14_32 == 0) {

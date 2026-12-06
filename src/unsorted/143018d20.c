@@ -17,7 +17,7 @@ void sub_143018d20(uint32_t a1, uint32_t a2)
     uint8_t local_28[32];
 
     if ((uint8_t)sub_1406618e0(a2, 10) != 0) {
-        v1 = (struct s_143018d20_32 *)sub_1405e46f0(a1);
+        v1 = (struct s_143018d20_32 *)sub_1405e46f0(a1, 10);
         if (v1 != NULL) {
             if ((uint8_t)sub_144ecebe0(v1->f0x9c_32) != 0) {
                 *(ptr_u *)local_28 = &local_30;

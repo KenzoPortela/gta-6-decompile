@@ -5,40 +5,42 @@
 void sub_1455d7a40(void *a1, float a2, float a3, uint64_t a4)
 {
     uint128_t v1, v2;
-    uint64_t v3, v8;
-    void *v4, *v9;
-    float v5, v6, v10, v11;
-    v256_t v7;
+    uint64_t v3, v4, v9, v10;
+    void *v5, *v11;
+    float v6, v7, v12, v13;
+    v256_t v8;
     uint8_t local_28[32];
 
     __unknown("unlifted vcvtph2ps mem=read",   a4,   &v1,   &v2);
     *(v256_u *)local_28 = concat256_128(v1, v2);
     if (!(0.0f > a2)) {
-        v3 = 0;
+        v3 = f32_to_i32_trunc(a2);
+        v4 = 0;
         for (;;) {
-            v4 = a1 + (v3 << 2);
-            v5 = *(float_u *)(local_28 + ((uint64_t)((uint32_t)(f32_to_i32_trunc(a2) + v3) & 7) << 2));
-            v6 = f32_fma(v5, a3, *(float_u *)v4);
-            *(float_u *)v4 = v5;
-            *(float_u *)(local_28 + ((uint64_t)((uint32_t)v3 & 7) << 2)) = v6;
-            if (v3 == 255) {
-                v7 = *(v256_u *)local_28;
-                __unknown("unlifted vcvtps2ph mem=rw",   a4,   trunc128_256(v7),   extract128_256(v7, 128));
+            v5 = a1 + (v4 << 2);
+            v6 = *(float_u *)(local_28 + ((uint64_t)((uint32_t)(v3 + v4) & 7) << 2));
+            v7 = f32_fma(v6, a3, *(float_u *)v5);
+            *(float_u *)v5 = v6;
+            *(float_u *)(local_28 + ((uint64_t)((uint32_t)v4 & 7) << 2)) = v7;
+            if (v4 == 255) {
+                v8 = *(v256_u *)local_28;
+                __unknown("unlifted vcvtps2ph mem=rw",   a4,   trunc128_256(v8),   extract128_256(v8, 128));
                 return;
             }
-            v3 = v3 + 1;
+            v4 = v4 + 1;
         }
     }
-    v8 = 0;
+    v9 = f32_to_i32_trunc(as_f32(as_u32(a2) ^ 0x80000000));
+    v10 = 0;
     do {
-        v9 = a1 + (v8 << 2);
-        v10 = *(float_u *)(local_28 + ((uint64_t)((uint32_t)(f32_to_i32_trunc(as_f32(as_u32(a2) ^ 0x80000000)) + v8) & 7) << 2));
-        v11 = f32_fma(v10, a3, *(float_u *)v9);
-        *(float_u *)v9 = v10;
-        *(float_u *)(local_28 + ((uint64_t)((uint32_t)v8 & 7) << 2)) = v11;
-        v8 = v8 + 1;
-    } while (v8 != 256);
-    v7 = *(v256_u *)local_28;
-    __unknown("unlifted vcvtps2ph mem=rw",   a4,   trunc128_256(v7),   extract128_256(v7, 128));
+        v11 = a1 + (v10 << 2);
+        v12 = *(float_u *)(local_28 + ((uint64_t)((uint32_t)(v9 + v10) & 7) << 2));
+        v13 = f32_fma(v12, a3, *(float_u *)v11);
+        *(float_u *)v11 = v12;
+        *(float_u *)(local_28 + ((uint64_t)((uint32_t)v10 & 7) << 2)) = v13;
+        v10 = v10 + 1;
+    } while (v10 != 256);
+    v8 = *(v256_u *)local_28;
+    __unknown("unlifted vcvtps2ph mem=rw",   a4,   trunc128_256(v8),   extract128_256(v8, 128));
     return;
 }

@@ -9,8 +9,8 @@ void *sub_1406d6e40(uint32_t a1)
     struct s_1406d6e40_32 *v1;
     uint16_t v2;
     void *v3;
-    uint64_t v4;
-    struct s_1406d6e40_33 *v5;
+    uint64_t v4, v5;
+    struct s_1406d6e40_33 *v6;
 
     v1 = *(ptr_u *)&g_14929b300;
     if (((a1 != 0) & (v1 != NULL)) != 1) {
@@ -21,13 +21,14 @@ void *sub_1406d6e40(uint32_t a1)
         return NULL;
     }
     v3 = (void *)v1->f0x0_64;
-    v4 = 0;
+    v4 = (uint32_t)v2 << 3;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)(v3 + v4);
-        if (v5 != NULL && v5->f0x8_32 == a1) {
-            return (void *)v5;
+        v6 = *(ptr_u *)(v3 + v5);
+        if (v6 != NULL && v6->f0x8_32 == a1) {
+            return (void *)v6;
         }
-        v4 = v4 + 8;
-    } while ((uint32_t)v2 << 3 != v4);
+        v5 = v5 + 8;
+    } while (v4 != v5);
     return NULL;
 }

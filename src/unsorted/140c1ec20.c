@@ -6,33 +6,32 @@
 #include "unsorted/1409385f0.h"
 #include "unsorted/142bd3670.h"
 
-float sub_140c1ec20(uint32_t a1, uint32_t a2, uint64_t a3, uint128_t a4, uint64_t a5, uint64_t a6)
+void sub_140c1ec20(uint32_t a1, uint32_t a2, uint64_t a3, uint128_t a4, uint64_t a5, uint64_t a6)
 {
-    return sub_140c1eca0(a1, a2, __noarg, a4, a5, a6);
+    sub_140c1eca0(a1, a2, __noarg, a4, a5, a6); return;
 }
 
-float sub_140c1ec30(uint128_t a1)
+void sub_140c1ec30(uint128_t a1)
 {
-    return sub_140c1ec40(a1);
+    sub_140c1ec40(a1); return;
 }
 
-float sub_140c1ec40(float a1)
+void sub_140c1ec40(float a1)
 {
     uint128_t v1;
-    float v2, v3;
+    float v2;
 
     v1 = expf(*(float_u *)&g_14a943794 * -0.33333334f);
     v2 = *(float_u *)&g_147c182a0;
-    v3 = f32_max_x86(f32_fma(1.0f - as_f32((uint32_t)v1), a1 - v2, v2), a1);
-    *(float_u *)&g_147c182a0 = v3;
-    return v3;
+    *(float_u *)&g_147c182a0 = f32_max_x86(f32_fma(1.0f - as_f32((uint32_t)v1), a1 - v2, v2), a1);
+    return;
 }
 
-float sub_140c1eca0(uint32_t a1, uint32_t a2, uint64_t a3, float a4, uint64_t a5, uint64_t a6)
+void sub_140c1eca0(uint32_t a1, uint32_t a2, uint64_t a3, float a4, uint64_t a5, uint64_t a6)
 {
     void *v1, *v2;
     float v3, v4, v5, v7, v8, v9, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v22, v23, v24, v25,
-        v26, v27, v28, v29, v30, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41;
+        v26, v27, v28, v29, v30, v32, v33, v34, v35, v36, v37, v38, v39, v40;
     uint32_t v6;
     uint128_t v10, v21, v31;
 
@@ -47,7 +46,7 @@ float sub_140c1eca0(uint32_t a1, uint32_t a2, uint64_t a3, float a4, uint64_t a5
     v7 = *(float_u *)&g_1469c4e48;
     v8 = *(float_u *)&g_147c18290;
     v9 = (float)(int64_t)(uint64_t)a1 / (float)(int64_t)(uint64_t)*(uint32_u *)v2;
-    if (__builtin_expect(!!(!(0.01f > v7) || !(as_f32(as_u32(v9 - v8) & 0x7fffffff) >= 0.5f)), 1)) {
+    if (!(0.01f > v7) || !(as_f32(as_u32(v9 - v8) & 0x7fffffff) >= 0.5f)) {
         v10 = (uint128_t)as_u32(v8);
     } else {
         *(uint32_u *)&g_147c18294 = 0;
@@ -59,7 +58,7 @@ float sub_140c1eca0(uint32_t a1, uint32_t a2, uint64_t a3, float a4, uint64_t a5
     v13 = f32_max_x86(f32_fma(v12, v9 - as_f32((uint32_t)v10), as_f32((uint32_t)v10)), v9 * 0.5f);
     *(float_u *)&g_1469c4e48 = f32_fma(-v12, v7, v7);
     *(float_u *)&g_147c18290 = v13;
-    if (__builtin_expect(!!(!(v13 > 0.5f)), 0)) {
+    if (!(v13 > 0.5f)) {
         v14 = 0.0f;
     } else {
         v15 = f32_fma(v13, 2.0f, -1.0f);
@@ -71,7 +70,7 @@ float sub_140c1eca0(uint32_t a1, uint32_t a2, uint64_t a3, float a4, uint64_t a5
     v19 = *(float_u *)&g_147c18288;
     *(float_u *)&g_147c18294 = f32_max_x86(f32_fma(v14 - v17, v12, v17), v14 * 0.25f);
     v20 = (float)(int64_t)(uint64_t)a2 / (float)(int64_t)(uint64_t)v6;
-    if (__builtin_expect(!!(!(0.01f > v18) || !(as_f32(as_u32(v20 - v19) & 0x7fffffff) >= 0.5f)), 1)) {
+    if (!(0.01f > v18) || !(as_f32(as_u32(v20 - v19) & 0x7fffffff) >= 0.5f)) {
         v21 = (uint128_t)as_u32(v19);
     } else {
         *(uint32_u *)&g_147c1828c = 0;
@@ -82,7 +81,7 @@ float sub_140c1eca0(uint32_t a1, uint32_t a2, uint64_t a3, float a4, uint64_t a5
     v23 = f32_max_x86(f32_fma(v22, v20 - as_f32((uint32_t)v21), as_f32((uint32_t)v21)), v20 * 0.5f);
     *(float_u *)&g_1469c4e44 = f32_fma(-v22, v18, v18);
     *(float_u *)&g_147c18288 = v23;
-    if (__builtin_expect(!!(!(v23 > 0.5f)), 0)) {
+    if (!(v23 > 0.5f)) {
         v24 = 0.0f;
     } else {
         v25 = f32_fma(v23, 2.0f, -1.0f);
@@ -94,7 +93,7 @@ float sub_140c1eca0(uint32_t a1, uint32_t a2, uint64_t a3, float a4, uint64_t a5
     v29 = *(float_u *)&g_147c18298;
     v30 = f32_max_x86(f32_fma(v24 - v27, v22, v27), v24 * 0.25f);
     *(float_u *)&g_147c1828c = f32_fma(0.5f - v30, *(float_u *)&g_147c18280, v30);
-    if (__builtin_expect(!!(!(0.01f > v28) || !(as_f32(as_u32(a4 - v29) & 0x7fffffff) >= 0.5f)), 1)) {
+    if (!(0.01f > v28) || !(as_f32(as_u32(a4 - v29) & 0x7fffffff) >= 0.5f)) {
         v31 = (uint128_t)as_u32(v29);
     } else {
         *(uint32_u *)&g_147c1829c = 0;
@@ -119,7 +118,6 @@ float sub_140c1eca0(uint32_t a1, uint32_t a2, uint64_t a3, float a4, uint64_t a5
     v40 = 1.0f + v38;
     *(float_u *)&g_1469c3f38 = v40;
     *(float_u *)&g_1469c3f0c = f32_fma(0.75f - v39, v3, v39 + 0.25f);
-    v41 = f32_fma(v38, 4.0f, 4.0f) * v40;
-    *(float_u *)&g_1469c3f3c = v41;
-    return v41;
+    *(float_u *)&g_1469c3f3c = f32_fma(v38, 4.0f, 4.0f) * v40;
+    return;
 }

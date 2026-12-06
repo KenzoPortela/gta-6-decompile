@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1427f4130_32 s_14001a900_38
 #define s_1427f4130_33 s_140014c20_0
-#define s_1427f4130_34 s_140003ab0_36
+#define s_1427f4130_34 s_140001140_32
 
 struct s_1427f4130_0 {
     uint8_t _pad_0x0[8];

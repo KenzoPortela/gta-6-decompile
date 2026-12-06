@@ -31,7 +31,7 @@ extern "C" {
 #define s_140a190c0_33 s_140003a10_33
 #define s_140a190c0_34 s_140003fc0_33
 #define s_140a190c0_35 s_140003a10_33
-#define s_140a191c0_32 s_140096f50_134
+#define s_140a191c0_32 s_140096f50_129
 #define s_140a19840_32 s_140a17d30_32
 #define s_144ffe2e0_0 s_1406947a0_33
 
@@ -43,7 +43,7 @@ _Static_assert(sizeof(struct class_14633c020_vtbl) == 48, "");
     uint64_t f0x10_64;
 struct class_14633c020 { union { struct class_14633c020_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14633c020 
 #ifdef __cplusplus
-struct class_14633c020 * ctor(); void vf3(); void vf4(struct s_1406947a0_33 *a2);
+struct class_14633c020 * ctor(); struct class_14633c020 * vf3(); void vf4(struct s_1406947a0_33 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14633c020) == 24, "");
@@ -248,12 +248,12 @@ extern v128_t g_148765b20;
 extern uint64_t g_14abbceb4;
 extern uint32_t g_14abbcee0;
 
-void sub_140a17410(struct s_144ffe2e0_0 *a1, struct s_140a178d0_2 *a2);
-void sub_140a17420(struct s_144ffe2e0_0 *a1, struct s_140a178d0_2 *a2);
+uint64_t sub_140a17410(struct s_144ffe2e0_0 *a1, struct s_140a178d0_2 *a2);
+uint64_t sub_140a17420(struct s_144ffe2e0_0 *a1, struct s_140a178d0_2 *a2);
 void sub_140a177c0(struct class_146401200 *a1, uint64_t a2);
 void sub_140a17830(struct s_140a17830_0 *a1, float a2);
 void sub_140a17840(struct s_140a17840_0 *a1, float a2);
-uint64_t sub_140a17850(struct s_140a17850_0 *a1);
+void sub_140a17850(struct s_140a17850_0 *a1);
 int32_t sub_140a178a0(uint32_t a1);
 void sub_140a17940(struct class_14633bb60 *a1);
 void sub_140a17a30(struct class_146401200 *a1);
@@ -263,7 +263,7 @@ void *sub_140a188c0(void *a1);
 struct s_140a18910_0 *sub_140a18910(struct s_140a18910_0 *a1);
 struct s_140a18990_0 *sub_140a18990(struct s_140a18990_0 *a1);
 struct s_140a189b0_0 *sub_140a189b0(struct s_140a189b0_0 *a1);
-uint128_t sub_140a189d0(struct s_140a189d0_0 *a1);
+void sub_140a189d0(struct s_140a189d0_0 *a1);
 struct s_140a18af0_0 *sub_140a18af0(struct s_140a18af0_0 *a1);
 struct s_140a18d00_0 *sub_140a18d00(struct s_140a18d00_0 *a1);
 struct s_140a18e10_0 *sub_140a18e10(struct s_140a18e10_0 *a1);

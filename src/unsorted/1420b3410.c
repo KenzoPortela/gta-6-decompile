@@ -17,8 +17,7 @@ int8_t sub_1420b3410(struct class_1462e68f0 *a1)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = v1->f0xac_32;
-        v1->f0xac_32 = 0;
+        v3 = atomic_xchg32((uint64_t)&v1->f0xac_32, 0);
         v2 = *(uint32_u *)&g_14abbef40 - v3 < 1000;
     }
     return v2;

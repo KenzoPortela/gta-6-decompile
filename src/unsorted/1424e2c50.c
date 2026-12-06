@@ -19,7 +19,7 @@ int8_t sub_1424e2c50(int32_t a1, uint32_t a2)
     } else {
         v2 = (double)v1->f0xa4_f32 > 0.8;
     }
-    ((struct s_144fb3e40_16 * (*)(FD_ANYARGS))sub_144fb3e40)(a2,   &v3);
+    sub_144fb3e40(a2,   &v3);
     v4 = (a1 > 2 ? a1 : 2) - 2;
     return (v2 != 0 ? v4 : (as_f32((uint32_t)v3) > *(float_u *)&g_147c32c48 ? v4 : a1)) < (int32_t)(6 - *(uint32_u *)&g_147c32c40);
 }

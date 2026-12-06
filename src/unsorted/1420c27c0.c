@@ -15,8 +15,8 @@ __regs_t class_1465d4da0__vf1(uint64_t a1, struct s_1420c27c0_1 *a2)
     struct s_1420c27c0_34 *v3;
     uint32_t v4;
     void *v5;
-    uint64_t v6;
-    struct s_1420c27c0_35 *v7;
+    uint64_t v6, v7;
+    struct s_1420c27c0_35 *v8;
 
     v1 = (struct s_1420c27c0_32 *)sub_144f96a30(a2->f0x80_64);
     if (v1 == NULL) {
@@ -29,17 +29,18 @@ __regs_t class_1465d4da0__vf1(uint64_t a1, struct s_1420c27c0_1 *a2)
             v4 = v3->f0xc_32;
             if (v4 == 0) goto continue_b8;
             v5 = (void *)v3->f0x10_64;
-            v6 = 0;
+            v6 = (uint64_t)v4 << 3;
+            v7 = 0;
             do {
-                v7 = *(ptr_u *)(v5 + v6);
-                if (v7 != NULL) {
-                    v1 = (struct s_1420c27c0_32 *)VCALL(v7, 0)(v7, 0x23416dd,   &xmm0);
+                v8 = *(ptr_u *)(v5 + v7);
+                if (v8 != NULL) {
+                    v1 = (struct s_1420c27c0_32 *)VCALL(v8, 0)(v8, 0x23416dd,   &xmm0);
                     if ((uint8_t)(uint64_t)v1 != 0) {
-                        return __tailcall(sub_140992c50(v7));
+                        return __tailcall(sub_140992c50(v8));
                     }
                 }
-                v6 = v6 + 8;
-            } while ((uint64_t)v4 << 3 != v6);
+                v7 = v7 + 8;
+            } while (v6 != v7);
         continue_b8:
             v3 = (struct s_1420c27c0_34 *)v3->f0x28_64;
             if (v3 == NULL) {
@@ -51,9 +52,9 @@ __regs_t class_1465d4da0__vf1(uint64_t a1, struct s_1420c27c0_1 *a2)
     if (v1 == NULL) {
         return __regs(  (uint64_t)v1,   xmm0);
     }
-    v7 = (struct s_1420c27c0_35 *)((void * (*)(FD_ANYARGS))sub_141ba2b30)(*(uint64_u *)((void *)v1 + 32),   &xmm0);
-    if (v7 == NULL) {
-        return __regs(  (uint64_t)v7,   xmm0);
+    v8 = (struct s_1420c27c0_35 *)sub_141ba2b30(*(uint64_u *)((void *)v1 + 32),   &xmm0);
+    if (v8 == NULL) {
+        return __regs(  (uint64_t)v8,   xmm0);
     }
-    return __tailcall(sub_140992c50(v7));
+    return __tailcall(sub_140992c50(v8));
 }

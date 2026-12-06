@@ -46,7 +46,7 @@ void sub_14598ddb0(struct s_14598ddb0_0 *a1, struct s_14546b690_1 *a2, void *a3,
             *(uint32_u *)v8 = a4;
             v9 = (void *)a1 + 120;
             if (*(uint32_u *)(v7 + 120) != 0) {
-                ((void (*)(FD_ANYARGS))sub_144a25c70)(*(uint32_u *)(a1->f0x10_64 + 16), v5, a4, v9,   &v10);
+                sub_144a25c70(*(uint32_u *)(a1->f0x10_64 + 16), v5, a4, v9,   &v10);
                 *(uint32_u *)v8 = *(uint32_u *)v8 - (uint32_t)f32_to_i64_trunc(*(float_u *)(a1->f0x10_64 + 16) * 1000.0f * as_f32((uint32_t)~(int32_t)-(int32_t)(as_f32((uint32_t)v10) < 0.0f) & as_u32(f32_min_x86(1.0f, as_f32((uint32_t)v10)))));
             }
             *(uint32_u *)(v9 + v6) = 0;

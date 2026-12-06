@@ -25,12 +25,14 @@ int8_t sub_14146f050(uint32_t a1, struct s_14146f090_1 *a2)
 int32_t sub_14146f090(uint32_t a1, struct s_14146f090_1 *a2)
 {
     struct s_14146f090_32 *v1;
+    uint32_t v2;
 
     v1 = (struct s_14146f090_32 *)sub_145226dc0(a1);
     if (v1 != NULL) {
         if ((uint8_t)sub_1439a4d80(v1->f0x8_64, v1->f0x680_32, a2) != 0) {
+            v2 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
             if ((uint8_t)sub_140ef1420(a1, a2->f0x9c_32, 1) != 0) {
-                return ((uint64_t)a2 & 0xffffffffffffff00) | 1;
+                return v2;
             }
         }
     }

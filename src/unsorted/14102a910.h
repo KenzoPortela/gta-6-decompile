@@ -263,12 +263,11 @@ extern uint64_t g_1491f9060;
 
 void sub_14102a910(struct s_14102a930_0 *a1, void *a2);
 void sub_14102a930(struct s_14102a930_0 *a1);
-uint128_t sub_14102ac80(void *a1, void *a2, void *a3);
+void sub_14102ac80(void *a1, void *a2, void *a3);
 int32_t sub_14102af50(struct s_14102af60_0 *a1, uint32_t a2);
 int32_t sub_14102af60(struct s_14102af60_0 *a1, uint32_t a2);
 void sub_14102b6e0(struct s_14102b6e0_0 *a1);
 int32_t sub_14102bb30(struct s_14102bd90_0 *a1);
-float sub_14102bb40(struct class_1466d2670 *self, uint32_t a2, void *a3);
 int32_t sub_14102bd90(struct s_14102bd90_0 *a1);
 int32_t sub_14102bf60(struct s_14102bf60_0 *a1);
 int32_t sub_14102bfe0(struct s_14102bfe0_0 *a1);

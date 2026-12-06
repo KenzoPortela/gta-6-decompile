@@ -7,16 +7,18 @@
 #include "unsorted/140473180.h"
 #include "unsorted/144f1f060.h"
 
-void sub_144786b00(struct s_144f1f360_0 *a1, struct s_144786b00_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5)
+int8_t sub_144786b00(struct s_144f1f360_0 *a1, struct s_144786b00_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5)
 {
-    struct s_144786b00_32 *v1;
+    uint64_t v1;
+    struct s_144786b00_32 *v2;
     uint128_t local_38;
     uint128_t local_28;
 
-    if ((uint8_t)sub_144f1f350(a1, a3, a5, &local_38) != 0) {
+    v1 = sub_144f1f350(a1, a3, a5, &local_38);
+    if ((uint8_t)v1 != 0) {
         local_28 = local_38;
-        v1 = (struct s_144786b00_32 *)a2->f0x98_64;
-        sub_140473180(a2->f0x90_64, v1->f0x0_64, v1->f0x30_32, a4 >> 32, (uint32_t)a4, &local_28);
+        v2 = (struct s_144786b00_32 *)a2->f0x98_64;
+        v1 = sub_140473180(a2->f0x90_64, v2->f0x0_64, v2->f0x30_32, a4 >> 32, (uint32_t)a4, &local_28);
     }
-    return;
+    return v1;
 }

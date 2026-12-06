@@ -16,7 +16,7 @@ void sub_142c88500(void)
     if (v1 != NULL) {
         sub_145b93570(v1->f0x120_64, v1->f0x12a_16);
         sub_145c36050(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 48);
     }
     *(uint64_u *)&g_149aa4188 = 0;
     return;

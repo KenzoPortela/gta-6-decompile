@@ -169,7 +169,7 @@ struct s_14056f5c0_33;
 struct s_14300f2c0_0;
 struct s_14300f4b0_0;
 
-void sub_14300ee10(void);
+struct s_14300f4b0_0 *sub_14300ee10(void);
 void sub_14300ee40(uint64_t a1, struct s_14300f4b0_0 *a2);
 void sub_14300ee50(uint64_t a1, struct s_14300ee50_1 *a2);
 void sub_14300ef20(struct s_14300ef20_0 *a1);

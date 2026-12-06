@@ -99,7 +99,7 @@ void sub_140229490(struct s_140229490_0 *a1)
                         v10 = v10 | v23;
                     }
                 }
-                v15 = v15 + ((uint8_t)VCALL(v17, 8)(v17, v14)   ^ 1);
+                v15 = v15 + (((uint8_t (*)(FD_ANYARGS))VCALL(v17, 8))(v17, v14)   ^ 1);
                 v7 = (struct s_140229490_33 *)a1->f0x0_64;
                 if (a1->f0xc3c_f32 >= 1.0f) {
                     v24 = *(ptr_u *)(v7->f0x38_64 + v16);

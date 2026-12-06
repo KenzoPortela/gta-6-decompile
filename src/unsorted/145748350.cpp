@@ -22,11 +22,12 @@
 void sub_145748350(struct class_14640f810 *a1)
 {
     struct s_145748350_32 *v1;
-    uint128_t v2;
-    v256_t v3, v4;
-    uint16_t v5;
-    struct s_1450cb0e0_0 *v6;
+    void *v2;
+    uint128_t v3;
+    v256_t v4, v5;
+    uint16_t v6;
     struct s_1450cb0e0_0 *v7;
+    struct s_1450cb0e0_0 *v8;
     uint8_t local_4f8[25];
     uint8_t local_4d8[16];
     uint128_t local_4c8;
@@ -35,7 +36,7 @@ void sub_145748350(struct class_14640f810 *a1)
     uint64_t local_108;
     uint8_t local_100[20];
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(a1)));
+    sub_144ecf9d0(a1);
     v1 = (struct s_145748350_32 *)a1->f0x10_64;
     if (v1 == NULL) {
         sub_144ecf9b0();
@@ -45,47 +46,48 @@ void sub_145748350(struct class_14640f810 *a1)
         sub_144ecf9b0();
         return;
     }
-    local_4c8 = *(uint128_t *)(((char *)((void *)a1)) + 528);
-    ((struct class_1466e1680 *)((struct class_1466e1680 *)local_4b8))->ctor(((struct s_140007b80_0 *)(&g_1492dd1e8)), &local_4c8);
+    local_4c8 = *(uint128_t *)((void *)a1 + 528);
+    ((struct class_1466e1680 *)((struct class_1466e1680 *)local_4b8))->ctor(&g_1492dd1e8, &local_4c8);
     *(uint32_u *)&local_2a8[228] = 0x3dcccccd;
     *(uint32_u *)&local_2a8[336] = 0x3f000000;
     *(uint8_t *)&local_2a8[237] = 1;
     sub_14125bdf0(a1);
-    ((__regs_t (*)(FD_ANYARGS))sub_140913b10)(((char *)((void *)a1)) + 672, a1->f0x10_64,   &v2);
+    v2 = (void *)a1 + 976;
+    sub_140913b10((void *)a1 + 672, a1->f0x10_64,   &v3);
     *(uint128_t *)local_4f8 = 0;
     *(uint64_u *)&local_4f8[16] = 0x3f00000000000000;
     *(uint8_t *)&local_4f8[24] = 2;
-    sub_144e2d0f0(local_4f8, v2);
-    sub_144fb8210(((struct s_140030e40_0 *)(local_4f8)), local_4d8, 1);
-    sub_1404ddea0(((struct class_146400d50 *)(((char *)((void *)a1)) + 976)), ((uint64_t)(local_4d8)));
+    sub_144e2d0f0(local_4f8, v3);
+    sub_144fb8210(local_4f8, local_4d8, 1);
+    sub_1404ddea0(v2, local_4d8);
     *(uint64_u *)local_4f8 = 0;
     *(uint64_u *)&local_4f8[8] = 0x40490fdb;
-    sub_14125bc70(((struct class_146400d50 *)(((char *)((void *)a1)) + 1072)), ((uint64_t)(local_4f8)));
+    sub_14125bc70((void *)a1 + 1072, local_4f8);
     *(uint64_u *)local_4f8 = 0;
     *(uint64_u *)&local_4f8[8] = 0xc0490fdb;
-    sub_14125bc70(((struct class_146400d50 *)(((char *)((void *)a1)) + 1096)), ((uint64_t)(local_4f8)));
+    sub_14125bc70((void *)a1 + 1096, local_4f8);
     *(uint32_u *)&local_4b8[512] = a1->f0x2b0_32;
-    sub_140792d60(((struct class_1464029b0 *)(local_2a8)), ((struct s_140792d60_1 *)(((char *)((void *)a1)) + 704)));
-    v3 = *(v256_u *)(((char *)((void *)a1)) + 836);
-    *(v256_u *)&local_2a8[112] = *(v256_u *)(((char *)((void *)a1)) + 816);
-    *(v256_u *)&local_2a8[132] = v3;
-    v4 = *(v256_u *)(((char *)((void *)a1)) + 896);
-    *(v256_u *)&local_2a8[176] = *(v256_u *)(((char *)((void *)a1)) + 880);
-    *(v256_u *)&local_2a8[192] = v4;
-    sub_1414cc820(((struct class_1465f5630 *)(a1)), ((struct s_1403f7a80_1 *)(local_4b8)), 0);
+    sub_140792d60(local_2a8, (void *)a1 + 704);
+    v4 = *(v256_u *)((void *)a1 + 836);
+    *(v256_u *)&local_2a8[112] = *(v256_u *)((void *)a1 + 816);
+    *(v256_u *)&local_2a8[132] = v4;
+    v5 = *(v256_u *)((void *)a1 + 896);
+    *(v256_u *)&local_2a8[176] = *(v256_u *)((void *)a1 + 880);
+    *(v256_u *)&local_2a8[192] = v5;
+    sub_1414cc820(a1, local_4b8, 0);
     *(ptr_u *)local_4b8 = (void *)&g_1466e1680;
-    v5 = *(uint16_u *)&local_100[18];
-    if (v5 != 0) {
-        sub_140155e40(((void *)(*(uint64_u *)&local_100[8])), v5);
+    v6 = *(uint16_u *)&local_100[18];
+    if (v6 != 0) {
+        sub_140155e40(*(uint64_u *)&local_100[8], v6);
     }
-    v6 = ((struct s_1400016d0_33 *)(*(ptr_u *)local_100));
-    if (v6 != NULL) {
-        sub_1450cb0e0(v6, local_100);
+    v7 = *(ptr_u *)local_100;
+    if (v7 != NULL) {
+        sub_1450cb0e0(v7, local_100);
     }
     *(uint64_u *)local_100 = 0;
-    v7 = (struct s_1450cb0e0_0 *)local_108;
-    if (v7 != NULL) {
-        sub_1450cb0e0(v7, &local_108);
+    v8 = (struct s_1450cb0e0_0 *)local_108;
+    if (v8 != NULL) {
+        sub_1450cb0e0(v8, &local_108);
     }
     sub_144ecf9b0();
     return;

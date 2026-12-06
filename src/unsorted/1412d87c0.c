@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1412d87c0.h"
 
-uint128_t sub_1412d87c0(void)
+void sub_1412d87c0(void)
 {
     uint128_t v1;
 
@@ -12,5 +12,5 @@ uint128_t sub_1412d87c0(void)
     *(uint128_u *)&g_1499a6c88 = v1;
     *(uint32_u *)&g_1499a6c78 = *(uint32_u *)&g_1499a6c78 | 0x200002c0;
     *(uint32_u *)&g_1499a6c90 = *(uint32_u *)&g_1499a6c90 & 0xffbffffa;
-    return v1;
+    return;
 }

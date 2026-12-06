@@ -7,7 +7,7 @@
 
 int32_t class_1466d7820::vf29()
 {
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     sub_140901f70(this);
     sub_144ecf9b0();
     return 0;

@@ -3,12 +3,12 @@
 #include "unsorted/1458fd760.h"
 #include "unsorted/140203d10.h"
 
-void sub_1458fd760(void)
+uint64_t sub_1458fd760(void)
 {
     struct class_1463f1b30 *v1;
     void *v2;
 
     v1 = *(ptr_u *)&g_14a922f98;
     v2 = (void *)v1->vt->vf6(v1);
-    VCALL(v2, 47)(v2, 1); return;
+    return VCALL(v2, 47)(v2, 1);
 }

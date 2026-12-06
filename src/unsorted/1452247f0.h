@@ -47,7 +47,7 @@ extern "C" {
 #define s_145225e00_33 s_1400fba90_34
 #define s_145225e00_34 s_14014da20_52
 #define s_145225e00_35 s_140001440_34
-#define s_1452263a0_34 s_14018f440_32
+#define s_1452263a0_34 s_14018f440_16
 #define s_1452263a0_37 s_140007210_32
 #define s_1452263a0_38 s_1403f1440_33
 #define s_1452263a0_41 s_140001440_32
@@ -190,7 +190,7 @@ uint64_t sub_145224ca0(uint32_t a1, struct s_145224ca0_1 *a2);
 int8_t sub_145224d20(struct s_140080650_1 *a1, struct s_145224d20_1 *a2, uint128_t a3, uint8_t a4, uint8_t a5);
 void sub_145224e10(struct s_145224e10_0 *a1, struct s_145224e10_1 *a2, uint64_t a3, uint8_t a4);
 void *sub_145224f20(void *a1);
-uint128_t sub_145224f50(void *a1);
+void sub_145224f50(void *a1);
 int8_t sub_145224f60(struct s_145224f60_0 *a1);
 void sub_1452250b0(struct s_1452250b0_0 *a1, uint8_t a2, uint64_t a3, struct s_1452250b0_3 *a4);
 int32_t sub_145225380(uint64_t a1, struct s_145225380_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5);
@@ -205,7 +205,7 @@ float sub_145225d60(struct s_145225d60_0 *a1, uint8_t a2);
 int32_t sub_145225e00(struct s_145225e00_0 *a1, struct s_145225e00_1 *a2);
 int8_t sub_145225f50(struct s_145225f50_0 *a1, struct s_145225f50_1 *a2);
 __regs_t sub_145226250(uint32_t a1, uint64_t a2, uint8_t a3, uint128_t a4);
-uint64_t sub_1452263a0(struct s_1452263a0_0 *a1, struct s_1452263a0_1 *a2);
+void sub_1452263a0(struct s_1452263a0_0 *a1, struct s_1452263a0_1 *a2);
 
 #ifdef __cplusplus
 }

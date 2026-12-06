@@ -9,7 +9,7 @@
 #include "unsorted/144e74ba0.h"
 #include "unsorted/1452247f0.h"
 
-int8_t sub_1420b54b0(struct class_1465ae1d0 *a1)
+void sub_1420b54b0(struct class_1465ae1d0 *a1)
 {
     void *v1, *v5;
     uint32_t v2, v4;
@@ -20,7 +20,7 @@ int8_t sub_1420b54b0(struct class_1465ae1d0 *a1)
 
     sub_145224aa0(local_58, *(uint64_u *)&g_14ab56e38);
     v1 = (void *)sub_144e76200();
-    v2 = (uint8_t)VCALL(v1, 4)(v1)   != 0 ? (uint32_t)0xfcfe5d14 : 0xd03133cb;
+    v2 = ((uint8_t (*)(FD_ANYARGS))VCALL(v1, 4))(v1)   != 0 ? (uint32_t)0xfcfe5d14 : 0xd03133cb;
     sub_140417e80(*(uint64_u *)&g_14a9b3e18, v2, local_58);
     v3 = *(ptr_u *)&g_14a9b3e18;
     v4 = v3->f0xe94_32;
@@ -33,5 +33,5 @@ int8_t sub_1420b54b0(struct class_1465ae1d0 *a1)
         v7 = (uint8_t)v8 << 4;
     }
     a1->f0x3f7_8 = (a1->f0x3f7_8 & 0xef) | v7;
-    return v7;
+    return;
 }

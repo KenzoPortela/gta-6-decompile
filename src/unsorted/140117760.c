@@ -15,8 +15,7 @@ void sub_140117760(void *a1, struct s_140117760_1 *a2, int32_t a3, int16_t a4, u
     v3 = v2 & 0xfffc;
     v4 = a1 + ((int64_t)a3 << 5);
     v5 = v4 + 24;
-    v6 = *(uint16_u *)v5;
-    *(uint16_u *)v5 = v6 + (uint16_t)v3;
+    v6 = atomic_add16((uint64_t)v5, (uint16_t)v3);
     a2->f0x0_64 = 0;
     a2->f0x8_32 = 0xffffffff;
     a2->f0x10_64 = 0;
@@ -28,9 +27,8 @@ void sub_140117760(void *a1, struct s_140117760_1 *a2, int32_t a3, int16_t a4, u
             v10 = ((uint32_t)v9 & 0xffff) + v7 > *(uint16_u *)(v4 + 4);
             v11 = v10 ? 0 : (uint32_t)v9;
             v12 = (((uint32_t)v10 << 16) + (uint32_t)v9) & 0xffff0000;
-            v13 = *(uint32_u *)v8;
+            v13 = atomic_cas32((uint64_t)v8, (uint32_t)v9, ((v11 + v7) & 0xffff) | v12);
             v14 = (uint32_t)v9 == v13;
-            *(uint32_u *)v8 = v14 ? ((v11 + v7) & 0xffff) | v12 : v13;
             if ((uint32_t)v9 != v13) {
                 v9 = v14 ? v9 : (uint64_t)v13;
             } else {

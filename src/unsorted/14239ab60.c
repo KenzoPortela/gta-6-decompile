@@ -7,7 +7,7 @@
 #include "unsorted/141517f60.h"
 #include "unsorted/1423992c0.h"
 
-void sub_14239ab60(struct s_14239ab60_0 *a1)
+uint64_t sub_14239ab60(struct s_14239ab60_0 *a1)
 {
     uint32_t v1;
     struct s_141517f60_0 *v2;
@@ -21,5 +21,5 @@ void sub_14239ab60(struct s_14239ab60_0 *a1)
         sub_141517f60(v2, (void *)a1 + 4, local_2c, 2);
         a1->f0x0_32 = a1->f0x4_32;
     }
-    sub_14239a3a0(a1, v1); return;
+    return sub_14239a3a0(a1, v1);
 }

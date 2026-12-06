@@ -10,7 +10,7 @@ void sub_1439a9210(void *a1)
 {
     struct s_1439a9210_32 *v1;
     struct s_1439a9210_33 *v2;
-    uint32_t v3, v5, v6;
+    uint32_t v3, v5, v6, v7;
     uint64_t v4;
 
     v1 = *(ptr_u *)&g_14abb6918;
@@ -22,7 +22,7 @@ void sub_1439a9210(void *a1)
         v6 = *(uint32_u *)v4;
         *(uint32_u *)v4 = v6 & ~shl32(1, v5);
         if (lshr32(v6, v5) & 1) {
-            v2->f0x8b0_32 = v2->f0x8b0_32 - 1;
+            v7 = atomic_add32((uint64_t)&v2->f0x8b0_32, 0xffffffff);
             sub_144e98dd0((void *)v2 + 2192, v3, 0); return;
         }
     }

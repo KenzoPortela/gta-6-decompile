@@ -19,11 +19,11 @@ void sub_144c109d0(uint32_t a1, uint32_t a2, struct s_144c109d0_2 *a3)
 {
     uint32_t v1, v2, v8, v20, v21, v22;
     struct s_144c109d0_32 *v3;
-    uint64_t v4, v5, v6, v9, v10, v12, v13, v15, v16, v17, v19, v24, v25;
+    uint64_t v4, v5, v6, v9, v10, v12, v13, v15, v16, v17, v19, v25, v26, v27;
     struct s_144c109d0_33 *v7;
     struct s_144c109d0_34 *v11;
     uint8_t v14, v18;
-    void *v23;
+    void *v23, *v24;
     uint64_t local_60;
     uint8_t local_58[16];
     uint64_t local_48;
@@ -64,7 +64,7 @@ void sub_144c109d0(uint32_t a1, uint32_t a2, struct s_144c109d0_2 *a3)
             } else {
                 v9 = v7->f0x10_64;
                 if (v9 != 0xfb9ed3d410edb0d9) {
-                    ((uint64_t (*)(FD_ANYARGS))sub_144f66800)(10, "Rage.fwLocalisedStringScript",   &v10);
+                    sub_144f66800(10, "Rage.fwLocalisedStringScript",   &v10);
                     if (v9 != v10) goto continue_b14;
                     v11 = (struct s_144c109d0_34 *)local_60;
                     v12 = *(uint64_u *)&g_14abce178;
@@ -108,14 +108,16 @@ void sub_144c109d0(uint32_t a1, uint32_t a2, struct s_144c109d0_2 *a3)
 L_b27:
     v23 = *(ptr_u *)&local_58[8];
     if (v1 != 0) {
-        v24 = 0;
+        v24 = v23 + 15;
+        v25 = (uint64_t)v1 * 104;
+        v26 = 0;
         do {
-            v25 = *(uint64_u *)(v23 + v24 + 96);
-            if (v25 != 0) {
-                ((fn_t)v25)(((uint64_t)v23 + 15 + v24) & 0xfffffffffffffff0);
+            v27 = *(uint64_u *)(v23 + v26 + 96);
+            if (v27 != 0) {
+                ((fn_t)v27)(((uint64_t)v24 + v26) & 0xfffffffffffffff0);
             }
-            v24 = v24 + 104;
-        } while ((uint64_t)v1 * 104 != v24);
+            v26 = v26 + 104;
+        } while (v25 != v26);
     }
     if (v23 != NULL) {
         sub_144d9c130(v23);

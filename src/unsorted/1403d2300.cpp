@@ -22,5 +22,6 @@ uint64_t class_146283270::vf58()
             return ((uint64_t)(sub_145234970(v6, 1, 0)));
         }
     }
-    return ((uint64_t)(sub_145234970(0, 1, 0)));
+    v6 = NULL;
+    return ((uint64_t)(sub_145234970(v6, 1, 0)));
 }

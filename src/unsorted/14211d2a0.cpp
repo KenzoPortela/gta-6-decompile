@@ -21,13 +21,13 @@ void class_146681c30::vf21(struct s_1448427f0_1 *a2, uint32_t a3, uint32_t a4, u
     }
     if ((uint32_t)sub_144e66270(this->f0x1f4_32) == 0) {
         v1 = *(uint32_u *)&g_14ab4344c;
-        v2 = ((char *)((void *)this)) + 568;
-        sub_145213ee0(((struct s_140196350_32 *)(v2)), ((struct s_140196350_32 *)(local_58)));
+        v2 = (void *)this + 568;
+        sub_145213ee0(v2, local_58);
         if (*(uint32_u *)local_58 - 1 <= 0xfffffffc) {
             *(uint64_u *)local_58 = v1 | 0xffffffff00000000;
-            sub_145213ee0(((struct s_140196350_32 *)(local_58)), ((struct s_140196350_32 *)(&local_48)));
+            sub_145213ee0(local_58, &local_48);
             v3 = local_48;
-            sub_145213ee0(((struct s_140196350_32 *)(v2)), ((struct s_140196350_32 *)(&local_50)));
+            sub_145213ee0(v2, &local_50);
             if (v3 != local_50) {
                 ((struct class_146681970 *)((struct class_146681970 *)this))->vf21(a2, a3, a4, a5, a6); return;
             }

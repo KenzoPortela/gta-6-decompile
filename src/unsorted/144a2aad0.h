@@ -26,7 +26,7 @@ void sub_144a2ab00(void);
 void sub_144a2ab10(void);
 void sub_144a2ab20(void);
 void sub_144a2ab30(void);
-void sub_144a2ab40(void);
+uint64_t sub_144a2ab40(void);
 void sub_144a2ab50(void);
 
 #ifdef __cplusplus

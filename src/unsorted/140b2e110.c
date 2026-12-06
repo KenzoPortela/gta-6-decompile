@@ -15,9 +15,9 @@
 #include "unsorted/1455aefe0.h"
 #include "unsorted/145647140.h"
 
-int8_t sub_140b2e110(struct s_140b2e110_0 *a1, uint64_t a2, uint64_t a3, uint128_t a4)
+int8_t sub_140b2e110(struct s_140b2e110_0 *a1, uint64_t a2, uint8_t a3, uint128_t a4)
 {
-    sub_140b2e130(a1->f0x98_32, a1->f0xa0_32, __noarg, a4);
+    sub_140b2e130(a1->f0x98_32, a1->f0xa0_32, a3, a4);
     return 1;
 }
 
@@ -209,13 +209,13 @@ void sub_140b2e130(uint32_t a1, uint32_t a2, uint64_t a3, uint128_t a4)
         v45 = *(uint32_u *)(v44 + 2952);
         if (v45 == 0) goto continue_b46;
         v46 = v44 - 120;
-        v47 = v46;
+        v47 = ((int64_t)v45 << 4) + v46;
         do {
-            v48 = *(ptr_u *)v47;
-            sub_14147e780(v48, (int64_t)*(int32_u *)(v47 + 8) * 84 + ((uint64_t)v48->f0x7e_8 * 0x8ad0 + *(uint64_u *)&g_14ab73aa0), 1, a4);
-            v47 = v47 + 16;
+            v48 = *(ptr_u *)v46;
+            sub_14147e780(v48, (int64_t)*(int32_u *)(v46 + 8) * 84 + ((uint64_t)v48->f0x7e_8 * 0x8ad0 + *(uint64_u *)&g_14ab73aa0), 1, a4);
+            v46 = v46 + 16;
             a4 = __clobbered_xmm3;
-        } while (v47 != ((int64_t)v45 << 4) + v46);
+        } while (v46 != v47);
     continue_b46:
         sub_144ebb050(*(uint64_u *)&g_149e50650 + 9376);
         v43 = v43 - 1;
@@ -223,8 +223,7 @@ void sub_140b2e130(uint32_t a1, uint32_t a2, uint64_t a3, uint128_t a4)
     } while (v43 != -1);
     sub_144e52950(*(uint8_t *)local_50);
     sub_144e529a0(local_80);
-    v49 = *(uint32_u *)&g_14764e690;
-    *(uint32_u *)&g_14764e690 = v49 - 1;
+    v49 = atomic_add32((uint64_t)&g_14764e690, 0xffffffff);
     if (v49 == 0x80000001) {
         SetEvent(*(uint64_u *)&g_14764e698);
     }

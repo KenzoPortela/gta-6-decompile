@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_144db8e00_32 s_140065f80_32
+#define s_144db8e00_32 s_140065f80_16
 #define s_144db8e00_33 s_1401811e0_34
 #define s_144db8e00_34 s_1401811e0_34
 

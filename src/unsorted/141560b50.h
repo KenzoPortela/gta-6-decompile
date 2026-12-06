@@ -101,7 +101,7 @@ extern uint64_t g_14abbec10;
 
 uint64_t sub_141560b50(struct s_140b21df0_0 *a1, struct s_141560b50_1 *a2, uint64_t a3, uint64_t a4);
 void *sub_141560c80(struct s_141560c80_0 *a1);
-void sub_141560de0(struct class_146725b40 *a1);
+uint64_t sub_141560de0(struct class_146725b40 *a1);
 
 #ifdef __cplusplus
 }

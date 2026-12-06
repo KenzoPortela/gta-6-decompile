@@ -23,12 +23,12 @@ int32_t class_1466379a0::vf105(uint8_t a2)
     if (!((v1 >> 14) & 1)) {
         return -(uint32_t)a2;
     }
-    v2 = ((struct class_146639240 *)(*(ptr_u *)(this->f0xe0_64 + 208)));
+    v2 = *(ptr_u *)(this->f0xe0_64 + 208);
     if (v2 == NULL) {
         return -(uint32_t)a2;
     }
-    v3 = ((struct s_1445b6220_0 *)(*(ptr_u *)(this->f0x20_64 + 16)));
-    if ((uint8_t)v2->vt->vf2(v2)   == 0) {
+    v3 = *(ptr_u *)(this->f0x20_64 + 16);
+    if (((uint8_t (*)(FD_ANYARGS))v2->vt->vf2)(v2)   == 0) {
         if ((uint8_t)sub_1445b6220(v3, this) != 0) {
             return (uint32_t)(a2 ^ 1);
         }

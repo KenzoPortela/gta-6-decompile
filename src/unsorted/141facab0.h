@@ -26,7 +26,7 @@ _Static_assert(sizeof(struct s_141facab0_37) == 5236, "");
 
 extern uint32_t g_1478b22ac;
 
-float sub_141facab0(uint8_t a1);
+void sub_141facab0(uint8_t a1);
 
 #ifdef __cplusplus
 }

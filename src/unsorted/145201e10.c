@@ -98,7 +98,7 @@ struct s_145201e60_0 *sub_145201e60(struct s_145201e60_0 *a1, struct s_145201e60
                     v11 = (void *)(v10 + 156);
                     v12 = (struct s_145201e60_39 *)sub_144eaa5a0(*(uint32_u *)v11);
                     a1->f0x50_64 = (uint64_t)v12;
-                    if (v12 == NULL) goto L_145202087;
+                    if (v12 == NULL) goto L_b21;
                     v13 = (struct s_145201e60_40 *)v12->f0x28_64;
                     if (v13 == NULL) {
                         a1->f0x58_64 = 0;
@@ -136,7 +136,7 @@ struct s_145201e60_0 *sub_145201e60(struct s_145201e60_0 *a1, struct s_145201e60
     }
     a1->f0x48_64 = 0;
     a1->f0x50_64 = 0;
-L_145202087:
+L_b21:
     a1->f0x58_64 = 0;
     v20 = 0;
     a1->f0xaa_8 = v20;

@@ -5,16 +5,16 @@
 #include "unsorted/144daa8a0.h"
 #include "unsorted/144e586e0.h"
 
-void sub_144e58610(void *a1, struct s_144e58610_1 *a2)
+uint64_t sub_144e58610(void *a1, struct s_144e58610_1 *a2)
 {
     void *v1, *v2, *v3;
-    uint64_t v4;
+    uint64_t v4, v6;
     uint8_t v5;
     uint128_t local_38;
 
     v1 = (void *)sub_144e586e0(a1);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (void *)a2->f0x0_64;
     if (v2 != NULL) {
@@ -25,12 +25,14 @@ void sub_144e58610(void *a1, struct s_144e58610_1 *a2)
                 v5 = *(uint8_t *)v3;
                 local_38 = *(uint128_t *)(v3 - 17);
                 sub_144e58690(v1, *(uint8_t *)(v3 - 1), &local_38, v5);
+                v6 = a2->f0x8_32;
                 v4 = v4 + 1;
                 v3 = v3 + 32;
-            } while (v4 < a2->f0x8_32);
+            } while (v4 < v6);
+            v1 = (void *)v6;
         }
     }
-    return;
+    return (uint64_t)v1;
 }
 
 void sub_144e58690(void *a1, uint32_t a2, void *a3, uint8_t a4)

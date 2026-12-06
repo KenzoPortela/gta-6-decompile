@@ -8,7 +8,7 @@
 int32_t sub_142822bc0(struct s_142822bc0_0 *a1)
 {
     if (a1->f0x8_8 == 5) {
-        if ((uint8_t)VCALL(a1, 6)(a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1)   != 0) {
             return sub_1436256d0();
         }
     }

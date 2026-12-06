@@ -19,7 +19,7 @@ int8_t class_1464f6590::vf4(struct s_14004dc20_0 *a2)
     uint8_t v6;
 
     v1 = (struct s_14371be40_32 *)sub_144e6ea00(a2, this->f0x10_32);
-    v2 = ((uint64_t)(sub_144e6ea00(a2, this->f0x14_32)));
+    v2 = sub_144e6ea00(a2, this->f0x14_32);
     if (v1 == NULL) {
         return 0;
     }
@@ -30,7 +30,7 @@ int8_t class_1464f6590::vf4(struct s_14004dc20_0 *a2)
             v5 = v4;
             v6 = __clobbered_rcx;
         } else {
-            v5 = (struct s_14371be40_33 *)sub_140113b30(v4->f0x14_32, ((void *)(v4->f0x18_64)));
+            v5 = (struct s_14371be40_33 *)sub_140113b30(v4->f0x14_32, v4->f0x18_64);
             v6 = v2 == 0 ? (uint32_t)(v5 != NULL) : (uint32_t)((uint64_t)v5 == v2);
         }
         return (v4 != NULL) & v6;

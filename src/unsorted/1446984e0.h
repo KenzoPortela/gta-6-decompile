@@ -16,7 +16,7 @@ struct s_141928fc0_1;
 #define s_144698680_0 class_14665f3d0
 struct class_14665f3d0;
 
-void sub_1446984e0(void *a1, uint32_t a2);
+struct s_144698680_0 *sub_1446984e0(void *a1, uint32_t a2);
 int32_t sub_1446985c0(void *a1, struct s_1446985c0_1 *a2);
 void sub_144698680(struct s_144698680_0 *a1);
 

@@ -46,11 +46,10 @@ _Static_assert(sizeof(struct s_14339e910_0) == 34, "");
 
 struct s_14339e640_0;
 struct s_14339e910_0;
-struct s_140070be0_32;
 
 void sub_14339e630(struct s_14339e640_0 *a1);
-uint64_t sub_14339e640(struct s_14339e640_0 *a1);
-struct s_14339e910_16 *sub_14339e910(struct s_14339e910_0 *a1);
+void sub_14339e640(struct s_14339e640_0 *a1);
+void sub_14339e910(struct s_14339e910_0 *a1);
 
 #ifdef __cplusplus
 }

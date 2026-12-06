@@ -33,7 +33,7 @@ extern uint8_t g_14a94c1c0[];
 extern uint8_t g_14a94c1d0[];
 extern uint8_t g_14a94c1e0[];
 
-void class_14646ee70__vf12(uint64_t a1, struct s_1420318e0_1 *a2, uint64_t a3, void *a4);
+int32_t class_14646ee70__vf12(uint64_t a1, struct s_1420318e0_1 *a2, uint64_t a3, void *a4);
 
 #ifdef __cplusplus
 }

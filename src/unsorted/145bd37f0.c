@@ -20,13 +20,13 @@ int32_t sub_145bd37f0(struct s_145bd37f0_0 *a1, uint8_t a2, void *a3)
     v1 = *(uint32_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 156);
     v2 = (struct s_145bd37f0_32 *)sub_144f03110(v1);
     if ((uint8_t)sub_144e238f0(v1) == 0) {
-        if (v2 == NULL) goto L_145bd382d;
-        if ((uint8_t)sub_14296bbb0(v2->f0x50_32) == 0) goto L_145bd382d;
+        if (v2 == NULL) goto L_b2;
+        if ((uint8_t)sub_14296bbb0(v2->f0x50_32) == 0) goto L_b2;
     }
     if ((a1->f0x236_8 & 0x10) >> 4 != a2) {
         a1->f0x224_32 = ((uint32_t)(a2 ^ 1) << 18) + (uint64_t)(a1->f0x224_32 & 0xfff3ffff) + 0x40000;
     }
-L_145bd382d:
+L_b2:
     v3 = sub_145bd38d0(a1, a2);
     if (a3 == NULL) {
         if ((a1->f0x226_8 & 8) == 0) {

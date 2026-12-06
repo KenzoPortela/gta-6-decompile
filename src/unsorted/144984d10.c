@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/144984d10.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/14025cea0.h"
 #include "unsorted/14042eb80.h"
@@ -48,7 +48,7 @@ void sub_144984df0(struct s_144984df0_0 *a1, struct s_145403d10_0 *a2, void *a3,
     sub_1407f8040(a1->f0x50_64, *(uint32_u *)a3, a4); return;
 }
 
-void sub_144984e40(struct s_142bcbe10_0 *a1, uint32_t a2, void *a3)
+void sub_144984e40(struct class_14633aab0 *a1, uint32_t a2, void *a3)
 {
     uint128_t local_18;
 
@@ -57,7 +57,7 @@ void sub_144984e40(struct s_142bcbe10_0 *a1, uint32_t a2, void *a3)
     return;
 }
 
-void sub_144984e60(struct s_14042f410_0 *a1, uint32_t a2, void *a3)
+void sub_144984e60(struct class_14633aab0 *a1, uint32_t a2, void *a3)
 {
     uint128_t local_18;
 

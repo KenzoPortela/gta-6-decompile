@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141f70110.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/140ad6430.h"
 #include "unsorted/144dd1ac0.h"
 #include "unsorted/144e71130.h"
@@ -10,9 +10,9 @@ void sub_141f70110(struct s_141f70110_0 *a1)
 {
     struct s_141f70110_32 *v1;
     void *v2;
-    uint64_t v3, v4, v5, v7;
+    uint64_t v3, v4, v5, v7, v8;
     uint32_t v6;
-    struct s_141f70110_33 *v8;
+    struct s_141f70110_33 *v9;
 
     v1 = (struct s_141f70110_32 *)a1->f0x480_64;
     if (v1 != NULL) {
@@ -43,14 +43,15 @@ void sub_141f70110(struct s_141f70110_0 *a1)
         a1->f0x50_64 = 12;
         return;
     }
-    v7 = 0;
+    v7 = (uint64_t)v6 * 88;
+    v8 = 0;
     do {
-        v8 = *(ptr_u *)((void *)a1 + v7 + 88);
-        if (v8 != NULL) {
-            sub_144dd1d70(v8->f0x30_64);
+        v9 = *(ptr_u *)((void *)a1 + v8 + 88);
+        if (v9 != NULL) {
+            sub_144dd1d70(v9->f0x30_64);
         }
-        v7 = v7 + 88;
-    } while ((uint64_t)v6 * 88 != v7);
+        v8 = v8 + 88;
+    } while (v7 != v8);
     a1->f0x50_64 = 12;
     return;
 }

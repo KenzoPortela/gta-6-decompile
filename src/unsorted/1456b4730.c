@@ -7,7 +7,7 @@
 #include "unsorted/1409517a0.h"
 #include "unsorted/144da31b0.h"
 
-int32_t sub_1456b4730(struct s_1456b4730_0 *a1)
+void sub_1456b4730(struct s_1456b4730_0 *a1)
 {
     struct s_1409519a0_0 *v1;
     struct s_1409519a0_0 *v2;
@@ -37,5 +37,5 @@ int32_t sub_1456b4730(struct s_1456b4730_0 *a1)
     a1->f0x18_64 = 0;
     *(uint128_t *)((void *)a1 + 112) = 0;
     *(uint128_u *)((void *)a1 + 121) = 0;
-    return 0;
+    return;
 }

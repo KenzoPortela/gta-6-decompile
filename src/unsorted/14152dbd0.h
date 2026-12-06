@@ -25,7 +25,7 @@ extern const v256_t g_1461660e0;
 
 struct s_14152dbd0_16 *sub_14152dbd0(struct s_14152dbd0_0 *a1, uint32_t a2, uint32_t a3);
 struct s_14152dcc0_0 *sub_14152dcc0(struct s_14152dcc0_0 *a1);
-int32_t sub_14152dd40(struct s_14152dd40_0 *a1);
+void sub_14152dd40(struct s_14152dd40_0 *a1);
 
 #ifdef __cplusplus
 }

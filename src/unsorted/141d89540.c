@@ -26,10 +26,10 @@ struct s_141d89540_0 *sub_141d89540(struct s_141d89540_0 *a1, void *a2)
         return a1;
     }
     v2 = *(uint8_t *)a2;
+    v3 = v2;
     if (v2 == 0) {
         return a1;
     }
-    v3 = v2;
     v4 = 0;
     for (;;) {
         if (v3 == 0 || v3 == 46) {

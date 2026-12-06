@@ -1,15 +1,17 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1423377b0.h"
+#include "unsorted/14105b8c0.h"
 #include "unsorted/1411cf130.h"
 #include "unsorted/14232c610.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/144fb0750.h"
 #include "unsorted/14587b740.h"
 
-void sub_1423377b0(struct s_1423377b0_0 *a1, uint32_t a2)
+struct class_1461a9ca0 *sub_1423377b0(struct s_1423377b0_0 *a1, uint32_t a2)
 {
-    void *v1, *v2;
+    void *v1;
+    struct class_1461a9ca0 *v2;
 
     v1 = (void *)a1->f0x68_64;
     v2 = (void *)a1 - 24;
@@ -21,7 +23,7 @@ void sub_1423377b0(struct s_1423377b0_0 *a1, uint32_t a2)
     sub_144fb0750(a1->f0x58_64);
     sub_14232d3e0(v2);
     if (a2 != 0) {
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 136);
     }
-    return;
+    return v2;
 }

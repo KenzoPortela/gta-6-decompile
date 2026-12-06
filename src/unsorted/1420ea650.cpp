@@ -27,7 +27,7 @@ int32_t class_146607610::vf4(struct s_14004dc20_0 *a2)
         v4 = this->f0x10_32;
         if (v4 == 0) {
             v5 = 0x27a0;
-            v6 = ((struct s_140014c20_0 *)(*(ptr_u *)(((char *)((void *)v2)) + v5)));
+            v6 = *(ptr_u *)((void *)v2 + v5);
             if (v6 == NULL) {
                 return 0;
             }
@@ -71,7 +71,7 @@ int32_t class_146607610::vf4(struct s_14004dc20_0 *a2)
         default:
             __unreachable();
         }
-        v6 = ((struct s_140014c20_0 *)(*(ptr_u *)(((char *)((void *)v2)) + v5)));
+        v6 = *(ptr_u *)((void *)v2 + v5);
         if (v6 == NULL) {
             v3 = 0;
         } else {

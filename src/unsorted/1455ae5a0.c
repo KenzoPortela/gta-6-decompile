@@ -2,14 +2,14 @@
 #include "imports.h"
 #include "unsorted/1455ae5a0.h"
 
-int32_t sub_1455ae5a0(void *a1, uint64_t a2)
+void sub_1455ae5a0(void *a1, uint64_t a2)
 {
     uint64_t v1, v3, v6, v8, v9, v11, v13, v14, v15, v17;
     uint32_t v2, v12;
     void *v4, *v5, *v7, *v10, *v16, *v18, *v19, *v20, *v21;
 
     if ((int16_t)a2 < 1) {
-        return (int32_t)(int16_t)a2;
+        return;
     }
     v1 = 0;
     v2 = (a2 & 0xffffffffffff0000) | 1;
@@ -63,5 +63,5 @@ int32_t sub_1455ae5a0(void *a1, uint64_t a2)
             break;
         }
     }
-    return (int32_t)(int16_t)a2;
+    return;
 }

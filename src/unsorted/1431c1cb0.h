@@ -22,9 +22,9 @@ _Static_assert(sizeof(struct s_1431c1ee0_0) == 20, "");
 struct class_1463d5fc0;
 struct s_1431c1ee0_0;
 
-float sub_1431c1d90(struct class_1463d5fc0 *a1);
+void sub_1431c1d90(struct class_1463d5fc0 *a1);
 uint128_t sub_1431c1e00(struct class_1463d5fc0 *a1);
-float sub_1431c1ee0(struct s_1431c1ee0_0 *a1, float a2);
+void sub_1431c1ee0(struct s_1431c1ee0_0 *a1, float a2);
 
 #ifdef __cplusplus
 }

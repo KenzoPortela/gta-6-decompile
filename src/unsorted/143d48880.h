@@ -42,7 +42,7 @@ void sub_143d48a70(void *a1, uint32_t a2, struct s_143d48a70_2 *a3);
 void sub_143d48b20(struct s_143d48b20_0 *a1, uint32_t a2, uint32_t a3);
 void sub_143d48b40(struct s_143d48b40_0 *a1);
 void *sub_143d48b50(struct s_143d48b50_0 *a1, uint32_t a2);
-void sub_143d48b90(struct s_143d48b90_0 *a1);
+int32_t sub_143d48b90(struct s_143d48b90_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -62,7 +62,7 @@ void sub_1422f87f0(void *a1, struct s_1422f87f0_1 *a2)
                     return;
                 }
             }
-            if ((uint32_t)((fn_t)v4)(v8 + 48, v7)   == 1) break;
+            if (((uint32_t (*)(FD_ANYARGS))((fn_t)v4))(v8 + 48, v7)   == 1) break;
             v6 = v6 + 1;
             if (v6 >= v2) break;
             v5 = *(uint16_u *)v1;
@@ -81,7 +81,7 @@ void sub_1422f87f0(void *a1, struct s_1422f87f0_1 *a2)
                     return;
                 }
             }
-            if ((uint32_t)((fn_t)v4)(v3, v11 + 48)   == 1) break;
+            if (((uint32_t (*)(FD_ANYARGS))((fn_t)v4))(v3, v11 + 48)   == 1) break;
             v10 = v10 + 1;
             if (v10 >= v2) break;
             v9 = *(uint16_u *)v1;
@@ -114,9 +114,9 @@ uint64_t sub_1422f88b0(void *a1)
     return v4 == 0 ? v4 : v4 + 24;
 }
 
-void sub_1422f88f0(void *a1, void *a2)
+uint64_t sub_1422f88f0(void *a1, void *a2)
 {
-    sub_142a56470(a1, a2); return;
+    return sub_142a56470(a1, a2);
 }
 
 void *sub_1422f8900(struct s_1422f8900_0 *a1)
@@ -128,7 +128,7 @@ void *sub_1422f8900(struct s_1422f8900_0 *a1)
         v1 = NULL;
     } else {
         sub_1422f8950(local_1c);
-        v1 = (uint8_t)VCALL(&a1->f0x30_64, 2)((void *)a1 + 48, local_1c)   != 0 ? (void *)a1 : NULL;
+        v1 = ((uint8_t (*)(FD_ANYARGS))VCALL(&a1->f0x30_64, 2))((void *)a1 + 48, local_1c)   != 0 ? (void *)a1 : NULL;
     }
     return v1;
 }
@@ -142,19 +142,22 @@ void sub_1422f8950(void *a1)
 void *sub_1422f8960(struct s_1422f8960_0 *a1, int32_t a2)
 {
     int32_t v1, v3;
-    uint64_t v2, v4, v5;
+    uint64_t v2, v4, v5, v6, v7, v8;
 
     v1 = a1->f0xc0_32;
     v2 = (int64_t)a2 << 2;
     v3 = v1 + 1;
     v4 = (int64_t)v1 << 2;
+    v5 = v2 - v4;
     a1->f0xc0_32 = v3;
     if (v2 != v4) {
-        v5 = 0;
+        v6 = v4 + (uint64_t)a1 - 4;
+        v7 = (uint64_t)a1 + ((int64_t)v3 << 2) - 4;
+        v8 = 0;
         do {
-            *(uint32_u *)((void *)a1 + ((int64_t)v3 << 2) - 4 + v5) = *(uint32_u *)((void *)a1 + v4 - 4 + v5);
-            v5 = v5 - 4;
-        } while (v2 - v4 != v5);
+            *(uint32_u *)(v7 + v8) = *(uint32_u *)(v6 + v8);
+            v8 = v8 - 4;
+        } while (v5 != v8);
     }
     return (void *)a1 + v2;
 }

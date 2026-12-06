@@ -7,11 +7,11 @@
 #include "unsorted/144045fa0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_144d01a10(void)
+uint64_t sub_144d01a10(void)
 {
     void *v1, *v5, *v7, *v8;
     uint8_t v2;
-    uint64_t v3, v4, v6;
+    uint64_t v3, v4, v6, v9;
     uint8_t local_28[8];
 
     sub_140644b10(local_28, 0);
@@ -47,12 +47,12 @@ void sub_144d01a10(void)
         sub_1455db994();
     }
     v8 = *(ptr_u *)v6;
-    VCALL(v8, 14)(v8);
+    v9 = VCALL(v8, 14)(v8);
     *(uint64_u *)v3 = v4;
-    return;
+    return v9;
 }
 
-void sub_144d01b50(void)
+uint64_t sub_144d01b50(void)
 {
-    sub_144d01a10(); return;
+    return sub_144d01a10();
 }

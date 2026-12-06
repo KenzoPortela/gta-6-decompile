@@ -8,7 +8,7 @@
 #include "unsorted/144e404f0.h"
 #include "unsorted/145083020.h"
 
-uint64_t sub_145080170(struct s_145080170_0 *a1, struct s_145080170_1 *a2, struct s_145080170_2 *a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12)
+void sub_145080170(struct s_145080170_0 *a1, struct s_145080170_1 *a2, struct s_145080170_2 *a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint64_t a10, uint64_t a11, uint64_t a12)
 {
     struct s_145083020_0 *v1;
     void *v2, *v7, *v10, *v21;
@@ -88,7 +88,7 @@ uint64_t sub_145080170(struct s_145080170_0 *a1, struct s_145080170_1 *a2, struc
         v25 = a1->f0x80_32;
         local_78 = v11;
         local_a0 = v24;
-        a1 = (struct s_145080170_0 *)sub_145083020(v1, a3, v3, v2, &local_78, v9, v25, __unset(stack_40), __unset(stack_48), v23, v22);
+        sub_145083020(v1, a3, v3, v2, &local_78, v9, v25, __unset(stack_40), __unset(stack_48), v23, v22);
     }
-    return (uint64_t)a1;
+    return;
 }

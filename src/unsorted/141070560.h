@@ -78,7 +78,7 @@ struct s_141070560_0;
 struct s_1410705b0_0;
 struct s_14000a5e0_32;
 
-void sub_141070560(struct s_141070560_0 *a1);
+uint64_t sub_141070560(struct s_141070560_0 *a1);
 uint64_t sub_1410705b0(struct s_1410705b0_0 *a1, struct s_1410705b0_1 *a2);
 float sub_141070a70(float a1, float a2);
 int8_t sub_141070a90(float a1);

@@ -29,7 +29,7 @@ void sub_144e34080(struct class_1463fa420 *a1)
     if (v1 != (uint64_t)class_1463fa420__vf5) {
         ((fn_t)v1)(a1, class_1463fa420__vf5); return;
     }
-    class_1463fa420__vf5(a1); return;
+    class_1463fa420__vf5(a1, 160); return;
 }
 
 void class_1463fa420__vf5(struct class_1463fa420 *self)

@@ -17,11 +17,11 @@ void sub_1456aa010(struct s_1456aa010_0 *a1)
 
     v1 = as_f32((uint32_t)sub_1456aa0b0(a1->f0x504_32));
     if (v1 > 2.0f) {
-        v2 = ((struct s_140455620_33 *)(*(ptr_u *)&g_149fe6500));
-        ((fn_t)v2->f0x290_64)(((char *)((void *)v2)) + 632, a1->f0x100_64);
+        v2 = *(ptr_u *)&g_149fe6500;
+        ((fn_t)v2->f0x290_64)((void *)v2 + 632, a1->f0x100_64);
     }
     if (!(v1 > 4.0f)) {
-        if ((uint8_t)((struct class_146208c60 *)(*(uint64_u *)&g_149fe6500))->sub_1456aa0e0(((struct s_14002cd70_0 *)(a1->f0x100_64))) != 0) {
+        if ((uint8_t)((struct class_146208c60 *)(*(uint64_u *)&g_149fe6500))->sub_1456aa0e0(a1->f0x100_64) != 0) {
             return;
         }
     }

@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1415dbe40_1 s_140314330_1
 #define s_1415dbf90_1 s_140314330_1
-#define s_1415dbea0_33 s_14000b830_32
+#define s_1415dbea0_32 s_14000b830_32
 
 struct s_1415dbea0_16 {
     union {
@@ -24,25 +24,6 @@ struct s_1415dbea0_16 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1415dbea0_16) == 65584, "");
-struct s_1415dbea0_32 {
-    union {
-        struct __attribute__((packed)) {
-            uint8_t _pad_0x0[96];
-            uint64_t f0x60_64;
-            uint8_t _pad_0x68[65432];
-            uint64_t f0x10000_64;
-            uint32_t f0x10008_32;
-            uint8_t _pad_0x1000c[20];
-            uint64_t f0x10020_64;
-            uint64_t f0x10028_64;
-        };
-        struct __attribute__((packed)) {
-            uint8_t _pad1_0x0[65544];
-            uint64_t f0x10008_64;
-        };
-    };
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_1415dbea0_32) == 65584, "");
 
 struct class_1462fd480;
 struct s_140314330_1;

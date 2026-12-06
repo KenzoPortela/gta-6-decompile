@@ -50,10 +50,10 @@ struct class_146550380 *class_146550380::ctor()
     uint64_t v3;
     void *v7, *v8, *v11;
 
-    this->vt = ((struct class_146550380_vtbl *)((void *)&g_146550380));
+    this->vt = (void *)&g_146550380;
     this->f0x8_64 = 0;
     this->f0x10_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 24) = 0;
+    *(uint128_u *)((void *)this + 24) = 0;
     this->f0x28_32 = (uint32_t)sub_143df49f0();
     v1 = this->f0x28_32 + 1;
     if (this->f0x12_16 >= v1) {
@@ -73,14 +73,14 @@ struct class_146550380 *class_146550380::ctor()
             if (v8 == NULL) {
                 v9 = v4;
             } else {
-                sub_144d9c130(((uint64_t)(v8)));
+                sub_144d9c130(v8);
                 v9 = this->f0x10_16;
             }
         } else {
             v9 = 0;
         }
         v10 = v6 - v9;
-        v11 = ((char *)(v7)) + ((uint64_t)v9 << 2);
+        v11 = v7 + ((uint64_t)v9 << 2);
         if (v10 != 1) {
             memset(v11, 0, (int64_t)(int32_t)(v10 << 2));
         } else {

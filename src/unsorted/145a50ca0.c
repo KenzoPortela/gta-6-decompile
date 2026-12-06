@@ -3,7 +3,7 @@
 #include "unsorted/145a50ca0.h"
 #include "unsorted/145a50af0.h"
 
-uint128_t sub_145a50ca0(void *a1, struct s_145a50ca0_1 *a2)
+void sub_145a50ca0(void *a1, struct s_145a50ca0_1 *a2)
 {
     v256_t v1, v2, v3;
 
@@ -14,7 +14,7 @@ uint128_t sub_145a50ca0(void *a1, struct s_145a50ca0_1 *a2)
         *(v256_u *)((void *)a2 + 50) = v256(0, 0, 0, 0);
         a2->f0x60_64 = 0x4cbebc2000000000;
         a2->f0x68_32 = 0;
-        return 0;
+        return;
     }
     v1 = *(v256_u *)(a1 + 16);
     v2 = *(v256_u *)(a1 + 48);
@@ -23,5 +23,5 @@ uint128_t sub_145a50ca0(void *a1, struct s_145a50ca0_1 *a2)
     *(v256_u *)((void *)a2 + 64) = v3;
     *(v256_u *)((void *)a2 + 32) = v2;
     *(v256_u *)a2 = v1;
-    return trunc128_256(v1);
+    return;
 }

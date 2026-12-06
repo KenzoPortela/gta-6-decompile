@@ -15,7 +15,7 @@ int8_t class_146642de0::vf4()
         if (this->f0x10_8 != 0) {
             return 1;
         }
-        v2 = ((uint64_t)(sub_145073c10()));
+        v2 = sub_145073c10();
         if ((*(uint8_t *)(v2 + 2953) | *(uint8_t *)(v2 + 2952)) == 0) {
             return *(uint8_t *)(v2 + 2954) == 0;
         }

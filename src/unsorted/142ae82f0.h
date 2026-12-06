@@ -66,9 +66,11 @@ struct class_146384ce8 * ctor(); struct class_146384ce8 * deleting_dtor(uint32_t
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146384ce8) == 72, "");
 
+struct class_14632c360;
+
 extern const uint8_t g_14632c360[];
 
-void sub_142ae82f0(void);
+struct class_14632c360 *sub_142ae82f0(void);
 
 #ifdef __cplusplus
 }

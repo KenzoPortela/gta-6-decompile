@@ -6,9 +6,9 @@
 #include "unsorted/1406046c0.h"
 #include "unsorted/144e58ce0.h"
 
-void sub_140793cc0(struct s_140793cc0_0 *a1)
+int8_t sub_140793cc0(struct s_140793cc0_0 *a1)
 {
-    sub_140793cd0(a1->f0x9c_32); return;
+    return sub_140793cd0(a1->f0x9c_32);
 }
 
 int8_t sub_140793cd0(uint32_t a1)
@@ -18,7 +18,7 @@ int8_t sub_140793cd0(uint32_t a1)
     v1 = (struct s_140793d00_0 *)sub_144e59150(a1);
     if (v1 != NULL) {
         v1 = (struct s_140793d00_0 *)sub_140793d00(v1);
-        if (__builtin_expect(!!((uint32_t)(uint64_t)v1 != 0), 0)) {
+        if ((uint32_t)(uint64_t)v1 != 0) {
             return 3;
         }
     }

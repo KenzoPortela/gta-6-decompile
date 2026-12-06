@@ -29,10 +29,10 @@ void sub_145aeb970(uint32_t a1)
 
 void sub_145aeb9e0(struct s_145aeb9e0_0 *a1)
 {
-    uint32_t v1, v4, v8, v9, v10, v14, v15, v18;
+    uint32_t v1, v4, v8, v9, v10, v14;
     int32_t v2;
-    uint64_t v3, v5, v6;
-    void *v7, *v11, *v12, *v13, *v16, *v17;
+    uint64_t v3, v5, v6, v17;
+    void *v7, *v11, *v12, *v13, *v15, *v16;
 
     v1 = a1->f0x4_32;
     v2 = v1 - 1;
@@ -51,33 +51,32 @@ void sub_145aeb9e0(struct s_145aeb9e0_0 *a1)
             v9 = a1->f0x4_32;
             if (v4 == v9) {
                 v10 = v4;
-                a1->f0x4_32 = v10 - 1;
-                goto L_b8;
+            } else {
+                v11 = (void *)a1->f0x8_64;
+                v12 = v11 + ((uint64_t)(v9 - 1) << 3);
+                v13 = v11 + v3;
+                *(uint64_u *)v13 = *(uint64_u *)v12;
+                v10 = a1->f0x4_32;
             }
-            v11 = (void *)a1->f0x8_64;
-            v12 = v11 + ((uint64_t)(v9 - 1) << 3);
-            v13 = v11 + v3;
-            *(uint64_u *)v13 = *(uint64_u *)v12;
-            v14 = a1->f0x4_32;
         } else {
-            v15 = a1->f0x4_32;
-            if (v4 != v15) {
-                v16 = v7 + ((uint64_t)(v15 - 1) << 3);
-                v17 = v7 + (v5 << 3);
-                *(uint64_u *)v17 = *(uint64_u *)v16;
-                v18 = a1->f0x4_32;
-                a1->f0x4_32 = v18 - 1;
-                goto L_b8;
+            v14 = a1->f0x4_32;
+            if (v4 == v14) {
+                v10 = v4;
+            } else {
+                v15 = v7 + ((uint64_t)(v14 - 1) << 3);
+                v16 = v7 + (v5 << 3);
+                *(uint64_u *)v16 = *(uint64_u *)v15;
+                v10 = a1->f0x4_32;
             }
-            v14 = v4;
         }
-        a1->f0x4_32 = v14 - 1;
+        a1->f0x4_32 = v10 - 1;
     L_b8:
-        if ((int64_t)((uint32_t)v2 + v6 - 1) < 1) break;
-        v3 = v3 - 8;
-        v4 = v4 - 1;
         v5 = v5 - 1;
-        v6 = v6 - 1;
+        v4 = v4 - 1;
+        v17 = v6 - 1;
+        v3 = v3 - 8;
+        if ((int64_t)((uint32_t)v2 + v6 - 1) < 1) break;
+        v6 = v17;
     }
     return;
 }

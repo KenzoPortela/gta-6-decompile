@@ -32,7 +32,7 @@ extern uint8_t g_149dd9220[];
 extern uint8_t g_149dd9240[];
 extern uint8_t g_149dd9244[];
 
-void sub_141842c20(uint64_t a1, struct s_141842c30_0 *a2);
+uint64_t sub_141842c20(uint64_t a1, struct s_141842c30_0 *a2);
 uint64_t sub_141842c30(struct s_141842c30_0 *a1);
 
 #ifdef __cplusplus

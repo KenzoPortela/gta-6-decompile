@@ -6,12 +6,14 @@
 #include "unsorted/14016cf40.h"
 #include "unsorted/144dc9ca0.h"
 
-void sub_144786ee0(struct s_144dc9cb0_0 *a1, struct s_144786ee0_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5)
+int8_t sub_144786ee0(struct s_144dc9cb0_0 *a1, struct s_144786ee0_1 *a2, uint32_t a3, uint64_t a4, uint32_t a5)
 {
+    uint64_t v1;
     uint32_t local_c;
 
-    if ((uint8_t)sub_144dc9ca0(a1, a3, a5, &local_c) != 0) {
+    v1 = sub_144dc9ca0(a1, a3, a5, &local_c);
+    if ((uint8_t)v1 != 0) {
         a2->f0x90_32 = local_c;
     }
-    return;
+    return v1;
 }

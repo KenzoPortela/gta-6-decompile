@@ -22,7 +22,7 @@ int32_t class_1466d7820::vf21()
     struct s_14092d790_34 *v6;
     uint8_t v7;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = (struct s_14092d790_32 *)this->f0x10_64;
     v2 = v1->f0x9c_32;
     v3 = (struct s_14092d790_33 *)sub_144dd79f0(v2);

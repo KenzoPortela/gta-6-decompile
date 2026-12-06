@@ -7,20 +7,20 @@
 #include "unsorted/14320a1d0.h"
 #include "unsorted/144dc06c0.h"
 
-struct s_1400044d0_32 *class_146651b80::vf136(struct s_1400044d0_32 *a2, void *a3, uint128_t a4)
+struct s_1400044d0_16 *class_146651b80::vf136(struct s_1400044d0_16 *a2, void *a3, uint128_t a4)
 {
     float v1, v2, v13;
     uint128_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v14, v15;
 
-    sub_14101ceb0(((struct class_1466503a0 *)(this)), a2, a3, a4);
-    *(uint128_t *)(((char *)((void *)this)) + 1808) = *(uint128_t *)a2;
+    sub_14101ceb0(this, a2, a3, a4);
+    *(uint128_t *)((void *)this + 1808) = *(uint128_t *)a2;
     if ((this->f0x734_8 & 1) != 0) {
         return a2;
     }
     v1 = (float)(int64_t)(uint64_t)(uint32_t)sub_144dc06c0(this->f0x640_32);
     v2 = as_f32((uint32_t)(~insert128(0x3f800000, (uint32_t)-(int32_t)(1.0f < v1 * 0.002f), 0, 32) & insert128(0xba03126f, as_u32(f32_fma(v1, -0.0005f, 0.25f)), 0, 32)));
     if (v2 > 0.0f) {
-        v3 = *(uint128_t *)(((char *)((void *)this)) + 1792);
+        v3 = *(uint128_t *)((void *)this + 1792);
         v4 = v_fmul32x4(v3, v3);
         v5 = (uint32_t)v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
         v6 = v_shuffle32x4(v5, v5, 0, 0, 0, 0);

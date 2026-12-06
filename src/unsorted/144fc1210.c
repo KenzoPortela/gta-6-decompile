@@ -4,10 +4,13 @@
 #include "unsorted/1416cc310.h"
 #include "unsorted/144da2930.h"
 
-void sub_144fc1210(struct s_144fc1210_0 *a1)
+uint64_t sub_144fc1210(struct s_144fc1210_0 *a1)
 {
-    if ((uint8_t)sub_144da2930(a1->f0xb4_32) != 0) {
-        return;
+    uint32_t v1;
+
+    v1 = a1->f0xb4_32;
+    if ((uint8_t)sub_144da2930(v1) != 0) {
+        return v1;
     }
-    VCALL(a1, 3)(a1); return;
+    return VCALL(a1, 3)(a1);
 }

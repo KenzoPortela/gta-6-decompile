@@ -16,7 +16,7 @@ _Static_assert(sizeof(struct s_143ba2cc0_0) == 200, "");
 
 struct s_143ba2cc0_0;
 
-uint128_t sub_143ba2cc0(struct s_143ba2cc0_0 *a1, void *a2);
+void sub_143ba2cc0(struct s_143ba2cc0_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

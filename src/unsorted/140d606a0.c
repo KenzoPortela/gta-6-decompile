@@ -28,9 +28,9 @@
 #include "unsorted/1452ed610.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140d606a0(struct s_140d606b0_0 *a1)
+uint64_t sub_140d606a0(struct s_140d606b0_0 *a1)
 {
-    sub_140d606b0(a1); return;
+    return sub_140d606b0(a1);
 }
 
 uint64_t sub_140d606b0(struct s_140d606b0_0 *a1)
@@ -45,9 +45,9 @@ uint64_t sub_140d606b0(struct s_140d606b0_0 *a1)
     uint8_t local_2e[6];
 
     sub_1425d01b0(7);
-    v1 = (uint32_t)sub_1451005c0() == 0;
+    v1 = (uint32_t)sub_1451005c0(5)   == 0;
     if (!v1) {
-        if ((uint8_t)sub_1452ed8f0() != 0) {
+        if ((uint8_t)sub_1452ed8f0(5)   != 0) {
             sub_14359aa90(73);
             sub_14359a680();
         }
@@ -102,5 +102,5 @@ L_b13:
     sub_1400c4de0(1);
     sub_145003da0();
     sub_1425d0250();
-    return ((uint64_t (*)(FD_ANYARGS))sub_14249d1a0)(v4, 0x95737e9d);
+    return sub_14249d1a0(v4, 0x95737e9d);
 }

@@ -7,18 +7,18 @@
 #include "unsorted/140347ca0.h"
 #include "unsorted/144dd9c70.h"
 
-void class_1465fb190::vf22(struct s_1400542f0_0 *a2)
+struct s_140467af0_0 *class_1465fb190::vf22(struct s_1400542f0_0 *a2)
 {
     struct s_140467af0_0 *v1;
 
     v1 = (struct s_140467af0_0 *)sub_144dd9c70(((struct class_146629d10 *)(this->vt->vf44__purecall(this))), 0x2d898a9);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_140467af0(v1, a2); return;
+    return ((struct s_140467af0_0 *)(sub_140467af0(v1, a2)));
 }
 
-void sub_140467af0(struct s_140467af0_0 *a1, struct s_140467af0_1 *a2)
+uint64_t sub_140467af0(struct s_140467af0_0 *a1, struct s_140467af0_1 *a2)
 {
     uint128_t v1, v2;
     struct s_140467af0_32 *v3;
@@ -64,16 +64,19 @@ void sub_140467af0(struct s_140467af0_0 *a1, struct s_140467af0_1 *a2)
         }
         v19 = v3->f0x3ec_16;
         v20 = v19 != -1;
+        v8 = v20;
         if (v20) {
             a2->f0x10_32 = v19;
         }
         v21 = v3->f0x414_16;
         v22 = v21 != -1;
+        v9 = v22;
         if (v22) {
             a2->f0x14_32 = v21;
         }
         v23 = v3->f0x43c_16;
         v24 = v23 != -1;
+        v10 = v24;
         if (v24) {
             a2->f0x18_32 = v23;
         }
@@ -81,14 +84,10 @@ void sub_140467af0(struct s_140467af0_0 *a1, struct s_140467af0_1 *a2)
         v5 = v14;
         v6 = v16;
         v7 = v18;
-        v8 = v20;
-        v9 = v22;
-        v10 = v24;
     }
     v25 = (struct s_140467af0_33 *)a1->f0x70_64;
     if (v25 == NULL) {
-        sub_1402c59f0(((struct s_140007c20_0 *)(local_28)));
-        return;
+        return sub_1402c59f0(((struct s_140007c20_0 *)(local_28)));
     }
     v26 = v25->f0x34c_16;
     if (((v26 == -1) | v4) == 0) {
@@ -118,6 +117,5 @@ void sub_140467af0(struct s_140467af0_0 *a1, struct s_140467af0_1 *a2)
     if (((v32 == -1) | v10) == 0) {
         a2->f0x18_32 = v32;
     }
-    sub_1402c59f0(((struct s_140007c20_0 *)(local_28)));
-    return;
+    return sub_1402c59f0(((struct s_140007c20_0 *)(local_28)));
 }

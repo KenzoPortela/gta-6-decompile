@@ -6,12 +6,15 @@
 #include "unsorted/1401ca7b0.h"
 #include "unsorted/14503d800.h"
 
-uint64_t sub_145590ed0(struct s_145590ed0_0 *a1, void *a2, uint64_t a3)
+void sub_145590ed0(struct s_145590ed0_0 *a1, void *a2, uint64_t a3)
 {
-    uint64_t v1, v5, v7, v8, v9, v10, v13, v14, v15, v16;
-    void *v2, *v3, *v11, *v12, *v17, *v18;
+    uint64_t v1, v5, v6, v7, v8, v10, v12, v13, v14, v15, v16, v18;
+    void *v2, *v3;
     struct s_14503e5c0_0 *v4;
-    uint8_t v6;
+    struct class_14663bde0 *v9;
+    struct class_14663bde0 *v11;
+    struct class_14663bde0 *v17;
+    struct class_14663bde0 *v19;
     uint32_t local_30;
     uint32_t local_2c;
 
@@ -31,50 +34,48 @@ uint64_t sub_145590ed0(struct s_145590ed0_0 *a1, void *a2, uint64_t a3)
             v2 = v2 - 40;
         } while (a3 != v1);
         v5 = a1->f0x10_64;
-        v6 = (v5 >= a3) | (v5 >> 1 <= a3);
+        if (((v5 >= a3) | (v5 >> 1 <= a3)) != 0) {
+            a1->f0x8_64 = a3;
+            return;
+        }
+        v6 = a1->f0x0_64;
+        v7 = (a3 + 7) & 0xfffffffffffffff8;
+        v8 = (v7 << 3) + (v7 << 5);
         if (v6 != 0) {
-            v7 = (v5 & 0xffffffffffffff00) | v6;
-            a1->f0x8_64 = a3;
-            return v7;
-        }
-        v8 = a1->f0x0_64;
-        v9 = (a3 + 7) & 0xfffffffffffffff8;
-        v10 = (v9 << 3) + (v9 << 5);
-        if (v8 != 0) {
-            v11 = *(ptr_u *)&g_14abcc310;
-            v7 = VCALL(v11, 11)(v11, v8, v10);
+            v9 = *(ptr_u *)&g_14abcc310;
+            v10 = v9->vt->vf11__purecall(v9, v6, v8);
         } else {
-            v12 = *(ptr_u *)&g_14abcc310;
+            v11 = *(ptr_u *)&g_14abcc310;
             local_30 = 2;
-            v7 = VCALL(v12, 14)(v12, a2, v10, &local_30);
+            v10 = v11->vt->vf14__purecall(v11, a2, v8, &local_30);
         }
-        a1->f0x0_64 = v7;
-        a1->f0x10_64 = v9;
+        a1->f0x0_64 = v10;
+        a1->f0x10_64 = v7;
     } else {
-        v7 = a1->f0x10_64;
-        if (v7 >= a3) {
+        v12 = a1->f0x10_64;
+        if (v12 >= a3) {
             a1->f0x8_64 = a3;
-            return v7;
+            return;
         }
         v13 = (a3 >> 2) + a3;
-        if (v7 >= v13) {
+        if (v12 >= v13) {
             a1->f0x8_64 = a3;
-            return v7;
+            return;
         }
         v14 = a1->f0x0_64;
         v15 = (v13 + 7) & 0xfffffffffffffff8;
         v16 = (v15 << 3) + (v15 << 5);
         if (v14 != 0) {
             v17 = *(ptr_u *)&g_14abcc310;
-            v7 = VCALL(v17, 11)(v17, v14, v16);
+            v18 = v17->vt->vf11__purecall(v17, v14, v16);
         } else {
-            v18 = *(ptr_u *)&g_14abcc310;
+            v19 = *(ptr_u *)&g_14abcc310;
             local_2c = 2;
-            v7 = VCALL(v18, 14)(v18, a2, v16, &local_2c);
+            v18 = v19->vt->vf14__purecall(v19, a2, v16, &local_2c);
         }
-        a1->f0x0_64 = v7;
+        a1->f0x0_64 = v18;
         a1->f0x10_64 = v15;
     }
     a1->f0x8_64 = a3;
-    return v7;
+    return;
 }

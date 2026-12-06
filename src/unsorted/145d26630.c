@@ -15,7 +15,7 @@ void *sub_145d26630(struct s_140e34740_0 *a1, uint32_t a2)
     if (v1 != NULL) {
         v2 = (void *)sub_141778ed0(v1->f0x158_64, v1->f0x3a4_32);
         if (v2 != NULL) {
-            if ((uint32_t)VCALL(v2, 6)(v2)   == a2) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == a2) {
                 return (void *)v1;
             }
         }

@@ -51,7 +51,7 @@ void sub_1411198a0(struct s_1411198a0_0 *a1);
 int8_t sub_141119b50(struct s_141119b50_0 *a1);
 int32_t sub_141119ba0(struct s_141119ba0_0 *a1);
 int8_t sub_141119be0(struct s_141119be0_0 *a1, void *a2);
-uint128_t sub_141119cb0(void *a1, void *a2);
+void sub_141119cb0(void *a1, void *a2);
 void sub_141119cc0(struct s_141119cc0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

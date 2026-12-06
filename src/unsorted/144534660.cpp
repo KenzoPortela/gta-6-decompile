@@ -23,7 +23,7 @@ int32_t class_1466295a0::vf59()
         v1 = (rdi & 0xffffffffffffff00) | 1;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
     }
-    v2 = (struct s_144534660_32 *)sub_144dd9c70(((struct class_146629d10 *)(this->vt->vf44__purecall(this))), 0x745d93dc);
+    v2 = (struct s_144534660_32 *)sub_144dd9c70(this->vt->vf44__purecall(this), 0x745d93dc);
     if (v2 == NULL) {
         v1 = 0;
         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
@@ -37,7 +37,7 @@ int32_t class_1466295a0::vf59()
     v1 = 0;
     v5 = v3;
     do {
-        v6 = ((struct s_140253c20_33 *)(*(ptr_u *)(v2->f0x70_64 + (v4 << 3))));
+        v6 = *(ptr_u *)(v2->f0x70_64 + (v4 << 3));
         if (v6 == NULL) goto continue_b8;
         local_5c = 0x1ffff;
         local_64 = 0;

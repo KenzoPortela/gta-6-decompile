@@ -7,6 +7,7 @@ extern "C" {
 
 
 struct class_14619e180;
+struct s_141c89b50_16;
 
 uint64_t sub_145978ee0(void *a1);
 uint64_t sub_145978ef0(void *a1);

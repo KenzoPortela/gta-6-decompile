@@ -42,10 +42,10 @@ int32_t sub_1422db6c0(struct s_1422db6c0_0 *a1, uint32_t a2)
     } else {
         v4 = (rbx & 0xffffffffffffff00) | (uint8_t)(a1->f0x10_32 != a2);
         ((struct class_1467165d0 *)((struct class_1467165d0 *)local_30))->ctor_2(a2, 0);
-        sub_14375dd50(((void *)(*(uint64_u *)&local_30[8])), a1, __noarg);
+        sub_14375dd50(*(uint64_u *)&local_30[8], a1, __noarg);
         a1->f0x10_32 = a2;
         *(ptr_u *)local_30 = (void *)&g_1467165d0;
-        v6 = ((struct class_146501920 *)(*(ptr_u *)&local_30[8]));
+        v6 = *(ptr_u *)&local_30[8];
         if (v6 != NULL) {
             sub_1411e2830(v6);
         }

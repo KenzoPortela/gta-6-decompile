@@ -5,9 +5,9 @@
 
 void *sub_141ce9860(struct s_141ce9860_0 *a1)
 {
-    void *v1, *v4, *v7, *v8, *v13, *v16, *v18;
+    void *v1, *v4, *v6, *v7, *v8, *v12, *v13, *v16, *v17;
     uint32_t v2, v9, v14;
-    uint64_t v3, v5, v6, v10, v11, v12, v15, v17;
+    uint64_t v3, v5, v10, v11, v15;
     uint32_t local_2c;
 
     v1 = (void *)a1->f0x10_64;
@@ -17,21 +17,21 @@ void *sub_141ce9860(struct s_141ce9860_0 *a1)
         v4 = v1;
     } else {
         v5 = (uint64_t)v2 << 3;
-        v4 = v1;
-        v6 = v5;
+        v6 = v1 + v5;
         for (;;) {
-            v7 = *(ptr_u *)v4;
+            v7 = *(ptr_u *)v1;
             VCALL(v7, 1)(v7, &local_2c);
             if (local_2c == 0xf858d2) break;
-            if (v6 == 8) {
-                v4 = v1 + v5;
+            if (v5 == 8) {
+                v1 = v6;
                 break;
             }
-            v4 = v4 + 8;
-            v6 = v6 - 8;
+            v1 = v1 + 8;
+            v5 = v5 - 8;
         }
-        v1 = (void *)a1->f0x10_64;
         v3 = a1->f0xc_32;
+        v4 = v1;
+        v1 = (void *)a1->f0x10_64;
     }
     if ((uint64_t)v4 != (uint64_t)v1 + (v3 << 3)) {
         return *(ptr_u *)v4;
@@ -43,21 +43,21 @@ void *sub_141ce9860(struct s_141ce9860_0 *a1)
         v4 = v8;
     } else {
         v11 = (uint64_t)v9 << 3;
-        v4 = v8;
-        v12 = v11;
+        v12 = v8 + v11;
         for (;;) {
-            v13 = *(ptr_u *)v4;
+            v13 = *(ptr_u *)v8;
             VCALL(v13, 1)(v13, &local_2c);
             if (local_2c == 0xf858d2) break;
-            if (v12 == 8) {
-                v4 = v8 + v11;
+            if (v11 == 8) {
+                v8 = v12;
                 break;
             }
-            v4 = v4 + 8;
-            v12 = v12 - 8;
+            v8 = v8 + 8;
+            v11 = v11 - 8;
         }
-        v8 = (void *)a1->f0x20_64;
         v10 = a1->f0x1c_32;
+        v4 = v8;
+        v8 = (void *)a1->f0x20_64;
     }
     if ((uint64_t)v4 != (uint64_t)v8 + (v10 << 3)) {
         return *(ptr_u *)v4;
@@ -68,16 +68,15 @@ void *sub_141ce9860(struct s_141ce9860_0 *a1)
         return *(ptr_u *)v4;
     }
     v15 = (uint64_t)v14 << 3;
-    v16 = v4;
-    v17 = v15;
+    v16 = v4 + v15;
     do {
-        v18 = *(ptr_u *)v16;
-        VCALL(v18, 1)(v18, &local_2c);
+        v17 = *(ptr_u *)v4;
+        VCALL(v17, 1)(v17, &local_2c);
         if (local_2c == 0xf858d2) {
-            return *(ptr_u *)v16;
+            return *(ptr_u *)v4;
         }
-        v16 = v16 + 8;
-        v17 = v17 - 8;
-    } while (v17 != 0);
-    return *(ptr_u *)(v4 + v15);
+        v4 = v4 + 8;
+        v15 = v15 - 8;
+    } while (v15 != 0);
+    return *(ptr_u *)v16;
 }

@@ -8,11 +8,11 @@
 #include "unsorted/1403d2730.h"
 #include "unsorted/1451d2260.h"
 
-void sub_14154bb60(struct s_14154bb60_0 *a1, struct s_1451d2260_0 *a2)
+int32_t sub_14154bb60(struct s_14154bb60_0 *a1, struct s_1451d2260_0 *a2)
 {
-    uint64_t v1, v2, v3, v4, v7, v10, v14;
-    uint32_t v5, v6, v11, v12;
-    void *v8, *v9, *v13;
+    uint64_t v1, v2, v3, v4, v7, v9, v11, v15;
+    uint32_t v5, v6, v12, v13;
+    void *v8, *v10, *v14;
     uint32_t local_48;
     uint32_t local_44;
 
@@ -29,47 +29,49 @@ void sub_14154bb60(struct s_14154bb60_0 *a1, struct s_1451d2260_0 *a2)
     local_44 = v6;
     v7 = sub_14039d770(v1);
     v8 = (void *)a1 + 24;
-    if ((uint32_t)v4 != 0) {
-        sub_1451d2260(a2, v8, 4);
+    if ((uint32_t)v4 == 0) {
+        v9 = v7;
+    } else {
+        v9 = sub_1451d2260(a2, v8, 4);
         v8 = (void *)a1 + 28;
     }
     if ((uint32_t)v2 != 0) {
-        sub_1451d2260(a2, v8, 4);
+        v9 = sub_1451d2260(a2, v8, 4);
         v8 = v8 + 4;
     }
     if ((uint32_t)v3 == 2) {
-        v9 = v8;
-        v10 = 4;
-        sub_1451d2260(a2, v9, 4);
-        v11 = v5;
-        v8 = v8 + v10;
-        v12 = v6;
+        v10 = v8;
+        v11 = 4;
+        v9 = sub_1451d2260(a2, v10, 4);
+        v12 = v5;
+        v8 = v8 + v11;
+        v13 = v6;
     } else if ((uint32_t)v3 == 1) {
         sub_1451d2260(a2, v8, 4);
-        v13 = v8 + 4;
-        v14 = 8;
-        sub_1451d2260(a2, v13, 4);
-        v11 = v5;
-        v8 = v8 + v14;
-        v12 = v6;
+        v14 = v8 + 4;
+        v15 = 8;
+        v9 = sub_1451d2260(a2, v14, 4);
+        v12 = v5;
+        v8 = v8 + v15;
+        v13 = v6;
     } else {
-        v11 = v5;
-        v12 = v6;
-    }
-    if (v11 != 0) {
-        sub_1451d2260(a2, v8, 4);
-        v8 = v8 + 4;
+        v12 = v5;
+        v13 = v6;
     }
     if (v12 != 0) {
-        sub_1451d2260(a2, v8, 4);
+        v9 = sub_1451d2260(a2, v8, 4);
+        v8 = v8 + 4;
+    }
+    if (v13 != 0) {
+        v9 = sub_1451d2260(a2, v8, 4);
         v8 = v8 + 4;
     }
     if ((uint32_t)v7 != 0) {
-        sub_1451d2260(a2, v8, 4);
+        v9 = sub_1451d2260(a2, v8, 4);
         v8 = v8 + 4;
     }
     if ((v1 >> 26) & 1 && ((uint32_t)v1 & 0x18000000) != 0) {
-        sub_1451d2260(a2, v8, 4); return;
+        return sub_1451d2260(a2, v8, 4);
     }
-    return;
+    return v9;
 }

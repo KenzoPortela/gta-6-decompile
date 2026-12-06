@@ -20,6 +20,7 @@ struct s_14234c510_36 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14234c510_36) == 24, "");
 
+struct class_1461a9ca0;
 struct class_1461bd1c8;
 
 

@@ -6,5 +6,5 @@
 
 int32_t class_1461ab1b0::vf19()
 {
-    return sub_140a78db0(((void *)(*(uint64_u *)*(uint64_u *)(this->f0xf8_64 + 8))));
+    return sub_140a78db0(*(uint64_u *)*(uint64_u *)(this->f0xf8_64 + 8));
 }

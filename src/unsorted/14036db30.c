@@ -36,7 +36,10 @@ uint64_t sub_14036dbb0(uint64_t a1, uint8_t a2)
     v1 = *(ptr_u *)(sub_145310cd0(a1) + 32);
     if (v1 != NULL) {
         v2 = v1->f0x60_64;
-        if (v2 == 0x9b7b72fb6eb8dbd0 || v2 == 0x3e4ccef994e09b86) {
+        if (v2 == 0x9b7b72fb6eb8dbd0) {
+            return 0;
+        }
+        if (v2 == 0x3e4ccef994e09b86) {
             return 0;
         }
     }

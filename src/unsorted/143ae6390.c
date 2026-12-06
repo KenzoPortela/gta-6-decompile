@@ -21,7 +21,10 @@ void sub_143ae6390(void *a1)
     v2 = *(ptr_u *)&g_14abbe2e8;
     v3 = v1 & 0x1ffff;
     v4 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v3 << 2));
-    if ((~v4 & v2->f0x30_32) != 0 || (v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
+    if ((~v4 & v2->f0x30_32) != 0) {
+        return;
+    }
+    if ((v4 & 0x7fe0000) != (v1 & 0xfffe0000)) {
         return;
     }
     v5 = (void *)v2->f0x0_64;
@@ -30,7 +33,7 @@ void sub_143ae6390(void *a1)
         if ((uint8_t)sub_144e9b250(v6) == 0) {
             v7 = (struct s_14015dfe0_0 *)sub_1454bc500(*(uint32_u *)(v6 + 156));
             if (v7 != NULL) {
-                sub_14015dfe0(v7); return;
+                sub_14015dfe0(v7, (__clobbered_rdx & 0xffffffffffffff00) | 1); return;
             }
         }
     }

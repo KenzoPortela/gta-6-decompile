@@ -69,7 +69,7 @@ struct s_1453ba9a0_0 *sub_1453ba9a0(struct s_1453ba9a0_0 *a1, struct s_1453ba9a0
 void sub_1453ba9e0(struct class_1465104b0 *a1, uint64_t a2, uint64_t a3, uint128_t a4);
 void sub_1453baa30(struct s_1453baa30_0 *a1);
 void sub_1453bab90(struct s_1453bab90_0 *a1, uint64_t a2, uint64_t a3);
-void *sub_1453bac70(struct s_1453bac70_0 *a1, struct s_1453bac70_0 *a2, struct s_1453bac70_2 *a3, void *a4, uint64_t a5, uint64_t a6);
+void sub_1453bac70(struct s_1453bac70_0 *a1, struct s_1453bac70_0 *a2, struct s_1453bac70_2 *a3, void *a4, uint64_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

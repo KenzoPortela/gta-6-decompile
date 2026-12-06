@@ -36,12 +36,12 @@ struct s_14007c4d0_32;
 struct s_14007c4d0_32;
 struct s_1403d8d90_1;
 
-uint128_t sub_1403d8d90(struct s_1403d8d90_0 *a1, struct s_1403d8d90_1 *a2);
-float sub_1403d9070(struct s_1403d9070_0 *a1, struct s_1403d9070_1 *a2);
-double sub_1403d90c0(struct s_1403d90c0_0 *a1);
-uint128_t sub_1403d9110(void *a1, void *a2);
-uint128_t sub_1403d91a0(void *a1, void *a2);
-uint128_t sub_1403d91b0(void *a1, void *a2);
+void sub_1403d8d90(struct s_1403d8d90_0 *a1, struct s_1403d8d90_1 *a2);
+void sub_1403d9070(struct s_1403d9070_0 *a1, struct s_1403d9070_1 *a2);
+void sub_1403d90c0(struct s_1403d90c0_0 *a1);
+void sub_1403d9110(void *a1, void *a2);
+void sub_1403d91a0(void *a1, void *a2);
+void sub_1403d91b0(void *a1, void *a2);
 
 #ifdef __cplusplus
 }

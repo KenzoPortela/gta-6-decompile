@@ -1,12 +1,12 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/141a7bd20.h"
-#include "unsorted/140070440.h"
 #include "unsorted/14020a340.h"
+#include "unsorted/141502e00.h"
 #include "unsorted/141a7be30.h"
 #include "unsorted/144d9a260.h"
 
-void sub_141a7bd20(struct s_141a7bd20_0 *a1, struct s_141a7bd20_1 *a2)
+void sub_141a7bd20(struct s_141a7bd20_0 *a1, struct class_14636a2d0 *a2)
 {
     struct s_141a7bd20_32 *v1;
     uint32_t v2, v5, v8, v9, v11;

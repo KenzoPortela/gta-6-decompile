@@ -25,7 +25,7 @@ void sub_1438bc400(struct class_146519440 *a1, uint64_t a2)
     }
     if (v1 == v2) {
         v3 = *(ptr_u *)v2;
-        if ((uint8_t)VTCALL(v3, 3)(v2, v3, v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VTCALL(v3, 3))(v2, v3, v1)   != 0) {
             a1->f0x238_32 = a1->f0xd8_32;
             a1->f0xc4_8 = a1->f0xc4_8 | 1;
         }

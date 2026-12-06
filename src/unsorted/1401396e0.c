@@ -26,7 +26,7 @@ void sub_140139730(struct s_140139730_0 *a1)
         v2 = a1->f0x198_32;
         *(uint32_u *)local_18 = a1->f0x180_32;
         *(uint32_u *)&local_18[4] = v2;
-        sub_140787a70(v1, local_18);
+        ((void (*)(FD_ANYARGS))sub_140787a70)(v1, local_18, (uint8_t)v2);
         a1->f0x17d_8 = 0;
     }
     return;

@@ -8,7 +8,7 @@ void sub_14297f170(void)
 {
     uint64_t v1;
 
-    *(uint32_u *)&g_147bbccb4 = 0;
+    (void)(atomic_xchg32((uint64_t)&g_147bbccb4, 0));
     v1 = *(uint64_u *)&g_147bbccb8;
     if (v1 != 0) {
         sub_144d9c130(v1);

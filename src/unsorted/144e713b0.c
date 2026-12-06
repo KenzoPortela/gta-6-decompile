@@ -34,18 +34,19 @@ int8_t sub_144e713e0(struct s_144e713e0_0 *a1)
         v6 = a1->f0x8ae_8;
         v5 = v4 | v6;
         if (!v4 && v6 != 0) {
-            if (*(uint8_t *)(v3 + 452) == 6) goto L_144e71439;
+            if (*(uint8_t *)(v3 + 452) == 6) goto L_b6;
             return v2;
         }
     }
     if (v5 == 0) {
         return v2;
     }
-L_144e71439:
+L_b6:
     if (a1->f0x50c_8 == 0) {
         v7 = sub_140051b80(a1->f0x4c8_32);
+        v2 = 1;
         if (v7 == 0) {
-            return 1;
+            return v2;
         }
     }
     return *(uint8_t *)(a1->f0x8_64 + 438) == 0;

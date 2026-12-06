@@ -19,12 +19,12 @@ void class_146483420::vf2(struct s_1400704c0_1 *a2, uint64_t a3)
     v2 = (void *)this->f0x10_64;
     v3 = (uint32_t)v1 << 5;
     for (;;) {
-        v4 = ((char *)(v2)) + 24;
-        if ((uint8_t)sub_145302100(((struct class_146600350 *)(*(uint64_u *)(((char *)(v2)) + 16))), *(uint64_u *)v4, a2) != 0) break;
+        v4 = v2 + 24;
+        if ((uint8_t)sub_145302100(*(uint64_u *)(v2 + 16), *(uint64_u *)v4, a2) != 0) break;
         if (v3 == 32) {
             return;
         }
-        v2 = ((char *)(v2)) + 32;
+        v2 = v2 + 32;
         v3 = v3 - 32;
     }
     v5 = *(ptr_u *)v4;

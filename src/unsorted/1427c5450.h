@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 
-float sub_1427c5450(void *a1, uint32_t a2, uint32_t a3);
+void sub_1427c5450(void *a1, uint32_t a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

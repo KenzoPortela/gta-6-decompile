@@ -32,7 +32,7 @@ struct class_14636e860 *class_146371360::vf1()
     if (v1 != NULL) {
         ((struct class_14636e860 *)(v1))->ctor(local_d8);
     }
-    v2 = (struct s_1450caf90_0 *)sub_140bfca50(((void *)(this->f0x3c0_64)));
+    v2 = (struct s_1450caf90_0 *)sub_140bfca50(this->f0x3c0_64);
     local_e0 = (uint64_t)v2;
     if (v2 == NULL) {
         v3 = NULL;
@@ -40,7 +40,7 @@ struct class_14636e860 *class_146371360::vf1()
         sub_1450caf90(v2, &local_e0);
         v3 = (struct s_140872980_1 *)local_e0;
     }
-    sub_140872980(((char *)((void *)v1)) + 32, v3);
+    sub_140872980((void *)v1 + 32, v3);
     v4 = (struct s_1450cb0e0_0 *)local_e0;
     if (v4 != NULL) {
         sub_1450cb0e0(v4, &local_e0);

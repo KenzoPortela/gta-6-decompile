@@ -9,10 +9,10 @@ void sub_1454bc970(uint32_t a1)
     struct s_1454bc970_32 *v1;
     struct s_1454bc970_33 *v2;
     uint16_t v3;
-    void *v4, *v8;
-    uint64_t v5;
-    float v6, v9;
-    uint8_t v7;
+    void *v4, *v9;
+    uint64_t v5, v6;
+    float v7, v10;
+    uint8_t v8;
 
     v1 = (struct s_1454bc970_32 *)sub_144e98ba0(a1);
     if (v1 == NULL) {
@@ -27,19 +27,20 @@ void sub_1454bc970(uint32_t a1)
         return;
     }
     v4 = (void *)v2->f0xc0_64;
-    v5 = 0;
-    v6 = 3.4028235e38f;
-    v7 = 0;
+    v5 = (uint32_t)v3 << 6;
+    v6 = 0;
+    v7 = 3.4028235e38f;
+    v8 = 0;
     do {
-        v8 = *(ptr_u *)(v4 + v5);
-        if (v8 == NULL) goto continue_b7;
-        v9 = *(float_u *)v8;
-        if (v6 > v9) {
-            v6 = v9;
-            v7 = 1;
+        v9 = *(ptr_u *)(v4 + v6);
+        if (v9 == NULL) goto continue_b7;
+        v10 = *(float_u *)v9;
+        if (v7 > v10) {
+            v7 = v10;
+            v8 = 1;
         }
     continue_b7:
-        v5 = v5 + 64;
-    } while ((uint32_t)v3 << 6 != v5);
+        v6 = v6 + 64;
+    } while (v5 != v6);
     return;
 }

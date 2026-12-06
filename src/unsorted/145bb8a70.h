@@ -19,7 +19,7 @@ struct class_1465470a0;
 struct s_14007c4d0_32;
 
 uint64_t sub_145bb8a70(struct class_1465470a0 *a1);
-void class_14654d830__vf5(uint64_t a1, uint32_t a2, uint64_t a3, uint32_t a4, uint64_t a5);
+int32_t class_14654d830__vf5(uint64_t a1, uint32_t a2, uint64_t a3, uint32_t a4, uint64_t a5);
 uint64_t sub_145bb8ac0(void);
 int32_t sub_145bb8ad0(struct s_141dbe450_1 *a1, uint32_t a2, uint64_t a3, uint32_t a4);
 

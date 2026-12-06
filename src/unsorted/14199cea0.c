@@ -16,7 +16,7 @@ void sub_14199cea0(struct s_14199cea0_0 *a1, void *a2, uint8_t a3)
             v1 = 0;
             do {
                 v2 = *(ptr_u *)((void *)a1 + (v1 << 3) + 8);
-                if ((uint32_t)VCALL(v2, 8)(v2)   == 11) {
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 8))(v2)   == 11) {
                     sub_14250ba20(v2);
                 }
                 v1 = v1 + 1;

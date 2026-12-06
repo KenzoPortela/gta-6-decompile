@@ -12,10 +12,10 @@
 
 void sub_145438300(void)
 {
-    uint32_t v1, v3, v5, v9;
-    uint64_t v2, v4, v7, v10;
-    void *v6, *v11;
-    struct s_145438300_32 *v8;
+    uint32_t v1, v3, v5, v10, v11;
+    uint64_t v2, v4, v6, v8, v12;
+    void *v7, *v13;
+    struct s_145438300_32 *v9;
 
     if ((uint8_t)sub_1409ae680() == 0) {
         return;
@@ -32,24 +32,26 @@ void sub_145438300(void)
         v4 = *(uint64_u *)&g_14a020ec8 + v2 * 48;
         v5 = *(uint32_u *)(v4 + 28);
         if ((uint8_t)sub_1453c5af0(*(uint64_u *)(v4 + 8), v5) == 0 || v5 == 0) goto continue_b4;
-        v6 = *(ptr_u *)(v4 + 32);
-        v7 = 0;
+        v6 = (uint64_t)v5 << 3;
+        v7 = *(ptr_u *)(v4 + 32);
+        v8 = 0;
         do {
-            v8 = *(ptr_u *)(v6 + v7);
-            if ((uint8_t)sub_1453c5c10(v8) == 0) goto continue_b9;
-            v9 = *(uint32_u *)&g_14a021134;
-            if (v9 == *(uint32_u *)&g_14a021130) {
-                sub_142e20500((v9 > 1 ? v9 >> 1 : 1) + v9);
-                v10 = *(uint32_u *)&g_14a021134;
+            v9 = *(ptr_u *)(v7 + v8);
+            if ((uint8_t)sub_1453c5c10(v9) == 0) goto continue_b9;
+            v10 = *(uint32_u *)&g_14a021134;
+            if (v10 == *(uint32_u *)&g_14a021130) {
+                v11 = v10 >> 1;
+                sub_142e20500((v10 > 1 ? v11 : 1) + v10, (uint8_t)v11);
+                v12 = *(uint32_u *)&g_14a021134;
             } else {
-                v10 = v9;
+                v12 = v10;
             }
-            v11 = *(ptr_u *)&g_14a021138;
-            *(uint32_u *)&g_14a021134 = v10 + 1;
-            *(uint64_u *)(v11 + ((uint64_t)(uint32_t)v10 << 3)) = v8->f0x18_64;
+            v13 = *(ptr_u *)&g_14a021138;
+            *(uint32_u *)&g_14a021134 = v12 + 1;
+            *(uint64_u *)(v13 + ((uint64_t)(uint32_t)v12 << 3)) = v9->f0x18_64;
         continue_b9:
-            v7 = v7 + 8;
-        } while ((uint64_t)v5 << 3 != v7);
+            v8 = v8 + 8;
+        } while (v6 != v8);
         v3 = *(uint32_u *)&g_14a020ec4;
     continue_b4:
         v2 = v2 + 1;

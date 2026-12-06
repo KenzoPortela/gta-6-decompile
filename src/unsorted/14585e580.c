@@ -6,7 +6,7 @@
 #include "unsorted/142a270a0.h"
 #include "unsorted/14585e610.h"
 
-void sub_14585e580(struct s_14585e580_0 *a1)
+uint64_t sub_14585e580(struct s_14585e580_0 *a1)
 {
     struct s_14585e6c0_0 *v1;
     void *v2;
@@ -25,7 +25,7 @@ void sub_14585e580(struct s_14585e580_0 *a1)
     a1->f0x38c_64 = 0;
     v2 = (void *)VCALL(a1, 122)(a1);
     if (v2 != NULL) {
-        VCALL(v2, 21)(v2);
+        v2 = (void *)VCALL(v2, 21)(v2);
     }
-    return;
+    return (uint64_t)v2;
 }

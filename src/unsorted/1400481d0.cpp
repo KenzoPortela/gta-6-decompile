@@ -13,6 +13,7 @@ struct s_1400481d0_1 *class_14669a6e0::vf6(struct s_1400481d0_1 *a2, int16_t a3)
     uint64_t v2, v5;
     struct s_1400481d0_33 *v6;
     int16_t v7;
+    bool v8;
 
     v1 = (struct s_1400481d0_32 *)this->f0x10_64;
     v2 = VCALL(v1, 22)(v1);
@@ -28,8 +29,9 @@ struct s_1400481d0_1 *class_14669a6e0::vf6(struct s_1400481d0_1 *a2, int16_t a3)
     } else {
         v6 = (struct s_1400481d0_33 *)v4->f0x1a8_64;
         v7 = v6->f0x34_16;
+        v8 = v7 == a3;
         if (v7 <= a3) {
-            if (v7 != a3) goto L_14004824a;
+            if (!v8) goto L_14004824a;
             v5 = sub_144e05fa0(((struct class_146699e40 *)(v3)));
         } else {
             v5 = sub_14010a630(v4, *(uint32_u *)(v6->f0x20_64 + (int64_t)a3 * 112 + 8));

@@ -24,8 +24,7 @@ int32_t sub_14558bf80(struct s_14558bf80_0 *a1)
         if (v1 - a1->f0x150_32 <= 59) {
             return ((uint64_t)v1 & 0xffffffffffffff00) | a1->f0x154_8;
         }
-        v2 = a1->f0x150_32;
-        a1->f0x150_32 = v1;
+        v2 = atomic_xchg32((uint64_t)&a1->f0x150_32, v1);
         if (v2 == v1) {
             return ((uint64_t)v1 & 0xffffffffffffff00) | a1->f0x154_8;
         }
@@ -41,7 +40,7 @@ int32_t sub_14558bf80(struct s_14558bf80_0 *a1)
                 *(uint128_t *)&local_88[16] = 0;
                 *(uint64_u *)&local_88[32] = 0;
                 if (v5->f0x8_8 == 0) {
-                    sub_1455db994();
+                    sub_1455db994(0);
                 }
                 goto L_b9;
             }

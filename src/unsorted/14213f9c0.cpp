@@ -38,7 +38,7 @@ void *sub_14213f9c0(struct class_1466dd400 *a1, uint64_t a2, uint64_t a3, uint64
         }
         *(uint64_u *)&local_88[48] = 0;
         *(ptr_u *)&local_88[32] = (void *)&g_146712db0;
-        sub_1452f06f0(((struct s_140003c80_0 *)(local_50)));
+        sub_1452f06f0(local_50);
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
             a4 = __clobbered_r9;
@@ -48,7 +48,7 @@ void *sub_14213f9c0(struct class_1466dd400 *a1, uint64_t a2, uint64_t a3, uint64
         *(uint64_u *)&local_50[24] = 0;
         *(uint32_u *)&local_50[32] = 0;
         *(uint8_t *)&local_50[36] = 0;
-        v1 = (void *)sub_145229410(((struct s_140188290_32 *)(*(uint64_u *)&local_88[8])), __noarg, __noarg, ((void *)(a4)));
+        v1 = (void *)sub_145229410(*(uint64_u *)&local_88[8], __noarg, __noarg, a4);
         ((struct class_146712d10 *)((struct class_146712d10 *)local_88))->dtor();
     }
     return v1;

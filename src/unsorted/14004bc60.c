@@ -7,7 +7,7 @@ uint64_t sub_14004bc60(struct s_14004bc60_0 *a1)
     uint8_t v1;
 
     v1 = *(uint8_t *)(a1->f0x8_64 + 29);
-    if (__builtin_expect(!!(v1 > 15), 0)) {
+    if (v1 > 15) {
         return 0;
     }
     return *(uint64_u *)(g_1465a1ea0 + ((uint64_t)v1 << 3));

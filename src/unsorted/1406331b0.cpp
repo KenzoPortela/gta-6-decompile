@@ -41,7 +41,7 @@ struct class_146712b10 *class_146712b10::ctor(uint64_t a2)
     this->f0xf0_32 = 0;
     this->f0xf4_8 = 0;
     this->f0xf8_64 = 0xbf80000000000000;
-    class_1463b6720__ctor((struct class_1463b6720 *)((uint64_t)this + 256));
+    ((struct class_1463b6720 *)((struct class_1463b6720 *)((uint64_t)this + 256)))->ctor();
     this->f0x140_64 = 0;
     this->f0x148_32 = 0;
     this->f0x14c_8 = 0;

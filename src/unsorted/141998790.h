@@ -62,7 +62,7 @@ struct s_1414ea9b0_33;
 void sub_141998790(struct s_141998b40_0 *a1, uint32_t a2, struct s_141998c30_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6, uint64_t a7);
 int8_t sub_141998b40(struct s_141998b40_0 *a1, struct s_141998b40_1 *a2, struct s_141998c30_2 *a3, void *a4);
 void sub_141998bb0(struct s_141998bb0_0 *a1, uint32_t a2);
-void sub_141998c20(struct s_141998c20_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
+int32_t sub_141998c20(struct s_141998c20_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 int32_t sub_141998c30(struct s_141998d00_0 *a1, struct s_141998c30_1 *a2, struct s_141998c30_2 *a3);
 
 #ifdef __cplusplus

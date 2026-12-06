@@ -3,9 +3,9 @@
 #include "unsorted/1455ad6e0.h"
 #include "unsorted/1400b0a80.h"
 
-int8_t sub_1455ad6e0(struct s_1455ad6e0_0 *a1, uint8_t a2)
+void sub_1455ad6e0(struct s_1455ad6e0_0 *a1, uint8_t a2)
 {
-    uint8_t v1, v2, v3;
+    uint8_t v1, v2;
 
     v1 = a1->f0x2c_8;
     if ((uint8_t)((v1 & 4) == 0) == a2) {
@@ -13,7 +13,6 @@ int8_t sub_1455ad6e0(struct s_1455ad6e0_0 *a1, uint8_t a2)
     } else {
         v2 = v1;
     }
-    v3 = (v2 & 0xfb) | (a2 << 2);
-    a1->f0x2c_8 = v3;
-    return v3;
+    a1->f0x2c_8 = (v2 & 0xfb) | (a2 << 2);
+    return;
 }

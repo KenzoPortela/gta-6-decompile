@@ -3,7 +3,7 @@
 #include "unsorted/1400f1760.h"
 #include "unsorted/1400f1770.h"
 
-void class_146649270__vf4(void)
+int8_t class_146649270__vf4(void)
 {
-    sub_1400f1770(); return;
+    return sub_1400f1770();
 }

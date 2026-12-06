@@ -16,9 +16,11 @@ extern "C" {
 #define s_142a43270_33 s_140605a10_56
 #define s_142a43270_35 s_140605a10_56
 #define s_142a43490_32 s_140605a10_56
+#define s_142a43530_16 s_140003730_35
 #define s_142a43530_32 s_140003730_35
 #define s_142a43550_32 s_140068c00_35
 #define s_142a43570_32 s_14019bd50_35
+#define s_142a436a0_16 s_140040480_32
 #define s_142a436a0_32 s_140040480_32
 #define s_142a436c0_32 s_1400aee10_36
 #define s_142a43700_32 s_14002e3c0_35
@@ -35,7 +37,7 @@ _Static_assert(sizeof(struct class_14630fc60_vtbl) == 88, "");
     uint8_t _pad_0x39[7];
 struct class_14630fc60 { union { struct class_14630fc60_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14630fc60 
 #ifdef __cplusplus
-struct class_14630fc60 * ctor(); uint64_t vf7(void *a2); void vf8();
+struct class_14630fc60 * ctor(); struct class_14630fc60 * vf8(); uint64_t vf7(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14630fc60) == 64, "");
@@ -92,7 +94,7 @@ float sub_142a43490(struct class_146310820 *a1);
 void sub_142a43530(void *a1);
 int8_t sub_142a43550(void *a1);
 uint64_t sub_142a43570(uint32_t a1, void *a2);
-void sub_142a435d0(uint64_t a1, uint32_t a2);
+uint64_t sub_142a435d0(uint64_t a1, uint32_t a2);
 int8_t class_14630fc60__vf3(uint64_t a1, void *a2);
 void *class_14630fc60__vf4(uint64_t a1, void *a2);
 int8_t class_14630fc60__vf9(uint64_t a1, void *a2);

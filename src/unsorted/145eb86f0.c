@@ -42,7 +42,7 @@ void sub_145eb86f0(struct s_145eb86f0_0 *a1)
             v7 = *(uint64_u *)*(uint64_t __seg_gs *)0x58 + 5024;
             a1->f0x20_64 = v7;
             v8 = *(uint16_u *)v7;
-            *(uint16_u *)v7 = v8 + 1;
+            *(uint16_u *)v7 = (uint32_t)v8 + 1;
             if (v8 == 0) {
                 sub_1400716e0(&g_14aad4568); return;
             }

@@ -51,7 +51,7 @@ struct s_143811450_0;
 
 int32_t sub_143810cb0(struct s_143810cb0_0 *a1, uint64_t a2, struct s_143810cb0_2 *a3);
 void sub_1438111b0(struct s_1438111b0_0 *a1, void *a2);
-uint64_t sub_1438113a0(void *a1, struct s_1438113a0_1 *a2, uint32_t a3);
+void sub_1438113a0(void *a1, struct s_1438113a0_1 *a2, uint32_t a3);
 int16_t sub_143811420(void *a1, uint32_t a2);
 int16_t sub_143811430(void *a1, void *a2, uint32_t a3, uint16_t a4);
 int16_t sub_143811450(struct s_143811450_0 *a1, void *a2, uint16_t a3);

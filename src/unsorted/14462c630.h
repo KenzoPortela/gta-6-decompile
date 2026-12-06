@@ -16,10 +16,7 @@ extern "C" {
 #define s_14462d570_32 s_1400016d0_33
 #define s_14462dcf0_32 s_1400016d0_33
 #define s_14462e300_32 s_1400016d0_33
-#define s_14462cff0_34 s_1400199d0_0
 #define s_14462cb00_33 s_14002fc40_0
-#define s_14462d350_0 s_1401774e0_36
-#define s_14462d570_0 s_1401774e0_36
 #define s_14462c8f0_1 s_1400554e0_0
 #define s_14462ca20_32 s_140001440_32
 #define s_14462ca20_33 s_140473000_2
@@ -156,6 +153,9 @@ struct s_14462e300_33 {
     uint32_t f0x6df0_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_14462e300_33) == 28148, "");
+#define s_14462cff0_34 class_14633aab0
+#define s_14462d350_0 class_1463ca1c0
+#define s_14462d570_0 class_1463ca1c0
 #define s_14462c750_32 class_146628a10
 #define s_14462c860_32 class_146628a10
 #define s_14462ced0_0 class_146658f40
@@ -216,7 +216,7 @@ void sub_14462d0b0(struct class_146658f40 *a1);
 int32_t sub_14462d0e0(struct class_146658f40 *a1);
 int32_t sub_14462d180(struct class_146658f40 *a1);
 void sub_14462d350(struct class_146658f40 *a1);
-uint64_t sub_14462d3b0(struct class_146658f40 *a1);
+void sub_14462d3b0(struct class_146658f40 *a1);
 int32_t sub_14462d4a0(struct class_146658f40 *a1);
 void sub_14462d570(struct class_146658f40 *a1);
 void sub_14462d5e0(struct class_146658f40 *a1);
@@ -230,14 +230,14 @@ uint64_t sub_14462ddf0(struct class_146658f40 *a1);
 int32_t sub_14462df30(struct class_146658f40 *a1, uint64_t a2);
 int32_t sub_14462dfb0(struct class_146658f40 *a1, uint64_t a2, uint8_t a3);
 float sub_14462dff0(struct class_146658f40 *a1, uint64_t a2);
-void sub_14462e270(struct s_14462e270_0 *a1);
+uint64_t sub_14462e270(struct s_14462e270_0 *a1);
 void sub_14462e290(struct s_14462e290_0 *a1);
-void sub_14462e2a0(struct s_14462e2a0_0 *a1);
-void sub_14462e2c0(struct s_14462e2c0_0 *a1);
+uint64_t sub_14462e2a0(struct s_14462e2a0_0 *a1);
+uint64_t sub_14462e2c0(struct s_14462e2c0_0 *a1);
 void sub_14462e2e0(struct s_14462e2e0_0 *a1);
 void sub_14462e2f0(struct s_14462e2f0_0 *a1);
 struct s_144e4e3b0_3 *sub_14462e300(struct class_146658f40 *a1);
-float sub_14462e410(struct class_146658f40 *a1, struct s_14462e410_1 *a2);
+void sub_14462e410(struct class_146658f40 *a1, struct s_14462e410_1 *a2);
 void sub_14462e5a0(struct class_146658f40 *a1);
 
 #ifdef __cplusplus

@@ -4,7 +4,7 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_144ec04e0_0 s_1404570d0_0
-#define s_144ebf810_32 s_140fc5030_33
+#define s_144ebf810_32 s_141366800_34
 #define s_144ebf810_33 s_140006c10_32
 #define s_144ebf810_34 s_14069b2c0_33
 #define s_144ebf810_35 s_140005030_32
@@ -91,9 +91,9 @@ int8_t sub_144ec0400(struct s_144ec0400_0 *a1, uint32_t a2, uint8_t a3, uint8_t 
 int8_t sub_144ec04e0(struct s_144ec04e0_0 *a1, uint64_t a2);
 void sub_144ec0520(struct s_144ec0520_0 *a1, struct s_144ec0520_1 *a2);
 int8_t sub_144ec0560(struct s_144ec0560_0 *a1);
-uint128_t sub_144ec05b0(void *a1, struct s_144ec05b0_1 *a2, uint32_t a3);
-void class_1461f7650__vf29(struct class_1461f7650 *self, uint64_t a2, void *a3);
-void class_1461f7650__vf28(struct class_1461f7650 *self, uint64_t a2, void *a3);
+void sub_144ec05b0(void *a1, struct s_144ec05b0_1 *a2, uint32_t a3);
+uint64_t class_1461f7650__vf29(struct class_1461f7650 *self, uint64_t a2, void *a3);
+uint64_t class_1461f7650__vf28(struct class_1461f7650 *self, uint64_t a2, void *a3);
 void *sub_144ec07b0(struct s_144ec07b0_0 *a1, int32_t a2, void *a3);
 uint64_t sub_144ec0a70(struct s_144ec0a70_0 *a1, int32_t a2, void *a3);
 int8_t sub_144ec0c00(uint32_t a1, uint32_t a2, void *a3, void *a4, uint64_t a5, uint64_t a6);

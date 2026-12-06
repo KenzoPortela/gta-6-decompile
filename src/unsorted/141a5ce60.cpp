@@ -21,17 +21,19 @@ int32_t class_146672cc0::vf86(struct s_1400016d0_33 *a2)
     if (v2 == 0x1ffff) {
         return 1;
     }
-    v3 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
+    v3 = *(ptr_u *)&g_14abb6918;
     v4 = v2 & 0x1ffff;
     v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-    if ((~v5 & v3->f0x30_32) != 0 || (v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
+    if ((~v5 & v3->f0x30_32) != 0) {
+        v1 = 1;
+    } else if ((v5 & 0x7fe0000) != (v2 & 0xfffe0000)) {
         v1 = 1;
     } else {
         v6 = (void *)v3->f0x0_64;
         if (v6 == NULL) {
             v1 = 1;
         } else {
-            v1 = (uint8_t)sub_1412026b0(a2, ((struct s_1400016d0_33 *)(((char *)(v6)) + v4 * v3->f0x8_32))) != 0 ? (uint32_t)1 : 192;
+            v1 = (uint8_t)sub_1412026b0(a2, v6 + v4 * v3->f0x8_32) != 0 ? (uint32_t)1 : 192;
         }
     }
     return v1;

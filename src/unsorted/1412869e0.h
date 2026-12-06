@@ -29,7 +29,7 @@ struct s_1401af5d0_0;
 void sub_1412869e0(struct s_141286a10_0 *a1);
 void sub_1412869f0(struct s_141286a10_0 *a1);
 void sub_141286a10(struct s_141286a10_0 *a1);
-int32_t sub_141286b80(struct s_141286b80_0 *a1);
+void sub_141286b80(struct s_141286b80_0 *a1);
 
 #ifdef __cplusplus
 }

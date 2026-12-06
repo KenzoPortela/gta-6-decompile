@@ -5,22 +5,24 @@
 int32_t sub_14535cea0(uint32_t a1, uint64_t a2, void *a3)
 {
     uint64_t rax;
-    uint32_t v1;
-    uint64_t v2, v3;
+    uint32_t v1, v2;
+    uint64_t v3, v4, v5;
 
+    v1 = (rax & 0xffffffffffffff00) | 255;
     if (a1 == 0) {
-        return (rax & 0xffffffffffffff00) | 255;
+        return v1;
     }
-    v1 = a1 - 1;
-    v2 = a2 - 112;
-    v3 = 0;
+    v2 = a1 - 1;
+    v3 = (v2 < 254 ? v2 : 254) + 1;
+    v4 = a2 - 112;
+    v5 = 0;
     for (;;) {
-        v2 = v2 + 112;
-        if (v2 == (uint64_t)a3) break;
-        v3 = v3 + 1;
-        if ((v1 < 254 ? v1 : 254) + 1 == v3) {
-            return (rax & 0xffffffffffffff00) | 255;
+        v4 = v4 + 112;
+        if (v4 == (uint64_t)a3) break;
+        v5 = v5 + 1;
+        if (v3 == v5) {
+            return v1;
         }
     }
-    return v3;
+    return v5;
 }

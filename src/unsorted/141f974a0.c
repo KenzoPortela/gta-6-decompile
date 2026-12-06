@@ -12,13 +12,13 @@ int32_t sub_141f974a0(struct s_141f974a0_0 *a1, struct s_141f974a0_1 *a2, int32_
     struct s_141f974a0_32 *v1;
     struct s_141f974a0_35 *v2;
     uint16_t v3;
-    uint64_t v4, v17, v18, v23, v24, v28, v30;
-    v256_t v5, v6, v7, v8, v19, v20, v21, v22, v31, v32, v33;
+    uint64_t v4, v17, v18, v23, v24, v28, v29, v31;
+    v256_t v5, v6, v7, v8, v19, v20, v21, v22, v32, v33, v34;
     uint128_t v9, v10, v11, v12, v13, v14, v15, v16;
     struct s_141f974a0_33 *v25;
     uint32_t v26;
     void *v27;
-    struct s_141f974a0_34 *v29;
+    struct s_141f974a0_34 *v30;
     uint32_t local_1c;
 
     if ((int32_t)a1->f0x1d0_32 > a3) {
@@ -75,28 +75,29 @@ int32_t sub_141f974a0(struct s_141f974a0_0 *a1, struct s_141f974a0_1 *a2, int32_
                 return 0;
             }
             v27 = (void *)a2->f0x138_64;
-            v28 = 0;
+            v28 = (uint64_t)v26 << 3;
+            v29 = 0;
             for (;;) {
-                v29 = *(ptr_u *)(v27 + v28);
-                if ((uint32_t)v24 == v29->f0x24_16) break;
-                v28 = v28 + 8;
-                if ((uint64_t)v26 << 3 == v28) {
+                v30 = *(ptr_u *)(v27 + v29);
+                if ((uint32_t)v24 == v30->f0x24_16) break;
+                v29 = v29 + 8;
+                if (v28 == v29) {
                     return 0;
                 }
             }
         } else {
-            v29 = (struct s_141f974a0_34 *)v25->f0x128_64;
-            if (v29 == NULL || (uint32_t)v24 != v29->f0x24_16) goto continue_141f9754c;
+            v30 = (struct s_141f974a0_34 *)v25->f0x128_64;
+            if (v30 == NULL || (uint32_t)v24 != v30->f0x24_16) goto continue_141f9754c;
         }
-        v17 = v29->f0x78_64;
-        v30 = v17 + ((uint64_t)local_1c << 7);
-        v31 = *(v256_u *)v30;
-        v32 = *(v256_u *)(v30 + 32);
-        v33 = *(v256_u *)(v30 + 64);
-        *(v256_u *)(a4 + 96) = *(v256_u *)(v30 + 96);
-        *(v256_u *)(a4 + 64) = v33;
-        *(v256_u *)(a4 + 32) = v32;
-        *(v256_u *)a4 = v31;
+        v17 = v30->f0x78_64;
+        v31 = v17 + ((uint64_t)local_1c << 7);
+        v32 = *(v256_u *)v31;
+        v33 = *(v256_u *)(v31 + 32);
+        v34 = *(v256_u *)(v31 + 64);
+        *(v256_u *)(a4 + 96) = *(v256_u *)(v31 + 96);
+        *(v256_u *)(a4 + 64) = v34;
+        *(v256_u *)(a4 + 32) = v33;
+        *(v256_u *)a4 = v32;
         return (v17 & 0xffffffffffffff00) | 1;
     continue_141f9754c:
         v25 = (struct s_141f974a0_33 *)v25->f0x478_64;

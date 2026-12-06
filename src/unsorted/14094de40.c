@@ -11,6 +11,7 @@
 void sub_14094de40(struct s_14094de40_0 *a1, struct s_14546b690_1 *a2, uint8_t a3)
 {
     struct s_140004b40_0 *v1;
+    uint64_t v2;
 
     if ((a1->f0x8_64 & 0xfffffffffffffff0) == (uint64_t)a2) {
         return;
@@ -18,7 +19,8 @@ void sub_14094de40(struct s_14094de40_0 *a1, struct s_14546b690_1 *a2, uint8_t a
     v1 = (struct s_140004b40_0 *)sub_140adffd0(a1);
     if (a3 != 255) {
         if (a3 == 0) {
-            sub_14094dea0(v1, a3, a2); return;
+            v2 = a3;
+            sub_14094dea0(v1, v2, a2); return;
         }
         if (a3 != 3) {
             return;
@@ -26,7 +28,8 @@ void sub_14094de40(struct s_14094de40_0 *a1, struct s_14546b690_1 *a2, uint8_t a
     } else {
         sub_14094dea0(v1, 0, a2);
     }
-    sub_14094dea0(v1, 1, a2); return;
+    v2 = 1;
+    sub_14094dea0(v1, v2, a2); return;
 }
 
 void sub_14094dea0(struct s_140004b40_0 *a1, uint32_t a2, struct s_14546b690_1 *a3)

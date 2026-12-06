@@ -55,9 +55,9 @@ struct s_143e08240_16;
 struct s_143e08380_0;
 
 uint64_t sub_143e08140(uint32_t a1, uint32_t a2, uint64_t a3);
-void sub_143e08150(struct s_143e08150_0 *a1);
+uint64_t sub_143e08150(struct s_143e08150_0 *a1);
 struct s_143e08240_16 *sub_143e08240(uint64_t a1, uint32_t a2, uint32_t a3, uint64_t a4);
-void sub_143e08380(struct s_143e08380_0 *a1);
+struct s_143e08240_16 *sub_143e08380(struct s_143e08380_0 *a1);
 
 #ifdef __cplusplus
 }

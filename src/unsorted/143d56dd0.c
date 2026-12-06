@@ -19,7 +19,7 @@ uint128_t sub_143d56dd0(struct s_143d56dd0_0 *a1)
         if (v2 == NULL) {
             v1 = 0xbf800000;
         } else {
-            ((void (*)(FD_ANYARGS))sub_144797080)(v2, *(uint32_u *)(a1->f0x2c8_64 + 1400),   &v3);
+            sub_144797080(v2, *(uint32_u *)(a1->f0x2c8_64 + 1400),   &v3);
             v4 = sub_140cd82b0(v2, *(uint32_u *)(a1->f0x2c8_64 + 1400));
             if (!(as_f32((uint32_t)v3) > 0.0f)) {
                 v1 = 0xbf800000;

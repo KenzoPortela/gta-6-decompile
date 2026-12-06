@@ -19,7 +19,7 @@ void *sub_141b16390(struct s_141b16390_0 *a1, uint32_t a2)
             v2 = (void *)a1 + 32;
             v3 = (uint64_t)v1 * 1328;
             do {
-                if ((uint32_t)VCALL(v2, 1)(v2)   == a2) {
+                if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2)   == a2) {
                     return v2;
                 }
                 v2 = v2 + 1328;
@@ -36,7 +36,7 @@ void *sub_141b16390(struct s_141b16390_0 *a1, uint32_t a2)
         v2 = (void *)a1 + 32;
         v6 = (uint64_t)v5 * 1328;
         do {
-            if ((uint32_t)VCALL(v2, 1)(v2)   == (uint32_t)v4) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 1))(v2)   == (uint32_t)v4) {
                 return v2;
             }
             v2 = v2 + 1328;

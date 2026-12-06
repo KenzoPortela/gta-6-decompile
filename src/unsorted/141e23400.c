@@ -123,12 +123,12 @@ int8_t sub_141e23680(void *a1, void *a2, uint64_t a3, uint64_t a4)
     return 0;
 }
 
-uint128_t sub_141e23760(struct class_1466a92e0 *a1, struct s_141e23760_1 *a2, void *a3, void *a4)
+void sub_141e23760(struct class_1466a92e0 *a1, struct s_141e23760_1 *a2, void *a3, void *a4)
 {
     struct s_141e23760_32 *v1;
     struct s_141e23760_33 *v2;
     v256_t v3, v4, v5;
-    uint128_t v6, v7, v8, v9, v10, v11, v12, v13, v14;
+    uint128_t v6, v7, v8, v9, v10, v11, v12, v13;
     uint32_t local_10c;
     uint128_t local_108;
     uint128_t local_f8;
@@ -174,7 +174,6 @@ L_b6:
         v6 = v6 ^ u128(0x8000000080000000, 0x8000000080000000);
     }
     local_108 = v6;
-    v14 = sub_14047dee0(&local_108);
-    *(uint32_u *)a4 = v14;
-    return v14;
+    *(uint32_u *)a4 = (uint32_t)sub_14047dee0(&local_108);
+    return;
 }

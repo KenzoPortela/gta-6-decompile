@@ -44,7 +44,7 @@ extern uint32_t g_14a9511c4;
 
 void sub_141a57a40(struct s_141a57a40_0 *a1, uint64_t a2, void *a3);
 void sub_141a58220(struct s_141a58220_0 *a1, struct s_141a58220_1 *a2, struct s_141a58220_1 *a3, struct s_141a58220_3 *a4);
-double sub_141a58550(struct s_141a58550_0 *a1, void *a2);
+void sub_141a58550(struct s_141a58550_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

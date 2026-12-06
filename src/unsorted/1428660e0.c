@@ -63,25 +63,26 @@ void sub_1428660e0(void)
 
 void sub_1428661e0(struct s_1428661e0_0 *a1)
 {
-    void *v1, *v3;
+    void *v1;
     uint32_t v2;
+    uint64_t v3;
     uint8_t local_88[62];
 
     v1 = (void *)a1->f0x368_64;
     v2 = a1->f0x364_32;
     if (v2 != 0) {
-        v3 = v1;
+        v3 = ((uint64_t)v2 << 5) + (uint64_t)v1;
         do {
             sub_1411538f0(local_88);
-            *(uint128_t *)&local_88[16] = *(uint128_t *)v3;
-            *(uint128_t *)&local_88[32] = *(uint128_t *)(v3 + 16);
+            *(uint128_t *)&local_88[16] = *(uint128_t *)v1;
+            *(uint128_t *)&local_88[32] = *(uint128_t *)(v1 + 16);
             *(uint8_t *)&local_88[53] = 1;
             *(uint8_t *)&local_88[61] = 1;
             *(uint32_u *)&local_88[56] = 4096;
             sub_141a0ea10(&g_14ab5ce68, local_88);
             sub_141153750(local_88);
-            v3 = v3 + 32;
-        } while ((uint64_t)v3 != ((uint64_t)v2 << 5) + (uint64_t)v1);
+            v1 = v1 + 32;
+        } while ((uint64_t)v1 != v3);
         v1 = (void *)a1->f0x368_64;
     }
     a1->f0x364_32 = 0;

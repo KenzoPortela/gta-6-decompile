@@ -13,22 +13,24 @@
 int8_t sub_145b52510(struct s_145b52510_0 *a1)
 {
     bool v1;
-    uint64_t v2, v3;
+    uint32_t v2;
+    uint64_t v3, v4;
 
     a1->f0x4c8_8 = 0;
     v1 = (uint8_t)sub_140075140() != 0;
+    v2 = v1 ? (uint32_t)0xa00000 : 0x1e00000;
     *(uint32_u *)&g_149aea50c = v1 ? (uint32_t)24 : 30;
-    *(uint32_u *)&g_149aea510 = v1 ? (uint32_t)0xa00000 : 0x1e00000;
-    v2 = sub_145b525b0(a1);
-    if ((uint8_t)v2 == 0) {
-        v3 = (v2 & 0xffffffffffffff00) | a1->f0x4c8_8;
+    *(uint32_u *)&g_149aea510 = v2;
+    v3 = sub_145b525b0(a1, (uint8_t)v2);
+    if ((uint8_t)v3 == 0) {
+        v4 = (v3 & 0xffffffffffffff00) | a1->f0x4c8_8;
     } else {
         *(uint64_u *)&g_149aea500 = XMemAlloc(*(uint32_u *)&g_149aea510, *(uint8_t *)&g_149aea508 == 0 ? (uint64_t)0 : 0xf0814000);
         *(uint64_u *)&g_149aea4d8 = sub_141d6bda0();
-        v3 = sub_145b525d0(a1);
-        a1->f0x4c8_8 = v3;
+        v4 = sub_145b525d0(a1);
+        a1->f0x4c8_8 = v4;
     }
-    return (uint8_t)v3 & 1;
+    return (uint8_t)v4 & 1;
 }
 
 int32_t sub_145b525b0(struct s_145b525c0_0 *a1)

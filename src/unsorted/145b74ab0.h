@@ -198,7 +198,7 @@ struct s_145b75090_35;
 
 void sub_145b74ab0(struct class_1466605f0 *a1, struct s_145b74ab0_1 *a2);
 uint64_t sub_145b75070(uint32_t a1);
-uint64_t sub_145b75090(struct class_1466605f0 *a1, struct s_145b75090_1 *a2);
+void sub_145b75090(struct class_1466605f0 *a1, struct s_145b75090_1 *a2);
 void sub_145b75630(struct s_145b75630_0 *a1, uint64_t a2);
 struct s_145b75640_0 *sub_145b75640(struct s_145b75640_0 *a1);
 void sub_145b75710(struct s_145b75710_0 *a1, struct s_145b75710_1 *a2);

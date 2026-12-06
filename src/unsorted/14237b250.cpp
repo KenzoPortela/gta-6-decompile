@@ -7,19 +7,20 @@
 #include "unsorted/1422d3380.h"
 #include "unsorted/14237b1f0.h"
 
-void class_1461c9f90::vf4()
+uint64_t class_1461c9f90::vf4()
 {
     struct s_142262730_0 *v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     v1 = (struct s_142262730_0 *)sub_1422d3380();
     if ((uint8_t)sub_142262730(v1, this->f0x28_32) != 0) {
         v2 = 2;
     } else {
-        if ((uint8_t)sub_142262800(v1, this->f0x28_32) == 0) {
-            return;
+        v3 = sub_142262800(v1, this->f0x28_32);
+        if ((uint8_t)v3 == 0) {
+            return v3;
         }
         v2 = 3;
     }
-    sub_1419699b0(((struct class_1461ade80 *)(this)), v2); return;
+    return sub_1419699b0(this, v2);
 }

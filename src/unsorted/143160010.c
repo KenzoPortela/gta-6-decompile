@@ -4,7 +4,7 @@
 #include "unsorted/140014c20.h"
 #include "unsorted/1400f0e10.h"
 #include "unsorted/14023cba0.h"
-#include "unsorted/1407b2b00.h"
+#include "unsorted/140521ee0.h"
 #include "unsorted/1448904d0.h"
 #include "unsorted/144eda870.h"
 #include "unsorted/145227760.h"
@@ -46,7 +46,7 @@ void sub_143160010(struct s_143160010_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
     if (v2 == NULL) {
         sub_1452ec1a0(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40); return;
     }
-    if ((uint32_t)VCALL(v2, 6)(v2)   != 2) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   != 2) {
         sub_1452ec1a0(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40); return;
     }
     v2->f0x100_8 = 1;
@@ -54,7 +54,7 @@ void sub_143160010(struct s_143160010_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
         sub_1402499a0(v1, &local_38, a2, 1, 0);
         v3 = (struct s_143160010_34 *)local_38;
         if (v3 != NULL) {
-            if ((uint32_t)VCALL(v3, 6)(v3)   == 39) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3)   == 39) {
                 v3->f0x100_8 = 1;
                 sub_1448904d0(v3, a3, a4);
             }

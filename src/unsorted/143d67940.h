@@ -58,7 +58,7 @@ struct s_143d67a50_0;
 struct s_1400016d0_33;
 struct s_143d68110_0;
 
-void sub_143d67940(struct s_143d67940_0 *a1);
+int32_t sub_143d67940(struct s_143d67940_0 *a1);
 void *sub_143d67a00(void *a1, uint16_t a2, uint32_t a3);
 int32_t sub_143d67a20(int16_t a1, uint64_t a2);
 void sub_143d67a50(struct s_143d67a50_0 *a1, struct s_143d67a50_1 *a2);

@@ -1,6 +1,8 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140472e80.h"
+#include "unsorted/140003a10.h"
+#include "unsorted/14002d3d0.h"
 #include "unsorted/14003bd80.h"
 #include "unsorted/140062d40.h"
 #include "unsorted/140062dd0.h"
@@ -16,24 +18,24 @@
 #include "unsorted/144ff1140.h"
 #include "unsorted/1450cc250.h"
 
-void sub_140472e80(struct s_140472e90_0 *a1, struct s_140472e90_1 *a2)
+uint64_t sub_140472e80(struct s_140472e90_0 *a1, struct s_140472e90_1 *a2)
 {
-    sub_140472e90(a1, a2); return;
+    return ((uint64_t)(sub_140472e90(a1, a2)));
 }
 
-struct class_146675620 *sub_140472e90(struct s_140472e90_0 *a1, struct s_140472e90_1 *a2)
+struct s_140472e90_16 *sub_140472e90(struct s_140472e90_0 *a1, struct s_140472e90_1 *a2)
 {
     struct s_140472e90_32 *v1;
-    struct class_146675620 *v2;
+    struct s_140472e90_16 *v2;
     struct s_144e28fc0_0 *v3;
     uint64_t v4;
     uint32_t v5, v6, v7;
     uint32_t local_2c;
 
     v1 = (struct s_140472e90_32 *)a2->f0x0_64;
-    v2 = (struct class_146675620 *)sub_140472f80(((struct s_140062d40_0 *)(v1->f0xa0_64)));
+    v2 = (struct s_140472e90_16 *)sub_140472f80(((struct s_140062d40_0 *)(v1->f0xa0_64)));
     if (v2 != NULL) {
-        ((struct class_146675620 *)(v2))->ctor(v1);
+        ((struct class_146675620 *)((struct class_146675620 *)v2))->ctor(v1);
     }
     sub_144ff2000(((struct class_146676580 *)(v2)), ((void *)(a2->f0x8_64)));
     v3 = (struct s_144e28fc0_0 *)a2->f0x88_64;
@@ -55,7 +57,7 @@ struct class_146675620 *sub_140472e90(struct s_140472e90_0 *a1, struct s_140472e
     } else {
         v6 = 0;
     }
-    sub_140473000(v2, a2->f0x20_64, ((struct s_140473000_2 *)(a2->f0x8_64)), a1->f0xc_32, 0, 0, 0, 0, v4, v6);
+    sub_140473000(((struct class_146676680 *)(v2)), a2->f0x20_64, ((struct s_140473000_2 *)(a2->f0x8_64)), a1->f0xc_32, 0, 0, 0, 0, v4, v6);
     return v2;
 }
 
@@ -82,7 +84,7 @@ struct class_146676c40 *class_146676c40::ctor_2(uint64_t a2)
     return this;
 }
 
-void sub_140473000(struct class_146675620 *a1, uint64_t a2, struct s_140473000_2 *a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint32_t a10)
+void sub_140473000(struct s_144789230_0 *a1, uint64_t a2, struct s_140473000_2 *a3, uint32_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9, uint32_t a10)
 {
     uint64_t v1, v2;
     uint32_t v3;

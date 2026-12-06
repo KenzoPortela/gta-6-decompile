@@ -11,7 +11,7 @@ extern "C" {
 #define s_1400851e0_33 s_140050480_35
 #define s_1400854e0_1 s_1400854e0_0
 #define s_1400854e0_33 s_14000b5b0_33
-#define s_14057dcf0_3 s_1400044d0_32
+#define s_14057dcf0_3 s_1400044d0_16
 #define s_144fa0c80_0 s_1400016d0_33
 
 struct s_140084d70_32 {
@@ -179,7 +179,7 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_1400854e0_0;
 struct s_1400854e0_0;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 struct s_1400016d0_33;
 
 extern const uint8_t g_1461efc70[];

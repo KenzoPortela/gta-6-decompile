@@ -6,15 +6,15 @@
 #include "unsorted/144ca9670.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1448bd080(void)
+struct class_1466944a8 *sub_1448bd080(void)
 {
     struct class_1466944a8 *v1;
 
-    v1 = (struct class_1466944a8 *)sub_144d9c160(104);
+    v1 = (struct class_1466944a8 *)sub_144d9c160(104, 8);
     if (v1 != NULL) {
         ((struct class_1466944a8 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_1448bd0b0(uint64_t a1, struct class_1466944a8 *a2)
@@ -28,23 +28,23 @@ void sub_1448bd0b0(uint64_t a1, struct class_1466944a8 *a2)
 struct class_1466944a8 *class_1466944a8::ctor()
 {
     ((struct class_14671b350 *)((struct class_14671b350 *)this))->ctor();
-    this->vt = ((struct class_1466944a8_vtbl *)((void *)&g_1466944a8));
-    sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)this)) + 56)), 0, 0);
-    sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)this)) + 72)), 0, 0);
-    sub_1401bd1f0(((struct s_140008d40_0 *)(((char *)((void *)this)) + 88)), 0, 0);
+    this->vt = (void *)&g_1466944a8;
+    sub_1401bd1f0((void *)this + 56, 0, 0);
+    sub_1401bd1f0((void *)this + 72, 0, 0);
+    sub_1401bd1f0((void *)this + 88, 0, 0);
     return this;
 }
 
 struct class_1466944a8 *class_1466944a8::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_1466944a8_vtbl *)((void *)&g_1466944a8));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 88)));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 72)));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 56)));
-    this->vt = ((struct class_1466944a8_vtbl *)((void *)&g_14671b350));
-    sub_1403c9020(((struct s_140008d40_0 *)(((char *)((void *)this)) + 8)));
+    this->vt = (void *)&g_1466944a8;
+    sub_1403c9020((void *)this + 88);
+    sub_1403c9020((void *)this + 72);
+    sub_1403c9020((void *)this + 56);
+    this->vt = (void *)&g_14671b350;
+    sub_1403c9020((void *)this + 8);
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 104);
     }
     return this;
 }

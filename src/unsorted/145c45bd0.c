@@ -6,11 +6,11 @@
 #include "unsorted/1409517a0.h"
 #include "unsorted/144da31b0.h"
 
-int32_t sub_145c45bd0(struct s_145c45bd0_0 *a1)
+void sub_145c45bd0(struct s_145c45bd0_0 *a1)
 {
     uint32_t v1;
     struct s_144da31b0_0 *v2;
-    uint64_t v3;
+    uint64_t v3, v5;
     struct s_1409519a0_0 *v4;
 
     v1 = a1->f0x4_32;
@@ -22,12 +22,13 @@ int32_t sub_145c45bd0(struct s_145c45bd0_0 *a1)
             if (v4 != NULL) {
                 sub_1409519a0(v4, 1, 0x7585d45d);
             }
-            if (v3 == 24) break;
             v2 = (void *)v2 + 24;
-            v3 = v3 - 24;
+            v5 = v3 - 24;
+            if (v3 == 24) break;
+            v3 = v5;
         }
     }
     a1->f0x4_32 = 0;
     a1->f0x40_32 = 0;
-    return 0;
+    return;
 }

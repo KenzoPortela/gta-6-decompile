@@ -58,7 +58,7 @@ L_b3:
     return;
 }
 
-void class_1463d1380__vf18(uint64_t a1, void *a2, struct s_144faa1e0_1 *a3, uint8_t a4)
+int8_t class_1463d1380__vf18(uint64_t a1, void *a2, struct s_144faa1e0_1 *a3, uint8_t a4)
 {
-    sub_144faa1d0(a3, a2, a4); return;
+    return sub_144faa1d0(a3, a2, a4);
 }

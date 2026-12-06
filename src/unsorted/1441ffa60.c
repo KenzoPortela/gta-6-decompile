@@ -2,8 +2,11 @@
 #include "imports.h"
 #include "unsorted/1441ffa60.h"
 
-void class_1465c2cf0__vf7(uint64_t a1, void *a2)
+int32_t class_1465c2cf0__vf7(uint64_t a1, void *a2)
 {
-    *(uint32_u *)a2 = *(uint32_u *)&g_149a626f0;
-    return;
+    uint32_t v1;
+
+    v1 = *(uint32_u *)&g_149a626f0;
+    *(uint32_u *)a2 = v1;
+    return v1;
 }

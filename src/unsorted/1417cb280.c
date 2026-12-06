@@ -14,15 +14,15 @@ void sub_1417cb280(struct s_1417cb280_0 *a1)
     return;
 }
 
-int32_t sub_1417cb2a0(struct s_1417cb2a0_0 *a1)
+void sub_1417cb2a0(struct s_1417cb2a0_0 *a1)
 {
     sub_1451c4240((void *)a1 + 8);
     a1->f0x30_64 = 0;
     a1->f0x0_64 = 0;
-    return 0;
+    return;
 }
 
-uint128_t sub_1417cb2c0(struct s_1417cb2c0_0 *a1)
+void sub_1417cb2c0(struct s_1417cb2c0_0 *a1)
 {
     sub_1417cb300(a1);
     *(uint128_u *)a1 = 0;
@@ -30,14 +30,14 @@ uint128_t sub_1417cb2c0(struct s_1417cb2c0_0 *a1)
     a1->f0x1e_8 = a1->f0x1e_8 & 0xe0;
     *(uint128_u *)((void *)a1 + 48) = 0;
     a1->f0x40_64 = 0;
-    return 0;
+    return;
 }
 
-uint128_t sub_1417cb300(struct s_1417cb300_0 *a1)
+void sub_1417cb300(struct s_1417cb300_0 *a1)
 {
     a1->f0x48_64 = 0;
     *(uint128_u *)((void *)a1 + 32) = 0;
-    return 0;
+    return;
 }
 
 void sub_1417cb320(struct s_1417cb320_0 *a1)

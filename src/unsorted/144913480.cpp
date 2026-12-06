@@ -12,11 +12,10 @@ void class_146697d70::vf4()
     uint32_t v2;
 
     v1 = (struct s_144913480_32 *)this->f0x130_64;
-    v2 = v1->f0x30_32;
-    v1->f0x30_32 = v2 - 1;
+    v2 = atomic_add32((uint64_t)&v1->f0x30_32, 0xffffffff);
     if (v2 == 1) {
         sub_144e3f350(v1);
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 64);
     }
     this->f0x130_64 = 0;
     return;

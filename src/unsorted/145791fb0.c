@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/145791fb0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1418a3020.h"
 
 uint64_t sub_145791fb0(struct s_145791fb0_0 *a1, uint8_t a2)
@@ -16,7 +16,7 @@ uint64_t sub_145791fb0(struct s_145791fb0_0 *a1, uint8_t a2)
     if (v2 == NULL) {
         return   (uint64_t)v2;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_145791ff0)(v2, a2);
+    return sub_145791ff0(v2, a2);
 }
 
 void sub_145791ff0(struct s_145791ff0_0 *a1, uint8_t a2)

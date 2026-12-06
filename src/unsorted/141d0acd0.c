@@ -109,10 +109,9 @@ int8_t sub_141d0acd0(struct class_1466b34f0 *a1, struct s_141d0acd0_1 *a2)
     v12 = a1->f0x278_f32;
     if (v12 != 0.0f && a1->f0x260_32 == 0) {
         v13 = a1->f0x268_8;
+        v14 = v13;
         if ((v13 & 8) != 0) {
-            if (a1->f0xd8_f32 >= 5.0f) {
-                v14 = v13;
-            } else {
+            if (!(a1->f0xd8_f32 >= 5.0f)) {
                 sub_144ee9d60(&local_558, a2);
                 sub_140acc3f0(&local_558, local_6f8, 0);
                 v15 = *(uint32_u *)&local_6f8[276];

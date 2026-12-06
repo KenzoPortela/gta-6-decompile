@@ -18,7 +18,7 @@ extern "C" {
 #define s_1405ca470_32 s_140461c60_34
 #define s_1405ca470_33 s_140189130_33
 #define s_1405ca470_34 s_1405aa050_34
-#define s_1405ca730_1 s_1400044d0_32
+#define s_1405ca730_1 s_1400044d0_16
 #define s_1405ca730_33 s_140189130_33
 #define s_1405ca730_34 s_1400e0280_47
 #define s_1405caa50_32 s_1400095a0_32
@@ -135,7 +135,7 @@ struct class_1465b8340;
 struct s_1403f92e0_32;
 #define s_1405ca730_0 class_1465b8340
 struct class_1465b8340;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 struct s_1400016d0_33;
 struct s_1405caa50_0;
 struct s_1405cabf0_0;
@@ -150,8 +150,8 @@ int8_t sub_1405ca2f0(void);
 void sub_1405ca300(void);
 void sub_1405ca320(struct s_1405ca320_0 *a1);
 struct s_1405ca410_0 *sub_1405ca410(struct s_1405ca410_0 *a1);
-uint128_t sub_1405ca470(struct s_1405ca470_0 *a1, void *a2, struct s_1405ca470_2 *a3, void *a4);
-float sub_1405ca730(struct s_1405ca730_0 *a1, struct s_1405ca730_1 *a2, struct s_1405ca730_2 *a3, void *a4);
+void sub_1405ca470(struct s_1405ca470_0 *a1, void *a2, struct s_1405ca470_2 *a3, void *a4);
+void sub_1405ca730(struct s_1405ca730_0 *a1, struct s_1405ca730_1 *a2, struct s_1405ca730_2 *a3, void *a4);
 void sub_1405caa50(struct s_1405caa50_0 *a1, void *a2);
 void sub_1405cabf0(struct s_1405cabf0_0 *a1);
 

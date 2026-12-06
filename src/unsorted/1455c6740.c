@@ -5,12 +5,13 @@
 uint64_t sub_1455c6740(int32_t a1, void *a2, float a3, float a4, uint32_t a5)
 {
     uint64_t rax;
-    float v1, v3, v4, v5, v6, v14;
+    float v1, v3, v4, v5, v6, v14, v16;
     bool v2;
     uint128_t v7, v8;
-    uint64_t v9, v12, v13, v15;
+    uint64_t v9, v12, v13, v17;
     struct s_1455c6740_32 *v10;
     uint8_t v11;
+    uint32_t v15;
 
     v1 = as_f32(a5);
     v2 = a1 < 1;
@@ -58,15 +59,17 @@ uint64_t sub_1455c6740(int32_t a1, void *a2, float a3, float a4, uint32_t a5)
         } while ((uint32_t)a1 != v9);
         rax = 0x2020000000;
     }
+    v14 = v3 / v4;
+    v15 = -(int32_t)(0.0f < v4);
     if (v2) {
-        v14 = 0.0f;
+        v16 = 0.0f;
     } else {
-        v14 = v5 / (float)a1;
+        v16 = v5 / (float)a1;
     }
-    if (a3 > as_f32((uint32_t)-(int32_t)(0.0f < v4) & as_u32(v3 / v4)) && a4 > as_f32((uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)v7)) & as_u32(v6 / as_f32((uint32_t)v7)))) {
-        v15 = (rax & 0xffffffffffffff00) | ((v1 > v14) & (uint8_t)((uint32_t)v_fcmp_olt32x4(v8, v7) | (uint32_t)v_fcmp_oeq32x4(v7, 0)));
+    if (a3 > as_f32(v15 & as_u32(v14)) && a4 > as_f32((uint32_t)-(int32_t)(0.0f < as_f32((uint32_t)v7)) & as_u32(v6 / as_f32((uint32_t)v7)))) {
+        v17 = (rax & 0xffffffffffffff00) | ((v1 > v16) & (uint8_t)((uint32_t)v_fcmp_olt32x4(v8, v7) | (uint32_t)v_fcmp_oeq32x4(v7, 0)));
     } else {
-        v15 = 0;
+        v17 = 0;
     }
-    return v15;
+    return v17;
 }

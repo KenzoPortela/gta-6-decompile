@@ -59,7 +59,8 @@ void sub_140826200(struct s_140826200_0 *a1)
         v10 = *(ptr_u *)&g_14abb6918;
         v11 = v8 & 0x1ffff;
         v12 = *(uint32_u *)(v10->f0x28_64 + ((uint64_t)v11 << 2));
-        if ((~v12 & v10->f0x30_32) != 0 || (v12 & 0x7fe0000) != (v8 & 0xfffe0000)) goto continue_b12;
+        if ((~v12 & v10->f0x30_32) != 0) goto continue_b12;
+        if ((v12 & 0x7fe0000) != (v8 & 0xfffe0000)) goto continue_b12;
         v13 = (void *)v10->f0x0_64;
         if (v13 == NULL) goto continue_b12;
         v14 = v13 + v11 * v10->f0x8_32;

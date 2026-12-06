@@ -14,12 +14,12 @@ struct class_146211d70 *class_146211d70::ctor(void *a2, struct s_145cc72f0_2 *a3
     uint32_t v3;
 
     ((struct class_146209880 *)((struct class_146209880 *)this))->ctor();
-    this->vt = ((struct class_146211d70_vtbl *)((void *)&g_146211d70));
+    this->vt = (void *)&g_146211d70;
     this->f0xa0_32 = *(uint32_u *)a2;
     v1 = (struct s_1450caf90_0 *)a3->f0x0_64;
     this->f0xa8_64 = (uint64_t)v1;
     if (v1 != NULL) {
-        sub_1450caf90(v1, ((char *)((void *)this)) + 168);
+        sub_1450caf90(v1, (void *)this + 168);
     }
     v2 = a3->f0x8_64;
     this->f0xb0_64 = v2;

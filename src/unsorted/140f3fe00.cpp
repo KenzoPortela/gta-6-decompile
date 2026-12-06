@@ -58,34 +58,34 @@ int8_t sub_140f3fe80(void *a1, uint64_t a2, uint16_t a3, uint8_t a4)
             if (v4 == NULL) goto continue_b13;
             v5 = *(uint8_t *)v4;
             v6 = sub_145214910(a1, v5, 1);
-            if ((uint8_t)v6 != *(uint8_t *)(((char *)(v4)) + 1)) {
+            if ((uint8_t)v6 != *(uint8_t *)(v4 + 1)) {
                 return 0;
             }
             v7 = sub_140369690(a1, v5);
-            if ((uint8_t)v7 != *(uint8_t *)(((char *)(v4)) + 2)) {
+            if ((uint8_t)v7 != *(uint8_t *)(v4 + 2)) {
                 return 0;
             }
             v4 = (void *)v7;
         continue_b13:
             v8 = v3 + 1;
+            v2 = 1;
             v3 = v8;
         } while ((uint32_t)v1 != v3);
-        v2 = 1;
     } else {
         v9 = 0;
         do {
             v10 = (void *)sub_1407dec90(a2, a3, v9);
             if (v10 != NULL) {
                 v11 = sub_145214910(a1, *(uint8_t *)v10, 1);
-                if ((uint8_t)v11 != *(uint8_t *)(((char *)(v10)) + 1)) {
+                if ((uint8_t)v11 != *(uint8_t *)(v10 + 1)) {
                     return 0;
                 }
                 v10 = (void *)v11;
             }
             v12 = v9 + 1;
+            v2 = 1;
             v9 = v12;
         } while ((uint32_t)v1 != v9);
-        v2 = 1;
     }
     return v2;
 }

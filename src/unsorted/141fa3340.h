@@ -16,7 +16,7 @@ struct class_14623fa10 { union { struct class_14623fa10_vtbl *vt; uint64_t f0x0_
 int32_t vf7(struct s_140001830_35 *a2, uint32_t a3); struct class_14623fa10 * ctor(void *a2, uint32_t a3, uint8_t a4); struct class_14623fa10 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14623fa10) == 1040, "");
+_Static_assert(sizeof(struct class_14623fa10) == 1640, "");
 
 struct class_14623fa10;
 

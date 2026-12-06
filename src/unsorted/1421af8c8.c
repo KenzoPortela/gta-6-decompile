@@ -3,7 +3,7 @@
 #include "unsorted/1421af8c8.h"
 #include "unsorted/141653800.h"
 
-int32_t sub_1421af8c8(struct s_1421af8c8_0 *a1)
+void sub_1421af8c8(struct s_1421af8c8_0 *a1)
 {
     a1->f0xfda_16 = 0;
     a1->f0xfdc_32 = 0;
@@ -16,5 +16,5 @@ int32_t sub_1421af8c8(struct s_1421af8c8_0 *a1)
     a1->f0xfd6_16 = 0;
     *(v256_u *)((void *)a1 + 4020) = v256(0, 0, 0, 0);
     a1->f0xffc_32 = a1->f0xffc_32 & 0xfffe3fff;
-    return 0;
+    return;
 }

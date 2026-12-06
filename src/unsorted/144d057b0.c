@@ -28,14 +28,15 @@ void sub_144d057b0(uint64_t a1, struct s_144d057b0_1 *a2, struct s_141126550_0 *
     uint64_t v1, v3;
     struct s_144d057b0_33 *v2, *v8;
     struct s_144d057b0_34 *v4;
-    uint32_t v5, v10, v11, v14, v17, v19;
+    uint32_t v5, v10, v11, v14, v18, v20;
     struct s_144d057b0_35 *v6, *v7;
     struct s_144d057b0_36 *v9;
     uint8_t v12;
     struct s_144d057b0_37 *v13;
     struct s_140ea9f40_1 *v15;
     struct s_140dc9370_1 *v16;
-    struct s_144d057b0_39 *v18;
+    void *v17;
+    struct s_144d057b0_39 *v19;
     uint64_t local_70;
     uint8_t local_68[8];
     uint64_t local_60;
@@ -136,14 +137,15 @@ void sub_144d057b0(uint64_t a1, struct s_144d057b0_1 *a2, struct s_141126550_0 *
                 local_60 = (uint64_t)v15;
                 sub_144d19f60(local_68);
                 v16 = *(ptr_u *)local_68;
+                v17 = (void *)v15 + 64;
                 while (v16 != NULL) {
                     *(uint32_u *)local_58 = 0;
                     *(uint64_u *)&local_58[8] = 0;
                     sub_140dc9370(local_58, v16);
-                    sub_141496e10((void *)v15 + 64, local_58);
-                    v17 = *(uint32_u *)local_58;
-                    if ((v17 & 0x1e) < 10) goto continue_b28;
-                    if ((v17 >> 9) & 1) {
+                    sub_141496e10(v17, local_58);
+                    v18 = *(uint32_u *)local_58;
+                    if ((v18 & 0x1e) < 10) goto continue_b28;
+                    if ((v18 >> 9) & 1) {
                         sub_141a1bbd0(local_58);
                     } else {
                         sub_145282af0(local_58);
@@ -163,11 +165,11 @@ void sub_144d057b0(uint64_t a1, struct s_144d057b0_1 *a2, struct s_141126550_0 *
         }
     }
 L_b32:
-    v18 = (struct s_144d057b0_39 *)local_38;
-    v19 = v18->f0x18_32;
-    v18->f0x18_32 = v19 - 1;
-    if (v19 == 1) {
-        sub_140d0a190(v18, v3);
+    v19 = (struct s_144d057b0_39 *)local_38;
+    v20 = v19->f0x18_32;
+    v19->f0x18_32 = v20 - 1;
+    if (v20 == 1) {
+        sub_140d0a190(v19, v3);
     }
     return;
 }

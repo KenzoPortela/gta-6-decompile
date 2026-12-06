@@ -70,7 +70,7 @@ void sub_14105d410(struct class_146411980 *a1, uint128_t a2, uint128_t a3, float
 void sub_14105d500(struct s_14105d500_0 *a1, void *a2, void *a3, void *a4, uint64_t a5);
 void sub_14105d680(struct class_146411980 *a1);
 void sub_14105d6b0(struct class_146411980 *a1, struct s_14105d6b0_1 *a2, uint128_t a3);
-float sub_14105d990(struct class_146411980 *a1, uint128_t a2, uint128_t a3, float a4);
+void sub_14105d990(struct class_146411980 *a1, uint128_t a2, uint128_t a3, float a4);
 
 #ifdef __cplusplus
 }

@@ -6,34 +6,35 @@
 
 void sub_143c5a4a0(struct s_143c5a4a0_0 *a1)
 {
-    uint64_t v1, v2, v5, v6, v7;
-    void *v3, *v4;
+    void *v1, *v3, *v4, *v5;
+    uint64_t v2, v6, v7, v8;
 
-    v1 = 0;
+    v1 = (void *)a1 + 224;
+    v2 = 0;
     do {
-        v2 = (uint64_t)a1 + 224 + v1 * 80;
-        *(v256_u *)(v2 + 48) = v256(0, 0, 0, 0);
-        sub_144e71130(*(uint32_u *)(v2 + 24));
-        *(uint16_u *)(v2 + 30) = 0;
-        *(uint32_u *)(v2 + 32) = 0;
-        v3 = *(ptr_u *)v2;
-        if (v3 == NULL) goto continue_b5;
-        v4 = (void *)(v2 + 28);
-        memset(v3, 0, (uint32_t)*(uint16_u *)v4 << 6);
-        if (*(uint16_u *)v4 == 0) goto continue_b5;
-        v5 = 0;
-        v6 = 42;
+        v3 = v1 + v2 * 80;
+        *(v256_u *)(v3 + 48) = v256(0, 0, 0, 0);
+        sub_144e71130(*(uint32_u *)(v3 + 24));
+        *(uint16_u *)(v3 + 30) = 0;
+        *(uint32_u *)(v3 + 32) = 0;
+        v4 = *(ptr_u *)v3;
+        if (v4 == NULL) goto continue_b5;
+        v5 = v3 + 28;
+        memset(v4, 0, (uint32_t)*(uint16_u *)v5 << 6);
+        if (*(uint16_u *)v5 == 0) goto continue_b5;
+        v6 = 0;
+        v7 = 42;
         do {
-            v5 = v5 + 1;
-            v7 = *(uint64_u *)v2 + v6;
-            *(uint64_u *)(v7 - 10) = 0xffffffff00000000;
-            *(uint8_t *)v7 = 0;
-            *(uint16_u *)(v7 - 2) = 0xffff;
-            v6 = v6 + 64;
-        } while (v5 < *(uint16_u *)v4);
+            v6 = v6 + 1;
+            v8 = *(uint64_u *)v3 + v7;
+            *(uint64_u *)(v8 - 10) = 0xffffffff00000000;
+            *(uint8_t *)v8 = 0;
+            *(uint16_u *)(v8 - 2) = 0xffff;
+            v7 = v7 + 64;
+        } while (v6 < *(uint16_u *)v5);
     continue_b5:
-        v1 = v1 + 1;
-    } while (v1 != 12);
+        v2 = v2 + 1;
+    } while (v2 != 12);
     a1->f0x860_8 = 0;
     return;
 }

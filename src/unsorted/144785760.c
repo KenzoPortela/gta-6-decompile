@@ -4,10 +4,10 @@
 #include "unsorted/1402a4a80.h"
 #include "unsorted/1402f0b40.h"
 
-void sub_144785760(void *a1, uint32_t a2)
+int8_t sub_144785760(void *a1, uint32_t a2)
 {
     struct s_144785760_32 *v1;
 
     v1 = *(ptr_u *)a1;
-    sub_1402f4220(v1->f0xe4_32, v1->f0xe8_64, a2); return;
+    return sub_1402f4220(v1->f0xe4_32, v1->f0xe8_64, a2);
 }

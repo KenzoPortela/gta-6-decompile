@@ -15,7 +15,7 @@ extern uint64_t g_1498c1800;
 
 void sub_1429deb90(uint32_t a1);
 int8_t sub_1429df130(uint32_t a1);
-void sub_1429df150(uint32_t a1);
+uint64_t sub_1429df150(uint32_t a1);
 void sub_1429df190(void);
 uint64_t sub_1429df1f0(uint32_t a1);
 int8_t sub_1429df230(void);

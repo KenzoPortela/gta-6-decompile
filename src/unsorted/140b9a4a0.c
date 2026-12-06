@@ -33,16 +33,14 @@ void sub_140b9a4a0(struct class_1465ad3a0 *a1)
     sub_140b9a680(a1, v1, 18, 19); return;
 }
 
-int8_t sub_140b9a680(struct s_140b9a680_0 *a1, struct s_140b9a6d0_0 *a2, uint32_t a3, int32_t a4)
+void sub_140b9a680(struct s_140b9a680_0 *a1, struct s_140b9a6d0_0 *a2, uint32_t a3, int32_t a4)
 {
     uint64_t v1;
-    bool v2;
 
     v1 = sub_1453c3690(a2, a3);
     if (a4 >= 0) {
         sub_140b9a6d0(a2, a3, (uint32_t)a4);
     }
-    v2 = (uint32_t)v1 != (uint32_t)a4;
-    a1->f0x96c_8 = a1->f0x96c_8 | v2;
-    return v2;
+    a1->f0x96c_8 = a1->f0x96c_8 | ((uint32_t)v1 != (uint32_t)a4);
+    return;
 }

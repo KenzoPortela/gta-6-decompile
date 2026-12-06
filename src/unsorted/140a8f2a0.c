@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140a8f2a0.h"
-#include "unsorted/1401774e0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/14044be70.h"
 
 void sub_140a8f2a0(struct s_140a8f2a0_0 *a1)
@@ -20,7 +20,7 @@ void sub_140a8f2a0(struct s_140a8f2a0_0 *a1)
             v4 = *(ptr_u *)((void *)a1 + (v2 << 3) + 32);
             if (v4 != NULL) {
                 if ((v4->f0xc0_8 & 6) == 0) {
-                    if ((uint8_t)VCALL(v4, 6)(v4, 0, 0, local_24)   == 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 6))(v4, 0, 0, local_24)   == 0) {
                         VCALL(v4, 6)(v4, 1, 0, local_24);
                     }
                     v3 = a1->f0x68_32;

@@ -13,12 +13,12 @@
 #include "unsorted/1452b43a0.h"
 #include "unsorted/1455db8cc.h"
 
-int32_t sub_140986760(struct s_140986760_0 *a1, struct s_140986760_1 *a2)
+void sub_140986760(struct s_140986760_0 *a1, struct s_140986760_1 *a2)
 {
     struct s_140986760_32 *v1;
-    uint32_t v2, v3, v4;
-    uint64_t v5;
-    uint8_t v6, v7;
+    uint32_t v2, v3;
+    uint64_t v4;
+    uint8_t v5;
 
     a1->f0x138_32 = *(uint32_u *)&g_14a15e2c0;
     a1->f0x13c_8 = a1->f0x13c_8 & 0xfe;
@@ -31,34 +31,34 @@ int32_t sub_140986760(struct s_140986760_0 *a1, struct s_140986760_1 *a2)
         }
     }
     v3 = a2->f0xabc_32;
-    v4 = ~v3;
-    if ((v4 & 0x3fffff) == 0) {
-        return v4;
+    if ((~v3 & 0x3fffff) == 0) {
+        return;
     }
     sub_140986800(v3, (void *)a1 + 312);
     v2 = v3;
 L_b3:
-    v5 = sub_1451b1100(v2);
-    v6 = a1->f0x13c_8;
-    v7 = (((uint8_t)v5 ^ v6) & 1) ^ v6;
-    a1->f0x13c_8 = v7;
-    return (v5 & 0xffffffffffffff00) | v7;
+    v4 = sub_1451b1100(v2);
+    v5 = a1->f0x13c_8;
+    a1->f0x13c_8 = (((uint8_t)v4 ^ v5) & 1) ^ v5;
+    return;
 }
 
 void sub_140986800(uint32_t a1, void *a2)
 {
     struct s_140986800_33 *v1;
-    uint128_t v2;
+    void *v2;
+    uint128_t v3;
     uint8_t local_38[28];
 
     v1 = (struct s_140986800_33 *)sub_144e929d0(a1);
     if (v1 != NULL && (v1->f0x99_8 & 7) == 5) {
+        v2 = (void *)v1 + 1028;
         if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {
             sub_1455db994();
         }
-        v2 = *(uint128_u *)((void *)v1 + 1028);
+        v3 = *(uint128_u *)v2;
         *(uint128_u *)&local_38[12] = *(uint128_u *)((void *)v1 + 1040);
-        *(uint128_t *)local_38 = v2;
+        *(uint128_t *)local_38 = v3;
         sub_140986880(local_38, a2);
     }
     return;

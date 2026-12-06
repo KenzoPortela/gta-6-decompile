@@ -12,7 +12,7 @@ int32_t class_146626010::vf8()
         v1 = 0;
         v2 = 0;
         for (;;) {
-            v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | (uint8_t)sub_145a04310(((struct s_1410a2e70_0 *)(*(uint64_u *)(this->f0x28_64 + (v1 << 3))))));
+            v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | (uint8_t)sub_145a04310(*(uint64_u *)(this->f0x28_64 + (v1 << 3))));
             v1 = v1 + 1;
             if (v1 >= this->f0x24_32) {
                 return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);

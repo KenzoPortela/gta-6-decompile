@@ -89,7 +89,7 @@ extern uint64_t g_1498c1848;
 extern uint64_t g_1498c1878;
 
 void sub_141c17f00(struct s_141c17f00_0 *a1, struct s_141c17f00_1 *a2);
-int8_t sub_141c18200(struct s_141c18200_0 *a1);
+void sub_141c18200(struct s_141c18200_0 *a1);
 
 #ifdef __cplusplus
 }

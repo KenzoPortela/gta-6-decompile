@@ -4,12 +4,12 @@
 #include "unsorted/140129c40.h"
 #include "unsorted/144fdad50.h"
 
-void sub_140129c00(struct s_140129c00_0 *a1)
+int8_t sub_140129c00(struct s_140129c00_0 *a1)
 {
     struct s_140129c40_0 *v1;
 
     v1 = (struct s_140129c40_0 *)a1->f0x20_64;
-    sub_140129c20(v1, a1->f0xc2_16); return;
+    return sub_140129c20(v1, a1->f0xc2_16);
 }
 
 int8_t sub_140129c20(struct s_140129c40_0 *a1, uint16_t a2)

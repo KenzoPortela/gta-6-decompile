@@ -16,9 +16,9 @@ int32_t sub_142bf6090(struct s_142bf61e0_0 *a1, struct s_142bf6090_1 *a2, uint32
     uint32_t v1;
     struct s_142bf6090_32 *v2;
     struct s_142bf6090_33 *v3;
-    uint64_t v4;
-    void *v5, *v8;
-    float v6, v7;
+    uint64_t v4, v7;
+    void *v5, *v9;
+    float v6, v8;
     uint8_t local_38[8];
 
     v1 = a2->f0x9c_32;
@@ -35,18 +35,22 @@ int32_t sub_142bf6090(struct s_142bf61e0_0 *a1, struct s_142bf6090_1 *a2, uint32
             sub_141083180(v2->f0x8_64, local_38, v5, v2->f0x1318_32);
             v6 = *(float_u *)&local_38[4];
             if (!(2.001f > v6)) {
-                return sub_142bf61e0(a1, a2, 4, a3);
+                v7 = 4;
+                return sub_142bf61e0(a1, a2, v7, a3);
             }
             if (!(1.501f > v6)) {
-                return sub_142bf61e0(a1, a2, 3, a3);
+                v7 = 3;
+                return sub_142bf61e0(a1, a2, v7, a3);
             }
-            return sub_142bf61e0(a1, a2, (uint32_t)!(0.1f > v6) + 1, a3);
+            v7 = (uint32_t)!(0.1f > v6) + 1;
+            return sub_142bf61e0(a1, a2, v7, a3);
         }
-        v7 = *(float_u *)&local_38[4];
+        v8 = *(float_u *)&local_38[4];
     } else {
-        v8 = (void *)v2 + 5264;
-        sub_141083180(v2->f0x8_64, local_38, v8, v2->f0x1318_32);
-        v7 = *(float_u *)&local_38[4];
+        v9 = (void *)v2 + 5264;
+        sub_141083180(v2->f0x8_64, local_38, v9, v2->f0x1318_32);
+        v8 = *(float_u *)&local_38[4];
     }
-    return sub_142bf61e0(a1, a2, (uint32_t)!(2.001f > v7) + 3, a3);
+    v7 = (uint32_t)!(2.001f > v8) + 3;
+    return sub_142bf61e0(a1, a2, v7, a3);
 }

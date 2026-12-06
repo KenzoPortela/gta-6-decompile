@@ -15,7 +15,7 @@ int32_t class_1463561a0__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
         v2 = 0;
     } else {
         local_18 = *(uint128_u *)(v1 + 4808);
-        v2 = ((uint64_t (*)(FD_ANYARGS))sub_142cfd500)(&local_18);
+        v2 = sub_142cfd500(&local_18);
     }
     return v2;
 }

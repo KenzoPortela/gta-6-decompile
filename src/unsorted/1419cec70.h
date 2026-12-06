@@ -40,7 +40,7 @@ struct s_1400016d0_33;
 
 void sub_1419cec70(struct s_1419cec70_0 *a1, struct s_1419cec70_1 *a2, void *a3);
 int8_t sub_1419ced80(uint32_t a1, uint32_t a2, uint32_t a3);
-void sub_1419cedb0(struct s_1419cedb0_0 *a1, struct s_1419cedb0_1 *a2, void *a3, uint64_t a4);
+void sub_1419cedb0(struct s_1419cedb0_0 *a1, struct s_1419cedb0_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

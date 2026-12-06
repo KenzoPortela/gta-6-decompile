@@ -19,11 +19,11 @@ int8_t sub_143eec570(struct s_143eec570_0 *a1)
     if (v1 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v1, 1)(v1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1)   == 0) {
         return 0;
     }
     v2 = (void *)a1->f0x8_64;
-    if ((uint8_t)VCALL(v2, 2)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 2))(v2)   == 0) {
         return 0;
     }
     v3 = *(uint64_u *)&g_1498fa7e0;

@@ -8,9 +8,9 @@
 #include "unsorted/144ff1140.h"
 #include "unsorted/145233c70.h"
 
-void sub_1404c8960(struct s_14039d390_0 *a1, struct s_1404c8970_1 *a2)
+uint64_t sub_1404c8960(struct s_14039d390_0 *a1, struct s_1404c8970_1 *a2)
 {
-    sub_1404c8970(a1, a2); return;
+    return ((uint64_t)(sub_1404c8970(a1, a2)));
 }
 
 struct class_1466774f0 *sub_1404c8970(struct s_14039d390_0 *a1, struct s_1404c8970_1 *a2)

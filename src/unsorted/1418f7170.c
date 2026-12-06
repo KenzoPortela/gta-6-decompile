@@ -55,7 +55,9 @@ __regs_t sub_1418f7170(struct s_1418f7170_0 *a1, uint128_t a2)
                 v8 = *(ptr_u *)&g_14abb6918;
                 v9 = v7 & 0x1ffff;
                 v10 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)v9 << 2));
-                if ((~v10 & v8->f0x30_32) != 0 || (v10 & 0x7fe0000) != (v7 & 0xfffe0000)) {
+                if ((~v10 & v8->f0x30_32) != 0) {
+                    v5 = a1;
+                } else if ((v10 & 0x7fe0000) != (v7 & 0xfffe0000)) {
                     v5 = a1;
                 } else {
                     v11 = (void *)v8->f0x0_64;
@@ -103,8 +105,8 @@ __regs_t sub_1418f7170(struct s_1418f7170_0 *a1, uint128_t a2)
         }
         v2 = (struct s_1418f7170_32 *)v25;
     } else {
-        ((struct s_1450dbef0_16 * (*)(FD_ANYARGS))sub_1450dbef0)(v2->f0x20_64,   &v26);
-        ((float (*)(FD_ANYARGS))sub_14534c990)(v23, v24, v25->f0x0_32,   &v27,   &v28);
+        sub_1450dbef0(v2->f0x20_64,   &v26);
+        sub_14534c990(v23, v24, v25->f0x0_32,   &v27,   &v28);
         v29 = as_f32((uint32_t)v26) - as_f32((uint32_t)v27);
         v30 = rol8(v25->f0x3f_8, 1);
         v31 = rol8(v25->f0x3e_8 ^ v30, (uint8_t)((v30 & 3) + 1));

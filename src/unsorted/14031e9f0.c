@@ -6,13 +6,13 @@
 #include "unsorted/14031ea20.h"
 #include "unsorted/144dd11e0.h"
 
-void class_14633e180__vf85_off1(struct class_1462e6510 *self)
+struct s_14031ea20_0 *class_14633e180__vf85_off1(struct class_1462e6510 *self)
 {
     struct s_14031ea20_0 *v1;
 
     v1 = (struct s_14031ea20_0 *)sub_144dd11e0(self->f0x9c_32);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_14031ea20(v1); return;
+    return sub_14031ea20(v1);
 }

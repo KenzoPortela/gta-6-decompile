@@ -28,7 +28,7 @@ struct s_141900f10_0;
 struct s_141900f40_0;
 struct s_141900f40_0;
 
-void sub_141900f10(struct s_141900f10_0 *a1);
+int8_t sub_141900f10(struct s_141900f10_0 *a1);
 int8_t sub_141900f40(struct s_141900f40_0 *a1, struct s_141900f40_1 *a2);
 
 #ifdef __cplusplus

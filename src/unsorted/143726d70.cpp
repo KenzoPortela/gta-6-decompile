@@ -17,7 +17,7 @@ int8_t class_1464f2930::vf11(uint64_t a2, struct s_14067bf30_34 *a3)
     if (a3->f0x2b58_32 == 1) {
         v1 = *(uint32_u *)&g_149e44918;
         local_98 = 0;
-        v2 = sub_145478bf0(((struct class_146399310 *)(a3)), &local_98, 0.0f, v1, ((uint64_t)(local_88)));
+        v2 = sub_145478bf0(a3, &local_98, 0.0f, v1, local_88);
         if ((int32_t)v2 >= (int32_t)this->f0x20_32 && (v3 = this->f0x24_32, (((int32_t)v2 <= v3) | (v3 < 0)) != 0)) {
             return 1;
         }

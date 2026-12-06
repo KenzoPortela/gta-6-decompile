@@ -30,7 +30,7 @@ void sub_1441e55d0(struct s_141a454d0_0 *a1, void *a2, uint32_t a3, uint64_t a4,
         sub_141a454d0(a1, a2, a3, local_150);
         ((fn_t)*(uint64_u *)(*(uint64_u *)&g_1478f6250 + 176))(&g_1478f6250, v2);
         if (v1 != NULL) {
-            v3 = (uint32_t)((fn_t)*(uint64_u *)(*(uint64_u *)&g_1478f6250 + 120))(&g_1478f6250, v2, 0, 1);
+            v3 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)(*(uint64_u *)&g_1478f6250 + 120)))(&g_1478f6250, v2, 0, 1);
             *(uint32_u *)v1 = ~(v3 >> 31) & v3;
         }
         ((fn_t)*(uint64_u *)(*(uint64_u *)&g_1478f6250 + 136))(&g_1478f6250, v2);

@@ -48,7 +48,7 @@ uint64_t sub_144dd2150(struct s_144dd2150_0 *a1, void *a2, void *a3)
     v7 = a1->f0x2c_32;
     local_58 = v8;
 L_b2:
-    v9 = ((float (*)(FD_ANYARGS))sub_144dd2290)(a1->f0x10_32, &local_58, v7,   &v10);
+    v9 = sub_144dd2290(a1->f0x10_32, &local_58, v7,   &v10);
     *(float_u *)a3 = as_f32((uint32_t)v9) * as_f32((uint32_t)v9);
     v11 = v_fsub32x4(v8, *(uint128_u *)&g_1498d79e0);
     v12 = v_fsub32x4(v8, *(uint128_u *)&g_1498d79d0);

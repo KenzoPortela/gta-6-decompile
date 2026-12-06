@@ -4,7 +4,7 @@
 #include "unsorted/140315ab0.h"
 #include "unsorted/141a11ca0.h"
 
-void class_14653b170::vf31()
+uint64_t class_14653b170::vf31()
 {
-    sub_141a11ca0(this, 0); return;
+    return sub_141a11ca0(this, 0);
 }

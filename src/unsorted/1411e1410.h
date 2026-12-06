@@ -50,7 +50,7 @@ struct s_1411e1410_0;
 struct s_1411e1410_0;
 
 int8_t sub_1411e1410(struct s_1411e1410_0 *a1, void *a2, void *a3);
-int32_t sub_1411e1440(struct s_1411e1440_0 *a1, void *a2);
+void sub_1411e1440(struct s_1411e1440_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

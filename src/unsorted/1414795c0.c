@@ -16,7 +16,7 @@ uint128_t sub_1414795c0(struct s_144dc9cb0_0 *a1, struct s_1414795c0_1 *a2, uint
 
     v1 = (struct s_1414795c0_32 *)a2->f0x40_64;
     if (v1 != NULL) {
-        v2 = ((int8_t (*)(FD_ANYARGS))sub_144dc9ca0)(a1, a3, a5, &local_c,   &xmm0);
+        v2 = sub_144dc9ca0(a1, a3, a5, &local_c,   &xmm0);
         if ((uint8_t)v2 != 0) {
             return sub_1412e9b50((void *)v1 + 144, local_c, v1->f0x100_32);
         }

@@ -68,8 +68,8 @@ void sub_140cfbf40(struct s_140cfbf40_0 *a1, uint32_t a2, uint32_t a3, uint64_t 
 int8_t sub_140cfbf70(struct s_140cfbf70_0 *a1, struct s_140cfc0f0_1 *a2, void *a3, void *a4, uint64_t a5, uint64_t a6);
 int8_t sub_140cfc0f0(struct s_140cfc0f0_0 *a1, struct s_140cfc0f0_1 *a2, void *a3);
 void sub_140cfc260(struct s_140cfc260_0 *a1, void *a2);
-float sub_140cfc2f0(struct s_140cfc2f0_0 *a1, void *a2, struct s_140cfc2f0_2 *a3);
-int32_t sub_140cfc390(struct s_140cfc390_0 *a1);
+void sub_140cfc2f0(struct s_140cfc2f0_0 *a1, void *a2, struct s_140cfc2f0_2 *a3);
+void sub_140cfc390(struct s_140cfc390_0 *a1);
 void sub_140cfc400(struct s_140cfc400_0 *a1);
 
 #ifdef __cplusplus

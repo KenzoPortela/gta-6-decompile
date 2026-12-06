@@ -27,7 +27,7 @@ int32_t sub_145302b80(struct s_145302b80_0 *a1)
         }
         v3 = (void *)a1->f0x38_64;
         if (v3 != NULL) {
-            if ((uint8_t)VCALL(v3, 25)(v3, 0, 0)   == 0 && v2 == 1) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 25))(v3, 0, 0)   == 0 && v2 == 1) {
                 return 0;
             }
             rsi = 0;
@@ -96,9 +96,9 @@ int32_t sub_145302b80(struct s_145302b80_0 *a1)
                         return (rsi & 0xffffffffffffff00) | ((uint8_t)rsi & (uint8_t)v5);
                     }
                     v20 = *(uint16_u *)(v17 + 46);
+                    v5 = ((uint64_t)v20 & 0xffffffffffffff00) | 1;
                     __unknown("unlifted vcvtph2ps",   v20,   &v21);
                     if (as_f32((uint32_t)v21) > 0.0f) {
-                        v5 = ((uint64_t)v20 & 0xffffffffffffff00) | 1;
                         return (rsi & 0xffffffffffffff00) | ((uint8_t)rsi & (uint8_t)v5);
                     }
                     v22 = *(uint16_u *)(v17 + 26);

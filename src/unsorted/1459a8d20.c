@@ -12,15 +12,15 @@
 #include "unsorted/143410450.h"
 #include "unsorted/144d9a260.h"
 
-void sub_1459a8d20(void)
+struct s_1459a8d50_0 *sub_1459a8d20(void)
 {
     struct s_1459a8d50_0 *v1;
 
-    v1 = (struct s_1459a8d50_0 *)sub_144d9c160(1448);
+    v1 = (struct s_1459a8d50_0 *)sub_144d9c160(1448, 8);
     if (v1 != NULL) {
         sub_1459a8d50(v1);
     }
-    return;
+    return v1;
 }
 
 struct s_1459a8d50_0 *sub_1459a8d50(struct s_1459a8d50_0 *a1)

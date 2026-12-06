@@ -14,7 +14,7 @@
 void *class_1463d1380__vf23(uint64_t a1, void *a2, struct s_143185800_2 *a3)
 {
     struct class_1463d1380 *v1;
-    uint64_t v2, v4, v8, v10, v11;
+    uint64_t v2, v4, v8, v10, v11, v12;
     struct s_143185800_32 *v3;
     uint8_t v5;
     struct s_143185800_33 *v6;
@@ -45,13 +45,14 @@ void *class_1463d1380__vf23(uint64_t a1, void *a2, struct s_143185800_2 *a3)
             v8 = 0;
         } else {
             v9 = (void *)v6->f0xa0_64;
-            v10 = 0;
+            v10 = ((uint64_t)v7 << 3) + ((uint64_t)v7 << 5);
+            v11 = 0;
             v8 = 0;
             do {
-                v11 = *(uint64_u *)(v9 + v10 + 24);
-                v8 = v11 != 0 ? v11 : v8;
-                v10 = v10 + 40;
-            } while (((uint64_t)v7 << 3) + ((uint64_t)v7 << 5) != v10);
+                v12 = *(uint64_u *)(v9 + v11 + 24);
+                v8 = v12 != 0 ? v12 : v8;
+                v11 = v11 + 40;
+            } while (v10 != v11);
         }
         *(uint64_u *)a2 = v8;
         sub_142363360(local_20);

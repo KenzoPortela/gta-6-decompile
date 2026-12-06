@@ -49,7 +49,7 @@ extern "C" {
 #define s_144dbafd0_36 s_140006000_32
 #define s_144dbb6a0_33 s_14003aff0_32
 #define s_144dbb9a0_32 s_14001b020_1
-#define s_144e2ac90_0 s_140034e90_1
+#define s_144e2ac90_0 s_14001a000_35
 
 struct s_144db9b70_0 {
     uint64_t f0x0_64;
@@ -154,7 +154,7 @@ struct s_140006c10_32;
 struct class_14667a8a0;
 struct s_140328660_32;
 struct s_1400092e0_2;
-struct s_140034e90_1;
+struct s_14001a000_35;
 
 extern const uint8_t g_14667a2c0[];
 extern const uint8_t g_14667a880[];
@@ -162,10 +162,10 @@ extern const uint8_t g_14667a8c0[];
 extern const uint8_t g_14668b180[];
 extern const uint8_t g_14668b1c0[];
 
-void sub_144db8ed0(struct s_144db8ed0_0 *a1, struct s_1448a5940_1 *a2);
+uint64_t sub_144db8ed0(struct s_144db8ed0_0 *a1, struct s_1448a5940_1 *a2);
 void sub_144db8f30(struct s_144db8f30_0 *a1, struct s_144db8f30_1 *a2);
 int32_t class_14667a880__vf1(struct class_14667a880 *self);
-void class_14667a880__vf2(struct class_14667a880 *self);
+int8_t class_14667a880__vf2(struct class_14667a880 *self);
 void sub_144db90a0(struct s_144db90a0_0 *a1, void *a2);
 void sub_144db9100(struct s_144db9100_0 *a1);
 uint64_t sub_144db9170(struct s_144db9200_0 *a1, uint64_t a2);
@@ -191,9 +191,9 @@ void sub_144db9b70(struct s_144db9b70_0 *a1, void *a2);
 void sub_144db9ca0(struct s_144db9ca0_0 *a1);
 void sub_144db9dc0(struct s_144db9dc0_0 *a1, void *a2, uint64_t a3);
 void sub_144dba020(struct s_144dba020_0 *a1, struct s_144dba020_0 *a2, uint64_t a3);
-void sub_144dbaa70(void *a1, void *a2);
-void sub_144dbac00(struct s_144dbac00_0 *a1);
-void sub_144dbac30(struct s_144dbac30_0 *a1, struct s_144dbac30_1 *a2);
+uint64_t sub_144dbaa70(void *a1, void *a2);
+uint64_t sub_144dbac00(struct s_144dbac00_0 *a1);
+uint64_t sub_144dbac30(struct s_144dbac30_0 *a1, struct s_144dbac30_1 *a2);
 void sub_144dbad40(struct s_144e2ac90_0 *a1, void *a2, struct s_144dbad40_2 *a3, struct class_14667a960 *a4, uint64_t a5);
 int32_t sub_144dbadd0(struct s_144dbadd0_0 *a1);
 int32_t class_14667aad0__vf5(struct class_14667aad0 *self);

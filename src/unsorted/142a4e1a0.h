@@ -29,7 +29,7 @@ uint64_t sub_142a4e1c0(uint64_t a1, uint32_t a2);
 uint64_t sub_142a4e1e0(uint64_t a1, uint32_t a2);
 uint64_t sub_142a4e200(uint64_t a1, uint32_t a2);
 struct class_14659e650 *sub_142a4e220(void);
-void sub_142a4e230(void);
+struct s_140bb6ff0_0 *sub_142a4e230(void);
 void sub_142a4e260(uint64_t a1, struct s_140bb6ff0_0 *a2);
 void sub_142a4e270(uint64_t a1, struct s_142a4e270_1 *a2);
 uint64_t sub_142a4e2a0(uint64_t a1, uint32_t a2);

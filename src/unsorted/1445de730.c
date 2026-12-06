@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1445de730.h"
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/14003b570.h"
 #include "unsorted/1402bc1e0.h"
@@ -63,25 +63,25 @@ void sub_1445de730(struct s_1445de730_0 *a1, struct s_1445de730_1 *a2, uint32_t 
     if (v5 != 0) {
         if (v5 == 10) {
             v6 = (struct s_1445de730_34 *)v3->f0x10_64;
-            if (v6->f0x8_64 + 128 == (uint64_t)v6) goto L_1445de7b1;
+            if (v6->f0x8_64 + 128 == (uint64_t)v6) goto L_b6;
         } else if (v5 != 12) {
             v6 = (struct s_1445de730_34 *)v3->f0x10_64;
         } else {
             v6 = (struct s_1445de730_34 *)v3->f0x10_64;
-            if (v6 == NULL) goto L_1445de7b1;
+            if (v6 == NULL) goto L_b6;
         }
         if ((*(uint8_t *)(sub_1453f0c50(a1, v4, v6) + 136) & 0x20) == 0) goto L_1445de7b8;
-        goto L_1445de80c;
+        goto L_b12;
     }
-L_1445de7b1:
+L_b6:
     if (*(uint32_u *)&local_78[8] != 0) {
     L_1445de7b8:
         sub_1417f52e0(&local_a8, 1009, *(uint64_u *)(a1->f0x10_64 + 536));
         sub_1445df7b0(a1, &local_a8);
         v7 = (struct s_1445de730_36 *)local_a0;
-        goto L_b7;
+        goto L_b8;
     }
-L_1445de80c:
+L_b12:
     v8 = *(uint32_u *)&local_78[4];
     v9 = v1->f0x148_64 + ((int64_t)v8 << 4);
     v10 = (struct s_1445de730_38 *)sub_140d3eba0(a2, (int64_t)*(int32_u *)v9);
@@ -122,7 +122,7 @@ L_1445de80c:
                 }
             }
             v7 = (struct s_1445de730_36 *)local_b0;
-            goto L_b7;
+            goto L_b8;
         }
     }
     v18 = (struct s_1445de730_40 *)sub_140bd7cb0(a1, a2, (uint32_t)v8);
@@ -145,7 +145,7 @@ L_1445de80c:
         }
     }
     return;
-L_b7:
+L_b8:
     v22 = v7->f0x18_32;
     v7->f0x18_32 = v22 - 1;
     if (v22 != 1) {

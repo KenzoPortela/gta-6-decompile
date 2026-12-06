@@ -19,7 +19,7 @@ void sub_1407baaa0(struct s_1407baaa0_0 *a1, uint64_t a2)
         a1->f0x20_16 = 0;
         a1->f0x22_8 = 0;
         if ((uint8_t)v1 != 0) {
-            if (__builtin_expect(!!(*(uint8_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 48) == 2), 0)) {
+            if (*(uint8_t *)((a1->f0x8_64 & 0xfffffffffffffff0) + 48) == 2) {
                 sub_1456a7b80(a1, 0); return;
             }
         }

@@ -25,7 +25,7 @@ struct s_14376e640_0;
 struct s_1400095e0_32;
 struct s_1400095e0_32;
 
-uint64_t sub_14376e640(struct s_14376e640_0 *a1, struct s_14376e640_1 *a2, struct s_14376e640_2 *a3, uint8_t a4);
+void sub_14376e640(struct s_14376e640_0 *a1, struct s_14376e640_1 *a2, struct s_14376e640_2 *a3, uint8_t a4);
 
 #ifdef __cplusplus
 }

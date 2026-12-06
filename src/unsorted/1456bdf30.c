@@ -36,10 +36,10 @@ void *sub_1456bdf30(uint32_t a1, uint8_t a2)
         return NULL;
     }
     v10 = v9 - (uint64_t)v2;
+    v11 = v10 >> 4;
     if (v8 == (uint32_t)(v10 >> 4)) {
         return NULL;
     }
-    v11 = v10 >> 4;
     for (;;) {
         v7 = v11;
         if (*(uint32_u *)(v2 + (v7 << 4)) != 0) break;

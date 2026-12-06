@@ -12,9 +12,10 @@ extern "C" {
 #define s_144dcc7c0_3 s_14010ff10_33
 #define s_144dcc8f0_32 s_1432ac130_32
 #define s_144dccaf0_32 s_14003eee0_32
+#define s_144dccdd0_16 s_14007c4d0_32
 #define s_144dccdd0_32 s_14007c4d0_32
-#define s_144dcced0_32 s_140003ab0_36
-#define s_144dcdff0_32 s_140003ab0_36
+#define s_144dcced0_32 s_140001140_32
+#define s_144dcdff0_32 s_140001140_32
 #define s_144dceae0_0 s_140256000_2
 #define s_144dceb70_32 s_141422a30_1
 #define s_144dcee00_32 s_14002eb40_36
@@ -250,17 +251,17 @@ void *sub_144dcd540(void *a1, uint32_t a2, uint32_t a3);
 void sub_144dcd580(void *a1, uint128_t a2, uint128_t a3, void *a4);
 void sub_144dcd780(uint32_t a1, struct s_14000f7b0_2 *a2, void *a3, void *a4, uint64_t a5);
 void sub_144dcd7d0(void *a1, uint128_t a2, uint128_t a3, uint128_t a4, uint32_t a5, uint32_t a6, uint64_t a7);
-int32_t sub_144dcdfc0(void *a1, uint32_t a2);
+void sub_144dcdfc0(void *a1, uint64_t a2);
 void sub_144dcdff0(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5);
-float sub_144dceae0(struct s_144dceae0_0 *a1, void *a2, void *a3, void *a4);
+void sub_144dceae0(struct s_144dceae0_0 *a1, void *a2, void *a3, void *a4);
 int8_t sub_144dceb70(uint128_t a1, uint128_t a2, uint128_t a3, uint32_t a4, uint64_t a5);
 int8_t sub_144dcec80(uint32_t a1, uint128_t a2, uint128_t a3, uint128_t a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8, uint64_t a9);
 void sub_144dcee00(struct s_144dcee00_0 *a1);
-float sub_144dcf8a0(uint128_t a1, float a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
-float sub_144dcf9f0(uint128_t a1, uint128_t a2, uint128_t a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
-float sub_144dcfbe0(uint128_t a1, uint128_t a2, float a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
+void sub_144dcf8a0(uint128_t a1, float a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
+void sub_144dcf9f0(uint128_t a1, uint128_t a2, uint128_t a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
+void sub_144dcfbe0(uint128_t a1, uint128_t a2, float a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7, uint64_t a8);
 void sub_144dcfd70(struct s_144dcfd70_0 *a1, void *a2, void *a3, void *a4);
-float sub_144dd0050(uint128_t a1, float a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
+void sub_144dd0050(uint128_t a1, float a2, void *a3, void *a4, uint64_t a5, uint64_t a6, uint64_t a7);
 void sub_144dd01a0(void *a1);
 
 #ifdef __cplusplus

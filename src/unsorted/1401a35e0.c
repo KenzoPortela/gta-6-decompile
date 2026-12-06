@@ -34,20 +34,20 @@ uint64_t sub_1401a35e0(struct s_1401a35e0_0 *a1, struct class_14652c0d8 *a2, str
         }
         *(uint64_u *)local_70 = 16;
         v6 = (void *)a1->f0x88_64;
-        v7 = v6;
+        v7 = v6 + ((uint64_t)v2 << 2);
         do {
-            v8 = (struct s_142d02070_0 *)sub_142d01fa0(*(uint32_u *)v7);
-            if (v8 == NULL) goto continue_1401a36c3;
+            v8 = (struct s_142d02070_0 *)sub_142d01fa0(*(uint32_u *)v6);
+            if (v8 == NULL) goto continue_b18;
             v9 = (struct s_1401a35e0_33 *)sub_142d02070(v8, a3->f0x70_64);
-            if (v9 == NULL) goto continue_1401a36c3;
+            if (v9 == NULL) goto continue_b18;
             v10 = v9->f0x4_32;
-            if (v10 == 0) goto continue_1401a36c3;
+            if (v10 == 0) goto continue_b18;
             v11 = (void *)v9->f0x8_64;
             v12 = *(uint32_u *)local_70;
-            v13 = v11;
+            v13 = v11 + ((uint64_t)v10 << 2);
             v14 = *(uint32_u *)&local_70[4];
             do {
-                v15 = *(uint32_u *)v13;
+                v15 = *(uint32_u *)v11;
                 if (v15 == 0) goto continue_b17;
                 v16 = (uint64_t)v14 << 2;
                 if (v14 != 0) {
@@ -63,11 +63,11 @@ uint64_t sub_1401a35e0(struct s_1401a35e0_0 *a1, struct class_14652c0d8 *a2, str
                 *(uint32_u *)(local_98 + v16 + 48) = v15;
                 v14 = v18;
             continue_b17:
-                v13 = v13 + 4;
-            } while ((uint64_t)v13 != (uint64_t)v11 + ((uint64_t)v10 << 2));
-        continue_1401a36c3:
-            v7 = v7 + 4;
-        } while ((uint64_t)v7 != (uint64_t)v6 + ((uint64_t)v2 << 2));
+                v11 = v11 + 4;
+            } while (v11 != v13);
+        continue_b18:
+            v6 = v6 + 4;
+        } while (v6 != v7);
         if (*(uint32_u *)&local_70[4] != 0) {
             v3 = a2->f0x8_32;
             v4 = (uint64_t)local_70;

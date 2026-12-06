@@ -4,7 +4,7 @@
 #include "unsorted/1401f16c0.h"
 #include "unsorted/145712dd0.h"
 
-void sub_145712dc0(struct s_145712dd0_0 *a1, uint32_t a2)
+uint64_t sub_145712dc0(struct s_145712dd0_0 *a1, uint32_t a2)
 {
-    sub_145712dd0(a1, a2, 0); return;
+    return sub_145712dd0(a1, a2, 0);
 }

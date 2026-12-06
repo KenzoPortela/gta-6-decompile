@@ -9,29 +9,25 @@ void sub_1407a9ea0(struct s_1407a9ea0_0 *a1, uint8_t a2)
 
     v1 = sub_1407a9f30(a1->f0x213_8 & 3);
     if ((*(uint8_t *)v1 & a2) != 0) {
-        v2 = a1->f0x20e_8;
-        a1->f0x20e_8 = v2 - 1;
+        v2 = atomic_add8((uint64_t)&a1->f0x20e_8, 255);
         if (v2 == 1) {
             a1->f0x168_64 = 0;
         }
     }
     if ((*(uint8_t *)(v1 + 1) & a2) != 0) {
-        v3 = a1->f0x20f_8;
-        a1->f0x20f_8 = v3 - 1;
+        v3 = atomic_add8((uint64_t)&a1->f0x20f_8, 255);
         if (v3 == 1) {
             a1->f0x170_64 = 0;
         }
     }
     if ((*(uint8_t *)(v1 + 2) & a2) != 0) {
-        v4 = a1->f0x210_8;
-        a1->f0x210_8 = v4 - 1;
+        v4 = atomic_add8((uint64_t)&a1->f0x210_8, 255);
         if (v4 == 1) {
             a1->f0x178_64 = 0;
         }
     }
     if ((*(uint8_t *)(v1 + 3) & a2) != 0) {
-        v5 = a1->f0x211_8;
-        a1->f0x211_8 = v5 - 1;
+        v5 = atomic_add8((uint64_t)&a1->f0x211_8, 255);
         if (v5 == 1) {
             a1->f0x180_64 = 0;
         }

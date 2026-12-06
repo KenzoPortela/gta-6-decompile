@@ -13,8 +13,7 @@ int8_t sub_140539a60(struct s_140539a60_0 *a1, struct s_1402b5780_2 *a2)
 
     v1 = (struct s_140539a60_33 *)a1->f0x8_64;
     sub_140539aa0(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 216), a1->f0x0_32);
-    v2 = v1->f0x1560_32;
-    v1->f0x1560_32 = v2 - 1;
+    v2 = atomic_add32((uint64_t)&v1->f0x1560_32, 0xffffffff);
     if (v2 == 1) {
         sub_140539ac0(v1, a2);
     }

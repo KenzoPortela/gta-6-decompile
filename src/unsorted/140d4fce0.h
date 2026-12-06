@@ -24,8 +24,8 @@ struct s_140001550_33;
 struct class_1466c8640;
 
 void sub_140d4fce0(struct s_140d4fce0_0 *a1);
-uint128_t sub_140d4fd60(struct s_140d4fd60_0 *a1);
-uint64_t sub_140d4fd80(struct s_140d4fd80_0 *a1);
+void sub_140d4fd60(struct s_140d4fd60_0 *a1);
+void sub_140d4fd80(struct s_140d4fd80_0 *a1);
 
 #ifdef __cplusplus
 }

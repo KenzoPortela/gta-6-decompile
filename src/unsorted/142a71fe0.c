@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/142a71fe0.h"
 
-void class_146315ce0__vf8(uint64_t a1, struct s_142a71fe0_1 *a2)
+uint64_t class_146315ce0__vf8(uint64_t a1, struct s_142a71fe0_1 *a2)
 {
     a2->f0x280_32 = 0;
     *(uint64_u *)((void *)a2 + 644) = 0;
@@ -11,5 +11,5 @@ void class_146315ce0__vf8(uint64_t a1, struct s_142a71fe0_1 *a2)
     a2->f0x2a0_64 = 0;
     a2->f0x2a8_64 = 0xe4df46d500000000;
     a2->f0x2b0_8 = 0;
-    return;
+    return 0xffffffff3f800000;
 }

@@ -3,27 +3,26 @@
 #include "unsorted/141af2fc0.h"
 #include "unsorted/144d9a260.h"
 
-int8_t sub_141af2fc0(struct s_141af2fc0_0 *a1)
+void sub_141af2fc0(struct s_141af2fc0_0 *a1)
 {
     uint128_t v1;
-    uint8_t v2, v3;
+    uint8_t v2;
 
-    ((int32_t (*)(FD_ANYARGS))sub_141af3020)((void *)a1 + 72,   &v1);
+    sub_141af3020((void *)a1 + 72,   &v1);
     v2 = a1->f0xc_8;
     a1->f0x0_64 = 0;
     a1->f0x8_32 = 0;
-    v3 = (v2 & 0xf8) | 4;
-    a1->f0xc_8 = v3;
+    a1->f0xc_8 = (v2 & 0xf8) | 4;
     *(uint128_t *)((void *)a1 + 16) = v_eq32x4(v1, v1);
     a1->f0x40_32 = 0;
     *(v256_u *)((void *)a1 + 32) = v256(0, 0, 0, 0);
     a1->f0x2b4_8 = a1->f0x2b4_8 & 0xfc;
     a1->f0x2b0_32 = 0;
     *(uint128_t *)((void *)a1 + 672) = 0;
-    return v3;
+    return;
 }
 
-int32_t sub_141af3020(struct s_141af3020_0 *a1)
+void sub_141af3020(struct s_141af3020_0 *a1)
 {
     uint64_t v1;
 
@@ -41,5 +40,5 @@ int32_t sub_141af3020(struct s_141af3020_0 *a1)
     *(uint128_u *)((void *)a1 + 540) = 0;
     *(uint128_u *)((void *)a1 + 552) = 0;
     a1->f0x0_64 = 32;
-    return 0;
+    return;
 }

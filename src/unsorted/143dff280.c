@@ -15,11 +15,11 @@ uint64_t sub_143dff280(struct s_143dff280_0 *a1)
     return atoll((void *)a1 + 40);
 }
 
-void sub_143dff2b0(struct s_143dff2b0_0 *a1)
+uint64_t sub_143dff2b0(struct s_143dff2b0_0 *a1)
 {
     uint64_t v1;
 
     v1 = sub_143dff280(*(uint64_u *)a1->f0x0_64);
     *(uint64_u *)a1->f0x8_64 = v1;
-    return;
+    return v1;
 }

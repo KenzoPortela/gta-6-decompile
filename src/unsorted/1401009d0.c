@@ -23,7 +23,7 @@ uint64_t sub_1401009d0(uint32_t a1)
         v3 = v7 >= a1 ? v5 : ~v5 + v3;
         v4 = v7 < a1 ? (uint64_t)v6 + 40 : v4;
     } while ((int64_t)v3 > 0);
-    if (__builtin_expect(!!(v4 != (uint64_t)v2 + (uint64_t)v1 * 40 && *(uint32_u *)v4 == a1), 0)) {
+    if (v4 != (uint64_t)v2 + (uint64_t)v1 * 40 && *(uint32_u *)v4 == a1) {
         return v4 + 8;
     }
     return 0;

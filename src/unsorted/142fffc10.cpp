@@ -11,8 +11,9 @@ int8_t class_1463b60c0::vf21()
 {
     uint64_t v1;
     struct s_142fffc10_33 *v2;
+    uint8_t v3;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     sub_143008bb0(this);
     v1 = sub_1430035e0(this);
     if (this->vf155() != 0) {
@@ -27,6 +28,7 @@ int8_t class_1463b60c0::vf21()
             v2->f0xe69_8 = v2->f0xe69_8 | 8;
         }
     }
+    v3 = (uint8_t)v1 ^ 1;
     sub_144ecf9b0();
-    return (uint8_t)v1 ^ 1;
+    return v3;
 }

@@ -8,7 +8,7 @@ struct class_146370010 *class_146370010__vf0_off1(struct class_146370010 *a1, ui
 {
     ((struct class_146370010 *)(a1))->ctor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(a1)));
+        sub_144d9c130(a1, 32);
     }
     return a1;
 }
@@ -35,7 +35,7 @@ void class_146370010::ctor()
     uint16_t v1, v3;
     uint64_t v2, v4, v5;
 
-    this->vt = ((struct class_146370010_vtbl *)((void *)&g_146370010));
+    this->vt = (void *)&g_146370010;
     v1 = this->f0x18_16;
     if (v1 != 0) {
         v2 = 0;
@@ -43,7 +43,7 @@ void class_146370010::ctor()
         do {
             v4 = *(uint64_u *)(this->f0x10_64 + (v2 << 3));
             if (v4 != 0) {
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 8);
                 v3 = this->f0x18_16;
             }
             v2 = v2 + 1;

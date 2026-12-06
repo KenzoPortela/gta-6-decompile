@@ -9,50 +9,51 @@ void class_14658db60::vf20()
 {
     struct class_14658db60 *self = this;
     uint64_t r8;
-    struct class_14658da80 *v1;
+    struct class_14658da80 *v1, *v4;
     struct s_140433590_32 *v2;
-    void *v3, *v15;
-    struct class_14658da80 *v4, *v8;
-    uint64_t v5, v9;
-    bool v6;
-    uint8_t v7, v10, v13, v14;
-    struct s_140433590_33 *v11;
-    struct s_140433590_34 *v12;
+    void *v3, *v16;
+    struct class_14658da80 *v5, *v9;
+    uint64_t v6, v10;
+    bool v7;
+    uint8_t v8, v11, v14, v15;
+    struct s_140433590_33 *v12;
+    struct s_140433590_34 *v13;
 
     v1 = (struct class_14658da80 *)self->f0xc8_64;
     v2 = (struct s_140433590_32 *)self->f0xd8_64;
     v3 = ((char *)((void *)self)) + 192;
-    if (__builtin_expect(!!((void *)v1 == &self->f0xb0_64 && v2 == v3), 1)) {
+    if ((void *)v1 == &self->f0xb0_64 && v2 == v3) {
         return;
     }
     if ((void *)v1 != &self->f0xb0_64) {
+        v4 = ((struct class_14658da80 *)(((char *)((void *)self)) + 160));
         do {
-            v4 = (struct class_14658da80 *)v1->f0x10_64;
-            v5 = v1->f0x18_64;
-            v6 = v4 != NULL;
-            v7 = (v5 != 0) & v6;
-            if (v7 == 1) {
-                v4->f0x18_64 = v5;
+            v5 = (struct class_14658da80 *)v1->f0x10_64;
+            v6 = v1->f0x18_64;
+            v7 = v5 != NULL;
+            v8 = (v6 != 0) & v7;
+            if (v8 == 1) {
+                v5->f0x18_64 = v6;
                 *(uint64_u *)(v1->f0x18_64 + 16) = v1->f0x10_64;
                 *(uint128_u *)&v1->f0x10_64 = 0;
             }
-            if ((uint8_t)v1->vt->vf1(v1, v6, v7)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))v1->vt->vf1)(v1, v7, v8)   == 0) {
                 r8 = __clobbered_r8;
                 goto continue_b11;
             }
-            v8 = (struct class_14658da80 *)v1->f0x10_64;
-            v9 = v1->f0x18_64;
-            v10 = (v9 != 0) & (v8 != NULL);
-            if (__builtin_expect(!!(v10 == 1), 1)) {
-                v8->f0x18_64 = v9;
+            v9 = (struct class_14658da80 *)v1->f0x10_64;
+            v10 = v1->f0x18_64;
+            v11 = (v10 != 0) & (v9 != NULL);
+            r8 = (__clobbered_r8 & 0xffffffffffffff00) | v11;
+            if (v11 == 1) {
+                v9->f0x18_64 = v10;
                 *(uint64_u *)(v1->f0x18_64 + 16) = v1->f0x10_64;
                 *(uint128_u *)&v1->f0x10_64 = 0;
             }
             v1->f0x10_64 = self->f0xb0_64;
-            v1->f0x18_64 = (uint64_t)self + 160;
+            v1->f0x18_64 = (uint64_t)v4;
             *(ptr_u *)(self->f0xb0_64 + 24) = v1;
             self->f0xb0_64 = (uint64_t)v1;
-            r8 = (__clobbered_r8 & 0xffffffffffffff00) | v10;
         continue_b11:
             v1 = (struct class_14658da80 *)self->f0xc8_64;
         } while ((void *)v1 != &self->f0xb0_64);
@@ -62,20 +63,20 @@ void class_14658db60::vf20()
         sub_1415a3970(((struct s_140004ce0_1 *)(*(uint64_u *)(self->f0x78_64 + 96)))); return;
     }
     do {
-        v11 = (struct s_140433590_33 *)v2->f0x10_64;
-        v12 = (struct s_140433590_34 *)v2->f0x18_64;
-        v13 = v11 != NULL;
-        v14 = (v12 != NULL) & v13;
-        if (v14 != 1) {
-            v15 = (void *)((r8 & 0xffffffffffffff00) | v13);
+        v12 = (struct s_140433590_33 *)v2->f0x10_64;
+        v13 = (struct s_140433590_34 *)v2->f0x18_64;
+        v14 = v12 != NULL;
+        v15 = (v13 != NULL) & v14;
+        if (v15 != 1) {
+            v16 = (void *)((r8 & 0xffffffffffffff00) | v14);
         } else {
-            v11->f0x18_64 = (uint64_t)v12;
-            v12 = (struct s_140433590_34 *)v2->f0x18_64;
-            v12->f0x10_64 = v2->f0x10_64;
+            v12->f0x18_64 = (uint64_t)v13;
+            v13 = (struct s_140433590_34 *)v2->f0x18_64;
+            v13->f0x10_64 = v2->f0x10_64;
             *(uint128_u *)&v2->f0x10_64 = 0;
-            v15 = ((char *)((void *)v2)) + 16;
+            v16 = ((char *)((void *)v2)) + 16;
         }
-        VCALL(v2, 3)(v2, v12, v15, v14);
+        VCALL(v2, 3)(v2, v13, v16, v15);
         v2 = (struct s_140433590_32 *)self->f0xd8_64;
         r8 = __clobbered_r8;
     } while (v2 != v3);

@@ -18,6 +18,6 @@ struct class_14638cf30 *class_14638cf30::ctor()
     ((struct class_14638b0b0 *)((struct class_14638b0b0 *)((uint64_t)this + 8)))->ctor();
     ((struct class_14638b0b0 *)((struct class_14638b0b0 *)((uint64_t)this + 48)))->ctor();
     ((struct class_14638b0b0 *)((struct class_14638b0b0 *)((uint64_t)this + 88)))->ctor();
-    this->vt = ((struct class_14638cf30_vtbl *)((void *)&g_14638cf30));
+    this->vt = (void *)&g_14638cf30;
     return this;
 }

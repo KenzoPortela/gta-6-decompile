@@ -56,7 +56,7 @@ int32_t sub_1440754d0(struct class_1465a06b0 *a1, void *a2, int32_t a3, void *a4
             } else {
                 if ((uint32_t)sub_144076b20(a1, local_c8) != 0) {
                     local_c9 = 0;
-                    ((uint64_t (*)(FD_ANYARGS))sub_145270e30)(local_c8, &local_c9,   &v10);
+                    sub_145270e30(local_c8, &local_c9,   &v10);
                     __unknown("unlifted vcvtps2ph",   insert128(v10, as_u32((float)as_f64((uint64_t)v10)), 0, 32),   &v11);
                     *(uint16_u *)(a2 + (v2 << 1)) = v11;
                     if (a4 == NULL) goto continue_1440755c8;

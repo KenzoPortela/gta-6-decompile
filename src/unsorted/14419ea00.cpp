@@ -23,18 +23,22 @@ int8_t class_1465b0f60::vf5()
 
     v1 = (struct s_14419ea00_32 *)this->f0x28_64;
     v2 = 1;
-    if (v1 == NULL || !(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+    if (v1 == NULL) {
         v3 = (uint8_t)((struct class_1465b0510 *)((struct class_1465b0510 *)this))->vf5() & v2;
         return v3;
     }
-    v4 = (struct s_144e40a00_0 *)sub_1450bb780(v1->f0x9c_32);
+    if (!(((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1)) {
+        v3 = (uint8_t)((struct class_1465b0510 *)((struct class_1465b0510 *)this))->vf5() & v2;
+        return v3;
+    }
+    v4 = (struct s_144e40a00_0 *)sub_1450bb780(v1->f0x9c_32, 28);
     if (v4 == NULL) {
         v5 = 0;
     } else {
         sub_144e40a00(v4, &local_48);
         v5 = local_48;
     }
-    v6 = *(uint128_t *)(((char *)((void *)v1)) + 80);
+    v6 = *(uint128_t *)((void *)v1 + 80);
     v7 = (struct s_14419ea00_33 *)this->f0x58_64;
     v8 = v_shuffle32x4(v_fmul32x4(v6, v6), 0, 0, 1, 2, 7);
     v9 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));

@@ -25,13 +25,13 @@ void sub_145efd280(struct s_145efd280_0 *a1, uint32_t a2)
             if (v5 != NULL) {
                 ((struct class_1465468e0 *)((struct class_1465468e0 *)v5))->ctor_2(v6);
             }
-            v5 = ((struct class_1465468e0 *)(((char *)((void *)v5)) + 1344));
-            v6 = ((struct class_1465468e0 *)(((char *)((void *)v6)) + 1344));
+            v5 = (void *)v5 + 1344;
+            v6 = (void *)v6 + 1344;
             v7 = v7 - 1344;
         } while (v7 != 0);
         do {
             VCALL(v3, 0)(v3, 0);
-            v3 = ((struct class_1465468e0 *)(((char *)((void *)v3)) + 1344));
+            v3 = (void *)v3 + 1344;
             v4 = v4 - 1344;
         } while (v4 != 0);
     }

@@ -33,7 +33,11 @@ uint64_t sub_1427875a0(struct s_1427875a0_0 *a1, struct s_145118560_0 *a2)
             return sub_145311e80(a2);
         }
         v5 = *(uint32_u *)(v4->f0x28_64 + (v3 << 2));
-        if (((v5 >> 17) & 0x3ff) != v2 >> 22 || (v6 = v4->f0x30_32, (v5 & v6) != v6)) {
+        if (((v5 >> 17) & 0x3ff) != v2 >> 22) {
+            return sub_145311e80(a2);
+        }
+        v6 = v4->f0x30_32;
+        if ((v5 & v6) != v6) {
             return sub_145311e80(a2);
         }
         v7 = (void *)v4->f0x0_64;

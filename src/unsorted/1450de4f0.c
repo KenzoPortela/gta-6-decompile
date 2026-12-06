@@ -11,11 +11,12 @@
 
 int8_t sub_1450de4f0(struct s_1450de4f0_0 *a1, struct s_1450de4f0_1 *a2, struct s_1450de4f0_2 *a3, uint64_t a4, uint32_t a5)
 {
-    uint32_t v1, v2, v5, v6, v8, v11, v12, v14, v34, v52;
+    uint32_t v1, v2, v5, v6, v8, v12, v14, v34, v52;
     struct s_1450de4f0_32 *v3;
     uint64_t v4, v7, v36;
     void *v9, *v13, *v22, *v38, *v40;
     struct s_1450de4f0_34 *v10;
+    uint16_t v11;
     uint8_t v15, v17, v32, v39, v47;
     struct s_1450de4f0_35 *v16, *v31, *v37, *v46;
     uint128_t v18, v19, v20, v21, v23, v24, v25, v26, v27, v28, v29, v33, v35, v41, v43, v44, v45, v48,
@@ -52,10 +53,10 @@ int8_t sub_1450de4f0(struct s_1450de4f0_0 *a1, struct s_1450de4f0_1 *a2, struct 
         v10 = (struct s_1450de4f0_34 *)sub_144f0eb80(v8, *(uint32_u *)&local_141[5]);
         if (v10 != NULL) {
             v11 = *(uint16_u *)v9;
-            v12 = ((v11 >> 2) * 0x5817) >> 21;
+            v12 = (((uint32_t)v11 >> 2) * 0x5817) >> 21;
             v13 = (void *)((uint64_t)(v12 * 0xfffffe8c + v11) * 44 + *(uint64_u *)(*(uint64_u *)(v10->f0x98_64 + 16) + (v12 << 4)));
             *(uint8_t *)local_141 = 0;
-            sub_144e9fbf0(a1->f0x8_64, v13, local_141);
+            sub_144e9fbf0(a1->f0x8_64, v13, local_141, (uint8_t)v11);
             if (*(uint8_t *)local_141 == 0 && (*(uint8_t *)(v13 + 25) & 2) == 0) {
                 v14 = v3->f0x100_32;
                 v15 = (*(uint8_t *)(v13 + 8) >> 3) & 1;
@@ -281,7 +282,7 @@ int32_t sub_1450deea0(struct s_1450deea0_0 *a1, uint32_t a2, struct s_1450deea0_
     return v4;
 }
 
-int8_t sub_1450df000(struct s_1450df000_0 *a1, float a2, uint32_t a3, void *a4, uint32_t a5, uint8_t a6)
+void sub_1450df000(struct s_1450df000_0 *a1, float a2, uint32_t a3, void *a4, uint32_t a5, uint8_t a6)
 {
     uint8_t v1;
     uint32_t v2, v16;
@@ -328,12 +329,12 @@ int8_t sub_1450df000(struct s_1450df000_0 *a1, float a2, uint32_t a3, void *a4, 
             *(uint8_t *)((void *)a1 + v5 + 944) = v1;
             v16 = v8 < 23 ? v8 : 23;
             a1->f0x104_32 = v16 + 1;
-            return v1;
+            return;
         continue_1450df03c:
             v5 = v5 + 1;
         } while ((uint64_t)v3 != v5);
         if (v3 == 24) {
-            return v1;
+            return;
         }
     }
     *(uint32_u *)((void *)a1 + ((int64_t)v3 << 2) + 272) = a3;
@@ -345,5 +346,5 @@ int8_t sub_1450df000(struct s_1450df000_0 *a1, float a2, uint32_t a3, void *a4, 
     *(uint8_t *)((void *)a1 + v18 + 944) = v1;
     v16 = a1->f0x104_32;
     a1->f0x104_32 = v16 + 1;
-    return v1;
+    return;
 }

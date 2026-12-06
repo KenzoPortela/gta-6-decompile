@@ -111,7 +111,7 @@ struct s_145176560_0;
 struct s_145176560_1;
 struct s_145176560_0;
 
-int8_t sub_145175fc0(struct s_145175fc0_0 *a1, struct s_145175fc0_1 *a2, uint64_t a3);
+void sub_145175fc0(struct s_145175fc0_0 *a1, struct s_145175fc0_1 *a2, uint64_t a3);
 struct s_145176470_0 *sub_145176470(struct s_145176470_0 *a1);
 struct s_145176490_0 *sub_145176490(struct s_145176490_0 *a1);
 struct s_1451764b0_0 *sub_1451764b0(struct s_1451764b0_0 *a1, struct s_1451764b0_1 *a2);

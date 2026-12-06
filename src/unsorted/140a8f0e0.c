@@ -8,7 +8,7 @@
 void sub_140a8f0e0(struct s_140a8f0e0_0 *a1, uint32_t a2)
 {
     uint64_t v1, v2, v5;
-    void *v3;
+    void *v3, *v6;
     uint32_t v4;
 
     if (a1->f0x4_32 <= a2) {
@@ -28,7 +28,8 @@ void sub_140a8f0e0(struct s_140a8f0e0_0 *a1, uint32_t a2)
         v5 = v4;
     }
     a1->f0x4_32 = v1;
-    sub_1414dc5c0(v3 + (v5 << 4)); return;
+    v6 = v3 + (v5 << 4);
+    sub_1414dc5c0(v6); return;
 }
 
 void sub_140a8f160(struct s_140a8f160_0 *a1)

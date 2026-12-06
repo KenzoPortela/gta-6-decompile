@@ -27,11 +27,11 @@ struct s_140003fc0_0;
 struct s_140003fc0_0;
 struct s_14007c4d0_32;
 
-void sub_1413496f0(struct s_1413496f0_0 *a1);
+uint64_t sub_1413496f0(struct s_1413496f0_0 *a1);
 void sub_141349820(void *a1);
-void sub_1413498c0(struct s_1413498c0_0 *a1, void *a2);
+uint64_t sub_1413498c0(struct s_1413498c0_0 *a1, void *a2);
 void sub_1413499f0(void *a1, void *a2);
-void sub_141349a00(struct s_141349a00_0 *a1, void *a2);
+uint64_t sub_141349a00(struct s_141349a00_0 *a1, void *a2);
 void sub_141349b40(void *a1, void *a2);
 
 #ifdef __cplusplus

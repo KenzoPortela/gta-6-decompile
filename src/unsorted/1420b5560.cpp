@@ -10,10 +10,10 @@
 uint64_t class_1465ae260::vf13()
 {
     struct s_1420b5560_32 *v1;
-    void *v2, *v5;
+    void *v2, *v6;
     uint16_t v3;
-    uint64_t v4;
-    struct s_144a1dd30_0 *v6;
+    uint64_t v4, v5;
+    struct s_144a1dd30_0 *v7;
 
     v1 = (struct s_1420b5560_32 *)class_1465adee0__vf13((struct class_1465adee0 *)this);
     v2 = (void *)this->f0x238_64;
@@ -29,14 +29,15 @@ uint64_t class_1465ae260::vf13()
     if (v3 == 0) {
         return (uint64_t)v1;
     }
-    v4 = 0;
+    v4 = (uint32_t)v3 << 5;
+    v5 = 0;
     do {
-        v5 = (void *)v1->f0x330_64;
-        v6 = ((struct s_144a1dd30_0 *)(*(ptr_u *)(((char *)(v5)) + v4 + 16)));
-        if (v6 != NULL) {
-            v5 = (void *)sub_144a1dd30(v6);
+        v6 = (void *)v1->f0x330_64;
+        v7 = *(ptr_u *)(v6 + v5 + 16);
+        if (v7 != NULL) {
+            v6 = (void *)sub_144a1dd30(v7);
         }
-        v4 = v4 + 32;
-    } while ((uint32_t)v3 << 5 != v4);
-    return (uint64_t)v5;
+        v5 = v5 + 32;
+    } while (v4 != v5);
+    return (uint64_t)v6;
 }

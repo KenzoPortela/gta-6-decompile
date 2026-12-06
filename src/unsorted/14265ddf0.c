@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14265ddf0.h"
 
-int32_t sub_14265ddf0(uint32_t a1, void *a2, void *a3, uint32_t a4, uint32_t a5)
+void sub_14265ddf0(uint32_t a1, void *a2, void *a3, uint32_t a4, uint32_t a5)
 {
     uint32_t v1, v2, v4;
     uint64_t v3;
@@ -12,7 +12,7 @@ int32_t sub_14265ddf0(uint32_t a1, void *a2, void *a3, uint32_t a4, uint32_t a5)
     if (a1 == 0) {
         v2 = 0xffffffff;
         *(uint32_u *)a3 = v2;
-        return v2;
+        return;
     }
     v3 = 0;
     v4 = v1;
@@ -22,7 +22,7 @@ int32_t sub_14265ddf0(uint32_t a1, void *a2, void *a3, uint32_t a4, uint32_t a5)
         if (v4 == 0) {
             v2 = v3;
             *(uint32_u *)a3 = v2;
-            return v2;
+            return;
         }
         v4 = v4 - 1;
     continue_b4:
@@ -30,5 +30,5 @@ int32_t sub_14265ddf0(uint32_t a1, void *a2, void *a3, uint32_t a4, uint32_t a5)
     } while (a1 != v3);
     v2 = 0xffffffff;
     *(uint32_u *)a3 = v2;
-    return v2;
+    return;
 }

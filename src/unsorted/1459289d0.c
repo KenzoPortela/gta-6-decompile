@@ -2,11 +2,11 @@
 #include "imports.h"
 #include "unsorted/1459289d0.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140003340.h"
 #include "unsorted/1400c3e00.h"
 #include "unsorted/14012ae30.h"
 #include "unsorted/140439a60.h"
 #include "unsorted/140439b40.h"
-#include "unsorted/140a516f0.h"
 #include "unsorted/1414bf9c0.h"
 #include "unsorted/141a70400.h"
 #include "unsorted/141c3ac00.h"
@@ -44,7 +44,7 @@ int32_t sub_1459289d0(struct class_146660100 *a1, void *a2, struct s_14012ae30_1
         v3 = 0;
     } else {
         if ((uint8_t)sub_141c3ac00(a1->f0x124_32, a1->f0x128_64, 4) == 0) {
-            v4 = (struct s_1459289d0_33 *)sub_141a72990(a1, local_178);
+            v4 = (struct s_1459289d0_33 *)sub_141a72990(a1, local_178, 4);
             if (v4 != NULL) {
                 v4->f0x1e0_32 = 4;
                 if ((uint8_t)sub_1414bfbe0(v4->f0x28_32, v4->f0x30_64) != 0) {
@@ -63,7 +63,7 @@ int32_t sub_1459289d0(struct class_146660100 *a1, void *a2, struct s_14012ae30_1
             if (v5 == 0) {
                 v3 = 0;
             } else {
-                v6 = (struct s_1459289d0_33 *)sub_141c3ac40(a1, 3);
+                v6 = (struct s_1459289d0_33 *)sub_141c3ac40(a1, 3, 3);
                 if (v6 == NULL) {
                     v3 = 0;
                 } else {
@@ -128,13 +128,13 @@ void *sub_145928be0(struct class_146660100 *a1, uint64_t a2)
         *(uint32_u *)&local_58[60] = 1;
         *(uint32_u *)local_58 = v3->f0x10_32;
         v7 = v2->f0x94_32;
-        if (((v7 != 0) & (v2->f0xbb_8 >> 4)) != 1) goto L_145928c66;
+        if (((v7 != 0) & (v2->f0xbb_8 >> 4)) != 1) goto L_b8;
         v5 = 1;
         v6 = v7;
     }
     *(uint32_u *)&local_58[60] = v5 + 1;
     *(uint32_u *)(local_78 + ((uint64_t)(uint32_t)v5 << 2) + 32) = v6;
-L_145928c66:
+L_b8:
     v8 = (struct s_145928be0_35 *)sub_141c3ac40(a1, 2);
     if (v8 != NULL) {
         v8->f0x18_32 = 1;

@@ -23,10 +23,10 @@ _Static_assert(sizeof(struct class_1462aad20_vtbl) == 1176, "");
 #define FD_FIELDS_class_1462aad20 FD_FIELDS_class_1462aa3e0
 struct class_1462aad20 { union { struct class_1462aad20_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1462aad20 
 #ifdef __cplusplus
-int8_t vf2(struct s_1400189b0_35 *a2); struct class_1462aad20 * ctor(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3, void *a4, uint64_t a5, uint32_t a6); struct class_1462aad20 * ctor_2(struct s_14003d350_38 *a2, struct s_14003d350_38 *a3, void *a4, uint64_t a5, uint64_t a6); void vf140();
+int8_t vf2(struct s_1400189b0_35 *a2); struct class_1462aad20 * ctor(struct s_1400016d0_33 *a2, struct s_1400016d0_33 *a3, void *a4, uint64_t a5, uint32_t a6); struct class_1462aad20 * ctor_2(struct s_14003d350_38 *a2, struct s_14003d350_38 *a3, void *a4, uint64_t a5, uint64_t a6); struct class_1462aad20 * vf140();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_1462aad20) == 1040, "");
+_Static_assert(sizeof(struct class_1462aad20) == 1640, "");
 struct s_14130cb40_39 {
     uint8_t _pad_0x0[176];
     uint64_t f0xb0_64;

@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140b2df40.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14062f270.h"
 #include "unsorted/140b2e088.h"
 #include "unsorted/140daf0a0.h"
@@ -27,7 +27,7 @@ int32_t sub_140b2df40(struct s_140b2df40_0 *a1, uint64_t a2, uint64_t a3)
     a1->f0x8_64 = (uint64_t)v2;
     if (v1 != NULL) {
         sub_140daf0a0(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 8);
         v2 = (void *)a1->f0x8_64;
     }
     if ((uint8_t)sub_14062f270(v2) != 0) {

@@ -49,24 +49,26 @@ int32_t sub_14116ee30(struct s_141169360_0 *a1, struct s_14116ee30_1 *a2)
         v5 = v4->f0x3b8_32;
         if (v5 >= 1) {
             v6 = 0;
-            do {
-                if ((uint32_t)*(uint16_u *)((void *)v4 + (v6 << 2) + 850) << 16 != 0x20000) goto continue_14116ef88;
-                if (sub_144f3ea40(v4->f0x650_64, 2) == 0) break;
-                return 0;
-            continue_14116ef88:
+            for (;;) {
+                if ((uint32_t)*(uint16_u *)((void *)v4 + (v6 << 2) + 850) << 16 == 0x20000) break;
                 v6 = v6 + 1;
-            } while ((uint64_t)v5 != v6);
+                if ((uint64_t)v5 == v6) goto L_b3;
+            }
+            if (sub_144f3ea40(v4->f0x650_64, 2) != 0) {
+                return 0;
+            }
         }
     }
+L_b3:
     v7 = sub_144f3aef0((uint32_t)v3);
     if (v7 != 0) {
         v3 = v7 + 16;
         v8 = sub_1450e52e0(v3, 54);
-        if ((uint32_t)sub_144dc06c0((uint32_t)v8) < 2500) {
+        if ((uint32_t)sub_144dc06c0((uint32_t)v8, 54)   < 2500) {
             return 0;
         }
         v9 = sub_1450e52e0(v3, 65);
-        if ((uint32_t)sub_144dc06c0((uint32_t)v9) < 2500) {
+        if ((uint32_t)sub_144dc06c0((uint32_t)v9, 65)   < 2500) {
             return 0;
         }
     }

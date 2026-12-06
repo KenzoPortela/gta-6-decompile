@@ -12,5 +12,5 @@ int32_t class_1464d6d10::vf116()
             return 0;
         }
     }
-    return sub_145073630(((struct class_146488ca0 *)(this)));
+    return sub_145073630(this);
 }

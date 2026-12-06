@@ -8,17 +8,17 @@
 #include "unsorted/141bd72c0.h"
 #include "unsorted/144d9a260.h"
 
-void class_1461927b0::vf3()
+int8_t class_1461927b0::vf3()
 {
     this->f0x441_32 = 0;
     sub_14106f990(this);
     this->f0x43f_16 = 0;
-    this->sub_145b16c30(); return;
+    return this->sub_145b16c30();
 }
 
-void class_1461927b0::sub_145b16c30()
+int8_t class_1461927b0::sub_145b16c30()
 {
-    sub_145b16c40(((struct s_14046d820_33 *)(((char *)((void *)this)) + 176))); return;
+    return sub_145b16c40((void *)this + 176);
 }
 
 int8_t sub_145b16c40(struct s_145b16c40_0 *a1)
@@ -42,20 +42,20 @@ int8_t sub_145b16c40(struct s_145b16c40_0 *a1)
     for (;;) {
         v7 = (void *)a1->f0x0_64;
         v8 = v5 << 3;
-        v9 = ((struct s_145b16c40_32 *)(*(ptr_u *)(((char *)(v7)) + v8)));
+        v9 = *(ptr_u *)(v7 + v8);
         if (v9 != NULL) {
             do {
                 v10 = (struct s_145b16c40_32 *)v9->f0x20_64;
-                v11 = ((char *)((void *)v9)) + 8;
-                sub_141bd72c0(((struct s_1412da940_0 *)(v11)));
-                sub_1412da940(((struct s_1412da940_0 *)(v11)));
-                sub_144d9c130(((uint64_t)(v9)));
+                v11 = (void *)v9 + 8;
+                sub_141bd72c0(v11);
+                sub_1412da940(v11);
+                sub_144d9c130(v9, 40);
                 v6 = v6 - 1;
                 v9 = v10;
             } while (v9 != NULL);
             v7 = (void *)a1->f0x0_64;
         }
-        *(uint64_u *)(((char *)(v7)) + v8) = 0;
+        *(uint64_u *)(v7 + v8) = 0;
         v5 = v5 + 1;
         v12 = v5 < v1;
         if ((v12 & (v6 != 0)) == 0) {

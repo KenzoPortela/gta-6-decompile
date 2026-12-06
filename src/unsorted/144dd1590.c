@@ -3,10 +3,10 @@
 #include "unsorted/144dd1590.h"
 #include "unsorted/140005a50.h"
 
-uint128_t sub_144dd1590(void *a1, struct s_144dd1590_1 *a2, void *a3)
+void sub_144dd1590(void *a1, struct s_144dd1590_1 *a2, void *a3)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21,
-        v22, v23, v24, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41;
+        v22, v23, v24, v26, v27, v28, v29, v30, v31, v32, v33, v34, v35, v36, v37, v38, v39, v40;
     float v10, v25;
     uint128_t local_78;
     uint128_t local_68;
@@ -60,21 +60,19 @@ uint128_t sub_144dd1590(void *a1, struct s_144dd1590_1 *a2, void *a3)
         v25 = as_f32((uint32_t)v38);
     }
     v40 = v_shuffle32x4(insert128(v24, as_u32(as_f32((uint32_t)v24) + v25), 0, 32), insert128(v24, as_u32(as_f32((uint32_t)v24) - v25), 0, 32), 0, 4, 2, 3);
-    v41 = v_fmul32x4(v_shuffle32x4(v40, v40, 0, 1, 4, 4), u128(0x3f0000003f000000, 0x3f0000003f000000));
-    *(uint128_t *)a1 = v41;
-    return v41;
+    *(uint128_t *)a1 = v_fmul32x4(v_shuffle32x4(v40, v40, 0, 1, 4, 4), u128(0x3f0000003f000000, 0x3f0000003f000000));
+    return;
 }
 
-uint128_t sub_144dd17d0(void *a1, struct s_144dd17d0_1 *a2)
+void sub_144dd17d0(void *a1, struct s_144dd17d0_1 *a2)
 {
-    uint128_t v1, v2, v3, v4;
+    uint128_t v1, v2, v3;
 
     v1 = sub_144dd1840(a2->f0x8_32);
     v2 = sub_144dd1840(a2->f0x4_32);
     v3 = sub_144dd1840(a2->f0x0_32);
-    v4 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v3, v2, 0, 4, 2, 3), v1, 0, 1, 4, 3), v3, 0, 1, 2, 4);
-    *(uint128_t *)a1 = v4;
-    return v4;
+    *(uint128_t *)a1 = v_shuffle32x4(v_shuffle32x4(v_shuffle32x4(v3, v2, 0, 4, 2, 3), v1, 0, 1, 4, 3), v3, 0, 1, 2, 4);
+    return;
 }
 
 uint128_t sub_144dd1840(uint128_t a1)

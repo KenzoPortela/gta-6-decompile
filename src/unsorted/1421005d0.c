@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1421005d0.h"
 #include "__w/1/s/Source/Services/Leaderboard/leaderboard_column.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/14001cc30.h"
 #include "unsorted/140180fe0.h"
 #include "unsorted/1402bc1e0.h"
@@ -16,12 +16,13 @@
 
 void sub_1421005d0(struct s_1421005d0_0 *a1, uint32_t a2)
 {
-    void *v1, *v16;
+    void *v1;
     struct s_1421005d0_32 *v2, *v5;
     uint32_t v3, v4, v10, v12, v13, v14, v18, v19, v20;
     uint64_t v6, v8, v11, v15, v17;
     struct s_1421005d0_33 *v7;
     struct s_1421005d0_35 *v9;
+    struct class_14663bde0 *v16;
     uint8_t local_190[32];
     uint64_t local_170;
     uint32_t local_168;
@@ -97,7 +98,7 @@ L_b2:
     v15 = *(uint64_u *)&local_160[256];
     if (v14 == 0) {
         v16 = *(ptr_u *)&g_14abcc310;
-        VCALL(v16, 12)(v16, v15);
+        v16->vt->vf12__purecall(v16, v15);
         return;
     }
     v17 = v14 < 9 ? (uint64_t)local_160 : v15;
@@ -112,15 +113,15 @@ L_b2:
             }
         }
         *(uint8_t *)v17 = *(uint8_t *)v17 & 0xe0;
+        v17 = v17 + 32;
         v20 = v18 + 1;
         if (v20 >= local_168) {
             v15 = *(uint64_u *)&local_160[256];
             break;
         }
-        v17 = v17 + 32;
         v18 = v20;
     }
     v16 = *(ptr_u *)&g_14abcc310;
-    VCALL(v16, 12)(v16, v15);
+    v16->vt->vf12__purecall(v16, v15);
     return;
 }

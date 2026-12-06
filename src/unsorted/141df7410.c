@@ -12,13 +12,13 @@ void sub_141df7410(struct s_141df7410_0 *a1, uint16_t a2)
 {
     uint16_t v1, v3, v6, v8;
     struct s_141df7410_32 *v2;
-    uint64_t v4, v10;
+    uint64_t v4, v10, v11;
     struct s_141df7410_33 *v5;
     struct s_141df7410_34 *v7;
-    void *v9, *v11;
-    uint32_t v12;
-    int64_t v13;
-    struct s_14093e950_0 *v14;
+    void *v9, *v12;
+    uint32_t v13;
+    int64_t v14;
+    struct s_14093e950_0 *v15;
     uint32_t local_70;
     uint8_t local_6c[44];
 
@@ -48,21 +48,22 @@ void sub_141df7410(struct s_141df7410_0 *a1, uint16_t a2)
                     v8 = v7->f0x10_16;
                     if (v8 == 0) goto continue_b15;
                     v9 = (void *)v7->f0x8_64;
-                    v10 = 0;
+                    v10 = (uint64_t)((uint32_t)v8 << 2) * 3;
+                    v11 = 0;
                     do {
-                        v11 = v9 + v10;
-                        if (*(uint32_u *)v11 != 0x74e82225) goto continue_b14;
-                        if ((*(uint8_t *)(v11 + 4) & 1) != 0) {
-                            v12 = v7->f0x0_32;
-                            v13 = v2->f0x0_32;
-                            v14 = *(ptr_u *)&g_14a922f90;
+                        v12 = v9 + v11;
+                        if (*(uint32_u *)v12 != 0x74e82225) goto continue_b14;
+                        if ((*(uint8_t *)(v12 + 4) & 1) != 0) {
+                            v13 = v7->f0x0_32;
+                            v14 = v2->f0x0_32;
+                            v15 = *(ptr_u *)&g_14a922f90;
                             *(uint32_u *)local_6c = a1->f0x4_32;
-                            local_70 = v12;
-                            sub_142b26080(v14, &local_70, local_6c, v13);
+                            local_70 = v13;
+                            sub_142b26080(v15, &local_70, local_6c, v14);
                         }
                     continue_b14:
-                        v10 = v10 + 12;
-                    } while ((uint64_t)((uint32_t)v8 << 2) * 3 != v10);
+                        v11 = v11 + 12;
+                    } while (v10 != v11);
                 continue_b15:
                     v7 = (void *)v7 + 24;
                 } while ((uint64_t)v7 != *(uint64_u *)&local_6c[36]);

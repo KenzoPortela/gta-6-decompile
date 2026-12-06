@@ -10,9 +10,10 @@ void sub_14157e9c0(struct s_14157e9c0_0 *a1, uint64_t a2, struct s_14157e9c0_2 *
 {
     struct s_14157e9c0_32 *v1;
     uint32_t v2, v3, v5, v6, v7, v9, v10, v15;
-    void *v4, *v16;
+    void *v4, *v17;
     uint64_t v8, v12, v13, v14;
     struct s_14157e9c0_33 *v11;
+    bool v16;
 
     v1 = *(ptr_u *)&g_14a9ec8f0;
     v2 = (a2 - v1->f0x0_64) / v1->f0x8_32;
@@ -54,8 +55,9 @@ void sub_14157e9c0(struct s_14157e9c0_0 *a1, uint64_t a2, struct s_14157e9c0_2 *
         if (v6 != v5) {
             v15 = v6 + 1;
             for (;;) {
+                v16 = v15 == v5;
                 if (v15 >= v5) {
-                    if (v15 == v5) break;
+                    if (v16) break;
                 } else if (!sub_overflow_s8(0, *(uint8_t *)(v4 + (uint64_t)(v15 >> 4) * 1040 + (v15 & 0xf)))) goto L_b12;
                 v15 = v15 + 1;
             }
@@ -65,9 +67,9 @@ void sub_14157e9c0(struct s_14157e9c0_0 *a1, uint64_t a2, struct s_14157e9c0_2 *
         }
     L_b12:
         v1 = (struct s_14157e9c0_32 *)(uint64_t)((v15 & 0xf) << 6);
-        v16 = (void *)v1 + ((uint64_t)(v15 >> 4) * 1040 + (uint64_t)v4);
-        if ((uint64_t)v16 == (uint64_t)(a1->f0x13090_32 & 0xfffffff) * 1040 + a1->f0x13098_64) break;
-        v11 = v16 + 16;
+        v17 = (void *)v1 + ((uint64_t)(v15 >> 4) * 1040 + (uint64_t)v4);
+        v11 = v17 + 16;
+        if ((uint64_t)v17 == (uint64_t)(a1->f0x13090_32 & 0xfffffff) * 1040 + a1->f0x13098_64) break;
         v6 = v15;
     }
     return;

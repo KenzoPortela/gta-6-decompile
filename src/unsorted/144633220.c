@@ -3,8 +3,8 @@
 #include "unsorted/144633220.h"
 #include "unsorted/140001000.h"
 #include "unsorted/140007210.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/140154070.h"
-#include "unsorted/1401774e0.h"
 #include "unsorted/1407d3f40.h"
 #include "unsorted/1414c57d0.h"
 #include "unsorted/142969ad0.h"
@@ -20,14 +20,15 @@
 
 void sub_144633220(void *a1, int32_t a2, void *a3, struct s_144633220_3 *a4)
 {
-    uint32_t v1, v3, v9, v12, v15;
+    uint32_t v1, v3, v9, v13, v16;
     struct s_144633220_32 *v2;
     struct s_144633220_33 *v4;
-    uint64_t v5, v10, v11, v14;
+    uint64_t v5, v11, v12, v15;
     struct s_144633220_34 *v6;
     struct s_145311de0_0 *v7;
     int32_t v8;
-    struct s_144633220_37 *v13;
+    void *v10, *v17;
+    struct s_144633220_37 *v14;
     uint128_t local_78;
     uint8_t local_68[16];
     uint8_t local_58[16];
@@ -62,22 +63,24 @@ void sub_144633220(void *a1, int32_t a2, void *a3, struct s_144633220_3 *a4)
         return;
     }
     v9 = *(uint32_u *)&g_14a95065c;
+    v10 = a1 + (int64_t)v8 * 96;
     sub_144ff9ee0(sub_145311de0(v7), local_58, 0);
-    sub_1414cab20(a1 + (int64_t)v8 * 96, local_58, v9, 100.0f, 0x42480000);
-    v10 = *(int32_u *)a3;
-    v11 = v10 + 1;
-    *(uint32_u *)(a1 + v10 * 96 + 60) = 0x3fc00000;
-    *(uint32_u *)a3 = v11;
-    if ((int32_t)v11 < a2) {
-        v12 = *(uint32_u *)(sub_145311de0(v7) + 72);
-        v13 = (struct s_144633220_37 *)sub_144f200a0(v12);
-        if (v13 != NULL) {
-            v14 = sub_1407d4540(v13->f0x9c_32);
-            if (v14 != 0) {
-                v15 = *(uint32_u *)&g_14a95065c;
-                local_78 = *(uint128_t *)(v14 + 112);
+    sub_1414cab20(v10, local_58, v9, 100.0f, 0x42480000);
+    v11 = *(int32_u *)a3;
+    v12 = v11 + 1;
+    *(uint32_u *)(a1 + v11 * 96 + 60) = 0x3fc00000;
+    *(uint32_u *)a3 = v12;
+    if ((int32_t)v12 < a2) {
+        v13 = *(uint32_u *)(sub_145311de0(v7) + 72);
+        v14 = (struct s_144633220_37 *)sub_144f200a0(v13);
+        if (v14 != NULL) {
+            v15 = sub_1407d4540(v14->f0x9c_32);
+            if (v15 != 0) {
+                v16 = *(uint32_u *)&g_14a95065c;
+                v17 = a1 + v12 * 96;
+                local_78 = *(uint128_t *)(v15 + 112);
                 sub_144dc3790(&local_78, local_68);
-                sub_1414cab20(a1 + v11 * 96, local_68, v15, 100.0f, 0x42480000);
+                sub_1414cab20(v17, local_68, v16, 100.0f, 0x42480000);
                 *(uint32_u *)a3 = *(uint32_u *)a3 + 1;
             }
         }

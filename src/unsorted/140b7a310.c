@@ -37,7 +37,7 @@ void sub_140b7a310(struct class_14665a9a0 *a1, struct s_140b7a470_1 *a2)
                 sub_14546c910(a1, v5);
                 return;
             }
-            if ((uint8_t)VCALL(v1, 6)(v1, 0, 0, local_1c)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 6))(v1, 0, 0, local_1c)   != 0) {
                 v5 = 4;
                 sub_14546c910(a1, v5);
                 return;
@@ -64,7 +64,7 @@ void sub_140b7a310(struct class_14665a9a0 *a1, struct s_140b7a470_1 *a2)
             VTCALL(v11, 11)(v1);
             return;
         }
-        if ((uint8_t)VTCALL(v11, 6)(v1, 0, 0, local_20)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VTCALL(v11, 6))(v1, 0, 0, local_20)   == 0) {
             return;
         }
     } else {

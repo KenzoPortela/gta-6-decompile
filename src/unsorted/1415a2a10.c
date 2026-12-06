@@ -47,8 +47,8 @@ float sub_1415a2b00(struct s_1415a2b00_0 *a1, struct s_1415a2b00_1 *a2)
     uint128_t v1, v2;
     float v3;
 
-    ((void (*)(FD_ANYARGS))sub_140d0ce50)(a1->f0x9c_32,   &v1);
-    ((void (*)(FD_ANYARGS))sub_140d0ce50)(a2->f0x9c_32,   &v2);
+    sub_140d0ce50(a1->f0x9c_32,   &v1);
+    sub_140d0ce50(a2->f0x9c_32,   &v2);
     if ((uint8_t)sub_1452e3590(a1, a2) != 0) {
         v3 = 0.0f;
     } else {

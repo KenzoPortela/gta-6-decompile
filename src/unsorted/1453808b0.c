@@ -3,10 +3,10 @@
 #include "unsorted/1453808b0.h"
 #include "unsorted/140007c20.h"
 
-uint128_t sub_1453808b0(struct s_1453808b0_0 *a1, float a2)
+void sub_1453808b0(struct s_1453808b0_0 *a1, float a2)
 {
     a1->f0x4c_32 = as_u32(a2);
-    return sub_1453808c0(a1);
+    sub_1453808c0(a1); return;
 }
 
 uint128_t sub_1453808c0(struct s_1453808c0_0 *a1)

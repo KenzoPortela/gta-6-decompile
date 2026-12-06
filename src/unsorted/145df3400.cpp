@@ -12,7 +12,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145858710.h"
 
-void sub_145df3400(void)
+int32_t sub_145df3400(void)
 {
     uint128_t v1, v2, v3, v5;
     uint64_t v4, v6;
@@ -20,17 +20,17 @@ void sub_145df3400(void)
     *(uint32_u *)&g_149a626f0 = 0x3f800000;
     *(uint32_u *)&g_149a62644 = 0;
     *(uint64_u *)&g_149a62650 = 0x3f800000;
-    *(uint64_u *)(((char *)((void *)&g_149a62650)) + 8) = 0;
+    *(uint64_u *)((void *)&g_149a62650 + 8) = 0;
     *(uint64_u *)&g_149a62690 = 0x3f800000;
-    *(uint64_u *)(((char *)((void *)&g_149a62690)) + 8) = 0;
+    *(uint64_u *)((void *)&g_149a62690 + 8) = 0;
     *(uint64_u *)&g_149a62660 = 0x3f80000000000000;
-    *(uint64_u *)(((char *)((void *)&g_149a62660)) + 8) = 0;
+    *(uint64_u *)((void *)&g_149a62660 + 8) = 0;
     *(uint64_u *)&g_149a626a0 = 0x3f80000000000000;
-    *(uint64_u *)(((char *)((void *)&g_149a626a0)) + 8) = 0;
+    *(uint64_u *)((void *)&g_149a626a0 + 8) = 0;
     *(uint64_u *)&g_149a62670 = 0;
-    *(uint64_u *)(((char *)((void *)&g_149a62670)) + 8) = 0x3f800000;
+    *(uint64_u *)((void *)&g_149a62670 + 8) = 0x3f800000;
     *(uint64_u *)&g_149a626b0 = 0;
-    *(uint64_u *)(((char *)((void *)&g_149a626b0)) + 8) = 0x3f800000;
+    *(uint64_u *)((void *)&g_149a626b0 + 8) = 0x3f800000;
     *(uint128_t *)&g_149a62680 = 0;
     *(uint128_t *)&g_149a626c0 = 0;
     v1 = rcpps(u128(0x4200000042000000, 0x4200000042000000));
@@ -49,5 +49,5 @@ void sub_145df3400(void)
     *(ptr_u *)&g_149a62730 = (void *)&g_146719cd0;
     *(uint16_u *)&g_149a62760 = 1;
     ((struct class_146719cd0 *)((struct class_146719cd0 *)&g_149a62730))->vf0();
-    atexit(sub_1441f6c70); return;
+    return atexit(sub_1441f6c70);
 }

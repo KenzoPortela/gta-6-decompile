@@ -42,7 +42,7 @@ void sub_14209b880(uint64_t a1, uint64_t a2)
                 *(uint64_u *)(g_1498c501c + v1) = 0xffffffff;
                 v1 = v1 + 32;
             } while (v1 != 924);
-            sub_1455db934(&g_1498c53a0);
+            sub_1455db934(&g_1498c53a0, 0, 255);
         }
     }
     *(uint64_u *)local_58 = 0x9c70;

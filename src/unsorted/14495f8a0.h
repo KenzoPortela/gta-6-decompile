@@ -88,11 +88,11 @@ struct s_140d2e760_0;
 struct s_14495fb50_0;
 
 int8_t sub_14495f8a0(struct s_14495f8a0_0 *a1, uint8_t a2, uint32_t a3, void *a4);
-void sub_14495f930(struct s_14495f930_0 *a1);
+int8_t sub_14495f930(struct s_14495f930_0 *a1);
 int8_t sub_14495f9d0(struct s_14495f9d0_0 *a1, uint8_t a2, uint32_t a3, void *a4);
-void sub_14495fa40(struct s_14495fa40_0 *a1);
+int8_t sub_14495fa40(struct s_14495fa40_0 *a1);
 int8_t sub_14495fae0(struct s_14495fae0_0 *a1, uint8_t a2, uint32_t a3, void *a4);
-void sub_14495fb50(struct s_14495fb50_0 *a1);
+int8_t sub_14495fb50(struct s_14495fb50_0 *a1);
 void *sub_14495fbf0(void *a1);
 
 #ifdef __cplusplus

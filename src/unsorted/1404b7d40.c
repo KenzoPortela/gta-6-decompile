@@ -22,18 +22,17 @@ int8_t sub_1404b7d40(struct s_1404b7df0_0 *a1, uint32_t a2, uint32_t a3, uint128
     return sub_1404b7df0(a1, a2, a3, local_3c, local_40, v1, v2);
 }
 
-uint128_t sub_1404b7dc0(uint128_t a1, void *a2, void *a3)
+void sub_1404b7dc0(uint128_t a1, void *a2, void *a3)
 {
     uint128_t v1;
 
-    if (!(as_f32((uint32_t)a1) >= 0.0f)) {
-        v1 = a1;
-    } else {
-        v1 = 0x7f7fffff;
+    v1 = v_select32x4((uint128_t)(uint32_t)-(int32_t)!(0.0f <= as_f32((uint32_t)a1)), u128(0xff7fffffff7fffff, 0xff7fffffff7fffff), a1);
+    if (as_f32((uint32_t)a1) >= 0.0f) {
+        a1 = 0x7f7fffff;
     }
-    *(uint32_u *)a2 = v_select32x4((uint128_t)(uint32_t)-(int32_t)!(0.0f <= as_f32((uint32_t)a1)), u128(0xff7fffffff7fffff, 0xff7fffffff7fffff), a1);
-    *(uint32_u *)a3 = v1;
-    return v1;
+    *(uint32_u *)a2 = v1;
+    *(uint32_u *)a3 = a1;
+    return;
 }
 
 int8_t sub_1404b7df0(struct s_1404b7df0_0 *a1, uint32_t a2, uint32_t a3, uint128_t a4, uint32_t a5, uint32_t a6, uint8_t a7)

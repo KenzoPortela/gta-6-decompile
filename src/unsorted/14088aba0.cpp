@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/14088aba0.h"
+#include "unsorted/140003fc0.h"
 #include "unsorted/140008d40.h"
 #include "unsorted/140008d70.h"
 #include "unsorted/140038160.h"
@@ -20,7 +21,7 @@
 #include "unsorted/1450f75c0.h"
 #include "unsorted/1450f7620.h"
 
-void class_1461d1130__vf3(uint64_t a1, uint64_t a2, struct s_14088aba0_2 *a3)
+struct s_1450f7570_16 *class_1461d1130__vf3(uint64_t a1, uint64_t a2, struct s_14088aba0_2 *a3)
 {
     struct s_14088aba0_32 *v1;
     struct class_14667ecf8 *v2;
@@ -32,8 +33,7 @@ void class_1461d1130__vf3(uint64_t a1, uint64_t a2, struct s_14088aba0_2 *a3)
     sub_14088ac00(v2, local_38);
     sub_1450f75c0(((void *)(a3->f0x0_64)));
     *(uint64_u *)a3->f0x0_64 = 0;
-    sub_1450f7570(*(uint64_u *)&local_38[16]);
-    return;
+    return (struct s_1450f7570_16 *)sub_1450f7570(*(uint64_u *)&local_38[16]);
 }
 
 void sub_14088ac00(struct class_14667ecf8 *a1, void *a2)

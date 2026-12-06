@@ -5,8 +5,8 @@
 #include "unsorted/1404caea0.h"
 #include "unsorted/140835770.h"
 
-void sub_142409d20(struct class_14662ba70 *a1)
+uint64_t sub_142409d20(struct class_14662ba70 *a1)
 {
     sub_140260fd0(a1, 1);
-    sub_1404cc7b0(a1); return;
+    return sub_1404cc7b0(a1);
 }

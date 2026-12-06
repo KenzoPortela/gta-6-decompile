@@ -61,8 +61,8 @@ struct s_1410c4be0_32;
 struct s_1410c4d90_1;
 
 void sub_1410c4aa0(struct s_1410c4aa0_0 *a1);
-void sub_1410c4ba0(struct class_1463fa420 *a1, uint32_t a2);
-void sub_1410c4be0(struct s_1410c4be0_0 *a1, uint32_t a2, uint32_t a3);
+uint64_t sub_1410c4ba0(struct class_1463fa420 *a1, uint32_t a2);
+uint64_t sub_1410c4be0(struct s_1410c4be0_0 *a1, uint32_t a2, uint32_t a3);
 void sub_1410c4cc0(uint64_t a1, struct s_1410c4cc0_1 *a2, struct s_1410c4cc0_2 *a3);
 void sub_1410c4d90(struct s_1410c4d90_0 *a1, struct s_1410c4d90_1 *a2, void *a3);
 

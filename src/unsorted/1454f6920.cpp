@@ -21,14 +21,14 @@ void class_1465b8540::vf5()
             if (v1 == v3) {
                 return;
             }
-            v4 = ((char *)(v4)) + 16;
+            v4 = v4 + 16;
         }
     }
     if ((uint32_t)v3 == v1) {
         return;
     }
     for (;;) {
-        v5 = *(ptr_u *)(((char *)(v2)) + ((uint64_t)(uint32_t)v3 << 4) + 8);
+        v5 = *(ptr_u *)(v2 + ((uint64_t)(uint32_t)v3 << 4) + 8);
         VCALL(v5, 5)(v5);
         for (;;) {
             v6 = (uint32_t)v3 + 1;
@@ -38,7 +38,7 @@ void class_1465b8540::vf5()
                 }
                 v3 = v6;
             } else {
-                if (*(uint64_u *)(((char *)(v2)) + ((uint64_t)v6 << 4)) != 0) break;
+                if (*(uint64_u *)(v2 + ((uint64_t)v6 << 4)) != 0) break;
                 v3 = v6;
             }
         }

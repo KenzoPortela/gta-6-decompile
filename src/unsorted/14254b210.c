@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14254b210.h"
 
-float sub_14254b210(void *a1, void *a2, float a3, float a4, uint32_t a5, uint32_t a6)
+void sub_14254b210(void *a1, void *a2, float a3, float a4, uint32_t a5, uint32_t a6)
 {
     float v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
 
@@ -20,5 +20,5 @@ float sub_14254b210(void *a1, void *a2, float a3, float a4, uint32_t a5, uint32_
     v12 = (v3 - v8) * f32_fma(0.5f, v10 * v10, v10 + 1.0f);
     *(float_u *)a1 = v11 + v1 + v12;
     *(float_u *)a2 = f32_fma(v12, v7, v11 * v6);
-    return v12;
+    return;
 }

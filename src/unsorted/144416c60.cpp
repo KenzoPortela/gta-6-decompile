@@ -32,7 +32,7 @@ int32_t class_14660bcf0::vf4(struct s_14004dc20_0 *a2)
     if (v4 == NULL) {
         return v1;
     }
-    v5 = (uint32_t)sub_145a0de60(((struct s_14000cce0_41 *)(v4->f0x18_64)), v3);
+    v5 = (uint32_t)sub_145a0de60(v4->f0x18_64, v3, 1);
     v6 = -v5;
     v7 = this->f0x22_8 == 0 ? v5 : (v6 < 0 ? v5 : v6);
     v8 = this->f0x21_8;

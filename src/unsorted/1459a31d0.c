@@ -7,12 +7,12 @@
 #include "unsorted/144d9dab0.h"
 #include "unsorted/144ea5b80.h"
 
-void sub_1459a31d0(void *a1)
+uint64_t sub_1459a31d0(void *a1)
 {
     sub_140004b40(&g_147446280);
     sub_1459a3210(*(uint64_u *)a1);
     *(uint64_u *)a1 = 0;
-    sub_144d9dab0(&g_147446280); return;
+    return sub_144d9dab0(&g_147446280);
 }
 
 void sub_1459a3210(void *a1)

@@ -2,6 +2,7 @@
 #include "imports.h"
 #include "unsorted/145a09750.h"
 #include "unsorted/140004380.h"
+#include "unsorted/14000c2b0.h"
 #include "unsorted/140da0070.h"
 #include "unsorted/140da0220.h"
 #include "unsorted/1413a1b50.h"
@@ -32,7 +33,7 @@
 #include "unsorted/145e71be0.h"
 #include "unsorted/145e71c40.h"
 
-void sub_145a09750(void)
+struct s_145a09b50_0 *sub_145a09750(void)
 {
     uint64_t v1;
 
@@ -95,6 +96,5 @@ void sub_145a09750(void)
     *(ptr_u *)&g_14abce390 = (void *)&g_149e4fe60;
     atexit(sub_1448187a0);
     sub_145a09b50(&g_149e4fe88, 1, sub_1448187c0, sub_1416e0b40, sub_1448187f0);
-    sub_145a09b50(&g_149e4fec8, 2, sub_144818870, sub_1416e0b30, sub_1448188a0);
-    return;
+    return (struct s_145a09b50_0 *)sub_145a09b50(&g_149e4fec8, 2, sub_144818870, sub_1416e0b30, sub_1448188a0);
 }

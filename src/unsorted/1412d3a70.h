@@ -106,10 +106,10 @@ extern uint64_t g_146c72f50;
 extern uint64_t g_14999b1f8;
 
 struct class_14659e650 *class_14655c390__vf1(void);
-void sub_1412d3cc0(struct s_1412d3d20_0 *a1, struct s_1412d3d20_1 *a2);
+uint64_t sub_1412d3cc0(struct s_1412d3d20_0 *a1, struct s_1412d3d20_1 *a2);
 struct s_1412d3cd0_0 *sub_1412d3cd0(struct s_1412d3cd0_0 *a1);
-int32_t sub_1412d3d00(struct s_1412d3d00_0 *a1);
-void sub_1412d3d20(struct s_1412d3d20_0 *a1, struct s_1412d3d20_1 *a2);
+void sub_1412d3d00(struct s_1412d3d00_0 *a1);
+uint64_t sub_1412d3d20(struct s_1412d3d20_0 *a1, struct s_1412d3d20_1 *a2);
 
 #ifdef __cplusplus
 }

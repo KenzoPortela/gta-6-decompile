@@ -98,7 +98,7 @@ void sub_140a56100(void *a1, uint32_t a2);
 void sub_140a56110(void *a1, uint32_t a2);
 void sub_140a56350(void *a1, void *a2);
 void sub_140a566e0(void *a1, void *a2);
-int32_t sub_140a56a70(struct s_140a56a70_0 *a1, uint32_t a2, uint8_t a3);
+void sub_140a56a70(struct s_140a56a70_0 *a1, uint32_t a2, uint8_t a3);
 
 #ifdef __cplusplus
 }

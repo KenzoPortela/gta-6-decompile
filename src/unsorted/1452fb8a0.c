@@ -32,7 +32,7 @@ void *sub_1452fb8a0(uint32_t a1, uint8_t a2)
     }
     v8 = *(uint64_u *)(*(uint64_u *)v7 + 128);
     if (v8 != (uint64_t)class_146399310__vf16) {
-        if ((uint8_t)((fn_t)v8)(v7, v8, v6, v1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))((fn_t)v8))(v7, v8, v6, v1)   == 0) {
             return v7;
         }
     } else if ((*(uint8_t *)(v7 + 0xb244) & 2) == 0) {

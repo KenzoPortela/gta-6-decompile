@@ -41,9 +41,9 @@ int32_t class_1466c66c0::vf27(int32_t a2, uint32_t a3)
 
 void class_1466c66c0::sub_1449a2a50()
 {
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
-    if ((uint8_t)sub_140acb400(((struct s_140acb0b0_0 *)(this))) == 0 && this->f0x260_64 != 0) {
-        sub_140acb490(((struct s_140acb0b0_0 *)(this)), this->f0x280_32);
+    sub_144ecf9d0(this);
+    if ((uint8_t)sub_140acb400(this) == 0 && this->f0x260_64 != 0) {
+        sub_140acb490(this, this->f0x280_32);
         sub_140acb6b0(*(uint32_u *)(this->f0x10_64 + 156));
     }
     sub_144ecf9b0(); return;

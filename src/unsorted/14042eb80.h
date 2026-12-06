@@ -11,9 +11,6 @@ extern "C" {
 #define s_14042f040_1 s_1400016d0_33
 #define s_14042f0f0_1 s_1400016d0_33
 #define s_14042f250_1 s_1400016d0_33
-#define s_14042f410_0 s_1400199d0_0
-#define s_14042f4a0_0 s_1400199d0_0
-#define s_14042fa70_0 s_1400199d0_0
 #define s_140430280_0 s_140215660_0
 #define s_14042f6d0_32 s_14042eb80_32
 #define s_14042eb80_33 s_14013b010_35
@@ -60,7 +57,7 @@ _Static_assert(sizeof(struct class_1463cb580_vtbl) == 144, "");
 #define FD_FIELDS_class_1463c6ea0 FD_FIELDS_class_1463c30a0
 struct class_1463c6ea0 { union { struct class_1463c6ea0_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463c6ea0 
 #ifdef __cplusplus
-int32_t vf166(struct s_140679050_1 *a2); int32_t vf170(); int32_t vf27(int32_t a2, uint32_t a3); int8_t vf168(); int8_t vf177(); int8_t vf19(uint128_t a2); int8_t vf21(); struct class_1463c6ea0 * ctor(uint64_t a2, uint64_t a3); struct class_1463c6ea0 * vf4(); uint64_t vf142(void *a2, void *a3); void vf12(struct s_140067360_1 *a2); void vf143(void *a2, void *a3); void vf169(struct s_1410d4f70_1 *a2); void vf172(uint64_t a2, void *a3); void vf173(float a2, uint128_t a3, void *a4); void vf178(struct s_140001550_33 *a2, struct s_140001550_33 *a3); void vf31();
+int32_t vf166(struct s_140679050_1 *a2); int32_t vf170(); int32_t vf27(int32_t a2, uint32_t a3); int8_t vf168(); int8_t vf169(struct s_1410d4f70_1 *a2); int8_t vf172(uint64_t a2, void *a3); int8_t vf177(); int8_t vf19(uint128_t a2); int8_t vf21(); struct class_1463c6ea0 * ctor(uint64_t a2, uint64_t a3); struct class_1463c6ea0 * vf4(); struct s_140661db0_33 * vf173(float a2, uint128_t a3, void *a4); struct s_141b75d90_16 * vf31(); uint64_t vf142(void *a2, void *a3); uint64_t vf143(void *a2, void *a3); uint64_t vf178(struct s_140001550_33 *a2, struct s_140001550_33 *a3); void vf12(struct s_140067360_1 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463c6ea0) == 2974, "");
@@ -210,7 +207,8 @@ struct s_14042fac0_3 {
         struct __attribute__((packed)) {
             uint32_t f0x0_32;
             uint32_t f0x4_32;
-            uint32_t f0x8_32;
+            uint8_t f0x8_8;
+            uint8_t _pad_0x9[3];
             uint8_t f0xc_8;
             uint8_t _pad_0xd[3];
             uint32_t f0x10_32;
@@ -228,16 +226,27 @@ struct s_14042fac0_3 {
             uint8_t f0x34_8;
             uint8_t _pad_0x35[3];
             uint8_t f0x38_8;
+            uint8_t _pad_0x39[183];
+            uint64_t f0xf0_64;
+            uint64_t f0xf8_64;
+            uint8_t _pad_0x100[83];
+            uint8_t f0x153_8;
+            uint8_t f0x154_8;
+            uint8_t _pad_0x155[39];
+            uint8_t f0x17c_8;
+            uint8_t _pad_0x17d[4];
+            uint8_t f0x181_8;
         };
         struct __attribute__((packed)) {
-            uint8_t _pad1_0x0[12];
+            uint8_t _pad1_0x0[8];
+            uint32_t f0x8_32;
             uint32_t f0xc_32;
             uint8_t _pad1_0x10[4];
             uint64_t f0x14_64;
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_14042fac0_3) == 57, "");
+_Static_assert(sizeof(struct s_14042fac0_3) == 386, "");
 struct s_1404303b0_0 {
     uint32_t f0x0_32;
     uint32_t f0x4_32;
@@ -250,6 +259,9 @@ struct s_1404303b0_0 {
     union { uint32_t f0x2c_32; float f0x2c_f32; };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1404303b0_0) == 48, "");
+#define s_14042f410_0 class_14633aab0
+#define s_14042f4a0_0 class_14633aab0
+#define s_14042fa70_0 class_14633aab0
 #define s_14042f6d0_0 class_1463c7440
 #define s_14042f450_0 class_146657060
 
@@ -272,11 +284,14 @@ struct s_14042f0f0_0;
 struct s_1400016d0_33;
 struct s_14042ec10_0;
 struct s_1400016d0_33;
-struct s_1400199d0_0;
+#define s_14042f410_0 class_14633aab0
+struct class_14633aab0;
 #define s_14042f450_0 class_146657060
 struct class_146657060;
-struct s_1400199d0_0;
-struct s_1400199d0_0;
+#define s_14042f4a0_0 class_14633aab0
+struct class_14633aab0;
+#define s_14042fa70_0 class_14633aab0
+struct class_14633aab0;
 struct s_140384900_35;
 struct s_14042fac0_3;
 struct s_140215660_0;

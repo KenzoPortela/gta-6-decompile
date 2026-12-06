@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/145e08c30.h"
 #include "unsorted/140001000.h"
-#include "unsorted/14001cc30.h"
 #include "unsorted/14002dec0.h"
 #include "unsorted/140080df0.h"
 #include "unsorted/14008e810.h"
@@ -23,7 +22,7 @@
 #include "unsorted/144f96a30.h"
 #include "unsorted/14584c290.h"
 
-void class_1465d4f60__vf1(uint64_t a1, struct s_145e08c30_1 *a2)
+uint64_t class_1465d4f60__vf1(uint64_t a1, struct s_145e08c30_1 *a2)
 {
     struct s_145e08c30_32 *v1;
     struct s_145e08c30_33 *v2;
@@ -34,13 +33,10 @@ void class_1465d4f60__vf1(uint64_t a1, struct s_145e08c30_1 *a2)
     uint32_t v7;
     struct s_145e08c30_37 *v8;
     uint8_t v9;
-    struct s_145e08c30_38 *v10;
-    struct s_145e08c30_39 *v11;
-    uint64_t v12;
 
     v1 = (struct s_145e08c30_32 *)sub_144f96a30(a2->f0x80_64);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (struct s_145e08c30_33 *)sub_141d0a7c0(v1->f0x10_64, v1->f0x18_64);
     if (v2 != NULL) {
@@ -53,7 +49,7 @@ void class_1465d4f60__vf1(uint64_t a1, struct s_145e08c30_1 *a2)
     }
     v4 = (struct s_145e08c30_35 *)sub_144e6ea00(a2, 0);
     if (v4 == NULL) {
-        return;
+        return (uint64_t)v4;
     }
     v5 = (struct s_145e08c30_36 *)sub_144dd7540(v4->f0x9c_32);
     if (v5 != NULL) {
@@ -80,15 +76,15 @@ void class_1465d4f60__vf1(uint64_t a1, struct s_145e08c30_1 *a2)
             sub_1403c4850(v6, v5->f0x4e4_32);
         }
     }
-    v10 = (struct s_145e08c30_38 *)sub_141b27590(v1->f0x10_64, v1->f0x18_64);
-    if (v10 != NULL) {
-        v11 = (struct s_145e08c30_39 *)sub_1404e2c40(v10->f0x48_32);
-        if (v11 != NULL) {
-            v12 = sub_1400f7490(v11->f0x9c_32);
-            if (v12 != 0) {
-                sub_1414955a0(v12 + 64, v4); return;
+    v1 = (struct s_145e08c30_32 *)sub_141b27590(v1->f0x10_64, v1->f0x18_64);
+    if (v1 != NULL) {
+        v1 = (struct s_145e08c30_32 *)sub_1404e2c40(*(uint32_u *)((void *)v1 + 72));
+        if (v1 != NULL) {
+            v1 = (struct s_145e08c30_32 *)sub_1400f7490(*(uint32_u *)((void *)v1 + 156));
+            if (v1 != NULL) {
+                return sub_1414955a0((void *)v1 + 64, v4);
             }
         }
     }
-    return;
+    return (uint64_t)v1;
 }

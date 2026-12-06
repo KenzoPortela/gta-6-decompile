@@ -14,7 +14,7 @@ struct s_141cfbdb0_0 *sub_141cfbdb0(struct s_141cfbdb0_0 *a1)
     uint32_t v4, v6;
 
     a1->f0x0_8 = 0;
-    *(v256_u *)(((char *)((void *)a1)) + 16) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)a1 + 16) = v256(0, 0, 0, 0);
     a1->f0x30_32 = 0;
     ((struct class_146376fc8 *)((struct class_146376fc8 *)((uint64_t)a1 + 64)))->ctor();
     ((struct class_146376fc8 *)((struct class_146376fc8 *)((uint64_t)a1 + 160)))->ctor();
@@ -86,12 +86,12 @@ struct s_141cfbdb0_0 *sub_141cfbdb0(struct s_141cfbdb0_0 *a1)
     a1->f0x18ec_32 = 0;
     a1->f0x18f0_8 = 0;
     a1->f0x18e8_16 = 0;
-    *(uint128_u *)(((char *)((void *)a1)) + 6360) = 0;
+    *(uint128_u *)((void *)a1 + 6360) = 0;
     a1->f0x18f8_64 = 0;
     a1->f0x18fe_64 = 0;
-    sub_14572ef10(((struct s_1410c65f0_0 *)(a1)));
+    sub_14572ef10(a1);
     if (a1->f0x20_32 <= 63) {
-        sub_14571fe80(((struct s_140196e10_32 *)(((char *)((void *)a1)) + 32)), 64);
+        sub_14571fe80((void *)a1 + 32, 64);
     }
     v1 = a1->f0x18d0_32;
     if (v1 > 63) {
@@ -106,7 +106,7 @@ struct s_141cfbdb0_0 *sub_141cfbdb0(struct s_141cfbdb0_0 *a1)
             v4 = a1->f0x18c8_32;
             v5 = v4 == 63 ? 0 : v4 + 1;
             v6 = v2 + 1;
-            *(uint8_t *)(((char *)((void *)a1)) + v5 + 6280) = v3;
+            *(uint8_t *)((void *)a1 + v5 + 6280) = v3;
             a1->f0x18c8_32 = v5;
             a1->f0x18d0_32 = v6;
             v2 = v6;
@@ -119,8 +119,8 @@ struct s_141cfbdb0_0 *sub_141cfbdb0(struct s_141cfbdb0_0 *a1)
 struct class_146376fc8 *class_146376fc8::ctor()
 {
     ((struct class_1466c7160 *)((struct class_1466c7160 *)this))->ctor();
-    this->vt = ((struct class_146376fc8_vtbl *)((void *)&g_146376fc8));
-    sub_145071840(((struct s_1400ff690_0 *)(((char *)((void *)this)) + 16)));
+    this->vt = (void *)&g_146376fc8;
+    sub_145071840((void *)this + 16);
     this->f0x50_16 = 0;
     this->f0x54_64 = 0x1ffff00000000;
     this->f0x5c_8 = 0;

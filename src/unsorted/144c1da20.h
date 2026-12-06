@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 
 void sub_144c1da20(void *a1, float a2, uint128_t a3);
-uint128_t sub_144c1da90(void *a1);
+void sub_144c1da90(void *a1);
 
 #ifdef __cplusplus
 }

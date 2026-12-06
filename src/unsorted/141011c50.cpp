@@ -38,7 +38,7 @@ void *class_146395200::sub_141011c50(struct s_140050480_36 *a2, void *a3)
         v4 = 0;
         v2 = 0.0f;
         do {
-            v5 = ((struct s_140466df0_32 *)(*(ptr_u *)(this->f0x18_64 + v3)));
+            v5 = *(ptr_u *)(this->f0x18_64 + v3);
             if (v5 == NULL) goto continue_b8;
             if ((uint8_t)sub_141011f20(v5, a2) != 0) {
                 v6 = (uint64_t)local_88 + ((uint64_t)((uint32_t)v4 >> 5) << 2) + 32;

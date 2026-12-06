@@ -19,8 +19,7 @@ void sub_14052f5c0(struct s_14052f5c0_0 *a1)
     }
     v3 = (struct s_14052f5c0_32 *)a1->f0x8_64;
     if (v3 != NULL) {
-        v4 = v3->f0x10_32;
-        v3->f0x10_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1); return;
         }

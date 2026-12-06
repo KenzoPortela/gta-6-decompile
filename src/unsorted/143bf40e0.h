@@ -53,6 +53,7 @@ extern "C" {
 #define s_143bf7a80_32 s_142c125a0_0
 #define s_143bf9960_36 s_143bf2a10_1
 #define s_143bf9960_35 s_143bf2ac0_1
+#define s_143bf40e0_16 s_14003d350_40
 #define s_143bf40e0_32 s_141f128f0_952
 #define s_143bf40e0_33 s_14003d350_40
 #define s_143bf40e0_34 s_141f128f0_952
@@ -672,7 +673,7 @@ int32_t sub_143bf9390(void *a1);
 void sub_143bf9620(struct s_143bf9620_0 *a1, struct s_143bf9620_1 *a2);
 void sub_143bf9720(struct s_143bf9720_0 *a1, int32_t a2);
 int32_t sub_143bf9960(struct s_143bf9960_0 *a1);
-void sub_143bf9f70(void *a1);
+uint64_t sub_143bf9f70(void *a1);
 __regs_t sub_143bfa000(struct s_143bfa000_0 *a1);
 void sub_143bfa290(void *a1);
 void sub_143bfa2b0(struct s_143bfa2b0_0 *a1, int32_t a2);

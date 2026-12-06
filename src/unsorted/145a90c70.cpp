@@ -23,18 +23,16 @@ void class_1462041f0::sub_145a90c70()
     *(uint64_u *)&local_28[8] = 0;
     *(uint32_u *)&local_28[16] = 0xffffffff;
     *(uint8_t *)&local_28[20] = 0;
-    sub_141d10750(((struct s_140001830_35 *)(local_28)));
+    sub_141d10750(local_28);
     return;
 }
 
-int32_t class_1462041f0::sub_145a90ce0()
+void class_1462041f0::sub_145a90ce0()
 {
-    uint32_t v1;
-
-    this->f0x10_32 = 0;
-    v1 = this->f0xc_32;
-    this->f0xc_32 = 0;
-    return v1;
+    struct class_1462041f0 *self = this;
+    self->f0x10_32 = 0;
+    (void)(atomic_xchg32((uint64_t)&self->f0xc_32, 0));
+    return;
 }
 
 int32_t sub_145a90cf0(int32_t a1)

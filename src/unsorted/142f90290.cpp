@@ -15,6 +15,6 @@ void class_1463b5c60::vf59()
     if (v1 == NULL) {
         return;
     }
-    ((void (*)(FD_ANYARGS))sub_142faf860)(this->f0x80_64,   &v2);
+    sub_142faf860(this->f0x80_64,   &v2);
     sub_141ff7bb0(v1, v2); return;
 }

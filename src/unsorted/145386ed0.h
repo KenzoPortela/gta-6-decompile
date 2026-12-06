@@ -10,7 +10,7 @@ extern "C" {
 
 extern uint8_t g_1471287fa;
 
-int8_t sub_145386ed0(void);
+void sub_145386ed0(void);
 void sub_145387110(void);
 void sub_145387180(void);
 

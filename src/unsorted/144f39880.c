@@ -13,13 +13,13 @@
 #include "unsorted/144f399e0.h"
 #include "unsorted/145026bd0.h"
 
-uint64_t sub_144f39880(uint64_t a1)
+void sub_144f39880(uint64_t a1)
 {
     void *v1;
     struct s_144f39880_32 *v2;
     struct s_144f39880_33 *v3;
-    uint64_t v4, v5, v14, v15;
-    uint8_t v6, v7, v9, v10, v16;
+    uint64_t v4, v5, v14;
+    uint8_t v6, v7, v9, v10;
     struct s_144f39880_34 *v8;
     struct s_144f39880_35 *v11;
     uint32_t v12, v13;
@@ -27,11 +27,11 @@ uint64_t sub_144f39880(uint64_t a1)
     v1 = (void *)(a1 & 0xfffffffffffffff0);
     v2 = (struct s_144f39880_32 *)sub_144e258f0(v1);
     if (v2 == NULL) {
-        return (uint64_t)v2;
+        return;
     }
     v3 = (struct s_144f39880_33 *)v2->f0x170_64;
     if (v3 == NULL) {
-        return (uint64_t)v2;
+        return;
     }
     v4 = *(uint64_u *)(*(uint64_u *)v1 + 288);
     if (v4 != (uint64_t)class_1462e6510__vf36) {
@@ -61,9 +61,6 @@ uint64_t sub_144f39880(uint64_t a1)
     v12 = (uint32_t)(((uint64_t)v1 - v11->f0x0_64) / v11->f0x8_32) << 2;
     v13 = *(uint32_u *)(*(uint64_u *)(g_14ab75fb0 + ((uint32_t)v10 << 4)) + ((uint64_t)(v12 >> 5) << 2)) >> ((uint8_t)v12 & 0x1f);
     v14 = (uint64_t)((((v13 & 4) >> 2) | (((v13 & 2) >> 1) | (v13 & 1))) == 0) * 9 + 1;
-    v15 = *(uint32_u *)&g_14abbef44;
-    v16 = (((uint32_t)(v15 % v14) == *(uint16_u *)(v1 + 248) % (uint16_t)v14) & v9) << 3;
-    v2 = (struct s_144f39880_32 *)(((v15 / v14) & 0xffffffffffffff00) | v16);
-    v3->f0x51c_8 = (v3->f0x51c_8 & 0xf7) | v16;
-    return (uint64_t)v2;
+    v3->f0x51c_8 = (v3->f0x51c_8 & 0xf7) | ((((uint32_t)(*(uint32_u *)&g_14abbef44 % v14) == *(uint16_u *)(v1 + 248) % (uint16_t)v14) & v9) << 3);
+    return;
 }

@@ -10,7 +10,7 @@ void class_146568d90::dtor()
     struct s_14503e5c0_0 *v1;
     struct s_14503e5c0_0 *v2;
 
-    this->vt = ((struct class_146568d90_vtbl *)((void *)&g_146568d90));
+    this->vt = (void *)&g_146568d90;
     v1 = (struct s_14503e5c0_0 *)this->f0x8_64;
     if (v1 != NULL) {
         sub_14503e5c0(v1);

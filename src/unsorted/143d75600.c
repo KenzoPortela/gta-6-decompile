@@ -8,7 +8,7 @@
 int8_t sub_143d75600(void)
 {
     sub_144fab4b0(1);
-    sub_1420180d0();
+    sub_1420180d0(1);
     sub_144da28d0(1);
     return 1;
 }

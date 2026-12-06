@@ -46,11 +46,11 @@ void class_1463cf580::vf7(struct s_140001440_32 *a2, uint64_t a3, uint64_t a4, u
     } else {
         *(uint64_u *)&local_118[8] = 2;
         *(uint64_u *)local_118 = 0x3f00000000000000;
-        sub_140e232d0(v4, 0xec17e58, 0, 0.0, 0, 0, ((uint64_t)(local_118)));
+        sub_140e232d0(v4, 0xec17e58, 0, 0.0, 0, 0, local_118);
         v5 = a2->f0x9c_32;
     }
     if (sub_144da10f0(v5) != 0) {
-        sub_140c8c270(((struct class_1461bf888 *)(local_1b8)));
+        sub_140c8c270(local_1b8);
         *(uint64_u *)local_1f8 = 0;
         *(uint64_u *)&local_1f8[8] = 0xeee0a2b6;
         *(uint8_t *)&local_1f8[16] = 1;
@@ -58,10 +58,10 @@ void class_1463cf580::vf7(struct s_140001440_32 *a2, uint64_t a3, uint64_t a4, u
         *(uint8_t *)&local_1f8[48] = 0;
         *(uint64_u *)local_1b8 = 0xffffffff0001ffff;
         *(uint32_u *)&local_1b8[8] = 0;
-        v6 = ((char *)((void *)a2)) + 112;
+        v6 = (void *)a2 + 112;
         local_218 = *(uint128_t *)v6;
         sub_144dc3790(&local_218, local_208);
-        if ((uint8_t)sub_142bf6fa0(local_208, 5.0f, ((struct s_140003c30_33 *)(local_1b8)), 0) != 0) {
+        if ((uint8_t)sub_142bf6fa0(local_208, 5.0f, local_1b8, 0) != 0) {
             local_228 = *(uint128_t *)v6;
             sub_144dc3790(&local_228, local_118);
             v7 = *(uint128_t *)&local_1b8[144];
@@ -71,11 +71,11 @@ void class_1463cf580::vf7(struct s_140001440_32 *a2, uint64_t a3, uint64_t a4, u
             *(uint8_t *)&local_1f8[48] = v1->f0x8_32 == 0;
             v10 = (struct s_1440eaaf0_0 *)sub_1405295a0(a2->f0x9c_32);
             if (v10 != NULL) {
-                sub_140c8c270(((struct class_1461bf888 *)(local_d8)));
+                sub_140c8c270(local_d8);
                 *(uint64_u *)&local_d8[160] = 0;
                 *(uint8_t *)&local_d8[168] = (*(uint8_t *)&local_d8[168] & 0xfc) + 1;
                 memcpy(local_118, local_1f8, 224);
-                sub_1440eaaf0(v10, ((struct s_1440eaaf0_1 *)(local_118)));
+                sub_1440eaaf0(v10, local_118);
             }
         }
     }

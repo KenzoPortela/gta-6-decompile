@@ -1,8 +1,8 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/142ccaca0.h"
+#include "unsorted/140007980.h"
 #include "unsorted/1400febc0.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/140ad6430.h"
 #include "unsorted/140d0bf40.h"
 #include "unsorted/144da10f0.h"
@@ -12,7 +12,7 @@
 #include "unsorted/144f9fd70.h"
 #include "unsorted/1458ae6e0.h"
 
-void sub_142ccaca0(struct s_142ccaca0_0 *a1)
+uint64_t sub_142ccaca0(struct s_142ccaca0_0 *a1)
 {
     uint32_t v1, v7, v8, v9;
     struct s_1458ae6e0_0 *v2;
@@ -33,10 +33,11 @@ void sub_142ccaca0(struct s_142ccaca0_0 *a1)
     }
     if (v6 == NULL) {
         if (a1->f0x9_8 != 1) {
-            return;
+            return (uint64_t)v6;
         }
-        if ((uint8_t)sub_144f474e0(v1, 0) != 0) {
-            return;
+        v6 = (struct s_142ccaca0_34 *)sub_144f474e0(v1, 0);
+        if ((uint8_t)(uint64_t)v6 != 0) {
+            return (uint64_t)v6;
         }
         if (v4 == 0) {
             v6 = (struct s_142ccaca0_34 *)sub_1400febc0(v5, v3->f0x660_64, 366, 1);
@@ -44,12 +45,12 @@ void sub_142ccaca0(struct s_142ccaca0_0 *a1)
             v6 = (struct s_142ccaca0_34 *)sub_144eb7510(v5, 366);
         }
         if (v6 == NULL) {
-            return;
+            return (uint64_t)v6;
         }
         do {
             v6 = (struct s_142ccaca0_34 *)v6->f0x18_64;
             if (v6 == NULL) {
-                return;
+                return (uint64_t)v6;
             }
         } while ((v6->f0xd0_32 & 0x7ff) != 207);
     } else {
@@ -67,16 +68,16 @@ void sub_142ccaca0(struct s_142ccaca0_0 *a1)
             }
         }
         if (a1->f0x9_8 != 1) {
-            return;
+            return (uint64_t)v6;
         }
         do {
             v6 = (struct s_142ccaca0_34 *)v6->f0x18_64;
             if (v6 == NULL) {
-                return;
+                return (uint64_t)v6;
             }
         } while ((v6->f0xd0_32 & 0x7ff) != 207);
     }
     v6->f0xa2a_8 = v6->f0xa2a_8 | 0x40;
     v6->f0xc4_8 = v6->f0xc4_8 | 8;
-    sub_1458ae6e0(v2); return;
+    return sub_1458ae6e0(v2);
 }

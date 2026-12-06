@@ -77,7 +77,7 @@ void *sub_1441f9900(void);
 void sub_1441f9990(void);
 void sub_1441f99b0(void *a1);
 void sub_1441f99c0(void);
-int8_t sub_1441f99d0(void);
+void sub_1441f99d0(void);
 void sub_1441f99f0(struct class_14637de80 *a1, uint32_t a2);
 void *sub_1441f9a20(void);
 void sub_1441f9ab0(struct s_1441f9ab0_0 *a1, struct class_14637de80 *a2, uint32_t a3);

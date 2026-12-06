@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_141cd7bf0_33 s_140003ab0_36
+#define s_141cd7bf0_33 s_140001140_32
 #define s_141cd7bf0_34 s_1400065c0_32
 #define s_141cd7bf0_35 s_140014250_35
 
@@ -43,7 +43,7 @@ extern uint32_t g_148d337f8;
 extern uint32_t g_148d337fc;
 extern uint8_t g_148d33a50[];
 
-void sub_141cd7bf0(void);
+int32_t sub_141cd7bf0(void);
 
 #ifdef __cplusplus
 }

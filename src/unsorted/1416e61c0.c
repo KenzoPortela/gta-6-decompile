@@ -90,7 +90,7 @@ int32_t sub_1416e61e0(struct s_1416e61e0_0 *a1, struct s_1416e61e0_1 *a2)
                             v13 = v_fsub32x4(local_98, local_48);
                             v14 = v_shuffle32x4(v_fmul32x4(v13, v13), 0, 0, 1, 2, 7);
                             v15 = v_fadd32x4(v_shuffle32x4(v14, v14, 0, 2, 4, 6), v_shuffle32x4(v14, v14, 1, 3, 5, 7));
-                            ((void (*)(FD_ANYARGS))sub_140377180)(v12,   &v16);
+                            sub_140377180(v12,   &v16);
                             v7 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v15, v15, 0, 2, 4, 6), v_shuffle32x4(v15, v15, 1, 3, 5, 7))) > as_f32((uint32_t)v16) * as_f32((uint32_t)v16) ? (uint32_t)0 : 12;
                         } else if ((uint32_t)sub_144dc06c0(a2->f0xc4_32) > 0x7530) {
                             v7 = 1;

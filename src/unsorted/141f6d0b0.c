@@ -9,12 +9,12 @@
 #include "unsorted/144e8b4f0.h"
 #include "unsorted/145384ee0.h"
 
-float sub_141f6d0b0(void)
+void sub_141f6d0b0(void)
 {
     void *v1, *v6;
     uint32_t v2, v4, v7;
     uint128_t v3, v5, v8, v9, v10, v11, v14;
-    float v12, v13, v15;
+    float v12, v13;
     uint8_t local_98[16];
     uint128_t local_88;
     uint8_t local_78[64];
@@ -46,9 +46,8 @@ float sub_141f6d0b0(void)
     v12 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v11, v11, 0, 2, 4, 6), v_shuffle32x4(v11, v11, 1, 3, 5, 7)));
     v13 = as_f32(rsqrtss(as_u32(v12)));
     v14 = sub_144e8f130(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v12), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v13 * v13 * v12, -0.5f, 0.5f), v13, v13) * v12), 0, 32), v8, v_shuffle32x4(v8, v8, 1, 1, 3, 3));
-    v15 = as_f32((uint32_t)v14) * *(float_u *)&g_14ab4626c;
-    *(float_u *)&g_14ab4626c = v15;
-    return v15;
+    *(float_u *)&g_14ab4626c = as_f32((uint32_t)v14) * *(float_u *)&g_14ab4626c;
+    return;
 }
 
 void sub_141f6d270(void)

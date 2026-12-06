@@ -32,28 +32,23 @@ extern "C" {
 #define s_1449073a0_0 s_14036ec40_0
 #define s_1449062d0_34 s_14039dc10_41
 #define s_144906630_35 s_14039dc10_41
-#define s_144904a90_40 s_1407f4f10_0
-#define s_144905010_39 s_1407f4f10_0
-#define s_1449065d0_32 s_1407f4f10_0
-#define s_1449076e0_32 s_1407f4f10_0
-#define s_1449076e0_33 s_1407f4f10_0
 #define s_144906c60_0 s_1448f5a30_0
 #define s_144907bb0_0 s_1448f5a30_0
 #define s_144908310_0 s_1448f5a30_0
 #define s_144908330_0 s_1448f5a30_0
-#define s_144903df0_33 s_140096f50_41
+#define s_144903df0_16 s_1410ab500_1
+#define s_144903df0_33 s_140096f50_37
 #define s_144903df0_34 s_140218410_32
-#define s_144903df0_36 s_1410ab500_1
-#define s_144903f00_33 s_140096f50_41
+#define s_144903f00_33 s_140096f50_37
 #define s_144903f00_34 s_140014250_35
 #define s_144903f00_35 s_140051bc0_1
-#define s_144903f90_34 s_140096f50_41
+#define s_144903f90_16 s_140036ff0_33
+#define s_144903f90_34 s_140096f50_37
 #define s_144903f90_35 s_140218410_32
-#define s_144903f90_36 s_140036ff0_33
 #define s_144904060_32 s_1400095e0_35
 #define s_144904060_33 s_1400095e0_35
 #define s_144904060_34 s_1400fabc0_1
-#define s_144904060_36 s_140096f50_41
+#define s_144904060_36 s_140096f50_37
 #define s_144904060_37 s_14001de10_33
 #define s_144904060_38 s_140036ff0_33
 #define s_144904060_40 s_140086830_45
@@ -110,6 +105,7 @@ extern "C" {
 #define s_144906d70_34 s_14053e3d0_0
 #define s_144906d70_35 s_14053e3d0_0
 #define s_144906d70_36 s_14053e3d0_0
+#define s_144907b40_16 s_14039dc10_80
 #define s_144907b40_34 s_140218410_32
 #define s_144907b40_35 s_14039dc10_80
 #define s_144907c80_33 s_140069d60_32
@@ -311,6 +307,8 @@ struct class_1466998a0;
 struct class_14669d880;
 struct s_14036ec00_0;
 struct s_14010ab40_32;
+struct s_1410ab500_1;
+struct s_140036ff0_33;
 struct s_144904060_1;
 struct s_144904610_2;
 struct s_1408bb260_34;
@@ -322,6 +320,8 @@ struct s_1448f5a30_0;
 struct s_14003bdc0_0;
 struct s_14003bdc0_0;
 
+extern const uint8_t g_14676ea08[];
+extern const uint8_t g_14676ea74[];
 extern uint64_t g_146dbefc0;
 
 uint64_t class_14669d880__vf16(void);
@@ -332,18 +332,18 @@ uint128_t sub_1449056d0(struct class_14669d880 *a1, uint32_t a2, struct s_144906
 void sub_144905e10(struct class_14669d880 *a1, uint32_t a2);
 void sub_1449061e0(struct class_14669d880 *a1, uint32_t a2, struct s_1449062d0_1 *a3);
 void sub_144906200(struct class_14669d880 *a1);
-void sub_1449062d0(struct class_14669d880 *a1, struct s_1449062d0_1 *a2);
+uint64_t sub_1449062d0(struct class_14669d880 *a1, struct s_1449062d0_1 *a2);
 uint64_t sub_1449063e0(struct class_14669d880 *a1, int32_t a2);
 void sub_144906440(struct class_14669d880 *a1, struct s_144e4e250_0 *a2, uint32_t a3);
 uint64_t sub_144906510(struct s_141011a90_0 *a1, uint32_t a2);
 uint64_t sub_144906530(uint32_t a1);
 uint64_t sub_144906550(struct s_144906550_0 *a1, uint32_t a2, uint32_t a3);
-uint128_t sub_144906580(struct class_14669d880 *a1);
-int32_t sub_1449065b0(struct class_14669d880 *a1);
+void sub_144906580(struct class_14669d880 *a1);
+void sub_1449065b0(struct class_14669d880 *a1);
 void *sub_1449065d0(struct class_14669d880 *a1);
 void sub_144906630(struct class_14669d880 *a1, struct class_146699460 *a2, struct s_144e4df70_0 *a3);
 void sub_144906a90(struct class_14669d880 *a1, void *a2);
-float sub_144906b20(struct class_14669d880 *a1, float a2);
+void sub_144906b20(struct class_14669d880 *a1, float a2);
 int8_t sub_144906b70(float a1);
 float sub_144906b80(void *a1, void *a2, void *a3, void *a4);
 float sub_144906c60(struct s_144906c60_0 *a1, float a2);
@@ -359,7 +359,7 @@ void sub_144907b40(struct class_14669d880 *a1);
 int32_t sub_144907bb0(struct s_144907bb0_0 *a1, struct class_146699460 *a2, uint32_t a3);
 struct class_14659e650 *class_14669bef0__vf1(void);
 float sub_144907c80(struct class_14669d880 *a1, struct class_1466998a0 *a2, uint64_t a3);
-uint128_t sub_144908310(struct s_144908310_0 *a1);
+void sub_144908310(struct s_144908310_0 *a1);
 int32_t sub_144908330(struct s_144908330_0 *a1, void *a2, void *a3, uint64_t a4);
 int8_t sub_1449083c0(uint32_t a1);
 

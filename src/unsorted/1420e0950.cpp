@@ -22,14 +22,14 @@ int32_t class_14661b1f0::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    v3 = sub_1452dd690(((struct s_14019bd30_0 *)(v2->f0x650_64)));
+    v3 = sub_1452dd690(v2->f0x650_64);
     if (v3 == 0) {
         return 0;
     }
     v4 = 0;
     for (;;) {
         v5 = (uint64_t)((uint32_t)v4 >> 5) << 2;
-        if ((*(uint32_u *)(((char *)((void *)this)) + v5 + 16) >> ((uint32_t)v4 & 0x1f)) & 1) break;
+        if ((*(uint32_u *)((void *)this + v5 + 16) >> ((uint32_t)v4 & 0x1f)) & 1) break;
         if ((uint32_t)v4 == 57) {
             return 0;
         }

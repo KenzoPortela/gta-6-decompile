@@ -7,16 +7,17 @@
 
 void sub_1416a9610(uint64_t a1, uint16_t a2)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     if (a2 == 0) {
         return;
     }
-    v1 = 48;
+    v1 = (uint64_t)a2 * 0xffffffffffffff30;
+    v2 = 48;
     for (;;) {
-        ((struct class_1466415c0 *)((struct class_1466415c0 *)(a1 + v1)))->dtor();
-        if ((uint64_t)a2 * 0xffffffffffffff30 + v1 != -160) {
-            v1 = v1 + 208;
+        ((struct class_1466415c0 *)((struct class_1466415c0 *)(a1 + v2)))->dtor();
+        if (v1 + v2 != -160) {
+            v2 = v2 + 208;
         } else {
             break;
         }

@@ -59,9 +59,9 @@ int32_t class_1465a4880::vf153()
         } else {
             sub_14501bda0(v7->f0x308_64, v7->f0x2a45_8, &local_50, v7->f0x2b58_16, v7->f0x2b5a_8);
             v8 = *(uint32_u *)&g_14a9b3f50;
-            v9 = sub_14501bc80(((struct s_140a04c00_0 *)(sub_14501bc50(((struct s_140384900_34 *)(local_50))))), v8) ^ u128(0x8000000080000000, 0x8000000080000000);
+            v9 = sub_14501bc80(sub_14501bc50(local_50), v8) ^ u128(0x8000000080000000, 0x8000000080000000);
             sub_14501bda0(v7->f0x308_64, v7->f0x2a45_8, &local_58, v7->f0x2b54_16, v7->f0x2b56_8);
-            v10 = sub_14501bc80(((struct s_140a04c00_0 *)(sub_14501bc50(((struct s_140384900_34 *)(local_58))))), v8);
+            v10 = sub_14501bc80(sub_14501bc50(local_58), v8);
             v11 = v_shuffle32x4(v_shuffle32x4(v10, v9, 0, 4, 1, 5), v10, 0, 1, -1, 4);
             v12 = v_shuffle32x4(v_fmul32x4(v11, v11), 0, 0, 1, 2, 7);
             v13 = v_fadd32x4(v_shuffle32x4(v12, v12, 0, 2, 4, 6), v_shuffle32x4(v12, v12, 1, 3, 5, 7));
@@ -69,14 +69,14 @@ int32_t class_1465a4880::vf153()
         }
     }
     v14 = v1->f0x9c_32;
-    v15 = *(uint32_u *)(((char *)(sub_144d9f7c0(v14))) + 20);
+    v15 = *(uint32_u *)(sub_144d9f7c0(v14) + 20);
     if ((uint8_t)sub_144f14c70(v15, 1) != 0) {
         return v4 != 0 ? (uint32_t)1 : 0;
     }
     if ((uint8_t)sub_144f14c70(v15, 2) != 0) {
         return v4 != 0 ? (uint32_t)1 : 0;
     }
-    v16 = (struct s_1440d8070_38 *)sub_144da6540(v14);
+    v16 = (struct s_1440d8070_38 *)sub_144da6540(v14, 2);
     if (v16 == NULL) {
         if (!(1.0f >= this->f0x4e0_f32)) {
             return v4 != 0 ? (uint32_t)2 : 0;
@@ -85,9 +85,9 @@ int32_t class_1465a4880::vf153()
     }
     v17 = (struct s_1440d8070_39 *)v16->f0x10b8_64;
     if (v17 != NULL) {
-        v18 = (struct s_140689410_0 *)sub_144eda820(v14);
+        v18 = (struct s_140689410_0 *)sub_144eda820(v14, 2);
         v19 = v17->f0xe0e_8;
-        if ((uint8_t)sub_1406893f0(v18) != 0 || v19 > 4) {
+        if ((uint8_t)sub_1406893f0(v18, 2)   != 0 || v19 > 4) {
             return v4 != 0 ? (uint32_t)2 : 0;
         }
         return v4 != 0 ? 2 - (uint32_t)!(this->f0x4e0_f32 >= 1.501f) : 0;

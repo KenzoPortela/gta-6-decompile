@@ -6,7 +6,7 @@
 
 int32_t sub_140f40b90(struct s_140f40b90_0 *a1)
 {
-    uint32_t v1, v3, v6;
+    int32_t v1, v3, v6;
     uint64_t v2, v4, v7, v8;
     struct s_140f40b90_32 *v5;
     uint8_t local_108[264];

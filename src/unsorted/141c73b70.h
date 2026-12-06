@@ -52,8 +52,8 @@ extern uint32_t g_149165aa4;
 
 void sub_141c73b70(struct s_141c73b70_0 *a1, struct s_141c73b70_1 *a2, uint32_t a3, uint16_t a4);
 void sub_141c73f60(struct s_141c73f60_0 *a1, int32_t a2, uint32_t a3);
-uint64_t sub_141c73fc0(struct s_141c73fc0_0 *a1, void *a2);
-int32_t sub_141c74010(struct s_141c74010_0 *a1, void *a2);
+void sub_141c73fc0(struct s_141c73fc0_0 *a1, void *a2);
+void sub_141c74010(struct s_141c74010_0 *a1, void *a2);
 void sub_141c741f0(struct s_141c741f0_0 *a1, uint32_t a2, uint32_t a3);
 
 #ifdef __cplusplus

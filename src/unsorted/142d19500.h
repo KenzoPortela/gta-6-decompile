@@ -36,7 +36,7 @@ _Static_assert(sizeof(struct s_142d19500_34) == 56, "");
 
 struct s_142d19500_2;
 
-void class_146376ea0__vf2(uint64_t a1, void *a2, struct s_142d19500_2 *a3);
+uint64_t class_146376ea0__vf2(uint64_t a1, void *a2, struct s_142d19500_2 *a3);
 
 #ifdef __cplusplus
 }

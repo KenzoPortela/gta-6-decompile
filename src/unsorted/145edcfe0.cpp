@@ -3,7 +3,7 @@
 #include "unsorted/145edcfe0.h"
 #include "unsorted/1406819e0.h"
 
-void class_146409f00::vf59(uint64_t a2, struct s_145edcfe0_2 *a3)
+int32_t class_146409f00::vf59(uint64_t a2, struct s_145edcfe0_2 *a3)
 {
     uint32_t v1;
 
@@ -19,5 +19,5 @@ void class_146409f00::vf59(uint64_t a2, struct s_145edcfe0_2 *a3)
             a3->f0x80_32 = v1;
         }
     }
-    return;
+    return v1;
 }

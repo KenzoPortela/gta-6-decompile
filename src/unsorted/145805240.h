@@ -3,7 +3,8 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_145805240_32 s_140096f50_48
+#define s_145805240_16 s_140096f50_44
+#define s_145805240_32 s_140096f50_44
 
 
 void sub_145805240(uint64_t a1);

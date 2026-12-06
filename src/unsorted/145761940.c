@@ -34,8 +34,8 @@ void sub_145761940(struct s_141472f50_0 *a1, int32_t a2, float a3)
     return;
 }
 
-int32_t sub_145761a30(void *a1, float a2, uint32_t a3)
+void sub_145761a30(void *a1, float a2, uint32_t a3)
 {
     *(float_u *)(a1 + ((uint64_t)a3 << 2) + 328) = a2;
-    return a3;
+    return;
 }

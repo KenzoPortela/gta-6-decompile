@@ -25,38 +25,37 @@ void sub_1407b7150(struct s_1407b7150_0 *a1)
     return;
 }
 
-void class_1465c2a30::vf6()
+void *class_1465c2a30::vf6()
 {
     uint32_t v1;
     struct s_1407b7180_32 *v2;
-    uint64_t v3;
+    void *v3, *v5;
     v256_t v4;
-    void *v5;
 
     v1 = this->f0x64_32;
-    if (__builtin_expect(!!(v1 != 0), 0)) {
+    if (v1 != 0) {
         v2 = ((struct s_14004cb50_0 *)(*(ptr_u *)(this->f0x68_64 + ((uint64_t)(v1 - 1) << 3))));
-        v3 = *(uint64_u *)(v2->f0x10_64 + ((uint64_t)(v2->f0xc_32 - 1) << 3)) + 96;
+        v3 = (void *)(*(uint64_u *)(v2->f0x10_64 + ((uint64_t)(v2->f0xc_32 - 1) << 3)) + 96);
     } else {
-        v3 = this->f0x10_64;
+        v3 = (void *)this->f0x10_64;
     }
     v4 = *(v256_u *)v3;
     v5 = (void *)this->f0x18_64;
-    *(v256_u *)(((char *)(v5)) + 32) = *(v256_u *)(v3 + 32);
+    *(v256_u *)(((char *)(v5)) + 32) = *(v256_u *)(((char *)(v3)) + 32);
     *(v256_u *)v5 = v4;
-    return;
+    return v3;
 }
 
 void sub_1407b71d0(struct s_1407b71d0_0 *a1)
 {
     int32_t v1;
-    int64_t v2;
+    int64_t v2, v7;
     uint64_t v3, v4;
     struct s_1407b71d0_32 *v5;
     void *v6;
 
     v1 = a1->f0x64_32 - 1;
-    if (__builtin_expect(!!(v1 <= -1), 1)) {
+    if (v1 <= -1) {
         return;
     }
     v2 = (uint64_t)(uint32_t)v1 + 1;
@@ -65,16 +64,17 @@ void sub_1407b71d0(struct s_1407b71d0_0 *a1)
         v4 = v2 << 3;
         v5 = ((struct s_1400c1000_0 *)(*(ptr_u *)(a1->f0x68_64 + v4 - 8)));
         sub_1406b73e0(v5);
-        if (__builtin_expect(!!(v5->f0xc_32 == 0), 0)) {
+        if (v5->f0xc_32 == 0) {
             sub_1456d9210(v5);
-            sub_144d9c130(((uint64_t)(v5)));
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v5, 24);
             v6 = (void *)(a1->f0x68_64 + v4);
             memmove(((char *)(v6)) - 8, v6, v3 + ((uint64_t)a1->f0x64_32 << 3));
             a1->f0x64_32 = a1->f0x64_32 - 1;
         }
-        if (v2 < 2) break;
-        v2 = v2 - 1;
         v3 = v3 + 8;
+        v7 = v2 - 1;
+        if (v2 < 2) break;
+        v2 = v7;
     }
     return;
 }

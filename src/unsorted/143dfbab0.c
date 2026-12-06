@@ -20,7 +20,7 @@ uint64_t sub_143dfbab0(void *a1)
     return sub_14088a550(v1->f0x2a8_64, v2, 0);
 }
 
-void sub_143dfbb00(struct s_143dfbb00_0 *a1)
+uint64_t sub_143dfbb00(struct s_143dfbb00_0 *a1)
 {
     uint64_t v1, v2, v3, v4, v5;
     uint64_t local_10;
@@ -38,5 +38,5 @@ void sub_143dfbb00(struct s_143dfbb00_0 *a1)
     }
     v5 = sub_143dfbab0(v1 + 8);
     *(uint64_u *)a1->f0x8_64 = v5;
-    return;
+    return v5;
 }

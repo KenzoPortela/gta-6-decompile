@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/140390af0.h"
 
-uint128_t sub_140390af0(void *a1, int32_t a2)
+void sub_140390af0(void *a1, int32_t a2)
 {
     uint128_t v1;
 
@@ -12,12 +12,12 @@ uint128_t sub_140390af0(void *a1, int32_t a2)
         if ((uint8_t)sub_140390b50() == 0 || *(int32_u *)&g_148d3be40 <= a2) {
             *(uint64_u *)a1 = 0x3f8000003f800000;
             *(uint64_u *)(a1 + 8) = 0x3f8000003f800000;
-            return u128(0x3f8000003f800000, 0x3f8000003f800000);
+            return;
         }
         v1 = *(uint128_t *)(g_148d3bde0 + ((uint64_t)(uint32_t)a2 << 4));
     }
     *(uint128_t *)a1 = v1;
-    return v1;
+    return;
 }
 
 int8_t sub_140390b50(void)

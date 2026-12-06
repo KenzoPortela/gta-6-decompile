@@ -33,20 +33,22 @@ void sub_1408d8310(struct s_1408d8310_0 *a1, void *a2)
 {
     uint32_t v1, v5;
     float v2, v3;
-    bool v4;
+    bool v4, v6, v7;
 
     v1 = *(uint32_u *)a2;
     *(uint32_u *)a2 = v1 | 3;
     v2 = a1->f0x4_f32;
     v3 = a1->f0x0_f32;
     v4 = f32_lessgreater(v2, 0.0f);
-    if (__builtin_expect(!!((v4 || f32_unordered(v2, 0.0f)) && v3 == 0.0f), 0)) {
+    if ((v4 || f32_unordered(v2, 0.0f)) && v3 == 0.0f) {
         v5 = 11;
     } else {
-        if (v4 || f32_unordered(v2, 0.0f)) {
+        v6 = f32_unordered(v2, 0.0f);
+        if (v4 || v6) {
             return;
         }
-        if (v3 == 0.0f) {
+        v7 = f32_unordered(v3, 0.0f);
+        if (!f32_lessgreater(v3, 0.0f) && !v7) {
             return;
         }
         v5 = 7;

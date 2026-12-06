@@ -45,7 +45,7 @@ extern uint32_t g_14a1e8508;
 int8_t sub_144a63490(struct s_144a63490_0 *a1);
 void sub_144a634e0(struct class_1466cd410 *a1);
 void sub_144a63610(struct class_1466cd410 *a1);
-void sub_144a63830(struct class_1466cd410 *a1);
+int64_t sub_144a63830(struct class_1466cd410 *a1);
 void sub_144a63870(uint32_t a1);
 int8_t sub_144a638b0(uint32_t a1);
 

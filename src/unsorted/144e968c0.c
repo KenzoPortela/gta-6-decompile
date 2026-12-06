@@ -16,7 +16,7 @@ void sub_144e968c0(struct s_144e968c0_0 *a1, void *a2)
 
     v1 = *(uint64_u *)(a1->f0x0_64 + 16);
     if (v1 != (uint64_t)class_1465e6020__vf2) {
-        v2 = (uint32_t)((fn_t)v1)(a1, a2, class_1465e6020__vf2);
+        v2 = ((uint32_t (*)(FD_ANYARGS))((fn_t)v1))(a1, a2, class_1465e6020__vf2);
     } else {
         v2 = a1->f0x1a_16;
     }
@@ -47,9 +47,9 @@ void sub_144e968c0(struct s_144e968c0_0 *a1, void *a2)
             }
             v6 = v6 + 1;
             v10 = f32_fma(v9->f0x18_f32, v9->f0x10_f32, v7);
+            v7 = v10;
             v5 = v5 + *(float_u *)(v9->f0x8_64 + 16);
             if ((uint32_t)v2 == (uint32_t)v6) break;
-            v7 = v10;
         }
     } else {
         if (v2 < 1) {

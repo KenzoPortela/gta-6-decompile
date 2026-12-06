@@ -16,14 +16,15 @@
 
 void sub_145ef97b0(struct class_14652e0f0 *a1)
 {
-    uint32_t v1;
+    uint32_t v1, v30;
     struct s_145ef97b0_32 *v2;
     uint128_t v3, v5, v7, v8, v9, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26,
         v27, v28;
     float v4, v6, v12;
     uint64_t v10, v11;
     struct s_14534beb0_0 *v29;
-    struct s_145302dc0_1 *v30;
+    void *v31;
+    struct s_145302dc0_1 *v32;
     uint128_t local_f8;
     uint128_t local_e8;
     uint128_t local_d8;
@@ -76,14 +77,16 @@ void sub_145ef97b0(struct class_14652e0f0 *a1)
         v9 = v_shuffle32x4(v_shuffle32x4(v28, v28, 0, 0, 6, 5), v_fsub32x4(v27, v26), 5, 1, -1, 3);
     }
     v29 = (struct s_14534beb0_0 *)a1->f0x3c0_64;
+    v30 = v1 - 3;
+    v31 = (void *)a1 + 640;
     if (v29 == NULL) {
-        v30 = NULL;
+        v32 = NULL;
     } else {
-        v30 = (struct s_145302dc0_1 *)sub_1401eddf0(v29);
+        v32 = (struct s_145302dc0_1 *)sub_1401eddf0(v29);
     }
     local_d8 = v9;
     local_e8 = v3;
-    sub_1443bb010((void *)a1 + 640, &local_e8, &local_d8, v30, v1 == 1, v1 - 3 < 2);
+    sub_1443bb010(v31, &local_e8, &local_d8, v32, v1 == 1, v30 < 2);
     sub_1451ba480(a1, 4);
     return;
 }

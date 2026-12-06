@@ -4,13 +4,14 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_140ae6fc0_0 s_140001440_32
-#define s_140ae6fc0_32 s_140096f50_50
-#define s_140ae6fc0_33 s_14002fbc0_0
+#define s_140ae6fc0_16 s_14002fbc0_0
+#define s_140ae6fc0_32 s_140096f50_46
 
 
 struct s_140001440_32;
+struct s_14002fbc0_0;
 
-void sub_140ae6fc0(struct s_140ae6fc0_0 *a1);
+struct s_140ae6fc0_16 *sub_140ae6fc0(struct s_140ae6fc0_0 *a1);
 
 #ifdef __cplusplus
 }

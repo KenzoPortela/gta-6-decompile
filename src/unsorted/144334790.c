@@ -40,13 +40,13 @@ void *sub_144334790(struct s_144334790_0 *a1, uint32_t a2)
             continue_1443347cb:
                 v4 = (struct s_144334790_32 *)v4->f0x1c0_64;
             } while (v4 != NULL);
-            if (v2) goto L_1443347fd;
+            if (v2) goto L_b11;
         }
         v5 = v1;
         v6 = a1->f0x17_8 == 0;
         goto L_b15;
     }
-L_1443347fd:
+L_b11:
     v7 = (uint32_t)sub_1400f6200(10);
     a1->f0x8_32 = v7;
     a1->f0x0_64 = sub_144f97130(v7 > -1 ? (uint64_t)(uint32_t)v7 << 3 : 0xffffffffffffffff);

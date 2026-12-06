@@ -11,7 +11,7 @@
 
 uint64_t sub_142277a30(struct s_142277a30_0 *a1, uint32_t a2, int32_t a3, uint32_t a4, uint16_t a5)
 {
-    uint16_t v1;
+    uint16_t v1, v10;
     uint64_t v2, v4;
     uint32_t v3, v7;
     struct s_142277a30_32 *v5;
@@ -59,7 +59,7 @@ uint64_t sub_142277a30(struct s_142277a30_0 *a1, uint32_t a2, int32_t a3, uint32
 L_b16:
     v6->f0x10_8 = v6->f0x10_8 | 0x20;
     v9 = (void *)v6 + ((int64_t)a3 << 1);
-    *(uint16_u *)v9 = *(uint16_u *)v9 + 1;
+    v10 = atomic_add16((uint64_t)v9, 1);
     if ((uint8_t)a4 == 0 || (v6->f0x10_8 & 0x10) != 0) {
         return (uint64_t)v6;
     }

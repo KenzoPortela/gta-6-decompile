@@ -7,11 +7,11 @@
 
 struct class_1463e2c50 *class_1463e2c50::ctor()
 {
-    this->vt = ((struct class_1463e2c50_vtbl *)((void *)&g_1463e2c50));
-    *(uint128_u *)(((char *)((void *)this)) + 8) = 0;
+    this->vt = (void *)&g_1463e2c50;
+    *(uint128_u *)((void *)this + 8) = 0;
     this->f0x18_32 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 32) = v256(0, 0, 0, 0);
-    sub_14100ae10(((char *)((void *)this)) + 64);
+    *(v256_u *)((void *)this + 32) = v256(0, 0, 0, 0);
+    sub_14100ae10((void *)this + 64);
     this->f0x68_64 = 0;
     this->f0x70_32 = 0;
     this->f0x88_64 = 0;

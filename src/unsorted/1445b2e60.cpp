@@ -27,16 +27,16 @@ void class_146637640::vf57(struct class_146631240 *a2)
     *(uint64_u *)&local_90[56] = 0xff0000003f800000;
     *(uint64_u *)&local_90[72] = 0;
     *(uint32_u *)&local_90[64] = 0;
-    sub_1414bf460(((struct s_1414bf460_0 *)(local_90)));
-    v1 = (uint32_t)sub_1406151a0(((void *)(a2->f0x18_64)));
+    sub_1414bf460(local_90);
+    v1 = (uint32_t)sub_1406151a0(a2->f0x18_64);
     v2 = 0;
     while (v1 != v2) {
-        sub_144594fe0(((struct class_146638da8 *)(local_90)), ((struct s_144594fe0_1 *)(sub_1445620d0(((void *)(a2->f0x10_64)), v2))));
+        sub_144594fe0(local_90, sub_1445620d0(a2->f0x10_64, v2));
         v2 = v2 + 1;
     }
     this->vt->vf87(this, local_90);
     *(ptr_u *)local_90 = (void *)&g_146638da8;
-    v3 = ((struct class_146568df0 *)(*(ptr_u *)&local_90[72]));
+    v3 = *(ptr_u *)&local_90[72];
     if (v3 != NULL) {
         sub_14503e5c0(v3);
     }

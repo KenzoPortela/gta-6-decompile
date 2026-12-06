@@ -21,7 +21,7 @@ struct s_1427ea470_1;
 
 extern uint32_t g_146916fe0;
 
-void class_1462ecc30__vf2(uint64_t a1, void *a2);
+void *class_1462ecc30__vf2(uint64_t a1, void *a2);
 void sub_1427ea500(void *a1);
 
 #ifdef __cplusplus

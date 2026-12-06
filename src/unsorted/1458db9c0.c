@@ -4,11 +4,12 @@
 #include "unsorted/141bf23b0.h"
 #include "unsorted/141bf23c0.h"
 
-uint64_t sub_1458db9c0(uint64_t a1)
+uint64_t sub_1458db9c0(void)
 {
+    uint64_t rcx;
     uint64_t v1;
 
-    v1 = sub_1458db9e0(a1);
+    v1 = sub_1458db9e0(rcx);
     return sub_141bf23b0((uint32_t)v1);
 }
 

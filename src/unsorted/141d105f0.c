@@ -25,7 +25,7 @@ int32_t sub_141d105f0(struct s_141d105f0_0 *a1)
                     sub_144d9c130(v6);
                 }
             continue_b6:
-                sub_144d9c130(v4);
+                sub_144d9c130(v4, 56);
                 v4 = v5;
             } while (v4 != NULL);
             v3 = a1->f0x8_32;

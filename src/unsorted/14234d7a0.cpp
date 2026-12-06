@@ -26,14 +26,13 @@ struct class_1461bcfd0 *class_1461bcfd0::deleting_dtor(uint32_t a2)
 
     self->f0xa8_64 = (uint64_t)&g_146316cb0;
     self->f0x198_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(((void *)(self->f0x1a8_64)));
+    sub_144fb0750(self->f0x1a8_64);
     v1 = (struct s_14234d7a0_32 *)self->f0xa0_64;
     if (v1 != NULL) {
-        v2 = ((char *)((void *)self)) + 128;
+        v2 = (void *)self + 128;
         local_28 = (uint64_t)v2;
-        v3 = (struct s_14234d7a0_32 *)self->f0xa0_64;
+        v3 = (struct s_14234d7a0_32 *)atomic_cas64((uint64_t)&self->f0xa0_64, (uint64_t)v1, 0);
         v4 = v1 == v3;
-        self->f0xa0_64 = v4 ? 0 : (uint64_t)v3;
         if ((uint64_t)v1 == (v4 ? (uint64_t)v1 : (uint64_t)v3)) {
             v5 = (struct s_1456c99f0_0 *)v1->f0x18_64;
             if (v5 != NULL) {
@@ -70,7 +69,7 @@ struct class_1461bcfd0 *class_1461bcfd0::deleting_dtor(uint32_t a2)
     }
     ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)self))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(self)));
+        sub_144d9c130(self, 184);
     }
     return self;
 }

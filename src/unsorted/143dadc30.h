@@ -19,7 +19,7 @@ struct s_140100720_32;
 extern uint8_t g_146c31f78[];
 
 void sub_143dadc30(struct s_143dadc30_0 *a1, struct s_143dadc30_1 *a2);
-void sub_143dadca0(struct s_143dadca0_0 *a1);
+uint64_t sub_143dadca0(struct s_143dadca0_0 *a1);
 
 #ifdef __cplusplus
 }

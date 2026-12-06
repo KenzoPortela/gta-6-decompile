@@ -11,9 +11,9 @@ void class_14652c0d8::ctor_2()
 {
     struct s_1452e2b10_0 *v1;
 
-    this->vt = ((struct class_14652c0d8_vtbl *)((void *)&g_14652c0d8));
-    sub_1452d5720(((struct s_14075e3e0_0 *)(this)));
-    sub_1452d56f0(((struct s_1404dfad0_0 *)(((char *)((void *)this)) + 144)));
+    this->vt = (void *)&g_14652c0d8;
+    sub_1452d5720(this);
+    sub_1452d56f0((void *)this + 144);
     this->f0x40_64 = 16;
     v1 = (struct s_1452e2b10_0 *)this->f0x20_64;
     if (v1 != NULL) {

@@ -23,12 +23,12 @@ uint64_t sub_14081b9b0(struct s_14081b9b0_0 *a1, struct s_14081b9b0_1 *a2)
 {
     struct s_14081b9b0_32 *v1;
     struct s_14081b9b0_33 *v2;
-    uint8_t v3;
+    uint8_t v3, v15;
     uint64_t v4, v5, v6, v9, v10, v11, v14;
     struct s_14081b9b0_34 *v7;
     struct s_14081b9b0_1 *v8, *v12;
     struct class_14633d530 *v13;
-    struct s_1420a2320_0 *v15;
+    struct s_1420a2320_0 *v16;
     uint64_t local_38;
     uint64_t local_30;
 
@@ -73,14 +73,15 @@ uint64_t sub_14081b9b0(struct s_14081b9b0_0 *a1, struct s_14081b9b0_1 *a2)
         v13 = (struct class_14633d530 *)sub_144fac3c0(((struct class_1461ecb50 *)(sub_144fc99c0(0, 0))), 80, 16);
     }
     v14 = a1->f0x10_64 + 168;
+    v15 = (uint32_t)1 << (v3 & 0x1f);
     ((struct class_1462fe9d0 *)((struct class_1462fe9d0 *)v13))->ctor_2();
-    v13->f0x10_8 = (uint32_t)1 << (v3 & 0x1f);
+    v13->f0x10_8 = v15;
     v13->vt = ((struct class_14633d530_vtbl *)((void *)&g_14633d530));
     v13->f0x20_64 = (uint64_t)&g_14abcd7b8;
     ((struct class_146501850 *)((struct class_146501850 *)((uint64_t)v13 + 40)))->ctor_8(v12->f0x10_32, ((void *)(v12->f0x20_64)), v13);
-    v15 = ((struct s_1420a2320_0 *)(*(ptr_u *)(((char *)(sub_145121f70())) + 120)));
-    v13->f0x40_64 = (uint64_t)v15;
+    v16 = ((struct s_1420a2320_0 *)(*(ptr_u *)(((char *)(sub_145121f70())) + 120)));
+    v13->f0x40_64 = (uint64_t)v16;
     v13->f0x48_64 = v14;
-    sub_1420a2320(v15, v13);
+    sub_1420a2320(v16, v13);
     return (uint64_t)&v13->f0x20_64;
 }

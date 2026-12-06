@@ -62,7 +62,7 @@ void sub_1406d7c30(struct s_1406d7c30_0 *a1);
 void sub_1406d7dd0(struct s_1406d7dd0_0 *a1);
 int32_t sub_1406d7e20(struct s_1406d7e20_0 *a1, void *a2);
 void sub_1406d81c0(struct s_1406d81c0_0 *a1);
-int32_t sub_1406d8290(struct s_1406d8290_0 *a1, int32_t a2);
+void sub_1406d8290(struct s_1406d8290_0 *a1, int32_t a2);
 
 #ifdef __cplusplus
 }

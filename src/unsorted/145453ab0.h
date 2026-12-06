@@ -38,7 +38,6 @@ struct s_145453bc0_33 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_145453bc0_33) == 52, "");
 #define s_145453ab0_16 class_1462e3fe0
-#define s_145453ab0_32 class_1462e3fe0
 
 struct class_1462e3fe0;
 struct s_140a5dae0_1;
@@ -49,7 +48,7 @@ struct s_140a5db50_1;
 struct s_1400016d0_33;
 
 struct s_145453ab0_16 *sub_145453ab0(uint32_t a1, struct s_140a5dae0_1 *a2, uint32_t a3);
-void class_1462e3fe0__vf6(struct class_1462e3fe0 *self, struct s_145453b50_1 *a2, struct s_140a5dde0_2 *a3, uint32_t a4, uint64_t a5);
+int32_t class_1462e3fe0__vf6(struct class_1462e3fe0 *self, struct s_145453b50_1 *a2, struct s_140a5dde0_2 *a3, uint32_t a4, uint64_t a5);
 void sub_145453bc0(struct s_145453bc0_0 *a1);
 
 #ifdef __cplusplus

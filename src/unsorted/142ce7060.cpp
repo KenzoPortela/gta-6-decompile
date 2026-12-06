@@ -21,8 +21,8 @@ void class_14635a030::vf19(struct s_142ce7060_1 *a2)
     uint64_t v8, v9;
     uint8_t local_29;
 
-    v1 = (struct s_142ce7060_32 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0x8_32);
-    v2 = (struct s_142ce7060_33 *)sub_144e6ea00(((struct s_14004dc20_0 *)(a2)), this->f0xc_32);
+    v1 = (struct s_142ce7060_32 *)sub_144e6ea00(a2, this->f0x8_32);
+    v2 = (struct s_142ce7060_33 *)sub_144e6ea00(a2, this->f0xc_32);
     if (((v2 == NULL) | (v1 == NULL)) != 0) {
         return;
     }

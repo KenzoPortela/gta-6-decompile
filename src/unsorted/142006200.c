@@ -3,7 +3,7 @@
 #include "unsorted/142006200.h"
 #include "unsorted/14002fb50.h"
 #include "unsorted/14004ca20.h"
-#include "unsorted/1403c9470.h"
+#include "unsorted/1401bd0b0.h"
 #include "unsorted/1404246d0.h"
 #include "unsorted/14046ac80.h"
 #include "unsorted/1406292b0.h"
@@ -12,10 +12,9 @@
 #include "unsorted/145298460.h"
 #include "unsorted/1456c25e0.h"
 
-uint64_t sub_142006200(struct s_142006200_0 *a1, uint8_t a2, uint32_t a3)
+void sub_142006200(struct s_142006200_0 *a1, uint8_t a2, uint32_t a3)
 {
-    uint64_t v1, v4, v5, v7, v10, v11, v13, v16, v17, v19, v22, v23, v24, v26, v27, v28, v30, v31, v32,
-        v34;
+    uint64_t v1, v4, v5, v7, v10, v11, v13, v16, v17, v19, v22, v23, v24, v26, v27, v28, v30, v31, v32;
     struct s_142006200_32 *v2;
     uint8_t v3, v9, v15, v21, v25, v29, v33;
     struct s_142006200_34 *v6;
@@ -24,7 +23,7 @@ uint64_t sub_142006200(struct s_142006200_0 *a1, uint8_t a2, uint32_t a3)
     struct s_140426f90_0 *v14;
     struct s_142006200_36 *v18;
     void *v20;
-    struct s_142006200_33 *v35;
+    struct s_142006200_33 *v34;
     uint8_t local_3c[4];
     uint8_t local_38[4];
     uint8_t local_34[4];
@@ -124,7 +123,7 @@ uint64_t sub_142006200(struct s_142006200_0 *a1, uint8_t a2, uint32_t a3)
         }
     }
     if ((uint8_t)a3 == 0) {
-        return v1;
+        return;
     }
     v21 = a1->f0x33c_8;
     if (v21 != (uint8_t)v1) {
@@ -203,22 +202,16 @@ uint64_t sub_142006200(struct s_142006200_0 *a1, uint8_t a2, uint32_t a3)
     }
     v33 = a1->f0x384_8;
     if (v33 == (uint8_t)v1) {
-        return v1;
+        return;
     }
     a1->f0x384_8 = v1;
-    v34 = sub_144da4370(((uint64_t)v2 & 0xffffffffffffff00) | a1->f0x37b_8);
-    if ((uint8_t)v34 == 0) {
-        v1 = v34;
-    } else {
-        v35 = (struct s_142006200_33 *)a1->f0x370_64;
-        if (v35 == NULL) {
-            v1 = (uint64_t)v35;
-        } else {
-            v1 = sub_140424b00(v35->f0x11f_8, (uint8_t)v1, v33);
-            if ((uint8_t)v1 != 0) {
-                v1 = sub_1456c25e0((void *)a1 + 880);
+    if ((uint8_t)sub_144da4370(((uint64_t)v2 & 0xffffffffffffff00) | a1->f0x37b_8) != 0) {
+        v34 = (struct s_142006200_33 *)a1->f0x370_64;
+        if (v34 != NULL) {
+            if ((uint8_t)sub_140424b00(v34->f0x11f_8, (uint8_t)v1, v33) != 0) {
+                sub_1456c25e0((void *)a1 + 880);
             }
         }
     }
-    return v1;
+    return;
 }

@@ -35,14 +35,14 @@ int8_t class_1465f7f30::vf14(uint32_t a2, void *a3)
             v4 = *(ptr_u *)&g_14ab73aa0;
             v5 = *(uint32_u *)&g_14ab73a88;
             v6 = (uint64_t)this + ((int64_t)v3 << 1) + 180;
-            sub_1451e15a0(((void *)(*(uint16_u *)v6 * v5 + *(uint64_u *)(((char *)(v4)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8))));
+            sub_1451e15a0(*(uint16_u *)v6 * v5 + *(uint64_u *)(v4 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8));
             v7 = *(v256_u *)a3;
-            v8 = *(v256_u *)(((char *)(a3)) + 32);
-            v9 = (void *)(*(uint16_u *)v6 * v5 + *(uint64_u *)(((char *)(v4)) + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8));
-            *(v256_u *)&local_98[52] = *(v256_u *)(((char *)(a3)) + 52);
+            v8 = *(v256_u *)(a3 + 32);
+            v9 = (void *)(*(uint16_u *)v6 * v5 + *(uint64_u *)(v4 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8));
+            *(v256_u *)&local_98[52] = *(v256_u *)(a3 + 52);
             *(v256_u *)&local_98[32] = v8;
             *(v256_u *)local_98 = v7;
-            v10 = sub_144ddab50(((struct class_1465f7e20 *)(v9)), a2, ((struct s_144ddab50_2 *)(local_98)));
+            v10 = sub_144ddab50(v9, a2, local_98);
             v11 = v3 + 1;
             v2 = v2 + ((uint8_t)v10 ^ 1);
             if (v11 >= this->f0x104_32) break;
@@ -53,12 +53,12 @@ int8_t class_1465f7f30::vf14(uint32_t a2, void *a3)
         v2 = 0;
         do {
             v13 = *(v256_u *)a3;
-            v14 = *(v256_u *)(((char *)(a3)) + 52);
-            v15 = (void *)(*(uint16_u *)(((char *)((void *)this)) + ((int64_t)(int32_t)v12 << 1) + 180) * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8));
-            *(v256_u *)&local_98[32] = *(v256_u *)(((char *)(a3)) + 32);
+            v14 = *(v256_u *)(a3 + 52);
+            v15 = (void *)(*(uint16_u *)((void *)this + ((int64_t)(int32_t)v12 << 1) + 180) * *(uint32_u *)&g_14ab73a88 + *(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)this->f0x7e_8 * 0x8ad0 + 0x8ab8));
+            *(v256_u *)&local_98[32] = *(v256_u *)(a3 + 32);
             *(v256_u *)local_98 = v13;
             *(v256_u *)&local_98[52] = v14;
-            v16 = sub_144ddab50(((struct class_1465f7e20 *)(v15)), a2, ((struct s_144ddab50_2 *)(local_98)));
+            v16 = sub_144ddab50(v15, a2, local_98);
             v17 = v12 + 1;
             v2 = v2 + ((uint8_t)v16 ^ 1);
             v12 = v17;

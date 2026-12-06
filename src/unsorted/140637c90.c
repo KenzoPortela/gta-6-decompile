@@ -6,9 +6,9 @@
 
 uint64_t sub_140637c90(struct s_140637c90_0 *a1)
 {
-    uint64_t v1, v3, v4;
+    uint64_t v1, v3, v4, v5;
     uint32_t v2;
-    void *v5;
+    void *v6;
 
     v1 = sub_140637cf0(a1->f0x10_64);
     if ((uint8_t)v1 == 0) {
@@ -18,15 +18,16 @@ uint64_t sub_140637c90(struct s_140637c90_0 *a1)
     if (v2 == 0) {
         v3 = 0;
     } else {
-        v4 = 0;
+        v4 = ((uint64_t)v2 << 3) - 8;
+        v5 = 0;
         for (;;) {
-            v5 = *(ptr_u *)((void *)a1 + v4 + 232);
-            v3 = VCALL(v5, 18)(v5);
+            v6 = *(ptr_u *)((void *)a1 + v5 + 232);
+            v3 = VCALL(v6, 18)(v6);
             if ((uint8_t)v3 != 0) {
                 return v3;
             }
-            if (((uint64_t)v2 << 3) - 8 != v4) {
-                v4 = v4 + 8;
+            if (v4 != v5) {
+                v5 = v5 + 8;
             } else {
                 break;
             }

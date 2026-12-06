@@ -50,7 +50,7 @@ struct class_146526630;
 
 extern const uint8_t g_146526630[];
 
-void sub_143a79ab0(uint64_t a1, uint64_t a2);
+int32_t sub_143a79ab0(uint64_t a1, uint64_t a2);
 
 #ifdef __cplusplus
 }

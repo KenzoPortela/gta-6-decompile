@@ -3,15 +3,15 @@
 #include "unsorted/1413e86c0.h"
 #include "unsorted/140004ce0.h"
 
-void sub_1413e86c0(struct s_1413e86c0_0 *a1)
+int32_t sub_1413e86c0(struct s_1413e86c0_0 *a1)
 {
     struct s_1413e86c0_32 *v1;
-    uint64_t v2;
+    int64_t v2;
 
     v1 = (struct s_1413e86c0_32 *)a1->f0x0_64;
     v2 = sub_1413e86f0(*(uint32_u *)v1->f0x0_64, v1->f0x8_32);
     *(uint64_u *)a1->f0x8_64 = (int32_t)v2;
-    return;
+    return v2;
 }
 
 int32_t sub_1413e86f0(int32_t a1, int32_t a2)

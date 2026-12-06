@@ -26,7 +26,7 @@ int8_t sub_144201620(struct s_144201620_0 *a1, float a2, void *a3)
             v9 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
             v10 = v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7));
             v11 = ((fn_t)v2)(v6 ^ u128(0x8000000080000000, 0x8000000080000000), v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7)), v6);
-            sub_14037fea0(a1->f0x30_64 + 288, local_e8);
+            sub_14037fea0(a1->f0x30_64 + 288);
             v12 = *(uint32_u *)local_e8;
             v13 = *(uint32_u *)&local_e8[32];
             v14 = v_shuffle32x4(v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)), (uint128_t)*(uint32_u *)&local_e8[24], 0, 4, -1, -1);

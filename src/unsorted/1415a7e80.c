@@ -18,12 +18,15 @@ void sub_1415a7e80(struct s_1415a7e80_0 *a1)
 
 void sub_1415a7ec0(struct s_1415a7ec0_0 *a1, struct s_1415a7ec0_1 *a2)
 {
+    uint32_t v1;
+
     if (a1->f0x10_32 == a2->f0x0_32 && a1->f0x14_32 == a2->f0x4_32) {
         if (a1->f0x18_32 == a2->f0x8_32) {
             return;
         }
     }
-    a1->f0x18_32 = a2->f0x8_32;
+    v1 = a2->f0x8_32;
+    a1->f0x18_32 = v1;
     a1->f0x10_64 = a2->f0x0_64;
-    sub_1415a7f00(a1->f0x8_64 & 0xfffffffffffffff0, (void *)a1 + 16); return;
+    sub_1415a7f00(a1->f0x8_64 & 0xfffffffffffffff0, (void *)a1 + 16, (uint8_t)v1); return;
 }

@@ -31,7 +31,7 @@ uint64_t sub_1419379a0(struct class_146629100 *a1)
     if (*(uint8_t *)&g_14aa31c52 == 1) {
         v1 = a1->f0x62c_32;
         if (v1 != 0) {
-            v2 = (void *)sub_144e7e0f0(((struct s_140258b20_0 *)(sub_144ddb100(0))), v1, 14);
+            v2 = (void *)sub_144e7e0f0(sub_144ddb100(0), v1, 14);
             a1->f0x62c_32 = 0;
             if (v2 != NULL) {
                 return (uint64_t)v2;
@@ -45,7 +45,7 @@ uint64_t sub_1419379a0(struct class_146629100 *a1)
                 return (uint64_t)v2;
             }
         }
-        return ((uint64_t)(sub_144e7e0f0(((struct s_140258b20_0 *)(sub_144ddb100(0))), 0xa882c8b0, 14)));
+        return sub_144e7e0f0(sub_144ddb100(0), 0xa882c8b0, 14);
     }
     return 0;
 }

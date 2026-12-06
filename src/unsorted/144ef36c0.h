@@ -179,7 +179,7 @@ int32_t sub_144ef36c0(struct s_144ef36c0_0 *a1);
 void sub_144ef3720(struct s_144ef3720_0 *a1, struct s_144ef3720_1 *a2);
 void sub_144ef3e10(struct s_144ef3e10_0 *a1, uint32_t a2);
 void *sub_144ef3e20(struct s_144ef3e20_0 *a1);
-int8_t sub_144ef3ec0(struct s_144ef3ec0_0 *a1, float a2);
+void sub_144ef3ec0(struct s_144ef3ec0_0 *a1, float a2);
 int32_t sub_144ef3ee0(struct s_144ef3ee0_0 *a1);
 int8_t sub_144ef3f80(struct s_144ef3f80_0 *a1);
 int8_t sub_144ef3fc0(uint16_t a1);

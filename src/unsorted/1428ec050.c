@@ -79,7 +79,7 @@ void sub_1428ec130(void)
         sub_1428ec050(v1);
         v2 = *(uint64_u *)&g_14ab6cc68;
         if (v2 != 0) {
-            sub_144d9c130(v2);
+            sub_144d9c130(v2, 64);
         }
         *(uint64_u *)&g_14ab6cc68 = 0;
     }

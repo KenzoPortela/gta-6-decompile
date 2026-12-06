@@ -10,12 +10,12 @@
 #include "unsorted/145003f30.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_140986ae0(struct s_140986af0_0 *a1)
+uint64_t sub_140986ae0(struct s_140986af0_0 *a1)
 {
-    sub_140986af0(a1); return;
+    return sub_140986af0(a1);
 }
 
-void sub_140986af0(struct s_140986af0_0 *a1)
+uint64_t sub_140986af0(struct s_140986af0_0 *a1)
 {
     void *v1;
     uint64_t v2;
@@ -34,5 +34,5 @@ void sub_140986af0(struct s_140986af0_0 *a1)
     }
     sub_140369a50(*(uint64_u *)v2, 20);
     sub_145004160();
-    sub_14011f860(); return;
+    return sub_14011f860();
 }

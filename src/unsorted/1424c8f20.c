@@ -11,10 +11,10 @@ int32_t sub_1424c8f20(struct s_1424c8f20_0 *a1)
 {
     uint32_t v1;
     void *v2, *v3, *v5;
-    uint64_t v4;
+    uint64_t v4, v8;
     struct s_1424c8f20_33 *v6;
     struct s_1424c8f20_35 *v7;
-    uint16_t v8;
+    uint16_t v9;
 
     if (a1 == NULL) {
         return 0;
@@ -38,11 +38,12 @@ int32_t sub_1424c8f20(struct s_1424c8f20_0 *a1)
     if (v7 == NULL) {
         return 0;
     }
+    v8 = v4 >> 32;
     if ((uint16_t)(v4 >> 32) == 0xfffe || v7->f0x10_8 != 6) {
         return sub_14509bdf0(v4, a1->f0x1c_32);
     }
-    v8 = (uint16_t)sub_1403dc2f0(v6, v4 >> 32);
-    if (v8 == 0xffff || v8 >= v7->f0x9a_16 || *(uint64_u *)(v7->f0x70_64 + ((uint64_t)v8 << 3)) == 0) {
+    v9 = (uint16_t)sub_1403dc2f0(v6, v8);
+    if (v9 == 0xffff || v9 >= v7->f0x9a_16 || *(uint64_u *)(v7->f0x70_64 + ((uint64_t)v9 << 3)) == 0) {
         return 0;
     }
     v4 = a1->f0x20_64;

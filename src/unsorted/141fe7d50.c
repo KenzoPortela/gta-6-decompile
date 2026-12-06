@@ -17,5 +17,5 @@ uint64_t sub_141fe7d50(struct s_141fe7d50_0 *a1, struct s_1404a7ed0_0 *a2)
         sub_1404a7ed0(v1);
     }
     a1->f0xb0_64 = (uint64_t)a2;
-    return ((uint64_t (*)(FD_ANYARGS))sub_1404a7ee0)(a2);
+    return sub_1404a7ee0(a2);
 }

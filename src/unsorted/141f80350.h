@@ -5,7 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_141f80350_0 s_1400016d0_33
 #define s_141f80350_1 s_14084c680_1
-#define s_141f80350_2 s_1400044d0_32
+#define s_141f80350_2 s_1400044d0_16
 #define s_141f80350_32 s_14000bb80_34
 #define s_141f80350_34 s_140001830_35
 #define s_141f80350_35 s_1400dd220_37
@@ -27,7 +27,7 @@ _Static_assert(sizeof(struct s_141f80350_33) == 48, "");
 
 struct s_1400016d0_33;
 struct s_14084c680_1;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 
 int32_t sub_141f80350(struct s_141f80350_0 *a1, struct s_141f80350_1 *a2, struct s_141f80350_2 *a3, uint128_t a4, uint64_t a5);
 

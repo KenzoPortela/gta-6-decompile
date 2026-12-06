@@ -11,8 +11,11 @@
 void sub_14025ea80(struct s_14025ea80_0 *a1, uint64_t a2, uint64_t a3)
 {
     uint64_t v1, v4, v5, v6, v7, v9, v10, v11, v12, v14, v16;
-    void *v2, *v8, *v13, *v15;
+    void *v2;
     struct s_14503e5c0_0 *v3;
+    struct class_14663bde0 *v8;
+    struct class_14663bde0 *v13;
+    struct class_14663bde0 *v15;
     uint32_t local_2c;
 
     v1 = a1->f0x8_64;
@@ -49,7 +52,7 @@ void sub_14025ea80(struct s_14025ea80_0 *a1, uint64_t a2, uint64_t a3)
                 return;
             }
             v8 = *(ptr_u *)&g_14abcc310;
-            VCALL(v8, 12)(v8, v6);
+            v8->vt->vf12__purecall(v8, v6);
             v9 = 0;
             v10 = 0;
             a1->f0x0_64 = v9;
@@ -59,12 +62,12 @@ void sub_14025ea80(struct s_14025ea80_0 *a1, uint64_t a2, uint64_t a3)
             v12 = v10 << 4;
             if (v11 != 0) {
                 v13 = *(ptr_u *)&g_14abcc310;
-                v14 = VCALL(v13, 11)(v13, v11, v12);
+                v14 = v13->vt->vf11__purecall(v13, v11, v12);
                 a1->f0x0_64 = v14;
             } else {
                 v15 = *(ptr_u *)&g_14abcc310;
                 local_2c = 2;
-                v16 = VCALL(v15, 14)(v15, a2, v12, &local_2c);
+                v16 = v15->vt->vf14__purecall(v15, a2, v12, &local_2c);
                 a1->f0x0_64 = v16;
             }
         }

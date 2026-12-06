@@ -153,7 +153,7 @@ extern uint64_t g_14aad3e00;
 uint64_t sub_1400e8a70(void);
 void sub_1400e8c20(struct s_1400e8c20_0 *a1, uint8_t a2);
 void sub_1400e8c30(struct s_1400e8c30_0 *a1);
-uint64_t sub_1400e8f70(struct s_1400e8f70_0 *a1, uint32_t a2);
+void sub_1400e8f70(struct s_1400e8f70_0 *a1, uint32_t a2);
 int32_t sub_1400e9520(struct s_1400e9520_0 *a1, uint32_t a2, void *a3);
 int32_t sub_1400e9ba0(uint32_t a1);
 

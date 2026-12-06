@@ -5,5 +5,5 @@
 
 int32_t class_1464cf6f0::vf50(void *a2)
 {
-    return sub_140cdc440(this->f0x980_32, ((struct s_1400016d0_33 *)(*(uint64_u *)a2)));
+    return sub_140cdc440(this->f0x980_32, *(uint64_u *)a2);
 }

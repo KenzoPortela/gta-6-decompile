@@ -9,7 +9,7 @@ void sub_144fd0130(void *a1, struct s_144fd0130_1 *a2)
 {
     uint128_t v1, v2, v19, v20;
     uint32_t v3, v4, v5, v7, v8, v10, v13, v17, v21;
-    uint64_t v6, v9, v11, v12;
+    uint64_t v6, v9, v11, v12, v22;
     struct s_144fd0130_32 *v14;
     int32_t v15, v16;
     void *v18;
@@ -55,7 +55,7 @@ void sub_144fd0130(void *a1, struct s_144fd0130_1 *a2)
                             v19 = *(uint128_u *)v18;
                             v20 = v_fcmp_ole32x4(v1, v19) & v_fcmp_olt32x4(v19, v2);
                             if (((uint8_t)(v_shuffle32x4(v20, v20, 2, 3, 6, 7) & v20) & 1) == 0) goto continue_b11;
-                            if ((uint8_t)((fn_t)a2->f0x0_64)(v18, a2->f0x30_64)   == 0) {
+                            if (((uint8_t (*)(FD_ANYARGS))((fn_t)a2->f0x0_64))(v18, a2->f0x30_64)   == 0) {
                                 return;
                             }
                         continue_b11:
@@ -65,9 +65,10 @@ void sub_144fd0130(void *a1, struct s_144fd0130_1 *a2)
                     }
                 }
             }
+            v22 = (uint32_t)(v12 + 1);
             v11 = *(uint64_u *)&local_94[4];
             if ((uint32_t)v12 == local_9c) break;
-            v12 = (uint32_t)(v12 + 1);
+            v12 = v22;
         }
         if ((uint32_t)v9 != v8) {
             v9 = (uint32_t)(v9 + 1);

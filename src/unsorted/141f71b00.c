@@ -12,7 +12,7 @@ void sub_141f71b00(struct s_141f71b00_0 *a1, struct s_141f71b00_1 *a2)
 {
     void *v1, *v4, *v5;
     bool v2;
-    uint32_t v3, v7, v11, v12;
+    uint32_t v3, v7, v11, v12, v15;
     uint64_t v6, v8, v9, v13;
     struct s_141f71b00_34 *v10;
     struct s_141f71b00_35 *v14;
@@ -62,7 +62,7 @@ void sub_141f71b00(struct s_141f71b00_0 *a1, struct s_141f71b00_1 *a2)
         v14 = (struct s_141f71b00_35 *)sub_1411c2580(a2->f0x9c_32);
         if (v14 != NULL) {
             if (v14->f0x10_32 != 0) {
-                v14->f0x10_32 = v14->f0x10_32 - 1;
+                v15 = atomic_add32((uint64_t)&v14->f0x10_32, 0xffffffff);
             }
         }
     }

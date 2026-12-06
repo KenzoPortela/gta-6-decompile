@@ -56,7 +56,7 @@ struct s_144c82350_0;
 #define s_145100c20_0 class_1463cda20
 struct class_1463cda20;
 
-void sub_144c82190(struct s_144c82190_0 *a1);
+int32_t sub_144c82190(struct s_144c82190_0 *a1);
 void sub_144c82350(struct s_144c82350_0 *a1, struct s_145100c20_0 *a2, void *a3, uint64_t a4, uint64_t a5);
 
 #ifdef __cplusplus

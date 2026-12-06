@@ -52,7 +52,7 @@ uint64_t sub_1402dc080(void *a1, int32_t a2, int32_t a3, void *a4);
 float sub_1402dc180(void *a1, struct s_1402dc180_1 *a2, uint32_t a3);
 float sub_1402dc620(struct s_140217690_1 *a1, struct s_1402dc620_1 *a2);
 void sub_1402dcf90(struct s_1402dcf90_0 *a1, uint32_t a2);
-uint128_t sub_1402dd170(void *a1, struct s_14096d100_0 *a2, uint32_t a3, struct s_14096d100_1 *a4);
+void sub_1402dd170(void *a1, struct s_14096d100_0 *a2, uint32_t a3, struct s_14096d100_1 *a4);
 
 #ifdef __cplusplus
 }

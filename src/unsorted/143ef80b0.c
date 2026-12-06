@@ -8,8 +8,7 @@ void sub_143ef80b0(struct s_143ef80b0_0 *a1)
 {
     uint32_t v1;
 
-    v1 = a1->f0x20_32;
-    a1->f0x20_32 = v1 - 1;
+    v1 = atomic_add32((uint64_t)&a1->f0x20_32, 0xffffffff);
     if (v1 == 1) {
         sub_142bb6bf0(a1); return;
     }

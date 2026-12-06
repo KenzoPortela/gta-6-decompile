@@ -13,11 +13,12 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144fb0750.h"
 
-void class_1461bd1a8::ctor(uint32_t a2)
+struct class_1461a9ca0 *class_1461bd1a8::ctor(uint32_t a2)
 {
     struct class_1461bd1a8 *self = this;
-    void *v1, *v3;
+    struct class_1461a9ca0 *v1;
     struct s_14234c870_32 *v2, *v4;
+    void *v3;
     bool v5;
     struct s_1456c99f0_0 *v6;
     struct s_14234c870_33 *v7, *v11;
@@ -25,18 +26,17 @@ void class_1461bd1a8::ctor(uint32_t a2)
     struct s_14234c870_35 *v10;
     uint64_t local_38;
 
-    v1 = ((char *)((void *)self)) - 24;
+    v1 = (void *)self - 24;
     self->f0xa8_64 = (uint64_t)&g_146316cb0;
     self->f0x198_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(((void *)(self->f0x1a8_64)));
+    sub_144fb0750(self->f0x1a8_64);
     v2 = (struct s_14234c870_32 *)self->f0xa0_64;
     if (v2 != NULL) {
-        v3 = ((char *)((void *)self)) + 128;
+        v3 = (void *)self + 128;
         local_38 = (uint64_t)v3;
         if ((uint64_t)self != 0xffffffffffffff80) {
-            v4 = (struct s_14234c870_32 *)self->f0xa0_64;
+            v4 = (struct s_14234c870_32 *)atomic_cas64((uint64_t)&self->f0xa0_64, (uint64_t)v2, 0);
             v5 = v2 == v4;
-            self->f0xa0_64 = v5 ? 0 : (uint64_t)v4;
             if ((uint64_t)v2 == (v5 ? (uint64_t)v2 : (uint64_t)v4)) {
                 v6 = (struct s_1456c99f0_0 *)v2->f0x18_64;
                 if (v6 != NULL) {
@@ -72,17 +72,17 @@ void class_1461bd1a8::ctor(uint32_t a2)
             }
         }
     }
-    *(ptr_u *)v1 = (void *)&g_1461bd0f0;
-    *(ptr_u *)(((char *)((void *)self)) - 16) = (void *)&g_1461bd188;
-    *(ptr_u *)(((char *)((void *)self)) - 8) = (void *)&g_1461bd198;
-    self->vt = ((struct class_1461bd1a8_vtbl *)((void *)&g_1461bd1a8));
+    v1->vt = (void *)&g_1461bd0f0;
+    *(ptr_u *)((void *)self - 16) = (void *)&g_1461bd188;
+    *(ptr_u *)((void *)self - 8) = (void *)&g_1461bd198;
+    self->vt = (void *)&g_1461bd1a8;
     self->f0x8_64 = (uint64_t)&g_1461bd1b8;
     self->f0x10_64 = (uint64_t)&g_1461bd1c8;
     self->f0x58_64 = (uint64_t)&g_146317150;
-    sub_144fb0750(((void *)(self->f0x68_64)));
-    ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)v1))->dtor();
+    sub_144fb0750(self->f0x68_64);
+    ((struct class_1461a9ca0 *)(v1))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(v1)));
+        sub_144d9c130(v1, 208);
     }
-    return;
+    return v1;
 }

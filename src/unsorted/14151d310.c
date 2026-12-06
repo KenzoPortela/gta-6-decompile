@@ -16,7 +16,7 @@ void sub_14151d310(struct s_14151d310_0 *a1, struct s_14151d310_1 *a2, struct s_
     struct s_14151d310_33 *v1;
     uint32_t v2, v5, v10, v13;
     void *v3, *v6, *v8, *v14;
-    uint64_t v4, v7, v12, v15;
+    uint64_t v4, v7, v12, v15, v17;
     struct s_14151d310_32 *v9;
     struct s_1454e5f30_1 *v11;
     struct s_1454e5f30_1 *v16;
@@ -88,9 +88,10 @@ void sub_14151d310(struct s_14151d310_0 *a1, struct s_14151d310_1 *a2, struct s_
         if (v16 != NULL) {
             sub_1454e5f30(a1, v16);
         }
-        if (v15 == 16) break;
         v14 = v14 + 16;
-        v15 = v15 - 16;
+        v17 = v15 - 16;
+        if (v15 == 16) break;
+        v15 = v17;
     }
     return;
 }

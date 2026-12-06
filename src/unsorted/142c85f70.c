@@ -11,11 +11,13 @@ int8_t sub_142c85f70(struct s_142c85f70_0 *a1)
     uint64_t v3;
 
     v1 = (int32_t)(a1->f0xd0_32 << 7) >> 25;
-    if (v1 > 13 || !(((uint32_t)8210 >> (v1 & 0x1f)) & 1)) {
+    if (v1 > 13) {
         v2 = 0;
-    } else {
+    } else if (((uint32_t)8210 >> (v1 & 0x1f)) & 1) {
         v3 = sub_142c5d610(a1);
         v2 = (uint8_t)v3 ^ 1;
+    } else {
+        v2 = 0;
     }
     return v2;
 }

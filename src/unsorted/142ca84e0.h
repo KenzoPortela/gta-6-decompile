@@ -10,8 +10,8 @@ extern "C" {
 #define s_142ca8550_1 s_1401a1ca0_37
 #define s_142ca8550_33 s_140001440_32
 #define s_142ca8550_34 s_140003340_34
-#define s_142ca8830_1 s_1400044d0_32
-#define s_142ca8830_33 s_1401f7500_49
+#define s_142ca8830_1 s_1400044d0_16
+#define s_142ca8830_33 s_1401f7500_47
 #define s_142ca8830_34 s_1404f5760_32
 #define s_142ca8830_36 s_14005b270_35
 #define s_142ca8830_37 s_140c60ff0_41
@@ -49,7 +49,7 @@ struct s_142ca84e0_0;
 struct s_142ca84e0_0;
 struct s_1401a1ca0_37;
 struct s_142ca84e0_0;
-struct s_1400044d0_32;
+struct s_1400044d0_16;
 struct s_142ca8830_3;
 
 void sub_142ca84e0(struct s_142ca84e0_0 *a1);

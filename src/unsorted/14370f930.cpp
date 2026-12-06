@@ -23,7 +23,7 @@ int8_t class_1464fd250::vf4(struct s_14004dc20_0 *a2)
             v4 = v3;
             v5 = __clobbered_rcx;
         } else {
-            v4 = (struct s_14370f930_33 *)sub_142dccdd0((uint8_t)v3->f0x18_32, ((struct class_1463b81e0 *)(v3->f0x40_64)));
+            v4 = (struct s_14370f930_33 *)sub_142dccdd0((uint8_t)v3->f0x18_32, v3->f0x40_64);
             v5 = (uint8_t)(uint64_t)v4;
         }
         v2 = (v3 != NULL) & v5;

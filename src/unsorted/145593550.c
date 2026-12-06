@@ -3,8 +3,10 @@
 #include "unsorted/145593550.h"
 #include "unsorted/144e74ba0.h"
 
-void class_1465adf70__vf4(void)
+int8_t class_1465adf70__vf4(void)
 {
-    sub_144e761d0();
-    return;
+    bool v1;
+
+    v1 = sub_144e761d0() != 0;
+    return v1;
 }

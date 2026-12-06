@@ -51,11 +51,11 @@ struct s_141664040_0;
 #define s_141664100_0 class_146377ed0
 struct class_146377ed0;
 
-void sub_141663e20(struct s_141663e20_0 *a1, uint32_t a2, struct s_141664100_0 *a3);
+uint64_t sub_141663e20(struct s_141663e20_0 *a1, uint32_t a2, struct s_141664100_0 *a3);
 void sub_141663f80(struct s_141663f80_0 *a1, struct s_141663f80_1 *a2);
 void sub_141664000(struct s_141664000_0 *a1);
 void sub_141664040(struct s_141664040_0 *a1, uint64_t a2);
-int32_t sub_141664100(struct s_141664100_0 *a1);
+void sub_141664100(struct s_141664100_0 *a1);
 
 #ifdef __cplusplus
 }

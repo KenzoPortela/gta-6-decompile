@@ -17,7 +17,7 @@ extern const uint8_t g_146540c30[];
 extern const uint8_t g_146540c38[];
 
 void sub_145afb110(void);
-uint64_t sub_145afb1a0(void);
+void sub_145afb1a0(void);
 
 #ifdef __cplusplus
 }

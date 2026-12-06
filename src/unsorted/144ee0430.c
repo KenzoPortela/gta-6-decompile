@@ -36,9 +36,8 @@ void sub_144ee0430(struct s_144ee0430_0 *a1, struct s_144ee0430_1 *a2, uint8_t a
     a1->f0x24_32 = v9;
     a1->f0x1c_32 = v8 >> 10;
     a1->f0x20_32 = v6;
-    if (v4) {
-        v10 = v5 == NULL;
-    } else {
+    v10 = v5 == NULL;
+    if (!v4) {
         v10 = 1;
     }
     if (v10 == 0) {

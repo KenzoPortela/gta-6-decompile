@@ -6,6 +6,6 @@
 
 void class_14668a250::ctor()
 {
-    this->vt = ((struct class_14668a250_vtbl *)((void *)&g_14668a250));
-    sub_144fb0750(((void *)(this->f0x8_64))); return;
+    this->vt = (void *)&g_14668a250;
+    sub_144fb0750(this->f0x8_64); return;
 }

@@ -10,8 +10,8 @@
 
 void sub_145bf9930(struct class_1466bf8f0 *a1, void *a2, struct s_145bf9930_2 *a3)
 {
-    void *v1, *v8, *v10;
-    uint64_t v2, v9, v11, v13;
+    void *v1, *v8, *v9, *v11;
+    uint64_t v2, v10, v13;
     uint128_t v3;
     int32_t v4, v6;
     uint32_t v5, v7;
@@ -42,18 +42,18 @@ void sub_145bf9930(struct class_1466bf8f0 *a1, void *a2, struct s_145bf9930_2 *a
     }
     sub_141df3740(v1, v7);
     v8 = (void *)a3 + ((uint64_t)(uint32_t)v6 << 3);
-    v9 = 0;
-    v10 = v8;
+    v9 = v8 + 6;
+    v10 = 0;
     do {
-        v11 = (uint64_t)v8 + 6 + (v9 << 3);
+        v11 = v9 + (v10 << 3);
         if (*(uint16_u *)(v11 - 6) == 0xffff) {
             v12 = 0;
         } else {
             v12 = *(uint8_t *)v11;
         }
-        v13 = sub_1406ee0b0(v1, (uint32_t)v9, v10, *(uint16_u *)(v11 - 2), v12);
-        v9 = v9 + 1;
-        v10 = v10 + 8;
-    } while (v7 != v9);
+        v13 = sub_1406ee0b0(v1, (uint32_t)v10, v8, *(uint16_u *)(v11 - 2), v12);
+        v10 = v10 + 1;
+        v8 = v8 + 8;
+    } while (v7 != v10);
     return;
 }

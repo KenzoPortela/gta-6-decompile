@@ -28,7 +28,7 @@ int32_t sub_1404dd0a0(void *a1)
         if ((uint8_t)sub_1413f4ab0((uint32_t)v6) != 0) {
             return v3;
         }
-        if ((uint32_t)VCALL(a1, 1)(a1)   == 0xc0000001) {
+        if (((uint32_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1)   == 0xc0000001) {
             return v3;
         }
         VCALL(a1, 1)(a1);

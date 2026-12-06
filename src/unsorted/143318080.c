@@ -12,7 +12,7 @@ void sub_143318080(void *a1, struct s_143318080_1 *a2)
     uint8_t local_1c[12];
 
     sub_1401807d0(local_1c, 0x692ff164, a2->f0x10_32, 0xd609028b);
-    if ((uint8_t)sub_140b18a70(local_1c) != 0) {
+    if ((uint8_t)sub_140b18a70(local_1c, 100)   != 0) {
         sub_141795010(local_1c, 1);
     }
     sub_1409620b0(a1 + 32, 1);

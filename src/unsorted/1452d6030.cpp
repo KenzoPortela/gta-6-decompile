@@ -7,8 +7,8 @@
 
 int32_t class_146208640::vf47()
 {
-    if ((uint8_t)sub_144e3f970(((struct s_140007c20_0 *)(this->f0x170_64)), 0) != 0 || (this->f0x1bc_8 & 0x10) == 0) {
+    if ((uint8_t)sub_144e3f970(this->f0x170_64, 0) != 0 || (this->f0x1bc_8 & 0x10) == 0) {
         return 0;
     }
-    return sub_1404e12d0(((struct s_1404e12d0_0 *)(this->f0x1a8_64)));
+    return sub_1404e12d0(this->f0x1a8_64, 0);
 }

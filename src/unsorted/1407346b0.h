@@ -23,7 +23,7 @@ struct s_1407346b0_0;
 struct s_140734750_0;
 struct s_140001550_33;
 
-void sub_1407346b0(struct s_1407346b0_0 *a1);
+int8_t sub_1407346b0(struct s_1407346b0_0 *a1);
 int8_t sub_140734740(struct s_140734750_0 *a1, uint32_t a2);
 int8_t sub_140734750(struct s_140734750_0 *a1, uint32_t a2);
 void *sub_1407347b0(struct s_1407347b0_0 *a1, uint32_t a2);

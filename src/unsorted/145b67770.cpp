@@ -18,9 +18,9 @@ int8_t class_1461bc9d0::vf18()
 
     ((struct class_1461a9480 *)((struct class_1461a9480 *)this))->vf18();
     this->f0x308_64 = 0;
-    sub_145b67840(this, ((char *)((void *)this)) + 776);
+    sub_145b67840(this, (void *)this + 776);
     this->f0x300_64 = (uint64_t)this;
-    sub_1458a6510(((void *)(*(uint64_u *)&g_147f00518)), 4, ((struct s_1458a6510_2 *)(((char *)((void *)this)) + 768)));
+    sub_1458a6510(*(uint64_u *)&g_147f00518, 4, (void *)this + 768);
     v1 = this->f0x18_32;
     *(v256_u *)&local_e0[160] = v256(0, 0, 0, 0);
     *(v256_u *)&local_e0[128] = v256(0, 0, 0, 0);
@@ -36,7 +36,7 @@ int8_t class_1461bc9d0::vf18()
         *(uint32_u *)local_e0 = v1;
         *(uint64_u *)&local_f0[8] = 1;
     }
-    sub_145b67850(((struct s_142397270_0 *)(((char *)((void *)this)) + 128)), ((struct s_14006a130_0 *)(local_f0)));
+    sub_145b67850((void *)this + 128, local_f0);
     return 1;
 }
 
@@ -49,7 +49,7 @@ struct class_1461bc9d0 *sub_145b67840(struct class_1461bc9d0 *a1, void *a2)
 void sub_145b67850(struct s_145b67850_0 *a1, struct s_145b67850_1 *a2)
 {
     int32_t v1, v2;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v5;
 
     if ((void *)a2 == a1) {
         v1 = a1->f0xd0_32;
@@ -59,18 +59,19 @@ void sub_145b67850(struct s_145b67850_0 *a1, struct s_145b67850_1 *a2)
         if (v2 == 0) {
             v1 = 0;
         } else {
-            v3 = 0;
+            v3 = (int64_t)v2 << 2;
+            v4 = 0;
             do {
-                *(uint32_u *)(((char *)((void *)a1)) + v3 + 16) = *(uint32_u *)(((char *)((void *)a2)) + v3 + 16);
-                v3 = v3 + 4;
-            } while ((uint64_t)((int64_t)v2 << 2) != v3);
+                *(uint32_u *)((void *)a1 + v4 + 16) = *(uint32_u *)((void *)a2 + v4 + 16);
+                v4 = v4 + 4;
+            } while (v3 != v4);
             v1 = a1->f0xd0_32;
         }
     }
     a1->f0xd0_32 = v1 + 1;
-    *(uint32_u *)(((char *)((void *)a1)) + ((int64_t)v1 << 2) + 16) = 0xae0ab7f6;
-    v4 = (int32_t)a1->f0xd0_32;
+    *(uint32_u *)((void *)a1 + ((int64_t)v1 << 2) + 16) = 0xae0ab7f6;
+    v5 = (int32_t)a1->f0xd0_32;
     a1->f0x0_64 = (uint64_t)a1 + 16;
-    a1->f0x8_64 = v4;
+    a1->f0x8_64 = v5;
     return;
 }

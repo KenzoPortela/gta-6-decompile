@@ -12,7 +12,7 @@ int32_t sub_145ed0ff0(struct class_1463b0070 *a1)
 {
     uint64_t rsi;
     void *v1;
-    uint64_t v2;
+    uint64_t v2, v6;
     struct s_145ed0ff0_32 *v3;
     uint32_t v4;
     struct s_1453d8250_0 *v5;
@@ -42,8 +42,9 @@ int32_t sub_145ed0ff0(struct class_1463b0070 *a1)
             return rsi;
         }
     }
-    if ((uint8_t)sub_144db7b20(v4) != 0) {
-        rsi = (rsi & 0xffffffffffffff00) | 1;
+    v6 = sub_144db7b20(v4);
+    rsi = (rsi & 0xffffffffffffff00) | 1;
+    if ((uint8_t)v6 != 0) {
         return rsi;
     }
     rsi = 0;

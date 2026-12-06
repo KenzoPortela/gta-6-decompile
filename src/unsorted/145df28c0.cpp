@@ -19,21 +19,21 @@ struct class_1465b5c60 *class_1465b5c60::ctor()
 {
     void *v1;
 
-    v1 = ((char *)((void *)this)) + 328;
-    this->vt = ((struct class_1465b5c60_vtbl *)((void *)&g_14654d990));
+    v1 = (void *)this + 328;
+    this->vt = (void *)&g_14654d990;
     this->f0x140_64 = (uint64_t)"pH";
     ((struct class_14654d990 *)((struct class_14654d990 *)this))->ctor(v1);
-    this->vt = ((struct class_1465b5c60_vtbl *)((void *)&g_14654d990));
+    this->vt = (void *)&g_14654d990;
     this->f0x140_64 = (uint64_t)"pH";
     ((struct class_1465b58a0 *)((struct class_1465b58a0 *)v1))->ctor();
-    this->vt = ((struct class_1465b5c60_vtbl *)((void *)&g_1465b5c60));
+    this->vt = (void *)&g_1465b5c60;
     this->f0x140_64 = (uint64_t)"pH";
-    sub_140cad320(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 424)));
-    sub_140cad320(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 464)));
-    sub_140cad320(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 504)));
-    sub_145347870(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 544)));
-    *(uint128_u *)(((char *)((void *)this)) + 584) = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 596) = 0;
+    sub_140cad320((void *)this + 424);
+    sub_140cad320((void *)this + 464);
+    sub_140cad320((void *)this + 504);
+    sub_145347870((void *)this + 544);
+    *(uint128_u *)((void *)this + 584) = 0;
+    *(uint128_u *)((void *)this + 596) = 0;
     return this;
 }
 
@@ -47,9 +47,9 @@ void sub_145df2970(struct s_1411d0540_0 *a1, void *a2, void *a3)
         sub_1411d04f0(a1, a2);
     }
     if (a3 != NULL) {
-        v1 = ((char *)((void *)a1)) + 40;
-        sub_1451c4230(((struct s_1408a0000_0 *)(v1)));
-        sub_1411d04f0(((struct s_1408a0000_0 *)(v1)), a3); return;
+        v1 = (void *)a1 + 40;
+        sub_1451c4230(v1);
+        sub_1411d04f0(v1, a3); return;
     }
     return;
 }
@@ -58,22 +58,22 @@ struct class_1465b5c60 *class_1465b5c60::deleting_dtor(uint32_t a2)
 {
     struct s_14190a010_0 *v1;
 
-    this->vt = ((struct class_1465b5c60_vtbl *)((void *)&g_1465b5c60));
+    this->vt = (void *)&g_1465b5c60;
     this->f0x140_64 = (uint64_t)"pH";
     v1 = (struct s_14190a010_0 *)this->f0x258_64;
     if (v1 != NULL) {
-        sub_14190a010(v1);
+        sub_14190a010(v1, "pH");
     }
-    sub_1451c4230(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 544)));
-    sub_1451c4210(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 504)));
-    sub_1451c4210(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 464)));
-    sub_1451c4210(((struct s_1408a0000_0 *)(((char *)((void *)this)) + 424)));
-    this->vt = ((struct class_1465b5c60_vtbl *)((void *)&g_14654d990));
+    sub_1451c4230((void *)this + 544);
+    sub_1451c4210((void *)this + 504);
+    sub_1451c4210((void *)this + 464);
+    sub_1451c4210((void *)this + 424);
+    this->vt = (void *)&g_14654d990;
     this->f0x140_64 = (uint64_t)"pH";
     ((struct class_1465b58a0 *)((struct class_1465b58a0 *)((uint64_t)this + 328)))->dtor();
     ((struct class_14654d990 *)((struct class_14654d990 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 104);
     }
     return this;
 }

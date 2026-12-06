@@ -20,11 +20,11 @@ int16_t class_1461dcb20::sub_144ed3c70(void *a2, struct s_140a6eb60_34 *a3, void
     v2 = v1;
     do {
         v3 = ((uint64_t)v2 << 3) + (uint64_t)g_149e576e8;
-        v4 = ((struct s_140221bf0_33 *)(*(ptr_u *)v3));
+        v4 = *(ptr_u *)v3;
         if (v4 == NULL) goto continue_b4;
         if ((uint8_t)this->sub_144ed3d80(v2) != 0) goto continue_b4;
         if ((v4->f0xbd8_8 & 0x20) != 0) {
-            sub_144ed3d60(((struct s_144ed3d60_0 *)(v4)));
+            sub_144ed3d60(v4);
         }
         v5 = v4->f0xaf8_64;
         if (v5 != 0) {
@@ -32,7 +32,7 @@ int16_t class_1461dcb20::sub_144ed3c70(void *a2, struct s_140a6eb60_34 *a3, void
             v4->f0xaf8_64 = 0;
         }
         if ((v4->f0xbd8_8 & 0x10) == 0) goto continue_b4;
-        if ((uint8_t)this->sub_1450374a0(v4, a3, v2, ((uint64_t)(a2))) == 0) {
+        if ((uint8_t)this->sub_1450374a0(v4, a3, v2, a2) == 0) {
             *(uint32_u *)a4 = *(uint32_u *)a4 - 1;
         }
     continue_b4:
@@ -42,18 +42,14 @@ int16_t class_1461dcb20::sub_144ed3c70(void *a2, struct s_140a6eb60_34 *a3, void
     return v6;
 }
 
-int32_t sub_144ed3d60(struct s_144ed3d60_0 *a1)
+void sub_144ed3d60(struct s_144ed3d60_0 *a1)
 {
-    uint32_t v1, v2, v3;
+    uint32_t v1;
 
     v1 = a1->f0x444_32;
-    if (v1 == 0) {
-        v2 = v1;
-    } else {
+    if (v1 != 0) {
         a1->f0x440_32 = v1;
-        v3 = a1->f0x444_32;
-        a1->f0x444_32 = 0;
-        v2 = v3;
+        (void)(atomic_xchg32((uint64_t)&a1->f0x444_32, 0));
     }
-    return v2;
+    return;
 }

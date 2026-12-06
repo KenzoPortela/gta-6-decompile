@@ -6,5 +6,5 @@
 
 int32_t class_146215cb0::vf8()
 {
-    return sub_144f97ff0(((struct class_146209ce0 *)(this)));
+    return sub_144f97ff0(this);
 }

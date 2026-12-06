@@ -27,7 +27,7 @@ struct s_1400016d0_33;
 struct s_1400016d0_33;
 struct s_140e6e830_35;
 
-uint64_t sub_1420b3f90(struct class_1465ad3a0 *a1, struct s_1420b3f90_1 *a2, struct s_1420b3f90_2 *a3, struct s_1420b3f90_3 *a4, uint32_t a5, uint64_t a6);
+void sub_1420b3f90(struct class_1465ad3a0 *a1, struct s_1420b3f90_1 *a2, struct s_1420b3f90_2 *a3, struct s_1420b3f90_3 *a4, uint32_t a5, uint64_t a6);
 
 #ifdef __cplusplus
 }

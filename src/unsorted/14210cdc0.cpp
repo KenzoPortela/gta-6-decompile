@@ -17,14 +17,14 @@
 int32_t class_146669e00::vf28()
 {
     struct s_14210cdc0_32 *v1;
-    uint32_t v2, v3, v6;
+    uint32_t v2, v3, v6, v9;
     struct s_14210cdc0_33 *v4;
     struct s_14210cdc0_34 *v5;
     uint64_t v7;
     struct s_14210cdc0_36 *v8;
-    struct s_14210cdc0_35 *v9;
+    struct s_14210cdc0_35 *v10;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = (struct s_14210cdc0_32 *)this->f0x10_64;
     if (v1 == NULL) {
         v2 = 1;
@@ -59,15 +59,15 @@ int32_t class_146669e00::vf28()
             if (v8 == NULL) {
                 v2 = 0;
             } else {
-                v8->f0x14_32 = v8->f0x14_32 | 8;
+                v9 = atomic_or32((uint64_t)&v8->f0x14_32, 8);
                 v2 = 0;
             }
         } else {
-            v9 = (struct s_14210cdc0_35 *)sub_144ef6280(v3);
-            if (v9 == NULL) {
+            v10 = (struct s_14210cdc0_35 *)sub_144ef6280(v3);
+            if (v10 == NULL) {
                 v2 = 0;
             } else {
-                v9->f0x28_8 = v9->f0x28_8 | 0x20;
+                v10->f0x28_8 = v10->f0x28_8 | 0x20;
                 v2 = 0;
             }
         }

@@ -11,7 +11,7 @@ void *sub_1437ed980(uint64_t a1)
 {
     void *v1, *v5, *v9, *v14, *v16;
     struct s_1437ed980_32 *v2;
-    uint32_t v3, v6, v7, v10, v27, v28, v29;
+    uint32_t v3, v6, v7, v10, v27, v28, v29, v30;
     uint64_t v4, v13;
     uint128_t v8, v17, v18, v19;
     uint8_t v11, v15;
@@ -85,17 +85,18 @@ void *sub_1437ed980(uint64_t a1)
         }
         v27 = v4 + 1;
         v28 = v3 > v27 ? v3 : v27;
+        v29 = v28 - 1;
         for (;;) {
-            if (v28 - 1 == (uint32_t)v4) {
+            if (v29 == (uint32_t)v4) {
                 v4 = v28;
                 break;
             }
-            v29 = (uint32_t)v4 + 1;
-            if ((~*(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v29 & 0x1ffff) << 2)) & v2->f0x30_32) == 0) {
-                v4 = v29;
+            v30 = (uint32_t)v4 + 1;
+            if ((~*(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v30 & 0x1ffff) << 2)) & v2->f0x30_32) == 0) {
+                v4 = v30;
                 break;
             }
-            v4 = v29;
+            v4 = v30;
         }
         if ((uint32_t)v4 == v3) {
             return (void *)v13;

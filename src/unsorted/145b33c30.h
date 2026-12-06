@@ -22,10 +22,10 @@ struct s_145b33db0_0;
 struct s_140abace0_1;
 
 void sub_145b33c30(void *a1, uint64_t a2, void *a3);
-uint128_t sub_145b33d80(void *a1, uint128_t a2, void *a3);
+void sub_145b33d80(void *a1, uint128_t a2, void *a3);
 void sub_145b33db0(struct s_145b33db0_0 *a1, uint32_t a2);
 int32_t sub_145b34040(struct s_145b34040_0 *a1);
-uint128_t sub_145b34080(float a1, void *a2);
+void sub_145b34080(float a1, void *a2);
 
 #ifdef __cplusplus
 }

@@ -16,16 +16,16 @@ void sub_145b1ee10(void)
 {
     struct class_1464011d8 *v1;
 
-    v1 = (struct class_1464011d8 *)sub_144d9c160(32);
+    v1 = (struct class_1464011d8 *)sub_144d9c160(32, 8);
     ((struct class_1464011d8 *)(v1))->ctor();
-    v1->vt = ((struct class_1464011d8_vtbl *)((void *)&g_1464011d8));
+    v1->vt = (void *)&g_1464011d8;
     *(ptr_u *)&g_14abc3b70 = v1;
     ((struct class_1464011d8 *)(v1))->sub_141d56be0(); return;
 }
 
 struct class_1464011d8 *class_1464011d8::ctor()
 {
-    this->vt = ((struct class_1464011d8_vtbl *)((void *)&g_1464011d8));
+    this->vt = (void *)&g_1464011d8;
     this->f0x10_64 = 0;
     this->f0x18_32 = 0;
     this->f0x8_8 = 1;

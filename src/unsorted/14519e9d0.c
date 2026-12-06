@@ -24,14 +24,14 @@ void sub_14519e9d0(struct s_14519e9d0_0 *a1)
             sub_14519e9d0(v1);
         }
     } else {
-        class_1464801c0__vf45((struct class_1464801c0 *)v1);
+        class_1464801c0__vf45((struct class_1464801c0 *)v1, 48);
     }
     sub_14519ea40(a1->f0xf8_64); return;
 }
 
-void class_1464801c0__vf45(struct class_1464801c0 *self)
+int32_t class_1464801c0__vf45(struct class_1464801c0 *self)
 {
-    sub_145304b50(self, (void *)self + 176); return;
+    return sub_145304b50(self, (void *)self + 176);
 }
 
 void sub_14519ea40(void *a1)

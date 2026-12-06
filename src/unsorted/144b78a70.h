@@ -78,7 +78,7 @@ _Static_assert(sizeof(struct s_144b78a70_1) == 520, "");
 struct s_144b78a70_0;
 struct s_144b78a70_1;
 
-uint64_t sub_144b78a70(struct s_144b78a70_0 *a1, struct s_144b78a70_1 *a2, uint8_t a3);
+void sub_144b78a70(struct s_144b78a70_0 *a1, struct s_144b78a70_1 *a2, uint8_t a3);
 
 #ifdef __cplusplus
 }

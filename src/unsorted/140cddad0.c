@@ -51,7 +51,8 @@ void sub_140cddaf0(struct s_140cddaf0_0 *a1)
         v6 = *(ptr_u *)&g_14abb6918;
         v7 = v5 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-        if ((~v8 & v6->f0x30_32) != 0 || (v8 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_b8;
+        if ((~v8 & v6->f0x30_32) != 0) goto continue_b8;
+        if ((v8 & 0x7fe0000) != (v5 & 0xfffe0000)) goto continue_b8;
         v9 = (void *)v6->f0x0_64;
         if (v9 == NULL) goto continue_b8;
         v10 = v9 + v7 * v6->f0x8_32;
@@ -102,34 +103,36 @@ uint64_t sub_140cddc00(struct s_140cddc00_0 *a1)
                 v9 = *(ptr_u *)&g_14abb6918;
                 v10 = v8 & 0x1ffff;
                 v11 = *(uint32_u *)(v9->f0x28_64 + ((uint64_t)v10 << 2));
-                if ((~v11 & v9->f0x30_32) == 0 && (v11 & 0x7fe0000) == (v8 & 0xfffe0000)) {
-                    v12 = (void *)v9->f0x0_64;
-                    if (v12 != NULL) {
-                        v13 = v12 + v10 * v9->f0x8_32;
-                        v14 = v13 + 156;
-                        v15 = (struct s_14517d710_0 *)sub_144e591d0(*(uint32_u *)v14);
-                        if (v15 == NULL) goto continue_b18;
-                        sub_14517d710(v15, local_48);
-                        local_68 = *(uint128_t *)(v13 + 112);
-                        sub_144dc3790(&local_68, &local_58);
-                        local_78 = local_58;
-                        if ((uint8_t)sub_1409481e0(v5, &local_78) != 0) goto continue_b18;
-                        if ((uint8_t)sub_144f85f50(v5, local_48) != 0) goto continue_b18;
-                        v16 = (struct s_140cddc00_35 *)sub_144e23bb0(*(uint32_u *)v14);
-                        if (v16 != NULL && (v16->f0x10_8 & 1) != 0) {
-                            *(uint32_u *)local_90 = 0;
-                            *(uint64_u *)&local_90[8] = 0;
-                            sub_1453b7790(local_90);
-                            sub_1454b6730(v13);
-                            while (*(uint32_u *)local_90 != 0) {
-                                sub_1453b77c0(local_90);
+                if ((~v11 & v9->f0x30_32) == 0) {
+                    if ((v11 & 0x7fe0000) == (v8 & 0xfffe0000)) {
+                        v12 = (void *)v9->f0x0_64;
+                        if (v12 != NULL) {
+                            v13 = v12 + v10 * v9->f0x8_32;
+                            v14 = v13 + 156;
+                            v15 = (struct s_14517d710_0 *)sub_144e591d0(*(uint32_u *)v14);
+                            if (v15 == NULL) goto continue_b18;
+                            sub_14517d710(v15, local_48);
+                            local_68 = *(uint128_t *)(v13 + 112);
+                            sub_144dc3790(&local_68, &local_58);
+                            local_78 = local_58;
+                            if ((uint8_t)sub_1409481e0(v5, &local_78) != 0) goto continue_b18;
+                            if ((uint8_t)sub_144f85f50(v5, local_48) != 0) goto continue_b18;
+                            v16 = (struct s_140cddc00_35 *)sub_144e23bb0(*(uint32_u *)v14);
+                            if (v16 != NULL && (v16->f0x10_8 & 1) != 0) {
+                                *(uint32_u *)local_90 = 0;
+                                *(uint64_u *)&local_90[8] = 0;
+                                sub_1453b7790(local_90);
+                                sub_1454b6730(v13);
+                                while (*(uint32_u *)local_90 != 0) {
+                                    sub_1453b77c0(local_90);
+                                }
                             }
+                            if ((uint8_t)sub_1405196a0(v13, 0, 1) == 0) goto continue_b18;
+                            sub_140cdde50(v13);
+                            sub_140cdde00(a1, v4);
+                            v6 = v6 + 1;
+                            goto continue_b18;
                         }
-                        if ((uint8_t)sub_1405196a0(v13, 0, 1) == 0) goto continue_b18;
-                        sub_140cdde50(v13);
-                        sub_140cdde00(a1, v4);
-                        v6 = v6 + 1;
-                        goto continue_b18;
                     }
                 }
             }

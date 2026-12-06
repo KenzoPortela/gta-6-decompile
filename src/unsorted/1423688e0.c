@@ -59,7 +59,7 @@ int8_t sub_142368960(uint32_t a1, struct s_1423688e0_0 *a2, uint8_t a3)
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)VCALL(v2, 3)(v2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 3))(v2)   == 0) {
         return 0;
     }
     v3 = (struct s_142368960_34 *)sub_144fcdfb0(v2->f0x88_32);

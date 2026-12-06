@@ -134,24 +134,27 @@ void sub_140280040(struct s_140280040_0 *a1, struct s_140280040_1 *a2)
         v26 = *(ptr_u *)&g_14ab7f648;
         v27 = v22 & 0x1ffff;
         v28 = *(uint32_u *)(v26->f0x28_64 + ((uint64_t)v27 << 2));
-        if ((v22 ^ v28) <= 0x1ffff && (v29 = v26->f0x30_32, (v28 & v29) == v29)) {
-            v30 = (void *)v26->f0x0_64;
-            if (v30 != NULL) {
-                v31 = v30 + v27 * v26->f0x8_32;
-                v32 = *(uint32_u *)(v31 + 72);
-                if (v32 != 0) {
-                    v33 = 0;
-                    for (;;) {
-                        v34 = *(uint32_u *)(v31 + (v33 << 2) + 40);
-                        if ((v34 & 0x3f8000) == 0x148000) break;
-                        v33 = v33 + 1;
-                        if (v32 == v33) goto L_b6;
-                    }
-                    v35 = *(ptr_u *)&g_14ab7f7d8;
-                    v36 = v34 & 0x7fff;
-                    v37 = (void *)v35->f0x0_64;
-                    if (((v37 == NULL) | ((~*(uint32_u *)(v35->f0x28_64 + ((uint64_t)v36 << 2)) & v35->f0x30_32) != 0)) == 0) {
-                        if ((uint8_t)sub_144ee2f70(*(uint64_u *)(v37 + v36 * v35->f0x8_32), (void *)a1 + 1744) != 0) goto L_b26;
+        if ((v22 ^ v28) <= 0x1ffff) {
+            v29 = v26->f0x30_32;
+            if ((v28 & v29) == v29) {
+                v30 = (void *)v26->f0x0_64;
+                if (v30 != NULL) {
+                    v31 = v30 + v27 * v26->f0x8_32;
+                    v32 = *(uint32_u *)(v31 + 72);
+                    if (v32 != 0) {
+                        v33 = 0;
+                        for (;;) {
+                            v34 = *(uint32_u *)(v31 + (v33 << 2) + 40);
+                            if ((v34 & 0x3f8000) == 0x148000) break;
+                            v33 = v33 + 1;
+                            if (v32 == v33) goto L_b6;
+                        }
+                        v35 = *(ptr_u *)&g_14ab7f7d8;
+                        v36 = v34 & 0x7fff;
+                        v37 = (void *)v35->f0x0_64;
+                        if (((v37 == NULL) | ((~*(uint32_u *)(v35->f0x28_64 + ((uint64_t)v36 << 2)) & v35->f0x30_32) != 0)) == 0) {
+                            if ((uint8_t)sub_144ee2f70(*(uint64_u *)(v37 + v36 * v35->f0x8_32), (void *)a1 + 1744) != 0) goto L_b26;
+                        }
                     }
                 }
             }

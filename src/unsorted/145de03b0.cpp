@@ -7,6 +7,7 @@
 #include "unsorted/140c0f450.h"
 #include "unsorted/140c884b0.h"
 #include "unsorted/14128d770.h"
+#include "unsorted/14128d7a0.h"
 #include "unsorted/1417f8560.h"
 #include "unsorted/14402c7a0.h"
 #include "unsorted/1459a0ef0.h"
@@ -15,10 +16,10 @@ uint64_t sub_145de03b0(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146c712b8));
+    v1 = *(ptr_u *)&g_146c712b8;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146c712b8)), ((uint64_t)(sub_14128d770)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_1417f8560)), ((uint64_t)(sub_14402c7a0)), ((uint64_t)(sub_140c10490)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146c712b8, sub_14128d770);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_1417f8560, sub_14402c7a0, sub_140c10490);
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_1459a0f50());
     }
     return (uint64_t)v1;

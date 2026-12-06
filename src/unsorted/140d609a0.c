@@ -11,7 +11,7 @@ void sub_140d609a0(void *a1)
 {
     uint32_t v1, v8, v10;
     void *v2, *v3, *v6, *v7, *v9, *v11;
-    uint64_t v4, v5, v12;
+    uint64_t v4, v5, v12, v13;
     uint8_t local_438[40];
 
     *(uint64_u *)&local_438[32] = 256;
@@ -54,11 +54,12 @@ void sub_140d609a0(void *a1)
     } while (v3 != v2);
     sub_144d9dab0(&g_149271d80);
     if (v8 != 0) {
-        v12 = 0;
+        v12 = (uint64_t)v8 << 2;
+        v13 = 0;
         for (;;) {
-            sub_140077970(*(uint64_u *)&g_14aad3cd0, *(uint32_u *)(local_438 + v12 + 40), 0);
-            v12 = v12 + 4;
-            if ((uint64_t)v8 << 2 == v12) break;
+            sub_140077970(*(uint64_u *)&g_14aad3cd0, *(uint32_u *)(local_438 + v13 + 40), 0);
+            v13 = v13 + 4;
+            if (v12 == v13) break;
         }
     }
     return;

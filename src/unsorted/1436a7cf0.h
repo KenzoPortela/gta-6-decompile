@@ -44,8 +44,8 @@ extern const uint8_t g_1464c7bb0[];
 extern uint8_t g_1492dec90[];
 
 int32_t class_1464c7bb0__vf50(uint64_t a1, void *a2);
-void class_1464c7bb0__vf63(uint64_t a1, struct s_1436a7da0_1 *a2);
-void class_1464c7690__vf63(uint64_t a1, struct s_1436a8130_1 *a2);
+uint64_t class_1464c7bb0__vf63(uint64_t a1, struct s_1436a7da0_1 *a2);
+uint64_t class_1464c7690__vf63(uint64_t a1, struct s_1436a8130_1 *a2);
 
 #ifdef __cplusplus
 }

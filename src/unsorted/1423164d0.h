@@ -55,6 +55,7 @@ struct class_1461ad200 * ctor(uint32_t a2, uint64_t a3);
 _Static_assert(sizeof(struct class_1461ad200) == 156, "");
 #define s_142316530_1 class_1461acf90
 
+struct class_1461ac360;
 struct class_1461acf90;
 struct class_1461acfd0;
 struct class_1461ad200;
@@ -66,7 +67,7 @@ extern const uint8_t g_1461ad200[];
 
 int32_t sub_1423164d0(struct s_1423164d0_0 *a1, struct class_1461acf90 *a2);
 void sub_142316520(void *a1);
-int32_t sub_142316530(uint64_t a1, struct class_1461acf90 *a2);
+int32_t sub_142316530(struct class_1461ac360 *a1, struct class_1461acf90 *a2);
 void sub_142316600(struct class_14658ff50 *a1, struct class_14658ff50 *a2, void *a3);
 int32_t sub_142316690(struct class_14658ff50 *a1, uint64_t a2);
 int8_t class_1461acfd0__vf0(uint64_t a1, void *a2);

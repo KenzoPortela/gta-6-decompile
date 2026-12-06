@@ -11,7 +11,7 @@ struct class_14655da90 *class_14655da90::deleting_dtor(uint32_t a2)
 {
     this->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 136);
     }
     return this;
 }
@@ -21,16 +21,14 @@ void class_14655da90::dtor()
     struct s_145b54950_32 *v1;
     uint32_t v2, v3;
 
-    this->vt = ((struct class_14655da90_vtbl *)((void *)&g_14655da90));
+    this->vt = (void *)&g_14655da90;
     this->f0x2138_64 = (uint64_t)"pH";
     v1 = (struct s_145b54950_32 *)this->f0x2780_64;
     if (v1 != NULL) {
-        v2 = v1->f0x8_32;
-        v1->f0x8_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1, "pH");
-            v3 = v1->f0xc_32;
-            v1->f0xc_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
             if (v3 == 1) {
                 VCALL(v1, 2)(v1);
             }

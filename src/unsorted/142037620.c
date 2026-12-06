@@ -34,7 +34,7 @@ void *sub_142037620(uint32_t a1)
     if (v3 == NULL) {
         return NULL;
     }
-    if ((uint32_t)VCALL(v3, 6)(v3)   != 2) {
+    if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3)   != 2) {
         return NULL;
     }
     v4 = (struct s_142037620_34 *)sub_14134d000(v3);

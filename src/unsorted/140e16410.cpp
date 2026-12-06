@@ -1,8 +1,9 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/140e16410.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140057650.h"
+#include "unsorted/140096e60.h"
 #include "unsorted/1404ae8f0.h"
 #include "unsorted/140e16550.h"
 #include "unsorted/140e16580.h"
@@ -10,78 +11,85 @@
 #include "unsorted/1450f85a0.h"
 #include "unsorted/14544ed30.h"
 
-void class_14670cba0::vf44()
+uint64_t class_14670cba0::vf44()
 {
-    uint64_t v1;
+    uint64_t v1, v2;
 
     v1 = sub_14544ed30(8, 32);
     this->f0x80_32 = this->f0x80_32 | (uint32_t)v1;
-    this->sub_140e16450();
+    v2 = this->sub_140e16450((uint64_t)(32));
     if (this->f0x98_32 != 0) {
         this->f0x80_8 = this->f0x80_8 | 0x10;
     }
-    return;
+    return v2;
 }
 
-void class_14670cba0::sub_140e16450()
+uint64_t class_14670cba0::sub_140e16450(uint64_t x1)
 {
-    void *v1, *v3, *v4, *v7, *v9, *v10, *v12, *v13;
-    struct s_144d9f880_0 *v2;
-    struct s_144d9f880_0 *v5;
-    struct s_140e16450_33 *v6;
-    uint32_t v8;
-    struct s_144d9f880_0 *v11;
-    struct s_144d9f880_0 *v14;
+    struct s_140e16450_32 *v1;
+    void *v2, *v4, *v5, *v8, *v10, *v11, *v13, *v14;
+    struct s_144d9f880_0 *v3;
+    struct s_144d9f880_0 *v6;
+    struct s_140e16450_33 *v7;
+    uint32_t v9;
+    struct s_144d9f880_0 *v12;
+    struct s_144d9f880_0 *v15;
     uint64_t local_20;
 
     this->f0x98_32 = 0;
-    v1 = *(ptr_u *)(this->f0x8_64 + 56);
-    if (v1 == NULL) {
-        return;
+    v1 = (struct s_140e16450_32 *)this->f0x8_64;
+    v2 = (void *)v1->f0x38_64;
+    if (v2 == NULL) {
+        return (uint64_t)v1;
     }
-    v2 = (struct s_144d9f880_0 *)VCALL(v1, 1)(v1);
-    v3 = *(ptr_u *)&g_146dd9630;
-    if ((uint8_t)sub_144d9f880(v2, v3) == 0) {
-        v4 = *(ptr_u *)(this->f0x8_64 + 56);
-        v5 = (struct s_144d9f880_0 *)VCALL(v4, 1)(v4, v3);
-        if ((uint8_t)sub_144d9f880(v5, ((void *)(*(uint64_u *)&g_146dd9658))) == 0) {
-            return;
+    v3 = (struct s_144d9f880_0 *)VCALL(v2, 1)(v2);
+    v4 = *(ptr_u *)&g_146dd9630;
+    if ((uint8_t)sub_144d9f880(v3, v4) == 0) {
+        v5 = *(ptr_u *)(this->f0x8_64 + 56);
+        v6 = (struct s_144d9f880_0 *)VCALL(v5, 1)(v5, v4);
+        v1 = (struct s_140e16450_32 *)sub_144d9f880(v6, *(uint64_u *)&g_146dd9658);
+        if ((uint8_t)(uint64_t)v1 == 0) {
+            return (uint64_t)v1;
         }
     }
-    sub_145100c00(((struct class_1463cda20 *)(this->f0x48_64)), &local_20);
-    v6 = (struct s_140e16450_33 *)local_20;
-    if (v6 == NULL) {
-        return;
-    }
-    v7 = (void *)v6->f0x8_64;
+    v1 = (struct s_140e16450_32 *)sub_145100c00(this->f0x48_64, &local_20);
+    v7 = (struct s_140e16450_33 *)local_20;
     if (v7 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    if ((uint8_t)sub_140e16550(v7) != 0) {
-        v8 = 1;
-        this->f0x98_32 = v8;
-        return;
+    v8 = (void *)v7->f0x8_64;
+    if (v8 == NULL) {
+        return (uint64_t)v1;
     }
-    v9 = (void *)v6->f0x8_64;
-    if (v9 == NULL) {
-        return;
+    v1 = (struct s_140e16450_32 *)sub_140e16550(v8);
+    if ((uint8_t)(uint64_t)v1 != 0) {
+        v9 = 1;
+        this->f0x98_32 = v9;
+        return (uint64_t)v1;
     }
-    if ((uint8_t)sub_140e16580(v9) == 0) {
-        return;
+    v10 = (void *)v7->f0x8_64;
+    if (v10 == NULL) {
+        return (uint64_t)v1;
     }
-    v10 = *(ptr_u *)(this->f0x8_64 + 56);
-    v11 = (struct s_144d9f880_0 *)VCALL(v10, 1)(v10);
-    v12 = *(ptr_u *)&g_146dd9678;
-    if ((uint8_t)sub_144d9f880(v11, v12) != 0) {
-        v8 = 2;
+    v1 = (struct s_140e16450_32 *)sub_140e16580(v10);
+    if ((uint8_t)(uint64_t)v1 == 0) {
+        return (uint64_t)v1;
+    }
+    v11 = *(ptr_u *)(this->f0x8_64 + 56);
+    v12 = (struct s_144d9f880_0 *)VCALL(v11, 1)(v11);
+    v13 = *(ptr_u *)&g_146dd9678;
+    v1 = (struct s_140e16450_32 *)sub_144d9f880(v12, v13);
+    if ((uint8_t)(uint64_t)v1 != 0) {
+        v9 = 2;
     } else {
-        v13 = *(ptr_u *)(this->f0x8_64 + 56);
-        v14 = (struct s_144d9f880_0 *)VCALL(v13, 1)(v13, v12);
-        if ((uint8_t)sub_144d9f880(v14, ((void *)(*(uint64_u *)&g_146dd9698))) == 0) {
-            return;
+        v14 = *(ptr_u *)(this->f0x8_64 + 56);
+        v15 = (struct s_144d9f880_0 *)VCALL(v14, 1)(v14, v13);
+        v1 = (struct s_140e16450_32 *)sub_144d9f880(v15, *(uint64_u *)&g_146dd9698);
+        if ((uint8_t)(uint64_t)v1 == 0) {
+            return (uint64_t)v1;
         }
-        v8 = 2;
+        v9 = 2;
     }
-    this->f0x98_32 = v8;
-    return;
+    this->f0x98_32 = v9;
+    return (uint64_t)v1;
 }

@@ -76,7 +76,7 @@ void sub_144f99710(struct s_144f99710_0 *a1)
     if (v2 == 2) {
         if ((uint8_t)sub_145441be0(*(uint64_u *)(g_149ab8130 + ((int64_t)(int8_t)a1->f0xa8_8 << 3))) != 0) {
             if (a1->f0xaa_8 == 1) {
-                sub_1443b1000(a1);
+                sub_1443b1000(a1, 4);
                 v4 = 3;
             } else {
                 v4 = 4;

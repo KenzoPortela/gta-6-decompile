@@ -16,7 +16,9 @@ int32_t vf7(void *a2, void *a3, uint64_t a4, uint64_t a5); struct class_14632df7
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14632df70) == 64, "");
 
-void sub_142ad5650(void);
+struct class_14632df70;
+
+struct class_14632df70 *sub_142ad5650(void);
 
 #ifdef __cplusplus
 }

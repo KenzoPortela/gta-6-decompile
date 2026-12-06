@@ -16,11 +16,10 @@ uint64_t sub_144ea5500(void *a1)
     v1 = *(uint16_u *)a1;
     if ((uint8_t)sub_144ea54f0(v1) != 0) {
         v2 = (struct s_144ea5500_33 *)sub_1452e4460(*(uint64_u *)(*(uint64_u *)&g_149e39e10 + 72), v1);
-        v3 = v2->f0x1c_16;
-        v2->f0x1c_16 = v3 - 1;
+        v3 = atomic_add16((uint64_t)&v2->f0x1c_16, 0xffff);
         if (v3 == 1) {
             sub_140063760(v2);
         }
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_144ea54e0)(a1);
+    return sub_144ea54e0(a1);
 }

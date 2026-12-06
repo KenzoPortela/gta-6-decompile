@@ -151,7 +151,7 @@ struct s_141d5b210_0 *sub_141d5b210(struct s_141d5b210_0 *a1, struct s_141d5b210
 struct s_141d5b270_0 *sub_141d5b270(struct s_141d5b270_0 *a1, struct s_141d5b270_1 *a2)
 {
     uint32_t v1, v2, v3;
-    uint64_t v4;
+    uint64_t v4, v5;
 
     if ((void *)a2 == a1) {
         return a1;
@@ -167,11 +167,12 @@ struct s_141d5b270_0 *sub_141d5b270(struct s_141d5b270_0 *a1, struct s_141d5b270
         if (v2 > 0x5dc1) {
             a1->f0x0_32 = v2;
         }
-        v4 = 0;
+        v4 = (uint64_t)v2 << 1;
+        v5 = 0;
         do {
-            *(uint16_u *)((void *)a1 + v4 + 8) = *(uint16_u *)((void *)a2 + v4 + 8);
-            v4 = v4 + 2;
-        } while ((uint64_t)v2 << 1 != v4);
+            *(uint16_u *)((void *)a1 + v5 + 8) = *(uint16_u *)((void *)a2 + v5 + 8);
+            v5 = v5 + 2;
+        } while (v4 != v5);
         v3 = a2->f0x0_32;
     }
     a1->f0x0_32 = v3;

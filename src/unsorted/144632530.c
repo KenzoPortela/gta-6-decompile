@@ -178,7 +178,7 @@ void sub_144632690(struct s_140004b40_0 *a1, struct s_144632690_1 *a2, uint32_t 
     v11 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v10, v10, 0, 2, 4, 6), v_shuffle32x4(v10, v10, 1, 3, 5, 7)));
     v12 = as_f32(rsqrtss(as_u32(v11)));
     *(uint32_u *)&local_a8[24] = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v11), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v12 * v12 * v11, -0.5f, 0.5f), v12, v12) * v11), 0, 32);
-    ((__regs_t (*)(FD_ANYARGS))sub_14319aa70)(a2, local_a8,   &v13);
+    sub_14319aa70(a2, local_a8,   &v13);
     *(uint8_t *)local_2c8 = 1;
     if (0.2f >= as_f32((uint32_t)v13)) {
         *(uint8_t *)local_2c8 = (uint8_t)sub_1453d8230(a2->f0x9c_32);

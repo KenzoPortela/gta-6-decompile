@@ -12,12 +12,10 @@ void sub_1429820e0(uint32_t a1, uint32_t a2)
 
     if (*(int32_u *)&g_1491aca18 < 0) {
         v1 = *(uint32_u *)&g_1491aca14;
-        v2 = *(uint32_u *)&g_1491aca18;
-        *(uint32_u *)&g_1491aca18 = v2 + 1;
+        v2 = atomic_add32((uint64_t)&g_1491aca18, 1);
         v3 = (v2 & 0x7fffffff) + v1;
     } else {
-        v4 = *(uint32_u *)&g_1491aca14;
-        *(uint32_u *)&g_1491aca14 = v4 + 1;
+        v4 = atomic_add32((uint64_t)&g_1491aca14, 1);
         v3 = v4;
     }
     if (v3 <= 127) {

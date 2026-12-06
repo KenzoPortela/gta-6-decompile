@@ -14,11 +14,11 @@ int8_t sub_145756350(struct s_1402f8ab0_0 *a1, struct s_145756350_1 *a2)
 
     v1 = sub_14505a210(a1, a2);
     v2 = sub_1402f8ab0(a1, a2->f0x9c_32);
-    ((uint64_t (*)(FD_ANYARGS))sub_140d55ce0)(*(uint32_u *)&g_14a1e8420, *(uint32_u *)&g_14a1e8424,   &v3);
+    sub_140d55ce0(*(uint32_u *)&g_14a1e8420, *(uint32_u *)&g_14a1e8424,   &v3);
     if (!(as_f32((uint32_t)v1) > as_f32((uint32_t)v3))) {
         v4 = 0;
     } else {
-        ((uint64_t (*)(FD_ANYARGS))sub_140d55ce0)(*(uint32_u *)&g_14a1e8428, *(uint32_u *)&g_14a1e842c,   &v5);
+        sub_140d55ce0(*(uint32_u *)&g_14a1e8428, *(uint32_u *)&g_14a1e842c,   &v5);
         v4 = as_f32((uint32_t)v5) > as_f32((uint32_t)v2);
     }
     return v4;

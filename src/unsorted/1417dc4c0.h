@@ -125,7 +125,7 @@ void *sub_1417dc970(struct s_1417dc970_0 *a1, void *a2, struct s_1417dc970_2 *a3
 uint64_t sub_1417dca40(struct s_1417dca50_0 *a1, uint32_t a2);
 uint64_t sub_1417dca50(struct s_1417dca50_0 *a1, uint32_t a2, uint8_t a3);
 void sub_1417dcae0(struct s_1417dcae0_0 *a1, uint32_t a2);
-uint64_t sub_1417dcd60(struct s_1417dcd60_0 *a1, void *a2, struct s_1417dcd60_2 *a3);
+void sub_1417dcd60(struct s_1417dcd60_0 *a1, void *a2, struct s_1417dcd60_2 *a3);
 void *sub_1417dd010(uint32_t a1);
 void sub_1417dd080(struct s_1417dd080_0 *a1, uint64_t a2, struct s_1417dd080_2 *a3, uint32_t a4);
 struct s_1417dd230_0 *sub_1417dd230(struct s_1417dd230_0 *a1);

@@ -6,7 +6,7 @@
 #include "unsorted/1408e64b0.h"
 #include "unsorted/141a03550.h"
 
-void class_1465d5860__vf4(uint64_t a1, struct s_1458c5600_1 *a2, struct s_1458c5600_2 *a3)
+struct s_1458c5650_0 *class_1465d5860__vf4(uint64_t a1, struct s_1458c5600_1 *a2, struct s_1458c5600_2 *a3)
 {
     struct s_1458c5650_0 *v1;
     struct s_1458c5600_32 *v2;
@@ -15,10 +15,10 @@ void class_1465d5860__vf4(uint64_t a1, struct s_1458c5600_1 *a2, struct s_1458c5
     if (v1 != NULL) {
         v2 = (struct s_1458c5600_32 *)a3->f0x48_64;
         if (v2 != NULL && (v2->f0xd0_32 & 0x7ff) == 61) {
-            sub_1458c5650(v1, v2); return;
+            return sub_1458c5650(v1, v2);
         }
     }
-    return;
+    return v1;
 }
 
 int8_t sub_1458c5650(struct s_1458c5650_0 *a1, struct s_1458c5650_1 *a2)

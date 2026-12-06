@@ -56,7 +56,7 @@ extern const uint8_t g_1463abee0[];
 extern uint64_t g_146a63f08;
 
 struct class_14659e650 *class_1463abee0__vf19(void);
-void sub_142f0d5a0(void);
+struct class_1463abee0 *sub_142f0d5a0(void);
 void sub_142f0d5e0(uint64_t a1, struct class_1463abee0 *a2);
 
 #ifdef __cplusplus

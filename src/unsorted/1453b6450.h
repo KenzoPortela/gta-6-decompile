@@ -11,7 +11,7 @@ struct class_146629a40;
 #define s_1453b6590_0 class_146543930
 struct class_146543930;
 
-void sub_1453b6590(struct s_1453b6590_0 *a1);
+int32_t sub_1453b6590(struct s_1453b6590_0 *a1);
 
 #ifdef __cplusplus
 }

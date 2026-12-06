@@ -49,7 +49,7 @@ struct s_140005570_0;
 
 void sub_1415a0b20(struct s_1415a0b20_0 *a1);
 struct s_1415a10d0_0 *sub_1415a10d0(struct s_1415a10d0_0 *a1);
-int32_t sub_1415a1140(struct s_1415a1140_0 *a1);
+void sub_1415a1140(struct s_1415a1140_0 *a1);
 void sub_1415a1160(struct s_1415a1160_0 *a1, struct s_1415a1160_1 *a2, void *a3);
 void sub_1415a1340(struct s_1415a1340_0 *a1, uint32_t a2);
 

@@ -10,26 +10,28 @@
 #include "unsorted/1412643b0.h"
 #include "unsorted/14503d800.h"
 
-void sub_1412640e0(struct s_1412640e0_0 *a1)
+uint64_t sub_1412640e0(struct s_1412640e0_0 *a1)
 {
     uint128_t xmm0;
     uint32_t v1;
     struct s_1412640e0_33 *v2;
     struct s_1412643b0_0 *v3;
-    void *v4, *v6, *v8, *v9, *v11, *v13, *v17;
-    uint64_t v5, v10;
+    void *v4, *v6, *v9, *v11, *v13;
+    uint64_t v5, v10, v18;
     struct s_14503e5c0_0 *v7;
+    struct class_14663bde0 *v8;
     struct s_14503e5c0_0 *v12;
     struct s_1412640e0_34 *v14;
     struct s_1402b8500_0 *v15;
     struct s_14503e5c0_0 *v16;
+    struct class_14663bde0 *v17;
 
     v1 = a1->f0x20_32;
     if (((uint8_t)v1 & 6) != 0) {
         a1->f0x20_32 = v1 & 0xfffffffd;
         if (((uint8_t)v1 & 4) != 0) {
             a1->f0x20_32 = v1 & 0xfffffff9;
-            ((void (*)(FD_ANYARGS))sub_140718800)(a1,   &xmm0);
+            sub_140718800(a1,   &xmm0);
         }
         v2 = (struct s_1412640e0_33 *)a1->f0x10_64;
         *(ptr_u *)(a1->f0x8_64 + 16) = v2;
@@ -57,7 +59,7 @@ void sub_1412640e0(struct s_1412640e0_0 *a1)
         v4 = (void *)a1->f0x48_64;
     }
     v8 = *(ptr_u *)&g_14abcc310;
-    VCALL(v8, 12)(v8, v4);
+    v8->vt->vf12__purecall(v8, v4);
     a1->f0x58_64 = 0;
     *(uint128_u *)&a1->f0x48_64 = 0;
     v9 = (void *)a1->f0x68_64;
@@ -91,18 +93,20 @@ void sub_1412640e0(struct s_1412640e0_0 *a1)
         v9 = (void *)a1->f0x68_64;
     }
     v17 = *(ptr_u *)&g_14abcc310;
-    VCALL(v17, 12)(v17, v9);
+    v18 = v17->vt->vf12__purecall(v17, v9);
     *(uint128_u *)&a1->f0x68_64 = 0;
     a1->f0x78_64 = 0;
-    return;
+    return v18;
 }
 
 void sub_141264270(struct s_141264270_0 *a1)
 {
     uint64_t v1, v3, v5, v6, v7;
-    void *v2, *v4, *v9, *v11;
+    struct class_14663bde0 *v2;
+    void *v4, *v9;
     uint16_t v8;
     struct s_14503e5c0_0 *v10;
+    struct class_14663bde0 *v11;
 
     if (a1->f0x30_64 != 0) {
         v1 = 0;
@@ -113,7 +117,7 @@ void sub_141264270(struct s_141264270_0 *a1)
         }
     }
     v2 = *(ptr_u *)&g_14abcc310;
-    VCALL(v2, 12)(v2, a1->f0x28_64);
+    v2->vt->vf12__purecall(v2, a1->f0x28_64);
     a1->f0x38_64 = 0;
     *(uint128_u *)&a1->f0x28_64 = 0;
     v3 = a1->f0x50_64;
@@ -147,7 +151,7 @@ void sub_141264270(struct s_141264270_0 *a1)
         }
     }
     v11 = *(ptr_u *)&g_14abcc310;
-    VCALL(v11, 12)(v11, v4);
+    v11->vt->vf12__purecall(v11, v4);
     a1->f0x58_64 = 0;
     *(uint128_u *)&a1->f0x48_64 = 0;
     a1->f0x20_32 = a1->f0x20_32 & 0xfffffe1f;

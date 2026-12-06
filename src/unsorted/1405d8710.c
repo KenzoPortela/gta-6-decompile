@@ -8,7 +8,7 @@ uint64_t sub_1405d8710(uint32_t a1, struct s_1405d8710_1 *a2, struct s_1405d8710
 {
     float v1, v2, v4;
     uint128_t v3;
-    int32_t v5;
+    uint32_t v5;
     uint8_t v6;
     uint64_t v7;
 
@@ -18,12 +18,12 @@ uint64_t sub_1405d8710(uint32_t a1, struct s_1405d8710_1 *a2, struct s_1405d8710
     v4 = v2 / as_f32((uint32_t)v3);
     v5 = (uint32_t)f32_to_i64_trunc(f32_round_trunc(v4 + as_f32((as_u32(v4) & 0x80000000) | 0x3effffff))) + a1;
     v6 = a4->f0x2_8;
-    if (__builtin_expect(!!((v6 & 1) != 0 && (a2->f0x31_8 & 1) != 0), 0)) {
+    if ((v6 & 1) != 0 && (a2->f0x31_8 & 1) != 0) {
         v7 = v5 + (uint32_t)f32_to_i64_trunc(v1 * 179.99998f);
     } else {
         v7 = v5;
     }
-    if (__builtin_expect(!!((v6 & 8) != 0 && (a2->f0xc_8 & 0x40) != 0), 0)) {
+    if ((v6 & 8) != 0 && (a2->f0xc_8 & 0x40) != 0) {
         v7 = (uint32_t)v7 + (uint32_t)f32_to_i64_trunc(v1 * 600.0f);
     }
     return v7;

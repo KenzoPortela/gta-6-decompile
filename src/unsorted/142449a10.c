@@ -58,20 +58,19 @@ void sub_142449a60(void *a1)
     return;
 }
 
-void sub_142449ab0(struct s_142449ab0_0 *a1)
+uint64_t sub_142449ab0(struct s_142449ab0_0 *a1)
 {
     struct s_142449ab0_32 *v1;
-    struct s_1413399f0_0 *v2;
 
     v1 = (struct s_142449ab0_32 *)VCALL(a1, 1)(a1);
     if (v1 != NULL) {
-        v2 = (struct s_1413399f0_0 *)sub_144f20ff0(v1->f0x9c_32);
-        if (v2 != NULL) {
+        v1 = (struct s_142449ab0_32 *)sub_144f20ff0(v1->f0x9c_32);
+        if (v1 != NULL) {
             a1->f0x14_8 = 6;
-            sub_1413399f0(v2, a1->f0xc_64);
-            VCALL(a1, 4)(a1); return;
+            sub_1413399f0(v1, a1->f0xc_64);
+            return VCALL(a1, 4)(a1);
         }
     }
     a1->f0x14_8 = 1;
-    return;
+    return (uint64_t)v1;
 }

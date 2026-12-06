@@ -21,7 +21,7 @@ _Static_assert(sizeof(struct s_14496f110_32) == 20, "");
 struct s_14496f110_0;
 
 void sub_14496f100(uint64_t a1, uint8_t a2, uint32_t a3);
-void sub_14496f110(struct s_14496f110_0 *a1);
+void *sub_14496f110(struct s_14496f110_0 *a1);
 
 #ifdef __cplusplus
 }

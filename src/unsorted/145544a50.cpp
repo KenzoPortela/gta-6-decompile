@@ -12,7 +12,7 @@ struct class_1466dea50 *class_1466dea50::ctor(struct s_1400548c0_2 *a2, struct s
     struct class_1466dea50 *self = this;
     uint64_t v1, v2, v3, v4;
 
-    self->vt = ((struct class_1466dea50_vtbl *)((void *)&g_1466dea50));
+    self->vt = (void *)&g_1466dea50;
     v1 = a2->f0x0_64;
     if (v1 == 0) {
         v2 = a2->f0x8_64;

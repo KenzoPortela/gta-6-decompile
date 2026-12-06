@@ -4,10 +4,13 @@
 #include "unsorted/14000aa70.h"
 #include "unsorted/1409ea7e0.h"
 
-void class_1461f7650::vf79()
+int32_t class_1461f7650::vf79()
 {
-    if ((this->f0xe8_32 & 0x380000) == 0x180000) {
-        return;
+    uint32_t v1;
+
+    v1 = this->f0xe8_32 & 0x380000;
+    if (v1 == 0x180000) {
+        return v1;
     }
-    sub_1409ea7e0(((struct s_1400016d0_33 *)(this))); return;
+    return sub_1409ea7e0(this, 0);
 }

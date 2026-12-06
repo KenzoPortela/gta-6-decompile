@@ -19,21 +19,19 @@ uint64_t class_146526770::vf4()
     v3 = (int64_t)v1 * 17664;
     v4 = v2 - ((uint32_t)(v1 + (uint64_t)(v2 >> 31) + 1) & 0xfffffffe);
     this->f0x18_32 = v4;
-    v5 = ((char *)((void *)this)) + v3;
-    v6 = ((char *)(v5)) + 237;
-    v7 = *(uint8_t *)v6;
-    *(uint8_t *)v6 = v7 == 0 ? 1 : v7;
+    v5 = (void *)this + v3;
+    v6 = v5 + 237;
+    v7 = atomic_cas8((uint64_t)v6, 0, 1);
     if ((uint8_t)-v7 != 0) {
         v8 = (int64_t)v4 * 17664;
-        v9 = ((struct s_140057810_32 *)(((char *)((void *)this)) + 32 + v8));
-        v10 = ((char *)((void *)v9)) + 205;
-        v11 = *(uint8_t *)v10;
-        *(uint8_t *)v10 = v11 == 0 ? 1 : v11;
+        v9 = (void *)this + 32 + v8;
+        v10 = (void *)v9 + 205;
+        v11 = atomic_cas8((uint64_t)v10, 0, 1);
         if ((uint8_t)-v11 != 0) {
             return 0;
         }
     } else {
-        v9 = ((struct s_140057810_32 *)(((char *)(v5)) + 32));
+        v9 = v5 + 32;
         v8 = (uint32_t)v4;
     }
     this->f0xc_32 = *(uint32_u *)&g_14abbef40;

@@ -3,7 +3,7 @@
 #include "unsorted/141f75a10.h"
 #include "unsorted/144f97130.h"
 
-int32_t sub_141f75a10(void)
+void sub_141f75a10(void)
 {
     struct s_141f75a10_32 *v1;
     uint128_t v2, v10, v11, v13;
@@ -51,5 +51,5 @@ int32_t sub_141f75a10(void)
     *(uint64_u *)&g_1475e6fc0 = 0x81000;
     *(ptr_u *)&g_1475e6fd0 = v1;
     *(uint64_u *)&g_1475e6fd8 = 0;
-    return 0;
+    return;
 }

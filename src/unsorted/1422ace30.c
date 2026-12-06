@@ -25,9 +25,8 @@ struct s_1422ace30_0 *sub_1422ace30(struct s_1422ace30_0 *a1, uint32_t a2)
 
     v1 = (struct s_1422ace30_32 *)a1->f0x4f0_64;
     if (v1 != NULL) {
-        v2 = (struct s_1422ace30_32 *)a1->f0x4f0_64;
+        v2 = (struct s_1422ace30_32 *)atomic_cas64((uint64_t)&a1->f0x4f0_64, (uint64_t)v1, 0);
         v3 = v1 == v2;
-        a1->f0x4f0_64 = v3 ? 0 : (uint64_t)v2;
         if ((uint64_t)v1 == (v3 ? (uint64_t)v1 : (uint64_t)v2)) {
             v4 = (void *)a1 + 1232;
             v5 = (struct s_1422ace30_33 *)v1->f0x18_64;
@@ -81,7 +80,7 @@ struct s_1422ace30_0 *sub_1422ace30(struct s_1422ace30_0 *a1, uint32_t a2)
             if (v16 == NULL) goto continue_b24;
             do {
                 v17 = (struct s_1422ace30_39 *)v16->f0x8_64;
-                sub_144d9c130(v16);
+                sub_144d9c130(v16, 16);
                 v16 = v17;
             } while (v16 != NULL);
             v15 = a1->f0x240_32;
@@ -98,7 +97,7 @@ struct s_1422ace30_0 *sub_1422ace30(struct s_1422ace30_0 *a1, uint32_t a2)
     a1->f0x240_32 = 0;
     sub_1422a41f0((void *)a1 + 64);
     if (a2 != 0) {
-        sub_144d9c130(a1);
+        sub_144d9c130(a1, 16);
     }
     return a1;
 }

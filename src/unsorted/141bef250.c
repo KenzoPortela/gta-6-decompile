@@ -21,10 +21,10 @@ void sub_141bef250(struct s_141bef250_0 *a1, struct s_141bef250_1 *a2, uint8_t a
     struct s_141bef250_33 *v2;
     struct s_141bef250_34 *v3;
     struct s_141bef250_35 *v4;
-    uint128_t v5, v6, v7, v8, v13, v14, v16, v17, v18, v19, v20, v21, v25;
+    uint128_t v5, v6, v7, v8, v13, v14, v16, v17, v18, v19, v20, v21, v26;
     uint32_t v9, v10;
-    void *v11, *v12, *v15, *v24;
-    float v22, v23;
+    void *v11, *v12, *v15, *v25;
+    float v22, v23, v24;
     uint8_t local_c8[8];
     uint8_t local_b8[8];
     uint128_t local_a8;
@@ -70,14 +70,15 @@ void sub_141bef250(struct s_141bef250_0 *a1, struct s_141bef250_1 *a2, uint8_t a
             sub_140c45ef0(&local_98, v14 ^ u128(0x8000000080000000, 0x8000000080000000), v12, (void *)v2 + 16, v11);
             sub_14113c1f0(v3->f0x8_64, (uint8_t)v3->f0x14_32, local_b8);
             v22 = *(float_u *)&local_b8[4];
+            v23 = f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v22) ^ u128(0x8000000080000000, 0x8000000080000000))), v22);
             sub_140c45e50(v3->f0x8_64, (uint8_t)v3->f0x14_32, local_c8);
-            v23 = *(float_u *)&local_c8[4];
-            v24 = (void *)v2 + 48;
-            v25 = (uint128_t)as_u32(v23) ^ u128(0x8000000080000000, 0x8000000080000000);
-            *(uint128_t *)v24 = *(uint128_t *)v12;
+            v24 = *(float_u *)&local_c8[4];
+            v25 = (void *)v2 + 48;
+            v26 = (uint128_t)as_u32(v24) ^ u128(0x8000000080000000, 0x8000000080000000);
+            *(uint128_t *)v25 = *(uint128_t *)v12;
             v2->f0x18_64 = v2->f0x10_64;
             local_a8 = *(uint128_t *)v12;
-            sub_140c45ef0(&local_a8, insert128(v25, as_u32(f32_max_x86(as_f32((uint32_t)v25), v23) + f32_max_x86(as_f32((uint32_t)((uint128_t)as_u32(v22) ^ u128(0x8000000080000000, 0x8000000080000000))), v22)), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000), v24, (void *)v2 + 24, (void *)v2 + 28);
+            sub_140c45ef0(&local_a8, insert128(v26, as_u32(f32_max_x86(as_f32((uint32_t)v26), v24) + v23), 0, 32) ^ u128(0x8000000080000000, 0x8000000080000000), v25, (void *)v2 + 24, (void *)v2 + 28);
             if (a3 != 0) {
                 sub_141bef560(a1); return;
             }

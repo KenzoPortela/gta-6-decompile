@@ -14,12 +14,12 @@ __regs_t sub_141907520(uint32_t a1, uint8_t a2)
     void *v6;
     uint32_t local_14;
 
-    ((struct s_1454bfed0_16 * (*)(FD_ANYARGS))sub_1454bfed0)(&local_14, a1,   &v1,   &v2);
+    sub_1454bfed0(&local_14, a1,   &v1,   &v2);
     v3 = local_14;
     if (v3 == 0) {
         return __regs(  (uint64_t)v1,   v2);
     }
-    v1 = (struct s_141907520_32 *)((void * (*)(FD_ANYARGS))sub_144f61f30)(v3,   &v2);
+    v1 = (struct s_141907520_32 *)sub_144f61f30(v3,   &v2);
     if (v1 != NULL) {
         v4 = v1->f0x344_8;
         if (v4 == 7) {

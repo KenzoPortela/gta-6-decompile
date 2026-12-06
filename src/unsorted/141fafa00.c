@@ -63,9 +63,9 @@ int32_t sub_141fafa00(struct s_141fafa00_0 *a1)
     }
     v8 = (struct s_141fafa00_32 *)a1->f0xb0_64;
     v9 = v8->f0xfa_8;
-    if (v9 > 6 || !(((uint32_t)98 >> ((uint32_t)v9 & 0x1f)) & 1)) {
+    if (v9 > 6) {
         v6 = v1;
-    } else {
+    } else if (((uint32_t)98 >> ((uint32_t)v9 & 0x1f)) & 1) {
         v6 = ((uint64_t)v1 & 0xffffffffffffff00) | 1;
         v10 = VCALL(v8, 144)(v8, 1);
         v8 = (struct s_141fafa00_32 *)a1->f0xb0_64;
@@ -79,6 +79,8 @@ int32_t sub_141fafa00(struct s_141fafa00_0 *a1)
             }
             return v6;
         }
+    } else {
+        v6 = v1;
     }
     v12 = (struct s_141fafa00_33 *)sub_144edc640(v8->f0x9c_32);
     if (v12 == NULL) {

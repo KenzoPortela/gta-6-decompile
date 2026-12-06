@@ -16,7 +16,7 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/145647140.h"
 
-void sub_142b41fa0(struct s_142b41fa0_0 *a1)
+uint64_t sub_142b41fa0(struct s_142b41fa0_0 *a1)
 {
     uint32_t v1;
     struct s_142b41fa0_33 *v2;
@@ -38,23 +38,24 @@ void sub_142b41fa0(struct s_142b41fa0_0 *a1)
         if (v2 != NULL) {
             if (v2->f0x344_8 != 7) {
                 v3 = sub_144f61f30(local_d4) + 836;
-                if (*(uint8_t *)v3 != 4 && *(uint8_t *)v3 != 5 && *(uint8_t *)v3 != 6) {
-                    v4 = (struct s_142b42090_0 *)sub_144f61f30(local_d4);
-                    *(uint64_u *)&local_c8[64] = a1->f0x40_64;
-                    v5 = *(v256_u *)((void *)a1 + 32);
-                    *(v256_u *)local_c8 = *(v256_u *)a1;
-                    *(v256_u *)&local_c8[32] = v5;
-                    v6 = (struct s_142b41fa0_32 *)a1->f0x48_64;
-                    *(uint128_u *)&local_78[80] = 0;
-                    *(uint64_u *)&local_78[96] = 0;
-                    sub_142b42090(v4, v6->f0x0_32, local_78, local_c8);
+                if (*(uint8_t *)v3 != 4) {
+                    if (*(uint8_t *)v3 != 5 && *(uint8_t *)v3 != 6) {
+                        v4 = (struct s_142b42090_0 *)sub_144f61f30(local_d4);
+                        *(uint64_u *)&local_c8[64] = a1->f0x40_64;
+                        v5 = *(v256_u *)((void *)a1 + 32);
+                        *(v256_u *)local_c8 = *(v256_u *)a1;
+                        *(v256_u *)&local_c8[32] = v5;
+                        v6 = (struct s_142b41fa0_32 *)a1->f0x48_64;
+                        *(uint128_u *)&local_78[80] = 0;
+                        *(uint64_u *)&local_78[96] = 0;
+                        sub_142b42090(v4, v6->f0x0_32, local_78, local_c8);
+                    }
                 }
             }
         }
     }
     sub_140645130();
-    sub_140644920(local_d0);
-    return;
+    return sub_140644920(local_d0);
 }
 
 void sub_142b42090(struct s_142b42090_0 *a1, uint32_t a2, struct s_142b42090_2 *a3, struct s_142b42090_3 *a4)

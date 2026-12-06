@@ -130,9 +130,9 @@ void sub_1407c0290(void)
         } else {
             v9 = sub_14510df80();
             if ((uint8_t)sub_144d9d7a0(*(uint16_u *)&g_149edd944, *(uint16_u *)&g_149edd946) == 0) {
+                v7 = insert128(0x3f800000, as_u32(1.0f - as_f32((uint32_t)v9)), 0, 32);
                 v8 = (struct s_1407c0290_34 *)sub_144f57870(*(uint32_u *)&g_149edd940);
                 v10 = *(uint32_u *)&g_149edd968;
-                v7 = insert128(0x3f800000, as_u32(1.0f - as_f32((uint32_t)v9)), 0, 32);
                 goto L_b20;
             }
             v8 = (struct s_1407c0290_34 *)sub_144f57870(*(uint32_u *)&g_149edd944);
@@ -233,10 +233,10 @@ L_b26:
         }
     }
     if (v8 == NULL) {
-        if (v13 == NULL) goto L_1407c0735;
+        if (v13 == NULL) goto L_b51;
     } else {
         v13 = (struct s_1407c0290_36 *)v8->f0xc8_64;
-        if (v13 == NULL) goto L_1407c0735;
+        if (v13 == NULL) goto L_b51;
         v28 = *(uint32_u *)local_3c4;
         if ((uint32_t)(v28 - 1) <= 29 && (int32_t)v13->f0x114_32 > v28) {
             v29 = (struct s_1407c0290_41 *)v13->f0x20_64;
@@ -255,7 +255,7 @@ L_b46:
         if ((uint32_t)(v32 - 1) > 29 || (int32_t)v13->f0x114_32 <= v32 || (*(uint8_t *)(v13->f0x20_64 + 193) & 1) != 0) goto L_b52;
         v33 = v32;
         goto L_b54;
-    L_1407c0735:
+    L_b51:
         *(uint64_u *)&local_3b8[8] = 0;
         *(uint64_u *)&local_3c4[4] = 0;
         v13 = NULL;

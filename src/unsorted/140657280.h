@@ -15,8 +15,8 @@ extern "C" {
 #define s_140657290_0 class_1463de130
 struct class_1463de130;
 
-void sub_140657280(struct s_140657290_0 *a1);
-void sub_140657290(struct s_140657290_0 *a1);
+int8_t sub_140657280(struct s_140657290_0 *a1);
+int8_t sub_140657290(struct s_140657290_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -18,12 +18,12 @@ int8_t class_146376ca0::vf11(struct s_145570210_1 *a2, uint64_t a3, void *a4)
 
     VCALL(a4, 4)(a4, &local_38);
     if (this->f0x40_8 == 0) {
-        if ((uint8_t)VCALL(a4, 7)(a4)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a4, 7))(a4)   != 0) {
             return 0;
         }
     }
     if (this->f0x41_8 == 0) {
-        if ((uint8_t)VCALL(a4, 8)(a4)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a4, 8))(a4)   != 0) {
             return 0;
         }
     }
@@ -35,7 +35,7 @@ int8_t class_146376ca0::vf11(struct s_145570210_1 *a2, uint64_t a3, void *a4)
         return 0;
     }
     v2 = local_38;
-    v3 = ((struct s_1400682f0_33 *)(((char *)((void *)v1)) + 32));
+    v3 = (void *)v1 + 32;
     v4 = 0;
     for (;;) {
         v5 = v3->f0x8_64 + ((uint64_t)v4 << 6);

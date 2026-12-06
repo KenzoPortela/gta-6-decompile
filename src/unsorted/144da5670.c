@@ -2,13 +2,14 @@
 #include "imports.h"
 #include "unsorted/144da5670.h"
 #include "unsorted/140007d30.h"
+#include "unsorted/140019db0.h"
 #include "unsorted/14002cb00.h"
 #include "unsorted/140034db0.h"
 #include "unsorted/144a7bd20.h"
 #include "unsorted/144da5740.h"
 #include "unsorted/144e2a0d0.h"
 
-void sub_144da5670(struct s_144da5670_0 *a1, struct s_144da5670_1 *a2, void *a3, uint64_t a4)
+void sub_144da5670(struct s_144da5670_0 *a1, struct s_144da5670_1 *a2, void *a3)
 {
     struct s_144e2ac90_0 *v1;
     uint64_t v2;

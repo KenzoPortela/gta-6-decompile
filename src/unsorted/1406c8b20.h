@@ -52,8 +52,8 @@ struct class_146629d10;
 struct s_145379900_1;
 
 void sub_1406c8b20(struct s_1406c8b20_0 *a1, struct s_1406c8b20_1 *a2, uint32_t a3, uint32_t a4, uint64_t a5);
-void sub_1406c8fd0(void);
-void sub_1406c8fe0(void);
+uint64_t sub_1406c8fd0(void);
+uint64_t sub_1406c8fe0(void);
 void sub_1406c8ff0(struct s_1406c8ff0_0 *a1, struct s_1406c8ff0_1 *a2, struct s_1406c8ff0_2 *a3, uint64_t a4);
 __regs_t sub_1406c9050(struct s_1406c9050_0 *a1, struct s_145379900_1 *a2, uint64_t a3);
 void *sub_1406c90b0(struct s_1406c90b0_0 *a1, uint32_t a2);

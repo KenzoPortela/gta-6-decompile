@@ -144,8 +144,8 @@ extern const uint8_t g_146639ab0[];
 void sub_140b5ca40(struct s_140b5ca40_0 *a1);
 void sub_140b5ca60(struct s_140b5ca60_0 *a1);
 struct s_140b5cd00_1 *sub_140b5cd00(struct class_14663bf00 *a1, struct s_140b5cd00_1 *a2);
-uint64_t sub_140b5cd40(struct s_140b5cd40_0 *a1, uint64_t a2);
-uint64_t sub_140b5d5b0(struct s_140b5d5b0_0 *a1, void *a2, uint32_t a3, uint64_t a4);
+void sub_140b5cd40(struct s_140b5cd40_0 *a1, uint64_t a2);
+void sub_140b5d5b0(struct s_140b5d5b0_0 *a1, void *a2, uint32_t a3, uint64_t a4);
 void sub_140b5d6c0(struct s_140b5d6c0_0 *a1, void *a2, uint64_t a3);
 
 #ifdef __cplusplus

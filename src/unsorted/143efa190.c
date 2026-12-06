@@ -206,7 +206,7 @@ L_b44:
     if (v39 != NULL) {
         sub_144d9c130(v39);
     }
-    sub_144d9c130(v34);
+    sub_144d9c130(v34, 48);
     *(uint64_u *)&g_1498fadd8 = 0;
     return;
 }
@@ -220,7 +220,7 @@ void sub_143efa4c0(void *a1)
     while (v1 != NULL) {
         v2 = (struct s_143efa4c0_32 *)v1->f0x18_64;
         sub_140004390(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 144);
         v1 = v2;
     }
     return;

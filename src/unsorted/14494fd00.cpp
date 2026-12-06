@@ -18,7 +18,7 @@ struct class_1466a17d8 *class_1466a17d8::deleting_dtor(uint32_t a2)
     struct s_14494fd00_35 *v9;
     struct s_14494fd00_36 *v11;
 
-    this->vt = ((struct class_1466a17d8_vtbl *)((void *)&g_1466a17d8));
+    this->vt = (void *)&g_1466a17d8;
     this->f0x9b8_64 = (uint64_t)&g_14671a010;
     v1 = (void *)this->f0x9c0_64;
     if (v1 != NULL) {
@@ -31,24 +31,21 @@ struct class_1466a17d8 *class_1466a17d8::deleting_dtor(uint32_t a2)
     }
     v3 = (struct s_14494fd00_32 *)this->f0x680_64;
     if (v3 != NULL) {
-        v4 = v3->f0x10_32;
-        v3->f0x10_32 = v4 - 1;
+        v4 = atomic_add32((uint64_t)&v3->f0x10_32, 0xffffffff);
         if (v4 == 1) {
             VCALL(v3, 0)(v3, 1);
         }
     }
     v5 = (struct s_14494fd00_33 *)this->f0x5a0_64;
     if (v5 != NULL) {
-        v6 = v5->f0x10_32;
-        v5->f0x10_32 = v6 - 1;
+        v6 = atomic_add32((uint64_t)&v5->f0x10_32, 0xffffffff);
         if (v6 == 1) {
             VCALL(v5, 0)(v5, 1);
         }
     }
     v7 = (struct s_14494fd00_34 *)this->f0x4c0_64;
     if (v7 != NULL) {
-        v8 = v7->f0x10_32;
-        v7->f0x10_32 = v8 - 1;
+        v8 = atomic_add32((uint64_t)&v7->f0x10_32, 0xffffffff);
         if (v8 == 1) {
             VCALL(v7, 0)(v7, 1);
         }
@@ -56,8 +53,7 @@ struct class_1466a17d8 *class_1466a17d8::deleting_dtor(uint32_t a2)
     this->f0x300_64 = (uint64_t)&g_14669b8d0;
     v9 = (struct s_14494fd00_35 *)this->f0x320_64;
     if (v9 != NULL) {
-        v10 = v9->f0x10_32;
-        v9->f0x10_32 = v10 - 1;
+        v10 = atomic_add32((uint64_t)&v9->f0x10_32, 0xffffffff);
         if (v10 == 1) {
             VCALL(v9, 0)(v9, 1);
         }
@@ -65,15 +61,14 @@ struct class_1466a17d8 *class_1466a17d8::deleting_dtor(uint32_t a2)
     this->f0x190_64 = (uint64_t)&g_14669b8d0;
     v11 = (struct s_14494fd00_36 *)this->f0x1b0_64;
     if (v11 != NULL) {
-        v12 = v11->f0x10_32;
-        v11->f0x10_32 = v12 - 1;
+        v12 = atomic_add32((uint64_t)&v11->f0x10_32, 0xffffffff);
         if (v12 == 1) {
             VCALL(v11, 0)(v11, 1);
         }
     }
     ((struct class_146209118 *)((struct class_146209118 *)this))->dtor();
     if (a2 != 0) {
-        sub_1400bc0e0(((uint64_t)(this)));
+        sub_1400bc0e0(this);
     }
     return this;
 }

@@ -95,9 +95,9 @@ void sub_145bbc3a0(void);
 void sub_145bbc440(void);
 void sub_145bbc460(void);
 void sub_145bbc480(void *a1);
-uint128_t sub_145bbc4d0(struct s_145bbc4d0_0 *a1);
+void sub_145bbc4d0(struct s_145bbc4d0_0 *a1);
 void sub_145bbc610(void);
-int32_t sub_145bbc700(struct s_145bbc700_0 *a1);
+void sub_145bbc700(struct s_145bbc700_0 *a1);
 
 #ifdef __cplusplus
 }

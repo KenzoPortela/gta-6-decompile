@@ -23,9 +23,8 @@ void sub_142ad03d0(struct s_142ad03d0_0 *a1, struct s_142ad03d0_1 *a2)
     if (a2 == NULL) {
         sub_144d9dab0(v1); return;
     }
-    v2 = a2->f0x20_64;
+    v2 = atomic_cas64((uint64_t)&a2->f0x20_64, (uint64_t)&a1->f0x50_64, 0);
     v3 = (uint64_t)&a1->f0x50_64 == v2;
-    a2->f0x20_64 = v3 ? 0 : v2;
     if ((uint64_t)&a1->f0x50_64 != (v3 ? (uint64_t)&a1->f0x50_64 : v2)) {
         sub_144d9dab0(v1); return;
     }

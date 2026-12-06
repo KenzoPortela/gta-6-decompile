@@ -60,11 +60,11 @@ extern uint32_t g_14a9519ec;
 
 int32_t sub_140cb09f0(struct s_140cb09f0_0 *a1, struct s_140cb0fd0_0 *a2);
 void sub_140cb0a20(struct s_140cb0a20_0 *a1, struct s_140cb0fd0_0 *a2);
-float sub_140cb0e80(struct s_140cb0e80_0 *a1);
-float sub_140cb0ef0(struct s_140cb0ef0_0 *a1, struct s_140cb0fd0_0 *a2, uint8_t a3);
+void sub_140cb0e80(struct s_140cb0e80_0 *a1);
+void sub_140cb0ef0(struct s_140cb0ef0_0 *a1, struct s_140cb0fd0_0 *a2, uint8_t a3);
 void *sub_140cb0fd0(struct s_140cb0fd0_0 *a1);
 void sub_140cb10b0(struct s_140cb10b0_0 *a1, void *a2, void *a3, void *a4);
-float sub_140cb11a0(struct s_140cb11a0_0 *a1, struct s_140cb0fd0_0 *a2, uint8_t a3);
+void sub_140cb11a0(struct s_140cb11a0_0 *a1, struct s_140cb0fd0_0 *a2, uint8_t a3);
 int32_t sub_140cb1280(struct s_141fd4f00_0 *a1, struct s_141fd4f00_0 *a2, uint32_t a3, struct class_1463fc300 *a4);
 int8_t sub_140cb14e0(void *a1, void *a2);
 

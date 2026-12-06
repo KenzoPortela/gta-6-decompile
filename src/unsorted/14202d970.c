@@ -6,10 +6,10 @@
 #include "unsorted/14076b2d0.h"
 #include "unsorted/140cba630.h"
 
-void sub_14202d970(struct s_14202d970_0 *a1, uint64_t a2, uint64_t a3)
+uint64_t sub_14202d970(struct s_14202d970_0 *a1, uint64_t a2, uint64_t a3)
 {
     struct s_14202d970_32 *v1;
-    uint64_t v2, v3, v4, v5, v6, v7;
+    uint64_t v2, v3, v4, v5, v6, v7, v8;
     uint8_t local_10[6];
 
     v1 = *(ptr_u *)&g_14876f728;
@@ -30,11 +30,11 @@ void sub_14202d970(struct s_14202d970_0 *a1, uint64_t a2, uint64_t a3)
     if (v6 == 0) {
         *(uint32_u *)local_10 = 0xffffffff;
         *(uint16_u *)&local_10[4] = 0xffff;
-        ((fn_t)v7)(v5, local_10, 3, 0);
+        v8 = ((fn_t)v7)(v5, local_10, 3, 0);
     } else {
         *(uint32_u *)local_10 = 0xffffffff;
         *(uint16_u *)&local_10[4] = 0xffff;
-        ((fn_t)v7)(v6, v5, local_10, 3, 0);
+        v8 = ((fn_t)v7)(v6, v5, local_10, 3, 0);
     }
-    return;
+    return v8;
 }

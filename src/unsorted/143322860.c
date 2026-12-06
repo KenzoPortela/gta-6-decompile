@@ -8,7 +8,7 @@
 void sub_143322860(struct s_143322860_0 *a1, void *a2, uint64_t a3, uint32_t a4)
 {
     uint16_t v1, v11, v31;
-    void *v2, *v5, *v9, *v16, *v19, *v23, *v29, *v30;
+    void *v2, *v5, *v9, *v16, *v19, *v23, *v29, *v30, *v33;
     uint64_t v3, v6, v7, v8, v13, v15, v18, v20, v22, v26, v28;
     uint32_t v4, v10, v17, v24, v25;
     struct s_143322860_32 *v12, *v14, *v21, *v27, *v32;
@@ -116,7 +116,8 @@ void sub_143322860(struct s_143322860_0 *a1, void *a2, uint64_t a3, uint32_t a4)
     v31 = a1->f0x28_16;
     if (v31 != 0) {
         v32 = (struct s_143322860_32 *)a1->f0x20_64;
-        sub_141d4f830(v32, (void *)v32 + ((uint64_t)v31 << 3), v31);
+        v33 = (void *)v32 + ((uint64_t)v31 << 3);
+        sub_141d4f830(v32, v33, v31);
     }
     a1->f0x18_8 = 1;
     v4 = v25;

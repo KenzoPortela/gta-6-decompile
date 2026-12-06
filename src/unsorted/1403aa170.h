@@ -60,7 +60,7 @@ extern uint8_t g_147c17388[];
 extern uint64_t g_147c17390;
 
 uint64_t sub_1403aa170(struct class_14646d8b0 *a1);
-uint64_t sub_1403aa180(uint32_t a1);
+void sub_1403aa180(uint32_t a1);
 struct class_1465004b0 *sub_1403aa240(struct class_1465004b0 *a1, uint32_t a2);
 uint64_t sub_1403aa270(uint64_t a1);
 

@@ -24,14 +24,15 @@ void sub_140dc4b00(void)
 
 void sub_140dc4b20(void)
 {
-    uint128_t v1, v2;
+    uint128_t v1, v2, v3;
     uint8_t local_28[12];
 
     *(uint32_u *)&g_14aa4bba0 = (uint32_t)sub_140636ba0();
     sub_144860cf0();
     sub_1406b9ef0();
     sub_144e75fe0(local_28);
-    ((void (*)(FD_ANYARGS))sub_14506f480)(local_28, 0,   &v1);
-    v2 = sub_140f56400(*(uint32_u *)&local_28[8]);
-    sub_1425a8b10(insert128(v1, as_u32(as_f32((uint32_t)v1) + 273.15f), 0, 32), insert128(v2, as_u32(as_f32((uint32_t)v2) * 0.3048f), 0, 32)); return;
+    sub_14506f480(local_28, 0,   &v1);
+    v2 = insert128(v1, as_u32(as_f32((uint32_t)v1) + 273.15f), 0, 32);
+    v3 = sub_140f56400(*(uint32_u *)&local_28[8]);
+    sub_1425a8b10(v2, insert128(v3, as_u32(as_f32((uint32_t)v3) * 0.3048f), 0, 32)); return;
 }

@@ -7,12 +7,12 @@
 void sub_140090b80(void)
 {
     uint128_t v1, v2, v3;
-    uint32_t v4, v8, v9, v12, v15;
+    uint32_t v4, v8, v9, v12, v16;
     int32_t v5;
     void *v6, *v10, *v13;
     int64_t v7;
     struct s_140090b80_32 *v11;
-    uint64_t v14;
+    uint64_t v14, v15;
     uint128_t local_28;
     uint128_t local_18;
 
@@ -41,20 +41,21 @@ void sub_140090b80(void)
         v12 = *(uint32_u *)&g_14a951ccc;
         if (v12 != 0) {
             v13 = *(ptr_u *)&g_14a951cd0;
-            v14 = 0;
+            v14 = (uint64_t)v12 << 3;
+            v15 = 0;
             do {
-                if (*(uint64_u *)(v13 + v14) == (uint64_t)v11) goto continue_b5;
-                v14 = v14 + 8;
-            } while ((uint64_t)v12 << 3 != v14);
+                if (*(uint64_u *)(v13 + v15) == (uint64_t)v11) goto continue_b5;
+                v15 = v15 + 8;
+            } while (v14 != v15);
         }
         if (v8 != v9) {
             *(uint64_u *)v10 = *(uint64_u *)(v6 + ((uint64_t)(v8 - 1) << 3));
             v8 = *(uint32_u *)&g_14a951cfc;
             v6 = *(ptr_u *)&g_14a951d00;
         }
-        v15 = v8 - 1;
-        *(uint32_u *)&g_14a951cfc = v15;
-        v8 = v15;
+        v16 = v8 - 1;
+        *(uint32_u *)&g_14a951cfc = v16;
+        v8 = v16;
     continue_b5:
         if (v7 > 0) {
             v9 = v7;

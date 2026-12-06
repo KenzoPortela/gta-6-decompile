@@ -56,7 +56,7 @@ int32_t sub_144075910(struct class_1465a06b0 *a1, void *a2, int32_t a3, void *a4
             } else {
                 if ((uint32_t)sub_144076b20(a1, local_c8) != 0) {
                     local_c9 = 0;
-                    ((uint64_t (*)(FD_ANYARGS))sub_145270e30)(local_c8, &local_c9,   &v10);
+                    sub_145270e30(local_c8, &local_c9,   &v10);
                     *(uint64_u *)(a2 + (v2 << 3)) = v10;
                     if (a4 == NULL) goto continue_1440759fd;
                     *(uint8_t *)a4 = *(uint8_t *)a4 | local_c9;

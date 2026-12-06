@@ -15,14 +15,14 @@ uint64_t class_14650e2a0::vf5(struct s_140086830_43 *a2)
     uint128_t v4, v5, v6, v7;
     uint32_t v8;
 
-    v1 = (struct s_14378fc70_32 *)sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8);
+    v1 = (struct s_14378fc70_32 *)sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8);
     if (v1 == NULL) {
         v2 = ((uint64_t)v1 & 0xffffffffffffff00) | 2;
     } else {
         if (this->f0x10_8 != 1) {
-            v3 = ((uint64_t)(((void * (*)(FD_ANYARGS))sub_14062de50)(v1,   &v4)));
+            v3 = sub_14062de50(v1,   &v4);
         } else {
-            v5 = ((float (*)(FD_ANYARGS))sub_1450dbea0)(v1->f0x9c_32,   &v3);
+            v5 = sub_1450dbea0(v1->f0x9c_32,   &v3);
             v4 = insert128(v5, as_u32(as_f32((uint32_t)v5) * 100.0f), 0, 32);
         }
         v6 = this->f0x14_32;

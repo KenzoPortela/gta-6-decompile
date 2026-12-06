@@ -123,7 +123,7 @@ void sub_14202f8d0(void)
         v19 = *(ptr_u *)&g_14876cf50;
         if (v19 != NULL) {
             v20 = (struct s_14202f8d0_44 *)v19->f0x8_64;
-            if ((uint16_t)(v20->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+            if ((uint16_t)((uint32_t)v20->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
                 *(uint16_u *)&local_20[4] = v19->f0x16_16;
                 *(uint32_u *)local_20 = v19->f0x12_32;
                 v1->f0x121a4_8 = 1;
@@ -133,7 +133,7 @@ void sub_14202f8d0(void)
         v21 = *(ptr_u *)&g_14876cf30;
         if (v21 != NULL) {
             v22 = (struct s_14202f8d0_46 *)v21->f0x8_64;
-            if ((uint16_t)(v22->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+            if ((uint16_t)((uint32_t)v22->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
                 *(uint16_u *)&local_20[4] = v21->f0x16_16;
                 *(uint32_u *)local_20 = v21->f0x12_32;
                 v1->f0x121a4_8 = 1;

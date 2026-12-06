@@ -61,5 +61,5 @@ void sub_1453588c0(struct class_146703e10 *a1, struct s_140241990_0 *a2, uint64_
     if (v1 != (uint64_t)class_146703e10__vf41) {
         ((fn_t)v1)(a1, a2, a3, class_146703e10__vf41); return;
     }
-    class_146703e10__vf41(a1, a2, a3); return;
+    class_146703e10__vf41(a1, a2, a3, class_146703e10__vf41); return;
 }

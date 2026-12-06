@@ -38,6 +38,6 @@ void class_14646dd30::vf12(struct s_14006dfe0_1 *a2, struct s_140004ce0_1 *a3, u
         }
         v1 = *(uint32_u *)(g_14a15e080 + v4);
     }
-    sub_14006dfe0(((struct class_14646d6d0 *)(this)), a2, a3, v1, a4);
+    sub_14006dfe0(this, a2, a3, v1, a4);
     return;
 }

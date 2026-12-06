@@ -3,7 +3,7 @@
 #include "unsorted/141910ed0.h"
 #include "unsorted/14004c9c0.h"
 
-void sub_141910ed0(uint32_t a1)
+uint64_t sub_141910ed0(uint32_t a1)
 {
     uint16_t v1;
     struct s_141910ed0_32 *v2;
@@ -16,8 +16,8 @@ void sub_141910ed0(uint32_t a1)
         v3 = v2->f0x310_64;
         if (v3 != 0) {
             v4 = *(ptr_u *)(*(uint64_u *)&g_14abbeec0 + 392);
-            VCALL(v4, 2)(v4, a1, v3 + v1 * v2->f0x318_64); return;
+            return VCALL(v4, 2)(v4, a1, v3 + v1 * v2->f0x318_64);
         }
     }
-    return;
+    return v1;
 }

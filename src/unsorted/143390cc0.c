@@ -8,13 +8,14 @@
 #include "unsorted/1450cb0e0.h"
 #include "unsorted/145302dc0.h"
 
-void sub_143390cc0(struct s_143390cc0_0 *a1)
+uint64_t sub_143390cc0(struct s_143390cc0_0 *a1)
 {
     uint128_t v1, v2;
-    struct s_1450cb0e0_0 *v3;
+    uint64_t v3;
     struct s_1450cb0e0_0 *v4;
     struct s_1450cb0e0_0 *v5;
     struct s_1450cb0e0_0 *v6;
+    struct s_1450cb0e0_0 *v7;
     uint8_t local_198[32];
     uint8_t local_178[80];
     uint8_t local_128[28];
@@ -34,7 +35,7 @@ void sub_143390cc0(struct s_143390cc0_0 *a1)
     *(uint128_t *)local_128 = 0;
     *(uint32_u *)&local_128[16] = 0;
     *(uint64_u *)&local_128[20] = 0xffffffff;
-    ((uint64_t (*)(FD_ANYARGS))sub_141c58180)(local_108,   &v2);
+    sub_141c58180(local_108,   &v2);
     *(uint32_u *)&local_108[24] = 0xfffcffff;
     *(uint32_u *)&local_108[32] = 0;
     *(uint128_u *)&local_108[36] = v_eq32x4(v2, v2);
@@ -57,26 +58,26 @@ void sub_143390cc0(struct s_143390cc0_0 *a1)
     *(uint32_u *)&local_178[28] = a1->f0x24_32;
     *(uint8_t *)&local_108[165] = 0;
     *(uint32_u *)&local_178[24] = a1->f0x2c_32;
-    sub_141c581a0(local_198, 0, 6);
+    v3 = sub_141c581a0(local_198, 0, 6);
     *(uint64_u *)&local_108[52] = 8;
-    v3 = *(ptr_u *)local_128;
-    if (v3 != NULL) {
-        sub_1450cb0e0(v3, local_128);
+    v4 = *(ptr_u *)local_128;
+    if (v4 != NULL) {
+        v3 = sub_1450cb0e0(v4, local_128);
     }
     *(uint64_u *)local_128 = 0;
-    v4 = *(ptr_u *)&local_178[16];
-    if (v4 != NULL) {
-        sub_1450cb0e0(v4, &local_178[16]);
+    v5 = *(ptr_u *)&local_178[16];
+    if (v5 != NULL) {
+        v3 = sub_1450cb0e0(v5, &local_178[16]);
     }
     *(uint64_u *)&local_178[16] = 0;
-    v5 = *(ptr_u *)&local_178[8];
-    if (v5 != NULL) {
-        sub_1450cb0e0(v5, &local_178[8]);
+    v6 = *(ptr_u *)&local_178[8];
+    if (v6 != NULL) {
+        v3 = sub_1450cb0e0(v6, &local_178[8]);
     }
     *(uint64_u *)&local_178[8] = 0;
-    v6 = *(ptr_u *)local_178;
-    if (v6 != NULL) {
-        sub_1450cb0e0(v6, local_178);
+    v7 = *(ptr_u *)local_178;
+    if (v7 != NULL) {
+        v3 = sub_1450cb0e0(v7, local_178);
     }
-    return;
+    return v3;
 }

@@ -21,7 +21,11 @@ __regs_t sub_1408b26e0(struct s_1408b26e0_0 *a1)
     }
     v2 = *(ptr_u *)&g_149eddc80;
     v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
-    if ((v3 ^ v1) > 0x1ffff || (v4 = v2->f0x30_32, (v3 & v4) != v4) || v2->f0x0_64 == 0) {
+    if ((v3 ^ v1) > 0x1ffff) {
+        return __regs(  (uint64_t)a1,   xmm0);
+    }
+    v4 = v2->f0x30_32;
+    if ((v3 & v4) != v4 || v2->f0x0_64 == 0) {
         return __regs(  (uint64_t)a1,   xmm0);
     }
     v5 = ((uint64_t (*)(FD_ANYARGS))sub_1456de9d0)(v1, a1->f0x168_32,   &xmm0);

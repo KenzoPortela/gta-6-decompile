@@ -3,8 +3,11 @@
 #include "unsorted/143a77c10.h"
 #include "unsorted/140035fd0.h"
 
-void sub_143a77c10(struct s_143a77c10_0 *a1, uint32_t a2, uint64_t a3)
+void *sub_143a77c10(struct s_143a77c10_0 *a1, uint32_t a2, uint64_t a3)
 {
-    *(uint64_u *)(a1->f0x90_64 + ((uint64_t)a2 << 3) + 0x40f0) = a3;
-    return;
+    void *v1;
+
+    v1 = (void *)a1->f0x90_64;
+    *(uint64_u *)(v1 + ((uint64_t)a2 << 3) + 0x40f0) = a3;
+    return v1;
 }

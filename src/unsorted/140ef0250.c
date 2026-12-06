@@ -6,7 +6,7 @@
 void sub_140ef0250(void *a1, uint64_t a2)
 {
     if (a1 != NULL) {
-        if ((uint8_t)VCALL(a1, 24)(a1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 24))(a1)   != 0) {
             sub_140093420(a1, a2); return;
         }
     }

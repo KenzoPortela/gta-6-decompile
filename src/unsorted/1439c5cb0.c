@@ -18,13 +18,13 @@
 #include "unsorted/144ef6110.h"
 #include "unsorted/144f9fd70.h"
 
-void sub_1439c5cb0(struct s_1439c5cb0_0 *a1)
+struct s_1439c5cb0_16 *sub_1439c5cb0(struct s_1439c5cb0_0 *a1)
 {
     uint64_t v1;
     void *v2, *v3;
     uint32_t v4, v6;
     struct s_1439c5cb0_36 *v5;
-    struct s_1439c5cb0_37 *v7;
+    struct s_1439c5cb0_16 *v7;
     uint8_t local_48[16];
     uint8_t local_38[32];
 
@@ -55,9 +55,9 @@ void sub_1439c5cb0(struct s_1439c5cb0_0 *a1)
     if ((uint8_t)sub_140686420(v6) != 0) {
         sub_140fc6500(a1, 1);
     }
-    v7 = (struct s_1439c5cb0_37 *)sub_144fa1860(*(uint32_u *)v3);
+    v7 = (struct s_1439c5cb0_16 *)sub_144fa1860(*(uint32_u *)v3);
     if (v7 != NULL && (v7->f0xe50_8 & 1) != 0) {
         a1->f0x15d1_8 = a1->f0x15d1_8 & 0xf7;
     }
-    return;
+    return v7;
 }

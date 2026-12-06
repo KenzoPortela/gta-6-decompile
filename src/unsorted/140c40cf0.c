@@ -24,22 +24,22 @@ void *sub_140c40d20(void *a1, void *a2)
 
 int32_t sub_140c40d40(struct s_140c40d40_0 *a1, uint64_t a2)
 {
-    uint32_t v1, v2, v4;
-    void *v3, *v5;
+    uint32_t v1, v2, v4, v5, v6;
+    void *v3, *v7;
 
     v1 = (a2 & 0xffffffffffff0000) | 0xffff;
     for (;;) {
         v2 = a1->f0x0_32;
         if (v2 > 767) break;
         v3 = (void *)a1 + ((uint64_t)v2 << 1);
-        v4 = a1->f0x0_32;
-        a1->f0x0_32 = v2 == v4 ? (uint32_t)*(uint16_u *)(v3 + 8) : v4;
-        if (v2 == v4) {
-            a1->f0x4_32 = a1->f0x4_32 + 1;
+        v4 = *(uint16_u *)(v3 + 8);
+        v5 = atomic_cas32((uint64_t)a1, v2, v4);
+        if (v2 == v5) {
+            v6 = atomic_add32((uint64_t)&a1->f0x4_32, 1);
             mfence();
-            v5 = v3 + 9224;
-            if (*(uint16_u *)v5 != 0xffff) break;
-            *(uint16_u *)v5 = 1;
+            v7 = v3 + 9224;
+            if (*(uint16_u *)v7 != 0xffff) break;
+            *(uint16_u *)v7 = 1;
             v1 = v2;
             break;
         }

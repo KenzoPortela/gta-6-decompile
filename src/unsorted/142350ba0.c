@@ -23,15 +23,15 @@ void sub_142350ba0(struct s_142350ba0_0 *a1, struct s_142350ba0_1 *a2)
     uint8_t local_20[6];
 
     sub_1423c1ab0(local_24);
-    if ((uint8_t)VCALL(a2, 0)(a2, local_24)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_24)   == 0) {
         return;
     }
     sub_142397c00(local_28);
-    if ((uint8_t)VCALL(a2, 0)(a2, local_28)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_28)   != 0) {
         return;
     }
     sub_142390ca0(local_2c);
-    if ((uint8_t)VCALL(a2, 0)(a2, local_2c)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 0))(a2, local_2c)   == 0) {
         return;
     }
     local_34 = 0;
@@ -40,7 +40,7 @@ void sub_142350ba0(struct s_142350ba0_0 *a1, struct s_142350ba0_1 *a2)
         return;
     }
     sub_14237a0b0(local_30);
-    if ((uint8_t)VCALL(v1, 0)(v1, local_30)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 0))(v1, local_30)   == 0) {
         return;
     }
     *(uint32_u *)local_20 = 7;

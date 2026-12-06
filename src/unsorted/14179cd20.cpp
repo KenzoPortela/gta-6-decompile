@@ -27,9 +27,9 @@ int32_t class_14626aae0::vf86(struct s_1400016d0_33 *a2)
             return 351;
         }
     }
-    if (sub_14179ce40(((struct class_1467149b0 *)(this))) == (uint64_t)a2) {
+    if (sub_14179ce40(this) == (uint64_t)a2) {
         v1 = 197;
-    } else if (sub_14179ce40(((struct class_1467149b0 *)(this))) == 0) {
+    } else if (sub_14179ce40(this) == 0) {
         v1 = 333;
     } else {
         v3 = this->f0xf0_32;
@@ -37,7 +37,7 @@ int32_t class_14626aae0::vf86(struct s_1400016d0_33 *a2)
         if (v4 == 0x1ffff) {
             return 1;
         }
-        v5 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3))));
+        v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
         if (v5 == NULL) {
             return 1;
         }
@@ -53,11 +53,11 @@ int32_t class_14626aae0::vf86(struct s_1400016d0_33 *a2)
         if (v8 == NULL) {
             return 1;
         }
-        v9 = ((char *)(v8)) + (uint32_t)v4 * v5->f0x8_32;
-        if (*(uint8_t *)(((char *)(v9)) + 48) != 2) {
+        v9 = v8 + (uint32_t)v4 * v5->f0x8_32;
+        if (*(uint8_t *)(v9 + 48) != 2) {
             v1 = 1;
         } else {
-            v10 = ((struct s_140603670_32 *)(*(ptr_u *)(((char *)(v9)) + 32)));
+            v10 = *(ptr_u *)(v9 + 32);
             if (v10 != NULL) {
                 if ((v10->f0x417_8 & 0x40) != 0) {
                     return 485;

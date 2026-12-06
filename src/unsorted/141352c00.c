@@ -2,10 +2,10 @@
 #include "imports.h"
 #include "unsorted/141352c00.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/140014c20.h"
 #include "unsorted/14001a900.h"
 #include "unsorted/140040480.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1401e87d0.h"
 #include "unsorted/1402ee070.h"
 #include "unsorted/1403e3370.h"
@@ -290,7 +290,7 @@ int32_t sub_141352f90(struct s_141352f90_0 *a1, struct s_141352f90_1 *a2)
     if (((uint8_t)v21 & 0x10) != 0) {
         v22 = (void *)sub_144f3ea40(v20, 64);
         if (v22 != NULL) {
-            if ((uint8_t)VCALL(v22, 154)(v22)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v22, 154))(v22)   == 0) {
                 return 0;
             }
             v21 = v18->f0xe40_64;

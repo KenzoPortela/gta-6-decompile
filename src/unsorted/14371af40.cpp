@@ -29,14 +29,14 @@ int8_t class_1464f6e90::vf4(struct s_14004dc20_0 *a2)
     if (v2 == NULL) {
         return 0;
     }
-    if ((uint8_t)sub_144fa4610(((struct s_1401013c0_1 *)(((char *)((void *)v2)) + 368))) == 0 || (v2->f0x180_32 & 0x7f) != 3) {
+    if ((uint8_t)sub_144fa4610((void *)v2 + 368) == 0 || (v2->f0x180_32 & 0x7f) != 3) {
         return 0;
     }
     v3 = (struct s_14371af40_34 *)sub_144fa4640(v2->f0x198_32);
     if (v3 == NULL || v3->f0x30_8 != 2) {
         return 0;
     }
-    v4 = ((uint64_t)(sub_144e587b0(a2, this->f0x14_32)));
+    v4 = sub_144e587b0(a2, this->f0x14_32);
     if ((v4 == 0 || (uint64_t)v3 == v4) && v2->f0xaf8_32 == 1) {
         v5 = v2->f0x1a0_32;
         return (v5 == 0x6bdefb0c) | (v5 == 0xb55e9119);

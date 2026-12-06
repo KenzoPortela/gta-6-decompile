@@ -63,7 +63,7 @@ extern const uint8_t g_1465001f0[];
 extern uint64_t g_146ba75c0;
 
 uint64_t sub_143708920(void);
-void sub_143708980(void);
+struct class_1465001f0 *sub_143708980(void);
 void sub_1437089b0(uint64_t a1, struct class_1465001f0 *a2);
 int8_t class_1465001f0__vf1(uint64_t a1, uint32_t a2);
 void *class_1465001f0__vf2(uint64_t a1, void *a2);

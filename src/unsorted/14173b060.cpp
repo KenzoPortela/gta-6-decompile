@@ -16,20 +16,20 @@ int32_t class_146601610::vf4(struct s_14004dc20_0 *a2)
     uint8_t v5;
     uint8_t local_28[16];
 
-    v1 = ((uint64_t)(sub_144e6ea00(a2, self->f0x10_32)));
+    v1 = sub_144e6ea00(a2, self->f0x10_32);
     if (v1 == 0) {
         v2 = 0;
     } else {
-        sub_1406fccd0(((struct s_1406fccd0_0 *)(local_28)), ((void *)(v1)));
-        v3 = (struct class_146601610 *)sub_1406fccb0(((struct s_1400f9050_37 *)(local_28)));
+        sub_1406fccd0(local_28, v1);
+        v3 = (struct class_146601610 *)sub_1406fccb0(local_28);
         v4 = v3 != NULL;
         if (v4) {
-            v5 = (uint8_t)sub_14173b0e0(((struct s_140007de0_32 *)(v3)), ((void *)(v1)), self->f0x14_32);
+            v5 = (uint8_t)sub_14173b0e0(v3, v1, self->f0x14_32);
             self = v3;
         } else {
             v5 = (uint8_t)(uint64_t)local_28;
         }
-        sub_1406fcd00(((struct s_1406fccd0_0 *)(local_28)));
+        sub_1406fcd00(local_28);
         v2 = ((uint64_t)self & 0xffffffffffffff00) | (v4 & v5);
     }
     return v2;

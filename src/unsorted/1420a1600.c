@@ -2,9 +2,8 @@
 #include "imports.h"
 #include "unsorted/1420a1600.h"
 
-int8_t sub_1420a1600(struct s_1420a1600_0 *a1, struct s_1420a1600_1 *a2)
+void sub_1420a1600(struct s_1420a1600_0 *a1, struct s_1420a1600_1 *a2)
 {
-    uint8_t v1;
     uint128_t local_28;
 
     a1->f0x0_32 = a2->f0xb260_32;
@@ -25,7 +24,6 @@ int8_t sub_1420a1600(struct s_1420a1600_0 *a1, struct s_1420a1600_1 *a2)
     a1->f0x62_8 = (a2->f0xaca8_8 >> 2) & 1;
     a1->f0x63_8 = (a2->f0xaca8_8 >> 1) & 1;
     a1->f0x64_8 = (a2->f0xaca8_8 >> 3) & 1;
-    v1 = a2->f0xaca8_8 & 1;
-    a1->f0x65_8 = v1;
-    return v1;
+    a1->f0x65_8 = a2->f0xaca8_8 & 1;
+    return;
 }

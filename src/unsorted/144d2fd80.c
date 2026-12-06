@@ -104,7 +104,7 @@ void sub_144d2ff00(struct s_144d2ff00_0 *a1, void *a2, void *a3)
     if (*(uint8_t *)local_60 != 1) {
         return;
     }
-    v1 = (uint32_t)VCALL(a2, 1)(a2);
+    v1 = ((uint32_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2);
     if (v1 == 0) {
         return;
     }

@@ -19,7 +19,7 @@ struct class_146696f80;
 struct class_146696f80;
 struct s_1400c8630_1;
 
-float sub_142021010(struct s_142021010_0 *a1, struct s_142021010_1 *a2, struct s_142021010_2 *a3, struct s_142021010_3 *a4, uint64_t a5, uint32_t a6);
+void sub_142021010(struct s_142021010_0 *a1, struct s_142021010_1 *a2, struct s_142021010_2 *a3, struct s_142021010_3 *a4, uint64_t a5, uint32_t a6);
 
 #ifdef __cplusplus
 }

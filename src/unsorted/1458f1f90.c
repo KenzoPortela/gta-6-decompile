@@ -39,14 +39,13 @@ float sub_1458f1ff0(struct s_1458f1ff0_0 *a1, void *a2)
     return as_f32((uint32_t)(insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= as_f32((uint32_t)v9)), 0, 32) & insert128(v9, as_u32(f32_fma(f32_fma(v10 * v10 * as_f32((uint32_t)v9), -0.5f, 0.5f), v10, v10) * as_f32((uint32_t)v9)), 0, 32))) / f32_max_x86(as_f32((uint32_t)v_shuffle32x4(v11, v11, 1, 1, 3, 3)) * 0.5f, 1e-6f);
 }
 
-uint128_t sub_1458f20d0(struct s_1458f20d0_0 *a1, void *a2)
+void sub_1458f20d0(struct s_1458f20d0_0 *a1, void *a2)
 {
-    uint128_t v1, v2;
+    uint128_t v1;
 
     v1 = *(uint128_t *)((void *)a1 + 960);
     *(uint128_t *)a2 = v1;
     *(float_u *)a2 = (as_f32((uint32_t)v1) + a1->f0x3b0_f32) * 0.5f;
-    v2 = v_fmul32x4(*(uint128_t *)a2, *(uint128_u *)((void *)a1 + 1024));
-    *(uint128_t *)a2 = v2;
-    return v2;
+    *(uint128_t *)a2 = v_fmul32x4(*(uint128_t *)a2, *(uint128_u *)((void *)a1 + 1024));
+    return;
 }

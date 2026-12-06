@@ -66,7 +66,7 @@ struct s_1415fe650_0;
 extern const v256_t g_1461820c0;
 
 struct s_1410eb190_16 *sub_141beae30(struct s_1410eb190_0 *a1, struct s_141beae30_1 *a2);
-int32_t sub_141beae70(struct s_141beae70_0 *a1);
+void sub_141beae70(struct s_141beae70_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -11,7 +11,7 @@ void sub_1421437a0(struct s_1421437a0_0 *a1, float a2)
     float v5;
 
     if (a2 > 0.0f) {
-        ((uint64_t (*)(FD_ANYARGS))sub_14088b860)(sub_1406efeb0(a1->f0x8_64),   &v1);
+        sub_14088b860(sub_1406efeb0(a1->f0x8_64),   &v1);
         v2 = (uint128_t)as_u32(a2);
         v3 = (uint32_t)v1;
         v4 = v_fsub32x4((uint128_t)a1->f0x4c8_64, v_shuffle32x4(v2, v2, 0, 0, 0, 0));

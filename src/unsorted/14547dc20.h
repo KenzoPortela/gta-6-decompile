@@ -59,12 +59,12 @@ struct s_140b73e00_0;
 struct s_140b73e00_0;
 struct s_140b73e00_0;
 
-uint64_t sub_14547dc20(struct s_14547dc20_0 *a1);
+void sub_14547dc20(struct s_14547dc20_0 *a1);
 int32_t sub_14547e020(struct s_14547e020_0 *a1, void *a2, uint8_t a3, uint32_t a4, uint8_t a5, uint8_t a6);
 void sub_14547e340(struct s_14547e340_0 *a1);
 void sub_14547e560(struct s_14547e560_0 *a1);
-int8_t sub_14547e690(struct s_14547e690_0 *a1);
-uint64_t sub_14547e8e0(struct s_14547e8e0_0 *a1);
+void sub_14547e690(struct s_14547e690_0 *a1);
+void sub_14547e8e0(struct s_14547e8e0_0 *a1);
 int8_t sub_14547eb20(uint32_t a1, uint32_t a2);
 void sub_14547eb80(struct s_14547eb80_0 *a1);
 int32_t sub_14547f230(struct s_14547f230_0 *a1, void *a2, uint64_t a3, uint64_t a4);

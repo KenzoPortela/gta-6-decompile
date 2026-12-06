@@ -22,7 +22,7 @@ extern "C" {
 #define s_14332f0a0_34 s_140003a10_33
 #define s_14332f0a0_35 s_140003a10_33
 #define s_14332f0a0_36 s_142ee3720_32
-#define s_14332f0a0_37 s_140096f50_45
+#define s_14332f0a0_37 s_140096f50_41
 #define s_14332f570_35 s_140006c10_32
 #define s_14332f620_0 s_1400c69e0_33
 #define s_14332f620_32 s_1400682f0_33
@@ -496,7 +496,7 @@ int32_t class_1463efc80__vf0(void);
 int32_t class_1463efce0__vf0(void);
 int32_t class_1463efd40__vf0(void);
 void sub_14332e990(uint32_t a1, void *a2);
-uint64_t sub_14332e9f0(struct class_1463f1b30 *a1, struct s_14332e9f0_1 *a2);
+void sub_14332e9f0(struct class_1463f1b30 *a1, struct s_14332e9f0_1 *a2);
 void sub_14332eac0(struct class_1463f1b30 *a1);
 void sub_14332ec80(struct class_1463f1b30 *a1, uint8_t a2);
 void sub_14332ee00(struct class_1463f1b30 *a1, uint8_t a2);
@@ -533,7 +533,7 @@ void sub_14332fbc0(uint64_t a1, uint32_t a2);
 void sub_14332fc00(uint32_t a1);
 void sub_14332fc60(void *a1);
 int32_t class_1463f7e80__vf0(void);
-void sub_14332fd30(void *a1, void *a2, uint64_t a3);
+void sub_14332fd30(void *a1, void *a2);
 void sub_14332fd70(void);
 void sub_14332fda0(void);
 void sub_14332fdd0(struct s_14332cff0_1 *a1, uint32_t a2);
@@ -602,7 +602,7 @@ void sub_143331dd0(struct s_141985710_0 *a1);
 void sub_143331e10(void);
 void sub_143331ec0(void);
 void sub_143331ed0(void);
-int8_t sub_143331f80(struct s_143331f80_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4);
+void sub_143331f80(struct s_143331f80_0 *a1, uint8_t a2, uint8_t a3, uint8_t a4);
 void sub_143332090(void *a1, void *a2, void *a3, void *a4, uint64_t a5);
 void sub_143332190(void);
 void sub_1433321c0(void);
@@ -613,7 +613,7 @@ void sub_143332300(void *a1, void *a2);
 void sub_1433323d0(uint32_t a1, uint8_t a2);
 void sub_143332400(void *a1, void *a2);
 void sub_1433324d0(void);
-void sub_143332500(uint32_t a1, uint32_t a2, uint64_t a3, void *a4);
+uint64_t sub_143332500(uint32_t a1, uint32_t a2, uint64_t a3, void *a4);
 void sub_143332550(void);
 void sub_143332580(void *a1, uint32_t a2, uint32_t a3);
 void sub_1433325c0(uint32_t a1);

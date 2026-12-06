@@ -34,7 +34,7 @@ extern const uint8_t g_146535210[];
 extern const uint8_t g_146535270[];
 extern uint64_t g_14929bc78;
 
-void sub_1457953e0(void);
+void *sub_1457953e0(void);
 void *sub_145795470(void *a1);
 void *sub_145795480(void *a1);
 struct s_1457954c0_0 *sub_1457954c0(struct s_1457954c0_0 *a1);
@@ -44,7 +44,7 @@ void sub_1457956a0(void);
 void sub_145795740(uint64_t a1);
 void sub_145795750(struct s_145795750_0 *a1);
 void sub_145795770(struct s_145795770_0 *a1);
-uint128_t sub_145795790(uint32_t a1);
+void sub_145795790(uint32_t a1);
 
 #ifdef __cplusplus
 }

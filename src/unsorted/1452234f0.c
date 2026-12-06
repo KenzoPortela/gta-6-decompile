@@ -24,11 +24,16 @@ struct s_145223500_16 *sub_145223500(struct s_145223500_0 *a1)
     v5 = (struct s_145223500_16 *)((v2 + v4 + 7) & 0xfffffffffffffff8);
     v6 = (uint64_t)v5 + 124;
     v7 = *(uint64_u *)((void *)a1 - 304);
-    if (v7 > (uint32_t)v6 - (uint32_t)v4 || (v2 >= v7 && v6 <= *(uint32_u *)((void *)a1 - 328) + v4)) {
+    if (v7 > (uint32_t)v6 - (uint32_t)v4) {
         v8 = (uint32_t)(uint64_t)v5 - (uint32_t)v4 + 120;
-    } else {
+    } else if (v2 < v7) {
         v5 = (struct s_145223500_16 *)sub_14000a370(v3, 124);
         v8 = *(uint32_u *)v1 - 4;
+    } else if (v6 > *(uint32_u *)((void *)a1 - 328) + v4) {
+        v5 = (struct s_145223500_16 *)sub_14000a370(v3, 124);
+        v8 = *(uint32_u *)v1 - 4;
+    } else {
+        v8 = (uint32_t)(uint64_t)v5 - (uint32_t)v4 + 120;
     }
     *(uint32_u *)v1 = v8;
     *(ptr_u *)a1->f0x58_64 = v5;

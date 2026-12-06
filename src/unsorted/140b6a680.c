@@ -18,9 +18,9 @@ void sub_140b6a680(uint64_t a1, struct s_140b6a680_1 *a2, struct s_140b6a680_2 *
     sub_140b6a6b0(*(uint64_u *)(a3->f0x10_64 + 136), v1->f0x10_64); return;
 }
 
-void sub_140b6a6b0(struct s_140b6a6c0_0 *a1, uint128_t a2)
+uint64_t sub_140b6a6b0(struct s_140b6a6c0_0 *a1, uint128_t a2)
 {
-    sub_140b6a6c0(a1, insert128(a2, as_u64(as_f64((uint64_t)a2) * 100.0), 0, 64)); return;
+    return sub_140b6a6c0(a1, insert128(a2, as_u64(as_f64((uint64_t)a2) * 100.0), 0, 64));
 }
 
 uint64_t sub_140b6a6c0(struct s_140b6a6c0_0 *a1, double a2)

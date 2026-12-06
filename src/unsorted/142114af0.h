@@ -13,7 +13,7 @@ struct s_140006c10_32;
 
 extern uint64_t g_149e48b30;
 
-void sub_142114af0(struct s_140468ae0_0 *a1, struct s_142114af0_1 *a2);
+void *sub_142114af0(struct s_140468ae0_0 *a1, struct s_142114af0_1 *a2);
 
 #ifdef __cplusplus
 }

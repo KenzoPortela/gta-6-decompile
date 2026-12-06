@@ -23,7 +23,7 @@ extern uint32_t g_14a4a7d3c;
 
 int8_t sub_144f56510(struct s_144f56510_0 *a1);
 float sub_144f56590(void);
-uint64_t sub_144f565d0(uint32_t a1);
+void sub_144f565d0(uint32_t a1);
 int8_t sub_144f56660(uint32_t a1, uint32_t a2);
 int8_t sub_144f56670(int32_t a1, int32_t a2, int32_t a3);
 float sub_144f566a0(void);

@@ -3,7 +3,6 @@
 #include "unsorted/144a78020.h"
 #include "unsorted/1400042c0.h"
 #include "unsorted/140004380.h"
-#include "unsorted/140148d10.h"
 #include "unsorted/1412ec180.h"
 #include "unsorted/1413ec8b0.h"
 #include "unsorted/141902fd0.h"
@@ -42,7 +41,7 @@ void sub_144a78030(void *a1, uint64_t a2)
         if (v4 != 0) {
             ((fn_t)v4)(((uint64_t)v3 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v3);
+        sub_144d9c130(v3, 104);
     }
     v5 = (struct s_144a78030_33 *)sub_144f97130(104);
     if (v5 != NULL) {
@@ -66,7 +65,7 @@ void sub_144a78030(void *a1, uint64_t a2)
         if (v9 != 0) {
             ((fn_t)v9)(((uint64_t)v8 + 15) & 0xfffffffffffffff0);
         }
-        sub_144d9c130(v8);
+        sub_144d9c130(v8, 104);
     }
     v10 = (struct s_144a78030_36 *)sub_144f97130(104);
     if (v10 != NULL) {
@@ -86,7 +85,7 @@ int8_t sub_144a781d0(void)
     return 1;
 }
 
-void sub_144a781e0(void)
+int8_t sub_144a781e0(void)
 {
-    sub_144a78020(); return;
+    return sub_144a78020();
 }

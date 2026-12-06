@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140b3e7d0_32 s_140096f50_198
+#define s_140b3e7d0_32 s_140096f50_193
 #define s_140b3e7d0_33 s_14000b830_32
 
 struct s_140b3e5b0_32 {
@@ -42,9 +42,9 @@ extern uint32_t g_14766ad04;
 extern uint8_t g_14766ad08[];
 
 void sub_140b3e560(void);
-uint128_t sub_140b3e580(void);
+void sub_140b3e580(void);
 void sub_140b3e590(void);
-uint128_t sub_140b3e5b0(uint128_t a1);
+void sub_140b3e5b0(void);
 void sub_140b3e5f0(struct s_140b3e5f0_0 *a1);
 void sub_140b3e6a0(void);
 void sub_140b3e7d0(void);

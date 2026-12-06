@@ -10,7 +10,7 @@
 #include "unsorted/141d5a860.h"
 #include "unsorted/141d5a8d0.h"
 
-void sub_145b21f10(struct s_141d5a710_0 *a1)
+int32_t sub_145b21f10(struct s_141d5a710_0 *a1)
 {
     sub_141d5a630((void *)a1 + 144);
     sub_141d5a780((void *)a1 + 120);
@@ -18,5 +18,5 @@ void sub_145b21f10(struct s_141d5a710_0 *a1)
     sub_141d5a7f0((void *)a1 + 72);
     sub_141d5a860((void *)a1 + 48);
     sub_141d5a8d0((void *)a1 + 24);
-    sub_141d5a710(a1); return;
+    return sub_141d5a710(a1);
 }

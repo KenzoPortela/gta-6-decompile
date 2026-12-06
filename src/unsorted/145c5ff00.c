@@ -17,7 +17,7 @@ int32_t sub_145c5ff00(void)
     v1 = *(ptr_u *)&g_148759d00;
     v2 = *(uint32_u *)&g_14a94393c + *(uint32_u *)&g_14a943940;
     v3 = *(uint32_u *)&g_14a943944;
-    v4 = (uint32_t)VCALL(v1, 15)(v1, 0);
+    v4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 15))(v1, 0);
     v5 = *(uint32_u *)&g_14a943910;
     v6 = *(uint32_u *)&g_14a943914;
     v7 = (v2 * v4 + 0xffff) & 0xffffffffffff0000;

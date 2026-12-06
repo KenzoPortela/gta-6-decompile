@@ -3,7 +3,7 @@
 #include "unsorted/140754f60.h"
 #include "unsorted/1402ad250.h"
 
-void sub_140754f60(struct s_140754f60_0 *a1, struct s_140754f60_1 *a2, uint64_t a3)
+void sub_140754f60(struct s_140754f60_0 *a1, struct s_140754f60_1 *a2)
 {
     int32_t v1;
     int64_t v2;

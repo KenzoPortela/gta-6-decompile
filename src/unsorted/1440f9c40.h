@@ -66,9 +66,9 @@ struct s_1404e9720_34;
 #define s_1454ba4b0_1 class_1464de9c0
 struct class_1464de9c0;
 
-uint64_t sub_1440f9c40(struct s_1440f9c40_0 *a1, struct s_1440f9c40_1 *a2, uint8_t a3, uint32_t a4);
-uint64_t sub_1440f9d90(struct s_1440f9d90_0 *a1, struct s_1440f9d90_1 *a2, uint8_t a3, uint32_t a4);
-uint64_t sub_1440f9ee0(struct s_1440f9ee0_0 *a1, struct s_1440f9ee0_1 *a2, uint8_t a3, uint32_t a4);
+void sub_1440f9c40(struct s_1440f9c40_0 *a1, struct s_1440f9c40_1 *a2, uint8_t a3, uint32_t a4);
+void sub_1440f9d90(struct s_1440f9d90_0 *a1, struct s_1440f9d90_1 *a2, uint8_t a3, uint32_t a4);
+void sub_1440f9ee0(struct s_1440f9ee0_0 *a1, struct s_1440f9ee0_1 *a2, uint8_t a3, uint32_t a4);
 void sub_1440fa030(struct s_1440fa440_0 *a1, struct s_1440fa030_1 *a2);
 int32_t sub_1440fa440(struct s_1440fa440_0 *a1, struct s_1440fa440_1 *a2);
 uint64_t sub_1440fa530(struct s_140d24360_0 *a1, struct s_140d22bb0_2 *a2);

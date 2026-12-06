@@ -30,9 +30,9 @@ struct s_140007210_32;
 struct s_1418f03a0_0;
 struct s_1418f03a0_0;
 
-void sub_1418f01d0(struct s_1418f01d0_0 *a1, uint32_t a2, struct s_1418f03b0_0 *a3);
-void sub_1418f0330(struct s_1418f0330_0 *a1, struct s_1418f0330_1 *a2);
-void class_1465288b0__vf2_off1(struct s_141531e50_0 *a1);
+uint64_t sub_1418f01d0(struct s_1418f01d0_0 *a1, uint32_t a2, struct s_1418f03b0_0 *a3);
+int32_t sub_1418f0330(struct s_1418f0330_0 *a1, struct s_1418f0330_1 *a2);
+int32_t class_1465288b0__vf2_off1(struct s_141531e50_0 *a1);
 int32_t sub_1418f03a0(struct s_1418f03a0_0 *a1);
 void sub_1418f03b0(struct s_1418f03b0_0 *a1);
 

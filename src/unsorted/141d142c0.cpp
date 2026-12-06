@@ -5,9 +5,9 @@
 struct class_1463e0c40 *class_1463e0c40::ctor()
 {
     this->f0x8_32 = 0;
-    this->vt = ((struct class_1463e0c40_vtbl *)((void *)&g_1463e0c40));
-    *(v256_u *)(((char *)((void *)this)) + 16) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 43) = v256(0, 0, 0, 0);
+    this->vt = (void *)&g_1463e0c40;
+    *(v256_u *)((void *)this + 16) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 43) = v256(0, 0, 0, 0);
     this->f0x4b_32 = 0x1010101;
     this->f0x4f_8 = 1;
     this->f0x58_32 = 0;

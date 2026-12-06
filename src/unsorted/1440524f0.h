@@ -4,7 +4,8 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #define s_1440524f0_32 s_1416aa870_32
-#define s_144052830_1 s_1420ab810_32
+#define s_144052830_1 s_1420ab810_16
+#define s_14581c920_0 s_1440524f0_0
 
 struct s_1440524f0_0 {
     union {
@@ -77,7 +78,8 @@ _Static_assert(sizeof(struct s_144052730_0) == 92, "");
 struct class_14659e650;
 struct s_1440524f0_0;
 struct s_144052730_0;
-struct s_1420ab810_32;
+struct s_1420ab810_16;
+struct s_1440524f0_0;
 
 extern uint64_t g_146c866d8;
 extern uint64_t g_146c86978;
@@ -86,7 +88,7 @@ extern uint64_t g_146c86c30;
 
 void sub_1440524f0(struct s_1440524f0_0 *a1);
 void sub_144052730(struct s_144052730_0 *a1);
-void sub_1440527b0(void);
+struct s_14581c920_0 *sub_1440527b0(void);
 void sub_1440527e0(uint64_t a1, struct s_1440524f0_0 *a2);
 struct class_14659e650 *sub_1440527f0(void);
 struct class_14659e650 *sub_144052800(void);

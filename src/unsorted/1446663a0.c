@@ -66,7 +66,7 @@ void sub_1446663a0(struct class_14665d4a0 *a1)
     v10 = (struct s_140a51600_1 *)a1->f0x330_64;
     if (v10 != NULL) {
         sub_144665560(a1, v2, 0, 250);
-        sub_14465bb80(a1, v2, v10); return;
+        sub_14465bb80(a1, v2, v10, 250); return;
     }
     v11 = a1->f0x948_32;
     if (v11 != 0x1ffff) {
@@ -76,10 +76,10 @@ void sub_1446663a0(struct class_14665d4a0 *a1)
         if ((~v14 & v12->f0x30_32) == 0 && (v14 & 0x7fe0000) == (v11 & 0xfffe0000)) {
             v10 = (struct s_140a51600_1 *)(v13 * v12->f0x8_32 + v12->f0x0_64);
             sub_144665560(a1, v2, 0, 250);
-            sub_14465bb80(a1, v2, v10); return;
+            sub_14465bb80(a1, v2, v10, 250); return;
         }
     }
     v10 = NULL;
     sub_144665560(a1, v2, 0, 250);
-    sub_14465bb80(a1, v2, v10); return;
+    sub_14465bb80(a1, v2, v10, 250); return;
 }

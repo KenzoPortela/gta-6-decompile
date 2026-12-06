@@ -8,7 +8,7 @@
 #include "unsorted/144fb0750.h"
 #include "unsorted/144fefc30.h"
 
-void sub_14237e310(uint64_t a1, struct s_14237e310_1 *a2)
+uint64_t sub_14237e310(uint64_t a1, struct s_14237e310_1 *a2)
 {
     void *v1;
 
@@ -24,5 +24,5 @@ void sub_14237e310(uint64_t a1, struct s_14237e310_1 *a2)
         VCALL(v1, 0)(v1, 1);
     }
     a2->f0x0_64 = (uint64_t)&g_146209118;
-    sub_144faf870(a2); return;
+    return sub_144faf870(a2);
 }

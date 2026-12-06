@@ -12,8 +12,8 @@
 void sub_14554fb40(struct s_14554fb40_0 *a1)
 {
     void *v1, *v5;
-    uint64_t v2, v3, v4, v9, v10, v12, v14, v15;
-    uint32_t v6, v7, v8, v13, v16;
+    uint64_t v2, v3, v4, v9, v10, v12, v13, v15, v16;
+    uint32_t v6, v7, v8, v14, v17;
     struct s_14554fb40_32 *v11;
 
     if ((uint32_t)sub_144dc06c0(*(uint32_u *)&g_14763aae4) >= 501) {
@@ -61,33 +61,34 @@ void sub_14554fb40(struct s_14554fb40_0 *a1)
         return;
     }
     v11 = *(ptr_u *)&g_14abbf348;
-    v12 = v10 + 16;
+    v12 = v9 + 16;
+    v13 = v10 + 16;
     for (;;) {
-        v13 = *(uint32_u *)(v5 + v12);
-        v14 = v11->f0x28_64 + ((uint32_t)(uint16_t)v13 << 4);
-        if (*(uint16_u *)(v14 + 8) != (uint16_t)(v13 >> 16) || *(uint64_u *)v14 == 0) {
-            v15 = sub_141d819e0(a1->f0x0_32, a1->f0x8_64, v13);
-            if ((uint32_t)v15 != -1) {
-                sub_145b657f0(a1, (uint32_t)v15);
+        v14 = *(uint32_u *)(v5 + v13);
+        v15 = v11->f0x28_64 + ((uint32_t)(uint16_t)v14 << 4);
+        if (*(uint16_u *)(v15 + 8) != (uint16_t)(v14 >> 16) || *(uint64_u *)v15 == 0) {
+            v16 = sub_141d819e0(a1->f0x0_32, a1->f0x8_64, v14);
+            if ((uint32_t)v16 != -1) {
+                sub_145b657f0(a1, (uint32_t)v16);
             }
         }
         if (v7 == v6) {
-            v16 = v6;
+            v17 = v6;
         } else {
-            v16 = v7 + 1;
+            v17 = v7 + 1;
             for (;;) {
-                if (v16 >= v6) {
-                    if (v16 == v6) {
-                        v16 = v6;
+                if (v17 >= v6) {
+                    if (v17 == v6) {
+                        v17 = v6;
                         break;
                     }
-                } else if (!sub_overflow_s8(0, *(uint8_t *)(v5 + (uint64_t)(v16 >> 4) * 80 + (v16 & 0xf)))) break;
-                v16 = v16 + 1;
+                } else if (!sub_overflow_s8(0, *(uint8_t *)(v5 + (uint64_t)(v17 >> 4) * 80 + (v17 & 0xf)))) break;
+                v17 = v17 + 1;
             }
         }
-        v12 = (uint64_t)(v16 >> 4) * 80 + ((uint64_t)(v16 & 0xf) << 2) + 16;
-        if (v12 == v9 + 16) break;
-        v7 = v16;
+        v13 = (uint64_t)(v17 >> 4) * 80 + ((uint64_t)(v17 & 0xf) << 2) + 16;
+        if (v13 == v12) break;
+        v7 = v17;
     }
     return;
 }

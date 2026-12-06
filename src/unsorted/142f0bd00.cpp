@@ -9,6 +9,6 @@ int32_t class_1463a0140::vf8()
     uint32_t v2;
 
     v1 = this->vt->vf4__purecall(this);
-    v2 = (uint32_t)v1 - (uint32_t)this->vt->vf5(this);
+    v2 = (uint32_t)v1 - ((uint32_t (*)(FD_ANYARGS))this->vt->vf5)(this);
     return v2;
 }

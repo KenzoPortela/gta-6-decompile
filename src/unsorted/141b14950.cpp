@@ -4,9 +4,10 @@
 #include "unsorted/140008d40.h"
 #include "unsorted/1403c9020.h"
 #include "unsorted/140a04100.h"
+#include "unsorted/140f6c420.h"
 #include "unsorted/144d9a260.h"
 
-int32_t class_1461886c0::sub_141b14950()
+void class_1461886c0::sub_141b14950()
 {
     struct s_141b14950_32 *v1, *v5, *v7, *v9, *v11;
     struct s_1403c9020_0 *v2;
@@ -21,14 +22,14 @@ int32_t class_1461886c0::sub_141b14950()
             v4 = (uint64_t)v3 << 4;
             do {
                 sub_1403c9020(v2);
-                v2 = ((struct s_140008d40_0 *)(((char *)((void *)v2)) + 16));
+                v2 = (void *)v2 + 16;
                 v4 = v4 - 16;
             } while (v4 != 0);
             v2 = (struct s_1403c9020_0 *)v1->f0x18_64;
         }
         v1->f0x14_32 = 0;
         if (v2 != NULL) {
-            sub_144d9c130(((uint64_t)(v2)));
+            sub_144d9c130(v2);
         }
         v1->f0x18_64 = 0;
         v1->f0x10_32 = 0;
@@ -69,5 +70,5 @@ int32_t class_1461886c0::sub_141b14950()
     this->f0x2d_8 = 0;
     this->f0x30_8 = 0;
     this->f0x28_32 = 0xffffffff;
-    return 0;
+    return;
 }

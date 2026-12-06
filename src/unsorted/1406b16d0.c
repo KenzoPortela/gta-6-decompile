@@ -23,7 +23,7 @@ int8_t sub_1406b1700(struct s_1406b1700_0 *a1)
     uint8_t v2;
 
     v1 = sub_1406b1750(*(uint64_u *)(*(uint64_u *)&g_14ab56e30 + 64), *(uint16_u *)((a1->f0x8_64 & 0xfffffffffffffff0) + 194));
-    if (__builtin_expect(!!((uint8_t)v1 == 0), 0)) {
+    if ((uint8_t)v1 == 0) {
         v2 = 1;
     } else if (a1->f0x40_64 != 0) {
         v2 = 0;

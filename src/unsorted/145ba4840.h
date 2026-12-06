@@ -13,14 +13,13 @@ extern "C" {
 struct s_142d0ea10_0;
 struct s_142d0ea10_0;
 
-extern const uint8_t g_1467535c8[];
 extern v256_t g_147c30a90;
 
-void sub_145ba4840(void);
+int32_t sub_145ba4840(void);
 void sub_145ba48b0(void);
 struct s_145ba48c0_0 *sub_145ba48c0(struct s_145ba48c0_0 *a1);
 void sub_145ba4930(void);
-uint64_t sub_145ba49b0(void);
+void sub_145ba49b0(void);
 void sub_145ba4af0(struct s_145ba4af0_0 *a1, uint32_t a2);
 
 #ifdef __cplusplus

@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140068c00.h"
 #include "unsorted/140088aa0.h"
-#include "unsorted/14036afc0.h"
+#include "unsorted/14036b000.h"
 #include "unsorted/1407421e0.h"
 #include "unsorted/1408fcdf0.h"
 #include "unsorted/140e1ff90.h"
@@ -55,8 +55,8 @@ int8_t sub_1441ad380(struct s_1441ad380_0 *a1, struct s_140e2c7d0_0 *a2)
     v5 = (struct s_1441ad380_32 *)a1->f0x98_64;
     v6 = (struct s_1441ad380_34 *)sub_144e63cf0(v5->f0x20_64, v5->f0x9c_32);
     if (v6 == NULL || v6->f0xc_8 != 4) {
-        ((__regs_t (*)(FD_ANYARGS))sub_1408fd270)(local_b8,   &v7);
-        ((uint128_t (*)(FD_ANYARGS))sub_141173ef0)(a2, v7,   &v6);
+        sub_1408fd270(local_b8,   &v7);
+        sub_141173ef0(a2, v7,   &v6);
     } else {
         sub_14439afc0(a2);
     }

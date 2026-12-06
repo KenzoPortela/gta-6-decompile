@@ -21,9 +21,9 @@ int8_t sub_1459bed30(struct s_1459bed30_0 *a1)
     ((struct class_1464ecb40 *)(v1))->sub_1459bedb0();
     if (a1->f0x8c_32 != 0) {
         for (;;) {
-            sub_141caad00(((struct s_140d005c0_0 *)(a1->f0x68_64)), ((struct class_1464ecb40 *)(a1->f0x70_64)), *(uint32_u *)a1->f0x90_64);
+            sub_141caad00(a1->f0x68_64, a1->f0x70_64, *(uint32_u *)a1->f0x90_64);
             v2 = (void *)a1->f0x90_64;
-            memmove(v2, ((char *)(v2)) + 4, ((uint64_t)a1->f0x8c_32 << 2) - 4);
+            memmove(v2, v2 + 4, ((uint64_t)a1->f0x8c_32 << 2) - 4);
             v3 = a1->f0x8c_32;
             a1->f0x8c_32 = v3 - 1;
             if (v3 == 1) {
@@ -37,7 +37,7 @@ int8_t sub_1459bed30(struct s_1459bed30_0 *a1)
 void class_1464ecb40::sub_1459bedb0()
 {
     if (this != NULL) {
-        sub_1405e70a0(((struct s_1401a8010_35 *)(this))); return;
+        sub_1405e70a0(this); return;
     }
     return;
 }

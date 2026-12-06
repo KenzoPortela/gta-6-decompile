@@ -55,8 +55,7 @@ void sub_1419031f0(struct s_1419031f0_0 *a1)
     if (v1 == NULL) {
         return;
     }
-    v2 = v1->f0x58_32;
-    v1->f0x58_32 = v2 - 1;
+    v2 = atomic_add32((uint64_t)&v1->f0x58_32, 0xffffffff);
     if (v2 != 1) {
         a1->f0x6c_64 = 0;
         return;
@@ -71,7 +70,7 @@ void sub_1419031f0(struct s_1419031f0_0 *a1)
     if ((uint64_t)v1 + 64 != (uint64_t)v4 && v4 != NULL) {
         sub_144d9c130(v4);
     }
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 96);
     a1->f0x6c_64 = 0;
     return;
 }

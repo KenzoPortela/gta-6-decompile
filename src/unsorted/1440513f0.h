@@ -90,7 +90,7 @@ struct s_1440513f0_0;
 struct s_1440516f0_0;
 
 void sub_1440513f0(struct s_1440513f0_0 *a1);
-void sub_1440516a0(void);
+struct s_1440516f0_0 *sub_1440516a0(void);
 void sub_1440516d0(uint64_t a1, struct s_1440516f0_0 *a2);
 void sub_1440516e0(uint64_t a1, struct s_1440513f0_0 *a2);
 struct s_1440516f0_0 *sub_1440516f0(struct s_1440516f0_0 *a1);

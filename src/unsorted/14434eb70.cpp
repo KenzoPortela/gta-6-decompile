@@ -6,23 +6,23 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void sub_14434eb70(void)
+struct class_1465e96c0 *sub_14434eb70(void)
 {
     struct class_1465e96c0 *v1;
 
-    v1 = (struct class_1465e96c0 *)sub_144d9c160(64);
+    v1 = (struct class_1465e96c0 *)sub_144d9c160(64, 16);
     if (v1 != NULL) {
         ((struct class_1465e7ba0 *)((struct class_1465e7ba0 *)v1))->ctor();
-        v1->vt = ((struct class_1465e96c0_vtbl *)((void *)&g_1465e96c0));
+        v1->vt = (void *)&g_1465e96c0;
     }
-    return;
+    return v1;
 }
 
 void sub_14434ebb0(uint64_t a1, struct class_1465e96c0 *a2)
 {
     if (a2 != NULL) {
         ((struct class_1465e7ba0 *)((struct class_1465e7ba0 *)a2))->ctor();
-        a2->vt = ((struct class_1465e96c0_vtbl *)((void *)&g_1465e96c0));
+        a2->vt = (void *)&g_1465e96c0;
     }
     return;
 }
@@ -33,14 +33,14 @@ struct class_1465e96c0 *class_1465e96c0::vf1()
     void *v2;
 
     v1 = (struct class_1465e96c0 *)sub_144f97130(64);
-    *(v256_u *)(((char *)((void *)v1)) + 16) = v256(0, 0, 0, 0);
-    v2 = ((char *)((void *)v1)) + 32;
+    *(v256_u *)((void *)v1 + 16) = v256(0, 0, 0, 0);
+    v2 = (void *)v1 + 32;
     *(v256_u *)v2 = v256(0, 0, 0, 0);
     ((struct class_1465e7ba0 *)((struct class_1465e7ba0 *)v1))->ctor();
-    v1->vt = ((struct class_1465e96c0_vtbl *)((void *)&g_1465e96c0));
-    *(uint128_u *)(((char *)((void *)v1)) + 8) = *(uint128_u *)(((char *)((void *)this)) + 8);
+    v1->vt = (void *)&g_1465e96c0;
+    *(uint128_u *)((void *)v1 + 8) = *(uint128_u *)((void *)this + 8);
     v1->f0x18_32 = this->f0x18_32;
-    *(uint128_t *)v2 = *(uint128_t *)(((char *)((void *)this)) + 32);
+    *(uint128_t *)v2 = *(uint128_t *)((void *)this + 32);
     v1->f0x30_8 = this->f0x30_8;
     v1->f0x31_8 = this->f0x31_8;
     return v1;

@@ -18,7 +18,7 @@ int32_t class_14661f810::vf4(struct s_14004dc20_0 *a2)
     if (v1 != NULL && v1->f0x30_8 == 4) {
         v2 = (struct s_1443e8c40_33 *)sub_144eaa5a0(v1->f0x9c_32);
         if (v2 != NULL) {
-            return sub_1450e1330(((void *)(v2->f0x28_64)), 1);
+            return sub_1450e1330(v2->f0x28_64, 1);
         }
     }
     return 0;

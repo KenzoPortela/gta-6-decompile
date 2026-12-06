@@ -8,8 +8,8 @@
 
 void sub_141cf2c00(uint32_t a1, void *a2)
 {
-    uint64_t v1;
-    void *v2;
+    uint64_t v1, v2;
+    void *v3;
     uint64_t local_48;
 
     ((struct class_14659ef10 *)((struct class_14659ef10 *)&local_48))->ctor();
@@ -17,13 +17,14 @@ void sub_141cf2c00(uint32_t a1, void *a2)
     if (a1 == 0) {
         return;
     }
-    v1 = 0;
+    v1 = (uint64_t)a1 << 3;
+    v2 = 0;
     do {
-        v2 = *(ptr_u *)(((char *)(a2)) + v1);
-        if (v2 != NULL) {
-            sub_141fc53a0(((struct class_146307100 *)(&local_48)), v2);
+        v3 = *(ptr_u *)(a2 + v2);
+        if (v3 != NULL) {
+            sub_141fc53a0(&local_48, v3);
         }
-        v1 = v1 + 8;
-    } while ((uint64_t)a1 << 3 != v1);
+        v2 = v2 + 8;
+    } while (v1 != v2);
     return;
 }

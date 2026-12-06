@@ -9,7 +9,7 @@ uint64_t class_1465ebe80::vf16()
 
     v1 = *(ptr_u *)(this->f0x10_64 + 176);
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 22)(v1)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 22))(v1)   != 0) {
             return *(uint64_u *)(this->f0x10_64 + 176);
         }
     }

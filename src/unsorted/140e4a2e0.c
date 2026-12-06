@@ -295,23 +295,24 @@ struct s_140e4a720_0 *sub_140e4a720(struct s_140e4a720_0 *a1, struct s_140e4a720
 
 void sub_140e4a820(struct s_140e4a820_0 *a1, struct s_140e4a8a0_1 *a2)
 {
-    uint32_t v1;
-    uint64_t v2;
-    void *v3;
+    uint32_t v1, v2;
+    uint64_t v3;
+    void *v4;
 
     v1 = a1->f0x14_32;
     if (v1 == a1->f0x10_32) {
-        sub_145717a60((void *)a1 + 16, (v1 > 1 ? v1 >> 1 : 1) + v1);
-        v2 = a1->f0x14_32;
+        v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
+        sub_145717a60((void *)a1 + 16, v2);
+        v3 = a1->f0x14_32;
     } else {
-        v2 = v1;
+        v3 = v1;
     }
-    v3 = (void *)a1->f0x18_64;
-    a1->f0x14_32 = v2 + 1;
-    if (v3 == NULL) {
+    v4 = (void *)a1->f0x18_64;
+    a1->f0x14_32 = v3 + 1;
+    if (v4 == NULL) {
         return;
     }
-    sub_140e4a8a0(v3 + (uint64_t)(uint32_t)v2 * 24, a2); return;
+    sub_140e4a8a0(v4 + (uint64_t)(uint32_t)v3 * 24, a2); return;
 }
 
 struct s_140e4a8a0_0 *sub_140e4a8a0(struct s_140e4a8a0_0 *a1, struct s_140e4a8a0_1 *a2)
@@ -379,29 +380,30 @@ void sub_140e4a910(struct s_140e4a910_0 *a1, uint32_t a2)
 
 void sub_140e4a9d0(struct s_140e4a9d0_0 *a1, struct s_140e4aa60_1 *a2)
 {
-    uint32_t v1;
-    uint64_t v2;
-    void *v3, *v4, *v5, *v6;
+    uint32_t v1, v2;
+    uint64_t v3;
+    void *v4, *v5, *v6, *v7;
 
     v1 = a1->f0x34_32;
     if (v1 == a1->f0x30_32) {
-        sub_145eb63d0((void *)a1 + 48, (v1 > 1 ? v1 >> 1 : 1) + v1);
-        v2 = a1->f0x34_32;
+        v2 = (v1 > 1 ? v1 >> 1 : 1) + v1;
+        sub_145eb63d0((void *)a1 + 48, v2);
+        v3 = a1->f0x34_32;
     } else {
-        v2 = v1;
+        v3 = v1;
     }
-    v3 = (void *)a1->f0x38_64;
-    a1->f0x34_32 = v2 + 1;
-    v4 = v3 + (uint64_t)(uint32_t)v2 * 24;
-    if (v3 != NULL) {
-        *(uint64_u *)v4 = 0;
-        *(uint32_u *)(v4 + 8) = 0;
-        v5 = v4 + 16;
-        *(uint8_t *)v5 = *(uint8_t *)v5 & 0x80;
-        v6 = v4 + 20;
-        *(uint8_t *)v6 = *(uint8_t *)v6 & 0xfe;
+    v4 = (void *)a1->f0x38_64;
+    a1->f0x34_32 = v3 + 1;
+    v5 = v4 + (uint64_t)(uint32_t)v3 * 24;
+    if (v4 != NULL) {
+        *(uint64_u *)v5 = 0;
+        *(uint32_u *)(v5 + 8) = 0;
+        v6 = v5 + 16;
+        *(uint8_t *)v6 = *(uint8_t *)v6 & 0x80;
+        v7 = v5 + 20;
+        *(uint8_t *)v7 = *(uint8_t *)v7 & 0xfe;
     }
-    sub_140e4aa60(v4, a2); return;
+    sub_140e4aa60(v5, a2); return;
 }
 
 struct s_140e4aa60_0 *sub_140e4aa60(struct s_140e4aa60_0 *a1, struct s_140e4aa60_1 *a2)

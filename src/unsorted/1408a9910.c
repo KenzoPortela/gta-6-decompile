@@ -134,7 +134,7 @@ void sub_1408a9910(void *a1, uint32_t a2)
 int32_t sub_1408a9b60(uint32_t a1, struct s_144fc59d0_0 *a2)
 {
     uint64_t rax;
-    uint64_t v1, v2;
+    uint64_t v1, v2, v3;
 
     if (a1 == 0) {
         return (rax & 0xffffffffffffff00) | 1;
@@ -143,9 +143,10 @@ int32_t sub_1408a9b60(uint32_t a1, struct s_144fc59d0_0 *a2)
     for (;;) {
         v2 = sub_144fc59d0(a2);
         if ((uint8_t)v2 == 0) break;
-        if (v1 == 16) break;
         a2 = (void *)a2 + 16;
-        v1 = v1 - 16;
+        v3 = v1 - 16;
+        if (v1 == 16) break;
+        v1 = v3;
     }
     return v2;
 }

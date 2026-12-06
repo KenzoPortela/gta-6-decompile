@@ -18,6 +18,7 @@ void sub_142b88d40(void *a1, uint32_t a2, void *a3)
     uint64_t v4, v5, v6, v7, v11;
     void *v8;
     struct s_140dd7330_0 *v12;
+    bool v14;
     uint64_t local_18b8;
     uint64_t local_18b0;
     uint8_t local_18a8[12];
@@ -98,8 +99,9 @@ void sub_142b88d40(void *a1, uint32_t a2, void *a3)
         }
         v13 = v2 + 1;
         for (;;) {
+            v14 = v13 == v1;
             if (v13 >= v1) {
-                if (v13 == v1) break;
+                if (v14) break;
             } else if (!sub_overflow_s8(0, *(uint8_t *)(a3 + (uint64_t)(v13 >> 4) * 144 + (v13 & 0xf)))) goto continue_b26;
             v13 = v13 + 1;
         }

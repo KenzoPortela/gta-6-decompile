@@ -4,7 +4,7 @@
 #include "unsorted/140095400.h"
 #include "unsorted/144db6ef0.h"
 
-void sub_14355b060(struct s_14355b060_0 *a1, uint32_t a2)
+int32_t sub_14355b060(struct s_14355b060_0 *a1, uint32_t a2)
 {
     uint64_t v1;
     void *v2, *v3;
@@ -16,5 +16,5 @@ void sub_14355b060(struct s_14355b060_0 *a1, uint32_t a2)
     v4 = *(uint32_u *)v2;
     *(uint32_u *)v2 = v4 + 1;
     *(uint16_u *)(v3 + ((uint64_t)v4 << 1)) = v1;
-    return;
+    return v1;
 }

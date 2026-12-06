@@ -21,26 +21,28 @@
 int32_t class_14640f810::vf20()
 {
     uint64_t rbx;
-    uint32_t v1;
+    uint32_t v1, v2;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(((struct class_1463ca1c0 *)(this)));
     v1 = this->f0xd0_32 & 0x1fc0000;
     if (v1 == 0x100000) {
         sub_140aa1750(this);
         sub_1408817c0(this, __noarg, __noarg, __noarg);
     }
+    v2 = (rbx & 0xffffffffffffff00) | (uint8_t)(v1 == 0x100000);
     sub_144ecf9b0();
-    return (rbx & 0xffffffffffffff00) | (uint8_t)(v1 == 0x100000);
+    return v2;
 }
 
 void sub_1408817c0(struct class_14640f810 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
 {
     struct s_1408817c0_32 *v1;
     struct s_140c3e1c0_2 *v2;
-    uint128_t v3, v4, v5, v6, v7, v8, v9, v12, v14, v17;
-    struct s_1408817c0_33 *v10;
-    uint32_t v11, v13;
-    float v15, v16, v18;
+    uint128_t v3, v4, v5, v6, v7, v8, v9, v13, v15, v18;
+    void *v10;
+    struct s_1408817c0_33 *v11;
+    uint32_t v12, v14;
+    float v16, v17, v19;
     uint32_t local_a8;
     uint128_t local_98;
     uint128_t local_88;
@@ -62,20 +64,21 @@ void sub_1408817c0(struct class_14640f810 *a1, uint64_t a2, uint64_t a3, uint64_
         v9 = rsqrtps(v8);
         local_78 = v_fmul32x4(v5, v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v9, v9), v8), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v9, v9));
         sub_1452444e0(local_68, &local_78);
+        v10 = ((char *)((void *)a1)) + 1000;
         sub_144fb8210(((struct s_140030e40_0 *)(local_68)), &local_a8, 1);
-        sub_140881a00(((struct class_146400d50 *)(((char *)((void *)a1)) + 1000)), ((uint64_t)(&local_a8)), 0x69a4afa, v2);
-        v10 = (struct s_1408817c0_33 *)sub_144ecfea0(v2);
-        v11 = v10->f0x10_32;
-        local_88 = *(uint128_t *)v10;
-        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v11, 0,   &v12);
-        v13 = *(uint32_u *)&local_68[16];
+        sub_140881a00(((struct class_146400d50 *)(v10)), ((uint64_t)(&local_a8)), 0x69a4afa, v2);
+        v11 = (struct s_1408817c0_33 *)sub_144ecfea0(v2);
+        v12 = v11->f0x10_32;
+        local_88 = *(uint128_t *)v11;
+        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_88, v12, 0,   &v13);
+        v14 = *(uint32_u *)&local_68[16];
         local_98 = *(uint128_t *)local_68;
-        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v13, 0,   &v14);
-        v15 = as_f32((uint32_t)v14) - as_f32((uint32_t)v12);
-        v16 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v15), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
-        v17 = fmodf(v16 + v15, 6.2831855f);
-        v18 = as_f32((uint32_t)v17) - v16;
-        local_a8 = v_select32x4(insert128(v17, (uint32_t)-(int32_t)(v18 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v17, as_u32(v18), 0, 32));
+        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_98, v14, 0,   &v15);
+        v16 = as_f32((uint32_t)v15) - as_f32((uint32_t)v13);
+        v17 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v16), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
+        v18 = fmodf(v17 + v16, 6.2831855f);
+        v19 = as_f32((uint32_t)v18) - v17;
+        local_a8 = v_select32x4(insert128(v18, (uint32_t)-(int32_t)(v19 <= -3.1415927f), 0, 32), 0x40490fdb, insert128(v18, as_u32(v19), 0, 32));
         sub_140881a30(((struct s_1400016d0_33 *)(a1->f0x10_64)), ((uint64_t)(&local_a8)));
         v1 = (struct s_1408817c0_32 *)a1->f0x10_64;
         a4 = __clobbered_r9;
@@ -83,15 +86,15 @@ void sub_1408817c0(struct class_14640f810 *a1, uint64_t a2, uint64_t a3, uint64_
     sub_140881990(v1, 0x867e5059, 1, a4); return;
 }
 
-uint64_t sub_140881990(struct s_1452c44c0_0 *a1, uint32_t a2, uint8_t a3, uint64_t a4)
+struct s_140264ac0_0 *sub_140881990(struct s_1452c44c0_0 *a1, uint32_t a2, uint8_t a3, uint64_t a4)
 {
     uint8_t local_1;
 
     if (a3 == 0) {
-        return ((uint64_t)(sub_1412f71d0(a1, a2)));
+        return sub_1412f71d0(a1, a2);
     }
     local_1 = 1;
-    return ((uint64_t)(sub_1408819c0(a1, a2, &local_1, (a4 & 0xffffffffffff0000) | 0x8000)));
+    return (struct s_140264ac0_0 *)sub_1408819c0(a1, a2, &local_1, (a4 & 0xffffffffffff0000) | 0x8000);
 }
 
 struct s_140264ac0_0 *sub_1408819c0(struct s_1452c44c0_0 *a1, uint32_t a2, void *a3, uint16_t a4)

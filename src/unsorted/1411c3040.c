@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1411c3040.h"
 #include "unsorted/1401f16c0.h"
-#include "unsorted/140551300.h"
+#include "unsorted/1409cc560.h"
 #include "unsorted/1430659e0.h"
 
 int32_t sub_1411c3040(struct s_1411c3040_0 *a1, void *a2, struct s_1411c3040_2 *a3, uint64_t a4, uint64_t a5)
@@ -17,7 +17,7 @@ int32_t sub_1411c3040(struct s_1411c3040_0 *a1, void *a2, struct s_1411c3040_2 *
     if (a3 == NULL) {
         v1 = 0xffffffff;
     } else {
-        if ((uint8_t)VCALL(a3, 1)(a3, 0x77b14c55)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 1))(a3, 0x77b14c55)   == 0) {
             return a1->f0x670_32;
         }
         if (a3->f0x1f0_16 != 0) {

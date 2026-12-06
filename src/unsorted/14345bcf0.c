@@ -92,7 +92,7 @@ uint64_t sub_14345bd80(struct s_14345bd80_0 *a1, struct s_141b97ba0_1 *a2, void 
         *(uint16_u *)&local_a8[104] = 0;
         *(uint32_u *)&local_a8[20] = 0xffffffff;
         *(uint64_u *)&local_a8[96] = 0;
-        if ((uint8_t)VCALL(a1, 81)(a1, u128(0x3f80000000000000, 0x0))   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 81))(a1, u128(0x3f80000000000000, 0x0))   == 0) {
             v7 = 0xffffffff;
         } else {
             sub_14006e840(VCALL(a1, 21)(a1), local_b0, 0xa49bbd43);

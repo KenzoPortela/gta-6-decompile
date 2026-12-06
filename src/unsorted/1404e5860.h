@@ -54,7 +54,7 @@ extern uint32_t g_148564290;
 extern uint32_t g_1498d7844;
 
 void sub_1404e5aa0(uint64_t a1, uint32_t a2);
-uint64_t sub_1404e5ab0(struct class_1462064e0 *a1, struct s_1404e5ab0_1 *a2, void *a3);
+void sub_1404e5ab0(struct class_1462064e0 *a1, struct s_1404e5ab0_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

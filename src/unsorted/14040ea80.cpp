@@ -8,12 +8,12 @@
 #include "unsorted/141375c80.h"
 #include "unsorted/144e91b90.h"
 
-void class_146385f40::vf6(struct s_140001550_33 *a2, void *a3)
+uint64_t class_146385f40::vf6(struct s_140001550_33 *a2, void *a3)
 {
-    uint64_t v1, v2, v6, v8, v9, v10;
+    uint64_t v1, v2, v6, v7, v9, v10, v11;
     uint32_t v3, v4;
     void *v5;
-    int32_t v7;
+    int32_t v8;
     uint8_t local_d8[16];
     uint8_t local_c8[16];
     uint8_t local_b0[24];
@@ -35,37 +35,35 @@ void class_146385f40::vf6(struct s_140001550_33 *a2, void *a3)
     v3 = (uint32_t)sub_144e91d80(*(uint32_u *)&local_c8[4]);
     v4 = (uint32_t)sub_144e91d80(*(uint32_u *)&local_d8[4]);
     if (v3 > v4) {
-        sub_14137f730(((struct s_14137f760_0 *)(local_98)));
-        return;
+        return sub_14137f730(((struct s_14137f760_0 *)(local_98)));
     }
     if ((uint32_t)v1 > (uint32_t)v2) {
-        sub_14137f730(((struct s_14137f760_0 *)(local_98)));
-        return;
+        return sub_14137f730(((struct s_14137f760_0 *)(local_98)));
     }
     v5 = *(ptr_u *)&g_14a9e88c0;
     v6 = (uint32_t)v1;
-    v7 = v3 * 60;
-    v8 = v3;
+    v7 = (uint32_t)v2 - v6 + 1;
+    v8 = v3 * 60;
+    v9 = v3;
     for (;;) {
-        v9 = v7 + v6;
-        v10 = (uint32_t)v2 - v6 + 1;
+        v10 = v8 + v6;
+        v11 = v7;
         do {
-            if (v9 > 4799 || *(uint64_u *)(((char *)(v5)) + (v9 << 3) + 3120) == 0) {
+            if (v10 > 4799 || *(uint64_u *)(((char *)(v5)) + (v10 << 3) + 3120) == 0) {
                 *(uint8_t *)a3 = 1;
                 break;
             }
-            v9 = v9 + 1;
-            v10 = v10 - 1;
-        } while (v10 != 0);
-        if ((uint32_t)v8 != v4) {
-            v7 = v7 + 60;
-            v8 = (uint32_t)(v8 + 1);
+            v10 = v10 + 1;
+            v11 = v11 - 1;
+        } while (v11 != 0);
+        if ((uint32_t)v9 != v4) {
+            v8 = v8 + 60;
+            v9 = (uint32_t)(v9 + 1);
         } else {
             break;
         }
     }
-    sub_14137f730(((struct s_14137f760_0 *)(local_98)));
-    return;
+    return sub_14137f730(((struct s_14137f760_0 *)(local_98)));
 }
 
 void class_1463854c0::sub_14040eba0(void *a2, void *a3)

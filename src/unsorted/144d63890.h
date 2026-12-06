@@ -28,7 +28,7 @@ struct s_14041fc70_0;
 
 extern const uint8_t g_1467404c0[];
 
-void class_146740660__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d63890_2 *a3);
+uint64_t class_146740660__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_144d63890_2 *a3);
 
 #ifdef __cplusplus
 }

@@ -10,7 +10,7 @@
 #include "unsorted/144dd11e0.h"
 #include "unsorted/145218c30.h"
 
-void class_14637e0e0::vf40(struct s_1400016d0_33 *a2)
+uint64_t class_14637e0e0::vf40(struct s_1400016d0_33 *a2)
 {
     struct s_141a500a0_32 *v1;
 
@@ -23,22 +23,22 @@ void class_14637e0e0::vf40(struct s_1400016d0_33 *a2)
         }
     }
     this->f0x22c_32 = a2->f0xa0_32;
-    sub_141a500f0(this); return;
+    return sub_141a500f0(this);
 }
 
-void sub_141a500f0(struct s_141a500f0_0 *a1)
+uint64_t sub_141a500f0(struct s_141a500f0_0 *a1)
 {
     struct s_141a500f0_32 *v1;
-    uint32_t v2, v3, v4;
+    uint32_t v2, v3, v4, v5;
     uint16_t local_22;
 
     v1 = (struct s_141a500f0_32 *)VCALL(a1, 71)(a1);
     if (v1 == NULL || a1->f0x18_64 == 0) {
-        return;
+        return (uint64_t)v1;
     }
     local_22 = 0;
     if (a1->f0xe4_32 == 0) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = 0;
     do {
@@ -47,10 +47,15 @@ void sub_141a500f0(struct s_141a500f0_0 *a1)
         v4 = v2 + 1;
         v2 = v4;
     } while (v2 < v3);
-    if (v3 != 0) {
-        if (((uint32_t)28 >> (v1->f0x30_32 & 0x1f)) & 1) {
-            sub_141430390(v1, 45, 0, 0);
+    if (v3 == 0) {
+        v1 = (struct s_141a500f0_32 *)(uint64_t)v3;
+    } else {
+        v5 = v1->f0x30_32;
+        if (((uint32_t)28 >> (v5 & 0x1f)) & 1) {
+            v1 = (struct s_141a500f0_32 *)sub_141430390(v1, 45, 0, 0);
+        } else {
+            v1 = (struct s_141a500f0_32 *)(uint64_t)v5;
         }
     }
-    return;
+    return (uint64_t)v1;
 }

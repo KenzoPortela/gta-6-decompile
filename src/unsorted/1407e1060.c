@@ -48,7 +48,7 @@ void sub_1407e1100(struct s_1407e1100_0 *a1, uint8_t a2)
 
 void sub_1407e1120(uint32_t a1)
 {
-    if (__builtin_expect(!!(*(uint32_u *)&g_14926abf0 == a1), 0)) {
+    if (*(uint32_u *)&g_14926abf0 == a1) {
         *(uint8_t *)&g_14926abee = 0;
         *(uint32_u *)&g_14926abf0 = 0;
         sub_14275ffc0(a1); return;
@@ -56,10 +56,8 @@ void sub_1407e1120(uint32_t a1)
     return;
 }
 
-int32_t sub_1407e1140(void)
+void sub_1407e1140(void)
 {
-    uint32_t v1;
-
     *(uint32_u *)&g_1492d7af4 = 0;
     *(uint32_u *)&g_149f3617c = 0;
     *(uint32_u *)&g_14ab43b64 = 0;
@@ -74,7 +72,6 @@ int32_t sub_1407e1140(void)
     *(uint32_u *)&g_14ab5647c = 0;
     *(uint32_u *)&g_149f15f1c = 0;
     *(uint32_u *)&g_14ab4304c = 0;
-    v1 = *(uint32_u *)&g_14ab4e7ac;
-    *(uint32_u *)&g_14ab4e7ac = 0;
-    return v1;
+    (void)(atomic_xchg32((uint64_t)&g_14ab4e7ac, 0));
+    return;
 }

@@ -10,7 +10,7 @@
 #include "unsorted/14337e0f0.h"
 #include "unsorted/14337e110.h"
 
-void sub_14591d8d0(uint64_t a1, struct s_14591d8d0_1 *a2)
+uint64_t sub_14591d8d0(uint64_t a1, struct s_14591d8d0_1 *a2)
 {
     uint8_t v1;
     uint64_t v2;
@@ -29,12 +29,12 @@ void sub_14591d8d0(uint64_t a1, struct s_14591d8d0_1 *a2)
         v3 = a2->f0x2e0_32;
     }
     if (v3 == 1) {
-        sub_14337e110(); return;
+        return sub_14337e110();
     }
     if (v3 == 0) {
-        sub_14337e0f0(); return;
+        return sub_14337e0f0();
     }
-    sub_14591d950(); return;
+    return sub_14591d950();
 }
 
 void sub_14591d930(uint8_t a1)

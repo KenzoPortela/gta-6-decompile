@@ -4,11 +4,10 @@
 #include "unsorted/14001cc30.h"
 #include "unsorted/14108ad20.h"
 
-float sub_141a43610(struct s_141a43610_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6)
+void sub_141a43610(struct s_141a43610_0 *a1, void *a2, void *a3, void *a4, uint64_t a5, uint64_t a6)
 {
     void *v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9;
-    float v10;
     uint128_t local_68;
     uint128_t local_58;
     uint128_t local_48;
@@ -28,9 +27,8 @@ float sub_141a43610(struct s_141a43610_0 *a1, void *a2, void *a3, void *a4, uint
     v7 = v_shuffle32x4(v_fmul32x4(v_fsub32x4(*(uint128_t *)v1, v4), v5), 0, 0, 1, 2, 7);
     v8 = v_fadd32x4(v_shuffle32x4(v6, v6, 0, 2, 4, 6), v_shuffle32x4(v6, v6, 1, 3, 5, 7));
     v9 = v_fadd32x4(v_shuffle32x4(v7, v7, 0, 2, 4, 6), v_shuffle32x4(v7, v7, 1, 3, 5, 7));
-    v10 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7))) / as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7)));
-    a1->f0x4_f32 = v10;
-    return v10;
+    a1->f0x4_f32 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v9, v9, 0, 2, 4, 6), v_shuffle32x4(v9, v9, 1, 3, 5, 7))) / as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7)));
+    return;
 }
 
 void sub_141a436e0(struct s_141a436e0_0 *a1, void *a2, void *a3, void *a4, uint64_t a5)

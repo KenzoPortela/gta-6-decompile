@@ -5,7 +5,7 @@
 #include "unsorted/141169ae0.h"
 #include "unsorted/14542dbf0.h"
 
-void sub_144109270(struct s_144109270_0 *a1)
+uint64_t sub_144109270(struct s_144109270_0 *a1)
 {
-    sub_14542dbf0(sub_141169b70(a1->f0x9c_32)); return;
+    return sub_14542dbf0(sub_141169b70(a1->f0x9c_32));
 }

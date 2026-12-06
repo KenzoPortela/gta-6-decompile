@@ -11,14 +11,15 @@
 void sub_14204d070(struct s_140031190_0 *a1)
 {
     uint16_t v1;
-    uint64_t v2;
+    uint64_t v2, v3;
 
     v1 = *(uint16_u *)&g_148fc01c0;
     if (v1 != 0) {
         v2 = *(uint64_u *)&g_148fc3118;
+        v3 = (uint32_t)v1 >> 2;
         sub_144ff02c0(a1, v1, *(uint64_u *)(*(uint64_u *)&g_148fc3100 + 16), *(uint64_u *)&g_148fc3110 * v2, v2, 0);
         sub_144e2f870(a1, v1, 0);
-        *(uint16_u *)((void *)a1 + ((uint64_t)((uint32_t)v1 >> 2) << 1) + 0x6200) = 0;
+        *(uint16_u *)((void *)a1 + (v3 << 1) + 0x6200) = 0;
     }
     return;
 }

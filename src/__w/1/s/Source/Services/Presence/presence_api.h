@@ -80,7 +80,7 @@ _Static_assert(sizeof(struct xbox__services__Function_T02daaf3e__Callable_T1d1d3
     uint64_t f0x28_64;
 struct xbox__services__Function_T3d9b6d77__Callable_T6336cd92 { union { struct xbox__services__Function_T3d9b6d77__Callable_T6336cd92_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_xbox__services__Function_T3d9b6d77__Callable_T6336cd92 
 #ifdef __cplusplus
-struct xbox__services__Function_T3d9b6d77__Callable_T6336cd92 * ctor(struct s_1455efdd0_1 *a2); struct xbox__services__Function_T3d9b6d77__Callable_T6336cd92 * vf0(uint8_t a2); void * vf2(void *a2); void vf1(uint32_t a2, struct s_1400b64e0_34 *a3);
+int32_t vf1(uint32_t a2, struct s_1400b64e0_34 *a3); struct xbox__services__Function_T3d9b6d77__Callable_T6336cd92 * ctor(struct s_1455efdd0_1 *a2); struct xbox__services__Function_T3d9b6d77__Callable_T6336cd92 * vf0(uint8_t a2); struct xbox__services__Function_T3d9b6d77__Callable_T6336cd92 * vf0(uint8_t a2, uint64_t x1); struct xbox__services__Function_T3d9b6d77__Callable_T6336cd92 * vf0(uint8_t a2, uint64_t x1, uint64_t x2); void * vf2(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct xbox__services__Function_T3d9b6d77__Callable_T6336cd92) == 48, "");

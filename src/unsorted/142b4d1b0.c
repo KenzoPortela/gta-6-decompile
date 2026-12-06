@@ -19,14 +19,14 @@ uint64_t sub_142b4d1b0(struct s_142b4d1b0_0 *a1)
     if (v1 == 4) {
         rax = (void *)sub_1452feab0(a1->f0x9c_32);
         if (rax != NULL) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_143b0fc90)(rax);
+            return sub_143b0fc90(rax);
         }
     } else if (v1 != 3) {
         rax = (void *)(uint64_t)v1;
     } else {
         rax = (void *)sub_144da10f0(a1->f0x9c_32);
         if (rax != NULL) {
-            return ((uint64_t (*)(FD_ANYARGS))sub_14020cc30)(rax, 2);
+            return sub_14020cc30(rax, 2);
         }
     }
     return   (uint64_t)rax;

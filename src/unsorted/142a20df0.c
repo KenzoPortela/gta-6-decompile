@@ -5,8 +5,8 @@
 
 int8_t sub_142a20df0(uint32_t a1)
 {
-    uint32_t v1, v3, v5, v6, v9, v10, v11, v12, v13, v15, v17, v18, v21, v22, v23, v24;
-    void *v2, *v7, *v14, *v19;
+    uint32_t v1, v3, v5, v6, v9, v10, v11, v12, v13, v15, v17, v18, v21, v23, v24, v25;
+    void *v2, *v7, *v14, *v19, *v22;
     uint128_t v4, v8, v16, v20;
 
     v1 = *(uint32_u *)&g_147bc5d00;
@@ -51,15 +51,16 @@ break_b9:
         v20 = *(uint128_t *)v19;
         v21 = movemask8x16(v_eq8x16(v20, v_shuffle8x16(v16, v16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)));
         if (v21 != 0) {
-            v22 = (uint16_t)v21;
+            v22 = v19 + 16;
+            v23 = (uint16_t)v21;
             do {
-                v23 = ctz32(v22);
-                if (*(uint32_u *)(v19 + 16 + (uint64_t)v23 * 24) == a1) {
-                    return (v23 | (v18 << 4)) != -1;
+                v24 = ctz32(v23);
+                if (*(uint32_u *)(v22 + (uint64_t)v24 * 24) == a1) {
+                    return (v24 | (v18 << 4)) != -1;
                 }
-                v24 = (v22 - 1) & v22;
-                v22 = v24;
-            } while (v22 != 0);
+                v25 = (v23 - 1) & v23;
+                v23 = v25;
+            } while (v23 != 0);
         }
         if (movemask8x16(v_select8x16(v20, v_neg8x16(v20), v20) & v_ne8x16(v20, 0)) != 0) break;
         v17 = v18 + 1;

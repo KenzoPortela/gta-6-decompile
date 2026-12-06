@@ -24,7 +24,7 @@ extern uint8_t g_148d3bc00[];
 extern uint32_t g_148d3bc20;
 
 uint64_t sub_1435d34d0(void);
-void sub_1435d3870(void);
+int32_t sub_1435d3870(void);
 
 #ifdef __cplusplus
 }

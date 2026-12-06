@@ -384,12 +384,12 @@ void sub_145117a90(struct s_145117a90_0 *a1, struct s_14241c690_0 *a2, void *a3,
                         if (v22 == 0) {
                             v23 = v22;
                         } else {
-                            ((uint64_t (*)(FD_ANYARGS))memcpy)(v20, *(uint64_u *)(a8 + 8), ((uint64_t)v22 << 4) + ((uint64_t)v22 << 5),   &v23);
+                            memcpy(v20, *(uint64_u *)(a8 + 8), ((uint64_t)v22 << 4) + ((uint64_t)v22 << 5),   &v23);
                             v16 = (struct s_145117a90_32 *)a8;
                         }
                         v24 = v16->f0x8_64;
                         if (v24 != 0) {
-                            ((void (*)(FD_ANYARGS))sub_144d9c130)(v24,   &v23);
+                            sub_144d9c130(v24,   &v23);
                             v16 = (struct s_145117a90_32 *)a8;
                         }
                         v16->f0x8_64 = (uint64_t)v20;
@@ -412,8 +412,8 @@ void sub_145117a90(struct s_145117a90_0 *a1, struct s_14241c690_0 *a2, void *a3,
             }
         }
         v6 = v6 + 1;
-        if (v6 >= *(uint32_u *)v3) break;
         v5 = v5 + 1304;
+        if (v6 >= *(uint32_u *)v3) break;
     }
     return;
 }
@@ -440,8 +440,8 @@ int32_t sub_145117db0(struct s_14241c690_0 *a1, uint32_t a2, uint32_t a3, uint32
 {
     uint64_t rsi;
     uint32_t v1, v2;
-    void *v3, *v5;
-    uint64_t v4;
+    void *v3, *v6;
+    uint64_t v4, v5;
     uint8_t local_48[12];
 
     v1 = (rsi & 0xffffffffffffff00) | 1;
@@ -456,13 +456,14 @@ int32_t sub_145117db0(struct s_14241c690_0 *a1, uint32_t a2, uint32_t a3, uint32
         return v1;
     }
     v3 = *(ptr_u *)local_48;
-    v4 = 0;
+    v4 = ((uint64_t)v2 << 2) + ((uint64_t)v2 << 3);
+    v5 = 0;
     do {
-        v5 = v3 + v4;
-        if (*(uint32_u *)v5 == a2 && *(uint32_u *)(v5 + 4) == a3 && *(uint32_u *)(v5 + 8) == a4) {
+        v6 = v3 + v5;
+        if (*(uint32_u *)v6 == a2 && *(uint32_u *)(v6 + 4) == a3 && *(uint32_u *)(v6 + 8) == a4) {
             return 0;
         }
-        v4 = v4 + 12;
-    } while (((uint64_t)v2 << 2) + ((uint64_t)v2 << 3) != v4);
+        v5 = v5 + 12;
+    } while (v4 != v5);
     return v1;
 }

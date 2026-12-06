@@ -16,8 +16,8 @@ void sub_144c03f00(uint32_t a1, uint32_t a2, uint128_t a3, uint8_t a4)
     uint32_t v3;
     struct s_144c03f00_33 *v4;
     uint8_t v6;
-    uint64_t v7;
-    void *v8;
+    uint64_t v7, v8;
+    void *v9;
     uint8_t local_48[16];
 
     *(uint128_t *)local_48 = 0;
@@ -39,14 +39,15 @@ void sub_144c03f00(uint32_t a1, uint32_t a2, uint128_t a3, uint8_t a4)
         if (v6 == 0) {
             return;
         }
-        v7 = 0;
+        v7 = (uint64_t)((uint32_t)v6 << 2) * 3;
+        v8 = 0;
         do {
-            v8 = (void *)v5 + v7;
-            if (*(uint32_u *)(v8 + 68) == a2) {
-                *(uint32_u *)(v8 + 76) = a3;
+            v9 = (void *)v5 + v8;
+            if (*(uint32_u *)(v9 + 68) == a2) {
+                *(uint32_u *)(v9 + 76) = a3;
             }
-            v7 = v7 + 12;
-        } while ((uint64_t)((uint32_t)v6 << 2) * 3 != v7);
+            v8 = v8 + 12;
+        } while (v7 != v8);
     }
     return;
 }

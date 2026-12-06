@@ -6,12 +6,12 @@
 #include "unsorted/1401bd0b0.h"
 #include "unsorted/140323760.h"
 #include "unsorted/140369600.h"
-#include "unsorted/140551300.h"
 #include "unsorted/1408e0b80.h"
+#include "unsorted/1409cc560.h"
 #include "unsorted/140e28840.h"
 #include "unsorted/144d9a260.h"
 
-void sub_141162450(void *a1, uint32_t a2)
+struct s_1411625d0_0 *sub_141162450(void *a1, uint32_t a2)
 {
     struct s_1411625d0_0 *v1;
 
@@ -20,7 +20,7 @@ void sub_141162450(void *a1, uint32_t a2)
         sub_1411625c0(v1, a2);
     }
     *(uint32_u *)a1 = 0xffffffff;
-    return;
+    return v1;
 }
 
 void *sub_141162480(uint32_t a1)
@@ -43,18 +43,19 @@ void sub_1411624d0(struct s_1411624d0_0 *a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v5;
 
     v1 = a1->f0x15c_32;
     if (v1 != 0) {
         v2 = (void *)a1->f0x160_64;
-        v3 = 0;
+        v3 = (uint64_t)v1 << 4;
+        v4 = 0;
         do {
-            v4 = (uint64_t)v2 + v3 + 8;
-            sub_141162530(*(uint64_u *)v4);
-            *(uint64_u *)v4 = 0;
-            v3 = v3 + 16;
-        } while ((uint64_t)v1 << 4 != v3);
+            v5 = (uint64_t)v2 + v4 + 8;
+            sub_141162530(*(uint64_u *)v5);
+            *(uint64_u *)v5 = 0;
+            v4 = v4 + 16;
+        } while (v3 != v4);
     }
     a1->f0x15c_32 = 0;
     return;
@@ -64,8 +65,7 @@ void sub_141162530(struct s_141162530_0 *a1)
 {
     uint16_t v1;
 
-    v1 = a1->f0x5a4_16;
-    a1->f0x5a4_16 = v1 - 1;
+    v1 = atomic_add16((uint64_t)&a1->f0x5a4_16, 0xffff);
     if (v1 != 1) {
         return;
     }
@@ -94,7 +94,7 @@ void sub_141162550(struct s_141162550_0 *a1)
             v4 = v4 - 32;
         } while (v4 != 0);
     }
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 200);
     a1->f0x170_64 = 0;
     return;
 }

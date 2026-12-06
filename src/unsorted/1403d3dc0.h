@@ -52,7 +52,7 @@ extern uint32_t g_1499f72ac;
 void class_1464a6520__vf162(struct class_1464a6520 *self);
 int32_t sub_1403d3f40(uint16_t a1, uint8_t a2, uint16_t a3, uint8_t a4);
 void sub_1403d3f80(struct s_1403d3f80_0 *a1, struct s_1403d3f80_1 *a2, struct s_1403d3f80_2 *a3);
-void sub_1403d41d0(void *a1);
+uint64_t sub_1403d41d0(void *a1);
 
 #ifdef __cplusplus
 }

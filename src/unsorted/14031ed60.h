@@ -39,7 +39,7 @@ struct class_1466d0d10 * ctor();
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466d0d10) == 16, "");
 #define FD_FIELDS_class_1466e1910 FD_FIELDS_class_1465adf70 \
-    uint8_t _pad_0x410[744]; \
+    uint8_t _pad_0x668[144]; \
     uint32_t f0x6f8_32; \
     uint32_t f0x6fc_32; \
     uint64_t f0x700_64; \
@@ -113,8 +113,8 @@ struct s_14031ee20_1;
 
 extern const uint8_t g_1466d0d10[];
 
-void sub_14031ed80(struct s_14031ed80_0 *a1);
-void sub_14031edb0(struct s_14031edb0_0 *a1);
+uint64_t sub_14031ed80(struct s_14031ed80_0 *a1);
+uint64_t sub_14031edb0(struct s_14031edb0_0 *a1);
 void sub_14031ee20(void *a1, struct s_14031ee20_1 *a2);
 
 #ifdef __cplusplus

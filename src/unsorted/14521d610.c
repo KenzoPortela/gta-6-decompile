@@ -25,7 +25,7 @@ void sub_14521d610(struct s_14521d610_0 *a1, struct s_14521d610_1 *a2)
             if (v2 == (uint64_t)sub_145f09fd0) {
                 v4 = *(uint64_u *)(a1->f0x0_64 + 120);
                 if (v4 == (uint64_t)sub_14503f490) goto continue_b11;
-                if ((uint8_t)((fn_t)v4)(a1)   == 0) goto continue_b11;
+                if (((uint8_t (*)(FD_ANYARGS))((fn_t)v4))(a1)   == 0) goto continue_b11;
                 v5 = *(uint32_u *)(VCALL(a1, 16)(a1)   + 96);
                 v6 = sub_14542c530(v5);
                 v7 = *(ptr_u *)v1;

@@ -38,12 +38,15 @@ void sub_1419bacb0(struct class_146663950 *a1, uint32_t a2)
         v5 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v3 >> 17) & 0x1f) << 3));
         if (v5 != NULL) {
             v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
-            if (((v6 >> 17) & 0x3ff) == v3 >> 22 && (v7 = v5->f0x30_32, (v6 & v7) == v7)) {
-                v8 = (void *)v5->f0x0_64;
-                if (v8 != NULL) {
-                    v9 = (uint32_t)v4 * v5->f0x8_32;
-                    if ((uint8_t)sub_144e238f0(v1->f0x9c_32) != 0) {
-                        sub_142d53d70(v1, v8 + v9, a2);
+            if (((v6 >> 17) & 0x3ff) == v3 >> 22) {
+                v7 = v5->f0x30_32;
+                if ((v6 & v7) == v7) {
+                    v8 = (void *)v5->f0x0_64;
+                    if (v8 != NULL) {
+                        v9 = (uint32_t)v4 * v5->f0x8_32;
+                        if ((uint8_t)sub_144e238f0(v1->f0x9c_32) != 0) {
+                            sub_142d53d70(v1, v8 + v9, a2);
+                        }
                     }
                 }
             }

@@ -13,23 +13,24 @@ int32_t sub_141a74f10(void *a1, void *a2, void *a3, uint8_t a4)
 {
     uint8_t v1, v3, v6;
     uint64_t v2, v5, v11, v12, v18;
-    void *v4, *v8, *v14, *v19, *v20, *v22;
+    void *v4, *v8, *v14, *v19, *v20;
     uint128_t v7;
     struct s_141a74f10_32 *v9;
     uint32_t v10, v21;
     int64_t v13, v16, v17;
     struct s_141a74f10_33 *v15;
+    struct class_14663bde0 *v22;
     uint64_t local_30;
 
     if (a2 == NULL) {
         return 0;
     }
     v1 = *(uint8_t *)a2;
+    v2 = ((uint64_t)a3 & 0xffffffffffffff00) | v1;
     if (v1 == 0) {
         return 0;
     }
     if (a4 != 0) {
-        v2 = ((uint64_t)a3 & 0xffffffffffffff00) | v1;
         v3 = 0;
         v4 = a2 + 1;
         for (;;) {
@@ -102,12 +103,11 @@ int32_t sub_141a74f10(void *a1, void *a2, void *a3, uint8_t a4)
 L_b20:
     v19 = (void *)(local_30 & 0xfffffffffffffffc);
     v20 = v19 + 8;
-    v21 = *(uint32_u *)v20;
-    *(uint32_u *)v20 = v21 - 1;
+    v21 = atomic_add32((uint64_t)v20, 0xffffffff);
     if (v21 != 1) {
         return v10;
     }
     v22 = *(ptr_u *)&g_14abcc310;
-    VCALL(v22, 12)(v22, v19);
+    v22->vt->vf12__purecall(v22, v19);
     return v10;
 }

@@ -6,7 +6,7 @@
 #include "unsorted/140064f50.h"
 #include "unsorted/14010ab40.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/1407c5f70.h"
 #include "unsorted/1407cd310.h"
 #include "unsorted/1407cd3d0.h"
@@ -30,7 +30,7 @@ uint64_t sub_141b9f9c0(struct s_141b9f9c0_0 *a1, void *a2, struct s_141b9f9c0_2 
     struct s_141b9f9c0_35 *v10;
     struct s_141b9f9c0_36 *v11;
     uint8_t v14;
-    void *v17, *v44, *v45, *v59, *v67, *v68;
+    void *v17, *v44, *v45, *v59, *v67, *v68, *v69;
     struct s_141b9f9c0_40 *v22;
     struct s_141b9f9c0_41 *v23;
     int32_t v24, v40;
@@ -102,43 +102,43 @@ uint64_t sub_141b9f9c0(struct s_141b9f9c0_0 *a1, void *a2, struct s_141b9f9c0_2 
             }
             switch ((uint64_t)((uint32_t)(v4 >> ((uint8_t)v16 & 0x3f)) & 7)) {
             case 0:
-                goto continue_b57;
+                goto continue_b58;
             case 1:
                 v22 = *(ptr_u *)local_938;
                 v23 = (struct s_141b9f9c0_41 *)v22->f0x0_64;
                 v24 = v23->f0x1c_32;
                 if (v24 < 0) {
                     v25 = ((uint32_t)v24 & 0x3fffffff) - 7;
-                    if (v25 > 11) goto continue_b57;
+                    if (v25 > 11) goto continue_b58;
                     switch ((uint64_t)v25) {
                     case 0:
                         v26 = (int8_t)v22->f0x8_8;
                         *(uint32_u *)v9 = v26;
-                        goto continue_b57;
+                        goto continue_b58;
                     case 1:
                         v27 = v22->f0x8_8;
                         *(uint32_u *)v9 = v27;
-                        goto continue_b57;
+                        goto continue_b58;
                     case 2:
                         v28 = (int16_t)v22->f0x8_16;
                         *(uint32_u *)v9 = v28;
-                        goto continue_b57;
+                        goto continue_b58;
                     case 3:
                         v29 = v22->f0x8_16;
                         *(uint32_u *)v9 = v29;
-                        goto continue_b57;
+                        goto continue_b58;
                     case 4: case 5:
                         break;
                     case 6: case 7: case 8: case 9:
-                        goto continue_b57;
+                        goto continue_b58;
                     case 10:
                         v30 = v22->f0x8_8;
                         *(uint32_u *)v9 = v30;
-                        goto continue_b57;
+                        goto continue_b58;
                     case 11:
                         v31 = (int16_t)v22->f0x8_16;
                         *(uint32_u *)v9 = v31;
-                        goto continue_b57;
+                        goto continue_b58;
                     default:
                         __unreachable();
                     }
@@ -149,30 +149,30 @@ uint64_t sub_141b9f9c0(struct s_141b9f9c0_0 *a1, void *a2, struct s_141b9f9c0_2 
                             if (v32 == 2) {
                                 v33 = (int16_t)v22->f0x8_16;
                                 *(uint32_u *)v9 = v33;
-                                goto continue_b57;
+                                goto continue_b58;
                             }
                             if (v32 == 1) {
                                 v34 = (int8_t)v22->f0x8_8;
                                 *(uint32_u *)v9 = v34;
-                                goto continue_b57;
+                                goto continue_b58;
                             }
                         }
                     } else if (v32 != 4) {
                         if (v32 == 2) {
                             v35 = v22->f0x8_16;
                             *(uint32_u *)v9 = v35;
-                            goto continue_b57;
+                            goto continue_b58;
                         }
                         if (v32 == 1) {
                             v36 = v22->f0x8_8;
                             *(uint32_u *)v9 = v36;
-                            goto continue_b57;
+                            goto continue_b58;
                         }
                     }
                 }
                 v37 = v22->f0x8_32;
                 *(uint32_u *)v9 = v37;
-                goto continue_b57;
+                goto continue_b58;
             case 2:
                 v38 = *(ptr_u *)local_938;
                 v39 = (struct s_141b9f9c0_39 *)v38->f0x0_64;
@@ -210,7 +210,7 @@ uint64_t sub_141b9f9c0(struct s_141b9f9c0_0 *a1, void *a2, struct s_141b9f9c0_2 
                     break;
                 }
                 v43 = ((uint32_t)v40 & 0x3fffffff) - 7;
-                if (v43 > 11) goto continue_b57;
+                if (v43 > 11) goto continue_b58;
                 switch ((uint64_t)v43) {
                 case 0:
                     v42 = (int8_t)v38->f0x8_8;
@@ -237,7 +237,7 @@ uint64_t sub_141b9f9c0(struct s_141b9f9c0_0 *a1, void *a2, struct s_141b9f9c0_2 
                     v42 = v38->f0x8_32;
                     break;
                 case 8: case 9:
-                    goto continue_b57;
+                    goto continue_b58;
                 case 10:
                     v42 = v38->f0x8_8;
                     break;
@@ -250,7 +250,7 @@ uint64_t sub_141b9f9c0(struct s_141b9f9c0_0 *a1, void *a2, struct s_141b9f9c0_2 
                 break;
             case 3: case 4:
                 *(uint32_u *)v9 = *(uint32_u *)(*(uint64_u *)local_938 + 8);
-                goto continue_b57;
+                goto continue_b58;
             case 5:
                 v44 = *(ptr_u *)local_938;
                 if (v44 != NULL && (*(uint8_t *)(*(uint64_u *)v44 + 108) & 0x1c) != 0) {
@@ -258,7 +258,7 @@ uint64_t sub_141b9f9c0(struct s_141b9f9c0_0 *a1, void *a2, struct s_141b9f9c0_2 
                     break;
                 }
                 *(ptr_u *)v9 = v17;
-                goto continue_b57;
+                goto continue_b58;
             case 6:
                 v42 = *(uint64_u *)local_938;
                 break;
@@ -268,12 +268,12 @@ uint64_t sub_141b9f9c0(struct s_141b9f9c0_0 *a1, void *a2, struct s_141b9f9c0_2 
                 memcpy(v9, v45 + 8, *(uint16_u *)v46);
                 v9 = (((uint32_t)*(uint16_u *)v46 + 7) & 0xfffffff8) + v9 - 8;
                 v4 = *(uint64_u *)&local_968[32];
-                goto continue_b57;
+                goto continue_b58;
             default:
                 __unreachable();
             }
             *(uint64_u *)v9 = v42;
-        continue_b57:
+        continue_b58:
             v15 = v15 + 1;
             v16 = v16 + 3;
             v9 = v9 + 8;
@@ -332,10 +332,11 @@ uint64_t sub_141b9f9c0(struct s_141b9f9c0_0 *a1, void *a2, struct s_141b9f9c0_2 
                     v66 = ((uint32_t)(v64 >> 33) ^ (uint32_t)v64) & v63;
                     v67 = *(ptr_u *)(v65 + (v66 << 4));
                     if (v67 != NULL && v67 != v51) {
+                        v68 = (void *)(v65 + 16);
                         do {
-                            v66 = (uint32_t)(((v66 << 4) + (v65 + 16) - v65) >> 4) & v63;
-                            v68 = *(ptr_u *)(v65 + (v66 << 4));
-                        } while (v68 != NULL && v68 != v51);
+                            v66 = (uint32_t)(((v66 << 4) + (uint64_t)v68 - v65) >> 4) & v63;
+                            v69 = *(ptr_u *)(v65 + (v66 << 4));
+                        } while (v69 != NULL && v69 != v51);
                     }
                     v51 = *(ptr_u *)(v65 + (v66 << 4) + 8);
                 }

@@ -6,13 +6,12 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/145ebb9b0.h"
 
-uint64_t sub_141d33520(void)
+void sub_141d33520(void)
 {
     void *v1, *v4, *v7, *v10, *v13;
     uint32_t v2, v5, v8, v11, v14, v16;
-    uint64_t v3, v6, v9, v12, v15, v17, v19, v21;
-    uint8_t v18;
-    struct s_141d33520_32 *v20;
+    uint64_t v3, v6, v9, v12, v15, v17, v19;
+    struct s_141d33520_32 *v18;
 
     sub_145ebb9b0();
     if (*(uint32_u *)&g_1477d8da8 <= 4091) {
@@ -82,26 +81,18 @@ uint64_t sub_141d33520(void)
     }
     v16 = *(uint32_u *)&g_1477d8e8c;
     v17 = (uint64_t)v16 << 5;
-    v18 = (v17 == 480) | (v16 > 14);
-    if (v18 != 0) {
-        v19 = ((v17 + (uint64_t)&g_1477d8e90) & 0xffffffffffffff00) | v18;
-    } else {
-        v20 = (void *)&g_1477d8ea0 + v17;
-        v21 = 480 - v17;
-        for (;;) {
-            *(uint64_u *)((void *)v20 - 8) = 127;
-            *(uint64_u *)((void *)v20 - 16) = 0xffffffff00000000;
-            v20->f0x0_32 = 0;
-            v20->f0xc_32 = 1000;
-            v19 = v21 - 32;
-            if (v21 != 32) {
-                v20 = (void *)v20 + 32;
-                v21 = v19;
-            } else {
-                break;
-            }
-        }
+    if (((v17 == 480) | (v16 > 14)) == 0) {
+        v18 = (void *)&g_1477d8ea0 + v17;
+        v19 = 480 - v17;
+        do {
+            *(uint64_u *)((void *)v18 - 8) = 127;
+            *(uint64_u *)((void *)v18 - 16) = 0xffffffff00000000;
+            v18->f0x0_32 = 0;
+            v18->f0xc_32 = 1000;
+            v18 = (void *)v18 + 32;
+            v19 = v19 - 32;
+        } while (v19 != 0);
     }
     *(uint32_u *)&g_1477d8e8c = 15;
-    return v19;
+    return;
 }

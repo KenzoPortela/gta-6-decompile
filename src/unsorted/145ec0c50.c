@@ -6,9 +6,9 @@
 
 int8_t sub_145ec0c50(struct s_145ec0c50_0 *a1, void *a2)
 {
-    uint32_t v1, v2, v3, v4, v5, v6;
+    uint32_t v1, v2, v3, v4, v5, v6, v8;
     bool v7;
-    uint64_t v8, v9;
+    uint64_t v9, v10;
 
     for (;;) {
     continue_145ec0c51:
@@ -20,14 +20,14 @@ int8_t sub_145ec0c50(struct s_145ec0c50_0 *a1, void *a2)
                 v4 = v3 + 1;
                 v5 = *(uint32_u *)(a1->f0x10_64 + ((uint64_t)(v3 & v2) << 2));
                 if (v5 != v4) goto continue_145ec0ca9;
-                v6 = a1->f0x4_32;
+                v6 = atomic_cas32((uint64_t)&a1->f0x4_32, v3, v4);
                 v7 = v3 == v6;
-                a1->f0x4_32 = v7 ? v4 : v6;
+                v8 = v7 ? (uint64_t)v3 : (uint64_t)v6;
                 if (v3 == v6) {
-                    v8 = (uint32_t)(v7 ? (uint64_t)v3 : (uint64_t)v6) & v2;
-                    v9 = v8 << 2;
-                    *(uint32_u *)a2 = *(uint32_u *)(a1->f0x18_64 + v9);
-                    *(uint32_u *)(a1->f0x10_64 + v9) = v3 + v1;
+                    v9 = v8 & v2;
+                    v10 = v9 << 2;
+                    *(uint32_u *)a2 = *(uint32_u *)(a1->f0x18_64 + v10);
+                    *(uint32_u *)(a1->f0x10_64 + v10) = v3 + v1;
                     return 1;
                 }
             continue_145ec0ca9:

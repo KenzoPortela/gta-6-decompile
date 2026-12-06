@@ -41,15 +41,15 @@ extern uint32_t g_148764f64;
 extern uint32_t g_148764f68;
 extern uint32_t g_148764f6c;
 
-void sub_1434698b0(struct class_1465f5630 *a1);
+uint64_t sub_1434698b0(struct class_1465f5630 *a1);
 void sub_1434698c0(struct class_14640c790 *a1);
 void sub_143469a10(struct class_14640c790 *a1);
-uint64_t sub_143469b20(struct class_14640c790 *a1);
+void sub_143469b20(struct class_14640c790 *a1);
 int32_t sub_143469bc0(struct class_14640c790 *a1);
-float sub_143469cb0(struct s_143469cb0_0 *a1, struct s_143469cb0_1 *a2, uint8_t a3);
+void sub_143469cb0(struct s_143469cb0_0 *a1, struct s_143469cb0_1 *a2, uint8_t a3);
 uint64_t sub_14346a260(void *a1, void *a2, uint128_t a3);
 void sub_14346a2d0(struct class_14640c790 *a1, void *a2);
-uint64_t sub_14346a490(struct class_14640c790 *a1, void *a2);
+void sub_14346a490(struct class_14640c790 *a1, void *a2);
 int32_t sub_14346a5e0(struct class_14640c790 *a1);
 
 #ifdef __cplusplus

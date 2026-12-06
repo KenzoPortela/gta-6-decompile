@@ -6,7 +6,7 @@
 
 __regs_t sub_140083ce0(uint64_t a1, void *a2)
 {
-    uint64_t rax;
+    void *rax;
     uint64_t v1;
     uint128_t v2, v3, v4, v5;
     float v6, v7, v8, v9;
@@ -20,7 +20,7 @@ __regs_t sub_140083ce0(uint64_t a1, void *a2)
     } else {
         local_48 = *(uint128_t *)(v1 + 112);
         sub_144dc3790(&local_48, &local_28);
-        rax = sub_140422040(a2, &local_38);
+        rax = (void *)((uint64_t (*)(FD_ANYARGS))sub_140422040)(a2, &local_38);
         v3 = v_fsub32x4(local_38, local_28);
         v4 = v_shuffle32x4(v_fmul32x4(v3, v3), 0, 0, 1, 2, 7);
         v5 = v_fadd32x4(v_shuffle32x4(v4, v4, 0, 2, 4, 6), v_shuffle32x4(v4, v4, 1, 3, 5, 7));
@@ -46,5 +46,5 @@ __regs_t sub_140083ce0(uint64_t a1, void *a2)
             v2 = 0x40a00000;
         }
     }
-    return __regs(  rax,   v2);
+    return __regs(  (uint64_t)rax,   v2);
 }

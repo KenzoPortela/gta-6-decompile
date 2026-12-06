@@ -26,9 +26,9 @@ struct s_14178eb00_0;
 
 extern const uint8_t g_146495c20[];
 
-void sub_14178eab0(uint32_t a1);
-void sub_14178eb00(struct s_14178eb00_0 *a1, uint32_t a2);
-void sub_14178eb60(uint32_t a1, void *a2, uint32_t a3);
+uint64_t sub_14178eab0(uint32_t a1);
+uint64_t sub_14178eb00(struct s_14178eb00_0 *a1, uint32_t a2);
+uint64_t sub_14178eb60(uint32_t a1, void *a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

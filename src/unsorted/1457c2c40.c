@@ -12,7 +12,7 @@ void sub_1457c2c40(struct class_146522ee0 *a1)
     v1 = (struct s_1452d2330_0 *)a1->f0x130_64;
     if (v1 != NULL) {
         sub_1452d2330(v1);
-        sub_144d9c130(v1);
+        sub_144d9c130(v1, 24);
         a1->f0x130_64 = 0;
     }
     return;

@@ -24,11 +24,11 @@ double class_1461da120::vf17()
             return v3;
         }
     }
-    v4 = ((char *)((void *)this)) + 832;
-    v5 = (struct s_1451d3b90_33 *)sub_144da31b0(((struct s_140837590_37 *)(v4)));
+    v4 = (void *)this + 832;
+    v5 = (struct s_1451d3b90_33 *)sub_144da31b0(v4);
     if (v5 != NULL) {
         if ((v5->f0xfe_8 & 3) == 2) {
-            v6 = as_u64(f64_round_trunc(*(double_u *)(sub_144da31b0(((struct s_140837590_37 *)(v4))) + 368) * 1000.0) * 0.001);
+            v6 = as_u64(f64_round_trunc(*(double_u *)(sub_144da31b0(v4) + 368) * 1000.0) * 0.001);
             return as_f64(v6);
         }
     }

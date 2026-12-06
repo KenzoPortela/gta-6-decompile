@@ -9,27 +9,27 @@
 #include "unsorted/143c5a1e0.h"
 #include "unsorted/144f29f90.h"
 
-uint64_t sub_140b73ea0(struct s_140b73ea0_0 *a1, uint64_t a2, uint8_t a3, float a4)
+void sub_140b73ea0(struct s_140b73ea0_0 *a1, uint64_t a2, uint8_t a3, float a4)
 {
-    struct s_140b73ea0_32 *v1;
-    uint64_t v2;
+    uint8_t v1;
+    struct s_140b73ea0_32 *v2;
     uint8_t local_58[16];
     uint8_t local_48[32];
 
-    a1->f0x3c1_8 = (a1->f0x3c1_8 & 0xfb) | (uint8_t)((uint32_t)a2 << 2);
+    v1 = (uint32_t)a2 << 2;
+    a1->f0x3c1_8 = (a1->f0x3c1_8 & 0xfb) | v1;
     a1->f0x3bc_32 = as_u32(a4);
-    v1 = (struct s_140b73ea0_32 *)a1->f0x360_64;
-    v2 = sub_144f29f90(v1->f0x9c_32);
-    if ((uint8_t)v2 != 0) {
+    v2 = (struct s_140b73ea0_32 *)a1->f0x360_64;
+    if ((uint8_t)sub_144f29f90(v2->f0x9c_32, v1)   != 0) {
         *(ptr_u *)local_48 = local_58;
         *(ptr_u *)&local_48[8] = (void *)sub_143c5a280;
-        *(ptr_u *)local_58 = v1;
+        *(ptr_u *)local_58 = v2;
         *(uint8_t *)&local_58[8] = a2;
         *(uint8_t *)&local_58[9] = a3;
         *(ptr_u *)&local_48[16] = (void *)sub_1408d04c0;
         *(float_u *)&local_58[12] = a4;
         *(ptr_u *)&local_48[24] = (void *)sub_140004380;
-        v2 = sub_1402e5b80(6, local_48);
+        sub_1402e5b80(6, local_48);
     }
-    return v2;
+    return;
 }

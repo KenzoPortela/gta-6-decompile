@@ -5,10 +5,10 @@
 #include "unsorted/141c19cb0.h"
 #include "unsorted/1459033d0.h"
 
-int32_t sub_141c19e90(struct s_141c19e90_0 *a1, void *a2)
+void sub_141c19e90(struct s_141c19e90_0 *a1, void *a2)
 {
     uint32_t v1, v2, v5, v7, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24,
-        v25, v26, v27;
+        v25, v26;
     uint64_t v3;
     void *v4, *v8;
     uint8_t v6;
@@ -54,7 +54,7 @@ int32_t sub_141c19e90(struct s_141c19e90_0 *a1, void *a2)
                             a1->f0xc_32 = v16;
                             a1->f0x10_8 = 0;
                             a1->f0x0_64 = (uint64_t)v4;
-                            return v13;
+                            return;
                         }
                         v18 = (v11 - 1) & v11;
                         if (v18 == 0) break;
@@ -91,12 +91,11 @@ int32_t sub_141c19e90(struct s_141c19e90_0 *a1, void *a2)
                 a1->f0x8_32 = v22;
                 a1->f0xc_32 = v24;
                 a1->f0x10_8 = 1;
-                v27 = v22;
                 break;
             }
             v2 = v20;
         }
         sub_1459033d0(v2 << 1);
     }
-    return v27;
+    return;
 }

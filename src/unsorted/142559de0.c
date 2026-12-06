@@ -2,13 +2,13 @@
 #include "imports.h"
 #include "unsorted/142559de0.h"
 #include "unsorted/140001000.h"
+#include "unsorted/140007980.h"
 #include "unsorted/140035fd0.h"
 #include "unsorted/14004ca20.h"
 #include "unsorted/140066af0.h"
 #include "unsorted/140080df0.h"
+#include "unsorted/1400b0c90.h"
 #include "unsorted/1400fda80.h"
-#include "unsorted/1401774e0.h"
-#include "unsorted/14019bd30.h"
 #include "unsorted/1402a1950.h"
 #include "unsorted/14048a1e0.h"
 #include "unsorted/1405f3a40.h"
@@ -90,8 +90,10 @@ int32_t sub_142559de0(struct s_142559de0_0 *a1)
     v11 = (uint8_t)sub_1450aae20(v7->f0xc4_32);
     v12 = v11 ^ 1;
     if (((v10 == NULL) | v12) == 0 && v9 != NULL) {
-        if (v10->f0x4_32 == 9 && ((uint8_t)v8 & (v9->f0x4_32 == 1)) != 0) {
-            return 0;
+        if (v10->f0x4_32 == 9) {
+            if (((uint8_t)v8 & (v9->f0x4_32 == 1)) != 0) {
+                return 0;
+            }
         }
     }
     if (((uint8_t)v8 & ((v10 != NULL) & v12)) == 1 && v10->f0x4_32 == 1) {

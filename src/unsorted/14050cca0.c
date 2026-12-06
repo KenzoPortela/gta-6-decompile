@@ -49,11 +49,13 @@ uint64_t sub_14050cca0(uint32_t a1)
 int8_t sub_14050cd70(uint32_t a1, struct s_14050cd70_1 *a2)
 {
     uint64_t v1;
+    uint8_t v2;
 
     v1 = sub_14540b980(a2);
     if ((uint8_t)v1 != 0) {
+        v2 = 1;
         if (a2->f0x24_32 == a1) {
-            return 1;
+            return v2;
         }
     }
     return 0;

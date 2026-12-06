@@ -33,23 +33,23 @@ void class_1465c4960::vf1(struct s_14004dc20_0 *a2)
     if ((v4 & 2) == 0) {
         v5 = v4;
     } else {
-        sub_1418b4b70(v2, ((struct s_1418b4b70_1 *)(local_1c)), 0, this->f0x14_8);
+        sub_1418b4b70(v2, local_1c, 0, this->f0x14_8);
         v5 = this->f0x1c_8;
     }
     if ((v5 & 4) != 0) {
-        sub_1418b4b70(v2, ((struct s_1418b4b70_1 *)(local_1c)), 1, this->f0x14_8);
+        sub_1418b4b70(v2, local_1c, 1, this->f0x14_8);
         v5 = this->f0x1c_8;
     }
     if ((v5 & 8) != 0) {
-        sub_1418b4b70(v2, ((struct s_1418b4b70_1 *)(local_1c)), 2, this->f0x14_8);
+        sub_1418b4b70(v2, local_1c, 2, this->f0x14_8);
         v5 = this->f0x1c_8;
     }
     if ((v5 & 0x10) != 0) {
-        sub_1418b4b70(v2, ((struct s_1418b4b70_1 *)(local_1c)), 3, this->f0x14_8);
+        sub_1418b4b70(v2, local_1c, 3, this->f0x14_8);
         v5 = this->f0x1c_8;
     }
     if ((v5 & 0x20) != 0) {
-        sub_1418b4b70(v2, ((struct s_1418b4b70_1 *)(local_1c)), 4, this->f0x14_8);
+        sub_1418b4b70(v2, local_1c, 4, this->f0x14_8);
     }
     return;
 }

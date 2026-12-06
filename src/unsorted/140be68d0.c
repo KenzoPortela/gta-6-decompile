@@ -76,13 +76,12 @@ void sub_140be68d0(struct s_140be68d0_0 *a1, void *a2)
     return;
 }
 
-void sub_140be6a60(void *a1, void *a2, float a3)
+uint64_t sub_140be6a60(void *a1, void *a2, float a3)
 {
     uint128_t v1;
     uint128_t local_18;
 
     v1 = (uint128_t)as_u32(a3);
     local_18 = v_fmul32x4(v_shuffle32x4(v1, v1, 0, 0, 0, 0), *(uint128_u *)(a1 + 928));
-    sub_140be6a90(a1, a2, &local_18);
-    return;
+    return sub_140be6a90(a1, a2, &local_18);
 }

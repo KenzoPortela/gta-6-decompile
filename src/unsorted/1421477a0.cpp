@@ -8,5 +8,5 @@
 void class_146706f70::vf16()
 {
     ((struct class_146712b10 *)((struct class_146712b10 *)this))->vf16();
-    sub_140629c60(((struct s_140188290_0 *)(((char *)((void *)this)) + 368))); return;
+    sub_140629c60((void *)this + 368); return;
 }

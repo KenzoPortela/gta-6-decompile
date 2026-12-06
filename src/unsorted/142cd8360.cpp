@@ -9,7 +9,7 @@
 #include "unsorted/1435fc050.h"
 #include "unsorted/144f200a0.h"
 
-void class_14635e950::vf19(struct s_142cd8360_1 *a2)
+uint64_t class_14635e950::vf19(struct s_142cd8360_1 *a2)
 {
     struct s_142cd8360_32 *v1;
     uint32_t v2, v5, v6, v8;
@@ -22,7 +22,7 @@ void class_14635e950::vf19(struct s_142cd8360_1 *a2)
     if (v2 == 0x1ffff) {
         v3 = NULL;
     } else {
-        v4 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14abb6918));
+        v4 = *(ptr_u *)&g_14abb6918;
         v5 = v2 & 0x1ffff;
         v6 = *(uint32_u *)(v4->f0x28_64 + ((uint64_t)v5 << 2));
         if ((~v6 & v4->f0x30_32) != 0) {
@@ -35,8 +35,8 @@ void class_14635e950::vf19(struct s_142cd8360_1 *a2)
     }
     v7 = (struct s_141961940_0 *)sub_144f200a0(v1->f0x68_32);
     if (v3 != NULL && v7 != NULL) {
-        v8 = (uint32_t)sub_141d4fd60(((struct s_1403feb80_0 *)(((char *)((void *)this)) + 8)));
-        sub_1435fe790(v3->f0x9c_32, v3, v7, this->f0x34_32, v8);
+        v8 = (uint32_t)sub_141d4fd60((void *)this + 8);
+        v7 = (struct s_141961940_0 *)sub_1435fe790(v3->f0x9c_32, v3, v7, this->f0x34_32, v8);
     }
-    return;
+    return (uint64_t)v7;
 }

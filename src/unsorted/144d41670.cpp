@@ -13,9 +13,9 @@ struct class_146740a10 *class_146740a10::vf2(uint64_t a2)
 {
     struct s_144d41670_32 *v1;
     uint32_t v2;
-    void *v3;
+    struct class_14663bde0 *v3;
 
-    this->vt = ((struct class_146740a10_vtbl *)((void *)&g_146740a10));
+    this->vt = (void *)&g_146740a10;
     v1 = (struct s_144d41670_32 *)this->f0x60_64;
     v2 = v1->f0x18_32;
     v1->f0x18_32 = v2 - 1;
@@ -25,7 +25,7 @@ struct class_146740a10 *class_146740a10::vf2(uint64_t a2)
     ((struct class_14673d360 *)((struct class_14673d360 *)this))->ctor_2();
     if ((uint32_t)a2 != 0) {
         v3 = *(ptr_u *)&g_14abcc310;
-        VCALL(v3, 12)(v3, this);
+        v3->vt->vf12__purecall(v3, this);
     }
     return this;
 }

@@ -5,10 +5,13 @@
 #include "unsorted/140ef1aa0.h"
 #include "unsorted/144e8b4f0.h"
 
-void sub_145721970(uint64_t a1, void *a2)
+uint64_t sub_145721970(uint64_t a1, void *a2)
 {
-    if (sub_144e8f430(a2 + 16, *(uint32_u *)&g_14999adfc) != 0) {
-        return;
+    uint64_t v1;
+
+    v1 = sub_144e8f430(a2 + 16, *(uint32_u *)&g_14999adfc);
+    if (v1 != 0) {
+        return v1;
     }
-    sub_140ef1aa0(a2); return;
+    return sub_140ef1aa0(a2);
 }

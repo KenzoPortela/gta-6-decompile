@@ -16,5 +16,5 @@ uint64_t sub_144f83820(void *a1)
     sub_144f83890(a1 + 1616);
     sub_144f83890(a1 + 1632);
     sub_144f83890(a1 + 1648);
-    return ((uint64_t (*)(FD_ANYARGS))sub_144f83890)(a1 + 1664);
+    return sub_144f83890(a1 + 1664);
 }

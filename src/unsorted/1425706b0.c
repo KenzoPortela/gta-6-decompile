@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1425706b0.h"
 
-void sub_1425706b0(void *a1)
+uint64_t sub_1425706b0(void *a1)
 {
     struct s_1425706b0_32 *v1;
 
@@ -10,5 +10,5 @@ void sub_1425706b0(void *a1)
     VCALL(v1, 1)(v1);
     VCALL(v1, 3)(v1);
     v1->f0xec_16 = 256;
-    VCALL(v1, 2)(v1); return;
+    return VCALL(v1, 2)(v1);
 }

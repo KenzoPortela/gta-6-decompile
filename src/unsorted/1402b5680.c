@@ -7,7 +7,7 @@
 int8_t sub_1402b5680(struct s_1402b5680_0 *a1, uint32_t a2)
 {
     uint32_t v1;
-    uint64_t v2, v3;
+    uint64_t v2, v3, v4;
 
     v1 = a1->f0xc_32;
     if (v1 == a1->f0x8_32) {
@@ -16,13 +16,14 @@ int8_t sub_1402b5680(struct s_1402b5680_0 *a1, uint32_t a2)
     if (v1 == 0) {
         v2 = 0;
     } else {
-        v3 = 0;
+        v3 = ((uint64_t)v1 << 7) + ((uint64_t)v1 << 2);
+        v4 = 0;
         do {
-            if (*(uint32_u *)((void *)a1 + v3 + 16) == a2) {
+            if (*(uint32_u *)((void *)a1 + v4 + 16) == a2) {
                 return 0;
             }
-            v3 = v3 + 132;
-        } while (((uint64_t)v1 << 7) + ((uint64_t)v1 << 2) != v3);
+            v4 = v4 + 132;
+        } while (v3 != v4);
         v2 = v1;
     }
     a1->f0xc_32 = v1 + 1;

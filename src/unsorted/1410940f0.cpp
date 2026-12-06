@@ -19,12 +19,12 @@ struct s_140094bc0_1 *class_14639afb0::vf13(struct s_140094bc0_1 *a2)
             if (v1 == NULL) {
                 return a2;
             }
-            if ((uint8_t)VCALL(v1, 15)(v1)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 15))(v1)   == 0) {
                 return a2;
             }
         }
         local_10 = 0x100000001;
-        sub_1409e4820(((struct s_1400947e0_0 *)(a2)), ((struct s_1400947e0_0 *)(&local_10)));
+        sub_1409e4820(a2, &local_10);
     } else {
         v2 = (void *)this->f0x8_64;
         if (v2 == NULL) {

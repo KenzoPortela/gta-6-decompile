@@ -192,9 +192,9 @@ extern uint8_t g_148fca238[];
 extern uint8_t g_148fca23c[];
 
 void sub_1450952b0(uint64_t a1, uint64_t a2, uint8_t a3, uint8_t a4, uint32_t a5, uint8_t a6);
-uint64_t sub_145095490(uint64_t a1, uint8_t a2);
+void sub_145095490(uint64_t a1, uint8_t a2);
 int16_t sub_145095dc0(uint32_t a1);
-void sub_145095de0(uint64_t a1);
+uint64_t sub_145095de0(uint64_t a1);
 uint64_t sub_145096530(uint64_t a1, uint64_t a2);
 
 #ifdef __cplusplus

@@ -73,13 +73,15 @@ void sub_1407bf0a0(struct s_1407bf0a0_0 *a1, uint32_t a2, struct s_1407bf0a0_2 *
         v3 = *(ptr_u *)&g_14abbe2e8;
         v4 = v2 & 0x1ffff;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v4 << 2));
-        if ((~v5 & v3->f0x30_32) == 0 && (v5 & 0x7fe0000) == (v2 & 0xfffe0000)) {
-            v6 = (void *)v3->f0x0_64;
-            if (v6 != NULL) {
-                v7 = (struct s_1407bf0a0_34 *)sub_144eaa5a0(*(uint32_u *)(v6 + v4 * v3->f0x8_32 + 156));
-                if (v7 != NULL) {
-                    v8 = v7->f0x14_32;
-                    goto L_b9;
+        if ((~v5 & v3->f0x30_32) == 0) {
+            if ((v5 & 0x7fe0000) == (v2 & 0xfffe0000)) {
+                v6 = (void *)v3->f0x0_64;
+                if (v6 != NULL) {
+                    v7 = (struct s_1407bf0a0_34 *)sub_144eaa5a0(*(uint32_u *)(v6 + v4 * v3->f0x8_32 + 156));
+                    if (v7 != NULL) {
+                        v8 = v7->f0x14_32;
+                        goto L_b9;
+                    }
                 }
             }
         }

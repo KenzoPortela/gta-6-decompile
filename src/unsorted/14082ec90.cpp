@@ -20,7 +20,7 @@ struct class_14626d670 *class_14626d670::ctor(struct s_1400016d0_33 *a2)
     return this;
 }
 
-void class_14626d670::vf140()
+struct class_14626d670 *class_14626d670::vf140()
 {
     struct class_14626d670 *v1;
 
@@ -29,7 +29,7 @@ void class_14626d670::vf140()
         ((struct class_14626d670 *)(v1))->ctor_2();
         sub_140872380(((struct class_14625cbb0 *)(this)), ((struct class_14625c0a0 *)(v1)), 1);
     }
-    return;
+    return v1;
 }
 
 struct class_14626d670 *class_14626d670::ctor_2()

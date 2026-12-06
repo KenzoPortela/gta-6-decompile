@@ -62,7 +62,7 @@ void sub_141c57ac0(void)
             if (v12 == NULL) {
                 sub_14593a580(v11);
             } else {
-                if ((uint8_t)VCALL(v12, 19)(v12)   == 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(v12, 19))(v12)   == 0) {
                     if (VCALL(v12, 1)(v12)   == 0) {
                         sub_14593a580(v11);
                         goto L_b14;
@@ -116,5 +116,5 @@ void sub_141c57c10(struct s_141c57c10_0 *a1)
     if (v1 != NULL) {
         sub_1450cb0e0(v1, (void *)a1 + 16);
     }
-    sub_144d9c130(a1); return;
+    sub_144d9c130(a1, 72); return;
 }

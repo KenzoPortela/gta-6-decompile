@@ -14,8 +14,8 @@ void class_1465f1cc0::vf10()
     struct s_1405398d0_32 *v1;
     struct s_142212730_0 *v2;
     uint32_t v3, v6;
-    uint64_t v4, v7;
-    void *v5, *v8;
+    uint64_t v4, v7, v8;
+    void *v5, *v9;
     uint64_t local_a0;
     uint128_t local_98;
     uint8_t local_88[16];
@@ -45,14 +45,15 @@ void class_1465f1cc0::vf10()
     v6 = *(uint32_u *)&local_88[4];
     v2 = ((struct s_1406aef40_0 *)(*(ptr_u *)&local_88[8]));
     if (v6 != 0) {
-        v7 = 0;
+        v7 = ((uint64_t)v6 << 3) + ((uint64_t)v6 << 6);
+        v8 = 0;
         do {
-            v8 = *(ptr_u *)(((char *)((void *)v2)) + v7 + 32);
-            if (v8 != NULL) {
-                VCALL(v8, 2)(v8);
+            v9 = *(ptr_u *)(((char *)((void *)v2)) + v8 + 32);
+            if (v9 != NULL) {
+                VCALL(v9, 2)(v9);
             }
-            v7 = v7 + 72;
-        } while (((uint64_t)v6 << 3) + ((uint64_t)v6 << 6) != v7);
+            v8 = v8 + 72;
+        } while (v7 != v8);
         v2 = ((struct s_1406aef40_0 *)(*(ptr_u *)&local_88[8]));
     }
 L_b2:

@@ -18,7 +18,7 @@
 #include "unsorted/145314c80.h"
 #include "unsorted/1458f69f0.h"
 
-void class_1466b7fc0::vf138()
+int8_t class_1466b7fc0::vf138()
 {
     struct s_1458f6820_32 *v1;
     uint8_t v2;
@@ -28,6 +28,7 @@ void class_1466b7fc0::vf138()
     struct s_140b40850_0 *v7;
     struct s_1458f6820_35 *v9;
     void *v12;
+    uint64_t v13;
 
     v1 = (struct s_1458f6820_32 *)this->f0x10_64;
     if (v1 != NULL) {
@@ -44,7 +45,7 @@ void class_1466b7fc0::vf138()
             if (((uint8_t)v5 & 1) != 0) {
                 v4->f0x10_32 = v5 & 0xfffffffe;
                 if ((v4->f0x28_64 | v4->f0x18_64) != 0) {
-                    ((fn_t)v4->f0x30_64)(((char *)((void *)v4)) + 24, 0);
+                    ((fn_t)v4->f0x30_64)((void *)v4 + 24, 0);
                 }
             }
         }
@@ -62,20 +63,20 @@ void class_1466b7fc0::vf138()
             if (((uint8_t)v10 & 0x40) != 0) {
                 v9->f0x10_32 = v10 & 0xffffffbf;
                 if ((v9->f0x30_64 | v9->f0x20_64) != 0) {
-                    ((fn_t)v9->f0x38_64)(((char *)((void *)v9)) + 32, 6);
+                    ((fn_t)v9->f0x38_64)((void *)v9 + 32, 6);
                 }
             }
             v11 = v9->f0x14_32;
             if ((v11 >> 10) & 1) {
                 v9->f0x14_32 = v11 & 0xfffffbff;
                 if ((v9->f0x30_64 | v9->f0x20_64) != 0) {
-                    ((fn_t)v9->f0x38_64)(((char *)((void *)v9)) + 32, 42);
+                    ((fn_t)v9->f0x38_64)((void *)v9 + 32, 42);
                 }
             }
-            sub_14114d600(((struct s_14000af30_32 *)(((char *)((void *)v9)) + 304)), ((struct class_1463cd390 *)(v9->f0x700_64)));
-            sub_14038b5b0(((void *)(v9->f0x700_64)));
-            sub_140e51440(((struct s_14000e2a0_36 *)(((char *)((void *)v9)) + 1488)));
-            sub_1408a3b40(((struct s_1408a3b40_0 *)(((char *)((void *)v9)) + 3272)), 0, 0);
+            sub_14114d600((void *)v9 + 304, v9->f0x700_64);
+            sub_14038b5b0(v9->f0x700_64);
+            sub_140e51440((void *)v9 + 1488);
+            sub_1408a3b40((void *)v9 + 3272, 0, 0);
         }
     }
     if (this->f0x480_8 == 1) {
@@ -86,7 +87,7 @@ void class_1466b7fc0::vf138()
         this->f0x480_8 = 0;
     }
     sub_140649dc0(this, 0);
-    sub_1458f69f0(((struct s_1400f1680_0 *)(((char *)((void *)this)) + 1424)));
+    v13 = sub_1458f69f0((void *)this + 1424);
     this->f0x5d0_32 = 0;
-    return;
+    return v13;
 }

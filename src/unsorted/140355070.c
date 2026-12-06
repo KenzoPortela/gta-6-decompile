@@ -18,13 +18,13 @@ uint64_t sub_140355070(void *a1, struct s_140355070_1 *a2, void *a3, float a4, u
 {
     struct s_140355070_32 *v1;
     void *v2, *v11;
-    uint32_t v3, v4, v9, v10, v13, v14, v24;
+    uint32_t v3, v4, v9, v10, v13, v15, v26;
     struct s_142663bd0_0 *v5;
-    uint64_t v6, v15, v17, v18, v19, v22, v23;
+    uint64_t v6, v16, v18, v19, v20, v23, v24, v25;
     uint128_t v7, v8;
     int16_t v12;
-    int32_t v16, v21;
-    v256_t v20;
+    int32_t v14, v17, v22;
+    v256_t v21;
     uint8_t local_4d8[56];
     uint32_t local_4a0;
     uint32_t local_49c;
@@ -71,55 +71,57 @@ uint64_t sub_140355070(void *a1, struct s_140355070_1 *a2, void *a3, float a4, u
             return 0;
         }
         v13 = *(int16_u *)(v11 + 322);
-        v14 = v13;
+        v14 = v12 + v13;
+        v15 = v13;
         do {
-            ((float (*)(FD_ANYARGS))sub_1455b30d0)((uint64_t)v14 * 44 + *(uint64_u *)a1, a2->f0x0_32, a2->f0x4_32, a2->f0x8_32, a3, a4, v2,   &v15);
-            if ((uint8_t)v15 != 0) {
-                return v15;
+            ((void (*)(FD_ANYARGS))sub_1455b30d0)((uint64_t)v15 * 44 + *(uint64_u *)a1, a2->f0x0_32, a2->f0x4_32, a2->f0x8_32, a3, a4, v2,   &v16);
+            if ((uint8_t)v16 != 0) {
+                return v16;
             }
-            v16 = v14 + 1;
-            v14 = v16;
-        } while ((int32_t)v14 < (int32_t)(v12 + v13));
-        return v15;
+            v17 = v15 + 1;
+            v15 = v17;
+        } while ((int32_t)v15 < v14);
+        return v16;
     }
-    v17 = 0;
+    v18 = 0;
     do {
-        v18 = (uint64_t)local_4d8 + v17;
-        v19 = v18 + 172;
-        sub_144e93a10(v19);
-        sub_144e93a10(v18 + 180);
-        sub_144e93a10(v18 + 188);
-        sub_144e93a10(v18 + 196);
-        *(uint128_u *)(v18 + 156) = 0;
+        v19 = (uint64_t)local_4d8 + v18;
+        v20 = v19 + 172;
+        sub_144e93a10(v20);
+        sub_144e93a10(v19 + 180);
+        sub_144e93a10(v19 + 188);
+        sub_144e93a10(v19 + 196);
+        *(uint128_u *)(v19 + 156) = 0;
         sub_144e93a10(local_498);
-        v20 = zext256_64(*(uint64_u *)local_498);
-        *(v256_u *)v19 = v_shuffle64x4(v20, v20, 0, 0, 0, 0);
-        *(uint32_u *)(v18 + 212) = 0;
-        *(uint64_u *)(v18 + 204) = 0;
-        v17 = v17 + 60;
-    } while (v17 != 960);
+        v21 = zext256_64(*(uint64_u *)local_498);
+        *(v256_u *)v20 = v_shuffle64x4(v21, v21, 0, 0, 0, 0);
+        *(uint32_u *)(v19 + 212) = 0;
+        *(uint64_u *)(v19 + 204) = 0;
+        v18 = v18 + 60;
+    } while (v18 != 960);
     *(uint32_u *)&local_43c[960] = 0;
     local_458 = v_fadd32x4(v7, u128(0x3f80000000000000, 0x3f8000003f800000));
     local_468 = v_fadd32x4(v7, u128(0xbf80000080000000, 0xbf800000bf800000));
     sub_145087320(a1 + 0xc07c, &local_468, &local_458, local_43c);
-    v21 = *(uint32_u *)&local_43c[960];
-    if (v21 < 1) {
+    v22 = *(uint32_u *)&local_43c[960];
+    if (v22 < 1) {
         return 0;
     }
-    v22 = 0;
+    v23 = (int64_t)v22 * 60;
+    v24 = 0;
     do {
-        v23 = (uint64_t)local_4d8 + v22;
-        v24 = *(uint32_u *)(v23 + 212);
-        *(uint64_u *)local_498 = pshufb(*(uint128_u *)(v23 + 156), 0xd0c090805040100);
-        *(uint32_u *)&local_498[24] = v24;
+        v25 = (uint64_t)local_4d8 + v24;
+        v26 = *(uint32_u *)(v25 + 212);
+        *(uint64_u *)local_498 = pshufb(*(uint128_u *)(v25 + 156), 0xd0c090805040100);
+        *(uint32_u *)&local_498[24] = v26;
         *(uint8_t *)&local_498[28] = 0;
         *(uint128_u *)&local_498[8] = 0;
         *(uint8_t *)&local_498[41] = (*(uint8_t *)&local_498[41] & 0xe0) | 4;
-        ((float (*)(FD_ANYARGS))sub_1455b30d0)(local_498, a2->f0x0_32, a2->f0x4_32, a2->f0x8_32, a3, a4, v2,   &v6);
+        ((void (*)(FD_ANYARGS))sub_1455b30d0)(local_498, a2->f0x0_32, a2->f0x4_32, a2->f0x8_32, a3, a4, v2,   &v6);
         if ((uint8_t)v6 != 0) {
             return (v6 & 0xffffffffffffff00) | 1;
         }
-        v22 = v22 + 60;
-    } while ((uint64_t)((int64_t)v21 * 60) != v22);
+        v24 = v24 + 60;
+    } while (v23 != v24);
     return 0;
 }

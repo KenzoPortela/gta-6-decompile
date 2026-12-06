@@ -82,7 +82,7 @@ struct s_140ed2f50_0;
 extern uint8_t g_149e8c740[];
 extern uint8_t g_149e8d7f0[];
 
-void sub_140ed2f50(struct s_140ed2f50_0 *a1, uint64_t a2, uint128_t a3);
+uint64_t sub_140ed2f50(struct s_140ed2f50_0 *a1, uint64_t a2, uint128_t a3);
 
 #ifdef __cplusplus
 }

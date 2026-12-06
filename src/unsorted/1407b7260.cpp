@@ -6,13 +6,13 @@
 #include "unsorted/1407b7130.h"
 #include "unsorted/1407b73f0.h"
 
-void class_1465c2a30::vf5()
+uint64_t class_1465c2a30::vf5()
 {
-    void *v1, *v5, *v8, *v9;
+    void *v1, *v5, *v9;
     v256_t v2, v3;
     uint32_t v4;
-    uint64_t v6;
-    struct s_1407b7260_32 *v7;
+    uint64_t v6, v7;
+    struct s_1407b7260_32 *v8;
     uint8_t local_68[32];
     uint8_t local_48[32];
 
@@ -24,23 +24,24 @@ void class_1465c2a30::vf5()
     v4 = this->f0x64_32;
     if (v4 != 0) {
         v5 = (void *)this->f0x68_64;
-        v6 = 0;
+        v6 = (uint64_t)v4 << 3;
+        v7 = 0;
         for (;;) {
-            v7 = ((struct s_14004cb50_0 *)(*(ptr_u *)(((char *)(v5)) + v6)));
-            v8 = *(ptr_u *)(v7->f0x10_64 + ((uint64_t)(v7->f0xc_32 - 1) << 3));
-            *(v256_u *)(((char *)(v8)) + 64) = v3;
-            *(v256_u *)(((char *)(v8)) + 32) = v2;
-            sub_1407b7310(v7);
-            v6 = v6 + 8;
-            v9 = *(ptr_u *)(v7->f0x10_64 + ((uint64_t)(v7->f0xc_32 - 1) << 3));
-            v2 = *(v256_u *)(((char *)(v9)) + 96);
-            v3 = *(v256_u *)(((char *)(v9)) + 128);
+            v8 = ((struct s_14004cb50_0 *)(*(ptr_u *)(((char *)(v5)) + v7)));
+            v9 = *(ptr_u *)(v8->f0x10_64 + ((uint64_t)(v8->f0xc_32 - 1) << 3));
+            *(v256_u *)(((char *)(v9)) + 64) = v3;
+            *(v256_u *)(((char *)(v9)) + 32) = v2;
+            sub_1407b7310(v8);
+            v7 = v7 + 8;
+            v1 = *(ptr_u *)(v8->f0x10_64 + ((uint64_t)(v8->f0xc_32 - 1) << 3));
+            v2 = *(v256_u *)(((char *)(v1)) + 96);
+            v3 = *(v256_u *)(((char *)(v1)) + 128);
             *(v256_u *)local_48 = v3;
             *(v256_u *)local_68 = v2;
-            if ((uint64_t)v4 << 3 == v6) break;
+            if (v6 == v7) break;
         }
     }
-    return;
+    return (uint64_t)v1;
 }
 
 void sub_1407b7310(struct s_1407b7310_0 *a1)
@@ -68,9 +69,9 @@ void sub_1407b7350(struct s_1407b7350_0 *a1)
 {
     struct s_1407b7350_32 *v1;
     uint8_t v2;
-    void *v3, *v5;
+    void *v3, *v5, *v6, *v7;
     uint64_t v4;
-    v256_t v6;
+    v256_t v8;
     uint8_t local_a8[64];
     uint8_t local_68[64];
 
@@ -84,9 +85,11 @@ void sub_1407b7350(struct s_1407b7350_0 *a1)
         v2 = (uint8_t)v4 ^ 1;
     }
     v5 = (void *)a1->f0x8_64;
-    sub_1407b73f0(((struct s_140118050_0 *)(local_68)), VCALL(v5, 7)(v5), ((struct s_140118050_0 *)(((char *)((void *)a1)) + 32)), ((struct s_140118050_0 *)(local_a8)), v2, ((uint64_t)(((char *)((void *)a1)) + 16)));
-    v6 = *(v256_u *)local_68;
+    v6 = ((char *)((void *)a1)) + 16;
+    v7 = ((char *)((void *)a1)) + 32;
+    sub_1407b73f0(((struct s_140118050_0 *)(local_68)), VCALL(v5, 7)(v5), ((struct s_140118050_0 *)(v7)), ((struct s_140118050_0 *)(local_a8)), v2, ((uint64_t)(v6)));
+    v8 = *(v256_u *)local_68;
     *(v256_u *)(((char *)((void *)a1)) + 128) = *(v256_u *)&local_68[32];
-    *(v256_u *)(((char *)((void *)a1)) + 96) = v6;
+    *(v256_u *)(((char *)((void *)a1)) + 96) = v8;
     return;
 }

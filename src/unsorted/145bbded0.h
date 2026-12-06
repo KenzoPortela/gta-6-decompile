@@ -82,7 +82,7 @@ extern v128_t g_14a02dab8;
 extern uint64_t g_14a02de98;
 extern uint64_t g_14a02dea0;
 
-void sub_145bbded0(void);
+int32_t sub_145bbded0(void);
 
 #ifdef __cplusplus
 }

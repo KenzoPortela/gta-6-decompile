@@ -14,8 +14,9 @@ void sub_1445d1750(struct s_1445d1750_0 *a1, void *a2)
     struct s_140ea9560_0 *v1;
     uint64_t v2;
     struct s_1445d1750_35 *v3;
-    void *v4, *v5, *v7;
+    void *v4, *v5;
     uint32_t v6;
+    struct class_14663bde0 *v7;
     uint64_t local_20;
 
     v1 = (struct s_140ea9560_0 *)sub_1402bc540(*(uint64_u *)(*(uint64_u *)(a1->f0x20_64 + 16) + 24));
@@ -26,11 +27,10 @@ void sub_1445d1750(struct s_1445d1750_0 *a1, void *a2)
     v3->f0x18_32 = v3->f0x18_32 + 1;
     v4 = (void *)(local_20 & 0xfffffffffffffffc);
     v5 = v4 + 8;
-    v6 = *(uint32_u *)v5;
-    *(uint32_u *)v5 = v6 - 1;
+    v6 = atomic_add32((uint64_t)v5, 0xffffffff);
     if (v6 == 1) {
         v7 = *(ptr_u *)&g_14abcc310;
-        VCALL(v7, 12)(v7, v4);
+        v7->vt->vf12__purecall(v7, v4);
     }
     return;
 }

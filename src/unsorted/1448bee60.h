@@ -60,7 +60,7 @@ uint64_t class_146694360__vf1(void);
 struct class_14659e650 *class_146694360__vf2(void);
 uint64_t class_146694360__vf3(void);
 uint64_t class_146694360__vf4(void);
-void sub_1448bef60(void);
+struct class_146694330 *sub_1448bef60(void);
 void sub_1448befb0(uint64_t a1, struct class_146694330 *a2);
 uint64_t class_146694330__vf1(void);
 struct class_14659e650 *class_146694330__vf2(void);

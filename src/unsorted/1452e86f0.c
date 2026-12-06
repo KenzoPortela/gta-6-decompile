@@ -120,13 +120,13 @@ void sub_1452e86f0(void *a1, void *a2, int64_t a3)
                         sub_1452e8b70(v14, local_62);
                         sub_144ea5500(local_62);
                     }
+                    v14 = v14 + 2;
                     sub_144ea55d0(local_62, a2);
                     sub_1452e8b70(a2, v13);
                     sub_1452e8b70(v13, local_62);
                     sub_144ea5500(local_62);
                     v13 = v13 + 2;
                     a2 = a2 + 2;
-                    v14 = v14 + 2;
                     v15 = a1;
                 } else {
                     v15 = v20 - 2;

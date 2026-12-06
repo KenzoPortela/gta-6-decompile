@@ -40,15 +40,15 @@ int32_t sub_14060c080(struct class_14626b050 *a1, uint64_t a2, void *a3)
     uint32_t v1, v3;
     uint64_t v2;
 
-    if (__builtin_expect(!!(*(uint8_t *)&g_1492c7409 != 0), 0)) {
+    if (*(uint8_t *)&g_1492c7409 != 0) {
         v1 = 340;
     } else {
         v2 = a1->vt->vf24(a1);
         v3 = (rdi & 0xffffffffffffff00) | 1;
-        if (__builtin_expect(!!((uint8_t)v2 == 0), 1)) {
+        if ((uint8_t)v2 == 0) {
             return v3;
         }
-        if ((uint8_t)a1->vt->vf135(a1, a2)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))a1->vt->vf135)(a1, a2)   != 0) {
             return v3;
         }
         v1 = 344;

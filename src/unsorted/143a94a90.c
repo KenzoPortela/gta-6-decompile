@@ -5,15 +5,15 @@
 #include "unsorted/1403c9020.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143a94a90(void)
+void *sub_143a94a90(void)
 {
     void *v1;
 
-    v1 = (void *)sub_144d9c160(96);
+    v1 = (void *)sub_144d9c160(96, 16);
     if (v1 != NULL) {
         sub_143a94b00(v1);
     }
-    return;
+    return v1;
 }
 
 void sub_143a94ac0(uint64_t a1, void *a2)
@@ -24,10 +24,10 @@ void sub_143a94ac0(uint64_t a1, void *a2)
     sub_143a94b00(a2); return;
 }
 
-void sub_143a94ad0(uint64_t a1, void *a2)
+uint64_t sub_143a94ad0(uint64_t a1, void *a2)
 {
     sub_1403c9020(a2 + 80);
-    sub_1403c9020(a2 + 64); return;
+    return sub_1403c9020(a2 + 64);
 }
 
 void *sub_143a94b00(void *a1)

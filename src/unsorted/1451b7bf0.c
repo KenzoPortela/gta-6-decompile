@@ -47,13 +47,12 @@ uint128_t sub_1451b7bf0(struct s_1451b7bf0_0 *a1, float a2, uint64_t a3, uint64_
         }
         if ((uint8_t)a3 < 2) {
             v5 = f32_fma((float)(1 - (int32_t)(int8_t)a4), 2.5f, as_f32((uint32_t)v3));
+            v3 = insert128(v3, as_u32(v5), 0, 32);
             v6 = *(float_u *)&g_14ab46204;
             if (v6 >= 0.05f) {
                 v7 = f32_fma(v6, 2.5000002f, -1.5000002f);
                 v8 = v_select32x4(insert128(0x40200001, (uint32_t)-(int32_t)(v7 < 0.0f), 0, 32), u128(0x3f8000003f800000, 0x3f8000003f800000), insert128(0x3f800000, as_u32(f32_fma(f32_min_x86(1.0f, v7), -0.35000002f, 1.0f)), 0, 32));
                 v3 = insert128(v8, as_u32(as_f32((uint32_t)v8) * v5), 0, 32);
-            } else {
-                v3 = insert128(v3, as_u32(v5), 0, 32);
             }
             if (sub_14515da00(a1->f0x30_8, a1->f0x9c_32) != 0) {
                 v3 = insert128(v3, as_u32(as_f32((uint32_t)v3) * 0.9f), 0, 32);

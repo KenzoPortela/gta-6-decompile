@@ -59,8 +59,8 @@ extern const uint8_t g_1467665a4[];
 extern uint64_t g_146d80a68;
 extern uint64_t g_146d80cc8;
 
-uint128_t sub_144383380(struct s_144383380_0 *a1, uint32_t a2, void *a3);
-void sub_1443833f0(struct class_14630dd50 *a1, uint64_t a2);
+void sub_144383380(struct s_144383380_0 *a1, uint32_t a2, void *a3);
+void sub_1443833f0(struct class_14630dd50 *a1);
 uint64_t sub_144383400(void *a1, uint32_t a2);
 uint64_t sub_144383460(void *a1);
 uint64_t sub_144383470(struct class_146343eb0 *a1, uint32_t a2);
@@ -71,7 +71,7 @@ struct class_14659e650 *class_146681330__vf8(void);
 void sub_144383570(struct s_144383570_0 *a1, struct s_144383570_1 *a2);
 void sub_1443835a0(struct s_1443835a0_0 *a1, struct s_1443835a0_1 *a2);
 struct class_14659e650 *class_146681240__vf8(void);
-void sub_144383920(uint64_t a1, void *a2);
+void *sub_144383920(uint64_t a1, void *a2);
 void class_1465e68c0__vf15(struct class_1465e68c0 *self);
 
 #ifdef __cplusplus

@@ -87,14 +87,14 @@ int32_t sub_14337d570(struct s_14337d570_0 *a1)
         v22 = (v21 >> 17) & 0x3ff;
         v23 = (v21 & v20) ^ v20;
         v24 = (void *)((((v17 >> 22) ^ v22) | v23) != 0 ? 0 : v19 * v18->f0x8_32 + v18->f0x0_64);
-        if ((uint8_t)VCALL(v24, 1)(v24, 0xf820aaa9, v23, v22)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v24, 1))(v24, 0xf820aaa9, v23, v22)   == 0) {
             v2 = 0;
             v8 = 0;
             v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | v8);
             return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
         }
         v25 = v24 + 156;
-        v26 = (struct s_14337d570_40 *)sub_144e25990(*(uint32_u *)v25);
+        v26 = (struct s_14337d570_40 *)sub_144e25990(*(uint32_u *)v25, 0);
         if (v26 == NULL) {
             v2 = 0;
         } else {

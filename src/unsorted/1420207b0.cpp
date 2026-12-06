@@ -14,19 +14,19 @@ struct class_146401770 *class_146401770::deleting_dtor(uint64_t a2)
     uint64_t v1;
     struct s_1420207b0_32 *v2;
 
-    this->vt = ((struct class_146401770_vtbl *)((void *)&g_146401770));
+    this->vt = (void *)&g_146401770;
     v1 = this->f0x140_64;
     if (v1 != 0) {
-        v2 = ((struct class_146628a10 *)(*(ptr_u *)&g_14abbcf50));
-        sub_1455060a0(v2, ((void *)(v1)));
+        v2 = *(ptr_u *)&g_14abbcf50;
+        sub_1455060a0(v2, v1);
         if (v2->f0x18_64 != 0) {
-            sub_140189080(v2, ((void *)(v1)));
+            sub_140189080(v2, v1);
         }
         this->f0x140_64 = 0;
         a2 = (uint32_t)a2;
     }
     if ((uint32_t)a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 96);
     }
     return this;
 }

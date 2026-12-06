@@ -5,27 +5,27 @@
 #include "unsorted/1405373e0.h"
 #include "unsorted/144d9a260.h"
 
-void sub_143e534a0(void)
+struct class_14655cc20 *sub_143e534a0(void)
 {
     struct class_14655cc20 *v1;
 
-    v1 = (struct class_14655cc20 *)sub_144d9c160(64);
+    v1 = (struct class_14655cc20 *)sub_144d9c160(64, 16);
     if (v1 != NULL) {
         ((struct class_14655c360 *)((struct class_14655c360 *)v1))->ctor();
-        v1->vt = ((struct class_14655cc20_vtbl *)((void *)&g_14655cc20));
+        v1->vt = (void *)&g_14655cc20;
         v1->f0x20_64 = 0;
         v1->f0x28_32 = 0;
         v1->f0x30_64 = 0;
         v1->f0x38_32 = 0;
     }
-    return;
+    return v1;
 }
 
 void sub_143e534f0(uint64_t a1, struct class_14655cc20 *a2)
 {
     if (a2 != NULL) {
         ((struct class_14655c360 *)((struct class_14655c360 *)a2))->ctor();
-        a2->vt = ((struct class_14655cc20_vtbl *)((void *)&g_14655cc20));
+        a2->vt = (void *)&g_14655cc20;
         a2->f0x20_64 = 0;
         a2->f0x28_32 = 0;
         a2->f0x30_64 = 0;
@@ -36,39 +36,41 @@ void sub_143e534f0(uint64_t a1, struct class_14655cc20 *a2)
 
 struct class_14655cc20 *class_14655cc20::deleting_dtor(uint32_t a2)
 {
-    uint16_t v1, v5;
-    void *v2, *v4, *v6, *v8;
-    uint64_t v3, v7;
+    uint16_t v1, v6;
+    void *v2, *v5, *v7, *v10;
+    uint64_t v3, v4, v8, v9;
 
-    this->vt = ((struct class_14655cc20_vtbl *)((void *)&g_14655cc20));
+    this->vt = (void *)&g_14655cc20;
     v1 = this->f0x3a_16;
     if (v1 != 0) {
         v2 = (void *)this->f0x30_64;
-        v3 = 0;
+        v3 = (uint32_t)v1 << 7;
+        v4 = 0;
         do {
-            v4 = ((char *)(v2)) + v3;
-            VCALL(v4, 0)(v4, 0);
-            v3 = v3 + 128;
-        } while ((uint32_t)v1 << 7 != v3);
+            v5 = v2 + v4;
+            VCALL(v5, 0)(v5, 0);
+            v4 = v4 + 128;
+        } while (v3 != v4);
         if (v2 != NULL) {
-            sub_144d9c130(((uint64_t)(v2)));
+            sub_144d9c130(v2);
         }
     }
-    v5 = this->f0x2a_16;
-    if (v5 != 0) {
-        v6 = (void *)this->f0x20_64;
-        v7 = 0;
+    v6 = this->f0x2a_16;
+    if (v6 != 0) {
+        v7 = (void *)this->f0x20_64;
+        v8 = (uint32_t)v6 << 7;
+        v9 = 0;
         do {
-            v8 = ((char *)(v6)) + v7;
-            VCALL(v8, 0)(v8, 0);
-            v7 = v7 + 128;
-        } while ((uint32_t)v5 << 7 != v7);
-        if (v6 != NULL) {
-            sub_144d9c130(((uint64_t)(v6)));
+            v10 = v7 + v9;
+            VCALL(v10, 0)(v10, 0);
+            v9 = v9 + 128;
+        } while (v8 != v9);
+        if (v7 != NULL) {
+            sub_144d9c130(v7);
         }
     }
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 64);
     }
     return this;
 }

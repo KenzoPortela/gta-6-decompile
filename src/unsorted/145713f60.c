@@ -25,22 +25,22 @@ void sub_145713f60(struct class_146353a90 *a1)
     return;
 }
 
-int32_t sub_145713fc0(struct class_146353a90 *a1)
+void sub_145713fc0(struct class_146353a90 *a1)
 {
-    uint64_t v1, v2;
+    uint64_t v1;
 
     v1 = sub_145714090(a1, (void *)a1 + 112, 1);
     if (v1 == 0 || (a1->f0x24_8 & 1) == 0) {
         v1 = a1->f0x208_64;
-        v2 = sub_145309ff0(a1, 11);
+        sub_145309ff0(a1, 11);
         if (v1 == 0) {
-            return v2;
+            return;
         }
     } else {
-        v2 = sub_145309ff0(a1, 8);
+        sub_145309ff0(a1, 8);
     }
     a1->f0x58_64 = v1;
-    return v2;
+    return;
 }
 
 void sub_145714020(struct class_146353a90 *a1)

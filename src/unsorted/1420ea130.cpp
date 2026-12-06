@@ -28,14 +28,13 @@ int32_t class_146607a90::vf4(struct s_14004dc20_0 *a2)
         v4 = v3->f0x1330_f32;
         v5 = this->f0x14_f32;
         v6 = (uint128_t)as_u32(v4) ^ u128(0x8000000080000000, 0x8000000080000000);
-        if (this->f0x1a_8 != 0) {
-            v7 = v6;
-        } else {
-            v7 = (uint128_t)as_u32(v4);
+        v7 = (uint32_t)-(int32_t)(v4 < as_f32((uint32_t)v6));
+        if (this->f0x1a_8 == 0) {
+            v6 = (uint128_t)as_u32(v4);
         }
         v8 = v5 + 0.0001f;
         v9 = this->f0x19_8;
-        v10 = v_select32x4((uint128_t)(uint32_t)-(int32_t)(v4 < as_f32((uint32_t)v6)), v7, (uint128_t)as_u32(v4));
+        v10 = v_select32x4(v7, v6, (uint128_t)as_u32(v4));
         if (this->f0x18_8 != 1) {
             v2 = (uint32_t)(((uint64_t)v3 & 0xffffffffffffff00) | (v9 & (v8 >= as_f32((uint32_t)v10))));
         } else {

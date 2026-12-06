@@ -28,8 +28,8 @@ int32_t sub_143826f00(struct class_1465121d0 *a1)
     v5 = 0;
     do {
         if ((int32_t)sub_140a57b70(a1, *(uint32_u *)(v1->f0x60_64 + v4)) >= 0) {
-            v3 = (uint32_t)v3 + (uint8_t)sub_140a57bc0(a1, *(uint32_u *)(v1->f0x60_64 + v4));
             v2 = v2 + 1;
+            v3 = (uint32_t)v3 + (uint8_t)sub_140a57bc0(a1, *(uint32_u *)(v1->f0x60_64 + v4));
         }
         v5 = v5 + 1;
         v4 = v4 + 12;

@@ -21,7 +21,7 @@
 #include "unsorted/1450bb4a0.h"
 #include "unsorted/1458e9380.h"
 
-void class_1463b5c60::vf52(uint8_t a2)
+uint64_t class_1463b5c60::vf52(uint8_t a2)
 {
     struct s_141564050_0 *v1;
     struct s_142f8ff80_33 *v2;
@@ -34,11 +34,11 @@ void class_1463b5c60::vf52(uint8_t a2)
 
     if ((this->f0x2942_8 & 1) == 0) {
         if (a2 == 0 && (this->f0x19_8 & 0x20) == 0) {
-            if ((uint8_t)this->vt->vf106(this)   == 0) goto L_b7;
+            if (((uint8_t (*)(FD_ANYARGS))this->vt->vf106)(this)   == 0) goto L_b7;
         }
         if ((uint8_t)sub_142f7b0a0(this) == 0) {
             this->vt->vf108(this, __noarg);
-        } else if ((uint8_t)sub_142f9fe30(((void *)(this->f0x2298_64))) == 0) {
+        } else if ((uint8_t)sub_142f9fe30(this->f0x2298_64) == 0) {
             v1 = (struct s_141564050_0 *)this->vt->vf10(this);
             if (v1 != NULL) {
                 v2 = (struct s_142f8ff80_33 *)sub_141564050(v1);
@@ -62,7 +62,7 @@ L_b7:
         }
     }
     if ((this->f0x10_8 & 1) == 0) {
-        ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf52(a2); return;
+        return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf52(a2);
     }
     v5 = (struct s_1410142c0_0 *)this->vt->vf10(this);
     if ((uint8_t)sub_141290530(v5) != 0) {
@@ -76,7 +76,7 @@ L_b7:
             }
             if (v7 == v8) {
                 sub_141a8c4b0(v6, 0);
-                sub_140019720(((struct s_140019720_0 *)(((char *)((void *)v6)) + 856)), 0);
+                sub_140019720((void *)v6 + 856, 0);
                 v9 = v6->f0x7f0_64;
                 if ((v9 >> 51) & 1) {
                     v6->f0x7f0_64 = v9 & 0xfff7ffffffffffff;
@@ -94,10 +94,10 @@ L_b7:
         }
     }
     if ((this->f0x19_8 & 0x20) == 0) {
-        if ((uint8_t)this->vt->vf106(this)   == 0) {
-            ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf52(a2); return;
+        if (((uint8_t (*)(FD_ANYARGS))this->vt->vf106)(this)   == 0) {
+            return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf52(a2);
         }
     }
     sub_142fa0f00(this);
-    ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf52(a2); return;
+    return ((struct class_1463b4f30 *)((struct class_1463b4f30 *)this))->vf52(a2);
 }

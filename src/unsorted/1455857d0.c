@@ -42,7 +42,10 @@ int8_t sub_1455857d0(uint64_t a1, struct s_1455857d0_1 *a2)
         return 0;
     }
     v3 = v2->f0xfa_8;
-    if (v3 > 6 || !(((uint32_t)98 >> ((uint32_t)v3 & 0x1f)) & 1)) {
+    if (v3 > 6) {
+        return 0;
+    }
+    if (!(((uint32_t)98 >> ((uint32_t)v3 & 0x1f)) & 1)) {
         return 0;
     }
     v4 = sub_144eb3780(v2->f0x9c_32);

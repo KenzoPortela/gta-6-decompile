@@ -18,11 +18,11 @@ int8_t sub_14495fe40(struct s_14495fe40_0 *a1)
     v2 = (struct s_14495fe40_32 *)a1->f0x8_64;
     v3 = *(ptr_u *)&g_14a9b1b48;
     v4 = (int32_t)v2->f0xc_32;
-    v5 = (uint32_t)v3->vt->vf32(v3, *(uint64_u *)((void *)v2 + (v4 << 3) + 40), v4)   == 1;
+    v5 = ((uint32_t (*)(FD_ANYARGS))v3->vt->vf32)(v3, *(uint64_u *)((void *)v2 + (v4 << 3) + 40), v4)   == 1;
     return v5;
 }
 
-void sub_14495fe80(struct s_14495fe80_0 *a1)
+int8_t sub_14495fe80(struct s_14495fe80_0 *a1)
 {
     uint64_t v1, v2, v3, v4, v5;
     uint64_t local_10;
@@ -40,5 +40,5 @@ void sub_14495fe80(struct s_14495fe80_0 *a1)
     }
     v5 = sub_14495fe40(v1 + 8);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v5;
-    return;
+    return v5;
 }

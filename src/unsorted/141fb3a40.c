@@ -85,7 +85,7 @@ void sub_141fb3a40(struct s_141fb3a40_0 *a1, struct s_141fb3a40_1 *a2)
     }
     v18 = (struct s_141fb3a40_34 *)sub_144e6b070();
     v19 = (struct s_141fb3a40_35 *)v18->f0x8_64;
-    if ((uint16_t)(v19->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
+    if ((uint16_t)((uint32_t)v19->f0x12_16 - 1) < *(uint16_u *)&g_14a943ab8) {
         *(uint16_u *)&local_20[4] = v18->f0x1c_16;
         *(uint32_u *)local_20 = v18->f0x18_32;
         a2->f0x121a4_8 = 1;

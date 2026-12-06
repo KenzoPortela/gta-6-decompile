@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1456b5ba0.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/1400f0e10.h"
 #include "unsorted/1401ef950.h"
 #include "unsorted/1401ff730.h"
@@ -15,7 +15,7 @@ void class_146705a30::vf55(uint128_t a2)
     struct s_1456b5ba0_32 *v2;
     struct s_14042fa70_0 *v3;
 
-    v1 = (struct s_1417f1b50_0 *)sub_145227ef0(((struct class_1466cb1e0 *)(this->f0x160_64)));
+    v1 = (struct s_1417f1b50_0 *)sub_145227ef0(this->f0x160_64);
     if (v1 != NULL) {
         sub_1417f1b50(v1, a2);
     }

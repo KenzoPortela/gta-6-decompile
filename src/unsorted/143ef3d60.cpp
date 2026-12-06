@@ -3,28 +3,30 @@
 #include "unsorted/143ef3d60.h"
 #include "unsorted/14019a000.h"
 #include "unsorted/1401ce460.h"
-#include "unsorted/14067b160.h"
+#include "unsorted/140764590.h"
 #include "unsorted/140ba3960.h"
 
-void class_14655e498::vf1(struct s_1401ce460_34 *a2)
+uint64_t class_14655e498::vf1(struct s_1401ce460_34 *a2)
 {
-    struct s_143ef3d60_32 *v1;
-    uint16_t v2;
+    void *v1;
+    uint16_t v2, v5;
+    uint64_t v3;
+    struct s_143ef3d60_32 *v4;
     uint64_t local_28;
     uint8_t local_20[24];
 
+    v1 = (void *)this + 8;
     local_28 = (uint64_t)a2;
     if (a2 != NULL) {
-        a2->f0x38_16 = a2->f0x38_16 + 1;
+        v2 = atomic_add16((uint64_t)&a2->f0x38_16, 1);
     }
-    sub_140ba3c10(((struct s_140003fc0_0 *)(((char *)((void *)this)) + 8)), ((struct s_1400155c0_1 *)(local_20)), &local_28);
-    v1 = (struct s_143ef3d60_32 *)local_28;
-    if (v1 != NULL) {
-        v2 = v1->f0x38_16;
-        v1->f0x38_16 = v2 - 1;
-        if (v2 == 1) {
-            VCALL(v1, 0)(v1, 1); return;
+    v3 = sub_140ba3c10(v1, local_20, &local_28);
+    v4 = (struct s_143ef3d60_32 *)local_28;
+    if (v4 != NULL) {
+        v5 = atomic_add16((uint64_t)&v4->f0x38_16, 0xffff);
+        if (v5 == 1) {
+            return VCALL(v4, 0)(v4, 1);
         }
     }
-    return;
+    return v3;
 }

@@ -15,7 +15,7 @@ _Static_assert(sizeof(struct s_1456ecb30_0) == 775, "");
 
 struct s_1456ecb30_0;
 
-float sub_1456ecb30(struct s_1456ecb30_0 *a1, uint128_t a2);
+void sub_1456ecb30(struct s_1456ecb30_0 *a1, float a2);
 
 #ifdef __cplusplus
 }

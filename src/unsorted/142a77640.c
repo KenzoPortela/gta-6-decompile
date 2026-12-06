@@ -13,9 +13,8 @@ void sub_142a77640(struct s_142a77640_0 *a1)
     struct s_142a77640_35 *v6;
     struct s_142a77640_33 *v7;
 
-    v1 = *(uint64_u *)&g_149e25038;
+    v1 = atomic_cas64((uint64_t)&g_149e25038, (uint64_t)&a1->f0x158_64, 0);
     v2 = (uint64_t)&a1->f0x158_64 == v1;
-    *(uint64_u *)&g_149e25038 = v2 ? 0 : v1;
     if ((uint64_t)&a1->f0x158_64 != (v2 ? (uint64_t)&a1->f0x158_64 : v1)) {
         return;
     }

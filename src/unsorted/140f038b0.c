@@ -15,9 +15,11 @@ int8_t sub_140f038b0(struct s_140f038d0_0 *a1)
 int32_t sub_140f038d0(struct s_140f038d0_0 *a1)
 {
     struct s_14516b740_0 *v1;
-    uint64_t v2;
+    void *v2;
+    uint64_t v3;
 
     v1 = (struct s_14516b740_0 *)a1->f0x20_64;
-    v2 = sub_14516b710(v1, a1->f0x68_32);
-    return *(uint32_u *)(v2 == 0 ? (uint64_t)a1 + 416 : v2 + 256);
+    v2 = (void *)a1 + 416;
+    v3 = sub_14516b710(v1, a1->f0x68_32);
+    return *(uint32_u *)(v3 == 0 ? (uint64_t)v2 : v3 + 256);
 }

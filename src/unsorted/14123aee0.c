@@ -10,7 +10,7 @@ int32_t sub_14123aee0(struct s_14123aee0_0 *a1)
     v1 = a1->f0x110_32;
     v2 = v1 - 1;
     v3 = (int32_t)(v2 + a1->f0x4_32) / v1 * ((int32_t)(a1->f0x0_32 + v2) / v1);
-    v4 = (uint32_t)sub_14123af20((uint32_t)v1) * v3;
+    v4 = (uint32_t)sub_14123af20((uint32_t)v1, __noarg)   * v3;
     return v4;
 }
 

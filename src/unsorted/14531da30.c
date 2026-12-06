@@ -51,7 +51,7 @@ void sub_14531da30(struct s_14531da30_0 *a1)
         v10 = *(uint64_u *)(v2->f0x0_64 + 24);
         if (v10 != (uint64_t)class_1463cbb20__vf3) {
             if (v10 != (uint64_t)sub_141148520) {
-                if ((uint8_t)((fn_t)v10)(v2, v9, v7)   == 0) goto continue_b17;
+                if (((uint8_t (*)(FD_ANYARGS))((fn_t)v10))(v2, v9, v7)   == 0) goto continue_b17;
             } else if (v2->f0x138_8 != 1) goto continue_b17;
         } else if ((v2->f0x7fc_8 & 1) == 0) goto continue_b17;
         if (v2->f0x137_8 != 1) goto continue_b17;

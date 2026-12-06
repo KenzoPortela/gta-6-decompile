@@ -12,24 +12,24 @@
 
 uint64_t sub_143f28fb0(struct s_143f28fb0_0 *a1, uint32_t a2, struct s_143f28fb0_2 *a3)
 {
-    uint32_t v1, v8, v9, v10;
-    void *v2, *v3, *v4;
-    uint64_t v5, v11, v12, v13;
+    uint32_t v1, v8, v9, v10, v12, v14;
+    void *v2, *v4;
+    uint64_t v3, v5, v11, v13, v15;
     uint8_t v6;
     struct s_143f28fb0_32 *v7;
-    bool v14;
+    bool v16;
 
     v1 = a1->f0x12c_32;
     if (v1 != 0) {
         v2 = (void *)a1->f0x130_64;
-        v3 = v2;
+        v3 = ((uint64_t)v1 << 4) + (uint64_t)v2;
         do {
-            v4 = (void *)((fn_t)*(uint64_u *)(v3 + 8))(*(uint64_u *)v3, a2);
+            v4 = (void *)((fn_t)*(uint64_u *)(v2 + 8))(*(uint64_u *)v2, a2);
             if ((uint8_t)(uint64_t)v4 != 0) {
                 return (uint64_t)v4;
             }
-            v3 = v3 + 16;
-        } while ((uint64_t)v3 != ((uint64_t)v1 << 4) + (uint64_t)v2);
+            v2 = v2 + 16;
+        } while ((uint64_t)v2 != v3);
     }
     VCALL(a1, 5)(a1, a3);
     v5 = (uint64_t)((a2 >> 17) & 0x1f) * 568;
@@ -49,15 +49,15 @@ uint64_t sub_143f28fb0(struct s_143f28fb0_0 *a1, uint32_t a2, struct s_143f28fb0
     v9 = (*(uint32_u *)(v7->f0x28_64 + ((uint64_t)v8 << 2)) & 0xfffe0000) | v8;
     v10 = v9 < 0xfffe0000 ? v9 + 0x20000 : (v8 & 0x1ffff) | 0x20000;
     v11 = v7->f0x20_64;
-    v7->f0x10_32 = v7->f0x10_32 - 1;
-    v12 = v10 & 0x1ffff;
+    v12 = atomic_add32((uint64_t)&v7->f0x10_32, 0xffffffff);
+    v13 = v10 & 0x1ffff;
+    v14 = v10 & 0xfffe0000;
     for (;;) {
-        *(uint32_u *)(v7->f0x28_64 + (v12 << 2)) = ((uint32_t)v11 & 0x1ffff) | (v10 & 0xfffe0000);
-        v13 = v7->f0x20_64;
-        v14 = v11 == v13;
-        v7->f0x20_64 = v14 ? ((v11 & 0xffffffff00000000) | v12) + 0x100000000 : v13;
-        v4 = (void *)(v14 ? v11 : v13);
-        if (v11 != v13) {
+        *(uint32_u *)(v7->f0x28_64 + (v13 << 2)) = ((uint32_t)v11 & 0x1ffff) | v14;
+        v15 = atomic_cas64((uint64_t)&v7->f0x20_64, v11, ((v11 & 0xffffffff00000000) | v13) + 0x100000000);
+        v16 = v11 == v15;
+        v4 = (void *)(v16 ? v11 : v15);
+        if (v11 != v15) {
             v11 = (uint64_t)v4;
         } else {
             break;

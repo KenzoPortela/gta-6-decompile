@@ -52,9 +52,9 @@ uint64_t sub_14100ba20(uint64_t a1, uint32_t a2);
 uint64_t sub_14100ba40(void *a1);
 uint64_t sub_14100ba60(void *a1);
 uint64_t sub_14100ba80(void *a1);
-void sub_14100baa0(void);
-void sub_14100bab0(void *a1, void *a2, void *a3, uint64_t a4);
-void sub_14100bba0(struct s_14100bba0_0 *a1, void *a2, void *a3);
+int8_t sub_14100baa0(void);
+uint64_t sub_14100bab0(void *a1, void *a2, void *a3, uint64_t a4);
+uint64_t sub_14100bba0(struct s_14100bba0_0 *a1, void *a2, void *a3);
 struct s_14100bbe0_1 *sub_14100bbe0(void *a1, struct s_14100bbe0_1 *a2);
 void sub_14100bc10(void *a1, void *a2, void *a3);
 

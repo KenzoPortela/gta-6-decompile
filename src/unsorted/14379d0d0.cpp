@@ -31,8 +31,8 @@ int8_t class_14650aed0__vf5(uint64_t a1, struct s_14379d0d0_1 *a2)
 
     v1 = a2->f0x8_8;
     v2 = v1;
-    v3 = ((struct s_1406d3150_0 *)(*(ptr_u *)a2->f0x0_64));
-    v4 = *(uint32_u *)(((char *)(sub_140a22d30(v3, v1))) + 156);
+    v3 = *(ptr_u *)a2->f0x0_64;
+    v4 = *(uint32_u *)(sub_140a22d30(v3, v1) + 156);
     v5 = sub_144ef6280(v4);
     if (v5 != 0) {
         v6 = 2;
@@ -40,13 +40,13 @@ int8_t class_14650aed0__vf5(uint64_t a1, struct s_14379d0d0_1 *a2)
             return v6;
         }
     }
-    v7 = *(uint32_u *)(((char *)(sub_140a22d30(v3, v1))) + 156);
+    v7 = *(uint32_u *)(sub_140a22d30(v3, v1) + 156);
     v8 = (struct s_14379d0d0_34 *)sub_144da6540(v7);
     if (v8 != NULL) {
         v9 = (void *)v8->f0x1080_64;
         if (v9 != NULL) {
-            v10 = ((char *)(v9)) + 264;
-            v11 = sub_140845b30(((struct s_14002e160_33 *)(v10)), 4);
+            v10 = v9 + 264;
+            v11 = sub_140845b30(v10, 4);
             if ((uint8_t)v11 != 0) {
                 return 2;
             }
@@ -54,16 +54,16 @@ int8_t class_14650aed0__vf5(uint64_t a1, struct s_14379d0d0_1 *a2)
             if ((uint8_t)v12 != 0) {
                 return 2;
             }
-            v3 = ((struct s_1406d3150_0 *)(*(ptr_u *)a2->f0x0_64));
+            v3 = *(ptr_u *)a2->f0x0_64;
             v2 = a2->f0x8_8;
         }
     }
-    v13 = *(uint32_u *)(((char *)(sub_140a22d30(v3, v2))) + 156);
-    v14 = ((uint64_t)(sub_144f3a1d0(v13)));
+    v13 = *(uint32_u *)(sub_140a22d30(v3, v2) + 156);
+    v14 = sub_144f3a1d0(v13);
     if (v14 == 0) {
         return 2;
     }
-    v15 = (struct s_14379d0d0_36 *)sub_140c599a0(((struct s_140407090_0 *)(v14 + 5136)), 0);
+    v15 = (struct s_14379d0d0_36 *)sub_140c599a0(v14 + 5136, 0);
     if (v15 == NULL) {
         return 2;
     }
@@ -81,6 +81,6 @@ int8_t class_14650aed0__vf5(uint64_t a1, struct s_14379d0d0_1 *a2)
     if ((uint8_t)v18 == 0) {
         return 1;
     }
-    v19 = sub_145268800(((struct s_1400016d0_33 *)(sub_140a22d30(((struct s_1406d3150_0 *)(*(uint64_u *)a2->f0x0_64)), a2->f0x8_8))));
+    v19 = sub_145268800(sub_140a22d30(*(uint64_u *)a2->f0x0_64, a2->f0x8_8));
     return (uint8_t)v19 + 1;
 }

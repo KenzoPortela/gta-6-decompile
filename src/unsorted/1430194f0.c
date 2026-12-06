@@ -36,15 +36,16 @@ void sub_143019550(struct s_143019550_0 *a1, uint32_t a2)
         v2 = (void *)a1->f0x18_64;
         v3 = v2;
         v4 = (uint64_t)v1 << 2;
-        do {
-            if (*(uint32_u *)v3 == a2) {
-                if ((uint32_t)(~((uint64_t)v3 - (uint64_t)v2) >> 2) == 0) break;
-                return;
-            }
+        while (*(uint32_u *)v3 != a2) {
+            if (v4 == 4) goto L_b6;
             v3 = v3 + 4;
             v4 = v4 - 4;
-        } while (v4 != 0);
+        }
+        if ((uint32_t)(~((uint64_t)v3 - (uint64_t)v2) >> 2) != 0) {
+            return;
+        }
     }
+L_b6:
     if (v1 != a1->f0x10_32) {
         v5 = v1;
         v6 = (void *)a1->f0x18_64;

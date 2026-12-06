@@ -22,14 +22,14 @@ void class_1467478e0::vf11(uint32_t a2, struct s_144d59620_2 *a3)
         }
         v1 = (struct s_144d59620_32 *)a3->f0x10_64;
         VCALL(v1, 15)(v1, local_e8);
-        v2 = ((struct s_1402bd670_32 *)(*(ptr_u *)local_e8));
-        v3 = strcmp(((void *)(v2->f0x0_64)), ((void *)("Vector$double")));
+        v2 = *(ptr_u *)local_e8;
+        v3 = strcmp(v2->f0x0_64, "Vector$double");
         v4 = v2->f0x18_32;
         v2->f0x18_32 = v4 - 1;
         if (v4 != 1) {
             v5 = __clobbered_xmm0;
         } else {
-            ((struct s_140d0a190_0 * (*)(FD_ANYARGS))sub_140d0a190)(v2, __noarg,   &v5);
+            sub_140d0a190(v2, __noarg,   &v5);
         }
         if ((uint32_t)v3 != 0) {
             return;

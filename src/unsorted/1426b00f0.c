@@ -50,7 +50,7 @@ L_b1:
     if ((a2->f0x1c_8 & 0x1f) != 0) {
         return 0;
     }
-    if ((uint8_t)VCALL(a2, 35)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 35))(a2)   == 0) {
         v4 = sub_144fdf400(*(uint32_u *)(a1->f0x30_64 + 156));
         if ((uint8_t)sub_141fd7790(v4 + 0x6860, a2->f0x10_32) != 0) {
             return 0;
@@ -59,7 +59,7 @@ L_b1:
         a4 = NULL;
     } else {
         if (a2->f0xb0_8 == 1) {
-            if ((uint8_t)VCALL(a2, 142)(a2)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 142))(a2)   == 0) {
                 v5 = a2;
                 goto L_b9;
             }
@@ -69,7 +69,7 @@ L_b1:
         v5 = a2;
     }
 L_b9:
-    if ((uint8_t)VCALL(a2, 50)(a2, a1->f0x30_64, (void *)a1 + 2208)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 50))(a2, a1->f0x30_64, (void *)a1 + 2208)   == 0) {
         v6 = v5 == NULL;
         if (!v6) {
             if ((uint8_t)sub_140005970((__clobbered_rcx & 0xffffffffffffff00) | v5->f0xb1_8) != 0) goto L_b12;
@@ -81,7 +81,7 @@ L_b9:
         if ((int16_t)v7 < (int16_t)a2->f0x40_16 || v7 >> 16 > (int16_t)a2->f0x42_16) {
             return 0;
         }
-        if ((uint8_t)VCALL(a2, 82)(a2, (uint32_t)(int16_t)v7)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 82))(a2, (uint32_t)(int16_t)v7)   != 0) {
             a2->f0x1c_32 = (a2->f0x1c_32 & 0xffffffe0) | 4;
             return 0;
         }

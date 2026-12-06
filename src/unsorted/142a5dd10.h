@@ -64,13 +64,13 @@ extern const uint8_t g_146315fb0[];
 extern const uint8_t g_146316000[];
 extern uint32_t g_14999aaac;
 
-int32_t sub_142a5dd10(struct s_142a5dd10_0 *a1, struct s_142a5dd10_1 *a2, uint64_t a3);
+int32_t sub_142a5dd10(struct s_142a5dd10_0 *a1, struct s_142a5dd10_1 *a2);
 void sub_142a5e110(void *a1);
 int8_t class_146316000__vf0(uint64_t a1, void *a2);
 void *class_146316000__vf1(uint64_t a1, void *a2);
 void sub_142a5e1a0(void *a1);
 void sub_142a5e1b0(struct s_142a5e1b0_0 *a1, struct s_142a5e1b0_1 *a2, struct s_142a5e1b0_2 *a3);
-uint64_t sub_142a5e3b0(struct s_142a5e3b0_0 *a1, struct class_14658ff50 *a2, struct s_142a5e3b0_2 *a3, struct s_142a5e3b0_3 *a4, uint64_t a5);
+void sub_142a5e3b0(struct s_142a5e3b0_0 *a1, struct class_14658ff50 *a2, struct s_142a5e3b0_2 *a3, struct s_142a5e3b0_3 *a4, uint64_t a5);
 void sub_142a5e4b0(struct s_142a5e4b0_0 *a1, struct s_142a5e4b0_1 *a2, struct s_142a5e4b0_2 *a3, struct s_142a5e4b0_3 *a4, uint8_t a5);
 void sub_142a5e7a0(void *a1, uint32_t a2);
 int32_t sub_142a5e7e0(void *a1, uint64_t a2);

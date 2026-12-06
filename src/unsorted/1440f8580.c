@@ -13,10 +13,10 @@ int32_t sub_1440f8580(void)
     if (*(uint64_u *)&g_14ab56e38 == 0) {
         v1 = 0;
     } else {
+        v1 = (rsi & 0xffffffffffffff00) | 1;
         if ((uint8_t)sub_140769500() == 0) {
             return sub_140bb0ad0();
         }
-        v1 = (rsi & 0xffffffffffffff00) | 1;
     }
     return v1;
 }

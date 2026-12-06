@@ -54,7 +54,7 @@ int32_t sub_1420730f0(uint64_t a1, void *a2, uint32_t a3)
                     v3 = v3;
                     v9 = 0.0f;
                 } else {
-                    v9 = as_f32((uint32_t)VCALL(v10, 66)(v10));
+                    v9 = as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v10, 66))(v10));
                     v7 = *(ptr_u *)v4;
                     v3 = *(uint32_u *)&local_100[144];
                 }
@@ -63,15 +63,15 @@ int32_t sub_1420730f0(uint64_t a1, void *a2, uint32_t a3)
             v9 = 3.0f;
         }
         v5 = v5 + 1;
+        v4 = v4 + 16;
         *(uint128_t *)(v6 - 48) = *(uint128_t *)((void *)v7 + 32);
         v11 = 5.0f + v9;
         *(float_u *)(v6 - 12) = v11;
         *(float_u *)(v6 - 8) = v11 * v11;
         *(uint64_u *)(v6 - 4) = 0x42c8000042c80000;
+        v6 = v6 + 96;
         if (v5 >= (int32_t)v3) {
             return v3;
         }
-        v4 = v4 + 16;
-        v6 = v6 + 96;
     }
 }

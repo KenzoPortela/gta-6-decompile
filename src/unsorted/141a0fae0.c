@@ -26,7 +26,7 @@ void sub_141a0fae0(struct s_141a0fae0_0 *a1, float a2)
     }
     v1 = a1->f0x30_8;
     if (v1 == 4) {
-        ((void (*)(FD_ANYARGS))sub_141a0fab0)(a1->f0x9c_32,   &v2);
+        sub_141a0fab0(a1->f0x9c_32,   &v2);
         if (!f32_lessgreater(as_f32((uint32_t)v2), a2) && !f32_unordered(as_f32((uint32_t)v2), a2)) {
             return;
         }

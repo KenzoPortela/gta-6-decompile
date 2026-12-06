@@ -6,7 +6,7 @@ extern "C" {
 #define s_1452125e0_32 s_140365830_0
 #define s_1452125e0_36 s_140365830_32
 #define s_1452125e0_34 s_140032130_34
-#define s_1452125e0_37 s_1400044d0_32
+#define s_1452125e0_37 s_1400044d0_16
 
 struct s_1452125e0_33 {
     uint8_t f0x0_8;
@@ -38,7 +38,7 @@ extern uint8_t g_14aac431b[];
 extern uint8_t g_14aac431c[];
 extern uint8_t g_14aac4330[];
 
-uint64_t sub_1452125e0(void);
+void sub_1452125e0(void);
 
 #ifdef __cplusplus
 }

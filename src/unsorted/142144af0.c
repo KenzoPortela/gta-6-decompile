@@ -10,10 +10,10 @@
 int32_t sub_142144af0(struct s_142144af0_0 *a1)
 {
     uint64_t rsi;
-    uint32_t v1, v8;
+    uint32_t v1, v9;
     struct s_142144af0_32 *v2;
     uint16_t v3;
-    uint64_t v4, v7;
+    uint64_t v4, v7, v8;
     struct s_142144af0_33 *v5;
     int32_t v6;
 
@@ -41,15 +41,16 @@ int32_t sub_142144af0(struct s_142144af0_0 *a1)
     if (v6 < 1) {
         return v4;
     }
-    v7 = 0;
+    v7 = (int64_t)v6 - 1;
+    v8 = 0;
     for (;;) {
-        v8 = (uint32_t)*(uint16_u *)((void *)v5 + (v7 << 2) + 850) << 16;
-        v4 = (v4 & 0xffffffffffffff00) | (uint8_t)(v8 != 0x20000);
-        if (v8 == 0x20000) {
+        v9 = (uint32_t)*(uint16_u *)((void *)v5 + (v8 << 2) + 850) << 16;
+        v4 = (v4 & 0xffffffffffffff00) | (uint8_t)(v9 != 0x20000);
+        if (v9 == 0x20000) {
             return v4;
         }
-        if ((uint64_t)((int64_t)v6 - 1) != v7) {
-            v7 = v7 + 1;
+        if (v7 != v8) {
+            v8 = v8 + 1;
         } else {
             break;
         }

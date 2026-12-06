@@ -22,7 +22,7 @@ uint64_t sub_143e022a0(uint64_t a1)
     struct s_143e022a0_32 *v7;
     struct s_143e022a0_33 *v8;
     struct s_143e022a0_34 *v9, *v11;
-    void *v14, *v22, *v23;
+    void *v14, *v22, *v23, *v24;
     uint32_t local_20;
     uint32_t local_1c;
 
@@ -73,10 +73,11 @@ uint64_t sub_143e022a0(uint64_t a1)
             v21 = ((uint32_t)(v19 >> 33) ^ (uint32_t)v19) & v18;
             v22 = *(ptr_u *)(v20 + (v21 << 4));
             if (v22 != NULL && v22 != v4) {
+                v23 = (void *)(v20 + 16);
                 do {
-                    v21 = (uint32_t)(((v21 << 4) + (v20 + 16) - v20) >> 4) & v18;
-                    v23 = *(ptr_u *)(v20 + (v21 << 4));
-                } while (v23 != NULL && v23 != v4);
+                    v21 = (uint32_t)(((v21 << 4) + (uint64_t)v23 - v20) >> 4) & v18;
+                    v24 = *(ptr_u *)(v20 + (v21 << 4));
+                } while (v24 != NULL && v24 != v4);
             }
             v4 = *(ptr_u *)(v20 + (v21 << 4) + 8);
         }
@@ -85,7 +86,7 @@ uint64_t sub_143e022a0(uint64_t a1)
     return sub_14088a550(v6, v4, 0);
 }
 
-void sub_143e02460(struct s_143e02460_0 *a1)
+uint64_t sub_143e02460(struct s_143e02460_0 *a1)
 {
     uint64_t v1, v3, v4, v5;
     struct s_143e02460_32 *v2;
@@ -104,5 +105,5 @@ void sub_143e02460(struct s_143e02460_0 *a1)
     }
     v5 = sub_143e022a0(v2->f0x10_64);
     *(uint64_u *)a1->f0x8_64 = v5;
-    return;
+    return v5;
 }

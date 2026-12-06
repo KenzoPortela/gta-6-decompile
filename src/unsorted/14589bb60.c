@@ -6,7 +6,7 @@
 #include "unsorted/141b2abe0.h"
 #include "unsorted/14589bac0.h"
 
-uint128_t sub_14589bb60(struct s_14589bb60_0 *a1)
+void sub_14589bb60(struct s_14589bb60_0 *a1)
 {
     struct s_14589bb60_32 *v1;
     uint32_t v2, v3;
@@ -16,12 +16,10 @@ uint128_t sub_14589bb60(struct s_14589bb60_0 *a1)
     sub_141a2fbc0(a1->f0x28_64);
     v1 = (struct s_14589bb60_32 *)a1->f0x20_64;
     if (v1 != NULL) {
-        v2 = v1->f0x8_32;
-        v1->f0x8_32 = v2 - 1;
+        v2 = atomic_add32((uint64_t)&v1->f0x8_32, 0xffffffff);
         if (v2 == 1) {
             VCALL(v1, 1)(v1);
-            v3 = v1->f0xc_32;
-            v1->f0xc_32 = v3 - 1;
+            v3 = atomic_add32((uint64_t)&v1->f0xc_32, 0xffffffff);
             if (v3 == 1) {
                 VCALL(v1, 2)(v1);
             }
@@ -30,5 +28,5 @@ uint128_t sub_14589bb60(struct s_14589bb60_0 *a1)
     *(uint128_u *)((void *)a1 + 24) = 0;
     *(v256_u *)((void *)a1 + 48) = v256(0, 0, 0, 0);
     *(v256_u *)((void *)a1 + 60) = v256(0, 0, 0, 0);
-    return 0;
+    return;
 }

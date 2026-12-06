@@ -50,7 +50,7 @@ int32_t sub_1443ff080(void *a1)
     uint64_t v2;
     uint128_t local_18;
 
-    v1 = ((struct s_14057d2e0_33 *)(*(ptr_u *)(*(uint64_u *)&g_14a9ec5b0 + 24)));
+    v1 = *(ptr_u *)(*(uint64_u *)&g_14a9ec5b0 + 24);
     if (v1 == NULL) {
         v2 = 0;
     } else {

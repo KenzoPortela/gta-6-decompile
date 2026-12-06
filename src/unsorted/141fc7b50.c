@@ -33,20 +33,22 @@ void sub_141fc7b50(void *a1, void *a2, uint32_t a3)
                 v5 = *(ptr_u *)&g_14abbe2e8;
                 v6 = v4 & 0x1ffff;
                 v7 = *(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2));
-                if ((~v7 & v5->f0x30_32) == 0 && (v7 & 0x7fe0000) == (v4 & 0xfffe0000)) {
-                    v8 = (void *)v5->f0x0_64;
-                    if (v8 != NULL) {
-                        v9 = v8 + v6 * v5->f0x8_32;
-                        v10 = (struct s_1450507e0_0 *)sub_144eaa5a0(*(uint32_u *)(v9 + 156));
-                        if (v10 != NULL) {
-                            v11 = *(v256_u *)(v9 + 64);
-                            *(v256_u *)&local_68[16] = *(v256_u *)(v9 + 80);
-                            *(v256_u *)local_68 = v11;
-                            v12 = *(uint128_t *)(v9 + 112);
-                            v13 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v12, v12, 4, 12, 5, 13, 6, 14, 7, 15), 16));
-                            *(uint128_t *)&local_68[48] = v_fmuladd32x4(v_shuffle64x2(v13, v13, 1, 3), 0x4200000042000000, v12);
-                            sub_145050780(v10, local_68, a1);
-                            return;
+                if ((~v7 & v5->f0x30_32) == 0) {
+                    if ((v7 & 0x7fe0000) == (v4 & 0xfffe0000)) {
+                        v8 = (void *)v5->f0x0_64;
+                        if (v8 != NULL) {
+                            v9 = v8 + v6 * v5->f0x8_32;
+                            v10 = (struct s_1450507e0_0 *)sub_144eaa5a0(*(uint32_u *)(v9 + 156));
+                            if (v10 != NULL) {
+                                v11 = *(v256_u *)(v9 + 64);
+                                *(v256_u *)&local_68[16] = *(v256_u *)(v9 + 80);
+                                *(v256_u *)local_68 = v11;
+                                v12 = *(uint128_t *)(v9 + 112);
+                                v13 = v_sitof32x4(v_ashr32x4(v_shuffle16x8(v12, v12, 4, 12, 5, 13, 6, 14, 7, 15), 16));
+                                *(uint128_t *)&local_68[48] = v_fmuladd32x4(v_shuffle64x2(v13, v13, 1, 3), 0x4200000042000000, v12);
+                                sub_145050780(v10, local_68, a1);
+                                return;
+                            }
                         }
                     }
                 }

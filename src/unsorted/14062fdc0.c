@@ -4,6 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140004380.h"
 #include "unsorted/1400095e0.h"
+#include "unsorted/14000dce0.h"
 #include "unsorted/14004b660.h"
 #include "unsorted/140052c00.h"
 #include "unsorted/140057960.h"
@@ -41,8 +42,8 @@ void class_14651e490__vf25(struct class_14651e490 *self)
     uint64_t r15;
     struct s_14062fdc0_34 *v1;
     void *v2, *v4, *v18, *v26, *v48, *v54, *v60, *v68, *v79, *v82, *v84;
-    uint64_t v3, v14, v17, v28, v49, v52, v55, v56, v57, v58, v61, v63, v70, v71, v73, v75, v76, v77,
-        v78, v83;
+    uint64_t v3, v14, v17, v28, v49, v52, v55, v56, v57, v58, v61, v63, v70, v71, v73, v75, v76, v78,
+        v83;
     uint8_t v5, v6, v7, v8, v9, v10, v11, v15, v19, v20, v21, v22, v23, v24, v25, v27, v66, v67, v80;
     struct s_14062fdc0_35 *v12;
     struct s_14043fba0_0 *v13;
@@ -69,6 +70,7 @@ void class_14651e490__vf25(struct class_14651e490 *self)
     struct s_14062fdc0_69 *v51;
     struct s_14062fdc0_70 *v65;
     struct s_144ec0f30_0 *v72;
+    struct s_140cdbd90_16 *v77;
     struct s_14062fdc0_71 *v81;
     uint32_t local_144;
     uint64_t local_140;
@@ -392,8 +394,8 @@ void class_14651e490__vf25(struct class_14651e490 *self)
                         if ((uint8_t)sub_142016ba0(v46, (uint16_t)v76) == 0) {
                             local_144 = 0;
                         } else {
-                            v77 = sub_140cdbd90(local_78, v46, (uint16_t)v76, 1);
-                            local_144 = (v77 & 0xffffffffffffff00) | (uint8_t)(0.1f > *(float_u *)&local_78[12]);
+                            v77 = (struct s_140cdbd90_16 *)sub_140cdbd90(local_78, v46, (uint16_t)v76, 1);
+                            local_144 = ((uint64_t)v77 & 0xffffffffffffff00) | (uint8_t)(0.1f > *(float_u *)&local_78[12]);
                         }
                     }
                     if ((uint8_t)sub_14507cca0(*(uint32_u *)((v65->f0x8_64 & 0xfffffffffffffff0) + 156), 81) == 0) {

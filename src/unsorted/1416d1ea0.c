@@ -21,22 +21,22 @@
 #include "unsorted/14512aa90.h"
 #include "unsorted/145ef4a20.h"
 
-void sub_1416d1ea0(struct class_146519000 *a1, uint64_t a2, uint64_t a3, uint32_t a4)
+void sub_1416d1ea0(struct class_146519000 *a1, uint8_t a2, uint8_t a3, uint32_t a4)
 {
-    if ((uint8_t)sub_1416d1ed0(a1, __noarg, __noarg, a4) != 0) {
+    if ((uint8_t)sub_1416d1ed0(a1, a2, a3, a4) != 0) {
         return;
     }
     sub_1416d1f20(a1); return;
 }
 
-int8_t sub_1416d1ed0(struct class_146519000 *a1, uint64_t a2, uint64_t a3, uint32_t a4)
+int8_t sub_1416d1ed0(struct class_146519000 *a1, uint8_t a2, uint8_t a3, uint32_t a4)
 {
     uint64_t v1;
     bool v2;
     uint128_t local_38;
     uint8_t local_28[16];
 
-    v1 = sub_1416d20b0(a1, __noarg, __noarg, a4);
+    v1 = sub_1416d20b0(a1, a2, a3, a4);
     v2 = v1 != 0;
     if (v2) {
         local_38 = *(uint128_t *)(v1 + 112);
@@ -94,7 +94,7 @@ void sub_1416d1f20(struct class_146519000 *a1)
         return;
     }
     v9 = sub_1450e52e0(v8 + 16, 230);
-    if ((uint32_t)sub_144dc06c0((uint32_t)v9) > 7999) {
+    if ((uint32_t)sub_144dc06c0((uint32_t)v9, 230)   > 7999) {
         return;
     }
     v10 = (struct s_1416d1f20_34 *)sub_144f013e0(v1->f0x9c_32);
@@ -108,7 +108,10 @@ void sub_1416d1f20(struct class_146519000 *a1)
     v12 = *(ptr_u *)&g_14abb6918;
     v13 = v11 & 0x1ffff;
     v14 = *(uint32_u *)(v12->f0x28_64 + ((uint64_t)v13 << 2));
-    if ((~v14 & v12->f0x30_32) != 0 || (v14 & 0x7fe0000) != (v11 & 0xfffe0000)) {
+    if ((~v14 & v12->f0x30_32) != 0) {
+        return;
+    }
+    if ((v14 & 0x7fe0000) != (v11 & 0xfffe0000)) {
         return;
     }
     v15 = (void *)v12->f0x0_64;
@@ -123,7 +126,7 @@ L_b11:
     return;
 }
 
-void *sub_1416d20b0(struct class_146519000 *a1, uint64_t a2, uint64_t a3, uint32_t a4)
+void *sub_1416d20b0(struct class_146519000 *a1, uint8_t a2, uint8_t a3, uint32_t a4)
 {
     struct s_1416d20b0_32 *v1;
     uint64_t v2;
@@ -135,7 +138,7 @@ void *sub_1416d20b0(struct class_146519000 *a1, uint64_t a2, uint64_t a3, uint32
     if (v1 == NULL) {
         return NULL;
     }
-    v2 = sub_14512aa90(v1, __noarg, __noarg, a4);
+    v2 = sub_14512aa90(v1, a2, a3, a4);
     if (v2 != 0 && *(uint8_t *)(v2 + 48) == 2 && (uint8_t)(*(uint8_t *)(v2 + 250) - 9) < 3) {
         return NULL;
     }

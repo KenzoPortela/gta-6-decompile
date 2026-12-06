@@ -9,7 +9,7 @@
 #include "unsorted/140264ac0.h"
 #include "unsorted/14067a900.h"
 
-void class_1463d6d70::vf6(struct s_14004d4a0_0 *a2)
+uint64_t class_1463d6d70::vf6(struct s_14004d4a0_0 *a2)
 {
     struct s_142004d60_32 *v1;
     struct s_142004d60_33 *v2;
@@ -22,13 +22,13 @@ void class_1463d6d70::vf6(struct s_14004d4a0_0 *a2)
     v3 = (struct s_142004d60_34 *)v1->f0x800_64;
     if ((v2 != NULL && v2->f0x30_32 != 16) || (v3 != NULL && v3->f0x30_32 != 16)) {
         sub_1402191e0(a2, 0x2ddf53b2);
-        sub_1400b25e0(a2, 0x5596ea20); return;
+        return sub_1400b25e0(a2, 0x5596ea20);
     }
     if (this->f0xb9_8 == 1) {
         local_15 = 1;
         sub_140264ac0(a2, 0x2ddf53b2, &local_15, 5);
         local_14 = this->f0x48_32;
-        sub_14017c310(a2, 0x5596ea20, &local_14, 5);
+        v3 = (struct s_142004d60_34 *)sub_14017c310(a2, 0x5596ea20, &local_14, 5);
     }
-    return;
+    return (uint64_t)v3;
 }

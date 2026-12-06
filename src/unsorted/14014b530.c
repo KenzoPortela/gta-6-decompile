@@ -17,7 +17,7 @@ uint64_t sub_14014b530(void *a1)
 int8_t sub_14014b540(struct s_14014b540_0 *a1, uint32_t a2)
 {
     int32_t v1;
-    uint64_t v2, v3, v4;
+    uint64_t v2, v3, v4, v5;
     uint8_t local_38;
 
     v1 = a1->f0x14_32;
@@ -29,17 +29,18 @@ int8_t sub_14014b540(struct s_14014b540_0 *a1, uint32_t a2)
         if (local_38 != 0) {
             return v2;
         }
-        v4 = 0;
+        v4 = (int64_t)v1 - 1;
+        v5 = 0;
         for (;;) {
-            if ((uint64_t)((int64_t)v1 - 1) == v4) {
-                v4 = v1;
+            if (v4 == v5) {
+                v5 = v1;
                 break;
             }
-            ((int8_t (*)(FD_ANYARGS))sub_14002cac0)(*(uint64_u *)((void *)a1 + (v4 << 3) + 32), &local_38, a2,   &v2);
-            v4 = v4 + 1;
+            ((int8_t (*)(FD_ANYARGS))sub_14002cac0)(*(uint64_u *)((void *)a1 + (v5 << 3) + 32), &local_38, a2,   &v2);
+            v5 = v5 + 1;
             if (local_38 == 1) break;
         }
-        v2 = (v2 & 0xffffffffffffff00) | (uint8_t)(v4 < (uint64_t)v1);
+        v2 = (v2 & 0xffffffffffffff00) | (uint8_t)(v5 < (uint64_t)v1);
     }
     return v2;
 }
@@ -49,13 +50,13 @@ int8_t sub_14014b5c0(struct s_14014b5c0_0 *a1, uint32_t a2)
     struct s_1400746e0_0 *v1;
     struct s_14014b5c0_32 *v2;
     struct s_14014b5c0_33 *v3;
-    uint32_t v4, v11;
-    int16_t v5, v15;
-    void *v6, *v10;
-    struct s_14014b5c0_34 *v7, *v14;
-    uint64_t v8;
-    bool v9, v12;
-    uint8_t v13;
+    uint32_t v4, v12;
+    int16_t v5, v16;
+    void *v6, *v11;
+    struct s_14014b5c0_34 *v7, *v15;
+    uint64_t v8, v9;
+    bool v10, v13;
+    uint8_t v14;
     uint32_t local_24;
     uint64_t local_20;
     uint8_t local_14[4];
@@ -85,49 +86,50 @@ int8_t sub_14014b5c0(struct s_14014b5c0_0 *a1, uint32_t a2)
     v6 = (void *)v3->f0x8_64;
     v7 = (struct s_14014b5c0_34 *)(v5 > -1 ? (v5 - (uint64_t)v2->f0x48_16) * 80 + (uint64_t)v2 : 0);
     if (v5 < 0) {
-        v8 = 0;
+        v8 = (uint64_t)v4 * 12 - 12;
+        v9 = 0;
         for (;;) {
-            v9 = *(uint32_u *)(v6 + v8) == a2;
-            v2 = (struct s_14014b5c0_32 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v9);
-            if (v9) {
+            v10 = *(uint32_u *)(v6 + v9) == a2;
+            v2 = (struct s_14014b5c0_32 *)(((uint64_t)v2 & 0xffffffffffffff00) | (uint8_t)v10);
+            if (v10) {
                 return (uint64_t)v2;
             }
-            if ((uint64_t)v4 * 12 - 12 != v8) {
-                v8 = v8 + 12;
+            if (v8 != v9) {
+                v9 = v9 + 12;
             } else {
                 break;
             }
         }
         return (uint64_t)v2;
     }
-    v10 = v6;
+    v11 = v6 + (uint64_t)v4 * 12;
     do {
-        v11 = *(uint32_u *)v10;
-        v12 = v11 == a2;
-        v13 = v12;
-        if (v12) {
-            return v13;
+        v12 = *(uint32_u *)v6;
+        v13 = v12 == a2;
+        v14 = v13;
+        if (v13) {
+            return v14;
         }
-        v14 = v7;
+        v15 = v7;
         for (;;) {
-            if (v14->f0x1c_32 == v11) {
+            if (v15->f0x1c_32 == v12) {
                 return 1;
             }
-            v15 = v14->f0x46_16;
-            if (v15 < 0) break;
-            if (v14 != NULL) {
-                v14 = (void *)v14 + (v15 - (uint64_t)v14->f0x48_16) * 80;
+            v16 = v15->f0x46_16;
+            if (v16 < 0) break;
+            if (v15 != NULL) {
+                v15 = (void *)v15 + (v16 - (uint64_t)v15->f0x48_16) * 80;
             } else {
                 break;
             }
         }
-        v10 = v10 + 12;
-        v2 = (struct s_14014b5c0_32 *)(uint64_t)v13;
-    } while ((uint64_t)v10 != (uint64_t)v6 + (uint64_t)v4 * 12);
-    return v13;
+        v6 = v6 + 12;
+        v2 = (struct s_14014b5c0_32 *)(uint64_t)v14;
+    } while (v6 != v11);
+    return v14;
 }
 
 uint64_t sub_14014b6f0(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0x7411c912)   != 0 ? (uint64_t)a1 : 0;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x7411c912)   != 0 ? (uint64_t)a1 : 0;
 }

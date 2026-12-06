@@ -18,11 +18,11 @@ void *class_146478270::vf1(void *a2, struct s_14004dc20_0 *a3)
     if (v1 == NULL) {
         v2 = 0;
     } else {
-        v3 = ((uint64_t)(sub_144f3a1d0(v1->f0x9c_32)));
+        v3 = sub_144f3a1d0(v1->f0x9c_32);
         if (v3 == 0) {
             v2 = 0;
         } else {
-            v2 = (uint32_t)sub_140c173e0(((struct s_140407090_0 *)(v3 + 5136)), this->f0x8_32);
+            v2 = (uint32_t)sub_140c173e0(v3 + 5136, this->f0x8_32);
         }
     }
     *(uint32_u *)a2 = v2;

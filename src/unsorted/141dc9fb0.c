@@ -9,9 +9,9 @@
 
 void sub_141dc9fb0(struct s_141dc9fb0_0 *a1, int32_t a2, uint32_t a3)
 {
-    void *v1, *v7, *v8, *v11;
-    uint64_t v2, v3, v4, v5, v6, v10, v12;
-    struct s_1450caf90_0 *v9;
+    void *v1, *v7, *v8, *v9, *v13;
+    uint64_t v2, v3, v4, v5, v6, v11, v12, v14;
+    struct s_1450caf90_0 *v10;
     uint64_t local_50;
     uint64_t local_48;
 
@@ -25,35 +25,37 @@ void sub_141dc9fb0(struct s_141dc9fb0_0 *a1, int32_t a2, uint32_t a3)
         v6 = 16;
         v7 = (void *)(v3 + 16);
         for (;;) {
+            v8 = v7 - 16;
             if ((uint64_t)v7 != 16) {
-                v8 = v1 + v6;
-                *(uint128_t *)(v7 - 16) = *(uint128_t *)(v8 - 16);
-                v9 = *(ptr_u *)v8;
-                *(ptr_u *)v7 = v9;
-                if (v9 != NULL) {
-                    sub_1450caf90(v9, v7);
+                v9 = v1 + v6;
+                *(uint128_t *)v8 = *(uint128_t *)(v9 - 16);
+                v10 = *(ptr_u *)v9;
+                *(ptr_u *)v7 = v10;
+                if (v10 != NULL) {
+                    sub_1450caf90(v10, v7);
                 }
-                *(uint64_u *)(v7 + 8) = *(uint64_u *)(v8 + 8);
+                *(uint64_u *)(v7 + 8) = *(uint64_u *)(v9 + 8);
             }
             v7 = v7 + 32;
             local_50 = (uint64_t)v7;
+            v11 = v6 + 32;
             if (v6 - v5 == -16) break;
-            v6 = v6 + 32;
+            v6 = v11;
         }
     }
     if (a3 != (uint32_t)a2) {
-        v10 = v4 << 5;
-        v11 = (void *)(v3 + v10);
-        v12 = v2 - v10;
+        v12 = v4 << 5;
+        v13 = (void *)(v3 + v12);
+        v14 = v2 - v12;
         do {
-            if (v11 != NULL) {
-                *(uint128_u *)(v11 + 12) = 0;
-                *(uint128_t *)v11 = 0;
-                *(uint32_u *)(v11 + 28) = 0x3f800000;
+            if (v13 != NULL) {
+                *(uint128_u *)(v13 + 12) = 0;
+                *(uint128_t *)v13 = 0;
+                *(uint32_u *)(v13 + 28) = 0x3f800000;
             }
-            v11 = v11 + 32;
-            v12 = v12 - 32;
-        } while (v12 != 0);
+            v13 = v13 + 32;
+            v14 = v14 - 32;
+        } while (v14 != 0);
     }
     sub_145bccd10(v1, a1->f0xa_16);
     a1->f0xa_16 = a2;

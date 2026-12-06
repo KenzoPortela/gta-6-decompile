@@ -20,7 +20,7 @@ extern uint64_t g_149283528;
 int32_t sub_140ddc6b0(uint32_t a1, uint32_t a2, uint8_t a3);
 int16_t sub_140ddc6f0(void *a1, uint16_t a2, uint8_t a3);
 int16_t sub_140ddc700(void *a1, uint16_t a2, uint32_t a3, uint8_t a4);
-int8_t sub_140ddc770(void);
+void sub_140ddc770(void);
 int8_t sub_140ddc7a0(uint16_t a1);
 void sub_140ddc7e0(uint64_t a1);
 

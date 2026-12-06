@@ -21,7 +21,7 @@ struct s_14496c5a0_0;
 struct class_146696f80;
 
 void sub_14496c570(struct s_144e48c60_0 *a1, uint32_t a2);
-void sub_14496c5a0(struct s_14496c5a0_0 *a1);
+void *sub_14496c5a0(struct s_14496c5a0_0 *a1);
 
 #ifdef __cplusplus
 }

@@ -11,10 +11,10 @@ void sub_144486500(void *a1, void *a2, void *a3)
     uint128_t ymm0h;
     v256_t v1;
     int32_t v2;
-    void *v3, *v4, *v14;
+    void *v3, *v4, *v15;
     uint64_t v5, v9;
-    uint8_t v6, v13;
-    uint32_t v7, v8, v12, v15;
+    uint8_t v6, v13, v14;
+    uint32_t v7, v8, v12, v16;
     struct s_144486500_32 *v10;
     uint16_t v11;
     uint8_t local_d8[40];
@@ -45,19 +45,20 @@ void sub_144486500(void *a1, void *a2, void *a3)
         if (v10 == NULL) goto continue_b12;
         v11 = v10->f0x8_16;
         v12 = v8 >> 16;
-        v13 = v10->f0x48_16 != 0;
+        v13 = v11 != 0;
+        v14 = v10->f0x48_16 != 0;
         if (v12 >= v11) goto continue_b12;
-        if (((v11 != 0) | v13) == 0) goto continue_b12;
-        v14 = (void *)v10->f0x0_64;
-        if (v14 == NULL) goto continue_b12;
-        v15 = *(uint32_u *)(v14 + (uint64_t)v12 * 52 + 32);
+        if ((v13 | v14) == 0) goto continue_b12;
+        v15 = (void *)v10->f0x0_64;
+        if (v15 == NULL) goto continue_b12;
+        v16 = *(uint32_u *)(v15 + (uint64_t)v12 * 52 + 32);
         if ((v6 & 1) == 0) {
-            *(uint32_u *)a2 = v15;
+            *(uint32_u *)a2 = v16;
             v6 = 1;
-            v7 = v15;
+            v7 = v16;
         } else {
-            if (v15 != v7) {
-                *(uint32_u *)a3 = v15;
+            if (v16 != v7) {
+                *(uint32_u *)a3 = v16;
                 break;
             }
             v6 = 1;

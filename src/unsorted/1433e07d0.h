@@ -202,7 +202,7 @@ void sub_1433e0c90(void);
 void sub_1433e0d60(struct s_1433e0d60_0 *a1);
 void sub_1433e1220(void);
 void sub_1433e1260(struct s_1433e1260_0 *a1);
-int32_t sub_1433e1bf0(void);
+void sub_1433e1bf0(void);
 void sub_1433e2610(struct s_1433e2610_0 *a1);
 void sub_1433e2650(struct s_1433e2650_0 *a1);
 void sub_1433e2680(struct s_1433e2680_0 *a1);

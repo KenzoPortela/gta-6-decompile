@@ -115,7 +115,7 @@ void sub_141062470(struct s_141062470_0 *a1, void *a2, uint32_t a3);
 void sub_141062660(struct s_141062660_0 *a1, void *a2);
 int32_t sub_141062f50(struct s_141062f50_0 *a1, void *a2);
 int8_t sub_141063a40(void *a1);
-void sub_141063a60(struct s_141063a60_0 *a1, void *a2);
+uint64_t sub_141063a60(struct s_141063a60_0 *a1, void *a2);
 void sub_141063aa0(struct s_141063aa0_0 *a1, void *a2);
 
 #ifdef __cplusplus

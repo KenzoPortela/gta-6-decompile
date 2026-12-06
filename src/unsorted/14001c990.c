@@ -27,8 +27,8 @@ void sub_14001c990(uint64_t a1, void *a2, uint64_t a3, struct s_14001c990_3 *a4,
     uint64_t rdi;
     uint64_t rbx;
     struct s_14001c990_32 *v1;
-    uint64_t v2, v3, v5, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19;
-    uint32_t v4, v6, v7;
+    uint64_t v2, v3, v5, v6, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20;
+    uint32_t v4, v7, v8;
     uint8_t local_128[8];
     uint8_t local_120[72];
     uint8_t local_d8[24];
@@ -69,59 +69,60 @@ void sub_14001c990(uint64_t a1, void *a2, uint64_t a3, struct s_14001c990_3 *a4,
     *(uint32_u *)&local_78[4] = 0;
     v3 = v2 == 0 ? (uint64_t)local_68 : v2;
     v4 = a4->f0x8_32;
+    v5 = (((uint64_t)v4 << 2) + 15) & 0xfffffffffffffff0;
     __chkstk();
-    v5 = (uint64_t)local_128 - ((((uint64_t)v4 << 2) + 15) & 0xfffffffffffffff0);
-    *(uint64_u *)&local_78[8] = v5;
+    v6 = (uint64_t)local_128 - v5;
+    *(uint64_u *)&local_78[8] = v6;
     *(uint32_u *)local_78 = v4;
     *(uint64_u *)local_98 = a4->f0x0_64;
     *(uint32_u *)&local_98[8] = v4;
-    v6 = a6;
+    v7 = a6;
     *(ptr_u *)&local_68[32] = v1;
-    sub_1447b26b0(v1, local_98, local_78, v6);
-    v7 = *(uint32_u *)&local_78[4];
-    if (v7 == 0) {
+    sub_1447b26b0(v1, local_98, local_78, v7);
+    v8 = *(uint32_u *)&local_78[4];
+    if (v8 == 0) {
         if (*(uint32_u *)(a5 + 8) == 0) goto L_b15;
         if (v2 == 0) {
             __chkstk();
-            *(uint64_u *)&local_68[8] = v5;
+            *(uint64_u *)&local_68[8] = v6;
             *(uint32_u *)local_68 = 0;
         }
     } else if (v2 == 0) {
-        if (v7 < 14) {
-            v8 = 1;
+        if (v8 < 14) {
+            v9 = 1;
         } else {
-            v9 = mulhi_u64((uint64_t)v7 * 100 + 86, 0x2f149902f149903) - 1;
-            v10 = (v9 >> 1) | v9;
-            v11 = (v10 >> 2) | v10;
-            v12 = (v11 >> 4) | v11;
-            v13 = (v12 >> 8) | v12;
-            v14 = (v13 >> 16) | v13;
-            v8 = (((v14 >> 32) | v14) + 1) >> 4;
+            v10 = mulhi_u64((uint64_t)v8 * 100 + 86, 0x2f149902f149903) - 1;
+            v11 = (v10 >> 1) | v10;
+            v12 = (v11 >> 2) | v11;
+            v13 = (v12 >> 4) | v12;
+            v14 = (v13 >> 8) | v13;
+            v15 = (v14 >> 16) | v14;
+            v9 = (((v15 >> 32) | v15) + 1) >> 4;
         }
-        v15 = v8 * 1296;
+        v16 = v9 * 1296;
         __chkstk();
-        v5 = v5 - v15;
-        *(uint64_u *)&local_68[8] = v5;
-        *(uint32_u *)local_68 = v8;
-        v16 = 0;
+        v6 = v6 - v16;
+        *(uint64_u *)&local_68[8] = v6;
+        *(uint32_u *)local_68 = v9;
+        v17 = 0;
         do {
-            *(uint64_u *)(v5 + v16) = 0x8080808080808080;
-            *(uint64_u *)((void *)(v5 + v16) + 8) = 0x8080808080808080;
-            v16 = v16 + 1296;
-        } while (v15 != v16);
+            *(uint64_u *)(v6 + v17) = 0x8080808080808080;
+            *(uint64_u *)((void *)(v6 + v17) + 8) = 0x8080808080808080;
+            v17 = v17 + 1296;
+        } while (v16 != v17);
     }
-    v17 = *(uint64_u *)&local_78[8];
-    *(uint64_u *)local_88 = v17;
-    *(uint32_u *)&local_88[8] = v7;
-    v18 = v5 - 16;
-    *(ptr_u *)v18 = local_88;
-    sub_14535e670(a2, a3, v6, v3, __unset(stack_28));
-    v19 = a7;
-    *(uint32_u *)v18 = v7;
-    *(uint64_u *)(v5 - 24) = v17;
-    *(uint64_u *)(v5 - 32) = v3;
-    sub_144bb7860(a2, a3, v6, v19, __unset(stack_28), __unset(stack_30), __unset(stack_38));
-    sub_1447b2d20(*(uint64_u *)&local_68[32], v6, local_78);
+    v18 = *(uint64_u *)&local_78[8];
+    *(uint64_u *)local_88 = v18;
+    *(uint32_u *)&local_88[8] = v8;
+    v19 = v6 - 16;
+    *(ptr_u *)v19 = local_88;
+    sub_14535e670(a2, a3, v7, v3, __unset(stack_28));
+    v20 = a7;
+    *(uint32_u *)v19 = v8;
+    *(uint64_u *)(v6 - 24) = v18;
+    *(uint64_u *)(v6 - 32) = v3;
+    sub_144bb7860(a2, a3, v7, v20, __unset(stack_28), __unset(stack_30), __unset(stack_38));
+    sub_1447b2d20(*(uint64_u *)&local_68[32], v7, local_78);
 L_b15:
     sub_144f84200(local_68);
     sub_144e3f350(local_d8);

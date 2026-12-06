@@ -503,8 +503,8 @@ void sub_143c41f70(uint64_t a1, struct s_143c41f70_1 *a2, void *a3)
                 v12->f0x8_32 = 2;
                 sub_143c42f40((void *)v12 + 8, local_620);
             }
-            sub_145a4b960(local_620);
             v11 = (void *)v11 + 1512;
+            sub_145a4b960(local_620);
             v12 = (void *)v12 + 1512;
             a3 = (void *)local_648;
             v4 = (void *)v4 + 1512;

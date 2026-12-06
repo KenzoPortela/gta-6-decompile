@@ -17,7 +17,7 @@ void sub_1422da100(void *a1, struct s_1422da100_1 *a2)
 
 void sub_1422da140(struct s_1422da180_0 *a1, void *a2)
 {
-    if ((uint8_t)VCALL(a2, 19)(a2)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 19))(a2)   == 0) {
         sub_1422da260(a1, a2); return;
     }
     sub_1422da180(a1, a2); return;
@@ -28,6 +28,7 @@ void sub_1422da180(struct s_1422da180_0 *a1, void *a2)
     uint32_t v1;
     struct s_1422bdf20_0 *v2, *v5;
     uint64_t v3, v4, v6, v7, v8;
+    void *v9;
     uint64_t local_58;
     uint8_t local_50[16];
 
@@ -61,16 +62,19 @@ void sub_1422da180(struct s_1422da180_0 *a1, void *a2)
             v3 = v3 - 16;
         } while (v3 != 0);
     }
+    v9 = (void *)a1 + 24;
     sub_1422da290(local_50, a2);
-    sub_1422be570((void *)a1 + 24, local_50);
+    sub_1422be570(v9, local_50);
     return;
 }
 
 void sub_1422da260(void *a1, void *a2)
 {
+    void *v1;
     uint8_t local_20[16];
 
+    v1 = a1 + 8;
     sub_1422da290(local_20, a2);
-    sub_1422be570(a1 + 8, local_20);
+    sub_1422be570(v1, local_20);
     return;
 }

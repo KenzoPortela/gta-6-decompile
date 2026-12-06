@@ -8,7 +8,8 @@
 struct s_140b7ff00_0 *sub_140b7ff00(struct s_140b7ff00_0 *a1, void *a2)
 {
     uint32_t v1;
-    v256_t v2, v3, v4, v5, v6, v7;
+    uint64_t v2;
+    v256_t v3, v4, v5, v6, v7, v8;
     uint8_t local_538[40];
     uint8_t local_510[1256];
 
@@ -31,26 +32,27 @@ struct s_140b7ff00_0 *sub_140b7ff00(struct s_140b7ff00_0 *a1, void *a2)
         a1->f0x50_64 = 256;
         v1 = *(uint32_u *)&local_538[36];
         if (v1 != 0) {
+            v2 = (uint64_t)v1 << 2;
             if (v1 >= 257) {
                 a1->f0x50_32 = v1;
             }
-            memcpy((void *)a1 + 88, local_510, (uint64_t)v1 << 2);
+            memcpy((void *)a1 + 88, local_510, v2);
             a1->f0x54_32 = v1;
         }
-        v2 = *(v256_u *)&local_510[1024];
-        v3 = *(v256_u *)&local_510[1056];
-        v4 = *(v256_u *)&local_510[1088];
+        v3 = *(v256_u *)&local_510[1024];
+        v4 = *(v256_u *)&local_510[1056];
+        v5 = *(v256_u *)&local_510[1088];
         *(v256_u *)((void *)a1 + 1189) = *(v256_u *)&local_510[1101];
-        *(v256_u *)((void *)a1 + 1176) = v4;
-        *(v256_u *)((void *)a1 + 1144) = v3;
-        *(v256_u *)((void *)a1 + 1112) = v2;
-        v5 = *(v256_u *)&local_510[1144];
-        v6 = *(v256_u *)&local_510[1176];
-        v7 = *(v256_u *)&local_510[1224];
+        *(v256_u *)((void *)a1 + 1176) = v5;
+        *(v256_u *)((void *)a1 + 1144) = v4;
+        *(v256_u *)((void *)a1 + 1112) = v3;
+        v6 = *(v256_u *)&local_510[1144];
+        v7 = *(v256_u *)&local_510[1176];
+        v8 = *(v256_u *)&local_510[1224];
         *(v256_u *)((void *)a1 + 1296) = *(v256_u *)&local_510[1208];
-        *(v256_u *)((void *)a1 + 1232) = v5;
-        *(v256_u *)((void *)a1 + 1264) = v6;
-        *(v256_u *)((void *)a1 + 1312) = v7;
+        *(v256_u *)((void *)a1 + 1232) = v6;
+        *(v256_u *)((void *)a1 + 1264) = v7;
+        *(v256_u *)((void *)a1 + 1312) = v8;
     }
     a1->f0x30_64 = (uint64_t)a1 + 1232;
     a1->f0x8b8_64 = 0;

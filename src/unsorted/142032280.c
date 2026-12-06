@@ -40,8 +40,8 @@ void sub_142032280(struct s_142032280_0 *a1, struct s_142032280_1 *a2)
                             }
                         }
                         v7 = v7 + 1;
-                        if (v7 >= (uint64_t)v5) goto L_b7;
                         v6 = v6 + 112;
+                        if (v7 >= (uint64_t)v5) goto L_b7;
                     }
                 }
                 if (v4 == NULL) goto L_b7;

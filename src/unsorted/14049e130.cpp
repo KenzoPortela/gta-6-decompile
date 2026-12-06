@@ -15,7 +15,8 @@ uint64_t class_146645380::vf4()
     }
     v2 = this->f0x10_32;
     if (v2 == 2) {
-        return VCALL(v1, 3)(v1, 0);
+        v3 = 0;
+        return VCALL(v1, 3)(v1, v3);
     }
     if (v2 == 1) {
         v3 = 2;

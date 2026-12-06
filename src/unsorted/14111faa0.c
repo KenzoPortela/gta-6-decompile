@@ -38,7 +38,7 @@ void sub_14111faa0(struct class_1466236e8 *a1)
             return;
         }
     }
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 24);
     a1->f0x78_64 = 0;
     return;
 }

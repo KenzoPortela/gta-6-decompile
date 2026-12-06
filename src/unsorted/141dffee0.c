@@ -16,7 +16,7 @@ void sub_141dffee0(struct s_141dffee0_0 *a1, struct class_1463dd760 *a2)
     v3 = v2 + 1;
     a1->f0x8_16 = v3;
     *(ptr_u *)(v1 + (v2 << 3)) = a2;
-    v4 = (void *)a1 + ((int64_t)(int32_t)a2->vt->vf2(a2, v3)   << 4);
+    v4 = (void *)a1 + ((int64_t)((int32_t (*)(FD_ANYARGS))a2->vt->vf2)(a2, v3)   << 4);
     v5 = v4 + 16;
     v6 = v4 + 20;
     v7 = *(uint32_u *)v6;

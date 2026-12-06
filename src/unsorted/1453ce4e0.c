@@ -40,7 +40,7 @@ void sub_1453ce4e0(uint64_t a1, uint64_t a2, uint64_t a3, uint128_t a4)
         v10 = *(ptr_u *)v9;
         v11 = *(uint64_u *)(v10 + 64);
         if (v11 != (uint64_t)sub_1453ce610) {
-            if ((uint8_t)((fn_t)v11)(v9, v8)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v11))(v9, v8)   != 0) {
                 a4 = __clobbered_xmm3;
                 goto L_b15;
             }

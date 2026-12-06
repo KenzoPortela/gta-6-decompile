@@ -20,7 +20,7 @@ int32_t sub_140f43080(struct s_140f43080_0 *a1)
         for (;;) {
             v3 = (void *)VCALL(a1, 2)(a1, v1);
             v4 = *(ptr_u *)v3;
-            v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | (uint8_t)VTCALL(v4, 6)(v3, v4));
+            v2 = (v2 & 0xffffffffffffff00) | ((uint8_t)v2 | ((uint8_t (*)(FD_ANYARGS))VTCALL(v4, 6))(v3, v4));
             v5 = v1 + 1;
             if (v5 >= a1->f0x8_32) {
                 return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);

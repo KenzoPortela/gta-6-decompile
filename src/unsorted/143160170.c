@@ -37,7 +37,7 @@ int32_t sub_143160170(struct s_143160170_0 *a1, uint32_t a2, void *a3)
         v3 = (struct s_143160170_33 *)local_30;
         if (v3 == NULL) {
             v2 = 0;
-        } else if ((uint32_t)VCALL(v3, 6)(v3)   != 2) {
+        } else if (((uint32_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3)   != 2) {
             v2 = 0;
         } else {
             v3->f0x100_8 = 1;
@@ -49,7 +49,7 @@ int32_t sub_143160170(struct s_143160170_0 *a1, uint32_t a2, void *a3)
                 sub_140240750(v1, &local_30, v4, 1, 0);
                 v5 = (struct s_143160170_34 *)local_30;
                 if (v5 != NULL) {
-                    if ((uint32_t)VCALL(v5, 6)(v5)   == 39) {
+                    if (((uint32_t (*)(FD_ANYARGS))VCALL(v5, 6))(v5)   == 39) {
                         v5->f0x100_8 = 1;
                         *(uint8_t *)a3 = v5->f0x11a_8;
                     }

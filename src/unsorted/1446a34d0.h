@@ -23,9 +23,9 @@ struct s_1400016d0_33;
 
 void class_146662910__vf9(uint64_t a1, uint64_t a2, void *a3);
 void *class_146662910__vf13(uint64_t a1, void *a2);
-void class_146662910__vf16(uint64_t a1, struct s_1446a3a00_1 *a2, uint8_t a3);
-void sub_1446a3a60(struct s_1446a3a60_0 *a1);
-void sub_1446a3ad0(struct s_1446a3ad0_0 *a1);
+uint64_t class_146662910__vf16(uint64_t a1, struct s_1446a3a00_1 *a2, uint8_t a3);
+uint64_t sub_1446a3a60(struct s_1446a3a60_0 *a1);
+uint64_t sub_1446a3ad0(struct s_1446a3ad0_0 *a1);
 
 #ifdef __cplusplus
 }

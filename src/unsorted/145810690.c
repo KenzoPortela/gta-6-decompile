@@ -61,7 +61,7 @@ int32_t sub_145810700(struct class_1463c9590 *a1)
     if ((v4 >> 20) & 1) {
         return v2;
     }
-    if ((uint8_t)VCALL(v1, 19)(v1)   != 0 && (v3->f0x52_8 & 0x20) != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 19))(v1)   != 0 && (v3->f0x52_8 & 0x20) != 0) {
         return v2;
     }
     return 0;

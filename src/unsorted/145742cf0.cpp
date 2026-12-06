@@ -27,7 +27,7 @@
 #include "unsorted/145d27aa0.h"
 #include "unsorted/145d27ab0.h"
 
-void sub_145742cf0(void)
+uint64_t sub_145742cf0(void)
 {
     uint64_t v1;
 
@@ -51,7 +51,7 @@ void sub_145742cf0(void)
     *(uint128_u *)&g_14aaf4038 = 0;
     *(uint128_u *)&g_14aaf4050 = 0;
     *(uint8_t *)&g_14aaf4060 = 255;
-    sub_14120a4f0(((struct s_14038f2e0_39 *)(&g_14aaf4008)), 0, 0);
+    sub_14120a4f0(&g_14aaf4008, 0, 0);
     *(uint64_u *)&g_147f039e8 = 0;
     *(uint64_u *)&g_147f03a38 = 0;
     *(uint64_u *)&g_147f03a58 = 0;
@@ -244,5 +244,5 @@ void sub_145742cf0(void)
     *(ptr_u *)&g_147f03fc0 = (void *)&g_147f03fa8;
     *(ptr_u *)&g_147f03fd0 = (void *)&g_147f03fb8;
     *(ptr_u *)&g_14abce390 = (void *)&g_147f03fc8;
-    return;
+    return (uint64_t)&g_147f03fa8;
 }

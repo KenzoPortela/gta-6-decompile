@@ -8,7 +8,7 @@
 #include "unsorted/1451cd980.h"
 #include "unsorted/1456e7ce0.h"
 
-void sub_1451cd9b0(struct s_1451cd9b0_0 *a1)
+uint64_t sub_1451cd9b0(struct s_1451cd9b0_0 *a1)
 {
     uint64_t rax;
     uint64_t v1, v3, v4, v5, v6;
@@ -41,10 +41,12 @@ void sub_1451cd9b0(struct s_1451cd9b0_0 *a1)
     }
     v5 = *(uint64_u *)(v2 + 16);
     if ((uint8_t)v4 == 0 || a1->f0x58_64 != 0) {
-        if ((uint32_t)((fn_t)v5)(a1)   != 2) {
+        v6 = ((fn_t)v5)(a1);
+        if ((uint32_t)v6 != 2) {
             sub_140309be0(a1);
-            if ((uint32_t)VCALL(a1, 2)(a1)   == 2) {
-                sub_141484dd0(a1); return;
+            v6 = VCALL(a1, 2)(a1);
+            if ((uint32_t)v6 == 2) {
+                return sub_141484dd0(a1);
             }
         }
     } else {
@@ -54,8 +56,8 @@ void sub_1451cd9b0(struct s_1451cd9b0_0 *a1)
             v6 = sub_1451cd970(a1);
         }
         if ((uint32_t)v6 != 2) {
-            VCALL(a1, 9)(a1); return;
+            return VCALL(a1, 9)(a1);
         }
     }
-    return;
+    return v6;
 }

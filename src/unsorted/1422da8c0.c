@@ -27,23 +27,20 @@ int8_t sub_1422da8c0(struct s_142a7d660_0 *a1, void *a2, uint128_t a3, uint64_t 
     return a1 != NULL;
 }
 
-uint128_t sub_1422da8f0(struct s_1422da8f0_0 *a1, void *a2, uint32_t a3)
+void sub_1422da8f0(struct s_1422da8f0_0 *a1, void *a2, uint32_t a3)
 {
-    uint128_t v1;
-    uint32_t v2;
+    uint32_t v1;
 
     if (a1->f0x350_32 == 0) {
         *(uint128_t *)((void *)a1 + 816) = *(uint128_t *)((void *)a1 + 768);
-        v1 = *(uint128_t *)a2;
-        *(uint128_t *)((void *)a1 + 832) = v1;
-        v2 = *(uint32_u *)&g_14ab73138;
-        a1->f0x350_32 = v2 + (v2 == 0);
+        *(uint128_t *)((void *)a1 + 832) = *(uint128_t *)a2;
+        v1 = *(uint32_u *)&g_14ab73138;
+        a1->f0x350_32 = v1 + (v1 == 0);
     } else {
-        v1 = *(uint128_t *)a2;
-        *(uint128_t *)((void *)a1 + 832) = v1;
+        *(uint128_t *)((void *)a1 + 832) = *(uint128_t *)a2;
     }
     a1->f0x478_32 = a3;
-    return v1;
+    return;
 }
 
 int8_t sub_1422da940(struct s_1422da940_0 *a1, void *a2)
@@ -66,16 +63,17 @@ int8_t sub_1422da940(struct s_1422da940_0 *a1, void *a2)
 
 __regs_t sub_1422da980(struct s_1422da980_0 *a1, uint64_t a2, uint32_t a3)
 {
-    uint128_t v1;
-    uint64_t v2;
+    uint64_t v1, v3;
+    uint128_t v2;
 
     sub_1422da9e0((void *)a1 + 972, a2);
+    v1 = ((uint64_t)(uint32_t)a2 & 0xffffffffffffff00) | ((uint8_t)a2 ^ 3);
     sub_142a7eab0(a1->f0x1c0_64, a1->f0x3cc_8);
-    ((void (*)(FD_ANYARGS))sub_1422c6c00)(a1, ((uint64_t)(uint32_t)a2 & 0xffffffffffffff00) | ((uint8_t)a2 ^ 3), a3,   &v1,   &v2);
+    sub_1422c6c00(a1, v1, a3,   &v2,   &v3);
     if ((uint8_t)a3 == 0) {
         return __tailcall(sub_142a7eac0(a1->f0x1c0_64, 1));
     }
-    return __regs(  v2,   v1);
+    return __regs(  v3,   v2);
 }
 
 void sub_1422da9e0(void *a1, uint8_t a2)
@@ -278,10 +276,10 @@ int32_t sub_1422daf20(struct s_1422daf20_0 *a1, uint128_t a2, void *a3)
 
 int32_t sub_1422daf90(struct s_1422daf90_0 *a1, float a2, void *a3)
 {
-    uint64_t v1, v2;
-    float v3, v4, v6, v7, v9, v10, v11, v12;
-    bool v5;
-    uint128_t v8;
+    uint64_t v1, v2, v5, v7;
+    float v3, v4, v8, v9, v11, v12, v13, v14;
+    bool v6;
+    uint128_t v10;
     uint64_t local_60;
 
     if (a1->f0x1c0_64 == 0) {
@@ -290,16 +288,18 @@ int32_t sub_1422daf90(struct s_1422daf90_0 *a1, float a2, void *a3)
         v2 = *(uint128_t *)a3;
         v3 = a1->f0x314_f32;
         v4 = a2 * *(float_u *)&g_14ab73144;
-        v5 = a2 > 0.0f;
-        v6 = a1->f0x39c_f32;
-        v7 = *(float_u *)(a1->f0x3cc_8 != 0 ? (uint64_t)a1 + 976 : (uint64_t)a1 + 928);
-        v8 = sub_140427cb0(v_select32x4((uint128_t)(uint32_t)-(int32_t)(v7 == v6), u128(0x3f8000003f800000, 0x3f8000003f800000), (uint128_t)as_u32((v3 - v6) / (v7 - v6))), *(uint32_u *)(v5 ? (uint64_t)a1 + 944 : (uint64_t)a1 + 956));
-        v9 = *(float_u *)(!(a2 > 0.0f) ? (uint64_t)a1 + 948 : (uint64_t)a1 + 936);
-        v10 = f32_fma(as_f32((uint32_t)v8), *(float_u *)(v5 ? (uint64_t)a1 + 940 : (uint64_t)a1 + 952) - v9, v9);
-        v11 = a1->f0x3a4_f32;
+        v5 = !(a2 > 0.0f) ? (uint64_t)a1 + 948 : (uint64_t)a1 + 936;
+        v6 = a2 > 0.0f;
+        v7 = v6 ? (uint64_t)a1 + 940 : (uint64_t)a1 + 952;
+        v8 = a1->f0x39c_f32;
+        v9 = *(float_u *)(a1->f0x3cc_8 != 0 ? (uint64_t)a1 + 976 : (uint64_t)a1 + 928);
+        v10 = sub_140427cb0(v_select32x4((uint128_t)(uint32_t)-(int32_t)(v9 == v8), u128(0x3f8000003f800000, 0x3f8000003f800000), (uint128_t)as_u32((v3 - v8) / (v9 - v8))), *(uint32_u *)(v6 ? (uint64_t)a1 + 944 : (uint64_t)a1 + 956));
+        v11 = *(float_u *)v5;
+        v12 = f32_fma(as_f32((uint32_t)v10), *(float_u *)v7 - v11, v11);
+        v13 = a1->f0x3a4_f32;
         local_60 = v2;
-        v12 = f32_fma(v4, v10, v3);
-        v1 = sub_1422dab80(a1, v_select32x4((uint128_t)(uint32_t)-(int32_t)(v12 < v11), (uint128_t)as_u32(v11), (uint128_t)as_u32(f32_min_x86(v7, v12))), &local_60);
+        v14 = f32_fma(v4, v12, v3);
+        v1 = sub_1422dab80(a1, v_select32x4((uint128_t)(uint32_t)-(int32_t)(v14 < v13), (uint128_t)as_u32(v13), (uint128_t)as_u32(f32_min_x86(v9, v14))), &local_60);
     }
     return v1;
 }

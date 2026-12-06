@@ -5,7 +5,7 @@
 #include "unsorted/14059d960.h"
 #include "unsorted/1459427c0.h"
 
-void *sub_141d1a310(struct s_141d1a310_0 *a1, void *a2)
+void sub_141d1a310(struct s_141d1a310_0 *a1, void *a2)
 {
     void *v1, *v6, *v13, *v14, *v22;
     struct s_141d1a310_0 *v2, *v3, *v18;
@@ -16,10 +16,10 @@ void *sub_141d1a310(struct s_141d1a310_0 *a1, void *a2)
     struct s_141d1a310_32 *v12, *v19;
 
     if (a1 == a2) {
-        return a2;
+        return;
     }
     if ((void *)&a1->f0x18_32 == a2) {
-        return a2;
+        return;
     }
     v1 = (void *)a1 + 8;
     v2 = a1;
@@ -48,16 +48,14 @@ void *sub_141d1a310(struct s_141d1a310_0 *a1, void *a2)
                 v14 = (void *)a1 + 16;
                 goto continue_b9;
             }
-            v15 = v12->f0x8_32;
-            v12->f0x8_32 = v15 - 1;
+            v15 = atomic_add32((uint64_t)&v12->f0x8_32, 0xffffffff);
             if (v15 != 1) {
                 v13 = v1;
                 v14 = (void *)a1 + 16;
                 goto continue_b9;
             }
             VCALL(v12, 1)(v12);
-            v16 = v12->f0xc_32;
-            v12->f0xc_32 = v16 - 1;
+            v16 = atomic_add32((uint64_t)&v12->f0xc_32, 0xffffffff);
             if (v16 != 1) {
                 v13 = v1;
                 v14 = (void *)a1 + 16;
@@ -73,12 +71,10 @@ void *sub_141d1a310(struct s_141d1a310_0 *a1, void *a2)
                 v18->f0x0_32 = v17;
                 v19 = (struct s_141d1a310_32 *)v18->f0x10_64;
                 if (v19 == NULL) goto continue_b7;
-                v20 = v19->f0x8_32;
-                v19->f0x8_32 = v20 - 1;
+                v20 = atomic_add32((uint64_t)&v19->f0x8_32, 0xffffffff);
                 if (v20 != 1) goto continue_b7;
                 VCALL(v19, 1)(v19);
-                v21 = v19->f0xc_32;
-                v19->f0xc_32 = v21 - 1;
+                v21 = atomic_add32((uint64_t)&v19->f0xc_32, 0xffffffff);
                 if (v21 == 1) {
                     VCALL(v19, 2)(v19);
                 }
@@ -96,15 +92,13 @@ void *sub_141d1a310(struct s_141d1a310_0 *a1, void *a2)
                 v14 = (void *)v18 + 16;
                 goto continue_b9;
             }
-            v23 = v12->f0x8_32;
-            v12->f0x8_32 = v23 - 1;
+            v23 = atomic_add32((uint64_t)&v12->f0x8_32, 0xffffffff);
             if (v23 != 1) {
                 v14 = (void *)v18 + 16;
                 goto continue_b9;
             }
             VCALL(v12, 1)(v12, v17);
-            v24 = v12->f0xc_32;
-            v12->f0xc_32 = v24 - 1;
+            v24 = atomic_add32((uint64_t)&v12->f0xc_32, 0xffffffff);
             if (v24 != 1) {
                 v14 = (void *)v18 + 16;
                 goto continue_b9;
@@ -124,5 +118,5 @@ void *sub_141d1a310(struct s_141d1a310_0 *a1, void *a2)
             break;
         }
     }
-    return a2;
+    return;
 }

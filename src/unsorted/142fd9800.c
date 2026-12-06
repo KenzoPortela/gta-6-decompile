@@ -39,6 +39,7 @@ int32_t sub_142fd9800(struct s_142fd9800_0 *a1, void *a2)
         v6 = v4->f0x614_8;
         v7 = sub_140c04880(v4);
         v8 = (uint8_t)v7 & v6;
+        v4 = (struct s_142fd9800_34 *)((v7 & 0xffffffffffffff00) | v8);
         if (v8 == 1) {
             a1->f0x80_32 = v5;
             return (v7 & 0xffffffffffffff00) | 1;
@@ -47,7 +48,6 @@ int32_t sub_142fd9800(struct s_142fd9800_0 *a1, void *a2)
             a1->f0x80_32 = 0;
             return 0;
         }
-        v4 = (struct s_142fd9800_34 *)((v7 & 0xffffffffffffff00) | v8);
     }
     v9 = a1->f0x80_32;
     if (v9 == 0) {

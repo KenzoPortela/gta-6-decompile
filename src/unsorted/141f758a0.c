@@ -4,7 +4,7 @@
 #include "unsorted/140a618e0.h"
 #include "unsorted/144f97130.h"
 
-int32_t sub_141f758a0(void)
+void sub_141f758a0(void)
 {
     struct s_141f758a0_32 *v1;
     uint128_t v2, v10, v11, v13;
@@ -52,5 +52,5 @@ int32_t sub_141f758a0(void)
     *(uint64_u *)&g_1475e6f50 = 0x61000;
     *(ptr_u *)&g_1475e6f60 = v1;
     *(uint64_u *)&g_1475e6f68 = 0;
-    return 0;
+    return;
 }

@@ -20,8 +20,8 @@ struct s_1415846a0_0;
 struct s_1401ec2b0_35;
 
 struct s_1415845d0_0 *sub_1415845d0(struct s_1415845d0_0 *a1, struct s_141584710_1 *a2, void *a3);
-uint128_t sub_1415846a0(struct s_1415846a0_0 *a1, void *a2, void *a3);
-uint128_t sub_141584710(struct s_141584710_0 *a1, struct s_141584710_1 *a2, void *a3);
+void sub_1415846a0(struct s_1415846a0_0 *a1, void *a2, void *a3);
+void sub_141584710(struct s_141584710_0 *a1, struct s_141584710_1 *a2, void *a3);
 
 #ifdef __cplusplus
 }

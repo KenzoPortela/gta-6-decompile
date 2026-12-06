@@ -27,7 +27,7 @@ struct s_143e508f0_0;
 struct s_143e50a60_0;
 struct s_143e50aa0_0;
 
-void sub_143e509b0(void);
+struct s_143e50a60_0 *sub_143e509b0(void);
 void sub_143e509e0(uint64_t a1, struct s_143e50a60_0 *a2);
 void sub_143e509f0(uint64_t a1, struct s_143e509f0_1 *a2);
 struct s_143e50a60_0 *sub_143e50a60(struct s_143e50a60_0 *a1);

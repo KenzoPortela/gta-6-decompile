@@ -24,27 +24,28 @@ void sub_1458d6420(void *a1, uint8_t a2, uint8_t a3)
 
 void sub_1458d6470(void *a1, void *a2)
 {
-    uint32_t v1, v6, v7;
-    void *v2, *v5;
-    uint64_t v3;
-    uint8_t v4;
+    uint32_t v1, v2, v7, v8;
+    void *v3, *v6;
+    uint64_t v4;
+    uint8_t v5;
 
     v1 = *(uint32_u *)&g_14a922e0c;
     if (v1 == *(uint32_u *)&g_14a922e08) {
-        sub_1458d64f0((v1 > 1 ? v1 >> 1 : 1) + v1);
+        v2 = v1 >> 1;
+        sub_1458d64f0((v1 > 1 ? v2 : 1) + v1, (uint8_t)v2);
     }
-    v2 = *(ptr_u *)&g_14a922e18;
-    v3 = *(uint32_u *)&g_14a922e14;
-    if (v2 != NULL) {
-        v4 = *(uint8_t *)a2;
-        v5 = v2 + v3 * 20;
-        *(uint128_u *)v5 = *(uint128_u *)a1;
-        *(uint8_t *)(v5 + 16) = v4;
-        v3 = *(uint32_u *)&g_14a922e14;
+    v3 = *(ptr_u *)&g_14a922e18;
+    v4 = *(uint32_u *)&g_14a922e14;
+    if (v3 != NULL) {
+        v5 = *(uint8_t *)a2;
+        v6 = v3 + v4 * 20;
+        *(uint128_u *)v6 = *(uint128_u *)a1;
+        *(uint8_t *)(v6 + 16) = v5;
+        v4 = *(uint32_u *)&g_14a922e14;
     }
-    v6 = *(uint32_u *)&g_14a922e08;
-    v7 = (uint32_t)v3 + 1;
-    *(uint32_u *)&g_14a922e14 = v7 - (v7 >= v6 ? v6 : 0);
+    v7 = *(uint32_u *)&g_14a922e08;
+    v8 = (uint32_t)v4 + 1;
+    *(uint32_u *)&g_14a922e14 = v8 - (v8 >= v7 ? v7 : 0);
     *(uint32_u *)&g_14a922e0c = *(uint32_u *)&g_14a922e0c + 1;
     return;
 }

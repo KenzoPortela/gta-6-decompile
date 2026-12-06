@@ -22,7 +22,7 @@ void sub_1457f5ae0(void)
     sub_1457f5c50(*(uint64_u *)&g_14a9b3e18);
     sub_1419ac510(*(uint64_u *)&g_14a9b3e18);
     sub_1419ad070(*(uint64_u *)&g_14a9b3e18);
-    v1 = (struct s_1419acca0_0 *)sub_144d9c160(192);
+    v1 = (struct s_1419acca0_0 *)sub_144d9c160(192, 8);
     v2 = (void *)v1 + 32;
     *(v256_u *)v1 = v256(0, 0, 0, 0);
     *(v256_u *)v2 = v256(0, 0, 0, 0);

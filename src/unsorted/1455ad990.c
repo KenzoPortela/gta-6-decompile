@@ -15,9 +15,8 @@ void sub_1455ad990(void *a1, void *a2)
             v3 = (uint64_t)a1 + (v2 << 2) + 8;
             if (*(uint32_u *)v3 != (uint32_t)v1) break;
             v4 = v1 + 1;
-            v5 = *(uint32_u *)a1;
+            v5 = atomic_cas32((uint64_t)a1, (uint32_t)v1, v4);
             v6 = (uint32_t)v1 == v5;
-            *(uint32_u *)a1 = v6 ? v4 : v5;
             v7 = v6 ? (uint64_t)(uint32_t)v1 : (uint64_t)v5;
             if ((uint32_t)v1 == (uint32_t)v7) {
                 *(ptr_u *)(a1 + (v2 << 3) + 264) = a2;

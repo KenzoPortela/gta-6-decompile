@@ -62,17 +62,17 @@ void sub_145929400(struct class_1463cd5f0 *a1, struct s_145929400_1 *a2)
     return;
 }
 
-int8_t sub_1459295c0(struct s_1459295c0_0 *a1, void *a2, void *a3, void *a4)
+void sub_1459295c0(struct s_1459295c0_0 *a1, void *a2, void *a3, void *a4)
 {
     *(uint128_t *)((void *)a1 + 96) = *(uint128_t *)a2;
     a1->f0xd8_8 = 1;
     a1->f0x70_64 = *(uint64_u *)a4;
     a1->f0x78_64 = *(uint64_u *)a3;
     a1->f0xd9_8 = 1;
-    return 1;
+    return;
 }
 
-int32_t sub_1459295f0(uint32_t a1, void *a2, struct s_1459295f0_2 *a3)
+void sub_1459295f0(uint32_t a1, void *a2, struct s_1459295f0_2 *a3)
 {
     *(uint64_u *)a2 = 0;
     a3->f0x0_64 = 0;
@@ -87,5 +87,5 @@ int32_t sub_1459295f0(uint32_t a1, void *a2, struct s_1459295f0_2 *a3)
     if (!((a1 >> 27) & 1)) {
         a3->f0x3_8 = a3->f0x3_8 | 4;
     }
-    return 0;
+    return;
 }

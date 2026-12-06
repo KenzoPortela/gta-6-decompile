@@ -23,7 +23,7 @@ int8_t class_1461b0dc0__vf1(uint64_t a1, void *a2);
 void *class_1461b0dc0__vf2(uint64_t a1, void *a2);
 int32_t sub_1422f32b0(void);
 void *sub_1422f3500(struct s_1422f3500_0 *a1, void *a2);
-void sub_1422f3550(void *a1, uint64_t a2);
+uint64_t sub_1422f3550(void *a1, uint64_t a2);
 void sub_1422f3570(void *a1);
 
 #ifdef __cplusplus

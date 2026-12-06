@@ -7,7 +7,7 @@
 #include "unsorted/1451e8d80.h"
 #include "unsorted/14536b740.h"
 
-uint128_t sub_14496d0b0(struct class_146696f80 *a1, void *a2, uint32_t a3, uint64_t a4)
+void sub_14496d0b0(struct class_146696f80 *a1, void *a2, uint32_t a3, uint64_t a4)
 {
     uint128_t v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20,
         v21, v22, v23, v24, v25;
@@ -43,14 +43,15 @@ uint128_t sub_14496d0b0(struct class_146696f80 *a1, void *a2, uint32_t a3, uint6
     v25 = (uint32_t)v_fcmp_olt32x4(0, v7);
     *(uint128_t *)a2 = v_select32x4(v_shuffle32x4(v25, v25, 0, 0, 0, 0), v_fmul32x4(v_shuffle32x4(v15, v15, 3, 3, 7, 7), v_shuffle32x4(v14, v8, 0, 1, 2, 7)), v_select32x4(v_fcmp_olt32x4(v22, v17) & v_fcmp_olt32x4(v24, v17), v_fmul32x4(v_shuffle32x4(v15, v15, 2, 2, 6, 6), v_shuffle32x4(v_shuffle32x4(v13, v14, 1, 0, 6, 6), v8, 0, 1, 6, 3)), v_select32x4(v_fcmp_olt32x4(v22, v24), v_fmul32x4(v_shuffle32x4(v15, v15, 1, 1, 5, 5), v_shuffle32x4(v_shuffle64x2(v19, v19, 1, 2), v8, 0, 5, 2, 3)), v_fmul32x4(v_shuffle32x4(v20, v20, 0, 0, 0, 0), v_shuffle32x4(v_shuffle32x4(v18, v18, 0, 2, 5, 4), v8, 4, 1, 2, 3)))));
     *(uint128_t *)(a2 + 16) = v4;
-    return v4;
+    return;
 }
 
-void sub_14496d280(struct s_14496d280_0 *a1)
+void *sub_14496d280(struct s_14496d280_0 *a1)
 {
     struct s_14496d280_32 *v1;
     uint64_t v2, v4, v5;
     struct s_14496d280_33 *v3;
+    void *v6;
     uint64_t local_40;
     uint8_t local_38[32];
 
@@ -69,6 +70,7 @@ void sub_14496d280(struct s_14496d280_0 *a1)
     }
     sub_14496d0b0(v3->f0x10_64, local_38, v1->f0x8_32, v1->f0x10_32);
     *(uint128_u *)a1->f0x8_64 = *(uint128_t *)local_38;
-    *(uint128_u *)(a1->f0x8_64 + 16) = *(uint128_t *)&local_38[16];
-    return;
+    v6 = (void *)a1->f0x8_64;
+    *(uint128_u *)(v6 + 16) = *(uint128_t *)&local_38[16];
+    return v6;
 }

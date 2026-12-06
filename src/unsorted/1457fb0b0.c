@@ -9,7 +9,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
 
-int32_t sub_1457fb0b0(struct s_1457fb0b0_0 *a1, struct s_1457fb0b0_1 *a2)
+void sub_1457fb0b0(struct s_1457fb0b0_0 *a1, struct s_1457fb0b0_1 *a2)
 {
     uint32_t v1, v2;
     void *v3, *v4, *v8, *v9, *v10, *v14, *v15;
@@ -93,5 +93,5 @@ int32_t sub_1457fb0b0(struct s_1457fb0b0_0 *a1, struct s_1457fb0b0_1 *a2)
     a1->f0x8_64 = a2->f0x8_64;
     a2->f0x8_64 = 0;
     a2->f0x0_32 = 0;
-    return 0;
+    return;
 }

@@ -14,28 +14,28 @@
 struct class_146309280 *class_146309280::vf0(uint32_t a2)
 {
     struct s_1419aa5b0_32 *v1;
-    uint32_t v2, v4, v5;
-    uint64_t v3, v6, v7;
-    bool v8;
+    uint32_t v2, v4, v5, v6, v8;
+    uint64_t v3, v7, v9;
+    bool v10;
 
     this->ctor();
     if (a2 == 0) {
         return this;
     }
-    v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_147bc4fe0));
+    v1 = *(ptr_u *)&g_147bc4fe0;
     v2 = ((uint64_t)this - v1->f0x0_64) / v1->f0x8_32;
     v3 = v1->f0x20_64;
     v4 = ((*(uint32_u *)(v1->f0x28_64 + ((uint64_t)v2 << 2)) & 0x7f000000) | v2) + 0x1000000;
     v5 = (v4 & 0x7f000000) != 0 ? v4 : (v2 & 0xffffff) | 0x1000000;
-    v1->f0x10_32 = v1->f0x10_32 - 1;
-    v6 = v5 & 0xffffff;
+    v6 = atomic_add32((uint64_t)&v1->f0x10_32, 0xffffffff);
+    v7 = v5 & 0xffffff;
+    v8 = v5 & 0x7f000000;
     for (;;) {
-        *(uint32_u *)(v1->f0x28_64 + (v6 << 2)) = ((uint32_t)v3 & 0xffffff) | (v5 & 0x7f000000);
-        v7 = v1->f0x20_64;
-        v8 = v3 == v7;
-        v1->f0x20_64 = v8 ? ((v3 & 0xffffffff00000000) | v6) + 0x100000000 : v7;
-        if (v3 != v7) {
-            v3 = v8 ? v3 : v7;
+        *(uint32_u *)(v1->f0x28_64 + (v7 << 2)) = ((uint32_t)v3 & 0xffffff) | v8;
+        v9 = atomic_cas64((uint64_t)&v1->f0x20_64, v3, ((v3 & 0xffffffff00000000) | v7) + 0x100000000);
+        v10 = v3 == v9;
+        if (v3 != v9) {
+            v3 = v10 ? v3 : v9;
         } else {
             break;
         }
@@ -53,12 +53,12 @@ void class_146309280::ctor()
     struct s_140d95680_0 *v3;
     uint64_t v5, v6;
 
-    this->vt = ((struct class_146309280_vtbl *)((void *)&g_146309280));
+    this->vt = (void *)&g_146309280;
     v1 = this->f0x1c_32;
     if (v1 != 0) {
         v2 = (struct s_1419aa690_32 *)sub_144f61f30(v1);
         if (v2 != NULL && v2->f0x344_8 != 7) {
-            *(uint64_u *)(((char *)(sub_144f61f30(this->f0x1c_32))) + 888) = 0;
+            *(uint64_u *)(sub_144f61f30(this->f0x1c_32) + 888) = 0;
         }
     }
     v3 = (struct s_140d95680_0 *)this->f0x130_64;
@@ -66,16 +66,16 @@ void class_146309280::ctor()
     if (v4 != 0) {
         v5 = ((uint64_t)v4 << 3) + ((uint64_t)v4 << 5);
         do {
-            sub_144fefc30(((char *)((void *)v3)) + 32);
+            sub_144fefc30((void *)v3 + 32);
             sub_140d95680(v3);
-            v3 = ((struct s_140d95680_0 *)(((char *)((void *)v3)) + 40));
+            v3 = (void *)v3 + 40;
             v5 = v5 - 40;
         } while (v5 != 0);
         v3 = (struct s_140d95680_0 *)this->f0x130_64;
     }
     this->f0x12c_32 = 0;
     if (v3 != NULL) {
-        sub_144d9c130(((uint64_t)(v3)));
+        sub_144d9c130(v3);
     }
     this->f0x128_32 = 0;
     this->f0x130_64 = 0;

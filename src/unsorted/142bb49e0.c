@@ -27,9 +27,9 @@ void sub_142bb49e0(void *a1, int64_t a2, uint64_t a3, void *a4, uint64_t a5)
             v7 = *(ptr_u *)(v6 + 16);
             v8 = *(ptr_u *)(v6 + 8);
             v9 = VCALL(v7, 1)(v7);
-            if ((uint8_t)v9 != (uint8_t)VCALL(v8, 1)(v8)) {
-                v10 = *(uint8_t *)(v1 + (uint8_t)VCALL(v7, 1)(v7));
-                v11 = v10 < *(uint8_t *)(v1 + (uint8_t)VCALL(v8, 1)(v8));
+            if ((uint8_t)v9 != ((uint8_t (*)(FD_ANYARGS))VCALL(v8, 1))(v8)) {
+                v10 = *(uint8_t *)(v1 + ((uint8_t (*)(FD_ANYARGS))VCALL(v7, 1))(v7));
+                v11 = v10 < *(uint8_t *)(v1 + ((uint8_t (*)(FD_ANYARGS))VCALL(v8, 1))(v8));
             } else {
                 v12 = v7->f0x8_32;
                 v11 = v12 < (int32_t)v8->f0x8_32;
@@ -58,9 +58,9 @@ void sub_142bb49e0(void *a1, int64_t a2, uint64_t a3, void *a4, uint64_t a5)
         v15 = *(ptr_u *)v14;
         v16 = *(ptr_u *)a4;
         v17 = VCALL(v15, 1)(v15);
-        if ((uint8_t)v17 != (uint8_t)VCALL(v16, 1)(v16)) {
-            v18 = *(uint8_t *)(v1 + (uint8_t)VCALL(v15, 1)(v15));
-            if (v18 >= *(uint8_t *)(v1 + (uint8_t)VCALL(v16, 1)(v16))) {
+        if ((uint8_t)v17 != ((uint8_t (*)(FD_ANYARGS))VCALL(v16, 1))(v16)) {
+            v18 = *(uint8_t *)(v1 + ((uint8_t (*)(FD_ANYARGS))VCALL(v15, 1))(v15));
+            if (v18 >= *(uint8_t *)(v1 + ((uint8_t (*)(FD_ANYARGS))VCALL(v16, 1))(v16))) {
                 v13 = v4;
                 *(uint64_u *)(a1 + (v13 << 3)) = *(uint64_u *)a4;
                 return;

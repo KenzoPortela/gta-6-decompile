@@ -3,7 +3,7 @@
 #include "unsorted/1421b60e0.h"
 #include "unsorted/1401175d0.h"
 
-void sub_1421b60e0(void *a1)
+uint64_t sub_1421b60e0(void *a1)
 {
     uint64_t v1, v2, v3;
     void *v4;
@@ -20,6 +20,5 @@ void sub_1421b60e0(void *a1)
         }
     }
     v4 = (void *)(a1 == NULL ? (uint64_t)a1 : (uint64_t)a1 + 8);
-    VCALL(v4, 0)(v4, 0);
-    return;
+    return VCALL(v4, 0)(v4, 0);
 }

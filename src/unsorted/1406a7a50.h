@@ -141,11 +141,11 @@ extern uint16_t g_147b9a402;
 extern uint16_t g_147b9a404;
 
 void sub_1406a7a50(struct s_1406a7ae0_0 *a1, struct s_1406a7ac0_0 *a2);
-int32_t sub_1406a7ac0(struct s_1406a7ac0_0 *a1);
+void sub_1406a7ac0(struct s_1406a7ac0_0 *a1);
 void sub_1406a7ae0(struct s_1406a7ae0_0 *a1, struct s_1406a7c80_0 *a2);
 void sub_1406a7b10(struct s_1406a7b10_0 *a1);
 int32_t sub_1406a7b50(uint32_t a1, uint32_t a2);
-int32_t sub_1406a7b60(struct s_1406a7b60_0 *a1);
+void sub_1406a7b60(struct s_1406a7b60_0 *a1);
 void sub_1406a7ba0(struct s_1406a7ba0_0 *a1, struct s_1406a7ef0_0 *a2);
 void sub_1406a7be0(struct s_1406a7d60_0 *a1);
 void sub_1406a7c30(struct s_1406a7c30_0 *a1);

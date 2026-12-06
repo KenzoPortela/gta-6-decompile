@@ -11,7 +11,7 @@
 void sub_1430fddc0(void)
 {
     struct s_1430fddc0_32 *v1;
-    uint32_t v2, v5, v6, v7, v9, v11, v12, v13, v14;
+    uint32_t v2, v5, v6, v7, v9, v11, v12, v13, v14, v15;
     uint64_t v3;
     void *v4, *v8;
     struct s_1430fddc0_33 *v10;
@@ -60,17 +60,18 @@ void sub_1430fddc0(void)
         }
         v12 = v3 + 1;
         v13 = v7 > v12 ? v7 : v12;
+        v14 = v13 - 1;
         for (;;) {
-            if (v13 - 1 == (uint32_t)v3) {
+            if (v14 == (uint32_t)v3) {
                 v3 = v13;
                 break;
             }
-            v14 = (uint32_t)v3 + 1;
-            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v14 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
-                v3 = v14;
+            v15 = (uint32_t)v3 + 1;
+            if ((~*(uint32_u *)(v1->f0x28_64 + ((uint64_t)(v15 & 0x1ffff) << 2)) & v1->f0x30_32) == 0) {
+                v3 = v15;
                 break;
             }
-            v3 = v14;
+            v3 = v15;
         }
     } while ((uint32_t)v3 != v2);
     return;

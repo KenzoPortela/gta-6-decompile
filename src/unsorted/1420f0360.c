@@ -13,6 +13,7 @@ uint64_t sub_1420f0360(void *a1, struct s_1420f0360_1 *a2, struct class_14667b51
     uint16_t v4, v12;
     uint64_t v5, v8, v9, v10, v13, v15;
     float v6, v16;
+    bool v17;
     uint64_t local_128;
     uint64_t local_120;
     uint128_t local_118;
@@ -59,6 +60,7 @@ uint64_t sub_1420f0360(void *a1, struct s_1420f0360_1 *a2, struct class_14667b51
         v16 = a2->f0x24_f32;
         v8 = v8 + 2;
         v9 = v9 + 1;
-    } while (v16 != 3.4028235e38f);
+        v17 = f32_unordered(v16, 3.4028235e38f);
+    } while (f32_lessgreater(v16, 3.4028235e38f) || v17);
     return (v5 & 0xffffffffffffff00) | ((uint8_t)v5 & 1);
 }

@@ -12,8 +12,7 @@ void sub_143c8b970(struct s_143c8b970_0 *a1, struct s_143c8b970_1 *a2)
     if (a2 == NULL) {
         return;
     }
-    v1 = a2->f0x20_64;
-    a2->f0x20_64 = v1 == 0 ? (uint64_t)&a1->f0x4a0_64 : v1;
+    v1 = atomic_cas64((uint64_t)&a2->f0x20_64, 0, (uint64_t)&a1->f0x4a0_64);
     if (-v1 != 0) {
         return;
     }

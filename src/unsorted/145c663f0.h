@@ -1682,7 +1682,7 @@ extern uint32_t g_148efeaf4;
 extern uint16_t g_148efeaf8;
 extern uint8_t g_148efeafa;
 
-void sub_145c663f0(void);
+int32_t sub_145c663f0(void);
 
 #ifdef __cplusplus
 }

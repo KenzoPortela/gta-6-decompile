@@ -7,8 +7,8 @@
 
 void class_146187ea0::vf2(uint64_t a2)
 {
-    if ((uint8_t)sub_144dd1a10(((void *)(this->f0x28_64)), this->f0x30_64, a2) == 0) {
-        sub_140093420(((void *)(this->f0x20_64)), a2); return;
+    if ((uint8_t)sub_144dd1a10(this->f0x28_64, this->f0x30_64, a2) == 0) {
+        sub_140093420(this->f0x20_64, a2); return;
     }
     return;
 }

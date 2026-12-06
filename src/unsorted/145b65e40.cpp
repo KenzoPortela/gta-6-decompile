@@ -9,10 +9,10 @@
 
 struct class_1461aa390 *class_1461aa390::deleting_dtor(uint32_t a2)
 {
-    sub_141d82410(((void *)(this->f0x40_64)), this->f0x4a_16);
+    sub_141d82410(this->f0x40_64, this->f0x4a_16);
     ((struct class_1461a9ca0 *)((struct class_1461a9ca0 *)this))->dtor();
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 80);
     }
     return this;
 }

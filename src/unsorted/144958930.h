@@ -35,7 +35,7 @@ struct class_1466984a0;
 struct s_144958930_1;
 struct s_144958af0_1;
 
-void sub_144958a30(struct class_1466984a0 *a1);
+uint64_t sub_144958a30(struct class_1466984a0 *a1);
 
 #ifdef __cplusplus
 }

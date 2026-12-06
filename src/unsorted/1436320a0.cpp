@@ -9,5 +9,5 @@
 void class_146481c70::vf11()
 {
     ((struct class_14647c600 *)((struct class_14647c600 *)this))->vf11();
-    sub_145301fc0(((struct class_146481ad0 *)(this)), ((struct s_1400095e0_32 *)(this->f0x58_64 + 72))); return;
+    sub_145301fc0(this, this->f0x58_64 + 72); return;
 }

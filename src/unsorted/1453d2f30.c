@@ -4,9 +4,9 @@
 
 void sub_1453d2f30(struct s_1453d2f30_0 *a1, struct s_1453d2f30_1 *a2)
 {
-    void *v1, *v8;
+    void *v1, *v9;
     uint32_t v2, v4;
-    uint16_t v3, v5, v7, v9;
+    uint16_t v3, v5, v7, v8, v10;
     uint64_t v6;
 
     v1 = (void *)a1->f0x8_64;
@@ -20,20 +20,21 @@ void sub_1453d2f30(struct s_1453d2f30_0 *a1, struct s_1453d2f30_1 *a2)
         a2->f0x4c_32 = 0;
     } else {
         v6 = (uint64_t)v1 + ((uint32_t)((uint64_t)v3 * 9) << 4) + 76;
-        v7 = *(uint16_u *)v6;
-        a2->f0x4c_16 = v7;
-        if (v7 != 0) {
-            v8 = v1 + ((uint32_t)((uint64_t)v7 * 9) << 4) + 78;
+        v7 = (v4 >> 4) * 0xffff8e39;
+        v8 = *(uint16_u *)v6;
+        a2->f0x4c_16 = v8;
+        if (v8 != 0) {
+            v9 = v1 + ((uint32_t)((uint64_t)v8 * 9) << 4) + 78;
         } else {
-            v8 = (void *)a1 + 24;
+            v9 = (void *)a1 + 24;
         }
-        v9 = (v4 >> 4) * 0xffff8e39;
-        *(uint16_u *)v8 = v9;
-        *(uint16_u *)v6 = v9;
+        *(uint16_u *)v9 = v7;
+        *(uint16_u *)v6 = v7;
         a2->f0x4e_16 = v3;
     }
     a1->f0x1c_16 = a1->f0x1c_16 + 1;
-    sub_1453d2fe0(v1, (void *)a1 + 30, (uint16_t)(v4 / v2), a2->f0x0_64); return;
+    v10 = v4 / v2;
+    sub_1453d2fe0(v1, (void *)a1 + 30, v10, a2->f0x0_64); return;
 }
 
 void sub_1453d2fe0(void *a1, void *a2, uint16_t a3, uint64_t a4)

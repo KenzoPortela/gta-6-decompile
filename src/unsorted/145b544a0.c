@@ -3,6 +3,7 @@
 #include "unsorted/145b544a0.h"
 #include "unsorted/140007980.h"
 #include "unsorted/14003afa0.h"
+#include "unsorted/1401ebae0.h"
 #include "unsorted/1407e2a60.h"
 #include "unsorted/141895e90.h"
 #include "unsorted/144f97130.h"
@@ -18,7 +19,7 @@ void sub_145b544a0(void)
     return;
 }
 
-void sub_145b544b0(void)
+struct s_144fd9d80_16 *sub_145b544b0(void)
 {
     struct s_145b544b0_32 *v1;
     struct s_145b544b0_33 *v2;
@@ -35,6 +36,5 @@ void sub_145b544b0(void)
     }
     v4 = local_10;
     *(ptr_u *)&g_1487662a8 = v1;
-    sub_144fd9d80(v4);
-    return;
+    return (struct s_144fd9d80_16 *)sub_144fd9d80(v4);
 }

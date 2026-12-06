@@ -8,13 +8,13 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/1450e0d10.h"
 
-void sub_140d47bc0(struct s_140d47bc0_0 *a1, struct s_140d47c20_1 *a2)
+uint64_t sub_140d47bc0(struct s_140d47bc0_0 *a1, struct s_140d47c20_1 *a2)
 {
     uint64_t v1, v2;
 
     v1 = sub_140d47c20(a1, a2, a1->f0x14_32, a1->f0x1c_32);
     v2 = sub_140d47c20(a1, a2, a1->f0x10_32, a1->f0x18_32);
-    VCALL(a1, 15)(a1, (uint32_t)v2, (uint32_t)v1); return;
+    return VCALL(a1, 15)(a1, (uint32_t)v2, (uint32_t)v1);
 }
 
 int8_t class_146615e50__vf15(uint64_t a1, uint32_t a2, uint32_t a3)

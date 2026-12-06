@@ -9,7 +9,7 @@
 #include "unsorted/14082fee0.h"
 #include "unsorted/1408300d0.h"
 
-void sub_14082fdb0(struct s_14082fdb0_0 *a1)
+int8_t sub_14082fdb0(struct s_14082fdb0_0 *a1)
 {
     struct s_14082fdb0_32 *v1;
     uint64_t v2;
@@ -17,7 +17,7 @@ void sub_14082fdb0(struct s_14082fdb0_0 *a1)
     v1 = (struct s_14082fdb0_32 *)a1->f0x0_64;
     v2 = sub_14082fde0(v1->f0x0_64, v1->f0x8_64);
     *(uint64_u *)a1->f0x8_64 = (uint8_t)v2;
-    return;
+    return v2;
 }
 
 uint64_t sub_14082fde0(void *a1, void *a2)

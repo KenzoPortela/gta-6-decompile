@@ -69,13 +69,13 @@ void sub_1455a4c70(struct s_1455a4c70_0 *a1, struct s_144ed1b50_1 *a2)
         } else {
             v10 = *(uint64_u *)local_38;
             if (v10 == (uint64_t)sub_140070d00) {
-                sub_140070d00(a1);
+                sub_140070d00(a1, 0);
             } else if (v10 == (uint64_t)sub_144ed1490) {
-                sub_144ed1490(a1);
+                sub_144ed1490(a1, 144);
             } else if (v10 != (uint64_t)sub_144ed16a0) {
                 ((fn_t)v10)(trunc128_256(v8), sub_144ed16a0, v9);
             } else {
-                sub_144ed16a0(a1);
+                sub_144ed16a0(a1, 160);
             }
         }
     }

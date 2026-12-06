@@ -17,7 +17,7 @@ void sub_143315280(struct s_143315280_0 *a1, struct s_143315280_1 *a2)
     uint8_t local_24[12];
 
     sub_1401807d0(local_24, 0xa74bee3d, a2->f0x10_32, 0xd609028b);
-    if ((uint8_t)sub_140b18a70(local_24) == 0) {
+    if ((uint8_t)sub_140b18a70(local_24, 61)   == 0) {
         return;
     }
     if ((uint8_t)sub_141912460(local_24) == 0) {

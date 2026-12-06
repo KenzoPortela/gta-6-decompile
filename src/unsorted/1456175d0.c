@@ -4,7 +4,7 @@
 #include "__w/1/s/Source/Shared/http_call_wrapper_internal.h"
 #include "unsorted/14042de80.h"
 
-struct s_1456175d0_0 *sub_1456175d0(struct s_1456175d0_0 *a1, void *a2, uint64_t a3)
+struct s_1456175d0_0 *sub_1456175d0(struct s_1456175d0_0 *a1, void *a2)
 {
     void *v1;
     uint32_t v2;

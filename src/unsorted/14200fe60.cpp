@@ -14,15 +14,15 @@ struct class_1463e5d10 *class_1463e5d10::ctor(struct class_1463e5cc0 *a2)
     this->f0x10_64 = (uint64_t)a2;
     this->f0x18_32 = 256;
     this->f0x20_32 = v1;
-    this->vt = ((struct class_1463e5d10_vtbl *)((void *)&g_1463e5d10));
+    this->vt = (void *)&g_1463e5d10;
     this->f0x28_32 = 0x3f800000;
     this->f0x30_64 = 0;
-    *(v256_u *)(((char *)((void *)this)) + 224) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 64) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 96) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 128) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 160) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 192) = v256(0, 0, 0, 0);
-    *(v256_u *)(((char *)((void *)this)) + 252) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 224) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 64) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 96) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 128) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 160) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 192) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 252) = v256(0, 0, 0, 0);
     return this;
 }

@@ -59,15 +59,15 @@ struct s_14010a790_1;
 struct s_14010a790_1;
 struct s_14010a790_1;
 
-uint128_t sub_144fb1cc0(struct s_144fb1cc0_0 *a1, struct s_144fb1dc0_1 *a2, uint64_t a3, uint64_t a4);
-void class_1465eab90__vf13(struct class_1465eab90 *self, struct s_144fb1dc0_1 *a2);
-void class_1465eac40__vf13(struct class_1465eac40 *self, struct s_144fb1fa0_1 *a2);
-void class_1465e67d0__vf24(struct class_1465e67d0 *self, struct s_144fb1dc0_1 *a2);
+void sub_144fb1cc0(struct s_144fb1cc0_0 *a1, struct s_144fb1dc0_1 *a2);
+uint64_t class_1465eab90__vf13(struct class_1465eab90 *self, struct s_144fb1dc0_1 *a2);
+uint64_t class_1465eac40__vf13(struct class_1465eac40 *self, struct s_144fb1fa0_1 *a2);
+uint64_t class_1465e67d0__vf24(struct class_1465e67d0 *self, struct s_144fb1dc0_1 *a2);
 uint64_t class_1465eab90__vf7(struct class_1465eab90 *self);
-void class_1465ea650__vf26(struct class_1465ea650 *self, struct s_144fb1ef0_1 *a2);
+uint64_t class_1465ea650__vf26(struct class_1465ea650 *self, struct s_144fb1ef0_1 *a2);
 uint64_t class_14669af70__vf7(struct class_14669af70 *self);
-void class_14669af70__vf13(struct class_14669af70 *self, struct s_144fb1dc0_1 *a2);
-void class_1465e6120__vf16(struct class_1465e6120 *self, struct s_144fb1fa0_1 *a2);
+uint64_t class_14669af70__vf13(struct class_14669af70 *self, struct s_144fb1dc0_1 *a2);
+uint64_t class_1465e6120__vf16(struct class_1465e6120 *self, struct s_144fb1fa0_1 *a2);
 uint64_t class_1465eac40__vf7(struct class_1465eac40 *self);
 
 #ifdef __cplusplus

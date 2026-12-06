@@ -25,11 +25,11 @@ void class_1462ea410::vf1(struct s_14004dc20_0 *a2)
     if (v1 == NULL) {
         return;
     }
-    v2 = ((uint64_t)(sub_1452da260(v1)));
+    v2 = sub_1452da260(v1);
     if (v2 == 0) {
         return;
     }
-    v3 = (struct s_14109b1e0_0 *)sub_145451dc0(((void *)(v2)));
+    v3 = (struct s_14109b1e0_0 *)sub_145451dc0(v2);
     v4 = this->f0x8_32;
     if (v4 != 0) {
         v5 = v4;

@@ -31,7 +31,7 @@ extern uint8_t g_14a9edb9a;
 extern uint16_t g_14a9edba0;
 extern uint8_t g_14a9edba2;
 
-int8_t sub_145a7acd0(void);
+void sub_145a7acd0(void);
 void sub_145a7aeb0(void);
 
 #ifdef __cplusplus

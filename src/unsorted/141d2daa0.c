@@ -12,7 +12,7 @@ void sub_141d2daa0(struct s_141d2daa0_0 *a1, void *a2, uint32_t a3, uint32_t a4)
 {
     struct s_1457d1ec0_0 *v1;
     int64_t v2;
-    uint64_t v3;
+    uint64_t v3, v4;
     uint64_t local_28;
     uint8_t stack_arg_0[8];
 
@@ -25,7 +25,8 @@ void sub_141d2daa0(struct s_141d2daa0_0 *a1, void *a2, uint32_t a3, uint32_t a4)
                 v1 = (struct s_1457d1ec0_0 *)&g_146c31ce0;
                 v2 = 1;
                 v3 = 384;
-                sub_1457d1ec0(v1, v2, v3, 0x17ec2b45); return;
+                v4 = 0x17ec2b45;
+                sub_1457d1ec0(v1, v2, v3, v4); return;
             }
         }
         a1->f0x6c_8 = 0;
@@ -41,5 +42,6 @@ void sub_141d2daa0(struct s_141d2daa0_0 *a1, void *a2, uint32_t a3, uint32_t a4)
     v1 = (struct s_1457d1ec0_0 *)&g_146c31ce0;
     v2 = 1;
     v3 = 371;
-    sub_1457d1ec0(v1, v2, v3, 0xa2076449); return;
+    v4 = 0xa2076449;
+    sub_1457d1ec0(v1, v2, v3, v4); return;
 }

@@ -7,8 +7,8 @@ extern "C" {
 #include "unsorted/141841990.h"
 #define s_1436191e0_0 s_141bb1bd0_0
 #define s_143619250_0 s_140054850_0
-#define s_143619650_32 s_14119cf60_0
-#define s_143619690_1 s_14119cf60_0
+#define s_143619650_16 s_140420370_53
+#define s_143619690_1 s_140420370_53
 
 #define FD_SLOTS_class_14647b160 FD_SLOTS_class_14647b140
 struct class_14647b160_vtbl { FD_SLOTS_class_14647b160 } __attribute__((packed));
@@ -33,7 +33,8 @@ struct class_14647b210;
 struct class_14659e650;
 struct s_141bb1bd0_0;
 struct s_140054850_0;
-struct s_14119cf60_0;
+struct s_140420370_53;
+struct s_140420370_53;
 
 extern const uint8_t g_14647b160[];
 extern const uint8_t g_14647b210[];
@@ -43,7 +44,7 @@ extern uint64_t g_146b61ec0;
 void sub_1436191e0(struct s_1436191e0_0 *a1);
 void sub_143619250(struct s_143619250_0 *a1);
 struct class_14659e650 *sub_143619640(void);
-void sub_143619650(void);
+struct s_143619650_16 *sub_143619650(void);
 void sub_143619690(uint64_t a1, struct s_143619690_1 *a2);
 void sub_1436196b0(uint64_t a1, struct class_14647b210 *a2);
 void sub_1436196e0(uint64_t a1, struct class_14647aa80 *a2);

@@ -10,8 +10,8 @@ void *sub_141b3b9d0(uint32_t a1, uint32_t a2)
     struct s_141b3b9d0_32 *v1;
     uint16_t v2;
     void *v3;
-    uint64_t v4;
-    struct s_141b3b9d0_33 *v5;
+    uint64_t v4, v5;
+    struct s_141b3b9d0_33 *v6;
 
     if (a1 == 0) {
         return NULL;
@@ -28,13 +28,14 @@ void *sub_141b3b9d0(uint32_t a1, uint32_t a2)
         return NULL;
     }
     v3 = (void *)v1->f0x8_64;
-    v4 = 0;
+    v4 = (uint32_t)v2 << 3;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)(v3 + v4);
-        if (v5 != NULL && v5->f0x40_32 == a2) {
-            return (void *)v5;
+        v6 = *(ptr_u *)(v3 + v5);
+        if (v6 != NULL && v6->f0x40_32 == a2) {
+            return (void *)v6;
         }
-        v4 = v4 + 8;
-    } while ((uint32_t)v2 << 3 != v4);
+        v5 = v5 + 8;
+    } while (v4 != v5);
     return NULL;
 }

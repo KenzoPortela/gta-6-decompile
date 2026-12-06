@@ -16,7 +16,7 @@ struct s_140007b80_0;
 extern uint8_t g_14908f660[];
 extern uint8_t g_14908f690[];
 
-void sub_1400be720(struct s_1400be720_0 *a1);
+uint64_t sub_1400be720(struct s_1400be720_0 *a1);
 
 #ifdef __cplusplus
 }

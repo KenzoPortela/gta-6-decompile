@@ -10,7 +10,7 @@ uint64_t sub_14004bc80(struct s_14004bc80_0 *a1)
 
     v1 = (struct s_14004bc80_32 *)a1->f0x8_64;
     v2 = v1->f0x1d_8;
-    if (__builtin_expect(!!(v2 > 15), 0)) {
+    if (v2 > 15) {
         return 0;
     }
     switch ((uint64_t)v2) {

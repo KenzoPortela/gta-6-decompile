@@ -3,12 +3,12 @@
 #include "unsorted/144f9c050.h"
 #include "unsorted/145073c10.h"
 
-void class_14664ecd0__vf4(void)
+int8_t class_14664ecd0__vf4(void)
 {
     uint64_t v1;
 
     v1 = sub_145073c10();
-    sub_144f9c070(*(uint8_t *)(v1 + 776), *(uint8_t *)(v1 + 789)); return;
+    return sub_144f9c070(*(uint8_t *)(v1 + 776), *(uint8_t *)(v1 + 789));
 }
 
 int8_t sub_144f9c070(uint8_t a1, uint8_t a2)

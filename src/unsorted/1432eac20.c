@@ -10,5 +10,5 @@ void sub_1432eac20(void *a1, void *a2)
 
 void *sub_1432eac40(void *a1)
 {
-    return (uint8_t)VCALL(a1, 0)(a1, 0x7f39b998)   != 0 ? a1 : NULL;
+    return ((uint8_t (*)(FD_ANYARGS))VCALL(a1, 0))(a1, 0x7f39b998)   != 0 ? a1 : NULL;
 }

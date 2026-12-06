@@ -4,8 +4,10 @@
 #include "unsorted/14011f640.h"
 #include "unsorted/1458aacb0.h"
 
-void sub_145b37870(struct s_145b37870_0 *a1)
+int8_t sub_145b37870(struct s_145b37870_0 *a1)
 {
+    uint64_t v1;
+
     a1->f0x1f4_64 = *(uint64_u *)&g_14a943928;
     a1->f0x1fc_64 = 0x10000003c;
     sub_145b37a20(a1);
@@ -56,8 +58,9 @@ void sub_145b37870(struct s_145b37870_0 *a1)
     a1->f0x1c9_8 = 0;
     sub_145b37ad0(a1);
     sub_145b37a40(a1);
-    a1->f0x20_8 = (uint8_t)sub_1458aad30();
-    return;
+    v1 = sub_1458aad30();
+    a1->f0x20_8 = v1;
+    return v1;
 }
 
 void sub_145b37a20(struct s_145b37a20_0 *a1)

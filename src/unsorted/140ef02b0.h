@@ -52,7 +52,7 @@ extern uint32_t g_1487672e8;
 extern uint8_t g_1487672ec[];
 
 void sub_140ef02b0(struct s_140ef02b0_0 *a1, struct s_140ef0520_1 *a2);
-float sub_140ef0430(struct s_140ef0430_0 *a1);
+void sub_140ef0430(struct s_140ef0430_0 *a1);
 int8_t sub_140ef0520(struct s_140ef0520_0 *a1, struct s_140ef0520_1 *a2);
 int8_t sub_140ef0640(uint32_t a1);
 int8_t sub_140ef0660(struct s_140ef0660_0 *a1);

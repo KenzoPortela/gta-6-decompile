@@ -3,8 +3,9 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#include "unsorted/1407b2b00.h"
+#include "unsorted/140521ee0.h"
 #define s_140685a10_0 s_140321750_0
+#define s_140685a10_32 s_14036b000_0
 
 #define FD_SLOTS_class_1465b26a0 FD_SLOTS_class_1465b2580
 struct class_1465b26a0_vtbl { FD_SLOTS_class_1465b26a0 } __attribute__((packed));
@@ -23,7 +24,6 @@ int32_t vf11(); int8_t vf13(uint32_t a2); int8_t vf8(); struct class_1465b26a0 *
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1465b26a0) == 777, "");
-#define s_140685a10_32 class_1465b2740
 
 struct s_140321750_0;
 

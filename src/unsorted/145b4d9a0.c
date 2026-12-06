@@ -63,7 +63,7 @@ void sub_145b4d9b0(struct class_146627820 *a1, struct class_146627d10 *a2)
             *(uint64_u *)&local_80[76] = a2->f0x4d0_64;
             v8 = *(ptr_u *)(a1->f0x2750_64 + v3);
         }
-        sub_1401272f0(v8, local_80);
+        sub_1401272f0(v8);
     continue_b3:
         v2 = v2 + 1;
     } while (v2 < a1->f0x274c_32);

@@ -6,7 +6,6 @@
 #include "unsorted/140003c30.h"
 #include "unsorted/140004380.h"
 #include "unsorted/140014250.h"
-#include "unsorted/14002ca80.h"
 #include "unsorted/14002cd70.h"
 #include "unsorted/14002eb40.h"
 #include "unsorted/140031d50.h"
@@ -100,9 +99,9 @@ int8_t sub_140c96470(struct s_140c96470_0 *a1, struct s_140c96470_1 *a2, struct 
             v3 = (void *)a1->f0x150_64;
             if ((uint8_t)sub_143be3a00(v2, v3, a2) == 0) {
                 v4 = a2->f0x9c_32;
-                if ((uint8_t)sub_144e67180(v4) == 0) goto L_140c9657d;
+                if ((uint8_t)sub_144e67180(v4) == 0) goto L_b10;
                 v5 = (struct s_140c96470_34 *)sub_1450bb780(v4);
-                if ((uint8_t)sub_143be3a00(v5->f0x14c_32, v5->f0x150_64, a1->f0x8_64 & 0xfffffffffffffff0) == 0) goto L_140c9657d;
+                if ((uint8_t)sub_143be3a00(v5->f0x14c_32, v5->f0x150_64, a1->f0x8_64 & 0xfffffffffffffff0) == 0) goto L_b10;
             }
             if ((uint8_t)sub_143be3aa0(v2, v3, a2, 0x9f279f61) == 0) {
                 if ((uint8_t)sub_143be3aa0(v2, v3, a2, 0xb2e4e78) == 0) {
@@ -116,7 +115,7 @@ int8_t sub_140c96470(struct s_140c96470_0 *a1, struct s_140c96470_1 *a2, struct 
                     }
                 }
             }
-        L_140c9657d:
+        L_b10:
             v8 = (void *)(a1->f0x8_64 & 0xfffffffffffffff0);
             if (v8 == a2) {
                 return 0;
@@ -256,7 +255,7 @@ int8_t sub_140c96470(struct s_140c96470_0 *a1, struct s_140c96470_1 *a2, struct 
                 }
             }
         }
-        if ((uint8_t)VCALL(a3, 22)(a3)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a3, 22))(a3)   != 0) {
             v33 = (uint16_t)sub_140193d70(a3, a4, 1);
             if (v33 != 0xffff) {
                 v34 = (struct s_140c96470_43 *)a3->f0x1a8_64;

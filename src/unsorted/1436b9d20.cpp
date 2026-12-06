@@ -7,21 +7,24 @@
 #include "unsorted/144da6540.h"
 #include "unsorted/145072460.h"
 
-void class_1464a39f0::vf71(struct s_1401af510_1 *a2, void *a3)
+uint64_t class_1464a39f0::vf71(struct s_1401af510_1 *a2, void *a3)
 {
     uint64_t v1;
     uint32_t v2;
     uint32_t local_14;
 
     class_146488ca0__vf71((struct class_146488ca0 *)this, a2, a3);
-    v1 = ((uint64_t)(sub_144da6540(*(uint32_u *)(*(uint64_u *)a3 + 156))));
+    v1 = sub_144da6540(*(uint32_u *)(*(uint64_u *)a3 + 156));
     if (v1 != 0) {
         local_14 = 0;
-        sub_142844c00(((void *)(v1 + 0x2e50)), 3, &local_14);
+        sub_142844c00(v1 + 0x2e50, 3, &local_14);
         v2 = local_14;
-        if (v2 != 0) {
+        if (v2 == 0) {
+            v1 = v2;
+        } else {
             a2->f0x78_32 = v2;
+            v1 = v2;
         }
     }
-    return;
+    return v1;
 }

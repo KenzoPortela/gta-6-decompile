@@ -105,7 +105,7 @@ struct s_14097bc00_16 *sub_14097bc00(struct s_14097bc00_0 *a1, void *a2)
     return v59;
 }
 
-void *sub_14097bfa0(void *a1, void *a2)
+void sub_14097bfa0(void *a1, void *a2)
 {
     uint128_t local_28;
     uint128_t local_18;
@@ -113,5 +113,5 @@ void *sub_14097bfa0(void *a1, void *a2)
     local_18 = *(uint128_t *)(a1 + 224);
     local_28 = *(uint128_t *)(a1 + 208);
     sub_145431f90(a2, a1 + 144, &local_28, &local_18);
-    return a2;
+    return;
 }

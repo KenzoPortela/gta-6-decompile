@@ -81,7 +81,7 @@ void sub_14139c0d0(struct s_14139c0d0_0 *a1, uint8_t a2, uint64_t a3, uint64_t a
     } else {
         v17 = *(uint32_u *)(g_146698ff8 + ((int64_t)v16 << 2));
     }
-    v18 = (uint32_t)VCALL(v15, 4)(v15, v17);
+    v18 = ((uint32_t (*)(FD_ANYARGS))VCALL(v15, 4))(v15, v17);
     if (v18 == -1) {
         v15 = NULL;
     }
@@ -90,7 +90,7 @@ void sub_14139c0d0(struct s_14139c0d0_0 *a1, uint8_t a2, uint64_t a3, uint64_t a
     v19 = a5;
     v20 = (struct s_14139c0d0_32 *)a1->f0x20_64;
     v21 = (struct s_14139c0d0_42 *)sub_14139c410(*(uint64_u *)(v20->f0x3b30_64 + 8));
-    v22 = (uint32_t)VCALL(v20, 4)(v20, v21->f0x50_32 == -1 ? (uint32_t)0 : 0x405767fb);
+    v22 = ((uint32_t (*)(FD_ANYARGS))VCALL(v20, 4))(v20, v21->f0x50_32 == -1 ? (uint32_t)0 : 0x405767fb);
     if (v22 == -1) {
         v20 = NULL;
     }
@@ -109,14 +109,15 @@ void sub_14139c0d0(struct s_14139c0d0_0 *a1, uint8_t a2, uint64_t a3, uint64_t a
 struct s_14139c3b0_1 *sub_14139c3b0(struct s_14139c3b0_0 *a1, struct s_14139c3b0_1 *a2, uint32_t a3)
 {
     struct s_14139c3b0_32 *v1;
-    uint64_t v2;
-    uint32_t v3;
+    uint64_t v2, v3;
+    uint32_t v4;
 
     v1 = (struct s_14139c3b0_32 *)a1->f0x20_64;
+    v2 = a3 != 0;
     sub_14139c410(*(uint64_u *)(v1->f0x3b30_64 + 8));
-    v2 = sub_14139c410(*(uint64_u *)(v1->f0x3b30_64 + 8));
-    v3 = (uint32_t)VCALL(v1, 4)(v1, *(uint32_u *)(v2 + ((uint64_t)(a3 != 0) << 2) + 48));
-    a2->f0x0_64 = v3 != -1 ? (uint64_t)v1 : 0;
-    a2->f0x8_32 = v3;
+    v3 = sub_14139c410(*(uint64_u *)(v1->f0x3b30_64 + 8));
+    v4 = ((uint32_t (*)(FD_ANYARGS))VCALL(v1, 4))(v1, *(uint32_u *)(v3 + (v2 << 2) + 48));
+    a2->f0x0_64 = v4 != -1 ? (uint64_t)v1 : 0;
+    a2->f0x8_32 = v4;
     return a2;
 }

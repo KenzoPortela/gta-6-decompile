@@ -6,12 +6,12 @@
 #include "unsorted/1419fdc20.h"
 #include "unsorted/1453896f0.h"
 
-void class_14631caf0::vf1()
+struct class_14674ac30 *class_14631caf0::vf1()
 {
     uint32_t v1, v6, v8;
     uint128_t v2, v3, v10, v11;
     uint8_t v4, v5;
-    void *v7;
+    struct class_14663bde0 *v7;
     struct class_14674ac30 *v9;
     uint32_t local_6c;
 
@@ -24,7 +24,7 @@ void class_14631caf0::vf1()
     sub_140ec0670(&local_6c, this->f0x8_32);
     v7 = *(ptr_u *)&g_14abcc310;
     v8 = local_6c;
-    v9 = (struct class_14674ac30 *)VCALL(v7, 10)(v7, 80, 0);
+    v9 = (struct class_14674ac30 *)v7->vt->vf10__purecall(v7, 80, 0);
     if (v9 != NULL) {
         v10 = sub_145389d90(v2);
         v11 = sub_145389d90(v3);
@@ -39,8 +39,8 @@ void class_14631caf0::vf1()
         v9->f0x30_32 = v1;
         v9->f0x34_32 = ((uint32_t)(uint8_t)v8 << 16) | (((v8 >> 16) & 0xff) | (v8 & 0xff00ff00));
         v9->f0x38_32 = 0;
-        *(uint128_u *)(((char *)((void *)v9)) + 64) = 0;
-        v9->vt = ((struct class_14674ac30_vtbl *)((void *)&g_14674ac30));
+        *(uint128_u *)((void *)v9 + 64) = 0;
+        v9->vt = (void *)&g_14674ac30;
     }
-    return;
+    return v9;
 }

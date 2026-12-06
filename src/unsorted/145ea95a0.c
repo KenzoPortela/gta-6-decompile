@@ -4,12 +4,12 @@
 #include "unsorted/141ed0060.h"
 #include "unsorted/1423981d0.h"
 
-void sub_145ea95a0(void)
+int32_t sub_145ea95a0(void)
 {
     uint32_t v1;
 
     v1 = *(uint32_u *)&g_14abce170 + 1;
     *(uint32_u *)&g_14abce170 = v1;
     *(uint32_u *)&g_1498d4acc = v1;
-    return;
+    return v1;
 }

@@ -72,6 +72,7 @@ struct s_141a7c240_0 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141a7c240_0) == 188, "");
 
+struct class_14636b4e0;
 struct class_14636bde0;
 struct class_1466e5520;
 struct s_141a7c240_0;
@@ -80,8 +81,8 @@ struct s_1400016d0_33;
 extern const uint8_t g_1466e5550[];
 
 uint64_t sub_141a7be30(void *a1);
-void *sub_141a7c240(struct s_141a7c240_0 *a1);
-void sub_141a7c310(void *a1, struct s_145302dc0_1 *a2);
+struct class_14636bde0 *sub_141a7c240(struct s_141a7c240_0 *a1);
+void sub_141a7c310(struct class_14636b4e0 *a1, struct s_145302dc0_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -6,12 +6,12 @@
 #include "unsorted/144de8620.h"
 #include "unsorted/144deb500.h"
 
-void sub_144deb420(uint64_t a1, uint64_t a2)
+uint64_t sub_144deb420(uint64_t a1, uint64_t a2)
 {
-    sub_144deb430(a1, a2); return;
+    return sub_144deb430(a1, a2);
 }
 
-void sub_144deb430(uint64_t a1, uint64_t a2)
+uint64_t sub_144deb430(uint64_t a1, uint64_t a2)
 {
     uint64_t v1, v3, v4, v5;
     struct s_144deb430_32 *v2;
@@ -43,6 +43,5 @@ void sub_144deb430(uint64_t a1, uint64_t a2)
             }
         }
     }
-    ((fn_t)*(uint64_u *)local_148)(a1, a2, *(uint64_u *)&local_148[8], *(uint64_u *)&local_148[24]);
-    return;
+    return ((fn_t)*(uint64_u *)local_148)(a1, a2, *(uint64_u *)&local_148[8], *(uint64_u *)&local_148[24]);
 }

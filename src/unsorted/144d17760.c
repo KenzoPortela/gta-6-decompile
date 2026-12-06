@@ -6,12 +6,12 @@
 #include "unsorted/141496af0.h"
 #include "unsorted/144d0abc0.h"
 
-void sub_144d17760(struct s_144d17760_0 *a1, uint32_t a2, void *a3)
+uint64_t sub_144d17760(struct s_144d17760_0 *a1, uint32_t a2, void *a3)
 {
     struct s_144d17760_32 *v1;
     struct s_144d17760_33 *v2;
     uint64_t v3, v4;
-    uint32_t v5, v6;
+    uint32_t v5, v6, v7;
 
     v1 = *(ptr_u *)a3;
     v2 = (struct s_144d17760_33 *)a1->f0x10_64;
@@ -30,9 +30,10 @@ void sub_144d17760(struct s_144d17760_0 *a1, uint32_t a2, void *a3)
         v6 = v1->f0x18_32;
         v3 = __clobbered_rdx;
     }
-    v1->f0x18_32 = v6 - 1;
+    v7 = v6 - 1;
+    v1->f0x18_32 = v7;
     if (v6 == 1) {
-        sub_140d0a190(v1, v3); return;
+        return sub_140d0a190(v1, v3);
     }
-    return;
+    return v7;
 }

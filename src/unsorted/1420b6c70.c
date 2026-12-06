@@ -9,7 +9,7 @@ int32_t sub_1420b6c70(void *a1)
 {
     uint64_t rdi;
     struct s_1420b6c70_32 *v1;
-    uint64_t v2, v3, v4;
+    uint64_t v2, v3, v4, v8;
     struct s_1420b6c70_33 *v5;
     struct s_1420b6c70_34 *v6;
     bool v7;
@@ -78,10 +78,11 @@ int32_t sub_1420b6c70(void *a1)
             return rdi;
         }
         v6 = (struct s_1420b6c70_34 *)v6->f0x1ef0_64;
+        v8 = (uint32_t)(v4 + 1);
         if ((((void *)v6 == &g_149a3ac60) | ((uint32_t)v4 > 10)) == 1) {
             sub_144d9dab0(&g_149a36d00);
             return rdi;
         }
-        v4 = (uint32_t)(v4 + 1);
+        v4 = v8;
     }
 }

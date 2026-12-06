@@ -6,19 +6,23 @@
 #include "unsorted/1422f3600.h"
 #include "unsorted/144042200.h"
 
-void class_14658fd00::vf0(void *a2)
+int8_t class_14658fd00::vf0(void *a2)
 {
+    uint64_t rax;
     uint32_t v1;
+    uint64_t v2;
     uint32_t local_20;
     uint32_t local_1c;
 
     sub_141c71240(&local_1c);
     v1 = *(uint32_u *)a2;
-    if (local_1c != v1) {
+    if (local_1c == v1) {
+        v2 = (rax & 0xffffffffffffff00) | 1;
+    } else {
         local_20 = v1;
-        class_146568c50__vf0(((uint64_t)((struct class_146568c50 *)__noarg)), &local_20);
+        v2 = class_146568c50__vf0((struct class_146568c50 *)__noarg, &local_20);
     }
-    return;
+    return v2;
 }
 
 void *class_14658fd00__vf1(uint64_t a1, void *a2)
@@ -29,7 +33,7 @@ void *class_14658fd00__vf1(uint64_t a1, void *a2)
 
 void *class_14658fd00::vf2(void *a2)
 {
-    class_146568c50__vf1(((uint64_t)((struct class_146568c50 *)__noarg)), a2);
+    class_146568c50__vf1((struct class_146568c50 *)__noarg, a2);
     return a2;
 }
 
@@ -59,7 +63,7 @@ int8_t class_146568c50__vf0(uint64_t a1, void *a2)
         v2 = (rax & 0xffffffffffffff00) | 1;
     } else {
         local_18 = v1;
-        v2 = class_146568c10__vf0(((uint64_t)((struct class_146568c10 *)__noarg)), &local_18);
+        v2 = class_146568c10__vf0((struct class_146568c10 *)__noarg, &local_18);
     }
     return v2;
 }
@@ -85,7 +89,7 @@ void sub_144042350(void *a1)
 
 void *class_146568c50::vf2(void *a2)
 {
-    class_146568c10__vf1(((uint64_t)((struct class_146568c10 *)__noarg)), a2);
+    class_146568c10__vf1((struct class_146568c10 *)__noarg, a2);
     return a2;
 }
 

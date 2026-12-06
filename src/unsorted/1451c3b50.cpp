@@ -25,10 +25,10 @@ int32_t class_1461d8dd0::vf3(struct s_1451c3b50_1 *a2)
     if ((v3 & 0x30) != 16) {
         return 0;
     }
-    if ((uint8_t)sub_1451c3bb0(((struct s_140014c20_0 *)(v1))) == 0) {
+    if ((uint8_t)sub_1451c3bb0(v1) == 0) {
         v4 = (uint64_t)this->vt->vf4;
         if (v4 != (uint64_t)sub_14503f490) {
-            if ((uint8_t)((fn_t)v4)(this)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v4))(this)   != 0) {
                 return v2;
             }
         }

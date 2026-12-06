@@ -66,7 +66,7 @@ struct s_145040290_1 {
 _Static_assert(sizeof(struct s_145040290_1) == 40, "");
 #define s_14503fc80_34 class_146536e00
 #define s_14503fbb0_0 class_1466cb1e0
-#define s_14503fbb0_34 class_1466cc990
+#define s_14503fbb0_16 class_1466cc990
 
 struct class_1462feb60;
 struct class_146334660;

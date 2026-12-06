@@ -7,7 +7,7 @@
 #include "unsorted/1411c4db0.h"
 #include "unsorted/144e53440.h"
 
-void sub_144e53310(void *a1)
+uint64_t sub_144e53310(void *a1)
 {
     struct s_144e53310_32 *v1;
     uint64_t v2, v3, v4, v6, v7;
@@ -37,33 +37,35 @@ void sub_144e53310(void *a1)
     }
     v8 = v1->f0x20_32;
     local_18 = *(uint128_u *)((void *)v1 + 16);
-    sub_144e533b0(v3 + 8, v1->f0x8_32, &local_18, v8);
-    return;
+    return sub_144e533b0(v3 + 8, v1->f0x8_32, &local_18, v8);
 }
 
-void sub_144e533b0(struct s_144e533b0_0 *a1, uint32_t a2, void *a3, float a4)
+uint64_t sub_144e533b0(struct s_144e533b0_0 *a1, uint32_t a2, void *a3, float a4)
 {
-    uint64_t v1, v4, v5;
-    uint128_t v2, v3;
+    void *v1;
+    bool v2;
+    uint128_t v3, v4;
+    uint64_t v5, v6;
     uint32_t local_4c;
     uint128_t local_48;
     uint128_t local_38;
 
-    v1 = sub_14003f3e0(a1->f0x28_64, a2, &local_4c);
-    if (v1 == 0) {
-        return;
+    v1 = (void *)sub_14003f3e0(a1->f0x28_64, a2, &local_4c);
+    if (v1 == NULL) {
+        return (uint64_t)v1;
     }
-    v2 = *(uint128_t *)(v1 + 16);
-    if (a4 != 1.0f) {
-        v3 = (uint128_t)as_u32(a4);
-        v4 = local_4c;
-        local_38 = v_fmuladd32x4(v_shuffle32x4(v3, v3, 0, 0, 0, 0), *(uint128_u *)a3, v2);
-        v5 = (uint64_t)&local_38;
+    v2 = f32_unordered(a4, 1.0f);
+    v3 = *(uint128_t *)(v1 + 16);
+    if (f32_lessgreater(a4, 1.0f) || v2) {
+        v4 = (uint128_t)as_u32(a4);
+        v5 = local_4c;
+        local_38 = v_fmuladd32x4(v_shuffle32x4(v4, v4, 0, 0, 0, 0), *(uint128_u *)a3, v3);
+        v6 = (uint64_t)&local_38;
     } else {
-        v4 = local_4c;
-        local_48 = v_fadd32x4(v2, *(uint128_u *)a3);
-        v5 = (uint64_t)&local_48;
+        v5 = local_4c;
+        local_48 = v_fadd32x4(v3, *(uint128_u *)a3);
+        v6 = (uint64_t)&local_48;
     }
-    sub_144e53440(a1->f0x20_64, a1->f0x38_64, v4, v5);
-    return;
+    v1 = (void *)sub_144e53440(a1->f0x20_64, a1->f0x38_64, v5, v6);
+    return (uint64_t)v1;
 }

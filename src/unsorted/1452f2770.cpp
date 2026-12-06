@@ -5,20 +5,22 @@
 #include "unsorted/14010a790.h"
 #include "unsorted/145026bd0.h"
 
-void class_14633c140::vf22()
+uint64_t class_14633c140::vf22()
 {
     uint64_t v1, v2;
+    uint8_t v3;
 
     v1 = (uint64_t)this->vt->vf4;
     if (v1 != (uint64_t)sub_145028510) {
         v2 = ((fn_t)v1)(this, sub_145028510);
     } else {
-        v2 = sub_145028510(this);
+        v2 = sub_145028510(this, 16);
     }
     if (v2 != 0) {
-        if (*(uint8_t *)(v2 + *(uint8_t *)&g_14abc3b60 + 192) != 255) {
-            return;
+        v3 = *(uint8_t *)(v2 + *(uint8_t *)&g_14abc3b60 + 192);
+        if (v3 != 255) {
+            return *(uint64_u *)(v2 + ((uint64_t)v3 << 3) + 16);
         }
     }
-    return;
+    return 0;
 }

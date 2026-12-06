@@ -34,6 +34,7 @@ _Static_assert(sizeof(struct class_146693cd0) == 59, "");
 
 struct class_14659e650;
 struct class_146693c70;
+struct class_146693ca0;
 struct class_146693cd0;
 
 extern const uint8_t g_146693c70[];
@@ -52,16 +53,16 @@ extern uint64_t g_149fe9518;
 
 uint64_t class_146693d00__vf1(void);
 struct class_14659e650 *class_146693d00__vf2(void);
-void sub_1448c9680(void);
+struct class_146693cd0 *sub_1448c9680(void);
 void sub_1448c96c0(uint64_t a1, struct class_146693cd0 *a2);
 uint64_t class_146693cd0__vf1(void);
 struct class_14659e650 *class_146693cd0__vf2(void);
 uint64_t class_146693cd0__vf3(void);
 uint64_t class_146693cd0__vf4(void);
-void sub_1448c97f0(void);
+struct class_146693ca0 *sub_1448c97f0(void);
 uint64_t class_146693ca0__vf1(void);
 struct class_14659e650 *class_146693ca0__vf2(void);
-void sub_1448c9890(void);
+struct class_146693c70 *sub_1448c9890(void);
 void sub_1448c98d0(uint64_t a1, struct class_146693c70 *a2);
 uint64_t class_146693c70__vf1(void);
 struct class_14659e650 *class_146693c70__vf2(void);

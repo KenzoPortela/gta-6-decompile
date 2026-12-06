@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/1400948a0.h"
 
-void class_14639b880::vf9()
+void *class_14639b880::vf9()
 {
     void *v1, *v2;
 
@@ -12,7 +12,7 @@ void class_14639b880::vf9()
     }
     v2 = (void *)this->vt->vf67__purecall(this);
     if (v2 == NULL) {
-        return;
+        return v2;
     }
-    VCALL(v2, 9)(v2); return;
+    return ((void *)(VCALL(v2, 9)(v2)));
 }

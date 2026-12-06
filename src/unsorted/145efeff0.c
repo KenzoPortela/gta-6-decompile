@@ -6,7 +6,7 @@
 #include "unsorted/14054e680.h"
 #include "unsorted/143e59600.h"
 
-uint64_t sub_145efeff0(void *a1)
+void sub_145efeff0(void *a1)
 {
     uint32_t v1, v6;
     uint64_t v2;
@@ -28,7 +28,6 @@ uint64_t sub_145efeff0(void *a1)
         v5 = *(ptr_u *)&g_1498d79a8;
         v6 = (uint32_t)(((uint64_t)a1 - v5->f0x0_64) / v5->f0x8_32) & 0x1ffff;
         *(uint32_u *)v4 = (*(uint32_u *)(v5->f0x28_64 + ((uint64_t)v6 << 2)) & 0xfffe0000) | v6;
-        a1 = (void *)(uint64_t)v6;
     }
-    return (uint64_t)a1;
+    return;
 }

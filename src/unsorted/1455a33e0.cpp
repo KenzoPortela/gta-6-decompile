@@ -24,10 +24,10 @@ int32_t class_1466be710::vf20()
     void *v10;
     int32_t v11;
     struct s_1455a33e0_36 *v12;
-    float v13;
-    uint128_t v14, v15;
+    float v13, v15;
+    uint128_t v14, v16;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = (struct s_1455a33e0_32 *)this->f0x10_64;
     if (v1 == NULL) {
         rbx = 0;
@@ -69,10 +69,15 @@ int32_t class_1466be710::vf20()
             sub_144ecf9b0();
             return rbx;
         }
-        v6 = ((struct s_140001440_34 *)(*(ptr_u *)&g_14a1e8388));
+        v6 = *(ptr_u *)&g_14a1e8388;
         v7 = v5 & 0x1ffff;
         v8 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)v7 << 2));
-        if ((v5 ^ v8) > 0x1ffff || (v9 = v6->f0x30_32, (v8 & v9) != v9)) {
+        if ((v5 ^ v8) > 0x1ffff) {
+            sub_144ecf9b0();
+            return rbx;
+        }
+        v9 = v6->f0x30_32;
+        if ((v8 & v9) != v9) {
             sub_144ecf9b0();
             return rbx;
         }
@@ -81,7 +86,7 @@ int32_t class_1466be710::vf20()
             sub_144ecf9b0();
             return rbx;
         }
-        v11 = (uint32_t)sub_145479a00(((struct class_1463cd390 *)(v2)), *(uint32_u *)(((char *)(v10)) + v7 * v6->f0x8_32 + 12), 0, 0);
+        v11 = (uint32_t)sub_145479a00(v2, *(uint32_u *)(v10 + v7 * v6->f0x8_32 + 12), 0, 0);
         if (v11 == -1) {
             sub_144ecf9b0();
             return rbx;
@@ -92,16 +97,17 @@ int32_t class_1466be710::vf20()
         } else {
             v13 = v12->f0xcd0_f32;
         }
-        ((uint64_t (*)(FD_ANYARGS))sub_1451b1120)(v1, 0.0, 1.0f, 0.0,   &v14);
-        ((uint64_t (*)(FD_ANYARGS))sub_144f4a750)(this->f0x268_64, insert128(__clobbered_xmm4, as_u32((float)v11), 0, 32), 0,   &v15);
-        if (!(as_f32((uint32_t)v14) / v13 + 25.0f >= as_f32((uint32_t)v15))) {
+        sub_1451b1120(v1, 0.0, 1.0f, 0.0,   &v14);
+        v15 = as_f32((uint32_t)v14) / v13 + 25.0f;
+        sub_144f4a750(this->f0x268_64, insert128(__clobbered_xmm4, as_u32((float)v11), 0, 32), 0,   &v16);
+        if (!(v15 >= as_f32((uint32_t)v16))) {
             sub_144ecf9b0();
             return rbx;
         }
     }
 L_b13:
     this->f0x240_8 = 0;
-    sub_140271460(((struct class_1465435f0 *)(sub_144da0df0(v1->f0x9c_32))), (uint8_t)rbx);
+    sub_140271460(sub_144da0df0(v1->f0x9c_32), (uint8_t)rbx);
     rbx = 0;
     sub_144ecf9b0();
     return rbx;

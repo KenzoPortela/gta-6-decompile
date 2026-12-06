@@ -66,7 +66,7 @@ int32_t sub_1413e70d0(struct s_1413e70d0_0 *a1, struct s_1413e70d0_1 *a2, void *
     if (a2 == NULL) {
         return 1;
     }
-    if ((uint8_t)VCALL(a2, 1)(a2, 0x77b14c55)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 1))(a2, 0x77b14c55)   == 0) {
         return 1;
     }
     v1 = a1->f0x9c_32;

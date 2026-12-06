@@ -75,7 +75,7 @@ extern const uint8_t g_14673d010[];
 
 void *sub_144d63c00(void *a1, struct s_144d63c00_1 *a2);
 void class_14673cea0__vf28(uint64_t a1, uint64_t a2, struct s_144d63ca0_2 *a3, uint64_t a4);
-void sub_144d63d20(uint64_t a1, struct s_144d63d20_1 *a2, struct s_144d63d20_2 *a3, uint64_t a4);
+uint64_t sub_144d63d20(uint64_t a1, struct s_144d63d20_1 *a2, struct s_144d63d20_2 *a3, uint64_t a4);
 void sub_144d63d90(struct s_144d63d90_0 *a1, void *a2);
 void sub_144d64070(uint32_t a1, struct s_144d64070_1 *a2, void *a3);
 

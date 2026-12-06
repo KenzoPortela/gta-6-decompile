@@ -14,8 +14,8 @@ int8_t class_1465fe280::vf4(struct s_14004dc20_0 *a2)
     struct s_14004d4a0_0 *v3;
     uint32_t v4;
     int32_t v5, v12;
-    uint8_t v11;
-    bool v13, v14;
+    uint8_t v11, v14;
+    bool v13, v15;
     uint8_t local_9;
 
     v1 = (struct s_145482930_32 *)sub_144e6ea00(a2, this->f0x2c_32);
@@ -30,7 +30,7 @@ int8_t class_1465fe280::vf4(struct s_14004dc20_0 *a2)
     if (v2 == 0) {
         return 0;
     }
-    v3 = (struct s_14004d4a0_0 *)sub_144e6e9f0(((void *)(v2)));
+    v3 = (struct s_14004d4a0_0 *)sub_144e6e9f0(v2);
     v4 = this->f0x10_32;
     v5 = this->f0x24_32;
     if (v5 > 918680078) {
@@ -94,10 +94,11 @@ L_b26:
     } else {
         v12 = local_9;
         v13 = (int32_t)this->f0x18_32 <= v12;
-        v14 = v11 == 0;
-        if (v14 || v13) {
-            if (v14) {
-                return v13;
+        v14 = v13;
+        v15 = v11 == 0;
+        if (v15 || v13) {
+            if (v15) {
+                return v14;
             }
             return v13 & ((int32_t)this->f0x1c_32 >= v12);
         }

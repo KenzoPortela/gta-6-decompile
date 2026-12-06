@@ -10,8 +10,8 @@
 void sub_14293fae0(void)
 {
     uint16_t v1;
-    struct s_14293fae0_32 *v2, *v3;
-    uint64_t v4;
+    struct s_14293fae0_32 *v2, *v4;
+    uint64_t v3, v5;
 
     sub_145cae330(&g_14a9ec4b0);
     sub_145cae330(&g_14a9ec3d0);
@@ -78,17 +78,18 @@ void sub_14293fae0(void)
         return;
     }
     v2 = *(ptr_u *)&g_14a9e90e8;
-    v3 = v2;
+    v3 = ((uint32_t)((uint64_t)v1 * 3) << 5) + (uint64_t)v2;
+    v4 = v2;
     do {
-        sub_142940540(v3);
-        if (v3->f0x2a_16 == 0) goto continue_b5;
-        v4 = v3->f0x20_64;
-        if (v4 != 0) {
-            sub_144d9c130(v4);
+        sub_142940540(v4);
+        if (v4->f0x2a_16 == 0) goto continue_b5;
+        v5 = v4->f0x20_64;
+        if (v5 != 0) {
+            sub_144d9c130(v5);
         }
     continue_b5:
-        v3 = (void *)v3 + 96;
-    } while ((uint64_t)v3 != ((uint32_t)((uint64_t)v1 * 3) << 5) + (uint64_t)v2);
+        v4 = (void *)v4 + 96;
+    } while ((uint64_t)v4 != v3);
     if (v2 != NULL) {
         sub_144d9c130(v2); return;
     }

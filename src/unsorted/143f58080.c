@@ -10,9 +10,9 @@ void sub_143f58080(struct s_143f58080_0 *a1)
 {
     struct s_143f58080_32 *v1;
     struct s_143f58080_33 *v2;
-    uint32_t v3, v5, v6, v7, v8;
+    uint32_t v3, v5, v6, v7, v8, v9, v10, v12, v13;
     uint64_t v4;
-    int32_t v9;
+    int32_t v11;
 
     v1 = *(ptr_u *)&g_14abbe8c8;
     v2 = (struct s_143f58080_33 *)a1->f0x0_64;
@@ -30,18 +30,18 @@ void sub_143f58080(struct s_143f58080_0 *a1)
         if (!(lshr32(v8, v7) & 1)) {
             return;
         }
-        v2->f0x20_32 = v2->f0x20_32 - 1;
+        v9 = atomic_add32((uint64_t)&v2->f0x20_32, 0xffffffff);
     } else {
         if ((v6 & v5) != 0) {
             return;
         }
-        v9 = v2->f0x20_32 + 1;
-        v2->f0x20_32 = v9;
-        if (v9 > (int32_t)v2->f0x24_32) {
-            v2->f0x20_32 = v2->f0x20_32 - 1;
+        v10 = atomic_add32((uint64_t)&v2->f0x20_32, 1);
+        v11 = v10 + 1;
+        if (v11 > (int32_t)v2->f0x24_32) {
+            v12 = atomic_add32((uint64_t)&v2->f0x20_32, 0xffffffff);
             return;
         }
-        *(uint32_u *)v4 = *(uint32_u *)v4 | v6;
+        v13 = atomic_or32(v4, v6);
     }
     sub_144e98dd0(v2, v3, 0); return;
 }

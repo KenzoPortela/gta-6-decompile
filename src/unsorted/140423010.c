@@ -17,10 +17,11 @@ int32_t sub_140423010(uint32_t a1, uint16_t a2)
         v2 = (struct s_140423010_32 *)sub_144eda820(a1);
         if (v2 == NULL) {
             v1 = 0;
-        } else if ((uint8_t)sub_1453d8250(v2, 0, 0, 1) != 0) {
-            v1 = (rsi & 0xffffffffffffff00) | 1;
         } else {
-            v1 = (rsi & 0xffffffffffffff00) | ((v2->f0x14_8 & 2) >> 1);
+            v1 = (rsi & 0xffffffffffffff00) | 1;
+            if ((uint8_t)sub_1453d8250(v2, 0, 0, 1) == 0) {
+                v1 = (rsi & 0xffffffffffffff00) | ((v2->f0x14_8 & 2) >> 1);
+            }
         }
     }
     return v1;

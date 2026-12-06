@@ -9,7 +9,7 @@ uint64_t sub_140a104a0(uint64_t a1)
 
 uint64_t sub_140a104b0(uint64_t a1)
 {
-    if (__builtin_expect(!!(a1 == 0), 0)) {
+    if (a1 == 0) {
         return 0;
     }
     if (*(uint64_u *)&g_149dc6328 == a1) {

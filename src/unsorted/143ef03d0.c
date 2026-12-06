@@ -3,14 +3,14 @@
 #include "unsorted/143ef03d0.h"
 #include "unsorted/1439569b0.h"
 
-uint64_t sub_143ef03d0(void *a1, struct s_143ef03d0_1 *a2, void *a3, uint16_t a4, uint16_t a5, uint8_t a6)
+void sub_143ef03d0(void *a1, struct s_143ef03d0_1 *a2, void *a3, uint16_t a4, uint16_t a5, uint8_t a6)
 {
     uint8_t v1;
     uint16_t v2;
-    uint64_t v3, v5, v6, v7, v10, v16, v20, v22;
+    uint64_t v3, v5, v6, v7, v10, v16, v17, v18, v22, v24;
     bool v4;
     void *v8;
-    uint32_t v9, v11, v12, v13, v14, v15, v17, v18, v19, v21;
+    uint32_t v9, v11, v12, v13, v14, v15, v19, v20, v21, v23;
 
     v1 = a6;
     v2 = a5;
@@ -50,41 +50,42 @@ uint64_t sub_143ef03d0(void *a1, struct s_143ef03d0_1 *a2, void *a3, uint16_t a4
         v14 = 0;
     } else {
         v15 = v2 - (uint32_t)v10;
-        v3 = v3 - 1;
-        v16 = 0;
+        v16 = v3 - 1;
+        v17 = v9 << 16;
+        v18 = 0;
         v14 = 0;
-        v17 = (uint16_t)v15 >= (uint16_t)v5 ? (uint32_t)v5 : v15;
+        v19 = (uint16_t)v15 >= (uint16_t)v5 ? (uint32_t)v5 : v15;
         for (;;) {
-            v18 = *(uint8_t *)(a3 + v16);
-            if (v9 >= v18) {
-                if (v9 == v18 && (uint16_t)v17 != 0) {
-                    v19 = (v9 << 16) + v16;
-                    v20 = (uint16_t)v14;
+            v20 = *(uint8_t *)(a3 + v18);
+            if (v9 >= v20) {
+                if (v9 == v20 && (uint16_t)v19 != 0) {
+                    v21 = v17 + v18;
+                    v22 = (uint16_t)v14;
                     v14 = v14 + 1;
-                    v17 = v17 - 1;
-                    *(uint32_u *)(a1 + (v20 << 2)) = v19;
+                    v19 = v19 - 1;
+                    *(uint32_u *)(a1 + (v22 << 2)) = v21;
                 }
             } else {
-                v21 = (v18 << 16) + (uint32_t)v16;
-                v22 = (uint16_t)v14;
+                v23 = (v20 << 16) + (uint32_t)v18;
+                v24 = (uint16_t)v14;
                 v14 = v14 + 1;
-                *(uint32_u *)(a1 + (v22 << 2)) = v21;
+                *(uint32_u *)(a1 + (v24 << 2)) = v23;
             }
             if ((uint16_t)v14 < v2) goto continue_143ef04d1;
             if ((uint16_t)v14 >= v2) {
-                return v3;
+                return;
             }
-            return memset(a1 + ((uint64_t)(uint16_t)v14 << 2), 0, ((uint64_t)(uint16_t)(v2 + ~v14) << 2) + 4);
+            memset(a1 + ((uint64_t)(uint16_t)v14 << 2), 0, ((uint64_t)(uint16_t)(v2 + ~v14) << 2) + 4); return;
         continue_143ef04d1:
-            if (v3 != v16) {
-                v16 = v16 + 1;
+            if (v16 != v18) {
+                v18 = v18 + 1;
             } else {
                 break;
             }
         }
     }
     if ((uint16_t)v14 >= v2) {
-        return v3;
+        return;
     }
-    return memset(a1 + ((uint64_t)(uint16_t)v14 << 2), 0, ((uint64_t)(uint16_t)(v2 + ~v14) << 2) + 4);
+    memset(a1 + ((uint64_t)(uint16_t)v14 << 2), 0, ((uint64_t)(uint16_t)(v2 + ~v14) << 2) + 4); return;
 }

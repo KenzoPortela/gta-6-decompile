@@ -8,35 +8,39 @@
 int8_t sub_1420f5380(struct s_1420f5380_0 *a1)
 {
     void *v1;
-    uint128_t v2, v5, v6;
+    uint128_t v2, v6, v7;
     double v3;
-    int32_t v4;
-    struct s_140652670_0 *v7;
-    uint64_t v8;
+    uint8_t v4;
+    int32_t v5;
+    struct s_140652670_0 *v8;
+    uint64_t v9;
 
     v1 = (void *)a1->f0x10_64;
     v2 = VCALL(v1, 37)(v1);
     v3 = a1->f0x490_f64;
     if (v3 >= 0.0) {
+        v4 = 1;
         if (as_f64((uint64_t)v2) >= v3 + a1->f0x468_f64) {
-            return 1;
+            return v4;
         }
     }
-    v4 = a1->f0x498_32;
-    if (v4 > -1) {
-        v5 = sub_140d2a5d0(a1, (uint32_t)v4);
-        if (as_f64((uint64_t)v2) >= as_f64((uint64_t)v5) + a1->f0x468_f64) {
-            return 1;
+    v5 = a1->f0x498_32;
+    if (v5 > -1) {
+        v6 = sub_140d2a5d0(a1, (uint32_t)v5);
+        v4 = 1;
+        if (as_f64((uint64_t)v2) >= as_f64((uint64_t)v6) + a1->f0x468_f64) {
+            return v4;
         }
-        v6 = __clobbered_xmm2;
+        v7 = __clobbered_xmm2;
     } else {
-        v6 = 0;
+        v7 = 0;
     }
-    v7 = (struct s_140652670_0 *)a1->f0x4a0_64;
-    if (v7 != NULL) {
-        v8 = sub_140652670(v7, __noarg, v6);
-        if ((uint8_t)v8 == 0) {
-            return 1;
+    v8 = (struct s_140652670_0 *)a1->f0x4a0_64;
+    if (v8 != NULL) {
+        v9 = sub_140652670(v8, __noarg, v7);
+        v4 = 1;
+        if ((uint8_t)v9 == 0) {
+            return v4;
         }
     }
     return 0;

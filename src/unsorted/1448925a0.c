@@ -8,6 +8,7 @@
 #include "unsorted/1400525e0.h"
 #include "unsorted/140068c00.h"
 #include "unsorted/14016d020.h"
+#include "unsorted/1401dda30.h"
 #include "unsorted/140229980.h"
 #include "unsorted/1402e5390.h"
 #include "unsorted/14037ffb0.h"
@@ -55,9 +56,10 @@ void sub_1448925a0(struct s_1448925a0_0 *a1, uint32_t a2, struct s_144892620_1 *
     return;
 }
 
-void sub_144892620(struct s_144892620_0 *a1, struct s_144892620_1 *a2, struct s_1448854e0_3 *a3)
+struct s_144892620_16 *sub_144892620(struct s_144892620_0 *a1, struct s_144892620_1 *a2, struct s_1448854e0_3 *a3)
 {
     struct s_144892620_32 *v1;
+    struct s_144892620_16 *v2;
 
     v1 = (struct s_144892620_32 *)sub_144e591d0(a2->f0x9c_32);
     if (v1 != NULL) {
@@ -69,10 +71,11 @@ void sub_144892620(struct s_144892620_0 *a1, struct s_144892620_1 *a2, struct s_
     if ((uint8_t)sub_144f4e390(a1, 3) == 0) {
         sub_144885a50(a2, a3);
     }
-    if (*(uint16_u *)(sub_144db6340(a1->f0x9c_32) + 1788) == 0xffff) {
-        sub_1448851a0(a2, 0, a3); return;
+    v2 = (struct s_144892620_16 *)sub_144db6340(a1->f0x9c_32);
+    if (v2->f0x6fc_16 == 0xffff) {
+        return sub_1448851a0(a2, 0, a3);
     }
-    return;
+    return v2;
 }
 
 void sub_1448926b0(struct s_1448926b0_0 *a1, struct s_1448926b0_1 *a2)

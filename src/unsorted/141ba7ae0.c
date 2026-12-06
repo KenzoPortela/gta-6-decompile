@@ -26,7 +26,7 @@ void sub_141ba7ae0(struct s_141ba7ae0_0 *a1, uint32_t a2, uint32_t a3)
         return;
     }
     if ((v3->f0xc0_8 & 4) == 0) {
-        if ((uint8_t)VCALL(v3, 6)(v3, 1, 0, local_1c)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 6))(v3, 1, 0, local_1c)   == 0) {
             a1->f0x14_32 = v1;
             return;
         }

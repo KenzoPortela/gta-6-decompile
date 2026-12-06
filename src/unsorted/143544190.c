@@ -7,7 +7,7 @@
 #include "unsorted/144fc5ef0.h"
 #include "unsorted/144fc5f60.h"
 
-uint128_t sub_143544190(void *a1, struct s_143544190_1 *a2, float a3, float a4, uint32_t a5)
+void sub_143544190(void *a1, struct s_143544190_1 *a2, float a3, float a4, uint32_t a5)
 {
     void *v1, *v3, *v8, *v12, *v14, *v31, *v74;
     v256_t v2, v4;
@@ -15,7 +15,7 @@ uint128_t sub_143544190(void *a1, struct s_143544190_1 *a2, float a3, float a4, 
     uint128_t v6, v7, v10, v11, v13, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28,
         v29, v30, v32, v33, v34, v35, v36, v37, v38, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48,
         v51, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71,
-        v72, v73, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85, v86, v87, v88;
+        v72, v73, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85, v86, v87;
     uint64_t v9;
     float v15, v49, v50, v52, v53;
     uint128_t local_b8;
@@ -121,7 +121,6 @@ uint128_t sub_143544190(void *a1, struct s_143544190_1 *a2, float a3, float a4, 
     v86 = v_fadd32x4(v80, v84);
     v87 = v_fadd32x4(v81, v85);
     *(uint128_t *)v8 = v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v84, v80), v86, 0, 4, 1, 5), v_shuffle32x4(v73, v86, 2, 1, 5, 7), 2, 1, 4, 6);
-    v88 = v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v85, v81), v87, 0, 4, 1, 5), v_shuffle32x4(v75, v87, 2, 1, 5, 7), 2, 1, 4, 6);
-    *(uint128_t *)v74 = v88;
-    return v88;
+    *(uint128_t *)v74 = v_shuffle32x4(v_shuffle32x4(v_fsub32x4(v85, v81), v87, 0, 4, 1, 5), v_shuffle32x4(v75, v87, 2, 1, 5, 7), 2, 1, 4, 6);
+    return;
 }

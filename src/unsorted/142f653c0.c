@@ -5,11 +5,11 @@
 int32_t sub_142f653c0(struct s_142f653c0_0 *a1, uint32_t a2)
 {
     uint64_t rdi;
-    uint32_t v1, v3;
+    uint32_t v1, v3, v11;
     struct s_142f653c0_32 *v2;
     struct s_142f653c0_33 *v4;
-    void *v5, *v8, *v12, *v14;
-    int64_t v6, v11, v13;
+    void *v5, *v8, *v13, *v15;
+    int64_t v6, v12, v14;
     struct s_142f653c0_34 *v7;
     uint64_t v9, v10;
 
@@ -47,25 +47,26 @@ int32_t sub_142f653c0(struct s_142f653c0_0 *a1, uint32_t a2)
     v8 = (void *)v7->f0x8_64;
     v9 = a2;
     v10 = VCALL(v8, 5)(v8, v9, v1, v3);
+    v11 = (rdi & 0xffffffffffffff00) | 1;
     for (;;) {
         if ((uint8_t)v10 != 0) {
-            return (rdi & 0xffffffffffffff00) | 1;
+            return v11;
         }
         v7 = (struct s_142f653c0_34 *)v7->f0x10_64;
         if (v7 != NULL) goto continue_b23;
-        v11 = (int32_t)a1->f0x50_32;
-        v12 = (void *)a1->f0x48_64;
-        v13 = (int32_t)v6;
+        v12 = (int32_t)a1->f0x50_32;
+        v13 = (void *)a1->f0x48_64;
+        v14 = (int32_t)v6;
         do {
-            v6 = v13 + 1;
-            if (v6 >= v11) {
+            v6 = v14 + 1;
+            if (v6 >= v12) {
                 return 0;
             }
-            v7 = *(ptr_u *)(v12 + (v13 << 3) + 8);
-            v13 = v6;
+            v7 = *(ptr_u *)(v13 + (v14 << 3) + 8);
+            v14 = v6;
         } while (v7 == NULL);
     continue_b23:
-        v14 = (void *)v7->f0x8_64;
-        v10 = VCALL(v14, 5)(v14, v9);
+        v15 = (void *)v7->f0x8_64;
+        v10 = VCALL(v15, 5)(v15, v9);
     }
 }

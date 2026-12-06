@@ -9,18 +9,18 @@
 
 void class_146637910::dtor()
 {
-    void *v1, *v2, *v4;
+    void *v1, *v2;
     uint32_t v3;
+    struct class_14663bde0 *v4;
     struct s_14503e5c0_0 *v5;
 
-    this->vt = ((struct class_146637910_vtbl *)((void *)&g_146637910));
+    this->vt = (void *)&g_146637910;
     v1 = (void *)(this->f0x30_64 & 0xfffffffffffffffc);
-    v2 = ((char *)(v1)) + 8;
-    v3 = *(uint32_u *)v2;
-    *(uint32_u *)v2 = v3 - 1;
+    v2 = v1 + 8;
+    v3 = atomic_add32((uint64_t)v2, 0xffffffff);
     if (v3 == 1) {
         v4 = *(ptr_u *)&g_14abcc310;
-        VCALL(v4, 12)(v4, v1);
+        v4->vt->vf12__purecall(v4, v1);
     }
     v5 = (struct s_14503e5c0_0 *)this->f0x20_64;
     if (v5 != NULL) {

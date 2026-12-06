@@ -36,7 +36,7 @@ int32_t sub_140de9ed0(struct s_140de9ed0_0 *a1, uint64_t a2, void *a3, void *a4,
     *(uint32_u *)local_d8 = 0x3f800000;
     *(uint32_u *)&local_d8[20] = 0x3f800000;
     *(uint32_u *)&local_d8[40] = 0x3f800000;
-    if ((uint8_t)VCALL(a1, 81)(a1)   == 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 81))(a1)   == 0) {
         v4 = 0xffffffff;
     } else {
         sub_14006e840(VCALL(a1, 21)(a1), local_f0, v3);

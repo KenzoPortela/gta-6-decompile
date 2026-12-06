@@ -32,7 +32,7 @@ void sub_144bdff80(struct s_144bdff80_0 *a1, uint8_t a2, int32_t a3)
     if (v1 == 0) {
         return;
     }
-    v3 = (struct s_144bdff80_32 *)((void * (*)(FD_ANYARGS))sub_14526e340)(local_48,   &v4);
+    v3 = (struct s_144bdff80_32 *)sub_14526e340(local_48,   &v4);
     if (v3 == NULL) {
         return;
     }
@@ -41,7 +41,7 @@ void sub_144bdff80(struct s_144bdff80_0 *a1, uint8_t a2, int32_t a3)
     if (v6 == NULL) {
         v7 = v5;
     } else {
-        ((uint64_t (*)(FD_ANYARGS))sub_1409c4a90)(v6, 0, 0,   &v4);
+        sub_1409c4a90(v6, 0, 0,   &v4);
         v7 = v3->f0x9c_32;
     }
     if (a3 == -1) {

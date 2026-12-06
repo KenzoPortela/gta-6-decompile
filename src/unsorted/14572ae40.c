@@ -50,12 +50,12 @@ void sub_14572ae40(struct class_1466a7c90 *a1, struct s_14572ae40_1 *a2)
             *(uint64_u *)&g_146df5b88 = v11;
             *(uint8_t *)local_78 = 0.33f > (float)(int32_t)((uint32_t)v11 & 0x7fff) * 3.051851e-5f;
             sub_14598b650(a2, local_78);
-            v10 = 1;
             v8 = __clobbered_rdx;
+            v10 = 1;
         }
     } else {
-        v10 = 0;
         v8 = __clobbered_rdx;
+        v10 = 0;
     }
     if ((uint8_t)sub_14572b110() != 0) {
         v12 = 36;

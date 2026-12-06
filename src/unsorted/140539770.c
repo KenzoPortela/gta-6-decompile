@@ -57,7 +57,7 @@ void *sub_140539860(uint32_t a1)
     sub_140004b40(&g_149ab15c8);
     v1 = (void *)sub_14074a830((uint8_t)a1);
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 3)(v1, (a1 >> 8) & 0xf000)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 3))(v1, (a1 >> 8) & 0xf000)   != 0) {
             sub_144d9dab0(&g_149ab15c8);
             return v1;
         }

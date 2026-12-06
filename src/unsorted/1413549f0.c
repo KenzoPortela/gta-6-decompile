@@ -19,8 +19,9 @@ int8_t sub_1413549f0(uint32_t a1, uint32_t a2, uint32_t a3)
     }
     if ((uint8_t)sub_141354a50(a1, a2) != 0) {
         v3 = sub_1418308a0(a3);
+        v2 = 1;
         if ((uint8_t)v3 == 0) {
-            return 1;
+            return v2;
         }
     }
     return 0;

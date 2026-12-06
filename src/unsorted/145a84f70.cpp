@@ -16,11 +16,11 @@ void class_1462f2250::vf11(void *a2)
     uint8_t local_30[16];
 
     this->vt->vf28__purecall(this, local_30);
-    v1 = ((struct s_14050c330_0 *)(*(ptr_u *)local_30));
-    v2 = ((struct s_14031f560_33 *)(*(ptr_u *)&local_30[8]));
+    v1 = *(ptr_u *)local_30;
+    v2 = *(ptr_u *)&local_30[8];
     sub_1405932b0(v2);
     if (v2 != NULL && v1 != NULL) {
-        sub_141d0ab60(((struct s_14150e570_0 *)(((char *)((void *)this)) + 56)), v1, a2, this->f0x168_32);
+        sub_141d0ab60((void *)this + 56, v1, a2, this->f0x168_32);
     }
     return;
 }

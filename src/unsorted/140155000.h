@@ -90,7 +90,7 @@ struct class_146528d70;
 
 extern uint64_t g_14aad4560;
 
-void sub_140155000(struct s_140155000_0 *a1, uint32_t a2, struct s_140155160_0 *a3);
+uint64_t sub_140155000(struct s_140155000_0 *a1, uint32_t a2, struct s_140155160_0 *a3);
 void sub_140155160(struct s_140155160_0 *a1);
 
 #ifdef __cplusplus

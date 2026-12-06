@@ -8,11 +8,11 @@
 void sub_1421ae7d0(struct s_1421ae7d0_0 *a1, void *a2, struct s_1421ae7d0_2 *a3, void *a4, uint64_t a5, uint64_t a6)
 {
     struct s_1421ae7d0_32 *v1;
-    uint64_t v2, v5, v6, v7, v10, v15;
+    uint64_t v2, v5, v6, v7, v10, v16;
     uint128_t v3, v8;
     float v4, v9;
-    void *v11, *v12, *v13;
-    v256_t v14;
+    void *v11, *v12, *v13, *v14;
+    v256_t v15;
     uint8_t local_c8[48];
     uint8_t local_98[48];
 
@@ -33,13 +33,14 @@ void sub_1421ae7d0(struct s_1421ae7d0_0 *a1, void *a2, struct s_1421ae7d0_2 *a3,
             v12 = (void *)(v10 + 72);
             *(float_u *)v12 = f32_fma(v4, v9, *(float_u *)v12);
             v13 = (void *)(a1->f0x0_64 + v6);
+            v14 = v13 + 48;
             sub_142179cd0(v13, local_98);
-            sub_142179e10(v13 + 48, local_c8, local_98);
-            v14 = *(v256_u *)local_c8;
+            sub_142179e10(v14, local_c8, local_98);
+            v15 = *(v256_u *)local_c8;
             v5 = v5 + 1;
-            v15 = v6 + *(uint64_u *)a2;
-            *(v256_u *)(v15 + 64) = *(v256_u *)&local_c8[16];
-            *(v256_u *)(v15 + 48) = v14;
+            v16 = v6 + *(uint64_u *)a2;
+            *(v256_u *)(v16 + 64) = *(v256_u *)&local_c8[16];
+            *(v256_u *)(v16 + 48) = v15;
             v6 = v6 + 48;
         } while (v5 < a3->f0x8_64);
     }

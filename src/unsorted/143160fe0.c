@@ -3,8 +3,8 @@
 #include "unsorted/143160fe0.h"
 #include "unsorted/1400f0e10.h"
 #include "unsorted/14023cba0.h"
+#include "unsorted/140521ee0.h"
 #include "unsorted/140661a20.h"
-#include "unsorted/1407b2b00.h"
 #include "unsorted/144eda870.h"
 #include "unsorted/145227760.h"
 #include "unsorted/14524c030.h"
@@ -37,7 +37,7 @@ void sub_143160fe0(uint32_t a1, uint32_t a2)
         sub_1402499a0(v1, &local_28, a2, 1, 0);
         v2 = (struct s_143160fe0_33 *)local_28;
         if (v2 != NULL) {
-            if ((uint32_t)VCALL(v2, 6)(v2)   == 2) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v2, 6))(v2)   == 2) {
                 v2->f0x100_8 = 1;
                 sub_140667930(v2);
             }

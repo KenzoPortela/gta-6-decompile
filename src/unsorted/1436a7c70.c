@@ -7,7 +7,7 @@
 #include "unsorted/1414e43a0.h"
 #include "unsorted/1414e4e60.h"
 
-void class_1464c80d0__vf63(void)
+uint64_t class_1464c80d0__vf63(void)
 {
     struct s_1436a7c70_32 *v1;
     struct s_1436a7c70_33 *v2;
@@ -28,7 +28,7 @@ void class_1464c80d0__vf63(void)
         }
         *(uint32_u *)&local_50[32] = v3;
         *(uint32_u *)&local_50[36] = v3;
-        sub_1414e4fc0(v2, local_50);
+        v2 = (struct s_1436a7c70_33 *)sub_1414e4fc0(v2, local_50);
     }
-    return;
+    return (uint64_t)v2;
 }

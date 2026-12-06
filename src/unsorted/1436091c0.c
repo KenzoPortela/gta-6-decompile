@@ -36,7 +36,7 @@ void *class_146479db0__vf1(uint64_t a1, void *a2, struct s_1436091c0_2 *a3)
     if (v4 == NULL) {
         return a2;
     }
-    if ((uint8_t)VCALL(v4, 1)(v4, 0xa97e88aa)   != 0 && v4->f0x8_32 == 2) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v4, 1))(v4, 0xa97e88aa)   != 0 && v4->f0x8_32 == 2) {
         v5 = v4->f0xc_32;
         if (v5 != 0) {
             *(uint32_u *)a2 = v5;

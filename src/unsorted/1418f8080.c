@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1418f8080.h"
+#include "unsorted/14001cc30.h"
 #include "unsorted/14003c8e0.h"
 #include "unsorted/1400ff260.h"
 #include "unsorted/1401989f0.h"
@@ -89,15 +90,15 @@ void sub_1418f8080(struct s_1418f8080_0 *a1, struct s_1418f8080_1 *a2, void *a3,
 
 int32_t sub_1418f8210(struct s_141293e30_2 *a1, struct s_1418f8210_1 *a2)
 {
-    uint64_t v1, v3, v5, v6, v15, v19;
+    uint64_t v1, v3, v5, v6, v15, v16, v20, v21;
     struct s_1418f8210_32 *v2;
     uint32_t v4, v8, v9;
     struct s_1418f8210_33 *v7;
-    uint16_t v10, v13, v17;
+    uint16_t v10, v13, v18;
     struct s_1400ff260_0 *v11;
     struct s_1418f8210_34 *v12;
-    void *v14, *v18;
-    struct s_1418f8210_35 *v16;
+    void *v14, *v19;
+    struct s_1418f8210_35 *v17;
     uint8_t local_178[44];
     uint32_t local_14c;
     uint8_t local_148[264];
@@ -142,30 +143,32 @@ int32_t sub_1418f8210(struct s_141293e30_2 *a1, struct s_1418f8210_1 *a2)
             v13 = v12->f0x10_16;
             if (v13 != 0) {
                 v14 = (void *)v12->f0x8_64;
-                v15 = 0;
+                v15 = (uint32_t)v13 << 4;
+                v16 = 0;
                 do {
-                    if (*(uint32_u *)(v14 + v15) == v4) {
+                    if (*(uint32_u *)(v14 + v16) == v4) {
                         return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
                     }
-                    v15 = v15 + 16;
-                } while ((uint32_t)v13 << 4 != v15);
+                    v16 = v16 + 16;
+                } while (v15 != v16);
             }
         }
-        v16 = (struct s_1418f8210_35 *)sub_1400ff260(v11, v10, v9);
-        if (v16 == NULL) goto continue_1418f82be;
-        if (v16->f0x0_32 == v4) {
+        v17 = (struct s_1418f8210_35 *)sub_1400ff260(v11, v10, v9);
+        if (v17 == NULL) goto continue_1418f82be;
+        if (v17->f0x0_32 == v4) {
             return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
         }
-        v17 = v16->f0x10_16;
-        if (v17 == 0) goto continue_1418f82be;
-        v18 = (void *)v16->f0x8_64;
-        v19 = 0;
+        v18 = v17->f0x10_16;
+        if (v18 == 0) goto continue_1418f82be;
+        v19 = (void *)v17->f0x8_64;
+        v20 = (uint32_t)v18 << 4;
+        v21 = 0;
         do {
-            if (*(uint32_u *)(v18 + v19) == v4) {
+            if (*(uint32_u *)(v19 + v21) == v4) {
                 return (v1 & 0xffffffffffffff00) | ((uint8_t)v1 & 1);
             }
-            v19 = v19 + 16;
-        } while ((uint32_t)v17 << 4 != v19);
+            v21 = v21 + 16;
+        } while (v20 != v21);
     continue_1418f82be:
         v6 = v6 + 1;
         v1 = (v1 & 0xffffffffffffff00) | (uint8_t)(v6 < v5);

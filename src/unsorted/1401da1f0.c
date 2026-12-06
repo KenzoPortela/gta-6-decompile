@@ -41,8 +41,10 @@ void sub_1401da200(uint32_t a1)
 
 void sub_1401da270(void)
 {
+    uint32_t v1;
+
     sub_14034c770(1);
-    *(uint32_u *)&g_14712b624 = *(uint32_u *)&g_14712b624 - 1;
+    v1 = atomic_add32((uint64_t)&g_14712b624, 0xffffffff);
     sub_14048ebe0();
     *(uint32_u *)&g_14712b620 = 0;
     return;

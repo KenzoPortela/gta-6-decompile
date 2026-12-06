@@ -20,14 +20,16 @@ int32_t sub_1423ad260(void *a1, uint8_t a2, struct s_1456b6b10_0 *a3, uint32_t a
 {
     uint64_t rbx;
     uint8_t v1;
+    uint32_t v2;
     uint32_t local_c;
 
     v1 = *(uint8_t *)a1 ^ a2;
+    v2 = (rbx & 0xffffffffffffff00) | v1;
     if (v1 == 1) {
         local_c = a4;
         sub_1423ad290(a1, a2, a3, &local_c);
     }
-    return (rbx & 0xffffffffffffff00) | v1;
+    return v2;
 }
 
 void sub_1423ad290(void *a1, uint8_t a2, struct s_1456b6b10_0 *a3, void *a4)

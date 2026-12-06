@@ -4,7 +4,7 @@
 #include "unsorted/14001cc30.h"
 #include "unsorted/1406434b0.h"
 
-void sub_141b0f180(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5)
+uint64_t sub_141b0f180(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5)
 {
     struct s_141b0f180_32 *v1;
     void *v2;
@@ -26,8 +26,8 @@ void sub_141b0f180(uint32_t a1, void *a2, void *a3, void *a4, uint64_t a5)
             v4 = local_50;
             local_48 = local_58;
             local_40 = v4;
-            VCALL(v2, 24)(v2, a3, v3, 6, &local_48, &local_40);
+            v1 = (struct s_141b0f180_32 *)VCALL(v2, 24)(v2, a3, v3, 6, &local_48, &local_40);
         }
     }
-    return;
+    return (uint64_t)v1;
 }

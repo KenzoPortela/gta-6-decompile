@@ -24,7 +24,7 @@ void sub_1456b80b0(uint32_t a1, uint64_t a2, void *a3)
     v4 = (struct s_1456b80b0_33 *)sub_144ecfea0(a2);
     v5 = v4->f0x10_32;
     local_a8 = *(uint128_t *)v4;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_a8, v5, 1,   &v6);
+    sub_144edcc50(&local_a8, v5, 1,   &v6);
     v7 = *(float_u *)a3 - as_f32((uint32_t)v6);
     v8 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v7), 0x40490fdb, 0xc0490fdb));
     v9 = fmodf(v8 + v7, 6.2831855f);

@@ -46,7 +46,7 @@ void sub_144853b70(struct s_144853b70_0 *a1, uint32_t a2)
             if (v8 == NULL) goto continue_b12;
             do {
                 v9 = (struct s_144853b70_33 *)v8->f0x510_64;
-                sub_144d9c130(v8);
+                sub_144d9c130(v8, 24);
                 v8 = v9;
             } while (v8 != NULL);
             v7 = v3->f0x10_32;
@@ -58,7 +58,7 @@ void sub_144853b70(struct s_144853b70_0 *a1, uint32_t a2)
     if (v10 != 0) {
         sub_144d9c130(v10);
     }
-    sub_144d9c130(v3);
+    sub_144d9c130(v3, 40);
     a1->f0x10_32 = a1->f0x10_32 - 1;
     return;
 }

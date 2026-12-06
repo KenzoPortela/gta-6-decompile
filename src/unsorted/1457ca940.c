@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1457ca940.h"
-#include "unsorted/140daed40.h"
+#include "unsorted/14052fa30.h"
 #include "unsorted/1411adf70.h"
 #include "unsorted/1419aff30.h"
 #include "unsorted/142205bd0.h"
@@ -11,8 +11,8 @@
 
 void sub_1457ca940(struct s_1457ca940_0 *a1, void *a2, void *a3)
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v7, v9, v12, v13, v15, v16, v17;
-    void *v8, *v10, *v11, *v14, *v18, *v20;
+    uint64_t v1, v2, v3, v4, v5, v6, v7, v13, v15, v17;
+    void *v8, *v9, *v10, *v11, *v12, *v14, *v16, *v18, *v20;
     struct s_1419aff30_0 *v19;
 
     v1 = a1->f0x0_64;
@@ -27,16 +27,16 @@ void sub_1457ca940(struct s_1457ca940_0 *a1, void *a2, void *a3)
     v7 = v6 << 3;
     v8 = a2 - v1;
     if (v6 > 511) {
-        v9 = sub_1456e18f0(v7);
+        v9 = (void *)sub_1456e18f0(v7, 255);
     } else {
         if (v6 == 0) {
-            v9 = 0;
+            v9 = NULL;
             goto L_b6;
         }
-        v9 = sub_144f97130(v7);
+        v9 = (void *)sub_144f97130(v7, 255);
     }
-    v8 = v8 + v9;
-    if (v9 != 0) {
+    v8 = v8 + (uint64_t)v9;
+    if (v9 != NULL) {
         *(uint64_u *)v8 = *(uint64_u *)a3;
     }
 L_b6:
@@ -46,7 +46,7 @@ L_b6:
         if (v10 != a2) {
             v12 = v9;
             do {
-                if (v12 != 0) {
+                if (v12 != NULL) {
                     v13 = *(uint64_u *)v10;
                     *(uint64_u *)v10 = 0;
                     *(uint64_u *)v12 = v13;
@@ -72,7 +72,7 @@ L_b6:
     } else if (v10 != a2) {
         v16 = v9;
         do {
-            if (v16 != 0) {
+            if (v16 != NULL) {
                 v17 = *(uint64_u *)v10;
                 *(uint64_u *)v10 = 0;
                 *(uint64_u *)v16 = v17;
@@ -103,8 +103,8 @@ L_b6:
         }
         sub_144d9c130(v10);
     }
-    a1->f0x0_64 = v9;
-    a1->f0x8_64 = v9 + (v3 << 3);
-    a1->f0x10_64 = v9 + v7;
+    a1->f0x0_64 = (uint64_t)v9;
+    a1->f0x8_64 = (uint64_t)v9 + (v3 << 3);
+    a1->f0x10_64 = (uint64_t)v9 + v7;
     return;
 }

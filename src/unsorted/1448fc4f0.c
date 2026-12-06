@@ -2,9 +2,9 @@
 #include "imports.h"
 #include "unsorted/1448fc4f0.h"
 
-float sub_1448fc4f0(struct s_1448fc4f0_0 *a1, uint128_t a2, float a3, float a4)
+void sub_1448fc4f0(struct s_1448fc4f0_0 *a1, uint128_t a2, float a3, float a4)
 {
-    float v1, v2, v4, v5;
+    float v1, v2, v4;
     uint128_t v3;
 
     a1->f0x0_32 = a2;
@@ -22,7 +22,6 @@ float sub_1448fc4f0(struct s_1448fc4f0_0 *a1, uint128_t a2, float a3, float a4)
     a1->f0x24_f32 = as_f32((uint32_t)a2) * as_f32((uint32_t)a2) * a3;
     a1->f0x28_f32 = as_f32((uint32_t)v3) * a3;
     a1->f0x2c_f32 = v4 * a3;
-    v5 = f32_sqrt(a3);
-    a1->f0x30_f32 = v5;
-    return v5;
+    a1->f0x30_f32 = f32_sqrt(a3);
+    return;
 }

@@ -47,17 +47,20 @@ void class_14646f1b0::vf2(struct class_1462e68f0 *a2, uint32_t a3, uint64_t a4)
             v13 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v11 >> 17) & 0x1f) << 3))));
             if (v13 != NULL) {
                 v14 = *(uint32_u *)(v13->f0x28_64 + (v12 << 2));
-                if (((v14 >> 17) & 0x3ff) == v11 >> 22 && (v15 = v13->f0x30_32, (v14 & v15) == v15)) {
-                    v16 = (void *)v13->f0x0_64;
-                    if (v16 != NULL) {
-                        v17 = ((char *)(v16)) + (uint32_t)v12 * v13->f0x8_32;
-                        if ((uint8_t)sub_144f60190(*(uint32_u *)(((char *)(v17)) + 156)) != 0) {
-                            v18 = ((struct s_140500770_35 *)(*(ptr_u *)(((char *)(v17)) + 40)));
-                            if (v18 != NULL) {
-                                v19 = v18->f0x138_8;
-                                if (v19 == 1 || v19 == 16 || v19 == 13) {
-                                    if (v18->f0x10_32 == a3) {
-                                        this->f0x148_64 = (uint64_t)v18;
+                if (((v14 >> 17) & 0x3ff) == v11 >> 22) {
+                    v15 = v13->f0x30_32;
+                    if ((v14 & v15) == v15) {
+                        v16 = (void *)v13->f0x0_64;
+                        if (v16 != NULL) {
+                            v17 = ((char *)(v16)) + (uint32_t)v12 * v13->f0x8_32;
+                            if ((uint8_t)sub_144f60190(*(uint32_u *)(((char *)(v17)) + 156)) != 0) {
+                                v18 = ((struct s_140500770_35 *)(*(ptr_u *)(((char *)(v17)) + 40)));
+                                if (v18 != NULL) {
+                                    v19 = v18->f0x138_8;
+                                    if (v19 == 1 || v19 == 16 || v19 == 13) {
+                                        if (v18->f0x10_32 == a3) {
+                                            this->f0x148_64 = (uint64_t)v18;
+                                        }
                                     }
                                 }
                             }

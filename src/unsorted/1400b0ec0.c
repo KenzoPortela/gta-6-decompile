@@ -17,11 +17,11 @@ uint64_t sub_1400b0ec0(struct s_1400b0ec0_0 *a1, void *a2, void *a3, uint8_t a4)
     uint8_t local_128[258];
 
     v1 = *(ptr_u *)(a2 + ((uint64_t)a4 << 3) + 72);
-    if (__builtin_expect(!!(v1 == NULL), 0)) {
+    if (v1 == NULL) {
         v2 = 1;
     } else {
-        if (__builtin_expect(!!(a3 == NULL), 0)) {
-            if (__builtin_expect(!!(a1 == NULL), 0)) {
+        if (a3 == NULL) {
+            if (a1 == NULL) {
                 a3 = NULL;
                 v3 = 0;
             } else {
@@ -72,7 +72,7 @@ struct s_1400b1010_0 *sub_1400b1010(struct s_1400b1010_0 *a1, struct s_1400b1010
 
     a1->f0x0_64 = 0;
     a1->f0x8_64 = (uint64_t)a2;
-    if (__builtin_expect(!!(a2 == NULL), 0)) {
+    if (a2 == NULL) {
         v1 = 0;
     } else {
         v1 = a2->f0x28_64;

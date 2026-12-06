@@ -9,8 +9,8 @@ int32_t sub_14513c500(struct s_14513c500_0 *a1, struct s_14513c500_1 *a2, int32_
 {
     void *v1, *v2;
     int32_t v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
-    uint64_t v13, v15, v16;
-    uint32_t v14;
+    uint32_t v13, v14, v16;
+    uint64_t v15, v17, v18;
 
     v1 = (void *)a7;
     v2 = (void *)a8;
@@ -33,25 +33,27 @@ int32_t sub_14513c500(struct s_14513c500_0 *a1, struct s_14513c500_1 *a2, int32_
     if (v6 > v8 || v10 > v12) {
         return 0;
     }
-    v13 = v6;
+    v13 = v8 + 1;
+    v14 = v12 - v10 + 1;
+    v15 = v6;
     do {
-        v14 = *(uint32_u *)((void *)a1 + (v13 << 3));
-        v15 = v10;
-        v16 = (uint32_t)(v12 - v10 + 1);
+        v16 = *(uint32_u *)((void *)a1 + (v15 << 3));
+        v17 = v10;
+        v18 = v14;
         for (;;) {
-            if (*(uint32_u *)((void *)a2 + (v15 << 3)) == v14) {
-                *(uint32_u *)v1 = v13;
-                *(uint32_u *)v2 = v15;
-                return (v16 & 0xffffffffffffff00) | 1;
+            if (*(uint32_u *)((void *)a2 + (v17 << 3)) == v16) {
+                *(uint32_u *)v1 = v15;
+                *(uint32_u *)v2 = v17;
+                return (v18 & 0xffffffffffffff00) | 1;
             }
-            if ((uint32_t)v16 != 1) {
-                v15 = v15 + 1;
-                v16 = (uint32_t)v16 - 1;
+            if ((uint32_t)v18 != 1) {
+                v17 = v17 + 1;
+                v18 = (uint32_t)v18 - 1;
             } else {
                 break;
             }
         }
-        v13 = v13 + 1;
-    } while ((uint32_t)(v8 + 1) != (uint32_t)v13);
+        v15 = v15 + 1;
+    } while (v13 != (uint32_t)v15);
     return 0;
 }

@@ -13,7 +13,7 @@ struct s_1400016d0_33;
 struct s_142d941a0_0;
 struct s_1405e4a60_38;
 
-void sub_141fd8ed0(struct s_142d95a70_0 *a1, struct s_141fd8ed0_1 *a2, struct s_142d95a70_2 *a3, uint64_t a4);
+void sub_141fd8ed0(struct s_142d95a70_0 *a1, struct s_141fd8ed0_1 *a2, struct s_142d95a70_2 *a3);
 
 #ifdef __cplusplus
 }

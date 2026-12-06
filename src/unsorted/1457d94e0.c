@@ -4,10 +4,10 @@
 #include "unsorted/1400560b0.h"
 #include "unsorted/145402560.h"
 
-void sub_1457d94e0(struct s_1457d9510_0 *a1)
+uint64_t sub_1457d94e0(struct s_1457d9510_0 *a1)
 {
     sub_1457d9500(a1);
-    sub_145402560((void *)a1 + 104); return;
+    return sub_145402560((void *)a1 + 104);
 }
 
 void sub_1457d9500(struct s_1457d9510_0 *a1)

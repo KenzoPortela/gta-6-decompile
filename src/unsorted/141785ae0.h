@@ -27,6 +27,7 @@ struct s_141785bf0_0;
 struct s_141785bf0_0;
 struct s_14001a900_38;
 
+extern uint8_t g_1499d1f60[];
 extern uint8_t g_14a226cec[];
 
 void sub_141785ae0(void *a1, float a2);

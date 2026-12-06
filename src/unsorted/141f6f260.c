@@ -8,10 +8,10 @@
 #include "unsorted/144eaa760.h"
 #include "unsorted/145350ed0.h"
 
-int32_t sub_141f6f260(void)
+void sub_141f6f260(void)
 {
     struct s_141f6f260_32 *v1;
-    uint32_t v2, v4, v5;
+    uint32_t v2, v4;
     uint64_t v3;
     uint32_t local_34;
     uint8_t local_30[12];
@@ -32,7 +32,6 @@ int32_t sub_141f6f260(void)
             v3 = v4;
         } while (((v4 != -1) | (v1 != NULL)) != 0);
     }
-    v5 = *(uint32_u *)&g_147c21ba4;
-    *(uint32_u *)&g_147c21ba4 = 0;
-    return v5;
+    (void)(atomic_xchg32((uint64_t)&g_147c21ba4, 0));
+    return;
 }

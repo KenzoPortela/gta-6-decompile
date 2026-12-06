@@ -13,7 +13,8 @@ struct s_1402bc1e0_32 {
             uint64_t f0x10_64;
             uint64_t f0x18_64;
             uint8_t f0x20_8;
-            uint8_t _pad_0x21[15];
+            uint8_t _pad_0x21[7];
+            uint64_t f0x28_64;
             uint64_t f0x30_64;
             uint64_t f0x38_64;
             uint32_t f0x40_32;
@@ -24,7 +25,8 @@ struct s_1402bc1e0_32 {
             uint64_t f0x60_64;
             uint8_t _pad_0x68[16];
             uint64_t f0x78_64;
-            uint8_t _pad_0x80[8];
+            uint16_t f0x80_16;
+            uint8_t _pad_0x82[6];
             uint64_t f0x88_64;
             uint8_t _pad_0x90[8];
             uint64_t f0x98_64;
@@ -74,7 +76,8 @@ struct s_1402bc1e0_32 {
             uint64_t f0x288_64;
             uint8_t _pad_0x290[8];
             uint64_t f0x298_64;
-            uint8_t _pad_0x2a0[32];
+            uint64_t f0x2a0_64;
+            uint8_t _pad_0x2a8[24];
             uint64_t f0x2c0_64;
             uint8_t _pad_0x2c8[32];
             uint64_t f0x2e8_64;

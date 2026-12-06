@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140ad09d0_32 s_14032f930_33
+#define s_140ad09d0_32 s_14032f930_16
 #define s_140ad0c10_1 s_1400095e0_35
 #define s_140ad0dd0_1 s_140008a30_3
 #define s_140ad0f00_2 s_140003340_34
@@ -26,7 +26,7 @@ extern "C" {
 #define s_140ad12b0_32 s_14000b810_32
 #define s_140ad1300_0 s_140068730_33
 #define s_140ad1300_32 s_14000b810_32
-#define s_140ad1350_0 s_140096f50_198
+#define s_140ad1350_0 s_140096f50_193
 #define s_140ad1350_32 s_14000b810_32
 #define s_140ad13a0_0 s_140ad1120_0
 #define s_140ad13a0_34 s_140ad13a0_32
@@ -67,7 +67,7 @@ extern "C" {
 #define s_140ad14e0_34 s_140a89e00_0
 #define s_140ad14e0_35 s_1400b0140_32
 #define s_140ad14e0_36 s_140066da0_32
-#define s_140ad14e0_37 s_1400044d0_32
+#define s_140ad14e0_37 s_1400044d0_16
 #define s_140ad14e0_39 s_140345810_32
 #define s_140ad14e0_40 s_1400b0140_32
 #define s_140ad14e0_41 s_140345810_32
@@ -152,7 +152,11 @@ _Static_assert(sizeof(struct s_140ad12b0_0) == 3188, "");
 struct s_140ad13a0_32 {
     uint8_t _pad_0x0[16];
     uint32_t f0x10_32;
-    uint8_t _pad_0x14[60];
+    uint8_t _pad_0x14[32];
+    uint32_t f0x34_32;
+    uint8_t _pad_0x38[8];
+    uint64_t f0x40_64;
+    uint8_t _pad_0x48[8];
     union { uint32_t f0x50_32; float f0x50_f32; };
     uint32_t f0x54_32;
     uint8_t _pad_0x58[8];
@@ -251,7 +255,7 @@ struct s_1402cbb80_37;
 struct s_14032e030_46;
 struct s_140ad12b0_0;
 struct s_140068730_33;
-struct s_140096f50_198;
+struct s_140096f50_193;
 struct s_140ad1120_0;
 struct s_140340810_0;
 struct s_1400095e0_32;
@@ -308,12 +312,12 @@ void sub_140ad19a0(struct s_140ad19a0_0 *a1, void *a2, uint16_t a3, struct s_140
 void sub_140ad1d90(struct s_140ad1d90_0 *a1, void *a2, uint32_t a3, struct s_140ad1d90_3 *a4);
 void sub_140ad2190(struct s_140ad2190_0 *a1, void *a2, uint16_t a3, struct s_140ad2190_3 *a4);
 void sub_140ad25d0(struct s_140ad25d0_0 *a1, void *a2, uint16_t a3, struct s_140ad25d0_3 *a4);
-uint128_t sub_140ad2aa0(void *a1, uint8_t a2, void *a3);
+void sub_140ad2aa0(void *a1, uint8_t a2, void *a3);
 uint64_t sub_140ad2ad0(struct s_140ad2ad0_0 *a1, struct s_140ad2ad0_1 *a2);
 void sub_140ad2b20(struct s_140ad2b20_0 *a1, void *a2, uint16_t a3, struct s_140ad2b20_3 *a4);
 void sub_140ad3020(struct s_140ad3090_0 *a1, struct s_140ad3020_1 *a2, uint8_t a3);
-float sub_140ad3090(struct s_140ad3090_0 *a1, uint32_t a2, uint128_t a3, float a4, uint8_t a5);
-float sub_140ad3510(struct s_140ad3510_0 *a1);
+void sub_140ad3090(struct s_140ad3090_0 *a1, uint32_t a2, uint128_t a3, float a4, uint8_t a5);
+void sub_140ad3510(struct s_140ad3510_0 *a1);
 void sub_140ad35f0(struct s_140ad35f0_0 *a1, void *a2, uint16_t a3, struct s_140ad35f0_3 *a4);
 
 #ifdef __cplusplus

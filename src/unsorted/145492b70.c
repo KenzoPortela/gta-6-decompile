@@ -24,7 +24,7 @@ void *sub_145492b70(struct s_145492b70_0 *a1, uint16_t a2, void *a3)
         if (v2->f0x8_16 != a2) goto continue_b3;
         v3 = *(uint64_u *)(v2->f0x0_64 + 48);
         if (v3 != (uint64_t)sub_144f6f700) {
-            if ((uint8_t)((fn_t)v3)(v2)   == 0) goto continue_b3;
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v3))(v2)   == 0) goto continue_b3;
         }
         if (*(uint128_u *)a3 == *(uint128_u *)((void *)v2 + 24)) {
             sub_144d9dab0(v1);

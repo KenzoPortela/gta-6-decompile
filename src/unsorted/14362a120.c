@@ -29,7 +29,7 @@ void sub_14362a120(struct s_14362a120_0 *a1)
             do {
                 v5 = v4->f0x8_64;
                 if (v5 != 0) {
-                    sub_144d9c130(v5);
+                    sub_144d9c130(v5, 32);
                 }
                 v6 = (struct s_14362a120_32 *)v4->f0x10_64;
                 v7 = a1->f0x20_32;
@@ -51,7 +51,7 @@ void sub_14362a120(struct s_14362a120_0 *a1)
                     }
                 }
                 *(uint64_u *)v9 = v10->f0x10_64;
-                sub_144d9c130(v10);
+                sub_144d9c130(v10, 24);
                 a1->f0x28_32 = a1->f0x28_32 - 1;
             continue_b13:
                 v4 = v6;
@@ -75,7 +75,7 @@ void sub_14362a120(struct s_14362a120_0 *a1)
             if (v14 == NULL) goto continue_b24;
             do {
                 v15 = (struct s_14362a120_34 *)v14->f0x10_64;
-                sub_144d9c130(v14);
+                sub_144d9c130(v14, 24);
                 v14 = v15;
             } while (v14 != NULL);
             v2 = a1->f0x20_32;

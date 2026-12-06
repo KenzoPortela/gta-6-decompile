@@ -112,63 +112,63 @@ uint64_t sub_140652670(struct s_140652670_0 *a1, uint64_t a2, uint128_t a3)
         return 0;
     }
     v1 = (uint32_t)a1->f0x0_8 - 129;
-    if (__builtin_expect(!!(v1 > 67), 0)) {
+    if (v1 > 67) {
         return 0;
     }
     v2 = *(int32_u *)(g_146768b98 + ((uint64_t)v1 << 2)) + (uint64_t)g_146768b98;
     switch ((uint64_t)v1) {
     case 0:
-        return sub_1420f5020(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1420f5020)(a1, 152);
     case 1:
-        return sub_1406525e0(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1406525e0)(a1, 152);
     case 2:
-        return sub_1420f50a0(a1->f0x8_32);
+        return ((int8_t (*)(FD_ANYARGS))sub_1420f50a0)(a1->f0x8_32, 152);
     case 3:
         return (v2 & 0xffffffffffffff00) | (uint8_t)(*(uint64_u *)&g_14ab760c8 != 0);
     case 4:
-        return sub_14451f130(a1);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451f130)(a1, 152);
     case 5:
         return sub_140bf1960();
     case 6:
         return sub_1420f50f0(a1->f0x1_32, a1->f0x8_32);
     case 7:
-        return sub_14451f330(a1->f0x8_32);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451f330)(a1->f0x8_32, 152);
     case 8:
-        return sub_14451f360(a1);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451f360)(a1, 152);
     case 9:
-        return sub_14451f380(a1);
+        return ((int32_t (*)(FD_ANYARGS))sub_14451f380)(a1, 152);
     case 10:
-        return sub_14451f3e0(a1->f0x6_16);
+        return ((int32_t (*)(FD_ANYARGS))sub_14451f3e0)(a1->f0x6_16, 152);
     case 11:
         return (v2 & 0xffffffffffffff00) | 1;
     case 12:
-        return sub_14451efe0(a1);
+        return ((int32_t (*)(FD_ANYARGS))sub_14451efe0)(a1, 152);
     case 13:
         return sub_145e54470();
     case 14:
-        return sub_1407e4740(a1);
+        return ((int8_t (*)(FD_ANYARGS))sub_1407e4740)(a1, 152);
     case 15:
-        return sub_14451f090(a1);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451f090)(a1, 152);
     case 16:
         return sub_14451f490();
     case 17:
-        return sub_140bf19e0(a1);
+        return ((int8_t (*)(FD_ANYARGS))sub_140bf19e0)(a1, 152);
     case 18:
-        return sub_140bf19a0(a1->f0x8_32);
+        return ((int8_t (*)(FD_ANYARGS))sub_140bf19a0)(a1->f0x8_32, 152);
     case 19:
         return sub_14451f200(a1->f0x8_32, a1->f0xc_32);
     case 20:
-        return sub_145f185c0(a1->f0x5_8);
+        return ((int8_t (*)(FD_ANYARGS))sub_145f185c0)(a1->f0x5_8, 152);
     case 21:
-        return sub_14451f0e0(a1->f0x5_8);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451f0e0)(a1->f0x5_8, 152);
     case 22:
         return sub_14451f100();
     case 23:
         return sub_140bf0830();
     case 24:
-        return sub_14451f4a0(a1);
+        return ((int32_t (*)(FD_ANYARGS))sub_14451f4a0)(a1, 152);
     case 25:
-        return sub_14451f700(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_14451f700)(a1, 152);
     case 26:
         return sub_14451fa40(a1->f0x8_32, a1->f0xc_32, a3);
     case 27:
@@ -190,34 +190,34 @@ uint64_t sub_140652670(struct s_140652670_0 *a1, uint64_t a2, uint128_t a3)
         }
         return 0;
     case 28:
-        return sub_14451fa90(a1->f0x8_32);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451fa90)(a1->f0x8_32, 152);
     case 29:
-        return sub_14451f250(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_14451f250)(a1, 152);
     case 30:
         return sub_14451fbd0();
     case 31:
-        return sub_14451fbe0(a1->f0x8_64);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451fbe0)(a1->f0x8_64, 152);
     case 32:
-        return sub_14451fc10(a1->f0x8_32);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451fc10)(a1->f0x8_32, 152);
     case 33:
         return sub_140bf3100();
     case 34:
         return sub_14451fc30();
     case 35:
-        return sub_14451fc60(a1->f0x8_32);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451fc60)(a1->f0x8_32, 152);
     case 36:
-        return sub_14451fc40(a1->f0x8_32);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451fc40)(a1->f0x8_32, 152);
     case 37:
-        return sub_14451fea0(a1->f0x5_8);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451fea0)(a1->f0x5_8, 152);
     case 38:
         v8 = *(ptr_u *)&g_14ab73228;
         return ((uint64_t)v8 & 0xffffffffffffff00) | v8->f0x31b6_8;
     case 39:
         return sub_14451f160();
     case 40:
-        return sub_14451f2a0(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_14451f2a0)(a1, 152);
     case 41:
-        return sub_14451fed0(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_14451fed0)(a1, 152);
     case 42:
         v9 = *(uint32_u *)(*(uint64_u *)&g_14ab73228 + 0x3110);
         return ((uint64_t)(uint32_t)v9 & 0xffffffffffffff00) | ((v9 <= a1->f0x6_8) & (v9 >= a1->f0x5_8));
@@ -241,7 +241,7 @@ uint64_t sub_140652670(struct s_140652670_0 *a1, uint64_t a2, uint128_t a3)
     case 46:
         return sub_14451fff0(a1->f0x8_32, a1->f0xc_32);
     case 47:
-        return sub_144520060(a1->f0x8_32);
+        return ((int8_t (*)(FD_ANYARGS))sub_144520060)(a1->f0x8_32, 152);
     case 48:
         return sub_1420f5180();
     case 49:
@@ -252,15 +252,15 @@ uint64_t sub_140652670(struct s_140652670_0 *a1, uint64_t a2, uint128_t a3)
         v14 = *(uint32_u *)(*(uint64_u *)&g_14ab73228 + 0x3114);
         return ((uint64_t)(uint32_t)v14 & 0xffffffffffffff00) | ((v14 <= a1->f0x6_8) & (v14 >= a1->f0x5_8));
     case 52:
-        return sub_14451f040(a1);
+        return ((int8_t (*)(FD_ANYARGS))sub_14451f040)(a1, 152);
     case 53:
-        return sub_1420f51f0(a1);
+        return ((int8_t (*)(FD_ANYARGS))sub_1420f51f0)(a1, 152);
     case 54:
-        return sub_1445200a0(a1);
+        return ((uint64_t (*)(FD_ANYARGS))sub_1445200a0)(a1, 152);
     case 55:
         return sub_14451fbc0();
     case 56:
-        return sub_1458069f0(a1);
+        return ((int32_t (*)(FD_ANYARGS))sub_1458069f0)(a1, 152);
     case 57:
         return sub_14451ff70(a1->f0x8_32, a1->f0xc_32);
     case 58:
@@ -268,11 +268,11 @@ uint64_t sub_140652670(struct s_140652670_0 *a1, uint64_t a2, uint128_t a3)
     case 59:
         return sub_14451fc80(a1->f0x5_8, a1->f0x6_16);
     case 60:
-        return sub_14451fab0(a1);
+        return ((int32_t (*)(FD_ANYARGS))sub_14451fab0)(a1, 152);
     case 61:
         return sub_14451f350();
     case 62:
-        return sub_144520010(a1->f0x8_32);
+        return ((int8_t (*)(FD_ANYARGS))sub_144520010)(a1->f0x8_32, 152);
     case 63:
         return sub_144520030();
     case 64:
@@ -282,7 +282,7 @@ uint64_t sub_140652670(struct s_140652670_0 *a1, uint64_t a2, uint128_t a3)
     case 66:
         return sub_14451ffd0();
     case 67:
-        return sub_144520170(a1);
+        return ((int8_t (*)(FD_ANYARGS))sub_144520170)(a1, 152);
     default:
         __unreachable();
     }

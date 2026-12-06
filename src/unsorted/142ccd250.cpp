@@ -20,7 +20,7 @@ void class_14634fca0::vf19(struct s_14055b390_1 *a2)
     uint32_t v5;
     uint8_t local_20[16];
 
-    v1 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
+    v1 = *(ptr_u *)&g_14abb6918;
     v2 = (struct s_142ccd250_33 *)sub_144dd7540(*(uint32_u *)(v1->f0x0_64 + (*(uint32_u *)a2->f0x108_64 & 0x1ffff) * v1->f0x8_32 + 156));
     if (v2 == NULL) {
         return;
@@ -47,6 +47,6 @@ void class_14634fca0::vf19(struct s_14055b390_1 *a2)
     *(uint8_t *)&local_20[12] = v4 ^ 1;
     *(uint16_u *)&local_20[13] = 0;
     *(uint8_t *)&local_20[15] = 0;
-    sub_1457617d0(v3, ((struct s_1457617d0_1 *)(local_20)));
+    sub_1457617d0(v3, local_20);
     return;
 }

@@ -4,9 +4,9 @@
 #include "unsorted/140001000.h"
 #include "unsorted/14004c9c0.h"
 
-void sub_140445530(struct s_140445530_0 *a1)
+int8_t sub_140445530(struct s_140445530_0 *a1)
 {
-    sub_140445540(a1->f0x9c_32); return;
+    return sub_140445540(a1->f0x9c_32);
 }
 
 int8_t sub_140445540(uint32_t a1)
@@ -14,7 +14,7 @@ int8_t sub_140445540(uint32_t a1)
     uint8_t v1;
     struct s_140445540_32 *v2;
 
-    if (__builtin_expect(!!((a1 & 0x3e0000) != 0x60000 || *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 49) << 1)) == 0xffff), 1)) {
+    if ((a1 & 0x3e0000) != 0x60000 || *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 49) << 1)) == 0xffff) {
         v1 = 0;
     } else {
         v2 = *(ptr_u *)&g_14abbeee8;

@@ -11,13 +11,13 @@ extern "C" {
 #define s_14258b150_34 s_140003fc0_36
 #define s_14258b150_36 s_140051f40_32
 #define s_14258b150_37 s_14000b5b0_32
-#define s_14258b150_38 s_140096f50_48
-#define s_14258b150_39 s_140096f50_45
+#define s_14258b150_38 s_140096f50_44
+#define s_14258b150_39 s_140096f50_41
 #define s_14258b150_40 s_1400682f0_32
 #define s_14258b150_41 s_1400682f0_33
 #define s_14258b150_43 s_140001550_33
 #define s_14258b150_44 s_140007210_32
-#define s_14258b150_45 s_140003ab0_36
+#define s_14258b150_45 s_140001140_32
 #define s_14258b150_51 s_14258b150_50
 #define s_14258be00_34 s_14184cea0_32
 #define s_14258be00_35 s_140073760_0
@@ -25,8 +25,8 @@ extern "C" {
 #define s_14258be00_38 s_14184cea0_32
 #define s_14258be00_41 s_1400b1370_33
 #define s_14258be00_42 s_1400668b0_32
-#define s_14258be00_43 s_140096f50_45
-#define s_14258be00_44 s_140096f50_45
+#define s_14258be00_43 s_140096f50_41
+#define s_14258be00_44 s_140096f50_41
 #define s_14258be00_45 s_14055fa30_33
 
 struct s_14258b150_0 {
@@ -155,7 +155,7 @@ struct s_1455ae730_0;
 
 extern const uint8_t g_1461fdec0[];
 
-void sub_14258b150(struct s_14258b150_0 *a1, struct s_14258b150_1 *a2, int32_t a3);
+uint64_t sub_14258b150(struct s_14258b150_0 *a1, struct s_14258b150_1 *a2, int32_t a3);
 int32_t sub_14258be00(struct s_14258be00_0 *a1, struct s_14258be00_1 *a2, struct s_1455ae730_0 *a3);
 
 #ifdef __cplusplus

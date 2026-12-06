@@ -34,7 +34,7 @@ void class_146718720::vf40(struct s_14084ab70_1 *a2, uint32_t a3)
     if (!(v5 > v4) || v1->f0x74_8 != 0) {
         return;
     }
-    if ((uint8_t)sub_1417b8410(((char *)((void *)this)) + 152) == 0) {
+    if ((uint8_t)sub_1417b8410((void *)this + 152) == 0) {
         return;
     }
     v6 = *(uint32_u *)&g_14ab4e7a8;
@@ -43,9 +43,8 @@ void class_146718720::vf40(struct s_14084ab70_1 *a2, uint32_t a3)
         if ((uint32_t)v7 == v6) {
             return;
         }
-        v8 = *(uint32_u *)&g_14ab4e7ac;
+        v8 = atomic_cas32((uint64_t)&g_14ab4e7ac, (uint32_t)v7, (uint32_t)(v7 + 1));
         v9 = (uint32_t)v7 == v8;
-        *(uint32_u *)&g_14ab4e7ac = v9 ? (uint32_t)(v7 + 1) : v8;
         v10 = v9 ? v7 : (uint64_t)v8;
         if ((uint32_t)v7 != v8) {
             v7 = v10;

@@ -35,10 +35,9 @@ int8_t class_14661d9b0::vf4(struct s_14004dc20_0 *a2)
     } else {
         v5 = sub_140082c90(v1, this->f0x18_32, v2);
         if (this->f0x1c_8 != 0) {
+            v4 = 1;
             if ((uint32_t)v5 < *(uint32_u *)&g_14abbef40) {
                 v4 = 0;
-            } else {
-                v4 = 1;
             }
         } else if ((uint32_t)v5 != 0) {
             v6 = sub_144dc06d0((uint32_t)v5, *(uint32_u *)&g_14abbef40);

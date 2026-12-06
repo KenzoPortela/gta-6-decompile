@@ -58,7 +58,7 @@ void sub_14383a540(struct s_14383a540_0 *a1, struct s_14383a540_1 *a2, uint32_t 
     v4 = (struct s_14383a540_33 *)sub_144ecfea0(sub_144d9f7c0(a1->f0x9c_32));
     v5 = v4->f0x10_32;
     local_a8 = *(uint128_t *)v4;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_a8, v5, 1,   &v6);
+    sub_144edcc50(&local_a8, v5, 1,   &v6);
     v7 = (uint128_t)as_u32(as_f32((uint32_t)v6) * 0.5f);
     v8 = (uint128_t)as_u32(as_f32((uint32_t)v6) * 0.31830987f);
     v9 = v_shuffle32x4(v8, v8, 0, 0, 0, 0);

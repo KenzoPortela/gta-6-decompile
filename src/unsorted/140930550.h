@@ -41,11 +41,11 @@ _Static_assert(sizeof(struct class_14659e790_vtbl) == 112, "");
     };
 struct class_14659e790 { union { struct class_14659e790_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14659e790 
 #ifdef __cplusplus
-int16_t vf11(); int16_t vf9(); int8_t vf6(void *a2); struct class_14659e790 * ctor(struct class_14659e730 *a2, struct class_1465a13c0 *a3, void *a4); uint64_t vf1(int32_t a2); uint64_t vf13(); uint64_t vf8(void *a2); void * vf12(int32_t a2); void * vf3(void *a2); void * vf7(void *a2); void vf10(uint16_t a2); void vf2(int32_t a2); void vf4(); void vf5();
+int16_t vf11(); int16_t vf9(); int8_t vf6(void *a2); struct class_14659e790 * ctor(struct class_14659e730 *a2, struct class_1465a13c0 *a3, void *a4); struct s_14005d3e0_42 * vf10(uint16_t a2); struct s_140930550_16 * vf5(); struct s_140bb2c30_34 * vf4(); uint64_t vf1(int32_t a2); uint64_t vf13(); uint64_t vf2(int32_t a2); uint64_t vf8(void *a2); void * vf12(int32_t a2); void * vf3(void *a2); void * vf7(void *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14659e790) == 72, "");
-struct s_140930550_32 {
+struct s_140930550_16 {
     union {
         struct __attribute__((packed)) {
             uint8_t f0x0_8;
@@ -60,9 +60,10 @@ struct s_140930550_32 {
         };
     };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140930550_32) == 20, "");
+_Static_assert(sizeof(struct s_140930550_16) == 20, "");
 
 struct class_14659e790;
+struct s_140930550_16;
 
 
 #ifdef __cplusplus

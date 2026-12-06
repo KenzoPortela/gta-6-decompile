@@ -6,7 +6,7 @@
 #include "unsorted/141d87eb0.h"
 #include "unsorted/144d9dab0.h"
 
-void sub_143c46aa0(struct s_143c46aa0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4)
+uint64_t sub_143c46aa0(struct s_143c46aa0_0 *a1, uint32_t a2, uint32_t a3, uint32_t a4)
 {
     void *v1, *v3, *v8, *v9;
     uint32_t v2, v4, v10;
@@ -29,8 +29,7 @@ void sub_143c46aa0(struct s_143c46aa0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
             if (*(uint32_u *)(v3 + 4) == a2) break;
             v7 = v7 + 8;
             if (v5 == v7) {
-                sub_144d9dab0(a1);
-                return;
+                return sub_144d9dab0(a1);
             }
         }
         if (v6 == v7) {
@@ -55,10 +54,8 @@ void sub_143c46aa0(struct s_143c46aa0_0 *a1, uint32_t a2, uint32_t a3, uint32_t 
         v4 = v10;
     }
     if (v4 != 0) {
-        sub_144d9dab0(a1);
-        return;
+        return sub_144d9dab0(a1);
     }
     sub_141d87eb0(a3, &local_24, 1, 0);
-    sub_144d9dab0(a1);
-    return;
+    return sub_144d9dab0(a1);
 }

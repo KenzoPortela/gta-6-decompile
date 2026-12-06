@@ -23,7 +23,7 @@ extern uint8_t g_14a9d6060[];
 extern uint32_t g_14a9d6068;
 
 void sub_144be21e0(struct s_144be21e0_0 *a1, void *a2);
-void sub_144be2420(void);
+uint64_t sub_144be2420(void);
 
 #ifdef __cplusplus
 }

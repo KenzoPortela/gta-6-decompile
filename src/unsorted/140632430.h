@@ -95,15 +95,15 @@ struct s_1406326e0_0;
 struct s_140632c70_0;
 struct s_140632c70_1;
 
-void sub_140632430(struct s_140632430_0 *a1, struct s_140632430_1 *a2);
+uint64_t sub_140632430(struct s_140632430_0 *a1, struct s_140632430_1 *a2);
 void *sub_140632500(struct s_140632500_0 *a1, struct s_1406328e0_0 *a2);
 void *sub_140632680(struct s_140632680_0 *a1);
 void sub_1406326e0(struct s_1406326e0_0 *a1, void *a2, uint64_t a3);
-struct s_1406327d0_1 *sub_1406327d0(struct s_1406327d0_0 *a1, struct s_1406327d0_1 *a2);
+void sub_1406327d0(struct s_1406327d0_0 *a1, struct s_1406327d0_1 *a2);
 void sub_1406328e0(struct s_1406328e0_0 *a1, struct s_1406328e0_1 *a2);
 void sub_140632a40(struct s_140632a40_0 *a1, void *a2, uint64_t a3, uint64_t a4);
 void sub_140632be0(void *a1, uint32_t a2);
-void sub_140632c70(struct s_140632c70_0 *a1, struct s_140632c70_1 *a2);
+uint64_t sub_140632c70(struct s_140632c70_0 *a1, struct s_140632c70_1 *a2);
 
 #ifdef __cplusplus
 }

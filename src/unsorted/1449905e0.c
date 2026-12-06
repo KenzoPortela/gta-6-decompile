@@ -4,9 +4,9 @@
 #include "unsorted/140001000.h"
 #include "unsorted/1443c2100.h"
 
-void class_1466a57b0__vf19(uint64_t a1, struct s_1443c2100_0 *a2, struct s_1449905e0_2 *a3, struct s_1449905e0_3 *a4)
+int32_t class_1466a57b0__vf19(uint64_t a1, struct s_1443c2100_0 *a2, struct s_1449905e0_2 *a3, struct s_1449905e0_3 *a4)
 {
     a3->f0x21_8 = 1;
     a3->f0x15_8 = !((*(uint32_u *)(a4->f0x10_64 + 844) >> 28) & 1);
-    sub_1443c2100(a2, a3); return;
+    return sub_1443c2100(a2, a3);
 }

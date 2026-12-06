@@ -19,7 +19,7 @@ int8_t sub_1458a5df0(struct s_1458a5df0_0 *a1, struct s_1458a5df0_1 *a2)
     a1->f0xc_32 = 0xffffeeee;
     v2 = (void *)a2 + 16;
     if (a2->f0xc25_8 == 0 && (a2->f0xc24_8 & 1) == 0) {
-        if ((uint8_t)VCALL(a1, 5)(a1, v2)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 5))(a1, v2)   == 0) {
             return 0;
         }
         v1 = a2->f0x0_64;
@@ -30,7 +30,7 @@ int8_t sub_1458a5df0(struct s_1458a5df0_0 *a1, struct s_1458a5df0_1 *a2)
     sub_141b79280(v4, v2);
     VCALL(a1, 7)(a1, v4);
     if (a1->f0xc45_8 == 1 && (a1->f0xc44_8 & 1) == 0) {
-        a1->f0xc_32 = (uint32_t)VCALL(a1, 6)(a1);
+        a1->f0xc_32 = ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 6))(a1);
     }
     sub_1458a5eb0(a1, a2, v3);
     return 1;

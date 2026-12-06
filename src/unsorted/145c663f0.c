@@ -420,7 +420,7 @@
 #include "unsorted/145d4bd10.h"
 #include "unsorted/145d4bd20.h"
 
-void sub_145c663f0(void)
+int32_t sub_145c663f0(void)
 {
     uint64_t v1, v2, v3, v4, v5, v6, v7, v9, v10, v11, v12, v13, v14, v15, v16;
     struct s_145c663f0_33 *v8;
@@ -2200,6 +2200,5 @@ void sub_145c663f0(void)
     *(ptr_u *)&g_148568048 = (void *)&g_148568030;
     atexit(sub_1432c1420);
     sub_145c6b5f0();
-    atexit(sub_1432c14b0);
-    return;
+    return atexit(sub_1432c14b0);
 }

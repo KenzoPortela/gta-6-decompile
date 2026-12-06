@@ -32,7 +32,7 @@ struct s_140002c80_32;
 extern const uint8_t g_1463d09f0[];
 extern uint64_t g_146abe268;
 
-void sub_143173b20(void);
+struct class_1463d09f0 *sub_143173b20(void);
 void sub_143173b50(uint64_t a1, struct class_1463d09f0 *a2);
 uint64_t sub_143173bb0(struct s_143173bb0_0 *a1, uint64_t a2, uint32_t a3);
 uint64_t sub_143173c10(struct s_143173c10_0 *a1);

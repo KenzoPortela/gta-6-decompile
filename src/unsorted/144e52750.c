@@ -16,7 +16,7 @@
 #include "unsorted/144f39a00.h"
 #include "unsorted/144fe0120.h"
 
-int32_t sub_144e52750(struct s_144e52750_0 *a1, uint64_t a2, uint64_t a3, uint64_t a4)
+int32_t sub_144e52750(struct s_144e52750_0 *a1, void *a2, uint64_t a3, uint64_t a4)
 {
     uint64_t rbp;
     uint32_t v1, v3, v9;

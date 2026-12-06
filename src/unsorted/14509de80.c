@@ -2,7 +2,6 @@
 #include "imports.h"
 #include "unsorted/14509de80.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140003ab0.h"
 #include "unsorted/140004ce0.h"
 #include "unsorted/14006aa70.h"
 #include "unsorted/1401dda30.h"
@@ -35,9 +34,9 @@ void sub_14509de80(struct s_14509de80_0 *a1, struct s_14509de80_1 *a2)
     v5 = (struct s_14509de80_33 *)v2->f0x10_64;
     v6 = (uint64_t)v4 << 3;
     do {
-        if (v5->f0x0_32 != (uint32_t)v3) goto continue_14509dedf;
+        if (v5->f0x0_32 != (uint32_t)v3) goto continue_b4;
         v7 = sub_145162130(a2->f0x9c_32);
-        if (v7 == 0) goto continue_14509dedf;
+        if (v7 == 0) goto continue_b4;
         v8 = v5->f0x6_8;
         v9 = *(ptr_u *)(v7 + (v8 == 0 ? 16 : ((uint64_t)(v8 != 1) << 3) + 24));
         if (v9 != NULL) {
@@ -48,7 +47,7 @@ void sub_14509de80(struct s_14509de80_0 *a1, struct s_14509de80_1 *a2)
             a1->f0xf9_8 = a1->f0xf9_8 | 1;
             return;
         }
-    continue_14509dedf:
+    continue_b4:
         v5 = (void *)v5 + 8;
         v6 = v6 - 8;
     } while (v6 != 0);

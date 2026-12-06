@@ -71,7 +71,7 @@ __regs_t sub_144cdc000(struct s_1450b3ee0_0 *a1, struct s_144cdc000_1 *a2, uint3
     v1 = (void *)a2->f0x40_64;
     if (v1 != NULL) {
         v2 = a5;
-        rax = ((int8_t (*)(FD_ANYARGS))sub_1450b3ed0)(a1, a3, v2, &local_c,   &xmm0);
+        rax = sub_1450b3ed0(a1, a3, v2, &local_c,   &xmm0);
         if ((uint8_t)rax != 0) {
             return __tailcall(sub_140b24280(v1, local_c));
         }
@@ -103,7 +103,7 @@ __regs_t sub_144cdc080(struct s_1450b3ee0_0 *a1, struct s_144cdc080_1 *a2, uint3
     v1 = (void *)a2->f0x40_64;
     if (v1 != NULL) {
         v2 = a5;
-        rax = ((int8_t (*)(FD_ANYARGS))sub_1450b3ed0)(a1, a3, v2, &local_c,   &xmm0);
+        rax = sub_1450b3ed0(a1, a3, v2, &local_c,   &xmm0);
         if ((uint8_t)rax != 0) {
             return __tailcall(sub_140b24350(v1, local_c));
         }

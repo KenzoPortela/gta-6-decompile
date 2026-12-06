@@ -6,6 +6,7 @@ extern "C" {
 
 struct class_14659e650;
 
+extern uint64_t g_14687dc08;
 extern uint64_t g_14687dca0;
 extern uint64_t g_14687ddf8;
 extern uint64_t g_14687df08;
@@ -589,7 +590,7 @@ uint64_t class_1461c5fb0__vf11(uint64_t a1, uint32_t a2);
 struct class_14659e650 *class_1461c5f50__vf2(void);
 uint64_t sub_142381f60(uint64_t a1, uint32_t a2);
 uint64_t sub_142381f80(uint64_t a1, uint32_t a2);
-void class_1461c5eb0__vf6(void);
+struct class_14659e650 *class_1461c5eb0__vf6(void);
 uint64_t sub_142381fb0(uint64_t a1, uint32_t a2);
 uint64_t sub_142381fd0(uint64_t a1, uint32_t a2);
 

@@ -22,7 +22,7 @@ int8_t sub_140573670(void)
         return 1;
     }
     v1 = 1;
-    if (__builtin_expect(!!(*(uint8_t *)&g_1478ccafd == 0 && *(uint8_t *)&g_1478ccafe == 0), 0)) {
+    if (*(uint8_t *)&g_1478ccafd == 0 && *(uint8_t *)&g_1478ccafe == 0) {
         v1 = *(uint64_u *)&g_1478ccb00 != 0;
     }
     return v1;

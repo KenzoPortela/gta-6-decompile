@@ -36,7 +36,7 @@
 #include "unsorted/145cae110.h"
 #include "unsorted/145cae120.h"
 
-void sub_1424db280(void)
+uint64_t sub_1424db280(void)
 {
     uint64_t v1, v2;
 
@@ -163,5 +163,5 @@ void sub_1424db280(void)
     *(uint32_u *)&g_147641210 = 1;
     *(ptr_u *)&g_1492e3150 = (void *)&g_147641200;
     *(uint64_u *)&g_147641218 = v2;
-    return;
+    return (uint64_t)&g_147641200;
 }

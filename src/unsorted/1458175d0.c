@@ -42,6 +42,7 @@ float sub_145817630(struct s_145817630_0 *a1)
     uint32_t v3;
     struct s_145817630_33 *v4;
     float v5, v6;
+    bool v7;
     uint8_t local_98[48];
 
     v1 = *(uint64_u *)(a1->f0x10_64 + 8);
@@ -62,7 +63,8 @@ float sub_145817630(struct s_145817630_0 *a1)
                 v5 = v4->f0x10_f32;
             }
             v6 = *(float_u *)sub_144fb42c0(&g_149e48b30, local_98);
-            if (v6 != -1.0f) {
+            v7 = f32_unordered(v6, -1.0f);
+            if (f32_lessgreater(v6, -1.0f) || v7) {
                 v3 = as_u32(f32_min_x86(as_f32(v3), (v5 - v6) / as_f32((uint32_t)sub_1447a0d20(local_98))));
             }
             v2 = v2 + 8;

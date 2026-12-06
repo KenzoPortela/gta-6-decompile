@@ -26,7 +26,7 @@ int32_t sub_145181f40(struct s_145181f40_0 *a1)
         do {
             v6 = *(uint64_u *)(v4->f0x0_64 + 16);
             if (v6 != (uint64_t)class_146661740__vf2) {
-                if ((uint8_t)((fn_t)v6)(v4)   == 0) goto continue_b8;
+                if (((uint8_t (*)(FD_ANYARGS))((fn_t)v6))(v4)   == 0) goto continue_b8;
                 v7 = (void *)v4->f0x110_64;
             } else {
                 sub_144eae690((void *)v4 + 208);

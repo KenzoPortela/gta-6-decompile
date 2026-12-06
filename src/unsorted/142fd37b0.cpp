@@ -12,6 +12,6 @@ void *class_1463b0b10::vf5(void *a2)
         *(uint128_t *)a2 = 0;
         return a2;
     }
-    *(uint128_t *)a2 = *(uint128_t *)(((char *)(v1)) + 32);
+    *(uint128_t *)a2 = *(uint128_t *)(v1 + 32);
     return a2;
 }

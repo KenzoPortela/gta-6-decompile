@@ -216,7 +216,7 @@ L_b9:
             ((struct class_14659ef10 *)((struct class_14659ef10 *)local_68))->ctor();
             *(ptr_u *)local_68 = (void *)&g_1465a0890;
             *(uint16_u *)&local_68[40] = 0;
-            ((uint64_t (*)(FD_ANYARGS))class_1465a0890__vf71)((struct class_1465a0890 *)local_68, v22, a1->f0x10_64,   &xmm0,   &v6);
+            ((struct class_1465a0890 *)((struct class_1465a0890 *)local_68))->vf71(v22, ((struct class_14659e760 *)(a1->f0x10_64)), (uint64_t)(&xmm0), (uint64_t)(&v6));
             v19 = v19 + 1;
         } while (v20 != v19);
     }

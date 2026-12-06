@@ -19,7 +19,7 @@ void sub_1456ad810(void)
     sub_1456ad850();
     sub_145171b60();
     sub_1402a4f40(0);
-    sub_1402a4f50();
+    sub_1402a4f50(0);
     sub_1402a55c0();
     sub_1402a5740(); return;
 }

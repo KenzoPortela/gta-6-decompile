@@ -11,8 +11,8 @@ struct s_1405e8a60_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1405e8a60_32) == 1096, "");
 
-int32_t sub_1405e8a60(void *a1, uint32_t a2);
-int32_t sub_1405e8ab0(void *a1, void *a2, uint32_t a3);
+void sub_1405e8a60(void *a1, uint32_t a2);
+void sub_1405e8ab0(void *a1, void *a2, uint32_t a3);
 
 #ifdef __cplusplus
 }

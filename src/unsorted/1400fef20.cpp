@@ -20,8 +20,8 @@ struct class_1465a3000 *class_1465a3000::ctor(void *a2)
     v1 = this->f0x1c_32;
     if (v1 >= 0) {
         v2 = this->f0x20_64;
+        v3 = (struct class_1465a3018 *)(v2 != 1 ? v2 + (uint64_t)this + 32 : 0);
         if (v1 != 0) {
-            v3 = (struct class_1465a3018 *)(v2 != 1 ? v2 + (uint64_t)this + 32 : 0);
             v4 = ((int64_t)v1 << 4) + ((int64_t)v1 << 6);
             do {
                 sub_144d9fbb0(v3, a2);

@@ -8,7 +8,7 @@
 #include "unsorted/145efbd60.h"
 #include "unsorted/145efbe10.h"
 
-void sub_143c41240(void *a1)
+uint64_t sub_143c41240(void *a1)
 {
     struct s_143c41240_32 *v1;
     uint32_t v2, v3, v8, v10, v12;
@@ -23,9 +23,8 @@ void sub_143c41240(void *a1)
     v2 = v1->f0x510_32;
     for (;;) {
         if ((v2 & 0x10000ff) == 0) {
-            v3 = v1->f0x510_32;
+            v3 = atomic_cas32((uint64_t)&v1->f0x510_32, v2, v2 | 0x1000000);
             v4 = v2 == v3;
-            v1->f0x510_32 = v4 ? v2 | 0x1000000 : v3;
             if (v2 != v3) {
                 v2 = v4 ? (uint64_t)v2 : (uint64_t)v3;
                 continue;
@@ -35,12 +34,11 @@ void sub_143c41240(void *a1)
             if (v6 != NULL) {
                 sub_145efbe10(v5, v6);
             }
-            sub_140465670((void *)v1 + 1296); return;
+            return sub_140465670((void *)v1 + 1296);
         }
         v7 = v2;
-        v8 = v1->f0x510_32;
+        v8 = atomic_cas32((uint64_t)&v1->f0x510_32, v2, v2 + 0x10000);
         v9 = v2 == v8;
-        v1->f0x510_32 = v9 ? v2 + 0x10000 : v8;
         if (v2 != v8) {
             v2 = v9 ? v7 : (uint64_t)v8;
             continue;
@@ -53,9 +51,8 @@ void sub_143c41240(void *a1)
                 pause();
                 v11 = v1->f0x520_64;
             } else {
-                v13 = v1->f0x520_64;
+                v13 = atomic_cas64((uint64_t)&v1->f0x520_64, (uint64_t)v11, (uint64_t)(v11 + -4294967296));
                 v14 = v11 == v13;
-                v1->f0x520_64 = v14 ? v11 + -4294967296 : v13;
                 v15 = v14 ? v11 : v13;
                 if (v11 == v15) goto L_b16;
                 v11 = v15;
@@ -68,9 +65,8 @@ void sub_143c41240(void *a1)
             for (; v16 <= 4294967295; v16 = local_40) {
                 if ((uint8_t)sub_140006180((void *)v1 + 1312, 1, &local_40) != 0) goto L_b16;
             }
-            v17 = v1->f0x520_64;
+            v17 = atomic_cas64((uint64_t)&v1->f0x520_64, (uint64_t)v16, (uint64_t)(v16 + -4294967296));
             v18 = v16 == v17;
-            v1->f0x520_64 = v18 ? v16 + -4294967296 : v17;
             v16 = v18 ? v16 : v17;
         } while (local_40 != (uint64_t)v16);
     L_b16:

@@ -489,7 +489,7 @@ void sub_140abe9f0(void);
 void sub_140abeb20(void);
 void sub_140abec70(struct s_140abec70_0 *a1);
 void sub_140abec90(void *a1);
-void sub_140abedd0(void);
+uint64_t sub_140abedd0(void);
 void sub_140abef30(void);
 void sub_140abf0b0(void);
 void sub_140abf290(void *a1);

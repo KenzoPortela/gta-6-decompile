@@ -55,7 +55,7 @@ int32_t sub_140193d70(struct s_140193d70_0 *a1, uint64_t a2, uint8_t a3)
         } else {
             v1 = v8;
             for (;;) {
-                if ((uint16_t)VCALL(v2, 129)(v2, v1)   != 0xffff) break;
+                if (((uint16_t (*)(FD_ANYARGS))VCALL(v2, 129))(v2, v1)   != 0xffff) break;
                 v10 = v1 + 1;
                 if (v9 == (uint16_t)v10) {
                     v1 = v9;

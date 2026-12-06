@@ -5,11 +5,11 @@
 
 float class_1465ea5a0::vf8()
 {
-    void *v1, *v6, *v9, *v12, *v16, *v18, *v20;
-    uint32_t v2, v8, v14, v17;
-    float v3, v5, v11;
-    uint64_t v4, v10, v15, v19;
-    uint128_t v7, v13;
+    void *v1, *v7, *v10, *v14, *v19, *v21, *v24;
+    uint32_t v2, v9, v16, v20;
+    float v3, v6, v13;
+    uint64_t v4, v5, v11, v12, v17, v18, v22, v23;
+    uint128_t v8, v15;
 
     v1 = (void *)this->f0x28_64;
     v2 = this->f0x24_32;
@@ -17,53 +17,57 @@ float class_1465ea5a0::vf8()
         if (v2 == 0) {
             v3 = 0.0f;
         } else {
-            v4 = 0;
-            v5 = 0.0f;
+            v4 = (uint64_t)v2 << 3;
+            v5 = 0;
+            v6 = 0.0f;
             do {
-                v6 = *(ptr_u *)(((char *)(v1)) + v4);
-                VCALL(v6, 8)(v6);
-                v7 = VCALL(v6, 10)(v6);
-                v5 = as_f32((uint32_t)v7) + v5;
-                v4 = v4 + 8;
-            } while ((uint64_t)v2 << 3 != v4);
-            v3 = v5;
+                v7 = *(ptr_u *)(v1 + v5);
+                VCALL(v7, 8)(v7);
+                v8 = VCALL(v7, 10)(v7);
+                v6 = as_f32((uint32_t)v8) + v6;
+                v3 = v6;
+                v5 = v5 + 8;
+            } while (v4 != v5);
         }
-        v8 = this->f0x3c_32;
-        if (v8 != 0) {
-            v9 = (void *)this->f0x40_64;
-            v10 = 0;
-            v11 = v3;
+        v9 = this->f0x3c_32;
+        if (v9 != 0) {
+            v10 = (void *)this->f0x40_64;
+            v11 = (uint64_t)v9 << 3;
+            v12 = 0;
+            v13 = v3;
             do {
-                v12 = *(ptr_u *)(((char *)(v9)) + v10);
-                VCALL(v12, 8)(v12);
-                v13 = VCALL(v12, 10)(v12);
-                v11 = as_f32((uint32_t)v13) + v11;
-                v10 = v10 + 8;
-            } while ((uint64_t)v8 << 3 != v10);
-            v3 = v11;
+                v14 = *(ptr_u *)(v10 + v12);
+                VCALL(v14, 8)(v14);
+                v15 = VCALL(v14, 10)(v14);
+                v13 = as_f32((uint32_t)v15) + v13;
+                v12 = v12 + 8;
+            } while (v11 != v12);
+            v3 = v13;
         }
-        v14 = as_u32(v3 * this->f0x50_f32);
+        v16 = as_u32(v3 * this->f0x50_f32);
     } else {
         if (v2 != 0) {
-            v15 = 0;
+            v17 = (uint64_t)v2 << 3;
+            v18 = 0;
             do {
-                v16 = *(ptr_u *)(((char *)(v1)) + v15);
-                VCALL(v16, 8)(v16);
-                v15 = v15 + 8;
-            } while ((uint64_t)v2 << 3 != v15);
+                v19 = *(ptr_u *)(v1 + v18);
+                VCALL(v19, 8)(v19);
+                v18 = v18 + 8;
+            } while (v17 != v18);
         }
-        v17 = this->f0x3c_32;
-        if (v17 != 0) {
-            v18 = (void *)this->f0x40_64;
-            v19 = 0;
+        v20 = this->f0x3c_32;
+        if (v20 != 0) {
+            v21 = (void *)this->f0x40_64;
+            v22 = (uint64_t)v20 << 3;
+            v23 = 0;
             do {
-                v20 = *(ptr_u *)(((char *)(v18)) + v19);
-                VCALL(v20, 8)(v20);
-                v19 = v19 + 8;
-            } while ((uint64_t)v17 << 3 != v19);
+                v24 = *(ptr_u *)(v21 + v23);
+                VCALL(v24, 8)(v24);
+                v23 = v23 + 8;
+            } while (v22 != v23);
         }
-        v14 = this->f0x50_32;
+        v16 = this->f0x50_32;
     }
-    this->f0x18_32 = v14;
-    return as_f32(v14);
+    this->f0x18_32 = v16;
+    return as_f32(v16);
 }

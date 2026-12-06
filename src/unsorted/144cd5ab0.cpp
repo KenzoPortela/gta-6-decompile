@@ -23,10 +23,10 @@ int8_t class_1467236a0::sub_144cd5ab0(uint32_t a2, struct s_140015390_0 *a3, uin
     v2 = a10;
     v3 = (struct s_140acbb80_1 *)a7;
     v4 = a9;
-    v5 = ((char *)((void *)this)) + ((uint64_t)a4 << 3);
-    v6 = ((char *)(v5)) + 1368;
+    v5 = (void *)this + ((uint64_t)a4 << 3);
+    v6 = v5 + 1368;
     v7 = v_fcmp_olt32x4(0, (uint128_t)a5) | v_fcmp_olt32x4(0, (uint128_t)a6);
-    v8 = sub_145028490(((struct s_14016dc20_32 *)(*(uint64_u *)v6)));
+    v8 = sub_145028490(*(uint64_u *)v6);
     v9 = v7 & 1;
     if (v9 == 0) {
         if ((uint8_t)v8 != 0) {
@@ -41,7 +41,7 @@ int8_t class_1467236a0::sub_144cd5ab0(uint32_t a2, struct s_140015390_0 *a3, uin
         sub_1408f6230(v6);
         sub_140b39d40(v6, ((uint64_t)(v2 ^ 1) << 1) + 29);
     L_b8:
-        *(uint64_u *)(((char *)(v5)) + 1400) = sub_1450283f0(v6, a3, a2);
+        *(uint64_u *)(v5 + 1400) = sub_1450283f0(v6, a3, a2);
     }
     return v9;
 }

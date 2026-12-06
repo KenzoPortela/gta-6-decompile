@@ -55,7 +55,6 @@ extern "C" {
 #define s_140d10860_33 s_140073c90_33
 #define s_140d0d810_0 s_140102410_32
 #define s_140d0d7c0_0 s_14052fd70_32
-#define s_140d0e200_43 s_1408d5e80_76
 #define s_140d0c020_0 s_1404184a0_51
 #define s_140d0c060_32 s_140001440_32
 #define s_140d0c0c0_32 s_140088aa0_34
@@ -78,6 +77,7 @@ extern "C" {
 #define s_140d0cc10_35 s_1409d8470_35
 #define s_140d0cc10_38 s_1405cfe30_1
 #define s_140d0cc10_39 s_140001440_34
+#define s_140d0ce50_32 s_140d0ce50_16
 #define s_140d0d1a0_0 s_140d0cf70_0
 #define s_140d0cf70_32 s_140001440_34
 #define s_140d0d180_1 s_14000b830_32
@@ -92,7 +92,7 @@ extern "C" {
 #define s_140d0d810_38 s_14002eb40_36
 #define s_140d0d810_39 s_140003a10_33
 #define s_140d0d810_40 s_140bd1720_32
-#define s_140d0dbf0_33 s_140a2c830_33
+#define s_140d0dbf0_33 s_140a2c830_16
 #define s_140d0dc50_34 s_140005030_32
 #define s_140d0dc50_35 s_14059ec00_32
 #define s_140d0dc50_36 s_140003730_35
@@ -157,7 +157,7 @@ struct class_146236770 { union { struct class_146236770_vtbl *vt; uint64_t f0x0_
 int32_t vf7(struct s_140001830_35 *a2, uint64_t a3); int8_t vf2(struct s_1426f54e0_1 *a2); struct class_146236770 * ctor(struct s_140001440_32 *a2, uint8_t a3); struct class_146236770 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146236770) == 1040, "");
+_Static_assert(sizeof(struct class_146236770) == 1640, "");
 #define FD_FIELDS_class_146529478 \
     union { \
         struct __attribute__((packed)) { \
@@ -288,11 +288,11 @@ struct s_140d0cc10_37 {
     uint8_t f0xd8_8;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_140d0cc10_37) == 217, "");
-struct s_140d0ce50_32 {
+struct s_140d0ce50_16 {
     uint8_t _pad_0x0[2632];
     uint32_t f0xa48_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_140d0ce50_32) == 2636, "");
+_Static_assert(sizeof(struct s_140d0ce50_16) == 2636, "");
 struct s_140d0cf70_0 {
     uint64_t f0x0_64;
     uint64_t f0x8_64;
@@ -517,6 +517,7 @@ _Static_assert(sizeof(struct s_140d10860_37) == 24, "");
 #define s_140d0dc50_32 class_1463e5de0
 #define s_140d0e200_46 class_1463e5de0
 #define s_140d0f180_0 class_146529478
+#define s_140d0e200_43 class_146660100
 
 struct class_146529478;
 struct s_1400016d0_33;

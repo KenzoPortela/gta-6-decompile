@@ -12,5 +12,5 @@ uint64_t sub_144f16940(void *a1, void *a2)
         *(uint32_u *)a2 = 0xfffffff;
         return   v1;
     }
-    return ((uint64_t (*)(FD_ANYARGS))sub_144d9ede0)(a2, v1 & 0xfffffff);
+    return sub_144d9ede0(a2, v1 & 0xfffffff);
 }

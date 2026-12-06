@@ -30,7 +30,7 @@ struct class_146538818 { union { struct class_146538818_vtbl *vt; uint64_t f0x0_
 struct class_146538818 * ctor(uint32_t a2); struct class_146538818 * deleting_dtor(uint32_t a2); void dtor();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_146538818) == 1040, "");
+_Static_assert(sizeof(struct class_146538818) == 1640, "");
 struct s_143c60ad0_32 {
     uint8_t _pad_0x0[64];
     uint64_t f0x40_64;

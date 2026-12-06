@@ -21,7 +21,7 @@ int32_t sub_143c2ad00(void *a1, void *a2, uint32_t a3)
         local_68 = v1;
         local_58 = v3;
         ((struct class_146309ca0 *)((struct class_146309ca0 *)local_40))->ctor_3(&local_68, &local_58, a3);
-        v2 = sub_1419f4530(sub_140a54d90(), ((uint64_t)(local_40)));
+        v2 = sub_1419f4530(sub_140a54d90());
     }
     return v2;
 }

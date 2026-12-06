@@ -8,7 +8,7 @@
 
 void sub_1454f4cb0(void)
 {
-    uint64_t v1, v3, v5, v7;
+    uint64_t v1, v3, v5, v7, v8;
     uint32_t v2;
     void *v4;
     int32_t v6;
@@ -32,11 +32,12 @@ L_b4:
     v5 = v3 + (uint64_t)g_1490c7314;
     v6 = *(uint32_u *)v5;
     if (v6 != 0) {
-        v7 = 0;
+        v7 = (int64_t)v6 * 1056;
+        v8 = 0;
         do {
-            *(uint64_u *)(v4 + v7) = 32;
-            v7 = v7 + 1056;
-        } while ((uint64_t)((int64_t)v6 * 1056) != v7);
+            *(uint64_u *)(v4 + v8) = 32;
+            v8 = v8 + 1056;
+        } while (v7 != v8);
     }
     *(uint32_u *)v5 = 0;
     sub_1410c5090(); return;

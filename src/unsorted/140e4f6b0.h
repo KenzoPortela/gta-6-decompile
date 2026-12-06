@@ -32,7 +32,7 @@ struct s_140e4f820_0;
 
 extern uint64_t g_1492e32c0;
 
-void sub_140e4f6b0(struct s_140e4f6b0_0 *a1, uint32_t a2, struct s_140e4f6b0_2 *a3);
+uint64_t sub_140e4f6b0(struct s_140e4f6b0_0 *a1, uint32_t a2, struct s_140e4f6b0_2 *a3);
 void sub_140e4f820(struct s_140e4f820_0 *a1);
 
 #ifdef __cplusplus

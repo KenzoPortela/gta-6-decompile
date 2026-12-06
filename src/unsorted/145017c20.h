@@ -287,7 +287,7 @@ struct class_1466d0d20;
 
 extern uint64_t g_14ab4a010;
 
-void sub_145017c20(void);
+int32_t sub_145017c20(void);
 int32_t sub_145017dc0(struct s_145017dc0_0 *a1, struct s_145017dc0_1 *a2, uint64_t a3, void *a4, uint8_t a5);
 void *sub_14501ab10(uint64_t a1, void *a2);
 int32_t sub_14501ab30(struct s_14501ab80_0 *a1);

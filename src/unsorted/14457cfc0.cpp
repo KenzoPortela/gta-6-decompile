@@ -6,7 +6,7 @@
 #include "unsorted/14511e760.h"
 #include "unsorted/1453896f0.h"
 
-void class_146633680::vf11(void *a2, uint64_t a3, uint64_t a4)
+uint64_t class_146633680::vf11(void *a2, uint64_t a3, uint64_t a4)
 {
     void *v1, *v3, *v4, *v9, *v23;
     uint128_t v2, v5, v13, v14, v16, v17, v19, v20;
@@ -16,8 +16,8 @@ void class_146633680::vf11(void *a2, uint64_t a3, uint64_t a4)
     uint8_t local_c8[64];
     uint8_t local_88[32];
 
-    sub_14538eaf0(((struct s_140185980_3 *)(local_e8)));
-    if ((uint8_t)this->vt->vf12(this)   == 0) {
+    sub_14538eaf0(local_e8);
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf12)(this)   == 0) {
         v1 = (void *)this->f0x8_64;
         v2 = v_sitof32x4(v_sub32x4((uint128_t)this->f0x20_64, (uint128_t)this->f0x18_64));
         VCALL(v1, 5)(v1, local_c8);
@@ -49,13 +49,12 @@ void class_146633680::vf11(void *a2, uint64_t a3, uint64_t a4)
         *(uint128_u *)&local_c8[4] = 0;
         *(uint64_u *)&local_c8[20] = 0xc0000000;
         *(uint32_u *)&local_c8[28] = 0;
-        sub_14511e990(((struct s_140185980_3 *)(local_c8)), ((struct s_14455fc50_35 *)(local_88)));
+        sub_14511e990(local_c8, local_88);
         v22 = *(v256_u *)local_c8;
         v19 = trunc128_256(v22);
         v20 = extract128_256(v22, 128);
     }
     *(v256_u *)local_e8 = concat256_128(v20, v19);
     v23 = *(ptr_u *)a2;
-    VCALL(v23, 68)(v23, a3, a4, local_e8, this->f0x38_32, this->f0x30_64);
-    return;
+    return VCALL(v23, 68)(v23, a3, a4, local_e8, this->f0x38_32, this->f0x30_64);
 }

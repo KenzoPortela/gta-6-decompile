@@ -6,10 +6,10 @@
 #include "unsorted/145a4cc20.h"
 #include "unsorted/145bb75f0.h"
 
-void sub_145bb7530(uint64_t a1, void *a2, struct s_145a4cc20_0 *a3)
+void *sub_145bb7530(uint64_t a1, void *a2, struct s_145a4cc20_0 *a3)
 {
     uint32_t v1;
-    void *v2;
+    void *v2, *v4;
     uint8_t v3;
     uint8_t local_678[592];
     uint8_t local_428[512];
@@ -28,8 +28,9 @@ void sub_145bb7530(uint64_t a1, void *a2, struct s_145a4cc20_0 *a3)
     }
     sub_1411348f0(local_428, a2);
     sub_145bb75f0(local_228, v2, local_428);
-    if (FindFirstFileW(local_228, local_678) != -1) {
+    v4 = (void *)FindFirstFileW(local_228, local_678);
+    if ((uint64_t)v4 != 0xffffffffffffffff) {
         sub_145a4cc20(a3, local_678);
     }
-    return;
+    return v4;
 }

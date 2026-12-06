@@ -6,7 +6,7 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/144f97130.h"
 
-void class_146559520::vf3()
+struct class_146559520 *class_146559520::vf3()
 {
     struct class_146559520 *v1;
     uint16_t v2, v7, v12;
@@ -15,10 +15,10 @@ void class_146559520::vf3()
 
     v1 = (struct class_146559520 *)sub_144f97130(248);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    v1->vt = ((struct class_146559520_vtbl *)((void *)&g_146559520));
-    memcpy(((char *)((void *)v1)) + 8, ((char *)((void *)this)) + 8, 174);
+    v1->vt = (void *)&g_146559520;
+    memcpy((void *)v1 + 8, (void *)this + 8, 174);
     v1->f0xb8_64 = 0;
     v1->f0xc0_32 = 0;
     v2 = this->f0xc0_16;
@@ -31,7 +31,7 @@ void class_146559520::vf3()
         v5 = (void *)this->f0xb8_64;
         v6 = 0;
         do {
-            *(uint32_u *)(v4 + v6) = *(uint32_u *)(((char *)(v5)) + v6);
+            *(uint32_u *)(v4 + v6) = *(uint32_u *)(v5 + v6);
             v6 = v6 + 4;
         } while (v3 != v6);
     }
@@ -47,7 +47,7 @@ void class_146559520::vf3()
         v10 = (void *)this->f0xc8_64;
         v11 = 0;
         do {
-            *(uint32_u *)(v9 + v11) = *(uint32_u *)(((char *)(v10)) + v11);
+            *(uint32_u *)(v9 + v11) = *(uint32_u *)(v10 + v11);
             v11 = v11 + 4;
         } while (v8 != v11);
     }
@@ -64,10 +64,10 @@ void class_146559520::vf3()
         v15 = (void *)this->f0xe0_64;
         v16 = 0;
         do {
-            *(uint32_u *)(v14 + v16) = *(uint32_u *)(((char *)(v15)) + v16);
+            *(uint32_u *)(v14 + v16) = *(uint32_u *)(v15 + v16);
             v16 = v16 + 4;
         } while (v13 != v16);
     }
     v1->f0xf0_32 = this->f0xf0_32;
-    return;
+    return v1;
 }

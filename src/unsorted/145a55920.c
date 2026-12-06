@@ -8,10 +8,9 @@
 #include "unsorted/1431a2d20.h"
 #include "unsorted/144079490.h"
 
-void sub_145a55920(struct s_144079490_0 *a1, void *a2)
+int32_t sub_145a55920(struct s_144079490_0 *a1, void *a2)
 {
-    sub_141795170(a1, a2, "xml", sub_145a55960(), &g_148007aa0);
-    return;
+    return sub_141795170(a1, a2, "xml", sub_145a55960(), &g_148007aa0);
 }
 
 struct class_14659e650 *sub_145a55960(void)

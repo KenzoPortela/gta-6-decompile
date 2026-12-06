@@ -5,10 +5,13 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_145b59600_33 s_1416cbe00_0
 #define s_145b59600_32 s_14003afa0_32
+#define s_144fd9d80_16 s_1401ebae0_34
 
+
+struct s_1401ebae0_34;
 
 void sub_145b595f0(void);
-void sub_145b59600(void);
+struct s_144fd9d80_16 *sub_145b59600(void);
 
 #ifdef __cplusplus
 }

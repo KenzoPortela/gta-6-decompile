@@ -22,7 +22,7 @@ struct s_140450a80_32;
 struct s_143e007b0_0;
 
 int8_t sub_143e00750(struct s_143e00750_0 *a1, struct s_143e00750_1 *a2);
-void sub_143e007b0(struct s_143e007b0_0 *a1);
+int8_t sub_143e007b0(struct s_143e007b0_0 *a1);
 
 #ifdef __cplusplus
 }

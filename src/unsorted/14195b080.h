@@ -129,7 +129,7 @@ extern uint32_t g_147bc8cfc;
 
 int32_t sub_14195b080(struct s_14195b080_0 *a1);
 void sub_14195b660(struct s_14195b690_0 *a1, struct s_14195b690_1 *a2);
-uint128_t sub_14195b670(void *a1, void *a2);
+void sub_14195b670(void *a1, void *a2);
 struct s_14195b690_0 *sub_14195b690(struct s_14195b690_0 *a1, struct s_14195b690_1 *a2);
 int32_t sub_14195b6d0(struct s_14195b6d0_0 *a1);
 void sub_14195b760(struct s_14195b760_0 *a1, uint32_t a2);

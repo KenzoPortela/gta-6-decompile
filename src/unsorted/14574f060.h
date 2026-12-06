@@ -46,7 +46,7 @@ void sub_14574f190(void *a1);
 void sub_14574f250(struct s_144079490_0 *a1, uint64_t a2);
 struct class_14659e650 *sub_14574f290(void);
 void sub_14574f2a0(void);
-uint64_t sub_14574f380(void);
+void sub_14574f380(void);
 void sub_14574f480(void);
 
 #ifdef __cplusplus

@@ -27,10 +27,12 @@ struct class_1461ecda0 *sub_141f75c00(struct s_141f75c00_0 *a1, struct s_141f75c
     v2 = a2->f0x8_32;
     if (v2 != 0) {
         v3 = (a1->f0x10_32 >> 7) & 0x3f;
-        if (v3 > 45 || !(lshr64(0x308000080000, (uint64_t)v3) & 1)) {
+        if (v3 > 45) {
             v4 = (uint32_t)sub_144d9f3c0((uint8_t)v2) >> 3;
-        } else {
+        } else if (lshr64(0x308000080000, (uint64_t)v3) & 1) {
             v4 = v2;
+        } else {
+            v4 = (uint32_t)sub_144d9f3c0((uint8_t)v2) >> 3;
         }
     } else {
         v4 = (uint32_t)a1->f0xc_16 & 0xfff;

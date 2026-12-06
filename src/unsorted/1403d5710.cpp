@@ -72,7 +72,7 @@ int8_t class_146401a10::sub_1403d5860(struct s_1403d5860_1 *a2)
 {
     void *v1, *v6;
     uint128_t v2, v7, v8, v9, v10, v11, v12;
-    uint64_t v3, v15, v16;
+    uint64_t v3, v15, v16, v18;
     uint32_t v4, v13;
     int32_t v5, v14;
     uint8_t v17;
@@ -116,11 +116,12 @@ int8_t class_146401a10::sub_1403d5860(struct s_1403d5860_1 *a2)
                     }
                 }
             }
+            v18 = (uint32_t)(v3 + 1);
             if ((int32_t)v3 >= (int32_t)this->f0x328_32) {
                 v17 = 0;
                 break;
             }
-            v3 = (uint32_t)(v3 + 1);
+            v3 = v18;
         }
     } else {
         v17 = 0;

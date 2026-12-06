@@ -58,7 +58,7 @@ int32_t sub_14381a420(struct s_14381a420_0 *a1, struct s_14381a420_1 *a2, void *
             v5 = v10;
         } else {
             v16 = *(float_u *)(a3 + 20);
-            ((void (*)(FD_ANYARGS))sub_143d31990)(v15,   &v17);
+            sub_143d31990(v15,   &v17);
             v18 = (uint8_t)((v15->f0x10_32 & 4) >> 2) & (v16 >= as_f32((uint32_t)v17));
             v19 = (as_f32((uint32_t)sub_144ec2d60(v2)) > 0.0f) & v18 & (uint8_t)v10;
             v20 = as_f32((uint32_t)sub_144ec2f00(v2));

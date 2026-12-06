@@ -28,11 +28,11 @@ int32_t sub_140f235b0(struct s_140f235b0_0 *a1, struct s_140f235b0_1 *a2)
 
     v1 = sub_140f23710(a1->f0x10_64, a1->f0x18_16, a2);
     v2 = (rsi & 0xffffffffffffff00) | 1;
-    if (__builtin_expect(!!((int32_t)v1 > -1), 0)) {
+    if ((int32_t)v1 > -1) {
         return v2;
     }
     v3 = (struct s_140f235b0_0 *)a2->f0x8_64;
-    if (__builtin_expect(!!(v3 != NULL), 0)) {
+    if (v3 != NULL) {
         sub_140f23280(v3, a2);
     }
     v4 = (struct s_140f235b0_33 *)sub_144fab120(*(uint32_u *)(a2->f0x0_64 + 156));
@@ -44,7 +44,7 @@ int32_t sub_140f235b0(struct s_140f235b0_0 *a1, struct s_140f235b0_1 *a2)
     }
     v5 = a1->f0x18_16;
     v6 = (void *)a1->f0x10_64;
-    if (__builtin_expect(!!(v5 == a1->f0x1a_16), 0)) {
+    if (v5 == a1->f0x1a_16) {
         v7 = (uint64_t)v5 << 3;
         v8 = (void *)sub_144d9c140(8, v7 + 128);
         memcpy(v8, v6, v7);
@@ -73,7 +73,7 @@ int32_t sub_140f235b0(struct s_140f235b0_0 *a1, struct s_140f235b0_1 *a2)
     }
     sub_1401a0b10(a1);
     v14 = (struct s_141915320_1 *)a2->f0x10_64;
-    if (__builtin_expect(!!(v14 != NULL), 0)) {
+    if (v14 != NULL) {
         sub_141915320(a1, v14);
     }
     return v2;

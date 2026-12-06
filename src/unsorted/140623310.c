@@ -13,11 +13,11 @@
 
 void sub_140623310(struct s_140623310_0 *a1, struct s_140623310_1 *a2, struct s_142a4a6b0_1 *a3)
 {
-    uint8_t v1, v9, v11, v12;
+    uint8_t v1, v9, v10, v12;
     uint32_t v2, v3, v6, v7;
     struct s_140623310_32 *v4;
     struct s_140623310_1 *v5;
-    struct s_142a4a5e0_3 *v8, *v10;
+    struct s_142a4a5e0_3 *v8, *v11;
 
     v1 = a1->f0x114_16;
     v2 = a1->f0x100_32;
@@ -35,33 +35,34 @@ void sub_140623310(struct s_140623310_0 *a1, struct s_140623310_1 *a2, struct s_
             }
             v7 = v4->f0x54_32;
             v8 = (struct s_142a4a5e0_3 *)sub_141cc3750(v7);
+            v9 = 1;
             if (v8 == NULL) {
-                v9 = 1;
+                v10 = 1;
                 v6 = 0;
             } else {
-                v10 = (struct s_142a4a5e0_3 *)sub_14139b7c0(v8);
-                if ((uint8_t)(uint64_t)v10 == 0) {
+                v11 = (struct s_142a4a5e0_3 *)sub_14139b7c0(v8);
+                if ((uint8_t)(uint64_t)v11 == 0) {
                     sub_142a4a5e0(a2, a3, v7, v8, "bg", 4, 4, 0);
-                    v9 = 0;
+                    v10 = 0;
                     v6 = ((uint64_t)a3 & 0xffffffffffffff00) | 1;
                 } else {
-                    v9 = 1;
+                    v10 = 1;
                     v6 = 0;
                 }
             }
-            v11 = (a2->f0x4c_8 & 0xf7) | ((v4->f0x60_8 >> 3) & 8);
-            a2->f0x4c_8 = v11;
-            if (v9 == 0) {
-                sub_142a52750(a2, (v1 >> 2) & 1); return;
+            v12 = (a2->f0x4c_8 & 0xf7) | ((v4->f0x60_8 >> 3) & 8);
+            a2->f0x4c_8 = v12;
+            if (v10 == 0) {
+                sub_142a52750(a2, (v1 >> 2) & v9); return;
             }
-            v5 = (struct s_140623310_1 *)((__clobbered_rdx & 0xffffffffffffff00) | v11);
+            v5 = (struct s_140623310_1 *)((__clobbered_rdx & 0xffffffffffffff00) | v12);
         }
         sub_14052faa0(a2, ((uint64_t)v5 & 0xffffffffffff0000) | 4);
-        v12 = v6;
+        v9 = v6;
     } else if ((v1 & 4) == 0) {
-        v12 = 0;
+        v9 = 0;
     } else {
-        v12 = (uint8_t)sub_142a526b0(a2->f0x0_32, a2->f0x8_64);
+        v9 = (uint8_t)sub_142a526b0(a2->f0x0_32, a2->f0x8_64);
     }
-    sub_142a52750(a2, (v1 >> 2) & v12); return;
+    sub_142a52750(a2, (v1 >> 2) & v9); return;
 }

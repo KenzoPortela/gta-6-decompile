@@ -41,8 +41,8 @@ struct class_146657060;
 struct s_1459295f0_2;
 
 void sub_145929400(struct class_1463cd5f0 *a1, struct s_145929400_1 *a2);
-int8_t sub_1459295c0(struct s_1459295c0_0 *a1, void *a2, void *a3, void *a4);
-int32_t sub_1459295f0(uint32_t a1, void *a2, struct s_1459295f0_2 *a3);
+void sub_1459295c0(struct s_1459295c0_0 *a1, void *a2, void *a3, void *a4);
+void sub_1459295f0(uint32_t a1, void *a2, struct s_1459295f0_2 *a3);
 
 #ifdef __cplusplus
 }

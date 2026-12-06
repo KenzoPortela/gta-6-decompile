@@ -123,7 +123,9 @@ int32_t sub_14509a340(struct s_14509a340_0 *a1, void *a2)
                                 } else {
                                     v28 = 1;
                                 }
-                                if (v24 >> 16 < v26 && v28 != 0 && v25->f0x0_64 != 0) goto L_14509a440;
+                                if (v24 >> 16 < v26 && v28 != 0) {
+                                    if (v25->f0x0_64 != 0) goto L_14509a440;
+                                }
                             }
                         }
                         if ((int32_t)v3 >= (int32_t)v12) {
@@ -135,7 +137,7 @@ int32_t sub_14509a340(struct s_14509a340_0 *a1, void *a2)
                         }
                         v22 = (uint32_t)v12 + 3;
                         v12 = v22;
-                        goto L_b37;
+                        goto L_b38;
                     }
                 L_14509a440:
                     sub_14509a8f0(a1, (uint32_t)v11, v22, 0, a1->f0x130_32);
@@ -148,7 +150,7 @@ int32_t sub_14509a340(struct s_14509a340_0 *a1, void *a2)
                     }
                     return 0;
                 }
-            L_b37:
+            L_b38:
                 v17 = v22;
             }
             sub_144f9f580(a1, v17);

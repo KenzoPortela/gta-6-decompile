@@ -33,7 +33,7 @@ uint128_t sub_1416b47f0(uint32_t a1)
         v11 = (struct s_1416b47f0_32 *)sub_145033e90(v9);
         v12 = v11->f0x10_32;
         local_18 = *(uint128_t *)v11;
-        ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_18, v12, 1,   &v10);
+        sub_144edcc50(&local_18, v12, 1,   &v10);
     }
     return v10;
 }

@@ -10,7 +10,7 @@
 #include "unsorted/144e2a0d0.h"
 #include "unsorted/144e32130.h"
 
-void sub_144e32090(struct s_144e32090_0 *a1, struct s_144e32090_1 *a2, struct s_144e32090_2 *a3, void *a4)
+uint64_t sub_144e32090(struct s_144e32090_0 *a1, struct s_144e32090_1 *a2, struct s_144e32090_2 *a3, void *a4)
 {
     a1->f0x20_64 = (uint64_t)a3;
     if (a4 != NULL) {
@@ -18,14 +18,17 @@ void sub_144e32090(struct s_144e32090_0 *a1, struct s_144e32090_1 *a2, struct s_
     } else {
         sub_144e2abb0(a3->f0x10_64, a1, a3->f0x8_64, a2->f0x40_64);
     }
-    sub_144e320f0(a1, a2, a3->f0x0_64, a1->f0x0_64); return;
+    return sub_144e320f0(a1, a2, a3->f0x0_64, a1->f0x0_64);
 }
 
-void sub_144e320f0(struct s_144e320f0_0 *a1, struct s_144e320f0_1 *a2, uint64_t a3, struct s_144e2aaa0_1 *a4)
+uint64_t sub_144e320f0(struct s_144e320f0_0 *a1, struct s_144e320f0_1 *a2, uint64_t a3, struct s_144e2aaa0_1 *a4)
 {
+    uint64_t v1;
+
     sub_144e2aaa0(a1, a4, 1);
     a1->f0x8_64 = a2->f0x40_64;
-    a1->f0x10_64 = sub_144e32130(a2);
+    v1 = sub_144e32130(a2);
+    a1->f0x10_64 = v1;
     a1->f0x18_64 = a3;
-    return;
+    return v1;
 }

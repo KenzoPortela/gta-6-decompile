@@ -3,7 +3,7 @@
 #include "unsorted/142c1d770.h"
 #include "unsorted/140073030.h"
 
-void sub_142c1d770(struct s_142c1d770_0 *a1, uint32_t a2)
+int16_t sub_142c1d770(struct s_142c1d770_0 *a1, uint32_t a2)
 {
     uint16_t v1;
     void *v2;
@@ -11,7 +11,7 @@ void sub_142c1d770(struct s_142c1d770_0 *a1, uint32_t a2)
 
     v1 = a1->f0x18_16;
     if (v1 == 0) {
-        return;
+        return v1;
     }
     v2 = (void *)a1->f0x10_64;
     v3 = 0;
@@ -19,8 +19,8 @@ void sub_142c1d770(struct s_142c1d770_0 *a1, uint32_t a2)
         if (*(uint32_u *)(v2 + (v3 << 3)) == a2) break;
         v3 = v3 + 1;
         if (v1 == v3) {
-            return;
+            return v1;
         }
     }
-    return;
+    return v1;
 }

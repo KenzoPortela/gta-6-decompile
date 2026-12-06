@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/14415c8a0.h"
 
-int32_t sub_14415c8a0(void *a1, void *a2, int32_t a3)
+void sub_14415c8a0(void *a1, void *a2, int32_t a3)
 {
     int64_t v1;
     void *v2;
@@ -103,5 +103,5 @@ int32_t sub_14415c8a0(void *a1, void *a2, int32_t a3)
     *(uint128_t *)(a1 + 112) = v_shuffle32x4(v52, v53, 0, 4, 1, 5);
     *(uint128_t *)(a1 + 240) = v_shuffle32x4(v52, v53, 2, 6, 3, 7);
     *(uint128_t *)(a1 + 368) = v_shuffle32x4(v_shuffle32x4(v48, v49, 2, 6, 3, 7), v_shuffle32x4(v50, v51, 2, 6, 3, 7), 0, 4, 1, 5);
-    return a3;
+    return;
 }

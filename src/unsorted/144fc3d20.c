@@ -8,7 +8,7 @@ int32_t sub_144fc3d20(void *a1, struct s_144fc3d20_1 *a2)
 {
     uint32_t v1;
     struct s_144fc3d80_1 *v2;
-    uint64_t v3, v4;
+    uint64_t v3, v4, v5;
     uint128_t local_38;
 
     v1 = a2->f0x4_32;
@@ -18,6 +18,7 @@ int32_t sub_144fc3d20(void *a1, struct s_144fc3d20_1 *a2)
         for (;;) {
             local_38 = *(uint128_t *)a1;
             v4 = sub_144fc3d80(&local_38, v2);
+            v5 = v3 - 1;
             if ((uint8_t)v4 != 0) {
                 return v4;
             }
@@ -25,7 +26,7 @@ int32_t sub_144fc3d20(void *a1, struct s_144fc3d20_1 *a2)
                 return v4;
             }
             v2 = (void *)v2 + 224;
-            v3 = v3 - 1;
+            v3 = v5;
         }
     }
     return 0;

@@ -22,7 +22,9 @@ struct class_14671d6d0 * deleting_dtor(uint32_t a2);
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14671d6d0) == 24, "");
 
-void sub_144ca8560(void);
+struct class_14671d6d0;
+
+struct class_14671d6d0 *sub_144ca8560(void);
 
 #ifdef __cplusplus
 }

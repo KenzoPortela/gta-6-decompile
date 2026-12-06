@@ -22,7 +22,7 @@ int32_t class_146337d60::vf28()
     struct s_141fc86c0_35 *v6;
     void *v7;
 
-    sub_144ecf9d0(((struct s_1401774e0_36 *)(this)));
+    sub_144ecf9d0(this);
     v1 = (struct s_141fc86c0_32 *)this->f0x10_64;
     v2 = (struct s_141fc86c0_33 *)sub_140dcee30(v1, this->f0x230_32);
     if (v2 != NULL) {

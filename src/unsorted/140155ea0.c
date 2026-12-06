@@ -13,7 +13,7 @@ uint64_t sub_140155ea0(struct s_140155ea0_0 *a1)
     uint32_t v3;
 
     v1 = a1->f0x8_64 & 0xfffffffffffffff0;
-    if (__builtin_expect(!!(v1 == 0 || *(uint8_t *)(v1 + 48) != 4 || (*(uint32_u *)(v1 + 180) & 0x3e) != 24), 1)) {
+    if (v1 == 0 || *(uint8_t *)(v1 + 48) != 4 || (*(uint32_u *)(v1 + 180) & 0x3e) != 24) {
         return 0;
     }
     if ((uint16_t)((uint32_t)*(uint16_u *)(v1 + 150) & 0xf) != 5) {
@@ -38,7 +38,7 @@ uint64_t sub_140155f30(void *a1, uint32_t a2)
     uint64_t rax;
     uint64_t v1;
 
-    if (__builtin_expect(!!((a2 >> 23) & 1), 0)) {
+    if ((a2 >> 23) & 1) {
         v1 = (rax & 0xffffffffffffff00) | 1;
     } else {
         if (a1 != NULL) {

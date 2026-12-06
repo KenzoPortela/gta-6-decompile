@@ -17,7 +17,7 @@
 void sub_1438a7e20(struct s_141192290_0 *a1, struct s_1438a7e20_1 *a2)
 {
     uint64_t v1;
-    uint32_t v2, v4;
+    uint32_t v2, v4, v5;
     struct s_1438a7e20_32 *v3;
     uint8_t local_28[16];
 
@@ -39,8 +39,9 @@ void sub_1438a7e20(struct s_141192290_0 *a1, struct s_1438a7e20_1 *a2)
     } else {
         v4 = v3->f0xc_32;
         sub_1450422a0(local_28);
+        v5 = v4 - v2;
         if (v4 > v2) {
-            sub_1438a7ed0(a1, v4 - v2);
+            sub_1438a7ed0(a1, v5);
         }
     }
     return;

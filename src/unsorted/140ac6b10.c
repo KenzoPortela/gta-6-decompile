@@ -12,9 +12,9 @@
 #include "unsorted/144e6d7e0.h"
 #include "unsorted/1450bb4a0.h"
 
-void sub_140ac6b10(struct s_140ac6b20_0 *a1)
+int32_t sub_140ac6b10(struct s_140ac6b20_0 *a1)
 {
-    sub_140ac6b20(a1, 0); return;
+    return sub_140ac6b20(a1, 0);
 }
 
 int32_t sub_140ac6b20(struct s_140ac6b20_0 *a1, uint8_t a2)

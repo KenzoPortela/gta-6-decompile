@@ -13,8 +13,8 @@ void sub_142cb9510(uint64_t a1, struct s_142cb9520_0 *a2)
 void sub_142cb9520(struct s_142cb9520_0 *a1)
 {
     uint16_t v1;
-    uint64_t v2, v4;
-    void *v3, *v5;
+    uint64_t v2, v4, v5;
+    void *v3, *v6;
 
     v1 = a1->f0x8_16;
     if (v1 == 0) {
@@ -27,15 +27,16 @@ void sub_142cb9520(struct s_142cb9520_0 *a1)
         return;
     }
     v3 = (void *)a1->f0x0_64;
-    v4 = 0;
+    v4 = (uint32_t)v1 << 3;
+    v5 = 0;
     do {
-        v5 = *(ptr_u *)(v3 + v4);
-        if (v5 != NULL) {
-            sub_140164010(*(uint64_u *)v5);
-            sub_144d9c130(v5);
+        v6 = *(ptr_u *)(v3 + v5);
+        if (v6 != NULL) {
+            sub_140164010(*(uint64_u *)v6);
+            sub_144d9c130(v6, 16);
         }
-        v4 = v4 + 8;
-    } while ((uint32_t)v1 << 3 != v4);
+        v5 = v5 + 8;
+    } while (v4 != v5);
     if (a1->f0xa_16 != 0) {
         v2 = a1->f0x0_64;
         if (v2 != 0) {

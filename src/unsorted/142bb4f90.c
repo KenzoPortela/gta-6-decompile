@@ -83,8 +83,8 @@ void sub_142bb5000(void)
                 v1->f0x7c_32 = v9;
                 v8 = v9;
             }
-            if (v8 == 0) break;
             v7 = v7 + 16;
+            if (v8 == 0) break;
         }
     }
     if (v5 != NULL) {
@@ -123,12 +123,12 @@ void sub_142bb5000(void)
     if (v17 != 0) {
         sub_144d9c130(v17);
     }
-    sub_144d9c130(v1);
+    sub_144d9c130(v1, 184);
     *(uint64_u *)&g_147c181f8 = 0;
     return;
 }
 
-int32_t sub_142bb5190(void)
+void sub_142bb5190(void)
 {
     struct s_142bb5190_32 *v1, *v24;
     void *v2, *v3, *v4, *v5, *v6, *v7, *v8, *v9, *v10, *v11, *v12, *v13, *v14, *v15, *v16, *v17, *v18,
@@ -276,5 +276,5 @@ int32_t sub_142bb5190(void)
     *(uint8_t *)&g_147c17960 = 0;
     *(uint8_t *)&g_147c17968 = 0;
     *(uint8_t *)&g_147c17954 = 0;
-    return 0;
+    return;
 }

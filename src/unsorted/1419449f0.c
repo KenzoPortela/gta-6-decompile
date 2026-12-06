@@ -12,10 +12,10 @@
 void sub_1419449f0(void)
 {
     int32_t v1;
-    void *v2, *v5;
-    struct s_1419449f0_32 *v3;
-    uint16_t v4;
-    uint64_t v6;
+    uint64_t v2, v7, v8;
+    void *v3, *v6;
+    struct s_1419449f0_32 *v4;
+    uint16_t v5;
 
     if (*(uint8_t *)&g_14ab76d39 != 1) {
         sub_141944a70(); return;
@@ -25,20 +25,22 @@ void sub_1419449f0(void)
         *(uint8_t *)&g_14ab76d39 = 0;
         sub_141944a70(); return;
     }
-    v2 = (void *)g_14ab767f0;
+    v2 = ((int64_t)v1 << 3) + (uint64_t)g_14ab767f0;
+    v3 = (void *)g_14ab767f0;
     do {
-        v3 = *(ptr_u *)v2;
-        v4 = v3->f0xe8_16;
-        if (v4 == 0) goto continue_b7;
-        v5 = (void *)v3->f0xe0_64;
-        v6 = 0;
+        v4 = *(ptr_u *)v3;
+        v5 = v4->f0xe8_16;
+        if (v5 == 0) goto continue_b7;
+        v6 = (void *)v4->f0xe0_64;
+        v7 = (uint32_t)v5 << 3;
+        v8 = 0;
         do {
-            sub_142de2600(*(uint64_u *)(v5 + v6));
-            v6 = v6 + 8;
-        } while ((uint32_t)v4 << 3 != v6);
+            sub_142de2600(*(uint64_u *)(v6 + v8));
+            v8 = v8 + 8;
+        } while (v7 != v8);
     continue_b7:
-        v2 = v2 + 8;
-    } while ((uint64_t)v2 != ((int64_t)v1 << 3) + (uint64_t)g_14ab767f0);
+        v3 = v3 + 8;
+    } while ((uint64_t)v3 != v2);
     *(uint8_t *)&g_14ab76d39 = 0;
     sub_141944a70(); return;
 }
@@ -71,7 +73,7 @@ void sub_141944a70(void)
             switch ((uint64_t)v9) {
             case 0: case 5: case 6:
                 sub_142dd4b10(v8);
-                sub_144d9c130(v8);
+                sub_144d9c130(v8, 96);
                 v11 = *(uint32_u *)&g_14ab76bc4 - 1;
                 if (v11 != v2) {
                     v12 = *(ptr_u *)&g_14ab76bc8;
@@ -99,7 +101,7 @@ void sub_141944a70(void)
                     goto continue_b12;
                 }
                 if (v8->f0xd4_8 == 1 && v8->f0xa0_32 != 0) {
-                    if ((uint8_t)VCALL(v14, 81)(v14)   == 0) {
+                    if (((uint8_t (*)(FD_ANYARGS))VCALL(v14, 81))(v14)   == 0) {
                         v10 = 1;
                         goto continue_b12;
                     }

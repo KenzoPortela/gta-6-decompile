@@ -4,7 +4,7 @@
 #include "unsorted/14081c020.h"
 #include "unsorted/14081c6a0.h"
 
-void sub_142f1dac0(void)
+uint64_t sub_142f1dac0(void)
 {
     ((struct class_1466731d0 *)((struct class_1466731d0 *)&g_1498f8470))->dtor();
     ((struct class_1466731d0 *)((struct class_1466731d0 *)&g_1498f8450))->dtor();
@@ -21,5 +21,5 @@ void sub_142f1dac0(void)
     ((struct class_1466731d0 *)((struct class_1466731d0 *)&g_1498f82f0))->dtor();
     ((struct class_1466731d0 *)((struct class_1466731d0 *)&g_1498f82d0))->dtor();
     ((struct class_1466731d0 *)((struct class_1466731d0 *)&g_1498f82b0))->dtor();
-    ((struct class_1466731d0 *)((struct class_1466731d0 *)&g_1498f8290))->dtor(); return;
+    return ((struct class_1466731d0 *)((struct class_1466731d0 *)&g_1498f8290))->dtor();
 }

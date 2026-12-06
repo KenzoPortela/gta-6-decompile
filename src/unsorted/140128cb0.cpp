@@ -25,7 +25,7 @@ void sub_140128cb0(struct s_140128cb0_0 *a1)
             if ((*(uint64_u *)&g_147f03200 | *(uint64_u *)&g_147f031f0) == 0) {
                 v2 = *(uint32_u *)&g_147f031e8;
             } else {
-                v2 = (uint32_t)((fn_t)*(uint64_u *)&g_147f03208)(&g_147f031f0);
+                v2 = ((uint32_t (*)(FD_ANYARGS))((fn_t)*(uint64_u *)&g_147f03208))(&g_147f031f0);
             }
             *(uint8_t *)&g_147f03210 = (uint8_t)sub_1409d3e70(v2 + v1, (__clobbered_rdx & 0xffffffffffffff00) | 1);
             atexit(sub_143014400);

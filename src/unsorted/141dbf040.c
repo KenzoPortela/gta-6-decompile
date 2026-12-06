@@ -60,5 +60,5 @@ void sub_141dbf040(struct s_141dbf040_0 *a1, struct class_146706290 *a2, float a
     v7 = (void *)a1->f0x138_64;
     a1->f0x134_32 = v3 + 1;
     *(ptr_u *)(v7 + ((uint64_t)(uint32_t)v3 << 3)) = a2;
-    sub_140522430(v1); return;
+    sub_140522430(v1, __noarg); return;
 }

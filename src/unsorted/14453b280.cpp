@@ -3,10 +3,10 @@
 #include "unsorted/14453b280.h"
 #include "unsorted/14094ea50.h"
 
-void class_14662e0f0::vf1()
+uint64_t class_14662e0f0::vf1()
 {
     this->f0x88_32 = 0xbf800000;
-    *(uint128_t *)(((char *)((void *)this)) + 144) = 0;
+    *(uint128_t *)((void *)this + 144) = 0;
     this->f0xa0_64 = 0x3f80000000000000;
-    return;
+    return 0x3f80000000000000;
 }

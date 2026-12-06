@@ -9,7 +9,7 @@ extern v256_t g_14763b9e0;
 extern v256_t g_14763ba00;
 extern v256_t g_14763ba20;
 
-int32_t sub_145cae120(void);
+void sub_145cae120(void);
 
 #ifdef __cplusplus
 }

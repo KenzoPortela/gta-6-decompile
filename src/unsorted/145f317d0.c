@@ -4,7 +4,7 @@
 #include "unsorted/14001ae10.h"
 #include "unsorted/140096e60.h"
 
-void sub_145f317d0(struct s_145f317d0_0 *a1, struct s_145f317d0_1 *a2)
+void *sub_145f317d0(struct s_145f317d0_0 *a1, struct s_145f317d0_1 *a2)
 {
     void *v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21;
@@ -34,5 +34,5 @@ void sub_145f317d0(struct s_145f317d0_0 *a1, struct s_145f317d0_1 *a2)
         v21 = v_fmul32x4(v_fmuladd32x4(v_fmuladd32x4(v_fmul32x4(v_fmul32x4(v20, v20), v19), u128(0xbf000000bf000000, 0xbf000000bf000000), u128(0x3f0000003f000000, 0x3f0000003f000000)), v20, v20), v4);
         *(uint128_t *)(v1 + 160) = v_select32x4(v_fcmp_olt32x4(u128(0x3f8000003f800000, 0x3f8000003f800000), v19), v21, v_select32x4(v_fcmp_olt32x4(v19, 0), v_fmul32x4(v21, 0), v4));
     }
-    return;
+    return v1;
 }

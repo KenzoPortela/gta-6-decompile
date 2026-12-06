@@ -33,12 +33,11 @@ struct s_1438321a0_0;
 struct s_1438320e0_2;
 
 extern const uint8_t g_146173fe8[];
-extern const uint8_t g_146758fcc[];
 
 void sub_1438320d0(uint128_t a1, uint64_t a2, struct s_1438320e0_2 *a3);
-uint64_t sub_1438320e0(uint128_t a1, uint32_t a2, struct s_1438320e0_2 *a3);
-int32_t sub_1438321a0(struct s_1438321a0_0 *a1, uint128_t a2);
-uint64_t sub_1438325d0(struct s_1438325d0_0 *a1, float a2);
+void sub_1438320e0(uint128_t a1, uint32_t a2, struct s_1438320e0_2 *a3);
+void sub_1438321a0(struct s_1438321a0_0 *a1, uint128_t a2);
+void sub_1438325d0(struct s_1438325d0_0 *a1, float a2);
 
 #ifdef __cplusplus
 }

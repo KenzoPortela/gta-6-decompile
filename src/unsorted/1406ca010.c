@@ -8,15 +8,17 @@
 #include "unsorted/14039a2e0.h"
 #include "unsorted/144da64a0.h"
 
-void sub_1406ca010(struct s_144da64b0_0 *a1, void *a2)
+int32_t sub_1406ca010(struct s_144da64b0_0 *a1, void *a2)
 {
+    uint64_t v1;
     uint32_t local_18;
     uint32_t local_14;
 
     sub_1406ca070(a1, &local_14);
     sub_1406ca050(&local_18, local_14);
-    *(uint32_u *)a2 = (uint32_t)sub_14039bec0(local_18);
-    return;
+    v1 = sub_14039bec0(local_18);
+    *(uint32_u *)a2 = v1;
+    return v1;
 }
 
 void sub_1406ca050(void *a1, uint32_t a2)
@@ -49,8 +51,8 @@ void sub_1406ca0a0(struct s_144da64b0_0 *a1, void *a2)
     uint64_t local_28;
 
     local_2c = 0;
-    sub_140092750(&local_28, sub_140092790(a1, 0x5e5c9af7, 0x53a83bf));
-    if ((uint8_t)sub_140092760(local_28, &local_2c) == 0) {
+    ((void * (*)(FD_ANYARGS))sub_140092750)(&local_28, sub_140092790(a1, 0x5e5c9af7, 0x53a83bf), 191);
+    if ((uint8_t)((int8_t (*)(FD_ANYARGS))sub_140092760)(local_28, &local_2c, 191)   == 0) {
         v1 = 0;
     } else {
         v1 = local_2c;

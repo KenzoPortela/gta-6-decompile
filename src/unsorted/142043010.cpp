@@ -24,7 +24,7 @@ int32_t class_1464ca9d0::vf50(void *a2)
     if (v1 == NULL) {
         return 65;
     }
-    v2 = (struct s_140da6000_0 *)sub_144f3ea40(((struct s_14019bd30_0 *)(v1->f0x650_64)), 16);
+    v2 = (struct s_140da6000_0 *)sub_144f3ea40(v1->f0x650_64, 16);
     if (v2 == NULL) {
         return 65;
     }
@@ -37,7 +37,7 @@ int32_t class_1464ca9d0::vf50(void *a2)
     if ((uint8_t)sub_140cae690() != 0) {
         v3 = 253;
     } else {
-        v4 = ((struct s_1400016d0_33 *)(*(ptr_u *)a2));
+        v4 = *(ptr_u *)a2;
         v5 = sub_144ef6280(v4->f0x9c_32);
         if (v5 != 0) {
             if ((*(uint8_t *)(v5 + 38) & 2) != 0 || (*(uint8_t *)(v5 + 178) & 2) != 0) {

@@ -22,8 +22,8 @@ int32_t vf27(int32_t a2, uint32_t a3); struct class_1466cb7b0 * ctor(struct clas
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466cb7b0) == 2936, "");
-#define s_1409d4c30_0 class_1465f5630
 #define s_1409d4f60_0 class_1466cb1e0
+#define s_1409d4c30_0 class_1466cb7b0
 
 struct class_1466cb1e0;
 struct class_1466cb7b0;

@@ -15,7 +15,7 @@ void *sub_144381a60(void *a1, uint32_t a2, void *a3)
     if (v1 != NULL) {
         ((struct class_1465e80d0 *)(v1))->ctor();
     }
-    sub_1420cba90(a1, ((struct class_1465e8070 *)(v1)), 2, &local_28);
+    sub_1420cba90(a1, v1, 2, &local_28);
     *(uint32_u *)(*(uint64_u *)a1 + 48) = a2;
     return a1;
 }

@@ -8,15 +8,15 @@
 #include "unsorted/144d9a260.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1448d2a00(void)
+struct class_146693680 *sub_1448d2a00(void)
 {
     struct class_146693680 *v1;
 
-    v1 = (struct class_146693680 *)sub_144d9c160(56);
+    v1 = (struct class_146693680 *)sub_144d9c160(56, 8);
     if (v1 != NULL) {
         ((struct class_146693680 *)(v1))->ctor();
     }
-    return;
+    return v1;
 }
 
 void sub_1448d2a30(uint64_t a1, struct class_146693680 *a2)
@@ -32,7 +32,7 @@ struct class_146693680 *class_146693680::ctor()
     struct class_146693680 *self = this;
     uint64_t v1, v2;
 
-    self->vt = ((struct class_146693680_vtbl *)((void *)&g_146693680));
+    self->vt = (void *)&g_146693680;
     ((struct class_1463cf060 *)((struct class_1463cf060 *)&self->f0x8_64))->ctor();
     self->f0x8_64 = (uint64_t)&g_1466936a0;
     self->f0x10_32 = 0;
@@ -58,9 +58,9 @@ struct class_146693680 *class_146693680::ctor()
 
 struct class_146693680 *class_146693680::deleting_dtor(uint32_t a2)
 {
-    this->vt = ((struct class_146693680_vtbl *)((void *)&g_146693680));
+    this->vt = (void *)&g_146693680;
     if (a2 != 0) {
-        sub_144d9c130(((uint64_t)(this)));
+        sub_144d9c130(this, 56);
     }
     return this;
 }

@@ -89,7 +89,8 @@ void sub_14244f510(struct s_14244f510_0 *a1)
             sub_14244f680(v14, a1->f0x0_32, v20); return;
         }
     }
-    sub_14244f680(v14, a1->f0x0_32, 0); return;
+    v20 = NULL;
+    sub_14244f680(v14, a1->f0x0_32, v20); return;
 }
 
 void sub_14244f680(struct s_14244f680_0 *a1, float a2, struct s_1450bc1b0_1 *a3)

@@ -11,7 +11,7 @@ int8_t class_14664b430__vf4(void)
 
     v1 = *(ptr_u *)(sub_145073c10() + 568);
     if (v1 != NULL) {
-        if ((uint8_t)VCALL(v1, 1)(v1, 0x1f13c983)   != 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 1))(v1, 0x1f13c983)   != 0) {
             v2 = *(ptr_u *)(sub_140c37600(v1 + 408) + 104);
             return (v2->f0x12e1_8 & 0x20) >> 5;
         }

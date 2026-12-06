@@ -11,7 +11,7 @@ int32_t class_146718720::vf15()
 {
     uint32_t v1;
 
-    if ((uint8_t)sub_1417b83e0(((char *)((void *)this)) + 152) == 0) {
+    if ((uint8_t)sub_1417b83e0((void *)this + 152) == 0) {
         v1 = 2;
     } else {
         this->sub_1417b8450();
@@ -25,7 +25,7 @@ int32_t sub_1417b83e0(void *a1)
     if ((uint8_t)sub_1417b8410(a1) == 0) {
         return 0;
     }
-    return sub_144e7ac10(((char *)(a1)) + 4);
+    return sub_144e7ac10(a1 + 4);
 }
 
 int8_t sub_1417b8410(void *a1)
@@ -37,36 +37,31 @@ int8_t sub_1417b8410(void *a1)
     if (*(uint32_u *)a1 == 0) {
         v1 = 0;
     } else {
-        sub_144f16940(((char *)(a1)) + 4, &local_c);
+        sub_144f16940(a1 + 4, &local_c);
         v2 = ~local_c;
         v1 = (v2 & 0xfffffff) != 0;
     }
     return v1;
 }
 
-int32_t class_146718720::sub_1417b8450()
+void class_146718720::sub_1417b8450()
 {
-    uint32_t v1, v2, v5;
-    uint8_t v3;
-    uint64_t v4;
+    uint32_t v1, v2;
 
     v1 = this->f0xac_32;
     v2 = *(uint32_u *)(this->f0x8_64 + 56);
     if (v1 != 0) {
-        v3 = v1 == v2;
-        if (((v2 == 0) | v3) != 0) {
-            return ((uint64_t)v1 & 0xffffffffffffff00) | v3;
+        if (((v2 == 0) | (v1 == v2)) != 0) {
+            return;
         }
     } else if (v2 == 0) {
-        return (uint64_t)v1;
+        return;
     }
-    v4 = sub_1417b84a0(v2);
-    if ((uint8_t)v4 == 0) {
-        return v4;
+    if ((uint8_t)sub_1417b84a0(v2) == 0) {
+        return;
     }
-    v5 = *(uint32_u *)(this->f0x8_64 + 56);
-    this->f0xac_32 = v5;
-    return (uint64_t)v5;
+    this->f0xac_32 = *(uint32_u *)(this->f0x8_64 + 56);
+    return;
 }
 
 int8_t sub_1417b84a0(uint32_t a1)
@@ -90,7 +85,7 @@ int8_t sub_1417b84a0(uint32_t a1)
     v4 = v2;
     v5 = 0;
     do {
-        v6 = ((struct s_1417b84a0_33 *)(*(ptr_u *)(v1->f0x38_64 + (v3 << 3))));
+        v6 = *(ptr_u *)(v1->f0x38_64 + (v3 << 3));
         if (v6->f0xc_32 != 0) goto continue_b6;
         v7 = (struct s_14194c190_0 *)v6->f0x58_64;
         if (v7 != NULL) {

@@ -137,8 +137,8 @@ uint64_t sub_1404a5160(void *a1, uint32_t a2)
 
 void sub_1404a5170(struct class_1465f9670 *a1, int16_t a2)
 {
-    uint8_t v1, v3;
-    void *v2;
+    uint8_t v1, v2;
+    void *v3;
     uint64_t v4;
     uint128_t v5;
     uint32_t v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24,
@@ -158,21 +158,21 @@ void sub_1404a5170(struct class_1465f9670 *a1, int16_t a2)
     *(uint32_u *)&local_170[12] = 0;
     sub_1452b2420(((struct s_1400b8f40_32 *)(local_170)), 0x31ff1bc8, exp2f((float)(int32_t)a2 * 0.00083333335f));
     v1 = a1->f0x1e2_8;
+    v2 = v1;
     if (v1 != 0) {
-        v2 = (void *)(a1->f0x1e0_16 * *(uint32_u *)&g_14ab73a8c + *(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)a1->f0x7e_8 * 0x8ad0 + 0x8ac0) + 20);
-        v3 = v1;
+        v3 = (void *)(a1->f0x1e0_16 * *(uint32_u *)&g_14ab73a8c + *(uint64_u *)(*(uint64_u *)&g_14ab73aa0 + (uint64_t)a1->f0x7e_8 * 0x8ad0 + 0x8ac0) + 20);
         v4 = 0;
         do {
-            if (*(uint8_t *)(((char *)(v2)) - 4) != 1) {
-                v5 = *(uint32_u *)(((char *)(v2)) - 12);
+            if (*(uint8_t *)(((char *)(v3)) - 4) != 1) {
+                v5 = *(uint32_u *)(((char *)(v3)) - 12);
             } else {
-                v5 = sub_144ddfdc0(((struct s_1404a5170_0 *)(a1)), ((void *)(*(uint64_u *)(((char *)(v2)) - 12))), __noarg, __noarg);
-                v3 = a1->f0x1e2_8;
+                v5 = sub_144ddfdc0(((struct s_1404a5170_0 *)(a1)), ((void *)(*(uint64_u *)(((char *)(v3)) - 12))), __noarg, __noarg);
+                v2 = a1->f0x1e2_8;
             }
-            sub_1452b2420(((struct s_1400b8f40_32 *)(local_170)), *(uint32_u *)(((char *)(v2)) - 20), as_f32((uint32_t)v5) + *(float_u *)v2);
+            sub_1452b2420(((struct s_1400b8f40_32 *)(local_170)), *(uint32_u *)(((char *)(v3)) - 20), as_f32((uint32_t)v5) + *(float_u *)v3);
             v4 = v4 + 1;
-            v2 = ((char *)(v2)) + 24;
-        } while (v4 < v3);
+            v3 = ((char *)(v3)) + 24;
+        } while (v4 < v2);
     }
     if ((uint32_t)sub_14513f620(((void *)(a1->f0x128_64)), a1->f0x1d0_32) == -1) {
         sub_145271670(((struct s_14007b980_0 *)(*(uint64_u *)a1->f0x1d8_64)), 0, ((struct s_1407ccb30_0 *)(local_170)));

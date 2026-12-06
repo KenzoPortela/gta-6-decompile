@@ -9,7 +9,7 @@
 #include "unsorted/1451ed0d0.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_141c54ca0(struct s_141c54d80_0 *a1, uint128_t a2)
+uint64_t sub_141c54ca0(struct s_141c54d80_0 *a1, uint128_t a2)
 {
     uint128_t v1;
     uint8_t local_68[60];
@@ -32,6 +32,5 @@ void sub_141c54ca0(struct s_141c54d80_0 *a1, uint128_t a2)
     *(uint64_u *)&local_68[16] = 0xffffffff00000000;
     *(uint32_u *)&local_68[56] = 0;
     sub_1451eda70(local_68);
-    sub_141c54d80(a1, local_68, a2);
-    return;
+    return sub_141c54d80(a1, local_68, a2);
 }

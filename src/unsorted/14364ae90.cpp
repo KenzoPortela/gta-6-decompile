@@ -14,7 +14,7 @@ void class_14647d0e0::vf1(struct s_1400095e0_35 *a2)
     }
     v2 = (void *)this->f0x8_64;
     if (v2 != NULL) {
-        if ((uint8_t)VCALL(v2, 4)(v2, a2->f0x20_64)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v2, 4))(v2, a2->f0x20_64)   == 0) {
             return;
         }
         v1 = (void *)this->f0x10_64;

@@ -60,7 +60,7 @@ void sub_145404860(struct s_145404860_0 *a1)
     }
     v5 = (void *)v4 + (uint64_t)v1 * 192;
     sub_144ed62f0(a1, 0x3363fd06, *(uint32_u *)(v5 + 200));
-    ((uint64_t (*)(FD_ANYARGS))sub_144ed62f0)(a1, 0xe2d30f1, *(uint32_u *)(v5 + 204),   &v6);
+    sub_144ed62f0(a1, 0xe2d30f1, *(uint32_u *)(v5 + 204),   &v6);
     sub_144ed62f0(a1, 0x2fd9cbf1, insert128(v6, as_u32((float)*(int32_u *)(v5 + 212)), 0, 32));
     if ((*(uint32_u *)(v5 + 208) & 0xfffffffe) == 2) {
         v7 = 0x3f800000;

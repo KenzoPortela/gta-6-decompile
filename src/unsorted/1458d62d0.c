@@ -18,11 +18,12 @@ void sub_1458d62f0(uint32_t a1)
     return;
 }
 
-void sub_1458d6300(void)
+uint64_t sub_1458d6300(void)
 {
     uint64_t v1;
 
-    if ((uint8_t)sub_1458d6340() == 0) {
+    v1 = sub_1458d6340();
+    if ((uint8_t)v1 == 0) {
         v1 = sub_144f97130(64);
         if (v1 != 0) {
             *(v256_u *)(v1 + 32) = v256(0, 0, 0, 0);
@@ -30,7 +31,7 @@ void sub_1458d6300(void)
         }
         *(uint64_u *)&g_147bdf870 = v1;
     }
-    return;
+    return v1;
 }
 
 int8_t sub_1458d6340(void)

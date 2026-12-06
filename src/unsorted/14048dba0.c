@@ -109,15 +109,15 @@ L_b15:
         v16 = (uint64_t)g_147c742bc;
     } else {
         v17 = (uint64_t)v15 << 2;
+        v18 = v17 + (uint64_t)g_147c742bc;
         v16 = (uint64_t)g_147c742bc;
-        v18 = v17;
         while (*(uint32_u *)v16 != v12) {
-            if (v18 == 4) {
-                v16 = v17 + (uint64_t)g_147c742bc;
+            if (v17 == 4) {
+                v16 = v18;
                 break;
             }
             v16 = v16 + 4;
-            v18 = v18 - 4;
+            v17 = v17 - 4;
         }
     }
     if (v16 != ((uint64_t)*(uint32_u *)&g_147c742b8 << 2) + (uint64_t)g_147c742bc) {
@@ -129,9 +129,8 @@ L_b15:
         if ((uint32_t)v20 == v19) {
             return;
         }
-        v21 = *(uint32_u *)&g_147c742b8;
+        v21 = atomic_cas32((uint64_t)&g_147c742b8, (uint32_t)v20, (uint32_t)(v20 + 1));
         v22 = (uint32_t)v20 == v21;
-        *(uint32_u *)&g_147c742b8 = v22 ? (uint32_t)(v20 + 1) : v21;
         v23 = v22 ? v20 : (uint64_t)v21;
         if ((uint32_t)v20 != v21) {
             v20 = v23;

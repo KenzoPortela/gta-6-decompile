@@ -7,9 +7,8 @@ extern "C" {
 #define s_1401fc5c0_132 s_1400016d0_33
 #define s_1401fc5c0_35 s_14002cd70_0
 #define s_1401fc5c0_101 s_14002cd70_0
-#define s_1401fc5c0_33 s_140115100_35
 #define s_1401fc5c0_1 s_1401936f0_32
-#define s_1401fc5c0_76 s_1401f6780_35
+#define s_1401fc5c0_33 s_1401936f0_33
 #define s_1401fc5c0_32 s_140001550_32
 #define s_1401fc5c0_34 s_140086830_45
 #define s_1401fc5c0_37 s_1400019e0_34
@@ -31,9 +30,9 @@ extern "C" {
 #define s_1401fc5c0_61 s_140003a10_33
 #define s_1401fc5c0_62 s_140003a10_33
 #define s_1401fc5c0_63 s_140003a10_33
-#define s_1401fc5c0_64 s_140003ab0_36
+#define s_1401fc5c0_64 s_140001140_32
 #define s_1401fc5c0_66 s_140003a10_33
-#define s_1401fc5c0_67 s_140096f50_165
+#define s_1401fc5c0_67 s_140096f50_160
 #define s_1401fc5c0_69 s_1400ff240_0
 #define s_1401fc5c0_70 s_1400ff240_0
 #define s_1401fc5c0_71 s_140001440_34
@@ -42,14 +41,14 @@ extern "C" {
 #define s_1401fc5c0_75 s_14016a970_38
 #define s_1401fc5c0_77 s_140003340_34
 #define s_1401fc5c0_79 s_1400ca9a0_35
-#define s_1401fc5c0_80 s_1400044d0_32
+#define s_1401fc5c0_80 s_1400044d0_16
 #define s_1401fc5c0_81 s_140004550_0
-#define s_1401fc5c0_85 s_140096f50_165
+#define s_1401fc5c0_85 s_140096f50_160
 #define s_1401fc5c0_87 s_140007210_32
 #define s_1401fc5c0_89 s_14018d460_32
 #define s_1401fc5c0_90 s_14018d460_32
 #define s_1401fc5c0_91 s_140003340_34
-#define s_1401fc5c0_92 s_140096f50_131
+#define s_1401fc5c0_92 s_140096f50_126
 #define s_1401fc5c0_93 s_1400095a0_32
 #define s_1401fc5c0_96 s_14012c050_35
 #define s_1401fc5c0_98 s_14000bb80_33
@@ -78,7 +77,7 @@ extern "C" {
 #define s_1401fc5c0_130 s_140086830_45
 #define s_1401fc5c0_131 s_1401fc5c0_83
 #define s_1401fc5c0_133 s_140001440_32
-#define s_1401fc5c0_134 s_140003ab0_36
+#define s_1401fc5c0_134 s_140001140_32
 
 struct s_1401fc5c0_38 {
     uint8_t _pad_0x0[8];
@@ -157,6 +156,32 @@ struct s_1401fc5c0_73 {
     uint64_t f0x78_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1401fc5c0_73) == 128, "");
+struct s_1401fc5c0_76 {
+    union {
+        struct __attribute__((packed)) {
+            uint8_t _pad_0x0[12];
+            union { uint32_t f0xc_32; float f0xc_f32; };
+            uint8_t _pad_0x10[28];
+            union { uint32_t f0x2c_32; float f0x2c_f32; };
+            uint8_t _pad_0x30[12];
+            union { uint32_t f0x3c_32; float f0x3c_f32; };
+            uint8_t _pad_0x40[12];
+            uint32_t f0x4c_32;
+            uint8_t _pad_0x50[120];
+            uint64_t f0xc8_64;
+            uint8_t _pad_0xd0[16];
+            union { uint32_t f0xe0_32; float f0xe0_f32; };
+            union { uint32_t f0xe4_32; float f0xe4_f32; };
+            union { uint32_t f0xe8_32; float f0xe8_f32; };
+            union { uint32_t f0xec_32; float f0xec_f32; };
+        };
+        struct __attribute__((packed)) {
+            uint8_t _pad1_0x0[228];
+            uint64_t f0xe4_64;
+        };
+    };
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1401fc5c0_76) == 240, "");
 struct s_1401fc5c0_78 {
     uint64_t f0x0_64;
     uint64_t f0x8_64;

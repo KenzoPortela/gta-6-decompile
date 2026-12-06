@@ -23,7 +23,7 @@ int32_t class_1463549a0::vf4(struct s_14004dc20_0 *a2)
         if (!(0.0f >= v3)) {
             v4 = v3;
         } else {
-            v5 = ((struct s_140004ce0_1 *)(*(ptr_u *)&g_14abb6918));
+            v5 = *(ptr_u *)&g_14abb6918;
             v6 = this->f0x14_f32;
             v4 = f32_fma((float)(int32_t)(uint32_t)*(uint16_u *)(v5->f0x0_64 + (v1->f0x0_32 & 0x1ffff) * v5->f0x8_32 + 248) * 3.051851e-5f, this->f0x18_f32 - v6, v6);
         }

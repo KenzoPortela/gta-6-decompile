@@ -24,7 +24,7 @@ struct s_141997e90_0;
 struct s_140007b80_0;
 struct s_140007b80_0;
 
-uint64_t sub_141997e90(struct s_141997e90_0 *a1, struct s_141997e90_1 *a2, struct s_141997e90_2 *a3);
+void sub_141997e90(struct s_141997e90_0 *a1, struct s_141997e90_1 *a2, struct s_141997e90_2 *a3);
 
 #ifdef __cplusplus
 }

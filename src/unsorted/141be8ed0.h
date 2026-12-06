@@ -30,7 +30,7 @@ struct s_14151d2b0_0;
 struct s_14151d2b0_0;
 
 void sub_141be8ed0(struct s_141be8ed0_0 *a1, uint128_t a2);
-float sub_141be91c0(struct s_141be91c0_0 *a1, float a2);
+void sub_141be91c0(struct s_141be91c0_0 *a1, float a2);
 int8_t sub_141be91f0(struct s_141be91f0_0 *a1);
 void sub_141be9250(struct s_141be9250_0 *a1, void *a2, uint128_t a3, uint64_t a4);
 void sub_141be9510(struct s_141be9510_0 *a1, struct s_141be9510_1 *a2);

@@ -9,33 +9,32 @@
 #include "unsorted/145218b70.h"
 #include "unsorted/1457c1680.h"
 
-void sub_142f7f620(struct s_142f7f620_0 *a1)
+uint64_t sub_142f7f620(struct s_142f7f620_0 *a1)
 {
     uint32_t v1, v4, v5, v13;
-    uint64_t v2;
+    struct s_142f7f620_33 *v2, *v8;
     struct s_142f7f620_32 *v3;
     void *v6, *v7;
-    struct s_142f7f620_33 *v8;
     float v9, v10, v11, v12;
 
     v1 = a1->f0x0_32;
-    v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
-        return;
+    v2 = (struct s_142f7f620_33 *)((uint64_t)v1 & 0x1ffff);
+    if ((uint64_t)v2 == 0x1ffff) {
+        return (uint64_t)v2;
     }
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
-    v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
+    v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v2 << 2));
     if (((v4 >> 17) & 0x3ff) != v1 >> 22 || (v5 = v3->f0x30_32, (v4 & v5) != v5)) {
-        return;
+        return (uint64_t)v2;
     }
     v6 = (void *)v3->f0x0_64;
     if (v6 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
-    v7 = v6 + (uint32_t)v2 * v3->f0x8_32;
+    v7 = v6 + (uint32_t)(uint64_t)v2 * v3->f0x8_32;
     VCALL(v7, 61)(v7, 0, 0, 0);
     v8 = (struct s_142f7f620_33 *)a1->f0x8_64;
     if ((v8->f0x14_8 & 3) != 0) {
@@ -66,8 +65,9 @@ void sub_142f7f620(struct s_142f7f620_0 *a1)
             sub_140b38ae0(v7, v13, v12, 1);
         }
     }
-    if ((*(uint8_t *)(a1->f0x8_64 + 20) & 0x10) != 0) {
-        sub_1457c16e0(v7, a1->f0x10_32); return;
+    v2 = (struct s_142f7f620_33 *)a1->f0x8_64;
+    if ((v2->f0x14_8 & 0x10) != 0) {
+        return sub_1457c16e0(v7, a1->f0x10_32);
     }
-    return;
+    return (uint64_t)v2;
 }

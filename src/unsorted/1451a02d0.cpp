@@ -15,7 +15,7 @@ void class_146484d80::vf15(struct s_140007b80_0 *a2)
     if (this->f0x20_16 == 0) {
         return;
     }
-    v1 = ((struct s_1400682f0_33 *)(((char *)((void *)this)) + 16));
+    v1 = (void *)this + 16;
     v2 = 0;
     do {
         v3 = *(uint64_u *)(v1->f0x8_64 + ((uint64_t)v2 << 4) + 8);

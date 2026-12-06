@@ -6,12 +6,12 @@
 int8_t sub_141140bb0(struct s_141140bb0_0 *a1, void *a2, int32_t a3)
 {
     uint8_t v1;
-    uint32_t v2, v8, v9, v10;
+    uint32_t v2, v8, v9, v10, v11;
     void *v3, *v7;
     uint64_t v4;
     int32_t v5, v6;
-    struct s_141140bb0_33 *v11;
-    bool v12;
+    struct s_141140bb0_33 *v12;
+    bool v13;
 
     if (a2 == NULL) {
         v1 = 0;
@@ -39,14 +39,19 @@ int8_t sub_141140bb0(struct s_141140bb0_0 *a1, void *a2, int32_t a3)
             v8 = a1->f0x10_32;
             v9 = a1->f0x18_32;
             v10 = v6 - 1;
-            do {
-                v11 = *(ptr_u *)(v7 + ((uint64_t)(v9 - (v9 < v8 ? 0 : v8)) << 3));
-                v12 = v11->f0x8_64 == (uint64_t)a2;
-                v1 = v12;
-                if (v12) break;
-                v9 = v9 + 1;
-                v10 = v10 - 1;
-            } while (v10 != -1);
+            for (;;) {
+                v11 = v10 - 1;
+                v12 = *(ptr_u *)(v7 + ((uint64_t)(v9 - (v9 < v8 ? 0 : v8)) << 3));
+                v13 = v12->f0x8_64 == (uint64_t)a2;
+                v1 = v13;
+                if (v13) break;
+                if (v10 != 0) {
+                    v9 = v9 + 1;
+                    v10 = v11;
+                } else {
+                    break;
+                }
+            }
         }
     }
     return v1;

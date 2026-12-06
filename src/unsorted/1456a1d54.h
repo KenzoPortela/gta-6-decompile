@@ -16,7 +16,7 @@ extern uint32_t g_146e04e38;
 extern uint8_t g_147127370[];
 
 int32_t sub_1456a1d54(void);
-void sub_1456a1ec8(void);
+int32_t sub_1456a1ec8(void);
 void __security_init_cookie(void);
 int32_t sub_1456a1f88(void);
 void sub_1456a1f90(void);

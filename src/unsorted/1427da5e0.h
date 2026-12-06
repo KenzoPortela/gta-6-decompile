@@ -17,11 +17,11 @@ extern const uint8_t g_1462f3820[];
 extern const uint8_t g_1462f3870[];
 extern uint32_t g_146919b50;
 
-void class_1462f5a90__vf2(uint64_t a1, void *a2);
-void class_1462f5a90__vf10(void);
-void class_1462f5a90__vf26(uint64_t a1, void *a2);
-void class_1462f5a90__vf27(uint64_t a1, void *a2);
-void class_1462f5a90__vf28(uint64_t a1, void *a2);
+void *class_1462f5a90__vf2(uint64_t a1, void *a2);
+int32_t class_1462f5a90__vf10(void);
+void *class_1462f5a90__vf26(uint64_t a1, void *a2);
+void *class_1462f5a90__vf27(uint64_t a1, void *a2);
+void *class_1462f5a90__vf28(uint64_t a1, void *a2);
 void *class_1462f5a90__vf29(uint64_t a1, void *a2);
 void sub_1427da880(void *a1);
 

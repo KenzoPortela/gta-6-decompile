@@ -29,7 +29,7 @@ struct s_14041fc70_0;
 
 extern const uint8_t g_14673bc40[];
 
-void class_14673c710__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_141b11570_2 *a3);
+uint64_t class_14673c710__vf12(uint64_t a1, struct s_145490090_0 *a2, struct s_141b11570_2 *a3);
 
 #ifdef __cplusplus
 }

@@ -26,6 +26,6 @@ int8_t sub_142136510(void *a1, struct s_1404b2810_1 *a2, uint8_t a3)
     if ((uint8_t)sub_1402130b0(*(uint64_u *)a1) == 0) {
         return 0;
     }
-    ((void (*)(FD_ANYARGS))sub_1402104d0)(*(uint64_u *)a1, a2, v2, 0,   &rax);
+    sub_1402104d0(*(uint64_u *)a1, a2, v2, 0,   &rax);
     return 1;
 }

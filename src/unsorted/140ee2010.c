@@ -5,7 +5,7 @@
 #include "unsorted/140d95330.h"
 #include "unsorted/14172d2c0.h"
 
-void sub_140ee2010(void *a1)
+uint64_t sub_140ee2010(void *a1)
 {
     uint64_t v1, v2, v3, v4;
     uint64_t local_8;
@@ -21,31 +21,29 @@ void sub_140ee2010(void *a1)
             v1 = local_8;
         }
     }
-    sub_140ee2090(v1 + 8);
-    return;
+    return sub_140ee2090(v1 + 8);
 }
 
-void sub_140ee2090(struct s_140ee20a0_0 *a1)
+uint64_t sub_140ee2090(struct s_140ee20a0_0 *a1)
 {
-    sub_140ee20a0(a1); return;
+    return sub_140ee20a0(a1);
 }
 
 uint64_t sub_140ee20a0(struct s_140ee20a0_0 *a1)
 {
-    uint32_t v1, v2, v8, v10, v13, v14, v19, v20, v21;
+    uint32_t v1, v2, v8, v10, v13, v14, v19, v20, v21, v22;
     bool v3;
     uint16_t v4, v12, v15, v17;
     void *v5, *v6, *v9, *v11, *v16;
     uint64_t v7, v18;
-    int32_t v22;
+    int32_t v23;
 
     v1 = a1->f0x28_32;
     if (v1 == -1) {
         return v1;
     }
-    v2 = a1->f0x28_32;
+    v2 = atomic_cas32((uint64_t)&a1->f0x28_32, v1, 0xffffffff);
     v3 = v1 == v2;
-    a1->f0x28_32 = v3 ? 0xffffffff : v2;
     if (v1 != v2) {
         return v3 ? (uint64_t)v1 : (uint64_t)v2;
     }
@@ -76,8 +74,7 @@ uint64_t sub_140ee20a0(struct s_140ee20a0_0 *a1)
                 v12 = *(uint16_u *)v11;
                 v13 = (uint64_t)v12 - 1;
                 v14 = v13 & 0x7fff;
-                v15 = *(uint16_u *)v11;
-                *(uint16_u *)v11 = v12 == v15 ? (uint16_t)(v14 != 0 ? v13 : v14) : v15;
+                v15 = atomic_cas16((uint64_t)v11, v12, (uint16_t)(v14 != 0 ? v13 : v14));
             } while (v12 != v15);
             v16 = (void *)a1->f0x8_64;
             v17 = a1->f0x10_16;
@@ -86,26 +83,27 @@ uint64_t sub_140ee20a0(struct s_140ee20a0_0 *a1)
             if (v19 != 0) {
                 v20 = v19;
             } else {
+                v21 = (uint32_t)v17 - 1;
                 do {
-                    if ((uint32_t)v17 - 1 == (uint32_t)v18) {
+                    if (v21 == (uint32_t)v18) {
                         v5 = (void *)(uint64_t)v17;
                         goto L_b10;
                     }
                     v18 = (uint32_t)v18 + 1;
-                    v21 = *(uint32_u *)(v16 + (v18 << 2));
-                } while (v21 == 0);
-                v20 = v21;
+                    v22 = *(uint32_u *)(v16 + (v18 << 2));
+                } while (v22 == 0);
+                v20 = v22;
             }
-            v22 = ((uint32_t)v18 << 5) | ctz32(v20);
-            if (v22 >= a1->f0x12_16) {
+            v23 = ((uint32_t)v18 << 5) | ctz32(v20);
+            if (v23 >= a1->f0x12_16) {
                 v5 = (void *)(uint64_t)v17;
                 break;
             }
-            if (v22 == -1) {
+            if (v23 == -1) {
                 v5 = (void *)(uint64_t)v17;
                 break;
             }
-            v10 = v22;
+            v10 = v23;
         }
     }
 L_b10:

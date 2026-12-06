@@ -31,7 +31,7 @@ void *class_14651e490::vf29(void *a2)
         *(uint32_u *)a2 = v2;
         return a2;
     }
-    v4 = ((struct s_143988f50_34 *)(*(ptr_u *)&g_14abbef18));
+    v4 = *(ptr_u *)&g_14abbef18;
     if ((void *)v4 == v3) {
         v5 = (struct s_143988f50_35 *)v3->f0x18_64;
         if (v5 == NULL || v5->f0x0_32 != -1 || v5->f0x4_32 != 3) {
@@ -49,8 +49,9 @@ void *class_14651e490::vf29(void *a2)
                     v3 = (struct s_143988f50_33 *)v3->f0x80_64;
                     if (v3 != NULL) {
                         v6 = (struct s_143988f50_35 *)v3->f0x18_64;
+                        v8 = v8 + 1;
                         if (v6 != NULL) break;
-                        goto continue_14398900e;
+                        continue;
                     }
                 }
                 v6 = (struct s_143988f50_35 *)v4->f0x18_64;
@@ -58,8 +59,6 @@ void *class_14651e490::vf29(void *a2)
                 v2 = 0xc06bf8ab;
                 *(uint32_u *)a2 = v2;
                 return a2;
-            continue_14398900e:
-                v8 = v8 + 1;
             }
         }
         if (v6->f0x0_32 != -1) {

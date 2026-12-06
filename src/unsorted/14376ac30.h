@@ -31,7 +31,7 @@ struct s_14043a9c0_0;
 extern const uint8_t g_146505040[];
 extern uint64_t g_14999eaa8;
 
-void sub_14376ac30(struct s_14376ac30_0 *a1);
+void *sub_14376ac30(struct s_14376ac30_0 *a1);
 
 #ifdef __cplusplus
 }

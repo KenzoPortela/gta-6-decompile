@@ -36,7 +36,7 @@ struct class_14653e240;
 struct class_14653e240;
 
 void sub_145353d10(struct s_145353d10_0 *a1);
-int32_t sub_145354820(struct s_145354820_0 *a1, uint8_t a2);
+void sub_145354820(struct s_145354820_0 *a1, uint8_t a2);
 int8_t sub_1453549c0(uint32_t a1, void *a2, void *a3, uint8_t a4);
 
 #ifdef __cplusplus

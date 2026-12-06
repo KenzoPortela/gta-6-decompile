@@ -9,6 +9,7 @@ int32_t sub_141b4e3d0(uint16_t a1, uint8_t a2, struct s_141b4e4a0_1 *a3, uint8_t
 {
     void *v1;
     uint64_t v2, v3;
+    uint32_t v4, v5;
     uint8_t local_48[16];
     uint8_t local_34[4];
     uint8_t local_30[16];
@@ -24,9 +25,9 @@ int32_t sub_141b4e3d0(uint16_t a1, uint8_t a2, struct s_141b4e4a0_1 *a3, uint8_t
     if (v2 == 0) {
         v3 = sub_141b4e450(local_48, a3, a4);
     } else {
-        *(uint32_u *)v1 = *(uint32_u *)v1 + 1;
+        v4 = atomic_add32((uint64_t)v1, 1);
         v3 = sub_141b4e450(local_48, a3, a4);
-        *(uint32_u *)v1 = *(uint32_u *)v1 - 1;
+        v5 = atomic_add32((uint64_t)v1, 0xffffffff);
     }
     return v3;
 }

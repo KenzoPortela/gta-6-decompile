@@ -17,6 +17,7 @@ void sub_141336e70(struct s_141336e80_0 *a1, uint64_t a2, uint128_t a3)
 void sub_141336e80(struct s_141336e80_0 *a1, uint64_t a2, float a3, struct s_140070240_0 *a4)
 {
     float v1, v2;
+    bool v3;
     uint32_t local_84;
     uint32_t local_80;
     uint32_t local_7c;
@@ -32,7 +33,8 @@ void sub_141336e80(struct s_141336e80_0 *a1, uint64_t a2, float a3, struct s_140
     if ((uint8_t)sub_140070240(a4, a1->f0x6b8_64, 0xd0303468, &local_84) != 0) {
         v1 = as_f32(local_80);
         v2 = as_f32(local_84);
-        if (v1 != v2) {
+        v3 = f32_unordered(v1, v2);
+        if (f32_lessgreater(v1, v2) || v3) {
             local_7c = as_u32(f32_fma(v2 - v1, a3, v1));
             sub_140609530(a4, local_78, 0xd0303468, &local_7c);
         }

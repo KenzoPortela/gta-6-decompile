@@ -14,6 +14,7 @@ int8_t sub_141feed80(uint32_t a1, uint32_t a2)
     struct s_141feed80_32 *v1;
     uint32_t v2, v4;
     uint64_t v3, v5;
+    uint8_t v6;
     uint32_t local_1c;
 
     if ((uint8_t)sub_144eb1320(a1) == 0) {
@@ -27,8 +28,9 @@ int8_t sub_141feed80(uint32_t a1, uint32_t a2)
         v4 = (uint32_t)sub_144dc06d0(v2, (uint32_t)v3);
         if (v4 <= 0x240c83ff) {
             v5 = sub_1418eecc0(a1);
+            v6 = 1;
             if (v4 < (uint32_t)v5) {
-                return 1;
+                return v6;
             }
         }
     }

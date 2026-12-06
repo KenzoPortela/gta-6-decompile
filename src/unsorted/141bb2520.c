@@ -34,7 +34,7 @@ uint64_t sub_141bb2520(void)
             if (v9 != 0) {
                 sub_144d9c130(v9);
             }
-            sub_144d9c130(v8);
+            sub_144d9c130(v8, 32);
             v6 = v6 - 1;
             v8 = v10;
         } while (v8 != NULL);

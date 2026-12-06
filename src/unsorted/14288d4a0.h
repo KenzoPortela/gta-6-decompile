@@ -27,7 +27,7 @@ struct s_14288d4a0_1;
 
 extern const v256_t g_146162b00;
 
-void sub_14288d4a0(struct s_14288d4a0_0 *a1, struct s_14288d4a0_1 *a2);
+int8_t sub_14288d4a0(struct s_14288d4a0_0 *a1, struct s_14288d4a0_1 *a2);
 
 #ifdef __cplusplus
 }

@@ -5,12 +5,14 @@
 #include "unsorted/14076bde0.h"
 #include "unsorted/1415a36c0.h"
 
-void class_14619d8f0::vf9()
+uint64_t class_14619d8f0::vf9()
 {
-    ((struct class_14630f060 *)((struct class_14630f060 *)this))->vf9();
+    uint64_t v1;
+
+    v1 = ((struct class_14630f060 *)((struct class_14630f060 *)this))->vf9();
     if (this->f0x25e_8 == 1) {
-        sub_14076c100(((struct s_14050c330_0 *)(this)), 1024);
-        sub_14076c100(((struct s_14050c330_0 *)(this)), 512); return;
+        sub_14076c100(this, 1024);
+        return sub_14076c100(this, 512);
     }
-    return;
+    return v1;
 }

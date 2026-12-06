@@ -16,7 +16,7 @@ struct class_14637ca10 *class_14637ca10::vf2(uint32_t a2)
 
     ((struct class_146380640 *)((struct class_146380640 *)this))->ctor();
     if (a2 != 0) {
-        v1 = ((struct class_146628a10 *)(*(ptr_u *)&g_147c342c0));
+        v1 = *(ptr_u *)&g_147c342c0;
         sub_14551cc70(v1, this);
         if (v1->f0x18_64 != 0) {
             sub_140189080(v1, this);
@@ -27,10 +27,10 @@ struct class_14637ca10 *class_14637ca10::vf2(uint32_t a2)
 
 void class_146380640::ctor()
 {
-    this->vt = ((struct class_146380640_vtbl *)((void *)&g_14637ca10));
+    this->vt = (void *)&g_14637ca10;
     if (this->f0x164_8 == 1) {
-        sub_142de5fd0(((struct class_14637ca10 *)(this)), 0);
+        sub_142de5fd0(this, 0);
     }
-    this->vt = ((struct class_146380640_vtbl *)((void *)&g_146380640));
+    this->vt = (void *)&g_146380640;
     ((struct class_14637d140 *)((struct class_14637d140 *)this))->ctor_2(); return;
 }

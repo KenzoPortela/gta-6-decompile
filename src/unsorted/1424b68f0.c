@@ -282,24 +282,25 @@ int32_t sub_1424b6d50(void)
     return (uint64_t)v7;
 }
 
-void sub_1424b6db0(uint32_t a1)
+uint64_t sub_1424b6db0(uint32_t a1)
 {
-    uint32_t v1, v4;
-    void *v2;
+    uint64_t v1, v2;
     struct s_1424b6a50_0 *v3;
+    uint32_t v4;
 
-    v1 = (uint32_t)sub_1424b6d10(a1);
-    if (v1 != -1) {
-        v2 = *(ptr_u *)&g_147612d60;
-        v3 = *(ptr_u *)(v2 + ((uint64_t)v1 << 3));
+    v1 = sub_1424b6d10(a1);
+    if ((uint32_t)v1 != -1) {
+        v2 = *(uint64_u *)&g_147612d60;
+        v3 = *(ptr_u *)(v2 + ((uint64_t)(uint32_t)v1 << 3));
         if (v3 != NULL) {
             sub_1424b6a50(v3);
-            sub_144d9c130(v3);
-            v2 = *(ptr_u *)&g_147612d60;
+            sub_144d9c130(v3, 104);
+            v2 = *(uint64_u *)&g_147612d60;
         }
         v4 = *(uint32_u *)&g_147612d68 - 1;
         *(uint16_u *)&g_147612d68 = v4;
-        *(uint64_u *)(v2 + ((uint64_t)(v1 & 0xffff) << 3)) = *(uint64_u *)(v2 + ((uint64_t)(v4 & 0xffff) << 3));
+        *(uint64_u *)(v2 + ((uint64_t)((uint32_t)v1 & 0xffff) << 3)) = *(uint64_u *)(v2 + ((uint64_t)(v4 & 0xffff) << 3));
+        v1 = v2;
     }
-    return;
+    return v1;
 }

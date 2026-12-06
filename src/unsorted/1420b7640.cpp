@@ -11,7 +11,7 @@ void class_1465b8b00::vf4()
     float v9, v10, v11, v12, v13, v14, v15, v16, v17, v18;
     uint128_t local_18;
 
-    v1 = *(uint128_t *)(((char *)((void *)this)) + 3600);
+    v1 = *(uint128_t *)((void *)this + 3600);
     v2 = *(uint128_t *)this->f0xdf0_64;
     v3 = v_sub16x8(v2, v1);
     local_18 = v3;
@@ -23,7 +23,7 @@ void class_1465b8b00::vf4()
     v9 = as_f32((uint32_t)v_fadd32x4(v_shuffle32x4(v8, v8, 0, 2, 4, 6), v_shuffle32x4(v8, v8, 1, 3, 5, 7)));
     v10 = as_f32(rsqrtss(as_u32(v9)));
     this->f0xe30_32 = insert128(0x800000, (uint32_t)-(int32_t)(1.1754944e-38f <= v9), 0, 32) & insert128(0xbf000000, as_u32(f32_fma(f32_fma(v10 * v10 * v9, -0.5f, 0.5f), v10, v10) * v9), 0, 32);
-    ((struct class_1465bb960 *)((struct class_1465bb960 *)((uint64_t)this + 1312)))->vf10();
+    ((struct class_1465bb960 *)((struct class_1465bb960 *)((uint64_t)this + 1312)))->vf10(0);
     v11 = this->f0xe34_f32;
     v12 = this->f0xe4c_f32;
     this->f0x40_f32 = v11;

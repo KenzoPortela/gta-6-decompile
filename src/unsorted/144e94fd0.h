@@ -21,9 +21,9 @@ struct class_1465f5050;
 struct s_144e94fd0_0;
 
 void sub_144e94fd0(struct s_144e94fd0_0 *a1);
-void class_1465f4d30__vf7(struct class_1465f4d30 *self);
-void class_1465f5050__vf7(struct class_1465f5050 *self);
-int8_t sub_144e95270(void *a1);
+int8_t class_1465f4d30__vf7(struct class_1465f4d30 *self);
+uint32_t class_1465f5050__vf7(struct class_1465f5050 *self);
+void sub_144e95270(void *a1);
 int8_t sub_144e95290(void *a1, uint32_t a2, void *a3);
 
 #ifdef __cplusplus

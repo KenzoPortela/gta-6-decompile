@@ -85,9 +85,8 @@ void sub_144e9b530(struct s_144e9b530_0 *a1, uint32_t a2)
         v7 = *(uint64_u *)v5;
         for (;;) {
             a1->f0x2c_32 = v7;
-            v8 = *(uint64_u *)v5;
+            v8 = atomic_cas64(v5, v7, (v7 & 0xffffffff00000000) + v6);
             v9 = v7 == v8;
-            *(uint64_u *)v5 = v9 ? (v7 & 0xffffffff00000000) + v6 : v8;
             v10 = v9 ? v7 : v8;
             if (v7 != v10) {
                 v7 = v10;

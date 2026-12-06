@@ -4,8 +4,8 @@ extern "C" {
 #endif
 #include "fd_prelude.h"
 #include "unsorted/1445636a0.h"
-#define s_14457a330_33 s_14025e3c0_34
 #define s_14457a330_32 s_144564d90_0
+#define s_14457a330_33 s_144565070_34
 #define s_14457a2e0_0 s_1400535c0_34
 #define s_14457a330_1 s_140095400_0
 

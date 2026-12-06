@@ -3,20 +3,17 @@
 #include "unsorted/1440b6fc0.h"
 #include "unsorted/140d0bf40.h"
 
-float sub_1440b6fc0(struct s_1440b6fc0_0 *a1)
+void sub_1440b6fc0(struct s_1440b6fc0_0 *a1)
 {
-    uint32_t v1;
-
     if (a1->f0x40_8 != 0) {
         a1->f0x40_8 = 0;
     }
     a1->f0x5c_32 = *(uint32_u *)&g_1499f75d8;
     a1->f0x7c_32 = *(uint32_u *)&g_1499f75dc;
     a1->f0x9c_32 = *(uint32_u *)&g_1499f75e0;
-    v1 = *(uint32_u *)&g_1499f75e4;
-    a1->f0xbc_32 = v1;
+    a1->f0xbc_32 = *(uint32_u *)&g_1499f75e4;
     if (a1->f0xd8_32 != 0) {
         a1->f0xd8_32 = 0;
     }
-    return as_f32(v1);
+    return;
 }

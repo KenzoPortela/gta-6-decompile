@@ -21,13 +21,13 @@ extern "C" {
 #define s_1438df870_33 s_140119bf0_0
 #define s_1438df9e0_32 s_140026960_0
 #define s_1438dfa20_32 s_140026960_0
-#define s_1438dfa80_33 s_140003ab0_36
+#define s_1438dfa80_33 s_140001140_32
 #define s_1438dfa80_34 s_140001440_32
 #define s_1438dfa80_35 s_1401044c0_35
 #define s_1438dfa80_36 s_1401b6250_0
 #define s_1438dfa80_37 s_14005b8c0_36
 #define s_1438dfdc0_35 s_1401f1940_35
-#define s_1438dfdc0_36 s_140003ab0_36
+#define s_1438dfdc0_36 s_140001140_32
 #define s_1438dfdc0_37 s_1400f1480_32
 #define s_1438dff80_32 s_140001550_32
 #define s_1438dff80_34 s_140052c00_37
@@ -74,7 +74,7 @@ struct class_14651da70 { union { struct class_14651da70_vtbl *vt; uint64_t f0x0_
 struct class_14651da70 * vf1();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14651da70) == 1040, "");
+_Static_assert(sizeof(struct class_14651da70) == 1640, "");
 struct s_1438df7a0_34 {
     uint8_t _pad_0x0[24];
     uint64_t f0x18_64;

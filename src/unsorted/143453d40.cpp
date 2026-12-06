@@ -24,7 +24,7 @@
 #include "unsorted/14541a710.h"
 #include "unsorted/145451dc0.h"
 
-void class_146404350::vf31()
+uint64_t class_146404350::vf31()
 {
     struct s_143453d40_32 *v1;
     uint32_t v2, v4, v12, v13;
@@ -38,7 +38,7 @@ void class_146404350::vf31()
     uint8_t local_38[32];
 
     v1 = (struct s_143453d40_32 *)this->f0x10_64;
-    sub_14541a710(v1->f0x9c_32, ((char *)((void *)this)) + 1720, 0);
+    sub_14541a710(v1->f0x9c_32, (void *)this + 1720, 0);
     v2 = v1->f0x9c_32;
     v3 = (struct s_143453d40_33 *)sub_144ef6280(v2);
     if (v3 == NULL) {
@@ -62,15 +62,15 @@ void class_146404350::vf31()
             v4 = v1->f0x9c_32;
         }
     }
-    v8 = ((uint64_t)(sub_144edb7b0(v4)));
+    v8 = sub_144edb7b0(v4);
     if (v8 != 0) {
-        sub_141702310(((struct s_140876f40_0 *)(sub_145451dc0(((void *)(v8))))), ((char *)((void *)this)) + 1292);
+        sub_141702310(sub_145451dc0(v8), (void *)this + 1292);
     }
     v9 = this->f0x608_64;
     if ((v9 >> 39) & 1) {
         v10 = this->f0x5f0_64;
         if (!((v10 >> 34) & 1)) {
-            v11 = ((struct s_1400019e0_34 *)(*(ptr_u *)&g_14abb6918));
+            v11 = *(ptr_u *)&g_14abb6918;
             v12 = (uint32_t)(((uint64_t)v1 - v11->f0x0_64) / v11->f0x8_32) & 0x1ffff;
             v13 = *(uint32_u *)(v11->f0x28_64 + ((uint64_t)v12 << 2)) & 0xfffe0000;
             *(ptr_u *)local_38 = local_40;
@@ -80,7 +80,7 @@ void class_146404350::vf31()
             *(ptr_u *)&local_38[8] = (void *)sub_143453f00;
             *(ptr_u *)&local_38[16] = (void *)sub_142535800;
             *(ptr_u *)&local_38[24] = (void *)sub_140004380;
-            sub_1402e5b80(4, ((struct s_140007b80_0 *)(local_38)));
+            sub_1402e5b80(4, local_38);
         }
     }
     if (this->f0x624_8 == 1) {
@@ -89,10 +89,10 @@ void class_146404350::vf31()
         this->f0x624_8 = 0;
     }
     sub_140784690(v1);
-    sub_140c3b8c0(((struct s_14067fcb0_0 *)(((char *)((void *)this)) + 976)));
+    sub_140c3b8c0((void *)this + 976);
     v14 = sub_144e6ea40(v1->f0x9c_32);
     if (v14 != 0) {
-        sub_1402191e0(((struct s_14004d4a0_0 *)(sub_144e6e9f0(((void *)(v14))))), 0x33fcba00);
+        v14 = sub_1402191e0(sub_144e6e9f0(v14), 0x33fcba00);
     }
-    return;
+    return v14;
 }

@@ -16,7 +16,7 @@ int8_t sub_14245c5b0(struct s_14245c5b0_0 *a1, uint32_t a2, uint8_t a3)
     *(uint32_u *)&local_60[44] = a2;
     if (a1->f0x294_32 == 0) {
         if (a1->f0x3d7_8 == 0) {
-            if ((uint8_t)VCALL(a1, 4)(a1)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 4))(a1)   != 0) {
                 v1 = *(uint64_u *)(*(uint64_u *)&g_14ab5cdf8 + 3944);
                 if (v1 != 0) {
                     *(uint64_u *)local_60 = v1;

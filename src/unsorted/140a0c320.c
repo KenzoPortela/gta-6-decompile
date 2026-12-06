@@ -4,5 +4,5 @@
 
 void *sub_140a0c320(void *a1)
 {
-    return (uint32_t)VCALL(a1, 1)(a1)   == 1 ? a1 : NULL;
+    return ((uint32_t (*)(FD_ANYARGS))VCALL(a1, 1))(a1)   == 1 ? a1 : NULL;
 }

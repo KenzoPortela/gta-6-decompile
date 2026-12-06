@@ -16,7 +16,7 @@
 
 void sub_140625e40(struct s_140625e40_0 *a1, uint32_t a2)
 {
-    if (__builtin_expect(!!(a1->f0x1133_8 != 0), 0)) {
+    if (a1->f0x1133_8 != 0) {
         return;
     }
     sub_140625e60(a1, a2, (void *)a1 + 4560, (void *)a1 + 5112); return;
@@ -26,10 +26,10 @@ void sub_140625e60(struct s_140625e60_0 *a1, uint32_t a2, struct s_140625e60_2 *
 {
     uint128_t v1, v2;
     void *v3, *v9;
-    uint64_t v4, v5, v6, v7, v10, v12, v13, v14;
+    uint64_t v4, v5, v6, v7, v10, v11, v13, v14, v15;
     uint16_t v8;
-    uint32_t v11;
-    struct s_145560970_0 *v15;
+    uint32_t v12;
+    struct s_145560970_0 *v16;
     uint64_t local_148;
     uint64_t local_140;
     uint8_t local_134[4];
@@ -73,28 +73,29 @@ void sub_140625e60(struct s_140625e60_0 *a1, uint32_t a2, struct s_140625e60_2 *
     v8 = a3->f0x10_16;
     if (v8 != 0) {
         v9 = (void *)a3->f0x8_64;
-        v10 = 0;
+        v10 = (uint32_t)v8 << 3;
+        v11 = 0;
         do {
-            v11 = *(uint32_u *)(v9 + v10);
-            v12 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v11 << 4);
-            if (*(uint16_u *)(v12 + 8) != (uint16_t)(v11 >> 16)) {
-                v13 = 0;
+            v12 = *(uint32_u *)(v9 + v11);
+            v13 = *(uint64_u *)(*(uint64_u *)&g_14abbf348 + 40) + ((uint32_t)(uint16_t)v12 << 4);
+            if (*(uint16_u *)(v13 + 8) != (uint16_t)(v12 >> 16)) {
+                v14 = 0;
             } else {
-                v13 = *(uint64_u *)v12;
+                v14 = *(uint64_u *)v13;
             }
-            v14 = local_148;
-            v15 = *(ptr_u *)&g_14a210cb0;
+            v15 = local_148;
+            v16 = *(ptr_u *)&g_14a210cb0;
             *(ptr_u *)local_e8 = a1;
-            *(uint64_u *)&local_e8[8] = v13;
+            *(uint64_u *)&local_e8[8] = v14;
             *(uint128_t *)&local_e8[16] = v2;
             *(ptr_u *)local_108 = local_e8;
-            *(uint64_u *)&local_e8[32] = v14;
+            *(uint64_u *)&local_e8[32] = v15;
             *(ptr_u *)&local_108[8] = (void *)sub_142540370;
             *(ptr_u *)&local_108[16] = (void *)sub_1405591b0;
             *(ptr_u *)&local_108[24] = (void *)sub_140004380;
-            sub_1400548c0(v15, local_134, local_108, local_130);
-            v10 = v10 + 8;
-        } while ((uint32_t)v8 << 3 != v10);
+            sub_1400548c0(v16, local_134, local_108, local_130);
+            v11 = v11 + 8;
+        } while (v10 != v11);
         v7 = *(uint32_u *)&local_130[12];
     }
     *(ptr_u *)local_b8 = &local_140;

@@ -8,58 +8,57 @@
 #include "unsorted/144dd9c70.h"
 #include "unsorted/1452cbb00.h"
 
-void sub_141f70600(struct s_141f70600_0 *a1)
+uint64_t sub_141f70600(struct s_141f70600_0 *a1)
 {
     uint32_t v1, v4, v5, v6, v7;
-    uint64_t v2, v12, v14;
+    void *v2, *v8, *v9, *v10, *v13;
     struct s_141f70600_32 *v3;
-    void *v8, *v9, *v10, *v15;
     uint8_t v11;
-    struct s_1404cc440_0 *v13;
+    struct s_1404cc440_0 *v12;
 
     v1 = a1->f0x8_32;
-    v2 = (uint64_t)v1 & 0x1ffff;
-    if (v2 == 0x1ffff) {
-        return;
+    v2 = (void *)((uint64_t)v1 & 0x1ffff);
+    if ((uint64_t)v2 == 0x1ffff) {
+        return (uint64_t)v2;
     }
     v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
-    v4 = *(uint32_u *)(v3->f0x28_64 + (v2 << 2));
+    v4 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v2 << 2));
     v5 = (v4 >> 17) & 0x3ff;
     if (v5 != v1 >> 22) {
-        return;
+        return (uint64_t)v2;
     }
     v6 = v3->f0x30_32;
     v7 = v4 & v6;
     if (v7 != v6) {
-        return;
+        return (uint64_t)v2;
     }
     v8 = (void *)v3->f0x0_64;
     if (v8 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
-    v9 = v8 + (uint32_t)v2 * v3->f0x8_32;
+    v9 = v8 + (uint32_t)(uint64_t)v2 * v3->f0x8_32;
     v10 = *(ptr_u *)v9;
     v11 = a1->f0xc_32;
     if ((v11 & 6) != 0) {
-        v12 = VTCALL(v10, 44)(v9, v3, v7, v5);
+        v2 = (void *)VTCALL(v10, 44)(v9, v3, v7, v5);
     } else {
-        v12 = VTCALL(v10, 45)(v9, 1, v7, v5);
+        v2 = (void *)VTCALL(v10, 45)(v9, 1, v7, v5);
     }
-    if (v12 == 0) {
-        return;
+    if (v2 == NULL) {
+        return (uint64_t)v2;
     }
-    v13 = (struct s_1404cc440_0 *)VCALL(v12, 44)(v12);
+    v12 = (struct s_1404cc440_0 *)VCALL(v2, 44)(v2);
     if ((v11 & 2) != 0) {
-        v14 = sub_144dd9c70(v13, 0xe68a4a98);
+        v2 = (void *)sub_144dd9c70(v12, 0xe68a4a98);
     } else {
-        v14 = sub_1452cd000(v13, 0xe68a4a98);
+        v2 = (void *)sub_1452cd000(v12, 0xe68a4a98);
     }
-    if (v14 != 0) {
-        v15 = (void *)(v14 + 104);
-        sub_1404cc870(v15, a1->f0x0_64); return;
+    if (v2 != NULL) {
+        v13 = v2 + 104;
+        return sub_1404cc870(v13, a1->f0x0_64);
     }
-    return;
+    return (uint64_t)v2;
 }

@@ -29,7 +29,7 @@ void sub_140fd44a0(struct s_140fd44a0_0 *a1)
             v1->f0x10_32 = 0;
             v1->f0x18_64 = 0;
             sub_1447b60e0(v1);
-            sub_144d9c130(v1);
+            sub_144d9c130(v1, 64);
         }
         a1->f0xd8_64 = 0;
     }
@@ -53,7 +53,7 @@ void sub_140fd44a0(struct s_140fd44a0_0 *a1)
                 sub_144d9c130(v7);
             }
         }
-        sub_144d9c130(v4);
+        sub_144d9c130(v4, 48);
     }
     a1->f0xe0_64 = 0;
     if (a1->f0xba_16 != 0) {

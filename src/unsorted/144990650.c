@@ -41,13 +41,13 @@ int32_t class_146542f00__vf4(uint64_t a1, struct s_14004dc20_0 *a2)
     }
     v7 = v5->f0xd8_32;
     v8 = v5->f0xdc_32;
+    v2 = ((uint64_t)v3 & 0xffffffffffffff00) | 1;
     if (v5->f0x460_32 != v5->f0x464_32) {
         v9 = 1;
     } else {
         v9 = v5->f0x48d_8;
     }
     if (v7 != v8) {
-        v2 = ((uint64_t)v3 & 0xffffffffffffff00) | 1;
         return (v2 & 0xffffffffffffff00) | ((uint8_t)v2 & 1);
     }
     v2 = ((uint64_t)v3 & 0xffffffffffffff00) | ((v5->f0xe0_32 != v5->f0xe4_32) | v9);

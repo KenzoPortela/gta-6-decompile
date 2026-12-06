@@ -3,8 +3,8 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#include "unsorted/140018d40.h"
-#define s_140090310_33 s_140003ab0_36
+#include "unsorted/140018bd0.h"
+#define s_140090310_33 s_140001140_32
 #define s_140090310_34 s_140051d40_34
 #define s_140090310_35 s_140051d40_35
 
@@ -124,7 +124,7 @@ _Static_assert(sizeof(struct class_14651faf0) == 38, "");
     };
 struct class_14653df10 { union { struct class_14653df10_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14653df10 
 #ifdef __cplusplus
-struct class_14653df10 * ctor(); struct class_14653df10 * vf0(uint32_t a2); uint64_t vf1(); void sub_1408a04b0(uint32_t a2); void sub_1408a04c0(); void sub_14098c690(); void vf4();
+struct class_14653df10 * ctor(); struct class_14653df10 * vf0(uint32_t a2); uint64_t vf1(); uint64_t vf1(uint64_t x1); void sub_1408a04b0(uint32_t a2); void sub_1408a04c0(); void sub_14098c690(); void vf4();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14653df10) == 6385, "");

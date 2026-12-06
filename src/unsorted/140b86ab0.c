@@ -5,10 +5,10 @@
 #include "unsorted/140b86340.h"
 #include "unsorted/145086330.h"
 
-uint64_t sub_140b86ab0(struct s_140b86ab0_0 *a1, struct s_140b86ab0_1 *a2, struct s_140b86ab0_2 *a3)
+void sub_140b86ab0(struct s_140b86ab0_0 *a1, struct s_140b86ab0_1 *a2, struct s_140b86ab0_2 *a3)
 {
-    uint64_t v1, v2, v3, v4, v5, v6;
-    uint32_t v7;
+    uint64_t v1, v2, v3, v4, v5;
+    uint32_t v6, v7;
     void *v8, *v10;
     bool v9;
 
@@ -19,23 +19,22 @@ uint64_t sub_140b86ab0(struct s_140b86ab0_0 *a1, struct s_140b86ab0_1 *a2, struc
     a1->f0xa_8 = 0;
     v2 = (uint64_t)a2 - (uint64_t)a1;
     a1->f0xb_8 = a1->f0xb_8 & 0xef;
-    v3 = v2 >> 9;
-    v4 = (uint64_t)a1 + (v3 << 3) + 48;
-    v5 = *(uint64_u *)v4;
-    if ((v5 >> ((uint64_t)((uint32_t)v2 >> 3) & 0x3f)) & 1) {
-        return v3;
+    v3 = (uint64_t)a1 + (v2 >> 9 << 3) + 48;
+    v4 = *(uint64_u *)v3;
+    if ((v4 >> ((uint64_t)((uint32_t)v2 >> 3) & 0x3f)) & 1) {
+        return;
     }
-    *(uint64_u *)v4 = v5 | ((uint64_t)1 << ((uint8_t)(v2 >> 3) & 0x3f));
-    v6 = *(uint64_u *)(a2->f0x0_64 + 8);
-    v7 = (uint32_t)v6 & 7;
-    if (v7 != 5) {
-        v3 = v7;
+    *(uint64_u *)v3 = v4 | ((uint64_t)1 << ((uint8_t)(v2 >> 3) & 0x3f));
+    v5 = *(uint64_u *)(a2->f0x0_64 + 8);
+    v6 = (uint32_t)v5 & 7;
+    if (v6 != 5) {
+        v7 = v6;
     } else {
-        if (((uint32_t)v6 & 0xff8) != 0 || (a2->f0x14_8 & 1) != 0) goto L_140b86b30;
-        v3 = (uint32_t)a2->f0x18_64 & 7;
+        if (((uint32_t)v5 & 0xff8) != 0 || (a2->f0x14_8 & 1) != 0) goto L_140b86b30;
+        v7 = (uint32_t)a2->f0x18_64 & 7;
     }
-    if ((uint32_t)v3 == 1) {
-        return v3;
+    if (v7 == 1) {
+        return;
     }
 L_140b86b30:
     v8 = (void *)a3->f0x8_64;
@@ -50,9 +49,8 @@ L_140b86b30:
     sub_145086330(a3);
     v10 = (void *)a3->f0x0_64;
 L_b10:
-    v3 = (uint64_t)v10 + 16;
-    a3->f0x0_64 = v3;
+    a3->f0x0_64 = (uint64_t)v10 + 16;
     *(ptr_u *)v10 = a2;
-    *(uint64_u *)(v10 + 8) = v6;
-    return v3;
+    *(uint64_u *)(v10 + 8) = v5;
+    return;
 }

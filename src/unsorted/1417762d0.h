@@ -29,7 +29,7 @@ struct s_1417762d0_0;
 extern uint32_t g_14a49ec7c;
 extern uint32_t g_14a95e698;
 
-uint64_t sub_1417762d0(struct s_1417762d0_0 *a1, struct s_14095b900_0 *a2);
+void sub_1417762d0(struct s_1417762d0_0 *a1, struct s_14095b900_0 *a2);
 
 #ifdef __cplusplus
 }

@@ -5,6 +5,7 @@ extern "C" {
 #include "fd_prelude.h"
 #define s_1409c7b80_0 s_140050480_35
 #define s_1409c7c90_32 s_14006a130_0
+#define s_1409c7ce0_32 s_1409c7ce0_16
 #define s_1409c8320_0 s_1409c7d80_0
 #define s_1409c8370_0 s_1409c7d80_0
 #define s_1409c83d0_0 s_1409c7d80_0
@@ -15,6 +16,7 @@ extern "C" {
 #define s_1409c8320_32 s_140001440_32
 #define s_1409c83d0_32 s_1409c8320_32
 #define s_1409c84e0_32 s_1409c8320_32
+#define s_1409c84e0_33 s_1409c84e0_16
 
 struct s_1409c7bb0_0 {
     uint8_t _pad_0x0[16];
@@ -41,14 +43,14 @@ struct s_1409c7ce0_0 {
     uint32_t f0x9ac_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1409c7ce0_0) == 2480, "");
-struct s_1409c7ce0_32 {
+struct s_1409c7ce0_16 {
     uint8_t _pad_0x0[64];
     union { uint32_t f0x40_32; float f0x40_f32; };
     union { uint32_t f0x44_32; float f0x44_f32; };
     union { uint32_t f0x48_32; float f0x48_f32; };
     union { uint32_t f0x4c_32; float f0x4c_f32; };
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1409c7ce0_32) == 80, "");
+_Static_assert(sizeof(struct s_1409c7ce0_16) == 80, "");
 struct s_1409c7d80_0 {
     union {
         struct __attribute__((packed)) {
@@ -150,11 +152,11 @@ struct s_1409c8450_1 {
     uint32_t f0x670_32;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1409c8450_1) == 1652, "");
-struct s_1409c84e0_33 {
+struct s_1409c84e0_16 {
     uint8_t _pad_0x0[68904];
     uint32_t f0x10d28_32;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_1409c84e0_33) == 68908, "");
+_Static_assert(sizeof(struct s_1409c84e0_16) == 68908, "");
 
 struct s_140050480_35;
 struct s_1409c7bb0_0;
@@ -184,9 +186,9 @@ void sub_1409c7ce0(struct s_1409c7ce0_0 *a1, void *a2);
 void sub_1409c7d80(struct s_1409c7d80_0 *a1, struct s_1409c7d80_1 *a2);
 void sub_1409c82c0(uint8_t a1, uint8_t a2, struct s_1409c82c0_2 *a3);
 void sub_1409c82e0(uint8_t a1, uint8_t a2, struct s_1409c82e0_2 *a3);
-int8_t sub_1409c8320(struct s_1409c8320_0 *a1);
+void sub_1409c8320(struct s_1409c8320_0 *a1);
 void sub_1409c8370(struct s_1409c8370_0 *a1);
-int32_t sub_1409c83d0(struct s_1409c83d0_0 *a1);
+void sub_1409c83d0(struct s_1409c83d0_0 *a1);
 void sub_1409c8450(struct s_1409c8450_0 *a1, struct s_1409c8450_1 *a2);
 void sub_1409c84e0(struct s_1409c84e0_0 *a1);
 

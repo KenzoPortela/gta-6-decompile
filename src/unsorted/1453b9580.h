@@ -17,7 +17,7 @@ struct s_1401db700_0;
 struct s_1401db700_0;
 
 int32_t sub_1453b9580(struct s_1453b9580_0 *a1, struct s_1453b9580_1 *a2, uint32_t a3);
-uint64_t sub_1453b9720(struct s_1453b9720_0 *a1, uint16_t a2);
+void sub_1453b9720(struct s_1453b9720_0 *a1, uint16_t a2);
 void sub_1453b9760(struct s_1453b9760_0 *a1, uint32_t a2, uint32_t a3);
 int8_t sub_1453b98d0(void *a1, uint16_t a2, uint32_t a3, void *a4);
 

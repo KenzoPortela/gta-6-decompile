@@ -39,7 +39,7 @@
 #include "unsorted/145e12e40.h"
 #include "unsorted/145e12ea0.h"
 
-void sub_14439e080(void)
+uint64_t sub_14439e080(void)
 {
     uint64_t v1, v2, v3, v4;
 
@@ -144,7 +144,7 @@ void sub_14439e080(void)
     *(uint32_u *)&g_14a9b3f54 = 1;
     *(uint32_u *)&g_14a9b3f50 = 0;
     *(uint64_u *)&g_149ab1c38 = 0xf000ff;
-    *(uint64_u *)(((char *)((void *)&g_149ab1c38)) + 8) = 0xf000ff;
+    *(uint64_u *)((void *)&g_149ab1c38 + 8) = 0xf000ff;
     *(uint32_u *)&g_149ab1c48 = 0xf000ff;
     *(uint128_u *)&g_149ab1c4c = 0;
     *(uint32_u *)&g_149ab1c5c = 0;
@@ -194,5 +194,5 @@ void sub_14439e080(void)
     *(ptr_u *)&g_14abce390 = (void *)&g_149ab3010;
     *(ptr_u *)&g_149ab3018 = (void *)&g_149ab3000;
     *(uint64_u *)&g_149ab3008 = v4;
-    return;
+    return (uint64_t)&g_149ab3000;
 }

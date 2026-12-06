@@ -346,11 +346,13 @@ void sub_141ae1510(struct s_141ae1510_0 *a1, uint8_t a2, struct s_141ae1510_2 *a
                                 v55 = *(ptr_u *)&g_14abb6918;
                                 v56 = v54 & 0x1ffff;
                                 v57 = *(uint32_u *)(v55->f0x28_64 + ((uint64_t)v56 << 2));
-                                if ((~v57 & v55->f0x30_32) == 0 && (v57 & 0x7fe0000) == (v54 & 0xfffe0000)) {
-                                    v58 = (void *)v55->f0x0_64;
-                                    if (v58 != NULL) {
-                                        v51 = v58 + v56 * v55->f0x8_32;
-                                        if ((uint8_t)sub_144e52850(v51->f0x9c_32) != 0) goto L_b89;
+                                if ((~v57 & v55->f0x30_32) == 0) {
+                                    if ((v57 & 0x7fe0000) == (v54 & 0xfffe0000)) {
+                                        v58 = (void *)v55->f0x0_64;
+                                        if (v58 != NULL) {
+                                            v51 = v58 + v56 * v55->f0x8_32;
+                                            if ((uint8_t)sub_144e52850(v51->f0x9c_32) != 0) goto L_b89;
+                                        }
                                     }
                                 }
                             }

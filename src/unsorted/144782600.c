@@ -2,7 +2,7 @@
 #include "imports.h"
 #include "unsorted/144782600.h"
 #include "unsorted/140003730.h"
-#include "unsorted/140013790.h"
+#include "unsorted/14002d460.h"
 #include "unsorted/140034d40.h"
 #include "unsorted/14003a7d0.h"
 #include "unsorted/14003bd80.h"
@@ -193,23 +193,26 @@ void sub_1447829d0(struct s_14526d4f0_0 *a1, struct s_144782a20_1 *a2)
 
 struct s_144782a20_0 *sub_144782a20(struct s_144782a20_0 *a1, struct s_144782a20_1 *a2)
 {
+    uint32_t v1;
+
     a1->f0x8_32 = 6;
     a1->f0x0_64 = (uint64_t)a2;
-    a2->f0x18_32 = a2->f0x18_32 + 1;
+    v1 = atomic_add32((uint64_t)&a2->f0x18_32, 1);
     return a1;
 }
 
-void sub_144782a40(struct s_14526d4f0_0 *a1, struct s_144ff22e0_0 *a2)
+uint64_t sub_144782a40(struct s_14526d4f0_0 *a1, struct s_144ff22e0_0 *a2)
 {
+    uint64_t v1;
     uint8_t local_30[17];
     uint64_t local_18;
 
     local_18 = (uint64_t)a2;
-    sub_14526d4f0(a1, local_30, &local_18);
+    v1 = sub_14526d4f0(a1, local_30, &local_18);
     if (*(uint8_t *)&local_30[16] != 1) {
-        return;
+        return v1;
     }
-    sub_144782a90(*(uint64_u *)local_30 + (uint64_t)*(uint32_u *)&local_30[12] * 24 + 8, a2); return;
+    return sub_144782a90(*(uint64_u *)local_30 + (uint64_t)*(uint32_u *)&local_30[12] * 24 + 8, a2);
 }
 
 struct s_144782a90_0 *sub_144782a90(struct s_144782a90_0 *a1, struct s_144ff22e0_0 *a2)

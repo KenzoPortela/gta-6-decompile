@@ -9,6 +9,7 @@
 void sub_1403d1bb0(struct s_1403d1bb0_0 *a1, uint8_t a2)
 {
     struct s_1403d1bb0_32 *v1;
+    uint16_t v2;
 
     if (a2 == 0) {
         if ((uint8_t)sub_1403d1bf0(a1) == 0) {
@@ -19,7 +20,7 @@ void sub_1403d1bb0(struct s_1403d1bb0_0 *a1, uint8_t a2)
     if (v1 == NULL) {
         return;
     }
-    v1->f0x14_16 = v1->f0x14_16 & 0xffbf;
+    v2 = atomic_and16((uint64_t)&v1->f0x14_16, 0xffbf);
     return;
 }
 

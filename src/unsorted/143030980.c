@@ -10,7 +10,7 @@
 void sub_143030980(struct s_143030980_0 *a1)
 {
     uint32_t v1;
-    uint8_t v2;
+    uint8_t v2, v4;
     uint16_t v3;
     uint8_t local_34[17];
     uint8_t local_20[17];
@@ -33,7 +33,8 @@ void sub_143030980(struct s_143030980_0 *a1)
     v3 = *(uint16_u *)&local_34[14];
     *(uint8_t *)&local_20[13] = *(uint8_t *)&local_34[13];
     *(uint16_u *)&local_20[14] = v3;
-    *(uint8_t *)&local_20[16] = *(uint8_t *)&local_34[16];
-    sub_1418175e0(local_20);
+    v4 = *(uint8_t *)&local_34[16];
+    *(uint8_t *)&local_20[16] = v4;
+    sub_1418175e0(local_20, v4);
     return;
 }

@@ -172,17 +172,16 @@ _Static_assert(sizeof(struct s_143c830c0_33) == 16, "");
 #define s_143c82d70_37 class_146699e40
 
 struct class_1462e6510;
+struct class_14633aab0;
 struct s_1411155e0_39;
 #define s_143c81520_1 class_1462e6510
 struct class_1462e6510;
 struct s_143c81520_2;
 #define s_143c81590_1 class_1462e6510
 struct class_1462e6510;
-struct s_1400525e0_33;
 struct s_1411155e0_39;
 #define s_143c816b0_1 class_1462e6510
 struct class_1462e6510;
-struct s_1400525e0_33;
 struct s_143c819a0_0;
 struct s_1411155e0_39;
 struct s_1411155e0_39;
@@ -202,13 +201,13 @@ struct s_1400016d0_33;
 struct s_1411155e0_39;
 struct s_1400525e0_35;
 
-uint64_t sub_143c81520(struct s_143c81520_0 *a1, struct s_143c81520_1 *a2, struct s_143c81520_2 *a3);
-void sub_143c81590(struct s_143c83220_0 *a1, struct s_143c81590_1 *a2, struct s_143c81590_2 *a3);
-uint64_t sub_143c816b0(struct s_143c816b0_0 *a1, struct s_143c816b0_1 *a2, struct s_143c816b0_2 *a3);
+void sub_143c81520(struct s_143c81520_0 *a1, struct s_143c81520_1 *a2, struct s_143c81520_2 *a3);
+void sub_143c81590(struct s_143c83220_0 *a1, struct s_143c81590_1 *a2, struct class_14633aab0 *a3);
+void sub_143c816b0(struct s_143c816b0_0 *a1, struct s_143c816b0_1 *a2, struct class_14633aab0 *a3);
 void sub_143c81820(struct s_143c819c0_0 *a1, struct s_144d9e2f0_0 *a2, struct class_1462e6510 *a3, struct s_143c81a50_1 *a4);
 int8_t sub_143c819a0(struct s_143c819a0_0 *a1, struct s_144d9e2f0_0 *a2);
 int32_t sub_143c819c0(struct s_143c819c0_0 *a1, struct class_1462e6510 *a2, void *a3);
-uint64_t sub_143c81a50(struct s_143c81a50_0 *a1, struct s_143c81a50_1 *a2, struct s_143c81a50_1 *a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint8_t a9);
+void sub_143c81a50(struct s_143c81a50_0 *a1, struct s_143c81a50_1 *a2, struct s_143c81a50_1 *a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint8_t a9);
 int32_t sub_143c82230(struct s_143c82230_0 *a1, struct s_143c82230_1 *a2);
 void sub_143c824a0(struct s_143c824a0_0 *a1, struct s_143c824a0_1 *a2, uint32_t a3, struct s_143c824a0_3 *a4, uint8_t a5, uint8_t a6);
 void sub_143c82970(struct s_143c82970_0 *a1, void *a2, struct s_143c82970_2 *a3, void *a4, uint64_t a5, uint32_t a6);

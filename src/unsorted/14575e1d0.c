@@ -9,28 +9,29 @@
 #include "unsorted/1450bc930.h"
 #include "unsorted/1451cabb0.h"
 
-void sub_14575e1d0(struct s_14575e1d0_0 *a1)
+struct s_14575e1d0_16 *sub_14575e1d0(struct s_14575e1d0_0 *a1)
 {
-    struct s_14575e1d0_32 *v1;
+    struct s_14575e1d0_16 *v1;
 
-    v1 = (struct s_14575e1d0_32 *)sub_1451cada0(a1->f0x9c_32);
+    v1 = (struct s_14575e1d0_16 *)sub_1451cada0(a1->f0x9c_32);
     if (v1 == NULL) {
-        return;
+        return v1;
     }
-    sub_14575e200(v1->f0x8_64); return;
+    return sub_14575e200(v1->f0x8_64);
 }
 
-void sub_14575e200(uint64_t a1)
+uint64_t sub_14575e200(uint64_t a1)
 {
     uint64_t v1;
     struct s_14143f330_0 *v2;
 
     v1 = (a1 & 0xfffffffffffffff0) + 156;
-    if ((uint8_t)sub_1409c7420(*(uint32_u *)v1, 0x2004b) == 0) {
+    v2 = (struct s_14143f330_0 *)sub_1409c7420(*(uint32_u *)v1, 0x2004b);
+    if ((uint8_t)(uint64_t)v2 == 0) {
         v2 = (struct s_14143f330_0 *)sub_1450bd950(*(uint32_u *)v1);
         if (v2 != NULL) {
-            sub_14143f330(v2); return;
+            return sub_14143f330(v2);
         }
     }
-    return;
+    return (uint64_t)v2;
 }

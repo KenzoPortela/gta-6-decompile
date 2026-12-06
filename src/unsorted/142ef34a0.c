@@ -51,7 +51,7 @@ void sub_142ef34a0(void)
     do {
         v8 = (struct s_142ef34a0_34 *)v7->f0x8_64;
         if (v8 != NULL) {
-            if ((uint32_t)VCALL(v8, 4)(v8)   != 0 && *(uint32_u *)&g_147eff2ac != 0) {
+            if (((uint32_t (*)(FD_ANYARGS))VCALL(v8, 4))(v8)   != 0 && *(uint32_u *)&g_147eff2ac != 0) {
                 v9 = v8->f0x18_64;
                 v10 = 12;
                 v11 = 0;

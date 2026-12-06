@@ -12,12 +12,12 @@ void sub_140198520(struct s_140198520_0 *a1)
     struct s_140198520_32 *v2;
     struct s_140198520_33 *v3;
     uint32_t v4;
-    void *v5, *v11;
-    uint64_t v6;
-    float v7, v10, v13;
-    uint16_t v8;
-    struct s_140198520_34 *v9;
-    uint128_t v12;
+    void *v5, *v12;
+    uint64_t v6, v7;
+    float v8, v11, v14;
+    uint16_t v9;
+    struct s_140198520_34 *v10;
+    uint128_t v13;
     uint128_t local_88;
     uint128_t local_78;
 
@@ -39,27 +39,28 @@ void sub_140198520(struct s_140198520_0 *a1)
         return;
     }
     v5 = (void *)v3->f0x1b8_64;
-    v6 = 0;
-    v7 = 0.0f;
+    v6 = ((uint64_t)v4 << 4) + ((uint64_t)v4 << 6);
+    v7 = 0;
+    v8 = 0.0f;
     for (;;) {
-        v8 = *(uint16_u *)(v5 + v6 + 64);
-        if (v8 != 0xffff) {
-            v9 = (struct s_140198520_34 *)sub_144baa960(v8);
-            if (v9 != NULL) {
-                v10 = v9->f0x144_f32;
-                if (v10 > 0.0f) {
-                    v11 = (void *)v9->f0x100_64;
-                    v12 = *(uint128_t *)(v11 + 48);
-                    local_88 = *(uint128_t *)(v11 + 64);
-                    local_78 = v12;
-                    v13 = f32_fma(v10, as_f32((uint32_t)sub_144b98270(&local_78, &local_88)), v7);
-                    a1->f0x1c_f32 = v13;
-                    v7 = v13;
+        v9 = *(uint16_u *)(v5 + v7 + 64);
+        if (v9 != 0xffff) {
+            v10 = (struct s_140198520_34 *)sub_144baa960(v9);
+            if (v10 != NULL) {
+                v11 = v10->f0x144_f32;
+                if (v11 > 0.0f) {
+                    v12 = (void *)v10->f0x100_64;
+                    v13 = *(uint128_t *)(v12 + 48);
+                    local_88 = *(uint128_t *)(v12 + 64);
+                    local_78 = v13;
+                    v14 = f32_fma(v11, as_f32((uint32_t)sub_144b98270(&local_78, &local_88)), v8);
+                    a1->f0x1c_f32 = v14;
+                    v8 = v14;
                 }
             }
         }
-        v6 = v6 + 80;
-        if (((uint64_t)v4 << 4) + ((uint64_t)v4 << 6) == v6) break;
+        v7 = v7 + 80;
+        if (v6 == v7) break;
     }
     return;
 }

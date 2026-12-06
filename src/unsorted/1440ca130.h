@@ -9,7 +9,7 @@ extern "C" {
 
 struct s_1440c9cf0_0;
 
-void sub_1440ca130(struct s_1440ca130_0 *a1, uint8_t a2);
+uint64_t sub_1440ca130(struct s_1440ca130_0 *a1, uint8_t a2);
 
 #ifdef __cplusplus
 }

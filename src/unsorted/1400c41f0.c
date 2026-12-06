@@ -3,7 +3,7 @@
 #include "unsorted/1400c41f0.h"
 #include "unsorted/1448b69c0.h"
 
-uint32_t sub_1400c41f0(struct s_1400c41f0_0 *a1, void *a2, uint32_t a3)
+void sub_1400c41f0(struct s_1400c41f0_0 *a1, void *a2, uint32_t a3)
 {
     uint64_t v1, v2, v4, v5;
     uint32_t v3;
@@ -36,5 +36,5 @@ uint32_t sub_1400c41f0(struct s_1400c41f0_0 *a1, void *a2, uint32_t a3)
         }
     }
     a1->f0x1cc_32 = a3;
-    return a3;
+    return;
 }

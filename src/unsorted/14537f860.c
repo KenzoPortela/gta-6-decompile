@@ -125,6 +125,7 @@ void sub_14537f860(struct s_14537f860_0 *a1, void *a2, uint64_t a3)
             v17->f0x0_64 = (uint64_t)v9;
             v16 = (void *)v17 + 8;
         }
+        v7 = v7 + 24;
         v16->f0x8_8 = *(uint8_t *)&local_58[8];
         v16->f0x0_64 = *(uint64_u *)local_58;
         v17->f0x11_8 = v10;
@@ -133,6 +134,5 @@ void sub_14537f860(struct s_14537f860_0 *a1, void *a2, uint64_t a3)
         }
         v5 = v6;
         v6 = (void *)v6 + 24;
-        v7 = v7 + 24;
     }
 }

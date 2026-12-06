@@ -3,7 +3,7 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
-#define s_140ca38e0_1 s_140096f50_48
+#define s_140ca38e0_1 s_140096f50_44
 
 #define FD_SLOTS_class_146618610 \
     fn_t vf0; \
@@ -27,13 +27,13 @@ _Static_assert(sizeof(struct class_146618610_vtbl) == 88, "");
     uint8_t _pad_0x14[4];
 struct class_146618610 { union { struct class_146618610_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_146618610 
 #ifdef __cplusplus
-int8_t vf4(struct s_140096f50_48 *a2);
+int8_t vf4(struct s_140096f50_44 *a2);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_146618610) == 24, "");
 
 struct class_146618610;
-struct s_140096f50_48;
+struct s_140096f50_44;
 
 
 #ifdef __cplusplus

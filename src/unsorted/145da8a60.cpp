@@ -11,7 +11,7 @@ int32_t class_146534290::vf4()
     struct s_140a61e70_1 *v1;
     uint16_t v2;
     void *v3;
-    uint64_t v4, v5;
+    uint64_t v4, v5, v6;
 
     v1 = (struct s_140a61e70_1 *)this->vt->vf8(this);
     if (v1 == NULL) {
@@ -20,16 +20,17 @@ int32_t class_146534290::vf4()
     v2 = this->f0x18_16;
     if (v2 != 0) {
         v3 = (void *)this->f0x10_64;
-        v4 = 0;
+        v4 = ((uint64_t)v2 << 2) - 4;
+        v5 = 0;
         for (;;) {
-            v5 = sub_140527b40(v1, *(uint32_u *)(((char *)(v3)) + v4));
-            if ((uint8_t)v5 != 0) {
-                return v5;
+            v6 = sub_140527b40(v1, *(uint32_u *)(v3 + v5));
+            if ((uint8_t)v6 != 0) {
+                return v6;
             }
-            if (((uint64_t)v2 << 2) - 4 == v4) {
-                return v5;
+            if (v4 == v5) {
+                return v6;
             }
-            v4 = v4 + 4;
+            v5 = v5 + 4;
         }
     }
     return 0;

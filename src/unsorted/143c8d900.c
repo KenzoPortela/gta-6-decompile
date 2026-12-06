@@ -13,19 +13,16 @@
 #include "unsorted/14525ad80.h"
 #include "unsorted/145478af0.h"
 
-uint64_t sub_143c8d900(uint32_t a1, void *a2, uint8_t a3)
+void sub_143c8d900(uint32_t a1, void *a2, uint8_t a3)
 {
-    uint64_t v1;
-    void *v2;
+    void *v1;
 
-    v1 = a3;
     if (a3 < a1) {
-        v2 = a2 + v1 * 36;
-        *(uint32_u *)v2 = *(uint32_u *)v2 + 1;
-        *(uint32_u *)(v2 + 4) = *(uint32_u *)&g_1492dd1dc + *(uint32_u *)&g_14abbef40;
-        v1 = v1 * 9;
+        v1 = a2 + (uint64_t)a3 * 36;
+        *(uint32_u *)v1 = *(uint32_u *)v1 + 1;
+        *(uint32_u *)(v1 + 4) = *(uint32_u *)&g_1492dd1dc + *(uint32_u *)&g_14abbef40;
     }
-    return v1;
+    return;
 }
 
 int32_t sub_143c8d920(struct s_143c8d920_0 *a1, struct s_1414a6cf0_3 *a2)
@@ -96,18 +93,15 @@ void sub_143c8da70(struct s_143c8da70_0 *a1, void *a2, void *a3, uint64_t a4)
     sub_145478af0((void *)a1 + 16, 244, *(uint32_u *)&g_14abbef40); return;
 }
 
-uint64_t sub_143c8db50(uint32_t a1, void *a2, uint8_t a3)
+void sub_143c8db50(uint32_t a1, void *a2, uint8_t a3)
 {
-    uint64_t v1;
-    void *v2, *v3;
+    void *v1, *v2;
 
-    v1 = a3;
     if (a3 < a1) {
-        v2 = a2 + v1 * 36;
-        v3 = v2 + 8;
-        *(uint32_u *)v3 = *(uint32_u *)v3 + 1;
-        *(uint32_u *)(v2 + 12) = *(uint32_u *)&g_1492dd1d8 + *(uint32_u *)&g_14abbef40;
-        v1 = v1 * 9;
+        v1 = a2 + (uint64_t)a3 * 36;
+        v2 = v1 + 8;
+        *(uint32_u *)v2 = *(uint32_u *)v2 + 1;
+        *(uint32_u *)(v1 + 12) = *(uint32_u *)&g_1492dd1d8 + *(uint32_u *)&g_14abbef40;
     }
-    return v1;
+    return;
 }

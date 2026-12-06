@@ -206,7 +206,7 @@ int32_t sub_1416125f0(struct s_1416125f0_0 *a1, struct s_1416125f0_1 *a2)
     return v5;
 }
 
-void *sub_141612650(struct s_141612650_0 *a1, void *a2, void *a3)
+void sub_141612650(struct s_141612650_0 *a1, void *a2, void *a3)
 {
     void *v1, *v2, *v3, *v4, *v5, *v6, *v8, *v9, *v13;
     uint64_t v7, v10, v11, v12, v14, v15, v16;
@@ -267,7 +267,7 @@ void *sub_141612650(struct s_141612650_0 *a1, void *a2, void *a3)
         if (v4 == a3 && v8 == a2) {
             a1->f0x0_64 = (uint64_t)v2;
             a1->f0x8_64 = (uint64_t)v5;
-            return v2;
+            return;
         }
         if (v8 == a2) {
             if (v5 != v4) {

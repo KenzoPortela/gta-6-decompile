@@ -19,7 +19,7 @@ int8_t class_1464fb990::vf4(struct s_14004dc20_0 *a2)
         v2 = (struct s_140b1ad00_33 *)sub_144dd7540(v1->f0x9c_32);
         if (v2 != NULL) {
             v3 = v2->f0x728_32;
-            sub_140b1ad60(v2->f0x730_32, ((void *)(v2->f0x738_64)), &local_14, this->f0x14_32);
+            sub_140b1ad60(v2->f0x730_32, v2->f0x738_64, &local_14, this->f0x14_32);
             return v3 != local_14;
         }
     }

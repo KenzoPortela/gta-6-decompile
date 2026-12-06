@@ -35,10 +35,10 @@ int32_t sub_143161e40(struct s_143161e40_0 *a1, uint32_t a2)
         v3 = (void *)local_30;
         if (v3 == NULL) {
             v2 = 0;
-        } else if ((uint8_t)VCALL(v3, 14)(v3)   != 0) {
+        } else if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 14))(v3)   != 0) {
             v2 = 1;
         } else {
-            v2 = (uint32_t)VCALL(v3, 15)(v3);
+            v2 = ((uint32_t (*)(FD_ANYARGS))VCALL(v3, 15))(v3);
         }
     }
     sub_144eda530(g_14ab73240 + (int64_t)(int8_t)v1->f0xe24_8 * 40);

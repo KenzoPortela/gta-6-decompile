@@ -5,7 +5,7 @@
 #include "unsorted/1403c9020.h"
 #include "unsorted/144d9a260.h"
 
-void sub_144d94b80(uint64_t a1, struct s_144d94b80_1 *a2)
+uint64_t sub_144d94b80(uint64_t a1, struct s_144d94b80_1 *a2)
 {
     uint64_t v1;
 
@@ -17,5 +17,5 @@ void sub_144d94b80(uint64_t a1, struct s_144d94b80_1 *a2)
     a2->f0x28_32 = 0;
     a2->f0x30_64 = 0;
     sub_1403c9020((void *)a2 + 16);
-    sub_1403c9020(a2); return;
+    return sub_1403c9020(a2);
 }

@@ -6,9 +6,6 @@ extern "C" {
 #define s_144a2f350_32 s_1400016d0_33
 #define s_144a2fab0_32 s_1400016d0_33
 #define s_144a2fd00_32 s_1400016d0_33
-#define s_144a2fd00_0 s_1401774e0_36
-#define s_144a30660_0 s_1401774e0_36
-#define s_144a30770_0 s_1401774e0_36
 #define s_144a2f1a0_32 s_140211a60_33
 #define s_144a2f350_1 s_1400189b0_35
 #define s_144a2f430_32 s_140211a60_33
@@ -24,9 +21,9 @@ extern "C" {
 #define s_144a2fab0_36 s_140211a60_33
 #define s_144a2fab0_37 s_140211a60_33
 #define s_144a2fdf0_33 s_140080b90_33
+#define s_144a303c0_16 s_14006a130_0
 #define s_144a303c0_33 s_140080b90_33
 #define s_144a303c0_34 s_1403e7e90_32
-#define s_144a303c0_35 s_14006a130_0
 #define s_144a303c0_36 s_14040bfb0_1
 #define s_144a30840_33 s_140080b90_33
 #define s_1450caf90_0 s_1400016d0_33
@@ -60,6 +57,15 @@ struct s_144a2fab0_35 {
     uint64_t f0x1798_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_144a2fab0_35) == 6048, "");
+struct s_144a303c0_35 {
+    union { uint32_t f0x0_32; float f0x0_f32; };
+    union { uint32_t f0x4_32; float f0x4_f32; };
+    uint32_t f0x8_32;
+    uint32_t f0xc_32;
+    uint8_t _pad_0x10[192];
+    uint32_t f0xd0_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_144a303c0_35) == 212, "");
 #define s_144a2fab0_33 class_1462e6510
 #define s_144a2fdf0_32 class_1462e6510
 #define s_144a30060_32 class_1462e6510
@@ -67,6 +73,9 @@ _Static_assert(sizeof(struct s_144a2fab0_35) == 6048, "");
 #define s_144a30840_32 class_1462e6510
 #define s_144a30b20_32 class_1462e6510
 #define s_144a30d30_32 class_1462e6510
+#define s_144a2fd00_0 class_1463ca1c0
+#define s_144a30660_0 class_1463ca1c0
+#define s_144a30770_0 class_1463ca1c0
 #define s_144a2f1a0_33 class_146628a10
 #define s_144a2f430_33 class_146628a10
 #define s_144a2f5e0_32 class_146628a10
@@ -83,6 +92,7 @@ _Static_assert(sizeof(struct s_144a2fab0_35) == 6048, "");
 #define s_144a30b20_0 class_1466c8f50
 #define s_144a30d30_0 class_1466c8f50
 
+struct class_1463fa7c0;
 struct class_1466c8f50;
 struct s_144a2f1a0_0;
 struct s_1400189b0_35;
@@ -100,7 +110,7 @@ extern uint32_t g_14a02d484;
 extern uint8_t g_14a02d488[];
 extern uint32_t g_14a02d48c;
 
-void sub_144a2f1a0(struct s_144a2f1a0_0 *a1, uint32_t a2);
+struct class_1463fa7c0 *sub_144a2f1a0(struct s_144a2f1a0_0 *a1, uint32_t a2);
 int32_t sub_144a2f350(void *a1, struct s_144a2f350_1 *a2);
 uint64_t sub_144a2f9a0(uint32_t a1);
 void sub_144a2f9d0(uint32_t a1);

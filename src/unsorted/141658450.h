@@ -8,7 +8,6 @@ extern "C" {
 #define s_141658e10_1 s_141658450_1
 #define s_141658720_1 s_140003fc0_0
 #define s_141658800_33 s_14003aff0_32
-#define s_1401ef860_0 s_1401ea720_1
 
 struct s_141658450_0 {
     uint64_t f0x0_64;
@@ -71,7 +70,7 @@ struct s_141658e10_32 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141658e10_32) == 68, "");
 
-struct s_1401ea720_1;
+struct s_1401ef860_0;
 struct s_141658450_0;
 struct s_141658450_1;
 struct s_141658670_0;

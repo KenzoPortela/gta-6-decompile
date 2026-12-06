@@ -10,63 +10,63 @@
 #include "unsorted/144faf710.h"
 #include "unsorted/145488360.h"
 
-void class_14667b510__dtor(struct class_14667b510 *self)
+void class_14667b510::dtor(uint64_t x1)
 {
     void *v1;
     struct s_141746d70_0 *v2;
     uint8_t v3;
     uint64_t v4, v5, v6, v7, v8, v9;
 
-    self->vt = ((struct class_14667b510_vtbl *)((void *)&g_14667b510));
-    if (self->f0x110_8 == 0) {
-        v1 = (void *)self->f0x108_64;
+    this->vt = ((struct class_14667b510_vtbl *)((void *)&g_14667b510));
+    if (this->f0x110_8 == 0) {
+        v1 = (void *)this->f0x108_64;
         if (v1 != NULL) {
             VCALL(v1, 0)(v1, 1);
         }
     }
-    v2 = (struct s_141746d70_0 *)self->f0xf8_64;
+    v2 = (struct s_141746d70_0 *)this->f0xf8_64;
     if (v2 != NULL) {
-        v3 = self->f0x100_8;
+        v3 = this->f0x100_8;
         sub_141746d70(v2);
         if ((v3 & 8) == 0) {
-            sub_144d9c130(((uint64_t)(v2)));
+            ((void (*)(FD_ANYARGS))sub_144d9c130)(v2, 72);
         }
     }
-    sub_145488360(((struct class_14667b160 *)(self)));
-    if (self->f0x111_8 != 1) {
-        if (self->f0xd8_8 != 0) {
-            self->vt = ((struct class_14667b510_vtbl *)((void *)&g_14667af70));
-            ((struct class_146209118 *)((struct class_146209118 *)self))->dtor_4(); return;
+    sub_145488360(((struct class_14667b160 *)(this)));
+    if (this->f0x111_8 != 1) {
+        if (this->f0xd8_8 != 0) {
+            this->vt = ((struct class_14667b510_vtbl *)((void *)&g_14667af70));
+            ((struct class_146209118 *)((struct class_146209118 *)this))->dtor_4(); return;
         }
-        v4 = self->f0x88_64;
+        v4 = this->f0x88_64;
         if (v4 != 0) {
             sub_144d9c130(v4);
         }
-        v5 = self->f0xb0_64;
+        v5 = this->f0xb0_64;
         if (v5 != 0) {
             sub_144d9c130(v5);
         }
-        v6 = self->f0xb8_64;
+        v6 = this->f0xb8_64;
         if (v6 != 0) {
             sub_144d9c130(v6);
         }
-        v7 = self->f0xf0_64;
+        v7 = this->f0xf0_64;
         if (v7 != 0) {
             sub_144d9c130(v7);
         }
-        v8 = self->f0x78_64;
+        v8 = this->f0x78_64;
         if (v8 != 0) {
             sub_144d9c130(v8);
         }
-        v9 = self->f0x118_64;
+        v9 = this->f0x118_64;
     } else {
-        v9 = self->f0x128_64;
+        v9 = this->f0x128_64;
     }
     if (v9 == 0) {
-        self->vt = ((struct class_14667b510_vtbl *)((void *)&g_14667af70));
-        ((struct class_146209118 *)((struct class_146209118 *)self))->dtor_4(); return;
+        this->vt = ((struct class_14667b510_vtbl *)((void *)&g_14667af70));
+        ((struct class_146209118 *)((struct class_146209118 *)this))->dtor_4(); return;
     }
     sub_144d9c130(v9);
-    self->vt = ((struct class_14667b510_vtbl *)((void *)&g_14667af70));
-    ((struct class_146209118 *)((struct class_146209118 *)self))->dtor_4(); return;
+    this->vt = ((struct class_14667b510_vtbl *)((void *)&g_14667af70));
+    ((struct class_146209118 *)((struct class_146209118 *)this))->dtor_4(); return;
 }

@@ -5,7 +5,7 @@
 #include "unsorted/1414ead70.h"
 #include "unsorted/141997de0.h"
 
-void class_1463a2490::vf13()
+int32_t class_1463a2490::vf13()
 {
     void *v1;
 
@@ -13,5 +13,5 @@ void class_1463a2490::vf13()
     if (v1 != NULL) {
         VCALL(v1, 13)(v1);
     }
-    ((struct class_1463a2290 *)((struct class_1463a2290 *)this))->vf13(); return;
+    return ((struct class_1463a2290 *)((struct class_1463a2290 *)this))->vf13();
 }

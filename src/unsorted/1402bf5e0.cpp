@@ -3,22 +3,27 @@
 #include "unsorted/1402bf5e0.h"
 #include "unsorted/14001cc30.h"
 
-void class_146635100::vf81(uint8_t a2)
+uint64_t class_146635100::vf81(uint8_t a2)
 {
-    uint64_t v1, v2;
-    void *v3;
+    uint32_t v1;
+    uint64_t v2, v3, v5, v6;
+    void *v4;
 
-    this->f0xb8_32 = (((uint32_t)a2 & 0xf) << 16) | (this->f0xb8_32 & 0xfff0ffff);
-    v1 = this->f0xe0_64;
-    if (v1 != 0) {
-        v2 = 0;
+    v1 = this->f0xb8_32 & 0xfff0ffff;
+    this->f0xb8_32 = (((uint32_t)a2 & 0xf) << 16) | v1;
+    v2 = this->f0xe0_64;
+    if (v2 != 0) {
+        v3 = 0;
         for (;;) {
-            v3 = *(ptr_u *)(this->f0xd8_64 + v2);
-            VCALL(v3, 81)(v3);
-            if (v1 == 1) break;
-            v2 = v2 + 16;
-            v1 = v1 - 1;
+            v4 = *(ptr_u *)(this->f0xd8_64 + v3);
+            v5 = VCALL(v4, 81)(v4);
+            v3 = v3 + 16;
+            v6 = v2 - 1;
+            if (v2 == 1) break;
+            v2 = v6;
         }
+    } else {
+        v5 = v1;
     }
-    return;
+    return v5;
 }

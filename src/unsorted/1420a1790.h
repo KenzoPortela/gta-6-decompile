@@ -13,7 +13,7 @@ struct s_1420a1790_33 {
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1420a1790_33) == 104, "");
 
-uint128_t sub_1420a1790(void *a1, uint32_t a2, uint32_t a3, uint32_t a4);
+void sub_1420a1790(void *a1, uint32_t a2, uint32_t a3, uint32_t a4);
 
 #ifdef __cplusplus
 }

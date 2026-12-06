@@ -70,6 +70,7 @@ void *sub_141633970(void *a1, struct s_141633970_1 *a2, uint8_t a3, void *a4, ui
 int32_t sub_141633af0(void)
 {
     uint64_t v1;
+    uint32_t v2;
 
     sub_140004b40(&g_149ae88d0);
     if (*(uint32_u *)&g_149ae88c4 > 895) {
@@ -77,7 +78,7 @@ int32_t sub_141633af0(void)
     } else {
         v1 = *(int32_u *)&g_149ae88cc;
         *(uint32_u *)&g_149ae88cc = *(int16_u *)(g_149ae81c0 + (v1 << 1));
-        *(uint32_u *)&g_149ae88c4 = *(uint32_u *)&g_149ae88c4 + 1;
+        v2 = atomic_add32((uint64_t)&g_149ae88c4, 1);
     }
     sub_144d9dab0(&g_149ae88d0);
     return v1;

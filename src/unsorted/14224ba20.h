@@ -25,7 +25,7 @@ struct s_140231120_60;
 
 extern const uint8_t g_1463164b0[];
 
-void class_14619a940__vf8(uint64_t a1, struct s_14224ba20_1 *a2);
+uint64_t class_14619a940__vf8(uint64_t a1, struct s_14224ba20_1 *a2);
 
 #ifdef __cplusplus
 }

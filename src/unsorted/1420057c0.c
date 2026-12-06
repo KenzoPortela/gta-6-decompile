@@ -6,9 +6,9 @@
 #include "unsorted/140b423b0.h"
 #include "unsorted/1455db8cc.h"
 
-int8_t sub_1420057c0(void *a1, struct s_1420057c0_1 *a2, struct s_1420057c0_2 *a3)
+void sub_1420057c0(void *a1, struct s_1420057c0_1 *a2, struct s_1420057c0_2 *a3)
 {
-    uint8_t v1, v2;
+    uint8_t v1;
 
     a2->f0x0_64 = (uint64_t)a1;
     a2->f0x8_32 = 0xf881325;
@@ -27,7 +27,6 @@ int8_t sub_1420057c0(void *a1, struct s_1420057c0_1 *a2, struct s_1420057c0_2 *a
         a2->f0x12_8 = a3->f0x6_8;
     }
     a2->f0x13_8 = a3->f0x7_8;
-    v2 = a3->f0x8_8;
-    a2->f0x14_8 = v2;
-    return v2;
+    a2->f0x14_8 = a3->f0x8_8;
+    return;
 }

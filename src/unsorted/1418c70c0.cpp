@@ -29,10 +29,10 @@ int32_t sub_1418c70e0(struct s_1418c70e0_0 *a1, struct s_1418c70e0_1 *a2)
 
     v1 = (void *)a1->f0x8_64;
     v2 = (struct s_144d9f880_0 *)VCALL(v1, 2)(v1);
-    if ((uint8_t)sub_144d9f880(v2, ((void *)(*(uint64_u *)&g_146de7d80))) != 0) {
+    if ((uint8_t)sub_144d9f880(v2, *(uint64_u *)&g_146de7d80) != 0) {
         v3 = (void *)a1->f0x8_64;
         v4 = sub_140341f90(a2->f0x78_32, 0);
-        if ((uint8_t)sub_143153170(((char *)(v3)) + 24, (uint16_t)v4) == 0) {
+        if ((uint8_t)sub_143153170(v3 + 24, (uint16_t)v4) == 0) {
             v5 = 5;
         } else {
             a1->f0x20_8 = 1;

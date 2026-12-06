@@ -28,7 +28,7 @@ struct class_1466cd650;
 struct s_140001440_32;
 struct s_140088aa0_34;
 
-void sub_1416e6f80(void *a1);
+uint64_t sub_1416e6f80(void *a1);
 int8_t sub_1416e6f90(struct s_1416e6f90_0 *a1, struct s_1416e6f90_1 *a2);
 
 #ifdef __cplusplus

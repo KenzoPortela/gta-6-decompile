@@ -12,7 +12,8 @@ void sub_142bdbb30(struct s_142bdbb30_0 *a1, struct s_144a7c410_1 *a2)
     struct s_142bdbb30_32 *v1;
     struct s_142bdbb30_33 *v2;
     uint64_t v3, v4;
-    uint8_t local_28[16];
+    uint64_t local_28;
+    uint64_t local_20;
 
     v1 = (struct s_142bdbb30_32 *)sub_144db7870(a1->f0x8_64);
     v2 = (struct s_142bdbb30_33 *)v1->f0x80_64;
@@ -22,9 +23,9 @@ void sub_142bdbb30(struct s_142bdbb30_0 *a1, struct s_144a7c410_1 *a2)
     } else {
         v4 = v2->f0x40_64;
     }
-    *(uint64_u *)local_28 = v4;
-    *(uint64_u *)&local_28[8] = v3;
-    sub_144a7c410(a1->f0x80_64, a2, 0, local_28);
-    sub_144a7c410(a1->f0x88_64, a2, 0, local_28);
+    local_28 = v4;
+    local_20 = v3;
+    sub_144a7c410(a1->f0x80_64, a2, 0);
+    sub_144a7c410(a1->f0x88_64, a2, 0);
     return;
 }

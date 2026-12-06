@@ -5,7 +5,7 @@
 #include "unsorted/140032520.h"
 #include "unsorted/1414a06c0.h"
 
-int16_t sub_1454793f0(struct s_1454793f0_0 *a1, struct s_1454793f0_1 *a2, uint8_t a3, uint32_t a4)
+void sub_1454793f0(struct s_1454793f0_0 *a1, struct s_1454793f0_1 *a2, uint8_t a3, uint32_t a4)
 {
     uint64_t v1, v4, v6, v13, v15, v19, v20;
     struct s_1454793f0_32 *v2, *v3;
@@ -85,7 +85,7 @@ int16_t sub_1454793f0(struct s_1454793f0_0 *a1, struct s_1454793f0_1 *a2, uint8_
     a2->f0x12748_64 = v15;
     v16 = *(uint8_t *)(v15 + 10);
     if ((v16 & 0xf) == 0) {
-        return v16;
+        return;
     }
     if ((v16 & 1) != 0) {
         v17 = *(uint8_t *)(v15 + 6);
@@ -120,10 +120,10 @@ int16_t sub_1454793f0(struct s_1454793f0_0 *a1, struct s_1454793f0_1 *a2, uint8_
         }
         a2->f0x12758_32 = v24;
         if ((v16 & 4) == 0) {
-            return v16;
+            return;
         }
     } else if ((v16 & 4) == 0) {
-        return v16;
+        return;
     }
     v25 = a2->f0x12378_16;
     v26 = *(uint8_t *)(v15 + 8) + ((uint64_t)((uint32_t)v16 & 0xffffff80) << 1);
@@ -132,5 +132,5 @@ int16_t sub_1454793f0(struct s_1454793f0_0 *a1, struct s_1454793f0_1 *a2, uint8_
         a2->f0x12522_8 = a2->f0x12522_8 | 0x20;
     }
     a2->f0x12754_16 = v25;
-    return v25;
+    return;
 }

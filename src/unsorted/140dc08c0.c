@@ -16,7 +16,7 @@ void sub_140dc08c0(struct s_140dc08c0_0 *a1, struct s_140dc08c0_1 *a2, uint64_t 
     if (v1) {
         v2 = 0;
     } else {
-        a1->f0x150_32 = (uint32_t)(uint8_t)VCALL(a4, 1)(a4, 0xb3dff59f)   ^ 3;
+        a1->f0x150_32 = (uint32_t)((uint8_t (*)(FD_ANYARGS))VCALL(a4, 1))(a4, 0xb3dff59f)   ^ 3;
         v2 = 1;
     }
     if (a1->f0xa0_64 != 0) {

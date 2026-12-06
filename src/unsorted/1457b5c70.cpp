@@ -16,7 +16,7 @@ void class_146645ee0::dtor()
     uint64_t v2, v5, v6, v7, v8, v9, v10, v11, v12, v13;
     void *v4;
 
-    self->vt = ((struct class_146645ee0_vtbl *)((void *)&g_146645ee0));
+    self->vt = (void *)&g_146645ee0;
     v1 = self->f0x2d8_16;
     if (v1 != 0) {
         v2 = 0;

@@ -18,10 +18,10 @@ void class_1463cf580::vf2(struct s_1400016d0_33 *a2, uint64_t a3, uint64_t a4)
     if (a2 != NULL) {
         local_9 = 1;
         sub_1408819c0(a2, 0x8c96e9e1, &local_9, (a4 & 0xffffffffffff0000) | 0x8000);
-        v1 = ((uint64_t)(sub_14074f4f0(a2->f0x9c_32)));
+        v1 = sub_14074f4f0(a2->f0x9c_32);
         if (v1 != 0) {
-            if ((uint8_t)sub_140070800(((struct s_140070800_0 *)(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 80))), ((void *)(v1))) == 0) {
-                sub_140dd2c40(((void *)(v1))); return;
+            if ((uint8_t)sub_140070800(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 80), v1) == 0) {
+                sub_140dd2c40(v1); return;
             }
         }
     }

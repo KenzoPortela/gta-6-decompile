@@ -11,16 +11,18 @@
 struct s_1411ca8d0_0 *sub_1411ca840(void *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint8_t a5)
 {
     uint8_t v1;
-    struct s_1411ca8d0_0 *v2;
+    bool v2;
+    struct s_1411ca8d0_0 *v3;
 
     v1 = a5;
+    v2 = a2 < 0xffffffff00000000;
     sub_140004b40(&g_149ab8110);
-    v2 = (struct s_1411ca8d0_0 *)sub_1411ca900(a1 + ((uint32_t)(a2 < 0xffffffff00000000) << 4), a2);
-    if (v2 != NULL) {
-        sub_1411ca8d0(v2, a2, a3, a4, v1);
+    v3 = (struct s_1411ca8d0_0 *)sub_1411ca900(a1 + ((uint32_t)v2 << 4), a2);
+    if (v3 != NULL) {
+        sub_1411ca8d0(v3, a2, a3, a4, v1);
     }
     sub_144d9dab0(&g_149ab8110);
-    return v2;
+    return v3;
 }
 
 void sub_1411ca8d0(struct s_1411ca8d0_0 *a1, uint64_t a2, uint32_t a3, uint32_t a4, uint8_t a5)

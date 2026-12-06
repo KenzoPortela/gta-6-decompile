@@ -90,7 +90,7 @@ void sub_14321abb0(void *a1)
     if (v15 != 0) {
         sub_144d9c130(v15);
     }
-    sub_144d9c130(v10);
+    sub_144d9c130(v10, 72);
     v3->f0x20_32 = v3->f0x20_32 - 1;
     return;
 }

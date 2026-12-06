@@ -31,9 +31,11 @@ struct class_1462e74b8 * ctor(); struct class_1462e74b8 * deleting_dtor(uint32_t
 _Static_assert(sizeof(struct class_1462e74b8) == 32, "");
 #define s_141442b10_32 class_146628a10
 
+struct class_1462e74b8;
+
 extern uint64_t g_14999f110;
 
-void sub_141442b10(void *a1, uint32_t a2);
+struct class_1462e74b8 *sub_141442b10(void *a1, uint32_t a2);
 
 #ifdef __cplusplus
 }

@@ -10,8 +10,8 @@ void sub_14535bb50(uint8_t a1)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_14535bbc0_0 *v4;
+    uint64_t v3, v4;
+    struct s_14535bbc0_0 *v5;
 
     v1 = *(uint32_u *)&g_147bc477c;
     if (v1 == 0) {
@@ -19,14 +19,15 @@ void sub_14535bb50(uint8_t a1)
         sub_140670f20(); return;
     }
     v2 = *(ptr_u *)&g_147bc4780;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(v2 + v3);
-        if (v4 != NULL) {
-            sub_14535bbc0(v4, a1);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 != NULL) {
+            sub_14535bbc0(v5, a1);
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     sub_14535bbc0(&g_147bc4720, a1);
     sub_140670f20(); return;
 }

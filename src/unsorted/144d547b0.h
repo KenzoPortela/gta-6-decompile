@@ -62,12 +62,12 @@ struct s_144d54880_2;
 struct s_140adf960_34;
 struct s_144d54950_2;
 
-void class_1467484c0__vf16(uint64_t a1, struct s_144d547b0_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6);
+int32_t class_1467484c0__vf16(uint64_t a1, struct s_144d547b0_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_144d54880(uint64_t a1, struct s_144d54880_1 *a2, struct s_144d54880_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_144d54950(uint64_t a1, struct s_144d54950_1 *a2, struct s_144d54950_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6);
 void sub_144d54a00(struct s_14191d720_0 *a1, void *a2, double a3, uint128_t a4);
 void sub_144d54b00(struct s_14191d720_0 *a1, void *a2, double a3, double a4, uint64_t a5, uint64_t a6, uint64_t a7);
-double sub_144d54bd0(void *a1, void *a2, void *a3);
+void sub_144d54bd0(void *a1, void *a2, void *a3);
 
 #ifdef __cplusplus
 }

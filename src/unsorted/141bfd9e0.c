@@ -6,9 +6,11 @@
 
 void sub_141bfd9e0(void *a1, uint32_t a2)
 {
-    uint64_t v1;
+    void *v1;
+    uint64_t v2;
 
-    v1 = sub_144e6e9f0(a1);
-    sub_141bfda20(a1 + 0x4120, 0xbdd90e3c, a2, 600, v1);
+    v1 = a1 + 0x4120;
+    v2 = sub_144e6e9f0(a1);
+    sub_141bfda20(v1, 0xbdd90e3c, a2, 600, v2);
     return;
 }

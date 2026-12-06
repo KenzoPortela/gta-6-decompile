@@ -21,7 +21,7 @@ int8_t sub_142fd6a30(uint32_t a1, uint8_t a2, uint128_t a3)
     v1 = (struct s_142fd6a30_32 *)sub_144ecfea0(sub_144d9f7c0(a1));
     v2 = v1->f0x10_32;
     local_38 = *(uint128_t *)v1;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_38, v2, 1,   &v3);
+    sub_144edcc50(&local_38, v2, 1,   &v3);
     return sub_142fd6a90(a1, a2, a3, v3, 1);
 }
 
@@ -54,7 +54,7 @@ int8_t sub_142fd6a90(uint32_t a1, uint8_t a2, float a3, float a4, uint8_t a5)
     v6 = (struct s_142fd6a90_34 *)sub_145033e90(v5);
     v7 = v6->f0x10_32;
     local_78 = *(uint128_t *)v6;
-    ((__regs_t (*)(FD_ANYARGS))sub_144edcc50)(&local_78, v7, 1,   &v8);
+    sub_144edcc50(&local_78, v7, 1,   &v8);
     v9 = a4 - as_f32((uint32_t)v8);
     v10 = as_f32((uint32_t)v_select32x4((uint128_t)(uint32_t)-(int32_t)(0.0f <= v9), 0x40490fdb, u128(0xc0490fdbc0490fdb, 0xc0490fdbc0490fdb)));
     v11 = fmodf(v10 + v9, 6.2831855f);

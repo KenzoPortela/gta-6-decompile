@@ -17,7 +17,7 @@ _Static_assert(sizeof(struct s_142d60f80_3) == 57, "");
 
 struct s_142d60f80_3;
 
-int8_t sub_142d60f80(void *a1, int64_t a2, uint64_t a3, struct s_142d60f80_3 *a4, uint64_t a5);
+void sub_142d60f80(void *a1, int64_t a2, uint64_t a3, struct s_142d60f80_3 *a4, uint64_t a5);
 
 #ifdef __cplusplus
 }

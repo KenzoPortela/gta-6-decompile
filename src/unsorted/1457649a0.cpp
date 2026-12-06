@@ -9,7 +9,7 @@ uint64_t class_146414080::vf168(uint8_t a2)
     struct s_1457649a0_32 *v1;
     uint64_t v2;
 
-    v1 = (struct s_1457649a0_32 *)sub_140e766f0(((struct class_1465f5630 *)(this)));
+    v1 = (struct s_1457649a0_32 *)sub_140e766f0(this);
     if (v1 == NULL) {
         v2 = 0x8451f94f;
     } else if (a2 != 0) {

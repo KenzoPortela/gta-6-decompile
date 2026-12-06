@@ -27,10 +27,10 @@ int32_t sub_145e8c190(struct s_141323950_0 *a1, uint8_t a2, uint8_t a3)
         *(uint8_t *)&local_34[4] = 0;
         *(uint8_t *)&local_34[12] = 1;
         *(uint8_t *)&local_34[5] = a2;
+        v2 = 2 - (uint32_t)a3;
         if (v1->f0x8_8 == 0) {
             sub_1455db994();
         }
-        v2 = 2 - (uint32_t)a3;
     } else {
         *(uint8_t *)&local_34[4] = 0;
         *(uint8_t *)&local_34[12] = 1;

@@ -23,7 +23,7 @@ int8_t sub_14576b330(struct s_14576b330_0 *a1, uint32_t a2, uint32_t a3, uint8_t
     } else if ((uint32_t)v2 <= (uint32_t)v3) {
         return 0;
     }
-    v4 = sub_144dc06d0((uint32_t)v2, *(uint32_u *)&g_14abbef40);
+    v4 = sub_144dc06d0((uint32_t)v2, *(uint32_u *)&g_14abbef40, 7);
     if ((uint32_t)v4 >= a3) {
         v5 = 0;
     } else {

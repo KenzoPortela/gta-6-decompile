@@ -5,25 +5,28 @@
 
 void sub_141a4ea00(void *a1, void *a2, void *a3, int64_t a4, uint64_t a5)
 {
-    int64_t v1, v2, v4;
-    void *v3, *v5;
+    int64_t v1, v3, v5;
+    uint64_t v2;
+    void *v4, *v6;
 
     v1 = a5;
     if (v1 > a4) {
+        v2 = a4 << 5;
         for (;;) {
-            v2 = v1 - a4;
-            v3 = a1 + (a4 << 5);
-            v4 = v2 < a4 ? v2 : a4;
-            v1 = v2 - v4;
-            v5 = v3 + (v4 << 5);
-            a3 = (void *)sub_141a4ea80(a1, v3, v5, a3);
+            v3 = v1 - a4;
+            v4 = a1 + v2;
+            v5 = v3 < a4 ? v3 : a4;
+            v1 = v3 - v5;
+            v6 = v4 + (v5 << 5);
+            a3 = (void *)sub_141a4ea80(a1, v4, v6, a3);
             if (v1 <= a4) {
-                sub_140ee4d50(v5, a2, a3); return;
+                sub_140ee4d50(v6, a2, a3); return;
             }
-            a1 = v5;
+            a1 = v6;
         }
     }
-    sub_140ee4d50(a1, a2, a3); return;
+    v6 = a1;
+    sub_140ee4d50(v6, a2, a3); return;
 }
 
 uint64_t sub_141a4ea80(void *a1, void *a2, void *a3, void *a4)

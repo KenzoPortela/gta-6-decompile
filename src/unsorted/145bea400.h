@@ -54,7 +54,7 @@ void sub_145bea400(void);
 void sub_145bea430(void);
 void sub_145beafb0(struct s_145beafb0_0 *a1, uint32_t a2, uint32_t a3);
 void sub_145beb010(struct s_143d985a0_0 *a1, void *a2, uint64_t a3);
-void *sub_145beb180(struct s_145beb180_0 *a1, void *a2);
+void sub_145beb180(struct s_145beb180_0 *a1, void *a2);
 
 #ifdef __cplusplus
 }

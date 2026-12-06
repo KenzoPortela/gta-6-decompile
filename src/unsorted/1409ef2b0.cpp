@@ -15,7 +15,7 @@
 
 void sub_1409ef2b0(uint32_t a1, struct s_1409ef320_1 *a2, struct s_1409ef470_0 *a3)
 {
-    uint64_t v1;
+    uint64_t v1, v2;
     uint8_t local_88[24];
     uint8_t local_70[48];
     uint8_t local_40[16];
@@ -27,9 +27,10 @@ void sub_1409ef2b0(uint32_t a1, struct s_1409ef320_1 *a2, struct s_1409ef470_0 *
             sub_1409ef470(a3, ((struct s_1409ef5a0_0 *)(local_88)));
             sub_140bfec60(((struct s_140058f30_0 *)(local_40)));
             ((struct class_14655d110 *)((struct class_14655d110 *)local_70))->dtor();
-            if (v1 == 56) break;
             a2 = ((struct s_1402da0c0_55 *)(((char *)((void *)a2)) + 56));
-            v1 = v1 - 56;
+            v2 = v1 - 56;
+            if (v1 == 56) break;
+            v1 = v2;
         }
     }
     return;

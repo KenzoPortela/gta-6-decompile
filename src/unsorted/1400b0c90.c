@@ -6,7 +6,6 @@
 #include "unsorted/1400804c0.h"
 #include "unsorted/140080df0.h"
 #include "unsorted/1400b0a80.h"
-#include "unsorted/1401774e0.h"
 #include "unsorted/140a36880.h"
 #include "unsorted/141a0d7f0.h"
 #include "unsorted/142533dd0.h"
@@ -46,7 +45,7 @@ int32_t sub_1400b0c90(struct class_1461fb5e0 *a1, struct s_1400b0c90_1 *a2)
         } else if ((uint8_t)sub_1450e1330(v2, 189) != 0) {
             v3 = v1;
         } else {
-            v4 = (struct s_1400b0c90_34 *)sub_145226dc0(v1);
+            v4 = (struct s_1400b0c90_34 *)((void * (*)(FD_ANYARGS))sub_145226dc0)(v1, 189);
             if (v4 == NULL) {
                 v3 = v1;
             } else {
@@ -56,7 +55,9 @@ int32_t sub_1400b0c90(struct class_1461fb5e0 *a1, struct s_1400b0c90_1 *a2)
                 } else {
                     v6 = *(ptr_u *)&g_14abb6918;
                     v7 = *(uint32_u *)(v6->f0x28_64 + ((uint64_t)(v5 & 0x1ffff) << 2));
-                    if ((~v7 & v6->f0x30_32) != 0 || (v7 & 0x7fe0000) != (v5 & 0xfffe0000) || v6->f0x0_64 == 0) {
+                    if ((~v7 & v6->f0x30_32) != 0) {
+                        v3 = v1;
+                    } else if ((v7 & 0x7fe0000) != (v5 & 0xfffe0000) || v6->f0x0_64 == 0) {
                         v3 = v1;
                     } else {
                         if ((uint8_t)sub_142533dd0(a1, v1) == 0) {

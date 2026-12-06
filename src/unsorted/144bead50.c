@@ -4,7 +4,7 @@
 #include "unsorted/140001000.h"
 #include "unsorted/140007b80.h"
 #include "unsorted/1401175d0.h"
-#include "unsorted/14079a840.h"
+#include "unsorted/1406b19e0.h"
 #include "unsorted/140aeb590.h"
 #include "unsorted/140e5eee0.h"
 #include "unsorted/141074e60.h"
@@ -19,14 +19,14 @@
 
 void sub_144bead50(struct s_144bead50_0 *a1, void *a2, uint32_t a3)
 {
-    uint64_t v1, v2, v3, v4, v5, v6, v12, v19, v20, v23, v27, v31;
-    struct s_144bead50_32 *v7;
+    struct s_144bead50_32 *v1, *v21;
+    uint64_t v2, v3, v4, v5, v6, v12, v19, v20, v23, v27, v31;
+    struct s_144bead50_33 *v7;
     struct s_145454950_0 *v8;
     void *v9, *v10, *v16, *v35;
     uint32_t v11, v14, v15, v18, v22, v25, v26, v29, v30, v33, v34;
-    struct s_144bead50_33 *v13;
-    struct s_144bead50_34 *v17;
-    struct s_144bead50_35 *v21;
+    struct s_144bead50_34 *v13;
+    struct s_144bead50_35 *v17;
     float v24;
     struct s_144bead50_36 *v28;
     struct s_144bead50_37 *v32;
@@ -34,10 +34,10 @@ void sub_144bead50(struct s_144bead50_0 *a1, void *a2, uint32_t a3)
     uint8_t local_88[16];
     uint8_t local_70[24];
 
-    v1 = sub_140aeb590(0, 32, &g_14abc47d8);
-    *(uint64_u *)a2 = v1;
+    v1 = (struct s_144bead50_32 *)sub_140aeb590(0, 32, &g_14abc47d8);
+    *(ptr_u *)a2 = v1;
     v2 = *(uint64_u *)&g_14abce178;
-    if (((v2 + 0x1fffff >= v1) & (v2 <= v1)) == 1) {
+    if (((v2 + 0x1fffff >= (uint64_t)v1) & (v2 <= (uint64_t)v1)) == 1) {
         v3 = *(uint64_u *)&g_14abce1e8;
         v4 = (uint64_t)a2 - v3;
         if (((v4 > 0xffffff) | ((uint64_t)a2 < v3)) == 0) {
@@ -51,7 +51,7 @@ void sub_144bead50(struct s_144bead50_0 *a1, void *a2, uint32_t a3)
     if (v5 == 0) {
         return;
     }
-    v7 = (struct s_144bead50_32 *)sub_14526e340(local_70);
+    v7 = (struct s_144bead50_33 *)sub_14526e340(local_70);
     if (v7 == NULL) {
         return;
     }
@@ -101,7 +101,7 @@ void sub_144bead50(struct s_144bead50_0 *a1, void *a2, uint32_t a3)
                             v25 = f32_to_i64_trunc(v24 + v24);
                             v23 = (v22 == v25) + v25;
                         }
-                        v21 = (struct s_144bead50_35 *)sub_140aeb590(v22, v23, v21->f0x20_64);
+                        v21 = (struct s_144bead50_32 *)sub_140aeb590(v22, v23, v21->f0x20_64);
                         sub_1410752f0(v21, *(uint64_u *)a2);
                     }
                     sub_140e5eee0(v21, local_98);
@@ -146,7 +146,11 @@ void sub_144bead50(struct s_144bead50_0 *a1, void *a2, uint32_t a3)
                 return;
             }
             v33 = *(uint32_u *)(v32->f0x28_64 + (v27 << 2));
-            if (((v33 >> 17) & 0x3ff) != v26 >> 22 || (v34 = v32->f0x30_32, (v33 & v34) != v34)) {
+            if (((v33 >> 17) & 0x3ff) != v26 >> 22) {
+                return;
+            }
+            v34 = v32->f0x30_32;
+            if ((v33 & v34) != v34) {
                 return;
             }
             v35 = (void *)v32->f0x0_64;

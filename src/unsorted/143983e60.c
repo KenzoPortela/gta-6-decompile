@@ -6,20 +6,21 @@
 
 void sub_143983e60(struct s_143983e60_0 *a1)
 {
-    uint64_t v1;
-    uint32_t v2;
-    void *v3;
+    void *v1, *v4;
+    uint64_t v2;
+    uint32_t v3;
 
     if (a1->f0x4_32 != 0) {
-        v1 = 0;
+        v1 = (void *)a1 + 32;
+        v2 = 0;
         do {
-            v2 = a1->f0x1c_32;
-            v3 = (void *)a1 + 32 + ((uint64_t)v2 << 4);
-            a1->f0x1c_32 = v2 + 1;
-            sub_1452f06f0(v3);
-            sub_1402d9100(v3, *(uint32_u *)((void *)a1 + (v1 << 2) + 8), a1->f0x60_32, 0, 0xffff);
-            v1 = v1 + 1;
-        } while (v1 < a1->f0x4_32);
+            v3 = a1->f0x1c_32;
+            v4 = v1 + ((uint64_t)v3 << 4);
+            a1->f0x1c_32 = v3 + 1;
+            sub_1452f06f0(v4);
+            sub_1402d9100(v4, *(uint32_u *)((void *)a1 + (v2 << 2) + 8), a1->f0x60_32, 0, 0xffff);
+            v2 = v2 + 1;
+        } while (v2 < a1->f0x4_32);
     }
     return;
 }

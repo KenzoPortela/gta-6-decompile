@@ -35,7 +35,7 @@ int32_t sub_145b26f70(struct s_141ad1930_0 *a1, uint32_t a2)
         v4 = 687;
         v5 = 0xc10cc62;
     } else {
-        if ((uint8_t)VCALL(v1, 6)(v1)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 6))(v1)   == 0) {
             return v1->f0x10_32;
         }
         v2 = (struct s_1457d1ec0_0 *)&g_146ddf668;

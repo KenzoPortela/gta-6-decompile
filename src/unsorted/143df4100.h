@@ -28,10 +28,10 @@ struct s_143df4160_0;
 struct s_143df4190_0;
 
 uint64_t sub_143df4100(void *a1, uint32_t a2);
-void sub_143df4110(struct s_143df4110_0 *a1);
+int32_t sub_143df4110(struct s_143df4110_0 *a1);
 uint64_t sub_143df4140(void *a1, uint64_t a2);
-void sub_143df4160(struct s_143df4160_0 *a1);
-void sub_143df4190(struct s_143df4190_0 *a1);
+uint64_t sub_143df4160(struct s_143df4160_0 *a1);
+int32_t sub_143df4190(struct s_143df4190_0 *a1);
 
 #ifdef __cplusplus
 }

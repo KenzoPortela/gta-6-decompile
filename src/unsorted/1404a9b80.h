@@ -10,7 +10,8 @@ extern "C" {
 #define s_1404a9b80_33 s_140031a00_38
 #define s_1404a9b80_38 s_1404a9b80_37
 #define s_1404a9b80_39 s_140003a10_33
-#define s_1404a9b80_43 s_1404a9b80_42
+#define s_1404a9b80_42 s_14013a8c0_35
+#define s_1404a9b80_43 s_14013a8c0_35
 #define s_1404a9b80_44 s_140003a10_33
 #define s_1404a9b80_45 s_140003a10_33
 #define s_1404a9b80_46 s_140003a10_33
@@ -59,7 +60,7 @@ _Static_assert(sizeof(struct class_1463fa3a0) == 8, "");
     };
 struct class_1466d1840 { union { struct class_1466d1840_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1466d1840 
 #ifdef __cplusplus
-struct class_1466d1840 * ctor(); struct class_1466d1840 * ctor_2(); void vf7(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5); void vf8();
+int32_t vf7(uint64_t a2, uint64_t a3, uint64_t a4, uint64_t a5); int32_t vf8(); struct class_1466d1840 * ctor(); struct class_1466d1840 * ctor_2();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1466d1840) == 80, "");
@@ -103,34 +104,6 @@ struct s_1404a9b80_37 {
     uint16_t f0x12378_16;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_1404a9b80_37) == 74618, "");
-struct s_1404a9b80_42 {
-    union {
-        struct __attribute__((packed)) {
-            uint8_t _pad_0x0[8];
-            uint8_t f0x8_8;
-            uint8_t _pad_0x9[74583];
-            uint64_t f0x12360_64;
-            uint32_t f0x12368_32;
-            uint8_t f0x1236c_8;
-            uint8_t _pad_0x1236d[1];
-            uint16_t f0x1236e_16;
-            uint8_t _pad_0x12370[8];
-            uint16_t f0x12378_16;
-            uint8_t _pad_0x1237a[110];
-            uint32_t f0x123e8_32;
-            uint8_t f0x123ec_8;
-            uint8_t _pad_0x123ed[1];
-            uint16_t f0x123ee_16;
-            uint8_t _pad_0x123f0[304];
-            uint64_t f0x12520_64;
-        };
-        struct __attribute__((packed)) {
-            uint8_t _pad1_0x0[75042];
-            uint8_t f0x12522_8;
-        };
-    };
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_1404a9b80_42) == 75048, "");
 #define s_1404a9b80_2 class_1466d0cb0
 
 struct class_1466d1840;

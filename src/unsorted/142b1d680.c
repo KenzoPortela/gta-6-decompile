@@ -39,10 +39,13 @@ uint64_t sub_142b1d6c0(uint32_t a1)
         return 0;
     }
     v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)v1 << 2));
-    if (((v3 >> 17) & 0x3ff) == a1 >> 22 && (v4 = v2->f0x30_32, (v3 & v4) == v4)) {
-        v5 = (void *)v2->f0x0_64;
-        if (v5 != NULL) {
-            return sub_14074ba60(*(uint32_u *)(v5 + v1 * v2->f0x8_32 + 156));
+    if (((v3 >> 17) & 0x3ff) == a1 >> 22) {
+        v4 = v2->f0x30_32;
+        if ((v3 & v4) == v4) {
+            v5 = (void *)v2->f0x0_64;
+            if (v5 != NULL) {
+                return sub_14074ba60(*(uint32_u *)(v5 + v1 * v2->f0x8_32 + 156));
+            }
         }
     }
     return 0;

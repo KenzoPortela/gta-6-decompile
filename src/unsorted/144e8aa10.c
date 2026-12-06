@@ -3,10 +3,10 @@
 #include "unsorted/144e8aa10.h"
 #include "unsorted/140004430.h"
 
-void sub_144e8aa10(struct s_144e8aa10_0 *a1)
+uint64_t sub_144e8aa10(struct s_144e8aa10_0 *a1)
 {
-    void *v1, *v7, *v8, *v9, *v10;
-    uint64_t v2, v3, v4, v5;
+    void *v1, *v7, *v8, *v9, *v11, *v12;
+    uint64_t v2, v3, v4, v5, v10;
     bool v6;
 
     v1 = (void *)a1 + 64;
@@ -44,11 +44,12 @@ void sub_144e8aa10(struct s_144e8aa10_0 *a1)
             } while (v4 < v5);
         }
         if (v5 <= 0xfffffffffffffc7f) {
+            v10 = (uint64_t)a1 + 0x7440;
             do {
-                v10 = (void *)(v5 + 64);
+                v11 = (void *)(v5 + 64);
                 __unknown("unlifted clzero",   v5);
-                v5 = (uint64_t)v10;
-            } while (v5 < (uint64_t)a1 + 0x7440);
+                v5 = (uint64_t)v11;
+            } while (v5 < v10);
         }
     } else {
         do {
@@ -67,14 +68,15 @@ void sub_144e8aa10(struct s_144e8aa10_0 *a1)
             __unknown("unlifted clzero",   v4);
             v4 = v4 + 64;
         } while (v4 < v5);
+        v12 = (void *)a1 + 0x7440;
         do {
             __unknown("unlifted clzero",   v5);
             v5 = v5 + 64;
-        } while (v5 < (uint64_t)a1 + 0x7440);
+        } while (v5 < (uint64_t)v12);
     }
     *(v256_t *)((void *)a1 + 0xda40) = v256(0, 0, 0, 0);
     *(v256_t *)((void *)a1 + 0xdac0) = v256(0, 0, 0, 0);
     sfence();
     a1->f0x20_64 = 0xffffffffff;
-    return;
+    return 0xffffffffff;
 }

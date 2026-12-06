@@ -226,7 +226,7 @@ void *class_14663cdd0__vf63(struct class_14663cdd0 *self, void *a2, void *a3)
         if (v10 != (uint64_t)class_14663cdd0__vf18) {
             ((fn_t)v10)(self, 0.0, class_14663cdd0__vf18);
         } else {
-            class_14663cdd0__vf18(self);
+            class_14663cdd0__vf18(self, 224);
         }
         v11 = *(uint64_u *)(v9->f0x0_64 + 56);
         if (v11 != (uint64_t)class_146636f80__vf7) {

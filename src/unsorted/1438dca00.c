@@ -60,7 +60,7 @@ int32_t sub_1438dca00(struct s_1438dca00_0 *a1, struct class_14651ccc0 *a2, uint
         if (v5 != 2) {
             v6 = v5;
         } else {
-            if ((uint8_t)VCALL(a1, 22)(a1, v4)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a1, 22))(a1, v4)   != 0) {
                 v7 = (struct s_1438dca00_35 *)a1->f0x170_64;
                 if (v7 != NULL && (v7->f0x51a_8 & 1) != 0) {
                     return 0;
@@ -140,7 +140,7 @@ int32_t sub_1438dca00(struct s_1438dca00_0 *a1, struct class_14651ccc0 *a2, uint
     }
     v19 = a2->vt->vf7(a2, a3, 1, 0, 0);
     v20 = (void *)a2->f0x8_64;
-    if (as_f32((uint32_t)VCALL(v20, 6)(v20)) * 0.1f > as_f32((uint32_t)v19)) {
+    if (as_f32(((uint32_t (*)(FD_ANYARGS))VCALL(v20, 6))(v20)) * 0.1f > as_f32((uint32_t)v19)) {
         return 0;
     }
     v21 = v1->f0x9c_32;

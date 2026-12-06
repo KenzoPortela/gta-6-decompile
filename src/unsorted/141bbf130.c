@@ -28,7 +28,7 @@ int32_t sub_141bbf140(struct s_141bbf140_0 *a1, void *a2, uint32_t a3, uint8_t a
     uint64_t v4, v8, v9, v12;
     struct s_1457d1ec0_0 *v6;
     int64_t v7;
-    uint32_t v13, v14, v15;
+    uint32_t v13, v14, v15, v17;
     bool v16;
 
     v1 = a5;
@@ -62,7 +62,7 @@ int32_t sub_141bbf140(struct s_141bbf140_0 *a1, void *a2, uint32_t a3, uint8_t a
         if (v10 == 6) {
             if (a4 == 0) {
                 if ((uint8_t)sub_1441df830((void *)a1 + 296, a2, v4) == 0) {
-                    ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4b68, 4, __noarg, 1549, 0xf9689245, 3, a3);
+                    sub_1402675a0(&g_146cb4b68, 4, __noarg, 1549, 0xf9689245, 3, a3);
                     v6 = (struct s_1457d1ec0_0 *)&g_146cb4b68;
                     v7 = 1;
                     v8 = 1549;
@@ -86,12 +86,12 @@ int32_t sub_141bbf140(struct s_141bbf140_0 *a1, void *a2, uint32_t a3, uint8_t a
                 return v13;
             }
             v14 = (uint32_t)GetLastError();
-            ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4b68, 4, __noarg, 1567, 0x9ccfc896, 5, v14);
+            sub_1402675a0(&g_146cb4b68, 4, __noarg, 1567, 0x9ccfc896, 5, v14);
             a1->f0xec_8 = 1;
             sub_144d9dab0(v3);
             return v13;
         }
-        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146cb4b68, 4, __noarg, 1536, 0x9085998c, 34, v10, 6);
+        sub_1402675a0(&g_146cb4b68, 4, __noarg, 1536, 0x9085998c, 34, v10, 6);
         v6 = (struct s_1457d1ec0_0 *)&g_146cb4b68;
         v7 = 1;
         v8 = 1536;
@@ -101,11 +101,11 @@ L_b15:
     sub_1457d1ec0(v6, v7, v8, v9);
     sub_1417cb1f0(a1);
     v2->f0x4_32 = 0xffffffff;
-    v15 = v2->f0x0_32;
+    v15 = atomic_cas32((uint64_t)v2, 1, 2);
     v16 = v15 == 1;
-    v2->f0x0_32 = v16 ? 2 : v15;
+    v17 = v16 ? 1 : (uint64_t)v15;
     if (v15 != 1) {
-        ((uint64_t (*)(FD_ANYARGS))sub_1402675a0)(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, (uint32_t)(v16 ? 1 : (uint64_t)v15));
+        sub_1402675a0(&g_146dd5b58, 1, __noarg, 133, 0x2ac1ef23, 3, v17);
     }
     v13 = 0;
     sub_144d9dab0(v3);

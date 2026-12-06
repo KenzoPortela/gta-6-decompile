@@ -7,5 +7,5 @@
 int8_t class_146677800::vf19(int32_t a2)
 {
     sub_14003a6f0(this, (uint32_t)a2);
-    return *(uint8_t *)(((char *)((void *)this)) + (int64_t)a2 * 24 + 80) & 3;
+    return *(uint8_t *)((void *)this + (int64_t)a2 * 24 + 80) & 3;
 }

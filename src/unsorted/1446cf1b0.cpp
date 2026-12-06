@@ -3,7 +3,7 @@
 #include "unsorted/1446cf1b0.h"
 #include "unsorted/140b268c0.h"
 
-void class_146669e00::vf95()
+int8_t class_146669e00::vf95()
 {
     uint8_t v1;
 
@@ -12,5 +12,5 @@ void class_146669e00::vf95()
         this->f0x144_8 = v1;
         this->f0x118_8 = 1;
     }
-    return;
+    return v1;
 }

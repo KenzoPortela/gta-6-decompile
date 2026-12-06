@@ -32,6 +32,8 @@ struct class_14659e760;
 struct s_140a9d040_1;
 struct s_140003fc0_0;
 
+extern const uint8_t g_1467625e0[];
+
 void sub_140a9cfd0(struct s_140a9cfd0_0 *a1, void *a2);
 void sub_140a9d040(struct s_1404e60b0_3 *a1, struct s_140a9d040_1 *a2, uint8_t a3);
 uint128_t sub_140a9d0a0(struct s_1404e60b0_3 *a1, struct s_140a9d0a0_1 *a2, uint8_t a3);

@@ -17,6 +17,7 @@ int32_t sub_140bb6790(struct s_140bb6860_0 *a1, uint32_t a2, struct s_14513ccb0_
 {
     struct s_1404a78e0_0 *v1;
     uint64_t v2, v3, v4;
+    uint32_t v5;
     uint8_t local_3c8[890];
     uint8_t local_4e[38];
 
@@ -38,8 +39,9 @@ int32_t sub_140bb6790(struct s_140bb6860_0 *a1, uint32_t a2, struct s_14513ccb0_
     if (a3 != NULL) {
         sub_14513ccb0(a3, v1);
     }
+    v5 = (v2 & 0xffffffffffffff00) | (uint8_t)(v1 != NULL);
     sub_144de1380(local_4e);
-    return (v2 & 0xffffffffffffff00) | (uint8_t)(v1 != NULL);
+    return v5;
 }
 
 void *sub_140bb6860(struct s_140bb6860_0 *a1, uint32_t a2, uint64_t a3)

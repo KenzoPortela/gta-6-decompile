@@ -15,7 +15,7 @@ int8_t class_146319c70::vf17()
     }
     if (this->f0x1e_8 == 1) {
         v2 = this->f0x14_32;
-        this->f0x1c_16 = f32_to_i32_trunc(*(float_u *)sub_141a326f0(((struct s_1455aabc0_0 *)(*(uint64_u *)&g_14999abf0)), v2 != 0 ? v2 : 0xe21d2ebd) * 1000.0f);
+        this->f0x1c_16 = f32_to_i32_trunc(*(float_u *)sub_141a326f0(*(uint64_u *)&g_14999abf0, v2 != 0 ? v2 : 0xe21d2ebd) * 1000.0f);
     }
     return this->f0x8_64 != 0;
 }

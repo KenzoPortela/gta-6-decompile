@@ -25,8 +25,10 @@ void sub_145168680(struct s_145168680_0 *a1, uint32_t a2)
         v2 = *(ptr_u *)&g_14abb6918;
         v3 = *(uint32_u *)(v2->f0x28_64 + ((uint64_t)(v1 & 0x1ffff) << 2));
         if ((~v3 & v2->f0x30_32) == 0) {
-            if ((v3 & 0x7fe0000) == (v1 & 0xfffe0000) && v2->f0x0_64 != 0) {
-                return;
+            if ((v3 & 0x7fe0000) == (v1 & 0xfffe0000)) {
+                if (v2->f0x0_64 != 0) {
+                    return;
+                }
             }
         }
     }

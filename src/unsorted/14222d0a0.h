@@ -350,10 +350,10 @@ extern uint8_t g_147bc4a00[];
 extern uint32_t g_147bc4bd8;
 
 void sub_14222d0a0(void);
-uint64_t sub_14222d330(void *a1, uint64_t a2);
+uint64_t sub_14222d330(void *a1);
 void sub_14222d340(struct s_14222d340_0 *a1, struct s_14222d340_1 *a2);
 uint64_t sub_14222d390(uint32_t a1);
-void sub_14222d3b0(void);
+uint64_t sub_14222d3b0(void);
 
 #ifdef __cplusplus
 }

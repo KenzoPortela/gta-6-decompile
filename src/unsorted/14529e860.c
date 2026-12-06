@@ -35,7 +35,11 @@ int8_t sub_14529e860(struct s_14529e860_0 *a1, struct s_14529e860_1 *a2)
             return 0;
         }
         v6 = *(uint32_u *)(v5->f0x28_64 + (v4 << 2));
-        if (((v6 >> 17) & 0x3ff) != v3 >> 22 || (v7 = v5->f0x30_32, (v6 & v7) != v7)) {
+        if (((v6 >> 17) & 0x3ff) != v3 >> 22) {
+            return 0;
+        }
+        v7 = v5->f0x30_32;
+        if ((v6 & v7) != v7) {
             return 0;
         }
         v2 = (struct s_14529e860_33 *)((uint32_t)v4 * v5->f0x8_32 + v5->f0x0_64);

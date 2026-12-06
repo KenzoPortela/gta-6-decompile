@@ -13,7 +13,7 @@ struct class_1465e7920 *class_1465e7920::vf1()
     ((struct class_1465e7920 *)(v1))->ctor();
     v1->f0x8_64 = this->f0x8_64;
     v1->f0x10_32 = this->f0x10_32;
-    *(uint128_t *)(((char *)((void *)v1)) + 32) = *(uint128_t *)(((char *)((void *)this)) + 32);
-    *(uint128_t *)(((char *)((void *)v1)) + 48) = *(uint128_t *)(((char *)((void *)this)) + 48);
+    *(uint128_t *)((void *)v1 + 32) = *(uint128_t *)((void *)this + 32);
+    *(uint128_t *)((void *)v1 + 48) = *(uint128_t *)((void *)this + 48);
     return v1;
 }

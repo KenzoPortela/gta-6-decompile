@@ -42,7 +42,7 @@ float sub_140458040(struct s_140458040_0 *a1, uint8_t a2, uint64_t a3)
                 if (v6 == NULL || v6->f0x10e8_64 == 0) {
                     v5 = 0;
                 } else {
-                    ((uint64_t (*)(FD_ANYARGS))sub_1405e2e60)(v4, v3, (a3 & 0xffffffffffffff00) | 1, 0,   &v5);
+                    ((void (*)(FD_ANYARGS))sub_1405e2e60)(v4, v3, (a3 & 0xffffffffffffff00) | 1, 0,   &v5);
                 }
             }
             if (v1) {

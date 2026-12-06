@@ -38,7 +38,7 @@ struct s_1403559d0_0;
 struct s_144e70d80_3;
 
 int32_t sub_144e70940(struct s_144e70940_0 *a1, uint64_t a2);
-uint64_t sub_144e70cc0(void);
+void sub_144e70cc0(void);
 float sub_144e70d40(void *a1);
 void sub_144e70d80(struct s_144e70d80_0 *a1, void *a2, void *a3, struct s_144e70d80_3 *a4);
 int8_t sub_144e70f20(uint32_t a1, uint8_t a2);

@@ -6,7 +6,7 @@
 #include "unsorted/140b57090.h"
 #include "unsorted/140d078b0.h"
 
-void sub_1459727e0(uint64_t a1, struct s_1459727e0_1 *a2, struct s_1459727e0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6)
+uint64_t sub_1459727e0(uint64_t a1, struct s_1459727e0_1 *a2, struct s_1459727e0_2 *a3, uint64_t a4, uint64_t a5, uint64_t a6)
 {
     struct s_1459727e0_35 *v1;
     struct s_1459727e0_32 *v2;
@@ -26,23 +26,23 @@ void sub_1459727e0(uint64_t a1, struct s_1459727e0_1 *a2, struct s_1459727e0_2 *
     v5 = (struct s_1459727e0_33 *)a3->f0x10_64;
     *(uint32_u *)v4 = *(uint32_u *)v4 + 1;
     if (a2->f0xb8_8 == 0) {
-        sub_145972860(v5->f0x88_64, v2->f0x0_64);
+        v4 = (void *)sub_145972860(v5->f0x88_64, v2->f0x0_64);
         a2 = (struct s_1459727e0_1 *)__clobbered_rdx;
     }
     v6 = v2->f0x18_32;
     v2->f0x18_32 = v6 - 1;
     if (v6 == 1) {
-        sub_140d0a190(v2, a2); return;
+        return sub_140d0a190(v2, a2);
     }
-    return;
+    return (uint64_t)v4;
 }
 
-void sub_145972860(void *a1, void *a2)
+uint64_t sub_145972860(void *a1, void *a2)
 {
     uint64_t v1;
 
     v1 = sub_145972890(a2);
-    VCALL(a1, 17)(a1, (uint32_t)v1); return;
+    return VCALL(a1, 17)(a1, (uint32_t)v1);
 }
 
 int32_t sub_145972890(void *a1)

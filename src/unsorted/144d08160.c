@@ -3,7 +3,7 @@
 #include "unsorted/144d08160.h"
 #include "unsorted/144d19420.h"
 
-void sub_144d08160(uint64_t a1, uint64_t a2, struct s_144d08160_2 *a3)
+uint64_t sub_144d08160(uint64_t a1, uint64_t a2, struct s_144d08160_2 *a3)
 {
-    sub_144d19420(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(a3->f0x10_64 + 40) + 152) + 56)); return;
+    return sub_144d19420(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)(a3->f0x10_64 + 40) + 152) + 56));
 }

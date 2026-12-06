@@ -10,7 +10,7 @@
 #include "unsorted/14546c910.h"
 #include "unsorted/14572a9b0.h"
 
-void sub_14572a930(struct class_1466a7c90 *a1, struct s_14572a930_1 *a2, uint64_t a3, uint32_t a4)
+void sub_14572a930(struct class_1466a7c90 *a1, struct s_14572a930_1 *a2, uint8_t a3, uint32_t a4)
 {
     uint32_t v1;
     struct s_14572a930_33 *v2;
@@ -18,7 +18,7 @@ void sub_14572a930(struct class_1466a7c90 *a1, struct s_14572a930_1 *a2, uint64_
 
     sub_144ecf9d0(a1);
     v1 = a2->f0x9c_32;
-    if ((uint8_t)sub_14572a9b0(v1, 563, __noarg, a4) == 0) {
+    if ((uint8_t)sub_14572a9b0(v1, 563, a3, a4) == 0) {
         sub_144ecf9b0(); return;
     }
     v2 = (struct s_14572a930_33 *)sub_1408a3b20(*(uint64_u *)(sub_144fe39f0(v1) + 144), 563);

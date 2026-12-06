@@ -20,7 +20,7 @@ void sub_140435750(void *a1, void *a2, int32_t a3)
         v2 = *(uint32_u *)(a2 + (v1 << 2));
         rbp = (rbp & 0xffffffffffff0000) | 0xffff;
         if ((~v2 & 0x1ffff) == 0) goto continue_b4;
-        if (__builtin_expect(!!((uint8_t)sub_1404357c0(v2, &local_34) != 0), 0)) {
+        if ((uint8_t)sub_1404357c0(v2, &local_34) != 0) {
             rbp = local_34;
         }
     continue_b4:
@@ -40,7 +40,7 @@ int8_t sub_1404357c0(uint32_t a1, void *a2)
 
     if ((a1 & 0x3e0000) == 0x60000) {
         v1 = *(uint16_u *)(*(uint64_u *)&g_14abbeed8 + ((uint64_t)((a1 & 0x1ffff) * *(uint32_u *)&g_14abbeecc + 21) << 1));
-        if (__builtin_expect(!!(v1 != 0xffff), 0)) {
+        if (v1 != 0xffff) {
             v2 = *(ptr_u *)&g_14abbeee8;
             v3 = v2->f0x150_64;
             if (v3 != 0) {

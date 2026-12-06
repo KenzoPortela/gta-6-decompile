@@ -27,7 +27,7 @@ struct class_14620e300 { union { struct class_14620e300_vtbl *vt; uint64_t f0x0_
 struct class_14620e300 * ctor(); struct class_14620e300 * ctor_2(void *a2); struct class_14620e300 * vf13();
 #endif
 } __attribute__((packed));
-_Static_assert(sizeof(struct class_14620e300) == 1040, "");
+_Static_assert(sizeof(struct class_14620e300) == 1640, "");
 #define s_1426e76a0_32 class_146628a10
 
 struct class_14620e300;

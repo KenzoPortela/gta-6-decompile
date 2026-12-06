@@ -23,7 +23,7 @@ void class_14639aa60::sub_1453d2df0(uint8_t a2)
     v2 = (void *)this->f0xc0_64;
     v3 = 0;
     for (;;) {
-        v4 = ((struct s_1453d2df0_32 *)(*(ptr_u *)(((char *)(v2)) + (v3 << 3))));
+        v4 = *(ptr_u *)(v2 + (v3 << 3));
         if (v4 != NULL) break;
         v3 = v3 + 1;
         if ((uint32_t)v1 == v3) {
@@ -31,7 +31,7 @@ void class_14639aa60::sub_1453d2df0(uint8_t a2)
         }
     }
     do {
-        sub_1452db2e0(((struct s_14242bfd0_0 *)(((char *)((void *)v4)) + 8)), 0);
+        sub_1452db2e0((void *)v4 + 8, 0);
         v4 = (struct s_1453d2df0_32 *)v4->f0x30_64;
         if (v4 != NULL) continue;
         v5 = this->f0xc8_32;
@@ -40,7 +40,7 @@ void class_14639aa60::sub_1453d2df0(uint8_t a2)
         v7 = (void *)this->f0xc0_64;
         v8 = (int64_t)v6 + 1;
         for (;;) {
-            v4 = ((struct s_1453d2df0_32 *)(*(ptr_u *)(((char *)(v7)) + (v8 << 3) - 8)));
+            v4 = *(ptr_u *)(v7 + (v8 << 3) - 8);
             if (v4 != NULL) break;
             if (v8 < v5) {
                 v8 = v8 + 1;

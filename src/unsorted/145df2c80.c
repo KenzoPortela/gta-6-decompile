@@ -24,8 +24,7 @@ void sub_145df2c80(uint8_t a1, struct s_145df2c80_1 *a2)
         }
         v1 = (uint32_t)a1 << 5;
         v2 = v1 + (uint64_t)g_149a4c2d0;
-        v3 = a2->f0x20_64;
-        a2->f0x20_64 = v3 == 0 ? v2 : v3;
+        v3 = atomic_cas64((uint64_t)&a2->f0x20_64, 0, v2);
         if (-v3 != 0) {
             sub_144d9dab0(&g_149a48550); return;
         }

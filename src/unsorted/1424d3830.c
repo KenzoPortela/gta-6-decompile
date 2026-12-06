@@ -6,14 +6,15 @@
 void sub_1424d3830(struct s_1424d3830_0 *a1)
 {
     struct s_1424d3830_32 *v1;
-    uint64_t v2;
+    uint16_t v2, v4;
+    uint64_t v3;
 
     v1 = (struct s_1424d3830_32 *)a1->f0x40_64;
     if (v1 != NULL) {
-        v1->f0x120_16 = v1->f0x120_16 - 1;
+        v2 = atomic_add16((uint64_t)&v1->f0x120_16, 0xffff);
         if (a1->f0x30_32 == 2) {
-            v2 = a1->f0x40_64 + 290;
-            *(uint16_u *)v2 = *(uint16_u *)v2 - 1;
+            v3 = a1->f0x40_64 + 290;
+            v4 = atomic_add16(v3, 0xffff);
         }
         a1->f0x40_64 = 0;
         a1->f0x48_8 = 0;

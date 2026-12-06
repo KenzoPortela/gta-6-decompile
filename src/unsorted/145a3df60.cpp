@@ -16,7 +16,7 @@ struct class_14632df70 *class_14632df70::ctor()
 {
     ((struct class_1463258e0 *)((struct class_1463258e0 *)this))->ctor();
     this->f0x28_32 = 0;
-    *(uint128_u *)(((char *)((void *)this)) + 48) = 0;
-    this->vt = ((struct class_14632df70_vtbl *)((void *)&g_14632df70));
+    *(uint128_u *)((void *)this + 48) = 0;
+    this->vt = (void *)&g_14632df70;
     return this;
 }

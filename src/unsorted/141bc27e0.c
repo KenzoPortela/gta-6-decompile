@@ -8,7 +8,7 @@
 #include "unsorted/140080b90.h"
 #include "unsorted/140af8330.h"
 #include "unsorted/1411c99f0.h"
-#include "unsorted/14139f5f0.h"
+#include "unsorted/14139edb0.h"
 #include "unsorted/144d9a260.h"
 #include "unsorted/144ef6110.h"
 #include "unsorted/144ef6310.h"
@@ -43,7 +43,7 @@ void sub_141bc27e0(struct s_141bc27e0_0 *a1)
     return;
 }
 
-void sub_141bc28b0(struct s_141bc28e0_0 *a1, struct s_141bc28b0_1 *a2)
+int32_t sub_141bc28b0(struct s_141bc28e0_0 *a1, struct s_141bc28b0_1 *a2)
 {
     uint32_t v1;
     uint32_t local_14;
@@ -54,7 +54,7 @@ void sub_141bc28b0(struct s_141bc28e0_0 *a1, struct s_141bc28b0_1 *a2)
     if (a2->f0x10_32 != v1) {
         a2->f0x10_32 = v1;
     }
-    return;
+    return v1;
 }
 
 void sub_141bc28e0(struct s_141bc28e0_0 *a1, void *a2)

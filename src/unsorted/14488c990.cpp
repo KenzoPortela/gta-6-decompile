@@ -23,5 +23,5 @@ void class_1466845e0::vf41()
         v1 = v3;
         v2 = (__clobbered_r8 & 0xffffffffffffff00) | 1;
     }
-    sub_140249260(((struct s_140049600_0 *)(this)), v1, v2); return;
+    sub_140249260(this, v1, v2); return;
 }

@@ -14,11 +14,11 @@ uint64_t class_1463b57f0::vf91()
     struct s_1412eb360_1 *v2;
     struct s_141fed6c0_32 *v3;
 
-    if ((uint8_t)this->vt->vf83(this)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))this->vt->vf83)(this)   != 0) {
         v1 = 0xef2bb017;
     } else {
         v2 = (struct s_1412eb360_1 *)this->f0x28_64;
-        v3 = (struct s_141fed6c0_32 *)sub_14134cfa0(((struct class_1463b5c60 *)(this)), 0);
+        v3 = (struct s_141fed6c0_32 *)sub_14134cfa0(this, 0);
         if (v3 != NULL && v3->f0x30_8 == 4) {
             if (sub_144eaa5a0(v3->f0x9c_32) != 0) {
                 return 0;

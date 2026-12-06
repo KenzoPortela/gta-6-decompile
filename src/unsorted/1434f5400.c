@@ -3,9 +3,9 @@
 #include "unsorted/1434f5400.h"
 #include "unsorted/140005a50.h"
 
-float sub_1434f5400(struct s_1434f5400_0 *a1, void *a2, void *a3)
+void sub_1434f5400(struct s_1434f5400_0 *a1, void *a2, void *a3)
 {
-    uint128_t v1, v2, v3, v7, v8, v9, v10, v11;
+    uint128_t v1, v2, v3, v7, v8, v9, v10;
     void *v4, *v5;
     uint32_t v6;
 
@@ -20,7 +20,6 @@ float sub_1434f5400(struct s_1434f5400_0 *a1, void *a2, void *a3)
     v8 = (uint32_t)as_u128(sinf(v6));
     v9 = (uint32_t)v7;
     v10 = v_fmuladd32x4(0, *(uint128_u *)v5, v_fneg32x4(v_fmuladd32x4(v_fneg32x4(v_shuffle32x4(v9, v9, 0, 0, 0, 0)), *(uint128_u *)v4, v_fmul32x4(v_shuffle32x4(v8, v8, 0, 0, 0, 0), *(uint128_u *)a3))));
-    v11 = atan2f(v10 ^ u128(0x8000000080000000, 0x8000000080000000), v_shuffle32x4(v10, v10, 1, 1, 3, 3));
-    *(uint32_u *)a2 = v11;
-    return as_f32((uint32_t)v11);
+    *(uint32_u *)a2 = (uint32_t)as_u128(atan2f(v10 ^ u128(0x8000000080000000, 0x8000000080000000), v_shuffle32x4(v10, v10, 1, 1, 3, 3)));
+    return;
 }

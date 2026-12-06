@@ -41,7 +41,7 @@ struct s_140005030_32;
 extern uint32_t g_147c21ad0;
 extern uint64_t g_14abcc598;
 
-void class_1461ced80__vf20(struct class_1461ced80 *self, uint32_t a2, struct s_14003c490_2 *a3);
+uint64_t class_1461ced80__vf20(struct class_1461ced80 *self, uint32_t a2, struct s_14003c490_2 *a3);
 
 #ifdef __cplusplus
 }

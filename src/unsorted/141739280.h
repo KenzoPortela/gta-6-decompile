@@ -3,10 +3,11 @@
 extern "C" {
 #endif
 #include "fd_prelude.h"
+#define s_141739280_32 s_140a60400_0
 #define s_141739280_33 s_140001440_32
 #define s_141739390_32 s_1400763f0_34
 #define s_1417393e0_1 s_1415846a0_0
-#define s_1401ef860_0 s_1401ea720_1
+#define s_140a60480_0 s_140a60400_0
 #define s_140a96670_0 s_140551590_0
 
 struct s_141739280_0 {
@@ -28,11 +29,9 @@ struct s_141739280_0 {
     };
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141739280_0) == 1336, "");
-#define s_141739280_32 class_1463c04f0
 
-struct s_1401ea720_1;
-#define s_140a60480_0 class_1463c04f0
-struct class_1463c04f0;
+struct s_1401ef860_0;
+struct s_140a60400_0;
 struct s_140551590_0;
 struct s_141739280_0;
 struct s_1415846a0_0;

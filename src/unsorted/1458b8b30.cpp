@@ -3,13 +3,13 @@
 #include "unsorted/1458b8b30.h"
 #include "unsorted/140df2510.h"
 
-void class_14647ab10::vf11()
+struct s_1458b8b30_16 *class_14647ab10::vf11()
 {
-    struct s_1458b8b30_32 *v1;
+    struct s_1458b8b30_16 *v1;
     bool v2;
     uint32_t v3, v4, v5;
 
-    v1 = (struct s_1458b8b30_32 *)this->f0xf0_64;
+    v1 = (struct s_1458b8b30_16 *)this->f0xf0_64;
     v2 = ((v1->f0x1c_8 | v1->f0x1d_8) & 1) != 0;
     if (v2) {
         v3 = v1->f0x8_32;
@@ -31,5 +31,5 @@ void class_14647ab10::vf11()
         v5 = 0;
     }
     this->f0xe4_32 = v5;
-    return;
+    return v1;
 }

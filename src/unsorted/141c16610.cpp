@@ -13,7 +13,7 @@ struct class_1463d5c40 *class_1463d5c40::ctor()
     uint64_t v1, v2;
 
     ((struct class_1463d3850 *)((struct class_1463d3850 *)this))->ctor();
-    this->vt = ((struct class_1463d5c40_vtbl *)((void *)&g_1463d5c40));
+    this->vt = (void *)&g_1463d5c40;
     this->f0x30_64 = 0;
     this->f0x38_32 = 0;
     if (*(uint8_t *)(*(uint64_u *)(*(uint64_t __seg_gs *)0x58 + ((uint64_t)*(uint32_u *)&g_146e08b2c << 3)) + 8) == 0) {

@@ -5,9 +5,12 @@
 
 void sub_1424de1f0(uint64_t a1, void *a2)
 {
+    void *v1;
+
     if (a2 == NULL) {
         return;
     }
     *(uint32_u *)a2 = 0;
-    sub_14002fc10(a2 + 8); return;
+    v1 = a2 + 8;
+    sub_14002fc10(v1); return;
 }

@@ -5,8 +5,8 @@
 #include "unsorted/14000ae60.h"
 #include "unsorted/140019da0.h"
 #include "unsorted/14053c220.h"
+#include "unsorted/14074e060.h"
 #include "unsorted/1409662a0.h"
-#include "unsorted/141cfc1e0.h"
 #include "unsorted/142b08d60.h"
 #include "unsorted/144f924c0.h"
 #include "unsorted/145024b40.h"
@@ -20,8 +20,8 @@ void sub_14374ee60(struct s_14374ee60_0 *a1, void *a2, float a3)
     uint128_t v1, v2, v9;
     uint64_t v3;
     struct s_14374ee60_34 *v4;
-    struct s_14374ee60_36 *v5;
-    uint8_t v6;
+    uint8_t v5;
+    struct s_14374ee60_36 *v6;
     struct s_14374ee60_35 *v7;
     struct s_14374ee60_37 *v8;
     uint32_t local_278;
@@ -51,26 +51,26 @@ void sub_14374ee60(struct s_14374ee60_0 *a1, void *a2, float a3)
     sub_145024b40(local_258, local_270);
     v4 = *(ptr_u *)&local_270[8];
     if (v4 == NULL) {
-        v5 = (struct s_14374ee60_36 *)sub_140967310();
-        v6 = 1;
+        v5 = 1;
+        v6 = (struct s_14374ee60_36 *)sub_140967310();
         v7 = NULL;
     } else {
         v7 = (struct s_14374ee60_35 *)sub_144f93d60(v4->f0x24_32, v4->f0x28_64, 89);
         if (v7 == NULL) {
-            v5 = (struct s_14374ee60_36 *)sub_140967310();
-            v6 = 1;
+            v5 = 1;
+            v6 = (struct s_14374ee60_36 *)sub_140967310();
             v7 = NULL;
         } else {
-            v5 = (struct s_14374ee60_36 *)sub_142b0a870(v7->f0x48_64);
-            v6 = 0;
+            v6 = (struct s_14374ee60_36 *)sub_142b0a870(v7->f0x48_64);
+            v5 = 0;
         }
     }
-    v8 = (struct s_14374ee60_37 *)sub_1409672d0(v5);
+    v8 = (struct s_14374ee60_37 *)sub_1409672d0(v6);
     sub_140967d10(a1, v8, v8->f0x10_32, v8->f0x8_32, v8->f0x0_32, v8->f0x1d_8, v8->f0x1c_8);
     sub_14506ff30(a1, v8, 0.0f);
     sub_145070000(a1, v8, 0.0f, 1.0f);
-    sub_140019da0(v5->f0x29c_32, &local_278);
-    if (v6 == 0) {
+    sub_140019da0(v6->f0x29c_32, &local_278);
+    if (v5 == 0) {
         sub_140019da0(v7->f0x44_32, &local_274);
         if (local_274 != 0) {
             sub_140019da0(v7->f0x44_32, &local_278);

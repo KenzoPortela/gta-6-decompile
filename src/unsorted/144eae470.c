@@ -56,7 +56,7 @@ void sub_144eae470(struct class_146370990 *a1, struct s_144eae470_1 *a2, struct 
         v8 = *(uint64_u *)(*(uint64_u *)v7 + 16);
         if (v8 != (uint64_t)class_146661740__vf2) {
             if (v8 != (uint64_t)class_146661690__vf2) {
-                if ((uint8_t)((fn_t)v8)(v7)   == 0) {
+                if (((uint8_t (*)(FD_ANYARGS))((fn_t)v8))(v7)   == 0) {
                     v4 = (struct s_140067d10_2 *)__clobbered_r8;
                     goto continue_b1;
                 }
@@ -77,7 +77,7 @@ void sub_144eae470(struct class_146370990 *a1, struct s_144eae470_1 *a2, struct 
                 goto continue_b1;
             }
         } else if (v9 != (uint64_t)class_146370990__vf11) {
-            if ((uint8_t)((fn_t)v9)(a1, a4, a3, v7)   == 0) {
+            if (((uint8_t (*)(FD_ANYARGS))((fn_t)v9))(a1, a4, a3, v7)   == 0) {
                 v4 = (struct s_140067d10_2 *)__clobbered_r8;
                 goto continue_b1;
             }
@@ -150,10 +150,10 @@ void *sub_144eae6c0(uint32_t a1, uint8_t a2)
 
 uint64_t sub_144eae720(struct s_144eae720_0 *a1)
 {
-    uint32_t v1, v2, v5, v6;
+    uint32_t v1, v2, v5, v6, v8, v10;
     struct s_144eae720_32 *v3;
     uint64_t v4;
-    uint8_t v7, v8;
+    uint8_t v7, v9;
 
     if (a1->f0x0_64 == 0) {
         return 0;
@@ -168,17 +168,18 @@ uint64_t sub_144eae720(struct s_144eae720_0 *a1)
         v4 = v3->f0x0_64;
         v5 = *(uint32_u *)(v3->f0x28_64 + ((uint64_t)v2 << 2));
         v6 = ~v5 & v3->f0x30_32;
+        v7 = 1;
+        v8 = ((uint64_t)v3 & 0xffffffffffffff00) | (uint8_t)(v6 != 0);
         if (((v5 >> 17) & 0x3ff) != v1 >> 22) {
-            v7 = 1;
+            v9 = 1;
         } else {
-            v7 = v6 != 0;
+            v9 = v8;
+        }
+        v10 = (v4 & 0xffffffffffffff00) | (uint8_t)(v4 == 0);
+        if (v9 == 0) {
+            v7 = v10;
         }
         if (v7 != 0) {
-            v8 = 1;
-        } else {
-            v8 = v4 == 0;
-        }
-        if (v8 != 0) {
             return 0;
         }
     }

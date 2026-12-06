@@ -63,7 +63,7 @@ uint64_t class_1461a2c90__vf2_off344(struct s_1422b7540_0 *a1, uint64_t a2, void
     return 0;
 }
 
-void class_1461a2c90__vf4_off344(struct s_1422b7540_0 *a1, void *a2)
+uint64_t class_1461a2c90__vf4_off344(struct s_1422b7540_0 *a1, void *a2)
 {
-    class_1461a2c90__vf2_off344(a1, 0, a2); return;
+    return class_1461a2c90__vf2_off344(a1, 0, a2);
 }

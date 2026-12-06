@@ -14,7 +14,7 @@ struct s_140034e90_1;
 #define s_144eb0b60_0 class_14633b850
 struct class_14633b850;
 
-void sub_144eb0b60(struct s_144eb0b60_0 *a1, float a2, struct s_140069930_1 *a3, float a4);
+uint64_t sub_144eb0b60(struct s_144eb0b60_0 *a1, float a2, struct s_140069930_1 *a3, float a4);
 
 #ifdef __cplusplus
 }

@@ -6,7 +6,7 @@
 #include "unsorted/141051f70.h"
 #include "unsorted/144d9a260.h"
 
-void sub_141051e60(struct s_141051e60_0 *a1)
+uint64_t sub_141051e60(struct s_141051e60_0 *a1)
 {
     uint32_t v1, v2;
     uint16_t v3;
@@ -17,16 +17,16 @@ void sub_141051e60(struct s_141051e60_0 *a1)
     a1->f0xb8_64 = sub_141051f70(a1->f0xb0_32);
     v1 = a1->f0x5c_32;
     a1->f0x68_32 = a1->f0x50_32;
-    if (__builtin_expect(!!(v1 <= a1->f0x7a_16), 0)) {
+    if (v1 <= a1->f0x7a_16) {
         v2 = v1;
     } else {
         v3 = a1->f0x78_16;
         v4 = (void *)a1->f0x70_64;
         v5 = (void *)sub_144d9c140(8, (int64_t)(int32_t)v1 << 3);
-        if (__builtin_expect(!!(v3 != 0), 0)) {
+        if (v3 != 0) {
             memcpy(v5, v4, (uint32_t)v3 << 3);
         }
-        if (__builtin_expect(!!(v4 != NULL), 0)) {
+        if (v4 != NULL) {
             sub_144d9c130(v4);
         }
         a1->f0x7a_16 = v1;
@@ -34,15 +34,17 @@ void sub_141051e60(struct s_141051e60_0 *a1)
         v2 = a1->f0x5c_32;
     }
     a1->f0x78_16 = v1;
-    if (v2 != 0) {
-        v6 = 0;
+    if (v2 == 0) {
+        v6 = v1;
+    } else {
+        v7 = 0;
         do {
-            v7 = sub_141051f30(*(uint32_u *)(a1->f0x60_64 + (v6 << 2)));
-            *(uint64_u *)(a1->f0x70_64 + (v6 << 3)) = v7;
-            v6 = v6 + 1;
-        } while (v2 != v6);
+            v6 = sub_141051f30(*(uint32_u *)(a1->f0x60_64 + (v7 << 2)));
+            *(uint64_u *)(a1->f0x70_64 + (v7 << 3)) = v6;
+            v7 = v7 + 1;
+        } while (v2 != v7);
     }
-    return;
+    return v6;
 }
 
 uint64_t sub_141051f30(uint32_t a1)

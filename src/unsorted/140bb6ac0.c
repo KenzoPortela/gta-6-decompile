@@ -29,7 +29,7 @@ int8_t sub_140bb6ac0(void)
 
 void sub_140bb6ad0(void)
 {
-    uint128_t v1, v2, v5, v6, v7, v10;
+    uint128_t v1, v2, v5, v6, v7, v10, v13;
     void *v3;
     float v4, v9, v12;
     struct s_140bb6ad0_32 *v8;
@@ -71,8 +71,9 @@ void sub_140bb6ad0(void)
     }
     local_38 = v5;
     local_48 = 0;
+    v13 = v10 ^ u128(0x8000000080000000, 0x8000000080000000);
     sub_14548a390(&g_1498e6450, 8, 64, &local_48, &local_38, v12);
-    *(uint128_t *)&g_1498e6470 = v10 ^ u128(0x8000000080000000, 0x8000000080000000);
+    *(uint128_t *)&g_1498e6470 = v13;
     *(uint32_u *)&g_1498e67f0 = v11;
     sub_140bb6c60();
     *(uint64_u *)&g_1498e6b80 = 0x3f8000003f800000;
@@ -140,7 +141,7 @@ void sub_140bb6d20(void)
     v2 = (struct s_140bb6d20_32 *)sub_144e74850();
     v3 = v2->f0x258_32;
     if (((v3 == 3) | v2->f0x25e_8) == 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_145406d30)(v2,   &v4);
+        sub_145406d30(v2,   &v4);
         v5 = 1;
         v6 = (v3 & 0xfffffffd) == 0;
     } else {
@@ -151,7 +152,7 @@ void sub_140bb6d20(void)
     v7 = (struct s_140bb6d20_33 *)sub_144e74840();
     v8 = v7->f0x258_32;
     if (((v8 == 3) | v7->f0x25e_8) == 0 && v5 == 0) {
-        ((uint64_t (*)(FD_ANYARGS))sub_145406d30)(v7,   &v4);
+        sub_145406d30(v7,   &v4);
         v5 = 1;
         v6 = (v8 & 0xfffffffd) == 0;
     }

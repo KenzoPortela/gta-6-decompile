@@ -29,9 +29,9 @@ int32_t class_146319d20__vf4(void)
     return *(uint32_u *)&g_147bc7dd8;
 }
 
-void class_146319d20::vf8(uint64_t a2)
+int8_t class_146319d20::vf8(uint64_t a2)
 {
-    sub_145967430(this->f0xc_8, a2, 255); return;
+    return sub_145967430(this->f0xc_8, a2, 255);
 }
 
 void sub_142a48f00(void *a1)

@@ -15,7 +15,7 @@ void sub_144bbd2c0(struct s_144bbd2c0_0 *a1, uint32_t a2, uint32_t a3, void *a4,
     uint8_t local_68[64];
 
     v1 = (void *)a1->f0xd20_64;
-    if ((uint8_t)VCALL(v1, 81)(v1)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v1, 81))(v1)   != 0) {
         sub_14006e840(VCALL(v1, 21)(v1), local_68, a3);
         if (*(uint8_t *)local_68 != 0) {
             v2 = *(uint32_u *)&local_68[4];

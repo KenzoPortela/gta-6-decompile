@@ -25,6 +25,7 @@
 #include "unsorted/140dd7ef0.h"
 #include "unsorted/140f18ce0.h"
 #include "unsorted/140f18e80.h"
+#include "unsorted/14108e940.h"
 #include "unsorted/1410cabd0.h"
 #include "unsorted/141837a40.h"
 #include "unsorted/141b5ea70.h"
@@ -41,7 +42,7 @@ void sub_141b5e300(struct s_141b5e300_0 *a1, struct s_141b5e300_1 *a2)
     struct s_1400746e0_0 *v3;
     int8_t v4;
     uint8_t v5, v7, v8;
-    uint32_t v6, v9, v10, v11;
+    uint32_t v6, v9, v10, v11, v13;
     uint64_t v12;
 
     v1 = (struct s_141b5e300_32 *)sub_140d6a590(&g_14ab4e810);
@@ -81,7 +82,7 @@ void sub_141b5e300(struct s_141b5e300_0 *a1, struct s_141b5e300_1 *a2)
     v10 = (uint32_t)(((uint64_t)v1 - *(uint64_u *)&g_14ab4e820) >> 5) * 0x38e38e39;
     v11 = *(uint32_u *)&g_14ab4e840 > v10 ? v10 : 0xffffffff;
     v12 = *(uint64_u *)&g_14ab4e828 + ((uint64_t)(v11 >> 5) << 2);
-    *(uint32_u *)v12 = *(uint32_u *)v12 | ((uint32_t)1 << ((uint8_t)v11 & 0x1f));
+    v13 = atomic_or32(v12, (uint32_t)1 << ((uint8_t)v11 & 0x1f));
     return;
 }
 
@@ -249,7 +250,7 @@ void sub_141b5e5d0(struct s_141b5e5d0_0 *a1, struct s_141b5e5d0_1 *a2)
     v39 = a2->f0xc4_32;
     if (v39 - 6 > 4) {
         v40 = a2->f0xd0_f32;
-        ((uint64_t (*)(FD_ANYARGS))sub_1410ced30)(v39, a2->f0xd4_32,   &v41);
+        sub_1410ced30(v39, a2->f0xd4_32,   &v41);
         v42 = as_f32((uint32_t)v41) * v40;
     } else {
         v42 = a2->f0xd8_f32;

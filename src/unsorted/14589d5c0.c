@@ -5,12 +5,12 @@
 #include "unsorted/14014ede0.h"
 #include "unsorted/14032f930.h"
 
-void sub_14589d5c0(uint32_t a1)
+uint64_t sub_14589d5c0(uint32_t a1)
 {
-    sub_14589d5d0(a1); return;
+    return sub_14589d5d0(a1);
 }
 
-void sub_14589d5d0(uint32_t a1)
+uint64_t sub_14589d5d0(uint32_t a1)
 {
     uint16_t v1;
     struct s_14589d5d0_32 *v2;
@@ -23,8 +23,8 @@ void sub_14589d5d0(uint32_t a1)
         v3 = v2->f0x40_64;
         if (v3 != 0) {
             v4 = *(ptr_u *)(*(uint64_u *)&g_14abbdfd8 + 32);
-            VCALL(v4, 2)(v4, a1, v3 + v1 * v2->f0x48_64); return;
+            return VCALL(v4, 2)(v4, a1, v3 + v1 * v2->f0x48_64);
         }
     }
-    return;
+    return v1;
 }

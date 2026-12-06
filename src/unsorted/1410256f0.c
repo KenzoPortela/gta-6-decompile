@@ -17,7 +17,10 @@ int32_t sub_1410256f0(void *a1, uint32_t a2)
     }
     v1 = *(ptr_u *)&g_14abbe2e8;
     v2 = *(uint32_u *)(v1->f0x28_64 + ((uint64_t)(a2 & 0x1ffff) << 2));
-    if ((~v2 & v1->f0x30_32) != 0 || (v2 & 0x7fe0000) != (a2 & 0xfffe0000)) {
+    if ((~v2 & v1->f0x30_32) != 0) {
+        return 1;
+    }
+    if ((v2 & 0x7fe0000) != (a2 & 0xfffe0000)) {
         return 1;
     }
     if (v1->f0x0_64 == 0) {

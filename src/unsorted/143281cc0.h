@@ -92,7 +92,6 @@ extern uint32_t g_14ab49050;
 extern uint32_t g_14ab49054;
 
 int32_t sub_143281cc0(uint8_t a1, uint32_t a2);
-void sub_143281e80(struct class_1463def10 *self, uint8_t a2, float a3, float a4, uint32_t a5, uint32_t a6, uint32_t a7, uint8_t a8, uint8_t a9, uint32_t a10, uint32_t a11, uint8_t a12);
 
 #ifdef __cplusplus
 }

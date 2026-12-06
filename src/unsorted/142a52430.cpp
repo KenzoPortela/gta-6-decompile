@@ -22,28 +22,25 @@ int8_t sub_142a52430(void *a1, struct s_142a52530_0 *a2, struct s_142a52430_2 *a
     uint8_t local_78[40];
     uint8_t local_50[40];
 
-    v1 = ((char *)(a1)) + 1312;
+    v1 = a1 + 1312;
     local_88 = v_fmul32x4((uint128_t)a3->f0x50_64, u128(0x3f0000003f000000, 0x3f0000003f000000));
-    sub_142a524d0(((struct s_142a524d0_0 *)(v1)), &local_88);
+    sub_142a524d0(v1, &local_88);
     v2 = a3->f0x5c_8 ^ 1;
     ((struct class_14630e6d0 *)((struct class_14630e6d0 *)local_50))->ctor();
-    sub_14052f760(((struct s_14052f760_0 *)(local_78)), a2, ((uint64_t)(local_50)), v1, ((uint64_t)(a3)), 0x3f800000, v2, v2);
-    return sub_142a52530(a2, ((struct s_14052fe70_1 *)(local_78)));
+    sub_14052f760(local_78, a2, local_50, v1, a3, 0x3f800000, v2, v2);
+    return sub_142a52530(a2, local_78);
 }
 
-double sub_142a524d0(struct s_142a524d0_0 *a1, void *a2)
+void sub_142a524d0(struct s_142a524d0_0 *a1, void *a2)
 {
-    uint64_t v1;
-
-    v1 = *(uint64_u *)a2;
-    a1->f0x124_64 = v1;
-    return as_f64(v1);
+    a1->f0x124_64 = *(uint64_u *)a2;
+    return;
 }
 
 struct class_14630e6d0 *class_14630e6d0::ctor()
 {
     ((struct class_14630e690 *)((struct class_14630e690 *)this))->ctor(5, 4, 1.0f, 0, 0x3f800000, 0, 0);
-    this->vt = ((struct class_14630e6d0_vtbl *)((void *)&g_14630e6d0));
+    this->vt = (void *)&g_14630e6d0;
     return this;
 }
 
@@ -62,7 +59,7 @@ int8_t sub_142a52530(struct s_142a52530_0 *a1, struct s_142a52530_1 *a2)
     if (v1 == 3) {
         v2 = (struct s_142a52530_32 *)a2->f0x10_64;
         sub_140623310(a1, v2, a2);
-        sub_1453494b0(a1->f0x24_32, ((void *)(a1->f0x28_64)), a2);
+        sub_1453494b0(a1->f0x24_32, a1->f0x28_64, a2);
         sub_1406234e0(a1, &local_70, v2, a2, a2->f0x25_8, 0x3f800000);
         v3 = a2->f0x20_f32;
         v4 = a1->f0xec_f32;
@@ -77,7 +74,7 @@ int8_t sub_142a52530(struct s_142a52530_0 *a1, struct s_142a52530_1 *a2)
         }
         local_58 = *(uint64_u *)(a2->f0x8_64 + 292);
         sub_140622ef0(&local_58, &local_70);
-        v9 = ((struct s_14052fd70_32 *)(*(ptr_u *)(a2->f0x10_64 + 24)));
+        v9 = *(ptr_u *)(a2->f0x10_64 + 24);
         local_68 = local_70;
         sub_140622f70(v9, &local_68);
     }

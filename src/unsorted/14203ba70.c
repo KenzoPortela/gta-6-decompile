@@ -5,7 +5,7 @@
 #include "unsorted/140954480.h"
 #include "unsorted/144f96a30.h"
 
-void class_1464840b0__vf1(uint64_t a1, struct s_14203ba70_1 *a2)
+uint64_t class_1464840b0__vf1(uint64_t a1, struct s_14203ba70_1 *a2)
 {
     struct s_14203ba70_32 *v1;
     struct s_14203ba70_33 *v2;
@@ -14,10 +14,11 @@ void class_1464840b0__vf1(uint64_t a1, struct s_14203ba70_1 *a2)
     if (v1 != NULL) {
         v2 = (struct s_14203ba70_33 *)v1->f0x18_64;
         if (v2 != NULL) {
-            if ((uint8_t)VCALL(v2, 0)(v2, 0x30141933)   != 0) {
+            v1 = (struct s_14203ba70_32 *)VCALL(v2, 0)(v2, 0x30141933);
+            if ((uint8_t)(uint64_t)v1 != 0) {
                 v2->f0xa9_8 = 1;
             }
         }
     }
-    return;
+    return (uint64_t)v1;
 }

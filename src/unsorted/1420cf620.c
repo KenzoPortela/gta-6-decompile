@@ -9,7 +9,7 @@
 #include "unsorted/144f97130.h"
 #include "unsorted/1455db8cc.h"
 
-void sub_1420cf620(void)
+int32_t sub_1420cf620(void)
 {
     struct s_1420cf620_32 *v1;
     uint64_t v2;
@@ -41,5 +41,5 @@ void sub_1420cf620(void)
     *(uint64_u *)&g_149c3e0e8 = 0xffffffff00000000;
     *(uint32_u *)&g_149c3e0f8 = 0;
     *(uint32_u *)&g_149c3e104 = 1000;
-    return;
+    return 127;
 }

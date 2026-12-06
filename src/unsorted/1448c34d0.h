@@ -63,6 +63,7 @@ struct class_146691c70 * ctor(); struct class_146691c70 * deleting_dtor(uint32_t
 _Static_assert(sizeof(struct class_146691c70) == 88, "");
 
 struct class_14659e650;
+struct class_146691ab0;
 struct class_146691c70;
 
 extern const uint8_t g_146691c70[];
@@ -72,13 +73,13 @@ extern uint64_t g_149fea4c0;
 extern uint64_t g_149fea4c8;
 extern uint64_t g_149fea4d0;
 
-void sub_1448c34d0(void);
+struct class_146691c70 *sub_1448c34d0(void);
 void sub_1448c3500(uint64_t a1, struct class_146691c70 *a2);
 uint64_t class_146691c70__vf1(void);
 struct class_14659e650 *class_146691c70__vf2(void);
 uint64_t class_146691c70__vf3(void);
 uint64_t class_146691c70__vf4(void);
-void sub_1448c3710(void);
+struct class_146691ab0 *sub_1448c3710(void);
 uint64_t class_146691ab0__vf1(void);
 
 #ifdef __cplusplus

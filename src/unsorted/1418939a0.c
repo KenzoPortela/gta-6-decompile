@@ -8,22 +8,23 @@ void sub_1418939a0(void)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    struct s_1418939e0_0 *v4;
+    uint64_t v3, v4;
+    struct s_1418939e0_0 *v5;
 
     v1 = *(uint32_u *)&g_147bc477c;
     if (v1 == 0) {
         return;
     }
     v2 = *(ptr_u *)&g_147bc4780;
-    v3 = 0;
+    v3 = (uint64_t)v1 << 3;
+    v4 = 0;
     do {
-        v4 = *(ptr_u *)(v2 + v3);
-        if (v4 != NULL) {
-            sub_1418939e0(v4);
+        v5 = *(ptr_u *)(v2 + v4);
+        if (v5 != NULL) {
+            sub_1418939e0(v5);
         }
-        v3 = v3 + 8;
-    } while ((uint64_t)v1 << 3 != v3);
+        v4 = v4 + 8;
+    } while (v3 != v4);
     return;
 }
 

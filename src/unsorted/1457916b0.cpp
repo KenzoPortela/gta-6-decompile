@@ -13,20 +13,20 @@
 #include "unsorted/1452e6fb0.h"
 #include "unsorted/145524260.h"
 
-void class_146283270::vf56(struct class_1463b7370 *a2, void *a3)
+uint64_t class_146283270::vf56(struct class_1463b7370 *a2, void *a3)
 {
     struct s_1457916b0_32 *v1;
     struct s_1457916b0_33 *v2;
     uint8_t v3;
     uint32_t v4;
     void *v5;
-    struct s_145524260_1 *v6;
+    uint64_t v6;
 
     v1 = (struct s_1457916b0_32 *)sub_140977560(this->f0xf0_32);
     if (v1 != NULL) {
         v2 = (struct s_1457916b0_33 *)sub_1404e2c40(this->f0xf4_32);
+        v3 = 1;
         if (v2 == NULL || v2->f0x30_8 != 3) {
-            v3 = 1;
             v2 = NULL;
         } else {
             if ((uint64_t)v1 == sub_1452e6fb0(v2, 1, 0)) {
@@ -49,19 +49,22 @@ void class_146283270::vf56(struct class_1463b7370 *a2, void *a3)
             a2->f0x16c_8 = a2->f0x16c_8 | 0x40;
         }
     L_b7:
-        sub_145524260(((struct s_142b7ddb0_1 *)(((char *)((void *)a2)) + 288)), v1);
-        sub_14185b0a0(a3, v1);
-        if (v3 == 0) {
+        sub_145524260((void *)a2 + 288, v1);
+        v6 = sub_14185b0a0(a3, v1);
+        if (v3 != 0) {
+            v1 = (struct s_1457916b0_32 *)v6;
+        } else {
             a2->f0xe3_8 = a2->f0xe3_8 | 4;
             a2->f0x16c_8 = a2->f0x16c_8 | 4;
-            v6 = (struct s_145524260_1 *)sub_144fc0fb0(v1->f0x30_8, v1->f0x9c_32);
-            if ((void *)v2 != v6) {
-                sub_145524260(((struct s_142b7ddb0_1 *)(((char *)((void *)a2)) + 264)), v6);
+            v1 = (struct s_1457916b0_32 *)sub_144fc0fb0(v1->f0x30_8, v1->f0x9c_32);
+            if ((void *)v2 != v1) {
+                v1 = (struct s_1457916b0_32 *)sub_145524260((void *)a2 + 264, v1);
             }
         }
     }
     if (*(uint32_u *)a3 == -1) {
         *(uint32_u *)a3 = this->f0x130_8 != 0 ? (uint32_t)3 : 24;
+        v1 = (struct s_1457916b0_32 *)3;
     }
-    return;
+    return (uint64_t)v1;
 }

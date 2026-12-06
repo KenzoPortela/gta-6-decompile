@@ -5,11 +5,12 @@
 #include "unsorted/14005c700.h"
 #include "unsorted/1450b59f0.h"
 
-int8_t sub_140c4b3f0(struct s_140c4b3f0_0 *a1, uint32_t a2, uint32_t a3)
+void sub_140c4b3f0(struct s_140c4b3f0_0 *a1, uint32_t a2, uint32_t a3)
 {
     uint128_t v1, v2, v4, v5;
-    float v3, v8;
-    uint8_t v6, v7;
+    float v3, v7;
+    uint8_t v6;
+    bool v8;
     uint8_t local_68[12];
     uint8_t local_58[12];
     uint8_t local_48[12];
@@ -28,22 +29,22 @@ int8_t sub_140c4b3f0(struct s_140c4b3f0_0 *a1, uint32_t a2, uint32_t a3)
     v5 = v_fcmp_une32x4((uint128_t)a1->f0x198_64, v4);
     v6 = movemask64x2(v_shuffle32x4(v5, v5, 0, 0, 5, 5));
     if ((v6 & 1) == 0) {
-        v7 = v6 >> 1;
-        if (v7 == 0) {
-            v8 = a1->f0x1a0_f32;
-            if (v8 == v3) {
-                return v7;
+        if (v6 >> 1 == 0) {
+            v7 = a1->f0x1a0_f32;
+            v8 = f32_unordered(v7, v3);
+            if (!f32_lessgreater(v7, v3) && !v8) {
+                return;
             }
         }
     }
     a1->f0x198_64 = v4;
     a1->f0x1a0_f32 = v3;
-    return sub_1450b6bd0(a1);
+    sub_1450b6bd0(a1); return;
 }
 
-float sub_140c4b4e0(struct s_140c4b4e0_0 *a1, struct s_140c4b4e0_1 *a2)
+void sub_140c4b4e0(struct s_140c4b4e0_0 *a1, struct s_140c4b4e0_1 *a2)
 {
-    float v1, v4, v7, v8, v11, v12;
+    float v1, v4, v7, v8, v11;
     uint128_t v2, v3, v5, v6, v9, v10;
 
     v1 = a2->f0x0_f32;
@@ -87,8 +88,7 @@ float sub_140c4b4e0(struct s_140c4b4e0_0 *a1, struct s_140c4b4e0_1 *a2)
     } else {
         v11 = as_f32((uint32_t)as_u128(powf(f32_fma(v7, 0.94786733f, 0.052132703f), 2.4f)));
     }
-    v12 = v8 * v11;
     a1->f0x0_64 = v_fmul32x4(v_shuffle32x4(v9, v10, 0, 4, 2, 3), v_shuffle32x4(v3, v6, 0, 4, 2, 3));
-    a1->f0x8_f32 = v12;
-    return v12;
+    a1->f0x8_f32 = v8 * v11;
+    return;
 }

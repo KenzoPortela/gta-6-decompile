@@ -19,7 +19,7 @@ int8_t sub_140c46fc0(struct s_140c46fc0_0 *a1)
     struct s_140c46fc0_35 *v4;
 
     if (*(uint8_t *)(sub_1452e3b10() + 50) == 1) {
-        ((void (*)(FD_ANYARGS))sub_140e9f1f0)(  &v1);
+        sub_140e9f1f0(  &v1);
         if (0.0f >= as_f32((uint32_t)v1)) {
             return 0;
         }

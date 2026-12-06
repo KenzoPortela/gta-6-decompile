@@ -42,8 +42,8 @@ void sub_1458b7f50(struct s_1458b7f50_0 *a1)
             a1->f0x4_32 = v5;
             v3 = v5;
         }
-        if (v3 == 0) break;
         v2 = v2 + 48;
+        if (v3 == 0) break;
     }
     return;
 }

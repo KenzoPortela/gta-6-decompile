@@ -16,7 +16,7 @@ void sub_140d47990(struct s_140d47990_0 *a1)
 
     sub_144fbcbb0(a1);
     v1 = a1->f0x94_32;
-    if (__builtin_expect(!!(v1 >= 1), 1)) {
+    if (v1 >= 1) {
         v2 = 0;
         do {
             v3 = *(ptr_u *)(a1->f0x98_64 + (v2 << 3));
@@ -46,7 +46,7 @@ void sub_140d47990(struct s_140d47990_0 *a1)
 
 void sub_140d47a30(struct s_140d47a30_0 *a1)
 {
-    if (__builtin_expect(!!(a1->f0xa72_16 != 0), 0)) {
+    if (a1->f0xa72_16 != 0) {
         a1->f0xa74_8 = 1;
     }
     return;

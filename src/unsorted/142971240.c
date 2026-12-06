@@ -7,11 +7,13 @@
 void sub_142971240(struct s_142971240_0 *a1, struct s_140872980_1 *a2)
 {
     int32_t v1;
+    uint32_t v2;
 
     v1 = a1->f0x1788_32;
     if (v1 == 8) {
         return;
     }
-    a1->f0x1788_32 = v1 + 1;
-    sub_140872980((void *)a1 + ((int64_t)v1 << 3) + 5960, a2); return;
+    v2 = v1 + 1;
+    a1->f0x1788_32 = v2;
+    sub_140872980((void *)a1 + ((int64_t)v1 << 3) + 5960, a2, (uint8_t)v2); return;
 }

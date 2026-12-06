@@ -10,9 +10,10 @@ void sub_141dd4bf0(struct s_141dd4bf0_0 *a1, void *a2)
 {
     uint32_t v1, v3, v4, v5, v8, v13, v14, v15, v18, v19;
     void *v2, *v9, *v11, *v17;
-    uint64_t v6, v12, v16, v20;
+    uint64_t v6, v12, v16, v21;
     struct s_141dd4bf0_32 *v7;
     struct s_141dd4bf0_33 *v10;
+    bool v20;
 
     v1 = a1->f0x0_32;
     v2 = (void *)a1->f0x8_64;
@@ -67,8 +68,9 @@ void sub_141dd4bf0(struct s_141dd4bf0_0 *a1, void *a2)
         if (v4 != v3) {
             v19 = v4 + 1;
             for (;;) {
+                v20 = v19 == v3;
                 if (v19 >= v3) {
-                    if (v19 == v3) break;
+                    if (v20) break;
                 } else if (!sub_overflow_s8(0, *(uint8_t *)(v2 + (uint64_t)(v19 >> 4) * 0xb190 + (v19 & 0xf)))) goto L_b17;
                 v19 = v19 + 1;
             }
@@ -77,9 +79,9 @@ void sub_141dd4bf0(struct s_141dd4bf0_0 *a1, void *a2)
             v19 = v3;
         }
     L_b17:
-        v20 = (uint64_t)(v19 & 0xf) * 2840 + ((uint64_t)(v19 >> 4) * 0xb190 + (uint64_t)v2);
-        if (v20 == (uint64_t)(a1->f0x0_32 & 0xfffffff) * 0xb190 + a1->f0x8_64) break;
-        v7 = (struct s_141dd4bf0_32 *)(v20 + 16);
+        v21 = (uint64_t)(v19 & 0xf) * 2840 + ((uint64_t)(v19 >> 4) * 0xb190 + (uint64_t)v2);
+        v7 = (struct s_141dd4bf0_32 *)(v21 + 16);
+        if (v21 == (uint64_t)(a1->f0x0_32 & 0xfffffff) * 0xb190 + a1->f0x8_64) break;
         v4 = v19;
     }
     return;

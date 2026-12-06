@@ -14,9 +14,9 @@ int8_t sub_140a7c5b0(void)
     uint8_t local_1018[4104];
 
     __chkstk();
-    sub_144e52aa0(((struct s_1400ca9a0_35 *)(local_1048)), *(uint32_u *)(*(uint64_u *)&g_149f13f20 + 4392), ((uint64_t)(local_1018)), 4096);
+    sub_144e52aa0(local_1048, *(uint32_u *)(*(uint64_u *)&g_149f13f20 + 4392), local_1018, 4096);
     ((struct class_146682880 *)((struct class_146682880 *)&g_14aaec160))->vf5(__noarg);
-    sub_1450d8d70(((struct class_1465a9450 *)(&g_14aaec160)));
-    sub_144e529a0(((struct s_1400ca9a0_35 *)(local_1048)));
+    sub_1450d8d70(&g_14aaec160);
+    sub_144e529a0(local_1048);
     return 1;
 }

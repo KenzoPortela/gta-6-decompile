@@ -9,7 +9,7 @@
 #include "unsorted/144f4e390.h"
 #include "unsorted/144f9fd70.h"
 
-int8_t sub_145a87f30(struct s_145a87f30_0 *a1, void *a2, uint64_t a3, uint64_t a4)
+int8_t sub_145a87f30(struct s_145a87f30_0 *a1, void *a2)
 {
     uint64_t v1;
     uint8_t v2;

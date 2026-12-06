@@ -53,7 +53,7 @@ void sub_141a212d0(struct s_141a212d0_0 *a1)
     } else {
         v8 = v6;
         for (;;) {
-            if ((uint16_t)VCALL(v2, 129)(v2, (uint32_t)v8)   != 0xffff) break;
+            if (((uint16_t (*)(FD_ANYARGS))VCALL(v2, 129))(v2, (uint32_t)v8)   != 0xffff) break;
             v9 = (uint32_t)v8 + 1;
             if (v7 == (uint16_t)v9) {
                 return;

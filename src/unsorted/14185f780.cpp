@@ -42,7 +42,7 @@ int8_t class_146209ce0::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3
         }
         if ((((v5 & 4) >> 2) & v4) == 1) {
             if ((uint8_t)sub_144e71090(v2) != 0) {
-                if (sub_144f3ea40(((struct s_14019bd30_0 *)(v3->f0x650_64)), 7) != 0) {
+                if (sub_144f3ea40(v3->f0x650_64, 7) != 0) {
                     return 1;
                 }
             }
@@ -51,7 +51,7 @@ int8_t class_146209ce0::vf40(struct s_140001440_32 *a2, struct s_1403e32e0_2 *a3
     v6 = this->f0xb8_32;
     v7 = (uint64_t)v6 & 0x1ffff;
     if (v7 != 0x1ffff) {
-        v8 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3))));
+        v8 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v6 >> 17) & 0x1f) << 3));
         if (v8 != NULL) {
             v9 = v8->f0x30_32;
             v10 = *(uint32_u *)(v8->f0x28_64 + (v7 << 2));
@@ -70,11 +70,11 @@ L_b15:
     if ((this->f0xe8_8 & 4) != 0 && (this->f0xb3_8 & 1) != 0) {
         return 1;
     }
-    v12 = ((uint64_t)(class_146209ce0__vf57(this)));
+    v12 = class_146209ce0__vf57(this);
     v13 = a3->f0x58_32;
     v14 = (uint64_t)v13 & 0x1ffff;
     if (v14 != 0x1ffff) {
-        v15 = ((struct s_140002320_36 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v13 >> 17) & 0x1f) << 3))));
+        v15 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v13 >> 17) & 0x1f) << 3));
         if (v15 == NULL) {
             v16 = 0;
         } else {
@@ -125,7 +125,7 @@ void *class_146209ce0::vf62()
     if (v2 == 0x1ffff) {
         return NULL;
     }
-    v3 = ((struct s_140001440_34 *)(*(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3))));
+    v3 = *(ptr_u *)(g_14abbe7c0 + ((uint64_t)((v1 >> 17) & 0x1f) << 3));
     if (v3 == NULL) {
         return NULL;
     }
@@ -137,8 +137,8 @@ void *class_146209ce0::vf62()
     if ((v4 & v5) == v5) {
         v6 = (void *)v3->f0x0_64;
         if (v6 != NULL) {
-            v7 = ((char *)(v6)) + (uint32_t)v2 * v3->f0x8_32;
-            if (*(uint8_t *)(((char *)(v7)) + 48) == 3) {
+            v7 = v6 + (uint32_t)v2 * v3->f0x8_32;
+            if (*(uint8_t *)(v7 + 48) == 3) {
                 return v7;
             }
         }

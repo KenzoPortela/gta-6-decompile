@@ -7,7 +7,7 @@
 #include "unsorted/144faf600.h"
 #include "unsorted/145c74140.h"
 
-void sub_14337ce90(void)
+uint64_t sub_14337ce90(void)
 {
     struct s_144faf600_0 *v1;
 
@@ -18,5 +18,5 @@ void sub_14337ce90(void)
         sub_144faf600(v1);
         *(uint64_u *)&g_148618000 = 0;
     }
-    sub_145c74140(); return;
+    return sub_145c74140();
 }

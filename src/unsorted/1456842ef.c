@@ -3,7 +3,7 @@
 #include "unsorted/1456842ef.h"
 #include "unsorted/144d8f4b0.h"
 
-int32_t sub_1456842ef(void *a1, struct s_1456842ef_1 *a2, uint64_t a3)
+void sub_1456842ef(void *a1, struct s_1456842ef_1 *a2, uint64_t a3)
 {
     uint128_t ymm10h;
     uint128_t ymm11h;
@@ -175,5 +175,5 @@ int32_t sub_1456842ef(void *a1, struct s_1456842ef_1 *a2, uint64_t a3)
     v152 = or256(v150, and256(*(v256_u *)(v151 + 160), v110));
     *(v256_u *)(a1 + 128) = or256(v149, and256(*(v256_u *)(v151 + 128), v110));
     *(v256_u *)(a1 + 160) = v152;
-    return 1;
+    return;
 }

@@ -71,7 +71,7 @@ struct s_1406fccd0_0 *sub_1406fccd0(struct s_1406fccd0_0 *a1, void *a2);
 void sub_1406fcd00(struct s_1406fcd00_0 *a1);
 void sub_1406fcd40(struct s_1406fcd40_0 *a1, uint64_t a2);
 void sub_1406fcdc0(struct s_1406fcdc0_0 *a1, void *a2);
-uint64_t sub_1406fce50(struct s_1406fce50_0 *a1, void *a2);
+void sub_1406fce50(struct s_1406fce50_0 *a1, void *a2);
 void sub_1406fcf70(void *a1);
 uint64_t sub_1406fd100(struct s_1406fcdc0_0 *a1);
 void sub_1406fd200(struct s_1406fd200_0 *a1, void *a2);

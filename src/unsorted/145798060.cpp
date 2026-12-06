@@ -12,32 +12,34 @@
 #include "unsorted/144dd7160.h"
 #include "unsorted/1451cabb0.h"
 
-void class_1465ca490::vf7(struct s_140212470_32 *a2)
+uint64_t class_1465ca490::vf7(struct s_140212470_32 *a2)
 {
     struct s_145798060_32 *v1;
     struct s_1416a3280_0 *v2;
-    struct s_145798060_33 *v3;
+    uint64_t v3;
+    struct s_145798060_33 *v4;
     uint8_t local_34[8];
 
-    v1 = (struct s_145798060_32 *)sub_14020cc20(((struct s_1400016d0_33 *)(a2->f0x10_64)));
+    v1 = (struct s_145798060_32 *)sub_14020cc20(a2->f0x10_64);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
     v2 = (struct s_1416a3280_0 *)sub_144dd7540(v1->f0x9c_32);
     if (v2 == NULL) {
-        return;
+        return (uint64_t)v2;
     }
-    sub_1407f31c0(((struct s_1407f31c0_0 *)(local_34)));
-    if ((uint8_t)sub_141b8b3a0(((struct s_1400095e0_32 *)(((char *)((void *)this)) + 8)), v1, ((struct s_140300b20_1 *)(local_34))) == 0) {
-        return;
+    sub_1407f31c0(local_34);
+    v3 = sub_141b8b3a0((void *)this + 8, v1, local_34);
+    if ((uint8_t)v3 == 0) {
+        return v3;
     }
     if (this->f0x18_8 == 1) {
-        v3 = (struct s_145798060_33 *)sub_1451cada0(v1->f0x9c_32);
-        if (v3 != NULL) {
-            v3->f0x48_8 = v3->f0x48_8 & 0xdf;
+        v4 = (struct s_145798060_33 *)sub_1451cada0(v1->f0x9c_32);
+        if (v4 != NULL) {
+            v4->f0x48_8 = v4->f0x48_8 & 0xdf;
         }
     }
     *(uint32_u *)&local_34[4] = 3;
-    sub_1416a3280(v2, ((struct s_14020a340_34 *)(local_34)));
-    return;
+    v1 = (struct s_145798060_32 *)sub_1416a3280(v2, local_34);
+    return (uint64_t)v1;
 }

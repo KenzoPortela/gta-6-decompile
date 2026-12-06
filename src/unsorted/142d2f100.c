@@ -15,6 +15,6 @@ uint64_t sub_142d2f100(void *a1, uint64_t a2, struct s_142d2f100_2 *a3, uint128_
         return (v1 & 0xffffffffffffff00) | 1;
     }
     VCALL(a1, 25)(a1);
-    ((void * (*)(FD_ANYARGS))sub_142d2d040)(a3->f0x0_64, a3->f0x8_32, 0xf463a63d,   &v2);
+    sub_142d2d040(a3->f0x0_64, a3->f0x8_32, 0xf463a63d,   &v2);
     return VCALL(v1, 31)(v1, a2, v2, a4);
 }

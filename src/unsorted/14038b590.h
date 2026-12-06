@@ -24,7 +24,7 @@ struct s_14038b5d0_1;
 struct s_14038b620_1;
 struct s_1400016d0_33;
 
-void sub_14038b590(struct class_1463cd210 *a1, struct s_14038b620_1 *a2);
+int32_t sub_14038b590(struct class_1463cd210 *a1, struct s_14038b620_1 *a2);
 uint128_t sub_14038b5b0(void *a1);
 
 #ifdef __cplusplus

@@ -21,7 +21,7 @@ int32_t sub_142549ab0(uint32_t a1, void *a2)
             v2 = *(ptr_u *)(g_147645500 + v1);
             if (v2 != NULL) {
                 local_48 = *(uint128_t *)(v2 + 96);
-                if ((uint8_t)VCALL(a2, 22)(a2, &local_48)   != 0) {
+                if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 22))(a2, &local_48)   != 0) {
                     v3 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
                     sub_1402c59f0(local_30);
                     return v3;
@@ -40,7 +40,7 @@ int32_t sub_142549ab0(uint32_t a1, void *a2)
         v5 = *(ptr_u *)(g_147645500 + v4);
         if (v5 != NULL && *(uint32_u *)v5 == a1) {
             local_48 = *(uint128_t *)(v5 + 96);
-            if ((uint8_t)VCALL(a2, 22)(a2, &local_48)   != 0) {
+            if (((uint8_t (*)(FD_ANYARGS))VCALL(a2, 22))(a2, &local_48)   != 0) {
                 v3 = ((uint64_t)a2 & 0xffffffffffffff00) | 1;
                 sub_1402c59f0(local_30);
                 return v3;

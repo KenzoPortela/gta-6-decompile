@@ -8,14 +8,15 @@ extern "C" {
 #define s_141148330_1 s_1400016d0_33
 #define s_141148850_32 s_1400016d0_33
 #define s_141148a70_0 s_1400016d0_33
-#define s_141147e20_35 s_1400199d0_0
 #define s_141148330_0 s_14008e810_0
 #define s_141148390_0 s_14008e810_0
 #define s_141148600_0 s_14008e810_0
 #define s_1411486b0_0 s_14008e810_0
 #define s_141148760_0 s_14008e810_0
+#define s_141147e20_35 s_14020d810_34
 #define s_141148850_39 s_1403c7870_36
 #define s_141148390_33 s_14081e140_38
+#define s_141147e20_36 s_140014250_35
 #define s_141147e20_38 s_140014250_35
 #define s_141148150_32 s_1400cb1a0_34
 #define s_141148280_32 s_1400189b0_35
@@ -36,34 +37,11 @@ extern "C" {
 #define s_141148a70_32 s_140003c30_33
 #define s_141148a70_33 s_1408b7e10_32
 
-struct s_141147e20_34 {
-    union {
-        struct __attribute__((packed)) {
-            uint8_t _pad_0x0[80];
-            uint64_t f0x50_64;
-            uint8_t _pad_0x58[468];
-            uint8_t f0x22c_8;
-            uint8_t _pad_0x22d[1];
-        };
-        struct __attribute__((packed)) {
-            uint8_t _pad1_0x0[556];
-            uint16_t f0x22c_16;
-        };
-    };
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_141147e20_34) == 558, "");
-struct s_141147e20_36 {
-    uint8_t _pad_0x0[40];
-    uint64_t f0x28_64;
-    uint64_t f0x30_64;
-} __attribute__((packed));
-_Static_assert(sizeof(struct s_141147e20_36) == 56, "");
 struct s_141147e20_37 {
     uint8_t _pad_0x0[40];
     uint64_t f0x28_64;
-    uint64_t f0x30_64;
 } __attribute__((packed));
-_Static_assert(sizeof(struct s_141147e20_37) == 56, "");
+_Static_assert(sizeof(struct s_141147e20_37) == 48, "");
 struct s_1411487a0_32 {
     uint64_t f0x0_64;
     uint8_t _pad_0x8[1994];
@@ -98,6 +76,7 @@ struct s_141148850_38 {
     uint64_t f0x28_64;
 } __attribute__((packed));
 _Static_assert(sizeof(struct s_141148850_38) == 48, "");
+#define s_141147e20_34 class_14633ab50
 #define s_141147e20_33 class_1463e5de0
 #define s_141148760_32 class_1463fa7b8
 #define s_1411481a0_32 class_146628a10
@@ -121,7 +100,7 @@ struct s_1400016d0_33;
 
 extern const uint8_t g_14670fb80[];
 
-void sub_141148140(struct class_1463fa7c0 *a1);
+uint64_t sub_141148140(struct class_1463fa7c0 *a1);
 void sub_141148150(struct s_141148150_0 *a1, void *a2);
 void sub_141148330(struct s_141148330_0 *a1, struct s_141148330_1 *a2);
 int8_t sub_141148520(struct s_141148520_0 *a1);

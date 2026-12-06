@@ -16,10 +16,10 @@ void sub_145a8d3f0(uint64_t a1, struct class_146323f70 *a2)
 struct class_146323f70 *class_146323f70::ctor()
 {
     ((struct class_146323e80 *)((struct class_146323e80 *)this))->ctor();
-    this->vt = ((struct class_146323f70_vtbl *)((void *)&g_146323f70));
+    this->vt = (void *)&g_146323f70;
     this->f0x10_64 = 0;
-    *(uint64_u *)(((char *)((void *)this)) + 24) = 0x3f0000003e99999a;
-    *(uint64_u *)(((char *)((void *)this)) + 32) = 0x3e99999a;
+    *(uint64_u *)((void *)this + 24) = 0x3f0000003e99999a;
+    *(uint64_u *)((void *)this + 32) = 0x3e99999a;
     this->f0x28_32 = 0x3dcccccd;
     this->f0x2c_8 = 1;
     return this;

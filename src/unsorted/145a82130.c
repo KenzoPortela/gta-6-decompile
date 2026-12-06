@@ -12,11 +12,11 @@ void sub_145a82130(uint32_t a1, uint32_t a2)
     sub_145a82140(a1, a2); return;
 }
 
-int32_t sub_145a82140(uint32_t a1, uint32_t a2)
+void sub_145a82140(uint32_t a1, uint32_t a2)
 {
     uint64_t v1;
     uint32_t v2, v3, v6, v7;
-    bool v4, v8;
+    bool v4;
     void *v5;
 
     v1 = sub_145037ab0();
@@ -29,12 +29,9 @@ int32_t sub_145a82140(uint32_t a1, uint32_t a2)
         v6 = v2;
         for (;;) {
             if (v6 == 0) {
-                v7 = *(uint32_u *)&g_14a9246f0;
-                v8 = v7 == 0;
-                *(uint32_u *)&g_14a9246f0 = v8 ? v3 : v7;
+                v7 = atomic_cas32((uint64_t)&g_14a9246f0, 0, v3);
                 if (-v7 == 0) {
                     v5 = (void *)&g_14a9246f0;
-                    v1 = v8 ? 0 : (uint64_t)v7;
                     break;
                 }
             }
@@ -58,5 +55,5 @@ L_145a82197:
     if (!v4) {
         *(uint32_u *)v5 = 0;
     }
-    return v1;
+    return;
 }

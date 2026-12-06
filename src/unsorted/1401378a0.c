@@ -12,7 +12,7 @@ uint64_t class_14659e700__vf4(struct class_14659e700 *self)
 
     v1 = (struct s_1401378a0_32 *)self->f0x8_64;
     v2 = v1->f0x1d_8;
-    if (__builtin_expect(!!(v2 == 10), 1)) {
+    if (v2 == 10) {
         return 16;
     }
     if (v2 > 12) {

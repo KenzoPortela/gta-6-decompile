@@ -12,7 +12,7 @@ void sub_145b3a180(void);
 void sub_145b3a1e0(void);
 void sub_145b3a210(void *a1);
 void sub_145b3a290(uint64_t a1);
-uint64_t sub_145b3a310(void *a1);
+void sub_145b3a310(void *a1);
 
 #ifdef __cplusplus
 }

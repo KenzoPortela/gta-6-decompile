@@ -7,7 +7,7 @@ int32_t sub_1405dac60(int32_t a1, void *a2, void *a3, float a4, uint64_t a5, uin
 {
     void *v1, *v4, *v6, *v7, *v40;
     struct s_1405dac60_32 *v2;
-    uint32_t v3;
+    int32_t v3;
     float v5, v8, v9, v10, v11;
     uint64_t v12, v16, v17;
     uint128_t v13, v14, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33,

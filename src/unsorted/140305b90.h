@@ -24,7 +24,9 @@ _Static_assert(sizeof(struct class_14651f600_vtbl) == 40, "");
             uint16_t f0x14_16; \
             uint8_t _pad_0x16[2]; \
             uint32_t f0x18_32; \
-            uint8_t _pad_0x1c[396]; \
+            uint8_t _pad_0x1c[128]; \
+            uint32_t f0x9c_32; \
+            uint8_t _pad_0xa0[264]; \
             uint32_t f0x1a8_32; \
             uint8_t f0x1ac_8; \
             uint8_t f0x1ad_8; \
@@ -181,7 +183,7 @@ _Static_assert(sizeof(struct class_14651f600_vtbl) == 40, "");
     };
 struct class_14651f600 { union { struct class_14651f600_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_14651f600 
 #ifdef __cplusplus
-struct class_14651f600 * ctor(); struct class_14651f600 * vf0(uint32_t a2); void sub_140dfcc70(); void sub_140dfccc0(void *a2); void sub_140dfcef0(uint32_t a2); void vf1(); void vf2(); void vf4();
+struct class_14651f600 * ctor(); struct class_14651f600 * vf0(uint32_t a2); uint64_t vf1(); void sub_140dfcc70(); void sub_140dfccc0(void *a2); void sub_140dfcef0(uint32_t a2); void vf2(); void vf4();
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_14651f600) == 27040, "");

@@ -4,18 +4,14 @@
 #include "unsorted/1406578a0.h"
 #include "unsorted/141426b60.h"
 
-int8_t sub_1437e2ab0(struct s_1437e2ab0_0 *a1, uint32_t a2)
+void sub_1437e2ab0(struct s_1437e2ab0_0 *a1, uint32_t a2)
 {
-    uint8_t v1, v2, v3;
+    uint8_t v1;
 
     v1 = a1->f0x103_8;
-    if ((v1 & 0x20) != 0) {
-        v2 = v1;
-    } else {
-        v3 = v1 | 0x20;
+    if ((v1 & 0x20) == 0) {
         a1->f0x124_32 = a2;
-        a1->f0x103_8 = v3;
-        v2 = v3;
+        a1->f0x103_8 = v1 | 0x20;
     }
-    return v2;
+    return;
 }

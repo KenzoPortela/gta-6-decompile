@@ -11,9 +11,9 @@
 
 void sub_1439ab230(uint64_t a1, struct s_1439ab230_1 *a2)
 {
-    uint64_t v1, v2, v4;
+    uint64_t v1, v2, v4, v5;
     struct s_14017c310_0 *v3;
-    uint32_t v5;
+    uint32_t v6;
     uint32_t local_1c;
 
     v1 = a1 & 0xfffffffffffffff0;
@@ -34,14 +34,15 @@ void sub_1439ab230(uint64_t a1, struct s_1439ab230_1 *a2)
         } else {
             v4 = (uint32_t)sub_1402648b0(v3, 0x648cde51);
         }
-        if ((uint8_t)sub_1431bb400(v4, 2) != 0) {
-            v5 = 0xc2b40000;
+        v5 = sub_1431bb400(v4, 2);
+        if ((uint8_t)v5 != 0) {
+            v6 = 0xc2b40000;
         } else {
-            v5 = 0x42b40000;
+            v6 = 0x42b40000;
         }
-        local_1c = v5;
+        local_1c = v6;
         sub_14017c310(v3, 0xc6511142, &local_1c, 0x8000);
-        sub_1432380f0();
+        sub_1432380f0((uint32_t)v5, (__clobbered_rdx & 0xffffffffffffff00) | 1);
     }
     a2->f0x35c15_8 = a2->f0x35c15_8 & 0xf7;
     a2->f0x35bd0_32 = 0;

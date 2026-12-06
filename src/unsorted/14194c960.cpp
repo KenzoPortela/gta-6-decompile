@@ -5,35 +5,33 @@
 #include "unsorted/1403568b0.h"
 #include "unsorted/1453e9f50.h"
 
-void class_1465bcb70::vf1()
+uint64_t class_1465bcb70::vf1()
 {
-    uint32_t v1;
-    void *v2, *v4;
-    uint64_t v3;
+    uint64_t v1, v4, v5;
+    uint32_t v2;
+    void *v3, *v6;
 
-    this->sub_14194c9a0();
-    v1 = this->f0x14_32;
-    if (v1 != 0) {
-        v2 = (void *)this->f0x18_64;
-        v3 = 0;
+    this->sub_14194c9a0((uint64_t)(&v1));
+    v2 = this->f0x14_32;
+    if (v2 != 0) {
+        v3 = (void *)this->f0x18_64;
+        v4 = (uint64_t)v2 << 3;
+        v5 = 0;
         do {
-            v4 = *(ptr_u *)(((char *)(v2)) + v3);
-            VCALL(v4, 3)(v4);
-            v3 = v3 + 8;
-        } while ((uint64_t)v1 << 3 != v3);
+            v6 = *(ptr_u *)(v3 + v5);
+            v1 = VCALL(v6, 3)(v6);
+            v5 = v5 + 8;
+        } while (v4 != v5);
     }
-    return;
+    return v1;
 }
 
-uint128_t class_1465bcb70::sub_14194c9a0()
+void class_1465bcb70::sub_14194c9a0(uint64_t x1)
 {
-    uint128_t v1;
-
     this->f0x88_32 = 0;
     sub_1453e9f50();
-    v1 = *(uint128_t *)&g_1498c13b0;
-    *(uint128_t *)(((char *)((void *)this)) + 96) = v1;
+    *(uint128_t *)((void *)this + 96) = *(uint128_t *)&g_1498c13b0;
     this->f0x90_32 = 0;
     this->f0x94_8 = 0;
-    return v1;
+    return;
 }

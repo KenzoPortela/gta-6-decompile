@@ -14,7 +14,7 @@ void sub_141fdb6e0(void *a1, int32_t a2)
     v2 = *(ptr_u *)v1;
     if (v2 != NULL) {
         sub_140e0d5e0(v2);
-        sub_144d9c130(v2);
+        sub_144d9c130(v2, 96);
     }
     *(uint64_u *)v1 = 0;
     return;

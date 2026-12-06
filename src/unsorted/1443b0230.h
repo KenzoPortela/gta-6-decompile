@@ -20,7 +20,6 @@ extern "C" {
 #define s_1443b1130_0 s_142436030_33
 #define s_1443b0420_35 s_1400f25f0_32
 #define s_1443b0660_35 s_1400b8f40_32
-#define s_1443b0be0_33 s_1443b0be0_16
 #define s_1443b0ea0_33 s_1443b0be0_16
 #define s_1443b0fe0_0 s_140047cd0_0
 #define s_1443b14c0_32 s_14001a900_33
@@ -253,7 +252,7 @@ void sub_1443b1000(struct s_1443b1000_0 *a1);
 __regs_t sub_1443b1060(struct s_1443b1060_0 *a1, uint64_t a2, void *a3);
 int8_t sub_1443b1090(uint32_t a1);
 void sub_1443b10a0(struct s_1443b10a0_0 *a1, uint64_t a2);
-int8_t sub_1443b10e0(struct s_1443b10e0_0 *a1, uint32_t a2);
+void sub_1443b10e0(struct s_1443b10e0_0 *a1, uint32_t a2);
 int8_t sub_1443b1110(struct s_1451ab760_0 *a1, uint32_t a2);
 int32_t sub_1443b1130(struct s_1443b1130_0 *a1);
 void sub_1443b1170(uint32_t a1);
@@ -281,7 +280,7 @@ uint64_t sub_1443b1ee0(uint64_t a1);
 void sub_1443b1f40(uint64_t a1, void *a2, void *a3);
 void sub_1443b1ff0(void);
 int32_t sub_1443b2020(struct s_1443b2020_0 *a1);
-uint128_t sub_1443b20e0(struct s_1443b20e0_0 *a1, uint64_t a2);
+void sub_1443b20e0(struct s_1443b20e0_0 *a1, uint64_t a2);
 void sub_1443b2120(void);
 void *sub_1443b21c0(struct s_1443b21c0_0 *a1);
 void *sub_1443b21f0(struct s_1443b21f0_0 *a1, uint64_t a2, uint8_t a3, uint8_t a4);

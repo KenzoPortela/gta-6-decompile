@@ -2,13 +2,13 @@
 #include "imports.h"
 #include "unsorted/1417fb9e0.h"
 #include "unsorted/140001000.h"
-#include "unsorted/140018d40.h"
+#include "unsorted/140018bd0.h"
 #include "unsorted/14004ca20.h"
-#include "unsorted/140066af0.h"
 #include "unsorted/1400be6b0.h"
 #include "unsorted/140264ac0.h"
 #include "unsorted/14037ffb0.h"
 #include "unsorted/1410d9b40.h"
+#include "unsorted/1416d8a90.h"
 #include "unsorted/1417fbb90.h"
 #include "unsorted/1417fbc60.h"
 #include "unsorted/1419bb9c0.h"
@@ -22,11 +22,11 @@ void sub_1417fb9e0(struct class_1466cbc60 *a1)
     struct s_1417fb9e0_32 *v1;
     uint64_t v2, v7;
     struct s_140264ac0_0 *v3;
-    struct s_1417fb9e0_33 *v4;
+    struct class_14633aab0 *v4;
     uint8_t v5, v6, v12;
     uint32_t v8, v10;
     struct s_1417fbc60_1 *v9, *v11;
-    struct s_1417fb9e0_34 *v13;
+    struct s_1417fb9e0_33 *v13;
     void *v14;
     uint8_t local_39;
 
@@ -50,7 +50,7 @@ void sub_1417fb9e0(struct class_1466cbc60 *a1)
         v6 = (uint8_t)sub_1400be6b0(v4, 0xe2d112fd);
     } else {
         v7 = sub_140380580(v4, 0xaf3804e1);
-        v6 = (((uint64_t)(sub_140380580(v4, 0xc6cbe046))) | v7) != 0;
+        v6 = (sub_140380580(v4, 0xc6cbe046) | v7) != 0;
     }
     v8 = a1->f0x2a0_32;
     if (v8 == 0) {
@@ -75,7 +75,7 @@ void sub_1417fb9e0(struct class_1466cbc60 *a1)
         }
         v11 = v9;
     } else if (v11 == NULL) {
-        v13 = (struct s_1417fb9e0_34 *)sub_144d9f7c0(v1->f0x9c_32);
+        v13 = (struct s_1417fb9e0_33 *)sub_144d9f7c0(v1->f0x9c_32);
         if (v13 == NULL) {
             return;
         }

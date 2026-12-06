@@ -19,7 +19,7 @@ void sub_1458f5c30(uint32_t a1, uint32_t a2, uint128_t a3)
 {
     uint64_t v1;
     struct s_1452a9890_0 *v2, *v3;
-    uint128_t v4;
+    uint128_t v4, v5;
 
     v1 = sub_145852eb0(a1);
     if (0.0f >= as_f32((uint32_t)a3) || (uint8_t)v1 == 0) {
@@ -31,11 +31,12 @@ void sub_1458f5c30(uint32_t a1, uint32_t a2, uint128_t a3)
         return;
     }
     if (v3 == NULL || v3 == v2) {
+        v4 = a3;
         v3 = v2;
     } else {
-        v4 = sub_140496960();
-        sub_1452a9890(v2, insert128(0x3f800000, as_u32((1.0f - as_f32((uint32_t)v4)) * as_f32((uint32_t)a3)), 0, 32), 0xffffffff);
-        a3 = insert128(v4, as_u32(as_f32((uint32_t)v4) * as_f32((uint32_t)a3)), 0, 32);
+        v5 = sub_140496960();
+        v4 = insert128(v5, as_u32(as_f32((uint32_t)v5) * as_f32((uint32_t)a3)), 0, 32);
+        sub_1452a9890(v2, insert128(0x3f800000, as_u32((1.0f - as_f32((uint32_t)v5)) * as_f32((uint32_t)a3)), 0, 32), 0xffffffff);
     }
-    sub_1452a9890(v3, a3, 0xffffffff); return;
+    sub_1452a9890(v3, v4, 0xffffffff); return;
 }

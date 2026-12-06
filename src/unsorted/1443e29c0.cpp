@@ -22,8 +22,8 @@ int8_t class_146600050::vf4(struct s_14004dc20_0 *a2)
         if (v3 == NULL || v3->f0x60_64 == 0) {
             v4 = 0;
         } else {
-            v1 = (struct s_1443e29c0_32 *)sub_142617590(v1, this->f0x14_32, 1);
             v4 = 1;
+            v1 = (struct s_1443e29c0_32 *)sub_142617590(v1, this->f0x14_32, 1);
         }
         v2 = (uint8_t)(uint64_t)v1 & v4;
     }

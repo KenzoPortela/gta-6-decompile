@@ -38,7 +38,7 @@ struct s_1425c9b60_0;
 struct s_1425c9c00_0;
 struct s_1425c9b60_0;
 
-void sub_1425c9ae0(void);
+struct s_1425c9b60_0 *sub_1425c9ae0(void);
 void sub_1425c9b10(uint64_t a1, struct s_1425c9b60_0 *a2);
 void sub_1425c9b20(uint64_t a1, void *a2);
 struct s_1425c9b60_0 *sub_1425c9b60(struct s_1425c9b60_0 *a1);

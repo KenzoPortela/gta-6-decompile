@@ -23,7 +23,7 @@ int8_t class_1465fff90::vf4(struct s_14004dc20_0 *a2)
         } else if (v3->f0x3d7_8 != 1) {
             v4 = 0;
         } else {
-            v4 = (uint8_t)VCALL(v3, 13)(v3);
+            v4 = ((uint8_t (*)(FD_ANYARGS))VCALL(v3, 13))(v3);
         }
         v2 = (v3 != NULL) & v4;
     }

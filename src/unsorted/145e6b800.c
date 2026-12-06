@@ -18,6 +18,7 @@ int8_t sub_145e6b800(struct s_145e6b800_0 *a1)
     struct s_145e6b800_32 *v3;
     struct s_145e6b800_33 *v4;
     uint64_t v5;
+    uint8_t v6;
 
     if (a1 == NULL) {
         return 0;
@@ -34,8 +35,9 @@ int8_t sub_145e6b800(struct s_145e6b800_0 *a1)
     if (v3 == NULL || (v3->f0x12_8 & 2) == 0) {
         v4 = (struct s_145e6b800_33 *)sub_141035530(v1);
         v5 = sub_1452f70d0(v4->f0x0_32, v4->f0x4_32, 0, 0);
+        v6 = 1;
         if ((uint32_t)v5 != 15) {
-            return 1;
+            return v6;
         }
     }
     return 0;

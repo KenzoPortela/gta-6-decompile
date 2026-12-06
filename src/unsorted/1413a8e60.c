@@ -68,7 +68,7 @@ uint64_t sub_1413a8e60(struct s_140323f10_1 *a1, struct s_1409c9560_2 *a2, struc
         return 0;
     }
     v10 = (void *)v6->f0x8_64;
-    if ((uint8_t)VCALL(v10, 5)(v10, 0x4385130, v5, v7)   != 0) {
+    if (((uint8_t (*)(FD_ANYARGS))VCALL(v10, 5))(v10, 0x4385130, v5, v7)   != 0) {
         v11 = (void *)sub_141075fb0(v10, local_168, local_118);
         if (v11 != NULL) {
             v12 = (struct s_1413a8e60_34 *)sub_141075f40(v11);

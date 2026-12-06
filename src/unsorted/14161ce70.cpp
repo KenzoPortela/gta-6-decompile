@@ -6,7 +6,7 @@
 
 int32_t class_1461ab280::vf19()
 {
-    return sub_14161ce90(((void *)(*(uint64_u *)*(uint64_u *)(this->f0x118_64 + 8))));
+    return sub_14161ce90(*(uint64_u *)*(uint64_u *)(this->f0x118_64 + 8));
 }
 
 int32_t sub_14161ce90(void *a1)

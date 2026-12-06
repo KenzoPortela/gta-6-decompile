@@ -162,7 +162,7 @@ _Static_assert(sizeof(struct class_146693180_vtbl) == 32, "");
     };
 struct class_1463cf460 { union { struct class_1463cf460_vtbl *vt; uint64_t f0x0_64; }; FD_FIELDS_class_1463cf460 
 #ifdef __cplusplus
-struct class_1463cf460 * ctor(uint64_t a2, uint32_t a3); struct class_1463cf460 * deleting_dtor(uint32_t a2); uint64_t vf6(); void dtor(); void vf2(uint64_t a2); void vf3(); void vf4(); void vf5(struct class_1463cd830 *a2, struct s_143179360_2 *a3); void vf7(struct s_1400016d0_33 *a2, uint64_t a3, uint64_t a4, uint64_t a5);
+struct class_1463cf460 * ctor(uint64_t a2, uint32_t a3); struct class_1463cf460 * deleting_dtor(uint32_t a2); uint64_t vf2(uint64_t a2); uint64_t vf4(); uint64_t vf6(); uint64_t vf7(struct s_1400016d0_33 *a2, uint64_t a3, uint64_t a4, uint64_t a5); void dtor(); void vf3(); void vf5(struct class_1463cd830 *a2, struct s_143179360_2 *a3);
 #endif
 } __attribute__((packed));
 _Static_assert(sizeof(struct class_1463cf460) == 400, "");
@@ -290,16 +290,16 @@ extern uint8_t g_146abace0[];
 extern uint64_t g_146d872a8;
 
 uint64_t class_1463cf520__vf1(void);
-void class_1463cf520__vf7(uint64_t a1, struct s_143178d10_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5);
-void sub_143178dd0(void);
-void class_1463d1850__vf1(uint64_t a1, uint64_t a2, uint32_t a3);
+uint64_t class_1463cf520__vf7(uint64_t a1, struct s_143178d10_1 *a2, uint64_t a3, uint64_t a4, uint64_t a5);
+struct class_1463d1850 *sub_143178dd0(void);
+struct class_1463cf4c0 *class_1463d1850__vf1(uint64_t a1, uint64_t a2, uint32_t a3);
 uint64_t class_1463cf4c0__vf1(void);
-void sub_143179000(void);
-void class_146693180__vf1(uint64_t a1, uint64_t a2, uint32_t a3);
+struct class_146693180 *sub_143179000(void);
+struct class_1463cf460 *class_146693180__vf1(uint64_t a1, uint64_t a2, uint32_t a3);
 uint64_t class_1463cf460__vf1(void);
 uint64_t sub_1431797d0(struct class_1463cf460 *a1, struct s_1431797d0_1 *a2);
-void sub_143179be0(struct class_1463cf460 *a1);
-void sub_14317a000(void *a1);
+uint64_t sub_143179be0(struct class_1463cf460 *a1);
+uint64_t sub_14317a000(void *a1);
 
 #ifdef __cplusplus
 }

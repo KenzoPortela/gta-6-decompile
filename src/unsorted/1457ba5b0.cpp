@@ -1,7 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1457ba5b0.h"
-#include "unsorted/140003ab0.h"
+#include "unsorted/140001000.h"
 #include "unsorted/140040120.h"
 #include "unsorted/140299090.h"
 #include "unsorted/14052fa30.h"
@@ -19,18 +19,18 @@ void class_1461a2c90::sub_1457ba5b0(struct s_14052fd40_0 *a2)
     uint32_t v3, v4;
     uint32_t local_1c;
 
-    sub_140591a10(((struct s_14050c330_0 *)(this)), a2);
+    sub_140591a10(this, a2);
     if ((uint8_t)sub_14530d6f0(a2) == 0) {
         return;
     }
     v1 = (struct s_1457ba5b0_32 *)this->f0x1b8_64;
     if (v1 == NULL) {
-        v1 = (struct s_1457ba5b0_32 *)sub_1457ba680(((struct s_140040120_33 *)(this->f0x88_64)));
+        v1 = (struct s_1457ba5b0_32 *)sub_1457ba680(this->f0x88_64);
         if (v1 == NULL) {
             return;
         }
     }
-    sub_1457ba6c0(((void *)(v1->f0x8_64)), &local_1c);
+    sub_1457ba6c0(v1->f0x8_64, &local_1c);
     v2 = this->f0x157_8;
     v3 = local_1c;
     if (v2 == -1) {
@@ -38,7 +38,7 @@ void class_1461a2c90::sub_1457ba5b0(struct s_14052fd40_0 *a2)
     } else {
         v4 = (v3 & 0xffffff) | (f32_to_i32_trunc((float)(int32_t)v2 * 0.01f * (float)(int32_t)(v3 >> 24)) << 24);
     }
-    sub_1410db410(a2, ((uint64_t)("outlineColor")), ((uint32_t)(uint8_t)v4 << 16) | ((v4 & 0xff00ff00) | ((v4 >> 16) & 0xff)), 1);
+    sub_1410db410(a2, "outlineColor", ((uint32_t)(uint8_t)v4 << 16) | ((v4 & 0xff00ff00) | ((v4 >> 16) & 0xff)), 1);
     return;
 }
 

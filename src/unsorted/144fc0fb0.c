@@ -66,9 +66,9 @@ struct s_144fc1060_16 *sub_144fc1060(uint32_t a1)
     for (;;) {
         if (((v2 < 3) & (v1 != NULL)) != 1) break;
         v3 = (struct s_144fc1060_16 *)sub_144e72cf0(v1->f0x9c_32);
+        v2 = v2 + 1;
         if (v3 == NULL) break;
         v1 = v3;
-        v2 = v2 + 1;
     }
     return v1;
 }

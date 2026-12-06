@@ -7,8 +7,8 @@ int8_t class_1465b26a0::vf13(uint32_t a2)
 {
     uint32_t v1;
     void *v2;
-    uint64_t v3;
-    bool v4;
+    uint64_t v3, v4;
+    bool v5;
 
     if (this->f0x308_8 != 1) {
         return 0;
@@ -18,15 +18,16 @@ int8_t class_1465b26a0::vf13(uint32_t a2)
         return 0;
     }
     v2 = (void *)this->f0x300_64;
-    v3 = 0;
+    v3 = ((uint64_t)v1 << 3) - 8;
+    v4 = 0;
     for (;;) {
-        v4 = *(uint32_u *)(((char *)(v2)) + v3) == a2;
-        if (v4) break;
-        if (((uint64_t)v1 << 3) - 8 != v3) {
-            v3 = v3 + 8;
+        v5 = *(uint32_u *)(v2 + v4) == a2;
+        if (v5) break;
+        if (v3 != v4) {
+            v4 = v4 + 8;
         } else {
             break;
         }
     }
-    return v4;
+    return v5;
 }

@@ -22,7 +22,7 @@ void class_1463eb3e0::sub_142014780(struct s_140001830_35 *a2, struct s_140b79aa
         if (a4 == NULL) goto L_b2;
     } else if (((a4 != NULL) & (uint8_t)v1) == 0) goto L_b2;
     if ((a4->f0x14_8 & 4) != 0) {
-        a3 = ((struct s_140b79aa0_1 *)(((char *)((void *)a4)) + 1256));
+        a3 = (void *)a4 + 1256;
     }
 L_b2:
     a2->f0x10_64 = a3->f0x10_64;

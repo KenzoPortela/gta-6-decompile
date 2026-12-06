@@ -23,15 +23,17 @@ struct class_1465b8590 *class_146646620::vf2(uint64_t a2)
 
 struct class_1465b8590 *class_1465b8590::ctor(struct class_146646620 *a2, uint64_t a3)
 {
-    struct s_140c71100_0 *v1;
+    void *v1;
+    struct s_140c71100_0 *v2;
 
-    ((struct class_1465b8540 *)((struct class_1465b8540 *)this))->ctor(((struct class_146646640 *)(a2)), a3);
-    this->vt = ((struct class_1465b8590_vtbl *)((void *)&g_1465b8590));
+    ((struct class_1465b8540 *)((struct class_1465b8540 *)this))->ctor(a2, a3);
+    v1 = (void *)this + 216;
+    this->vt = (void *)&g_1465b8590;
     this->f0xc0_64 = (uint64_t)a2;
-    *(v256_u *)(((char *)((void *)this)) + 200) = v256(0, 0, 0, 0);
+    *(v256_u *)((void *)this + 200) = v256(0, 0, 0, 0);
     this->f0xe8_64 = 0xffffffffffffffff;
     this->f0xf0_64 = 0;
-    v1 = (struct s_140c71100_0 *)sub_1454a7930();
-    sub_140c71100(v1, ((struct s_14030c430_0 *)(((char *)((void *)this)) + 216)), a2->f0xa0_64, ((void *)(this->f0xb0_64)), 5);
+    v2 = (struct s_140c71100_0 *)sub_1454a7930();
+    sub_140c71100(v2, v1, a2->f0xa0_64, this->f0xb0_64, 5);
     return this;
 }

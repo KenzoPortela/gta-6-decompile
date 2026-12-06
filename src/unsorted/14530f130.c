@@ -16,7 +16,8 @@ int32_t sub_14530f130(struct s_14530f130_0 *a1, struct s_14530f130_1 *a2, uint8_
     uint32_t v2, v3, v6, v9, v10, v11, v12, v13;
     struct s_14530f130_32 *v5;
     struct s_14530f130_34 *v8;
-    struct s_14530f130_33 *v14;
+    uint8_t v14, v15;
+    struct s_14530f130_33 *v16;
     uint32_t local_2c;
 
     if (a1 == NULL) {
@@ -65,8 +66,10 @@ int32_t sub_14530f130(struct s_14530f130_0 *a1, struct s_14530f130_1 *a2, uint8_
             v11 = *(uint32_u *)(v8->f0x28_64 + ((uint64_t)v10 << 2));
             v12 = ~v11 & v8->f0x30_32;
             v13 = v11 & 0x7fe0000;
+            v14 = v13 == v9;
+            v15 = v12 == 0;
             if (v12 != 0 || v13 != v9) {
-                if (((v12 == 0) & (v13 == v9)) == 1) {
+                if ((v15 & v14) == 1) {
                     v7 = v10 * v8->f0x8_32 + v8->f0x0_64;
                 } else {
                     v7 = 0;
@@ -81,9 +84,9 @@ int32_t sub_14530f130(struct s_14530f130_0 *a1, struct s_14530f130_1 *a2, uint8_
     }
 L_b12:
     if ((uint8_t)sub_14059ee00(a1) != 0) {
-        v14 = (struct s_14530f130_33 *)sub_144fa4cb0(*(uint64_u *)&g_14ab7f650, a1, 0);
-        if (v14 != NULL) {
-            if ((v14->f0xa4_8 & 0x10) != 0) {
+        v16 = (struct s_14530f130_33 *)sub_144fa4cb0(*(uint64_u *)&g_14ab7f650, a1, 0);
+        if (v16 != NULL) {
+            if ((v16->f0xa4_8 & 0x10) != 0) {
                 return v2;
             }
         }

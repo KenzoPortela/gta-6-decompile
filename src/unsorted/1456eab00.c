@@ -14,8 +14,8 @@ int8_t sub_1456eab00(struct s_141ab0690_0 *a1, struct s_1456eab00_1 *a2, uint64_
 {
     uint8_t v1;
     struct s_145458010_0 *v2;
-    uint32_t v3;
-    uint64_t v4, v5;
+    uint64_t v3, v5, v6;
+    uint32_t v4;
     uint8_t local_29;
     uint8_t local_28[16];
 
@@ -28,17 +28,18 @@ int8_t sub_1456eab00(struct s_141ab0690_0 *a1, struct s_1456eab00_1 *a2, uint64_
     }
     v1 = local_29;
     v2 = *(ptr_u *)&g_1492e0470;
+    v3 = (uint64_t)v1 | 0x100000000;
     if (v1 != 1) {
-        v3 = a2->f0x8_32;
-        v4 = (uint64_t)local_28;
-        v5 = 5;
+        v4 = a2->f0x8_32;
+        v5 = (uint64_t)local_28;
+        v6 = 5;
     } else {
-        v3 = a2->f0x8_32;
-        v4 = (uint64_t)local_28;
-        v5 = 4;
+        v4 = a2->f0x8_32;
+        v5 = (uint64_t)local_28;
+        v6 = 4;
     }
-    *(uint32_u *)(v4 + 8) = v3;
-    *(uint64_u *)v4 = a2->f0x0_64;
-    sub_145458010(v2, v4, v5, (uint64_t)v1 | 0x100000000);
+    *(uint32_u *)(v5 + 8) = v4;
+    *(uint64_u *)v5 = a2->f0x0_64;
+    sub_145458010(v2, v5, v6, v3);
     return 1;
 }

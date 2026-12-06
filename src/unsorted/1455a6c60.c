@@ -1,6 +1,7 @@
 #include "fd_prelude.h"
 #include "imports.h"
 #include "unsorted/1455a6c60.h"
+#include "unsorted/14002cd70.h"
 #include "unsorted/14002eb40.h"
 #include "unsorted/140735f40.h"
 #include "unsorted/144f97130.h"
@@ -43,9 +44,9 @@ struct s_1455a6c60_16 *sub_1455a6c60(void *a1)
         return v3;
     }
     v9 = (void *)v1->f0x70_64;
-    v10 = v9;
+    v10 = v9 + ((uint64_t)v8 << 3);
     do {
-        v11 = *(ptr_u *)v10;
+        v11 = *(ptr_u *)v9;
         if (v11->f0x38_64 != 0) {
             sub_145411a60(local_58, v11);
             v12 = *(ptr_u *)&local_58[16];
@@ -64,7 +65,7 @@ struct s_1455a6c60_16 *sub_1455a6c60(void *a1)
             v17 = v6 + ((uint64_t)((uint32_t)v16 >> 5) << 2);
             *(uint32_u *)v17 = *(uint32_u *)v17 | ((uint32_t)1 << ((uint8_t)v16 & 0x1f));
         }
-        v10 = v10 + 8;
-    } while ((uint64_t)v10 != (uint64_t)v9 + ((uint64_t)v8 << 3));
+        v9 = v9 + 8;
+    } while (v9 != v10);
     return v3;
 }

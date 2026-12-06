@@ -3,10 +3,10 @@
 #include "unsorted/144b78880.h"
 #include "unsorted/1451b9ca0.h"
 
-uint64_t sub_144b78880(struct s_144b78880_0 *a1, struct s_144b78880_1 *a2)
+void sub_144b78880(struct s_144b78880_0 *a1, struct s_144b78880_1 *a2)
 {
-    uint32_t v1, v2, v3, v4, v14;
-    uint8_t v5, v6, v7, v8, v9, v10, v11, v15;
+    uint32_t v1, v2, v3, v4;
+    uint8_t v5, v6, v7, v8, v9, v10, v11;
     void *v12, *v13;
 
     v1 = a1->f0x4_32;
@@ -58,13 +58,9 @@ uint64_t sub_144b78880(struct s_144b78880_0 *a1, struct s_144b78880_1 *a2)
     a2->f0xec_f32 = f32_max_x86(a2->f0xec_f32, a1->f0x40_f32);
     v12 = (void *)a2 + 480;
     v13 = (void *)a1 + 96;
-    v14 = movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)v12, *(uint128_u *)v13));
-    v15 = ~(uint8_t)v14;
-    if ((v15 & 7) == 0) {
-        v13 = (void *)(((uint64_t)v14 & 0xffffffffffffff00) | v15);
-    } else {
+    if ((~(uint8_t)movemask32x4(v_fcmp_oeq32x4(*(uint128_t *)v12, *(uint128_u *)v13)) & 7) != 0) {
         *(uint128_t *)v12 = *(uint128_t *)v13;
     }
     a2->f0x204_32 = a1->f0x70_32;
-    return (uint64_t)v13;
+    return;
 }

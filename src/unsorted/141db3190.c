@@ -9,9 +9,10 @@
 
 struct s_141db3190_0 *sub_141db3190(struct s_141db3190_0 *a1, struct class_1466228f0 *a2, uint16_t a3)
 {
-    void *v1, *v6;
+    void *v1, *v8;
     uint32_t v2;
-    uint64_t v3, v4, v5;
+    uint64_t v3, v4, v5, v7;
+    bool v6;
 
     sub_14583ecd0(a1, a2);
     sub_140a1a290((void *)a1 + 8);
@@ -27,23 +28,25 @@ struct s_141db3190_0 *sub_141db3190(struct s_141db3190_0 *a1, struct class_14662
         sub_1456d7b00(v1, a3);
         v2 = a3;
         a1->f0x64_32 = v2;
-        v3 = 0;
+        v3 = (uint64_t)(v2 << 4) * 5;
+        v4 = 0;
         do {
-            v4 = a1->f0x68_64 + v3;
-            *(v256_u *)(v4 + 48) = v256(0, 0, 0, 0);
-            *(v256_u *)(v4 + 32) = v256(0, 0, 0, 0);
-            *(v256_u *)v4 = v256(0, 0, 0, 0);
-            v3 = v3 + 80;
-        } while ((uint64_t)(v2 << 4) * 5 != v3);
+            v5 = a1->f0x68_64 + v4;
+            *(v256_u *)(v5 + 48) = v256(0, 0, 0, 0);
+            *(v256_u *)(v5 + 32) = v256(0, 0, 0, 0);
+            *(v256_u *)v5 = v256(0, 0, 0, 0);
+            v4 = v4 + 80;
+        } while (v3 != v4);
     } else {
         a1->f0x64_32 = a3;
     }
-    v5 = (uint32_t)a3 << 2;
-    v6 = (void *)sub_144f97130(v5);
-    if (((v6 == NULL) | (a3 == 0)) == 0) {
-        memset(v6, 0, v5);
+    v6 = a3 == 0;
+    v7 = (uint32_t)a3 << 2;
+    v8 = (void *)sub_144f97130(v7);
+    if (((v8 == NULL) | v6) == 0) {
+        memset(v8, 0, v7);
     }
-    a1->f0x70_64 = (uint64_t)v6;
+    a1->f0x70_64 = (uint64_t)v8;
     a1->f0x84_32 = 0x10101;
     return a1;
 }

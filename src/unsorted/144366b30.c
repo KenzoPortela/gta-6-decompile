@@ -4,10 +4,12 @@
 #include "unsorted/14000dce0.h"
 #include "unsorted/140b98130.h"
 
-void sub_144366b30(struct s_144366b30_0 *a1, void *a2, float a3)
+uint64_t sub_144366b30(struct s_144366b30_0 *a1, void *a2, float a3)
 {
-    sub_140b98130(a1);
+    uint64_t v1;
+
+    v1 = sub_140b98130(a1);
     *(uint128_t *)((void *)a1 + 160) = *(uint128_t *)a2;
     a1->f0xb0_32 = as_u32(a3);
-    return;
+    return v1;
 }

@@ -21,10 +21,10 @@ uint64_t sub_145a44a60(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146860cf0));
+    v1 = *(ptr_u *)&g_146860cf0;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146860cf0)), ((uint64_t)(sub_1404ddc70)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_145a8fb90)), ((uint64_t)(sub_142355b40)), ((uint64_t)(sub_14224e6e0)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146860cf0, sub_1404ddc70);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_145a8fb90, sub_142355b40, sub_14224e6e0);
         *(uint64_u *)&g_146860cb7 = sub_145a44ad0();
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_1457c6680());
     }
@@ -40,10 +40,10 @@ uint64_t sub_145a44ae0(void)
 {
     struct class_14659e650 *v1;
 
-    v1 = ((struct class_14659e650 *)(*(ptr_u *)&g_146860c70));
+    v1 = *(ptr_u *)&g_146860c70;
     if (v1 == NULL) {
-        v1 = (struct class_14659e650 *)sub_140c884b0(((struct s_140c884b0_0 *)(&g_146860c70)), ((uint64_t)(sub_142356130)));
-        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(((uint64_t)(sub_142356140)), ((uint64_t)(sub_142356170)), ((uint64_t)(sub_142356180)));
+        v1 = (struct class_14659e650 *)sub_140c884b0(&g_146860c70, sub_142356130);
+        ((struct class_14659e650 *)(v1))->sub_1403aa8f0(sub_142356140, sub_142356170, sub_142356180);
         *(uint64_u *)&g_146860c31 = sub_145a44b50();
         ((struct class_14659e650 *)(v1))->sub_1404284e0(sub_14576ef70());
     }
@@ -55,13 +55,13 @@ uint64_t sub_145a44b50(void)
     return sub_145a44b60();
 }
 
-uint64_t sub_145a44b60(void)
+struct class_14659e650 *sub_145a44b60(void)
 {
-    uint64_t v1;
+    struct class_14659e650 *v1;
 
-    v1 = *(uint64_u *)&g_146876e20;
-    if (v1 != 0) {
+    v1 = *(ptr_u *)&g_146876e20;
+    if (v1 != NULL) {
         return v1;
     }
-    return ((uint64_t)(sub_140c884b0(((struct s_140c884b0_0 *)(&g_146876e20)), ((uint64_t)(sub_14238b430)))));
+    return sub_140c884b0(&g_146876e20, sub_14238b430);
 }

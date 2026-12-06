@@ -5,7 +5,7 @@
 #include "unsorted/145171ec0.h"
 #include "unsorted/145171ef0.h"
 
-void *sub_141583730(struct s_141583730_0 *a1, void *a2)
+void sub_141583730(struct s_141583730_0 *a1, void *a2)
 {
     uint64_t v1, v4, v7, v9, v10, v11, v13, v15;
     void *v2, *v5, *v6, *v8, *v14;
@@ -40,12 +40,12 @@ void *sub_141583730(struct s_141583730_0 *a1, void *a2)
                 ((fn_t)v10)(((uint64_t)v5 - 328) & 0xfffffffffffffff0, (uint64_t)v5 & 0xfffffffffffffff0);
             }
             v11 = v3->f0x140_64;
+            v5 = v5 + 328;
             *(uint64_u *)((void *)v3 - 24) = v3->f0x130_64;
             *(uint64_u *)((void *)v3 - 16) = v10;
             *(uint64_u *)v8 = v11;
             v3 = (void *)v3 + 328;
             if ((uint64_t)v3 == v4) break;
-            v5 = v5 + 328;
         }
         v1 = a1->f0x4_32;
         v2 = (void *)a1->f0x8_64;
@@ -61,5 +61,5 @@ void *sub_141583730(struct s_141583730_0 *a1, void *a2)
     if (*(uint64_u *)(v14 + 200) != 0) {
         sub_145171ef0(*(uint32_u *)(v14 + 208));
     }
-    return a2;
+    return;
 }

@@ -7,7 +7,7 @@
 void sub_145ea9e20(struct s_145ea9e20_0 *a1, struct s_145ea9e20_1 *a2)
 {
     uint32_t v1;
-    uint64_t v2, v8, v9;
+    uint64_t v2, v8, v9, v10;
     void *v3, *v4, *v6, *v7;
     int32_t v5;
 
@@ -41,11 +41,12 @@ void sub_145ea9e20(struct s_145ea9e20_0 *a1, struct s_145ea9e20_1 *a2)
     if (v5 == 0) {
         v8 = 0;
     } else {
-        v9 = 0;
+        v9 = (int64_t)v5 << 2;
+        v10 = 0;
         do {
-            *(uint32_u *)(v6 + v9) = *(uint32_u *)((void *)a2 + v9 + 16);
-            v9 = v9 + 4;
-        } while ((uint64_t)((int64_t)v5 << 2) != v9);
+            *(uint32_u *)(v6 + v10) = *(uint32_u *)((void *)a2 + v10 + 16);
+            v10 = v10 + 4;
+        } while (v9 != v10);
         v8 = *(int32_u *)v7;
     }
     *(ptr_u *)v4 = v6;

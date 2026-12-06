@@ -37,8 +37,7 @@ void sub_140a04730(struct s_140a04730_0 *a1)
     v4 = a1->f0x40_32;
     *(uint32_u *)(g_14a930af0 + v2) = v4;
     if (a1->f0x45_8 == 1) {
-        v5 = *(uint16_u *)&g_14a931aa8;
-        *(uint16_u *)&g_14a931aa8 = v5 + 1;
+        v5 = atomic_add16((uint64_t)&g_14a931aa8, 1);
         v6 = (uint32_t)(((uint64_t)v4 & 0xffffffffffff0000) | v5) + 1;
     } else {
         v6 = 0;

@@ -5,7 +5,7 @@
 #include "unsorted/140051d40.h"
 #include "unsorted/14501fbc0.h"
 
-void sub_1420fa3d0(struct s_1420fa3d0_0 *a1, uint64_t a2, struct s_1450200e0_0 *a3)
+int8_t sub_1420fa3d0(struct s_1420fa3d0_0 *a1, uint64_t a2, struct s_1450200e0_0 *a3)
 {
     uint64_t v1;
     uint128_t v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12;
@@ -31,6 +31,5 @@ void sub_1420fa3d0(struct s_1420fa3d0_0 *a1, uint64_t a2, struct s_1450200e0_0 *
     v13 = (struct s_1420fa3d0_32 *)sub_140007d70(a1->f0x40_64);
     v14 = (void *)sub_145020220(v13->f0x30_8, v13->f0x9c_32);
     VCALL(v14, 2)(v14, &local_30);
-    sub_1450200e0(a3, local_30, 1);
-    return;
+    return sub_1450200e0(a3, local_30, 1);
 }

@@ -43,7 +43,6 @@ struct class_1462e68f0;
 
 extern const uint8_t g_1462e7a30[];
 
-void class_1462e68f0__vf60(struct class_1462e68f0 *self, uint32_t a2, uint32_t a3, uint8_t a4);
 
 #ifdef __cplusplus
 }

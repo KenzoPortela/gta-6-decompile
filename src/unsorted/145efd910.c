@@ -12,7 +12,7 @@ void sub_145efd910(void)
         sub_1441d4360(&g_149891e7c);
     }
     *(uint32_u *)&g_149891e80 = 0;
-    *(uint32_u *)&g_149891e7c = 0;
+    (void)(atomic_xchg32((uint64_t)&g_149891e7c, 0));
     if (*(uint32_u *)&g_149891e84 == 1) {
         sub_143da14e0(&g_149891e84);
     }

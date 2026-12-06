@@ -17,7 +17,7 @@ int32_t class_1463c04f0::vf29()
     if ((this->f0x2d2_8 & 0x20) != 0) {
         v1 = (struct s_141ff1f20_32 *)this->f0x18_64;
         if (v1 != NULL) {
-            v2 = (struct s_141ff1f20_33 *)sub_140dcee40(((struct s_1400016d0_33 *)(this->f0x10_64)), v1->f0x2d8_32);
+            v2 = (struct s_141ff1f20_33 *)sub_140dcee40(this->f0x10_64, v1->f0x2d8_32);
             if (v2 != NULL) {
                 v2->f0x9_8 = v2->f0x9_8 | 2;
                 v2->f0x74_32 = this->f0x2c4_32;

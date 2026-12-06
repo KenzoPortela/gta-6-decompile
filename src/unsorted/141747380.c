@@ -14,24 +14,27 @@
 #include "unsorted/144f1bb50.h"
 #include "unsorted/144f2a400.h"
 
-void sub_141747380(struct s_141747380_0 *a1)
+uint64_t sub_141747380(struct s_141747380_0 *a1)
 {
     struct s_14014b540_0 *v1;
-    struct s_141747380_32 *v2;
+    uint64_t v2;
 
     v1 = (struct s_14014b540_0 *)VCALL(a1, 21)(a1);
     if (v1 == NULL) {
-        return;
+        return (uint64_t)v1;
     }
-    if ((uint8_t)sub_14014b540(v1, 0x86d36840) != 0) {
-        v2 = (struct s_141747380_32 *)sub_144f1bf10(a1->f0x9c_32);
-        if (v2 != NULL) {
-            if ((uint8_t)sub_141747400(v2->f0x8_64, v2->f0x554_8) != 0) {
-                sub_140fdd430(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 2192), v2); return;
+    v1 = (struct s_14014b540_0 *)sub_14014b540(v1, 0x86d36840);
+    if ((uint8_t)(uint64_t)v1 != 0) {
+        v1 = (struct s_14014b540_0 *)sub_144f1bf10(a1->f0x9c_32);
+        if (v1 != NULL) {
+            v2 = sub_141747400(*(uint64_u *)((void *)v1 + 8), *(uint8_t *)((void *)v1 + 1364));
+            if ((uint8_t)v2 != 0) {
+                return sub_140fdd430(*(uint64_u *)(*(uint64_u *)(*(uint64_u *)&g_14ab760a0 + 1088) + 2192), v1);
             }
+            v1 = (struct s_14014b540_0 *)v2;
         }
     }
-    return;
+    return (uint64_t)v1;
 }
 
 int8_t sub_141747400(void *a1, uint8_t a2)

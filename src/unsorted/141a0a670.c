@@ -229,7 +229,7 @@ L_b13:
     }
     v32 = a6;
     if (v5 == 0) {
-        if ((uint8_t)VCALL(v3, 1)(v3, 0xa8d9022d)   == 0) {
+        if (((uint8_t (*)(FD_ANYARGS))VCALL(v3, 1))(v3, 0xa8d9022d)   == 0) {
             v33 = 0;
         } else {
             v33 = v3->f0xd8_32;

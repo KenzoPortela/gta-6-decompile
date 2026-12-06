@@ -4,16 +4,18 @@
 #include "unsorted/1455db8cc.h"
 #include "unsorted/1456a2070.h"
 
-void sub_1455e164c(uint64_t a1)
+uint64_t sub_1455e164c(void)
 {
+    uint64_t v1;
     uint64_t local_18;
     uint64_t shadow_1;
 
     local_18 = 0xfffffffffffffffe;
     shadow_1 = 0;
-    if ((int32_t)sub_1455de048() >= 0) {
+    v1 = sub_1455de048(&g_145f41190, &g_145f411a0);
+    if ((int32_t)v1 >= 0) {
         sub_1456a2070();
-        sub_1456a2070();
+        v1 = sub_1456a2070();
     }
-    return;
+    return v1;
 }

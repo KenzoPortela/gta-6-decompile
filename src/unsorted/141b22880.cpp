@@ -6,9 +6,9 @@
 #include "unsorted/140e28840.h"
 #include "unsorted/141b228b0.h"
 
-void class_1466dd400::vf31()
+uint64_t class_1466dd400::vf31()
 {
     sub_141b228b0(this);
-    sub_14062a1b0(((struct s_140249010_0 *)(((char *)((void *)this)) + 1176)));
-    sub_140c30d70(((struct class_146417b70 *)(this))); return;
+    sub_14062a1b0((void *)this + 1176);
+    return sub_140c30d70(this);
 }
